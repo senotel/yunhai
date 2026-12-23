@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Compile content/*.json into data/*.json: adds pinyin for every token and a tap dictionary."""
-import csv, glob, json, os, re, collections
+import csv, json, os, re, collections, unicodedata, io, base64, functools
 import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from readings import rule, tidy
+from PIL import Image
 from pypinyin import pinyin, Style
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -44,36 +45,124 @@ def sentence(raw, en, key=None, reading=None):
     if key: s['i'] = toks.index(key)
     return s
 
-plain = lambda xs: [{'s': sentence(x['s'], x['e']), **({'w': x['w']} if 'w' in x else {})} for x in xs]
-words, outline = [], []
-os.makedirs('data', exist_ok=True)
+seg = lambda x: sentence(x['s'], x['e'])
+here = set()
+words, outline, art, strokes, seen = [], [], set(), {}, set()
+PACKS = os.environ.get('POMRON_PACKS', 'packs')   # unpacked npm packages, see README
+EMO = f'{PACKS}/emo/package/assets/'
+AVATARS = {'林晓雨': '👩', '姥姥': '👵', '王大爷': '👴', '马克': '👱‍♂️', '陈浩': '👨‍💻', '赵总': '🤵', '周明': '🧓', '周岚': '👩‍🌾'}
+def emoji(e):
+    for v in (e, e + '\ufe0f', e.replace('\ufe0f', '')):
+        f = '-'.join(f'{ord(c):04x}' for c in v)
+        if os.path.exists(EMO + f + '.webp'): art.add(f); here.add(f); return v
+    raise SystemExit('no picture for ' + e)
+def scene(p):
+    o = [x.split() for x in p['o'].split(';') if x.strip()]
+    for x in o: x[0] = emoji(x[0])
+    return {'b': p['b'], 'o': '; '.join(' '.join(x) for x in o)}
+def avatar(w):
+    if w in AVATARS: return AVATARS[w]
+    for keys, e in (('医生 大夫', '👩‍⚕️'), ('护士', '👩‍⚕️'), ('老师 教授', '👩‍🏫'), ('警察', '👮'), ('经理 老板 主任', '👨‍💼'), ('记者 主持', '🎙️'), ('妈 阿姨 大妈 奶奶', '👩‍🦱'),
+                    ('爸 叔 大爷 爷爷', '👨‍🦳'), ('女', '👩‍🦰'), ('男', '👨‍🦱'), ('司机', '👨‍✈️'), ('店员 服务员 客服', '💁'), ('导演', '🎬'), ('学生 小', '🧑‍🎓')):
+        if any(k in w for k in keys.split()): return e
+    return ['👩‍🦰', '👨‍🦱', '👩‍🦱', '🧔', '👱‍♀️', '👨‍🦰'][sum(map(ord, w)) % 6]
+# Learn characters: a meaning part plus a sound part, from Make Me a Hanzi
+parts = {}
+for l in open(f'{PACKS}/mmh/dictionary.txt', encoding='utf-8'):
+    x = json.loads(l); parts[x['character']] = x
+bare = lambda p: ''.join(c for c in unicodedata.normalize('NFD', p) if not unicodedata.combining(c))
+final = lambda p: re.sub(r'^(zh|ch|sh|[bpmfdtnlgkhjqxrzcsyw])', '', bare(p))
+def split_char(c):
+    e = parts.get(c, {}).get('etymology') or {}
+    a, b = e.get('semantic'), e.get('phonetic')
+    if e.get('type') != 'pictophonetic' or not e.get('hint') or not a or not b or a == b or not parts.get(b, {}).get('pinyin'): return None
+    # both parts must be visible in the simplified character, and be shapes a learner's font can show
+    d = parts[c].get('decomposition', '')
+    if a not in d or b not in d or len(d) != 3 or not os.path.exists(f'{PACKS}/hz/package/{b}.json'): return None
+    return {'a': a, 'ag': e['hint'].split(',')[0].strip(), 'b': b, 'bp': parts[b]['pinyin'][0]}
+taken, kin = set(), collections.defaultdict(list)
+def characters(ks, ink):
+    found = []
+    for k in ks:
+        w = byk[k]
+        for ch, p in zip(w, pinyin(w, style=Style.TONE)):
+            s = split_char(ch)
+            if not s or ch in taken or ch in [f[1]['c'] for f in found] or not os.path.exists(f'{PACKS}/hz/package/{ch}.json'): continue
+            # the closer the sound part is to the real reading, the more the pattern helps
+            score = 2 * (final(p[0]) == final(s['bp'])) + (bare(p[0])[0] == bare(s['bp'])[0]) + (len(kin[s['b']]) > 1)
+            if score == 0 or score == 1 and bare(p[0])[0] != bare(s['bp'])[0]: continue
+            found.append((score, {'c': ch, 'p': p[0], 'k': k, 'w': w, **s,
+                                  'kin': [x for x in kin[s['b']] if x['c'] != ch and final(x['p']) == final(p[0])][:4]}))
+    best = [f[1] for f in sorted(found, key=lambda f: -f[0])[:4]]
+    for x in best:
+        taken.add(x['c'])
+        if x['c'] not in ink: d = json.load(open(f"{PACKS}/hz/package/{x['c']}.json", encoding='utf-8')); ink[x['c']] = {'strokes': d['strokes'], 'medians': d['medians']}
+    return best
+dump = lambda o, f: json.dump(o, open(f, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+os.makedirs('data', exist_ok=True); os.makedirs('art', exist_ok=True)
+need = {}
+names = json.load(open('content/themes.json', encoding='utf-8'))
+allkeys = json.load(open('content/words.json', encoding='utf-8'))
+byk = {w['k']: w['word'] for ws in allkeys.values() for w in ws}
+for w in dict.fromkeys(byk.values()):
+    for ch in w:
+        s = split_char(ch)
+        if s and ch not in [x['c'] for x in kin[s['b']]]: kin[s['b']].append({'c': ch, 'w': w, 'p': ' '.join(x[0] for x in pinyin(ch, style=Style.TONE))})
 for n in range(1, 17):
-    src = json.load(open(f'content/theme{n}.json', encoding='utf-8'))
-    keys = {w['k']: w for w in json.load(open('content/words.json', encoding='utf-8'))[str(n)]}
-    units, out = [], []
-    for ui, u in enumerate(src['units'], 1):
-        ls, ol = [], []
-        for li, l in enumerate(u['lessons'], 1):
-            lid = f't{n}-u{ui}-l{li}'
-            for w in l['words']:
-                m = keys[w['k']]
-                words.append({'k': w['k'], 'w': m['word'], 'p': m['pinyin'], 'pos': m['pos'], 'g': w['g'], 'x': w['x'],
-                              's': sentence(w['s'], w['e'], m['word'], m['pinyin'].replace(' ', '')), 'l': lid, 'th': n})
-            g = l['grammar']
-            ls.append({'id': lid, 'en': l['en'], 'zh': l['zh'], 'words': [w['k'] for w in l['words']],
-                       'grammar': {'p': g['p'], 'n': g['n'], 'ex': [x['s'] for x in plain(g['ex'])]},
-                       'dialogue': plain(l['dialogue']), 'qs': l['qs']})
-            ol.append({'id': lid, 'en': l['en'], 'zh': l['zh'], 'n': len(l['words'])})
-        st = u['story']; sid = f't{n}-u{ui}-story'
-        units.append({'en': u['en'], 'zh': u['zh'], 'lessons': ls,
-                      'story': {'id': sid, 'en': st['en'], 'zh': st['zh'], 'p': [x['s'] for x in plain(st['p'])], 'qs': st['qs']}})
-        out.append({'en': u['en'], 'zh': u['zh'], 'lessons': ol, 'story': {'id': sid, 'en': st['en'], 'zh': st['zh']}})
-    names = json.load(open('content/themes.json', encoding='utf-8'))[n - 1]
-    dump = lambda o, f: json.dump(o, open(f, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    src = json.load(open(f'content/theme{n}.json', encoding='utf-8'))['units']
+    more = json.load(open(f'content/units/theme{n}.json', encoding='utf-8'))['units']
+    keys = {w['k']: w for w in allkeys[str(n)]}
+    units, out, ink = [], [], {}
+    here.clear()
+    for i, u in enumerate(more):
+        uid, old = f't{n}u{i + 1}', src[i // 2]['lessons'][i % 2 * 2:i % 2 * 2 + 2]
+        ls, dl = [], []
+        for l in old:
+            c = (len(l['words']) + 1) // 2
+            for half, part in enumerate((l['words'][:c], l['words'][c:])):
+                for w in part:
+                    m = keys[w['k']]
+                    words.append({'k': w['k'], 'w': m['word'], 'p': m['pinyin'], 'pos': m['pos'], 'g': w['g'], 'x': w['x'], 'xp': [' '.join(sentence(x, '')['p']) for x in w['x']],
+                                  's': sentence(w['s'], w['e'], m['word'], m['pinyin'].replace(' ', '')), 'u': uid, 'th': n})
+                    for ch in m['word']:
+                        f = f'{PACKS}/hz/package/{ch}.json'
+                        if ch not in seen and os.path.exists(f):
+                            seen.add(ch); d = json.load(open(f, encoding='utf-8')); ink[ch] = {'strokes': d['strokes'], 'medians': d['medians']}
+                g = l['grammar']
+                ls.append({'words': [w['k'] for w in part], 'grammar': {'p': g['p'], 'n': g['n'], 'ex': [seg(x) for x in g['ex']]} if half else None})
+            who = list(dict.fromkeys(x['w'] for x in l['dialogue']))
+            face = {}
+            for w in who:
+                e = avatar(w)
+                if e in face.values(): e = next(x for x in ('👩‍🦰', '👨‍🦱', '👩‍🦱', '🧔') if x not in face.values())
+                face[w] = emoji(e)
+            dl.append({'en': l['en'], 'zh': l['zh'], 'face': face, 'l': [{'w': x['w'], 's': seg(x)} for x in l['dialogue']], 'qs': l['qs']})
+        st = u['story']
+        # these lessons branch off the path once the second pit stop is behind you
+        chars = characters([w['k'] for l in old for w in l['words']], ink) if n > 1 or i > 1 else []
+        units.append({'id': uid, 'lead': {'en': u['lead']['en'], 'pic': scene(u['lead'])}, 'lessons': ls,
+                      'pics': [[{'pic': scene(p), 's': seg(p), 'hint': p['hint']} for p in row] for row in u['pics']],
+                      'talks': [{'t': t['t'], 'b': t['b'], 'ex': [{'s': seg(x), 'ok': x['ok']} for x in t['ex']], 'q': t['q']} for t in u['talks']],
+                      'dialogues': dl, 'chars': chars, 'story': {'en': st['en'], 'zh': st['zh'], 'pic': scene(st), 'p': [seg(x) for x in st['p']], 'qs': st['qs']}})
+        out.append({'id': uid, 'en': u['en'], 'zh': u['zh'], 'icon': emoji(u['icon']), 'n': sum(len(l['words']) for l in ls),
+                    'story': st['en'], 'c': ''.join(x['c'] for x in chars), 'talks': [t['t'] for t in u['talks']]})
     dump({'units': units}, f'data/theme{n}.json')
-    outline.append({'n': n, **names, 'units': out})
+    need[n] = set(here)
+    dump(ink, f'data/strokes{n}.json')
+    outline.append({'n': n, **names[n - 1], 'units': out})
+# pictures travel in packs: one for the home screen, one per theme
+here.clear()
+for e in '🎉🏆🥇📖⭐💪': emoji(e)
+for t in outline:
+    for u in t['units']: emoji(u['icon'])
+need['core'] = set(here)
+@functools.lru_cache(None)
+def shrink(f):
+    b = io.BytesIO(); Image.open(EMO + f + '.webp').save(b, 'WEBP', quality=82, method=3); return base64.b64encode(b.getvalue()).decode()
+for k, fs in need.items(): dump({f: shrink(f) for f in sorted(fs - (need['core'] if k != 'core' else set()))}, f'art/{k}.json')
 dump(words, 'data/words.json')
 dump(outline, 'data/outline.json')
+print(len(art), 'pictures;', len(seen), 'characters with strokes')
 own = {w['w'] for w in words}
 def look(t):
     if t in extra['gloss']: return extra['gloss'][t]

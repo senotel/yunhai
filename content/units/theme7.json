@@ -1,0 +1,1415 @@
+{
+ "theme": 7,
+ "units": [
+  {
+   "id": "1a",
+   "en": "Prices Go Up",
+   "zh": "东西又涨价了",
+   "icon": "🧾",
+   "lead": {
+    "en": "Last month a hundred yuan bought your whole weekly shop. Today it bought four eggs and a look of pity from the cashier.",
+    "b": "shop",
+    "o": "😱 36 92 42; 🥚 70 90 20; 🥚 84 92 20 12; 🧾 72 56 28 10"
+   },
+   "pics": [
+    [
+     {
+      "b": "shop",
+      "o": "🥚 50 90 50; 👑 50 32 26; 🤑 16 92 24",
+      "s": "鸡蛋 的 价格 涨 到 了 一百 块 。",
+      "e": "The price of eggs has gone up to a hundred yuan.",
+      "hint": "Egg price: now ¥100"
+     },
+     {
+      "b": "kitchen",
+      "o": "🐼 20 92 34; 🐼 80 92 34 0 f; 🐼 50 80 28; 🥚 50 94 13",
+      "s": "我们 全家 总共 只 买 了 一 个 鸡蛋 。",
+      "e": "Our whole family bought just one egg in total.",
+      "hint": "Whole family, one egg in total"
+     },
+     {
+      "b": "room",
+      "o": "🐔 34 90 46; 👑 34 32 18; 😭 78 92 36; 💸 78 40 24 12",
+      "s": "这 只 鸡 花费 了 他 两 年 的 工资 。",
+      "e": "This chicken cost him two years' wages.",
+      "hint": "The chicken cost two years' wages"
+     }
+    ],
+    [
+     {
+      "b": "office",
+      "o": "🐵 28 92 42; 🍌 53 88 22; 💰 80 90 34",
+      "s": "猴子 想 用 香蕉 交换 人民币 。",
+      "e": "The monkey wants to exchange bananas for renminbi.",
+      "hint": "Monkey: my bananas for your RMB?"
+     },
+     {
+      "b": "office",
+      "o": "🧑‍💼 30 92 44; 📉 64 52 32; 🍌 62 92 20; 🙈 85 92 28",
+      "s": "银行 职员 说 香蕉 的 汇率 太 低 了 。",
+      "e": "The bank clerk says the exchange rate for bananas is too low.",
+      "hint": "Bank clerk: banana exchange rate too low"
+     },
+     {
+      "b": "office",
+      "o": "🏦 36 86 52; 🍌 22 92 22 -15; 🍌 40 95 24 20; 🍌 57 92 22; 🐵 82 92 32",
+      "s": "猴子 的 账户 里 存 满 了 香蕉 。",
+      "e": "The monkey's account is stuffed full of bananas.",
+      "hint": "Monkey's account: full of bananas"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "涨 or 涨价: who went up?",
+     "b": [
+      "Prices 涨; things 涨价. The 价 inside 涨价 already means “price”, so say 鸡蛋涨价了 or 鸡蛋的价格涨了, but never put two prices in one sentence.",
+      "上涨 is the newsreader of the family: 物价上涨, 房价上涨. At the market, grannies just shake their heads and say 又涨了!"
+     ],
+     "ex": [
+      {
+       "s": "鸡蛋 又 涨价 了 。",
+       "e": "Eggs have gone up again.",
+       "ok": true
+      },
+      {
+       "s": "鸡蛋 的 价格 又 涨 了 。",
+       "e": "The price of eggs has gone up again.",
+       "ok": true
+      },
+      {
+       "s": "鸡蛋 的 价格 又 涨价 了 。",
+       "e": "“The price has raised its price.” One 价 too many.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Which one works?",
+      "o": [
+       "苹果的价格涨价了",
+       "苹果涨价了",
+       "苹果上涨价格了"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "Save money, but never save a seat",
+     "b": [
+      "省 and 节省 mean using less: 省钱, 省时间, 节省用水. Putting money away in the bank is a different verb: 存钱. A person who is good at 省 can still have nothing 存!",
+      "English “save” also keeps things for people. Chinese does not use 省 for that. Keep a seat or a dumpling for a friend with 留."
+     ],
+     "ex": [
+      {
+       "s": "坐 地铁 能 省 半 个 小时 。",
+       "e": "Taking the underground saves half an hour.",
+       "ok": true
+      },
+      {
+       "s": "请 给 我 留 一 个 座位 。",
+       "e": "Please save me a seat.",
+       "ok": true
+      },
+      {
+       "s": "请 给 我 节省 一 个 座位 。",
+       "e": "This sounds as if seats were being rationed. Use 留.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "You want the last dumpling kept for you. You say:",
+      "o": [
+       "给我省一个！",
+       "给我存一个！",
+       "给我留一个！"
+      ],
+      "a": 2
+     }
+    },
+    {
+     "t": "Is your phone hungry for power or money?",
+     "b": [
+      "No battery? You need 充电. No credit? You need 充值, or more casually 充话费. Same 充, “to fill up”, but one uses a plug and the other uses your wallet.",
+      "充值 works for anything holding credit: a phone, a gym card, a game. Plenty of hairdressers will warmly invite you to 充值 too. Think before you fill."
+     ],
+     "ex": [
+      {
+       "s": "我 的 手机 没 电 了 ， 得 充电 。",
+       "e": "My phone has died. I need to charge it.",
+       "ok": true
+      },
+      {
+       "s": "我 想 给 这 张 卡 充值 一百 块 。",
+       "e": "I'd like to top this card up with a hundred yuan.",
+       "ok": true
+      },
+      {
+       "s": "我 的 手机 没 电 了 ， 得 充值 。",
+       "e": "Money will not wake a dead battery. Use 充电.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "“你的话费只剩两毛了。” What do you do?",
+      "o": [
+       "充值",
+       "充电",
+       "换手机"
+      ],
+      "a": 0
+     }
+    }
+   ],
+   "story": {
+    "en": "The Letter on the Table",
+    "zh": "桌子上的信",
+    "b": "teahouse",
+    "o": "🧓 22 90 38; ✉️ 50 84 22 -8; 😨 78 90 38",
+    "p": [
+     {
+      "s": "周一 早上 ， 茶馆 还 没 开门 ， 房东 就 来 了 。 他 不 喝 茶 ， 也 不 坐下 ， 只 把 一 封 信 放 在 桌子 上 。",
+      "e": "On Monday morning, before the teahouse has even opened, the landlord turns up. He won’t have tea and he won’t sit down. He just puts a letter on the table."
+     },
+     {
+      "s": "他 半天 没 说话 ， 屋子 里 安静 得 能 听见 水 开 的 声音 。",
+      "e": "He says nothing for a long while. The room is so quiet you can hear the water boiling."
+     },
+     {
+      "s": "晓雨 打开 信 ， 脸色 马上 变 了 ： “ 房租 要 涨 百分之三十 ？ ”",
+      "e": "Xiaoyu opens the letter, and her face changes at once. “The rent is going up thirty per cent?”"
+     },
+     {
+      "s": "“ 物价 上涨 ， 我 也 没 办法 。 ” 房东 低 着 头 说 ， “ 从 下 个 月 开始 。 ”",
+      "e": "“Prices are rising. There’s nothing I can do,” says the landlord, looking at the floor. “Starting next month.”"
+     },
+     {
+      "s": "“ 鸡蛋 涨价 ， 也 只 涨 了 五 毛 啊 ！ ” 王大爷 在 厨房 里 喊 。",
+      "e": "“Eggs went up too, but only by five mao!” shouts Uncle Wang from the kitchen."
+     },
+     {
+      "s": "房东 走 后 ， 晓雨 拿出 本子 开始 计算 。 买 菜 、 买 茶叶 、 交 水电费 ， 每 一 笔 花费 她 都 写 得 清清楚楚 。",
+      "e": "Once the landlord has gone, Xiaoyu takes out a notebook and starts working it out. Food, tea, water and electricity: she writes down every expense clearly."
+     },
+     {
+      "s": "算 到 最后 ， 她 的 笔 停 住 了 。 茶馆 的 账户 里 总共 只有 四万 块 ， 离 一 年 的 房租 还 差 得 远 。",
+      "e": "At the end, her pen stops. There is only forty thousand yuan in the teahouse’s account in total, a long way short of a year’s rent."
+     },
+     {
+      "s": "“ 就算 每天 只 吃 面条 ， 也 省 不 出 这么 多 钱 。 ” 她 小声 说 。",
+      "e": "“Even if we ate nothing but noodles, we couldn’t save that much,” she says quietly."
+     },
+     {
+      "s": "“ 用 我 的 存款 吧 。 ” 姥姥 从 柜子 里 拿出 一 张 银行卡 。",
+      "e": "“Use my savings.” Grandma takes a bank card out of the cupboard."
+     },
+     {
+      "s": "晓雨 看 着 那 张 卡 ， 半天 说 不 出 话 来 。 她 知道 ， 那 不 是 一般 的 钱 。",
+      "e": "Xiaoyu stares at the card, unable to speak. She knows that this is no ordinary money."
+     }
+    ],
+    "qs": [
+     {
+      "q": "房东为什么来茶馆？",
+      "o": [
+       "他想喝茶",
+       "他要涨房租",
+       "他来吃面条"
+      ],
+      "a": 1
+     },
+     {
+      "q": "茶馆的账户里有多少钱？",
+      "o": [
+       "四万块",
+       "三万块",
+       "五毛"
+      ],
+      "a": 0
+     },
+     {
+      "q": "最后，姥姥拿出了什么？",
+      "o": [
+       "一封信",
+       "一个本子",
+       "一张银行卡"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "1b",
+   "en": "Rich in Friends",
+   "zh": "穷和富",
+   "icon": "🏪",
+   "lead": {
+    "en": "It is midnight, payday is on Friday and you have nine yuan left. The convenience store downstairs smells of hot buns.",
+    "b": "night",
+    "o": "🏪 30 82 52; 🤤 74 92 38; 🪙 56 94 14"
+   },
+   "pics": [
+    [
+     {
+      "b": "shop",
+      "o": "🧑‍💼 20 90 36; 🐟 53 72 38 -8; 😻 82 92 34",
+      "s": "店员 给 小猫 推荐 了 一 条 大 鱼 。",
+      "e": "The shop assistant recommended a big fish to the cat.",
+      "hint": "Assistant recommends a big fish to Cat"
+     },
+     {
+      "b": "room",
+      "o": "😸 38 90 46; 🍽️ 74 92 30; 🦴 74 84 16 20",
+      "s": "小猫 一 到 家 便 把 鱼 吃光 了 。",
+      "e": "As soon as the cat got home, it ate the whole fish.",
+      "hint": "Home, then straight away: no more fish"
+     },
+     {
+      "b": "shop",
+      "o": "😾 26 92 42; 🍽️ 52 88 22; 🤦 80 92 40",
+      "s": "小猫 拿 着 空 盘子 去 便利店 退 鱼 。",
+      "e": "The cat took the empty plate to the convenience store to return the fish.",
+      "hint": "Cat, empty plate, wants a fish refund"
+     }
+    ],
+    [
+     {
+      "b": "street",
+      "o": "🐶 40 90 46; 🥟 74 92 16; 👛 84 94 14",
+      "s": "小狗 穷 得 只 剩 一 个 饺子 。",
+      "e": "The dog is so poor that it only has one dumpling left.",
+      "hint": "So poor: just one dumpling left"
+     },
+     {
+      "b": "street",
+      "o": "🐶 48 86 42; 🎩 48 38 26; 🎵 16 48 18 -12; 🪙 28 94 14; 💰 76 94 26",
+      "s": "小狗 在 街 上 跳舞 挣 了 很多 钱 。",
+      "e": "The dog earned a lot of money dancing in the street.",
+      "hint": "Dancing in the street earned loads"
+     },
+     {
+      "b": "shop",
+      "o": "🐶 30 90 42; 👑 30 40 20; 🥟 72 74 26; 🥟 62 94 28; 🥟 86 94 28",
+      "s": "富有 的 小狗 开 了 一 家 饺子 店 。",
+      "e": "The wealthy dog opened a dumpling shop.",
+      "hint": "The now-wealthy dog opened a dumpling shop"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "便: the 就 that went to university",
+     "b": [
+      "一到家便睡 and 一到家就睡 mean the same thing. 便 lives in novels, essays and stories like ours. 就 lives in your mouth.",
+      "Text a friend 我马上便来 and you will sound like a swordsman from an old novel. Read 便, enjoy 便, but say 就."
+     ],
+     "ex": [
+      {
+       "s": "老人 说完 ， 便 走 了 。",
+       "e": "The old man finished speaking, then left. (Lovely in a story.)",
+       "ok": true
+      },
+      {
+       "s": "等 我 一下 ， 我 马上 就 来 。",
+       "e": "Hang on, I'll be right there.",
+       "ok": true
+      },
+      {
+       "s": "等 我 一下 ， 我 马上 便 来 ！",
+       "e": "Far too literary for a quick message to a friend. Use 就.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Where does 便 (“then”) feel most at home?",
+      "o": [
+       "In a novel",
+       "On the phone to Mum",
+       "Shouting for a taxi"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "有钱 is a wallet, 富有 is a soul",
+     "b": [
+      "For someone with a big house, people simply say 他很有钱. 富有 is written style, and it often describes things money cannot buy, like Grandma’s many friends.",
+      "富有 can also take an object, but an abstract one: 富有经验, 富有爱心. Not cash, and not cars."
+     ],
+     "ex": [
+      {
+       "s": "他们 家 很 有 钱 。",
+       "e": "Their family has a lot of money.",
+       "ok": true
+      },
+      {
+       "s": "她 是 一 位 富有 经验 的 老师 。",
+       "e": "She is a teacher rich in experience.",
+       "ok": true
+      },
+      {
+       "s": "他 富有 三 辆 汽车 。",
+       "e": "富有 does not count possessions. Say 他有三辆汽车.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Which can follow 富有?",
+      "o": [
+       "两套房子",
+       "五百块钱",
+       "经验"
+      ],
+      "a": 2
+     }
+    },
+    {
+     "t": "Who is allowed to call you 穷?",
+     "b": [
+      "You are! 我这个月穷死了 is a cheerful complaint that any friend will understand three days before payday.",
+      "Calling someone else 穷 to their face stings. People soften it: 他家条件不太好, “their circumstances aren’t great”. You will hear this constantly."
+     ],
+     "ex": [
+      {
+       "s": "我 这 个 月 穷 死 了 ！",
+       "e": "I'm so broke this month!",
+       "ok": true
+      },
+      {
+       "s": "他 家 的 条件 不 太 好 。",
+       "e": "His family is not very well off. (Tactful.)",
+       "ok": true
+      },
+      {
+       "s": "你 家 怎么 这么 穷 ？",
+       "e": "Grammatically fine, socially a disaster.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "How do you politely say that a classmate’s family is poor?",
+      "o": [
+       "他家真穷",
+       "他家条件不太好",
+       "他家穷死了"
+      ],
+      "a": 1
+     }
+    }
+   ],
+   "story": {
+    "en": "One Big Line",
+    "zh": "一行大字",
+    "b": "teahouse",
+    "o": "👵 24 90 40; 💳 50 74 22 -8; 😢 76 90 38",
+    "p": [
+     {
+      "s": "“ 不行 ， 那 是 您 看病 的 钱 ！ ” 晓雨 急 得 快要 哭 了 ， 把 银行卡 推 了 回去 。",
+      "e": "“No! That’s your money for the doctor!” Xiaoyu, close to tears, pushes the bank card back."
+     },
+     {
+      "s": "姥姥 又 推 过来 ， 晓雨 又 推 回去 。 王大爷 在 旁边 数 着 ： “ 七 次 ， 八 次 …… ”",
+      "e": "Grandma pushes it over again, and Xiaoyu pushes it back again. Uncle Wang counts beside them: “Seven, eight…”"
+     },
+     {
+      "s": "姥姥 笑 了 笑 ： “ 以前 更 穷 ， 一 天 只 挣 几 块 钱 ， 我们 不 是 也 过来 了 吗 ？ ”",
+      "e": "Grandma smiles. “We used to be poorer. We earned a few yuan a day, and we came through it, didn’t we?”"
+     },
+     {
+      "s": "她 看 着 墙 上 的 老 照片 说 ： “ 那时候 钱 不 多 ， 朋友 却 不 少 ， 心里 很 富有 。 ”",
+      "e": "Looking at the old photos on the wall, she says, “There wasn’t much money then, but there were plenty of friends. In our hearts we were rich.”"
+     },
+     {
+      "s": "晓雨 擦 干 眼泪 。 对 姥姥 来说 ， 茶馆 如同 自己 的 孩子 。",
+      "e": "Xiaoyu dries her tears. To Grandma, the teahouse is like her own child."
+     },
+     {
+      "s": "姥姥 为 这里 付出 了 那么 多 ， 茶馆 的 价值 不 能 只 用 钱 来 算 。",
+      "e": "Grandma has given so much to this place. The value of the teahouse can’t be measured in money alone."
+     },
+     {
+      "s": "可是 ， 四万 块 和 一 年 的 房租 之间 ， 差距 还是 那么 大 。",
+      "e": "And yet the gap between forty thousand yuan and a year’s rent is as big as ever."
+     },
+     {
+      "s": "晓雨 想 了 想 ， 便 拿 起 笔 ， 在 本子 上 写下 一 行 大 字 ： “ 能 省 的 都 省 ， 客人 要 多 一 倍 ！ ”",
+      "e": "Xiaoyu thinks for a moment, then picks up her pen and writes one big line in the notebook: “Save wherever we can. Double the customers!”"
+     },
+     {
+      "s": "王大爷 看 了 半天 ， 问 ： “ 我 早饭 的 鸡蛋 能 不 省 吗 ？ ”",
+      "e": "Uncle Wang studies it for ages, then asks, “Can we not save on my breakfast egg?”"
+     },
+     {
+      "s": "大家 都 笑 了 。 可是 ， 怎么 才 能 让 客人 多 一 倍 呢 ？",
+      "e": "Everyone laughs. But how on earth do you double the customers?"
+     }
+    ],
+    "qs": [
+     {
+      "q": "姥姥的钱本来是用来做什么的？",
+      "o": [
+       "看病",
+       "买照片",
+       "交学费"
+      ],
+      "a": 0
+     },
+     {
+      "q": "姥姥说以前的生活怎么样？",
+      "o": [
+       "钱很多，朋友很少",
+       "没有钱，也没有朋友",
+       "钱不多，朋友不少"
+      ],
+      "a": 2
+     },
+     {
+      "q": "晓雨在本子上写了什么？",
+      "o": [
+       "鸡蛋不能省",
+       "客人要多一倍",
+       "茶馆不开了"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "2a",
+   "en": "Grab That Suit",
+   "zh": "抢西装",
+   "icon": "👔",
+   "lead": {
+    "en": "The big sale starts at midnight. You need one suit for Monday's meeting, and so do nine hundred other people.",
+    "b": "shop",
+    "o": "🏃 14 92 30; 👔 50 70 34; 😤 50 96 26; 🏃 86 92 30 0 f"
+   },
+   "pics": [
+    [
+     {
+      "b": "office",
+      "o": "🕴️ 44 92 56; 💼 74 92 24",
+      "s": "老板 穿 着 一 套 黑 西装 去 开会 。",
+      "e": "The boss went to the meeting wearing a black suit.",
+      "hint": "Boss, black suit, off to a meeting"
+     },
+     {
+      "b": "office",
+      "o": "👔 34 84 46 10; 👀 34 48 18; 😱 78 92 40",
+      "s": "他 的 领带 怎么 会 动 呢 ？",
+      "e": "How come his tie is moving?",
+      "hint": "Why is his tie moving?!"
+     },
+     {
+      "b": "office",
+      "o": "😨 30 92 44; 🐍 62 90 40; 👔 87 92 22 15",
+      "s": "他 的 领带 其实 是 一 条 青 蛇 。",
+      "e": "His tie is actually a green snake.",
+      "hint": "His “tie” is really a green snake"
+     }
+    ],
+    [
+     {
+      "b": "shop",
+      "o": "🏃 20 92 36; 🏃‍♀️ 46 90 34; 🍉 80 92 36",
+      "s": "大批 客人 跑 来 抢 便宜 的 西瓜 。",
+      "e": "Crowds of customers came running to grab the cheap watermelons.",
+      "hint": "Crowds run to grab cheap watermelons"
+     },
+     {
+      "b": "street",
+      "o": "👵 30 90 44; 💪 54 72 18; 🍉 72 94 26; 🍉 90 94 24; 🍉 80 66 24",
+      "s": "奶奶 一个人 抢 到 了 二十 个 西瓜 。",
+      "e": "Granny managed to grab twenty watermelons all by herself.",
+      "hint": "Granny alone grabbed twenty!"
+     },
+     {
+      "b": "shop",
+      "o": "🧑‍💼 18 90 36; 🎁 42 92 20; 🍉 60 92 24; 👵 84 92 36; 💢 92 48 14",
+      "s": "没想到 商家 把 剩下 的 西瓜 全 白 送 了 。",
+      "e": "Who would have guessed: the seller gave all the remaining watermelons away for free.",
+      "hint": "Surprise: the seller gave the rest away"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "很红 yes, 很红色 no",
+     "b": [
+      "红 describes, so it can take 很: 脸很红. 红色 is a noun, the name of a colour, so 很红色 makes Chinese ears itch. The same goes for 黑 and 黑色, 灰 and 灰色.",
+      "One bonus: 红 also means popular. If a singer 很红, their face may be a perfectly normal colour."
+     ],
+     "ex": [
+      {
+       "s": "你 的 脸 怎么 这么 红 ？",
+       "e": "Why is your face so red?",
+       "ok": true
+      },
+      {
+       "s": "我 喜欢 红色 的 围巾 。",
+       "e": "I like red scarves.",
+       "ok": true
+      },
+      {
+       "s": "他 的 脸 很 红色 。",
+       "e": "红色 is a noun here. Say 他的脸很红.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "“这个歌手很红” means the singer is…",
+      "o": [
+       "embarrassed",
+       "wearing red",
+       "very popular"
+      ],
+      "a": 2
+     }
+    },
+    {
+     "t": "青: green, blue or black?",
+     "b": [
+      "Ancient Chinese let 青 cover a whole paintbox: 青菜 is green, 青天 is the blue sky, and 青 cloth can be nearly black. Poets were happy. Shoppers were confused.",
+      "Today 青 mostly lives inside fixed words such as 青菜, 青山 and 青年. For a car, a bag or a tie, say 绿色 or 蓝色."
+     ],
+     "ex": [
+      {
+       "s": "多 吃 点儿 青菜 。",
+       "e": "Eat more green vegetables.",
+       "ok": true
+      },
+      {
+       "s": "我 买 了 一 辆 绿色 的 汽车 。",
+       "e": "I bought a green car.",
+       "ok": true
+      },
+      {
+       "s": "我 买 了 一 辆 青 汽车 。",
+       "e": "Nobody will know which colour to picture. Use 绿色 or 蓝色.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Which is a natural everyday phrase?",
+      "o": [
+       "青菜",
+       "青手机",
+       "青汽车"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "八折 is not eighty per cent off",
+     "b": [
+      "The 折 number tells you what you pay, not what you save. 打八折: pay 80%. 打三折: pay 30%, so run. A smaller number means a happier you.",
+      "That is why people say 折扣很大, “a big discount”, when the 折 number is small. And 买一送一? Two for the price of one."
+     ],
+     "ex": [
+      {
+       "s": "这 双 鞋 打 七 折 。",
+       "e": "These shoes are 30% off.",
+       "ok": true
+      },
+      {
+       "s": "今天 折扣 很 大 。",
+       "e": "The discounts are big today.",
+       "ok": true
+      },
+      {
+       "s": "这 双 鞋 打 三十 折 。",
+       "e": "折 counts in tenths, so it goes no higher than nine and a bit.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "A 100-yuan scarf is 打六折. You pay:",
+      "o": [
+       "四十块",
+       "六十块",
+       "九十四块"
+      ],
+      "a": 1
+     }
+    }
+   ],
+   "story": {
+    "en": "Buy One, Get One Free",
+    "zh": "买一送一",
+    "b": "teahouse",
+    "o": "👨‍🍳 50 90 46; 🍵 24 92 22; 🍵 78 92 22; 👔 50 96 15",
+    "p": [
+     {
+      "s": "为了 吸引 客人 ， 晓雨 决定 搞 一 次 促销 ： 周六 喝 茶 ， 买 一 送 一 ！",
+      "e": "To attract customers, Xiaoyu decides to run a promotion: tea on Saturday, buy one, get one free!"
+     },
+     {
+      "s": "“ 折扣 这么 大 ， 我们 受得了 吗 ？ ” 陈浩 有点儿 担心 。 “ 先 试试 吧 。 ” 晓雨 说 。",
+      "e": "“Such a big discount… can we take it?” Chen Hao is a little worried. “Let’s just try it,” says Xiaoyu."
+     },
+     {
+      "s": "她 在 一 张 大 红 纸 上 写 ： “ 优惠 只有 一 天 ， 快 来 抢 ！ ”",
+      "e": "On a big sheet of red paper she writes: “One-day offer. Come and grab it!”"
+     },
+     {
+      "s": "王大爷 特别 重视 ， 找出 一 套 黑 西装 ， 还 打 了 一 条 紫 领带 。",
+      "e": "Uncle Wang takes it very seriously. He digs out a black suit and even puts on a purple tie."
+     },
+     {
+      "s": "“ 您 是 来 做饭 的 ， 还是 来 结婚 的 ？ ” 晓雨 笑 着 问 。",
+      "e": "“Are you here to cook or to get married?” laughs Xiaoyu."
+     },
+     {
+      "s": "周六 一早 ， 大批 客人 来 了 。 不 到 中午 ， 座位 就 被 抢 光 了 。",
+      "e": "First thing on Saturday, customers arrive in droves. Before noon, every seat has been snapped up."
+     },
+     {
+      "s": "“ 我 一个人 来 的 ， 你们 能 送 我 一 个 朋友 吗 ？ ” 一 位 客人 问 。",
+      "e": "“I came on my own. Can I get a friend free?” asks one customer."
+     },
+     {
+      "s": "王大爷 端 着 茶 跑 来 跑 去 ， 忙 得 脸 都 红 了 ， 领带 掉 进 了 汤 里 也 不 知道 。",
+      "e": "Uncle Wang runs back and forth with the tea, so busy that his face turns red and he doesn't notice his tie falling in the soup."
+     },
+     {
+      "s": "晚上 关 了 门 ， 大家 坐 在 一起 算账 ， 桌子 上 放 着 一 大 堆 小票 ， 看起来 真 让 人 高兴 。",
+      "e": "That evening, with the door closed, they all sit down to do the accounts. There is a great heap of receipts on the table, a truly cheering sight."
+     },
+     {
+      "s": "可是 算 着 算 着 ， 谁 也 不 说话 了 。",
+      "e": "But as they add things up, one by one they all fall silent."
+     }
+    ],
+    "qs": [
+     {
+      "q": "周六的促销是什么？",
+      "o": [
+       "喝茶买一送一",
+       "吃面不要钱",
+       "西装打折"
+      ],
+      "a": 0
+     },
+     {
+      "q": "王大爷的领带怎么了？",
+      "o": [
+       "被客人抢走了",
+       "送给陈浩了",
+       "掉进汤里了"
+      ],
+      "a": 2
+     },
+     {
+      "q": "算账的时候，大家怎么了？",
+      "o": [
+       "越来越高兴",
+       "慢慢不说话了",
+       "都睡着了"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "2b",
+   "en": "Fancy Wrapping",
+   "zh": "包装和品质",
+   "icon": "💐",
+   "lead": {
+    "en": "It is your grandmother's birthday and you have twenty yuan. The florist is wrapping one single rose in four layers of gold paper.",
+    "b": "shop",
+    "o": "🧑‍💼 22 90 40; 🌹 50 80 30; 🎀 50 92 20; 😅 80 92 36"
+   },
+   "pics": [
+    [
+     {
+      "b": "shop",
+      "o": "🐎 46 88 58; 💐 86 92 26; 🌷 12 92 20",
+      "s": "一 匹 马 走 进 了 花店 。",
+      "e": "A horse walked into a flower shop.",
+      "hint": "A horse walks into a florist’s…"
+     },
+     {
+      "b": "shop",
+      "o": "🐴 34 86 50; 💐 62 82 24 -20; 💐 84 94 24; 😱 86 56 24",
+      "s": "它 一 口 吃 掉 了 三 束 花 。",
+      "e": "It ate three bouquets in one mouthful.",
+      "hint": "One mouthful, three bouquets"
+     },
+     {
+      "b": "shop",
+      "o": "🐴 44 90 56; 🎀 50 40 32; 🎁 82 94 28",
+      "s": "老板 只好 把 马 包装 成 礼物 。",
+      "e": "The owner had no choice but to wrap the horse up as a gift.",
+      "hint": "Only option: gift-wrap the horse"
+     }
+    ],
+    [
+     {
+      "b": "shop",
+      "o": "🪨 50 86 40; 👑 50 44 22; ✨ 80 50 20; 🤵 16 92 32",
+      "s": "这 家 店 卖 一 种 高档 石头 。",
+      "e": "This shop sells a kind of high-end stone.",
+      "hint": "This shop sells luxury stones"
+     },
+     {
+      "b": "shop",
+      "o": "🤩 24 90 38; 🪨 52 90 26; 😍 80 90 38",
+      "s": "消费者 觉得 它 的 品质 非常 好 。",
+      "e": "Consumers think its quality is excellent.",
+      "hint": "Consumers think the quality is superb"
+     },
+     {
+      "b": "park",
+      "o": "🪨 28 92 32; 👑 28 60 18; 🪨 60 92 32; 🐶 88 92 26",
+      "s": "这 种 石头 和 路边 的 没有 差别 。",
+      "e": "This kind of stone is no different from the ones by the roadside.",
+      "hint": "No difference from roadside ones"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "A flower is 朵, a proposal is 束",
+     "b": [
+      "朵 is one bloom, and clouds are 朵 too: just look up. 束 is a tied bunch, the thing you hide behind your back at the airport.",
+      "根 is for long thin things: hairs, noodles, bananas. 支 is for pens, songs and teams. Think of the shape first, then the noun."
+     ],
+     "ex": [
+      {
+       "s": "他 送 了 我 一 束 花 。",
+       "e": "He gave me a bunch of flowers.",
+       "ok": true
+      },
+      {
+       "s": "天上 有 一 朵 白 云 。",
+       "e": "There is a white cloud in the sky.",
+       "ok": true
+      },
+      {
+       "s": "我 头上 有 一 朵 白 头发 。",
+       "e": "A blossom of hair! Use 根.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "You found one long hair in your noodles. It is:",
+      "o": [
+       "一朵头发",
+       "一根头发",
+       "一束头发"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "Can a person have good 质量?",
+     "b": [
+      "For goods, everyday speech uses 质量: 这双鞋质量不错. 品质 sounds classier, so adverts love it: 高品质生活!",
+      "For people, 品质 means moral character: honest, kind, brave. 质量 never does. Tell your friend 你质量很好 and they will check themselves for a label."
+     ],
+     "ex": [
+      {
+       "s": "这 双 鞋 质量 不错 。",
+       "e": "These shoes are good quality.",
+       "ok": true
+      },
+      {
+       "s": "诚实 是 一 种 很 好 的 品质 。",
+       "e": "Honesty is a very good quality.",
+       "ok": true
+      },
+      {
+       "s": "我 朋友 的 质量 很 好 。",
+       "e": "Friends are not shoes. Say 人很好 or 品质很好.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Your friend is honest. She has good…",
+      "o": [
+       "质量",
+       "产品",
+       "品质"
+      ],
+      "a": 2
+     }
+    },
+    {
+     "t": "最低消费: the sign you should read",
+     "b": [
+      "消费 is spending as the economy sees it. A sign reading 最低消费一百元 means each table or person must spend at least 100 yuan. Read it before you sit down with one tea.",
+      "Among friends, just say 花: 我花了五十块. And time is always 花, never 消费."
+     ],
+     "ex": [
+      {
+       "s": "这儿 最低 消费 是 多少 ？",
+       "e": "What's the minimum spend here?",
+       "ok": true
+      },
+      {
+       "s": "我 花 了 三 个 小时 做饭 。",
+       "e": "I spent three hours cooking.",
+       "ok": true
+      },
+      {
+       "s": "我 消费 了 三 个 小时 做饭 。",
+       "e": "消费 is for money and goods, not hours. Use 花.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Complete: 我____了两个小时等你。",
+      "o": [
+       "花",
+       "消费",
+       "付出"
+      ],
+      "a": 0
+     }
+    }
+   ],
+   "story": {
+    "en": "Little Packets of Tea",
+    "zh": "小包茶叶",
+    "b": "teahouse",
+    "o": "👵 22 90 38; 🍵 46 92 18; 🌸 60 92 14; 🕴️ 80 88 48",
+    "p": [
+     {
+      "s": "“ 客人 总数 是 平时 的 三 倍 ， 挣 的 钱 却 更 少 。 ” 晓雨 小声 说 。",
+      "e": "“Three times the usual number of customers, and we’ve earned less,” says Xiaoyu quietly."
+     },
+     {
+      "s": "“ 难道 我们 白 忙 了 一 天 ？ ” 王大爷 问 。 他 的 领带 上 还有 一 根 面条 。",
+      "e": "“So we worked all day for nothing?” asks Uncle Wang. There is still a noodle on his tie."
+     },
+     {
+      "s": "姥姥 慢慢 地 说 ： “ 为了 优惠 来 的 客人 ， 优惠 没 了 就 走 。 茶 的 品质 好 ， 他们 才 会 再 来 。 ”",
+      "e": "Grandma says slowly, “Customers who come for a discount leave when the discount does. If the tea is good, then they’ll come back.”"
+     },
+     {
+      "s": "第二 天 ， 晓雨 把 优质 的 茶叶 分成 小 份 ， 自己 设计 包装 ， 每 份 售价 十五 块 。",
+      "e": "The next day, Xiaoyu divides some high-quality tea into small portions and designs the packaging herself. Each one sells for fifteen yuan."
+     },
+     {
+      "s": "她 在 纸 包 上 画 了 一 朵 小 花 。 王大爷 也 画 了 一 朵 ， 大家 都 以为 是 鸡蛋 。",
+      "e": "She draws a little flower on the paper packet. Uncle Wang draws one too. Everybody thinks it’s an egg."
+     },
+     {
+      "s": "“ 每 份 的 重量 要 一样 ！ ” 陈浩 比 医生 还 认真 。",
+      "e": "“Every portion has to weigh the same!” Chen Hao is more careful than a doctor."
+     },
+     {
+      "s": "一 周 后 ， 小 包 茶叶 全 卖 完 了 。 “ 下 一 批 什么 时候 有 ？ ” 一 位 老 顾客 着急 地 问 。",
+      "e": "A week later the little packets have all sold out. “When’s the next batch?” asks a regular anxiously."
+     },
+     {
+      "s": "晓雨 笑 了 。 原来 ， 好 产品 自己 会 说话 。",
+      "e": "Xiaoyu smiles. So a good product speaks for itself."
+     },
+     {
+      "s": "可是 她 没 注意 到 ， 窗边 坐 着 一 位 穿 灰色 西装 的 客人 ， 正在 认真 地 数 店 里 有 多少 张 桌子 。",
+      "e": "But she hasn’t noticed the customer in a gray suit sitting by the window, carefully counting how many tables there are in the shop."
+     }
+    ],
+    "qs": [
+     {
+      "q": "促销那天，客人多了，钱怎么样？",
+      "o": [
+       "挣得更多",
+       "跟平时一样",
+       "挣得更少"
+      ],
+      "a": 2
+     },
+     {
+      "q": "姥姥觉得客人为什么会再来？",
+      "o": [
+       "因为茶好",
+       "因为有优惠",
+       "因为包装便宜"
+      ],
+      "a": 0
+     },
+     {
+      "q": "穿灰色西装的客人在做什么？",
+      "o": [
+       "在画花",
+       "在数桌子",
+       "在买茶叶"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "3a",
+   "en": "Big Numbers",
+   "zh": "看懂数字",
+   "icon": "📊",
+   "lead": {
+    "en": "Your lemonade stand has sold eleven cups, nine of them to your mother. A man from a very large company would now like to see your data.",
+    "b": "street",
+    "o": "🍋 14 94 22; 🥤 58 94 22; 😅 36 88 38; 🕴️ 80 90 46"
+   },
+   "pics": [
+    [
+     {
+      "b": "shop",
+      "o": "😺 28 90 42; 🐟 56 92 24; 📈 76 58 40",
+      "s": "这 家 鱼 店 的 销量 非常 高 。",
+      "e": "This fish shop's sales are very high.",
+      "hint": "Fish shop: sales are very high"
+     },
+     {
+      "b": "shop",
+      "o": "😿 32 90 44; 👛 60 92 20; 📉 78 60 38",
+      "s": "可是 老板 一点儿 利润 也 没有 。",
+      "e": "But the owner hasn't made any profit at all.",
+      "hint": "But the owner: no profit at all"
+     },
+     {
+      "b": "shop",
+      "o": "😽 36 88 52; 🐟 74 94 28; 🦴 88 76 18 20; 🦴 72 64 18 -20",
+      "s": "老板 自己 吃 的 鱼 占 了 一半 。",
+      "e": "The fish the owner ate himself made up half.",
+      "hint": "Half the fish? The boss ate it"
+     }
+    ],
+    [
+     {
+      "b": "street",
+      "o": "🐷 44 90 46; 🎩 44 42 28; 💰 78 92 30",
+      "s": "据说 这 位 商人 特别 有 钱 。",
+      "e": "They say this businessman is extremely rich.",
+      "hint": "Rumour has it: this businessman is loaded"
+     },
+     {
+      "b": "street",
+      "o": "🐷 24 90 38; 💸 50 56 22 10; 💰 56 92 22; 🏗️ 80 88 40",
+      "s": "他 把 所有 资金 都 投 进 了 总部 。",
+      "e": "He put all his funds into the headquarters.",
+      "hint": "All his funds went into the HQ"
+     },
+     {
+      "b": "street",
+      "o": "🎩 28 90 38; 🏢 58 92 20; 🐷 84 90 32; 💦 90 48 14",
+      "s": "没想到 总部 只有 一 顶 帽子 那么 大 。",
+      "e": "Unexpectedly, the headquarters was only as big as a hat.",
+      "hint": "Surprise! HQ is only hat-sized"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "Why can’t I 据说?",
+     "b": [
+      "我听说 is fine: I heard. But 我据说 is impossible, because 据说 already means “it is said”, with nobody in charge of the gossip. Drop the person and start with 据说.",
+      "If you know who said it, put them in the middle: 据他说, 据天气预报说. Neat, isn’t it?"
+     ],
+     "ex": [
+      {
+       "s": "据说 那 家 茶馆 要 卖 了 。",
+       "e": "Apparently that teahouse is being sold.",
+       "ok": true
+      },
+      {
+       "s": "我 听说 那 家 茶馆 要 卖 了 。",
+       "e": "I heard that teahouse is being sold.",
+       "ok": true
+      },
+      {
+       "s": "我 据说 那 家 茶馆 要 卖 了 。",
+       "e": "据说 never takes a person as its subject.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Your neighbour Mr Li told you. Which is right?",
+      "o": [
+       "李叔叔据说……",
+       "据李叔叔说……",
+       "我据说……"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "Don’t say hello to a 商人",
+     "b": [
+      "商人 is a description, not a title. Nobody says 商人您好! For a boss, take the surname plus 总, from 总经理: 赵总, 李总. Yes, even if the company has three people.",
+      "In old China, merchants officially ranked below scholars, farmers and craftsmen. Today many people modestly say 我是做生意的, “I do a bit of business”."
+     ],
+     "ex": [
+      {
+       "s": "赵总 ， 您好 ！",
+       "e": "Hello, Mr Zhao! (To a boss.)",
+       "ok": true
+      },
+      {
+       "s": "我 爸爸 是 做 生意 的 。",
+       "e": "My dad is in business.",
+       "ok": true
+      },
+      {
+       "s": "商人 ， 您好 ！",
+       "e": "Like greeting someone with “Hello, merchant!”",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Your client Ms Li runs a company. You call her:",
+      "o": [
+       "李总",
+       "李商人",
+       "商人李"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "There is no such thing as a 大型 apple",
+     "b": [
+      "大型 means large-scale, so it suits things with organisation: 大型超市, 大型比赛, 大型公司. An apple, however enormous, is just 大.",
+      "大型 goes straight before its noun and needs no 很. The same is true of its little brother, 小型. A 很大型 supermarket is simply 很大."
+     ],
+     "ex": [
+      {
+       "s": "那儿 有 一 家 大型 超市 。",
+       "e": "There is a large supermarket over there.",
+       "ok": true
+      },
+      {
+       "s": "这 个 苹果 真 大 ！",
+       "e": "This apple is huge!",
+       "ok": true
+      },
+      {
+       "s": "我 要 一 个 大型 苹果 。",
+       "e": "Sounds as if the apple has departments. Use 大.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Which one can be 大型?",
+      "o": [
+       "一只猫",
+       "一碗面",
+       "一场比赛"
+      ],
+      "a": 2
+     }
+    }
+   ],
+   "story": {
+    "en": "The Man in the Gray Suit",
+    "zh": "穿灰色西装的客人",
+    "b": "teahouse",
+    "o": "🕴️ 26 88 44; 🍵 52 92 18; 😟 78 90 38; 🥄 58 60 16 30",
+    "p": [
+     {
+      "s": "穿 灰色 西装 的 客人 又 来 了 。 他 姓 赵 ， 是 一 位 商人 ， 大家 都 叫 他 赵总 。",
+      "e": "The customer in the gray suit is back. His surname is Zhao, he is a businessman, and everyone calls him Zhao zong."
+     },
+     {
+      "s": "“ 据说 他 开 了 好几 家 大型 商场 。 ” 陈浩 小声 说 。 王大爷 听了 ， 马上 把 桌子 擦 了 三 遍 。",
+      "e": "“They say he owns several big shopping centres,” whispers Chen Hao. At this, Uncle Wang immediately wipes the table three times."
+     },
+     {
+      "s": "赵总 说话 很 客气 ： “ 林女士 ， 我 看过 一些 数据 。 茶叶 的 销量 很 好 ， 恭喜 你们 。 ”",
+      "e": "Mr Zhao is very polite. “Ms Lin, I’ve seen some figures. Your tea is selling very well. Congratulations.”"
+     },
+     {
+      "s": "晓雨 刚 想 笑 ， 他 又 说 ： “ 可是 总体 来说 ， 情况 不 太 好 。 ”",
+      "e": "Xiaoyu is just about to smile when he adds, “But on the whole, things aren’t looking so good.”"
+     },
+     {
+      "s": "“ 你们 的 房租 占 了 成本 的 将近 一半 ， 利润 却 很 小 。 这样 下去 ， 还 能 开 多久 ？ ”",
+      "e": "“Rent makes up nearly half your costs, yet your profit is tiny. If this goes on, how long can you stay open?”"
+     },
+     {
+      "s": "晓雨 心里 一 紧 ： “ 您 到底 想 说 什么 ？ ”",
+      "e": "Xiaoyu’s heart tightens. “What exactly are you trying to say?”"
+     },
+     {
+      "s": "赵总 放下 茶杯 ， 看 了 看 墙 上 的 老 照片 ， 又 看 了 看 那些 旧 椅子 。",
+      "e": "Mr Zhao puts down his cup. He looks at the old photos on the wall, then at the old chairs."
+     },
+     {
+      "s": "“ 我 想 买下 茶馆 ， 名字 和 老 家具 也 都 要 。 两百万 ， 您 看 怎么样 ？ ”",
+      "e": "“I’d like to buy the teahouse, along with its name and the old furniture. Two million. What do you think?”"
+     },
+     {
+      "s": "屋子 里 一下子 安静 了 。 王大爷 手 里 的 勺子 掉 在 了 地上 。",
+      "e": "The room falls silent. The spoon in Uncle Wang’s hand drops to the floor."
+     }
+    ],
+    "qs": [
+     {
+      "q": "赵总是做什么的？",
+      "o": [
+       "医生",
+       "房东",
+       "商人"
+      ],
+      "a": 2
+     },
+     {
+      "q": "茶馆的问题是什么？",
+      "o": [
+       "房租太高",
+       "茶不好喝",
+       "椅子太少"
+      ],
+      "a": 0
+     },
+     {
+      "q": "赵总想做什么？",
+      "o": [
+       "在这儿工作",
+       "买下茶馆",
+       "买几张照片"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "3b",
+   "en": "No Deal",
+   "zh": "买卖不成",
+   "icon": "💼",
+   "lead": {
+    "en": "A stranger wants to buy your grandmother's sofa for two million yuan. Your grandmother is still sitting on it.",
+    "b": "room",
+    "o": "🛋️ 38 90 60; 👵 38 80 30; 🕴️ 84 90 40; 💰 68 94 18"
+   },
+   "pics": [
+    [
+     {
+      "b": "mountain",
+      "o": "🐯 26 90 44; 💼 51 92 20; 🐑 78 90 42",
+      "s": "老虎 想 同 小羊 谈 一 笔 交易 。",
+      "e": "The tiger wants to discuss a deal with the sheep.",
+      "hint": "Tiger wants a deal with the sheep"
+     },
+     {
+      "b": "mountain",
+      "o": "🐑 24 90 40; 💨 50 62 24; 📦 58 94 26; 📦 82 94 26; 📦 70 62 26",
+      "s": "小羊 向 他 出售 了 十 箱 空气 。",
+      "e": "The sheep sold him ten boxes of air.",
+      "hint": "Sheep sold him ten boxes of air"
+     },
+     {
+      "b": "mountain",
+      "o": "🐯 32 88 46; 🩳 32 96 22; 🐑 78 90 38; 🕶️ 74 62 18; 💰 58 95 16",
+      "s": "老虎 亏 得 只 剩 一 条 裤子 。",
+      "e": "The tiger lost so much that he only has a pair of trousers left.",
+      "hint": "Lost everything except one pair of trousers"
+     }
+    ],
+    [
+     {
+      "b": "park",
+      "o": "🐇 32 90 46; 💨 10 86 18; 🏆 84 88 28",
+      "s": "兔子 的 优势 是 跑 得 快 。",
+      "e": "The rabbit's advantage is that it runs fast.",
+      "hint": "The rabbit’s advantage: running fast"
+     },
+     {
+      "b": "park",
+      "o": "✈️ 60 62 48; 🐷 50 42 20; 🐇 22 94 28",
+      "s": "小猪 利用 飞机 飞 到 了 前面 。",
+      "e": "The pig used a plane to fly into the lead.",
+      "hint": "Pig used a plane to get ahead"
+     },
+     {
+      "b": "park",
+      "o": "🐰 36 90 46; 💢 60 42 18; 🏆 84 92 22; 🐷 84 62 24",
+      "s": "兔子 气 得 退出 了 比赛 。",
+      "e": "The rabbit was so angry that it pulled out of the race.",
+      "hint": "Rabbit so angry it quit the race"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "你有对象吗? is not about furniture",
+     "b": [
+      "A 对象 is the person or group that something is aimed at: 服务对象, 研究对象. In everyday life, it is also your boyfriend or girlfriend. The word says nothing about gender.",
+      "So when an auntie asks 有对象了吗, she wants gossip, not a target. Physical objects, though, are 东西 or 物品."
+     ],
+     "ex": [
+      {
+       "s": "你 有 对象 了 吗 ？",
+       "e": "Are you seeing anyone?",
+       "ok": true
+      },
+      {
+       "s": "我们 的 服务 对象 是 老人 。",
+       "e": "The people we serve are the elderly.",
+       "ok": true
+      },
+      {
+       "s": "桌子 上 有 三 个 对象 。",
+       "e": "Three sweethearts on a table? For things, use 东西.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "“她在找对象” most likely means she is…",
+      "o": [
+       "looking for her keys",
+       "looking for a partner",
+       "looking for a warehouse"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "买卖 is a shop, 交易 is a handshake",
+     "b": [
+      "买卖 is homely: 做小买卖 is running a little stall or shop. 交易 is one deal, and it sounds like contracts and lawyers. Mr Zhao says 交易. Uncle Wang would say 买卖.",
+      "交易 can also sound cold. Tell someone 爱情不是交易 when they start listing their salary on a first date."
+     ],
+     "ex": [
+      {
+       "s": "他 在 楼下 做 小 买卖 。",
+       "e": "He runs a small business downstairs.",
+       "ok": true
+      },
+      {
+       "s": "爱情 不 是 交易 。",
+       "e": "Love is not a transaction.",
+       "ok": true
+      },
+      {
+       "s": "我 去 超市 交易 一 瓶 水 。",
+       "e": "Too grand for a bottle of water. Just use 买.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Which sounds the most formal?",
+      "o": [
+       "买东西",
+       "做买卖",
+       "达成交易"
+      ],
+      "a": 2
+     }
+    },
+    {
+     "t": "Lost the deal? Keep the friend",
+     "b": [
+      "Mr Zhao’s line comes from a famous saying: 买卖不成仁义在, “the deal may fail, but goodwill remains”. After a no, both sides can still drink their tea.",
+      "And a soft no often sounds like 我们再考虑考虑. It leaves the door open and everyone keeps face. Do not wait too long by the phone."
+     ],
+     "ex": [
+      {
+       "s": "谢谢 您 ， 我们 再 考虑 考虑 。",
+       "e": "Thank you, we’ll think it over. (Often a gentle no.)",
+       "ok": true
+      },
+      {
+       "s": "买卖 不 成 ， 还 可以 做 朋友 。",
+       "e": "Even without a deal, we can still be friends.",
+       "ok": true
+      },
+      {
+       "s": "不 卖 ， 你 快 走 ！",
+       "e": "Clear, but far too rude for a polite offer.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "“我们再考虑考虑” in business is often…",
+      "o": [
+       "a gentle no",
+       "a big yes",
+       "an insult"
+      ],
+      "a": 0
+     }
+    }
+   ],
+   "story": {
+    "en": "The Card Under the Cup",
+    "zh": "杯子下面的名片",
+    "b": "teahouse",
+    "o": "👵 24 90 42; 🍵 52 92 24; 📇 66 95 14; 🕴️ 84 88 36",
+    "p": [
+     {
+      "s": "王大爷 捡 起 勺子 ， 手 一 动 ， 勺子 又 掉 了 。",
+      "e": "Uncle Wang picks up the spoon. His hand shakes, and down it goes again."
+     },
+     {
+      "s": "“ 我们 公司 有 资金 ， 可以 把 这里 变成 大型 茶馆 。 ” 赵总 接着 说 ， “ 这 笔 交易 对 大家 都 好 。 ”",
+      "e": "“Our company has the funds. We could turn this into a large teahouse,” Mr Zhao goes on. “This deal is good for everyone.”"
+     },
+     {
+      "s": "姥姥 不 着急 ， 先 给 他 倒 了 一 杯 茶 。 茶馆 亏 过 钱 ， 也 存在 不少 问题 ， 可 她 从来 没 想过 出售 。",
+      "e": "Grandma is in no hurry. First she pours him a cup of tea. The teahouse has lost money and has plenty of problems, but she has never thought of selling it."
+     },
+     {
+      "s": "“ 这里 的 客人 ， 有 我 的 老 朋友 ， 也 有 邻居 的 孩子 。 他们 ， 你 也 能 买走 吗 ？ ”",
+      "e": "“Some of the customers here are my old friends, and some are the neighbours’ children. Can you buy them too?”"
+     },
+     {
+      "s": "“ 也 包括 我 ！ ” 王大爷 在 后面 喊 ， “ 我 很 贵 的 ！ ”",
+      "e": "“That includes me!” shouts Uncle Wang from behind. “And I’m expensive!”"
+     },
+     {
+      "s": "赵总 没 生气 ， 反而 笑 了 ： “ 这 才 是 你们 最 大 的 优势 。 ”",
+      "e": "Far from being angry, Mr Zhao laughs. “Now that is your greatest strength.”"
+     },
+     {
+      "s": "他 喝完 茶 ， 站 起来 说 ： “ 买卖 不 成 ， 我们 还 可以 做 朋友 。 ”",
+      "e": "He finishes his tea and stands up. “Even without a deal, we can still be friends.”"
+     },
+     {
+      "s": "他 客气 地 同 每 个 人 说 了 再见 。 晓雨 终于 放心 了 ， 开始 收拾 桌子 。",
+      "e": "He politely says goodbye to everyone. Relieved at last, Xiaoyu starts clearing the table."
+     },
+     {
+      "s": "这时 ， 她 发现 杯子 下面 有 一 张 名片 ， 后面 写 着 ： “ 价格 还 可以 谈 。 ”",
+      "e": "Then she finds a business card under the cup. On the back it says: “The price is negotiable.”"
+     }
+    ],
+    "qs": [
+     {
+      "q": "姥姥给赵总倒了什么？",
+      "o": [
+       "一碗汤",
+       "一杯茶",
+       "一杯酒"
+      ],
+      "a": 1
+     },
+     {
+      "q": "赵总觉得茶馆最大的优势是什么？",
+      "o": [
+       "老家具",
+       "便宜的房租",
+       "这里的人"
+      ],
+      "a": 2
+     },
+     {
+      "q": "名片后面写着什么？",
+      "o": [
+       "价格还可以谈",
+       "我们不买了",
+       "茶很好喝"
+      ],
+      "a": 0
+     }
+    ]
+   }
+  }
+ ]
+}

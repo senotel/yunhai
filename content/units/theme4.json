@@ -1,0 +1,1391 @@
+{
+ "theme": 4,
+ "units": [
+  {
+   "id": "1a",
+   "en": "School Reports, Sleepless Nights",
+   "zh": "个性与失眠",
+   "icon": "🛏️",
+   "lead": {
+    "en": "Your son's teacher wants to see you tomorrow. You have been awake since two, rehearsing a speech called “He Is Never Like This at Home”.",
+    "b": "night",
+    "o": "🛏️ 60 92 56; 😳 34 80 32; 🕑 82 48 22"
+   },
+   "pics": [
+    [
+     {
+      "b": "school",
+      "o": "👩‍🏫 24 90 40; 🐵 70 88 36; 🖍️ 48 94 16 20; ✈️ 86 44 16",
+      "s": "老师 说 这 只 猴子 很 调皮 。",
+      "e": "The teacher says this monkey is very naughty.",
+      "hint": "Teacher's opinion of this naughty monkey"
+     },
+     {
+      "b": "school",
+      "o": "🐵 36 88 44; 🍌 66 84 28; 📚 84 92 26",
+      "s": "它 的 长处 是 上课 吃 香蕉 。",
+      "e": "Its strong point is eating bananas in class.",
+      "hint": "Its great strength: bananas in class"
+     },
+     {
+      "b": "office",
+      "o": "🐵 48 90 46; 🎓 48 44 34; 🍌 80 92 20; 📜 18 90 22",
+      "s": "没想到 它 变成 了 能干 的 校长 。",
+      "e": "Who would have thought it would become a capable headteacher!",
+      "hint": "Surprise! Now a capable headteacher"
+     }
+    ],
+    [
+     {
+      "b": "night",
+      "o": "🛏️ 34 92 52; 😳 22 74 26; 🐑 74 90 32; 🐑 90 78 20",
+      "s": "失眠 的 小王 开始 数 羊 。",
+      "e": "Unable to sleep, Xiao Wang started counting sheep.",
+      "hint": "Sleepless Xiao Wang tries counting…"
+     },
+     {
+      "b": "night",
+      "o": "🪩 50 38 24; 🐑 26 90 36; 🐑 56 82 28; 😩 86 90 26",
+      "s": "羊 比 他 还 精神 。",
+      "e": "The sheep are even livelier than he is.",
+      "hint": "The sheep: more awake than him"
+     },
+     {
+      "b": "night",
+      "o": "🛏️ 60 92 58; 🐑 48 72 30; 💤 74 46 20; 😭 14 92 26",
+      "s": "忙碌 一 晚上 的 羊 先 睡着 了 。",
+      "e": "After a busy night, the sheep fell asleep first.",
+      "hint": "Busy all night, sheep sleep first"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "Is 很有个性 a compliment?",
+     "b": [
+      "性格 is simply someone's nature: kind, quiet, quick-tempered. 个性 is what makes them unlike everyone else. So 他很有个性 says a person has real character, and usually it is praise.",
+      "Usually. It is also what kind people say when they don't know what else to say. If you show off your new green hair and hear “很有个性”, enjoy it, but don't look too closely."
+     ],
+     "ex": [
+      {
+       "s": "她 性格 很 好 ， 大家 都 喜欢 她 。",
+       "e": "She has a lovely nature; everyone likes her.",
+       "ok": true
+      },
+      {
+       "s": "你 的 新 发型 真 有 个性 ！",
+       "e": "Your new hairstyle certainly has character!",
+       "ok": true
+      }
+     ],
+     "q": {
+      "q": "Someone is calm and kind by nature. You say:",
+      "o": [
+       "她个性很多。",
+       "她性格很好。",
+       "她很独立。"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "你真精神! Praise from an auntie",
+     "b": [
+      "With a light second syllable, 精神 (jīngshen) means lively, bright, smart-looking. Wear a good jacket, stand up straight, and someone will say 真精神！ With a full second tone, jīngshén, it is the mind or spirit.",
+      "Be careful there. 精神有问题 says someone is mentally ill, and as a joke it is unkind. If a friend just looks sleepy, say 你今天没精神."
+     ],
+     "ex": [
+      {
+       "s": "你 穿 这 件 衣服 真 精神 ！",
+       "e": "You look really smart in that!",
+       "ok": true
+      },
+      {
+       "s": "喝 了 一 杯 咖啡 ， 我 精神 多 了 。",
+       "e": "After a cup of coffee I'm much more awake.",
+       "ok": true
+      }
+     ],
+     "q": {
+      "q": "Your friend looks sleepy today. You can say:",
+      "o": [
+       "你怎么没精神？",
+       "你精神有问题！",
+       "你真精神！"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "Never ask your boss “你很闲吗？”",
+     "b": [
+      "To find out if someone is free, ask 有空吗. 闲 describes having nothing to do, so “你很闲吗？” sounds like “haven't you got any work?”. Said about yourself, 闲 is fine: 我最近挺闲的.",
+      "Its opposite, 忙碌, belongs in writing: 忙碌的一天, 忙碌的生活. On the phone you are just 忙. Tell a friend you are 忙碌 and they'll wonder who is reading you the script."
+     ],
+     "ex": [
+      {
+       "s": "你 周末 有空 吗 ？ 一起 吃 饭 吧 。",
+       "e": "Are you free at the weekend? Let's have a meal.",
+       "ok": true
+      },
+      {
+       "s": "忙碌 的 一 天 终于 结束 了 。",
+       "e": "The busy day was finally over.",
+       "ok": true
+      },
+      {
+       "s": "喂 ， 我 现在 很 忙碌 ， 一会儿 打 给 你 。",
+       "e": "Too bookish for a phone call: just say 很忙.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "你想请老师帮忙，先问：",
+      "o": [
+       "您很闲吗？",
+       "您忙碌吗？",
+       "您有空吗？"
+      ],
+      "a": 2
+     }
+    }
+   ],
+   "story": {
+    "en": "The Quarrel, Part 1",
+    "zh": "争吵（上）",
+    "b": "teahouse",
+    "o": "😟 28 88 40; 💻 66 90 38; 📉 66 56 22; 🐈 92 94 18",
+    "p": [
+     {
+      "s": "热闹 了 一 个 月 以后 ， 客人 又 慢慢 少 了 。 忙碌 的 茶馆 一下子 闲 了 下来 ， 连 王大爷 都 有 时间 跟 墙 说话 了 。",
+      "e": "After a lively month, customers slowly dwindled again. The busy teahouse was suddenly so idle that even Uncle Wang had time to chat to the wall."
+     },
+     {
+      "s": "最 闲 的 那 天 下午 ， 只 来 了 一 只 猫 。 它 看 了 看 菜单 ， 又 走 了 。",
+      "e": "On the quietest afternoon, the only visitor was a cat. It looked at the menu and left again."
+     },
+     {
+      "s": "晓雨 开始 失眠 ， 脸色 越来越 差 。 半夜 三 点 ， 她 还 在 数 茶馆 里 有 多少 个 杯子 。",
+      "e": "Xiaoyu began to lose sleep, and she looked worse and worse. At three in the morning she was still counting how many cups the teahouse had."
+     },
+     {
+      "s": "王大爷 看 她 没 精神 ， 端来 一 碗 面 ： “ 你 这么 能干 ， 又 这么 勤奋 ， 怕 什么 ？ ”",
+      "e": "Seeing how drained she was, Uncle Wang brought her a bowl of noodles. “You're so capable and so hard-working. What is there to be afraid of?”"
+     },
+     {
+      "s": "“ 我 的 短处 就是 想 得 太 多 。 ” 晓雨 笑 了 笑 ， 可是 面 一 口 也 没 吃 。",
+      "e": "“My weak point is that I think too much.” Xiaoyu gave a little smile, but she didn't eat a single mouthful."
+     },
+     {
+      "s": "“ 做 生意 有 好 有 坏 ， 别 那么 消极 。 ” 王大爷 说 ， “ 情绪 不 好 ， 茶 也 会 变 苦 。 ”",
+      "e": "“Business has its good days and its bad days. Don't be so negative,” said Uncle Wang. “If you're in a bad mood, even the tea turns bitter.”"
+     },
+     {
+      "s": "一 天 晚上 ， 陈浩 拿 着 电脑 来 找 她 。 平时 他 一 进门 就 开玩笑 ， 今天 却 没有 。",
+      "e": "One evening, Chen Hao came to see her with his laptop. He usually started joking the moment he walked in, but not today."
+     },
+     {
+      "s": "他 打开 电脑 ， 上面 全 是 红色 的 数字 。 晓雨 的 心 跳 得 很 快 ， 谁 都 没有 说话 。",
+      "e": "He opened the laptop. The screen was full of red numbers. Xiaoyu's heart beat fast, and neither of them spoke."
+     },
+     {
+      "s": "“ 我 算 过 了 ， ” 他 说 ， “ 这样 下去 ， 茶馆 最多 还 能 开 半年 。 ”",
+      "e": "“I've done the sums,” he said. “If things go on like this, the teahouse can stay open for six months at most.”"
+     }
+    ],
+    "qs": [
+     {
+      "q": "晓雨半夜三点在做什么？",
+      "o": [
+       "吃面",
+       "看电脑",
+       "数杯子"
+      ],
+      "a": 2
+     },
+     {
+      "q": "晓雨觉得自己的短处是什么？",
+      "o": [
+       "想得太多",
+       "不够勤奋",
+       "不会做面"
+      ],
+      "a": 0
+     },
+     {
+      "q": "陈浩带来了什么消息？",
+      "o": [
+       "客人越来越多",
+       "茶馆可能开不了多久",
+       "他要去上海工作"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "1b",
+   "en": "Arguments and Driving Lessons",
+   "zh": "吵架与学车",
+   "icon": "🚗",
+   "lead": {
+    "en": "You are one hour late for dinner, your excuse is terrible, and tomorrow the person you kept waiting is teaching you to drive.",
+    "b": "street",
+    "o": "😠 26 88 40; ⌚ 50 92 18; 😅 76 88 36; 💐 94 92 18"
+   },
+   "pics": [
+    [
+     {
+      "b": "room",
+      "o": "👨 26 90 38; 📱 48 80 18; 😿 74 90 34; 🥣 92 95 16",
+      "s": "主人 忽视 了 饿 着 肚子 的 猫 。",
+      "e": "The owner overlooked the hungry cat.",
+      "hint": "Owner on phone, hungry cat overlooked"
+     },
+     {
+      "b": "office",
+      "o": "💻 50 94 60; 🐈 50 74 38",
+      "s": "它 沉默 地 坐 在 电脑 上 。",
+      "e": "It sat silently on the computer.",
+      "hint": "Cat's silent protest: where it sits"
+     },
+     {
+      "b": "office",
+      "o": "😡 78 60 26; ☎️ 82 92 24; 😼 30 76 42; 💻 34 97 34",
+      "s": "老板 打 电话 催 猫 交 报告 。",
+      "e": "The boss rang to press the cat to hand in its report.",
+      "hint": "Boss calls, chasing the cat's report"
+     }
+    ],
+    [
+     {
+      "b": "street",
+      "o": "🚗 50 92 54; 👵 48 62 22",
+      "s": "奶奶 开车 一直 非常 谨慎 。",
+      "e": "Granny has always been a very cautious driver.",
+      "hint": "Granny's driving style, always"
+     },
+     {
+      "b": "street",
+      "o": "🚗 26 92 46; 👵 24 66 20; 🐓 78 92 40; 💨 58 90 12",
+      "s": "一 只 鸡 急忙 跑 到 她 前面 。",
+      "e": "A chicken hurriedly ran in front of her.",
+      "hint": "Chicken in a hurry overtakes her"
+     },
+     {
+      "b": "mountain",
+      "o": "🛩️ 60 72 48; 👵 59 50 18; 🐓 18 94 26",
+      "s": "奶奶 熟练 地 开 起 了 飞机 。",
+      "e": "Granny started flying a plane like an expert.",
+      "hint": "Granny's skilled answer: a plane"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "有毛病: is it the computer or you?",
+     "b": [
+      "Machines, cars and backs can all have 毛病: 电脑出毛病了. With people it is a bad habit: 他有个小毛病，爱迟到. But “你有毛病吧？” is a proper insult, close to “What's wrong with you?”.",
+      "The happy version is 没毛病: “nothing wrong with that!” Friends say it when a point is so logical that nobody can argue, such as pudding before dinner."
+     ],
+     "ex": [
+      {
+       "s": "我 的 手机 又 出 毛病 了 。",
+       "e": "My phone is playing up again.",
+       "ok": true
+      },
+      {
+       "s": "他 有 个 毛病 ， 说话 太 快 。",
+       "e": "He has one bad habit: he talks too fast.",
+       "ok": true
+      },
+      {
+       "s": "“ 先 吃 蛋糕 ， 再 吃 饭 ？ ” “ 没 毛病 ！ ”",
+       "e": "“Cake first, then dinner?” “Can't argue with that!”",
+       "ok": true
+      }
+     ],
+     "q": {
+      "q": "Which one could start a fight?",
+      "o": [
+       "没毛病！",
+       "车出毛病了。",
+       "你有毛病吧？"
+      ],
+      "a": 2
+     }
+    },
+    {
+     "t": "不要紧 is not “you're welcome”",
+     "b": [
+      "不要紧 says “it's not serious”. Somebody falls over, misses a bus or breaks your cup, and you calm them down with it. To ask how bad something is, turn it round: 要紧吗？",
+      "It answers worries and apologies, as 没关系 does. It does not answer thanks. For 谢谢, use 不客气 or 没事."
+     ],
+     "ex": [
+      {
+       "s": "不要紧 ， 杯子 碎 了 可以 再 买 。",
+       "e": "It doesn't matter. If a cup breaks, we can buy another.",
+       "ok": true
+      },
+      {
+       "s": "你 的 腿 要紧 吗 ？",
+       "e": "Is your leg badly hurt?",
+       "ok": true
+      },
+      {
+       "s": "“ 谢谢 你 ！ ” “ 不要紧 。 ”",
+       "e": "Wrong answer to thanks: say 不客气.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "“对不起，我把你的书弄湿了！” 你说：",
+      "o": [
+       "不要紧。",
+       "不客气。",
+       "要紧吗？"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "You can't be “very 急忙”",
+     "b": [
+      "急忙 describes how you do something, so an action has to follow: 急忙跑, 急忙问. It can't finish a sentence, and 很 can't sit in front of it. No action, no 急忙.",
+      "For the feeling, use 着急 or 急: 我很着急. That is why friends say 别着急 or 别急 and never 别急忙. They are calming your heart, not your legs."
+     ],
+     "ex": [
+      {
+       "s": "听见 门铃 ， 他 急忙 去 开门 。",
+       "e": "Hearing the doorbell, he hurried to open the door.",
+       "ok": true
+      },
+      {
+       "s": "别 着急 ， 火车 还 没 来 。",
+       "e": "Don't worry, the train isn't here yet.",
+       "ok": true
+      },
+      {
+       "s": "我 今天 很 急忙 。",
+       "e": "急忙 needs an action after it. Say 我今天很着急.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "他____穿上衣服，跑了出去。",
+      "o": [
+       "着急了",
+       "急忙",
+       "不要紧"
+      ],
+      "a": 1
+     }
+    }
+   ],
+   "story": {
+    "en": "The Quarrel, Part 2",
+    "zh": "争吵（下）",
+    "b": "rain",
+    "o": "😢 40 88 42; 🚪 82 88 44; ☂️ 14 92 24",
+    "p": [
+     {
+      "s": "晓雨 沉默 了 。 茶馆 里 只 听 得 见 墙 上 的 老 钟 在 走 。",
+      "e": "Xiaoyu fell silent. The only sound in the teahouse was the old clock ticking on the wall."
+     },
+     {
+      "s": "陈浩 犹豫 了 一下 ， 接着 说 ： “ 你 应该 谨慎 一点儿 ， 先 回 上海 上班 。 ”",
+      "e": "Chen Hao hesitated, then went on, “You should be a bit more careful. Go back to your job in Shanghai for now.”"
+     },
+     {
+      "s": "“ 你 是 说 我 不行 ？ ” “ 我 不 是 这 个 意思 ， 你 别 这么 敏感 。 ”",
+      "e": "“Are you saying I'm not up to it?” “That's not what I mean. Don't be so sensitive.”"
+     },
+     {
+      "s": "“ 你 的 毛病 就是 只 看 数字 ， 忽视 别人 的 感受 ！ ” 晓雨 的 声音 越来越 大 ， 门口 的 猫 都 吓 跑 了 。",
+      "e": "“The trouble with you is that you only look at numbers and ignore people's feelings!” Xiaoyu's voice grew louder and louder. Even the cat by the door ran off in fright."
+     },
+     {
+      "s": "陈浩 也 急 了 ： “ 我 要是 不 在乎 你 ， 每天 下班 跑 来 干 什么 ？ 我 很 喜欢 洗碗 吗 ？ ”",
+      "e": "Now Chen Hao lost his temper too. “If I didn't care about you, why would I rush over here every day after work? Because I love washing up?”"
+     },
+     {
+      "s": "“ 那 你 以后 别 来 了 ！ ” 话 一 出口 ， 晓雨 就 后悔 了 。",
+      "e": "“Then don't come any more!” The moment the words were out, Xiaoyu regretted them."
+     },
+     {
+      "s": "陈浩 看 了 她 一 眼 ， 拿起 电脑 ， 走 了 出去 。",
+      "e": "Chen Hao glanced at her, picked up his laptop and walked out."
+     },
+     {
+      "s": "她 急忙 跑 到 门口 。 外面 下 着 雨 ， 街 上 一 个 人 也 没有 。 桌子 上 ， 他 的 那 杯 茶 还 是 热 的 。",
+      "e": "She hurried to the door. It was raining outside, and there was not a soul in the street. On the table, his cup of tea was still hot."
+     },
+     {
+      "s": "“ 唉 ， 两 个 孩子 情绪 都 不 好 。 ” 姥姥 在 楼 上 轻声 说 。",
+      "e": "“Oh dear, both children are upset,” Grandma said softly upstairs."
+     },
+     {
+      "s": "晓雨 看着 空空 的 茶馆 ， 第一次 问 自己 ： 留 下来 ， 是不是 一 个 失误 ？",
+      "e": "Xiaoyu looked at the empty teahouse and, for the first time, asked herself: was staying here a mistake?"
+     }
+    ],
+    "qs": [
+     {
+      "q": "陈浩觉得晓雨应该怎么做？",
+      "o": [
+       "先回上海上班",
+       "换一个大茶馆",
+       "多请几个人"
+      ],
+      "a": 0
+     },
+     {
+      "q": "晓雨为什么生陈浩的气？",
+      "o": [
+       "他来得太晚",
+       "他不愿意洗碗",
+       "她觉得他不关心别人的感受"
+      ],
+      "a": 2
+     },
+     {
+      "q": "晓雨跑到门口的时候，外面怎么样？",
+      "o": [
+       "陈浩在等她",
+       "下着雨，没有人",
+       "来了很多客人"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "2a",
+   "en": "Boxes and Tissues",
+   "zh": "箱子与眼泪",
+   "icon": "📦",
+   "lead": {
+    "en": "You only went up to Grandpa's old room to find an umbrella. Three hours later you are sitting on a dusty box, crying over a novel.",
+    "b": "room",
+    "o": "📦 40 95 52; 😭 40 64 34; 📖 70 84 24; 🧻 90 94 18"
+   },
+   "pics": [
+    [
+     {
+      "b": "room",
+      "o": "🐱 28 90 38; 📦 70 92 48",
+      "s": "好奇 的 小猫 打开 了 一 个 箱子 。",
+      "e": "The curious kitten opened a box.",
+      "hint": "Curious kitten meets a closed box"
+     },
+     {
+      "b": "night",
+      "o": "📦 64 94 54; 👀 64 72 26; 🙀 20 92 34",
+      "s": "箱子 里 有 一 双 可怕 的 眼睛 。",
+      "e": "There was a pair of frightening eyes in the box.",
+      "hint": "Inside the box: scary eyes!"
+     },
+     {
+      "b": "night",
+      "o": "👻 66 66 38; 📦 66 96 48; 😹 24 92 38; 💧 90 48 12",
+      "s": "里面 的 鬼 比 猫 还 胆小 。",
+      "e": "The ghost inside was even more timid than the cat.",
+      "hint": "Ghost versus cat: who's more timid?"
+     }
+    ],
+    [
+     {
+      "b": "room",
+      "o": "🐘 32 92 54; 📺 80 88 38; 🍿 58 96 18",
+      "s": "大象 独自 看 了 一 部 爱情 电影 。",
+      "e": "The elephant watched a love film all by itself.",
+      "hint": "Elephant, all alone, one love film"
+     },
+     {
+      "b": "room",
+      "o": "🐘 48 88 56; 💧 22 84 14; 💧 32 98 16; 💦 78 60 20; 🧻 86 94 22",
+      "s": "它 的 眼泪 停 不 下来 。",
+      "e": "Its tears wouldn't stop.",
+      "hint": "Its tears just keep coming"
+     },
+     {
+      "b": "sea",
+      "o": "🏊 28 86 30; 🏊 62 98 32; 🐘 80 62 34; 🌊 48 74 24",
+      "s": "全城 的 人 都 在 泪水 里 游泳 。",
+      "e": "Everyone in the city was swimming in tears.",
+      "hint": "The whole city takes a swim"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "You can't 想念 a train",
+     "b": [
+      "English “miss” does two jobs. Missing a person is 想 or 想念. Missing a train is 没赶上. Mix them up and you are standing on the platform, longing tenderly for the 8:15.",
+      "Between the first two, 想 is what you say out loud: 我想你了. 想念 is deeper and more written, good for letters, an old home, or someone you can't see any more."
+     ],
+     "ex": [
+      {
+       "s": "妈 ， 我 想 你 了 。",
+       "e": "Mum, I miss you.",
+       "ok": true
+      },
+      {
+       "s": "他 一直 想念 小时候 住 过 的 地方 。",
+       "e": "He has always missed the place where he lived as a child.",
+       "ok": true
+      },
+      {
+       "s": "我 起 晚 了 ， 想念 了 火车 。",
+       "e": "Wrong “miss”: say 没赶上火车.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "你到车站的时候，车已经走了。你：",
+      "o": [
+       "没赶上车",
+       "想念车",
+       "舍不得车"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "One drop, three words",
+     "b": [
+      "眼泪 is the everyday word, and the one for 流眼泪 and 擦眼泪. 泪水 sounds like a novel: eyes slowly fill with it. 泪 alone turns up in songs, poems and short phrases such as 流泪.",
+      "Tears needn't be sad. After a good joke you can say 我笑得眼泪都出来了. And 哭 takes no tears as its object: you 流眼泪, but you don't “cry tears” in Chinese."
+     ],
+     "ex": [
+      {
+       "s": "别 哭 了 ， 擦 擦 眼泪 。",
+       "e": "Don't cry. Wipe your eyes.",
+       "ok": true
+      },
+      {
+       "s": "我 笑 得 眼泪 都 出来 了 。",
+       "e": "I laughed until I cried.",
+       "ok": true
+      },
+      {
+       "s": "他 哭 了 很 多 眼泪 。",
+       "e": "Word-for-word English. Say 他流了很多眼泪.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Which fits best in a novel?",
+      "o": [
+       "她哭眼泪。",
+       "她的眼里充满了泪水。",
+       "她出来眼泪了。"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "遗憾 or 后悔: whose fault was it?",
+     "b": [
+      "后悔 is for what you did, or didn't do, and wish you could change: the text at 2 a.m., the third hotpot. 遗憾 is sadness that something didn't work out, whoever was to blame.",
+      "That makes 遗憾 useful for polite bad news: 很遗憾，我不能参加. Letters from companies love it too. If yours begins with 很遗憾, you did not get the job."
+     ],
+     "ex": [
+      {
+       "s": "很 遗憾 ， 我 不 能 参加 你 的 婚礼 。",
+       "e": "I'm sorry to say I can't come to your wedding.",
+       "ok": true
+      },
+      {
+       "s": "我 真 后悔 买 了 这 双 鞋 。",
+       "e": "I really regret buying these shoes.",
+       "ok": true
+      },
+      {
+       "s": "我 遗憾 昨天 吃 了 三 碗 面 。",
+       "e": "Your own choice, so it is 后悔.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "你说了不好听的话，现在很难过。你很：",
+      "o": [
+       "好奇",
+       "胆小",
+       "后悔"
+      ],
+      "a": 2
+     }
+    }
+   ],
+   "story": {
+    "en": "The Box Is Opened, Part 1",
+    "zh": "打开的盒子（上）",
+    "b": "teahouse",
+    "o": "🕰️ 72 74 44; 🗝️ 78 94 22 -20; 😯 30 90 42; 🩴 52 94 18",
+    "p": [
+     {
+      "s": "和 陈浩 吵 完 以后 ， 晓雨 每天 独自 收拾 茶馆 。 没有人 开玩笑 ， 屋子 里 平静 得 有点儿 可怕 。",
+      "e": "After the quarrel with Chen Hao, Xiaoyu tidied the teahouse alone every day. With nobody making jokes, the place was so calm that it was a little frightening."
+     },
+     {
+      "s": "一 天 ， 她 擦 墙 上 的 老 钟 ， 听见 后面 有 东西 响 了 一 声 。",
+      "e": "One day, as she was wiping the old clock on the wall, she heard something make a sound behind it."
+     },
+     {
+      "s": "“ 呀 ！ ” 她 吓 了 一 跳 ， “ 不会 是 老鼠 吧 ？ ”",
+      "e": "“Ah!” She jumped. “Please don't let it be a mouse!”"
+     },
+     {
+      "s": "晓雨 其实 很 胆小 。 她 拿 着 一 只 拖鞋 ， 慢慢 往 钟 后面 看 。 要是 陈浩 在 ， 一定 会 笑 她 。",
+      "e": "Xiaoyu was actually quite easily scared. Holding a slipper, she slowly peered behind the clock. If Chen Hao had been there, he would certainly have laughed at her."
+     },
+     {
+      "s": "没有 老鼠 ， 只有 一 把 小 钥匙 挂 在 那儿 。 她 马上 想到 了 那 个 打 不 开 的 木 盒子 。",
+      "e": "There was no mouse, only a small key hanging there. She thought at once of the wooden box that wouldn't open."
+     },
+     {
+      "s": "盒子 里 会 是 什么 ？ 她 越 想 越 好奇 ， 想象 里面 有 很 多 钱 ， 或者 有 一 张 四十 年 前 的 玉米 饼 。",
+      "e": "What could be in the box? The more she thought, the more curious she grew. She imagined a pile of money inside, or perhaps a forty-year-old corn cake."
+     },
+     {
+      "s": "钥匙 就 在 手 里 ， 可是 她 不 敢 轻易 打开 。 这 可能 是 别人 的 秘密 。",
+      "e": "The key was right there in her hand, but she didn't dare open the box just like that. This might be someone else's secret."
+     },
+     {
+      "s": "她 放下 拖鞋 ， 拿 着 钥匙 和 盒子 去 找 姥姥 。 姥姥 房间 的 灯 还 亮 着 。",
+      "e": "She put down the slipper and took the key and the box to find Grandma. The light in Grandma's room was still on."
+     },
+     {
+      "s": "晓雨 站 在 门口 ， 心 跳 得 比 老 钟 还 响 。 “ 谁 呀 ？ ” 姥姥 在 里面 问 。",
+      "e": "Xiaoyu stood in the doorway, her heart beating louder than the old clock. “Who is it?” Grandma asked from inside."
+     }
+    ],
+    "qs": [
+     {
+      "q": "晓雨在哪儿发现了钥匙？",
+      "o": [
+       "拖鞋里",
+       "老钟后面",
+       "姥姥的房间"
+      ],
+      "a": 1
+     },
+     {
+      "q": "听见响声的时候，晓雨以为那是什么？",
+      "o": [
+       "老鼠",
+       "陈浩",
+       "猫"
+      ],
+      "a": 0
+     },
+     {
+      "q": "晓雨为什么没有马上打开盒子？",
+      "o": [
+       "她没有时间",
+       "钥匙太小了",
+       "她怕那是别人的秘密"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "2b",
+   "en": "Lucky Meetings, Small Miracles",
+   "zh": "相遇与奇迹",
+   "icon": "🍀",
+   "lead": {
+    "en": "You slipped on a banana skin and broke your leg, but a charming stranger caught you. Good luck or bad luck? The nurses are taking bets.",
+    "b": "hospital",
+    "o": "🍌 50 95 20 -15; 🤕 28 88 42; 😍 76 88 38; 💐 94 92 18"
+   },
+   "pics": [
+    [
+     {
+      "b": "sea",
+      "o": "🐟 32 92 36; 🐱 74 84 40",
+      "s": "小鱼 偶然 认识 了 一 只 猫 。",
+      "e": "The little fish met a cat by chance.",
+      "hint": "Little fish's chance meeting"
+     },
+     {
+      "b": "teahouse",
+      "o": "😸 74 88 42; 🐟 24 88 28; 🕯️ 48 92 20; 🌹 94 92 14",
+      "s": "猫 微笑 着 请 它 吃 晚饭 。",
+      "e": "Smiling, the cat invited it to dinner.",
+      "hint": "Cat smiles, and invites it to dinner"
+     },
+     {
+      "b": "teahouse",
+      "o": "🍽️ 34 94 54; 🐟 34 82 24; 😼 78 88 40",
+      "s": "不幸 的 是 ， 它 就是 晚饭 。",
+      "e": "Unfortunately, it was the dinner.",
+      "hint": "Unfortunate news about tonight's dinner"
+     }
+    ],
+    [
+     {
+      "b": "mountain",
+      "o": "🐷 34 90 44; 🪽 62 76 26; 🦅 84 40 24",
+      "s": "乐观 的 小猪 相信 自己 会 飞 。",
+      "e": "The optimistic piglet believed that it could fly.",
+      "hint": "Optimistic piglet believes in its flying ability"
+     },
+     {
+      "b": "mountain",
+      "o": "🏔️ 24 88 54; 🐷 68 64 32 35; 💨 82 26 14 90",
+      "s": "它 有 勇气 从 山 上 跳 下去 。",
+      "e": "It had the courage to jump off the mountain.",
+      "hint": "Brave enough to jump off the mountain"
+     },
+     {
+      "b": "hospital",
+      "o": "🐷 34 88 42; 🩹 38 54 18 20; 👨‍⚕️ 78 90 40; 🩼 56 92 24",
+      "s": "医生 说 它 还 活 着 是 个 奇迹 。",
+      "e": "The doctor said it was a miracle that it was still alive.",
+      "hint": "Doctor: still alive? A miracle!"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "A stranger isn't a strange person",
+     "b": [
+      "“Stranger” is 陌生人, someone you simply don't know. 奇怪的人 is a weirdo. So “我跟一个奇怪的人说话了” promises a much better story than “I spoke to a stranger”.",
+      "陌生 also works for places and faces, with 对: 我对这里很陌生. It isn't a verb, though, so it can't grab a person. You don't 陌生 someone; you 不认识 them."
+     ],
+     "ex": [
+      {
+       "s": "别 跟 陌生 人 走 。",
+       "e": "Don't go off with strangers.",
+       "ok": true
+      },
+      {
+       "s": "刚 来 的 时候 ， 我 对 这 个 城市 很 陌生 。",
+       "e": "When I first came, this city was unfamiliar to me.",
+       "ok": true
+      },
+      {
+       "s": "我 陌生 他 。",
+       "e": "陌生 is not a verb: say 我不认识他.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "A man you've never met says hello. He is…",
+      "o": [
+       "一个奇怪的人",
+       "一个陌生人",
+       "一个熟人"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "When the weather wants your 命",
+     "b": [
+      "命 is life itself, and spoken Chinese spends it freely. 热得要命, “so hot it wants my life”. 忙得要命. 救命！ is what you shout from a river, or on opening your exam paper.",
+      "命运 is quieter: the road your life takes. Novels and films need it; the weather doesn't. So being hot can 要命, but it can't 要命运."
+     ],
+     "ex": [
+      {
+       "s": "今天 热 得 要 命 。",
+       "e": "It's boiling hot today.",
+       "ok": true
+      },
+      {
+       "s": "救 命 啊 ！ 我 不 会 游泳 ！",
+       "e": "Help! I can't swim!",
+       "ok": true
+      },
+      {
+       "s": "我 困 得 要 命运 。",
+       "e": "Destiny isn't needed here: say 困得要命.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "你忙了一天，可以说：",
+      "o": [
+       "我累得要命！",
+       "我累得命运！",
+       "我要救命运！"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "了不起 can bow or bite",
+     "b": [
+      "了不起 is big praise. You use it for people who did something truly hard: raised three children alone, learnt to walk again. For a nicely cooked egg, 厉害 or 真棒 is plenty.",
+      "Add 有什么 and it bites. “有什么了不起！” means “What's so special about that?”. It often comes from somebody who has just lost at table tennis."
+     ],
+     "ex": [
+      {
+       "s": "她 一个人 照顾 三 个 孩子 ， 真 了不起 ！",
+       "e": "She looks after three children by herself. Remarkable!",
+       "ok": true
+      },
+      {
+       "s": "有 钱 有 什么 了不起 ！",
+       "e": "So you've got money. Big deal!",
+       "ok": true
+      }
+     ],
+     "q": {
+      "q": "“会开车有什么了不起！” How does the speaker feel?",
+      "o": [
+       "full of admiration",
+       "very grateful",
+       "not impressed"
+      ],
+      "a": 2
+     }
+    }
+   ],
+   "story": {
+    "en": "The Box Is Opened, Part 2",
+    "zh": "打开的盒子（下）",
+    "b": "room",
+    "o": "👵 22 88 36; 🧰 54 92 34; ✉️ 50 58 18 -12; ✉️ 64 62 18 14; 😯 86 90 30",
+    "p": [
+     {
+      "s": "姥姥 看 了 一 眼 钥匙 ， 目光 停 在 盒子 上 ， 很 久 没有 说话 。",
+      "e": "Grandma glanced at the key. Then her gaze came to rest on the box, and for a long time she said nothing."
+     },
+     {
+      "s": "“ 我 擦 钟 的 时候 偶然 发现 的 。 ” 晓雨 小声 说 ， “ 我 还 没 打开 。 ”",
+      "e": "“I found it by chance while I was wiping the clock,” Xiaoyu said quietly. “I haven't opened the box yet.”"
+     },
+     {
+      "s": "“ 你 打开 吧 ， ” 姥姥 终于 说 ， “ 我 没有 这 个 勇气 。 ”",
+      "e": "“You open it,” Grandma said at last. “I haven't the courage.”"
+     },
+     {
+      "s": "晓雨 吓 了 一 跳 。 在 她 心里 ， 姥姥 一直 是 全家 最 坚强 的 人 。",
+      "e": "Xiaoyu was startled. In her mind, Grandma had always been the strongest person in the family."
+     },
+     {
+      "s": "盒子 开 了 。 里面 没有 钱 ， 也 没有 饼 ， 只有 十几 封 旧 信 。 有些 字 已经 模糊 了 。 过 了 这么 多 年 ， 信 还 在 ， 真 是 一 个 奇迹 。",
+      "e": "The box opened. There was no money inside, and no corn cake either, only a dozen or so old letters. Some of the words were already blurred. After so many years, it was a miracle that they were still there."
+     },
+     {
+      "s": "晓雨 拿起 一 封 ， 小声 读 ： “ 今天 山 上 下雨 ， 我 又 想念 茶馆 的 灯光 。 ”",
+      "e": "Xiaoyu picked one up and read softly, “It is raining on the mountain today, and again I miss the lights of the teahouse.”"
+     },
+     {
+      "s": "“ 走 的 时候 没有 说 再见 ， 是 我 最 大 的 遗憾 。 ” 她 读 得 很 慢 ， 怕 读 错 一 个 字 。",
+      "e": "“Leaving without saying goodbye is my greatest regret.” She read very slowly, afraid of getting a single word wrong."
+     },
+     {
+      "s": "信 的 最后 ， 是 一 个 陌生 的 名字 ： 周明 。 “ 姥姥 ， 周明 是 谁 ？ ”",
+      "e": "At the end of the letter was an unfamiliar name: Zhou Ming. “Grandma, who is Zhou Ming?”"
+     },
+     {
+      "s": "姥姥 微笑 了 一下 ， 手 却 紧紧 地 拿 着 杯子 。 杯子 里 的 茶 其实 还 很 热 。",
+      "e": "Grandma gave a faint smile, but her hand held the cup tightly. The tea in it was, in fact, still very hot."
+     },
+     {
+      "s": "她 的 声音 很 平静 ， 眼睛 里 却 有 泪水 ： “ 茶 凉 了 ， 我 去 换 一 杯 。 ”",
+      "e": "Her voice was calm, but there were tears in her eyes. “The tea's gone cold. I'll go and get another cup.”"
+     }
+    ],
+    "qs": [
+     {
+      "q": "姥姥为什么让晓雨打开盒子？",
+      "o": [
+       "钥匙太小，她看不清",
+       "她没有勇气自己打开",
+       "她要去换茶"
+      ],
+      "a": 1
+     },
+     {
+      "q": "盒子里有什么？",
+      "o": [
+       "十几封信",
+       "很多钱",
+       "一张照片"
+      ],
+      "a": 0
+     },
+     {
+      "q": "写信的人最大的遗憾是什么？",
+      "o": [
+       "没有带走盒子",
+       "山上总是下雨",
+       "走的时候没有说再见"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "3a",
+   "en": "Make the First Move",
+   "zh": "主动一点儿",
+   "icon": "📞",
+   "lead": {
+    "en": "You and your best friend haven't spoken for ten days. Neither of you can remember why, but you are both completely sure you were right.",
+    "b": "room",
+    "o": "😤 22 88 36; ☎️ 50 92 24; 😠 78 88 36; 🕸️ 50 34 18"
+   },
+   "pics": [
+    [
+     {
+      "b": "kitchen",
+      "o": "🐶 30 88 42; 🍽️ 62 92 32; 🫧 50 58 18; 👩 88 90 26",
+      "s": "小狗 主动 帮 妈妈 洗碗 。",
+      "e": "The puppy offered to help Mum with the washing-up.",
+      "hint": "Nobody asked, but puppy helps Mum"
+     },
+     {
+      "b": "kitchen",
+      "o": "💥 40 66 26; 🪴 70 92 44; 🐶 72 90 28; 🍽️ 34 95 30 40",
+      "s": "它 连忙 把 碎 盘子 藏 起来 。",
+      "e": "It quickly hid the broken plates.",
+      "hint": "Crash! Puppy quickly hides the evidence"
+     },
+     {
+      "b": "room",
+      "o": "👨 20 88 28; 👩 48 88 28; 😑 76 86 26; 🥣 34 96 18; 🥣 64 96 18",
+      "s": "全家 无奈 地 用 狗碗 吃 晚饭 。",
+      "e": "The family had no choice but to eat dinner from dog bowls.",
+      "hint": "Dinner in dog bowls; the family sighs"
+     }
+    ],
+    [
+     {
+      "b": "stage",
+      "o": "🐘 40 92 54; 🩰 78 92 24; 💭 74 42 24",
+      "s": "大象 的 愿望 是 当 舞蹈 演员 。",
+      "e": "The elephant's wish is to be a dancer.",
+      "hint": "Elephant's wish: a dancing career"
+     },
+     {
+      "b": "stage",
+      "o": "🐘 48 84 50 -14; 🩰 82 94 20; 💦 80 48 18; 🎶 16 42 18",
+      "s": "它 下 决心 全力 练习 跳舞 。",
+      "e": "It resolved to practise dancing with all its might.",
+      "hint": "Determined, it goes all out practising"
+     },
+     {
+      "b": "stage",
+      "o": "🕳️ 48 98 58; 🐘 48 88 42 18; 💥 18 72 24; 💥 80 70 24",
+      "s": "可怜 的 舞台 已经 尽力 了 。",
+      "e": "The poor stage did its best.",
+      "hint": "Poor stage! It did its best"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "我尽力了 is not good news",
+     "b": [
+      "Compare the endings. 我会尽力的 is a promise: “I'll do my best.” 我尽力了 looks back: “I did what I could”, and quite often it didn't work. Doctors in TV dramas say it as they take off their masks.",
+      "Don't use 尽力 to call someone hard-working in general. That is 努力 or 勤奋. 尽力 is about one job, and giving it all you had."
+     ],
+     "ex": [
+      {
+       "s": "别 难过 ， 你 已经 尽力 了 。",
+       "e": "Don't be sad. You did your best.",
+       "ok": true
+      },
+      {
+       "s": "好 ， 我 会 尽力 的 。",
+       "e": "All right, I'll do my best.",
+       "ok": true
+      },
+      {
+       "s": "他 是 一 个 尽力 的 学生 。",
+       "e": "For a hard worker, say 努力的学生.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "朋友做了一个很难吃的蛋糕，说：“我尽力了。” Meaning?",
+      "o": [
+       "他明天要做蛋糕",
+       "他觉得蛋糕很好吃",
+       "他已经做到最好了"
+      ],
+      "a": 2
+     }
+    },
+    {
+     "t": "追求: chasing dreams, not buses",
+     "b": [
+      "追求 is a chase of the heart. You 追求 a dream, freedom, beauty, or a person you hope will love you back. It is a slightly literary word, and what it wants is usually big.",
+      "In conversation, courting someone is just 追: 他在追我姐姐. Beware: 追 is running after things too, so without context your sister may need to call the police."
+     ],
+     "ex": [
+      {
+       "s": "她 一直 在 追求 自己 的 梦想 。",
+       "e": "She has always pursued her dream.",
+       "ok": true
+      },
+      {
+       "s": "他 追 了 她 三 年 。",
+       "e": "He spent three years trying to win her over.",
+       "ok": true
+      },
+      {
+       "s": "我 追求 公共汽车 ， 跑 了 两 条 街 。",
+       "e": "You ran after it, you didn't court it. Say 追.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Which of these can you 追求?",
+      "o": [
+       "美好的生活",
+       "一只跑了的鸡",
+       "最后一班地铁"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "我想静静, and who is 静静?",
+     "b": [
+      "When people have had enough, they say 我想静静: “I'd like some quiet, leave me alone.” But 想 also means “miss”, and 静静 sounds like a girl's name. So friends reply: “静静是谁？”",
+      "It is an old internet joke, and it still gets a smile. In earnest, 静 calms a room or a mind: 静一静, 静下来. To describe a quiet place, use 安静."
+     ],
+     "ex": [
+      {
+       "s": "你们 先 出去 ， 我 想 静静 。",
+       "e": "Go outside for a bit. I need some peace.",
+       "ok": true
+      },
+      {
+       "s": "大家 静 一 静 ， 老师 来 了 。",
+       "e": "Quiet, everyone, the teacher's here.",
+       "ok": true
+      },
+      {
+       "s": "这 个 图书馆 非常 静静 。",
+       "e": "To describe a place, say 非常安静.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Why is “静静是谁？” funny?",
+      "o": [
+       "静静 is a famous singer",
+       "静静 sounds like a name",
+       "静静 means “noisy”"
+      ],
+      "a": 1
+     }
+    }
+   ],
+   "story": {
+    "en": "The Ugly Cake, Part 1",
+    "zh": "丑蛋糕（上）",
+    "b": "teahouse",
+    "o": "😔 28 90 42; 📱 50 93 16; 🍵 66 95 18; 👵 88 88 26",
+    "p": [
+     {
+      "s": "已经 十 天 没有 陈浩 的 消息 了 。 茶馆 里 很 静 ， 静 得 能 听见 茶叶 掉 进 杯子 的 声音 。",
+      "e": "There had been no word from Chen Hao for ten days. The teahouse was quiet, so quiet that you could hear tea leaves dropping into a cup."
+     },
+     {
+      "s": "晓雨 拿起 手机 ， 写 了 几 句 道歉 的 话 ， 又 都 删 了 。",
+      "e": "Xiaoyu picked up her phone, wrote a few words of apology, and deleted them all."
+     },
+     {
+      "s": "“ 为什么 要 我 主动 ？ ” 她 问 桌子 上 的 茶杯 。 茶杯 没有 回答 。",
+      "e": "“Why should I be the one to make the first move?” she asked the teacup on the table. The teacup did not reply."
+     },
+     {
+      "s": "“ 哎 ， 你 这 个 表情 ， 客人 看见 会 以为 茶 坏 了 。 ” 王大爷 说 ， “ 年轻人 ， 换 个 心态 嘛 。 ”",
+      "e": "“Hey, with that look on your face, the customers will think the tea's gone off,” said Uncle Wang. “Try looking at it another way, young lady.”"
+     },
+     {
+      "s": "晓雨 无奈 地 笑 了 笑 ， 又 写 了 一 句 ， 又 删 了 。",
+      "e": "Xiaoyu gave a helpless smile, wrote one more sentence, and deleted that too."
+     },
+     {
+      "s": "姥姥 静静 地 看着 她 ， 过 了 一会儿 才 说 ： “ 有些 话 现在 不 说 ， 以后 就 没 机会 说 了 。 ”",
+      "e": "Grandma watched her quietly. After a while she said, “Some things, if you don't say them now, you'll never have the chance to say.”"
+     },
+     {
+      "s": "晓雨 想到 那些 旧 信 ， 想到 那 个 没有 说 再见 的 人 ， 心里 很 难受 。",
+      "e": "Xiaoyu thought of the old letters, and of the person who had never said goodbye, and her heart ached."
+     },
+     {
+      "s": "她 终于 下 了 决心 ， 连忙 穿 上 外套 ， 一边 跑 一边 练习 ： “ 对不起 ， 对不起 ， 对不起 … … ”",
+      "e": "At last she made up her mind. She quickly put on her coat and practised as she ran: “I'm sorry, I'm sorry, I'm sorry…”"
+     },
+     {
+      "s": "门 一 开 ， 她 却 停 下来 了 。 陈浩 就 站 在 外面 ， 手 里 拿 着 一 个 很 奇怪 的 东西 ， 好像 马上 就要 倒 了 。",
+      "e": "But when the door opened, she stopped. There stood Chen Hao, holding something very strange that looked about to topple over."
+     }
+    ],
+    "qs": [
+     {
+      "q": "晓雨写完道歉的话以后，做了什么？",
+      "o": [
+       "发给陈浩了",
+       "删了",
+       "读给姥姥听了"
+      ],
+      "a": 1
+     },
+     {
+      "q": "姥姥的意思是什么？",
+      "o": [
+       "想说的话要早点儿说",
+       "以后再说也可以",
+       "别跟陈浩说话"
+      ],
+      "a": 0
+     },
+     {
+      "q": "晓雨开门以后看见了谁？",
+      "o": [
+       "王大爷",
+       "周明",
+       "陈浩"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "3b",
+   "en": "Goals and Ugly Portraits",
+   "zh": "球赛与画像",
+   "icon": "⚽",
+   "lead": {
+    "en": "Your team is losing, you have painted your face in the other side's colours, and your friend is using half-time to draw your portrait.",
+    "b": "park",
+    "o": "😱 34 88 44; 🎨 66 92 26; ⚽ 86 92 20; 📣 12 94 18"
+   },
+   "pics": [
+    [
+     {
+      "b": "park",
+      "o": "⚽ 80 84 24; 🐕 38 90 52; 💨 8 88 14",
+      "s": "疯狂 的 小狗 追 着 足球 跑 。",
+      "e": "The crazy puppy ran after the football.",
+      "hint": "Crazy puppy chasing a football"
+     },
+     {
+      "b": "park",
+      "o": "🥅 74 86 48; ⚽ 72 80 18; 🐶 26 90 38",
+      "s": "它 靠 运气 踢 进 了 一 个 球 。",
+      "e": "By sheer luck, it scored a goal.",
+      "hint": "Goal! By pure luck, though"
+     },
+     {
+      "b": "park",
+      "o": "🐶 36 90 46; 🏆 66 90 28; 🦴 86 92 24 20",
+      "s": "这 个 难得 的 球员 只 要 骨头 。",
+      "e": "This rare player only wants bones.",
+      "hint": "Rare player's salary demand: just bones"
+     }
+    ],
+    [
+     {
+      "b": "room",
+      "o": "👴 24 90 40; 🎨 50 94 22; 🐷 78 88 38",
+      "s": "爷爷 迷 上 了 画 小猪 。",
+      "e": "Grandpa got hooked on drawing piglets.",
+      "hint": "Grandpa's new passion: drawing piglets"
+     },
+     {
+      "b": "room",
+      "o": "🖼️ 70 78 46; 🐗 70 68 20; 🐷 24 90 38; 💢 40 46 14",
+      "s": "小猪 觉得 画 上 的 自己 太 丑 。",
+      "e": "The piglet thought it looked too ugly in the picture.",
+      "hint": "Piglet's view of itself in the picture"
+     },
+     {
+      "b": "room",
+      "o": "🦸 60 92 56; 🐷 60 48 30; 👴 16 92 28; 🖌️ 34 90 14",
+      "s": "爷爷 给 它 画 了 超人 的 身材 。",
+      "e": "Grandpa drew it with a superhero's figure.",
+      "hint": "Grandpa's fix: a superhero figure"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "“Good luck!” is not always 好运",
+     "b": [
+      "Before an exam, a match or an interview, Chinese friends cheer you on: 加油！ or 祝你考试顺利！ 祝你好运 is correct, but it can sound like a translated film, just before the hero jumps off a roof.",
+      "Remember, too, that 运气 is a noun. You can have it, 运气真好, but you can't be “very luck”. For “I'm lucky”, use 我很幸运 or 我运气很好."
+     ],
+     "ex": [
+      {
+       "s": "明天 考试 ？ 加油 ！",
+       "e": "Exam tomorrow? You can do it!",
+       "ok": true
+      },
+      {
+       "s": "你 运气 真 好 ， 只 剩 一 张 票 了 。",
+       "e": "You're really lucky: there's only one ticket left.",
+       "ok": true
+      },
+      {
+       "s": "我 今天 很 运气 。",
+       "e": "运气 is a noun: say 我今天运气很好.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "朋友明天考试，你最自然的话是：",
+      "o": [
+       "你很运气！",
+       "好运气考试！",
+       "加油！"
+      ],
+      "a": 2
+     }
+    },
+    {
+     "t": "One 好, two tones, new meaning",
+     "b": [
+      "Say it in the third tone and 好 is “good”. In the fourth, hào, it is “to be fond of”. You already know it from 好奇: fond of the unusual, therefore curious.",
+      "It mostly lives in fixed company: 好学, eager to learn; 好客, fond of having guests. For everyday likes, stay with 喜欢 or 爱. You can't tell somebody “我好你”, however good they are."
+     ],
+     "ex": [
+      {
+       "s": "他 从小 好学 ， 天天 看 书 。",
+       "e": "He has been eager to learn since childhood and reads every day.",
+       "ok": true
+      },
+      {
+       "s": "这儿 的 人 很 好客 。",
+       "e": "People here are very hospitable.",
+       "ok": true
+      },
+      {
+       "s": "我 好 你 做 的 饼 。",
+       "e": "For likes, say 我喜欢 or 我爱吃.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "“好客” 的人喜欢什么？",
+      "o": [
+       "请客人来家里",
+       "一个人在家",
+       "去很远的地方"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "Say the ugly words first",
+     "b": [
+      "丑 is a hard word for a person's face; the soft version is 不太好看. But 丑话 are not rude words. 丑话说在前面 means “let me say the unpleasant part first”, usually about money, rules or blame.",
+      "It is honest and rather useful. Before a trip: 丑话说在前面，谁迟到谁请客. Nobody can complain later. For a face only a mother could love, dogs included, try 丑得可爱."
+     ],
+     "ex": [
+      {
+       "s": "丑话 说 在 前面 ， 谁 迟到 谁 请客 。",
+       "e": "Let's be clear from the start: whoever is late pays.",
+       "ok": true
+      },
+      {
+       "s": "这 只 小狗 丑 得 很 可爱 。",
+       "e": "This puppy is so ugly that it's cute.",
+       "ok": true
+      }
+     ],
+     "q": {
+      "q": "“丑话说在前面” 后面常常是什么？",
+      "o": [
+       "一个笑话",
+       "先说清楚的规定",
+       "一句骂人的话"
+      ],
+      "a": 1
+     }
+    }
+   ],
+   "story": {
+    "en": "The Ugly Cake, Part 2",
+    "zh": "丑蛋糕（下）",
+    "b": "teahouse",
+    "o": "😅 24 88 38; 🎂 54 92 34 16; 😂 84 88 34",
+    "p": [
+     {
+      "s": "“ 蛋糕 ， 我 自己 做 的 。 ” 陈浩 的 表情 很 无奈 ， “ 我 尽力 了 。 ”",
+      "e": "“It's a cake. I made it myself.” Chen Hao looked helpless. “I did my best.”"
+     },
+     {
+      "s": "这 个 蛋糕 丑 得 很 难 形容 ： 左边 高 ， 右边 低 ， 上面 的 字 一 个 也 看 不 清 。",
+      "e": "The cake was ugly beyond description: high on the left, low on the right, and not one word on top was readable."
+     },
+     {
+      "s": "“ 哈 ， 这 是 蛋糕 还是 石头 ？ ” 晓雨 笑 了 ， 然后 小声 说 ， “ 对不起 ， 那天 我 太 过分 了 。 ”",
+      "e": "“Ha! Is that a cake or a rock?” Xiaoyu laughed. Then she said quietly, “I'm sorry. I went too far that day.”"
+     },
+     {
+      "s": "“ 我 也 不 对 ， 只 说 问题 ， 没 想 办法 。 ” 陈浩 主动 打开 电脑 。",
+      "e": "“I was wrong too. I only talked about the problem and didn't think of a solution.” Chen Hao opened his laptop without being asked."
+     },
+     {
+      "s": "“ 你 看 ， 茶馆 的 产品 太 单一 ， 时间 也 不 够 灵活 ， 我们 一起 完善 吧 。 ”",
+      "e": "“Look, the teahouse's products lack variety and its hours aren't flexible enough. Let's improve things together.”"
+     },
+     {
+      "s": "“ 哦 ， 原来 你 这 十 天 都 在 想 这个 ！ ” 晓雨 咬 了 一 口 蛋糕 ， 陈浩 期待 地 看着 她 。",
+      "e": "“Oh, so that's what you've been thinking about these ten days!” Xiaoyu took a bite of the cake, and Chen Hao watched her expectantly."
+     },
+     {
+      "s": "“ 能 吃到 这么 难得 的 味道 ， 我 运气 真 好 。 ” 她 赶紧 喝 了 一 大 口 茶 。 茶馆 里 又 有 了 笑声 。",
+      "e": "“I'm so lucky to get to taste something this rare.” She quickly took a big gulp of tea. There was laughter in the teahouse again."
+     },
+     {
+      "s": "两 个 人 聊 到 半夜 ， 丑 蛋糕 也 吃 完 了 。 陈浩 走 以前 ， 晓雨 给 他 看 了 信 上 的 名字 。",
+      "e": "The two of them talked until midnight, and the ugly cake was finished too. Before Chen Hao left, Xiaoyu showed him the name on the letters."
+     },
+     {
+      "s": "“ 周明 ？ 你 想 找到 他 ？ ” 晓雨 看 了 看 楼 上 的 灯光 ： “ 嗯 。 我 觉得 ， 这 也 是 姥姥 的 愿望 。 ”",
+      "e": "“Zhou Ming? You want to find him?” Xiaoyu looked up at the light upstairs. “Mm. I think it's what Grandma wishes for too.”"
+     }
+    ],
+    "qs": [
+     {
+      "q": "陈浩的蛋糕怎么样？",
+      "o": [
+       "样子很难看",
+       "跟商店的一样",
+       "太小了"
+      ],
+      "a": 0
+     },
+     {
+      "q": "陈浩觉得茶馆有什么问题？",
+      "o": [
+       "茶太贵",
+       "客人太多",
+       "产品太单一"
+      ],
+      "a": 2
+     },
+     {
+      "q": "晓雨为什么想找到周明？",
+      "o": [
+       "他会做蛋糕",
+       "她觉得姥姥也想找到他",
+       "他欠姥姥钱"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  }
+ ]
+}

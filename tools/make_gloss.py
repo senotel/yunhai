@@ -11,7 +11,7 @@ def walk(o):
             if k == 's' and isinstance(v, str): want.update(v.split())
             else: walk(v)
     elif isinstance(o, list): [walk(x) for x in o]
-for f in glob.glob('content/theme*.json'): walk(json.load(open(f, encoding='utf-8'))) if f != 'content/themes.json' else None
+for f in glob.glob('content/theme*.json') + glob.glob('content/units/*.json'): walk(json.load(open(f, encoding='utf-8'))) if f != 'content/themes.json' else None
 for t in list(want):
     if t not in data: want.update(t[i:j] for i in range(len(t)) for j in range(i + 1, len(t) + 1))
 bad = re.compile(r'^(surname|variant of|old variant|used in|see |CL:|abbr\.|Kangxi|\(old\)|erhua variant)', re.I)

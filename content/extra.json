@@ -44,7 +44,81 @@
   "赵总": "Mr Zhao, the boss (name)",
   "周明": "Zhou Ming (name)",
   "周岚": "Zhou Lan (name)",
-  "清风茶馆": "Clear Breeze Teahouse"
+  "清风茶馆": "Clear Breeze Teahouse",
+  "拒绝": "to refuse",
+  "讨厌": "annoying; to dislike",
+  "羡慕": "to envy",
+  "亚洲": "Asia",
+  "预习": "to prepare lessons before class",
+  "葡萄": "grape",
+  "矮": "short, low",
+  "职业": "occupation; professional",
+  "旁": "side, beside",
+  "拜访": "to pay a visit",
+  "允许": "to allow",
+  "体育": "sports, PE",
+  "夸": "to praise",
+  "求": "to beg, to ask for",
+  "性": "-ness, -ity (a quality)",
+  "脱": "to take off",
+  "因此": "therefore",
+  "员": "member, staff (suffix)",
+  "者": "person who (suffix)"
  },
- "context": {}
+ "context": {
+  "可是 墙 倒 了 。": {
+   "倒": "dǎo"
+  },
+  "屏幕 就 倒 了 。": {
+   "倒": "dǎo"
+  },
+  "椅子 倒 了 ，": {
+   "倒": "dǎo"
+  },
+  "剧场 也 倒 了 。": {
+   "倒": "dǎo"
+  },
+  "” 陈浩 倒 在 椅子": {
+   "倒": "dǎo"
+  },
+  "还 在 倒 时差 ，": {
+   "倒": "dǎo"
+  },
+  "快 要 倒 的 树": {
+   "倒": "dǎo"
+  },
+  "药 都 倒 给 了": {
+   "倒": "dào"
+  },
+  "的 力量 划 船 。": {
+   "划": "huá"
+  },
+  "去 公园 划 船 ，": {
+   "划": "huá"
+  },
+  "得 像 中 了 大奖": {
+   "中": "zhòng"
+  },
+  "到 一千 只 还是 睡": {
+   "只": "zhī"
+  },
+  "爷爷 得 煮 一": {
+   "得": "děi"
+  },
+  "它 得 买 八": {
+   "得": "děi"
+  },
+  "意味着 它 得 住 在": {
+   "得": "děi"
+  },
+  "我 干 了 ，": {
+   "干": "gān"
+  },
+  "我 来 量 ！ ”": {
+   "量": "liáng"
+  },
+  "它 背 上 的": {
+   "背": "bèi"
+  }
+ }
 }

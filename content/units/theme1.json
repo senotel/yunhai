@@ -1,0 +1,1391 @@
+{
+ "theme": 1,
+ "units": [
+  {
+   "id": "1a",
+   "en": "Grandma and the Wedding",
+   "zh": "姥姥和婚礼",
+   "icon": "💒",
+   "lead": {
+    "en": "Grandma has been waiting at the door since breakfast, and tomorrow the whole family is coming to a wedding. Forty relatives will want to shake your hand, and you can name three of them.",
+    "b": "teahouse",
+    "o": "🏮 14 38 18; 🏮 86 38 18; 👵 34 90 44; 🧳 80 92 22; 🥟 60 94 18"
+   },
+   "pics": [
+    [
+     {
+      "b": "street",
+      "o": "👩 36 90 44; 💐 62 92 28 12",
+      "s": "我 带 着 花 去 看望 姥姥 。",
+      "e": "I'm taking flowers to visit Grandma.",
+      "hint": "Flowers in hand, off to visit Grandma"
+     },
+     {
+      "b": "street",
+      "o": "🏠 76 74 48; 💨 14 86 16; 👵 38 92 44 10; ❤️ 64 44 14 12",
+      "s": "姥姥 高兴 地 跑 出来 迎接 宝贝 。",
+      "e": "Grandma happily runs out to greet her darling.",
+      "hint": "Delighted, Grandma runs out to greet her"
+     },
+     {
+      "b": "room",
+      "o": "😒 18 80 24; 🥀 34 84 14 20; 👵 58 90 42; 🐶 80 94 32; ❤️ 74 40 16 10",
+      "s": "可是 她 先 拥抱 了 我们 的 狗 。",
+      "e": "But she hugged our dog first.",
+      "hint": "But the dog got the first hug"
+     }
+    ],
+    [
+     {
+      "b": "park",
+      "o": "💒 50 66 44; 🐰 15 90 25; 🐷 86 90 25; 🐸 32 95 22; 🐼 58 95 32",
+      "s": "亲朋好友 都 来 参加 熊猫 的 婚礼 。",
+      "e": "All the friends and relatives have come to the panda's wedding.",
+      "hint": "Friends and relatives all attend the panda's wedding"
+     },
+     {
+      "b": "stage",
+      "o": "🐼 34 90 44; 💦 55 46 14; 🤝 57 78 20; 🌻 78 92 38",
+      "s": "新郎 紧张 得 一直 跟 花 握手 。",
+      "e": "The groom is so nervous that he keeps shaking hands with the flowers.",
+      "hint": "Nervous groom keeps shaking hands with the flowers"
+     },
+     {
+      "b": "stage",
+      "o": "👰 34 90 46; 🍽️ 74 90 38; 😋 86 46 18",
+      "s": "新娘 已经 把 婚礼 蛋糕 吃 完 了 。",
+      "e": "The bride has already finished the wedding cake.",
+      "hint": "The bride has already finished the wedding cake"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "姥姥 or 外婆: which grandma?",
+     "b": [
+      "Both are your mum's mum. Northerners tend to say 姥姥 and 姥爷; in the south you hear 外婆 and 外公. Neither is more polite. Just copy what the family says.",
+      "The real trap is English “grandma”, which doesn't say whose mother she is. Chinese does: your dad's mum is 奶奶, never 姥姥."
+     ],
+     "ex": [
+      {
+       "s": "我 妈妈 是 北京 人 ， 我 叫 她 妈妈 “ 姥姥 ” 。",
+       "e": "My mum is from Beijing, so I call her mum “lǎolao”.",
+       "ok": true
+      },
+      {
+       "s": "外公 做 的 鱼 最 好吃 。",
+       "e": "Grandpa's fish is the best. (Mum's father)",
+       "ok": true
+      },
+      {
+       "s": "我 爸爸 的 妈妈 是 我 姥姥 。",
+       "e": "Wrong side of the family: your dad's mum is 奶奶.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Your friend says 我外公病了. Who is ill?",
+      "o": [
+       "Their father's father",
+       "Their mother's father",
+       "Their husband's father"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "Can you 看望 the Great Wall?",
+     "b": [
+      "No! 看望 is for people, and there is warmth in it: you go because you care. Think of grandparents, an old teacher, a friend in hospital.",
+      "It's a little formal. In everyday chat people simply say 去看姥姥. For places, use 参观 (looking round) or 去……玩儿."
+     ],
+     "ex": [
+      {
+       "s": "周末 我们 去 医院 看望 王 老师 。",
+       "e": "At the weekend we're going to visit Mr Wang in hospital.",
+       "ok": true
+      },
+      {
+       "s": "我 下午 去 看看 姥姥 。",
+       "e": "I'm popping over to see Grandma this afternoon. (everyday)",
+       "ok": true
+      },
+      {
+       "s": "我们 明天 去 看望 长城 。",
+       "e": "The Great Wall isn't lonely. Say 去长城玩儿 or 参观长城.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Which one can you 看望?",
+      "o": [
+       "新开的商店",
+       "一座有名的山",
+       "生病的同学"
+      ],
+      "a": 2
+     }
+    },
+    {
+     "t": "Why not 恭喜 on a birthday?",
+     "b": [
+      "恭喜 celebrates something somebody has got or done: a wedding, a baby, a new job, a passed exam. Good news first, then 恭喜！",
+      "Birthdays and holidays come to everyone, so they take a wish with 祝: 祝你生日快乐. One famous exception is the New Year greeting 恭喜发财, “may you get rich”."
+     ],
+     "ex": [
+      {
+       "s": "听说 你 找到 工作 了 ， 恭喜 恭喜 ！",
+       "e": "I hear you've found a job. Congratulations!",
+       "ok": true
+      },
+      {
+       "s": "祝 你 生日 快乐 ！",
+       "e": "Happy birthday to you!",
+       "ok": true
+      },
+      {
+       "s": "恭喜 你 周末 愉快 ！",
+       "e": "A nice weekend is a wish, not an achievement: 祝你周末愉快.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Your neighbour has just had a baby girl. You say:",
+      "o": [
+       "恭喜恭喜！",
+       "祝你成功！",
+       "周末愉快！"
+      ],
+      "a": 0
+     }
+    }
+   ],
+   "story": {
+    "en": "Back in the Hutong",
+    "zh": "回到胡同",
+    "b": "teahouse",
+    "o": "🏮 14 38 18; 🏮 86 38 18; 👵 32 90 42; 👧 66 92 40; 🧳 90 94 20",
+    "p": [
+     {
+      "s": "林晓雨 拉 着 箱子 走进 胡同 ， 闻 到 了 饺子 的 味道 。 明天 是 表姐 的 婚礼 ， 她 好不容易 才 请 了 三 天 假 。",
+      "e": "Lin Xiaoyu pulled her suitcase into the hutong and smelt dumplings. Tomorrow was her cousin's wedding, and she had only just managed to get three days off."
+     },
+     {
+      "s": "茶馆 门口 ， 姥姥 早就 站 在 那儿 迎接 她 了 。 “ 我 的 宝贝 回来 了 ！ ”",
+      "e": "Grandma had long been standing at the teahouse door to welcome her. “My darling is back!”"
+     },
+     {
+      "s": "晓雨 放下 箱子 ， 跑 过去 拥抱 她 。 姥姥 的 手 还是 那么 暖和 ， 可是 人 瘦 了 许多 ， 衣服 都 显得 大 了 。",
+      "e": "Xiaoyu put down her suitcase and ran over to hug her. Grandma's hands were as warm as ever, but she had grown much thinner; even her clothes looked too big."
+     },
+     {
+      "s": "“ 您 是不是 没 好好 吃饭 ？ ” “ 谁 说 的 ？ 我 一 顿 能 吃 二十 个 饺子 ！ ” 姥姥 亲切 地 笑 了 。",
+      "e": "“Have you not been eating properly?” “Says who? I can eat twenty dumplings in one go!” Grandma gave a warm smile."
+     },
+     {
+      "s": "第二 天 ， 亲朋好友 都 来 了 。 有的 是 来 看 新娘 的 ， 有的 好像 是 来 吃 糖 的 。",
+      "e": "The next day all the friends and relatives came. Some were there to see the bride; others, it seemed, were there for the sweets."
+     },
+     {
+      "s": "音乐 响 了 ， 新郎 和 新娘 走 进来 ， 大家 热烈 地 鼓掌 。 新郎 紧张 得 差点儿 走错 方向 。",
+      "e": "The music started, the bride and groom walked in, and everyone clapped enthusiastically. The groom was so nervous that he nearly went the wrong way."
+     },
+     {
+      "s": "姥姥 一边 笑 一边 擦 眼泪 。 晓雨 坐 在 她 旁边 ， 心里 想 ： 有 亲人 在 身边 真 好 。",
+      "e": "Grandma laughed and wiped away tears at the same time. Sitting beside her, Xiaoyu thought: how good it is to have family near."
+     },
+     {
+      "s": "“ 恭喜 ， 恭喜 ！ ” 门口 忽然 有人 大声 喊 。 晓雨 回头 一 看 ： 啊 ， 是 他 ！",
+      "e": "“Congratulations, congratulations!” somebody suddenly shouted at the door. Xiaoyu looked round. Ah, it was him!"
+     }
+    ],
+    "qs": [
+     {
+      "q": "晓雨请了几天假？",
+      "o": [
+       "两天",
+       "三天",
+       "一个星期"
+      ],
+      "a": 1
+     },
+     {
+      "q": "晓雨拥抱姥姥的时候，发现了什么？",
+      "o": [
+       "姥姥瘦了很多",
+       "姥姥买了新衣服",
+       "姥姥哭了"
+      ],
+      "a": 0
+     },
+     {
+      "q": "新郎为什么差点儿走错方向？",
+      "o": [
+       "他没睡好",
+       "他在找糖吃",
+       "他太紧张了"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "1b",
+   "en": "Polite to Strangers",
+   "zh": "您贵姓？",
+   "icon": "🪪",
+   "lead": {
+    "en": "You're collecting a parcel for your neighbour, and the queue is full of people to be polite to. Is she a Miss, a Mrs or an aunty? Choose carefully: she's holding your parcel.",
+    "b": "office",
+    "o": "👩‍💼 32 86 42; 📦 62 84 30; ❓ 60 36 16 12; 😅 86 92 24"
+   },
+   "pics": [
+    [
+     {
+      "b": "street",
+      "o": "👴 32 90 46; 💬 56 40 18; 🐶 76 92 34",
+      "s": "大爷 客气 地 问 小狗 贵姓 。",
+      "e": "The old man politely asks the puppy its surname.",
+      "hint": "Old man politely asks a puppy its surname"
+     },
+     {
+      "b": "street",
+      "o": "🐶 46 92 48; 🎀 60 52 18 15; 💅 78 86 18; ✨ 18 46 16",
+      "s": "小狗 希望 大家 称 她 王 小姐 。",
+      "e": "The puppy would like everyone to call her Miss Wang.",
+      "hint": "The puppy wants to be called Miss Wang"
+     },
+     {
+      "b": "office",
+      "o": "🐶 28 92 40; 🪪 70 78 48 -4; 🐱 58 70 15 -4; 😨 90 94 18",
+      "s": "身份证 上 的 照片 不 是 她 本人 。",
+      "e": "The photo on the ID card isn't of her.",
+      "hint": "The ID photo is not of her"
+     }
+    ],
+    [
+     {
+      "b": "street",
+      "o": "🐥 24 92 26; ❓ 40 56 16 10; 🐯 70 90 48",
+      "s": "小鸡 向 老虎 打听 茶馆 在 哪儿 。",
+      "e": "The chick asks the tiger where the teahouse is.",
+      "hint": "A chick asks a tiger for the teahouse"
+     },
+     {
+      "b": "teahouse",
+      "o": "🏮 14 38 18; 🐯 56 90 50; 🫖 86 92 24; 🐥 18 94 20",
+      "s": "热心 的 老虎 说 自己 就 是 主人 。",
+      "e": "The helpful tiger says that he himself is the owner.",
+      "hint": "The helpful tiger says he is the owner"
+     },
+     {
+      "b": "teahouse",
+      "o": "📋 60 88 56; 🍗 52 62 16; 🍳 68 82 17; 😱 18 92 30",
+      "s": "菜单 上 全 是 小鸡 的 熟人 。",
+      "e": "Everybody on the menu is someone the chick knows.",
+      "hint": "The whole menu is people the chick knows"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "Never use 贵 on yourself",
+     "b": [
+      "贵 lifts the other person up: 您贵姓？ is “your honourable surname?” So answering 我贵姓马 is like introducing yourself as “the honourable me”.",
+      "Just say 我姓马. Old-school polite people reply 免贵姓马, “please skip the honourable”. And 贵姓 is for surnames only; it can't ask for a first name."
+     ],
+     "ex": [
+      {
+       "s": "我 姓 马 ， 您 贵姓 ？",
+       "e": "My surname is Ma. May I ask yours?",
+       "ok": true
+      },
+      {
+       "s": "免贵 姓 王 。",
+       "e": "My surname is Wang. (modest and polite)",
+       "ok": true
+      },
+      {
+       "s": "我 贵姓 李 。",
+       "e": "You're praising yourself. Say 我姓李.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Someone asks 您贵姓？ Best answer:",
+      "o": [
+       "我贵姓张。",
+       "您姓张。",
+       "我姓张。"
+      ],
+      "a": 2
+     }
+    },
+    {
+     "t": "Is it safe to say 小姐?",
+     "b": [
+      "With a surname, yes: 王小姐 is polite. Shouted on its own at a stranger, it can offend in parts of mainland China, where the word also has a sleazy meaning. In Taiwan it's perfectly normal.",
+      "So what do you call a waitress? 服务员 or 你好 is always fine. For an older woman, 大妈 may hurt if she feels young; 阿姨 is gentler."
+     ],
+     "ex": [
+      {
+       "s": "李 小姐 ， 这 是 您 的 房间 。",
+       "e": "Miss Li, this is your room.",
+       "ok": true
+      },
+      {
+       "s": "你好 ， 请 给 我 一 杯 水 。",
+       "e": "Hello, a glass of water, please.",
+       "ok": true
+      },
+      {
+       "s": "小姐 ！ 过来 ！",
+       "e": "Rude anywhere, and offensive to many mainland women. Try 你好 or 服务员.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "In a Beijing restaurant, the safest call is:",
+      "o": [
+       "服务员！",
+       "小姐！",
+       "太太！"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "A 熟人 is not quite a friend",
+     "b": [
+      "熟人 is anyone you know and recognise: a neighbour, an old colleague, the man at the noodle shop. You may never have had a real chat. A 朋友 is closer.",
+      "熟人 have their uses, though. People say 熟人好办事: things get done more easily when you know somebody there."
+     ],
+     "ex": [
+      {
+       "s": "我 在 飞机 上 碰见 了 一 个 熟人 。",
+       "e": "I ran into someone I know on the plane.",
+       "ok": true
+      },
+      {
+       "s": "这儿 的 老板 是 熟人 ， 不用 担心 。",
+       "e": "The owner here is someone I know, so don’t worry.",
+       "ok": true
+      },
+      {
+       "s": "她 是 我 最好 的 熟人 。",
+       "e": "You can't have a “best acquaintance”. Say 最好的朋友.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Who is most likely just a 熟人?",
+      "o": [
+       "你的姐姐",
+       "楼下卖水果的人",
+       "你最好的朋友"
+      ],
+      "a": 1
+     }
+    }
+   ],
+   "story": {
+    "en": "What the Neighbour Said",
+    "zh": "邻居的话",
+    "b": "street",
+    "o": "👴 32 90 46; 👧 70 92 40; 💬 52 40 16; 🧧 90 92 16 10",
+    "p": [
+     {
+      "s": "进来 的 是 邻居 王 大爷 。 胡同 里 的 人 都 称 他 “ 活 地图 ” ， 什么 事 都 可以 跟 他 打听 。",
+      "e": "In came their neighbour, Uncle Wang. Everyone in the hutong called him “the living map”; you could ask him about anything."
+     },
+     {
+      "s": "他 热心 地 帮 主人 接待 客人 ， 跟 每 个 人 握手 ， 比 新郎 还 忙 。",
+      "e": "He eagerly helped the hosts receive the guests, shaking hands with everyone. He was busier than the groom."
+     },
+     {
+      "s": "“ 小伙子 ， 您 贵姓 ？ ” “ 王 大爷 ， 我 就 是 新郎 啊 ！ ” 大家 都 笑 了 。",
+      "e": "“Young man, may I ask your surname?” “Uncle Wang, I’m the groom!” Everyone laughed."
+     },
+     {
+      "s": "在 这么 多 熟人 中间 ， 他 一 眼 就 看见 了 晓雨 ， 走 过来 小声 问 ： “ 你 这 次 能 住 几 天 ？ ”",
+      "e": "Among so many familiar faces he spotted Xiaoyu at once, came over and asked quietly, “How many days can you stay this time?”"
+     },
+     {
+      "s": "“ 后天 就 走 ， 上海 的 工作 太 忙 了 。 ” 晓雨 说 。",
+      "e": "“I'm leaving the day after tomorrow. Work in Shanghai is too busy,” said Xiaoyu."
+     },
+     {
+      "s": "王 大爷 不 笑 了 。 “ 你 姥姥 年纪 大 了 ， 茶馆 里 常常 一 个 客人 也 没有 。 你 多 陪陪 她 吧 。 ”",
+      "e": "Uncle Wang stopped smiling. “Your grandma is getting on, and often there isn't a single customer in the teahouse. Spend more time with her.”"
+     },
+     {
+      "s": "晓雨 心里 一 紧 ， 嘴 里 的 糖 忽然 也 不 甜 了 。 她 赶紧 去 找 姥姥 。",
+      "e": "Xiaoyu's heart tightened, and the sweet in her mouth suddenly didn't taste sweet any more. She hurried off to find Grandma."
+     },
+     {
+      "s": "婚礼 的 音乐 还 在 响 ， 姥姥 正 扶 着 椅子 慢慢 站 起来 ， 脸色 很 白 。 “ 姥姥 ， 您 怎么 了 ？ ”",
+      "e": "The wedding music was still playing. Grandma was holding on to a chair and slowly getting up, her face very pale. “Grandma, what’s wrong?”"
+     },
+     {
+      "s": "“ 没事 ， 站 久 了 有点儿 累 。 ” 姥姥 亲切 地 拍拍 她 的 手 ， “ 晚上 回去 ， 我 有 话 跟 你 说 。 ”",
+      "e": "“It's nothing, I'm just a bit tired from standing so long.” Grandma patted her hand kindly. “When we're back tonight, there's something I want to tell you.”"
+     }
+    ],
+    "qs": [
+     {
+      "q": "王大爷在婚礼上做什么？",
+      "o": [
+       "帮主人接待客人",
+       "给大家唱歌",
+       "给新娘画画儿"
+      ],
+      "a": 0
+     },
+     {
+      "q": "王大爷为什么让晓雨多陪陪姥姥？",
+      "o": [
+       "姥姥想去上海",
+       "姥姥要参加婚礼",
+       "姥姥年纪大了，茶馆客人很少"
+      ],
+      "a": 2
+     },
+     {
+      "q": "姥姥说晚上要做什么？",
+      "o": [
+       "去医院看病",
+       "跟晓雨说话",
+       "给客人倒茶"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "2a",
+   "en": "Love and Quarrels",
+   "zh": "恋爱和吵架",
+   "icon": "🌹",
+   "lead": {
+    "en": "Your flatmate has a new boyfriend, and the couple next door have a new argument. The wall between you is very thin, so you're following both stories.",
+    "b": "room",
+    "o": "👂 22 78 30; 💑 74 86 42; 💢 48 42 16; 🍿 46 95 20"
+   },
+   "pics": [
+    [
+     {
+      "b": "room",
+      "o": "🐱 34 90 44; ❤️ 56 42 18; 🐟 76 82 32",
+      "s": "我 的 猫 在 跟 鱼 谈 恋爱 。",
+      "e": "My cat is dating a fish.",
+      "hint": "My cat is in love with a fish"
+     },
+     {
+      "b": "sea",
+      "o": "🐱 26 92 42; 💬 46 38 18; ❓ 60 60 16 10; 🫧 82 46 16; 🐟 78 84 32",
+      "s": "它们 完全 听 不 懂 彼此 的 话 。",
+      "e": "They don't understand a word the other says.",
+      "hint": "They can't understand each other's words at all"
+     },
+     {
+      "b": "kitchen",
+      "o": "🐱 44 90 48; 🍽️ 82 92 30; 🤤 16 92 20; 💭 74 46 26; 🐟 74 38 13",
+      "s": "猫 一 饿 就 特别 想 老婆 。",
+      "e": "As soon as the cat gets hungry, he really misses his wife.",
+      "hint": "Hunger always makes Cat really miss his wife"
+     }
+    ],
+    [
+     {
+      "b": "night",
+      "o": "🛏️ 68 90 52; 😴 74 70 26; 💤 88 34 16; 😡 22 90 34",
+      "s": "老婆 抱怨 老公 睡觉 太 吵 。",
+      "e": "The wife complains that her husband sleeps too noisily.",
+      "hint": "Wife complains her husband sleeps too noisily"
+     },
+     {
+      "b": "room",
+      "o": "😇 36 88 44; 🤫 74 90 32; ✨ 62 38 16",
+      "s": "老公 说 他 睡觉 从不 出 声音 。",
+      "e": "The husband says he never makes a sound when he sleeps.",
+      "hint": "Husband says he never makes a sound asleep"
+     },
+     {
+      "b": "night",
+      "o": "🐘 56 88 54; 💢 82 34 16; ⏰ 14 92 18; 😳 88 94 20",
+      "s": "楼上 的 大象 也 被 他 吵 醒 了 。",
+      "e": "The elephant upstairs was woken up by him too.",
+      "hint": "He woke up the elephant upstairs, too"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "Your 老公, but her 先生",
+     "b": [
+      "老公 and 老婆 are cosy, informal words. Use them for your own other half, or with close friends. They're everywhere in daily life, just not in a formal meeting.",
+      "Talking to a client or your boss about their other half? 您太太 and 您先生 are safer. 您老婆 sounds as if you're all at a barbecue."
+     ],
+     "ex": [
+      {
+       "s": "我 老公 今天 做饭 ， 快 来 吃 ！",
+       "e": "My husband's cooking today. Come and eat!",
+       "ok": true
+      },
+      {
+       "s": "张 经理 ， 您 太太 也 来 吗 ？",
+       "e": "Mr Zhang, is your wife coming too?",
+       "ok": true
+      },
+      {
+       "s": "张 经理 ， 您 老婆 也 来 吗 ？",
+       "e": "Too chummy for a manager: polite 您 clashes with casual 老婆. Say 您太太.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Asking an important client about her husband:",
+      "o": [
+       "您老公也来吗？",
+       "您先生也来吗？",
+       "你们家男的来吗？"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "吵 takes two, 骂 takes one",
+     "b": [
+      "吵架 is a match with two players, so you quarrel with someone: 跟他吵架. 骂 goes one way: somebody shouts, somebody listens. The listener comes straight after it: 骂我.",
+      "骂 covers both a telling-off and swearing. When a child says 妈妈骂我了, it usually just means Mum told them off."
+     ],
+     "ex": [
+      {
+       "s": "我 昨天 跟 弟弟 吵架 了 。",
+       "e": "I had a row with my little brother yesterday.",
+       "ok": true
+      },
+      {
+       "s": "我 又 被 老板 骂 了 。",
+       "e": "My boss told me off again.",
+       "ok": true
+      },
+      {
+       "s": "妈妈 跟 我 骂 了 。",
+       "e": "骂 isn't done “with” someone. Say 妈妈骂我了.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "He broke a cup and Mum shouted at him:",
+      "o": [
+       "他骂妈妈了。",
+       "他跟妈妈骂了。",
+       "他被妈妈骂了。"
+      ],
+      "a": 2
+     }
+    },
+    {
+     "t": "怪 can be a compliment",
+     "b": [
+      "You know 怪 as “blame” (别怪我) and “strange” (很怪). Now put it before an adjective and add 的: 怪好吃的. It means “really rather tasty”, and it's warm and chatty.",
+      "Don't forget that 的 at the end. This 怪 is for conversation, not for reports. Your boss will not expect 今年的成绩怪好的."
+     ],
+     "ex": [
+      {
+       "s": "这 只 小猫 怪 可爱 的 。",
+       "e": "This kitten is rather adorable.",
+       "ok": true
+      },
+      {
+       "s": "都 是 我 不 好 ， 别 怪 他 。",
+       "e": "It's all my fault. Don't blame him.",
+       "ok": true
+      },
+      {
+       "s": "外面 怪 很 冷 的 。",
+       "e": "怪 already means “quite”, so 很 has to go: 怪冷的.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Your friend tastes your soup: 怪好喝的！ They think it is:",
+      "o": [
+       "rather nice",
+       "very strange",
+       "your fault"
+      ],
+      "a": 0
+     }
+    }
+   ],
+   "story": {
+    "en": "A Cup of Tea",
+    "zh": "一杯茶",
+    "b": "teahouse",
+    "o": "🏮 14 38 18; 👵 28 90 42; 👧 76 90 42; 🍵 52 94 20",
+    "p": [
+     {
+      "s": "婚礼 结束 了 ， 那 对 年轻 的 夫妇 高兴 地 跟 大家 说 再见 。 回家 的 路上 ， 姥姥 却 一 句 话 也 没 说 。",
+      "e": "The wedding was over, and the young couple said a happy goodbye to everyone. But on the way home, Grandma didn't say a single word."
+     },
+     {
+      "s": "晓雨 讲 了 一 个 笑话 ， 姥姥 没 笑 。 以前 ， 再 冷 的 笑话 她 也 会 笑 的 。",
+      "e": "Xiaoyu told a joke. Grandma didn’t laugh. She used to laugh at even the worst jokes."
+     },
+     {
+      "s": "胡同 里 闹 了 一 天 ， 现在 终于 安静 了 。 回到 茶馆 ， 姥姥 给 晓雨 倒 了 一 杯 茶 。",
+      "e": "After a whole day of commotion the hutong was finally quiet. Back at the teahouse, Grandma poured Xiaoyu a cup of tea."
+     },
+     {
+      "s": "“ 有 件 事 ， 我 谁 也 没 告诉 。 下 个 月 ， 我 不 打算 再 开 茶馆 了 。 ”",
+      "e": "“There's something I haven't told anyone. From next month, I don't plan to run the teahouse any more.”"
+     },
+     {
+      "s": "晓雨 吃 了 一 惊 ， 手 里 的 杯子 差点儿 掉 了 。 “ 为什么 ？ 您 从不 抱怨 累 啊 ！ ”",
+      "e": "Xiaoyu was so startled that she nearly dropped her cup. “Why? You never complain about being tired!”"
+     },
+     {
+      "s": "“ 我 只是 忍 着 没 说 。 客人 越来越 少 ， 我 也 老 了 。 ” 姥姥 的 声音 很 轻 。",
+      "e": "“I just put up with it and kept quiet. There are fewer and fewer customers, and I'm old now.” Grandma's voice was very soft."
+     },
+     {
+      "s": "“ 您 怎么 不 早点儿 告诉 我 ？ 亲人 应该 彼此 沟通 啊 ！ ” 晓雨 的 声音 大 了 起来 。",
+      "e": "“Why didn't you tell me sooner? Families should talk to each other!” Xiaoyu's voice grew louder."
+     },
+     {
+      "s": "“ 我 怕 你 担心 。 别 跟 我 吵 ， 好 吗 ？ ” 姥姥 低 着 头 说 。",
+      "e": "“I was afraid you'd worry. Don't quarrel with me, all right?” said Grandma, her head lowered."
+     },
+     {
+      "s": "相处 了 这么 多 年 ， 她们 从来 没 这样 说 过 话 。 桌子 上 的 茶 慢慢 凉 了 ， 谁 也 没 喝 。",
+      "e": "In all their years together, they had never spoken like this. The tea on the table slowly went cold, and neither of them drank it."
+     }
+    ],
+    "qs": [
+     {
+      "q": "回家的路上，姥姥怎么样？",
+      "o": [
+       "一直在笑",
+       "一句话也没说",
+       "讲了一个笑话"
+      ],
+      "a": 1
+     },
+     {
+      "q": "姥姥下个月有什么打算？",
+      "o": [
+       "去上海看晓雨",
+       "参加一个婚礼",
+       "不再开茶馆了"
+      ],
+      "a": 2
+     },
+     {
+      "q": "姥姥为什么没早点儿告诉晓雨？",
+      "o": [
+       "怕晓雨担心",
+       "她忘了",
+       "晓雨没接电话"
+      ],
+      "a": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "2b",
+   "en": "Broken Hearts, Safe Secrets",
+   "zh": "失恋和秘密",
+   "icon": "💔",
+   "lead": {
+    "en": "Your best friend has been dumped and is crying into the hotpot. She has also just told you an enormous secret, and your phone won't stop buzzing.",
+    "b": "teahouse",
+    "o": "😭 34 86 42; 🍲 64 94 34; 🤐 88 86 24; 📱 90 50 14 12"
+   },
+   "pics": [
+    [
+     {
+      "b": "snow",
+      "o": "⛄ 46 90 50; 💔 76 48 20 10; 😢 82 92 24",
+      "s": "雪人 失恋 了 ， 哭 得 很 伤心 。",
+      "e": "The snowman has had his heart broken and is crying bitterly.",
+      "hint": "Dumped, the snowman is crying his heart out"
+     },
+     {
+      "b": "room",
+      "o": "⛄ 34 90 46; ☕ 64 84 24; 🤗 86 90 28; ♨️ 64 48 14",
+      "s": "朋友 用 一 杯 热 茶 安慰 他 。",
+      "e": "A friend comforts him with a cup of hot tea.",
+      "hint": "A friend comforts him with some hot tea"
+     },
+     {
+      "b": "room",
+      "o": "💧 32 94 20; 💦 54 94 24; 🎩 42 76 24 -14; 🥕 60 86 16 30; 😭 84 88 28",
+      "s": "朋友 舍不得 擦 掉 地上 的 水 。",
+      "e": "His friend can't bear to wipe up the water on the floor.",
+      "hint": "Friend can't bear to wipe up the water"
+     }
+    ],
+    [
+     {
+      "b": "office",
+      "o": "🤫 34 88 42; 💬 58 42 18; 🦜 78 86 36",
+      "s": "我 悄悄 地 告诉 了 小鸟 一 个 秘密 。",
+      "e": "I quietly told the little bird a secret.",
+      "hint": "I quietly told the little bird a secret"
+     },
+     {
+      "b": "office",
+      "o": "🦜 38 64 40; 📢 64 52 26; 😮 20 94 24; 😲 50 94 24; 🤭 80 94 24",
+      "s": "小鸟 马上 把 秘密 转告 给 了 全公司 。",
+      "e": "The bird immediately passed the secret on to the whole company.",
+      "hint": "The bird immediately tells the whole company"
+     },
+     {
+      "b": "office",
+      "o": "😳 30 92 42; 😂 68 72 32; 👔 68 91 22; 🦜 90 50 20",
+      "s": "连 经理 都 在 背后 笑 我 。",
+      "e": "Even the manager is laughing at me behind my back.",
+      "hint": "Even the manager laughs behind my back"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "分手 needs a 跟",
+     "b": [
+      "In English you can “dump” someone. In Chinese the two of you “part hands”, so the other person goes in front with 跟: 我跟他分手了. Nothing can follow 分手.",
+      "For married couples the word is 离婚, with exactly the same grammar. 失恋 is the heartache afterwards, so only the one left crying says 我失恋了."
+     ],
+     "ex": [
+      {
+       "s": "她 上个月 跟 男朋友 分手 了 。",
+       "e": "She broke up with her boyfriend last month.",
+       "ok": true
+      },
+      {
+       "s": "他 失恋 了 ， 天天 吃 冰激凌 。",
+       "e": "He's heartbroken and eats ice cream every day.",
+       "ok": true
+      },
+      {
+       "s": "我 昨天 分手 他 了 。",
+       "e": "分手 can't take an object. Say 我昨天跟他分手了.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "“I broke up with him” is:",
+      "o": [
+       "我跟他分手了。",
+       "我分手他了。",
+       "我把他分手了。"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "When 傻 means “I love you”",
+     "b": [
+      "傻孩子 from a grandmother is a hug in two words. Couples call each other 傻瓜 as well. 傻 can laugh gently at a soft heart: too kind, too trusting.",
+      "But tone and closeness do all the work. Say 你傻吗？ to a stranger and you've started a fight. 笨 is different: it means slow to learn or clumsy."
+     ],
+     "ex": [
+      {
+       "s": "傻 孩子 ， 哭 什么 ？ 有 妈妈 呢 。",
+       "e": "Silly thing, why are you crying? Mum's here.",
+       "ok": true
+      },
+      {
+       "s": "我 太 笨 了 ， 学 了 三 年 还 不 会 游泳 。",
+       "e": "I'm so slow. Three years of lessons and I still can't swim.",
+       "ok": true
+      },
+      {
+       "s": "先生 ， 您 真 傻 ， 这边 才 是 门口 。",
+       "e": "To a stranger this is a plain insult, even with 您.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Your girlfriend smiles and says 你真傻. She probably:",
+      "o": [
+       "wants to break up",
+       "finds you sweet",
+       "thinks you failed a test"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "Does anyone 关闭 a bedroom door?",
+     "b": [
+      "At home you 关 things: 关门, 关灯, 关电脑. 关闭 is the official version, for notices, news and software. Airports, roads and factories 关闭.",
+      "It's also the word when a business closes for good: 工厂关闭了. The corner shop shutting for the night is just 关门了."
+     ],
+     "ex": [
+      {
+       "s": "因为 大雪 ， 机场 关闭 了 。",
+       "e": "The airport is closed because of heavy snow.",
+       "ok": true
+      },
+      {
+       "s": "睡觉 以前 别 忘 了 关 灯 。",
+       "e": "Don't forget to turn off the light before bed.",
+       "ok": true
+      },
+      {
+       "s": "妈 ， 帮 我 关闭 一下 门 。",
+       "e": "You sound like a loudspeaker. At home it's 关一下门.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Which one sounds like a news report?",
+      "o": [
+       "他把灯关了。",
+       "超市关门了。",
+       "这条路今晚关闭。"
+      ],
+      "a": 2
+     }
+    }
+   ],
+   "story": {
+    "en": "Under the Lamp",
+    "zh": "灯下的姥姥",
+    "b": "night",
+    "o": "👵 38 90 46; 🍵 68 92 22; 🍵 86 94 20; 🕯️ 72 62 18",
+    "p": [
+     {
+      "s": "晓雨 低下 头 。 其实 她 是 在 怪 自己 ： 这么 久 没 回来 ， 什么 都 不 知道 。",
+      "e": "Xiaoyu lowered her head. It was really herself she blamed: she had been away so long, and she knew nothing."
+     },
+     {
+      "s": "“ 傻 孩子 ， 快 去 睡 吧 。 关闭 茶馆 的 事 是 个 秘密 ， 先 别 告诉 王 大爷 。 他 一旦 知道 ， 全 胡同 就 都 知道 了 。 ”",
+      "e": "“Silly child, off to bed. Closing the teahouse is a secret, so don't tell Uncle Wang yet. Once he knows, the whole hutong will know.”"
+     },
+     {
+      "s": "晓雨 躺 在 床上 ， 怎么 也 睡 不 着 。 那 个 秘密 像 一 只 小猫 ， 在 她 心里 走来走去 。",
+      "e": "Xiaoyu lay in bed and could not get to sleep. The secret was like a kitten, pacing up and down in her heart."
+     },
+     {
+      "s": "夜里 ， 楼下 有 很 轻 的 声音 。 她 悄悄 走下 楼 ， 不 小心 碰 了 一下 椅子 ， 自己 先 吓 了 一 跳 。",
+      "e": "In the night there was a faint sound downstairs. She crept down and accidentally bumped a chair, giving herself a fright."
+     },
+     {
+      "s": "幸亏 姥姥 没 听见 。 她 一 个 人 坐 在 灯 下 ， 一 遍 一 遍 地 擦 着 那些 旧 茶杯 。",
+      "e": "Luckily Grandma didn't hear. She was sitting alone under the lamp, wiping those old teacups again and again."
+     },
+     {
+      "s": "她 擦 得 那么 慢 ， 好像 在 跟 每 个 杯子 谈话 。 有 一 个 杯子 已经 很 干净 了 ， 她 还 在 擦 。",
+      "e": "She wiped them so slowly that she seemed to be having a talk with each one. One cup was already perfectly clean, and still she went on wiping it."
+     },
+     {
+      "s": "原来 ， 姥姥 也 舍不得 。 晓雨 站 在 她 背后 ， 想 过去 安慰 她 ， 却 不 知道 该 怎么 劝 。",
+      "e": "So Grandma couldn't bear to let it go either. Xiaoyu stood behind her, wanting to go over and comfort her, but not knowing what to say."
+     },
+     {
+      "s": "她 看 了 看 手机 上 的 火车票 ： 后天 早上 八 点 ， 北京 到 上海 。",
+      "e": "She looked at the train ticket on her phone: 8 a.m. the day after tomorrow, Beijing to Shanghai."
+     }
+    ],
+    "qs": [
+     {
+      "q": "姥姥为什么不让晓雨告诉王大爷？",
+      "o": [
+       "王大爷会生气",
+       "王大爷会告诉别人",
+       "王大爷要买茶馆"
+      ],
+      "a": 1
+     },
+     {
+      "q": "夜里，姥姥在楼下做什么？",
+      "o": [
+       "擦旧茶杯",
+       "跟王大爷谈话",
+       "收拾行李"
+      ],
+      "a": 0
+     },
+     {
+      "q": "晓雨为什么没过去安慰姥姥？",
+      "o": [
+       "她太累了",
+       "她还在生气",
+       "她不知道该怎么劝"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "3a",
+   "en": "All Grown Up",
+   "zh": "孩子长大了",
+   "icon": "🧳",
+   "lead": {
+    "en": "Your son turned eighteen this morning and is leaving for university this afternoon. You are perfectly calm. You are also hiding thirty eggs in his suitcase.",
+    "b": "station",
+    "o": "🚆 26 80 42; 🥹 44 92 36; 🧳 74 92 32; 🥚 68 62 13 -10; 🥚 82 62 13 12"
+   },
+   "pics": [
+    [
+     {
+      "b": "room",
+      "o": "🧔 44 90 50; 🍼 68 84 20 -20; 🧸 88 92 24; 👵 14 90 28",
+      "s": "妈妈 一直 把 我 当成 小 宝贝 。",
+      "e": "Mum has always treated me as her little darling.",
+      "hint": "Mum always treats me as a little darling"
+     },
+     {
+      "b": "room",
+      "o": "🧔 34 86 46; 👔 34 97 20; 🎂 76 92 40",
+      "s": "可是 我 十 年 前 就 成年 了 。",
+      "e": "But I came of age ten years ago.",
+      "hint": "But I came of age ten years ago!"
+     },
+     {
+      "b": "room",
+      "o": "🧔 30 92 44; 🐶 70 90 42; 🕶️ 69 65 24; 👀 88 40 14",
+      "s": "她 还 找 了 一 只 狗 看 着 我 。",
+      "e": "She even found a dog to keep an eye on me.",
+      "hint": "She even found a dog to watch me"
+     }
+    ],
+    [
+     {
+      "b": "park",
+      "o": "😭 34 88 44; 📱 66 92 24 14; 💐 86 92 24; 💔 66 46 14",
+      "s": "爸爸 告别 了 他 亲爱 的 手机 。",
+      "e": "Dad said farewell to his beloved phone.",
+      "hint": "Dad said goodbye to his beloved phone"
+     },
+     {
+      "b": "night",
+      "o": "👨 34 90 42; 📱 62 86 24; ❤️ 62 44 14; 🌙 86 34 18",
+      "s": "这 部 手机 陪伴 了 他 八 年 。",
+      "e": "This phone had kept him company for eight years.",
+      "hint": "This phone was at his side for years"
+     },
+     {
+      "b": "park",
+      "o": "👨 28 92 42; 🐦 70 60 34; ✉️ 70 72 18 8; 💨 90 50 14",
+      "s": "他 只好 靠 小鸟 给 朋友 送 信 。",
+      "e": "He has to rely on a little bird to take letters to his friends.",
+      "hint": "Now he must rely on birds for post"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "Do you have 子女 or 孩子?",
+     "b": [
+      "子女 lives on forms, in law and in the news. 儿女 is warmer, a little literary, and often means grown-up children. In everyday chat, everyone says 孩子.",
+      "So a form may ask about 子女, but the granny on the bench will ask 你有孩子吗？ Answer the granny with 孩子 too."
+     ],
+     "ex": [
+      {
+       "s": "你 有 几 个 孩子 ？",
+       "e": "How many children do you have?",
+       "ok": true
+      },
+      {
+       "s": "父母 都 希望 儿女 过 得 幸福 。",
+       "e": "All parents hope their children will have happy lives.",
+       "ok": true
+      },
+      {
+       "s": "我 的 子女 在 外面 踢 球 呢 。",
+       "e": "It sounds like a government report on football. Say 我的孩子.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Where would you most likely see 子女?",
+      "o": [
+       "跟朋友聊天儿的时候",
+       "公司的表上",
+       "给孩子讲故事的时候"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "How do you say someone has died?",
+     "b": [
+      "死 is a perfectly correct word, but used of someone's family it lands like a slap. 去世 is respectful and always safe. In speech you'll also hear the soft 走了, “has gone”.",
+      "去世 is only for people, and nothing follows it. Plants and phone batteries just 死了 or 没电了."
+     ],
+     "ex": [
+      {
+       "s": "他 爷爷 去年 去世 了 。",
+       "e": "His grandfather passed away last year.",
+       "ok": true
+      },
+      {
+       "s": "你 奶奶 是 什么 时候 死 的 ？",
+       "e": "Painfully blunt. Ask 您奶奶是什么时候去世的？",
+       "ok": false
+      },
+      {
+       "s": "我 忘 了 浇 水 ， 花 都 去世 了 。",
+       "e": "去世 is for people. The flowers 死了.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Your colleague lost his father. You say you heard that:",
+      "o": [
+       "他父亲去世了",
+       "他父亲死了",
+       "他父亲告别了"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "Careful who you call 亲爱的",
+     "b": [
+      "English “Dear Mr Wang” is only a politeness. 亲爱的王经理 is not: 亲爱的 has real affection in it. It belongs with family, partners, children and close female friends.",
+      "For letters to bosses, clients and teachers, use 尊敬的: 尊敬的王经理. Or just write 王经理，您好！, which suits most emails."
+     ],
+     "ex": [
+      {
+       "s": "亲爱 的 ， 你 到 家 了 吗 ？",
+       "e": "Darling, are you home yet?",
+       "ok": true
+      },
+      {
+       "s": "尊敬 的 王 经理 ， 您 好 ！",
+       "e": "Dear Mr Wang, (formal letter)",
+       "ok": true
+      },
+      {
+       "s": "亲爱 的 王 经理 ， 我 想 请 两 天 假 。",
+       "e": "Far too intimate for a boss. Use 尊敬的 or just 王经理，您好.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "You are writing to a professor you have never met:",
+      "o": [
+       "亲爱的李教授",
+       "我的宝贝李教授",
+       "尊敬的李教授"
+      ],
+      "a": 2
+     }
+    }
+   ],
+   "story": {
+    "en": "Slower and Slower",
+    "zh": "越走越慢",
+    "b": "street",
+    "o": "🏠 80 72 42; 👵 74 88 28; 👧 32 92 44; 🧳 56 94 22",
+    "p": [
+     {
+      "s": "离开 那天 早上 ， 天 还 没 亮 ， 厨房 里 就 有 了 声音 。 姥姥 给 晓雨 做 了 早饭 ： 牛奶 、 鸡蛋 ， 还有 一 大 盘 饺子 。",
+      "e": "On the morning of her departure, there were noises in the kitchen before it was even light. Grandma had made Xiaoyu breakfast: milk, eggs and a huge plate of dumplings."
+     },
+     {
+      "s": "“ 姥姥 ， 这些 够 五 个 人 吃 了 ！ ” 姥姥 总是 把 她 当成 小孩子 。",
+      "e": "“Grandma, this is enough for five people!” Grandma always treated her like a little girl."
+     },
+     {
+      "s": "可是 这 一 次 ， 姥姥 把 一 包 茶叶 放进 她 的 包 里 ， 说 ： “ 你 已经 成年 了 ， 应该 有 你 个人 的 生活 ， 不用 为 我 担心 。 ”",
+      "e": "But this time, Grandma put a packet of tea in her bag and said, “You're grown up now. You should have your own life. There's no need to worry about me.”"
+     },
+     {
+      "s": "“ 那 谁 陪 您 呢 ？ ” “ 我 拥有 这么 多 茶杯 ， 还 怕 没有 伴儿 ？ ” 姥姥 笑 着 说 。",
+      "e": "“Then who will keep you company?” “I own all these teacups. How could I be short of company?” said Grandma with a smile."
+     },
+     {
+      "s": "晓雨 告别 了 姥姥 ， 拉 着 箱子 往 外 走 ， 却 越 走 越 慢 。 箱子 不 重 ， 重 的 是 那 包 茶叶 。",
+      "e": "Xiaoyu said goodbye to Grandma and walked off, pulling her suitcase, but she went slower and slower. The suitcase wasn't heavy. It was the packet of tea that was heavy."
+     },
+     {
+      "s": "小时候 ， 是 姥姥 陪伴 她 在 茶馆 里 写 作业 的 。 她 靠 在 姥姥 身边 ， 写 着 写 着 就 睡着 了 。",
+      "e": "When she was little, it was Grandma who had kept her company in the teahouse as she did her homework. She would lean against Grandma, writing and writing until she fell asleep."
+     },
+     {
+      "s": "姥姥 又 要 看 店 ， 又 要 看 孩子 ， 却 从来 没 说 过 累 。",
+      "e": "Grandma had had the shop to mind and a child to mind, yet she had never said she was tired."
+     },
+     {
+      "s": "晓雨 就 是 在 这 条 胡同 里 长大 成人 的 。 她 正 想 着 ， 前面 忽然 有人 叫 她 的 名字 。",
+      "e": "This was the hutong where Xiaoyu had grown up. She was still lost in thought when someone ahead suddenly called her name."
+     }
+    ],
+    "qs": [
+     {
+      "q": "姥姥把什么放进了晓雨的包里？",
+      "o": [
+       "一盘饺子",
+       "一个旧茶杯",
+       "一包茶叶"
+      ],
+      "a": 2
+     },
+     {
+      "q": "小时候，晓雨在哪儿写作业？",
+      "o": [
+       "在学校里",
+       "在茶馆里",
+       "在王大爷家"
+      ],
+      "a": 1
+     },
+     {
+      "q": "为什么说“重的是那包茶叶”？",
+      "o": [
+       "因为她舍不得姥姥",
+       "因为茶叶太多了",
+       "因为箱子坏了"
+      ],
+      "a": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "3b",
+   "en": "Partners and Surprises",
+   "zh": "伙伴和惊喜",
+   "icon": "🎁",
+   "lead": {
+    "en": "You and your best friend have opened a bakery. Today's order is a surprise birthday cake, and it has only now come up that neither of you can bake.",
+    "b": "kitchen",
+    "o": "👩‍🍳 28 88 42; 🎂 58 92 32; 👨‍🍳 84 88 38; 🔥 58 58 18"
+   },
+   "pics": [
+    [
+     {
+      "b": "shop",
+      "o": "👩 28 88 42; 🤝 50 74 20; 🐱 72 90 40; 🐟 92 94 16",
+      "s": "我 跟 猫 联合 开 了 一 家 鱼店 。",
+      "e": "I opened a fish shop together with a cat.",
+      "hint": "A cat and I opened a fish shop"
+     },
+     {
+      "b": "shop",
+      "o": "😊 26 86 38; 🐱 66 90 42; 🔑 88 84 18 15; 🐟 44 94 15; 💕 46 38 16",
+      "s": "我 非常 信任 这 个 小 伙伴 。",
+      "e": "I trust this little partner very much.",
+      "hint": "I trust this little partner very much"
+     },
+     {
+      "b": "shop",
+      "o": "🐱 40 90 52; 🦴 72 94 20 15; ⭐ 72 40 18; 👍 82 70 22; 😱 90 94 18",
+      "s": "它 吃 完 鱼 还 写 了 一 个 好评 。",
+      "e": "After finishing the fish it even wrote a good review.",
+      "hint": "Fish finished, it even wrote a good review"
+     }
+    ],
+    [
+     {
+      "b": "kitchen",
+      "o": "👨‍🍳 36 88 46; 🎂 74 92 36; 💦 58 40 14",
+      "s": "爸爸 亲自 给 妈妈 做 生日 蛋糕 。",
+      "e": "Dad is making Mum's birthday cake himself.",
+      "hint": "Dad himself makes Mum's birthday cake"
+     },
+     {
+      "b": "kitchen",
+      "o": "👨‍🍳 20 86 34; 🐶 72 88 46; 🍰 46 94 24",
+      "s": "善良 的 狗 替 他 尝 了 一 口 。",
+      "e": "The kind dog had a taste for him.",
+      "hint": "The kind dog tasted a mouthful for him"
+     },
+     {
+      "b": "room",
+      "o": "👩 26 88 40; ❗ 46 38 14; 🍽️ 58 94 32; 🐶 86 90 30; 😋 88 46 16",
+      "s": "妈妈 的 惊喜 是 一 个 空 盘子 。",
+      "e": "Mum's surprise is an empty plate.",
+      "hint": "Mum's surprise is an empty plate"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "Don't 亲自 brush your teeth",
+     "b": [
+      "亲自 isn't just “myself”. It says: someone else could have done this, or you'd expect them to, but this person bothered to come and do it. It shows respect, care or importance.",
+      "So the boss 亲自 pours your tea, and Grandma 亲自 makes you noodles. For anything you'd do alone anyway, use 自己."
+     ],
+     "ex": [
+      {
+       "s": "经理 亲自 去 机场 接 客人 。",
+       "e": "The manager is going to the airport in person to meet the guests.",
+       "ok": true
+      },
+      {
+       "s": "我 自己 回 家 就 可以 了 。",
+       "e": "I can get home by myself.",
+       "ok": true
+      },
+      {
+       "s": "我 每 天 早上 亲自 刷牙 。",
+       "e": "Who else would brush them? Drop 亲自, unless you're joking.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Which sentence deserves 亲自?",
+      "o": [
+       "校长____给学生做饭。",
+       "我每天____睡觉。",
+       "他____觉得很冷。"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "A gift for you: 替你 or 给你?",
+     "b": [
+      "替 means stepping into someone's place. 我替你买票 says you were meant to buy it, and I did it instead. If the thing is for you to receive, use 给: 我给你买了礼物.",
+      "替 also works for feelings. 我替你高兴 is what good friends say: I'm happy on your behalf."
+     ],
+     "ex": [
+      {
+       "s": "你 找到 工作 了 ？ 我 真 替 你 高兴 ！",
+       "e": "You've found a job? I'm so happy for you!",
+       "ok": true
+      },
+      {
+       "s": "他 病 了 ， 今天 我 替 他 上课 。",
+       "e": "He's ill, so I'm teaching for him today.",
+       "ok": true
+      },
+      {
+       "s": "生日 快乐 ！ 这 是 我 替 你 买 的 礼物 。",
+       "e": "This sounds as if you ran an errand for them. Say 给你买的礼物.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "小王 is ill, so you go to the meeting instead:",
+      "o": [
+       "我给小王开会。",
+       "我替小王开会。",
+       "我把小王开会。"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "Can you 好评 your teacher?",
+     "b": [
+      "No: 好评 is a thing, not an action. You give it or get it: 给个好评, 得到好评. To praise a person, use 称赞: 老师称赞了他.",
+      "Online sellers are very fond of the word. A little card in your parcel may beg you for 五星好评, a five-star review."
+     ],
+     "ex": [
+      {
+       "s": "这 家 饭店 有 很 多 好评 。",
+       "e": "This restaurant has lots of good reviews.",
+       "ok": true
+      },
+      {
+       "s": "老师 称赞 他 写 得 好 。",
+       "e": "The teacher praised him for writing well.",
+       "ok": true
+      },
+      {
+       "s": "经理 好评 了 我 的 工作 。",
+       "e": "好评 can't take an object. Say 经理称赞了我的工作.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "An online seller asks you for a review:",
+      "o": [
+       "请称赞一下！",
+       "请好评我！",
+       "请给个好评！"
+      ],
+      "a": 2
+     }
+    }
+   ],
+   "story": {
+    "en": "The Train She Didn't Take",
+    "zh": "没有坐上的火车",
+    "b": "teahouse",
+    "o": "🏮 14 38 18; 👧 32 90 42; 👵 70 90 42; ❤️ 51 42 16; 🫖 90 94 20",
+    "p": [
+     {
+      "s": "叫 她 的 是 王 大爷 ， 手 里 提 着 刚 买 的 菜 。 “ 这 就 走 ？ 你 舍得 吗 ？ ”",
+      "e": "It was Uncle Wang who had called her, carrying the vegetables he had just bought. “Off already? Can you bear to go?”"
+     },
+     {
+      "s": "晓雨 站住 了 。 她 想起 姥姥 亲自 做 的 那 盘 饺子 。 工作 可以 再 找 ， 这样 的 亲情 却 应该 珍惜 。",
+      "e": "Xiaoyu stopped. She thought of the plate of dumplings Grandma had made with her own hands. She could find another job, but family love like this was to be cherished."
+     },
+     {
+      "s": "她 拉 着 箱子 就 往 回 跑 。 “ 哎 ， 你 走错 方向 了 ， 火车站 在 那边 ！ ” 王 大爷 笑 着 喊 。",
+      "e": "She turned and ran back, dragging her suitcase. “Hey, you're going the wrong way! The station’s over there!” shouted Uncle Wang, laughing."
+     },
+     {
+      "s": "她 跑 回 茶馆 ， 大声 说 ： “ 姥姥 ， 我 不 走 了 ！ 我 想 替 您 把 茶馆 开 下去 。 ”",
+      "e": "She ran back into the teahouse and said loudly, “Grandma, I'm not going! I want to keep the teahouse running for you.”"
+     },
+     {
+      "s": "姥姥 又 惊喜 又 担心 ： “ 你 会 做 生意 吗 ？ ” “ 不 会 ， 可是 我 可以 学 。 ”",
+      "e": "Grandma was both delighted and worried. “Do you know how to run a business?” “No, but I can learn.”"
+     },
+     {
+      "s": "“ 您 教 我 ， 我们 做 伙伴 。 ” 晓雨 真诚 地 说 ， “ 这 是 我 的 请求 ， 请 您 信任 我 一 次 ！ ”",
+      "e": "“You teach me, and we’ll be partners,” Xiaoyu said earnestly. “This is my request: please trust me, just this once!”"
+     },
+     {
+      "s": "姥姥 没有 马上 回答 ， 茶馆 里 安静 极 了 。 八 点 到 了 ， 去 上海 的 火车 开走 了 。",
+      "e": "Grandma didn't answer straight away, and the teahouse was utterly quiet. Eight o’clock came, and the train to Shanghai pulled away."
+     },
+     {
+      "s": "姥姥 看 了 她 很 久 ， 眼睛 红 了 。 “ 好 吧 ， 以后 茶馆 就 靠 你 了 。 ”",
+      "e": "Grandma looked at her for a long time, and her eyes grew red. “All right. From now on, the teahouse depends on you.”"
+     },
+     {
+      "s": "晓雨 刚 想 拥抱 她 ， 姥姥 又 说 ： “ 别 高兴 得 太 早 。 你 得 先 学会 泡 茶 。 ”",
+      "e": "Xiaoyu was just about to hug her when Grandma added, “Don’t celebrate too soon. First you’ll have to learn to make tea.”"
+     }
+    ],
+    "qs": [
+     {
+      "q": "晓雨为什么没去坐火车？",
+      "o": [
+       "她走错了方向",
+       "火车票丢了",
+       "她想留下来开茶馆"
+      ],
+      "a": 2
+     },
+     {
+      "q": "姥姥一开始担心什么？",
+      "o": [
+       "晓雨不会做生意",
+       "晓雨没吃早饭",
+       "火车已经开走了"
+      ],
+      "a": 0
+     },
+     {
+      "q": "姥姥让晓雨先学什么？",
+      "o": [
+       "做饺子",
+       "泡茶",
+       "接待客人"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  }
+ ]
+}

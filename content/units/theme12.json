@@ -1,0 +1,1392 @@
+{
+ "theme": 12,
+ "units": [
+  {
+   "id": "1a",
+   "en": "Planning the Show",
+   "zh": "准备晚会",
+   "icon": "🥁",
+   "lead": {
+    "en": "You have promised the whole street a music night. So far you have a name, a drum and a neighbour who says he can sing. He can't.",
+    "b": "teahouse",
+    "o": "🥁 26 92 36; 👴 62 88 40; 🎤 84 88 20 -20; 🙉 90 40 16"
+   },
+   "pics": [
+    [
+     {
+      "b": "office",
+      "o": "🐮 22 78 28; 🐷 50 76 28; 🐸 78 78 28; 📋 50 96 24",
+      "s": "动物 们 召开 会议 ， 要 搞 晚会 。",
+      "e": "The animals held a meeting: they want to put on a show.",
+      "hint": "Animal meeting: they want to organise a show"
+     },
+     {
+      "b": "stage",
+      "o": "🐓 50 88 46; 🎤 78 90 22; ✨ 24 44 18",
+      "s": "嘉宾 是 一 只 会 唱歌 的 公鸡 。",
+      "e": "The guest star is a cockerel who can sing.",
+      "hint": "Who is the special guest?"
+     },
+     {
+      "b": "mountain",
+      "o": "🐓 80 68 28; 🌞 30 42 26; 🥱 22 94 30; 🐷 54 94 28; 🎵 60 34 12",
+      "s": "嘉宾 一 唱歌 ， 大家 都 起床 了 。",
+      "e": "As soon as the guest sang, everybody got up.",
+      "hint": "The guest sang, and everyone got out of…"
+     }
+    ],
+    [
+     {
+      "b": "stage",
+      "o": "🐻 40 84 48; 🥁 68 94 36",
+      "s": "这 只 熊 特别 擅长 打 鼓 。",
+      "e": "This bear is especially good at playing the drums.",
+      "hint": "What is this bear especially good at?"
+     },
+     {
+      "b": "night",
+      "o": "🐻 32 90 46; 📝 72 88 32 10; 😭 88 40 18; 💕 62 42 14",
+      "s": "它 自己 创作 的 歌词 很 动人 。",
+      "e": "The lyrics it wrote itself are very moving.",
+      "hint": "Self-written lyrics, very moving"
+     },
+     {
+      "b": "stage",
+      "o": "🐻 24 78 32; 🥁 46 80 20; 🪑 66 95 22; 🪑 88 95 22; 👟 48 97 12 -15",
+      "s": "可是 没有 人 敢 留下来 欣赏 。",
+      "e": "But nobody dares to stay and enjoy it.",
+      "hint": "But nobody dares stay to enjoy it"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "搞: the verb that does everything",
+     "b": [
+      "搞 is the handyman of Chinese verbs: organise a party, fix a problem, work in IT. It is casual and energetic. 搞定 means \"sorted!\", 搞笑 means \"funny\", 搞清楚 means \"get it clear\".",
+      "Its tone changes with the company it keeps. 你在搞什么？ is not a friendly question but \"What on earth are you up to?\" And in an invitation or a report, use 举办 or 召开."
+     ],
+     "ex": [
+      {
+       "s": "放心 ， 都 搞定 了 ！",
+       "e": "Don't worry, it's all sorted!",
+       "ok": true
+      },
+      {
+       "s": "你 在 搞 什么 ？",
+       "e": "What on earth are you doing? (Annoyed.)",
+       "ok": true
+      },
+      {
+       "s": "这 个 节目 真 搞笑 。",
+       "e": "This show is really funny.",
+       "ok": true
+      }
+     ],
+     "q": {
+      "q": "Your mum looks at your room and says 你在搞什么？ She is…",
+      "o": [
+       "asking about your hobby",
+       "praising your work",
+       "not pleased"
+      ],
+      "a": 2
+     }
+    },
+    {
+     "t": "Only things have a 名称",
+     "b": [
+      "People, pets and just about anything else can have a 名字. 名称 is the official name of a company, an event, a product or a place. You will meet it on forms.",
+      "So the music night has a 名称 on the poster, but the singer has a 名字. And for politely asking an adult's name there is always 您贵姓？"
+     ],
+     "ex": [
+      {
+       "s": "请 写 上 公司 的 名称 。",
+       "e": "Please write down the name of the company.",
+       "ok": true
+      },
+      {
+       "s": "你 的 小狗 叫 什么 名字 ？",
+       "e": "What's your puppy called?",
+       "ok": true
+      },
+      {
+       "s": "请问 ， 你 的 名称 是 什么 ？",
+       "e": "Wrong: a person has a 名字. This sounds as if you were talking to a machine part.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Which one can have a 名称?",
+      "o": [
+       "一家公司",
+       "你姐姐",
+       "你的老师"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "Don't tell people what you 擅长",
+     "b": [
+      "擅长 is \"to be good at\". It goes before the skill: 擅长画画, 擅长唱歌. Putting it afterwards, as you do with 很好, doesn't work.",
+      "People use it happily about others. About themselves they tend to use it in job interviews, or with 不. Between friends, a singer with ten prizes may well say 会一点儿, \"a little\". Don't believe it."
+     ],
+     "ex": [
+      {
+       "s": "她 擅长 跳舞 。",
+       "e": "She is good at dancing.",
+       "ok": true
+      },
+      {
+       "s": "我 不 太 擅长 做饭 。",
+       "e": "I'm not much good at cooking.",
+       "ok": true
+      },
+      {
+       "s": "她 跳舞 很 擅长 。",
+       "e": "Wrong: the skill comes after 擅长, so 她很擅长跳舞.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "A modest pianist is asked 你会弹钢琴吗？ Likely answer:",
+      "o": [
+       "我非常擅长",
+       "会一点儿",
+       "我是最好的"
+      ],
+      "a": 1
+     }
+    }
+   ],
+   "story": {
+    "en": "Three Days Left",
+    "zh": "还剩三天",
+    "b": "teahouse",
+    "o": "🥁 20 92 30; 👴 42 74 24; 👩 72 86 36; 📱 90 92 18; 😨 50 94 22",
+    "p": [
+     {
+      "s": "离 晚会 只 剩 三 天 了 。 林晓雨 召开 了 最后 一 次 会议 。",
+      "e": "There were only three days left until the show. Lin Xiaoyu held one last meeting."
+     },
+     {
+      "s": "她 看 着 手 里 的 纸 说 ： “ 晚会 的 名称 定 了 ， 演出 的 衣服 做 好 了 ， 孩子 们 的 画 也 挂 在 一 楼 了 。 ”",
+      "e": "Looking at the paper in her hand, she said, \"The name of the show is settled, the costumes are made, and the children's pictures are up on the ground floor.\""
+     },
+     {
+      "s": "“ 鼓 也 准备 好 了 ！ ” 王大爷 敲 了 一下 ， 姥姥 的 茶杯 差点儿 跳 起来 。",
+      "e": "\"The drum's ready too!\" Mr Wang gave it a bang, and Grandma's teacup nearly leapt into the air."
+     },
+     {
+      "s": "“ 报名 的 人 众多 ， 都 想 来 欣赏 那 位 歌手 的 歌曲 。 ” 陈浩 笑 着 说 。",
+      "e": "\"Huge numbers have signed up. They all want to come and enjoy that singer's songs,\" said Chen Hao, smiling."
+     },
+     {
+      "s": "“ 娱乐 新闻 会 来 报道 吗 ？ ” 王大爷 摸 了 摸 头发 ， “ 那 我 得 争取 年轻 十 岁 。 ”",
+      "e": "\"Will the entertainment news cover it?\" Mr Wang patted his hair. \"In that case I must try to look ten years younger.\""
+     },
+     {
+      "s": "大家 正 笑 着 ， 林晓雨 的 手机 突然 响 了 。 她 听 着 听 着 ， 脸 上 的 笑 不 见 了 。",
+      "e": "Everyone was laughing when Lin Xiaoyu's phone suddenly rang. As she listened, the smile disappeared from her face."
+     },
+     {
+      "s": "“ 请 来 的 歌手 生病 了 ， 不 能 来 了 。 ”",
+      "e": "\"The singer we invited is ill. They can't come.\""
+     },
+     {
+      "s": "“ 只 剩 三 天 ， 去 哪儿 找 新 的 嘉宾 ？ ” 陈浩 急 得 走来走去 。",
+      "e": "\"With only three days left, where are we going to find a new guest?\" Chen Hao was so worried that he paced up and down."
+     },
+     {
+      "s": "“ 我 擅长 唱 京剧 ！ ” 王大爷 说 。 “ 您 已经 有 三 个 节目 了 。 ” 林晓雨 说 。",
+      "e": "\"I'm good at Peking opera!\" said Mr Wang. \"You're already down for three acts,\" said Lin Xiaoyu."
+     },
+     {
+      "s": "只有 马克 没 说话 。 他 低 着 头 想 了 一会儿 ， 慢慢 地 打开 了 书包 。",
+      "e": "Only Mark said nothing. Head down, he thought for a while, then slowly opened his school bag."
+     }
+    ],
+    "qs": [
+     {
+      "q": "林晓雨为什么不笑了？",
+      "o": [
+       "歌手不能来了",
+       "衣服没有做好",
+       "鼓坏了"
+      ],
+      "a": 0
+     },
+     {
+      "q": "离晚会还有几天？",
+      "o": [
+       "十天",
+       "五天",
+       "三天"
+      ],
+      "a": 2
+     },
+     {
+      "q": "谁一直没说话？",
+      "o": [
+       "陈浩",
+       "马克",
+       "王大爷"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "1b",
+   "en": "Colours and Costumes",
+   "zh": "穿什么，画什么",
+   "icon": "👗",
+   "lead": {
+    "en": "The show is on Saturday and your costume has just arrived. It is three sizes too small, extremely shiny, and there is no plan B.",
+    "b": "room",
+    "o": "👗 30 92 42; ✨ 54 48 16; 😬 74 88 38"
+   },
+   "pics": [
+    [
+     {
+      "b": "room",
+      "o": "🐶 38 90 44; 💄 66 92 18 10; 🪞 84 88 32",
+      "s": "小狗 也 想 打扮 得 漂亮 一点儿 。",
+      "e": "The puppy wants to dress up nicely too.",
+      "hint": "The puppy also wants to dress up"
+     },
+     {
+      "b": "shop",
+      "o": "👗 72 90 38; 🌈 72 46 30; 🐶 28 90 42",
+      "s": "它 选 了 一 套 彩色 的 服装 。",
+      "e": "It chose a multicoloured outfit.",
+      "hint": "The multicoloured set it chose"
+     },
+     {
+      "b": "park",
+      "o": "🌈 50 60 46; 🐶 50 92 42; 🦜 16 86 26; 🦜 84 86 26 0 f",
+      "s": "几 只 鸟 以为 它 是 亲戚 。",
+      "e": "A few birds thought it was a relative.",
+      "hint": "The birds took it for family"
+     }
+    ],
+    [
+     {
+      "b": "room",
+      "o": "🖼️ 50 66 52; 🍌 50 56 22; 🤓 18 95 26; 🧐 82 95 26",
+      "s": "美术 展览 上 展出 了 一 根 香蕉 。",
+      "e": "A banana was put on display at the art exhibition.",
+      "hint": "On display at the art exhibition: one banana"
+     },
+     {
+      "b": "room",
+      "o": "🖼️ 50 62 46; 🍌 50 53 20; 🤩 16 94 28; 😍 50 96 28; 🥹 84 94 28",
+      "s": "大家 都 说 它 的 色彩 很 独特 。",
+      "e": "Everyone says its colours are unique.",
+      "hint": "Everyone calls its colours unique"
+     },
+     {
+      "b": "room",
+      "o": "🖼️ 32 62 46; 🐵 66 92 46; 🍌 40 94 18 -20; 😱 92 60 16",
+      "s": "一 只 猴子 把 作品 吃 了 。",
+      "e": "A monkey ate the work of art.",
+      "hint": "What a monkey did to the artwork"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "The word only the host can use",
+     "b": [
+      "欢迎光临！ rings out as you walk into shops and restaurants. 光临 raises the visitor up: your presence brings light to our door. No reply is needed; just smile or nod.",
+      "Because it honours the visitor, only the host can say it. If you announce that you will 光临 a friend's flat, you are bringing the light yourself. Use 去 or, more politely, 拜访."
+     ],
+     "ex": [
+      {
+       "s": "欢迎 光临 ！ 您 几 位 ？",
+       "e": "Welcome! How many of you are there?",
+       "ok": true
+      },
+      {
+       "s": "谢谢 您 的 光临 。",
+       "e": "Thank you for coming. (Said by the host.)",
+       "ok": true
+      },
+      {
+       "s": "明天 我 光临 你 家 ， 好 吗 ？",
+       "e": "Wrong: you can't honour people with your own presence. Say 我去你家.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "A waiter calls out 欢迎光临. You…",
+      "o": [
+       "shout 光临 back",
+       "just nod or smile",
+       "say 不客气"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "打扮 is more than getting dressed",
+     "b": [
+      "穿 takes a piece of clothing: 穿裙子. 打扮 is the whole look, with clothes, hair and make-up together, so it never takes a skirt as its object.",
+      "打扮得这么漂亮，去哪儿啊？ is a warm way to say \"You look nice!\" You don't really have to say where you are going. 去玩儿 will do."
+     ],
+     "ex": [
+      {
+       "s": "你 今天 打扮 得 真 漂亮 ！",
+       "e": "You look lovely today!",
+       "ok": true
+      },
+      {
+       "s": "她 穿 了 一 条 红 裙子 。",
+       "e": "She wore a red skirt.",
+       "ok": true
+      },
+      {
+       "s": "她 打扮 了 一 条 红 裙子 。",
+       "e": "Wrong: you 穿 a skirt. This sounds as if she did the skirt's hair.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Fill the gap: 爸爸____了一件新衬衫。",
+      "o": [
+       "打扮",
+       "样式",
+       "穿"
+      ],
+      "a": 2
+     }
+    },
+    {
+     "t": "颜色, 彩色, 色彩: a colourful mess",
+     "b": [
+      "颜色 is a colour, one you can name: red, blue. 彩色 means \"in colour\", the opposite of 黑白, black and white. It describes things: 彩色照片.",
+      "色彩 is the artist's word: the colours of a painting as a whole, or even the flavour of a story. So you ask what 颜色 a shirt is, and admire the 色彩 of a picture."
+     ],
+     "ex": [
+      {
+       "s": "这 张 画 的 色彩 很 美 。",
+       "e": "The colours of this painting are beautiful.",
+       "ok": true
+      },
+      {
+       "s": "姥姥 有 一 台 彩色 电视 。",
+       "e": "Grandma has a colour TV.",
+       "ok": true
+      },
+      {
+       "s": "这 件 衬衫 有 三 种 彩色 。",
+       "e": "Wrong: colours you can count are 颜色. 彩色 only means \"in colour\".",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "The opposite of 黑白照片 is…",
+      "o": [
+       "彩色照片",
+       "颜色照片",
+       "色彩照片"
+      ],
+      "a": 0
+     }
+    }
+   ],
+   "story": {
+    "en": "Mark's Song",
+    "zh": "马克的歌",
+    "b": "teahouse",
+    "o": "👨 34 88 38; 📄 60 92 22 10; 👴 82 82 30; 🥁 84 96 22; 🎵 58 38 14",
+    "p": [
+     {
+      "s": "人 都 到 齐 了 ， 可是 谁 也 没有 办法 。 墙 上 展出 的 图画 色彩 那么 热闹 ， 屋子 里 却 静静 的 。",
+      "e": "Everybody was there, but nobody had an answer. The pictures on display were full of bright, cheerful colour, but the room was silent."
+     },
+     {
+      "s": "马克 从 书包 里 拿出 一 张 纸 ： “ 我 创作 了 一 首 歌曲 。 ”",
+      "e": "Mark took a sheet of paper out of his bag. \"I've written a song.\""
+     },
+     {
+      "s": "纸 上 改 来 改 去 ， 红 的 蓝 的 都 有 。 “ 这 是 歌词 ， 还是 美术 作业 ？ ” 王大爷 问 。",
+      "e": "It was covered in corrections, in red and in blue. \"Is this a set of lyrics or your art homework?\" asked Mr Wang."
+     },
+     {
+      "s": "林晓雨 轻轻 地 读 了 出来 。 歌词 写 的 是 一 个 外国 学生 和 一 条 胡同 ， 很 简单 ， 却 十分 动人 。",
+      "e": "Lin Xiaoyu read it out softly. The words were about a foreign student and a hutong. They were simple, but deeply moving."
+     },
+     {
+      "s": "“ 风格 独特 ！ ” 王大爷 拍 着 桌子 说 ， “ 大胆 唱 ， 我 给 你 打 鼓 ！ ”",
+      "e": "\"What a unique style!\" said Mr Wang, slapping the table. \"Sing it boldly, and I'll play the drum for you!\""
+     },
+     {
+      "s": "“ 可是 我 不 擅长 在 很多 人 面前 唱歌 。 ” 马克 的 脸 红 得 像 那 套 演出 服装 。",
+      "e": "\"But I'm no good at singing in front of lots of people.\" Mark's face went as red as the costume for the show."
+     },
+     {
+      "s": "“ 那 就 好好 打扮 一下 ， 让 他们 认 不 出 你 ！ ” 王大爷 拿来 了 自己 的 彩色 衬衫 。 衬衫 大 得 能 装 下 两 个 马克 。",
+      "e": "\"Then we'll dress you up so well that they won't recognise you!\" Mr Wang fetched his own multicoloured shirt. It was big enough for two Marks."
+     },
+     {
+      "s": "大家 都 笑 了 ， 马克 也 笑 了 。",
+      "e": "Everyone laughed, and Mark laughed too."
+     },
+     {
+      "s": "姥姥 笑 着 说 ： “ 我们 搞 晚会 ， 是 为了 让 大家 高兴 。 你 唱 错 了 ， 我们 就 跟着 你 错 。 ”",
+      "e": "Grandma said with a smile, \"We're putting on this show to make people happy. If you sing it wrong, we'll all go wrong with you.\""
+     }
+    ],
+    "qs": [
+     {
+      "q": "马克的歌写的是什么？",
+      "o": [
+       "一位生病的歌手",
+       "一家大剧院",
+       "一个外国学生和一条胡同"
+      ],
+      "a": 2
+     },
+     {
+      "q": "马克为什么脸红？",
+      "o": [
+       "他不擅长在很多人面前唱歌",
+       "他忘了带歌词",
+       "他不喜欢王大爷"
+      ],
+      "a": 0
+     },
+     {
+      "q": "要是马克唱错了，大家会怎么做？",
+      "o": [
+       "请别的歌手来",
+       "跟着他错",
+       "让他重新写"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "2a",
+   "en": "The Director Arrives",
+   "zh": "导演来了",
+   "icon": "🎬",
+   "lead": {
+    "en": "A film crew has been following you since breakfast. You have poured the same cup of tea eleven times, and you have not looked natural once.",
+    "b": "teahouse",
+    "o": "🎥 20 92 34; 🎬 86 46 20 10; 😬 60 86 38; 🍵 78 95 18"
+   },
+   "pics": [
+    [
+     {
+      "b": "park",
+      "o": "🦁 74 90 46; 🎥 36 92 30; 🧑 14 90 28",
+      "s": "导演 想 拍摄 狮子 的 纪录片 。",
+      "e": "The director wants to shoot a documentary about lions.",
+      "hint": "The director's documentary plan"
+     },
+     {
+      "b": "park",
+      "o": "🧑 38 88 26; 🌳 23 94 52; 🦁 78 90 38",
+      "s": "他 躲 在 树 后面 观察 狮子 。",
+      "e": "He hides behind a tree and watches the lion.",
+      "hint": "Hiding and observing from behind…"
+     },
+     {
+      "b": "night",
+      "o": "🦁 46 96 60; 🦷 80 74 20 15; 🎥 88 97 20",
+      "s": "最后 一 个 画面 是 狮子 的 牙齿 。",
+      "e": "The last shot is of the lion's teeth.",
+      "hint": "The very last shot: the lion's…"
+     }
+    ],
+    [
+     {
+      "b": "room",
+      "o": "👦 50 72 34; 📖 50 95 46",
+      "s": "他 翻 开 了 姥爷 的 旧 相册 。",
+      "e": "He opened Grandpa's old photo album.",
+      "hint": "Whose old album did he open?"
+     },
+     {
+      "b": "room",
+      "o": "🖼️ 50 82 58; 👴 38 68 20; 🦆 60 68 20",
+      "s": "每 张 合影 里 都 有 一 只 鸭子 。",
+      "e": "There is a duck in every group photo.",
+      "hint": "Every group photo has a…"
+     },
+     {
+      "b": "park",
+      "o": "👴 32 88 42; 🦆 70 90 40; 🤝 51 94 16; ❤️ 52 40 14",
+      "s": "鸭子 一直 紧紧 握 着 姥爷 的 手 。",
+      "e": "The duck keeps holding Grandpa's hand tightly.",
+      "hint": "Still holding Grandpa's hand tightly"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "Can you 摄影 me?",
+     "b": [
+      "For a quick photo or video, everybody says 拍: 拍照, 拍一张, 拍视频. 拍摄 is the professional's version, and you will see it on signs: 禁止拍摄, no filming.",
+      "摄影 is photography, the art or the hobby: 我喜欢摄影. It can't take a person or a photo as its object. So on holiday, ask a stranger for a 拍, not a 摄影."
+     ],
+     "ex": [
+      {
+       "s": "您 能 帮 我 拍 一 张 照片 吗 ？",
+       "e": "Could you take a photo for me?",
+       "ok": true
+      },
+      {
+       "s": "我 的 爱好 是 摄影 。",
+       "e": "My hobby is photography.",
+       "ok": true
+      },
+      {
+       "s": "您 能 摄影 我 吗 ？",
+       "e": "Wrong: 摄影 can't take an object. Say 帮我拍一张.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "You want a friend to snap your lunch. You say:",
+      "o": [
+       "摄影一下",
+       "拍一下",
+       "观察一下"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "Not everyone is a 人物",
+     "b": [
+      "A 人物 is a character in a book or film, or somebody who matters: 历史人物, a figure from history. A 大人物 is a big shot.",
+      "Ordinary people at the door are just 人. But said with a smile, 他可是个人物！ means \"He's quite a character!\" The director clearly feels that way about Mr Wang."
+     ],
+     "ex": [
+      {
+       "s": "这 部 电影 的 人物 很 有意思 。",
+       "e": "The characters in this film are interesting.",
+       "ok": true
+      },
+      {
+       "s": "他 是 一 位 重要 的 历史 人物 。",
+       "e": "He is an important figure in history.",
+       "ok": true
+      },
+      {
+       "s": "门口 有 三 个 人物 在 等车 。",
+       "e": "Wrong: people waiting for a bus are just 人.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Fill the gap: 小说里的主要____是一位老师。",
+      "o": [
+       "人口",
+       "人们",
+       "人物"
+      ],
+      "a": 2
+     }
+    },
+    {
+     "t": "One, two, three, aubergine!",
+     "b": [
+      "Taking a 合影 has rules. On formal occasions, the oldest or most important people get the middle of the front row. Then somebody shouts 一二三, and everybody says 茄子: \"aubergine\", because qiézi makes you smile like \"cheese\".",
+      "The grammar has one rule too. 合影 can't take a person after it. Use 跟: 跟你合影. It also splits, as in 合个影."
+     ],
+     "ex": [
+      {
+       "s": "我们 一起 合 个 影 吧 ！",
+       "e": "Let's take a photo together!",
+       "ok": true
+      },
+      {
+       "s": "我 可以 跟 您 合影 吗 ？",
+       "e": "May I have a photo with you?",
+       "ok": true
+      },
+      {
+       "s": "我 可以 合影 您 吗 ？",
+       "e": "Wrong: put the person before it, with 跟.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Why do people say 茄子 in photos?",
+      "o": [
+       "The sound makes you smile",
+       "Aubergines bring luck",
+       "Everyone is hungry"
+      ],
+      "a": 0
+     }
+    }
+   ],
+   "story": {
+    "en": "The Man in the Photo",
+    "zh": "照片里的人",
+    "b": "teahouse",
+    "o": "📖 40 95 44; 🧑 26 74 28; 👵 72 80 32; ❓ 50 34 12; 🍵 82 95 16",
+    "p": [
+     {
+      "s": "导演 来 茶馆 拍摄 纪录片 已经 五 天 了 ， 姥姥 也 躲 了 五 天 镜头 。",
+      "e": "The director had been filming a documentary at the teahouse for five days, and for five days Grandma had been dodging the camera."
+     },
+     {
+      "s": "镜头 进 了 厨房 ， 她 就 去 院子 ； 镜头 到 了 院子 ， 她 又 回 了 厨房 。 “ 她 比 熊猫 还 难 拍 ！ ” 导演 说 。",
+      "e": "When the camera went into the kitchen, she went out to the courtyard. When it reached the courtyard, she was back in the kitchen. \"She's harder to film than a panda!\" said the director."
+     },
+     {
+      "s": "“ 您 是 最 重要 的 人物 啊 ！ ” “ 我 有 什么 好 拍 的 ！ ” 姥姥 说 完 ， 拿 着 茶杯 就 走 了 。",
+      "e": "\"But you're the most important character!\" \"What is there to film about me?\" said Grandma, and off she went with her teacup."
+     },
+     {
+      "s": "王大爷 却 总是 往 镜头 前 走 ： “ 您 观察 一下 ， 我 的 形象 怎么样 ？ ”",
+      "e": "Mr Wang, on the other hand, was forever walking into shot. \"Take a good look. What do you think of my image?\""
+     },
+     {
+      "s": "他 在 院子 里 表演 功夫 ， 腿 刚 踢 出去 ， 就 差点儿 坐 到 地 上 。",
+      "e": "He was showing off his kung fu in the courtyard. He had barely kicked out a leg when he nearly sat down on the ground."
+     },
+     {
+      "s": "“ 这 个 画面 一定 要 留下 ！ ” 导演 笑 了 。 “ 千万 别 传播 出去 ！ ” 王大爷 赶紧 说 。",
+      "e": "\"That shot is definitely staying in!\" laughed the director. \"Whatever you do, don't spread it around!\" said Mr Wang hurriedly."
+     },
+     {
+      "s": "晚上 ， 导演 看见 桌子 上 有 一 本 旧 相册 ， 就 问 姥姥 能 不 能 看看 。 姥姥 想 了 想 ， 点 了 点头 。",
+      "e": "In the evening, the director noticed an old photo album on the table and asked Grandma if it was all right to look. Grandma thought about it and nodded."
+     },
+     {
+      "s": "屋子 里 只有 翻 相册 的 声音 。 照片 都 变 黄 了 ， 上面 的 人 却 还 在 笑 。",
+      "e": "The only sound in the room was the turning of pages. The photos had yellowed, but the people in them were still smiling."
+     },
+     {
+      "s": "翻 着 翻 着 ， 导演 停 在 一 张 合影 前 ： “ 这 位 先生 是 谁 ？ ”",
+      "e": "Turning page after page, the director stopped at a group photo. \"Who is this gentleman?\""
+     }
+    ],
+    "qs": [
+     {
+      "q": "导演为什么说姥姥比熊猫难拍？",
+      "o": [
+       "她总是躲着镜头",
+       "她喜欢吃竹子",
+       "她走得很慢"
+      ],
+      "a": 0
+     },
+     {
+      "q": "王大爷不想让什么传播出去？",
+      "o": [
+       "他唱京剧的声音",
+       "他的旧照片",
+       "他差点儿坐到地上的画面"
+      ],
+      "a": 2
+     },
+     {
+      "q": "导演在哪儿看见了那位先生？",
+      "o": [
+       "在电影里",
+       "在一张合影里",
+       "在院子里"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "2b",
+   "en": "Stars and Kung Fu",
+   "zh": "明星和武术",
+   "icon": "🥋",
+   "lead": {
+    "en": "You saw a kung fu film on Friday, left feeling unbeatable, and signed up for lessons. It is now Monday, and you cannot get down the stairs.",
+    "b": "street",
+    "o": "🥋 26 92 40; 😖 68 88 40; 🩹 88 60 14 15; 🎬 46 40 16"
+   },
+   "pics": [
+    [
+     {
+      "b": "stage",
+      "o": "🌳 50 90 54; 🎬 18 94 26; 🎥 84 94 26",
+      "s": "这 棵 树 演 了 一 个 重要 的 角色 。",
+      "e": "This tree played an important role.",
+      "hint": "The tree played an important…"
+     },
+     {
+      "b": "stage",
+      "o": "🌳 34 84 48; 🕐 78 44 20; 😭 64 95 24; 👏 86 94 22",
+      "s": "它 站 了 两 个 小时 ， 十分 出色 。",
+      "e": "It stood there for two hours and was quite outstanding.",
+      "hint": "Two hours standing: outstanding!"
+     },
+     {
+      "b": "night",
+      "o": "🌳 46 90 56; 🕶️ 46 56 24; 🏆 78 92 28; 📸 14 94 22",
+      "s": "大树 被 评 为 最佳 电影 明星 。",
+      "e": "The big tree was voted best film star.",
+      "hint": "Voted best film star"
+     }
+    ],
+    [
+     {
+      "b": "park",
+      "o": "👵 50 80 34; 🥋 50 97 34; ✨ 78 42 16",
+      "s": "这 位 奶奶 已经 掌握 了 武术 。",
+      "e": "This old lady has already mastered martial arts.",
+      "hint": "What this granny has already mastered"
+     },
+     {
+      "b": "park",
+      "o": "🐻 68 90 54; 👵 20 90 28; 💢 90 40 14",
+      "s": "一 只 大熊 来 向 她 挑战 。",
+      "e": "A big bear came to challenge her.",
+      "hint": "Here comes a big challenger"
+     },
+     {
+      "b": "mountain",
+      "o": "👵 24 90 36; 👋 46 78 18; 🐻 78 48 30 30; 💨 58 52 18",
+      "s": "她 一 挥 手 ， 熊 就 飞 了 。",
+      "e": "With one wave of her hand, the bear went flying.",
+      "hint": "One wave, and the bear…"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "Would you like to see a 影片?",
+     "b": [
+      "影片 and 电影 are the same thing in different clothes. 影片 is written and official: reviews, prizes, news. 电影 is what you actually go and see.",
+      "Invite somebody to a 影片 and you sound like a festival programme. 影视 is wider still, covering film and TV together, and it lives in words like 影视公司 and 影视明星."
+     ],
+     "ex": [
+      {
+       "s": "周末 一起 去 看 电影 吧 。",
+       "e": "Let's go and see a film at the weekend.",
+       "ok": true
+      },
+      {
+       "s": "这 部 影片 获得 了 三 个 大奖 。",
+       "e": "This film won three major prizes. (News style.)",
+       "ok": true
+      },
+      {
+       "s": "亲爱 的 ， 今晚 去 看 影片 吗 ？",
+       "e": "Wrong for a date: far too official. Say 看电影.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Which word suits a text to a friend?",
+      "o": [
+       "影片",
+       "影视",
+       "电影"
+      ],
+      "a": 2
+     }
+    },
+    {
+     "t": "Is 功夫 only about fighting?",
+     "b": [
+      "武术 is the sport and the art, with coaches, competitions and medals. 功夫 is the word that films made famous, but its older heart is skill won through time and effort.",
+      "So a cook, a singer or a carpenter can have 功夫 too. And 下功夫 means to put in the work, which is exactly what your Chinese teacher wants you to do."
+     ],
+     "ex": [
+      {
+       "s": "学 汉语 要 下 功夫 。",
+       "e": "Learning Chinese takes real effort.",
+       "ok": true
+      },
+      {
+       "s": "他 从小 就 练 武术 。",
+       "e": "He has practised martial arts since he was small.",
+       "ok": true
+      }
+     ],
+     "q": {
+      "q": "老师说：“你要在汉字上下功夫。” You should…",
+      "o": [
+       "work hard on characters",
+       "fight with characters",
+       "skip the characters"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "My job is very 挑战? Not quite",
+     "b": [
+      "挑战 is a verb or a noun, not an adjective. So \"challenging\" isn't 很挑战. Say 很有挑战, or 是一个挑战: it has challenge in it.",
+      "You can also 挑战 a person, a record, or yourself: 挑战自己. And at work, 这个项目很有挑战 can be a polite way of saying \"This is going to hurt\"."
+     ],
+     "ex": [
+      {
+       "s": "这 份 工作 很 有 挑战 。",
+       "e": "This job is challenging.",
+       "ok": true
+      },
+      {
+       "s": "我 想 挑战 一下 自己 。",
+       "e": "I want to challenge myself.",
+       "ok": true
+      },
+      {
+       "s": "这 份 工作 很 挑战 。",
+       "e": "Wrong: 挑战 isn't an adjective. You need 有.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Fill the gap: 对我来说，早起是一个____。",
+      "o": [
+       "角色",
+       "挑战",
+       "精力"
+      ],
+      "a": 1
+     }
+    }
+   ],
+   "story": {
+    "en": "Perhaps He'll See It",
+    "zh": "也许他会看到",
+    "b": "teahouse",
+    "o": "🖼️ 26 72 36; 👵 58 88 38; 🍵 80 94 18; 🌙 86 36 14",
+    "p": [
+     {
+      "s": "屋子 里 一下子 安静 了 。 白天 精力 十足 、 到处 展示 武术 的 王大爷 ， 也 低下 了 头 。",
+      "e": "The room fell silent at once. Even Mr Wang, so full of energy all day, showing off his martial arts everywhere, lowered his head."
+     },
+     {
+      "s": "导演 又 看 了 看 照片 。 那 个 人 站 的 姿势 有点儿 紧张 ， 却 像 电影 明星 一样 好看 。",
+      "e": "The director looked at the photo again. The man was standing a little nervously, yet he was as handsome as a film star."
+     },
+     {
+      "s": "姥姥 握 着 茶杯 ， 过 了 很久 才 说 ： “ 他 叫 周明 。 没有 他 ， 就 没有 这 家 茶馆 。 ”",
+      "e": "Grandma held her teacup, and it was a long time before she spoke. \"His name is Zhou Ming. Without him, there would be no teahouse.\""
+     },
+     {
+      "s": "她 伸 出 手 ， 轻轻 地 摸 了 摸 那 张 照片 。 “ 开业 那 天 ， 他 一直 握 着 茶杯 ， 怕 没有 客人 。 ” 她 自己 的 茶 冷 了 ， 她 也 没 发现 。",
+      "e": "She reached out and gently touched the photo. \"On opening day he held on to his teacup the whole time, afraid that nobody would come.\" Her own tea had gone cold, and she hadn't noticed."
+     },
+     {
+      "s": "“ 跟 他 比 ， 我 只 能 算 动画 里 的 角色 。 ” 王大爷 小声 说 。",
+      "e": "\"Next to him, I'm just a character out of a cartoon,\" said Mr Wang quietly."
+     },
+     {
+      "s": "姥姥 笑 了 ， 挥 了 挥 手 ， 让 他 别 说 了 ， 眼睛 却 有点儿 红 。",
+      "e": "Grandma laughed and waved a hand at him to be quiet, but her eyes were a little red."
+     },
+     {
+      "s": "导演 轻声 问 ： “ 刚才 的 话 ， 我 可以 留 在 影片 里 吗 ？ ”",
+      "e": "The director asked softly, \"What you said just now, may I keep it in the film?\""
+     },
+     {
+      "s": "大家 都 看 着 姥姥 。 五 天 了 ， 只要 看见 镜头 ， 她 就 躲 。",
+      "e": "Everyone looked at Grandma. For five days, she had hidden every time she saw the camera."
+     },
+     {
+      "s": "这 一 次 ， 她 没有 走 。 她 看 着 照片 ， 点 了 点头 ： “ 留 着 吧 。 也许 有 一 天 ， 他 也 会 看到 。 ”",
+      "e": "This time she didn't walk away. She looked at the photo and nodded. \"Keep it in. Perhaps one day he'll see it too.\""
+     }
+    ],
+    "qs": [
+     {
+      "q": "姥姥觉得周明怎么样？",
+      "o": [
+       "他演电影很出色",
+       "没有他就没有茶馆",
+       "他的武术很好"
+      ],
+      "a": 1
+     },
+     {
+      "q": "王大爷说自己像什么？",
+      "o": [
+       "动画里的角色",
+       "电影明星",
+       "导演"
+      ],
+      "a": 0
+     },
+     {
+      "q": "姥姥最后为什么同意了？",
+      "o": [
+       "她想当明星",
+       "导演给了她钱",
+       "也许周明会看到"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "3a",
+   "en": "Going for Gold",
+   "zh": "争冠军",
+   "icon": "🏆",
+   "lead": {
+    "en": "It is the final. Half the street is in your living room, the score is nil-nil, and with one minute to go your television has frozen.",
+    "b": "room",
+    "o": "📺 38 86 48; ⚽ 38 74 13; 😱 80 86 34; 🍿 66 96 18"
+   },
+   "pics": [
+    [
+     {
+      "b": "park",
+      "o": "🐭 22 90 28; ⚽ 42 94 15; 🐘 74 88 50",
+      "s": "决赛 的 对手 是 一 头 大象 。",
+      "e": "The opponent in the final is an elephant.",
+      "hint": "Who is the opponent in the final?"
+     },
+     {
+      "b": "park",
+      "o": "🥅 60 84 56; 🐘 60 86 44; 🐭 14 92 22; ⚽ 32 80 13",
+      "s": "它 守 着 门 ， 球 进 不 去 。",
+      "e": "It is guarding the goal, and the ball can't get in.",
+      "hint": "With it guarding the goal, no way in"
+     },
+     {
+      "b": "park",
+      "o": "🐭 22 92 32; 💨 44 88 18 0 f; 🐘 80 80 36; 💦 58 44 13",
+      "s": "老鼠 一 冲 过来 ， 大象 就 跑 了 。",
+      "e": "As soon as the mouse charged, the elephant ran away.",
+      "hint": "Mouse charges, and the elephant…"
+     }
+    ],
+    [
+     {
+      "b": "street",
+      "o": "🐎 20 80 32; 🐇 48 84 24; 🏃 74 82 30; 🐢 90 95 20",
+      "s": "四 位 选手 都 想 争 冠军 。",
+      "e": "All four competitors want to compete for first place.",
+      "hint": "What all four competitors want"
+     },
+     {
+      "b": "street",
+      "o": "🎂 50 90 46; 🏁 86 78 24",
+      "s": "有人 在 跑道 上 放 了 一 块 蛋糕 。",
+      "e": "Someone has put a cake on the running track.",
+      "hint": "Someone put it on the track"
+     },
+     {
+      "b": "street",
+      "o": "🐢 74 92 38; 🏆 80 62 24; 🎂 24 80 30; 🐇 42 94 20; 🐎 14 96 24",
+      "s": "大家 停下来 吃 ， 乌龟 得 了 冠军 。",
+      "e": "Everyone stopped to eat, and the tortoise came first.",
+      "hint": "They all stopped to eat; the tortoise won"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "大胜 and 大败: so who won?",
+     "b": [
+      "赢 is what you shout in front of the TV. 胜 is for headlines, commentators and set phrases. Now a famous puzzle: 中国队大胜对手 and 中国队大败对手. In both, China won!",
+      "胜 plus an opponent is \"to beat\". 败 plus an opponent is \"to defeat\", so it is the same. But with no opponent after it, 大败 means you were the one who was thrashed."
+     ],
+     "ex": [
+      {
+       "s": "我们 赢 了 ！",
+       "e": "We won! (What people shout.)",
+       "ok": true
+      },
+      {
+       "s": "红队 大胜 蓝队 。",
+       "e": "The red team thrashed the blue team.",
+       "ok": true
+      },
+      {
+       "s": "红队 大败 蓝队 。",
+       "e": "Also: the red team thrashed the blue team!",
+       "ok": true
+      }
+     ],
+     "q": {
+      "q": "红队大败，回家了。 How did the red team do?",
+      "o": [
+       "They lost badly",
+       "They won easily",
+       "It was a draw"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "Add oil, then 冲!",
+     "b": [
+      "加油, \"add oil\", cheers on anybody: a runner, a student before an exam, a friend with a hard week. It is always kind.",
+      "冲 is hotter: charge! Fans shout it at the pitch, and young people use it jokingly when there is something to grab. A sale starts at midnight? 冲！ Somebody opened a new hotpot place? 冲！"
+     ],
+     "ex": [
+      {
+       "s": "明天 考试 ， 加油 ！",
+       "e": "Good luck in the exam tomorrow!",
+       "ok": true
+      },
+      {
+       "s": "火锅 半价 ？ 冲 ！",
+       "e": "Hotpot at half price? Let's go!",
+       "ok": true
+      }
+     ],
+     "q": {
+      "q": "Your friend is nervous before an interview. Say:",
+      "o": [
+       "快躲！",
+       "加油！",
+       "裁判！"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "Did you win gold, or beat the winner?",
+     "b": [
+      "First place is 冠军, and you 得 or 拿 it: 得了冠军. Careful with 赢: 赢了冠军 is usually understood as \"beat the champion\", as 赢了他 means \"beat him\".",
+      "Second place is 亚军 and third is 季军. For everyday things, such as a class test, use 第一名. Calling yourself 冠军 of the spelling quiz is funny, but only once."
+     ],
+     "ex": [
+      {
+       "s": "她 得 了 跳高 冠军 。",
+       "e": "She came first in the high jump.",
+       "ok": true
+      },
+      {
+       "s": "我 赢 了 冠军 ！",
+       "e": "I beat the champion!",
+       "ok": true
+      },
+      {
+       "s": "他 这 次 考试 是 全班 第一 名 。",
+       "e": "He came top of the class in this exam.",
+       "ok": true
+      }
+     ],
+     "q": {
+      "q": "Who comes second?",
+      "o": [
+       "季军",
+       "冠军",
+       "亚军"
+      ],
+      "a": 2
+     }
+    }
+   ],
+   "story": {
+    "en": "When the Lights Went Out",
+    "zh": "灯灭了",
+    "b": "night",
+    "o": "👨 50 88 38; 🎤 72 86 18 -15; 💡 50 28 14; 😨 16 92 22; 😱 88 95 20",
+    "p": [
+     {
+      "s": "晚上 七 点 ， 茶馆 里 坐 满 了 人 ， 连 楼梯 上 都 是 。 “ 比 看 决赛 还 热闹 ！ ” 王大爷 说 。",
+      "e": "At seven in the evening the teahouse was full of people, even on the stairs. \"It's livelier than watching a cup final!\" said Mr Wang."
+     },
+     {
+      "s": "孩子 们 先 上台 跳舞 。 最 小 的 那 个 跳 得 太 高兴 ， 一 只 鞋 飞 到 了 陈浩 头 上 。",
+      "e": "The children danced first. The smallest one danced so happily that a shoe flew off and landed on Chen Hao's head."
+     },
+     {
+      "s": "“ 这 是 跳舞 还是 跳高 ？ ” 陈浩 摸 着 头 问 ， 大家 都 笑 了 。",
+      "e": "\"Is this dancing or the high jump?\" asked Chen Hao, rubbing his head, and everyone laughed."
+     },
+     {
+      "s": "马克 在 旁边 不停 地 喝 水 。 “ 别 怕 ， 这儿 没有 对手 ， 也 没有 裁判 。 ” 林晓雨 说 。",
+      "e": "Off to one side, Mark kept drinking water. \"Don't be scared. There are no opponents here, and no referee,\" said Lin Xiaoyu."
+     },
+     {
+      "s": "“ 我 的 对手 是 我 自己 ， 现在 比分 是 零 比 一 。 ” 马克 说 完 ， 走 上 了 台 。",
+      "e": "\"My opponent is myself, and I'm one-nil down.\" With that, Mark walked onto the stage."
+     },
+     {
+      "s": "他 才 唱 了 一 句 ， 灯 突然 全 灭 了 。 “ 停电 了 ！ ” 到处 都 是 说话 的 声音 。",
+      "e": "He had sung just one line when suddenly all the lights went out. \"It's a power cut!\" There were voices everywhere."
+     },
+     {
+      "s": "马克 觉得 自己 像 决赛 中 的 选手 ， 站 在 跑道 上 ， 腿 却 不 会 动 了 。 他 紧张 得 忘 了 歌词 。",
+      "e": "Mark felt like an athlete in a final, standing on the track with legs that no longer worked. He was so nervous that he forgot the words."
+     },
+     {
+      "s": "现在 跑 出 赛场 ， 应该 没有 人 看见 吧 ？ 他 想 。 可是 门 在 哪儿 呢 ？",
+      "e": "If I ran out of the arena now, surely nobody would see? he thought. But where was the door?"
+     },
+     {
+      "s": "这 时 ， 黑暗 中 响起 了 鼓声 。 王大爷 在 他 身后 大声 喊 ： “ 别 停 ， 往 前 冲 ！ ”",
+      "e": "Just then, a drum sounded in the darkness. \"Don't stop! Charge ahead!\" shouted Mr Wang from behind him."
+     }
+    ],
+    "qs": [
+     {
+      "q": "什么东西飞到了陈浩头上？",
+      "o": [
+       "一个球",
+       "一只鞋",
+       "一个茶杯"
+      ],
+      "a": 1
+     },
+     {
+      "q": "马克唱了多少，灯就灭了？",
+      "o": [
+       "一句",
+       "一半",
+       "整首歌"
+      ],
+      "a": 0
+     },
+     {
+      "q": "黑暗中，王大爷做了什么？",
+      "o": [
+       "打开了灯",
+       "跑出了茶馆",
+       "打鼓，还大声喊"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "3b",
+   "en": "Lights, Stage, Applause",
+   "zh": "舞台和掌声",
+   "icon": "🎭",
+   "lead": {
+    "en": "Five minutes until the show begins. Your stage is the size of a double bed, and six dancers are waiting to stand on it. One of them has brought a ribbon.",
+    "b": "stage",
+    "o": "🩰 24 92 30; 💃 50 88 38; 🕺 78 88 38; 🎀 40 44 14"
+   },
+   "pics": [
+    [
+     {
+      "b": "stage",
+      "o": "🐄 52 86 50; 🎭 14 50 20",
+      "s": "灯光 一 亮 ， 牛 走 上 了 舞台 。",
+      "e": "As the lights came on, the cow walked onto the stage.",
+      "hint": "Lights on: the cow walks onto the…"
+     },
+     {
+      "b": "stage",
+      "o": "🐄 50 82 48 -15; 🩰 24 95 22; 🎵 82 44 14; 😍 86 95 24",
+      "s": "它 的 舞蹈 非常 有 魅力 。",
+      "e": "Its dancing is extremely charming.",
+      "hint": "Its dancing has a lot of charm"
+     },
+     {
+      "b": "stage",
+      "o": "🏛️ 24 94 40 -25; 💥 46 60 20; 🐄 74 92 42",
+      "s": "牛 跳 完 舞 ， 剧场 也 倒 了 。",
+      "e": "When the cow finished dancing, the theatre fell down too.",
+      "hint": "Dance finished, and the theatre fell too"
+     }
+    ],
+    [
+     {
+      "b": "stage",
+      "o": "🐑 50 72 32; 🎤 28 58 14 -15; 🐺 18 96 28; 🐺 50 98 28; 🐺 82 96 28",
+      "s": "小羊 在 一 群 狼 面前 演讲 。",
+      "e": "The lamb is giving a speech in front of a pack of wolves.",
+      "hint": "A lamb's speech, a pack of wolves"
+     },
+     {
+      "b": "stage",
+      "o": "🐑 50 70 32; 👏 18 92 26; 👏 50 96 26; 👏 82 92 26",
+      "s": "它 说 完 ， 响起 了 一 阵 掌声 。",
+      "e": "When it finished, there was a burst of applause.",
+      "hint": "Speech over: a burst of applause"
+     },
+     {
+      "b": "night",
+      "o": "🐺 26 88 38; 🐺 78 88 38 0 f; 🍽️ 52 97 34; 🐑 52 86 22",
+      "s": "狼 觉得 今天 的 晚饭 很 完美 。",
+      "e": "The wolves think that today's dinner is perfect.",
+      "hint": "Wolves' opinion of today's dinner"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "看戏: sit back and enjoy the trouble",
+     "b": [
+      "戏 is a play or an opera. But 看戏 can also mean watching other people's problems as if they were on stage, while doing nothing to help. It is not a compliment.",
+      "There is more drama in everyday talk. 有戏 means there is hope, it might work out. 没戏 means forget it. They are casual, so keep them for friends."
+     ],
+     "ex": [
+      {
+       "s": "别 光 看戏 ， 快 来 帮忙 ！",
+       "e": "Don't just stand there watching, come and help!",
+       "ok": true
+      },
+      {
+       "s": "他 笑 了 ， 这 件 事 有戏 ！",
+       "e": "He smiled. There's hope for this!",
+       "ok": true
+      }
+     ],
+     "q": {
+      "q": "Your friend asks the boss for a holiday and reports 没戏. So…",
+      "o": [
+       "the holiday is on",
+       "there is no chance",
+       "they are at the theatre"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "热烈, 激烈, 强烈: three kinds of heat",
+     "b": [
+      "All three are strong, but they keep different company. 热烈 is warm and enthusiastic: applause, a welcome, a discussion. 激烈 is fierce: a match, a fight, competition.",
+      "强烈 is intense: light, a feeling, a wish, an objection. Learn them in pairs, 热烈的掌声, 激烈的比赛, 强烈的感情, and you will never have to stop and think."
+     ],
+     "ex": [
+      {
+       "s": "大家 热烈 地 鼓掌 。",
+       "e": "Everybody applauded warmly.",
+       "ok": true
+      },
+      {
+       "s": "外面 的 阳光 很 强烈 。",
+       "e": "The sunlight outside is very strong.",
+       "ok": true
+      },
+      {
+       "s": "大家 激烈 地 鼓掌 。",
+       "e": "Wrong: applause is 热烈. 激烈 sounds like a fight breaking out.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Fill the gap: 决赛非常____，最后一分钟才进球。",
+      "o": [
+       "激烈",
+       "热烈",
+       "强烈"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "How to call for applause",
+     "b": [
+      "At a show you will hear 掌声有请……: \"with applause, please welcome…\" Then comes the name, and everybody claps. To ask for a hand for someone, use 给他鼓鼓掌 or 给他一点掌声.",
+      "掌声 is the sound and 鼓掌 is the action, so you can't 鼓掌 a person directly. Applause comes in a 阵, a burst, just like wind and rain."
+     ],
+     "ex": [
+      {
+       "s": "掌声 有请 王大爷 ！",
+       "e": "Please give a warm welcome to Mr Wang!",
+       "ok": true
+      },
+      {
+       "s": "我们 给 她 鼓鼓掌 吧 ！",
+       "e": "Let's give her a round of applause!",
+       "ok": true
+      },
+      {
+       "s": "我们 鼓掌 她 吧 ！",
+       "e": "Wrong: 鼓掌 can't take a person after it. Use 给她鼓掌.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Which one goes with 一阵?",
+      "o": [
+       "一阵舞台",
+       "一阵剧场",
+       "一阵掌声"
+      ],
+      "a": 2
+     }
+    }
+   ],
+   "story": {
+    "en": "Not One Person Left",
+    "zh": "没有一个人走",
+    "b": "night",
+    "o": "👵 50 84 40; 🎤 72 84 16 -15; 📱 14 92 18 -10; 📱 34 96 16 8; 📱 88 92 18 10",
+    "p": [
+     {
+      "s": "鼓声 还 在 响 ， 舞台 上 还是 黑黑 的 。 陈浩 打开 了 手机 的 灯 。",
+      "e": "The drum was still beating, and the stage was still dark. Chen Hao switched on the light on his phone."
+     },
+     {
+      "s": "客人 们 也 都 举起 了 手机 。 几十 个 小灯 像 星星 一样 ， 小 剧场 又 亮 了 。",
+      "e": "The guests all held up their phones too. Dozens of little lights shone like stars, and the little theatre was bright again."
+     },
+     {
+      "s": "“ 比 我 花钱 买 的 灯光 还 好 ！ ” 陈浩 小声 对 林晓雨 说 。",
+      "e": "\"It's better than the lighting I paid for!\" Chen Hao whispered to Lin Xiaoyu."
+     },
+     {
+      "s": "马克 看 着 这些 小灯 ， 歌词 一 句 一 句 地 回来 了 。 他 重新 唱 了 起来 。 他 的 声音 不 完美 ， 还 唱 错 了 两 句 ， 却 有 一 种 特别 的 魅力 。",
+      "e": "Mark looked at the little lights, and line by line the words came back to him. He began to sing again. His voice wasn't perfect, and he got two lines wrong, but it had a special charm."
+     },
+     {
+      "s": "唱 完 以后 ， 先是 安静 。 马克 心里 一 紧 ： 糟糕 ， 大家 是不是 都 睡着 了 ？",
+      "e": "When he finished, at first there was silence. Mark's heart tightened. Oh no, had everybody fallen asleep?"
+     },
+     {
+      "s": "然后 ， 响起 了 一 阵 热烈 的 掌声 。 姥姥 第一 个 站 起来 鼓掌 。",
+      "e": "Then came a burst of warm applause. Grandma was the first to stand up and clap."
+     },
+     {
+      "s": "王大爷 两 只 手 都 拿 着 东西 ， 没 办法 鼓掌 ， 就 用力 地 敲 鼓 ， 敲 得 满 头 大 汗 。",
+      "e": "Mr Wang had something in both hands and couldn't clap, so he beat the drum as hard as he could until he was dripping with sweat."
+     },
+     {
+      "s": "就 在 这 时 ， 电 来 了 。 大家 请 姥姥 上台 演讲 。 她 站 在 灯光 下 ， 看 了 大家 很 久 。",
+      "e": "At that very moment, the power came back. Everyone asked Grandma to come up and give a speech. She stood in the light and looked at them all for a long time."
+     },
+     {
+      "s": "她 只 说 ： “ 灯 灭 了 ， 没有 一 个 人 走 。 谢谢 你们 。 ”",
+      "e": "All she said was, \"The lights went out, and not one person left. Thank you.\""
+     }
+    ],
+    "qs": [
+     {
+      "q": "停电以后，小剧场为什么又亮了？",
+      "o": [
+       "陈浩买了新的灯",
+       "星星出来了",
+       "大家打开了手机的灯"
+      ],
+      "a": 2
+     },
+     {
+      "q": "谁第一个站起来鼓掌？",
+      "o": [
+       "姥姥",
+       "王大爷",
+       "陈浩"
+      ],
+      "a": 0
+     },
+     {
+      "q": "姥姥为什么谢谢大家？",
+      "o": [
+       "大家给了她礼物",
+       "灯灭了，也没有人走",
+       "大家唱得很好"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  }
+ ]
+}

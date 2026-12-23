@@ -1,0 +1,14 @@
+/* Backdrops: a wall or sky, a floor, and one soft light. Objects do the talking. */
+.scene{position:relative;aspect-ratio:4/3;overflow:hidden;isolation:isolate;background:linear-gradient(var(--a) 0 68%,var(--b) 68%)}
+.scene::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 55% at 26% 8%,#ffffffb8,#fff0 70%),linear-gradient(#0000 62%,#1011141f 68%,#0000 86%)}
+.scene img{position:absolute;height:auto;filter:drop-shadow(0 .5em .45em #10111438);transform-origin:50% 100%}
+.bg-room{--a:#e9dccf;--b:#c59a78}.bg-kitchen{--a:#d9ebe6;--b:#9dbfb8}.bg-office{--a:#dbe2ee;--b:#8f9db8}.bg-shop{--a:#fbe3d2;--b:#e0a27f}
+.bg-teahouse{--a:#cf6a56;--b:#6f2f2b}.bg-school{--a:#3f7a66;--b:#d8b98e}.bg-hospital{--a:#dff1f6;--b:#b3d3de}.bg-street{--a:#bfe0f5;--b:#8d929c}
+.bg-park{--a:#bfe6fa;--b:#7fbf6b}.bg-mountain{--a:#cbe3f2;--b:#6f9b6c}.bg-sea{--a:#c9ecfb;--b:#3f9fc9}.bg-snow{--a:#cfdcec;--b:#f7fafd}
+.bg-rain{--a:#7f8fa6;--b:#566274}.bg-night{--a:#1f2547;--b:#12162c}.bg-stage{--a:#7a1230;--b:#3a0a1a}.bg-station{--a:#e6e8ec;--b:#a9afba}
+.bg-mountain::after{content:"";position:absolute;inset:26% 0 32%;z-index:-1;background:#8fb0a4;clip-path:polygon(0 100%,0 62%,18% 20%,33% 58%,52% 0,70% 52%,84% 26%,100% 66%,100% 100%)}
+.bg-street::after{content:"";position:absolute;inset:30% 0 32%;z-index:-1;background:#9dbbd0;clip-path:polygon(0 100%,0 40%,14% 40%,14% 12%,30% 12%,30% 55%,46% 55%,46% 0,60% 0,60% 46%,78% 46%,78% 22%,92% 22%,92% 60%,100% 60%,100% 100%)}
+.bg-rain::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(105deg,#fff0 0 13px,#ffffff30 13px 14px)}
+.bg-night::after{content:"";position:absolute;inset:0 0 34%;z-index:-1;background:radial-gradient(circle at 12% 30%,#fff 0 1.5px,#0000 2px),radial-gradient(circle at 38% 14%,#fff 0 1px,#0000 2px),radial-gradient(circle at 64% 36%,#fff 0 1.5px,#0000 2px),radial-gradient(circle at 88% 18%,#fff 0 1px,#0000 2px)}
+.bg-stage::after{content:"";position:absolute;inset:0;background:conic-gradient(from 158deg at 50% -6%,#0000 0 6deg,#fff5dc4d 10deg 34deg,#0000 38deg)}
+.bg-night::before,.bg-rain::before,.bg-stage::before{opacity:.35}

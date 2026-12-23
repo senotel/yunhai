@@ -1,0 +1,1423 @@
+{
+ "theme": 8,
+ "units": [
+  {
+   "id": "1a",
+   "en": "You’re Hired",
+   "zh": "找到工作了",
+   "icon": "📄",
+   "lead": {
+    "en": "Your CV says you speak “some Chinese”. The interviewer has just smiled, put your CV down and started speaking it.",
+    "b": "office",
+    "o": "😰 26 92 42; 📄 53 92 20 -8; 👩‍💼 80 90 42"
+   },
+   "pics": [
+    [
+     {
+      "b": "room",
+      "o": "👶 34 90 46; 💻 68 92 34; 🍼 90 94 18",
+      "s": "宝宝 给 大 公司 发 了 一 份 简历 。",
+      "e": "The baby sent his CV to a big company.",
+      "hint": "Baby sends his CV to big company"
+     },
+     {
+      "b": "office",
+      "o": "🧑‍💼 24 90 42; 👶 70 90 42; ✨ 90 50 16; 🏅 70 96 16",
+      "s": "老板 说 他 是 难得 的 人才 。",
+      "e": "The boss says he is a rare talent.",
+      "hint": "Boss: he’s a rare talent!"
+     },
+     {
+      "b": "office",
+      "o": "👩‍🏫 24 90 42; 👶 62 90 38; 👟 88 94 20",
+      "s": "公司 聘请 了 一 位 老师 教 他 走路 。",
+      "e": "The company hired a teacher to teach him to walk.",
+      "hint": "Company hired a teacher: walking lessons"
+     }
+    ],
+    [
+     {
+      "b": "office",
+      "o": "🐵 38 92 46; ⛑️ 38 56 32; 🔧 74 90 26 20; 💻 86 94 24",
+      "s": "公司 请 猴子 担任 工程师 。",
+      "e": "The company asked the monkey to be its engineer.",
+      "hint": "Company asks Monkey to be engineer"
+     },
+     {
+      "b": "street",
+      "o": "🐵 16 92 30; 🐒 40 92 32; 🚚 74 90 48; 🍌 72 58 26",
+      "s": "团队 的 待遇 是 一 车 香蕉 。",
+      "e": "The team's pay is a truckload of bananas.",
+      "hint": "Team's pay: one truckload of bananas"
+     },
+     {
+      "b": "office",
+      "o": "🐵 36 90 46; 💤 64 48 22; 🍌 66 94 20; 📄 86 92 22 12",
+      "s": "合同 到期 了 ， 猴子 还 不 肯 走 。",
+      "e": "The contract has expired, but the monkey still refuses to leave.",
+      "hint": "Contract over. Monkey still won’t leave"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "He is a 人才, he doesn’t have one",
+     "b": [
+      "English talent is something you own. 人才 is a whole person: a capable human whom companies fight over. For the gift itself, say 才能.",
+      "Careful with the tone, too. When your friend puts ketchup on dumplings and people sigh 你真是个人才, it is not a job offer."
+     ],
+     "ex": [
+      {
+       "s": "我们 公司 需要 人才 。",
+       "e": "Our company needs talented people.",
+       "ok": true
+      },
+      {
+       "s": "你 真 是 个 人才 ！",
+       "e": "You’re quite something! (Often teasing.)",
+       "ok": true
+      },
+      {
+       "s": "他 很 有 人才 。",
+       "e": "A person cannot “have” 人才 as a gift. Say 他很有才能.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "What is a 人才?",
+      "o": [
+       "a natural gift",
+       "a capable person",
+       "a job interview"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "How to ask about money without saying money",
+     "b": [
+      "钱 can sound blunt in an interview. 待遇 wraps salary, bonuses, holidays and lunch into one polite word: 请问待遇怎么样？",
+      "In job adverts you will often meet 待遇面议: pay to be discussed face to face. It tells you absolutely nothing, very politely."
+     ],
+     "ex": [
+      {
+       "s": "请问 这 份 工作 的 待遇 怎么样 ？",
+       "e": "May I ask about the pay and benefits for this job?",
+       "ok": true
+      },
+      {
+       "s": "他们 公司 的 待遇 不错 。",
+       "e": "Their company offers good pay and benefits.",
+       "ok": true
+      },
+      {
+       "s": "你们 打算 给 我 多少 钱 ？",
+       "e": "Understandable, but too blunt for an interview.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "待遇 usually includes…",
+      "o": [
+       "only your job title",
+       "your colleagues’ names",
+       "pay and benefits"
+      ],
+      "a": 2
+     }
+    },
+    {
+     "t": "Director Liu or Liu Director?",
+     "b": [
+      "In Chinese the surname always goes first: 刘主任, 王经理, 张老师. Using the title is polite. Using a senior person’s full name to their face can sound like a telling-off.",
+      "Engineers get a charming short form: surname plus 工. An engineer named Chen becomes 陈工, even on the weekend."
+     ],
+     "ex": [
+      {
+       "s": "刘主任 ， 早上 好 ！",
+       "e": "Good morning, Director Liu!",
+       "ok": true
+      },
+      {
+       "s": "陈工 ， 您 看看 这 张 图 。",
+       "e": "Chen, could you look at this drawing? (To an engineer.)",
+       "ok": true
+      },
+      {
+       "s": "主任 刘 ， 早上 好 ！",
+       "e": "English word order. The surname comes first.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Ms Yang is an engineer. Colleagues may call her:",
+      "o": [
+       "杨工",
+       "工杨",
+       "工程师杨"
+      ],
+      "a": 0
+     }
+    }
+   ],
+   "story": {
+    "en": "A Call from Shanghai",
+    "zh": "上海来的电话",
+    "b": "teahouse",
+    "o": "😳 34 90 44; 📱 62 84 24 12; 🍵 84 92 22",
+    "p": [
+     {
+      "s": "下午 三点 ， 晓雨 的 手机 响 了 ， 是 上海 的 号码 。",
+      "e": "At three in the afternoon, Xiaoyu’s phone rings. It is a Shanghai number."
+     },
+     {
+      "s": "“ 又 是 卖 房子 的 吧 ？ ” 王大爷 说 ， “ 告诉 他 ， 我们 连 房租 都 快 付 不 起 了 ！ ”",
+      "e": "“Somebody selling flats again?” says Uncle Wang. “Tell them we can barely pay the rent!”"
+     },
+     {
+      "s": "“ 林女士 ， 我 是 上海 一 家 设计 公司 的 主任 。 我们 看 了 您 设计 的 茶叶 包装 。 ”",
+      "e": "“Ms Lin, I’m the director of a design company in Shanghai. We’ve seen the tea packaging you designed.”"
+     },
+     {
+      "s": "“ 包装 …… 有 问题 吗 ？ ” 晓雨 紧张 地 问 。",
+      "e": "“Is there… a problem with the packaging?” asks Xiaoyu nervously."
+     },
+     {
+      "s": "“ 没有 问题 ！ 您 正 是 我们 要 找 的 人才 。 ”",
+      "e": "“None at all! You are exactly the talent we’re looking for.”"
+     },
+     {
+      "s": "晓雨 还 没 说话 ， 对方 接着 说 ： “ 我们 想 聘请 您 担任 团队 负责人 ， 带 十 个 人 ， 待遇 是 您 以前 的 两 倍 。 ”",
+      "e": "Before Xiaoyu can speak, the caller goes on. “We’d like to hire you as team leader, in charge of ten people, at twice your old pay.”"
+     },
+     {
+      "s": "晓雨 一边 听 一边 倒 茶 。 杯子 早就 满 了 ， 她 还 在 倒 。",
+      "e": "Xiaoyu is pouring tea as she listens. The cup has been full for some time, and she is still pouring."
+     },
+     {
+      "s": "晚上 ， 合同 发 到 了 她 的 邮箱 里 。 她 看 了 一遍 又 一遍 ， 怎么 也 睡 不 着 。",
+      "e": "That evening, the contract lands in her inbox. She reads it over and over, and simply can’t sleep."
+     },
+     {
+      "s": "离开 上海 以前 ， 这样 的 项目 、 这样 的 职场 生活 ， 是 她 最 想要 的 。",
+      "e": "Before she left Shanghai, projects like this and a working life like this were what she wanted most."
+     },
+     {
+      "s": "天 快 亮 了 ， 电脑 还 开 着 。 合同 上 只有 一 个 地方 是 空 的 ： 她 的 名字 。",
+      "e": "It is almost dawn, and the computer is still on. Only one space in the contract is empty: her name."
+     }
+    ],
+    "qs": [
+     {
+      "q": "上海的公司看了晓雨的什么？",
+      "o": [
+       "茶叶包装",
+       "简历",
+       "照片"
+      ],
+      "a": 0
+     },
+     {
+      "q": "新工作的待遇怎么样？",
+      "o": [
+       "跟以前一样",
+       "比以前少",
+       "是以前的两倍"
+      ],
+      "a": 2
+     },
+     {
+      "q": "晚上，晓雨怎么了？",
+      "o": [
+       "睡得很好",
+       "睡不着",
+       "去了上海"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "1b",
+   "en": "Meet the Boss",
+   "zh": "老板和员工",
+   "icon": "📇",
+   "lead": {
+    "en": "You have a plate of free melon in one hand and forty business cards in the other. Someone at this huge conference has just called you “Chairman”.",
+    "b": "stage",
+    "o": "😳 46 90 44; 🍉 20 92 24; 📇 76 92 26; 🎤 88 60 18 15"
+   },
+   "pics": [
+    [
+     {
+      "b": "stage",
+      "o": "🐱 40 90 44; 🎤 66 80 20 -15; 🛏️ 84 92 32",
+      "s": "这 次 大会 的 主题 是 睡觉 。",
+      "e": "The theme of this conference is sleeping.",
+      "hint": "This conference’s theme: sleep"
+     },
+     {
+      "b": "stage",
+      "o": "😴 42 88 46; 🎤 68 84 20 -15; 👑 42 34 20",
+      "s": "主席 刚 说 一 句 话 就 睡着 了 。",
+      "e": "The chairperson fell asleep after saying just one sentence.",
+      "hint": "Chairperson: one sentence, then asleep"
+     },
+     {
+      "b": "stage",
+      "o": "😴 18 92 34; 😴 50 92 34; 😴 82 92 34; 🎤 50 48 18 20",
+      "s": "所有 成员 都 睡 得 忘 了 提问 。",
+      "e": "All the members slept so soundly that they forgot to ask questions.",
+      "hint": "All members slept, forgetting to ask questions"
+     }
+    ],
+    [
+     {
+      "b": "office",
+      "o": "🐯 26 90 42; 📦 53 92 28; 🐼 80 90 40",
+      "s": "老板 给 员工 分配 了 新 任务 。",
+      "e": "The boss assigned a new task to the employee.",
+      "hint": "Boss (tiger) gives employee (panda) new task"
+     },
+     {
+      "b": "office",
+      "o": "🐼 26 90 42; 📦 53 92 28; 🦊 80 90 40",
+      "s": "员工 把 任务 分配 给 了 秘书 。",
+      "e": "The employee assigned the task to the secretary.",
+      "hint": "Panda passes it to the secretary (fox)"
+     },
+     {
+      "b": "office",
+      "o": "🦊 26 90 42; 📦 53 92 28; 🐯 80 90 40; 💢 94 48 16",
+      "s": "聪明 的 秘书 把 它 还 给 了 老板 。",
+      "e": "The clever secretary gave it back to the boss.",
+      "hint": "Clever secretary returns it to boss"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "Everybody is a 老板 in the market",
+     "b": [
+      "老板 is not only the person who signs your holiday form. The owner of any noodle stall is 老板 too, so 老板，来碗面！ is friendly and normal.",
+      "员工 and 职工 describe staff. 员工 suits companies; 职工 has a factory or state-institution flavour, as in 职工食堂. Neither is something you shout across a room."
+     ],
+     "ex": [
+      {
+       "s": "老板 ， 来 一 碗 牛肉面 ！",
+       "e": "Boss, one beef noodle soup, please!",
+       "ok": true
+      },
+      {
+       "s": "我们 公司 有 五十 名 员工 。",
+       "e": "Our company has fifty employees.",
+       "ok": true
+      },
+      {
+       "s": "员工 ， 来 一 碗 牛肉面 ！",
+       "e": "“Staff member, noodles!” Call out 服务员 or 老板.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "You want to pay at a small noodle stall. You call:",
+      "o": [
+       "员工！",
+       "职工！",
+       "老板！"
+      ],
+      "a": 2
+     }
+    },
+    {
+     "t": "Two hands, one 名片",
+     "b": [
+      "Give and take a 名片 with both hands, and look at it before you put it away. Stuffing it straight into your back pocket is a bad start.",
+      "These days many people skip paper: 我加您微信吧, then out come the phones. Offer to scan their code and nobody runs out of cards."
+     ],
+     "ex": [
+      {
+       "s": "这 是 我 的 名片 。",
+       "e": "This is my business card.",
+       "ok": true
+      },
+      {
+       "s": "能 给 我 一 张 名片 吗 ？",
+       "e": "Could I have a business card?",
+       "ok": true
+      },
+      {
+       "s": "这 是 我 的 名字 卡 。",
+       "e": "Word-for-word English. The word is 名片.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Someone hands you a 名片. What is polite?",
+      "o": [
+       "Take it with both hands",
+       "Pocket it unread",
+       "Write your shopping list on it"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "提问 has already eaten its question",
+     "b": [
+      "提 means raise, 问 means question. So 提问 cannot take another question after it, or a person. It belongs in class and meetings: 现在可以提问.",
+      "With a friend, just 问: 我想问你一个问题. Say 我想提问 over dinner and somebody may pass you a microphone."
+     ],
+     "ex": [
+      {
+       "s": "最后 十 分钟 大家 可以 提问 。",
+       "e": "Everyone may ask questions in the last ten minutes.",
+       "ok": true
+      },
+      {
+       "s": "我 想 问 你 一 个 问题 。",
+       "e": "I want to ask you a question.",
+       "ok": true
+      },
+      {
+       "s": "我 想 提问 你 一 个 问题 。",
+       "e": "提问 takes no object. Use 问.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Complete: 我想____你一件事。",
+      "o": [
+       "提问",
+       "问",
+       "问题"
+      ],
+      "a": 1
+     }
+    }
+   ],
+   "story": {
+    "en": "Behind the Door",
+    "zh": "门后面",
+    "b": "teahouse",
+    "o": "💻 22 92 32; 😟 50 90 38; 🚪 84 84 38",
+    "p": [
+     {
+      "s": "第二 天 早上 ， 陈浩 看见 了 她 电脑 上 的 合同 。 “ 领导 十 名 员工 ？ ” 他 念 了 出来 。",
+      "e": "The next morning, Chen Hao sees the contract on her computer. “Lead ten employees?” he reads out."
+     },
+     {
+      "s": "晓雨 赶紧 关上 电脑 ， 可是 已经 晚 了 。",
+      "e": "Xiaoyu quickly shuts the computer, but it is too late."
+     },
+     {
+      "s": "“ 你 要 走 ？ ” 他 的 声音 很 轻 。",
+      "e": "“You’re leaving?” His voice is very soft."
+     },
+     {
+      "s": "“ 我 还 没 决定 。 ” 晓雨 不 敢 看 他 ， “ 他们 业务 很 忙 ， 老板 只 等 到 周五 。 ”",
+      "e": "“I haven’t decided.” Xiaoyu can’t look at him. “They’re busy with work, and the boss will only wait until Friday.”"
+     },
+     {
+      "s": "“ 以后 你 得 有 名片 了 ， 说不定 还有 秘书 。 ” 陈浩 开 了 个 玩笑 ， 可是 两 个 人 都 没 笑 。",
+      "e": "“You’ll need business cards now, and maybe you’ll even have a secretary.” Chen Hao makes a joke, but neither of them laughs."
+     },
+     {
+      "s": "晓雨 低头 擦 桌子 ， 同 一 个 地方 擦 了 五 遍 。 “ 你 平时 最 爱 提问 ， 今天 怎么 不 问 了 ？ ”",
+      "e": "Xiaoyu looks down and wipes the table, the same spot five times over. “You’re usually so fond of asking questions. Why not today?”"
+     },
+     {
+      "s": "“ 你 当然 有 资格 得到 更 好 的 工作 。 ” 陈浩 停 了 一下 ， “ 可是 ， 姥姥 怎么办 ？ ”",
+      "e": "“Of course you deserve a better job.” Chen Hao pauses. “But what about Grandma?”"
+     },
+     {
+      "s": "晓雨 没有 回答 。 在 她 心里 ， 茶馆 的 每 个 成员 都 是 家人 。",
+      "e": "Xiaoyu doesn’t answer. In her heart, every member of the teahouse is family."
+     },
+     {
+      "s": "这时 ， 门 后面 突然 有 杯子 掉 在 地上 的 声音 。 “ 王大爷 ， 又 是 您 吗 ？ ” 晓雨 问 。",
+      "e": "Just then, there is the sound of a cup falling to the floor behind the door. “Uncle Wang, is that you again?” asks Xiaoyu."
+     },
+     {
+      "s": "不 是 王大爷 。 姥姥 站 在 那里 ， 她 什么 都 听见 了 。",
+      "e": "It isn’t Uncle Wang. Grandma is standing there. She has heard everything."
+     }
+    ],
+    "qs": [
+     {
+      "q": "上海的老板等到哪天？",
+      "o": [
+       "周三",
+       "周日",
+       "周五"
+      ],
+      "a": 2
+     },
+     {
+      "q": "晓雨为什么一直擦桌子？",
+      "o": [
+       "她不敢看陈浩",
+       "桌子特别脏",
+       "老板让她擦"
+      ],
+      "a": 0
+     },
+     {
+      "q": "门后面的人是谁？",
+      "o": [
+       "王大爷",
+       "姥姥",
+       "马克"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "2a",
+   "en": "Under Pressure",
+   "zh": "压力太大了",
+   "icon": "🔋",
+   "lead": {
+    "en": "It is ten at night and you are still at your desk. Your boss has just praised your efficiency, then given you somebody else’s work.",
+    "b": "night",
+    "o": "😵‍💫 40 90 42; 💻 68 94 30; 📚 88 92 26; ☕ 14 94 18"
+   },
+   "pics": [
+    [
+     {
+      "b": "office",
+      "o": "🐘 46 80 54; 🪑 46 97 30; 💦 84 52 18",
+      "s": "这 把 椅子 承受 不 了 大象 的 重量 。",
+      "e": "This chair can't bear the elephant's weight.",
+      "hint": "This chair vs the elephant’s weight"
+     },
+     {
+      "b": "office",
+      "o": "🧑‍💼 18 90 34; 🐘 72 72 44; 🛋️ 72 94 50",
+      "s": "公司 给 大象 调整 了 座位 。",
+      "e": "The company adjusted the seating for the elephant.",
+      "hint": "Company rearranged the elephant’s seat"
+     },
+     {
+      "b": "office",
+      "o": "🐘 50 56 46; 🥵 26 92 32; 😰 50 92 32; 😖 74 92 32",
+      "s": "楼下 的 同事 负担 更 重 了 。",
+      "e": "The colleagues downstairs have a heavier burden now.",
+      "hint": "Colleagues downstairs: an even heavier burden"
+     }
+    ],
+    [
+     {
+      "b": "kitchen",
+      "o": "🧑‍🏫 22 90 40; 🐶 72 90 42; 🥢 48 80 24",
+      "s": "老师 指导 小狗 用 筷子 吃饭 。",
+      "e": "The teacher is coaching the dog to eat with chopsticks.",
+      "hint": "Teacher coaches the dog: chopsticks!"
+     },
+     {
+      "b": "kitchen",
+      "o": "🐶 38 90 46; 🍜 74 94 32; 🥢 74 66 24; ⭐ 12 44 18",
+      "s": "小狗 进步 得 特别 快 。",
+      "e": "The dog is improving extremely fast.",
+      "hint": "The dog is improving super fast"
+     },
+     {
+      "b": "kitchen",
+      "o": "🧑‍🏫 20 90 38; 🐶 66 90 44; 🥢 72 94 26 30",
+      "s": "它 把 老师 奖励 的 筷子 吃 了 。",
+      "e": "It ate the chopsticks that the teacher gave it as a reward.",
+      "hint": "It ate the chopsticks teacher rewarded it with"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "You can’t 进步 your Chinese",
+     "b": [
+      "进步 has no object. People and their skills improve all by themselves: 你进步了！ If you want to improve something, use 提高 or 提升.",
+      "Every learner hears 你的中文进步很大. The traditional modest reply is 哪里哪里, though a simple 谢谢 is perfectly fine today."
+     ],
+     "ex": [
+      {
+       "s": "你 的 中文 进步 很 大 。",
+       "e": "Your Chinese has improved a lot.",
+       "ok": true
+      },
+      {
+       "s": "我 想 提高 我 的 中文 水平 。",
+       "e": "I want to improve my Chinese.",
+       "ok": true
+      },
+      {
+       "s": "我 想 进步 我 的 中文 。",
+       "e": "进步 cannot take an object. Use 提高.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Complete: 我想____写作能力。",
+      "o": [
+       "提高",
+       "进步",
+       "长大"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "Only heavy things get 承受",
+     "b": [
+      "You 承受 pressure, pain and weight: things that press down on you. A gift, an invitation or advice is not a burden, we hope, so use 接受.",
+      "In daily life, the cry is 受不了！ Too hot, too noisy, too spicy: 我受不了了！ 承受不了 is more serious."
+     ],
+     "ex": [
+      {
+       "s": "他 承受 着 很 大 的 压力 。",
+       "e": "He is under a lot of pressure.",
+       "ok": true
+      },
+      {
+       "s": "太 热 了 ， 我 受不了 了 ！",
+       "e": "It's too hot. I can't stand it!",
+       "ok": true
+      },
+      {
+       "s": "我 高兴 地 承受 了 他 的 礼物 。",
+       "e": "A gift should not crush you. Use 接受.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Which goes with 承受?",
+      "o": [
+       "生日蛋糕",
+       "压力",
+       "朋友的邀请"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "培训 takes a week, 培养 takes years",
+     "b": [
+      "培训 is a course: staff, timetable, perhaps free biscuits. 培养 is slow growing: talent, habits, interests. Half of its characters mean “raise”, as in 养花.",
+      "Chinese parents talk a lot about 培养孩子. You may hear it while a six-year-old is carrying a very large cello."
+     ],
+     "ex": [
+      {
+       "s": "新 员工 要 参加 三 天 的 培训 。",
+       "e": "New employees have to attend three days of training.",
+       "ok": true
+      },
+      {
+       "s": "父母 要 培养 孩子 读书 的 习惯 。",
+       "e": "Parents should foster a reading habit in their children.",
+       "ok": true
+      },
+      {
+       "s": "父母 要 培训 孩子 读书 的 习惯 。",
+       "e": "Habits are grown, not put on a course. Use 培养.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Complete: ____兴趣",
+      "o": [
+       "培训",
+       "聘请",
+       "培养"
+      ],
+      "a": 2
+     }
+    }
+   ],
+   "story": {
+    "en": "Two Sleepless Days",
+    "zh": "整整两天",
+    "b": "teahouse",
+    "o": "👵 22 90 38; 🍵 48 92 22; 😢 76 90 40",
+    "p": [
+     {
+      "s": "姥姥 什么 也 没 问 ， 只是 给 晓雨 倒 了 一 杯 茶 ： “ 去 吧 ， 别 让 茶馆 成为 你 的 负担 。 ”",
+      "e": "Grandma doesn’t ask a thing. She just pours Xiaoyu a cup of tea. “Go. Don’t let the teahouse become your burden.”"
+     },
+     {
+      "s": "说完 ， 她 就 回 厨房 洗 杯子 去 了 。 晓雨 的 眼睛 红 了 。",
+      "e": "With that, she goes back to the kitchen to wash cups. Xiaoyu’s eyes redden."
+     },
+     {
+      "s": "整整 两 天 ， 她 都 没 能 决定 。 晚上 数 羊 ， 数 到 一千 只 还是 睡 不 着 。",
+      "e": "For two whole days she can’t decide. At night she counts sheep, and after a thousand of them she is still awake."
+     },
+     {
+      "s": "白天 她 的 效率 也 很 低 ， 有 一 次 还 把 糖 放 进 了 客人 的 面 里 。",
+      "e": "By day she isn’t very efficient either. Once she even puts sugar in a customer’s noodles."
+     },
+     {
+      "s": "王大爷 给 她 做 了 一 碗 面 ， 放 了 三 个 鸡蛋 ： “ 吃 饱 了 ， 什么 困难 都 能 克服 ！ ”",
+      "e": "Uncle Wang makes her a bowl of noodles with three eggs in it. “On a full stomach, you can overcome anything!”"
+     },
+     {
+      "s": "陈浩 每天 早 来 半 个 小时 ， 帮 她 调整 桌椅 ， 一 句 话 也 不 说 。",
+      "e": "Chen Hao comes half an hour early every day to help her arrange the tables and chairs. He doesn’t say a word."
+     },
+     {
+      "s": "大家 对 她 越 好 ， 她 越 觉得 难 承受 。",
+      "e": "The kinder they are to her, the harder it is to bear."
+     },
+     {
+      "s": "周五 上午 ， 店 里 客人 很多 。 姥姥 正在 指导 马克 泡 茶 。 “ 有 进步 ！ ” 她 说 。",
+      "e": "On Friday morning, the place is full. Grandma is coaching Mark in making tea. “You’re improving!” she says."
+     },
+     {
+      "s": "突然 ， “ 啪 ” 的 一 声 ， 灯 全 灭 了 。 茶馆 停电 了 ！",
+      "e": "Suddenly there is a click, and all the lights go out. The teahouse has lost its power!"
+     },
+     {
+      "s": "厨房 里 又 黑 又 热 ， 有人 喊 了 起来 ： “ 怎么 回 事 ？ ”",
+      "e": "The kitchen is dark and hot. Somebody shouts, “What’s going on?”"
+     }
+    ],
+    "qs": [
+     {
+      "q": "姥姥对晓雨说了什么？",
+      "o": [
+       "不要去上海",
+       "可以去上海",
+       "快去睡觉"
+      ],
+      "a": 1
+     },
+     {
+      "q": "王大爷给晓雨做了什么？",
+      "o": [
+       "一碗鸡蛋面",
+       "一杯茶",
+       "一个蛋糕"
+      ],
+      "a": 0
+     },
+     {
+      "q": "周五上午发生了什么？",
+      "o": [
+       "马克迟到了",
+       "陈浩走了",
+       "茶馆停电了"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "2b",
+   "en": "Better Together",
+   "zh": "一起想办法",
+   "icon": "🧭",
+   "lead": {
+    "en": "You have two plans, one very long list and a coin that keeps landing on its edge. Everyone needs your decision by Friday.",
+    "b": "room",
+    "o": "🤔 44 90 46; 📋 76 88 28 8; 🪙 16 92 18"
+   },
+   "pics": [
+    [
+     {
+      "b": "office",
+      "o": "🧑‍💼 22 90 40; ❓ 50 50 24; 🍜 58 94 24; 🍕 84 94 26",
+      "s": "经理 让 大家 确定 午饭 吃 什么 。",
+      "e": "The manager asked everyone to decide what to have for lunch.",
+      "hint": "Manager: everybody, settle on lunch"
+     },
+     {
+      "b": "office",
+      "o": "🤓 34 90 44; 📚 74 92 40; 📑 74 40 24",
+      "s": "他 写 了 五十 页 的 具体 方案 。",
+      "e": "He wrote a detailed plan fifty pages long.",
+      "hint": "His detailed plan: fifty pages"
+     },
+     {
+      "b": "night",
+      "o": "🚪 28 88 50; 🔒 30 72 16; 🍜 60 94 22; 😩 80 90 38",
+      "s": "方案 确认 好 的 时候 ， 饭店 已经 关门 了 。",
+      "e": "By the time the plan was confirmed, the restaurant had already closed.",
+      "hint": "Plan confirmed at last, but restaurant closed"
+     }
+    ],
+    [
+     {
+      "b": "kitchen",
+      "o": "🐱 22 90 38; 🎂 52 92 30; 🐶 81 90 38",
+      "s": "小猫 和 小狗 合作 做 蛋糕 。",
+      "e": "The cat and the dog are working together to make a cake.",
+      "hint": "Cat and dog team up: cake"
+     },
+     {
+      "b": "kitchen",
+      "o": "🙀 22 90 38; 💥 52 88 36; 🐶 81 90 38; 🥚 50 40 14 40",
+      "s": "它们 配合 得 一点儿 也 不 好 。",
+      "e": "They didn't coordinate well at all.",
+      "hint": "Teamwork? Not good at all"
+     },
+     {
+      "b": "kitchen",
+      "o": "😾 20 92 38; 🐶 80 92 38; 🤐 50 92 30; 🎂 50 40 20",
+      "s": "谁 也 不 敢 再 提起 蛋糕 。",
+      "e": "Nobody dares to mention cake again.",
+      "hint": "Nobody dares mention cake again"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "Decide with 作, bake with 做",
+     "b": [
+      "Both are pronounced zuò. 做 is for hands: 做饭, 做蛋糕. 作 likes serious abstract nouns: 作出决定, 作出贡献. You will also see 做出决定, so don’t lose sleep over that one.",
+      "But a cake is never 作. And in chat, nobody 作出决定 about lunch. They simply say 我想好了！"
+     ],
+     "ex": [
+      {
+       "s": "她 终于 作出 了 决定 。",
+       "e": "She finally made a decision.",
+       "ok": true
+      },
+      {
+       "s": "他 在 厨房 做 蛋糕 。",
+       "e": "He is making a cake in the kitchen.",
+       "ok": true
+      },
+      {
+       "s": "他 在 厨房 作 蛋糕 。",
+       "e": "Cakes need hands and eggs. Write 做.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Your friend asks if you’ve decided on lunch. Most natural:",
+      "o": [
+       "我作出决定了。",
+       "我作午饭了。",
+       "我想好了。"
+      ],
+      "a": 2
+     }
+    },
+    {
+     "t": "别提了！ means “please ask me”",
+     "b": [
+      "提起 is lifting something into the conversation: 一提起他，大家就笑. The short form gives you a wonderful phrase: 别提了！",
+      "Someone asks about your exam. You sigh 别提了, and then tell the whole story for twenty minutes. Those are the rules."
+     ],
+     "ex": [
+      {
+       "s": "别 提 了 ， 我 又 迟到 了 ！",
+       "e": "Don't even ask. I was late again!",
+       "ok": true
+      },
+      {
+       "s": "他 从来 不 提起 以前 的 事 。",
+       "e": "He never mentions the past.",
+       "ok": true
+      },
+      {
+       "s": "有 问题 的 同学 请 提起 手 。",
+       "e": "For raising your hand, use 举手.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "“昨天的考试怎么样？” “别提了！” The exam went…",
+      "o": [
+       "badly",
+       "very well",
+       "on time"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "你确定？ Two words that start doubts",
+     "b": [
+      "确定 is being sure: 我确定, 我不确定. As a question with a raised eyebrow, 你确定？ really means “I think you are wrong, dear”.",
+      "确认 is checking, a thing you do: 确认时间, 确认地址. So you can be 很确定, but you cannot be 很确认."
+     ],
+     "ex": [
+      {
+       "s": "我 不 太 确定 他 来 不 来 。",
+       "e": "I'm not too sure whether he's coming.",
+       "ok": true
+      },
+      {
+       "s": "请 确认 一下 您 的 地址 。",
+       "e": "Please confirm your address.",
+       "ok": true
+      },
+      {
+       "s": "我 很 确认 他 会 来 。",
+       "e": "确认 is an action, not a feeling. Say 很确定.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "The delivery man wants to check your address. He says:",
+      "o": [
+       "我很确定地址",
+       "我确认一下地址",
+       "我提起一下地址"
+      ],
+      "a": 1
+     }
+    }
+   ],
+   "story": {
+    "en": "An Answer in the Dark",
+    "zh": "停电的时候",
+    "b": "night",
+    "o": "🔦 18 92 28 -20; 👨‍🍳 50 90 42; 🧊 82 92 24; 🕯️ 84 58 16",
+    "p": [
+     {
+      "s": "“ 别 急 ！ ” 王大爷 找来 几 个 手电筒 ， 一 个 照 着 锅 ， 一 个 照 着 自己 的 脸 。 孩子 们 都 笑 了 。",
+      "e": "“Don’t panic!” Uncle Wang finds some torches. He points one at the wok and one at his own face. The children all laugh."
+     },
+     {
+      "s": "马克 送 冰水 ， 陈浩 调整 座位 ， 几 个 人 配合 得 特别 好 。",
+      "e": "Mark brings iced water, Chen Hao rearranges the seats, and they all work together beautifully."
+     },
+     {
+      "s": "“ 我 来 洗 杯子 ！ ” “ 我 来 端 面 ！ ” 老 客人 们 也 站 起来 帮忙 ， 没有 一 个 人 离开 。",
+      "e": "“I’ll wash the cups!” “I’ll carry the noodles!” The regulars get up to help too. Not one person leaves."
+     },
+     {
+      "s": "这 支 “ 队伍 ” 没 参加过 培训 ， 也 没有 方案 ， 却 合作 得 非常 高效 。",
+      "e": "This “team” has had no training and has no plan, yet it works together with great efficiency."
+     },
+     {
+      "s": "看 着 他们 ， 晓雨 心里 有 了 确定 的 答案 。",
+      "e": "Watching them, Xiaoyu has a definite answer in her heart."
+     },
+     {
+      "s": "她 走 到 院子 里 ， 给 上海 打 了 电话 ： “ 谢谢 您 。 条件 很 合理 ， 但是 我 不 能 去 。 ”",
+      "e": "She goes out into the courtyard and rings Shanghai. “Thank you. The terms are very reasonable, but I can’t come.”"
+     },
+     {
+      "s": "“ 能 告诉 我 具体 的 原因 吗 ？ ” 对方 问 。 “ 我 想 留 在 这里 ， 培养 自己 的 团队 。 ”",
+      "e": "“Could you tell me the specific reason?” asks the caller. “I want to stay here and build a team of my own.”"
+     },
+     {
+      "s": "作出 决定 以后 ， 她 觉得 脚步 都 轻 了 。",
+      "e": "With the decision made, even her steps feel lighter."
+     },
+     {
+      "s": "她 回到 屋子 里 ， 灯 正好 亮 了 。 王大爷 的 手电筒 还 照 着 自己 的 脸 。",
+      "e": "As she comes back inside, the lights come on. Uncle Wang’s torch is still shining on his own face."
+     },
+     {
+      "s": "姥姥 没 提起 上海 ， 只是 轻轻 地 说 ： “ 傻 孩子 ， 茶 都 凉 了 。 ”",
+      "e": "Grandma doesn’t mention Shanghai. She only says softly, “Silly child, your tea’s gone cold.”"
+     }
+    ],
+    "qs": [
+     {
+      "q": "停电以后，老客人们做了什么？",
+      "o": [
+       "都回家了",
+       "站起来帮忙",
+       "在院子里打电话"
+      ],
+      "a": 1
+     },
+     {
+      "q": "晓雨为什么不去上海？",
+      "o": [
+       "条件不合理",
+       "上海太远了",
+       "她想培养自己的团队"
+      ],
+      "a": 2
+     },
+     {
+      "q": "晓雨回到屋子里的时候，怎么了？",
+      "o": [
+       "灯亮了",
+       "茶没了",
+       "客人走了"
+      ],
+      "a": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "3a",
+   "en": "The Big Quit",
+   "zh": "我辞职了",
+   "icon": "📦",
+   "lead": {
+    "en": "You have just told your parents that you quit your job to open a café for cats. Your father has put down his chopsticks.",
+    "b": "room",
+    "o": "👨 24 90 42; 🥢 48 94 20 20; 😬 68 90 34; 🐱 89 96 22"
+   },
+   "pics": [
+    [
+     {
+      "b": "night",
+      "o": "🐓 40 90 50; 🛏️ 80 92 36; 💤 58 34 20",
+      "s": "公鸡 不 想 早 起 就 辞职 了 。",
+      "e": "The rooster didn't want to get up early, so he resigned.",
+      "hint": "Rooster hates early mornings, so he quit"
+     },
+     {
+      "b": "street",
+      "o": "🐓 26 90 42; 🐷 54 92 28; 🐶 76 92 28; 🐱 93 94 20",
+      "s": "它 带 着 一 伙 朋友 去 创业 。",
+      "e": "He took a bunch of friends along to start a business.",
+      "hint": "He leads a bunch of friends into business"
+     },
+     {
+      "b": "shop",
+      "o": "🐓 24 90 42; ⏰ 56 92 28; ⏰ 82 92 28; ⏰ 69 58 28",
+      "s": "它们 的 事业 是 卖 闹钟 。",
+      "e": "Their business is selling alarm clocks.",
+      "hint": "Their great cause: selling alarm clocks"
+     }
+    ],
+    [
+     {
+      "b": "room",
+      "o": "🐼 36 86 40; 🛏️ 40 96 50; 📚 82 92 30; 💤 62 36 20",
+      "s": "熊猫 在 睡觉 领域 做 了 十 年 调研 。",
+      "e": "The panda did ten years of research in the field of sleep.",
+      "hint": "Panda: ten years’ research, field of sleep"
+     },
+     {
+      "b": "stage",
+      "o": "🐼 26 90 42; 🛏️ 70 92 46; ✨ 70 48 24; 🏆 46 94 18",
+      "s": "它 最 大 的 成果 是 一 张 床 。",
+      "e": "Its greatest achievement is a bed.",
+      "hint": "Its greatest achievement? A bed"
+     },
+     {
+      "b": "office",
+      "o": "😴 20 72 26; 🛏️ 24 94 40; 😴 72 72 26; 🛏️ 76 94 40; 💼 50 95 14",
+      "s": "所有 公司 都 采用 了 这 种 床 。",
+      "e": "Every company has adopted this kind of bed.",
+      "hint": "All companies adopted this bed"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "You can’t 辞职 your company",
+     "b": [
+      "辞职 already contains its object: 辞, give up; 职, post. So 我辞职了 is complete. To name the place, say 我从公司辞职了.",
+      "离职 is the neutral word HR writes on forms, whoever made the decision. In chat, people also say 我不干了！, best shouted after you have found the next job."
+     ],
+     "ex": [
+      {
+       "s": "我 上 个 月 辞职 了 。",
+       "e": "I resigned last month.",
+       "ok": true
+      },
+      {
+       "s": "他 从 银行 辞职 了 。",
+       "e": "He resigned from the bank.",
+       "ok": true
+      },
+      {
+       "s": "他 辞职 了 银行 。",
+       "e": "辞职 takes no object. Use 从银行辞职.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Which is right?",
+      "o": [
+       "我从学校辞职了",
+       "我辞职了学校",
+       "我辞职学校了"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "工作 pays the bills, 事业 fills the heart",
+     "b": [
+      "事业 is work with a dream inside: something you build over years. Uncle Wang’s kitchen? 事业. Your summer job handing out leaflets? 工作.",
+      "It is a favourite in good wishes, 祝你事业成功！ But you cannot be “at” your 事业 from nine to five."
+     ],
+     "ex": [
+      {
+       "s": "祝 你 事业 成功 ！",
+       "e": "Wishing you success in your career!",
+       "ok": true
+      },
+      {
+       "s": "茶馆 是 姥姥 一生 的 事业 。",
+       "e": "The teahouse is Grandma's life's work.",
+       "ok": true
+      },
+      {
+       "s": "我 每天 八 点 去 事业 。",
+       "e": "事业 is not a place or a shift. Say 去上班.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "What would you wish a friend on a card?",
+      "o": [
+       "工作八点",
+       "事业成功",
+       "退休成功"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "Careful who you call 一伙",
+     "b": [
+      "一伙 is a gang. A bunch of mates can be 一伙朋友 with a wink, but strangers described as 一伙人 are probably up to something, like 一伙小偷.",
+      "For harmless crowds, use 一群: 一群学生, 一群孩子. And for people you respect, choose 几位: 几位老师."
+     ],
+     "ex": [
+      {
+       "s": "警察 抓 住 了 一 伙 小偷 。",
+       "e": "The police caught a gang of thieves.",
+       "ok": true
+      },
+      {
+       "s": "公园 里 有 一 群 孩子 。",
+       "e": "There is a group of children in the park.",
+       "ok": true
+      },
+      {
+       "s": "这 一 伙 老师 都 很 有名 。",
+       "e": "You have just called them gangsters. Use 这几位老师.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Most respectful way to mention some doctors:",
+      "o": [
+       "一伙医生",
+       "一群医生",
+       "几位医生"
+      ],
+      "a": 2
+     }
+    }
+   ],
+   "story": {
+    "en": "A Cardboard Box",
+    "zh": "一个纸箱",
+    "b": "teahouse",
+    "o": "😳 78 90 38; 📦 38 94 40; 📚 38 64 24; ☕ 12 94 16",
+    "p": [
+     {
+      "s": "周一 早上 ， 陈浩 抱 着 一 个 纸箱 走 进 茶馆 ， 里面 有 一 个 杯子 和 几 本 书 。",
+      "e": "On Monday morning, Chen Hao walks into the teahouse carrying a cardboard box. Inside are a cup and a few books."
+     },
+     {
+      "s": "“ 你 今天 不 上班 ？ ” 晓雨 觉得 奇怪 。 “ 我 辞职 了 ， 离职 手续 也 办 好 了 。 ”",
+      "e": "“Aren’t you at work today?” Xiaoyu is puzzled. “I’ve resigned. The paperwork’s all done too.”"
+     },
+     {
+      "s": "王大爷 看 了 看 箱子 ： “ 我 退休 的 时候 ， 箱子 比 这 个 大 多 了 。 ”",
+      "e": "Uncle Wang looks at the box. “When I retired, my box was a lot bigger than that.”"
+     },
+     {
+      "s": "晓雨 吃惊 地 站 了 起来 ： “ 为什么 ？ 在 这 个 领域 ， 你们 公司 的 技术 是 全国 最 好 的 ！ ”",
+      "e": "Xiaoyu stands up in shock. “Why? Your company’s technology is the best in the country in this field!”"
+     },
+     {
+      "s": "“ 可 那 不 是 我 的 梦想 。 ” 陈浩 放下 箱子 ， “ 我 想 创业 ， 为 自己 的 事业 奋斗 。 ”",
+      "e": "“But that isn’t my dream.” Chen Hao puts the box down. “I want to start something, and work hard for a cause of my own.”"
+     },
+     {
+      "s": "“ 在 哪儿 创业 ？ ” 晓雨 问 。 陈浩 没 回答 ， 只是 看 了 看 茶馆 的 门 ， 又 看 了 看 她 。",
+      "e": "“Start it where?” asks Xiaoyu. Chen Hao doesn’t answer. He just looks at the teahouse door, then at her."
+     },
+     {
+      "s": "晓雨 明白 了 ， 心 跳 得 很 快 。 可是 她 马上 又 着急 起来 。",
+      "e": "Xiaoyu understands, and her heart beats fast. But at once she starts to worry again."
+     },
+     {
+      "s": "“ 茶馆 付 不 起 你 的 工资 。 这里 没有 大 工程 ， 只有 洗 不 完 的 杯子 ！ ”",
+      "e": "“The teahouse can’t afford your salary. There are no great engineering projects here, only endless cups to wash!”"
+     },
+     {
+      "s": "王大爷 拿 起 箱子 里 的 杯子 看 了 看 ： “ 这 个 挺 实用 ， 留下 吧 。 ”",
+      "e": "Uncle Wang picks up the cup from the box and examines it. “This one’s quite practical. It can stay.”"
+     },
+     {
+      "s": "陈浩 笑 了 。 他 把 手 伸 进 箱子 ， 书 的 下面 ， 还有 一 样 东西 。",
+      "e": "Chen Hao smiles. He reaches into the box. Under the books, there is one more thing."
+     }
+    ],
+    "qs": [
+     {
+      "q": "纸箱里有什么？",
+      "o": [
+       "茶叶和勺子",
+       "衣服和电脑",
+       "杯子和书"
+      ],
+      "a": 2
+     },
+     {
+      "q": "陈浩为什么辞职？",
+      "o": [
+       "他想为自己的事业奋斗",
+       "他要退休了",
+       "公司付不起工资"
+      ],
+      "a": 0
+     },
+     {
+      "q": "王大爷觉得那个杯子怎么样？",
+      "o": [
+       "太旧了",
+       "很实用",
+       "太贵了"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "3b",
+   "en": "Open for Business",
+   "zh": "新公司开门了",
+   "icon": "🔑",
+   "lead": {
+    "en": "Your new company is eight hours old. It has two employees, one chair and a grand opening in ten minutes.",
+    "b": "office",
+    "o": "😅 24 90 38; 🪑 52 92 32; 😬 80 90 38; 🎈 52 44 22"
+   },
+   "pics": [
+    [
+     {
+      "b": "street",
+      "o": "🐶 30 90 44; 💈 60 90 34; ✂️ 84 92 26",
+      "s": "小狗 成立 了 一 家 理发 公司 。",
+      "e": "The dog founded a haircutting company.",
+      "hint": "Dog founded a haircutting company"
+     },
+     {
+      "b": "street",
+      "o": "🐶 18 90 32; ✂️ 38 92 16; 🦁 60 90 36; 🐑 88 92 30",
+      "s": "它 的 服务 面向 所有 动物 。",
+      "e": "Its services are aimed at all animals.",
+      "hint": "Its services: for all animals"
+     },
+     {
+      "b": "shop",
+      "o": "🐶 16 92 32; ✂️ 38 94 18; 💭 76 52 40; 🦁 77 40 20; 😿 68 94 34",
+      "s": "第一 位 客人 有 了 全新 的 样子 。",
+      "e": "The first customer had a completely new look.",
+      "hint": "First customer: a brand-new look"
+     }
+    ],
+    [
+     {
+      "b": "park",
+      "o": "🐷 38 90 44; 💭 68 46 30; 🪽 68 38 17",
+      "s": "小猪 想 实现 飞 上 天 的 梦想 。",
+      "e": "The pig wants to realise its dream of flying up into the sky.",
+      "hint": "Pig’s dream to fulfil: flying"
+     },
+     {
+      "b": "park",
+      "o": "🐶 14 92 28; 🌬️ 40 88 32; 🐷 78 66 32; 💨 58 60 16",
+      "s": "朋友 把 空调 的 风 调 到 最 大 。",
+      "e": "His friend turned the air conditioner’s fan up to the maximum.",
+      "hint": "Friend turns air-con up to maximum"
+     },
+     {
+      "b": "sea",
+      "o": "🪽 64 44 26 20 f; 🐷 78 50 34; 🐦 40 58 20; 🐦 24 74 20; 🦅 14 40 22",
+      "s": "小猪 在 飞行 比赛 中 一路 领先 。",
+      "e": "The pig leads all the way in the flying race.",
+      "hint": "Flying race: Pig leads all the way"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "实现 is not “to realise your mistake”",
+     "b": [
+      "English “realise” does two jobs. Dreams, goals and plans get 实现. But when you suddenly realise that your keys are inside and you are outside, that is 发现.",
+      "A handy swap: if “make it come true” fits, use 实现. Nobody dreams of forgetting their keys."
+     ],
+     "ex": [
+      {
+       "s": "他 实现 了 小时候 的 梦想 。",
+       "e": "He realised his childhood dream.",
+       "ok": true
+      },
+      {
+       "s": "我 发现 我 没 带 钥匙 。",
+       "e": "I realised I hadn’t got my keys.",
+       "ok": true
+      },
+      {
+       "s": "我 实现 我 没 带 钥匙 。",
+       "e": "Congratulations on your dream? Use 发现.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Which can you 实现?",
+      "o": [
+       "一把钥匙",
+       "一个目标",
+       "一个错误"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "Was your company born or 成立?",
+     "b": [
+      "Companies, clubs and countries are 成立. Babies are 出生. And a shop opening its doors is 开业, often with rows of flower baskets outside.",
+      "The classic wish for a new shop is 开业大吉！ Write it on a card, and you will probably get a free cup of tea."
+     ],
+     "ex": [
+      {
+       "s": "我们 公司 是 年初 成立 的 。",
+       "e": "Our company was founded at the start of the year.",
+       "ok": true
+      },
+      {
+       "s": "祝 你们 开业 大吉 ！",
+       "e": "Best of luck with your opening!",
+       "ok": true
+      },
+      {
+       "s": "我 儿子 是 年初 成立 的 。",
+       "e": "Your son is not a company. Use 出生.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Your friend opens a café. You write:",
+      "o": [
+       "生日快乐",
+       "一路顺风",
+       "开业大吉"
+      ],
+      "a": 2
+     }
+    },
+    {
+     "t": "调: tiáo it, but don’t diào it",
+     "b": [
+      "For adjusting things, 调 is tiáo: 调声音, 调时间, and the 调 in 空调. In 调研, and when people are moved to a new post, it is diào.",
+      "Turning things up or down is 调大, 调小 or 调高, 调低. But to switch something on, you still need 开."
+     ],
+     "ex": [
+      {
+       "s": "请 把 声音 调 小 一点儿 。",
+       "e": "Please turn the volume down a little.",
+       "ok": true
+      },
+      {
+       "s": "把 空调 调 高 两 度 吧 。",
+       "e": "Turn the air con up two degrees.",
+       "ok": true
+      },
+      {
+       "s": "太 黑 了 ， 把 灯 调 一下 。",
+       "e": "If the light is off, there is nothing to adjust. Use 打开.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "In which word is 调 read diào?",
+      "o": [
+       "调研",
+       "空调",
+       "调小"
+      ],
+      "a": 0
+     }
+    }
+   ],
+   "story": {
+    "en": "The Old Key",
+    "zh": "欢迎加入",
+    "b": "teahouse",
+    "o": "😊 22 90 40; 🗝️ 50 66 24 20; 😊 78 90 40; 🍜 50 96 20",
+    "p": [
+     {
+      "s": "“ 我 知道 你们 没 钱 。 ” 陈浩 从 箱子 里 拿出 一 份 计划 。",
+      "e": "“I know you haven’t any money.” Chen Hao takes a plan out of the box."
+     },
+     {
+      "s": "“ 从 年初 开始 ， 我 一直 用 业余 时间 做 调研 。 你 会 设计 ， 我 懂 技术 ， 我们 可以 一起 经营 ， 用 全新 的 方法 推广 茶馆 。 ”",
+      "e": "“I’ve been doing research in my spare time since the start of the year. You can design and I understand technology. We could run the teahouse together, and promote it in a completely new way.”"
+     },
+     {
+      "s": "晓雨 一 页 一 页 地 看 。 怎么 面向 年轻人 ， 怎么 确保 每 位 客人 都 有 座位 ， 计划 又 详细 又 实用 。",
+      "e": "Xiaoyu reads it page by page. How to appeal to young people, how to make sure every customer has a seat: the plan is both detailed and practical."
+     },
+     {
+      "s": "“ 这 个 鸡蛋 是 谁 ？ ” 她 指 着 一 张 画 问 。 “ 那 是 王大爷 。 ”",
+      "e": "“Who’s this egg?” she asks, pointing to a drawing. “That’s Uncle Wang.”"
+     },
+     {
+      "s": "她 笑 了 ， 可是 很 快 又 不 笑 了 ： “ 要是 失败 了 呢 ？ ”",
+      "e": "She laughs, but soon stops. “What if it fails?”"
+     },
+     {
+      "s": "“ 哪怕 失败 ， 我 也 不 后悔 。 ” 陈浩 说 ， “ 一个人 实现 不 了 的 梦想 ， 两 个 人 也许 可以 。 ”",
+      "e": "“Even if it fails, I won’t regret it,” says Chen Hao. “A dream that one person can’t make come true, perhaps two people can.”"
+     },
+     {
+      "s": "谁 也 没 说话 。 晓雨 的 脸 有点儿 红 。",
+      "e": "Nobody speaks. Xiaoyu’s face is a little red."
+     },
+     {
+      "s": "“ 创业 的 人 也 得 吃饭 ！ ” 王大爷 在 厨房 里 喊 ， “ 抓紧 时间 ， 面 要 凉 了 ！ ”",
+      "e": "“People starting businesses have to eat too!” shouts Uncle Wang from the kitchen. “Get a move on, the noodles are getting cold!”"
+     },
+     {
+      "s": "大家 都 笑 了 。 晓雨 拿出 一 把 钥匙 ， 放 到 陈浩 手 里 ： “ 欢迎 加入 。 ”",
+      "e": "Everyone laughs. Xiaoyu takes out a key and puts it in Chen Hao’s hand. “Welcome aboard.”"
+     }
+    ],
+    "qs": [
+     {
+      "q": "陈浩从什么时候开始做调研？",
+      "o": [
+       "昨天",
+       "年初",
+       "退休以后"
+      ],
+      "a": 1
+     },
+     {
+      "q": "那张画上的“鸡蛋”是谁？",
+      "o": [
+       "王大爷",
+       "陈浩",
+       "晓雨"
+      ],
+      "a": 0
+     },
+     {
+      "q": "最后，晓雨给了陈浩什么？",
+      "o": [
+       "一碗面",
+       "一份合同",
+       "一把钥匙"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  }
+ ]
+}

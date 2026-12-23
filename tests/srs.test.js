@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { review, recall, DAY, waitLabel } from '../js/srs.js';
-import { lessonSteps, options, isPunct } from '../js/exercises.js';
+import { options, isPunct } from '../js/exercises.js';
 globalThis.localStorage = { getItem: () => null, setItem() {} };
 globalThis.addEventListener ||= () => {};
 const { merge } = await import('../js/store.js');

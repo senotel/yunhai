@@ -42,3 +42,19 @@ export function listen() {
     r.start();
   });
 }
+
+// Two soft chimes for right and wrong, made on the spot.
+let ctx;
+export function chime(ok) {
+  navigator.vibrate?.(ok ? 8 : [12, 60, 12]);
+  if (state.opt.sound === 'off') return;
+  try {
+    ctx ||= new (self.AudioContext || self.webkitAudioContext)();
+    (ok ? [784, 1175] : [330, 262]).forEach((f, i) => {
+      const o = ctx.createOscillator(), g = ctx.createGain(), t = ctx.currentTime + i * 0.09;
+      o.type = 'sine'; o.frequency.value = f;
+      g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(0.09, t + 0.012); g.gain.exponentialRampToValueAtTime(0.0008, t + 0.42);
+      o.connect(g).connect(ctx.destination); o.start(t); o.stop(t + 0.45);
+    });
+  } catch { /* no sound output */ }
+}

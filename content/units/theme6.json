@@ -1,0 +1,1407 @@
+{
+ "theme": 6,
+ "units": [
+  {
+   "id": "1a",
+   "en": "All Aboard",
+   "zh": "说走就走",
+   "icon": "🧳",
+   "lead": {
+    "en": "Your uncle has planned the family holiday himself: six cities, five days, four trains. You have been put in charge of the bags.",
+    "b": "station",
+    "o": "🚆 24 74 34; 😩 62 92 42; 🧳 34 94 24; 🎒 86 94 22"
+   },
+   "pics": [
+    [
+     {
+      "b": "office",
+      "o": "🐘 34 92 52; 🧑‍💼 80 92 34; 🗺️ 58 94 18",
+      "s": "大象 请 旅行社 安排 行程 。",
+      "e": "The elephant asked a travel agency to arrange its trip.",
+      "hint": "who the elephant asks for holiday plans"
+     },
+     {
+      "b": "shop",
+      "o": "🐘 30 92 48; 🎫 62 58 18 -14; 🎫 80 62 18 10; 💸 74 90 28",
+      "s": "它 得 买 八 张 往返 机票 。",
+      "e": "It has to buy eight return tickets.",
+      "hint": "how many return tickets it needs"
+     },
+     {
+      "b": "sea",
+      "o": "🐘 48 84 50; 🌊 16 100 30; 🌊 48 100 24; 🌊 80 100 30",
+      "s": "它 只好 从 非洲 游 到 欧洲 。",
+      "e": "It had no choice but to swim from Africa to Europe.",
+      "hint": "no ticket, so: Africa to Europe, swimming"
+     }
+    ],
+    [
+     {
+      "b": "station",
+      "o": "🚆 78 76 38; 👵 34 90 40; 🐔 60 94 18; 🐔 10 94 18; 🐔 78 95 16",
+      "s": "奶奶 带 着 十 只 鸡 上 了 列车 。",
+      "e": "Granny got on the train with ten chickens.",
+      "hint": "Granny boards with ten feathered friends"
+     },
+     {
+      "b": "room",
+      "o": "🐔 16 64 24; 🐔 84 64 24; 😖 50 90 42; 🐔 20 94 28; 🐔 80 94 28",
+      "s": "车厢 里 挤 得 没有 位置 了 。",
+      "e": "The carriage is so packed that there are no seats left.",
+      "hint": "how packed the carriage is"
+     },
+     {
+      "b": "room",
+      "o": "👩‍✈️ 50 95 46; 🐔 50 42 24; 🥚 82 92 14",
+      "s": "乘务员 头上 站 着 一 只 鸡 。",
+      "e": "There's a chicken standing on the attendant's head.",
+      "hint": "what is on the attendant's head"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "Can 一路顺风 bring bad luck?",
+     "b": [
+      "一路顺风 literally wishes someone \"wind behind you all the way\". It is lovely for trains, cars and life. But planes take off into the wind, so some people avoid it at airports.",
+      "The safe choice for flyers is 一路平安, \"arrive safe and sound\". Either way, it is for the person who is leaving. When someone arrives tired at your door, say 路上辛苦了."
+     ],
+     "ex": [
+      {
+       "s": "车 来 了 ， 快 上 去 吧 ， 一路顺风 ！",
+       "e": "Here's your train. On you get, and have a good trip!",
+       "ok": true
+      },
+      {
+       "s": "到 了 给 我 打 电话 ， 一路平安 ！",
+       "e": "Call me when you get there. Safe journey!",
+       "ok": true
+      },
+      {
+       "s": "欢迎 你 来 我 家 ， 一路顺风 ！",
+       "e": "You have just sent your guest away. It is only for departures.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Your aunt has just arrived after nine hours on a train. You say:",
+      "o": [
+       "一路顺风！",
+       "路上辛苦了！",
+       "一路平安！"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "火车 runs on rails, 列车 runs on announcements",
+     "b": [
+      "You buy a 火车票, take the 火车 and miss the 火车. But the voice on the platform says 列车: 列车马上就要进站了. It is the official word for a train that is running on a route.",
+      "Metro announcements use it too. So listen for 列车, but say 火车, 高铁 or 地铁. Nobody texts a friend 我在列车上 unless they are writing a detective novel."
+     ],
+     "ex": [
+      {
+       "s": "各 位 乘客 ， 列车 马上 就要 进站 了 。",
+       "e": "Passengers, the train is about to arrive. (announcement)",
+       "ok": true
+      },
+      {
+       "s": "我 明天 坐 火车 回 老家 。",
+       "e": "I'm taking the train back to my home town tomorrow.",
+       "ok": true
+      },
+      {
+       "s": "我 买 了 两 张 列车票 。",
+       "e": "The announcer says 列车, but the ticket is a 火车票.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Who is most likely to say 列车?",
+      "o": [
+       "车站的广播",
+       "你的弟弟",
+       "卖水果的阿姨"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "挤: a crowd, a sport, a toothpaste",
+     "b": [
+      "挤 describes a place with too many people, and also what you do to get in. Millions of people 挤地铁 every morning. It is not in the Olympics, but it should be.",
+      "You can 挤 toothpaste out of a tube as well, and even time out of a busy day: 挤时间. But a day full of meetings isn't 挤. It is 满, or you are simply 忙."
+     ],
+     "ex": [
+      {
+       "s": "早上 的 地铁 太 挤 了 。",
+       "e": "The metro is far too crowded in the morning.",
+       "ok": true
+      },
+      {
+       "s": "他 每天 挤 地铁 上班 。",
+       "e": "Every day he squeezes onto the metro to get to work.",
+       "ok": true
+      },
+      {
+       "s": "我 今天 的 工作 很 挤 。",
+       "e": "Places get 挤, work doesn't. Say 我今天很忙.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "你 学 汉语 “ 挤时间 ” ， 意思 是 ：",
+      "o": [
+       "学习的地方人太多",
+       "学习没有意思",
+       "很忙，也要找时间学"
+      ],
+      "a": 2
+     }
+    }
+   ],
+   "story": {
+    "en": "A Bag of Pancakes",
+    "zh": "一大包饼",
+    "b": "station",
+    "o": "🚆 24 76 40; 👴 56 92 38; 🥞 82 92 24; 🎒 34 94 18",
+    "p": [
+     {
+      "s": "“ 你 真 的 要 去 云南 ？ ” 陈浩 问 ， “ 四十 年 前 的 地址 ， 他 还 会 在 那儿 吗 ？ ”",
+      "e": "\"Are you really going to Yunnan?\" asked Chen Hao. \"The address is forty years old. Will he still be there?\""
+     },
+     {
+      "s": "“ 不 去 怎么 知道 ？ ” 晓雨 没有 找 旅行社 ， 自己 查 好 了 路线 。",
+      "e": "\"How will I know if I don't go?\" Xiaoyu hadn't used a travel agency. She had worked out the route herself."
+     },
+     {
+      "s": "她 的 行程 只有 六 个 字 ： 坐 车 ， 找 人 ， 回家 。 陈浩 看 了 半天 ： “ 就 这些 ？ ”",
+      "e": "Her itinerary was only six characters long: take train, find man, go home. Chen Hao stared at it. \"Is that all?\""
+     },
+     {
+      "s": "马克 正好 放假 ， 要 陪 她 一起 前往 。 他 的 背包 里 全 是 方便面 。",
+      "e": "Mark happened to be on holiday and was going with her. His rucksack was full of instant noodles."
+     },
+     {
+      "s": "出发 那 天 ， 王大爷 来到 站台 ， 交 给 他们 一 大 包 饼 。 “ 姥姥 有 我 照顾 ， 你们 放心 。 一路顺风 ！ ”",
+      "e": "On the day they left, Uncle Wang came to the platform and gave them a huge bag of pancakes. \"I'll look after Grandma, don't you worry. Have a good trip!\""
+     },
+     {
+      "s": "“ 大爷 ， 这些 饼 够 我们 往返 三 次 了 ！ ” 马克 说 。",
+      "e": "\"Uncle, that's enough pancakes to go there and back three times!\" said Mark."
+     },
+     {
+      "s": "车厢 里 人 很多 ， 特别 挤 。 他们 找到 位置 的 时候 ， 上面 放 着 别人 的 两 个 大 西瓜 。",
+      "e": "The carriage was packed. When they found their seats, somebody's two big watermelons were already sitting there."
+     },
+     {
+      "s": "“ 这 是 我 第一 次 在 中国 坐 长途 火车 ！ ” 马克 高兴 地 说 。 旁边 的 阿姨 笑 着 切 了 一 块 西瓜 给 他 。",
+      "e": "\"This is my first long-distance train in China!\" said Mark happily. The lady next to him laughed and cut him a slice of watermelon."
+     },
+     {
+      "s": "列车 离开 了 北京 。 晓雨 看 着 窗外 ， 手 一直 放 在 包 上 。 包 里 ， 是 周明 的 最后 一 封 信 。",
+      "e": "The train left Beijing. Xiaoyu looked out of the window, one hand always on her bag. Inside was Zhou Ming's last letter."
+     }
+    ],
+    "qs": [
+     {
+      "q": "晓雨 的 路线 是 谁 查 的 ？",
+      "o": [
+       "她自己",
+       "旅行社",
+       "陈浩"
+      ],
+      "a": 0
+     },
+     {
+      "q": "马克 的 背包 里 有 什么 ？",
+      "o": [
+       "西瓜",
+       "旧信",
+       "方便面"
+      ],
+      "a": 2
+     },
+     {
+      "q": "谁 在 北京 照顾 姥姥 ？",
+      "o": [
+       "陈浩",
+       "王大爷",
+       "马克"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "1b",
+   "en": "Cleared for Take-off",
+   "zh": "飞向远方",
+   "icon": "✈️",
+   "lead": {
+    "en": "Ten hours in the air, two films, one very small bread roll. Now somebody wants your signature, and you can't remember which country you are in.",
+    "b": "office",
+    "o": "🥱 34 92 44; 📝 62 94 20 -8; 👮 82 92 34; 🧳 10 95 18"
+   },
+   "pics": [
+    [
+     {
+      "b": "park",
+      "o": "✈️ 72 50 40; 🐔 34 92 44; 🎖️ 34 92 12",
+      "s": "这 只 鸡 终于 当 上 了 飞行员 。",
+      "e": "This chicken has finally become a pilot.",
+      "hint": "the chicken's dream job, at last"
+     },
+     {
+      "b": "sea",
+      "o": "✈️ 50 66 48; 🐔 50 44 18; ☁️ 22 84 36; ☁️ 74 90 42",
+      "s": "它 的 飞机 升 到 了 云 上面 。",
+      "e": "Its plane rose above the clouds.",
+      "hint": "how high its plane went"
+     },
+     {
+      "b": "station",
+      "o": "👮 22 92 38; 🧳 56 92 36; 🥚 56 60 20; 😳 86 92 26",
+      "s": "海关 在 它 的 箱子 里头 发现 了 鸡蛋 。",
+      "e": "Customs found an egg inside its suitcase.",
+      "hint": "what customs found in its case"
+     }
+    ],
+    [
+     {
+      "b": "office",
+      "o": "🐶 42 90 46; 💼 76 92 28",
+      "s": "一 只 小狗 前来 公司 报到 。",
+      "e": "A little dog came to report for its first day at the company.",
+      "hint": "a new colleague reports for work"
+     },
+     {
+      "b": "office",
+      "o": "👨‍💼 28 92 44; 📄 54 78 20 10; 🐶 80 92 36",
+      "s": "经理 把 表格 递 给 了 它 。",
+      "e": "The manager handed it the form.",
+      "hint": "what the manager did with the form"
+     },
+     {
+      "b": "office",
+      "o": "📄 38 92 48; 🐾 40 84 20; 🐶 80 92 36",
+      "s": "它 用 脚 签 了 自己 的 名字 。",
+      "e": "It signed its own name with its foot.",
+      "hint": "how the dog signed its name"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "签名, 签字, 签订: who holds the pen?",
+     "b": [
+      "Fans want a 签名 from a star. A boss puts a 签字 on a document, and that means \"approved\". Same pen, different power.",
+      "签订 is for companies and countries: they 签订 contracts and agreements. A single person at the door with a parcel can't 签订 anything. In everyday speech, just use 签: 在这儿签一下."
+     ],
+     "ex": [
+      {
+       "s": "能 给 我 签 个 名 吗 ？",
+       "e": "Could I have your autograph?",
+       "ok": true
+      },
+      {
+       "s": "两 家 公司 签订 了 合同 。",
+       "e": "The two companies signed a contract.",
+       "ok": true
+      },
+      {
+       "s": "您 的 快递 ， 请 在 这儿 签订 。",
+       "e": "It's a parcel, not a peace treaty. Say 请签个字.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "You meet your favourite singer in a lift. What do you ask for?",
+      "o": [
+       "签订",
+       "签名",
+       "登记"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "Jet lag is something you do: 倒时差",
+     "b": [
+      "时差 is the time difference between two places. To get over jet lag, you 倒时差, literally \"turn the time difference round\". It's an action, usually performed on a sofa with your mouth open.",
+      "China itself has no 时差. The whole country officially uses Beijing time, so in the far west the summer sun can set after ten in the evening."
+     ],
+     "ex": [
+      {
+       "s": "我 还 在 倒 时差 ， 困 死 了 。",
+       "e": "I'm still getting over my jet lag. I'm so sleepy!",
+       "ok": true
+      },
+      {
+       "s": "北京 和 东京 有 一 个 小时 的 时差 。",
+       "e": "There's a one-hour time difference between Beijing and Tokyo.",
+       "ok": true
+      },
+      {
+       "s": "我 今天 很 时差 。",
+       "e": "时差 is a noun, so 很 can't touch it. Say 我在倒时差.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Your colleague flew in last night and is asleep on the printer. Why?",
+      "o": [
+       "她在登记。",
+       "她在飞行。",
+       "她在倒时差。"
+      ],
+      "a": 2
+     }
+    },
+    {
+     "t": "里头: in the fridge, not in the fridge",
+     "b": [
+      "里头 is 里面 in slippers: the same meaning, but warmer and more spoken, especially in the north. It has a friend, 外头. You would not put either in a formal report.",
+      "English says \"in the fridge\", with the little word first. Chinese puts the thing first and the position after it: 冰箱里头. Fridge, then inside. Your snack is waiting there."
+     ],
+     "ex": [
+      {
+       "s": "冰箱 里头 还 有 半 个 西瓜 。",
+       "e": "There's still half a watermelon in the fridge.",
+       "ok": true
+      },
+      {
+       "s": "外头 冷 ， 快 进来 吧 ！",
+       "e": "It's cold out there. Come in, quick!",
+       "ok": true
+      },
+      {
+       "s": "手机 在 里头 包 。",
+       "e": "Wrong way round. The thing comes first: 在包里头.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "How do you say \"in the suitcase\"?",
+      "o": [
+       "箱子里头",
+       "里头箱子",
+       "里头的箱子"
+      ],
+      "a": 0
+     }
+    }
+   ],
+   "story": {
+    "en": "Rain on the Railway",
+    "zh": "雨夜里的列车",
+    "b": "rain",
+    "o": "🚆 34 92 50; 😟 80 92 34; ✉️ 64 95 16 -10",
+    "p": [
+     {
+      "s": "半夜 ， 车厢 里头 很 安静 ， 只有 马克 睡觉 的 声音 ， 像 一 辆 旧 汽车 。",
+      "e": "In the middle of the night the carriage was quiet, except for Mark, who slept with the sound of an old car."
+     },
+     {
+      "s": "晓雨 睡不着 ， 又 拿 出 了 那 封 信 。 她 看 着 周明 的 签名 ， 看 了 很久 。",
+      "e": "Xiaoyu couldn't sleep and took out the letter again. She looked at Zhou Ming's signature for a long time."
+     },
+     {
+      "s": "“ 要是 找 不 到 他 呢 ？ ” 她 小声 问 。",
+      "e": "\"What if we can't find him?\" she asked softly."
+     },
+     {
+      "s": "旧 汽车 的 声音 停 了 。 马克 递 给 她 一 块 饼 ： “ 那 我们 至少 努力 过 。 ”",
+      "e": "The old car stopped. Mark handed her a pancake. \"Then at least we'll have tried.\""
+     },
+     {
+      "s": "突然 ， 火车 停 了 。 外面 一点儿 光 也 没有 ， 只 听见 大雨 打 在 窗户 上 。",
+      "e": "Suddenly the train stopped. There was no light at all outside, only the sound of heavy rain on the windows."
+     },
+     {
+      "s": "乘务员 前来 通知 大家 ： “ 前面 雨 太 大 ， 铁路 出 了 点儿 问题 ， 要 停留 将近 三 个 小时 。 ”",
+      "e": "The attendant came to tell everyone, \"The rain ahead is too heavy and there's a problem with the line. We'll be stopping here for nearly three hours.\""
+     },
+     {
+      "s": "她 拿 出 本子 ， 登记 谁 需要 热水 。 马克 第一 个 签 了 名字 ： 他 的 方便面 已经 准备 好 了 。",
+      "e": "She took out a notebook to write down who needed hot water. Mark was the first to sign his name: his instant noodles were ready."
+     },
+     {
+      "s": "不久 ， 车厢 里 全 是 方便面 的 味道 。 晓雨 吃 着 面 ， 听 着 雨声 ， 心里 不 那么 紧张 了 。",
+      "e": "Soon the whole carriage smelled of instant noodles. Eating hers and listening to the rain, Xiaoyu felt less nervous."
+     },
+     {
+      "s": "天 快 亮 的 时候 ， 列车 终于 又 开 了 。",
+      "e": "Just before dawn, the train finally moved again."
+     },
+     {
+      "s": "太阳 慢慢 升 起来 ， 窗外 已经 是 绿色 的 大山 。",
+      "e": "The sun rose slowly. Outside the window were great green mountains."
+     }
+    ],
+    "qs": [
+     {
+      "q": "晓雨 睡不着 的 时候 ， 在 看 什么 ？",
+      "o": [
+       "窗外的大山",
+       "周明的信",
+       "马克的书"
+      ],
+      "a": 1
+     },
+     {
+      "q": "火车 为什么 停 了 ？",
+      "o": [
+       "雨太大了",
+       "有人生病了",
+       "已经到云南了"
+      ],
+      "a": 0
+     },
+     {
+      "q": "马克 为什么 要 热水 ？",
+      "o": [
+       "他想洗脸",
+       "他要泡茶",
+       "他要吃方便面"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "2a",
+   "en": "Are We There Yet?",
+   "zh": "堵在路上",
+   "icon": "🚗",
+   "lead": {
+    "en": "Your friend passed the driving test yesterday. Today you are in the passenger seat, holding on to everything that can be held.",
+    "b": "street",
+    "o": "🚗 40 90 50; 😱 82 90 32; 💨 8 90 16 f"
+   },
+   "pics": [
+    [
+     {
+      "b": "street",
+      "o": "👵 40 90 46; 🪪 72 82 26 10; 🎉 88 50 20",
+      "s": "奶奶 八十 岁 考 到 了 驾照 。",
+      "e": "Granny got her driving licence at the age of eighty.",
+      "hint": "Granny's big success at eighty"
+     },
+     {
+      "b": "street",
+      "o": "🚓 24 90 40; 👮 52 92 32; 👵 82 90 34",
+      "s": "警察 说 奶奶 又 超速 了 。",
+      "e": "The police say Granny has been speeding again.",
+      "hint": "what the police say, once again"
+     },
+     {
+      "b": "room",
+      "o": "🏎️ 24 72 38; 🏎️ 76 72 38; 🏎️ 20 92 38; 🏎️ 80 92 38; 👵 50 95 32",
+      "s": "奶奶 的 车库 里 全 是 跑车 。",
+      "e": "Granny's garage is full of sports cars.",
+      "hint": "a look inside Granny's garage"
+     }
+    ],
+    [
+     {
+      "b": "street",
+      "o": "🚌 14 80 28; 🐄 50 92 46; 🚕 86 82 26",
+      "s": "一 头 牛 堵 住 了 马路 。",
+      "e": "A cow blocked the road.",
+      "hint": "the cause of the traffic jam"
+     },
+     {
+      "b": "street",
+      "o": "🚗 18 78 28; 🚌 48 76 30; 🚚 80 78 32; 😤 50 94 26",
+      "s": "所有 车辆 都 不能 通行 。",
+      "e": "No vehicles can get through.",
+      "hint": "what no vehicle can do now"
+     },
+     {
+      "b": "street",
+      "o": "🐄 50 90 46; 🤳 16 92 26; 📸 84 90 24; 😄 84 64 20",
+      "s": "司机 们 陆续 下车 跟 牛 拍照 。",
+      "e": "One after another the drivers got out to take photos with the cow.",
+      "hint": "what the drivers did, one by one"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "Nobody 驾驶s to the supermarket",
+     "b": [
+      "开车 is what people do. 驾驶 is what licences, laws and pilots do. You will see 安全驾驶 on road signs, and 疲劳驾驶, driving while tired, in police warnings.",
+      "驾驶 also covers planes and ships. And the driving licence, 驾照, borrows its first character from it. For your weekend plans, though, stay with 开车去."
+     ],
+     "ex": [
+      {
+       "s": "你 会 开车 吗 ？",
+       "e": "Can you drive?",
+       "ok": true
+      },
+      {
+       "s": "雨天 路 滑 ， 请 安全 驾驶 。",
+       "e": "Roads are slippery in the rain. Please drive safely. (sign)",
+       "ok": true
+      },
+      {
+       "s": "我们 周末 驾驶 去 海边 吧 ！",
+       "e": "Too official for a day at the beach. Say 开车去.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Which sentence belongs on a road sign?",
+      "o": [
+       "开慢点儿啊！",
+       "请安全驾驶",
+       "你会开车吧？"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "堵: roads, noses and hearts",
+     "b": [
+      "堵车 is China's most useful excuse, because nobody can check it. A road can be 堵, a nose can be 堵, and when something upsets you and you can't let it out, 心里很堵.",
+      "堵车 is already a verb plus its object, so 很 doesn't fit in front of it. Say 路上很堵, or 堵车堵得很厉害. Then arrive and apologise anyway."
+     ],
+     "ex": [
+      {
+       "s": "不好意思 ， 路上 堵车 ， 我 晚 到 十 分钟 。",
+       "e": "Sorry, I'm stuck in traffic. I'll be ten minutes late.",
+       "ok": true
+      },
+      {
+       "s": "我 鼻子 堵 了 ， 什么 都 闻 不 到 。",
+       "e": "My nose is blocked and I can't smell a thing.",
+       "ok": true
+      },
+      {
+       "s": "今天 的 路上 很 堵车 。",
+       "e": "很 needs an adjective. Say 今天路上很堵.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "“ 我 心里 很 堵 ” 是 什么 意思 ？",
+      "o": [
+       "我心情不好",
+       "我开车太慢",
+       "我的心脏有病"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "加油: fuel for cars and people",
+     "b": [
+      "汽油 is the liquid that makes your car go and your wallet cry. Pouring it in is 加油. At the pump you will be asked for a number, usually 92 or 95.",
+      "加油 is also what you shout at a runner, a student or a friend on a bad Monday. The idea is the same: add fuel, go faster. Only 加油 does this job, never 汽油."
+     ],
+     "ex": [
+      {
+       "s": "车 快 没 油 了 ， 得 去 加油 。",
+       "e": "The car is almost out of petrol. We need to fill up.",
+       "ok": true
+      },
+      {
+       "s": "明天 考试 ， 加油 ！",
+       "e": "Exam tomorrow. You can do it!",
+       "ok": true
+      },
+      {
+       "s": "汽油 ！ 汽油 ！ 你 是 最 棒 的 ！",
+       "e": "You are cheering \"Petrol! Petrol!\" The shout is 加油.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Your friend is on the last kilometre of a marathon. You shout:",
+      "o": [
+       "超速！",
+       "汽油！",
+       "加油！"
+      ],
+      "a": 2
+     }
+    }
+   ],
+   "story": {
+    "en": "The Street That Isn't There",
+    "zh": "地图上没有的街",
+    "b": "mountain",
+    "o": "🚌 18 76 26; 🧔 52 92 36; 📱 70 90 16 -10; 🐔 88 94 18",
+    "p": [
+     {
+      "s": "长途 汽车 在 山路 上 行驶 了 三 个 小时 ， 绕 来 绕 去 ， 马克 的 脸 都 绿 了 。",
+      "e": "The coach travelled along mountain roads for three hours, winding this way and that, until Mark's face turned green."
+     },
+     {
+      "s": "“ 放心 ， ” 司机 说 ， “ 我 拿 驾照 二十 年 了 ， 从来 没 出 过 车祸 ！ ”",
+      "e": "\"Don't worry,\" said the driver. \"I've had my licence for twenty years and never had an accident!\""
+     },
+     {
+      "s": "小城 在 大山 里 ， 到处 都 是 茶园 。 城区 不 大 ， 街上 车辆 很 少 ， 空气 里 有 茶叶 的 香味 。",
+      "e": "The little town lay deep in the mountains, with tea gardens everywhere. The town itself was small, with few cars on the streets and the scent of tea in the air."
+     },
+     {
+      "s": "信 上 写 的 是 “ 清水街 12 号 ” ， 可是 手机 地图 上 根本 没有 这 条 街 。",
+      "e": "The letter said \"12 Qingshui Street\", but there was no such street on the phone's map."
+     },
+     {
+      "s": "“ 应该 往 东 走 。 ” 马克 看 着 手机 说 ， “ 相信 我 ， 我 的 感觉 特别 准 。 ”",
+      "e": "\"We should go east,\" said Mark, looking at his phone. \"Trust me, my instincts are never wrong.\""
+     },
+     {
+      "s": "他们 在 小河 旁边 走 了 一 个 小时 。 路边 的 小店 陆续 关门 ， 房子 越来越 少 ， 最后 连 行人 都 看 不 见 了 。",
+      "e": "They walked beside a small river for an hour. One after another the little shops closed, the houses grew fewer, and in the end there wasn't a single person to be seen."
+     },
+     {
+      "s": "只有 一 只 鸡 站 在 路 中间 ， 奇怪 地 看 着 他们 。",
+      "e": "There was only a chicken, standing in the middle of the road and giving them a strange look."
+     },
+     {
+      "s": "“ 马克 ， 我们 是不是 走错 了 ？ ” “ 没有 ， 只是 多 绕 了 一点儿 。 ”",
+      "e": "\"Mark, have we gone the wrong way?\" \"No, we've just taken the scenic route.\""
+     },
+     {
+      "s": "刚 说完 ， 他 的 手机 就 黑 了 。 没 电 了 。",
+      "e": "He had hardly finished speaking when his phone went black. The battery was dead."
+     }
+    ],
+    "qs": [
+     {
+      "q": "手机 地图 有 什么 问题 ？",
+      "o": [
+       "找不到清水街",
+       "太旧了",
+       "字太小"
+      ],
+      "a": 0
+     },
+     {
+      "q": "马克 觉得 应该 往 哪儿 走 ？",
+      "o": [
+       "往西",
+       "往北",
+       "往东"
+      ],
+      "a": 2
+     },
+     {
+      "q": "站 在 路 中间 的 是 谁 ？",
+      "o": [
+       "一位司机",
+       "一只鸡",
+       "一个行人"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "2b",
+   "en": "Hopelessly Lost",
+   "zh": "东南西北",
+   "icon": "🧭",
+   "lead": {
+    "en": "Your phone has one per cent of its battery left, and the map says you are standing in the middle of a lake. You are fairly sure you are not.",
+    "b": "street",
+    "o": "😰 46 90 46; 🗺️ 18 92 28 -8; 🪫 80 88 22 10"
+   },
+   "pics": [
+    [
+     {
+      "b": "street",
+      "o": "🏢 16 76 28; 🏢 84 76 28; 🐻 50 92 44; ❓ 50 36 16",
+      "s": "小熊 在 大 城市 里 迷路 了 。",
+      "e": "The little bear got lost in the big city.",
+      "hint": "the little bear's big-city problem"
+     },
+     {
+      "b": "street",
+      "o": "🐻 34 92 46; 🗺️ 66 92 24 -8; 👀 80 52 24",
+      "s": "它 只好 四处 找 路人 帮忙 。",
+      "e": "It had to look everywhere for a passer-by to help.",
+      "hint": "it looks everywhere for helpful strangers"
+     },
+     {
+      "b": "street",
+      "o": "🐻 14 90 30; 🏃 48 92 36 f; 🏃‍♀️ 76 90 32 f; 🚇 90 62 18",
+      "s": "路人 都 朝 地铁站 跑 去 。",
+      "e": "The passers-by all ran off towards the metro station.",
+      "hint": "where all the passers-by ran"
+     }
+    ],
+    [
+     {
+      "b": "room",
+      "o": "💻 34 92 44; 🏨 34 72 18; 🤩 78 90 36",
+      "s": "网上 说 酒店 位于 市 中心 。",
+      "e": "The website says the hotel is in the city centre.",
+      "hint": "the hotel's location, says the website"
+     },
+     {
+      "b": "snow",
+      "o": "🛏️ 48 94 58; 🥶 40 74 30; 🌡️ 84 74 22",
+      "s": "房间 里 只有 五 度 。",
+      "e": "It's only five degrees in the room.",
+      "hint": "the room temperature"
+     },
+     {
+      "b": "mountain",
+      "o": "🌳 34 88 54; 🐏 66 95 22; 😑 86 92 26",
+      "s": "当地 最 高 的 大厦 是 一 棵 树 。",
+      "e": "The tallest tower in the area is a tree.",
+      "hint": "the tallest local tower? Look!"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "Why everyone wants a flat 朝南",
+     "b": [
+      "朝 tells you which way something faces, and in Chinese flat adverts it is a magic word. A flat that is 朝南 faces south, with warm winter sun and dry washing. It often costs more, too.",
+      "往 needs movement, so people 往南走, but a window can't 往 anywhere. It stays where it is and 朝南. In Beijing, even directions to the toilet may come with a compass point."
+     ],
+     "ex": [
+      {
+       "s": "这 套 房子 朝 南 ， 阳光 特别 好 。",
+       "e": "This flat faces south and gets lovely sunlight.",
+       "ok": true
+      },
+      {
+       "s": "出 了 门 往 东 走 。",
+       "e": "Go out of the door and head east.",
+       "ok": true
+      },
+      {
+       "s": "我 卧室 的 窗户 往 南 。",
+       "e": "Windows don't travel. Say 朝南.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "An advert wants to show off the flat's sunny balcony. It says:",
+      "o": [
+       "阳台往南",
+       "阳台朝南",
+       "阳台沿南"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "本地 or 当地: here or there?",
+     "b": [
+      "本地 is \"this place, right here\". 本地人 say it proudly about themselves: I'm from here, I know where the good noodles are.",
+      "当地 is \"that place we are talking about\". Travellers and reporters use it: 当地的小吃, 当地时间. Standing in your own home town and calling yourself 当地人 sounds as if you are narrating a documentary about yourself."
+     ],
+     "ex": [
+      {
+       "s": "我 是 本地人 ， 从小 在 这儿 长大 。",
+       "e": "I'm a local. I grew up here.",
+       "ok": true
+      },
+      {
+       "s": "去 云南 玩 ， 一定 要 尝尝 当地 的 米线 。",
+       "e": "If you visit Yunnan, you must try the local rice noodles.",
+       "ok": true
+      },
+      {
+       "s": "我 是 当地人 ， 有 问题 问 我 吧 ！",
+       "e": "About yourself, here and now, say 本地人.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "A news reader in Beijing gives the time of an event in Brazil:",
+      "o": [
+       "本地时间",
+       "中心时间",
+       "当地时间"
+      ],
+      "a": 2
+     }
+    },
+    {
+     "t": "度: weather, glasses and strong drinks",
+     "b": [
+      "度 measures more than the weather. Chinese glasses come in hundreds, so 三百度 means minus three on a British prescription. A bottle of 白酒 may proudly say 52度.",
+      "度 is already a measure word, so nothing goes between it and the number: 五度, not 五个度. And China uses Celsius. If someone says it is 38度, don't pack a coat."
+     ],
+     "ex": [
+      {
+       "s": "今天 三十八 度 ， 热 死 了 ！",
+       "e": "It's thirty-eight degrees today. I'm boiling!",
+       "ok": true
+      },
+      {
+       "s": "我 的 眼镜 五百 度 。",
+       "e": "My glasses are minus five.",
+       "ok": true
+      },
+      {
+       "s": "外面 只有 五 个 度 。",
+       "e": "度 is its own measure word. Say 五度.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "“ 他 的 眼镜 八百 度 。 ” 他 怎么 了 ？",
+      "o": [
+       "眼睛不太好",
+       "发烧了",
+       "喝醉了"
+      ],
+      "a": 0
+     }
+    }
+   ],
+   "story": {
+    "en": "Lights in the Dark",
+    "zh": "黑夜里的灯光",
+    "b": "night",
+    "o": "🚙 34 90 48; 👩 70 92 28; 🥶 90 92 22; 🌙 82 34 18",
+    "p": [
+     {
+      "s": "“ 马克 ， 我们 是不是 迷路 了 ？ ” 晓雨 又 问 了 一 次 。 这 次 ， 马克 没有 回答 。",
+      "e": "\"Mark, are we lost?\" Xiaoyu asked again. This time Mark didn't answer."
+     },
+     {
+      "s": "天 黑 了 ， 四周 都 是 茶园 ， 一点儿 灯光 也 没有 。 气温 降 到 了 五 度 。",
+      "e": "Night fell. All around them were tea gardens, without a single light. The temperature had dropped to five degrees."
+     },
+     {
+      "s": "晓雨 又 冷 又 急 ： “ 早 知道 就 问 路人 了 ！ ” “ 路人 …… 只有 那 只 鸡 。 ”",
+      "e": "Xiaoyu was cold and upset. \"We should have asked a passer-by!\" \"The only passer-by was that chicken.\""
+     },
+     {
+      "s": "马克 低 着 头 ， 把 自己 的 帽子 给 她 戴 上 ： “ 对不起 ， 都 是 我 的 错 。 ”",
+      "e": "Mark hung his head and put his own hat on her. \"I'm sorry. It's all my fault.\""
+     },
+     {
+      "s": "他们 沿 着 小路 慢慢 往 回 走 。 忽然 ， 远处 有 灯光 朝 他们 照 过来 。",
+      "e": "They walked slowly back along the path. Suddenly, lights in the distance were shining towards them."
+     },
+     {
+      "s": "一 辆 小车 停 在 他们 旁边 。 车主 是 一 位 本地 大姐 ： “ 你们 要 去 哪儿 ？ ”",
+      "e": "A small car stopped beside them. The owner was a local woman. \"Where are you two going?\""
+     },
+     {
+      "s": "听到 “ 清水街 ” ， 大姐 笑 了 ： “ 那 是 以前 的 名字 ， 现在 叫 中心 路 ， 就 在 老 城区 ， 距 这儿 六 公里 。 上车 吧 ！ ”",
+      "e": "When she heard \"Qingshui Street\", she laughed. \"That's the old name. It's called Zhongxin Road now. It's in the old town, six kilometres from here. Hop in!\""
+     },
+     {
+      "s": "“ 六 公里 ？ ” 晓雨 看 了 看 马克 ， “ 你 的 感觉 真 准 。 ”",
+      "e": "\"Six kilometres?\" Xiaoyu looked at Mark. \"Never wrong, those instincts of yours.\""
+     },
+     {
+      "s": "车 慢慢 向 山下 行驶 ， 远处 的 灯 一个一个 亮 了 起来 。",
+      "e": "The car drove slowly down the mountain, and in the distance the lights came on one by one."
+     }
+    ],
+    "qs": [
+     {
+      "q": "马克 给 了 晓雨 什么 ？",
+      "o": [
+       "他的手机",
+       "他的外套",
+       "他的帽子"
+      ],
+      "a": 2
+     },
+     {
+      "q": "清水街 现在 叫 什么 ？",
+      "o": [
+       "茶园路",
+       "中心路",
+       "老城路"
+      ],
+      "a": 1
+     },
+     {
+      "q": "谁 帮助 了 他们 ？",
+      "o": [
+       "一位本地大姐",
+       "一位老司机",
+       "一位警察"
+      ],
+      "a": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "3a",
+   "en": "Return to Sender",
+   "zh": "信封里外",
+   "icon": "📮",
+   "lead": {
+    "en": "You are posting a jar of chilli sauce to your brother in Canada. The clerk shakes it, smells it, and calls three colleagues over to look.",
+    "b": "shop",
+    "o": "🧑‍💼 28 90 40; 🌶️ 56 92 22; 📦 80 92 34; 🤨 82 50 20"
+   },
+   "pics": [
+    [
+     {
+      "b": "room",
+      "o": "😎 50 62 38; 📦 50 98 46",
+      "s": "他 想 把 自己 邮寄 回家 。",
+      "e": "He wants to post himself home.",
+      "hint": "his clever way to get home"
+     },
+     {
+      "b": "office",
+      "o": "👩‍💼 22 90 38; 😅 70 58 30; 📦 70 92 36; ⚖️ 46 94 18",
+      "s": "邮局 说 他 的 体重 超出 了 规定 。",
+      "e": "The post office says his weight is over the limit.",
+      "hint": "post office: a problem with his weight"
+     },
+     {
+      "b": "office",
+      "o": "😭 32 90 46; 📦 74 92 32; ✈️ 80 44 28; 💸 60 60 16",
+      "s": "寄 他 的 运费 比 机票 还 贵 。",
+      "e": "The postage for him costs even more than a plane ticket.",
+      "hint": "his shipping cost vs. a plane ticket"
+     }
+    ],
+    [
+     {
+      "b": "street",
+      "o": "🎤 56 92 18; 🏃‍♀️ 32 90 42; 🍽️ 80 92 28; 🍰 80 50 18",
+      "s": "记者 赶 到 了 丢 蛋糕 的 现场 。",
+      "e": "The reporter rushed to the scene of the missing cake.",
+      "hint": "the reporter reaches the missing-cake scene"
+     },
+     {
+      "b": "room",
+      "o": "🍽️ 26 92 30; 🐶 64 90 46",
+      "s": "当时 只有 一 只 小狗 在场 。",
+      "e": "At the time, only a little dog was present.",
+      "hint": "at the time: just one witness"
+     },
+     {
+      "b": "room",
+      "o": "👀 20 56 24; 👥 22 92 34; 🐶 68 90 48; 🍰 90 94 14",
+      "s": "人群 纷纷 看 向 它 的 肚子 。",
+      "e": "One after another, people in the crowd turned to look at its tummy.",
+      "hint": "where the whole crowd looked"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "Nobody 邮寄s lunch",
+     "b": [
+      "邮寄 is the formal word, good for forms and notices. In real life you just 寄 a parcel, and most of the time you 寄快递. Picking one up is 取快递, a daily sport in many Chinese cities.",
+      "寄 can't take the person directly behind it, the way English \"post me a letter\" does. Bring in 给: 给我寄, or 寄给我."
+     ],
+     "ex": [
+      {
+       "s": "我 去 楼下 取 个 快递 。",
+       "e": "I'm popping downstairs to pick up a parcel.",
+       "ok": true
+      },
+      {
+       "s": "妈妈 给 我 寄 了 一 箱 苹果 。",
+       "e": "Mum sent me a box of apples.",
+       "ok": true
+      },
+      {
+       "s": "妈妈 寄 了 我 一 箱 苹果 。",
+       "e": "English word order. The person needs 给: 给我寄了.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "How do you say \"I'll post you a present\"?",
+      "o": [
+       "我给你寄礼物。",
+       "我寄你一个礼物给。",
+       "我邮寄你礼物。"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "Chinese addresses walk in from far away",
+     "b": [
+      "On a Chinese envelope the address goes from big to small: province, city, street, number, and the person comes last. It works like a map zooming in. English starts at your nose and zooms out.",
+      "Dates do the same, year then month then day, and so do names: family first, you second. Once you see the pattern, you will find it everywhere."
+     ],
+     "ex": [
+      {
+       "s": "云南省 昆明市 人民路 8 号",
+       "e": "No. 8, Renmin Road, Kunming, Yunnan Province",
+       "ok": true
+      },
+      {
+       "s": "2026 年 5 月 1 日",
+       "e": "1 May 2026",
+       "ok": true
+      },
+      {
+       "s": "8 号 ， 人民路 ， 昆明市 ， 云南省",
+       "e": "Back to front. Start with the province, end with the number.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "What comes first in a Chinese address?",
+      "o": [
+       "人的名字",
+       "房子的号码",
+       "省或者城市"
+      ],
+      "a": 2
+     }
+    },
+    {
+     "t": "现场 is a place, 在场 is an alibi",
+     "b": [
+      "现场 is the spot where something happens: an accident, a wedding, a match. Police rush to the 现场. Music fans say 看现场, because hearing a band live beats any recording.",
+      "在场 describes people who were there. You either 在场 or 不在场, which is exactly what the detective wants to know. You can't arrive at a 在场, because it isn't a place."
+     ],
+     "ex": [
+      {
+       "s": "警察 很快 就 到 了 现场 。",
+       "e": "The police soon arrived at the scene.",
+       "ok": true
+      },
+      {
+       "s": "杯子 碎 的 时候 ， 我 不 在场 。",
+       "e": "I wasn't there when the cup broke.",
+       "ok": true
+      },
+      {
+       "s": "记者 马上 去 了 在场 。",
+       "e": "在场 isn't a place you can go to. Use 现场.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "The biscuits have vanished. You want to prove you are innocent. You say:",
+      "o": [
+       "我在现场！",
+       "我不在场！",
+       "我不现场！"
+      ],
+      "a": 1
+     }
+    }
+   ],
+   "story": {
+    "en": "Nobody Home",
+    "zh": "十二号的门",
+    "b": "street",
+    "o": "🏚️ 40 88 54; ✉️ 74 94 18 -10; 😟 88 92 24",
+    "p": [
+     {
+      "s": "第二 天 早上 ， 老 城区 很 热闹 。 有人 卖 菜 ， 有人 用 小车 运 茶叶 。 晓雨 和 马克 从 人群 中 走过 。",
+      "e": "The next morning the old town was full of life. Some people were selling vegetables, others moving tea on little carts. Xiaoyu and Mark made their way through the crowd."
+     },
+     {
+      "s": "邻居 们 纷纷 打开 窗户 ， 看 这 两 个 陌生 人 。 “ 早上 好 ！ ” 马克 一个一个 地 打招呼 。",
+      "e": "One after another the neighbours opened their windows to look at the two strangers. \"Good morning!\" Mark greeted every one of them."
+     },
+     {
+      "s": "他们 终于 站 在 了 12 号 门口 。 房子 外部 很 旧 ， 门上 的 锁 也 坏 了 。",
+      "e": "At last they stood at the door of number twelve. The outside of the house was old, and the lock on the door was broken."
+     },
+     {
+      "s": "晓雨 敲 了 三 次 门 ， 没有 人 回答 。 她 轻轻 一 推 ， 门 开 了 。",
+      "e": "Xiaoyu knocked three times, but nobody answered. She gave the door a gentle push and it opened."
+     },
+     {
+      "s": "内部 是 空 的 ， 安静 得 超出 她 的 想象 。 地上 只有 一 个 旧 信封 。",
+      "e": "Inside it was empty, and quieter than she could have imagined. On the floor lay a single old envelope."
+     },
+     {
+      "s": "“ 是 哪个 邮局 寄 的 ？ ” 马克 问 。 “ 看 不 出来 ， 邮票 已经 看 不 清楚 了 。 ”",
+      "e": "\"Which post office did it come from?\" asked Mark. \"I can't tell. You can't even make out the stamp any more.\""
+     },
+     {
+      "s": "晓雨 想 ， 就 是 这样 一 个 小小 的 信封 ， 传递 了 那么 多 年 的 想念 。",
+      "e": "Xiaoyu thought of how a little envelope just like this had carried so many years of longing."
+     },
+     {
+      "s": "她 看 着 空空 的 房子 ， 说 不 出 话 来 。 连 马克 也 不 说 笑话 了 。",
+      "e": "She looked at the empty house and couldn't say a word. Even Mark had stopped making jokes."
+     },
+     {
+      "s": "就 在 这时 ， 门外 有人 说话 了 ： “ 你们 找 谁 ？ ”",
+      "e": "Just then a voice came from outside the door: \"Who are you looking for?\""
+     }
+    ],
+    "qs": [
+     {
+      "q": "邻居 们 为什么 打开 窗户 ？",
+      "o": [
+       "天气太热",
+       "想买茶叶",
+       "想看看陌生人"
+      ],
+      "a": 2
+     },
+     {
+      "q": "门 是 怎么 开 的 ？",
+      "o": [
+       "马克找到了钥匙",
+       "晓雨轻轻推开的",
+       "邻居帮忙打开的"
+      ],
+      "a": 1
+     },
+     {
+      "q": "房子 里 有 什么 ？",
+      "o": [
+       "一个旧信封",
+       "一包茶叶",
+       "几张照片"
+      ],
+      "a": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "3b",
+   "en": "Onwards, Somehow",
+   "zh": "继续往前走",
+   "icon": "🥾",
+   "lead": {
+    "en": "The summit is thirty minutes away, the fog is thicker than soup, and your guide has just asked you which way is up.",
+    "b": "mountain",
+    "o": "🧗 26 80 32; 😨 68 92 36; 🧭 38 95 16"
+   },
+   "pics": [
+    [
+     {
+      "b": "mountain",
+      "o": "🥵 46 92 38; 🛋️ 46 54 38 -10; 💦 76 72 16",
+      "s": "他 背 着 沙发 向上 爬 。",
+      "e": "He is climbing up with a sofa on his back.",
+      "hint": "he climbs, with furniture on his back"
+     },
+     {
+      "b": "mountain",
+      "o": "🛋️ 48 92 56; 😴 42 76 28; 💤 66 44 16",
+      "s": "他 每 前进 十 米 就 休息 一会儿 。",
+      "e": "Every ten metres he goes forward, he takes a little rest.",
+      "hint": "after every ten metres: a rest"
+     },
+     {
+      "b": "mountain",
+      "o": "💨 14 58 20 f; 🛋️ 54 84 50 22; 😱 52 62 28 14",
+      "s": "沙发 带 着 他 一路 返回 山下 。",
+      "e": "The sofa carried him all the way back to the foot of the mountain.",
+      "hint": "the sofa takes him down again"
+     }
+    ],
+    [
+     {
+      "b": "street",
+      "o": "🚗 66 90 50; 🐱 24 90 34; 🔧 40 94 14",
+      "s": "小猫 想 学 修 车 的 本领 。",
+      "e": "The kitten wants to learn how to repair cars.",
+      "hint": "the skill the kitten wants to learn"
+     },
+     {
+      "b": "shop",
+      "o": "👨‍🔧 28 92 44; 👍 54 62 20; 🐱 76 90 38",
+      "s": "师傅 说 它 很 有 前途 。",
+      "e": "The master mechanic says it has a bright future.",
+      "hint": "the mechanic's opinion of its future"
+     },
+     {
+      "b": "street",
+      "o": "😺 24 90 36; 🔧 42 94 13; 🚲 72 90 44; 🏷️ 88 58 16",
+      "s": "它 把 名牌 汽车 修 成 了 自行车 。",
+      "e": "It repaired a designer car until it was a bicycle.",
+      "hint": "what the fancy car became"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "处得来: the science of not fighting",
+     "b": [
+      "处, said chǔ, is about living side by side: colleagues, flatmates, in-laws. If it goes well you 处得很好 or 处得来. If the washing-up has caused a war, you 处不来.",
+      "Easy-going people are 好相处. The other person always comes in with 跟 or 和, because it takes two. And with the other tone, chù, it is a place or a point, as in 好处."
+     ],
+     "ex": [
+      {
+       "s": "我 跟 新 同事 处 得 很 好 。",
+       "e": "I get on well with my new colleagues.",
+       "ok": true
+      },
+      {
+       "s": "他 这 个 人 很 好 相处 。",
+       "e": "He's very easy to get along with.",
+       "ok": true
+      },
+      {
+       "s": "我 处 我 的 邻居 很 好 。",
+       "e": "You need 跟: 我跟邻居处得很好.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "“ 他们 俩 处不来 ” 是 什么 意思 ？",
+      "o": [
+       "他们俩关系不好",
+       "他们俩不能来",
+       "他们俩住得很远"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "前途: your future, says your mother",
+     "b": [
+      "将来 is simply the time that hasn't come yet. 前途 is what you might become in it: career, success, prospects. It is a favourite word of parents, teachers and relatives at New Year dinners.",
+      "So people, jobs and industries 有前途 or 没有前途. You can't use it to say when. Next summer's holiday is in the 将来, but it has no 前途, however good the hotel."
+     ],
+     "ex": [
+      {
+       "s": "这 个 年轻人 很 有 前途 。",
+       "e": "This young person has a bright future.",
+       "ok": true
+      },
+      {
+       "s": "将来 我 想 住 在 海边 。",
+       "e": "In the future I'd like to live by the sea.",
+       "ok": true
+      },
+      {
+       "s": "前途 我 想 住 在 海边 。",
+       "e": "前途 can't tell the time. Use 将来 or 以后.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Your uncle doubts your dream of becoming a clown. He says:",
+      "o": [
+       "这个工作没有将来时间。",
+       "这个工作没有前途。",
+       "这个工作不好相处。"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "How to be 超 casual",
+     "b": [
+      "超 started life in serious words such as 超过 and 超市. Then young people put it in front of adjectives, and now a film is 超好看 and a dog is 超可爱. 超级 does the same job.",
+      "It always goes before the adjective or verb. It is friendly and a little young, perfect for messages. In an essay or a letter to your landlord, choose 非常 or 十分."
+     ],
+     "ex": [
+      {
+       "s": "这 家 的 米线 超 好吃 ！",
+       "e": "The rice noodles here are super tasty!",
+       "ok": true
+      },
+      {
+       "s": "我 超级 喜欢 这 首 歌 。",
+       "e": "I absolutely love this song.",
+       "ok": true
+      },
+      {
+       "s": "这 只 狗 可爱 超级 ！",
+       "e": "Wrong side. It goes before the adjective: 超级可爱.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Which sentence should stay out of your job application?",
+      "o": [
+       "我非常喜欢这个工作。",
+       "我对这个工作很感兴趣。",
+       "我超喜欢这个工作！"
+      ],
+      "a": 2
+     }
+    }
+   ],
+   "story": {
+    "en": "The Tea Maker",
+    "zh": "做茶的人",
+    "b": "mountain",
+    "o": "👴 30 92 40; 😢 72 92 34; 🍃 50 60 16; ✉️ 52 95 15 -8",
+    "p": [
+     {
+      "s": "门外 站 着 一 位 七十 岁 上下 的 老人 ， 手里 提 着 一 包 土豆 。 “ 周明 ！ ” 晓雨 急忙 问 ， “ 您 认识 他 吗 ？ ”",
+      "e": "Outside stood an old man of about seventy, holding a bag of potatoes. \"Zhou Ming!\" said Xiaoyu quickly. \"Do you know him?\""
+     },
+     {
+      "s": "“ 老 周 啊 ， 我们 处 得 很 好 。 ” 老人 的 眼睛 亮 了 ， “ 他 做 茶 的 本领 可 大 了 ！ ”",
+      "e": "\"Old Zhou! We got on very well.\" The old man's eyes lit up. \"He really knew how to make tea!\""
+     },
+     {
+      "s": "“ 超级 厉害 ？ ” 马克 问 。 “ 超级 ！ ” 老人 学 着 他 说 ， “ 不过 ， 他 很多 年 前 就 搬走 了 。 ”",
+      "e": "\"Super good?\" asked Mark. \"Super!\" said the old man, copying him. \"But he moved away many years ago.\""
+     },
+     {
+      "s": "“ 搬 到 哪儿 去 了 ？ ” “ 不 知道 。 那 天 我 不 在场 。 邮局 的 人 也 四处 找 过 他 。 ”",
+      "e": "\"Where did he go?\" \"I don't know. I wasn't there that day. The people from the post office looked everywhere for him too.\""
+     },
+     {
+      "s": "老人 走 了 。 晓雨 坐 在 门口 ， 差点儿 哭 出来 ： “ 我们 一路 找 到 这儿 ， 还是 晚 了 。 ”",
+      "e": "The old man left. Xiaoyu sat down in the doorway, close to tears. \"We've come all this way, and we're still too late.\""
+     },
+     {
+      "s": "看到 这个 情景 ， 马克 也 坐 了 下来 。 太阳 慢慢 地 移动 ， 照 到 了 他们 的 脚上 。",
+      "e": "Seeing this, Mark sat down too. The sun moved slowly until it shone on their feet."
+     },
+     {
+      "s": "“ 光 难过 没有 用 ， ” 他 说 ， “ 我们 先 返回 北京 ， 再 想 办法 。 至少 知道 他 是 做 茶 的 。 ”",
+      "e": "\"Being sad won't help,\" he said. \"Let's go back to Beijing first and then think of something. At least we know he makes tea.\""
+     },
+     {
+      "s": "他 拿 出 王大爷 的 最后 一 块 饼 。 饼 已经 硬 得 像 石头 了 ， 晓雨 咬 了 一 口 ， 忍不住 笑 了 。",
+      "e": "He took out the last of Uncle Wang's pancakes. It was as hard as rock by now. Xiaoyu took a bite and couldn't help laughing."
+     },
+     {
+      "s": "她 点点头 ， 把 信封 放 进 包 里 。 她 决定 继续 行动 ， 不 放弃 。",
+      "e": "She nodded and put the envelope in her bag. She was going to keep looking. She would not give up."
+     }
+    ],
+    "qs": [
+     {
+      "q": "老人 觉得 周明 怎么样 ？",
+      "o": [
+       "脾气不好",
+       "做茶做得很好",
+       "不爱说话"
+      ],
+      "a": 1
+     },
+     {
+      "q": "周明 搬 到 哪儿 去 了 ？",
+      "o": [
+       "北京",
+       "邮局旁边",
+       "老人不知道"
+      ],
+      "a": 2
+     },
+     {
+      "q": "马克 说 ， 他们 先 做 什么 ？",
+      "o": [
+       "回北京",
+       "去邮局",
+       "学做茶"
+      ],
+      "a": 0
+     }
+    ]
+   }
+  }
+ ]
+}

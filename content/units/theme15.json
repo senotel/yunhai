@@ -1,0 +1,1375 @@
+{
+ "theme": 15,
+ "units": [
+  {
+   "id": "1a",
+   "en": "Old Street Treasures",
+   "zh": "老街的宝",
+   "icon": "🏺",
+   "lead": {
+    "en": "Grandpa Wang is showing you round his hutong. His front door is older than your grandmother's grandmother, and he would like you to stop leaning on it.",
+    "b": "street",
+    "o": "🚪 30 82 44; 👴 62 90 32; 😨 88 92 24 12"
+   },
+   "pics": [
+    [
+     {
+      "b": "street",
+      "o": "🏠 16 76 34; 🏠 86 76 34; 🐼 50 92 40",
+      "s": "大熊猫 走进 了 一 条 古老 的 胡同 。",
+      "e": "A giant panda walked into an age-old hutong.",
+      "hint": "The panda enters a very old lane"
+     },
+     {
+      "b": "street",
+      "o": "🏠 17 80 42; 🏠 83 80 42; 🐼 50 92 54; 💦 76 34 14",
+      "s": "它 的 肚子 比 那些 建筑 还 大 。",
+      "e": "Its belly is even bigger than those buildings.",
+      "hint": "Its belly versus the buildings"
+     },
+     {
+      "b": "street",
+      "o": "🏠 15 76 32; 🏠 87 76 32; 🐼 50 84 44; 📸 22 94 20 -8; 📸 78 94 20 8 f",
+      "s": "它 成 了 这 条 胡同 的 特色 。",
+      "e": "It has become this hutong's special attraction.",
+      "hint": "Stuck for good: the lane's new attraction"
+     }
+    ],
+    [
+     {
+      "b": "room",
+      "o": "🏆 62 74 36; 🔦 24 84 24 40; ✨ 88 32 16",
+      "s": "博物馆 里 有 一 个 神秘 的 黄金 杯子 。",
+      "e": "There is a mysterious gold cup in the museum.",
+      "hint": "What the museum has: gold and mysterious"
+     },
+     {
+      "b": "room",
+      "o": "🏆 68 82 40; 🐱 28 90 38; 🍚 26 34 20; 💭 40 44 12",
+      "s": "小猫 觉得 它 是 古代 的 饭碗 。",
+      "e": "The kitten thinks it is an ancient food bowl.",
+      "hint": "The kitten's theory: a very old bowl"
+     },
+     {
+      "b": "room",
+      "o": "🐟 50 44 24 -25; 🐟 72 44 24 25; 🏆 62 90 42; 😼 20 92 34",
+      "s": "小猫 在 杯子 里 保存 了 两 条 鱼 。",
+      "e": "The kitten has stored two fish in the cup.",
+      "hint": "Where the kitten keeps its fish"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "从前: only for the really long ago",
+     "b": [
+      "以前 can mean anything from last week to the Stone Age. 从前 reaches much further back, with a little sigh in it. It is also how Chinese fairy tales begin: “once upon a time”.",
+      "So 从前 never counts. For “three years ago” you need 三年前 or 三年以前. Put a number in front of 从前 and the fairy tale falls over."
+     ],
+     "ex": [
+      {
+       "s": "从前 ， 山 里 住 着 一 只 老 猫 。",
+       "e": "Once upon a time, an old cat lived in the mountains.",
+       "ok": true
+      },
+      {
+       "s": "三 年 以前 ， 我 还 不 会 说 中文 。",
+       "e": "Three years ago I couldn't speak Chinese yet.",
+       "ok": true
+      },
+      {
+       "s": "三 年 从前 ， 我 在 上海 工作 。",
+       "e": "No: with a length of time, use 前 or 以前.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "How do you say “two days ago”?",
+      "o": [
+       "两天从前",
+       "两天以前",
+       "从前两天"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "保存 or 保留: which button saves your essay?",
+     "b": [
+      "Both begin with 保, but they worry about different things. 保存 protects something so it doesn't spoil, break or get lost: photos, vegetables, your essay at two in the morning. The “save” button says 保存.",
+      "保留 means you don't remove it or give it up: a custom, an old building, a table at a restaurant. If the danger is damage, 保存. If the danger is the bin, 保留."
+     ],
+     "ex": [
+      {
+       "s": "这些 老 照片 保存 得 很 好 。",
+       "e": "These old photos are very well preserved.",
+       "ok": true
+      },
+      {
+       "s": "餐厅 说 座位 只 保留 十 分钟 。",
+       "e": "The restaurant says it will only hold the table for ten minutes.",
+       "ok": true
+      },
+      {
+       "s": "关 电脑 以前 ， 别 忘 了 保留 论文 。",
+       "e": "No: saving a file is 保存.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Your phone asks if you want to save a picture. Which word does it use?",
+      "o": [
+       "保存",
+       "保留",
+       "保护"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "How to say “the eighties”",
+     "b": [
+      "Put the decade before 年代: 八十年代 is the 1980s, 九十年代 the 1990s. If the century is not obvious, add it: 二十世纪八十年代. It is the easiest way to date a building, a song or a haircut.",
+      "But 年代 doesn't measure how long something lasted. If you lived somewhere for a decade, that is simply 十年."
+     ],
+     "ex": [
+      {
+       "s": "这 是 八十 年代 的 老 歌 。",
+       "e": "This is an old song from the eighties.",
+       "ok": true
+      },
+      {
+       "s": "他 在 北京 住 了 两 个 年代 。",
+       "e": "No: a length of time is counted in years, so 二十年.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "“I worked there for a decade.” Which is right?",
+      "o": [
+       "我在那儿工作了一个年代。",
+       "我在那儿工作了十年代。",
+       "我在那儿工作了十年。"
+      ],
+      "a": 2
+     }
+    }
+   ],
+   "story": {
+    "en": "Waiting for news",
+    "zh": "等消息",
+    "b": "teahouse",
+    "o": "🚪 18 78 34; 👴 48 90 34; 🥟 62 94 14; 🕴️ 82 92 40",
+    "p": [
+     {
+      "s": "听证会 已经 过去 三 个 星期 了 ， 胡同 里 的 人 每天 都 在 等 消息 。 王大爷 一 天 要 看 二十 次 手机 。",
+      "e": "Three weeks have passed since the hearing, and everyone in the hutong waits for news every day. Grandpa Wang checks his phone twenty times a day."
+     },
+     {
+      "s": "这 天 早上 ， 茶馆 那 扇 古老 的 木门 响 了 一 声 ， 赵总 忽然 走 了 进来 。",
+      "e": "That morning the teahouse's ancient wooden door creaked, and in walked Mr Zhao."
+     },
+     {
+      "s": "王大爷 马上 站 起来 ， 手 里 还 拿 着 半 个 包子 ： “ 你 来 干 什么 ？ ”",
+      "e": "Grandpa Wang jumped to his feet, still holding half a steamed bun. “What are you doing here?”"
+     },
+     {
+      "s": "赵总 没有 生气 。 他 看 着 墙 上 的 老 照片 说 ： “ 我 本来 想 在 这儿 建 一 个 很 大 的 商场 。 ”",
+      "e": "Mr Zhao wasn't angry. Looking at the old photos on the wall, he said, “I had meant to build a very big shopping centre here.”"
+     },
+     {
+      "s": "“ 可是 那 天 ， 我 看 了 你们 保存 的 照片 。 从前 的 胡同 ， 当年 的 年轻人 …… 我 才 知道 它们 多么 珍贵 。 ”",
+      "e": "“But that day I saw the photos you've kept. The hutong as it used to be, the young people of those years… Only then did I realise how precious they are.”"
+     },
+     {
+      "s": "“ 比 黄金 还 珍贵 ！ ” 王大爷 说 。 赵总 点 了 点 头 ： “ 对 。 这么 有 特色 的 建筑 ， 有 钱 也 买 不 到 。 ”",
+      "e": "“More precious than gold!” said Grandpa Wang. Mr Zhao nodded. “Yes. Buildings with this much character can't be bought at any price.”"
+     },
+     {
+      "s": "王大爷 没 想到 他 会 同意 ， 一下子 不 知道 该 说 什么 ， 只好 咬 了 一 口 包子 。",
+      "e": "Grandpa Wang hadn't expected him to agree. Lost for words, he could only take a bite of his bun."
+     },
+     {
+      "s": "正 说 着 ， 陈浩 拿 着 手机 跑 进来 ， 差点儿 把 鞋 跑 丢 了 ： “ 通知 出来 了 ！ ”",
+      "e": "Just then Chen Hao ran in with his phone, almost losing a shoe on the way. “The notice is out!”"
+     },
+     {
+      "s": "屋子 里 一下子 安静 了 。 这 条 街 到底 能 不 能 保留 ？ 没有 人 敢 先 问 。",
+      "e": "The room fell silent. Would the street be kept or not? Nobody dared to ask first."
+     }
+    ],
+    "qs": [
+     {
+      "q": "赵总本来想在这儿建什么？",
+      "o": [
+       "一家茶馆",
+       "一个大商场",
+       "一家博物馆"
+      ],
+      "a": 1
+     },
+     {
+      "q": "赵总为什么改变了想法？",
+      "o": [
+       "他没有钱了",
+       "他找到了更便宜的地方",
+       "他看了老照片"
+      ],
+      "a": 2
+     },
+     {
+      "q": "陈浩跑进来的时候说了什么？",
+      "o": [
+       "通知出来了",
+       "商场开门了",
+       "他的鞋丢了"
+      ],
+      "a": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "1b",
+   "en": "Old Meets New",
+   "zh": "新旧之间",
+   "icon": "🏗️",
+   "lead": {
+    "en": "The city is building a big new square right outside your flat. The drilling starts at six. The grannies downstairs have already chosen where they will dance.",
+    "b": "street",
+    "o": "🏗️ 26 78 46; 👵 60 90 28; 💃 84 92 28; 😫 50 34 18"
+   },
+   "pics": [
+    [
+     {
+      "b": "park",
+      "o": "🏗️ 28 78 46; 👷 68 90 34; 🧱 88 92 16",
+      "s": "市里 修建 了 一 个 漂亮 的 广场 。",
+      "e": "The city built a beautiful square.",
+      "hint": "The city's new building project"
+     },
+     {
+      "b": "park",
+      "o": "⛲ 50 74 34; 👵 20 92 30 -8; 👵🏽 50 95 30; 👵🏻 80 92 30 8; 🎶 78 30 16",
+      "s": "三 位 奶奶 代表 小区 来 跳舞 。",
+      "e": "Three grannies came to dance on behalf of their estate.",
+      "hint": "Three dancers representing their neighbourhood"
+     },
+     {
+      "b": "park",
+      "o": "⛲ 50 72 28; 👵 16 90 26; 🤖 52 94 40 10; 💃 86 90 28; 🎶 76 28 16",
+      "s": "连 最 现代化 的 机器人 也 学会 了 。",
+      "e": "Even the most modern robot has learnt how.",
+      "hint": "Even the high-tech one learnt it"
+     }
+    ],
+    [
+     {
+      "b": "room",
+      "o": "📖 48 88 54; 🐱 50 52 26; ✨ 82 34 14",
+      "s": "这 本 书 记载 了 一 只 猫 的 故事 。",
+      "e": "This book records the story of a cat.",
+      "hint": "What is written in this book"
+     },
+     {
+      "b": "shop",
+      "o": "🐟 22 60 24; 🐟 78 60 24; 🐟 80 36 20; 😺 50 92 42",
+      "s": "它 曾经 开 过 一 家 鱼店 。",
+      "e": "It once ran a fish shop.",
+      "hint": "The cat's old business"
+     },
+     {
+      "b": "sea",
+      "o": "🙀 34 90 42; 🪣 72 90 30; 🥾 90 94 16",
+      "s": "此后 ， 河 里 再也 没有 鱼 了 。",
+      "e": "From then on, there were no more fish in the river.",
+      "hint": "After that: an empty river"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "You can't 修建 a ship",
+     "b": [
+      "In daily speech Chinese people just say 建, or 盖 for a house. 修建 belongs to signs and news reports, and it likes things fixed to the ground: roads, bridges, railways, squares.",
+      "建造 also covers big things that are made and then leave, such as ships. So if it might sail away, don't 修建 it."
+     ],
+     "ex": [
+      {
+       "s": "明年 这儿 要 修建 一 条 地铁 。",
+       "e": "They're going to build an underground line here next year.",
+       "ok": true
+      },
+      {
+       "s": "工人 们 正在 建造 一 条 大 船 。",
+       "e": "The workers are building a big ship.",
+       "ok": true
+      },
+      {
+       "s": "工人 们 正在 修建 一 条 大 船 。",
+       "e": "No: ships are 建造 or 造, not 修建.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Your grandad built a house in his village. What would he say, chatting over tea?",
+      "o": [
+       "我修建了一座建筑。",
+       "我建造了一家。",
+       "我盖了一座房子。"
+      ],
+      "a": 2
+     }
+    },
+    {
+     "t": "曾经: it's over now",
+     "b": [
+      "曾经 carries a goodbye. 我曾经喜欢他 quietly tells everyone that you don't any more, which is why it fills so many sad songs. 曾 alone says the same thing in newspapers and history books.",
+      "It has no normal negative. For “I've never been”, forget 曾经 and say 没去过 or 从来没去过."
+     ],
+     "ex": [
+      {
+       "s": "我 曾经 喜欢 过 他 。",
+       "e": "I used to like him. (Not now, thank you.)",
+       "ok": true
+      },
+      {
+       "s": "我 从来 没 去 过 西安 。",
+       "e": "I have never been to Xi'an.",
+       "ok": true
+      },
+      {
+       "s": "我 没 曾经 去 过 西安 。",
+       "e": "No: 没 and 曾经 don't go together. Just drop 曾经.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "她曾经是老师。What do we understand?",
+      "o": [
+       "She isn't a teacher now",
+       "She has just become a teacher",
+       "She wants to be a teacher"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "近代 is not “recently”",
+     "b": [
+      "近 means near, so 近代 looks like “lately”. It isn't. In Chinese history books it is a period: from 1840 to 1919, or to 1949, depending on the book. 现代 comes after it, and 古代 before.",
+      "A 近代建筑 may be over a hundred years old. If you've been busy lately, the word you want is 最近."
+     ],
+     "ex": [
+      {
+       "s": "这 座 近代 建筑 有 一百 多 年 历史 了 。",
+       "e": "This early modern building is more than a hundred years old.",
+       "ok": true
+      },
+      {
+       "s": "我 近代 工作 很 忙 。",
+       "e": "No: this makes you a historical figure. Say 最近.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Which order is right, from old to new?",
+      "o": [
+       "近代、古代、现代",
+       "古代、近代、现代",
+       "古代、现代、近代"
+      ],
+      "a": 1
+     }
+    }
+   ],
+   "story": {
+    "en": "Read the next bit!",
+    "zh": "快读下面的！",
+    "b": "teahouse",
+    "o": "👧 26 90 32; 📱 44 72 14 12; 👴 64 90 34; 🕴️ 86 90 30; 🍵 50 95 12",
+    "p": [
+     {
+      "s": "晓雨 接 过 手机 ， 手 有点儿 抖 。 屋子 里 安静 得 能 听见 水 开 的 声音 。",
+      "e": "Xiaoyu took the phone, her hand trembling slightly. The room was so quiet you could hear the kettle boiling."
+     },
+     {
+      "s": "她 慢慢 地 读 ： “ 根据 历史 记载 ， 这 条 古老 的 街道 曾经 十分 繁荣 …… ”",
+      "e": "She read slowly: “According to historical records, this ancient street was once very prosperous…”"
+     },
+     {
+      "s": "“ 我们 知道 ！ ” 王大爷 急 得 直 拍 桌子 ， “ 快 读 下面 的 ！ ”",
+      "e": "“We know that!” Grandpa Wang banged the table impatiently. “Read the next bit!”"
+     },
+     {
+      "s": "“ 它 代表 了 老 北京 的 特色 ， 所有 建筑 都 要 保留 …… ”",
+      "e": "“It represents the character of old Beijing, and all the buildings are to be kept…”"
+     },
+     {
+      "s": "“ 保留 ！ ” 王大爷 大声 喊 ， “ 我们 不用 搬 了 ！ ” 他 高兴 地 抱住 了 旁边 的 人 ， 抱 完 才 发现 是 赵总 。",
+      "e": "“Kept!” shouted Grandpa Wang. “We don't have to move!” He joyfully hugged the person next to him, and only afterwards saw that it was Mr Zhao."
+     },
+     {
+      "s": "姥姥 没有 笑 ， 眼睛 却 红 了 ： “ 当年 刚 开门 的 时候 ， 谁 能 想到 会 有 今天 呢 ？ ”",
+      "e": "Grandma didn't smile, but her eyes were red. “When we first opened all those years ago, who could have imagined a day like today?”"
+     },
+     {
+      "s": "“ 祝贺 你们 ， ” 赵总 说 ， “ 那 个 现代化 的 商场 ， 我 去 别的 地方 修建 ， 广场 也 一起 带走 。 ”",
+      "e": "“Congratulations,” said Mr Zhao. “I'll build that modern shopping centre somewhere else, and take its square with me.”"
+     },
+     {
+      "s": "此前 ， 王大爷 一 看见 他 就 生气 。 现在 ， 王大爷 给 他 搬 来 了 一 把 椅子 。",
+      "e": "Until then, the very sight of him had made Grandpa Wang angry. Now Grandpa Wang brought him a chair."
+     },
+     {
+      "s": "“ 谢谢 。 新 时代 的 事 明天 再 说 ， ” 赵总 坐下 来 ， “ 今天 ， 我 只 想 喝 一 杯 茶 。 ”",
+      "e": "“Thank you. The new era can wait until tomorrow,” said Mr Zhao, sitting down. “Today, all I want is a cup of tea.”"
+     },
+     {
+      "s": "晓雨 给 他 倒 上 茶 ： “ 这 杯 我 请 。 ”",
+      "e": "Xiaoyu poured him some tea. “This one's on me.”"
+     }
+    ],
+    "qs": [
+     {
+      "q": "王大爷高兴的时候抱住了谁？",
+      "o": [
+       "赵总",
+       "陈浩",
+       "晓雨"
+      ],
+      "a": 0
+     },
+     {
+      "q": "通知说这条街的建筑要怎么样？",
+      "o": [
+       "都要拆掉",
+       "都要卖掉",
+       "都要保留"
+      ],
+      "a": 2
+     },
+     {
+      "q": "赵总的商场要建在哪儿？",
+      "o": [
+       "茶馆旁边",
+       "别的地方",
+       "老街里"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "2a",
+   "en": "New Year's Eve",
+   "zh": "过年啦",
+   "icon": "🧧",
+   "lead": {
+    "en": "It is New Year's Eve. You have eaten thirty dumplings and can hardly breathe. Now Grandma says that dinner is about to start.",
+    "b": "room",
+    "o": "🏮 14 34 20; 👵 26 90 34; 🥵 70 88 36; 🥟 46 95 16; 🥟 90 95 18"
+   },
+   "pics": [
+    [
+     {
+      "b": "room",
+      "o": "🏮 50 30 18; 🐷 34 90 42; 🥟 66 80 20; 🥟 84 84 20; 🥟 70 95 20",
+      "s": "小猪 的 年夜饭 是 二十 个 饺子 。",
+      "e": "The piglet's New Year's Eve dinner is twenty dumplings.",
+      "hint": "What the piglet eats tonight"
+     },
+     {
+      "b": "night",
+      "o": "🌕 80 36 24; 🐷 44 94 58; 🥟 88 94 14",
+      "s": "它 的 肚子 比 月亮 还 圆 。",
+      "e": "Its belly is rounder than the moon.",
+      "hint": "Belly versus moon: which is rounder?"
+     },
+     {
+      "b": "shop",
+      "o": "🐷 28 90 38; 👖 70 86 46; 🧧 48 95 16 -12",
+      "s": "它 用 压岁钱 买 了 一 条 大 裤子 。",
+      "e": "It used its New Year money to buy a big pair of trousers.",
+      "hint": "How it spent its red envelope"
+     }
+    ],
+    [
+     {
+      "b": "night",
+      "o": "🐯 20 60 24; 🐰 44 58 22; 🐲 70 60 26; 😿 50 94 34",
+      "s": "十二 生肖 里 没有 猫 。",
+      "e": "There is no cat among the twelve zodiac animals.",
+      "hint": "Who is missing from the zodiac?"
+     },
+     {
+      "b": "room",
+      "o": "🧵 20 90 20; 👘 68 80 44; 😼 36 90 34; 🪡 48 60 14",
+      "s": "它 手工 做 了 一 件 五颜六色 的 衣服 。",
+      "e": "It made a colourful costume by hand.",
+      "hint": "The cat's handmade, very colourful solution"
+     },
+     {
+      "b": "street",
+      "o": "🐉 56 80 56; 😼 26 60 30; 🏮 90 34 16; 🎉 14 94 18",
+      "s": "它 得意 得 像 真 龙 似的 。",
+      "e": "It is as pleased with itself as if it were a real dragon.",
+      "hint": "How proud? Just like a real dragon"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "Don't open that red envelope yet!",
+     "b": [
+      "Older relatives give 压岁钱 to children at New Year. Take it with both hands, say 新年快乐 or 恭喜发财, and open it later. Counting it in front of Grandma is very bad manners, however quickly you do it.",
+      "A red envelope is a 红包. 压岁钱 is only the New Year kind, from old to young. Money for a wedding is also in a 红包, but it isn't 压岁钱."
+     ],
+     "ex": [
+      {
+       "s": "奶奶 每年 都 给 我 压岁钱 。",
+       "e": "Grandma gives me New Year money every year.",
+       "ok": true
+      },
+      {
+       "s": "朋友 结婚 ， 我 给 了 他 压岁钱 。",
+       "e": "No: for a wedding you give a 红包.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Grandpa hands you 压岁钱. What do you do first?",
+      "o": [
+       "Open it and count it",
+       "Give him one back",
+       "Thank him and wish him well"
+      ],
+      "a": 2
+     }
+    },
+    {
+     "t": "Is he your brother, or your 亲 brother?",
+     "b": [
+      "In Chinese, anyone can be a 哥哥: a cousin, a neighbour, the boy who fixes your computer. So when it really is your own brother, people add 亲: 亲哥哥, 亲妈.",
+      "亲 is about blood, or as good as blood: 你就像我的亲孙子 is a very warm thing to hear. A close friend, though, is a 好朋友. And 亲 as a verb means to kiss, so mind your word order."
+     ],
+     "ex": [
+      {
+       "s": "他 是 我 亲 哥哥 ， 不 是 邻居 家 的 哥哥 。",
+       "e": "He's my real brother, not the boy next door.",
+       "ok": true
+      },
+      {
+       "s": "她 是 我 的 亲 朋友 。",
+       "e": "No: a close friend is 最好的朋友.",
+       "ok": false
+      },
+      {
+       "s": "妈妈 亲 了 一下 孩子 的 脸 。",
+       "e": "The mother kissed the child on the cheek.",
+       "ok": true
+      }
+     ],
+     "q": {
+      "q": "Why would you say 亲姐姐 and not just 姐姐?",
+      "o": [
+       "To show she is really your sister",
+       "To show she is very old",
+       "To show you are angry with her"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "Chinese dragons don't eat princesses",
+     "b": [
+      "Forget the fire and the knights. A 龙 brings rain and good luck, and once stood for the emperor. 望子成龙, “hoping your son becomes a dragon”, describes parents who dream of a successful child, and book a lot of piano lessons.",
+      "For your zodiac animal, the verb is 属: 我属龙. If you say 我是龙, people will look for your tail."
+     ],
+     "ex": [
+      {
+       "s": "我 奶奶 属 龙 ， 我 属 兔 。",
+       "e": "My grandma is a Dragon and I'm a Rabbit.",
+       "ok": true
+      },
+      {
+       "s": "很 多 父母 都 望子成龙 。",
+       "e": "Many parents dream of a high-flying child.",
+       "ok": true
+      },
+      {
+       "s": "我 是 龙 ， 我 妹妹 是 猪 。",
+       "e": "No: use 属, or you've just called your sister a pig.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "“I was born in the year of the Dog.” How do people say it?",
+      "o": [
+       "我是狗。",
+       "我属狗。",
+       "我有狗。"
+      ],
+      "a": 1
+     }
+    }
+   ],
+   "story": {
+    "en": "Upside down on purpose",
+    "zh": "福到了",
+    "b": "teahouse",
+    "o": "🏮 18 36 22; 🏮 82 36 22; 🧑 30 90 34; 🧧 52 52 18 180; 👵 74 90 34",
+    "p": [
+     {
+      "s": "离 除夕 只有 五 天 了 ， 茶馆 里 忙 得 像 要 开 大会 似的 。",
+      "e": "New Year's Eve was only five days away, and the teahouse was as busy as if it were about to host a congress."
+     },
+     {
+      "s": "王大爷 在 写 年夜饭 的 菜单 ， 写 了 三 张 纸 还 没 写 完 。 “ 这 是 传统 ， ” 他 说 ， “ 少 一 个 菜 都 不行 ！ ”",
+      "e": "Grandpa Wang was writing the menu for the New Year's Eve dinner. Three pages in, he still hadn't finished. “It's tradition,” he said. “Not one dish fewer!”"
+     },
+     {
+      "s": "陈浩 站 在 桌子 上 挂 五颜六色 的 灯 ， 挂 完 才 发现 ， 王大爷 把 椅子 搬走 了 ， 他 下 不 来 了 。",
+      "e": "Chen Hao was up on a table hanging colourful lights. Only when he finished did he find that Grandpa Wang had taken the chair away and he couldn't get down."
+     },
+     {
+      "s": "“ 马克 ， 帮帮 我 …… 等等 ， 你 那 个 ‘ 福 ’ 字 贴 倒 了 ！ ” 他 喊 。",
+      "e": "“Mark, help me… Wait, you've stuck that 福 upside down!” he shouted."
+     },
+     {
+      "s": "“ 没错 ， ” 马克 得意 地 说 ， “ 这 是 传统 风俗 ， ‘ 福 倒 了 ’ 就 是 ‘ 福 到 了 ’ ！ ”",
+      "e": "“That's right,” said Mark proudly. “It's a traditional custom. ‘Luck is upside down’ sounds just like ‘luck has arrived’!”"
+     },
+     {
+      "s": "姥姥 笑 着 拿 出 几 个 手工 做 的 红包 ， 上面 画 着 大家 的 生肖 。 马克 的 是 一 条 小 龙 ， 肚子 圆 圆 的 。",
+      "e": "Smiling, Grandma took out some handmade red envelopes with everyone's zodiac animal painted on them. Mark's was a little dragon with a round tummy."
+     },
+     {
+      "s": "“ 这 条 龙 吃 了 多少 饺子 ？ ” 马克 一边 问 ， 一边 想 看看 里面 有 什么 。",
+      "e": "“How many dumplings has this dragon eaten?” asked Mark, trying to peek inside."
+     },
+     {
+      "s": "“ 压岁钱 ， 除夕 才 能 打开 。 ” 姥姥 说 。 马克 马上 把 手 收 了 回来 。",
+      "e": "“You can't open your New Year money until New Year's Eve,” said Grandma. Mark quickly pulled his hand back."
+     },
+     {
+      "s": "这时 ， 晓雨 的 电话 响 了 。 她 看 了 一 眼 ， 心跳 快 了 起来 ： 是 周岚 。",
+      "e": "Just then Xiaoyu's phone rang. She glanced at it and her heart began to beat faster. It was Zhou Lan."
+     }
+    ],
+    "qs": [
+     {
+      "q": "马克为什么把“福”字贴倒？",
+      "o": [
+       "他不认识这个字",
+       "这是传统风俗",
+       "王大爷让他这么贴"
+      ],
+      "a": 1
+     },
+     {
+      "q": "马克的红包上画着什么？",
+      "o": [
+       "一条小龙",
+       "一只兔子",
+       "一个饺子"
+      ],
+      "a": 0
+     },
+     {
+      "q": "红包什么时候才能打开？",
+      "o": [
+       "吃完饺子以后",
+       "周岚来的时候",
+       "除夕"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "2b",
+   "en": "Home and Holidays",
+   "zh": "故乡的味道",
+   "icon": "🎆",
+   "lead": {
+    "en": "Your company turns ten on New Year's Day. Everyone has been asked to bring something from their home town. Your colleague has brought a goose, and it is sitting in your chair.",
+    "b": "office",
+    "o": "🖥️ 24 62 30; 🪑 60 90 38; 🪿 60 74 36; 😳 88 92 24"
+   },
+   "pics": [
+    [
+     {
+      "b": "room",
+      "o": "📅 24 52 26; 😱 58 90 42; 💔 86 40 20",
+      "s": "他 忘 了 今天 是 结婚 纪念日 。",
+      "e": "He forgot that today is their wedding anniversary.",
+      "hint": "What did this husband forget?"
+     },
+     {
+      "b": "room",
+      "o": "🥇 80 44 22; 😡 46 90 48; ⏰ 84 92 22",
+      "s": "妻子 打破 了 生气 的 纪录 。",
+      "e": "His wife broke the record for being angry.",
+      "hint": "A new world best, in anger"
+     },
+     {
+      "b": "night",
+      "o": "🛋️ 50 86 60; 😢 38 74 26; 🎂 72 92 22; 🎈 86 40 14",
+      "s": "他 在 沙发 上 庆祝 十 周年 。",
+      "e": "He is celebrating ten years on the sofa.",
+      "hint": "Ten years! Party for one, on the sofa"
+     }
+    ],
+    [
+     {
+      "b": "mountain",
+      "o": "🌾 14 92 24; 🐷 36 90 38; 🐱 72 90 32; 📷 88 94 14",
+      "s": "小猪 带 朋友 游览 自己 的 故乡 。",
+      "e": "The piglet is showing a friend round its hometown.",
+      "hint": "The piglet gives a hometown tour"
+     },
+     {
+      "b": "mountain",
+      "o": "🐷 26 90 36; 🫙 70 88 40; 💨 70 80 18",
+      "s": "这里 特有 的 东西 是 新鲜 空气 。",
+      "e": "The thing you only find here is fresh air.",
+      "hint": "Found only here: what's in the jar?"
+     },
+     {
+      "b": "station",
+      "o": "🐱 22 88 36; 🫙 50 94 24; 🫙 70 94 24; 🫙 90 94 24; 💰 36 40 16",
+      "s": "小猫 买 了 三 瓶 乡村 空气 。",
+      "e": "The kitten bought three jars of country air.",
+      "hint": "The cat's shopping: three jars"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "Three homes: 老家, 家乡, 故乡",
+     "b": [
+      "Chinese has three home towns. 老家 is the everyday one, where your family comes from, and a normal question for a new friend: 你老家在哪儿？ 家乡 is neutral and a little proud.",
+      "故乡 is the home you left, the one in poems with a moon above it. Use it for homesickness. For lunch, use the others: the food you grew up with is 家乡菜."
+     ],
+     "ex": [
+      {
+       "s": "你 老家 在 哪儿 ？",
+       "e": "Where's your family from?",
+       "ok": true
+      },
+      {
+       "s": "他 离开 故乡 已经 四十 年 了 。",
+       "e": "It is forty years since he left his hometown.",
+       "ok": true
+      },
+      {
+       "s": "周末 来 我 家 吃 故乡 菜 吧 。",
+       "e": "No: the set phrase is 家乡菜.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "You're chatting to a taxi driver. Which question sounds most natural?",
+      "o": [
+       "您的故乡在何处？",
+       "您老家在哪儿？",
+       "您的省份是什么？"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "Happy 30th 周年? Oh dear",
+     "b": [
+      "Companies, schools and marriages have 周年: 十周年, 结婚二十周年. Living people have 岁 or 生日. A person's 周年 is used for remembering someone who has died, so don't write it on a birthday cake.",
+      "周年 follows the number directly, without 个. 纪念日 is the day itself: 结婚纪念日. Forget that one, and you may need a very good present."
+     ],
+     "ex": [
+      {
+       "s": "今天 是 我们 结婚 十 周年 。",
+       "e": "Today is our tenth wedding anniversary.",
+       "ok": true
+      },
+      {
+       "s": "祝 你 三十 周年 生日 快乐 ！",
+       "e": "No: for a living person, say 三十岁生日快乐.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Which one can have a 十周年?",
+      "o": [
+       "一只十岁的猫",
+       "你十岁的儿子",
+       "一家公司"
+      ],
+      "a": 2
+     }
+    },
+    {
+     "t": "Where do you live? Big to small, please",
+     "b": [
+      "Chinese places go from large to small: 省, then 县, then 乡. Reverse the English order, or your parcel will take the scenic route. The street and the house number come last.",
+      "A 县 is not very like an English county, either. It usually sits under a city, so a big Chinese city can have several 县 around it."
+     ],
+     "ex": [
+      {
+       "s": "我 老家 在 云南省 的 一 个 小 县 。",
+       "e": "I come from a small county in Yunnan Province.",
+       "ok": true
+      },
+      {
+       "s": "她 住 在 大河乡 ， 青山县 ， 云南省 。",
+       "e": "No: start with the biggest, 云南省青山县大河乡.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Which comes first in a Chinese address?",
+      "o": [
+       "省",
+       "乡",
+       "县"
+      ],
+      "a": 0
+     }
+    }
+   ],
+   "story": {
+    "en": "One more pair of chopsticks",
+    "zh": "多一双筷子",
+    "b": "teahouse",
+    "o": "🏮 16 36 20; 👧 32 90 34; 📞 52 66 16; 👵 78 86 28; 🥢 58 95 20",
+    "p": [
+     {
+      "s": "“ 晓雨 ， 我 寄 的 特产 收到 了 吗 ？ ” 周岚 的 声音 从 很 远 的 乡村 传 来 。",
+      "e": "“Xiaoyu, did you get the local goodies I sent?” Zhou Lan's voice came from the far-off countryside."
+     },
+     {
+      "s": "“ 收到 了 ！ 茶叶 ， 还有 你们 县 特有 的 米酒 。 箱子 刚 打开 ， 王大爷 就 来 了 。 ”",
+      "e": "“We did! The tea, and the rice wine that only your county makes. We'd barely opened the box when Grandpa Wang appeared.”"
+     },
+     {
+      "s": "“ 他 说 只 尝 一 口 ， 结果 尝 了 五 杯 ， 打破 了 自己 的 纪录 。 ”",
+      "e": "“He said he'd just have a sip. He had five cups, and broke his own record.”"
+     },
+     {
+      "s": "周岚 笑 了 ： “ 那 是 留 着 除夕 喝 的 ！ ” “ 放心 ， 今年 的 除夕 一定 丰富多彩 。 ”",
+      "e": "Zhou Lan laughed. “That was meant for New Year's Eve!” “Don't worry, this New Year's Eve will be full of colour.”"
+     },
+     {
+      "s": "晓雨 停 了 一下 ， 声音 变 小 了 ： “ 周 爷爷 …… 能 来 吗 ？ ”",
+      "e": "Xiaoyu paused, and her voice grew quieter. “Grandpa Zhou… Can he come?”"
+     },
+     {
+      "s": "电话 那边 安静 了 很 久 。 “ 他 买 了 票 ， 又 退 了 。 他 说 ， 他 不 知道 怎么 见 她 。 ”",
+      "e": "There was a long silence at the other end. “He bought a ticket, then returned it. He says he doesn't know how to face her.”"
+     },
+     {
+      "s": "晓雨 心里 很 难过 。 再 远 的 省份 ， 坐 飞机 几 个 小时 就 能 到 ； 可是 四十 年 的 路 ， 该 怎么 走 呢 ？",
+      "e": "Xiaoyu's heart ached. Even the farthest province is only a few hours away by plane. But how do you cross forty years?"
+     },
+     {
+      "s": "她 小声 说 ： “ 您 告诉 他 ， 茶馆 也 是 他 的 故乡 。 吃 年夜饭 的 圆桌 上 ， 我们 会 多 放 一 双 筷子 。 ”",
+      "e": "She said softly, “Tell him the teahouse is his home too. There'll be an extra pair of chopsticks on our New Year's Eve table.”"
+     },
+     {
+      "s": "放下 电话 ， 她 发现 姥姥 就 站 在 身后 ， 手 里 还 拿 着 那 几 个 红包 。",
+      "e": "As she put the phone down, she found Grandma standing right behind her, still holding the red envelopes."
+     },
+     {
+      "s": "“ 那 双 筷子 ， ” 姥姥 慢慢 地 说 ， “ 放 在 我 旁边 吧 。 ”",
+      "e": "“That pair of chopsticks,” Grandma said slowly. “Put it next to me.”"
+     }
+    ],
+    "qs": [
+     {
+      "q": "谁喝了很多米酒？",
+      "o": [
+       "周岚",
+       "姥姥",
+       "王大爷"
+      ],
+      "a": 2
+     },
+     {
+      "q": "周爷爷为什么退了票？",
+      "o": [
+       "他不知道怎么见姥姥",
+       "他买不起票",
+       "他生病了"
+      ],
+      "a": 0
+     },
+     {
+      "q": "姥姥想把筷子放在哪儿？",
+      "o": [
+       "箱子里",
+       "自己旁边",
+       "王大爷旁边"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "3a",
+   "en": "Poems and Brushes",
+   "zh": "诗与毛笔",
+   "icon": "🖌️",
+   "lead": {
+    "en": "Your calligraphy teacher says that handwriting shows a person's true character. Yours looks like a spider that has had a very hard week.",
+    "b": "school",
+    "o": "🖌️ 24 74 30; 📜 54 90 44; 🕷️ 54 78 18 15; 😬 86 90 26"
+   },
+   "pics": [
+    [
+     {
+      "b": "night",
+      "o": "🌕 78 40 28; 🐻 38 92 44; 🍶 68 94 18",
+      "s": "那 位 伟大 的 诗人 正在 看 月亮 。",
+      "e": "That great poet is gazing at the moon.",
+      "hint": "The great poet at work, looking up"
+     },
+     {
+      "b": "room",
+      "o": "📜 72 84 40; 🍜 72 74 18; 🐻 32 90 44; 🍜 14 36 16",
+      "s": "他 的 诗 都 跟 面条 有关 。",
+      "e": "His poems are all about noodles.",
+      "hint": "What are all his poems about?"
+     },
+     {
+      "b": "shop",
+      "o": "📋 34 80 50; 🍜 30 62 16; 🍜 38 78 16; 😋 78 90 36",
+      "s": "这些 经典 变成 了 饭店 菜单 。",
+      "e": "These classics have become a restaurant menu.",
+      "hint": "A new use for his classics"
+     }
+    ],
+    [
+     {
+      "b": "school",
+      "o": "📜 58 92 44; 🐱 28 88 40; 🖌️ 54 68 24",
+      "s": "小猫 用 毛笔 练习 书法 。",
+      "e": "The kitten practises calligraphy with a writing brush.",
+      "hint": "Which tool, and what is it practising?"
+     },
+     {
+      "b": "school",
+      "o": "📜 56 90 52; 🐾 48 74 14 20; 🐾 64 82 14 -10; 🙀 18 92 30",
+      "s": "它 的 脚 画 出 了 一 张 国画 。",
+      "e": "Its paws have painted a Chinese painting.",
+      "hint": "Oops! Its paws made art"
+     },
+     {
+      "b": "park",
+      "o": "🏛️ 66 76 56; 😽 26 92 34; 🖼️ 52 92 24; 🎀 52 72 10",
+      "s": "它 把 画 赠送 给 了 博物馆 。",
+      "e": "It presented the painting to the museum.",
+      "hint": "A generous gift to the museum"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "Don't 赠 your mum an apple",
+     "b": [
+      "送 is the word for real life: flowers, birthday presents, a lift to the station. 赠送 is what shops, schools and museums do. 赠 alone is for a line written inside a book, or a sign that says 买一赠一, buy one get one free.",
+      "Use 赠送 at the kitchen table and you'll sound like a company handing out free pens."
+     ],
+     "ex": [
+      {
+       "s": "朋友 过 生日 ， 我 送 了 他 一 本 书 。",
+       "e": "I gave my friend a book for his birthday.",
+       "ok": true
+      },
+      {
+       "s": "今天 买 手机 ， 赠送 耳机 。",
+       "e": "Free earphones with every phone today.",
+       "ok": true
+      },
+      {
+       "s": "妈 ， 我 赠送 你 一 个 苹果 。",
+       "e": "No: far too grand for family. Say 给你一个苹果.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Where would you most likely see 赠送?",
+      "o": [
+       "In a shop's advert",
+       "In a text to your sister",
+       "In an argument"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "Your grandad is not 古老",
+     "b": [
+      "Three words, three jobs. 古代 is a time: 古代的人. 古老 is an adjective for things with centuries behind them: streets, trees, legends. 古 sticks to short nouns: 古诗, 古书, 古城.",
+      "People are simply 老, and even that needs care. To an elderly person's face, 您年纪大了 is kinder. 古老 belongs in a museum, with a small label next to it."
+     ],
+     "ex": [
+      {
+       "s": "我 小时候 背 过 很 多 古诗 。",
+       "e": "I learnt a lot of old poems by heart as a child.",
+       "ok": true
+      },
+      {
+       "s": "我 爷爷 很 古老 。",
+       "e": "No: people are 老, or 年纪大. 古老 is for things.",
+       "ok": false
+      },
+      {
+       "s": "这 是 一 个 古老 的 传说 。",
+       "e": "This is an ancient legend.",
+       "ok": true
+      }
+     ],
+     "q": {
+      "q": "Which one can be 古老?",
+      "o": [
+       "邻居奶奶",
+       "一座城市",
+       "昨天的面包"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "Say 床前明月光 and wait",
+     "b": [
+      "Try it on any Chinese friend. Out will come 疑是地上霜, almost before you finish. Children learn Li Bai's 《静夜思》 very early, often before they can read it. A line of poetry at the right moment still impresses everyone.",
+      "Poems, like songs, are counted with 首: 一首诗, 一首歌. With 个 you'll be understood, but it's not very poetic."
+     ],
+     "ex": [
+      {
+       "s": "这 首 诗 我 五 岁 就 会 背 了 。",
+       "e": "I could recite this poem when I was five.",
+       "ok": true
+      },
+      {
+       "s": "昨天 晚上 我 写 了 一 本 诗 。",
+       "e": "No, unless it was a whole book. One poem is 一首诗.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Which two things are both counted with 首?",
+      "o": [
+       "书和诗",
+       "画和歌",
+       "歌和诗"
+      ],
+      "a": 2
+     }
+    }
+   ],
+   "story": {
+    "en": "The empty chair",
+    "zh": "空椅子",
+    "b": "snow",
+    "o": "🚪 24 80 40; 👴🏻 50 92 34; ❄️ 72 36 14; 👩 78 90 32; ❄️ 44 24 10",
+    "p": [
+     {
+      "s": "除夕 晚上 ， 年夜饭 已经 做 好 了 。 王大爷 做 菜 很 讲究 ， 连 鱼头 对 着 谁 都 要 想 半天 。",
+      "e": "On New Year's Eve, dinner was ready. Grandpa Wang was very particular about his cooking. He even spent ages deciding who the fish's head should face."
+     },
+     {
+      "s": "墙 上 新 挂 了 一 张 国画 ， 马克 站 在 下面 背 一 首 古 诗 ， 背 到 第三 句 又 忘 了 。",
+      "e": "A traditional painting had just been hung on the wall. Mark stood beneath it reciting an old poem, and forgot the third line again."
+     },
+     {
+      "s": "可是 没有 人 真 的 在 听 。 姥姥 旁边 的 椅子 还 空 着 ， 桌子 上 放 着 那 双 筷子 。",
+      "e": "But nobody was really listening. The chair next to Grandma was still empty, and that pair of chopsticks lay on the table."
+     },
+     {
+      "s": "门 忽然 开 了 ， 外面 的 冷 风 一下子 吹 了 进来 。 周岚 扶 着 一 位 老人 站 在 门口 ， 他 的 头发 上 都 是 雪 。",
+      "e": "Suddenly the door opened and a cold wind blew in. Zhou Lan stood in the doorway, supporting an old man whose hair was covered in snow."
+     },
+     {
+      "s": "屋子 里 安静 了 。 姥姥 看 了 他 很 久 ， 只 说 了 一 句 ： “ 菜 都 凉 了 。 ”",
+      "e": "The room fell silent. Grandma looked at him for a long time, then said just one thing: “The food's gone cold.”"
+     },
+     {
+      "s": "周明 的 眼睛 红 了 ： “ 我 早 就 想 来 ， 可是 不 敢 。 当年 是 我 不 对 。 ” “ 我 也 有 错 。 ” 姥姥 说 。",
+      "e": "Zhou Ming's eyes reddened. “I wanted to come long ago, but I didn't dare. I was wrong back then.” “I was wrong too,” said Grandma."
+     },
+     {
+      "s": "王大爷 马上 说 要 去 热 菜 ， 可是 走进 厨房 的 时候 ， 手 里 什么 都 没 拿 。",
+      "e": "Grandpa Wang said at once that he would warm up the food, but he walked into the kitchen empty-handed."
+     },
+     {
+      "s": "周明 拿 出 一 张 发黄 的 纸 ， 上面 有 用 毛笔 写 的 一 首 诗 ： “ 字 都 快 看 不 清 了 。 今天 ， 我 把 它 赠 给 你 。 ”",
+      "e": "Zhou Ming took out a yellowed sheet of paper with a poem written in brush and ink. “You can hardly read the words now. Today, I give it to you.”"
+     },
+     {
+      "s": "“ 会 不 会 是 一 首 没有 流传 下来 的 经典 ？ ” 马克 小声 问 。 “ 别 说话 ！ ” 陈浩 说 。",
+      "e": "“Could it be a lost classic?” whispered Mark. “Shh!” said Chen Hao."
+     },
+     {
+      "s": "姥姥 低 着 头 ， 看 着 看 着 ， 忽然 抖 了 起来 。 大家 都 以为 她 哭 了 。",
+      "e": "Grandma read with her head bowed, and suddenly she began to shake. Everyone thought she was crying."
+     }
+    ],
+    "qs": [
+     {
+      "q": "姥姥见到周明，第一句话说了什么？",
+      "o": [
+       "你是谁",
+       "快请坐",
+       "菜都凉了"
+      ],
+      "a": 2
+     },
+     {
+      "q": "王大爷说要去做什么？",
+      "o": [
+       "去热菜",
+       "去买鱼",
+       "去开门"
+      ],
+      "a": 0
+     },
+     {
+      "q": "周明送给姥姥什么？",
+      "o": [
+       "一张国画",
+       "一首诗",
+       "一支毛笔"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "3b",
+   "en": "Passing It On",
+   "zh": "一代一代",
+   "icon": "🫖",
+   "lead": {
+    "en": "Your professor wants a short essay on Chinese culture. All of it. Two pages, by Friday. You have five thousand years of history, and one biscuit.",
+    "b": "school",
+    "o": "📚 26 88 40; 📚 28 56 32 6; 😰 66 88 36; 🍪 90 94 16"
+   },
+   "pics": [
+    [
+     {
+      "b": "park",
+      "o": "🌳 84 72 38; 🐢 48 92 44; 🐰 16 94 22; 🐿️ 86 94 22",
+      "s": "老 乌龟 在 给 大家 讲 哲学 。",
+      "e": "The old tortoise is teaching everyone philosophy.",
+      "hint": "Tortoise's lecture: life, truth, why?"
+     },
+     {
+      "b": "school",
+      "o": "🏫 74 66 40; 🐢 38 92 54; 👑 20 58 14 -14",
+      "s": "它 的 历史 比 学校 还 悠久 。",
+      "e": "Its history goes back even further than the school's.",
+      "hint": "Tortoise versus school: whose history is longer?"
+     },
+     {
+      "b": "park",
+      "o": "🌳 86 72 36; 🐢 22 88 32; 🐰 62 94 44 12; 💤 88 48 20",
+      "s": "它 对 兔子 产生 了 深远 的 影响 。",
+      "e": "It has had a profound influence on the rabbit.",
+      "hint": "A deep effect on the rabbit: zzz"
+     }
+    ],
+    [
+     {
+      "b": "street",
+      "o": "🐀 88 93 18; 🐈‍⬛ 22 70 32; 🐈 54 72 36; 🐱 24 94 26; 🐱 56 94 22",
+      "s": "它 家 四 代 都 会 抓 老鼠 。",
+      "e": "Four generations of its family have been mouse-catchers.",
+      "hint": "Great-grandad to kitten: the family skill"
+     },
+     {
+      "b": "street",
+      "o": "🐱 32 90 40; 🐭 70 90 34; ❤️ 50 42 20",
+      "s": "可是 小猫 跟 老鼠 感情 深厚 。",
+      "e": "But the kitten and the mouse are deeply fond of each other.",
+      "hint": "Kitten + mouse = deep feelings"
+     },
+     {
+      "b": "room",
+      "o": "🙀 34 90 46; 🐱 72 94 22; 🐭 88 94 18; ❤️ 80 60 10; 💥 58 34 18",
+      "s": "这 种 现象 让 爷爷 很 头疼 。",
+      "e": "This phenomenon gives Grandpa a headache.",
+      "hint": "A strange phenomenon. Grandpa is not pleased"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "You can't fly to 中华",
+     "b": [
+      "中国 is the country: you visit it, live in it, come from it. 中华 is the civilisation, and it wears formal clothes. You meet it in fixed company: 中华文化, 中华民族, 中华美食.",
+      "It appears in the full name 中华人民共和国, and on many restaurant signs. But nobody has ever bought a plane ticket to 中华."
+     ],
+     "ex": [
+      {
+       "s": "她 对 中华 文化 很 感兴趣 。",
+       "e": "She's very interested in Chinese culture.",
+       "ok": true
+      },
+      {
+       "s": "我 下 个 月 去 中华 旅游 。",
+       "e": "No: the country you travel to is 中国.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Which word goes with 民族?",
+      "o": [
+       "中国人",
+       "中华",
+       "中文"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "Precious time, precious pandas",
+     "b": [
+      "宝贵 is mostly for things you can't put in a box: time, life, experience. 珍贵 is for rare things you'd hate to drop: old photos, gifts, museum pieces, and pandas.",
+      "Learn this polite sentence for work: 谢谢您的宝贵意见. It thanks someone for their valuable comments, including the ones you're going to ignore."
+     ],
+     "ex": [
+      {
+       "s": "谢谢 您 的 宝贵 意见 。",
+       "e": "Thank you for your valuable comments.",
+       "ok": true
+      },
+      {
+       "s": "大熊猫 是 非常 珍贵 的 动物 。",
+       "e": "The giant panda is a very precious animal.",
+       "ok": true
+      }
+     ],
+     "q": {
+      "q": "“Valuable experience” from an old craftsman is…",
+      "o": [
+       "宝贵的经验",
+       "古老的经验",
+       "深厚的经验"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "Careful: 你太现实了 isn't praise",
+     "b": [
+      "In English, being realistic is sensible. In Chinese, 他很现实 often means that he looks at your salary before he looks at you. It's a favourite complaint about dates, and about friends who disappear when the money does.",
+      "For sensible plans, 现实 is fine: 这个计划不太现实 means it won't work. And a picture that looks real isn't 现实. It's 很像真的."
+     ],
+     "ex": [
+      {
+       "s": "他 太 现实 了 ， 只 跟 有 钱 人 交 朋友 。",
+       "e": "He's so calculating. He only makes friends with rich people.",
+       "ok": true
+      },
+      {
+       "s": "这 个 计划 不 太 现实 。",
+       "e": "This plan isn't very realistic.",
+       "ok": true
+      },
+      {
+       "s": "你 画 的 苹果 真 现实 ！",
+       "e": "No: a lifelike picture is 像真的一样.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Your friend says her date was 太现实了. What was the problem?",
+      "o": [
+       "He was too shy",
+       "He talked about his dreams",
+       "He only cared about money"
+      ],
+      "a": 2
+     }
+    }
+   ],
+   "story": {
+    "en": "Forty years late",
+    "zh": "迟到四十年",
+    "b": "teahouse",
+    "o": "🏮 16 34 20; 👵 32 90 34; 👴🏻 70 90 34; 🫖 51 95 18; 📜 88 94 16",
+    "p": [
+     {
+      "s": "没 想到 ， 姥姥 是 在 笑 ： “ 你 的 书法 还是 那么 讲究 ， 可惜 啊 ， 你 真 不 是 诗人 ！ ”",
+      "e": "But Grandma was laughing. “Your calligraphy is as fine as ever. What a pity you're really no poet!”"
+     },
+     {
+      "s": "大家 都 笑 了 。 周明 也 笑 了 ， 笑 着 笑 着 又 擦 了 擦 眼睛 ： “ 年代 久远 ， 我 早 忘 了 写 得 这么 差 。 ”",
+      "e": "Everyone laughed. Zhou Ming laughed too, and then wiped his eyes. “It was so long ago, I'd forgotten how bad it was.”"
+     },
+     {
+      "s": "四十 年 没 见 ， 两 位 老人 的 感情 还是 那么 深厚 。",
+      "e": "After forty years apart, the old pair's feelings for each other were as deep as ever."
+     },
+     {
+      "s": "马克 小声 问 ： “ 周 爷爷 ， 您 的 诗 能 写进 我 的 论文 吗 ？ 以后 印刷 出来 ， 影响 一定 很 深远 ！ ”",
+      "e": "Mark asked quietly, “Grandpa Zhou, may I put your poem in my thesis? Once it's printed, it's bound to have a profound influence!”"
+     },
+     {
+      "s": "“ 可以 ， 不过 现实 没有 诗 里 那么 美 ， ” 周明 说 ， “ 我们 浪费 了 最 宝贵 的 时间 。 ”",
+      "e": "“You may, but reality was not as beautiful as the poem,” said Zhou Ming. “We wasted the most precious thing we had: time.”"
+     },
+     {
+      "s": "没有 人 说话 。 王大爷 把 热 好 的 鱼 放 到 桌子 上 ： “ 哲学 我 不 懂 ， 我 只 知道 ， 这 条 鱼 又 要 凉 了 。 ”",
+      "e": "Nobody spoke. Grandpa Wang put the reheated fish on the table. “I don't understand philosophy. All I know is that this fish is about to go cold again.”"
+     },
+     {
+      "s": "周明 坐 到 那 把 空 椅子 上 ， 拿 起 了 那 双 筷子 。",
+      "e": "Zhou Ming sat down on the empty chair and picked up the chopsticks."
+     },
+     {
+      "s": "姥姥 给 他 倒 了 一 杯 热 茶 ： “ 那 就 别 再 浪费 了 。 ”",
+      "e": "Grandma poured him a cup of hot tea. “Then let's not waste any more.”"
+     },
+     {
+      "s": "“ 茶馆 要 一 代 一 代 传 下去 ， 你 也 得 帮忙 。 ”",
+      "e": "“The teahouse has to be passed down from generation to generation, and you've got to help.”"
+     }
+    ],
+    "qs": [
+     {
+      "q": "姥姥觉得周明的诗写得怎么样？",
+      "o": [
+       "不太好",
+       "非常伟大",
+       "看不懂"
+      ],
+      "a": 0
+     },
+     {
+      "q": "王大爷担心什么？",
+      "o": [
+       "茶不够喝",
+       "鱼又要凉了",
+       "论文写不完"
+      ],
+      "a": 1
+     },
+     {
+      "q": "姥姥希望周明做什么？",
+      "o": [
+       "再写一首诗",
+       "回去休息",
+       "帮忙把茶馆传下去"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  }
+ ]
+}

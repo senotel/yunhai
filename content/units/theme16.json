@@ -1,0 +1,1382 @@
+{
+ "theme": 16,
+ "units": [
+  {
+   "id": "1a",
+   "en": "To Speak or Not",
+   "zh": "讲还是不讲",
+   "icon": "🎤",
+   "lead": {
+    "en": "You have agreed to give a speech on Friday. You don't have a topic, or an opinion, or any idea why you said yes.",
+    "b": "stage",
+    "o": "🎤 28 80 32; 😰 62 90 44; 📄 88 94 18 12"
+   },
+   "pics": [
+    [
+     {
+      "b": "room",
+      "o": "🐱 18 88 30; 😼 82 88 30; 🐟 50 82 28; 😺 50 98 24",
+      "s": "小猫 们 围绕 一 条 鱼 开会 。",
+      "e": "The kittens are holding a meeting around a fish.",
+      "hint": "A cat meeting, all about one fish"
+     },
+     {
+      "b": "room",
+      "o": "😼 28 90 40; 😾 74 90 40; 💬 50 34 18; 🐟 50 98 16",
+      "s": "每 只 猫 的 观点 都 很 明确 。",
+      "e": "Every cat's view is very clear.",
+      "hint": "The cats' opinions: \"Mine!\" Quite clear"
+     },
+     {
+      "b": "room",
+      "o": "😾 14 92 22; 😾 88 92 22; 🐟 48 90 44; 💭 72 42 22; 🚪 72 35 9",
+      "s": "鱼 正在 思考 如何 离开 。",
+      "e": "The fish is pondering how to leave.",
+      "hint": "Meanwhile, the fish has something to work out"
+     }
+    ],
+    [
+     {
+      "b": "mountain",
+      "o": "✈️ 28 56 44; 🐔 72 80 34 14",
+      "s": "小鸡 敢于 从 飞机 上 跳 下去 。",
+      "e": "The chicken dares to jump out of a plane.",
+      "hint": "One brave chicken leaves the plane"
+     },
+     {
+      "b": "mountain",
+      "o": "☁️ 16 40 24; 🐔 48 84 46; 💪 82 82 22; 🪶 84 42 18 20; 🪶 16 82 16 -20",
+      "s": "它 有 把握 自己 能 飞 起来 。",
+      "e": "It is confident that it can fly.",
+      "hint": "How sure is it? It's a bird!"
+     },
+     {
+      "b": "mountain",
+      "o": "☁️ 84 36 24; ☂️ 50 50 40; 🐔 50 86 32",
+      "s": "万一 失败 了 ， 还 有 雨伞 。",
+      "e": "If by any chance it fails, there's still the umbrella.",
+      "hint": "Plan B, just in case"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "万一: the word for worriers",
+     "b": [
+      "万一 is literally “one in ten thousand”. It introduces something unlikely that you'd rather avoid: rain, a lost passport, forgetting your speech. Grandmothers use it a lot, usually while putting a coat on you.",
+      "It doesn't suit cheerful, normal plans. For those, 如果 is enough. On its own, 万一呢？ means “but what if?”, and it can win an argument with two seconds' effort."
+     ],
+     "ex": [
+      {
+       "s": "带 上 雨伞 吧 ， 万一 下雨 呢 ？",
+       "e": "Take an umbrella. What if it rains?",
+       "ok": true
+      },
+      {
+       "s": "万一 你 喜欢 喝 茶 ， 我 给 你 倒 一 杯 。",
+       "e": "No: liking tea isn't a disaster. Use 如果.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Which sentence suits 万一 best?",
+      "o": [
+       "……周末到了，我们去玩儿。",
+       "……护照丢了，怎么办？",
+       "……你饿了，就吃吧。"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "反正 is not your “anyway”",
+     "b": [
+      "反正 means “whatever happens, this stays true”: 不用着急，反正还早. It's relaxed and friendly when you comfort someone. With 我不去 after it, it's the sound of a door closing.",
+      "But English “anyway” also changes the subject, and 反正 can't. For “Anyway, how's your mum?”, use 对了."
+     ],
+     "ex": [
+      {
+       "s": "不用 着急 ， 反正 还 早 。",
+       "e": "No need to hurry. It's still early anyway.",
+       "ok": true
+      },
+      {
+       "s": "你 说 什么 都 没用 ， 反正 我 不 去 。",
+       "e": "Say what you like, I'm still not going.",
+       "ok": true
+      },
+      {
+       "s": "反正 ， 你 妈妈 身体 好 吗 ？",
+       "e": "No: to change the subject, say 对了.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "How do you start a new topic in a chat?",
+      "o": [
+       "反正……",
+       "毕竟……",
+       "对了……"
+      ],
+      "a": 2
+     }
+    },
+    {
+     "t": "Three ways to say maybe",
+     "b": [
+      "或许 is thoughtful and a little bookish. It likes novels and speeches. 说不定 is chatty, and often hopeful: 说不定他已经到了. 可能 works everywhere.",
+      "Of the three, only 可能 takes 很. You can say 很可能, but “very 说不定” doesn't exist, however sure you are that you're not sure."
+     ],
+     "ex": [
+      {
+       "s": "说不定 他 已经 到 了 。",
+       "e": "Maybe he's already there, you never know.",
+       "ok": true
+      },
+      {
+       "s": "他 很 可能 不 来 了 。",
+       "e": "He very probably isn't coming.",
+       "ok": true
+      },
+      {
+       "s": "他 很 说不定 不 来 了 。",
+       "e": "No: only 可能 can follow 很.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Which one belongs after 很?",
+      "o": [
+       "可能",
+       "或许",
+       "说不定"
+      ],
+      "a": 0
+     }
+    }
+   ],
+   "story": {
+    "en": "Eight hundred people",
+    "zh": "八百个人",
+    "b": "teahouse",
+    "o": "✉️ 20 52 24 -10; 😰 48 90 40; 🎤 78 92 26 14",
+    "p": [
+     {
+      "s": "春节 以后 ， 茶馆 收到 一 封 邮件 。 陈浩 读 完 ， 又 读 了 一 遍 ， 然后 大声 喊 ： “ 晓雨 ！ 青年 创业 大赛 请 你 去 演讲 ！ ”",
+      "e": "After the Spring Festival, the teahouse received an email. Chen Hao read it, read it again, then shouted, “Xiaoyu! The Young Entrepreneurs' Competition wants you to give a speech!”"
+     },
+     {
+      "s": "“ 演讲 ？ ” 王大爷 放下 茶杯 ， “ 有 饭 吃 吗 ？ ”",
+      "e": "“A speech?” Grandpa Wang put down his cup. “Is there food?”"
+     },
+     {
+      "s": "晓雨 看 了 看 邮件 ， 脸 都 白 了 ： “ 台下 有 八百 人 ， 我 一点儿 把握 都 没有 。 万一 忘 了 词 怎么办 ？ ”",
+      "e": "Xiaoyu looked at the email and turned pale. “There'll be eight hundred people. I'm not at all sure I can do it. What if I forget my words?”"
+     },
+     {
+      "s": "“ 你 天天 跟 客人 聊天儿 ， 怕 什么 ？ 要不 我 替 你 去 ， 反正 我 不 怕 。 ” 王大爷 说 。",
+      "e": "“You chat to customers every day, what are you scared of? How about I go instead? I'm not afraid, anyway,” said Grandpa Wang."
+     },
+     {
+      "s": "“ 风险 太 大 了 ！ ” 陈浩 和 马克 一起 说 。 王大爷 讲 一 个 故事 ， 至少 要 三 个 小时 。",
+      "e": "“Far too risky!” said Chen Hao and Mark together. A single story from Grandpa Wang took at least three hours."
+     },
+     {
+      "s": "晓雨 没有 笑 ： “ 而且 我们 只是 一 家 小 茶馆 ， 能 讲 什么 话题 呢 ？ ”",
+      "e": "Xiaoyu didn't smile. “Besides, we're only a small teahouse. What topic could I possibly talk about?”"
+     },
+     {
+      "s": "“ 这 个 问题 可以 从 三 个 角度 思考 …… ” 马克 刚 开口 ， 大家 都 看 着 他 ， 他 只好 继续 喝 茶 。",
+      "e": "“This question can be considered from three angles…” Mark began. Everyone looked at him, and he went back to his tea."
+     },
+     {
+      "s": "屋子 里 安静 了 。 姥姥 好像 没 听见 ， 继续 洗 杯子 。",
+      "e": "The room went quiet. Grandma went on washing cups as if she hadn't heard."
+     },
+     {
+      "s": "过 了 一会儿 ， 她 忽然 问 ： “ 晓雨 ， 你 刚 回来 的 时候 ， 有 把握 让 茶馆 活 下来 吗 ？ ”",
+      "e": "After a while, she suddenly asked, “Xiaoyu, when you first came back, were you sure you could keep the teahouse alive?”"
+     },
+     {
+      "s": "晓雨 张 了 张 嘴 ， 不 知道 如何 回答 。",
+      "e": "Xiaoyu opened her mouth, but did not know how to answer."
+     }
+    ],
+    "qs": [
+     {
+      "q": "晓雨担心什么？",
+      "o": [
+       "没有饭吃",
+       "找不到路",
+       "忘了词"
+      ],
+      "a": 2
+     },
+     {
+      "q": "大家为什么不让王大爷去演讲？",
+      "o": [
+       "他讲得太长",
+       "他不喜欢说话",
+       "他太忙了"
+      ],
+      "a": 0
+     },
+     {
+      "q": "姥姥问问题以前，在做什么？",
+      "o": [
+       "看邮件",
+       "洗杯子",
+       "听故事"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "1b",
+   "en": "Win Them Over",
+   "zh": "说服大家",
+   "icon": "📣",
+   "lead": {
+    "en": "You want Friday off. Your boss wants a good reason. You have prepared three, and only one of them involves your neighbour's parrot.",
+    "b": "office",
+    "o": "🧑‍💼 72 88 42; 😅 28 92 34; 🦜 30 42 22"
+   },
+   "pics": [
+    [
+     {
+      "b": "kitchen",
+      "o": "🐶 34 90 44; 🍰 74 80 30; ❌ 74 40 16",
+      "s": "小狗 否认 自己 吃 了 蛋糕 。",
+      "e": "The puppy denies having eaten the cake.",
+      "hint": "\"It wasn't me!\" says the cake suspect"
+     },
+     {
+      "b": "kitchen",
+      "o": "🐶 46 88 50; 🍓 60 64 10; 🍰 78 94 20; 🐾 16 92 16",
+      "s": "可是 它 的 理由 不 充分 。",
+      "e": "But its reasons are not good enough.",
+      "hint": "Cream on its nose: a weak case"
+     },
+     {
+      "b": "kitchen",
+      "o": "🐶 38 90 48; 🍽️ 76 92 28; ❤️ 76 46 18",
+      "s": "它 只好 承认 蛋糕 很 好吃 。",
+      "e": "It has no choice but to admit the cake was delicious.",
+      "hint": "A confession, with a food review"
+     }
+    ],
+    [
+     {
+      "b": "park",
+      "o": "🐢 74 88 34; 🐰 24 92 32; 💨 50 86 14",
+      "s": "乌龟 居然 跑 得 比 兔子 快 ！",
+      "e": "The tortoise actually runs faster than the hare!",
+      "hint": "Unbelievable! The tortoise is winning"
+     },
+     {
+      "b": "park",
+      "o": "🐰 46 92 52; 💢 74 38 18; 💦 18 44 14",
+      "s": "兔子 气 得 一直 摇 头 。",
+      "e": "The hare is so angry that it keeps shaking its head.",
+      "hint": "The hare can't stop saying no"
+     },
+     {
+      "b": "park",
+      "o": "🚀 60 60 36; 🐢 58 88 48; 🐰 14 94 20; 🔥 20 58 18 -100",
+      "s": "它 背 上 的 火箭 简直 太 快 了 ！",
+      "e": "The rocket on its back is simply too fast!",
+      "hint": "The tortoise's secret: simply too fast"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "居然 can ruin a compliment",
+     "b": [
+      "果然 is the word of people who knew it all along. 居然 is the word of people who never saw it coming. Same event, different eyebrows.",
+      "That makes 居然 risky in praise. 你居然会做饭！ tells your friend you had been expecting smoke. To be safe, drop 居然 and add 真: 你做饭真好吃."
+     ],
+     "ex": [
+      {
+       "s": "天气预报 说 会 下雨 ， 果然 下 了 。",
+       "e": "The forecast said rain, and sure enough it rained.",
+       "ok": true
+      },
+      {
+       "s": "他 居然 忘 了 自己 的 生日 。",
+       "e": "He actually forgot his own birthday.",
+       "ok": true
+      },
+      {
+       "s": "我 早 就 知道 他 会 迟到 ， 他 居然 迟到 了 。",
+       "e": "No: if you knew it, use 果然.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "The clever student got 100 again, as usual. You say:",
+      "o": [
+       "他居然考了一百分。",
+       "他果然考了一百分。",
+       "他反而考了一百分。"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "说服 only counts if you win",
+     "b": [
+      "说服 is not the talking, it's the victory. If you say 我说服了他, he has already changed his mind and is putting his shoes on. The talking part is 劝.",
+      "So you can 劝 someone all evening and still not 说服 them. Anyone with a teenager knows the feeling."
+     ],
+     "ex": [
+      {
+       "s": "我 劝 了 他 半天 ， 可是 没 说服 他 。",
+       "e": "I tried to talk him round for ages, but didn't manage it.",
+       "ok": true
+      },
+      {
+       "s": "我 说服 了 他 ， 可是 他 还是 不 同意 。",
+       "e": "No: if he doesn't agree, you haven't 说服 him.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "“我说服了妈妈。” What do we know?",
+      "o": [
+       "妈妈同意了",
+       "妈妈生气了",
+       "妈妈还在想"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "Your boss doesn't 赞成 your holiday",
+     "b": [
+      "赞成 is for ideas, plans and votes: you think it's right, and you stand behind it. 同意 can also mean giving permission, so holidays, school trips and marriage proposals need 同意.",
+      "In a meeting, 我不赞成 is clear but rather strong. Many people begin with 我有一点儿不同的想法, and everyone understands perfectly."
+     ],
+     "ex": [
+      {
+       "s": "我 赞成 你 的 想法 。",
+       "e": "I'm in favour of your idea.",
+       "ok": true
+      },
+      {
+       "s": "经理 同意 我 请假 了 。",
+       "e": "The manager agreed to my taking leave.",
+       "ok": true
+      },
+      {
+       "s": "医生 赞成 我 出院 了 。",
+       "e": "No: this is permission, so 同意.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "They asked “Will you marry me?” and the answer was yes. Which word?",
+      "o": [
+       "赞成了",
+       "承认了",
+       "同意了"
+      ],
+      "a": 2
+     }
+    }
+   ],
+   "story": {
+    "en": "A good reason",
+    "zh": "你的理由",
+    "b": "teahouse",
+    "o": "👵 28 90 36; 🍵 52 94 16; 😊 74 88 34; 💻 90 95 18",
+    "p": [
+     {
+      "s": "“ 没有 。 ” 晓雨 摇 了 摇 头 ， “ 我 承认 ， 那 时候 我 怕 得 不得了 。 现在 也 一样 。 ”",
+      "e": "“No.” Xiaoyu shook her head. “I admit I was terrified then. And I still am.”"
+     },
+     {
+      "s": "“ 那 你 为什么 留下 ？ ” 姥姥 擦 着 杯子 ， 似乎 一点儿 也 不 着急 。",
+      "e": "“Then why did you stay?” Grandma was drying a cup, apparently in no hurry at all."
+     },
+     {
+      "s": "晓雨 想起 了 刚 回来 的 那些 日子 ： 一 天 只有 三 个 客人 ， 其中 一 个 还 是 来 问路 的 。",
+      "e": "Xiaoyu thought back to those first days. There were only three customers a day, and one of those had come in to ask the way."
+     },
+     {
+      "s": "“ 因为 我 觉得 有 意义 。 ” 她 慢慢 地 说 ， “ 哪怕 失败 ， 我 也 想 试试 。 ”",
+      "e": "“Because I felt it meant something,” she said slowly. “Even if I failed, I wanted to try.”"
+     },
+     {
+      "s": "“ 你 看 ， ” 姥姥 笑 了 ， “ 这 不 就 是 你 的 理由 吗 ？ ”",
+      "e": "“You see?” Grandma smiled. “Isn't that your reason right there?”"
+     },
+     {
+      "s": "“ 的确 ！ ” 陈浩 马上 说 ， “ 这 个 理由 太 充分 了 。 我 赞成 她 去 ！ ”",
+      "e": "“It is indeed!” said Chen Hao at once. “You couldn't ask for a better one. I say she should go!”"
+     },
+     {
+      "s": "“ 我 也 赞成 ， ” 王大爷 说 ， “ 不过 ， 到底 有 没有 饭 吃 ？ ”",
+      "e": "“Me too,” said Grandpa Wang. “But is there food or not?”"
+     },
+     {
+      "s": "晓雨 忍不住 笑 了 。 姥姥 只 问 了 两 个 问题 ， 居然 比 别人 讲 半天 都 有用 。",
+      "e": "Xiaoyu couldn't help laughing. Grandma had only asked two questions, yet they had done more good than hours of talking from anyone else."
+     },
+     {
+      "s": "她 重新 打开 电脑 ： “ 好 吧 ， 您 说服 我 了 。 反正 最 坏 也 就 是 忘 词 ， 说不定 大家 还 会 笑 呢 。 ”",
+      "e": "She switched the computer back on. “All right, you've convinced me. The worst that can happen is that I forget my words, and maybe people will even laugh.”"
+     }
+    ],
+    "qs": [
+     {
+      "q": "晓雨刚回来的时候，茶馆怎么样？",
+      "o": [
+       "客人很少",
+       "非常热闹",
+       "已经关门了"
+      ],
+      "a": 0
+     },
+     {
+      "q": "晓雨当时为什么留下？",
+      "o": [
+       "她找不到工作",
+       "姥姥不让她走",
+       "她觉得有意义"
+      ],
+      "a": 2
+     },
+     {
+      "q": "最后晓雨决定怎么做？",
+      "o": [
+       "让陈浩去",
+       "去演讲",
+       "不回邮件"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "2a",
+   "en": "Show Your Evidence",
+   "zh": "你有依据吗",
+   "icon": "🔍",
+   "lead": {
+    "en": "Your flatmate says that you finished the milk. You have a chart, two witnesses and a very strong theory about the cat.",
+    "b": "kitchen",
+    "o": "📊 20 52 30; 🧐 40 90 38; 🥛 66 94 18; 🐱 86 92 26"
+   },
+   "pics": [
+    [
+     {
+      "b": "kitchen",
+      "o": "🐻 36 90 46; 🍰 74 72 26; 🍩 72 94 22; 💡 14 36 14",
+      "s": "小熊 的 理论 是 蛋糕 能 减肥 。",
+      "e": "The bear's theory is that cake makes you slim.",
+      "hint": "The bear's big idea about cake and weight"
+     },
+     {
+      "b": "school",
+      "o": "🦉 34 88 46; 📊 76 70 34; 🍰 76 94 18",
+      "s": "这 个 结论 没有 科学 依据 。",
+      "e": "There is no scientific basis for this conclusion.",
+      "hint": "Dr Owl checks: is there any proof?"
+     },
+     {
+      "b": "room",
+      "o": "🐻 46 98 62; 👖 88 94 20; 🍰 10 94 16",
+      "s": "它 的 肚子 跟 理论 不符 。",
+      "e": "Its belly doesn't match the theory.",
+      "hint": "Its belly and the theory don't agree"
+     }
+    ],
+    [
+     {
+      "b": "street",
+      "o": "👩‍🦱 28 90 42; 🐩 72 90 44",
+      "s": "妈妈 跟 小狗 的 头发 很 相似 。",
+      "e": "Mum's hair and the dog's are very alike.",
+      "hint": "Mum and dog: spot the difference"
+     },
+     {
+      "b": "shop",
+      "o": "💈 50 72 26; 👩‍🦱 20 92 32; 🐩 80 92 34; ✂️ 50 94 14",
+      "s": "原来 她们 去 同一 家 理发店 。",
+      "e": "It turns out they go to the same hairdresser's.",
+      "hint": "Aha! One shop for both of them"
+     },
+     {
+      "b": "park",
+      "o": "👩‍🦱 18 90 32; 🐩 46 92 32; 👨‍🦲 80 90 38; ✨ 92 36 12",
+      "s": "只有 爸爸 跟 她们 明显 不同 。",
+      "e": "Only Dad is clearly different from them.",
+      "hint": "The odd one out in this family"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "You look like your dad: 像, not 相似",
+     "b": [
+      "For faces, everyday Chinese says 像: 你长得很像你爸爸. 相似 is cooler and more scientific. It compares two things with 跟 or 和, and it can't take an object.",
+      "类似 can go straight in front of a noun: 类似的问题, “a similar problem”. Useful, because it lets you complain about something without naming it."
+     ],
+     "ex": [
+      {
+       "s": "你 长 得 很 像 你 爸爸 。",
+       "e": "You look just like your dad.",
+       "ok": true
+      },
+      {
+       "s": "我 也 遇到 过 类似 的 问题 。",
+       "e": "I've had a similar problem too.",
+       "ok": true
+      },
+      {
+       "s": "你 很 相似 你 爸爸 。",
+       "e": "No: 相似 takes no object. Use 像.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Which one is right?",
+      "o": [
+       "这两个故事很相似。",
+       "这个故事相似那个故事。",
+       "这个故事很相似那个。"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "客观地说: here comes the bad news",
+     "b": [
+      "主观 is nearly always criticism: 你太主观了 means you are going by your feelings, not the facts. 客观 is praise. People open with 客观地说 when they are about to be honest about your cooking.",
+      "For “just my personal view”, say 个人看法. It is modest, polite, and leaves you a way out."
+     ],
+     "ex": [
+      {
+       "s": "客观 地 说 ， 他 的 歌 唱 得 一般 。",
+       "e": "Objectively speaking, his singing is so-so.",
+       "ok": true
+      },
+      {
+       "s": "这 只是 我 的 个人 看法 。",
+       "e": "This is only my personal opinion.",
+       "ok": true
+      },
+      {
+       "s": "我 爱 你 ， 这 是 客观 的 想法 。",
+       "e": "No: a feeling isn't 客观.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "“你太主观了。” How should you feel?",
+      "o": [
+       "Praised",
+       "Criticised",
+       "Invited to dinner"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "较: 比较 in a business suit",
+     "b": [
+      "In reports and news you'll see 较高, 较大, 较多. It's 比较 with a haircut, and it likes short, one-syllable partners.",
+      "In conversation it sounds like a weather report. Tell a friend 我今天较累 and they may wait for tomorrow's forecast. With friends, say 比较累 or 有点儿累."
+     ],
+     "ex": [
+      {
+       "s": "北方 冬天 气温 较 低 。",
+       "e": "Winter temperatures in the north are relatively low.",
+       "ok": true
+      },
+      {
+       "s": "我 今天 比较 累 ， 先 睡 了 。",
+       "e": "I'm rather tired today, I'm off to bed.",
+       "ok": true
+      },
+      {
+       "s": "妈 ， 你 做 的 汤 较 好喝 。",
+       "e": "No: too stiff for the dinner table, and not much of a compliment.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Where does 较 feel most at home?",
+      "o": [
+       "在跟朋友的短信里",
+       "在吵架的时候",
+       "在公司的报告里"
+      ],
+      "a": 2
+     }
+    }
+   ],
+   "story": {
+    "en": "Not a word of applause",
+    "zh": "谁没有鼓掌",
+    "b": "teahouse",
+    "o": "😤 28 90 40; 📄 52 94 16 -10; 👏 86 48 18; 🤨 76 90 34",
+    "p": [
+     {
+      "s": "离 比赛 只有 十 天 了 ， 晓雨 第一 次 在 大家 面前 练习 。 王大爷 坐 在 最 前面 ， 还 带 了 吃 的 ， 像 看 电影 一样 。",
+      "e": "With only ten days to go, Xiaoyu practised in front of everyone for the first time. Grandpa Wang sat right at the front with snacks, as if he were at the cinema."
+     },
+     {
+      "s": "她 讲 了 十 分钟 ， 概括 起来 只有 一 个 结论 ： 老 店 比 新 店 好 。",
+      "e": "She talked for ten minutes. In a nutshell, she had just one conclusion: old shops are better than new ones."
+     },
+     {
+      "s": "“ 好 ！ ” 王大爷 第一 个 鼓掌 ， “ 跟 我 的 意见 完全 一致 ！ ”",
+      "e": "“Bravo!” Grandpa Wang was the first to clap. “That's exactly what I think!”"
+     },
+     {
+      "s": "陈浩 却 没有 鼓掌 。 “ 太 主观 了 ， ” 他 说 ， “ 你 的 依据 是 什么 ？ ”",
+      "e": "But Chen Hao didn't clap. “It's too subjective,” he said. “What's your evidence?”"
+     },
+     {
+      "s": "“ 客人 都 这么 说 啊 ！ ” “ 那 是 我们 的 客人 ， 他们 当然 这么 说 。 这 不 客观 。 ”",
+      "e": "“That's what all the customers say!” “They're our customers. Of course they say that. It isn't objective.”"
+     },
+     {
+      "s": "“ 你 问 过 新 店 的 客人 吗 ？ 你 对比 过 数字 吗 ？ ”",
+      "e": "“Did you ask any customers of the new shops? Did you compare any figures?”"
+     },
+     {
+      "s": "马克 小声 说 ： “ 我 的 教授 也 说 过 类似 的 话 。 那 天 晚上 ， 我 吃 了 三 碗 面 。 ”",
+      "e": "Mark said quietly, “My professor once said something similar. That night I ate three bowls of noodles.”"
+     },
+     {
+      "s": "没有 人 笑 。 王大爷 看看 晓雨 ， 又 看看 陈浩 ， 连 东西 都 忘 了 吃 。",
+      "e": "Nobody laughed. Grandpa Wang looked at Xiaoyu, then at Chen Hao, and quite forgot to eat."
+     },
+     {
+      "s": "晓雨 的 脸 明显 红 了 。 她 放下 手 里 的 纸 ， 看 着 陈浩 ： “ 你 到底 是 什么 意思 ？ ”",
+      "e": "Xiaoyu's face had clearly gone red. She put down her notes and looked at Chen Hao. “What exactly are you trying to say?”"
+     }
+    ],
+    "qs": [
+     {
+      "q": "晓雨的结论是什么？",
+      "o": [
+       "新店更便宜",
+       "老店比新店好",
+       "客人越来越少"
+      ],
+      "a": 1
+     },
+     {
+      "q": "陈浩为什么不满意？",
+      "o": [
+       "晓雨讲得太快",
+       "晓雨忘了词",
+       "晓雨没有客观的依据"
+      ],
+      "a": 2
+     },
+     {
+      "q": "马克听了教授的话以后做了什么？",
+      "o": [
+       "吃了三碗面",
+       "回了加拿大",
+       "哭了一晚上"
+      ],
+      "a": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "2b",
+   "en": "Change of Heart",
+   "zh": "改变主意",
+   "icon": "💡",
+   "lead": {
+    "en": "Your father has just found out what your job really is: you film cats for the internet. He has put his chopsticks down. He would like a word.",
+    "b": "room",
+    "o": "👨 26 88 40; 🥢 48 95 16; 📱 70 86 30; 😹 70 74 16; 😬 90 94 20"
+   },
+   "pics": [
+    [
+     {
+      "b": "room",
+      "o": "📦 46 90 50; 🐱 46 62 32; ✨ 82 34 14",
+      "s": "小猫 把 这个 箱子 当作 家 。",
+      "e": "The kitten treats this box as its home.",
+      "hint": "What the box is to the kitten"
+     },
+     {
+      "b": "room",
+      "o": "🛏️ 66 78 54; 🎀 66 40 12; 😼 24 92 34",
+      "s": "它 根本 不 想 睡 新 床 。",
+      "e": "It doesn't want to sleep in the new bed at all.",
+      "hint": "New bed? Not interested. At all"
+     },
+     {
+      "b": "room",
+      "o": "🛏️ 74 66 34; 😹 74 50 20; 📦 34 94 46; 😌 34 66 28",
+      "s": "主人 只好 彻底 改变 观念 。",
+      "e": "Its owner had no choice but to change his ideas completely.",
+      "hint": "Who's in the box now? Total rethink"
+     }
+    ],
+    [
+     {
+      "b": "park",
+      "o": "⛄ 42 92 50; ☀️ 82 38 28; 💦 62 50 14",
+      "s": "这 种 天气 对 雪人 不利 。",
+      "e": "This kind of weather is bad for snowmen.",
+      "hint": "Sunny days are not good for him"
+     },
+     {
+      "b": "park",
+      "o": "☀️ 66 74 58; ⛄ 20 92 32; 💧 36 94 10",
+      "s": "问题 在于 太阳 离 它 太 近 。",
+      "e": "The problem is that the sun is too close to it.",
+      "hint": "The problem? The sun is too close"
+     },
+     {
+      "b": "kitchen",
+      "o": "🧊 24 92 32; ⛄ 54 90 42; 🧊 84 92 30; 🍦 86 97 16",
+      "s": "这 意味着 它 得 住 在 冰箱 里 。",
+      "e": "This means it has to live in the fridge.",
+      "hint": "So what does that mean? New address"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "当: dāng or dàng?",
+     "b": [
+      "One character, two tones. With dāng you do the job: 当老师, 当经理. With dàng you only treat something as something: 我把他当弟弟. 当作 is always dàngzuò.",
+      "The favourite dàng is 当真, “to take seriously”. 我开玩笑的，别当真 saves many friendships. So: becoming a doctor is dāng, and being mistaken for one is dàng."
+     ],
+     "ex": [
+      {
+       "s": "他 想 当 医生 。",
+       "e": "He wants to be a doctor. (dāng)",
+       "ok": true
+      },
+      {
+       "s": "我 开 玩笑 的 ， 你 别 当真 。",
+       "e": "I was joking, don't take it seriously. (dàng)",
+       "ok": true
+      },
+      {
+       "s": "她 大学 毕业 以后 当作 老师 。",
+       "e": "No: for a real job it's 当老师.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "In which sentence is 当 read dàng?",
+      "o": [
+       "我爸爸当过司机。",
+       "她把小狗当孩子。",
+       "谁来当班长？"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "根本: “not at all”, with feeling",
+     "b": [
+      "根本不 is much hotter than 不. 我根本不认识他 sounds as if somebody has just accused you of something. With your boss, 其实不是这样 will keep the room cooler.",
+      "As “at all”, 根本 needs a negative after it, usually 不, 没 or 没有. For “I really like it”, go back to 真的 or 特别."
+     ],
+     "ex": [
+      {
+       "s": "我 根本 不 认识 他 ！",
+       "e": "I don't know him at all!",
+       "ok": true
+      },
+      {
+       "s": "你 根本 没 听 我 说话 。",
+       "e": "You weren't listening to me at all.",
+       "ok": true
+      },
+      {
+       "s": "我 根本 喜欢 这 家 茶馆 。",
+       "e": "No: “at all” needs a negative. Say 特别喜欢.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Complete it: 这件事他根本____。",
+      "o": [
+       "不知道",
+       "知道",
+       "很清楚"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "从而: for people with a plan",
+     "b": [
+      "从而 joins an action to the result it brings about: do this, thereby achieve that. It sits at the start of the second half, and it wears a tie: reports, essays, speeches.",
+      "Catching a cold and missing work isn't a strategy, so it's only 所以. Keep 从而 for things you can put on a slide."
+     ],
+     "ex": [
+      {
+       "s": "我们 改变 了 方法 ， 从而 解决 了 问题 。",
+       "e": "We changed our method and thereby solved the problem.",
+       "ok": true
+      },
+      {
+       "s": "我 感冒 了 ， 从而 没 去 上班 。",
+       "e": "No: that's an ordinary “so”. Use 所以.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "“I was hungry, so I ate your cake.” Which word fits “so”?",
+      "o": [
+       "从而",
+       "在于",
+       "所以"
+      ],
+      "a": 2
+     }
+    }
+   ],
+   "story": {
+    "en": "Midnight message",
+    "zh": "半夜的短信",
+    "b": "night",
+    "o": "👧 34 90 40; 📱 62 88 18 14; 💡 34 30 16; 🕛 84 40 20",
+    "p": [
+     {
+      "s": "“ 你 是 在 否定 我 吗 ？ ” 晓雨 问 。 “ 跟 你 无关 ， ” 陈浩 说 ， “ 是 逻辑 有 问题 。 ”",
+      "e": "“Are you saying I'm no good?” asked Xiaoyu. “It's nothing to do with you,” said Chen Hao. “It's the logic that's the problem.”"
+     },
+     {
+      "s": "晚上 ， 赵总 来 喝 茶 ， 听说 了 这 件 事 。 他 想 了 想 说 ： “ 我 以前 一直 把 老 房子 看作 麻烦 。 你 知道 我 的 观念 为什么 变 了 吗 ？ ”",
+      "e": "That evening Mr Zhao came for tea and heard what had happened. He thought for a moment. “I always used to see old houses as a nuisance. Do you know why I changed my mind?”"
+     },
+     {
+      "s": "“ 因为 历史 ？ ” “ 不 是 。 那 天 我 看见 王大爷 在 教 马克 做饭 ， 孩子 们 在 旁边 写字 ， 大家 像 一家人 一样 。 ”",
+      "e": "“Because of the history?” “No. That day I saw Grandpa Wang teaching Mark to cook, with the children writing beside them. You were all like one family.”"
+     },
+     {
+      "s": "他 喝 了 一 口 茶 ， 又 说 ： “ 当然 ， 马克 做 的 菜 ， 我 根本 不 敢 吃 。 ”",
+      "e": "He took a sip of tea and added, “Mind you, I didn't dare touch Mark's cooking.”"
+     },
+     {
+      "s": "晓雨 一下子 明白 了 ： 茶馆 的 意义 不 在于 新 还是 老 ， 而 在于 人 ！",
+      "e": "Suddenly Xiaoyu understood. What gave the teahouse its meaning was not whether it was new or old, but its people!"
+     },
+     {
+      "s": "她 跑 上楼 ， 连 茶杯 都 忘 了 放下 ， 把 演讲 彻底 改 了 一 遍 。",
+      "e": "She ran upstairs, forgetting even to put down her teacup, and rewrote the speech from top to bottom."
+     },
+     {
+      "s": "她 还 对比 了 这 一 年 的 客人 数量 ， 变化 非常 明显 。 这 意味着 ， 很 多 人 已经 把 茶馆 当作 自己 的 家 了 。",
+      "e": "She also compared the year's customer numbers, and the change was very clear. It meant that many people had come to think of the teahouse as their own home."
+     },
+     {
+      "s": "半夜 十二 点 ， 她 给 陈浩 发 了 一 条 短信 ： “ 你 是 对 的 。 明天 再 听 一 次 ， 好 吗 ？ ”",
+      "e": "At midnight she sent Chen Hao a message: “You were right. Will you listen again tomorrow?”"
+     },
+     {
+      "s": "他 马上 回复 ： “ 我 一直 在 等 你 这 句 话 。 ”",
+      "e": "He replied at once: “I've been waiting for you to say that.”"
+     }
+    ],
+    "qs": [
+     {
+      "q": "赵总以前怎么看老房子？",
+      "o": [
+       "觉得很麻烦",
+       "觉得很珍贵",
+       "觉得很漂亮"
+      ],
+      "a": 0
+     },
+     {
+      "q": "晓雨明白了什么？",
+      "o": [
+       "老店一定比新店好",
+       "演讲越短越好",
+       "茶馆的意义在于人"
+      ],
+      "a": 2
+     },
+     {
+      "q": "半夜，晓雨做了什么？",
+      "o": [
+       "给赵总倒茶",
+       "给陈浩发短信",
+       "教马克做饭"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "3a",
+   "en": "Hard Beginnings",
+   "zh": "万事开头难",
+   "icon": "🌱",
+   "lead": {
+    "en": "You have moved to the mountains to grow tea. There is no road, no wifi and one very confident goat. Today is your first day.",
+    "b": "mountain",
+    "o": "🌱 18 90 22; 😅 48 90 38; 🐐 80 88 38"
+   },
+   "pics": [
+    [
+     {
+      "b": "park",
+      "o": "🐻 30 90 42; 🔨 54 72 22; 🪵 74 92 34; 📐 88 50 18",
+      "s": "小熊 动手 建 自己 的 房子 。",
+      "e": "The bear gets to work building its own house.",
+      "hint": "The bear's DIY project begins"
+     },
+     {
+      "b": "rain",
+      "o": "🌧️ 50 42 34; 🐻 50 96 42; 🪵 84 94 24",
+      "s": "没有 房子 的 日子 很 艰苦 。",
+      "e": "Life without a house is hard.",
+      "hint": "Wet and homeless: not an easy life"
+     },
+     {
+      "b": "park",
+      "o": "🏠 72 88 34; 🐻 32 94 58",
+      "s": "房子 太 小 ， 它 没法儿 进去 。",
+      "e": "The house is too small, so it can't get in.",
+      "hint": "The finished house has a size problem"
+     }
+    ],
+    [
+     {
+      "b": "school",
+      "o": "🏫 28 66 42; 🦅 74 50 30; 🦉 52 92 28; 🦆 82 92 26",
+      "s": "这 所 学校 只 收 会 飞 的 学生 。",
+      "e": "This school only takes pupils who can fly.",
+      "hint": "The school's rule about its pupils"
+     },
+     {
+      "b": "school",
+      "o": "🐷 40 92 44; 🥽 40 66 26; ✈️ 80 58 32",
+      "s": "小猪 以 飞行员 的 身份 报名 。",
+      "e": "The piglet signed up as a pilot.",
+      "hint": "How the piglet got onto the list"
+     },
+     {
+      "b": "mountain",
+      "o": "🐷 26 56 28 -10; 🎈 40 36 14; 🦉 50 92 30; 😭 80 92 32",
+      "s": "老师 们 为 小猪 的 勇气 所 感动 。",
+      "e": "The teachers were moved by the piglet's courage.",
+      "hint": "The teachers' reaction to such courage"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "动手: start work, or start a fight?",
+     "b": [
+      "自己动手 is a cheerful phrase: do it yourself, roll up your sleeves. But 他们动手了 about two angry men means that the talking has stopped and the hitting has started.",
+      "So 别动手！ is what you shout when an argument gets too close. For films, meetings and lessons, nobody uses their hands: simply 开始."
+     ],
+     "ex": [
+      {
+       "s": "这 张 桌子 是 我 自己 动手 做 的 。",
+       "e": "I made this table with my own hands.",
+       "ok": true
+      },
+      {
+       "s": "有 话 好好 说 ， 别 动手 ！",
+       "e": "Talk it over nicely, no fighting!",
+       "ok": true
+      },
+      {
+       "s": "电影 八 点 动手 。",
+       "e": "No: films 开始.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "“他们俩吵着吵着就动手了。” What happened?",
+      "o": [
+       "They started hitting each other",
+       "They started cooking",
+       "They shook hands"
+      ],
+      "a": 0
+     }
+    },
+    {
+     "t": "他很有才: talent, or a wink?",
+     "b": [
+      "才 is talent, and 有才 is the everyday way to praise it: for a singer, a writer, or a colleague who makes a brilliant speech.",
+      "But online, 你太有才了 often answers a silly joke or a badly built shelf. Check the picture before you say thank you. Either way, you 有 talent. You can't say that your 才 is “good”."
+     ],
+     "ex": [
+      {
+       "s": "她 会 写 歌 ， 还 会 画画儿 ， 真 有才 ！",
+       "e": "She writes songs and paints too. So talented!",
+       "ok": true
+      },
+      {
+       "s": "他 的 才 很 好 。",
+       "e": "No: say 他很有才.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "You fixed your chair with noodles. A friend writes 你太有才了. They are probably…",
+      "o": [
+       "asking for a chair",
+       "being serious",
+       "teasing you"
+      ],
+      "a": 2
+     }
+    },
+    {
+     "t": "以及 is not for you and me",
+     "b": [
+      "以及 is “and” in office clothes. It lives in rules, forms and announcements, and usually comes before the last thing on the list: 照片、护照以及报名表.",
+      "Between people having dinner it's far too stiff. Use 和 or 跟. 如下 is its colleague: when you see it, look down, because a list is coming."
+     ],
+     "ex": [
+      {
+       "s": "请 带 上 照片 、 护照 以及 报名表 。",
+       "e": "Please bring photos, your passport and the application form.",
+       "ok": true
+      },
+      {
+       "s": "我 以及 你 去 吃 火锅 吧 ！",
+       "e": "No: say 我和你, or better, 咱们.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "A notice says 要求如下. Where do you look?",
+      "o": [
+       "Above",
+       "Below",
+       "On the back"
+      ],
+      "a": 1
+     }
+    }
+   ],
+   "story": {
+    "en": "Lights on",
+    "zh": "灯亮了",
+    "b": "stage",
+    "o": "🎤 26 88 26; 😨 54 90 44; 💡 54 26 14; 👵 86 98 22",
+    "p": [
+     {
+      "s": "比赛 那 天 ， 茶馆 关 了 门 。 包括 王大爷 在内 ， 大家 都 来 了 。",
+      "e": "On the day of the competition the teahouse was closed. Everyone came, Grandpa Wang included."
+     },
+     {
+      "s": "门口 写 着 ： “ 注意 事项 如下 ： 手机 要 关机 ， 不 能 带 食物 以及 饮料 。 ” 王大爷 只好 在 外面 吃 完 了 四 个 包子 。",
+      "e": "The sign at the door read: “Please note the following: phones off, no food or drink.” Grandpa Wang had to finish four steamed buns outside."
+     },
+     {
+      "s": "自从 答应 演讲 ， 晓雨 就 没 睡 过 一 个 好 觉 。 灯 亮 了 ， 她 站 在 台 上 ， 紧张 得 难以 呼吸 。",
+      "e": "Xiaoyu hadn't had a single good night's sleep since agreeing to speak. The lights came on. She stood on the stage, so nervous she could hardly breathe."
+     },
+     {
+      "s": "第一 句 话 居然 忘 了 ！ 台下 八百 人 ， 一点儿 声音 都 没有 。",
+      "e": "And she had forgotten her first line! There were eight hundred people in the audience, and not a sound."
+     },
+     {
+      "s": "陈浩 张 大 嘴 ， 想 告诉 她 第一 句 是 什么 ， 可是 怎么 看 都 像 一 条 鱼 。",
+      "e": "Chen Hao opened his mouth wide, trying to tell her the line. But whichever way you looked at it, he was just doing a fish."
+     },
+     {
+      "s": "晓雨 没法儿 看 懂 ， 却 差点儿 笑 出来 。",
+      "e": "Xiaoyu couldn't make it out, but she nearly laughed."
+     },
+     {
+      "s": "这时 ， 她 看见 了 第一 排 的 姥姥 和 周明 。 姥姥 对 她 点 了 点 头 ， 就 像 每天 早上 开门 以前 那样 。",
+      "e": "Then she saw Grandma and Zhou Ming in the front row. Grandma nodded to her, just as she did every morning before they opened."
+     },
+     {
+      "s": "晓雨 忽然 不 那么 怕 了 。 再 艰苦 的 日子 都 过来 了 ， 还 怕 说话 吗 ？",
+      "e": "Suddenly Xiaoyu was less afraid. They had come through the hardest of days. Was she going to be scared of talking?"
+     },
+     {
+      "s": "她 把 手 里 的 本子 合 上 ， 看 着 台下 ， 慢慢 地 开口 了 ……",
+      "e": "She closed the notebook in her hands, looked out at the audience and slowly began to speak…"
+     }
+    ],
+    "qs": [
+     {
+      "q": "王大爷为什么在外面吃包子？",
+      "o": [
+       "外面更凉快",
+       "里面不能带食物",
+       "他不想听演讲"
+      ],
+      "a": 1
+     },
+     {
+      "q": "陈浩张大嘴是想做什么？",
+      "o": [
+       "吃东西",
+       "唱歌",
+       "告诉晓雨第一句话"
+      ],
+      "a": 2
+     },
+     {
+      "q": "谁对晓雨点了点头？",
+      "o": [
+       "姥姥",
+       "王大爷",
+       "马克"
+      ],
+      "a": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "3b",
+   "en": "All in All",
+   "zh": "总之",
+   "icon": "🍵",
+   "lead": {
+    "en": "You are on stage in front of eight hundred people. They look friendly. The pigeon in the front row does not.",
+    "b": "stage",
+    "o": "🎤 24 86 28; 😳 52 88 42; 🕊️ 84 94 28"
+   },
+   "pics": [
+    [
+     {
+      "b": "room",
+      "o": "📦 50 76 34; 😯 16 88 28; 😮 84 88 28; 🤔 50 98 24; ❓ 50 26 12",
+      "s": "大家 围 着 一 个 神秘 的 箱子 。",
+      "e": "Everyone is gathered round a mysterious box.",
+      "hint": "Where is everyone standing?"
+     },
+     {
+      "b": "room",
+      "o": "📦 44 88 50; 💥 44 46 22; 😱 86 92 30",
+      "s": "里面 的 声音 令 人 害怕 。",
+      "e": "The noise from inside is frightening.",
+      "hint": "That noise in there! How does it feel?"
+     },
+     {
+      "b": "room",
+      "o": "📦 26 84 36; 🐥 60 92 42; 🎤 86 92 20 14; 🎶 84 38 18",
+      "s": "小鸡 出来 以后 ， 依然 在 唱歌 。",
+      "e": "After coming out, the chick was still singing.",
+      "hint": "Out of the box, and the song continues"
+     }
+    ],
+    [
+     {
+      "b": "park",
+      "o": "🐑 14 78 28; 🐑 86 78 28; 🐯 50 92 44; 🌿 82 97 14",
+      "s": "新 同学 强调 自己 是 羊 。",
+      "e": "The new classmate stresses that he is a sheep.",
+      "hint": "What the new one insists he is"
+     },
+     {
+      "b": "park",
+      "o": "🐯 34 90 42; 🐑 70 90 38; ❤️ 53 38 16",
+      "s": "他 跟 大家 的 关系 很 密切 。",
+      "e": "He has a very close relationship with everyone.",
+      "hint": "He and everybody: how close are they?"
+     },
+     {
+      "b": "night",
+      "o": "🌙 84 32 18; 🐯 34 90 46; 🍽️ 72 94 24; 🧂 90 95 12",
+      "s": "他们 当中 绝对 没有 老虎 。",
+      "e": "There is absolutely no tiger among them.",
+      "hint": "Any tigers here? Definitely not. Honest"
+     }
+    ]
+   ],
+   "talks": [
+    {
+     "t": "依然 sounds like a love song",
+     "b": [
+      "依然 means “still”, but with long hair and a sad piano. 我依然爱你 is a song. 老街依然热闹 is good writing.",
+      "At home, use 还 or 还是. Ask your flatmate 你依然在洗澡吗？ and you've turned a queue for the bathroom into a poem. It takes just as long, though."
+     ],
+     "ex": [
+      {
+       "s": "二十 年 过去 了 ， 老街 依然 很 热闹 。",
+       "e": "Twenty years on, the old street is still lively.",
+       "ok": true
+      },
+      {
+       "s": "你 还 在 洗澡 吗 ？",
+       "e": "Are you still in the shower?",
+       "ok": true
+      },
+      {
+       "s": "喂 ， 你 依然 在 睡觉 吗 ？",
+       "e": "No: much too poetic for a phone call. Use 还.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Your friend is late again. What do you text?",
+      "o": [
+       "你依然没到吗？",
+       "你还没到吗？",
+       "你如此没到吗？"
+      ],
+      "a": 1
+     }
+    },
+    {
+     "t": "Is your best friend 密切?",
+     "b": [
+      "Not in Chinese. A person isn't 密切; a relationship or some contact is: 关系密切, 联系密切. Your best friend is a 好朋友, and that's that.",
+      "密切 also means keeping a sharp eye on something: 密切关注. 紧密 is about being joined tightly, so it suits teamwork: 紧密合作, 紧密团结."
+     ],
+     "ex": [
+      {
+       "s": "这 两 家 公司 关系 很 密切 。",
+       "e": "These two companies have very close ties.",
+       "ok": true
+      },
+      {
+       "s": "我们 会 密切 关注 天气 。",
+       "e": "We will keep a close eye on the weather.",
+       "ok": true
+      },
+      {
+       "s": "他 是 我 密切 的 朋友 。",
+       "e": "No: say 好朋友. 密切 describes the relationship.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "“Keep a close eye on the news” is…",
+      "o": [
+       "紧密看新闻",
+       "绝对关注新闻",
+       "密切关注新闻"
+      ],
+      "a": 2
+     }
+    },
+    {
+     "t": "Three ifs: 要是, 如果, 假如",
+     "b": [
+      "要是 is the one in the kitchen. 如果 goes anywhere. 假如 is for imagining: it begins daydreams, speeches and school essays, such as “If I were a bird”.",
+      "English uses “when” or “if” for simple things that will happen. Chinese often uses no “if” at all: 到了给我打电话. Leave 假如 out of it."
+     ],
+     "ex": [
+      {
+       "s": "假如 我 是 一 只 猫 ， 我 就 天天 睡觉 。",
+       "e": "If I were a cat, I'd sleep all day.",
+       "ok": true
+      },
+      {
+       "s": "到 了 给 我 打电话 。",
+       "e": "Call me when you get there.",
+       "ok": true
+      },
+      {
+       "s": "假如 你 下班 了 ， 给 我 买 瓶 牛奶 。",
+       "e": "No: finishing work isn't a daydream. Say 下班以后.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Which sentence is made for 假如?",
+      "o": [
+       "____我会飞，我就不坐地铁了。",
+       "____吃完饭，我们去散步。",
+       "____八点上课，别迟到。"
+      ],
+      "a": 0
+     }
+    }
+   ],
+   "story": {
+    "en": "Tea for everyone",
+    "zh": "清风依旧",
+    "b": "teahouse",
+    "o": "🍃 16 36 16 -20; 👵 26 88 34; 👴🏻 76 88 34; ♟️ 44 95 15; 🍵 59 96 15",
+    "p": [
+     {
+      "s": "“ 假如 一 家 店 每天 只有 三 个 客人 ， 你 会 关门 吗 ？ ” 台下 的 人 互相 看 了 看 ， 没有 人 回答 。",
+      "e": "“If a shop had only three customers a day, would you close it?” People in the audience looked at each other. Nobody answered."
+     },
+     {
+      "s": "“ 我 姥姥 的 茶馆 曾经 就 是 这样 。 那 段 日子 很 艰苦 ， 我们 依靠 的 是 邻居 和 朋友 。 ”",
+      "e": "“My grandma's teahouse was once just like that. They were hard times, and what we relied on was our neighbours and friends.”"
+     },
+     {
+      "s": "“ 正如 姥姥 说 的 ， 茶 凉 了 可以 再 倒 ， 人 走 了 就 难以 再 见 。 总之 ， 老 店 能 活 下来 ， 是 因为 人 。 ”",
+      "e": "“As my grandma says, when tea goes cold you can pour another cup, but when people leave, it's hard to meet again. In short, old shops survive because of people.”"
+     },
+     {
+      "s": "安静 了 两 秒 ， 大家 都 站 了 起来 。 王大爷 喊 得 最 响 ： “ 那 是 我们 家 晓雨 ！ ”",
+      "e": "Two seconds of silence, and then everyone rose to their feet. Grandpa Wang shouted loudest of all: “That's our Xiaoyu!”"
+     },
+     {
+      "s": "随后 ， 一 个 女孩儿 跑 过来 问 ： “ 我 奶奶 也 有 一 家 小 店 ， 我 该 从 哪儿 动手 呢 ？ ”",
+      "e": "Soon afterwards a girl ran up and asked, “My grandma has a little shop too. Where should I start?”"
+     },
+     {
+      "s": "一 年 以后 ， 清风 茶馆 依然 坐满 了 客人 。 马克 的 论文 成 了 一 本 书 ， 那 个 女孩儿 也 寄 来 了 奶奶 小 店 的 照片 ， 里面 都 是 客人 。",
+      "e": "A year later, the Qingfeng Teahouse was still full of customers. Mark's thesis had become a book, and the girl had sent photos of her grandma's little shop, full of customers too."
+     },
+     {
+      "s": "此时 ， 院子 里 ， 大家 正 围 着 桌子 看 姥姥 和 周明 下棋 。",
+      "e": "At this moment, out in the courtyard, everyone was gathered round the table watching Grandma and Zhou Ming play chess."
+     },
+     {
+      "s": "“ 四十 年 了 ， 你 还是 如此 粗心 ！ ” “ 我 绝对 没 看 错 ！ ” 王大爷 刚 想 帮忙 ， 两 位 老人 一起 说 ： “ 你 别 说话 ！ ”",
+      "e": "“Forty years, and you're still this careless!” “I absolutely did not misread it!” Grandpa Wang was about to help when they both said, “You keep quiet!”"
+     },
+     {
+      "s": "晓雨 笑 着 给 他们 倒 茶 。 一 阵 清风 吹过 ， 满 院子 都 是 茶香 。",
+      "e": "Smiling, Xiaoyu poured their tea. A fresh breeze blew by, and the whole courtyard was filled with the scent of tea."
+     }
+    ],
+    "qs": [
+     {
+      "q": "晓雨觉得老店能活下来是因为什么？",
+      "o": [
+       "价格",
+       "历史",
+       "人"
+      ],
+      "a": 2
+     },
+     {
+      "q": "跑过来的女孩儿想问什么？",
+      "o": [
+       "怎么帮奶奶的小店",
+       "怎么参加比赛",
+       "茶馆在哪儿"
+      ],
+      "a": 0
+     },
+     {
+      "q": "一年以后，马克的论文怎么样了？",
+      "o": [
+       "还没写完",
+       "变成了一本书",
+       "弄丢了"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  }
+ ]
+}

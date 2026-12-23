@@ -1,0 +1,39 @@
+// Clear glass that really bends what is behind it. Chromium can use an SVG lens as a backdrop filter;
+// other browsers keep the CSS glass (light blur, bright rim), which needs no script.
+const lens = !!window.chrome && CSS.supports('backdrop-filter', 'url(#a)') && !matchMedia('(prefers-reduced-transparency: reduce)').matches;
+const NS = 'http://www.w3.org/2000/svg';
+let host, n = 0;
+function map(w, h, r, rim) {
+  const c = document.createElement('canvas'); c.width = w; c.height = h;
+  const g = c.getContext('2d'), d = g.createImageData(w, h), hw = w / 2, hh = h / 2;
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+    // distance inside a rounded rectangle, and which way its edge faces
+    const px = x + .5 - hw, py = y + .5 - hh, qx = Math.abs(px) - hw + r, qy = Math.abs(py) - hh + r;
+    const ox = Math.max(qx, 0), oy = Math.max(qy, 0), len = Math.hypot(ox, oy);
+    const dist = r - len - Math.min(Math.max(qx, qy), 0), t = Math.max(0, 1 - dist / rim), k = t * t;
+    let nx = 0, ny = 0;
+    if (len > 0) { nx = ox / len * Math.sign(px); ny = oy / len * Math.sign(py); } else if (qx > qy) nx = Math.sign(px); else ny = Math.sign(py);
+    const i = (y * w + x) * 4;
+    d.data[i] = 128 - nx * k * 127; d.data[i + 1] = 128 - ny * k * 127; d.data[i + 2] = 128; d.data[i + 3] = 255;
+  }
+  g.putImageData(d, 0, 0);
+  return c.toDataURL();
+}
+const made = {}, on = new WeakMap(), WHICH = '.lens,.btn:not(.soft),.orbplay,.now,.duecard,.deckbar .round';
+const ro = lens && new ResizeObserver(es => es.forEach(({ target: el }) => {
+  const w = Math.round(el.offsetWidth), h = Math.round(el.offsetHeight);
+  if (!w || !h) return;
+  const r = Math.round(Math.min(parseFloat(getComputedStyle(el).borderTopLeftRadius) || 0, w / 2, h / 2)), key = [w, h, r].join('x');
+  if (on.get(el) === key) return;
+  if (!made[key]) {
+    if (!host) { host = document.createElementNS(NS, 'svg'); host.setAttribute('aria-hidden', 'true'); host.style.cssText = 'position:absolute;width:0;height:0'; document.body.append(host); }
+    const f = document.createElementNS(NS, 'filter');
+    for (const [k, v] of Object.entries({ id: 'lens' + n, x: 0, y: 0, width: w, height: h, filterUnits: 'userSpaceOnUse', primitiveUnits: 'userSpaceOnUse', 'color-interpolation-filters': 'sRGB' })) f.setAttribute(k, v);
+    f.innerHTML = `<feImage href="${map(w, h, r, Math.min(24, h / 2))}" x="0" y="0" width="${w}" height="${h}" result="m"/><feGaussianBlur in="SourceGraphic" stdDeviation="3" result="b"/><feDisplacementMap in="b" in2="m" scale="54" xChannelSelector="R" yChannelSelector="G"/><feColorMatrix type="saturate" values="1.4"/>`;
+    host.append(f); made[key] = 'lens' + n++;
+  }
+  el.style.backdropFilter = `url(#${made[key]})`; on.set(el, key);
+}));
+export function glass(root = document) { if (lens) root.querySelectorAll(WHICH).forEach(el => ro.observe(el)); }
+// lessons redraw their buttons as you answer
+if (lens) new MutationObserver(ms => { for (const m of ms) for (const x of m.addedNodes) if (x.nodeType === 1) { if (x.matches(WHICH)) ro.observe(x); glass(x); } }).observe(document.querySelector('#main'), { childList: true, subtree: true });
