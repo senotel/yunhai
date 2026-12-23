@@ -11,7 +11,7 @@ import { goal } from './progress.js';
 import { ownCards } from './sets.js';
 import { $, $$, D, main, esc, seg, openSheet, closeSheet, toast, dueCards, nextId, nodeIds, done } from './core.js';
 
-const SAVED = { account: ['Saved to your Claude account', 'Progress follows you to any device where you open Pomron signed in.'], browser: ['Saved in this browser only', 'Clearing the browser’s data would erase it. Keep a backup.'], none: ['Not saved', 'This browser is blocking storage. Progress lasts until the page closes.'] };
+const SAVED = { account: ['Saved to your Claude account', 'Progress follows you to any device where you open Yunhai signed in.'], browser: ['Saved in this browser only', 'Clearing the browser’s data would erase it. Keep a backup.'], none: ['Not saved', 'This browser is blocking storage. Progress lasts until the page closes.'] };
 export const TONES = ['#48484a', '#8e8e93', '#a8916d', '#6f8f7a', '#64809f', '#ba163f'];
 export const avatar = (cls = '') => { const n = (state.opt.name || '').trim(); return `<i class="avatar ${cls}" style="--tone:${TONES[+state.opt.tone || 0]}" aria-hidden="true">${n ? esc([...n][0].toUpperCase()) : icon('user')}</i>`; };
 // Light, dark, or as the device says; and "reduce motion", which store.js also reports to scripts that ask the system.
@@ -48,7 +48,7 @@ export function settings() {
     <ul class="nodes"><li><button class="dexp"><i class="sq">${icon('lock')}</i><span><b>Copy a backup</b><small>All progress as a piece of text to keep somewhere safe.</small></span></button></li>
       <li><button class="dimp"><i class="sq">${icon('redo')}</i><span><b>Restore a backup</b><small>Adds to what is here. Nothing is erased.</small></span>${icon('right')}</button></li>
       <li><button class="dera"><i class="sq">${icon('trash')}</i><span><b class="danger">Erase all progress</b><small>Lessons, cards, streak and your sets. Settings stay.</small></span></button></li></ul>
-    <h3>About</h3><p class="fine">Pomron teaches the 1,600 new words of HSK 3.0 level 5 (November 2025 syllabus). Its lessons were written by AI and haven’t been checked by a teacher, and its voices are computer-made. Pomron is independent and isn’t connected with HelloChinese.</p>
+    <h3>About</h3><p class="fine">Yunhai teaches the 1,600 new words of HSK 3.0 level 5 (November 2025 syllabus). Its lessons were written by AI and haven’t been checked by a teacher, and its voices are computer-made. Yunhai is independent and isn’t connected with HelloChinese.</p>
     <ul class="nodes creds">${CREDITS.map(([a, b]) => `<li><div><span><b>${a}</b><small>${b}</small></span></div></li>`).join('')}</ul></div></div></div>`;
   const page = $('.set');
   let nameT; $('#pname').oninput = e => { clearTimeout(nameT); const v = e.target.value; $('.prof .avatar').innerHTML = v.trim() ? esc([...v.trim()][0].toUpperCase()) : icon('user'); nameT = setTimeout(() => setOption('name', v.trim()), 300); };
@@ -81,7 +81,7 @@ function backupSheet(code = '') {
   const bk = $('#bk'), msg = $('#bkm');
   if (code) return void bk.select();
   bk.oninput = () => { $('#bkgo').disabled = !bk.value.trim(); msg.textContent = ''; };
-  $('#bkgo').onclick = () => { try { importCode(bk.value); hideSnack(); ownCards(); applyPrefs(); paintDisplay(); closeSheet(); settings(); toast('Backup restored'); } catch { msg.textContent = 'That isn’t a Pomron backup. Copy the whole text and try again.'; } };
+  $('#bkgo').onclick = () => { try { importCode(bk.value); hideSnack(); ownCards(); applyPrefs(); paintDisplay(); closeSheet(); settings(); toast('Backup restored'); } catch { msg.textContent = 'That isn’t a Yunhai backup. Copy the whole text and try again.'; } };
 }
 
 /* ---------- inbox ----------
@@ -115,7 +115,7 @@ export function inbox() {
     <ul class="nodes">${sw('ntDue', want('ntDue'), 'Words due', 'When cards are ready to review.')}${sw('ntStreak', want('ntStreak'), 'Streak and daily goal', 'If nothing is done yet by the time below.')}
       <li class="nt-from"><div><span><b>Streak reminder from</b></span><div class="step3" data-step="ntFrom"><button data-c="-1" aria-label="Earlier">${icon('minus')}</button><output class="num" aria-live="polite"></output><button data-c="1" aria-label="Later">${icon('plus')}</button></div></div></li>
       ${sw('ntCourse', want('ntCourse'), 'Chapters and medals', 'A new chapter is ready, or a medal is earned.')}</ul>
-    <p class="fine note2">Reminders appear here and as a dot on the Me tab while Pomron is open. It runs inside a web page, so it can’t send notifications to your phone.</p></div>`;
+    <p class="fine note2">Reminders appear here and as a dot on the Me tab while Yunhai is open. It runs inside a web page, so it can’t send notifications to your phone.</p></div>`;
   const paint = () => { const h = hourFrom(), el = $('[data-step=ntFrom]'); $('output', el).textContent = String(h).padStart(2, '0') + ':00'; $('[data-c="-1"]', el).disabled = h <= 6; $('[data-c="1"]', el).disabled = h >= 23; $('.nt-from').classList.toggle('dim', !want('ntStreak')); }; paint();
   $('.inbox').onclick = e => {
     const s = e.target.closest('[data-sw]'), st = e.target.closest('[data-step] button');

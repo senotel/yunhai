@@ -107,7 +107,7 @@ export function setOption(k, v) { state.opt[k] = v; state.opt.t = Date.now(); sa
 export const exportCode = () => JSON.stringify(state);
 export function importCode(text) {
   const data = JSON.parse(text);
-  if (!data || typeof data.cards !== 'object' || typeof data.done !== 'object') throw new Error('not a Pomron backup');
+  if (!data || typeof data.cards !== 'object' || typeof data.done !== 'object') throw new Error('not a Yunhai backup');
   // a backup made before an erase is still wanted when it is restored by hand
   merge(state, { ...data, epoch: state.epoch });
   save();

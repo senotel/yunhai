@@ -1,37 +1,53 @@
 // Every line has a recorded voice: MP3 clips packed one file per chapter (normal speed first, then spoken slowly as '~' + text), found through a small index.
 // Anything without a clip falls back to the device's own Mandarin voice, then to the page's voice service.
 import { state } from './store.js';
-const clips = {}, indexes = {}, packs = new Map(), urls = new Map();
-const json = u => indexes[u] ||= fetch(u).then(r => r.ok ? r.json() : {}, () => ({})).then(ix => { for (const [pack, rows] of Object.entries(ix)) { let at = 0; for (const [text, len] of rows) { clips[text] ||= [pack, at, len]; at += len; } } });
+const clips = {}, indexes = {}, packs = new Map(), urls = new Map(), normal = {};
+const json = u => indexes[u] ||= fetch(u).then(r => r.ok ? r.json() : {}, () => ({})).then(ix => {
+  for (const [pack, rows] of Object.entries(ix)) { let at = 0; for (const [text, len] of rows) { clips[text] ||= [pack, at, len]; at += len; if (text[0] !== '~') normal[pack] = at; } }
+});
 export const loadVoice = n => json(`data/voice${n}.json`);
-// A pack is read as it arrives, so its first lines can play while the rest is still on its way. Keep a handful, newest last.
+// Read bytes from..to of a file as they arrive, handing each piece to `put(offset, piece)`. Asks for just that range; a server that
+// sends the whole file anyway is read from the start and stopped once `to` has gone by. Resolves to whether ranges worked.
+async function read(url, from, to, put) {
+  const r = await fetch(url, { headers: { Range: `bytes=${from}-${to === Infinity ? '' : to - 1}` } });
+  if (!r.ok) throw new Error(url);
+  const ranged = r.status === 206; let at = ranged ? from : 0;
+  if (!r.body?.getReader) { put(at, new Uint8Array(await r.arrayBuffer())); return ranged; }
+  for (const rd = r.body.getReader(); ;) {
+    const { done, value } = await rd.read(); if (done) break;
+    put(at, value); at += value.length;
+    if (at >= to) { rd.cancel().catch(() => {}); break; }
+  }
+  return ranged;
+}
+// A pack holds its lines at normal speed first, then the slow readings. Only the normal part is fetched when a pack is opened, and it
+// plays as it arrives; a slow reading is fetched when it is asked for. Keep a handful of packs, newest last.
 function pack(name) {
   let p = packs.get(name);
   if (p) { packs.delete(name); packs.set(name, p); return p; }
-  p = { url: `voice/${name}.mp3`, parts: [], got: 0, wake: [], ranges: false };
-  p.done = fetch(p.url).then(async r => {
-    if (!r.ok) throw new Error(name);
-    p.ranges = r.headers.get('accept-ranges') === 'bytes';
-    const add = b => { p.parts.push([p.got, b]); p.got += b.length; p.wake.splice(0).forEach(f => f()); };
-    if (!r.body?.getReader) return add(new Uint8Array(await r.arrayBuffer()));
-    for (const rd = r.body.getReader(); ;) { const { done, value } = await rd.read(); if (done) break; add(value); }
-  });
-  p.done.catch(() => { packs.delete(name); p.failed = true; }).finally(() => p.wake.splice(0).forEach(f => f()));
+  if (!normal[name]) return { failed: true, got: 0 };                             // not in any index that has been read
+  p = { url: `voice/${name}.mp3`, parts: [], got: 0, wake: [], end: normal[name] };
+  p.add = (o, b) => { if (o + b.length <= p.got) return; if (o < p.got) { b = b.subarray(p.got - o); o = p.got; } p.parts.push([o, b]); p.got = o + b.length; p.wake.splice(0).forEach(f => f()); };
+  p.more = to => (p.busy ||= read(p.url, p.got, to, p.add).then(r => { p.ranged = r; }).finally(() => { p.busy = null; p.wake.splice(0).forEach(f => f()); }));
+  p.more(p.end).catch(() => { packs.delete(name); p.failed = true; });
   packs.set(name, p);
   if (packs.size > 8) packs.delete(packs.keys().next().value);
   return p;
 }
 export const warm = (...names) => names.forEach(n => pack(n));
-// the bytes of one clip: as soon as that much of the pack is here, or fetched alone when it lies far ahead and the server can do that
-async function bytes(p, at, len) {
-  if (p.got < at + len && p.ranges && at - p.got > 150000) {
-    const r = await fetch(p.url, { headers: { Range: `bytes=${at}-${at + len - 1}` } }).catch(() => null);
-    if (r?.status === 206) return new Uint8Array(await r.arrayBuffer());
-  }
-  while (p.got < at + len) { if (p.failed) throw new Error('no pack'); await new Promise(f => p.wake.push(f)); }
+const cut = (parts, at, len) => {
   const out = new Uint8Array(len);
-  for (const [o, b] of p.parts) if (o < at + len && o + b.length > at) { const from = Math.max(at, o), to = Math.min(at + len, o + b.length); out.set(b.subarray(from - o, to - o), from - at); }
+  for (const [o, b] of parts) if (o < at + len && o + b.length > at) { const from = Math.max(at, o), to = Math.min(at + len, o + b.length); out.set(b.subarray(from - o, to - o), from - at); }
   return out;
+};
+async function bytes(p, at, len) {
+  while (p.got < at + len) {
+    if (p.failed) throw new Error('no pack');
+    if (p.busy) { await new Promise(f => p.wake.push(f)); continue; }            // still arriving
+    if (p.ranged) { const one = []; await read(p.url, at, at + len, (o, b) => one.push([o, b])); return cut(one, at, len); }   // a slow reading, alone
+    p.more(Infinity).catch(() => { p.failed = true; });                          // no ranges here: read the rest of the file, once
+  }
+  return cut(p.parts, at, len);
 }
 async function clip(text) {
   const c = clips[text]; if (!c) return null;

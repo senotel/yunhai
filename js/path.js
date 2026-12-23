@@ -102,7 +102,7 @@ function course(go) {
   el.innerHTML = `<div class="cpanel" role="dialog" aria-label="Course" style="top:${r.bottom + 8}px;left:${r.left}px;max-height:${innerHeight - r.bottom - 116}px"><header><h2>Course</h2><p>HSK 3.0, the new syllabus</p></header>
     <button class="lvl" aria-expanded="true"><span><b>HSK level 5</b><small class="num">${got} of ${D.outline.length} units complete · ${D.words.length.toLocaleString()} new words</small></span>${icon('down')}</button>
     <ul class="nodes clist">${D.outline.map(s => { const n = s.units.filter(full).length, all = n === s.units.length; return `<li${s.n === section ? ' class="next"' : ''}><button data-t="${s.n}"${s.n === section ? ' aria-current="true"' : ''}>${thumb(s.pic)}<span><b>${esc(s.en)}</b><small class="num">Unit ${s.n} · ${all ? 'complete' : `${n} of ${s.units.length} chapters`}</small></span>${all ? `<em class="gilt">${icon('medal')}</em>` : s.n === section ? `<em class="at">${icon('check')}</em>` : ''}</button></li>`; }).join('')}</ul>
-    <p class="fine">The other HSK 3.0 levels are not in Pomron yet.</p></div>`;
+    <p class="fine">The other HSK 3.0 levels are not in Yunhai yet.</p></div>`;
   $('.learn').append(el); badge.setAttribute('aria-expanded', true);
   el.onclick = e => { const b = e.target.closest('[data-t]'), l = e.target.closest('.lvl'); if (l) { const o = l.getAttribute('aria-expanded') !== 'true'; l.setAttribute('aria-expanded', o); $('.clist', el).hidden = !o; } else if (b) { el.remove(); go(+b.dataset.t); } else if (!e.target.closest('.cpanel')) shutCourse(); };
   el.onkeydown = e => { if (e.key === 'Escape') { e.stopPropagation(); shutCourse(); badge.focus(); } };

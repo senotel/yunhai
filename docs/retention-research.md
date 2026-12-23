@@ -1,4 +1,4 @@
-# How to make the 1,600 words stay: research and a plan for Pomron
+# How to make the 1,600 words stay: research and a plan for Yunhai
 
 Written 23 December 2026 for the owner's question: "how to get people to retain vocabulary for the longest time genuinely possible, like they're fluent".
 
@@ -8,7 +8,7 @@ How the sources were checked: this session's network blocked the publishers' own
 
 1. **Recalling a word beats seeing it again, and this is the best-supported finding in the field.** Every time the learner pulls a word out of memory and gets it right, it lasts longer. Re-reading does almost nothing by comparison.
 2. **When the recalls happen matters as much as how many.** One correct recall on each of three different days beat three correct recalls in one sitting by 68% to 26% a week later. For a word to survive a year, some of its reviews have to be weeks apart.
-3. **Pomron's biggest gap today is that lessons and flash cards keep separate books.** A word is practised perhaps twenty times across a chapter's stops, but the memory schedule hears about it once, when the lesson ends. Missing a word in a practice changes nothing in the schedule. Joining the two is the first change to make.
+3. **Yunhai's biggest gap today is that lessons and flash cards keep separate books.** A word is practised perhaps twenty times across a chapter's stops, but the memory schedule hears about it once, when the lesson ends. Missing a word in a practice changes nothing in the schedule. Joining the two is the first change to make.
 4. **The second gap is direction.** The default card shows the Chinese word and asks whether you know it, and you mark yourself. That builds recognition. Being able to say or type the word needs practice in that direction, and typed answers cannot be fooled.
 5. **A chapter should be spread over at least three nights.** Sleep between sessions roughly halved the relearning needed in one study and helped six months later. The app should say "this is a good place to stop for today" and never lock anything.
 6. **Keep the schedule's target at 90% remembered.** By the app's own formula, 90% costs about 6 reviews per word in the first year and 95% costs about 11. The extra 5 points are not worth 70% more work.
@@ -48,11 +48,11 @@ Rating: strong for spacing over cramming; moderate for exact gap lengths, which 
 
 ### Scheduling software and what the retention target costs
 
-- The scheduler Pomron uses (FSRS) predicts recall better than the older Anki method in about 97% of roughly 10,000 users' histories in its authors' public benchmark. This is a measure of prediction accuracy from the project's own team. It is not a trial showing people remember more.
+- The scheduler Yunhai uses (FSRS) predicts recall better than the older Anki method in about 97% of roughly 10,000 users' histories in its authors' public benchmark. This is a measure of prediction accuracy from the project's own team. It is not a trial showing people remember more.
 - The research behind it used about 220 million review records from a Chinese vocabulary app and reported a 12.6% gain over earlier methods (Ye, Su and Cao, 2022).
 - The nearest real trial: 179 pupils in a Spanish course. Reviews chosen for each pupil by a memory model gave 16.5% better retention on a test after the term ended than cramming, and 10.0% better than one fixed spaced plan for everyone (Lindsey and others, 2014).
 - Duolingo's model cut prediction error by 45% and raised daily engagement by 12% (Settles and Meeder, 2016, figures from the abstract).
-- Cost of the target, computed from the formula in `js/srs.js` with its default settings (a simulation, not evidence, and the defaults were fitted to Anki users, not Pomron's):
+- Cost of the target, computed from the formula in `js/srs.js` with its default settings (a simulation, not evidence, and the defaults were fitted to Anki users, not Yunhai's):
 
 | Target remembered at each review | Reviews per word, first year | Over two years |
 |---|---|---|
@@ -178,7 +178,7 @@ Rating: moderate, observational. Forgotten words should be treated as quick to r
 
 Rating: moderate that streaks drive return visits; no evidence they improve memory.
 
-## 3. How Pomron works now, measured against this
+## 3. How Yunhai works now, measured against this
 
 From `README.md`, `js/exercises.js`, `js/srs.js`, `js/deck.js`, `js/player.js`, `js/store.js` and the first chapter in `data/theme1.json`.
 
@@ -223,7 +223,7 @@ What works against long-term memory:
 ### 2. A review log and an honest monthly check
 
 - What: store every graded report: word, time, grade, days since last, exercise form, seconds taken. Once a month offer a 10-word check on words not seen for 30 days or more, English to Chinese, typed.
-- Why: without it nothing else here can be judged; with it, the schedule's settings can later be fitted to Pomron's own learners.
+- Why: without it nothing else here can be judged; with it, the schedule's settings can later be fitted to Yunhai's own learners.
 - Parameters: keep the last 20,000 entries, compacted; check is optional and shown on the Me page.
 - Files: `js/store.js`, `js/pages.js`.
 - How to tell: the Me page can show "remembered at review" by gap (1 to 3 days, 4 to 14, 15 to 60, 61 to 180, over 180). The target is 85 to 92% in every band. If a band is under 80%, shorten; over 95%, the learner is over-reviewing.
@@ -382,7 +382,7 @@ How lessons and cards share the schedule:
 ## 7. Where the evidence is thin
 
 - Almost nothing follows adult learners of Chinese at this level for a year. The year-long claims come from trivia facts, Spanish pupils, four people over nine years and school Spanish decades later.
-- The scheduler's settings come from Anki users in general. Until the log has a few thousand entries, its gaps are a reasonable guess for Pomron.
+- The scheduler's settings come from Anki users in general. Until the log has a few thousand entries, its gaps are a reasonable guess for Yunhai.
 - Pinyin on or off, computer voices, guessing first, and the harm from related words are all open questions. The changes for them are cheap and reversible, and the log will show the answer for this app: put half the words (by a hash of the word) in each condition and compare later recall.
 - Being right on a card is not fluency. Speed, natural pairings and listening come from the dialogue, story and speaking stops, which is why they stay in every chapter.
 

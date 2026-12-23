@@ -1,4 +1,4 @@
-/* Pomron visual language. Tokens first, then type, Chinese setting, materials, controls, overlays.
+/* Yunhai visual language. Tokens first, then type, Chinese setting, materials, controls, overlays.
    The rules of use are in the team LANGUAGE.md: content is solid and calm, only floating chrome is glass. */
 @font-face{font-family:Geist;src:url(../fonts/geist-regular.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Geist;src:url(../fonts/geist-medium.woff2) format("woff2");font-weight:500 900;font-display:swap}
