@@ -1,6 +1,6 @@
 /* Backdrops: a wall or sky, a floor, and one soft light. Objects do the talking. */
 .scene{position:relative;aspect-ratio:4/3;overflow:hidden;isolation:isolate;background:linear-gradient(var(--a) 0 68%,var(--b) 68%)}
-.scene::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 55% at 26% 8%,#ffffffb8,#fff0 70%),linear-gradient(#0000 62%,#1011141f 68%,#0000 86%)}
+.scene::before{content:"";position:absolute;inset:0;background:radial-gradient(90% 80% at 30% 0,#ffffff80,#fff0 75%),linear-gradient(#0000 56%,#1111121a 68%,#0000 84%)}
 .scene img{position:absolute;height:auto;filter:drop-shadow(0 .5em .45em #10111438);transform-origin:50% 100%}
 .bg-room{--a:#e9dccf;--b:#c59a78}.bg-kitchen{--a:#d9ebe6;--b:#9dbfb8}.bg-office{--a:#dbe2ee;--b:#8f9db8}.bg-shop{--a:#fbe3d2;--b:#e0a27f}
 .bg-teahouse{--a:#cf6a56;--b:#6f2f2b}.bg-school{--a:#3f7a66;--b:#d8b98e}.bg-hospital{--a:#dff1f6;--b:#b3d3de}.bg-street{--a:#bfe0f5;--b:#8d929c}
@@ -11,4 +11,4 @@
 .bg-rain::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(105deg,#fff0 0 13px,#ffffff30 13px 14px)}
 .bg-night::after{content:"";position:absolute;inset:0 0 34%;z-index:-1;background:radial-gradient(circle at 12% 30%,#fff 0 1.5px,#0000 2px),radial-gradient(circle at 38% 14%,#fff 0 1px,#0000 2px),radial-gradient(circle at 64% 36%,#fff 0 1.5px,#0000 2px),radial-gradient(circle at 88% 18%,#fff 0 1px,#0000 2px)}
 .bg-stage::after{content:"";position:absolute;inset:0;background:conic-gradient(from 158deg at 50% -6%,#0000 0 6deg,#fff5dc4d 10deg 34deg,#0000 38deg)}
-.bg-night::before,.bg-rain::before,.bg-stage::before{opacity:.35}
+.bg-night::before,.bg-rain::before,.bg-stage::before,.bg-teahouse::before,.bg-school::before{opacity:.35}

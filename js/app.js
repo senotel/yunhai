@@ -16,13 +16,13 @@ const dueLabel = n => `${n} card${n === 1 ? '' : 's'} due`;
 const ring = (p, r) => { const c = 2 * Math.PI * r; return `<svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="${r}"/><circle class="v" cx="50" cy="50" r="${r}" stroke-dasharray="${c * p} ${c}"/></svg>`; };
 function path(units, now) {
   // each unit and its pit stop swing left and right down one continuous road
-  const H = 140, PH = 108, W = 320, C = W / 2, stops = []; let y = 0;
+  const H = 154, PH = 118, W = 320, C = W / 2, stops = []; let y = 0;
   units.forEach(u => { stops.push({ u, y: y + H / 2, i: stops.length }); y += H; stops.push({ u, pit: 1, y: y + PH / 2, i: stops.length }); y += PH; });
   stops.forEach(s => { s.x = C + Math.sin(s.i * Math.PI / 3 + .5) * 84; });
   // the road stops short of each orb, so the glass stays clear
   const d = stops.map((s, i) => {
     if (!i) return '';
-    const p = stops[i - 1], m = (p.y + s.y) / 2, gap = q => q.pit ? 45 : 62, pts = [];
+    const p = stops[i - 1], m = (p.y + s.y) / 2, gap = q => q.pit ? 40 : [...nodeIds(q.u), ...pitIds(q.u)].includes(now) || nodeIds(q.u).some(done) && !nodeIds(q.u).every(done) ? 65 : 57, pts = [];
     for (let k = 0; k <= 40; k++) {
       const t = k / 40, v = 1 - t, a = v * v * v, b = 3 * v * v * t, c = 3 * v * t * t, e = t * t * t, x = a * p.x + b * p.x + c * s.x + e * s.x, z = a * p.y + b * m + c * m + e * s.y;
       if (Math.hypot(x - p.x, z - p.y) > gap(p) && Math.hypot(x - s.x, z - s.y) > gap(s)) pts.push(`${x.toFixed(1)} ${z.toFixed(1)}`);
@@ -39,14 +39,13 @@ function path(units, now) {
     }).join('')}</div>`;
 }
 function learn() {
-  const now = nextId(), u = now && D.unit[now.split('.')[0]], due = dueCards().length, met = Object.keys(state.cards).filter(k => D.byKey[k]).length, st = streak();
+  const now = nextId(), u = now && D.unit[now.split('.')[0]], met = Object.keys(state.cards).filter(k => D.byKey[k]).length, st = streak();
   const node = now && nodeOf(now), ids = u && [...nodeIds(u), ...pitIds(u)];
   main.innerHTML = `<div class="learn"><aside class="side">
     ${u ? `<button class="now glass" data-u="${u.id}"><span class="np">${img(u.icon)}</span><span class="nt"><small>Unit ${u.i + 1} of 96</small><b>${esc(u.en)}</b><span lang="zh-CN">${esc(u.zh)}</span></span>
       <span class="bar"><i style="width:${100 * ids.filter(done).length / ids.length}%"></i></span></button>
       <a class="btn wide" href="#${resumeId()?.startsWith(now) ? resumeId() : now}">${resumeId() === now ? 'Resume' : met ? 'Continue' : 'Start'}: ${esc(node.t)}</a>` : '<div class="now glass"><b>You finished the course.</b></div>'}
-    <div class="hud"><span aria-label="${st} day${st === 1 ? '' : 's'} in a row">${icon('flame')}${st}</span><span aria-label="${xp()} experience points">${icon('bolt')}${xp().toLocaleString()}</span><span aria-label="${met} of 1,600 words met">${icon('cards')}${met.toLocaleString()}</span></div>
-    ${due ? `<a class="btn soft wide" href="#cards">${icon('cards')}${dueLabel(due)}</a>` : ''}</aside>
+    <div class="hud"><span aria-label="${st} day${st === 1 ? '' : 's'} in a row">${icon('flame')}${st}</span><span aria-label="${xp()} experience points">${icon('bolt')}${xp().toLocaleString()}</span><span aria-label="${met} of 1,600 words met">${icon('cards')}${met.toLocaleString()}</span></div></aside>
     <div class="road-wrap">${D.outline.map(t => `<section><header class="sec"><h2 lang="zh-CN">${esc(t.zh)}</h2><p>${esc(t.en)}</p></header>${path(t.units, now)}</section>`).join('')}</div></div>`;
   $('.learn').onclick = e => { const b = e.target.closest('[data-u]'); if (b) unitSheet(b.dataset.u, !!b.dataset.pit); };
   const here = $('.stop.here');
