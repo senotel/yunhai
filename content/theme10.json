@@ -1,0 +1,1965 @@
+{
+ "theme": 10,
+ "units": [
+  {
+   "en": "Classes at the teahouse",
+   "zh": "茶馆开课了",
+   "lessons": [
+    {
+     "en": "Getting the sounds right",
+     "zh": "学发音",
+     "words": [
+      {
+       "k": "拼音",
+       "g": "pinyin (spelling of Chinese sounds in letters)",
+       "s": "不 认识 这个 字 没关系 ， 下面 有 拼音 。",
+       "e": "It doesn't matter if you don't know this character; the pinyin is underneath.",
+       "x": [
+        "温度",
+        "味道"
+       ]
+      },
+      {
+       "k": "字母",
+       "g": "letter (of an alphabet)",
+       "s": "英语 有 二十六 个 字母 ， 我 女儿 三 岁 就 会 写 了 。",
+       "e": "English has twenty-six letters, and my daughter could write them at the age of three.",
+       "x": [
+        "汉字",
+        "季节"
+       ]
+      },
+      {
+       "k": "拼",
+       "g": "to spell; to put together",
+       "s": "老师 ， “ 谢谢 ” 这个 词 用 拼音 怎么 拼 ？",
+       "e": "Teacher, how do you spell the word \"xièxie\" in pinyin?",
+       "x": [
+        "搬",
+        "骗"
+       ]
+      },
+      {
+       "k": "读音",
+       "g": "pronunciation (of a character or word)",
+       "s": "这 两 个 字 写法 不同 ， 读音 却 一样 。",
+       "e": "These two characters are written differently but pronounced the same.",
+       "x": [
+        "年龄",
+        "温度"
+       ]
+      },
+      {
+       "k": "发音",
+       "g": "(a person's) pronunciation; to pronounce",
+       "s": "他 的 发音 很 标准 ， 听 起来 像 北京人 。",
+       "e": "His pronunciation is very accurate; he sounds like someone from Beijing.",
+       "x": [
+        "皮肤",
+        "身高"
+       ]
+      },
+      {
+       "k": "语音",
+       "g": "voice message; speech sounds",
+       "s": "开车 时 不 方便 打字 ， 我 给 你 发 语音 吧 。",
+       "e": "I can't type while driving, so I'll send you a voice message.",
+       "x": [
+        "气温",
+        "味道"
+       ]
+      },
+      {
+       "k": "念",
+       "g": "to read aloud",
+       "s": "妈妈 每天 晚上 都 给 孩子 念 一 个 小 故事 。",
+       "e": "Every evening the mother reads her child a little story.",
+       "x": [
+        "穿",
+        "寄"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "把 A + 念 / 写 / 看 + 成 B",
+      "n": "\"To read / write / see A as B\", usually by mistake. 成 shows what A turns into, so it must be followed by B. The 把 structure is needed here because A changes into something else.",
+      "ex": [
+       {
+        "s": "他 总是 把 “ 四 ” 念 成 “ 十 ” 。",
+        "e": "He always pronounces \"four\" as \"ten\"."
+       },
+       {
+        "s": "对不起 ， 我 把 你 的 名字 写 成 别人 的 了 。",
+        "e": "Sorry, I wrote someone else's name instead of yours."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "林晓雨",
+       "s": "安娜 ， 这 是 “ 茶 ” ， 你 念 一下 。",
+       "e": "Anna, this is chá, \"tea\". Read it out."
+      },
+      {
+       "w": "安娜",
+       "s": "“ 插 ” ！",
+       "e": "Chā!"
+      },
+      {
+       "w": "林晓雨",
+       "s": "读音 不 对 ， “ 茶 ” 是 第二 声 。",
+       "e": "That's not quite right. \"Tea\" is second tone."
+      },
+      {
+       "w": "安娜",
+       "s": "这 两 个 字 的 拼音 字母 一样 ， 我 总是 听 错 。",
+       "e": "The pinyin letters for the two are the same. I always mishear them."
+      },
+      {
+       "w": "林晓雨",
+       "s": "没关系 ， 你 的 发音 已经 进步 很 多 了 。",
+       "e": "Never mind. Your pronunciation has already improved a lot."
+      },
+      {
+       "w": "安娜",
+       "s": "你 能 给 我 发 几 条 语音 吗 ？ 我 回家 练 。",
+       "e": "Could you send me a few voice messages? I'll practise at home."
+      },
+      {
+       "w": "林晓雨",
+       "s": "行 ， 我 一 天 给 你 发 十 条 ！",
+       "e": "Sure, I'll send you ten a day!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "安娜念错了哪个字？",
+       "o": [
+        "茶",
+        "水",
+        "花"
+       ],
+       "a": 0
+      },
+      {
+       "q": "晓雨要给安娜发什么？",
+       "o": [
+        "照片",
+        "语音",
+        "教材"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "en": "Using words well",
+     "zh": "学词汇",
+     "words": [
+      {
+       "k": "词汇",
+       "g": "vocabulary, words",
+       "s": "多 看 中文 小说 ， 可以 学 到 不少 新 词汇 。",
+       "e": "By reading more Chinese novels, you can learn a lot of new vocabulary.",
+       "x": [
+        "温度",
+        "邻居"
+       ]
+      },
+      {
+       "k": "用法",
+       "g": "usage, way of using",
+       "s": "这 两 个 词 意思 差不多 ， 但 用法 不 一样 。",
+       "e": "These two words mean much the same, but they are used differently.",
+       "x": [
+        "年龄",
+        "味道"
+       ]
+      },
+      {
+       "k": "语气",
+       "g": "tone (of voice), manner of speaking",
+       "s": "他 说话 的 语气 很 冷 ， 好像 还 在 生气 。",
+       "e": "His tone was cold, as if he were still angry.",
+       "x": [
+        "胳膊",
+        "形状"
+       ]
+      },
+      {
+       "k": "重复",
+       "g": "to repeat",
+       "s": "对不起 ， 我 没 听 清 ， 请 您 再 重复 一 遍 。",
+       "e": "Sorry, I didn't catch that. Please repeat it once more.",
+       "x": [
+        "庆祝",
+        "毕业"
+       ]
+      },
+      {
+       "k": "反复",
+       "g": "repeatedly, again and again",
+       "s": "这 封 信 他 反复 看 了 好 几 遍 ， 差点儿 哭 了 。",
+       "e": "He read the letter over and over and almost cried.",
+       "x": [
+        "从来",
+        "互相"
+       ]
+      },
+      {
+       "k": "常识",
+       "g": "common knowledge, common sense",
+       "s": "过 马路 要 看 红绿灯 ， 这 是 最 基本 的 常识 。",
+       "e": "You have to watch the traffic lights when crossing the road; that's basic common sense.",
+       "x": [
+        "心情",
+        "距离"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "反复 vs 重复",
+      "n": "反复 is mainly an adverb: doing something again and again, often with care or effort. 重复 is a verb that takes an object: saying or doing the same thing once more. You can 重复一句话, but you 反复读一句话.",
+      "ex": [
+       {
+        "s": "医生 反复 提醒 他 不要 抽烟 。",
+        "e": "The doctor told him again and again not to smoke."
+       },
+       {
+        "s": "别 重复 别人 的 话 ， 说说 你 自己 的 看法 。",
+        "e": "Don't repeat what others say. Tell us your own view."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "安娜",
+       "s": "中文 词汇 太 多 ， 我 反复 背 也 记 不 住 。",
+       "e": "There are too many Chinese words. I memorise them over and over and still forget them."
+      },
+      {
+       "w": "林晓雨",
+       "s": "别 只是 重复 ， 要 放 在 句子 里 ， 学会 用法 。",
+       "e": "Don't just repeat them. Put them in sentences and learn how they're used."
+      },
+      {
+       "w": "安娜",
+       "s": "那 给 客人 倒茶 时 应该 说 什么 ？",
+       "e": "So what should I say when I pour tea for a guest?"
+      },
+      {
+       "w": "林晓雨",
+       "s": "说 “ 请 喝茶 ” ， 语气 要 客气 。",
+       "e": "Say \"please have some tea\", in a polite tone."
+      },
+      {
+       "w": "安娜",
+       "s": "明白 了 。 哎呀 ， 倒 得 太 满 了 ！",
+       "e": "Got it. Oh no, I've poured too much!"
+      },
+      {
+       "w": "林晓雨",
+       "s": "茶 不要 倒 满 ， 这 是 喝茶 的 常识 。",
+       "e": "Don't fill the cup to the top. That's basic tea knowledge."
+      },
+      {
+       "w": "安娜",
+       "s": "为什么 呢 ？",
+       "e": "Why is that?"
+      },
+      {
+       "w": "林晓雨",
+       "s": "因为 太 满 了 ， 客人 容易 烫 着 手 。",
+       "e": "Because if it's too full, guests can easily burn their hands."
+      }
+     ],
+     "qs": [
+      {
+       "q": "晓雨建议安娜怎么学词汇？",
+       "o": [
+        "每天多抄几遍",
+        "少学几个词",
+        "放在句子里学"
+       ],
+       "a": 2
+      },
+      {
+       "q": "为什么茶不要倒满？",
+       "o": [
+        "茶叶太贵",
+        "容易烫着手",
+        "客人不渴"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "en": "Books for beginners",
+     "zh": "选教材",
+     "words": [
+      {
+       "k": "教材",
+       "g": "textbook, teaching material",
+       "s": "这 本 教材 内容 丰富 ， 很 适合 刚 开始 学 汉语 的 人 。",
+       "e": "This textbook is rich in content and well suited to people who have just started learning Chinese.",
+       "x": [
+        "签证",
+        "邮局"
+       ]
+      },
+      {
+       "k": "册",
+       "g": "measure word for books; volume",
+       "s": "这 套 儿童 故事书 一共 有 十二 册 ， 女儿 全 看 完 了 。",
+       "e": "This set of children's storybooks has twelve volumes, and my daughter has read them all.",
+       "x": [
+        "棵",
+        "岁"
+       ]
+      },
+      {
+       "k": "补充",
+       "g": "to supplement, to add, to replenish",
+       "s": "出 了 很多 汗 以后 ， 要 及时 补充 水分 。",
+       "e": "After sweating a lot, you should promptly replace the lost fluids.",
+       "x": [
+        "通知",
+        "打扫"
+       ]
+      },
+      {
+       "k": "参考",
+       "g": "to consult, to refer to",
+       "s": "写 报告 时 ， 我 参考 了 很多 国外 的 资料 。",
+       "e": "When writing the report, I consulted a lot of material from abroad.",
+       "x": [
+        "邀请",
+        "违反"
+       ]
+      },
+      {
+       "k": "阶段",
+       "g": "stage, phase",
+       "s": "这 项 工作 已经 进入 最后 阶段 ， 下周 就 能 完成 。",
+       "e": "This work has entered its final stage and can be finished next week.",
+       "x": [
+        "季节",
+        "地址"
+       ]
+      },
+      {
+       "k": "语文",
+       "g": "Chinese (as a school subject), language and literature",
+       "s": "弟弟 的 语文 成绩 很 好 ， 作文 常常 得 高分 。",
+       "e": "My younger brother does well in Chinese class, and his essays often get high marks.",
+       "x": [
+        "体温",
+        "签证"
+       ]
+      },
+      {
+       "k": "幼儿园",
+       "g": "kindergarten, nursery school",
+       "s": "女儿 今年 四 岁 ， 每天 早上 我 送 她 去 幼儿园 。",
+       "e": "My daughter is four this year, and I take her to kindergarten every morning.",
+       "x": [
+        "大学",
+        "法院"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "凡是……都……",
+      "n": "\"Every single one that …\". 凡是 goes at the very beginning and covers all members of a group with no exception; 都 is needed in the second part.",
+      "ex": [
+       {
+        "s": "凡是 报名 的 学生 ， 都 可以 免费 拿到 教材 。",
+        "e": "All students who sign up can get the textbook for free."
+       },
+       {
+        "s": "凡是 他 去过 的 地方 ， 他 都 会 写 在 日记 里 。",
+        "e": "He writes about every place he has been to in his diary."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "家长",
+       "s": "请问 ， 幼儿园 的 孩子 也 能 学 书法 吗 ？",
+       "e": "Excuse me, can kindergarten children learn calligraphy too?"
+      },
+      {
+       "w": "林晓雨",
+       "s": "可以 ， 第一 阶段 只 学 怎么 拿 笔 。",
+       "e": "Yes. In the first stage they only learn how to hold the brush."
+      },
+      {
+       "w": "家长",
+       "s": "有 教材 吗 ？",
+       "e": "Is there a textbook?"
+      },
+      {
+       "w": "林晓雨",
+       "s": "有 ， 一共 三 册 ， 是 一 位 语文 老师 写 的 。",
+       "e": "Yes, three volumes in all, written by a Chinese teacher."
+      },
+      {
+       "w": "家长",
+       "s": "只 用 这 三 册 就 够 了 吗 ？",
+       "e": "Are those three volumes enough?"
+      },
+      {
+       "w": "林晓雨",
+       "s": "我们 还 会 补充 一些 名人 的 字 ， 给 孩子 们 参考 。",
+       "e": "We'll also add some calligraphy by famous people for the children to refer to."
+      },
+      {
+       "w": "家长",
+       "s": "太 好 了 ， 我 现在 就 给 孩子 报名 ！",
+       "e": "Wonderful, I'll sign my child up right now!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "孩子们第一阶段学什么？",
+       "o": [
+        "怎么拿笔",
+        "怎么泡茶",
+        "怎么写自己的名字"
+       ],
+       "a": 0
+      },
+      {
+       "q": "教材是谁写的？",
+       "o": [
+        "一位名人",
+        "晓雨",
+        "一位语文老师"
+       ],
+       "a": 2
+      }
+     ]
+    },
+    {
+     "en": "A talk on Sunday",
+     "zh": "周日的讲座",
+     "words": [
+      {
+       "k": "讲座",
+       "g": "lecture, talk",
+       "s": "周六 有 一 场 关于 健康 饮食 的 讲座 ， 谁 都 可以 去 听 。",
+       "e": "There's a talk on healthy eating on Saturday, and anyone can go and listen.",
+       "x": [
+        "餐厅",
+        "护照"
+       ]
+      },
+      {
+       "k": "讲话",
+       "g": "speech, address",
+       "s": "校长 的 讲话 很 短 ， 只有 五 分钟 ， 学生 们 都 很 高兴 。",
+       "e": "The head teacher's speech was very short, only five minutes, and the students were all pleased.",
+       "x": [
+        "年龄",
+        "国籍"
+       ]
+      },
+      {
+       "k": "讲述",
+       "g": "to tell about, to narrate",
+       "s": "这 部 电影 讲述 了 一 个 普通 家庭 的 故事 。",
+       "e": "This film tells the story of an ordinary family.",
+       "x": [
+        "邀请",
+        "参加"
+       ]
+      },
+      {
+       "k": "发言",
+       "g": "to speak (at a meeting or in class); a speech",
+       "s": "开会 时 ， 请 大家 一 个 一 个 地 发言 ， 不要 同时 说 。",
+       "e": "At the meeting, please speak one at a time, not all at once.",
+       "x": [
+        "起飞",
+        "开花"
+       ]
+      },
+      {
+       "k": "分享",
+       "g": "to share",
+       "s": "她 喜欢 在 网上 和 朋友 们 分享 旅行 照片 。",
+       "e": "She likes sharing travel photos with friends online.",
+       "x": [
+        "庆祝",
+        "达到"
+       ]
+      },
+      {
+       "k": "道理",
+       "g": "reason, sense, principle",
+       "s": "妈妈 说 的 话 很 有 道理 ， 我 决定 听 她 的 。",
+       "e": "What Mum said makes a lot of sense, so I've decided to listen to her.",
+       "x": [
+        "距离",
+        "温度"
+       ]
+      },
+      {
+       "k": "学者",
+       "g": "scholar",
+       "s": "这 位 学者 研究 中国 历史 三十 多 年 ， 写 了 很多 书 。",
+       "e": "This scholar has studied Chinese history for over thirty years and written many books.",
+       "x": [
+        "顾客",
+        "婴儿"
+       ]
+      },
+      {
+       "k": "知名",
+       "g": "well-known, famous",
+       "s": "她 是 一 位 知名 作家 ， 几乎 人人 都 读过 她 的 小说 。",
+       "e": "She is a well-known writer; almost everyone has read her novels.",
+       "x": [
+        "方便",
+        "详细"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "不是……，而是……",
+      "n": "\"Not … but rather …\". The first part is denied and the second is the truth. Compare 不是……就是……, which means \"either … or …\".",
+      "ex": [
+       {
+        "s": "他 不是 不 想 来 ， 而是 没有 时间 。",
+        "e": "It isn't that he doesn't want to come; he just doesn't have time."
+       },
+       {
+        "s": "学 书法 最 重要 的 不是 速度 ， 而是 耐心 。",
+        "e": "What matters most in learning calligraphy is not speed but patience."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "马克",
+       "s": "晓雨 ， 周日 的 讲座 请 了 谁 ？",
+       "e": "Xiaoyu, who's been invited to give Sunday's talk?"
+      },
+      {
+       "w": "林晓雨",
+       "s": "一 位 知名 学者 ， 他 研究 茶 文化 三十 年 了 。",
+       "e": "A well-known scholar. He's been studying tea culture for thirty years."
+      },
+      {
+       "w": "马克",
+       "s": "他 会 讲 什么 ？",
+       "e": "What will he talk about?"
+      },
+      {
+       "w": "林晓雨",
+       "s": "讲述 老 茶馆 的 历史 ， 也 分享 自己 的 经历 。",
+       "e": "He'll tell the history of old teahouses and share his own experiences."
+      },
+      {
+       "w": "马克",
+       "s": "听众 可以 发言 吗 ？",
+       "e": "Can the audience speak?"
+      },
+      {
+       "w": "林晓雨",
+       "s": "当然 ， 最后 半 个 小时 大家 一起 讨论 。",
+       "e": "Of course. We'll all have a discussion in the last half hour."
+      },
+      {
+       "w": "马克",
+       "s": "那 我 早点儿 来 ， 坐 第一 排 。",
+       "e": "Then I'll come early and sit in the front row."
+      },
+      {
+       "w": "林晓雨",
+       "s": "有 道理 ， 来 晚 了 就 没有 座位 了 。",
+       "e": "Good thinking. If you're late there won't be any seats left."
+      }
+     ],
+     "qs": [
+      {
+       "q": "这位学者研究什么？",
+       "o": [
+        "茶文化",
+        "书法",
+        "现代音乐"
+       ],
+       "a": 0
+      },
+      {
+       "q": "讲座最后半个小时做什么？",
+       "o": [
+        "一起喝酒",
+        "一起讨论",
+        "参观茶馆"
+       ],
+       "a": 1
+      }
+     ]
+    }
+   ],
+   "story": {
+    "en": "The First Class",
+    "zh": "第一堂课",
+    "p": [
+     {
+      "s": "星期六 早上 ， 清风 茶馆 的 门口 挂出 一 块 新 牌子 ： “ 茶艺 课 、 书法 课 ， 今天 开始 。 ”",
+      "e": "On Saturday morning a new sign went up at the door of the Qingfeng Teahouse: “Tea and calligraphy classes start today.”"
+     },
+     {
+      "s": "晓雨 准备 了 二十 册 教材 ， 可是 到 了 九 点 ， 只 来 了 三 个 人 。 “ 是 不 是 没 人 想 学 ？ ” 她 的 语气 有点儿 急 。",
+      "e": "Xiaoyu had prepared twenty copies of the textbook, but by nine o'clock only three people had come. “Does nobody want to learn?” she said, sounding anxious."
+     },
+     {
+      "s": "“ 第一 阶段 ， 人 少 很 正常 。 ” 姥姥 笑 着 说 。 她 没有 讲 大 道理 ， 只 教 大家 怎么 安静 地 倒 一 杯 茶 。",
+      "e": "“It's normal to have few people at the first stage,” said Grandma with a smile. She didn't lecture anyone; she simply taught everyone how to pour a cup of tea quietly."
+     },
+     {
+      "s": "然后 ， 马克 写 了 一 个 大大 的 “ 静 ” 字 。 一 个 上 幼儿园 的 小 女孩儿 只 认识 左边 ， 大声 念 ： “ 青 ！ ” 大家 都 笑 了 。",
+      "e": "Then Mark wrote a big character: 静 (jìng, “quiet”). A little girl from kindergarten, who only knew the left half, read out loudly: “Qīng!” Everyone laughed."
+     },
+     {
+      "s": "“ 读音 不 对 ， 但 你 认识 一半 了 ！ ” 王大爷 说 。 马克 在 旁边 写上 拼音 ， 小 女孩儿 反复 念 了 十几 遍 。",
+      "e": "“That's not how you say it, but you know half of it!” said Grandpa Wang. Mark wrote the pinyin beside it, and the little girl read it over and over, a dozen times or more."
+     },
+     {
+      "s": "下课 前 ， 大家 分享 自己 写 的 字 。 女孩儿 的 妈妈 小声 说 ： “ 她 平时 五 分钟 也 坐 不 住 ， 今天 却 坐 了 一 个 小时 。 ”",
+      "e": "Before class ended, everyone shared the characters they had written. The girl's mother whispered, “She usually can't sit still for five minutes, but today she sat for a whole hour.”"
+     },
+     {
+      "s": "第二 天 ， 晓雨 打开 手机 ， 吓 了 一 跳 ： 报名 的 人 超过 了 一百 个 ！ “ 快 ， 补充 教材 ！ ” 她 大声 喊 。",
+      "e": "The next day Xiaoyu opened her phone and got a shock: more than a hundred people had signed up! “Quick, we need more textbooks!” she shouted."
+     }
+    ],
+    "qs": [
+     {
+      "q": "第一天九点来了几个人？",
+      "o": [
+       "二十个",
+       "三个",
+       "一百个"
+      ],
+      "a": 1
+     },
+     {
+      "q": "小女孩儿把“静”念成了什么？",
+      "o": [
+       "净",
+       "茶",
+       "青"
+      ],
+      "a": 2
+     },
+     {
+      "q": "小女孩儿的妈妈为什么吃惊？",
+      "o": [
+       "孩子坐了一个小时",
+       "孩子哭了",
+       "孩子学会了倒茶"
+      ],
+      "a": 0
+     }
+    ]
+   }
+  },
+  {
+   "en": "Mark's thesis",
+   "zh": "马克的论文",
+   "lessons": [
+    {
+     "en": "Credits and worries",
+     "zh": "学分的烦恼",
+     "words": [
+      {
+       "k": "学分",
+       "g": "course credit",
+       "s": "这 门 课 有 三 个 学分 ， 考试 通过 才 能 拿到 。",
+       "e": "This course is worth three credits, and you only get them if you pass the exam.",
+       "x": [
+        "季节",
+        "年龄"
+       ]
+      },
+      {
+       "k": "学科",
+       "g": "academic subject, discipline",
+       "s": "数学 是 一 门 基础 学科 ， 很多 专业 都 要 学 。",
+       "e": "Maths is a basic subject that many degree programmes require.",
+       "x": [
+        "楼层",
+        "季节"
+       ]
+      },
+      {
+       "k": "学历",
+       "g": "educational background, academic qualifications",
+       "s": "这 份 工作 对 学历 要求 很 高 ， 至少 要 硕士 毕业 。",
+       "e": "This job has high academic requirements: you need at least a master's degree.",
+       "x": [
+        "身高",
+        "性别"
+       ]
+      },
+      {
+       "k": "学年",
+       "g": "academic year",
+       "s": "新 学年 开始 了 ， 校园 里 来 了 许多 新生 。",
+       "e": "The new academic year has begun, and many new students have arrived on campus.",
+       "x": [
+        "顾客",
+        "座位"
+       ]
+      },
+      {
+       "k": "录取",
+       "g": "to admit, to accept (a student or candidate)",
+       "s": "他 被 北京 的 一 所 大学 录取 了 ， 全家人 都 很 高兴 。",
+       "e": "He has been accepted by a university in Beijing, and the whole family is delighted.",
+       "x": [
+        "出版",
+        "复印"
+       ]
+      },
+      {
+       "k": "及格",
+       "g": "to pass (a test)",
+       "s": "这次 考试 六十 分 及格 ， 我 只 得 了 五十八 分 。",
+       "e": "The pass mark for this exam was sixty, and I only got fifty-eight.",
+       "x": [
+        "放学",
+        "出生"
+       ]
+      },
+      {
+       "k": "测",
+       "g": "to measure, to test",
+       "s": "护士 给 他 测 了 一下 体温 ， 三十九 度 。",
+       "e": "The nurse took his temperature: thirty-nine degrees.",
+       "x": [
+        "穿",
+        "喂"
+       ]
+      },
+      {
+       "k": "咨询",
+       "g": "to consult, to ask for advice",
+       "s": "关于 留学 的 问题 ， 你 可以 打电话 咨询 一下 学校 。",
+       "e": "For questions about studying abroad, you can call the school for advice.",
+       "x": [
+        "打扫",
+        "代替"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "一旦……就……",
+      "n": "\"Once …, then …\". It stresses that when something happens, the result follows at once or is hard to undo. The first part is often a condition that has not happened yet.",
+      "ex": [
+       {
+        "s": "一旦 考试 不 及格 ， 就 拿 不 到 学分 。",
+        "e": "Once you fail the exam, you won't get the credits."
+       },
+       {
+        "s": "这 种 习惯 一旦 养成 ， 就 很 难 改变 。",
+        "e": "Once this kind of habit is formed, it's hard to change."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "马克",
+       "s": "王 老师 ， 我 想 咨询 一下 毕业 的 要求 。",
+       "e": "Teacher Wang, I'd like to ask about the graduation requirements."
+      },
+      {
+       "w": "王老师",
+       "s": "这个 学年 你 还 差 几 个 学分 ？",
+       "e": "How many credits do you still need this academic year?"
+      },
+      {
+       "w": "马克",
+       "s": "还 差 四 个 。 有 一 门 课 我 没 及格 。",
+       "e": "Four more. I failed one course."
+      },
+      {
+       "w": "王老师",
+       "s": "别 着急 ， 下 个 月 可以 再 考 一 次 。",
+       "e": "Don't worry, you can take the exam again next month."
+      },
+      {
+       "w": "马克",
+       "s": "没有 硕士 学历 ， 我 怕 找 不 到 工作 。",
+       "e": "Without a master's degree, I'm afraid I won't find a job."
+      },
+      {
+       "w": "王老师",
+       "s": "那 你 的 论文 打算 写 什么 ？",
+       "e": "So what do you plan to write your thesis on?"
+      },
+      {
+       "w": "马克",
+       "s": "写 一 家 北京 的 老 茶馆 。",
+       "e": "An old teahouse in Beijing."
+      }
+     ],
+     "qs": [
+      {
+       "q": "马克还差几个学分？",
+       "o": [
+        "两个",
+        "四个",
+        "六个"
+       ],
+       "a": 1
+      },
+      {
+       "q": "马克的论文打算写什么？",
+       "o": [
+        "加拿大的历史",
+        "怎么找工作",
+        "北京的老茶馆"
+       ],
+       "a": 2
+      }
+     ]
+    },
+    {
+     "en": "Three hundred questionnaires",
+     "zh": "三百份问卷",
+     "words": [
+      {
+       "k": "问卷",
+       "g": "questionnaire",
+       "s": "请 花 五 分钟 填写 这 份 问卷 ， 告诉 我们 您 的 意见 。",
+       "e": "Please take five minutes to fill in this questionnaire and tell us what you think.",
+       "x": [
+        "现金",
+        "礼物"
+       ]
+      },
+      {
+       "k": "询问",
+       "g": "to ask, to enquire",
+       "s": "一 位 游客 向 警察 询问 去 车站 的 路 。",
+       "e": "A tourist asked a police officer the way to the station.",
+       "x": [
+        "庆祝",
+        "达到"
+       ]
+      },
+      {
+       "k": "表明",
+       "g": "to show, to indicate, to make clear",
+       "s": "研究 表明 ， 每天 走路 对 心脏 有 好处 。",
+       "e": "Research shows that walking every day is good for the heart.",
+       "x": [
+        "邀请",
+        "拒绝"
+       ]
+      },
+      {
+       "k": "反映",
+       "g": "to reflect, to mirror",
+       "s": "这 部 小说 真实 地 反映 了 当时 农村 的 生活 。",
+       "e": "This novel truthfully reflects rural life at that time.",
+       "x": [
+        "通知",
+        "庆祝"
+       ]
+      },
+      {
+       "k": "分布",
+       "g": "to be distributed, to be spread over",
+       "s": "这 种 植物 主要 分布 在 南方 的 山区 。",
+       "e": "This plant is found mainly in the mountain areas of the south.",
+       "x": [
+        "发言",
+        "毕业"
+       ]
+      },
+      {
+       "k": "分类",
+       "g": "to sort, to classify",
+       "s": "扔 垃圾 以前 ， 请 先 把 垃圾 分类 。",
+       "e": "Please sort your rubbish before throwing it away.",
+       "x": [
+        "见面",
+        "及格"
+       ]
+      },
+      {
+       "k": "显示",
+       "g": "to show, to display",
+       "s": "手机 上 显示 现在 的 气温 是 零下 五 度 。",
+       "e": "The phone shows that the temperature is five below zero.",
+       "x": [
+        "邀请",
+        "后悔"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "调查显示 / 表明，…… vs 反映了……",
+      "n": "显示 and 表明 are followed by a whole statement (the finding), often after a comma. 反映 normally takes a noun phrase (what is mirrored), as in 反映了……的变化.",
+      "ex": [
+       {
+        "s": "调查 显示 ， 大部分 顾客 是 年轻人 。",
+        "e": "The survey shows that most of the customers are young people."
+       },
+       {
+        "s": "这个 结果 反映 了 年轻人 生活 习惯 的 变化 。",
+        "e": "This result reflects a change in young people's habits."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "马克",
+       "s": "陈浩 ， 帮 我 看看 这些 问卷 吧 。",
+       "e": "Chen Hao, help me look through these questionnaires."
+      },
+      {
+       "w": "陈浩",
+       "s": "这么 多 ！ 一共 多少 份 ？",
+       "e": "So many! How many are there altogether?"
+      },
+      {
+       "w": "马克",
+       "s": "三百 份 。 我 在 门口 询问 了 一 个 星期 。",
+       "e": "Three hundred. I spent a week asking people at the door."
+      },
+      {
+       "w": "陈浩",
+       "s": "先 按 年龄 分类 ， 再 看 结果 。",
+       "e": "Sort them by age first, then look at the results."
+      },
+      {
+       "w": "马克",
+       "s": "结果 显示 ， 一半 客人 是 年轻人 。",
+       "e": "The results show that half the customers are young people."
+      },
+      {
+       "w": "陈浩",
+       "s": "他们 都 住 在 附近 吗 ？",
+       "e": "Do they all live nearby?"
+      },
+      {
+       "w": "马克",
+       "s": "不 ， 分布 在 全市 各 个 区 。",
+       "e": "No, they're spread across every district of the city."
+      },
+      {
+       "w": "陈浩",
+       "s": "这 表明 ， 喜欢 茶馆 的 不 只是 老 邻居 。",
+       "e": "That shows it's not only old neighbours who like the teahouse."
+      }
+     ],
+     "qs": [
+      {
+       "q": "他们先按什么分类？",
+       "o": [
+        "姓名",
+        "地址",
+        "年龄"
+       ],
+       "a": 2
+      },
+      {
+       "q": "来茶馆的年轻人住在哪儿？",
+       "o": [
+        "全市各个区",
+        "都在茶馆附近",
+        "外地"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "A title that is too big",
+     "zh": "题目太大了",
+     "words": [
+      {
+       "k": "论文",
+       "g": "thesis, academic paper",
+       "s": "为了 写 毕业 论文 ， 她 在 图书馆 查 了 三 个 月 资料 。",
+       "e": "To write her thesis, she spent three months looking up material in the library.",
+       "x": [
+        "签证",
+        "证件"
+       ]
+      },
+      {
+       "k": "题目",
+       "g": "title, topic; exam question",
+       "s": "老师 给 的 作文 题目 是 “ 我 的 家乡 ” 。",
+       "e": "The essay topic the teacher gave was \"My home town\".",
+       "x": [
+        "温度",
+        "地址"
+       ]
+      },
+      {
+       "k": "标题",
+       "g": "headline, title, heading",
+       "s": "这 条 新闻 的 标题 很 吸引 人 ， 内容 却 很 无聊 。",
+       "e": "The headline of this news story is eye-catching, but the content is boring.",
+       "x": [
+        "温度",
+        "邻居"
+       ]
+      },
+      {
+       "k": "背景",
+       "g": "background",
+       "s": "这 张 照片 的 背景 是 长城 ， 拍 得 很 美 。",
+       "e": "The background of this photo is the Great Wall; it's beautifully taken.",
+       "x": [
+        "价格",
+        "日期"
+       ]
+      },
+      {
+       "k": "分析",
+       "g": "to analyse",
+       "s": "专家 仔细 分析 了 这次 事故 的 原因 。",
+       "e": "The experts carefully analysed the causes of the accident.",
+       "x": [
+        "庆祝",
+        "邀请"
+       ]
+      },
+      {
+       "k": "写作",
+       "g": "to write (as a craft); writing",
+       "s": "她 从小 喜欢 写作 ， 二十 岁 就 出版 了 第一 本 小说 。",
+       "e": "She has loved writing since childhood and published her first novel at twenty.",
+       "x": [
+        "游泳",
+        "做饭"
+       ]
+      },
+      {
+       "k": "修改",
+       "g": "to revise, to correct, to amend",
+       "s": "这 篇 文章 我 修改 了 五 遍 ， 老师 才 满意 。",
+       "e": "I revised this article five times before the teacher was satisfied.",
+       "x": [
+        "庆祝",
+        "拜访"
+       ]
+      },
+      {
+       "k": "学术",
+       "g": "academic, scholarly; learning",
+       "s": "这 本 杂志 专门 发表 学术 文章 ， 普通 读者 很 难 看 懂 。",
+       "e": "This journal only publishes academic articles, which ordinary readers find hard to understand.",
+       "x": [
+        "新鲜",
+        "干燥"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "从……来看",
+      "n": "\"Judging from …, from the point of view of …\". It gives the basis for a judgement and is followed by a comma and the conclusion. It is about evidence; for a person's opinion use 在……看来.",
+      "ex": [
+       {
+        "s": "从 目前 的 情况 来看 ， 比赛 可能 会 推迟 。",
+        "e": "Judging from the present situation, the match may be postponed."
+       },
+       {
+        "s": "从 问卷 结果 来看 ， 大家 对 茶馆 很 满意 。",
+        "e": "Judging from the survey results, people are very satisfied with the teahouse."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "王老师",
+       "s": "马克 ， 你 的 论文 我 看 完 了 。",
+       "e": "Mark, I've finished reading your thesis."
+      },
+      {
+       "w": "马克",
+       "s": "怎么样 ？ 需要 修改 吗 ？",
+       "e": "How is it? Does it need changes?"
+      },
+      {
+       "w": "王老师",
+       "s": "分析 很 好 ， 但是 题目 太 大 了 。",
+       "e": "The analysis is good, but the topic is too big."
+      },
+      {
+       "w": "马克",
+       "s": "那 我 改 成 “ 一 家 胡同 茶馆 的 变化 ” ？",
+       "e": "Then shall I change it to \"The Changes in a Hutong Teahouse\"?"
+      },
+      {
+       "w": "王老师",
+       "s": "好 多 了 。 还要 加 一点儿 历史 背景 。",
+       "e": "Much better. You also need to add some historical background."
+      },
+      {
+       "w": "马克",
+       "s": "语言 呢 ？ 我 的 中文 写作 不 太 好 。",
+       "e": "What about the language? My Chinese writing isn't very good."
+      },
+      {
+       "w": "王老师",
+       "s": "有的 地方 不 像 学术 文章 ， 更 像 故事 。",
+       "e": "Some parts are less like an academic paper and more like a story."
+      },
+      {
+       "w": "马克",
+       "s": "因为 那里 每天 都 有 故事 啊 ！",
+       "e": "That's because there are stories there every day!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "王老师觉得原来的题目怎么样？",
+       "o": [
+        "太大了",
+        "太长了",
+        "太无聊了"
+       ],
+       "a": 0
+      },
+      {
+       "q": "王老师要马克加什么？",
+       "o": [
+        "更多照片",
+        "历史背景",
+        "茶馆的地址"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "en": "Press the button",
+     "zh": "按下录音键",
+     "words": [
+      {
+       "k": "录",
+       "g": "to record (sound or video)",
+       "s": "她 把 孩子 唱 的 歌 录 下来 ， 发 给 了 奶奶 。",
+       "e": "She recorded the song her child sang and sent it to Grandma.",
+       "x": [
+        "穿",
+        "喝"
+       ]
+      },
+      {
+       "k": "录音",
+       "g": "to make a sound recording; recording",
+       "s": "老师 同意 以后 ， 我 才 打开 手机 录音 。",
+       "e": "I only started recording on my phone after the teacher agreed.",
+       "x": [
+        "起飞",
+        "出生"
+       ]
+      },
+      {
+       "k": "记录",
+       "g": "to record, to take notes; record",
+       "s": "她 每天 用 日记 记录 孩子 的 变化 。",
+       "e": "Every day she records the changes in her child in a diary.",
+       "x": [
+        "庆祝",
+        "邀请"
+       ]
+      },
+      {
+       "k": "细节",
+       "g": "detail",
+       "s": "这 部 电影 的 细节 很 真实 ， 连 桌上 的 旧 报纸 都 是 当时 的 。",
+       "e": "The details in this film are very true to life; even the old newspapers on the table are from the period.",
+       "x": [
+        "票价",
+        "顾客"
+       ]
+      },
+      {
+       "k": "键",
+       "g": "key, button",
+       "s": "电脑 上 的 这个 键 坏 了 ， 怎么 按 都 没 反应 。",
+       "e": "This key on the computer is broken; however you press it, nothing happens.",
+       "x": [
+        "碗",
+        "床"
+       ]
+      },
+      {
+       "k": "复制",
+       "g": "to copy, to duplicate",
+       "s": "你 把 这 段 文字 复制 到 新 文件 里 就 行 了 。",
+       "e": "Just copy this passage into a new file and you're done.",
+       "x": [
+        "降落",
+        "毕业"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "动词 + 下来",
+      "n": "After verbs such as 记, 录, 写, 拍 and 画, 下来 means the action fixes something so that it is kept. In a 把 sentence, 下来 comes right after the verb.",
+      "ex": [
+       {
+        "s": "请 把 老师 说 的 重点 记 下来 。",
+        "e": "Please write down the main points the teacher made."
+       },
+       {
+        "s": "这么 美 的 景色 ， 我 一定 要 画 下来 。",
+        "e": "Such beautiful scenery! I must paint it."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "马克",
+       "s": "姥姥 ， 我 可以 录音 吗 ？",
+       "e": "Grandma, may I record this?"
+      },
+      {
+       "w": "姥姥",
+       "s": "录 吧 ， 不过 我 说话 慢 。",
+       "e": "Go ahead, but I speak slowly."
+      },
+      {
+       "w": "马克",
+       "s": "没关系 ， 按 一下 这个 键 就 开始 了 。",
+       "e": "That's fine. I just press this button and it starts."
+      },
+      {
+       "w": "姥姥",
+       "s": "从 哪儿 说起 呢 ？ 就 说 这 张 老 桌子 吧 。",
+       "e": "Where shall I begin? Let me tell you about this old table."
+      },
+      {
+       "w": "马克",
+       "s": "好 ！ 细节 越 多 越 好 ， 我 都 会 记录 下来 。",
+       "e": "Great! The more details the better. I'll write everything down."
+      },
+      {
+       "w": "姥姥",
+       "s": "说 完 了 能 给 我 听听 吗 ？",
+       "e": "Can I listen to it when I've finished?"
+      },
+      {
+       "w": "马克",
+       "s": "当然 ， 我 给 您 复制 一 份 。",
+       "e": "Of course. I'll make you a copy."
+      }
+     ],
+     "qs": [
+      {
+       "q": "姥姥先说什么？",
+       "o": [
+        "她的家人",
+        "一张老桌子",
+        "茶叶的价格"
+       ],
+       "a": 1
+      },
+      {
+       "q": "马克答应给姥姥什么？",
+       "o": [
+        "一部新手机",
+        "一本日记",
+        "一份录音"
+       ],
+       "a": 2
+      }
+     ]
+    }
+   ],
+   "story": {
+    "en": "One Month Left",
+    "zh": "还有一个月",
+    "p": [
+     {
+      "s": "离 交 论文 只有 一 个 月 了 ， 马克 的 电脑 上 还 只有 一 个 题目 ： “ 清风 茶馆 ” 。",
+      "e": "There was only a month left to hand in the thesis, and all Mark had on his computer was a title: “The Qingfeng Teahouse”."
+     },
+     {
+      "s": "有 一 门 课 没 及格 ， 他 还 差 四 个 学分 。 要是 论文 再 通 不 过 ， 他 今年 就 不 能 毕业 了 。",
+      "e": "He had failed one course and was still four credits short. If his thesis didn't pass either, he wouldn't be able to graduate this year."
+     },
+     {
+      "s": "他 天天 坐 在 角落 里 ， 给 客人 发 问卷 ， 询问 他们 为什么 来 。 结果 显示 ， 大多数 人 的 回答 是 ： “ 喜欢 这里 。 ”",
+      "e": "Every day he sat in a corner handing out questionnaires, asking customers why they came. According to the results, most people's answer was: “I like it here.”"
+     },
+     {
+      "s": "“ 这 算 什么 学术 分析 啊 ！ ” 马克 着急 地 说 。",
+      "e": "“What kind of academic analysis is that!” said Mark in frustration."
+     },
+     {
+      "s": "姥姥 给 他 倒 了 一 杯 茶 ： “ 别 总 问 为什么 。 你 看 ， 王大爷 每天 坐 同 一 个 位子 ， 不用 点 ， 我 就 知道 他 喝 什么 。 ”",
+      "e": "Grandma poured him a cup of tea. “Don't keep asking why. Look, Grandpa Wang sits in the same seat every day. He doesn't need to order; I know what he drinks.”"
+     },
+     {
+      "s": "马克 一下子 明白 了 ， 赶紧 按下 录音 键 。 那天 晚上 ， 他 把 这些 细节 都 记录 下来 ， 一直 写 到 天亮 。",
+      "e": "Suddenly Mark understood, and he quickly pressed the record button. That night he wrote down all these details and kept writing until dawn."
+     },
+     {
+      "s": "一 个 星期 后 ， 老师 打来 电话 。 马克 紧张 得 说 不 出 话 。 “ 需要 修改 的 地方 不少 ， ” 老师 说 ， “ 可是 看 完 以后 ， 我 真 想 去 那 家 茶馆 坐坐 。 ”",
+      "e": "A week later his teacher called. Mark was too nervous to speak. “There's quite a lot to revise,” said the teacher, “but after reading it, I really want to go and sit in that teahouse.”"
+     }
+    ],
+    "qs": [
+     {
+      "q": "马克为什么很担心？",
+      "o": [
+       "他找不到茶馆",
+       "他可能不能毕业",
+       "他的电脑坏了"
+      ],
+      "a": 1
+     },
+     {
+      "q": "姥姥为什么知道王大爷喝什么？",
+      "o": [
+       "他每天都来",
+       "他先打了电话",
+       "他写在问卷上了"
+      ],
+      "a": 0
+     },
+     {
+      "q": "老师看完论文后想做什么？",
+      "o": [
+       "给马克打高分",
+       "让马克换题目",
+       "去茶馆坐坐"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  },
+  {
+   "en": "A poem in an old book",
+   "zh": "旧书里的诗",
+   "lessons": [
+    {
+     "en": "A test without marks",
+     "zh": "没有分数的测试",
+     "words": [
+      {
+       "k": "试卷",
+       "g": "test paper, exam paper",
+       "s": "考试 结束 后 ， 老师 把 试卷 都 收 了 上来 。",
+       "e": "After the exam ended, the teacher collected all the papers.",
+       "x": [
+        "教室",
+        "季节"
+       ]
+      },
+      {
+       "k": "测试",
+       "g": "to test",
+       "s": "新 软件 要 先 测试 几 次 ， 没有 问题 才 能 使用 。",
+       "e": "New software must be tested a few times first and can only be used if there are no problems.",
+       "x": [
+        "庆祝",
+        "后悔"
+       ]
+      },
+      {
+       "k": "程度",
+       "g": "level, degree, extent",
+       "s": "他 的 汉语 已经 达到 了 能 和 中国人 自由 交流 的 程度 。",
+       "e": "His Chinese has reached the level where he can talk freely with Chinese people.",
+       "x": [
+        "温度",
+        "距离"
+       ]
+      },
+      {
+       "k": "强度",
+       "g": "intensity, strength",
+       "s": "医生 说 她 刚 出院 ， 运动 强度 不 能 太 大 。",
+       "e": "The doctor said she had only just left hospital, so her exercise shouldn't be too intense.",
+       "x": [
+        "颜色",
+        "地址"
+       ]
+      },
+      {
+       "k": "性质",
+       "g": "nature, character (of a thing or matter)",
+       "s": "这 两 家 公司 的 性质 不同 ， 一 家 是 国有 的 ， 一 家 是 私人 的 。",
+       "e": "These two companies are different in nature: one is state-owned and the other is private.",
+       "x": [
+        "天气",
+        "皮肤"
+       ]
+      },
+      {
+       "k": "反应",
+       "g": "reaction, response; to react",
+       "s": "听到 这个 好 消息 ， 他 的 反应 很 平静 ， 只是 笑 了 笑 。",
+       "e": "His reaction to the good news was calm; he just smiled.",
+       "x": [
+        "距离",
+        "价格"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "……到……的程度",
+      "n": "\"To the point / degree that …\". An adjective or verb comes before 到, and a clause describing the extreme comes before 的程度. It is stronger and more vivid than simply using 很 or 非常.",
+      "ex": [
+       {
+        "s": "他 累 到 了 站 着 都 能 睡着 的 程度 。",
+        "e": "He was so tired that he could have fallen asleep standing up."
+       },
+       {
+        "s": "这 本 书 还 没有 难 到 看 不 懂 的 程度 。",
+        "e": "This book isn't so difficult that you can't understand it."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "安娜",
+       "s": "马克 ， 明天 的 书法 测试 难 吗 ？",
+       "e": "Mark, is tomorrow's calligraphy test hard?"
+      },
+      {
+       "w": "马克",
+       "s": "不 难 ， 试卷 上 只有 六 个 字 。",
+       "e": "No. There are only six characters on the paper."
+      },
+      {
+       "w": "安娜",
+       "s": "我 最近 练习 强度 太 大 ， 手 都 疼 了 。",
+       "e": "I've been practising so intensively lately that my hand hurts."
+      },
+      {
+       "w": "马克",
+       "s": "别 紧张 ， 它 的 性质 和 考试 不同 ， 没有 分数 。",
+       "e": "Don't be nervous. It's different in nature from an exam. There are no marks."
+      },
+      {
+       "w": "安娜",
+       "s": "那 为什么 还要 测试 呢 ？",
+       "e": "Then why have a test at all?"
+      },
+      {
+       "w": "马克",
+       "s": "老师 想 了解 大家 的 程度 ， 再 安排 新 课 。",
+       "e": "The teacher wants to know everyone's level before arranging new lessons."
+      },
+      {
+       "w": "安娜",
+       "s": "太 好 了 ！ 今晚 我 能 睡 个 好 觉 了 。",
+       "e": "Wonderful! I'll be able to sleep well tonight."
+      }
+     ],
+     "qs": [
+      {
+       "q": "安娜怎么了？",
+       "o": [
+        "她忘了带笔",
+        "她的手疼",
+        "她没有报名"
+       ],
+       "a": 1
+      },
+      {
+       "q": "老师为什么安排这次测试？",
+       "o": [
+        "想了解大家的程度",
+        "想选出第一名",
+        "想多收学费"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "On the top shelf",
+     "zh": "书架上的旧书",
+     "words": [
+      {
+       "k": "图书",
+       "g": "books (collectively)",
+       "s": "这 家 书店 有 十万 多 种 图书 ， 读者 常常 在 这里 坐 一 整天 。",
+       "e": "This bookshop has over a hundred thousand titles, and readers often sit here all day.",
+       "x": [
+        "季节",
+        "城市"
+       ]
+      },
+      {
+       "k": "出版",
+       "g": "to publish",
+       "s": "他 的 第二 本 小说 下 个 月 就要 出版 了 。",
+       "e": "His second novel will be published next month.",
+       "x": [
+        "出生",
+        "降落"
+       ]
+      },
+      {
+       "k": "标志",
+       "g": "sign, symbol, mark; to mark",
+       "s": "看到 这个 红色 的 标志 ， 就 说明 这里 禁止 停车 。",
+       "e": "If you see this red sign, it means parking is not allowed here.",
+       "x": [
+        "味道",
+        "语气"
+       ]
+      },
+      {
+       "k": "表面",
+       "g": "surface; outward appearance",
+       "s": "别 只 看 事情 的 表面 ， 要 想想 真正 的 原因 。",
+       "e": "Don't just look at the surface of things; think about the real reasons.",
+       "x": [
+        "价格",
+        "性别"
+       ]
+      },
+      {
+       "k": "反",
+       "g": "reversed, the wrong way round; to oppose",
+       "s": "你 的 衣服 穿 反 了 ， 快 去 洗手间 换 过来 。",
+       "e": "You've got your top on the wrong way round. Go to the bathroom and change it.",
+       "x": [
+        "饱",
+        "懂"
+       ]
+      },
+      {
+       "k": "疑问",
+       "g": "question, doubt",
+       "s": "如果 你 对 合同 还 有 疑问 ， 可以 直接 问 律师 。",
+       "e": "If you still have questions about the contract, you can ask the lawyer directly.",
+       "x": [
+        "温度",
+        "味道"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "难怪……，（原来）……",
+      "n": "\"No wonder …\". Use it when you have just found out the reason for something that puzzled you. The reason can come before or after; it is often introduced by 原来.",
+      "ex": [
+       {
+        "s": "难怪 他 汉语 这么 好 ， 原来 他 在 北京 住 了 十 年 。",
+        "e": "No wonder his Chinese is so good: it turns out he lived in Beijing for ten years."
+       },
+       {
+        "s": "外面 下雪 了 ， 难怪 这么 冷 。",
+        "e": "It's snowing outside. No wonder it's so cold."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "马克",
+       "s": "晓雨 ， 这 箱 旧 图书 要 放 在 哪儿 ？",
+       "e": "Xiaoyu, where should this box of old books go?"
+      },
+      {
+       "w": "林晓雨",
+       "s": "放 在 书架 上 吧 。 哎 ， 那 本 你 放 反 了 。",
+       "e": "On the shelf. Oh, you've put that one in the wrong way round."
+      },
+      {
+       "w": "马克",
+       "s": "这 本 真 旧 ， 表面 都 是 土 。",
+       "e": "This one is really old. The cover is all dusty."
+      },
+      {
+       "w": "林晓雨",
+       "s": "看看 是 哪 年 出版 的 。",
+       "e": "See what year it was published."
+      },
+      {
+       "w": "马克",
+       "s": "一九七八 年 ， 难怪 纸 都 黄 了 。",
+       "e": "1978. No wonder the paper has turned yellow."
+      },
+      {
+       "w": "林晓雨",
+       "s": "这个 小 标志 是 什么 ？ 像 一 片 茶叶 。",
+       "e": "What's this little symbol? It looks like a tea leaf."
+      },
+      {
+       "w": "马克",
+       "s": "我 也 有 这个 疑问 。 去 问问 姥姥 吧 。",
+       "e": "I was wondering that too. Let's go and ask Grandma."
+      }
+     ],
+     "qs": [
+      {
+       "q": "这本书是哪年出版的？",
+       "o": [
+        "一九六八年",
+        "一九八七年",
+        "一九七八年"
+       ],
+       "a": 2
+      },
+      {
+       "q": "书上的小标志像什么？",
+       "o": [
+        "一片茶叶",
+        "一个月亮",
+        "一只鸟"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "What a poem says",
+     "zh": "读懂一首诗",
+     "words": [
+      {
+       "k": "思想",
+       "g": "thought, ideas, thinking",
+       "s": "这 本 书 介绍 了 孔子 的 思想 ， 读 起来 很 有意思 。",
+       "e": "This book introduces the ideas of Confucius and is an interesting read.",
+       "x": [
+        "身高",
+        "皮肤"
+       ]
+      },
+      {
+       "k": "深刻",
+       "g": "deep, profound",
+       "s": "那次 旅行 给 我 留下 了 深刻 的 印象 ， 我 永远 不 会 忘记 。",
+       "e": "That trip left a deep impression on me, and I'll never forget it.",
+       "x": [
+        "整齐",
+        "便宜"
+       ]
+      },
+      {
+       "k": "深入",
+       "g": "to go deep into; thorough, in-depth",
+       "s": "记者 深入 农村 ， 了解 农民 的 真实 生活 。",
+       "e": "The journalist went deep into the countryside to learn about farmers' real lives.",
+       "x": [
+        "毕业",
+        "出版"
+       ]
+      },
+      {
+       "k": "表达",
+       "g": "to express",
+       "s": "他 送 了 一 束 花 ， 表达 对 老师 的 感谢 。",
+       "e": "He gave a bunch of flowers to express his thanks to his teacher.",
+       "x": [
+        "生产",
+        "打印"
+       ]
+      },
+      {
+       "k": "描述",
+       "g": "to describe",
+       "s": "请 你 描述 一下 ， 那个 人 长 什么 样子 。",
+       "e": "Please describe what that person looked like.",
+       "x": [
+        "庆祝",
+        "打扫"
+       ]
+      },
+      {
+       "k": "轻重",
+       "g": "weight; degree of seriousness; proper limits",
+       "s": "他 说话 不 知 轻重 ， 常常 让 别人 难受 。",
+       "e": "He speaks without thinking how his words will land, and often upsets people.",
+       "x": [
+        "左右",
+        "颜色"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "与其……，不如……",
+      "n": "\"Rather than …, it would be better to …\". The speaker compares two choices and prefers the second one, after 不如. With 说, as in 与其说……不如说……, it means \"not so much … as …\".",
+      "ex": [
+       {
+        "s": "与其 在 家 着急 ， 不如 出去 走走 。",
+        "e": "Rather than worrying at home, it'd be better to go out for a walk."
+       },
+       {
+        "s": "与其 说 这 是 一 首 诗 ， 不如 说 是 一 封 信 。",
+        "e": "This is not so much a poem as a letter."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "马克",
+       "s": "张 老师 ， 这 首 诗 在 描述 什么 ？",
+       "e": "Teacher Zhang, what is this poem describing?"
+      },
+      {
+       "w": "张老师",
+       "s": "看 起来 在 写 月亮 ， 其实 在 表达 想家 的 感情 。",
+       "e": "It seems to be about the moon, but it's really expressing homesickness."
+      },
+      {
+       "w": "马克",
+       "s": "才 二十 个 字 ， 感情 却 这么 深刻 ！",
+       "e": "Only twenty characters, yet the feeling is so deep!"
+      },
+      {
+       "w": "张老师",
+       "s": "所以 要 慢慢 读 ， 深入 理解 每 个 字 。",
+       "e": "That's why you should read slowly and understand each word in depth."
+      },
+      {
+       "w": "马克",
+       "s": "用 毛笔 写 的 时候 ， 要 注意 什么 ？",
+       "e": "What should I watch out for when I write it with a brush?"
+      },
+      {
+       "w": "张老师",
+       "s": "注意 用 笔 的 轻重 。 “ 月 ” 字 要 轻 一点儿 。",
+       "e": "Pay attention to how heavily you press. The character for \"moon\" should be a bit lighter."
+      },
+      {
+       "w": "马克",
+       "s": "明白 了 ， 我 再 写 一 遍 。",
+       "e": "I see. I'll write it once more."
+      }
+     ],
+     "qs": [
+      {
+       "q": "这首诗其实在表达什么？",
+       "o": [
+        "对朋友的感谢",
+        "想家的感情",
+        "对春天的喜爱"
+       ],
+       "a": 1
+      },
+      {
+       "q": "哪个字要写得轻一点儿？",
+       "o": [
+        "人",
+        "家",
+        "月"
+       ],
+       "a": 2
+      }
+     ]
+    },
+    {
+     "en": "After all these years",
+     "zh": "多年以后",
+     "words": [
+      {
+       "k": "分别",
+       "g": "to part, to say goodbye; separately",
+       "s": "他们 在 机场 分别 的 时候 ， 两 个 人 都 哭 了 。",
+       "e": "When they said goodbye at the airport, both of them cried.",
+       "x": [
+        "及格",
+        "营业"
+       ]
+      },
+      {
+       "k": "分离",
+       "g": "to separate, to be apart",
+       "s": "战争 让 这 对 兄弟 分离 了 三十 年 。",
+       "e": "The war kept the two brothers apart for thirty years.",
+       "x": [
+        "毕业",
+        "开业"
+       ]
+      },
+      {
+       "k": "意外",
+       "g": "unexpected, surprised; accident",
+       "s": "在 国外 的 街上 遇见 老 同学 ， 我 感到 很 意外 。",
+       "e": "I was very surprised to run into an old classmate on a street abroad.",
+       "x": [
+        "详细",
+        "整齐"
+       ]
+      },
+      {
+       "k": "意识",
+       "g": "to realise, to be aware (意识到); awareness",
+       "s": "到 了 机场 ， 他 才 意识 到 自己 忘 了 带 护照 。",
+       "e": "Only when he got to the airport did he realise he had forgotten his passport.",
+       "x": [
+        "邀请",
+        "描述"
+       ]
+      },
+      {
+       "k": "记忆",
+       "g": "memory; to remember",
+       "s": "那 年 夏天 的 大雨 ， 一直 留 在 我 的 记忆 里 。",
+       "e": "The heavy rain that summer has always stayed in my memory.",
+       "x": [
+        "冰箱",
+        "性别"
+       ]
+      },
+      {
+       "k": "强大",
+       "g": "strong, powerful",
+       "s": "有 家人 的 支持 ， 她 的 内心 变 得 越来越 强大 。",
+       "e": "With her family's support, she has grown stronger and stronger inside.",
+       "x": [
+        "便宜",
+        "详细"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "要不是……，就……",
+      "n": "\"If it hadn't been for …\". It describes something that really did happen and imagines the opposite result. 就 goes after the subject of the second part.",
+      "ex": [
+       {
+        "s": "要不是 你 提醒 我 ， 我 就 忘 了 带 钥匙 。",
+        "e": "If you hadn't reminded me, I would have forgotten my keys."
+       },
+       {
+        "s": "要不是 堵车 ， 我们 早 就 到 了 。",
+        "e": "If it weren't for the traffic, we would have been there long ago."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "林晓雨",
+       "s": "王大爷 ， 您 和 老 同学 见面 了 吗 ？",
+       "e": "Grandpa Wang, did you meet your old classmate?"
+      },
+      {
+       "w": "王大爷",
+       "s": "见 了 ！ 我们 分别 三十 年 了 。",
+       "e": "I did! It's been thirty years since we parted."
+      },
+      {
+       "w": "林晓雨",
+       "s": "他 还 认识 您 吗 ？",
+       "e": "Did he still recognise you?"
+      },
+      {
+       "w": "王大爷",
+       "s": "他 马上 叫出 了 我 的 名字 ， 真 让 我 意外 。",
+       "e": "He called out my name at once. I was so surprised."
+      },
+      {
+       "w": "林晓雨",
+       "s": "说明 您 一直 在 他 的 记忆 里 。",
+       "e": "That shows you've always been in his memory."
+      },
+      {
+       "w": "王大爷",
+       "s": "我 这 才 意识 到 ， 分离 再 久 ， 朋友 还 是 朋友 。",
+       "e": "That's when I realised that however long you're apart, friends are still friends."
+      }
+     ],
+     "qs": [
+      {
+       "q": "王大爷和老同学分别了多少年？",
+       "o": [
+        "十年",
+        "二十年",
+        "三十年"
+       ],
+       "a": 2
+      },
+      {
+       "q": "王大爷为什么感到意外？",
+       "o": [
+        "老同学马上叫出了他的名字",
+        "老同学没有来",
+        "老同学搬到了北京"
+       ],
+       "a": 0
+      }
+     ]
+    }
+   ],
+   "story": {
+    "en": "Clear Wind, Bright Moon",
+    "zh": "清风明月",
+    "p": [
+     {
+      "s": "马克 整理 书架 时 ， 发现 一 本 放 反 的 旧书 。 这 本 图书 是 四十多 年 前 出版 的 ， 表面 全 是 土 。",
+      "e": "While tidying the bookshelf, Mark found an old book put in the wrong way round. It had been published over forty years ago, and its cover was thick with dust."
+     },
+     {
+      "s": "他 刚 打开 ， 一 张 发黄 的 纸 掉 了 出来 。 上面 是 一 首 用 毛笔 写 的 诗 ：",
+      "e": "He had barely opened it when a yellowed sheet of paper fell out. On it was a poem written with a brush:"
+     },
+     {
+      "s": "“ 清风 过 旧 院 ， 明月 照 空 杯 。 茶 冷 人 未 远 ， 何日 故人 归 ？ ” 最后 有 两 个 字 ： 周明 。",
+      "e": "“A clear wind crosses the old courtyard; a bright moon lights the empty cup. The tea is cold, but the one who left is not yet far; when will the old friend return?” At the end were two characters: Zhou Ming."
+     },
+     {
+      "s": "马克 的 心 跳 得 很 快 。 他 意识 到 ， 这 不 只是 在 描述 风景 ， 更 是 在 表达 一 个 人 说 不 出口 的 话 。",
+      "e": "Mark's heart beat fast. He realised that this was not just describing a scene; it was expressing something a person had been unable to say aloud."
+     },
+     {
+      "s": "“ 晓雨 ， 快 来 ！ ” 晓雨 读 完 ， 半天 没有 说话 。 “ 要 不 要 给 姥姥 看 ？ ” 她 心里 也 有 同样 的 疑问 。",
+      "e": "“Xiaoyu, come quickly!” Xiaoyu read it and for a long while said nothing. “Should we show Grandma?” he asked. She was wondering the same thing."
+     },
+     {
+      "s": "没想到 ， 姥姥 已经 站 在 他们 身后 了 。 她 拿过 那 张 纸 ， 反应 平静 得 让 人 意外 。",
+      "e": "They hadn't noticed that Grandma was already standing behind them. She took the sheet of paper, and her reaction was surprisingly calm."
+     },
+     {
+      "s": "“ 这 字 和 我 记忆 里 的 一样 ， 用 笔 不 知 轻重 。 ” 她 轻轻 地 说 ， “ 分别 那天 ， 他 什么 也 没 说 。 原来 都 写 在 这里 了 。 ”",
+      "e": "“The writing is just as I remember it. He never knew how hard to press the brush,” she said softly. “The day we parted, he said nothing at all. So it was all written here.”"
+     },
+     {
+      "s": "她 把 诗 放 回 书 里 ， 转过 身 去 。 晓雨 看见 ， 她 的 手 在 发抖 。",
+      "e": "She put the poem back in the book and turned away. Xiaoyu saw that her hands were trembling."
+     }
+    ],
+    "qs": [
+     {
+      "q": "诗是在哪儿发现的？",
+      "o": [
+       "一本旧书里",
+       "一个木盒子里",
+       "姥姥的手机里"
+      ],
+      "a": 0
+     },
+     {
+      "q": "分别那天，周明做了什么？",
+      "o": [
+       "给姥姥念了诗",
+       "什么也没说",
+       "送给姥姥一杯茶"
+      ],
+      "a": 1
+     },
+     {
+      "q": "看到诗以后，姥姥怎么样？",
+      "o": [
+       "马上大哭起来",
+       "生气地走了",
+       "看起来平静，手却在发抖"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,2060 @@
+{
+ "theme": 11,
+ "units": [
+  {
+   "en": "Building an app",
+   "zh": "做一个应用",
+   "lessons": [
+    {
+     "en": "The old computer",
+     "zh": "旧电脑",
+     "words": [
+      {
+       "k": "计算机",
+       "g": "computer (more formal than 电脑)",
+       "s": "爷爷 第一 次 看见 计算机 的 时候 ， 还 以为 是 一 台 电视 。",
+       "e": "The first time Grandpa saw a computer, he thought it was a television.",
+       "x": [
+        "气温",
+        "习惯"
+       ]
+      },
+      {
+       "k": "键盘",
+       "g": "keyboard",
+       "s": "果汁 流 进 了 键盘 ， 好 几 个 字 都 打 不 出来 。",
+       "e": "Juice got into the keyboard, and several characters won't type.",
+       "x": [
+        "毛巾",
+        "杂志"
+       ]
+      },
+      {
+       "k": "屏幕",
+       "g": "screen",
+       "s": "别 一直 看 手机 屏幕 ， 让 眼睛 休息 一会儿 吧 。",
+       "e": "Don't keep looking at your phone screen; give your eyes a rest.",
+       "x": [
+        "味道",
+        "气候"
+       ]
+      },
+      {
+       "k": "硬件",
+       "g": "hardware",
+       "s": "这 台 电脑 的 硬件 没 问题 ， 是 软件 需要 更新 。",
+       "e": "There's nothing wrong with this computer's hardware; it's the software that needs updating.",
+       "x": [
+        "亲戚",
+        "气候"
+       ]
+      },
+      {
+       "k": "更换",
+       "g": "to replace, to change (a part, equipment)",
+       "s": "手表 不 走 了 ， 可能 需要 更换 电池 。",
+       "e": "The watch has stopped; it may need a new battery.",
+       "x": [
+        "参观",
+        "邀请"
+       ]
+      },
+      {
+       "k": "音量",
+       "g": "volume (of sound)",
+       "s": "已经 十 点 了 ， 请 把 电视 的 音量 调 低 一点儿 。",
+       "e": "It's already ten o'clock. Please turn the TV volume down a little.",
+       "x": [
+        "座位",
+        "节目"
+       ]
+      },
+      {
+       "k": "回收",
+       "g": "to recycle, to take back (used goods)",
+       "s": "旧 手机 不要 随便 扔 ， 可以 送 到 商店 回收 。",
+       "e": "Don't just throw old phones away; you can take them to a shop for recycling.",
+       "x": [
+        "道歉",
+        "起飞"
+       ]
+      },
+      {
+       "k": "倒",
+       "g": "to fall over, to topple (dǎo)",
+       "s": "昨晚 风 太 大 ， 门口 的 自行车 全都 倒 了 。",
+       "e": "The wind was so strong last night that all the bikes by the door fell over.",
+       "x": [
+        "懂",
+        "赢"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "动词 + 得 / 不 + 出来",
+      "n": "出来 after a verb can mean that something is produced or recognised, not only that it physically comes out. Put 得 or 不 in the middle to say whether you can do it. Any 了 goes at the end of the sentence, not after the verb.",
+      "ex": [
+       {
+        "s": "键盘 坏 了 ， 这个 字 打 不 出来 。",
+        "e": "The keyboard is broken, so this character won't type."
+       },
+       {
+        "s": "你 听 得 出来 这 是 谁 的 声音 吗 ？",
+        "e": "Can you tell whose voice this is?"
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "陈浩",
+       "s": "这 台 计算机 是 谁 的 ？ 屏幕 都 坏 了 。",
+       "e": "Whose computer is this? The screen is broken."
+      },
+      {
+       "w": "林晓雨",
+       "s": "是 我 上 大学 时 用 的 。 桌子 倒 了 ， 它 掉 到 了 地上 。",
+       "e": "It's the one I used at university. The desk fell over and it dropped on the floor."
+      },
+      {
+       "w": "陈浩",
+       "s": "键盘 还 能 用 ， 可是 屏幕 得 更换 。",
+       "e": "The keyboard still works, but the screen has to be replaced."
+      },
+      {
+       "w": "林晓雨",
+       "s": "硬件 这么 旧 ， 还 值得 修 吗 ？",
+       "e": "The hardware is so old. Is it still worth repairing?"
+      },
+      {
+       "w": "陈浩",
+       "s": "不 值得 。 修 它 的 钱 差不多 能 买 新 的 了 。",
+       "e": "No. For what the repair costs you could almost buy a new one."
+      },
+      {
+       "w": "林晓雨",
+       "s": "那 就 送 去 回收 吧 。",
+       "e": "Then let's send it for recycling."
+      },
+      {
+       "w": "陈浩",
+       "s": "别 急 ， 先 把 里面 的 照片 保存 下来 。",
+       "e": "Not so fast. Save the photos on it first."
+      },
+      {
+       "w": "林晓雨",
+       "s": "对 ， 差点儿 忘 了 ！",
+       "e": "Right, I almost forgot!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "电脑是怎么坏的？",
+       "o": [
+        "果汁流进去了",
+        "桌子倒了，它掉到了地上",
+        "用得太久了"
+       ],
+       "a": 1
+      },
+      {
+       "q": "送去回收以前，他们要先做什么？",
+       "o": [
+        "保存照片",
+        "更换键盘",
+        "买新屏幕"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "The computer science department",
+     "zh": "计算机系",
+     "words": [
+      {
+       "k": "程序",
+       "g": "program (computer); procedure",
+       "s": "他 写 的 程序 能 帮 老师 自动 检查 作业 。",
+       "e": "The program he wrote can check homework automatically for teachers.",
+       "x": [
+        "日记",
+        "地址"
+       ]
+      },
+      {
+       "k": "从事",
+       "g": "to be engaged in, to work in (a field)",
+       "s": "他 大学 毕业 后 一直 从事 教育 工作 。",
+       "e": "He has worked in education ever since he graduated from university.",
+       "x": [
+        "降落",
+        "见面"
+       ]
+      },
+      {
+       "k": "技能",
+       "g": "skill",
+       "s": "多 学 一 种 技能 ， 将来 找 工作 会 更 容易 。",
+       "e": "If you learn one more skill, finding a job will be easier in the future.",
+       "x": [
+        "心情",
+        "天气"
+       ]
+      },
+      {
+       "k": "系b",
+       "g": "department (of a university) (xì)",
+       "s": "她 考上 了 北京 大学 中文 系 ， 全家 都 很 高兴 。",
+       "e": "She got into the Chinese Department at Peking University, and the whole family is delighted.",
+       "x": [
+        "街",
+        "票"
+       ]
+      },
+      {
+       "k": "实验室",
+       "g": "laboratory",
+       "s": "他们 在 实验室 里 忙 了 一 夜 ， 终于 得到 了 满意 的 结果 。",
+       "e": "They worked in the lab all night and finally got a satisfying result.",
+       "x": [
+        "盒子",
+        "冰箱"
+       ]
+      },
+      {
+       "k": "接触",
+       "g": "to come into contact with, to be exposed to",
+       "s": "因为 工作 关系 ， 她 每天 都 要 接触 很多 外国 客人 。",
+       "e": "Because of her job, she deals with many foreign guests every day.",
+       "x": [
+        "发烧",
+        "毕业"
+       ]
+      },
+      {
+       "k": "先进",
+       "g": "advanced",
+       "s": "这 家 医院 有 最 先进 的 技术 ， 很多 病人 从 外地 赶来 。",
+       "e": "This hospital has the most advanced technology, and many patients come from other places.",
+       "x": [
+        "害羞",
+        "咸"
+       ]
+      },
+      {
+       "k": "早期",
+       "g": "early stage, early period",
+       "s": "这 种 病 如果 在 早期 发现 ， 一般 都 能 治 好 。",
+       "e": "If this disease is found at an early stage, it can usually be cured.",
+       "x": [
+        "刚才",
+        "楼梯"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "在……方面",
+      "n": "\"In the area of…\", \"when it comes to…\". It limits what you say to one field. Put it before the verb, or at the start of the sentence, and do not drop 方面.",
+      "ex": [
+       {
+        "s": "他 在 计算机 方面 很 有 经验 。",
+        "e": "He is very experienced with computers."
+       },
+       {
+        "s": "在 学习 方面 ， 她 从来 不用 父母 担心 。",
+        "e": "When it comes to studying, her parents never have to worry about her."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "马克",
+       "s": "陈浩 ， 你 大学 是 哪个 系 的 ？",
+       "e": "Chen Hao, which department were you in at university?"
+      },
+      {
+       "w": "陈浩",
+       "s": "计算机 系 。 我 高中 就 开始 接触 程序 了 。",
+       "e": "Computer science. I first got into programming back in high school."
+      },
+      {
+       "w": "马克",
+       "s": "那时候 学校 的 电脑 先进 吗 ？",
+       "e": "Were the school's computers advanced back then?"
+      },
+      {
+       "w": "陈浩",
+       "s": "不 先进 ， 实验室 里 只有 十 台 旧 电脑 。",
+       "e": "No, there were only ten old computers in the lab."
+      },
+      {
+       "w": "马克",
+       "s": "毕业 以后 ， 你 一直 从事 软件 工作 ？",
+       "e": "And after you graduated, you always worked in software?"
+      },
+      {
+       "w": "陈浩",
+       "s": "对 ， 直到 来 茶馆 工作 。",
+       "e": "Yes, until I came to work at the teahouse."
+      },
+      {
+       "w": "马克",
+       "s": "茶馆 也 需要 你 的 技能 吗 ？",
+       "e": "Does a teahouse need your skills too?"
+      },
+      {
+       "w": "陈浩",
+       "s": "当然 ， 我 还 学会 了 一 个 新 技能 ： 泡茶 ！",
+       "e": "Of course. And I've learned a new skill as well: making tea!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "陈浩什么时候开始接触程序？",
+       "o": [
+        "小学",
+        "高中",
+        "毕业以后"
+       ],
+       "a": 1
+      },
+      {
+       "q": "陈浩新学会了什么技能？",
+       "o": [
+        "修电脑",
+        "写文章",
+        "泡茶"
+       ],
+       "a": 2
+      }
+     ]
+    },
+    {
+     "en": "Designing the app",
+     "zh": "设计软件",
+     "words": [
+      {
+       "k": "软件",
+       "g": "software, app",
+       "s": "我 想 找 一 个 可以 练习 听力 的 手机 软件 。",
+       "e": "I want to find a phone app I can practise listening with.",
+       "x": [
+        "温度",
+        "饮料"
+       ]
+      },
+      {
+       "k": "功能",
+       "g": "function, feature",
+       "s": "这 块 手表 功能 很 多 ， 不但 能 打 电话 ， 还 能 量 体温 。",
+       "e": "This watch has lots of features: it can make calls and even take your temperature.",
+       "x": [
+        "兴趣",
+        "味道"
+       ]
+      },
+      {
+       "k": "用户",
+       "g": "user",
+       "s": "这个 网站 有 一百万 用户 ， 其中 一半 是 学生 。",
+       "e": "This website has a million users, half of whom are students.",
+       "x": [
+        "风景",
+        "说明书"
+       ]
+      },
+      {
+       "k": "系统",
+       "g": "system",
+       "s": "学校 的 选课 系统 坏 了 ， 大家 都 没 办法 报名 。",
+       "e": "The school's course selection system is down, so nobody can sign up.",
+       "x": [
+        "邻居",
+        "心情"
+       ]
+      },
+      {
+       "k": "操作",
+       "g": "to operate (a machine, software)",
+       "s": "这 台 机器 操作 起来 很 简单 ， 看 一 遍 就 会 。",
+       "e": "This machine is simple to operate; watch once and you'll know how.",
+       "x": [
+        "商量",
+        "表扬"
+       ]
+      },
+      {
+       "k": "收集",
+       "g": "to collect, to gather",
+       "s": "他 从小 就 喜欢 收集 各 国 的 邮票 。",
+       "e": "He has loved collecting stamps from different countries since he was little.",
+       "x": [
+        "允许",
+        "道歉"
+       ]
+      },
+      {
+       "k": "最佳",
+       "g": "best, optimal",
+       "s": "春天 是 去 那里 旅游 的 最佳 时间 。",
+       "e": "Spring is the best time to travel there.",
+       "x": [
+        "害羞",
+        "新鲜"
+       ]
+      },
+      {
+       "k": "模式",
+       "g": "mode; model, pattern",
+       "s": "飞机 起飞 前 ， 请 把 手机 调 成 飞行 模式 。",
+       "e": "Before take-off, please switch your phone to flight mode.",
+       "x": [
+        "态度",
+        "风景"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "动词 + 起来 + 形容词",
+      "n": "Gives your impression when you actually do something: \"it is … to use / to do\". 起来 here does not mean \"start\" or \"up\". The adjective usually takes 很, 更, 真 or a comparison.",
+      "ex": [
+       {
+        "s": "这 道 菜 看 起来 简单 ， 做 起来 却 很 麻烦 。",
+        "e": "This dish looks simple but is a lot of trouble to make."
+       },
+       {
+        "s": "新 系统 用 起来 比 旧 的 方便 多 了 。",
+        "e": "The new system is much more convenient to use than the old one."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "林晓雨",
+       "s": "我们 的 软件 需要 哪些 功能 ？",
+       "e": "What features does our app need?"
+      },
+      {
+       "w": "陈浩",
+       "s": "我 收集 了 一百 个 客人 的 意见 ， 八十 个 想 网上 订座 。",
+       "e": "I collected opinions from a hundred customers. Eighty want to book seats online."
+      },
+      {
+       "w": "林晓雨",
+       "s": "那 就 先 做 订座 功能 。",
+       "e": "Then let's build the booking feature first."
+      },
+      {
+       "w": "姥姥",
+       "s": "别 太 复杂 ， 我 这个 年龄 的 人 也 得 会 用 。",
+       "e": "Don't make it too complicated. People my age need to be able to use it too."
+      },
+      {
+       "w": "陈浩",
+       "s": "您 放心 ， 操作 起来 很 简单 ， 还 有 大字 模式 呢 。",
+       "e": "Don't worry, it's simple to operate, and there's even a large-print mode."
+      },
+      {
+       "w": "姥姥",
+       "s": "大字 好 ！ 那 我 来 当 第一 个 用户 。",
+       "e": "Large print is good! Then I'll be the first user."
+      },
+      {
+       "w": "林晓雨",
+       "s": "太 好 了 ， 您 就是 最佳 用户 ！",
+       "e": "Wonderful, you're the best user we could have!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "大部分客人希望软件有什么功能？",
+       "o": [
+        "看视频",
+        "网上订座",
+        "买茶叶"
+       ],
+       "a": 1
+      },
+      {
+       "q": "姥姥对软件有什么要求？",
+       "o": [
+        "不能太复杂",
+        "颜色要漂亮",
+        "声音要大"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "Download and register",
+     "zh": "下载和注册",
+     "words": [
+      {
+       "k": "下载",
+       "g": "to download",
+       "s": "网 太 慢 了 ， 下载 一 部 电影 要 两 个 小时 。",
+       "e": "The internet is so slow that downloading a film takes two hours.",
+       "x": [
+        "降落",
+        "邀请"
+       ]
+      },
+      {
+       "k": "注册",
+       "g": "to register, to sign up",
+       "s": "注册 账号 只 需要 手机 号码 ， 不用 花钱 。",
+       "e": "All you need to register an account is a phone number; it costs nothing.",
+       "x": [
+        "参观",
+        "起飞"
+       ]
+      },
+      {
+       "k": "登录",
+       "g": "to log in",
+       "s": "我 忘 了 密码 ， 所以 没 办法 登录 邮箱 。",
+       "e": "I've forgotten my password, so I can't log in to my email.",
+       "x": [
+        "批评",
+        "结婚"
+       ]
+      },
+      {
+       "k": "输入",
+       "g": "to enter, to input",
+       "s": "请 输入 密码 ， 然后 按 绿色 的 键 。",
+       "e": "Please enter your password, then press the green key.",
+       "x": [
+        "打扰",
+        "躺"
+       ]
+      },
+      {
+       "k": "二维码",
+       "g": "QR code",
+       "s": "付款 的 时候 ， 扫 一下 桌子 上 的 二维码 就 行 。",
+       "e": "To pay, just scan the QR code on the table.",
+       "x": [
+        "葡萄",
+        "日记"
+       ]
+      },
+      {
+       "k": "自动",
+       "g": "automatic; automatically",
+       "s": "这个 门 是 自动 的 ， 有 人 走近 就 会 打开 。",
+       "e": "This door is automatic; it opens when someone comes near.",
+       "x": [
+        "幽默",
+        "辛苦"
+       ]
+      },
+      {
+       "k": "更新",
+       "g": "to update, to renew",
+       "s": "这个 网站 每天 早上 都 会 更新 新闻 。",
+       "e": "This website updates its news every morning.",
+       "x": [
+        "打扰",
+        "毕业"
+       ]
+      },
+      {
+       "k": "升级",
+       "g": "to upgrade; to go up a level",
+       "s": "你 的 手机 系统 太 旧 了 ， 应该 升级 一下 。",
+       "e": "Your phone's system is too old; you should upgrade it.",
+       "x": [
+        "鼓掌",
+        "道歉"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "非……不可",
+      "n": "\"Must\", \"have no choice but to\". Stronger than 必须 and mostly spoken. The verb goes between 非 and 不可, and although it looks negative the meaning is positive.",
+      "ex": [
+       {
+        "s": "手机 系统 太 旧 了 ， 非 升级 不可 。",
+        "e": "The phone's system is too old; it simply has to be upgraded."
+       },
+       {
+        "s": "明天 的 考试 很 重要 ， 你 今晚 非 早点儿 睡 不可 。",
+        "e": "Tomorrow's exam is important; you absolutely must go to bed early tonight."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "王大爷",
+       "s": "小陈 ， 你们 那个 软件 怎么 下载 啊 ？",
+       "e": "Xiao Chen, how do I download that app of yours?"
+      },
+      {
+       "w": "陈浩",
+       "s": "您 扫 一下 这个 二维码 就 行 。",
+       "e": "Just scan this QR code."
+      },
+      {
+       "w": "王大爷",
+       "s": "扫 了 。 现在 让 我 注册 ， 要 输入 什么 ？",
+       "e": "Done. Now it wants me to register. What do I enter?"
+      },
+      {
+       "w": "陈浩",
+       "s": "输入 您 的 手机 号码 ， 再 想 一 个 密码 。",
+       "e": "Enter your phone number, then think of a password."
+      },
+      {
+       "w": "王大爷",
+       "s": "每次 登录 都 要 密码 ？ 我 肯定 记 不 住 ！",
+       "e": "A password every time I log in? I'll never remember it!"
+      },
+      {
+       "w": "陈浩",
+       "s": "不用 ， 下次 打开 它 会 自动 登录 。",
+       "e": "No need. Next time you open it, it will log in automatically."
+      },
+      {
+       "w": "王大爷",
+       "s": "这个 好 ！ 那 更新 呢 ， 也 得 我 自己 来 吗 ？",
+       "e": "That's good! What about updates? Do I have to do those myself?"
+      },
+      {
+       "w": "陈浩",
+       "s": "不用 ， 它 每天 夜里 都 会 自动 更新 。",
+       "e": "No, it updates automatically every night."
+      }
+     ],
+     "qs": [
+      {
+       "q": "王大爷担心什么？",
+       "o": [
+        "软件太贵",
+        "手机太旧",
+        "记不住密码"
+       ],
+       "a": 2
+      },
+      {
+       "q": "软件什么时候更新？",
+       "o": [
+        "每天夜里",
+        "每次打开的时候",
+        "每个星期天"
+       ],
+       "a": 0
+      }
+     ]
+    }
+   ],
+   "story": {
+    "en": "Twenty people, one table",
+    "zh": "二十个人一张桌子",
+    "p": [
+     {
+      "s": "陈浩 在 茶馆 二楼 坐 了 三 天 ， 敲 键盘 的 声音 一直 没 停 过 。",
+      "e": "Chen Hao sat upstairs in the teahouse for three days, and the sound of his typing never stopped."
+     },
+     {
+      "s": "“ 订座 、 买 茶 、 看 活动 ， 三 个 功能 都 做 好 了 。 ” 他 把 屏幕 转 向 林晓雨 。",
+      "e": "\"Booking seats, buying tea, checking events: all three features are done.\" He turned the screen towards Lin Xiaoyu."
+     },
+     {
+      "s": "第二 天 ， 门口 贴 上 了 二维码 。 王大爷 第一 个 下载 ， 成 了 第一 个 注册 用户 。",
+      "e": "The next day a QR code went up at the door. Uncle Wang was the first to download the app and became the first registered user."
+     },
+     {
+      "s": "他 登录 以后 ， 订 了 窗边 的 桌子 。 “ 操作 起来 真 简单 ！ ”",
+      "e": "After logging in, he booked the table by the window. \"It's so easy to use!\""
+     },
+     {
+      "s": "没 想到 ， 中午 突然 来 了 二十 个 客人 ， 都 说 自己 订 的 是 那 张 桌子 。",
+      "e": "Unexpectedly, twenty customers suddenly turned up at noon, all saying they had booked that very table."
+     },
+     {
+      "s": "“ 糟糕 ， 程序 出错 了 ！ ” 陈浩 的 脸 一下子 红 了 。",
+      "e": "\"Oh no, there's a bug in the program!\" Chen Hao's face went red at once."
+     },
+     {
+      "s": "姥姥 却 不 着急 ， 笑 着 给 每 个 人 送 上 热茶 。 “ 机器 也 会 犯错 。 先 喝 茶 ， 座位 慢慢 安排 。 ”",
+      "e": "But Grandma was in no hurry. Smiling, she brought everyone hot tea. \"Machines make mistakes too. Have some tea first; we'll sort out the seats in good time.\""
+     },
+     {
+      "s": "陈浩 赶紧 更新 系统 。 一 个 小时 后 ， 软件 终于 正常 了 。",
+      "e": "Chen Hao rushed to update the system. An hour later, the app was finally working properly."
+     },
+     {
+      "s": "晚上 ， 林晓雨 读 着 客人 的 意见 ， 笑 了 ： “ 有 人 说 ， 软件 需要 升级 ， 姥姥 的 茶 不用 。 ”",
+      "e": "That evening Lin Xiaoyu read the customers' comments and laughed. \"Someone says the app needs an upgrade, but Grandma's tea doesn't.\""
+     }
+    ],
+    "qs": [
+     {
+      "q": "中午出了什么问题？",
+      "o": [
+       "茶叶卖完了",
+       "很多人订了同一张桌子",
+       "王大爷忘了密码"
+      ],
+      "a": 1
+     },
+     {
+      "q": "客人等的时候，姥姥做了什么？",
+      "o": [
+       "给大家送热茶",
+       "请大家回家",
+       "批评陈浩"
+      ],
+      "a": 0
+     },
+     {
+      "q": "有位客人觉得什么不用升级？",
+      "o": [
+       "软件",
+       "茶馆的桌子",
+       "姥姥的茶"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  },
+  {
+   "en": "Going live",
+   "zh": "走到镜头前",
+   "lessons": [
+    {
+     "en": "The first livestream",
+     "zh": "第一次直播",
+     "words": [
+      {
+       "k": "平台",
+       "g": "platform (online or physical)",
+       "s": "这个 网上 购物 平台 有 几千万 用户 。",
+       "e": "This online shopping platform has tens of millions of users.",
+       "x": [
+        "气温",
+        "牙刷"
+       ]
+      },
+      {
+       "k": "首次",
+       "g": "for the first time",
+       "s": "这 位 歌手 首次 来 中国 演出 ， 票 很 快 就 卖 完 了 。",
+       "e": "This singer is performing in China for the first time, and the tickets sold out quickly.",
+       "x": [
+        "从来",
+        "互相"
+       ]
+      },
+      {
+       "k": "互动",
+       "g": "to interact",
+       "s": "上课 时 ， 这 位 老师 经常 跟 学生 互动 ， 大家 都 很 积极 。",
+       "e": "In class this teacher often interacts with the students, and everyone takes an active part.",
+       "x": [
+        "下载",
+        "降落"
+       ]
+      },
+      {
+       "k": "在线",
+       "g": "online; to be online",
+       "s": "这 位 医生 每天 晚上 在线 回答 病人 的 问题 。",
+       "e": "This doctor answers patients' questions online every evening.",
+       "x": [
+        "到底",
+        "千万"
+       ]
+      },
+      {
+       "k": "留言",
+       "g": "to leave a message; message, comment",
+       "s": "我 不 在 的 时候 ， 有 事 可以 给 我 留言 。",
+       "e": "If anything comes up while I'm away, you can leave me a message.",
+       "x": [
+        "散步",
+        "毕业"
+       ]
+      },
+      {
+       "k": "网络",
+       "g": "network, the internet",
+       "s": "山里 网络 不 好 ， 视频 总是 看 不 了 。",
+       "e": "The internet is poor in the mountains, and videos never play.",
+       "x": [
+        "皮肤",
+        "理想"
+       ]
+      },
+      {
+       "k": "连接",
+       "g": "to connect, to link",
+       "s": "这 座 桥 连接 着 河 两边 的 村子 。",
+       "e": "This bridge connects the villages on both sides of the river.",
+       "x": [
+        "羡慕",
+        "打扮"
+       ]
+      },
+      {
+       "k": "直",
+       "g": "straight; directly; to straighten",
+       "s": "前面 的 路 很 直 ， 开车 很 方便 。",
+       "e": "The road ahead is very straight and easy to drive.",
+       "x": [
+        "酸",
+        "饱"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "在……的同时",
+      "n": "\"While…, at the same time\". It joins two things done in the same period, often where the second balances or adds to the first. More formal than 一边……一边…….",
+      "ex": [
+       {
+        "s": "她 在 直播 的 同时 ， 还 要 回答 大家 的 留言 。",
+        "e": "While livestreaming, she also has to answer everyone's comments."
+       },
+       {
+        "s": "在 努力 工作 的 同时 ， 也 要 注意 身体 。",
+        "e": "While working hard, you should also look after your health."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "陈浩",
+       "s": "平台 选 好 了 ， 网络 也 连接 上 了 。",
+       "e": "We've chosen the platform, and the network is connected too."
+      },
+      {
+       "w": "林晓雨",
+       "s": "这 是 我 首次 直播 ， 手心 都 是 汗 。",
+       "e": "This is my first ever livestream. My palms are sweating."
+      },
+      {
+       "w": "马克",
+       "s": "别 紧张 ， 看 着 镜头 ， 坐 直 一点儿 。",
+       "e": "Don't be nervous. Look at the camera and sit up a bit straighter."
+      },
+      {
+       "w": "林晓雨",
+       "s": "现在 有 多少 人 在线 ？",
+       "e": "How many people are online now?"
+      },
+      {
+       "w": "陈浩",
+       "s": "五 个 ， 其中 三 个 是 我们 自己人 。",
+       "e": "Five, and three of them are our own people."
+      },
+      {
+       "w": "马克",
+       "s": "有 人 留言 了 ！ 他 问 茶 怎么 泡 才 香 。",
+       "e": "Someone's left a comment! They're asking how to brew tea so it smells good."
+      },
+      {
+       "w": "林晓雨",
+       "s": "太 好 了 ， 我 一边 泡茶 ， 一边 跟 他 互动 。",
+       "e": "Great, I'll chat with them while I make the tea."
+      }
+     ],
+     "qs": [
+      {
+       "q": "在线的人里，有几个不是“自己人”？",
+       "o": [
+        "两个",
+        "三个",
+        "五个"
+       ],
+       "a": 0
+      },
+      {
+       "q": "留言的人想知道什么？",
+       "o": [
+        "茶叶多少钱",
+        "茶馆在哪儿",
+        "怎么泡茶才香"
+       ],
+       "a": 2
+      }
+     ]
+    },
+    {
+     "en": "The online shop",
+     "zh": "网上开店",
+     "words": [
+      {
+       "k": "电商",
+       "g": "e-commerce",
+       "s": "因为 电商 的 发展 ， 农村 的 水果 也 能 卖 到 全国 。",
+       "e": "Thanks to the growth of e-commerce, fruit from the countryside can be sold all over the country.",
+       "x": [
+        "脾气",
+        "皮肤"
+       ]
+      },
+      {
+       "k": "客服",
+       "g": "customer service (staff)",
+       "s": "收到 的 鞋 大小 不 对 ， 可以 联系 客服 换 一 双 。",
+       "e": "If the shoes you receive are the wrong size, you can contact customer service to exchange them.",
+       "x": [
+        "味道",
+        "空气"
+       ]
+      },
+      {
+       "k": "客户",
+       "g": "client, customer",
+       "s": "王 经理 今天 要 陪 一 位 重要 客户 吃饭 。",
+       "e": "Manager Wang is having a meal with an important client today.",
+       "x": [
+        "材料",
+        "消息"
+       ]
+      },
+      {
+       "k": "信用",
+       "g": "credit, trustworthiness",
+       "s": "他 借 钱 总是 按时 还 ， 信用 一直 很 好 。",
+       "e": "He always pays back loans on time, so his credit has always been good.",
+       "x": [
+        "天气",
+        "味道"
+       ]
+      },
+      {
+       "k": "拨打",
+       "g": "to dial, to call (a number)",
+       "s": "如果 发现 着火 了 ， 请 马上 拨打 119 。",
+       "e": "If you discover a fire, please call 119 immediately.",
+       "x": [
+        "回收",
+        "降低"
+       ]
+      },
+      {
+       "k": "接收",
+       "g": "to receive (signals, messages, files)",
+       "s": "山里 信号 太 差 ， 手机 接收 不 到 短信 。",
+       "e": "The signal in the mountains is so bad that the phone can't receive texts.",
+       "x": [
+        "打扰",
+        "毕业"
+       ]
+      },
+      {
+       "k": "约定",
+       "g": "to agree on, to arrange",
+       "s": "我们 约定 每年 夏天 都 回 学校 见 一 面 。",
+       "e": "We agreed to meet back at the school every summer.",
+       "x": [
+        "更换",
+        "原谅"
+       ]
+      },
+      {
+       "k": "电子版",
+       "g": "electronic version",
+       "s": "这 本 书 有 电子版 ， 可以 在 手机 上 看 。",
+       "e": "This book has an electronic version that you can read on your phone.",
+       "x": [
+        "服务员",
+        "邻居"
+       ]
+      },
+      {
+       "k": "称2",
+       "g": "to weigh (chēng)",
+       "s": "请 帮 我 称 一下 这些 苹果 ， 看看 有 几 斤 。",
+       "e": "Please weigh these apples for me and see how many jin there are.",
+       "x": [
+        "喝",
+        "穿"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "除非……，否则……",
+      "n": "\"Unless…, otherwise…\". 除非 gives the only condition that would change things, and 否则 gives what happens without it. In speech, 不然 can replace 否则.",
+      "ex": [
+       {
+        "s": "除非 客户 同意 ， 否则 我们 不 能 改 时间 。",
+        "e": "Unless the client agrees, we can't change the time."
+       },
+       {
+        "s": "除非 你 告诉 她 ， 否则 她 不 会 知道 。",
+        "e": "Unless you tell her, she won't know."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "客服",
+       "s": "您好 ， 清风 茶馆 客服 ， 请问 有 什么 可以 帮 您 ？",
+       "e": "Hello, Qingfeng Teahouse customer service. How can I help you?"
+      },
+      {
+       "w": "客户",
+       "s": "我 在 你们 网 店 买 的 茶 还 没 收到 。",
+       "e": "I haven't received the tea I bought from your online shop."
+      },
+      {
+       "w": "客服",
+       "s": "约定 的 时间 是 昨天 ， 真 对不起 ！ 我 马上 查 。",
+       "e": "The agreed date was yesterday. I'm so sorry! I'll check right away."
+      },
+      {
+       "w": "客户",
+       "s": "我 拨打 了 三 次 电话 才 打 通 。",
+       "e": "I had to call three times before I got through."
+      },
+      {
+       "w": "客服",
+       "s": "是 我们 的 问题 。 查 到 了 ， 快递 今天 下午 就 到 。",
+       "e": "That's our fault. I've found it: the parcel will arrive this afternoon."
+      },
+      {
+       "w": "客户",
+       "s": "那 好 。 说明书 有 电子版 吗 ？",
+       "e": "All right then. Is there an electronic version of the instructions?"
+      },
+      {
+       "w": "客服",
+       "s": "有 ， 我 现在 就 发 到 您 的 邮箱 ， 请 注意 接收 。",
+       "e": "Yes, I'll send it to your email now. Please look out for it."
+      },
+      {
+       "w": "客户",
+       "s": "行 ， 你们 很 讲 信用 ， 下次 我 还 买 。",
+       "e": "OK. You're true to your word. I'll buy from you again."
+      }
+     ],
+     "qs": [
+      {
+       "q": "客户为什么打电话？",
+       "o": [
+        "茶的味道不对",
+        "茶还没收到",
+        "想换一种茶"
+       ],
+       "a": 1
+      },
+      {
+       "q": "客服把什么发到客户的邮箱？",
+       "o": [
+        "说明书的电子版",
+        "茶馆的地址",
+        "茶的照片"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "Searching and sharing",
+     "zh": "搜索与分享",
+     "words": [
+      {
+       "k": "搜",
+       "g": "to search, to look up (informal)",
+       "s": "你 不 知道 路 怎么 走 ， 上网 搜 一下 就 行 了 。",
+       "e": "If you don't know the way, just look it up online.",
+       "x": [
+        "躺",
+        "挂"
+       ]
+      },
+      {
+       "k": "搜索",
+       "g": "to search (for)",
+       "s": "警察 在 森林 里 搜索 了 一 夜 ， 终于 找到 了 那个 孩子 。",
+       "e": "The police searched the forest all night and finally found the child.",
+       "x": [
+        "毕业",
+        "打折"
+       ]
+      },
+      {
+       "k": "浏览",
+       "g": "to browse, to skim",
+       "s": "他 每天 早上 先 浏览 一下 新闻 ， 再 开始 工作 。",
+       "e": "Every morning he skims the news before starting work.",
+       "x": [
+        "道歉",
+        "出生"
+       ]
+      },
+      {
+       "k": "上传",
+       "g": "to upload",
+       "s": "请 把 照片 上传 到 学校 的 网站 。",
+       "e": "Please upload the photos to the school website.",
+       "x": [
+        "参观",
+        "讨论"
+       ]
+      },
+      {
+       "k": "长度",
+       "g": "length",
+       "s": "这 条 裤子 的 长度 正好 ， 不用 改 了 。",
+       "e": "The length of these trousers is just right; no need to alter them.",
+       "x": [
+        "温度",
+        "速度"
+       ]
+      },
+      {
+       "k": "共享",
+       "g": "to share (resources, information)",
+       "s": "我们 应该 共享 资料 ， 这样 大家 都 能 用 。",
+       "e": "We should share our materials so that everyone can use them.",
+       "x": [
+        "污染",
+        "降落"
+       ]
+      },
+      {
+       "k": "删",
+       "g": "to delete, to cut (informal)",
+       "s": "手机 没有 空间 了 ， 我 得 删 一些 照片 。",
+       "e": "My phone is out of space, so I have to delete some photos.",
+       "x": [
+        "穿",
+        "喝"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "……，以便……",
+      "n": "\"So that…\", \"in order to make it easy to…\". It introduces the second clause and gives the useful result of the first. It is formal, and it cannot begin the whole sentence; use 为了 for that.",
+      "ex": [
+       {
+        "s": "请 把 资料 上传 到 网上 ， 以便 大家 查看 。",
+        "e": "Please upload the materials so that everyone can look at them."
+       },
+       {
+        "s": "她 提前 半 个 小时 出门 ， 以便 赶上 第一 班 地铁 。",
+        "e": "She left home half an hour early in order to catch the first metro."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "林晓雨",
+       "s": "这个 视频 长度 是 十 分钟 ， 会 不 会 太 长 ？",
+       "e": "This video is ten minutes in length. Is that too long?"
+      },
+      {
+       "w": "马克",
+       "s": "我 浏览 了 一下 别人 的 ， 大部分 只有 两 分钟 。",
+       "e": "I had a browse through other people's. Most are only two minutes."
+      },
+      {
+       "w": "林晓雨",
+       "s": "那 得 删 掉 不少 。 哪些 不 要 ？",
+       "e": "Then we need to cut a lot. What should go?"
+      },
+      {
+       "w": "马克",
+       "s": "介绍 桌子 的 可以 删 ， 王大爷 唱歌 的 要 留下 。",
+       "e": "The part introducing the tables can go, but keep Uncle Wang singing."
+      },
+      {
+       "w": "林晓雨",
+       "s": "好 。 上传 以后 ， 别人 怎么 找到 它 呢 ？",
+       "e": "OK. After we upload it, how will people find it?"
+      },
+      {
+       "w": "马克",
+       "s": "题目 要 清楚 ， 搜 “ 北京 老 茶馆 ” 就 能 看见 。",
+       "e": "The title should be clear, so that searching \"old Beijing teahouse\" brings it up."
+      },
+      {
+       "w": "林晓雨",
+       "s": "行 ， 我 把 照片 也 共享 给 你 ， 你 帮 我 选 一 张 。",
+       "e": "Fine. I'll share the photos with you too; help me pick one."
+      }
+     ],
+     "qs": [
+      {
+       "q": "别人的视频大部分有多长？",
+       "o": [
+        "两分钟",
+        "十分钟",
+        "二十分钟"
+       ],
+       "a": 0
+      },
+      {
+       "q": "视频的哪个部分要留下？",
+       "o": [
+        "介绍桌子的",
+        "介绍茶叶的",
+        "王大爷唱歌的"
+       ],
+       "a": 2
+      }
+     ]
+    },
+    {
+     "en": "A rumour spreads",
+     "zh": "消息传开了",
+     "words": [
+      {
+       "k": "传",
+       "g": "to spread, to pass on (chuán)",
+       "s": "他 要 结婚 的 消息 很 快 就 传 遍 了 全 公司 。",
+       "e": "News that he was getting married quickly spread through the whole company.",
+       "x": [
+        "挂",
+        "躺"
+       ]
+      },
+      {
+       "k": "发布",
+       "g": "to release, to publish (news, a notice)",
+       "s": "学校 在 网站 上 发布 了 放假 通知 。",
+       "e": "The school posted a holiday notice on its website.",
+       "x": [
+        "打扮",
+        "参观"
+       ]
+      },
+      {
+       "k": "删除",
+       "g": "to delete",
+       "s": "这些 文件 很 重要 ， 千万 别 删除 。",
+       "e": "These files are important; whatever you do, don't delete them.",
+       "x": [
+        "鼓掌",
+        "出生"
+       ]
+      },
+      {
+       "k": "一旦",
+       "g": "once, if one day",
+       "s": "一旦 错过 这次 机会 ， 以后 就 很 难 再 有 了 。",
+       "e": "Once you miss this chance, it will be hard to get another.",
+       "x": [
+        "到底",
+        "互相"
+       ]
+      },
+      {
+       "k": "时常",
+       "g": "often, frequently",
+       "s": "搬 到 南方 以后 ， 她 时常 想起 北方 的 雪 。",
+       "e": "Since moving to the south, she often thinks of the snow in the north.",
+       "x": [
+        "千万",
+        "互相"
+       ]
+      },
+      {
+       "k": "控制",
+       "g": "to control",
+       "s": "医生 说 他 必须 控制 体重 ， 少 吃 甜 的 东西 。",
+       "e": "The doctor says he must control his weight and eat fewer sweet things.",
+       "x": [
+        "邀请",
+        "打扰"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "一旦……，就……",
+      "n": "\"Once…, then…\". 一旦 introduces a possible event with important or lasting results, so it often appears in warnings. For small everyday things use 一……就…… or 如果 instead.",
+      "ex": [
+       {
+        "s": "密码 一旦 丢 了 ， 就 很 难 找 回来 。",
+        "e": "Once the password is lost, it is very hard to recover."
+       },
+       {
+        "s": "一旦 养成 坏 习惯 ， 就 不 容易 改 。",
+        "e": "Once you form a bad habit, it isn't easy to change."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "陈浩",
+       "s": "晓雨 ， 有 人 发布 了 假 评论 ， 说 我们 的 茶 不 干净 。",
+       "e": "Xiaoyu, someone has posted a fake review saying our tea isn't clean."
+      },
+      {
+       "w": "林晓雨",
+       "s": "什么 ？ 能 不 能 让 平台 删除 ？",
+       "e": "What? Can we get the platform to delete it?"
+      },
+      {
+       "w": "陈浩",
+       "s": "已经 申请 了 。 可 消息 一旦 传 开 ， 就 很 难 控制 。",
+       "e": "I've already applied. But once word gets around, it's hard to control."
+      },
+      {
+       "w": "王大爷",
+       "s": "我 时常 在 这儿 喝 茶 ， 身体 好 得 很 ！",
+       "e": "I often drink tea here, and I'm in excellent health!"
+      },
+      {
+       "w": "林晓雨",
+       "s": "大爷 ， 谢谢 您 。 可是 网友 不 认识 您 啊 。",
+       "e": "Thank you, Uncle Wang. But people online don't know you."
+      },
+      {
+       "w": "王大爷",
+       "s": "那 我 就 去 网上 说 ， 让 他们 都 认识 我 ！",
+       "e": "Then I'll go online and say it, and they'll all get to know me!"
+      },
+      {
+       "w": "陈浩",
+       "s": "先 别 急 ， 生气 的 话 传 得 更 快 。",
+       "e": "Hold on. Angry words spread even faster."
+      }
+     ],
+     "qs": [
+      {
+       "q": "假评论说了什么？",
+       "o": [
+        "茶太贵",
+        "茶不干净",
+        "服务不好"
+       ],
+       "a": 1
+      },
+      {
+       "q": "陈浩为什么让王大爷别急？",
+       "o": [
+        "王大爷身体不好",
+        "评论已经删除了",
+        "生气的话传得更快"
+       ],
+       "a": 2
+      }
+     ]
+    }
+   ],
+   "story": {
+    "en": "A false review",
+    "zh": "一条假评论",
+    "p": [
+     {
+      "s": "七 点 整 ， 林晓雨 首次 直播 。 网络 连接 好 了 ， 她 坐 得 很 直 ， 手心 都 是 汗 。",
+      "e": "At seven sharp, Lin Xiaoyu began her first livestream. The network was connected. She sat up very straight, her palms sweating."
+     },
+     {
+      "s": "开始 只有 九 个 人 在线 。 王大爷 突然 在 旁边 唱 起 京剧 ， 人数 很 快 变成 了 三千 。",
+      "e": "At first only nine people were online. Then Uncle Wang suddenly broke into Beijing opera beside her, and the number quickly became three thousand."
+     },
+     {
+      "s": "网友 不断 留言 ， 客服 电话 也 响 个 不停 。 “ 成功 了 ！ ” 马克 高兴 得 跳 了 起来 。",
+      "e": "Viewers kept commenting, and the customer service phone rang nonstop. \"We did it!\" Mark jumped for joy."
+     },
+     {
+      "s": "可是 第二 天 早上 ， 陈浩 浏览 平台 时 ， 脸色 变 了 。",
+      "e": "But the next morning, as Chen Hao was browsing the platform, his expression changed."
+     },
+     {
+      "s": "有 人 发布 评论 ， 说 清风 茶馆 的 茶叶 不 干净 ， 喝 了 会 生病 。",
+      "e": "Someone had posted a review saying the Qingfeng Teahouse's tea was dirty and would make you ill."
+     },
+     {
+      "s": "消息 传 得 很 快 ， 一 个 上午 就 有 十 位 客户 取消 了 订单 。",
+      "e": "Word spread fast. In a single morning, ten customers cancelled their orders."
+     },
+     {
+      "s": "“ 让 平台 把 它 删 了 ！ ” 王大爷 气 得 直 敲 桌子 。",
+      "e": "\"Make the platform delete it!\" Uncle Wang was so angry he kept banging on the table."
+     },
+     {
+      "s": "“ 评论 一旦 不见 了 ， 别人 会 更 怀疑 我们 。 ” 林晓雨 说 ， “ 别人 怎么 想 ， 我们 控制 不 了 。 ”",
+      "e": "\"Once the review disappears, people will suspect us even more,\" said Lin Xiaoyu. \"We can't control what other people think.\""
+     },
+     {
+      "s": "屋子 里 很 安静 。 姥姥 放下 杯子 ， 慢慢 地 说 ： “ 茶 好 不 好 ， 让 大家 自己 来 看 。 ”",
+      "e": "The room was quiet. Grandma put down her cup and said slowly, \"Whether the tea is good or not, let people come and see for themselves.\""
+     }
+    ],
+    "qs": [
+     {
+      "q": "在线人数为什么变多了？",
+      "o": [
+       "林晓雨开始唱歌",
+       "王大爷唱起了京剧",
+       "茶叶开始打折"
+      ],
+      "a": 1
+     },
+     {
+      "q": "假评论出现以后，发生了什么？",
+      "o": [
+       "十位客户取消了订单",
+       "茶馆关门了",
+       "客服电话坏了"
+      ],
+      "a": 0
+     },
+     {
+      "q": "林晓雨为什么不想让平台删评论？",
+      "o": [
+       "她还没看见评论",
+       "平台要收钱",
+       "别人会更怀疑他们"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  },
+  {
+   "en": "Answering with facts",
+   "zh": "用事实说话",
+   "lessons": [
+    {
+     "en": "The reporter arrives",
+     "zh": "记者来了",
+     "words": [
+      {
+       "k": "采访",
+       "g": "to interview (as a journalist)",
+       "s": "比赛 结束 后 ， 记者 马上 采访 了 获奖 的 运动员 。",
+       "e": "As soon as the match ended, reporters interviewed the winning athlete.",
+       "x": [
+        "操作",
+        "下载"
+       ]
+      },
+      {
+       "k": "电视台",
+       "g": "TV station",
+       "s": "她 在 电视台 工作 ， 负责 每天 的 天气 节目 。",
+       "e": "She works at a TV station, where she is in charge of the daily weather programme.",
+       "x": [
+        "冰箱",
+        "袜子"
+       ]
+      },
+      {
+       "k": "媒体",
+       "g": "the media",
+       "s": "这 件 事 引起 了 国内外 媒体 的 关注 。",
+       "e": "The matter attracted the attention of media at home and abroad.",
+       "x": [
+        "温度",
+        "家具"
+       ]
+      },
+      {
+       "k": "报道",
+       "g": "to report (news); news report",
+       "s": "今天 的 报纸 报道 了 这次 比赛 的 结果 。",
+       "e": "Today's paper reported the result of the competition.",
+       "x": [
+        "拨打",
+        "打扮"
+       ]
+      },
+      {
+       "k": "事先",
+       "g": "beforehand, in advance",
+       "s": "你 要是 想 来 ， 最好 事先 给 我 打 个 电话 。",
+       "e": "If you want to come, you'd better give me a call beforehand.",
+       "x": [
+        "从来",
+        "刚刚"
+       ]
+      },
+      {
+       "k": "系a",
+       "g": "to tie, to fasten (jì)",
+       "s": "跑步 以前 ， 别 忘 了 把 鞋带 系 好 。",
+       "e": "Before you run, don't forget to tie your shoelaces.",
+       "x": [
+        "喝",
+        "睡"
+       ]
+      },
+      {
+       "k": "时刻",
+       "g": "moment; always, constantly",
+       "s": "开车 的 时候 ， 要 时刻 注意 安全 。",
+       "e": "When driving, you must pay attention to safety at all times.",
+       "x": [
+        "曾经",
+        "到底"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "……之所以……，是因为……",
+      "n": "Gives the result first and then the reason, to stress the reason: \"The reason why… is that…\". 之所以 comes after the subject. Do not add 所以 in the second half.",
+      "ex": [
+       {
+        "s": "电视台 之所以 采访 他 ， 是 因为 他 救 了 一 个 孩子 。",
+        "e": "The reason the TV station interviewed him is that he saved a child."
+       },
+       {
+        "s": "我 之所以 事先 打 电话 ， 是 因为 怕 你 不 在家 。",
+        "e": "The reason I called beforehand is that I was afraid you wouldn't be home."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "记者",
+       "s": "您好 ， 我 是 北京 电视台 的 ， 想 采访 你们 。",
+       "e": "Hello, I'm from a Beijing TV station. I'd like to interview you."
+      },
+      {
+       "w": "林晓雨",
+       "s": "欢迎 。 您 是 为 网上 那些 评论 来 的 吧 ？",
+       "e": "Welcome. You're here about those online reviews, aren't you?"
+      },
+      {
+       "w": "记者",
+       "s": "对 。 有些 媒体 报道 了 这 件 事 ， 我 想 听听 你们 的 说法 。",
+       "e": "Yes. Some media have reported on it, and I'd like to hear your side."
+      },
+      {
+       "w": "林晓雨",
+       "s": "厨房 和 茶叶 您 都 可以 拍 ， 不用 事先 通知 。",
+       "e": "You can film the kitchen and the tea. No advance notice needed."
+      },
+      {
+       "w": "王大爷",
+       "s": "等 一下 ， 我 先 把 围裙 系 好 ！",
+       "e": "Wait a second, let me tie my apron first!"
+      },
+      {
+       "w": "记者",
+       "s": "您 是 这里 的 厨师 ？",
+       "e": "Are you the cook here?"
+      },
+      {
+       "w": "王大爷",
+       "s": "我 是 邻居 ， 不过 时刻 准备 着 帮忙 ！",
+       "e": "I'm a neighbour, but I'm always ready to help!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "记者为什么来茶馆？",
+       "o": [
+        "想学做菜",
+        "想在这里工作",
+        "想了解网上评论的事"
+       ],
+       "a": 2
+      },
+      {
+       "q": "王大爷是什么人？",
+       "o": [
+        "茶馆的邻居",
+        "茶馆的厨师",
+        "电视台的记者"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "The test report",
+     "zh": "检查报告",
+     "words": [
+      {
+       "k": "实验",
+       "g": "experiment; to do an experiment",
+       "s": "这个 实验 做 了 三 遍 ， 结果 都 一样 。",
+       "e": "The experiment was done three times, with the same result each time.",
+       "x": [
+        "风景",
+        "邻居"
+       ]
+      },
+      {
+       "k": "报告",
+       "g": "report; to report",
+       "s": "医生 看 完 检查 报告 ， 说 我 的 身体 没 问题 。",
+       "e": "After reading the test report, the doctor said I was in good health.",
+       "x": [
+        "风景",
+        "盒子"
+       ]
+      },
+      {
+       "k": "可靠",
+       "g": "reliable, trustworthy",
+       "s": "这个 消息 可靠 吗 ？ 你 是 听 谁 说 的 ？",
+       "e": "Is this news reliable? Who did you hear it from?",
+       "x": [
+        "凉快",
+        "勇敢"
+       ]
+      },
+      {
+       "k": "发表",
+       "g": "to publish; to express (a view)",
+       "s": "他 去年 在 杂志 上 发表 了 两 篇 文章 。",
+       "e": "He published two articles in magazines last year.",
+       "x": [
+        "降落",
+        "打扰"
+       ]
+      },
+      {
+       "k": "先后",
+       "g": "one after another, successively; order, priority",
+       "s": "这 几 年 ， 他 先后 在 三 家 公司 工作 过 。",
+       "e": "In the past few years, he has worked at three companies one after another.",
+       "x": [
+        "千万",
+        "从来"
+       ]
+      },
+      {
+       "k": "应当",
+       "g": "should, ought to (formal)",
+       "s": "发现 错误 以后 ， 我们 应当 马上 改正 。",
+       "e": "When we find a mistake, we should correct it at once.",
+       "x": [
+        "难道",
+        "从来"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "由 + 人 + 动词",
+      "n": "由 marks the person responsible for doing something: \"by\", \"it's up to… to\". It is about who takes charge, not about being affected, so do not replace it with 被.",
+      "ex": [
+       {
+        "s": "这次 实验 由 两 位 教授 负责 。",
+        "e": "Two professors are in charge of this experiment."
+       },
+       {
+        "s": "晚饭 由 我 来 做 ， 你 休息 吧 。",
+        "e": "I'll be the one to make dinner. You rest."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "林晓雨",
+       "s": "检查 报告 出来 了 ， 茶叶 完全 合格 ！",
+       "e": "The test report is out. The tea fully meets the standard!"
+      },
+      {
+       "w": "陈浩",
+       "s": "做 检查 的 那 家 公司 可靠 吗 ？",
+       "e": "Is the company that did the tests reliable?"
+      },
+      {
+       "w": "林晓雨",
+       "s": "可靠 ， 他们 先后 检查 过 几百 种 茶 。",
+       "e": "Yes. Over time they've tested hundreds of kinds of tea."
+      },
+      {
+       "w": "陈浩",
+       "s": "实验 做 了 几 次 ？",
+       "e": "How many times did they do the experiment?"
+      },
+      {
+       "w": "林晓雨",
+       "s": "三 次 ， 结果 都 一样 。",
+       "e": "Three times, with the same result each time."
+      },
+      {
+       "w": "陈浩",
+       "s": "那 我们 应当 马上 把 报告 放 到 网上 。",
+       "e": "Then we should put the report online right away."
+      },
+      {
+       "w": "姥姥",
+       "s": "写 清楚 就 行 ， 别 说 难听 的 话 。",
+       "e": "Just explain it clearly. Don't say anything unpleasant."
+      }
+     ],
+     "qs": [
+      {
+       "q": "实验一共做了几次？",
+       "o": [
+        "一次",
+        "三次",
+        "几百次"
+       ],
+       "a": 1
+      },
+      {
+       "q": "姥姥希望他们怎么做？",
+       "o": [
+        "不说难听的话",
+        "不要放到网上",
+        "再检查一次"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "The tea-making robot",
+     "zh": "泡茶机器人",
+     "words": [
+      {
+       "k": "机器人",
+       "g": "robot",
+       "s": "这 家 饭店 用 机器人 给 客人 送 菜 ， 孩子 们 觉得 特别 有趣 。",
+       "e": "This restaurant uses robots to bring customers their food, which children find great fun.",
+       "x": [
+        "空调",
+        "窗户"
+       ]
+      },
+      {
+       "k": "发明",
+       "g": "to invent; invention",
+       "s": "你 知道 是 谁 发明 了 电话 吗 ？",
+       "e": "Do you know who invented the telephone?",
+       "x": [
+        "邀请",
+        "毕业"
+       ]
+      },
+      {
+       "k": "试验",
+       "g": "to test, to try out",
+       "s": "新 飞机 正式 使用 以前 ， 要 经过 多次 试验 。",
+       "e": "Before a new plane officially goes into service, it has to go through many tests.",
+       "x": [
+        "见面",
+        "散步"
+       ]
+      },
+      {
+       "k": "应用",
+       "g": "to apply, to put to use; applied",
+       "s": "这 种 技术 可以 应用 到 日常 生活 中 。",
+       "e": "This technology can be applied to everyday life.",
+       "x": [
+        "鼓掌",
+        "羡慕"
+       ]
+      },
+      {
+       "k": "一代",
+       "g": "a generation",
+       "s": "我们 这 一代 人 是 听 着 他 的 歌 长大 的 。",
+       "e": "Our generation grew up listening to his songs.",
+       "x": [
+        "一页",
+        "一首"
+       ]
+      },
+      {
+       "k": "未来",
+       "g": "future; coming, next",
+       "s": "谁 也 不 知道 未来 会 发生 什么 ， 所以 要 过 好 今天 。",
+       "e": "Nobody knows what will happen in the future, so make the most of today.",
+       "x": [
+        "刚才",
+        "身高"
+       ]
+      },
+      {
+       "k": "最初",
+       "g": "at first, in the beginning",
+       "s": "最初 我 觉得 汉字 很 难 ， 后来 慢慢 习惯 了 。",
+       "e": "At first I found Chinese characters hard, but later I gradually got used to them.",
+       "x": [
+        "将来",
+        "明年"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "随着……的 + 动词，……",
+      "n": "\"As… develops / grows / changes\". The part after 随着 must be a noun phrase such as 技术的发展, not a full sentence. The main clause then describes a gradual result.",
+      "ex": [
+       {
+        "s": "随着 技术 的 发展 ， 机器人 会 做 的 事 越来越 多 。",
+        "e": "As technology develops, robots can do more and more things."
+       },
+       {
+        "s": "随着 年龄 的 增长 ， 他 越来越 理解 父母 了 。",
+        "e": "As he gets older, he understands his parents better and better."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "马克",
+       "s": "你们 看 这个 新闻 ， 有 人 发明 了 泡茶 机器人 ！",
+       "e": "Look at this news: someone has invented a tea-making robot!"
+      },
+      {
+       "w": "王大爷",
+       "s": "机器人 泡茶 ？ 那 还 有 味道 吗 ？",
+       "e": "A robot making tea? Would it taste of anything?"
+      },
+      {
+       "w": "陈浩",
+       "s": "最初 也 没 人 相信 手机 能 付钱 ， 现在 大家 都 在 用 。",
+       "e": "At first nobody believed you could pay by phone either. Now everyone does."
+      },
+      {
+       "w": "马克",
+       "s": "未来 这 种 技术 可能 会 应用 到 很多 茶馆 。",
+       "e": "In future, this technology may be used in lots of teahouses."
+      },
+      {
+       "w": "王大爷",
+       "s": "年轻 一代 喜欢 ， 就 让 他们 去 试验 吧 。",
+       "e": "If the younger generation likes it, let them try it out."
+      },
+      {
+       "w": "陈浩",
+       "s": "那 您 呢 ？",
+       "e": "And you?"
+      },
+      {
+       "w": "王大爷",
+       "s": "我 还是 找 晓雨 她 姥姥 ， 机器人 不 会 陪 我 聊天儿 ！",
+       "e": "I'll stick with Xiaoyu's grandma. A robot won't keep me company and chat!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "马克看到了什么新闻？",
+       "o": [
+        "有人发明了泡茶机器人",
+        "有人开了新茶馆",
+        "手机可以付钱了"
+       ],
+       "a": 0
+      },
+      {
+       "q": "王大爷为什么不想要机器人泡茶？",
+       "o": [
+        "机器人太贵",
+        "机器人不会用手机",
+        "机器人不会陪他聊天儿"
+       ],
+       "a": 2
+      }
+     ]
+    },
+    {
+     "en": "The long view",
+     "zh": "长远的打算",
+     "words": [
+      {
+       "k": "长久",
+       "g": "long-lasting, for a long time",
+       "s": "只有 互相 理解 ， 友谊 才 能 长久 。",
+       "e": "Only with mutual understanding can a friendship last.",
+       "x": [
+        "咸",
+        "厚"
+       ]
+      },
+      {
+       "k": "长期",
+       "g": "long-term; a long period",
+       "s": "长期 不 运动 ， 身体 很 容易 出 问题 。",
+       "e": "If you don't exercise for a long time, you can easily develop health problems.",
+       "x": [
+        "互相",
+        "千万"
+       ]
+      },
+      {
+       "k": "长远",
+       "g": "long-range, long-term (plans, interests)",
+       "s": "别 只 看 眼前 ， 做 决定 时 要 有 长远 的 打算 。",
+       "e": "Don't look only at the present; when making decisions, have a long-term plan.",
+       "x": [
+        "新鲜",
+        "害羞"
+       ]
+      },
+      {
+       "k": "短期",
+       "g": "short-term; a short period",
+       "s": "这个 问题 很 复杂 ， 短期 内 解决 不 了 。",
+       "e": "This problem is complicated and can't be solved in the short term.",
+       "x": [
+        "皮肤",
+        "脾气"
+       ]
+      },
+      {
+       "k": "收获",
+       "g": "gains, results; to gain, to harvest",
+       "s": "参加 这次 活动 ， 我 最 大 的 收获 是 认识 了 新 朋友 。",
+       "e": "What I gained most from this activity was making new friends.",
+       "x": [
+        "温度",
+        "价格"
+       ]
+      },
+      {
+       "k": "自身",
+       "g": "oneself, one's own",
+       "s": "想 进步 ， 首先 要 了解 自身 的 优点 和 缺点 。",
+       "e": "If you want to improve, you must first know your own strengths and weaknesses.",
+       "x": [
+        "气温",
+        "车票"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "从……来看",
+      "n": "\"Judging from…\", \"from the point of view of…\". It gives the basis for an opinion and usually stands at the beginning, followed by a comma. To give a person's opinion, use 在我看来 or 对……来说 instead.",
+      "ex": [
+       {
+        "s": "从 长远 来 看 ， 学 一 门 外语 很 有用 。",
+        "e": "In the long run, learning a foreign language is very useful."
+       },
+       {
+        "s": "从 这 份 报告 来 看 ， 茶叶 没有 问题 。",
+        "e": "Judging from this report, there is nothing wrong with the tea."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "赵总",
+       "s": "晓雨 ， 听说 你们 的 生意 又 好 起来 了 ？",
+       "e": "Xiaoyu, I hear your business has picked up again?"
+      },
+      {
+       "w": "林晓雨",
+       "s": "是 的 ， 短期 内 少 了 一些 客人 ， 现在 都 回来 了 。",
+       "e": "Yes. For a short while we had fewer customers, but they're all back now."
+      },
+      {
+       "w": "赵总",
+       "s": "这 件 事 你 最 大 的 收获 是 什么 ？",
+       "e": "What's the biggest thing you gained from all this?"
+      },
+      {
+       "w": "林晓雨",
+       "s": "生意 想 长久 ， 得 先 把 自身 的 问题 解决 好 。",
+       "e": "For a business to last, you have to sort out your own problems first."
+      },
+      {
+       "w": "赵总",
+       "s": "对 。 从 长远 来 看 ， 信任 比 广告 重要 。",
+       "e": "Right. In the long run, trust matters more than advertising."
+      },
+      {
+       "w": "林晓雨",
+       "s": "所以 以后 每 个 月 的 检查 报告 ， 客人 都 能 看到 。",
+       "e": "That's why customers will be able to see the test report every month from now on."
+      },
+      {
+       "w": "赵总",
+       "s": "不错 ， 那 我 也 放心 带 朋友 来 喝 茶 了 。",
+       "e": "Good. Then I can bring friends here for tea with an easy mind too."
+      }
+     ],
+     "qs": [
+      {
+       "q": "赵总觉得什么比广告重要？",
+       "o": [
+        "价格",
+        "信任",
+        "环境"
+       ],
+       "a": 1
+      },
+      {
+       "q": "客人以后每个月能看到什么？",
+       "o": [
+        "新的菜单",
+        "茶馆的收入",
+        "检查报告"
+       ],
+       "a": 2
+      }
+     ]
+    }
+   ],
+   "story": {
+    "en": "The kitchen door is open",
+    "zh": "厨房开着门",
+    "p": [
+     {
+      "s": "北京 电视台 的 记者 来 采访 那天 ， 茶馆 里 只有 三 个 客人 。",
+      "e": "On the day a reporter from a Beijing TV station came to do an interview, there were only three customers in the teahouse."
+     },
+     {
+      "s": "“ 网上 说 你们 的 茶 不 干净 ， 您 怎么 看 ？ ” 记者 问 。",
+      "e": "\"People online say your tea isn't clean. What do you say to that?\" the reporter asked."
+     },
+     {
+      "s": "林晓雨 拿出 一 份 报告 ： “ 我们 把 茶叶 送 去 做 实验 ， 先后 三 次 ， 全部 合格 。 ”",
+      "e": "Lin Xiaoyu took out a report. \"We sent the tea for lab tests, three times in a row. It passed every time.\""
+     },
+     {
+      "s": "“ 报告 可靠 吗 ？ ” “ 您 可以 自己 去 问 。 厨房 也 开 着 门 ， 不用 事先 通知 。 ”",
+      "e": "\"Is the report reliable?\" \"You can go and ask them yourself. The kitchen door is open too, no notice needed.\""
+     },
+     {
+      "s": "姥姥 系 好 围裙 ， 在 镜头 前 泡茶 ： “ 茶 和 人 一样 ， 应当 干干净净 。 ”",
+      "e": "Grandma tied on her apron and made tea in front of the camera. \"Tea is like people: it ought to be clean through and through.\""
+     },
+     {
+      "s": "节目 播出 以后 ， 好 几 家 媒体 也 报道 了 这 件 事 。",
+      "e": "After the programme went out, several other media outlets reported the story too."
+     },
+     {
+      "s": "几 天 后 ， 一 个 年轻人 低 着 头 走 进来 ： “ 那 条 评论 是 我 写 的 。 别人 给 我 钱 ， 其实 我 没 来 过 。 对不起 。 ”",
+      "e": "A few days later a young person came in, head down. \"I wrote that review. Someone paid me. I'd never actually been here. I'm sorry.\""
+     },
+     {
+      "s": "林晓雨 看 了 他 一会儿 ， 送 上 一 杯 茶 ： “ 现在 你 来 过 了 ， 请 发表 一 条 真 的 吧 。 ”",
+      "e": "Lin Xiaoyu looked at him for a while, then brought him a cup of tea. \"Now you've been here. Please post a real one.\""
+     },
+     {
+      "s": "那天 晚上 ， 座位 又 满 了 。 陈浩 说 ： “ 短期 内 少 了 客人 ， 从 长远 来 看 ， 我们 收获 了 信任 。 ”",
+      "e": "That evening the seats were full again. Chen Hao said, \"We lost customers in the short term, but in the long run we've gained trust.\""
+     }
+    ],
+    "qs": [
+     {
+      "q": "林晓雨怎么证明茶叶没问题？",
+      "o": [
+       "请记者喝茶",
+       "拿出检查报告",
+       "让王大爷说话"
+      ],
+      "a": 1
+     },
+     {
+      "q": "年轻人为什么写假评论？",
+      "o": [
+       "他喝茶以后病了",
+       "他不喜欢姥姥",
+       "别人给了他钱"
+      ],
+      "a": 2
+     },
+     {
+      "q": "林晓雨让年轻人做什么？",
+      "o": [
+       "发表一条真的评论",
+       "马上离开茶馆",
+       "付茶钱"
+      ],
+      "a": 0
+     }
+    ]
+   }
+  }
+ ]
+}

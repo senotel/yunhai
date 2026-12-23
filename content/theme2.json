@@ -1,0 +1,2275 @@
+{
+ "theme": 2,
+ "units": [
+  {
+   "en": "A New Place to Live",
+   "zh": "新的住处",
+   "lessons": [
+    {
+     "en": "Renting a Flat",
+     "zh": "租房子",
+     "words": [
+      {
+       "k": "公寓",
+       "g": "flat, apartment",
+       "s": "她 在 公司 附近 租 了 一 套 公寓 ， 有 两 个 房间 。",
+       "e": "She rented a flat with two rooms near her office.",
+       "x": [
+        "押金",
+        "台灯"
+       ]
+      },
+      {
+       "k": "中介",
+       "g": "agent, agency (e.g. letting agent)",
+       "s": "我 是 通过 中介 找到 这 套 房子 的 ， 付 了 一些 服务费 。",
+       "e": "I found this flat through an agent and paid a service fee.",
+       "x": [
+        "押金",
+        "阳台"
+       ]
+      },
+      {
+       "k": "押金",
+       "g": "deposit",
+       "s": "房东 说 ， 我 搬走 的 时候 会 把 押金 还 给 我 。",
+       "e": "The landlord said I'd get my deposit back when I move out.",
+       "x": [
+        "中介",
+        "台阶"
+       ]
+      },
+      {
+       "k": "租金",
+       "g": "rent",
+       "s": "这 套 房子 的 租金 每 个 月 五千 块 ， 太 贵 了 。",
+       "e": "The rent on this flat is five thousand yuan a month. It's too expensive.",
+       "x": [
+        "空间",
+        "住址"
+       ]
+      },
+      {
+       "k": "住房",
+       "g": "housing",
+       "s": "这个 城市 的 人口 增加 得 太 快 ， 住房 越来越 紧张 。",
+       "e": "This city's population is growing too fast, and housing is in ever shorter supply.",
+       "x": [
+        "台阶",
+        "日历"
+       ]
+      },
+      {
+       "k": "房屋",
+       "g": "house, building (formal)",
+       "s": "大风 过后 ， 村子 里 许多 房屋 都 倒 了 ， 人们 没有 地方 住 。",
+       "e": "After the gale, many houses in the village had collapsed, and people had nowhere to live.",
+       "x": [
+        "押金",
+        "住址"
+       ]
+      },
+      {
+       "k": "退还",
+       "g": "to return, to refund",
+       "s": "商品 有 质量 问题 ， 商店 应该 把 钱 退还 给 顾客 。",
+       "e": "If goods are faulty, the shop should refund the customer's money.",
+       "x": [
+        "安装",
+        "寻找"
+       ]
+      },
+      {
+       "k": "住址",
+       "g": "home address",
+       "s": "请 在 表格 上 写 清楚 你 的 姓名 和 住址 。",
+       "e": "Please write your name and home address clearly on the form.",
+       "x": [
+        "台阶",
+        "窗台"
+       ]
+      },
+      {
+       "k": "二手",
+       "g": "second-hand",
+       "s": "这 辆 二手 车 虽然 旧 了 点儿 ， 但是 价格 很 便宜 。",
+       "e": "This second-hand car is a little old, but the price is very low.",
+       "x": [
+        "舒适",
+        "整齐"
+       ]
+      },
+      {
+       "k": "宿舍",
+       "g": "dormitory",
+       "s": "大学 四 年 ， 我 和 三 个 同学 住 在 同 一 间 宿舍 。",
+       "e": "For four years at university I shared a dorm room with three classmates.",
+       "x": [
+        "押金",
+        "柜子"
+       ]
+      },
+      {
+       "k": "调1",
+       "g": "to transfer, to move (staff, position) (diào)",
+       "s": "他 去年 被 公司 调 到 上海 工作 了 。",
+       "e": "His company transferred him to Shanghai last year.",
+       "x": [
+        "浇",
+        "剪"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "除非……，否则……",
+      "n": "\"Unless ..., otherwise ...\". 除非 gives the only condition that would change things, and 否则 (or 不然) says what happens without it. The 否则 clause states the normal outcome.",
+      "ex": [
+       {
+        "s": "除非 房东 降价 ， 否则 我 不 租 。",
+        "e": "Unless the landlord lowers the price, I won't rent it."
+       },
+       {
+        "s": "除非 下 大雨 ， 否则 他 每天 都 去 跑步 。",
+        "e": "Unless it rains heavily, he goes running every day."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "小孙",
+       "s": "您好 ， 我 刚 被 公司 调 到 北京 ， 想 租 房子 。",
+       "e": "Hello, my company has just transferred me to Beijing, and I'd like to rent a place."
+      },
+      {
+       "w": "中介",
+       "s": "这 套 公寓 怎么样 ？ 离 地铁站 很 近 。",
+       "e": "How about this flat? It's close to the underground."
+      },
+      {
+       "w": "小孙",
+       "s": "不错 。 租金 一 个 月 多少 钱 ？",
+       "e": "Not bad. How much is the rent per month?"
+      },
+      {
+       "w": "中介",
+       "s": "六千 。 另外 ， 还 要 付 一 个 月 的 押金 。",
+       "e": "Six thousand. There's also a deposit of one month's rent."
+      },
+      {
+       "w": "小孙",
+       "s": "押金 以后 会 退还 吗 ？",
+       "e": "Will the deposit be refunded later?"
+      },
+      {
+       "w": "中介",
+       "s": "会 ， 除非 您 弄 坏 了 房间 里 的 东西 。",
+       "e": "Yes, unless you damage something in the flat."
+      },
+      {
+       "w": "小孙",
+       "s": "太 贵 了 ， 我 还是 先 住 公司 的 宿舍 吧 。",
+       "e": "It's too expensive. I'd better stay in the company dormitory for now."
+      }
+     ],
+     "qs": [
+      {
+       "q": "小孙为什么要找房子？",
+       "o": [
+        "他要结婚了",
+        "宿舍坏了",
+        "公司让他来北京工作"
+       ],
+       "a": 2
+      },
+      {
+       "q": "小孙最后决定住在哪儿？",
+       "o": [
+        "那套公寓",
+        "公司宿舍",
+        "朋友家"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "en": "Looking Round the Rooms",
+     "zh": "看看房间",
+     "words": [
+      {
+       "k": "卧室",
+       "g": "bedroom",
+       "s": "她 的 卧室 里 只 有 一 张 床 和 一 个 衣柜 。",
+       "e": "There's only a bed and a wardrobe in her bedroom.",
+       "x": [
+        "窗台",
+        "口袋"
+       ]
+      },
+      {
+       "k": "书房",
+       "g": "study",
+       "s": "爸爸 喜欢 一 个 人 在 书房 里 看书 、 写 文章 。",
+       "e": "Dad likes to be alone in the study, reading and writing.",
+       "x": [
+        "口袋",
+        "台阶"
+       ]
+      },
+      {
+       "k": "阳台",
+       "g": "balcony",
+       "s": "妈妈 把 洗 好 的 衣服 挂 在 阳台 上 。",
+       "e": "Mum hung the clean clothes on the balcony.",
+       "x": [
+        "台阶",
+        "开水"
+       ]
+      },
+      {
+       "k": "空间",
+       "g": "space, room",
+       "s": "客厅 里 东西 太 多 ， 一点儿 活动 的 空间 都 没有 。",
+       "e": "There's so much stuff in the living room that there's no space to move.",
+       "x": [
+        "墙",
+        "住址"
+       ]
+      },
+      {
+       "k": "宽",
+       "g": "wide, broad",
+       "s": "这 条 马路 很 宽 ， 六 辆 车 可以 同时 通过 。",
+       "e": "This road is wide enough for six cars side by side.",
+       "x": [
+        "薄",
+        "窄"
+       ]
+      },
+      {
+       "k": "窄",
+       "g": "narrow",
+       "s": "楼梯 太 窄 了 ， 两 个 人 不能 同时 走 。",
+       "e": "The stairs are too narrow for two people at once.",
+       "x": [
+        "宽",
+        "淡"
+       ]
+      },
+      {
+       "k": "舒适",
+       "g": "comfortable, cosy",
+       "s": "这 家 酒店 的 房间 干净 舒适 ， 客人 都 很 满意 。",
+       "e": "The rooms in this hotel are clean and comfortable, and the guests are all pleased.",
+       "x": [
+        "糟糕",
+        "斜"
+       ]
+      },
+      {
+       "k": "装饰",
+       "g": "to decorate; decoration",
+       "s": "他们 用 鲜花 和 气球 装饰 了 整个 房间 。",
+       "e": "They decorated the whole room with flowers and balloons.",
+       "x": [
+        "浇",
+        "寻找"
+       ]
+      },
+      {
+       "k": "窗台",
+       "g": "windowsill",
+       "s": "小猫 喜欢 坐 在 窗台 上 看 外面 的 鸟 。",
+       "e": "The kitten likes to sit on the windowsill and watch the birds outside.",
+       "x": [
+        "开水",
+        "租金"
+       ]
+      },
+      {
+       "k": "台阶",
+       "g": "step (of stairs)",
+       "s": "爷爷 扶 着 墙 ， 一 步 一 步 地 走 下 台阶 。",
+       "e": "Holding on to the wall, Grandpa came down the steps one at a time.",
+       "x": [
+        "口袋",
+        "书架"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "显得 + adjective",
+      "n": "\"To appear, to look.\" It describes the impression something gives, often because of some detail, and usually takes a degree word such as 很 or 更. It is not used for a guess about facts; use 好像 for that.",
+      "ex": [
+       {
+        "s": "白色 的 墙 让 房间 显得 更 大 。",
+        "e": "White walls make the room look bigger."
+       },
+       {
+        "s": "他 穿 上 西装 ， 显得 很 成熟 。",
+        "e": "In a suit he looks very mature."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "小孙",
+       "s": "这 间 卧室 不大 ， 可是 很 舒适 。",
+       "e": "This bedroom isn't big, but it's comfortable."
+      },
+      {
+       "w": "房东",
+       "s": "对 ， 还 有 一 个 小 阳台 ， 可以 养 花 。",
+       "e": "Yes, and there's a little balcony where you can grow flowers."
+      },
+      {
+       "w": "小孙",
+       "s": "能 不能 在 这儿 放 一 张 书桌 ？",
+       "e": "Could I put a desk here?"
+      },
+      {
+       "w": "房东",
+       "s": "空间 不 够 吧 ？ 这儿 太 窄 了 。",
+       "e": "There isn't enough space, is there? It's too narrow here."
+      },
+      {
+       "w": "小孙",
+       "s": "那 放 在 窗台 旁边 呢 ？",
+       "e": "What about next to the windowsill?"
+      },
+      {
+       "w": "房东",
+       "s": "可以 ， 那儿 光线 好 ， 房间 也 显得 宽 一些 。",
+       "e": "That'll do. The light is good there, and it makes the room look wider."
+      },
+      {
+       "w": "小孙",
+       "s": "好 ， 我 自己 再 装饰 一下 ， 就 更 好 了 。",
+       "e": "Good. Once I've decorated it a bit myself, it'll be even better."
+      }
+     ],
+     "qs": [
+      {
+       "q": "小孙想在房间里放什么？",
+       "o": [
+        "书桌",
+        "书架",
+        "沙发"
+       ],
+       "a": 0
+      },
+      {
+       "q": "书桌最后可能放在哪儿？",
+       "o": [
+        "阳台上",
+        "窗台旁边",
+        "门口"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "en": "Moving Day",
+     "zh": "搬家的日子",
+     "words": [
+      {
+       "k": "包裹",
+       "g": "parcel, package",
+       "s": "妈妈 给 我 寄 来 一 个 大 包裹 ， 里面 全 是 吃 的 。",
+       "e": "Mum sent me a big parcel, and it was full of food.",
+       "x": [
+        "窗台",
+        "日历"
+       ]
+      },
+      {
+       "k": "拆",
+       "g": "to take apart, to open (a package); to pull down",
+       "s": "收到 礼物 后 ， 她 高兴 地 拆 开 了 盒子 。",
+       "e": "When she got the present, she happily opened the box.",
+       "x": [
+        "堆",
+        "浇"
+       ]
+      },
+      {
+       "k": "柜子",
+       "g": "cupboard, cabinet",
+       "s": "冬天 的 衣服 都 放 在 柜子 里 ， 你 自己 拿 吧 。",
+       "e": "The winter clothes are all in the cupboard. Help yourself.",
+       "x": [
+        "台阶",
+        "尺子"
+       ]
+      },
+      {
+       "k": "书架",
+       "g": "bookshelf",
+       "s": "他 的 书架 上 放 满 了 各种 小说 和 词典 。",
+       "e": "His bookshelf is full of all kinds of novels and dictionaries.",
+       "x": [
+        "开水",
+        "拖鞋"
+       ]
+      },
+      {
+       "k": "存放",
+       "g": "to store, to leave (in a place)",
+       "s": "药 要 存放 在 孩子 拿 不 到 的 地方 。",
+       "e": "Medicine should be stored where children can't reach it.",
+       "x": [
+        "维修",
+        "充电"
+       ]
+      },
+      {
+       "k": "堆",
+       "g": "to pile up; pile",
+       "s": "他 的 桌子 上 堆 满 了 书 和 文件 ， 没有 地方 写字 。",
+       "e": "His desk is piled with books and papers, and there's no room to write.",
+       "x": [
+        "躲",
+        "撞"
+       ]
+      },
+      {
+       "k": "整齐",
+       "g": "tidy, neat",
+       "s": "他 每天 起床 后 都 把 房间 收拾 得 很 整齐 。",
+       "e": "Every day after getting up, he leaves his room very tidy.",
+       "x": [
+        "臭",
+        "电动"
+       ]
+      },
+      {
+       "k": "剪刀",
+       "g": "scissors",
+       "s": "请 给 我 一 把 剪刀 ， 我 要 把 这 张 照片 剪 下来 。",
+       "e": "Please pass me a pair of scissors. I want to cut this photo out.",
+       "x": [
+        "尺子",
+        "扇子"
+       ]
+      },
+      {
+       "k": "剪",
+       "g": "to cut (with scissors)",
+       "s": "你 的 头发 太 长 了 ， 该 去 剪 一下 了 。",
+       "e": "Your hair is too long. It's time to get it cut.",
+       "x": [
+        "拆",
+        "浇"
+       ]
+      },
+      {
+       "k": "口袋",
+       "g": "pocket; bag",
+       "s": "他 把 手 放 进 大衣 口袋 里 ， 发现 钥匙 不见 了 。",
+       "e": "He put his hand in his coat pocket and found the key was gone.",
+       "x": [
+        "窗台",
+        "玻璃"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "place + verb + 满了 + things",
+      "n": "Says that a place is full of or covered with something. The place comes first without 在, and the things come last: 桌子上放满了书, not 在桌子上放满了书.",
+      "ex": [
+       {
+        "s": "房间 里 堆 满 了 箱子 。",
+        "e": "The room is piled high with boxes."
+       },
+       {
+        "s": "墙 上 挂 满 了 照片 。",
+        "e": "The wall is covered with photos."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "小孙",
+       "s": "房间 里 堆 满 了 箱子 ， 都 没有 地方 坐 了 ！",
+       "e": "The room is so full of boxes that there's nowhere to sit!"
+      },
+      {
+       "w": "小何",
+       "s": "别 急 ， 我们 一 个 一 个 地 拆 。 剪刀 呢 ？",
+       "e": "Don't worry, we'll open them one by one. Where are the scissors?"
+      },
+      {
+       "w": "小孙",
+       "s": "在 我 口袋 里 。 给 你 ， 小心 手 。",
+       "e": "In my pocket. Here you are. Mind your hand."
+      },
+      {
+       "w": "小何",
+       "s": "这 箱 全 是 书 ， 放 在 书架 上 吗 ？",
+       "e": "This box is all books. Do they go on the bookshelf?"
+      },
+      {
+       "w": "小孙",
+       "s": "对 。 冬天 的 衣服 先 放 进 柜子 里 。",
+       "e": "Yes. Put the winter clothes in the cupboard for now."
+      },
+      {
+       "w": "小何",
+       "s": "三 个 小时 了 ， 终于 整齐 了 ！",
+       "e": "After three hours, it's finally tidy!"
+      },
+      {
+       "w": "小孙",
+       "s": "辛苦 了 ！ 走 ， 我 请 你 吃饭 。",
+       "e": "Thanks for all your hard work! Come on, I'll buy you dinner."
+      }
+     ],
+     "qs": [
+      {
+       "q": "剪刀在哪儿？",
+       "o": [
+        "书架上",
+        "箱子里",
+        "小孙的口袋里"
+       ],
+       "a": 2
+      },
+      {
+       "q": "他们收拾了多长时间？",
+       "o": [
+        "三个小时",
+        "一个上午",
+        "两天"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "The First Night",
+     "zh": "第一个晚上",
+     "words": [
+      {
+       "k": "被子",
+       "g": "quilt, duvet",
+       "s": "晚上 很 冷 ， 睡觉 的 时候 要 盖 好 被子 。",
+       "e": "It's cold at night, so cover yourself well with the quilt when you sleep.",
+       "x": [
+        "拖鞋",
+        "台灯"
+       ]
+      },
+      {
+       "k": "床单",
+       "g": "bed sheet",
+       "s": "这 张 床单 已经 脏 了 ， 换 一 张 干净 的 吧 。",
+       "e": "This sheet is dirty. Let's change it for a clean one.",
+       "x": [
+        "台灯",
+        "闹钟"
+       ]
+      },
+      {
+       "k": "薄",
+       "g": "thin (of flat things or clothes)",
+       "s": "你 穿 得 太 薄 了 ， 外面 只有 五 度 ， 小心 感冒 。",
+       "e": "You're too thinly dressed. It's only five degrees out; be careful not to catch cold.",
+       "x": [
+        "弯",
+        "淡"
+       ]
+      },
+      {
+       "k": "冻",
+       "g": "to freeze, to feel very cold",
+       "s": "外面 零下 二十 度 ， 我 的 手 都 冻 红 了 。",
+       "e": "It's twenty below outside, and my hands have gone red with cold.",
+       "x": [
+        "洒",
+        "漏"
+       ]
+      },
+      {
+       "k": "台灯",
+       "g": "desk lamp, table lamp",
+       "s": "他 打开 桌子 上 的 台灯 ， 开始 写 作业 。",
+       "e": "He switched on the lamp on the desk and began his homework.",
+       "x": [
+        "床单",
+        "尺子"
+       ]
+      },
+      {
+       "k": "闹钟",
+       "g": "alarm clock",
+       "s": "闹钟 响 了 三 遍 ， 他 还是 没 醒 。",
+       "e": "The alarm clock rang three times, but he still didn't wake up.",
+       "x": [
+        "被子",
+        "台灯"
+       ]
+      },
+      {
+       "k": "熬夜",
+       "g": "to stay up late or all night",
+       "s": "为了 看 球赛 ， 他 常常 熬夜 ， 白天 总是 很 困 。",
+       "e": "He often stays up late to watch matches and is always sleepy during the day.",
+       "x": [
+        "充电",
+        "装修"
+       ]
+      },
+      {
+       "k": "半夜",
+       "g": "midnight, the middle of the night",
+       "s": "他 昨天 工作 到 半夜 才 睡 ， 今天 早上 起 不 来 了 。",
+       "e": "He worked until the middle of the night yesterday and couldn't get up this morning.",
+       "x": [
+        "早已",
+        "改天"
+       ]
+      },
+      {
+       "k": "拖鞋",
+       "g": "slippers",
+       "s": "进门 以后 请 换 上 拖鞋 ， 别 把 地 弄 脏 了 。",
+       "e": "Please change into slippers when you come in, so the floor doesn't get dirty.",
+       "x": [
+        "被子",
+        "剪刀"
+       ]
+      },
+      {
+       "k": "铃",
+       "g": "bell",
+       "s": "上课 铃 响 了 ， 学生 们 赶快 跑 进 教室 。",
+       "e": "The bell for class rang, and the students quickly ran into the classroom.",
+       "x": [
+        "锅",
+        "盆"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "要不是……，就……",
+      "n": "\"If it weren't for ..., if it hadn't been for ...\". What follows 要不是 is a real fact; the second half is something that did not happen. This differs from 如果不是, which can also be a neutral condition.",
+      "ex": [
+       {
+        "s": "要不是 你 叫醒 我 ， 我 就 迟到 了 。",
+        "e": "If you hadn't woken me, I'd have been late."
+       },
+       {
+        "s": "要不是 下雨 ， 我们 就 去 爬山 了 。",
+        "e": "If it weren't for the rain, we'd have gone hiking."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "小何",
+       "s": "搬 进 新家 以后 ， 睡 得 好 吗 ？",
+       "e": "Have you slept well since moving into your new home?"
+      },
+      {
+       "w": "小孙",
+       "s": "别 说 了 ！ 被子 太 薄 ， 半夜 我 被 冻 醒 了 。",
+       "e": "Don't ask! The quilt's too thin, and I woke up freezing in the middle of the night."
+      },
+      {
+       "w": "小何",
+       "s": "那 后来 呢 ？ 又 睡着 了 吗 ？",
+       "e": "And then? Did you get back to sleep?"
+      },
+      {
+       "w": "小孙",
+       "s": "没有 ， 我 就 打开 台灯 看 了 一 夜 小说 。",
+       "e": "No. I just switched on the lamp and read a novel all night."
+      },
+      {
+       "w": "小何",
+       "s": "熬夜 对 身体 不 好 。 早上 没 迟到 吧 ？",
+       "e": "Staying up all night is bad for you. You weren't late this morning, were you?"
+      },
+      {
+       "w": "小孙",
+       "s": "要不是 闹钟 响 了 ， 我 就 忘 了 上班 了 ！",
+       "e": "If the alarm clock hadn't gone off, I'd have forgotten about work!"
+      },
+      {
+       "w": "小何",
+       "s": "周末 我 陪 你 去 买 床 厚 被子 吧 。",
+       "e": "I'll go with you at the weekend to buy a thick quilt."
+      }
+     ],
+     "qs": [
+      {
+       "q": "小孙半夜为什么醒了？",
+       "o": [
+        "闹钟响了",
+        "太冷了",
+        "外面太吵"
+       ],
+       "a": 1
+      },
+      {
+       "q": "他们周末要去做什么？",
+       "o": [
+        "看小说",
+        "搬家",
+        "买被子"
+       ],
+       "a": 2
+      }
+     ]
+    }
+   ],
+   "story": {
+    "en": "The Little Room Upstairs",
+    "zh": "楼上的小房间",
+    "p": [
+     {
+      "s": "晓雨 从 上海 寄 来 的 包裹 到 了 ， 在 茶馆 门口 堆 得 像 一 座 小山 。",
+      "e": "The parcels Xiaoyu had sent from Shanghai arrived, piled up like a little mountain at the teahouse door."
+     },
+     {
+      "s": "陈浩 来 帮忙 。 楼梯 又 窄 又 黑 ， 他 搬 着 箱子 ， 小心 地 走 上 一 个 个 台阶 。",
+      "e": "Chen Hao came to help. The stairs were narrow and dark, and he climbed the steps carefully, one by one, carrying a box."
+     },
+     {
+      "s": "“ 你 以前 住 公寓 ， 现在 住 这么 小 的 卧室 ， 不 后悔 吗 ？ ” 他 问 。",
+      "e": "\"You used to live in a flat, and now you've got this tiny bedroom. Don't you regret it?\" he asked."
+     },
+     {
+      "s": "“ 空间 是 小 ， 可是 不用 付 租金 呀 ！ ” 晓雨 笑 着 拆 开 箱子 ， 把 书 整齐 地 放 在 书架 上 。",
+      "e": "\"It's a small space, yes, but there's no rent to pay!\" Xiaoyu laughed as she opened a box and arranged the books neatly on the bookshelf."
+     },
+     {
+      "s": "晚上 ， 陈浩 走 了 ， 房间 里 忽然 安静 下来 。 她 关 了 台灯 ， 风 从 窗台 那边 吹 进来 。",
+      "e": "In the evening Chen Hao left, and the room suddenly fell quiet. She turned off the lamp, and the wind blew in from the windowsill."
+     },
+     {
+      "s": "被子 太 薄 ， 半夜 ， 她 被 冻 醒 了 。 外面 下 着 大雨 。 忽然 ， 一 滴 水 落 在 她 的 脸 上 。",
+      "e": "The quilt was too thin, and in the middle of the night she woke up freezing. It was pouring outside. Suddenly a drop of water fell on her face."
+     },
+     {
+      "s": "“ 不 会 吧 ！ ” 她 跳 下 床 ， 发现 床单 已经 湿 了 一 大 片 。",
+      "e": "\"Oh no, surely not!\" She jumped out of bed and found that a big patch of the sheet was already wet."
+     },
+     {
+      "s": "这时 ， 门 开 了 。 姥姥 站 在 门口 ： “ 房子 老 了 ， 跟 我 一样 。 走 ， 去 我 屋里 睡 。 ”",
+      "e": "Just then the door opened. Grandma stood in the doorway. \"The house is old, just like me. Come on, sleep in my room.\""
+     },
+     {
+      "s": "晓雨 又 想 笑 又 想 哭 。 看来 ， 明天 的 第一 件 事 ， 就是 修 房子 。",
+      "e": "Xiaoyu wanted to laugh and cry at once. It looked as if the first job tomorrow would be fixing the house."
+     }
+    ],
+    "qs": [
+     {
+      "q": "晓雨觉得住在这里有什么好处？",
+      "o": [
+       "不用付租金",
+       "房间很大",
+       "离公司近"
+      ],
+      "a": 0
+     },
+     {
+      "q": "晓雨半夜发现了什么？",
+      "o": [
+       "箱子不见了",
+       "房间里有水落下来",
+       "门打不开"
+      ],
+      "a": 1
+     },
+     {
+      "q": "姥姥让晓雨怎么办？",
+      "o": [
+       "马上修房子",
+       "回上海去",
+       "去她的房间睡"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  },
+  {
+   "en": "Repairs and Accidents",
+   "zh": "修理与意外",
+   "lessons": [
+    {
+     "en": "Doing Up the House",
+     "zh": "装修房子",
+     "words": [
+      {
+       "k": "装修",
+       "g": "to renovate, to do up",
+       "s": "新 房子 还 在 装修 ， 两 个 月 以后 才 能 住 。",
+       "e": "The new place is still being done up, and we can't move in for another two months.",
+       "x": [
+        "熬夜",
+        "充电"
+       ]
+      },
+      {
+       "k": "安装",
+       "g": "to install",
+       "s": "师傅 正在 给 我 家 安装 空调 ， 一会儿 就 好 。",
+       "e": "The technician is installing an air conditioner at my place. It'll be done soon.",
+       "x": [
+        "浇",
+        "躲"
+       ]
+      },
+      {
+       "k": "墙",
+       "g": "wall",
+       "s": "客厅 的 墙 上 挂 着 一 张 世界 地图 。",
+       "e": "There's a world map hanging on the living-room wall.",
+       "x": [
+        "开水",
+        "铃"
+       ]
+      },
+      {
+       "k": "贴",
+       "g": "to stick, to paste",
+       "s": "他 把 通知 贴 在 门 上 ， 提醒 大家 明天 停 水 。",
+       "e": "He stuck a notice on the door to remind everyone that the water would be off tomorrow.",
+       "x": [
+        "浇",
+        "洒"
+       ]
+      },
+      {
+       "k": "斜",
+       "g": "slanting, crooked",
+       "s": "这 幅 画 挂 斜 了 ， 左边 高 ， 右边 低 。",
+       "e": "This picture is hanging crooked; the left side is higher than the right.",
+       "x": [
+        "窄",
+        "碎"
+       ]
+      },
+      {
+       "k": "弯",
+       "g": "bent, curved; to bend",
+       "s": "树 上 的 苹果 太 多 ， 把 树枝 都 压 弯 了 。",
+       "e": "There are so many apples on the tree that the branches are bent under the weight.",
+       "x": [
+        "湿",
+        "淡"
+       ]
+      },
+      {
+       "k": "尺子",
+       "g": "ruler, tape measure",
+       "s": "你 用 尺子 量 一下 ， 看看 这 张 桌子 有 多 长 。",
+       "e": "Measure this table with a ruler and see how long it is.",
+       "x": [
+        "剪刀",
+        "锅"
+       ]
+      },
+      {
+       "k": "工具",
+       "g": "tool",
+       "s": "修 车 需要 的 工具 都 在 这个 箱子 里 。",
+       "e": "All the tools needed to repair the car are in this box.",
+       "x": [
+        "押金",
+        "墙"
+       ]
+      },
+      {
+       "k": "用力",
+       "g": "to use force, to put one's strength into it",
+       "s": "这 扇 门 很 紧 ， 你 得 用力 推 才 能 打开 。",
+       "e": "This door is stiff; you have to push hard to open it.",
+       "x": [
+        "熬夜",
+        "早已"
+       ]
+      },
+      {
+       "k": "固定",
+       "g": "to fix (in place); fixed",
+       "s": "为了 安全 ， 书架 要 固定 在 墙 上 。",
+       "e": "For safety, the bookshelf should be fixed to the wall.",
+       "x": [
+        "浇",
+        "丢失"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "非……不可",
+      "n": "\"Must, have to; insist on.\" Two negatives make a strong positive: 非去不可 = \"simply must go\". It can also show stubborn insistence. In speech 不可 is sometimes dropped after 非要 or 非得.",
+      "ex": [
+       {
+        "s": "这 面 墙 太 旧 了 ， 非 重新 刷 不可 。",
+        "e": "This wall is so old that it simply has to be repainted."
+       },
+       {
+        "s": "他 非 自己 安装 不可 ， 谁 劝 也 不 听 。",
+        "e": "He insists on installing it himself and won't listen to anyone."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "妻子",
+       "s": "这 幅 画 是不是 挂 斜 了 ？",
+       "e": "Isn't this picture hanging crooked?"
+      },
+      {
+       "w": "丈夫",
+       "s": "不 会 吧 ， 我 用 尺子 量 过 了 。",
+       "e": "It can't be. I measured it with a ruler."
+      },
+      {
+       "w": "妻子",
+       "s": "你 站 远 一点儿 看 ， 右边 低 了 。",
+       "e": "Stand a bit further back and look. The right side is too low."
+      },
+      {
+       "w": "丈夫",
+       "s": "还 真 是 ！ 把 工具 箱 给 我 ， 我 重新 固定 一下 。",
+       "e": "You're right! Pass me the toolbox and I'll fix it again."
+      },
+      {
+       "w": "妻子",
+       "s": "我 看 还是 请 师傅 来 吧 。",
+       "e": "I think we'd better get someone in."
+      },
+      {
+       "w": "丈夫",
+       "s": "不行 ， 我 非 自己 做 不可 ！",
+       "e": "No, I'm determined to do it myself!"
+      },
+      {
+       "w": "妻子",
+       "s": "那 你 轻点儿 ， 别 太 用力 ， 墙 是 刚 装修 的 。",
+       "e": "Then go gently, and not too hard. The wall's only just been redone."
+      }
+     ],
+     "qs": [
+      {
+       "q": "这幅画有什么问题？",
+       "o": [
+        "右边低了",
+        "太大了",
+        "颜色不好看"
+       ],
+       "a": 0
+      },
+      {
+       "q": "妻子建议怎么做？",
+       "o": [
+        "换一幅画",
+        "买新工具",
+        "请师傅来"
+       ],
+       "a": 2
+      }
+     ]
+    },
+    {
+     "en": "Calling for Repairs",
+     "zh": "打电话找人修",
+     "words": [
+      {
+       "k": "维修",
+       "g": "to repair, to maintain",
+       "s": "电梯 坏 了 ， 工人 正在 维修 ， 请 走 楼梯 。",
+       "e": "The lift is broken and being repaired. Please take the stairs.",
+       "x": [
+        "熬夜",
+        "摘"
+       ]
+      },
+      {
+       "k": "物业",
+       "g": "property management (company)",
+       "s": "小区 里 的 灯 坏 了 ， 你 给 物业 打 个 电话 吧 。",
+       "e": "The light in our compound is broken. Give the property management a call.",
+       "x": [
+        "设备",
+        "押金"
+       ]
+      },
+      {
+       "k": "漏",
+       "g": "to leak",
+       "s": "房顶 坏 了 ， 一 下雨 就 漏 水 。",
+       "e": "The roof is damaged and leaks whenever it rains.",
+       "x": [
+        "晒",
+        "剪"
+       ]
+      },
+      {
+       "k": "电器",
+       "g": "electrical appliance",
+       "s": "出门 以前 ， 一定 要 关 好 家里 所有 的 电器 。",
+       "e": "Before going out, be sure to switch off all the electrical appliances at home.",
+       "x": [
+        "用途",
+        "台阶"
+       ]
+      },
+      {
+       "k": "设备",
+       "g": "equipment",
+       "s": "这 家 医院 买 了 一些 新 的 检查 设备 。",
+       "e": "This hospital has bought some new examination equipment.",
+       "x": [
+        "住房",
+        "租金"
+       ]
+      },
+      {
+       "k": "设施",
+       "g": "facilities",
+       "s": "这个 小区 的 公共 设施 很 全 ， 有 花园 和 健身房 。",
+       "e": "This compound has a full range of public facilities, including a garden and a gym.",
+       "x": [
+        "租金",
+        "口袋"
+       ]
+      },
+      {
+       "k": "湿",
+       "g": "wet",
+       "s": "他 没 带 伞 ， 衣服 全 被 雨 打 湿 了 。",
+       "e": "He had no umbrella, and his clothes got soaked in the rain.",
+       "x": [
+        "斜",
+        "臭"
+       ]
+      },
+      {
+       "k": "盆",
+       "g": "basin, tub",
+       "s": "洗手间 漏 水 了 ， 快 拿 个 盆 来 接 水 。",
+       "e": "The bathroom is leaking. Quick, bring a basin to catch the water.",
+       "x": [
+        "尺子",
+        "日历"
+       ]
+      },
+      {
+       "k": "早晚",
+       "g": "sooner or later; morning and evening",
+       "s": "你 天天 这么 晚 睡 ， 身体 早晚 会 出 问题 的 。",
+       "e": "If you go to bed this late every day, sooner or later your health will suffer.",
+       "x": [
+        "早已",
+        "随手"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "早晚（会 / 要）……",
+      "n": "As an adverb, \"sooner or later\": the speaker is sure something will happen but not when. As a noun it means \"morning and evening\" (早晚很凉). Unlike 迟早, it has both uses.",
+      "ex": [
+       {
+        "s": "别 担心 ， 问题 早晚 会 解决 的 。",
+        "e": "Don't worry, the problem will be solved sooner or later."
+       },
+       {
+        "s": "这么 旧 的 设备 ， 早晚 要 换 。",
+        "e": "Equipment this old will have to be replaced sooner or later."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "李阿姨",
+       "s": "喂 ， 物业 吗 ？ 我 家 厨房 漏 水 了 ！",
+       "e": "Hello, is that property management? My kitchen is leaking!"
+      },
+      {
+       "w": "物业",
+       "s": "您 别 急 ， 您 住 几 号 楼 ？",
+       "e": "Don't worry. Which building are you in?"
+      },
+      {
+       "w": "李阿姨",
+       "s": "三 号 楼 502 。 地 都 湿 了 ， 我 正 用 盆 接 水 呢 。",
+       "e": "Building 3, flat 502. The floor's all wet, and I'm catching the water in a basin."
+      },
+      {
+       "w": "物业",
+       "s": "请 先 把 旁边 的 电器 关 了 ， 注意 安全 。",
+       "e": "Please switch off any appliances nearby first, and stay safe."
+      },
+      {
+       "w": "李阿姨",
+       "s": "关 了 。 维修 师傅 什么 时候 能 到 ？",
+       "e": "I have. When can the repairman get here?"
+      },
+      {
+       "w": "物业",
+       "s": "十 分钟 就 到 。 上 次 不是 刚 修 过 吗 ？",
+       "e": "In ten minutes. Wasn't it repaired only recently?"
+      },
+      {
+       "w": "李阿姨",
+       "s": "是 啊 ， 水管 太 旧 了 ， 早晚 得 换 新 的 。",
+       "e": "Yes, the pipes are too old. They'll have to be replaced sooner or later."
+      }
+     ],
+     "qs": [
+      {
+       "q": "李阿姨家哪儿漏水了？",
+       "o": [
+        "洗手间",
+        "厨房",
+        "卧室"
+       ],
+       "a": 1
+      },
+      {
+       "q": "李阿姨觉得为什么会漏水？",
+       "o": [
+        "水管太旧",
+        "雨下得太大",
+        "师傅没来修过"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "Home Appliances",
+     "zh": "家里的电器",
+     "words": [
+      {
+       "k": "家电",
+       "g": "household appliances",
+       "s": "冰箱 、 洗衣机 这些 家电 ， 商场 可以 免费 送 货 。",
+       "e": "For appliances such as fridges and washing machines, the store offers free delivery.",
+       "x": [
+        "日历",
+        "拖鞋"
+       ]
+      },
+      {
+       "k": "电池",
+       "g": "battery",
+       "s": "手表 不 走 了 ， 可能 是 电池 没 电 了 。",
+       "e": "My watch has stopped. Perhaps the battery is dead.",
+       "x": [
+        "玻璃",
+        "用途"
+       ]
+      },
+      {
+       "k": "充电",
+       "g": "to charge (a battery)",
+       "s": "手机 快 没 电 了 ， 我 得 找 个 地方 充电 。",
+       "e": "My phone is almost dead. I need to find somewhere to charge it.",
+       "x": [
+        "加热",
+        "退还"
+       ]
+      },
+      {
+       "k": "电动",
+       "g": "electric, battery-powered",
+       "s": "他 送 给 爷爷 一 把 电动 牙刷 ， 用 起来 很 方便 。",
+       "e": "He gave his grandpa an electric toothbrush, and it's very easy to use.",
+       "x": [
+        "臭",
+        "整齐"
+       ]
+      },
+      {
+       "k": "加热",
+       "g": "to heat (up)",
+       "s": "饭菜 凉 了 ， 你 加热 一下 再 吃 吧 。",
+       "e": "The food's gone cold. Heat it up before you eat.",
+       "x": [
+        "安装",
+        "充电"
+       ]
+      },
+      {
+       "k": "糟糕",
+       "g": "terrible; oh no!",
+       "s": "糟糕 ， 我 忘 了 带 钥匙 ， 进 不 了 门 了 ！",
+       "e": "Oh no, I forgot my key and can't get in!",
+       "x": [
+        "整齐",
+        "舒适"
+       ]
+      },
+      {
+       "k": "锅",
+       "g": "pot, pan, wok",
+       "s": "锅 里 的 汤 已经 开 了 ， 快 把 火 关小 一点儿 。",
+       "e": "The soup in the pot is boiling. Quick, turn the heat down a bit.",
+       "x": [
+        "墙",
+        "口袋"
+       ]
+      },
+      {
+       "k": "烧",
+       "g": "to boil, to heat; to burn; to run a fever",
+       "s": "水 烧 开 了 ， 我 给 你 泡 杯 茶 吧 。",
+       "e": "The water has boiled. Let me make you a cup of tea.",
+       "x": [
+        "冻",
+        "洒"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "……，以免……",
+      "n": "\"So as not to, lest.\" 以免 begins the second clause and introduces an unwanted result that the first clause tries to prevent. The subject of both clauses is often the same and is dropped. More formal than 免得.",
+      "ex": [
+       {
+        "s": "出门 前 关 好 电器 ， 以免 发生 危险 。",
+        "e": "Switch off the appliances before you go out, to avoid danger."
+       },
+       {
+        "s": "请 早点儿 出发 ， 以免 路上 堵车 。",
+        "e": "Please set off early so as not to get caught in traffic."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "丈夫",
+       "s": "糟糕 ， 微波炉 坏 了 ！ 饭 怎么 加热 ？",
+       "e": "Oh no, the microwave's broken! How do we heat up the food?"
+      },
+      {
+       "w": "妻子",
+       "s": "用 锅 吧 。 你 先 烧 点儿 水 。",
+       "e": "Use a pot. Boil some water first."
+      },
+      {
+       "w": "丈夫",
+       "s": "这些 家电 都 用 了 十 年 了 ， 该 换 了 。",
+       "e": "We've had these appliances for ten years. It's time to replace them."
+      },
+      {
+       "w": "妻子",
+       "s": "好 啊 ， 周末 去 商场 看看 。",
+       "e": "All right, let's have a look round the shops at the weekend."
+      },
+      {
+       "w": "丈夫",
+       "s": "我 还 想 买 一 辆 电动 自行车 。",
+       "e": "I'd like to buy an electric bike too."
+      },
+      {
+       "w": "妻子",
+       "s": "可以 ， 不过 别 在 楼道 里 充电 ， 以免 着火 。",
+       "e": "Fine, but don't charge it in the corridor, in case it catches fire."
+      },
+      {
+       "w": "丈夫",
+       "s": "放心 ， 楼下 有 专门 充电 的 地方 。",
+       "e": "Don't worry, there's a special charging area downstairs."
+      }
+     ],
+     "qs": [
+      {
+       "q": "他们现在用什么加热饭菜？",
+       "o": [
+        "微波炉",
+        "电动车",
+        "锅"
+       ],
+       "a": 2
+      },
+      {
+       "q": "妻子担心什么？",
+       "o": [
+        "商场太远",
+        "充电时着火",
+        "自行车太贵"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "en": "Accidents Happen",
+     "zh": "不小心出事了",
+     "words": [
+      {
+       "k": "玻璃",
+       "g": "glass (material)",
+       "s": "小心 ， 地上 有 碎 玻璃 ， 别 伤 了 脚 。",
+       "e": "Careful, there's broken glass on the floor. Don't hurt your feet.",
+       "x": [
+        "气球",
+        "开水"
+       ]
+      },
+      {
+       "k": "碎",
+       "g": "broken into pieces; to shatter",
+       "s": "杯子 掉 在 地上 ， 碎 成 了 好 几 块 。",
+       "e": "The cup fell on the floor and broke into several pieces.",
+       "x": [
+        "斜",
+        "湿"
+       ]
+      },
+      {
+       "k": "摔",
+       "g": "to fall, to tumble; to drop and break",
+       "s": "下雪 后 路 不 好 走 ， 他 不 小心 摔 倒 了 。",
+       "e": "The road was hard to walk on after the snow, and he accidentally slipped and fell.",
+       "x": [
+        "洒",
+        "堆"
+       ]
+      },
+      {
+       "k": "洒",
+       "g": "to spill, to sprinkle",
+       "s": "他 走 得 太 急 ， 把 咖啡 洒 在 了 衣服 上 。",
+       "e": "He was walking too fast and spilled coffee on his clothes.",
+       "x": [
+        "摔",
+        "挡"
+       ]
+      },
+      {
+       "k": "撞",
+       "g": "to bump into, to collide with",
+       "s": "他 低头 看 手机 ， 撞 到 了 树 上 。",
+       "e": "He was looking down at his phone and walked into a tree.",
+       "x": [
+        "洒",
+        "浇"
+       ]
+      },
+      {
+       "k": "糟",
+       "g": "bad, in a mess",
+       "s": "真 糟 ， 我 把 护照 忘 在 宾馆 里 了 ！",
+       "e": "How awful, I've left my passport at the hotel!",
+       "x": [
+        "宽",
+        "薄"
+       ]
+      },
+      {
+       "k": "臭",
+       "g": "smelly, stinking",
+       "s": "这 条 鱼 放 了 三 天 ， 已经 臭 了 ， 不能 吃 了 。",
+       "e": "This fish has been sitting for three days. It stinks and can't be eaten.",
+       "x": [
+        "斜",
+        "宽"
+       ]
+      },
+      {
+       "k": "开水",
+       "g": "boiled water, boiling water",
+       "s": "这 杯 是 刚 烧 的 开水 ， 等 凉 一点儿 再 喝 。",
+       "e": "This cup is freshly boiled water. Let it cool a little before you drink it.",
+       "x": [
+        "玻璃",
+        "剪刀"
+       ]
+      },
+      {
+       "k": "盖",
+       "g": "to cover, to put a lid on; lid",
+       "s": "菜 做 好 以后 ， 别 忘 了 把 锅 盖 上 。",
+       "e": "When the food's done, don't forget to put the lid on the pot.",
+       "x": [
+        "摘",
+        "躲"
+       ]
+      },
+      {
+       "k": "捡",
+       "g": "to pick up (from the ground)",
+       "s": "他 在 路上 捡 到 一 个 钱包 ， 马上 交 给 了 警察 。",
+       "e": "He found a wallet on the road and handed it straight to the police.",
+       "x": [
+        "浇",
+        "挡"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "差点儿 / 差点儿没……",
+      "n": "For bad events, 差点儿摔倒 and 差点儿没摔倒 mean the same: \"nearly fell\" (but did not). For wished-for events they differ: 差点儿没赶上 = \"only just caught it\"; 差点儿就赶上了 = \"just missed it\".",
+      "ex": [
+       {
+        "s": "路上 太 滑 ， 我 差点儿 摔 倒 。",
+        "e": "The road was so slippery that I nearly fell."
+       },
+       {
+        "s": "今天 起 晚 了 ， 差点儿 没 赶上 火车 。",
+        "e": "I got up late today and only just caught the train."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "姐姐",
+       "s": "什么 声音 ？ 你 又 摔 东西 了 ？",
+       "e": "What was that noise? Have you dropped something again?"
+      },
+      {
+       "w": "弟弟",
+       "s": "不 是 故意 的 ， 我 撞 到 桌子 ， 杯子 碎 了 。",
+       "e": "I didn't mean to. I bumped into the table and the glass broke."
+      },
+      {
+       "w": "姐姐",
+       "s": "别 用 手 捡 玻璃 ！ 我 去 拿 纸 。",
+       "e": "Don't pick up the glass with your hands! I'll get some paper."
+      },
+      {
+       "w": "弟弟",
+       "s": "开水 也 洒 了 ， 差点儿 洒 到 我 脚 上 。",
+       "e": "The hot water spilled too, and it nearly went on my feet."
+      },
+      {
+       "w": "姐姐",
+       "s": "没 受伤 就 好 。 咦 ， 什么 味道 这么 臭 ？",
+       "e": "As long as you're not hurt. Eh, what's that awful smell?"
+      },
+      {
+       "w": "弟弟",
+       "s": "真 糟 ！ 锅 里 还 有 鱼 呢 ， 我 忘 了 关 火 ！",
+       "e": "Oh no! There's still fish in the pan, and I forgot to turn off the heat!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "杯子是怎么碎的？",
+       "o": [
+        "弟弟撞到了桌子",
+        "姐姐没拿好",
+        "开水太热了"
+       ],
+       "a": 0
+      },
+      {
+       "q": "弟弟忘了做什么？",
+       "o": [
+        "买鱼",
+        "关火",
+        "洗杯子"
+       ],
+       "a": 1
+      }
+     ]
+    }
+   ],
+   "story": {
+    "en": "Rain, Walls and Broken Glass",
+    "zh": "雨水、墙和碎玻璃",
+    "p": [
+     {
+      "s": "雨 停 了 ， 可是 房顶 还 在 漏 水 ， 地上 放 着 三 个 盆 。 师傅 说 ， 维修 和 装修 一共 要 三万 块 。",
+      "e": "The rain had stopped, but the roof was still leaking, and three basins stood on the floor. The workman said the repairs and decorating would cost thirty thousand in all."
+     },
+     {
+      "s": "晓雨 算 了 算 自己 的 钱 ： “ 房顶 请 您 修 ， 墙 我们 自己 来 。 ”",
+      "e": "Xiaoyu worked out how much money she had. \"Please do the roof. We'll do the walls ourselves.\""
+     },
+     {
+      "s": "第二 天 ， 陈浩 带 来 了 工具 ， 要 在 窗户 旁边 安装 一 个 书架 。",
+      "e": "The next day Chen Hao brought tools, meaning to put up a bookshelf beside the window."
+     },
+     {
+      "s": "“ 斜 了 ， 斜 了 ！ 用 尺子 量 一下 嘛 ！ ” 王 大爷 在 下面 喊 。",
+      "e": "\"It's crooked, it's crooked! Measure it with a ruler!\" Uncle Wang shouted from below."
+     },
+     {
+      "s": "陈浩 一 用力 ， 书架 掉 了 下来 ， 撞 到 窗户 上 ， 玻璃 碎 了 一 地 。",
+      "e": "Chen Hao pushed hard, and the shelf came down and hit the window, scattering broken glass all over the floor."
+     },
+     {
+      "s": "大家 都 不 说话 了 。 “ 糟糕 ， 又 要 花 钱 了 。 ” 陈浩 小声 说 。",
+      "e": "Everyone went silent. \"Oh no, that'll cost more money,\" Chen Hao said quietly."
+     },
+     {
+      "s": "晓雨 低头 捡 玻璃 ， 眼睛 忽然 湿 了 ： “ 我 是不是 太 傻 了 ？ ”",
+      "e": "As Xiaoyu bent to pick up the glass, her eyes suddenly filled with tears. \"Am I being really stupid?\""
+     },
+     {
+      "s": "姥姥 端 来 热 茶 ： “ 老 房子 像 老人 ， 不能 急 。 今天 修 一点儿 ， 明天 修 一点儿 ， 早晚 会 好 的 。 ”",
+      "e": "Grandma brought some hot tea. \"An old house is like an old person; you can't rush it. Fix a little today and a little tomorrow, and sooner or later it'll be fine.\""
+     },
+     {
+      "s": "两 个 星期 后 ， 灯 亮 了 ， 墙 白 了 ， 房顶 也 不 漏 了 。 晓雨 在 门 上 贴 了 一 张 纸 ： 下 个 月 见 ！",
+      "e": "Two weeks later the lamps were lit, the walls were white and the roof no longer leaked. Xiaoyu stuck a piece of paper on the door: See you next month!"
+     }
+    ],
+    "qs": [
+     {
+      "q": "晓雨为什么要自己修墙？",
+      "o": [
+       "她觉得很有意思",
+       "师傅不会修墙",
+       "她的钱不够"
+      ],
+      "a": 2
+     },
+     {
+      "q": "窗户的玻璃为什么碎了？",
+      "o": [
+       "雨下得太大",
+       "书架撞到了窗户",
+       "王大爷不小心"
+      ],
+      "a": 1
+     },
+     {
+      "q": "姥姥的话是什么意思？",
+      "o": [
+       "修房子要慢慢来",
+       "房子不用修了",
+       "应该再请一位师傅"
+      ],
+      "a": 0
+     }
+    ]
+   }
+  },
+  {
+   "en": "Everyday Life",
+   "zh": "日常生活",
+   "lessons": [
+    {
+     "en": "Housework",
+     "zh": "做家务",
+     "words": [
+      {
+       "k": "家务",
+       "g": "housework",
+       "s": "周末 夫妻 俩 一起 做 家务 ， 一 个 洗 衣服 ， 一 个 擦 地 。",
+       "e": "At weekends the couple do the housework together: one washes the clothes, the other mops the floor.",
+       "x": [
+        "用途",
+        "日历"
+       ]
+      },
+      {
+       "k": "晒",
+       "g": "to dry in the sun; to sunbathe",
+       "s": "今天 太阳 好 ， 把 被子 拿 出去 晒 一下 吧 。",
+       "e": "It's sunny today. Take the quilts out to air in the sun.",
+       "x": [
+        "浇",
+        "填"
+       ]
+      },
+      {
+       "k": "浇",
+       "g": "to water",
+       "s": "这 种 花 不用 天天 浇 水 ， 一 个 星期 一 次 就 够 了 。",
+       "e": "You don't need to water this plant every day; once a week is enough.",
+       "x": [
+        "晒",
+        "剪"
+       ]
+      },
+      {
+       "k": "随手",
+       "g": "conveniently, while one is at it",
+       "s": "离开 房间 的 时候 ， 请 随手 关 灯 。",
+       "e": "Please turn off the light as you leave the room.",
+       "x": [
+        "早已",
+        "改天"
+       ]
+      },
+      {
+       "k": "日用品",
+       "g": "daily necessities",
+       "s": "她 去 超市 买 了 牙膏 、 毛巾 等 日用品 。",
+       "e": "She went to the supermarket for toothpaste, towels and other everyday items.",
+       "x": [
+        "家电",
+        "玩具"
+       ]
+      },
+      {
+       "k": "一次性",
+       "g": "disposable, single-use",
+       "s": "为了 环保 ， 请 少 用 一次性 筷子 和 杯子 。",
+       "e": "To protect the environment, please use fewer disposable chopsticks and cups.",
+       "x": [
+        "整齐",
+        "糟糕"
+       ]
+      },
+      {
+       "k": "用品",
+       "g": "articles, supplies",
+       "s": "开学 以前 ， 妈妈 给 他 买 了 新 的 学习 用品 。",
+       "e": "Before term began, his mum bought him new school supplies.",
+       "x": [
+        "押金",
+        "被子"
+       ]
+      },
+      {
+       "k": "用途",
+       "g": "use, purpose",
+       "s": "这 种 袋子 用途 很 多 ， 可以 装 食品 ， 也 可以 装 衣服 。",
+       "e": "This kind of bag has many uses: it can hold food or clothes.",
+       "x": [
+        "租金",
+        "住址"
+       ]
+      },
+      {
+       "k": "摘",
+       "g": "to take off (hat, glasses); to pick (fruit)",
+       "s": "一 回 到 家 ， 他 就 把 帽子 摘 下来 了 。",
+       "e": "He took off his hat as soon as he got home.",
+       "x": [
+        "浇",
+        "填"
+       ]
+      },
+      {
+       "k": "插",
+       "g": "to insert, to stick in",
+       "s": "她 把 花 插 进 瓶子 里 ， 放 在 桌子 上 。",
+       "e": "She put the flowers in a vase and set it on the table.",
+       "x": [
+        "扇",
+        "撞"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "随手 vs 顺便",
+      "n": "随手 stresses that an action takes almost no effort, done with the hand as you go (随手关门). 顺便 means doing a second thing because you are already doing a first (下班顺便买菜). They are usually not interchangeable.",
+      "ex": [
+       {
+        "s": "他 看 完 书 ， 随手 放 在 了 床 上 。",
+        "e": "When he finished the book, he just dropped it on the bed."
+       },
+       {
+        "s": "你 去 超市 的 时候 ， 顺便 帮 我 买 瓶 水 。",
+        "e": "When you go to the supermarket, could you get me a bottle of water while you're there?"
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "妈妈",
+       "s": "今天 天气 好 ， 咱们 一起 做 家务 吧 。",
+       "e": "It's a nice day. Let's do the housework together."
+      },
+      {
+       "w": "儿子",
+       "s": "好 ， 我 去 阳台 晒 被子 。",
+       "e": "OK, I'll hang the quilts out on the balcony."
+      },
+      {
+       "w": "妈妈",
+       "s": "随手 给 那 几 盆 花 浇 点儿 水 。",
+       "e": "Give those plants some water while you're out there."
+      },
+      {
+       "w": "儿子",
+       "s": "知道 了 。 家里 的 日用品 够 吗 ？",
+       "e": "Got it. Have we got enough household supplies?"
+      },
+      {
+       "w": "妈妈",
+       "s": "牙膏 没 了 。 你 去 超市 买 两 个 吧 。",
+       "e": "We're out of toothpaste. Go and get two from the supermarket."
+      },
+      {
+       "w": "儿子",
+       "s": "要 不 要 买 些 一次性 杯子 ？ 晚上 有 客人 。",
+       "e": "Shall I get some disposable cups? We've got guests tonight."
+      },
+      {
+       "w": "妈妈",
+       "s": "不用 ， 又 浪费 又 不 环保 。",
+       "e": "No need. They're wasteful and bad for the environment."
+      }
+     ],
+     "qs": [
+      {
+       "q": "儿子去超市要买什么？",
+       "o": [
+        "一次性杯子",
+        "牙膏",
+        "鲜花"
+       ],
+       "a": 1
+      },
+      {
+       "q": "妈妈为什么不要一次性杯子？",
+       "o": [
+        "浪费、不环保",
+        "太贵了",
+        "家里还有很多"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "Pets and Toys",
+     "zh": "宠物和玩具",
+     "words": [
+      {
+       "k": "宠物",
+       "g": "pet",
+       "s": "这 家 饭店 不 让 带 宠物 进去 ， 小狗 只能 在 外面 等 。",
+       "e": "This restaurant doesn't allow pets, so the dog has to wait outside.",
+       "x": [
+        "橙子",
+        "日历"
+       ]
+      },
+      {
+       "k": "玩具",
+       "g": "toy",
+       "s": "孩子 的 玩具 太 多 了 ， 小 汽车 就 有 二十 几 辆 。",
+       "e": "The child has too many toys; there are over twenty little cars alone.",
+       "x": [
+        "日历",
+        "家电"
+       ]
+      },
+      {
+       "k": "抓",
+       "g": "to catch, to grab",
+       "s": "警察 用 了 三 天 才 抓 到 那个 坏人 。",
+       "e": "It took the police three days to catch that crook.",
+       "x": [
+        "插",
+        "填"
+       ]
+      },
+      {
+       "k": "躲",
+       "g": "to hide, to dodge",
+       "s": "突然 下 大雨 了 ， 我们 赶快 躲 进 了 一 家 咖啡店 。",
+       "e": "It suddenly poured with rain, and we quickly took shelter in a café.",
+       "x": [
+        "抓",
+        "摘"
+       ]
+      },
+      {
+       "k": "摸",
+       "g": "to touch, to feel (with the hand)",
+       "s": "你 摸 一下 他 的 头 ， 是不是 有点儿 发烧 ？",
+       "e": "Feel his forehead. Has he got a slight fever?",
+       "x": [
+        "浇",
+        "拆"
+       ]
+      },
+      {
+       "k": "气球",
+       "g": "balloon",
+       "s": "孩子 没 拿 好 ， 气球 一下子 飞 上 了 天 。",
+       "e": "The child didn't hold on tight, and the balloon flew up into the sky.",
+       "x": [
+        "闹钟",
+        "拖鞋"
+       ]
+      },
+      {
+       "k": "丢失",
+       "g": "to lose (formal)",
+       "s": "您 的 身份证 如果 丢失 了 ， 要 马上 去 办 新 的 。",
+       "e": "If you have lost your ID card, you must apply for a new one at once.",
+       "x": [
+        "熬夜",
+        "充电"
+       ]
+      },
+      {
+       "k": "寻找",
+       "g": "to look for, to search for",
+       "s": "他 花 了 十 年 时间 寻找 失去 联系 的 妹妹 。",
+       "e": "He spent ten years searching for the younger sister he had lost touch with.",
+       "x": [
+        "安装",
+        "退还"
+       ]
+      },
+      {
+       "k": "挡",
+       "g": "to block, to be in the way",
+       "s": "前面 的 人 太 高 ， 挡 住 了 我 ， 我 什么 也 看 不 见 。",
+       "e": "The person in front is too tall and is blocking me. I can't see a thing.",
+       "x": [
+        "浇",
+        "填"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "怎么也 / 怎么都 + 不 / 没 + verb",
+      "n": "\"No matter how one tries, one can't ...\". It stresses that every attempt fails. The verb often has a potential or result complement: 怎么也找不到.",
+      "ex": [
+       {
+        "s": "我 怎么 也 想 不 起来 他 的 名字 。",
+        "e": "I can't for the life of me remember his name."
+       },
+       {
+        "s": "孩子 怎么 也 不 愿意 去 医院 。",
+        "e": "Whatever we say, the child won't go to hospital."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "小美",
+       "s": "我 的 小猫 不见 了 ， 怎么 也 找 不 到 ！",
+       "e": "My kitten's gone, and I can't find it anywhere!"
+      },
+      {
+       "w": "小东",
+       "s": "别 急 。 宠物 害怕 的 时候 喜欢 躲 起来 。",
+       "e": "Don't panic. Pets like to hide when they're scared."
+      },
+      {
+       "w": "小美",
+       "s": "都 是 那个 气球 ！ “ 砰 ” 的 一 声 就 破 了 。",
+       "e": "It's all because of that balloon! It burst with a bang."
+      },
+      {
+       "w": "小东",
+       "s": "用 它 喜欢 的 玩具 试试 。",
+       "e": "Try using a toy it likes."
+      },
+      {
+       "w": "小美",
+       "s": "你 看 ， 沙发 下面 ！ 被 箱子 挡 住 了 。",
+       "e": "Look, under the sofa! It was hidden behind the box."
+      },
+      {
+       "w": "小东",
+       "s": "轻点儿 ， 别 抓 它 ， 让 它 自己 出来 。",
+       "e": "Gently. Don't grab it. Let it come out by itself."
+      },
+      {
+       "w": "小美",
+       "s": "出来 了 ！ 来 ， 让 我 摸 一下 。",
+       "e": "Here it comes! Come on, let me stroke you."
+      }
+     ],
+     "qs": [
+      {
+       "q": "小猫为什么躲起来？",
+       "o": [
+        "想睡觉",
+        "不喜欢小东",
+        "被气球的声音吓到了"
+       ],
+       "a": 2
+      },
+      {
+       "q": "小猫躲在哪儿？",
+       "o": [
+        "沙发下面",
+        "箱子里面",
+        "床上"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "A Summer Evening",
+     "zh": "夏天的傍晚",
+     "words": [
+      {
+       "k": "傍晚",
+       "g": "dusk, early evening",
+       "s": "到 了 傍晚 ， 太阳 快 下山 了 ， 天 也 不 那么 热 了 。",
+       "e": "By early evening the sun was about to set and it wasn't so hot any more.",
+       "x": [
+        "早已",
+        "改天"
+       ]
+      },
+      {
+       "k": "休闲",
+       "g": "to relax, to spend leisure time",
+       "s": "周末 ， 很多 人 来 这个 公园 休闲 ， 散步 、 喝 茶 、 聊天儿 。",
+       "e": "At weekends many people come to this park to relax: they walk, drink tea and chat.",
+       "x": [
+        "熬夜",
+        "装修"
+       ]
+      },
+      {
+       "k": "扇",
+       "g": "to fan (shān)",
+       "s": "天气 太 热 了 ， 奶奶 用 报纸 给 我 扇 了 半天 。",
+       "e": "It was so hot that Grandma fanned me with a newspaper for ages.",
+       "x": [
+        "填",
+        "剪"
+       ]
+      },
+      {
+       "k": "扇子",
+       "g": "fan (hand-held)",
+       "s": "空调 坏 了 ， 奶奶 只好 拿 出 一 把 扇子 给 我 扇风 。",
+       "e": "The air conditioner was broken, so Grandma had to get out a fan to cool me down.",
+       "x": [
+        "剪刀",
+        "叉子"
+       ]
+      },
+      {
+       "k": "叉子",
+       "g": "fork",
+       "s": "他 不 会 用 筷子 ， 服务员 给 他 拿 了 一 把 叉子 。",
+       "e": "He can't use chopsticks, so the waiter brought him a fork.",
+       "x": [
+        "扇子",
+        "尺子"
+       ]
+      },
+      {
+       "k": "橙子",
+       "g": "orange",
+       "s": "吃 完 饭 ， 她 又 吃 了 一 个 橙子 ， 又 甜 又 新鲜 。",
+       "e": "After the meal she also ate an orange, which was sweet and fresh.",
+       "x": [
+        "气球",
+        "叉子"
+       ]
+      },
+      {
+       "k": "淡",
+       "g": "light, bland, weak (taste, colour)",
+       "s": "这 个 汤 太 淡 了 ， 再 放 一点儿 盐 吧 。",
+       "e": "This soup is too bland. Add a little more salt.",
+       "x": [
+        "窄",
+        "斜"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "趁（着）……",
+      "n": "\"While, taking advantage of (a chance or favourable time)\". Followed by a noun, adjective or clause: 趁热吃, 趁年轻. The favourable condition will not last, so the action should be done now.",
+      "ex": [
+       {
+        "s": "饺子 要 趁 热 吃 。",
+        "e": "Dumplings should be eaten while they're hot."
+       },
+       {
+        "s": "趁 天 还 没 黑 ， 我们 快 回家 吧 。",
+        "e": "Let's hurry home while it's still light."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "马克",
+       "s": "王 大爷 ， 您 傍晚 都 在 这儿 坐 着 吗 ？",
+       "e": "Uncle Wang, do you sit here every evening?"
+      },
+      {
+       "w": "王大爷",
+       "s": "是 啊 ， 扇 扇子 ， 聊聊 天儿 ， 多 舒服 ！",
+       "e": "Yes, waving my fan and having a chat. What could be nicer!"
+      },
+      {
+       "w": "马克",
+       "s": "这 就是 北京 人 的 休闲 生活 吧 ？",
+       "e": "So this is how Beijingers relax?"
+      },
+      {
+       "w": "王大爷",
+       "s": "对 。 来 ， 吃 橙子 ， 趁 新鲜 。",
+       "e": "That's right. Here, have some orange while it's fresh."
+      },
+      {
+       "w": "马克",
+       "s": "谢谢 。 您 这 杯 茶 颜色 真 淡 。",
+       "e": "Thanks. Your tea is very pale."
+      },
+      {
+       "w": "王大爷",
+       "s": "晚上 喝 淡 一点儿 ， 要不然 睡 不 着 。",
+       "e": "I drink it weaker in the evening, otherwise I can't sleep."
+      },
+      {
+       "w": "马克",
+       "s": "有 道理 ， 我 也 来 一 杯 淡 的 。",
+       "e": "Makes sense. I'll have a weak one too."
+      }
+     ],
+     "qs": [
+      {
+       "q": "王大爷请马克吃什么？",
+       "o": [
+        "西瓜",
+        "橙子",
+        "月饼"
+       ],
+       "a": 1
+      },
+      {
+       "q": "王大爷晚上为什么喝淡茶？",
+       "o": [
+        "怕睡不着",
+        "茶叶太贵",
+        "茶叶不够了"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "One Night at a Guesthouse",
+     "zh": "在旅馆住一晚",
+     "words": [
+      {
+       "k": "住宿",
+       "g": "to stay, to get accommodation",
+       "s": "学校 给 留学生 安排 住宿 ， 两 个 人 一 间 。",
+       "e": "The school arranges accommodation for international students, two to a room.",
+       "x": [
+        "丢失",
+        "熬夜"
+       ]
+      },
+      {
+       "k": "填",
+       "g": "to fill in",
+       "s": "请 先 填 一下 这 张 表格 ， 写 上 姓名 和 电话 。",
+       "e": "Please fill in this form first, with your name and phone number.",
+       "x": [
+        "浇",
+        "躲"
+       ]
+      },
+      {
+       "k": "锁",
+       "g": "to lock; lock",
+       "s": "出门 的 时候 ， 别 忘 了 把 门 锁 好 。",
+       "e": "Don't forget to lock the door when you go out.",
+       "x": [
+        "填",
+        "抓"
+       ]
+      },
+      {
+       "k": "日历",
+       "g": "calendar",
+       "s": "她 把 妈妈 的 生日 写 在 了 日历 上 。",
+       "e": "She wrote her mum's birthday on the calendar.",
+       "x": [
+        "开水",
+        "空间"
+       ]
+      },
+      {
+       "k": "夜间",
+       "g": "at night, night-time",
+       "s": "夜间 十二 点 以后 ， 地铁 就 停 了 ， 只能 打车 回家 。",
+       "e": "After midnight the underground stops running, and you can only take a taxi home.",
+       "x": [
+        "傍晚",
+        "早已"
+       ]
+      },
+      {
+       "k": "改天",
+       "g": "another day, some other day",
+       "s": "今天 我 有 事 ， 咱们 改天 再 聊 吧 。",
+       "e": "I'm busy today. Let's talk another day.",
+       "x": [
+        "早已",
+        "随手"
+       ]
+      },
+      {
+       "k": "早已",
+       "g": "long ago, already",
+       "s": "我 跑 到 车站 的 时候 ， 火车 早已 开 走 了 。",
+       "e": "By the time I ran to the station, the train had long since left.",
+       "x": [
+        "改天",
+        "随手"
+       ]
+      },
+      {
+       "k": "藏",
+       "g": "to hide, to conceal",
+       "s": "他 把 给 女儿 的 礼物 藏 在 柜子 后面 ， 不 让 她 看见 。",
+       "e": "He hid his daughter's present behind the cupboard so she wouldn't see it.",
+       "x": [
+        "填",
+        "浇"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "毕竟",
+      "n": "\"After all.\" It points to a basic fact that explains or excuses something. It is placed before the verb or at the start of a clause, and it does not mean \"finally\" (最后 / 终于).",
+      "ex": [
+       {
+        "s": "别 怪 他 ， 他 毕竟 还是 个 孩子 。",
+        "e": "Don't blame him; he's only a child after all."
+       },
+       {
+        "s": "这 台 电脑 毕竟 用 了 八 年 了 ， 慢 很 正常 。",
+        "e": "This computer is eight years old after all, so it's normal that it's slow."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "客人",
+       "s": "您好 ， 我 想 住宿 ， 还 有 房间 吗 ？",
+       "e": "Hello, I'd like to stay the night. Have you any rooms left?"
+      },
+      {
+       "w": "老板",
+       "s": "对不起 ， 房间 早已 订 完 了 。",
+       "e": "I'm sorry, we were fully booked long ago."
+      },
+      {
+       "w": "客人",
+       "s": "啊 ？ 现在 去 哪儿 找 旅馆 呢 ？",
+       "e": "What? Where can I find a hotel at this hour?"
+      },
+      {
+       "w": "老板",
+       "s": "等等 ， 我 看看 日历 。 有 位 客人 说 改天 再 来 ！",
+       "e": "Wait, let me check the calendar. One guest says they'll come another day instead!"
+      },
+      {
+       "w": "客人",
+       "s": "太 好 了 ！ 那 我 就 住 这 间 吧 。",
+       "e": "Wonderful! Then I'll take that room."
+      },
+      {
+       "w": "老板",
+       "s": "请 填 一下 表 。 我们 夜间 十二 点 锁 门 。",
+       "e": "Please fill in this form. We lock the door at twelve at night."
+      },
+      {
+       "w": "客人",
+       "s": "放心 ， 我 不 出去 了 ， 毕竟 累 了 一 天 了 。",
+       "e": "Don't worry, I'm not going out again. I've had a tiring day, after all."
+      }
+     ],
+     "qs": [
+      {
+       "q": "开始的时候，老板为什么说对不起？",
+       "o": [
+        "门已经锁了",
+        "房间都订完了",
+        "客人来得太早"
+       ],
+       "a": 1
+      },
+      {
+       "q": "客人今天晚上打算怎么样？",
+       "o": [
+        "再出去走走",
+        "去别的旅馆",
+        "不再出门了"
+       ],
+       "a": 2
+      }
+     ]
+    }
+   ],
+   "story": {
+    "en": "The Locked Box",
+    "zh": "上了锁的盒子",
+    "p": [
+     {
+      "s": "开门 以前 ， 晓雨 每天 都 忙 着 做 家务 ： 擦 桌子 ， 晒 被子 ， 给 花 浇 水 。",
+      "e": "In the days before the opening, Xiaoyu was busy with housework every day: wiping tables, airing quilts, watering the plants."
+     },
+     {
+      "s": "这天 傍晚 ， 她 开始 收拾 楼下 的 旧 柜子 。 里面 有 几 把 扇子 和 一 本 四十 年 前 的 日历 。",
+      "e": "That evening she began clearing out the old cabinet downstairs. Inside were a few fans and a calendar from forty years ago."
+     },
+     {
+      "s": "她 随手 往 里面 一 摸 ， 摸 到 了 一 个 冷冷 的 东西 。 原来 ， 旧 报纸 后面 藏 着 一 个 木 盒子 ， 上面 有 一 把 小 锁 。",
+      "e": "She casually felt further in and touched something cold. Behind some old newspapers, a wooden box was hidden, with a small lock on it."
+     },
+     {
+      "s": "“ 姥姥 ， 这 是 什么 ？ 钥匙 呢 ？ ”",
+      "e": "\"Grandma, what's this? Where's the key?\""
+     },
+     {
+      "s": "姥姥 看见 盒子 ， 脸色 一下子 变 了 。 “ 钥匙 早已 丢失 了 。 ” 她 说 得 很 快 。",
+      "e": "When Grandma saw the box, her face changed at once. \"The key was lost long ago,\" she said quickly."
+     },
+     {
+      "s": "“ 要不 ， 我 找 人 打开 ？ ” “ 不用 ！ ” 姥姥 用 手 挡 住 了 盒子 ， “ 都 是 些 没有 用途 的 东西 ， 改天 再说 吧 。 ”",
+      "e": "\"Shall I get someone to open it?\" \"No need!\" Grandma covered the box with her hand. \"It's just things of no use. We'll talk about it another day.\""
+     },
+     {
+      "s": "晓雨 看 着 姥姥 。 姥姥 从来 不 骗 人 ， 可是 今天 ， 她 在 躲 着 晓雨 的 眼睛 。",
+      "e": "Xiaoyu looked at Grandma. Grandma never lied, but today she was avoiding Xiaoyu's eyes."
+     },
+     {
+      "s": "那天 夜间 ， 晓雨 下楼 喝 水 ， 看见 姥姥 坐 在 柜子 前 ， 两 只 手 紧紧 地 抱 着 那个 盒子 。",
+      "e": "That night Xiaoyu went downstairs for some water and saw Grandma sitting in front of the cabinet, holding the box tightly in both hands."
+     },
+     {
+      "s": "盒子 里 到底 有 什么 ？ 晓雨 没有 问 ， 轻轻 地 走 回 了 楼 上 。",
+      "e": "What on earth was in the box? Xiaoyu didn't ask, and went softly back upstairs."
+     }
+    ],
+    "qs": [
+     {
+      "q": "木盒子藏在哪儿？",
+      "o": [
+       "姥姥的床下面",
+       "旧柜子里",
+       "书架后面"
+      ],
+      "a": 1
+     },
+     {
+      "q": "姥姥说钥匙怎么了？",
+      "o": [
+       "丢了",
+       "坏了",
+       "在王大爷家"
+      ],
+      "a": 0
+     },
+     {
+      "q": "晓雨为什么觉得奇怪？",
+      "o": [
+       "盒子是空的",
+       "日历是新的",
+       "姥姥不敢看她的眼睛"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  }
+ ]
+}

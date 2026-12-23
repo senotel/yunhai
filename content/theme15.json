@@ -1,0 +1,2115 @@
+{
+ "theme": 15,
+ "units": [
+  {
+   "en": "Old streets, long memories",
+   "zh": "老街的记忆",
+   "lessons": [
+    {
+     "en": "A walk through the hutong",
+     "zh": "走进老胡同",
+     "words": [
+      {
+       "k": "胡同",
+       "g": "hutong, traditional Beijing alley",
+       "s": "这 条 胡同 太 窄 了 ， 汽车 开 不 进去 。",
+       "e": "This hutong is too narrow; cars can't get in.",
+       "x": [
+        "裙子",
+        "广场"
+       ]
+      },
+      {
+       "k": "古老",
+       "g": "ancient, age-old",
+       "s": "这 座 古老 的 城市 有 三千 多 年 的 历史 。",
+       "e": "This ancient city has more than three thousand years of history.",
+       "x": [
+        "年轻",
+        "新鲜"
+       ]
+      },
+      {
+       "k": "建筑",
+       "g": "building, architecture; to build",
+       "s": "这 座 木头 建筑 已经 有 两百 多 年 的 历史 了 。",
+       "e": "This wooden building is already more than two hundred years old.",
+       "x": [
+        "衣服",
+        "电影"
+       ]
+      },
+      {
+       "k": "保留",
+       "g": "to keep, to retain",
+       "s": "重新 装修 房子 时 ， 我们 保留 了 原来 的 木头 窗户 。",
+       "e": "When we renovated the house, we kept the original wooden windows.",
+       "x": [
+        "参加",
+        "答应"
+       ]
+      },
+      {
+       "k": "从前",
+       "g": "in the past, long ago",
+       "s": "从前 这里 没有 楼房 ， 现在 到处 都 是 高楼 。",
+       "e": "There were no multi-storey buildings here in the past; now there are high-rises everywhere.",
+       "x": [
+        "将来",
+        "明年"
+       ]
+      },
+      {
+       "k": "当年",
+       "g": "back then, in those years",
+       "s": "当年 我 和 她 在 一 个 班 ， 现在 我们 都 老 了 。",
+       "e": "Back then she and I were in the same class; now we're both old.",
+       "x": [
+        "将来",
+        "后天"
+       ]
+      },
+      {
+       "k": "特色",
+       "g": "distinctive feature, special character",
+       "s": "这 家 饭馆 的 菜 很 有 北京 特色 。",
+       "e": "The food at this restaurant has a real Beijing character.",
+       "x": [
+        "速度",
+        "距离"
+       ]
+      },
+      {
+       "k": "年代",
+       "g": "decade; era, time",
+       "s": "这 张 照片 是 上 个 世纪 八十 年代 拍 的 。",
+       "e": "This photo was taken in the 1980s.",
+       "x": [
+        "季节",
+        "日期"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "随着……，……",
+      "n": "\"As/along with ...\": introduces a gradual change that brings about another change. 随着 is followed by a noun phrase, often noun + 的 + verb (城市的发展), and the second half usually describes the resulting change. Don't use it for a single sudden event.",
+      "ex": [
+       {
+        "s": "随着 城市 的 发展 ， 古老 的 胡同 越来越 少 了 。",
+        "e": "As the city has developed, there are fewer and fewer old hutongs."
+       },
+       {
+        "s": "随着 年龄 的 增长 ， 他 对 历史 越来越 感兴趣 。",
+        "e": "As he gets older, he is becoming more and more interested in history."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "王大爷",
+       "s": "马克 ， 这 条 胡同 有 两百 多 年 了 。",
+       "e": "Mark, this hutong is over two hundred years old."
+      },
+      {
+       "w": "马克",
+       "s": "真 古老 ！ 这些 建筑 都 是 那个 年代 留下 的 吗 ？",
+       "e": "So ancient! Are all these buildings left from that time?"
+      },
+      {
+       "w": "王大爷",
+       "s": "不 全 是 ， 有些 房子 后来 重新 修 过 。",
+       "e": "Not all of them. Some of the houses were repaired later."
+      },
+      {
+       "w": "马克",
+       "s": "从前 这里 热闹 吗 ？",
+       "e": "Was it lively here in the past?"
+      },
+      {
+       "w": "王大爷",
+       "s": "热闹 极 了 ！ 当年 卖 小吃 的 从 早 喊 到 晚 。",
+       "e": "Extremely! Back then the snack sellers shouted from morning till night."
+      },
+      {
+       "w": "马克",
+       "s": "现在 安静 多 了 。",
+       "e": "It's much quieter now."
+      },
+      {
+       "w": "王大爷",
+       "s": "是 啊 ， 不过 老 北京 的 特色 还 保留 着 。",
+       "e": "Yes, but the character of old Beijing is still there."
+      }
+     ],
+     "qs": [
+      {
+       "q": "关于胡同里的建筑，哪一项是对的？",
+       "o": [
+        "都是最近建的",
+        "有些后来修过",
+        "全都没有变过"
+       ],
+       "a": 1
+      },
+      {
+       "q": "从前这条胡同怎么样？",
+       "o": [
+        "非常热闹",
+        "特别安静",
+        "没有人住"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "Treasures in the museum",
+     "zh": "博物馆里的宝",
+     "words": [
+      {
+       "k": "博物馆",
+       "g": "museum",
+       "s": "周末 我们 去 博物馆 看 了 很多 古代 的 艺术品 。",
+       "e": "At the weekend we went to the museum and saw many ancient works of art.",
+       "x": [
+        "加油站",
+        "停车场"
+       ]
+      },
+      {
+       "k": "古代",
+       "g": "ancient times",
+       "s": "古代 没有 飞机 和 火车 ， 人们 常常 骑 马 出行 。",
+       "e": "In ancient times there were no planes or trains, and people often travelled on horseback.",
+       "x": [
+        "将来",
+        "今天"
+       ]
+      },
+      {
+       "k": "珍贵",
+       "g": "precious, rare and valuable",
+       "s": "这 张 老 照片 非常 珍贵 ， 全 世界 只有 一 张 。",
+       "e": "This old photo is extremely precious; it's the only one in the world.",
+       "x": [
+        "常见",
+        "普遍"
+       ]
+      },
+      {
+       "k": "黄金",
+       "g": "gold",
+       "s": "这 个 杯子 是 用 黄金 做 的 ， 所以 特别 贵 。",
+       "e": "This cup is made of gold, so it's especially expensive.",
+       "x": [
+        "空气",
+        "阳光"
+       ]
+      },
+      {
+       "k": "工艺",
+       "g": "craft, craftsmanship, technique",
+       "s": "这 种 杯子 的 制作 工艺 很 复杂 ， 要 花 三 个 月 。",
+       "e": "The technique for making this kind of cup is complex; it takes three months.",
+       "x": [
+        "心情",
+        "味道"
+       ]
+      },
+      {
+       "k": "保存",
+       "g": "to preserve, to keep, to save",
+       "s": "这 封 信 她 保存 了 四十 年 ， 一直 没 丢 。",
+       "e": "She has kept this letter for forty years and never lost it.",
+       "x": [
+        "讨论",
+        "参加"
+       ]
+      },
+      {
+       "k": "宝",
+       "g": "treasure",
+       "s": "奶奶 把 这 个 旧 箱子 当 宝 ， 谁 也 不 让 动 。",
+       "e": "Grandma treats this old chest as a treasure and won't let anyone touch it.",
+       "x": [
+        "垃圾",
+        "天气"
+       ]
+      },
+      {
+       "k": "神秘",
+       "g": "mysterious",
+       "s": "没有 人 知道 他 从 哪儿 来 ， 大家 都 觉得 他 很 神秘 。",
+       "e": "No one knows where he comes from; everyone finds him mysterious.",
+       "x": [
+        "免费",
+        "新鲜"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "由 + person/organisation + verb",
+      "n": "Formal way to say who is responsible for doing something. The thing acted on usually comes first as the topic. Unlike 被, it carries no sense of something happening to a victim; it simply assigns the job.",
+      "ex": [
+       {
+        "s": "这些 珍贵 的 书 由 博物馆 保存 。",
+        "e": "These precious books are kept by the museum."
+       },
+       {
+        "s": "明天 的 活动 由 小张 负责 。",
+        "e": "Xiao Zhang is in charge of tomorrow's event."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "小张",
+       "s": "听说 这 家 博物馆 有 三 大 宝 ， 在 哪儿 ？",
+       "e": "I hear this museum has three great treasures. Where are they?"
+      },
+      {
+       "w": "导游",
+       "s": "第一 件 就 在 你 面前 ： 一 个 黄金 杯子 。",
+       "e": "The first one is right in front of you: a gold cup."
+      },
+      {
+       "w": "小张",
+       "s": "这么 小 ！ 是 古代 的 吗 ？",
+       "e": "So small! Is it ancient?"
+      },
+      {
+       "w": "导游",
+       "s": "对 ， 一千 多 年 了 ， 保存 得 非常 好 。",
+       "e": "Yes, more than a thousand years old and very well preserved."
+      },
+      {
+       "w": "小张",
+       "s": "上面 的 花 是 怎么 做 上去 的 ？",
+       "e": "How were the flowers on it made?"
+      },
+      {
+       "w": "导游",
+       "s": "这 种 工艺 现在 没有 人 会 ， 所以 很 神秘 。",
+       "e": "No one today knows this technique, so it's a mystery."
+      },
+      {
+       "w": "小张",
+       "s": "难怪 这么 珍贵 ！ 我 能 拍照 吗 ？",
+       "e": "No wonder it's so precious! Can I take a photo?"
+      },
+      {
+       "w": "导游",
+       "s": "可以 ， 不过 别 用 闪光灯 。",
+       "e": "Yes, but don't use the flash."
+      }
+     ],
+     "qs": [
+      {
+       "q": "小张面前的宝是什么？",
+       "o": [
+        "一幅古代的画",
+        "一把旧椅子",
+        "一个黄金杯子"
+       ],
+       "a": 2
+      },
+      {
+       "q": "这种工艺为什么很神秘？",
+       "o": [
+        "博物馆不让介绍",
+        "现在没有人会",
+        "杯子已经丢了"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "en": "A city old and new",
+     "zh": "新城与老城",
+     "words": [
+      {
+       "k": "修建",
+       "g": "to build, to construct (roads, bridges, buildings)",
+       "s": "市 里 计划 在 这 条 河 上 修建 一 座 新 桥 。",
+       "e": "The city plans to build a new bridge over this river.",
+       "x": [
+        "打扫",
+        "通知"
+       ]
+      },
+      {
+       "k": "建造",
+       "g": "to build, to make (buildings, ships)",
+       "s": "工人们 用 了 五 年 时间 才 建造 完 这 艘 大 船 。",
+       "e": "It took the workers five years to finish building this big ship.",
+       "x": [
+        "邀请",
+        "解释"
+       ]
+      },
+      {
+       "k": "现代化",
+       "g": "to modernize; modernized",
+       "s": "工厂 现代化 以后 ， 很多 工作 都 由 机器 完成 。",
+       "e": "After the factory was modernized, much of the work was done by machines.",
+       "x": [
+        "开花",
+        "毕业"
+       ]
+      },
+      {
+       "k": "现代",
+       "g": "modern times; modern",
+       "s": "现代 人 的 生活 很 快 ， 压力 也 比较 大 。",
+       "e": "Modern people live fast-paced lives and are under quite a lot of pressure.",
+       "x": [
+        "免费",
+        "整齐"
+       ]
+      },
+      {
+       "k": "时代",
+       "g": "era, age",
+       "s": "在 互联网 时代 ， 人们 每天 都 会 收到 大量 信息 。",
+       "e": "In the internet age, people receive huge amounts of information every day.",
+       "x": [
+        "季节",
+        "假期"
+       ]
+      },
+      {
+       "k": "广场",
+       "g": "public square, plaza",
+       "s": "每天 晚上 都 有 很多 老人 在 广场 上 跳舞 。",
+       "e": "Every evening lots of older people dance in the square.",
+       "x": [
+        "黑板",
+        "冰箱"
+       ]
+      },
+      {
+       "k": "近代",
+       "g": "early modern times (in China, roughly 1840-1919 or 1840-1949)",
+       "s": "这 本 书 介绍 中国 近代 历史 ， 从 1840 年 讲 起 。",
+       "e": "This book introduces China's early modern history, starting from 1840.",
+       "x": [
+        "将来",
+        "明天"
+       ]
+      },
+      {
+       "k": "代表",
+       "g": "to represent; representative",
+       "s": "王 老师 代表 学校 参加 了 这 次 国际 会议 。",
+       "e": "Teacher Wang attended this international conference on behalf of the school.",
+       "x": [
+        "打算",
+        "变化"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "noun/adjective + 化",
+      "n": "The suffix 化 means \"-ize / -ization\": it turns a word into a verb of change (现代 → 现代化, 绿 → 绿化, 美 → 美化). Many 化 words do not take an object, so use 使/让: 让城市现代化. You can't add 化 freely to every word.",
+      "ex": [
+       {
+        "s": "这 条 路 绿化 以后 ， 空气 好 多 了 。",
+        "e": "Since trees were planted along this road, the air has been much better."
+       },
+       {
+        "s": "农村 要 现代化 ， 首先 需要 新 技术 。",
+        "e": "For the countryside to modernize, it first needs new technology."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "记者",
+       "s": "市 里 为什么 要 修建 这 个 广场 ？",
+       "e": "Why is the city building this square?"
+      },
+      {
+       "w": "设计师",
+       "s": "现代 人 工作 忙 ， 需要 一 个 放松 的 地方 。",
+       "e": "People today are busy at work; they need a place to relax."
+      },
+      {
+       "w": "记者",
+       "s": "旁边 那 座 近代 小楼 会 拆 掉 吗 ？",
+       "e": "Will the small early-modern building next to it be torn down?"
+      },
+      {
+       "w": "设计师",
+       "s": "不 会 。 它 是 1920 年 建造 的 ， 代表 了 那个 时代 。",
+       "e": "No. It was built in 1920 and represents that era."
+      },
+      {
+       "w": "记者",
+       "s": "城市 要 现代化 ， 老 房子 会 影响 发展 吗 ？",
+       "e": "The city needs to modernize. Will old houses get in the way of development?"
+      },
+      {
+       "w": "设计师",
+       "s": "我 觉得 不 会 ， 新 和 老 可以 放 在 一起 。",
+       "e": "I don't think so. The new and the old can stand side by side."
+      },
+      {
+       "w": "记者",
+       "s": "广场 什么 时候 能 完成 ？",
+       "e": "When will the square be finished?"
+      },
+      {
+       "w": "设计师",
+       "s": "如果 顺利 ， 明年 夏天 就 能 完成 。",
+       "e": "If all goes well, it'll be finished next summer."
+      }
+     ],
+     "qs": [
+      {
+       "q": "那座小楼是什么时候建造的？",
+       "o": [
+        "1920年",
+        "1840年",
+        "去年夏天"
+       ],
+       "a": 0
+      },
+      {
+       "q": "设计师怎么看老房子？",
+       "o": [
+        "应该马上拆掉",
+        "会影响城市发展",
+        "可以和新建筑放在一起"
+       ],
+       "a": 2
+      }
+     ]
+    },
+    {
+     "en": "What the records say",
+     "zh": "书里的老街",
+     "words": [
+      {
+       "k": "记载",
+       "g": "to record, to put down in writing",
+       "s": "这 本 书 详细 记载 了 那 次 比赛 的 经过 。",
+       "e": "This book records in detail how that competition went.",
+       "x": [
+        "参加",
+        "打败"
+       ]
+      },
+      {
+       "k": "曾",
+       "g": "once, at some time in the past (formal)",
+       "s": "他 年轻 时 曾 在 上海 工作 过 三 年 。",
+       "e": "When he was young he once worked in Shanghai for three years.",
+       "x": [
+        "将",
+        "别"
+       ]
+      },
+      {
+       "k": "曾经",
+       "g": "once, used to",
+       "s": "这 条 街 曾经 非常 热闹 ， 可是 现在 没有 什么 人 了 。",
+       "e": "This street was once very lively, but now there's hardly anyone.",
+       "x": [
+        "马上",
+        "永远"
+       ]
+      },
+      {
+       "k": "此前",
+       "g": "before this, previously",
+       "s": "上 个 月 我 去 了 云南 ， 此前 我 从来 没 坐 过 飞机 。",
+       "e": "Last month I went to Yunnan; before that I had never been on a plane.",
+       "x": [
+        "将来",
+        "明天"
+       ]
+      },
+      {
+       "k": "此后",
+       "g": "after this, from then on",
+       "s": "他们 吵 了 一 架 ， 此后 再 也 没有 联系 过 。",
+       "e": "They had a quarrel, and after that they were never in touch again.",
+       "x": [
+        "从前",
+        "此前"
+       ]
+      },
+      {
+       "k": "时期",
+       "g": "period, phase",
+       "s": "在 那 段 困难 时期 ， 全家 人 互相 帮助 ， 坚持 了 下来 。",
+       "e": "In that difficult period, the whole family helped each other and got through it.",
+       "x": [
+        "季节",
+        "日期"
+       ]
+      },
+      {
+       "k": "繁荣",
+       "g": "prosperous, flourishing",
+       "s": "高铁 开通 以后 ， 这 个 小 城市 的 经济 越来越 繁荣 。",
+       "e": "Since the high-speed rail opened, this small city's economy has become more and more prosperous.",
+       "x": [
+        "聪明",
+        "害羞"
+       ]
+      },
+      {
+       "k": "以来",
+       "g": "since, ever since",
+       "s": "今年 以来 ， 到 北京 旅游 的 人 越来越 多 。",
+       "e": "Since the start of this year, more and more people have been travelling to Beijing.",
+       "x": [
+        "以外",
+        "以上"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "曾/曾经 + verb + 过",
+      "n": "Says something happened or was true at some time in the past and is no longer the case; 曾 is more formal. Compare 已经, which means \"already\" and often still matters now. The negative is not 不曾经: say 没 + verb + 过 (or the formal 不曾).",
+      "ex": [
+       {
+        "s": "这里 曾经 开 过 一 家 很 有名 的 茶馆 。",
+        "e": "There was once a very famous teahouse here."
+       },
+       {
+        "s": "她 曾 学 过 两 年 法语 ， 现在 都 忘 了 。",
+        "e": "She once studied French for two years; now she's forgotten it all."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "马克",
+       "s": "您 好 ， 我 想 找 记载 这 条 街 历史 的 书 。",
+       "e": "Hello, I'm looking for books that record the history of this street."
+      },
+      {
+       "w": "馆员",
+       "s": "看看 这 本 。 一百 年 前 ， 这里 曾经 有 三十 多 家 茶馆 。",
+       "e": "Have a look at this one. A hundred years ago there were over thirty teahouses here."
+      },
+      {
+       "w": "马克",
+       "s": "那么 多 ！ 那 是 最 繁荣 的 时期 吧 ？",
+       "e": "So many! That must have been its most prosperous period?"
+      },
+      {
+       "w": "馆员",
+       "s": "对 。 此后 ， 茶馆 一 家 一 家 地 关 了 门 。",
+       "e": "Yes. After that, the teahouses closed one by one."
+      },
+      {
+       "w": "马克",
+       "s": "最近 呢 ？",
+       "e": "And recently?"
+      },
+      {
+       "w": "馆员",
+       "s": "去年 以来 ， 又 有 年轻人 开 茶馆 了 。",
+       "e": "Since last year, young people have been opening teahouses again."
+      },
+      {
+       "w": "马克",
+       "s": "太 好 了 ， 这 一点 我 要 写 进 论文 。",
+       "e": "Great, I'll put that in my thesis."
+      }
+     ],
+     "qs": [
+      {
+       "q": "一百年前，这条街上有什么？",
+       "o": [
+        "三十多家书店",
+        "三十多家茶馆",
+        "一所有名的大学"
+       ],
+       "a": 1
+      },
+      {
+       "q": "去年以来有什么变化？",
+       "o": [
+        "茶馆全都关门了",
+        "图书馆搬走了",
+        "又有年轻人开茶馆了"
+       ],
+       "a": 2
+      }
+     ]
+    }
+   ],
+   "story": {
+    "en": "The notice",
+    "zh": "通知来了",
+    "p": [
+     {
+      "s": "听证会 已经 过去 三 个 星期 了 ， 胡同 里 的 人 每天 都 在 等 消息 。",
+      "e": "Three weeks had passed since the public hearing, and everyone in the hutong was waiting for news every day."
+     },
+     {
+      "s": "这 天 早上 ， 赵总 忽然 走 进 了 茶馆 。 王大爷 马上 站 起来 ： “ 你 来 干 什么 ？ ”",
+      "e": "That morning, Mr Zhao suddenly walked into the teahouse. Uncle Wang stood up at once: \"What are you doing here?\""
+     },
+     {
+      "s": "赵总 没有 生气 ： “ 我 本来 想 在 这儿 修建 一 个 现代化 的 商场 ， 门口 还 要 有 广场 。 可是 那 天 看 了 你们 保存 的 老 照片 ， 我 才 知道 它们 多么 珍贵 。 ”",
+      "e": "Mr Zhao wasn't angry. \"I had meant to build a modern shopping centre here, with a square in front. But when I saw the old photos you've kept, I realised how precious they are.\""
+     },
+     {
+      "s": "正 说 着 ， 陈浩 拿 着 手机 跑 进来 ： “ 通知 出来 了 ！ ”",
+      "e": "Just then Chen Hao ran in with his phone: \"The notice is out!\""
+     },
+     {
+      "s": "晓雨 的 手 有点儿 抖 ， 她 慢慢 地 读 ： “ 这 条 古老 的 街道 曾经 十分 繁荣 ， 代表 了 老 北京 的 特色 ， 所有 建筑 都 要 保留 … … ”",
+      "e": "Xiaoyu's hands shook a little as she read slowly: \"This ancient street was once highly prosperous and represents the character of old Beijing. All its buildings are to be kept...\""
+     },
+     {
+      "s": "“ 保留 ！ ” 王大爷 大声 喊 ， “ 我们 不用 搬 了 ！ ”",
+      "e": "\"Kept!\" shouted Uncle Wang. \"We don't have to move!\""
+     },
+     {
+      "s": "姥姥 没有 笑 ， 眼睛 却 红 了 ： “ 当年 刚 开门 的 时候 ， 谁 能 想到 会 有 今天 呢 ？ ”",
+      "e": "Grandma didn't smile, but her eyes were red. \"When we first opened, back then, who could have imagined a day like this?\""
+     },
+     {
+      "s": "“ 祝贺 你们 ， ” 赵总 说 ， “ 商场 我 去 别 的 地方 建 。 今天 ， 我 只 想 喝 一 杯 茶 。 ”",
+      "e": "\"Congratulations,\" said Mr Zhao. \"I'll build my shopping centre somewhere else. Today I'd just like a cup of tea.\""
+     },
+     {
+      "s": "晓雨 给 他 倒 上 茶 ： “ 这 杯 我 请 。 ”",
+      "e": "Xiaoyu poured him some tea. \"This one's on me.\""
+     }
+    ],
+    "qs": [
+     {
+      "q": "赵总本来想在这儿修建什么？",
+      "o": [
+       "一个商场",
+       "一家博物馆",
+       "一座公园"
+      ],
+      "a": 0
+     },
+     {
+      "q": "通知里说了什么？",
+      "o": [
+       "大家要马上搬走",
+       "茶馆要重新装修",
+       "街上的建筑都要保留"
+      ],
+      "a": 2
+     },
+     {
+      "q": "赵总最后做了什么决定？",
+      "o": [
+       "买下茶馆",
+       "去别的地方建商场",
+       "再开一次听证会"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  },
+  {
+   "en": "Festivals and hometowns",
+   "zh": "过节与故乡",
+   "lessons": [
+    {
+     "en": "New Year's Eve",
+     "zh": "除夕夜",
+     "words": [
+      {
+       "k": "除夕",
+       "g": "(Lunar) New Year's Eve",
+       "s": "除夕 晚上 ， 全家 人 一起 包 饺子 ， 等 着 新年 到来 。",
+       "e": "On New Year's Eve the whole family makes dumplings together and waits for the new year to arrive.",
+       "x": [
+        "夏天",
+        "暑假"
+       ]
+      },
+      {
+       "k": "年夜饭",
+       "g": "New Year's Eve family dinner",
+       "s": "奶奶 从 早上 就 开始 做 年夜饭 ， 一共 做 了 十二 道 菜 。",
+       "e": "Grandma started making New Year's Eve dinner in the morning, and cooked twelve dishes in all.",
+       "x": [
+        "压岁钱",
+        "作业"
+       ]
+      },
+      {
+       "k": "压岁钱",
+       "g": "money given to children at Chinese New Year",
+       "s": "过年 时 ， 爷爷 给 了 我 两百 块 压岁钱 。",
+       "e": "At New Year, Grandpa gave me two hundred yuan as New Year money.",
+       "x": [
+        "年夜饭",
+        "身份证"
+       ]
+      },
+      {
+       "k": "风俗",
+       "g": "custom",
+       "s": "每 个 地方 过年 的 风俗 都 不 太 一样 。",
+       "e": "New Year customs are a little different in every place.",
+       "x": [
+        "体重",
+        "温度"
+       ]
+      },
+      {
+       "k": "福",
+       "g": "good fortune, blessing",
+       "s": "过年 时 ， 很多 人 在 门 上 贴 “ 福 ” 字 。",
+       "e": "At New Year many people stick the character \"fu\" (good fortune) on their doors.",
+       "x": [
+        "病",
+        "错"
+       ]
+      },
+      {
+       "k": "传统",
+       "g": "tradition; traditional",
+       "s": "过年 吃 饺子 是 很多 北方 家庭 的 传统 。",
+       "e": "Eating dumplings at New Year is a tradition in many northern families.",
+       "x": [
+        "速度",
+        "温度"
+       ]
+      },
+      {
+       "k": "圆",
+       "g": "round; circle",
+       "s": "今天 晚上 的 月亮 又 大 又 圆 ， 真 好看 。",
+       "e": "The moon tonight is big and round; it's beautiful.",
+       "x": [
+        "甜",
+        "瘦"
+       ]
+      },
+      {
+       "k": "亲",
+       "g": "related by blood; to kiss",
+       "s": "她 不 是 我 的 亲 姐姐 ， 可是 对 我 特别 好 。",
+       "e": "She isn't my real sister, but she's especially good to me.",
+       "x": [
+        "圆",
+        "空"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "verb + 上",
+      "n": "As a result complement, 上 shows that something becomes attached, closed or put in place: 贴上, 穿上, 关上, 写上. It focuses on the thing ending up in position, not on moving upwards.",
+      "ex": [
+       {
+        "s": "门口 贴 上 “ 福 ” 字 以后 ， 更 有 过年 的 感觉 了 。",
+        "e": "Once the \"fu\" character was up by the door, it felt more like New Year."
+       },
+       {
+        "s": "外面 很 冷 ， 快 把 大衣 穿 上 。",
+        "e": "It's cold out; quickly put your coat on."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "马克",
+       "s": "王大爷 ， 除夕 那 天 你们 都 做 什么 ？",
+       "e": "Uncle Wang, what do you all do on New Year's Eve?"
+      },
+      {
+       "w": "王大爷",
+       "s": "贴 “ 福 ” 字 ， 包 饺子 ， 还 要 一起 吃 年夜饭 。",
+       "e": "We put up \"fu\" characters, make dumplings and eat New Year's Eve dinner together."
+      },
+      {
+       "w": "马克",
+       "s": "每年 都 这样 吗 ？",
+       "e": "Is it like that every year?"
+      },
+      {
+       "w": "王大爷",
+       "s": "当然 ， 这 是 老 传统 了 。",
+       "e": "Of course, it's an old tradition."
+      },
+      {
+       "w": "晓雨",
+       "s": "孩子们 最 喜欢 的 是 压岁钱 ！",
+       "e": "What children like best is the New Year money!"
+      },
+      {
+       "w": "马克",
+       "s": "加拿大 没有 这 种 风俗 。 我 也 能 拿到 吗 ？",
+       "e": "We don't have that custom in Canada. Can I get some too?"
+      },
+      {
+       "w": "王大爷",
+       "s": "你 就 像 我 的 亲 孙子 ， 当然 有 ！",
+       "e": "You're like my own grandson, of course you can!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "晓雨说孩子们最喜欢什么？",
+       "o": [
+        "包饺子",
+        "贴“福”字",
+        "压岁钱"
+       ],
+       "a": 2
+      },
+      {
+       "q": "王大爷为什么说马克也有压岁钱？",
+       "o": [
+        "他把马克当家里人",
+        "马克帮他做了饭",
+        "马克还是个小学生"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "Dragons and lanterns",
+     "zh": "龙的故事",
+     "words": [
+      {
+       "k": "生肖",
+       "g": "Chinese zodiac animal sign",
+       "s": "我 是 2002 年 夏天 出生 的 ， 生肖 是 马 。",
+       "e": "I was born in the summer of 2002, so my zodiac sign is the horse.",
+       "x": [
+        "护照",
+        "号码"
+       ]
+      },
+      {
+       "k": "龙",
+       "g": "dragon",
+       "s": "在 中国 ， 龙 是 一 种 只 在 故事 里 出现 的 动物 。",
+       "e": "In China, the dragon is an animal that appears only in stories.",
+       "x": [
+        "羊",
+        "鸟"
+       ]
+      },
+      {
+       "k": "传说",
+       "g": "it is said, legend has it; legend",
+       "s": "传说 很 久 以前 ， 这 座 山 上 住 着 一 位 神仙 。",
+       "e": "Legend has it that long ago an immortal lived on this mountain.",
+       "x": [
+        "邀请",
+        "建议"
+       ]
+      },
+      {
+       "k": "神话",
+       "g": "myth, mythology",
+       "s": "这 个 神话 讲 的 是 天 和 地 是 怎么 来 的 。",
+       "e": "This myth tells how heaven and earth came to be.",
+       "x": [
+        "地址",
+        "钥匙"
+       ]
+      },
+      {
+       "k": "象征",
+       "g": "to symbolize; symbol",
+       "s": "在 中国 文化 里 ， 红色 象征 着 快乐 和 好运 。",
+       "e": "In Chinese culture, red symbolizes happiness and good luck.",
+       "x": [
+        "讨厌",
+        "负责"
+       ]
+      },
+      {
+       "k": "似的",
+       "g": "as if, like (often with 像)",
+       "s": "他 高兴 得 像 个 孩子 似的 ， 又 唱 又 跳 。",
+       "e": "He was as happy as a child, singing and jumping about.",
+       "x": [
+        "的话",
+        "左右"
+       ]
+      },
+      {
+       "k": "五颜六色",
+       "g": "colourful, of every colour",
+       "s": "街道 两边 挂 满 了 五颜六色 的 灯 ， 漂亮 极 了 。",
+       "e": "Both sides of the street were hung with colourful lights; it was gorgeous.",
+       "x": [
+        "各行各业",
+        "冷静"
+       ]
+      },
+      {
+       "k": "手工",
+       "g": "handwork; by hand",
+       "s": "这些 包 都 是 手工 做 的 ， 每 一 个 都 不 一样 。",
+       "e": "These bags are all made by hand; every one is different.",
+       "x": [
+        "天气",
+        "兴趣"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "像……似的",
+      "n": "\"As if / just like\": describes something by comparison, usually with exaggeration, and is common in speech. 似的 goes at the end of the comparison and is read shìde. 像……一样 is similar, but only 一样 can be followed by an adjective: 像雪一样白, not 像雪似的一样白.",
+      "ex": [
+       {
+        "s": "他 饿 得 像 三 天 没 吃 饭 似的 。",
+        "e": "He was so hungry it was as if he hadn't eaten for three days."
+       },
+       {
+        "s": "她 的 脸 红 得 像 苹果 似的 。",
+        "e": "Her face was as red as an apple."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "女儿",
+       "s": "妈妈 ， 这 个 五颜六色 的 灯 真 好看 ！",
+       "e": "Mum, this colourful lantern is so pretty!"
+      },
+      {
+       "w": "妈妈",
+       "s": "这 是 龙灯 ， 是 手工 做 的 。",
+       "e": "It's a dragon lantern, made by hand."
+      },
+      {
+       "w": "女儿",
+       "s": "龙 是 真 的 动物 吗 ？",
+       "e": "Are dragons real animals?"
+      },
+      {
+       "w": "妈妈",
+       "s": "不 是 ， 它 是 神话 里 的 动物 ， 象征 着 好运 。",
+       "e": "No, it's an animal from myths, and it symbolizes good luck."
+      },
+      {
+       "w": "女儿",
+       "s": "十二 生肖 里 也 有 它 吗 ？",
+       "e": "Is it one of the twelve zodiac animals too?"
+      },
+      {
+       "w": "妈妈",
+       "s": "有 啊 ， 奶奶 的 生肖 就是 龙 。",
+       "e": "Yes, Grandma's sign is the dragon."
+      },
+      {
+       "w": "女儿",
+       "s": "难怪 她 走路 那么 快 ， 像 飞 似的 ！",
+       "e": "No wonder she walks so fast, as if she's flying!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "妈妈说龙象征着什么？",
+       "o": [
+        "健康",
+        "好运",
+        "爱情"
+       ],
+       "a": 1
+      },
+      {
+       "q": "奶奶的生肖是什么？",
+       "o": [
+        "龙",
+        "马",
+        "羊"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "Anniversaries and celebrations",
+     "zh": "特别的日子",
+     "words": [
+      {
+       "k": "元旦",
+       "g": "New Year's Day (1 January)",
+       "s": "元旦 是 一月 一 号 ， 也 就是 新年 的 第一 天 。",
+       "e": "New Year's Day is January 1st, that is, the first day of the new year.",
+       "x": [
+        "国庆",
+        "除夕"
+       ]
+      },
+      {
+       "k": "国庆",
+       "g": "National Day (1 October)",
+       "s": "国庆 从 十月 一 号 开始 放假 ， 很多 人 会 去 旅行 。",
+       "e": "The National Day holiday starts on October 1st, and many people go travelling.",
+       "x": [
+        "元旦",
+        "除夕"
+       ]
+      },
+      {
+       "k": "纪念日",
+       "g": "anniversary, commemoration day",
+       "s": "今天 是 我们 的 结婚 纪念日 ， 我 订 了 餐厅 。",
+       "e": "Today is our wedding anniversary; I've booked a restaurant.",
+       "x": [
+        "生日",
+        "照片"
+       ]
+      },
+      {
+       "k": "纪念",
+       "g": "to commemorate; memento",
+       "s": "学校 举行 了 一 场 音乐会 ， 来 纪念 这 位 老 校长 。",
+       "e": "The school held a concert to commemorate this former principal.",
+       "x": [
+        "预习",
+        "解决"
+       ]
+      },
+      {
+       "k": "周年",
+       "g": "anniversary, full year",
+       "s": "今年 是 公司 成立 二十 周年 ， 晚上 有 庆祝 活动 。",
+       "e": "This year is the company's twentieth anniversary; there's a celebration tonight.",
+       "x": [
+        "公里",
+        "小时"
+       ]
+      },
+      {
+       "k": "各行各业",
+       "g": "all walks of life, every trade and profession",
+       "s": "来 上课 的 人 来自 各行各业 ， 有 医生 ， 也 有 司机 。",
+       "e": "The people who come to class are from all walks of life: there are doctors and drivers too.",
+       "x": [
+        "五颜六色",
+        "丰富多彩"
+       ]
+      },
+      {
+       "k": "展开",
+       "g": "to launch, to unfold, to carry out",
+       "s": "为了 得到 第一 名 ， 两 个 队 展开 了 激烈 的 竞争 。",
+       "e": "To win first place, the two teams engaged in fierce competition.",
+       "x": [
+        "打开",
+        "离开"
+       ]
+      },
+      {
+       "k": "丰富多彩",
+       "g": "rich and varied",
+       "s": "大学 的 课外 活动 丰富多彩 ， 每 个 人 都 能 找到 自己 的 兴趣 。",
+       "e": "Extracurricular activities at university are rich and varied; everyone can find something they like.",
+       "x": [
+        "各行各业",
+        "无聊"
+       ]
+      },
+      {
+       "k": "纪录",
+       "g": "record (best result)",
+       "s": "她 跑 得 非常 快 ， 打破 了 十 年 前 的 世界 纪录 。",
+       "e": "She ran extremely fast and broke the ten-year-old world record.",
+       "x": [
+        "名单",
+        "地图"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "为（了）……而……",
+      "n": "Written pattern linking a purpose or reason with an action: 为 + purpose + 而 + verb. The verb after 而 is often general (努力, 举办, 高兴). In everyday speech people simply use 为了 at the start of the sentence.",
+      "ex": [
+       {
+        "s": "他们 都 在 为 自己 的 梦想 而 努力 。",
+        "e": "They are all working hard for their dreams."
+       },
+       {
+        "s": "这 次 活动 是 为 纪念 一 位 诗人 而 举办 的 。",
+        "e": "This event is being held to commemorate a poet."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "经理",
+       "s": "明年 元旦 是 商场 成立 十 周年 ， 大家 有 什么 想法 ？",
+       "e": "Next New Year's Day is the mall's tenth anniversary. Any ideas?"
+      },
+      {
+       "w": "小李",
+       "s": "可以 办 一 个 丰富多彩 的 晚会 。",
+       "e": "We could hold an evening party with a varied programme."
+      },
+      {
+       "w": "小王",
+       "s": "还 可以 请 各行各业 的 老 顾客 来 讲 故事 。",
+       "e": "We could also invite long-time customers from all walks of life to tell stories."
+      },
+      {
+       "w": "经理",
+       "s": "好 主意 ！ 送 什么 礼物 呢 ？",
+       "e": "Good idea! What gifts should we give?"
+      },
+      {
+       "w": "小李",
+       "s": "送 一 本 纪念 相册 吧 。",
+       "e": "How about a commemorative photo album?"
+      },
+      {
+       "w": "经理",
+       "s": "去年 国庆 来 了 八千 人 ， 这 次 能 打破 纪录 吗 ？",
+       "e": "Eight thousand people came last National Day. Can we break the record this time?"
+      },
+      {
+       "w": "小王",
+       "s": "只要 早 点儿 展开 宣传 ， 肯定 没 问题 。",
+       "e": "As long as we launch the publicity early, definitely."
+      }
+     ],
+     "qs": [
+      {
+       "q": "小李建议送什么礼物？",
+       "o": [
+        "一张电影票",
+        "一本相册",
+        "一台相机"
+       ],
+       "a": 1
+      },
+      {
+       "q": "去年国庆来了多少人？",
+       "o": [
+        "一千人",
+        "一万人",
+        "八千人"
+       ],
+       "a": 2
+      }
+     ]
+    },
+    {
+     "en": "Where I come from",
+     "zh": "我的故乡",
+     "words": [
+      {
+       "k": "特产",
+       "g": "local speciality",
+       "s": "他 从 云南 带 回来 很多 特产 ， 有 茶叶 ， 也 有 咖啡 。",
+       "e": "He brought back lots of local specialities from Yunnan, including tea and coffee.",
+       "x": [
+        "风景",
+        "天气"
+       ]
+      },
+      {
+       "k": "省份",
+       "g": "province",
+       "s": "你 知道 中国 哪个 省份 的 人口 最 多 吗 ？",
+       "e": "Do you know which province in China has the largest population?",
+       "x": [
+        "周末",
+        "季节"
+       ]
+      },
+      {
+       "k": "省会",
+       "g": "provincial capital",
+       "s": "昆明 是 云南 的 省会 ， 一年四季 都 很 舒服 。",
+       "e": "Kunming is the capital of Yunnan; it's pleasant all year round.",
+       "x": [
+        "省份",
+        "国籍"
+       ]
+      },
+      {
+       "k": "县",
+       "g": "county",
+       "s": "这 个 县 不 大 ， 只有 八 个 乡 ， 大部分 人 种 茶 。",
+       "e": "This county isn't big: it has only eight townships, and most people grow tea.",
+       "x": [
+        "教室",
+        "房间"
+       ]
+      },
+      {
+       "k": "乡",
+       "g": "township; countryside",
+       "s": "他 在 乡 里 的 小学 教 了 三十 年 书 。",
+       "e": "He taught at the township primary school for thirty years.",
+       "x": [
+        "嘴",
+        "河"
+       ]
+      },
+      {
+       "k": "乡村",
+       "g": "countryside, rural area",
+       "s": "城里 太 吵 了 ， 她 更 喜欢 安静 的 乡村 生活 。",
+       "e": "The city is too noisy; she prefers the quiet life of the countryside.",
+       "x": [
+        "加班",
+        "堵车"
+       ]
+      },
+      {
+       "k": "故乡",
+       "g": "hometown, native place",
+       "s": "他 离开 故乡 四十 年 了 ， 一直 想 回去 看看 。",
+       "e": "He left his hometown forty years ago and has always wanted to go back and see it.",
+       "x": [
+        "冬天",
+        "邮箱"
+       ]
+      },
+      {
+       "k": "特有",
+       "g": "unique to, found only in",
+       "s": "大熊猫 是 中国 特有 的 动物 ， 现在 受到 了 很 好 的 保护 。",
+       "e": "The giant panda is an animal unique to China, and is now well protected.",
+       "x": [
+        "常用",
+        "便宜"
+       ]
+      },
+      {
+       "k": "游览",
+       "g": "to go sightseeing, to tour",
+       "s": "我们 用 两 天 时间 游览 了 昆明 的 主要 景点 。",
+       "e": "We spent two days touring Kunming's main sights.",
+       "x": [
+        "邀请",
+        "预习"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "以……为主",
+      "n": "\"Mainly / with ... as the main part\": 以 introduces the most important item and 为主 (wéi zhǔ) closes the phrase. The structure works as the predicate, so no extra 是 is needed before 以 in simple statements.",
+      "ex": [
+       {
+        "s": "我们 那儿 的 特产 以 茶叶 和 水果 为主 。",
+        "e": "The specialities where I'm from are mainly tea and fruit."
+       },
+       {
+        "s": "来 这里 游览 的 客人 以 年轻人 为主 。",
+        "e": "Most of the visitors who come here are young people."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "陈浩",
+       "s": "周姐 ， 你们 县 离 省会 远 吗 ？",
+       "e": "Sister Zhou, is your county far from the provincial capital?"
+      },
+      {
+       "w": "周岚",
+       "s": "坐 车 要 六 个 小时 ， 我们 乡 在 山 里 ， 更 远 。",
+       "e": "It's six hours by car, and our township is in the mountains, even further."
+      },
+      {
+       "w": "陈浩",
+       "s": "那儿 有 什么 特产 ？",
+       "e": "What are the local specialities?"
+      },
+      {
+       "w": "周岚",
+       "s": "茶叶 最 有名 ， 还有 一 种 我们 特有 的 米酒 。",
+       "e": "Tea is the most famous, and there's a rice wine that only we have."
+      },
+      {
+       "w": "陈浩",
+       "s": "来 游览 的 人 多 吗 ？",
+       "e": "Do many people come sightseeing?"
+      },
+      {
+       "w": "周岚",
+       "s": "春天 比较 多 ， 城里 人 喜欢 安静 的 乡村 。",
+       "e": "Quite a few in spring; city people like the quiet countryside."
+      },
+      {
+       "w": "陈浩",
+       "s": "你 没 想 过 去 大 城市 工作 吗 ？",
+       "e": "Haven't you ever thought of working in a big city?"
+      },
+      {
+       "w": "周岚",
+       "s": "想 过 ， 可是 我 离 不 开 这 片 茶山 。",
+       "e": "I have, but I can't leave these tea hills."
+      }
+     ],
+     "qs": [
+      {
+       "q": "从周岚那个县坐车到省会要多久？",
+       "o": [
+        "六个小时",
+        "三个小时",
+        "两天"
+       ],
+       "a": 0
+      },
+      {
+       "q": "什么时候去游览的人比较多？",
+       "o": [
+        "冬天",
+        "秋天",
+        "春天"
+       ],
+       "a": 2
+      }
+     ]
+    }
+   ],
+   "story": {
+    "en": "One more pair of chopsticks",
+    "zh": "多一双筷子",
+    "p": [
+     {
+      "s": "离 除夕 只有 五 天 了 ， 茶馆 里 忙 得 像 要 开 大会 似的 。",
+      "e": "With only five days to New Year's Eve, the teahouse was as busy as if it were hosting a huge event."
+     },
+     {
+      "s": "王大爷 在 写 年夜饭 的 菜单 ， 马克 在 贴 “ 福 ” 字 ， 陈浩 在 挂 五颜六色 的 灯 。",
+      "e": "Uncle Wang was writing the menu for the New Year's Eve dinner, Mark was putting up \"fu\" characters, and Chen Hao was hanging colourful lights."
+     },
+     {
+      "s": "“ 马克 ， 你 贴 倒 了 ！ ” 陈浩 喊 。 “ 没 错 ， ” 马克 得意 地 说 ， “ 这 是 传统 风俗 ， ‘ 福 倒 了 ’ 就是 ‘ 福 到 了 ’ ！ ”",
+      "e": "\"Mark, you've put it upside down!\" shouted Chen Hao. \"It's right,\" said Mark proudly. \"It's a traditional custom: 'fu is upside down' sounds just like 'fortune has arrived'!\""
+     },
+     {
+      "s": "姥姥 笑 着 拿 出 几 个 手工 做 的 红包 ， 上面 画 着 大家 的 生肖 ， 马克 的 是 一 条 小 龙 。 “ 压岁钱 ， 除夕 才 能 打开 。 ”",
+      "e": "Smiling, Grandma took out some handmade red envelopes, each painted with someone's zodiac animal; Mark's was a little dragon. \"New Year money. You can't open them till New Year's Eve.\""
+     },
+     {
+      "s": "这时 ， 周岚 打 来 电话 ： “ 晓雨 ， 我 寄 的 特产 收到 了 吗 ？ ”",
+      "e": "Just then Zhou Lan phoned: \"Xiaoyu, did you get the local specialities I sent?\""
+     },
+     {
+      "s": "“ 收到 了 ！ 周 爷爷 … … 能 来 吗 ？ ”",
+      "e": "\"We did! Will Grandpa Zhou... be able to come?\""
+     },
+     {
+      "s": "电话 那边 安静 了 很 久 。 “ 他 买 了 票 ， 又 退 了 。 他 说 ， 他 不 知道 怎么 见 她 。 ”",
+      "e": "There was a long silence on the line. \"He bought a ticket, then returned it. He says he doesn't know how to face her.\""
+     },
+     {
+      "s": "晓雨 小声 说 ： “ 您 告诉 他 ， 吃 年夜饭 的 圆 桌 上 ， 我们 会 多 放 一 双 筷子 。 ”",
+      "e": "Xiaoyu said quietly, \"Tell him we'll put an extra pair of chopsticks on the round table at New Year's Eve dinner.\""
+     },
+     {
+      "s": "放下 电话 ， 她 发现 姥姥 就 站 在 身后 。 “ 那 双 筷子 ， ” 姥姥 慢慢 地 说 ， “ 放 在 我 旁边 吧 。 ”",
+      "e": "When she put down the phone, she found Grandma standing right behind her. \"That pair of chopsticks,\" Grandma said slowly, \"put it next to me.\""
+     }
+    ],
+    "qs": [
+     {
+      "q": "马克为什么把“福”字倒着贴？",
+      "o": [
+       "他不认识这个字",
+       "这是一种传统风俗",
+       "陈浩让他这么做"
+      ],
+      "a": 1
+     },
+     {
+      "q": "周明的票怎么了？",
+      "o": [
+       "他买了又退了",
+       "他把票丢了",
+       "他没买到票"
+      ],
+      "a": 0
+     },
+     {
+      "q": "姥姥让晓雨把筷子放在哪儿？",
+      "o": [
+       "厨房里",
+       "周岚旁边",
+       "自己旁边"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  },
+  {
+   "en": "Ink, poems and ideas",
+   "zh": "诗与书法",
+   "lessons": [
+    {
+     "en": "Poems that last",
+     "zh": "流传千年的诗",
+     "words": [
+      {
+       "k": "诗",
+       "g": "poem, poetry",
+       "s": "这 首 诗 只有 二十 个 字 ， 可是 写 得 特别 美 。",
+       "e": "This poem has only twenty characters, but it's beautifully written.",
+       "x": [
+        "小说",
+        "电影"
+       ]
+      },
+      {
+       "k": "诗人",
+       "g": "poet",
+       "s": "李白 是 中国 古代 的 大 诗人 ， 写 过 很多 关于 月亮 的 诗 。",
+       "e": "Li Bai was a great poet of ancient China who wrote many poems about the moon.",
+       "x": [
+        "律师",
+        "演员"
+       ]
+      },
+      {
+       "k": "文学",
+       "g": "literature",
+       "s": "她 从小 就 爱 看 小说 ， 大学 学 的 是 中国 文学 。",
+       "e": "She has loved reading novels since childhood, and studied Chinese literature at university.",
+       "x": [
+        "气候",
+        "交通"
+       ]
+      },
+      {
+       "k": "出自",
+       "g": "to come from (a book, author, source)",
+       "s": "这 句 话 出自 一 本 两千 多 年 前 的 书 。",
+       "e": "This saying comes from a book more than two thousand years old.",
+       "x": [
+        "提高",
+        "参加"
+       ]
+      },
+      {
+       "k": "流传",
+       "g": "to be passed down, to spread",
+       "s": "这 个 故事 在 中国 流传 了 一千 多 年 ， 几乎 人人 都 知道 。",
+       "e": "This story has been passed down in China for over a thousand years; almost everyone knows it.",
+       "x": [
+        "减少",
+        "毕业"
+       ]
+      },
+      {
+       "k": "经典",
+       "g": "classic (work); classic",
+       "s": "《 红楼梦 》 是 中国 文学 的 经典 ， 值得 多 读 几 遍 。",
+       "e": "\"Dream of the Red Chamber\" is a classic of Chinese literature and is worth reading several times.",
+       "x": [
+        "作者",
+        "广告"
+       ]
+      },
+      {
+       "k": "伟大",
+       "g": "great, magnificent",
+       "s": "母亲 的 爱 是 伟大 的 ， 从来 不 要求 什么 。",
+       "e": "A mother's love is great; it never asks for anything.",
+       "x": [
+        "严重",
+        "准时"
+       ]
+      },
+      {
+       "k": "古",
+       "g": "ancient, old",
+       "s": "这 座 古 城 有 一千 多 年 的 历史 ， 每年 都 吸引 很多 游客 。",
+       "e": "This ancient town has over a thousand years of history and attracts many visitors every year.",
+       "x": [
+        "新",
+        "亲"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "verb + 自 + source",
+      "n": "自 after certain verbs means \"from\" and is slightly formal: 出自 (a source text), 来自 (a place), 选自 (a collection). The source comes directly after 自. Do not add 从: say 来自北京, not 从来自北京.",
+      "ex": [
+       {
+        "s": "这 篇 课文 选自 一 本 有名 的 小说 。",
+        "e": "This text is taken from a famous novel."
+       },
+       {
+        "s": "班 里 的 同学 来自 十几 个 国家 。",
+        "e": "The students in the class come from more than ten countries."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "马克",
+       "s": "晓雨 ， 你 看 这 本 古 书 里 的 诗 ， 真 美 ！",
+       "e": "Xiaoyu, look at the poem in this old book. It's beautiful!"
+      },
+      {
+       "w": "晓雨",
+       "s": "这 是 李白 的 《 静夜思 》 ， 中国 孩子 都 会 背 。",
+       "e": "It's Li Bai's \"Quiet Night Thoughts\". Every Chinese child can recite it."
+      },
+      {
+       "w": "马克",
+       "s": "就是 那 位 特别 爱 喝 酒 的 诗人 ？",
+       "e": "The poet who was so fond of drinking?"
+      },
+      {
+       "w": "晓雨",
+       "s": "对 ， “ 低头 思 故乡 ” 就 出自 这 首 诗 。",
+       "e": "Yes, the line \"I lower my head and think of home\" comes from this poem."
+      },
+      {
+       "w": "马克",
+       "s": "流传 了 一千 多 年 ， 真 了不起 ！",
+       "e": "Passed down for over a thousand years. Amazing!"
+      },
+      {
+       "w": "晓雨",
+       "s": "所以 它 是 经典 。 你 也 喜欢 文学 ？",
+       "e": "That's why it's a classic. Do you like literature too?"
+      },
+      {
+       "w": "马克",
+       "s": "喜欢 ， 不过 我 的 论文 写 的 是 茶馆 。",
+       "e": "I do, but my thesis is about teahouses."
+      }
+     ],
+     "qs": [
+      {
+       "q": "马克说李白有什么特点？",
+       "o": [
+        "喜欢旅行",
+        "爱喝酒",
+        "不爱说话"
+       ],
+       "a": 1
+      },
+      {
+       "q": "马克的论文写的是什么？",
+       "o": [
+        "李白的诗",
+        "中国的月亮",
+        "茶馆"
+       ],
+       "a": 2
+      }
+     ]
+    },
+    {
+     "en": "Brush and ink",
+     "zh": "学书法",
+     "words": [
+      {
+       "k": "书法",
+       "g": "calligraphy",
+       "s": "爷爷 每天 早上 都 练 书法 ， 字 写 得 越来越 好 。",
+       "e": "Grandpa practises calligraphy every morning, and his writing keeps getting better.",
+       "x": [
+        "排球",
+        "钢琴"
+       ]
+      },
+      {
+       "k": "毛笔",
+       "g": "writing brush",
+       "s": "用 毛笔 写 字 的 时候 ， 手 要 放松 。",
+       "e": "When you write with a brush, your hand should be relaxed.",
+       "x": [
+        "牙刷",
+        "筷子"
+       ]
+      },
+      {
+       "k": "国画",
+       "g": "traditional Chinese painting",
+       "s": "客厅 的 墙 上 挂 着 一 幅 国画 ， 画 的 是 山 和 水 。",
+       "e": "On the living-room wall hangs a traditional Chinese painting of mountains and water.",
+       "x": [
+        "毛笔",
+        "空调"
+       ]
+      },
+      {
+       "k": "讲究",
+       "g": "to be particular about; exquisite, elaborate",
+       "s": "他 喝 茶 很 讲究 ， 不同 的 茶 要 用 不同 的 杯子 。",
+       "e": "He's particular about tea: different teas need different cups.",
+       "x": [
+        "危险",
+        "粗心"
+       ]
+      },
+      {
+       "k": "赠",
+       "g": "to give as a gift (formal)",
+       "s": "毕业 时 ， 老师 赠 我 一 本 词典 ， 我 一直 用 到 现在 。",
+       "e": "When I graduated, my teacher presented me with a dictionary, which I still use today.",
+       "x": [
+        "陪",
+        "教"
+       ]
+      },
+      {
+       "k": "赠送",
+       "g": "to present as a gift, to give free",
+       "s": "商场 今天 有 活动 ， 买 一 台 冰箱 ， 赠送 一 口 锅 。",
+       "e": "The store has a promotion today: buy a fridge and get a pan free.",
+       "x": [
+        "打扫",
+        "邀请"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "讲究 as verb and adjective",
+      "n": "As a verb, 讲究 + noun/verb phrase means \"to pay careful attention to, to set store by\" (讲究卫生). As an adjective, 很讲究 describes things or habits that are refined. In 有讲究 it acts as a noun, meaning \"there are rules or reasons behind it\".",
+      "ex": [
+       {
+        "s": "书法 不 只 讲究 字 好看 ， 还 讲究 心情 。",
+        "e": "Calligraphy is not only about attractive characters but also about one's state of mind."
+       },
+       {
+        "s": "过年 时 ， 桌子 上 放 几 道 菜 也 有 讲究 。",
+        "e": "At New Year there are even customs about how many dishes go on the table."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "学生",
+       "s": "老师 ， 我 第一 次 用 毛笔 ， 手 总是 不 听话 。",
+       "e": "Teacher, it's my first time using a brush, and my hand won't do as it's told."
+      },
+      {
+       "w": "李老师",
+       "s": "别 急 。 书法 讲究 心 静 ， 心 静 了 手 就 稳 了 。",
+       "e": "Don't rush. Calligraphy calls for a calm mind; when your mind is calm your hand is steady."
+      },
+      {
+       "w": "学生",
+       "s": "用 什么 纸 也 有 讲究 吗 ？",
+       "e": "Does it matter what paper you use too?"
+      },
+      {
+       "w": "李老师",
+       "s": "有 。 写 字 和 画 国画 ， 用 的 纸 不 一定 一样 。",
+       "e": "Yes. The paper for writing and for painting isn't necessarily the same."
+      },
+      {
+       "w": "学生",
+       "s": "我 想 写 一 个 “ 福 ” 字 ， 赠送 给 奶奶 。",
+       "e": "I'd like to write the character \"fu\" and give it to my grandma."
+      },
+      {
+       "w": "李老师",
+       "s": "好 啊 ， 写 完 别 忘 了 写 上 你 的 名字 。",
+       "e": "Lovely. When you've finished, don't forget to add your name."
+      }
+     ],
+     "qs": [
+      {
+       "q": "李老师说书法讲究什么？",
+       "o": [
+        "速度快",
+        "纸要贵",
+        "心要静"
+       ],
+       "a": 2
+      },
+      {
+       "q": "学生想把“福”字送给谁？",
+       "o": [
+        "奶奶",
+        "李老师",
+        "同学"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "The roots of a culture",
+     "zh": "中华文化",
+     "words": [
+      {
+       "k": "中华",
+       "g": "China, Chinese (cultural, formal)",
+       "s": "这 家 饭馆 的 菜单 上 有 各种 中华 美食 。",
+       "e": "This restaurant's menu has all kinds of Chinese food.",
+       "x": [
+        "天气",
+        "兴趣"
+       ]
+      },
+      {
+       "k": "中华民族",
+       "g": "the Chinese nation, the Chinese people",
+       "s": "春节 是 中华民族 最 重要 的 传统 节日 。",
+       "e": "Spring Festival is the Chinese people's most important traditional festival.",
+       "x": [
+        "互联网",
+        "动物园"
+       ]
+      },
+      {
+       "k": "悠久",
+       "g": "long-standing (history, tradition)",
+       "s": "中国 的 茶 文化 历史 悠久 ， 已经 有 几千 年 了 。",
+       "e": "China's tea culture has a long history, going back thousands of years.",
+       "x": [
+        "新鲜",
+        "害羞"
+       ]
+      },
+      {
+       "k": "深远",
+       "g": "far-reaching, profound (influence)",
+       "s": "这 位 老师 的 话 对 我 的 一生 产生 了 深远 的 影响 。",
+       "e": "This teacher's words had a profound influence on my whole life.",
+       "x": [
+        "古老",
+        "整齐"
+       ]
+      },
+      {
+       "k": "印刷",
+       "g": "to print",
+       "s": "这 本 书 印刷 得 很 清楚 ， 图片 的 颜色 也 很 漂亮 。",
+       "e": "This book is clearly printed, and the colours of the pictures are lovely too.",
+       "x": [
+        "游泳",
+        "旅行"
+       ]
+      },
+      {
+       "k": "哲学",
+       "g": "philosophy",
+       "s": "他 学 的 是 哲学 ， 常常 思考 “ 人 为什么 活 着 ” 这样 的 问题 。",
+       "e": "He studies philosophy, and often thinks about questions like \"why do people live?\"",
+       "x": [
+        "篮球",
+        "交通"
+       ]
+      },
+      {
+       "k": "特征",
+       "g": "characteristic, distinguishing feature",
+       "s": "这 种 鸟 最 大 的 特征 是 有 红色 的 长 尾巴 。",
+       "e": "This bird's most distinctive feature is its long red tail.",
+       "x": [
+        "爱好",
+        "职业"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "对……产生……影响",
+      "n": "\"To have a ... influence on\": the person or thing affected goes between 对 and 产生, and the adjective goes before 影响 (深远的, 很大的). With 影响 as a verb you don't need 对: 影响了我, not 对我影响了.",
+      "ex": [
+       {
+        "s": "那 次 旅行 对 他 产生 了 很 大 的 影响 。",
+        "e": "That trip had a big influence on him."
+       },
+       {
+        "s": "这 本 书 对 后来 的 文学 产生 了 深远 的 影响 。",
+        "e": "This book had a far-reaching influence on later literature."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "小张",
+       "s": "教授 ， 印刷 技术 是 中国 人 最早 发明 的 吗 ？",
+       "e": "Professor, were the Chinese the first to invent printing?"
+      },
+      {
+       "w": "教授",
+       "s": "是 的 ， 一千 多 年 前 ， 中国 就 有 印刷 的 书 了 。",
+       "e": "Yes, China already had printed books more than a thousand years ago."
+      },
+      {
+       "w": "小张",
+       "s": "它 对 世界 的 影响 一定 很 深远 吧 ？",
+       "e": "Its influence on the world must have been far-reaching?"
+      },
+      {
+       "w": "教授",
+       "s": "当然 ， 书 便宜 了 ， 读书 的 人 就 多 了 。",
+       "e": "Of course. As books became cheaper, more people read."
+      },
+      {
+       "w": "小张",
+       "s": "您 觉得 中华 文化 有 什么 特征 ？",
+       "e": "What do you think characterises Chinese culture?"
+      },
+      {
+       "w": "教授",
+       "s": "我 觉得 是 重视 “ 和 ” ， 很多 哲学 书 都 谈到 了 它 。",
+       "e": "I'd say valuing \"harmony\". Many works of philosophy discuss it."
+      },
+      {
+       "w": "小张",
+       "s": "历史 这么 悠久 ， 我 得 多 读 几 本 书 。",
+       "e": "With such a long history, I'd better read a few more books."
+      }
+     ],
+     "qs": [
+      {
+       "q": "教授说，书便宜以后怎么样了？",
+       "o": [
+        "读书的人多了",
+        "书店变少了",
+        "没有人写字了"
+       ],
+       "a": 0
+      },
+      {
+       "q": "教授觉得中华文化重视什么？",
+       "o": [
+        "“新”",
+        "“和”",
+        "“快”"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "en": "Passing it on",
+     "zh": "一代又一代",
+     "words": [
+      {
+       "k": "久远",
+       "g": "far back in time, remote",
+       "s": "因为 年代 久远 ， 照片 上 的 字 已经 看 不 清楚 了 。",
+       "e": "Because it dates from so long ago, the writing on the photo is no longer legible.",
+       "x": [
+        "年轻",
+        "方便"
+       ]
+      },
+      {
+       "k": "深厚",
+       "g": "deep, profound (feelings, foundation)",
+       "s": "他们 一起 工作 了 三十 年 ， 感情 非常 深厚 。",
+       "e": "They worked together for thirty years and have a very deep bond.",
+       "x": [
+        "详细",
+        "新鲜"
+       ]
+      },
+      {
+       "k": "代",
+       "g": "generation; to act for",
+       "s": "这 家 面馆 开 了 三 代 ， 味道 一直 没 变 。",
+       "e": "This noodle shop has been run for three generations, and the taste has never changed.",
+       "x": [
+        "岁",
+        "斤"
+       ]
+      },
+      {
+       "k": "本2",
+       "g": "originally; this, one's own",
+       "s": "我 本 想 早 点儿 告诉 你 ， 可是 怕 你 担心 。",
+       "e": "I had meant to tell you earlier, but I was afraid you'd worry.",
+       "x": [
+        "被",
+        "比"
+       ]
+      },
+      {
+       "k": "现实",
+       "g": "reality; realistic",
+       "s": "他 的 理想 很 美 ， 可是 现实 并 没有 那么 简单 。",
+       "e": "His ideals are beautiful, but reality isn't that simple.",
+       "x": [
+        "黄金",
+        "门票"
+       ]
+      },
+      {
+       "k": "现象",
+       "g": "phenomenon",
+       "s": "年轻人 不 愿意 做饭 ， 这 是 大 城市 里 常见 的 现象 。",
+       "e": "Young people being unwilling to cook is a common phenomenon in big cities.",
+       "x": [
+        "材料",
+        "地址"
+       ]
+      },
+      {
+       "k": "宝贵",
+       "g": "precious, valuable (time, experience, advice)",
+       "s": "您 给 我们 提 了 很多 宝贵 的 意见 ， 太 感谢 了 ！",
+       "e": "You've given us a lot of valuable suggestions. Thank you so much!",
+       "x": [
+        "年轻",
+        "害羞"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "一 + measure word + 又 + 一 + measure word",
+      "n": "Emphasises that something comes one after another, many times: 一代又一代, 一次又一次. Before a noun add 的; before a verb add 地.",
+      "ex": [
+       {
+        "s": "这 个 故事 被 一 代 又 一 代 的 人 讲 了 下来 。",
+        "e": "This story has been handed down by generation after generation."
+       },
+       {
+        "s": "他 一 次 又 一 次 地 失败 ， 可是 从来 没有 放弃 。",
+        "e": "He failed again and again but never gave up."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "记者",
+       "s": "张 师傅 ， 您 家 做 茶壶 做 了 几 代 了 ？",
+       "e": "Mr Zhang, how many generations of your family have made teapots?"
+      },
+      {
+       "w": "张师傅",
+       "s": "四 代 。 我 本 想 去 城里 打工 ， 最后 还是 留下 了 。",
+       "e": "Four. I had meant to go and work in the city, but in the end I stayed."
+      },
+      {
+       "w": "记者",
+       "s": "为什么 呢 ？",
+       "e": "Why was that?"
+      },
+      {
+       "w": "张师傅",
+       "s": "我 对 茶壶 的 感情 太 深厚 ， 放 不 下 。",
+       "e": "My feelings for teapots run too deep; I couldn't let go."
+      },
+      {
+       "w": "记者",
+       "s": "现在 年轻人 不 爱 学 这个 ， 这 种 现象 您 担心 吗 ？",
+       "e": "Young people don't like learning this now. Does that worry you?"
+      },
+      {
+       "w": "张师傅",
+       "s": "担心 ， 可是 现实 就是 这样 ， 学 十 年 也 赚 不 了 多少 。",
+       "e": "It does, but that's the reality: even after ten years' study you don't earn much."
+      },
+      {
+       "w": "记者",
+       "s": "您 的 经验 太 宝贵 了 ， 应该 拍 成 视频 。",
+       "e": "Your experience is so valuable, it should be filmed."
+      },
+      {
+       "w": "张师傅",
+       "s": "好 啊 ， 我 女儿 已经 在 拍 了 。",
+       "e": "Good idea. My daughter is already filming it."
+      }
+     ],
+     "qs": [
+      {
+       "q": "张师傅为什么没有去城里打工？",
+       "o": [
+        "城里没有工作",
+        "他对茶壶感情深",
+        "女儿不让他去"
+       ],
+       "a": 1
+      },
+      {
+       "q": "谁在给张师傅拍视频？",
+       "o": [
+        "记者",
+        "他的学生",
+        "他的女儿"
+       ],
+       "a": 2
+      }
+     ]
+    }
+   ],
+   "story": {
+    "en": "Forty years late",
+    "zh": "迟到四十年",
+    "p": [
+     {
+      "s": "除夕 晚上 ， 年夜饭 已经 做 好 了 ， 姥姥 旁边 的 椅子 还 空 着 。",
+      "e": "On New Year's Eve the dinner was ready, but the chair next to Grandma was still empty."
+     },
+     {
+      "s": "门 忽然 开 了 。 周岚 扶 着 一 位 老人 走 进来 ， 他 的 头发 上 都 是 雪 。",
+      "e": "Suddenly the door opened. Zhou Lan helped an old man in, his hair covered with snow."
+     },
+     {
+      "s": "屋子 里 一下子 安静 了 。 姥姥 看 了 他 很 久 ， 只 说 了 一 句 ： “ 菜 都 凉 了 。 ”",
+      "e": "The room went quiet at once. Grandma looked at him for a long time and said just one thing: \"The food's gone cold.\""
+     },
+     {
+      "s": "周明 的 眼睛 红 了 ： “ 我 本 想 早 点儿 来 ， 可是 不 敢 。 当年 是 我 不 对 。 ” “ 我 也 有 错 。 ” 姥姥 说 。",
+      "e": "Zhou Ming's eyes reddened. \"I meant to come sooner, but I didn't dare. I was in the wrong back then.\" \"I was wrong too,\" said Grandma."
+     },
+     {
+      "s": "周明 拿 出 一 张 发黄 的 纸 ， 上面 有 用 毛笔 写 的 一 首 诗 ： “ 年代 久远 ， 字 都 快 看 不 清 了 。 今天 ， 我 把 它 赠 给 你 。 ”",
+      "e": "Zhou Ming took out a yellowed sheet with a poem written in brush: \"It's from so long ago you can hardly read it. Today I'm giving it to you.\""
+     },
+     {
+      "s": "姥姥 看 着 看 着 ， 忽然 笑 了 ： “ 你 的 书法 还是 那么 讲究 ， 可惜 啊 ， 你 真 不 是 诗人 ！ ”",
+      "e": "Grandma looked at it for a while, then suddenly laughed: \"Your calligraphy is as elegant as ever, but alas, you're really no poet!\""
+     },
+     {
+      "s": "大家 都 笑 了 。 四十 年 没 见 ， 两 位 老人 的 感情 还是 那么 深厚 。 马克 小声 问 ： “ 周 爷爷 ， 您 的 诗 能 写 进 我 的 论文 吗 ？ ”",
+      "e": "Everyone laughed. After forty years apart, the two old friends' bond was as deep as ever. Mark asked quietly, \"Grandpa Zhou, may I put your poems in my thesis?\""
+     },
+     {
+      "s": "“ 可以 ， 不过 现实 没有 诗 里 那么 美 ， ” 周明 说 ， “ 我们 浪费 了 最 宝贵 的 时间 。 ”",
+      "e": "\"You may, but reality isn't as beautiful as in the poems,\" said Zhou Ming. \"We wasted the most precious thing: time.\""
+     },
+     {
+      "s": "姥姥 给 他 倒 了 一 杯 热茶 ： “ 那 就 别 再 浪费 了 。 茶馆 要 一 代 一 代 传 下去 ， 你 也 得 帮忙 。 ”",
+      "e": "Grandma poured him a cup of hot tea. \"Then let's not waste any more. The teahouse has to be passed on from generation to generation, and you have to help too.\""
+     }
+    ],
+    "qs": [
+     {
+      "q": "周明为什么一直没来？",
+      "o": [
+       "他不敢来",
+       "他找不到地址",
+       "他买不到票"
+      ],
+      "a": 0
+     },
+     {
+      "q": "周明送给姥姥什么？",
+      "o": [
+       "一套茶杯",
+       "一幅国画",
+       "一首自己写的诗"
+      ],
+      "a": 2
+     },
+     {
+      "q": "姥姥觉得周明的诗怎么样？",
+      "o": [
+       "是伟大的经典",
+       "写得不太好",
+       "和从前一样好"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  }
+ ]
+}

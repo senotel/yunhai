@@ -1,0 +1,2339 @@
+{
+ "theme": 13,
+ "units": [
+  {
+   "en": "Land and living things",
+   "zh": "大地与生命",
+   "lessons": [
+    {
+     "en": "Reading the map",
+     "zh": "看地图",
+     "words": [
+      {
+       "k": "地理",
+       "g": "geography",
+       "s": "她 从小 就 喜欢 地理 ， 能 在 地图 上 找到 每 个 国家 。",
+       "e": "She has loved geography since childhood and can find every country on a map.",
+       "x": [
+        "京剧",
+        "篮球"
+       ]
+      },
+      {
+       "k": "山区",
+       "g": "mountain area",
+       "s": "山区 的 路 又 窄 又 弯 ， 开车 一定 要 小心 。",
+       "e": "Roads in mountain areas are narrow and winding, so drive carefully.",
+       "x": [
+        "海洋",
+        "客厅"
+       ]
+      },
+      {
+       "k": "河流",
+       "g": "river",
+       "s": "长江 是 中国 最 长 的 河流 。",
+       "e": "The Yangtze is the longest river in China.",
+       "x": [
+        "公路",
+        "沙漠"
+       ]
+      },
+      {
+       "k": "湖",
+       "g": "lake",
+       "s": "我们 沿着 湖 走 了 一 圈 ， 看见 水 里 有 很多 小鱼 。",
+       "e": "We walked all the way around the lake and saw lots of little fish in the water.",
+       "x": [
+        "楼",
+        "商场"
+       ]
+      },
+      {
+       "k": "陆地",
+       "g": "land (as opposed to sea)",
+       "s": "船 在 海上 走 了 十 天 ， 我们 终于 看见 了 陆地 。",
+       "e": "After ten days at sea, we finally saw land.",
+       "x": [
+        "海洋",
+        "地铁"
+       ]
+      },
+      {
+       "k": "沙漠",
+       "g": "desert",
+       "s": "沙漠 里 很 少 下雨 ， 到处 都 是 沙子 。",
+       "e": "It rarely rains in the desert, and there is sand everywhere.",
+       "x": [
+        "海洋",
+        "森林"
+       ]
+      },
+      {
+       "k": "面积",
+       "g": "area (size of a surface)",
+       "s": "这 套 房子 的 面积 不 大 ， 只有 五十 平方米 。",
+       "e": "This flat isn't large; its area is only fifty square metres.",
+       "x": [
+        "体重",
+        "温度"
+       ]
+      },
+      {
+       "k": "宽度",
+       "g": "width",
+       "s": "这 条 路 的 宽度 只有 三 米 ， 大车 开 不 过去 。",
+       "e": "This road is only three metres wide, so large vehicles can't get through.",
+       "x": [
+        "温度",
+        "年龄"
+       ]
+      },
+      {
+       "k": "高度",
+       "g": "height, altitude",
+       "s": "飞机 已经 上升 到 了 一万 米 的 高度 。",
+       "e": "The plane has already climbed to an altitude of ten thousand metres.",
+       "x": [
+        "年龄",
+        "温度"
+       ]
+      },
+      {
+       "k": "深度",
+       "g": "depth",
+       "s": "湖水 最 深 的 地方 ， 深度 超过 了 一百 米 。",
+       "e": "At its deepest point, the lake is more than a hundred metres deep.",
+       "x": [
+        "温度",
+        "体重"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "以……为主",
+      "n": "\"Mainly ..., with ... as the main part.\" It names the largest or most important part of something. 为 is read wéi here, and the noun goes between 以 and 为主.",
+      "ex": [
+       {
+        "s": "这个 省 以 山区 为主 ， 平地 很 少 。",
+        "e": "This province is mostly mountainous, with little flat land."
+       },
+       {
+        "s": "南方人 的 早饭 不 都 以 米饭 为主 。",
+        "e": "Breakfast in the south isn't always mainly rice."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "马克",
+       "s": "你 在 看 什么 ？ 地理 书 吗 ？",
+       "e": "What are you reading? A geography book?"
+      },
+      {
+       "w": "林晓雨",
+       "s": "我 在 看 云南 的 地图 ， 下周 要 去 茶山 。",
+       "e": "I'm looking at a map of Yunnan. I'm going to the tea mountain next week."
+      },
+      {
+       "w": "马克",
+       "s": "云南 的 面积 很 大 吧 ？",
+       "e": "Yunnan covers a large area, doesn't it?"
+      },
+      {
+       "w": "林晓雨",
+       "s": "对 ， 而且 大部分 是 山区 ， 河流 也 很 多 。",
+       "e": "Yes, and most of it is mountainous, with lots of rivers too."
+      },
+      {
+       "w": "马克",
+       "s": "这 块 蓝色 的 是 湖 吗 ？",
+       "e": "Is this blue patch a lake?"
+      },
+      {
+       "w": "林晓雨",
+       "s": "是 ， 听说 深度 超过 一百 米 。",
+       "e": "Yes. I hear it's over a hundred metres deep."
+      },
+      {
+       "w": "马克",
+       "s": "茶山 的 高度 呢 ？ 你 会 不 会 头痛 ？",
+       "e": "And how high is the tea mountain? Will you get a headache?"
+      },
+      {
+       "w": "林晓雨",
+       "s": "不 会 ， 那里 不 到 两千 米 。",
+       "e": "No, it's under two thousand metres."
+      }
+     ],
+     "qs": [
+      {
+       "q": "林晓雨为什么看地图？",
+       "o": [
+        "她要去茶山",
+        "她要写地理书",
+        "她要去湖边游泳"
+       ],
+       "a": 0
+      },
+      {
+       "q": "关于茶山，下面哪个是对的？",
+       "o": [
+        "在湖的旁边",
+        "高度不到两千米",
+        "面积比云南大"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "en": "At the zoo",
+     "zh": "在动物园",
+     "words": [
+      {
+       "k": "大象",
+       "g": "elephant",
+       "s": "大象 用 长长 的 鼻子 喝水 ， 孩子 们 都 看 呆 了 。",
+       "e": "The elephant used its long trunk to drink, and the children stared in amazement.",
+       "x": [
+        "兔子",
+        "蝴蝶"
+       ]
+      },
+      {
+       "k": "猴子",
+       "g": "monkey",
+       "s": "猴子 从 一 棵 树 跳 到 另 一 棵 树 上 ， 手 里 还 拿 着 香蕉 。",
+       "e": "The monkey jumped from one tree to another, still holding a banana.",
+       "x": [
+        "鸭子",
+        "大象"
+       ]
+      },
+      {
+       "k": "蛇",
+       "g": "snake",
+       "s": "蛇 没有 脚 ， 却 能 在 草地 上 爬 得 很 快 。",
+       "e": "Snakes have no feet, yet they can move quickly across grass.",
+       "x": [
+        "羊",
+        "马"
+       ]
+      },
+      {
+       "k": "兔子",
+       "g": "rabbit",
+       "s": "那 只 白 兔子 竖起 长长 的 耳朵 ， 听见 声音 就 跑 了 。",
+       "e": "The white rabbit pricked up its long ears and ran off when it heard a noise.",
+       "x": [
+        "鸭子",
+        "蛇"
+       ]
+      },
+      {
+       "k": "鸭子",
+       "g": "duck",
+       "s": "几 只 鸭子 在 河 里 游来游去 ， 翅膀 上 都 是 水 。",
+       "e": "A few ducks were swimming around in the river, their wings covered in water.",
+       "x": [
+        "兔子",
+        "猴子"
+       ]
+      },
+      {
+       "k": "猪",
+       "g": "pig",
+       "s": "农民 养 了 十 头 猪 ， 打算 过年 的 时候 卖掉 。",
+       "e": "The farmer raised ten pigs and plans to sell them at New Year.",
+       "x": [
+        "鸡",
+        "鱼"
+       ]
+      },
+      {
+       "k": "尾巴",
+       "g": "tail",
+       "s": "小狗 一 看见 主人 回来 ， 就 高兴 地 摇 尾巴 。",
+       "e": "As soon as the puppy sees its owner come home, it happily wags its tail.",
+       "x": [
+        "翅膀",
+        "眼睛"
+       ]
+      },
+      {
+       "k": "翅膀",
+       "g": "wing",
+       "s": "这 只 小鸟 的 翅膀 受伤 了 ， 暂时 飞 不 起来 。",
+       "e": "This little bird has hurt its wing and can't fly for now.",
+       "x": [
+        "头发",
+        "声音"
+       ]
+      },
+      {
+       "k": "种类",
+       "g": "kind, type, variety",
+       "s": "这 家 动物园 里 鸟 的 种类 很 多 ， 一共 有 两百 多 种 。",
+       "e": "This zoo has many kinds of birds, over two hundred in total.",
+       "x": [
+        "速度",
+        "门票"
+       ]
+      },
+      {
+       "k": "靠近",
+       "g": "to get close to",
+       "s": "水 很 热 ， 别 让 孩子 靠近 锅 。",
+       "e": "The water is very hot; don't let the child go near the pot.",
+       "x": [
+        "参加",
+        "尊重"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "一旦……就……",
+      "n": "\"Once / as soon as ... happens, then ...\" It is used for a possible event with an important, often serious result. It is stronger than 如果, so it sounds odd for small everyday matters.",
+      "ex": [
+       {
+        "s": "你 一旦 靠近 ， 小鸟 就 会 飞走 。",
+        "e": "Once you get close, the little bird will fly away."
+       },
+       {
+        "s": "蛇 一旦 感到 危险 ， 就 可能 咬 人 。",
+        "e": "Once a snake senses danger, it may bite."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "妈妈",
+       "s": "慢点儿 走 ， 别 靠近 那边 的 蛇 ！",
+       "e": "Slow down, and don't go near the snakes over there!"
+      },
+      {
+       "w": "儿子",
+       "s": "它 在 玻璃 后面 呢 。 妈妈 ， 大象 在 哪儿 ？",
+       "e": "It's behind glass. Mum, where are the elephants?"
+      },
+      {
+       "w": "妈妈",
+       "s": "先 看 猴子 吧 ， 它们 就 在 前面 。",
+       "e": "Let's see the monkeys first. They're just ahead."
+      },
+      {
+       "w": "儿子",
+       "s": "你 看 ， 那 只 小 猴子 拉 着 妈妈 的 尾巴 ！",
+       "e": "Look, that baby monkey is holding on to its mum's tail!"
+      },
+      {
+       "w": "妈妈",
+       "s": "真 可爱 。 你 最 喜欢 哪 种 动物 ？",
+       "e": "How cute. Which animal do you like best?"
+      },
+      {
+       "w": "儿子",
+       "s": "兔子 。 我们 能 养 一 只 吗 ？",
+       "e": "Rabbits. Can we get one?"
+      },
+      {
+       "w": "妈妈",
+       "s": "咱们 家 太 小 ， 等 搬家 以后 再说 吧 。",
+       "e": "Our home is too small. Let's talk about it after we move."
+      }
+     ],
+     "qs": [
+      {
+       "q": "他们先看什么动物？",
+       "o": [
+        "大象",
+        "兔子",
+        "猴子"
+       ],
+       "a": 2
+      },
+      {
+       "q": "妈妈为什么现在不想养兔子？",
+       "o": [
+        "兔子会咬人",
+        "家里太小",
+        "孩子不喜欢"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "en": "A walk in the garden",
+     "zh": "花园里的发现",
+     "words": [
+      {
+       "k": "昆虫",
+       "g": "insect",
+       "s": "昆虫 有 六 条 腿 ， 蜜蜂 就 是 其中 的 一 种 。",
+       "e": "Insects have six legs, and bees are one example.",
+       "x": [
+        "大象",
+        "植物"
+       ]
+      },
+      {
+       "k": "虫子",
+       "g": "bug, worm",
+       "s": "这个 苹果 被 虫子 咬 了 一 个 小 洞 。",
+       "e": "A bug has eaten a little hole in this apple.",
+       "x": [
+        "老虎",
+        "筷子"
+       ]
+      },
+      {
+       "k": "蝴蝶",
+       "g": "butterfly",
+       "s": "一 只 漂亮 的 蝴蝶 停 在 花 上 ， 翅膀 轻轻 地 动 着 。",
+       "e": "A beautiful butterfly rested on the flower, its wings moving gently.",
+       "x": [
+        "大象",
+        "兔子"
+       ]
+      },
+      {
+       "k": "玫瑰",
+       "g": "rose",
+       "s": "情人节 那 天 ， 他 送 给 女朋友 十一 朵 红 玫瑰 。",
+       "e": "On Valentine's Day he gave his girlfriend eleven red roses.",
+       "x": [
+        "竹子",
+        "西瓜"
+       ]
+      },
+      {
+       "k": "竹子",
+       "g": "bamboo",
+       "s": "大熊猫 最 爱 吃 竹子 ， 一 天 要 吃 十几 公斤 。",
+       "e": "Giant pandas love bamboo and eat over ten kilos of it a day.",
+       "x": [
+        "玫瑰",
+        "羊肉"
+       ]
+      },
+      {
+       "k": "树木",
+       "g": "trees (collective)",
+       "s": "春天 一 到 ， 路边 的 树木 就 长出 了 新 叶子 。",
+       "e": "As soon as spring came, the roadside trees put out new leaves.",
+       "x": [
+        "石头",
+        "动物"
+       ]
+      },
+      {
+       "k": "颗",
+       "g": "measure word for small round things (stars, teeth, beans, sweets)",
+       "s": "你 看 ， 月亮 旁边 那 颗 星星 真 亮 ！",
+       "e": "Look how bright that star next to the moon is!",
+       "x": [
+        "条",
+        "张"
+       ]
+      },
+      {
+       "k": "爱护",
+       "g": "to take good care of, to cherish",
+       "s": "请 爱护 公园 里 的 花草 ， 不 要 随便 摘 。",
+       "e": "Please take care of the plants in the park and don't pick them.",
+       "x": [
+        "宣布",
+        "邀请"
+       ]
+      },
+      {
+       "k": "大多",
+       "g": "mostly, for the most part",
+       "s": "来 这里 跑步 的 大多 是 附近 的 老人 。",
+       "e": "The people who come here to run are mostly older folk from nearby.",
+       "x": [
+        "从来",
+        "互相"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "大多 / 大多数",
+      "n": "大多 is an adverb and goes before a verb: 他们大多是学生. 大多数 means \"the majority\" and can go before a noun: 大多数学生. Don't put 大多 directly in front of a noun to mean \"most ...\".",
+      "ex": [
+       {
+        "s": "这些 花 大多 是 春天 开 的 。",
+        "e": "Most of these flowers bloom in spring."
+       },
+       {
+        "s": "大多数 孩子 都 喜欢 蝴蝶 。",
+        "e": "Most children like butterflies."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "孙女",
+       "s": "爷爷 ， 快 看 ， 蝴蝶 ！",
+       "e": "Grandpa, look, a butterfly!"
+      },
+      {
+       "w": "爷爷",
+       "s": "小声 点儿 ， 它 停 在 玫瑰 上 了 。",
+       "e": "Quiet now, it has landed on the rose."
+      },
+      {
+       "w": "孙女",
+       "s": "蝴蝶 也 是 昆虫 吗 ？",
+       "e": "Are butterflies insects too?"
+      },
+      {
+       "w": "爷爷",
+       "s": "是 啊 。 你 数数 ， 它 有 六 条 腿 。",
+       "e": "Yes. Count and you'll see it has six legs."
+      },
+      {
+       "w": "孙女",
+       "s": "叶子 上 的 小 虫子 ， 我 可以 拿走 吗 ？",
+       "e": "Can I take the little bug on the leaf?"
+      },
+      {
+       "w": "爷爷",
+       "s": "别 动 它 ， 它 长大 后 可能 也 会 变成 蝴蝶 。",
+       "e": "Leave it alone. It may turn into a butterfly too when it grows up."
+      },
+      {
+       "w": "孙女",
+       "s": "那 我 要 好好 爱护 它 ！",
+       "e": "Then I'm going to take good care of it!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "蝴蝶停在哪儿？",
+       "o": [
+        "竹子上",
+        "玫瑰上",
+        "爷爷手上"
+       ],
+       "a": 1
+      },
+      {
+       "q": "爷爷为什么不让孙女动虫子？",
+       "o": [
+        "它可能会变成蝴蝶",
+        "它会咬人",
+        "它已经死了"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "On the farm",
+     "zh": "种地的学问",
+     "words": [
+      {
+       "k": "种植",
+       "g": "to plant, to grow (crops)",
+       "s": "这里 的 农民 主要 种植 茶树 和 水果 。",
+       "e": "Farmers here mainly grow tea trees and fruit.",
+       "x": [
+        "打扫",
+        "宣传"
+       ]
+      },
+      {
+       "k": "种子",
+       "g": "seed",
+       "s": "她 把 花 的 种子 放进 土 里 ， 每天 都 去 看看 。",
+       "e": "She put the flower seeds in the soil and checks on them every day.",
+       "x": [
+        "翅膀",
+        "声音"
+       ]
+      },
+      {
+       "k": "土地",
+       "g": "land, soil",
+       "s": "这里 的 土地 很 好 ， 种 什么 都 长 得 不错 。",
+       "e": "The land here is good; whatever you plant grows well.",
+       "x": [
+        "天空",
+        "沙漠"
+       ]
+      },
+      {
+       "k": "产量",
+       "g": "output, yield",
+       "s": "今年 天气 好 ， 苹果 的 产量 比 去年 增加 了 一 倍 。",
+       "e": "The weather was good this year, and the apple yield doubled compared with last year.",
+       "x": [
+        "人口",
+        "脾气"
+       ]
+      },
+      {
+       "k": "粮食",
+       "g": "grain, staple food",
+       "s": "大米 和 小麦 都 是 重要 的 粮食 ， 不 能 浪费 。",
+       "e": "Rice and wheat are both important staple foods and shouldn't be wasted.",
+       "x": [
+        "水果",
+        "饮料"
+       ]
+      },
+      {
+       "k": "生长",
+       "g": "to grow (of living things)",
+       "s": "这 种 植物 喜欢 阳光 ， 在 南方 生长 得 很 快 。",
+       "e": "This plant loves sunlight and grows quickly in the south.",
+       "x": [
+        "上班",
+        "出发"
+       ]
+      },
+      {
+       "k": "人工",
+       "g": "man-made, artificial; by hand",
+       "s": "这个 湖 不 是 自然 的 ， 是 人工 挖 的 。",
+       "e": "This lake isn't natural; it was dug by people.",
+       "x": [
+        "亲切",
+        "新鲜"
+       ]
+      },
+      {
+       "k": "水分",
+       "g": "water content, moisture",
+       "s": "天气 太 干 ， 皮肤 容易 缺少 水分 。",
+       "e": "When the weather is too dry, skin easily lacks moisture.",
+       "x": [
+        "知识",
+        "朋友"
+       ]
+      },
+      {
+       "k": "雨水",
+       "g": "rainwater",
+       "s": "他 用 大桶 收集 雨水 ， 然后 拿来 浇 花 。",
+       "e": "He collects rainwater in a big barrel and then uses it to water the flowers.",
+       "x": [
+        "阳光",
+        "石头"
+       ]
+      },
+      {
+       "k": "吸收",
+       "g": "to absorb",
+       "s": "植物 通过 根 从 土 里 吸收 水分 。",
+       "e": "Plants absorb water from the soil through their roots.",
+       "x": [
+        "拒绝",
+        "介绍"
+       ]
+      },
+      {
+       "k": "人力",
+       "g": "manpower, human labour",
+       "s": "用 机器 采茶 ， 可以 节约 不少 人力 。",
+       "e": "Picking tea by machine can save a lot of labour.",
+       "x": [
+        "兴趣",
+        "距离"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "随着……",
+      "n": "\"As ... / along with ...\" It goes at the start of a sentence, before a noun phrase about change (often with 的): 随着天气的变化. The main clause then says what changes with it.",
+      "ex": [
+       {
+        "s": "随着 技术 的 发展 ， 粮食 的 产量 越来越 高 。",
+        "e": "As technology develops, grain yields keep getting higher."
+       },
+       {
+        "s": "随着 气温 的 升高 ， 种子 开始 生长 了 。",
+        "e": "As the temperature rose, the seeds began to grow."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "记者",
+       "s": "大叔 ， 您 种植 茶树 多少 年 了 ？",
+       "e": "Sir, how many years have you been growing tea?"
+      },
+      {
+       "w": "农民",
+       "s": "三十 年 了 。 我 离 不 开 这 片 土地 。",
+       "e": "Thirty years. I can't leave this land."
+      },
+      {
+       "w": "记者",
+       "s": "今年 的 产量 怎么样 ？",
+       "e": "How is the yield this year?"
+      },
+      {
+       "w": "农民",
+       "s": "不错 ， 春天 雨水 多 ， 茶叶 生长 得 快 。",
+       "e": "Good. We had plenty of rain in spring, so the tea grew fast."
+      },
+      {
+       "w": "记者",
+       "s": "为什么 不 用 机器 采茶 呢 ？",
+       "e": "Why don't you use machines to pick the tea?"
+      },
+      {
+       "w": "农民",
+       "s": "机器 节约 人力 ， 可 容易 弄坏 叶子 。",
+       "e": "Machines save labour, but they easily damage the leaves."
+      },
+      {
+       "w": "记者",
+       "s": "所以 您 还是 坚持 人工 采茶 。",
+       "e": "So you still insist on picking by hand."
+      },
+      {
+       "w": "农民",
+       "s": "对 ， 慢 一点儿 ， 质量 好 。",
+       "e": "Right. It's slower, but the quality is good."
+      }
+     ],
+     "qs": [
+      {
+       "q": "今年茶叶为什么长得快？",
+       "o": [
+        "用了机器",
+        "换了土地",
+        "春天雨水多"
+       ],
+       "a": 2
+      },
+      {
+       "q": "农民为什么不用机器采茶？",
+       "o": [
+        "机器太贵",
+        "机器容易弄坏叶子",
+        "机器太慢"
+       ],
+       "a": 1
+      }
+     ]
+    }
+   ],
+   "story": {
+    "en": "The light at the top of the mountain",
+    "zh": "山顶的灯",
+    "p": [
+     {
+      "s": "四月 ， 周岚 打来 电话 ： “ 春茶 可以 采 了 ， 你 来 看看 吧 。 ” 第二 天 ， 林晓雨 就 坐 飞机 去 了 云南 。",
+      "e": "In April, Zhou Lan phoned: \"The spring tea is ready to pick. Come and see it.\" The next day Lin Xiaoyu flew to Yunnan."
+     },
+     {
+      "s": "汽车 进入 山区 以后 ， 路 越来越 窄 。 窗外 是 一 条 河流 ， 两边 长 满 了 竹子 。",
+      "e": "Once the car entered the mountains, the road grew narrower and narrower. Outside the window was a river, with bamboo growing thick on both sides."
+     },
+     {
+      "s": "“ 这里 的 高度 已经 超过 一千五百 米 了 。 ” 周岚 一边 开车 一边 说 。",
+      "e": "\"We're already over fifteen hundred metres up,\" Zhou Lan said as she drove."
+     },
+     {
+      "s": "她们 停车 休息 时 ， 一 只 猴子 悄悄 靠近 ， 拿走 了 林晓雨 的 面包 。 两 个 人 都 笑 了 。",
+      "e": "When they stopped for a rest, a monkey crept up and took Lin Xiaoyu's bread. They both laughed."
+     },
+     {
+      "s": "茶山 上 ， 蝴蝶 在 茶树 中间 飞来飞去 。 周岚 说 ： “ 我们 不 用 农药 ， 虫子 多 ， 产量 也 不 高 。 ”",
+      "e": "On the tea mountain, butterflies flew among the tea trees. Zhou Lan said, \"We don't use pesticides, so there are lots of bugs and the yield isn't high.\""
+     },
+     {
+      "s": "“ 那 为什么 还 这样 种植 ？ ” “ 我 父亲 常 说 ， 你 爱护 土地 ， 土地 才 会 照顾 你 。 ”",
+      "e": "\"Then why grow it this way?\" \"My father always says that only if you care for the land will the land look after you.\""
+     },
+     {
+      "s": "听到 “ 父亲 ” 两 个 字 ， 林晓雨 停 了 下来 ： “ 周爷爷 也 在 这儿 吗 ？ ”",
+      "e": "Hearing the word \"father\", Lin Xiaoyu stopped. \"Is Grandpa Zhou here too?\""
+     },
+     {
+      "s": "周岚 指 着 山顶 ： “ 他 一 个 人 住 在 上面 。 我 又 问 过 他 ， 他 还是 不 想 见面 。 ”",
+      "e": "Zhou Lan pointed to the mountaintop. \"He lives up there alone. I asked him again, but he still doesn't want to meet.\""
+     },
+     {
+      "s": "天黑 了 ， 山顶 的 树木 中间 亮 着 一 盏 小灯 。 林晓雨 看 了 很久 ： “ 明天 ， 我 想 自己 上去 。 ”",
+      "e": "Night fell, and a small lamp shone among the trees on the mountaintop. Lin Xiaoyu looked at it for a long time. \"Tomorrow I want to go up by myself.\""
+     }
+    ],
+    "qs": [
+     {
+      "q": "猴子拿走了什么？",
+      "o": [
+       "林晓雨的面包",
+       "周岚的茶叶",
+       "林晓雨的手机"
+      ],
+      "a": 0
+     },
+     {
+      "q": "茶山的产量为什么不高？",
+      "o": [
+       "雨水太少",
+       "他们不用农药",
+       "种茶的人太少"
+      ],
+      "a": 1
+     },
+     {
+      "q": "林晓雨明天打算做什么？",
+      "o": [
+       "坐飞机回北京",
+       "跟周岚一起采茶",
+       "自己去山顶"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  },
+  {
+   "en": "Storm and water",
+   "zh": "风雨之中",
+   "lessons": [
+    {
+     "en": "The forecast",
+     "zh": "天气预报",
+     "words": [
+      {
+       "k": "预报",
+       "g": "to forecast; forecast",
+       "s": "天气 预报 说 明天 有 大风 ， 我们 别 去 爬山 了 。",
+       "e": "The weather forecast says it'll be very windy tomorrow, so let's not go hiking.",
+       "x": [
+        "教育",
+        "比赛"
+       ]
+      },
+      {
+       "k": "降水",
+       "g": "(of rain, snow) to fall; precipitation",
+       "s": "未来 三 天 ， 南方 大部分 地区 都 会 降水 ， 出门 请 带 伞 。",
+       "e": "Rain is expected in most of the south over the next three days, so take an umbrella when you go out.",
+       "x": [
+        "开花",
+        "着火"
+       ]
+      },
+      {
+       "k": "暴雨",
+       "g": "rainstorm, torrential rain",
+       "s": "昨晚 的 一 场 暴雨 让 很多 街道 都 进 了 水 。",
+       "e": "Last night's rainstorm flooded many streets.",
+       "x": [
+        "比赛",
+        "电影"
+       ]
+      },
+      {
+       "k": "雾",
+       "g": "fog, mist",
+       "s": "早上 雾 很 大 ， 连 对面 的 楼 都 看 不 清楚 。",
+       "e": "The fog was so thick this morning that you couldn't even see the building opposite clearly.",
+       "x": [
+        "花",
+        "钱"
+       ]
+      },
+      {
+       "k": "升温",
+       "g": "(of temperature) to rise, to warm up",
+       "s": "从 周五 开始 ， 天气 会 很 快 升温 ， 可以 不 穿 大衣 了 。",
+       "e": "From Friday it will warm up quickly, and you won't need a heavy coat.",
+       "x": [
+        "下雪",
+        "着火"
+       ]
+      },
+      {
+       "k": "温暖",
+       "g": "warm",
+       "s": "三月 的 阳光 照 在 身上 ， 让 人 觉得 很 温暖 。",
+       "e": "The March sunshine on your body feels lovely and warm.",
+       "x": [
+        "寒冷",
+        "难过"
+       ]
+      },
+      {
+       "k": "平均",
+       "g": "average; on average",
+       "s": "我们 班 学生 的 平均 年龄 是 二十 岁 。",
+       "e": "The average age of the students in our class is twenty.",
+       "x": [
+        "温暖",
+        "热情"
+       ]
+      },
+      {
+       "k": "上升",
+       "g": "to rise, to go up",
+       "s": "太阳 出来 以后 ， 气温 慢慢 上升 到 了 三十 度 。",
+       "e": "After the sun came out, the temperature slowly rose to thirty degrees.",
+       "x": [
+        "消失",
+        "出发"
+       ]
+      },
+      {
+       "k": "天空",
+       "g": "sky",
+       "s": "雨 停 了 ， 天空 中 出现 了 美丽 的 彩虹 。",
+       "e": "The rain stopped and a beautiful rainbow appeared in the sky.",
+       "x": [
+        "地下",
+        "教室"
+       ]
+      },
+      {
+       "k": "接近",
+       "g": "to be close to, to approach",
+       "s": "已经 接近 半夜 十二 点 了 ， 他 还 在 加班 。",
+       "e": "It's nearly midnight and he's still working overtime.",
+       "x": [
+        "远离",
+        "参加"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "接近 / 靠近",
+      "n": "接近 can be used for numbers, levels and time as well as places: 接近三十度. 靠近 is mostly about physical distance: 靠近窗户. For numbers and levels, use 接近, not 靠近.",
+      "ex": [
+       {
+        "s": "今年 夏天 的 平均 气温 接近 三十 度 。",
+        "e": "This summer's average temperature was close to thirty degrees."
+       },
+       {
+        "s": "他 的 汉语 水平 已经 接近 中国人 了 。",
+        "e": "His Chinese is already close to native level."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "小刘",
+       "s": "你 看 天气 预报 了 吗 ？ 今天 有 暴雨 。",
+       "e": "Did you see the forecast? There's a rainstorm today."
+      },
+      {
+       "w": "同事",
+       "s": "不 会 吧 ？ 现在 天空 这么 蓝 ！",
+       "e": "Really? The sky is so blue right now!"
+      },
+      {
+       "w": "小刘",
+       "s": "早上 雾 那么 大 ， 现在 也 晴 了 。 天气 变 得 快 。",
+       "e": "It was so foggy this morning and now it's clear. The weather changes fast."
+      },
+      {
+       "w": "同事",
+       "s": "这 几 天 一直 升温 ， 今天 接近 三十五 度 了 。",
+       "e": "It's been warming up for days, and today it's close to thirty-five."
+      },
+      {
+       "w": "小刘",
+       "s": "所以 晚上 才 会 下 大雨 。 你 带 伞 了 吗 ？",
+       "e": "That's why there'll be heavy rain tonight. Did you bring an umbrella?"
+      },
+      {
+       "w": "同事",
+       "s": "没有 。 你 有 两 把 吗 ？",
+       "e": "No. Do you have two?"
+      },
+      {
+       "w": "小刘",
+       "s": "只有 一 把 ， 下班 一起 走 吧 。",
+       "e": "Just one. Let's leave together after work."
+      }
+     ],
+     "qs": [
+      {
+       "q": "早上的天气怎么样？",
+       "o": [
+        "下暴雨",
+        "雾很大",
+        "刮大风"
+       ],
+       "a": 1
+      },
+      {
+       "q": "他们打算怎么办？",
+       "o": [
+        "在公司等雨停",
+        "去买一把伞",
+        "下班一起走"
+       ],
+       "a": 2
+      }
+     ]
+    },
+    {
+     "en": "When the ground shakes",
+     "zh": "地震来了",
+     "words": [
+      {
+       "k": "地震",
+       "g": "(for there) to be an earthquake",
+       "s": "昨天 夜里 那里 地震 了 ， 还好 没有 人 受伤 。",
+       "e": "There was an earthquake there last night, but luckily nobody was hurt.",
+       "x": [
+        "毕业",
+        "结婚"
+       ]
+      },
+      {
+       "k": "地面",
+       "g": "ground, floor surface",
+       "s": "刚 下 过 雨 ， 地面 很 湿 ， 走路 要 小心 。",
+       "e": "It has just rained and the ground is wet, so watch your step.",
+       "x": [
+        "天空",
+        "衣服"
+       ]
+      },
+      {
+       "k": "地下",
+       "g": "underground",
+       "s": "这 家 商场 的 停车场 在 地下 二 层 。",
+       "e": "This mall's car park is on basement level two.",
+       "x": [
+        "空中",
+        "户外"
+       ]
+      },
+      {
+       "k": "导致",
+       "g": "to lead to, to cause (a bad result)",
+       "s": "长时间 睡 得 太 少 ， 会 导致 记忆力 变 差 。",
+       "e": "Sleeping too little over a long period makes your memory worse.",
+       "x": [
+        "防止",
+        "欣赏"
+       ]
+      },
+      {
+       "k": "造成",
+       "g": "to cause, to bring about (harm)",
+       "s": "这 场 大火 给 工厂 造成 了 很 大 的 损失 。",
+       "e": "The fire caused heavy losses to the factory.",
+       "x": [
+        "参加",
+        "取得"
+       ]
+      },
+      {
+       "k": "防止",
+       "g": "to prevent, to guard against",
+       "s": "请 把 门 关好 ， 防止 小狗 跑 出去 。",
+       "e": "Please close the door properly to stop the dog from running out.",
+       "x": [
+        "鼓励",
+        "庆祝"
+       ]
+      },
+      {
+       "k": "避免",
+       "g": "to avoid",
+       "s": "为了 避免 堵车 ， 我们 早上 六 点 就 出发 了 。",
+       "e": "To avoid traffic jams, we set off at six in the morning.",
+       "x": [
+        "参加",
+        "享受"
+       ]
+      },
+      {
+       "k": "恢复",
+       "g": "to recover, to restore",
+       "s": "出院 以后 ， 爷爷 的 身体 恢复 得 很 快 。",
+       "e": "After leaving hospital, Grandpa recovered quickly.",
+       "x": [
+        "出发",
+        "预报"
+       ]
+      },
+      {
+       "k": "迅速",
+       "g": "rapid, swift",
+       "s": "发现 着火 以后 ， 大家 迅速 离开 了 大楼 。",
+       "e": "After discovering the fire, everyone quickly left the building.",
+       "x": [
+        "平均",
+        "亲切"
+       ]
+      },
+      {
+       "k": "响声",
+       "g": "sound, noise",
+       "s": "半夜 ， 厨房 里 传来 很 大 的 响声 ， 把 我 吵醒 了 。",
+       "e": "In the middle of the night a loud noise from the kitchen woke me up.",
+       "x": [
+        "味道",
+        "光线"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "导致 / 造成",
+      "n": "Both introduce bad results. 导致 is followed by the result itself, often a whole clause: 导致他迟到. 造成 is usually followed by a noun such as 损失, 影响 or 危害, and allows 给……造成…….",
+      "ex": [
+       {
+        "s": "大雪 导致 很多 航班 不 能 起飞 。",
+        "e": "Heavy snow left many flights unable to take off."
+       },
+       {
+        "s": "地震 给 当地人 的 生活 造成 了 很 大 影响 。",
+        "e": "The earthquake greatly affected the lives of local people."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "老师",
+       "s": "同学 们 ， 地震 的 时候 应该 怎么 办 ？",
+       "e": "Class, what should you do in an earthquake?"
+      },
+      {
+       "w": "学生甲",
+       "s": "迅速 坐 电梯 下楼 ！",
+       "e": "Quickly take the lift down!"
+      },
+      {
+       "w": "老师",
+       "s": "不 对 ！ 电梯 可能 突然 停 下来 。",
+       "e": "Wrong! The lift might suddenly stop."
+      },
+      {
+       "w": "学生乙",
+       "s": "先 躲 在 桌子 底下 ， 保护 好 头 。",
+       "e": "First get under a desk and protect your head."
+      },
+      {
+       "w": "老师",
+       "s": "很 好 。 这样 可以 避免 受伤 。",
+       "e": "Very good. That way you can avoid getting hurt."
+      },
+      {
+       "w": "学生甲",
+       "s": "地面 不 动 了 ， 我们 再 出去 ， 对 吗 ？",
+       "e": "And once the ground stops moving, we go outside, right?"
+      },
+      {
+       "w": "老师",
+       "s": "对 。 走 楼梯 ， 别 跑 ， 防止 摔倒 。",
+       "e": "Right. Take the stairs and don't run, so that you don't fall."
+      }
+     ],
+     "qs": [
+      {
+       "q": "地震时为什么不能坐电梯？",
+       "o": [
+        "电梯可能会停",
+        "电梯太慢",
+        "电梯里人太多"
+       ],
+       "a": 0
+      },
+      {
+       "q": "地面不动以后，学生应该怎么做？",
+       "o": [
+        "坐电梯上楼",
+        "继续躲在桌子底下",
+        "走楼梯出去"
+       ],
+       "a": 2
+      }
+     ]
+    },
+    {
+     "en": "The cave",
+     "zh": "走进山洞",
+     "words": [
+      {
+       "k": "滑",
+       "g": "slippery; to slip, to slide",
+       "s": "下雪 以后 路 很 滑 ， 他 差点儿 摔倒 。",
+       "e": "The road was slippery after the snow and he nearly fell.",
+       "x": [
+        "甜",
+        "亮"
+       ]
+      },
+      {
+       "k": "滚",
+       "g": "to roll",
+       "s": "球 从 桌子 上 掉 下来 ， 滚 到 沙发 底下 去 了 。",
+       "e": "The ball fell off the table and rolled under the sofa.",
+       "x": [
+        "写",
+        "喊"
+       ]
+      },
+      {
+       "k": "石头",
+       "g": "stone, rock",
+       "s": "这 张 桌子 是 用 石头 做 的 ， 两 个 人 都 搬 不 动 。",
+       "e": "This table is made of stone; even two people can't move it.",
+       "x": [
+        "纸",
+        "空气"
+       ]
+      },
+      {
+       "k": "洞",
+       "g": "hole, cave",
+       "s": "袜子 破 了 一 个 洞 ， 该 换 新 的 了 。",
+       "e": "There's a hole in this sock; it's time for a new pair.",
+       "x": [
+        "书",
+        "灯"
+       ]
+      },
+      {
+       "k": "暗",
+       "g": "dark, dim",
+       "s": "房间 里 太 暗 了 ， 把 灯 打开 吧 。",
+       "e": "It's too dark in the room; turn the light on.",
+       "x": [
+        "亮",
+        "吵"
+       ]
+      },
+      {
+       "k": "光线",
+       "g": "light, rays of light",
+       "s": "这里 光线 不 好 ， 看书 对 眼睛 不 好 。",
+       "e": "The light here is poor, and reading in it is bad for your eyes.",
+       "x": [
+        "味道",
+        "交通"
+       ]
+      },
+      {
+       "k": "户外",
+       "g": "outdoors",
+       "s": "天气 这么 好 ， 别 总 在 家里 ， 去 户外 走走 吧 。",
+       "e": "The weather's so nice. Don't stay at home all the time; go for a walk outdoors.",
+       "x": [
+        "网上",
+        "厨房"
+       ]
+      },
+      {
+       "k": "空中",
+       "g": "in the air, in the sky",
+       "s": "小鸟 在 空中 飞来飞去 ， 自由 极 了 。",
+       "e": "The birds are flying about in the air, completely free.",
+       "x": [
+        "地下",
+        "水底"
+       ]
+      },
+      {
+       "k": "沉",
+       "g": "heavy; to sink",
+       "s": "箱子 里 装 满 了 书 ， 沉 得 我 拿 不 动 。",
+       "e": "The box is full of books and so heavy that I can't lift it.",
+       "x": [
+        "轻",
+        "香"
+       ]
+      },
+      {
+       "k": "缓慢",
+       "g": "slow",
+       "s": "雪 下 得 太 大 ， 汽车 只能 缓慢 地 往 前 开 。",
+       "e": "The snow was so heavy that cars could only move forward slowly.",
+       "x": [
+        "幸福",
+        "便宜"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "眼看（就）要……了",
+      "n": "\"Be just about to ..., any moment now.\" It describes something you can see coming very soon, and it often sounds urgent. Don't forget 了 at the end.",
+      "ex": [
+       {
+        "s": "天空 越来越 暗 ， 眼看 就要 下雨 了 。",
+        "e": "The sky is getting darker and darker; it's about to rain."
+       },
+       {
+        "s": "石头 眼看 要 滚 下来 了 ， 快 躲开 ！",
+        "e": "The rock is about to roll down. Get out of the way!"
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "小丽",
+       "s": "你 这个 包 真 沉 ！ 里面 有 什么 ？",
+       "e": "This bag of yours is so heavy! What's in it?"
+      },
+      {
+       "w": "大明",
+       "s": "石头 。 我 一路上 捡 了 好几 块 。",
+       "e": "Stones. I picked up several along the way."
+      },
+      {
+       "w": "小丽",
+       "s": "你 真 行 ！ 看 ， 前面 有 个 洞 。",
+       "e": "You're unbelievable! Look, there's a cave ahead."
+      },
+      {
+       "w": "大明",
+       "s": "里面 光线 太 暗 了 ， 我 打开 手电筒 。",
+       "e": "The light's too dim in there. I'll switch on the torch."
+      },
+      {
+       "w": "小丽",
+       "s": "小心 ， 地上 有 水 ， 很 滑 。",
+       "e": "Careful, there's water on the ground and it's slippery."
+      },
+      {
+       "w": "大明",
+       "s": "咱们 还是 别 进去 了 ， 太 危险 。",
+       "e": "Let's not go in after all. It's too dangerous."
+      },
+      {
+       "w": "小丽",
+       "s": "好 。 户外 运动 ， 安全 第一 。",
+       "e": "OK. With outdoor activities, safety comes first."
+      }
+     ],
+     "qs": [
+      {
+       "q": "大明的包里有什么？",
+       "o": [
+        "水和食物",
+        "石头",
+        "手机和书"
+       ],
+       "a": 1
+      },
+      {
+       "q": "他们最后为什么没进洞？",
+       "o": [
+        "觉得危险",
+        "已经太累了",
+        "洞太小"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "An afternoon on the water",
+     "zh": "湖上的下午",
+     "words": [
+      {
+       "k": "划",
+       "g": "to row, to paddle",
+       "s": "周末 我们 去 公园 划 船 ， 玩 得 很 开心 。",
+       "e": "At the weekend we went rowing in the park and had a great time.",
+       "x": [
+        "骑",
+        "弹"
+       ]
+      },
+      {
+       "k": "池",
+       "g": "pool, pond",
+       "s": "院子 里 有 一 个 小 池 ， 里面 养 着 几 条 红 鱼 。",
+       "e": "There's a small pond in the yard with a few red fish in it.",
+       "x": [
+        "树",
+        "窗"
+       ]
+      },
+      {
+       "k": "浅",
+       "g": "shallow",
+       "s": "这边 的 水 很 浅 ， 只 到 膝盖 ， 孩子 可以 玩 。",
+       "e": "The water here is shallow, only knee-deep, so children can play in it.",
+       "x": [
+        "深",
+        "贵"
+       ]
+      },
+      {
+       "k": "平",
+       "g": "flat, level",
+       "s": "这 条 路 又 宽 又 平 ， 骑车 很 舒服 。",
+       "e": "This road is wide and flat, comfortable for cycling.",
+       "x": [
+        "苦",
+        "饿"
+       ]
+      },
+      {
+       "k": "沙子",
+       "g": "sand",
+       "s": "从 海边 回来 以后 ， 我 的 鞋 里 全 是 沙子 。",
+       "e": "After I got back from the seaside, my shoes were full of sand.",
+       "x": [
+        "月亮",
+        "消息"
+       ]
+      },
+      {
+       "k": "力量",
+       "g": "strength, power",
+       "s": "一 个 人 的 力量 不 够 ， 大家 一起 干 才 能 成功 。",
+       "e": "One person's strength isn't enough; we can only succeed by working together.",
+       "x": [
+        "面积",
+        "味道"
+       ]
+      },
+      {
+       "k": "力",
+       "g": "strength, force",
+       "s": "这个 瓶子 很 难 打开 ， 你 得 再 用 点儿 力 。",
+       "e": "This bottle is hard to open; you need to use a bit more force.",
+       "x": [
+        "盐",
+        "书"
+       ]
+      },
+      {
+       "k": "渐渐",
+       "g": "gradually, little by little",
+       "s": "天 渐渐 黑 了 ， 街上 的 灯 都 亮 了 起来 。",
+       "e": "It gradually got dark, and the street lights all came on.",
+       "x": [
+        "从来",
+        "互相"
+       ]
+      },
+      {
+       "k": "消失",
+       "g": "to disappear",
+       "s": "飞机 越 飞 越 远 ， 最后 消失 在 云 里 。",
+       "e": "The plane flew farther and farther away and finally disappeared into the clouds.",
+       "x": [
+        "毕业",
+        "参观"
+       ]
+      },
+      {
+       "k": "天上",
+       "g": "in the sky",
+       "s": "今晚 天上 没有 云 ， 能 看见 很多 星星 。",
+       "e": "There are no clouds in the sky tonight, and you can see lots of stars.",
+       "x": [
+        "桌上",
+        "地下"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "越……越……",
+      "n": "\"The more ..., the more ...\" The two parts can share one subject or have different ones. 越 is an adverb, so the subject must come before it: 风越大，船越难划.",
+      "ex": [
+       {
+        "s": "风 越 大 ， 船 越 难 划 。",
+        "e": "The stronger the wind, the harder the boat is to row."
+       },
+       {
+        "s": "她 越 着急 ， 越 说 不 清楚 。",
+        "e": "The more anxious she got, the less clearly she could speak."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "小美",
+       "s": "你 划 得 太 快 了 ， 我 有点儿 怕 。",
+       "e": "You're rowing too fast. I'm a bit scared."
+      },
+      {
+       "w": "阿东",
+       "s": "别 怕 ， 这里 水 浅 。 你 也 来 划 吧 。",
+       "e": "Don't be afraid, the water's shallow here. You have a go too."
+      },
+      {
+       "w": "小美",
+       "s": "好 。 哎 ， 船 怎么 不 动 ？",
+       "e": "OK. Hey, why isn't the boat moving?"
+      },
+      {
+       "w": "阿东",
+       "s": "再 用 点儿 力 ， 两 只 手 一起 。",
+       "e": "Use a bit more force, with both hands together."
+      },
+      {
+       "w": "小美",
+       "s": "动 了 ！ 你 看 ， 天上 的 云 像 不 像 羊 ？",
+       "e": "It's moving! Look, don't the clouds in the sky look like sheep?"
+      },
+      {
+       "w": "阿东",
+       "s": "像 。 太阳 渐渐 下去 了 ， 我们 回去 吧 。",
+       "e": "They do. The sun is gradually going down. Let's head back."
+      },
+      {
+       "w": "小美",
+       "s": "再 等 五 分钟 ， 等 太阳 消失 再 走 。",
+       "e": "Wait five more minutes and leave when the sun has disappeared."
+      }
+     ],
+     "qs": [
+      {
+       "q": "小美开始时觉得怎么样？",
+       "o": [
+        "有点儿怕",
+        "很无聊",
+        "特别累"
+       ],
+       "a": 0
+      },
+      {
+       "q": "小美想什么时候回去？",
+       "o": [
+        "现在马上",
+        "太阳消失以后",
+        "明天早上"
+       ],
+       "a": 1
+      }
+     ]
+    }
+   ],
+   "story": {
+    "en": "The road is gone",
+    "zh": "路断了",
+    "p": [
+     {
+      "s": "第二 天 早上 ， 天气 预报 说 下午 有 暴雨 。 周岚 说 ： “ 改天 再 去 吧 。 ” 林晓雨 却 觉得 ， 中午 以前 就 能 回来 。",
+      "e": "The next morning, the forecast said there would be a rainstorm in the afternoon. \"Go another day,\" said Zhou Lan. But Lin Xiaoyu thought she could be back before noon."
+     },
+     {
+      "s": "没想到 ， 十 点 刚 过 ， 山 上 就 起 了 雾 。 天空 迅速 暗 了 下来 ， 大雨 也 来 了 。",
+      "e": "Unexpectedly, just after ten, fog rose on the mountain. The sky quickly darkened, and heavy rain came too."
+     },
+     {
+      "s": "地面 又 湿 又 滑 ， 她 只能 缓慢 地 往 上 走 。",
+      "e": "The ground was wet and slippery, and she could only climb slowly."
+     },
+     {
+      "s": "忽然 ， 身后 传来 巨大 的 响声 。 几 块 大 石头 滚 下来 ， 落 在 她 刚 走 过 的 路 上 。",
+      "e": "Suddenly there was a huge noise behind her. Several big rocks rolled down and landed on the road she had just walked along."
+     },
+     {
+      "s": "回去 的 路 断 了 。 手机 也 没有 信号 。 “ 别 怕 ， 别 怕 。 ” 她 对 自己 说 。",
+      "e": "The way back was cut off. Her phone had no signal either. \"Don't be afraid, don't be afraid,\" she told herself."
+     },
+     {
+      "s": "她 先 躲进 一 个 洞 里 ， 可是 水 渐渐 流 了 进来 ， 不 能 再 等 了 。",
+      "e": "At first she sheltered in a cave, but water gradually flowed in, and she couldn't wait any longer."
+     },
+     {
+      "s": "这时 ， 远处 出现 了 一点儿 光 ， 很 快 又 消失 了 。 她 用 全身 的 力量 向 那个 方向 走 。",
+      "e": "Just then a little light appeared in the distance and quickly vanished. She used all her strength to walk in that direction."
+     },
+     {
+      "s": "那 是 一 间 小 屋子 。 她 敲 了 敲 门 ： “ 请问 ， 有 人 吗 ？ ”",
+      "e": "It was a small house. She knocked on the door. \"Excuse me, is anyone there?\""
+     },
+     {
+      "s": "门 开 了 。 一 位 头发 全 白 的 老人 看 着 她 湿 透 的 衣服 ， 只 说 了 一 句 ： “ 快 进来 。 ”",
+      "e": "The door opened. An old man with completely white hair looked at her soaked clothes and said only, \"Come in, quickly.\""
+     }
+    ],
+    "qs": [
+     {
+      "q": "林晓雨为什么没听周岚的话？",
+      "o": [
+       "她没听清楚",
+       "她觉得中午以前能回来",
+       "她不相信周岚"
+      ],
+      "a": 1
+     },
+     {
+      "q": "路为什么断了？",
+      "o": [
+       "河水太深",
+       "雪下得太大",
+       "石头落在了路上"
+      ],
+      "a": 2
+     },
+     {
+      "q": "林晓雨为什么离开了洞？",
+      "o": [
+       "水流进来了",
+       "洞里有蛇",
+       "手机有信号了"
+      ],
+      "a": 0
+     }
+    ]
+   }
+  },
+  {
+   "en": "Asking why",
+   "zh": "科学的眼光",
+   "lessons": [
+    {
+     "en": "In the lab",
+     "zh": "实验室里",
+     "words": [
+      {
+       "k": "物理",
+       "g": "physics",
+       "s": "他 对 声音 、 光 和 电 感 兴趣 ， 所以 选 了 物理 专业 。",
+       "e": "He's interested in sound, light and electricity, so he chose to major in physics.",
+       "x": [
+        "历史",
+        "法律"
+       ]
+      },
+      {
+       "k": "化学",
+       "g": "chemistry",
+       "s": "化学 老师 把 两 种 水 倒 在 一起 ， 颜色 马上 变 了 。",
+       "e": "The chemistry teacher poured two liquids together, and the colour changed at once.",
+       "x": [
+        "历史",
+        "体育"
+       ]
+      },
+      {
+       "k": "物质",
+       "g": "substance, matter",
+       "s": "香烟 里 有 很多 对 身体 不 好 的 物质 。",
+       "e": "Cigarettes contain many substances that are bad for the body.",
+       "x": [
+        "习惯",
+        "心情"
+       ]
+      },
+      {
+       "k": "含",
+       "g": "to contain",
+       "s": "这 种 饮料 不 含 糖 ， 减肥 的 人 也 能 喝 。",
+       "e": "This drink contains no sugar, so people trying to lose weight can have it too.",
+       "x": [
+        "穿",
+        "教"
+       ]
+      },
+      {
+       "k": "含有",
+       "g": "to contain, to have in it",
+       "s": "牛奶 含有 丰富 的 营养 ， 适合 孩子 喝 。",
+       "e": "Milk contains plenty of nutrients and is good for children.",
+       "x": [
+        "通过",
+        "认识"
+       ]
+      },
+      {
+       "k": "含量",
+       "g": "content, amount contained",
+       "s": "这 种 蛋糕 糖 的 含量 太 高 ， 妈妈 不 让 我 多 吃 。",
+       "e": "The sugar content of this cake is too high, so Mum won't let me eat much.",
+       "x": [
+        "年龄",
+        "人口"
+       ]
+      },
+      {
+       "k": "燃烧",
+       "g": "to burn",
+       "s": "纸 遇到 火 以后 ， 很 快 就 燃烧 起来 了 。",
+       "e": "When the paper met the flame, it quickly began to burn.",
+       "x": [
+        "生长",
+        "消化"
+       ]
+      },
+      {
+       "k": "来源",
+       "g": "source, origin",
+       "s": "写 论文 的 时候 ， 一定 要 写 清楚 资料 的 来源 。",
+       "e": "When writing a thesis, you must state clearly the source of your material.",
+       "x": [
+        "翅膀",
+        "天气"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "含 / 含有 / 含量",
+      "n": "含 and 含有 are verbs (\"to contain\"). 含 is short and common in 不含糖; 含有 is a little more formal and usually takes a longer object. 含量 is a noun, \"amount contained\": 糖的含量很高.",
+      "ex": [
+       {
+        "s": "绿茶 也 含有 少量 咖啡因 。",
+        "e": "Green tea also contains a small amount of caffeine."
+       },
+       {
+        "s": "红茶 和 绿茶 ， 哪 种 咖啡因 含量 更 高 ？",
+        "e": "Which has a higher caffeine content, black tea or green tea?"
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "学生",
+       "s": "老师 ， 为什么 茶 是 苦 的 ？",
+       "e": "Teacher, why is tea bitter?"
+      },
+      {
+       "w": "老师",
+       "s": "因为 茶叶 含有 一些 苦 的 物质 ， 比如 咖啡因 。",
+       "e": "Because tea leaves contain some bitter substances, such as caffeine."
+      },
+      {
+       "w": "学生",
+       "s": "那 每 种 茶 的 含量 都 一样 吗 ？",
+       "e": "Then is the content the same in every tea?"
+      },
+      {
+       "w": "老师",
+       "s": "不 一样 ， 跟 茶叶 的 来源 和 做法 都 有 关系 。",
+       "e": "No, it depends on where the leaves come from and how they are made."
+      },
+      {
+       "w": "学生",
+       "s": "原来 喝茶 也 是 化学 问题 ！",
+       "e": "So drinking tea is a matter of chemistry too!"
+      },
+      {
+       "w": "老师",
+       "s": "烧水 呢 ， 就 是 物理 问题 了 。",
+       "e": "And boiling the water is a matter of physics."
+      },
+      {
+       "w": "学生",
+       "s": "那 我 以后 上课 可以 喝茶 吗 ？",
+       "e": "Then can I drink tea in class from now on?"
+      },
+      {
+       "w": "老师",
+       "s": "下课 再 喝 吧 。",
+       "e": "Wait until class is over."
+      }
+     ],
+     "qs": [
+      {
+       "q": "茶为什么是苦的？",
+       "o": [
+        "水太热了",
+        "含有一些苦的物质",
+        "放的时间太长"
+       ],
+       "a": 1
+      },
+      {
+       "q": "老师让学生什么时候喝茶？",
+       "o": [
+        "上课时",
+        "考试前",
+        "下课以后"
+       ],
+       "a": 2
+      }
+     ]
+    },
+    {
+     "en": "People and the planet",
+     "zh": "人类与地球",
+     "words": [
+      {
+       "k": "人类",
+       "g": "humankind, humanity",
+       "s": "人类 只有 一 个 地球 ， 必须 好好 保护 它 。",
+       "e": "Humanity has only one Earth and must protect it well.",
+       "x": [
+        "桌子",
+        "沙漠"
+       ]
+      },
+      {
+       "k": "人口",
+       "g": "population",
+       "s": "这个 城市 的 人口 已经 超过 了 一千万 。",
+       "e": "This city's population has already passed ten million.",
+       "x": [
+        "温度",
+        "年龄"
+       ]
+      },
+      {
+       "k": "资源",
+       "g": "resource",
+       "s": "水 是 十分 重要 的 资源 ， 不 能 随便 浪费 。",
+       "e": "Water is a very important resource and shouldn't be wasted.",
+       "x": [
+        "季节",
+        "作业"
+       ]
+      },
+      {
+       "k": "危害",
+       "g": "to harm, to endanger",
+       "s": "空气 污染 会 危害 人们 的 健康 。",
+       "e": "Air pollution harms people's health.",
+       "x": [
+        "保护",
+        "提高"
+       ]
+      },
+      {
+       "k": "有害",
+       "g": "harmful",
+       "s": "长时间 看 手机 对 眼睛 有害 ， 应该 多 休息 。",
+       "e": "Looking at your phone for a long time is harmful to your eyes, so rest more often.",
+       "x": [
+        "有趣",
+        "礼貌"
+       ]
+      },
+      {
+       "k": "化",
+       "g": "-ize, -ization (suffix: to become or make ...)",
+       "s": "人口 老龄 化 是 很多 国家 都 有 的 问题 。",
+       "e": "Population ageing is a problem many countries have.",
+       "x": [
+        "者",
+        "员"
+       ]
+      },
+      {
+       "k": "变动",
+       "g": "to change, to alter (plans, figures, staff)",
+       "s": "会议 的 时间 又 变动 了 ， 改 到 了 周三 下午 。",
+       "e": "The meeting time has changed again; it's been moved to Wednesday afternoon.",
+       "x": [
+        "生长",
+        "毕业"
+       ]
+      },
+      {
+       "k": "因素",
+       "g": "factor",
+       "s": "价格 是 影响 顾客 选择 的 重要 因素 。",
+       "e": "Price is an important factor influencing customers' choices.",
+       "x": [
+        "季节",
+        "动作"
+       ]
+      },
+      {
+       "k": "生存",
+       "g": "to survive, to exist",
+       "s": "没有 水 ， 任何 动物 都 无法 生存 。",
+       "e": "Without water, no animal can survive.",
+       "x": [
+        "燃烧",
+        "上网"
+       ]
+      },
+      {
+       "k": "逐渐",
+       "g": "gradually",
+       "s": "来 北京 半 年 后 ， 他 逐渐 习惯 了 这里 的 生活 。",
+       "e": "Six months after coming to Beijing, he had gradually got used to life here.",
+       "x": [
+        "从来",
+        "千万"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "……化",
+      "n": "化 follows an adjective or noun and means \"to become / make ...\": 现代化 (modernize), 绿化 (make green), 老龄化 (ageing). Most of these words don't take an object, except a few such as 美化 and 绿化.",
+      "ex": [
+       {
+        "s": "现代 化 的 农业 能 节约 很多 水 。",
+        "e": "Modernized farming can save a lot of water."
+       },
+       {
+        "s": "我们 应该 绿 化 城市 ， 多 种 些 树 。",
+        "e": "We should make the city greener and plant more trees."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "主持人",
+       "s": "教授 ， 地球 的 资源 够 不 够 用 ？",
+       "e": "Professor, does the Earth have enough resources for us?"
+      },
+      {
+       "w": "教授",
+       "s": "人口 增加 是 一 个 因素 ， 浪费 是 另 一 个 。",
+       "e": "Population growth is one factor, and waste is another."
+      },
+      {
+       "w": "主持人",
+       "s": "您 觉得 哪个 更 严重 ？",
+       "e": "Which do you think is more serious?"
+      },
+      {
+       "w": "教授",
+       "s": "浪费 。 很多 东西 用 一 次 就 扔 了 。",
+       "e": "Waste. Many things are thrown away after a single use."
+      },
+      {
+       "w": "主持人",
+       "s": "垃圾 太 多 ， 对 环境 也 有害 。",
+       "e": "And too much rubbish is harmful to the environment as well."
+      },
+      {
+       "w": "教授",
+       "s": "对 。 环境 坏 了 ， 人类 也 很 难 生存 。",
+       "e": "Right. If the environment is ruined, it will be hard for humans to survive too."
+      },
+      {
+       "w": "主持人",
+       "s": "那 普通人 能 做 什么 ？",
+       "e": "So what can ordinary people do?"
+      },
+      {
+       "w": "教授",
+       "s": "逐渐 改变 习惯 ， 比如 自己 带 杯子 。",
+       "e": "Gradually change your habits. For example, bring your own cup."
+      }
+     ],
+     "qs": [
+      {
+       "q": "教授认为哪个问题更严重？",
+       "o": [
+        "人口增加",
+        "浪费",
+        "天气变化"
+       ],
+       "a": 1
+      },
+      {
+       "q": "教授建议普通人怎么做？",
+       "o": [
+        "自己带杯子",
+        "少喝水",
+        "搬到农村"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "Patterns of life",
+     "zh": "生命的规律",
+     "words": [
+      {
+       "k": "人体",
+       "g": "the human body",
+       "s": "这 种 药 已经 做 过 很多 实验 ， 对 人体 没有 危害 。",
+       "e": "This medicine has been through many tests and does no harm to the human body.",
+       "x": [
+        "石头",
+        "机器"
+       ]
+      },
+      {
+       "k": "生物",
+       "g": "living things, organisms",
+       "s": "大海 里 还 有 很多 我们 不 了解 的 生物 。",
+       "e": "There are still many living things in the sea that we don't understand.",
+       "x": [
+        "家具",
+        "城市"
+       ]
+      },
+      {
+       "k": "预防",
+       "g": "to prevent (illness, disaster)",
+       "s": "常 洗手 、 多 运动 ， 可以 预防 感冒 。",
+       "e": "Washing your hands often and exercising more can prevent colds.",
+       "x": [
+        "造成",
+        "庆祝"
+       ]
+      },
+      {
+       "k": "预测",
+       "g": "to predict, to forecast",
+       "s": "专家 预测 ， 明年 来 旅游 的 人 会 更 多 。",
+       "e": "Experts predict that even more tourists will come next year.",
+       "x": [
+        "避免",
+        "邀请"
+       ]
+      },
+      {
+       "k": "规律",
+       "g": "regular pattern, law; regular",
+       "s": "他 的 生活 很 有 规律 ， 每天 十一 点 睡觉 ， 六 点 起床 。",
+       "e": "His life is very regular: he goes to bed at eleven and gets up at six every day.",
+       "x": [
+        "味道",
+        "面积"
+       ]
+      },
+      {
+       "k": "光明",
+       "g": "bright, promising; light",
+       "s": "只要 继续 努力 ， 你 的 未来 一定 会 很 光明 。",
+       "e": "As long as you keep working hard, your future will surely be bright.",
+       "x": [
+        "安静",
+        "新鲜"
+       ]
+      },
+      {
+       "k": "转变",
+       "g": "to change, to transform",
+       "s": "经过 这 次 失败 ， 他 对 工作 的 态度 完全 转变 了 。",
+       "e": "After this failure, his attitude to work changed completely.",
+       "x": [
+        "出发",
+        "生长"
+       ]
+      },
+      {
+       "k": "逐步",
+       "g": "step by step, progressively",
+       "s": "公司 计划 在 三 年 内 逐步 增加 员工 。",
+       "e": "The company plans to increase its staff step by step over three years.",
+       "x": [
+        "从来",
+        "曾经"
+       ]
+      },
+      {
+       "k": "形成",
+       "g": "to form, to take shape",
+       "s": "每天 读书 半 小时 ， 时间 长 了 就 会 形成 习惯 。",
+       "e": "Read for half an hour a day, and over time it will become a habit.",
+       "x": [
+        "打败",
+        "参加"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "逐步 / 逐渐",
+      "n": "逐步 means step by step, usually with a plan and human effort: 逐步解决. 逐渐 describes slow, natural change and can go with adjectives: 天气逐渐变冷了. So 天逐步黑了 is wrong.",
+      "ex": [
+       {
+        "s": "问题 很 多 ， 我们 要 逐步 解决 。",
+        "e": "There are many problems; we need to solve them step by step."
+       },
+       {
+        "s": "秋天 到 了 ， 树叶 逐渐 变 黄 了 。",
+        "e": "Autumn has come and the leaves are gradually turning yellow."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "病人",
+       "s": "大夫 ， 我 最近 总 睡 不 好 。",
+       "e": "Doctor, I haven't been sleeping well lately."
+      },
+      {
+       "w": "大夫",
+       "s": "你 的 生活 有 规律 吗 ？ 几 点 睡觉 ？",
+       "e": "Do you keep regular hours? What time do you go to bed?"
+      },
+      {
+       "w": "病人",
+       "s": "不 一定 ， 有时 两 点 ， 有时 四 点 。",
+       "e": "It varies. Sometimes two, sometimes four."
+      },
+      {
+       "w": "大夫",
+       "s": "这样 不行 ， 人体 需要 固定 的 休息 时间 。",
+       "e": "That won't do. The human body needs a fixed time to rest."
+      },
+      {
+       "w": "病人",
+       "s": "今天 晚上 我 就 十 点 睡 ！",
+       "e": "I'll go to bed at ten this very night!"
+      },
+      {
+       "w": "大夫",
+       "s": "别 急 ， 逐步 来 ， 每天 早 睡 一点儿 。",
+       "e": "Don't rush. Do it step by step and go to bed a little earlier each day."
+      },
+      {
+       "w": "病人",
+       "s": "好 。 多久 能 形成 习惯 ？",
+       "e": "OK. How long before it becomes a habit?"
+      },
+      {
+       "w": "大夫",
+       "s": "几 个 星期 吧 。 睡 好 了 也 能 预防 感冒 。",
+       "e": "A few weeks. Sleeping well can also help prevent colds."
+      }
+     ],
+     "qs": [
+      {
+       "q": "病人有什么问题？",
+       "o": [
+        "总是感冒",
+        "吃得太多",
+        "睡得不好"
+       ],
+       "a": 2
+      },
+      {
+       "q": "大夫建议他怎么做？",
+       "o": [
+        "每天早睡一点儿",
+        "今晚十点睡",
+        "多吃点儿药"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "Designing a mouse",
+     "zh": "设计一个鼠标",
+     "words": [
+      {
+       "k": "外观",
+       "g": "outward appearance",
+       "s": "这 座 楼 的 外观 很 旧 ， 里面 却 非常 现代 。",
+       "e": "The building looks old from the outside, but it's very modern inside.",
+       "x": [
+        "性格",
+        "声音"
+       ]
+      },
+      {
+       "k": "外形",
+       "g": "external shape, form",
+       "s": "这个 杯子 的 外形 像 一 只 小猫 ， 孩子 们 都 喜欢 。",
+       "e": "This cup is shaped like a kitten, and all the children like it.",
+       "x": [
+        "味道",
+        "价格"
+       ]
+      },
+      {
+       "k": "鼠标",
+       "g": "computer mouse",
+       "s": "电脑 的 鼠标 坏 了 ， 点 哪儿 都 没有 反应 。",
+       "e": "The computer mouse is broken; nothing happens wherever I click.",
+       "x": [
+        "翅膀",
+        "耳机"
+       ]
+      },
+      {
+       "k": "木头",
+       "g": "wood",
+       "s": "天气 太 冷 ， 他 找来 几 块 干 木头 生火 。",
+       "e": "It was so cold that he found a few pieces of dry wood to make a fire.",
+       "x": [
+        "石头",
+        "玻璃"
+       ]
+      },
+      {
+       "k": "厚度",
+       "g": "thickness",
+       "s": "这 本 词典 的 厚度 有 八 厘米 ， 放 不 进 书包 。",
+       "e": "This dictionary is eight centimetres thick and won't fit in my schoolbag.",
+       "x": [
+        "温度",
+        "速度"
+       ]
+      },
+      {
+       "k": "厘米",
+       "g": "centimetre",
+       "s": "他 身高 一百九十 厘米 ， 是 全 队 最 高 的 。",
+       "e": "He's 190 centimetres tall, the tallest on the whole team.",
+       "x": [
+        "公里",
+        "公斤"
+       ]
+      },
+      {
+       "k": "平衡",
+       "g": "balance; balanced",
+       "s": "骑 自行车 要 保持 平衡 ， 不然 会 摔倒 。",
+       "e": "You need to keep your balance when riding a bike, or you'll fall.",
+       "x": [
+        "礼貌",
+        "温度"
+       ]
+      },
+      {
+       "k": "生动",
+       "g": "vivid, lively",
+       "s": "她 讲 故事 讲 得 很 生动 ， 孩子 们 都 听 得 忘 了 吃饭 。",
+       "e": "She tells stories so vividly that the children listened and forgot to eat.",
+       "x": [
+        "寒冷",
+        "便宜"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "与其……不如……",
+      "n": "\"Rather than A, it would be better to B.\" The speaker compares two choices and prefers the second. Put the rejected choice after 与其, not after 不如.",
+      "ex": [
+       {
+        "s": "与其 买 新 的 ， 不如 修 一 修 旧 的 。",
+        "e": "Rather than buying a new one, it would be better to repair the old one."
+       },
+       {
+        "s": "与其 在 家 等 ， 不如 出去 找 。",
+        "e": "Rather than waiting at home, we'd do better to go out and look."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "经理",
+       "s": "这 就 是 你 设计 的 鼠标 ？ 外形 真 特别 。",
+       "e": "Is this the mouse you designed? What an unusual shape."
+      },
+      {
+       "w": "设计师",
+       "s": "对 ， 是 用 木头 做 的 ， 像 一 片 叶子 。",
+       "e": "Yes, it's made of wood and looks like a leaf."
+      },
+      {
+       "w": "经理",
+       "s": "外观 很 漂亮 ， 可是 用 起来 舒服 吗 ？",
+       "e": "It looks beautiful, but is it comfortable to use?"
+      },
+      {
+       "w": "设计师",
+       "s": "您 试试 。 我 把 厚度 减 到 了 三 厘米 。",
+       "e": "Try it. I've reduced the thickness to three centimetres."
+      },
+      {
+       "w": "经理",
+       "s": "嗯 ， 不错 。 不过 价格 会 不 会 太 高 ？",
+       "e": "Mm, not bad. But won't the price be too high?"
+      },
+      {
+       "w": "设计师",
+       "s": "好看 和 便宜 ， 确实 很 难 平衡 。",
+       "e": "It really is hard to balance good looks and a low price."
+      },
+      {
+       "w": "经理",
+       "s": "先 做 一百 个 ， 看看 顾客 怎么 说 。",
+       "e": "Make a hundred first, and let's see what customers say."
+      }
+     ],
+     "qs": [
+      {
+       "q": "这个鼠标是用什么做的？",
+       "o": [
+        "塑料",
+        "石头",
+        "木头"
+       ],
+       "a": 2
+      },
+      {
+       "q": "经理最后决定怎么办？",
+       "o": [
+        "先做一百个",
+        "不做了",
+        "换一个设计师"
+       ],
+       "a": 0
+      }
+     ]
+    }
+   ],
+   "story": {
+    "en": "Two cups of tea",
+    "zh": "两杯茶",
+    "p": [
+     {
+      "s": "屋子 里 很 暖和 。 老人 往 火 里 加 了 几 块 木头 ， 看 着 它们 慢慢 燃烧 。",
+      "e": "It was warm in the house. The old man added a few pieces of wood to the fire and watched them slowly burn."
+     },
+     {
+      "s": "“ 先 喝茶 。 里面 含有 姜 ， 能 预防 感冒 。 ” 他 的 声音 很 轻 。",
+      "e": "\"Drink some tea first. It has ginger in it, to prevent a cold.\" His voice was soft."
+     },
+     {
+      "s": "林晓雨 问 ： “ 这 雨 什么 时候 能 停 ？ ” “ 山里 的 天气 有 规律 。 我 预测 ， 天黑 以前 就 停 。 ”",
+      "e": "Lin Xiaoyu asked, \"When will this rain stop?\" \"The weather in the mountains has its patterns. I predict it'll stop before dark.\""
+     },
+     {
+      "s": "桌上 有 一 只 旧 茶壶 ， 外形 和 姥姥 的 那 只 一样 。 她 的 心 跳 得 很 快 。",
+      "e": "On the table was an old teapot, the same shape as her grandma's. Her heart beat fast."
+     },
+     {
+      "s": "老人 说 ： “ 泡茶 最 重要 的 是 平衡 ， 水 不 能 太 热 ， 人 不 能 太 急 。 ”",
+      "e": "The old man said, \"The most important thing in making tea is balance. The water mustn't be too hot, and the person mustn't be too hurried.\""
+     },
+     {
+      "s": "“ 我 姥姥 也 常 这么 说 。 ” 林晓雨 抬起 头 ， “ 她 在 北京 开 茶馆 ， 叫 清风 。 ”",
+      "e": "\"My grandma often says that too.\" Lin Xiaoyu looked up. \"She runs a teahouse in Beijing called Qingfeng.\""
+     },
+     {
+      "s": "老人 的 手 停 住 了 。 他 的 表情 逐渐 转变 ， 眼睛 也 红 了 。 “ 你 是 她 的 外孙女 ？ ”",
+      "e": "The old man's hand stopped. His expression gradually changed, and his eyes reddened. \"You're her granddaughter?\""
+     },
+     {
+      "s": "“ 是 。 周爷爷 ， 您 写 的 信 ， 她 一直 留 着 。 ”",
+      "e": "\"Yes. Grandpa Zhou, she has kept the letters you wrote all this time.\""
+     },
+     {
+      "s": "过 了 很久 ， 周明 才 说 ： “ 四十 年 的 误会 ， 不 是 一 天 形成 的 。 ”",
+      "e": "After a long time, Zhou Ming finally said, \"Forty years of misunderstanding didn't form in a single day.\""
+     },
+     {
+      "s": "雨 停 了 ， 窗外 一 片 光明 。 他 又 倒 了 两 杯 茶 ： “ 说说 吧 ， 她 身体 好 吗 ？ ”",
+      "e": "The rain stopped, and it was bright outside the window. He poured two more cups of tea. \"Tell me, is she well?\""
+     }
+    ],
+    "qs": [
+     {
+      "q": "林晓雨看见茶壶时为什么心跳得很快？",
+      "o": [
+       "茶壶太贵了",
+       "茶壶和姥姥的一样",
+       "她差点儿打破茶壶"
+      ],
+      "a": 1
+     },
+     {
+      "q": "周明说泡茶最重要的是什么？",
+      "o": [
+       "平衡",
+       "茶叶的价格",
+       "茶壶的外观"
+      ],
+      "a": 0
+     },
+     {
+      "q": "周明最后问了什么？",
+      "o": [
+       "雨什么时候停",
+       "茶馆赚不赚钱",
+       "姥姥身体好不好"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  }
+ ]
+}

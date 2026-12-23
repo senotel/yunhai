@@ -1,0 +1,2159 @@
+{
+ "theme": 4,
+ "units": [
+  {
+   "en": "Different characters",
+   "zh": "不同的性格",
+   "lessons": [
+    {
+     "en": "A talk with the teacher",
+     "zh": "老师眼中的孩子",
+     "words": [
+      {
+       "k": "个性",
+       "g": "personality, individuality",
+       "s": "她 很 有 个性 ， 从来 不 跟 别人 穿 一样 的 衣服 。",
+       "e": "She has a strong personality and never dresses like anyone else.",
+       "x": [
+        "命运",
+        "泪水"
+       ]
+      },
+      {
+       "k": "长处",
+       "g": "strong point, strength",
+       "s": "他 的 长处 是 会 跟 人 交流 ， 所以 适合 当 导游 。",
+       "e": "His strength is communicating with people, so he'd make a good tour guide.",
+       "x": [
+        "短处",
+        "愿望"
+       ]
+      },
+      {
+       "k": "短处",
+       "g": "weak point, shortcoming",
+       "s": "我 的 短处 是 没有 耐心 ， 做 事 太 急 。",
+       "e": "My weak point is that I have no patience and rush things.",
+       "x": [
+        "长处",
+        "好运"
+       ]
+      },
+      {
+       "k": "能干",
+       "g": "capable, competent",
+       "s": "她 很 能干 ， 一 个 人 就 管 三 家 店 。",
+       "e": "She's very capable and manages three shops all by herself.",
+       "x": [
+        "胆小",
+        "丑"
+       ]
+      },
+      {
+       "k": "虚心",
+       "g": "modest, open to advice",
+       "s": "他 虚心 地 接受 了 大家 的 意见 ， 马上 改 了 计划 。",
+       "e": "He accepted everyone's suggestions with an open mind and changed the plan right away.",
+       "x": [
+        "调皮",
+        "疯狂"
+       ]
+      },
+      {
+       "k": "勤奋",
+       "g": "hard-working, diligent",
+       "s": "她 学习 很 勤奋 ， 每天 六 点 就 起床 读书 。",
+       "e": "She's a diligent student who gets up at six every day to study.",
+       "x": [
+        "消极",
+        "陌生"
+       ]
+      },
+      {
+       "k": "调皮",
+       "g": "naughty, mischievous",
+       "s": "弟弟 小时候 很 调皮 ， 常常 把 我 的 书包 藏 起来 。",
+       "e": "My little brother was very naughty as a child and often hid my school bag.",
+       "x": [
+        "谨慎",
+        "虚心"
+       ]
+      },
+      {
+       "k": "独立",
+       "g": "independent; to be independent",
+       "s": "大学 毕业 后 ， 他 从 家 里 搬 出去 ， 开始 独立 生活 。",
+       "e": "After university he moved out of home and began to live independently.",
+       "x": [
+        "偶然",
+        "模糊"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "各有各的 + noun",
+      "n": "\"Each has its own …\". Use it to say that people or things differ and that none is simply better. The noun may be dropped if it is clear: 各有各的好.",
+      "ex": [
+       {
+        "s": "每 个 人 都 各 有 各 的 长处 。",
+        "e": "Everyone has their own strengths."
+       },
+       {
+        "s": "大家 各 有 各 的 想法 ， 一时 决定 不 下来 。",
+        "e": "Everyone has their own ideas, so we can't decide for the moment."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "妈妈",
+       "s": "老师 ， 我 儿子 在 学校 怎么样 ？",
+       "e": "How is my son doing at school?"
+      },
+      {
+       "w": "老师",
+       "s": "他 有点儿 调皮 ， 不过 很 有 个性 。",
+       "e": "He's a bit naughty, but he has a real personality."
+      },
+      {
+       "w": "妈妈",
+       "s": "他 的 短处 我 知道 ， 就是 坐 不 住 。",
+       "e": "I know his weak point: he can't sit still."
+      },
+      {
+       "w": "老师",
+       "s": "孩子 各 有 各 的 长处 。 他 其实 很 能干 。",
+       "e": "Every child has their own strengths. He's actually very capable."
+      },
+      {
+       "w": "妈妈",
+       "s": "真 的 ？ 在 家 他 什么 都 不 做 。",
+       "e": "Really? He doesn't do a thing at home."
+      },
+      {
+       "w": "老师",
+       "s": "上 星期 的 班级 晚会 ， 就是 他 独立 安排 的 。",
+       "e": "He organised last week's class party all on his own."
+      },
+      {
+       "w": "妈妈",
+       "s": "没 想到 ！ 那 他 学习 勤奋 吗 ？",
+       "e": "I'd never have guessed! And does he study hard?"
+      },
+      {
+       "w": "老师",
+       "s": "还 要 加油 ， 但 他 很 虚心 ， 愿意 听 意见 。",
+       "e": "There's room to improve, but he's modest and willing to listen to advice."
+      }
+     ],
+     "qs": [
+      {
+       "q": "妈妈觉得儿子的短处是什么？",
+       "o": [
+        "不爱说话",
+        "坐不住",
+        "太胆小"
+       ],
+       "a": 1
+      },
+      {
+       "q": "上星期，儿子做了什么？",
+       "o": [
+        "安排了晚会",
+        "参加了考试",
+        "请假在家"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "Can't sleep",
+     "zh": "睡不着",
+     "words": [
+      {
+       "k": "情绪",
+       "g": "mood, emotions",
+       "s": "他 今天 情绪 不 好 ， 你 先 别 跟 他 开玩笑 。",
+       "e": "He's in a bad mood today, so don't joke with him for now.",
+       "x": [
+        "身材",
+        "难度"
+       ]
+      },
+      {
+       "k": "失眠",
+       "g": "to have insomnia",
+       "s": "昨晚 我 又 失眠 了 ， 三 点 还 没 睡 着 。",
+       "e": "I had insomnia again last night and still wasn't asleep at three.",
+       "x": [
+        "微笑",
+        "失误"
+       ]
+      },
+      {
+       "k": "精神",
+       "g": "spirit, energy; lively, energetic",
+       "s": "他 昨晚 睡 得 很 好 ， 今天 看 起来 很 精神 。",
+       "e": "He slept very well last night and looks full of energy today.",
+       "x": [
+        "模糊",
+        "可怕"
+       ]
+      },
+      {
+       "k": "脸色",
+       "g": "complexion, look (on one's face)",
+       "s": "你 脸色 这么 白 ， 是不是 不 舒服 ？",
+       "e": "You look so pale. Aren't you feeling well?",
+       "x": [
+        "性格",
+        "命运"
+       ]
+      },
+      {
+       "k": "忙碌",
+       "g": "busy",
+       "s": "忙碌 了 一 天 ， 他 回 到 家 只 想 睡觉 。",
+       "e": "After a busy day, all he wants to do when he gets home is sleep.",
+       "x": [
+        "幸运",
+        "熟练"
+       ]
+      },
+      {
+       "k": "消极",
+       "g": "negative, passive",
+       "s": "失败 一 次 没关系 ， 你 的 态度 不要 这么 消极 。",
+       "e": "One failure doesn't matter; don't be so negative about it.",
+       "x": [
+        "熟练",
+        "完整"
+       ]
+      },
+      {
+       "k": "心理",
+       "g": "psychology, state of mind",
+       "s": "考试 前 有点儿 紧张 是 正常 的 心理 ， 不用 担心 。",
+       "e": "It's a normal state of mind to feel a bit nervous before an exam; don't worry.",
+       "x": [
+        "身材",
+        "难度"
+       ]
+      },
+      {
+       "k": "闲",
+       "g": "idle, not busy",
+       "s": "他 是 个 闲 不 住 的 人 ， 周末 也 要 找 点儿 事 做 。",
+       "e": "He can't bear to be idle and has to find something to do even at weekends.",
+       "x": [
+        "丑",
+        "催"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "动不动就……",
+      "n": "\"At the slightest thing; all too easily\". It describes something that happens too often, usually something unwanted, so it sounds critical or complaining.",
+      "ex": [
+       {
+        "s": "她 最近 情绪 不 好 ， 动不动 就 哭 。",
+        "e": "She's been low recently and cries at the slightest thing."
+       },
+       {
+        "s": "他 身体 差 ， 动不动 就 感冒 。",
+        "e": "His health is poor, and he catches cold all the time."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "小王",
+       "s": "你 脸色 不 太 好 ， 昨晚 没 睡 ？",
+       "e": "You don't look too well. Didn't you sleep last night?"
+      },
+      {
+       "w": "小李",
+       "s": "又 失眠 了 。 最近 我 动不动 就 醒 。",
+       "e": "Insomnia again. I keep waking up these days."
+      },
+      {
+       "w": "小王",
+       "s": "是不是 工作 太 忙碌 了 ？",
+       "e": "Is it because work is too busy?"
+      },
+      {
+       "w": "小李",
+       "s": "工作 不 忙 。 人 一 闲 下来 ， 反而 想 得 多 。",
+       "e": "Work isn't busy. It's when I have nothing to do that I think too much."
+      },
+      {
+       "w": "小王",
+       "s": "这 是 心理 压力 ， 别 让 情绪 影响 身体 。",
+       "e": "That's mental stress. Don't let your mood affect your health."
+      },
+      {
+       "w": "小李",
+       "s": "我 知道 ， 可是 一 想到 考试 就 很 消极 。",
+       "e": "I know, but I get so negative whenever I think about the exam."
+      },
+      {
+       "w": "小王",
+       "s": "下班 跟 我 去 打 球 吧 ， 动 一 动 就 精神 了 。",
+       "e": "Come and play ball with me after work. A bit of exercise will perk you up."
+      },
+      {
+       "w": "小李",
+       "s": "好 ， 听 你 的 。",
+       "e": "OK, I'll do as you say."
+      }
+     ],
+     "qs": [
+      {
+       "q": "小李什么时候想得多？",
+       "o": [
+        "加班的时候",
+        "闲下来的时候",
+        "吃饭的时候"
+       ],
+       "a": 1
+      },
+      {
+       "q": "小王建议小李做什么？",
+       "o": [
+        "去看医生",
+        "早点儿睡觉",
+        "一起去打球"
+       ],
+       "a": 2
+      }
+     ]
+    },
+    {
+     "en": "An argument",
+     "zh": "吵架",
+     "words": [
+      {
+       "k": "沉默",
+       "g": "to be silent",
+       "s": "听到 这 个 消息 ， 他 沉默 了 很 久 ， 一 句 话 也 没 说 。",
+       "e": "On hearing the news he was silent for a long time and didn't say a word.",
+       "x": [
+        "形容",
+        "失误"
+       ]
+      },
+      {
+       "k": "催",
+       "g": "to hurry (someone), to press",
+       "s": "别 催 我 ， 还 有 十 分钟 呢 ， 来得及 ！",
+       "e": "Don't rush me. There are still ten minutes; we'll make it!",
+       "x": [
+        "想念",
+        "形容"
+       ]
+      },
+      {
+       "k": "在乎",
+       "g": "to care about, to mind",
+       "s": "他 只 在乎 结果 ， 不 关心 过程 。",
+       "e": "He only cares about the result, not the process.",
+       "x": [
+        "失眠",
+        "微笑"
+       ]
+      },
+      {
+       "k": "忽视",
+       "g": "to neglect, to overlook",
+       "s": "工作 再 忙 ， 也 不 能 忽视 自己 的 健康 。",
+       "e": "However busy work is, you can't neglect your health.",
+       "x": [
+        "在乎",
+        "催"
+       ]
+      },
+      {
+       "k": "毛病",
+       "g": "fault, bad habit; something wrong",
+       "s": "他 有 个 毛病 ， 别人 说话 的 时候 总 不 认真 听 。",
+       "e": "He has a bad habit of never listening properly when others are talking.",
+       "x": [
+        "愿望",
+        "奇迹"
+       ]
+      },
+      {
+       "k": "敏感",
+       "g": "sensitive",
+       "s": "她 比较 敏感 ， 别人 随便 说 一 句 ， 她 就 会 想 很 多 。",
+       "e": "She's rather sensitive; one casual remark from someone and she reads a lot into it.",
+       "x": [
+        "乐观",
+        "熟练"
+       ]
+      },
+      {
+       "k": "犹豫",
+       "g": "hesitant; to hesitate",
+       "s": "他 犹豫 了 半天 ， 还是 没 决定 买 哪 一 个 。",
+       "e": "He hesitated for ages and still hadn't decided which one to buy.",
+       "x": [
+        "微笑",
+        "失误"
+       ]
+      },
+      {
+       "k": "唉",
+       "g": "(sigh) alas, oh dear",
+       "s": "唉 ， 我 的 手机 又 丢 了 ， 怎么办 呢 ？",
+       "e": "Oh dear, I've lost my phone again. What am I going to do?",
+       "x": [
+        "哈",
+        "吗"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "不但不／没……反而……",
+      "n": "\"Not only not …, but on the contrary …\". Use it when the result is the opposite of what you would expect. 反而 goes before the verb, after any subject. Use 没 for past events and 不 for refusals or habits.",
+      "ex": [
+       {
+        "s": "他 不但 没 道歉 ， 反而 说 我 太 敏感 。",
+        "e": "Not only did he not apologise; he said I was too sensitive."
+       },
+       {
+        "s": "休息 了 两 天 ， 他 的 病 不但 没 好 ， 反而 更 重 了 。",
+        "e": "After two days' rest his illness hadn't got better; it had actually got worse."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "大伟",
+       "s": "你 怎么 一直 沉默 ？ 生气 了 ？",
+       "e": "Why have you been so silent? Are you angry?"
+      },
+      {
+       "w": "丽丽",
+       "s": "你 迟到 一 个 小时 ， 不但 不 道歉 ， 反而 催 我 点 菜 。",
+       "e": "You're an hour late, and instead of apologising you rush me to order."
+      },
+      {
+       "w": "大伟",
+       "s": "唉 ， 你 是不是 太 敏感 了 ？",
+       "e": "Oh dear, aren't you being too sensitive?"
+      },
+      {
+       "w": "丽丽",
+       "s": "你 的 毛病 就是 忽视 别人 的 感受 。",
+       "e": "Your problem is that you ignore other people's feelings."
+      },
+      {
+       "w": "大伟",
+       "s": "我 很 在乎 你 的 ！ 今天 迟到 是 有 原因 的 。",
+       "e": "I do care about you! There's a reason I was late today."
+      },
+      {
+       "w": "丽丽",
+       "s": "什么 原因 ？ 别 犹豫 ， 快 说 ！",
+       "e": "What reason? Don't hesitate, tell me!"
+      },
+      {
+       "w": "大伟",
+       "s": "我 去 给 你 买 蛋糕 了 …… 生日 快乐 ！",
+       "e": "I went to buy you a cake... Happy birthday!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "大伟迟到了多长时间？",
+       "o": [
+        "半个小时",
+        "一个小时",
+        "两个小时"
+       ],
+       "a": 1
+      },
+      {
+       "q": "大伟为什么迟到？",
+       "o": [
+        "他忘了时间",
+        "他在加班",
+        "他去买蛋糕了"
+       ],
+       "a": 2
+      }
+     ]
+    },
+    {
+     "en": "Learning to drive",
+     "zh": "学开车",
+     "words": [
+      {
+       "k": "失误",
+       "g": "to make a mistake; mistake, slip",
+       "s": "因为 一 个 小小 的 失误 ， 我们 队 输 了 比赛 。",
+       "e": "Our team lost the match because of one tiny mistake.",
+       "x": [
+        "奇迹",
+        "愿望"
+       ]
+      },
+      {
+       "k": "哎呀",
+       "g": "(surprise, dismay) oh no, oh dear",
+       "s": "哎呀 ， 我 忘 了 带 钥匙 ， 进 不 去 了 ！",
+       "e": "Oh no, I forgot my keys. We can't get in!",
+       "x": [
+        "哈",
+        "吗"
+       ]
+      },
+      {
+       "k": "不要紧",
+       "g": "it doesn't matter, not serious",
+       "s": "衣服 脏 了 不要紧 ， 洗 一 洗 就 行 。",
+       "e": "It doesn't matter that your clothes are dirty; just give them a wash.",
+       "x": [
+        "可怕",
+        "难得"
+       ]
+      },
+      {
+       "k": "急忙",
+       "g": "hurriedly, in haste",
+       "s": "听到 孩子 哭 ， 她 急忙 跑 过去 看 。",
+       "e": "Hearing the child cry, she hurried over to look.",
+       "x": [
+        "偶然",
+        "难道"
+       ]
+      },
+      {
+       "k": "熟练",
+       "g": "skilled, practised",
+       "s": "他 开 了 十 年 车 ， 动作 非常 熟练 。",
+       "e": "He's been driving for ten years and handles the car with great skill.",
+       "x": [
+        "陌生",
+        "完整"
+       ]
+      },
+      {
+       "k": "专心",
+       "g": "attentive, concentrating",
+       "s": "开车 的 时候 要 专心 ， 不要 看 手机 。",
+       "e": "Concentrate when you're driving and don't look at your phone.",
+       "x": [
+        "疯狂",
+        "调皮"
+       ]
+      },
+      {
+       "k": "难度",
+       "g": "(degree of) difficulty",
+       "s": "这 次 考试 的 难度 很 大 ， 只有 三 个 人 合格 。",
+       "e": "This exam was very difficult, and only three people passed.",
+       "x": [
+        "身材",
+        "好运"
+       ]
+      },
+      {
+       "k": "谨慎",
+       "g": "cautious, careful",
+       "s": "买 房子 一定 要 谨慎 ， 每 个 问题 都 得 问 清楚 。",
+       "e": "You must be cautious when buying a house and get a clear answer to every question.",
+       "x": [
+        "模糊",
+        "闲"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "越是……越……",
+      "n": "\"The more …, the more …\", with stress on the first condition. It often states something surprising or a piece of advice: exactly when it is like this, then even more so.",
+      "ex": [
+       {
+        "s": "越是 紧张 ， 越 容易 出现 失误 。",
+        "e": "The more nervous you are, the more easily you make mistakes."
+       },
+       {
+        "s": "越是 难度 大 的 工作 ， 她 越 感兴趣 。",
+        "e": "The more difficult a job is, the more it interests her."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "学生",
+       "s": "哎呀 ， 我 又 停 错 地方 了 ！",
+       "e": "Oh no, I've parked in the wrong place again!"
+      },
+      {
+       "w": "教练",
+       "s": "不要紧 ， 停车 的 难度 本来 就 大 。",
+       "e": "It doesn't matter. Parking is difficult anyway."
+      },
+      {
+       "w": "学生",
+       "s": "后面 有 车 等 着 ， 我 就 急忙 往 前 开 。",
+       "e": "There was a car waiting behind me, so I drove forward in a hurry."
+      },
+      {
+       "w": "教练",
+       "s": "越是 着急 ， 越 容易 失误 。",
+       "e": "The more you rush, the more easily you slip up."
+      },
+      {
+       "w": "学生",
+       "s": "您 开 得 这么 熟练 ， 开 了 多少 年 了 ？",
+       "e": "You drive so skilfully. How many years have you been driving?"
+      },
+      {
+       "w": "教练",
+       "s": "二十 年 了 ， 可 我 每天 还是 很 谨慎 。",
+       "e": "Twenty years, but I'm still careful every day."
+      },
+      {
+       "w": "学生",
+       "s": "好 ， 我 再 来 一 次 。",
+       "e": "OK, I'll have another go."
+      },
+      {
+       "w": "教练",
+       "s": "专心 点儿 ， 先 看 镜子 ！",
+       "e": "Concentrate. Check the mirror first!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "学生刚才什么没做好？",
+       "o": [
+        "停车",
+        "倒水",
+        "看地图"
+       ],
+       "a": 0
+      },
+      {
+       "q": "教练开车多少年了？",
+       "o": [
+        "两年",
+        "十年",
+        "二十年"
+       ],
+       "a": 2
+      }
+     ]
+    }
+   ],
+   "story": {
+    "en": "The Quarrel",
+    "zh": "争吵",
+    "p": [
+     {
+      "s": "热闹 了 一 个 月 以后 ， 客人 又 慢慢 少 了 。 晓雨 开始 失眠 ， 脸色 越来越 差 。",
+      "e": "After a busy month, customers slowly dwindled again. Xiaoyu began to lose sleep, and she looked worse and worse."
+     },
+     {
+      "s": "一 天 晚上 ， 陈浩 拿 着 电脑 来 找 她 。 他 犹豫 了 一下 ， 说 ： “ 我 算 过 了 ， 这样 下去 ， 茶馆 最多 还 能 开 半年 。 ”",
+      "e": "One evening Chen Hao came to see her with his laptop. He hesitated, then said, \"I've done the sums. If things go on like this, the teahouse can stay open for six months at most.\""
+     },
+     {
+      "s": "晓雨 沉默 了 。 陈浩 接着 说 ： “ 你 应该 谨慎 一点儿 ， 先 回 上海 上班 。 ”",
+      "e": "Xiaoyu fell silent. Chen Hao went on, \"You should be more careful. Go back to your job in Shanghai for now.\""
+     },
+     {
+      "s": "“ 你 是 说 我 不行 ？ ”",
+      "e": "\"Are you saying I'm not up to it?\""
+     },
+     {
+      "s": "“ 我 不 是 这 个 意思 ， 你 别 这么 敏感 。 ”",
+      "e": "\"That's not what I mean. Don't be so sensitive.\""
+     },
+     {
+      "s": "“ 你 的 毛病 就是 只 看 数字 ， 忽视 别人 的 感受 ！ ” 晓雨 的 声音 越来越 大 。",
+      "e": "\"Your problem is that you only look at numbers and ignore people's feelings!\" Xiaoyu's voice was getting louder and louder."
+     },
+     {
+      "s": "陈浩 也 急 了 ： “ 我 要是 不 在乎 你 ， 每天 下班 跑 来 干 什么 ？ ”",
+      "e": "Chen Hao lost his temper too. \"If I didn't care about you, why would I come running here every day after work?\""
+     },
+     {
+      "s": "“ 那 你 以后 别 来 了 ！ ” 话 一 出口 ， 晓雨 就 后悔 了 ， 可是 陈浩 已经 走 了 出去 。",
+      "e": "\"Then don't come any more!\" Xiaoyu regretted it the moment the words were out, but Chen Hao had already walked out."
+     },
+     {
+      "s": "她 急忙 跑 到 门口 。 外面 下 着 雨 ， 街 上 一 个 人 也 没有 。",
+      "e": "She hurried to the door. It was raining outside, and there was no one in the street."
+     },
+     {
+      "s": "“ 唉 ， 两 个 孩子 情绪 都 不 好 。 ” 姥姥 在 楼上 轻声 说 。 晓雨 看 着 空空 的 茶馆 ， 第一 次 问 自己 ： 留 下来 ， 是不是 一 个 失误 ？",
+      "e": "\"Oh dear, both children are upset,\" Grandma said softly upstairs. Xiaoyu looked at the empty teahouse and asked herself for the first time: was it a mistake to stay?"
+     }
+    ],
+    "qs": [
+     {
+      "q": "陈浩认为茶馆最多还能开多久？",
+      "o": [
+       "半年",
+       "一个月",
+       "两年"
+      ],
+      "a": 0
+     },
+     {
+      "q": "陈浩建议晓雨怎么做？",
+      "o": [
+       "换一张菜单",
+       "找更多朋友帮忙",
+       "回上海上班"
+      ],
+      "a": 2
+     },
+     {
+      "q": "陈浩走了以后，晓雨觉得怎么样？",
+      "o": [
+       "很高兴",
+       "很后悔",
+       "很奇怪"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  },
+  {
+   "en": "Letters and memories",
+   "zh": "信与回忆",
+   "lessons": [
+    {
+     "en": "The box in the old room",
+     "zh": "旧屋子里的箱子",
+     "words": [
+      {
+       "k": "好奇",
+       "g": "curious",
+       "s": "孩子 对 什么 都 很 好奇 ， 总是 问 为什么 。",
+       "e": "Children are curious about everything and are always asking why.",
+       "x": [
+        "熟练",
+        "无奈"
+       ]
+      },
+      {
+       "k": "轻易",
+       "g": "easily, lightly, rashly",
+       "s": "这 个 机会 来 得 不 容易 ， 你 不要 轻易 放弃 。",
+       "e": "This opportunity was hard to come by, so don't give it up lightly.",
+       "x": [
+        "偶然",
+        "连忙"
+       ]
+      },
+      {
+       "k": "胆小",
+       "g": "timid, easily scared",
+       "s": "妹妹 很 胆小 ， 晚上 不 敢 一 个 人 睡 。",
+       "e": "My little sister is timid and doesn't dare sleep alone at night.",
+       "x": [
+        "勤奋",
+        "能干"
+       ]
+      },
+      {
+       "k": "可怕",
+       "g": "frightening, terrible",
+       "s": "那 个 电影 太 可怕 了 ， 我 看 完 不 敢 关 灯 。",
+       "e": "That film was so frightening that I didn't dare turn off the light afterwards.",
+       "x": [
+        "虚心",
+        "灵活"
+       ]
+      },
+      {
+       "k": "呀",
+       "g": "(surprise) oh!, ah!",
+       "s": "呀 ， 外面 下 雪 了 ， 你们 快 来 看 ！",
+       "e": "Oh, it's snowing outside. Come and look, quick!",
+       "x": [
+        "吗",
+        "呢"
+       ]
+      },
+      {
+       "k": "模糊",
+       "g": "blurred, unclear; to blur",
+       "s": "照片 太 旧 了 ， 上面 的 人 已经 很 模糊 。",
+       "e": "The photo is so old that the people in it are now very blurred.",
+       "x": [
+        "专心",
+        "勤奋"
+       ]
+      },
+      {
+       "k": "完整",
+       "g": "complete, intact",
+       "s": "这 本 旧书 还 很 完整 ， 一 页 也 没有 少 。",
+       "e": "This old book is still complete, without a single page missing.",
+       "x": [
+        "坚强",
+        "疯狂"
+       ]
+      },
+      {
+       "k": "想象",
+       "g": "to imagine",
+       "s": "我 不 敢 想象 没有 手机 的 生活 会 怎么样 。",
+       "e": "I daren't imagine what life without a mobile phone would be like.",
+       "x": [
+        "催",
+        "失误"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "忍不住 + verb",
+      "n": "\"Can't help doing\". The action happens because the speaker cannot hold it back: 忍不住笑了. A verb must follow, or 忍不住了 can stand alone.",
+      "ex": [
+       {
+        "s": "看到 那 张 照片 ， 她 忍不住 笑 了 。",
+        "e": "When she saw that photo, she couldn't help laughing."
+       },
+       {
+        "s": "我 太 好奇 了 ， 忍不住 问 了 他 很多 问题 。",
+        "e": "I was so curious that I couldn't help asking him a lot of questions."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "妹妹",
+       "s": "哥 ， 这 间 屋子 好 黑 ， 真 可怕 。",
+       "e": "This room is so dark. It's scary."
+      },
+      {
+       "w": "哥哥",
+       "s": "你 也 太 胆小 了 。 看 ， 这儿 有 个 旧 箱子 ！",
+       "e": "You're such a coward. Look, there's an old box here!"
+      },
+      {
+       "w": "妹妹",
+       "s": "呀 ， 里面 会 是 什么 ？ 我 好 好奇 ！",
+       "e": "Oh, what could be inside? I'm so curious!"
+      },
+      {
+       "w": "哥哥",
+       "s": "你 想象 一下 ， 说不定 有 很多 钱 呢 。",
+       "e": "Just imagine, there might be a lot of money."
+      },
+      {
+       "w": "妹妹",
+       "s": "别 轻易 动 ， 先 去 问问 爷爷 吧 。",
+       "e": "Don't touch it just like that. Let's go and ask Grandpa first."
+      },
+      {
+       "w": "哥哥",
+       "s": "我 忍不住 了 …… 是 一 张 照片 ， 有点儿 模糊 。",
+       "e": "I can't help it... It's a photo, a bit blurred."
+      },
+      {
+       "w": "妹妹",
+       "s": "你 看 ， 这 个 小 男孩儿 多 像 爷爷 ！",
+       "e": "Look how much this little boy looks like Grandpa!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "妹妹让哥哥先做什么？",
+       "o": [
+        "打开灯",
+        "问爷爷",
+        "关上门"
+       ],
+       "a": 1
+      },
+      {
+       "q": "箱子里有什么？",
+       "o": [
+        "很多钱",
+        "一封信",
+        "一张照片"
+       ],
+       "a": 2
+      }
+     ]
+    },
+    {
+     "en": "Tears over a novel",
+     "zh": "感人的小说",
+     "words": [
+      {
+       "k": "泪水",
+       "g": "tears",
+       "s": "她 的 眼睛 里 都 是 泪水 ， 但是 没有 哭 出来 。",
+       "e": "Her eyes were full of tears, but she didn't cry.",
+       "x": [
+        "目光",
+        "命运"
+       ]
+      },
+      {
+       "k": "眼泪",
+       "g": "tears",
+       "s": "他 一边 哭 ， 一边 用 手 擦 眼泪 。",
+       "e": "He cried and wiped away his tears with his hand.",
+       "x": [
+        "脸色",
+        "目光"
+       ]
+      },
+      {
+       "k": "泪",
+       "g": "tear(s)",
+       "s": "看 到 这里 ， 很多 观众 都 流 下 了 泪 。",
+       "e": "At this point many of the audience shed tears.",
+       "x": [
+        "眼",
+        "命"
+       ]
+      },
+      {
+       "k": "痛苦",
+       "g": "painful, suffering",
+       "s": "跟 女朋友 分手 以后 ， 他 心里 非常 痛苦 。",
+       "e": "After breaking up with his girlfriend he was in great pain inside.",
+       "x": [
+        "勤奋",
+        "熟练"
+       ]
+      },
+      {
+       "k": "想念",
+       "g": "to miss, to long for",
+       "s": "在 国外 的 时候 ， 我 最 想念 妈妈 做 的 菜 。",
+       "e": "When I was abroad, what I missed most was my mum's cooking.",
+       "x": [
+        "失眠",
+        "催"
+       ]
+      },
+      {
+       "k": "遗憾",
+       "g": "regret; regrettable",
+       "s": "没 能 见 到 他 最后 一 面 ， 是 我 一生 的 遗憾 。",
+       "e": "Not being able to see him one last time is the regret of my life.",
+       "x": [
+        "好运",
+        "奇迹"
+       ]
+      },
+      {
+       "k": "平静",
+       "g": "calm, peaceful",
+       "s": "风 停 了 ， 海面 又 变 得 很 平静 。",
+       "e": "The wind dropped, and the surface of the sea grew calm again.",
+       "x": [
+        "忙碌",
+        "勤奋"
+       ]
+      },
+      {
+       "k": "独自",
+       "g": "alone, by oneself",
+       "s": "朋友 们 都 走 了 ， 他 独自 坐 在 海边 。",
+       "e": "His friends had all left, and he sat alone by the sea.",
+       "x": [
+        "互相",
+        "全力"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "哪怕……也……",
+      "n": "\"Even if …, still …\". 哪怕 introduces an extreme case, real or imagined, and 也 (or 都) must follow in the second part. It is more colloquial than 即使.",
+      "ex": [
+       {
+        "s": "哪怕 只 写 几 句 话 ， 他 也 要 给 家 里 写 信 。",
+        "e": "Even if it's only a few sentences, he insists on writing home."
+       },
+       {
+        "s": "哪怕 再 痛苦 ， 生活 也 要 继续 。",
+        "e": "No matter how painful it is, life has to go on."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "小丽",
+       "s": "你 怎么 了 ？ 眼睛 里 都 是 泪水 。",
+       "e": "What's wrong? Your eyes are full of tears."
+      },
+      {
+       "w": "小红",
+       "s": "这 本 小说 太 感人 了 ， 我 的 眼泪 停 不 下来 。",
+       "e": "This novel is so moving, I can't stop crying."
+      },
+      {
+       "w": "小丽",
+       "s": "讲 的 是 什么 故事 ？",
+       "e": "What's the story about?"
+      },
+      {
+       "w": "小红",
+       "s": "一 个 老人 独自 住 在 海边 ， 每天 给 妻子 写 信 。",
+       "e": "An old man lives alone by the sea and writes to his wife every day."
+      },
+      {
+       "w": "小丽",
+       "s": "他 妻子 在 哪儿 ？",
+       "e": "Where is his wife?"
+      },
+      {
+       "w": "小红",
+       "s": "已经 不 在 了 。 他 太 想念 她 ， 哪怕 生病 也 要 写 。",
+       "e": "She has passed away. He misses her so much that he writes even when he's ill."
+      },
+      {
+       "w": "小丽",
+       "s": "那 他 一定 很 痛苦 。",
+       "e": "Then he must be suffering a lot."
+      },
+      {
+       "w": "小红",
+       "s": "不 ， 信 里 的 话 都 很 平静 ， 所以 我 更 想 哭 。",
+       "e": "No, the words in his letters are all very calm, and that makes me want to cry even more."
+      }
+     ],
+     "qs": [
+      {
+       "q": "老人每天做什么？",
+       "o": [
+        "给妻子写信",
+        "去海里游泳",
+        "读一本小说"
+       ],
+       "a": 0
+      },
+      {
+       "q": "老人信里的话怎么样？",
+       "o": [
+        "很幽默",
+        "很生气",
+        "很平静"
+       ],
+       "a": 2
+      }
+     ]
+    },
+    {
+     "en": "Meeting by chance",
+     "zh": "偶然相遇",
+     "words": [
+      {
+       "k": "命运",
+       "g": "fate, destiny",
+       "s": "他 相信 ， 只要 努力 ， 就 能 改变 自己 的 命运 。",
+       "e": "He believes that as long as he works hard, he can change his fate.",
+       "x": [
+        "泪水",
+        "年龄"
+       ]
+      },
+      {
+       "k": "命1",
+       "g": "life",
+       "s": "医生 及时 赶 到 ， 才 救 了 他 一 命 。",
+       "e": "The doctor got there in time and saved his life.",
+       "x": [
+        "泪",
+        "眼"
+       ]
+      },
+      {
+       "k": "偶然",
+       "g": "accidental, by chance",
+       "s": "那 天 在 机场 遇到 老 同学 ， 完全 是 偶然 的 。",
+       "e": "Running into my old classmate at the airport that day was pure chance.",
+       "x": [
+        "虚心",
+        "灵活"
+       ]
+      },
+      {
+       "k": "陌生",
+       "g": "unfamiliar, strange",
+       "s": "刚 到 这 个 城市 时 ， 这里 的 一切 都 很 陌生 。",
+       "e": "When I first came to this city, everything here was unfamiliar.",
+       "x": [
+        "虚心",
+        "专心"
+       ]
+      },
+      {
+       "k": "目光",
+       "g": "gaze, look",
+       "s": "门 一 开 ， 大家 的 目光 都 转 向 了 她 。",
+       "e": "When the door opened, everyone's gaze turned to her.",
+       "x": [
+        "命运",
+        "身材"
+       ]
+      },
+      {
+       "k": "眼",
+       "g": "eye; (measure word) a look, a glance",
+       "s": "他 看 了 我 一 眼 ， 什么 也 没 说 就 走 了 。",
+       "e": "He glanced at me and left without saying anything.",
+       "x": [
+        "口",
+        "命"
+       ]
+      },
+      {
+       "k": "幸运",
+       "g": "lucky; good luck",
+       "s": "你 真 幸运 ， 最后 一 张 票 让 你 买 到 了 。",
+       "e": "You're so lucky, you got the last ticket.",
+       "x": [
+        "不幸",
+        "模糊"
+       ]
+      },
+      {
+       "k": "不幸",
+       "g": "unfortunate; misfortune",
+       "s": "他 小时候 很 不幸 ， 很 早 就 失去 了 父母 。",
+       "e": "He had an unfortunate childhood and lost his parents very early.",
+       "x": [
+        "幸运",
+        "熟练"
+       ]
+      },
+      {
+       "k": "微笑",
+       "g": "to smile; smile",
+       "s": "她 微笑 着 对 客人 说 ： “ 欢迎 您 再 来 ！ ”",
+       "e": "Smiling, she said to the customer, \"Do come again!\"",
+       "x": [
+        "失眠",
+        "失误"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "偶然 vs 偶尔",
+      "n": "偶然 means \"by chance, unexpectedly\" and can be an adjective (很偶然). 偶尔 means \"occasionally\" and describes how often something happens. Don't mix up chance and frequency.",
+      "ex": [
+       {
+        "s": "这 封 信 是 我 偶然 发现 的 。",
+        "e": "I found this letter by chance."
+       },
+       {
+        "s": "我 偶尔 去 那 家 茶馆 坐坐 。",
+        "e": "I occasionally go and sit in that teahouse for a while."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "记者",
+       "s": "李 奶奶 ， 您 和 您 丈夫 是 怎么 认识 的 ？",
+       "e": "Granny Li, how did you and your husband meet?"
+      },
+      {
+       "w": "李奶奶",
+       "s": "很 偶然 。 我 掉 进 河 里 ， 他 救 了 我 一 命 。",
+       "e": "Quite by chance. I fell into a river, and he saved my life."
+      },
+      {
+       "w": "记者",
+       "s": "你们 以前 见 过 吗 ？",
+       "e": "Had you met before?"
+      },
+      {
+       "w": "李奶奶",
+       "s": "没有 ， 我们 完全 是 陌生人 。",
+       "e": "No, we were complete strangers."
+      },
+      {
+       "w": "记者",
+       "s": "您 看 到 他 的 第一 眼 ， 是 什么 感觉 ？",
+       "e": "What did you feel when you first set eyes on him?"
+      },
+      {
+       "w": "李奶奶",
+       "s": "他 全身 是 水 ， 却 微笑 着 问 我 冷 不 冷 。",
+       "e": "He was soaked through, yet he smiled and asked if I was cold."
+      },
+      {
+       "w": "记者",
+       "s": "掉 进 河 里 是 不幸 ， 遇到 他 是 幸运 。",
+       "e": "Falling into the river was unlucky, but meeting him was lucky."
+      },
+      {
+       "w": "李奶奶",
+       "s": "是 啊 ， 这 大概 就是 命运 吧 。",
+       "e": "Yes, I suppose that's fate."
+      }
+     ],
+     "qs": [
+      {
+       "q": "李奶奶和丈夫是怎么认识的？",
+       "o": [
+        "朋友介绍的",
+        "他救了她",
+        "他们是同学"
+       ],
+       "a": 1
+      },
+      {
+       "q": "丈夫当时问了她什么？",
+       "o": [
+        "冷不冷",
+        "叫什么名字",
+        "家在哪儿"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "Back on his feet",
+     "zh": "重新站起来",
+     "words": [
+      {
+       "k": "坚强",
+       "g": "strong (in character), tough",
+       "s": "她 很 坚强 ， 遇到 再 大 的 困难 也 没 哭 过 。",
+       "e": "She's strong and has never cried, however great the difficulty.",
+       "x": [
+        "胆小",
+        "模糊"
+       ]
+      },
+      {
+       "k": "疼痛",
+       "g": "painful; pain",
+       "s": "吃 了 药 以后 ， 他 腿 上 的 疼痛 减轻 了 。",
+       "e": "After he took the medicine, the pain in his leg eased.",
+       "x": [
+        "勇气",
+        "目光"
+       ]
+      },
+      {
+       "k": "勇气",
+       "g": "courage",
+       "s": "他 终于 有 勇气 在 大家 面前 唱 歌 了 。",
+       "e": "He finally has the courage to sing in front of everyone.",
+       "x": [
+        "泪水",
+        "脸色"
+       ]
+      },
+      {
+       "k": "奇迹",
+       "g": "miracle",
+       "s": "病 得 这么 重 还 能 活 下来 ， 真 是 个 奇迹 。",
+       "e": "To survive such a serious illness really is a miracle.",
+       "x": [
+        "毛病",
+        "失误"
+       ]
+      },
+      {
+       "k": "了不起",
+       "g": "amazing, remarkable",
+       "s": "爷爷 七十 岁 还 在 学 外语 ， 真 了不起 ！",
+       "e": "Grandpa is still learning a foreign language at seventy. Amazing!",
+       "x": [
+        "胆小",
+        "陌生"
+       ]
+      },
+      {
+       "k": "乐观",
+       "g": "optimistic",
+       "s": "虽然 病 得 很 重 ， 他 还是 很 乐观 ， 每天 都 笑 。",
+       "e": "Although he's seriously ill, he's still optimistic and smiles every day.",
+       "x": [
+        "消极",
+        "陌生"
+       ]
+      },
+      {
+       "k": "刺激",
+       "g": "to stimulate, to upset; exciting; stimulus",
+       "s": "他 每 次 去 游乐园 都 坐 过山车 ， 觉得 特别 刺激 。",
+       "e": "Every time he goes to the amusement park he rides the roller coaster; he finds it really thrilling.",
+       "x": [
+        "勤奋",
+        "虚心"
+       ]
+      },
+      {
+       "k": "不良",
+       "g": "bad, harmful, unhealthy",
+       "s": "躺 着 看 手机 是 一 种 不良 习惯 ， 对 眼睛 不 好 。",
+       "e": "Looking at your phone lying down is a bad habit that harms your eyes.",
+       "x": [
+        "幸运",
+        "坚强"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "再……也……",
+      "n": "\"No matter how …, still …\". 再 comes before an adjective or verb and marks an extreme degree; 也 introduces what does not change. It is a compact form of 无论多么……也…….",
+      "ex": [
+       {
+        "s": "再 难 的 事 ， 他 也 不 怕 。",
+        "e": "However hard something is, he isn't afraid."
+       },
+       {
+        "s": "你 再 着急 也 没有 用 。",
+        "e": "However worried you are, it won't help."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "护士",
+       "s": "今天 感觉 怎么样 ？ 疼痛 减轻 了 吗 ？",
+       "e": "How are you feeling today? Is the pain any less?"
+      },
+      {
+       "w": "病人",
+       "s": "好 多 了 。 昨天 我 走 了 十 步 ！",
+       "e": "Much better. Yesterday I walked ten steps!"
+      },
+      {
+       "w": "护士",
+       "s": "真 了不起 ！ 三 个 月 前 你 还 站 不 起来 呢 。",
+       "e": "Amazing! Three months ago you couldn't even stand up."
+      },
+      {
+       "w": "病人",
+       "s": "大家 都 说 是 奇迹 ， 其实 是 再 疼 我 也 练 。",
+       "e": "Everyone calls it a miracle, but really it's that I train however much it hurts."
+      },
+      {
+       "w": "护士",
+       "s": "你 真 坚强 ， 也 很 乐观 。",
+       "e": "You're really strong, and optimistic too."
+      },
+      {
+       "w": "病人",
+       "s": "出院 以后 ， 我 还 想 去 爬 雪山 ， 多 刺激 ！",
+       "e": "When I get out of hospital I want to climb a snowy mountain. How thrilling!"
+      },
+      {
+       "w": "护士",
+       "s": "你 可 真 有 勇气 ！ 先 别 抽烟 了 ， 好 吗 ？",
+       "e": "You've certainly got courage! But stop smoking first, will you?"
+      },
+      {
+       "w": "病人",
+       "s": "好 ， 好 ， 这 个 不良 习惯 ， 我 一定 改 。",
+       "e": "All right, all right, I'll definitely break that bad habit."
+      }
+     ],
+     "qs": [
+      {
+       "q": "病人昨天做了什么？",
+       "o": [
+        "走了十步",
+        "爬了雪山",
+        "出院了"
+       ],
+       "a": 0
+      },
+      {
+       "q": "护士让病人先做什么？",
+       "o": [
+        "多睡觉",
+        "多吃药",
+        "不要抽烟"
+       ],
+       "a": 2
+      }
+     ]
+    }
+   ],
+   "story": {
+    "en": "The Box Is Opened",
+    "zh": "打开的盒子",
+    "p": [
+     {
+      "s": "和 陈浩 吵 完 以后 ， 晓雨 每天 独自 收拾 茶馆 。 一 天 ， 她 擦 墙 上 的 老 钟 ， 偶然 发现 后面 挂 着 一 把 小 钥匙 。",
+      "e": "After the quarrel with Chen Hao, Xiaoyu tidied the teahouse alone each day. One day, as she was wiping the old clock on the wall, she happened to find a small key hanging behind it."
+     },
+     {
+      "s": "她 马上 想到 了 那 个 打 不 开 的 木 盒子 。",
+      "e": "She thought at once of the wooden box that wouldn't open."
+     },
+     {
+      "s": "她 很 好奇 ， 可是 不 敢 轻易 打开 ， 就 拿 着 钥匙 去 找 姥姥 。",
+      "e": "She was curious, but she didn't dare open it just like that, so she took the key to Grandma."
+     },
+     {
+      "s": "姥姥 看 了 一 眼 钥匙 ， 目光 停 在 盒子 上 ， 很 久 才 说 ： “ 你 打开 吧 ， 我 没有 这 个 勇气 。 ”",
+      "e": "Grandma glanced at the key. Her gaze rested on the box, and it was a long time before she spoke. \"You open it. I haven't the courage.\""
+     },
+     {
+      "s": "盒子 开 了 。 里面 没有 钱 ， 只有 十几 封 旧 信 ， 有些 字 已经 模糊 了 。",
+      "e": "The box opened. There was no money inside, only a dozen or so old letters, some of the writing already blurred."
+     },
+     {
+      "s": "晓雨 拿 起 一 封 ， 小声 读 ： “ 今天 山 上 下 雨 ， 我 又 想念 茶馆 的 灯光 。 走 的 时候 没有 说 再见 ， 是 我 最 大 的 遗憾 。 ”",
+      "e": "Xiaoyu picked one up and read quietly: \"It's raining in the mountains today, and again I miss the lights of the teahouse. Leaving without saying goodbye is my greatest regret.\""
+     },
+     {
+      "s": "信 的 最后 ， 是 一 个 陌生 的 名字 ： 周明 。",
+      "e": "At the end of the letter was an unfamiliar name: Zhou Ming."
+     },
+     {
+      "s": "“ 姥姥 ， 周明 是 谁 ？ ”",
+      "e": "\"Grandma, who is Zhou Ming?\""
+     },
+     {
+      "s": "姥姥 的 声音 很 平静 ， 眼睛 里 却 有 泪水 ： “ 茶 凉 了 ， 我 去 换 一 杯 。 ”",
+      "e": "Grandma's voice was calm, but there were tears in her eyes. \"The tea's gone cold. I'll go and get a fresh cup.\""
+     }
+    ],
+    "qs": [
+     {
+      "q": "晓雨在哪儿发现了钥匙？",
+      "o": [
+       "桌子下面",
+       "老钟后面",
+       "姥姥的房间里"
+      ],
+      "a": 1
+     },
+     {
+      "q": "盒子里有什么？",
+      "o": [
+       "一些旧信",
+       "很多钱",
+       "一套茶杯"
+      ],
+      "a": 0
+     },
+     {
+      "q": "晓雨问周明是谁，姥姥怎么做？",
+      "o": [
+       "生气地走了",
+       "讲了一个故事",
+       "没有回答"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  },
+  {
+   "en": "Moving forward",
+   "zh": "向前走",
+   "lessons": [
+    {
+     "en": "Make the first call",
+     "zh": "先打个电话",
+     "words": [
+      {
+       "k": "主动",
+       "g": "on one's own initiative, proactive",
+       "s": "他 主动 帮 老人 拿 行李 ， 老人 很 感动 。",
+       "e": "He offered to carry the old man's luggage, and the old man was touched.",
+       "x": [
+        "消极",
+        "模糊"
+       ]
+      },
+      {
+       "k": "自觉",
+       "g": "self-disciplined, conscientious; to be aware of",
+       "s": "这 孩子 很 自觉 ， 不用 父母 说 就 去 写 作业 。",
+       "e": "This child is self-disciplined and does homework without being told.",
+       "x": [
+        "调皮",
+        "陌生"
+       ]
+      },
+      {
+       "k": "连忙",
+       "g": "promptly, at once",
+       "s": "看见 老人 上 车 ， 她 连忙 站 起来 让 座 。",
+       "e": "Seeing an old man get on the bus, she quickly stood up to give him her seat.",
+       "x": [
+        "偶然",
+        "难道"
+       ]
+      },
+      {
+       "k": "无奈",
+       "g": "to have no choice, helpless; but unfortunately",
+       "s": "地铁 已经 停 了 ， 他 很 无奈 ， 只好 走 路 回 家 。",
+       "e": "The underground had stopped running, and with no other option he had to walk home.",
+       "x": [
+        "熟练",
+        "幸运"
+       ]
+      },
+      {
+       "k": "哎",
+       "g": "(getting attention, surprise) hey",
+       "s": "哎 ， 你 等 一下 ， 你 的 书包 忘 拿 了 ！",
+       "e": "Hey, wait a moment, you've forgotten your school bag!",
+       "x": [
+        "吧",
+        "吗"
+       ]
+      },
+      {
+       "k": "表情",
+       "g": "(facial) expression",
+       "s": "一 看 他 的 表情 ， 我 就 知道 他 没 说 真话 。",
+       "e": "One look at his expression told me he wasn't telling the truth.",
+       "x": [
+        "命运",
+        "身材"
+       ]
+      },
+      {
+       "k": "心态",
+       "g": "mindset, attitude",
+       "s": "比赛 时 心态 很 重要 ， 不要 总 想 着 输赢 。",
+       "e": "Your mindset is important in a match; don't keep thinking about winning or losing.",
+       "x": [
+        "泪水",
+        "脸色"
+       ]
+      },
+      {
+       "k": "静",
+       "g": "quiet, still; to calm down",
+       "s": "老师 一 进来 ， 教室 里 马上 就 静 了 下来 。",
+       "e": "As soon as the teacher came in, the classroom went quiet.",
+       "x": [
+        "丑",
+        "追"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "何必……呢",
+      "n": "\"Why bother; there's no need to …\". A rhetorical question that gently advises someone against doing something. 何必呢 can also stand alone. It isn't used to ask for a real reason.",
+      "ex": [
+       {
+        "s": "大家 都 是 朋友 ， 何必 这么 客气 呢 ？",
+        "e": "We're all friends. Why be so polite?"
+       },
+       {
+        "s": "事情 已经 过去 了 ， 你 何必 难过 呢 ？",
+        "e": "It's all in the past. Why be sad about it?"
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "小刘",
+       "s": "哎 ， 你 还 在 生 他 的 气 ？",
+       "e": "Hey, are you still angry with him?"
+      },
+      {
+       "w": "小张",
+       "s": "我 一 想 起 他 那 个 表情 ， 就 不 高兴 。",
+       "e": "Every time I think of that look on his face, I get annoyed."
+      },
+      {
+       "w": "小刘",
+       "s": "都 是 好 朋友 ， 何必 呢 ？ 你 主动 打 个 电话 吧 。",
+       "e": "You're good friends, so why keep it up? Make the first move and call him."
+      },
+      {
+       "w": "小张",
+       "s": "错 的 是 他 ， 他 应该 自觉 一点儿 。",
+       "e": "He's the one in the wrong. He should know what to do without being told."
+      },
+      {
+       "w": "小刘",
+       "s": "你 先 静 下来 ， 换 个 心态 想 一 想 。",
+       "e": "Calm down first and try looking at it with a different attitude."
+      },
+      {
+       "w": "小张",
+       "s": "我 真 拿 你 没 办法 …… 好 吧 ， 我 打 。",
+       "e": "You're impossible... All right, I'll call."
+      },
+      {
+       "w": "小刘",
+       "s": "你 看 ， 他 正好 给 你 打 来 了 ！",
+       "e": "Look, he's calling you right now!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "小刘建议小张做什么？",
+       "o": [
+        "换一个手机",
+        "主动打电话",
+        "请朋友吃饭"
+       ],
+       "a": 1
+      },
+      {
+       "q": "最后谁先打了电话？",
+       "o": [
+        "小张",
+        "小刘",
+        "小张的朋友"
+       ],
+       "a": 2
+      }
+     ]
+    },
+    {
+     "en": "A plan worth fighting for",
+     "zh": "完善计划",
+     "words": [
+      {
+       "k": "追求",
+       "g": "to pursue, to seek",
+       "s": "年轻人 应该 勇敢 地 追求 自己 的 梦想 。",
+       "e": "Young people should bravely pursue their dreams.",
+       "x": [
+        "催",
+        "失误"
+       ]
+      },
+      {
+       "k": "决心",
+       "g": "determination, resolution; to be determined",
+       "s": "他 下 了 决心 ， 从 明天 开始 每天 锻炼 。",
+       "e": "He has made up his mind to exercise every day from tomorrow.",
+       "x": [
+        "情绪",
+        "运气"
+       ]
+      },
+      {
+       "k": "全力",
+       "g": "all one's strength; with full effort",
+       "s": "请 大家 放心 ， 我们 会 全力 帮助 你们 。",
+       "e": "Please don't worry, everyone; we'll do everything we can to help you.",
+       "x": [
+        "偶然",
+        "轻易"
+       ]
+      },
+      {
+       "k": "尽力",
+       "g": "to do one's best",
+       "s": "结果 不 重要 ， 只要 你 尽力 了 就 好 。",
+       "e": "The result isn't important, as long as you did your best.",
+       "x": [
+        "失误",
+        "沉默"
+       ]
+      },
+      {
+       "k": "完善",
+       "g": "complete, well-developed; to improve, to perfect",
+       "s": "这 个 计划 还 不够 完善 ， 需要 再 改 一 改 。",
+       "e": "This plan isn't fully worked out yet and needs a bit more revision.",
+       "x": [
+        "坚强",
+        "勤奋"
+       ]
+      },
+      {
+       "k": "愿望",
+       "g": "wish, desire",
+       "s": "她 最 大 的 愿望 是 去 世界 各地 旅行 。",
+       "e": "Her greatest wish is to travel all over the world.",
+       "x": [
+        "毛病",
+        "脸色"
+       ]
+      },
+      {
+       "k": "单一",
+       "g": "single, lacking variety",
+       "s": "这 家 店 的 商品 太 单一 了 ， 只 卖 一 种 帽子 。",
+       "e": "This shop's goods lack variety; it sells only one kind of hat.",
+       "x": [
+        "丰富",
+        "勤奋"
+       ]
+      },
+      {
+       "k": "灵活",
+       "g": "flexible; nimble",
+       "s": "我们 的 上班 时间 很 灵活 ， 八 点 到 十 点 来 都 行 。",
+       "e": "Our working hours are flexible; you can come in any time from eight to ten.",
+       "x": [
+        "虚心",
+        "坚强"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "为……而……",
+      "n": "Links a purpose or cause to an action: \"for the sake of / because of … do …\". It is rather formal. The purpose or cause goes after 为 and the verb after 而.",
+      "ex": [
+       {
+        "s": "他 一直 在 为 自己 的 梦想 而 努力 。",
+        "e": "He has been working hard for his dream all along."
+       },
+       {
+        "s": "别 为 这 点儿 小事 而 生气 。",
+        "e": "Don't get angry over such a small thing."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "经理",
+       "s": "小高 ， 你 的 计划 我 看 了 ， 还 不够 完善 。",
+       "e": "Xiao Gao, I've read your plan. It isn't fully worked out yet."
+      },
+      {
+       "w": "小高",
+       "s": "您 觉得 哪里 有 问题 ？",
+       "e": "Where do you think the problems are?"
+      },
+      {
+       "w": "经理",
+       "s": "产品 太 单一 ， 服务 时间 也 不够 灵活 。",
+       "e": "The products lack variety, and the service hours aren't flexible enough."
+      },
+      {
+       "w": "小高",
+       "s": "时间 有点儿 紧 ， 不过 我 会 尽力 改 好 。",
+       "e": "Time is a bit tight, but I'll do my best to fix it."
+      },
+      {
+       "w": "经理",
+       "s": "你 为什么 一定 要 做 这 个 项目 ？",
+       "e": "Why are you so set on doing this project?"
+      },
+      {
+       "w": "小高",
+       "s": "让 老人 也 能 轻松 上网 ， 是 我 的 愿望 。",
+       "e": "It's my wish to make it easy for old people to get online too."
+      },
+      {
+       "w": "经理",
+       "s": "好 ， 有 这 个 决心 就 行 ， 公司 会 全力 支持 你 。",
+       "e": "Good. That determination is what counts. The company will back you fully."
+      }
+     ],
+     "qs": [
+      {
+       "q": "经理觉得产品有什么问题？",
+       "o": [
+        "太单一",
+        "太贵",
+        "质量不好"
+       ],
+       "a": 0
+      },
+      {
+       "q": "小高的愿望是什么？",
+       "o": [
+        "当经理",
+        "开一家网店",
+        "让老人轻松上网"
+       ],
+       "a": 2
+      }
+     ]
+    },
+    {
+     "en": "At the match",
+     "zh": "看球赛",
+     "words": [
+      {
+       "k": "运气",
+       "g": "luck",
+       "s": "今天 运气 真 好 ， 一 出门 就 打 到 了 车 。",
+       "e": "I was really lucky today and got a taxi as soon as I went out.",
+       "x": [
+        "身材",
+        "难度"
+       ]
+      },
+      {
+       "k": "好运",
+       "g": "good luck",
+       "s": "听说 你 明天 要 参加 面试 ， 祝 你 好运 ！",
+       "e": "I hear you have an interview tomorrow. Good luck!",
+       "x": [
+        "失误",
+        "不幸"
+       ]
+      },
+      {
+       "k": "期待",
+       "g": "to look forward to, to expect",
+       "s": "孩子 们 都 在 期待 着 新年 的 到来 。",
+       "e": "The children are all looking forward to the New Year.",
+       "x": [
+        "催",
+        "失误"
+       ]
+      },
+      {
+       "k": "疯狂",
+       "g": "crazy, wild",
+       "s": "那 位 歌手 一 出来 ， 观众 们 就 疯狂 地 喊 了 起来 。",
+       "e": "As soon as the singer came out, the audience started screaming wildly.",
+       "x": [
+        "谨慎",
+        "单一"
+       ]
+      },
+      {
+       "k": "追",
+       "g": "to chase, to run after",
+       "s": "小狗 在 前面 跑 ， 孩子 在 后面 追 。",
+       "e": "The puppy ran ahead and the child chased after it.",
+       "x": [
+        "迷",
+        "静"
+       ]
+      },
+      {
+       "k": "哈",
+       "g": "(laughter, delight) ha!",
+       "s": "哈 ， 我 终于 赢 了 你 一 次 ！",
+       "e": "Ha, I've finally beaten you for once!",
+       "x": [
+        "唉",
+        "吗"
+       ]
+      },
+      {
+       "k": "难得",
+       "g": "rare, hard to come by; seldom",
+       "s": "他 工作 很 忙 ， 难得 有 时间 陪 孩子 玩 。",
+       "e": "He's busy with work and seldom has time to play with his child.",
+       "x": [
+        "连忙",
+        "急忙"
+       ]
+      },
+      {
+       "k": "哦",
+       "g": "(realization) oh, I see",
+       "s": "哦 ， 我 明白 了 ， 原来 是 这样 用 的 。",
+       "e": "Oh, I see now. So that's how you use it.",
+       "x": [
+        "吗",
+        "吧"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "幸亏……，要不……",
+      "n": "\"Luckily …, otherwise …\". 幸亏 introduces the lucky condition and usually starts the sentence; 要不 (or 不然, 否则) introduces the bad result that was avoided.",
+      "ex": [
+       {
+        "s": "幸亏 你 提醒 我 ， 要不 我 就 忘 了 。",
+        "e": "Luckily you reminded me, otherwise I'd have forgotten."
+       },
+       {
+        "s": "幸亏 带 了 伞 ， 要不 衣服 就 全 湿 了 。",
+        "e": "It's lucky I brought an umbrella, or my clothes would have got soaked."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "小李",
+       "s": "快 看 ， 红队 又 进 了 一 个 球 ， 追 上 了 ！",
+       "e": "Look, the red team has scored again. They've caught up!"
+      },
+      {
+       "w": "马克",
+       "s": "哦 ， 现在 是 二 比 二 。",
+       "e": "Oh, so it's two-all now."
+      },
+      {
+       "w": "小李",
+       "s": "你 听 ， 球迷 们 都 疯狂 了 ！",
+       "e": "Listen, the fans are going crazy!"
+      },
+      {
+       "w": "马克",
+       "s": "幸亏 你 有 票 ， 要不 我 只 能 在 家 看 。",
+       "e": "Luckily you had a ticket, otherwise I'd only be able to watch at home."
+      },
+      {
+       "w": "小李",
+       "s": "是 你 运气 好 ， 我 同事 今天 突然 有 事 。",
+       "e": "You're the lucky one. Something came up for my colleague today."
+      },
+      {
+       "w": "马克",
+       "s": "这样 的 机会 太 难得 了 ， 我 期待 了 好 几 年 ！",
+       "e": "It's such a rare chance. I've been looking forward to this for years!"
+      },
+      {
+       "w": "小李",
+       "s": "哈 ， 又 进 了 ！ 红队 赢 了 ！",
+       "e": "Ha, another goal! The red team has won!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "小李为什么有多的票？",
+       "o": [
+        "他买错了",
+        "票是免费的",
+        "他同事有事来不了"
+       ],
+       "a": 2
+      },
+      {
+       "q": "比赛的结果怎么样？",
+       "o": [
+        "红队输了",
+        "红队赢了",
+        "二比二"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "en": "A portrait",
+     "zh": "画像",
+     "words": [
+      {
+       "k": "享受",
+       "g": "to enjoy",
+       "s": "周末 他 喜欢 躺 在 草地 上 ， 享受 阳光 。",
+       "e": "At weekends he likes to lie on the grass and enjoy the sunshine.",
+       "x": [
+        "催",
+        "形容"
+       ]
+      },
+      {
+       "k": "好",
+       "g": "(hào) to be fond of, to be given to",
+       "s": "他 从小 就 好 学 ， 有 不 懂 的 地方 一定 要 问 。",
+       "e": "He has loved learning since he was little and always asks when he doesn't understand something.",
+       "x": [
+        "催",
+        "丑"
+       ]
+      },
+      {
+       "k": "迷",
+       "g": "to be crazy about, to be fascinated by",
+       "s": "他 最近 迷 上 了 京剧 ， 天天 跟 着 视频 学 。",
+       "e": "He's become obsessed with Peking opera lately and learns from videos every day.",
+       "x": [
+        "催",
+        "静"
+       ]
+      },
+      {
+       "k": "身材",
+       "g": "figure, build",
+       "s": "她 天天 去 健身房 ， 身材 一直 很 好 。",
+       "e": "She goes to the gym every day and has always had a good figure.",
+       "x": [
+        "难度",
+        "毛病"
+       ]
+      },
+      {
+       "k": "丑",
+       "g": "ugly",
+       "s": "这 只 小狗 虽然 长 得 丑 ， 但是 很 聪明 。",
+       "e": "This puppy may be ugly, but it's very clever.",
+       "x": [
+        "闲",
+        "静"
+       ]
+      },
+      {
+       "k": "形容",
+       "g": "to describe",
+       "s": "那里 的 景色 太 美 了 ， 我 不 知道 怎么 形容 。",
+       "e": "The scenery there was so beautiful that I don't know how to describe it.",
+       "x": [
+        "失眠",
+        "催"
+       ]
+      },
+      {
+       "k": "愿",
+       "g": "to wish, to hope; to be willing",
+       "s": "愿 你 在 新 的 一 年 里 身体 健康 ， 天天 快乐 。",
+       "e": "May you be healthy and happy every day in the new year.",
+       "x": [
+        "催",
+        "迷"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "verb + 来 + verb + 去",
+      "n": "\"Do again and again, back and forth\". It shows an action repeated many times, often before a conclusion or without much result: 想来想去, 找来找去. Both verbs must be the same.",
+      "ex": [
+       {
+        "s": "她 画 来 画 去 ， 还是 觉得 第一 张 最好 。",
+        "e": "She drew it over and over, but still thought the first one was the best."
+       },
+       {
+        "s": "我 想 来 想 去 ， 决定 留 在 北京 。",
+        "e": "I thought it over again and again and decided to stay in Beijing."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "王大爷",
+       "s": "晓雨 ， 你 画 的 这 个 人 是 谁 ？ 怎么 这么 丑 ？",
+       "e": "Xiaoyu, who's this you've drawn? Why so ugly?"
+      },
+      {
+       "w": "林晓雨",
+       "s": "王大爷 ， 这 是 您 啊 ！",
+       "e": "Uncle Wang, it's you!"
+      },
+      {
+       "w": "王大爷",
+       "s": "我 ？ 我 的 身材 有 这么 胖 吗 ？",
+       "e": "Me? Am I really that fat?"
+      },
+      {
+       "w": "林晓雨",
+       "s": "我 画 来 画 去 ， 就 这 张 最 像 。",
+       "e": "I drew it over and over, and this one is the best likeness."
+      },
+      {
+       "w": "王大爷",
+       "s": "你 怎么 对 画画儿 这么 着迷 ？",
+       "e": "What makes you so crazy about drawing?"
+      },
+      {
+       "w": "林晓雨",
+       "s": "画画儿 能 让 我 放松 ， 是 一 种 享受 。",
+       "e": "Drawing relaxes me. I really enjoy it."
+      },
+      {
+       "w": "王大爷",
+       "s": "那 你 怎么 形容 我 这 个 人 ？",
+       "e": "And how would you describe me as a person?"
+      },
+      {
+       "w": "林晓雨",
+       "s": "做 菜 第一 ， 说话 也 第一 ！",
+       "e": "Number one at cooking, and number one at talking!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "王大爷觉得画里的人怎么样？",
+       "o": [
+        "又高又瘦",
+        "又丑又胖",
+        "又年轻又帅"
+       ],
+       "a": 1
+      },
+      {
+       "q": "林晓雨为什么喜欢画画儿？",
+       "o": [
+        "能放松",
+        "能赚钱",
+        "能交朋友"
+       ],
+       "a": 0
+      }
+     ]
+    }
+   ],
+   "story": {
+    "en": "The Ugly Cake",
+    "zh": "丑蛋糕",
+    "p": [
+     {
+      "s": "已经 十 天 没有 陈浩 的 消息 了 。 晓雨 拿 起 手机 ， 写 了 几 句 道歉 的 话 ， 又 都 删 了 。",
+      "e": "There had been no word from Chen Hao for ten days. Xiaoyu picked up her phone, wrote a few words of apology, then deleted them all."
+     },
+     {
+      "s": "姥姥 静静 地 看 着 她 ： “ 有些 话 现在 不 说 ， 以后 就 没 机会 说 了 。 ”",
+      "e": "Grandma watched her quietly. \"If you don't say some things now, you won't get the chance to say them later.\""
+     },
+     {
+      "s": "晓雨 想到 那些 旧 信 ， 下 了 决心 ， 连忙 穿 上 外套 。 门 一 开 ， 她 却 看见 陈浩 站 在 外面 ， 手 里 拿 着 一 个 很 丑 的 蛋糕 。",
+      "e": "Xiaoyu thought of the old letters, made up her mind and quickly put on her coat. But when the door opened, there was Chen Hao standing outside with a very ugly cake in his hands."
+     },
+     {
+      "s": "“ 我 自己 做 的 。 ” 他 的 表情 很 无奈 ， “ 我 尽力 了 。 ”",
+      "e": "\"I made it myself,\" he said with a helpless look. \"I did my best.\""
+     },
+     {
+      "s": "“ 哈 ， 这 是 蛋糕 还是 石头 ？ ” 晓雨 笑 了 ， 然后 小声 说 ， “ 对不起 ， 那 天 我 太 过分 了 。 ”",
+      "e": "\"Ha, is that a cake or a stone?\" Xiaoyu laughed. Then she said quietly, \"I'm sorry. I went too far that day.\""
+     },
+     {
+      "s": "“ 我 也 不 对 ， 只 说 问题 ， 没 想 办法 。 ” 陈浩 主动 打开 电脑 ， “ 你 看 ， 茶馆 的 产品 太 单一 ， 时间 也 不够 灵活 ， 我们 一起 完善 吧 。 ”",
+      "e": "\"I was wrong too. I only talked about problems and didn't look for solutions.\" Without being asked, Chen Hao opened his laptop. \"Look, the teahouse's products lack variety and the hours aren't flexible enough. Let's improve things together.\""
+     },
+     {
+      "s": "两 个 人 聊 到 半夜 ， 丑 蛋糕 也 吃 完 了 。",
+      "e": "The two of them talked until midnight, and the ugly cake got eaten too."
+     },
+     {
+      "s": "陈浩 走 以前 ， 晓雨 给 他 看 了 信 上 的 名字 。 “ 周明 ？ 你 想 找 到 他 ？ ”",
+      "e": "Before Chen Hao left, Xiaoyu showed him the name on the letters. \"Zhou Ming? Do you want to find him?\""
+     },
+     {
+      "s": "晓雨 看 了 看 楼上 的 灯光 ： “ 嗯 。 我 觉得 ， 这 也 是 姥姥 的 愿望 。 ”",
+      "e": "Xiaoyu looked up at the light upstairs. \"Yes. And I think it's Grandma's wish too.\""
+     }
+    ],
+    "qs": [
+     {
+      "q": "陈浩带来了什么？",
+      "o": [
+       "一封旧信",
+       "一件外套",
+       "一个自己做的蛋糕"
+      ],
+      "a": 2
+     },
+     {
+      "q": "陈浩觉得自己哪里不对？",
+      "o": [
+       "只说问题，没想办法",
+       "没有给晓雨打电话",
+       "来得太晚了"
+      ],
+      "a": 0
+     },
+     {
+      "q": "晓雨觉得姥姥的愿望是什么？",
+      "o": [
+       "回上海",
+       "找到周明",
+       "学做蛋糕"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,2130 @@
+{
+ "theme": 12,
+ "units": [
+  {
+   "en": "Planning a music night",
+   "zh": "准备音乐晚会",
+   "lessons": [
+    {
+     "en": "The planning meeting",
+     "zh": "开会商量",
+     "words": [
+      {
+       "k": "召开",
+       "g": "to hold, to convene (a meeting)",
+       "s": "公司 明天 上午 召开 会议 ， 讨论 明年 的 计划 。",
+       "e": "The company is holding a meeting tomorrow morning to discuss next year's plans.",
+       "x": [
+        "打扮",
+        "羡慕"
+       ]
+      },
+      {
+       "k": "搞",
+       "g": "to do, to organise, to be engaged in (informal)",
+       "s": "我们 班 打算 周末 搞 一 次 聚餐 ， 你 来 吗 ？",
+       "e": "Our class is planning a dinner together this weekend. Are you coming?",
+       "x": [
+        "穿",
+        "躺"
+       ]
+      },
+      {
+       "k": "名称",
+       "g": "name (of a thing, organisation)",
+       "s": "请 在 这 张 表 上 写 清楚 公司 的 名称 和 地址 。",
+       "e": "Please write the company's name and address clearly on this form.",
+       "x": [
+        "味道",
+        "皮肤"
+       ]
+      },
+      {
+       "k": "歌曲",
+       "g": "song",
+       "s": "这 首 歌曲 在 年轻人 中 非常 流行 。",
+       "e": "This song is very popular among young people.",
+       "x": [
+        "椅子",
+        "温度"
+       ]
+      },
+      {
+       "k": "嘉宾",
+       "g": "guest (invited to an event or show)",
+       "s": "今天 的 节目 请来 了 三 位 嘉宾 ， 都 是 有名 的 作家 。",
+       "e": "Today's programme has invited three guests, all of them well-known writers.",
+       "x": [
+        "材料",
+        "颜色"
+       ]
+      },
+      {
+       "k": "众多",
+       "g": "numerous, very many",
+       "s": "这 座 城市 有 众多 的 大学 ， 每年 吸引 许多 年轻人 。",
+       "e": "This city has numerous universities and attracts many young people every year.",
+       "x": [
+        "害羞",
+        "着急"
+       ]
+      },
+      {
+       "k": "争取",
+       "g": "to strive for, to try to",
+       "s": "我们 再 努力 一下 ， 争取 今天 把 工作 做 完 。",
+       "e": "Let's make one more push and try to finish the work today.",
+       "x": [
+        "鼓掌",
+        "羡慕"
+       ]
+      },
+      {
+       "k": "娱乐",
+       "g": "entertainment; to have fun",
+       "s": "除了 工作 ， 人们 也 需要 娱乐 和 休息 。",
+       "e": "Besides work, people also need entertainment and rest.",
+       "x": [
+        "污染",
+        "迟到"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "以……为主",
+      "n": "\"Mainly…\", \"with… as the main part\". 以 comes before the noun and 为主 after it. It says what makes up the largest part, not the only part.",
+      "ex": [
+       {
+        "s": "这次 晚会 以 老 歌曲 为主 。",
+        "e": "This music night will feature mainly old songs."
+       },
+       {
+        "s": "他 的 早餐 以 水果 和 牛奶 为主 。",
+        "e": "His breakfast is mainly fruit and milk."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "林晓雨",
+       "s": "今天 召开 第一 次 会议 ： 我们 搞 一 场 音乐 晚会 吧 ！",
+       "e": "Today we're holding our first meeting: let's put on a music night!"
+      },
+      {
+       "w": "王大爷",
+       "s": "好 啊 ！ 名称 想 好 了 吗 ？",
+       "e": "Great! Have you thought of a name?"
+      },
+      {
+       "w": "林晓雨",
+       "s": "叫 “ 清风 音乐 夜 ” ， 以 老 歌曲 为主 。",
+       "e": "\"Qingfeng Music Night\", with mainly old songs."
+      },
+      {
+       "w": "马克",
+       "s": "请 哪些 嘉宾 呢 ？",
+       "e": "Which guests will we invite?"
+      },
+      {
+       "w": "林晓雨",
+       "s": "请 一 位 歌手 ， 别 的 节目 都 由 邻居 们 来 演 。",
+       "e": "One singer. The neighbours will do all the other acts."
+      },
+      {
+       "w": "王大爷",
+       "s": "那 我 第一 个 报名 ！ 什么 时候 办 ？",
+       "e": "Then I'm the first to sign up! When will it be?"
+      },
+      {
+       "w": "林晓雨",
+       "s": "争取 下 个 月 ， 那时候 天气 不 冷 也 不 热 。",
+       "e": "We'll aim for next month, when it's neither cold nor hot."
+      }
+     ],
+     "qs": [
+      {
+       "q": "晚会主要有什么样的歌？",
+       "o": [
+        "外国歌",
+        "儿童歌",
+        "老歌"
+       ],
+       "a": 2
+      },
+      {
+       "q": "除了那位歌手，还有谁表演？",
+       "o": [
+        "邻居们",
+        "电影演员",
+        "大学老师"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "Mark writes a song",
+     "zh": "马克写歌",
+     "words": [
+      {
+       "k": "创作",
+       "g": "to create, to write (a work of art); creation",
+       "s": "这 位 作家 一生 创作 了 三十 多 部 小说 。",
+       "e": "This writer produced more than thirty novels in a lifetime.",
+       "x": [
+        "降落",
+        "打扰"
+       ]
+      },
+      {
+       "k": "歌词",
+       "g": "lyrics",
+       "s": "这 首 歌 的 歌词 很 简单 ， 听 两 遍 就 能 记住 。",
+       "e": "The lyrics of this song are simple; listen twice and you'll remember them.",
+       "x": [
+        "味道",
+        "窗户"
+       ]
+      },
+      {
+       "k": "动人",
+       "g": "moving, touching",
+       "s": "她 的 歌声 十分 动人 ， 不少 观众 都 哭 了 。",
+       "e": "Her singing was so moving that many in the audience cried.",
+       "x": [
+        "粗心",
+        "便宜"
+       ]
+      },
+      {
+       "k": "鼓",
+       "g": "drum",
+       "s": "他 打 鼓 打 得 很 好 ， 每 周 都 去 学校 练习 。",
+       "e": "He plays the drums very well and goes to the school to practise every week.",
+       "x": [
+        "画",
+        "舞"
+       ]
+      },
+      {
+       "k": "擅长",
+       "g": "to be good at, to have a talent for",
+       "s": "她 性格 活泼 ， 擅长 跟 不 认识 的 人 交流 。",
+       "e": "She has a lively personality and is good at talking with people she doesn't know.",
+       "x": [
+        "属于",
+        "成为"
+       ]
+      },
+      {
+       "k": "风格",
+       "g": "style (artistic, personal)",
+       "s": "这 两 位 画家 的 风格 完全 不 同 ， 一 个 浪漫 ， 一 个 冷静 。",
+       "e": "The two painters' styles are completely different: one romantic, the other calm.",
+       "x": [
+        "气温",
+        "票价"
+       ]
+      },
+      {
+       "k": "欣赏",
+       "g": "to enjoy, to appreciate",
+       "s": "周末 我 常 去 公园 散步 ， 欣赏 美丽 的 风景 。",
+       "e": "At weekends I often walk in the park and enjoy the beautiful scenery.",
+       "x": [
+        "批评",
+        "道歉"
+       ]
+      },
+      {
+       "k": "优美",
+       "g": "graceful, beautiful (language, melody, scenery)",
+       "s": "这 篇 文章 语言 优美 ， 值得 多 读 几 遍 。",
+       "e": "This article is beautifully written and worth reading several times.",
+       "x": [
+        "饱",
+        "危险"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "A 是 A ，就是 / 不过……",
+      "n": "Repeating the adjective around 是 means \"It is A, I admit, but…\". First you accept a point, then you give the drawback. The second part needs 就是, 不过, 可是 or a similar word.",
+      "ex": [
+       {
+        "s": "这 首 歌 好听 是 好听 ， 就是 歌词 太 长 。",
+        "e": "This song sounds nice, I'll give you that, but the lyrics are too long."
+       },
+       {
+        "s": "那 件 大衣 贵 是 贵 ， 不过 质量 特别 好 。",
+        "e": "That coat is expensive, true, but the quality is excellent."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "王大爷",
+       "s": "马克 ， 你 写 的 歌词 我 看 了 。",
+       "e": "Mark, I've read the lyrics you wrote."
+      },
+      {
+       "w": "马克",
+       "s": "怎么样 ？ 这 是 我 第一 次 用 中文 创作 。",
+       "e": "What do you think? It's the first time I've written something creative in Chinese."
+      },
+      {
+       "w": "王大爷",
+       "s": "动人 是 动人 ， 就是 有 两 个 错字 。",
+       "e": "It's moving, all right. It just has two wrong characters."
+      },
+      {
+       "w": "马克",
+       "s": "您 帮 我 改改 吧 。 音乐 用 什么 风格 好 呢 ？",
+       "e": "Please correct them for me. What style should the music be?"
+      },
+      {
+       "w": "王大爷",
+       "s": "老 北京 风格 ！ 我 擅长 打 鼓 ， 我 来 帮 你 。",
+       "e": "Old Beijing style! I'm good at the drums, so I'll help you."
+      },
+      {
+       "w": "马克",
+       "s": "您 还 会 打 鼓 ？ 太 厉害 了 ！",
+       "e": "You can play the drums as well? That's amazing!"
+      },
+      {
+       "w": "王大爷",
+       "s": "年轻 时 学 的 ， 到 时候 你 就 好好 欣赏 吧 ！",
+       "e": "I learned when I was young. Just sit back and enjoy it when the time comes!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "马克写的歌词有什么问题？",
+       "o": [
+        "太长了",
+        "有两个错字",
+        "没有意思"
+       ],
+       "a": 1
+      },
+      {
+       "q": "王大爷要怎么帮马克？",
+       "o": [
+        "打鼓",
+        "唱歌",
+        "找歌手"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "What to wear",
+     "zh": "演出穿什么",
+     "words": [
+      {
+       "k": "服装",
+       "g": "clothing, costume",
+       "s": "妈妈 在 一 家 服装 店 工作 ， 很 会 选 衣服 。",
+       "e": "Mum works in a clothes shop and is great at choosing clothes.",
+       "x": [
+        "污染",
+        "脾气"
+       ]
+      },
+      {
+       "k": "打扮",
+       "g": "to dress up, to make oneself up",
+       "s": "她 每天 出门 前 都 要 花 半 个 小时 打扮 。",
+       "e": "She spends half an hour getting dressed up every day before going out.",
+       "x": [
+        "迟到",
+        "成功"
+       ]
+      },
+      {
+       "k": "样式",
+       "g": "style, design (of an object)",
+       "s": "这 双 鞋 样式 不错 ， 就是 价格 贵 了 一点儿 。",
+       "e": "The design of these shoes is nice; they're just a bit expensive.",
+       "x": [
+        "脾气",
+        "听力"
+       ]
+      },
+      {
+       "k": "套",
+       "g": "set, suit (measure word); cover",
+       "s": "为了 参加 面试 ， 他 买 了 一 套 新 西装 。",
+       "e": "He bought a new suit for the interview.",
+       "x": [
+        "棵",
+        "辆"
+       ]
+      },
+      {
+       "k": "彩色",
+       "g": "colour, multicoloured",
+       "s": "孩子 用 彩色 铅笔 画 了 一 只 小鸟 。",
+       "e": "The child drew a little bird with coloured pencils.",
+       "x": [
+        "夜晚",
+        "声音"
+       ]
+      },
+      {
+       "k": "式",
+       "g": "-style (suffix)",
+       "s": "她 喜欢 穿 中国 式 的 衣服 ， 觉得 特别 有 味道 。",
+       "e": "She likes wearing Chinese-style clothes; she finds they have a special charm.",
+       "x": [
+        "员",
+        "度"
+       ]
+      },
+      {
+       "k": "大胆",
+       "g": "bold, daring",
+       "s": "你 的 想法 很 好 ， 应该 大胆 地 说 出来 。",
+       "e": "Your idea is good; you should say it boldly.",
+       "x": [
+        "凉快",
+        "新鲜"
+       ]
+      },
+      {
+       "k": "齐",
+       "g": "all present, complete; neat, even",
+       "s": "人 都 到 齐 了 ， 我们 开始 开会 吧 。",
+       "e": "Everyone is here, so let's start the meeting.",
+       "x": [
+        "懂",
+        "饱"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "V 来 V 去",
+      "n": "Repeats an action many times or in all directions: \"V this way and that\", \"over and over\". The next clause often says that nothing changed, or gives the final result. Do not add 了 inside the pattern.",
+      "ex": [
+       {
+        "s": "她 试 来 试 去 ， 还是 觉得 第一 套 最 好看 。",
+        "e": "She tried on one after another and still thought the first outfit looked best."
+       },
+       {
+        "s": "我 想 来 想 去 ， 决定 不 换 工作 了 。",
+        "e": "I thought it over and over and decided not to change jobs."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "林晓雨",
+       "s": "姥姥 ， 演出 那天 您 穿 哪 套 衣服 ？",
+       "e": "Grandma, which outfit will you wear on the day of the show?"
+      },
+      {
+       "w": "姥姥",
+       "s": "穿 平时 的 就 行 ， 打扮 什么 呀 ！",
+       "e": "My everyday clothes will do. Why bother dressing up?"
+      },
+      {
+       "w": "林晓雨",
+       "s": "不行 ， 我 给 您 设计 了 一 套 中国 式 的 服装 。",
+       "e": "No way. I've designed a Chinese-style outfit for you."
+      },
+      {
+       "w": "姥姥",
+       "s": "红 的 ？ 这 颜色 太 大胆 了 吧 ！",
+       "e": "Red? Isn't that colour too daring?"
+      },
+      {
+       "w": "王大爷",
+       "s": "不 大胆 ！ 样式 好看 ， 您 穿 上 肯定 年轻 十 岁 。",
+       "e": "Not at all! It's a lovely design. You'll look ten years younger in it."
+      },
+      {
+       "w": "姥姥",
+       "s": "那 你 穿 什么 ？",
+       "e": "So what are you wearing?"
+      },
+      {
+       "w": "王大爷",
+       "s": "我 ？ 彩色 衬衫 ， 早 就 准备 好 了 ！",
+       "e": "Me? A colourful shirt. I've had it ready for ages!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "谁设计了姥姥的演出服装？",
+       "o": [
+        "王大爷",
+        "姥姥自己",
+        "林晓雨"
+       ],
+       "a": 2
+      },
+      {
+       "q": "姥姥觉得那套衣服怎么样？",
+       "o": [
+        "样式太旧",
+        "颜色太大胆",
+        "价格太贵"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "en": "Children's pictures",
+     "zh": "孩子们的画",
+     "words": [
+      {
+       "k": "美术",
+       "g": "fine arts, art",
+       "s": "我 妹妹 喜欢 画 画儿 ， 将来 想 当 美术 老师 。",
+       "e": "My younger sister loves drawing and wants to be an art teacher.",
+       "x": [
+        "天气",
+        "邻居"
+       ]
+      },
+      {
+       "k": "图画",
+       "g": "picture, drawing",
+       "s": "这 本 书 里 图画 多 ， 文字 少 ， 很 适合 孩子 。",
+       "e": "This book has lots of pictures and little text, so it's very suitable for children.",
+       "x": [
+        "气温",
+        "司机"
+       ]
+      },
+      {
+       "k": "展出",
+       "g": "to put on display, to exhibit",
+       "s": "图书馆 正在 展出 一百 多 件 古代 的 衣服 。",
+       "e": "The library is displaying more than a hundred pieces of ancient clothing.",
+       "x": [
+        "见面",
+        "害怕"
+       ]
+      },
+      {
+       "k": "展览",
+       "g": "to exhibit; exhibition",
+       "s": "这些 老 照片 将 在 图书馆 展览 一 个 月 。",
+       "e": "These old photos will be exhibited in the library for a month.",
+       "x": [
+        "毕业",
+        "见面"
+       ]
+      },
+      {
+       "k": "色彩",
+       "g": "colour; colours (of a scene, picture)",
+       "s": "秋天 的 山 上 色彩 丰富 ， 好像 一 幅 画 。",
+       "e": "In autumn the mountains are rich in colour, like a painting.",
+       "x": [
+        "国籍",
+        "价格"
+       ]
+      },
+      {
+       "k": "独特",
+       "g": "unique, distinctive",
+       "s": "这 道 菜 有 一 种 独特 的 香味 ， 别 的 地方 吃 不 到 。",
+       "e": "This dish has a unique fragrance that you can't find anywhere else.",
+       "x": [
+        "认真",
+        "年轻"
+       ]
+      },
+      {
+       "k": "光临",
+       "g": "(polite) to honour with one's presence, welcome",
+       "s": "欢迎 光临 我们 饭店 ， 请问 您 几 位 ？",
+       "e": "Welcome to our restaurant. How many are you?",
+       "x": [
+        "出差",
+        "毕业"
+       ]
+      },
+      {
+       "k": "乐趣",
+       "g": "pleasure, joy",
+       "s": "对 爷爷 来说 ， 种 花 是 生活 中 最 大 的 乐趣 。",
+       "e": "For Grandpa, growing flowers is the greatest pleasure in life.",
+       "x": [
+        "温度",
+        "邻居"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "动词 + 于 + 时间 / 地点",
+      "n": "Formal 于 means \"at\", \"in\" or \"on\" and gives the time or place, as in notices and news. It can also come before the verb: 于五月三日开始. In conversation use 在 or 是……的 instead.",
+      "ex": [
+       {
+        "s": "他 毕业 于 北京 大学 ， 现在 是 一 名 医生 。",
+        "e": "He graduated from Peking University and is now a doctor."
+       },
+       {
+        "s": "展览 将 于 五月 三 日 开始 。",
+        "e": "The exhibition will begin on 3 May."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "林晓雨",
+       "s": "演出 以前 ， 我 想 在 一楼 办 个 小 展览 。",
+       "e": "Before the show, I want to put on a small exhibition downstairs."
+      },
+      {
+       "w": "马克",
+       "s": "展出 什么 呢 ？",
+       "e": "What will you display?"
+      },
+      {
+       "w": "林晓雨",
+       "s": "邻居 孩子 们 的 图画 ， 画 的 都 是 我们 胡同 。",
+       "e": "Drawings by the neighbours' children. They're all of our hutong."
+      },
+      {
+       "w": "马克",
+       "s": "这 张 色彩 真 独特 ， 天 是 绿色 的 ！",
+       "e": "The colours in this one are really unusual. The sky is green!"
+      },
+      {
+       "w": "林晓雨",
+       "s": "那 是 一 个 六 岁 的 小朋友 画 的 。",
+       "e": "A six-year-old drew that."
+      },
+      {
+       "w": "客人",
+       "s": "请问 ， 现在 可以 进去 看看 吗 ？",
+       "e": "Excuse me, can I go in and have a look now?"
+      },
+      {
+       "w": "林晓雨",
+       "s": "欢迎 光临 ！ 看 画 不要 钱 ， 茶 也 可以 尝尝 。",
+       "e": "Welcome! The pictures are free to see, and you can try the tea too."
+      }
+     ],
+     "qs": [
+      {
+       "q": "孩子们画的是什么？",
+       "o": [
+        "茶叶",
+        "自己的家人",
+        "胡同"
+       ],
+       "a": 2
+      },
+      {
+       "q": "马克说的那张画有什么特别？",
+       "o": [
+        "天是绿色的",
+        "画得特别大",
+        "没有颜色"
+       ],
+       "a": 0
+      }
+     ]
+    }
+   ],
+   "story": {
+    "en": "Three days left",
+    "zh": "还剩三天",
+    "p": [
+     {
+      "s": "“ 人 到 齐 了 吗 ？ ” 林晓雨 召开 了 晚会 前 的 最后 一 次 会议 。",
+      "e": "\"Is everyone here?\" Lin Xiaoyu was holding the last meeting before the music night."
+     },
+     {
+      "s": "演出 名称 定 了 ， 服装 做 好 了 ， 孩子 们 的 图画 也 在 一楼 展出 了 。",
+      "e": "The show had a name, the costumes were made, and the children's pictures were on display downstairs."
+     },
+     {
+      "s": "突然 ， 她 的 手机 响 了 。 请来 的 歌手 生病 了 ， 不 能 来 了 。",
+      "e": "Suddenly her phone rang. The singer they had invited was ill and couldn't come."
+     },
+     {
+      "s": "“ 只 剩 三 天 ， 去 哪儿 找 新 的 嘉宾 ？ ” 陈浩 急 得 走 来 走 去 。",
+      "e": "\"There are only three days left. Where will we find a new guest?\" Chen Hao paced up and down anxiously."
+     },
+     {
+      "s": "马克 低 着 头 ， 从 书包 里 拿出 一 张 纸 ： “ 我 创作 了 一 首 歌曲 。 ”",
+      "e": "Head down, Mark took a sheet of paper out of his bag. \"I've written a song.\""
+     },
+     {
+      "s": "歌词 写 的 是 一 个 外国 学生 和 一 条 胡同 ， 很 简单 ， 却 十分 动人 。",
+      "e": "The lyrics were about a foreign student and a hutong. They were simple, yet very moving."
+     },
+     {
+      "s": "“ 风格 独特 ！ ” 王大爷 拍 着 桌子 说 ， “ 大胆 唱 ， 我 给 你 打 鼓 ！ ”",
+      "e": "\"What a unique style!\" said Uncle Wang, slapping the table. \"Sing it boldly. I'll play the drums for you!\""
+     },
+     {
+      "s": "“ 可是 我 不 擅长 在 很多 人 面前 唱歌 。 ” 马克 的 脸 红 了 。",
+      "e": "\"But I'm not good at singing in front of lots of people.\" Mark's face turned red."
+     },
+     {
+      "s": "姥姥 笑 了 ： “ 我们 搞 晚会 ， 是 为了 让 大家 高兴 。 你 唱 错 了 ， 我们 就 跟着 你 错 。 ”",
+      "e": "Grandma smiled. \"We're putting on this evening to make everyone happy. If you sing it wrong, we'll all go wrong with you.\""
+     }
+    ],
+    "qs": [
+     {
+      "q": "歌手为什么不能来？",
+      "o": [
+       "生病了",
+       "忘了时间",
+       "不喜欢茶馆"
+      ],
+      "a": 0
+     },
+     {
+      "q": "马克写的歌是关于什么的？",
+      "o": [
+       "一位老人和一家茶馆",
+       "一个外国学生和一条胡同",
+       "一场大雨"
+      ],
+      "a": 1
+     },
+     {
+      "q": "姥姥的话是什么意思？",
+      "o": [
+       "马克应该再练三天",
+       "晚会应该取消",
+       "唱错了也没关系"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  },
+  {
+   "en": "The documentary",
+   "zh": "镜头里的茶馆",
+   "lessons": [
+    {
+     "en": "A director at the door",
+     "zh": "导演来了",
+     "words": [
+      {
+       "k": "导演",
+       "g": "(film or stage) director; to direct",
+       "s": "这 位 导演 拍 的 电影 ， 每 部 都 很 受 欢迎 。",
+       "e": "Every film this director makes is very popular.",
+       "x": [
+        "椅子",
+        "空气"
+       ]
+      },
+      {
+       "k": "纪录片",
+       "g": "documentary",
+       "s": "我 昨晚 看 了 一 部 关于 海洋 动物 的 纪录片 。",
+       "e": "Last night I watched a documentary about sea animals.",
+       "x": [
+        "饮料",
+        "地址"
+       ]
+      },
+      {
+       "k": "拍摄",
+       "g": "to film, to shoot",
+       "s": "这 部 电影 是 在 云南 拍摄 的 ， 风景 特别 美 。",
+       "e": "This film was shot in Yunnan, and the scenery is gorgeous.",
+       "x": [
+        "毕业",
+        "迟到"
+       ]
+      },
+      {
+       "k": "画面",
+       "g": "picture, image (on a screen)",
+       "s": "这 台 电视 画面 很 清楚 ， 声音 也 不错 。",
+       "e": "This TV has a clear picture, and the sound is good too.",
+       "x": [
+        "脾气",
+        "亲戚"
+       ]
+      },
+      {
+       "k": "观察",
+       "g": "to observe, to watch carefully",
+       "s": "他 每天 观察 小鸟 的 活动 ， 然后 写 进 日记 里 。",
+       "e": "Every day he observes what the birds do and then writes it in his diary.",
+       "x": [
+        "见面",
+        "打扮"
+       ]
+      },
+      {
+       "k": "人物",
+       "g": "character (in a story); figure, person",
+       "s": "这 部 小说 里 的 人物 都 很 有 特点 。",
+       "e": "The characters in this novel are all very distinctive.",
+       "x": [
+        "气温",
+        "饮料"
+       ]
+      },
+      {
+       "k": "摄影",
+       "g": "photography; to take photographs",
+       "s": "他 喜欢 摄影 ， 去 哪儿 都 带 着 相机 。",
+       "e": "He loves photography and takes his camera everywhere.",
+       "x": [
+        "污染",
+        "迟到"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "趁……，……",
+      "n": "\"While…\", \"taking advantage of…\". 趁 introduces a good chance or condition that will not last, followed by what you do with it. It can take a noun, an adjective or a clause, and 着 may follow it.",
+      "ex": [
+       {
+        "s": "趁 天 还 亮 ， 我们 赶紧 拍 吧 。",
+        "e": "Let's hurry up and film while it's still light."
+       },
+       {
+        "s": "趁 年轻 ， 多 出去 看看 世界 。",
+        "e": "Go out and see more of the world while you're young."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "导演",
+       "s": "您好 ， 我 是 一 名 纪录片 导演 。",
+       "e": "Hello, I'm a documentary director."
+      },
+      {
+       "w": "林晓雨",
+       "s": "您 想 在 我们 这儿 拍摄 ？",
+       "e": "You'd like to film here?"
+      },
+      {
+       "w": "导演",
+       "s": "对 ， 我 观察 了 三 天 ， 这里 的 人物 很 有意思 。",
+       "e": "Yes. I've been observing for three days, and the characters here are fascinating."
+      },
+      {
+       "w": "姥姥",
+       "s": "原来 您 就是 天天 坐 在 门口 的 那 位 ！",
+       "e": "So you're the one who's been sitting by the door every day!"
+      },
+      {
+       "w": "导演",
+       "s": "不好意思 ， 我 怕 打扰 大家 。",
+       "e": "Sorry, I was afraid of disturbing everyone."
+      },
+      {
+       "w": "林晓雨",
+       "s": "拍 的 时候 ， 我们 需要 做 什么 ？",
+       "e": "What do we need to do while you're filming?"
+      },
+      {
+       "w": "导演",
+       "s": "什么 都 不用 做 ， 真实 的 画面 最 好 。",
+       "e": "Nothing at all. Real images are the best."
+      }
+     ],
+     "qs": [
+      {
+       "q": "导演在茶馆观察了多久？",
+       "o": [
+        "一天",
+        "三天",
+        "一个月"
+       ],
+       "a": 1
+      },
+      {
+       "q": "导演希望大家拍摄时怎么做？",
+       "o": [
+        "提前准备要说的话",
+        "穿漂亮的衣服",
+        "像平时一样"
+       ],
+       "a": 2
+      }
+     ]
+    },
+    {
+     "en": "The old photo album",
+     "zh": "老相册",
+     "words": [
+      {
+       "k": "相册",
+       "g": "photo album",
+       "s": "奶奶 的 相册 里 ， 放 着 全家人 的 老 照片 。",
+       "e": "Grandma's album holds old photos of the whole family.",
+       "x": [
+        "空气",
+        "牙膏"
+       ]
+      },
+      {
+       "k": "翻",
+       "g": "to turn (pages), to turn over",
+       "s": "请 把 书 翻 到 第 二十 页 ， 我们 一起 读 课文 。",
+       "e": "Please turn to page twenty, and let's read the text together.",
+       "x": [
+        "抬",
+        "洗"
+       ]
+      },
+      {
+       "k": "合影",
+       "g": "to have a group photo taken; group photo",
+       "s": "毕业 那天 ， 全班 同学 跟 老师 一起 合影 。",
+       "e": "On graduation day, the whole class had a photo taken with the teacher.",
+       "x": [
+        "出生",
+        "着火"
+       ]
+      },
+      {
+       "k": "成就",
+       "g": "achievement, accomplishment",
+       "s": "他 在 科学 研究 方面 取得 了 很 大 的 成就 。",
+       "e": "He has achieved a great deal in scientific research.",
+       "x": [
+        "温度",
+        "误会"
+       ]
+      },
+      {
+       "k": "形象",
+       "g": "image, appearance; vivid",
+       "s": "第一 次 见 客户 ， 要 注意 自己 的 形象 。",
+       "e": "When you meet a client for the first time, pay attention to your image.",
+       "x": [
+        "气候",
+        "海洋"
+       ]
+      },
+      {
+       "k": "握",
+       "g": "to hold, to grasp",
+       "s": "她 紧张 得 一直 握 着 我 的 手 ， 不 愿意 放开 。",
+       "e": "She was so nervous that she kept holding my hand and wouldn't let go.",
+       "x": [
+        "喝",
+        "穿"
+       ]
+      },
+      {
+       "k": "传播",
+       "g": "to spread, to disseminate",
+       "s": "互联网 让 新闻 传播 得 更 快 了 。",
+       "e": "The internet has made news spread faster.",
+       "x": [
+        "鼓掌",
+        "打扮"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "V 着 V 着，……",
+      "n": "Repeating a one-syllable verb with 着 means that while you were doing it, something else happened without your planning it. The second clause gives the change, often with 突然, 就 or 了.",
+      "ex": [
+       {
+        "s": "她 翻 着 翻 着 ， 突然 停 了 下来 。",
+        "e": "She was turning the pages when she suddenly stopped."
+       },
+       {
+        "s": "孩子 听 着 听 着 ， 就 睡 着 了 。",
+        "e": "As the child listened, they fell asleep."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "马克",
+       "s": "姥姥 ， 我 能 看看 这 本 相册 吗 ？",
+       "e": "Grandma, may I look at this album?"
+      },
+      {
+       "w": "姥姥",
+       "s": "看 吧 ， 慢慢 翻 ， 纸 已经 很 旧 了 。",
+       "e": "Go ahead. Turn the pages slowly; the paper is very old."
+      },
+      {
+       "w": "马克",
+       "s": "这 张 合影 是 在 茶馆 门口 拍 的 吧 ？",
+       "e": "This group photo was taken in front of the teahouse, wasn't it?"
+      },
+      {
+       "w": "姥姥",
+       "s": "对 ， 那 是 开业 第一 天 ， 左边 那个 就是 周明 。",
+       "e": "Yes, that was the day we opened. The one on the left is Zhou Ming."
+      },
+      {
+       "w": "马克",
+       "s": "他 的 形象 真 好 ， 像 电影 演员 。",
+       "e": "He looks so good, like a film actor."
+      },
+      {
+       "w": "姥姥",
+       "s": "那天 他 一直 握 着 茶杯 ， 怕 没有 客人 。",
+       "e": "He kept clutching his teacup that day, afraid no customers would come."
+      },
+      {
+       "w": "马克",
+       "s": "结果 呢 ？",
+       "e": "And what happened?"
+      },
+      {
+       "w": "姥姥",
+       "s": "来 了 五十 多 个 ， 杯子 都 不够 用 ！",
+       "e": "More than fifty came. We didn't even have enough cups!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "那张合影是什么时候拍的？",
+       "o": [
+        "茶馆开业那天",
+        "周明离开那天",
+        "姥姥生日那天"
+       ],
+       "a": 0
+      },
+      {
+       "q": "周明那天为什么紧张？",
+       "o": [
+        "不喜欢拍照",
+        "杯子不够用",
+        "怕没有客人"
+       ],
+       "a": 2
+      }
+     ]
+    },
+    {
+     "en": "What did you think of the film?",
+     "zh": "你觉得影片怎么样",
+     "words": [
+      {
+       "k": "影片",
+       "g": "film, movie",
+       "s": "昨天 看 的 那 部 影片 很 感人 ， 我 哭 了 两 次 。",
+       "e": "The film I saw yesterday was very moving; I cried twice.",
+       "x": [
+        "空调",
+        "饮料"
+       ]
+      },
+      {
+       "k": "影视",
+       "g": "film and television",
+       "s": "她 毕业 后 进 了 一 家 影视 公司 ， 负责 写 故事 。",
+       "e": "After graduating she joined a film and TV company, where she writes stories.",
+       "x": [
+        "气温",
+        "邻居"
+       ]
+      },
+      {
+       "k": "动画",
+       "g": "animation, cartoon",
+       "s": "孩子 最 喜欢 看 动画 ， 一 看 就 忘 了 吃饭 。",
+       "e": "The child loves cartoons most of all and forgets to eat once they start.",
+       "x": [
+        "温度",
+        "牙膏"
+       ]
+      },
+      {
+       "k": "角色",
+       "g": "role, part",
+       "s": "他 在 这 部 电影 里 演 一 个 警察 的 角色 。",
+       "e": "He plays the role of a police officer in this film.",
+       "x": [
+        "地址",
+        "气候"
+       ]
+      },
+      {
+       "k": "明星",
+       "g": "star, celebrity",
+       "s": "那 位 电影 明星 一 下 飞机 ， 就 有 很多 记者 跑 过来 。",
+       "e": "As soon as that film star got off the plane, lots of reporters ran over.",
+       "x": [
+        "材料",
+        "座位"
+       ]
+      },
+      {
+       "k": "评价",
+       "g": "to evaluate; evaluation, opinion",
+       "s": "顾客 对 这 家 饭馆 的 评价 很 高 。",
+       "e": "Customers think very highly of this restaurant.",
+       "x": [
+        "年龄",
+        "身高"
+       ]
+      },
+      {
+       "k": "出色",
+       "g": "outstanding, excellent",
+       "s": "她 工作 十分 出色 ， 年底 得 了 很多 奖金 。",
+       "e": "Her work was outstanding, and she got a big bonus at the end of the year.",
+       "x": [
+        "酸",
+        "暖和"
+       ]
+      },
+      {
+       "k": "收看",
+       "g": "to watch (a TV or online broadcast)",
+       "s": "昨天 晚上 有 几千万 人 收看 了 这 场 比赛 。",
+       "e": "Tens of millions of people watched the match last night.",
+       "x": [
+        "输入",
+        "打扮"
+       ]
+      },
+      {
+       "k": "评",
+       "g": "to judge, to choose by assessment; to comment on",
+       "s": "他 工作 认真 ， 去年 被 评 为 优秀 教师 。",
+       "e": "He is conscientious in his work and was named an outstanding teacher last year.",
+       "x": [
+        "借",
+        "洗"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "动词 + 为",
+      "n": "为 (wéi) after verbs such as 评, 选, 称, 变 and 分 means \"as\" or \"into\" and is followed by the result. It is common with 被 or 把, and slightly formal.",
+      "ex": [
+       {
+        "s": "这 部 影片 被 评 为 今年 最佳 动画 。",
+        "e": "This film was named best animation of the year."
+       },
+       {
+        "s": "大家 把 她 选 为 班长 。",
+        "e": "Everyone elected her class monitor."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "小李",
+       "s": "昨晚 那 部 影片 你 看 了 吗 ？ 评价 很 高 。",
+       "e": "Did you see that film last night? It got great reviews."
+      },
+      {
+       "w": "小张",
+       "s": "看 了 ， 我 觉得 一般 ， 故事 太 简单 。",
+       "e": "I did. I thought it was so-so. The story was too simple."
+      },
+      {
+       "w": "小李",
+       "s": "可是 那 位 明星 演 得 很 出色 啊 。",
+       "e": "But that star's acting was excellent."
+      },
+      {
+       "w": "小张",
+       "s": "她 的 角色 一共 只 说 了 十 句 话 ！",
+       "e": "Her character only had ten lines in all!"
+      },
+      {
+       "w": "小李",
+       "s": "那 你 最近 喜欢 看 什么 ？",
+       "e": "So what have you been enjoying lately?"
+      },
+      {
+       "w": "小张",
+       "s": "动画 ， 跟 我 女儿 一起 看 。",
+       "e": "Cartoons. I watch them with my daughter."
+      },
+      {
+       "w": "小李",
+       "s": "动画 不是 小孩子 看 的 吗 ？",
+       "e": "Aren't cartoons for little kids?"
+      },
+      {
+       "w": "小张",
+       "s": "谁 说 的 ？ 今年 被 评 为 最佳 影片 的 就是 动画 ！",
+       "e": "Says who? The one named best film this year was an animation!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "小张觉得昨晚的影片怎么样？",
+       "o": [
+        "很感人",
+        "故事太简单",
+        "演员太多"
+       ],
+       "a": 1
+      },
+      {
+       "q": "小张最近和谁一起看动画？",
+       "o": [
+        "女儿",
+        "小李",
+        "同事"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "Learning martial arts",
+     "zh": "学武术",
+     "words": [
+      {
+       "k": "武术",
+       "g": "martial arts",
+       "s": "他 从小 练习 武术 ， 身体 一直 很 健康 。",
+       "e": "He has practised martial arts since childhood and has always been healthy.",
+       "x": [
+        "天气",
+        "消息"
+       ]
+      },
+      {
+       "k": "训练",
+       "g": "to train; training",
+       "s": "为了 参加 比赛 ， 队员 们 每天 训练 四 个 小时 。",
+       "e": "To prepare for the competition, the team members train four hours a day.",
+       "x": [
+        "毕业",
+        "出生"
+       ]
+      },
+      {
+       "k": "姿势",
+       "g": "posture, position",
+       "s": "你 坐 的 姿势 不 对 ， 所以 背 会 疼 。",
+       "e": "You're not sitting in the right position, so your back hurts.",
+       "x": [
+        "性格",
+        "工资"
+       ]
+      },
+      {
+       "k": "伸",
+       "g": "to stretch out, to extend",
+       "s": "他 伸 出 手 ， 帮 我 拿 高 处 的 书 。",
+       "e": "He reached out a hand and got the book from the high shelf for me.",
+       "x": [
+        "吹",
+        "睡"
+       ]
+      },
+      {
+       "k": "挥",
+       "g": "to wave",
+       "s": "火车 开 了 ， 他 还 在 向 我们 挥 手 。",
+       "e": "The train had left, and he was still waving to us.",
+       "x": [
+        "穿",
+        "借"
+       ]
+      },
+      {
+       "k": "掌握",
+       "g": "to master, to have a good command of",
+       "s": "她 只 用 半年 就 掌握 了 开车 技术 。",
+       "e": "She mastered driving in just half a year.",
+       "x": [
+        "打扰",
+        "毕业"
+       ]
+      },
+      {
+       "k": "精力",
+       "g": "energy, vigour",
+       "s": "孩子 们 精力 真 好 ， 跑 了 一 天 也 不 累 。",
+       "e": "The children have so much energy; they've run around all day and aren't tired.",
+       "x": [
+        "天气",
+        "气温"
+       ]
+      },
+      {
+       "k": "挑战",
+       "g": "to challenge; challenge",
+       "s": "他 喜欢 挑战 自己 ， 每年 都 学 一 门 新 语言 。",
+       "e": "He likes to challenge himself and learns a new language every year.",
+       "x": [
+        "推迟",
+        "降落"
+       ]
+      },
+      {
+       "k": "展示",
+       "g": "to show, to display",
+       "s": "上课 时 ， 每 个 学生 都 向 大家 展示 了 自己 的 作品 。",
+       "e": "In class, every student showed their work to everyone.",
+       "x": [
+        "打扮",
+        "散步"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "难怪……，原来……",
+      "n": "\"No wonder…, (it turns out)…\". 难怪 marks something that no longer surprises you because you have just learned the reason. The two halves can come in either order, and 原来 can be left out.",
+      "ex": [
+       {
+        "s": "难怪 他 动作 这么 漂亮 ， 原来 训练 了 十 年 。",
+        "e": "No wonder his movements are so beautiful: it turns out he has trained for ten years."
+       },
+       {
+        "s": "外面 下雪 了 ， 难怪 这么 冷 。",
+        "e": "It's snowing outside. No wonder it's so cold."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "教练",
+       "s": "伸 出 右手 ， 慢慢 向 前 。 停 ！ 姿势 不 对 。",
+       "e": "Stretch out your right hand, slowly forward. Stop! Your posture is wrong."
+      },
+      {
+       "w": "学生",
+       "s": "教练 ， 武术 比 我 想 的 难 多 了 。",
+       "e": "Coach, martial arts is much harder than I thought."
+      },
+      {
+       "w": "教练",
+       "s": "你 才 学 了 一 个 星期 ， 基本 动作 还 没 掌握 呢 。",
+       "e": "You've only been learning for a week. You haven't mastered the basic moves yet."
+      },
+      {
+       "w": "学生",
+       "s": "那 什么 时候 能 上台 展示 ？",
+       "e": "So when can I show what I've learned on stage?"
+      },
+      {
+       "w": "教练",
+       "s": "至少 要 训练 三 个 月 。",
+       "e": "You need at least three months of training."
+      },
+      {
+       "w": "学生",
+       "s": "没 问题 ， 我 喜欢 挑战 ！",
+       "e": "No problem, I like a challenge!"
+      },
+      {
+       "w": "教练",
+       "s": "好 ， 还 有 精力 说话 ， 就 再 做 二十 遍 ！",
+       "e": "Good. If you still have the energy to talk, do it another twenty times!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "学生学武术多久了？",
+       "o": [
+        "一个星期",
+        "三个月",
+        "二十天"
+       ],
+       "a": 0
+      },
+      {
+       "q": "教练最后让学生做什么？",
+       "o": [
+        "回家休息",
+        "上台表演",
+        "再做二十遍"
+       ],
+       "a": 2
+      }
+     ]
+    }
+   ],
+   "story": {
+    "en": "The photo in the album",
+    "zh": "相册里的那个人",
+    "p": [
+     {
+      "s": "导演 来 茶馆 拍摄 纪录片 已经 五 天 了 ， 姥姥 一直 躲 着 镜头 。",
+      "e": "The director had been filming the documentary at the teahouse for five days, and Grandma kept avoiding the camera."
+     },
+     {
+      "s": "“ 我 又 不是 明星 ， 有 什么 好 拍 的 ！ ” 她 挥挥 手 ， 走 进 了 厨房 。",
+      "e": "\"I'm no star. What is there to film?\" She waved a hand and went into the kitchen."
+     },
+     {
+      "s": "王大爷 却 精力 十足 ， 在 院子 里 展示 武术 。 他 刚 伸 出 腿 ， 就 差点儿 坐 到 地上 。",
+      "e": "Uncle Wang, though, was full of energy and showed off his martial arts in the yard. He had barely stuck out a leg when he nearly sat down on the ground."
+     },
+     {
+      "s": "“ 这个 画面 一定 要 留下 ！ ” 导演 笑 了 。",
+      "e": "\"We must keep that shot!\" laughed the director."
+     },
+     {
+      "s": "晚上 ， 导演 看见 桌子 上 有 一 本 旧 相册 ， 就 问 姥姥 能 不 能 看看 。",
+      "e": "That evening the director saw an old photo album on the table and asked Grandma if it was all right to look."
+     },
+     {
+      "s": "翻 着 翻 着 ， 导演 停 在 一 张 合影 前 ： “ 这 位 先生 是 谁 ？ ” 屋子 里 一下子 安静 了 。",
+      "e": "Turning the pages, the director stopped at a group photo. \"Who is this gentleman?\" The room suddenly went quiet."
+     },
+     {
+      "s": "姥姥 握 着 茶杯 ， 过 了 很 久 才 说 ： “ 他 叫 周明 。 没有 他 ， 就 没有 这 家 茶馆 。 ”",
+      "e": "Grandma held her teacup, and it was a long time before she said, \"His name is Zhou Ming. Without him, there would be no teahouse.\""
+     },
+     {
+      "s": "导演 轻 声 问 ： “ 刚才 的 话 ， 我 可以 留 在 影片 里 吗 ？ ”",
+      "e": "The director asked softly, \"What you just said, may I keep it in the film?\""
+     },
+     {
+      "s": "姥姥 看 着 照片 ， 点 了 点 头 ： “ 留 着 吧 。 也许 有 一 天 ， 他 也 会 看到 。 ”",
+      "e": "Grandma looked at the photo and nodded. \"Keep it. Maybe one day he'll see it too.\""
+     }
+    ],
+    "qs": [
+     {
+      "q": "开始的时候，姥姥对拍摄是什么态度？",
+      "o": [
+       "非常积极",
+       "不想被拍",
+       "想当明星"
+      ],
+      "a": 1
+     },
+     {
+      "q": "导演在相册里看到了什么？",
+      "o": [
+       "一张有周明的合影",
+       "王大爷年轻时的照片",
+       "一封信"
+      ],
+      "a": 0
+     },
+     {
+      "q": "姥姥为什么同意把话留在影片里？",
+      "o": [
+       "导演给了她钱",
+       "她想让茶馆更有名",
+       "她希望周明能看到"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  },
+  {
+   "en": "The night of the show",
+   "zh": "灯光亮了",
+   "lessons": [
+    {
+     "en": "Watching the final",
+     "zh": "看决赛",
+     "words": [
+      {
+       "k": "比分",
+       "g": "score (in a match)",
+       "s": "比赛 还 有 五 分钟 结束 ， 比分 还是 一 比 一 。",
+       "e": "There are five minutes left in the match, and the score is still one all.",
+       "x": [
+        "气温",
+        "日期"
+       ]
+      },
+      {
+       "k": "裁判",
+       "g": "referee, umpire; to referee",
+       "s": "裁判 拿出 红牌 ， 让 那 名 队员 离开 球场 。",
+       "e": "The referee took out a red card and sent the player off the pitch.",
+       "x": [
+        "空调",
+        "门票"
+       ]
+      },
+      {
+       "k": "对手",
+       "g": "opponent, rival",
+       "s": "这次 的 对手 很 强 ， 我们 不 能 放松 。",
+       "e": "Our opponents this time are strong; we can't relax.",
+       "x": [
+        "天空",
+        "雨伞"
+       ]
+      },
+      {
+       "k": "激烈",
+       "g": "intense, fierce",
+       "s": "比赛 非常 激烈 ， 直到 最后 一 秒 才 知道 谁 赢 。",
+       "e": "The match was so intense that nobody knew who would win until the last second.",
+       "x": [
+        "凉快",
+        "新鲜"
+       ]
+      },
+      {
+       "k": "决赛",
+       "g": "final (of a competition)",
+       "s": "他们 赢 了 这 场 比赛 ， 就 可以 进入 决赛 了 。",
+       "e": "If they win this match, they'll get into the final.",
+       "x": [
+        "厨房",
+        "冬天"
+       ]
+      },
+      {
+       "k": "守",
+       "g": "to guard, to defend",
+       "s": "他 一 个 人 守 着 球门 ， 对方 一直 没 能 进 球 。",
+       "e": "He guarded the goal alone, and the other side never managed to score.",
+       "x": [
+        "喝",
+        "穿"
+       ]
+      },
+      {
+       "k": "冲",
+       "g": "to rush, to dash",
+       "s": "孩子 一 听见 妈妈 的 声音 ， 就 冲 出 了 房间 。",
+       "e": "As soon as the child heard Mum's voice, they dashed out of the room.",
+       "x": [
+        "躺",
+        "睡"
+       ]
+      },
+      {
+       "k": "胜",
+       "g": "to win, to beat",
+       "s": "上 一 场 比赛 ， 北京 队 三 比 零 胜 了 上海 队 。",
+       "e": "In the last match, the Beijing team beat the Shanghai team three-nil.",
+       "x": [
+        "躺",
+        "懂"
+       ]
+      },
+      {
+       "k": "直播",
+       "g": "to broadcast live, to livestream",
+       "s": "今晚 八 点 ， 电视 会 直播 这 场 足球 比赛 。",
+       "e": "The football match will be shown live on TV at eight tonight.",
+       "x": [
+        "打扮",
+        "降落"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "眼看……就要……了",
+      "n": "\"Any moment now\", \"just about to\". 眼看 shows that the speaker can see something coming very soon, often with worry or urgency. It can go before or after the subject and needs 就要……了 or 就……了.",
+      "ex": [
+       {
+        "s": "眼看 比赛 就要 结束 了 ， 他 突然 进 了 一 个 球 。",
+        "e": "The match was just about to end when he suddenly scored."
+       },
+       {
+        "s": "眼看 就要 下雨 了 ， 快 把 衣服 收 进来 。",
+        "e": "It's about to rain any moment. Quick, bring the clothes in."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "王大爷",
+       "s": "快 来 ， 决赛 马上 开始 直播 了 ！",
+       "e": "Come quickly, the live broadcast of the final is about to start!"
+      },
+      {
+       "w": "马克",
+       "s": "对手 是 去年 的 第一 名 ， 很 难 赢 吧 ？",
+       "e": "Our opponents came first last year. It'll be hard to win, won't it?"
+      },
+      {
+       "w": "陈浩",
+       "s": "别 担心 ， 我们 队 守 得 很 好 。",
+       "e": "Don't worry, our team defends very well."
+      },
+      {
+       "w": "王大爷",
+       "s": "冲 啊 ！ 唉 ， 又 没 进 ！",
+       "e": "Go, go! Ugh, missed again!"
+      },
+      {
+       "w": "马克",
+       "s": "比分 还是 零 比 零 ， 真 激烈 。",
+       "e": "The score is still nil-nil. How intense."
+      },
+      {
+       "w": "陈浩",
+       "s": "进 了 ！ 最后 一 分钟 ， 一 比 零 ！",
+       "e": "Goal! In the last minute, one-nil!"
+      },
+      {
+       "w": "王大爷",
+       "s": "我们 胜 了 ！ 今天 的 茶 ， 我 请客 ！",
+       "e": "We've won! Today's tea is on me!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "对手为什么不容易赢？",
+       "o": [
+        "队员个子都很高",
+        "是去年的第一名",
+        "人数更多"
+       ],
+       "a": 1
+      },
+      {
+       "q": "他们的队什么时候进了球？",
+       "o": [
+        "比赛刚开始的时候",
+        "休息以前",
+        "最后一分钟"
+       ],
+       "a": 2
+      }
+     ]
+    },
+    {
+     "en": "Sports day",
+     "zh": "运动会",
+     "words": [
+      {
+       "k": "跑道",
+       "g": "running track; runway",
+       "s": "运动员 已经 站 在 跑道 上 ， 准备 开始 比赛 。",
+       "e": "The athletes are already standing on the track, ready to start the race.",
+       "x": [
+        "沙发",
+        "冰箱"
+       ]
+      },
+      {
+       "k": "跳高",
+       "g": "high jump; to do the high jump",
+       "s": "他 个子 高 ， 腿 又 长 ， 跳高 成绩 一直 很 好 。",
+       "e": "He is tall with long legs, and his high jump results have always been good.",
+       "x": [
+        "感冒",
+        "迟到"
+       ]
+      },
+      {
+       "k": "跳远",
+       "g": "long jump; to do the long jump",
+       "s": "她 跳远 跳 了 五 米 多 ， 得 了 第一 名 。",
+       "e": "She jumped over five metres in the long jump and came first.",
+       "x": [
+        "游泳",
+        "考试"
+       ]
+      },
+      {
+       "k": "选手",
+       "g": "competitor, contestant, player",
+       "s": "来自 二十 个 国家 的 选手 参加 了 这次 比赛 。",
+       "e": "Competitors from twenty countries took part in the competition.",
+       "x": [
+        "温度",
+        "机票"
+       ]
+      },
+      {
+       "k": "冠军",
+       "g": "champion, first place",
+       "s": "她 跑 得 最 快 ， 得 了 一百 米 比赛 的 冠军 。",
+       "e": "She ran the fastest and won the 100 metres.",
+       "x": [
+        "地址",
+        "空气"
+       ]
+      },
+      {
+       "k": "赛场",
+       "g": "competition venue, arena",
+       "s": "比赛 开始 前 两 个 小时 ， 观众 就 进入 了 赛场 。",
+       "e": "Spectators entered the arena two hours before the competition began.",
+       "x": [
+        "梦想",
+        "年龄"
+       ]
+      },
+      {
+       "k": "胜利",
+       "g": "to win, to be victorious; victory",
+       "s": "只要 坚持 下去 ， 我们 就 一定 能 胜利 ！",
+       "e": "As long as we keep going, we're sure to win!",
+       "x": [
+        "迟到",
+        "后悔"
+       ]
+      },
+      {
+       "k": "争",
+       "g": "to compete for, to vie; to argue",
+       "s": "两 个 孩子 争 着 帮 奶奶 拿 东西 。",
+       "e": "The two children were competing to carry things for Grandma.",
+       "x": [
+        "睡",
+        "醒"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "再……也……",
+      "n": "\"No matter how…, still…\". 再 comes before an adjective or verb and gives an extreme case, and 也 or 都 introduces what stays the same. Here 再 does not mean \"again\".",
+      "ex": [
+       {
+        "s": "对手 再 强 ， 我们 也 要 争 第一 。",
+        "e": "However strong the opponents are, we'll still go for first place."
+       },
+       {
+        "s": "工作 再 忙 ， 也 要 按时 吃饭 。",
+        "e": "However busy work is, you should still eat on time."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "小丽",
+       "s": "小刚 ， 运动会 你 报 了 什么 ？",
+       "e": "Xiaogang, what have you signed up for on sports day?"
+      },
+      {
+       "w": "小刚",
+       "s": "跳高 和 跳远 。 你 呢 ？",
+       "e": "High jump and long jump. You?"
+      },
+      {
+       "w": "小丽",
+       "s": "八百 米 。 去年 我 在 跑道 上 差点儿 放弃 了 。",
+       "e": "The 800 metres. Last year I almost gave up on the track."
+      },
+      {
+       "w": "小刚",
+       "s": "今年 想 争 冠军 吗 ？",
+       "e": "Do you want to go for first place this year?"
+      },
+      {
+       "w": "小丽",
+       "s": "别 的 选手 都 很 快 ， 我 只 想 跑 完 。",
+       "e": "The other runners are all fast. I just want to finish."
+      },
+      {
+       "w": "小刚",
+       "s": "那 我 在 赛场 旁边 给 你 加油 。",
+       "e": "Then I'll cheer you on from the side."
+      },
+      {
+       "w": "小丽",
+       "s": "好 ， 对 我 来说 ， 跑 完 就是 胜利 ！",
+       "e": "Great. For me, finishing is winning!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "小丽参加什么比赛？",
+       "o": [
+        "八百米",
+        "跳高",
+        "跳远"
+       ],
+       "a": 0
+      },
+      {
+       "q": "小丽今年的目标是什么？",
+       "o": [
+        "得冠军",
+        "跑完",
+        "比小刚快"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "en": "Setting the stage",
+     "zh": "小小的舞台",
+     "words": [
+      {
+       "k": "剧场",
+       "g": "theatre",
+       "s": "剧场 里 坐 满 了 观众 ， 演出 马上 就要 开始 了 。",
+       "e": "The theatre is full, and the performance is about to begin.",
+       "x": [
+        "冰箱",
+        "箱子"
+       ]
+      },
+      {
+       "k": "戏",
+       "g": "play, opera, drama; show",
+       "s": "奶奶 爱 听 戏 ， 每 个 周末 都 去 剧院 。",
+       "e": "Grandma loves opera and goes to the theatre every weekend.",
+       "x": [
+        "饭",
+        "伞"
+       ]
+      },
+      {
+       "k": "戏剧",
+       "g": "drama, theatre (as an art form)",
+       "s": "他 在 大学 里 研究 中国 传统 戏剧 ， 自己 也 常 演出 。",
+       "e": "He studies traditional Chinese drama at university and often performs himself.",
+       "x": [
+        "气温",
+        "脾气"
+       ]
+      },
+      {
+       "k": "舞台",
+       "g": "stage",
+       "s": "她 站 在 舞台 中间 ， 开始 为 观众 唱歌 。",
+       "e": "She stood in the middle of the stage and began to sing for the audience.",
+       "x": [
+        "冰箱",
+        "裤子"
+       ]
+      },
+      {
+       "k": "灯光",
+       "g": "light, lighting",
+       "s": "夜里 ， 城市 的 灯光 特别 美 ， 像 星星 一样 。",
+       "e": "At night the city lights are especially beautiful, like stars.",
+       "x": [
+        "作业",
+        "皮肤"
+       ]
+      },
+      {
+       "k": "突出",
+       "g": "outstanding, prominent; to highlight",
+       "s": "他 学习 成绩 突出 ， 老师 们 都 很 喜欢 他 。",
+       "e": "His academic results are outstanding, and all the teachers like him.",
+       "x": [
+        "凉快",
+        "暖和"
+       ]
+      },
+      {
+       "k": "舞蹈",
+       "g": "dance (as an art form)",
+       "s": "她 五 岁 开始 学 舞蹈 ， 现在 跳 得 非常 好 。",
+       "e": "She started learning dance at five and now dances extremely well.",
+       "x": [
+        "味道",
+        "年龄"
+       ]
+      },
+      {
+       "k": "魅力",
+       "g": "charm, appeal",
+       "s": "北京 的 胡同 很 有 魅力 ， 吸引 了 许多 外国 游客 。",
+       "e": "Beijing's hutongs have great charm and attract many foreign tourists.",
+       "x": [
+        "体温",
+        "脾气"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "A 也好，B 也好，……都……",
+      "n": "\"Whether A or B, … either way\". It lists two or more examples and says the result is the same for all of them. 都 or 也 is needed in the last part. 也好 here does not mean \"also good\".",
+      "ex": [
+       {
+        "s": "唱歌 也好 ， 跳舞 也好 ， 她 都 很 出色 。",
+        "e": "Whether it's singing or dancing, she is excellent at both."
+       },
+       {
+        "s": "坐 地铁 也好 ， 打车 也好 ， 你 都 得 早点儿 出门 。",
+        "e": "Whether you go by metro or by taxi, you'll have to leave early."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "陈浩",
+       "s": "舞台 这么 小 ， 舞蹈 节目 的 六 个 孩子 站 得 下 吗 ？",
+       "e": "The stage is so small. Will the six children in the dance fit on it?"
+      },
+      {
+       "w": "林晓雨",
+       "s": "站 得 下 ， 我 量 过 了 。 灯光 准备 好 了 吗 ？",
+       "e": "They'll fit. I've measured it. Is the lighting ready?"
+      },
+      {
+       "w": "陈浩",
+       "s": "好 了 ， 不过 那 个 黄色 的 灯 不够 亮 。",
+       "e": "Yes, but that yellow light isn't bright enough."
+      },
+      {
+       "w": "导演",
+       "s": "别 换 ， 这样 更 能 突出 人物 。",
+       "e": "Don't change it. It makes the performers stand out more this way."
+      },
+      {
+       "w": "林晓雨",
+       "s": "也 对 ， 我们 本来 就 不是 大 剧场 。",
+       "e": "True, we're not a big theatre anyway."
+      },
+      {
+       "w": "导演",
+       "s": "在 小 茶馆 里 看 戏 ， 才 有 老 北京 的 魅力 。",
+       "e": "Watching a show in a small teahouse is what has that old Beijing charm."
+      },
+      {
+       "w": "陈浩",
+       "s": "那 就 这样 ， 七 点 准时 开始 ！",
+       "e": "That's settled then. We start at seven sharp!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "陈浩开始时担心什么？",
+       "o": [
+        "孩子们迟到",
+        "舞台太小",
+        "客人太少"
+       ],
+       "a": 1
+      },
+      {
+       "q": "导演为什么不让换灯？",
+       "o": [
+        "这样更能突出人物",
+        "新灯太贵",
+        "没有时间了"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "Applause",
+     "zh": "掌声",
+     "words": [
+      {
+       "k": "演讲",
+       "g": "to give a speech; speech",
+       "s": "他 要 在 两千 人 面前 演讲 ， 心里 非常 紧张 。",
+       "e": "He has to give a speech in front of two thousand people and feels very nervous.",
+       "x": [
+        "出生",
+        "降落"
+       ]
+      },
+      {
+       "k": "鼓掌",
+       "g": "to applaud, to clap",
+       "s": "演出 结束 后 ， 观众 都 站 起来 鼓掌 。",
+       "e": "After the performance, the audience all stood up and applauded.",
+       "x": [
+        "出生",
+        "降价"
+       ]
+      },
+      {
+       "k": "掌声",
+       "g": "applause",
+       "s": "她 唱 完 以后 ， 台下 响起 了 热烈 的 掌声 。",
+       "e": "When she finished singing, warm applause broke out in the audience.",
+       "x": [
+        "味道",
+        "颜色"
+       ]
+      },
+      {
+       "k": "阵",
+       "g": "(measure word) spell, burst, gust",
+       "s": "刚才 下 了 一 阵 雨 ， 现在 天 又 晴 了 。",
+       "e": "There was a shower just now, and now it's sunny again.",
+       "x": [
+        "本",
+        "辆"
+       ]
+      },
+      {
+       "k": "强烈",
+       "g": "strong, intense",
+       "s": "他 的 决定 引起 了 大家 强烈 的 反对 。",
+       "e": "His decision met with strong opposition from everyone.",
+       "x": [
+        "新鲜",
+        "凉快"
+       ]
+      },
+      {
+       "k": "展现",
+       "g": "to show, to unfold before one's eyes",
+       "s": "这 部 电影 真实 地 展现 了 农村 生活 的 变化 。",
+       "e": "This film gives a true picture of how rural life has changed.",
+       "x": [
+        "鼓掌",
+        "降落"
+       ]
+      },
+      {
+       "k": "完美",
+       "g": "perfect",
+       "s": "没有 人 是 完美 的 ， 每 个 人 都 有 缺点 。",
+       "e": "Nobody is perfect; everyone has shortcomings.",
+       "x": [
+        "酸",
+        "凉快"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "一 阵 + 名词",
+      "n": "阵 counts things that come suddenly and last a short time: rain, wind, applause, laughter, pain. Compare 一场雨, which treats the rain as one whole event, with 一阵雨, a brief shower.",
+      "ex": [
+       {
+        "s": "台下 突然 响起 一 阵 掌声 。",
+        "e": "A burst of applause suddenly broke out in the audience."
+       },
+       {
+        "s": "一 阵 风 吹 过 ， 桌子 上 的 纸 全都 飞 了 。",
+        "e": "A gust of wind blew by, and all the paper on the table went flying."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "客人",
+       "s": "今晚 的 演出 太 完美 了 ！",
+       "e": "Tonight's show was absolutely perfect!"
+      },
+      {
+       "w": "马克",
+       "s": "哪里 ， 我 唱 错 了 两 句 。",
+       "e": "Not at all, I got two lines wrong."
+      },
+      {
+       "w": "客人",
+       "s": "真 的 吗 ？ 我 一直 在 鼓掌 ， 没 听 出来 。",
+       "e": "Really? I was clapping the whole time and didn't notice."
+      },
+      {
+       "w": "林晓雨",
+       "s": "姥姥 演讲 以后 ， 那 阵 掌声 最 长 。",
+       "e": "The applause after Grandma's speech lasted the longest."
+      },
+      {
+       "w": "马克",
+       "s": "是 啊 ， 她 只 说 了 几 句 话 ， 却 那么 感人 。",
+       "e": "Yes, she only said a few sentences, but it was so moving."
+      },
+      {
+       "w": "客人",
+       "s": "你们 的 节目 展现 了 真正 的 胡同 生活 。",
+       "e": "Your show gave us a picture of real hutong life."
+      },
+      {
+       "w": "林晓雨",
+       "s": "谢谢 ， 欢迎 您 常 来 ！",
+       "e": "Thank you. Do come often!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "马克说自己怎么了？",
+       "o": [
+        "唱错了两句",
+        "忘了带鼓",
+        "没有上台"
+       ],
+       "a": 0
+      },
+      {
+       "q": "什么时候的掌声最长？",
+       "o": [
+        "演出开始前",
+        "马克唱歌时",
+        "姥姥演讲以后"
+       ],
+       "a": 2
+      }
+     ]
+    }
+   ],
+   "story": {
+    "en": "When the lights went out",
+    "zh": "停电以后",
+    "p": [
+     {
+      "s": "晚上 七 点 ， 茶馆 变成 了 一 个 小 剧场 ， 连 楼梯 上 都 坐 满 了 人 。",
+      "e": "At seven in the evening the teahouse turned into a small theatre. Even the stairs were full of people."
+     },
+     {
+      "s": "孩子 们 的 舞蹈 刚 结束 ， 马克 走 上 舞台 。 他 才 唱 了 一 句 ， 灯光 突然 全 灭 了 。",
+      "e": "The children's dance had just finished when Mark walked onto the stage. He had sung only one line when all the lights suddenly went out."
+     },
+     {
+      "s": "“ 停电 了 ！ ” 黑暗 中 响起 一 阵 说话 声 。",
+      "e": "\"The power's gone!\" A burst of voices rose in the darkness."
+     },
+     {
+      "s": "马克 觉得 自己 像 决赛 中 的 选手 ， 紧张 得 忘 了 歌词 。",
+      "e": "Mark felt like a competitor in a final, so nervous that he forgot the words."
+     },
+     {
+      "s": "这时 ， 王大爷 的 鼓声 响 了 。 “ 别 停 ， 往 前 冲 ！ ” 他 大声 喊 。",
+      "e": "Just then Uncle Wang's drum sounded. \"Don't stop, charge ahead!\" he shouted."
+     },
+     {
+      "s": "陈浩 打开 手机 的 灯 ， 客人 们 也 都 举 起 了 手机 。 几十 个 小 灯 ， 像 星星 一样 。",
+      "e": "Chen Hao turned on his phone light, and the guests all raised their phones too: dozens of little lights, like stars."
+     },
+     {
+      "s": "马克 重新 唱 了 起来 。 他 的 声音 不 完美 ， 却 有 一 种 特别 的 魅力 。",
+      "e": "Mark began to sing again. His voice wasn't perfect, but it had a special charm."
+     },
+     {
+      "s": "唱 完 以后 ， 先 是 安静 ， 然后 响起 了 热烈 的 掌声 。 姥姥 第一 个 站 起来 鼓掌 。",
+      "e": "When he finished, there was silence, then a storm of applause. Grandma was the first to stand up and clap."
+     },
+     {
+      "s": "电 来 了 。 大家 请 姥姥 演讲 ， 她 只 说 ： “ 灯 灭 了 ， 没有 一 个 人 走 。 谢谢 你们 。 ”",
+      "e": "The power came back. Everyone asked Grandma to give a speech, and all she said was, \"The lights went out, and not one person left. Thank you.\""
+     }
+    ],
+    "qs": [
+     {
+      "q": "马克唱歌时发生了什么？",
+      "o": [
+       "停电了",
+       "鼓坏了",
+       "下雨了"
+      ],
+      "a": 0
+     },
+     {
+      "q": "客人们怎么帮马克？",
+      "o": [
+       "跟他一起唱",
+       "打开了窗户",
+       "举起手机，用灯照亮"
+      ],
+      "a": 2
+     },
+     {
+      "q": "姥姥为什么感谢大家？",
+      "o": [
+       "大家买了很多茶",
+       "停电时没有人离开",
+       "大家帮她修好了灯"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  }
+ ]
+}

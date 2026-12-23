@@ -1,0 +1,2118 @@
+{
+ "theme": 8,
+ "units": [
+  {
+   "en": "A job offer from Shanghai",
+   "zh": "上海来的机会",
+   "lessons": [
+    {
+     "en": "Looking for work",
+     "zh": "找工作",
+     "words": [
+      {
+       "k": "简历",
+       "g": "résumé, CV",
+       "s": "他 给 十 家 公司 发 了 简历 ， 只 收到 一 个 面试 通知 。",
+       "e": "He sent his CV to ten companies and got only one invitation to interview.",
+       "x": [
+        "职场",
+        "人才"
+       ]
+      },
+      {
+       "k": "实习",
+       "g": "to do an internship, do practical training",
+       "s": "大三 的 暑假 ， 她 在 一 家 报社 实习 了 两 个 月 。",
+       "e": "In the summer after her third year, she interned at a newspaper for two months.",
+       "x": [
+        "成立",
+        "到期"
+       ]
+      },
+      {
+       "k": "就业",
+       "g": "to get a job, be employed",
+       "s": "今年 毕业生 很 多 ， 就业 压力 比较 大 。",
+       "e": "There are a lot of graduates this year, so the pressure to find work is quite high.",
+       "x": [
+        "到期",
+        "确认"
+       ]
+      },
+      {
+       "k": "职场",
+       "g": "workplace, professional world",
+       "s": "刚 进入 职场 的 年轻人 ， 需要 学 的 东西 很 多 。",
+       "e": "Young people who have just entered the workplace have a lot to learn.",
+       "x": [
+        "简历",
+        "名片"
+       ]
+      },
+      {
+       "k": "人才",
+       "g": "talented person, talent",
+       "s": "公司 用 很 高 的 工资 吸引 优秀 的 人才 。",
+       "e": "The company uses very high salaries to attract outstanding talent.",
+       "x": [
+        "合同",
+        "效率"
+       ]
+      },
+      {
+       "k": "资格",
+       "g": "qualification, right (to do something)",
+       "s": "只有 通过 笔试 的 人 才 有 资格 参加 面试 。",
+       "e": "Only people who pass the written test are qualified to attend the interview.",
+       "x": [
+        "行为",
+        "成果"
+       ]
+      },
+      {
+       "k": "具备",
+       "g": "to possess, have (necessary skills, conditions)",
+       "s": "做 导游 必须 具备 很 强 的 交流 能力 。",
+       "e": "A tour guide must have strong communication skills.",
+       "x": [
+        "成立",
+        "分配"
+       ]
+      },
+      {
+       "k": "聘请",
+       "g": "to hire, engage (an expert, teacher)",
+       "s": "学校 聘请 了 一 位 有名 的 作家 来 讲课 。",
+       "e": "The school engaged a well-known writer to give lectures.",
+       "x": [
+        "提问",
+        "承受"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "要么……，要么……",
+      "n": "This presents two options and says that it must be one or the other. It is stronger than 或者, and it is used in statements, not in questions; to ask \"A or B?\" use 还是.",
+      "ex": [
+       {
+        "s": "要么 你 来 ， 要么 我 去 ， 今天 一定 得 见面 。",
+        "e": "Either you come here or I go there; we have to meet today."
+       },
+       {
+        "s": "毕业 以后 ， 他 要么 工作 ， 要么 继续 读书 。",
+        "e": "After graduating, he'll either work or carry on studying."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "小杨",
+       "s": "浩哥 ， 我 明年 毕业 ， 就业 压力 好 大 。",
+       "e": "Hao, I graduate next year, and the pressure to find a job is huge."
+      },
+      {
+       "w": "陈浩",
+       "s": "别 急 ， 先 把 简历 写 好 。",
+       "e": "Don't panic. Get your CV written first."
+      },
+      {
+       "w": "小杨",
+       "s": "可是 我 没有 工作 经验 ， 怎么 写 ？",
+       "e": "But I have no work experience. How do I write it?"
+      },
+      {
+       "w": "陈浩",
+       "s": "你 不 是 在 软件 公司 实习 过 吗 ？",
+       "e": "Didn't you do an internship at a software company?"
+      },
+      {
+       "w": "小杨",
+       "s": "只 实习 了 三 个 月 ， 那 也 算 吗 ？",
+       "e": "Only for three months. Does that count?"
+      },
+      {
+       "w": "陈浩",
+       "s": "当然 ！ 公司 要 的 是 具备 学习 能力 的 人才 。",
+       "e": "Of course! What companies want is talented people with the ability to learn."
+      },
+      {
+       "w": "小杨",
+       "s": "明白 了 ， 今晚 我 就 改 简历 。",
+       "e": "Got it. I'll revise my CV tonight."
+      },
+      {
+       "w": "陈浩",
+       "s": "好 ， 职场 上 的 事 随时 可以 问 我 。",
+       "e": "Good. You can ask me about work matters any time."
+      }
+     ],
+     "qs": [
+      {
+       "q": "小杨实习了多长时间？",
+       "o": [
+        "一个月",
+        "三个月",
+        "一年"
+       ],
+       "a": 1
+      },
+      {
+       "q": "小杨今晚要做什么？",
+       "o": [
+        "改简历",
+        "去面试",
+        "加班"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "The offer",
+     "zh": "新工作的条件",
+     "words": [
+      {
+       "k": "待遇",
+       "g": "pay and benefits; treatment",
+       "s": "这 家 公司 待遇 不错 ， 工资 高 ， 假期 也 多 。",
+       "e": "The pay and benefits at this company are good: high wages and plenty of holiday.",
+       "x": [
+        "名片",
+        "行为"
+       ]
+      },
+      {
+       "k": "工程师",
+       "g": "engineer",
+       "s": "她 是 一 名 软件 工程师 ， 每 天 都 在 电脑 前 工作 。",
+       "e": "She is a software engineer and works at a computer every day.",
+       "x": [
+        "工程",
+        "团队"
+       ]
+      },
+      {
+       "k": "团队",
+       "g": "team",
+       "s": "我们 团队 一共 六 个 人 ， 大家 互相 帮助 。",
+       "e": "There are six people in our team, and we all help each other.",
+       "x": [
+        "名片",
+        "待遇"
+       ]
+      },
+      {
+       "k": "项目",
+       "g": "project",
+       "s": "这个 项目 要 在 年底 以前 完成 ， 大家 都 在 加班 。",
+       "e": "This project has to be finished by the end of the year, so everyone is working overtime.",
+       "x": [
+        "主任",
+        "待遇"
+       ]
+      },
+      {
+       "k": "合同",
+       "g": "contract",
+       "s": "请 仔细 看 完 合同 ， 没 问题 再 签名 。",
+       "e": "Please read the contract through carefully, and sign only if there are no problems.",
+       "x": [
+        "团队",
+        "效率"
+       ]
+      },
+      {
+       "k": "到期",
+       "g": "to expire, fall due",
+       "s": "我 的 签证 下 个 月 到期 ， 得 赶快 去 办理 。",
+       "e": "My visa expires next month; I need to hurry up and get it sorted out.",
+       "x": [
+        "辞职",
+        "提问"
+       ]
+      },
+      {
+       "k": "担任",
+       "g": "to serve as, hold the post of",
+       "s": "他 从 去年 开始 担任 这个 球队 的 队长 。",
+       "e": "He has been captain of this team since last year.",
+       "x": [
+        "成立",
+        "具备"
+       ]
+      },
+      {
+       "k": "主任",
+       "g": "director, head (of an office or department)",
+       "s": "办公室 主任 负责 安排 大家 的 工作 。",
+       "e": "The office director is responsible for arranging everyone's work.",
+       "x": [
+        "合同",
+        "效率"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "由 + person + verb",
+      "n": "由 marks who is responsible for doing something: \"it is up to / done by…\". Unlike 被, it carries no idea of something being suffered; it is common in formal arrangements with verbs like 负责, 担任, 主持 and 决定.",
+      "ex": [
+       {
+        "s": "这个 项目 由 李 工程师 负责 。",
+        "e": "Engineer Li is in charge of this project."
+       },
+       {
+        "s": "队长 由 大家 一起 选 。",
+        "e": "The captain is chosen by everyone together."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "刘主任",
+       "s": "林 女士 您 好 ， 我 是 上海 一 家 设计 公司 的 主任 。",
+       "e": "Hello, Ms Lin. I'm a director at a design company in Shanghai."
+      },
+      {
+       "w": "林晓雨",
+       "s": "您 好 ， 请问 有 什么 事 ？",
+       "e": "Hello. What can I do for you?"
+      },
+      {
+       "w": "刘主任",
+       "s": "我们 想 请 您 担任 设计 团队 的 负责人 。",
+       "e": "We'd like you to serve as head of our design team."
+      },
+      {
+       "w": "林晓雨",
+       "s": "真 的 吗 ？ 主要 做 什么 项目 ？",
+       "e": "Really? What kind of projects would it mainly be?"
+      },
+      {
+       "w": "刘主任",
+       "s": "给 老 商店 做 新 设计 ， 待遇 您 一定 满意 。",
+       "e": "New designs for old shops. You'll certainly be happy with the pay."
+      },
+      {
+       "w": "林晓雨",
+       "s": "合同 要 签 几 年 ？",
+       "e": "How many years is the contract for?"
+      },
+      {
+       "w": "刘主任",
+       "s": "三 年 ， 到期 以后 可以 继续 签 。",
+       "e": "Three years, and it can be renewed when it expires."
+      },
+      {
+       "w": "林晓雨",
+       "s": "谢谢 您 ， 请 给 我 几 天 时间 考虑 。",
+       "e": "Thank you. Please give me a few days to think about it."
+      }
+     ],
+     "qs": [
+      {
+       "q": "公司想请晓雨做什么？",
+       "o": [
+        "设计团队负责人",
+        "办公室主任",
+        "软件工程师"
+       ],
+       "a": 0
+      },
+      {
+       "q": "合同要签几年？",
+       "o": [
+        "一年",
+        "两年",
+        "三年"
+       ],
+       "a": 2
+      }
+     ]
+    },
+    {
+     "en": "At a conference",
+     "zh": "开大会",
+     "words": [
+      {
+       "k": "大会",
+       "g": "conference, large meeting",
+       "s": "今天 的 大会 有 两千 多 人 参加 ， 非常 热闹 。",
+       "e": "More than two thousand people attended today's conference; it was very lively.",
+       "x": [
+        "名片",
+        "行为"
+       ]
+      },
+      {
+       "k": "出席",
+       "g": "to attend, be present at (formal)",
+       "s": "校长 出席 了 今年 的 毕业 晚会 。",
+       "e": "The principal attended this year's graduation party.",
+       "x": [
+        "具备",
+        "承受"
+       ]
+      },
+      {
+       "k": "主持",
+       "g": "to host, chair, preside over",
+       "s": "今天 的 晚会 由 她 主持 ， 观众 都 很 喜欢 她 。",
+       "e": "She is hosting tonight's gala; the audience all love her.",
+       "x": [
+        "到期",
+        "承受"
+       ]
+      },
+      {
+       "k": "主题",
+       "g": "theme, subject",
+       "s": "这 次 活动 的 主题 是 “ 保护 环境 ” 。",
+       "e": "The theme of this event is \"Protecting the environment\".",
+       "x": [
+        "成员",
+        "效率"
+       ]
+      },
+      {
+       "k": "主席",
+       "g": "chairperson, president (of an organization)",
+       "s": "同学 们 选 她 当 了 学生会 的 主席 。",
+       "e": "The students elected her president of the student union.",
+       "x": [
+        "主题",
+        "大会"
+       ]
+      },
+      {
+       "k": "提问",
+       "g": "to ask a question (in class, at a meeting)",
+       "s": "上课 的 时候 ， 他 总是 积极 举 手 提问 。",
+       "e": "In class he is always keen to put up his hand and ask questions.",
+       "x": [
+        "离职",
+        "成立"
+       ]
+      },
+      {
+       "k": "名片",
+       "g": "business card",
+       "s": "第一 次 见面 ， 他们 互相 交换 了 名片 。",
+       "e": "They exchanged business cards when they first met.",
+       "x": [
+        "职场",
+        "待遇"
+       ]
+      },
+      {
+       "k": "成员",
+       "g": "member",
+       "s": "她 是 我们 足球队 最 年轻 的 成员 。",
+       "e": "She is the youngest member of our football team.",
+       "x": [
+        "主题",
+        "合同"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "以……为……",
+      "n": "A formal frame meaning \"take… as…\". Common fillers after 为 are 主题, 主, 中心 and 目标. In everyday speech people say 把……当作…… instead.",
+      "ex": [
+       {
+        "s": "这 次 大会 以 “ 科技 与 生活 ” 为 主题 。",
+        "e": "The theme of this conference is \"Technology and life\"."
+       },
+       {
+        "s": "这里 的 菜 以 海鲜 为 主 。",
+        "e": "The food here is mainly seafood."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "小吴",
+       "s": "李姐 ， 明天 的 大会 几 点 开始 ？",
+       "e": "Li, what time does the conference start tomorrow?"
+      },
+      {
+       "w": "李姐",
+       "s": "九 点 ， 主题 是 “ 科技 与 设计 ” 。",
+       "e": "Nine. The theme is \"Technology and design\"."
+      },
+      {
+       "w": "小吴",
+       "s": "谁 主持 ？",
+       "e": "Who's chairing it?"
+      },
+      {
+       "w": "李姐",
+       "s": "张 主席 。 公司 的 王 经理 也 会 出席 。",
+       "e": "Chairman Zhang. Our own Manager Wang will be attending too."
+      },
+      {
+       "w": "小吴",
+       "s": "我 可以 提问 吗 ？",
+       "e": "Will I be able to ask questions?"
+      },
+      {
+       "w": "李姐",
+       "s": "最后 有 半 个 小时 ， 大家 都 可以 提问 。",
+       "e": "There's half an hour at the end when anyone can ask questions."
+      },
+      {
+       "w": "小吴",
+       "s": "我 还 要 带 什么 ？",
+       "e": "What else should I bring?"
+      },
+      {
+       "w": "李姐",
+       "s": "多 带 些 名片 ， 能 认识 不少 新 朋友 。",
+       "e": "Bring plenty of business cards; you'll meet lots of new people."
+      }
+     ],
+     "qs": [
+      {
+       "q": "明天谁主持大会？",
+       "o": [
+        "王经理",
+        "张主席",
+        "李姐"
+       ],
+       "a": 1
+      },
+      {
+       "q": "李姐让小吴带什么？",
+       "o": [
+        "电脑",
+        "合同",
+        "名片"
+       ],
+       "a": 2
+      }
+     ]
+    },
+    {
+     "en": "Boss and staff",
+     "zh": "老板和员工",
+     "words": [
+      {
+       "k": "老板",
+       "g": "boss, (business) owner",
+       "s": "这 家 饭馆 的 老板 很 热情 ， 常常 给 客人 送 水果 。",
+       "e": "The owner of this restaurant is very warm and often gives customers free fruit.",
+       "x": [
+        "业务",
+        "待遇"
+       ]
+      },
+      {
+       "k": "秘书",
+       "g": "secretary",
+       "s": "秘书 已经 把 经理 明天 的 时间 安排 好 了 。",
+       "e": "The secretary has already arranged the manager's schedule for tomorrow.",
+       "x": [
+        "合同",
+        "业务"
+       ]
+      },
+      {
+       "k": "员工",
+       "g": "employee, staff",
+       "s": "公司 每 年 都 为 员工 安排 一 次 旅游 。",
+       "e": "Every year the company arranges a trip for its employees.",
+       "x": [
+        "合同",
+        "效率"
+       ]
+      },
+      {
+       "k": "职工",
+       "g": "staff and workers (esp. of a factory or public institution)",
+       "s": "这 家 老 工厂 有 三千 多 名 职工 。",
+       "e": "This old factory has more than three thousand workers.",
+       "x": [
+        "业务",
+        "合同"
+       ]
+      },
+      {
+       "k": "领导",
+       "g": "leader, person in charge; to lead",
+       "s": "领导 同意 了 我们 的 计划 ， 明天 就 可以 开始 。",
+       "e": "Our boss has approved our plan, so we can start tomorrow.",
+       "x": [
+        "合同",
+        "业务"
+       ]
+      },
+      {
+       "k": "业务",
+       "g": "business, professional work",
+       "s": "公司 的 业务 越 来 越 多 ， 大家 每 天 都 很 忙 。",
+       "e": "The company has more and more business, and everyone is busy every day.",
+       "x": [
+        "脾气",
+        "性别"
+       ]
+      },
+      {
+       "k": "处b",
+       "g": "office, department; place",
+       "s": "他 在 学校 的 人事 处 工作 ， 负责 招聘 老师 。",
+       "e": "He works in the school's personnel office and is responsible for recruiting teachers.",
+       "x": [
+        "表",
+        "费"
+       ]
+      },
+      {
+       "k": "分配",
+       "g": "to assign, allocate, distribute",
+       "s": "经理 给 每 个 人 都 分配 了 任务 。",
+       "e": "The manager assigned everyone a task.",
+       "x": [
+        "到期",
+        "承受"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "在……（的）……下",
+      "n": "This frame gives the conditions or help under which something happens; typical nouns inside it are 帮助, 领导, 指导, 影响 and 努力. Don't leave out 下, and put the result in the main clause.",
+      "ex": [
+       {
+        "s": "在 新 老板 的 领导 下 ， 公司 发展 得 很 快 。",
+        "e": "Under the new boss's leadership, the company has developed fast."
+       },
+       {
+        "s": "在 朋友 的 帮助 下 ， 他 终于 找 到 了 工作 。",
+        "e": "With his friends' help, he finally found a job."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "小陈",
+       "s": "你好 ， 我 是 新 来 的 员工 ， 今天 第一 天 上班 。",
+       "e": "Hello, I'm a new employee. It's my first day today."
+      },
+      {
+       "w": "秘书",
+       "s": "欢迎 ！ 我 是 老板 的 秘书 ， 先 带 你 去 人事 处 。",
+       "e": "Welcome! I'm the boss's secretary. I'll take you to the personnel office first."
+      },
+      {
+       "w": "小陈",
+       "s": "谢谢 。 我 的 工作 由 谁 分配 ？",
+       "e": "Thanks. Who will assign my work?"
+      },
+      {
+       "w": "秘书",
+       "s": "你们 组 的 领导 ， 他 十 点 才 来 。",
+       "e": "The head of your group. He doesn't get in until ten."
+      },
+      {
+       "w": "小陈",
+       "s": "我们 组 主要 做 什么 业务 ？",
+       "e": "What does our group mainly work on?"
+      },
+      {
+       "w": "秘书",
+       "s": "负责 国外 的 顾客 ， 你 英语 好 ， 正 合适 。",
+       "e": "You deal with customers abroad. Your English is good, so it's a perfect fit."
+      },
+      {
+       "w": "小陈",
+       "s": "太 好 了 ！ 中午 在 哪儿 吃饭 ？",
+       "e": "Great! Where do we have lunch?"
+      },
+      {
+       "w": "秘书",
+       "s": "三 楼 有 职工 食堂 ， 又 便宜 又 好吃 。",
+       "e": "There's a staff canteen on the third floor. It's cheap and tasty."
+      }
+     ],
+     "qs": [
+      {
+       "q": "秘书先带小陈去哪儿？",
+       "o": [
+        "食堂",
+        "老板办公室",
+        "人事处"
+       ],
+       "a": 2
+      },
+      {
+       "q": "小陈的组负责什么？",
+       "o": [
+        "国外的顾客",
+        "招聘老师",
+        "管理食堂"
+       ],
+       "a": 0
+      }
+     ]
+    }
+   ],
+   "story": {
+    "en": "A call from Shanghai",
+    "zh": "上海来的电话",
+    "p": [
+     {
+      "s": "下午 三 点 ， 晓雨 的 手机 响 了 ， 是 上海 的 号码 。",
+      "e": "At three in the afternoon Xiaoyu's phone rang. It was a Shanghai number."
+     },
+     {
+      "s": "“ 林 女士 ， 我 是 上海 一 家 设计 公司 的 主任 。 我们 看 了 您 设计 的 茶叶 包装 ， 您 正 是 我们 要 找 的 人才 。 ”",
+      "e": "\"Ms Lin, I'm a director at a design company in Shanghai. We've seen the tea packaging you designed. You are exactly the kind of talent we're looking for.\""
+     },
+     {
+      "s": "晓雨 还 没 说话 ， 对方 接着 说 ： “ 我们 想 聘请 您 担任 团队 负责人 ， 领导 十 名 员工 ， 待遇 是 您 以前 的 两 倍 。 ”",
+      "e": "Before Xiaoyu could speak, the caller went on: \"We'd like to hire you as team leader, heading ten staff, at twice your previous pay.\""
+     },
+     {
+      "s": "晚上 ， 合同 发 到 了 她 的 邮箱 里 。 她 看 了 一 遍 又 一 遍 ， 怎么 也 睡 不 着 。",
+      "e": "That evening the contract arrived in her inbox. She read it over and over and just couldn't sleep."
+     },
+     {
+      "s": "离开 上海 以前 ， 这样 的 项目 、 这样 的 职场 生活 ， 是 她 最 想要 的 。",
+      "e": "Before she left Shanghai, projects like these, a working life like this, were what she had wanted most."
+     },
+     {
+      "s": "第二 天 早上 ， 陈浩 看见 了 她 电脑 上 的 合同 。 “ 你 要 走 ？ ” 他 的 声音 很 轻 。",
+      "e": "The next morning Chen Hao saw the contract on her computer. \"You're leaving?\" His voice was quiet."
+     },
+     {
+      "s": "“ 我 还 没 决定 。 ” 晓雨 不 敢 看 他 ， “ 他们 老板 只 等 到 周五 。 ”",
+      "e": "\"I haven't decided.\" Xiaoyu didn't dare look at him. \"Their boss will only wait until Friday.\""
+     },
+     {
+      "s": "“ 你 当然 有 资格 得到 更 好 的 工作 。 ” 陈浩 停 了 一下 ， “ 可是 ， 姥姥 怎么办 ？ ”",
+      "e": "\"Of course you deserve a better job.\" Chen Hao paused. \"But what about Grandma?\""
+     },
+     {
+      "s": "晓雨 没有 回答 。 这时 ， 门 后面 突然 有 杯子 掉 在 地上 的 声音 。",
+      "e": "Xiaoyu didn't answer. Just then, from behind the door, came the sound of a cup hitting the floor."
+     },
+     {
+      "s": "姥姥 站 在 那里 ， 她 什么 都 听见 了 。",
+      "e": "Grandma was standing there. She had heard everything."
+     }
+    ],
+    "qs": [
+     {
+      "q": "新工作的待遇怎么样？",
+      "o": [
+       "跟以前一样",
+       "是以前的两倍",
+       "比以前少"
+      ],
+      "a": 1
+     },
+     {
+      "q": "晓雨最晚哪天要作决定？",
+      "o": [
+       "周一",
+       "周三",
+       "周五"
+      ],
+      "a": 2
+     },
+     {
+      "q": "谁听见了晓雨和陈浩的话？",
+      "o": [
+       "姥姥",
+       "王大爷",
+       "马克"
+      ],
+      "a": 0
+     }
+    ]
+   }
+  },
+  {
+   "en": "A hard choice",
+   "zh": "艰难的决定",
+   "lessons": [
+    {
+     "en": "Under pressure",
+     "zh": "压力太大了",
+     "words": [
+      {
+       "k": "承受",
+       "g": "to bear, withstand",
+       "s": "她 一 个 人 照顾 全家 ， 承受 着 很 大 的 压力 。",
+       "e": "She looks after the whole family alone and is under a lot of pressure.",
+       "x": [
+        "成立",
+        "聘请"
+       ]
+      },
+      {
+       "k": "负担",
+       "g": "burden; to bear (costs)",
+       "s": "为了 减轻 父母 的 负担 ， 他 自己 打工 挣 学费 。",
+       "e": "To ease his parents' burden, he works part-time to earn his own tuition fees.",
+       "x": [
+        "资格",
+        "效率"
+       ]
+      },
+      {
+       "k": "克服",
+       "g": "to overcome",
+       "s": "只要 大家 一起 努力 ， 就 能 克服 困难 。",
+       "e": "As long as we all work together, we can overcome the difficulties.",
+       "x": [
+        "具备",
+        "成立"
+       ]
+      },
+      {
+       "k": "合理",
+       "g": "reasonable, rational",
+       "s": "这个 价格 很 合理 ， 我们 可以 接受 。",
+       "e": "This price is very reasonable; we can accept it.",
+       "x": [
+        "勇敢",
+        "害羞"
+       ]
+      },
+      {
+       "k": "效率",
+       "g": "efficiency",
+       "s": "我 早上 不 容易 累 ， 学习 效率 最 高 。",
+       "e": "I don't get tired easily in the morning, so that's when I study most efficiently.",
+       "x": [
+        "资格",
+        "合同"
+       ]
+      },
+      {
+       "k": "高效",
+       "g": "highly efficient",
+       "s": "他们 是 一 个 高效 的 团队 ， 三 天 就 完成 了 任务 。",
+       "e": "They are a highly efficient team and finished the task in just three days.",
+       "x": [
+        "到期",
+        "害羞"
+       ]
+      },
+      {
+       "k": "调整",
+       "g": "to adjust",
+       "s": "因为 下雨 ， 我们 只好 调整 明天 的 计划 。",
+       "e": "Because of the rain, we have to adjust tomorrow's plan.",
+       "x": [
+        "承受",
+        "聘请"
+       ]
+      },
+      {
+       "k": "整整",
+       "g": "whole, full (stressing an amount)",
+       "s": "昨天 我 整整 工作 了 十二 个 小时 ， 累 极 了 。",
+       "e": "I worked for a full twelve hours yesterday and was exhausted.",
+       "x": [
+        "互相",
+        "从来"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "再……也……",
+      "n": "\"No matter how… / however…\": 再 + adjective or verb states an extreme condition, and 也 introduces what still holds true. The 也 cannot be dropped. It works for both imagined and real situations.",
+      "ex": [
+       {
+        "s": "压力 再 大 ， 也 要 按时 吃饭 。",
+        "e": "However great the pressure, you still need to eat on time."
+       },
+       {
+        "s": "工作 再 忙 ， 他 也 会 给 家里 打电话 。",
+        "e": "No matter how busy work is, he still calls home."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "医生",
+       "s": "你 哪里 不 舒服 ？",
+       "e": "What seems to be the problem?"
+      },
+      {
+       "w": "小刘",
+       "s": "头疼 ， 晚上 睡 不 着 ， 整整 一 个 星期 了 。",
+       "e": "I have a headache and can't sleep at night. It's been a whole week."
+      },
+      {
+       "w": "医生",
+       "s": "最近 工作 压力 大 吗 ？",
+       "e": "Have you been under a lot of pressure at work lately?"
+      },
+      {
+       "w": "小刘",
+       "s": "很 大 ， 每 天 加班 到 十 点 ， 快 承受 不 了 了 。",
+       "e": "A lot. I work until ten every day, and I can hardly take it any more."
+      },
+      {
+       "w": "医生",
+       "s": "这样 的 时间 安排 不 合理 ， 得 调整 一下 。",
+       "e": "A schedule like that isn't reasonable. You need to adjust it."
+      },
+      {
+       "w": "小刘",
+       "s": "可是 工作 做 不 完 怎么办 ？",
+       "e": "But what if I can't finish my work?"
+      },
+      {
+       "w": "医生",
+       "s": "休息 好 了 ， 效率 才 会 高 。",
+       "e": "You'll only be efficient once you're well rested."
+      },
+      {
+       "w": "小刘",
+       "s": "好 ， 今天 晚上 我 不 加班 了 。",
+       "e": "OK, no overtime for me tonight."
+      }
+     ],
+     "qs": [
+      {
+       "q": "小刘睡不好多长时间了？",
+       "o": [
+        "一个星期",
+        "十天",
+        "一个月"
+       ],
+       "a": 0
+      },
+      {
+       "q": "医生建议小刘怎么做？",
+       "o": [
+        "换一个工作",
+        "调整时间安排",
+        "多喝咖啡"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "en": "Learning on the job",
+     "zh": "边工作边学习",
+     "words": [
+      {
+       "k": "培训",
+       "g": "to train (staff, in a course)",
+       "s": "新 员工 要 先 培训 一 个 星期 ， 然后 才 能 正式 上班 。",
+       "e": "New employees have to train for a week before they can officially start work.",
+       "x": [
+        "成立",
+        "到期"
+       ]
+      },
+      {
+       "k": "培养",
+       "g": "to foster, cultivate, develop (habits, people)",
+       "s": "父母 应该 培养 孩子 读书 的 习惯 。",
+       "e": "Parents should foster the habit of reading in their children.",
+       "x": [
+        "聘请",
+        "出席"
+       ]
+      },
+      {
+       "k": "指导",
+       "g": "to guide, supervise, coach",
+       "s": "在 教授 的 指导 下 ， 他 顺利 写 完 了 毕业 论文 。",
+       "e": "Under the professor's guidance, he finished his graduation thesis without trouble.",
+       "x": [
+        "提问",
+        "就业"
+       ]
+      },
+      {
+       "k": "进步",
+       "g": "to improve, make progress; progressive",
+       "s": "只要 每 天 练习 ， 你 的 口语 就 会 有 进步 。",
+       "e": "As long as you practise every day, your spoken Chinese will improve.",
+       "x": [
+        "到期",
+        "离职"
+       ]
+      },
+      {
+       "k": "提升",
+       "g": "to promote (someone); to raise, improve",
+       "s": "他 工作 努力 ， 去年 被 提升 为 经理 。",
+       "e": "He works hard and was promoted to manager last year.",
+       "x": [
+        "提问",
+        "克服"
+       ]
+      },
+      {
+       "k": "定期",
+       "g": "regularly, at set times; fixed-term",
+       "s": "为了 健康 ， 最好 定期 去 医院 做 检查 。",
+       "e": "For your health, it's best to go to the hospital for regular check-ups.",
+       "x": [
+        "全新",
+        "整体"
+       ]
+      },
+      {
+       "k": "奖励",
+       "g": "to reward",
+       "s": "他 考 了 第一 名 ， 老师 奖励 了 他 一 本 新 词典 。",
+       "e": "He came first in the exam, and the teacher rewarded him with a new dictionary.",
+       "x": [
+        "成立",
+        "承受"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "对……进行 + two-syllable verb",
+      "n": "A formal way to say that an organized action is carried out on something. 进行 needs a two-syllable action word (培训, 调查, 检查), and the target goes after 对, not after the verb: not 进行培训员工.",
+      "ex": [
+       {
+        "s": "公司 对 新 员工 进行 了 培训 。",
+        "e": "The company gave the new employees training."
+       },
+       {
+        "s": "医生 对 他 进行 了 全面 检查 。",
+        "e": "The doctors gave him a full check-up."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "王大爷",
+       "s": "晓雨 ， 新 来 的 两 个 学生 泡 茶 总是 出错 。",
+       "e": "Xiaoyu, the two new students keep making mistakes brewing tea."
+      },
+      {
+       "w": "林晓雨",
+       "s": "别 着急 ， 我们 给 他们 培训 一下 吧 。",
+       "e": "Don't worry, let's give them some training."
+      },
+      {
+       "w": "王大爷",
+       "s": "谁 来 指导 ？ 我 只 会 做 菜 。",
+       "e": "Who's going to coach them? I only know how to cook."
+      },
+      {
+       "w": "林晓雨",
+       "s": "姥姥 最 有 经验 ， 可以 请 她 定期 教 他们 。",
+       "e": "Grandma has the most experience. We can ask her to teach them regularly."
+      },
+      {
+       "w": "王大爷",
+       "s": "要是 进步 快 ， 得 奖励 一下 吧 ？",
+       "e": "If they improve quickly, they should get a reward, shouldn't they?"
+      },
+      {
+       "w": "林晓雨",
+       "s": "好 ， 进步 最 大 的 人 能 得到 一 包 好 茶 。",
+       "e": "OK, whoever improves most gets a packet of good tea."
+      },
+      {
+       "w": "王大爷",
+       "s": "那 我 也 要 参加 ！",
+       "e": "Then I'm joining in too!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "谁来教学生泡茶？",
+       "o": [
+        "王大爷",
+        "姥姥",
+        "陈浩"
+       ],
+       "a": 1
+      },
+      {
+       "q": "进步最大的人会得到什么？",
+       "o": [
+        "一顿饭",
+        "一个月的工资",
+        "一包好茶"
+       ],
+       "a": 2
+      }
+     ]
+    },
+    {
+     "en": "Making up your mind",
+     "zh": "作出决定",
+     "words": [
+      {
+       "k": "作出",
+       "g": "to make (a decision, choice, contribution)",
+       "s": "经过 认真 考虑 ， 他 终于 作出 了 决定 。",
+       "e": "After careful thought, he finally made a decision.",
+       "x": [
+        "承受",
+        "成立"
+       ]
+      },
+      {
+       "k": "确定",
+       "g": "to determine, fix; definite, sure",
+       "s": "出发 的 时间 还 没 确定 ， 等 我 的 通知 吧 。",
+       "e": "The departure time hasn't been fixed yet; wait to hear from me.",
+       "x": [
+        "离职",
+        "提问"
+       ]
+      },
+      {
+       "k": "确认",
+       "g": "to confirm",
+       "s": "请 您 再 确认 一下 地址 和 电话 是否 正确 。",
+       "e": "Please confirm once more that the address and phone number are correct.",
+       "x": [
+        "克服",
+        "奖励"
+       ]
+      },
+      {
+       "k": "当前",
+       "g": "current, present; at present",
+       "s": "当前 最 重要 的 任务 是 保证 大家 的 安全 。",
+       "e": "The most important task at present is to guarantee everyone's safety.",
+       "x": [
+        "从来",
+        "主题"
+       ]
+      },
+      {
+       "k": "具体",
+       "g": "specific, concrete, detailed",
+       "s": "会议 的 具体 时间 ， 我 明天 再 告诉 你 。",
+       "e": "I'll tell you the exact time of the meeting tomorrow.",
+       "x": [
+        "幽默",
+        "勇敢"
+       ]
+      },
+      {
+       "k": "方案",
+       "g": "plan, proposal",
+       "s": "大家 讨论 了 三 个 方案 ， 最后 选 了 最 省 钱 的 那个 。",
+       "e": "We discussed three proposals and in the end chose the cheapest.",
+       "x": [
+        "行为",
+        "效率"
+       ]
+      },
+      {
+       "k": "综合",
+       "g": "to synthesize, bring together",
+       "s": "综合 大家 的 意见 以后 ， 我们 决定 推迟 比赛 。",
+       "e": "After taking everyone's opinions together, we decided to postpone the match.",
+       "x": [
+        "成立",
+        "聘请"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "与其……，不如……",
+      "n": "\"Rather than A, better B.\" The speaker compares two options and recommends the second one. Note the order: the rejected option comes first, after 与其. With 宁可……也不…… the chosen option comes first.",
+      "ex": [
+       {
+        "s": "与其 在 家 着急 ， 不如 出去 走走 。",
+        "e": "Rather than worrying at home, you'd be better off going out for a walk."
+       },
+       {
+        "s": "与其 花 钱 修 旧 电脑 ， 不如 买 一 台 新 的 。",
+        "e": "Rather than paying to repair the old computer, it would be better to buy a new one."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "马克",
+       "s": "你 作出 决定 了 吗 ？ 明天 就 是 周五 了 。",
+       "e": "Have you made a decision? Tomorrow is Friday."
+      },
+      {
+       "w": "林晓雨",
+       "s": "还 没 确定 ， 我 心里 很 乱 。",
+       "e": "I'm still not sure. My head's in a mess."
+      },
+      {
+       "w": "马克",
+       "s": "把 两 个 方案 的 优点 和 缺点 写 下来 看看 。",
+       "e": "Try writing down the pros and cons of both options."
+      },
+      {
+       "w": "林晓雨",
+       "s": "上海 工资 高 ， 这里 有 家人 和 朋友 。",
+       "e": "Shanghai pays well; here I have family and friends."
+      },
+      {
+       "w": "马克",
+       "s": "说 具体 一点儿 ， 你 每 天 什么 时候 最 高兴 ？",
+       "e": "Be more specific. When are you happiest each day?"
+      },
+      {
+       "w": "林晓雨",
+       "s": "早上 开门 ， 看见 老 客人 坐 在 窗 边 的 时候 。",
+       "e": "In the morning, when we open up and I see our regulars sitting by the window."
+      },
+      {
+       "w": "马克",
+       "s": "你 看 ， 你 其实 已经 有 答案 了 。",
+       "e": "See? You actually have your answer already."
+      }
+     ],
+     "qs": [
+      {
+       "q": "晓雨每天什么时候最高兴？",
+       "o": [
+        "拿到工资的时候",
+        "看见老客人的时候",
+        "晚上关门的时候"
+       ],
+       "a": 1
+      },
+      {
+       "q": "马克让晓雨写什么？",
+       "o": [
+        "两个方案的优点和缺点",
+        "给姥姥的信",
+        "新的菜单"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "Working together",
+     "zh": "一起合作",
+     "words": [
+      {
+       "k": "合作",
+       "g": "to cooperate, work together",
+       "s": "我们 两 家 公司 合作 了 很多 年 ， 关系 非常 好 。",
+       "e": "Our two companies have worked together for many years and have an excellent relationship.",
+       "x": [
+        "就业",
+        "到期"
+       ]
+      },
+      {
+       "k": "配合",
+       "g": "to coordinate with, cooperate with (someone's work)",
+       "s": "检查 身体 的 时候 ， 请 您 配合 医生 的 工作 。",
+       "e": "During your check-up, please cooperate with the doctor.",
+       "x": [
+        "成立",
+        "提升"
+       ]
+      },
+      {
+       "k": "队伍",
+       "g": "line, ranks; team, contingent",
+       "s": "商店 还 没 开门 ， 门口 已经 排 起 了 长长 的 队伍 。",
+       "e": "The shop hadn't opened yet, but a long line had already formed at the door.",
+       "x": [
+        "行为",
+        "合同"
+       ]
+      },
+      {
+       "k": "整体",
+       "g": "whole, entirety; as a whole",
+       "s": "这 篇 文章 整体 不错 ， 只有 几 个 小 错误 。",
+       "e": "This essay is good as a whole; there are only a few small mistakes.",
+       "x": [
+        "行为",
+        "队伍"
+       ]
+      },
+      {
+       "k": "行为",
+       "g": "behaviour, conduct, act",
+       "s": "在 图书馆 里 大声 说话 是 不 礼貌 的 行为 。",
+       "e": "Talking loudly in a library is impolite behaviour.",
+       "x": [
+        "队伍",
+        "资格"
+       ]
+      },
+      {
+       "k": "实行",
+       "g": "to implement, put into effect (rules, systems)",
+       "s": "学校 从 这个 学期 开始 实行 新 的 规定 。",
+       "e": "The school is implementing new rules from this term.",
+       "x": [
+        "出席",
+        "聘请"
+       ]
+      },
+      {
+       "k": "全面",
+       "g": "comprehensive, all-round",
+       "s": "他 考虑 问题 很 全面 ， 各 个 方面 都 想 到 了 。",
+       "e": "He considers problems very thoroughly and thinks of every aspect.",
+       "x": [
+        "害羞",
+        "伤心"
+       ]
+      },
+      {
+       "k": "提起",
+       "g": "to mention, bring up; to lift",
+       "s": "每 次 提起 家乡 ， 他 都 非常 激动 。",
+       "e": "Every time he mentions his home town, he gets very emotional.",
+       "x": [
+        "实行",
+        "聘请"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "一提起……就……",
+      "n": "\"Whenever… is mentioned, (someone) immediately…\". It describes a habitual reaction, so it is usually about feelings or talk. 提起 is followed directly by the topic, with no 关于.",
+      "ex": [
+       {
+        "s": "一 提起 足球 ， 他 就 有 说 不 完 的 话 。",
+        "e": "Whenever football comes up, he can talk about it for ever."
+       },
+       {
+        "s": "姥姥 一 提起 过去 ， 就 会 想起 老 朋友 。",
+        "e": "Whenever Grandma talks about the past, she thinks of her old friend."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "教练",
+       "s": "昨天 输 了 比赛 ， 你们 知道 为什么 吗 ？",
+       "e": "You lost yesterday's match. Do you know why?"
+      },
+      {
+       "w": "队长",
+       "s": "我 觉得 是 因为 配合 得 不 好 。",
+       "e": "I think it's because we didn't work together well."
+      },
+      {
+       "w": "教练",
+       "s": "对 ， 你们 每 个 人 都 很 强 ， 可是 整体 不行 。",
+       "e": "Right. Each of you is strong, but as a whole you aren't good enough."
+      },
+      {
+       "w": "小马",
+       "s": "一 提起 昨天 的 比赛 ， 我 就 难过 。",
+       "e": "I get upset whenever yesterday's match is mentioned."
+      },
+      {
+       "w": "教练",
+       "s": "从 今天 起 实行 新 的 练习 方法 ， 两 个 人 一 组 。",
+       "e": "From today we're bringing in a new way of practising: in pairs."
+      },
+      {
+       "w": "队长",
+       "s": "那样 合作 的 机会 就 多 了 。",
+       "e": "That will give us more chances to work together."
+      },
+      {
+       "w": "教练",
+       "s": "没错 ， 好 队伍 不 能 只 靠 一 个 人 。",
+       "e": "Exactly. A good team can't rely on just one person."
+      }
+     ],
+     "qs": [
+      {
+       "q": "队长觉得昨天为什么输了？",
+       "o": [
+        "配合得不好",
+        "有人生病了",
+        "天气不好"
+       ],
+       "a": 0
+      },
+      {
+       "q": "新的练习方法是什么？",
+       "o": [
+        "每天跑步",
+        "一个人练",
+        "两个人一组"
+       ],
+       "a": 2
+      }
+     ]
+    }
+   ],
+   "story": {
+    "en": "The day the lights went out",
+    "zh": "停电那天",
+    "p": [
+     {
+      "s": "姥姥 什么 也 没 问 ， 只是 给 晓雨 倒 了 一 杯 茶 ： “ 去 吧 ， 别 让 茶馆 成为 你 的 负担 。 ”",
+      "e": "Grandma asked nothing. She just poured Xiaoyu a cup of tea. \"Go. Don't let the teahouse become a burden to you.\""
+     },
+     {
+      "s": "晓雨 的 眼睛 红 了 。 整整 两 天 ， 她 都 没 能 作出 决定 。",
+      "e": "Xiaoyu's eyes reddened. For two whole days she was unable to make a decision."
+     },
+     {
+      "s": "周五 上午 ， 店 里 突然 停电 了 。 客人 很 多 ， 厨房 里 又 黑 又 热 。",
+      "e": "On Friday morning the power suddenly went out. The place was full, and the kitchen was dark and hot."
+     },
+     {
+      "s": "“ 别 急 ！ ” 王大爷 找 来 几 个 手电筒 ， 马克 送 冰水 ， 陈浩 调整 座位 ， 几 个 人 配合 得 特别 好 。",
+      "e": "\"Don't panic!\" Grandpa Wang fetched some torches, Mark served iced water, Chen Hao rearranged the seats; they all worked together wonderfully."
+     },
+     {
+      "s": "老 客人 们 也 站 起来 帮忙 ， 没有 一 个 人 离开 。 这 支 “ 队伍 ” 没有 参加 过 培训 ， 却 非常 高效 。",
+      "e": "The regulars got up to help too, and not one person left. This \"team\" had never had any training, yet it was highly efficient."
+     },
+     {
+      "s": "看 着 他们 ， 晓雨 心里 有 了 确定 的 答案 。",
+      "e": "Watching them, Xiaoyu knew her answer for certain."
+     },
+     {
+      "s": "她 走 到 院子 里 ， 给 上海 打 了 电话 ： “ 谢谢 您 。 条件 很 合理 ， 但是 我 不 能 去 。 ”",
+      "e": "She went out into the courtyard and phoned Shanghai. \"Thank you. The terms are very reasonable, but I can't come.\""
+     },
+     {
+      "s": "“ 能 告诉 我 具体 的 原因 吗 ？ ” 对方 问 。 “ 我 想 留 在 这里 ， 培养 自己 的 团队 。 ”",
+      "e": "\"Can you tell me the specific reason?\" the other person asked. \"I want to stay here and build up my own team.\""
+     },
+     {
+      "s": "她 回到 屋子 里 ， 灯 正好 亮 了 。 姥姥 轻轻 地 说 ： “ 傻 孩子 ， 茶 都 凉 了 。 ”",
+      "e": "Just as she came back inside, the lights came on. Grandma said softly, \"Silly child, your tea's gone cold.\""
+     }
+    ],
+    "qs": [
+     {
+      "q": "周五上午茶馆发生了什么事？",
+      "o": [
+       "停电了",
+       "着火了",
+       "没有客人"
+      ],
+      "a": 0
+     },
+     {
+      "q": "停电以后，老客人们怎么做？",
+      "o": [
+       "生气地离开",
+       "要求退钱",
+       "留下来帮忙"
+      ],
+      "a": 2
+     },
+     {
+      "q": "晓雨为什么不去上海？",
+      "o": [
+       "工资太低",
+       "想培养自己的团队",
+       "姥姥不让她去"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  },
+  {
+   "en": "A new partner",
+   "zh": "陈浩的决定",
+   "lessons": [
+    {
+     "en": "Leaving the company",
+     "zh": "离开公司",
+     "words": [
+      {
+       "k": "辞职",
+       "g": "to resign",
+       "s": "他 觉得 工作 太 累 ， 上 个 月 辞职 了 。",
+       "e": "He found his job too tiring and resigned last month.",
+       "x": [
+        "成立",
+        "到期"
+       ]
+      },
+      {
+       "k": "离职",
+       "g": "to leave one's job",
+       "s": "她 离职 以后 ， 她 的 工作 由 小王 负责 。",
+       "e": "After she left the company, Xiao Wang took over her work.",
+       "x": [
+        "分配",
+        "成立"
+       ]
+      },
+      {
+       "k": "退休",
+       "g": "to retire",
+       "s": "爷爷 六十 岁 退休 ， 现在 每 天 在 公园 打 太极拳 。",
+       "e": "Grandpa retired at sixty and now does tai chi in the park every day.",
+       "x": [
+        "到期",
+        "成立"
+       ]
+      },
+      {
+       "k": "事业",
+       "g": "career, cause, undertaking",
+       "s": "他 一心 想 着 事业 ， 很 少 有 时间 陪 家人 。",
+       "e": "He thinks only of his career and rarely has time for his family.",
+       "x": [
+        "行为",
+        "效率"
+       ]
+      },
+      {
+       "k": "奋斗",
+       "g": "to strive, work hard (for a goal)",
+       "s": "为了 自己 的 梦想 ， 他 在 大城市 奋斗 了 十 年 。",
+       "e": "He strove for ten years in the big city to follow his dream.",
+       "x": [
+        "辞职",
+        "成立"
+       ]
+      },
+      {
+       "k": "业余",
+       "g": "spare-time; amateur",
+       "s": "下班 以后 ， 他 利用 业余 时间 学习 画画儿 。",
+       "e": "After work he uses his spare time to learn to paint.",
+       "x": [
+        "勇敢",
+        "全面"
+       ]
+      },
+      {
+       "k": "伙",
+       "g": "group, band, gang (measure word for people; informal, sometimes negative)",
+       "s": "一 伙 年轻人 在 路边 又 唱 又 跳 。",
+       "e": "A group of young people were singing and dancing by the roadside.",
+       "x": [
+        "份",
+        "项"
+       ]
+      },
+      {
+       "k": "创业",
+       "g": "to start one's own business",
+       "s": "大学 毕业 后 ， 他 没有 找 工作 ， 而是 自己 创业 。",
+       "e": "After university he didn't look for a job but started his own business.",
+       "x": [
+        "到期",
+        "退休"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "为……而……",
+      "n": "为 gives the goal or cause, and 而 links it to the action: \"do… for the sake of / because of…\". It is a written-style pattern. The word after 而 is typically a verb such as 奋斗, 努力, 高兴 or 生气.",
+      "ex": [
+       {
+        "s": "他 一直 在 为 自己 的 理想 而 奋斗 。",
+        "e": "He has always been striving for his ideals."
+       },
+       {
+        "s": "不要 为 一点儿 小事 而 生气 。",
+        "e": "Don't get angry over something trivial."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "陈浩",
+       "s": "王大爷 ， 跟 您 说 件 事 ， 我 想 辞职 。",
+       "e": "Grandpa Wang, there's something I want to tell you. I'm thinking of resigning."
+      },
+      {
+       "w": "王大爷",
+       "s": "什么 ？ 那么 好 的 工作 ， 你 不要 了 ？",
+       "e": "What? You're giving up such a good job?"
+      },
+      {
+       "w": "陈浩",
+       "s": "我 想 创业 ， 做 自己 的 事业 。",
+       "e": "I want to start a business and build something of my own."
+      },
+      {
+       "w": "王大爷",
+       "s": "年轻 的 时候 奋斗 几 年 是 好事 ， 你 准备 好 了 吗 ？",
+       "e": "Working hard for a few years when you're young is a good thing. Are you ready?"
+      },
+      {
+       "w": "陈浩",
+       "s": "还 没有 ， 现在 只 能 用 业余 时间 准备 。",
+       "e": "Not yet. For now I can only prepare in my spare time."
+      },
+      {
+       "w": "王大爷",
+       "s": "我 退休 以后 才 敢 做 自己 喜欢 的 事 ， 你 比 我 勇敢 。",
+       "e": "I didn't dare do what I loved until I retired. You're braver than me."
+      },
+      {
+       "w": "陈浩",
+       "s": "那 您 支持 我 ？",
+       "e": "So you support me?"
+      },
+      {
+       "w": "王大爷",
+       "s": "当然 支持 ！ 来 ， 先 吃 碗 面 。",
+       "e": "Of course I do! Come on, have a bowl of noodles first."
+      }
+     ],
+     "qs": [
+      {
+       "q": "陈浩想做什么？",
+       "o": [
+        "退休",
+        "创业",
+        "学做菜"
+       ],
+       "a": 1
+      },
+      {
+       "q": "王大爷的态度怎么样？",
+       "o": [
+        "支持",
+        "反对",
+        "不关心"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "Research and results",
+     "zh": "调研和成果",
+     "words": [
+      {
+       "k": "调研",
+       "g": "to investigate, do (market or field) research",
+       "s": "开 店 以前 ， 他们 先 对 市场 进行 了 调研 。",
+       "e": "Before opening the shop, they first did research on the market.",
+       "x": [
+        "退休",
+        "到期"
+       ]
+      },
+      {
+       "k": "采用",
+       "g": "to adopt, use (a method, technology)",
+       "s": "这 家 工厂 采用 新 技术 以后 ， 生产 速度 提高 了 一 倍 。",
+       "e": "After this factory adopted the new technology, its production speed doubled.",
+       "x": [
+        "出席",
+        "提问"
+       ]
+      },
+      {
+       "k": "实践",
+       "g": "to put into practice; practice",
+       "s": "只 看 书 不 够 ， 还 要 多 实践 才 能 学 会 。",
+       "e": "Just reading isn't enough; you have to practise a lot in real life to learn.",
+       "x": [
+        "到期",
+        "退休"
+       ]
+      },
+      {
+       "k": "实用",
+       "g": "practical, useful",
+       "s": "这个 背包 又 轻 又 实用 ， 很 适合 旅行 。",
+       "e": "This backpack is light and practical, just right for travelling.",
+       "x": [
+        "伤心",
+        "害羞"
+       ]
+      },
+      {
+       "k": "工程",
+       "g": "engineering project, construction work",
+       "s": "修 地铁 是 一 项 大 工程 ， 需要 好 几 年 才 能 完成 。",
+       "e": "Building a metro line is a big project that takes several years to complete.",
+       "x": [
+        "职工",
+        "领域"
+       ]
+      },
+      {
+       "k": "领域",
+       "g": "field, area (of study or activity)",
+       "s": "她 在 医学 领域 工作 了 三十 年 ， 非常 有名 。",
+       "e": "She has worked in the field of medicine for thirty years and is very well known.",
+       "x": [
+        "合同",
+        "行为"
+       ]
+      },
+      {
+       "k": "成果",
+       "g": "achievement, (positive) result",
+       "s": "经过 多年 的 研究 ， 他们 终于 取得 了 重要 的 成果 。",
+       "e": "After years of research, they finally achieved important results.",
+       "x": [
+        "职工",
+        "领域"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "不是……，而是……",
+      "n": "\"Not A but B\": it rejects one idea and replaces it with the right one. The two parts should have the same structure. Don't confuse it with 不是……就是……, which means \"either… or…\".",
+      "ex": [
+       {
+        "s": "他 不 是 不 会 做 ， 而是 不 想 做 。",
+        "e": "It's not that he can't do it, but that he doesn't want to."
+       },
+       {
+        "s": "最 重要 的 不 是 分数 ， 而是 实践 经验 。",
+        "e": "What matters most isn't marks but practical experience."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "陈浩",
+       "s": "我 花 了 两 周 做 调研 ， 问 了 一百 位 客人 。",
+       "e": "I spent two weeks on research and asked a hundred customers."
+      },
+      {
+       "w": "林晓雨",
+       "s": "有 什么 成果 ？",
+       "e": "Any results?"
+      },
+      {
+       "w": "陈浩",
+       "s": "六十 个 人 希望 能 在 网上 订 座位 。",
+       "e": "Sixty of them want to be able to book seats online."
+      },
+      {
+       "w": "马克",
+       "s": "那 就 采用 最 简单 的 办法 ， 先 做 一 张 网上 表格 。",
+       "e": "Then let's use the simplest method and start with an online form."
+      },
+      {
+       "w": "林晓雨",
+       "s": "会 不 会 很 难 ？ 我 不 懂 这个 领域 。",
+       "e": "Will it be difficult? I don't know this field."
+      },
+      {
+       "w": "陈浩",
+       "s": "不 难 ， 关键 是 要 实用 ， 老人 也 会 用 。",
+       "e": "No. The key is that it has to be practical, so that older people can use it too."
+      },
+      {
+       "w": "马克",
+       "s": "我 先 试试 ， 在 实践 中 找 问题 。",
+       "e": "I'll try it out first and look for problems in practice."
+      }
+     ],
+     "qs": [
+      {
+       "q": "多少位客人想在网上订座位？",
+       "o": [
+        "一百位",
+        "六十位",
+        "二十位"
+       ],
+       "a": 1
+      },
+      {
+       "q": "陈浩觉得关键是什么？",
+       "o": [
+        "便宜",
+        "漂亮",
+        "实用"
+       ],
+       "a": 2
+      }
+     ]
+    },
+    {
+     "en": "A young company",
+     "zh": "新公司",
+     "words": [
+      {
+       "k": "成立",
+       "g": "to be founded, establish",
+       "s": "我们 公司 成立 才 一 年 ， 但 发展 得 很 快 。",
+       "e": "Our company was founded only a year ago, but it has grown quickly.",
+       "x": [
+        "退休",
+        "培养"
+       ]
+      },
+      {
+       "k": "年初",
+       "g": "beginning of the year",
+       "s": "每 年 年初 ， 我 都 会 给 自己 定 几 个 目标 。",
+       "e": "At the beginning of every year I set myself a few goals.",
+       "x": [
+        "业务",
+        "队伍"
+       ]
+      },
+      {
+       "k": "经营",
+       "g": "to run, manage (a business)",
+       "s": "这 对 夫妻 经营 着 一 家 小 旅馆 。",
+       "e": "This couple run a small guesthouse.",
+       "x": [
+        "担任",
+        "提问"
+       ]
+      },
+      {
+       "k": "推广",
+       "g": "to promote, popularize, spread",
+       "s": "他 每 天 都 在 网上 推广 家乡 的 水果 。",
+       "e": "Every day he promotes the fruit from his home town online.",
+       "x": [
+        "担任",
+        "就业"
+       ]
+      },
+      {
+       "k": "面向",
+       "g": "to be aimed at, geared to; to face",
+       "s": "这 门 课 面向 没有 基础 的 学生 ， 内容 很 简单 。",
+       "e": "This course is aimed at students with no background, so the content is simple.",
+       "x": [
+        "具备",
+        "担任"
+       ]
+      },
+      {
+       "k": "全新",
+       "g": "brand new, completely new",
+       "s": "搬 到 国外 以后 ， 她 开始 了 全新 的 生活 。",
+       "e": "After moving abroad, she began a completely new life.",
+       "x": [
+        "害羞",
+        "实力"
+       ]
+      },
+      {
+       "k": "具有",
+       "g": "to have, possess (a quality, value, significance)",
+       "s": "这 座 老 房子 具有 很 高 的 历史 价值 。",
+       "e": "This old house has great historical value.",
+       "x": [
+        "成立",
+        "担任"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "自……以来",
+      "n": "\"Ever since…\": it marks a starting point in the past, and the situation continues up to now. The main clause often has 一直 or 越来越. It is more formal than 从……到现在.",
+      "ex": [
+       {
+        "s": "自 公司 成立 以来 ， 他 没 休息 过 一 天 。",
+        "e": "He hasn't taken a single day off since the company was founded."
+       },
+       {
+        "s": "自 今年 年初 以来 ， 店 里 的 生意 越 来 越 好 。",
+        "e": "Business at the shop has been getting better and better since the start of this year."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "记者",
+       "s": "您 的 公司 是 什么 时候 成立 的 ？",
+       "e": "When was your company founded?"
+      },
+      {
+       "w": "王女士",
+       "s": "今年 年初 ， 到 现在 才 八 个 月 。",
+       "e": "At the beginning of this year. It's only been eight months."
+      },
+      {
+       "w": "记者",
+       "s": "主要 做 什么 呢 ？",
+       "e": "What do you mainly do?"
+      },
+      {
+       "w": "王女士",
+       "s": "我们 做 图画书 ， 面向 三 到 八 岁 的 孩子 。",
+       "e": "We make picture books aimed at children aged three to eight."
+      },
+      {
+       "w": "记者",
+       "s": "经营 一 家 新 公司 ， 最 难 的 是 什么 ？",
+       "e": "What's the hardest part of running a new company?"
+      },
+      {
+       "w": "王女士",
+       "s": "推广 。 刚 开始 没 人 知道 我们 。",
+       "e": "Promotion. At first nobody had heard of us."
+      },
+      {
+       "w": "记者",
+       "s": "后来 用 了 什么 办法 ？",
+       "e": "So what did you do about it?"
+      },
+      {
+       "w": "王女士",
+       "s": "每 个 周末 去 公园 给 孩子 们 讲 故事 。",
+       "e": "Every weekend we went to the park and told children stories."
+      }
+     ],
+     "qs": [
+      {
+       "q": "公司成立多久了？",
+       "o": [
+        "三个月",
+        "八个月",
+        "八年"
+       ],
+       "a": 1
+      },
+      {
+       "q": "王女士怎么推广图画书？",
+       "o": [
+        "去公园讲故事",
+        "在电视上做广告",
+        "送玩具"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "Getting it done",
+     "zh": "说做就做",
+     "words": [
+      {
+       "k": "实力",
+       "g": "strength, capability",
+       "s": "这 支 球队 实力 很 强 ， 去年 得 了 第一 名 。",
+       "e": "This team is very strong; they came first last year.",
+       "x": [
+        "行为",
+        "合同"
+       ]
+      },
+      {
+       "k": "领先",
+       "g": "to lead, be ahead",
+       "s": "比赛 开始 不久 ， 我们 队 就 领先 了 两 分 。",
+       "e": "Soon after the match started, our team was two points ahead.",
+       "x": [
+        "克服",
+        "提起"
+       ]
+      },
+      {
+       "k": "实现",
+       "g": "to realize, achieve (a dream, goal)",
+       "s": "经过 多年 的 努力 ， 她 终于 实现 了 当 医生 的 梦想 。",
+       "e": "After years of hard work, she finally realized her dream of becoming a doctor.",
+       "x": [
+        "承受",
+        "聘请"
+       ]
+      },
+      {
+       "k": "确保",
+       "g": "to ensure, guarantee",
+       "s": "为了 确保 安全 ， 开车 的 时候 不 能 看 手机 。",
+       "e": "To ensure safety, you must not look at your phone while driving.",
+       "x": [
+        "出席",
+        "担任"
+       ]
+      },
+      {
+       "k": "抓紧",
+       "g": "to make the most of (time), lose no time; to grip firmly",
+       "s": "离 考试 只 剩 三 天 了 ， 你 得 抓紧 时间 复习 。",
+       "e": "There are only three days left before the exam; you need to make good use of the time to revise.",
+       "x": [
+        "担任",
+        "聘请"
+       ]
+      },
+      {
+       "k": "进一步",
+       "g": "further, more deeply",
+       "s": "我们 需要 进一步 了解 情况 ， 然后 再 作 决定 。",
+       "e": "We need to find out more about the situation before deciding.",
+       "x": [
+        "从来",
+        "整整"
+       ]
+      },
+      {
+       "k": "调",
+       "g": "to adjust, tune",
+       "s": "这个 房间 太 冷 了 ， 请 把 空调 调 高 一点儿 。",
+       "e": "This room is too cold; please turn the temperature up a bit on the air conditioner.",
+       "x": [
+        "借",
+        "猜"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "哪怕……，也……",
+      "n": "\"Even if…, still…\": 哪怕 gives an extreme or hypothetical case, and 也 (or 都) shows that the result doesn't change. It means the same as 即使 but is more colloquial and more emphatic.",
+      "ex": [
+       {
+        "s": "哪怕 再 晚 ， 他 也 要 把 工作 做 完 。",
+        "e": "However late it gets, he insists on finishing his work."
+       },
+       {
+        "s": "哪怕 只有 一 个 客人 ， 我们 也 要 认真 服务 。",
+        "e": "Even if there's only one customer, we must serve them properly."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "陈浩",
+       "s": "离 开门 只 剩 一 个 小时 了 ， 咱们 得 抓紧 。",
+       "e": "Only an hour until we open. We need to get a move on."
+      },
+      {
+       "w": "林晓雨",
+       "s": "音乐 声音 太 大 ， 你 调 小 一点儿 。",
+       "e": "The music's too loud. Turn it down a bit."
+      },
+      {
+       "w": "陈浩",
+       "s": "好 了 。 今天 客人 很 多 吗 ？",
+       "e": "Done. Are we expecting a lot of customers today?"
+      },
+      {
+       "w": "林晓雨",
+       "s": "对 ， 要 确保 每 位 客人 都 有 座位 。",
+       "e": "Yes, we have to make sure every customer has a seat."
+      },
+      {
+       "w": "陈浩",
+       "s": "放心 。 对 了 ， 你 今年 的 目标 是 什么 ？",
+       "e": "Don't worry. By the way, what's your goal for this year?"
+      },
+      {
+       "w": "林晓雨",
+       "s": "实现 每 天 一百 位 客人 。",
+       "e": "To reach a hundred customers a day."
+      },
+      {
+       "w": "陈浩",
+       "s": "有 我 这么 有 实力 的 人 帮忙 ， 一定 行 ！",
+       "e": "With someone as capable as me helping, we'll definitely do it!"
+      },
+      {
+       "w": "林晓雨",
+       "s": "别 骄傲 ， 快 去 搬 椅子 ！",
+       "e": "Don't get cocky. Go and move the chairs!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "晓雨让陈浩把什么调小？",
+       "o": [
+        "灯",
+        "音乐",
+        "空调"
+       ],
+       "a": 1
+      },
+      {
+       "q": "晓雨的目标是每天有多少位客人？",
+       "o": [
+        "一百位",
+        "五十位",
+        "两百位"
+       ],
+       "a": 0
+      }
+     ]
+    }
+   ],
+   "story": {
+    "en": "A cardboard box",
+    "zh": "一个纸箱",
+    "p": [
+     {
+      "s": "周一 早上 ， 陈浩 抱 着 一 个 纸箱 走 进 茶馆 ， 里面 有 一 个 杯子 和 几 本 书 。",
+      "e": "On Monday morning Chen Hao walked into the teahouse carrying a cardboard box with a cup and a few books in it."
+     },
+     {
+      "s": "“ 你 今天 不 上班 ？ ” 晓雨 觉得 奇怪 。 “ 我 辞职 了 。 ”",
+      "e": "\"Aren't you at work today?\" Xiaoyu asked, puzzled. \"I've resigned.\""
+     },
+     {
+      "s": "晓雨 吃惊 地 站 了 起来 ： “ 为什么 ？ 你们 公司 的 技术 是 全国 领先 的 ！ ”",
+      "e": "Xiaoyu stood up in surprise. \"Why? Your company's technology leads the whole country!\""
+     },
+     {
+      "s": "“ 可 那 不 是 我 的 梦想 。 ” 他 放 下 箱子 ， “ 我 想 为 自己 的 事业 奋斗 。 ”",
+      "e": "\"But it isn't my dream.\" He put down the box. \"I want to work for something of my own.\""
+     },
+     {
+      "s": "“ 茶馆 付 不 起 你 的 工资 。 ” 晓雨 着急 地 说 。",
+      "e": "\"The teahouse can't afford your salary,\" Xiaoyu said anxiously."
+     },
+     {
+      "s": "“ 我 知道 。 ” 陈浩 拿 出 一 份 计划 ， “ 从 年初 开始 ， 我 一直 用 业余 时间 做 调研 。 你 会 设计 ， 我 懂 技术 ， 我们 可以 一起 经营 ， 用 全新 的 方法 推广 茶馆 。 ”",
+      "e": "\"I know.\" Chen Hao took out a plan. \"Since the beginning of the year I've been doing research in my spare time. You can design, I know technology. We can run it together and promote the teahouse in a completely new way.\""
+     },
+     {
+      "s": "晓雨 一 页 一 页 地 看 ， 计划 又 详细 又 实用 。 “ 要是 失败 了 呢 ？ ” 她 小声 问 。",
+      "e": "Xiaoyu read it page by page. The plan was detailed and practical. \"What if it fails?\" she asked quietly."
+     },
+     {
+      "s": "“ 哪怕 失败 ， 我 也 不 后悔 。 ”",
+      "e": "\"Even if it fails, I won't regret it.\""
+     },
+     {
+      "s": "王大爷 在 厨房 里 喊 ： “ 创业 的 人 也 得 吃饭 ！ 抓紧 时间 ， 面 要 凉 了 ！ ”",
+      "e": "Grandpa Wang shouted from the kitchen, \"Even people starting businesses have to eat! Hurry up, the noodles are getting cold!\""
+     },
+     {
+      "s": "大家 都 笑 了 。 晓雨 拿 出 一 把 钥匙 ， 放 到 陈浩 手 里 ： “ 欢迎 加入 。 ”",
+      "e": "Everyone laughed. Xiaoyu took out a key and put it in Chen Hao's hand. \"Welcome aboard.\""
+     }
+    ],
+    "qs": [
+     {
+      "q": "陈浩的纸箱里有什么？",
+      "o": [
+       "一台电脑",
+       "杯子和书",
+       "茶叶"
+      ],
+      "a": 1
+     },
+     {
+      "q": "晓雨开始时担心什么？",
+      "o": [
+       "陈浩不懂技术",
+       "计划不详细",
+       "付不起陈浩的工资"
+      ],
+      "a": 2
+     },
+     {
+      "q": "最后晓雨给了陈浩什么？",
+      "o": [
+       "一把钥匙",
+       "一份合同",
+       "一杯茶"
+      ],
+      "a": 0
+     }
+    ]
+   }
+  }
+ ]
+}

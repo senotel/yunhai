@@ -1,0 +1,2232 @@
+{
+ "theme": 1,
+ "units": [
+  {
+   "en": "Coming Home for a Wedding",
+   "zh": "回家参加婚礼",
+   "lessons": [
+    {
+     "en": "Visiting Grandma",
+     "zh": "看望姥姥",
+     "words": [
+      {
+       "k": "姥姥",
+       "g": "maternal grandmother (northern usage)",
+       "s": "姥姥 是 妈妈 的 妈妈 ， 今年 七十八 岁 了 。",
+       "e": "Grandma is my mother's mother; she is seventy-eight this year.",
+       "x": [
+        "姥爷",
+        "小姐"
+       ]
+      },
+      {
+       "k": "姥爷",
+       "g": "maternal grandfather (northern usage)",
+       "s": "姥爷 和 姥姥 结婚 五十 年 了 ， 感情 一直 很 好 。",
+       "e": "Grandpa and Grandma have been married for fifty years and have always been close.",
+       "x": [
+        "外婆",
+        "儿女"
+       ]
+      },
+      {
+       "k": "外公",
+       "g": "maternal grandfather (common in the south)",
+       "s": "外公 是 妈妈 的 父亲 ， 小时候 他 教 我 打 乒乓球 。",
+       "e": "My grandpa is my mother's father; he taught me table tennis when I was little.",
+       "x": [
+        "外婆",
+        "太太"
+       ]
+      },
+      {
+       "k": "外婆",
+       "g": "maternal grandmother (common in the south)",
+       "s": "很多 南方 人 把 妈妈 的 母亲 叫作 外婆 。",
+       "e": "Many southerners call their mother's mother \"waipo\".",
+       "x": [
+        "外公",
+        "新娘"
+       ]
+      },
+      {
+       "k": "看望",
+       "g": "to visit, to call on (a person)",
+       "s": "下班 以后 ， 同事 们 带 着 鲜花 去 医院 看望 他 。",
+       "e": "After work, his colleagues took flowers and went to visit him in hospital.",
+       "x": [
+        "交往",
+        "分手"
+       ]
+      },
+      {
+       "k": "亲人",
+       "g": "family member, close relative",
+       "s": "他 一 个 人 在 国外 ， 身边 没有 亲人 ， 常常 想 家 。",
+       "e": "He is alone abroad with no family around him, and he often feels homesick.",
+       "x": [
+        "婚礼",
+        "年纪"
+       ]
+      },
+      {
+       "k": "亲切",
+       "g": "warm, kind, friendly",
+       "s": "新 老师 说话 很 亲切 ， 学生 们 一点儿 也 不 紧张 。",
+       "e": "The new teacher speaks so warmly that the students aren't nervous at all.",
+       "x": [
+        "私人",
+        "秘密"
+       ]
+      },
+      {
+       "k": "宝贝",
+       "g": "darling, treasure",
+       "s": "小 女儿 是 全家 人 的 宝贝 ， 大家 都 特别 爱 她 。",
+       "e": "The youngest daughter is the whole family's darling; everyone adores her.",
+       "x": [
+        "贵姓",
+        "婚礼"
+       ]
+      },
+      {
+       "k": "拥抱",
+       "g": "to hug, to embrace",
+       "s": "在 机场 ， 母亲 紧紧 地 拥抱 着 刚 回国 的 儿子 。",
+       "e": "At the airport, the mother held her newly returned son in a tight embrace.",
+       "x": [
+        "打听",
+        "离婚"
+       ]
+      },
+      {
+       "k": "迎接",
+       "g": "to welcome, to greet (an arrival)",
+       "s": "为了 迎接 远方 的 客人 ， 他们 把 屋子 打扫 得 干干净净 。",
+       "e": "They cleaned the house spotless to welcome guests from far away.",
+       "x": [
+        "抱怨",
+        "分手"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "好不容易（才）……",
+      "n": "\"With great difficulty, finally did it.\" It describes something that has already been achieved after much effort. 好容易才 means exactly the same, even though it has no 不.",
+      "ex": [
+       {
+        "s": "我 好不容易 才 买到 回 北京 的 火车票 。",
+        "e": "I finally managed to get a train ticket back to Beijing, and it wasn't easy."
+       },
+       {
+        "s": "他 好不容易 找到 了 工作 ， 却 又 生病 了 。",
+        "e": "He had finally found a job after much effort, and then he fell ill."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "林晓雨",
+       "s": "姥姥 ， 我 回来 看望 您 了 ！",
+       "e": "Grandma, I've come back to see you!"
+      },
+      {
+       "w": "姥姥",
+       "s": "我 的 宝贝 回来 了 ！ 快 让 我 看看 。",
+       "e": "My darling is back! Quick, let me look at you."
+      },
+      {
+       "w": "林晓雨",
+       "s": "先 让 我 拥抱 您 一下 ！ 您 怎么 站 在 门口 ？",
+       "e": "Let me give you a hug first! Why are you standing at the door?"
+      },
+      {
+       "w": "姥姥",
+       "s": "我 来 迎接 你 呀 。 路上 累 不 累 ？",
+       "e": "I came out to welcome you, of course. Was the trip tiring?"
+      },
+      {
+       "w": "林晓雨",
+       "s": "有点儿 累 ， 我 好不容易 才 买到 票 。",
+       "e": "A little. I had a hard time getting a ticket."
+      },
+      {
+       "w": "姥姥",
+       "s": "快 进来 喝 茶 ， 饺子 马上 就 好 。",
+       "e": "Come in and have some tea. The dumplings are nearly ready."
+      },
+      {
+       "w": "林晓雨",
+       "s": "还是 有 亲人 在 身边 好 啊 ！",
+       "e": "It really is good to have family around!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "姥姥为什么站在门口？",
+       "o": [
+        "她要去买菜",
+        "她在迎接晓雨",
+        "她想喝茶"
+       ],
+       "a": 1
+      },
+      {
+       "q": "关于晓雨，我们知道什么？",
+       "o": [
+        "她没吃过饺子",
+        "她一点儿也不累",
+        "她的票不好买"
+       ],
+       "a": 2
+      }
+     ]
+    },
+    {
+     "en": "The Big Day",
+     "zh": "婚礼当天",
+     "words": [
+      {
+       "k": "婚礼",
+       "g": "wedding ceremony",
+       "s": "他们 的 婚礼 在 一 家 酒店 举行 ， 来 了 两百 多 位 客人 。",
+       "e": "Their wedding was held at a hotel, with over two hundred guests.",
+       "x": [
+        "亲情",
+        "年纪"
+       ]
+      },
+      {
+       "k": "新郎",
+       "g": "bridegroom",
+       "s": "新郎 穿 着 黑色 的 衣服 ， 紧张 地 等 着 他 的 新娘 。",
+       "e": "Dressed in black, the groom waited nervously for his bride.",
+       "x": [
+        "外婆",
+        "婚礼"
+       ]
+      },
+      {
+       "k": "新娘",
+       "g": "bride",
+       "s": "新娘 穿 着 白色 的 长裙 ， 拉 着 新郎 的 手 走 进来 。",
+       "e": "The bride, in a long white dress, walked in holding the groom's hand.",
+       "x": [
+        "外公",
+        "年纪"
+       ]
+      },
+      {
+       "k": "新人",
+       "g": "newlyweds; newcomer",
+       "s": "让 我们 一起 祝 这 对 新人 永远 幸福 ！",
+       "e": "Let's all wish the newlyweds lasting happiness!",
+       "x": [
+        "他人",
+        "好评"
+       ]
+      },
+      {
+       "k": "恭喜",
+       "g": "to congratulate; congratulations",
+       "s": "听说 你 找到 了 理想 的 工作 ， 恭喜 你 ！",
+       "e": "I hear you've found your ideal job. Congratulations!",
+       "x": [
+        "安慰",
+        "骗"
+       ]
+      },
+      {
+       "k": "亲朋好友",
+       "g": "relatives and friends",
+       "s": "过年 的 时候 ， 他 给 亲朋好友 都 打 了 电话 。",
+       "e": "At New Year he phoned all his relatives and friends.",
+       "x": [
+        "婚礼",
+        "情感"
+       ]
+      },
+      {
+       "k": "热烈",
+       "g": "enthusiastic, lively (of applause, discussion, welcome)",
+       "s": "演出 一 结束 ， 观众 就 热烈 地 鼓 起 掌 来 。",
+       "e": "As soon as the show ended, the audience broke into enthusiastic applause.",
+       "x": [
+        "成熟",
+        "私人"
+       ]
+      },
+      {
+       "k": "迎",
+       "g": "to go up to meet, to greet",
+       "s": "我们 刚 进门 ， 服务员 就 笑 着 迎 了 上来 。",
+       "e": "We had only just come in when a waiter came up to us with a smile.",
+       "x": [
+        "骗",
+        "劝"
+       ]
+      },
+      {
+       "k": "握手",
+       "g": "to shake hands",
+       "s": "比赛 结束 以后 ， 两 队 队员 互相 握手 ， 表示 友好 。",
+       "e": "After the match, the players of both teams shook hands as a sign of friendship.",
+       "x": [
+        "打听",
+        "离婚"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "由 + person（来）+ verb",
+      "n": "Marks who is responsible for doing something. The thing being done often comes first as the topic. Unlike 被, 由 simply assigns a task; it does not suggest that anything bad happened.",
+      "ex": [
+       {
+        "s": "婚礼 的 费用 由 双方 家庭 共同 负责 。",
+        "e": "The cost of the wedding is shared by both families."
+       },
+       {
+        "s": "晚会 的 节目 由 陈浩 来 安排 。",
+        "e": "Chen Hao will arrange the programme for the party."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "陈浩",
+       "s": "你 表姐 的 婚礼 真 热闹 ！",
+       "e": "Your cousin's wedding is so lively!"
+      },
+      {
+       "w": "林晓雨",
+       "s": "是 啊 ， 亲朋好友 差不多 都 来 了 。",
+       "e": "Yes, nearly all our relatives and friends are here."
+      },
+      {
+       "w": "陈浩",
+       "s": "新娘 真 漂亮 ， 新郎 看 起来 很 紧张 。",
+       "e": "The bride is lovely, and the groom looks nervous."
+      },
+      {
+       "w": "林晓雨",
+       "s": "刚才 他 跟 我 握手 ， 手 上 全 是 汗 。",
+       "e": "When he shook hands with me just now, his hand was all sweaty."
+      },
+      {
+       "w": "陈浩",
+       "s": "听 ， 音乐 响 了 ！ 新人 进来 了 ！",
+       "e": "Listen, the music's started! Here come the newlyweds!"
+      },
+      {
+       "w": "林晓雨",
+       "s": "走 ， 我们 过去 恭喜 他们 。",
+       "e": "Come on, let's go and congratulate them."
+      },
+      {
+       "w": "陈浩",
+       "s": "等等 ， 红包 还 在 我 车 里 呢 ！",
+       "e": "Wait, my red envelope is still in the car!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "晓雨为什么觉得新郎紧张？",
+       "o": [
+        "他手上都是汗",
+        "他说错了话",
+        "他忘了带红包"
+       ],
+       "a": 0
+      },
+      {
+       "q": "陈浩把什么忘在车里了？",
+       "o": [
+        "衣服",
+        "红包",
+        "手机"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "en": "What Should I Call You?",
+     "zh": "怎么称呼您",
+     "words": [
+      {
+       "k": "大妈",
+       "g": "aunty (polite address for an older woman)",
+       "s": "楼下 的 大妈 每天 晚上 都 去 广场 跳舞 。",
+       "e": "The older lady downstairs goes dancing in the square every evening.",
+       "x": [
+        "年纪",
+        "婚礼"
+       ]
+      },
+      {
+       "k": "大爷",
+       "g": "uncle, sir (polite address for an older man)",
+       "s": "这 位 大爷 七十 多 岁 了 ， 身体 还 很 好 。",
+       "e": "This old gentleman is over seventy and still in good health.",
+       "x": [
+        "宝贝",
+        "婚礼"
+       ]
+      },
+      {
+       "k": "贵姓",
+       "g": "(polite) your surname",
+       "s": "“ 您 贵姓 ？ ” “ 我 姓 李 ， 叫 我 小 李 就 行 。 ”",
+       "e": "\"May I ask your surname?\" \"It's Li. Just call me Xiao Li.\"",
+       "x": [
+        "年纪",
+        "好评"
+       ]
+      },
+      {
+       "k": "小姐",
+       "g": "Miss; young lady",
+       "s": "李 小姐 ， 您 的 咖啡 好 了 ， 请 慢 用 。",
+       "e": "Miss Li, your coffee is ready. Enjoy.",
+       "x": [
+        "婚礼",
+        "年纪"
+       ]
+      },
+      {
+       "k": "太太",
+       "g": "wife; Mrs",
+       "s": "张 先生 和 他 太太 结婚 三十 年 了 ， 感情 非常 好 。",
+       "e": "Mr Zhang and his wife have been married for thirty years and are devoted to each other.",
+       "x": [
+        "儿女",
+        "外公"
+       ]
+      },
+      {
+       "k": "称1",
+       "g": "to call, to address as",
+       "s": "因为 他 什么 都 懂 ， 同学 们 都 称 他 “ 小 老师 ” 。",
+       "e": "He knows about everything, so his classmates call him \"little teacher\".",
+       "x": [
+        "碰见",
+        "扶"
+       ]
+      },
+      {
+       "k": "称为",
+       "g": "to call (sth. by a name), to be known as",
+       "s": "中国 人 把 黄河 称为 “ 母亲河 ” 。",
+       "e": "Chinese people call the Yellow River the \"Mother River\".",
+       "x": [
+        "打听",
+        "迎接"
+       ]
+      },
+      {
+       "k": "本人",
+       "g": "oneself, in person",
+       "s": "办理 护照 必须 本人 去 ， 不能 请 别人 帮忙 。",
+       "e": "You must go in person to apply for a passport; you can't ask someone else to do it.",
+       "x": [
+        "他人",
+        "彼此"
+       ]
+      },
+      {
+       "k": "男子",
+       "g": "man, male (formal; also in sports)",
+       "s": "警察 正在 找 一 名 戴 黑色 帽子 的 男子 。",
+       "e": "The police are looking for a man in a black hat.",
+       "x": [
+        "双方",
+        "亲情"
+       ]
+      },
+      {
+       "k": "女子",
+       "g": "woman, female (formal; also in sports)",
+       "s": "在 女子 一百 米 比赛 中 ， 她 得 了 第一 名 。",
+       "e": "She came first in the women's 100 metres.",
+       "x": [
+        "太太",
+        "主人"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "把 A 称为 B / A 被称为 B",
+      "n": "\"To call A B; A is known as B.\" It is more formal than 叫 and is used for titles, nicknames and definitions. B must follow 称为 directly.",
+      "ex": [
+       {
+        "s": "大家 把 他 称为 “ 活 地图 ” 。",
+        "e": "Everyone calls him the \"walking map\"."
+       },
+       {
+        "s": "杭州 被 称为 中国 最 美 的 城市 之一 。",
+        "e": "Hangzhou is known as one of the most beautiful cities in China."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "工作人员",
+       "s": "您好 ， 请问 您 贵姓 ？",
+       "e": "Hello, may I have your surname?"
+      },
+      {
+       "w": "马克",
+       "s": "我 姓 马 。 我 来 替 一 位 大爷 取 包裹 。",
+       "e": "It's Ma. I'm here to pick up a parcel for an elderly gentleman."
+      },
+      {
+       "w": "工作人员",
+       "s": "对不起 ， 这个 必须 由 本人 来 取 。",
+       "e": "I'm sorry, this has to be collected in person."
+      },
+      {
+       "w": "马克",
+       "s": "可是 他 太太 病 了 ， 他 走 不 开 。",
+       "e": "But his wife is ill and he can't get away."
+      },
+      {
+       "w": "工作人员",
+       "s": "那 您 带 他 的 身份证 了 吗 ？",
+       "e": "Then did you bring his ID card?"
+      },
+      {
+       "w": "马克",
+       "s": "带 了 。 小姐 ， 您 看 这样 可以 吗 ？",
+       "e": "I did. Miss, will this do?"
+      },
+      {
+       "w": "工作人员",
+       "s": "可以 。 不过 ， 您 真的 姓 马 吗 ？",
+       "e": "Yes. But is your surname really Ma?"
+      },
+      {
+       "w": "马克",
+       "s": "我 叫 马克 ， 朋友 们 都 称 我 “ 小 马 ” ！",
+       "e": "My name's Mark, so my friends all call me \"Xiao Ma\"!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "大爷为什么没有自己来？",
+       "o": [
+        "他忘了带身份证",
+        "他不知道地址",
+        "他要照顾太太"
+       ],
+       "a": 2
+      },
+      {
+       "q": "马克带来了什么？",
+       "o": [
+        "大爷的身份证",
+        "自己的护照",
+        "一封信"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "Hosts, Guests and Kind Strangers",
+     "zh": "主人、客人和热心人",
+     "words": [
+      {
+       "k": "主人",
+       "g": "host; owner",
+       "s": "主人 热情 地 给 客人 倒 茶 ， 还 准备 了 很多 水果 。",
+       "e": "The host warmly poured tea for the guests and had prepared plenty of fruit.",
+       "x": [
+        "婚礼",
+        "秘密"
+       ]
+      },
+      {
+       "k": "接待",
+       "g": "to receive (visitors, customers)",
+       "s": "这 家 宾馆 每天 要 接待 几百 位 游客 。",
+       "e": "This hotel receives several hundred tourists a day.",
+       "x": [
+        "恋爱",
+        "相处"
+       ]
+      },
+      {
+       "k": "熟人",
+       "g": "acquaintance, someone one knows",
+       "s": "在 国外 旅行 时 碰见 熟人 ， 真 是 太 巧 了 ！",
+       "e": "Running into someone you know while travelling abroad, what a coincidence!",
+       "x": [
+        "年纪",
+        "好评"
+       ]
+      },
+      {
+       "k": "碰见",
+       "g": "to run into, to meet by chance",
+       "s": "昨天 我 在 超市 碰见 了 小学 同学 ， 差点儿 没 认 出来 。",
+       "e": "Yesterday I ran into a primary school classmate at the supermarket and almost didn't recognise them.",
+       "x": [
+        "离婚",
+        "成长"
+       ]
+      },
+      {
+       "k": "打听",
+       "g": "to ask about, to inquire",
+       "s": "您好 ， 我 想 跟 您 打听 一下 去 火车站 的 路 。",
+       "e": "Hello, I'd like to ask you the way to the railway station.",
+       "x": [
+        "拥抱",
+        "成长"
+       ]
+      },
+      {
+       "k": "热心",
+       "g": "warm-hearted, eager to help",
+       "s": "这 位 阿姨 非常 热心 ， 谁 有 困难 她 都 愿意 帮忙 。",
+       "e": "This lady is very warm-hearted; she'll help anyone in difficulty.",
+       "x": [
+        "私人",
+        "吵"
+       ]
+      },
+      {
+       "k": "年纪",
+       "g": "age (of a person)",
+       "s": "爷爷 年纪 大 了 ， 走路 比 以前 慢 多 了 。",
+       "e": "Grandpa is getting on in years and walks much more slowly than before.",
+       "x": [
+        "秘密",
+        "亲情"
+       ]
+      },
+      {
+       "k": "妇女",
+       "g": "woman, women (formal or collective)",
+       "s": "三月 八日 是 国际 妇女 节 ， 妈妈 收到 了 一 束 花 。",
+       "e": "March 8th is International Women's Day, and Mum received a bunch of flowers.",
+       "x": [
+        "新郎",
+        "主人"
+       ]
+      },
+      {
+       "k": "扶",
+       "g": "to support with the hand, to help up",
+       "s": "看见 老人 倒 在 地上 ， 他 马上 跑 过去 把 老人 扶 起来 。",
+       "e": "Seeing the old man on the ground, he ran straight over and helped him up.",
+       "x": [
+        "骗",
+        "劝"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "幸亏……，要不然……",
+      "n": "\"Luckily ..., otherwise ...\". 幸亏 introduces the lucky fact that prevented a bad result; the second half gives the result that did not happen. 不然 or 否则 can replace 要不然.",
+      "ex": [
+       {
+        "s": "幸亏 你 提醒 我 ， 要不然 我 就 忘 了 。",
+        "e": "Luckily you reminded me, otherwise I would have forgotten."
+       },
+       {
+        "s": "幸亏 碰见 了 熟人 ， 要不然 我们 还 在 找 路 呢 。",
+        "e": "Luckily we ran into someone we knew, otherwise we'd still be looking for the way."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "马克",
+       "s": "大爷 ， 跟 您 打听 一下 ， 清风 茶馆 在 哪儿 ？",
+       "e": "Excuse me, sir, could you tell me where the Qingfeng Teahouse is?"
+      },
+      {
+       "w": "王大爷",
+       "s": "你 问 对 人 了 ！ 我 跟 主人 是 老 邻居 。",
+       "e": "You've asked the right person! The owner and I are old neighbours."
+      },
+      {
+       "w": "马克",
+       "s": "太 好 了 ！ 幸亏 碰见 了 您 。",
+       "e": "Great! How lucky that I ran into you."
+      },
+      {
+       "w": "王大爷",
+       "s": "来 ， 我 带 你 去 。 小心 ， 这儿 路 不 平 。",
+       "e": "Come on, I'll take you. Careful, the ground's uneven here."
+      },
+      {
+       "w": "马克",
+       "s": "您 慢点儿 ， 我 扶 着 您 吧 。",
+       "e": "Take it slowly. Let me give you my arm."
+      },
+      {
+       "w": "王大爷",
+       "s": "不用 ！ 我 年纪 大 ， 腿 可 不 老 。",
+       "e": "No need! I may be old, but my legs aren't."
+      },
+      {
+       "w": "马克",
+       "s": "您 真 热心 ， 谢谢 您 ！",
+       "e": "You're so kind. Thank you!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "王大爷和茶馆主人是什么关系？",
+       "o": [
+        "同事",
+        "邻居",
+        "亲戚"
+       ],
+       "a": 1
+      },
+      {
+       "q": "马克想做什么，王大爷说“不用”？",
+       "o": [
+        "扶王大爷走路",
+        "请王大爷喝茶",
+        "帮王大爷买菜"
+       ],
+       "a": 0
+      }
+     ]
+    }
+   ],
+   "story": {
+    "en": "Back in the Hutong",
+    "zh": "回到胡同",
+    "p": [
+     {
+      "s": "林晓雨 拉 着 箱子 走进 胡同 。 明天 是 表姐 的 婚礼 ， 她 好不容易 才 请 了 三 天 假 。",
+      "e": "Lin Xiaoyu pulled her suitcase into the hutong. Tomorrow was her cousin's wedding, and she had only just managed to get three days off."
+     },
+     {
+      "s": "茶馆 门口 ， 姥姥 早就 在 等 她 了 。 “ 我 的 宝贝 回来 了 ！ ” 晓雨 跑 过去 拥抱 她 ， 发现 姥姥 瘦 了 许多 。",
+      "e": "Grandma had long been waiting for her at the teahouse door. \"My darling is back!\" Xiaoyu ran over to hug her and found that Grandma had grown much thinner."
+     },
+     {
+      "s": "第二 天 ， 亲朋好友 都 来 了 。 新郎 和 新娘 走 进来 时 ， 大家 热烈 地 鼓掌 。",
+      "e": "The next day all the relatives and friends came. When the bride and groom walked in, everyone clapped enthusiastically."
+     },
+     {
+      "s": "“ 恭喜 ， 恭喜 ！ ” 邻居 王 大爷 热心 地 帮 主人 接待 客人 ， 跟 每 个 人 握手 。",
+      "e": "\"Congratulations, congratulations!\" Their neighbour Uncle Wang was eagerly helping the hosts receive guests, shaking hands with everyone."
+     },
+     {
+      "s": "他 看见 晓雨 ， 小声 问 ： “ 你 这 次 能 住 几 天 ？ ” “ 后天 就 走 ， 上海 的 工作 太 忙 了 。 ”",
+      "e": "He saw Xiaoyu and asked in a low voice, \"How long can you stay this time?\" \"I leave the day after tomorrow. Work in Shanghai is too busy.\""
+     },
+     {
+      "s": "王 大爷 不 笑 了 。 “ 你 姥姥 年纪 大 了 ， 茶馆 里 常常 一 个 客人 也 没有 。 你 多 陪陪 她 吧 。 ”",
+      "e": "Uncle Wang stopped smiling. \"Your grandma is getting old, and there's often not a single customer in the teahouse. Spend more time with her.\""
+     },
+     {
+      "s": "晓雨 心里 一 紧 ， 赶紧 去 找 姥姥 。 姥姥 正 扶 着 椅子 慢慢 站 起来 ， 脸色 很 白 。",
+      "e": "Xiaoyu's heart tightened, and she hurried to find Grandma. Grandma was slowly getting up, holding on to a chair, her face very pale."
+     },
+     {
+      "s": "“ 没事 ， 站 久 了 有点儿 累 。 ” 姥姥 亲切 地 拍拍 她 的 手 ， “ 晚上 回去 ， 我 有 话 跟 你 说 。 ”",
+      "e": "\"It's nothing, I'm just a bit tired from standing so long.\" Grandma patted her hand warmly. \"When we get home tonight, there's something I need to tell you.\""
+     }
+    ],
+    "qs": [
+     {
+      "q": "晓雨这次为什么回北京？",
+      "o": [
+       "来北京找工作",
+       "参加表姐的婚礼",
+       "姥姥生病住院了"
+      ],
+      "a": 1
+     },
+     {
+      "q": "王大爷希望晓雨做什么？",
+      "o": [
+       "早点儿回上海",
+       "帮他接待客人",
+       "多陪陪姥姥"
+      ],
+      "a": 2
+     },
+     {
+      "q": "姥姥最后说了什么？",
+      "o": [
+       "晚上有话要说",
+       "想去上海看看",
+       "想早点儿睡觉"
+      ],
+      "a": 0
+     }
+    ]
+   }
+  },
+  {
+   "en": "Love, Quarrels and Secrets",
+   "zh": "爱情、争吵和秘密",
+   "lessons": [
+    {
+     "en": "Falling in Love",
+     "zh": "恋爱中的两个人",
+     "words": [
+      {
+       "k": "恋爱",
+       "g": "to be in love; romantic love",
+       "s": "他们 从 大学 就 开始 恋爱 ， 毕业 后 马上 结 了 婚 。",
+       "e": "They started dating at university and married right after graduating.",
+       "x": [
+        "离婚",
+        "去世"
+       ]
+      },
+      {
+       "k": "交往",
+       "g": "to associate with; to date",
+       "s": "他们 交往 了 两 年 ， 觉得 很 合适 ， 就 决定 结婚 了 。",
+       "e": "They dated for two years, felt they were right for each other and decided to marry.",
+       "x": [
+        "离婚",
+        "去世"
+       ]
+      },
+      {
+       "k": "老公",
+       "g": "husband (informal)",
+       "s": "她 和 老公 结婚 十 年 了 ， 两 个 人 还 像 刚 恋爱 时 一样 。",
+       "e": "She and her husband have been married ten years, and they are still like a new couple.",
+       "x": [
+        "子女",
+        "姥姥"
+       ]
+      },
+      {
+       "k": "老婆",
+       "g": "wife (informal)",
+       "s": "他 和 老婆 是 大学 同学 ， 毕业 后 就 结 了 婚 。",
+       "e": "He and his wife were university classmates and got married after graduating.",
+       "x": [
+        "儿女",
+        "外公"
+       ]
+      },
+      {
+       "k": "夫妇",
+       "g": "husband and wife, married couple",
+       "s": "那 对 夫妇 结婚 多年 ， 每天 晚饭 后 都 一起 散步 。",
+       "e": "That couple have been married for years and take a walk together every day after dinner.",
+       "x": [
+        "婚礼",
+        "个人"
+       ]
+      },
+      {
+       "k": "沟通",
+       "g": "to communicate",
+       "s": "父母 应该 多 和 孩子 沟通 ， 了解 他们 的 想法 。",
+       "e": "Parents should communicate more with their children and understand what they think.",
+       "x": [
+        "离婚",
+        "分手"
+       ]
+      },
+      {
+       "k": "彼此",
+       "g": "each other, one another",
+       "s": "好 朋友 之间 应该 彼此 信任 ， 互相 帮助 。",
+       "e": "Good friends should trust one another and help each other.",
+       "x": [
+        "本人",
+        "他人"
+       ]
+      },
+      {
+       "k": "成熟",
+       "g": "mature; to ripen",
+       "s": "工作 了 几 年 以后 ， 他 变 得 成熟 多 了 ， 遇到 问题 很 冷静 。",
+       "e": "After a few years of work he has become much more mature and stays calm when problems arise.",
+       "x": [
+        "亲爱",
+        "私人"
+       ]
+      },
+      {
+       "k": "相处",
+       "g": "to get along (with each other)",
+       "s": "她 性格 活泼 ， 跟 谁 都 能 相处 得 很 好 。",
+       "e": "She has a lively personality and can get along well with anyone.",
+       "x": [
+        "离婚",
+        "称赞"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "再……也……",
+      "n": "\"No matter how ..., still ...\". 再 comes before an adjective or verb and describes a possible extreme; 也 (or 都) introduces a result that does not change.",
+      "ex": [
+       {
+        "s": "工作 再 忙 ， 你 也 应该 给 家里 打 个 电话 。",
+        "e": "However busy work is, you should still phone home."
+       },
+       {
+        "s": "两 个 人 感情 再 好 ， 也 需要 沟通 。",
+        "e": "However close two people are, they still need to communicate."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "女儿",
+       "s": "妈 ， 您 和 爸爸 是 怎么 开始 恋爱 的 ？",
+       "e": "Mum, how did you and Dad start dating?"
+      },
+      {
+       "w": "妈妈",
+       "s": "我们 是 同事 ， 交往 了 一 年 就 结婚 了 。",
+       "e": "We were colleagues. We dated for a year and then got married."
+      },
+      {
+       "w": "女儿",
+       "s": "这么 快 ？ 您 不 怕 选 错 人 吗 ？",
+       "e": "So fast? Weren't you afraid of choosing the wrong person?"
+      },
+      {
+       "w": "妈妈",
+       "s": "他 那时 就 很 成熟 ， 跟 他 相处 很 轻松 。",
+       "e": "He was already very mature then, and being with him was easy."
+      },
+      {
+       "w": "女儿",
+       "s": "那 你们 现在 还 会 生气 吗 ？",
+       "e": "Do you two still get angry with each other now?"
+      },
+      {
+       "w": "妈妈",
+       "s": "当然 会 ！ 不过 再 生气 ， 也 要 好好 沟通 。",
+       "e": "Of course! But however angry you are, you have to talk things through."
+      },
+      {
+       "w": "女儿",
+       "s": "有 道理 ， 最 重要 的 是 彼此 理解 。",
+       "e": "That makes sense. What matters most is understanding each other."
+      }
+     ],
+     "qs": [
+      {
+       "q": "妈妈和爸爸以前是什么关系？",
+       "o": [
+        "同事",
+        "邻居",
+        "同学"
+       ],
+       "a": 0
+      },
+      {
+       "q": "妈妈觉得生气的时候应该怎么做？",
+       "o": [
+        "不跟对方说话",
+        "好好沟通",
+        "马上出门"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "en": "Quarrels at Home",
+     "zh": "家里的争吵",
+     "words": [
+      {
+       "k": "吵",
+       "g": "noisy; to quarrel",
+       "s": "外面 太 吵 了 ， 我 根本 没 办法 睡觉 。",
+       "e": "It's too noisy outside. I simply can't sleep.",
+       "x": [
+        "傻",
+        "亲切"
+       ]
+      },
+      {
+       "k": "骂",
+       "g": "to scold, to swear at",
+       "s": "他 把 妈妈 最 喜欢 的 杯子 打破 了 ， 被 骂 了 一 顿 。",
+       "e": "He broke his mum's favourite cup and got a scolding.",
+       "x": [
+        "拥有",
+        "靠"
+       ]
+      },
+      {
+       "k": "闹",
+       "g": "to make a fuss; noisy",
+       "s": "孩子 又 哭 又 闹 ， 一定 要 买 那 辆 小 汽车 。",
+       "e": "The child cried and made a scene, insisting on having that toy car.",
+       "x": [
+        "扶",
+        "靠"
+       ]
+      },
+      {
+       "k": "抱怨",
+       "g": "to complain",
+       "s": "他 总是 抱怨 工作 太 累 、 工资 太 少 。",
+       "e": "He's always complaining that the work is too tiring and the pay too low.",
+       "x": [
+        "恭喜",
+        "陪伴"
+       ]
+      },
+      {
+       "k": "怪",
+       "g": "to blame; strange; quite",
+       "s": "这 件 事 是 我 的 错 ， 不能 怪 你 。",
+       "e": "This was my fault. You can't be blamed.",
+       "x": [
+        "迎",
+        "称"
+       ]
+      },
+      {
+       "k": "忍",
+       "g": "to bear, to put up with",
+       "s": "他 牙 疼 得 厉害 ， 忍 了 一 夜 ， 第二 天 才 去 医院 。",
+       "e": "He had a terrible toothache but put up with it all night and only went to hospital the next day.",
+       "x": [
+        "骗",
+        "扶"
+       ]
+      },
+      {
+       "k": "从不",
+       "g": "never",
+       "s": "他 从不 迟到 ， 每天 都 是 第一 个 到 公司 的 。",
+       "e": "He is never late; he's the first to reach the office every day.",
+       "x": [
+        "悄悄",
+        "亲自"
+       ]
+      },
+      {
+       "k": "离婚",
+       "g": "to divorce",
+       "s": "他们 俩 因为 性格 不 合 ， 去年 离婚 了 。",
+       "e": "The two of them divorced last year because they weren't compatible.",
+       "x": [
+        "成年",
+        "打听"
+       ]
+      },
+      {
+       "k": "双方",
+       "g": "both sides, both parties",
+       "s": "谈 了 三 个 小时 ， 双方 都 同意 了 对方 的 条件 。",
+       "e": "After three hours of talks, both sides accepted each other's terms.",
+       "x": [
+        "秘密",
+        "年纪"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "动不动就……",
+      "n": "\"At the slightest thing, all too often ...\". Describes something that happens too easily and too often. It is always a complaint, so do not use it for good habits.",
+      "ex": [
+       {
+        "s": "他 脾气 不 好 ， 动不动 就 骂 人 。",
+        "e": "He has a bad temper and swears at people at the drop of a hat."
+       },
+       {
+        "s": "这 台 电脑 太 旧 了 ， 动不动 就 关机 。",
+        "e": "This computer is too old; it's forever shutting itself down."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "李明",
+       "s": "你们 俩 怎么 又 吵 起来 了 ？",
+       "e": "How come you two are arguing again?"
+      },
+      {
+       "w": "张丽",
+       "s": "他 从不 做饭 ， 还 抱怨 我 做 的 菜 不 好吃 ！",
+       "e": "He never cooks, and he still complains that my food isn't good!"
+      },
+      {
+       "w": "王强",
+       "s": "我 只 说 了 一 句 ， 她 就 骂 我 。",
+       "e": "I only said one thing, and she yelled at me."
+      },
+      {
+       "w": "张丽",
+       "s": "我 已经 忍 了 你 一 个 星期 了 ！",
+       "e": "I've been putting up with you for a week!"
+      },
+      {
+       "w": "李明",
+       "s": "好 了 ， 别 闹 了 。 双方 都 有 错 。",
+       "e": "All right, stop this. You're both at fault."
+      },
+      {
+       "w": "王强",
+       "s": "是 ， 不能 只 怪 她 。 今天 我 来 做饭 吧 。",
+       "e": "Yes, it isn't only her fault. I'll cook today."
+      },
+      {
+       "w": "张丽",
+       "s": "你 会 做 什么 ？ 方便面 吗 ？",
+       "e": "What can you cook? Instant noodles?"
+      }
+     ],
+     "qs": [
+      {
+       "q": "张丽为什么生气？",
+       "o": [
+        "王强回家太晚",
+        "王强忘了买菜",
+        "王强不做饭还抱怨"
+       ],
+       "a": 2
+      },
+      {
+       "q": "最后王强打算做什么？",
+       "o": [
+        "今天自己做饭",
+        "出去吃饭",
+        "去李明家"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "After the Breakup",
+     "zh": "失恋以后",
+     "words": [
+      {
+       "k": "失恋",
+       "g": "to be broken-hearted, to be jilted",
+       "s": "女朋友 离开 他 以后 ， 他 才 知道 失恋 有 多 痛苦 。",
+       "e": "Only after his girlfriend left him did he learn how painful heartbreak is.",
+       "x": [
+        "握手",
+        "迎接"
+       ]
+      },
+      {
+       "k": "分手",
+       "g": "to break up",
+       "s": "他们 交往 了 半年 ， 因为 距离 太 远 ， 最后 分手 了 。",
+       "e": "They dated for six months but finally broke up because they lived too far apart.",
+       "x": [
+        "恭喜",
+        "成年"
+       ]
+      },
+      {
+       "k": "安慰",
+       "g": "to comfort, to console",
+       "s": "我 考试 没 通过 ， 朋友 们 都 来 安慰 我 ， 叫 我 别 难过 。",
+       "e": "When I failed the exam, my friends all came to comfort me and told me not to be sad.",
+       "x": [
+        "恭喜",
+        "骗"
+       ]
+      },
+      {
+       "k": "劝",
+       "g": "to advise, to try to persuade",
+       "s": "医生 劝 他 少 喝 酒 ， 多 锻炼 身体 。",
+       "e": "The doctor advised him to drink less and exercise more.",
+       "x": [
+        "靠",
+        "碰见"
+       ]
+      },
+      {
+       "k": "傻",
+       "g": "silly, foolish",
+       "s": "你 真 傻 ， 这么 明显 的 假 话 也 相信 ！",
+       "e": "You're so silly, believing such an obvious lie!",
+       "x": [
+        "热烈",
+        "私人"
+       ]
+      },
+      {
+       "k": "骗",
+       "g": "to deceive, to cheat",
+       "s": "那个 网站 是 假 的 ， 他 被 骗 了 两千 块 钱 。",
+       "e": "That website was fake, and he was cheated out of two thousand yuan.",
+       "x": [
+        "劝",
+        "扶"
+       ]
+      },
+      {
+       "k": "同情",
+       "g": "to sympathise with",
+       "s": "大家 都 很 同情 他 的 经历 ， 想 办法 帮助 他 。",
+       "e": "Everyone sympathised with what he had been through and tried to find ways to help him.",
+       "x": [
+        "恭喜",
+        "接待"
+       ]
+      },
+      {
+       "k": "舍不得",
+       "g": "to hate to part with, to be reluctant to",
+       "s": "要 离开 住 了 十 年 的 城市 ， 她 心里 很 舍不得 。",
+       "e": "She was about to leave the city where she'd lived for ten years, and it was hard to let go.",
+       "x": [
+        "打听",
+        "成年"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "与其……，不如……",
+      "n": "\"Rather than A, it would be better to B.\" The speaker prefers B. 不如 may be strengthened to 还不如. Do not reverse the order: the rejected option always comes first.",
+      "ex": [
+       {
+        "s": "与其 在 家 难过 ， 不如 出去 走走 。",
+        "e": "Rather than moping at home, you'd do better to go out for a walk."
+       },
+       {
+        "s": "与其 抱怨 ， 不如 自己 想 办法 解决 。",
+        "e": "Instead of complaining, it's better to find a solution yourself."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "小周",
+       "s": "你 怎么 了 ？ 眼睛 这么 红 。",
+       "e": "What's wrong? Your eyes are so red."
+      },
+      {
+       "w": "小刘",
+       "s": "我 失恋 了 。 昨天 他 说 要 分手 。",
+       "e": "I've been dumped. Yesterday he said he wanted to break up."
+      },
+      {
+       "w": "小周",
+       "s": "啊 ？ 他 上 个 月 还 说 要 跟 你 结婚 呢 ！",
+       "e": "What? Only last month he was saying he wanted to marry you!"
+      },
+      {
+       "w": "小刘",
+       "s": "他 一直 在 骗 我 。 我 真 傻 ！",
+       "e": "He was lying to me all along. I'm such a fool!"
+      },
+      {
+       "w": "小周",
+       "s": "傻 的 是 他 。 你 还 舍不得 他 吗 ？",
+       "e": "He's the fool. Do you still have feelings for him?"
+      },
+      {
+       "w": "小刘",
+       "s": "有 一点儿 。 你 别 劝 我 ， 让 我 哭 一会儿 。",
+       "e": "A little. Don't try to talk me round, just let me cry for a bit."
+      },
+      {
+       "w": "小周",
+       "s": "与其 在 这儿 哭 ， 不如 去 吃 火锅 ， 我 请客 ！",
+       "e": "Rather than crying here, let's go for hotpot. My treat!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "小刘为什么哭？",
+       "o": [
+        "考试没考好",
+        "男朋友要分手",
+        "丢了工作"
+       ],
+       "a": 1
+      },
+      {
+       "q": "小周建议做什么？",
+       "o": [
+        "给男朋友打电话",
+        "回家睡觉",
+        "去吃火锅"
+       ],
+       "a": 2
+      }
+     ]
+    },
+    {
+     "en": "Keeping a Secret",
+     "zh": "保守秘密",
+     "words": [
+      {
+       "k": "秘密",
+       "g": "secret",
+       "s": "这 是 我们 俩 的 秘密 ， 你 千万 别 告诉 别人 。",
+       "e": "This is our secret. Whatever you do, don't tell anyone.",
+       "x": [
+        "好评",
+        "贵姓"
+       ]
+      },
+      {
+       "k": "悄悄",
+       "g": "quietly, stealthily",
+       "s": "他 怕 影响 孩子 睡觉 ， 悄悄 地 关上 了 门 。",
+       "e": "Afraid of disturbing the child's sleep, he quietly closed the door.",
+       "x": [
+        "从不",
+        "热烈"
+       ]
+      },
+      {
+       "k": "背后",
+       "g": "behind; behind sb.'s back",
+       "s": "有 意见 可以 直接 跟 我 说 ， 不要 在 背后 说 我 的 坏话 。",
+       "e": "If you have a problem, tell me directly; don't bad-mouth me behind my back.",
+       "x": [
+        "年纪",
+        "亲情"
+       ]
+      },
+      {
+       "k": "私人",
+       "g": "private, personal",
+       "s": "这 是 我 的 私人 问题 ， 我 不 想 在 公司 谈 。",
+       "e": "This is a private matter, and I don't want to discuss it at work.",
+       "x": [
+        "热烈",
+        "亲切"
+       ]
+      },
+      {
+       "k": "他人",
+       "g": "other people, others (formal)",
+       "s": "在 图书馆 里 请 不要 大声 说话 ， 这样 会 影响 他人 。",
+       "e": "Please don't talk loudly in the library; it disturbs others.",
+       "x": [
+        "年纪",
+        "贵姓"
+       ]
+      },
+      {
+       "k": "谈话",
+       "g": "to talk, to have a conversation",
+       "s": "经理 正在 跟 新 同事 谈话 ， 你 等 一会儿 再 进去 。",
+       "e": "The manager is having a talk with a new colleague. Wait a while before going in.",
+       "x": [
+        "称赞",
+        "成年"
+       ]
+      },
+      {
+       "k": "转告",
+       "g": "to pass on (a message)",
+       "s": "他 不 在 ， 请 你 转告 他 ， 明天 的 会议 取消 了 。",
+       "e": "He's not here. Please let him know that tomorrow's meeting is cancelled.",
+       "x": [
+        "打听",
+        "迎接"
+       ]
+      },
+      {
+       "k": "关闭",
+       "g": "to close, to shut down",
+       "s": "因为 下 大雪 ， 机场 已经 关闭 ， 所有 航班 都 取消 了 。",
+       "e": "Because of heavy snow, the airport has closed and all flights are cancelled.",
+       "x": [
+        "离婚",
+        "告别"
+       ]
+      },
+      {
+       "k": "碰",
+       "g": "to touch; to bump into",
+       "s": "画 还 没 干 ， 请 不要 用 手 碰 。",
+       "e": "The painting isn't dry yet. Please don't touch it.",
+       "x": [
+        "劝",
+        "骗"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "一旦……，就……",
+      "n": "\"Once, if one day ...\". 一旦 introduces a possible event that would bring serious or lasting results; 就 introduces those results. It sounds weightier than 如果.",
+      "ex": [
+       {
+        "s": "这个 秘密 一旦 说 出去 ， 就 麻烦 了 。",
+        "e": "Once this secret gets out, there'll be trouble."
+       },
+       {
+        "s": "一旦 失去 别人 的 信任 ， 就 很 难 再 得到 。",
+        "e": "Once you lose people's trust, it is very hard to win back."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "小陈",
+       "s": "你们 刚才 悄悄 地 说 什么 呢 ？",
+       "e": "What were you two whispering about just now?"
+      },
+      {
+       "w": "小高",
+       "s": "没 什么 ， 一些 私人 的 事情 。",
+       "e": "Nothing much, just some private matters."
+      },
+      {
+       "w": "小陈",
+       "s": "我 听见 经理 的 名字 了 。 背后 说 人 可 不 好 。",
+       "e": "I heard the manager's name. It's not nice to talk about people behind their back."
+      },
+      {
+       "w": "小高",
+       "s": "不 是 坏话 ！ 我 告诉 你 一 个 秘密 吧 。",
+       "e": "It's nothing bad! All right, I'll tell you a secret."
+      },
+      {
+       "w": "小陈",
+       "s": "快 说 ， 我 一定 不 告诉 他人 。",
+       "e": "Go on, I promise I won't tell anyone else."
+      },
+      {
+       "w": "小高",
+       "s": "明天 是 经理 的 生日 ， 我们 想 给 他 过 生日 。",
+       "e": "Tomorrow's the manager's birthday, and we want to celebrate it for him."
+      },
+      {
+       "w": "小陈",
+       "s": "太 好 了 ！ 要 不 要 我 转告 其他 同事 ？",
+       "e": "Great! Shall I pass it on to the other colleagues?"
+      },
+      {
+       "w": "小高",
+       "s": "不用 ， 你 一旦 开口 ， 全 公司 就 都 知道 了 ！",
+       "e": "No need. Once you open your mouth, the whole company will know!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "他们在说经理的什么事？",
+       "o": [
+        "给他过生日",
+        "他要离开公司",
+        "他工作太忙"
+       ],
+       "a": 0
+      },
+      {
+       "q": "小高为什么不让小陈转告别人？",
+       "o": [
+        "其他同事都知道了",
+        "怕秘密传出去",
+        "经理不喜欢小陈"
+       ],
+       "a": 1
+      }
+     ]
+    }
+   ],
+   "story": {
+    "en": "A Secret over Tea",
+    "zh": "茶杯旁的秘密",
+    "p": [
+     {
+      "s": "婚礼 结束 后 ， 姥姥 一 路 上 都 没 说话 。 回到 茶馆 ， 她 给 晓雨 倒 了 一 杯 茶 。",
+      "e": "After the wedding, Grandma didn't say a word all the way home. Back at the teahouse, she poured Xiaoyu a cup of tea."
+     },
+     {
+      "s": "“ 有 个 秘密 ， 我 谁 也 没 告诉 。 下 个 月 ， 我 打算 关闭 茶馆 。 ”",
+      "e": "\"There's a secret I haven't told anyone. Next month I'm planning to close the teahouse.\""
+     },
+     {
+      "s": "晓雨 吃 了 一 惊 ， 差点儿 碰 倒 了 杯子 。 “ 为什么 ？ 您 从不 抱怨 累 啊 ！ ”",
+      "e": "Xiaoyu was so startled that she almost knocked over her cup. \"Why? You never complain about being tired!\""
+     },
+     {
+      "s": "“ 傻 孩子 ， 我 只是 忍 着 没 说 。 客人 越来越 少 ， 我 也 老 了 。 ”",
+      "e": "\"Silly child, I just kept it to myself. There are fewer and fewer customers, and I'm old now.\""
+     },
+     {
+      "s": "“ 您 怎么 不 早点儿 告诉 我 ？ ” 晓雨 的 声音 大 了 起来 。 “ 我 怕 你 担心 。 别 跟 我 吵 ， 好 吗 ？ ”",
+      "e": "\"Why didn't you tell me earlier?\" Xiaoyu's voice rose. \"I was afraid you'd worry. Don't quarrel with me, all right?\""
+     },
+     {
+      "s": "晓雨 低下 头 。 其实 她 是 在 怪 自己 ： 这么 久 没 回来 ， 什么 都 不 知道 。",
+      "e": "Xiaoyu lowered her head. In truth it was herself she blamed: she hadn't been back for so long that she knew nothing."
+     },
+     {
+      "s": "夜里 ， 她 悄悄 走 下 楼 ， 看见 姥姥 一 个 人 坐 在 灯 下 ， 一 遍 一 遍 地 擦 着 那些 旧 茶杯 。",
+      "e": "In the night she crept downstairs and saw Grandma sitting alone under the lamp, wiping those old teacups over and over."
+     },
+     {
+      "s": "原来 ， 姥姥 也 舍不得 。 晓雨 想 过去 安慰 她 ， 却 不 知道 该 怎么 劝 。",
+      "e": "So Grandma couldn't bear to let go either. Xiaoyu wanted to go and comfort her but didn't know what to say."
+     },
+     {
+      "s": "她 看 了 看 手机 上 的 火车票 ： 后天 早上 八 点 ， 北京 到 上海 。",
+      "e": "She looked at the train ticket on her phone: the day after tomorrow, 8 a.m., Beijing to Shanghai."
+     }
+    ],
+    "qs": [
+     {
+      "q": "姥姥打算做什么？",
+      "o": [
+       "关闭茶馆",
+       "搬到上海去",
+       "再开一家茶馆"
+      ],
+      "a": 0
+     },
+     {
+      "q": "姥姥为什么没有早点儿告诉晓雨？",
+      "o": [
+       "她忘了",
+       "晓雨没有接电话",
+       "她怕晓雨担心"
+      ],
+      "a": 2
+     },
+     {
+      "q": "晓雨夜里看见姥姥在做什么？",
+      "o": [
+       "喝茶",
+       "擦旧茶杯",
+       "打电话"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  },
+  {
+   "en": "Growing Up, Staying Close",
+   "zh": "成长与陪伴",
+   "lessons": [
+    {
+     "en": "Children Become Adults",
+     "zh": "孩子长大了",
+     "words": [
+      {
+       "k": "成年1",
+       "g": "to come of age, to be an adult",
+       "s": "他 的 两 个 孩子 都 已经 成年 ， 开始 自己 赚钱 了 。",
+       "e": "His two children are both grown up and have started earning their own living.",
+       "x": [
+        "去世",
+        "善于"
+       ]
+      },
+      {
+       "k": "成人",
+       "g": "adult; to grow up",
+       "s": "这 种 药 成人 一 次 吃 两 片 ， 儿童 一 次 吃 一 片 。",
+       "e": "Adults take two tablets of this medicine at a time; children take one.",
+       "x": [
+        "亲情",
+        "背后"
+       ]
+      },
+      {
+       "k": "成长",
+       "g": "to grow up, to develop",
+       "s": "每 个 孩子 的 成长 都 需要 父母 的 关心 和 鼓励 。",
+       "e": "Every child needs parental care and encouragement as they grow up.",
+       "x": [
+        "离婚",
+        "去世"
+       ]
+      },
+      {
+       "k": "儿女",
+       "g": "sons and daughters, children",
+       "s": "这 对 老 夫妻 的 儿女 都 在 外地 工作 ， 过年 才 回来 。",
+       "e": "The old couple's children all work in other places and only come back for New Year.",
+       "x": [
+        "姥爷",
+        "亲情"
+       ]
+      },
+      {
+       "k": "子女",
+       "g": "sons and daughters (formal)",
+       "s": "法律 规定 ， 子女 应该 照顾 年老 的 父母 。",
+       "e": "The law says that children should look after their elderly parents.",
+       "x": [
+        "新娘",
+        "秘密"
+       ]
+      },
+      {
+       "k": "个人",
+       "g": "individual, personal",
+       "s": "这 只是 我 个人 的 看法 ， 不 代表 公司 的 意见 。",
+       "e": "This is only my personal view and does not represent the company's.",
+       "x": [
+        "双方",
+        "彼此"
+       ]
+      },
+      {
+       "k": "看",
+       "g": "to look after, to keep an eye on (kān)",
+       "s": "我 出去 买 票 ， 你 帮 我 看 一下 行李 。",
+       "e": "I'm going to buy tickets. Could you watch my luggage for me?",
+       "x": [
+        "劝",
+        "骂"
+       ]
+      },
+      {
+       "k": "当成",
+       "g": "to treat as, to take for",
+       "s": "房东 把 我 当成 自己 的 孩子 ， 常常 给 我 做 好吃 的 。",
+       "e": "My landlord treats me like their own child and often cooks nice things for me.",
+       "x": [
+        "看望",
+        "转告"
+       ]
+      },
+      {
+       "k": "善于",
+       "g": "to be good at",
+       "s": "这 位 老师 很 善于 和 孩子 沟通 ， 学生 都 喜欢 她 。",
+       "e": "This teacher is very good at communicating with children, and her students all like her.",
+       "x": [
+        "恋爱",
+        "拥有"
+       ]
+      },
+      {
+       "k": "拥有",
+       "g": "to have, to possess",
+       "s": "经过 多年 的 努力 ， 他 终于 拥有 了 自己 的 公司 。",
+       "e": "After years of hard work, he finally had his own company.",
+       "x": [
+        "恋爱",
+        "安慰"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "在……（的）+ 帮助 / 影响 / 鼓励 + 下",
+      "n": "\"With / under someone's help, influence, encouragement.\" The noun phrase must sit between 在 and 下. Do not leave out 下.",
+      "ex": [
+       {
+        "s": "在 朋友 的 帮助 下 ， 他 很 快 找到 了 房子 。",
+        "e": "With his friends' help, he soon found a place to live."
+       },
+       {
+        "s": "在 父亲 的 影响 下 ， 她 从小 就 喜欢 音乐 。",
+        "e": "Under her father's influence, she has loved music since childhood."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "王老师",
+       "s": "您 儿子 今年 十八 岁 ， 已经 成年 了 。",
+       "e": "Your son is eighteen this year. He's an adult now."
+      },
+      {
+       "w": "李先生",
+       "s": "可是 我 总 把 他 当成 小孩子 。",
+       "e": "But I always treat him like a little kid."
+      },
+      {
+       "w": "王老师",
+       "s": "很多 父母 都 这样 ， 舍不得 让 子女 离开 。",
+       "e": "Many parents are like that; they can't bear to let their children go."
+      },
+      {
+       "w": "李先生",
+       "s": "他 想 去 南方 上 大学 ， 我 不 放心 。",
+       "e": "He wants to go to university in the south, and I'm worried."
+      },
+      {
+       "w": "王老师",
+       "s": "上 哪个 大学 是 他 个人 的 决定 ， 这 是 好事 。",
+       "e": "Which university to go to is his own personal decision. That's a good thing."
+      },
+      {
+       "w": "李先生",
+       "s": "他 能 照顾 好 自己 吗 ？",
+       "e": "Can he look after himself?"
+      },
+      {
+       "w": "王老师",
+       "s": "在 您 的 鼓励 下 ， 他 会 成长 得 更 快 。",
+       "e": "With your encouragement, he'll grow up all the faster."
+      }
+     ],
+     "qs": [
+      {
+       "q": "李先生为什么不放心？",
+       "o": [
+        "儿子成绩不好",
+        "儿子不想上大学",
+        "儿子要去南方上大学"
+       ],
+       "a": 2
+      },
+      {
+       "q": "王老师觉得孩子自己做决定怎么样？",
+       "o": [
+        "是好事",
+        "太早了",
+        "很危险"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "Family Love",
+     "zh": "珍惜亲情",
+     "words": [
+      {
+       "k": "陪伴",
+       "g": "to keep sb. company, to be with",
+       "s": "这 只 小狗 陪伴 了 老人 十 年 ， 是 他 最 好 的 朋友 。",
+       "e": "This dog kept the old man company for ten years and was his best friend.",
+       "x": [
+        "离婚",
+        "抱怨"
+       ]
+      },
+      {
+       "k": "亲情",
+       "g": "family love, love between relatives",
+       "s": "那 部 电影 讲 的 是 母女 之间 的 亲情 ， 让 人 感动 。",
+       "e": "That film is about the love between a mother and daughter, and it's very moving.",
+       "x": [
+        "年纪",
+        "婚礼"
+       ]
+      },
+      {
+       "k": "情感",
+       "g": "emotion, feeling",
+       "s": "这 首 歌 表现 了 歌手 对 家乡 的 真实 情感 。",
+       "e": "This song expresses the singer's genuine feelings for home.",
+       "x": [
+        "年纪",
+        "好评"
+       ]
+      },
+      {
+       "k": "去世",
+       "g": "to pass away",
+       "s": "他 爷爷 三 年 前 因为 生病 去世 了 ， 他 到 现在 还 很 难过 。",
+       "e": "His grandfather passed away from an illness three years ago, and he is still sad about it.",
+       "x": [
+        "成年",
+        "恭喜"
+       ]
+      },
+      {
+       "k": "珍惜",
+       "g": "to cherish, to value",
+       "s": "大学 时间 只有 四 年 ， 你 一定 要 好好 珍惜 。",
+       "e": "You only have four years at university, so make the most of them.",
+       "x": [
+        "打听",
+        "骗"
+       ]
+      },
+      {
+       "k": "告别",
+       "g": "to say goodbye, to part",
+       "s": "毕业 那天 ， 同学 们 互相 告别 ， 很多 人 都 哭 了 。",
+       "e": "On graduation day the students said goodbye to one another, and many were in tears.",
+       "x": [
+        "打听",
+        "拥有"
+       ]
+      },
+      {
+       "k": "尊敬",
+       "g": "to respect; respected",
+       "s": "王 老师 对 学生 很 负责 ， 大家 都 非常 尊敬 他 。",
+       "e": "Mr Wang is very responsible towards his students, and everyone respects him greatly.",
+       "x": [
+        "转告",
+        "接待"
+       ]
+      },
+      {
+       "k": "亲爱",
+       "g": "dear, beloved",
+       "s": "亲爱 的 妈妈 ， 祝 您 生日 快乐 ， 身体 健康 ！",
+       "e": "Dear Mum, happy birthday, and good health to you!",
+       "x": [
+        "热烈",
+        "私人"
+       ]
+      },
+      {
+       "k": "靠",
+       "g": "to rely on; to lean against; by",
+       "s": "他 上 大学 没 花 家里 的 钱 ， 全 靠 自己 打工 。",
+       "e": "He spent none of his family's money at university; he relied entirely on part-time work.",
+       "x": [
+        "劝",
+        "骗"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "哪怕……，也……",
+      "n": "\"Even if ..., still ...\". 哪怕 introduces an extreme case, real or imagined, and 也 (or 都) shows that the result stays the same. It is more colloquial than 即使.",
+      "ex": [
+       {
+        "s": "哪怕 只有 一 天 假 ， 她 也 要 回家 看看 。",
+        "e": "Even if she has only one day off, she'll go home for a visit."
+       },
+       {
+        "s": "哪怕 失败 了 ， 我 也 不 后悔 。",
+        "e": "Even if I fail, I won't regret it."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "小林",
+       "s": "爷爷 去世 以后 ， 奶奶 一 个 人 住 吗 ？",
+       "e": "Has your grandma lived alone since your grandpa passed away?"
+      },
+      {
+       "w": "小赵",
+       "s": "是 啊 ， 平时 靠 一 只 小猫 陪伴 她 。",
+       "e": "Yes. Usually she just has a cat to keep her company."
+      },
+      {
+       "w": "小林",
+       "s": "那 你 常常 去 看 她 吗 ？",
+       "e": "Do you go to see her often, then?"
+      },
+      {
+       "w": "小赵",
+       "s": "每 个 周末 都 去 ， 哪怕 再 忙 也 去 。",
+       "e": "Every weekend, even when I'm really busy."
+      },
+      {
+       "w": "小林",
+       "s": "你 做 得 对 ， 亲情 最 值得 珍惜 。",
+       "e": "You're doing the right thing. Family love is what's most worth cherishing."
+      },
+      {
+       "w": "小赵",
+       "s": "每 次 告别 的 时候 ， 她 都 站 在 窗 前 看 我 。",
+       "e": "Every time we say goodbye, she stands at the window and watches me go."
+      },
+      {
+       "w": "小林",
+       "s": "听 你 这么 说 ， 我 也 想 奶奶 了 。",
+       "e": "Hearing you say that makes me miss my grandma too."
+      }
+     ],
+     "qs": [
+      {
+       "q": "平时谁陪着小赵的奶奶？",
+       "o": [
+        "小赵的爷爷",
+        "一只小猫",
+        "小林"
+       ],
+       "a": 1
+      },
+      {
+       "q": "小赵多长时间去看一次奶奶？",
+       "o": [
+        "每个星期",
+        "每个月",
+        "每年"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "Good Partners",
+     "zh": "合作伙伴",
+     "words": [
+      {
+       "k": "伙伴",
+       "g": "partner, companion",
+       "s": "他们 是 多年 的 合作 伙伴 ， 一起 开 了 三 家 店 。",
+       "e": "They've been business partners for years and have opened three shops together.",
+       "x": [
+        "亲情",
+        "年纪"
+       ]
+      },
+      {
+       "k": "信任",
+       "g": "to trust",
+       "s": "他 说 过 太 多 假 话 ， 现在 没有 人 信任 他 了 。",
+       "e": "He has told too many lies, and now nobody trusts him.",
+       "x": [
+        "恋爱",
+        "善于"
+       ]
+      },
+      {
+       "k": "联合",
+       "g": "to unite; joint, jointly",
+       "s": "这 次 活动 是 由 两 所 大学 联合 举办 的 。",
+       "e": "This event was jointly organised by two universities.",
+       "x": [
+        "恋爱",
+        "热烈"
+       ]
+      },
+      {
+       "k": "真诚",
+       "g": "sincere, genuine",
+       "s": "他 的 道歉 很 真诚 ， 我 决定 原谅 他 。",
+       "e": "His apology was sincere, so I decided to forgive him.",
+       "x": [
+        "私人",
+        "吵"
+       ]
+      },
+      {
+       "k": "称赞",
+       "g": "to praise",
+       "s": "客人 们 都 称赞 这 道 菜 做 得 又 香 又 好看 。",
+       "e": "The guests all praised the dish for smelling delicious and looking beautiful.",
+       "x": [
+        "拥抱",
+        "离婚"
+       ]
+      },
+      {
+       "k": "好评",
+       "g": "positive review, high praise",
+       "s": "这 部 电影 感人 又 有趣 ， 得到 了 很多 观众 的 好评 。",
+       "e": "This film is moving and fun, and it has won praise from many viewers.",
+       "x": [
+        "年纪",
+        "伙伴"
+       ]
+      },
+      {
+       "k": "请求",
+       "g": "to request, to beg; request",
+       "s": "他 几 次 请求 老板 再 给 他 一 次 机会 ， 老板 终于 同意 了 。",
+       "e": "He asked his boss several times for one more chance, and the boss finally agreed.",
+       "x": [
+        "称赞",
+        "拥有"
+       ]
+      },
+      {
+       "k": "各自",
+       "g": "each, respectively, one's own",
+       "s": "下课 后 ， 同学 们 各自 回 房间 休息 了 。",
+       "e": "After class, the students each went back to their own rooms to rest.",
+       "x": [
+        "他人",
+        "本人"
+       ]
+      },
+      {
+       "k": "热爱",
+       "g": "to love passionately",
+       "s": "他 非常 热爱 自己 的 工作 ， 每天 都 很 有 热情 。",
+       "e": "He truly loves his job and is full of enthusiasm every day.",
+       "x": [
+        "离婚",
+        "恭喜"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "以……为……",
+      "n": "\"To take ... as ...; with ... as ...\". A formal pattern, common in writing: 以 A 为 B means A is treated as the centre, goal, standard or basis.",
+      "ex": [
+       {
+        "s": "我们 店 一直 以 顾客 为 中心 。",
+        "e": "Our shop always puts the customer first."
+       },
+       {
+        "s": "这 部 小说 以 上海 为 背景 。",
+        "e": "This novel is set in Shanghai."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "记者",
+       "s": "你们 俩 是 怎么 成为 合作 伙伴 的 ？",
+       "e": "How did you two become business partners?"
+      },
+      {
+       "w": "老板甲",
+       "s": "我们 都 热爱 做 面包 ， 就 联合 开 了 这 家 店 。",
+       "e": "We both love baking bread, so we joined forces and opened this shop."
+      },
+      {
+       "w": "记者",
+       "s": "网上 的 好评 特别 多 ， 有 什么 秘密 吗 ？",
+       "e": "You've got so many good reviews online. Is there a secret?"
+      },
+      {
+       "w": "老板乙",
+       "s": "没有 秘密 ， 就是 以 质量 为 第一 。",
+       "e": "No secret. We just put quality first."
+      },
+      {
+       "w": "记者",
+       "s": "工作 中 ， 你们 会 有 不同 意见 吗 ？",
+       "e": "Do you ever disagree at work?"
+      },
+      {
+       "w": "老板甲",
+       "s": "常常 有 ！ 不过 我们 各自 负责 不同 的 工作 。",
+       "e": "Often! But we're each responsible for different things."
+      },
+      {
+       "w": "老板乙",
+       "s": "而且 ， 我们 信任 对方 。",
+       "e": "And we trust each other."
+      }
+     ],
+     "qs": [
+      {
+       "q": "他们一起开的是什么店？",
+       "o": [
+        "茶馆",
+        "书店",
+        "面包店"
+       ],
+       "a": 2
+      },
+      {
+       "q": "他们有不同意见吗？",
+       "o": [
+        "从来没有",
+        "常常有",
+        "很少有"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "en": "A Surprise from the Heart",
+     "zh": "一份惊喜",
+     "words": [
+      {
+       "k": "替",
+       "g": "to do in place of; for, on behalf of",
+       "s": "我 今天 有 事 ， 你 能 替 我 开会 吗 ？",
+       "e": "Something's come up today. Could you go to the meeting in my place?",
+       "x": [
+        "碰",
+        "成长"
+       ]
+      },
+      {
+       "k": "亲自",
+       "g": "in person, oneself",
+       "s": "这 位 客人 很 重要 ， 经理 要 亲自 去 机场 接 。",
+       "e": "This guest is very important, so the manager will go to the airport in person.",
+       "x": [
+        "从不",
+        "彼此"
+       ]
+      },
+      {
+       "k": "善良",
+       "g": "kind-hearted",
+       "s": "她 很 善良 ， 常常 照顾 路边 没有 家 的 小猫 。",
+       "e": "She's kind-hearted and often looks after homeless kittens by the roadside.",
+       "x": [
+        "私人",
+        "热烈"
+       ]
+      },
+      {
+       "k": "惊喜",
+       "g": "pleasantly surprised",
+       "s": "朋友 们 突然 拿出 蛋糕 ， 她 惊喜 得 说 不 出 话 来 。",
+       "e": "Her friends suddenly brought out a cake, and she was so happily surprised that she couldn't speak.",
+       "x": [
+        "善良",
+        "私人"
+       ]
+      },
+      {
+       "k": "舍得",
+       "g": "to be willing to part with, not to grudge",
+       "s": "他 平时 很 节约 ， 却 舍得 花 钱 给 孩子 买 书 。",
+       "e": "He is usually thrifty, but he doesn't mind spending money on books for his child.",
+       "x": [
+        "拥有",
+        "碰见"
+       ]
+      },
+      {
+       "k": "别2",
+       "g": "to pin, to fasten with a pin or clip",
+       "s": "她 把 一 朵 小花 别 在 衣服 上 ， 非常 好看 。",
+       "e": "She pinned a little flower to her clothes, and it looked lovely.",
+       "x": [
+        "骂",
+        "劝"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "替 + person + feeling / action",
+      "n": "替 means \"in someone's place\" (替我开会) or \"for someone's sake\", with feelings (替你高兴 \"happy for you\"). With feelings, the person who causes the feeling comes after 替, never after the adjective.",
+      "ex": [
+       {
+        "s": "听说 你 考上 了 大学 ， 我们 都 替 你 高兴 。",
+        "e": "We heard you got into university, and we're all happy for you."
+       },
+       {
+        "s": "请 替 我 谢谢 你 的 父母 。",
+        "e": "Please thank your parents for me."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "小美",
+       "s": "快 把 灯 关 了 ， 老师 马上 就 到 ！",
+       "e": "Quick, turn the lights off. Our teacher will be here any minute!"
+      },
+      {
+       "w": "小东",
+       "s": "蛋糕 是 你 买 的 吗 ？",
+       "e": "Did you buy the cake?"
+      },
+      {
+       "w": "小美",
+       "s": "不 是 ， 是 我 亲自 做 的 。",
+       "e": "No, I made it myself."
+      },
+      {
+       "w": "小东",
+       "s": "真 厉害 ！ 这 朵 花 是 干 什么 的 ？",
+       "e": "Impressive! What's this flower for?"
+      },
+      {
+       "w": "小美",
+       "s": "等 一下 你 替 大家 把 花 别 在 她 衣服 上 。",
+       "e": "In a moment you'll pin it on her clothes on behalf of us all."
+      },
+      {
+       "w": "小东",
+       "s": "好 。 听 ， 有 人 来 了 ！",
+       "e": "OK. Listen, someone's coming!"
+      },
+      {
+       "w": "老师",
+       "s": "怎么 这么 黑 ？ 啊 ！ 太 让 我 惊喜 了 ！",
+       "e": "Why is it so dark? Oh! What a wonderful surprise!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "蛋糕是从哪儿来的？",
+       "o": [
+        "小美做的",
+        "小东买的",
+        "老师带来的"
+       ],
+       "a": 0
+      },
+      {
+       "q": "小东要做什么？",
+       "o": [
+        "去接老师",
+        "把花别在老师衣服上",
+        "去买鲜花"
+       ],
+       "a": 1
+      }
+     ]
+    }
+   ],
+   "story": {
+    "en": "The Train She Didn't Take",
+    "zh": "没有坐上的火车",
+    "p": [
+     {
+      "s": "离开 那天 早上 ， 姥姥 亲自 给 晓雨 做 了 早饭 ， 还 把 一 包 茶叶 放 进 她 的 包 里 。",
+      "e": "On the morning she was to leave, Grandma made Xiaoyu breakfast herself and put a packet of tea in her bag."
+     },
+     {
+      "s": "“ 你 已经 成年 了 ， 应该 有 你 个人 的 生活 ， 别 为 我 担心 。 ” 姥姥 说 。",
+      "e": "\"You're grown up now, and you should have a life of your own. Don't worry about me,\" said Grandma."
+     },
+     {
+      "s": "晓雨 告别 了 姥姥 ， 拉 着 箱子 往 外 走 ， 却 越 走 越 慢 。 小时候 ， 是 姥姥 陪伴 她 在 茶馆 里 写 作业 的 。",
+      "e": "Xiaoyu said goodbye to Grandma and headed out with her suitcase, but her steps grew slower and slower. When she was little, it was Grandma who had kept her company as she did her homework in the teahouse."
+     },
+     {
+      "s": "王 大爷 提 着 菜 走 过来 ： “ 这 就 走 ？ 你 舍得 吗 ？ ”",
+      "e": "Uncle Wang came up carrying vegetables. \"Off already? Can you really bear to go?\""
+     },
+     {
+      "s": "晓雨 站住 了 。 工作 可以 再 找 ， 这样 的 亲情 却 应该 珍惜 。",
+      "e": "Xiaoyu stopped. She could always find another job, but love like this ought to be cherished."
+     },
+     {
+      "s": "她 跑 回 茶馆 ： “ 姥姥 ， 我 不 走 了 ！ 我 想 替 您 把 茶馆 开 下去 。 ”",
+      "e": "She ran back to the teahouse. \"Grandma, I'm not leaving! I want to keep the teahouse going for you.\""
+     },
+     {
+      "s": "“ 你 会 做 生意 吗 ？ ” “ 不 会 ， 可是 我 可以 学 。 您 教 我 ， 我们 做 伙伴 。 请 您 信任 我 一 次 ！ ”",
+      "e": "\"Do you know how to run a business?\" \"No, but I can learn. You teach me, and we'll be partners. Please trust me, just this once!\""
+     },
+     {
+      "s": "姥姥 看 了 她 很 久 ， 眼睛 红 了 。 “ 好 吧 ， 以后 茶馆 就 靠 你 了 。 不过 ， 你 得 先 学会 泡 茶 。 ”",
+      "e": "Grandma looked at her for a long time, and her eyes reddened. \"All right, the teahouse will depend on you from now on. But first you'll have to learn to make tea.\""
+     }
+    ],
+    "qs": [
+     {
+      "q": "姥姥在晓雨的包里放了什么？",
+      "o": [
+       "早饭",
+       "茶叶",
+       "茶杯"
+      ],
+      "a": 1
+     },
+     {
+      "q": "晓雨为什么跑回茶馆？",
+      "o": [
+       "她决定留下来",
+       "她忘了拿车票",
+       "王大爷让她回去买菜"
+      ],
+      "a": 0
+     },
+     {
+      "q": "姥姥让晓雨先学什么？",
+      "o": [
+       "做早饭",
+       "写字",
+       "泡茶"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  }
+ ]
+}

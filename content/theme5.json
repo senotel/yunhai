@@ -1,0 +1,2089 @@
+{
+ "theme": 5,
+ "units": [
+  {
+   "en": "Warning Signs",
+   "zh": "身体的信号",
+   "lessons": [
+    {
+     "en": "Too Long at the Desk",
+     "zh": "坐得太久",
+     "words": [
+      {
+       "k": "大脑",
+       "g": "brain",
+       "s": "睡 不 够 ， 大脑 就 没 办法 好好 工作 。",
+       "e": "If you don't sleep enough, your brain can't work properly.",
+       "x": [
+        "鼻子",
+        "头发"
+       ]
+      },
+      {
+       "k": "睡眠",
+       "g": "sleep",
+       "s": "成年人 每 天 需要 七 到 八 个 小时 的 睡眠 。",
+       "e": "Adults need seven to eight hours of sleep a day.",
+       "x": [
+        "空气",
+        "消息"
+       ]
+      },
+      {
+       "k": "低头",
+       "g": "to lower one's head, to look down",
+       "s": "别 总 低头 看 手机 ， 对 脖子 不 好 。",
+       "e": "Don't keep looking down at your phone; it's bad for your neck.",
+       "x": [
+        "点头",
+        "请客"
+       ]
+      },
+      {
+       "k": "腰",
+       "g": "waist, lower back",
+       "s": "搬 了 一 天 家 ， 我 的 腰 疼 得 厉害 。",
+       "e": "After a whole day of moving house, my lower back hurts badly.",
+       "x": [
+        "头发",
+        "行李"
+       ]
+      },
+      {
+       "k": "肌肉",
+       "g": "muscle",
+       "s": "他 天天 去 健身房 ， 胳膊 上 的 肌肉 越来越 明显 。",
+       "e": "He goes to the gym every day, and his arm muscles are more and more visible.",
+       "x": [
+        "脾气",
+        "声音"
+       ]
+      },
+      {
+       "k": "手指",
+       "g": "finger",
+       "s": "弹 了 三 个 小时 钢琴 ， 我 的 手指 都 疼 了 。",
+       "e": "After three hours at the piano, my fingers ached.",
+       "x": [
+        "头发",
+        "眼镜"
+       ]
+      },
+      {
+       "k": "软",
+       "g": "soft; weak, limp",
+       "s": "跑 完 十 公里 ， 他 腿 都 软 了 ， 站 都 站 不 住 。",
+       "e": "After running ten kilometres his legs were like jelly and he couldn't even stand.",
+       "x": [
+        "甜",
+        "咸"
+       ]
+      },
+      {
+       "k": "硬",
+       "g": "hard, stiff",
+       "s": "这 块 饼干 太 硬 了 ， 姥姥 咬 不 动 。",
+       "e": "This biscuit is too hard; Grandma can't bite through it.",
+       "x": [
+        "软",
+        "薄"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "一旦……就……",
+      "n": "\"Once / if ever ... then ...\". 一旦 introduces something that may happen and has clear, often serious, results. It sounds weightier than 如果, so don't use it for small everyday conditions.",
+      "ex": [
+       {
+        "s": "一旦 养成 坏 习惯 ， 就 很 难 改 过来 。",
+        "e": "Once you form a bad habit, it's hard to change."
+       },
+       {
+        "s": "睡眠 一旦 出 了 问题 ， 身体 就 会 受到 影响 。",
+        "e": "Once your sleep goes wrong, your body is affected."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "陈浩",
+       "s": "哎呀 ， 我 的 腰 又 疼 了 ！",
+       "e": "Ouch, my lower back is hurting again!"
+      },
+      {
+       "w": "林晓雨",
+       "s": "你 天天 低头 写 程序 ， 当然 会 疼 。",
+       "e": "You write code with your head down every day. Of course it hurts."
+      },
+      {
+       "w": "陈浩",
+       "s": "现在 连 背上 的 肌肉 都 是 硬 的 。",
+       "e": "Now even the muscles in my back are stiff."
+      },
+      {
+       "w": "林晓雨",
+       "s": "你 昨晚 睡 了 几 个 小时 ？",
+       "e": "How many hours did you sleep last night?"
+      },
+      {
+       "w": "陈浩",
+       "s": "四 个 小时 。 今天 大脑 好像 停 了 一样 。",
+       "e": "Four hours. Today it's as if my brain has stopped."
+      },
+      {
+       "w": "林晓雨",
+       "s": "睡眠 不 够 ， 做 什么 都 慢 。",
+       "e": "Without enough sleep, you're slow at everything."
+      },
+      {
+       "w": "陈浩",
+       "s": "好 ， 今晚 我 十一 点 以前 一定 睡 。",
+       "e": "OK, tonight I'll definitely be asleep before eleven."
+      }
+     ],
+     "qs": [
+      {
+       "q": "陈浩 昨晚 睡 了 多久 ？",
+       "o": [
+        "四个小时",
+        "七个小时",
+        "十一个小时"
+       ],
+       "a": 0
+      },
+      {
+       "q": "陈浩 决定 做 什么 ？",
+       "o": [
+        "换一份工作",
+        "去医院检查",
+        "今晚早点儿睡"
+       ],
+       "a": 2
+      }
+     ]
+    },
+    {
+     "en": "Walk It Off",
+     "zh": "走出健康",
+     "words": [
+      {
+       "k": "步行",
+       "g": "to go on foot",
+       "s": "从 我 家 步行 到 公司 只 要 十 分钟 。",
+       "e": "It only takes ten minutes to walk from my home to the office.",
+       "x": [
+        "起床",
+        "聊天儿"
+       ]
+      },
+      {
+       "k": "行走",
+       "g": "to walk",
+       "s": "下雪 以后 ， 老人 在 外面 行走 要 特别 小心 。",
+       "e": "After snow, old people need to be especially careful walking outside.",
+       "x": [
+        "毕业",
+        "睡觉"
+       ]
+      },
+      {
+       "k": "脚步",
+       "g": "footstep, pace",
+       "s": "听到 有人 叫 他 ， 他 停下 了 脚步 。",
+       "e": "Hearing someone call him, he stopped walking.",
+       "x": [
+        "皮肤",
+        "爱好"
+       ]
+      },
+      {
+       "k": "体力",
+       "g": "physical strength, stamina",
+       "s": "爬 到 半山 ， 他 就 没有 体力 继续 往 上 爬 了 。",
+       "e": "Halfway up the mountain he had no strength left to keep climbing.",
+       "x": [
+        "价格",
+        "味道"
+       ]
+      },
+      {
+       "k": "汗水",
+       "g": "sweat",
+       "s": "打 完 球 ， 他 的 衣服 上 全 是 汗水 。",
+       "e": "After the game his clothes were covered in sweat.",
+       "x": [
+        "阳光",
+        "空气"
+       ]
+      },
+      {
+       "k": "增强",
+       "g": "to strengthen, to boost",
+       "s": "坚持 每 天 游泳 ， 可以 增强 体力 。",
+       "e": "Swimming every day without fail can build up your stamina.",
+       "x": [
+        "浪费",
+        "拒绝"
+       ]
+      },
+      {
+       "k": "有益",
+       "g": "beneficial, good for",
+       "s": "多 走路 、 少 坐车 对 身体 有益 。",
+       "e": "Walking more and riding less is good for your health.",
+       "x": [
+        "著名",
+        "精彩"
+       ]
+      },
+      {
+       "k": "加速",
+       "g": "to speed up, to accelerate",
+       "s": "最后 一百 米 ， 他 突然 加速 ， 跑 到 了 第一 。",
+       "e": "In the last hundred metres he suddenly sped up and moved into first place.",
+       "x": [
+        "休息",
+        "摔倒"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "A 对 B 有益",
+      "n": "\"A is good for B\". The person or thing that benefits goes after 对, before 有益. Don't say 有益身体 in everyday speech; say 对身体有益, or in writing 有益于身体.",
+      "ex": [
+       {
+        "s": "多 喝 水 对 皮肤 有益 。",
+        "e": "Drinking plenty of water is good for your skin."
+       },
+       {
+        "s": "跟 朋友 聊聊 烦恼 ， 对 心理 健康 有益 。",
+        "e": "Talking over your worries with friends is good for your mental health."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "王大爷",
+       "s": "小马 ， 脚步 快 点儿 ， 别 停 啊 ！",
+       "e": "Mark, pick up the pace, don't stop!"
+      },
+      {
+       "w": "马克",
+       "s": "大爷 ， 我 没有 体力 了 ， 您 不 累 吗 ？",
+       "e": "Sir, I've no strength left. Aren't you tired?"
+      },
+      {
+       "w": "王大爷",
+       "s": "不 累 ， 我 每 天 步行 五 公里 。",
+       "e": "No. I walk five kilometres every day."
+      },
+      {
+       "w": "马克",
+       "s": "五 公里 ？ 您 看 ， 我 脸上 全 是 汗水 。",
+       "e": "Five kilometres? Look, my face is covered in sweat."
+      },
+      {
+       "w": "王大爷",
+       "s": "出 点儿 汗 对 身体 有益 。",
+       "e": "Sweating a bit is good for you."
+      },
+      {
+       "w": "马克",
+       "s": "那 我 明天 也 来 ， 不过 只 走 两 公里 。",
+       "e": "Then I'll come tomorrow too, but only for two kilometres."
+      },
+      {
+       "w": "王大爷",
+       "s": "行 ， 慢慢 来 ， 体力 是 一点儿 一点儿 增强 的 。",
+       "e": "Fine, take it slowly. Stamina is built up little by little."
+      }
+     ],
+     "qs": [
+      {
+       "q": "王大爷 每 天 走 多远 ？",
+       "o": [
+        "两公里",
+        "五公里",
+        "十公里"
+       ],
+       "a": 1
+      },
+      {
+       "q": "马克 明天 打算 做 什么 ？",
+       "o": [
+        "在家休息",
+        "跟王大爷比赛跑步",
+        "再来走两公里"
+       ],
+       "a": 2
+      }
+     ]
+    },
+    {
+     "en": "Flu Season",
+     "zh": "流感来了",
+     "words": [
+      {
+       "k": "着凉",
+       "g": "to catch a chill, to catch cold",
+       "s": "昨晚 没 关 窗户 ， 我 好像 着凉 了 。",
+       "e": "I didn't close the window last night, and I seem to have caught a chill.",
+       "x": [
+        "毕业",
+        "赚钱"
+       ]
+      },
+      {
+       "k": "流感",
+       "g": "flu, influenza",
+       "s": "最近 流感 很 严重 ， 班 里 一半 学生 都 请假 了 。",
+       "e": "The flu has been bad lately; half the class is off sick.",
+       "x": [
+        "成绩",
+        "兴趣"
+       ]
+      },
+      {
+       "k": "防",
+       "g": "to guard against, to prevent",
+       "s": "出门 戴 上 口罩 ， 可以 防 流感 。",
+       "e": "Wearing a mask when you go out can protect against flu.",
+       "x": [
+        "得",
+        "忘"
+       ]
+      },
+      {
+       "k": "手套",
+       "g": "gloves",
+       "s": "你 的 手 都 冻 红 了 ， 快 戴 上 手套 。",
+       "e": "Your hands are red with cold. Quick, put your gloves on.",
+       "x": [
+        "耳机",
+        "眼镜"
+       ]
+      },
+      {
+       "k": "呼吸",
+       "g": "to breathe",
+       "s": "别 紧张 ， 慢慢 呼吸 ， 让 自己 放松 一点儿 。",
+       "e": "Don't be nervous. Breathe slowly and let yourself relax a little.",
+       "x": [
+        "出差",
+        "打折"
+       ]
+      },
+      {
+       "k": "弱",
+       "g": "weak",
+       "s": "他 病 刚 好 ， 身体 还 很 弱 ， 需要 多 休息 。",
+       "e": "He has only just got over his illness; he's still weak and needs plenty of rest.",
+       "x": [
+        "强",
+        "厚"
+       ]
+      },
+      {
+       "k": "紧",
+       "g": "tight",
+       "s": "这 双 鞋 有点儿 紧 ， 走 久 了 脚 疼 。",
+       "e": "These shoes are a bit tight; my feet hurt if I walk for long.",
+       "x": [
+        "香",
+        "晚"
+       ]
+      },
+      {
+       "k": "持续",
+       "g": "to last, to continue",
+       "s": "高烧 持续 了 三 天 ， 他 才 去 医院 。",
+       "e": "His high fever had lasted three days before he went to the hospital.",
+       "x": [
+        "参加",
+        "举行"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "……，以免……",
+      "n": "\"So as to avoid / lest\". 以免 starts the second clause and is followed by the bad result you want to avoid. The result itself is not negated: say 以免着凉, not 以免不着凉.",
+      "ex": [
+       {
+        "s": "多 穿 点儿 衣服 ， 以免 着凉 。",
+        "e": "Put on more clothes so you don't catch a chill."
+       },
+       {
+        "s": "感冒 的 人 最好 戴 口罩 ， 以免 影响 别人 。",
+        "e": "People with colds had better wear a mask so as not to affect others."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "小丽",
+       "s": "你 声音 怎么 这么 奇怪 ？ 着凉 了 ？",
+       "e": "Why does your voice sound so strange? Caught a chill?"
+      },
+      {
+       "w": "小刚",
+       "s": "不 是 着凉 ， 医生 说 是 流感 。",
+       "e": "It's not a chill. The doctor says it's flu."
+      },
+      {
+       "w": "小丽",
+       "s": "发烧 吗 ？",
+       "e": "Do you have a fever?"
+      },
+      {
+       "w": "小刚",
+       "s": "烧 持续 了 两 天 ， 今天 刚 退 。",
+       "e": "The fever lasted two days and only went down today."
+      },
+      {
+       "w": "小丽",
+       "s": "那 你 现在 身体 还 很 弱 ， 怎么 来 上班 了 ？",
+       "e": "Then you're still weak. Why did you come to work?"
+      },
+      {
+       "w": "小刚",
+       "s": "我 来 拿 电脑 ， 马上 就 回家 。",
+       "e": "I came to get my computer. I'm going straight home."
+      },
+      {
+       "w": "小丽",
+       "s": "好 ， 我们 也 得 戴 口罩 防 流感 了 。",
+       "e": "OK. The rest of us had better wear masks against the flu too."
+      }
+     ],
+     "qs": [
+      {
+       "q": "小刚 得 了 什么 病 ？",
+       "o": [
+        "流感",
+        "胃病",
+        "牙疼"
+       ],
+       "a": 0
+      },
+      {
+       "q": "小刚 为什么 来 公司 ？",
+       "o": [
+        "来开会",
+        "来拿电脑",
+        "来请假"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "en": "Call for Help!",
+     "zh": "快叫救护车",
+     "words": [
+      {
+       "k": "救护车",
+       "g": "ambulance",
+       "s": "有人 晕倒 了 ， 快 打 120 叫 救护车 ！",
+       "e": "Someone has fainted. Quick, call 120 for an ambulance!",
+       "x": [
+        "自行车",
+        "公交车"
+       ]
+      },
+      {
+       "k": "紧急",
+       "g": "urgent",
+       "s": "情况 紧急 ， 我们 没有 时间 慢慢 商量 了 。",
+       "e": "The situation is urgent; we don't have time to talk it over slowly.",
+       "x": [
+        "轻松",
+        "幽默"
+       ]
+      },
+      {
+       "k": "立刻",
+       "g": "immediately, at once",
+       "s": "听到 孩子 的 哭声 ， 妈妈 立刻 跑 了 过去 。",
+       "e": "Hearing the child cry, the mother ran over at once.",
+       "x": [
+        "从来",
+        "互相"
+       ]
+      },
+      {
+       "k": "救",
+       "g": "to save, to rescue",
+       "s": "是 一 位 路过 的 医生 救 了 他 的 命 。",
+       "e": "It was a passing doctor who saved his life.",
+       "x": [
+        "借",
+        "猜"
+       ]
+      },
+      {
+       "k": "急诊",
+       "g": "emergency treatment, emergency department",
+       "s": "半夜 肚子 疼 得 厉害 ， 他 只好 去 看 急诊 。",
+       "e": "His stomach hurt so badly in the middle of the night that he had to go to the emergency department.",
+       "x": [
+        "电影",
+        "风景"
+       ]
+      },
+      {
+       "k": "打断",
+       "g": "to interrupt",
+       "s": "我 还 没 说完 ， 他 就 打断 了 我 的 话 。",
+       "e": "He interrupted me before I had finished speaking.",
+       "x": [
+        "打扫",
+        "打印"
+       ]
+      },
+      {
+       "k": "随时",
+       "g": "at any time",
+       "s": "有 什么 不 舒服 ， 你 可以 随时 叫 护士 。",
+       "e": "If you feel unwell, you can call the nurse at any time.",
+       "x": [
+        "从来",
+        "几乎"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "随时 + 动词",
+      "n": "\"At any time, whenever needed\". 随时 goes before the verb, often with 可以, 会 or 能. Compare 及时 (promptly, in good time): 随时 means any moment is fine, while 及时 means not too late.",
+      "ex": [
+       {
+        "s": "你 到 了 北京 ， 可以 随时 给 我 打 电话 。",
+        "e": "Once you're in Beijing, you can call me any time."
+       },
+       {
+        "s": "看 这 天气 ， 随时 会 下雨 。",
+        "e": "From the look of the weather, it could rain at any moment."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "路人",
+       "s": "喂 ， 120 吗 ？ 这儿 有 位 老人 晕倒 了 ！",
+       "e": "Hello, 120? An old man has fainted here!"
+      },
+      {
+       "w": "接线员",
+       "s": "别 着急 ， 您 现在 在 什么 地方 ？",
+       "e": "Don't worry. Where are you now?"
+      },
+      {
+       "w": "路人",
+       "s": "中山 公园 南门 。 情况 很 紧急 ， 快 来 ！",
+       "e": "The south gate of Zhongshan Park. It's very urgent, hurry!"
+      },
+      {
+       "w": "接线员",
+       "s": "救护车 立刻 出发 。 老人 还 有 呼吸 吗 ？",
+       "e": "An ambulance is leaving at once. Is he still breathing?"
+      },
+      {
+       "w": "路人",
+       "s": "有 ， 可是 很 弱 。 我 能 怎么 救 他 ？",
+       "e": "Yes, but weakly. How can I save him?"
+      },
+      {
+       "w": "接线员",
+       "s": "先 别 动 他 ， 手机 也 别 关 ， 我 会 随时 联系 您 。",
+       "e": "Don't move him for now, and don't switch off your phone. I may contact you at any time."
+      },
+      {
+       "w": "路人",
+       "s": "好 ， 我 就 在 他 旁边 等 着 。",
+       "e": "OK, I'll wait right beside him."
+      }
+     ],
+     "qs": [
+      {
+       "q": "老人 在 哪儿 晕倒 了 ？",
+       "o": [
+        "医院门口",
+        "地铁站里",
+        "公园南门"
+       ],
+       "a": 2
+      },
+      {
+       "q": "接线员 让 路人 做 什么 ？",
+       "o": [
+        "把老人背到医院",
+        "别动老人，等救护车",
+        "给老人喝点儿水"
+       ],
+       "a": 1
+      }
+     ]
+    }
+   ],
+   "story": {
+    "en": "The Broken Teacup",
+    "zh": "摔碎的茶杯",
+    "p": [
+     {
+      "s": "这 几 天 ， 姥姥 总 说 腰 疼 ， 睡眠 也 不 好 ， 脸色 越来越 差 。",
+      "e": "For days Grandma had been saying her back hurt. She was sleeping badly too, and she looked worse and worse."
+     },
+     {
+      "s": "“ 您 是不是 着凉 了 ？ 咱们 去 医院 看看 吧 。 ” 晓雨 说 。",
+      "e": "\"Have you caught a chill? Let's go to the hospital and have it checked,\" said Xiaoyu."
+     },
+     {
+      "s": "姥姥 立刻 打断 她 ： “ 我 没事 ， 就是 体力 不 如 以前 了 。 ”",
+      "e": "Grandma cut her off at once. \"I'm fine. I just don't have the strength I used to.\""
+     },
+     {
+      "s": "晚上 ， 茶馆 里 坐满 了 客人 。 姥姥 拿 着 茶杯 走 过来 ， 脚步 比 平时 慢 得 多 。",
+      "e": "That evening the teahouse was full of customers. Grandma came over with a teacup, her steps much slower than usual."
+     },
+     {
+      "s": "突然 ， 茶杯 掉 在 地上 ， 摔碎 了 。 姥姥 两 腿 一 软 ， 倒 了 下去 。",
+      "e": "Suddenly the teacup fell to the floor and smashed. Grandma's legs gave way and she collapsed."
+     },
+     {
+      "s": "“ 姥姥 ！ ” 晓雨 跑 过去 ， 拉 住 她 的 手 。 她 的 手指 冷 得 像 冰 一样 。",
+      "e": "\"Grandma!\" Xiaoyu ran over and took her hand. Her fingers were as cold as ice."
+     },
+     {
+      "s": "王大爷 低头 听 了 听 ： “ 呼吸 很 弱 ！ 快 叫 救护车 ！ ” 陈浩 马上 拿 出 手机 ： “ 情况 紧急 ， 请 快 一点儿 ！ ”",
+      "e": "Uncle Wang bent his head and listened. \"Her breathing is weak! Call an ambulance, quick!\" Chen Hao grabbed his phone at once: \"It's urgent, please hurry!\""
+     },
+     {
+      "s": "等 车 的 八 分钟 ， 好像 持续 了 一 年 。 晓雨 脸上 全 是 汗水 ， 一 句 话 也 说 不 出来 。",
+      "e": "The eight minutes of waiting seemed to last a year. Xiaoyu's face was covered in sweat and she couldn't say a word."
+     },
+     {
+      "s": "救护车 终于 到 了 。 “ 医生 ， 请 您 一定 要 救 她 ！ ”",
+      "e": "At last the ambulance arrived. \"Doctor, please, you must save her!\""
+     },
+     {
+      "s": "车 加速 向 医院 开 去 。 这时 ， 姥姥 慢慢 睁开 眼睛 ， 小声 说 ： “ 茶馆 的 灯 ， 别 关 。 ”",
+      "e": "The ambulance sped towards the hospital. Just then Grandma slowly opened her eyes and whispered, \"The teahouse lights. Don't turn them off.\""
+     }
+    ],
+    "qs": [
+     {
+      "q": "姥姥 一开始 觉得 自己 怎么样 ？",
+      "o": [
+       "病得很严重",
+       "没什么大问题",
+       "必须马上住院"
+      ],
+      "a": 1
+     },
+     {
+      "q": "谁 打 电话 叫 了 救护车 ？",
+      "o": [
+       "陈浩",
+       "王大爷",
+       "晓雨"
+      ],
+      "a": 0
+     },
+     {
+      "q": "在 车上 ， 姥姥 说 了 什么 ？",
+      "o": [
+       "她想回家",
+       "她的腰很疼",
+       "别关茶馆的灯"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  },
+  {
+   "en": "In the Hospital",
+   "zh": "在医院里",
+   "lessons": [
+    {
+     "en": "Forms and Queues",
+     "zh": "挂号和手续",
+     "words": [
+      {
+       "k": "挂号",
+       "g": "to register (to see a doctor)",
+       "s": "看病 以前 ， 要 先 在 一 楼 挂号 。",
+       "e": "Before seeing a doctor, you have to register on the first floor.",
+       "x": [
+        "登机",
+        "刷牙"
+       ]
+      },
+      {
+       "k": "门诊",
+       "g": "to see outpatients; outpatient service",
+       "s": "这 家 医院 的 门诊 时间 是 早上 八 点 到 下午 五 点 。",
+       "e": "This hospital's outpatient hours are from 8 a.m. to 5 p.m.",
+       "x": [
+        "起飞",
+        "结婚"
+       ]
+      },
+      {
+       "k": "手续",
+       "g": "formalities, procedure",
+       "s": "出院 手续 已经 办 好 了 ， 我们 可以 回家 了 。",
+       "e": "The discharge formalities are done; we can go home.",
+       "x": [
+        "手指",
+        "手套"
+       ]
+      },
+      {
+       "k": "病房",
+       "g": "hospital ward, patient's room",
+       "s": "晚上 九 点 以后 ， 朋友 不 能 留 在 病房 里 。",
+       "e": "After 9 p.m., friends can't stay in the ward.",
+       "x": [
+        "机场",
+        "厨房"
+       ]
+      },
+      {
+       "k": "临时",
+       "g": "at the last moment, unexpectedly; temporary",
+       "s": "李 大夫 临时 有 个 手术 ， 今天 不 能 看病 了 。",
+       "e": "An operation has come up at the last minute for Dr Li, so he can't see patients today.",
+       "x": [
+        "互相",
+        "十分"
+       ]
+      },
+      {
+       "k": "保险",
+       "g": "insurance",
+       "s": "有 了 医疗 保险 ， 看病 能 省 不少 钱 。",
+       "e": "With medical insurance you can save a lot on seeing the doctor.",
+       "x": [
+        "护士",
+        "风景"
+       ]
+      },
+      {
+       "k": "抽",
+       "g": "to draw out (blood); to take out",
+       "s": "护士 从 他 胳膊 上 抽 了 一点儿 血 。",
+       "e": "The nurse drew a little blood from his arm.",
+       "x": [
+        "吹",
+        "敲"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "临时 + 动词 / 临时 + 名词",
+      "n": "As an adverb, 临时 means \"at the last moment, unplanned\" (临时改时间). As an adjective it means \"temporary\" (临时工作). It does not mean \"for the time being\": for that, use 暂时 (暂时不能出院).",
+      "ex": [
+       {
+        "s": "会议 临时 改 到 了 下午 三 点 。",
+        "e": "The meeting was moved to 3 p.m. at the last minute."
+       },
+       {
+        "s": "这 只是 一 份 临时 工作 ， 下 个 月 就 结束 了 。",
+        "e": "This is only a temporary job; it ends next month."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "病人",
+       "s": "您好 ， 我 想 挂号 ， 看 皮肤科 。",
+       "e": "Hello, I'd like to register for dermatology."
+      },
+      {
+       "w": "工作人员",
+       "s": "皮肤科 的 大夫 临时 有事 ， 今天 不 看病 。",
+       "e": "The dermatologist has something urgent on and isn't seeing patients today."
+      },
+      {
+       "w": "病人",
+       "s": "那 明天 几 点 开始 门诊 ？",
+       "e": "What time do outpatient hours start tomorrow, then?"
+      },
+      {
+       "w": "工作人员",
+       "s": "早上 八 点 。 您 有 医疗 保险 吗 ？",
+       "e": "Eight in the morning. Do you have medical insurance?"
+      },
+      {
+       "w": "病人",
+       "s": "有 ， 需要 办 什么 手续 吗 ？",
+       "e": "Yes. Are there any formalities to go through?"
+      },
+      {
+       "w": "工作人员",
+       "s": "不用 ， 带 上 保险 卡 和 身份证 就 行 。",
+       "e": "No, just bring your insurance card and ID card."
+      },
+      {
+       "w": "病人",
+       "s": "要 抽 血 吗 ？",
+       "e": "Will I need a blood test?"
+      },
+      {
+       "w": "工作人员",
+       "s": "可能 要 ， 明天 早上 先 别 吃 东西 。",
+       "e": "Possibly. Don't eat anything tomorrow morning."
+      }
+     ],
+     "qs": [
+      {
+       "q": "病人 今天 为什么 看 不 了 病 ？",
+       "o": [
+        "大夫临时有事",
+        "他没带身份证",
+        "他没有保险"
+       ],
+       "a": 0
+      },
+      {
+       "q": "病人 明天 早上 要 注意 什么 ？",
+       "o": [
+        "多喝牛奶",
+        "先别吃东西",
+        "七点以前到"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "en": "What the Doctor Found",
+     "zh": "医生的诊断",
+     "words": [
+      {
+       "k": "诊断",
+       "g": "to diagnose",
+       "s": "做 完 检查 ， 医生 诊断 他 得 的 是 流感 。",
+       "e": "After the examination, the doctor diagnosed him with flu.",
+       "x": [
+        "祝贺",
+        "邀请"
+       ]
+      },
+      {
+       "k": "病情",
+       "g": "condition of an illness, patient's condition",
+       "s": "医生 每 天 都 会 向 家人 介绍 他 的 病情 。",
+       "e": "Every day the doctor tells the family about his condition.",
+       "x": [
+        "菜单",
+        "护照"
+       ]
+      },
+      {
+       "k": "疾病",
+       "g": "disease, illness",
+       "s": "养成 饭前 洗手 的 习惯 ， 可以 减少 很多 疾病 。",
+       "e": "Making a habit of washing your hands before meals can reduce many illnesses.",
+       "x": [
+        "客人",
+        "礼物"
+       ]
+      },
+      {
+       "k": "医学",
+       "g": "medicine (as a field of study)",
+       "s": "她 学 了 八 年 医学 ， 现在 是 一 名 外科 医生 。",
+       "e": "She studied medicine for eight years and is now a surgeon.",
+       "x": [
+        "法律",
+        "音乐"
+       ]
+      },
+      {
+       "k": "状况",
+       "g": "condition, state",
+       "s": "姥姥 的 身体 状况 比 上 个 月 好 多 了 。",
+       "e": "Grandma's physical condition is much better than last month.",
+       "x": [
+        "消息",
+        "方向"
+       ]
+      },
+      {
+       "k": "后果",
+       "g": "consequence (usually bad)",
+       "s": "如果 不 按时 吃药 ， 后果 会 很 严重 。",
+       "e": "If you don't take your medicine on time, the consequences will be serious.",
+       "x": [
+        "价格",
+        "风景"
+       ]
+      },
+      {
+       "k": "立即",
+       "g": "immediately (formal)",
+       "s": "医生 说 他 必须 立即 住院 ， 一 天 也 不 能 等 。",
+       "e": "The doctor said he must be hospitalised immediately; it couldn't wait even one day.",
+       "x": [
+        "从来",
+        "互相"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "立即 / 立刻 / 马上",
+      "n": "All mean \"at once\". 立即 is formal, common in notices and orders; 立刻 is used in both speech and writing; 马上 is the most conversational and is looser, so it can also mean \"soon\" (马上就到春节了). 立即 and 立刻 cannot be used that way.",
+      "ex": [
+       {
+        "s": "发现 着火 ， 请 立即 打 119 。",
+        "e": "If you discover a fire, call 119 immediately."
+       },
+       {
+        "s": "别 着急 ， 我 马上 就 到 。",
+        "e": "Don't worry, I'll be there in a minute."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "儿子",
+       "s": "大夫 ， 我 父亲 的 病情 怎么样 ？",
+       "e": "Doctor, how is my father's condition?"
+      },
+      {
+       "w": "大夫",
+       "s": "我们 的 诊断 是 肺炎 ， 他 必须 立即 住院 。",
+       "e": "Our diagnosis is pneumonia. He must be hospitalised at once."
+      },
+      {
+       "w": "儿子",
+       "s": "他 一直 说 只是 普通 感冒 。",
+       "e": "He kept saying it was just an ordinary cold."
+      },
+      {
+       "w": "大夫",
+       "s": "要是 再 晚 几 天 ， 后果 会 很 严重 。",
+       "e": "A few days later and the consequences would have been serious."
+      },
+      {
+       "w": "儿子",
+       "s": "他 平时 身体 状况 还 不错 ， 能 治 好 吗 ？",
+       "e": "He's usually in decent shape. Can it be cured?"
+      },
+      {
+       "w": "大夫",
+       "s": "能 。 住院 十 天 左右 ， 应该 就 可以 回家 。",
+       "e": "Yes. After about ten days in hospital he should be able to go home."
+      },
+      {
+       "w": "儿子",
+       "s": "谢谢 您 ， 我 现在 就 去 办 手续 。",
+       "e": "Thank you. I'll go and do the paperwork now."
+      }
+     ],
+     "qs": [
+      {
+       "q": "父亲 以为 自己 得 了 什么 病 ？",
+       "o": [
+        "肺炎",
+        "胃病",
+        "普通感冒"
+       ],
+       "a": 2
+      },
+      {
+       "q": "父亲 大概 要 住院 多久 ？",
+       "o": [
+        "三天",
+        "十天",
+        "一个月"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "en": "Outside the Operating Room",
+     "zh": "手术室外",
+     "words": [
+      {
+       "k": "手术",
+       "g": "operation, surgery",
+       "s": "医生 给 他 的 眼睛 做 了 一 个 小 手术 。",
+       "e": "The doctor performed a minor operation on his eye.",
+       "x": [
+        "作业",
+        "生意"
+       ]
+      },
+      {
+       "k": "抢救",
+       "g": "to rescue, to give emergency treatment",
+       "s": "经过 一 夜 的 抢救 ， 病人 终于 醒 了 。",
+       "e": "After a night of emergency treatment, the patient finally woke up.",
+       "x": [
+        "比赛",
+        "旅行"
+       ]
+      },
+      {
+       "k": "急需",
+       "g": "to need urgently",
+       "s": "这 位 病人 急需 用 血 ， 可是 医院 的 血 不 够 了 。",
+       "e": "This patient urgently needs blood, but the hospital doesn't have enough.",
+       "x": [
+        "讨厌",
+        "超过"
+       ]
+      },
+      {
+       "k": "捐",
+       "g": "to donate",
+       "s": "学生 们 给 山区 的 医院 捐 了 五万 块 钱 。",
+       "e": "The students donated fifty thousand yuan to a hospital in the mountains.",
+       "x": [
+        "偷",
+        "欠"
+       ]
+      },
+      {
+       "k": "始终",
+       "g": "from beginning to end, all along",
+       "s": "手术 的 六 个 小时 里 ， 他 始终 站 在 门口 。",
+       "e": "Throughout the six hours of the operation, he stood at the door the whole time.",
+       "x": [
+        "更加",
+        "稍微"
+       ]
+      },
+      {
+       "k": "即将",
+       "g": "about to, soon (formal)",
+       "s": "手术 即将 开始 ， 请 家人 在 外面 等 。",
+       "e": "The operation is about to begin. Family members, please wait outside.",
+       "x": [
+        "偶尔",
+        "互相"
+       ]
+      },
+      {
+       "k": "延长",
+       "g": "to extend, to prolong",
+       "s": "手术 比 计划 的 复杂 ， 时间 延长 了 两 个 小时 。",
+       "e": "The operation was more complicated than planned, and it was extended by two hours.",
+       "x": [
+        "打扫",
+        "打扰"
+       ]
+      },
+      {
+       "k": "无效",
+       "g": "to have no effect; to be invalid",
+       "s": "这 种 药 对 他 的 病 无效 ， 医生 只好 换 一 种 。",
+       "e": "This medicine has no effect on his illness, so the doctor has to change it.",
+       "x": [
+        "有效",
+        "礼貌"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "始终 vs 一直",
+      "n": "Both can mean \"all along\", but 始终 covers a period from its beginning to its end or to now. It is not followed by a length of time: 我一直等了三个小时 is fine, but 始终等了三个小时 is wrong. It also cannot refer to the future, while 一直 can.",
+      "ex": [
+       {
+        "s": "他 始终 没有 告诉 我 真正 的 原因 。",
+        "e": "He never at any point told me the real reason."
+       },
+       {
+        "s": "不管 多 难 ， 她 始终 相信 自己 能 成功 。",
+        "e": "However hard it was, she believed all along that she could succeed."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "小张",
+       "s": "手术 不 是 四 点 就 该 结束 吗 ？",
+       "e": "Wasn't the operation supposed to finish at four?"
+      },
+      {
+       "w": "护士",
+       "s": "情况 比较 复杂 ， 时间 要 延长 一 个 小时 。",
+       "e": "It's rather complicated. It'll go on an hour longer."
+      },
+      {
+       "w": "小张",
+       "s": "是不是 血 不 够 ？ 我 可以 捐 ！",
+       "e": "Is there not enough blood? I can donate!"
+      },
+      {
+       "w": "护士",
+       "s": "不 急需 ， 血 是 够 的 ， 您 放心 。",
+       "e": "It's not urgently needed. There's enough blood, don't worry."
+      },
+      {
+       "w": "小张",
+       "s": "我 妻子 进去 的 时候 很 害怕 。",
+       "e": "My wife was very scared when she went in."
+      },
+      {
+       "w": "护士",
+       "s": "她 很 勇敢 ， 始终 没 哭 。",
+       "e": "She was very brave. She didn't cry at any point."
+      },
+      {
+       "w": "小张",
+       "s": "谢谢 您 告诉 我 这些 。",
+       "e": "Thank you for telling me that."
+      }
+     ],
+     "qs": [
+      {
+       "q": "手术 为什么 还 没 结束 ？",
+       "o": [
+        "血不够",
+        "情况比较复杂",
+        "医生来晚了"
+       ],
+       "a": 1
+      },
+      {
+       "q": "护士 说 小张 的 妻子 怎么样 ？",
+       "o": [
+        "很勇敢",
+        "一直在哭",
+        "想马上回家"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "A Lucky Escape",
+     "zh": "幸好系了安全带",
+     "words": [
+      {
+       "k": "安全带",
+       "g": "seat belt",
+       "s": "开车 以前 ， 请 先 系 好 安全带 。",
+       "e": "Please fasten your seat belt before driving.",
+       "x": [
+        "帽子",
+        "手表"
+       ]
+      },
+      {
+       "k": "伤",
+       "g": "injury; to injure, to be hurt",
+       "s": "他 从 树上 掉 下来 ， 腿 伤 得 很 重 。",
+       "e": "He fell out of a tree and hurt his leg badly.",
+       "x": [
+        "笑",
+        "飞"
+       ]
+      },
+      {
+       "k": "伤害",
+       "g": "to harm, to hurt",
+       "s": "抽烟 不但 伤害 自己 ， 还 会 影响 家人 。",
+       "e": "Smoking not only harms you, it also affects your family.",
+       "x": [
+        "表扬",
+        "介绍"
+       ]
+      },
+      {
+       "k": "断",
+       "g": "to break, to snap",
+       "s": "她 摔 了 一 跤 ， 右手 的 一 根 手指 断 了 。",
+       "e": "She had a fall and broke a finger on her right hand.",
+       "x": [
+        "饱",
+        "熟"
+       ]
+      },
+      {
+       "k": "保",
+       "g": "to protect, to keep safe",
+       "s": "医生 想 了 很多 办法 ， 终于 保 住 了 他 的 腿 。",
+       "e": "The doctors tried many things and finally managed to save his leg.",
+       "x": [
+        "躺",
+        "停"
+       ]
+      },
+      {
+       "k": "打破",
+       "g": "to break (a record, a silence etc.)",
+       "s": "一 阵 笑声 打破 了 病房 里 的 安静 。",
+       "e": "A burst of laughter broke the quiet of the ward.",
+       "x": [
+        "打扫",
+        "打扮"
+       ]
+      },
+      {
+       "k": "连续",
+       "g": "continuously, in a row",
+       "s": "医生 连续 工作 了 二十 个 小时 ， 累坏 了 。",
+       "e": "The doctor had worked twenty hours in a row and was exhausted.",
+       "x": [
+        "互相",
+        "稍微"
+       ]
+      },
+      {
+       "k": "有力",
+       "g": "strong, powerful",
+       "s": "他 虽然 七十 多 岁 了 ， 可是 双手 仍然 很 有力 。",
+       "e": "Though he is over seventy, his hands are still strong.",
+       "x": [
+        "流利",
+        "便宜"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "幸亏……，否则……",
+      "n": "\"Luckily ..., otherwise ...\". 幸亏 introduces the lucky fact that prevented something bad; 否则 (or 要不然 in speech) says what would have happened. 幸亏 usually comes at the start of the sentence.",
+      "ex": [
+       {
+        "s": "幸亏 你 提醒 我 ， 否则 我 就 忘 了 。",
+        "e": "Luckily you reminded me, otherwise I'd have forgotten."
+       },
+       {
+        "s": "幸亏 送 得 及时 ， 否则 后果 很 严重 。",
+        "e": "Luckily he was brought in promptly, otherwise the consequences would have been serious."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "小美",
+       "s": "听说 你 出事 了 ？ 伤 得 重 吗 ？",
+       "e": "I heard you had an accident. Are you badly hurt?"
+      },
+      {
+       "w": "阿强",
+       "s": "左手 断 了 ， 别的 地方 都 没事 。",
+       "e": "My left hand is broken. Everything else is fine."
+      },
+      {
+       "w": "小美",
+       "s": "天 啊 ， 是 怎么 回 事 ？",
+       "e": "My goodness, what happened?"
+      },
+      {
+       "w": "阿强",
+       "s": "我 连续 开 了 九 个 小时 车 ， 太 困 了 ， 撞 到 了 树上 。",
+       "e": "I'd driven nine hours in a row. I was too sleepy and hit a tree."
+      },
+      {
+       "w": "小美",
+       "s": "太 危险 了 ！ 你 系 安全带 了 吗 ？",
+       "e": "That's so dangerous! Were you wearing a seat belt?"
+      },
+      {
+       "w": "阿强",
+       "s": "系 了 。 警察 说 是 安全带 保 住 了 我 的 命 。",
+       "e": "Yes. The police said the seat belt saved my life."
+      },
+      {
+       "w": "小美",
+       "s": "以后 累 了 就 休息 ， 别 再 伤害 自己 了 。",
+       "e": "Next time rest when you're tired. Don't harm yourself again."
+      }
+     ],
+     "qs": [
+      {
+       "q": "阿强 哪儿 受伤 了 ？",
+       "o": [
+        "右腿",
+        "头",
+        "左手"
+       ],
+       "a": 2
+      },
+      {
+       "q": "阿强 为什么 会 出事 ？",
+       "o": [
+        "雨下得太大",
+        "开车太久，太困了",
+        "他一边开车一边打电话"
+       ],
+       "a": 1
+      }
+     ]
+    }
+   ],
+   "story": {
+    "en": "The Longest Night",
+    "zh": "最长的一夜",
+    "p": [
+     {
+      "s": "急诊 门口 ， 医生 拿 着 检查 结果 走 出来 ： “ 诊断 出来 了 ， 是 心脏 的 问题 。 病情 比较 严重 ， 需要 立即 手术 。 ”",
+      "e": "At the door of the emergency department, the doctor came out with the test results. \"We have a diagnosis. It's her heart. Her condition is quite serious, and she needs surgery immediately.\""
+     },
+     {
+      "s": "“ 如果 不 做 呢 ？ ” 晓雨 问 。",
+      "e": "\"What if she doesn't have it?\" asked Xiaoyu."
+     },
+     {
+      "s": "“ 后果 会 很 严重 。 手术 即将 开始 ， 请 你 先 去 办 手续 。 ”",
+      "e": "\"The consequences would be serious. The operation is about to begin. Please go and do the paperwork first.\""
+     },
+     {
+      "s": "晓雨 的 手 一直 在 抖 ， 连 自己 的 名字 都 写 不 好 。 陈浩 说 ： “ 你 陪 姥姥 ， 保险 的 事情 我 来 办 。 ”",
+      "e": "Xiaoyu's hands wouldn't stop shaking; she couldn't even write her own name properly. Chen Hao said, \"You stay with Grandma. I'll deal with the insurance.\""
+     },
+     {
+      "s": "本来 两 个 小时 的 手术 ， 延长 到 了 四 个 小时 。 王大爷 平时 最 爱 说话 ， 那天 晚上 却 始终 没有 开口 。",
+      "e": "An operation that should have taken two hours stretched to four. Uncle Wang, normally the most talkative of all, didn't open his mouth the whole night."
+     },
+     {
+      "s": "半夜 一 点 ， 门 开 了 。 一 句 话 打破 了 安静 ： “ 手术 很 成功 。 ”",
+      "e": "At one in the morning the door opened. A single sentence broke the silence: \"The operation was a success.\""
+     },
+     {
+      "s": "医生 已经 连续 工作 了 十五 个 小时 ， 可 声音 仍然 很 有力 。 晓雨 说 了 三 次 “ 谢谢 ” ， 眼泪 掉 了 下来 。",
+      "e": "The doctor had been working for fifteen hours in a row, yet the voice was still strong. Xiaoyu said \"thank you\" three times, and her tears fell."
+     },
+     {
+      "s": "第二 天 早上 ， 姥姥 在 病房 里 醒 了 。 她 看 了 看 晓雨 ， 问 ： “ 周明 来 了 吗 ？ ”",
+      "e": "The next morning Grandma woke up in the ward. She looked at Xiaoyu and asked, \"Has Zhou Ming come?\""
+     },
+     {
+      "s": "晓雨 吃惊 地 看 着 她 。 那些 信 上 的 名字 ， 就 是 周明 。",
+      "e": "Xiaoyu stared at her in surprise. That was the name on those letters: Zhou Ming."
+     }
+    ],
+    "qs": [
+     {
+      "q": "手术 一共 用 了 多长 时间 ？",
+      "o": [
+       "两个小时",
+       "四个小时",
+       "十五个小时"
+      ],
+      "a": 1
+     },
+     {
+      "q": "王大爷 那天 晚上 跟 平时 有 什么 不同 ？",
+      "o": [
+       "一直没说话",
+       "一直在做饭",
+       "很早就回家了"
+      ],
+      "a": 0
+     },
+     {
+      "q": "晓雨 为什么 很 吃惊 ？",
+      "o": [
+       "姥姥不认识她了",
+       "姥姥想马上出院",
+       "姥姥说出了信上的名字"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  },
+  {
+   "en": "Getting Better",
+   "zh": "慢慢好起来",
+   "lessons": [
+    {
+     "en": "Two Kinds of Medicine",
+     "zh": "中医和西医",
+     "words": [
+      {
+       "k": "治疗",
+       "g": "to treat (medically)",
+       "s": "经过 半 年 的 治疗 ， 他 的 腿 完全 好 了 。",
+       "e": "After half a year of treatment, his leg is completely better.",
+       "x": [
+        "比赛",
+        "旅行"
+       ]
+      },
+      {
+       "k": "治",
+       "g": "to treat, to cure",
+       "s": "这 种 病 不 难 治 ， 按时 吃药 就 会 好 。",
+       "e": "This illness isn't hard to cure; take your medicine on time and you'll get better.",
+       "x": [
+        "骗",
+        "修"
+       ]
+      },
+      {
+       "k": "药物",
+       "g": "medication, drugs",
+       "s": "医生 说 光 靠 药物 不 行 ， 还 要 多 运动 。",
+       "e": "The doctor said medication alone won't do; you also need to exercise more.",
+       "x": [
+        "护士",
+        "运气"
+       ]
+      },
+      {
+       "k": "药品",
+       "g": "medicines, pharmaceutical products",
+       "s": "这些 药品 已经 过期 了 ， 不 能 再 吃 了 。",
+       "e": "These medicines have expired and can't be taken any more.",
+       "x": [
+        "护照",
+        "杂志"
+       ]
+      },
+      {
+       "k": "中药",
+       "g": "traditional Chinese medicine (the drugs)",
+       "s": "这 碗 中药 特别 苦 ， 可是 对 你 的 病 有 好处 。",
+       "e": "This bowl of Chinese medicine is really bitter, but it's good for your illness.",
+       "x": [
+        "果汁",
+        "米饭"
+       ]
+      },
+      {
+       "k": "中医",
+       "g": "traditional Chinese medicine; practitioner of it",
+       "s": "他 去 中国 学习 中医 ， 想 知道 中药 怎么 用 。",
+       "e": "He went to China to study traditional Chinese medicine, wanting to know how the herbs are used.",
+       "x": [
+        "法律",
+        "京剧"
+       ]
+      },
+      {
+       "k": "缓解",
+       "g": "to relieve, to ease",
+       "s": "下班 以后 听听 音乐 、 散散步 ， 可以 缓解 压力 。",
+       "e": "After work, listening to music and taking walks can relieve stress.",
+       "x": [
+        "参观",
+        "表扬"
+       ]
+      },
+      {
+       "k": "好转",
+       "g": "to take a turn for the better, to improve",
+       "s": "吃 了 几 天 药 ， 她 的 病情 明显 好转 了 。",
+       "e": "After a few days on medicine, her condition clearly improved.",
+       "x": [
+        "出差",
+        "迟到"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "在……（的）+ 名词 + 下",
+      "n": "\"Under / with (someone's help, care, treatment)\". The noun in the middle is usually an action noun such as 帮助, 照顾, 治疗, 鼓励 with whoever does it in front. The phrase normally comes before the main clause.",
+      "ex": [
+       {
+        "s": "在 医生 的 治疗 下 ， 他 的 病 很快 就 好 了 。",
+        "e": "Under the doctor's treatment, he got well quickly."
+       },
+       {
+        "s": "在 朋友 的 鼓励 下 ， 她 开始 每 天 跑步 。",
+        "e": "Encouraged by her friends, she began running every day."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "马克",
+       "s": "王 大爷 ， 您 碗 里 是 什么 ？ 味道 好 大 ！",
+       "e": "Uncle Wang, what's in your bowl? It smells so strong!"
+      },
+      {
+       "w": "王大爷",
+       "s": "中药 ， 治 咳嗽 的 。",
+       "e": "Chinese medicine, to treat my cough."
+      },
+      {
+       "w": "马克",
+       "s": "您 怎么 不 吃 西药 ？",
+       "e": "Why don't you take Western medicine?"
+      },
+      {
+       "w": "王大爷",
+       "s": "吃 了 一 个 星期 ， 没有 好转 ， 我 就 去 看 中医 了 。",
+       "e": "I took it for a week with no improvement, so I went to a Chinese medicine doctor."
+      },
+      {
+       "w": "马克",
+       "s": "那 喝 了 这个 ， 咳嗽 缓解 了 吗 ？",
+       "e": "And has drinking this eased your cough?"
+      },
+      {
+       "w": "王大爷",
+       "s": "晚上 不 怎么 咳 了 。 你 要不要 尝 一口 ？",
+       "e": "I hardly cough at night now. Want to try a sip?"
+      },
+      {
+       "w": "马克",
+       "s": "不 不 不 ， 我 没 病 ， 不 需要 治疗 ！",
+       "e": "No, no, no! I'm not ill, I don't need treatment!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "王大爷 为什么 喝 中药 ？",
+       "o": [
+        "他胃疼",
+        "他咳嗽",
+        "他睡不着"
+       ],
+       "a": 1
+      },
+      {
+       "q": "马克 为什么 不 尝 ？",
+       "o": [
+        "他说自己没病",
+        "他已经喝过了",
+        "医生不让他喝"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "New Habits",
+     "zh": "养成好习惯",
+     "words": [
+      {
+       "k": "状态",
+       "g": "state, form, condition",
+       "s": "他 昨晚 没 睡 好 ， 今天 上班 的 状态 很 差 。",
+       "e": "He didn't sleep well last night, and he's in poor form at work today.",
+       "x": [
+        "距离",
+        "价格"
+       ]
+      },
+      {
+       "k": "保持",
+       "g": "to keep, to maintain",
+       "s": "她 每 天 锻炼 ， 所以 一直 保持 着 健康 的 身体 。",
+       "e": "She exercises every day, so she has always kept healthy.",
+       "x": [
+        "参加",
+        "打扰"
+       ]
+      },
+      {
+       "k": "注重",
+       "g": "to lay stress on, to pay attention to",
+       "s": "姥姥 很 注重 饮食 ， 从来 不 吃 太 咸 的 东西 。",
+       "e": "Grandma pays great attention to her diet and never eats anything too salty.",
+       "x": [
+        "忘记",
+        "禁止"
+       ]
+      },
+      {
+       "k": "改正",
+       "g": "to correct, to put right",
+       "s": "发现 自己 有 错误 ， 就 要 及时 改正 。",
+       "e": "When you find you've made a mistake, you should correct it promptly.",
+       "x": [
+        "庆祝",
+        "出差"
+       ]
+      },
+      {
+       "k": "有利",
+       "g": "advantageous, favourable",
+       "s": "安静 的 环境 对 病人 休息 有利 。",
+       "e": "A quiet environment is good for patients' rest.",
+       "x": [
+        "困难",
+        "熟悉"
+       ]
+      },
+      {
+       "k": "有助于",
+       "g": "to be conducive to, to help",
+       "s": "睡 前 喝 杯 热牛奶 有助于 睡眠 。",
+       "e": "A glass of hot milk before bed helps you sleep.",
+       "x": [
+        "来自",
+        "高于"
+       ]
+      },
+      {
+       "k": "必需",
+       "g": "to be essential, to be indispensable",
+       "s": "空气 和 水 都 是 生活 必需 的 东西 。",
+       "e": "Air and water are both essential to life.",
+       "x": [
+        "迟到",
+        "羡慕"
+       ]
+      },
+      {
+       "k": "体会",
+       "g": "to know from experience; understanding gained",
+       "s": "自己 病 过 一 次 ， 才 能 体会 到 健康 多么 重要 。",
+       "e": "Only after being ill yourself can you truly appreciate how important health is.",
+       "x": [
+        "批评",
+        "答应"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "A 有助于 + 动词 / 名词",
+      "n": "\"A helps (to) ...\". 有助于 is followed directly by what is helped, with no 对: 有助于睡眠. It is fairly formal. With 有利 or 有益 you can use 对……有利 or 有利于……, but never 对……有助于.",
+      "ex": [
+       {
+        "s": "做 笔记 有助于 理解 课文 。",
+        "e": "Taking notes helps you understand the text."
+       },
+       {
+        "s": "适当 的 压力 有助于 提高 工作 效果 。",
+        "e": "A suitable amount of pressure helps improve results at work."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "小周",
+       "s": "李 姐 ， 你 最近 状态 真 好 ！",
+       "e": "Li, you've been looking great lately!"
+      },
+      {
+       "w": "李姐",
+       "s": "我 改正 了 一 个 坏 习惯 ： 睡觉 前 不 看 手机 了 。",
+       "e": "I've corrected a bad habit: no more phone before bed."
+      },
+      {
+       "w": "小周",
+       "s": "这么 简单 就 有 用 ？",
+       "e": "Something that simple works?"
+      },
+      {
+       "w": "李姐",
+       "s": "对 啊 ， 不 看 手机 有助于 睡眠 。",
+       "e": "Yes. Not looking at your phone helps you sleep."
+      },
+      {
+       "w": "小周",
+       "s": "那 吃 的 方面 呢 ？",
+       "e": "And what about food?"
+      },
+      {
+       "w": "李姐",
+       "s": "我 比较 注重 早饭 ， 每 天 都 吃 鸡蛋 和 水果 。",
+       "e": "I pay attention to breakfast. I have eggs and fruit every day."
+      },
+      {
+       "w": "小周",
+       "s": "最 难 的 是 保持 下去 吧 ？",
+       "e": "The hardest part is keeping it up, right?"
+      },
+      {
+       "w": "李姐",
+       "s": "头 一 个 星期 难 ， 后来 就 习惯 了 。",
+       "e": "The first week is hard. After that you get used to it."
+      }
+     ],
+     "qs": [
+      {
+       "q": "李姐 改正 了 什么 坏 习惯 ？",
+       "o": [
+        "不吃早饭",
+        "上班迟到",
+        "睡觉前看手机"
+       ],
+       "a": 2
+      },
+      {
+       "q": "李姐 觉得 什么 时候 最 难 ？",
+       "o": [
+        "第一个星期",
+        "第一个月",
+        "每天早上"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "en": "A Village Clinic",
+     "zh": "山里的小医院",
+     "words": [
+      {
+       "k": "医疗",
+       "g": "medical care, medical treatment",
+       "s": "这 个 城市 的 医疗 条件 很 好 ， 有 十几 家 大 医院 。",
+       "e": "This city has very good medical facilities, with more than ten big hospitals.",
+       "x": [
+        "起飞",
+        "睡觉"
+       ]
+      },
+      {
+       "k": "需求",
+       "g": "demand, needs",
+       "s": "老人 越来越 多 ， 社会 对 护士 的 需求 也 增加 了 。",
+       "e": "There are more and more old people, so society's demand for nurses has grown too.",
+       "x": [
+        "温度",
+        "味道"
+       ]
+      },
+      {
+       "k": "现状",
+       "g": "current situation",
+       "s": "要 改变 现状 ， 光 说 不 做 是 没有 用 的 。",
+       "e": "If you want to change the current situation, just talking without acting is useless.",
+       "x": [
+        "护照",
+        "日历"
+       ]
+      },
+      {
+       "k": "有限",
+       "g": "limited",
+       "s": "这里 条件 有限 ， 做 不 了 大 手术 。",
+       "e": "Conditions here are limited; major operations can't be done.",
+       "x": [
+        "丰富",
+        "优秀"
+       ]
+      },
+      {
+       "k": "需",
+       "g": "to need, to require (formal)",
+       "s": "办理 住院 手续 ， 需 带 身份证 和 保险 卡 。",
+       "e": "To go through admission formalities, you need to bring your ID card and insurance card.",
+       "x": [
+        "敢",
+        "懂"
+       ]
+      },
+      {
+       "k": "缩短",
+       "g": "to shorten, to cut (time, distance)",
+       "s": "网上 挂号 大大 缩短 了 病人 排队 的 时间 。",
+       "e": "Online registration has greatly shortened the time patients spend queueing.",
+       "x": [
+        "参观",
+        "打扫"
+       ]
+      },
+      {
+       "k": "缩小",
+       "g": "to reduce, to narrow (size, gap)",
+       "s": "农村 和 城市 之间 的 差距 正在 慢慢 缩小 。",
+       "e": "The gap between the countryside and the cities is slowly narrowing.",
+       "x": [
+        "离开",
+        "起飞"
+       ]
+      },
+      {
+       "k": "增",
+       "g": "to increase",
+       "s": "这 家 医院 的 护士 由 二十 名 增 到 了 五十 名 。",
+       "e": "The number of nurses at this hospital has increased from twenty to fifty.",
+       "x": [
+        "降",
+        "搬"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "由 A 增 / 缩短 到 B；增加 / 缩短 了 C",
+      "n": "到 gives the final figure; 了 gives the amount of change. 由两小时缩短到半小时 means it now takes half an hour; 缩短了半小时 means it takes half an hour less. Mixing the two changes the meaning completely.",
+      "ex": [
+       {
+        "s": "路上 的 时间 由 三 个 小时 缩短 到 了 一 个 小时 。",
+        "e": "The travel time was cut from three hours to one hour."
+       },
+       {
+        "s": "今年 的 病人 比 去年 增加 了 两百 人 。",
+        "e": "There are two hundred more patients this year than last year."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "记者",
+       "s": "张 院长 ， 能 介绍 一下 医院 的 现状 吗 ？",
+       "e": "Director Zhang, could you describe the hospital's current situation?"
+      },
+      {
+       "w": "院长",
+       "s": "我们 在 山里 ， 医疗 条件 有限 ， 只有 三 名 医生 。",
+       "e": "We're in the mountains and our medical facilities are limited. We have only three doctors."
+      },
+      {
+       "w": "记者",
+       "s": "村民 最大 的 需求 是 什么 ？",
+       "e": "What do the villagers need most?"
+      },
+      {
+       "w": "院长",
+       "s": "看病 快 一点儿 。 以前 去 县城 要 四 个 小时 。",
+       "e": "Quicker access to a doctor. It used to take four hours to get to the county town."
+      },
+      {
+       "w": "记者",
+       "s": "新 路 修 好 以后 呢 ？",
+       "e": "And since the new road was finished?"
+      },
+      {
+       "w": "院长",
+       "s": "时间 缩短 到 了 一 个 小时 。",
+       "e": "The time has been cut to one hour."
+      },
+      {
+       "w": "记者",
+       "s": "那 明年 有 什么 计划 ？",
+       "e": "And what are your plans for next year?"
+      },
+      {
+       "w": "院长",
+       "s": "医生 要 增 到 六 名 。",
+       "e": "We'll increase to six doctors."
+      }
+     ],
+     "qs": [
+      {
+       "q": "医院 现在 有 几 名 医生 ？",
+       "o": [
+        "三名",
+        "四名",
+        "六名"
+       ],
+       "a": 0
+      },
+      {
+       "q": "新 路 修 好 后 ， 去 县城 要 多久 ？",
+       "o": [
+        "四个小时",
+        "一个小时",
+        "三个小时"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "en": "An Afternoon with the Elderly",
+     "zh": "陪老人的下午",
+     "words": [
+      {
+       "k": "背",
+       "g": "back (of the body)",
+       "s": "爷爷 老 了 ， 背 有点儿 弯 ， 走路 也 慢 了 。",
+       "e": "Grandpa has grown old; his back is a little bent and he walks slowly.",
+       "x": [
+        "眼睛",
+        "耳朵"
+       ]
+      },
+      {
+       "k": "体现",
+       "g": "to embody, to reflect, to show",
+       "s": "这些 小事 体现 了 护士 对 病人 的 关心 。",
+       "e": "These little things show the nurses' care for their patients.",
+       "x": [
+        "参加",
+        "拒绝"
+       ]
+      },
+      {
+       "k": "体验",
+       "g": "to experience, to try first-hand",
+       "s": "周末 ， 学生 们 去 医院 体验 了 一 天 护士 的 工作 。",
+       "e": "At the weekend the students went to the hospital to experience a nurse's work for a day.",
+       "x": [
+        "通知",
+        "禁止"
+       ]
+      },
+      {
+       "k": "增进",
+       "g": "to enhance, to promote (understanding, friendship)",
+       "s": "一起 吃饭 聊天儿 可以 增进 同事 之间 的 感情 。",
+       "e": "Eating and chatting together can strengthen the bonds between colleagues.",
+       "x": [
+        "打印",
+        "参观"
+       ]
+      },
+      {
+       "k": "及",
+       "g": "and, as well as (formal)",
+       "s": "老人 、 孩子 及 刚 出院 的 病人 要 特别 注意 保暖 。",
+       "e": "The elderly, children and patients just out of hospital should take special care to keep warm.",
+       "x": [
+        "但",
+        "因为"
+       ]
+      },
+      {
+       "k": "加深",
+       "g": "to deepen",
+       "s": "住院 的 这 段 时间 加深 了 她们 母女 之间 的 感情 。",
+       "e": "This time in hospital has deepened the affection between mother and daughter.",
+       "x": [
+        "加班",
+        "加油"
+       ]
+      }
+     ],
+     "grammar": {
+      "p": "A、B 及 C",
+      "n": "Formal \"and\", joining nouns or noun phrases, usually before the last item. The items before 及 are often the more important ones. It is mainly written, and it cannot join two clauses or sentences.",
+      "ex": [
+       {
+        "s": "请 填写 姓名 、 地址 及 电话 号码 。",
+        "e": "Please fill in your name, address and telephone number."
+       },
+       {
+        "s": "学校 的 老师 、 学生 及 家长 都 参加 了 活动 。",
+        "e": "The school's teachers, students and parents all took part in the event."
+       }
+      ]
+     },
+     "dialogue": [
+      {
+       "w": "小雪",
+       "s": "听说 你 周末 去 养老院 体验 生活 了 ？",
+       "e": "I hear you went to see what life is like in a care home at the weekend?"
+      },
+      {
+       "w": "小东",
+       "s": "对 ， 我 陪 一 位 爷爷 下 了 一 下午 棋 。",
+       "e": "Yes, I played chess with an old man all afternoon."
+      },
+      {
+       "w": "小雪",
+       "s": "你 不 觉得 没意思 吗 ？",
+       "e": "Didn't you find it boring?"
+      },
+      {
+       "w": "小东",
+       "s": "不 会 。 他 背 弯 了 ， 可 说话 特别 幽默 。",
+       "e": "No. His back is bent, but he's so funny."
+      },
+      {
+       "w": "小雪",
+       "s": "我 平时 很 少 跟 老人 聊天儿 。",
+       "e": "I rarely chat with old people."
+      },
+      {
+       "w": "小东",
+       "s": "多 聊聊 能 增进 了解 ， 也 能 加深 感情 。",
+       "e": "Talking more helps you understand each other, and brings you closer too."
+      },
+      {
+       "w": "小雪",
+       "s": "那 下 次 叫 上 我 吧 ！",
+       "e": "Then take me along next time!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "小东 周末 做 了 什么 ？",
+       "o": [
+        "陪老人下棋",
+        "帮老人做饭",
+        "带老人看病"
+       ],
+       "a": 0
+      },
+      {
+       "q": "小雪 最后 是 什么 意思 ？",
+       "o": [
+        "她觉得没意思",
+        "她要请小东吃饭",
+        "下次她也想去"
+       ],
+       "a": 2
+      }
+     ]
+    }
+   ],
+   "story": {
+    "en": "What Grandma Never Said",
+    "zh": "姥姥没说过的事",
+    "p": [
+     {
+      "s": "经过 一 个 月 的 治疗 ， 姥姥 的 病情 明显 好转 。 出院 那天 ， 医生 说 ： “ 药物 只 能 缓解 病情 ， 好 习惯 更 重要 。 ”",
+      "e": "After a month of treatment, Grandma's condition had clearly improved. On the day she left hospital, the doctor said, \"Medication can only ease the condition. Good habits matter more.\""
+     },
+     {
+      "s": "回到 茶馆 ， 王大爷 每 天 给 她 送 汤 。 “ 有助于 睡眠 ！ ” 他 说 。 姥姥 笑 着 说 ： “ 比 中药 还 难 喝 。 ”",
+      "e": "Back at the teahouse, Uncle Wang brought her soup every day. \"It helps you sleep!\" he said. Grandma laughed. \"It tastes worse than Chinese medicine.\""
+     },
+     {
+      "s": "一 天 晚上 ， 姥姥 状态 不错 。 晓雨 拿 出 那些 旧信 ， 小声 问 ： “ 周明 到底 是 谁 ？ ”",
+      "e": "One evening Grandma was in good form. Xiaoyu took out the old letters and asked quietly, \"Who exactly is Zhou Ming?\""
+     },
+     {
+      "s": "姥姥 很 久 没有 说话 。 “ 这 家 茶馆 ， 是 我 和 他 一起 开 的 。 ”",
+      "e": "Grandma said nothing for a long time. \"This teahouse. He and I opened it together.\""
+     },
+     {
+      "s": "“ 那 他 为什么 走 了 ？ ”",
+      "e": "\"Then why did he leave?\""
+     },
+     {
+      "s": "“ 那时候 钱 有限 。 他 更 注重 赚钱 ， 要 缩小 茶馆 ， 租 出去 一半 。 我 不 同意 ， 我们 大吵 了 一 次 。 第二 天 ， 他 就 走 了 。 四十 年 了 。 ”",
+      "e": "\"Money was limited then. He cared more about making money and wanted to make the teahouse smaller and rent out half. I wouldn't agree, and we had a huge quarrel. The next day he left. Forty years ago.\""
+     },
+     {
+      "s": "晓雨 看 着 姥姥 的 背 ， 第一 次 体会 到 她 心里 有 多 苦 。",
+      "e": "Looking at Grandma's back, Xiaoyu understood for the first time how much pain she carried inside."
+     },
+     {
+      "s": "“ 您 还 生 他 的 气 吗 ？ ” 姥姥 慢慢 地 说 ： “ 有些 错误 ， 我 也 该 改正 。 可是 他 在 哪儿 呢 ？ ”",
+      "e": "\"Are you still angry with him?\" Grandma said slowly, \"There are mistakes I should put right too. But where is he?\""
+     },
+     {
+      "s": "晓雨 低头 看 信 。 最后 一 封 信 上 ， 写 着 一 个 云南 的 地址 。",
+      "e": "Xiaoyu looked down at the letters. On the last one was written an address in Yunnan."
+     }
+    ],
+    "qs": [
+     {
+      "q": "姥姥 觉得 王大爷 的 汤 怎么样 ？",
+      "o": [
+       "非常好喝",
+       "太咸了",
+       "不好喝"
+      ],
+      "a": 2
+     },
+     {
+      "q": "四十 年 前 ， 姥姥 和 周明 为什么 吵架 ？",
+      "o": [
+       "周明想租出去一半茶馆",
+       "姥姥想关掉茶馆",
+       "周明不喜欢喝茶"
+      ],
+      "a": 0
+     },
+     {
+      "q": "晓雨 在 最后 一 封 信 上 看到 了 什么 ？",
+      "o": [
+       "一张照片",
+       "一个地址",
+       "一个电话号码"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  }
+ ]
+}
