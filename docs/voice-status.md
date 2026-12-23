@@ -12,6 +12,9 @@ Written 23 Dec 2026, 17:30 UTC, by the agent doing the recording. Nothing here w
 
 ## What is recorded but not yet packed
 
+Update 18:35 UTC: 5,312 masters exist. Every headword in both speeds and all of unit 1 except 27 clips are recorded; about 16,800 clips remain (units 2 to 16). The three workers were stopped once by the session's two-hour limit on background jobs and restarted detached with the command below. If `pgrep -f "voice.py make"` prints nothing, they have stopped again: restart them the same way. The figures in the next list are from 17:30.
+
+
 - About 2,960 masters exist: every normal headword and about 1,360 of the 1,596 slow headwords.
 - Still to record: about 19,200 clips. Order: the rest of the slow headwords, unit 1 in both speeds, then every line of units 2 to 16 at normal speed, then the same lines slowly.
 - Speed with three workers: about 45 word clips a minute; sentences take about 0.8 s of processor time per second of speech. The whole course is about 19 hours of speech, so roughly 7 more hours.
@@ -32,7 +35,7 @@ The masters and the tools' working files exist only in this session's scratch fo
 S=/tmp/claude-0/s/058812868023/scratchpad
 
 # restart the recorder: three workers, one core each; each restarts itself until it prints ALL DONE
-for k in 0 1 2; do nohup $S/run.sh $k 3 > /dev/null 2>&1 & done
+for k in 0 1 2; do (setsid nohup $S/run.sh $k 3 > /dev/null 2>&1 &); done
 # the same thing by hand, one worker:
 cd /home/user/pomron/tools && nice -n 10 $S/v2/env/bin/python -u voice.py make $S/clips 0/3
 
