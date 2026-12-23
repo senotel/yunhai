@@ -148,3 +148,8 @@ i.off,i.fix{font-style:normal}
 .rest b{font-weight:500;letter-spacing:-.01em}.rest p{margin-top:4px;font-size:var(--t-sm);line-height:1.45;color:var(--ink2)}.rest .lit{margin:8px 0 -6px}
 /* in a blank only the wrong characters take the colour; the rule under it says the answer as a whole was not right */
 .gap.bad{color:var(--ink)}
+/* writing a whole word: which character the pad is on */
+.wn{margin-top:10px;text-align:center;font-size:var(--t-xs);color:var(--muted)}
+/* a stop that went badly: what to do next leads, the count is small print */
+.end .lowl{max-width:22em;margin-inline:auto}.end .lowl small{display:block;margin-top:10px;font-size:var(--t-xs);color:var(--muted)}
+.endf .re1 .ic{width:14px;height:14px;margin-left:6px;opacity:.7}

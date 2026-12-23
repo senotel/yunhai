@@ -418,17 +418,26 @@ const STEPS = {
     const box = choices(el, foot, st.opts, st.n, ok => { const d = ok ? null : contrast(box, st.opts, st.n, i => set[i].s); judge(ok, foot, [{ s: p.s, fix: d?.fix }], { voice: plain(p.s) }); }, i => line(set[i].s, { mark: -1 }), 'long');
   },
   write(st, w, el, foot) {
-    el.innerHTML = `${ask('Write the character')}<div class="wordhead"><p class="pin">${esc(w.p)}</p><h2 lang="zh-CN">${[...w.w].map(c => c === st.c ? `<u>${esc(c)}</u>` : esc(c)).join('')}</h2>${say(w.w)}</div><p class="gl center">${esc(w.g)}</p>
-      <div class="pad"><svg class="grid" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0v100M0 50h100M0 0l100 100M100 0 0 100"/></svg><div id="ink" aria-label="Writing pad for ${esc(st.c)}"></div></div>`;
+    // one new character in a lesson; in the Writing stop the whole word, one character after another on the same pad
+    const cs = st.all ? [...w.w].filter(c => run.ink[c]) : [st.c]; if (!cs.includes(st.c)) cs.unshift(st.c);
+    let at = 0, slips = 0, hw = null;
+    const head = () => { $('.wordhead h2', el).innerHTML = [...w.w].map(c => c === cs[at] ? `<u>${esc(c)}</u>` : esc(c)).join(''); $('#ink', el)?.setAttribute('aria-label', `Writing pad for ${cs[at]}`); const n = $('.wn', el); if (n) n.textContent = `Character ${at + 1} of ${cs.length}`; };
+    el.innerHTML = `${ask(cs.length > 1 ? 'Write the word' : 'Write the character')}<div class="wordhead"><p class="pin">${esc(w.p)}</p><h2 lang="zh-CN"></h2>${say(w.w)}</div><p class="gl center">${esc(w.g)}</p>${cs.length > 1 ? '<p class="wn num" role="status"></p>' : ''}
+      <div class="pad"><svg class="grid" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0v100M0 50h100M0 0l100 100M100 0 0 100"/></svg><div id="ink"></div></div>`;
+    head();
     foot.innerHTML = `<button class="round eye" aria-label="Show me the strokes">${icon('eye')}</button><button class="round again" aria-label="Start again">${icon('redo')}</button><button class="btn soft go">Skip</button>`;
     $('.go', foot).onclick = next;
     import('./hanzi-writer.js').then(({ default: HW }) => {
       const box = $('#ink', el); if (!box) return;
       const dark = getComputedStyle(document.body).color, px = box.clientWidth;
-      const hw = HW.create(box, st.c, { width: px, height: px, padding: px * .06, charDataLoader: (c, ok) => ok(run.ink[c]), showCharacter: false, showOutline: true, strokeColor: dark, outlineColor: 'rgba(136,136,136,.3)', drawingColor: dark, drawingWidth: 22, highlightColor: '#ba163f', showHintAfterMisses: 2 });
-      const quiz = () => hw.quiz({ onComplete: d => { judge(d.totalMistakes < 5, foot, gloss(w), { retry: false }); } });
-      quiz();
-      $('.eye', foot).onclick = () => { hw.cancelQuiz(); hw.animateCharacter({ onComplete: () => setTimeout(() => { if (box.isConnected && !foot.classList.contains('result')) { hw.hideCharacter(); quiz(); } }, 500) }); };
+      const quiz = () => hw.quiz({ onComplete: d => {
+        slips += d.totalMistakes;
+        if (at < cs.length - 1) return setTimeout(() => { if (!box.isConnected || foot.classList.contains('result')) return; at++; head(); make(); }, 650);
+        judge(slips < 5 * cs.length, foot, gloss(w), { retry: false });
+      } });
+      const make = () => { box.innerHTML = ''; hw = HW.create(box, cs[at], { width: px, height: px, padding: px * .06, charDataLoader: (c, ok) => ok(run.ink[c]), showCharacter: false, showOutline: true, strokeColor: dark, outlineColor: 'rgba(136,136,136,.3)', drawingColor: dark, drawingWidth: 22, highlightColor: '#ba163f', showHintAfterMisses: 2 }); quiz(); };
+      make();
+      $('.eye', foot).onclick = () => { const h = hw; h.cancelQuiz(); h.animateCharacter({ onComplete: () => setTimeout(() => { if (box.isConnected && h === hw && !foot.classList.contains('result')) { h.hideCharacter(); quiz(); } }, 500) }); };
       $('.again', foot).onclick = () => { hw.cancelQuiz(); hw.hideCharacter({ duration: 0 }); quiz(); };
     }).catch(next);
     speak(w.w);
@@ -524,12 +533,12 @@ const STEPS = {
     const tell = (ok, made) => { mark(run.tally, st.k, ok, made, 'speak'); if (!ok && !run.missed.includes(st.k)) run.missed.push(st.k); };
     // the model is shown and played only after the try; how long the try took is kept, never shown as a clock
     const reveal = () => { if (shown) return; shown = true; run.sp[st.pass - 1] += Math.min(Date.now() - run.at, 6e4); $('#cl', el).hidden = false; bar(true); };
-    const self = () => {
-      reveal(); speak(text); b?.remove(); out.textContent = 'Did you say it like this?';
+    const self = (why = '') => {
+      reveal(); speak(text); b?.remove(); out.textContent = why + 'Did you say it like this?';
       foot.innerHTML = '<div class="tf"><button class="btn" data-a="">Not yet</button><button class="btn main" data-a="1">I said it</button></div>';
       $('.tf', foot).onclick = e => { const x = e.target.closest('button'); if (!x) return; tell(!!x.dataset.a, false); next(); };
     };
-    foot.innerHTML = `<button class="btn ${mic ? 'soft' : 'main'} go">${mic ? 'I can’t speak now' : 'Show the answer'}</button>`; $('.go', foot).onclick = self;
+    foot.innerHTML = `<button class="btn ${mic ? 'soft' : 'main'} go">${mic ? 'I can’t speak now' : 'Show the answer'}</button>`; $('.go', foot).onclick = () => self();
     if (!mic) return;
     b.onclick = async () => {
       stop(); b.disabled = true; b.classList.add('on'); out.textContent = 'Listening…';
@@ -544,7 +553,7 @@ const STEPS = {
       } catch (e) {
         const blocked = /not-allowed|service/.test(String(e));
         out.textContent = blocked ? 'The microphone isn’t available here.' : 'Nothing was heard. Try again a little louder.';
-        if (blocked) return self();
+        if (blocked) return self('The microphone isn’t available here. ');
       }
       b.disabled = false; b.classList.remove('on');
     };
@@ -581,18 +590,21 @@ export function finish(r) {
   const days = streak(), rest = restNow(), due = rest ? dueCards().length : 0;
   const stat = (v, label, unit = '') => `<div><b class="num"><span data-to="${v}">${v}</span>${unit}</b><span>${label}</span></div>`;
   // the result is the picture: the medal just earned, or the score, or the number of cards, set large
-  const n = r.deck ? D.words.filter(w => w.u === r.u.id).length : 0, big = medal || !r.asked && !r.deck ? '' : `<p class="fig num"><span data-to="${r.deck ? n : score}">${r.deck ? n : score}</span>${r.deck ? '' : '<small>%</small>'}</p>`;
+  // a low score is never set large: the page leads with what to do about it, and the count is small print
+  const low = !r.deck && !medal && r.asked > 0 && score < 60, lost = (r.missed || []).filter(k => D.byKey[k]).length;
+  const n = r.deck ? D.words.filter(w => w.u === r.u.id).length : 0, big = low || medal || !r.asked && !r.deck ? '' : `<p class="fig num"><span data-to="${r.deck ? n : score}">${r.deck ? n : score}</span>${r.deck ? '' : '<small>%</small>'}</p>`;
   const stats = [r.asked && medal ? stat(score, 'Accuracy', '%') : '', taught.length ? stat(taught.length, taught.length === 1 ? 'New word' : 'New words') : '', stat(days, 'Day streak'), '<div><b class="num">+10</b><span>XP</span></div>'].filter(Boolean);
   main.innerHTML = `<div class="play end">${medal ? `<div class="won">${medalOf(r.u, 'xl')}</div>` : `<p class="kick">${esc(nodeTitle(r.u, r.node))} · ${esc(r.u.en)}</p>${big}`}
-    <h1${big || medal ? '' : ' class="solo"'}>${medal ? 'Chapter complete' : r.deck ? `Card${n === 1 ? '' : 's'} reviewed` : score >= 90 ? 'Sharp work' : `${esc(r.node.t)} complete`}</h1>${medal ? `<p class="lead">You earned the ${esc(r.u.en)} medal.</p>` : ''}
+    <h1${big || medal ? '' : ' class="solo"'}>${medal ? 'Chapter complete' : low ? lost ? `${lost} word${lost === 1 ? '' : 's'} to look at again` : 'Worth one more go' : r.deck ? `Card${n === 1 ? '' : 's'} reviewed` : score >= 90 ? 'Sharp work' : `${esc(r.node.t)} complete`}</h1>${medal ? `<p class="lead">You earned the ${esc(r.u.en)} medal.</p>` : low ? `<p class="lead lowl">${lost ? 'They come back in your next stops and in your cards, sooner than the rest.' : 'Going through this stop once more will help it stay.'}<small class="num">${r.right} of ${r.asked} right first time</small></p>` : ''}
     <div class="score">${stats.join('')}</div>${quicker >= 5 ? `<p class="pace num">${icon('bolt')}Second time through: ${quicker}% quicker</p>` : ''}
     ${rest ? `<div class="rest"><i class="sq">${icon('clock')}</i><div><b>A good place to stop for today</b><p>Words settle while you sleep, so four stops a day is plenty. The next one stays open whenever you want it.</p>${due ? `<a class="lit" href="#cards">Review ${due} due card${due === 1 ? '' : 's'} instead${icon('right')}</a>` : ''}</div></div>` : ''}
     ${ks.length ? `<h3>${taught.length ? 'Words you met' : 'Worth another look'}</h3><ul class="recap card">${ks.map(k => D.byKey[k]).filter(Boolean).map(recapRow).join('')}</ul>${taught.length ? '<p class="stopl">They are in your flash cards now.</p>' : ''}` : ''}</div>
-    <footer class="foot endf"><a class="btn main go" href="#learn">Done</a>${nx ? `<a class="btn soft" href="#${nx}" aria-label="${same ? `Next: ${esc(nn.t)}` : 'Start the next chapter'}">Next${icon('right')}</a>` : ''}</footer>`;
+    <footer class="foot endf"><a class="btn main go" href="#learn">Done</a>${low ? `<button class="btn soft re1">Go again${icon('redo')}</button>` : nx ? `<a class="btn soft" href="#${nx}" aria-label="${same ? `Next: ${esc(nn.t)}` : 'Start the next chapter'}">Next${icon('right')}</a>` : ''}</footer>`;
   if (!calm()) $$('[data-to]', main).forEach(el => {
     const to = +el.dataset.to, t0 = performance.now() + 380, tick = t => { const k = Math.min(1, Math.max(0, (t - t0) / 700)); el.textContent = Math.round(to * (1 - (1 - k) ** 3)); if (k < 1 && el.isConnected) requestAnimationFrame(tick); };
     el.textContent = 0; requestAnimationFrame(tick);
   });
+  $('.re1', main)?.addEventListener('click', () => openNode(id));
   run = null; scrollTo(0, 0); chime('done');
 }
 addEventListener('keydown', e => {

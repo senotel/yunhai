@@ -28,13 +28,14 @@ It is a static site with no dependencies at run time. Progress is stored in the 
 
 - `content/` source lessons, one JSON file per theme, with sentences split into words
 - `content/units/` pictures, Teacher Talks and story chapters for each unit
+- `content/photos/` which photograph goes with which sentence, and how it is cropped (`sources.json` has the addresses)
 - `content/chats/` conversations, reading notes and listening questions
 - `voice/` recorded lines, one file per chapter (normal speed first, then the slow readings); `python3 tools/voice.py` explains how to make them again after changing Chinese text
 - `data/`, `art/` compiled output (do not edit)
 - `js/`, `css/`, `index.html` the app
 - `tools/` build scripts; `python3 tools/build.py --review` lists guessed readings of characters with more than one
 
-The build reads four unpacked packages from the folder in `POMRON_PACKS` (default `packs/`): `emo/` [@lobehub/fluent-emoji-3d](https://www.npmjs.com/package/@lobehub/fluent-emoji-3d), `hz/` [hanzi-writer-data](https://www.npmjs.com/package/hanzi-writer-data), `ph/` [@phosphor-icons/core](https://www.npmjs.com/package/@phosphor-icons/core) (each as `npm pack` unpacks it, in `package/`), and `mmh/dictionary.txt` from [Make Me a Hanzi](https://github.com/skishore/makemeahanzi).
+The build reads three unpacked packages from the folder in `POMRON_PACKS` (default `packs/`): `hz/` [hanzi-writer-data](https://www.npmjs.com/package/hanzi-writer-data), `ph/` [@phosphor-icons/core](https://www.npmjs.com/package/@phosphor-icons/core) (each as `npm pack` unpacks it, in `package/`), and `mmh/dictionary.txt` from [Make Me a Hanzi](https://github.com/skishore/makemeahanzi). Photographs are downloaded into `shots/` in the same folder the first time.
 
 ## Accuracy
 

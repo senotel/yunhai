@@ -50,7 +50,7 @@ here = set()
 words, outline, art, strokes, seen = [], [], set(), {}, set()
 PACKS = os.environ.get('POMRON_PACKS', 'packs')   # unpacked npm packages, see README
 # Photographs come from Pexels (free licence). content/photos/theme{n}.json holds each photo's number and focal point, and the picture-practice sentences written for it.
-SHOTS, PHOTOS = f'{PACKS}/shots/', os.environ.get('POMRON_PHOTOS', 'content/photos')
+SHOTS, PHOTOS = f'{PACKS}/shots/', 'content/photos'
 os.makedirs(SHOTS, exist_ok=True)
 urls = json.load(open(PHOTOS + '/sources.json', encoding='utf-8')) if os.path.exists(PHOTOS + '/sources.json') else {}
 @functools.lru_cache(None)

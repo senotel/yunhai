@@ -55,6 +55,7 @@ export function asks(s, unit, byKey) {
 }
 
 /* ---------- telling answers apart ---------- */
+const twins = {};   // word pairs already compared: the same few thousand come up at every stop
 const SMALL = new Set('to a an the of be in on at for and or with by as one sth sb so not is it up out from into that this very also usage sb sth somebody something'.split(' '));
 const bitsOf = {}, bits = g => bitsOf[g] ||= new Set(g.toLowerCase().replace(/\(.*?\)/g, '').split(/[^a-z']+/).filter(x => x.length > 1 && !SMALL.has(x)));
 const shared = (a, b) => { let n = 0; for (const t of bits(a)) if (bits(b).has(t)) n++; return n; };
@@ -63,8 +64,9 @@ export const alike = (a, b) => a === b || shared(a, b) > Math.min(bits(a).size, 
 // Stricter, for choosing a meaning from a list: no wrong choice shares a word with the right one
 export const close = (a, b) => a === b || shared(a, b) > 0;
 // pinyin without tones: two words that differ only in tone aren't offered against each other by ear
-export const flat = p => p.normalize('NFD').replace(/[\u0300-\u036f\s’'·-]/g, '').toLowerCase();
-const sort = w => w.pos.replace(/[（）()]/g, '').split('、')[0];
+const flatOf = {};
+export const flat = p => flatOf[p] ??= p.normalize('NFD').replace(/[\u0300-\u036f\s’'·-]/g, '').toLowerCase();
+const sortOf = {}, sort = w => sortOf[w.pos] ??= w.pos.replace(/[（）()]/g, '').split('、')[0];
 // an answer much longer or shorter than every other choice gives itself away
 export const tells = (a, others) => { const l = others.map(x => x.length); return a.length > Math.max(...l) * 1.5 + 4 || a.length < Math.min(...l) / 1.5 - 4; };
 // The cheapest n of `from`; `fits` can turn one down in view of those already taken
@@ -148,7 +150,7 @@ function plan(node, unit, byKey, ctx) {
   if (cand.length < 40) cand = [...new Set([...cand, ...all, ...(ctx.pool || [])])];
   // Near-twins (a shared character in the same part of speech, or meanings that overlap) are never each other's wrong
   // answer until both have been recalled on two separate days.
-  const twin = (a, b) => a !== b && (alike(a.g, b.g) || (sort(a) === sort(b) && [...a.w].some(c => b.w.includes(c))));
+  const twin = (a, b) => a !== b && ((twins[a.k] ||= {})[b.k] ??= alike(a.g, b.g) || (sort(a) === sort(b) && [...a.w].some(c => b.w.includes(c))));
   const early = (w, v) => !!v && twin(w, v) && !(isKnown(w.k) && isKnown(v.k));
   const safeX = w => w.x.filter(x => !early(w, byWord[x]));
   // Older words to bring back: the ones the schedule says are due. Without a schedule (tests, a first run), recent chapters.
@@ -249,7 +251,8 @@ function plan(node, unit, byKey, ctx) {
   if (node === 'p3') {
     // Writing: every word of the first three groups typed once, from its meaning or into a new sentence; new characters by hand.
     const taken = groups.map(written), q = mix(mine.map((w, i) => (i % 2 && altOk(w) ? null : spell(w)) || (altOk(w) ? type(w, alt(w)) : type(w))));
-    const hand = mine.filter(w => !taken.includes(w)).map(w => write(w)).filter(Boolean).slice(0, 3);
+    // in the Writing stop a word is written whole, character after character
+    const hand = mine.filter(w => !taken.includes(w)).map(w => write(w)).filter(Boolean).slice(0, 3).map(x => ({ ...x, all: 1 }));
     return weave(weave(q, hand), due('spell', 'type'));
   }
   if (node === 'p4') {
