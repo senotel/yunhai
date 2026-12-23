@@ -1,0 +1,351 @@
+{
+ "cover": "t2u1",
+ "t2u1": {
+  "lead": {
+   "p": 6568249,
+   "f": "50 30"
+  },
+  "story": {
+   "p": 16209063,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 19756668,
+     "f": "55 55",
+     "s": "小 猫 躺 在 窗台 上 睡觉 。",
+     "e": "The cat is lying asleep on the windowsill.",
+     "hint": "A cat asleep on the windowsill"
+    },
+    {
+     "p": 18995247,
+     "f": "50 50",
+     "s": "阳台 上 挂 着 刚 洗 的 衣服 。",
+     "e": "Freshly washed clothes are hanging on the balcony.",
+     "hint": "Clean washing hanging on the balcony"
+    },
+    {
+     "p": 19852365,
+     "f": "50 65",
+     "s": "长 长 的 台阶 一直 通 到 上面 。",
+     "e": "The long flight of steps leads all the way up.",
+     "hint": "A long flight of steps leading up"
+    }
+   ],
+   [
+    {
+     "p": 20016853,
+     "f": "50 50",
+     "s": "这 条 路 很 窄 ， 两 边 都 是 高 墙 。",
+     "e": "This lane is very narrow, with high walls on both sides.",
+     "hint": "A narrow lane between two high walls"
+    },
+    {
+     "p": 14547139,
+     "f": "70 60",
+     "s": "卧室 里 有 一 张 大 床 ， 灯 开 着 。",
+     "e": "There is a big bed in the bedroom, and the light is on.",
+     "hint": "A bedroom with a big bed, light on"
+    },
+    {
+     "p": 19814650,
+     "f": "30 60",
+     "s": "书房 里 有 书架 、 桌子 和 电脑 。",
+     "e": "The study has a bookshelf, a desk and a computer.",
+     "hint": "A study with bookshelf, desk and computer"
+    }
+   ]
+  ]
+ },
+ "t2u2": {
+  "lead": {
+   "p": 4246055,
+   "f": "45 50"
+  },
+  "story": {
+   "p": 15073738,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 4247734,
+     "f": "60 60",
+     "s": "他 正在 拆 一 个 大 箱子 。",
+     "e": "He is opening a big box.",
+     "hint": "He is opening up a big box"
+    },
+    {
+     "p": 7937987,
+     "f": "45 60",
+     "s": "地 上 有 一 双 很 暖和 的 拖鞋 。",
+     "e": "There is a pair of very warm slippers on the floor.",
+     "hint": "A pair of warm slippers on the floor"
+    },
+    {
+     "p": 16816326,
+     "f": "50 50",
+     "s": "窗户 里 的 书架 上 放 满 了 书 。",
+     "e": "The bookshelves inside the window are full of books.",
+     "hint": "Through the window: bookshelves full of books"
+    }
+   ],
+   [
+    {
+     "p": 6943418,
+     "f": "50 50",
+     "s": "半夜 四 点 多 了 ， 闹钟 旁边 的 灯 还 亮 着 。",
+     "e": "It's past four in the middle of the night, and the lamp by the alarm clock is still on.",
+     "hint": "Past 4 a.m.; lamp by the clock still on"
+    },
+    {
+     "p": 5838309,
+     "f": "50 75",
+     "s": "床 上 的 白色 被子 还 没有 整理 。",
+     "e": "The white duvet on the bed hasn't been straightened yet.",
+     "hint": "The white duvet on the bed is still unmade"
+    },
+    {
+     "p": 7063775,
+     "f": "45 45",
+     "s": "他 在 绿色 的 台灯 下 熬夜 看 书 。",
+     "e": "He is staying up late reading under a green desk lamp.",
+     "hint": "Up late reading under a green desk lamp"
+    }
+   ]
+  ]
+ },
+ "t2u3": {
+  "lead": {
+   "p": 4491842,
+   "f": "55 45"
+  },
+  "story": {
+   "p": 19028952,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 9956493,
+     "f": "70 60",
+     "s": "这 座 塔 是 斜 的 ， 好像 快要 倒 了 。",
+     "e": "This tower is leaning, as if it were about to fall over.",
+     "hint": "A leaning tower that looks ready to fall"
+    },
+    {
+     "p": 15084270,
+     "f": "50 50",
+     "s": "红色 的 墙 上 贴 着 一 张 纸 。",
+     "e": "A piece of paper is stuck on the red wall.",
+     "hint": "A piece of paper stuck on a red wall"
+    },
+    {
+     "p": 19679304,
+     "f": "60 55",
+     "s": "黄色 的 尺子 上 有 很 多 数字 。",
+     "e": "There are lots of numbers on the yellow tape measure.",
+     "hint": "A yellow tape measure covered in numbers"
+    }
+   ],
+   [
+    {
+     "p": 9906081,
+     "f": "50 50",
+     "s": "这 条 山 路 很 弯 ， 开车 要 小心 。",
+     "e": "This mountain road is very winding; drive carefully.",
+     "hint": "A very winding mountain road; drive carefully"
+    },
+    {
+     "p": 8486929,
+     "f": "50 45",
+     "s": "工人 用力 地 在 墙 上 打 洞 。",
+     "e": "The workman is drilling hard into the wall.",
+     "hint": "A workman drilling hard into the wall"
+    },
+    {
+     "p": 11972116,
+     "f": "50 50",
+     "s": "他 坐 在 店 里 维修 自行车 。",
+     "e": "He is sitting in the shop repairing a bicycle.",
+     "hint": "Sitting in his shop repairing a bicycle"
+    }
+   ]
+  ]
+ },
+ "t2u4": {
+  "lead": {
+   "p": 13970349,
+   "f": "45 50"
+  },
+  "story": {
+   "p": 19687387,
+   "f": "50 60"
+  },
+  "pics": [
+   [
+    {
+     "p": 9858654,
+     "f": "50 50",
+     "s": "锅 上 盖 着 盖子 ， 下面 的 火 很 大 。",
+     "e": "The pot has its lid on, and the flame underneath is high.",
+     "hint": "A lidded pot over a strong flame"
+    },
+    {
+     "p": 4195332,
+     "f": "50 55",
+     "s": "手机 旁边 放 着 一 根 充电 线 。",
+     "e": "A charging cable is lying next to the phone.",
+     "hint": "A charging cable lying beside the phone"
+    },
+    {
+     "p": 17516407,
+     "f": "50 55",
+     "s": "咖啡 豆 从 杯子 里 洒 了 出来 。",
+     "e": "The coffee beans have spilled out of the cup.",
+     "hint": "Coffee beans spilled out of the cup"
+    }
+   ],
+   [
+    {
+     "p": 12096027,
+     "f": "50 50",
+     "s": "窗户 上 的 玻璃 都 碎 了 。",
+     "e": "All the glass in the windows is broken.",
+     "hint": "Every pane of glass in the windows is broken"
+    },
+    {
+     "p": 12419265,
+     "f": "50 50",
+     "s": "黑色 的 壶 里 ， 开水 已经 烧 好 了 。",
+     "e": "In the black kettle, the water has already boiled.",
+     "hint": "The water in the black kettle has boiled"
+    },
+    {
+     "p": 20214508,
+     "f": "45 45",
+     "s": "锅 里 的 绿色 粽子 正在 加热 。",
+     "e": "The green rice dumplings in the pot are being heated.",
+     "hint": "Green rice dumplings heating in the pot"
+    }
+   ]
+  ]
+ },
+ "t2u5": {
+  "lead": {
+   "p": 18010461,
+   "f": "45 50"
+  },
+  "story": {
+   "p": 16566150,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 18728888,
+     "f": "50 45",
+     "s": "她 拿 着 红色 的 水壶 给 花 浇 水 。",
+     "e": "She is watering the plants with a red watering can.",
+     "hint": "Watering the plants with a red can"
+    },
+    {
+     "p": 18430699,
+     "f": "55 40",
+     "s": "小 猫 躲 在 木 箱子 里 往 外 看 。",
+     "e": "The kitten is hiding in a wooden box, peeping out.",
+     "hint": "A kitten hiding in a wooden box, peeping out"
+    },
+    {
+     "p": 20278264,
+     "f": "70 45",
+     "s": "小 女孩 在 树 下 摘 橙子 。",
+     "e": "The little girl is picking oranges under the tree.",
+     "hint": "A little girl picking oranges from the tree"
+    }
+   ],
+   [
+    {
+     "p": 15266819,
+     "f": "45 40",
+     "s": "一 只 手 轻轻 地 摸 着 猫 的 头 。",
+     "e": "A hand is gently stroking the cat's head.",
+     "hint": "A hand gently stroking the cat's head"
+    },
+    {
+     "p": 18070274,
+     "f": "50 50",
+     "s": "她 把 一 朵 红 花 插 进 玻璃 瓶 里 。",
+     "e": "She is putting a red flower into a glass vase.",
+     "hint": "Putting a red flower into a glass vase"
+    },
+    {
+     "p": 5692655,
+     "f": "50 55",
+     "s": "孩子 正在 玩 木头 做 的 玩具 。",
+     "e": "The child is playing with wooden toys.",
+     "hint": "A child playing with toys made of wood"
+    }
+   ]
+  ]
+ },
+ "t2u6": {
+  "lead": {
+   "p": 18655526,
+   "f": "50 50"
+  },
+  "story": {
+   "p": 19285884,
+   "f": "50 55"
+  },
+  "pics": [
+   [
+    {
+     "p": 12987707,
+     "f": "50 50",
+     "s": "这里 摆 满 了 各 种 颜色 的 扇子 。",
+     "e": "The place is covered with fans of every colour.",
+     "hint": "Fans of every colour laid out everywhere"
+    },
+    {
+     "p": 4230629,
+     "f": "55 65",
+     "s": "白色 的 桌子 上 放 着 橙子 和 别的 水果 。",
+     "e": "There are oranges and other fruit on the white table.",
+     "hint": "Oranges and other fruit on a white table"
+    },
+    {
+     "p": 18555593,
+     "f": "55 55",
+     "s": "蓝色 的 木 门 上 了 锁 ， 进 不 去 。",
+     "e": "The blue wooden door is locked; there's no getting in.",
+     "hint": "A locked blue wooden door; no way in"
+    }
+   ],
+   [
+    {
+     "p": 15932325,
+     "f": "50 50",
+     "s": "叉子 和 刀 中间 的 盘子 里 有 四 个 橙子 。",
+     "e": "On the plate between the fork and knife are four oranges.",
+     "hint": "Four oranges on a plate between fork and knife"
+    },
+    {
+     "p": 20115176,
+     "f": "50 50",
+     "s": "傍晚 ， 河 边 的 老 房子 很 安静 。",
+     "e": "At dusk, the old houses by the river are very quiet.",
+     "hint": "Quiet old houses by the river at dusk"
+    },
+    {
+     "p": 13015492,
+     "f": "50 35",
+     "s": "这 个 人 把 脸 藏 在 红色 的 扇子 后面 。",
+     "e": "This person is hiding their face behind a red fan.",
+     "hint": "A face hidden behind a red fan"
+    }
+   ]
+  ]
+ }
+}

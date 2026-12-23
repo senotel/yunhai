@@ -1,0 +1,351 @@
+{
+ "cover": "t12u1",
+ "t12u1": {
+  "lead": {
+   "p": 9009578,
+   "f": "55 50"
+  },
+  "story": {
+   "p": 7364075,
+   "f": "50 30"
+  },
+  "pics": [
+   [
+    {
+     "p": 5650907,
+     "f": "55 50",
+     "s": "他 戴 着 耳机 ， 一 个 人 打 鼓 。",
+     "e": "Headphones on, he is playing the drums on his own.",
+     "hint": "Playing the drums alone, headphones on"
+    },
+    {
+     "p": 19946695,
+     "f": "45 45",
+     "s": "他 用 毛笔 创作 新年 的 对联 。",
+     "e": "He is writing New Year couplets with a brush.",
+     "hint": "Creating New Year couplets with a brush"
+    },
+    {
+     "p": 1486577,
+     "f": "50 55",
+     "s": "故宫 前面 有 众多 游客 。",
+     "e": "There are great numbers of tourists in front of the Forbidden City.",
+     "hint": "Crowds of tourists at the Forbidden City"
+    }
+   ],
+   [
+    {
+     "p": 18841745,
+     "f": "50 40",
+     "s": "雪山 的 风景 十分 优美 。",
+     "e": "The scenery of the snowy mountain is truly beautiful.",
+     "hint": "Beautiful scenery of a snowy mountain"
+    },
+    {
+     "p": 20256380,
+     "f": "50 50",
+     "s": "这 座 楼 是 中国 传统 风格 的 。",
+     "e": "This tower is in the traditional Chinese style.",
+     "hint": "A tower in traditional Chinese style"
+    },
+    {
+     "p": 3934058,
+     "f": "50 45",
+     "s": "她 闭 着 眼睛 欣赏 耳机 里 的 歌曲 。",
+     "e": "Eyes closed, she is enjoying the song in her headphones.",
+     "hint": "Eyes closed, enjoying a song on headphones"
+    }
+   ]
+  ]
+ },
+ "t12u2": {
+  "lead": {
+   "p": 17576155,
+   "f": "50 50"
+  },
+  "story": {
+   "p": 8715892,
+   "f": "70 40"
+  },
+  "pics": [
+   [
+    {
+     "p": 5418892,
+     "f": "55 50",
+     "s": "架子 上 挂 着 很 多 服装 。",
+     "e": "Lots of clothes are hanging on the rail.",
+     "hint": "Lots of clothes hanging on a rail"
+    },
+    {
+     "p": 17510248,
+     "f": "50 40",
+     "s": "她 打扮 得 像 古代 的 人 。",
+     "e": "She is dressed up like someone from ancient times.",
+     "hint": "Dressed up like a woman from ancient times"
+    },
+    {
+     "p": 8952013,
+     "f": "50 50",
+     "s": "桌 上 放 着 一 套 茶具 。",
+     "e": "A tea set is laid out on the table.",
+     "hint": "A full tea set on the table"
+    }
+   ],
+   [
+    {
+     "p": 1722405,
+     "f": "45 60",
+     "s": "盒子 里 放 着 彩色 的 笔 。",
+     "e": "There are coloured crayons in the box.",
+     "hint": "A box of coloured crayons"
+    },
+    {
+     "p": 3779198,
+     "f": "45 55",
+     "s": "很 少 的 人 在 看 这 个 展览 。",
+     "e": "Hardly anyone is looking round this exhibition.",
+     "hint": "Very few visitors at this exhibition"
+    },
+    {
+     "p": 8501612,
+     "f": "50 50",
+     "s": "孩子 正在 给 图画 上 颜色 。",
+     "e": "The child is colouring in a picture.",
+     "hint": "A child colouring in a drawing"
+    }
+   ]
+  ]
+ },
+ "t12u3": {
+  "lead": {
+   "p": 19224454,
+   "f": "50 50"
+  },
+  "story": {
+   "p": 7360000,
+   "f": "40 55"
+  },
+  "pics": [
+   [
+    {
+     "p": 4357419,
+     "f": "50 45",
+     "s": "他们 在 街 上 拍摄 电影 。",
+     "e": "They are shooting a film in the street.",
+     "hint": "A crew filming in the street"
+    },
+    {
+     "p": 14715676,
+     "f": "45 50",
+     "s": "她 用 手 翻 开 了 书 的 下 一 页 。",
+     "e": "She turns to the next page of the book with her hand.",
+     "hint": "Her hand turning to the next page"
+    },
+    {
+     "p": 3951881,
+     "f": "50 55",
+     "s": "两 只 手 紧紧 地 握 在 一起 。",
+     "e": "Two hands are clasped firmly together.",
+     "hint": "Two hands gripping each other firmly"
+    }
+   ],
+   [
+    {
+     "p": 19255395,
+     "f": "50 50",
+     "s": "一 家 五 口 在 白 楼 前面 合影 。",
+     "e": "A family of five pose for a photo in front of a white building.",
+     "hint": "Family of five posing for a group photo"
+    },
+    {
+     "p": 19981726,
+     "f": "55 45",
+     "s": "他 举 着 相机 在 街 上 摄影 。",
+     "e": "He holds up his camera to take photographs in the street.",
+     "hint": "Camera held up, photographing in the street"
+    },
+    {
+     "p": 8471846,
+     "f": "50 45",
+     "s": "男孩 仔细 地 观察 桌 上 的 东西 。",
+     "e": "The boy is carefully observing the thing on the table.",
+     "hint": "A boy carefully observing something on the table"
+    }
+   ]
+  ]
+ },
+ "t12u4": {
+  "lead": {
+   "p": 10868847,
+   "f": "50 50"
+  },
+  "story": {
+   "p": 18745047,
+   "f": "45 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 19046666,
+     "f": "45 50",
+     "s": "小 猫 张 着 嘴 ， 伸 了 个 懒腰 。",
+     "e": "The kitten has its mouth wide open and is having a good stretch.",
+     "hint": "A kitten yawning and stretching"
+    },
+    {
+     "p": 4473406,
+     "f": "60 40",
+     "s": "她 笑 着 向 送 外卖 的 人 挥 手 。",
+     "e": "Smiling, she waves to the delivery man.",
+     "hint": "Smiling and waving to the delivery man"
+    },
+    {
+     "p": 7593016,
+     "f": "45 50",
+     "s": "这 个 姿势 看 起来 一点儿 也 不 舒服 。",
+     "e": "This position doesn't look comfortable at all.",
+     "hint": "A pose that looks far from comfortable"
+    }
+   ],
+   [
+    {
+     "p": 8728634,
+     "f": "50 50",
+     "s": "他 正在 挑战 一 面 很 高 的 石头 墙 。",
+     "e": "He is taking on a very high wall of rock.",
+     "hint": "Taking on the challenge of a high rock wall"
+    },
+    {
+     "p": 15874977,
+     "f": "50 50",
+     "s": "男孩 在 学校 的 操场 上 训练 踢 球 。",
+     "e": "The boy is at football training on the school playground.",
+     "hint": "A boy at football training on the playground"
+    },
+    {
+     "p": 7081182,
+     "f": "50 50",
+     "s": "电影院 里 的 人 在 等 影片 开始 。",
+     "e": "The people in the cinema are waiting for the film to start.",
+     "hint": "A cinema audience waiting for the film"
+    }
+   ]
+  ]
+ },
+ "t12u5": {
+  "lead": {
+   "p": 19166804,
+   "f": "50 50"
+  },
+  "story": {
+   "p": 10067636,
+   "f": "35 55"
+  },
+  "pics": [
+   [
+    {
+     "p": 10516323,
+     "f": "50 35",
+     "s": "他 在 学校 的 运动会 上 跳高 。",
+     "e": "He is doing the high jump at the school sports day.",
+     "hint": "Doing the high jump at school sports day"
+    },
+    {
+     "p": 13041306,
+     "f": "45 55",
+     "s": "跳远 以后 ， 她 还 坐 在 沙子 里 。",
+     "e": "After her long jump, she is still sitting in the sand.",
+     "hint": "Still sitting in the sand after her long jump"
+    },
+    {
+     "p": 618612,
+     "f": "50 50",
+     "s": "选手 们 在 跑道 上 向 前 冲 。",
+     "e": "The runners are charging forward on the track.",
+     "hint": "Runners charging forward on the track"
+    }
+   ],
+   [
+    {
+     "p": 18780932,
+     "f": "50 40",
+     "s": "他 跳 起来 守 住 了 球门 。",
+     "e": "He leaps up and keeps the goal safe.",
+     "hint": "Leaping up to defend the goal"
+    },
+    {
+     "p": 6345349,
+     "f": "50 55",
+     "s": "他 双手 拿 着 冠军 的 奖杯 。",
+     "e": "He holds the champion's trophy in both hands.",
+     "hint": "The champion's trophy held in both hands"
+    },
+    {
+     "p": 17092294,
+     "f": "50 50",
+     "s": "两 个 人 在 草地 上 争 一 个 足球 。",
+     "e": "Two players are fighting for one football on the grass.",
+     "hint": "Two players fighting for the ball on grass"
+    }
+   ]
+  ]
+ },
+ "t12u6": {
+  "lead": {
+   "p": 11413568,
+   "f": "45 45"
+  },
+  "story": {
+   "p": 10063270,
+   "f": "50 55"
+  },
+  "pics": [
+   [
+    {
+     "p": 10577316,
+     "f": "70 45",
+     "s": "她 化 好 了 妆 ， 准备 上 台 唱 戏 。",
+     "e": "Her make-up is done and she is ready to go on and sing opera.",
+     "hint": "Made up and ready to sing opera"
+    },
+    {
+     "p": 7991404,
+     "f": "50 50",
+     "s": "剧场 里 的 红色 座位 都 空 着 。",
+     "e": "The red seats in the theatre are all empty.",
+     "hint": "Every red seat in the theatre is empty"
+    },
+    {
+     "p": 1494666,
+     "f": "45 50",
+     "s": "蓝色 的 灯光 照 着 黑黑 的 大厅 。",
+     "e": "Blue lights sweep across the dark hall.",
+     "hint": "Blue lighting beams across a dark hall"
+    }
+   ],
+   [
+    {
+     "p": 16126272,
+     "f": "50 45",
+     "s": "她们 穿 着 紫色 的 裙子 表演 舞蹈 。",
+     "e": "They are performing a dance in purple dresses.",
+     "hint": "Dancers performing in purple dresses"
+    },
+    {
+     "p": 17637290,
+     "f": "55 50",
+     "s": "坐 着 的 观众 一起 鼓掌 。",
+     "e": "The seated audience are all clapping.",
+     "hint": "A seated audience clapping together"
+    },
+    {
+     "p": 20173242,
+     "f": "55 40",
+     "s": "他 站 在 前面 给 大家 演讲 。",
+     "e": "He is standing at the front giving everyone a speech.",
+     "hint": "Standing at the front giving a speech"
+    }
+   ]
+  ]
+ }
+}

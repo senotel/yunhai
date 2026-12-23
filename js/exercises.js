@@ -6,23 +6,53 @@ export const shuffle = (a, rnd = Math.random) => {
 };
 export const isPunct = t => /^[^\p{L}\p{N}]+$/u.test(t);
 
-// Each unit is a stretch of road: lesson, practice, lesson, practice, then everything mixed, twice over.
+// A chapter is seventeen stops, and every stop has one job of its own (docs/retention-research.md, section 5).
+// n is the key progress is saved under and has not changed since the first version, so finished stops stay finished.
+// t: the name the learner reads; job: what the stop is for, shown on its bubble; ic: its icon; review: may repeat earlier exercises.
+const NEW = { type: 'lesson', t: 'New words', job: 'Meet the words: shape, sound and meaning', ic: 'lesson' };
 export const NODES = [
-  { n: 'l1', type: 'lesson', t: 'Lesson', of: '1/4' }, { n: 'p1', type: 'practice', t: 'Practice', of: '1/4' },
-  { n: 'l2', type: 'lesson', t: 'Lesson', of: '2/4' }, { n: 'p2', type: 'practice', t: 'Practice', of: '2/4' },
-  { n: 'r1', type: 'review', t: 'Comprehensive practice', of: '1/2' }, { n: 't1', type: 'talk', t: 'Teacher Talk', of: '1/2' },
-  { n: 'l3', type: 'lesson', t: 'Lesson', of: '3/4' }, { n: 'p3', type: 'practice', t: 'Practice', of: '3/4' },
-  { n: 'l4', type: 'lesson', t: 'Lesson', of: '4/4' }, { n: 'p4', type: 'practice', t: 'Practice', of: '4/4' },
-  { n: 'r2', type: 'review', t: 'Comprehensive practice', of: '2/2' }, { n: 't2', type: 'talk', t: 'Teacher Talk', of: '2/2' },
-  { n: 'x1', type: 'pictures', t: 'Picture practice' }, { n: 'd', type: 'dialogue', t: 'Dialogue' },
-  { n: 'k', type: 'speaking', t: 'Speaking' }, { n: 's', type: 'story', t: 'Story' }, { n: 'v', type: 'cards', t: 'Flash cards' }
+  { n: 'l1', ...NEW },
+  { n: 'p1', type: 'listening', t: 'Listening', job: 'Know the new words by ear alone', ic: 'headphones' },
+  { n: 'l2', ...NEW },
+  { n: 'p2', type: 'building', t: 'Sentences', job: 'Build whole sentences with the words', ic: 'practice' },
+  { n: 'r1', type: 'review', t: 'Pit stop', job: 'Mixed review of the first half', ic: 'review', review: true },
+  { n: 't1', type: 'talk', t: 'Teacher talk', job: 'Tell apart words that get confused', ic: 'talk' },
+  { n: 'l3', ...NEW },
+  { n: 'p3', type: 'writing', t: 'Writing', job: 'Type and handwrite the characters', ic: 'pencil' },
+  { n: 'l4', ...NEW },
+  { n: 'p4', type: 'replies', t: 'Replies', job: 'Choose and build what to say back', ic: 'tip' },
+  { n: 'r2', type: 'review', t: 'Pit stop', job: 'Mixed review of the second half', ic: 'review', review: true },
+  { n: 't2', type: 'talk', t: 'Teacher talk', job: 'What goes with what, and when to say it', ic: 'talk' },
+  { n: 'x1', type: 'pictures', t: 'Pictures', job: 'Say what you see, with no English', ic: 'pictures' },
+  { n: 'd', type: 'dialogue', t: 'Dialogue', job: 'Follow two people talking', ic: 'dialogue' },
+  { n: 'k', type: 'speaking', t: 'Speaking', job: 'Say it from memory, then once more', ic: 'speaking' },
+  { n: 's', type: 'story', t: 'Story', job: 'Read a story on your own', ic: 'story' },
+  { n: 'v', type: 'cards', t: 'Recall check', job: 'Hand the chapter to your long-term memory', ic: 'cards', review: true }
 ];
 // A side branch from the third unit on: how characters are built. The road doesn't wait for it.
-export const CHARS = { n: 'c', type: 'characters', t: 'Chinese characters' };
+export const CHARS = { n: 'c', type: 'characters', t: 'Characters', job: 'See how the characters are built', ic: 'characters' };
 // steps that can't be done with the sound off
 export const EAR = new Set(['listen', 'hear']);
-// how hard a step is: 1 choose, 2 build, 3 type or write. A stop climbs from 1 to 3.
-export const TIER = { pairs: 1, meaning: 1, listen: 1, cloze: 1, hear: 1, reply: 1, say: 1, note: 1, caption: 1, order: 2, chat: 2, type: 3, spell: 3, write: 3 };
+// how hard a step is: 1 choose, 2 build, 3 type, write or say. Only 2 and 3 show the word was produced, not picked.
+export const TIER = { pairs: 1, meaning: 1, listen: 1, cloze: 1, hear: 1, reply: 1, say: 1, note: 1, caption: 1, order: 2, chat: 2, type: 3, spell: 3, write: 3, speak: 3 };
+// Steps that only show something: nothing is asked. guess asks, but before the word is taught, so it never counts.
+export const SHOWN = new Set(['lead', 'word', 'grammar', 'talk', 'dialogue', 'story', 'char', 'guess']);
+const text = s => s.t.join('');
+// steps that are about one word (the others are about a chat, a picture or a text, and only carry the word they exercise)
+export const WORDY = new Set(['meaning', 'listen', 'cloze', 'type', 'spell', 'write', 'order']);
+// What a step asks, as "form:item" (several for matching pairs). No such pair may come twice in a chapter outside its review stops.
+export function asks(s, unit, byKey) {
+  const w = byKey[s.k], t = s.type;
+  if (SHOWN.has(t) || s.due) return [];
+  if (t === 'pairs') return s.ks.map(k => (s.see ? 'match-read:' : 'match-ear:') + k);
+  if (t === 'cloze' || t === 'type' || t === 'speak') return [t + ':' + text(s.s || w.s)];
+  if (t === 'order') return ['order:' + text(s.s)];
+  if (t === 'chat') return ['order:' + text(unit.chats[s.n].b)];
+  if (t === 'write') return ['write:' + s.c];
+  if (t === 'caption') return [`caption:${s.set}.${s.n}`];
+  if (t === 'question') return [`question:${s.from}.${s.d ?? ''}.${s.n}`];
+  return [t + ':' + (['meaning', 'listen', 'spell'].includes(t) ? s.k : s.n)];
+}
 
 /* ---------- telling answers apart ---------- */
 const SMALL = new Set('to a an the of be in on at for and or with by as one sth sb so not is it up out from into that this very also usage sb sth somebody something'.split(' '));
@@ -54,9 +84,9 @@ const memo = new WeakMap();
 function course(byKey) {
   let c = memo.get(byKey);
   if (!c) {
-    const words = Object.values(byKey), at = {}, byWord = {}, seen = {}, twins = new Set(), said = {};
-    words.forEach((w, i) => { (at[w.u] ||= [i, i])[1] = i + 1; byWord[w.w] ||= w; (said[w.w] ||= new Set()).add(flat(w.p)); if (seen[w.g]) twins.add(w.g); seen[w.g] = 1; });
-    memo.set(byKey, c = { words, at, byWord, twins, said });
+    const words = Object.values(byKey), at = {}, byWord = {}, seen = {}, twins = new Set(), said = {}, born = {}, idx = {};
+    words.forEach((w, i) => { idx[w.k] = i; for (const c of w.w) born[c] ??= i; (at[w.u] ||= [i, i])[1] = i + 1; byWord[w.w] ||= w; (said[w.w] ||= new Set()).add(flat(w.p)); if (seen[w.g]) twins.add(w.g); seen[w.g] = 1; });
+    memo.set(byKey, c = { words, at, byWord, twins, said, born, idx });
   }
   return c;
 }
@@ -82,112 +112,187 @@ export function again(st, rnd = Math.random) {
   return s;
 }
 
-// ctx: { pool: theme words, audio, strokes: Set of characters with stroke data, rnd }
+// Spread the items of b evenly through a, keeping both in order
+const weave = (a, b) => { const out = [...a], gap = (a.length + 1) / (b.length + 1); b.forEach((x, i) => out.splice(Math.round(gap * (i + 1)) + i, 0, x)); return out; };
+
+// settle() may find no place for a step when one kind dominates: then the order as given stands
+const arrange = (q, prev) => { const out = settle(q, prev), all = q.filter(Boolean); return out.length === all.length ? out : all; };
+
+// ctx: { pool: theme words, audio, strokes: Set of characters with stroke data, rnd,
+//        more: { key: a second sentence for the word }, due: keys of older words the memory schedule wants back,
+//        known: key => the word has been recalled on two separate days }
 export function stepsFor(node, unit, byKey, ctx = {}) {
+  // the same word never comes twice running, unless it has just been shown or is being said again
+  const q = plan(node, unit, byKey, ctx), twice = (a, b) => a && b && a.k != null && a.k === b.k && WORDY.has(a.type) && WORDY.has(b.type);
+  const lo = q.findLastIndex(s => s.type === 'word') + 2;   // a lesson's run of meeting words stays as it is
+  const bad = i => twice(q[i - 1], q[i]) || twice(q[i], q[i + 1]), end = q.length - 1, last = q[end]?.type;
+  for (let i = Math.max(1, lo); i <= end; i++) if (twice(q[i - 1], q[i])) {
+    // trade places with a step that is asked (not shown), where both then sit well
+    for (let j = lo; j <= end; j++) {
+      if (j === i || SHOWN.has(q[j].type) || SHOWN.has(q[j - 1]?.type)) continue;
+      [q[i], q[j]] = [q[j], q[i]];
+      if (!bad(i) && !bad(j) && q[end].type === last) break;
+      [q[i], q[j]] = [q[j], q[i]];
+    }
+  }
+  return q;
+}
+function plan(node, unit, byKey, ctx) {
   const rnd = ctx.rnd || Math.random, ear = ctx.audio !== false, ink = ctx.strokes || new Set(), mix = a => shuffle(a, rnd);
-  const { words, at, byWord, twins, said } = course(byKey), get = ks => ks.map(k => byKey[k]), kind = node[0], n = +node.slice(1) || 0;
-  const les = unit.lessons, all = get(les.flatMap(l => l.words));
-  // what has been taught when this stop opens, what this stop is about, and what came before the unit
-  const upto = kind === 'l' || kind === 'p' ? n : kind === 'r' || kind === 't' ? n * 2 : 4, mine = get(les.slice(0, upto).flatMap(l => l.words)), known = new Set(mine.map(w => w.k));
-  const focus = mix(kind === 'l' || kind === 'p' ? get(les[n - 1].words) : kind === 'r' ? get(les.slice(n * 2 - 2, n * 2).flatMap(l => l.words)) : all);
-  const before = words.slice(0, at[unit.id]?.[0] ?? 0), old = mine.filter(w => !focus.includes(w));
+  const { words, at, byWord, twins, said, born, idx } = course(byKey), get = ks => ks.map(k => byKey[k]), kind = node[0], n = +node.slice(1) || 0;
+  const les = unit.lessons, groups = les.map(l => get(l.words)), all = groups.flat(), alt = w => ctx.more?.[w.k], isKnown = ctx.known || (() => false);
+  // what has been taught when this stop opens, and what came before the chapter
+  const upto = kind === 'l' || kind === 'p' ? n : kind === 'r' || kind === 't' ? n * 2 : 4, mine = groups.slice(0, upto).flat(), known = new Set(mine.map(w => w.k));
+  const before = words.slice(0, at[unit.id]?.[0] ?? 0);
   let cand = [...mine, ...before.slice(-200)], unseen = [];   // unseen: this lesson's words that haven't been shown yet
   if (cand.length < 40) cand = [...new Set([...cand, ...all, ...(ctx.pool || [])])];
-  // words to meet again: earlier lessons of this unit, the last unit, and further back, in turn
-  const lanes = [mix(old), mix(before.slice(-18)), mix(before.slice(-120, -18))], back = [];
-  for (let i = 0; i < 8; i++) for (const l of lanes) if (l[i]) back.push(l[i]);
-  for (const w of mix(old)) if (back.length < 8 && !back.includes(w)) back.push(w);
-  // the word of this stop that has had the least work so far, and not yet in this form
-  const uses = {}, did = new Set();
-  const pick = form => {
-    const w = [...focus].sort((a, b) => did.has(form + a.k) - did.has(form + b.k) || (uses[a.k] || 0) - (uses[b.k] || 0))[0];
-    did.add(form + w.k); uses[w.k] = (uses[w.k] || 0) + 1; return w;
-  };
+  // Near-twins (a shared character in the same part of speech, or meanings that overlap) are never each other's wrong
+  // answer until both have been recalled on two separate days.
+  const twin = (a, b) => a !== b && (alike(a.g, b.g) || (sort(a) === sort(b) && [...a.w].some(c => b.w.includes(c))));
+  const early = (w, v) => !!v && twin(w, v) && !(isKnown(w.k) && isKnown(v.k));
+  const safeX = w => w.x.filter(x => !early(w, byWord[x]));
+  // Older words to bring back: the ones the schedule says are due. Without a schedule (tests, a first run), recent chapters.
+  const dues = ctx.due ? ctx.due.map(k => byKey[k]).filter(w => w && w.u !== unit.id) : weave(mix(before.slice(-18)), mix(before.slice(-120, -18)).slice(0, 4));
 
   /* ----- one step of each kind ----- */
-  const glosses = (w, tight) => take(cand.filter(v => v.w !== w.w && !close(v.g, w.g) && !unseen.includes(v)), 3,
+  const glosses = (w, tight) => take(cand.filter(v => v.w !== w.w && !close(v.g, w.g) && !unseen.includes(v) && !early(w, v)), 3,
     v => (sort(v) === sort(w) ? 0 : tight ? 1 : 3) + Math.abs(v.g.length - w.g.length) / (w.g.length + 8) * (tight ? 14 : 4) + (v.u === w.u ? 0 : .8) + rnd() * 1.5,
     (v, got) => got.every(x => !alike(x.g, v.g))).map(v => v.g);
   const meaning = w => { let o = glosses(w); if (tells(w.g, o)) o = glosses(w, true); return { type: 'meaning', k: w.k, opts: mix([w.g, ...o]) }; };
   const len = w => [...w.w].length;
   const listen = w => {
-    const c = cand.filter(v => v.w !== w.w && !said[v.w].has(flat(w.p)) && len(v) === len(w) && !unseen.includes(v));
+    const c = cand.filter(v => v.w !== w.w && !said[v.w].has(flat(w.p)) && len(v) === len(w) && !unseen.includes(v) && !early(w, v));
     if (!ear || c.length < 3) return meaning(w);
     const o = take(c, 3, v => ([...v.w].some(x => w.w.includes(x)) ? -1.5 : 0) + (v.u === w.u ? 0 : .8) + rnd() * 1.5, (v, got) => got.every(x => x.w !== v.w && flat(x.p) !== flat(v.p)));
     return o.length < 3 ? meaning(w) : { type: 'listen', k: w.k, opts: mix([w.w, ...o.map(v => v.w)]) };
   };
-  const cloze = w => ({ type: 'cloze', k: w.k, opts: mix([...new Set([w.w, ...w.x])]) });
+  // s: the sentence, when it is not the word's own. A wrong choice that is a twin gives way to a word of another kind.
+  const other = (w, s) => s && s !== w.s ? { s } : {};
+  const cloze = (w, s = w.s) => {
+    const x = safeX(w).filter(t => !s.t.includes(t));
+    const fill = x.length > 1 ? [] : take(cand.filter(v => v !== w && sort(v) !== sort(w) && !s.t.includes(v.w) && !x.includes(v.w) && !unseen.includes(v) && !early(w, v) && !early(w, byWord[v.w])), 2 - x.length, v => Math.abs(len(v) - len(w)) + rnd()).map(v => v.w);
+    return { type: 'cloze', k: w.k, opts: mix([w.w, ...x, ...fill].slice(0, 3)), ...other(w, s) };
+  };
   // Put the words in order. A few tiles don't belong: never one that could stand in for a word of the sentence.
   const order = (s, k, m, x = [], more = {}) => {
     const need = s.t.filter(t => !isPunct(t)), near = need.map(t => byWord[t]).filter(Boolean);
-    const spare = mix(cand).filter(v => !near.some(o => alike(o.g, v.g))).slice(0, 8).map(v => v.w);
-    return { type: 'order', s, k, tiles: mix([...need, ...[...new Set([...x, ...spare])].filter(t => !need.includes(t)).slice(0, m)]), ...more };
+    if (need.length < 3 || need.length > 22) return null;
+    const spare = mix(cand).filter(v => !near.some(o => alike(o.g, v.g) || early(o, v))).slice(0, 8).map(v => v.w);
+    return { type: 'order', s, k, tiles: mix([...need, ...[...new Set([...x, ...spare])].filter(t => !need.includes(t)).slice(0, Math.max(0, Math.min(m, 24 - need.length)))]), ...more };
   };
-  const build = (w, m, s = w.s) => order(s, w.k, m, mix(w.x).slice(0, m > 2 ? 2 : 1));
-  // the word again where it turns up in the unit's conversations, as long as nothing in the line is still untaught
-  const lines = unit.dialogues.flatMap(d => d.l.map(l => l.s)).filter(s => size(s) > 4 && size(s) < 13 && s.t.every(t => byWord[t]?.u !== unit.id || known.has(byWord[t].k)));
-  const fresh = (w, m) => build(w, m, mix(lines.filter(s => s.t.includes(w.w)))[0]);
+  const build = (w, m, s = w.s) => order(s, w.k, m, mix(safeX(w)).slice(0, m > 2 ? 2 : 1)) || (s !== w.s ? build(w, m) : null);
   // A keypad holding the word's characters among those of the words it gets confused with
   const keys = (w, size = 8) => {
     const out = [...w.w];
-    for (const c of [...w.x, ...mix(all.filter(v => !alike(v.g, w.g))).map(v => v.w), ...mix(cand).map(v => v.w)].join('')) { if (out.length >= size) break; if (!out.includes(c)) out.push(c); }
+    for (const c of [...safeX(w), ...mix(all.filter(v => !alike(v.g, w.g) && !early(w, v))).map(v => v.w), ...mix(cand).filter(v => !early(w, v)).map(v => v.w)].join('')) { if (out.length >= size) break; if (!out.includes(c)) out.push(c); }
     return mix(out);
   };
-  const type = w => ({ type: 'type', k: w.k, keys: keys(w) });
-  const spell = w => twins.has(w.g) ? type(w) : { type: 'spell', k: w.k, keys: keys(w) };
-  const write = ws => { for (const w of ws) { const c = [...w.w].find(x => ink.has(x)); if (c) return { type: 'write', k: w.k, c }; } return null; };
-  // distinct glosses, characters and sounds, or the pairs would be ambiguous
-  const pairs = (ws, size) => {
-    const ok = []; for (const w of ws) if (w && ok.length < size && !ok.some(v => alike(v.g, w.g) || v.w === w.w || flat(v.p) === flat(w.p))) ok.push(w);
-    return ok.length > 2 ? { type: 'pairs', ks: mix(ok).map(w => w.k), right: mix(ok.map(w => w.k)) } : null;
+  const type = (w, s = w.s) => ({ type: 'type', k: w.k, keys: keys(w), ...other(w, s) });
+  const spell = w => twins.has(w.g) ? null : { type: 'spell', k: w.k, keys: keys(w) };
+  // Handwriting is for characters that are new with this word, and not the ones the Characters branch teaches
+  const mineToWrite = w => [...w.w].filter(c => ink.has(c) && born[c] === idx[w.k] && !unit.chars.some(x => x.c === c));
+  const write = (w, c = mineToWrite(w)[0]) => c ? { type: 'write', k: w.k, c } : null;
+  // distinct glosses, characters and sounds, and no twins, or the pairs would be ambiguous. see: read the word, don't hear it
+  const pairs = (ws, size, see) => {
+    const ok = []; for (const w of ws) if (w && ok.length < size && !ok.some(v => alike(v.g, w.g) || v.w === w.w || flat(v.p) === flat(w.p) || early(v, w))) ok.push(w);
+    return ok.length > 2 ? { type: 'pairs', ks: mix(ok).map(w => w.k), right: mix(ok.map(w => w.k)), ...(see ? { see: 1 } : {}) } : null;
   };
-  // chats, situations and notes that only need words taught so far; those about this stop's words first
-  const half = kind === 'r' ? n - 1 : n > 2 ? 1 : 0;
-  const ready = f => mix(unit[f].map((x, i) => ({ x, i })).filter(({ x }) => x.h === half && x.w.every(k => known.has(k))))
-    .sort((a, b) => b.x.w.some(k => focus.some(w => w.k === k)) - a.x.w.some(k => focus.some(w => w.k === k))).map(({ i }) => i);
+  // chats, situations and notes of one half of the chapter that only need words taught so far
+  const ready = (f, half) => unit[f].map((x, i) => ({ x, i })).filter(({ x }) => x.h === half && x.w.every(k => known.has(k))).map(({ i }) => i);
   const about = x => x.w.length ? { k: x.w[0] } : {};
   const three = (t, f, i) => i == null ? null : { type: t, n: i, ...about(unit[f][i]), opts: mix([0, 1, 2]) };
   const chat = i => i == null ? null : { type: 'chat', n: i, ...about(unit.chats[i]), tiles: mix(unit.chats[i].b.t.filter(t => !isPunct(t))) };
-  const reply = i => three('reply', 'chats', i), hear = i => ear ? three('hear', 'chats', i) : reply(i);
+  const reply = i => three('reply', 'chats', i), hear = i => three('hear', 'chats', i);
   const say = i => i == null ? null : { type: 'say', n: i, ...about(unit.says[i]), opts: mix([0, 1]) };
   const note = i => i == null ? null : { type: 'note', n: i, ...about(unit.notes[i]) };
   const ask = (from, i, d) => ({ type: 'question', from, n: i, ...(d == null ? {} : { d }) });
+  // a review place: an older word, in the form that suits the stop
+  const DUE = { meaning, listen, cloze: w => cloze(w, alt(w)), order: w => build(w, 2, alt(w)) || meaning(w), type: w => type(w, alt(w)), spell: w => spell(w) || type(w) };
+  const due = (...forms) => forms.map((f, i) => dues[i] && { ...DUE[f](dues[i]), due: 1 }).filter(Boolean);
+  // each lesson builds one sentence, the shortest (not the last word's: that one has only just been met); the rest are built at the Sentences stop
+  const easy = ws => ws.slice(0, -1).filter(w => size(w.s) > 2).sort((a, b) => size(a.s) - size(b.s) || idx[a.k] - idx[b.k])[0];
+  // each lesson writes one new character by hand, in a word other than the one it builds a sentence with
+  const written = ws => ws.find(w => w !== easy(ws) && mineToWrite(w).length);
+  // a sentence another stop already builds must not be built here too
+  const own = new Set([...all.map(w => text(w.s)), ...unit.chats.map(c => text(c.b)), ...unit.pics.flat().map(p => text(p.s))]);
+  const spareLine = (ss, used = []) => mix(ss.filter(s => size(s) > 3 && size(s) < 15 && !own.has(text(s)) && !used.includes(text(s))));
+  // Typing at the Writing stop: from the meaning, or into the word's second sentence. A word with neither (its meaning is
+  // shared, its second sentence missing or shared) types into its own sentence there, so no earlier stop may use that.
+  const altOk = w => { const s = alt(w); return !!s && s.t[s.i] === w.w && !own.has(text(s)) && all.find(v => alt(v) && text(alt(v)) === text(s)) === w; };
+  const keeps = w => twins.has(w.g) && !altOk(w);
+  const wordIn = s => { const t = s.t.find(t => byWord[t]?.u === unit.id); return t ? byWord[t].k : null; };
 
   if (kind === 'l') {
-    // meet a word, recognise it, meet the next, then come back to the first in a sentence
-    const ws = get(les[n - 1].words), m = ws.length, q = n === 1 ? [{ type: 'lead' }] : [], g = les[n - 1].grammar;
-    ws.forEach((w, i) => { unseen = ws.slice(i + 1); q.push({ type: 'word', k: w.k }, i % 2 ? listen(w) : meaning(w)); if (i && i < (m < 4 ? m : m - 1)) q.push(cloze(ws[i - 1])); });
-    const [easy, hard] = [ws[m - 1], ws[m - 2]].sort((a, b) => size(a.s) - size(b.s));
-    const tail = settle([g && { type: 'grammar', n: n - 1 }, g && order(g.ex[Math.floor(rnd() * g.ex.length)], null, 2), pairs([...ws, ...back], 5),
-      build(easy, 2), type(hard), m < 4 && build(ws[0], 2), m < 5 && spell(ws[m < 4 ? 1 : 0])], q.at(-1));
-    return [...q, ...tail, write(ws.filter(w => w.k !== tail.at(-1).k))].filter(Boolean);
+    // Meet a word and recognise it at once, meet the next, then come back to the one before in a sentence.
+    const ws = groups[n - 1], m = ws.length, q = n === 1 ? [{ type: 'lead' }] : [], g = les[n - 1].grammar, d2 = n > 1 ? due('meaning', 'cloze') : [];
+    // one guess per lesson, before the word is shown, for a word made of characters already met: it never counts
+    const gi = ws.findIndex(w => len(w) > 1 && [...w.w].every(c => born[c] < idx[w.k]));
+    ws.forEach((w, i) => {
+      unseen = ws.slice(i + 1);
+      if (i === gi) q.push({ ...meaning(w), type: 'guess' });
+      q.push({ type: 'word', k: w.k }, meaning(w)); if (i) q.push(cloze(ws[i - 1]));
+    });
+    const e = easy(ws), wr = written(ws), gx = g && spareLine(g.ex)[0];
+    const tail = arrange([pairs(ws, 5, true), cloze(ws[m - 1]), d2[0], g && { type: 'grammar', n: n - 1 }, gx && order(gx, null, 2), d2[1], e && build(e, 2)], q.at(-1));
+    return [...q, ...tail, wr && write(wr)].filter(Boolean);
   }
-  if (kind === 'p') {
-    const [c0, c1] = ready('chats'), [s0] = ready('says'), [t0] = ready('notes');
-    const q = settle([pairs(focus, 5), cloze(pick('cloze')), hear(c0) || listen(pick('listen')), meaning(back[0] || pick('meaning')), say(s0) || note(t0) || cloze(pick('cloze')), reply(c1) || listen(pick('listen')),
-      build(pick('build'), 3), chat(c0) || build(pick('build'), 3), pairs([...mix(focus).slice(0, 2), ...back.slice(2), ...focus], 5), build(pick('build'), 3),
-      (s0 != null && note(t0)) || cloze(back[2] || pick('cloze')), chat(c1) || listen(back[3] || pick('listen')), type(pick('type')), build(back[1] || pick('build'), 3), spell(pick('spell')), fresh(pick('build'), 4), type(pick('type'))]);
-    return [...q, write([...focus].reverse().filter(w => w.k !== q.at(-1).k))].filter(Boolean);
+  if (node === 'p1') {
+    // Listening: the first group by ear alone. Hear and choose, hear a line and answer, then type what was heard.
+    const A = groups[0], c = ready('chats', 0).slice(0, 2);
+    return [pairs(mix(A), 5), ...weave(mix(A).map(listen).filter(s => s.type === 'listen'), ear ? [...c.map(hear), ...due('listen', 'listen')] : []), ...mix(A).filter(w => !keeps(w)).map(w => type(w))].filter(Boolean);
+  }
+  if (node === 'p2') {
+    // Sentences: every word of the first two groups in a whole sentence, shortest first, and the chats built tile by tile.
+    const done = [easy(groups[0]), easy(groups[1])], ws = mine.filter(w => !done.includes(w)).sort((a, b) => size(a.s) - size(b.s));
+    return weave(weave(ws.map(w => build(w, 3)).filter(Boolean), ready('chats', 0).map(chat)), due('order', 'order'));
+  }
+  if (node === 'p3') {
+    // Writing: every word of the first three groups typed once, from its meaning or into a new sentence; new characters by hand.
+    const taken = groups.map(written), q = mix(mine.map((w, i) => (i % 2 && altOk(w) ? null : spell(w)) || (altOk(w) ? type(w, alt(w)) : type(w))));
+    const hand = mine.filter(w => !taken.includes(w)).map(w => write(w)).filter(Boolean).slice(0, 3);
+    return weave(weave(q, hand), due('spell', 'type'));
+  }
+  if (node === 'p4') {
+    // Replies: choose what to say back, then build it. The chats of the second half, first by choice, then tile by tile.
+    const c = ready('chats', 1), s = ready('says', 1), d = due('cloze', 'meaning');
+    return [reply(c[0]), hear(c[2]), reply(c[1]), say(s[0]), hear(c[3]), d[0], say(s[1]), reply(c[2]), chat(c[0]), reply(c[3]), chat(c[1]), d[1], chat(c[2]), say(s[2]), chat(c[3])].filter(Boolean);
   }
   if (kind === 'r') {
-    const c = ready('chats'), s = ready('says'), t = ready('notes'), big = focus.length > 8, last = c[3] == null ? null : unit.chats[c[3]];
-    const q = [hear(c[0]), cloze(pick('cloze')), reply(c[1]), say(s[0]), listen(back[0] || pick('listen')), note(t[0]), big && meaning(pick('meaning')),
-      build(pick('build'), 4), chat(c[0]), pairs([...back.slice(1), ...focus], 5), fresh(pick('build'), 4), hear(c[2]), chat(c[1]), say(s[1]), type(pick('type')), note(t[1]),
-      last && order(last.b, last.w[0] ?? null, 3), big && cloze(pick('cloze')), spell(pick('spell')), chat(c[2]), type(pick('type')), fresh(pick('build'), 4), spell(pick('spell'))];
-    // open with the words that will get the least work below
-    return settle([pairs([...focus].sort((a, b) => (uses[a.k] || 0) - (uses[b.k] || 0)), 4), ...q]);
+    // Pit stop: everything mixed. Only exercises an earlier stop has done, or ones no later stop will do.
+    const [a, b] = [groups[n * 2 - 2], groups[n * 2 - 1]].map(mix), c = ready('chats', n - 1), q = [];
+    if (n === 1) {
+      // the second group has not been heard or typed yet; the first group comes back in the forms it knows
+      b.forEach((w, i) => q.push(i % 2 && !keeps(w) ? type(w) : listen(w)));
+      a.forEach((w, i) => q.push([cloze, w => build(w, 3), meaning][i % 3](w)));
+      q.push(hear(c[2] ?? c[0]), reply(c[0]), reply(c[1]), chat(c[3] ?? c[0]));
+    } else {
+      // the last group is typed for the first time here; the third is built into its sentences
+      b.forEach((w, i) => q.push((i % 2 ? null : spell(w)) || type(w)));
+      a.forEach(w => q.push(build(w, 3) || cloze(w)));
+      [a[0], b[0], a[1]].filter(Boolean).forEach(w => q.push(listen(w)));
+      q.push(reply(c[0]), say(ready('says', 1)[0]), note(ready('notes', 0)[0]));
+    }
+    const wr = written(groups[n * 2 - 2]) || written(groups[n * 2 - 1]);
+    const body = [...q, ...due('meaning', 'listen', 'cloze', 'order', 'type', 'spell')].filter(Boolean).sort((x, y) => TIER[x.type] - TIER[y.type]);
+    const out = [pairs([...b, ...a], 5), ...arrange(body)].filter(Boolean), hand = wr && write(wr);
+    if (hand) out.splice(out.at(-1).k === hand.k ? -1 : out.length, 0, hand);
+    return out;
   }
   if (kind === 'x') {
+    // Pictures: meaning with no English. Pick the caption, then describe each picture yourself.
     const turn = unit.pics.map(set => mix(set.map((_, i) => i)));
-    const pic = (a, j) => { const i = turn[a][j], p = unit.pics[a][i]; return order(p.s, null, 2, [], { mode: 'pic', pic: [a, i], hint: p.hint }); };
-    const caption = a => ({ type: 'caption', set: a, n: turn[a][0], opts: mix(unit.pics[a].map((_, i) => i)) });
-    return settle([caption(0), pic(0, 1), caption(1), pic(1, 1), pairs(focus, 5), pic(0, 2), cloze(pick('cloze')), pic(1, 2), type(pick('type')), pic(0, 0), spell(pick('spell')), pic(1, 0)]);
+    const pic = (a, j) => { const i = turn[a][j], p = unit.pics[a][i]; return order(p.s, wordIn(p.s), 2, [], { mode: 'pic', pic: [a, i], hint: p.hint }); };
+    const caption = (a, j) => ({ type: 'caption', set: a, n: turn[a][j], opts: mix(unit.pics[a].map((_, i) => i)) });
+    return [caption(0, 0), pic(1, 2), caption(1, 0), pic(0, 2), caption(0, 1), pic(1, 0), caption(1, 1), pic(0, 0), pic(1, 1), pic(0, 1)].filter(Boolean);
   }
-  // after each note from the teacher: check it, then use it
-  if (kind === 't') return (n === 1 ? [0] : [1, 2]).flatMap(i => {
-    const ex = mix(unit.talks[i].ex.filter(x => x.ok && size(x.s) > 3 && size(x.s) < 12))[0];
-    return [{ type: 'talk', n: i }, ask('talk', i), ex && order(ex.s, null, 2)].filter(Boolean);
-  });
+  // Teacher talk: the note, a check, an example to build, then situations (first talk) or short readings (second)
+  if (kind === 't') {
+    const more = n === 1 ? weave(ready('says', 0).map(say), ready('notes', 0).map(note)) : ready('notes', 1).map(note), used = [];
+    return (n === 1 ? [0] : [1, 2]).flatMap((i, j, a) => {
+      const ex = spareLine(unit.talks[i].ex.filter(x => x.ok).map(x => x.s), used)[0]; if (ex) used.push(text(ex));
+      return [{ type: 'talk', n: i }, ask('talk', i), ex && order(ex, null, 2), ...(a.length > 1 ? more.slice(j, j + 1) : more)].filter(Boolean);
+    });
+  }
   if (node === 'c') {
     const cs = unit.chars, bit = [...new Set([...cs.flatMap(c => [c.a, c.b]), ...SPARE])], q = [], end = [];
     cs.forEach((c, i) => {
@@ -202,17 +307,24 @@ export function stepsFor(node, unit, byKey, ctx = {}) {
     });
     return [...q, ...settle(end, q.at(-1))];
   }
-  if (node === 'd') return unit.dialogues.flatMap((d, i) => {
-    // between the two questions, rebuild a line of the conversation
-    const ls = d.l.map(l => l.s).filter(s => size(s) > 4 && size(s) < 12), l = mix(ls.filter(s => s.t.some(t => byWord[t]?.u === unit.id)))[0] || mix(ls)[0];
-    return [{ type: 'dialogue', n: i }, ask('dialogue', 0, i), l ? order(l, null, 2) : cloze(pick('cloze')), ...d.qs.slice(1).map((_, j) => ask('dialogue', j + 1, i))];
-  });
-  if (node === 's') {
-    const inIt = new Set(unit.story.p.flatMap(p => p.t)), told = mix(all.filter(w => inIt.has(w.w))), p = mix(unit.story.p.filter(x => size(x) > 4 && size(x) < 13))[0];
-    const mid = [pairs([...told, ...focus], 5) || cloze(pick('cloze')), p ? order(p, null, 2) : type(told[0] || pick('type'))], qs = unit.story.qs;
-    return [{ type: 'story' }, ...qs.flatMap((_, j) => [ask('story', j), j < qs.length - 1 && mid[j % 2]]).filter(Boolean)];
+  if (node === 'd') {
+    // Dialogue: follow it, answer, rebuild one line, answer again. Two older words come back between the two conversations.
+    const used = [], d2 = due('cloze', 'meaning');
+    return unit.dialogues.flatMap((d, i) => {
+      const ls = spareLine(d.l.map(l => l.s), used), l = ls.find(s => wordIn(s)) || ls[0]; if (l) used.push(text(l));
+      return [{ type: 'dialogue', n: i }, ask('dialogue', 0, i), l && order(l, wordIn(l), 2), ...d.qs.slice(1).map((_, j) => ask('dialogue', j + 1, i)), ...(i ? [] : d2)].filter(Boolean);
+    });
   }
-  // hear a word, then say it in a sentence: short sentences first
-  if (node === 'k') return focus.filter(w => w.s.t.length <= 16).slice(0, 6).sort((a, b) => size(a.s) - size(b.s)).flatMap(w => [listen(w), { type: 'speak', k: w.k }]);
+  if (node === 's') {
+    // Story: read it, answer, fill a new sentence with a word from the story, rebuild one line. Two older words in between.
+    const inIt = new Set(unit.story.p.flatMap(p => p.t)), told = mix(all.filter(w => inIt.has(w.w) && alt(w))), p = spareLine(unit.story.p)[0], qs = unit.story.qs, d2 = due('meaning', 'cloze');
+    const mid = [[told[0] && cloze(told[0], alt(told[0])), d2[0]], [p && order(p, wordIn(p), 2), d2[1]]];
+    return [{ type: 'story' }, ...qs.flatMap((_, j) => [ask('story', j), ...(mid[j] || [])])].filter(Boolean);
+  }
+  // Speaking: see the meaning, say it from memory, then hear the model. Short sentences first; then all of them once more.
+  if (node === 'k') {
+    const ws = mix(all.filter(w => w.s.t.length <= 16)).slice(0, 6).sort((a, b) => size(a.s) - size(b.s));
+    return [...ws.map(w => ({ type: 'speak', k: w.k, pass: 1 })), ...mix(ws).map(w => ({ type: 'speak', k: w.k, pass: 2 }))];
+  }
   return [];
 }

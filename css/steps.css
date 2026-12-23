@@ -16,12 +16,12 @@
 .snd::before{content:"";position:absolute;inset:0;border-radius:50%;box-shadow:0 0 0 1.5px var(--ink);opacity:0;pointer-events:none}.snd.on::before{animation:ring 1.3s var(--ease) infinite}@keyframes ring{from{opacity:.4;transform:none}to{opacity:0;transform:scale(1.5)}}
 .say.snd.on{transform:none}
 .bars{display:flex;align-items:center;gap:5px;height:48px;justify-self:end}.bars+.snd+.bars{justify-self:start;flex-direction:row-reverse}
-.bars i,.wave>i{width:4px;height:var(--h,16px);border-radius:4px;background:var(--faint);transform:scaleY(.24);transition:transform var(--d-base) var(--ease),background var(--d-base)}
+.bars i,.wave>i{width:3px;height:var(--h,16px);border-radius:3px;background:var(--faint);transition:transform var(--d-base) var(--ease),background var(--d-base)}
 .bars i:nth-child(1){--h:10px}.bars i:nth-child(2){--h:20px}.bars i:nth-child(3){--h:14px}.bars i:nth-child(4){--h:30px}.bars i:nth-child(5){--h:22px}.bars i:nth-child(6){--h:44px}.bars i:nth-child(7){--h:28px}.bars i:nth-child(8){--h:38px}
 .sound:has(.on) .bars i,.wave:has(.on)>i{background:var(--ink2);animation:wv .46s ease-in-out infinite alternate}.bars i:nth-child(2n),.wave>i:nth-of-type(2n){animation-delay:-.17s!important}.bars i:nth-child(3n),.wave>i:nth-of-type(3n){animation-delay:-.31s!important}@keyframes wv{from{transform:scaleY(.3)}to{transform:none}}
-.say.pill{width:auto;height:44px;padding:0 16px 0 12px;border-radius:var(--r-full);display:inline-flex;align-items:center;gap:6px;font-size:15px;font-weight:500;color:var(--ink2)}.say.pill .ic{width:22px;height:22px}
+.say.pill{width:auto;height:44px;padding:0 16px;border-radius:var(--r-full);display:inline-flex;align-items:center;gap:6px;font-size:15px;font-weight:500;color:var(--ink2)}.say.pill .ic{width:22px;height:22px}
 /* a voice message inside a chat bubble */
-.wave{display:flex;align-items:center;gap:4px;min-height:44px}.wave .say{margin:-4px 6px -4px -6px}.wave .slow{margin:-4px -6px -4px 8px;font-size:22px}
+.wave{display:flex;align-items:center;gap:4px;min-height:44px}.wave .say{margin:-4px 6px -4px -6px}.wave .slow{margin:-4px -6px -4px 8px}
 .wave>i:nth-of-type(1){--h:10px}.wave>i:nth-of-type(2){--h:22px}.wave>i:nth-of-type(3){--h:30px}.wave>i:nth-of-type(4){--h:16px}.wave>i:nth-of-type(5){--h:26px}.wave>i:nth-of-type(6){--h:34px}.wave>i:nth-of-type(7){--h:18px}.wave>i:nth-of-type(8){--h:28px}.wave>i:nth-of-type(9){--h:12px}
 
 /* Options: solid rows. Chosen = an ink ring; checked = wash, ring and a mark, the rest step back */
@@ -57,13 +57,12 @@
 .tile .face{padding:0}.tile:disabled{color:inherit}.tray .tile{touch-action:none;cursor:grab}
 .tile.air{z-index:4}.tile.held{z-index:6;transition:none;cursor:grabbing;box-shadow:var(--sh-3),0 0 0 .5px var(--line)}
 .typed{border:0;border-bottom:1.5px solid var(--faint);border-radius:0;background:none;font:400 22px/1.5 Geist,var(--zh);padding:10px 2px;margin:0;outline:0;resize:none;transition:border-color var(--d-fast)}.typed:focus{border-color:var(--ink)}
-.hero-pic .scene{border-radius:var(--r-lg);box-shadow:var(--sh-1)}.is-order .hero-pic .scene,.is-caption .scene{aspect-ratio:16/9.6}.hintline{text-align:center;color:var(--muted);margin-top:-6px}
+.hero-pic .photo{box-shadow:var(--sh-1)}.hintline{text-align:center;color:var(--muted);margin-top:-6px}
 .step:has(.tiles){padding-bottom:120px}
 
-/* Conversation: faces outside, bubbles solid, yours is the one being written */
+/* Conversation, as in a messages app: no faces, sides say who; bubbles solid, yours is the one being written */
 .talk{display:grid;gap:var(--sp-4);width:100%}.turn{display:flex;gap:10px;align-items:flex-start}.turn.r{justify-content:flex-end}
-.face2{flex:none;display:grid;justify-items:center;width:44px}.face2 .av{width:44px}.face2 .say{width:38px;height:26px;border-radius:13px;margin-top:-8px;font-size:14px;background:var(--solid);box-shadow:var(--sh-2);position:relative}.face2 .say::after{content:"";position:absolute;inset:-9px -3px}
-.bub{position:relative;z-index:0;padding:14px 16px;border-radius:var(--r-md);max-width:calc(100% - 60px);animation:bub var(--d-slow) var(--spring-soft) both;transform-origin:0 0}.turn.r .bub{transform-origin:100% 0;animation-delay:.18s}@keyframes bub{from{transform:scale(.8);opacity:0}}
+.turn>.say{margin-top:4px}.bub{position:relative;z-index:0;padding:14px 16px;border-radius:var(--r-md);max-width:min(100% - 54px,30em);animation:bub var(--d-slow) var(--spring-soft) both;transform-origin:0 0}.turn.r .bub{transform-origin:100% 0;animation-delay:.18s}@keyframes bub{from{transform:scale(.8);opacity:0}}
 .bub::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:var(--solid);box-shadow:var(--sh-1);transform-origin:100% 0}.turn.l .bub{border-top-left-radius:6px}.turn.r .bub{border-top-right-radius:6px}
 .ans::before{background:var(--fill2);box-shadow:none}.ans{min-width:128px;min-height:calc(var(--th,34px) + 28px)}
 .ans .tray{background:none;min-height:var(--th);padding:0;gap:6px;min-width:96px}.ans:not(.has) .tray,.slot{box-shadow:inset 0 -2px 0 var(--faint)}.slot{min-height:1.9em}.has .slot{box-shadow:none}.slot .zh{animation:pop var(--d-base) var(--spring-soft)}
@@ -98,9 +97,54 @@
 .orbplay{position:relative;width:92px;height:92px;border-radius:50%;display:grid;place-items:center;font-size:34px;color:var(--ink);transition:transform .35s var(--spring)}.orbplay:active,.orbplay.on{transform:scale(1.08)}.is-speak .ears{justify-content:center}.heard{text-align:center;font-size:18px}
 .tale{display:grid;gap:8px}.para{padding:12px 14px;margin:0 -14px;border-radius:22px;transition:background .3s}.para.on{background:var(--fill)}.para .en{display:none;margin-top:6px}.tale .zh{row-gap:10px}.play .tr.btn{align-self:flex-start;min-height:44px;font-size:15px;padding:0 18px}
 .deckbar{display:flex;gap:6px}.deckbar .pl{width:54px;height:54px;margin:-4px 0;font-size:22px}
-.chat{display:grid;gap:18px}.chat .turn{display:grid;justify-items:start;gap:6px;max-width:88%;animation:pop .45s var(--spring);transform-origin:0 0}.chat .turn.me{justify-self:end;justify-items:end;transform-origin:100% 0}.who{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--muted)}.me .who{flex-direction:row-reverse}.av{width:44px}
+
 .bubble{padding:14px 16px 10px;border-radius:6px var(--r-md) var(--r-md);background:var(--solid);box-shadow:var(--sh-1)}.me .bubble{border-radius:var(--r-md) 6px var(--r-md) var(--r-md);background:var(--fill2);box-shadow:none}.bubble .en{display:none;margin-top:6px}.open .en{display:block!important}.bubble .says{margin-top:4px;gap:2px}.bubble .say{width:40px;height:40px;background:none}.bubble .tr{width:40px;height:40px;display:grid;place-items:center;color:var(--muted);font-size:17px}
 .ozh,.qq.big:lang(zh-CN){font-family:var(--zh)}.ozh{font-size:calc(20px*var(--z))}
 .passage .gap{align-self:flex-end;align-items:flex-end;height:1.35em;padding-bottom:.08em}
 .spot.fold{height:0!important;margin-block:-4px;visibility:hidden}.show-both .dense:is(.tray,.tiles){--th:calc(52px*var(--z))}
 .bub:has(.air){z-index:5}
+
+/* ---------- a tapped word: outlined while its bubble is open ---------- */
+.tok.sel{box-shadow:0 0 0 1.5px var(--ink);background:var(--fill)}
+/* pinyin steps back, word by word, once a word has been recalled on two days; the row keeps its height so lines don't jump */
+body:not(.py-all):not(.show-py) .zh:not(.full) .tok.kn:not(.sel)>small,body:not(.py-all):not(.show-py) .zh:not(.full) .tok.kn:not(.sel)>em{visibility:hidden}
+
+/* ---------- exactly what was wrong, exactly what was needed: colour and a second sign, never colour alone ---------- */
+i.off,i.fix{font-style:normal}
+.off,.tok.off b,.tok.off small,.ch.off{color:var(--bad)!important;text-decoration:underline wavy;text-decoration-thickness:1.5px;text-underline-offset:.22em;text-decoration-skip-ink:none}
+.tok.off{text-decoration:none}.tok.off small{text-decoration:none}
+.fix,.tok.fix b{color:var(--good)!important;font-weight:600!important;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.24em;text-decoration-skip-ink:none}
+.tok.fix{text-decoration:none}.tok.fix small{color:var(--good)!important;font-weight:500}
+.tile.off{color:var(--bad);text-decoration:none;box-shadow:0 0 0 2px var(--bad),var(--sh-1);background:var(--badbg)}
+.tile.off .face b{text-decoration:underline wavy;text-decoration-thickness:1.5px;text-underline-offset:.2em}.tile.off .face small{color:inherit;text-decoration:none}
+.tile.off::after{content:"";position:absolute;right:-5px;top:-5px;width:16px;height:16px;border-radius:50%;background:var(--bad) center/9px no-repeat;-webkit-mask:none;background-image:linear-gradient(45deg,#0000 44%,var(--paper) 44% 56%,#0000 56%),linear-gradient(-45deg,#0000 44%,var(--paper) 44% 56%,#0000 56%);background-size:9px 9px;background-position:center;background-repeat:no-repeat;background-color:var(--bad)}
+/* in a compared pair of choices the frame and the mark say right or wrong; inside, only the parts that differ take the colour */
+.opts.cmp .bad .zh,.opts.cmp .good .zh,.opts.cmp .bad b,.opts.cmp .good b{color:var(--ink)}.opts.cmp .bad small,.opts.cmp .good small{color:var(--muted)}
+.gap.bad{min-width:0;padding:0 .2em}
+.typed.shown{border-bottom:1.5px solid var(--bad);min-height:2.6em}
+.hit{text-decoration:none}.miss{text-decoration:underline wavy;text-decoration-thickness:1.5px;text-underline-offset:.22em}
+.joined .slip em{display:flex;align-items:center;gap:5px;margin-top:3px;font-style:normal;font-size:var(--t-xs);color:var(--bad)}.joined .slip em .ic{width:13px;height:13px}
+
+/* ---------- both speakers of a chat can be heard, at speed and slowly ---------- */
+.says2{display:grid;gap:2px;flex:none;margin-top:-2px}.says2 .say{width:44px;height:44px}
+.turn.r .says2{margin-right:-6px}.turn.l .says2{margin-left:-6px}
+.turn .bub{max-width:min(100% - 58px,30em)}
+.bub.ans.bad::before{box-shadow:var(--sh-1),inset 0 -2px 0 var(--bad)}.bub.ans.good::before{box-shadow:var(--sh-1),inset 0 -2px 0 var(--good)}
+
+/* ---------- coming back to a stop; the lesson menu ---------- */
+.back2 .kick{font-size:15px;font-weight:500;color:var(--muted)}.back2 h1{text-wrap:balance}
+.prog.wide{width:min(100%,240px);margin:14px auto 6px}
+.back2 .btn .ic{width:13px;height:13px;margin-left:6px;opacity:.7}
+#sheet .seg[data-o=lspeed]{margin-bottom:20px}.lmenu .switch{margin-left:8px}
+.foot.result.hm{--wash:var(--card);--tone:var(--ink)}
+
+/* ---------- speaking from memory ---------- */
+.sayit .qq{margin:0}.veil{display:grid;justify-items:start;margin-top:20px;padding-top:20px;box-shadow:inset 0 .5px 0 var(--line);align-self:stretch;animation:s-lift var(--d-slow) var(--ease) both}.veil[hidden]{display:none}
+.is-speak .tf{display:flex;gap:10px;flex:1}.is-speak .tf .btn{flex:1}
+
+/* ---------- the finish page: pace, and a good place to stop ---------- */
+.pace{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:18px;font-size:var(--t-sm);color:var(--ink2)}.pace .ic{width:15px;height:15px;color:var(--gold)}
+.rest{align-self:stretch;display:flex;gap:14px;margin-top:28px;padding:16px 18px;text-align:left;border-radius:var(--r-lg);background:var(--card);box-shadow:var(--sh-1)}
+.rest b{font-weight:500;letter-spacing:-.01em}.rest p{margin-top:4px;font-size:var(--t-sm);line-height:1.45;color:var(--ink2)}.rest .lit{margin:8px 0 -6px}
+/* in a blank only the wrong characters take the colour; the rule under it says the answer as a whole was not right */
+.gap.bad{color:var(--ink)}

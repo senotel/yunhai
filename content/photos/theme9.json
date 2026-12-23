@@ -1,0 +1,351 @@
+{
+ "cover": "t9u1",
+ "t9u1": {
+  "lead": {
+   "p": 18507276,
+   "f": "62 45"
+  },
+  "story": {
+   "p": 7596854,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 17972335,
+     "f": "50 50",
+     "s": "一 架 飞机 正在 起飞 。",
+     "e": "A plane is taking off.",
+     "hint": "Plane leaving the ground"
+    },
+    {
+     "p": 16783048,
+     "f": "50 40",
+     "s": "开幕式 的 烟花 把 天空 照 亮 了 。",
+     "e": "The fireworks at the opening ceremony lit up the sky.",
+     "hint": "Opening-ceremony fireworks light the sky"
+    },
+    {
+     "p": 17317396,
+     "f": "50 60",
+     "s": "大家 在 山 上 集合 ， 准备 出发 。",
+     "e": "Everyone is gathering on the hill, ready to set off.",
+     "hint": "Group gathers on the hill before leaving"
+    }
+   ],
+   [
+    {
+     "p": 18484857,
+     "f": "45 60",
+     "s": "这 家 小 饭馆 晚上 也 营业 。",
+     "e": "This little restaurant is open in the evening too.",
+     "hint": "Small restaurant still open at night"
+    },
+    {
+     "p": 16647820,
+     "f": "55 40",
+     "s": "这 家 企业 的 大楼 全 是 玻璃 。",
+     "e": "This company's building is all glass.",
+     "hint": "A company building made of glass"
+    },
+    {
+     "p": 9165079,
+     "f": "50 55",
+     "s": "长城 上 挤 满 了 中外 游客 。",
+     "e": "The Great Wall is packed with Chinese and foreign tourists.",
+     "hint": "Great Wall crowded with tourists from everywhere"
+    }
+   ]
+  ]
+ },
+ "t9u2": {
+  "lead": {
+   "p": 3063470,
+   "f": "50 50"
+  },
+  "story": {
+   "p": 18464643,
+   "f": "55 60"
+  },
+  "pics": [
+   [
+    {
+     "p": 2226458,
+     "f": "40 70",
+     "s": "这 条 船 上 装 满 了 进口 货物 。",
+     "e": "This ship is loaded with imported goods.",
+     "hint": "Ship full of imported goods"
+    },
+    {
+     "p": 13993996,
+     "f": "50 50",
+     "s": "这 家 高级 餐厅 还 没有 客人 。",
+     "e": "This smart restaurant has no customers yet.",
+     "hint": "Fancy restaurant, still empty"
+    },
+    {
+     "p": 7876373,
+     "f": "50 50",
+     "s": "图 上 的 线 有 上升 的 趋势 。",
+     "e": "The line on the chart shows an upward trend.",
+     "hint": "Chart line is trending upwards"
+    }
+   ],
+   [
+    {
+     "p": 7680744,
+     "f": "55 55",
+     "s": "她 正在 统计 这个 月 花 了 多少 钱 。",
+     "e": "She is adding up how much she spent this month.",
+     "hint": "Adding up this month's spending"
+    },
+    {
+     "p": 16659262,
+     "f": "50 55",
+     "s": "这 片 太阳能 板 的 规模 真 大 。",
+     "e": "The scale of this field of solar panels is huge.",
+     "hint": "Solar panels on a huge scale"
+    },
+    {
+     "p": 18194584,
+     "f": "45 55",
+     "s": "上 山 要 爬 几百 级 石头 台阶 。",
+     "e": "To get up the mountain you climb several hundred stone steps.",
+     "hint": "Hundreds of stone steps up the mountain"
+    }
+   ]
+  ]
+ },
+ "t9u3": {
+  "lead": {
+   "p": 16264708,
+   "f": "50 70"
+  },
+  "story": {
+   "p": 7263992,
+   "f": "50 55"
+  },
+  "pics": [
+   [
+    {
+     "p": 14633507,
+     "f": "50 50",
+     "s": "这 位 农民 正在 山 上 摘 茶叶 。",
+     "e": "This farmer is picking tea on the hillside.",
+     "hint": "A farmer picking tea leaves"
+    },
+    {
+     "p": 17536089,
+     "f": "50 55",
+     "s": "这 杯 茶 泡 得 很 浓 ， 颜色 很 深 。",
+     "e": "This tea has been brewed strong; it's very dark.",
+     "hint": "Strong, dark glass of tea"
+    },
+    {
+     "p": 17710109,
+     "f": "40 50",
+     "s": "工厂 里 的 机器 排 成 一 排 。",
+     "e": "The machines in the factory stand in a row.",
+     "hint": "Factory machines lined up in a row"
+    }
+   ],
+   [
+    {
+     "p": 13524665,
+     "f": "50 45",
+     "s": "路 边 长 着 一 排 高大 的 树 。",
+     "e": "A row of tall trees grows beside the road.",
+     "hint": "Tall trees along the road"
+    },
+    {
+     "p": 12940646,
+     "f": "50 50",
+     "s": "师傅 正在 用 手 制作 一 个 瓶子 。",
+     "e": "The craftsman is making a vase by hand.",
+     "hint": "Making a vase by hand"
+    },
+    {
+     "p": 9863601,
+     "f": "60 50",
+     "s": "这些 月饼 的 形状 都 是 圆 的 。",
+     "e": "These mooncakes are all round in shape.",
+     "hint": "The mooncakes are round"
+    }
+   ]
+  ]
+ },
+ "t9u4": {
+  "lead": {
+   "p": 18048834,
+   "f": "45 50"
+  },
+  "story": {
+   "p": 18211067,
+   "f": "40 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 4033020,
+     "f": "55 45",
+     "s": "科研 人员 正在 实验室 里 工作 。",
+     "e": "A researcher is at work in the laboratory.",
+     "hint": "Researcher working in a lab"
+    },
+    {
+     "p": 10917989,
+     "f": "55 50",
+     "s": "这里 正在 建 一 座 新 大楼 。",
+     "e": "A new tower block is being built here.",
+     "hint": "New building going up"
+    },
+    {
+     "p": 10809187,
+     "f": "50 50",
+     "s": "这 架 高科技 的 小 飞机 不 用 人 开 。",
+     "e": "This high-tech little aircraft needs no pilot.",
+     "hint": "High-tech aircraft with no pilot"
+    }
+   ],
+   [
+    {
+     "p": 12688884,
+     "f": "50 60",
+     "s": "这 座 城市 的 经济 非常 发达 。",
+     "e": "This city's economy is highly developed.",
+     "hint": "A city with a booming economy"
+    },
+    {
+     "p": 16988514,
+     "f": "40 55",
+     "s": "这 座 大 桥 还 在 建设 中 。",
+     "e": "This big bridge is still under construction.",
+     "hint": "Bridge still being built"
+    },
+    {
+     "p": 8439004,
+     "f": "50 50",
+     "s": "这 只 机器 手 是 新 研发 的 。",
+     "e": "This robot hand is newly developed.",
+     "hint": "A newly developed robot hand"
+    }
+   ]
+  ]
+ },
+ "t9u5": {
+  "lead": {
+   "p": 6615070,
+   "f": "50 50"
+  },
+  "story": {
+   "p": 8952405,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 9849308,
+     "f": "55 50",
+     "s": "她 正在 设计 一 条 新 裙子 。",
+     "e": "She is designing a new dress.",
+     "hint": "Designing a new dress"
+    },
+    {
+     "p": 19701833,
+     "f": "50 50",
+     "s": "这 座 老 房子 的 木头 结构 很 复杂 。",
+     "e": "The wooden structure of this old building is very complex.",
+     "hint": "Old building's complicated wooden structure"
+    },
+    {
+     "p": 9618126,
+     "f": "50 55",
+     "s": "他 把 这些 小 块 组合 在 一起 。",
+     "e": "He is putting these little pieces together.",
+     "hint": "Fitting the small pieces together"
+    }
+   ],
+   [
+    {
+     "p": 7502551,
+     "f": "35 50",
+     "s": "这个 乐队 由 四 个 年轻人 组成 。",
+     "e": "This band is made up of four young people.",
+     "hint": "A band of four young people"
+    },
+    {
+     "p": 9153308,
+     "f": "45 55",
+     "s": "下 象棋 的 时候 要 集中 精神 。",
+     "e": "When you play Chinese chess you have to concentrate.",
+     "hint": "Chess needs your full attention"
+    },
+    {
+     "p": 18506746,
+     "f": "50 55",
+     "s": "孩子们 穿 着 统一 的 衣服 坐 车 。",
+     "e": "The children are on the bus, all dressed the same.",
+     "hint": "Children in matching clothes on a bus"
+    }
+   ]
+  ]
+ },
+ "t9u6": {
+  "lead": {
+   "p": 6249385,
+   "f": "45 55"
+  },
+  "story": {
+   "p": 6892910,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 19789689,
+     "f": "50 50",
+     "s": "树 上 结 了 很多 橘子 。",
+     "e": "The tree has borne lots of tangerines.",
+     "hint": "Tree covered in tangerines"
+    },
+    {
+     "p": 19193698,
+     "f": "50 60",
+     "s": "这 座 古老 的 塔 至今 还 在 。",
+     "e": "This ancient tower is still standing today.",
+     "hint": "Ancient tower still standing"
+    },
+    {
+     "p": 11058301,
+     "f": "55 55",
+     "s": "他 在 方 桌 上 打 麻将 。",
+     "e": "He is playing mahjong at a square table.",
+     "hint": "Mahjong at a square table"
+    }
+   ],
+   [
+    {
+     "p": 7414284,
+     "f": "50 50",
+     "s": "甲 方 和 乙 方 高兴 地 握手 。",
+     "e": "Party A and Party B happily shake hands.",
+     "hint": "The two parties shake hands"
+    },
+    {
+     "p": 19429113,
+     "f": "50 55",
+     "s": "这 座 花园 每 天 对 游客 开放 。",
+     "e": "This garden is open to visitors every day.",
+     "hint": "Garden open to visitors daily"
+    },
+    {
+     "p": 20270352,
+     "f": "50 60",
+     "s": "种 茶 是 这里 最 重要 的 产业 。",
+     "e": "Growing tea is the most important industry here.",
+     "hint": "Tea is the main local industry"
+    }
+   ]
+  ]
+ }
+}

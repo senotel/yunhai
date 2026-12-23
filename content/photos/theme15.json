@@ -1,0 +1,351 @@
+{
+ "cover": "t15u5",
+ "t15u1": {
+  "lead": {
+   "p": 18672925,
+   "f": "50 50"
+  },
+  "story": {
+   "p": 2307566,
+   "f": "50 45"
+  },
+  "pics": [
+   [
+    {
+     "p": 7846316,
+     "f": "45 60",
+     "s": "安静 的 胡同 里 有 一 棵 红色 的 树 。",
+     "e": "There is a red tree in the quiet hutong.",
+     "hint": "A red tree in a quiet alley"
+    },
+    {
+     "p": 18308331,
+     "f": "50 55",
+     "s": "博物馆 里 放 着 两 个 黄色 的 碗 。",
+     "e": "Two yellow bowls are on display in the museum.",
+     "hint": "Two yellow bowls in a museum"
+    },
+    {
+     "p": 7364046,
+     "f": "55 60",
+     "s": "孩子 的 手 里 有 一 小 块 黄金 。",
+     "e": "The child has a small piece of gold in their hand.",
+     "hint": "A little gold in a child's hand"
+    }
+   ],
+   [
+    {
+     "p": 19208265,
+     "f": "50 50",
+     "s": "老 师傅 用 刀 做 木头 工艺 。",
+     "e": "The old craftsman works the wood with a knife.",
+     "hint": "Craftsman carving wood with a knife"
+    },
+    {
+     "p": 14644618,
+     "f": "50 70",
+     "s": "这 座 古老 的 建筑 有 金色 的 屋顶 。",
+     "e": "This ancient building has a golden roof.",
+     "hint": "Ancient building with a golden roof"
+    },
+    {
+     "p": 18506160,
+     "f": "50 45",
+     "s": "老 墙 上 还 保留 着 一 扇 旧 窗户 。",
+     "e": "The old wall has kept one of its old windows.",
+     "hint": "Old wall still has its window"
+    }
+   ]
+  ]
+ },
+ "t15u2": {
+  "lead": {
+   "p": 19100153,
+   "f": "45 50"
+  },
+  "story": {
+   "p": 9788053,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 19857796,
+     "f": "50 50",
+     "s": "工人 们 正在 修建 一 座 大 桥 。",
+     "e": "The workers are building a big bridge.",
+     "hint": "Workers building a big bridge"
+    },
+    {
+     "p": 20113952,
+     "f": "35 50",
+     "s": "广场 上 ， 妈妈 带 着 孩子 玩 。",
+     "e": "A mother is playing with her children in the square.",
+     "hint": "Mum and kids playing in the square"
+    },
+    {
+     "p": 17940375,
+     "f": "40 45",
+     "s": "河 对面 是 一 座 现代化 的 城市 。",
+     "e": "Across the river stands a modernised city.",
+     "hint": "A modern city across the river"
+    }
+   ],
+   [
+    {
+     "p": 20020519,
+     "f": "50 45",
+     "s": "这里 正在 建造 一 座 新 的 高楼 。",
+     "e": "A new tower block is going up here.",
+     "hint": "A new tower block going up"
+    },
+    {
+     "p": 20100794,
+     "f": "50 60",
+     "s": "这 条 老 街 人 来 人 往 ， 十分 繁荣 。",
+     "e": "This old street is busy and thriving.",
+     "hint": "Old street, busy and thriving"
+    },
+    {
+     "p": 19694174,
+     "f": "50 50",
+     "s": "石头 上 记载 着 很 久 以前 的 事情 。",
+     "e": "Things from long ago are recorded on the stone.",
+     "hint": "Long-ago events recorded on stone"
+    }
+   ]
+  ]
+ },
+ "t15u3": {
+  "lead": {
+   "p": 20123735,
+   "f": "55 45"
+  },
+  "story": {
+   "p": 19364191,
+   "f": "55 40"
+  },
+  "pics": [
+   [
+    {
+     "p": 15241740,
+     "f": "50 55",
+     "s": "门 上 贴 着 两 个 红色 的 福 字 。",
+     "e": "Two red 'fu' characters are stuck on the door.",
+     "hint": "Two red 'fu' signs on a door"
+    },
+    {
+     "p": 7363760,
+     "f": "50 60",
+     "s": "茶 杯 旁边 放 着 两 包 压岁钱 。",
+     "e": "Two packets of New Year money lie beside the teacup.",
+     "hint": "Two New Year money packets by the tea"
+    },
+    {
+     "p": 20260655,
+     "f": "55 35",
+     "s": "人们 在 街 上 举 着 一 条 金色 的 龙 。",
+     "e": "People are holding up a golden dragon in the street.",
+     "hint": "A golden dragon carried down the street"
+    }
+   ],
+   [
+    {
+     "p": 12738544,
+     "f": "50 50",
+     "s": "这些 包子 都 是 手工 包 的 。",
+     "e": "These buns are all made by hand.",
+     "hint": "Buns all folded by hand"
+    },
+    {
+     "p": 16569160,
+     "f": "50 50",
+     "s": "年夜饭 太 多 了 ， 桌子 都 放 不 下 。",
+     "e": "There's so much New Year's Eve dinner that the table can't hold it.",
+     "hint": "Too much New Year's dinner for the table"
+    },
+    {
+     "p": 20063687,
+     "f": "50 50",
+     "s": "晚上 ， 五颜六色 的 灯 都 亮 了 。",
+     "e": "At night the colourful lanterns are all lit.",
+     "hint": "Colourful lanterns lit up at night"
+    }
+   ]
+  ]
+ },
+ "t15u4": {
+  "lead": {
+   "p": 14035879,
+   "f": "50 50"
+  },
+  "story": {
+   "p": 5975971,
+   "f": "50 40"
+  },
+  "pics": [
+   [
+    {
+     "p": 5714052,
+     "f": "60 55",
+     "s": "秋天 ， 不少 人 来 游览 长城 。",
+     "e": "In autumn plenty of people come to tour the Great Wall.",
+     "hint": "Autumn visitors touring the Great Wall"
+    },
+    {
+     "p": 4150916,
+     "f": "50 45",
+     "s": "店 里 的 花茶 丰富多彩 ， 一 瓶 一 瓶 的 。",
+     "e": "The shop's flower teas come in every variety, jar after jar.",
+     "hint": "Jars of flower tea, rich and varied"
+    },
+    {
+     "p": 18886724,
+     "f": "35 50",
+     "s": "六 周年 的 蛋糕 上 点 着 蜡烛 。",
+     "e": "The candle is lit on the sixth-anniversary cake.",
+     "hint": "Candle lit on a sixth-anniversary cake"
+    }
+   ],
+   [
+    {
+     "p": 18155603,
+     "f": "50 60",
+     "s": "乡村 的 黄色 房子 后面 都 是 树 。",
+     "e": "Behind the yellow village houses it is all trees.",
+     "hint": "Yellow village houses backed by trees"
+    },
+    {
+     "p": 16325361,
+     "f": "50 60",
+     "s": "故乡 的 山 很 绿 ， 山 上 常常 有 雾 。",
+     "e": "The hills of home are green and often misty.",
+     "hint": "Green, misty hills of home"
+    },
+    {
+     "p": 5848595,
+     "f": "45 55",
+     "s": "烤鸭 是 北京 最 有名 的 特产 。",
+     "e": "Roast duck is Beijing's most famous speciality.",
+     "hint": "Roast duck, Beijing's famous speciality"
+    }
+   ]
+  ]
+ },
+ "t15u5": {
+  "lead": {
+   "p": 9478289,
+   "f": "50 45"
+  },
+  "story": {
+   "p": 10611765,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 13816958,
+     "f": "50 40",
+     "s": "白 胡子 老人 正在 写 书法 。",
+     "e": "The old man with a white beard is doing calligraphy.",
+     "hint": "White-bearded man doing calligraphy"
+    },
+    {
+     "p": 5709691,
+     "f": "50 50",
+     "s": "纸 上 放 着 一 排 新 毛笔 。",
+     "e": "A row of new brushes is lying on the paper.",
+     "hint": "Row of new brushes on paper"
+    },
+    {
+     "p": 8844014,
+     "f": "60 50",
+     "s": "她 正在 画 一 张 有 竹子 的 国画 。",
+     "e": "She is painting a traditional Chinese picture with bamboo in it.",
+     "hint": "Painting a Chinese picture with bamboo"
+    }
+   ],
+   [
+    {
+     "p": 7596845,
+     "f": "50 55",
+     "s": "他 喝 茶 很 讲究 ， 茶 杯 都 很 小 。",
+     "e": "He is particular about his tea: the cups are all tiny.",
+     "hint": "Fussy about tea, with tiny cups"
+    },
+    {
+     "p": 6348104,
+     "f": "50 60",
+     "s": "她 双手 拿 着 要 赠送 的 小 礼物 。",
+     "e": "She holds in both hands the little present she is about to give.",
+     "hint": "Small present held out in both hands"
+    },
+    {
+     "p": 16030679,
+     "f": "50 50",
+     "s": "扇子 上 写 着 一 篇 经典 的 古 文 。",
+     "e": "A classic piece of old prose is written on the fan.",
+     "hint": "A classic old text on a fan"
+    }
+   ]
+  ]
+ },
+ "t15u6": {
+  "lead": {
+   "p": 4445240,
+   "f": "55 55"
+  },
+  "story": {
+   "p": 5709693,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 6712954,
+     "f": "55 55",
+     "s": "爷爷 教 孙子 做 鸟笼 ， 一 代 教 一 代 。",
+     "e": "Grandpa teaches his grandson to make birdcages, one generation teaching the next.",
+     "hint": "Grandpa passing birdcage-making to grandson"
+    },
+    {
+     "p": 19397216,
+     "f": "50 35",
+     "s": "这 座 塔 的 历史 非常 悠久 。",
+     "e": "This pagoda has a very long history.",
+     "hint": "A pagoda with a very long history"
+    },
+    {
+     "p": 6621008,
+     "f": "70 45",
+     "s": "他 手 里 拿 着 印刷 用 的 字 。",
+     "e": "He is holding type used for printing.",
+     "hint": "Holding metal type for printing"
+    }
+   ],
+   [
+    {
+     "p": 10577279,
+     "f": "60 40",
+     "s": "她 表演 的 是 中华 传统 艺术 。",
+     "e": "What she performs is a traditional Chinese art.",
+     "hint": "She performs a traditional Chinese art"
+    },
+    {
+     "p": 17642882,
+     "f": "45 40",
+     "s": "这 个 年代 久远 的 军人 是 用 土 做 的 。",
+     "e": "This soldier from a far-off age is made of clay.",
+     "hint": "A clay soldier from long ago"
+    },
+    {
+     "p": 5691909,
+     "f": "50 45",
+     "s": "奶奶 把 宝贵 的 经验 教 给 孙女 。",
+     "e": "Grandma passes her precious know-how on to her granddaughter.",
+     "hint": "Grandma teaching granddaughter her precious know-how"
+    }
+   ]
+  ]
+ }
+}

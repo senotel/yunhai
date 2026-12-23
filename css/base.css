@@ -41,7 +41,18 @@ p{text-wrap:pretty}
 :lang(zh-CN){font-family:Geist,var(--zh)}
 :focus-visible{outline:2.5px solid var(--tint);outline-offset:3px}main{overflow-x:clip}main:focus{outline:0}
 .ic{width:1.25em;height:1.25em;fill:currentColor;display:block;flex:none}
-.em{display:block;width:100%;height:auto;user-select:none}
+/* photographs: the only pictures and the only colour. One frame everywhere: 3:2 (2:1 where room is short, never tighter), r-lg, a hairline so pale photos keep their edge */
+.photo{position:relative;display:block;overflow:hidden;isolation:isolate;aspect-ratio:3/2;border-radius:var(--r-lg);background:var(--c,var(--fill2));user-select:none;-webkit-user-select:none}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .7s var(--ease)}.photo.in img,.photo .lo{opacity:1}.photo .lo{filter:blur(12px);scale:1.12}
+.photo::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 .5px light-dark(#00000024,#ffffff29);pointer-events:none}
+.photo.th{aspect-ratio:1;width:44px;flex:none;border-radius:var(--r-sm)}.photo.two{aspect-ratio:2/1}.photo.two img{object-position:50% 20%}
+/* medal: a ring and a photo, nothing drawn. Earned is gold and in colour; until then it waits in silver and the ring fills in ink */
+.medal{position:relative;display:block;aspect-ratio:1;width:58px;flex:none}.medal svg{position:absolute;inset:0;width:100%;height:100%;rotate:-90deg;overflow:visible}
+.medal circle{fill:none;stroke:var(--fill2);stroke-width:1.5}.medal .v{stroke:var(--ink);stroke-linecap:round}.medal.on .v{stroke:var(--gold);stroke-width:2}
+.medal .photo{position:absolute;inset:9%;width:auto;border-radius:50%;background:var(--fill)}.medal:not(.on) .photo img{filter:grayscale(1);opacity:.32}
+.medal .photo::after{box-shadow:inset 0 0 0 .5px light-dark(#00000024,#ffffff29),inset 0 1.5px 1px -.5px #ffffff73,inset 0 -8px 10px -8px #0000008c}
+.medal.xl{width:148px}.medal.xl circle{stroke-width:1}.medal.xl .v{stroke-width:1.25}.medal.s{width:36px}.medal.s .photo{inset:11%}
+.mono{display:grid;place-items:center;flex:none;width:36px;height:36px;border-radius:50%;background:var(--fill2);color:var(--ink2);font:500 17px/1 Geist,var(--zh);font-style:normal}
 .en,.sub,.pos{color:var(--muted)}.num{font-variant-numeric:tabular-nums}
 
 /* Wall: folded silver, no colour. Quiet relief for the glass to bend; it dims further inside a lesson */
@@ -98,7 +109,7 @@ body{--z:1}body[data-size=s]{--z:.88}body[data-size=l]{--z:1.18}
 .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
 .say,.star{font-size:17px;width:44px;height:44px;border-radius:50%;display:inline-grid;place-items:center;color:var(--ink);background:var(--fill);flex:none;transition:transform var(--d-base) var(--spring-soft),color var(--d-fast)}
 .say:active,.star:active{transform:scale(.9);transition-duration:var(--d-press)}
-.say.on{transform:scale(1.1)}.say.slow{font-size:14px;font-weight:500;font-variant-numeric:tabular-nums}.star{color:var(--faint)}.star[aria-pressed=true]{color:var(--gold)}.star[aria-pressed=true] .ic{animation:pop var(--d-slow) var(--spring)}.says{display:flex;gap:8px;align-items:center}
+.say.on{transform:scale(1.1)}.say.slow{font-size:13px;font-weight:500;letter-spacing:-.01em}.star{color:var(--faint)}.star[aria-pressed=true]{color:var(--gold)}.star[aria-pressed=true] .ic{animation:pop var(--d-slow) var(--spring)}.says{display:flex;gap:8px;align-items:center}
 .wait{padding:40vh 24px;text-align:center;color:var(--muted)}
 
 /* ---------- Lists, the way Settings does them ---------- */
@@ -107,7 +118,7 @@ body{--z:1}body[data-size=s]{--z:.88}body[data-size=l]{--z:1.18}
 .nodes li>button:focus-visible,.nodes li>a:focus-visible{outline-offset:-3px;border-radius:var(--r-md)}
 .nodes li{display:flex;align-items:center}.nodes li+li{box-shadow:inset 0 .5px 0 var(--line)}
 .nodes li>:first-child{flex:1;display:flex;align-items:center;gap:14px;min-height:62px;padding:9px 16px;text-align:left}.nodes li>button{width:100%}
-.nodes span{flex:1;line-height:1.3}.nodes b{font-weight:500;letter-spacing:-.01em}.nodes small{display:block;color:var(--muted);font-size:var(--t-sm)}.nodes .em{width:36px;flex:none}
+.nodes span{flex:1;line-height:1.3}.nodes b{font-weight:500;letter-spacing:-.01em}.nodes small{display:block;color:var(--muted);font-size:var(--t-sm)}.nodes .photo,.nodes .medal{flex:none}
 .nodes .ic{color:var(--faint);width:17px;height:17px}.nodes em{font-style:normal;color:var(--good)}.nodes em .ic{color:inherit;width:21px;height:21px}.nodes em.n{color:var(--muted);font-variant-numeric:tabular-nums}.nodes .next b{color:var(--tint)}.nodes button:disabled{opacity:.45}
 .nodes button,.nodes a{transition:background var(--d-fast)}.nodes button:active,.nodes a:active{background:var(--fill)}.none{padding:22px;color:var(--muted)}
 .sq{width:38px;height:38px;border-radius:var(--r-sm);display:grid;place-items:center;flex:none;background:var(--fill)}.nodes .sq .ic{width:21px;height:21px;color:var(--ink)}
@@ -132,7 +143,7 @@ translate:0 105%;transition:translate var(--d-base) var(--ease-in),overlay var(-
 #toast{position:fixed;z-index:60;top:max(12px,env(safe-area-inset-top));left:50%;translate:-50% -90px;display:flex;align-items:center;gap:10px;width:max-content;max-width:calc(100vw - 32px);padding:12px 20px;border-radius:var(--r-full);font-weight:500;font-size:15px;background:light-dark(#1c1c1e,#f4f4f5);color:light-dark(#fff,#111112);box-shadow:inset 0 1px 0 #ffffff29,0 16px 34px -14px var(--shade);opacity:0;scale:.92;transition:translate var(--d-slow) var(--spring-soft),scale var(--d-slow) var(--spring-soft),opacity var(--d-fast);pointer-events:none}#toast.on{translate:-50% 0;scale:1;opacity:1}#toast .ic{color:light-dark(#49d990,#12804b);width:16px}
 
 /* ---------- Panels and settings pieces ---------- */
-h1.mid{text-align:center;font-size:var(--t-lg);letter-spacing:-.02em;margin:-4px 54px 18px}.ask2{text-align:center;display:grid;gap:8px;padding-top:6px}.ask2 h1{font-size:27px}.ask2 p{font-size:var(--t-md);color:var(--muted);text-wrap:balance}.inner .ask2 .btn.wide{margin:12px 0 0}.inner .ask2 .btn.soft{margin:0}.dialog .x{display:none}
+h1.mid{text-align:center;font-size:var(--t-lg);letter-spacing:-.02em;margin:-4px 54px 18px}.ask2{text-align:center;display:grid;gap:8px;padding-top:6px}.ask2 h1{font-size:27px}.ask2 p{font-size:var(--t-md);color:var(--muted);text-wrap:balance}.inner .ask2 .btn.wide{margin:12px 0 0}.inner .ask2 .btn.soft{margin:0}.dialog .x{display:none}.prog{width:128px;height:6px;margin:6px auto 14px;border-radius:3px;background:var(--fill2);overflow:hidden}.prog i{display:block;height:100%;border-radius:3px;background:var(--ink)}
 .tk{display:grid;justify-items:center;font-size:17px;line-height:1.1}.tk small{font-size:11px!important;line-height:1}.dot{width:24px;height:24px;border-radius:50%;box-shadow:inset 0 0 0 2px var(--faint);transition:box-shadow var(--d-base) var(--spring-soft);flex:none}.pick [aria-pressed=true] .dot{box-shadow:inset 0 0 0 8px var(--ink)}
 .switch{width:52px;height:32px;border-radius:99px;background:var(--fill2);position:relative;transition:background var(--d-base);flex:none}.switch::after{content:"";position:absolute;inset:3px auto 3px 3px;width:26px;border-radius:50%;background:#fff;box-shadow:0 3px 8px #0003,0 0 0 .5px #0001;transition:translate var(--d-slow) var(--spring-soft)}[aria-checked=true] .switch{background:var(--good-fill)}[aria-checked=true] .switch::after{translate:20px 0}
 .speed{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:14px;padding:40px 18px 18px}.slide{position:relative;flex:1}.slide output{position:absolute;bottom:34px;left:calc(14px + (100% - 28px)*var(--f,0));translate:-50% 0;padding:3px 10px;border-radius:10px;background:var(--ink);color:var(--paper);font-weight:500;font-variant-numeric:tabular-nums}

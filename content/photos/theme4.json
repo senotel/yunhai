@@ -1,0 +1,351 @@
+{
+ "cover": "t4u3",
+ "t4u1": {
+  "lead": {
+   "p": 5200771,
+   "f": "50 50"
+  },
+  "story": {
+   "p": 8952015,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 6943445,
+     "f": "50 50",
+     "s": "夜 里 他 躺 在 床 上 ， 又 失眠 了 。",
+     "e": "He is lying in bed at night, unable to sleep again.",
+     "hint": "Lying awake in bed at night"
+    },
+    {
+     "p": 19277594,
+     "f": "50 50",
+     "s": "厨房 里 ， 几 位 师傅 正 忙碌 着 。",
+     "e": "In the kitchen, several cooks are hard at work.",
+     "hint": "Busy cooks in a kitchen"
+    },
+    {
+     "p": 6271479,
+     "f": "50 50",
+     "s": "他 很 闲 ， 躺 在 树 下 睡觉 。",
+     "e": "He has nothing to do, so he is lying under a tree asleep.",
+     "hint": "An idle man asleep under a tree"
+    }
+   ],
+   [
+    {
+     "p": 7295825,
+     "f": "50 50",
+     "s": "这 个 调皮 的 孩子 伸 出 了 舌头 。",
+     "e": "This cheeky child is sticking out his tongue.",
+     "hint": "A cheeky child with his tongue out"
+    },
+    {
+     "p": 5905968,
+     "f": "50 50",
+     "s": "她 很 勤奋 ， 对 着 电脑 认真 学习 。",
+     "e": "She is hard-working, studying seriously at her computer.",
+     "hint": "A diligent girl studying at a laptop"
+    },
+    {
+     "p": 8500313,
+     "f": "55 60",
+     "s": "他 很 独立 ， 自己 坐 着 穿 鞋 。",
+     "e": "He is very independent, sitting there putting on his own shoes.",
+     "hint": "An independent boy doing up his own shoes"
+    }
+   ]
+  ]
+ },
+ "t4u2": {
+  "lead": {
+   "p": 18200381,
+   "f": "55 25"
+  },
+  "story": {
+   "p": 14749365,
+   "f": "50 45"
+  },
+  "pics": [
+   [
+    {
+     "p": 10560787,
+     "f": "50 50",
+     "s": "这 个 孩子 正 专心 地 写 汉字 。",
+     "e": "This child is concentrating on writing Chinese characters.",
+     "hint": "A child absorbed in writing characters"
+    },
+    {
+     "p": 15307255,
+     "f": "45 45",
+     "s": "火车 到 了 ， 人们 急忙 往 外 走 。",
+     "e": "The train has arrived and people are hurrying out.",
+     "hint": "People hurrying along a station platform"
+    },
+    {
+     "p": 8004546,
+     "f": "50 50",
+     "s": "哎呀 ， 咖啡 都 掉 在 桌子 上 了 ！",
+     "e": "Oh no, the coffee has all spilt on the table!",
+     "hint": "Oh dear: coffee beans spilt on the table"
+    }
+   ],
+   [
+    {
+     "p": 5907584,
+     "f": "50 50",
+     "s": "做 面条 的 人 动作 非常 熟练 。",
+     "e": "Whoever is making these noodles is very skilled.",
+     "hint": "Practised hands making noodles"
+    },
+    {
+     "p": 5383778,
+     "f": "50 50",
+     "s": "这 面 墙 难度 很 高 ， 他 还 在 往 上 爬 。",
+     "e": "This wall is very difficult, but he is still climbing.",
+     "hint": "Climbing a very difficult wall"
+    },
+    {
+     "p": 6140995,
+     "f": "55 70",
+     "s": "车 出 了 毛病 ， 他 只 好 停 在 路 边 。",
+     "e": "Something has gone wrong with the car, so he has had to stop by the road.",
+     "hint": "A broken-down car by the roadside"
+    }
+   ]
+  ]
+ },
+ "t4u3": {
+  "lead": {
+   "p": 4240092,
+   "f": "50 50"
+  },
+  "story": {
+   "p": 8327719,
+   "f": "50 30"
+  },
+  "pics": [
+   [
+    {
+     "p": 17164230,
+     "f": "20 40",
+     "s": "小 猫 站 在 窗户 旁边 ， 好奇 地 往 上 看 。",
+     "e": "The cat stands by the window, looking up curiously.",
+     "hint": "A curious cat by the window, looking up"
+    },
+    {
+     "p": 18449565,
+     "f": "35 50",
+     "s": "这 只 八 条 腿 的 动物 看 起来 很 可怕 。",
+     "e": "This eight-legged creature looks rather frightening.",
+     "hint": "A scary eight-legged creature"
+    },
+    {
+     "p": 19966000,
+     "f": "50 50",
+     "s": "山 下 的 河 十分 平静 。",
+     "e": "The river below the mountains is perfectly calm.",
+     "hint": "A calm river beneath the mountains"
+    }
+   ],
+   [
+    {
+     "p": 12623914,
+     "f": "50 50",
+     "s": "这 只 猫 很 胆小 ， 藏 在 被子 下面 。",
+     "e": "This cat is timid and is hiding under the duvet.",
+     "hint": "A timid cat hiding under the duvet"
+    },
+    {
+     "p": 5020806,
+     "f": "50 50",
+     "s": "下雨 的 晚上 ， 街 上 的 灯 很 模糊 。",
+     "e": "On a rainy evening the street lights are a blur.",
+     "hint": "Blurred street lights on a rainy night"
+    },
+    {
+     "p": 7522172,
+     "f": "30 50",
+     "s": "老人 独自 坐 在 海 边 的 长 椅子 上 。",
+     "e": "An old man sits alone on a bench by the sea.",
+     "hint": "A man alone on a seaside bench"
+    }
+   ]
+  ]
+ },
+ "t4u4": {
+  "lead": {
+   "p": 1378406,
+   "f": "50 50"
+  },
+  "story": {
+   "p": 15679989,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 18764129,
+     "f": "50 50",
+     "s": "听说 找 到 这 种 草 的 人 会 很 幸运 。",
+     "e": "They say whoever finds this kind of clover will be lucky.",
+     "hint": "A lucky four-leaf clover"
+    },
+    {
+     "p": 9565998,
+     "f": "65 45",
+     "s": "这 种 游戏 真 刺激 ， 人 都 在 空 中 ！",
+     "e": "This kind of ride is a real thrill: everyone is up in the air!",
+     "hint": "A thrilling roller coaster ride"
+    },
+    {
+     "p": 7339492,
+     "f": "50 50",
+     "s": "为了 减轻 疼痛 ， 她 在 腿 上 贴 了 东西 。",
+     "e": "To ease the pain, she has had something stuck on her leg.",
+     "hint": "Tape on a painful knee"
+    }
+   ],
+   [
+    {
+     "p": 19924293,
+     "f": "50 50",
+     "s": "这 只 鸟 的 目光 很 冷 ， 一直 看 着 你 。",
+     "e": "This bird has a cold gaze and keeps staring at you.",
+     "hint": "An owl with a stern stare"
+    },
+    {
+     "p": 7363706,
+     "f": "50 75",
+     "s": "奶奶 和 孙女 拿 着 红包 微笑 。",
+     "e": "Grandma and her granddaughter are smiling, red envelopes in hand.",
+     "hint": "Grandma and granddaughter smiling with red envelopes"
+    },
+    {
+     "p": 19063300,
+     "f": "50 50",
+     "s": "小 树 从 楼梯 里 长 出来 ， 真 是 奇迹 。",
+     "e": "A little tree growing out of the steps: a real miracle.",
+     "hint": "A tiny tree growing out of stone steps"
+    }
+   ]
+  ]
+ },
+ "t4u5": {
+  "lead": {
+   "p": 18497739,
+   "f": "50 50"
+  },
+  "story": {
+   "p": 5975975,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 18054177,
+     "f": "50 50",
+     "s": "人们 把 愿望 挂 在 了 树 上 ， 一 片 红色 。",
+     "e": "People have hung their wishes in the tree: a sea of red.",
+     "hint": "Red wish ribbons hanging in a tree"
+    },
+    {
+     "p": 19787364,
+     "f": "50 50",
+     "s": "比赛 开始 了 ， 他们 全力 往 前 跑 。",
+     "e": "The race has started and they are running flat out.",
+     "hint": "Sprinters giving it everything at the start"
+    },
+    {
+     "p": 7592442,
+     "f": "50 50",
+     "s": "她 的 身体 真 灵活 ， 脚 能 碰 到 头 。",
+     "e": "Her body is so flexible that her feet can touch her head.",
+     "hint": "So flexible her feet touch her head"
+    }
+   ],
+   [
+    {
+     "p": 18316818,
+     "f": "50 50",
+     "s": "小 狗 张 着 嘴 ， 表情 很 好笑 。",
+     "e": "The little dog has its mouth open and a very funny expression.",
+     "hint": "A pug with a funny expression"
+    },
+    {
+     "p": 19451304,
+     "f": "45 50",
+     "s": "图书馆 里 很 静 ， 她 在 看 书 。",
+     "e": "It is quiet in the library, and she is reading.",
+     "hint": "Reading in a quiet library"
+    },
+    {
+     "p": 11249182,
+     "f": "50 50",
+     "s": "两 只 狗 都 在 尽力 拉 绳子 。",
+     "e": "Both dogs are pulling on the rope as hard as they can.",
+     "hint": "Two dogs straining at a rope"
+    }
+   ]
+  ]
+ },
+ "t4u6": {
+  "lead": {
+   "p": 15653707,
+   "f": "50 50"
+  },
+  "story": {
+   "p": 15420518,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 15228890,
+     "f": "50 50",
+     "s": "黑色 的 小 狗 正在 草地 上 追 球 。",
+     "e": "The little black dog is chasing a ball across the grass.",
+     "hint": "A black dog chasing a ball"
+    },
+    {
+     "p": 18704915,
+     "f": "50 50",
+     "s": "猫 躺 在 那儿 ， 享受 着 下午 的 太阳 。",
+     "e": "The cat is lying there, enjoying the afternoon sun.",
+     "hint": "A cat enjoying the afternoon sun"
+    },
+    {
+     "p": 12529502,
+     "f": "50 50",
+     "s": "音乐 会 上 ， 大家 疯狂 地 举 着 手 。",
+     "e": "At the concert, everyone has their hands up and is going wild.",
+     "hint": "A concert crowd going wild"
+    }
+   ],
+   [
+    {
+     "p": 4442651,
+     "f": "50 50",
+     "s": "这 只 狗 长 得 有点儿 丑 ， 但 很 可爱 。",
+     "e": "This dog is a bit ugly, but very lovable.",
+     "hint": "A slightly ugly but lovable bulldog"
+    },
+    {
+     "p": 7364082,
+     "f": "50 50",
+     "s": "人们 相信 这些 红色 的 东西 能 带来 好运 。",
+     "e": "People believe these red things bring good luck.",
+     "hint": "Red decorations meant to bring luck"
+    },
+    {
+     "p": 6275764,
+     "f": "50 50",
+     "s": "这些 穿 黄色 衣服 的 人 都 迷 上 了 足球 。",
+     "e": "These people in yellow are all mad about football.",
+     "hint": "Football-mad fans dressed in yellow"
+    }
+   ]
+  ]
+ }
+}

@@ -1,8 +1,9 @@
 import { state, save, today } from './store.js';
 import { speak, loadVoice, warm } from './audio.js';
 import { isPunct, NODES, CHARS } from './exercises.js';
-import { code, sceneHTML } from './scene.js';
 import { icon } from './icons.js';
+import { streaks } from './streak.js';
+import { fades } from './learn-memory.js';
 
 export const $ = (s, r = document) => r.querySelector(s);
 export const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -16,12 +17,12 @@ export const D = { outline: [], words: [], dict: {}, byKey: {}, byWord: {}, unit
 const memo = {};
 async function getJSON(u) { const r = await fetch(u); if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); }
 const once = u => memo[u] ||= getJSON(u).catch(e => { delete memo[u]; throw e; });
-const pics = {}, loadArt = n => once(`art/${n}.json`).then(o => Object.assign(pics, o));
-export const loadTheme = n => Promise.all([once(`data/theme${n}.json`), loadArt(n), loadVoice(n)]).then(([t]) => t);
+export const loadTheme = n => { loadArt(n); return Promise.all([once(`data/theme${n}.json`), loadVoice(n)]).then(([t]) => t); };
 export const loadMore = n => Promise.all([once(`data/more${n}.json`), loadVoice(n)]).then(([m]) => m);
 export const loadStrokes = n => once(`data/strokes${n}.json`);
 export async function loadCourse() {
-  [D.outline, D.words, D.dict] = await Promise.all(['outline', 'words', 'dict'].map(f => getJSON(`data/${f}.json`)).concat(loadArt('core')));
+  [D.outline, D.words, D.dict] = await Promise.all(['outline', 'words', 'dict'].map(f => getJSON(`data/${f}.json`)));
+  loadArt('core');
   loadVoice(0).then(() => warm('common'));
   D.words.forEach(w => { D.byKey[w.k] = w; D.byWord[w.w] ||= w; });
   D.outline.forEach(t => t.units.forEach(u => { u.th = t.n; u.i = D.units.length; D.units.push(u); D.unit[u.id] = u; }));
@@ -33,15 +34,35 @@ export const nodeOf = id => { const n = id.split('.')[1]; return [...NODES, CHAR
 export const after = id => { if (id.endsWith('.c')) return nextId(); const u = D.unit[id.split('.')[0]], ids = nodeIds(u), i = ids.indexOf(id); return ids[i + 1] || (D.units[u.i + 1] ? D.units[u.i + 1].id + '.l1' : null); };
 export const nextId = () => { for (const u of D.units) for (const id of nodeIds(u)) if (!done(id)) return id; return null; };
 export const nodeTitle = (u, n) => n.type === 'talk' ? u.talks[+n.n[1] - 1] : n.type === 'story' ? u.story : n.t;
-export const dueCards = () => { const now = Date.now(); return Object.entries(state.cards).filter(([k, c]) => D.byKey[k] && c.due <= now).sort((a, b) => a[1].due - b[1].due).map(([k]) => k); };
+// due now, leaving out words a lesson already went over today (card.r)
+export const dueCards = () => { const now = Date.now(), day = today(now); return Object.entries(state.cards).filter(([k, c]) => D.byKey[k] && c.due <= now && !(c.r && today(c.r) === day)).sort((a, b) => a[1].due - b[1].due).map(([k]) => k); };
 
 /* ---------- pieces of screen ---------- */
-export const art = e => { const p = pics[code(e)]; return p ? 'data:image/webp;base64,' + p : ''; };
-export const img = (e, cls = '') => `<img class="em ${cls}" src="${art(e)}" alt="" width="256" height="256" draggable="false">`;
-export const picture = (p, alt) => sceneHTML(p, art, alt);
+/* ---------- photographs ----------
+   Text never waits for pictures. art/core.json holds a small square of every unit's opening photo, art/N.json the lesson photos of section N.
+   A frame shows the photo's own colour (and the small square, softened, when there is one) until its pack lands, then the photo fades over it. */
+const PACK = { core: {} }, uri = b => 'data:image/webp;base64,' + b, small = id => PACK.core[id], large = id => { for (const n in PACK) if (n !== 'core' && PACK[n][id]) return PACK[n][id]; };
+const tag = (b, cls = '') => `<img${cls} src="${uri(b)}" alt="" draggable="false" decoding="async">`;
+function develop() {
+  $$('.photo[data-p]').forEach(el => {
+    const b = el.matches('.th') ? small(el.dataset.p) : large(el.dataset.p); if (!b) return;
+    el.removeAttribute('data-p'); const i = new Image(); i.alt = ''; i.draggable = false; i.src = uri(b);
+    const show = () => { el.append(i); void i.offsetWidth; el.classList.add('in'); }; i.decode().then(show, show);
+  });
+}
+// a pack that fails is asked for again a few times; until then the colour stays, and nothing is said
+function loadArt(n, tries = 0) { return once(`art/${n}.json`).then(o => { PACK[n] = o; develop(); }, () => { if (tries < 3) setTimeout(() => loadArt(n, tries + 1), 2500 * 3 ** tries); }); }
+// pic: { p: id, c: average colour } or a bare id
+export function photo(pic, alt = '', cls = '') {
+  const id = pic?.p ?? pic, hi = large(id), lo = !hi && small(id);
+  return `<span class="photo ${cls}${hi ? ' in' : ''}"${pic?.c ? ` style="--c:${pic.c}"` : ''}${hi ? '' : ` data-p="${id}"`}${alt ? ` role="img" aria-label="${esc(alt)}"` : ' aria-hidden="true"'}>${lo ? tag(lo, ' class="lo"') : ''}${hi ? tag(hi) : ''}</span>`;
+}
+export const thumb = (id, cls = '') => { const b = small(id); return `<span class="photo th ${cls}${b ? ' in' : ''}"${b ? '' : ` data-p="${id}"`} aria-hidden="true">${b ? tag(b) : ''}</span>`; };
+// a person is a name, never a picture: the first character of the name on a quiet disc, as in a contacts list
+export const monogram = name => `<i class="mono" lang="zh-CN" aria-hidden="true">${esc([...name][0] || '')}</i>`;
 export const plain = s => s.t.join('');
 export const say = (text, label = 'Play audio', cls = '') => `<button class="say ${cls}" data-say="${esc(text)}" aria-label="${label}">${icon('sound')}</button>`;
-export const slow = text => `<button class="say slow" data-say="${esc(text)}" data-slow="1" aria-label="Play slowly">${icon('slow')}</button>`;
+export const slow = text => `<button class="say slow" data-say="${esc(text)}" data-slow="1" aria-label="Play slowly">Slow</button>`;
 export const starred = k => !!state.stars[k]?.on;
 export const starBtn = k => `<button class="star" data-star="${esc(k)}" aria-pressed="${starred(k)}" aria-label="Star this word">${icon('star')}</button>`;
 
@@ -68,9 +89,13 @@ export function glue(ts, html) {
   });
   return [...out, open].filter(Boolean).map(h => `<span class="nb">${h}</span>`).join('');
 }
-export function line(s, { hide = -1, mark = s.i ?? -1, fill = '' } = {}) {
+// fix / off: positions marked as "this was needed" and "this was wrong" after an answer. kn: a word recalled on two separate
+// days, whose pinyin steps back (steps.css) unless the learner keeps it on; a tap on the word still shows it.
+// fixc: { i, at }: only these characters of word i were needed.
+export function line(s, { hide = -1, mark = s.i ?? -1, fill = '', fix = null, off = null, fixc = null } = {}) {
+  const part = (t, i, h) => fixc?.i === i && fixc.at.length < [...t].length ? h.replace(/<b>.*<\/b>/, `<b>${[...t].map((c, j) => fixc.at.includes(j) ? `<i class="fix">${esc(c)}</i>` : esc(c)).join('')}</b>`) : h;
   return `<span class="zh" lang="zh-CN">${glue(s.t, s.t.map((t, i) => i === hide ? `<span class="gap">${esc(fill) || ''}</span>`
-    : isPunct(t) ? `<span class="pu${/^[“‘《（【「『〈]+$/.test(t) ? ' o' : /^[，。、；：）》】」』〉”’]+$/.test(t) ? '' : ' m'}">${esc(t)}</span>` : token(t, s.p[i], i === mark ? 'tok mark' : 'tok')))}</span>`;
+    : isPunct(t) ? `<span class="pu${/^[“‘《（【「『〈]+$/.test(t) ? ' o' : /^[，。、；：）》】」』〉”’]+$/.test(t) ? '' : ' m'}">${esc(t)}</span>` : part(t, i, token(t, s.p[i], 'tok' + (i === mark ? ' mark' : '') + (fix?.includes(i) && !(fixc?.i === i && fixc.at.length < [...t].length) ? ' fix' : '') + (off?.includes(i) ? ' off' : '') + (fades(D.byWord[t]?.k) ? ' kn' : '')))))}</span>`;
 }
 export const sentence = (s, o = {}) => `<div class="sent">${o.quiet ? '' : `<div class="says">${say(plain(s))}${o.slow ? slow(plain(s)) : ''}</div>`}<div>${line(s, o)}${o.en === false ? '' : `<p class="en">${esc(s.e)}</p>`}</div></div>`;
 
@@ -93,7 +118,7 @@ document.addEventListener('click', e => { const b = e.target.closest('.seg butto
 new MutationObserver(() => glide(tabs, +tabs.style.getPropertyValue('--i') || 0)).observe(tabs, { attributes: true, attributeFilter: ['style'] });
 // Drag the thumb: it follows the finger from cell to cell and commits where you let go.
 let drag = null;
-addEventListener('pointerdown', e => { const g = e.target.closest('.seg,#tabs'); if (g && e.isPrimary && !e.button) drag = { g, x: e.clientX, from: at(g), on: false }; }, { passive: true });
+addEventListener('pointerdown', e => { const g = e.target.closest('.seg'); if (g && e.isPrimary && !e.button) drag = { g, x: e.clientX, from: at(g), on: false }; }, { passive: true });
 addEventListener('pointermove', e => {
   if (!drag) return; const { g } = drag;
   if (!drag.on && Math.abs(e.clientX - drag.x) < 10) return;
@@ -137,16 +162,19 @@ sheet.addEventListener('touchstart', e => { y0 = sheet.scrollTop <= 0 ? e.touche
 sheet.addEventListener('touchmove', e => { if (y0 == null) return; const d = e.touches[0].clientY - y0; if (d > 0 && sheet.scrollTop <= 0) sheet.style.translate = `0 ${d}px`; }, { passive: true });
 sheet.addEventListener('touchend', () => { sheet.classList.remove('drag'); const d = parseFloat(sheet.style.translate.split(' ')[1]) || 0; sheet.style.translate = ''; if (d > 110) closeSheet(); y0 = null; });
 
-export function hidePop() { pop.hidden = true; }
+export function hidePop() { pop.hidden = true; $$('.tok.sel').forEach(x => x.classList.remove('sel')); }
 function showPop(el) {
   const t = el.dataset.t, w = D.byWord[t], host = el.closest('dialog') || document.body;
+  // exactly this word is outlined while its bubble is open, and it is said at once
+  $$('.tok.sel').forEach(x => x.classList.remove('sel')); el.classList.add('sel'); speak(t);
   if (pop.parentNode !== host) host.append(pop);
   pop.innerHTML = `<div class="ph"><span class="pw"><small>${esc(el.dataset.p)}</small><b lang="zh-CN">${esc(t)}</b></span>${say(t)}${w ? starBtn(w.k) : ''}</div><p>${w && pos(w.pos) ? `<i>${esc(pos(w.pos))}</i> ` : ''}${esc(w ? w.g : D.dict[t] || 'No entry')}</p>`;
   pop.hidden = false; pop.style.left = pop.style.top = '0'; pop.style.animation = 'none';
   // inside a sheet "fixed" is measured from the sheet, so find where 0,0 really is; the bubble then grows out of the word
   const o = pop.getBoundingClientRect(), r = el.getBoundingClientRect(), W = document.documentElement.clientWidth, mid = r.left + r.width / 2;
-  const x = Math.max(12, Math.min(W - o.width - 12, mid - o.width / 2)), up = r.top - o.height - 10 > 8;
-  pop.style.left = x - o.left + 'px'; pop.style.top = (up ? r.top - o.height - 10 : r.bottom + 10) - o.top + 'px';
+  // the bubble never covers its word: above it when there is room under the lesson's top bar, otherwise below
+  const x = Math.max(12, Math.min(W - o.width - 12, mid - o.width / 2)), up = r.top - o.height - 12 > (document.body.classList.contains('playing') ? 64 : 8) || r.bottom + o.height + 12 > innerHeight;
+  pop.style.left = x - o.left + 'px'; pop.style.top = (up ? Math.max(4, r.top - o.height - 12) : r.bottom + 12) - o.top + 'px';
   pop.style.transformOrigin = `${mid - x}px ${up ? '100%' : '0'}`; pop.style.animation = '';
 }
 document.addEventListener('click', e => {
@@ -167,7 +195,12 @@ document.addEventListener('click', e => {
 addEventListener('scroll', hidePop, { passive: true, capture: true });
 addEventListener('keydown', e => { if (e.key === 'Escape') hidePop(); });
 
+// A unit's medal: its opening photo set in a ring. Earned: colour and gold. Not yet: silver, with the stretch done so far drawn in ink.
+export function medal(u, cls = '') {
+  const ids = nodeIds(u), n = ids.filter(done).length, all = n === ids.length;
+  return `<span class="medal ${all ? 'on ' : ''}${cls}"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19"/>${n ? `<circle class="v" cx="20" cy="20" r="19" pathLength="100" stroke-dasharray="${all ? 100 : Math.round(n / ids.length * 100)} 100"/>` : ''}</svg>${thumb(u.pic)}</span>`;
+}
 export const xp = () => Object.entries(state.done).filter(([k]) => k.includes('.')).reduce((a, [, d]) => a + 10 + (d.g ? 5 : 0), 0);
 export const medals = () => D.units.filter(u => nodeIds(u).every(done)).length;
-export function streak() { let n = 0, t = Date.now(); if (!state.days[today(t)]) t -= 864e5; while (state.days[today(t)]) { n++; t -= 864e5; } return n; }
+export const streak = () => streaks(state.days).n; // js/streak.js: one missed day in a run is a rest day
 

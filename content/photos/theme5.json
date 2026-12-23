@@ -1,0 +1,351 @@
+{
+ "cover": "t5u1",
+ "t5u1": {
+  "lead": {
+   "p": 8461244,
+   "f": "40 50"
+  },
+  "story": {
+   "p": 19831126,
+   "f": "50 55"
+  },
+  "pics": [
+   [
+    {
+     "p": 19101377,
+     "f": "50 40",
+     "s": "她 走 在 路 上 ， 一直 低头 看 手机 。",
+     "e": "She walks along with her head down, looking at her phone.",
+     "hint": "Head down over her phone outdoors"
+    },
+    {
+     "p": 8638040,
+     "f": "45 50",
+     "s": "她 把 手 放 在 腰 上 ， 好像 很 疼 。",
+     "e": "She puts her hand on her lower back; it seems to hurt.",
+     "hint": "Hand on her aching lower back"
+    },
+    {
+     "p": 6551056,
+     "f": "35 45",
+     "s": "他 胳膊 上 的 肌肉 又 大 又 硬 。",
+     "e": "The muscles in his arm are big and hard.",
+     "hint": "His arm muscles are big and hard"
+    }
+   ],
+   [
+    {
+     "p": 18539164,
+     "f": "40 50",
+     "s": "她 的 手指 放 在 钢琴 上 。",
+     "e": "Her fingers rest lightly on the piano.",
+     "hint": "Fingers resting lightly on piano keys"
+    },
+    {
+     "p": 16385312,
+     "f": "50 50",
+     "s": "小 猫 在 又 软 又 暖和 的 被子 上 睡觉 。",
+     "e": "The kitten is sleeping on a soft, warm quilt.",
+     "hint": "Kitten asleep on something soft and warm"
+    },
+    {
+     "p": 8279231,
+     "f": "50 50",
+     "s": "他 穿 着 运动鞋 上 台阶 ， 脚步 很 轻 。",
+     "e": "He goes up the steps in trainers, light on his feet.",
+     "hint": "Light footsteps in trainers going up steps"
+    }
+   ]
+  ]
+ },
+ "t5u2": {
+  "lead": {
+   "p": 20039473,
+   "f": "50 50"
+  },
+  "story": {
+   "p": 8327718,
+   "f": "60 45"
+  },
+  "pics": [
+   [
+    {
+     "p": 6615584,
+     "f": "65 55",
+     "s": "她 戴 着 厚 厚 的 手套 ， 手 里 有 一 个 雪球 。",
+     "e": "She is wearing thick gloves and holding a snowball.",
+     "hint": "Thick gloves and a snowball"
+    },
+    {
+     "p": 6382998,
+     "f": "35 40",
+     "s": "天 太 冷 了 ， 呼吸 都 变成 了 白 气 。",
+     "e": "It's so cold that breath turns into white mist.",
+     "hint": "So cold you can see breath"
+    },
+    {
+     "p": 4160395,
+     "f": "55 60",
+     "s": "雨 持续 下 着 ， 街 上 的 人 打 着 伞 。",
+     "e": "The rain keeps falling, and people in the street have their umbrellas up.",
+     "hint": "Rain keeps falling on umbrellas"
+    }
+   ],
+   [
+    {
+     "p": 11341891,
+     "f": "55 50",
+     "s": "她 可能 着凉 了 ， 正在 量 体温 。",
+     "e": "She may have caught a chill and is taking her temperature.",
+     "hint": "Maybe a chill: checking her temperature"
+    },
+    {
+     "p": 5965786,
+     "f": "40 40",
+     "s": "她 戴 着 口罩 防 流感 ， 低 着 头 看 手机 。",
+     "e": "She wears a mask against the flu and looks down at her phone.",
+     "hint": "Masked against flu, looking at her phone"
+    },
+    {
+     "p": 7479869,
+     "f": "50 45",
+     "s": "她们 抱 得 很 紧 ， 什么 也 没 说 。",
+     "e": "They hug each other tight and say nothing.",
+     "hint": "A tight hug without a word"
+    }
+   ]
+  ]
+ },
+ "t5u3": {
+  "lead": {
+   "p": 4021775,
+   "f": "45 45"
+  },
+  "story": {
+   "p": 19435068,
+   "f": "55 55"
+  },
+  "pics": [
+   [
+    {
+     "p": 7446992,
+     "f": "45 45",
+     "s": "医生 拿 着 手 的 片子 ， 正在 做 诊断 。",
+     "e": "The doctor is holding an X-ray of a hand and making a diagnosis.",
+     "hint": "Doctor diagnosing from a hand X-ray"
+    },
+    {
+     "p": 5206953,
+     "f": "60 45",
+     "s": "护士 刚 抽 完 血 ， 手 里 拿 着 针 。",
+     "e": "The nurse has just drawn blood and is holding the syringe.",
+     "hint": "Nurse holding a syringe of blood"
+    },
+    {
+     "p": 18623554,
+     "f": "50 60",
+     "s": "门诊 还 没 开门 ， 一 排 椅子 都 空 着 。",
+     "e": "The outpatient clinic isn't open yet; the whole row of chairs is empty.",
+     "hint": "Clinic not open, chairs all empty"
+    }
+   ],
+   [
+    {
+     "p": 6249395,
+     "f": "45 50",
+     "s": "他 拿 着 笔 写 名字 ， 正在 办 手续 。",
+     "e": "Pen in hand, he is signing to complete the formalities.",
+     "hint": "Signing papers to finish the formalities"
+    },
+    {
+     "p": 6129238,
+     "f": "55 50",
+     "s": "她 躺 在 病房 的 床 上 ， 想 叫 护士 。",
+     "e": "Lying in bed on the ward, she wants to call the nurse.",
+     "hint": "In a ward bed, calling the nurse"
+    },
+    {
+     "p": 8471784,
+     "f": "50 45",
+     "s": "医学 课 上 用 的 假 人 ， 肚子 是 打开 的 。",
+     "e": "A dummy used in medical classes, with its belly open.",
+     "hint": "Medical teaching dummy with open belly"
+    }
+   ]
+  ]
+ },
+ "t5u4": {
+  "lead": {
+   "p": 18680819,
+   "f": "50 45"
+  },
+  "story": {
+   "p": 18700597,
+   "f": "55 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 15226913,
+     "f": "50 45",
+     "s": "两 位 医生 站 在 灯 下 做 手术 。",
+     "e": "Two doctors stand under the lamp, operating.",
+     "hint": "Two doctors operating under the lamp"
+    },
+    {
+     "p": 16770914,
+     "f": "50 50",
+     "s": "一 只 手 拿 着 安全带 ， 还 没 系 上 。",
+     "e": "A hand is holding the seat belt, not yet fastened.",
+     "hint": "Seat belt in hand, not fastened"
+    },
+    {
+     "p": 12193103,
+     "f": "55 50",
+     "s": "医院 急需 血 ， 他 来 帮忙 了 。",
+     "e": "The hospital urgently needs blood, so he holds out his arm to help.",
+     "hint": "Giving blood because the hospital needs it"
+    }
+   ],
+   [
+    {
+     "p": 17377916,
+     "f": "50 50",
+     "s": "漂亮 的 盘子 被 打破 了 ， 变成 好 几 块 。",
+     "e": "The pretty plate has been broken into several pieces.",
+     "hint": "A pretty plate broken in pieces"
+    },
+    {
+     "p": 7322488,
+     "f": "50 50",
+     "s": "两 个 人 比 力气 ， 胳膊 都 很 有力 。",
+     "e": "Two men test their strength; both have powerful arms.",
+     "hint": "Arm wrestling with two strong arms"
+    },
+    {
+     "p": 9486084,
+     "f": "50 50",
+     "s": "他 的 手指 受 了 伤 ， 手 里 还 拿 着 药 。",
+     "e": "His fingers are injured, and he is holding a pill too.",
+     "hint": "Hurt fingers and a pill in hand"
+    }
+   ]
+  ]
+ },
+ "t5u5": {
+  "lead": {
+   "p": 12809523,
+   "f": "35 55"
+  },
+  "story": {
+   "p": 18946746,
+   "f": "50 55"
+  },
+  "pics": [
+   [
+    {
+     "p": 8313243,
+     "f": "50 55",
+     "s": "中医 正在 用 针 治疗 她 的 手 。",
+     "e": "The Chinese-medicine doctor is treating her hand with needles.",
+     "hint": "Treating a hand with needles"
+    },
+    {
+     "p": 14481413,
+     "f": "50 50",
+     "s": "他 手 里 放 着 各种 颜色 的 药物 。",
+     "e": "He has medication of every colour in his palm.",
+     "hint": "A palm full of colourful medication"
+    },
+    {
+     "p": 7593062,
+     "f": "55 45",
+     "s": "她 抬 起 一 条 腿 ， 努力 保持 这个 动作 。",
+     "e": "She lifts one leg and tries hard to hold the pose.",
+     "hint": "Leg raised, holding the pose"
+    }
+   ],
+   [
+    {
+     "p": 10893346,
+     "f": "50 50",
+     "s": "用 木头 工具 按 一 按 ， 可以 缓解 背 疼 。",
+     "e": "Pressing with a wooden tool can ease back pain.",
+     "hint": "A wooden tool to ease back pain"
+    },
+    {
+     "p": 17103669,
+     "f": "55 50",
+     "s": "架子 上 放 满 了 一 瓶 一 瓶 的 药品 。",
+     "e": "The shelves are full of bottle after bottle of medicines.",
+     "hint": "Shelves full of medicine bottles"
+    },
+    {
+     "p": 8329292,
+     "f": "50 50",
+     "s": "喝 一 点 热 茶 有助于 休息 。",
+     "e": "A little hot tea helps you rest.",
+     "hint": "Hot tea is good for resting"
+    }
+   ]
+  ]
+ },
+ "t5u6": {
+  "lead": {
+   "p": 15015367,
+   "f": "40 55"
+  },
+  "story": {
+   "p": 10302632,
+   "f": "55 45"
+  },
+  "pics": [
+   [
+    {
+     "p": 11111068,
+     "f": "55 55",
+     "s": "下 棋 加深 了 几 位 老人 的 友谊 。",
+     "e": "Playing chess has deepened these old men's friendship.",
+     "hint": "Chess deepens the old men's friendship"
+    },
+    {
+     "p": 8776834,
+     "f": "50 50",
+     "s": "村子 周围 都 是 山 ， 能 用 的 土地 很 有限 。",
+     "e": "The village is ringed by mountains, so usable land is limited.",
+     "hint": "Village among mountains with little land"
+    },
+    {
+     "p": 8576304,
+     "f": "50 45",
+     "s": "爸爸 带 女儿 在 海边 玩 ， 增进 了 感情 。",
+     "e": "Dad plays with his daughter by the sea, bringing them closer.",
+     "hint": "Dad and daughter bonding by the sea"
+    }
+   ],
+   [
+    {
+     "p": 9016230,
+     "f": "60 55",
+     "s": "她 在 体验 往 红 灯笼 上 写 字 。",
+     "e": "She is trying her hand at writing on a red lantern.",
+     "hint": "Trying out writing on a red lantern"
+    },
+    {
+     "p": 8942123,
+     "f": "60 50",
+     "s": "他 打开 医疗 箱 ， 准备 工作 。",
+     "e": "He opens the orange medical kit and gets ready to work.",
+     "hint": "Opening an orange medical kit"
+    },
+    {
+     "p": 16246680,
+     "f": "50 45",
+     "s": "有 人 用 两 只 手 按 着 他 的 背 。",
+     "e": "Someone is gently pressing his back with both hands.",
+     "hint": "Two hands gently pressing a back"
+    }
+   ]
+  ]
+ }
+}

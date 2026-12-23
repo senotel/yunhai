@@ -1,14 +1,31 @@
 // Progress lives in this browser, and also in the artifact's private per-person store when hosted there.
 // Everything merges by "latest wins" per card and per lesson, so two devices never erase each other.
 const KEY = 'pomron.v1';
-const blank = () => ({ cards: {}, done: {}, stars: {}, days: {}, opt: { show: 'both', sound: 'on', speed: 1, size: 'm', count: 20, mode: 'read', t: 0 } });
+// sets: the learner's own card sets, { id: { name, t, items: [word key, or { id, f, p, m } for a card of their own], gone } }
+// hints: the learner's own memory line for a stubborn word, { word key: { h, t } }
+// epoch: when progress was last erased; anything written before it is ignored, so an erase holds on every device
+const blank = () => ({ cards: {}, done: {}, stars: {}, days: {}, sets: {}, hints: {}, log: [], epoch: 0, opt: { show: 'both', sound: 'on', speed: 1, size: 'm', count: 20, mode: 'auto', m2: 1, t: 0 } });
 export const state = blank();
+// Every review, newest last, as [word, time, grade, days since the last review, form, seconds]: what the memory figures are worked out from.
+const LOG = 20000;
+export function logReview({ k, t = Date.now(), g, gap = 0, form = '', sec = 0 }) { state.log.push([k, t, g, +(+gap).toFixed(1), form, Math.round(sec)]); if (state.log.length > LOG) state.log.splice(0, state.log.length - LOG); }
 let remote = null, timer = 0;
 const sent = {};
 export const sync = { mode: 'browser' };
 
 export function merge(into, from) {
   if (!from || typeof from !== 'object') return into;
+  const fe = +from.epoch || 0;
+  if (fe < into.epoch) return into;
+  if (fe > into.epoch) { for (const k of ['cards', 'done', 'stars', 'days', 'sets', 'hints']) into[k] = {}; into.log = []; into.epoch = fe; }
+  if (Array.isArray(from.log) && from.log.length) {
+    const seen = new Set(into.log.map(r => r[0] + r[1])), add = from.log.filter(r => Array.isArray(r) && !seen.has(r[0] + r[1]));
+    if (add.length) into.log = [...into.log, ...add].sort((a, b) => a[1] - b[1]).slice(-LOG);
+  }
+  for (const [k, v] of Object.entries(from.sets || {}))
+    if (v && v.t > 0 && (!into.sets[k] || into.sets[k].t < v.t)) into.sets[k] = v;
+  for (const [k, v] of Object.entries(from.hints || {}))
+    if (v && v.t > 0 && (!into.hints[k] || into.hints[k].t < v.t)) into.hints[k] = v;
   for (const [k, c] of Object.entries(from.cards || {}))
     if (c && c.t > 0 && c.s > 0 && (!into.cards[k] || into.cards[k].t < c.t)) into.cards[k] = c;
   for (const [k, v] of Object.entries(from.done || {}))
@@ -28,15 +45,20 @@ export function save() {
   if (remote) timer = setTimeout(push, 1500);
 }
 
+// Cards ask by how well each word is held unless the learner has chosen a mode since that became the default
+if (!state.opt.m2) { state.opt.mode = 'auto'; state.opt.m2 = 1; }
 // settings saved by the first version
 if (state.opt.pinyin) { if (state.opt.pinyin === 'off') state.opt.show = 'zh'; ['pinyin', 'rate', 'dir', 'fresh'].forEach(k => delete state.opt[k]); }
 
 // One document per theme keeps each well under the size cap.
 function docs() {
-  const out = { meta: { days: state.days, opt: state.opt, stars: state.stars, done: state.done } };
+  const e = state.epoch, out = { meta: { epoch: e, days: state.days, opt: state.opt, stars: state.stars, done: state.done }, sets: { epoch: e, sets: state.sets, hints: state.hints } };
+  for (let i = 0; i < state.log.length || (e && i < LOG); i += 2500) out['log' + i / 2500] = { epoch: e, log: state.log.slice(i, i + 2500) };
+  // after an erase every document is written again, the empty ones too
+  if (e) for (let i = 0; i < 16; i++) out['cards' + i] = { epoch: e, cards: {} };
   for (const [k, c] of Object.entries(state.cards)) {
     const id = 'cards' + (k.charCodeAt(0) % 16);
-    (out[id] ||= { cards: {} }).cards[k] = c;
+    (out[id] ||= { epoch: e, cards: {} }).cards[k] = c;
   }
   return out;
 }
@@ -86,6 +108,19 @@ export const exportCode = () => JSON.stringify(state);
 export function importCode(text) {
   const data = JSON.parse(text);
   if (!data || typeof data.cards !== 'object' || typeof data.done !== 'object') throw new Error('not a Pomron backup');
-  merge(state, data);
+  // a backup made before an erase is still wanted when it is restored by hand
+  merge(state, { ...data, epoch: state.epoch });
   save();
 }
+// Erase progress here and, through the epoch, everywhere this account is signed in. Settings stay.
+export function eraseAll() {
+  for (const k of ['cards', 'done', 'stars', 'days', 'sets', 'hints']) state[k] = {};
+  state.log = [];
+  state.epoch = Date.now();
+  try { localStorage.removeItem('pomron.recent'); } catch { /* storage may be blocked */ }
+  save();
+}
+
+// "Reduce motion" in Settings counts exactly like the system setting, for style sheets (data-calm) and for scripts that ask.
+const mm = globalThis.matchMedia?.bind(globalThis);
+if (mm) globalThis.matchMedia = q => { const m = mm(q); return /prefers-reduced-motion/.test(q) && state.opt.calm ? { matches: true, media: q, addEventListener() {}, removeEventListener() {} } : m; };

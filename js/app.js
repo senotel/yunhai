@@ -6,28 +6,46 @@ import { openNode, leave } from './player.js';
 import { cardsPage, allWords } from './deck.js';
 import { learn, home } from './path.js';
 import { words, me } from './pages.js';
+import { streakPage, xpPage } from './progress.js';
+import { settings, inbox, applyPrefs, unread } from './settings.js';
+import { setPage, ownCards } from './sets.js';
+import { tabAt } from './tabs.js';
 import { paintDisplay } from './display.js';
 import { $, $$, D, main, loadCourse, nodeOf, dueCards, closeSheet, hidePop } from './core.js';
 
 /* ---------- routing ---------- */
-const PAGES = { learn, cards: cardsPage, allwords: allWords, words, me };
-let page = '', scrolls = {};
-function badge() { const n = dueCards().length, b = $('#due'); b.hidden = !n; b.textContent = n > 99 ? '99+' : n; }
-function route() {
-  const h = decodeURIComponent(location.hash.slice(1)) || 'learn', [uid, rest] = h.split('.');
-  if (page) scrolls[page] = scrollY;
-  closeSheet(); hidePop();
-  if (D.unit[uid] && nodeOf(uid + '.' + rest)) { page = ''; leave(); openNode(uid + '.' + rest); return; }
-  leave(); stop();
-  page = PAGES[h] ? h : 'learn';
-  $$('#tabs a').forEach(a => a.getAttribute('href') === '#' + (page === 'allwords' ? 'cards' : page) ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
-  const i = $$('#tabs a').findIndex(a => a.hasAttribute('aria-current'));
-  $('#tabs').style.setProperty('--i', i);
-  if (page === 'learn') home();
-  scrollTo(0, 0); PAGES[page](); badge(); glass();
+const PAGES = { learn, cards: cardsPage, allwords: allWords, words, me, streak: streakPage, xp: xpPage, settings, inbox, set: setPage };
+// pages that belong to a tab; the streak and XP pages keep whichever tab they were opened from
+const TAB = { learn: 'learn', cards: 'cards', allwords: 'cards', set: 'cards', words: 'words', me: 'me', settings: 'me', inbox: 'me' };
+let page = '', key = '', tab = 'learn', scrolls = {}, popped = false;
+function badge() {
+  const n = dueCards().length, b = $('#due'); b.hidden = !n; b.textContent = n > 99 ? '99+' : n;
+  $('#tabs a[data-i=me]').toggleAttribute('data-new', unread() > 0);
 }
+function route() {
+  const h = decodeURIComponent(location.hash.slice(1)) || 'learn', [uid, ...more] = h.split('.'), rest = more.join('.'), back = popped; popped = false;
+  if (key) scrolls[key] = scrollY;
+  closeSheet(); hidePop();
+  if (D.unit[uid] && nodeOf(uid + '.' + rest)) { page = key = ''; leave(); openNode(uid + '.' + rest); return; }
+  leave(); stop();
+  page = PAGES[uid] ? uid : 'learn'; key = PAGES[uid] ? h : 'learn'; tab = TAB[page] || tab;
+  $$('#tabs a').forEach(a => a.dataset.i === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  tabAt($$('#tabs a').findIndex(a => a.hasAttribute('aria-current')));
+  if (page === 'learn') home();
+  scrollTo(0, 0); PAGES[page](rest); badge(); glass();
+  // going back returns to where you were on that page
+  if (back && scrolls[key] && page !== 'learn') scrollTo(0, scrolls[key]);
+}
+export const redraw = () => { if (page && !document.body.classList.contains('playing')) { const y = scrollY; PAGES[page](key.split('.').slice(1).join('.')); badge(); scrollTo(0, y); } };
+addEventListener('popstate', () => { popped = true; });
+try { history.scrollRestoration = 'manual'; } catch { /* not supported */ }
 $$('#tabs a').forEach(a => a.insertAdjacentHTML('afterbegin', icon(a.dataset.i)));
-$$('#tabs a').forEach(a => a.addEventListener('click', () => { if (a.hasAttribute('aria-current')) scrollTo({ top: 0, behavior: 'smooth' }); }));
-paintDisplay();
-loadCourse().then(() => { addEventListener('hashchange', route); route(); connect(() => { paintDisplay(); if (page && !document.body.classList.contains('playing')) { PAGES[page](); badge(); } }); })
-  .catch(e => { console.error(e); main.innerHTML = '<div class="page"><h1>The course didn’t load</h1><p>Check your connection, then reload the page.</p></div>'; });
+applyPrefs(); paintDisplay();
+loadCourse().then(() => {
+  // A fresh launch always opens on Learn. Inside a session (a reload, a link) the address is respected, and a link to a lesson always is.
+  let live = false; try { live = !!sessionStorage.getItem('pomron.live'); sessionStorage.setItem('pomron.live', '1'); } catch { /* storage may be blocked */ }
+  const [uid, n] = decodeURIComponent(location.hash.slice(1)).split('.');
+  if (!live && location.hash && !(D.unit[uid] && nodeOf(uid + '.' + n))) history.replaceState(null, '', location.pathname + location.search);
+  ownCards(); addEventListener('hashchange', route); route();
+  connect(() => { applyPrefs(); paintDisplay(); ownCards(); redraw(); });
+}).catch(e => { console.error(e); main.innerHTML = '<div class="page"><h1>The course didn’t load</h1><p>Check your connection, then reload the page.</p></div>'; });

@@ -1,0 +1,351 @@
+{
+ "cover": "t16u1",
+ "t16u1": {
+  "lead": {
+   "p": 12267669,
+   "f": "50 50"
+  },
+  "story": {
+   "p": 7991178,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 4350177,
+     "f": "50 45",
+     "s": "她 坐 在 窗 边 认真 地 思考 。",
+     "e": "She is sitting by the window, thinking hard.",
+     "hint": "Thinking hard by the window"
+    },
+    {
+     "p": 19786518,
+     "f": "50 50",
+     "s": "坐 在 这么 高 的 地方 很 有 风险 。",
+     "e": "Sitting somewhere this high is quite a risk.",
+     "hint": "Risky to sit up so high"
+    },
+    {
+     "p": 8519256,
+     "f": "45 50",
+     "s": "同事 们 围绕 电脑 上 的 问题 讨论 。",
+     "e": "The colleagues are discussing the problem on the computer.",
+     "hint": "Colleagues discussing a problem at a laptop"
+    }
+   ],
+   [
+    {
+     "p": 16591972,
+     "f": "60 50",
+     "s": "他 低 下 身子 ， 换 了 一 个 角度 拍照 。",
+     "e": "He crouches down to take the photo from another angle.",
+     "hint": "Crouching to shoot from a new angle"
+    },
+    {
+     "p": 10917278,
+     "f": "55 40",
+     "s": "他 敢于 从 很 高 的 石头 上 跳 进 海 里 。",
+     "e": "He dares to jump into the sea from a very high rock.",
+     "hint": "Daring to jump off a high rock"
+    },
+    {
+     "p": 18699473,
+     "f": "50 55",
+     "s": "哪怕 下 着 雨 ， 他 也 要 出门 散步 。",
+     "e": "Even in the rain, he still goes out for a walk.",
+     "hint": "Out for a walk even in rain"
+    }
+   ]
+  ]
+ },
+ "t16u2": {
+  "lead": {
+   "p": 18078986,
+   "f": "50 45"
+  },
+  "story": {
+   "p": 19206961,
+   "f": "50 55"
+  },
+  "pics": [
+   [
+    {
+     "p": 17100283,
+     "f": "55 50",
+     "s": "孩子 在 火车 窗 边 向 外面 摇 手 。",
+     "e": "The child is waving out of the train window.",
+     "hint": "Child waving from a train window"
+    },
+    {
+     "p": 12993251,
+     "f": "45 40",
+     "s": "篮球 刚好 停 在 了 篮筐 上 。",
+     "e": "The basketball has stopped right on the rim.",
+     "hint": "Basketball resting right on the rim"
+    },
+    {
+     "p": 15211413,
+     "f": "50 45",
+     "s": "天 黑 了 下来 ， 似乎 马上 要 下 大 雨 。",
+     "e": "The sky has darkened; it seems about to pour.",
+     "hint": "Dark sky, seemingly about to pour"
+    }
+   ],
+   [
+    {
+     "p": 6683989,
+     "f": "45 45",
+     "s": "上课 的 时候 ， 他 显得 很 无聊 。",
+     "e": "He looks very bored in class.",
+     "hint": "Looking bored in class"
+    },
+    {
+     "p": 16256383,
+     "f": "50 50",
+     "s": "雾 里 的 山 仿佛 一 张 国画 。",
+     "e": "The hills in the mist look like a Chinese ink painting.",
+     "hint": "Misty hills like an ink painting"
+    },
+    {
+     "p": 7778873,
+     "f": "25 75",
+     "s": "主人 在 工作 ， 猫 居然 睡着 了 。",
+     "e": "Its owner is working, and the cat has actually fallen asleep.",
+     "hint": "Owner works; the cat just sleeps"
+    }
+   ]
+  ]
+ },
+ "t16u3": {
+  "lead": {
+   "p": 9241897,
+   "f": "50 50"
+  },
+  "story": {
+   "p": 18328395,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 7743747,
+     "f": "50 55",
+     "s": "这 两 个 孩子 长 得 十分 相似 。",
+     "e": "These two children look very much alike.",
+     "hint": "Two children who look very alike"
+    },
+    {
+     "p": 18879411,
+     "f": "50 50",
+     "s": "船 上 的 人 动作 非常 一致 。",
+     "e": "The people in the boat are moving in perfect time.",
+     "hint": "Rowers moving in perfect time"
+    },
+    {
+     "p": 7414211,
+     "f": "50 50",
+     "s": "他 依据 图 上 的 数字 做 判断 。",
+     "e": "He is making a judgement based on the figures in the chart.",
+     "hint": "Judging by the figures on the chart"
+    }
+   ],
+   [
+    {
+     "p": 6347524,
+     "f": "40 55",
+     "s": "她 拿 着 两 件 衣服 ， 认真 地 对比 。",
+     "e": "She holds up two tops and compares them carefully.",
+     "hint": "Carefully comparing two tops"
+    },
+    {
+     "p": 18506750,
+     "f": "45 60",
+     "s": "学生 们 穿 着 同一 种 黄色 的 衣服 。",
+     "e": "The pupils are all wearing the same kind of yellow top.",
+     "hint": "Pupils all in the same yellow top"
+    },
+    {
+     "p": 19528099,
+     "f": "50 50",
+     "s": "这 两 个 门 的 样子 十分 类似 。",
+     "e": "These two doorways look very similar.",
+     "hint": "Two very similar doorways"
+    }
+   ]
+  ]
+ },
+ "t16u4": {
+  "lead": {
+   "p": 18687548,
+   "f": "50 45"
+  },
+  "story": {
+   "p": 15844953,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 19150017,
+     "f": "55 60",
+     "s": "猫 把 纸 箱子 当作 自己 的 床 。",
+     "e": "The cat treats the cardboard box as its bed.",
+     "hint": "Cat using a cardboard box as bed"
+    },
+    {
+     "p": 17963083,
+     "f": "62 40",
+     "s": "红灯 意味着 现在 不 能 过 马路 。",
+     "e": "A red light means you can't cross the road now.",
+     "hint": "Red light means don't cross now"
+    },
+    {
+     "p": 6223030,
+     "f": "60 45",
+     "s": "她 把 窗户 擦 得 很 彻底 。",
+     "e": "She is giving the window a thorough clean.",
+     "hint": "Cleaning the window thoroughly"
+    }
+   ],
+   [
+    {
+     "p": 7728121,
+     "f": "45 45",
+     "s": "他 对待 这些 小 菜 十分 小心 。",
+     "e": "He handles these little vegetable plants with great care.",
+     "hint": "Handling the seedlings with great care"
+    },
+    {
+     "p": 18113291,
+     "f": "40 60",
+     "s": "大 雨 使得 马路 像 镜子 一样 亮 。",
+     "e": "The heavy rain has made the road shine like a mirror.",
+     "hint": "Rain makes the road shine like a mirror"
+    },
+    {
+     "p": 15922937,
+     "f": "50 55",
+     "s": "老人 们 下 棋 ， 练习 自己 的 思维 。",
+     "e": "The old men play chess to exercise their minds.",
+     "hint": "Old men training their minds at chess"
+    }
+   ]
+  ]
+ },
+ "t16u5": {
+  "lead": {
+   "p": 16212005,
+   "f": "45 50"
+  },
+  "story": {
+   "p": 12616962,
+   "f": "50 45"
+  },
+  "pics": [
+   [
+    {
+     "p": 16884264,
+     "f": "45 55",
+     "s": "他 自己 动手 修 自行车 。",
+     "e": "He is repairing the bicycle himself.",
+     "hint": "Fixing the bicycle with his own hands"
+    },
+    {
+     "p": 19126980,
+     "f": "55 50",
+     "s": "猫 晒 着 太阳 睡觉 ， 看 起来 很 满足 。",
+     "e": "The cat is asleep in the sun and looks very contented.",
+     "hint": "Contented cat asleep in the sun"
+    },
+    {
+     "p": 14699494,
+     "f": "50 55",
+     "s": "雪 太 深 了 ， 车 没法儿 往 前 开 。",
+     "e": "The snow is too deep; the vehicle can't move forward.",
+     "hint": "Snow too deep to drive on"
+    }
+   ],
+   [
+    {
+     "p": 13648107,
+     "f": "40 60",
+     "s": "路 上 都 是 水 和 土 ， 条件 很 艰苦 。",
+     "e": "The road is all mud and water; conditions are tough.",
+     "hint": "Tough going on a muddy road"
+    },
+    {
+     "p": 18950735,
+     "f": "40 35",
+     "s": "老人 走路 要 依靠 手 里 的 拐杖 。",
+     "e": "The old man relies on the stick in his hand to walk.",
+     "hint": "Old man relying on his walking stick"
+    },
+    {
+     "p": 8383441,
+     "f": "45 50",
+     "s": "她 把 本子 合 上 ， 手 放 在 上面 。",
+     "e": "She has closed the notebook and laid her hand on it.",
+     "hint": "Notebook closed, hand resting on top"
+    }
+   ]
+  ]
+ },
+ "t16u6": {
+  "lead": {
+   "p": 8952192,
+   "f": "45 55"
+  },
+  "story": {
+   "p": 8952040,
+   "f": "50 55"
+  },
+  "pics": [
+   [
+    {
+     "p": 7148671,
+     "f": "55 55",
+     "s": "朋友 们 围 着 火 坐 在 一起 聊天 。",
+     "e": "The friends are sitting round the fire chatting.",
+     "hint": "Friends chatting round a fire"
+    },
+    {
+     "p": 19323511,
+     "f": "50 50",
+     "s": "小 鸭子 随 着 妈妈 在 水 里 游 。",
+     "e": "The ducklings follow their mother through the water.",
+     "hint": "Ducklings swimming after their mother"
+    },
+    {
+     "p": 6958534,
+     "f": "60 55",
+     "s": "她 用 彩色 笔 强调 重要 的 句子 。",
+     "e": "She uses a highlighter to stress the important sentences.",
+     "hint": "Highlighting the important sentences"
+    }
+   ],
+   [
+    {
+     "p": 18075716,
+     "f": "50 50",
+     "s": "大家 把 手 放 在 一起 ， 合作 得 很 紧密 。",
+     "e": "Everyone puts their hands together; they work closely as a team.",
+     "hint": "Hands together, a close-knit team"
+    },
+    {
+     "p": 8819252,
+     "f": "55 35",
+     "s": "黄 花 当中 有 一 朵 红 花 。",
+     "e": "There is one red flower among the yellow ones.",
+     "hint": "One red flower among yellow ones"
+    },
+    {
+     "p": 18238117,
+     "f": "50 50",
+     "s": "此时 ， 台 下 坐 满 了 观众 。",
+     "e": "At this moment the seats below the stage are full.",
+     "hint": "Right now the hall is full"
+    }
+   ]
+  ]
+ }
+}

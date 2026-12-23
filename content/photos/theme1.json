@@ -1,0 +1,351 @@
+{
+ "cover": "t1u1",
+ "t1u1": {
+  "lead": {
+   "p": 7363702,
+   "f": "50 42"
+  },
+  "story": {
+   "p": 19089903,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 19533659,
+     "f": "50 45",
+     "s": "姥姥 站 在 门口 迎接 我们 。",
+     "e": "Grandma is standing at the door to welcome us.",
+     "hint": "Grandma welcoming us at the door"
+    },
+    {
+     "p": 17896769,
+     "f": "50 38",
+     "s": "新郎 和 新娘 都 穿 着 红色 的 衣服 。",
+     "e": "The bride and groom are both dressed in red.",
+     "hint": "Bride and groom both wearing red"
+    },
+    {
+     "p": 5368942,
+     "f": "50 55",
+     "s": "两 个 年轻 人 笑 着 握手 。",
+     "e": "Two young men shake hands with a smile.",
+     "hint": "Two young men smiling and shaking hands"
+    }
+   ],
+   [
+    {
+     "p": 8298518,
+     "f": "50 40",
+     "s": "姥爷 背 着 小 女孩 ， 两 个 人 都 在 笑 。",
+     "e": "Grandpa is carrying the little girl on his back, and both are laughing.",
+     "hint": "Grandpa gives the girl a piggyback; both laugh"
+    },
+    {
+     "p": 5693383,
+     "f": "50 40",
+     "s": "外婆 从 后面 抱 着 她 的 小 宝贝 。",
+     "e": "Grandma has her arms round her little darling from behind.",
+     "hint": "Grandma holding her little darling from behind"
+    },
+    {
+     "p": 15959571,
+     "f": "50 50",
+     "s": "亲朋好友 都 来 参加 婚礼 了 。",
+     "e": "All the relatives and friends have come to the wedding.",
+     "hint": "Relatives and friends have all come to the wedding"
+    }
+   ]
+  ]
+ },
+ "t1u2": {
+  "lead": {
+   "p": 16110625,
+   "f": "60 55"
+  },
+  "story": {
+   "p": 19521043,
+   "f": "30 30"
+  },
+  "pics": [
+   [
+    {
+     "p": 14441382,
+     "f": "50 62",
+     "s": "几 位 大爷 坐 在 门口 聊 天 。",
+     "e": "A few old gentlemen are sitting by the door, chatting.",
+     "hint": "Several old men chatting outside the door"
+    },
+    {
+     "p": 5731846,
+     "f": "50 55",
+     "s": "小 狗 舒服 地 躺 在 主人 的 腿 上 。",
+     "e": "The dog is lying comfortably on its owner's lap.",
+     "hint": "Dog lying happily on its owner's lap"
+    },
+    {
+     "p": 5709643,
+     "f": "55 45",
+     "s": "她 热心 地 帮 朋友 选 衣服 。",
+     "e": "She is eagerly helping her friend choose clothes.",
+     "hint": "Eagerly helping a friend pick out clothes"
+    }
+   ],
+   [
+    {
+     "p": 5709291,
+     "f": "50 40",
+     "s": "两 个 熟人 见面 了 ， 聊 得 很 开心 。",
+     "e": "Two acquaintances have met and are chatting happily.",
+     "hint": "Two acquaintances meet and have a good chat"
+    },
+    {
+     "p": 18979220,
+     "f": "50 45",
+     "s": "这 名 男子 手 里 拿 着 一 把 伞 。",
+     "e": "This man is holding an umbrella in his hand.",
+     "hint": "A man with an umbrella in his hand"
+    },
+    {
+     "p": 20148445,
+     "f": "50 25",
+     "s": "大妈 穿 着 蓝 色 的 裙子 ， 笑 得 很 亲切 。",
+     "e": "The aunty is in a blue dress, smiling warmly.",
+     "hint": "Aunty in a blue dress with a warm smile"
+    }
+   ]
+  ]
+ },
+ "t1u3": {
+  "lead": {
+   "p": 8297522,
+   "f": "45 40"
+  },
+  "story": {
+   "p": 9795403,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 18969843,
+     "f": "50 62",
+     "s": "这 对 老 夫妇 手 拉 着 手 散步 。",
+     "e": "The old married couple are strolling hand in hand.",
+     "hint": "An old couple strolling hand in hand"
+    },
+    {
+     "p": 8560383,
+     "f": "50 40",
+     "s": "他们 俩 在 桌子 两 边 吵 了 起来 。",
+     "e": "The two of them have started arguing on either side of the table.",
+     "hint": "The two start quarrelling across the table"
+    },
+    {
+     "p": 5984152,
+     "f": "50 45",
+     "s": "他们 在 咖啡 店 里 有 说 有 笑 ， 相处 得 很 好 。",
+     "e": "They chat and laugh in the café; they get on very well.",
+     "hint": "Chatting and laughing in a café, getting on well"
+    }
+   ],
+   [
+    {
+     "p": 7743704,
+     "f": "50 65",
+     "s": "恋爱 中 的 两 个 人 在 老 房子 前 见面 。",
+     "e": "Two people in love meet in front of an old house.",
+     "hint": "Two people in love meet outside an old house"
+    },
+    {
+     "p": 6136407,
+     "f": "50 50",
+     "s": "树 上 的 水果 都 成熟 了 。",
+     "e": "The fruit on the tree is all ripe.",
+     "hint": "All the fruit on the tree has ripened"
+    },
+    {
+     "p": 18729110,
+     "f": "50 50",
+     "s": "两 个 人 在 桌子 上 拉 着 彼此 的 手 。",
+     "e": "Two people are holding each other's hands on the table.",
+     "hint": "Holding each other's hands on the table"
+    }
+   ]
+  ]
+ },
+ "t1u4": {
+  "lead": {
+   "p": 6935998,
+   "f": "50 40"
+  },
+  "story": {
+   "p": 5662139,
+   "f": "50 45"
+  },
+  "pics": [
+   [
+    {
+     "p": 8297499,
+     "f": "45 45",
+     "s": "小 女孩 悄悄 地 跟 姥爷 说 了 一 件 事 。",
+     "e": "The little girl quietly says something to her grandpa.",
+     "hint": "A girl quietly tells Grandpa something"
+    },
+    {
+     "p": 5709253,
+     "f": "60 45",
+     "s": "她们 拿 着 咖啡 杯子 碰 了 一下 。",
+     "e": "They touch their coffee cups together.",
+     "hint": "The two women clink coffee cups"
+    },
+    {
+     "p": 6382464,
+     "f": "50 50",
+     "s": "两 个 人 坐 在 桌子 两 边 ， 正在 谈话 。",
+     "e": "Two people sit face to face, having a talk.",
+     "hint": "Two people talking face to face at a table"
+    }
+   ],
+   [
+    {
+     "p": 7659454,
+     "f": "50 45",
+     "s": "她 抱 着 难过 的 朋友 ， 安慰 她 。",
+     "e": "She holds her friend tight to comfort her.",
+     "hint": "Comforting a friend with a tight hug"
+    },
+    {
+     "p": 5428622,
+     "f": "50 45",
+     "s": "这 只 白色 的 狗 笑 得 有点儿 傻 。",
+     "e": "This white dog has a rather silly grin.",
+     "hint": "A white dog with a slightly silly grin"
+    },
+    {
+     "p": 19798850,
+     "f": "40 50",
+     "s": "从 背后 看 ， 她 正在 用 手机 拍照 。",
+     "e": "Seen from behind, she is taking a photo with her phone.",
+     "hint": "From behind: she takes a photo on her phone"
+    }
+   ]
+  ]
+ },
+ "t1u5": {
+  "lead": {
+   "p": 12294220,
+   "f": "50 55"
+  },
+  "story": {
+   "p": 19021565,
+   "f": "50 60"
+  },
+  "pics": [
+   [
+    {
+     "p": 5637851,
+     "f": "45 45",
+     "s": "姥姥 和 姥爷 在 河 边 看 孩子 。",
+     "e": "Grandma and Grandpa are minding the children by the river.",
+     "hint": "Grandparents minding the children by the river"
+    },
+    {
+     "p": 8298255,
+     "f": "50 40",
+     "s": "姥爷 陪伴 着 小 女孩 ， 跟 她 一起 跳舞 。",
+     "e": "Grandpa keeps the little girl company and dances with her.",
+     "hint": "Grandpa keeps the girl company, dancing together"
+    },
+    {
+     "p": 3972216,
+     "f": "40 45",
+     "s": "新郎 和 新娘 向 车 上 的 人 告别 。",
+     "e": "The bride and groom say goodbye to the people on the bus.",
+     "hint": "Newlyweds wave goodbye to people on the bus"
+    }
+   ],
+   [
+    {
+     "p": 8298246,
+     "f": "50 50",
+     "s": "这 对 夫妇 和 他们 的 儿女 站 在 一起 。",
+     "e": "The couple are standing together with their son and daughter.",
+     "hint": "A couple standing with their son and daughter"
+    },
+    {
+     "p": 16371552,
+     "f": "50 25",
+     "s": "她 把 头 靠 在 他 身 上 ， 快 睡着 了 。",
+     "e": "She rests her head against him, nearly asleep.",
+     "hint": "Her head rests on him; she is almost asleep"
+    },
+    {
+     "p": 8297516,
+     "f": "55 45",
+     "s": "一 家 人 坐 在 一起 看 照片 ， 亲情 很 深 。",
+     "e": "The family sit together looking at photos; the family bond is deep.",
+     "hint": "Family looking at photos together, a close bond"
+    }
+   ]
+  ]
+ },
+ "t1u6": {
+  "lead": {
+   "p": 18912578,
+   "f": "50 50"
+  },
+  "story": {
+   "p": 14223130,
+   "f": "60 80"
+  },
+  "pics": [
+   [
+    {
+     "p": 5907549,
+     "f": "50 40",
+     "s": "两 个 伙伴 一起 做 蛋糕 ， 正在 打 鸡蛋 。",
+     "e": "The two partners are making a cake together and cracking an egg.",
+     "hint": "Two partners baking a cake, cracking an egg"
+    },
+    {
+     "p": 16219625,
+     "f": "50 40",
+     "s": "他 的 衣服 上 别 着 一 只 金 色 的 小 动物 。",
+     "e": "A little golden creature is pinned to his jacket.",
+     "hint": "A small golden creature pinned on his jacket"
+    },
+    {
+     "p": 7363976,
+     "f": "50 55",
+     "s": "她 亲自 包 饺子 ， 包 得 很 认真 。",
+     "e": "She is making the dumplings herself, with great care.",
+     "hint": "She carefully folds the dumplings herself"
+    }
+   ],
+   [
+    {
+     "p": 7364148,
+     "f": "60 40",
+     "s": "收到 红包 ， 小 男孩 又 惊喜 又 开心 。",
+     "e": "Given a red envelope, the little boy is surprised and delighted.",
+     "hint": "A boy thrilled with his red envelope"
+    },
+    {
+     "p": 11770961,
+     "f": "45 50",
+     "s": "这 位 老人 热爱 画画 ， 正在 画 一 张 脸 。",
+     "e": "This old man loves painting; he is painting a face.",
+     "hint": "An old man who loves painting, painting a face"
+    },
+    {
+     "p": 3865544,
+     "f": "60 55",
+     "s": "几 个 人 把 手 放 在 一起 ， 联合 起来 。",
+     "e": "Several people put their hands together and join forces.",
+     "hint": "Several hands stacked together, joining forces"
+    }
+   ]
+  ]
+ }
+}

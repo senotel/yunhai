@@ -1,0 +1,74 @@
+// The tab bar's lens. A tap glides it to the tab; press and hold lifts it out of the bar, it follows the finger,
+// stretching with speed, the icons under it grow, and letting go chooses. Only transform and opacity ever change.
+import { $, $$ } from './core.js';
+const nav = $('#tabs'), links = $$('#tabs a'), N = links.length;
+nav.insertAdjacentHTML('afterbegin', '<i class="tl" aria-hidden="true"><i></i></i>');
+const lens = $('.tl', nav), skin = lens.firstChild;
+const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
+let at = 0, cell = 0, left = 0, x = 0, v = 0, L = 0, lv = 0, tx = 0, hold = null, raf = 0, last = 0, over = -1, runs = [], placed = false;
+const measure = () => { const r = nav.getBoundingClientRect(), pad = parseFloat(getComputedStyle(nav).paddingLeft) || 5; cell = (r.width - 2 * pad) / N; left = r.left + pad; };
+const put = (px, sx = 1, sy = 1) => { lens.style.transform = `translate3d(${px.toFixed(2)}px,0,0)`; skin.style.transform = `scale(${sx.toFixed(4)},${sy.toFixed(4)})`; };
+// how much each icon grows: 1 right under the lens, 0 a whole cell away
+const swell = k => links.forEach((a, i) => a.style.setProperty('--m', (Math.max(0, 1 - Math.abs(x / cell - i)) * k).toFixed(3)));
+const still = () => { runs.forEach(a => a.cancel()); runs = []; };
+function rest(i, animate) {
+  const from = x, sx0 = 1 + .2 * L, sy0 = 1 + .34 * L, far = Math.abs(i * cell - from) / cell;
+  at = i; x = tx = i * cell; v = lv = 0; L = 0; over = -1; still();
+  nav.removeAttribute('data-hold'); links.forEach(a => { a.removeAttribute('data-over'); a.style.removeProperty('--m'); });
+  put(x);
+  if (!animate || calm() || !cell) return;
+  // on the compositor, so drawing the new page cannot make the lens stutter
+  runs = [lens.animate([{ transform: `translate3d(${from}px,0,0)` }, { transform: `translate3d(${x}px,0,0)` }], { duration: 520, easing: 'cubic-bezier(.25,1.2,.35,1)' }),
+    skin.animate([{ transform: `scale(${sx0},${sy0})` }, { transform: `scale(${1 + Math.min(.3, .16 * far)},${1 - Math.min(.1, .05 * far)})`, offset: .26 }, { transform: 'scale(1,1)' }], { duration: 520, easing: 'cubic-bezier(.3,1.35,.5,1)' })];
+}
+// called by the router: the page has changed, by a tap here, a link, the keyboard or the back button
+export function tabAt(i) { if (i < 0 || hold) return; if (!cell) measure(); if (i !== at || !placed) rest(i, placed); placed = true; }
+function frame(t) {
+  raf = 0; if (!hold?.on) return;
+  let dt = Math.min(.034, (t - last) / 1000 || .016); last = t;
+  for (; dt > 0; dt -= .004) { const h = Math.min(.004, dt); v += (-(x - tx) * 520 - v * 38) * h; x += v * h; lv += (-(L - 1) * 420 - lv * 34) * h; L += lv * h; }
+  const s = Math.min(.34, Math.abs(v) / 2400);
+  put(x, 1 + .2 * L + s, 1 + .34 * L - s * .3); swell(Math.max(0, L));
+  raf = requestAnimationFrame(frame);
+}
+const cellOf = cx => Math.max(0, Math.min(N - 1, Math.floor((cx - left) / cell)));
+function aim(cx) {
+  const max = (N - 1) * cell, raw = cx - left - cell / 2;
+  tx = raw < 0 ? raw * .28 : raw > max ? max + (raw - max) * .28 : raw; // past either end it resists
+  const i = cellOf(cx); if (i !== over) { if (over >= 0) navigator.vibrate?.(5); over = i; links.forEach((a, j) => a.toggleAttribute('data-over', j === i)); }
+  if (calm()) { x = i * cell; put(x); }
+}
+function lift(e) {
+  if (!hold || hold.on) return; hold.on = true; nav.setAttribute('data-hold', ''); still(); measure();
+  x = at * cell; v = 0; over = -1; aim(e.clientX);
+  if (!calm()) { last = performance.now(); raf ||= requestAnimationFrame(frame); }
+}
+nav.addEventListener('pointerdown', e => {
+  if (!e.isPrimary || e.button) return;
+  measure(); try { nav.setPointerCapture(e.pointerId); } catch { /* an old browser: the gesture still works inside the bar */ }
+  hold = { id: e.pointerId, x0: e.clientX, on: false, e, timer: setTimeout(() => lift(hold.e), 170) };
+});
+nav.addEventListener('pointermove', e => {
+  if (!hold || e.pointerId !== hold.id) return; hold.e = e;
+  if (!hold.on && Math.abs(e.clientX - hold.x0) > 7) lift(e);
+  if (hold.on) aim(e.clientX);
+});
+function end(e) {
+  if (!hold || e.pointerId !== hold.id) return; const h = hold; hold = null; clearTimeout(h.timer); cancelAnimationFrame(raf); raf = 0;
+  if (e.type === 'pointercancel') return rest(at, h.on);
+  const i = cellOf(e.clientX), a = links[i], same = a.hasAttribute('aria-current') && location.hash === a.getAttribute('href');
+  rest(i, true);
+  if (same) scrollTo({ top: 0, behavior: calm() ? 'auto' : 'smooth' });
+  // the lens is already on its way when the page is drawn
+  else requestAnimationFrame(() => { location.hash = a.getAttribute('href'); });
+}
+nav.addEventListener('pointerup', end); nav.addEventListener('pointercancel', end);
+// the pointer is handled above; a click from the keyboard or a screen reader still follows the link
+nav.addEventListener('click', e => { if (e.detail || e.pointerType) e.preventDefault(); }, true);
+nav.addEventListener('contextmenu', e => e.preventDefault());
+nav.addEventListener('dragstart', e => e.preventDefault());
+nav.addEventListener('keydown', e => {
+  const i = links.indexOf(document.activeElement), d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+  if (i >= 0 && d) { e.preventDefault(); links[(i + d + N) % N].focus(); }
+});
+addEventListener('resize', () => { measure(); x = tx = at * cell; if (!hold) { still(); put(x); } });

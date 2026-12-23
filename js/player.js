@@ -1,56 +1,72 @@
-import { state, save, countReview } from './store.js';
-import { review } from './srs.js';
+import { state, save, countReview, setOption } from './store.js';
 import { speak, stop, canListen, listen, chime, warm } from './audio.js';
-import { stepsFor, again, isPunct, EAR } from './exercises.js';
+import { stepsFor, again, isPunct, EAR, TIER } from './exercises.js';
+import { dueFor, known, mark, commit, restNow, stash, stashed, unstash, lastLeft, hasPlace, stamp, paintFade } from './learn-memory.js';
+import { diff, chars as marked, words as wordDiff } from './learn-diff.js';
 import { icon } from './icons.js';
 import { glass } from './glass.js';
-import { $, $$, D, main, esc, pos, img, picture, plain, say, slow, starBtn, token, line, glue, sentence, literalBtn, loadTheme, loadStrokes, nodeOf, nodeTitle, after, done, nodeIds, openSheet, closeSheet, hidePop, streak } from './core.js';
+import { $, $$, D, main, esc, pos, photo, monogram, medal as medalOf, plain, say, slow, starBtn, token, line, glue, sentence, literalBtn, loadTheme, loadStrokes, loadMore, seg, dueCards, nodeOf, nodeTitle, after, done, nodeIds, openSheet, closeSheet, hidePop, streak } from './core.js';
 import { openDisplay } from './display.js';
 import { unitDeck, closeDeck } from './deck.js';
 
 let run = null, live = 0, quietUntil = 0, pct = 0;
-const RESUME = 'pomron.resume3', calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
-const saved = () => { try { return JSON.parse(localStorage.getItem(RESUME) || 'null'); } catch { return null; } };
-const forget = () => { try { localStorage.removeItem(RESUME); } catch { /* fine */ } };
-export const resumeId = () => saved()?.id;
+const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
+// PLAN: bump when the shape of steps changes. A place saved under an older plan, or before the chapter's content changed, is dropped.
+const PLAN = 4, forget = id => unstash(id);
+export const resumeId = lastLeft;
+export { hasPlace };
 export const leave = () => { live++; stop(); closeDeck(); run = null; document.body.classList.remove('playing'); };
 const fail = () => { main.innerHTML = '<div class="play end"><h1>This lesson didn’t load</h1><p>Check your connection, then try again.</p><div class="acts"><button class="btn" onclick="location.reload()">Try again</button></div></div>'; };
 const quiet = () => Date.now() < quietUntil;
 
 export async function openNode(id) {
   const u = D.unit[id.split('.')[0]], node = nodeOf(id), mine = ++live;
-  document.body.classList.add('playing');
+  document.body.classList.add('playing'); paintFade();
   if (node.type === 'cards') return unitDeck(u, id, () => finish({ id, u, node, deck: true }));
   main.innerHTML = '<p class="wait">Opening…</p>'; warm(u.id, 'w' + u.th);
   try {
-    const [theme, ink] = await Promise.all([loadTheme(u.th), loadStrokes(u.th)]);
+    const [theme, ink, more] = await Promise.all([loadTheme(u.th), loadStrokes(u.th), loadMore(u.th).catch(() => ({ s: {} }))]);
     if (mine !== live) return;
-    const unit = theme.units.find(x => x.id === u.id), old = saved();
-    run = old?.id === id && old.q.length > old.i ? old : { id, i: 0, right: 0, asked: 0, missed: [], q: stepsFor(node.n, unit, D.byKey, { pool: D.words.filter(w => w.th === u.th), audio: !quiet(), strokes: new Set(Object.keys(ink)) }) };
-    run.n ||= run.q.length;
-    Object.assign(run, { unit, u, node, ink }); pct = 100 * run.i / run.n;
-    shell(); draw();
+    const unit = theme.units.find(x => x.id === u.id), sig = stamp(unit, PLAN), old = stashed(id, sig);
+    const fresh = () => ({ id, i: 0, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0, q: stepsFor(node.n, unit, D.byKey, { pool: D.words.filter(w => w.th === u.th), audio: !quiet(), strokes: new Set(Object.keys(ink)), more: more.s, due: dueFor(u.id, D.byKey), known }) });
+    const begin = r => { if (mine !== live) return; run = r; run.n ||= run.q.length; run.tally ||= {}; run.sp ||= [0, 0]; Object.assign(run, { unit, u, node, ink, sig }); pct = 100 * run.i / run.n; shell(); draw(); };
+    if (!old) return begin(fresh());
+    // a place was kept: carry on from it, or start the stop again
+    const n = old.q.length, miss = old.missed?.length || 0; let chosen = false; main.innerHTML = '';
+    const sheet = openSheet(`<div class="ask2 back2"><p class="kick">${esc(node.t)}</p><h1>Carry on where you left off?</h1><div class="prog wide" role="img" aria-label="${old.i} of ${n} done"><i style="width:${100 * old.i / n}%"></i></div>
+      <p class="num">${old.i} of ${n} done${miss ? `, ${miss} to look at again` : ''}. Your answers so far are kept.</p><button class="btn wide main on">Carry on${icon('right')}</button><button class="btn soft wide re">Start again</button></div>`, 'dialog');
+    const pick = again => { chosen = true; closeSheet(); if (again) forget(id); begin(again ? fresh() : old); };
+    $('.on', sheet).onclick = () => pick(false); $('.re', sheet).onclick = () => pick(true); $('.on', sheet).focus({ preventScroll: true });
+    // closed any other way (the cross, a swipe, Escape): nothing is thrown away
+    sheet.addEventListener('close', () => { if (!chosen) begin(old); }, { once: true });
   } catch (e) { console.error(e); if (mine === live) fail(); }
 }
-function keep() { const { id, q, i, n, right, asked, missed } = run; try { localStorage.setItem(RESUME, JSON.stringify({ id, q, i, n, right, asked, missed })); } catch { /* fine */ } }
+function keep() { const { id, q, i, n, right, asked, missed, tally, sp, ms, sig } = run; stash(id, sig, { q, i, n, right, asked, missed, tally, sp, ms }); }
 
 /* ---------- the frame: it stays put while the steps slide past ---------- */
 function shell() {
   main.innerHTML = `<div class="play"><header class="ptop"><button class="ib quit" aria-label="Leave">${icon('x')}</button>
-    <div class="track" role="progressbar" aria-label="Progress" aria-valuemin="0" aria-valuemax="100"><span style="width:${pct}%"><i class="burst">${'<b></b>'.repeat(6)}</i></span></div>
-    <button class="ib noear" aria-label="I can’t listen now" hidden>${icon('noear')}</button><button class="ib disp" aria-label="Display"><span lang="zh-CN">文</span><i>a</i></button><button class="ib more" aria-label="More">${icon('more')}</button></header><div class="stage"></div></div>`;
+    <div class="track" role="progressbar" aria-label="Progress" aria-valuemin="0" aria-valuemax="100"><span style="width:${pct}%"><i class="burst"></i></span></div>
+    <button class="ib noear" aria-label="I can’t listen now" hidden>${icon('noear')}</button><button class="ib disp" aria-label="Display">${icon('display')}</button><button class="ib more" aria-label="More">${icon('more')}</button></header><div class="stage"></div></div>`;
   $('.quit').onclick = quit; $('.disp').onclick = openDisplay; $('.more').onclick = menu; $('.noear').onclick = cantListen;
 }
 function quit() {
   if (!run.i || run.i >= run.q.length) { location.hash = 'learn'; return; }
   const left = run.q.length - run.i;
-  openSheet(`<div class="ask2"><div class="prize sm">${img('🥺')}</div><h1>Leaving already?</h1><p>${left < 5 ? `Only ${left} more to go.` : run.i * 2 > run.q.length ? 'You’re over halfway there.' : 'You’re doing well.'} Your place is saved either way.</p><button class="btn wide main stay">Keep going</button><a class="btn soft wide" href="#learn">Leave for now</a></div>`, 'dialog');
+  openSheet(`<div class="ask2"><div class="prog" role="img" aria-label="${run.i} of ${run.q.length} done"><i style="width:${100 * run.i / run.q.length}%"></i></div><h1>Leaving already?</h1><p>${left < 5 ? `Only ${left} more to go.` : run.i * 2 > run.q.length ? 'You’re over halfway there.' : 'You’re doing well.'} Your place is saved either way.</p><button class="btn wide main stay">Keep going</button><a class="btn soft wide" href="#learn">Leave for now</a></div>`, 'dialog');
   $('.stay').onclick = closeSheet;
 }
+// Speaking speed lives in state.opt.speed, the same setting as in Settings; a change is heard at once.
+const SPEEDS = [0.75, 0.9, 1, 1.15], SAMPLE = '这样听得清楚吗？';
 function menu() {
-  openSheet(`<h1 class="mid">${esc(run.node.t)}</h1><ul class="nodes"><li><button class="m1">${icon('list')}<span><b>Words in this unit</b></span>${icon('right')}</button></li><li><button class="m2">${icon('next')}<span><b>Skip this exercise</b></span></button></li><li><button class="m3">${icon('redo')}<span><b>Start this lesson again</b></span></button></li></ul>`);
-  $('.m1').onclick = () => openSheet(`<h1 class="mid">Words in this unit</h1><ul class="recap">${D.words.filter(w => w.u === run.u.id).map(recapRow).join('')}</ul>`);
-  $('.m2').onclick = next; $('.m3').onclick = () => { closeSheet(); forget(); openNode(run.id); };
+  const now = +state.opt.speed || 1, at = SPEEDS.reduce((a, b) => Math.abs(b - now) < Math.abs(a - now) ? b : a);
+  openSheet(`<h1 class="mid">${esc(run.node.t)}</h1><h3>Speaking speed</h3>${seg('Speaking speed', 'lspeed', SPEEDS.map(v => [v, `<span class="num">${v}×</span>`]), at)}
+    <ul class="nodes lmenu"><li><button class="m4" role="switch" aria-checked="${state.opt.fade !== 'off'}">${icon('display')}<span><b>Hide pinyin on words you know</b><small>Tap any word to see it again</small></span><i class="switch"></i></button></li>
+    <li><button class="m1">${icon('list')}<span><b>Words in this chapter</b></span>${icon('right')}</button></li><li><button class="m2">${icon('next')}<span><b>Skip this exercise</b></span></button></li><li><button class="m3">${icon('redo')}<span><b>Start this stop again</b></span></button></li></ul>`);
+  $('#sheet .seg').onclick = e => { const b = e.target.closest('[data-v]'); if (!b || +b.dataset.v === +state.opt.speed) return; setOption('speed', +b.dataset.v); speak(SAMPLE); };
+  $('.m4').onclick = e => { const on = state.opt.fade === 'off'; setOption('fade', on ? 'on' : 'off'); e.currentTarget.setAttribute('aria-checked', on); paintFade(); };
+  $('.m1').onclick = () => openSheet(`<h1 class="mid">Words in this chapter</h1><ul class="recap">${D.words.filter(w => w.u === run.u.id).map(recapRow).join('')}</ul>`);
+  $('.m2').onclick = next; $('.m3').onclick = () => { const id = run.id; closeSheet(); forget(id); openNode(id); };
 }
 function cantListen() {
   openSheet(`<div class="ask2"><h1>Can’t listen now?</h1><p>Listening exercises will be skipped, and come back in 15 minutes.</p><button class="btn wide main okq">Skip listening</button><button class="btn soft wide stay">Cancel</button></div>`, 'dialog');
@@ -63,7 +79,7 @@ const xrow = (s, mark = '') => `<li>${mark}<div>${line(s)}<p class="en">${esc(s.
 function draw() {
   while (quiet() && run.i < run.q.length && EAR.has(run.q[run.i].type)) run.i++;
   if (run.i >= run.q.length) return finish(run);
-  keep(); stop(); hidePop();
+  keep(); stop(); hidePop(); run.hint = false; run.at = Date.now();
   const st = run.q[run.i], w = D.byKey[st.k], stage = $('.stage'), old = $('.pane:not(.out)', stage), pane = document.createElement('div');
   bar();
   $('.track').classList.remove('won'); $('.noear').hidden = quiet() || !(EAR.has(st.type) || ['pairs', 'reply'].includes(st.type));
@@ -87,13 +103,14 @@ function cont(foot, label = 'Continue') { foot.innerHTML = `<button class="btn m
 
 /* ---------- the answer sheet ---------- */
 const PRAISE = ['Correct', 'Nicely done', 'Spot on', 'Exactly', 'Well done', 'That’s it'];
-// the mark draws itself: a disc, then the stroke
-const MARK = ok => `<svg class="tick" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14"/><path pathLength="1" d="${ok ? 'M8 14.6l4 4 8-8.6' : 'M9.4 9.4l9.2 9.2M18.6 9.4l-9.2 9.2'}"/></svg>`;
+const MARK = ok => `<i class="tick">${icon(ok ? 'yes' : 'no')}</i>`;
 // body: [{ s, who }] sentences to show in full, or plain HTML
-const full = ls => ls.map(({ s, who }) => `<div class="fl${who || plain(s).length > 12 ? '' : ' big'}">${who ? `<i class="ab">${who}</i>` : ''}<div>${line(s, { mark: -1 })}<p class="en">${esc(s.e)}</p>${ls.length < 2 ? literalBtn(s) : ''}</div>${who ? say(plain(s)) : ''}</div>`).join('');
+// fix: the words of s the learner did not get, shown in the colour of a right answer (and heavier, underlined)
+const full = ls => ls.map(({ s, who, fix, fixc }) => `<div class="fl${who || plain(s).length > 12 ? '' : ' big'}">${who ? `<i class="ab">${who}</i>` : ''}<div>${line(s, { mark: -1, fix, fixc })}<p class="en">${esc(s.e)}</p>${ls.length < 2 ? literalBtn(s) : ''}</div>${who ? say(plain(s)) : ''}</div>`).join('');
 function judge(ok, foot, body, { retry = true, override = false, title, voice } = {}) {
   const st = run.q[run.i];
-  if (!st.again) run.asked++;
+  const was = st.k == null ? null : run.tally[st.k] && { ...run.tally[st.k] }, made = TIER[st.type] > 1 && !run.hint;
+  if (!st.again) { run.asked++; run.ms += Math.min(Date.now() - run.at, 12e4); mark(run.tally, st.k, ok, made, st.type); }
   if (ok && !st.again) run.right++;
   if (!ok) {
     if (st.k && !run.missed.includes(st.k)) run.missed.push(st.k);
@@ -107,14 +124,41 @@ function judge(ok, foot, body, { retry = true, override = false, title, voice } 
     <div class="rf">${!ok && override ? '<button class="btn soft ovr">Accept my answer</button>' : ''}<button class="btn ${ok ? 'good' : 'main'} go">Continue</button></div>`;
   $('.go', foot).onclick = next; $('.go', foot).focus({ preventScroll: true });
   const o = $('.ovr', foot);
-  if (o) o.onclick = () => { if (!st.again) run.right++; if (retry && run.q.at(-1).again) run.q.pop(); run.missed = run.missed.filter(k => k !== st.k); next(); };
+  if (o) o.onclick = () => { if (!st.again) { run.right++; if (st.k != null) { if (was) run.tally[st.k] = was; else delete run.tally[st.k]; mark(run.tally, st.k, true, made, st.type); } } if (retry && run.q.at(-1).again) run.q.pop(); run.missed = run.missed.filter(k => k !== st.k); next(); };
   // the sheet must never hide what was answered: make room under the page and bring the answer above the sheet
-  const step = $('.step', foot.parentNode), h = foot.offsetHeight, mine = step && ['.typed', '.tray', '.ans', '.gap.good,.gap.bad', '.opts .bad', '.opts .good', '.claim', '.pickd', '.pad'].map(q => $(q, step)).find(Boolean);
+  const step = $('.step', foot.parentNode), h = foot.offsetHeight, mine = step && ['.typed', '.tray', '.ans', '.gap.good,.gap.bad', '.opts .bad', '.opts .good', '.claim', '.pickd', '.pad', '.sayit'].map(q => $(q, step)).find(Boolean);
   if (step) step.style.paddingBottom = h + 24 + 'px';
   if (mine) { const r = mine.getBoundingClientRect(), over = Math.min(r.bottom - (innerHeight - h - 16), r.top - 72); if (over > 0) scrollBy({ top: over, behavior: calm() ? 'auto' : 'smooth' }); }
   if (voice) speak(voice);
 }
-const gloss = w => `<div class="gw"><span class="zh" lang="zh-CN">${token(w.w, w.p)}</span><p>${esc(w.g)}</p></div>`;
+// fix: the characters of the word the learner did not get
+const gloss = (w, fix) => `<div class="gw"><span class="zh" lang="zh-CN">${fix?.length ? token(w.w, w.p).replace(`<b>${esc(w.w)}</b>`, `<b>${marked(w.w, fix, 'fix')}</b>`) : token(w.w, w.p)}</span><p>${esc(w.g)}</p></div>`;
+
+/* ---------- showing exactly what was wrong ---------- */
+const toks = s => s.t.map((t, i) => isPunct(t) ? -1 : i).filter(i => i >= 0);
+// the learner's words against the sentence: off = which of theirs are wrong, fix = which words of s (positions in s.t) they did not get
+function sentDiff(given, s) { const at = toks(s), d = diff(given, at.map(i => s.t[i])); return { off: d.off, fix: d.fix.map(j => at[j]) }; }
+// the same for a sentence typed on the keyboard, character by character
+function typedDiff(text, s) {
+  const g = [...bare(text)], of = [], want = []; s.t.forEach((t, i) => { if (!isPunct(t)) for (const c of t) { want.push(c); of.push(i); } });
+  const d = diff(g, want); return { html: marked(g.join(''), d.off, 'off'), fix: [...new Set(d.fix.map(j => of[j]))] };
+}
+// After a wrong choice between sentences: the chosen one shows which of its words are wrong, the right one which words it needed
+function contrast(box, opts, right, sOf) {
+  const bad = $('.bad', box), good = $('.good', box); if (!bad || !good) return; box.classList.add('cmp');
+  const a = sOf(opts[bad.dataset.i]), b = sOf(right), ia = toks(a), ib = toks(b), d = diff(ia.map(i => a.t[i]), ib.map(i => b.t[i]));
+  $('.zh', bad).outerHTML = line(a, { mark: -1, off: d.off.map(j => ia[j]) }); $('.zh', good).outerHTML = line(b, { mark: -1, fix: d.fix.map(j => ib[j]) });
+  return { a, off: d.off.map(j => ia[j]), fix: d.fix.map(j => ib[j]) };
+}
+// ...and between words: the wrong characters in the one chosen, the ones it needed in the right one
+function contrastWord(box, given, want) {
+  const d = wordDiff(given, want), bad = $('.bad b', box), good = $('.good b', box); box.classList.add('cmp');
+  if (bad) bad.innerHTML = d.given; if (good) good.innerHTML = d.want; return d;
+}
+// The second speaker's line can be heard before it is built or chosen: a hint. It costs nothing on screen; the word is then
+// counted as recognised, not produced.
+const hintBtns = text => quiet() ? '' : `<span class="says2">${say(text, 'Hear the answer', 'hint')}<button class="say slow hint" data-say="${esc(text)}" data-slow="1" aria-label="Hear the answer slowly">Slow</button></span>`;
+main.addEventListener('click', e => { if (run && e.target.closest('.hint')) run.hint = true; });
 
 /* ---------- parts shared by the exercises ---------- */
 const pyOf = {};
@@ -123,7 +167,7 @@ const learnPinyin = s => s.t.forEach((t, i) => { if (s.p[i]) pyOf[t] = s.p[i]; }
 const ask = t => `<h1 class="ask">${t}</h1>`;
 // The sound as the centre of the screen: a disc flanked by a waveform that moves only while it plays
 const bars = `<span class="bars" aria-hidden="true">${'<i></i>'.repeat(8)}</span>`;
-const ears = (text, cls = '') => `<div class="sound ${cls}">${bars}${text ? say(text, 'Play again', 'snd') : `<button class="say snd" aria-label="Play again">${icon('sound')}</button>`}${bars}<button class="say slow pill"${text ? ` data-say="${esc(text)}" data-slow="1"` : ''} aria-label="Play slowly">${icon('slow')}Slower</button></div>`;
+const ears = (text, cls = '') => `<div class="sound ${cls}">${bars}${text ? say(text, 'Play again', 'snd') : `<button class="say snd" aria-label="Play again">${icon('sound')}</button>`}${bars}<button class="say slow pill"${text ? ` data-say="${esc(text)}" data-slow="1"` : ''} aria-label="Play slowly">Slower</button></div>`;
 const wave = text => `<span class="wave"><button class="say" data-say="${esc(text)}" aria-label="Play">${icon('sound')}</button><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>${slow(text)}</span>`;
 // Play from code and light the same button a tap would
 const voice = (el, text, sel = '.snd,.wave .say') => { const b = $(sel, el); b?.classList.add('on'); return speak(text).then(() => b?.classList.remove('on')); };
@@ -210,7 +254,7 @@ function board(st, host, tiles, { onChange, limit = 99, grow }) {
     if (!calm()) { b.classList.add('air'); b.animate([{ transform: t }, { transform: 'none' }], { duration: 320, easing: 'cubic-bezier(.3,1.3,.5,1)' }).onfinish = () => b.classList.remove('air'); }
   };
   onChange([]);
-  return { lock() { locked = true; btn.forEach(b => { b.disabled = true; }); } };
+  return { lock() { locked = true; btn.forEach(b => { b.disabled = true; }); }, mark(off) { [...host.children].forEach((b, i) => b.classList.toggle('off', off.includes(i))); } };
 }
 const bare = s => [...s].filter(c => !isPunct(c) && c.trim()).join('');
 const kindred = { 它: '他', 她: '他', 您: '你', 哪: '那' };
@@ -224,13 +268,16 @@ function keypad(st, w, el, foot, blank, done) {
   const paint = () => { blank.innerHTML = got.map(i => `<span class="ch">${esc(st.keys[i])}</span>`).join('') + '<i class="caret"></i>'; go.disabled = !got.length; $$('.key', pad).forEach((k, i) => { if (k.matches('.del')) k.disabled = !got.length; else { k.classList.toggle('used', got.includes(i)); k.setAttribute('aria-pressed', got.includes(i)); } }); };
   // a used key gives its character back when tapped again
   pad.onclick = e => { const b = e.target.closest('.key'); if (!b) return; const i = +b.dataset.i; if (b.matches('.del')) got.pop(); else if (got.includes(i)) got.splice(got.indexOf(i), 1); else if (got.length > 5) return; else got.push(i); chime('tap'); paint(); };
-  go.onclick = () => { pad.onclick = null; const v = got.map(i => st.keys[i]).join(''), ok = v === w.w; blank.className += ok ? ' good' : ' bad'; $('.caret', blank)?.remove(); done(ok); };
+  go.onclick = () => {
+    pad.onclick = null; const v = got.map(i => st.keys[i]).join(''), ok = v === w.w, d = diff([...v], [...w.w]); blank.className += ok ? ' good' : ' bad'; $('.caret', blank)?.remove();
+    $$('.ch', blank).forEach((c, i) => c.classList.toggle('off', d.off.includes(i))); done(ok, d.fix);
+  };
   paint();
 }
 
 const STEPS = {
   lead(st, w, el, foot) {
-    el.innerHTML = `<div class="hero-pic">${picture(run.unit.lead.pic)}</div><div class="intro">${kick(`Unit ${run.u.i + 1}`)}<h1>${esc(run.u.en)}</h1><p class="sub" lang="zh-CN">${esc(run.u.zh)}</p></div><p class="lead">${esc(run.unit.lead.en)}</p>`;
+    el.innerHTML = `<div class="hero-pic">${photo(run.unit.lead.pic)}</div><div class="intro">${kick(`Chapter ${run.u.i + 1}`)}<h1>${esc(run.u.en)}</h1><p class="sub" lang="zh-CN">${esc(run.u.zh)}</p></div><p class="lead">${esc(run.unit.lead.en)}</p>`;
     cont(foot, 'Start');
   },
   // Meeting a word: the character first, its sound, what it means, then the word at work (with a picture when the unit has one for it)
@@ -238,7 +285,7 @@ const STEPS = {
     const p = run.unit.pics.flat().find(x => x.s.t.includes(w.w)), s = p ? { ...p.s, i: p.s.t.indexOf(w.w) } : w.s;
     el.innerHTML = `${ask('New word')}<div class="meet"><p class="pin">${esc(w.p)}</p><h2 lang="zh-CN" style="--c:${Math.max(2, [...w.w].length)}"><button data-say="${esc(w.w)}">${esc(w.w)}</button></h2><div class="says">${say(w.w, 'Play audio', 'bigsay')}${slow(w.w)}${starBtn(w.k)}</div>
       <p class="gl">${esc(w.g)}</p><p class="pos">${esc(pos(w.pos))}</p></div>
-      <div class="eg">${p ? `<div class="hero-pic">${picture(p.pic, p.hint)}</div>` : ''}<div class="egl"><div>${line(s)}<p class="en">${esc(s.e)}</p>${literalBtn(s)}</div>${say(plain(s))}</div></div>`;
+      <div class="eg">${p ? `<div class="hero-pic">${photo(p.pic, p.hint, 'two')}</div>` : ''}<div class="egl"><div>${line(s)}<p class="en">${esc(s.e)}</p>${literalBtn(s)}</div>${say(plain(s))}</div></div>`;
     cont(foot); speak(w.w);
   },
   meaning(st, w, el, foot) {
@@ -247,19 +294,25 @@ const STEPS = {
   },
   listen(st, w, el, foot) {
     el.innerHTML = `${ask('Select what you hear')}<div class="stim">${ears(w.w)}</div>`;
-    choices(el, foot, st.opts, w.w, ok => judge(ok, foot, gloss(w) + full([{ s: w.s }]), { voice: w.w }), o => `<b lang="zh-CN">${esc(o)}</b>`, 'zhs'); voice(el, w.w);
+    const box = choices(el, foot, st.opts, w.w, (ok, pick) => { const d = ok ? null : contrastWord(box, pick, w.w); judge(ok, foot, gloss(w, d?.d.fix) + full([{ s: w.s }]), { voice: w.w }); }, o => `<b lang="zh-CN">${esc(o)}</b>`, 'zhs'); voice(el, w.w);
   },
   cloze(st, w, el, foot) {
-    w.x.forEach((x, i) => { pyOf[x] ||= w.xp[i]; });
-    el.innerHTML = `${ask('Complete the sentence')}<div class="stim"><div class="passage" id="cl">${line(w.s, { hide: w.s.i })}<p class="en">${esc(w.s.e)}</p></div></div>`;
-    const box = choices(el, foot, st.opts, w.w, ok => { $('#cl', el).innerHTML = `${line(w.s)}<p class="en">${esc(w.s.e)}</p>`; judge(ok, foot, [{ s: w.s }], { voice: plain(w.s) }); }, wordFace, 'zhs');
+    const s = st.s || w.s; w.x.forEach((x, i) => { pyOf[x] ||= w.xp[i]; });
+    el.innerHTML = `${ask('Complete the sentence')}<div class="stim"><div class="passage" id="cl">${line(s, { hide: s.i })}<p class="en">${esc(s.e)}</p></div></div>`;
+    const gap = $('.gap', el), box = choices(el, foot, st.opts, w.w, (ok, pick) => {
+      let d = null;
+      // right: the sentence closes up. Wrong: the word chosen stays in the gap, its wrong characters marked
+      if (ok) $('#cl', el).innerHTML = `${line(s)}<p class="en">${esc(s.e)}</p>`; else { gap.classList.add('bad'); gap.innerHTML = (d = contrastWord(box, pick, w.w)).given; }
+      judge(ok, foot, [{ s, fix: ok ? null : [s.i], fixc: d && { i: s.i, at: d.d.fix } }], { voice: plain(s) });
+    }, wordFace, 'zhs');
     $$('[data-i]', box).forEach((b, i) => { b.dataset.voice = st.opts[i]; });
+    box.addEventListener('click', e => { const b = e.target.closest('[data-i]'); if (b && !b.disabled) { gap.classList.add('live'); gap.textContent = st.opts[b.dataset.i]; } });
   },
   // Audio on one side, meaning on the other. Matched pairs join up at the end.
   pairs(st, _, el, foot) {
-    let sel = null, slips = 0, left = st.ks.length; const mute = quiet(), W = k => D.byKey[k];
+    let sel = null, slips = 0, left = st.ks.length; const mute = quiet() || !!st.see, W = k => D.byKey[k], slipped = new Set();
     const face = k => `<b lang="zh-CN">${esc(W(k).w)}</b>`;
-    el.innerHTML = `${ask('Tap the matching pairs')}<div class="pairs" style="--n:${st.ks.length}">${st.ks.map((k, i) => `<button data-s="l" data-k="${esc(k)}" aria-label="${mute ? esc(W(k).w) : 'Audio ' + (i + 1)}">${mute ? face(k) : `<span class="pp">${icon('sound')}</span>`}</button><button data-s="r" data-k="${esc(st.right[i])}">${esc(W(st.right[i]).g)}</button>`).join('')}</div>`;
+    el.innerHTML = `${ask(st.see ? 'Match each word to its meaning' : 'Tap the matching pairs')}<div class="pairs" style="--n:${st.ks.length}">${st.ks.map((k, i) => `<button data-s="l" data-k="${esc(k)}" aria-label="${mute ? esc(W(k).w) : 'Audio ' + (i + 1)}">${mute ? face(k) : `<span class="pp">${icon('sound')}</span>`}</button><button data-s="r" data-k="${esc(st.right[i])}">${esc(W(st.right[i]).g)}</button>`).join('')}</div>`;
     foot.innerHTML = '<button class="btn main go" disabled>Continue</button>';
     $('.pairs', el).onclick = e => {
       const b = e.target.closest('button'); if (!b || b.disabled) return;
@@ -267,44 +320,55 @@ const STEPS = {
       if (!sel || sel.dataset.s === b.dataset.s) { sel?.classList.remove('sel'); sel = sel === b ? null : b; sel?.classList.add('sel'); return; }
       const a = sel; sel = null; a.classList.remove('sel');
       if (a.dataset.k !== b.dataset.k) {
-        slips++; if (!run.missed.includes(a.dataset.k)) run.missed.push(a.dataset.k); chime('no');
+        slips++; const k = (a.dataset.s === 'l' ? a : b).dataset.k; slipped.add(k); if (!run.missed.includes(k)) run.missed.push(k); chime('no');
         [a, b].forEach(x => { x.classList.add('bad'); setTimeout(() => x.classList.remove('bad'), 420); }); return;
       }
       [a, b].forEach(x => { x.disabled = true; x.classList.add('good'); if (x.dataset.s === 'l') x.innerHTML = face(x.dataset.k); setTimeout(() => x.classList.replace('good', 'gone'), 620); });
       chime('yes');
       if (--left) return;
-      if (!st.again) { run.asked++; if (slips < 2) run.right++; } bar(true);
+      if (!st.again) { run.asked++; if (slips < 2) run.right++; st.ks.forEach(k => mark(run.tally, k, !slipped.has(k), false, 'pairs')); } bar(true);
       setTimeout(() => { if (!el.isConnected) return;
-        $('.pairs', el).outerHTML = `<ul class="joined">${st.ks.map((k, i) => `<li style="--d:${i * 60}ms">${say(W(k).w)}<span>${token(W(k).w, W(k).p)}</span><span>${esc(W(k).g)}</span></li>`).join('')}</ul>`;
+        $('.pairs', el).outerHTML = `<ul class="joined">${st.ks.map((k, i) => `<li style="--d:${i * 60}ms"${slipped.has(k) ? ' class="slip"' : ''}>${say(W(k).w)}<span>${token(W(k).w, W(k).p)}</span><span>${esc(W(k).g)}${slipped.has(k) ? `<em>${icon('no')}Mixed up once</em>` : ''}</span></li>`).join('')}</ul>`;
         $('.go', foot).disabled = false; $('.go', foot).onclick = next; }, calm() ? 50 : 760);
     };
   },
   order(st, w, el, foot) {
     const s = st.s; learnPinyin(s); if (w) w.x.forEach((x, i) => { pyOf[x] ||= w.xp[i]; });
     const pic = st.mode === 'pic', want = s.t.filter(t => !isPunct(t)).join('');
-    el.innerHTML = `${ask(pic ? 'Describe the picture' : 'Translate the sentence')}${pic ? `<div class="hero-pic">${picture(run.unit.pics[st.pic[0]][st.pic[1]].pic, st.hint)}</div><p class="hintline">${esc(st.hint)}</p>` : `<div class="qline">${say(plain(s), 'Play the sentence')}<p>${esc(s.e)}</p></div>`}<div class="tray"></div><div class="tiles"></div>`;
+    el.innerHTML = `${ask(pic ? 'Describe the picture' : 'Translate the sentence')}${pic ? `<div class="hero-pic">${photo(run.unit.pics[st.pic[0]][st.pic[1]].pic, st.hint, 'two')}</div><p class="hintline">${esc(st.hint)}</p>` : `<div class="qline">${say(plain(s), 'Play the sentence')}<p>${esc(s.e)}</p></div>`}<div class="tray"></div><div class="tiles"></div>`;
     foot.innerHTML = `<button class="round kb" aria-label="Type instead">${icon('keys')}</button><button class="btn main go" disabled>Check</button>`;
-    const tray = $('.tray', el), go = $('.go', foot); let now = '';
-    const b = board(st, tray, $('.tiles', el), { onChange: ws => { now = ws.join(''); go.disabled = !now; } });
+    const tray = $('.tray', el), go = $('.go', foot); let now = '', got = [];
+    const b = board(st, tray, $('.tiles', el), { onChange: ws => { got = ws; now = ws.join(''); go.disabled = !now; } });
     $('.kb', foot).onclick = () => {
       tray.outerHTML = `<textarea class="typed" rows="2" lang="zh-CN" aria-label="Your sentence" placeholder="Type in Chinese"></textarea>`; $('.tiles', el).remove(); $('.kb', foot).remove();
       const t = $('.typed', el); t.focus(); go.disabled = true; t.oninput = () => { now = t.value; go.disabled = !bare(now); };
       t.onkeydown = e => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); if (!go.disabled) go.click(); } };
     };
-    go.onclick = () => { b.lock(); const t = $('.typed', el), ok = same(now, want); if (t) t.disabled = true; $('.tray', el)?.classList.add(ok ? 'good' : 'bad'); judge(ok, foot, [{ s }], { override: true, voice: plain(s) }); };
+    go.onclick = () => {
+      b.lock(); const t = $('.typed', el), ok = same(now, want); let fix = null;
+      // wrong: the tiles (or typed characters) that are not right are marked where they stand; the answer shows what was needed
+      if (t && !ok) { const d = typedDiff(now, s); fix = d.fix; t.outerHTML = `<div class="typed shown" lang="zh-CN">${d.html}</div>`; } else if (t) t.disabled = true;
+      else if (!ok) { const d = sentDiff(got, s); b.mark(d.off); fix = d.fix; }
+      $('.tray', el)?.classList.add(ok ? 'good' : 'bad'); judge(ok, foot, [{ s, fix }], { override: true, voice: plain(s) });
+    };
   },
   chat(st, _, el, foot) {
     const c = run.unit.chats[st.n]; learnPinyin(c.b);
-    el.innerHTML = `${ask('Complete the chat using <mark>all the words</mark>')}<div class="talk">${turn(c.a, c.f[0], 'l')}<div class="turn r"><div class="bub ans"><div class="tray"></div></div><div class="face2">${img(c.f[1], 'av')}</div></div></div><div class="tiles"></div>`;
+    el.innerHTML = `${ask('Complete the chat using <mark>all the words</mark>')}<div class="talk">${turn(c.a, 'l')}<div class="turn r"><div class="bub ans"><div class="tray"></div></div>${hintBtns(plain(c.b))}</div></div><div class="tiles"></div>`;
     const go = checkBtn(foot); let now = [];
     const b = board(st, $('.ans .tray', el), $('.tiles', el), { grow: $('.ans', el), onChange: ws => { now = ws; go.disabled = ws.length !== st.tiles.length; $('.ans', el).classList.toggle('has', !!ws.length); } });
-    go.onclick = () => { b.lock(); judge(same(now.join(''), plain(c.b)), foot, [{ s: c.a, who: 'A' }, { s: c.b, who: 'B' }], { override: true }); speak(plain(c.b)); };
-    voice(el, plain(c.a), '.face2 .say');
+    go.onclick = () => { b.lock(); const ok = same(now.join(''), plain(c.b)), d = ok ? null : sentDiff(now, c.b); if (d) b.mark(d.off); $('.ans', el).classList.add(ok ? 'good' : 'bad'); judge(ok, foot, [{ s: c.a, who: 'A' }, { s: c.b, who: 'B', fix: d?.fix }], { override: true }); speak(plain(c.b)); };
+    voice(el, plain(c.a), '.turn .say');
   },
   reply(st, _, el, foot) {
     const c = run.unit.chats[st.n], all = [c.b, ...c.x], text = plain(c.a); st.k ||= c.w[0];
-    el.innerHTML = `${ask('Select the correct sentence to complete the dialogue')}<div class="stim"><div class="talk"><div class="turn l"><div class="face2">${img(c.f[0], 'av')}</div><div class="bub">${quiet() ? line(c.a, { mark: -1 }) : wave(text)}</div></div><div class="turn r"><div class="bub ans"><div class="slot"></div></div><div class="face2">${img(c.f[1], 'av')}</div></div></div></div>`;
-    const box = choices(el, foot, st.opts, 0, ok => { $('.slot', el).outerHTML = line(c.b, { mark: -1 }); judge(ok, foot, [{ s: c.a, who: 'A' }, { s: c.b, who: 'B' }]); speak(plain(c.b)); }, i => line(all[i], { mark: -1 }), 'long');
+    el.innerHTML = `${ask('Select the correct sentence to complete the dialogue')}<div class="stim"><div class="talk"><div class="turn l"><div class="bub">${quiet() ? line(c.a, { mark: -1 }) : wave(text)}</div></div><div class="turn r"><div class="bub ans"><div class="slot"></div></div>${hintBtns(plain(c.b))}</div></div></div>`;
+    const box = choices(el, foot, st.opts, 0, ok => {
+      // wrong: the reply chosen stays in the bubble with its wrong words marked
+      const d = ok ? null : contrast(box, st.opts, 0, i => all[i]);
+      $('.slot', el).outerHTML = d ? line(d.a, { mark: -1, off: d.off }) : line(c.b, { mark: -1 }); $('.ans', el).classList.add(ok ? 'good' : 'bad');
+      judge(ok, foot, [{ s: c.a, who: 'A' }, { s: c.b, who: 'B', fix: d?.fix }]); speak(plain(c.b));
+    }, i => line(all[i], { mark: -1 }), 'long');
     box.addEventListener('click', e => { const b = e.target.closest('[data-i]'), s = $('.slot', el); if (b && s) { s.innerHTML = line(all[st.opts[b.dataset.i]], { mark: -1 }); $('.ans', el).classList.add('has'); } });
     if (!quiet()) voice(el, text);
   },
@@ -319,7 +383,7 @@ const STEPS = {
   say(st, _, el, foot) {
     const c = run.unit.says[st.n]; st.k ||= c.w[0];
     el.innerHTML = `${ask('Select the correct answer')}<div class="stim"><div class="passage">${line(c.t, { mark: -1 })}</div></div>`;
-    choices(el, foot, st.opts, 0, ok => judge(ok, foot, [{ s: c.o[0] }], { voice: plain(c.o[0]) }), i => line(c.o[i], { mark: -1 }), 'long');
+    const box = choices(el, foot, st.opts, 0, ok => { const d = ok ? null : contrast(box, st.opts, 0, i => c.o[i]); judge(ok, foot, [{ s: c.o[0], fix: d?.fix }], { voice: plain(c.o[0]) }); }, i => line(c.o[i], { mark: -1 }), 'long');
     $$('.passage', el).forEach(p => p.insertAdjacentHTML('beforeend', trBtn(c.t.e)));
   },
   note(st, _, el, foot) {
@@ -329,19 +393,29 @@ const STEPS = {
     $('.tf', foot).onclick = e => { const b = e.target.closest('button'); if (!b) return; $('.ticket>div', el).insertAdjacentHTML('beforeend', `<p class="en">${esc(c.s.e)}</p>`); judge(!!b.dataset.a === c.a, foot, [{ s: c.q }], { title: `This statement is ${c.a ? 'true' : 'false'}:` }); };
   },
   type(st, w, el, foot) {
-    const i = w.s.i;
-    el.innerHTML = `${ask('Type the missing words')}<div class="stim">${ears(plain(w.s), 'sm')}<div class="passage plainp">${line(w.s, { hide: i })}<p class="en">${esc(w.s.e)}</p></div></div>`;
+    const s = st.s || w.s, i = s.i;
+    el.innerHTML = `${ask('Type the missing word')}<div class="stim">${ears(plain(s), 'sm')}<div class="passage plainp">${line(s, { hide: i })}<p class="en">${esc(s.e)}</p></div></div>`;
     const blank = $('.gap', el); blank.classList.add('live');
-    keypad(st, w, el, foot, blank, ok => judge(ok, foot, [{ s: w.s }], { voice: plain(w.s) })); if (!quiet()) voice(el, plain(w.s));
+    keypad(st, w, el, foot, blank, (ok, at) => judge(ok, foot, [{ s, fix: ok ? null : [i], fixc: ok ? null : { i, at } }], { voice: plain(s) })); if (!quiet()) voice(el, plain(s));
   },
   spell(st, w, el, foot) {
     el.innerHTML = `${ask('Write this in Chinese')}<div class="stim mid"><p class="qq big">${esc(w.g)}</p><span class="tag">${esc(pos(w.pos))}</span><div class="gap live solo" lang="zh-CN"></div></div>`;
-    keypad(st, w, el, foot, $('.solo', el), ok => judge(ok, foot, gloss(w) + full([{ s: w.s }]), { voice: w.w }));
+    keypad(st, w, el, foot, $('.solo', el), (ok, fix) => judge(ok, foot, gloss(w, fix) + full([{ s: w.s }]), { voice: w.w }));
+  },
+  // Before a word made of characters already met is taught: what might it mean? Never counted, never wrong on the record.
+  guess(st, w, el, foot) {
+    el.innerHTML = `${ask('Take a guess')}<div class="stim mid"><div class="hero" lang="zh-CN">${wordFace(w.w)}</div><p class="cap">You know these characters. What might the word mean?</p></div>`;
+    choices(el, foot, st.opts, w.g, ok => {
+      chime(ok ? 'yes' : 'tap'); if (ok) bar(true);
+      foot.className = 'foot result ' + (ok ? 'yes' : 'hm');
+      foot.innerHTML = `<div class="res" role="status"><div class="rh">${ok ? MARK(true) : ''}<strong>${ok ? 'Good guess' : 'Now you know'}</strong></div><div class="full">${gloss(w)}</div></div><div class="rf"><button class="btn ${ok ? 'good' : 'main'} go">Meet the word</button></div>`;
+      $('.go', foot).onclick = next; $('.go', foot).focus({ preventScroll: true }); $('.step', foot.parentNode).style.paddingBottom = foot.offsetHeight + 24 + 'px';
+    });
   },
   caption(st, _, el, foot) {
     const set = run.unit.pics[st.set], p = set[st.n];
-    el.innerHTML = `${ask('Select the sentence that fits the picture')}<div class="hero-pic">${picture(p.pic, p.hint)}</div>`;
-    choices(el, foot, st.opts, st.n, ok => judge(ok, foot, [{ s: p.s }], { voice: plain(p.s) }), i => line(set[i].s, { mark: -1 }), 'long');
+    el.innerHTML = `${ask('Select the sentence that fits the picture')}<div class="hero-pic">${photo(p.pic, p.hint, 'two')}</div>`;
+    const box = choices(el, foot, st.opts, st.n, ok => { const d = ok ? null : contrast(box, st.opts, st.n, i => set[i].s); judge(ok, foot, [{ s: p.s, fix: d?.fix }], { voice: plain(p.s) }); }, i => line(set[i].s, { mark: -1 }), 'long');
   },
   write(st, w, el, foot) {
     el.innerHTML = `${ask('Write the character')}<div class="wordhead"><p class="pin">${esc(w.p)}</p><h2 lang="zh-CN">${[...w.w].map(c => c === st.c ? `<u>${esc(c)}</u>` : esc(c)).join('')}</h2>${say(w.w)}</div><p class="gl center">${esc(w.g)}</p>
@@ -405,7 +479,7 @@ const STEPS = {
     const add = talk => {
       const x = d.l[n++], div = document.createElement('div');
       div.className = 'ln' + (x.w === first ? '' : ' me');
-      div.innerHTML = `<div class="spk">${img(d.face[x.w], 'av')}<span lang="zh-CN">${esc(x.w)}</span>${say(plain(x.s))}<button class="tr" aria-label="Show English" aria-pressed="false">${icon('literal')}</button></div><div class="bb">${line(x.s, { mark: -1 })}<p class="en">${esc(x.s.e)}</p></div>`;
+      div.innerHTML = `<div class="spk">${monogram(x.w)}<span lang="zh-CN">${esc(x.w)}</span>${say(plain(x.s))}<button class="tr" aria-label="Show English" aria-pressed="false">${icon('literal')}</button></div><div class="bb">${line(x.s, { mark: -1 })}<p class="en">${esc(x.s.e)}</p></div>`;
       chat.append(div); $('.tr', div).onclick = e => e.currentTarget.setAttribute('aria-pressed', div.classList.toggle('open'));
       if (talk) { speak(plain(x.s)); if (n > 1) div.scrollIntoView({ block: 'center', behavior: calm() ? 'auto' : 'smooth' }); }
       if (n === d.l.length) { go.textContent = 'Answer questions'; go.onclick = next; $('.all', foot).remove(); }
@@ -416,7 +490,7 @@ const STEPS = {
   },
   story(st, _, el, foot) {
     const s = run.unit.story, no = run.u.i + 1; let at = 0, on = 0;
-    el.innerHTML = `<div class="hero-pic">${picture(s.pic)}</div><div class="intro">${kick(`<span lang="zh-CN">老茶馆</span> The Old Teahouse · Chapter ${no}`)}<h1 class="ttl">${esc(s.en)}</h1><p class="sub" lang="zh-CN">${esc(s.zh)}</p></div>
+    el.innerHTML = `<div class="hero-pic">${photo(s.pic)}</div><div class="intro">${kick(`<span lang="zh-CN">老茶馆</span> The Old Teahouse · Chapter ${no}`)}<h1 class="ttl">${esc(s.en)}</h1><p class="sub" lang="zh-CN">${esc(s.zh)}</p></div>
       <button class="tr btn small" aria-pressed="false">${icon('literal')}<span>Show English</span></button><div class="tale">${s.p.map((x, i) => `<div class="para" data-n="${i}">${line(x, { mark: -1 })}<p class="en">${esc(x.e)}</p></div>`).join('')}</div>`;
     $('.tr', el).onclick = e => { const o = $('.tale', el).classList.toggle('open'); e.currentTarget.setAttribute('aria-pressed', o); e.currentTarget.lastChild.textContent = o ? 'Hide English' : 'Show English'; };
     foot.innerHTML = `<div class="deckbar"><button class="round b" aria-label="Back one paragraph">${icon('prev')}</button><button class="round pl" aria-label="Play">${icon('play')}</button><button class="round f" aria-label="Forward one paragraph">${icon('next')}</button></div><button class="btn main go">Questions</button>`;
@@ -441,25 +515,36 @@ const STEPS = {
     choices(el, foot, x.o, x.o[x.a], ok => judge(ok, foot, `<p class="ans1">${esc(x.o[x.a])}</p>`), o => /[\u4e00-\u9fff]/.test(o) ? `<span class="ozh" lang="zh-CN">${esc(o)}</span>` : esc(o), 'long');
     if (back) $('.look', el).onclick = () => openSheet(`<div class="tale">${back.map(s => `<div class="para">${line(s, { mark: -1 })}</div>`).join('')}</div>`);
   },
+  // Say it from the meaning, then hear the model. The second time round there is only the meaning to go on.
   speak(st, w, el, foot) {
-    const s = w.s; let mic = canListen();
-    el.innerHTML = `${ask('Say it aloud')}<div class="sayit" id="cl">${line(s, { mark: -1 })}<p class="en">${esc(s.e)}</p><div class="says">${say(plain(s))}${slow(plain(s))}</div></div>
-      <div class="micz">${mic ? `<button class="orbplay mic" aria-label="Record">${icon('speaking')}</button>` : ''}<p class="heard" role="status">${mic ? 'Listen, then tap and speak.' : 'Listen, then repeat it aloud.'}</p></div>`;
-    cont(foot, mic ? 'Skip' : 'I said it'); if (mic) $('.go', foot).classList.replace('main', 'soft'); speak(plain(s));
-    if (!mic) return;
+    const s = w.s, text = plain(s), mic = canListen(); let shown = false;
+    el.innerHTML = `${ask(st.pass === 2 ? 'Once more, from memory' : 'Say this in Chinese')}<div class="sayit"><p class="qq big">${esc(s.e)}</p><div class="veil" id="cl" hidden>${line(s, { mark: -1 })}<div class="says">${say(text)}${slow(text)}</div></div></div>
+      <div class="micz">${mic ? `<button class="orbplay mic" aria-label="Record">${icon('speaking')}</button>` : ''}<p class="heard" role="status">${mic ? 'Tap and say it. The answer comes after.' : 'Say it aloud, then check yourself.'}</p></div>`;
     const out = $('.heard', el), b = $('.mic', el);
+    const tell = (ok, made) => { mark(run.tally, st.k, ok, made, 'speak'); if (!ok && !run.missed.includes(st.k)) run.missed.push(st.k); };
+    // the model is shown and played only after the try; how long the try took is kept, never shown as a clock
+    const reveal = () => { if (shown) return; shown = true; run.sp[st.pass - 1] += Math.min(Date.now() - run.at, 6e4); $('#cl', el).hidden = false; bar(true); };
+    const self = () => {
+      reveal(); speak(text); b?.remove(); out.textContent = 'Did you say it like this?';
+      foot.innerHTML = '<div class="tf"><button class="btn" data-a="">Not yet</button><button class="btn main" data-a="1">I said it</button></div>';
+      $('.tf', foot).onclick = e => { const x = e.target.closest('button'); if (!x) return; tell(!!x.dataset.a, false); next(); };
+    };
+    foot.innerHTML = `<button class="btn ${mic ? 'soft' : 'main'} go">${mic ? 'I can’t speak now' : 'Show the answer'}</button>`; $('.go', foot).onclick = self;
+    if (!mic) return;
     b.onclick = async () => {
       stop(); b.disabled = true; b.classList.add('on'); out.textContent = 'Listening…';
       try {
-        const want = [...plain(s)].filter(c => !isPunct(c)), best = (await listen()).map(h => hits(want, [...h].filter(c => !isPunct(c)))).sort((a, z) => z.size - a.size)[0];
-        let n = 0; $$('#cl .tok').forEach(t => { const cs = [...t.dataset.t]; $('b', t).innerHTML = cs.map(c => `<i class="${best.has(n++) ? 'hit' : 'miss'}">${esc(c)}</i>`).join(''); });
-        const pct = Math.round(100 * best.size / want.length); chime(pct >= 80 ? 'yes' : 'no');
-        out.textContent = pct >= 80 ? `${pct}% recognised. Clear.` : `${pct}% recognised. Try the orange parts again.`;
-        cont(foot);
+        const want = [...text].filter(c => !isPunct(c)), best = (await listen()).map(h => hits(want, [...h].filter(c => !isPunct(c)))).sort((a, z) => z.size - a.size)[0];
+        if (!el.isConnected) return;
+        const first = !shown; reveal();
+        let n = 0; $$('#cl .tok', el).forEach(t => { const cs = [...t.dataset.t]; $('b', t).innerHTML = cs.map(c => `<i class="${best.has(n++) ? 'hit' : 'miss'}">${esc(c)}</i>`).join(''); });
+        const pct = Math.round(100 * best.size / want.length), ok = pct >= 80; chime(ok ? 'yes' : 'no'); if (first) tell(ok, true);
+        out.textContent = ok ? `${pct}% recognised. Clear.` : `${pct}% recognised. Listen, then try the marked parts again.`;
+        cont(foot); speak(text);
       } catch (e) {
         const blocked = /not-allowed|service/.test(String(e));
-        out.textContent = blocked ? 'The microphone isn’t available here. Repeat it aloud, then continue.' : 'Nothing was heard. Try again a little louder.';
-        if (blocked) { b.remove(); cont(foot, 'I said it'); return; }
+        out.textContent = blocked ? 'The microphone isn’t available here.' : 'Nothing was heard. Try again a little louder.';
+        if (blocked) return self();
       }
       b.disabled = false; b.classList.remove('on');
     };
@@ -476,7 +561,8 @@ export function hits(a, b) {
 
 const trBtn = e => `<button class="tr2" aria-label="Show English" data-e="${esc(e)}">${icon('literal')}</button>`;
 main.addEventListener('click', e => { const b = e.target.closest('.tr2'); if (b) { const p = document.createElement('p'); p.className = 'en'; p.textContent = b.dataset.e; b.replaceWith(p); } });
-const turn = (s, face, side) => `<div class="turn ${side}"><div class="face2">${img(face, 'av')}${say(plain(s))}</div><div class="bub">${line(s, { mark: -1 })}</div></div>`;
+// two people talking, as in a messages app: no faces, the side says who; the first line carries its own play button
+const turn = (s, side) => `<div class="turn ${side}"><span class="says2">${say(plain(s))}${slow(plain(s))}</span><div class="bub">${line(s, { mark: -1 })}</div></div>`;
 
 function complete(id, score) {
   const u = D.unit[id.split('.')[0]], had = nodeIds(u).every(done), old = state.done[id];
@@ -485,20 +571,24 @@ function complete(id, score) {
   return !had && nodeIds(u).every(done);
 }
 export function finish(r) {
-  stop(); forget(); hidePop();
-  const now = Date.now(), score = r.asked ? Math.round(100 * r.right / r.asked) : 100, id = r.id;
-  const taught = r.node.type === 'lesson' ? r.unit.lessons[+r.node.n[1] - 1].words : [], fresh = taught.filter(k => !state.cards[k]);
-  fresh.forEach(k => { state.cards[k] = review(null, r.missed.includes(k) ? 2 : 3, now); });
+  stop(); forget(r.id); hidePop();
+  const score = r.asked ? Math.round(100 * r.right / r.asked) : 100, id = r.id;
+  const taught = r.node.type === 'lesson' ? r.unit.lessons[+r.node.n[1] - 1].words : [];
+  // one report per word this stop tested goes to the memory schedule the flash cards use
+  if (!r.deck) commit(r.tally || {}, taught, r.asked ? Math.round((r.ms || 0) / r.asked / 1000) : 0);
+  const [t1, t2] = r.sp || [0, 0], quicker = t1 && t2 && t2 < t1 ? Math.round(100 * (1 - t2 / t1)) : 0;
   const medal = complete(id, score), nx = after(id), ks = taught.length ? taught : r.missed || [], same = nx && nx.split('.')[0] === r.u.id, nn = nx && nodeOf(nx);
-  const ids = nodeIds(r.u), at = ids.indexOf(id), got = ids.filter(done).length, days = streak();
+  const days = streak(), rest = restNow(), due = rest ? dueCards().length : 0;
   const stat = (v, label, unit = '') => `<div><b class="num"><span data-to="${v}">${v}</span>${unit}</b><span>${label}</span></div>`;
-  const stats = [r.asked ? stat(score, 'Accuracy', '%') : '', taught.length ? stat(taught.length, taught.length === 1 ? 'New word' : 'New words') : '', stat(days, 'Day streak'), '<div><b class="num">+10</b><span>XP</span></div>'].filter(Boolean).slice(0, 3);
-  main.innerHTML = `<div class="play end"><div class="prize">${img(medal ? '🏆' : score >= 90 ? '🎉' : '💪', 'pz')}<i></i><i></i><i></i></div>
-    <h1>${medal ? 'Unit complete' : score >= 90 ? 'Sharp work' : `${esc(r.node.t)} complete`}</h1><p class="lead">${medal ? `You earned the ${esc(r.u.en)} medal.` : `${esc(nodeTitle(r.u, r.node))}${r.node.of && !/talk|story/.test(r.node.type) ? ' ' + r.node.of : ''} · ${esc(r.u.en)}`}</p>
-    <div class="score">${stats.join('')}</div>
-    <div class="stops" role="img" aria-label="${got} of ${ids.length} stops done in this unit">${ids.map((x, i) => `<i class="${i === at ? 'now' : done(x) ? 'on' : x === nx ? 'nx' : ''}"></i>`).join('')}</div><p class="stopl"><span class="num">${got} of ${ids.length}</span> stops in this unit</p>
+  // the result is the picture: the medal just earned, or the score, or the number of cards, set large
+  const n = r.deck ? D.words.filter(w => w.u === r.u.id).length : 0, big = medal || !r.asked && !r.deck ? '' : `<p class="fig num"><span data-to="${r.deck ? n : score}">${r.deck ? n : score}</span>${r.deck ? '' : '<small>%</small>'}</p>`;
+  const stats = [r.asked && medal ? stat(score, 'Accuracy', '%') : '', taught.length ? stat(taught.length, taught.length === 1 ? 'New word' : 'New words') : '', stat(days, 'Day streak'), '<div><b class="num">+10</b><span>XP</span></div>'].filter(Boolean);
+  main.innerHTML = `<div class="play end">${medal ? `<div class="won">${medalOf(r.u, 'xl')}</div>` : `<p class="kick">${esc(nodeTitle(r.u, r.node))} · ${esc(r.u.en)}</p>${big}`}
+    <h1${big || medal ? '' : ' class="solo"'}>${medal ? 'Chapter complete' : r.deck ? `Card${n === 1 ? '' : 's'} reviewed` : score >= 90 ? 'Sharp work' : `${esc(r.node.t)} complete`}</h1>${medal ? `<p class="lead">You earned the ${esc(r.u.en)} medal.</p>` : ''}
+    <div class="score">${stats.join('')}</div>${quicker >= 5 ? `<p class="pace num">${icon('bolt')}Second time through: ${quicker}% quicker</p>` : ''}
+    ${rest ? `<div class="rest"><i class="sq">${icon('clock')}</i><div><b>A good place to stop for today</b><p>Words settle while you sleep, so four stops a day is plenty. The next one stays open whenever you want it.</p>${due ? `<a class="lit" href="#cards">Review ${due} due card${due === 1 ? '' : 's'} instead${icon('right')}</a>` : ''}</div></div>` : ''}
     ${ks.length ? `<h3>${taught.length ? 'Words you met' : 'Worth another look'}</h3><ul class="recap card">${ks.map(k => D.byKey[k]).filter(Boolean).map(recapRow).join('')}</ul>${taught.length ? '<p class="stopl">They are in your flash cards now.</p>' : ''}` : ''}</div>
-    <footer class="foot endf"><a class="btn path" href="#learn" aria-label="Back to the path">${icon('learn')}</a>${nx ? `<a class="btn main go" href="#${nx}">${same ? `Next: ${esc(nn.t)}` : 'Start the next unit'}${icon('right')}</a>` : ''}</footer>`;
+    <footer class="foot endf"><a class="btn main go" href="#learn">Done</a>${nx ? `<a class="btn soft" href="#${nx}" aria-label="${same ? `Next: ${esc(nn.t)}` : 'Start the next chapter'}">Next${icon('right')}</a>` : ''}</footer>`;
   if (!calm()) $$('[data-to]', main).forEach(el => {
     const to = +el.dataset.to, t0 = performance.now() + 380, tick = t => { const k = Math.min(1, Math.max(0, (t - t0) / 700)); el.textContent = Math.round(to * (1 - (1 - k) ** 3)); if (k < 1 && el.isConnected) requestAnimationFrame(tick); };
     el.textContent = 0; requestAnimationFrame(tick);

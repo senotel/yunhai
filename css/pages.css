@@ -25,7 +25,7 @@
 .wl .g{color:var(--ink2);font-size:15px;line-height:1.3;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
 .wl li>.star{width:44px;background:none;margin:0 2px 0 -8px}.wl .star .ic{width:20px;height:20px;color:inherit}
 .wl mark{background:none;color:var(--ink);font-weight:500;text-decoration:underline 2px var(--tint);text-underline-offset:3px;text-decoration-skip-ink:none}.wl b mark{color:var(--tint);font-weight:400;text-decoration:none}
-.blank{display:grid;justify-items:center;gap:6px;padding:36px 8px 12px;text-align:center}.blank .em{width:76px;margin-bottom:8px}.blank h2{font-size:var(--t-lg);overflow-wrap:anywhere}.blank p{color:var(--muted);max-width:32ch;text-wrap:balance}.blank p:empty{display:none}.blank .btn{margin-top:12px}
+.blank{display:grid;justify-items:center;gap:6px;padding:36px 8px 12px;text-align:center}.blank>.ic{width:44px;height:44px;margin-bottom:10px;color:var(--faint)}.blank h2{font-size:var(--t-lg);overflow-wrap:anywhere}.blank p{color:var(--muted);max-width:32ch;text-wrap:balance}.blank p:empty{display:none}.blank .btn{margin-top:12px}
 .tail{display:block;height:1px}
 
 /* ---------- Words: the word sheet ---------- */
@@ -37,7 +37,7 @@
 .word .gl{margin-top:18px;text-align:center;font-size:var(--t-lg);line-height:1.35;text-wrap:balance}.word .gl+.fine{text-align:center;margin-top:6px}
 .word h3{margin-top:28px}
 .wsents>*+*{margin-top:16px;padding-top:16px;border-top:.5px solid var(--line)}
-.wpic{margin-inline:0;margin-bottom:0}.wpic .scene{border-radius:var(--r-md);margin-bottom:14px;aspect-ratio:3/2}
+.wpic{margin-inline:0;margin-bottom:0}.wpic .photo{margin-bottom:14px}
 .ctree+.ctree{margin-top:14px;padding-top:14px;border-top:.5px solid var(--line)}
 .chr{display:flex;align-items:center;gap:14px;line-height:1.3}.chr b{flex:none;width:52px;height:52px;display:grid;place-items:center;border-radius:var(--r-sm);background:var(--fill);font:400 28px/1 var(--zh)}.chr small{display:block;font-size:var(--t-sm);color:var(--muted)}
 .parts{position:relative;display:grid;gap:8px;margin:8px 0 0 25.5px;padding-left:26px;border-left:1px solid var(--line)}.chr.sm{gap:12px;color:var(--ink2)}.chr.sm b{width:40px;height:40px;font-size:21px;color:var(--ink)}.chr.sm::before{content:"";position:absolute;left:0;width:18px;border-top:1px solid var(--line)}
@@ -47,28 +47,58 @@
 .wnav button{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 12px;border-radius:var(--r-full);font-size:var(--t-md);color:var(--ink);justify-self:start;transition:background var(--d-fast)}.wnav .next{justify-self:end}.wnav button:active{background:var(--fill)}.wnav button:disabled{visibility:hidden}.wnav .ic{width:16px;height:16px;color:var(--muted)}
 
 /* ---------- Me ---------- */
-.mhero{padding:10px 22px 20px}
+.page.me{padding-top:max(10px,env(safe-area-inset-top))}
+.mtop{position:relative;z-index:2;display:flex;justify-content:space-between;height:46px;margin:0 -4px;pointer-events:none}.mtop a{pointer-events:auto;font-size:20px}.mtop a:active{transform:scale(.92);transition-duration:var(--d-press)}
+.dotn{position:absolute;top:9px;right:10px;width:9px;height:9px;border-radius:50%;background:var(--crimson)}
+.mwho{display:grid;justify-items:center;text-align:center;margin:-38px 0 22px}.mwho h1{margin-top:12px;overflow-wrap:anywhere}.mwho p{margin-top:4px;font-size:15px;color:var(--muted)}
+.avatar{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:50%;background:var(--tone,#48484a);color:#fff;font:500 19px/1 Geist,var(--zh);font-style:normal;box-shadow:inset 0 1px 0 #ffffff38,inset 0 -6px 10px -6px #0000004d}.avatar .ic{width:54%;height:54%;opacity:.92}
+.avatar.big{width:76px;height:76px;font-size:32px;letter-spacing:-.02em}
+.mhero{padding:6px 8px 20px}
 .stats{display:grid;grid-template-columns:1fr 1fr}
-.stats>div{padding:14px 0 15px}.stats>div:nth-child(n+3){box-shadow:inset 0 .5px 0 var(--line)}
+.stats a{position:relative;display:block;padding:14px 14px 14px;border-radius:var(--r-md);transition:background var(--d-fast)}.stats a:active{background:var(--fill)}
+.stats a:nth-child(n+3)::before{content:"";position:absolute;inset:0 14px auto;border-top:.5px solid var(--line)}.stats a:nth-child(2n+1)::before{right:0}.stats a:nth-child(2n)::before{left:0}
 .stats b{display:block;font-size:var(--t-2xl);font-weight:500;line-height:1.15;letter-spacing:-.035em}
-.stats span{display:flex;align-items:center;gap:5px;font-size:var(--t-xs);color:var(--muted)}.stats .ic{width:14px;height:14px}.stats .alive .ic{color:var(--gold)}
-@media(min-width:560px){.stats{grid-template-columns:repeat(4,auto);justify-content:space-between;column-gap:20px}.stats>div:nth-child(n+3){box-shadow:none}}
-.bar{height:6px;border-radius:var(--r-full);background:var(--fill2);overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;border-radius:inherit;background:var(--ink);animation:fill .9s var(--ease) .1s backwards}@keyframes fill{from{transform:translateX(-101%)}}
-.note{margin-top:10px;font-size:var(--t-xs);color:var(--ink2)}.mhero .btn{margin-top:16px}
-.days{display:flex;gap:clamp(3px,1.4vw,10px);height:136px;padding:20px 18px 12px}
-.days div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:8px;font-size:var(--t-xs);line-height:1.5;color:var(--muted)}
-.days i{flex:none;width:100%;max-width:14px;height:calc(var(--h)*(100% - 28px));min-height:4px;border-radius:7px;background:var(--ink);transform-origin:50% 100%;animation:rise var(--d-slow) var(--ease) calc(var(--k)*24ms) backwards}@keyframes rise{from{transform:scaleY(0)}}
-.days .off i{background:var(--fill2);animation:none}.days .now i{background:var(--tint)}.days .now.off i{background:var(--fill2);box-shadow:0 0 0 1.5px var(--tint)}.days .now span{color:var(--tint);font-weight:500}
-.days{touch-action:pan-y;cursor:default}.days i{transition:opacity var(--d-fast)}.days:has(.at) div:not(.at) i{opacity:.3}.days .at span{color:var(--ink)}
-.mwrap{padding:18px 14px 14px}
-.medals{display:grid;grid-template-columns:repeat(5,1fr);gap:14px 6px}
-.medals button{position:relative;display:grid;place-items:center;padding:6px 0 10px;border-radius:var(--r-md);transition:transform var(--d-base) var(--spring-soft),background var(--d-fast)}.medals button:active{transform:scale(.92);transition-duration:var(--d-press)}.medals .pk{background:var(--fill)}
-.medals img{width:min(78%,60px);position:relative}.medals button:not(.on) img{filter:contrast(0) opacity(.3)}
-/* an earned medal stands on the card */
-.medals .on::before{content:"";position:absolute;bottom:7px;left:28%;right:28%;height:7px;border-radius:50%;background:var(--shade);filter:blur(4px)}
-.medals i{position:absolute;bottom:3px;left:26%;right:26%;height:3px;border-radius:3px;background:var(--fill2);overflow:hidden}.medals i::after{content:"";display:block;height:100%;width:calc(var(--p)*100%);border-radius:inherit;background:var(--ink)}
-.mcap{margin:12px 8px 4px;text-align:center;font-size:var(--t-sm);color:var(--muted);text-wrap:balance}.mall{margin-top:4px}
-.cred{margin-top:4px}.cred summary{display:flex;align-items:center;min-height:44px;font-size:var(--t-sm);font-weight:500;color:var(--ink2);cursor:pointer;list-style:none;width:max-content}.cred summary::-webkit-details-marker{display:none}.cred summary::after{content:"";width:7px;height:7px;margin:0 0 3px 9px;border:solid var(--muted);border-width:0 1.5px 1.5px 0;rotate:45deg;transition:rotate var(--d-base) var(--ease)}.cred[open] summary::after{rotate:225deg;margin-bottom:-4px}
+.stats span{display:flex;align-items:center;gap:5px;font-size:var(--t-xs);color:var(--muted)}.stats span .ic{width:14px;height:14px}.stats .alive span .ic{color:var(--tint)}.stats .gilt2 span .ic{color:var(--gold)}
+.stats a>.ic{position:absolute;top:22px;right:12px;width:12px;height:12px;color:var(--faint)}
+@media(min-width:560px) and (max-width:1099px){.stats{grid-template-columns:repeat(4,1fr)}.stats a:nth-child(n)::before{content:none}}
+.bar{height:6px;border-radius:var(--r-full);background:var(--fill2);overflow:hidden;margin:6px 14px 0}.bar i{display:block;height:100%;border-radius:inherit;background:var(--ink);animation:fill .9s var(--ease) .1s backwards}@keyframes fill{from{transform:translateX(-101%)}}@keyframes rise{from{transform:scaleY(0)}}
+.note{margin:10px 14px 0;font-size:var(--t-xs);color:var(--ink2)}.mhero .btn{margin:16px 14px 0;width:calc(100% - 28px)}
+.hrow .more{display:flex;align-items:center;gap:4px;min-height:44px;margin:-12px -6px -12px 0;padding:0 6px;font-size:15px;color:var(--muted);border-radius:var(--r-sm)}.hrow .more .ic{width:11px;height:11px}.hrow .more:active{color:var(--ink)}
+/* medals: a coin is a photograph in a struck ring. Gold and colour once earned; before that the ring fills as the chapter does */
+.coin{position:relative;display:block;aspect-ratio:1;width:100%;border-radius:50%;isolation:isolate}
+.coin::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(var(--ink) calc(var(--p)*1turn),var(--fill2) 0);-webkit-mask:radial-gradient(closest-side,#0000 calc(100% - 2.5px),#000 calc(100% - 2px));mask:radial-gradient(closest-side,#0000 calc(100% - 2.5px),#000 calc(100% - 2px))}
+.coin .photo{position:absolute;inset:11%;width:auto;border-radius:50%;background:var(--paper)}.coin:not(.on) .photo img{filter:grayscale(1) brightness(var(--mb,1.08)) contrast(.78);opacity:.5}.coin:not(.on) .photo{box-shadow:inset 0 0 0 .5px var(--line)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--mb:1.7}}:root[data-theme=dark]{--mb:1.7}
+.coin .photo::after{box-shadow:none}
+.coin.on::before{-webkit-mask:none;mask:none;background:conic-gradient(from 210deg,#8a611c,#f6dc93 12%,#c1902f 26%,#fbeab0 44%,#a87722 58%,#edc96d 74%,#fff1c2 86%,#8a611c);box-shadow:0 1px 2px light-dark(#10111433,#000000a6),0 6px 12px -6px light-dark(#5a3d0859,#000000d9)}
+.coin.on .photo{inset:8.5%;box-shadow:0 0 0 1px #5d41106b}.coin.on .photo::after{box-shadow:inset 0 1.5px 2px #00000073,inset 0 -1px 1px #ffffff59}
+.coin svg{display:none}
+.mwrap{padding:6px 14px 6px}
+.mrow{padding:14px 0 10px}.mrow+.mrow{border-top:.5px solid var(--line)}.mrow.far{display:none}.mwrap.all .mrow.far{display:block;animation:late var(--d-base) var(--ease)}
+.mrow p{display:flex;align-items:baseline;gap:8px;margin:0 4px 10px;font-size:15px;line-height:1.3}.mrow p b{font-weight:500;flex:none}.mrow p span{flex:1;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mrow p em{font-style:normal;font-size:var(--t-xs);color:var(--muted);flex:none}
+.medals{display:grid;grid-template-columns:repeat(6,1fr);gap:0 2px}
+.medals button{display:grid;justify-items:center;gap:5px;padding:5px 3px 3px;min-height:44px;border-radius:var(--r-sm);transition:transform var(--d-base) var(--spring-soft)}.medals button:active{transform:scale(.9);transition-duration:var(--d-press)}
+.medals .coin{max-width:52px}.medals small{font-size:var(--t-xs);line-height:1.3;color:var(--muted)}.medals button:has(.on) small{color:var(--ink);font-weight:500}
+.mall{margin:2px 0 6px}.mall .t2,.mwrap.all .mall .t1{display:none}.mwrap.all .mall .t2{display:inline}
+/* follows the scroll while the long list is open */
+.mless{display:none;position:sticky;bottom:calc(max(14px,env(safe-area-inset-bottom)) + 72px);z-index:5;justify-content:center;height:0;pointer-events:none}.mwrap.all .mless{display:flex}
+.mless button{position:relative;display:flex;align-items:center;gap:8px;height:44px;margin-top:-44px;padding:0 18px 0 15px;border-radius:var(--r-full);font-size:15px;font-weight:500;pointer-events:auto;transition:transform var(--d-base) var(--spring-soft)}.mless button:active{transform:scale(.95);transition-duration:var(--d-press)}.mless .ic{width:13px;height:13px}
+.mfoot{margin:12px 6px 0;text-align:center}
+/* a medal held up close */
+.msheet{display:grid;justify-items:center;text-align:center;padding:14px 0 6px}
+.coin.xl{width:min(232px,62vw);margin-bottom:22px}.coin.xl::before{-webkit-mask:radial-gradient(closest-side,#0000 calc(100% - 3px),#000 calc(100% - 2.5px));mask:radial-gradient(closest-side,#0000 calc(100% - 3px),#000 calc(100% - 2.5px))}.coin.xl.on::before{-webkit-mask:none;mask:none}
+.coin.xl .photo,.coin.xl.on .photo{inset:21%}.coin.xl svg{display:block;position:absolute;inset:0;width:100%;height:100%;z-index:2}
+.coin.xl text{font:500 9.5px Geist,sans-serif;fill:var(--muted);dominant-baseline:middle}.coin.xl.on text{fill:#4a3206}
+.coin.xl:not(.on)::after{content:"";position:absolute;inset:16.5%;border-radius:50%;box-shadow:0 0 0 .5px var(--line)}
+.coin.xl.on .photo{box-shadow:0 0 0 1.5px #5d411080,0 0 0 4px #fff1c259}
+.mk{font-size:15px;font-weight:500;color:var(--muted)}.msheet h1{margin-top:2px;font-size:var(--t-xl)}.mz{margin-top:4px;font:400 var(--t-lg)/1.3 var(--zh);color:var(--ink2)}
+.ms{margin-top:14px;font-weight:500}.msheet .bar{width:min(240px,70%);margin:10px 0 0}.msheet .fine{margin-top:12px;max-width:34ch;text-wrap:balance}
+/* a word: put it in one of your sets */
+.toset{display:grid;justify-items:center;margin-top:16px}.toset .tsopen .ic{width:14px;height:14px}
+.tsets{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;width:100%;margin-top:12px;animation:late var(--d-base) var(--ease)}
+.chip2{display:inline-flex;align-items:center;gap:7px;min-height:44px;max-width:100%;padding:0 16px;border-radius:var(--r-full);background:var(--fill);font-weight:500;font-size:15px;transition:background var(--d-fast),color var(--d-fast),transform var(--d-base) var(--spring-soft)}.chip2:active{transform:scale(.95);transition-duration:var(--d-press)}
+.chip2 .ic{width:0;height:14px;opacity:0;transition:width var(--d-base) var(--ease),opacity var(--d-fast)}.chip2[aria-pressed=true]{background:var(--ink);color:var(--paper)}.chip2[aria-pressed=true] .ic{width:14px;opacity:1}
+.tsnew{display:flex;gap:8px;width:100%;margin-top:4px}.tsnew input{flex:1;height:44px;padding:0 16px;border:0;border-radius:var(--r-full);background:var(--fill);outline:0;font-size:var(--t-base)}.tsnew input:focus-visible{box-shadow:0 0 0 2px var(--ink)}.tsnew input::placeholder{color:var(--muted);opacity:1}
 /* backup sheet */
 .lead2{color:var(--ink2)}.bksheet h3{margin-top:26px}.bksheet .fine{margin:8px 4px 0}.inner .lead2+.btn.wide{margin-bottom:0}.inner #bkgo{margin-bottom:0}
 textarea{display:block;width:100%;border:0;border-radius:var(--r-md);padding:14px 16px;background:var(--fill);font-size:var(--t-base);line-height:1.4;resize:vertical;outline:0}textarea:focus-visible{box-shadow:0 0 0 2px var(--ink)}textarea::placeholder{color:var(--muted);opacity:1}
@@ -92,3 +122,12 @@ textarea{display:block;width:100%;border:0;border-radius:var(--r-md);padding:14p
 #pop p{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden;padding-top:6px;color:var(--ink2)}#pop p i{font-style:normal;color:var(--muted)}#pop p i::after{content:" ·"}
 .fxrow{margin-top:22px}
 .dsub{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* memory: what the review log says, and the monthly check */
+.mm{display:grid;gap:16px}
+.mm-fig{display:flex;align-items:center;gap:16px}.mm-fig>b{display:flex;align-items:baseline;flex:none;font-size:46px;font-weight:500;letter-spacing:-.045em;line-height:1}.mm-fig>b small{font-size:22px;margin-left:1px;color:var(--muted);letter-spacing:0}.mm-fig span{display:grid;gap:1px;font-weight:500}.mm-fig span small{font-weight:400;font-size:var(--t-sm);color:var(--muted);text-wrap:pretty}
+.mm-wait>b{font-weight:500}.mm-wait p{margin:4px 0 12px;font-size:var(--t-sm);color:var(--muted);text-wrap:pretty}
+.mm-bands{display:grid;gap:10px}.mm-bands li{display:grid;grid-template-columns:108px 1fr 42px;align-items:center;gap:12px;font-size:var(--t-sm);color:var(--ink2)}.mm-bands b{text-align:right;font-weight:500;color:var(--ink)}
+.mm-bands .bar{display:block;height:6px;margin:0;border-radius:3px;background:var(--fill2);overflow:hidden}.mm-bands .bar i{display:block;height:100%;border-radius:3px;background:var(--ink)}.mm .mm-aim{margin:-4px 0 0;text-align:left}
+.mm-chk{display:flex;align-items:center;gap:12px;padding-top:16px;border-top:.5px solid var(--line)}.mm-chk span{flex:1;display:grid;gap:1px}.mm-chk b{font-weight:500}.mm-chk small{font-size:var(--t-sm);color:var(--muted);text-wrap:pretty}.mm-chk>.ic{flex:none;width:20px;height:20px;color:var(--faint)}.mm-chk .btn{flex:none}
+.mm-wait .bar{margin:0}

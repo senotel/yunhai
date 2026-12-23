@@ -1,10 +1,14 @@
 // The Words tab and the Me tab.
-import { state, sync, today, exportCode, importCode } from './store.js';
+import { state, today } from './store.js';
 import { loadVoice } from './audio.js';
 import { waitLabel } from './srs.js';
 import { icon } from './icons.js';
-import { openDisplay, displaySummary } from './display.js';
-import { $, $$, D, main, esc, img, picture, sentence, pos, say, slow, starBtn, starred, seg, loadTheme, loadMore, nodeIds, done, openSheet, closeSheet, toast, xp, streak, medals } from './core.js';
+import { streaks } from './streak.js';
+import { calendar } from './progress.js';
+import { avatar, unread } from './settings.js';
+import { addToSetBtn } from './sets.js';
+import { memoryBlock, bindMemory } from './memory.js';
+import { $, $$, D, main, esc, photo, thumb, sentence, pos, say, slow, starBtn, starred, seg, loadTheme, loadMore, nodeIds, done, openSheet, xp } from './core.js';
 
 /* ---------- words: search ---------- */
 // Pinyin is matched without tones or spaces; ü may be typed as v or u.
@@ -12,6 +16,8 @@ const strip = s => s.toLowerCase().normalize('NFC').replace(/[üǖǘǚǜv]|u:/g,
 const han = /\p{Script=Han}/u;
 let IX = null;
 const index = () => IX ||= D.words.map(w => ({ w, f: strip(w.p), g: w.g.toLowerCase() }));
+// the same search, for other pages: the best matches first
+export const findWords = text => { const raw = text.trim().toLowerCase(), q = strip(raw); return raw ? index().map(x => [rank(x, raw, q), x]).filter(a => a[0] < 9).sort((a, b) => a[0] - b[0]).map(a => a[1].w) : []; };
 // Lower is better; 9 is no match. Whole word, then word start, then anywhere.
 function rank(x, raw, q) {
   if (han.test(raw)) { const i = x.w.w.indexOf(raw); return i < 0 ? 9 : x.w.w === raw ? 0 : i ? 2 : 1; }
@@ -42,7 +48,7 @@ const row = (x, raw = '', q = '') => {
 const recent = () => { try { return JSON.parse(localStorage.getItem('pomron.recent') || '[]').filter(k => D.byKey[k]); } catch { return []; } };
 const seen = k => { try { localStorage.setItem('pomron.recent', JSON.stringify([k, ...recent().filter(x => x !== k)].slice(0, 8))); } catch { /* storage may be blocked */ } };
 const FILTERS = [['', 'All'], ['met', 'Met'], ['new', 'New'], ['star', 'Starred']], TRY = ['hunli', 'grandma', '客', 'to hope'];
-const BLANK = { met: ['🌱', 'No words met yet', 'Words join this list as you meet them in lessons and cards.'], new: ['🎉', 'Every word met', 'There are no new words left. Cards will keep them fresh.'], star: ['⭐', 'No starred words yet', 'Tap the star beside any word to keep it here.'] };
+const BLANK = { met: ['learn', 'No words met yet', 'Words join this list as you meet them in lessons and cards.'], new: ['yes', 'Every word met', 'There are no new words left. Cards will keep them fresh.'], star: ['star', 'No starred words yet', 'Tap the star beside any word to keep it here.'] };
 const ui = { q: '', f: '' };
 let hits = [];
 
@@ -61,7 +67,7 @@ export function words() {
     let html = '';
     if (!raw && !f) { const r = recent(); html += `<div class="starts"><span>${r.length ? 'Recent' : 'Try'}</span>${r.length ? r.map(k => `<button data-k="${esc(k)}" lang="zh-CN">${esc(D.byKey[k].w)}</button>`).join('') : TRY.map(t => `<button data-q="${esc(t)}">${esc(t)}</button>`).join('')}</div>`; }
     if (shown.length) html += `<p class="tot num">${raw ? `${n} match${one ? '' : 'es'}` : `${n} ${{ met: 'met', new: 'to meet', star: 'starred' }[f] || (one ? 'word' : 'words')}`}</p><ul class="nodes wl">${shown.slice(0, lim).map(x => row(x, raw, q)).join('')}</ul>`;
-    else if (!raw) { const [e, t, p] = BLANK[f]; html += `<div class="blank">${img(e)}<h2>${t}</h2><p>${p}</p>${f === 'met' ? '<a class="btn small" href="#learn">Go to lessons</a>' : ''}</div>`; }
+    else if (!raw) { const [e, t, p] = BLANK[f]; html += `<div class="blank">${icon(e)}<h2>${t}</h2><p>${p}</p>${f === 'met' ? '<a class="btn small" href="#learn">Go to lessons</a>' : ''}</div>`; }
     else {
       const close = all.length ? [] : near(raw, q);
       html += `<div class="blank"><h2>No ${f ? FILTERS.find(x => x[0] === f)[1].toLowerCase() + ' ' : ''}match for “${esc(find.value.trim())}”</h2><p>${all.length ? '' : 'Search by character, by pinyin without tones, or by an English meaning.'}</p>${all.length ? `<button class="btn small wider">Show ${all.length.toLocaleString()} in all words</button>` : ''}</div>`;
@@ -105,16 +111,16 @@ addEventListener('keydown', e => {
 /* ---------- words: one word, opened from its row ---------- */
 const chr = (c, p, m, cls = '') => `<div class="chr ${cls}"><b lang="zh-CN">${esc(c)}</b><span><small>${esc(p)}</small>${esc(m)}</span></div>`;
 const tree = (c, t) => t ? `<div class="ctree">${chr(c, t.p, t.m)}${t.b ? `<div class="parts">${t.b.map(x => chr(...x, 'sm')).join('')}</div>` : ''}</div>` : '';
-function openWord(k, dir = '') {
-  const w = D.byKey[k]; if (!w) return;
+export function openWord(k, dir = '', list) {
+  const w = D.byKey[k]; if (!w) return; if (list) hits = list;
   const u = D.unit[w.u], c = state.cards[k], i = hits.indexOf(k), kb = document.activeElement?.closest?.('.wnav');
   const when = !c ? 'Not met yet' : c.due <= Date.now() ? 'Due for review' : 'Next review in ' + waitLabel(c.due - Date.now());
   const side = (d, o) => `<button class="${d < 0 ? 'prev' : 'next'}" ${o ? `data-k="${esc(o.k)}"` : 'disabled'} aria-label="${d < 0 ? 'Previous' : 'Next'} word${o ? ', ' + esc(o.w) : ''}">${d < 0 ? icon('left') : ''}<span lang="zh-CN">${esc(o?.w || '')}</span>${d > 0 ? icon('right') : ''}</button>`;
   const sh = openSheet(`<article class="word ${dir}" data-k="${esc(k)}">
     <header class="whead"><p class="pin">${esc(w.p)}</p><h2 lang="zh-CN">${esc(w.w)}</h2><div class="says">${say(w.w)}${slow(w.w)}${starBtn(w.k)}</div></header>
-    <p class="gl">${esc(w.g)}</p><p class="fine">${[pos(w.pos), when].filter(Boolean).map(esc).join(' · ')}</p>
+    <p class="gl">${esc(w.g)}</p><p class="fine">${[pos(w.pos), when].filter(Boolean).map(esc).join(' · ')}</p>${addToSetBtn(k)}
     <h3>In a sentence</h3><div class="wsents">${sentence(w.s, { slow: true })}</div><div class="wchars"></div>
-    <p class="fine from">Unit ${u.i + 1} · ${esc(u.en)}</p></article>
+    <p class="fine from">Chapter ${u.i + 1} · ${esc(u.en)}</p></article>
     ${i >= 0 && hits.length > 1 ? `<nav class="wnav" aria-label="Other words">${side(-1, D.byKey[hits[i - 1]])}<span class="num">${(i + 1).toLocaleString()} of ${hits.length.toLocaleString()}</span>${side(1, D.byKey[hits[i + 1]])}</nav>` : ''}`, 'wordsheet');
   seen(k); loadVoice(w.th);
   const nav = $('.wnav', sh);
@@ -127,54 +133,55 @@ function openWord(k, dir = '') {
   }).catch(() => {});
   loadTheme(w.th).then(t => {
     const p = t.units.find(x => x.id === w.u)?.pics.flat().find(p => p.s.t.includes(w.w));
-    late('.wsents', p ? `<figure class="wpic late">${picture(p.pic, p.hint)}<figcaption>${sentence({ ...p.s, i: p.s.t.indexOf(w.w) }, { slow: true })}</figcaption></figure>` : '');
+    late('.wsents', p ? `<figure class="wpic late">${photo(p.pic, p.hint)}<figcaption>${sentence({ ...p.s, i: p.s.t.indexOf(w.w) }, { slow: true })}</figcaption></figure>` : '');
   }).catch(() => {});
 }
 
 /* ---------- me ---------- */
-const MILE = [10, 25, 50, 100, 200, 400, 800, 1200, 1600], DAYS = 'SMTWTFS';
-const SAVED = { account: 'Saved to your Claude account', browser: 'Saved in this browser only', none: 'Not saved: this browser is blocking storage' };
+const MILE = [10, 25, 50, 100, 200, 400, 800, 1200, 1600];
+// A chapter's medal: its photograph set in a struck ring. Earned is gold and in colour; until then the ring fills as stops are finished.
+const coin = (u, a, n) => `<span class="coin${a === n ? ' on' : ''}" style="--p:${a / n}">${thumb(u.pic)}</span>`;
+const coinXL = (u, a, n) => `<div class="coin xl${a === n ? ' on' : ''}" style="--p:${a / n}">${thumb(u.pic)}<svg viewBox="0 0 200 200" aria-hidden="true"><path id="mring" fill="none" d="M100 100m-85.5 0a85.5 85.5 0 1 1 171 0a85.5 85.5 0 1 1-171 0"/><text><textPath href="#mring" textLength="530" lengthAdjust="spacing">POMRON · HSK 3.0 LEVEL 5 · CHAPTER ${u.i + 1} OF 96 · ${esc(D.outline.find(o => o.n === u.th).en.toUpperCase())} ·</textPath></text></svg></div>`;
+let medalsOpen = false;
 export function me() {
-  const met = Object.keys(state.cards).filter(k => D.byKey[k]).length, total = D.words.length, st = streak(), got = medals(), pts = xp(), did = state.days[today()] || 0;
-  const days = [...Array(14)].map((_, i) => { const t = Date.now() - (13 - i) * 864e5; return [state.days[today(t)] || 0, DAYS[new Date(t).getDay()], today(t)]; }), top = Math.max(10, ...days.map(x => x[0])), active = days.filter(x => x[0]).length;
+  const met = Object.keys(state.cards).filter(k => D.byKey[k] && !D.byKey[k].own).length, total = D.words.length, S = streaks(state.days), pts = xp(), did = state.days[today()] || 0, name = (state.opt.name || '').trim(), news = unread();
+  const prog = D.units.map(u => { const ids = nodeIds(u); return [ids.filter(done).length, ids.length]; }), got = prog.filter(([a, n]) => a === n).length, last = prog.findLastIndex(p => p[0]), cur = D.units[Math.max(0, last)];
   const fresh = !met && !pts, next = MILE.find(x => x > met);
-  const note = fresh ? 'Your first lesson takes about five minutes.' : st && !did ? `One step today keeps your ${st}-day streak.` : next ? `${(next - met).toLocaleString()} more to reach ${next.toLocaleString()} words.` : 'You have met every word in the course.';
-  const stat = (n, label, ic, cls = '') => `<div class="${cls}"><b class="num" data-n="${n}">${n.toLocaleString()}</b><span>${icon(ic)}${label}</span></div>`;
-  // medals: every unit touched so far and a row or two ahead; the rest wait behind "Show all"
-  const prog = D.units.map(u => { const ids = nodeIds(u); return [ids.filter(done).length, ids.length]; }), last = prog.findLastIndex(p => p[0]), open = Math.min(D.units.length, Math.max(10, Math.ceil((last + 2) / 5) * 5));
-  main.innerHTML = `<div class="page me"><h1 class="big">Me</h1>
-    <section class="card mhero" aria-label="Progress"><div class="stats">${stat(st, 'day streak', 'flame', did && st ? 'alive' : '')}${stat(met, `of ${total.toLocaleString()} words`, 'words')}${stat(pts, 'XP', 'bolt')}${stat(got, `of ${D.units.length} medals`, 'medal')}</div>
+  const note = fresh ? 'Your first lesson takes about five minutes.' : S.n && !did ? `One step today keeps your ${S.n}-day streak.` : next ? `${(next - met).toLocaleString()} more to reach ${next.toLocaleString()} words.` : 'You have met every word in the course.';
+  const stat = (n, label, ic, href, cls = '') => `<a class="${cls}" href="${href}"><b class="num" data-n="${n}">${n.toLocaleString()}</b><span>${icon(ic)}${label}</span>${icon('right')}</a>`;
+  // medals: one row for each unit, six chapters across; units not reached yet wait behind "Show all"
+  const shown = Math.min(D.outline.length, Math.max(2, cur.th + 1));
+  main.innerHTML = `<div class="page me"><header class="mtop"><a class="round bell" href="#inbox" aria-label="Notifications${news ? `, ${news} new` : ''}">${icon('bell')}${news ? '<i class="dotn"></i>' : ''}</a><a class="round" href="#settings" aria-label="Settings">${icon('gear')}</a></header>
+    <div class="cols"><div class="col">
+    <div class="mwho">${avatar('big')}<h1>${name ? esc(name) : 'Me'}</h1><p>HSK 3.0 level 5 · ${fresh ? 'Not started yet' : `Chapter ${cur.i + 1} of ${D.units.length}`}</p></div>
+    <section class="card mhero" aria-label="Progress"><div class="stats">${stat(S.n, 'day streak', 'flame', '#streak', did && S.n ? 'alive' : '')}${stat(pts, 'XP', 'bolt', '#xp', pts ? 'gilt2' : '')}${stat(met, `of ${total.toLocaleString()} words`, 'words', '#words')}${stat(got, `of ${D.units.length} medals`, 'medal', '#me-medals')}</div>
       <div class="bar" role="img" aria-label="${met} of ${total} words met"><i style="width:${met ? Math.max(1.5, 100 * met / total) : 0}%"></i></div><p class="note">${note}</p>${fresh ? '<a class="btn main wide" href="#learn">Start learning</a>' : ''}</section>
-    <div class="hrow"><h3>Last 14 days</h3><span class="num dnum">${active ? `${active} active day${active === 1 ? '' : 's'}` : 'Nothing yet'}</span></div>
-    <div class="days card" role="img" aria-label="${active} active days in the last 14, ${did} steps today">${days.map(([n, d], i) => `<div class="${n ? '' : 'off'}${i === 13 ? ' now' : ''}" style="--h:${n ? Math.max(.08, n / top) : 0};--k:${i}"><i></i><span>${d}</span></div>`).join('')}</div>
-    <div class="hrow"><h3>Medals</h3><span class="num">${got} of ${D.units.length}</span></div>
-    <div class="card mwrap"><div class="medals">${D.units.map((u, i) => { const [a, b] = prog[i]; return `<button class="${a === b ? 'on' : ''}" data-u="${i}" aria-label="${esc(u.en)}, ${a === b ? 'earned' : `${a} of ${b} steps`}" ${i < open ? '' : 'hidden'}>${img(u.icon)}${a && a < b ? `<i style="--p:${a / b}"></i>` : ''}</button>`; }).join('')}</div>
-      <p class="mcap" role="status">Finish every step of a unit to earn its medal.</p>${open < D.units.length ? `<button class="btn soft small wide mall">Show all ${D.units.length}</button>` : ''}</div>
-    <h3>Settings</h3><ul class="nodes"><li><button class="odisp"><i class="sq">${icon('eye')}</i><span><b>Display</b><small class="dsub">${displaySummary()}</small></span>${icon('right')}</button></li>
-      <li><button class="obk"><i class="sq">${icon('lock')}</i><span><b>Backup</b><small>${SAVED[sync.mode]}</small></span>${icon('right')}</button></li></ul>
-    <h3>About</h3><p class="fine">Pomron teaches the 1,600 new words of HSK 3.0 level 5 (November 2025 syllabus). Its lessons were written by AI and haven’t been checked by a teacher, and its voices are computer-made. Pomron is independent and isn’t connected with HelloChinese.</p>
-    <details class="cred"><summary>Credits and licences</summary><p class="fine">Voices: Qwen3-TTS, Apache 2.0. Dictionary: CC-CEDICT, CC BY-SA 4.0. Pictures: Microsoft Fluent Emoji, MIT. Strokes and character parts: Make Me a Hanzi, Arphic and LGPL licences, drawn with Hanzi Writer, MIT. Icons: Phosphor, MIT. Type: Geist, OFL.</p></details></div>`;
-  $('.medals').onclick = e => { const b = e.target.closest('button'); if (!b) return; const i = +b.dataset.u, [a, n] = prog[i]; $$('.medals .pk').forEach(x => x.classList.remove("pk")); b.classList.add("pk"); $('.mcap').textContent = `Unit ${i + 1} · ${D.units[i].en} · ${a === n ? 'earned' : a ? `${a} of ${n} steps` : 'not started'}`; };
-  if ($('.mall')) $('.mall').onclick = e => { $$('.medals [hidden]').forEach(b => b.hidden = false); e.target.remove(); };
-  $('.odisp').onclick = () => { openDisplay(); $('#sheet').addEventListener('close', () => { const d = $('.dsub'); if (d) d.textContent = displaySummary(); }, { once: true }); };
-  $('.obk').onclick = backup;
-  // slide a finger or the pointer along the chart to read a day
-  const dz = $('.days'), dn = $('.dnum'), rest = dn.textContent, cols = [...dz.children];
-  dz.onpointerdown = dz.onpointermove = e => { let i = cols.findIndex(c => e.clientX < c.getBoundingClientRect().right); if (i < 0) i = 13; cols.forEach((c, j) => c.classList.toggle('at', j === i)); const [n, , d] = days[i]; dn.textContent = `${new Date(d + 'T12:00').toLocaleDateString('en', { weekday: 'short', day: 'numeric', month: 'short' })} · ${n} step${n === 1 ? '' : 's'}`; };
-  dz.onpointerleave = dz.onpointercancel = () => { cols.forEach(c => c.classList.remove('at')); dn.textContent = rest; };
+    ${fresh ? '' : memoryBlock()}</div><div class="col">
+    <div class="hrow"><h3>Consistency</h3><a class="more" href="#streak">Streak${icon('right')}</a></div>
+    <section class="card cal" aria-label="Calendar"></section>
+    <div class="hrow" id="medals"><h3>Medals</h3><span class="num">${got} of ${D.units.length}</span></div>
+    <section class="card mwrap${medalsOpen ? ' all' : ''}">${D.outline.map((o, j) => { const cs = o.units, n = cs.filter(c => prog[c.i][0] === prog[c.i][1]).length;
+      return `<div class="mrow${j < shown ? '' : ' far'}"><p><b>Unit ${o.n}</b><span>${esc(o.en)}</span><em class="num">${n ? `${n} of ${cs.length}` : ''}</em></p><div class="medals">${cs.map(c => { const [a, b] = prog[c.i]; return `<button data-u="${c.i}" aria-label="Chapter ${c.i + 1}, ${esc(c.en)}, ${a === b ? 'medal earned' : `${a} of ${b} stops`}">${coin(c, a, b)}<small class="num">${c.i + 1}</small></button>`; }).join('')}</div></div>`; }).join('')}
+      ${shown < D.outline.length ? `<button class="btn soft small wide mall" aria-expanded="${medalsOpen}"><span class="t1">Show all ${D.units.length}</span><span class="t2">Show less</span></button><div class="mless"><button class="glass">${icon('up')}Show less</button></div>` : ''}</section>
+    <p class="fine mfoot">A medal is earned by finishing every stop of a chapter.</p></div></div></div>`;
+  calendar($('.cal')); bindMemory();
+  const wrap = $('.mwrap'), hd = $('#medals');
+  $('.stats [href="#me-medals"]').onclick = e => { e.preventDefault(); hd.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth', block: 'start' }); };
+  // Show less is always within reach while the long list is open, and closing never throws you somewhere else:
+  // if the top of the medals has scrolled away, the page comes back to it.
+  const toggle = open => { medalsOpen = open; wrap.classList.toggle('all', open); $('.mall').setAttribute('aria-expanded', open); if (!open && hd.getBoundingClientRect().top < 0) scrollTo(0, scrollY + hd.getBoundingClientRect().top - 84); };
+  wrap.onclick = e => {
+    if (e.target.closest('.mall')) return toggle(!medalsOpen);
+    if (e.target.closest('.mless')) return toggle(false);
+    const b = e.target.closest('[data-u]'); if (!b) return;
+    const u = D.units[+b.dataset.u], [a, n] = prog[u.i], o = D.outline.find(x => x.n === u.th), when = a === n ? Math.max(...nodeIds(u).map(id => state.done[id]?.t || 0)) : 0;
+    openSheet(`<div class="msheet">${coinXL(u, a, n)}<p class="mk">Chapter ${u.i + 1}</p><h1>${esc(u.en)}</h1><p class="mz" lang="zh-CN">${esc(u.zh)}</p>
+      <p class="ms">${a === n ? `Earned${when ? ' on ' + new Date(when).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) : ''}` : a ? `${a} of ${n} stops finished` : 'Not started'}</p>
+      ${a === n ? '' : `<div class="bar"><i style="width:${100 * a / n}%"></i></div>`}<p class="fine">Unit ${o.n} · ${esc(o.en)}${a === n ? '' : '. Finish every stop of the chapter to earn it.'}</p></div>`, 'medalsheet');
+  };
   // the figures count up once, so the numbers feel earned
   if (matchMedia('(prefers-reduced-motion:reduce)').matches) return;
   const els = $$('.stats [data-n]').filter(e => +e.dataset.n > 1), t0 = performance.now();
   const tick = t => { const p = Math.min(1, (t - t0) / 650), k = 1 - (1 - p) ** 3; els.forEach(e => e.textContent = Math.round(+e.dataset.n * k).toLocaleString()); if (p < 1 && els[0]?.isConnected) requestAnimationFrame(tick); };
   if (els.length) requestAnimationFrame(tick);
-}
-function backup() {
-  openSheet(`<h1 class="mid">Backup</h1><p class="lead2">${SAVED[sync.mode]}. A backup is a piece of text that holds all of your progress. Keep a copy somewhere safe, or paste it into Pomron in another browser.</p>
-    <button class="btn main wide" id="bkc">Copy backup</button>
-    <h3>Restore</h3><textarea id="bk" rows="4" placeholder="Paste a backup here" aria-label="Backup text" spellcheck="false"></textarea><p class="fine">Restoring adds to what is here. Nothing is erased.</p>
-    <button class="btn wide" id="bkgo" disabled>Restore</button><p class="msg" role="status" id="bkm"></p>`, 'bksheet');
-  const bk = $('#bk'), msg = $('#bkm');
-  bk.oninput = () => { $('#bkgo').disabled = !bk.value.trim(); msg.textContent = ''; };
-  $('#bkc').onclick = async () => { try { await navigator.clipboard.writeText(exportCode()); toast('Backup copied'); } catch { bk.value = exportCode(); bk.select(); msg.textContent = 'Copying is blocked here. Copy the text above and keep it somewhere safe.'; } };
-  $('#bkgo').onclick = () => { try { importCode(bk.value); closeSheet(); me(); toast('Backup restored'); } catch { msg.textContent = 'That isn’t a Pomron backup. Copy the whole text and try again.'; } };
 }

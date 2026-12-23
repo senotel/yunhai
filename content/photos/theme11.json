@@ -1,0 +1,351 @@
+{
+ "cover": "t11u6",
+ "t11u1": {
+  "lead": {
+   "p": 16172593,
+   "f": "55 45"
+  },
+  "story": {
+   "p": 5891540,
+   "f": "45 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 3944376,
+     "f": "50 50",
+     "s": "他 的 手 放 在 白色 的 键盘 上 。",
+     "e": "His hand is resting on a white keyboard.",
+     "hint": "A hand resting on a white keyboard"
+    },
+    {
+     "p": 16658250,
+     "f": "50 50",
+     "s": "手机 掉 在 地 上 ， 屏幕 破 了 。",
+     "e": "The phone fell on the ground and the screen has cracked.",
+     "hint": "Phone on the ground, screen cracked"
+    },
+    {
+     "p": 7596370,
+     "f": "50 45",
+     "s": "他 正在 更换 电脑 里 的 硬件 。",
+     "e": "He is replacing the hardware inside the computer.",
+     "hint": "Replacing hardware inside a computer"
+    }
+   ],
+   [
+    {
+     "p": 9324347,
+     "f": "50 60",
+     "s": "他 把 纸板 放 进 蓝色 的 回收 箱 。",
+     "e": "He is putting cardboard into the blue recycling bin.",
+     "hint": "Putting cardboard into a blue recycling bin"
+    },
+    {
+     "p": 4016631,
+     "f": "50 50",
+     "s": "转 这些 按钮 可以 改变 音量 。",
+     "e": "Turning these knobs changes the volume.",
+     "hint": "Turn these knobs to change the volume"
+    },
+    {
+     "p": 17269117,
+     "f": "35 45",
+     "s": "木 桌 上 放 着 一 台 早期 的 计算机 。",
+     "e": "An early computer sits on the wooden desk.",
+     "hint": "An early computer on a wooden desk"
+    }
+   ]
+  ]
+ },
+ "t11u2": {
+  "lead": {
+   "p": 16345589,
+   "f": "45 45"
+  },
+  "story": {
+   "p": 6819592,
+   "f": "60 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 7289717,
+     "f": "55 45",
+     "s": "他 用 手机 扫 纸箱 上 的 二维码 。",
+     "e": "He is scanning the QR code on the cardboard box with his phone.",
+     "hint": "Scanning the QR code on a box"
+    },
+    {
+     "p": 4744711,
+     "f": "50 50",
+     "s": "输入 密码 要 按 这些 数字 。",
+     "e": "You press these numbers to enter your PIN.",
+     "hint": "Press these numbers to enter a PIN"
+    },
+    {
+     "p": 10054185,
+     "f": "50 50",
+     "s": "手机 屏幕 上 有 很 多 不同 的 软件 。",
+     "e": "There are lots of different apps on the phone screen.",
+     "hint": "Lots of different apps on a phone"
+    }
+   ],
+   [
+    {
+     "p": 7763084,
+     "f": "50 50",
+     "s": "这 本 书 里 收集 了 很 多 老 邮票 。",
+     "e": "A lot of old stamps have been collected in this album.",
+     "hint": "An album with a collection of old stamps"
+    },
+    {
+     "p": 7641488,
+     "f": "50 50",
+     "s": "它 能 自动 把 地 打扫 干净 。",
+     "e": "It can clean the floor automatically.",
+     "hint": "It cleans the floor by itself"
+    },
+    {
+     "p": 7088835,
+     "f": "50 55",
+     "s": "她 一 只 手 操作 着 很 多 按钮 。",
+     "e": "She is working a lot of buttons with one hand.",
+     "hint": "One hand operating lots of buttons"
+    }
+   ]
+  ]
+ },
+ "t11u3": {
+  "lead": {
+   "p": 6964951,
+   "f": "45 45"
+  },
+  "story": {
+   "p": 8951990,
+   "f": "55 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 16659637,
+     "f": "45 45",
+     "s": "老奶奶 正在 街 上 称 东西 。",
+     "e": "The old lady is weighing something in the street.",
+     "hint": "An old lady weighing things in the street"
+    },
+    {
+     "p": 7709105,
+     "f": "50 40",
+     "s": "客服 戴 着 耳机 接 电话 。",
+     "e": "The customer service agent is taking a call on her headset.",
+     "hint": "Customer service taking a call on a headset"
+    },
+    {
+     "p": 50987,
+     "f": "50 50",
+     "s": "他 手 里 拿 着 一 张 蓝色 的 信用 卡 。",
+     "e": "He is holding a blue credit card.",
+     "hint": "A blue credit card in his hand"
+    }
+   ],
+   [
+    {
+     "p": 17567913,
+     "f": "55 50",
+     "s": "她 在 草地 上 看 电子版 的 小说 。",
+     "e": "She is reading the e-book version of a novel on the grass.",
+     "hint": "Reading an e-book novel on the grass"
+    },
+    {
+     "p": 2881232,
+     "f": "50 50",
+     "s": "很 多 蓝色 的 网络 线 连接 着 机器 。",
+     "e": "Lots of blue network cables are plugged into the machine.",
+     "hint": "Blue network cables connected to a machine"
+    },
+    {
+     "p": 17725677,
+     "f": "50 50",
+     "s": "这 条 路 又 长 又 直 ， 没有 车 。",
+     "e": "This road is long and straight, without a single car.",
+     "hint": "A long, straight road with no cars"
+    }
+   ]
+  ]
+ },
+ "t11u4": {
+  "lead": {
+   "p": 19703877,
+   "f": "50 55"
+  },
+  "story": {
+   "p": 18506203,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 8447774,
+     "f": "50 50",
+     "s": "他 在 量 这 块 木头 的 长度 。",
+     "e": "He is measuring the length of this piece of wood.",
+     "hint": "Measuring how long the wood is"
+    },
+    {
+     "p": 2446721,
+     "f": "50 50",
+     "s": "他 用 双手 控制 天 上 的 小 飞机 。",
+     "e": "He is controlling the little aircraft in the sky with both hands.",
+     "hint": "Both hands controlling a small aircraft"
+    },
+    {
+     "p": 8457960,
+     "f": "60 45",
+     "s": "男孩 把 篮球 传 给 了 朋友 。",
+     "e": "The boy has passed the basketball to his friend.",
+     "hint": "A boy passing the basketball to a friend"
+    }
+   ],
+   [
+    {
+     "p": 6798729,
+     "f": "45 50",
+     "s": "她 坐 在 床 上 浏览 手机 。",
+     "e": "She is sitting on the bed browsing on her phone.",
+     "hint": "Sitting on the bed, browsing her phone"
+    },
+    {
+     "p": 7884973,
+     "f": "55 50",
+     "s": "粉色 的 键盘 上 有 一 个 删除 键 。",
+     "e": "There is a delete key on the pink keyboard.",
+     "hint": "A delete key on a pink keyboard"
+    },
+    {
+     "p": 13591554,
+     "f": "60 50",
+     "s": "他 给 菜 拍 了 照片 ， 准备 上传 。",
+     "e": "He has taken a photo of the dish and is about to upload it.",
+     "hint": "Photographing his food, about to upload it"
+    }
+   ]
+  ]
+ },
+ "t11u5": {
+  "lead": {
+   "p": 4820667,
+   "f": "45 45"
+  },
+  "story": {
+   "p": 8093406,
+   "f": "55 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 7859553,
+     "f": "60 40",
+     "s": "记者 正在 采访 一 位 女士 。",
+     "e": "A reporter is interviewing a lady.",
+     "hint": "A reporter interviewing a lady"
+    },
+    {
+     "p": 8497536,
+     "f": "50 50",
+     "s": "跑步 以前 ， 她 先 系 好 鞋带 。",
+     "e": "Before her run, she ties her shoelaces.",
+     "hint": "Tying her shoelaces before a run"
+    },
+    {
+     "p": 3825528,
+     "f": "45 45",
+     "s": "她 拿 着 几 种 颜色 的 水 做 实验 。",
+     "e": "She is doing an experiment with liquids in several colours.",
+     "hint": "An experiment with liquids in several colours"
+    }
+   ],
+   [
+    {
+     "p": 9750839,
+     "f": "55 45",
+     "s": "电视台 的 人 正在 拍 足球 比赛 。",
+     "e": "Someone from the TV station is filming a football match.",
+     "hint": "TV station cameraman filming a football match"
+    },
+    {
+     "p": 9304668,
+     "f": "50 45",
+     "s": "她 指 着 墙 上 的 图 做 报告 。",
+     "e": "She is pointing at the charts on the wall as she gives her report.",
+     "hint": "Giving a report, pointing at wall charts"
+    },
+    {
+     "p": 5834960,
+     "f": "50 50",
+     "s": "开车 以前 ， 他 先 系 好 安全带 。",
+     "e": "Before driving off, he fastens his seat belt.",
+     "hint": "Fastening his seat belt before driving"
+    }
+   ]
+  ]
+ },
+ "t11u6": {
+  "lead": {
+   "p": 8294594,
+   "f": "62 50"
+  },
+  "story": {
+   "p": 12224357,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 9029803,
+     "f": "55 45",
+     "s": "草地 上 站 着 一 个 白色 的 机器人 。",
+     "e": "A white robot is standing on the grass.",
+     "hint": "A white robot standing on the grass"
+    },
+    {
+     "p": 14987238,
+     "f": "45 45",
+     "s": "农民 把 收获 的 水稻 顶 在 头 上 。",
+     "e": "The farmer is carrying the harvested rice overhead.",
+     "hint": "A farmer carrying harvested rice overhead"
+    },
+    {
+     "p": 6712948,
+     "f": "45 55",
+     "s": "爷爷 把 手艺 教 给 下 一代 。",
+     "e": "Grandpa is passing his craft on to the next generation.",
+     "hint": "Grandpa teaching his craft to the next generation"
+    }
+   ],
+   [
+    {
+     "p": 275289,
+     "f": "50 45",
+     "s": "上海 的 高 楼 像 一 座 未来 的 城市 。",
+     "e": "Shanghai's towers look like a city of the future.",
+     "hint": "Shanghai towers, like a city of the future"
+    },
+    {
+     "p": 1634842,
+     "f": "55 15",
+     "s": "电灯 是 一 个 伟大 的 发明 。",
+     "e": "The electric light is a great invention.",
+     "hint": "The light bulb: a great invention"
+    },
+    {
+     "p": 38866,
+     "f": "50 50",
+     "s": "红色 的 锁 上 有 一 颗 心 ， 希望 爱情 长久 。",
+     "e": "There's a heart on the red padlock: here's hoping love lasts.",
+     "hint": "A heart on a red padlock, hoping love lasts"
+    }
+   ]
+  ]
+ }
+}

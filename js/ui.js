@@ -1,0 +1,35 @@
+// Small pieces shared by the pages behind the tabs: the top row with Back, a question sheet, and a message with Undo.
+import { icon } from './icons.js';
+import { $, esc, openSheet, closeSheet } from './core.js';
+
+// Back goes back when this page was reached from inside the app; opened cold, it goes to the page it belongs under.
+let moves = 0;
+addEventListener('hashchange', () => { moves++; if (Date.now() - snackAt > 600) hideSnack(); }); // an Undo belongs to the page it was offered on
+export const top = (title, { back = '#me', right = '', cls = '' } = {}) => `<header class="tbar ${cls}"><a class="ib" data-back href="${back}" aria-label="Back">${icon('left')}</a><h1>${esc(title)}</h1><span class="tbar-r">${right}</span></header>`;
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[data-back]'); if (!a || e.metaKey || e.ctrlKey) return;
+  if (moves > 0) { e.preventDefault(); moves -= 2; history.back(); }
+});
+
+// A question with two answers. Resolves true only when the action is chosen.
+export function ask({ title, text = '', yes, no = 'Cancel', danger = false }) {
+  return new Promise(done => {
+    const sh = openSheet(`<div class="ask2"><h1>${esc(title)}</h1><p>${esc(text)}</p><button class="btn wide ${danger ? 'bad' : 'main'} ayes">${esc(yes)}</button><button class="btn soft wide ano">${esc(no)}</button></div>`, 'dialog');
+    let ok = false;
+    $('.ayes', sh).onclick = () => { ok = true; closeSheet(); };
+    $('.ano', sh).onclick = closeSheet;
+    sh.addEventListener('close', () => done(ok), { once: true });
+  });
+}
+
+// A message that stays long enough to change your mind.
+let snackT, snackAt = 0;
+export function snack(text, undo, label = 'Undo') {
+  let s = $('#snack'); if (!s) { s = document.createElement('div'); s.id = 'snack'; s.setAttribute('role', 'status'); document.body.append(s); }
+  s.innerHTML = `<span>${esc(text)}</span>${undo ? `<button>${esc(label)}</button>` : ''}`;
+  const off = () => { s.classList.remove('on'); clearTimeout(snackT); };
+  if (undo) $('button', s).onclick = () => { off(); undo(); };
+  s.classList.remove('on'); void s.offsetWidth; s.classList.add('on'); snackAt = Date.now();
+  clearTimeout(snackT); snackT = setTimeout(off, undo ? 7000 : 2600);
+}
+export function hideSnack() { $('#snack')?.classList.remove('on'); clearTimeout(snackT); }

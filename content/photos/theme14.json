@@ -1,0 +1,351 @@
+{
+ "cover": "t14u3",
+ "t14u1": {
+  "lead": {
+   "p": 14709776,
+   "f": "70 45"
+  },
+  "story": {
+   "p": 6819589,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 15015377,
+     "f": "45 30",
+     "s": "一 位 老 居民 坐 在 自己 家 门口 。",
+     "e": "An elderly resident is sitting at her own front door.",
+     "hint": "An old resident sitting by her door"
+    },
+    {
+     "p": 18826618,
+     "f": "50 50",
+     "s": "这些 楼 很 旧 ， 但是 居住 的 人 很 多 。",
+     "e": "These blocks are old, but a lot of people live in them.",
+     "hint": "Old blocks with plenty of people living there"
+    },
+    {
+     "p": 8543606,
+     "f": "50 65",
+     "s": "志愿者 戴 着 手套 ， 在 草地 上 捡 垃圾 。",
+     "e": "A volunteer in gloves is picking up litter on the grass.",
+     "hint": "Gloved volunteer picking litter off the grass"
+    }
+   ],
+   [
+    {
+     "p": 17507234,
+     "f": "58 55",
+     "s": "晚上 很 晚 了 ， 保安 还 在 工作 。",
+     "e": "It's very late at night, and the security guard is still at work.",
+     "hint": "Late at night, the guard still working"
+    },
+    {
+     "p": 20015836,
+     "f": "50 70",
+     "s": "天 还 没有 亮 ， 他 已经 在 为 社区 打扫 街道 了 。",
+     "e": "It isn't light yet, and he's already sweeping the street for the neighbourhood.",
+     "hint": "Sweeping the neighbourhood's street before dawn"
+    },
+    {
+     "p": 3797402,
+     "f": "50 65",
+     "s": "他们 在 公园 里 照 了 一 张 集体 照片 。",
+     "e": "They've taken a group photo in the park.",
+     "hint": "A group photo in the park"
+    }
+   ]
+  ]
+ },
+ "t14u2": {
+  "lead": {
+   "p": 5650141,
+   "f": "30 50"
+  },
+  "story": {
+   "p": 8951778,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 19147497,
+     "f": "72 60",
+     "s": "这 条 路 限制 速度 ， 不 能 超过 六 十 。",
+     "e": "This road has a speed limit: no more than sixty.",
+     "hint": "Speed limited to sixty on this road"
+    },
+    {
+     "p": 20149344,
+     "f": "50 50",
+     "s": "骑 车 的 人 都 在 遵守 规则 ， 等 红 灯 。",
+     "e": "The riders are all obeying the rules and waiting at the red light.",
+     "hint": "Riders obeying the rules at a red light"
+    },
+    {
+     "p": 17273706,
+     "f": "50 50",
+     "s": "出 了 事故 ， 他们 正在 想 办法 打开 车 门 。",
+     "e": "There's been an accident, and they're working to get the car door open.",
+     "hint": "After an accident, getting the car door open"
+    }
+   ],
+   [
+    {
+     "p": 19882257,
+     "f": "40 45",
+     "s": "红 灯 亮 着 ， 现在 过 马路 就 是 违反 规则 。",
+     "e": "The light is red: crossing now would be breaking the rules.",
+     "hint": "Red light: crossing now breaks the rules"
+    },
+    {
+     "p": 12585832,
+     "f": "75 30",
+     "s": "他 举 起 了 红 牌 ， 有 人 要 被 罚 了 。",
+     "e": "He's holding up a red card: somebody's about to be punished.",
+     "hint": "Red card up: someone's being punished"
+    },
+    {
+     "p": 18841361,
+     "f": "50 50",
+     "s": "很 多 市民 一起 过 马路 。",
+     "e": "Lots of city people are crossing the road together.",
+     "hint": "A crowd of townsfolk crossing the road"
+    }
+   ]
+  ]
+ },
+ "t14u3": {
+  "lead": {
+   "p": 5668791,
+   "f": "45 75"
+  },
+  "story": {
+   "p": 12473783,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 17213279,
+     "f": "45 55",
+     "s": "她 手 里 拿 着 的 东西 表示 公平 。",
+     "e": "What she holds in her hand stands for fairness.",
+     "hint": "In her hand, a symbol of fairness"
+    },
+    {
+     "p": 18502392,
+     "f": "50 50",
+     "s": "法院 的 大 门 关 着 ， 门 前 一 个 人 也 没有 。",
+     "e": "The court's great door is shut, and there's nobody outside.",
+     "hint": "Court door shut, nobody outside"
+    },
+    {
+     "p": 8815872,
+     "f": "50 50",
+     "s": "桌子 上 放 着 一 份 协议 ， 笔 也 准备 好 了 。",
+     "e": "An agreement lies on the table, and the pen is ready too.",
+     "hint": "Agreement on the table, pen at the ready"
+    }
+   ],
+   [
+    {
+     "p": 10481245,
+     "f": "50 50",
+     "s": "这 个 箱子 里 的 工具 是 用 来 找 证据 的 。",
+     "e": "The tools in this case are for finding evidence.",
+     "hint": "A case of tools for finding evidence"
+    },
+    {
+     "p": 16827051,
+     "f": "50 50",
+     "s": "她 在 地 里 劳动 ， 周围 一 片 黄色 。",
+     "e": "She's working in the field, with yellow all around her.",
+     "hint": "Working in a field of yellow"
+    },
+    {
+     "p": 11591913,
+     "f": "50 50",
+     "s": "手机 摔 坏 了 ， 这 是 不 小 的 损失 。",
+     "e": "The phone is smashed, and that's no small loss.",
+     "hint": "A smashed phone, no small loss"
+    }
+   ]
+  ]
+ },
+ "t14u4": {
+  "lead": {
+   "p": 8067866,
+   "f": "50 50"
+  },
+  "story": {
+   "p": 17500516,
+   "f": "50 85"
+  },
+  "pics": [
+   [
+    {
+     "p": 18687845,
+     "f": "35 45",
+     "s": "桌子 上 这些 工具 是 批准 文件 的 时候 用 的 。",
+     "e": "The tools on the desk are for approving documents.",
+     "hint": "Desk tools for approving documents"
+    },
+    {
+     "p": 6804078,
+     "f": "50 50",
+     "s": "他 看 着 墙 上 的 纸 ， 正在 制订 计划 。",
+     "e": "Looking at the notes on the wall, he's drawing up a plan.",
+     "hint": "Drawing up a plan from notes on the wall"
+    },
+    {
+     "p": 7322494,
+     "f": "50 50",
+     "s": "他们 用 比 力气 的 办法 解决 矛盾 。",
+     "e": "They're settling their differences with a test of strength.",
+     "hint": "Settling a conflict by a test of strength"
+    }
+   ],
+   [
+    {
+     "p": 10313674,
+     "f": "50 60",
+     "s": "跑步 的 群体 很 大 ， 大家 都 在 往 前 跑 。",
+     "e": "The group of runners is very big, and everyone is running forward.",
+     "hint": "A big group of runners, all moving forward"
+    },
+    {
+     "p": 761295,
+     "f": "50 100",
+     "s": "大家 一 个 跟 着 一 个 排队 ， 维持 着 顺序 。",
+     "e": "They queue one behind another, keeping in order.",
+     "hint": "Queuing one behind another, keeping order"
+    },
+    {
+     "p": 14418888,
+     "f": "40 40",
+     "s": "相机 下面 有 三 条 腿 ， 所以 很 稳定 。",
+     "e": "The camera has three legs under it, so it's very steady.",
+     "hint": "Three legs under the camera: nice and steady"
+    }
+   ]
+  ]
+ },
+ "t14u5": {
+  "lead": {
+   "p": 16458219,
+   "f": "50 50"
+  },
+  "story": {
+   "p": 8761301,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 16701076,
+     "f": "50 50",
+     "s": "总统 就 住 在 这 座 白色 的 房子 里 。",
+     "e": "The president lives in this white house.",
+     "hint": "The white house where a president lives"
+    },
+    {
+     "p": 15434151,
+     "f": "50 50",
+     "s": "这 是 讨论 政治 的 地方 ， 现在 没有 人 。",
+     "e": "This is where politics gets debated; just now it's empty.",
+     "hint": "A hall for debating politics, empty now"
+    },
+    {
+     "p": 20297217,
+     "f": "50 50",
+     "s": "一 群 鸟 在 天空 中 自由 地 飞 。",
+     "e": "A flock of birds is flying free in the sky.",
+     "hint": "A flock of birds flying free"
+    }
+   ],
+   [
+    {
+     "p": 6572431,
+     "f": "50 50",
+     "s": "这 条 巨大 的 船 上 放 满 了 箱子 。",
+     "e": "This enormous ship is loaded with containers.",
+     "hint": "An enormous ship stacked with boxes"
+    },
+    {
+     "p": 17244023,
+     "f": "50 50",
+     "s": "这 座 给 人民 开会 用 的 楼 又 红 又 高 。",
+     "e": "This hall, where the people hold their meetings, is red and tall.",
+     "hint": "A tall red hall for the people's meetings"
+    },
+    {
+     "p": 6139474,
+     "f": "50 50",
+     "s": "手机 已经 普及 了 ， 车 上 每 个 人 都 在 看 。",
+     "e": "Phones are everywhere now: everyone on the train is looking at one.",
+     "hint": "Phones everywhere: the whole carriage is staring"
+    }
+   ]
+  ]
+ },
+ "t14u6": {
+  "lead": {
+   "p": 15904364,
+   "f": "50 50"
+  },
+  "story": {
+   "p": 20063692,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 2293027,
+     "f": "45 45",
+     "s": "他 手 里 拿 着 刚 得到 的 证书 。",
+     "e": "He's holding the certificate he has just received.",
+     "hint": "Holding a freshly awarded certificate"
+    },
+    {
+     "p": 18458175,
+     "f": "50 50",
+     "s": "这 块 玻璃 被 人 破坏 了 。",
+     "e": "Somebody has smashed this pane of glass.",
+     "hint": "A pane of glass somebody smashed"
+    },
+    {
+     "p": 7114331,
+     "f": "30 55",
+     "s": "她 举 起 手 ， 想 阻止 别人 过来 。",
+     "e": "She raises her hand to stop anyone coming closer.",
+     "hint": "A raised hand to stop you coming closer"
+    }
+   ],
+   [
+    {
+     "p": 15861615,
+     "f": "50 50",
+     "s": "机器 已经 开 到 楼 下 ， 这 座 楼 面临 危险 。",
+     "e": "The machine has reached the foot of the block, which is now in danger.",
+     "hint": "Machine at its foot: the block is in danger"
+    },
+    {
+     "p": 8371715,
+     "f": "50 50",
+     "s": "他 要 把 这 个 文件 袋子 提交 上去 。",
+     "e": "He's about to hand in this folder of papers.",
+     "hint": "A folder of papers about to be handed in"
+    },
+    {
+     "p": 18889361,
+     "f": "25 50",
+     "s": "这 是 这 片 土地 上 唯一 的 一 棵 树 。",
+     "e": "This is the only tree on this whole stretch of land.",
+     "hint": "The one and only tree on this land"
+    }
+   ]
+  ]
+ }
+}

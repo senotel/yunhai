@@ -1,0 +1,27 @@
+// Showing exactly what was wrong: the learner's answer set against the right one, part by part.
+// Parts are whatever the answer is made of: word tiles, characters, pinyin syllables.
+
+// The longest run of parts both share, in order. Returns which positions of each are in it.
+export function lcs(a, b) {
+  const T = Array.from({ length: a.length + 1 }, () => new Uint16Array(b.length + 1));
+  for (let i = a.length - 1; i >= 0; i--) for (let j = b.length - 1; j >= 0; j--) T[i][j] = a[i] === b[j] ? T[i + 1][j + 1] + 1 : Math.max(T[i + 1][j], T[i][j + 1]);
+  const A = new Set(), B = new Set();
+  for (let i = 0, j = 0; i < a.length && j < b.length;) if (a[i] === b[j]) { A.add(i++); B.add(j++); } else if (T[i + 1][j] >= T[i][j + 1]) i++; else j++;
+  return { a: A, b: B };
+}
+// given: what the learner put; want: the right answer. off: positions of `given` that are wrong (not wanted, or out of
+// place); fix: positions of `want` that the learner did not get (missing, or put elsewhere). A swap marks one part on each side
+// of it and leaves the words that were in the right order alone.
+export function diff(given, want) {
+  const m = lcs(given, want);
+  return { off: given.map((_, i) => i).filter(i => !m.a.has(i)), fix: want.map((_, i) => i).filter(i => !m.b.has(i)) };
+}
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+// Characters of a short answer, the marked ones wrapped: cls 'off' in the learner's answer, 'fix' in the correction.
+// Never by colour alone: base.css/steps.css give .off a wavy underline and .fix weight and a rule.
+export const chars = (s, at, cls) => { const set = new Set(at); return [...s].map((c, i) => set.has(i) ? `<i class="${cls}">${esc(c)}</i>` : esc(c)).join(''); };
+// Two short strings (a word typed on the keypad, a word picked from choices) against each other
+export function words(given, want) {
+  const d = diff([...given], [...want]);
+  return { given: chars(given, d.off, 'off'), want: chars(want, d.fix, 'fix'), d };
+}

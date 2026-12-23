@@ -1,0 +1,351 @@
+{
+ "cover": "t13u1",
+ "t13u1": {
+  "lead": {
+   "p": 19438534,
+   "f": "50 40"
+  },
+  "story": {
+   "p": 14438350,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 19269484,
+     "f": "50 50",
+     "s": "一 头 小 大象 在 树林 里 找 吃 的 。",
+     "e": "A young elephant is looking for food in the woods.",
+     "hint": "Young elephant hunting for food in the woods"
+    },
+    {
+     "p": 19080219,
+     "f": "65 50",
+     "s": "一 条 绿色 的 蛇 在 树 上 睡觉 。",
+     "e": "A green snake is asleep in a tree.",
+     "hint": "Green snake dozing up a tree"
+    },
+    {
+     "p": 20033030,
+     "f": "50 50",
+     "s": "草地 上 有 一 只 灰色 的 兔子 。",
+     "e": "There's a grey rabbit on the grass.",
+     "hint": "A grey rabbit sitting in the grass"
+    }
+   ],
+   [
+    {
+     "p": 19066858,
+     "f": "50 50",
+     "s": "鸭子 站 在 水 里 ， 张 开 了 翅膀 。",
+     "e": "The duck stands in the water and spreads its wings.",
+     "hint": "Duck in the water, wings spread wide"
+    },
+    {
+     "p": 6756468,
+     "f": "50 50",
+     "s": "沙漠 里 的 太阳 很 大 ， 它 却 不 怕 热 。",
+     "e": "The desert sun is fierce, but it doesn't mind the heat.",
+     "hint": "Fierce desert sun; it doesn't mind"
+    },
+    {
+     "p": 8780543,
+     "f": "50 50",
+     "s": "湖 很 大 ， 湖 边 有 房子 ， 远 的 地方 是 山 。",
+     "e": "The lake is big, with houses on the shore and mountains beyond.",
+     "hint": "Big lake, houses on the shore, mountains behind"
+    }
+   ]
+  ]
+ },
+ "t13u2": {
+  "lead": {
+   "p": 19501359,
+   "f": "50 50"
+  },
+  "story": {
+   "p": 16325844,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 17026798,
+     "f": "50 50",
+     "s": "一 只 白色 的 蝴蝶 停 在 花 上 。",
+     "e": "A white butterfly has settled on a flower.",
+     "hint": "White butterfly resting on a flower"
+    },
+    {
+     "p": 19697650,
+     "f": "50 50",
+     "s": "这 朵 红 玫瑰 上面 还 带 着 雨水 。",
+     "e": "This red rose still has rain on it.",
+     "hint": "Red rose, still wet with rain"
+    },
+    {
+     "p": 16827771,
+     "f": "50 50",
+     "s": "这里 的 竹子 又 高 又 直 。",
+     "e": "The bamboo here is tall and straight.",
+     "hint": "Bamboo growing tall and straight"
+    }
+   ],
+   [
+    {
+     "p": 13839277,
+     "f": "50 50",
+     "s": "种植 粮食 的 时候 ， 脚 要 站 在 水 里 。",
+     "e": "To plant this crop, you have to stand in water.",
+     "hint": "Planting grain with your feet in water"
+    },
+    {
+     "p": 16009094,
+     "f": "50 50",
+     "s": "她们 戴 着 帽子 ， 人工 摘 茶叶 。",
+     "e": "In their hats, they pick the tea leaves by hand.",
+     "hint": "Hats on, picking tea by hand"
+    },
+    {
+     "p": 7728402,
+     "f": "50 50",
+     "s": "她 把 种子 一 颗 一 颗 放 进 土 里 。",
+     "e": "She puts the seeds into the soil one by one.",
+     "hint": "Seeds going into the soil one by one"
+    }
+   ]
+  ]
+ },
+ "t13u3": {
+  "lead": {
+   "p": 5525700,
+   "f": "30 50"
+  },
+  "story": {
+   "p": 12077118,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 15591328,
+     "f": "50 50",
+     "s": "雾 太 大 了 ， 高 楼 只 能 看见 一半 。",
+     "e": "The fog is so thick you can only see half the towers.",
+     "hint": "Fog so thick the towers are half gone"
+    },
+    {
+     "p": 18660119,
+     "f": "50 50",
+     "s": "暴雨 中 ， 还 有 人 骑 着 车 在 路 上 。",
+     "e": "Someone is still out riding in the downpour.",
+     "hint": "Still riding through the downpour"
+    },
+    {
+     "p": 19447896,
+     "f": "50 50",
+     "s": "地面 太 干 了 ， 一点儿 水 也 没有 。",
+     "e": "The ground is bone dry, without a drop of water.",
+     "hint": "Bone-dry ground, not a drop of water"
+    }
+   ],
+   [
+    {
+     "p": 19836760,
+     "f": "50 50",
+     "s": "这 部 电梯 能 带 你 到 地下 去 。",
+     "e": "This escalator will take you underground.",
+     "hint": "An escalator down to below the ground"
+    },
+    {
+     "p": 4265688,
+     "f": "50 50",
+     "s": "天空 很 蓝 ， 白 云 旁边 有 个 东西 在 飞 。",
+     "e": "The sky is blue, and something is flying beside the white clouds.",
+     "hint": "Blue sky, something flying by the clouds"
+    },
+    {
+     "p": 5946774,
+     "f": "50 50",
+     "s": "温暖 的 阳光 照 在 杯子 上 。",
+     "e": "Warm sunlight falls on the teacup.",
+     "hint": "Warm sunshine on a cup of tea"
+    }
+   ]
+  ]
+ },
+ "t13u4": {
+  "lead": {
+   "p": 18034347,
+   "f": "50 50"
+  },
+  "story": {
+   "p": 942573,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 13199992,
+     "f": "50 50",
+     "s": "山 上 有 一 个 又 大 又 黑 的 洞 。",
+     "e": "There's a big, dark cave in the hillside.",
+     "hint": "A big dark cave in the hillside"
+    },
+    {
+     "p": 11214802,
+     "f": "50 50",
+     "s": "沙子 从 她 的 手 里 流 了 下来 。",
+     "e": "Sand is running out of her hand.",
+     "hint": "Sand trickling out of her hand"
+    },
+    {
+     "p": 4413489,
+     "f": "50 50",
+     "s": "早上 的 光线 穿 过 了 树林 。",
+     "e": "Morning light is coming through the woods.",
+     "hint": "Morning rays coming through the trees"
+    }
+   ],
+   [
+    {
+     "p": 19454967,
+     "f": "50 50",
+     "s": "这些 石头 大小 不同 ， 颜色 也 不同 。",
+     "e": "These stones come in different sizes and different colours.",
+     "hint": "Stones of every size and colour"
+    },
+    {
+     "p": 13856936,
+     "f": "50 50",
+     "s": "晚上 他们 在 户外 坐 着 聊 天 ， 不 回 家 。",
+     "e": "At night they sit chatting outdoors instead of going home.",
+     "hint": "Chatting outdoors at night, not going home"
+    },
+    {
+     "p": 17590695,
+     "f": "50 50",
+     "s": "路 上 有 雪 ， 很 滑 ， 车 开 得 很 慢 。",
+     "e": "There's snow on the road; it's slippery and the car is crawling.",
+     "hint": "Snowy, slippery road and a slow car"
+    }
+   ]
+  ]
+ },
+ "t13u5": {
+  "lead": {
+   "p": 5427679,
+   "f": "50 50"
+  },
+  "story": {
+   "p": 5592154,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 13739995,
+     "f": "50 50",
+     "s": "木头 在 石头 中间 燃烧 。",
+     "e": "Wood is burning in a ring of stones.",
+     "hint": "Logs burning between the stones"
+    },
+    {
+     "p": 14934439,
+     "f": "50 50",
+     "s": "切 开 的 橙子 含有 很 多 水分 。",
+     "e": "The cut oranges are full of juice.",
+     "hint": "Cut oranges, full of juice"
+    },
+    {
+     "p": 16871289,
+     "f": "50 50",
+     "s": "风 是 一 种 用 不 完 的 资源 。",
+     "e": "Wind is a resource that never runs out.",
+     "hint": "Wind: a resource that never runs out"
+    }
+   ],
+   [
+    {
+     "p": 19419368,
+     "f": "50 50",
+     "s": "工厂 的 烟 对 人类 有害 。",
+     "e": "Factory smoke is harmful to humans.",
+     "hint": "Factory smoke is bad for people"
+    },
+    {
+     "p": 17244020,
+     "f": "50 50",
+     "s": "这 座 城市 人口 多 ， 晚上 街 上 都 是 人 。",
+     "e": "This city has a big population; at night the streets are full.",
+     "hint": "Big population, streets full at night"
+    },
+    {
+     "p": 19314783,
+     "f": "50 50",
+     "s": "这 种 植物 在 沙漠 里 也 能 生存 。",
+     "e": "This kind of plant can survive even in the desert.",
+     "hint": "A plant that survives even in the desert"
+    }
+   ]
+  ]
+ },
+ "t13u6": {
+  "lead": {
+   "p": 4335696,
+   "f": "50 50"
+  },
+  "story": {
+   "p": 8952409,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 7151697,
+     "f": "75 55",
+     "s": "桌子 上 放 着 一 个 黑色 的 鼠标 。",
+     "e": "There's a black mouse on the desk.",
+     "hint": "A black mouse sitting on the desk"
+    },
+    {
+     "p": 5428154,
+     "f": "50 50",
+     "s": "这 就 是 人体 里面 的 样子 ， 一点儿 肉 都 没有 。",
+     "e": "This model of the human body hasn't an ounce of flesh on it.",
+     "hint": "A body model without an ounce of flesh"
+    },
+    {
+     "p": 16889161,
+     "f": "50 50",
+     "s": "这些 木头 是 冬天 用 来 烧 火 的 。",
+     "e": "This wood is for the fire in winter.",
+     "hint": "Wood piled up for winter fires"
+    }
+   ],
+   [
+    {
+     "p": 5973895,
+     "f": "50 50",
+     "s": "他 在 量 这 块 木头 有 多少 厘米 。",
+     "e": "He's measuring how many centimetres long this piece of wood is.",
+     "hint": "Measuring the wood in centimetres"
+    },
+    {
+     "p": 18698754,
+     "f": "50 50",
+     "s": "这 几 本 书 的 厚度 差不多 。",
+     "e": "These books are all about the same thickness.",
+     "hint": "Books all about equally thick"
+    },
+    {
+     "p": 9304857,
+     "f": "50 80",
+     "s": "她 用 一 条 腿 站 着 ， 努力 保持 平衡 。",
+     "e": "She stands on one leg, working hard to keep her balance.",
+     "hint": "On one leg, fighting to stay balanced"
+    }
+   ]
+  ]
+ }
+}

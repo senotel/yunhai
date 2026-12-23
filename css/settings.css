@@ -1,0 +1,23 @@
+/* Settings and the inbox. Lists, switches and segmented controls are the shared ones; only the profile card and a few rows are set here. */
+:root[data-calm] *,:root[data-calm] *::before,:root[data-calm] *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:0s!important;transition-delay:0s!important}
+.set h3,.inbox h3{margin-top:32px}
+.prof{padding:20px 20px 18px}
+.pf-top{display:flex;align-items:center;gap:16px}
+.pf-top label{flex:1;display:grid}.pf-top label span{font-size:var(--t-xs);color:var(--muted)}
+.pf-top input{width:100%;height:40px;padding:0;border:0;border-bottom:.5px solid var(--line);border-radius:0;background:none;outline:0;font-size:var(--t-xl);font-weight:500;letter-spacing:-.025em;transition:border-color var(--d-fast)}.pf-top input:focus{border-bottom:1.5px solid var(--ink)}.pf-top input::placeholder{color:var(--faint);opacity:1}
+.tones{display:flex;gap:2px;margin:14px -7px 0}
+.tones button{width:44px;height:44px;display:grid;place-items:center;border-radius:50%}
+.tones button::before{content:"";width:28px;height:28px;border-radius:50%;background:var(--tone);box-shadow:inset 0 1px 0 #ffffff38;transition:transform var(--d-base) var(--spring-soft),box-shadow var(--d-fast)}
+.tones [aria-checked=true]::before{box-shadow:0 0 0 2.5px var(--card),0 0 0 4.5px var(--ink)}.tones button:active::before{transform:scale(.86);transition-duration:var(--d-press)}
+.pf-sync{margin-top:14px;padding-top:14px;border-top:.5px solid var(--line);font-size:var(--t-sm);color:var(--muted)}.pf-sync b{font-weight:500;color:var(--ink2)}
+.set .nodes li>div,.inbox .nodes li>div{padding-right:14px}.set .nodes .step3,.inbox .nodes .step3{margin-right:0}.set .nodes [role=switch],.inbox .nodes [role=switch]{padding-right:14px}
+.set .panel h3:first-of-type{margin-top:22px}.set h3.grp{margin-bottom:10px}.set .panel .pv{margin-top:0}
+.nodes.below{margin-top:12px}.danger{color:var(--bad)}
+.creds{margin-top:14px}.creds li>div{min-height:54px}.creds small{text-wrap:pretty}
+.set .fine{margin:0 4px}
+/* inbox */
+.notes li.new b::after{content:"";display:inline-block;width:8px;height:8px;margin:0 0 1px 8px;border-radius:50%;background:var(--crimson)}
+.notes a{align-items:flex-start;padding-block:13px}.notes .sq{margin-top:2px}.notes em.n{font-size:var(--t-xs);white-space:nowrap;padding-top:3px}.notes small{margin-top:2px}
+.inbox .blank{padding:44px 8px 20px}
+.nt-from.dim{opacity:.45;pointer-events:none}.nt-from output{min-width:58px}
+.note2{margin:12px 6px 0}

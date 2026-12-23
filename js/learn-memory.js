@@ -1,0 +1,69 @@
+// What lessons and the memory schedule tell each other, and what a lesson remembers about itself when you leave it.
+// No imports from core.js: core.js reads `fades` from here.
+import * as store from './store.js';
+import { report, dueList, settled } from './srs.js';
+const { state } = store;
+
+/* ---------- one schedule for lessons and cards ---------- */
+// Older words a stop should bring back, most urgent first. A chapter's own words are left to the chapter.
+export const dueFor = (unitId, byKey, n = 8) => dueList(state.cards, Date.now(), { n, skip: k => !byKey[k] || byKey[k].u === unitId });
+// recalled on two separate days
+export const known = k => settled(state.cards[k]);
+// One first try at a word. made: it was built, typed, written or said (not picked from choices), with no hint.
+export function mark(tally, k, ok, made, form) {
+  if (k == null) return;
+  const t = tally[k] ||= { miss: false, made: false, n: 0 };
+  t.n++; if (!ok) t.miss = true; else if (made) t.made = true; t.form = form;
+}
+// When a stop ends: one report per word it tested. Words just taught get their card here even if nothing else was asked.
+export function commit(tally, taught = [], secs = 0) {
+  const now = Date.now(), out = [];
+  for (const k of new Set([...taught, ...Object.keys(tally)])) {
+    const res = tally[k] || { miss: false, made: false }, old = state.cards[k], r = report(old, res, now);
+    state.cards[k] = r.card; out.push({ k, ...r, fresh: !old });
+    store.logReview?.({ k, t: now, g: r.grade, gap: old ? Math.round((now - old.t) / 864e5 * 10) / 10 : 0, form: res.form || 'lesson', sec: secs });
+  }
+  return out;
+}
+
+/* ---------- pinyin fades word by word ---------- */
+// A word recalled on two separate days loses its pinyin in full sentences; a tap still shows it. state.opt.fade 'off' keeps it all.
+export const fades = k => k != null && settled(state.cards[k]);
+export function paintFade() { document.body.classList.toggle('py-all', state.opt.fade === 'off'); }
+if (typeof document !== 'undefined') paintFade();
+
+/* ---------- a good place to stop for today ---------- */
+const REST = 'pomron.rest';
+export const stopsToday = () => { const d = store.today(); return Object.entries(state.done).filter(([k, v]) => k.includes('.') && v?.t && store.today(v.t) === d).length; };
+// Once a day, after the fourth stop: true the first time it is asked for that day.
+export function restNow() {
+  try { const d = store.today(); if (stopsToday() < 4 || localStorage.getItem(REST) === d) return false; localStorage.setItem(REST, d); return true; } catch { return false; }
+}
+
+/* ---------- leaving and coming back ---------- */
+// Each stop keeps its own place: the steps (plain JSON), how far, the score and what was missed. Kept for the five stops
+// touched last, for three weeks, and only while the chapter's content is the one the steps were made from.
+const KEEP = 'pomron.resume4', AGE = 21 * 864e5;
+const all = () => { try { return JSON.parse(localStorage.getItem(KEEP) || '{}') || {}; } catch { return {}; } };
+const put = o => { try { localStorage.setItem(KEEP, JSON.stringify(o)); } catch { /* storage may be blocked or full */ } };
+// a short fingerprint of the chapter and of the course shape
+export function stamp(unit, version) {
+  const s = JSON.stringify(unit); let h = 5381;
+  for (let i = 0; i < s.length; i += 1 + (s.length >> 12)) h = (h * 33 ^ s.charCodeAt(i)) >>> 0;
+  return `${version}.${s.length}.${h.toString(36)}`;
+}
+export function stash(id, sig, data) {
+  const o = all(); o[id] = { ...data, sig, t: Date.now() };
+  const ids = Object.keys(o).sort((a, b) => o[b].t - o[a].t); ids.slice(5).forEach(k => delete o[k]);
+  put(o);
+}
+export function stashed(id, sig) {
+  const o = all(), r = o[id];
+  if (!r) return null;
+  if ((sig && r.sig !== sig) || Date.now() - r.t > AGE || !Array.isArray(r.q) || !(r.i > 0) || r.i >= r.q.length) { if (sig) { delete o[id]; put(o); } return null; }
+  return r;
+}
+export function unstash(id) { const o = all(); if (o[id]) { delete o[id]; put(o); } }
+// the stop left most recently, and whether a given stop has a place saved (the path's labels)
+export const lastLeft = () => { const o = all(), now = Date.now(); return Object.keys(o).filter(k => o[k].i > 0 && now - o[k].t < AGE).sort((a, b) => o[b].t - o[a].t)[0] || null; };
+export const hasPlace = id => !!stashed(id);

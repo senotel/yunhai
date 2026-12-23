@@ -1,0 +1,351 @@
+{
+ "cover": "t10u5",
+ "t10u1": {
+  "lead": {
+   "p": 7335412,
+   "f": "35 50"
+  },
+  "story": {
+   "p": 5709685,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 18512873,
+     "f": "55 50",
+     "s": "每 块 小 木头 上 都 有 一 个 字母 。",
+     "e": "Every little wooden tile has a letter on it.",
+     "hint": "A letter on every wooden tile"
+    },
+    {
+     "p": 18830100,
+     "f": "55 45",
+     "s": "小 女孩 正在 大声 念 故事 。",
+     "e": "The little girl is reading a story aloud.",
+     "hint": "Little girl reads a story out loud"
+    },
+    {
+     "p": 4049204,
+     "f": "55 40",
+     "s": "她 对 着 手机 发 了 一 条 语音 。",
+     "e": "She speaks into her phone to send a voice message.",
+     "hint": "Sending a voice message by phone"
+    }
+   ],
+   [
+    {
+     "p": 8535603,
+     "f": "50 55",
+     "s": "小 女孩 想 把 这些 小 块 拼 在 一起 。",
+     "e": "The little girl is trying to fit these pieces together.",
+     "hint": "Girl fitting the pieces together"
+    },
+    {
+     "p": 18528942,
+     "f": "50 40",
+     "s": "红灯 的 时候 不 能 走 ， 这 是 常识 。",
+     "e": "You don't cross on a red light; that's common sense.",
+     "hint": "Don't walk on red: common sense"
+    },
+    {
+     "p": 16791328,
+     "f": "50 50",
+     "s": "她 在 钢琴 上 反复 练习 这 首 歌 。",
+     "e": "She practises this song on the piano again and again.",
+     "hint": "Practising one song over and over"
+    }
+   ]
+  ]
+ },
+ "t10u2": {
+  "lead": {
+   "p": 19354380,
+   "f": "50 50"
+  },
+  "story": {
+   "p": 9016476,
+   "f": "55 60"
+  },
+  "pics": [
+   [
+    {
+     "p": 7415985,
+     "f": "50 50",
+     "s": "幼儿园 的 孩子们 正在 画画 。",
+     "e": "The kindergarten children are drawing.",
+     "hint": "Kindergarten children busy drawing"
+    },
+    {
+     "p": 8197505,
+     "f": "50 60",
+     "s": "学生 们 坐 在 教室 里 听 讲座 。",
+     "e": "The students are sitting in the classroom listening to a lecture.",
+     "hint": "Students listening to a lecture"
+    },
+    {
+     "p": 5908007,
+     "f": "50 60",
+     "s": "两 个 朋友 分享 一 碗 面条 。",
+     "e": "Two friends are sharing a bowl of noodles.",
+     "hint": "Two friends, one bowl of noodles"
+    }
+   ],
+   [
+    {
+     "p": 8500287,
+     "f": "45 45",
+     "s": "男孩 举 起 手 ， 他 想 发言 。",
+     "e": "The boy puts his hand up; he wants to speak.",
+     "hint": "Boy raises his hand to speak"
+    },
+    {
+     "p": 192928,
+     "f": "50 50",
+     "s": "桌子 上 放 着 几 册 很 旧 的 书 。",
+     "e": "Several very old volumes are lying on the table.",
+     "hint": "A few old volumes on the table"
+    },
+    {
+     "p": 6551469,
+     "f": "55 40",
+     "s": "运动 以后 ， 她 赶紧 喝 水 补充 水分 。",
+     "e": "After exercising, she quickly drinks to top up on water.",
+     "hint": "Drinking water straight after exercise"
+    }
+   ]
+  ]
+ },
+ "t10u3": {
+  "lead": {
+   "p": 267885,
+   "f": "50 45"
+  },
+  "story": {
+   "p": 16368793,
+   "f": "55 55"
+  },
+  "pics": [
+   [
+    {
+     "p": 8413180,
+     "f": "55 45",
+     "s": "护士 正在 给 她 测 体温 。",
+     "e": "The nurse is taking her temperature.",
+     "hint": "Nurse checks her temperature"
+    },
+    {
+     "p": 17869493,
+     "f": "50 55",
+     "s": "这 五 个 垃圾桶 是 用来 分类 的 。",
+     "e": "These five bins are for sorting rubbish.",
+     "hint": "Five bins for sorting rubbish"
+    },
+    {
+     "p": 7671475,
+     "f": "50 55",
+     "s": "手表 上 显示 着 很多 数字 。",
+     "e": "The watch is showing lots of numbers.",
+     "hint": "Watch face showing numbers"
+    }
+   ],
+   [
+    {
+     "p": 7979436,
+     "f": "55 55",
+     "s": "她 拿 着 笔 认真 地 填 问卷 。",
+     "e": "Pen in hand, she is carefully filling in a questionnaire.",
+     "hint": "Carefully filling in a questionnaire"
+    },
+    {
+     "p": 18619491,
+     "f": "50 50",
+     "s": "很多 小 岛 分布 在 蓝色 的 海 上 。",
+     "e": "Lots of small islands are scattered across the blue sea.",
+     "hint": "Small islands scattered over the sea"
+    },
+    {
+     "p": 9258380,
+     "f": "50 55",
+     "s": "新 学年 还 没 开始 ， 教室 是 空 的 。",
+     "e": "The new school year hasn't started; the classroom is empty.",
+     "hint": "Empty classroom before the new school year"
+    }
+   ]
+  ]
+ },
+ "t10u4": {
+  "lead": {
+   "p": 9308591,
+   "f": "50 55"
+  },
+  "story": {
+   "p": 19802127,
+   "f": "45 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 7086736,
+     "f": "50 45",
+     "s": "她 戴 着 耳机 ， 正在 录音 。",
+     "e": "She has headphones on and is recording.",
+     "hint": "Recording with headphones on"
+    },
+    {
+     "p": 4145372,
+     "f": "50 60",
+     "s": "这个 红色 的 键 比 别的 都 大 。",
+     "e": "This red key is bigger than all the others.",
+     "hint": "The red key is the biggest"
+    },
+    {
+     "p": 9572345,
+     "f": "45 50",
+     "s": "他 用 一 台 旧 打字机 写作 。",
+     "e": "He writes on an old typewriter.",
+     "hint": "Writing on an old typewriter"
+    }
+   ],
+   [
+    {
+     "p": 8036339,
+     "f": "45 50",
+     "s": "这 篇 文章 被 红 笔 修改 了 很多 地方 。",
+     "e": "This piece has been corrected in red pen in lots of places.",
+     "hint": "Red-pen corrections all over the text"
+    },
+    {
+     "p": 6661143,
+     "f": "50 55",
+     "s": "她 用 放大镜 看 邮票 上 的 细节 。",
+     "e": "She is studying the details of the stamps through a magnifying glass.",
+     "hint": "Examining stamp details with a magnifying glass"
+    },
+    {
+     "p": 6476590,
+     "f": "45 50",
+     "s": "他 正在 分析 图 上 的 数字 。",
+     "e": "He is analysing the figures on the chart.",
+     "hint": "Analysing figures on a chart"
+    }
+   ]
+  ]
+ },
+ "t10u5": {
+  "lead": {
+   "p": 16514942,
+   "f": "40 50"
+  },
+  "story": {
+   "p": 7610757,
+   "f": "55 55"
+  },
+  "pics": [
+   [
+    {
+     "p": 7092593,
+     "f": "35 50",
+     "s": "学生 低 着 头 认真 地 做 试卷 。",
+     "e": "Head down, the student is working hard on his exam paper.",
+     "hint": "Student bent over an exam paper"
+    },
+    {
+     "p": 18620006,
+     "f": "50 55",
+     "s": "这 面 墙 上 摆 满 了 图书 。",
+     "e": "This wall is lined with books from top to bottom.",
+     "hint": "A whole wall full of books"
+    },
+    {
+     "p": 14401666,
+     "f": "50 50",
+     "s": "地 上 画 着 一 个 自行车 的 标志 。",
+     "e": "A bicycle symbol is painted on the ground.",
+     "hint": "Bicycle sign painted on the ground"
+    }
+   ],
+   [
+    {
+     "p": 19901924,
+     "f": "50 55",
+     "s": "一 片 红 叶 落 在 水 的 表面 。",
+     "e": "A red leaf has landed on the surface of the water.",
+     "hint": "Red leaf on the water's surface"
+    },
+    {
+     "p": 10117905,
+     "f": "55 35",
+     "s": "她 把 帽子 戴 反 了 。",
+     "e": "She has her cap on back to front.",
+     "hint": "Her cap is on backwards"
+    },
+    {
+     "p": 13885344,
+     "f": "55 55",
+     "s": "这 种 力量 训练 的 强度 很 大 。",
+     "e": "This kind of strength training is very intense.",
+     "hint": "Very intense strength training"
+    }
+   ]
+  ]
+ },
+ "t10u6": {
+  "lead": {
+   "p": 17235698,
+   "f": "38 50"
+  },
+  "story": {
+   "p": 5697672,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 6414838,
+     "f": "50 45",
+     "s": "分别 以前 ， 他们 在 车站 抱 了 很 久 。",
+     "e": "Before parting, they hugged for a long time at the station.",
+     "hint": "A long hug before parting"
+    },
+    {
+     "p": 6343663,
+     "f": "45 55",
+     "s": "这 本 相册 里 装 满 了 记忆 。",
+     "e": "This photo album is full of memories.",
+     "hint": "Album full of memories"
+    },
+    {
+     "p": 17358263,
+     "f": "55 50",
+     "s": "有 人 用 一 束 白 花 向 他 表达 爱 。",
+     "e": "Someone is expressing their love for him with a bunch of white flowers.",
+     "hint": "White flowers to say I love you"
+    }
+   ],
+   [
+    {
+     "p": 19922657,
+     "f": "50 50",
+     "s": "咖啡豆 洒 了 出来 ， 真 是 个 意外 。",
+     "e": "The coffee beans have spilt out. What an accident.",
+     "hint": "Coffee beans spilt by accident"
+    },
+    {
+     "p": 18285370,
+     "f": "45 45",
+     "s": "鲸鱼 跳 出 水面 ， 力量 真 强大 。",
+     "e": "The whale leaps out of the water. What power!",
+     "hint": "Powerful whale leaping from the sea"
+    },
+    {
+     "p": 3098970,
+     "f": "50 50",
+     "s": "他 拿 着 灯 ， 深入 海 底 。",
+     "e": "Torch in hand, he goes deep down to the seabed.",
+     "hint": "Diving deep with a torch"
+    }
+   ]
+  ]
+ }
+}

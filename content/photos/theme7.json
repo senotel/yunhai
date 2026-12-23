@@ -1,0 +1,351 @@
+{
+ "cover": "t7u1",
+ "t7u1": {
+  "lead": {
+   "p": 5404026,
+   "f": "50 50"
+  },
+  "story": {
+   "p": 7319305,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 5346046,
+     "f": "45 30",
+     "s": "柠檬 八 块 一 斤 ， 又 涨价 了 。",
+     "e": "Lemons are eight yuan a jin: the price has gone up again.",
+     "hint": "Lemons at eight yuan: dearer again"
+    },
+    {
+     "p": 7054395,
+     "f": "60 50",
+     "s": "我 用 计算器 计算 这个 月 的 花费 。",
+     "e": "I'm working out this month's spending on a calculator.",
+     "hint": "Working out the month's spending by calculator"
+    },
+    {
+     "p": 11933549,
+     "f": "50 50",
+     "s": "这 只 粉红色 的 小 猪 里 是 我 的 存款 。",
+     "e": "My savings are inside this little pink pig.",
+     "hint": "My savings live in a pink pig"
+    }
+   ],
+   [
+    {
+     "p": 19774972,
+     "f": "50 45",
+     "s": "小 女孩 想 知道 红包 里 总共 有 多少 钱 。",
+     "e": "The little girl wants to know how much is in the red envelope altogether.",
+     "hint": "Girl wonders how much the red envelope holds"
+    },
+    {
+     "p": 4333580,
+     "f": "45 35",
+     "s": "她 打 了 好 几 次 电话 ， 对方 一直 占线 。",
+     "e": "She has rung several times, but the line is always engaged.",
+     "hint": "She keeps ringing; the line stays engaged"
+    },
+    {
+     "p": 17804410,
+     "f": "40 50",
+     "s": "这 辆 旧 自行车 帮 我 省 了 很 多 钱 。",
+     "e": "This old bicycle has saved me quite a lot of money.",
+     "hint": "The old bike saves me plenty of money"
+    }
+   ]
+  ]
+ },
+ "t7u2": {
+  "lead": {
+   "p": 19845598,
+   "f": "50 55"
+  },
+  "story": {
+   "p": 7898191,
+   "f": "60 35"
+  },
+  "pics": [
+   [
+    {
+     "p": 8613106,
+     "f": "30 40",
+     "s": "小 女孩 举 起 手 ， 认真 地 数 数 。",
+     "e": "The little girl holds up her hand and counts carefully.",
+     "hint": "A little girl counting carefully on her hand"
+    },
+    {
+     "p": 19992199,
+     "f": "70 40",
+     "s": "雪 下 得 这么 大 ， 他 还 在 外面 挣 钱 。",
+     "e": "It is snowing this hard and he is still out earning money.",
+     "hint": "Still out earning money in heavy snow"
+    },
+    {
+     "p": 18635393,
+     "f": "55 50",
+     "s": "这 两 个 花瓶 看 起来 价值 不 低 。",
+     "e": "These two vases look as if they are worth a fair bit.",
+     "hint": "Two vases that look rather valuable"
+    }
+   ],
+   [
+    {
+     "p": 19946691,
+     "f": "55 60",
+     "s": "便利店 门口 的 冰箱 里 放 满 了 饮料 。",
+     "e": "The fridges outside the convenience store are full of drinks.",
+     "hint": "Convenience store fridges packed with drinks"
+    },
+    {
+     "p": 7927411,
+     "f": "45 45",
+     "s": "他 很 穷 ， 手 里 只 有 几 个 硬币 。",
+     "e": "He is very poor: there are only a few coins in his hand.",
+     "hint": "Poor: just a few coins in hand"
+    },
+    {
+     "p": 19813970,
+     "f": "45 50",
+     "s": "这 家 小型 饭馆 门口 停 满 了 车 。",
+     "e": "The front of this small restaurant is crammed with parked bikes.",
+     "hint": "Small restaurant, bikes parked all along the front"
+    }
+   ]
+  ]
+ },
+ "t7u3": {
+  "lead": {
+   "p": 15413889,
+   "f": "50 40"
+  },
+  "story": {
+   "p": 15267457,
+   "f": "40 40"
+  },
+  "pics": [
+   [
+    {
+     "p": 12943691,
+     "f": "50 50",
+     "s": "这么 多 领带 ， 不 知道 该 选 哪 一 条 。",
+     "e": "So many ties: I don't know which one to choose.",
+     "hint": "Too many ties to choose from"
+    },
+    {
+     "p": 19814912,
+     "f": "55 50",
+     "s": "这 条 围巾 看 起来 又 厚 又 暖和 。",
+     "e": "This scarf looks both thick and warm.",
+     "hint": "A scarf that looks thick and warm"
+    },
+    {
+     "p": 10845933,
+     "f": "50 55",
+     "s": "他 穿 着 牛仔裤 和 一 双 旧 鞋 。",
+     "e": "He is wearing jeans and a pair of old shoes.",
+     "hint": "Someone in jeans and old shoes"
+    }
+   ],
+   [
+    {
+     "p": 18692907,
+     "f": "50 50",
+     "s": "这 片 花 紫 得 像 一 幅 画 。",
+     "e": "These flowers are so purple they look like a painting.",
+     "hint": "Flowers as purple as a painting"
+    },
+    {
+     "p": 15496293,
+     "f": "50 50",
+     "s": "这 个 红 灯笼 上 写 着 金色 的 字 。",
+     "e": "This red lantern has gold characters written on it.",
+     "hint": "A red lantern with gold characters"
+    },
+    {
+     "p": 19130461,
+     "f": "55 50",
+     "s": "一 只 黑 猫 安静 地 坐 在 屋顶 上 。",
+     "e": "A black cat is sitting quietly on the roof.",
+     "hint": "A black cat sitting quietly on a roof"
+    }
+   ]
+  ]
+ },
+ "t7u4": {
+  "lead": {
+   "p": 20310515,
+   "f": "70 40"
+  },
+  "story": {
+   "p": 8952142,
+   "f": "35 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 19793276,
+     "f": "45 45",
+     "s": "她 手 里 只 拿 着 一 朵 红 玫瑰 。",
+     "e": "She is holding just one red rose in her hand.",
+     "hint": "Just one red rose in her hand"
+    },
+    {
+     "p": 20155215,
+     "f": "50 50",
+     "s": "这 一 大 束 白 花 还 没有 包 好 。",
+     "e": "This big bunch of white flowers hasn't been wrapped up yet.",
+     "hint": "A big bunch of white flowers, still unwrapped"
+    },
+    {
+     "p": 5697675,
+     "f": "45 50",
+     "s": "这里 放 着 好 几 支 毛笔 。",
+     "e": "Several writing brushes are lying here.",
+     "hint": "Several writing brushes lying side by side"
+    }
+   ],
+   [
+    {
+     "p": 4314490,
+     "f": "55 45",
+     "s": "这 匹 马 的 毛 是 黄色 的 。",
+     "e": "This horse has a yellowish coat.",
+     "hint": "A horse with a yellowish coat"
+    },
+    {
+     "p": 19600982,
+     "f": "50 55",
+     "s": "一 群 羊 都 挤 在 一起 。",
+     "e": "A flock of sheep is huddled tightly together.",
+     "hint": "A flock of sheep huddled close together"
+    },
+    {
+     "p": 5469254,
+     "f": "45 60",
+     "s": "她 正在 用 红色 和 白色 的 纸 包装 礼物 。",
+     "e": "She is wrapping a present in red and white paper.",
+     "hint": "Wrapping a present in red and white paper"
+    }
+   ]
+  ]
+ },
+ "t7u5": {
+  "lead": {
+   "p": 16419802,
+   "f": "45 50"
+  },
+  "story": {
+   "p": 8952779,
+   "f": "50 45"
+  },
+  "pics": [
+   [
+    {
+     "p": 669610,
+     "f": "60 50",
+     "s": "这 张 纸 上 有 各 种 数据 和 图 。",
+     "e": "All sorts of figures and charts are printed on this sheet.",
+     "hint": "A sheet printed with figures and charts"
+    },
+    {
+     "p": 7947717,
+     "f": "30 50",
+     "s": "这 两 张 图 表示 的 是 不同 的 比例 。",
+     "e": "These two charts show different proportions.",
+     "hint": "Two charts showing different proportions"
+    },
+    {
+     "p": 18830377,
+     "f": "45 55",
+     "s": "篮球 投 得 很 准 ， 正好 进 了 。",
+     "e": "The basketball was thrown well: it has gone straight in.",
+     "hint": "A well-thrown basketball drops straight in"
+    }
+   ],
+   [
+    {
+     "p": 18880119,
+     "f": "50 50",
+     "s": "这 家 大型 商场 有 好 几 层 。",
+     "e": "This large shopping centre has several floors.",
+     "hint": "A large shopping centre with several floors"
+    },
+    {
+     "p": 19879623,
+     "f": "50 50",
+     "s": "这 条 商业 街 上 挂 满 了 牌子 。",
+     "e": "This shopping street is hung with signs from end to end.",
+     "hint": "A shopping street covered in signs"
+    },
+    {
+     "p": 6950103,
+     "f": "55 60",
+     "s": "几 位 商人 站 在 窗 边 谈 事情 。",
+     "e": "A few businessmen are standing by the window, talking things over.",
+     "hint": "Businessmen talking things over by the window"
+    }
+   ]
+  ]
+ },
+ "t7u6": {
+  "lead": {
+   "p": 20216774,
+   "f": "40 50"
+  },
+  "story": {
+   "p": 12367500,
+   "f": "60 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 17668953,
+     "f": "50 50",
+     "s": "两 个 人 握手 ， 表示 交易 达成 了 。",
+     "e": "Two people shake hands: the deal has been reached.",
+     "hint": "A handshake: the deal is done"
+    },
+    {
+     "p": 20176504,
+     "f": "40 50",
+     "s": "这 条 大 船 上 装 满 了 货物 。",
+     "e": "This big ship is loaded full of goods.",
+     "hint": "A big ship loaded full of goods"
+    },
+    {
+     "p": 2387877,
+     "f": "50 50",
+     "s": "晚上 的 天 上 有 无数 的 星星 。",
+     "e": "There are countless stars in the night sky.",
+     "hint": "Countless stars in the night sky"
+    }
+   ],
+   [
+    {
+     "p": 18154797,
+     "f": "50 50",
+     "s": "市场 里 ， 大家 忙 着 做 买卖 。",
+     "e": "In the market, people are busy buying and selling.",
+     "hint": "People busy trading in the market"
+    },
+    {
+     "p": 18426654,
+     "f": "50 50",
+     "s": "这些 东西 包括 一 个 茶壶 和 很 多 杯子 。",
+     "e": "This tea set includes one teapot and lots of cups.",
+     "hint": "A tea set: one pot, lots of cups"
+    },
+    {
+     "p": 33493,
+     "f": "55 50",
+     "s": "我们 利用 风 来 发电 。",
+     "e": "We use the wind to generate electricity.",
+     "hint": "Using the wind to make electricity"
+    }
+   ]
+  ]
+ }
+}

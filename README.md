@@ -10,7 +10,7 @@ A Mandarin course and flash cards for the 1,600 new words of **HSK 3.0 level 5**
 - **Flash cards** scheduled with FSRS-5: Forgot or Remember, with two sentences and character breakdowns on the back.
 - **Word search** by characters, pinyin or English.
 - **Display:** pinyin, characters, both, or characters with tone marks; voice speed; text size.
-- **Voice:** every Chinese line is spoken by one of four computer-made voices.
+- **Voice:** every Chinese line is spoken by one of four computer-made voices, at normal speed and again spoken slowly (a separate slow reading, not a stretched one).
 
 ## How it relates to HelloChinese
 
@@ -29,7 +29,7 @@ It is a static site with no dependencies at run time. Progress is stored in the 
 - `content/` source lessons, one JSON file per theme, with sentences split into words
 - `content/units/` pictures, Teacher Talks and story chapters for each unit
 - `content/chats/` conversations, reading notes and listening questions
-- `voice/` recorded lines, one file per unit; `python3 tools/voice.py` explains how to make them again after changing Chinese text
+- `voice/` recorded lines, one file per chapter (normal speed first, then the slow readings); `python3 tools/voice.py` explains how to make them again after changing Chinese text
 - `data/`, `art/` compiled output (do not edit)
 - `js/`, `css/`, `index.html` the app
 - `tools/` build scripts; `python3 tools/build.py --review` lists guessed readings of characters with more than one
@@ -44,8 +44,8 @@ The lessons were written with AI and checked by script and by sampling, not by a
 
 - Level 5 list: `content/hsk2026.tsv`, from [harukicoder/hsk30](https://github.com/harukicoder/hsk30) (MIT), cross-checked against [profesorm/hsk30](https://github.com/profesorm/hsk30) and [Punpuf/hsk-syllabus-vocabulary-parser](https://github.com/Punpuf/hsk-syllabus-vocabulary-parser).
 - Tap dictionary and some readings (`content/gloss.json`, `content/readings.json`, `data/dict.json`): adapted from [CC-CEDICT](https://cc-cedict.org/), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-- Pictures (`art/`): Microsoft [Fluent Emoji](https://github.com/microsoft/fluentui-emoji), MIT, recompressed.
+- Photographs (`art/`): [Pexels](https://www.pexels.com), under the [Pexels licence](https://www.pexels.com/license/), cropped and recompressed. There is no emoji or drawn picture anywhere in the app.
 - Stroke data (`data/strokes*.json`): [Make Me a Hanzi](https://github.com/skishore/makemeahanzi) by way of hanzi-writer-data, [Arphic Public License](tools/ARPHICPL.TXT). Drawn with [Hanzi Writer](https://hanziwriter.org), MIT.
 - Character parts (in `data/theme*.json`): derived from Make Me a Hanzi's dictionary, LGPL 3 or later.
-- Voices (`voice/`): made with [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS), Apache 2.0.
+- Voices (`voice/`): made with [Kokoro-82M v1.1-zh](https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh) (voices zf_002, zf_018, zm_012, zm_011), Apache 2.0; its Mandarin voices were trained on recordings donated by LongMaoData. Each clip was checked by the [Paraformer](https://github.com/k2-fsa/sherpa-onnx) speech recogniser, not by a person. Sentences not yet re-recorded still use [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS), Apache 2.0.
 - Icons: [Phosphor](https://phosphoricons.com), MIT. Typeface: Geist, [OFL](fonts/LICENSE.txt). Mark: Senotel.

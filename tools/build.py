@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
 """Compile content/*.json into data/*.json: adds pinyin for every token and a tap dictionary."""
-import csv, json, os, re, collections, unicodedata, io, base64, functools
+import csv, json, os, re, collections, unicodedata, io, base64, functools, concurrent.futures, urllib.request
 import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from readings import rule, tidy
-from cast import pair, woman
 from PIL import Image
 from pypinyin import pinyin, Style
 
@@ -47,27 +46,33 @@ def sentence(raw, en, key=None, reading=None):
     return s
 
 seg = lambda x: sentence(x['s'], x['e'])
-scenery = json.load(open('content/scenery.json', encoding='utf-8')) if os.path.exists('content/scenery.json') else {}   # what stands beside each unit's road
 here = set()
 words, outline, art, strokes, seen = [], [], set(), {}, set()
 PACKS = os.environ.get('POMRON_PACKS', 'packs')   # unpacked npm packages, see README
-EMO = f'{PACKS}/emo/package/assets/'
-AVATARS = {'林晓雨': '👩', '姥姥': '👵', '王大爷': '👴', '马克': '👱‍♂️', '陈浩': '👨‍💻', '赵总': '🤵', '周明': '🧓', '周岚': '👩‍🌾'}
-def emoji(e):
-    for v in (e, e + '\ufe0f', e.replace('\ufe0f', '')):
-        f = '-'.join(f'{ord(c):04x}' for c in v)
-        if os.path.exists(EMO + f + '.webp'): art.add(f); here.add(f); return v
-    raise SystemExit('no picture for ' + e)
-def scene(p):
-    o = [x.split() for x in p['o'].split(';') if x.strip()]
-    for x in o: x[0] = emoji(x[0])
-    return {'b': p['b'], 'o': '; '.join(' '.join(x) for x in o)}
-def avatar(w):
-    if w in AVATARS: return AVATARS[w]
-    for keys, e in (('医生 大夫', '👩‍⚕️'), ('护士', '👩‍⚕️'), ('老师 教授', '👩‍🏫'), ('警察', '👮'), ('经理 老板 主任', '👨‍💼'), ('记者 主持', '🎙️'), ('妈 阿姨 大妈 奶奶', '👩‍🦱'),
-                    ('爸 叔 大爷 爷爷', '👨‍🦳'), ('女', '👩‍🦰'), ('男', '👨‍🦱'), ('司机', '👨‍✈️'), ('店员 服务员 客服', '💁'), ('导演', '🎬'), ('学生 小', '🧑‍🎓')):
-        if any(k in w for k in keys.split()): return e
-    return ['👩‍🦰', '👨‍🦱', '👩‍🦱', '🧔', '👱‍♀️', '👨‍🦰'][sum(map(ord, w)) % 6]
+# Photographs come from Pexels (free licence). content/photos/theme{n}.json holds each photo's number and focal point, and the picture-practice sentences written for it.
+SHOTS, PHOTOS = f'{PACKS}/shots/', os.environ.get('POMRON_PHOTOS', 'content/photos')
+os.makedirs(SHOTS, exist_ok=True)
+urls = json.load(open(PHOTOS + '/sources.json', encoding='utf-8')) if os.path.exists(PHOTOS + '/sources.json') else {}
+@functools.lru_cache(None)
+def photo(i):
+    f = f'{SHOTS}{i}.jpg'
+    if not os.path.exists(f):
+        r = urllib.request.Request(urls[str(i)]['url'] + '?auto=compress&cs=tinysrgb&w=1200', headers={'User-Agent': 'Mozilla/5.0'})
+        with open(f + '.part', 'wb') as o: o.write(urllib.request.urlopen(r, timeout=60).read())
+        os.replace(f + '.part', f)
+    return Image.open(f).convert('RGB')
+def crop(im, focus, ratio):
+    """The largest cut of the given shape, held around the focal point."""
+    (w, h), (x, y) = im.size, (int(v) / 100 for v in focus.split())
+    cw, ch = (w, w / ratio) if w / h < ratio else (h * ratio, h)
+    l, t = min(max(w * x - cw / 2, 0), w - cw), min(max(h * y - ch / 2, 0), h - ch)
+    return im.crop((round(l), round(t), round(l + cw), round(t + ch)))
+def pack(im, w, h, q):
+    b = io.BytesIO(); im.resize((w, h), Image.LANCZOS).save(b, 'WEBP', quality=q, method=5); return base64.b64encode(b.getvalue()).decode()
+def shot(p):
+    """A picture in a lesson: its number, and the colour that holds its place until it has loaded."""
+    here.add((p['p'], p['f'])); art.add(p['p'])
+    return {'p': p['p'], 'c': '#%02x%02x%02x' % crop(photo(p['p']), p['f'], 1.5).resize((1, 1), Image.BOX).getpixel((0, 0))}
 # Learn characters: a meaning part plus a sound part, from Make Me a Hanzi
 parts = {}
 for l in open(f'{PACKS}/mmh/dictionary.txt', encoding='utf-8'):
@@ -106,11 +111,9 @@ def practice(n, i, halves):
     if not os.path.exists(f): return {'chats': [], 'says': [], 'notes': []}
     u = json.load(open(f, encoding='utf-8'))['units'][i]
     uses = lambda *ss: [k for h in halves for k in h if any(byk[k] in s.split() for s in ss)]
-    faces = {True: ['👩‍🦰', '👩‍🦱', '👱‍♀️', '👩'], False: ['👨‍🦱', '🧔', '👱‍♂️', '👨‍🦰']}
     chats = []
     for j, c in enumerate(u['chats']):
-        a, b = pair(c['a'], c['b'])
-        chats.append({'a': seg({'s': c['a'], 'e': c['ae']}), 'b': seg({'s': c['b'], 'e': c['be']}), 'f': [emoji(faces[woman(v)][(j + z) % 4]) for z, v in enumerate((a, b))],
+        chats.append({'a': seg({'s': c['a'], 'e': c['ae']}), 'b': seg({'s': c['b'], 'e': c['be']}),
                       'x': [seg({'s': x, 'e': ''}) for x in c['x']], 'q': c['q'], 'o': c['o'], 'h': j // 4, 'w': uses(c['a'], c['b'])})
     return {'chats': chats,
             'says': [{'t': seg({'s': c['t'], 'e': c['e']}), 'o': [seg({'s': x, 'e': e}) for x, e in zip(c['o'], c['oe'])], 'h': j // 2, 'w': uses(c['t'], c['o'][0])} for j, c in enumerate(u['says'])],
@@ -136,7 +139,7 @@ def tree(ch):
     return {'p': (x['pinyin'] or [''])[0], 'm': tidym(x.get('definition')), **({'b': [[c, (parts[c]['pinyin'] or [''])[0], tidym(parts[c]['definition'])] for c in top]} if ok else {})}
 dump = lambda o, f: json.dump(o, open(f, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 os.makedirs('data', exist_ok=True); os.makedirs('art', exist_ok=True)
-need = {}
+need, leads = {}, []
 names = json.load(open('content/themes.json', encoding='utf-8'))
 allkeys = json.load(open('content/words.json', encoding='utf-8'))
 byk = {w['k']: w['word'] for ws in allkeys.values() for w in ws}
@@ -150,6 +153,7 @@ for n in range(1, 17):
     keys = {w['k']: w for w in allkeys[str(n)]}
     units, out, ink = [], [], {}
     here.clear()
+    shots = json.load(open(f'{PHOTOS}/theme{n}.json', encoding='utf-8'))
     for i, u in enumerate(more):
         uid, old = f't{n}u{i + 1}', src[i // 2]['lessons'][i % 2 * 2:i % 2 * 2 + 2]
         ls, dl = [], []
@@ -167,23 +171,18 @@ for n in range(1, 17):
                 g = l['grammar']
                 ls.append({'words': [w['k'] for w in part], 'grammar': {'p': g['p'], 'n': g['n'], 'ex': [seg(x) for x in g['ex']]} if half else None})
             who = list(dict.fromkeys(x['w'] for x in l['dialogue']))
-            face = {}
-            for w in who:
-                e = avatar(w)
-                if e in face.values(): e = next(x for x in ('👩‍🦰', '👨‍🦱', '👩‍🦱', '🧔') if x not in face.values())
-                face[w] = emoji(e)
-            dl.append({'en': l['en'], 'zh': l['zh'], 'face': face, 'l': [{'w': x['w'], 's': seg(x)} for x in l['dialogue']], 'qs': l['qs']})
+            dl.append({'en': l['en'], 'zh': l['zh'], 'l': [{'w': x['w'], 's': seg(x)} for x in l['dialogue']], 'qs': l['qs']})
         st = u['story']
         halves = [[w['k'] for w in l['words']] for l in old]
         pr = practice(n, i, halves)
         # these lessons branch off the path once the second pit stop is behind you
         chars = characters([w['k'] for l in old for w in l['words']], ink) if n > 1 or i > 1 else []
-        sc = [[emoji(e) for e in g.split()] for g in scenery.get(uid, [])]
-        units.append({'id': uid, 'scenery': sc, 'lead': {'en': u['lead']['en'], 'pic': scene(u['lead'])}, 'lessons': ls,
-                      'pics': [[{'pic': scene(p), 's': seg(p), 'hint': p['hint']} for p in row] for row in u['pics']],
+        ph = shots[uid]; leads.append(ph['lead'])
+        units.append({'id': uid, 'lead': {'en': u['lead']['en'], 'pic': shot(ph['lead'])}, 'lessons': ls,
+                      'pics': [[{'pic': shot(p), 's': seg(p), 'hint': p['hint']} for p in row] for row in ph['pics']],
                       'talks': [{'t': t['t'], 'b': t['b'], 'ex': [{'s': seg(x), 'ok': x['ok']} for x in t['ex']], 'q': t['q']} for t in u['talks']],
-                      'dialogues': dl, **pr, 'chars': chars, 'story': {'en': st['en'], 'zh': st['zh'], 'pic': scene(st), 'p': [seg(x) for x in st['p']], 'qs': st['qs']}})
-        out.append({'id': uid, 'en': u['en'], 'zh': u['zh'], 'icon': emoji(u['icon']), 'n': sum(len(l['words']) for l in ls),
+                      'dialogues': dl, **pr, 'chars': chars, 'story': {'en': st['en'], 'zh': st['zh'], 'pic': shot(ph['story']), 'p': [seg(x) for x in st['p']], 'qs': st['qs']}})
+        out.append({'id': uid, 'en': u['en'], 'zh': u['zh'], 'pic': ph['lead']['p'], 'n': sum(len(l['words']) for l in ls),
                     'story': st['en'], 'c': ''.join(x['c'] for x in chars), 'talks': [t['t'] for t in u['talks']]})
     dump({'units': units}, f'data/theme{n}.json')
     # the back of each flash card: a second sentence and how its characters are built
@@ -196,18 +195,12 @@ for n in range(1, 17):
     dump({'s': second, 'c': {c: t for c in dict.fromkeys(''.join(w['w'] for w in words if w['th'] == n)) if (t := tree(c))}}, f'data/more{n}.json')
     need[n] = set(here)
     dump(ink, f'data/strokes{n}.json')
-    outline.append({'n': n, 'icon': emoji('💒🛋🥟🎢🩺✈🛍💼🏭🎓💻🎬🌿⚖🏮📣'[n - 1]), **names[n - 1], 'units': out})
-# pictures travel in packs: one for the home screen, one per theme
-here.clear()
-for e in '🎉🏆🥇📖⭐💪🥺🔥🎯👋🎧✨🌱🧠🗂🌙☕🎁': emoji(e)
-for t in outline:
-    emoji(t['icon'])
-    for u in t['units']: emoji(u['icon'])
-need['core'] = set(here)
-@functools.lru_cache(None)
-def shrink(f):
-    b = io.BytesIO(); Image.open(EMO + f + '.webp').save(b, 'WEBP', quality=82, method=3); return base64.b64encode(b.getvalue()).decode()
-for k, fs in need.items(): dump({f: shrink(f) for f in sorted(fs - (need['core'] if k != 'core' else set()))}, f'art/{k}.json')
+    outline.append({'n': n, 'pic': shots[shots['cover']]['lead']['p'], **names[n - 1], 'units': out})
+# pictures travel in packs: small squares of each unit's opening photo for the home screen, and one pack per theme for its lessons
+jobs = [(k, p, f) for k, fs in need.items() for p, f in sorted(fs)] + [('core', p['p'], p['f']) for p in leads]
+def fit(j): k, p, f = j; return pack(crop(photo(p), f, 1), 192, 192, 78) if k == 'core' else pack(crop(photo(p), f, 1.5), 840, 560, 62)
+with concurrent.futures.ThreadPoolExecutor(4) as ex: done = list(ex.map(fit, jobs))
+for k in ['core', *need]: dump({str(p): d for (x, p, _), d in zip(jobs, done) if x == k}, f'art/{k}.json')
 dump(words, 'data/words.json')
 dump(outline, 'data/outline.json')
 print(len(art), 'pictures;', len(seen), 'characters with strokes')

@@ -1,0 +1,351 @@
+{
+ "cover": "t8u1",
+ "t8u1": {
+  "lead": {
+   "p": 18848929,
+   "f": "70 40"
+  },
+  "story": {
+   "p": 7994514,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 3760072,
+     "f": "45 45",
+     "s": "有 人 把 一 份 简历 交 给 了 对方 。",
+     "e": "Someone hands a CV over to the other person.",
+     "hint": "A CV handed across to someone"
+    },
+    {
+     "p": 5668869,
+     "f": "50 60",
+     "s": "她 拿 起 笔 ， 在 合同 上 签字 。",
+     "e": "She picks up a pen and signs the contract.",
+     "hint": "Picking up a pen to sign the contract"
+    },
+    {
+     "p": 4792480,
+     "f": "50 50",
+     "s": "桌 上 是 新 项目 的 图纸 和 一 副 眼镜 。",
+     "e": "On the desk are the drawings for the new project and a pair of glasses.",
+     "hint": "New project drawings and glasses on the desk"
+    }
+   ],
+   [
+    {
+     "p": 7653987,
+     "f": "60 45",
+     "s": "团队 的 人 围 着 电脑 讨论 工作 。",
+     "e": "The team are gathered round a computer discussing work.",
+     "hint": "The team discussing work around a computer"
+    },
+    {
+     "p": 6615281,
+     "f": "60 50",
+     "s": "这 位 工程师 的 桌 上 有 一 个 房子 模型 。",
+     "e": "This engineer has a model of a house on his desk.",
+     "hint": "An engineer with a model house on his desk"
+    },
+    {
+     "p": 5668859,
+     "f": "65 45",
+     "s": "他 握 着 对方 的 手 ， 欢迎 新 来 的 人才 。",
+     "e": "He shakes the other person's hand, welcoming the new talent.",
+     "hint": "A handshake to welcome the new talent"
+    }
+   ]
+  ]
+ },
+ "t8u2": {
+  "lead": {
+   "p": 6373931,
+   "f": "55 45"
+  },
+  "story": {
+   "p": 9955027,
+   "f": "50 60"
+  },
+  "pics": [
+   [
+    {
+     "p": 4331578,
+     "f": "55 45",
+     "s": "话筒 准备 好 了 ， 主持 大会 的 人 还 没 来 。",
+     "e": "The microphone is ready, but whoever is chairing the conference hasn't arrived.",
+     "hint": "Microphone ready; the conference host hasn't come"
+    },
+    {
+     "p": 16516563,
+     "f": "55 45",
+     "s": "一 个 男人 举手 ， 想 向 台 上 提问 。",
+     "e": "A man raises his hand, wanting to put a question to the stage.",
+     "hint": "A man raises his hand to ask something"
+    },
+    {
+     "p": 7564236,
+     "f": "50 50",
+     "s": "她 把 一 张 名片 放 到 别人 手 里 。",
+     "e": "She puts a business card into someone's hand.",
+     "hint": "A business card placed in someone's hand"
+    }
+   ],
+   [
+    {
+     "p": 14855650,
+     "f": "50 50",
+     "s": "红色 的 座位 都 空 着 ， 没有 人 出席 。",
+     "e": "The red seats are all empty: nobody has turned up.",
+     "hint": "Empty red seats: nobody attended"
+    },
+    {
+     "p": 5673472,
+     "f": "45 40",
+     "s": "老板 穿 着 西装 ， 低头 看 着 电脑 。",
+     "e": "The boss, in a suit, is looking down at his computer.",
+     "hint": "The boss in a suit, eyes on his screen"
+    },
+    {
+     "p": 7653465,
+     "f": "65 50",
+     "s": "两 名 员工 坐 在 窗 边 的 长 桌 旁 工作 。",
+     "e": "Two employees are working at a long table by the window.",
+     "hint": "Two employees at a long table by the window"
+    }
+   ]
+  ]
+ },
+ "t8u3": {
+  "lead": {
+   "p": 4069288,
+   "f": "60 75"
+  },
+  "story": {
+   "p": 10223675,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 19579279,
+     "f": "35 40",
+     "s": "他 的 肩 上 承受 着 很 重 的 东西 。",
+     "e": "His shoulders are bearing something very heavy.",
+     "hint": "Shoulders bearing a very heavy load"
+    },
+    {
+     "p": 5383479,
+     "f": "55 50",
+     "s": "她 一 步 一 步 往 上 爬 ， 克服 困难 。",
+     "e": "She climbs up step by step, overcoming the difficulties.",
+     "hint": "Climbing step by step, overcoming difficulties"
+    },
+    {
+     "p": 19471300,
+     "f": "50 50",
+     "s": "这些 奖牌 是 对 她 努力 的 奖励 。",
+     "e": "These medals are the reward for her hard work.",
+     "hint": "Medals: the reward for her hard work"
+    }
+   ],
+   [
+    {
+     "p": 5149635,
+     "f": "45 40",
+     "s": "老师 正在 指导 小 女孩 跳舞 。",
+     "e": "The teacher is coaching the little girl in her dancing.",
+     "hint": "A teacher coaching a little girl's dancing"
+    },
+    {
+     "p": 6328844,
+     "f": "55 50",
+     "s": "他 正在 调整 手表 上 的 时间 。",
+     "e": "He is adjusting the time on his watch.",
+     "hint": "Adjusting the time on a watch"
+    },
+    {
+     "p": 7983586,
+     "f": "60 45",
+     "s": "老师 在 培训 老人 怎么 用 电脑 。",
+     "e": "The teacher is training older people to use computers.",
+     "hint": "A teacher training older people on computers"
+    }
+   ]
+  ]
+ },
+ "t8u4": {
+  "lead": {
+   "p": 18879414,
+   "f": "60 50"
+  },
+  "story": {
+   "p": 695475,
+   "f": "45 60"
+  },
+  "pics": [
+   [
+    {
+     "p": 3931607,
+     "f": "50 50",
+     "s": "大家 把 手 放 在 一起 ， 表示 愿意 合作 。",
+     "e": "Everyone puts their hands together to show they are willing to work together.",
+     "hint": "Hands together: willing to work as one"
+    },
+    {
+     "p": 3754647,
+     "f": "50 55",
+     "s": "船 上 的 人 配合 得 很 好 ， 划 得 很 快 。",
+     "e": "The people in the boats are working in time with each other and rowing fast.",
+     "hint": "Rowers in perfect time, moving fast"
+    },
+    {
+     "p": 17390395,
+     "f": "50 60",
+     "s": "这 支 足球 队伍 站 成 两 排 照相 。",
+     "e": "This football team is lined up in two rows for a photo.",
+     "hint": "A football team lined up for a photo"
+    }
+   ],
+   [
+    {
+     "p": 4245986,
+     "f": "50 50",
+     "s": "她 一 个 人 提起 了 一 个 大 纸箱 。",
+     "e": "She has lifted a big cardboard box all by herself.",
+     "hint": "Lifting a big cardboard box alone"
+    },
+    {
+     "p": 7653460,
+     "f": "45 50",
+     "s": "两 个 人 看 着 电脑 ， 讨论 具体 的 方案 。",
+     "e": "Two people are looking at a computer and discussing a detailed plan.",
+     "hint": "Two people discussing a detailed plan on screen"
+    },
+    {
+     "p": 7363166,
+     "f": "65 40",
+     "s": "他 拿 着 笔 ， 一 项 一 项 地 确认 。",
+     "e": "Pen in hand, he confirms things item by item.",
+     "hint": "Pen in hand, confirming item by item"
+    }
+   ]
+  ]
+ },
+ "t8u5": {
+  "lead": {
+   "p": 7309884,
+   "f": "45 40"
+  },
+  "story": {
+   "p": 17804412,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 9112914,
+     "f": "50 50",
+     "s": "两 位 退休 的 老人 在 公园 里 下棋 。",
+     "e": "Two retired old men are playing chess in the park.",
+     "hint": "Two retired men playing chess in the park"
+    },
+    {
+     "p": 18162493,
+     "f": "50 50",
+     "s": "这 项 工程 还 没有 完成 ， 楼 还 在 盖 。",
+     "e": "This construction project isn't finished: the building is still going up.",
+     "hint": "Construction unfinished; the building is still rising"
+    },
+    {
+     "p": 5529569,
+     "f": "45 50",
+     "s": "这 一 篮 葡萄 是 今年 的 成果 。",
+     "e": "This basket of grapes is this year's result.",
+     "hint": "A basket of grapes: this year's results"
+    }
+   ],
+   [
+    {
+     "p": 1640765,
+     "f": "60 50",
+     "s": "他 是 业余 画家 ， 常常 在 街 边 画 画 。",
+     "e": "He is an amateur painter and often paints by the roadside.",
+     "hint": "An amateur painter working by the roadside"
+    },
+    {
+     "p": 15874980,
+     "f": "55 50",
+     "s": "一 伙 孩子 在 操场 上 抢 着 踢 足球 。",
+     "e": "A bunch of children are scrambling for the football in the playground.",
+     "hint": "A bunch of children chasing a football"
+    },
+    {
+     "p": 7203781,
+     "f": "50 50",
+     "s": "他 辞职 了 ， 正在 收拾 一 堆 纸箱 。",
+     "e": "He has resigned and is sorting out a heap of cardboard boxes.",
+     "hint": "He has quit and is packing boxes"
+    }
+   ]
+  ]
+ },
+ "t8u6": {
+  "lead": {
+   "p": 18032557,
+   "f": "50 50"
+  },
+  "story": {
+   "p": 16137816,
+   "f": "60 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 4708867,
+     "f": "55 58",
+     "s": "他 正在 调 吉他 ， 准备 演出 。",
+     "e": "He is tuning his guitar, getting ready to perform.",
+     "hint": "Tuning a guitar before the performance"
+    },
+    {
+     "p": 15292659,
+     "f": "55 45",
+     "s": "324 号 跑 在 最 前面 ， 暂时 领先 。",
+     "e": "Number 324 is running at the front, in the lead for now.",
+     "hint": "Number 324 leads the race for now"
+    },
+    {
+     "p": 5225447,
+     "f": "50 45",
+     "s": "地铁 上 ， 他们 都 抓紧 了 扶手 。",
+     "e": "On the underground, they are both holding on tight to the rail.",
+     "hint": "Both holding tight to the rail on the underground"
+    }
+   ],
+   [
+    {
+     "p": 5409696,
+     "f": "45 45",
+     "s": "她们 两 个 人 一起 经营 一 家 花店 。",
+     "e": "The two of them run a flower shop together.",
+     "hint": "Two women running a flower shop together"
+    },
+    {
+     "p": 19045886,
+     "f": "50 50",
+     "s": "这 个 房间 的 窗户 面向 大海 。",
+     "e": "This room's window faces the sea.",
+     "hint": "A room whose window faces the sea"
+    },
+    {
+     "p": 12601007,
+     "f": "60 50",
+     "s": "地 上 放 着 一 双 全新 的 运动鞋 。",
+     "e": "A brand-new pair of trainers is sitting on the ground.",
+     "hint": "A brand-new pair of trainers on the ground"
+    }
+   ]
+  ]
+ }
+}

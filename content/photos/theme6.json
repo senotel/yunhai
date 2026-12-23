@@ -1,0 +1,351 @@
+{
+ "cover": "t6u1",
+ "t6u1": {
+  "lead": {
+   "p": 18096224,
+   "f": "45 50"
+  },
+  "story": {
+   "p": 12603512,
+   "f": "40 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 18743099,
+     "f": "30 45",
+     "s": "站台 上 一 个 人 也 没有 ， 天 很 蓝 。",
+     "e": "There is nobody on the platform, and the sky is very blue.",
+     "hint": "Empty platform under a blue sky"
+    },
+    {
+     "p": 18362051,
+     "f": "50 50",
+     "s": "车厢 里 的 座位 全 是 蓝色 的 ， 都 空 着 。",
+     "e": "The seats in the carriage are all blue, and all empty.",
+     "hint": "A carriage of empty blue seats"
+    },
+    {
+     "p": 16726133,
+     "f": "55 45",
+     "s": "地铁 上 很 挤 ， 大家 只 能 站 着 。",
+     "e": "The underground is packed, so everyone has to stand.",
+     "hint": "Packed underground, everyone standing"
+    }
+   ],
+   [
+    {
+     "p": 4100961,
+     "f": "55 55",
+     "s": "太阳 出来 了 ， 铁路 通 向 很 远 的 地方 。",
+     "e": "The sun is up, and the railway runs far into the distance.",
+     "hint": "Railway running into the sunrise"
+    },
+    {
+     "p": 6108074,
+     "f": "50 50",
+     "s": "他 打开 大 地图 ， 在 上面 找 路线 。",
+     "e": "He spreads out a big map and looks for a route on it.",
+     "hint": "Looking for a route on a map"
+    },
+    {
+     "p": 16962781,
+     "f": "55 50",
+     "s": "一 辆 长途 汽车 停 在 没有 人 的 路 上 。",
+     "e": "A long-distance coach has stopped on an empty road.",
+     "hint": "Long-distance coach on an empty road"
+    }
+   ]
+  ]
+ },
+ "t6u2": {
+  "lead": {
+   "p": 3770090,
+   "f": "55 50"
+  },
+  "story": {
+   "p": 8194173,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 4269517,
+     "f": "55 55",
+     "s": "天 快 黑 了 ， 飞行员 还 在 工作 。",
+     "e": "It's getting dark, and the pilot is still at work.",
+     "hint": "Pilot still working as night falls"
+    },
+    {
+     "p": 19327815,
+     "f": "50 50",
+     "s": "从 这里 走 上去 ， 就 能 登 上 飞机 。",
+     "e": "Walk up here and you can board the plane.",
+     "hint": "Steps up to board the plane"
+    },
+    {
+     "p": 19824435,
+     "f": "45 45",
+     "s": "太阳 刚 升 起来 ， 天 上 有 一 个 气球 。",
+     "e": "The sun has just risen, and there is a balloon in the sky.",
+     "hint": "Sun rising under a balloon"
+    }
+   ],
+   [
+    {
+     "p": 7820321,
+     "f": "55 50",
+     "s": "她 把 一 张 卡 递 给 对面 的 人 。",
+     "e": "She hands a card to the person opposite.",
+     "hint": "Handing a card across the counter"
+    },
+    {
+     "p": 3771097,
+     "f": "45 50",
+     "s": "他 穿 着 西装 ， 正在 一 张 纸 上 签字 。",
+     "e": "Wearing a suit, he is signing a sheet of paper.",
+     "hint": "Man in a suit signing a paper"
+    },
+    {
+     "p": 15805383,
+     "f": "40 50",
+     "s": "飞机 正在 白 云 的 上面 飞行 。",
+     "e": "The plane is flying above the white clouds.",
+     "hint": "Flying above the white clouds"
+    }
+   ]
+  ]
+ },
+ "t6u3": {
+  "lead": {
+   "p": 18622859,
+   "f": "50 50"
+  },
+  "story": {
+   "p": 9246675,
+   "f": "50 55"
+  },
+  "pics": [
+   [
+    {
+     "p": 11116152,
+     "f": "45 55",
+     "s": "他 正在 给 白色 的 车 加 汽油 。",
+     "e": "He is filling the white car with petrol.",
+     "hint": "Putting petrol in a white car"
+    },
+    {
+     "p": 17793007,
+     "f": "40 55",
+     "s": "车库 里 很 暗 ， 只 停 着 一 辆 车 。",
+     "e": "The garage is dark, with only one car parked in it.",
+     "hint": "One car in a dark garage"
+    },
+    {
+     "p": 17104695,
+     "f": "50 60",
+     "s": "天 快 黑 了 ， 很 多 行人 正在 过 马路 。",
+     "e": "It is nearly dark, and lots of pedestrians are crossing the road.",
+     "hint": "Pedestrians crossing the road at dusk"
+    }
+   ],
+   [
+    {
+     "p": 10791858,
+     "f": "35 50",
+     "s": "路 上 堵 得 厉害 ， 镜子 里 全 是 车 。",
+     "e": "The road is badly jammed; the mirror is full of cars.",
+     "hint": "Traffic jam seen in the mirror"
+    },
+    {
+     "p": 16049342,
+     "f": "50 50",
+     "s": "这 条 小 路 在 森林 里 绕 来 绕 去 。",
+     "e": "This little road winds this way and that through the forest.",
+     "hint": "A little road winding through forest"
+    },
+    {
+     "p": 13794761,
+     "f": "55 50",
+     "s": "他 两 只 手 放 在 方向盘 上 ， 认真 地 驾驶 。",
+     "e": "With both hands on the wheel, he drives carefully.",
+     "hint": "Both hands on the wheel, driving carefully"
+    }
+   ]
+  ]
+ },
+ "t6u4": {
+  "lead": {
+   "p": 19945168,
+   "f": "45 55"
+  },
+  "story": {
+   "p": 19096787,
+   "f": "70 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 5225257,
+     "f": "50 55",
+     "s": "他们 迷路 了 ， 只好 拿 出 地图 来 看 。",
+     "e": "They are lost, so they have to get the map out.",
+     "hint": "Lost, so out comes the map"
+    },
+    {
+     "p": 16460876,
+     "f": "55 45",
+     "s": "这 几 座 大厦 一 座 比 一 座 高 。",
+     "e": "Each of these towers is taller than the last.",
+     "hint": "Towers each taller than the last"
+    },
+    {
+     "p": 4196877,
+     "f": "55 50",
+     "s": "两 个 人 戴 着 口罩 ， 沿 着 水 边 散步 。",
+     "e": "Two people in masks are strolling along the water's edge.",
+     "hint": "Two masked people walking along the water"
+    }
+   ],
+   [
+    {
+     "p": 16264511,
+     "f": "50 50",
+     "s": "小 亭子 在 山 上 ， 四周 都 是 茶 树 。",
+     "e": "The little pavilion stands on the hill with tea bushes all around.",
+     "hint": "Hilltop pavilion with tea bushes all around"
+    },
+    {
+     "p": 2981803,
+     "f": "45 55",
+     "s": "两 边 的 老 房子 隔 着 一 条 河 。",
+     "e": "The old houses on either side are separated by a river.",
+     "hint": "Old houses separated by a river"
+    },
+    {
+     "p": 4441989,
+     "f": "50 50",
+     "s": "晚上 ， 城市 中心 的 灯光 五颜六色 。",
+     "e": "At night the lights of the city centre are every colour.",
+     "hint": "Colourful lights in the city centre"
+    }
+   ]
+  ]
+ },
+ "t6u5": {
+  "lead": {
+   "p": 18797452,
+   "f": "45 50"
+  },
+  "story": {
+   "p": 15430826,
+   "f": "50 50"
+  },
+  "pics": [
+   [
+    {
+     "p": 18690578,
+     "f": "50 50",
+     "s": "这些 旧 信封 被 绳子 系 在 一起 。",
+     "e": "These old envelopes are tied together with string.",
+     "hint": "Old envelopes tied up with string"
+    },
+    {
+     "p": 8231031,
+     "f": "45 50",
+     "s": "有 人 用 放大镜 看 一 张 旧 邮票 。",
+     "e": "Someone is looking at an old stamp through a magnifying glass.",
+     "hint": "Old stamp under a magnifying glass"
+    },
+    {
+     "p": 6818062,
+     "f": "50 50",
+     "s": "邮寄 这个 盒子 要 付 钱 ， 可以 用 卡 。",
+     "e": "Posting this box costs money; you can pay by card.",
+     "hint": "Pay by card to post this box"
+    }
+   ],
+   [
+    {
+     "p": 19209182,
+     "f": "50 60",
+     "s": "晚上 ， 人群 从 高 高 的 门 下面 走 过 。",
+     "e": "At night the crowd walks beneath the tall gate.",
+     "hint": "A night crowd passing under a gate"
+    },
+    {
+     "p": 18083641,
+     "f": "45 50",
+     "s": "很 多 箱子 在 这儿 等 着 运输 。",
+     "e": "Lots of containers are waiting here to be transported.",
+     "hint": "Containers waiting to be transported"
+    },
+    {
+     "p": 12454763,
+     "f": "45 50",
+     "s": "这 辆 蓝色 的 小 车 是 用来 运 东西 的 。",
+     "e": "This little blue vehicle is for carrying things.",
+     "hint": "A little blue vehicle for carrying things"
+    }
+   ]
+  ]
+ },
+ "t6u6": {
+  "lead": {
+   "p": 16658835,
+   "f": "55 45"
+  },
+  "story": {
+   "p": 20285538,
+   "f": "45 55"
+  },
+  "pics": [
+   [
+    {
+     "p": 12823280,
+     "f": "50 50",
+     "s": "这些 台阶 一直 向上 ， 两 边 都 是 草 。",
+     "e": "These steps go up and up, with grass on both sides.",
+     "hint": "Steps leading upward between grass"
+    },
+    {
+     "p": 4046560,
+     "f": "55 45",
+     "s": "他 运用 手 和 脚 ， 在 墙 上 往 上 爬 。",
+     "e": "He uses his hands and feet to climb up the wall.",
+     "hint": "Using hands and feet on a climbing wall"
+    },
+    {
+     "p": 13131123,
+     "f": "45 55",
+     "s": "商店 里 放 着 几 个 漂亮 的 名牌 包 。",
+     "e": "A few beautiful designer bags are on display in the shop.",
+     "hint": "Designer bags on show in a shop"
+    }
+   ],
+   [
+    {
+     "p": 10977676,
+     "f": "50 50",
+     "s": "他们 背 着 包 ， 在 山 上 一 步 一 步 前进 。",
+     "e": "With packs on their backs, they advance step by step up the mountain.",
+     "hint": "Advancing up the mountain with rucksacks"
+    },
+    {
+     "p": 6711524,
+     "f": "50 55",
+     "s": "这 片 茶园 超级 大 ， 三 个 人 忙 不 过来 。",
+     "e": "This tea garden is super big; three people can hardly keep up.",
+     "hint": "Huge tea garden, only three workers"
+    },
+    {
+     "p": 10614535,
+     "f": "50 50",
+     "s": "雾 太 大 了 ， 三 个 人 看 不 清 前面 的 情景 。",
+     "e": "The fog is so thick that the three of them can't make out what lies ahead.",
+     "hint": "Three people, thick fog, nothing visible ahead"
+    }
+   ]
+  ]
+ }
+}

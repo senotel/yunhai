@@ -1,0 +1,25 @@
+/* The tab bar's lens (js/tabs.js). It rests as a quiet fill behind the current tab; held, it lifts out of the bar as clear glass.
+   Two skins cross-fade; the lens itself only ever moves and scales. */
+nav#tabs{touch-action:none;-webkit-touch-callout:none}
+nav#tabs::before{content:none}
+.tl{position:absolute;z-index:0;top:var(--pad);bottom:var(--pad);left:var(--pad);width:var(--cell);pointer-events:none;will-change:transform}
+.tl i{position:absolute;inset:0;border-radius:var(--r-full);will-change:transform}
+.tl i::before,.tl i::after{content:"";position:absolute;inset:0;border-radius:inherit;transition:opacity var(--d-base) var(--ease)}
+.tl i::before{background:light-dark(#11121412,#ffffff1f);box-shadow:inset 0 .5px 0 light-dark(#ffffffb3,#ffffff26)}
+/* lifted: a clear bead with a lit rim and its own shadow, brighter than the bar it left */
+.tl i::after{opacity:0;background:
+    radial-gradient(120% 95% at 50% -25%,light-dark(#fff,#ffffff70) 0,#0000 56%),
+    radial-gradient(90% 70% at 50% 128%,light-dark(#ffffffeb,#ffffff3d) 0,#0000 62%),
+    linear-gradient(light-dark(#ffffff70,#ffffff24),light-dark(#eef0f342,#ffffff12));
+  box-shadow:inset 0 0 0 1px light-dark(#ffffffeb,#ffffff4d),inset 0 1.5px 1px light-dark(#fff,#ffffffbf),inset 0 0 10px 1px light-dark(#1011142e,#00000073),inset 0 -7px 9px -7px light-dark(#fff,#ffffff8c),
+    0 0 0 .5px light-dark(#10111429,#000000b3),0 14px 26px -9px light-dark(#10111461,#000000eb),0 3px 7px -1px light-dark(#10111429,#00000085)}
+nav#tabs[data-hold] .tl i::before{opacity:0}nav#tabs[data-hold] .tl i::after{opacity:1}
+nav#tabs a{z-index:1;-webkit-user-drag:none;user-select:none;-webkit-user-select:none}
+nav#tabs a .ic,nav#tabs a span{transform:translateY(calc(var(--m,0)*-1.5px)) scale(calc(1 + var(--m,0)*.2));transform-origin:50% 60%}
+nav#tabs a span{transition:transform var(--d-slow) var(--spring)}
+nav#tabs a:active .ic{transform:translateY(calc(var(--m,0)*-1.5px)) scale(calc(1 + var(--m,0)*.2))}
+nav#tabs[data-hold] a .ic,nav#tabs[data-hold] a span{transition:none}
+nav#tabs[data-hold] a{color:var(--ink2)}nav#tabs[data-hold] a[data-over]{color:var(--tint)}
+nav#tabs a:focus-visible{outline-offset:-2px}
+/* something new in the inbox */
+#tabs a[data-new]::after{content:"";position:absolute;top:7px;left:calc(50% + 9px);width:8px;height:8px;border-radius:50%;background:var(--crimson)}
