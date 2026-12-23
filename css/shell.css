@@ -73,12 +73,12 @@
 /* ---------- Meeting a word: the character is the hero ---------- */
 .meet{display:grid;justify-items:start;padding-top:6px}
 .meet .pin{font-size:20px;font-weight:400;letter-spacing:.01em;color:var(--muted)}
-.meet h2{font:400 min(calc(80px*var(--z)),calc((100vw - 2*var(--gutter) - 8px)/var(--c,2)))/1.14 var(--zh);letter-spacing:.02em;margin:0 0 16px -.03em}
+.meet h2{font:400 min(calc(80px*var(--z)),calc((100vw - 2*var(--gutter) - 8px)/var(--c,2)))/1.14 var(--zh);letter-spacing:.02em;margin:0 0 14px -.03em}
 .meet h2 button{font:inherit;letter-spacing:inherit;border-radius:var(--r-sm);transform-origin:0 85%;animation:s-meet .75s var(--spring-soft) .2s backwards;transition:opacity var(--d-fast)}.meet h2 button:active,.meet h2 .on{opacity:.6}
 @keyframes s-meet{from{transform:scale(.82);opacity:0}}
 .meet .says{gap:10px}.meet .star{width:52px;height:52px;font-size:22px}
-.meet .gl{margin-top:26px;font-size:var(--t-xl);line-height:1.25;font-weight:500;letter-spacing:-.022em;text-wrap:balance}.meet .pos{margin-top:4px;font-size:15px}.meet .pos:empty{display:none}
-.eg{display:grid;gap:18px;padding-top:22px;border-top:.5px solid var(--line)}.eg .hero-pic{max-width:440px}.eg .hero-pic .scene{aspect-ratio:16/9;border-radius:var(--r-lg)}
+.meet .gl{margin-top:22px;font-size:var(--t-xl);line-height:1.25;font-weight:500;letter-spacing:-.022em;text-wrap:balance}.meet .pos{margin-top:4px;font-size:15px}.meet .pos:empty{display:none}
+.eg{display:grid;gap:14px;padding-top:18px;border-top:.5px solid var(--line)}.eg .hero-pic{max-width:440px}.eg .hero-pic .scene{aspect-ratio:2/1;border-radius:var(--r-lg)}
 .egl{display:flex;gap:12px;align-items:flex-start}.egl>div{flex:1}.egl .en{margin-top:8px;color:var(--ink2);line-height:1.45}.egl .lit{margin:2px 0 -8px}.egl>.say{margin-right:-4px}
 
 /* ---------- Reading pages: Teacher Talk, grammar, dialogue, story, speaking ---------- */

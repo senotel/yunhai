@@ -50,7 +50,7 @@ export function words() {
   main.innerHTML = `<div class="page words"><h1 class="big">Words</h1>
     <label class="search">${icon('search')}<input id="find" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Character, pinyin or English" aria-label="Search words" value="${esc(ui.q)}"><kbd aria-hidden="true">/</kbd><button class="clr" type="button" aria-label="Clear search" hidden>${icon('x')}</button></label>
     ${seg('Filter', 'filter', FILTERS, ui.f)}<div class="wres" aria-live="polite"></div><i class="tail" aria-hidden="true"></i></div>`;
-  const find = $('#find'), res = $(".wres"); let lim = 60, shown = [], raw = '', q = '';
+  const find = $('#find'), res = $(".wres"), fine = matchMedia('(hover:hover) and (pointer:fine)').matches; let lim = 60, shown = [], raw = '', q = '';
   const more = () => { if (lim >= shown.length || !$('.wl', res)) return; $('.wl', res).insertAdjacentHTML('beforeend', shown.slice(lim, lim += 80).map(x => row(x, raw, q)).join('')); };
   const paint = dir => {
     raw = find.value.trim().toLowerCase(); q = strip(raw); ui.q = find.value; lim = 60;
@@ -78,9 +78,10 @@ export function words() {
   $('.page .seg').onclick = e => { const b = e.target.closest('button'); if (b) pick(b.dataset.v); };
   res.onclick = e => {
     const b = e.target.closest('button'); if (!b) return;
-    if (b.dataset.q) { find.value = b.dataset.q; paint(); find.focus(); }
+    // on a phone a tap must not raise the keyboard: the field keeps focus only where there is a real one
+    if (b.dataset.q) { find.value = b.dataset.q; paint(); if (fine) find.focus(); }
     else if (b.matches('.wider')) $('.page .seg button').click();
-    else if (b.dataset.k) openWord(b.dataset.k);
+    else if (b.dataset.k) { if (!fine) find.blur(); openWord(b.dataset.k); }
   };
   // arrow keys walk the results; Enter in the field opens the best match
   $('.page').onkeydown = e => {
@@ -92,7 +93,7 @@ export function words() {
   };
   new IntersectionObserver(es => { if (es[0].isIntersecting) more(); }, { rootMargin: '600px' }).observe($('.tail'));
   paint();
-  if (matchMedia('(hover:hover) and (pointer:fine)').matches) find.focus({ preventScroll: true });
+  if (fine) find.focus({ preventScroll: true });
 }
 addEventListener('keydown', e => {
   const find = $('#find'), word = $('#sheet[open] .wnav');

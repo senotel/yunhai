@@ -79,7 +79,7 @@
 .key{min-height:62px;border-radius:var(--r-md);font:400 calc(26px*var(--z))/1 var(--zh);background:var(--solid);box-shadow:var(--sh-2),inset 0 -1.5px 0 light-dark(#11121412,#00000059);display:grid;place-items:center;transition:transform var(--d-base) var(--spring-soft),background var(--d-fast),color var(--d-fast),box-shadow var(--d-fast)}
 .key:active{transform:scale(.94);transition-duration:var(--d-press)}.key.used{background:var(--fill);box-shadow:none;color:var(--faint)}
 .key.del{grid-column:5;grid-row:1;background:var(--fill);box-shadow:none;color:var(--ink2);font-size:24px}.keys:has(>:nth-child(6)) .del{grid-row:1/span 2}.key.del:disabled{color:var(--faint)}
-.gap .ch:last-of-type{animation:pop var(--d-base) var(--spring-soft)}.spellq{display:grid;justify-items:center;gap:var(--sp-3)}
+.gap .ch:last-of-type{animation:pop var(--d-base) var(--spring-soft)}
 
 /* Writing and character parts */
 .pad{position:relative;width:min(300px,78vw);aspect-ratio:1;margin:auto;border-radius:var(--r-xl);background:var(--card);box-shadow:var(--sh-1);touch-action:none;overflow:hidden}.pad .grid{position:absolute;inset:0;stroke:var(--faint);stroke-width:.5;stroke-dasharray:2.4 2.4;fill:none}#ink{position:absolute;inset:0;cursor:crosshair}
@@ -88,7 +88,6 @@
 .kin{font-size:22px;margin:0 3px;display:inline-block;vertical-align:bottom}.eq{font-size:28px}
 
 /* ---- pieces of the teaching screens (word, grammar, talk, dialogue, story, speak) ---- */
-.nw{display:grid;justify-items:center;gap:6px;padding:12px 0;text-align:center}.nw h2{font:500 calc(56px*var(--z))/1.2 var(--zh)}.nw .says{margin-top:10px;gap:14px}.nw .star{width:52px;height:52px;border-radius:19px;font-size:22px}.nwb hr{border:0;border-top:.5px solid var(--line);margin:16px 0}.nwb .lit{margin:6px 0 -10px 56px}
 .tag{display:inline-block;padding:2px 9px;border-radius:var(--r-xs);font-size:13px;font-weight:500;background:var(--fill);color:var(--ink2)}
 .passage{padding:18px 20px;border-radius:var(--r-lg);background:var(--card);box-shadow:var(--sh-1);width:100%}.plainp{background:none;box-shadow:none;padding:0}.tr2{display:block;margin:8px 0 -8px -10px;width:44px;height:44px;padding:11px;color:var(--muted);font-size:18px}
 .wordhead{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:14px}.wordhead h2,.wordcard h2{font:500 52px/1.15 var(--zh)}.inner .wordhead,.wordhead.big{justify-content:flex-start}.wordhead.big{padding:10px 0;font-size:calc(40px*var(--z))}.wordhead.big .face small{font-size:.45em}.wordhead u{text-decoration-color:var(--tint);text-decoration-thickness:4px;text-underline-offset:9px}
@@ -97,8 +96,6 @@
 .sent{display:flex;gap:12px;align-items:flex-start}.sent .says{flex-direction:column;flex:none}.sent .en{margin-top:5px}
 .card.big{padding:26px 22px}.card.big .en{margin-top:12px}.card.big .says{margin-top:14px}
 .orbplay{position:relative;width:92px;height:92px;border-radius:50%;display:grid;place-items:center;font-size:34px;color:var(--ink);transition:transform .35s var(--spring)}.orbplay:active,.orbplay.on{transform:scale(1.08)}.is-speak .ears{justify-content:center}.heard{text-align:center;font-size:18px}
-.pat{font-size:26px;font-weight:500;margin-bottom:8px}.ttl{font-size:30px}.ttl+.sub{margin-top:-10px;font-size:18px}
-.exs{display:grid;gap:10px}.exs>div{display:flex;gap:12px;padding:16px;border-radius:var(--r-lg);background:var(--card);box-shadow:var(--sh-1)}.mk{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:12px;flex:none;color:var(--on-good);background:var(--good-fill)}.nox .mk{background:var(--bad-fill);color:var(--on-bad)}.exs .sent{flex:1;flex-direction:row-reverse;justify-content:space-between}
 .tale{display:grid;gap:8px}.para{padding:12px 14px;margin:0 -14px;border-radius:22px;transition:background .3s}.para.on{background:var(--fill)}.para .en{display:none;margin-top:6px}.tale .zh{row-gap:10px}.play .tr.btn{align-self:flex-start;min-height:44px;font-size:15px;padding:0 18px}
 .deckbar{display:flex;gap:6px}.deckbar .pl{width:54px;height:54px;margin:-4px 0;font-size:22px}
 .chat{display:grid;gap:18px}.chat .turn{display:grid;justify-items:start;gap:6px;max-width:88%;animation:pop .45s var(--spring);transform-origin:0 0}.chat .turn.me{justify-self:end;justify-items:end;transform-origin:100% 0}.who{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--muted)}.me .who{flex-direction:row-reverse}.av{width:44px}

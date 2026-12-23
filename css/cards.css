@@ -75,6 +75,8 @@ body:has(.deck,.dend) :is(#tabs,.brand){display:none!important}
 .fan{position:relative;height:176px;margin:6px 0 14px}.fan i{position:absolute;left:50%;top:14px;width:118px;height:150px;margin-left:-59px;border-radius:22px;background:var(--solid);box-shadow:var(--sh-2);display:grid;place-items:center;font-style:normal;transform-origin:50% 135%;animation:fan .9s var(--settle) backwards}
 .fan .m3{rotate:-13deg;background:color-mix(in srgb,var(--solid),var(--paper) 50%)}.fan .m2{rotate:11deg;background:color-mix(in srgb,var(--solid),var(--paper) 28%)}.fan .m1{rotate:-1.5deg}@keyframes fan{from{rotate:0deg}}
 .fan b{font:400 38px/1 var(--zh)}.fan b.n3{font-size:31px}.fan b.n4,.fan b.n5,.fan b.n6{font-size:24px}
+/* short phones: a smaller fan, so Start is never under the tab bar */
+@media(max-height:780px){.fan{scale:.78;transform-origin:50% 0;margin-bottom:-25px}}
 .dueh{text-align:center}.dueh b{display:block;font-size:76px;line-height:1;font-weight:500;letter-spacing:-.055em}.dueh span{font-size:var(--t-xl);line-height:1.25;font-weight:500;letter-spacing:-.025em}
 .say1{margin:4px auto 26px;max-width:30ch;text-align:center;color:var(--muted);text-wrap:balance}
 .setup .begin{margin:14px 0 30px}.setup .nodes em.n{white-space:nowrap}
