@@ -101,6 +101,15 @@ export const today = (t = Date.now()) => {
   const d = new Date(t);
   return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
 };
+// A stop is finished. done[id] = { t: when last finished, s: best score, g: 1 and gt: when, once it was passed again on a later day }.
+// The second pass only counts from the next day on: the same day adds little to memory. A counted pass makes the stop "strong".
+export function stopDone(id, score, now = Date.now()) {
+  const old = state.done[id], counted = !!old && !old.g && score >= 60 && today(old.t) !== today(now);
+  state.done[id] = { ...old, t: now, s: Math.max(score, old?.s || 0), ...(counted ? { g: 1, gt: now } : {}) };
+  return { counted };
+}
+// whether passing this finished stop again today would count
+export const repeatCounts = (id, now = Date.now()) => { const d = state.done[id]; return !!d && !d.g && today(d.t) !== today(now); };
 export function countReview() { state.days[today()] = (state.days[today()] || 0) + 1; }
 export function setOption(k, v) { state.opt[k] = v; state.opt.t = Date.now(); save(); }
 

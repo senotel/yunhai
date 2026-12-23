@@ -1,12 +1,19 @@
 // The Learn tab: one road per unit, one stop per step. Each unit opens with its photograph, hung like a print above the road; nothing else stands beside it.
-import { state } from './store.js';
+import { state, repeatCounts } from './store.js';
 import { NODES } from './exercises.js';
 import { icon } from './icons.js';
 import { hasPlace } from './player.js';
+import { stashed } from './learn-memory.js';
+import { chime } from './audio.js';
 import { $, $$, D, main, esc, photo, thumb, medal, loadTheme, nodeOf, nodeIds, nodeTitle, done, nextId, xp, streak } from './core.js';
 
 const STEP = 112, wideQ = matchMedia('(min-width:700px)');
-let section = 0, last = null, lastXp = null, G, TH = {};
+let section = 0, last = null, lastXp = null, G, TH = {}, seen = null;
+// The ring round a coin says how much of the stop is done: part way while a place is saved, full once finished,
+// gold once it was passed again on a later day. p0 is where a ring that is about to fill starts from.
+const share = id => { if (done(id)) return 1; const r = stashed(id); return r ? Math.max(.06, Math.min(.94, r.i / r.q.length)) : 0; };
+const ring = (p, tip) => p || tip ? `<svg class="rg" viewBox="0 0 100 100" aria-hidden="true"><circle class="tk" cx="50" cy="50" r="46"/><circle class="fl" cx="50" cy="50" r="46" pathLength="1" style="stroke-dashoffset:${(1 - p).toFixed(3)}"/>${tip ? '<circle class="tp" cx="50" cy="50" r="46" pathLength="1"/>' : ''}</svg>` : '';
+const reduce = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
 export const home = () => { section = 0; };
 wideQ.addEventListener('change', () => { if ($('.learn')) learn(); });
 
@@ -14,7 +21,7 @@ wideQ.addEventListener('change', () => { if ($('.learn')) learn(); });
 const curve = (a, b) => { const m = (a.y + b.y) / 2; return `M${a.x} ${a.y}C${a.x} ${m} ${b.x} ${m} ${b.x} ${b.y}`; };
 const lane = (cls, d, attr = '') => d ? `<g class="${cls}"><path class="w" d="${d}"${attr}/><path d="${d}"${attr}/></g>` : '';
 const count = u => nodeIds(u).filter(done).length;
-function road(t, now, from) {
+function road(t, now, from, fx) {
   const { W, A } = G, C = W / 2, HEAD = W / 2 + 168, stops = [], heads = [], cu = now ? D.unit[now.split('.')[0]].i : 1e9; let y = 0;
   t.units.forEach((u, k) => {
     heads.push({ u, y }); y += HEAD;
@@ -24,12 +31,14 @@ function road(t, now, from) {
   const pairs = stops.slice(1).map((s, i) => [stops[i], s]).filter(p => p[0].u === p[1].u), at = id => stops.find(s => s.id === id), here = at(now), was = from && at(from);
   const isNew = p => was && p[0] === was && p[1] === here, walked = p => done(p[0].id) && (done(p[1].id) || p[1].id === now);
   const side = s => s.x > C ? -1 : 1, twigs = stops.filter(s => s.u.c && s.n.n === 'l3');
-  return `<div class="path" style="width:${W}px;height:${y + 20}px">
+  // fx: the stop whose ring is about to fill. It keeps its old look until the ring closes.
+  const cls = id => { const d = state.done[id]; return fx?.id === id ? (fx.gold ? ' done strong' : '') + ' fresh' : d ? ' done' + (d.g ? ' strong' : '') : ''; }, rg = id => fx?.id === id ? ring(fx.gold ? 1 : fx.p0, true) : ring(share(id));
+  return `<div class="path" style="width:${W}px;height:${y + 20}px${fx ? ';--rdd:1.5s' : ''}">
     <svg class="road" viewBox="0 0 ${W} ${y + 20}" aria-hidden="true">${lane('rd-a', pairs.map(p => curve(...p)).join('') + twigs.map(s => `M${s.x} ${s.y}h${side(s) * 78}`).join(''))}${lane('rd-g', pairs.filter(p => walked(p) && !isNew(p)).map(p => curve(...p)).join(''))}${lane('rd-g rd-n', pairs.filter(isNew).map(p => curve(...p)).join(''), ' pathLength="1"')}</svg>
     ${heads.map(h => { const n = count(h.u), all = n === NODES.length; return `<div class="uh${h.u.i > cu ? ' far' : ''}" style="top:${h.y}px" data-u="${h.u.id}">${photo(h.u.pic, '', 'two')}<h2><small class="num${all ? ' gilt' : ''}">${all ? icon('medal') : ''}Chapter ${h.u.i + 1}${all ? ' · Complete' : ''}</small>${esc(h.u.en)}<span lang="zh-CN">${esc(h.u.zh)}</span></h2></div>`; }).join('')}
     ${here ? `<i class="ymark" style="top:${here.y}px;left:${here.x}px"></i>` : ''}
-    ${stops.map(r => `<button class="stop${done(r.id) ? ' done' : ''}${r.id === now ? was ? ' soon' : ' here' : ''}" style="top:${r.y}px;left:${r.x}px" data-id="${r.id}" aria-label="${esc(nodeTitle(r.u, r.n))}${done(r.id) ? ', done' : r.id === now ? ', your next stop' : ''}"><i class="sw"></i><span class="sc">${icon(r.n.ic || r.n.type)}</span></button>`).join('')}
-    ${twigs.map(r => `<button class="stop twig${done(r.u.id + '.c') ? ' done' : ''}" style="top:${r.y}px;left:${r.x + side(r) * 78}px" data-id="${r.u.id}.c" aria-label="Chinese characters: ${esc(r.u.c)}${done(r.u.id + '.c') ? ', done' : ''}"><i class="sw"></i><span class="sc" lang="zh-CN">${esc(r.u.c[0])}</span></button>`).join('')}
+    ${stops.map(r => `<button class="stop${cls(r.id)}${r.id === now ? was ? ' soon' : ' here' : ''}" style="top:${r.y}px;left:${r.x}px" data-id="${r.id}" aria-label="${esc(nodeTitle(r.u, r.n))}${done(r.id) ? ', done' : r.id === now ? ', your next stop' : ''}"><i class="sw"></i><span class="sc">${icon(r.n.ic || r.n.type)}</span>${rg(r.id)}</button>`).join('')}
+    ${twigs.map(r => `<button class="stop twig${cls(r.u.id + '.c')}" style="top:${r.y}px;left:${r.x + side(r) * 78}px" data-id="${r.u.id}.c" aria-label="Chinese characters: ${esc(r.u.c)}${done(r.u.id + '.c') ? ', done' : ''}"><i class="sw"></i><span class="sc" lang="zh-CN">${esc(r.u.c[0])}</span>${rg(r.u.id + '.c')}</button>`).join('')}
     <div class="bubble-host"></div></div>`;
 }
 // what waits after the last stop of a unit (16 units, six chapters in each; in the code a unit is a theme, a chapter a unit)
@@ -53,18 +62,24 @@ export function learn() {
   const now = nextId(), u = now && D.unit[now.split('.')[0]], st = streak(), pts = xp(); section ||= u ? u.th : D.outline.at(-1).n;
   const t = D.outline.find(x => x.n === section), nx = D.outline[D.outline.indexOf(t) + 1];
   // coming back with a stop newly finished: the road and the marker move on once
-  const from = last && last !== now && done(last) && u?.th === section && D.unit[last.split('.')[0]].th === section && !matchMedia('(prefers-reduced-motion:reduce)').matches ? last : null, up = lastXp !== null && pts > lastXp;
+  const from = last && last !== now && done(last) && u?.th === section && D.unit[last.split('.')[0]].th === section && !reduce() ? last : null, up = lastXp !== null && pts > lastXp;
   last = now; lastXp = pts;
+  // what changed since the path was last drawn: a stop just finished, or just passed again on a later day
+  const cur = {}; for (const v of t.units) for (const id of nodeIds(v)) cur[id] = { p: share(id), g: state.done[id]?.g ? 1 : 0 };
+  const ids = seen && !reduce() ? Object.keys(cur).filter(id => seen[id]) : [], fid = ids.find(id => cur[id].p === 1 && seen[id].p < 1) || ids.find(id => cur[id].g && !seen[id].g);
+  const fx = fid ? { id: fid, gold: seen[fid].p === 1, p0: seen[fid].p === 1 ? 0 : seen[fid].p } : null; seen = { ...seen, ...cur };
   main.innerHTML = `<div class="learn"><header class="hud"><button class="badge glass" aria-haspopup="dialog" aria-expanded="false" aria-label="Unit ${t.n}, ${esc(t.en)}. Open the course"><span class="num"><i>${esc(t.en)}</i><b>Unit ${t.n}</b></span>${icon('down')}</button><span class="sp"></span>
     <a href="#streak" class="chip glass c-fl${st ? '' : ' cold'}" aria-label="Streak: ${st} day${st === 1 ? '' : 's'} in a row">${icon('flame')}${st}</a><a href="#xp" class="chip glass c-xp${up ? ' up' : ''}" aria-label="${pts} experience points">${icon('bolt')}${pts.toLocaleString()}</a></header>
     <div class="utitle"><small class="num">HSK 3.0 · Level 5 · Unit ${t.n} of ${D.outline.length}</small><h1>${esc(t.en)}</h1><p lang="zh-CN">${esc(t.zh)}</p></div>
-    ${road(t, now, from)}${finish(t, nx)}${aside(t, now, u)}
+    ${road(t, now, from, fx)}${finish(t, nx)}${aside(t, now, u)}
     ${u ? `<button class="round tohere off" aria-label="Go to your place">${icon('down')}</button>` : ''}</div>`;
   const go = n => { section = n; learn(); scrollTo(0, 0); };
   $('.badge').onclick = () => course(go);
   // the pill never cuts a name short: it carries the unit's name where the whole name fits, and "Unit N" where it does not
   const fit = () => { const b = $('.badge'); if (!b) return removeEventListener('resize', fit); b.classList.remove('short'); const sp = $('span', b); b.classList.toggle('short', sp.scrollWidth > sp.clientWidth + 1); };
   fit(); addEventListener('resize', fit); document.fonts?.ready.then(fit);
+  // the pills beside it never give way: when a number grows, the name is measured again
+  if (self.ResizeObserver) { const ro = new ResizeObserver(fit); $$('.hud .chip').forEach(c => ro.observe(c)); ro.observe($('.hud')); }
   if ($('.nextsec')) $('.nextsec').onclick = () => go(nx.n);
   $('.ulist').onclick = e => { const b = e.target.closest('[data-u]'); if (b) $(`.uh[data-u="${b.dataset.u}"]`).scrollIntoView({ behavior: 'smooth' }); };
   const path = $('.path');
@@ -80,11 +95,24 @@ export function learn() {
     scrollTo(0, first ? 0 : Math.max(0, mid()));
     for (let i = 0; !first && i < 4 && scrollY; i++) { const cut = $$('.utitle>*,.uh h2').find(el => { const r = el.getBoundingClientRect(); return r.bottom > 0 && r.top < 96; }); if (!cut) break; scrollBy(0, cut.getBoundingClientRect().top - 104); }
   }
+  // A stop was just finished: its coin is brought into view, the ring sweeps round from the top (or on from where it stood) and closes,
+  // the coin gives one press and takes its done look; only then does the road fill and the dish move on.
+  const fel = fx && $(`.stop[data-id="${fx.id}"]`), wait = fel ? 1500 : 0;
+  if (fel) {
+    const y = fel.getBoundingClientRect().top + scrollY - innerHeight * .42, T = 900, D0 = 280, ease = 'cubic-bezier(.2,.7,.2,1)', fl = $('.fl', fel), tp = $('.tp', fel);
+    scrollTo(0, Math.max(0, y));
+    fl.animate({ strokeDashoffset: [1 - fx.p0, 0] }, { duration: T, delay: D0, easing: ease, fill: 'both' });
+    tp.animate({ strokeDashoffset: [-fx.p0, -1] }, { duration: T, delay: D0, easing: ease, fill: 'both' }); // a dot riding the leading end
+    tp.animate({ opacity: [0, 1, 1, 0], offset: [0, .08, .8, 1] }, { duration: T, delay: D0, fill: 'both' });
+    setTimeout(() => { if (fel.isConnected) chime('yes'); }, D0);
+    setTimeout(() => { if (!fel.isConnected) return; fel.classList.remove('fresh'); fel.classList.add('done', 'pop'); }, D0 + T - 120);
+    if (here && here !== fel) setTimeout(() => { if (here.isConnected) scrollTo({ top: Math.max(0, mid()), behavior: 'smooth' }); }, wait - 150);
+  }
   if (from && here) {
-    // the ring rolls along the stretch of road that was just walked
-    const p = $('.rd-n path'), n = p.getTotalLength(), end = p.getPointAtLength(n);
-    $('.ymark').animate(Array.from({ length: 25 }, (_, i) => { const q = p.getPointAtLength(n * i / 24); return { translate: `${q.x - end.x}px ${q.y - end.y}px` }; }), { duration: 700, delay: 750, easing: 'cubic-bezier(.6,0,.3,1)', fill: 'backwards' });
-    setTimeout(() => { if (here.isConnected) here.className = 'stop here land'; }, 1300);
+    // the dish rolls along the stretch of road that was just walked (between chapters there is no stretch: it is simply there)
+    const p = $('.rd-n path'), n = p?.getTotalLength(), end = p?.getPointAtLength(n);
+    if (p) $('.ymark').animate(Array.from({ length: 25 }, (_, i) => { const q = p.getPointAtLength(n * i / 24); return { translate: `${q.x - end.x}px ${q.y - end.y}px` }; }), { duration: 700, delay: 750 + wait, easing: 'cubic-bezier(.6,0,.3,1)', fill: 'backwards' });
+    setTimeout(() => { if (here.isConnected) here.className = 'stop here land'; }, 1300 + wait);
   }
   if (jump) {
     jump.onclick = () => { if (here) scrollTo({ top: mid(), behavior: 'smooth' }); else go(u.th); };
@@ -117,10 +145,11 @@ function bubble(el) {
   const ws = n.type === 'lesson' && TH[u.th]?.units.find(v => v.id === u.id)?.lessons[+n.n[1] - 1]?.words;
   const title = n.type === 'talk' || n.type === 'story' ? esc(nodeTitle(u, n)) : n.type === 'characters' ? `<span lang="zh-CN">${esc([...u.c].join(' '))}</span>` : ws ? `<span class="ws" lang="zh-CN">${ws.map(k => esc(D.byKey[k]?.w || k)).join(' ')}</span>` : esc(u.en);
   // three levels: the stop's name, what is in it (its words or title; otherwise what it is for), then one line: its purpose or how it went
-  const own = n.type === 'talk' || n.type === 'story' || n.type === 'characters' || ws, state1 = d ? `Done, best ${d.s ?? 100}%` : el.matches('.here,.soon') ? 'Your next stop' : 'Not started';
+  const own = n.type === 'talk' || n.type === 'story' || n.type === 'characters' || ws, state1 = d ? (d.g ? `Strong. Passed twice, best ${d.s ?? 100}%` : `Done, best ${d.s ?? 100}%. ${repeatCounts(id) ? 'A second pass today makes it strong' : 'A second pass counts from tomorrow'}`) : el.matches('.here,.soon') ? 'Your next stop' : 'Not started';
   b.className = 'bub1'; b.dataset.for = id; b.style.top = parseFloat(el.style.top) + (el.matches('.twig') ? 40 : 62) + 'px'; b.style.left = bx + 'px'; b.style.setProperty('--x', x - bx + 'px');
-  b.innerHTML = `<small>${icon(n.ic || n.type)}${esc(n.t)}</small><b>${own ? title : esc(n.job)}</b><span class="num">${own && !d ? esc(n.job) : state1}</span><a class="btn" href="#${id}">${hasPlace(id) ? 'Carry on' : d ? 'Practise again' : 'Start'}</a>`;
+  b.innerHTML = `<small>${icon(n.ic || n.type)}${esc(n.t)}</small><b>${own ? title : esc(n.job)}</b><span class="num">${own && !d ? esc(n.job) : state1}</span><a class="btn" href="#${id}">${hasPlace(id) ? 'Carry on' : d ? `Again${d.g ? '' : '<em class="num">1 of 2</em>'}` : 'Start'}</a>`;
   $('.bubble-host').replaceChildren(b); el.classList.add('sel');
-  const r = b.getBoundingClientRect(), low = r.bottom - (innerHeight - 104); if (low > 0) scrollBy({ top: low, behavior: 'smooth' });
+  // the whole bubble, button included, always ends clear of the tab bar (the bar is hidden on wide screens' side layout only if absent)
+  const r = b.getBoundingClientRect(), bar = $('#tabs')?.getBoundingClientRect(), floor = (bar && bar.height ? bar.top : innerHeight) - 14, low = r.bottom - floor; if (low > 0) scrollBy({ top: low, behavior: reduce() ? 'auto' : 'smooth' });
   $('a', b).focus({ preventScroll: true });
 }

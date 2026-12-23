@@ -17,13 +17,16 @@ const han = /\p{Script=Han}/u;
 let IX = null;
 const index = () => IX ||= D.words.map(w => ({ w, f: strip(w.p), g: w.g.toLowerCase() }));
 // the same search, for other pages: the best matches first
-export const findWords = text => { const raw = text.trim().toLowerCase(), q = strip(raw); return raw ? index().map(x => [rank(x, raw, q), x]).filter(a => a[0] < 9).sort((a, b) => a[0] - b[0]).map(a => a[1].w) : []; };
+// everyday words for the ones the glosses use
+const ALIAS = { grandma: 'grandmother', granny: 'grandmother', gran: 'grandmother', nan: 'grandmother', grandpa: 'grandfather', grandad: 'grandfather', granddad: 'grandfather', mum: 'mother', mom: 'mother', mummy: 'mother', dad: 'father', daddy: 'father', kid: 'child', kids: 'children', tv: 'television', phone: 'telephone', bike: 'bicycle', fridge: 'refrigerator' };
+const best = (x, raw, q) => { const a = ALIAS[raw]; return a ? Math.min(rank(x, raw, q), rank(x, a, strip(a)) + .2) : rank(x, raw, q); };
+export const findWords = text => { const raw = text.trim().toLowerCase(), q = strip(raw); return raw ? index().map(x => [best(x, raw, q), x]).filter(a => a[0] < 9).sort((a, b) => a[0] - b[0]).map(a => a[1].w) : []; };
 // Lower is better; 9 is no match. Whole word, then word start, then anywhere.
 function rank(x, raw, q) {
   if (han.test(raw)) { const i = x.w.w.indexOf(raw); return i < 0 ? 9 : x.w.w === raw ? 0 : i ? 2 : 1; }
   let r = 9; const i = q ? x.f.indexOf(q) : -1, j = x.g.indexOf(raw);
   if (!i) r = x.f === q ? 0 : 1; else if (i > 0 && q.length > 1) r = 6;
-  if (j >= 0) r = Math.min(r, x.g.split(/[;,] ?/).includes(raw) ? .5 : /[a-z]/.test(x.g[j - 1] || ' ') ? 5 : 3);
+  if (j >= 0) r = Math.min(r, x.g.split(/[;,] ?/).includes(raw) ? .5 : /[a-z]/.test(x.g[j - 1] || ' ') ? 7 : 3); // inside an English word ranks below any pinyin match
   return r;
 }
 const mk = (s, i, n) => i < 0 || !n ? esc(s) : esc(s.slice(0, i)) + '<mark>' + esc(s.slice(i, i + n)) + '</mark>' + esc(s.slice(i + n));
@@ -61,7 +64,7 @@ export function words() {
   const paint = dir => {
     raw = find.value.trim().toLowerCase(); q = strip(raw); ui.q = find.value; lim = 60;
     const f = ui.f, pass = x => !f || (f === 'star' ? starred(x.w.k) : !!state.cards[x.w.k] === (f === 'met'));
-    const all = raw ? index().map(x => [rank(x, raw, q), x]).filter(a => a[0] < 9).sort((a, b) => a[0] - b[0]).map(a => a[1]) : index();
+    const all = raw ? index().map(x => [best(x, raw, q), x]).filter(a => a[0] < 9).sort((a, b) => a[0] - b[0]).map(a => a[1]) : index();
     shown = all.filter(pass); hits = shown.map(x => x.w.k); $('.clr').hidden = !raw;
     const n = shown.length.toLocaleString(), one = shown.length === 1;
     let html = '';

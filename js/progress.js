@@ -14,7 +14,7 @@ const xpOf = d => 10 + (d.g ? 5 : 0);
 export function stopsByDay(rv = false) {
   const out = {};
   if (rv) for (const [id, d] of Object.entries(state.done)) if (id.startsWith('rv.') && d?.t) (out[dayKey(d.t)] ||= []).push({ id, t: d.t, xp: 10, rv: true });
-  for (const [id, d] of Object.entries(state.done)) { const [u] = id.split('.'); if (D.unit[u] && nodeOf(id) && d?.t) (out[dayKey(d.t)] ||= []).push({ id, t: d.t, xp: xpOf(d) }); }
+  for (const [id, d] of Object.entries(state.done)) { const [u] = id.split('.'); if (D.unit[u] && nodeOf(id) && d?.t) { (out[dayKey(d.t)] ||= []).push({ id, t: d.t, xp: 10 }); if (rv && d.g) (out[dayKey(d.gt || d.t)] ||= []).push({ id, t: d.gt || d.t, xp: 5, again: true }); } }
   for (const k in out) out[k].sort((a, b) => a.t - b.t);
   return out;
 }
@@ -109,9 +109,9 @@ export function xpPage() {
       <p>${left > 0 ? `${left.toLocaleString()} XP to finish this unit.` : 'Every stop in the course is finished.'} The road is ${whole.toLocaleString()} XP in ${D.outline.length} units.</p></section>
     <h3>How XP is earned</h3>
     <ul class="nodes facts"><li><div><i class="sq">${icon('flag')}</i><span><b>Finish a stop</b><small>Every lesson, practice, talk and story on the road.</small></span><em class="n">10 XP</em></div></li>
-      <li><div><i class="sq">${icon('redo')}</i><span><b>Practise a stop again</b><small>Good for memory and for the streak. XP is given once.</small></span><em class="n">0 XP</em></div></li>
+      <li><div><i class="sq">${icon('redo')}</i><span><b>Pass a stop again on a later day</b><small>Once for each stop. The same day counts for the streak only.</small></span><em class="n">5 XP</em></div></li>
       <li><div><i class="sq">${icon('cards')}</i><span><b>Clear your due cards</b><small>Once a day, when nothing due is left.</small></span><em class="n">10 XP</em></div></li></ul>
-    <h3>Recent</h3>${recent.length ? `<ul class="nodes xp-log">${recent.map(s => { const [n, u] = stopName(s.id), k = dayKey(s.t); return `<li><div><span><b>${esc(n)}</b><small>${esc(u.en)} · ${k === now ? 'Today' : GB(k, { day: 'numeric', month: 'short' })}</small></span><em class="n">+${s.xp}</em></div></li>`; }).join('')}</ul>` : `<div class="card empty"><p>Nothing yet. Your first stop is worth 10 XP.</p><a class="btn main small" href="#learn">Start learning</a></div>`}</div></div></div>`;
+    <h3>Recent</h3>${recent.length ? `<ul class="nodes xp-log">${recent.map(s => { const [n, u] = stopName(s.id), k = dayKey(s.t); return `<li><div><span><b>${esc(n)}${s.again ? ', again' : ''}</b><small>${esc(u.en)} · ${k === now ? 'Today' : GB(k, { day: 'numeric', month: 'short' })}</small></span><em class="n">+${s.xp}</em></div></li>`; }).join('')}</ul>` : `<div class="card empty"><p>Nothing yet. Your first stop is worth 10 XP.</p><a class="btn main small" href="#learn">Start learning</a></div>`}</div></div></div>`;
   const bars = $('.xw-bars');
   const paint = dir => {
     const ks = [...Array(7)].map((_, i) => numKey(wk + i)), vs = ks.map(of), max = Math.max(50, ...vs), sum = vs.reduce((a, b) => a + b, 0);

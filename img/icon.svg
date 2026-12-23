@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="t"><title id="t">Yunhai</title>
+<style>
+svg{--b1:#fff;--b2:#e4e6ea;--c:#fff;--co:.95;--cs:#aeb4bf;--so:.6;--m1:#3a3a3f;--m2:#0b0b0d;--h:#fff;--ho:.22;--d:#000;--do:.22;--e:#000;--eo:.08}
+@media(prefers-color-scheme:dark){svg{--b1:#232327;--b2:#050506;--c:#fff;--co:.13;--cs:#000;--so:.45;--m1:#fff;--m2:#b9bac2;--h:#fff;--ho:.9;--d:#000;--do:.6;--e:#fff;--eo:.14}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="var(--b1)"/><stop offset="1" stop-color="var(--b2)"/></linearGradient>
+<linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="0" y1="8" x2="0" y2="56"><stop stop-color="var(--m1)"/><stop offset="1" stop-color="var(--m2)"/></linearGradient>
+<linearGradient id="sheen" gradientUnits="userSpaceOnUse" x1="0" y1="8" x2="0" y2="56"><stop stop-color="var(--h)" stop-opacity="var(--ho)"/><stop offset=".6" stop-color="var(--h)" stop-opacity="0"/></linearGradient>
+<clipPath id="sq"><rect width="512" height="512" rx="116"/></clipPath>
+<filter id="f1" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="20"/></filter>
+<filter id="f2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
+<filter id="f3" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.6"/></filter>
+</defs>
+<g clip-path="url(#sq)">
+<rect width="512" height="512" fill="url(#bg)"/>
+<g filter="url(#f1)" fill="var(--cs)" opacity="var(--so)"><ellipse cx="120" cy="486" rx="150" ry="52"/><ellipse cx="392" cy="492" rx="170" ry="56"/></g>
+<g filter="url(#f2)" fill="var(--c)" opacity="var(--co)"><circle cx="70" cy="452" r="62"/><circle cx="168" cy="470" r="74"/><circle cx="270" cy="462" r="58"/><circle cx="362" cy="474" r="80"/><circle cx="462" cy="450" r="66"/><rect y="470" width="512" height="60"/></g>
+<g transform="translate(86 62) scale(5.3125)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g stroke="var(--d)" stroke-opacity="var(--do)" stroke-width="5.75" filter="url(#f3)" transform="translate(0 2.2)"><path d="M22.5 12H41.5M6 26H58M31 26L16.29 47.85Q13.5 52 18.5 52H47A8 8 0 1 0 41.97 37.78A9 9 0 0 0 27.24 31.58"/></g>
+<g stroke="url(#ink)" stroke-width="5.75"><path d="M22.5 12H41.5M6 26H58M31 26L16.29 47.85Q13.5 52 18.5 52H47A8 8 0 1 0 41.97 37.78A9 9 0 0 0 27.24 31.58"/></g>
+<g stroke="url(#sheen)" stroke-width="3.4" transform="translate(0 -.55)"><path d="M22.5 12H41.5M6 26H58M31 26L16.29 47.85Q13.5 52 18.5 52H47A8 8 0 1 0 41.97 37.78A9 9 0 0 0 27.24 31.58"/></g>
+</g>
+</g>
+<rect x="1" y="1" width="510" height="510" rx="115" fill="none" stroke="var(--e)" stroke-opacity="var(--eo)" stroke-width="2"/>
+</svg>

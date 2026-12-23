@@ -31,7 +31,7 @@ body:has(.deck,.dend) #snack,.playing #snack{bottom:max(20px,env(safe-area-inset
 .cd.rd span{box-shadow:inset 0 0 0 1.5px var(--faint)}
 .cd.now span{box-shadow:0 0 0 2px var(--card),0 0 0 4px var(--tint)}.cd.now.l0{color:var(--tint);font-weight:500}
 .cd[aria-pressed=true]:not(.now) span{box-shadow:0 0 0 2px var(--card),0 0 0 4px var(--ink)}
-.cd:focus-visible{outline:0}.cd:focus-visible span{outline:2.5px solid var(--tint);outline-offset:3px}
+.cd:focus-visible{outline:0}.cd:focus-visible span{outline:2.5px solid var(--ink);outline-offset:3px}
 .cal-k{display:flex;align-items:center;justify-content:flex-end;gap:5px;margin:8px 6px 0;font-size:var(--t-xs);color:var(--muted)}.cal-k i{width:12px;height:12px;border-radius:4px}.cal-k .l0{box-shadow:inset 0 0 0 1px var(--fill2)}.cal-k span:first-child{margin-right:3px}.cal-k span:last-child{margin-left:3px}
 .cal-d{margin:12px 8px 0;padding-top:14px;border-top:.5px solid var(--line);min-height:62px}
 .cal-dh{display:flex;justify-content:space-between;align-items:baseline;gap:12px}.cal-dh b{font-weight:500;letter-spacing:-.01em}.cal-dh span{color:var(--ink2);font-size:15px;white-space:nowrap}
