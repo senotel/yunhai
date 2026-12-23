@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { stepsFor, again, alike, close, flat, tells, isPunct, asks, NODES, CHARS, EAR, TIER, SHOWN, WORDY } from '../js/exercises.js';
+import { stepsFor, again, alike, close, flat, tells, isPunct, asks, reads, picOf, NODES, CHARS, EAR, TIER, SHOWN, WORDY } from '../js/exercises.js';
 // The whole content suite. It is run in four parts by the *.test.js files beside it so that they run side by side:
 // 0, 1, 2 = the stop-by-stop check of every third chapter (the slow one); 'rest' = every other test. Together: every check, once.
 export default function suite(PART) {
@@ -72,11 +72,25 @@ function checkStep(s, u, th, where, taught) {
     const ws = s.ks.map(k => byKey[k]);
     assert.ok(ws.length >= 3 && ws.length <= 5 && ws.every(Boolean), where); assert.deepEqual(sorted(s.right), sorted(s.ks), where);
     uniq(ws.map(v => v.w), where); uniq(ws.map(v => flat(v.p)), where + ' (sounds)');
-    ws.forEach((a, i) => ws.slice(i + 1).forEach(b => assert.ok(!twin(a, b), `${where}: ${a.w} and ${b.w} are twins`)));
+    if (!s.tw) ws.forEach((a, i) => ws.slice(i + 1).forEach(b => assert.ok(!twin(a, b), `${where}: ${a.w} and ${b.w} are twins`)));
     ws.forEach((a, i) => ws.slice(i + 1).forEach(b => assert.ok(!alike(a.g, b.g), `${where}: ${a.w} and ${b.w} mean the same`)));
+  }
+  if (s.type === 'gist') {
+    // read to the end: every choice is one of this lesson's own sentences, and no two say the same thing
+    const of = byKey[s.of], os = s.opts.map(k => byKey[k]), les = u.lessons.find(l => l.words.includes(s.of));
+    assert.ok(of && ['en', 'zh'].includes(s.dir) && s.opts.length >= 3 && s.opts.length <= 4 && s.opts.includes(s.of), where); uniq(s.opts, where);
+    assert.ok(os.every(v => les.words.includes(v.k)), `${where}: a choice is not one of the lesson's sentences`);
+    uniq(os.map(v => plain(v.s)), where); uniq(os.map(v => v.s.e), where); os.forEach(v => okSentence(v.s));
+  }
+  if (s.type === 'picword') {
+    const at = picOf(u, w), cap = u.pics[s.pic[0]][s.pic[1]].s.t;
+    assert.deepEqual(s.pic, at, where); assert.ok(cap.includes(w.w) && s.opts.length >= 3 && s.opts.length <= 4 && s.opts.includes(w.w), where); uniq(s.opts, where);
+    for (const o of s.opts) if (o !== w.w) { assert.ok(!cap.includes(o), `${where}: ${o} is in the picture too`); assert.ok(byWord[o], where); assert.ok(!alike(byWord[o].g, w.g), `${where}: ${o} means the same`); }
+    assert.equal(wrongs(s.opts).length, 0, `${where}: a twin of ${w.w} is a wrong answer`);
   }
   if (s.type === 'order') {
     okSentence(s.s);
+    if (s.g != null) { const g = u.lessons[s.g].grammar; assert.ok(g.ex.includes(s.s) && g.ex.length > 1 && s.tiles.length === need(s.s).length, `${where}: the pattern is built from a model, with no spare tiles`); }
     const spare = holds(s.tiles, need(s.s), where), near = need(s.s).map(t => byWord[t]).filter(Boolean);
     assert.ok(need(s.s).length > 2 && s.tiles.length <= 24 && spare.length <= 4, `${where}: ${s.tiles.length} tiles`); uniq(spare, where);
     for (const t of spare) {
@@ -126,7 +140,10 @@ function checkStop(q, id, u, audio) {
   for (const s of dues) assert.ok(byKey[s.k] && byKey[s.k].u !== u.id, `${where}: ${s.k} is not an older word`);
   assert.ok(dues.length <= (kind === 'r' ? 6 : 2), `${where}: ${dues.length} review places`);
   if (u !== units[0] && id !== 'l1' && 'lprds'.includes(kind) && (audio || id !== 'p1')) assert.ok(dues.length >= (kind === 'r' ? 4 : 1), `${where} brings no older word back`);
-  uniq(dues.map(s => s.k), where);
+  // an older word takes one place, or two when it is read in a new sentence and then built into it
+  const twice = dues.filter((s, i) => dues.findIndex(x => x.k === s.k) !== i);
+  for (const s of twice) { const f = dues.find(x => x.k === s.k); assert.ok(f.type === 'cloze' && (s.type === 'meaning' || (s.type === 'order' && plain(f.s || byKey[f.k].s) === plain(s.s))) && q.indexOf(f) < q.indexOf(s), `${where}: ${s.k} takes two review places`); }
+  assert.ok(twice.length <= 1, where);
   if (kind === 'l') {
     const ks = G[n - 1], g = u.lessons[n - 1].grammar;
     assert.equal(q[0].type === 'lead', n === 1, where); assert.equal(q.some(s => s.type === 'grammar'), !!g, where);
@@ -135,10 +152,16 @@ function checkStop(q, id, u, audio) {
       const first = q.findIndex(s => (s.k === k || s.ks?.includes(k)) && s.type !== 'guess');
       assert.equal(q[first].type, 'word', `${where}: ${k} is asked before it is shown`);
       assert.ok(q[first + 1].type === 'meaning' && q[first + 1].k === k, `${where}: ${k} isn't recognised right after it is shown`);
-      assert.ok(has(k, 'cloze'), `${where}: ${k} is never used in a sentence`);
+      assert.ok(has(k, 'cloze') || q.some(s => s.type === 'gist' && s.of === k), `${where}: ${k} is never used in a sentence`);
     }
     // interleaved: the second word is shown before the first comes back in a sentence
-    assert.ok(q.findIndex(s => s.type === 'cloze' && s.k === ks[0]) > q.findIndex(s => s.type === 'word' && s.k === ks[1]), `${where}: words are drilled one at a time`);
+    assert.ok(q.findIndex(s => (s.type === 'cloze' && s.k === ks[0]) || (s.type === 'gist' && s.of === ks[0])) > q.findIndex(s => s.type === 'word' && s.k === ks[1]), `${where}: words are drilled one at a time`);
+    // whole sentences are read closely, once in each direction where the lesson has the words for it; the built one is read first
+    const gs = q.filter(s => s.type === 'gist');
+    assert.ok(gs.length <= 2 && new Set(gs.map(s => s.dir)).size === gs.length && (ks.length < 4 || gs.length === 2), `${where}: ${gs.length} sentences read closely`);
+    assert.ok(q.filter(s => s.type === 'picword').length <= 1, where);
+    for (const s of q.filter(s => s.type === 'picword')) assert.ok(q.indexOf(s) > q.findIndex(x => x.type === 'word' && x.k === s.k) + 3, `${where}: the picture comes back too soon`);
+    if (g) { const m = q.findIndex(s => s.type === 'grammar'), o = q.findIndex(s => s.g === n - 1); assert.ok(o < 0 || o > m, `${where}: the pattern is built before it is shown`); }
     assert.ok(q.filter(s => s.k != null && !s.due).every(s => ks.includes(s.k)), `${where} asks for another lesson's word`);
     assert.equal(q.filter(s => s.type === 'order' && s.k).length, 1, `${where}: one sentence is built`);
     // nothing is typed or spoken in the stop where a word is first met
@@ -146,7 +169,7 @@ function checkStop(q, id, u, audio) {
   }
   const only = (...ts) => assert.ok(q.every(s => s.due || ts.includes(s.type)), `${where}: ${types}`);
   if (id === 'p1') { only('pairs', 'listen', 'hear', 'type'); for (const k of G[0]) assert.ok((!audio || has(k, 'listen') || q.some(s => s.type === 'pairs' && s.ks.includes(k))) && has(k, 'type'), `${where}: ${k} is not heard and typed`); }
-  if (id === 'p2') { only('order', 'chat', 'meaning'); for (const k of [...G[0], ...G[1]]) assert.ok(q.some(s => s.type === 'order' && s.k === k) || stepsFor('l' + (G[0].includes(k) ? 1 : 2), u, byKey, ctxOf(units.indexOf(u), seeded(1))).some(s => s.type === 'order' && s.k === k), `${where}: ${k} is never built`); }
+  if (id === 'p2') { only('order', 'chat', 'reply', 'meaning'); for (const k of [...G[0], ...G[1]]) assert.ok(q.some(s => s.type === 'order' && s.k === k) || stepsFor('l' + (G[0].includes(k) ? 1 : 2), u, byKey, ctxOf(units.indexOf(u), seeded(1))).some(s => s.type === 'order' && s.k === k), `${where}: ${k} is never built`); }
   if (id === 'p3') { only('spell', 'type', 'write'); for (const k of G.slice(0, 3).flat()) assert.ok(has(k, 'spell', 'type'), `${where}: ${k} is not typed`); }
   if (id === 'p4') { only('reply', 'hear', 'say', 'chat', 'cloze', 'meaning'); assert.ok(q.filter(s => s.type === 'reply').length >= 2 && q.filter(s => s.type === 'chat').length >= 2, `${where}: ${types}`); }
   if (kind === 'r') {
@@ -155,6 +178,12 @@ function checkStop(q, id, u, audio) {
     for (const k of b) assert.ok(n === 1 ? has(k, 'listen', 'type', 'meaning') : has(k, 'spell', 'type'), `${where}: ${k}`);
     if (n === 2) for (const k of a) assert.ok(has(k, 'order', 'cloze'), `${where}: ${k}`);
     assert.ok(new Set(q.map(s => s.type)).size >= (audio ? 8 : 7), `${where}: ${types}`);
+    // three short matching rounds, spread out: two by ear, then one by eye; never more than a quarter of the stop
+    const rounds = q.filter(s => s.type === 'pairs'), at = rounds.map(s => q.indexOf(s));
+    assert.ok(rounds.length >= 2 && rounds.length <= 3 && at[0] === 0 && at.every((x, i) => !i || x > at[i - 1] + 2), `${where}: matching rounds at ${at}`);
+    assert.ok(!rounds[0].see && rounds.slice(0, -1).every(r => !r.see) && (rounds.length < 3 || rounds[2].see) && rounds[0].ks.length <= 4, `${where}: rounds by ear come first`);
+    uniq(rounds.filter(r => !r.see).flatMap(s => s.ks), where + ' (matching by ear)');
+    assert.ok(rounds.length * 4 <= q.length, `${where}: ${rounds.length} matching rounds in ${q.length} steps`);
   }
   if (kind === 't') assert.match(types, n === 1 ? /^talk question( order)?( say| note)+$/ : /^(talk question( order)?( note)? ?){2}$/, where);
   if (kind === 'x') assert.match(types, /^(caption order ){4}order order$/, where);
@@ -213,15 +242,50 @@ light('every word is met, then recalled across the chapter as the plan says', ()
 light('review places are filled from the memory schedule, and twins wait until both are known', () => {
   const i = 20, u = units[i], older = words.slice(0, 200).filter((_, j) => j % 23 === 0).map(w => w.k);
   for (const id of ['l2', 'p1', 'p2', 'p3', 'p4', 'r1', 'r2', 'd', 's']) {
-    const q = stepsFor(id, u, byKey, ctxOf(i, seeded(5), { due: older })), got = q.filter(s => s.due).map(s => s.k);
-    assert.deepEqual(sorted(got), sorted(older.slice(0, got.length)), `${u.id}.${id}`); assert.ok(got.length >= 2, id);
+    const q = stepsFor(id, u, byKey, ctxOf(i, seeded(5), { due: older })), got = [...new Set(q.filter(s => s.due).map(s => s.k))];
+    assert.deepEqual(sorted(got), sorted(older.slice(0, got.length)), `${u.id}.${id}`); assert.ok(got.length >= (id === 'p2' ? 1 : 2), id);
     assert.equal(stepsFor(id, u, byKey, ctxOf(i, seeded(5), { due: [] })).filter(s => s.due).length, 0, id);
   }
-  // 姥姥 lists 姥爷 as a wrong answer: it is held back until both have been recalled on two days
-  const u0 = units[0], w = byKey['姥姥']; assert.ok(w.x.includes('姥爷'));
-  const cl = known => stepsFor('l1', u0, byKey, ctxOf(0, seeded(2), { known })).find(s => s.type === 'cloze' && s.k === w.k).opts;
-  assert.ok(!cl(() => false).includes('姥爷')); assert.ok(cl(() => true).includes('姥爷'));
+  // a word that lists its twin as a wrong answer: the twin is held back until both have been recalled on two days
+  let held = 0;
+  units.slice(0, 12).forEach((u0, j) => { for (const id of ['l1', 'l2', 'l3', 'l4']) {
+    const cl = known => stepsFor(id, u0, byKey, ctxOf(j, seeded(2), { known })).filter(s => s.type === 'cloze' && !s.due);
+    const off = cl(() => false), on = cl(() => true);
+    off.forEach((s, x) => { const w = byKey[s.k], tw = w.x.filter(t => byWord[t] && twin(w, byWord[t]) && !(s.s || w.s).t.includes(t)); if (!tw.length || on[x]?.k !== s.k) return;
+      held++; assert.ok(!tw.some(t => s.opts.includes(t)), `${u0.id}.${id}: ${w.w} is set against its twin too early`); assert.ok(tw.some(t => on[x].opts.includes(t)), `${u0.id}.${id}: ${w.w} never meets its twin`); });
+  } });
+  assert.ok(held > 3, `only ${held} held-back twins checked`);
 });
+light('every sentence is read or heard before it is asked for as a build', () => {
+  // Read or heard: on a word page, in a gap-fill, among translation choices, on a grammar or teacher card, in a chat,
+  // a caption, a dialogue or the story. An older word's own sentence was read when that word was met.
+  const old = new Map(words.map(w => [plain(w.s), w.u]));
+  for (const audio of [true, false]) units.forEach((u, i) => {
+    const rnd = seeded(555 + i), seen = new Set();
+    for (const n of [...NODES.filter(n => n.type !== 'cards'), ...(u.chars.length ? [CHARS] : [])]) for (const s of stepsFor(n.n, u, byKey, ctxOf(i, rnd, { audio }))) {
+      if (s.type === 'order' || s.type === 'chat') {
+        const t = plain(s.type === 'chat' ? u.chats[s.n].b : s.s);
+        assert.ok(seen.has(t) || (s.due && old.has(t) && old.get(t) !== u.id), `${u.id}.${n.n}${audio ? '' : ' (sound off)'}: “${t}” is built before it has been read or heard`);
+      }
+      for (const t of reads(s, u, byKey)) seen.add(t);
+    }
+  });
+});
+
+light('pit stops set near-twins against each other only when both are known', () => {
+  let twinRounds = 0;
+  units.forEach((u, i) => { for (const id of ['r1', 'r2']) {
+    const none = stepsFor(id, u, byKey, ctxOf(i, seeded(9 + i))), all = stepsFor(id, u, byKey, ctxOf(i, seeded(9 + i), { known: () => true }));
+    assert.ok(!none.some(s => s.tw), `${u.id}.${id}: twins matched before they are known`);
+    for (const s of all.filter(s => s.tw)) {
+      twinRounds++; assert.ok(s.see, `${u.id}.${id}: twins are matched by eye`); const ws = s.ks.map(k => byKey[k]);
+      assert.ok(ws.some((a, j) => ws.some((b, k) => j < k && twin(a, b))), `${u.id}.${id}: no twins in the twin round`);
+      ws.forEach((a, j) => ws.slice(j + 1).forEach(b => assert.ok(!alike(a.g, b.g) && a.w !== b.w && flat(a.p) !== flat(b.p), `${u.id}.${id}: ${a.w} and ${b.w} can't be told apart`)));
+    }
+  } });
+  assert.ok(twinRounds > 96, `only ${twinRounds} twin rounds in the course`);
+});
+
 light('a missed step comes back the same, with its choices moved', () => {
   const u = units[7], q = ['p1', 'p3', 'r2'].flatMap(id => stepsFor(id, u, byKey, ctxOf(7, seeded(7))));
   for (const s of q) {

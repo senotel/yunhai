@@ -94,6 +94,10 @@ function typing(el, keys) {
 }
 // A character and what it is built from, as an outline: clear at any width, however long the meanings are
 const leaf = (c, p, m, cls = '') => `<li class="${cls}"><b lang="zh-CN">${esc(c)}</b><span><i>${esc(p)}</i>${esc(m)}</span></li>`;
+// A second sentence is only shown where it makes sense with nothing before it: lines lifted from a chat that answer a question
+// ("Yes, …", "Because …", "The groom's sister will.") are left out.
+const REPLY = /^(yes|no|ok|okay|sure|right|because|of course|not|me too|exactly|true|fine|then|and|but|so)\b(?! (many|much|far)\b)/i, TAIL = /\b(will|would|do|does|did|is|are|was|were|am|can|could|have|has|had|should|must|might|either|neither|not|one|ones)[.!]?$/i;
+export const alone = s => { const e = (s.e || '').trim(); return !REPLY.test(e) && !(e.split(/\s+/).length < 8 && TAIL.test(e)); };
 const treeOf = (c, t) => t ? `<ul class="tree">${leaf(c, t.p, t.m, 'root')}${(t.b || []).map(x => leaf(...x)).join('')}</ul>` : '';
 async function turn() {
   const el = $('.fc:not(.gone):not(.open)'); if (!deck || !el || el.busy) return; el.busy = true;
@@ -101,7 +105,7 @@ async function turn() {
   const slow = el.t1 - el.t0 > SLOW, typed = el.dataset.mode === 'type', c = state.cards[w.k], stuck = (c?.l || 0) >= STUCK, hint = state.hints[w.k]?.h || '', tw = stuck ? twinOf(w) : null;
   // a typed answer marks itself; a right answer that took long counts as hard, and is never shown as anything but right
   el.slow = slow; if (typed) { el.fixed = el.typed === w.w ? (slow ? 2 : 3) : 1; $('.a', el).insertAdjacentHTML('afterbegin', el.fixed > 1 ? `<p class="verdict ok">${icon('check')}Correct</p>` : `<p class="verdict no">${el.typed ? `${icon('x')}You typed <b lang="zh-CN">${esc(el.typed)}</b>` : 'It comes round again in a moment'}</p>`); }
-  const ss = [w.s, more.s[w.k]].filter(Boolean), chars = [...new Set(w.w)].map(c => treeOf(c, more.c[c])).filter(Boolean);
+  const ss = [w.s, more.s[w.k]].filter(Boolean).filter((s, i) => !i && s === w.s || alone(s)), chars = [...new Set(w.w)].map(c => treeOf(c, more.c[c])).filter(Boolean);
   $('.scroll', el).insertAdjacentHTML('beforeend', `<div class="bk"><p class="fpos">${esc(pos(w.pos))}</p><p class="fgl${w.g.length > 56 ? ' long' : ''}">${esc(w.g)}</p>
     ${stuck || hint ? `<div class="stuck">${stuck ? `<h3>This one keeps slipping</h3><p class="fine">More of the same review won’t fix it. Look at it another way.</p>${tw ? `<div class="twins"><div><b lang="zh-CN">${esc(w.w)}</b><i>${esc(w.p)}</i><span>${esc(w.g)}</span></div><div><b lang="zh-CN">${esc(tw.w)}</b><i>${esc(tw.p)}</i><span>${esc(tw.g)}</span></div></div><p class="fine tw2">Easy to mix up. Say both aloud and hear the difference.</p>` : ''}` : ''}
       <label class="hint"><span>Your own hint</span><input maxlength="90" value="${esc(hint)}" placeholder="A line of your own that brings it back" autocomplete="off" enterkeyhint="done"></label></div>` : ''}
@@ -162,7 +166,8 @@ function swipe(el) {
   el.addEventListener('pointerup', end); el.addEventListener('pointercancel', end);
 }
 function done() {
-  const d = deck; if (d.onDone) { deck = null; return d.onDone(); }
+  // a stop made of cards hands its true first-try result to the finish page
+  const d = deck; if (d.onDone) { deck = null; return d.onDone({ asked: d.total, right: d.total - d.forgot.size, missed: [...d.forgot], n: d.total }); }
   const now = Date.now(), lost = d.forgot.size, kept = d.total - lost, chk = d.form === 'check'; chime('done');
   if (chk) { state.opt.chk = { t: now, n: d.total, ok: kept }; state.opt.t = now; save(); }
   const rows = [...d.seen].map(k => D.byKey[k]).sort((a, b) => d.forgot.has(b.k) - d.forgot.has(a.k) || state.cards[a.k].due - state.cards[b.k].due);

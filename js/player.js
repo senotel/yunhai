@@ -1,4 +1,4 @@
-import { state, save, countReview, setOption } from './store.js';
+import { state, save, countReview, setOption, stopDone } from './store.js';
 import { speak, stop, canListen, listen, chime, warm } from './audio.js';
 import { stepsFor, again, isPunct, EAR, TIER } from './exercises.js';
 import { dueFor, known, mark, commit, restNow, stash, stashed, unstash, lastLeft, hasPlace, stamp, paintFade } from './learn-memory.js';
@@ -22,7 +22,7 @@ const quiet = () => Date.now() < quietUntil;
 export async function openNode(id) {
   const u = D.unit[id.split('.')[0]], node = nodeOf(id), mine = ++live;
   document.body.classList.add('playing'); paintFade();
-  if (node.type === 'cards') return unitDeck(u, id, () => finish({ id, u, node, deck: true }));
+  if (node.type === 'cards') return unitDeck(u, id, res => finish({ id, u, node, deck: true, ...res }));
   main.innerHTML = '<p class="wait">Opening…</p>'; warm(u.id, 'w' + u.th);
   try {
     const [theme, ink, more] = await Promise.all([loadTheme(u.th), loadStrokes(u.th), loadMore(u.th).catch(() => ({ s: {} }))]);
@@ -438,6 +438,19 @@ const STEPS = {
       $('.go', foot).onclick = next; $('.go', foot).focus({ preventScroll: true }); $('.step', foot.parentNode).style.paddingBottom = foot.offsetHeight + 24 + 'px';
     });
   },
+  // read a whole sentence closely: the other choices are the lesson's own sentences
+  gist(st, _, el, foot) {
+    const w = D.byKey[st.of], s = w.s, zh = st.dir === 'zh', S = k => D.byKey[k].s;
+    el.innerHTML = `${ask('Select the correct translation')}<div class="stim">${zh ? `<p class="qq big">${esc(s.e)}</p>` : `<div class="qline">${say(plain(s), 'Play the sentence')}<p class="zhq">${line(s, { mark: -1 })}</p></div>`}</div>`;
+    const box = choices(el, foot, st.opts, st.of, ok => { const d = ok || !zh ? null : contrast(box, st.opts, st.of, S); judge(ok, foot, [{ s, fix: d?.fix }], { voice: plain(s) }); }, k => zh ? line(S(k), { mark: -1 }) : esc(S(k).e), 'long');
+    if (!zh) speak(plain(s));
+  },
+  // the photograph the word was met with, alone: no English
+  picword(st, w, el, foot) {
+    const p = run.unit.pics[st.pic[0]][st.pic[1]];
+    el.innerHTML = `${ask('Which word goes with the picture?')}<div class="hero-pic">${photo(p.pic, '', 'two')}</div>`;
+    const box = choices(el, foot, st.opts, w.w, (ok, pick) => { const d = ok ? null : contrastWord(box, pick, w.w); judge(ok, foot, gloss(w, d?.d.fix) + full([{ s: { ...p.s, i: p.s.t.indexOf(w.w) } }]), { voice: w.w }); }, o => `<b lang="zh-CN">${esc(o)}</b>`, 'zhs');
+  },
   caption(st, _, el, foot) {
     const set = run.unit.pics[st.set], p = set[st.n];
     el.innerHTML = `${ask('Select the sentence that fits the picture')}<div class="hero-pic">${photo(p.pic, p.hint, 'two')}</div>`;
@@ -601,7 +614,7 @@ const turn = (s, side) => `<div class="turn ${side}"><span class="says2">${say(p
 
 function complete(id, score) {
   const u = D.unit[id.split('.')[0]], had = nodeIds(u).every(done), old = state.done[id];
-  state.done[id] = { ...old, t: Date.now(), s: Math.max(score, old?.s || 0) };
+  stopDone(id, score); // keeps the best score; a pass on a later day counts as the second, strong one
   countReview(); save();
   return !had && nodeIds(u).every(done);
 }
