@@ -10,14 +10,14 @@
      "b": "我 要 去 医院 看望 姥爷 。",
      "be": "I'm going to the hospital to visit my grandpa.",
      "x": [
-      "他 上 个 周末 加班 了 。",
-      "这 本 书 没 什么 意思 。"
+      "那 家 医院 周末 也 可以 看病 。",
+      "我 上 个 周末 去 看望 姥爷 了 。"
      ],
      "q": "Who is the speaker going to visit?",
      "o": [
       "Their grandfather",
-      "A colleague",
-      "A teacher"
+      "Their grandmother",
+      "A sick colleague"
      ]
     },
     {
@@ -26,14 +26,14 @@
      "b": "她 对 客人 特别 亲切 。",
      "be": "She's really warm towards guests.",
      "x": [
-      "她 明天 上午 才 到 车站 。",
-      "我 觉得 那 条 裙子 太 贵 了 。"
+      "你 外公 对 客人 特别 亲切 。",
+      "外婆 觉得 你 特别 亲切 。"
      ],
      "q": "What does the speaker say about the grandmother?",
      "o": [
       "She is warm to guests",
-      "She is very strict",
-      "She talks too much"
+      "She is strict with guests",
+      "She is shy with guests"
      ]
     },
     {
@@ -42,14 +42,14 @@
      "b": "我 好不容易 才 买到 一 张 。",
      "be": "I only just managed to get one, after a lot of trouble.",
      "x": [
-      "姥姥 家 有 两 只 猫 。",
-      "火车站 旁边 有 一 家 药店 。"
+      "姥姥 好不容易 才 来 一 次 。",
+      "我 是 坐 火车 去 姥姥 家 的 。"
      ],
      "q": "How many tickets did the speaker get?",
      "o": [
       "Just one",
-      "None at all",
-      "Two"
+      "Not even one",
+      "Only two"
      ]
     },
     {
@@ -58,14 +58,14 @@
      "b": "他们 在 迎接 回国 的 亲人 。",
      "be": "They're welcoming family members coming home from abroad.",
      "x": [
-      "从 这儿 打车 去 机场 很 贵 。",
-      "我 的 行李箱 是 蓝色 的 。"
+      "我 明天 要 去 机场 迎接 亲人 。",
+      "他们 是 坐 飞机 回国 的 。"
      ],
      "q": "Why are the people there?",
      "o": [
-      "To welcome their relatives",
-      "To see a famous singer",
-      "To wait for a bus"
+      "To welcome relatives home",
+      "To see relatives off",
+      "To wait for a late flight"
      ]
     },
     {
@@ -74,14 +74,14 @@
      "b": "由 新郎 的 妹妹 来 唱 。",
      "be": "The groom's younger sister will.",
      "x": [
-      "婚礼 是 上午 十点 开始 的 。",
-      "新娘 的 裙子 是 红色 的 。"
+      "这 首 歌 是 新娘 写 的 。",
+      "婚礼 由 新郎 的 妹妹 来 安排 。"
      ],
      "q": "Who will sing?",
      "o": [
       "The groom's sister",
-      "The bride's father",
-      "A famous singer"
+      "The bride's sister",
+      "The groom's mother"
      ]
     },
     {
@@ -90,14 +90,14 @@
      "b": "谢谢 ， 我们 全家 都 特别 高兴 。",
      "be": "Thank you, our whole family is really happy.",
      "x": [
-      "没关系 ， 你 下次 再 努力 吧 。",
-      "不客气 ， 这 是 我 应该 做 的 。"
+      "恭喜 恭喜 ， 你 儿子 真 厉害 ！",
+      "是 啊 ， 他 明年 就 要 考 大学 了 。"
      ],
      "q": "What is the good news?",
      "o": [
-      "The son got into university",
-      "The son is getting married",
-      "The son found a job"
+      "Her son got into university",
+      "Her son finished university",
+      "Her son got a job at a university"
      ]
     },
     {
@@ -106,14 +106,14 @@
      "b": "我 手 上 都 是 蛋糕 。",
      "be": "My hands were covered in cake.",
      "x": [
-      "婚礼 上 的 菜 特别 好吃 。",
-      "新娘 是 从 上海 来 的 。"
+      "我 手 上 没有 蛋糕 。",
+      "婚礼 的 蛋糕 特别 好吃 。"
      ],
      "q": "Why didn't the speaker shake hands?",
      "o": [
-      "There was cake on their hands",
-      "They were too shy",
-      "They had hurt their hand"
+      "Cake on their hands",
+      "A cut on their hand",
+      "Their hands were full"
      ]
     },
     {
@@ -122,14 +122,14 @@
      "b": "亲朋好友 来 了 三百 多 人 。",
      "be": "More than three hundred friends and relatives came.",
      "x": [
-      "新郎 今年 三十 岁 了 。",
-      "新娘 昨天 换 了 两 条 裙子 。"
+      "亲朋好友 明天 都 会 来 。",
+      "婚礼 进行 了 三 个 多 小时 。"
      ],
      "q": "How many guests were there?",
      "o": [
       "Over three hundred",
-      "About thirty",
-      "Exactly one hundred"
+      "Under three hundred",
+      "Over three thousand"
      ]
     }
    ],
@@ -139,11 +139,11 @@
      "e": "It's your daughter's first day at primary school and she's crying at the gate. You say to her:",
      "o": [
       "宝贝 别 怕 ， 妈妈 下午 就 来 接 你 。",
-      "你 的 护照 找到 了 没有 ？"
+      "宝贝 别 怕 ， 妈妈 下 个 月 就 来 接 你 。"
      ],
      "oe": [
       "Don't be scared, darling. Mummy will pick you up this afternoon.",
-      "Have you found your passport yet?"
+      "Don't be scared, darling. Mummy will pick you up next month."
      ]
     },
     {
@@ -151,11 +151,11 @@
      "e": "You're back from abroad and Grandpa has waited two hours for you at the airport. You say:",
      "o": [
       "外公 ， 让 您 等 了 这么 久 ， 辛苦 您 了 ！",
-      "外公 ， 祝 您 旅行 顺利 ， 早点儿 回来 ！"
+      "外公 ， 我 等 了 您 两 个 小时 了 ！"
      ],
      "oe": [
       "Grandpa, you've waited so long for me. Thank you!",
-      "Have a good trip, Grandpa, and come back soon!"
+      "Grandpa, I've been waiting two hours for you!"
      ]
     },
     {
@@ -163,11 +163,11 @@
      "e": "You're at a colleague's wedding and the newlyweds come over to pour you a drink. You say:",
      "o": [
       "恭喜 恭喜 ， 祝 你们 一生 幸福 ！",
-      "别 难过 ， 下次 一定 能 赢 。"
+      "恭喜 恭喜 ， 祝 你们 生日 快乐 ！"
      ],
      "oe": [
       "Congratulations! I wish you a lifetime of happiness!",
-      "Don't be sad, you'll win next time."
+      "Congratulations! Happy birthday to you both!"
      ]
     },
     {
@@ -175,11 +175,11 @@
      "e": "You run a small restaurant and some customers appear at the door. You go up to greet them and say:",
      "o": [
       "欢迎 欢迎 ， 请问 你们 几 位 ？",
-      "对不起 ， 我 今天 不 想 上班 。"
+      "你好 ， 请问 还 有 座位 吗 ？"
      ],
      "oe": [
       "Welcome! How many of you are there?",
-      "Sorry, I don't feel like working today."
+      "Hello, do you have any tables free?"
      ]
     }
    ],
@@ -223,8 +223,8 @@
      "b": "我 姓 高 ， 高兴 的 高 。",
      "be": "My surname is Gao, as in \"gaoxing\" (happy).",
      "x": [
-      "我 今年 六十五 岁 了 。",
-      "我 家 离 这儿 不 远 。"
+      "认识 您 我 特别 高兴 。",
+      "他 姓 高 ， 高兴 的 高 。"
      ],
      "q": "What is the man's surname?",
      "o": [
@@ -239,14 +239,14 @@
      "b": "只有 她 本人 才 能 取 。",
      "be": "Only she herself can collect it.",
      "x": [
-      "这 张 卡 是 蓝色 的 。",
-      "她 在 学校 工作 了 三 年 。"
+      "您 太太 可以 帮 您 取 。",
+      "我 太太 本人 没有 银行卡 。"
      ],
      "q": "Who can collect the card?",
      "o": [
-      "Only the wife",
-      "The husband",
-      "Anyone in the family"
+      "The wife herself",
+      "The husband alone",
+      "Either of them"
      ]
     },
     {
@@ -255,14 +255,14 @@
      "b": "我 来 教 孩子们 打 乒乓球 。",
      "be": "I come to teach the children table tennis.",
      "x": [
-      "公园 门票 一 张 十 块 钱 。",
-      "我 孙子 在 上海 上 大学 。"
+      "我 每天 早上 六 点 来 公园 。",
+      "我 是 走路 来 公园 的 。"
      ],
      "q": "What does the old man do in the park?",
      "o": [
       "Teaches table tennis",
-      "Walks his dog",
-      "Sings with friends"
+      "Learns table tennis",
+      "Watches table tennis"
      ]
     },
     {
@@ -271,14 +271,14 @@
      "b": "因为 他 从来 没 走错 过 路 。",
      "be": "Because he has never once gone the wrong way.",
      "x": [
-      "他 昨天 买 了 一 双 新 鞋 。",
-      "从 这儿 到 公园 要 十 分钟 。"
+      "因为 他 的 地图 是 新 买 的 。",
+      "因为 他 总是 找 不 到 路 。"
      ],
      "q": "What is special about Xiao Zhang?",
      "o": [
       "He never gets lost",
-      "He draws maps",
-      "He drives a taxi"
+      "He often gets lost",
+      "He collects old maps"
      ]
     },
     {
@@ -287,14 +287,14 @@
      "b": "我 碰见 熟人 ， 多 聊 了 一会儿 。",
      "be": "I ran into someone I know and chatted for a while longer.",
      "x": [
-      "我 家 有 三 个 房间 。",
-      "明天 早上 有 一 场 比赛 。"
+      "我 今天 比 平时 早 到 家 一会儿 。",
+      "熟人 说 他 今天 晚 一会儿 到 。"
      ],
      "q": "Why was the speaker late?",
      "o": [
-      "They met someone they knew",
-      "They missed the bus",
-      "They had to work late"
+      "Ran into someone they knew",
+      "Went to visit someone they knew",
+      "Got a long call from a friend"
      ]
     },
     {
@@ -303,14 +303,14 @@
      "b": "幸亏 打听 了 一下 ， 要不然 就 走错 了 。",
      "be": "Luckily I asked someone, otherwise I would have gone the wrong way.",
      "x": [
-      "这儿 的 东西 比 我 家 那边 便宜 。",
-      "我 是 跟 你 妹妹 一起 长大 的 。"
+      "你 家 我 来 过 好 几 次 了 ， 不 会 走错 。",
+      "幸亏 你 打听 了 一下 ， 要不然 就 走错 了 。"
      ],
      "q": "How did the visitor find the way?",
      "o": [
       "By asking someone",
-      "By using a map",
-      "By following a friend"
+      "By following someone",
+      "By ringing the host"
      ]
     },
     {
@@ -319,14 +319,14 @@
      "b": "她 快要 七十 岁 了 。",
      "be": "She's nearly seventy.",
      "x": [
-      "她 是 来 接 孙子 的 。",
-      "红色 的 衣服 太 贵 了 。"
+      "她 快要 过 生日 了 。",
+      "她 在 这儿 住 了 七十 年 。"
      ],
      "q": "How old is the lady?",
      "o": [
       "Almost seventy",
-      "Just over fifty",
-      "Exactly sixty"
+      "Just over seventy",
+      "Almost seventeen"
      ]
     },
     {
@@ -335,14 +335,14 @@
      "b": "让 会 说 英语 的 小李 接待 。",
      "be": "Let Xiao Li, who speaks English, receive them.",
      "x": [
-      "客人 住 在 公司 附近 的 酒店 。",
-      "他们 昨天 已经 回国 了 。"
+      "国外 来 的 客人 明天 下午 到 。",
+      "昨天 是 小李 负责 接待 的 。"
      ],
      "q": "Why is Xiao Li a good choice?",
      "o": [
       "Xiao Li speaks English",
-      "Xiao Li has a car",
-      "Xiao Li is the manager"
+      "Xiao Li has been abroad",
+      "Xiao Li knows the guests"
      ]
     }
    ],
@@ -352,11 +352,11 @@
      "e": "You can't find the underground station and see an older lady resting by the road. You ask her:",
      "o": [
       "大妈 ， 请问 地铁站 怎么 走 ？",
-      "大妈 ， 您 点 的 外卖 到 了 ！"
+      "大妈 ， 请问 您 要 去 哪 个 地铁站 ？"
      ],
      "oe": [
       "Excuse me, ma'am, how do I get to the underground station?",
-      "Ma'am, the takeaway you ordered is here!"
+      "Excuse me, ma'am, which underground station are you going to?"
      ]
     },
     {
@@ -364,11 +364,11 @@
      "e": "You work in a restaurant. Miss Wang has finished eating and left her phone on the table. You say:",
      "o": [
       "王 小姐 ， 这 是 您 的 手机 吧 ？",
-      "王 小姐 ， 您 的 菜 还 没 做 好 。"
+      "王 小姐 ， 能 借 您 的 手机 用 一下 吗 ？"
      ],
      "oe": [
       "Miss Wang, this is your phone, isn't it?",
-      "Miss Wang, your food isn't ready yet."
+      "Miss Wang, could I borrow your phone for a moment?"
      ]
     },
     {
@@ -376,11 +376,11 @@
      "e": "You see a very elderly lady about to cross the road. You go over and say:",
      "o": [
       "奶奶 ， 我 扶 您 过去 吧 。",
-      "奶奶 ， 这 件 衣服 不 能 试 。"
+      "奶奶 ， 您 扶 我 过去 吧 。"
      ],
      "oe": [
       "Let me help you across, ma'am.",
-      "Ma'am, you can't try this on."
+      "Could you help me across, ma'am?"
      ]
     },
     {
@@ -388,11 +388,11 @@
      "e": "You're visiting a friend's home. Your host has cooked a table full of food. You take a bite and say:",
      "o": [
       "太 好吃 了 ， 你 是 跟 谁 学 的 ？",
-      "服务员 ， 请 把 菜单 给 我 。"
+      "真 好吃 ， 是 在 哪 家 饭馆 买 的 ？"
      ],
      "oe": [
       "This is delicious! Who taught you to cook?",
-      "Waiter, the menu, please."
+      "Delicious! Which restaurant did you buy it from?"
      ]
     }
    ],
@@ -436,14 +436,14 @@
      "b": "我们 已经 交往 三 年 多 了 。",
      "be": "We've been together for more than three years now.",
      "x": [
-      "他 比 我 高 得 多 。",
-      "我们 明天 下午 三点 见面 。"
+      "我们 是 在 大学 里 认识 的 。",
+      "我 男朋友 今年 二十三 岁 了 。"
      ],
      "q": "How long have they been together?",
      "o": [
       "Over three years",
-      "Three months",
-      "Since last week"
+      "Almost three years",
+      "Over three months"
      ]
     },
     {
@@ -452,14 +452,14 @@
      "b": "他 再 忙 也 会 回家 做饭 。",
      "be": "However busy he is, he still comes home to cook.",
      "x": [
-      "他 的 公司 在 机场 附近 。",
-      "我 早饭 只 喝 一 杯 牛奶 。"
+      "他 再 忙 也 会 回家 吃饭 。",
+      "他 工作 再 忙 也 不 抱怨 。"
      ],
      "q": "Who usually cooks dinner?",
      "o": [
-      "The husband",
-      "The wife",
-      "They order takeaway"
+      "Her husband",
+      "She does",
+      "His mother"
      ]
     },
     {
@@ -468,14 +468,14 @@
      "b": "她 什么 都 愿意 帮 我 。",
      "be": "She's willing to help me with anything.",
      "x": [
-      "她 的 办公室 在 十 层 。",
-      "我 明天 要 去 外地 出差 。"
+      "她 是 上 个 月 才 来 的 。",
+      "她 跟 经理 相处 得 不错 。"
      ],
      "q": "What is the new colleague like?",
      "o": [
-      "Very helpful",
-      "Rather quiet",
-      "Always late"
+      "Always helpful",
+      "Always in a hurry",
+      "Rather unfriendly"
      ]
     },
     {
@@ -484,13 +484,13 @@
      "b": "他们 是 跳舞 的 时候 认识 的 。",
      "be": "They met while dancing.",
      "x": [
-      "他们 的 女儿 在 国外 读书 。",
-      "楼上 的 房子 已经 卖 了 。"
+      "他们 是 去年 搬 到 楼上 的 。",
+      "他们 天天 晚上 七 点 去 跳舞 。"
      ],
      "q": "How did the couple meet?",
      "o": [
       "While dancing",
-      "At university",
+      "While studying",
       "Through a neighbour"
      ]
     },
@@ -500,14 +500,14 @@
      "b": "他 动不动 就 骂 人 。",
      "be": "He shouts at people at the drop of a hat.",
      "x": [
-      "他 的 办公室 在 二 楼 。",
-      "我 上 个 月 见 过 他 妻子 。"
+      "他 动不动 就 请 我们 吃饭 。",
+      "经理 从不 骂 我们 。"
      ],
      "q": "What is wrong with the manager?",
      "o": [
       "He scolds people a lot",
-      "He is never there",
-      "He pays too little"
+      "He never praises people",
+      "He makes people work late"
      ]
     },
     {
@@ -516,14 +516,14 @@
      "b": "楼上 吵 得 我 睡不着 。",
      "be": "The noise upstairs is keeping me awake.",
      "x": [
-      "明天 的 电影 六点 开始 。",
-      "楼上 的 房租 比 这儿 贵 。"
+      "我 昨天 十二点 以前 就 睡 了 。",
+      "楼上 的 人 早 就 睡 了 。"
      ],
      "q": "Why is the speaker still awake?",
      "o": [
-      "It's noisy upstairs",
-      "They drank coffee",
-      "They are watching a film"
+      "Noise from upstairs",
+      "Noise from the street",
+      "A film on television"
      ]
     },
     {
@@ -532,14 +532,14 @@
      "b": "我 从不 怪 一起 打球 的 朋友 。",
      "be": "I never blame the friends I play with.",
      "x": [
-      "祝贺 你 ， 这 场 比赛 你 赢 了 。",
-      "足球 比赛 晚上 九点 才 开始 。"
+      "这 场 比赛 我们 赢 得 很 轻松 。",
+      "我 从不 跟 朋友 一起 看 比赛 。"
      ],
      "q": "Does the speaker blame their friend?",
      "o": [
       "No, never",
       "Yes, a little",
-      "Yes, completely"
+      "Yes, always"
      ]
     },
     {
@@ -548,14 +548,14 @@
      "b": "双方 还 在 商量 这 件 事 。",
      "be": "The two of them are still discussing it.",
      "x": [
-      "他们 的 房子 在 公园 旁边 。",
-      "孩子 的 数学 成绩 很 好 。"
+      "双方 是 去年 冬天 离婚 的 。",
+      "孩子 今年 该 上 小学 了 。"
      ],
      "q": "Who will the child live with?",
      "o": [
-      "It isn't decided yet",
-      "The mother",
-      "The father"
+      "Not decided yet",
+      "With the mother",
+      "With the grandparents"
      ]
     }
    ],
@@ -565,11 +565,11 @@
      "e": "You forgot your wife's birthday. You get home in the evening and see she's upset. You say:",
      "o": [
       "老婆 ， 都 是 我 不好 ， 我 请 你 吃 大餐 。",
-      "老婆 ， 这 场 足球 比赛 谁 赢 了 ？"
+      "老婆 ， 你 怎么 又 忘 了 我 的 生日 ？"
      ],
      "oe": [
       "Darling, it's all my fault. Let me take you out for a big dinner.",
-      "Darling, who won the football match?"
+      "Darling, how could you forget my birthday again?"
      ]
     },
     {
@@ -577,11 +577,11 @@
      "e": "A friend says her boyfriend never understands what she's thinking, and asks you what to do. You say:",
      "o": [
       "你们 应该 多 沟通 ， 别 让 他 猜 。",
-      "我 觉得 这 双 鞋 颜色 太 深 了 。"
+      "你们 应该 少 沟通 ， 让 他 自己 猜 。"
      ],
      "oe": [
       "You two should talk more. Don't make him guess.",
-      "I think these shoes are too dark."
+      "You two should talk less. Let him guess for himself."
      ]
     },
     {
@@ -589,11 +589,11 @@
      "e": "A friend has had a headache for days but still doesn't want to go to hospital. You say:",
      "o": [
       "别 忍 着 了 ， 我 陪 你 去 看 医生 。",
-      "别 着急 ， 飞机 还 没 起飞 呢 。"
+      "别 忍 着 了 ， 你 陪 我 去 看 医生 吧 。"
      ],
      "oe": [
       "Stop putting up with it. I'll go to the doctor with you.",
-      "Don't worry, the plane hasn't taken off yet."
+      "Stop putting up with it. Come to the doctor with me."
      ]
     },
     {
@@ -601,11 +601,11 @@
      "e": "You're in a meeting at home when your five-year-old son runs in wanting you to play with him. You say to him:",
      "o": [
       "别 闹 ， 爸爸 开 完 会 就 陪 你 玩 。",
-      "你 这个 月 的 房租 还 没 付 呢 。"
+      "别 闹 ， 你 开 完 会 再 陪 爸爸 玩 。"
      ],
      "oe": [
       "Settle down. Daddy will play with you as soon as the meeting's over.",
-      "You still haven't paid this month's rent."
+      "Settle down. Play with Daddy once your meeting's over."
      ]
     }
    ],
@@ -649,14 +649,14 @@
      "b": "他 跟 女朋友 分手 了 。",
      "be": "He's broken up with his girlfriend.",
      "x": [
-      "他 每天 坐 地铁 上班 。",
-      "他 女朋友 会 说 三 种 外语 。"
+      "他 跟 女朋友 去 看 电影 了 。",
+      "他 在 安慰 失恋 的 朋友 。"
      ],
      "q": "Why is Xiao Li crying?",
      "o": [
-      "He and his girlfriend split up",
-      "He failed an exam",
-      "He lost his job"
+      "He split up with his girlfriend",
+      "He had a row with his girlfriend",
+      "His girlfriend has moved abroad"
      ]
     },
     {
@@ -665,14 +665,14 @@
      "b": "这 是 奶奶 送 的 ， 我 舍不得 。",
      "be": "Grandma gave it to me, and I can't bear to part with it.",
      "x": [
-      "那 家 商场 周末 人 很 多 。",
-      "我 奶奶 做 的 饺子 最 好吃 。"
+      "这 是 奶奶 的 ， 我 早 就 扔 了 。",
+      "这 件 新 大衣 我 舍不得 穿 。"
      ],
      "q": "Where did the coat come from?",
      "o": [
-      "The speaker's grandmother",
-      "A second-hand shop",
-      "An old friend"
+      "A present from Grandma",
+      "A present from Mum",
+      "Bought with Grandma"
      ]
     },
     {
@@ -681,13 +681,13 @@
      "b": "与其 打电话 劝 ， 不如 去 看看 他 。",
      "be": "Rather than talking to him on the phone, we'd do better to go and see him.",
      "x": [
-      "他 上 个 月 换 了 新 手机 。",
-      "我 家 的 电话 是 白色 的 。"
+      "他 昨天 打电话 劝 了 我 半天 。",
+      "他 上 次 失恋 是 在 两 年 前 。"
      ],
      "q": "What does the speaker suggest?",
      "o": [
-      "Going to see Xiao Wang",
-      "Sending him a letter",
+      "Going to see him",
+      "Ringing him tonight",
       "Leaving him alone"
      ]
     },
@@ -697,14 +697,14 @@
      "b": "是 我 太 傻 ， 被 人 骗 了 。",
      "be": "I was too silly and got cheated.",
      "x": [
-      "我 昨天 晚上 九点 就 睡 了 。",
-      "电视 在 客厅 的 左边 。"
+      "是 他 太 傻 ， 被 我 骗 了 。",
+      "我 是 昨天 看见 那 个 广告 的 。"
      ],
      "q": "What happened to the speaker?",
      "o": [
       "They were cheated",
-      "They lost their phone",
-      "They won a prize"
+      "They cheated someone",
+      "They made an advert"
      ]
     },
     {
@@ -713,14 +713,14 @@
      "b": "请 转告 她 明天 不 上课 。",
      "be": "Please tell her there's no class tomorrow.",
      "x": [
-      "王 老师 住 在 学校 西边 。",
-      "我 觉得 数学 比 历史 难 。"
+      "她 明天 不 在 ， 您 后天 再 来 吧 。",
+      "没 什么 事 ， 我 就 是 王 老师 。"
      ],
      "q": "What is the message for Ms Wang?",
      "o": [
-      "There is no class tomorrow",
-      "A parent rang",
-      "The meeting is at nine"
+      "No class tomorrow",
+      "Class starts early tomorrow",
+      "No class today"
      ]
     },
     {
@@ -729,14 +729,14 @@
      "b": "因为 这 是 他们 的 秘密 。",
      "be": "Because it's their secret.",
      "x": [
-      "他们 俩 都 是 北京人 。",
-      "我 早上 吃 了 一 个 鸡蛋 。"
+      "他们 俩 的 事 是 我 告诉 你 的 。",
+      "这 是 我 悄悄 告诉 他们 的 。"
      ],
      "q": "Why did the speaker say nothing?",
      "o": [
-      "It was a secret",
-      "They forgot",
-      "They didn't know"
+      "It was their secret",
+      "It was the speaker's own secret",
+      "They had simply forgotten"
      ]
     },
     {
@@ -745,14 +745,14 @@
      "b": "不行 ， 一旦 碰 了 就 会 关机 。",
      "be": "No, once you touch it, it'll shut down.",
      "x": [
-      "桌子 是 昨天 新 买 的 。",
-      "外面 的 雨 已经 停 了 。"
+      "我 没 碰 过 桌子 上 的 电脑 。",
+      "电脑 一旦 关闭 就 很 难 打开 。"
      ],
      "q": "What will happen if you touch the computer?",
      "o": [
       "It will switch off",
-      "It will make a noise",
-      "It will get hot"
+      "It will not switch off",
+      "It will fall off the desk"
      ]
     },
     {
@@ -761,14 +761,14 @@
      "b": "他 在 跟 新 来 的 司机 谈话 。",
      "be": "He's talking to the new driver.",
      "x": [
-      "他 的 办公室 里 没有 空调 。",
-      "经理 昨天 坐 飞机 走 了 。"
+      "他 在 办公室 谈 了 一 个 小时 。",
+      "新 来 的 司机 在 跟 我 谈话 。"
      ],
      "q": "Who is with the manager?",
      "o": [
       "The new driver",
-      "A customer",
-      "A journalist"
+      "The old driver",
+      "The new manager"
      ]
     }
    ],
@@ -778,11 +778,11 @@
      "e": "Your good friend has had her heart broken and keeps crying on the phone. You want to comfort her. You say:",
      "o": [
       "别 难过 ， 我 现在 就 过去 陪 你 。",
-      "太 好 了 ， 祝 你们 永远 幸福 ！"
+      "哭 什么 ， 我 早 就 劝 你 分手 了 。"
      ],
      "oe": [
       "Don't be sad. I'm coming over right now to keep you company.",
-      "Wonderful! I wish you both lasting happiness!"
+      "What are you crying for? I told you ages ago to break up."
      ]
     },
     {
@@ -790,11 +790,11 @@
      "e": "Someone rang your friend to say he'd won a big prize but had to pay a thousand yuan first. You say:",
      "o": [
       "千万 别 付 ， 他 是 骗 你 的 ！",
-      "那 家 饭馆 的 鱼 不 新鲜 。"
+      "太 好 了 ， 快 把 钱 付 给 他 吧 ！"
      ],
      "oe": [
       "Whatever you do, don't pay. He's conning you!",
-      "The fish at that restaurant isn't fresh."
+      "Brilliant! Hurry up and pay him!"
      ]
     },
     {
@@ -802,11 +802,11 @@
      "e": "Someone you've just met keeps asking how much you earn a month. You don't want to answer. You say:",
      "o": [
       "不好意思 ， 私人 的 事 我 不 太 想 谈 。",
-      "没 问题 ， 我 明天 就 把 书 还 给 你 。"
+      "没 问题 ， 私人 的 事 你 随便 问 。"
      ],
      "oe": [
       "Sorry, I'd rather not talk about private matters.",
-      "No problem, I'll give you the book back tomorrow."
+      "No problem, ask me anything private you like."
      ]
     },
     {
@@ -814,11 +814,11 @@
      "e": "Xiao Liu isn't here and a colleague keeps going on about his faults. You don't want to listen. You say:",
      "o": [
       "在 背后 这么 说 他 不 太 好 吧 ？",
-      "小刘 ， 你 的 发言 非常 精彩 ！"
+      "他 还 有 哪些 缺点 ？ 你 接着 说 。"
      ],
      "oe": [
       "It isn't very nice to talk about him like that behind his back, is it?",
-      "Xiao Liu, your speech was brilliant!"
+      "What other faults does he have? Do go on."
      ]
     }
    ],
@@ -862,14 +862,14 @@
      "b": "行 ， 我 正好 没有 别的 事 。",
      "be": "Sure, I happen to have nothing else on.",
      "x": [
-      "孩子们 都 喜欢 吃 冰激凌 。",
-      "他 去年 就 上 小学 了 。"
+      "我 看 了 一会儿 ， 没 看 懂 。",
+      "我 的 孩子 已经 成年 了 。"
      ],
      "q": "Will the speaker help?",
      "o": [
-      "Yes, they are free",
-      "No, they are too busy",
-      "Only after dinner"
+      "Yes, they're free now",
+      "No, they're busy now",
+      "Yes, after dinner"
      ]
     },
     {
@@ -878,14 +878,14 @@
      "b": "一共 六十 ， 孩子 不用 买 票 。",
      "be": "Sixty altogether, and children don't need a ticket.",
      "x": [
-      "电影 八点 半 才 开始 。",
-      "我 把 手机 丢 在 地铁 上 了 。"
+      "一共 两 张 ， 都 是 成人 票 。",
+      "成人 票 得 去 那边 排队 买 。"
      ],
      "q": "Who gets in free?",
      "o": [
       "Children",
-      "Students",
-      "Older people"
+      "Adults",
+      "Students"
      ]
     },
     {
@@ -894,14 +894,14 @@
      "b": "我 是 在 老师 的 鼓励 下 改变 的 。",
      "be": "I changed thanks to my teacher's encouragement.",
      "x": [
-      "老师 的 办公室 在 楼上 。",
-      "我 以前 住 在 学校 附近 。"
+      "老师 在 我 的 鼓励 下 改变 了 。",
+      "我 以前 是 一 个 善于 说话 的 人 。"
      ],
      "q": "Who encouraged the speaker?",
      "o": [
       "A teacher",
-      "A parent",
-      "A colleague"
+      "A classmate",
+      "A parent"
      ]
     },
     {
@@ -910,14 +910,14 @@
      "b": "同学 的 父母 把 我 当成 女儿 。",
      "be": "A classmate's parents treated me like a daughter.",
      "x": [
-      "国外 的 水果 比 这儿 贵 。",
-      "我 下 个 月 就 要 考试 了 。"
+      "我 在 国外 照顾 同学 的 女儿 。",
+      "同学 的 父母 明年 要 去 国外 。"
      ],
      "q": "Who was kind to the speaker abroad?",
      "o": [
       "A classmate's parents",
-      "Her landlord",
-      "Her aunt"
+      "A classmate's daughter",
+      "Her own parents"
      ]
     },
     {
@@ -926,14 +926,14 @@
      "b": "小狗 的 陪伴 让 她 开心 多 了 。",
      "be": "The company of a little dog has made her much happier.",
      "x": [
-      "奶奶 的 生日 在 十一月 。",
-      "爷爷 每天 早上 去 打球 。"
+      "爷爷 的 陪伴 让 她 开心 多 了 。",
+      "爷爷 是 去年 冬天 去世 的 。"
      ],
      "q": "What has helped the grandmother?",
      "o": [
-      "A dog",
-      "A trip",
-      "A new flat"
+      "A dog's company",
+      "A grandchild's company",
+      "A long holiday"
      ]
     },
     {
@@ -942,14 +942,14 @@
      "b": "哪怕 下 大雪 也 得 去 跟 她 告别 。",
      "be": "Even if it snows heavily, I have to go and say goodbye to her.",
      "x": [
-      "她 最 喜欢 吃 四川 菜 。",
-      "我 上 个 星期 刚 买 了 新 手机 。"
+      "哪怕 下 大雪 她 也 得 来 送 我 。",
+      "昨天 没 下 雪 ， 我 去 机场 送 她 了 。"
      ],
      "q": "What will the speaker do tomorrow?",
      "o": [
       "Go and say goodbye",
-      "Stay at home",
-      "Ring her instead"
+      "Say goodbye by phone",
+      "Wait for the snow to stop"
      ]
     },
     {
@@ -958,14 +958,14 @@
      "b": "靠 教 孩子 弹 钢琴 赚钱 。",
      "be": "I made money by teaching children the piano.",
      "x": [
-      "坐 高铁 去 上海 最 快 。",
-      "我 的 孩子 不 喜欢 运动 。"
+      "我 是 五 年 前 来 上海 的 。",
+      "我 在 上海 学 了 三 年 钢琴 。"
      ],
      "q": "How did the speaker earn money?",
      "o": [
-      "Teaching piano",
-      "Driving a taxi",
-      "Working in a café"
+      "Teaching the piano",
+      "Learning the piano",
+      "Selling pianos"
      ]
     },
     {
@@ -974,14 +974,14 @@
      "b": "他 对 每 个 学生 都 很 有 耐心 。",
      "be": "He's very patient with every student.",
      "x": [
-      "他 明天 下午 没有 课 。",
-      "张 老师 的 车 是 黑色 的 。"
+      "张 老师 对 我 一点儿 耐心 都 没有 。",
+      "我 对 每 个 学生 都 很 有 耐心 。"
      ],
      "q": "What is Mr Zhang like?",
      "o": [
-      "Patient",
-      "Funny",
-      "Strict"
+      "Patient with students",
+      "Strict with students",
+      "Popular with parents"
      ]
     }
    ],
@@ -991,11 +991,11 @@
      "e": "A friend asks whether to buy the red car or the white one. You prefer white. You say:",
      "o": [
       "我 个人 觉得 白色 的 更 好看 。",
-      "这 件 太 小 了 ， 有 大 一点儿 的 吗 ？"
+      "我 个人 觉得 红色 的 更 好看 。"
      ],
      "oe": [
       "Personally, I think the white one looks better.",
-      "This one's too small. Do you have it in a bigger size?"
+      "Personally, I think the red one looks better."
      ]
     },
     {
@@ -1003,11 +1003,11 @@
      "e": "A friend finally has a home of their own and invites you over. As soon as you walk in, you say:",
      "o": [
       "你 的 新 家 真 漂亮 ， 祝贺 你 ！",
-      "你 打算 什么 时候 买 房子 ？"
+      "你 什么 时候 才 能 拥有 自己 的 房子 ？"
      ],
      "oe": [
       "Your new home is lovely. Congratulations!",
-      "When are you planning to buy a home?"
+      "When will you ever have a home of your own?"
      ]
     },
     {
@@ -1015,11 +1015,11 @@
      "e": "Your husband has been away on business for a month. This evening he video-calls you. You say:",
      "o": [
       "亲爱 的 ， 我 和 孩子 都 想 你 了 。",
-      "您好 ， 请问 您 找 哪 位 ？"
+      "请问 您 找 谁 ？ 我 丈夫 出差 了 。"
      ],
      "oe": [
       "Darling, the children and I miss you.",
-      "Hello, who would you like to speak to?"
+      "Who are you looking for? My husband's away on business."
      ]
     },
     {
@@ -1027,11 +1027,11 @@
      "e": "Your younger brother has got into his dream university and leaves home tomorrow. You say to him:",
      "o": [
       "要 珍惜 机会 ， 也 要 照顾 好 自己 。",
-      "没 考上 也 没关系 ， 明年 再 来 。"
+      "别 太 难过 ， 明年 再 考 一 次 吧 。"
      ],
      "oe": [
       "Make the most of this chance, and take care of yourself too.",
-      "It's fine that you didn't get in. Try again next year."
+      "Don't be too upset. Try again next year."
      ]
     }
    ],
@@ -1075,14 +1075,14 @@
      "b": "他 是 一 个 值得 信任 的 伙伴 。",
      "be": "He's a partner you can trust.",
      "x": [
-      "他 的 生日 在 春节 前 。",
-      "我 家 附近 有 一 个 公园 。"
+      "他 不 是 一 个 值得 信任 的 伙伴 。",
+      "我们 是 三 年 前 开始 做 生意 的 。"
      ],
      "q": "What does the speaker think of his partner?",
      "o": [
       "He can be trusted",
-      "He is too careful",
-      "He is very rich"
+      "He cannot be trusted",
+      "He has plenty of money"
      ]
     },
     {
@@ -1091,14 +1091,14 @@
      "b": "咱们 各自 付 各自 的 吧 。",
      "be": "Let's each pay for our own.",
      "x": [
-      "这 家 饭馆 九点 关门 。",
-      "晚饭 我 想 吃 饺子 。"
+      "咱们 各自 回 各自 的 家 吧 。",
+      "这 顿 饭 一共 三百 块 钱 。"
      ],
      "q": "Who will pay?",
      "o": [
-      "Each person pays for themselves",
-      "The speaker",
-      "The boss"
+      "Everyone pays their own",
+      "The speaker pays for all",
+      "They take turns paying"
      ]
     },
     {
@@ -1107,14 +1107,14 @@
      "b": "只要 热爱 这个 工作 ， 就 不 累 。",
      "be": "As long as you love this work, it isn't tiring.",
      "x": [
-      "学校 门口 新 开 了 一 家 书店 。",
-      "我 孩子 明年 上 高中 。"
+      "我 才 教 了 三 年 书 ， 还 是 新 老师 。",
+      "这 本 书 我 读 了 三十 遍 也 不 累 。"
      ],
      "q": "How does the speaker feel about the job?",
      "o": [
       "They love it",
-      "They are tired of it",
-      "They want to change jobs"
+      "They're tired of it",
+      "They find it easy"
      ]
     },
     {
@@ -1123,14 +1123,14 @@
      "b": "我们 一直 以 顾客 为 中心 。",
      "be": "We've always put our customers first.",
      "x": [
-      "我们 每 个 星期一 休息 。",
-      "那 位 顾客 的 伞 丢 了 。"
+      "我们 饭馆 是 去年 才 开 的 。",
+      "顾客 一直 不 喜欢 我们 的 菜 。"
      ],
      "q": "What does the restaurant care about most?",
      "o": [
       "Its customers",
-      "Low prices",
-      "Fast service"
+      "Its prices",
+      "Its cooks"
      ]
     },
     {
@@ -1139,14 +1139,14 @@
      "b": "听说 了 ， 大家 都 替 他 高兴 。",
      "be": "Yes, everyone's happy for him.",
      "x": [
-      "他 上 个 星期 感冒 了 。",
-      "我 没 学 过 法语 。"
+      "听说 了 ， 大家 都 替 他 难过 。",
+      "听说 了 ， 小王 也 替 我 高兴 。"
      ],
      "q": "How does everyone feel about the news?",
      "o": [
-      "Happy for Xiao Wang",
-      "Surprised",
-      "A little jealous"
+      "Happy for him",
+      "Sorry for him",
+      "Surprised at him"
      ]
     },
     {
@@ -1155,14 +1155,14 @@
      "b": "他 比 我 更 会 用 相机 。",
      "be": "He's better at using a camera than I am.",
      "x": [
-      "他 每天 坐 公交车 上班 。",
-      "那 家 商店 今天 不 开门 。"
+      "他 的 相机 比 我 的 更 贵 。",
+      "这 台 相机 是 他 借 给 我 的 。"
      ],
      "q": "Why did the speaker lend the camera?",
      "o": [
-      "The friend uses it better",
-      "It was broken",
-      "They have two"
+      "He uses it better",
+      "He paid to borrow it",
+      "His own one is broken"
      ]
     },
     {
@@ -1171,14 +1171,14 @@
      "b": "这 是 我 妈妈 亲自 做 的 。",
      "be": "My mum made it herself.",
      "x": [
-      "我 妈妈 在 银行 工作 。",
-      "那 家 咖啡馆 星期天 休息 。"
+      "这 是 我 给 妈妈 买 的 。",
+      "这 个 蛋糕 是 昨天 买 的 。"
      ],
      "q": "Where did the cake come from?",
      "o": [
       "Mum made it",
-      "A shop near home",
-      "A friend sent it"
+      "Mum bought it",
+      "Mum was given it"
      ]
     },
     {
@@ -1187,14 +1187,14 @@
      "b": "是 她 女儿 做 的 小 花 。",
      "be": "It's a little flower her daughter made.",
      "x": [
-      "她 每 天 早上 七点 起床 。",
-      "理发店 在 学校 对面 。"
+      "是 她 女儿 帮 她 别 的 。",
+      "她 女儿 的 头发 特别 长 。"
      ],
      "q": "What is in her hair?",
      "o": [
       "A flower her daughter made",
-      "A gold pin",
-      "A red ribbon"
+      "A flower her daughter picked",
+      "A pin her daughter bought"
      ]
     }
    ],
@@ -1204,11 +1204,11 @@
      "e": "You forgot you were meeting a friend and want to give him a sincere apology. You say:",
      "o": [
       "真 对不起 ， 让 你 白 等 了 半天 。",
-      "没关系 ， 这 不 是 你 的 错 。"
+      "没关系 ， 我 才 等 了 你 半天 。"
      ],
      "oe": [
       "I'm so sorry I kept you waiting for nothing.",
-      "That's all right, it isn't your fault."
+      "Never mind, I only waited half the day for you."
      ]
     },
     {
@@ -1216,11 +1216,11 @@
      "e": "A foreign friend is having dinner at yours and praises your delicious dumplings. You say:",
      "o": [
       "喜欢 就 多 吃 几 个 ！",
-      "对不起 ， 我们 这儿 不 卖 票 。"
+      "你 做 的 饺子 也 太 香 了 ！"
      ],
      "oe": [
       "If you like them, have some more!",
-      "Sorry, we don't sell tickets here."
+      "The dumplings you made are just delicious!"
      ]
     },
     {
@@ -1228,11 +1228,11 @@
      "e": "On your birthday you come home from work, open the door and find all your friends waiting inside. You say:",
      "o": [
       "太 让 我 惊喜 了 ， 谢谢 你们 ！",
-      "你们 的 作业 都 写完 了 吗 ？"
+      "生日 快乐 ， 这 是 给 你们 的 惊喜 ！"
      ],
      "oe": [
       "What a lovely surprise! Thank you all!",
-      "Have you all finished your homework?"
+      "Happy birthday! This is a surprise for you all!"
      ]
     },
     {
@@ -1240,11 +1240,11 @@
      "e": "Your colleague's child is ill, but he has to work late tonight. You say:",
      "o": [
       "你 快 回家 吧 ， 我 替 你 加班 。",
-      "你 帮 我 买 一 杯 咖啡 吧 。"
+      "我 先 回家 了 ， 你 替 我 加班 吧 。"
      ],
      "oe": [
       "You go home. I'll do the overtime for you.",
-      "Get me a coffee, will you?"
+      "I'm off home. You do my overtime for me."
      ]
     }
    ],

@@ -10,14 +10,14 @@
      "b": "我们 想 搞 一 个 唱歌 比赛 。",
      "be": "We're thinking of holding a singing contest.",
      "x": [
-      "周末 坐 地铁 的 人 很 多 。",
-      "上 次 比赛 我 得 了 第三 名 。"
+      "我们 上周 搞 了 一 个 唱歌 比赛 。",
+      "周末 的 活动 是 小王 搞 的 。"
      ],
      "q": "What will happen at the weekend?",
      "o": [
       "A singing contest",
-      "A football match",
-      "A cooking class"
+      "A dancing contest",
+      "A singing lesson"
      ]
     },
     {
@@ -26,14 +26,14 @@
      "b": "请 了 一 位 八十 岁 的 歌手 。",
      "be": "They've invited an eighty-year-old singer.",
      "x": [
-      "节目 晚上 八点 开始 。",
-      "我 家 的 电视 昨天 坏 了 。"
+      "请 了 八十 位 观众 来 看 节目 。",
+      "嘉宾 是 坐 飞机 从 上海 来 的 。"
      ],
      "q": "Who is tonight's guest?",
      "o": [
       "An elderly singer",
-      "A young writer",
-      "A famous cook"
+      "A teenage singer",
+      "An elderly writer"
      ]
     },
     {
@@ -42,14 +42,14 @@
      "b": "以 歌曲 为主 ， 还 有 两 段 京剧 。",
      "be": "It's mostly songs, plus two pieces of Peking opera.",
      "x": [
-      "晚会 在 学校 的 体育馆 举行 。",
-      "我 那天 穿 了 一 条 红 裙子 。"
+      "以 学生 为主 ， 还 有 几 位 老师 。",
+      "晚会 上 的 歌曲 都 是 学生 唱 的 。"
      ],
      "q": "What will there be most of at the party?",
      "o": [
       "Songs",
-      "Dances",
-      "Funny stories"
+      "Opera",
+      "Dances"
      ]
     },
     {
@@ -58,14 +58,14 @@
      "b": "争取 明天 中午 以前 写 完 。",
      "be": "I'll try to finish it by noon tomorrow.",
      "x": [
-      "那 篇 文章 一共 有 二十 页 。",
-      "我 昨天 写 了 一 封 信 。"
+      "争取 写 到 一万 字 左右 。",
+      "那 篇 文章 是 昨天 中午 写 完 的 。"
      ],
      "q": "When does the speaker hope to finish the article?",
      "o": [
       "By noon tomorrow",
-      "By this evening",
-      "By the end of next week"
+      "By noon today",
+      "By tomorrow night"
      ]
     },
     {
@@ -74,14 +74,14 @@
      "b": "好听 是 好听 ， 就是 歌词 太 难 记 。",
      "be": "It's nice enough, but the lyrics are too hard to remember.",
      "x": [
-      "我 觉得 这个 汤 有点儿 咸 。",
-      "这 首 歌 一共 有 四 分钟 。"
+      "好看 是 好看 ， 就是 故事 太 简单 。",
+      "这 首 歌 的 歌词 是 我 朋友 写 的 。"
      ],
      "q": "What is hard to remember?",
      "o": [
       "The lyrics",
-      "The singer's name",
-      "The dance"
+      "The melody",
+      "The title"
      ]
     },
     {
@@ -90,14 +90,14 @@
      "b": "是 我 儿子 ， 他 刚 开始 学 。",
      "be": "It's my son. He's just started learning.",
      "x": [
-      "楼 上 有 三 个 大 房间 。",
-      "我 每天 十一点 睡觉 。"
+      "是 楼 下 的 邻居 在 打 鼓 。",
+      "他 每天 晚上 八点 开始 打 鼓 。"
      ],
      "q": "Who is playing the drums?",
      "o": [
       "The speaker's son",
-      "The speaker's husband",
-      "A music teacher"
+      "The speaker's neighbour",
+      "The son's teacher"
      ]
     },
     {
@@ -106,14 +106,14 @@
      "b": "不 ， 我 不 擅长 唱歌 ， 我 弹 钢琴 。",
      "be": "No, I'm not good at singing. I play the piano.",
      "x": [
-      "不 ， 我 昨天 没有 去 爬 山 。",
-      "我们 的 乐队 有 五 个 人 。"
+      "对 ， 我 不 擅长 唱歌 ， 我 弹 钢琴 。",
+      "不 ， 我 最 擅长 唱歌 ， 不 会 弹 钢琴 。"
      ],
      "q": "What does the speaker do in the band?",
      "o": [
       "Plays the piano",
-      "Sings",
-      "Writes the songs"
+      "Plays the drums",
+      "Sings the songs"
      ]
     },
     {
@@ -122,14 +122,14 @@
      "b": "对 ， 我 想 试试 新 的 风格 。",
      "be": "Right, I want to try a new style.",
      "x": [
-      "对 ， 今天 是 我 的 生日 。",
-      "不 对 ， 那 本 书 是 他 的 。"
+      "对 ， 跟 以前 的 完全 一样 。",
+      "对 ， 我 一直 都 是 这 种 风格 。"
      ],
      "q": "Why is this painting different?",
      "o": [
       "The painter is trying a new style",
-      "A friend painted it",
-      "It isn't finished yet"
+      "The painter is copying an old style",
+      "The painter has changed teacher"
      ]
     }
    ],
@@ -139,11 +139,11 @@
      "e": "You're filling in an application form for your friend but aren't sure where he works. You say:",
      "o": [
       "你们 公司 的 名称 是 什么 ？",
-      "你们 公司 的 电梯 真 快 。"
+      "你们 公司 的 名称 是 谁 起 的 ？"
      ],
      "oe": [
       "What's the name of your company?",
-      "The lift at your company is really fast."
+      "Who came up with your company's name?"
      ]
     },
     {
@@ -151,11 +151,11 @@
      "e": "A customer asks why no one answered the phone in the afternoon. You say:",
      "o": [
       "公司 召开 会议 ， 我们 都 去 参加 了 。",
-      "公司 的 空调 太 冷 了 ， 我 穿 了 大衣 。"
+      "公司 明天 召开 会议 ， 欢迎 您 来 参加 。"
      ],
      "oe": [
       "The company was holding a meeting and we were all at it.",
-      "The air conditioning at work was too cold, so I wore an overcoat."
+      "The company is holding a meeting tomorrow. You're welcome to come."
      ]
     },
     {
@@ -163,11 +163,11 @@
      "e": "You're at a concert with a friend and you keep looking at your phone, which doesn't please them. You say:",
      "o": [
       "对不起 ， 我 不 看 了 ， 咱们 好好 欣赏 音乐 。",
-      "对不起 ， 我 忘 了 今天 要 下雨 。"
+      "别 管 我 ， 你 自己 好好 欣赏 音乐 吧 。"
      ],
      "oe": [
       "Sorry, I'll put it away. Let's enjoy the music properly.",
-      "Sorry, I forgot it was going to rain today."
+      "Leave me alone and enjoy the music yourself."
      ]
     },
     {
@@ -175,11 +175,11 @@
      "e": "A foreign friend has listened to an old song and asks you what it's about. You say:",
      "o": [
       "歌词 很 优美 ， 唱 的 是 家乡 的 月亮 。",
-      "这 位 歌手 的 皮鞋 特别 贵 。"
+      "这 首 歌曲 是 一 位 老 歌手 唱 的 。"
      ],
      "oe": [
       "The lyrics are beautiful. It's about the moon back home.",
-      "This singer's leather shoes are really expensive."
+      "This song is sung by an old singer."
      ]
     }
    ],
@@ -223,14 +223,14 @@
      "b": "没有 ， 看 来 看 去 都 不 喜欢 。",
      "be": "No, I've looked and looked and don't like any of them.",
      "x": [
-      "选 好 了 ， 我 要 一 杯 红茶 。",
-      "演出 是 在 周六 晚上 。"
+      "选 好 了 ， 看 来 看 去 都 不 喜欢 。",
+      "没有 ， 我 上周 就 选 好 了 。"
      ],
      "q": "Why hasn't the speaker chosen a costume?",
      "o": [
       "They don't like any of them",
-      "They are all too expensive",
-      "They've had no time to look"
+      "They don't fit properly",
+      "They all cost too much"
      ]
     },
     {
@@ -239,14 +239,14 @@
      "b": "因为 晚上 要 见 男朋友 的 父母 。",
      "be": "Because I'm meeting my boyfriend's parents tonight.",
      "x": [
-      "因为 我 昨天 没 睡 好 。",
-      "那 条 裙子 已经 卖 完 了 。"
+      "因为 今天 我 哪儿 也 不 打算 去 。",
+      "我 男朋友 的 父母 打扮 得 很 漂亮 。"
      ],
      "q": "Who is the speaker meeting tonight?",
      "o": [
       "Her boyfriend's parents",
-      "Her new boss",
-      "Her old classmates"
+      "Her boyfriend's boss",
+      "Her own parents"
      ]
     },
     {
@@ -255,14 +255,14 @@
      "b": "没有 ， 还 差 小李 一 个 人 。",
      "be": "No, we're still missing one person, Xiao Li.",
      "x": [
-      "没有 ， 我 没 去 过 南京 。",
-      "这 辆 车 有 四十 个 座位 。"
+      "到 齐 了 ， 还 差 小李 一 个 人 。",
+      "没有 ， 大家 都 已经 上 车 了 。"
      ],
      "q": "How many people are missing?",
      "o": [
       "One",
       "Two",
-      "Nobody"
+      "Ten"
      ]
     },
     {
@@ -271,13 +271,13 @@
      "b": "都 是 中国 式 的 老 家具 。",
      "be": "It's all old Chinese-style furniture.",
      "x": [
-      "奶奶 家 在 公园 的 旁边 。",
-      "我 上 个 月 刚 搬 了 家 。"
+      "家具 都 是 去年 在 网上 买 的 。",
+      "奶奶 家 是 中国 式 的 老 房子 。"
      ],
      "q": "What style is the furniture?",
      "o": [
       "Chinese",
-      "French",
+      "Western",
       "Modern"
      ]
     },
@@ -287,14 +287,14 @@
      "b": "应该 是 画 于 十八 世纪 。",
      "be": "It was probably painted in the eighteenth century.",
      "x": [
-      "我 十八 岁 开始 学习 画画儿 。",
-      "这儿 的 画 都 不 能 拍照 。"
+      "应该 是 一 位 老人 画 的 。",
+      "这 幅 画 要 展出 到 十八 号 。"
      ],
      "q": "How old is the painting?",
      "o": [
       "It's from the eighteenth century",
-      "It's from the last century",
-      "It was painted this year"
+      "It's from the nineteenth century",
+      "It's eighteen years old"
      ]
     },
     {
@@ -303,14 +303,14 @@
      "b": "不 累 ， 这 是 我 的 乐趣 。",
      "be": "No, I do it for pleasure.",
      "x": [
-      "不 累 ， 飞机 只 飞 一 个 小时 。",
-      "昨天 晚饭 我们 吃 的 是 饺子 。"
+      "不 累 ， 我 从来 不 做 饭 。",
+      "大家 天天 给 我 做 饭 ， 很 累 。"
      ],
      "q": "How does the speaker feel about cooking?",
      "o": [
       "It's a pleasure",
-      "It's exhausting",
-      "It's a waste of time"
+      "It's a duty",
+      "It's exhausting"
      ]
     },
     {
@@ -319,14 +319,14 @@
      "b": "有 一 个 关于 旧 手机 的 展览 。",
      "be": "There's an exhibition about old mobile phones.",
      "x": [
-      "图书馆 周一 上午 不 开门 。",
-      "我 的 手机 用 了 五 年 了 。"
+      "那个 展览 在 图书馆 的 三 楼 。",
+      "有 一 本 关于 旧 手机 的 新 书 。"
      ],
      "q": "What is the exhibition about?",
      "o": [
       "Old phones",
-      "Old maps",
-      "Old trains"
+      "Old photos",
+      "New phones"
      ]
     },
     {
@@ -335,14 +335,14 @@
      "b": "美术 课 ， 他 一 画 就 是 半天 。",
      "be": "Art. Once he starts drawing, he's at it for hours.",
      "x": [
-      "他 的 教室 在 四 楼 。",
-      "他 每天 早上 七点 去 学校 。"
+      "美术 课 ， 他 最 不 喜欢 画画儿 。",
+      "他 的 美术 老师 最 喜欢 他 。"
      ],
      "q": "What does the son love?",
      "o": [
       "Drawing",
-      "Singing",
-      "Running"
+      "Dancing",
+      "Singing"
      ]
     }
    ],
@@ -352,11 +352,11 @@
      "e": "Your friend has a job interview tomorrow and asks whether shorts are all right. You say:",
      "o": [
       "不行 ， 你 得 穿 一 套 正式 的 衣服 。",
-      "行 ， 短裤 最 适合 面试 了 。"
+      "行 ， 短裤 也 是 一 套 正式 的 衣服 。"
      ],
      "oe": [
       "No, you need to wear a formal outfit.",
-      "Sure, shorts are the best thing for an interview."
+      "Sure, shorts count as formal wear too."
      ]
     },
     {
@@ -364,11 +364,11 @@
      "e": "A colleague has bought a red overcoat but doesn't dare wear it in case people laugh. You say:",
      "o": [
       "大胆 地 穿 吧 ， 这个 样式 很 适合 你 。",
-      "大胆 地 说 吧 ， 你 的 汉语 很 流利 。"
+      "别 穿 了 ， 这个 样式 一定 会 让 人 笑 。"
      ],
      "oe": [
       "Be bold and wear it. The style really suits you.",
-      "Be bold and speak up. Your Chinese is very fluent."
+      "Don't wear it. A style like that is bound to get laughed at."
      ]
     },
     {
@@ -376,11 +376,11 @@
      "e": "You run a flower shop and a customer has just walked in. You say:",
      "o": [
       "欢迎 光临 ， 您 想 买 什么 花 ？",
-      "再见 ， 您 路 上 小心 。"
+      "谢谢 光临 ， 欢迎 您 下 次 再 来 。"
      ],
      "oe": [
       "Welcome! What flowers would you like?",
-      "Goodbye. Take care on your way."
+      "Thank you for coming. We hope to see you again."
      ]
     },
     {
@@ -388,11 +388,11 @@
      "e": "Your friend has painted a picture unlike anyone else's and asks what you think. You say:",
      "o": [
       "很 独特 ， 我 特别 喜欢 画 里 的 色彩 。",
-      "很 好吃 ， 就是 稍微 有点儿 咸 。"
+      "很 独特 ， 跟 别人 画 的 完全 一样 。"
      ],
      "oe": [
       "It's unique. I really love the colours in it.",
-      "It's delicious, just a little salty."
+      "It's very distinctive, exactly like everyone else's."
      ]
     }
    ],
@@ -436,14 +436,14 @@
      "b": "趁 太阳 还 没 下山 ， 现在 就 拍 。",
      "be": "Let's film right now, while the sun's still up.",
      "x": [
-      "太阳 比 地球 大 很 多 。",
-      "我 从 小 就 爱 看 电影 。"
+      "我们 是 上 个 月 开始 拍 的 。",
+      "我们 就 在 那 座 山 下面 拍 。"
      ],
      "q": "When will they start filming?",
      "o": [
       "Right away",
       "After sunset",
-      "Tomorrow morning"
+      "At sunrise"
      ]
     },
     {
@@ -452,14 +452,14 @@
      "b": "讲 的 是 一 个 小 山村 的 变化 。",
      "be": "It's about how a little mountain village has changed.",
      "x": [
-      "这 部 纪录片 有 两 个 小时 。",
-      "我 是 在 电视 上 看 的 。"
+      "是 一 位 年轻 导演 拍摄 的 。",
+      "是 在 一 个 小 山村 里 拍摄 的 。"
      ],
      "q": "What is the documentary about?",
      "o": [
       "A mountain village",
-      "A big factory",
-      "A rare bird"
+      "A mountain railway",
+      "A village school"
      ]
     },
     {
@@ -468,14 +468,14 @@
      "b": "我 观察 它们 快 一 年 了 。",
      "be": "I've been watching them for almost a year.",
      "x": [
-      "它们 冬天 会 飞 去 南方 。",
-      "那 棵 树 有 三百 岁 了 。"
+      "我 不 知道 它们 是 什么 鸟 。",
+      "那 两 只 鸟 是 去年 飞 来 的 。"
      ],
      "q": "How long has the speaker been watching the birds?",
      "o": [
       "Nearly a year",
-      "Nearly a week",
-      "About ten years"
+      "Nearly a month",
+      "Over two years"
      ]
     },
     {
@@ -484,14 +484,14 @@
      "b": "画面 很 美 ， 可是 故事 没 意思 。",
      "be": "It looked beautiful, but the story was dull.",
      "x": [
-      "电影票 是 我 同事 买 的 。",
-      "喜欢 ， 这 种 香蕉 很 甜 。"
+      "喜欢 ， 画面 和 故事 都 没 意思 。",
+      "不 喜欢 ， 画面 和 故事 都 很 棒 。"
      ],
      "q": "What was wrong with the film?",
      "o": [
       "The story was dull",
-      "The sound was bad",
-      "It was too long"
+      "The pictures were dull",
+      "The story was too sad"
      ]
     },
     {
@@ -500,14 +500,14 @@
      "b": "翻 着 翻 着 ， 突然 想 奶奶 了 。",
      "be": "As I was turning the pages, I suddenly missed Grandma.",
      "x": [
-      "相册 在 书包 的 下面 。",
-      "我 想 买 一 个 新 相机 。"
+      "翻 着 翻 着 ， 突然 笑 了 起来 。",
+      "奶奶 翻 着 相册 ， 突然 哭 了 。"
      ],
      "q": "Who was the speaker thinking of?",
      "o": [
       "Grandma",
-      "A school friend",
-      "Their daughter"
+      "Grandad",
+      "Mum"
      ]
     },
     {
@@ -516,14 +516,14 @@
      "b": "就 在 图书馆 前面 的 草地 上 吧 。",
      "be": "Let's do it on the grass in front of the library.",
      "x": [
-      "毕业 以后 我 想 回 老家 。",
-      "他 照片 拍 得 特别 好 。"
+      "就 在 毕业 那天 的 上午 吧 。",
+      "咱们 跟 王 老师 一起 合影 吧 。"
      ],
      "q": "Where will they have the photo taken?",
      "o": [
       "In front of the library",
-      "At the school gate",
-      "On the sports field"
+      "Inside the library",
+      "In front of the school gate"
      ]
     },
     {
@@ -532,14 +532,14 @@
      "b": "我 教 会 了 奶奶 用 手机 。",
      "be": "I taught my grandma to use a mobile phone.",
      "x": [
-      "我 比 我 弟弟 大 三 岁 。",
-      "奶奶 做 的 鱼 最 好吃 。"
+      "奶奶 教 会 了 我 用 手机 。",
+      "我 觉得 奶奶 的 成就 最 大 。"
      ],
      "q": "What is the speaker proud of?",
      "o": [
       "Teaching Grandma to use a phone",
-      "Winning a cooking prize",
-      "Learning three languages"
+      "Teaching Grandma to drive a car",
+      "Buying Grandma a new phone"
      ]
     },
     {
@@ -548,14 +548,14 @@
      "b": "对 ， 消息 早 就 在 网上 传播 开 了 。",
      "be": "Yes, the news spread online ages ago.",
      "x": [
-      "不 ， 我 不 知道 他 姓 什么 。",
-      "对 ， 我 的 手机 放 在 桌子 上 。"
+      "对 ， 我 一点儿 消息 也 没 听到 。",
+      "对 ， 他们 是 去年 在 网上 认识 的 。"
      ],
      "q": "Where has the news been going round?",
      "o": [
       "Online",
-      "At the office",
-      "On the radio"
+      "On television",
+      "At the wedding"
      ]
     }
    ],
@@ -565,11 +565,11 @@
      "e": "You've finished your friend's novel and he asks what you like best about it. You say:",
      "o": [
       "我 最 喜欢 里面 的 人物 ， 都 很 有趣 。",
-      "我 最 喜欢 夏天 去 海 里 游泳 。"
+      "我 一 个 人物 也 不 喜欢 ， 都 很 无聊 。"
      ],
      "oe": [
       "I like the characters best. They're all such fun.",
-      "What I like best is swimming in the sea in summer."
+      "I don't like a single character. They're all boring."
      ]
     },
     {
@@ -577,11 +577,11 @@
      "e": "Your friend wants to learn photography but has no money for a camera and asks you what to do. You say:",
      "o": [
       "你 可以 先 用 手机 练习 摄影 。",
-      "你 可以 先 去 海边 学 游泳 。"
+      "你 可以 先 买 一 台 最 贵 的 相机 。"
      ],
      "oe": [
       "You can practise photography on your phone to begin with.",
-      "You can go to the seaside and learn to swim first."
+      "You could start by buying the most expensive camera."
      ]
     },
     {
@@ -589,11 +589,11 @@
      "e": "Your friend has an interview tomorrow, but his hair is long and messy. You say:",
      "o": [
       "快 去 理发 吧 ， 面试 的 时候 形象 很 重要 。",
-      "快 回 家 吧 ， 面试 昨天 已经 结束 了 。"
+      "不用 理发 ， 面试 的 时候 形象 不 重要 。"
      ],
      "oe": [
       "Go and get a haircut. How you look matters at an interview.",
-      "Go home. The interview finished yesterday."
+      "No need for a haircut. Appearance doesn't matter at an interview."
      ]
     },
     {
@@ -601,11 +601,11 @@
      "e": "You've taken your little sister to the hospital for an injection and she's so scared she's about to cry. You say:",
      "o": [
       "别 怕 ， 你 握 着 我 的 手 就 不 疼 了 。",
-      "别 怕 ， 那 只 大 狗 已经 走 了 。"
+      "你 握 着 我 的 手 ， 我 就 不 怕 打针 了 。"
      ],
      "oe": [
       "Don't be scared. Hold my hand and it won't hurt.",
-      "Don't be scared. That big dog has gone."
+      "Hold my hand and I won't be scared of the injection."
      ]
     }
    ],
@@ -649,13 +649,13 @@
      "b": "演 一 个 不 会 说话 的 厨师 。",
      "be": "I play a cook who can't speak.",
      "x": [
-      "那 部 电影 拍 了 整整 两 年 。",
-      "我 是 跟 女朋友 去 看 的 。"
+      "那个 角色 是 明星 演 的 。",
+      "我 看 了 一 部 关于 厨师 的 电影 。"
      ],
      "q": "What is special about the cook in the film?",
      "o": [
       "He can't speak",
-      "He can't see",
+      "He can't hear",
       "He can't cook"
      ]
     },
@@ -665,14 +665,14 @@
      "b": "得 过 ， 他 被 评 为 最 好 的 司机 。",
      "be": "Yes, he was named best driver.",
      "x": [
-      "没有 ， 他 今天 没 开车 来 。",
-      "他 每天 早上 八点 上班 。"
+      "没有 ， 他 被 评 为 最 好 的 司机 。",
+      "得 过 ， 他 从来 没 得 过 什么 奖 。"
      ],
      "q": "What award did he win?",
      "o": [
       "Best driver",
-      "Best teacher",
-      "Best salesman"
+      "Safest driver",
+      "Best teacher"
      ]
     },
     {
@@ -681,14 +681,14 @@
      "b": "都 说 演员 比 故事 精彩 。",
      "be": "They all say the actors are better than the story.",
      "x": [
-      "影片 明天 晚上 七点 开始 。",
-      "电影院 就 在 商场 五 楼 。"
+      "都 说 那 家 电影院 的 座位 舒服 。",
+      "那 部 影片 是 两 位 明星 演 的 。"
      ],
      "q": "What do people like more about the film?",
      "o": [
       "The actors",
       "The story",
-      "The music"
+      "The scenery"
      ]
     },
     {
@@ -697,14 +697,14 @@
      "b": "他 想 当 动画 里 的 大 老虎 。",
      "be": "He wants to be the big tiger in the cartoon.",
      "x": [
-      "他 今年 已经 上 三 年级 了 。",
-      "他 昨天 不 小心 感冒 了 。"
+      "他 想 养 一 只 真 的 大 老虎 。",
+      "我 小时候 想 当 动画 明星 。"
      ],
      "q": "What does the son want to be?",
      "o": [
       "A cartoon tiger",
-      "A film director",
-      "A policeman"
+      "A cartoon artist",
+      "A zookeeper"
      ]
     },
     {
@@ -713,14 +713,14 @@
      "b": "难怪 他 的 身体 这么 好 。",
      "be": "No wonder he's in such good shape.",
      "x": [
-      "难怪 他 天天 都 起 得 很 晚 。",
-      "他 早饭 吃 了 三 个 鸡蛋 。"
+      "难怪 他 的 身体 这么 差 。",
+      "难怪 他 每天 都 睡 到 中午 。"
      ],
      "q": "What does the second speaker say about him?",
      "o": [
       "He's in good shape",
-      "He's always tired",
-      "He gets up late"
+      "He's in poor health",
+      "He's always asleep"
      ]
     },
     {
@@ -729,14 +729,14 @@
      "b": "昨天 训练 太 累 了 ， 一 动 就 疼 。",
      "be": "Training was so tiring yesterday that it hurts whenever I move.",
      "x": [
-      "我 的 手表 是 去年 买 的 。",
-      "你 的 衣服 颜色 很 好看 。"
+      "昨天 训练 很 轻松 ， 一点儿 也 不 疼 。",
+      "我 的 腿 昨天 训练 的 时候 很 疼 。"
      ],
      "q": "Why does the speaker's arm hurt?",
      "o": [
       "From training",
-      "From a fall",
-      "From an injection"
+      "From falling",
+      "From fighting"
      ]
     },
     {
@@ -745,14 +745,14 @@
      "b": "因为 你 跑步 的 姿势 不 对 。",
      "be": "Because your running posture is wrong.",
      "x": [
-      "因为 你 的 帽子 很 漂亮 。",
-      "公园 早上 六点 就 开门 。"
+      "因为 你 跑步 的 姿势 很 对 。",
+      "因为 你 是 我们 班 跑 得 最 快 的 。"
      ],
      "q": "What is the runner's problem?",
      "o": [
       "Their posture",
-      "Their shoes",
-      "Their diet"
+      "Their trainers",
+      "Their breathing"
      ]
     },
     {
@@ -761,13 +761,13 @@
      "b": "是 啊 ， 他 的 精力 太 好 了 。",
      "be": "I know, he's got so much energy.",
      "x": [
-      "是 啊 ， 这 张 床 太 贵 了 。",
-      "不 ， 我 十点 要 去 开会 。"
+      "是 啊 ， 他 八点 就 睡着 了 。",
+      "是 啊 ， 我 的 精力 没有 以前 好 了 。"
      ],
      "q": "Why won't the child go to sleep?",
      "o": [
       "He's full of energy",
-      "He's hungry",
+      "He's full of sweets",
       "He's afraid of the dark"
      ]
     }
@@ -778,11 +778,11 @@
      "e": "You spot a famous actress at the airport and your little sister asks who she is. You say:",
      "o": [
       "她 是 一 位 电影 明星 ， 你 不 认识 吗 ？",
-      "她 是 你 的 数学 老师 ， 你 忘 了 吗 ？"
+      "我 是 一 位 电影 明星 ， 你 不 认识 吗 ？"
      ],
      "oe": [
       "She's a film star. Don't you recognise her?",
-      "She's your maths teacher. Have you forgotten?"
+      "I'm a film star. Don't you recognise me?"
      ]
     },
     {
@@ -790,11 +790,11 @@
      "e": "A new classmate asks what kind of company you want to work for after graduating. You say:",
      "o": [
       "我 想 去 一 家 影视 公司 当 翻译 。",
-      "我 想 去 楼 下 买 一 杯 奶茶 。"
+      "我 毕业 以前 在 一 家 影视 公司 上 过 班 。"
      ],
      "oe": [
       "I'd like to be a translator at a film and television company.",
-      "I'd like to pop downstairs for a milk tea."
+      "Before graduating I worked at a film and TV company."
      ]
     },
     {
@@ -802,11 +802,11 @@
      "e": "Uncle's train is about to leave and you're standing outside it with your daughter. You say to her:",
      "o": [
       "快 挥 挥 手 ， 跟 叔叔 说 再见 ！",
-      "快 坐 好 ， 咱们 的 火车 要 开 了 ！"
+      "快 挥 挥 手 ， 欢迎 叔叔 来 咱们 家 ！"
      ],
      "oe": [
       "Quick, wave and say goodbye to Uncle!",
-      "Sit down properly, our train's about to leave!"
+      "Quick, give a wave and welcome Uncle to our home!"
      ]
     },
     {
@@ -814,11 +814,11 @@
      "e": "A colleague has a new job, finds it too hard and is afraid of not doing it well. You say:",
      "o": [
       "这 是 个 挑战 ， 不过 你 很 快 就 能 掌握 。",
-      "这 是 你 的 旧 工作 ， 你 早 就 会 了 。"
+      "这 是 个 挑战 ， 我 看 你 永远 掌握 不 了 。"
      ],
      "oe": [
       "It's a challenge, but you'll soon master it.",
-      "This is your old job. You've known how to do it for ages."
+      "It's a challenge, and I reckon you'll never get the hang of it."
      ]
     }
    ],
@@ -862,14 +862,14 @@
      "b": "二 比 二 ， 眼看 就要 结束 了 。",
      "be": "Two all, and it's just about to finish.",
      "x": [
-      "比赛 的 票 要 两百 块 钱 。",
-      "我 朋友 也 喜欢 踢 足球 。"
+      "二 比 二 ， 比赛 还 没有 开始 呢 。",
+      "眼看 就要 开始 了 ， 快 坐 下 。"
      ],
      "q": "What is the score?",
      "o": [
       "Two all",
       "Two nil",
-      "Three two"
+      "Two one"
      ]
     },
     {
@@ -878,14 +878,14 @@
      "b": "很 难 说 ， 对手 也 特别 强 。",
      "be": "It's hard to say. Our opponents are really strong too.",
      "x": [
-      "明天 下午 可能 会 下雨 。",
-      "能 ， 这 家 店 可以 用 信用卡 。"
+      "肯定 能 赢 ， 对手 比 我们 强 多 了 。",
+      "我们 队 昨天 赢 了 一 个 强 对手 。"
      ],
      "q": "Why isn't the speaker sure of winning?",
      "o": [
       "The other team is strong",
-      "A player is hurt",
-      "They haven't practised"
+      "The other team is rested",
+      "Their own team is tired"
      ]
     },
     {
@@ -894,14 +894,14 @@
      "b": "胜 了 ， 是 最后 一 分钟 进 的 球 。",
      "be": "Yes, the goal came in the last minute.",
      "x": [
-      "没有 ， 我 没 买 那 双 鞋 。",
-      "决赛 是 在 广州 举行 的 。"
+      "没 胜 ， 我们 比 对手 多 进 了 一 个 球 。",
+      "胜 了 ， 决赛 明天 晚上 才 开始 。"
      ],
      "q": "When did they score?",
      "o": [
       "In the last minute",
       "In the first minute",
-      "Just before half-time"
+      "In the last ten minutes"
      ]
     },
     {
@@ -910,14 +910,14 @@
      "b": "手机 上 有 直播 ， 不用 花 钱 。",
      "be": "There's a live stream on your phone. It's free.",
      "x": [
-      "今晚 我 吃 了 两 碗 米饭 。",
-      "上 个 月 的 比赛 真 精彩 。"
+      "今晚 八点 直播 ， 别 忘 了 看 。",
+      "昨晚 的 比赛 我 是 在 手机 上 看 的 。"
      ],
      "q": "How can they watch the match?",
      "o": [
       "On a phone, for free",
-      "In a bar",
-      "At the stadium"
+      "On a phone, for a fee",
+      "On television at home"
      ]
     },
     {
@@ -926,13 +926,13 @@
      "b": "当然 ， 雨 再 大 我 也 要 去 。",
      "be": "Of course. However hard it rains, I'm going.",
      "x": [
-      "雨伞 就 放 在 门 后面 。",
-      "不 ， 我 早上 没 吃 面包 。"
+      "当然 ， 雨 这么 大 我 就 不 去 了 。",
+      "不 去 了 ， 雨 再 大 我 也 要 去 。"
      ],
      "q": "What will the speaker do about the rain?",
      "o": [
       "Go out anyway",
-      "Wait until it stops",
+      "Go a bit later",
       "Practise indoors"
      ]
     },
@@ -942,13 +942,13 @@
      "b": "是 一 个 十六 岁 的 女 选手 。",
      "be": "It was a sixteen-year-old girl.",
      "x": [
-      "跳高 比赛 上午 十点 开始 。",
-      "我 从来 没 学 过 跳高 。"
+      "这 次 的 冠军 跳 了 一 米 九 。",
+      "十六 个 选手 参加 了 这 次 跳高 。"
      ],
      "q": "How old is the champion?",
      "o": [
       "Sixteen",
-      "Twenty-six",
+      "Sixty",
       "Nineteen"
      ]
     },
@@ -958,14 +958,14 @@
      "b": "我们 在 争 谁 先 用 洗手间 。",
      "be": "We're arguing over who gets the bathroom first.",
      "x": [
-      "洗手间 在 你 的 左边 。",
-      "我们 两 个 认识 十 年 了 。"
+      "我们 是 从 昨天 晚上 开始 争 的 。",
+      "他们 在 争 这 次 比赛 的 冠军 。"
      ],
      "q": "What are they arguing about?",
      "o": [
       "Who uses the bathroom first",
-      "Who does the washing-up",
-      "Who pays for dinner"
+      "Who cleans the bathroom first",
+      "Who gets to shower last"
      ]
     },
     {
@@ -974,14 +974,14 @@
      "b": "他们 以为 这里 是 个 公园 。",
      "be": "They think this is a park.",
      "x": [
-      "这 条 跑道 有 四百 米 长 。",
-      "我 每天 坐 公交车 上班 。"
+      "那 两 位 老人 正在 公园 里 散步 。",
+      "跑道 上 一 个 人 也 没有 。"
      ],
      "q": "Where do the old people think they are?",
      "o": [
       "In a park",
-      "At a bus stop",
-      "At school"
+      "In a garden",
+      "On a footpath"
      ]
     }
    ],
@@ -991,11 +991,11 @@
      "e": "The other side has already scored three goals. You're the captain and need to warn your players. You say:",
      "o": [
       "守 好 球门 ， 别 让 他们 再 进 球 了 ！",
-      "大家 去 洗澡 吧 ， 今天 不 比赛 了 。"
+      "守 好 球门 ， 让 他们 再 进 三 个 球 ！"
      ],
      "oe": [
       "Guard the goal well. Don't let them score again!",
-      "Go and have a shower, everyone. There's no match today."
+      "Guard the goal and let them score three more!"
      ]
     },
     {
@@ -1003,11 +1003,11 @@
      "e": "Your friend thinks the referee's decision is wrong and is so angry they want to run over to him. You say:",
      "o": [
       "冷静 一点儿 ， 听 裁判 的 吧 。",
-      "裁判 说 得 对 ， 你 赢 了 ， 祝贺 你 ！"
+      "别 生气 ， 裁判 也 得 听 你 的 。"
      ],
      "oe": [
       "Calm down. Let's accept what the referee says.",
-      "The referee's right. You've won, congratulations!"
+      "Don't be angry. The referee has to do what you say."
      ]
     },
     {
@@ -1015,11 +1015,11 @@
      "e": "Your student is taking part in a competition for the first time and is too nervous to go out. You say:",
      "o": [
       "别 怕 ， 赛场 上 的 人 都 会 给 你 加油 。",
-      "别 怕 ， 今天 的 作业 不 太 多 。"
+      "是 该 怕 ， 赛场 上 没有 人 会 给 你 加油 。"
      ],
      "oe": [
       "Don't be scared. Everyone in the arena will be cheering for you.",
-      "Don't be scared. There isn't much homework today."
+      "You should be scared. Nobody out there will cheer for you."
      ]
     },
     {
@@ -1027,11 +1027,11 @@
      "e": "Your friend came last in a running race and is feeling down. You say:",
      "o": [
       "能 跑 完 就 是 胜利 ， 再 慢 也 没关系 ！",
-      "祝贺 你 得 了 第一 ， 咱们 去 庆祝 吧 ！"
+      "跑 得 这么 慢 ， 还 不如 不 参加 呢 。"
      ],
      "oe": [
       "Finishing is a victory in itself. It doesn't matter how slow you were!",
-      "Congratulations on coming first. Let's go and celebrate!"
+      "Running that slowly, you'd have done better not to enter."
      ]
     }
    ],
@@ -1075,14 +1075,14 @@
      "b": "那 位 演 妈妈 的 演员 最 突出 。",
      "be": "The actress playing the mother stood out most.",
      "x": [
-      "剧场 门口 不 能 停车 。",
-      "我 昨天 买 了 两 张 票 。"
+      "那 场 戏 演 的 是 一 位 妈妈 的 故事 。",
+      "我 妈妈 觉得 那 场 戏 演 得 最 好 。"
      ],
      "q": "Who was the best in the play?",
      "o": [
       "The one playing the mother",
-      "The one playing the doctor",
-      "The youngest actor"
+      "The one playing the daughter",
+      "The one playing the doctor"
      ]
     },
     {
@@ -1091,14 +1091,14 @@
      "b": "京剧 也好 ， 舞蹈 也好 ， 我 都 喜欢 。",
      "be": "Peking opera or dance, I like them both.",
      "x": [
-      "京剧 演员 的 帽子 很 重 。",
-      "我 的 座位 在 你 左边 。"
+      "京剧 也好 ， 电影 也好 ， 票 都 不 便宜 。",
+      "我 妹妹 从 五 岁 开始 学 舞蹈 。"
      ],
      "q": "What does the speaker like?",
      "o": [
       "Both opera and dance",
-      "Only opera",
-      "Neither of them"
+      "Opera more than dance",
+      "Neither opera nor dance"
      ]
     },
     {
@@ -1107,14 +1107,14 @@
      "b": "灯光 坏 了 ， 正在 找 人 修 。",
      "be": "The lights have failed. They're getting someone to fix them.",
      "x": [
-      "舞台 上 有 五 个 演员 。",
-      "我 最 喜欢 黑色 的 大衣 。"
+      "灯光 太 亮 了 ， 眼睛 不 舒服 。",
+      "舞台 上 的 灯光 刚刚 修 好 。"
      ],
      "q": "What has gone wrong?",
      "o": [
       "The lights",
       "The sound",
-      "The curtain"
+      "The seats"
      ]
     },
     {
@@ -1123,14 +1123,14 @@
      "b": "去 学 舞蹈 了 ， 六点 才 回来 。",
      "be": "To her dance class. She won't be back until six.",
      "x": [
-      "她 今年 已经 九 岁 了 。",
-      "她 早上 喝 了 一 杯 牛奶 。"
+      "她 六 岁 就 开始 学 舞蹈 了 。",
+      "我 儿子 去 学 舞蹈 了 ， 还 没 回来 。"
      ],
      "q": "Where is the daughter?",
      "o": [
       "At a dance class",
-      "At a friend's house",
-      "At the library"
+      "At a drama class",
+      "At a dance show"
      ]
     },
     {
@@ -1139,14 +1139,14 @@
      "b": "有 人 在 演讲 ， 大家 在 鼓掌 。",
      "be": "Someone's giving a speech and everyone's clapping.",
      "x": [
-      "旁边 的 教室 没有 空调 。",
-      "我 不 太 喜欢 热闹 的 地方 。"
+      "没 人 演讲 ， 教室 里 很 安静 。",
+      "明天 有 人 来 演讲 ， 大家 都 想 听 。"
      ],
      "q": "What is happening next door?",
      "o": [
       "Someone is giving a speech",
-      "Someone is having a birthday party",
-      "The students are singing"
+      "Someone is giving a concert",
+      "Someone is having a party"
      ]
     },
     {
@@ -1155,14 +1155,14 @@
      "b": "不 下 了 ， 刚才 只是 一 阵 小 雨 。",
      "be": "No, it's stopped. That was just a light shower.",
      "x": [
-      "外面 有 一 家 新 饭馆 。",
-      "我 的 伞 是 蓝色 的 。"
+      "不 下 了 ， 雨 比 刚才 还 大 。",
+      "不 下 了 ， 你 出门 一定 要 带 伞 。"
      ],
      "q": "What is the weather like now?",
      "o": [
       "It has stopped raining",
-      "It's raining harder",
-      "It's snowing"
+      "It has started raining",
+      "It is raining harder"
      ]
     },
     {
@@ -1171,14 +1171,14 @@
      "b": "不 同意 ， 有 两 个 人 强烈 反对 。",
      "be": "No, two people are strongly against it.",
      "x": [
-      "我 家 的 猫 已经 三 岁 了 。",
-      "办公室 里 有 八 张 桌子 。"
+      "同意 ， 所有 人 都 强烈 反对 。",
+      "不 同意 ， 没有 一 个 人 反对 。"
      ],
      "q": "How many people strongly object?",
      "o": [
       "Two",
-      "Nobody",
-      "Eight"
+      "Ten",
+      "Nobody"
      ]
     },
     {
@@ -1187,14 +1187,14 @@
      "b": "很 完美 ， 就是 花 钱 太 多 。",
      "be": "It's perfect, it just costs too much.",
      "x": [
-      "我 觉得 你 的 鞋 有点儿 大 。",
-      "我 去年 夏天 去 了 海边 。"
+      "很 完美 ， 我 觉得 哪儿 都 不 好 。",
+      "我 的 旅行 计划 还 没有 做 好 。"
      ],
      "q": "What is the problem with the plan?",
      "o": [
       "It costs too much",
       "It takes too long",
-      "It's too dangerous"
+      "It starts too early"
      ]
     }
    ],
@@ -1204,11 +1204,11 @@
      "e": "You've reached the theatre door when your friend suddenly realises they've forgotten to bring the tickets. You say:",
      "o": [
       "没关系 ， 手机 上 应该 能 找到 电子票 。",
-      "没关系 ， 你 的 感冒 很 快 就 会 好 。"
+      "没关系 ， 你 把 票 给 我 就 行 了 。"
      ],
      "oe": [
       "Never mind, we should be able to find the e-tickets on your phone.",
-      "Never mind, your cold will soon be better."
+      "Never mind, just hand me the ticket."
      ]
     },
     {
@@ -1216,11 +1216,11 @@
      "e": "A foreign friend asks why lots of young people love watching Peking opera too. You say:",
      "o": [
       "因为 中国 戏剧 有 自己 的 魅力 。",
-      "因为 今天 地铁 上 人 特别 多 。"
+      "因为 年轻 人 都 觉得 戏剧 没有 魅力 。"
      ],
      "oe": [
       "Because Chinese drama has a charm of its own.",
-      "Because the underground is really crowded today."
+      "Because young people all find the theatre has no charm."
      ]
     },
     {
@@ -1228,11 +1228,11 @@
      "e": "Your friend is about to speak in front of lots of people for the first time and is afraid of doing badly. You say:",
      "o": [
       "放心 ， 说 得 好 不 好 ， 我 都 给 你 鼓掌 。",
-      "放心 ， 你 的 衣服 明天 就 干 了 。"
+      "放心 ， 你 说 得 不 好 ， 我 就 不 鼓掌 。"
      ],
      "oe": [
       "Don't worry, I'll clap for you however it goes.",
-      "Don't worry, your clothes will be dry by tomorrow."
+      "Don't worry, if you speak badly I just won't clap."
      ]
     },
     {
@@ -1240,11 +1240,11 @@
      "e": "Your friend has made a film about old people and asks what you think of it. You say:",
      "o": [
       "很 感人 ， 展现 了 老人 们 真正 的 生活 。",
-      "很 好喝 ， 我 还 想 再 来 一 杯 。"
+      "很 感人 ， 展现 了 孩子 们 快乐 的 生活 。"
      ],
      "oe": [
       "It's moving. It shows what old people's lives are really like.",
-      "It's delicious. I'd like another cup."
+      "It's very moving. It shows children's happy lives."
      ]
     }
    ],

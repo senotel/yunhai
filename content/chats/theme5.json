@@ -10,14 +10,14 @@
      "b": "我 低头 看 了 一 晚上 手机 。",
      "be": "I was looking down at my phone all evening.",
      "x": [
-      "我 的 手机 是 去年 买 的 。",
-      "楼下 的 药店 已经 关 门 了 。"
+      "我 的 腰 是 从 上 星期 开始 疼 的 。",
+      "他 低头 看 了 一 晚上 的 书 。"
      ],
      "q": "What caused the back pain?",
      "o": [
       "Looking down at a phone",
-      "Carrying heavy boxes",
-      "Falling off a bike"
+      "Sleeping on a hard bed",
+      "Sitting at a desk all day"
      ]
     },
     {
@@ -26,14 +26,14 @@
      "b": "床 太 硬 了 ， 我 想 换 软 的 。",
      "be": "It's too hard. I want to change it for a soft one.",
      "x": [
-      "我 家 一共 有 三 个 房间 。",
-      "床 的 旁边 有 一 张 小 桌子 。"
+      "床 是 上 个 周末 送 来 的 。",
+      "沙发 太 硬 了 ， 我 想 换 软 的 。"
      ],
      "q": "What's wrong with the bed?",
      "o": [
       "It's too hard",
-      "It's too small",
-      "It's too expensive"
+      "It's too soft",
+      "It's too small"
      ]
     },
     {
@@ -42,14 +42,14 @@
      "b": "你 的 大脑 需要 休息 一下 。",
      "be": "Your brain needs a bit of a rest.",
      "x": [
-      "数学 老师 的 办公室 在 三 楼 。",
-      "你 的 铅笔 是 蓝色 的 。"
+      "你 的 数学 老师 需要 休息 一下 。",
+      "你 今天 的 数学 题 都 做 对 了 。"
      ],
      "q": "What does the second person think is needed?",
      "o": [
       "A rest",
-      "A new teacher",
-      "More homework"
+      "More practice",
+      "A new teacher"
      ]
     },
     {
@@ -58,14 +58,14 @@
      "b": "你 得 先 坚持 练 三 个 月 。",
      "be": "You'll have to keep training for three months first.",
      "x": [
-      "健身房 就 在 超市 楼上 。",
-      "我 今天 穿 了 一 双 新 鞋 。"
+      "你 得 每天 下午 三 点 来 练 。",
+      "我 是 三 个 月 以前 开始 练 的 。"
      ],
      "q": "How long does the training need to go on first?",
      "o": [
       "Three months",
       "Three weeks",
-      "A whole year"
+      "Three years"
      ]
     },
     {
@@ -74,13 +74,13 @@
      "b": "步行 就 行 ， 只有 一 公里 。",
      "be": "We can just walk. It's only a kilometre.",
      "x": [
-      "那 家 饭馆 的 鱼 很 新鲜 。",
-      "我 不 太 会 用 筷子 。"
+      "我们 是 步行 去 的 ， 不 远 。",
+      "六 点 去 就 行 ， 现在 人 太 多 。"
      ],
      "q": "How will they get to the restaurant?",
      "o": [
       "On foot",
-      "By taxi",
+      "By bike",
       "By bus"
      ]
     },
@@ -90,14 +90,14 @@
      "b": "我 天天 锻炼 ， 体力 比 你 好 。",
      "be": "I exercise every day. I've got more stamina than you.",
      "x": [
-      "我 年轻 的 时候 当 过 老师 。",
-      "你 奶奶 做 的 饺子 最 好吃 。"
+      "我 天天 锻炼 ， 可是 走 得 很 慢 。",
+      "你 天天 锻炼 ， 体力 比 我 好 。"
      ],
      "q": "Why is Grandad so quick?",
      "o": [
       "He exercises every day",
-      "He's late for something",
-      "He has new shoes"
+      "He is in a great hurry",
+      "He knows a short cut"
      ]
     },
     {
@@ -106,14 +106,14 @@
      "b": "我 听 得 出 他 的 脚步 声 。",
      "be": "I can recognise the sound of his footsteps.",
      "x": [
-      "爸爸 今天 买 了 一 个 大 西瓜 。",
-      "他 下 个 月 要 去 上海 出差 。"
+      "爸爸 是 昨天 晚上 回来 的 。",
+      "我 听 不 出 他 的 脚步 声 。"
      ],
      "q": "How did the second person know it was Dad?",
      "o": [
       "By his footsteps",
       "By his voice",
-      "By his car"
+      "By his cough"
      ]
     },
     {
@@ -122,14 +122,14 @@
      "b": "那 不 是 水 ， 是 我 的 汗水 。",
      "be": "That's not water, it's my sweat.",
      "x": [
-      "这 件 衣服 是 打折 的 时候 买 的 。",
-      "我 最 喜欢 穿 蓝色 的 衣服 。"
+      "衣服 是 我 昨天 洗 的 。",
+      "我 的 衣服 上 一点儿 水 也 没有 。"
      ],
      "q": "What is on the clothes?",
      "o": [
       "Sweat",
       "Rain",
-      "Tea"
+      "Soup"
      ]
     }
    ],
@@ -139,11 +139,11 @@
      "e": "A friend sleeps only four hours a night and says it's fine. You warn him:",
      "o": [
       "睡眠 太 少 ， 一旦 身体 出 问题 就 晚 了 。",
-      "你 睡 得 太 多 了 ， 以后 少 睡 点儿 吧 。"
+      "睡眠 太 多 ， 对 大脑 一点儿 好处 也 没有 。"
      ],
      "oe": [
       "You're sleeping too little. Once your health goes wrong, it'll be too late.",
-      "You sleep too much. Sleep a bit less from now on."
+      "You're sleeping too much. It does your brain no good at all."
      ]
     },
     {
@@ -151,11 +151,11 @@
      "e": "It's your first go at the piano. After two hours the teacher asks why you've stopped. You say:",
      "o": [
       "我 的 手指 累 得 动 不 了 了 。",
-      "我 的 脚 太 大 ， 买 不 到 合适 的 鞋 。"
+      "我 的 手指 一点儿 也 不 累 。"
      ],
      "oe": [
       "My fingers are so tired they won't move.",
-      "My feet are too big; I can't find shoes that fit."
+      "My fingers aren't tired at all."
      ]
     },
     {
@@ -163,11 +163,11 @@
      "e": "Dad lies on the sofa every day after dinner. You want him to go out for a walk. You say:",
      "o": [
       "饭 后 散步 对 身体 有益 ， 走 吧 ！",
-      "这 个 沙发 太 旧 了 ， 换 一 个 吧 。"
+      "饭 后 躺 着 对 身体 有益 ， 别 动 ！"
      ],
      "oe": [
       "A walk after a meal is good for you. Come on!",
-      "This sofa's too old. Let's get another one."
+      "Lying down after a meal is good for you. Don't move!"
      ]
     },
     {
@@ -175,11 +175,11 @@
      "e": "There are only 200 metres left in the race. You're cheering your friend on from the side. You shout:",
      "o": [
       "快 加速 ， 前面 只有 一 个 人 了 ！",
-      "别 着急 ， 先 坐下 喝 杯 茶 吧 ！"
+      "慢 一点儿 ， 还 剩 两百 米 呢 ！"
      ],
      "oe": [
       "Speed up! There's only one person ahead of you!",
-      "No hurry! Sit down and have a cup of tea first!"
+      "Slow down! There are still 200 metres to go!"
      ]
     }
    ],
@@ -223,14 +223,14 @@
      "b": "对 ， 我 开 着 空调 睡 了 一 夜 。",
      "be": "Yes, I slept all night with the air con on.",
      "x": [
-      "不用 ， 我 自己 去 超市 买 吧 。",
-      "这 台 空调 比 那 台 便宜 。"
+      "我 没 咳嗽 ， 也 没 开 空调 。",
+      "他 开 着 窗户 睡 了 一 个 下午 。"
      ],
      "q": "Why is the second person ill?",
      "o": [
-      "They slept with the air con on",
-      "They got wet in the rain",
-      "They ate something bad"
+      "Slept with the air con on",
+      "Slept with the window open",
+      "Went out without a coat"
      ]
     },
     {
@@ -239,14 +239,14 @@
      "b": "他 得 了 流感 ， 在 家 休息 呢 。",
      "be": "He's got the flu. He's resting at home.",
      "x": [
-      "他 最 喜欢 上 体育 课 。",
-      "学校 门口 有 一 家 小 书店 。"
+      "他 这 几 天 都 来 上学 了 。",
+      "他 每天 都 是 走路 去 上学 的 。"
      ],
      "q": "Why is the boy off school?",
      "o": [
       "He has the flu",
-      "He is on holiday",
-      "He broke his arm"
+      "He has a fever",
+      "He hurt his leg"
      ]
     },
     {
@@ -255,14 +255,14 @@
      "b": "有点儿 紧 ， 有 大 一点儿 的 吗 ？",
      "be": "They're a bit tight. Have you got a bigger pair?",
      "x": [
-      "手套 在 箱子 的 最 下面 。",
-      "昨天 的 雪 下 得 真 大 。"
+      "这 双 鞋 我 穿 着 有点儿 紧 。",
+      "有点儿 紧 ， 有 小 一点儿 的 吗 ？"
      ],
      "q": "What's wrong with the gloves?",
      "o": [
       "They're too tight",
-      "They're too thin",
-      "They're too dear"
+      "They're too loose",
+      "They're too thin"
      ]
     },
     {
@@ -271,14 +271,14 @@
      "b": "别 担心 ， 他 比 昨天 好 多 了 。",
      "be": "Don't worry, he's much better than yesterday.",
      "x": [
-      "你 爸爸 是 一 位 有名 的 教授 。",
-      "医院 门口 不 能 停车 。"
+      "他 是 昨天 下午 住 进来 的 。",
+      "别 担心 ， 你 比 昨天 好 多 了 。"
      ],
      "q": "What does the doctor say about the father?",
      "o": [
-      "He's better than yesterday",
-      "He needs a new medicine",
-      "He can go home today"
+      "Better than yesterday",
+      "Worse than yesterday",
+      "The same as yesterday"
      ]
     },
     {
@@ -287,14 +287,14 @@
      "b": "路上 堵车 ， 还 要 等 五 分钟 。",
      "be": "There's a traffic jam. It'll be another five minutes.",
      "x": [
-      "我 从来 没 坐 过 救护车 。",
-      "医院 的 护士 都 很 热情 。"
+      "救护车 早 就 到 门口 了 。",
+      "路上 不 堵车 ， 我 五 分钟 就 到 。"
      ],
      "q": "Why is the ambulance late?",
      "o": [
-      "There's a traffic jam",
-      "It has broken down",
-      "It went to the wrong street"
+      "A traffic jam",
+      "A flat tyre",
+      "A wrong address"
      ]
     },
     {
@@ -303,13 +303,13 @@
      "b": "是 我 从 河 里 救 上来 的 。",
      "be": "I rescued it from the river.",
      "x": [
-      "它 每天 都 要 喝 两 杯 牛奶 。",
-      "我 弟弟 特别 怕 狗 。"
+      "是 我 上 个 月 带 回 家 的 。",
+      "它 是 从 我 家 跑 出去 的 。"
      ],
      "q": "How did they get the kitten?",
      "o": [
       "Rescued it from a river",
-      "Bought it at a shop",
+      "Found it in the street",
       "Got it from a neighbour"
      ]
     },
@@ -319,14 +319,14 @@
      "b": "没关系 ， 你 想 问 什么 ？",
      "be": "That's all right. What would you like to ask?",
      "x": [
-      "那个 杯子 不 是 我 打 坏 的 。",
-      "这 条 路 上 个 月 就 修 好 了 。"
+      "对不起 ， 我 不 该 打断 您 。",
+      "没关系 ， 我 想 问 您 一 件 事 。"
      ],
      "q": "How does the second person take the interruption?",
      "o": [
       "They don't mind",
-      "They get angry",
-      "They say to come back later"
+      "They get annoyed",
+      "They say 'not now'"
      ]
     },
     {
@@ -335,14 +335,14 @@
      "b": "儿子 发烧 了 ， 我 陪 他 来 看 急诊 。",
      "be": "My son has a fever. I've brought him to A&E.",
      "x": [
-      "这 家 医院 一共 有 十二 层 。",
-      "我 的 睡衣 是 妈妈 送 的 。"
+      "儿子 发烧 了 ， 我 在 家 陪 他 呢 。",
+      "我 是 坐 出租车 来 医院 的 。"
      ],
      "q": "Why is the second person at the hospital?",
      "o": [
       "Their son has a fever",
-      "They work nights there",
-      "They are visiting a friend"
+      "Their son works there",
+      "Their father is ill"
      ]
     }
    ],
@@ -352,11 +352,11 @@
      "e": "It's minus ten outside and your son is about to go out in just a jumper. You say:",
      "o": [
       "穿上 大衣 ， 戴上 手套 ， 以免 着凉 。",
-      "外面 太 热 了 ， 把 毛衣 也 脱 了 吧 。"
+      "脱 了 大衣 和 手套 吧 ， 以免 太 热 。"
      ],
      "oe": [
       "Put on your coat and gloves so you don't catch a chill.",
-      "It's too hot outside. Take your jumper off too."
+      "Take off your coat and gloves so you don't get too hot."
      ]
     },
     {
@@ -364,11 +364,11 @@
      "e": "A colleague asks why you go and wash your hands the moment you get back to the office. You say:",
      "o": [
       "最近 流感 很 厉害 ， 得 防 着 点儿 。",
-      "洗手间 在 电梯 的 左边 。"
+      "最近 流感 已经 过去 了 ， 不用 防 了 。"
      ],
      "oe": [
       "The flu's bad at the moment. You've got to guard against it.",
-      "The toilets are to the left of the lift."
+      "The flu's over now. No need to guard against it."
      ]
     },
     {
@@ -376,11 +376,11 @@
      "e": "A new colleague is afraid of bothering you with too many questions. To put him at ease, you say:",
      "o": [
       "有 问题 随时 来 找 我 ， 别 客气 。",
-      "以后 请 你 不要 再 来 问 我 了 。"
+      "我 很 忙 ， 别 总 来 打断 我 。"
      ],
      "oe": [
       "Come and find me any time you have a question. Don't be shy.",
-      "Please don't come and ask me anything again."
+      "I'm busy. Don't keep coming and interrupting me."
      ]
     },
     {
@@ -388,11 +388,11 @@
      "e": "In the street you see an old person suddenly fall to the ground. You say to the person next to you:",
      "o": [
       "快 叫 救护车 ， 我 来 照顾 他 ！",
-      "今天 天气 不错 ， 咱们 去 拍照 吧 。"
+      "别 叫 救护车 ， 他 自己 会 起来 的 。"
      ],
      "oe": [
       "Quick, call an ambulance! I'll look after him!",
-      "Lovely weather today. Let's go and take some photos."
+      "Don't call an ambulance. He'll get up by himself."
      ]
     }
    ],
@@ -436,14 +436,14 @@
      "b": "对不起 ， 今天 的 号 都 挂 完 了 。",
      "be": "Sorry, today's appointments have all gone.",
      "x": [
-      "医院 对面 有 一 家 花店 。",
-      "我 的 手机 号码 没 换 。"
+      "挂号 的 地方 在 一 楼 门口 。",
+      "他 昨天 下午 就 挂 上 号 了 。"
      ],
      "q": "Can they see a doctor today?",
      "o": [
       "No, it's full",
-      "Yes, right now",
-      "Yes, but only after lunch"
+      "Yes, straight away",
+      "Yes, after lunch"
      ]
     },
     {
@@ -452,14 +452,14 @@
      "b": "她 住 在 三 楼 的 六 号 病房 。",
      "be": "She's in Ward 6 on floor three.",
      "x": [
-      "她 下 个 月 就 七十 岁 了 。",
-      "她 不 爱 吃 太 甜 的 东西 。"
+      "她 是 上 个 星期六 住 进来 的 。",
+      "她 在 这儿 住 了 六 天 了 。"
      ],
      "q": "Where is Granny Li?",
      "o": [
-      "In Ward 6",
-      "In Ward 3",
-      "In Ward 10"
+      "Ward 6, third floor",
+      "Ward 3, sixth floor",
+      "Ward 6, sixth floor"
      ]
     },
     {
@@ -468,14 +468,14 @@
      "b": "公司 临时 换 了 别人 去 。",
      "be": "The company switched to someone else at the last minute.",
      "x": [
-      "北京 有 很 多 好吃 的 东西 。",
-      "我 去 过 三 次 北京 。"
+      "公司 临时 让 我 去 北京 出差 。",
+      "我 是 坐 火车 去 的 北京 。"
      ],
      "q": "Why isn't the second person going to Beijing?",
      "o": [
-      "Someone else is going instead",
-      "The flight was cancelled",
-      "They feel ill"
+      "Someone else is going",
+      "The trip was cancelled",
+      "The date was changed"
      ]
     },
     {
@@ -484,13 +484,13 @@
      "b": "我 一 听见 抽 血 就 害怕 。",
      "be": "I get scared the moment I hear \"blood test\".",
      "x": [
-      "护士 的 衣服 是 白色 的 。",
-      "我 今天 是 坐 地铁 来 的 。"
+      "我 一 听见 抽 血 就 高兴 。",
+      "护士 一 看见 我 就 害怕 。"
      ],
      "q": "What is the second person afraid of?",
      "o": [
       "Having blood taken",
-      "Taking pills",
+      "Having an operation",
       "Seeing the dentist"
      ]
     },
@@ -500,14 +500,14 @@
      "b": "他 说 我 只是 吃 得 太 多 了 。",
      "be": "He said I'd simply eaten too much.",
      "x": [
-      "医生 的 办公室 在 二 楼 。",
-      "我 去年 才 学会 游泳 。"
+      "他 说 你 只是 吃 得 太 少 了 。",
+      "我 是 昨天 上午 去 看 的 病 。"
      ],
      "q": "What was the problem?",
      "o": [
       "Eating too much",
-      "Sleeping too little",
-      "A bad cold"
+      "Eating too little",
+      "Eating too fast"
      ]
     },
     {
@@ -516,14 +516,14 @@
      "b": "她 学 的 是 动物 医学 。",
      "be": "She's studying veterinary medicine.",
      "x": [
-      "她 的 大学 就 在 海边 。",
-      "她 的 个子 比 我 高 。"
+      "她 是 去年 九月 上 的 大学 。",
+      "她 的 大学 在 上海 。"
      ],
      "q": "What is the daughter studying?",
      "o": [
       "Veterinary medicine",
-      "Law",
-      "Music"
+      "Chinese medicine",
+      "Animal science"
      ]
     },
     {
@@ -532,14 +532,14 @@
      "b": "不 严重 ， 明天 就 可以 出院 。",
      "be": "It's not serious. They can leave hospital tomorrow.",
      "x": [
-      "您 爱人 说话 真 幽默 。",
-      "这 家 医院 是 前年 才 开 的 。"
+      "他 是 昨天 晚上 住 的 院 。",
+      "不 严重 ， 我 明天 就 可以 出院 。"
      ],
      "q": "When can the patient go home?",
      "o": [
       "Tomorrow",
-      "Next week",
-      "In a month"
+      "Tonight",
+      "Next week"
      ]
     },
     {
@@ -548,14 +548,14 @@
      "b": "不 能 ， 出 了 事 后果 很 严重 。",
      "be": "No. If something happens, the consequences are serious.",
      "x": [
-      "我 哥哥 的 车 是 黑色 的 。",
-      "我 昨天 给 你 发 了 三 条 短信 。"
+      "我 开车 的 时候 没 收到 短信 。",
+      "短信 是 我 下 车 后 发 的 。"
      ],
      "q": "What does the second person think of texting at the wheel?",
      "o": [
       "It's dangerous",
-      "It's fine on quiet roads",
-      "It saves time"
+      "It's fairly safe",
+      "It's a time-saver"
      ]
     }
    ],
@@ -565,11 +565,11 @@
      "e": "Mum is leaving hospital today. She has her coat on and is in a hurry to go. You say:",
      "o": [
       "等 一下 ， 出院 手续 还 没 办 完 呢 。",
-      "生日 快乐 ！ 这 是 送给 您 的 大衣 。"
+      "快 走 吧 ， 出院 手续 不用 办 了 。"
      ],
      "oe": [
       "Hang on, the discharge paperwork isn't finished yet.",
-      "Happy birthday! This coat is for you."
+      "Let's go. There's no need to do the discharge paperwork."
      ]
     },
     {
@@ -577,11 +577,11 @@
      "e": "You're off to climb a snowy mountain. Mum worries you couldn't pay for treatment if you got hurt. You say:",
      "o": [
       "放心 吧 ， 我 已经 买 了 保险 。",
-      "我 特别 喜欢 雪山 上 的 风景 。"
+      "放心 吧 ， 我 从来 不 买 保险 。"
      ],
      "oe": [
       "Don't worry, I've already bought insurance.",
-      "I really love the views up on snowy mountains."
+      "Don't worry, I never buy insurance."
      ]
     },
     {
@@ -589,11 +589,11 @@
      "e": "You're a nurse and find that a patient suddenly has a high fever. You ring the doctor and say:",
      "o": [
       "病人 病情 有 变化 ， 请 您 立即 过来 。",
-      "病人 一切 正常 ， 您 不用 过来 了 。"
+      "病人 病情 没 变化 ， 您 不用 过来 了 。"
      ],
      "oe": [
       "The patient's condition has changed. Please come immediately.",
-      "The patient is perfectly fine. You needn't come."
+      "The patient's condition hasn't changed. You needn't come."
      ]
     },
     {
@@ -601,11 +601,11 @@
      "e": "An old classmate you haven't seen for ages asks how your parents' health is. You say:",
      "o": [
       "他们 的 身体 状况 都 不错 ， 谢谢 。",
-      "他们 上 个 星期 换 了 一 辆 新 车 。"
+      "他们 的 经济 状况 都 不错 ， 谢谢 。"
      ],
      "oe": [
       "They're both in good health, thank you.",
-      "They got a new car last week."
+      "They're both doing well financially, thank you."
      ]
     }
    ],
@@ -649,14 +649,14 @@
      "b": "从 早上 一直 做 到 下午 三 点 。",
      "be": "It went on from the morning right through to three in the afternoon.",
      "x": [
-      "手术室 在 五 楼 的 右边 。",
-      "张 大夫 明天 开始 休假 。"
+      "手术 是 在 三 楼 做 的 。",
+      "明天 的 手术 下午 三 点 开始 。"
      ],
      "q": "When did the operation finish?",
      "o": [
       "At three in the afternoon",
-      "At noon",
-      "Late at night"
+      "At three in the morning",
+      "At noon the next day"
      ]
     },
     {
@@ -665,14 +665,14 @@
      "b": "我 想 捐 给 山区 的 孩子 。",
      "be": "I'd like to donate them to children in the mountains.",
      "x": [
-      "这 家 商场 的 衣服 太 贵 了 。",
-      "我 昨天 逛 了 一 天 街 。"
+      "这些 衣服 是 山区 的 孩子 捐 的 。",
+      "这些 都 是 我 去年 买 的 。"
      ],
      "q": "What will happen to the old clothes?",
      "o": [
       "They'll be donated",
-      "They'll be thrown away",
-      "They'll be sold online"
+      "They'll be sold",
+      "They'll be kept"
      ]
     },
     {
@@ -681,14 +681,14 @@
      "b": "他 正在 抢救 一 个 病人 。",
      "be": "He's giving a patient emergency treatment.",
      "x": [
-      "他 的 家 离 医院 很 近 。",
-      "他 女儿 已经 上 中学 了 。"
+      "他 昨天 抢救 过 一 个 病人 。",
+      "他 是 坐 地铁 来 的 。"
      ],
      "q": "What is Dr Zhang doing?",
      "o": [
-      "Trying to save a patient",
-      "Having dinner",
-      "Writing a report"
+      "Saving a patient",
+      "Waiting for a patient",
+      "Seeing a patient out"
      ]
     },
     {
@@ -697,14 +697,14 @@
      "b": "不 ， 已经 延长 到 九 点 了 。",
      "be": "No, they've extended it to nine.",
      "x": [
-      "我 借 了 三 本 历史 书 。",
-      "图书馆 里 不 能 吃 东西 。"
+      "图书馆 九 点 才 开 门 。",
+      "图书馆 就 在 六 号 楼 旁边 。"
      ],
      "q": "When does the library close now?",
      "o": [
       "At nine",
       "At six",
-      "At eight"
+      "At ten"
      ]
     },
     {
@@ -713,14 +713,14 @@
      "b": "对 ， 坐 哪儿 都 要 系 安全带 。",
      "be": "Yes, you need one wherever you sit.",
      "x": [
-      "后面 可以 坐 三 个 人 。",
-      "前面 就 是 火车 站 了 。"
+      "我 的 安全带 早 就 系 好 了 。",
+      "后面 的 座位 比 前面 舒服 。"
      ],
      "q": "Who has to wear a seat belt?",
      "o": [
       "Everyone in the car",
-      "Only the driver",
-      "Only the front passenger"
+      "Only those in front",
+      "Only those in the back"
      ]
     },
     {
@@ -729,14 +729,14 @@
      "b": "是 踢 足球 的 时候 伤 的 。",
      "be": "I hurt it playing football.",
      "x": [
-      "医院 的 饭 不 太 好吃 。",
-      "我 跑 得 没有 你 快 。"
+      "是 上 个 星期天 下午 伤 的 。",
+      "是 在 学校 门口 伤 的 。"
      ],
      "q": "How was the leg hurt?",
      "o": [
       "Playing football",
-      "Riding a bike",
-      "Falling downstairs"
+      "Watching football",
+      "Playing basketball"
      ]
     },
     {
@@ -745,14 +745,14 @@
      "b": "我 连续 加 了 五 天 班 。",
      "be": "I've worked overtime five days in a row.",
      "x": [
-      "我们 公司 在 十六 层 。",
-      "我 打算 明年 去 留学 。"
+      "我 连续 休息 了 五 天 。",
+      "他 连续 加 了 五 天 班 。"
      ],
      "q": "Why is the second person tired?",
      "o": [
       "Five days of overtime",
-      "A long flight",
-      "A noisy neighbour"
+      "Five days of travelling",
+      "Five nights without sleep"
      ]
     },
     {
@@ -761,14 +761,14 @@
      "b": "弟弟 不 小心 坐 在 上面 了 。",
      "be": "My little brother sat on them by accident.",
      "x": [
-      "爸爸 从 十 岁 就 戴 眼镜 了 。",
-      "眼镜 店 上午 十 点 才 开 门 。"
+      "眼镜 是 爸爸 上 个 月 买 的 。",
+      "弟弟 的 眼镜 放 在 桌子 上 了 。"
      ],
      "q": "What happened to the glasses?",
      "o": [
-      "Someone sat on them",
-      "A dog ate them",
-      "They fell in the river"
+      "Little brother sat on them",
+      "Little brother dropped them",
+      "Dad left them on a chair"
      ]
     }
    ],
@@ -778,11 +778,11 @@
      "e": "You've just moved and the new place is empty. A friend asks what you're most short of. You say:",
      "o": [
       "我 急需 一 张 床 ， 昨晚 睡 在 地上 。",
-      "房租 不 贵 ， 每 个 月 三千 块 。"
+      "我 什么 都 不 缺 ， 床 也 买 好 了 。"
      ],
      "oe": [
       "I urgently need a bed. I slept on the floor last night.",
-      "The rent isn't high, 3,000 a month."
+      "I'm not short of anything. I've even bought a bed."
      ]
     },
     {
@@ -790,11 +790,11 @@
      "e": "A friend is holding a cinema ticket from last month and wants to use it today. You say:",
      "o": [
       "这 张 票 已经 无效 了 ， 重新 买 吧 。",
-      "这 部 电影 里 的 狗 真 可爱 。"
+      "这 张 票 没 问题 ， 直接 进去 吧 。"
      ],
      "oe": [
       "This ticket isn't valid any more. Buy a new one.",
-      "The dog in this film is so cute."
+      "This ticket's fine. Just go straight in."
      ]
     },
     {
@@ -802,11 +802,11 @@
      "e": "Your friend had a car accident. The car is a wreck but your friend isn't hurt. You say:",
      "o": [
       "幸亏 你 系 了 安全带 ， 否则 就 危险 了 。",
-      "你 的 新 车 真 漂亮 ， 开 着 舒服 吗 ？"
+      "幸亏 你 没 系 安全带 ， 否则 就 危险 了 。"
      ],
      "oe": [
       "Luckily you had your seat belt on, or you'd have been in real danger.",
-      "Your new car's lovely. Is it nice to drive?"
+      "Luckily you didn't have your seat belt on, or you'd have been in danger."
      ]
     },
     {
@@ -814,11 +814,11 @@
      "e": "Your friend said awful things to his girlfriend in anger and now regrets it. You say:",
      "o": [
       "你 的 话 伤害 了 她 ， 快 去 道歉 吧 。",
-      "你 说 得 真 好 ， 再 跟 她 说 一 遍 吧 。"
+      "她 的 话 伤害 了 你 ， 让 她 道歉 吧 。"
      ],
      "oe": [
       "Your words hurt her. Go and apologise, quickly.",
-      "Well said! Go and tell her all over again."
+      "Her words hurt you. Make her apologise."
      ]
     }
    ],
@@ -862,14 +862,14 @@
      "b": "这 是 中医 给 我 开 的 中药 。",
      "be": "It's the Chinese medicine a TCM doctor prescribed for me.",
      "x": [
-      "我 吃 完 饭 就 去 洗 碗 。",
-      "黑色 的 大衣 比较 贵 。"
+      "碗 里 的 中药 我 已经 喝 完 了 。",
+      "这 个 碗 是 中医 送给 我 的 。"
      ],
      "q": "What is in the bowl?",
      "o": [
       "Chinese medicine",
-      "Black coffee",
-      "Soy sauce"
+      "Black bean soup",
+      "Strong black tea"
      ]
     },
     {
@@ -878,14 +878,14 @@
      "b": "好转 了 ， 已经 能 下 床 走路 了 。",
      "be": "Yes, on the mend. He can already get out of bed and walk.",
      "x": [
-      "我们 是 在 大学 里 认识 的 。",
-      "他 家 离 学校 不 太 远 。"
+      "他 是 上 个 月 开始 生病 的 。",
+      "我 好 多 了 ， 已经 能 下 床 走路 了 。"
      ],
      "q": "How is the classmate now?",
      "o": [
-      "Able to walk about",
-      "Still in bed all day",
-      "Back at work"
+      "Up and walking",
+      "Still stuck in bed",
+      "Out of hospital"
      ]
     },
     {
@@ -894,14 +894,14 @@
      "b": "能 ， 不过 需要 一 段 时间 。",
      "be": "Yes, but it'll take a while.",
      "x": [
-      "你 的 帽子 是 在 哪儿 买 的 ？",
-      "我 今天 早上 吃 了 两 个 包子 。"
+      "我 的 头痛 已经 治 好 了 。",
+      "治 头痛 的 医生 在 二 楼 。"
      ],
      "q": "What does the doctor say?",
      "o": [
-      "It will take time",
-      "It can't be cured",
-      "It will be gone tomorrow"
+      "Yes, but slowly",
+      "Yes, very quickly",
+      "No, not fully"
      ]
     },
     {
@@ -910,14 +910,14 @@
      "b": "我 会 吃 点儿 巧克力 缓解 一下 。",
      "be": "I eat a bit of chocolate to ease it.",
      "x": [
-      "我们 公司 每 月 十 号 发 工资 。",
-      "我 家 有 四 口 人 。"
+      "我 压力 最 大 的 时候 是 去年 。",
+      "我 一 吃 巧克力 压力 就 很 大 。"
      ],
      "q": "How does the second person deal with stress?",
      "o": [
-      "By eating chocolate",
-      "By running",
-      "By sleeping"
+      "Eats some chocolate",
+      "Buys some chocolate",
+      "Gives up chocolate"
      ]
     },
     {
@@ -926,14 +926,14 @@
      "b": "他 没 休息 好 ， 状态 很 差 。",
      "be": "He hadn't rested well and was in poor form.",
      "x": [
-      "比赛 是 在 体育馆 举行 的 。",
-      "他 从 八 岁 开始 学 打 网球 。"
+      "他 状态 很 好 ， 今天 赢 了 。",
+      "他 明天 下午 还有 一 场 比赛 。"
      ],
      "q": "Why did he lose?",
      "o": [
       "He hadn't rested well",
-      "He hurt his foot",
-      "He arrived late"
+      "He hadn't trained well",
+      "He hadn't eaten well"
      ]
     },
     {
@@ -942,14 +942,14 @@
      "b": "我 每天 都 笑 ， 从来 不 生气 。",
      "be": "I laugh every day and never get angry.",
      "x": [
-      "我 有 两 个 女儿 和 一 个 儿子 。",
-      "我 昨天 去 银行 取 了 点儿 钱 。"
+      "我 每天 都 生气 ， 从来 不 笑 。",
+      "你 还 年轻 ， 应该 多 笑 。"
      ],
      "q": "What is Gran's secret?",
      "o": [
       "Laughing every day",
-      "Swimming every day",
-      "Drinking green tea"
+      "Walking every day",
+      "Resting every day"
      ]
     },
     {
@@ -958,14 +958,14 @@
      "b": "很 好 ， 改正 两 个 错字 就 行 了 。",
      "be": "Very good. Just correct two wrong characters.",
      "x": [
-      "作文 课 在 星期三 下午 。",
-      "明天 学校 要 开 运动会 。"
+      "我 的 作文 还 没 写 完 呢 。",
+      "很 好 ， 你 的 数学 题 全 都 做 对 了 。"
      ],
      "q": "What does the student need to do?",
      "o": [
       "Correct two characters",
-      "Write it all again",
-      "Choose a new topic"
+      "Correct two sentences",
+      "Add two paragraphs"
      ]
     },
     {
@@ -974,14 +974,14 @@
      "b": "不 看 手机 有助于 早点儿 睡着 。",
      "be": "Not looking at it helps you fall asleep sooner.",
      "x": [
-      "我 的 手机 号码 很 好 记 。",
-      "你 的 电话 响 了 ， 快 接 。"
+      "看 手机 有助于 早点儿 睡着 。",
+      "我 睡觉 以前 从来 不 看 手机 。"
      ],
      "q": "Why should the phone be put away?",
      "o": [
       "To fall asleep sooner",
-      "To save electricity",
-      "To protect the eyes"
+      "To wake up earlier",
+      "To sleep much longer"
      ]
     }
    ],
@@ -991,11 +991,11 @@
      "e": "A friend has a cold and wants to take three medicines together. You think it's dangerous. You say:",
      "o": [
       "不同 的 药物 不 能 随便 一起 吃 。",
-      "三 种 太 少 了 ， 再 多 吃 几 种 吧 。"
+      "不同 的 药物 最好 放 在 一起 吃 。"
      ],
      "oe": [
       "You can't just take different drugs together.",
-      "Three's not enough. Take a few more."
+      "It's best to take different drugs together."
      ]
     },
     {
@@ -1003,11 +1003,11 @@
      "e": "You work in a chemist's. A customer wants to exchange medicine that has been opened. You say:",
      "o": [
       "抱歉 ， 药品 打开 以后 就 不 能 换 了 。",
-      "您好 ， 您 想 喝 咖啡 还是 喝 茶 ？"
+      "没 问题 ， 药品 打开 以后 才 能 换 。"
      ],
      "oe": [
       "Sorry, medicines can't be exchanged once they've been opened.",
-      "Hello, would you like coffee or tea?"
+      "No problem. Medicines can only be exchanged once opened."
      ]
     },
     {
@@ -1015,11 +1015,11 @@
      "e": "Your friend is only going away for two days but has packed three big suitcases. You say:",
      "o": [
       "你 带 上 必需 的 东西 就 够 了 。",
-      "箱子 太 少 了 ， 再 加 两 个 吧 。"
+      "你 带 的 东西 太 少 了 ， 再 拿 个 箱子 吧 。"
      ],
      "oe": [
       "Just taking the essentials is enough.",
-      "That's too few cases. Take another two."
+      "You've packed too little. Take another suitcase."
      ]
     },
     {
@@ -1027,11 +1027,11 @@
      "e": "A friend has an interview at your company tomorrow and asks what to watch out for. You say:",
      "o": [
       "经理 很 注重 礼貌 ， 千万 别 迟到 。",
-      "公司 楼下 的 花 开 得 很 漂亮 。"
+      "经理 不 注重 时间 ， 迟到 也 没关系 。"
      ],
      "oe": [
       "The manager sets great store by manners. Whatever you do, don't be late.",
-      "The flowers below the office are blooming beautifully."
+      "The manager doesn't care about time. Being late is fine."
      ]
     }
    ],
@@ -1075,14 +1075,14 @@
      "b": "对 ， 由 两百 人 增 到 了 五百 人 。",
      "be": "Yes, it's gone from 200 people up to 500.",
      "x": [
-      "中文 老师 都 很 有 耐心 。",
-      "学 中文 的 教室 在 二 楼 。"
+      "他们 是 今年 九月 来 学 中文 的 。",
+      "学 中文 的 人 都 在 二 楼 上课 。"
      ],
      "q": "How many people are learning Chinese now?",
      "o": [
       "Five hundred",
       "Two hundred",
-      "Three hundred"
+      "Seven hundred"
      ]
     },
     {
@@ -1091,13 +1091,13 @@
      "b": "路上 的 时间 缩短 到 了 两 个 小时 。",
      "be": "The travel time has been cut to two hours.",
      "x": [
-      "我 家 旁边 有 一 条 小河 。",
-      "火车 票 可以 在 网上 买 。"
+      "从 北京 到 我 家 一共 有 两百 多 公里 。",
+      "我 两 个 小时 以前 就 到 家 了 。"
      ],
      "q": "How long is the journey now?",
      "o": [
       "Two hours",
-      "Four hours",
+      "Two days",
       "Half a day"
      ]
     },
@@ -1107,14 +1107,14 @@
      "b": "会议室 太 小 ， 座位 有限 。",
      "be": "The meeting room's too small and seats are limited.",
      "x": [
-      "大家 都 在 门口 拍照 呢 。",
-      "昨天 的 会 开 得 很 成功 。"
+      "会议室 很 大 ， 座位 很 多 。",
+      "会议 是 明天 上午 九 点 开 。"
      ],
      "q": "Why can't everyone come?",
      "o": [
-      "There aren't enough seats",
-      "The meeting is secret",
-      "They're all on holiday"
+      "Too few seats",
+      "Too little time",
+      "Too many topics"
      ]
     },
     {
@@ -1123,14 +1123,14 @@
      "b": "你 先 把 它 缩小 一点儿 再 发 。",
      "be": "Make it a bit smaller first, then send it.",
      "x": [
-      "这 张 照片 是 在 海边 拍 的 。",
-      "你 穿 红色 的 衣服 更 好看 。"
+      "照片 是 我 昨天 在 公园 照 的 。",
+      "我 已经 把 照片 发 给 你 了 。"
      ],
      "q": "What should the first person do?",
      "o": [
       "Make the photo smaller",
-      "Take another photo",
-      "Print it out"
+      "Make the photo bigger",
+      "Send the photo later"
      ]
     },
     {
@@ -1139,14 +1139,14 @@
      "b": "我 的 背 疼 得 睡 不 着 。",
      "be": "My back hurts so much I can't sleep.",
      "x": [
-      "我 年轻 时 在 工厂 工作 。",
-      "我 给 你 买 了 一 件 新 毛衣 。"
+      "我 是 从 昨天 开始 不 舒服 的 。",
+      "你 的 背 疼 得 厉害 吗 ？"
      ],
      "q": "What is Granny's problem?",
      "o": [
       "Her back hurts",
-      "Her eyes hurt",
-      "She has a cough"
+      "Her leg hurts",
+      "Her head hurts"
      ]
     },
     {
@@ -1155,14 +1155,14 @@
      "b": "我 想 体验 一下 农村 的 生活 。",
      "be": "I want to experience life in the countryside.",
      "x": [
-      "我 上 个 周末 去 看 了 京剧 。",
-      "城市 里 的 车 越来越 多 。"
+      "我 打算 在 村 里 住 两 个 星期 。",
+      "我 是 上 个 假期 去 的 农村 。"
      ],
      "q": "Why stay in a village?",
      "o": [
       "To try country life",
-      "To visit family",
-      "To save money"
+      "To try farm work",
+      "To see old friends"
      ]
     },
     {
@@ -1171,14 +1171,14 @@
      "b": "为了 增进 学生 之间 的 友谊 。",
      "be": "To build friendship between the students.",
      "x": [
-      "操场 旁边 有 一 个 小 超市 。",
-      "我 不 知道 比赛 几 点 开始 。"
+      "比赛 下 个 星期五 下午 开始 。",
+      "比赛 是 在 我们 学校 举行 的 。"
      ],
      "q": "What is the match for?",
      "o": [
-      "Building friendship",
-      "Raising money",
-      "Choosing a captain"
+      "To build friendship",
+      "To raise money",
+      "To pick a team"
      ]
     },
     {
@@ -1187,14 +1187,14 @@
      "b": "那 次 旅行 加深 了 我们 的 感情 。",
      "be": "That trip deepened our bond.",
      "x": [
-      "我 的 行李 比 他 的 重 。",
-      "他 今天 没 来 上班 。"
+      "那 次 旅行 以后 我们 再 没 见 过 。",
+      "他们 俩 的 感情 一直 不 太 好 。"
      ],
      "q": "What brought the two closer?",
      "o": [
-      "A trip",
-      "A school play",
-      "A shared flat"
+      "A trip together",
+      "A job together",
+      "A flat together"
      ]
     }
    ],
@@ -1204,11 +1204,11 @@
      "e": "A reporter asks if it's easy to see a doctor in your village. You think it's not good enough. You say:",
      "o": [
       "村 里 的 医疗 条件 还 不 太 好 。",
-      "我们 村 的 苹果 又 大 又 甜 。"
+      "村 里 的 医疗 条件 已经 非常 好 了 。"
      ],
      "oe": [
       "Medical facilities in the village still aren't very good.",
-      "Our village's apples are big and sweet."
+      "Medical facilities in the village are already excellent."
      ]
     },
     {
@@ -1216,11 +1216,11 @@
      "e": "Your bakery has taken on two more people and a friend asks why. You say:",
      "o": [
       "顾客 的 需求 太 大 ， 我 忙 不 过来 。",
-      "最近 没 人 来 买 面包 ， 真 无聊 。"
+      "顾客 的 需求 太 小 ， 店 里 没 事 做 。"
      ],
      "oe": [
       "Customer demand is so high I can't keep up.",
-      "Nobody comes to buy bread these days. It's so boring."
+      "Customer demand is so low there's nothing to do in the shop."
      ]
     },
     {
@@ -1228,11 +1228,11 @@
      "e": "Your friend's husband made her a cake himself, but she grumbles that it's ugly. You say:",
      "o": [
       "这 体现 了 他 对 你 的 爱 啊 ！",
-      "他 一点儿 都 不 关心 你 。"
+      "这 体现 了 你 对 他 的 爱 啊 ！"
      ],
      "oe": [
       "But it shows how much he loves you!",
-      "He doesn't care about you one bit."
+      "But it shows how much you love him!"
      ]
     },
     {
@@ -1240,11 +1240,11 @@
      "e": "You work at the airport. The Guangzhou flight is ready to board. You tell everyone:",
      "o": [
       "请 老人 、 孩子 及 病人 先 登机 。",
-      "请 同学们 把 作业 放 在 桌子 上 。"
+      "请 老人 、 孩子 及 病人 最后 登机 。"
      ],
      "oe": [
       "Elderly passengers, children and anyone unwell, please board first.",
-      "Students, please put your homework on the desk."
+      "Elderly passengers, children and anyone unwell, please board last."
      ]
     }
    ],

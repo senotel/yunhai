@@ -10,13 +10,13 @@
      "b": "我 在 上课 ， 不 方便 听 语音 。",
      "be": "I was in class and couldn't listen to voice messages.",
      "x": [
-      "我 的 手机 是 去年 买 的 。",
-      "你 唱歌 的 声音 真 好听 。"
+      "我 在 上课 ， 所以 马上 就 回 了 。",
+      "我 弟弟 上课 的 时候 不 能 用 手机 。"
      ],
      "q": "Why didn't the speaker reply?",
      "o": [
       "They were in class",
-      "Their phone was broken",
+      "They were in a meeting",
       "They were asleep"
      ]
     },
@@ -26,14 +26,14 @@
      "b": "我 也 不 会 念 ， 查 一下 字典 吧 。",
      "be": "I can't read it out either. Let's look it up in the dictionary.",
      "x": [
-      "这个 字 是 用 铅笔 写 的 。",
-      "你 的 字 写 得 真 漂亮 。"
+      "我 也 不 会 写 ， 查 一下 字典 吧 。",
+      "知道 ， 可是 我 也 不 会 念 。"
      ],
      "q": "What does the speaker suggest?",
      "o": [
       "Checking a dictionary",
-      "Asking the teacher",
-      "Skipping the word"
+      "Checking with the teacher",
+      "Checking online"
      ]
     },
     {
@@ -42,14 +42,14 @@
      "b": "我 把 自己 的 名字 念 错 了 。",
      "be": "I read my own name out wrong.",
      "x": [
-      "老师 明天 要 去 外地 出差 。",
-      "教室 里 有 三十 个 学生 。"
+      "大家 上课 的 时候 都 不 敢 笑 。",
+      "我 把 自己 的 名字 写 在 书 上 了 。"
      ],
      "q": "What did the speaker get wrong?",
      "o": [
       "Their own name",
-      "The teacher's name",
-      "The date"
+      "Their teacher's name",
+      "Their own age"
      ]
     },
     {
@@ -58,14 +58,14 @@
      "b": "每天 跟 着 广播 念 半 个 小时 。",
      "be": "I read along with the radio for half an hour every day.",
      "x": [
-      "每天 坐 地铁 去 公司 上班 。",
-      "我 觉得 发音 比 语法 难 。"
+      "我 是 三 年 前 开始 练 发音 的 。",
+      "是 在 学校 旁边 的 公园 里 练 的 。"
      ],
      "q": "How does the speaker practise?",
      "o": [
       "Reading along with the radio",
-      "Singing Chinese songs",
-      "Talking to a neighbour"
+      "Singing along with the radio",
+      "Reading aloud to a friend"
      ]
     },
     {
@@ -74,14 +74,14 @@
      "b": "前 一 个 的 语气 更 客气 一点儿 。",
      "be": "The first one has a slightly more polite tone.",
      "x": [
-      "我 昨天 学 了 二十 个 新 词 。",
-      "词典 在 左边 的 桌子 上 。"
+      "这 两 个 词 都 是 昨天 学 的 。",
+      "前 一 个 人 的 语气 不 太 客气 。"
      ],
      "q": "What is different about the first word?",
      "o": [
       "It sounds more polite",
-      "It is much older",
-      "It is only used in writing"
+      "It sounds more formal",
+      "It sounds less polite"
      ]
     },
     {
@@ -90,14 +90,14 @@
      "b": "没有 别的 办法 ， 就是 反复 练习 。",
      "be": "There's no other way. It's just practising over and over.",
      "x": [
-      "我 记得 他 好像 姓 张 。",
-      "我 的 词典 有 两千 多 页 。"
+      "没有 办法 ， 我 一 个 词 也 记 不 住 。",
+      "我 是 从 去年 开始 学习 词汇 的 。"
      ],
      "q": "How did the speaker learn so many words?",
      "o": [
       "By practising again and again",
-      "By reading a dictionary",
-      "By living abroad"
+      "By reading again and again",
+      "By writing each word once"
      ]
     },
     {
@@ -106,14 +106,14 @@
      "b": "因为 一 句 话 她 重复 了 五 遍 。",
      "be": "Because she had to repeat one sentence five times.",
      "x": [
-      "因为 妈妈 做 的 饭 很 香 。",
-      "妈妈 的 生日 是 星期五 。"
+      "妈妈 是 五 分钟 以前 生气 的 。",
+      "因为 你 的 话 让 她 特别 高兴 。"
      ],
      "q": "Why was Mum annoyed?",
      "o": [
       "She had to repeat herself",
-      "Dinner was late",
-      "Someone broke a cup"
+      "She was asked five questions",
+      "She was told to be quiet"
      ]
     },
     {
@@ -122,14 +122,14 @@
      "b": "当然 不 能 ， 这 是 常识 。",
      "be": "Of course you can't. That's common sense.",
      "x": [
-      "当然 不 能 ， 商店 关门 了 。",
-      "我 的 车 停 在 楼 下 。"
+      "开车 以后 当然 可以 喝 酒 。",
+      "我 不 会 开车 ， 也 不 会 喝 酒 。"
      ],
      "q": "What does the speaker think about drinking and driving?",
      "o": [
       "It's obviously not allowed",
-      "It's fine for short trips",
-      "It depends on the drink"
+      "It's fine after one drink",
+      "It's fine for short trips"
      ]
     }
    ],
@@ -139,11 +139,11 @@
      "e": "Your name is long and the hotel receptionist doesn't know how to spell it. You say:",
      "o": [
       "我 一 个 字母 一 个 字母 地 念 给 您 听 。",
-      "我 想 要 一 间 安静 点儿 的 房间 。"
+      "您 一 个 字母 一 个 字母 地 念 给 我 听 。"
      ],
      "oe": [
       "I'll read it out to you letter by letter.",
-      "I'd like a quieter room."
+      "Read it out to me letter by letter."
      ]
     },
     {
@@ -151,11 +151,11 @@
      "e": "A child can't read the characters in a storybook and is nearly in tears. You say:",
      "o": [
       "别 急 ， 你 看 ， 汉字 上面 有 拼音 。",
-      "别 急 ， 医生 马上 就 来 了 。"
+      "急 什么 ， 这些 汉字 你 不 是 都 认识 吗 ？"
      ],
      "oe": [
       "Don't worry. Look, there's pinyin above the characters.",
-      "Don't worry, the doctor will be here in a moment."
+      "What's the rush? You know all these characters, don't you?"
      ]
     },
     {
@@ -163,11 +163,11 @@
      "e": "The teacher spoke too fast and you didn't catch how to use one of the words. You say:",
      "o": [
       "老师 ， 您 能 再 讲讲 这个 词 的 用法 吗 ？",
-      "老师 ， 您 今天 穿 的 裙子 很 好看 。"
+      "老师 ， 您 能 再 说 快 一点儿 吗 ？"
      ],
      "oe": [
       "Could you go over how to use this word again, please?",
-      "That's a lovely skirt you're wearing today."
+      "Could you speak a bit faster, please?"
      ]
     },
     {
@@ -175,11 +175,11 @@
      "e": "Your little brother shouts at Grandma to fetch him some fruit, and you think it's rude. You say:",
      "o": [
       "你 跟 奶奶 说话 要 注意 语气 。",
-      "你 应该 再 大声 一点儿 。"
+      "奶奶 ， 您 跟 弟弟 说话 要 注意 语气 。"
      ],
      "oe": [
       "You need to watch your tone when you talk to Grandma.",
-      "You should say it a bit louder."
+      "Grandma, you should watch your tone when you talk to him."
      ]
     }
    ],
@@ -223,14 +223,14 @@
      "b": "凡是 他 自己 写 的 书 都 要 买 。",
      "be": "You have to buy every book he's written himself.",
      "x": [
-      "他 的 课 在 周三 上午 。",
-      "教室 里 的 空调 坏 了 。"
+      "凡是 上 他 的 课 的 人 都 要 考试 。",
+      "他 的 教材 是 去年 才 写 完 的 。"
      ],
      "q": "Which books must the students buy?",
      "o": [
       "All the professor's own books",
-      "One cheap dictionary",
-      "None at all"
+      "One of the professor's books",
+      "No books at all"
      ]
     },
     {
@@ -239,14 +239,14 @@
      "b": "一共 四 册 ， 我 才 看 完 第一 册 。",
      "be": "Four in all. I've only finished the first one.",
      "x": [
-      "小说 的 作者 是 一 位 女 医生 。",
-      "我 平时 在 地铁 上 看 书 。"
+      "一共 四 册 ， 我 已经 看 完 五 册 了 。",
+      "这 部 小说 一共 卖 了 四 万 册 。"
      ],
      "q": "How much has the speaker read?",
      "o": [
       "One volume",
       "Three volumes",
-      "All four volumes"
+      "Four volumes"
      ]
     },
     {
@@ -255,8 +255,8 @@
      "b": "还 没有 ， 她 刚 上 幼儿园 。",
      "be": "Not yet. She's just started nursery school.",
      "x": [
-      "对 ， 我 妻子 是 医生 。",
-      "没有 ， 她 今天 没 吃 午饭 。"
+      "是 啊 ， 她 上 个 月 刚 上 幼儿园 。",
+      "还 没有 ， 她 明年 就 小学 毕业 了 。"
      ],
      "q": "Where is the daughter now?",
      "o": [
@@ -271,14 +271,14 @@
      "b": "他 最 喜欢 语文 ， 特别 爱 写 作文 。",
      "be": "He likes Chinese best. He especially loves writing essays.",
      "x": [
-      "他 每天 都 骑车 去 学校 。",
-      "他 现在 比 我 还 高 了 。"
+      "他 最 怕 上 语文 课 ， 特别 怕 写 作文 。",
+      "我 妹妹 最 喜欢 语文 ， 特别 爱 写 作文 。"
      ],
      "q": "What does the brother love doing?",
      "o": [
       "Writing essays",
-      "Doing experiments",
-      "Playing football"
+      "Reading essays",
+      "Writing poems"
      ]
     },
     {
@@ -287,14 +287,14 @@
      "b": "是 一 位 研究 茶 的 知名 学者 。",
      "be": "It's a well-known scholar who studies tea.",
      "x": [
-      "讲座 下午 两点 开始 。",
-      "我 昨天 喝 了 太 多 茶 。"
+      "讲 的 是 中国 茶 的 历史 。",
+      "昨天 是 一 位 知名 学者 讲 的 。"
      ],
      "q": "What does the scholar study?",
      "o": [
       "Tea",
-      "Music",
-      "The oceans"
+      "Wine",
+      "History"
      ]
     },
     {
@@ -303,14 +303,14 @@
      "b": "不是 不 想 说 ， 而是 太 紧张 了 。",
      "be": "It's not that I didn't want to speak, I was just too nervous.",
      "x": [
-      "会议 十点 就 结束 了 。",
-      "会议室 里 有 十二 把 椅子 。"
+      "不是 我 不 想 听 ， 而是 听 不 清楚 。",
+      "我 刚才 一共 讲 了 半 个 小时 。"
      ],
      "q": "Why did the speaker say nothing?",
      "o": [
       "They were too nervous",
-      "They had nothing to say",
-      "They arrived late"
+      "They were too tired",
+      "They were not asked"
      ]
     },
     {
@@ -319,14 +319,14 @@
      "b": "讲述 了 一 位 女 司机 的 故事 。",
      "be": "It tells the story of a woman driver.",
      "x": [
-      "这 本 书 一共 三百 多 页 。",
-      "我 是 在 机场 买 的 书 。"
+      "是 一 位 女 司机 自己 写 的 。",
+      "是 去年 夏天 在 北京 写 的 。"
      ],
      "q": "Who is the book about?",
      "o": [
       "A driver",
-      "A doctor",
-      "A singer"
+      "A writer",
+      "A doctor"
      ]
     },
     {
@@ -335,14 +335,14 @@
      "b": "没有 ， 他 已经 讲 了 两 个 小时 。",
      "be": "No, he's been talking for two hours already.",
      "x": [
-      "没有 ， 校长 不 喝 咖啡 。",
-      "校长 的 办公室 在 三 楼 。"
+      "结束 了 ， 他 还 在 上面 讲 呢 。",
+      "没有 ， 他 两 个 小时 以前 就 讲 完 了 。"
      ],
      "q": "How long has the head teacher been speaking?",
      "o": [
       "Two hours",
-      "Two minutes",
-      "Half an hour"
+      "Ten minutes",
+      "Twelve hours"
      ]
     }
    ],
@@ -352,11 +352,11 @@
      "e": "You don't know how to write a work summary and want to see how your colleague did theirs. You say:",
      "o": [
       "你 的 总结 能 借 我 参考 一下 吗 ？",
-      "你 的 自行车 能 借 我 骑 一 天 吗 ？"
+      "我 的 总结 借 给 你 参考 一下 吧 。"
      ],
      "oe": [
       "Could I borrow your summary for reference?",
-      "Could I borrow your bike for a day?"
+      "Let me lend you my summary to look at."
      ]
     },
     {
@@ -364,11 +364,11 @@
      "e": "You've finished going through the plans for the weekend and want to hear what your colleagues think. You say:",
      "o": [
       "大家 还 有 什么 要 补充 的 吗 ？",
-      "大家 昨天 晚上 都 睡 得 好 吗 ？"
+      "我 说 完 了 ， 大家 不用 补充 了 。"
      ],
      "oe": [
       "Does anyone have anything to add?",
-      "Did everyone sleep well last night?"
+      "I've finished, and nobody needs to add anything."
      ]
     },
     {
@@ -376,11 +376,11 @@
      "e": "Your friend has just come back from a trip abroad and you all want to hear the stories. You say:",
      "o": [
       "快 给 我们 分享 一下 路上 的 故事 ！",
-      "你 为什么 从来 不 出去 旅行 ？"
+      "我 来 给 你 分享 一下 我 的 旅行 故事 ！"
      ],
      "oe": [
       "Come on, share your travel stories with us!",
-      "Why do you never go travelling?"
+      "Let me share my own travel stories with you!"
      ]
     },
     {
@@ -388,11 +388,11 @@
      "e": "Mum tells you not to look at your phone while eating, and you think she's right. You say:",
      "o": [
       "您 说 得 有 道理 ， 我 不 看 了 。",
-      "您 说 得 不 对 ， 我 就 要 看 。"
+      "您 说 得 有 道理 ， 可是 我 还 要 看 。"
      ],
      "oe": [
       "You've got a point. I'll stop looking.",
-      "You're wrong. I'm going to look anyway."
+      "You have a point, but I'm going to keep looking."
      ]
     }
    ],
@@ -436,14 +436,14 @@
      "b": "恐怕 不行 ， 我 还 差 四 个 学分 。",
      "be": "I'm afraid not. I'm still four credits short.",
      "x": [
-      "毕业 以后 我 想 当 记者 。",
-      "我们 学校 有 两 个 大门 。"
+      "恐怕 不行 ， 我 的 学分 早 就 够 了 。",
+      "我 哥哥 是 去年 夏天 毕业 的 。"
      ],
      "q": "Why can't the speaker graduate this summer?",
      "o": [
       "They are four credits short",
-      "They failed the final exam",
-      "They have been ill"
+      "They are four exam passes short",
+      "They failed four exams"
      ]
     },
     {
@@ -452,14 +452,14 @@
      "b": "不错 ， 比 及格 多 了 一 分 。",
      "be": "Not bad. I got one mark more than a pass.",
      "x": [
-      "数学 老师 今天 请假 了 。",
-      "考试 的 时候 我 坐 在 前面 。"
+      "不错 ， 可是 我 没有 参加 考试 。",
+      "数学 考试 下 个 星期 才 考 。"
      ],
      "q": "What mark did the speaker get?",
      "o": [
       "Just over a pass",
       "Just under a pass",
-      "Full marks"
+      "Nearly full marks"
      ]
     },
     {
@@ -468,14 +468,14 @@
      "b": "有 了 ， 我 被 中文 专业 录取 了 ！",
      "be": "Yes, I've been accepted to study Chinese!",
      "x": [
-      "没有 ， 我 今天 没 看 电视 。",
-      "有 ， 大学 旁边 有 个 公园 。"
+      "没有 ， 我 被 中文 专业 录取 了 ！",
+      "有 了 ， 我 弟弟 明年 也 要 考 大学 。"
      ],
      "q": "What will the speaker study?",
      "o": [
       "Chinese",
-      "Law",
-      "Medicine"
+      "History",
+      "English"
      ]
     },
     {
@@ -484,14 +484,14 @@
      "b": "没有 ， 我们 更 重视 实际 能力 。",
      "be": "No, we care more about practical ability.",
      "x": [
-      "没有 ， 我 今天 没 带 伞 。",
-      "我们 公司 有 八十 个 人 。"
+      "没有 ， 学历 低 的 人 我们 都 不要 。",
+      "有 ， 什么 学历 的 人 都 欢迎 。"
      ],
      "q": "What does the company value more?",
      "o": [
       "Practical ability",
-      "A good degree",
-      "Foreign languages"
+      "Academic certificates",
+      "Work experience"
      ]
     },
     {
@@ -500,14 +500,14 @@
      "b": "我 在 填写 一 份 学校 的 问卷 。",
      "be": "I'm filling in a questionnaire from school.",
      "x": [
-      "电脑 是 我 哥哥 送 给 我 的 。",
-      "学校 门口 有 一 家 奶茶店 。"
+      "我 昨天 填写 了 一 份 学校 的 问卷 。",
+      "这 份 问卷 是 学校 老师 写 的 。"
      ],
      "q": "What is the speaker doing?",
      "o": [
       "Filling in a questionnaire",
-      "Writing an essay",
-      "Playing a game"
+      "Writing up a questionnaire",
+      "Filling in a job form"
      ]
     },
     {
@@ -516,14 +516,14 @@
      "b": "调查 表明 ， 多数 人 不 吃 早饭 。",
      "be": "The survey shows that most people don't eat breakfast.",
      "x": [
-      "调查 是 上 个 月 开始 的 。",
-      "我 早上 吃 了 两 个 包子 。"
+      "这 次 一共 调查 了 两千 多 人 。",
+      "调查 是 由 几 个 大学生 做 的 。"
      ],
      "q": "What did the survey find?",
      "o": [
       "Most people skip breakfast",
-      "Most people eat at home",
-      "Most people drink coffee"
+      "Most people eat breakfast late",
+      "Few people skip breakfast"
      ]
     },
     {
@@ -532,14 +532,14 @@
      "b": "我 还 没 来得及 分类 呢 。",
      "be": "I haven't had time to sort them yet.",
      "x": [
-      "这些 书 都 是 中文 的 。",
-      "那 家 书店 里 的 人 真 多 。"
+      "我 昨天 就 分类 放 好 了 。",
+      "这些 书 都 是 按照 颜色 分类 的 。"
      ],
      "q": "What hasn't the speaker done yet?",
      "o": [
       "Sorted the books",
-      "Paid for the books",
-      "Read the books"
+      "Counted the books",
+      "Sold the books"
      ]
     },
     {
@@ -548,14 +548,14 @@
      "b": "不 是 ， 主要 分布 在 四川 的 山 里 。",
      "be": "No, they're mainly found in the mountains of Sichuan.",
      "x": [
-      "大熊猫 最 喜欢 躺 着 睡觉 。",
-      "动物园 的 门票 不 太 贵 。"
+      "是 的 ， 主要 分布 在 四川 的 山 里 。",
+      "不 是 ， 全国 各地 的 山 里 都 有 。"
      ],
      "q": "Where do most giant pandas live?",
      "o": [
       "In the Sichuan mountains",
-      "In the north-east",
-      "Near Beijing"
+      "In the Sichuan countryside",
+      "All over the country"
      ]
     }
    ],
@@ -565,11 +565,11 @@
      "e": "You teach Chinese and a new student doesn't know which class to join. You say:",
      "o": [
       "我 先 测 一下 你 的 汉语 水平 吧 。",
-      "你 先 把 教室 的 窗户 擦 干净 吧 。"
+      "你 先 测 一下 我 的 汉语 水平 吧 。"
      ],
      "oe": [
       "Let me test your level of Chinese first.",
-      "Clean the classroom windows first, will you?"
+      "Why don't you test my Chinese level first?"
      ]
     },
     {
@@ -577,11 +577,11 @@
      "e": "Your friend wants to change their course but isn't sure of the university's rules. You say:",
      "o": [
       "你 去 办公室 咨询 一下 老师 吧 。",
-      "你 去 食堂 多 吃 一点儿 吧 。"
+      "你 去 办公室 给 老师 讲讲 规定 吧 。"
      ],
      "oe": [
       "Go to the office and ask the teachers for advice.",
-      "Go to the canteen and eat a bit more."
+      "Go to the office and explain the rules to the teacher."
      ]
     },
     {
@@ -589,11 +589,11 @@
      "e": "You've ordered a takeaway and your classmate asks how much longer it'll be. You look at your phone and say:",
      "o": [
       "手机 上 显示 还 有 十 分钟 就 到 。",
-      "手机 里 的 照片 是 去年 拍 的 。"
+      "手机 上 显示 现在 是 十二点 十 分 。"
      ],
      "oe": [
       "My phone shows it'll be here in ten minutes.",
-      "The photos on my phone were taken last year."
+      "My phone says it's ten past twelve now."
      ]
     },
     {
@@ -601,11 +601,11 @@
      "e": "You work in a hotel and the manager asks what that guest wanted just now. You say:",
      "o": [
       "他 来 询问 周末 房间 的 价格 。",
-      "他 穿 着 一 件 蓝色 的 大衣 。"
+      "我 向 他 询问 了 周末 房间 的 价格 。"
      ],
      "oe": [
       "He came to ask about weekend room prices.",
-      "He's wearing a blue overcoat."
+      "I asked him about the price of rooms at the weekend."
      ]
     }
    ],
@@ -649,14 +649,14 @@
      "b": "写 完 了 ， 不过 还 要 修改 。",
      "be": "Yes, but it still needs revising.",
      "x": [
-      "没有 ， 我 还 没 结婚 。",
-      "毕业 照片 是 在 校园 里 拍 的 。"
+      "还 没 写 ， 不过 已经 修改 完 了 。",
+      "写 完 了 ， 我 打算 明天 开始 写 。"
      ],
      "q": "What still needs to be done?",
      "o": [
       "Revising the dissertation",
-      "Choosing a topic",
-      "Printing the dissertation"
+      "Finishing the dissertation",
+      "Choosing a new topic"
      ]
     },
     {
@@ -665,14 +665,14 @@
      "b": "不 难 ， 让 我们 写 自己 的 周末 。",
      "be": "No, they had us write about our own weekend.",
      "x": [
-      "不 难 ， 这 条 路 很 好 走 。",
-      "作文 在 老师 的 办公室 里 。"
+      "不 难 ， 我 一 个 字 也 写 不 出来 。",
+      "今天 的 作文 要 在 周末 以前 交 。"
      ],
      "q": "What did the students write about?",
      "o": [
       "Their weekend",
-      "Their parents",
-      "Their dream job"
+      "Their holiday",
+      "Their own family"
      ]
     },
     {
@@ -681,14 +681,14 @@
      "b": "是 我 老家 后面 的 那 座 山 。",
      "be": "It's the mountain behind my old home.",
      "x": [
-      "照片 是 我 弟弟 拍 的 。",
-      "我 那天 穿 的 是 蓝 裙子 。"
+      "是 我 回 老家 的 时候 拍 的 。",
+      "是 我 老家 的 一 位 邻居 拍 的 。"
      ],
      "q": "What can be seen in the background?",
      "o": [
       "A mountain",
-      "A lake",
-      "A temple"
+      "A village",
+      "A neighbour's house"
      ]
     },
     {
@@ -697,14 +697,14 @@
      "b": "从 技术 来看 ， 对方 比 我们 强 。",
      "be": "In terms of skill, the other side were stronger than us.",
      "x": [
-      "比赛 是 在 南京 举行 的 。",
-      "我们 的 球衣 是 红色 的 。"
+      "从 结果 来看 ， 我们 赢 得 很 轻松 。",
+      "对方 也 想 知道 他们 为什么 会 输 。"
      ],
      "q": "Why did they lose, according to the speaker?",
      "o": [
       "The other team had better skills",
-      "They were too tired",
-      "It was raining"
+      "The other team had more luck",
+      "Their own team was too tired"
      ]
     },
     {
@@ -713,14 +713,14 @@
      "b": "没关系 ， 我 用 手机 录 下来 了 。",
      "be": "Don't worry, I recorded it on my phone.",
      "x": [
-      "没关系 ， 你 的 感冒 会 好 的 。",
-      "老师 今天 讲 的 是 历史 。"
+      "是 啊 ， 老师 讲 得 实在 太 慢 了 。",
+      "我 没 记住 ， 你 借 我 看 一下 吧 。"
      ],
      "q": "What did the speaker do in class?",
      "o": [
       "Recorded the lesson",
-      "Fell asleep",
-      "Took photos of the board"
+      "Wrote the lesson down",
+      "Phoned the teacher"
      ]
     },
     {
@@ -729,14 +729,14 @@
      "b": "先 复制 ， 再 按 这 两 个 键 。",
      "be": "Copy it first, then press these two keys.",
      "x": [
-      "这 段 话 是 我 爸爸 写 的 。",
-      "文件 我 昨天 已经 看 过 了 。"
+      "这 段 话 是 从 新 文件 里 复制 的 。",
+      "新 文件 里 一共 只有 两 段 话 。"
      ],
      "q": "What should be done after copying?",
      "o": [
       "Press two keys",
-      "Close the file",
-      "Restart the computer"
+      "Press one key",
+      "Open a new file"
      ]
     },
     {
@@ -745,14 +745,14 @@
      "b": "他 说 的 细节 每 次 都 不 一样 。",
      "be": "The details he gives are different every time.",
      "x": [
-      "他 说话 的 声音 不 太 大 。",
-      "我 是 在 飞机 上 认识 他 的 。"
+      "他 说 的 每 个 细节 都 是 真 的 。",
+      "我 是 昨天 才 知道 这 件 事 的 。"
      ],
      "q": "What made the speaker doubt him?",
      "o": [
       "The details keep changing",
-      "He looked nervous",
-      "A friend warned them"
+      "The details never change",
+      "There are no details"
      ]
     },
     {
@@ -761,14 +761,14 @@
      "b": "记得 ， 每天 的 事 我 都 记录 下来 了 。",
      "be": "Yes, I wrote down what happened every day.",
      "x": [
-      "不 是 ， 我 不 是 导游 。",
-      "旅行 的 箱子 实在 太 重 了 。"
+      "记得 ， 可是 我 去年 没有 去 旅行 。",
+      "今年 旅行 的 事 我 都 记录 下来 了 。"
      ],
      "q": "How does the speaker remember the trip so well?",
      "o": [
       "They kept a daily record",
-      "They watched the video again",
-      "A friend reminded them"
+      "They took daily photos",
+      "They went again this year"
      ]
     }
    ],
@@ -778,11 +778,11 @@
      "e": "A colleague has written an article and put it online, but no one is reading it. You say:",
      "o": [
       "你 把 标题 改 得 有意思 一点儿 吧 。",
-      "你 把 窗户 开 得 大 一点儿 吧 。"
+      "你 把 标题 改 得 更 无聊 一点儿 吧 。"
      ],
      "oe": [
       "Try making the title a bit more interesting.",
-      "Open the window a bit wider, will you?"
+      "Make the title a bit more boring."
      ]
     },
     {
@@ -790,23 +790,23 @@
      "e": "Your friend speaks good Chinese but can never write a decent piece. You say:",
      "o": [
       "你 可以 报名 参加 一 个 写作 班 。",
-      "你 可以 去 商场 买 一 双 新 鞋 。"
+      "你 可以 报名 参加 一 个 口语 班 。"
      ],
      "oe": [
       "You could sign up for a writing class.",
-      "You could go to the shopping centre and buy a new pair of shoes."
+      "You could sign up for a speaking class."
      ]
     },
     {
-     "t": "你 想 把 医生 的 话 带 回去 给 爸爸 听 ， 你 问 医生 ， 你 说 ：",
+     "t": "你 想 把 医生 的 话 带 回去 给 爸爸 听 ， 你 对 医生 说 ：",
      "e": "You want to take the doctor's words home for Dad to hear, so you ask the doctor. You say:",
      "o": [
       "医生 ， 我 可以 录音 吗 ？",
-      "医生 ， 您 喜欢 听 音乐 吗 ？"
+      "爸爸 ， 我 可以 给 您 录音 吗 ？"
      ],
      "oe": [
       "Doctor, may I make a recording?",
-      "Doctor, do you like listening to music?"
+      "Dad, may I record you?"
      ]
     },
     {
@@ -814,11 +814,11 @@
      "e": "Grandma has told a story from her childhood and you're afraid you'll forget it. You say:",
      "o": [
       "奶奶 ， 您 再 讲 一 遍 ， 我 录 下来 。",
-      "奶奶 ， 您 别 讲 了 ， 我 不 想 听 。"
+      "奶奶 ， 我 再 讲 一 遍 ， 您 录 下来 。"
      ],
      "oe": [
       "Tell it once more, Grandma, and I'll record it.",
-      "Stop there, Grandma, I don't want to hear it."
+      "Grandma, I'll tell it once more and you record it."
      ]
     }
    ],
@@ -862,14 +862,14 @@
      "b": "辣 到 让 人 想 哭 的 程度 。",
      "be": "So spicy that it makes you want to cry.",
      "x": [
-      "那 家 饭馆 在 学校 旁边 。",
-      "我 上 次 点 的 是 牛肉 。"
+      "贵 到 让 人 想 哭 的 程度 。",
+      "那 家 饭馆 的 鱼 多 得 吃 不 完 。"
      ],
      "q": "How spicy is the fish?",
      "o": [
       "Enough to make you cry",
-      "Not spicy at all",
-      "Only a little spicy"
+      "Enough to make you cough",
+      "Hardly spicy at all"
      ]
     },
     {
@@ -878,14 +878,14 @@
      "b": "还 在 测试 ， 下 个 月 才 能 玩 。",
      "be": "It's still being tested. You can't play it until next month.",
      "x": [
-      "我 玩 游戏 的 时候 常常 会 输 。",
-      "我 的 手机 是 在 网上 买 的 。"
+      "新 游戏 在 手机 上 也 能 玩 。",
+      "我们 测试 了 差不多 三 个 月 。"
      ],
      "q": "Why can't people play the game yet?",
      "o": [
       "It is still being tested",
-      "It is too expensive",
-      "It only works abroad"
+      "It is still being designed",
+      "It has failed its tests"
      ]
     },
     {
@@ -894,14 +894,14 @@
      "b": "他 高兴 得 跳 了 起来 。",
      "be": "He was so happy he jumped up.",
      "x": [
-      "他 每天 早上 都 听 新闻 。",
-      "他 的 耳机 忘 在 家 里 了 。"
+      "他 是 昨天 晚上 听到 的 。",
+      "他 一点儿 消息 也 没 听到 。"
      ],
      "q": "How did he take the news?",
      "o": [
       "He was delighted",
       "He was furious",
-      "He burst into tears"
+      "He was in tears"
      ]
     },
     {
@@ -910,14 +910,14 @@
      "b": "不行 ， 强度 太 大 ， 身体 受不了 。",
      "be": "No, it's too intense. Your body couldn't take it.",
      "x": [
-      "不行 ， 这 件 衣服 太 小 了 。",
-      "运动 完 我 喜欢 喝 果汁 。"
+      "可以 ， 强度 太 大 ， 身体 受不了 。",
+      "不行 ， 强度 不 大 ， 天天 做 都 没 问题 。"
      ],
      "q": "Why isn't it good to do this every day?",
      "o": [
       "It's too intense",
-      "It's too expensive",
-      "It takes too long"
+      "It's too boring",
+      "It's too gentle"
      ]
     },
     {
@@ -926,14 +926,14 @@
      "b": "在 五 楼 ， 电梯 在 您 的 右边 。",
      "be": "On the fifth floor. The lift is on your right.",
      "x": [
-      "那 件 儿童 毛衣 正在 打折 。",
-      "对不起 ， 我们 五点 关门 。"
+      "儿童 图书 今天 全部 打折 。",
+      "这 本 图书 适合 五 岁 的 儿童 。"
      ],
      "q": "Where are the children's books?",
      "o": [
       "On the fifth floor",
-      "Next to the lift",
-      "By the entrance"
+      "On the first floor",
+      "On the right of the lift"
      ]
     },
     {
@@ -942,14 +942,14 @@
      "b": "意思 是 这里 不 能 拍照 。",
      "be": "It means you can't take photos here.",
      "x": [
-      "门 没有 关 好 ， 有点儿 冷 。",
-      "我 不 懂 你 的 意思 。"
+      "那个 标志 是 昨天 才 挂 上去 的 。",
+      "我 也 觉得 那个 标志 很 有意思 。"
      ],
      "q": "What isn't allowed there?",
      "o": [
       "Taking photos",
-      "Eating",
-      "Parking"
+      "Taking calls",
+      "Eating"
      ]
     },
     {
@@ -958,14 +958,14 @@
      "b": "因为 你 的 毛衣 穿 反 了 。",
      "be": "Because your jumper is on the wrong way round.",
      "x": [
-      "因为 我 昨天 睡 得 很 早 。",
-      "大家 都 坐 在 教室 后面 。"
+      "因为 大家 今天 都 不 高兴 。",
+      "因为 我 的 毛衣 穿 反 了 。"
      ],
      "q": "Why are people laughing?",
      "o": [
       "The jumper is on the wrong way round",
-      "The shoes don't match",
-      "There is food on the jumper"
+      "The jumper is far too small for them",
+      "The jumper has a hole in it"
      ]
     },
     {
@@ -974,14 +974,14 @@
      "b": "难怪 他 最近 老 请 我们 吃饭 。",
      "be": "No wonder he keeps treating us to meals lately.",
      "x": [
-      "难怪 他 最近 一直 没有 钱 。",
-      "他 感冒 了 ， 一直 在 咳嗽 。"
+      "难怪 他 最近 一直 不 高兴 。",
+      "难怪 没有 人 愿意 买 他 的 书 。"
      ],
      "q": "What has Xiao Wang been doing lately?",
      "o": [
       "Treating people to meals",
-      "Borrowing money",
-      "Staying at home"
+      "Borrowing money for meals",
+      "Looking rather unhappy"
      ]
     }
    ],
@@ -991,11 +991,11 @@
      "e": "You're the teacher. Time is up in the exam, but some people are still writing. You say:",
      "o": [
       "别 写 了 ， 请 把 试卷 交 上来 。",
-      "别 说话 ， 电影 马上 开始 了 。"
+      "别 交 了 ， 请 接着 写 试卷 。"
      ],
      "oe": [
       "Stop writing and hand in your papers, please.",
-      "No talking, the film's about to start."
+      "Don't hand them in. Please carry on writing."
      ]
     },
     {
@@ -1003,11 +1003,11 @@
      "e": "Your friend took a colleague's money without asking and calls it \"borrowing\". You say:",
      "o": [
       "这 跟 借 的 性质 不 一样 ， 快 还 给 他 ！",
-      "你 真 有 礼貌 ， 每 次 都 先 问 一下 。"
+      "这 跟 借 的 性质 一样 ， 不用 还 了 。"
      ],
      "oe": [
       "That's a different matter from borrowing. Give it back to him at once!",
-      "You're so polite, you always ask first."
+      "It's the same sort of thing as borrowing. No need to pay it back."
      ]
     },
     {
@@ -1015,11 +1015,11 @@
      "e": "You've just explained the new work arrangements and want to know whether everyone has understood. You say:",
      "o": [
       "大家 还 有 什么 疑问 吗 ？",
-      "大家 周末 玩 得 高兴 吗 ？"
+      "我 还 有 一 个 疑问 ， 谁 能 回答 ？"
      ],
      "oe": [
       "Does anyone still have any questions?",
-      "Did everyone have a good time at the weekend?"
+      "I still have a question. Who can answer it?"
      ]
     },
     {
@@ -1027,11 +1027,11 @@
      "e": "Your friend wants to buy a second-hand phone. It looks new, but there's something wrong with the sound. You say:",
      "o": [
       "别 只 看 表面 ， 你 听听 它 的 声音 。",
-      "快 买 吧 ， 它 一点儿 问题 也 没有 。"
+      "表面 这么 新 ， 声音 肯定 没 问题 。"
      ],
      "oe": [
       "Don't just go by how it looks. Listen to the sound.",
-      "Go on, buy it. There's nothing wrong with it at all."
+      "It looks so new, the sound must be fine."
      ]
     }
    ],
@@ -1075,14 +1075,14 @@
      "b": "很 好看 ， 思想 也 特别 深刻 。",
      "be": "It was great, and the ideas were really profound too.",
      "x": [
-      "电影院 离 这儿 不 太 远 。",
-      "我 把 电影票 弄 丢 了 。"
+      "很 好看 ， 我 看 了 一半 就 睡着 了 。",
+      "昨天 那 本 小说 的 思想 特别 深刻 。"
      ],
      "q": "What did the speaker think of the film?",
      "o": [
       "Good and full of deep ideas",
-      "Long and boring",
-      "Funny but silly"
+      "Good but rather shallow",
+      "Deep but rather dull"
      ]
     },
     {
@@ -1091,14 +1091,14 @@
      "b": "是 一 个 黑色 的 小 书包 。",
      "be": "It's a small black school bag.",
      "x": [
-      "我 是 坐 地铁 过来 的 。",
-      "那 位 先生 的 个子 很 高 。"
+      "是 昨天 下午 在 地铁 上 丢 的 。",
+      "是 一 个 穿 黑色 衣服 的 小 男孩儿 。"
      ],
      "q": "What did the person lose?",
      "o": [
       "A small black bag",
-      "A large blue suitcase",
-      "A brown wallet"
+      "A large black bag",
+      "A small blue bag"
      ]
     },
     {
@@ -1107,14 +1107,14 @@
      "b": "与其 写 信 ， 不如 请 他 吃饭 。",
      "be": "Rather than write a letter, you'd be better off taking him out for a meal.",
      "x": [
-      "他 吃饭 吃 得 特别 快 。",
-      "我 昨天 收到 了 两 封 信 。"
+      "他 给 我 写 了 封 信 表达 感谢 。",
+      "不行 ， 你 应该 写 封 信 表达 感谢 。"
      ],
      "q": "What does the speaker suggest?",
      "o": [
       "Taking him out for a meal",
-      "Sending some flowers",
-      "Writing an email"
+      "Taking him some flowers",
+      "Writing him a long letter"
      ]
     },
     {
@@ -1123,14 +1123,14 @@
      "b": "聊 过 ， 不过 聊 得 不 太 深入 。",
      "be": "Yes, but we didn't talk in much depth.",
      "x": [
-      "他 的 办公室 就 在 对面 。",
-      "没有 ， 我 家 没有 养 狗 。"
+      "没 聊 过 ， 不过 聊 得 很 深入 。",
+      "聊 过 ， 我 还 不 知道 他 是 谁 。"
      ],
      "q": "What was their conversation like?",
      "o": [
       "Not very deep",
-      "Long and serious",
-      "Rather unpleasant"
+      "Deep and serious",
+      "Rather unfriendly"
      ]
     },
     {
@@ -1139,14 +1139,14 @@
      "b": "要不是 小王 提醒 ， 我 就 忘 了 。",
      "be": "If Xiao Wang hadn't reminded me, I would have forgotten.",
      "x": [
-      "小王 今天 没 来 公司 上班 。",
-      "我 的 生日 在 冬天 。"
+      "要不是 小王 提醒 ， 我 就 迟到 了 。",
+      "对不起 ， 我 把 你 的 生日 忘 了 。"
      ],
      "q": "How did the speaker remember the birthday?",
      "o": [
       "Xiao Wang reminded them",
-      "It was on the calendar",
-      "It's the same day as theirs"
+      "Xiao Wang wrote it down",
+      "They share a birthday"
      ]
     },
     {
@@ -1155,14 +1155,14 @@
      "b": "只 记得 院子 里 有 一 棵 大 树 。",
      "be": "I only remember there was a big tree in the courtyard.",
      "x": [
-      "没有 ， 我 的 孩子 还 小 。",
-      "我 现在 住 在 十二 层 。"
+      "我 现在 的 家 院子 里 有 一 棵 大 树 。",
+      "有 ， 可是 我 什么 都 不 记得 了 。"
      ],
      "q": "What does the speaker remember?",
      "o": [
       "A big tree",
-      "A red gate",
-      "A little dog"
+      "A big dog",
+      "A small pond"
      ]
     },
     {
@@ -1171,14 +1171,14 @@
      "b": "没有 ， 毕业 分别 以后 就 没 见 过 。",
      "be": "No, I haven't seen them since we parted at graduation.",
      "x": [
-      "没有 ， 我 没 见 过 大熊猫 。",
-      "见 过 ， 那 家 店 在 学校 附近 。"
+      "见 过 ， 毕业 分别 以后 就 没 见 过 。",
+      "没有 ， 我们 上 个 星期 刚 聚 了 一 次 。"
      ],
      "q": "When did the speaker last see their classmates?",
      "o": [
       "At graduation",
-      "Last month",
-      "At a wedding"
+      "At a reunion",
+      "Last week"
      ]
     },
     {
@@ -1187,14 +1187,14 @@
      "b": "对 ， 他们 是 一 支 强大 的 球队 。",
      "be": "Yes, they're a strong team.",
      "x": [
-      "对 ， 我 是 在 北京 出生 的 。",
-      "不 ， 我 明天 不 去 医院 。"
+      "对 ， 我们 昨天 赢 了 北京队 。",
+      "不 是 ， 我们 明天 要 跟 北京队 比赛 。"
      ],
      "q": "What does the speaker say about the Beijing team?",
      "o": [
       "They are strong",
-      "They are young",
-      "They always lose"
+      "They are weak",
+      "They are young"
      ]
     }
    ],
@@ -1204,11 +1204,11 @@
      "e": "Your little brother says a guest's clothes are really ugly, which upsets the guest. You say to him:",
      "o": [
       "你 说话 怎么 不 知道 轻重 呢 ？",
-      "你 今天 对 客人 真 有 礼貌 。"
+      "你 说 得 对 ， 这 件 衣服 是 很 难看 。"
      ],
      "oe": [
       "Don't you know when you're going too far?",
-      "You're being really polite to our guest today."
+      "You're right, those clothes really are ugly."
      ]
     },
     {
@@ -1216,11 +1216,11 @@
      "e": "A classmate has fallen for a girl but doesn't know how to tell her. You say:",
      "o": [
       "你 可以 写 首 歌 ， 表达 你 的 感情 。",
-      "你 可以 去 医院 ， 做 个 检查 。"
+      "她 可以 写 首 歌 ， 表达 她 的 感情 。"
      ],
      "oe": [
       "You could write a song to express your feelings.",
-      "You could go to the hospital for a check-up."
+      "She could write a song to express her feelings."
      ]
     },
     {
@@ -1228,11 +1228,11 @@
      "e": "You're about to go and study abroad, and Mum is crying at the airport. You say:",
      "o": [
       "妈 ， 分离 只是 暂时 的 ， 我 会 常 打电话 。",
-      "妈 ， 你 的 飞机 几点 到 ？ 我 去 接 你 。"
+      "妈 ， 分离 是 永远 的 ， 你 别 给 我 打电话 。"
      ],
      "oe": [
       "We're only apart for a while, Mum. I'll ring you often.",
-      "What time does your plane get in, Mum? I'll pick you up."
+      "Mum, this parting is for ever. Don't ring me."
      ]
     },
     {
@@ -1240,11 +1240,11 @@
      "e": "Your friend keeps looking at their phone while cycling and you think it's too dangerous. You say:",
      "o": [
       "别 看 了 ， 你 怎么 没有 安全 意识 呢 ？",
-      "没 事 ， 你 骑 快 一点儿 ， 接着 看 吧 。"
+      "你 的 安全 意识 真 强 ， 接着 看 吧 。"
      ],
      "oe": [
       "Stop looking at that. Have you no sense of safety?",
-      "It's fine. Go a bit faster and keep looking."
+      "Your safety awareness is so good. Carry on looking."
      ]
     }
    ],

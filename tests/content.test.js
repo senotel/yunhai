@@ -193,3 +193,12 @@ test('every picture is in its pack', () => {
     for (const u of us) for (const e of [...[u.lead.pic, u.story.pic, ...u.pics.flat().map(x => x.pic)].flatMap(x => x.o.split(';').map(y => y.trim().split(' ')[0])), ...u.dialogues.flatMap(d => Object.values(d.face))]) assert.ok(p[code(e)], `${u.id} ${e}`);
   });
 });
+
+test('voice files match their index', () => {
+  let clips = 0;
+  for (let n = 0; n <= 16; n++) for (const [pack, rows] of Object.entries(JSON.parse(fs.readFileSync(`data/voice${n}.json`, 'utf8')))) {
+    assert.equal(fs.statSync(`voice/${pack}.mp3`).size, rows.reduce((a, r) => a + r[1], 0), pack);
+    clips += rows.length;
+  }
+  assert.ok(clips > 1500);
+});

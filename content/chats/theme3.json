@@ -10,14 +10,14 @@
      "b": "一 杯 豆浆 就 够 了 。",
      "be": "A cup of soy milk is enough for me.",
      "x": [
-      "我 每天 六点 半 起床 。",
-      "楼下 的 超市 还 没 开门 。"
+      "我 每天 七 点 吃 早饭 。",
+      "一 杯 豆浆 卖 三 块 。"
      ],
      "q": "What does the speaker have for breakfast?",
      "o": [
-      "Soy milk",
-      "Coffee",
-      "Eggs"
+      "Just soy milk",
+      "Just a boiled egg",
+      "Soy milk and bread"
      ]
     },
     {
@@ -26,14 +26,14 @@
      "b": "医生 让 我 拿 玉米 当 主食 。",
      "be": "The doctor told me to have corn as my staple food.",
      "x": [
-      "羊肉 比 牛肉 贵 一点儿 。",
-      "我 每天 走路 去 上班 。"
+      "医生 不 让 我 再 吃 玉米 了 。",
+      "我 最近 天天 去 看 医生 。"
      ],
      "q": "Whose idea was it to eat corn?",
      "o": [
       "The doctor's",
-      "The speaker's mother's",
-      "A friend's"
+      "The speaker's own",
+      "A neighbour's"
      ]
     },
     {
@@ -42,14 +42,14 @@
      "b": "水 开 了 再 煮 八 分钟 。",
      "be": "Once the water boils, cook it for another eight minutes.",
      "x": [
-      "鸡蛋 六 块 钱 一 斤 。",
-      "我 早上 不 喝 牛奶 。"
+      "我 每天 早上 煮 八 个 鸡蛋 。",
+      "水 开 了 再 放 点儿 蔬菜 。"
      ],
      "q": "How long should the egg boil?",
      "o": [
       "Eight minutes",
-      "Three minutes",
-      "Twenty minutes"
+      "Eighteen minutes",
+      "Until the water boils"
      ]
     },
     {
@@ -58,14 +58,14 @@
      "b": "是 跟 邻居 阿姨 学 着 做 的 。",
      "be": "Yes, I learnt how from the lady next door.",
      "x": [
-      "一 张 饼 要 三 块 钱 。",
-      "邻居 阿姨 今天 不 在 家 。"
+      "这些 饼 是 用 玉米 做 的 。",
+      "邻居 阿姨 最 爱 吃 炸 油条 。"
      ],
      "q": "Who taught the speaker to make them?",
      "o": [
       "A neighbour",
-      "A chef",
-      "Their grandmother"
+      "An aunt",
+      "A cook"
      ]
     },
     {
@@ -74,14 +74,14 @@
      "b": "把 蔬菜 包 在 饺子 里 。",
      "be": "Wrap the vegetables up in dumplings.",
      "x": [
-      "孩子 今年 九 岁 了 。",
-      "超市 的 鸡蛋 又 降价 了 。"
+      "把 蔬菜 放 在 冰箱 里 。",
+      "我 的 孩子 最 爱 吃 蔬菜 。"
      ],
      "q": "What does the speaker suggest?",
      "o": [
-      "Hiding vegetables in dumplings",
-      "Buying more fruit",
-      "Making a soup"
+      "Put vegetables in dumplings",
+      "Put vegetables in soup",
+      "Give the child dumplings instead"
      ]
     },
     {
@@ -90,14 +90,14 @@
      "b": "三 块 一 斤 ， 您 随便 挑 。",
      "be": "Three yuan for half a kilo. Pick any you like.",
      "x": [
-      "市场 下午 五点 关门 。",
-      "我 不 太 会 用 手机 。"
+      "三 斤 土豆 ， 我 都 挑 好 了 。",
+      "这些 土豆 是 早上 刚 到 的 。"
      ],
      "q": "How much is half a kilo of potatoes?",
      "o": [
       "Three yuan",
-      "Five yuan",
-      "Ten yuan"
+      "Thirteen yuan",
+      "Three yuan fifty"
      ]
     },
     {
@@ -106,14 +106,14 @@
      "b": "女儿 非 吃 鱼 不可 。",
      "be": "Our daughter insists on having fish.",
      "x": [
-      "女儿 今天 有 数学课 。",
-      "这 条 河 里 没有 鱼 。"
+      "女儿 非 喝 豆浆 不可 。",
+      "豆腐 和 鱼 都 在 冰箱 里 。"
      ],
      "q": "What will they probably eat?",
      "o": [
       "Fish",
       "Tofu",
-      "Noodles"
+      "Both"
      ]
     },
     {
@@ -122,14 +122,14 @@
      "b": "比 前年 多 卖 了 五十 吨 。",
      "be": "We sold fifty tons more than the year before.",
      "x": [
-      "我们 村 有 两 个 小学 。",
-      "黄瓜 又 便宜 又 好吃 。"
+      "黄瓜 比 去年 贵 了 五 块 。",
+      "明年 打算 多 卖 五十 吨 。"
      ],
      "q": "How did last year's sales compare?",
      "o": [
       "Fifty tons more",
-      "About the same",
-      "Ten tons less"
+      "Fifty tons less",
+      "Fifteen tons more"
      ]
     }
    ],
@@ -139,11 +139,11 @@
      "e": "You're out buying breakfast and see the cook making your favourite fried dough sticks. You say:",
      "o": [
       "师傅 ， 我 要 两 根 刚 炸 好 的 。",
-      "师傅 ， 这 辆 车 还 能 修 吗 ？"
+      "师傅 ， 我 不 吃 炸 的 东西 。"
      ],
      "oe": [
       "Two of the freshly fried ones, please.",
-      "Can this car still be fixed?"
+      "I don't eat fried food."
      ]
     },
     {
@@ -151,11 +151,11 @@
      "e": "You're out of rice at home, and your husband happens to be going to the supermarket. You say to him:",
      "o": [
       "顺便 买 一 袋 大米 回来 吧 。",
-      "你 看 ， 外面 的 月亮 真 圆 啊 。"
+      "家 里 大米 还 多 ， 别 再 买 了 。"
      ],
      "oe": [
       "Pick up a bag of rice while you're there.",
-      "Look how full the moon is tonight."
+      "We've still got plenty of rice at home. Don't buy any more."
      ]
     },
     {
@@ -163,11 +163,11 @@
      "e": "You're ordering in a restaurant and the waiter says the fish has sold out. You say:",
      "o": [
       "那 来 一 碗 番茄 鸡蛋 面 吧 。",
-      "那 我 坐 下 一 班 高铁 吧 。"
+      "那 我 就 要 一 条 鱼 吧 。"
      ],
      "oe": [
       "Then I'll have a bowl of tomato and egg noodles.",
-      "Then I'll take the next high-speed train."
+      "Then I'll have a fish."
      ]
     },
     {
@@ -175,11 +175,11 @@
      "e": "In a fruit shop you see several kinds of apple and don't know which to buy. You ask the owner:",
      "o": [
       "这 几 个 品种 ， 哪个 最 甜 ？",
-      "您 这儿 能 修 手表 吗 ？"
+      "您 觉得 我 该 卖 哪个 品种 ？"
      ],
      "oe": [
       "Which of these varieties is the sweetest?",
-      "Can you repair watches here?"
+      "Which variety do you think I should sell?"
      ]
     }
    ],
@@ -223,14 +223,14 @@
      "b": "我 向 一 位 厨师 请教 过 。",
      "be": "I once asked a chef for advice.",
      "x": [
-      "那 家 饭馆 星期一 休息 。",
-      "我 爸爸 不 太 爱 吃 鱼 。"
+      "那 家 饭馆 的 厨师 换 了 。",
+      "我 也 想 向 你 请教 请教 。"
      ],
      "q": "Who gave the speaker advice?",
      "o": [
       "A chef",
-      "Their mother",
-      "A neighbour"
+      "A relative",
+      "A restaurant owner"
      ]
     },
     {
@@ -239,13 +239,13 @@
      "b": "切 成 小 块 ， 孩子 好 拿 。",
      "be": "Cut it into small pieces, so it's easy for the children to hold.",
      "x": [
-      "西瓜 是 在 门口 买 的 。",
-      "孩子 正在 房间 里 睡觉 。"
+      "切 好 了 ， 孩子 都 吃 完 了 。",
+      "这 个 西瓜 是 孩子 挑选 的 。"
      ],
      "q": "Who will be eating the watermelon?",
      "o": [
       "Children",
-      "Grandparents",
+      "Guests",
       "Colleagues"
      ]
     },
@@ -255,14 +255,14 @@
      "b": "配 那 条 黑色 的 就 很 好 。",
      "be": "It goes very well with that black pair.",
      "x": [
-      "这 件 衬衫 洗 过 两 次 。",
-      "商场 里 的 人 真 多 。"
+      "这 件 衬衫 的 颜色 很 好看 。",
+      "配 那 件 黑色 的 衬衫 不错 。"
      ],
      "q": "What colour are the trousers?",
      "o": [
       "Black",
-      "White",
-      "Brown"
+      "Blue",
+      "Grey"
      ]
     },
     {
@@ -271,14 +271,14 @@
      "b": "有点儿 辣 ， 不过 很 香 。",
      "be": "It's a bit hot, but delicious.",
      "x": [
-      "这个 菜 要 四十 块 钱 。",
-      "厨房 的 灯 还 没 关 。"
+      "这 个 菜 是 用 鸡蛋 炒 的 。",
+      "有点儿 远 ， 不过 很 好 找 。"
      ],
      "q": "What does the speaker say about the dish?",
      "o": [
-      "It is a little spicy",
-      "It is too salty",
-      "It is rather sweet"
+      "A bit spicy but tasty",
+      "A bit bland but fresh",
+      "Too spicy to eat"
      ]
     },
     {
@@ -287,14 +287,14 @@
      "b": "以 桃 为 主 ， 梨 还 没 熟 。",
      "be": "Mainly peaches. The pears aren't ripe yet.",
      "x": [
-      "水果店 在 银行 旁边 。",
-      "这个 季节 常常 刮风 。"
+      "桃 三 块 一 斤 ， 梨 五 块 。",
+      "这 个 季节 的 阳光 很 充足 。"
      ],
      "q": "Which fruit isn't ready yet?",
      "o": [
       "Pears",
       "Peaches",
-      "Apples"
+      "Mandarins"
      ]
     },
     {
@@ -303,13 +303,13 @@
      "b": "去 ， 火车票 都 买 好 了 。",
      "be": "Yes, we've already bought the train tickets.",
      "x": [
-      "这些 花 是 朋友 送 的 。",
-      "山 下面 有 一 条 河 。"
+      "我们 是 坐 火车 回来 的 。",
+      "山上 的 果实 都 熟 了 。"
      ],
      "q": "How will they get there?",
      "o": [
       "By train",
-      "By car",
+      "By coach",
       "On foot"
      ]
     },
@@ -319,14 +319,14 @@
      "b": "因为 我们 这儿 阳光 很 充足 。",
      "be": "Because we get plenty of sunshine here.",
      "x": [
-      "橘子 一 箱 有 二十 斤 。",
-      "我 家 有 两 个 孩子 。"
+      "因为 我们 这儿 的 橘子 很 酸 。",
+      "橘子 要 到 十一 月 才 能 熟 。"
      ],
      "q": "Why are the mandarins sweet?",
      "o": [
-      "There's lots of sun",
-      "There's lots of rain",
-      "Sugar is added"
+      "Plenty of sunshine",
+      "Plenty of rain",
+      "A special variety"
      ]
     },
     {
@@ -335,14 +335,14 @@
      "b": "按 孩子 的 年龄 从 小 到 大 排列 。",
      "be": "By the children's ages, from youngest to oldest.",
      "x": [
-      "照片 是 用 手机 拍 的 。",
-      "孩子 的 眼睛 很 像 妈妈 。"
+      "这些 照片 是 孩子 的 爸爸 拍 的 。",
+      "照片 上 的 孩子 今年 都 十 岁 了 。"
      ],
      "q": "How are the photos arranged?",
      "o": [
-      "By age",
-      "By colour",
-      "By size"
+      "By the children's age",
+      "By the children's height",
+      "By the date taken"
      ]
     }
    ],
@@ -352,11 +352,11 @@
      "e": "Grandpa sits watching television every day and seldom goes out. You're a bit worried. You say:",
      "o": [
       "爷爷 ， 适当 出去 走走 对 身体 好 。",
-      "爷爷 ， 您 今天 跑 得 太 远 了 。"
+      "爷爷 ， 您 多 看 电视 ， 少 出门 。"
      ],
      "oe": [
       "Grandpa, going out for a bit of a walk is good for you.",
-      "Grandpa, you ran too far today."
+      "Grandpa, watch more television and go out less."
      ]
     },
     {
@@ -364,11 +364,11 @@
      "e": "Your friend's first cake was a failure and he says he'll never bake again. You say:",
      "o": [
       "别 放弃 ， 再 尝试 一 次 吧 。",
-      "祝贺 你 得 了 第一 名 ！"
+      "对 ， 你 以后 别 再 尝试 了 。"
      ],
      "oe": [
       "Don't give up. Give it another try.",
-      "Congratulations on coming first!"
+      "That's right, don't ever try again."
      ]
     },
     {
@@ -376,11 +376,11 @@
      "e": "You're going to meet your girlfriend's parents and don't know what present to take. You say to your sister:",
      "o": [
       "你 能 帮 我 挑选 礼物 吗 ？",
-      "你 能 帮 我 打印 作业 吗 ？"
+      "你 想 让 我 送 你 什么 礼物 ？"
      ],
      "oe": [
       "Could you help me choose a present?",
-      "Could you print my homework for me?"
+      "What present would you like me to give you?"
      ]
     },
     {
@@ -388,11 +388,11 @@
      "e": "Your colleague has been coughing for days. You've brought him some fruit from home. You say:",
      "o": [
       "吃 个 梨 吧 ， 对 咳嗽 有 好处 。",
-      "你 唱 得 真 好 ， 再 来 一 首 ！"
+      "吃 个 梨 吧 ， 吃 了 就 会 咳嗽 。"
      ],
      "oe": [
       "Have a pear. It's good for a cough.",
-      "You sing so well. Give us another one!"
+      "Have a pear. It'll make you cough."
      ]
     }
    ],
@@ -436,14 +436,14 @@
      "b": "吃 饱 了 才 有 力气 减肥 。",
      "be": "You need a full stomach to have the energy to lose weight.",
      "x": [
-      "蛋糕 是 在 楼下 买 的 。",
-      "我 朋友 的 生日 在 十月 。"
+      "我 减肥 以后 就 不 吃 蛋糕 了 。",
+      "蛋糕 吃 多 了 对 牙齿 不 好 。"
      ],
      "q": "What is the speaker eating?",
      "o": [
       "Cake",
-      "Fruit",
-      "Noodles"
+      "Bread",
+      "Fruit"
      ]
     },
     {
@@ -452,14 +452,14 @@
      "b": "肉 吃 得 太 多 ， 水果 太 少 。",
      "be": "I eat too much meat and too little fruit.",
      "x": [
-      "医院 下午 五点 下班 。",
-      "那 位 医生 很 年轻 。"
+      "医生 自己 肉 也 吃 得 太 多 。",
+      "我 是 上 星期 去 看 的 医生 。"
      ],
      "q": "What should the speaker eat more of?",
      "o": [
       "Fruit",
       "Meat",
-      "Rice"
+      "Vegetables"
      ]
     },
     {
@@ -468,14 +468,14 @@
      "b": "六 瓶 水 足够 两 个 人 喝 。",
      "be": "Six bottles is plenty for two people.",
      "x": [
-      "那 座 山 有 一千 米 高 。",
-      "我 喜欢 喝 热 牛奶 。"
+      "那 座 山 足够 咱们 爬 一 天 。",
+      "两 个 人 喝 了 六 瓶 啤酒 。"
      ],
      "q": "How many people are going hiking?",
      "o": [
       "Two",
-      "Four",
-      "Six"
+      "Six",
+      "Three"
      ]
     },
     {
@@ -484,14 +484,14 @@
      "b": "人 很 少 ， 不足 一百 个 。",
      "be": "Very few, fewer than a hundred.",
      "x": [
-      "比赛 是 两点 开始 的 。",
-      "我 昨天 穿 了 新 球鞋 。"
+      "比赛 进行 了 一百 多 分钟 。",
+      "观众 都 是 坐 地铁 去 的 。"
      ],
      "q": "How many people watched the match?",
      "o": [
       "Under a hundred",
-      "About five hundred",
-      "Over a thousand"
+      "Over a hundred",
+      "Exactly a hundred"
      ]
     },
     {
@@ -500,14 +500,14 @@
      "b": "胃 有点儿 疼 ， 吃 不 下 。",
      "be": "My stomach hurts a bit, and I can't eat.",
      "x": [
-      "食堂 在 图书馆 的 后面 。",
-      "我 晚上 七点 才 下班 。"
+      "胃 不 疼 了 ， 吃 了 两 碗 。",
+      "我 刚 吃 完 ， 正在 洗 碗 呢 。"
      ],
      "q": "What is wrong with the speaker?",
      "o": [
       "Stomach ache",
-      "A headache",
-      "A cold"
+      "Toothache",
+      "A headache"
      ]
     },
     {
@@ -516,14 +516,14 @@
      "b": "我 宁可 疼 着 也 不 去 看 牙 。",
      "be": "I'd rather be in pain than go to the dentist.",
      "x": [
-      "医院 旁边 有 一 家 花店 。",
-      "我 每天 刷 两 次 牙 。"
+      "我 的 牙齿 好 得 什么 都 能 咬 。",
+      "我 宁可 饿 着 也 不 吃 肉 。"
      ],
      "q": "How does the speaker feel about dentists?",
      "o": [
-      "They avoid them",
-      "They like them",
-      "They want to become one"
+      "They refuse to go",
+      "They go every year",
+      "They went yesterday"
      ]
     },
     {
@@ -532,14 +532,14 @@
      "b": "楼上 的 邻居 会 来 帮忙 。",
      "be": "The neighbour upstairs comes to help.",
      "x": [
-      "小猫 是 去年 春天 生 的 。",
-      "我 坐 明天 的 飞机 走 。"
+      "我 出差 的 时候 住 宾馆 。",
+      "小猫 一 天 要 喂 三 次 。"
      ],
      "q": "Who feeds the kitten?",
      "o": [
-      "A neighbour",
-      "A colleague",
-      "The speaker's sister"
+      "The neighbour upstairs",
+      "The neighbour downstairs",
+      "A colleague upstairs"
      ]
     },
     {
@@ -548,14 +548,14 @@
      "b": "被 朋友 家 的 狗 咬 了 。",
      "be": "My friend's dog bit me.",
      "x": [
-      "我 朋友 家 在 十二 楼 。",
-      "我 的 手机 没 电 了 。"
+      "朋友 的 手 被 狗 咬 了 。",
+      "朋友 家 的 狗 从来 不 咬 人 。"
      ],
      "q": "What happened to the speaker's hand?",
      "o": [
-      "A dog bit it",
-      "They cut it",
-      "They burnt it"
+      "A friend's dog bit it",
+      "The speaker's own dog bit it",
+      "A friend's cat scratched it"
      ]
     }
    ],
@@ -565,11 +565,11 @@
      "e": "Your friend wants to get slimmer but drinks two cups of milk tea every day. You remind him:",
      "o": [
       "奶茶 热量 很 高 ， 少 喝 点儿 吧 。",
-      "奶茶店 的 服务员 都 很 热情 。"
+      "奶茶 很 有 营养 ， 多 喝 点儿 吧 。"
      ],
      "oe": [
       "Milk tea is high in calories. Try to drink less.",
-      "The staff at the milk tea shop are all very friendly."
+      "Milk tea is very nutritious. Drink plenty."
      ]
     },
     {
@@ -577,11 +577,11 @@
      "e": "Your colleague ran for three hours on his first day at the gym and now his legs ache. You say:",
      "o": [
       "运动 不 能 过度 ， 你 得 慢慢 来 。",
-      "你 总 不 运动 ， 应该 多 跑 跑 。"
+      "你 运动 不足 ， 明天 再 跑 三 个 小时 。"
      ],
      "oe": [
       "You mustn't overdo exercise. Take it gradually.",
-      "You never exercise. You should run more."
+      "You don't exercise enough. Run another three hours tomorrow."
      ]
     },
     {
@@ -589,11 +589,11 @@
      "e": "You're a dentist about to check a five-year-old's teeth. He's scared. You say:",
      "o": [
       "别 怕 ， 张开 嘴巴 让 我 看看 。",
-      "别 说话 ， 电影 马上 开始 了 。"
+      "别 怕 ， 你 来 检查 我 的 牙齿 吧 。"
      ],
      "oe": [
       "Don't be afraid. Open your mouth and let me see.",
-      "Shh, the film's about to start."
+      "Don't be afraid. You check my teeth."
      ]
     },
     {
@@ -601,11 +601,11 @@
      "e": "A friend invites you to a get-together at the weekend, but you may have to work that day. You say:",
      "o": [
       "我 尽量 去 ， 去 不 了 就 告诉 你 。",
-      "昨天 的 聚会 真 有意思 ， 谢谢 你 。"
+      "我 尽量 不 去 ， 去 了 再 告诉 你 。"
      ],
      "oe": [
       "I'll do my best to come. If I can't, I'll let you know.",
-      "Yesterday's party was great fun. Thank you."
+      "I'll do my best not to come. If I do, I'll let you know."
      ]
     }
    ],
@@ -649,14 +649,14 @@
      "b": "不行 ， 我 吃 海鲜 会 过敏 。",
      "be": "I can't. I'm allergic to seafood.",
      "x": [
-      "我 昨天 晚上 十点 睡 的 。",
-      "海边 的 风 特别 大 。"
+      "不行 ， 我 最 爱 吃 海鲜 了 。",
+      "那 家 海鲜 饭馆 是 去年 开 的 。"
      ],
      "q": "Why does the speaker refuse?",
      "o": [
-      "They have an allergy",
-      "They are too busy",
-      "It costs too much"
+      "They are allergic",
+      "They are short of money",
+      "They ate it yesterday"
      ]
     },
     {
@@ -665,14 +665,14 @@
      "b": "不 能 ， 都 过期 一 个 星期 了 。",
      "be": "No, it's a whole week out of date.",
      "x": [
-      "酸奶 比 牛奶 贵 两 块 钱 。",
-      "冰箱 放 在 厨房 门口 。"
+      "不 能 ， 还 有 一 个 星期 才 过期 。",
+      "冰箱 里 的 牛奶 是 昨天 买 的 。"
      ],
      "q": "What is wrong with the yoghurt?",
      "o": [
-      "It is out of date",
-      "It is too sour",
-      "It is frozen"
+      "A week out of date",
+      "A day out of date",
+      "In date for another week"
      ]
     },
     {
@@ -681,14 +681,14 @@
      "b": "只 包含 水费 ， 电费 自己 付 。",
      "be": "It only includes water. You pay for electricity yourself.",
      "x": [
-      "房东 在 国外 工作 。",
-      "房间 里 有 一 张 大 床 。"
+      "水费 和 电费 每 个 月 一百 块 。",
+      "房租 是 每 个 月 一 号 付 。"
      ],
      "q": "What does the tenant pay for separately?",
      "o": [
       "Electricity",
       "Water",
-      "Internet"
+      "Both water and electricity"
      ]
     },
     {
@@ -697,14 +697,14 @@
      "b": "打开 以前 可以 放 半 年 。",
      "be": "They keep for six months before opening.",
      "x": [
-      "饼干 在 桌子 上 的 盒子 里 。",
-      "我 更 喜欢 吃 巧克力 。"
+      "这 种 饼干 半 年 前 就 过期 了 。",
+      "打开 以后 要 放 进 冰箱 。"
      ],
      "q": "How long will an unopened packet keep?",
      "o": [
       "Six months",
-      "One month",
-      "Two years"
+      "Six weeks",
+      "Twelve months"
      ]
     },
     {
@@ -713,8 +713,8 @@
      "b": "相当 精彩 ， 我 看 了 两 遍 。",
      "be": "It was really brilliant. I watched it twice.",
      "x": [
-      "电影院 在 商场 五 楼 。",
-      "我 没 买 到 明天 的 票 。"
+      "那 部 电影 一共 两 个 半 小时 。",
+      "我 是 跟 同事 一起 去 看 的 。"
      ],
      "q": "How many times did the speaker see the film?",
      "o": [
@@ -729,14 +729,14 @@
      "b": "不 欠 了 ， 昨天 全 还 了 。",
      "be": "Nothing now. I paid it all back yesterday.",
      "x": [
-      "小王 比 我 大 两 岁 。",
-      "我 想 学 三 种 外语 。"
+      "小王 还 欠 我 两 顿 饭 。",
+      "我 是 上 个 月 向 他 借 的 。"
      ],
      "q": "When did the speaker pay the money back?",
      "o": [
       "Yesterday",
-      "This morning",
-      "Last month"
+      "Last month",
+      "Not yet"
      ]
     },
     {
@@ -745,14 +745,14 @@
      "b": "生气 ， 他 说 得 太 过分 了 。",
      "be": "Yes, what he said went too far.",
      "x": [
-      "我 的 名字 是 爷爷 起 的 。",
-      "他 的 生日 在 星期天 。"
+      "他 很 生气 ， 说 我 太 过分 了 。",
+      "我 的 名字 是 爷爷 取 的 。"
      ],
      "q": "What did he joke about?",
      "o": [
-      "A name",
-      "A haircut",
-      "An accent"
+      "The speaker's name",
+      "The speaker's age",
+      "His own name"
      ]
     },
     {
@@ -761,14 +761,14 @@
      "b": "今天 是 我们 结婚 十 年 的 日子 。",
      "be": "Today is our tenth wedding anniversary.",
      "x": [
-      "昨天 比 前天 冷 一点儿 。",
-      "我们 家 住 在 三 楼 。"
+      "我们 打算 十 年 以后 再 结婚 。",
+      "他们 结婚 的 时候 我 才 十 岁 。"
      ],
      "q": "How long has the couple been married?",
      "o": [
       "Ten years",
-      "One year",
-      "Twenty years"
+      "Ten months",
+      "Ten days"
      ]
     }
    ],
@@ -778,11 +778,11 @@
      "e": "Your daughter can't have milk. When buying her some bread, you ask the assistant:",
      "o": [
       "这 种 面包 的 成分 里 有 牛奶 吗 ？",
-      "请问 我 的 面试 几点 开始 ？"
+      "请问 哪 种 面包 里 牛奶 最 多 ？"
      ],
      "oe": [
       "Is there milk in the ingredients of this bread?",
-      "Excuse me, what time does my interview start?"
+      "Which bread has the most milk in it?"
      ]
     },
     {
@@ -790,11 +790,11 @@
      "e": "Your friend has a few bites of seafood, his face goes red at once and he says he feels awful. You say:",
      "o": [
       "你 可能 是 过敏 了 ， 快 去 医院 ！",
-      "你 吃 得 太 少 了 ， 再 多 吃 点儿 ！"
+      "没 事 ， 再 多 吃 几 口 就 好 了 ！"
      ],
      "oe": [
       "It might be an allergy. Let's get you to hospital, quick!",
-      "You've hardly eaten. Have some more!"
+      "It's nothing. A few more bites and you'll be fine!"
      ]
     },
     {
@@ -802,11 +802,11 @@
      "e": "A colleague is at your home for the first time and keeps standing in the living room, too shy to sit down. You say:",
      "o": [
       "别 站 着 了 ， 随意 坐 吧 ！",
-      "会议 已经 结束 了 ， 你 回去 吧 。"
+      "别 坐 着 了 ， 快 站 起来 吧 ！"
      ],
      "oe": [
       "Don't just stand there. Sit wherever you like!",
-      "The meeting's over. You can go back now."
+      "Don't just sit there. Stand up, quick!"
      ]
     },
     {
@@ -814,11 +814,11 @@
      "e": "Your daughter has an exam tomorrow and is too nervous to eat. You say to her:",
      "o": [
       "别 过于 担心 ， 你 准备 得 很 好 。",
-      "你 的 成绩 出来 了 ， 祝贺 你 ！"
+      "你 准备 得 不 好 ， 是 该 担心 。"
      ],
      "oe": [
       "Don't worry too much. You're well prepared.",
-      "Your results are out. Congratulations!"
+      "You haven't prepared well. You ought to be worried."
      ]
     }
    ],
@@ -862,14 +862,14 @@
      "b": "请问 您 提前 预约 了 吗 ？",
      "be": "Did you make an appointment in advance?",
      "x": [
-      "王 大夫 的 女儿 是 老师 。",
-      "这 种 药 一 天 吃 三 次 。"
+      "请问 您 是 王 大夫 吗 ？",
+      "王 大夫 ， 我 想 预约 明天 上午 。"
      ],
      "q": "What does the receptionist ask about?",
      "o": [
       "An appointment",
-      "A phone number",
-      "The patient's age"
+      "An ID card",
+      "The patient's name"
      ]
     },
     {
@@ -878,14 +878,14 @@
      "b": "想 去 新 开 的 饭馆 吃 西餐 。",
      "be": "I'd like to go to the newly opened restaurant for Western food.",
      "x": [
-      "我 今天 的 早饭 是 包子 。",
-      "饭馆 的 服务员 都 很 年轻 。"
+      "我 生日 那天 是 星期六 。",
+      "去年 生日 是 在 家 吃 的 西餐 。"
      ],
      "q": "What kind of food does the speaker want?",
      "o": [
       "Western food",
       "Hotpot",
-      "Seafood"
+      "Home cooking"
      ]
     },
     {
@@ -894,14 +894,14 @@
      "b": "对 ， 花 了 我 八百 块 。",
      "be": "Yes, they cost me eight hundred yuan.",
      "x": [
-      "眼镜店 在 银行 对面 。",
-      "我 妹妹 也 想 学 画画 。"
+      "对 ， 我 戴 了 快 八 年 了 。",
+      "我 的 眼睛 一直 不 太 好 。"
      ],
      "q": "How much were the glasses?",
      "o": [
       "Eight hundred yuan",
-      "One hundred yuan",
-      "Two thousand yuan"
+      "Eighty yuan",
+      "Eight thousand yuan"
      ]
     },
     {
@@ -910,14 +910,14 @@
      "b": "还 得 耐心 等待 几 天 。",
      "be": "We'll have to wait patiently for a few more days.",
      "x": [
-      "考试 一共 有 八十 道 题 。",
-      "我 坐 在 教室 最 后面 。"
+      "结果 比 我 想 的 好 。",
+      "考试 是 上 个 星期 进行 的 。"
      ],
      "q": "When will the results be out?",
      "o": [
       "In a few days",
-      "This afternoon",
-      "Next month"
+      "In a few hours",
+      "A few days ago"
      ]
     },
     {
@@ -926,14 +926,14 @@
      "b": "不 能 ， 它 只 适用 于 学生 。",
      "be": "No, it's only valid for students.",
      "x": [
-      "我 的 座位 在 窗户 旁边 。",
-      "现在 去 看 演出 的 人 很 多 。"
+      "我 昨天 买 了 两 张 学生 票 。",
+      "这 种 票 是 上 个 月 开始 卖 的 。"
      ],
      "q": "Who can use the ticket?",
      "o": [
-      "Students",
-      "Old people",
-      "Everyone"
+      "Only students",
+      "Only children",
+      "Anyone at all"
      ]
     },
     {
@@ -942,14 +942,14 @@
      "b": "打包 带 回去 当 早饭 吃 。",
      "be": "Pack it up and take it home to eat for breakfast.",
      "x": [
-      "这 家 饭馆 开 了 十 年 。",
-      "菜单 上 有 中文 和 英文 。"
+      "菜 太 少 了 ， 再 点 两 个 吧 。",
+      "早饭 我 一般 在 公司 吃 。"
      ],
      "q": "When will they eat the leftovers?",
      "o": [
-      "At breakfast",
-      "At midnight",
-      "At the weekend"
+      "For breakfast",
+      "For supper tonight",
+      "For tomorrow's lunch"
      ]
     },
     {
@@ -958,14 +958,14 @@
      "b": "跟 同事 一起 订 盒饭 吃 。",
      "be": "I'm ordering boxed meals with my colleagues.",
      "x": [
-      "我 昨天 没 睡 午觉 。",
-      "会议 下午 两点 开始 。"
+      "跟 同事 一起 吃 了 盒饭 。",
+      "我 中午 一 点 才 能 吃饭 。"
      ],
      "q": "What will the speaker have for lunch?",
      "o": [
-      "A boxed meal",
-      "A sandwich",
-      "Nothing"
+      "A boxed meal with colleagues",
+      "A boxed meal alone",
+      "A restaurant meal with colleagues"
      ]
     },
     {
@@ -974,14 +974,14 @@
      "b": "因为 没有 别人 给 我 点 。",
      "be": "Because nobody else has given me a like.",
      "x": [
-      "照片 是 在 海边 拍 的 。",
-      "我 的 手机 用 了 四 年 。"
+      "因为 我 从来 不 给 自己 点赞 。",
+      "因为 别人 的 照片 更 好看 。"
      ],
      "q": "How many other people liked the photo?",
      "o": [
       "None",
-      "Three",
-      "Hundreds"
+      "Only one",
+      "Dozens"
      ]
     }
    ],
@@ -991,11 +991,11 @@
      "e": "You're taking five friends out to a restaurant on Saturday evening. You ring the restaurant and say:",
      "o": [
       "我 想 预订 星期六 晚上 的 座位 。",
-      "我 想 买 星期六 晚上 的 火车票 。"
+      "我 想 预订 星期六 中午 的 盒饭 。"
      ],
      "oe": [
       "I'd like to book a table for Saturday evening.",
-      "I'd like to buy a train ticket for Saturday evening."
+      "I'd like to order boxed meals for Saturday lunchtime."
      ]
     },
     {
@@ -1003,11 +1003,11 @@
      "e": "You work in a hotel. A guest says the air conditioning in their room is broken. You say:",
      "o": [
       "对不起 ， 我们 会 尽快 去 修 。",
-      "对不起 ， 您 的 飞机 已经 起飞 了 。"
+      "对不起 ， 请 您 尽快 自己 修 好 。"
      ],
      "oe": [
       "I'm sorry. We'll go and fix it as soon as possible.",
-      "I'm sorry, your plane has already taken off."
+      "I'm sorry. Please fix it yourself as soon as possible."
      ]
     },
     {
@@ -1015,11 +1015,11 @@
      "e": "Your daughter wants to drink her juice, but the glass is too big for her to lift. You ask the waiter:",
      "o": [
       "您好 ， 能 给 我 一 根 吸管 吗 ？",
-      "您好 ， 这儿 能 不 能 停车 ？"
+      "您好 ， 能 再 给 我 一 个 大 杯子 吗 ？"
      ],
      "oe": [
       "Hello, could I have a straw, please?",
-      "Hello, can I park here?"
+      "Hello, could I have another big glass, please?"
      ]
     },
     {
@@ -1027,11 +1027,11 @@
      "e": "You've bought four boxes of water at the supermarket and can't carry them yourself. You ask the assistant:",
      "o": [
       "你们 可以 配送 到 我 家 吗 ？",
-      "这 件 大衣 可以 试 一下 吗 ？"
+      "我 可以 帮 你们 配送 吗 ？"
      ],
      "oe": [
       "Can you deliver to my home?",
-      "Can I try this coat on?"
+      "Can I do deliveries for you?"
      ]
     }
    ],
@@ -1075,14 +1075,14 @@
      "b": "咱们 找 个 地方 吃 火锅 吧 。",
      "be": "Let's find somewhere to have hotpot.",
      "x": [
-      "昨天 晚上 的 电影 很 长 。",
-      "冬天 的 衣服 都 洗 好 了 。"
+      "咱们 昨天 晚上 吃 的 火锅 。",
+      "天 这么 热 ， 我 不 想 吃 火锅 。"
      ],
      "q": "What does the speaker want to eat?",
      "o": [
       "Hotpot",
-      "Noodles",
-      "Barbecue"
+      "Barbecue",
+      "Hot soup noodles"
      ]
     },
     {
@@ -1091,14 +1091,14 @@
      "b": "与其 去 酒吧 ， 不如 去 夜市 。",
      "be": "Rather than going to a bar, let's go to the night market.",
      "x": [
-      "我 在 门口 站 了 一会儿 。",
-      "那 家 酒吧 的 老板 姓 林 。"
+      "我 在 酒吧 等 了 你 一 晚上 。",
+      "酒吧 和 夜市 都 在 河 的 对面 。"
      ],
      "q": "Where does the speaker prefer to go?",
      "o": [
       "The night market",
-      "A bar",
-      "Home"
+      "A quiet bar",
+      "Straight home"
      ]
     },
     {
@@ -1107,14 +1107,14 @@
      "b": "他 醉 了 ， 是 朋友 送 的 。",
      "be": "He was drunk. A friend took him home.",
      "x": [
-      "他 家 有 一 个 大 院子 。",
-      "他 明天 早上 要 开会 。"
+      "他 醉 了 ， 把 朋友 送 回 了 家 。",
+      "他 是 晚上 十一 点 回家 的 。"
      ],
      "q": "Who took him home?",
      "o": [
       "A friend",
-      "His wife",
-      "A policeman"
+      "A taxi driver",
+      "His brother"
      ]
     },
     {
@@ -1123,14 +1123,14 @@
      "b": "这儿 的 羊肉 格外 香 。",
      "be": "The lamb here is especially tasty.",
      "x": [
-      "我 是 坐 公交车 来 的 。",
-      "他们 晚上 十一点 关门 。"
+      "这儿 的 羊肉 格外 贵 。",
+      "我 每 个 星期 来 两 次 。"
      ],
      "q": "What does the speaker like here?",
      "o": [
       "The lamb",
-      "The music",
-      "The low prices"
+      "The beef",
+      "The beer"
      ]
     },
     {
@@ -1139,14 +1139,14 @@
      "b": "凡是 有 巧克力 的 都 行 。",
      "be": "Anything with chocolate in it is fine.",
      "x": [
-      "我 晚饭 吃 了 一 碗 面 。",
-      "那 家 店 在 地铁站 里 。"
+      "我 最 喜欢 那 家 甜品 店 。",
+      "凡是 有 火锅 的 饭馆 都 行 。"
      ],
      "q": "What must the dessert contain?",
      "o": [
       "Chocolate",
       "Fruit",
-      "Cream"
+      "Ice cream"
      ]
     },
     {
@@ -1155,30 +1155,30 @@
      "b": "爷爷 一 个 人 全 吃 了 。",
      "be": "Grandpa ate them all by himself.",
      "x": [
-      "冰箱 昨天 刚 修 好 。",
-      "爷爷 明天 要 去 医院 检查 。"
+      "雪糕 是 爷爷 昨天 买 的 。",
+      "爷爷 从来 不 吃 甜品 。"
      ],
      "q": "Who ate the ice creams?",
      "o": [
-      "Grandpa",
-      "The children",
-      "The dog"
+      "Grandpa alone",
+      "Grandpa and the kids",
+      "The kids alone"
      ]
     },
     {
      "a": "请问 ， 新 课本 在 哪儿 领 ？",
      "ae": "Excuse me, where do we collect the new textbooks?",
      "b": "在 二 楼 最 里面 的 办公室 。",
-     "be": "In the office at the far end of the second floor.",
+     "be": "In the office at the far end of the first floor.",
      "x": [
-      "新 课本 比 旧 的 贵 。",
-      "我 下 个 星期 才 开学 。"
+      "明天 上午 九 点 开始 领取 。",
+      "每 个 学生 可以 领 两 本 。"
      ],
      "q": "Where are the textbooks?",
      "o": [
-      "In an office",
-      "In the library",
-      "In a bookshop"
+      "In a first-floor office",
+      "In a first-floor classroom",
+      "In the library downstairs"
      ]
     },
     {
@@ -1187,14 +1187,14 @@
      "b": "有点儿 像 花 的 香味 。",
      "be": "It's a bit like the scent of flowers.",
      "x": [
-      "这 种 茶 是 春天 买 的 。",
-      "我 一 天 只 喝 一 杯 咖啡 。"
+      "这 种 茶 是 朋友 送 的 。",
+      "这 种 花 开 得 格外 漂亮 。"
      ],
      "q": "What does the tea remind the speaker of?",
      "o": [
       "Flowers",
-      "Chocolate",
-      "Wood"
+      "Fruit",
+      "Grass"
      ]
     }
    ],
@@ -1204,11 +1204,11 @@
      "e": "Your friend has drunk a lot but still says he can drive home. You say:",
      "o": [
       "你 醉 了 ， 我 帮 你 叫 车 吧 。",
-      "你 的 新 车 真 漂亮 ， 贵 不 贵 ？"
+      "我 醉 了 ， 你 开车 送 我 吧 。"
      ],
      "oe": [
       "You're drunk. Let me call you a cab.",
-      "Your new car's lovely. Was it expensive?"
+      "I'm drunk. You drive me home."
      ]
     },
     {
@@ -1216,11 +1216,11 @@
      "e": "A foreign friend wants to try the local snacks and asks you where's best to go in the evening. You say:",
      "o": [
       "去 夜市 吧 ， 什么 小吃 都 有 。",
-      "去 图书馆 吧 ， 那儿 特别 安静 。"
+      "去 酒吧 吧 ， 那儿 什么 酒 都 有 。"
      ],
      "oe": [
       "Go to the night market. They have every kind of snack.",
-      "Go to the library. It's really quiet there."
+      "Go to a bar. They have every kind of drink there."
      ]
     },
     {
@@ -1228,11 +1228,11 @@
      "e": "There's a new toothbrush at the shopping centre. The assistant says you can take one home and use it for a week first. You say:",
      "o": [
       "太 好 了 ， 试用 要 付 钱 吗 ？",
-      "太 好 了 ， 我 的 牙 不 疼 了 。"
+      "太 好 了 ， 这 个 牙刷 我 用 了 一 年 。"
      ],
      "oe": [
       "Great! Is there a charge for the trial?",
-      "Great! My tooth has stopped hurting."
+      "Great! I've been using this toothbrush for a year."
      ]
     },
     {
@@ -1240,11 +1240,11 @@
      "e": "Your guest is leaving. You want to give him a box of the pastries you've made. You say:",
      "o": [
       "这 盒 点心 带 回去 给 孩子 尝尝 。",
-      "你 怎么 现在 才 来 ？ 快 请 坐 ！"
+      "你 带 来 的 点心 ， 孩子 很 爱 吃 。"
      ],
      "oe": [
       "Take this box of pastries home for the children to try.",
-      "What took you so long? Come and sit down!"
+      "The children loved the pastries you brought."
      ]
     }
    ],

@@ -48,20 +48,28 @@ def plan():
     return out
 name = lambda t: hashlib.md5(t.encode()).hexdigest()[:16] + '.mp3'
 
+def odd(t, secs):
+    """A take that runs on (stray sounds after the words) or stops short."""
+    n, stops = len(HAN.findall(t)), len(re.findall('[，。？！；：]', t[:-1]))
+    return secs > (.3 + .72 * n if n < 2 else .62 + .36 * n if n < 5 else .9 + .33 * n + .3 * stops) or secs < .12 * n + .1
+
 TRIM = 'silenceremove=start_periods=1:start_threshold=-46dB:start_silence=0.04,areverse,silenceremove=start_periods=1:start_threshold=-46dB:start_silence=0.12,areverse,loudnorm=I=-18:TP=-2:LRA=11'
 def make(out, seconds=1e9):
     import numpy as np, torch
     from qwen_tts import Qwen3TTSModel
     m = Qwen3TTSModel.from_pretrained('Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice', device_map='cpu', dtype=torch.bfloat16, attn_implementation='sdpa')
     end, missing = time.time() + float(seconds), lambda: sorted((p, len(t), t, s) for t, (p, s) in plan().items() if not os.path.exists(f'{out}/{name(t)}'))
+    tries = collections.Counter()
     while time.time() < end and (todo := missing()):
         some = [x for x in todo if x[0] == todo[0][0]][:64 if todo[0][1] < 22 else 48]
         said = [x[2] if x[2][-1] in '。？！' else x[2] + '。' for x in some]  # a lone word is read more steadily as a finished phrase
-        torch.manual_seed(len(todo))
+        torch.manual_seed(len(todo) + 1000 * max(tries[x[2]] for x in some))
         waves, rate = m.generate_custom_voice(text=said, speaker=[x[3] for x in some], language=['Chinese'] * len(some), max_new_tokens=max(map(len, said)) * 7 + 30)
         for x, a in zip(some, waves):
             f = f'{out}/{name(x[2])}'
             subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(rate), '-ac', '1', '-i', '-', '-af', TRIM, '-ar', '24000', '-c:a', 'libmp3lame', '-b:a', '32k', '-reservoir', '0', '-write_xing', '0', '-id3v2_version', '0', '-f', 'mp3', f + '.part'], input=np.asarray(a, np.float32).tobytes(), check=True)
+            tries[x[2]] += 1
+            if tries[x[2]] < 6 and odd(x[2], os.path.getsize(f + '.part') / 4000): continue   # another take next time round
             os.replace(f + '.part', f)
         print(len(todo) - len(some), 'left', flush=True)
 
