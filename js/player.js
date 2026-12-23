@@ -35,10 +35,10 @@ export async function openNode(id) {
     const n = old.q.length, miss = old.missed?.length || 0; let chosen = false; main.innerHTML = '';
     const sheet = openSheet(`<div class="ask2 back2"><p class="kick">${esc(node.t)}</p><h1>Carry on where you left off?</h1><div class="prog wide" role="img" aria-label="${old.i} of ${n} done"><i style="width:${100 * old.i / n}%"></i></div>
       <p class="num">${old.i} of ${n} done${miss ? `, ${miss} to look at again` : ''}. Your answers so far are kept.</p><button class="btn wide main on">Carry on${icon('right')}</button><button class="btn soft wide re">Start again</button></div>`, 'dialog');
-    const pick = again => { chosen = true; closeSheet(); if (again) forget(id); begin(again ? fresh() : old); };
+    const pick = again => { chosen = true; closeSheet(); if (again) forget(id); begin(again ? fresh() : { ...old, id }); };
     $('.on', sheet).onclick = () => pick(false); $('.re', sheet).onclick = () => pick(true); $('.on', sheet).focus({ preventScroll: true });
     // closed any other way (the cross, a swipe, Escape): nothing is thrown away
-    sheet.addEventListener('close', () => { if (!chosen) begin(old); }, { once: true });
+    sheet.addEventListener('close', () => { if (!chosen) begin({ ...old, id }); }, { once: true });
   } catch (e) { console.error(e); if (mine === live) fail(); }
 }
 function keep() { const { id, q, i, n, right, asked, missed, tally, sp, ms, sig } = run; stash(id, sig, { q, i, n, right, asked, missed, tally, sp, ms }); }
@@ -119,17 +119,43 @@ function judge(ok, foot, body, { retry = true, override = false, title, voice } 
   run.combo = ok ? (run.combo || 0) + 1 : 0;
   chime(ok ? 'yes' : 'no'); if (ok) bar(true);
   foot.className = 'foot result ' + (ok ? 'yes' : 'no');
-  foot.innerHTML = `<div class="res" role="status"><div class="rh">${MARK(ok)}<strong>${title || (!ok ? 'Not quite' : [3, 5, 8, 12].includes(run.combo) ? `${run.combo} in a row` : PRAISE[run.i % PRAISE.length])}</strong>${voice ? say(voice) : ''}</div>
+  foot.innerHTML = `<button class="grab" aria-label="Hide the answer" aria-expanded="true"><i></i></button><div class="res" role="status"><div class="rh">${MARK(ok)}<strong>${title || (!ok ? 'Not quite' : [3, 5, 8, 12].includes(run.combo) ? `${run.combo} in a row` : PRAISE[run.i % PRAISE.length])}</strong>${voice ? say(voice) : ''}</div>
     <div class="full">${!ok && !title && body ? '<p class="lab">Correct answer</p>' : ''}${Array.isArray(body) ? full(body) : body || ''}</div></div>
     <div class="rf">${!ok && override ? '<button class="btn soft ovr">Accept my answer</button>' : ''}<button class="btn ${ok ? 'good' : 'main'} go">Continue</button></div>`;
   $('.go', foot).onclick = next; $('.go', foot).focus({ preventScroll: true });
   const o = $('.ovr', foot);
   if (o) o.onclick = () => { if (!st.again) { run.right++; if (st.k != null) { if (was) run.tally[st.k] = was; else delete run.tally[st.k]; mark(run.tally, st.k, true, made, st.type); } } if (retry && run.q.at(-1).again) run.q.pop(); run.missed = run.missed.filter(k => k !== st.k); next(); };
-  // the sheet must never hide what was answered: make room under the page and bring the answer above the sheet
-  const step = $('.step', foot.parentNode), h = foot.offsetHeight, mine = step && ['.typed', '.tray', '.ans', '.gap.good,.gap.bad', '.opts .bad', '.opts .good', '.claim', '.pickd', '.pad', '.sayit'].map(q => $(q, step)).find(Boolean);
-  if (step) step.style.paddingBottom = h + 24 + 'px';
-  if (mine) { const r = mine.getBoundingClientRect(), over = Math.min(r.bottom - (innerHeight - h - 16), r.top - 72); if (over > 0) scrollBy({ top: over, behavior: calm() ? 'auto' : 'smooth' }); }
+  // the page stays exactly where it is; the sheet is what moves. The room under the page lets the learner scroll if they want to
+  const step = $('.step', foot.parentNode); if (step) step.style.paddingBottom = foot.offsetHeight + 24 + 'px';
+  slideSheet(foot);
   if (voice) speak(voice);
+}
+// Pull the sheet down to look at your own answer, up to read the right one again. Continue stays in reach either way.
+function slideSheet(foot) {
+  const res = $('.res', foot), grab = $('.grab', foot), low = $('.rh', res).offsetHeight + 8; let full = res.offsetHeight, open = true, moved = false;
+  if (full - low < 24) { grab.disabled = true; return; }
+  let fits; const size = () => { const h = res.style.height; res.style.transition = 'none'; res.style.height = 'auto'; full = res.offsetHeight; fits = res.scrollHeight <= res.clientHeight + 1; res.style.height = h || full + 'px'; void res.offsetHeight; res.style.transition = ''; foot.classList.toggle('fits', fits); if (open) res.style.height = full + 'px'; };
+  size(); new ResizeObserver(() => { if (open && !moved) size(); }).observe($('.full', res)); // the literal translation opens inside it
+  const settle = to => { open = to; foot.classList.remove('drag'); foot.classList.toggle('low', !to); if (!to) res.scrollTop = 0; res.style.height = (to ? full : low) + 'px'; grab.setAttribute('aria-expanded', to); grab.setAttribute('aria-label', to ? 'Hide the answer' : 'Show the answer'); };
+  grab.onclick = () => { if (!moved) settle(!open); };
+  foot.addEventListener('click', e => { if (moved) { e.stopPropagation(); e.preventDefault(); moved = false; } }, true);
+  foot.onpointerdown = e => {
+    moved = false; if (e.button || e.target.closest('.rf') || !(fits || !open || e.target.closest('.grab,.rh'))) return;
+    const y0 = e.clientY, h0 = res.offsetHeight; let y = y0, t = e.timeStamp, v = 0;
+    const move = m => {
+      if (m.pointerId !== e.pointerId) return;
+      if (!moved && Math.abs(m.clientY - y0) < 6) return;
+      if (!moved) { moved = true; try { foot.setPointerCapture(e.pointerId); } catch {} foot.classList.add('drag'); }
+      v = (m.clientY - y) / Math.max(1, m.timeStamp - t); y = m.clientY; t = m.timeStamp;
+      const h = h0 - (y - y0); res.style.height = (h > full ? full + (h - full) * .18 : h < low ? low - (low - h) * .18 : h) + 'px';
+    };
+    const up = m => {
+      if (m.pointerId !== e.pointerId) return;
+      foot.removeEventListener('pointermove', move); ['pointerup', 'pointercancel'].forEach(x => foot.removeEventListener(x, up));
+      if (moved) { settle(Math.abs(v) > .35 ? v < 0 : res.offsetHeight > (full + low) / 2); setTimeout(() => { moved = false; }, 60); }
+    };
+    foot.addEventListener('pointermove', move); ['pointerup', 'pointercancel'].forEach(x => foot.addEventListener(x, up));
+  };
 }
 // fix: the characters of the word the learner did not get
 const gloss = (w, fix) => `<div class="gw"><span class="zh" lang="zh-CN">${fix?.length ? token(w.w, w.p).replace(`<b>${esc(w.w)}</b>`, `<b>${marked(w.w, fix, 'fix')}</b>`) : token(w.w, w.p)}</span><p>${esc(w.g)}</p></div>`;

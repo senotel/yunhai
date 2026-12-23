@@ -36,11 +36,14 @@
 .foot .go:enabled{animation:s-arm var(--d-slow) var(--spring-soft)}@keyframes s-arm{from{transform:scale(.95);opacity:.45}}
 
 /* ---------- The answer sheet: an opaque wash that rises with some weight. The answer is the biggest thing on it ---------- */
-.foot.yes{--tone:var(--good);--wash:light-dark(#e9f6ee,#15211b)}.foot.no{--tone:var(--bad);--wash:light-dark(#fcf0ea,#211c1a)}
+.foot.yes{--tone:var(--good);--wash:light-dark(#e9f6ee,#15211b)}.foot.no{--tone:var(--bad);--wash:light-dark(#f7f7f8,#1b1b1d)}
 .foot.result{flex-direction:column;align-items:stretch;gap:0;padding:0;max-height:min(68dvh,600px);border-radius:var(--r-xl) var(--r-xl) 0 0;background:var(--wash);box-shadow:inset 0 .5px 0 light-dark(#fff,#ffffff24),var(--sh-4);animation:s-rise .5s cubic-bezier(.2,1.14,.36,1) both}
 .foot.result::after{content:"";position:absolute;inset:100% 0 -48px;background:var(--wash)}
 @keyframes s-rise{from{transform:translateY(105%)}}
-.res{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:18px var(--gutter) 2px}
+.res{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:2px var(--gutter)}
+.grab{flex:none;display:grid;place-items:center;width:100%;height:24px;touch-action:none;cursor:grab}.grab i{width:38px;height:5px;border-radius:3px;background:color-mix(in srgb,var(--ink) 24%,#0000);transition:width var(--d-base) var(--spring-soft)}.drag .grab i,.grab:active i{width:50px}.grab:disabled{opacity:0}
+.foot.result .res{flex:none;max-height:min(calc(68dvh - 116px),484px);transition:height .42s cubic-bezier(.2,1.1,.36,1)}.foot.drag .res{transition:none}.foot.result .rh,.foot.fits .res,.foot.low .res{touch-action:none}.foot.fits .res,.foot.low .res,.foot.drag .res{overflow:hidden}.foot.drag{user-select:none;-webkit-user-select:none}
+.foot.result .full{transition:opacity .25s}.foot.low .full{opacity:0;visibility:hidden;transition:opacity .2s,visibility 0s .2s}
 .rh{display:flex;align-items:center;gap:10px;min-height:44px;color:var(--tone)}
 .rh strong{flex:1;font-size:22px;font-weight:500;letter-spacing:-.025em;line-height:1.15;text-wrap:balance;animation:s-lift .36s var(--ease) .05s backwards}
 .tick{flex:none;font-size:25px;margin-left:-2px;animation:pop var(--d-slow) var(--spring) .08s backwards}
