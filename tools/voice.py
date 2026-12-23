@@ -113,6 +113,7 @@ PACE = {'zf_002': 1.1, 'zf_018': 1.08, 'zm_012': .98, 'zm_011': .95}      # so a
 SLOW, SLOW_WORD, WORD = .74, .82, .97                                      # slow clips are spoken slowly, never stretched
 TAKES = (1, .95, 1.05, .9)                                                  # a new take is said a little slower or faster
 CARRY = ('请跟我读：', '我们再听一遍：', '这个词是：')
+LEAD = '这个词是：'                                                         # a finished word is checked again at the end of this line
 def voices(v):
     """Who tries a short word, take by take: its own speaker three times, the other of the same sex twice, then the other two."""
     same, rest = (cast.F, cast.M) if v in cast.F else (cast.M, cast.F); o = same[1 - same.index(v)]
@@ -136,7 +137,7 @@ class Studio:
         from misaki import zh
         from pypinyin import lazy_pinyin, Style
         from pypinyin.contrib.tone_convert import to_initials, to_finals_tone3
-        self.np, self.py, self.at = np, readings(), {'han': '', 'syl': None, 'i': 0}
+        self.np, self.py, self.at, self.lead = np, readings(), {'han': '', 'syl': None, 'i': 0}, {}
         def lazy(w, neutral_tone_with_five=False, style=None, **kw):
             """the engine asks for each word's initials and finals: answer with the course's reading where there is one"""
             base, c = lazy_pinyin(w, neutral_tone_with_five=neutral_tone_with_five, style=style, **kw), self.at
@@ -156,6 +157,17 @@ class Studio:
         self.model = ort.InferenceSession(f, o)
         ear = [f'{work}/ear/{x}' if os.path.exists(f'{work}/ear/{x}') else get(EAR, x) for x in ('model.int8.onnx', 'tokens.txt')]
         self.ear = sherpa_onnx.OfflineRecognizer.from_paraformer(paraformer=ear[0], tokens=ear[1], num_threads=1)
+
+    def target(self, t):
+        """the syllables the course gives this text, without tones, when it gives all of them (系 is jì in one lesson, xì by default)"""
+        from pypinyin.contrib.tone_convert import to_normal
+        h = ''.join(HAN.findall(t)); s = self.py.get(h) if h == ''.join(HAN.findall(spoken(t))) else None
+        if s and all(s): return [to_normal(x).replace('ü', 'v') for x, c in zip(s, h) if c != '儿']
+
+    def any(self, c):
+        """every reading of one character, without tones"""
+        from pypinyin import pinyin, Style
+        return {x.replace('ü', 'v') for x in pinyin(c, heteronym=True, style=Style.NORMAL)[0]}
 
     def sounds(self, t):
         """text -> the engine's phonemes"""
@@ -194,14 +206,20 @@ class Studio:
         s = self.ear.create_stream(); s.accept_waveform(16000, (np.fft.irfft(np.fft.rfft(x)[:n // 2 + 1], n) * 2 / 3).astype(np.float32))   # the recogniser listens at 16 kHz
         self.ear.decode_stream(s); return s.result.text.replace(' ', '')
 
-    def judge(self, t, x, edge, slow):
+    def judge(self, t, x, edge, slow, v=None):
         """1 when every syllable was heard and the take is clean; lower otherwise -> (mark, what was heard, what was wrong)"""
         from difflib import SequenceMatcher
         np, heard, secs, wrong = self.np, self.hear(x).lower(), len(x) / HZ, []
-        base = lambda s: self.plain([c for c in HAN.findall(spoken(s)) if c != '儿'])
-        a, b = base(t), base(heard); q = SequenceMatcher(None, a, b, autojunk=False).ratio() if a else 1
+        base = lambda s: self.plain(''.join(c for c in HAN.findall(spoken(s)) if c != '儿'))
+        a, b = self.target(t) or base(t), base(heard); q = SequenceMatcher(None, a, b, autojunk=False).ratio() if a else 1
+        if q < 1 and len(a) == len(b) and all(x in self.any(c) for x, c in zip(a, (c for c in HAN.findall(heard) if c != '儿'))): q = 1   # 行 heard as 行: háng or xíng, either is that character
         if re.search('[a-z]', heard):                # the recogniser sometimes answers in pinyin letters: compare letter by letter
             q = SequenceMatcher(None, ''.join(a), ''.join(self.plain(heard.replace('儿', ''))), autojunk=False).ratio()
+        if q < 1 and v and short(t) and len(HAN.findall(heard)) <= len(a):   # nothing extra was heard after it. A lone syllable is hard to recognise even when said well: let it be heard at the end of a line
+            if v not in self.lead: self.lead[v] = np.concatenate([self.sentence(LEAD, v, False)[0], np.zeros(2900, np.float32)])
+            line = self.hear(np.concatenate([self.lead[v], x])).lower()
+            said = [c for c in HAN.findall(line) if c != '儿'][-len(a):]
+            if ''.join(self.plain(line.replace('儿', ''))) == ''.join(base(LEAD) + a) or (line[:4] == LEAD[:4] and len(HAN.findall(line)) == len(line) and len(said) == len(a) and all(x in self.any(c) for x, c in zip(a, said))): q, heard = 1, heard + ' (in a line: ' + line + ')'
         if q < 1: wrong.append('heard')
         if odd(t, secs / (1 if not slow else 1.2 if short(t) else 1.35) - .1): q -= .3; wrong.append('length')
         if short(t):
@@ -229,7 +247,7 @@ def make(out, share='0/1'):
         nonlocal secs, count
         q, x, heard, wrong, take = best; f = f'{out}/{master(t, slow)}'
         part = f'{f}.{os.getpid()}'; soundfile.write(part, x, HZ, format='FLAC', subtype='PCM_16'); os.replace(part, f); secs += len(x) / HZ; count += 1
-        notes.write(json.dumps([master(t, slow), t, v, round(q, 2), heard, wrong, take, round(len(x) / HZ, 2)], ensure_ascii=False) + '\n')
+        notes.write(json.dumps([master(t, slow), t, v, round(q, 2), heard, wrong, take, round(len(x) / HZ, 2), int(time.time())], ensure_ascii=False) + '\n')
     while jobs := [j for j in todo(out, k, of) if j[1:] not in failed]:        # the plan is read again each round: lines may have changed meanwhile
         for o, slow, v, t in jobs:
             if os.path.exists(f'{out}/{master(t, slow)}'): continue          # another worker got there first
@@ -238,7 +256,7 @@ def make(out, share='0/1'):
                 try: x, edge = st.word(t, voices(v)[take], slow, take) if quick else st.sentence(t, v, slow, take)
                 except Exception as e: print('error', t, e, flush=True); continue
                 if len(x) < 1200: continue
-                q, heard, wrong = st.judge(t, x, edge, slow)
+                q, heard, wrong = st.judge(t, x, edge, slow, voices(v)[take] if quick else v)
                 if not best or q > best[0]: best = (q, x, heard, wrong, take)
                 if q >= .999: break
             if best: keep(t, slow, v, best)
@@ -248,13 +266,14 @@ def make(out, share='0/1'):
     print('ALL DONE', len(failed), 'failed', flush=True)
 
 def notes(out):
-    """The last note about each clip: file -> [file, text, speaker, mark, heard, wrong, take, seconds]."""
+    """The last note about each clip: file -> [file, text, speaker, mark, heard, wrong, take, seconds, when]."""
     seen = {}
     for f in sorted(os.listdir(out)):
         if f.startswith('notes_'):
             for l in open(f'{out}/{f}'):
-                try: r = json.loads(l); seen[r[0]] = r
-                except ValueError: pass
+                try: r = json.loads(l); r += [0] * (9 - len(r))
+                except ValueError: continue
+                if r[0] not in seen or r[8] >= seen[r[0]][8]: seen[r[0]] = r                 # the newest note wins
     return {f: r for f, r in seen.items() if os.path.exists(f'{out}/{f}')}
 
 def check(out, fix=''):
@@ -285,21 +304,24 @@ def check(out, fix=''):
         print(len(new), 'queued for another take: run make again')
 UNSTEADY = (4.0, 11.0)  # more jitter (%) than this together with fewer harmonics (dB) than this: creaky or wobbling (usual: 1.9%, 16 dB)
 
-KBPS = {'': 32, 's_': 32}
-def mp3(out, f):
-    """A clip as MP3 frames that can be joined end to end; made once and kept beside the master."""
-    kb = KBPS[f[:2] if f[:2] == 's_' else '']; m = f'{out}/mp3-{kb}/{f[:-4]}mp3'
+# Words and normal speed keep 32 kbps, which loses nothing we could measure below 7.5 kHz. Slow sentences, the larger half and the less played,
+# are 24 kbps at 16 kHz with the low-pass at 7 kHz: about a quarter of the energy between 4 and 7 kHz is lost, the recogniser hears them the same.
+FINE, LEAN = ('n32', ['-ar', '24000', '-b:a', '32k']), ('s24', ['-ar', '16000', '-cutoff', '7000', '-b:a', '24k'])
+def mp3(out, f, lean=False):
+    """A clip as MP3 frames that can be joined end to end; made once and kept beside the master. The same master always gives the same bytes."""
+    tag, how = LEAN if lean else FINE; m = f'{out}/mp3-{tag}/{f[:-4]}mp3'
     if not os.path.exists(m) or os.path.getmtime(m) < os.path.getmtime(f'{out}/{f}'):
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{out}/{f}', '-ar', str(HZ), '-ac', '1', '-c:a', 'libmp3lame', '-b:a', f'{kb}k', '-reservoir', '0', '-write_xing', '0', '-id3v2_version', '0', '-f', 'mp3', m + '.part'], check=True)
-        os.replace(m + '.part', m)
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{out}/{f}', '-ac', '1', '-c:a', 'libmp3lame', '-compression_level', '0', *how,
+                        '-reservoir', '0', '-write_xing', '0', '-id3v2_version', '0', '-fflags', '+bitexact', '-f', 'mp3', f'{m}.{os.getpid()}'], check=True)
+        os.replace(f'{m}.{os.getpid()}', m)
     return open(m, 'rb').read()
 
 def pack(out, old=''):
     """Each chapter's file holds its lines at normal speed, then the same lines spoken slowly (indexed as '~' + text).
-    OLD: a folder of earlier clips, used for a sentence (never a word or a tile) that has no new clip yet."""
+    OLD: a folder of earlier clips, used for a sentence or a tile (never a headword) that has no new clip yet."""
     from concurrent.futures import ThreadPoolExecutor
     os.makedirs(R + 'voice', exist_ok=True)
-    for kb in set(KBPS.values()): os.makedirs(f'{out}/mp3-{kb}', exist_ok=True)
+    for tag, _ in (FINE, LEAN): os.makedirs(f'{out}/mp3-{tag}', exist_ok=True)
     rows, used, lacking, kind = collections.defaultdict(dict), collections.defaultdict(set), set(), {t: o[1] for t, (o, _) in plan().items()}
     all_ = [x for x in lines() if HAN.search(x[3])]
     first = {}
@@ -312,20 +334,22 @@ def pack(out, old=''):
         if t not in first: rows[n, p][t] = 1                                  # a rarer tile travels with each unit that uses it
         elif first[t] == (0, 'common'): rows[0, 'common'][t] = 1
         elif k != 't' or first[t][0] != n: rows[(n, p)][t] = 1                # so no lesson has to fetch another theme's file
-    have = set(os.listdir(out))
+    have = set(os.listdir(out)) - {f for f, r in notes(out).items() if f[:2] == 's_' and short(r[1]) and r[3] < .999}   # a slow word that wasn't heard right is left out
+    def write(f, b):
+        if not os.path.exists(f) or open(f, 'rb').read() != b: open(f, 'wb').write(b)                                  # an unchanged file is not touched
     def clip(t, slow=False):
-        if master(t, slow) in have: return mp3(out, master(t, slow))
-        if not slow and old and kind[t] not in (0, 2) and os.path.exists(f'{old}/{name(t)}'): borrowed.add(t); return open(f'{old}/{name(t)}', 'rb').read()
+        if master(t, slow) in have: return mp3(out, master(t, slow), slow and not short(t))
+        if not slow and old and kind[t] and os.path.exists(f'{old}/{name(t)}'): borrowed.add(t); return open(f'{old}/{name(t)}', 'rb').read()   # never for a headword
     index, size, borrowed, slow = collections.defaultdict(dict), 0, set(), 0
     with ThreadPoolExecutor(3) as pool:
         for (n, p), ts in rows.items():
             a = [(t, b) for t, b in zip(ts, pool.map(clip, ts)) if b or lacking.add(t)]
             b = [('~' + t, b) for t, b in zip(ts, pool.map(lambda t: clip(t, True), ts)) if b]
-            with open(f'{R}voice/{p}.mp3', 'wb') as f: f.write(b''.join(x[1] for x in a + b))
+            write(f'{R}voice/{p}.mp3', b''.join(x[1] for x in a + b))
             index[n][p] = [[t, len(x)] for t, x in a + b]; size += sum(len(x) for _, x in a + b); slow += len(b)
-    for n in range(17): json.dump(index[n], open(f'{R}data/voice{n}.json', 'w'), ensure_ascii=False, separators=(',', ':'))
+    for n in range(17): write(f'{R}data/voice{n}.json', json.dumps(index[n], ensure_ascii=False, separators=(',', ':')).encode())
     big = max(os.path.getsize(f'{R}voice/{p}.mp3') for _, p in rows)
     print(f'{sum(len(r) for x in index.values() for r in x.values())} clips ({slow} of them slow) in {len(rows)} files, {size / 1e6:.0f} MB, largest {big / 1e6:.1f} MB; '
-          f'{len(borrowed)} sentences still in the old voice; {len(lacking)} lines have no clip yet')
+          f'{len(borrowed)} sentences and tiles still in the old voice; {len(lacking)} lines have no clip yet')
 
 if __name__ == '__main__': {'make': make, 'check': check, 'pack': pack}[sys.argv[1]](*sys.argv[2:])

@@ -8,10 +8,10 @@ const json = u => indexes[u] ||= fetch(u).then(r => r.ok ? r.json() : {}, () => 
 export const loadVoice = n => json(`data/voice${n}.json`);
 // Read bytes from..to of a file as they arrive, handing each piece to `put(offset, piece)`. Asks for just that range; a server that
 // sends the whole file anyway is read from the start and stopped once `to` has gone by. Resolves to whether ranges worked.
-async function read(url, from, to, put) {
+async function read(url, from, to, put, head) {
   const r = await fetch(url, { headers: { Range: `bytes=${from}-${to === Infinity ? '' : to - 1}` } });
   if (!r.ok) throw new Error(url);
-  const ranged = r.status === 206; let at = ranged ? from : 0;
+  const ranged = r.status === 206; let at = ranged ? from : 0; head?.(ranged);
   if (!r.body?.getReader) { put(at, new Uint8Array(await r.arrayBuffer())); return ranged; }
   for (const rd = r.body.getReader(); ;) {
     const { done, value } = await rd.read(); if (done) break;
@@ -28,7 +28,7 @@ function pack(name) {
   if (!normal[name]) return { failed: true, got: 0 };                             // not in any index that has been read
   p = { url: `voice/${name}.mp3`, parts: [], got: 0, wake: [], end: normal[name] };
   p.add = (o, b) => { if (o + b.length <= p.got) return; if (o < p.got) { b = b.subarray(p.got - o); o = p.got; } p.parts.push([o, b]); p.got = o + b.length; p.wake.splice(0).forEach(f => f()); };
-  p.more = to => (p.busy ||= read(p.url, p.got, to, p.add).then(r => { p.ranged = r; }).finally(() => { p.busy = null; p.wake.splice(0).forEach(f => f()); }));
+  p.more = to => (p.busy ||= read(p.url, p.got, to, p.add, r => { p.ranged = r; }).finally(() => { p.busy = null; p.wake.splice(0).forEach(f => f()); }));
   p.more(p.end).catch(() => { packs.delete(name); p.failed = true; });
   packs.set(name, p);
   if (packs.size > 8) packs.delete(packs.keys().next().value);
@@ -43,8 +43,8 @@ const cut = (parts, at, len) => {
 async function bytes(p, at, len) {
   while (p.got < at + len) {
     if (p.failed) throw new Error('no pack');
-    if (p.busy) { await new Promise(f => p.wake.push(f)); continue; }            // still arriving
-    if (p.ranged) { const one = []; await read(p.url, at, at + len, (o, b) => one.push([o, b])); return cut(one, at, len); }   // a slow reading, alone
+    if (p.busy && !(p.ranged && at - p.got > 120000)) { await new Promise(f => p.wake.push(f)); continue; }   // still arriving, and not far off
+    if (p.ranged) { const one = []; await read(p.url, at, at + len, (o, b) => one.push([o, b])); return cut(one, at, len); }   // a slow reading or a line far ahead, alone
     p.more(Infinity).catch(() => { p.failed = true; });                          // no ranges here: read the rest of the file, once
   }
   return cut(p.parts, at, len);
