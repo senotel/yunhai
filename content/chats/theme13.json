@@ -1,0 +1,1283 @@
+{
+ "theme": 13,
+ "units": [
+  {
+   "id": "1a",
+   "chats": [
+    {
+     "a": "你 上 高中 的 时候 最 喜欢 谁 的 课 ？",
+     "ae": "Whose class did you like best in secondary school?",
+     "b": "我 最 喜欢 李 老师 的 地理 课 。",
+     "be": "I liked Teacher Li's geography class best.",
+     "x": [
+      "我 今天 忘 了 带 课本 。",
+      "我们 班 有 四十 个 学生 。"
+     ],
+     "q": "Which subject did Teacher Li teach?",
+     "o": [
+      "Geography",
+      "History",
+      "Maths"
+     ]
+    },
+    {
+     "a": "你们 家乡 的 人 平时 都 吃 什么 ？",
+     "ae": "What do people in your hometown usually eat?",
+     "b": "我们 山区 的 人 以 面条儿 为主 。",
+     "be": "We people from the mountains eat mainly noodles.",
+     "x": [
+      "从 这儿 到 山区 要 坐 火车 。",
+      "我 家乡 的 空气 特别 新鲜 。"
+     ],
+     "q": "What is the main food there?",
+     "o": [
+      "Noodles",
+      "Rice",
+      "Dumplings"
+     ]
+    },
+    {
+     "a": "这 条 河流 的 宽度 大概 是 多少 ？",
+     "ae": "Roughly how wide is this river?",
+     "b": "最 宽 的 地方 差不多 有 两百 米 。",
+     "be": "It's about two hundred metres at its widest point.",
+     "x": [
+      "这 条 河 里 的 鱼 又 大 又 多 。",
+      "我 每天 早上 都 去 河 边 跑步 。"
+     ],
+     "q": "How wide is the river at its widest?",
+     "o": [
+      "About 200 metres",
+      "About 20 metres",
+      "About 2 kilometres"
+     ]
+    },
+    {
+     "a": "去 沙漠 里 旅行 ， 你 最 怕 什么 ？",
+     "ae": "What scares you most about travelling in the desert?",
+     "b": "我 最 怕 带 的 水 不够 喝 。",
+     "be": "I'm most afraid of not bringing enough water to drink.",
+     "x": [
+      "沙漠 的 夜晚 其实 特别 美 。",
+      "我 上 个 月 刚 买 了 相机 。"
+     ],
+     "q": "What is the speaker most afraid of?",
+     "o": [
+      "Not having enough water",
+      "Getting lost",
+      "The strong sun"
+     ]
+    },
+    {
+     "a": "我 能 过去 跟 那 只 猴子 拍照 吗 ？",
+     "ae": "Can I go over and take a photo with that monkey?",
+     "b": "不行 ， 一旦 靠近 ， 它 就 会 拿走 你 的 手机 。",
+     "be": "No, once you get close it'll take your phone.",
+     "x": [
+      "那 只 猴子 是 去年 冬天 出生 的 。",
+      "这个 相机 是 我 哥哥 送 我 的 。"
+     ],
+     "q": "What might the monkey take?",
+     "o": [
+      "A phone",
+      "A hat",
+      "A banana"
+     ]
+    },
+    {
+     "a": "动物园 的 那 头 大象 怎么 不 吃 东西 ？",
+     "ae": "Why isn't that elephant at the zoo eating?",
+     "b": "大象 牙 疼 ， 什么 都 不 想 吃 。",
+     "be": "The elephant has toothache and doesn't want to eat anything.",
+     "x": [
+      "动物园 每 个 星期一 都 休息 。",
+      "大象 比 我们 家 的 车 还 重 。"
+     ],
+     "q": "Why won't the elephant eat?",
+     "o": [
+      "It has toothache",
+      "It has just eaten",
+      "It is too hot"
+     ]
+    },
+    {
+     "a": "这 家 店 的 鸭子 怎么 做 得 这么 香 ？",
+     "ae": "How does this place make its duck so tasty?",
+     "b": "师傅 在 里面 放 了 一点儿 啤酒 。",
+     "be": "The chef put a little beer in it.",
+     "x": [
+      "我 家 离 这 家 店 很 远 。",
+      "河 里 的 那 只 鸭子 不 会 飞 。"
+     ],
+     "q": "What did the chef add to the duck?",
+     "o": [
+      "Beer",
+      "Tea",
+      "Orange juice"
+     ]
+    },
+    {
+     "a": "奶奶 ， 您 养 的 那 头 猪 去 哪儿 了 ？",
+     "ae": "Granny, where has that pig of yours gone?",
+     "b": "它 跑 到 邻居 家 吃 菜 去 了 。",
+     "be": "It's run off to the neighbour's to eat the vegetables.",
+     "x": [
+      "它 比 以前 胖 了 二十 公斤 。",
+      "我 年轻 的 时候 也 养 过 羊 。"
+     ],
+     "q": "Where has the pig gone?",
+     "o": [
+      "To the neighbour's",
+      "To the river",
+      "To the market"
+     ]
+    }
+   ],
+   "says": [
+    {
+     "t": "朋友 想 去 湖 里 游泳 ， 可是 你们 都 是 第一 次 来 ， 你 说 ：",
+     "e": "A friend wants to swim in the lake, but it's the first time either of you has been here. You say:",
+     "o": [
+      "先 别 下去 ， 咱们 还 不 知道 水 的 深度 。",
+      "这个 湖 我 每天 都 来 游 ， 一点儿 也 不 深 。"
+     ],
+     "oe": [
+      "Don't go in yet, we don't know how deep the water is.",
+      "I swim in this lake every day; it's not deep at all."
+     ]
+    },
+    {
+     "t": "朋友 坐 了 两 天 船 ， 觉得 很 难受 ， 问 你 还 要 坐 多久 ， 你 说 ：",
+     "e": "After two days on a ship your friend feels awful and asks how much longer it will be. You say:",
+     "o": [
+      "快 到 了 ， 前面 已经 能 看见 陆地 了 。",
+      "坐 船 的 票 比 机票 便宜 多 了 。"
+     ],
+     "oe": [
+      "Nearly there. You can already see land ahead.",
+      "Boat tickets are much cheaper than plane tickets."
+     ]
+    },
+    {
+     "t": "你 和 朋友 在 树林 里 散步 ， 突然 看见 前面 有 一 条 蛇 ， 你 说 ：",
+     "e": "You and a friend are walking in the woods when you suddenly see a snake ahead. You say:",
+     "o": [
+      "慢慢 往 后 走 ， 别 让 它 害怕 。",
+      "这 条 路 很 安全 ， 你 继续 往 前 走 吧 。"
+     ],
+     "oe": [
+      "Back away slowly, don't frighten it.",
+      "This path is quite safe, you carry on ahead."
+     ]
+    },
+    {
+     "t": "你 带 孩子 去 看 鸟 ， 孩子 问 为什么 有的 鸟 不 会 飞 ， 你 说 ：",
+     "e": "You take your child to see birds, and the child asks why some birds can't fly. You say:",
+     "o": [
+      "它们 的 翅膀 太 小 ， 身体 又 太 重 。",
+      "所有 的 鸟 都 能 飞 得 很 高 。"
+     ],
+     "oe": [
+      "Their wings are too small and their bodies are too heavy.",
+      "All birds can fly very high."
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "s": "地理 课 上 ， 老师 让 我们 画 家乡 的 地图 。 我 把 湖 的 面积 画 得 比 城市 还 大 ， 同学 们 都 笑 了 。",
+     "e": "In geography class the teacher had us draw a map of our hometown. I made the lake even bigger than the city, and my classmates all laughed.",
+     "q": "在 我 画 的 地图 上 ， 城市 比 湖 大 。",
+     "qe": "On the map I drew, the city is bigger than the lake.",
+     "a": false
+    },
+    {
+     "s": "各位 游客 ， 今天 山 上 风 很 大 ， 高度 超过 一千 米 的 地方 暂时 不 能 去 ， 请 大家 在 山 下 游玩 。",
+     "e": "Dear visitors, it is very windy on the mountain today. Areas above 1,000 metres are temporarily off limits. Please enjoy the sights at the foot of the mountain.",
+     "q": "因为 天气 ， 今天 游客 爬 不 到 山顶 。",
+     "qe": "Because of the weather, visitors can't climb to the top today.",
+     "a": true
+    },
+    {
+     "s": "女儿 的 兔子 不见 了 ， 全家 人 找 了 一 个 上午 。 最后 ， 我 在 沙发 后面 看见 了 一 条 白色 的 小 尾巴 。",
+     "e": "My daughter's rabbit went missing and the whole family searched all morning. In the end I spotted a little white tail behind the sofa.",
+     "q": "兔子 其实 一直 在 家 里 。",
+     "qe": "The rabbit had actually been at home all along.",
+     "a": true
+    },
+    {
+     "s": "公园 通知 ： 我们 这里 鸟 的 种类 很 多 ， 欢迎 大家 来 拍照 。 不过 ， 请 不要 靠近 它们 ， 也 不要 给 它们 吃 的 。",
+     "e": "Park notice: We have many kinds of birds here, and you are welcome to come and take photos. However, please don't get close to them or give them food.",
+     "q": "游客 可以 给 公园 里 的 鸟 带 点儿 面包 吃 。",
+     "qe": "Visitors may bring some bread for the birds in the park.",
+     "a": false
+    }
+   ]
+  },
+  {
+   "id": "1b",
+   "chats": [
+    {
+     "a": "你 家 院子 里 怎么 有 这么 多 蝴蝶 ？",
+     "ae": "Why are there so many butterflies in your garden?",
+     "b": "因为 妈妈 种 了 许多 玫瑰 。",
+     "be": "Because Mum has planted lots of roses.",
+     "x": [
+      "这个 院子 是 爷爷 留下 的 。",
+      "蝴蝶 的 生命 其实 很 短 。"
+     ],
+     "q": "What did Mum plant?",
+     "o": [
+      "Roses",
+      "Bamboo",
+      "Vegetables"
+     ]
+    },
+    {
+     "a": "服务员 ， 这 盘 菜 里 有 一 条 虫子 ！",
+     "ae": "Waiter, there's a bug in this dish!",
+     "b": "真 抱歉 ， 我 马上 给 您 换 一 盘 。",
+     "be": "I'm so sorry, I'll change it for a new plate right away.",
+     "x": [
+      "谢谢 ， 欢迎 您 下 次 再 来 。",
+      "我们 餐厅 晚上 十点 才 关门 。"
+     ],
+     "q": "What will the waiter do?",
+     "o": [
+      "Bring a new dish",
+      "Give a discount",
+      "Call the chef"
+     ]
+    },
+    {
+     "a": "来 这儿 买 花 的 都 是 什么 人 ？",
+     "ae": "What sort of people come here to buy flowers?",
+     "b": "大多 是 准备 去 约会 的 男生 。",
+     "be": "Mostly boys about to go on a date.",
+     "x": [
+      "我们 店 就 在 银行 的 旁边 。",
+      "今天 的 花 比 昨天 的 新鲜 。"
+     ],
+     "q": "Who are most of the customers?",
+     "o": [
+      "Boys going on dates",
+      "Teachers",
+      "Retired people"
+     ]
+    },
+    {
+     "a": "动物园 的 大熊猫 怎么 还 不 出来 ？",
+     "ae": "Why hasn't the zoo's panda come out yet?",
+     "b": "它 在 屋 里 抱 着 竹子 睡觉 呢 。",
+     "be": "It's inside, asleep, hugging its bamboo.",
+     "x": [
+      "大熊猫 身上 只有 黑白 两 种 颜色 。",
+      "动物园 的 门票 一 张 二十 块 。"
+     ],
+     "q": "What is the panda doing?",
+     "o": [
+      "Sleeping",
+      "Taking a bath",
+      "Climbing a tree"
+     ]
+    },
+    {
+     "a": "你 种 的 花 怎么 一直 没 长 出来 ？",
+     "ae": "Why hasn't the flower you planted come up yet?",
+     "b": "我 忘 了 往 土 里 放 种子 。",
+     "be": "I forgot to put any seeds in the soil.",
+     "x": [
+      "我 最 喜欢 黄色 的 花 。",
+      "花 市 离 我 家 只有 一 站 。"
+     ],
+     "q": "What did the speaker forget?",
+     "o": [
+      "The seeds",
+      "The water",
+      "The soil"
+     ]
+    },
+    {
+     "a": "今年 村 里 的 粮食 产量 怎么 这么 高 ？",
+     "ae": "Why is the village's grain output so high this year?",
+     "b": "因为 今年 的 雨水 比 去年 好 。",
+     "be": "Because the rain has been better this year than last year.",
+     "x": [
+      "因为 村 里 的 学校 放假 了 。",
+      "我们 村 里 一共 有 三百 人 。"
+     ],
+     "q": "Why was the harvest so good?",
+     "o": [
+      "Better rainfall",
+      "New seeds",
+      "More workers"
+     ]
+    },
+    {
+     "a": "这 种 茶叶 为什么 卖 得 这么 贵 ？",
+     "ae": "Why does this tea cost so much?",
+     "b": "因为 每 片 叶子 都 是 人工 选 的 。",
+     "be": "Because every leaf is chosen by hand.",
+     "x": [
+      "茶叶 就 放 在 厨房 的 盒子 里 。",
+      "我 每天 早上 都 要 喝 两 杯 茶 。"
+     ],
+     "q": "Why is the tea expensive?",
+     "o": [
+      "The leaves are picked out by hand",
+      "It comes from abroad",
+      "The box is beautiful"
+     ]
+    },
+    {
+     "a": "把 这些 书 搬 到 五 楼 ， 需要 多少 人力 ？",
+     "ae": "How much manpower do we need to move these books up to the fifth floor?",
+     "b": "三 个 年轻 的 小伙子 就 够 了 。",
+     "be": "Three young lads will be enough.",
+     "x": [
+      "这些 书 都 是 关于 历史 的 。",
+      "图书馆 晚上 九点 才 关门 。"
+     ],
+     "q": "How many people are needed?",
+     "o": [
+      "Three",
+      "Five",
+      "Ten"
+     ]
+    }
+   ],
+   "says": [
+    {
+     "t": "你 的 小 女儿 掉 了 一 颗 牙 ， 难过 得 哭 了 起来 ， 你 说 ：",
+     "e": "Your little daughter has lost a tooth and is so upset she starts crying. You say:",
+     "o": [
+      "别 怕 ， 过 几 天 就 会 长 出 新 的 。",
+      "你 的 头发 太 长 了 ， 明天 去 理发 吧 。"
+     ],
+     "oe": [
+      "Don't be scared, a new one will grow in a few days.",
+      "Your hair is too long, go and get it cut tomorrow."
+     ]
+    },
+    {
+     "t": "有 个 小朋友 在 公园 里 用力 拉 一 棵 小 树 ， 你 说 ：",
+     "e": "In the park a child is pulling hard on a small tree. You say:",
+     "o": [
+      "咱们 要 爱护 树木 ， 别 再 拉 了 。",
+      "你 拉 得 真 好 ， 再 快 一点儿 。"
+     ],
+     "oe": [
+      "We should take care of the trees. Stop pulling it.",
+      "You're pulling really well, go a bit faster."
+     ]
+    },
+    {
+     "t": "朋友 的 花 快要 死 了 ， 他 说 自己 每天 都 给 花 加 五 次 水 ， 你 说 ：",
+     "e": "Your friend's plant is about to die. He says he waters it five times a day. You say:",
+     "o": [
+      "水分 太 多 了 ， 它 吸收 不 了 。",
+      "五 次 太 少 了 ， 你 应该 再 多 加 几 次 。"
+     ],
+     "oe": [
+      "That's too much moisture, it can't absorb it.",
+      "Five times is too few, you should water it a few more times."
+     ]
+    },
+    {
+     "t": "你 想 在 农村 租 一 块 土地 种 西瓜 ， 妈妈 担心 你 不 会 种 ， 你 说 ：",
+     "e": "You want to rent a plot of land in the countryside to grow watermelons, and Mum worries you don't know how. You say:",
+     "o": [
+      "没事 ， 我 可以 跟 村 里 的 人 学 。",
+      "这个 西瓜 太 大 了 ， 我 吃 不 完 。"
+     ],
+     "oe": [
+      "It's fine, I can learn from the villagers.",
+      "This watermelon is too big, I can't finish it."
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "s": "儿子 最近 爱 上 了 昆虫 ， 昨天 带 了 五 只 回家 。 我 妻子 一 看见 ， 就 跑 到 邻居 家 去 了 。",
+     "e": "My son has recently fallen in love with insects, and yesterday he brought five home. The moment my wife saw them she ran off to the neighbour's.",
+     "q": "妻子 也 很 喜欢 儿子 带 回来 的 昆虫 。",
+     "qe": "My wife likes the insects our son brought home too.",
+     "a": false
+    },
+    {
+     "s": "办公室 窗 外 种 着 竹子 ， 大多数 同事 都 觉得 很 好看 。 只有 老 王 不 高兴 ， 他 说 屋 里 的 阳光 变 少 了 。",
+     "e": "There is bamboo growing outside the office window, and most colleagues think it looks lovely. Only Lao Wang is unhappy; he says there's less sunlight in the room now.",
+     "q": "喜欢 竹子 的 同事 比 不 喜欢 的 多 。",
+     "qe": "More colleagues like the bamboo than dislike it.",
+     "a": true
+    },
+    {
+     "s": "班级 通知 ： 这 周五 我们 去 农村 ， 了解 粮食 是 怎么 种植 的 。 请 大家 穿 旧 鞋 ， 午饭 由 学校 准备 。",
+     "e": "Class notice: This Friday we are going to the countryside to learn how grain is grown. Please wear old shoes. Lunch will be provided by the school.",
+     "q": "学生 需要 自己 带 午饭 。",
+     "qe": "Students need to bring their own lunch.",
+     "a": false
+    },
+    {
+     "s": "随着 天气 变 暖和 ， 我 种 的 西红柿 生长 得 特别 快 。 可惜 昨天 我 忘 了 关 门 ， 邻居 家 的 鸡 进来 全 吃 了 。",
+     "e": "As the weather warmed up, the tomatoes I planted grew especially fast. Sadly I forgot to shut the gate yesterday, and the neighbour's chickens came in and ate the lot.",
+     "q": "我 的 西红柿 一 个 也 没 剩下 。",
+     "qe": "I don't have a single tomato left.",
+     "a": true
+    }
+   ]
+  },
+  {
+   "id": "2a",
+   "chats": [
+    {
+     "a": "天气 预报 说 明天 天气 怎么样 ？",
+     "ae": "What does the forecast say about tomorrow's weather?",
+     "b": "预报 说 明天 下午 有 暴雨 。",
+     "be": "The forecast says there'll be a rainstorm tomorrow afternoon.",
+     "x": [
+      "我 的 雨衣 是 黄色 的 。",
+      "昨天 的 晚会 真 有意思 。"
+     ],
+     "q": "When will the storm come?",
+     "o": [
+      "Tomorrow afternoon",
+      "Tonight",
+      "Tomorrow morning"
+     ]
+    },
+    {
+     "a": "都 十点 了 ， 你 的 飞机 怎么 还 没 起飞 ？",
+     "ae": "It's ten o'clock already. Why hasn't your plane taken off?",
+     "b": "机场 的 雾 太 大 ， 飞机 飞 不 了 。",
+     "be": "The fog at the airport is too thick for planes to fly.",
+     "x": [
+      "机场 的 咖啡 实在 太 贵 了 。",
+      "我 是 上 周 坐 高铁 去 的 。"
+     ],
+     "q": "Why is the plane delayed?",
+     "o": [
+      "Thick fog",
+      "Heavy snow",
+      "A missing passenger"
+     ]
+    },
+    {
+     "a": "你们 那儿 的 冬天 冷 不 冷 ？",
+     "ae": "Is it cold where you live in winter?",
+     "b": "不 冷 ， 平均 气温 有 十五 度 。",
+     "be": "No, the average temperature is fifteen degrees.",
+     "x": [
+      "我们 那儿 的 人 都 爱 吃 辣 。",
+      "去年 冬天 我 换 了 一 份 工作 。"
+     ],
+     "q": "What is the average winter temperature?",
+     "o": [
+      "15 degrees",
+      "5 degrees",
+      "Below zero"
+     ]
+    },
+    {
+     "a": "外面 接近 四十 度 了 ， 你 还 要 去 跑步 ？",
+     "ae": "It's close to forty degrees outside and you're still going running?",
+     "b": "没事 ， 我 去 健身房 里面 跑 。",
+     "be": "It's fine, I'm going to run inside the gym.",
+     "x": [
+      "外面 雪 太 大 ， 我 不 想 出门 。",
+      "四十 块 钱 一 双 ， 不 算 贵 。"
+     ],
+     "q": "Where will the speaker run?",
+     "o": [
+      "In a gym",
+      "In the park",
+      "By the river"
+     ]
+    },
+    {
+     "a": "刚才 那么 大 的 响声 是 怎么 回事 ？",
+     "ae": "What was that loud noise just now?",
+     "b": "没事 ， 是 书 从 桌子 上 掉 下来 了 。",
+     "be": "It's nothing, some books fell off the table.",
+     "x": [
+      "这 首 歌 我 小时候 就 听 过 。",
+      "这 栋 楼 的 电梯 特别 慢 。"
+     ],
+     "q": "What fell down?",
+     "o": [
+      "Some books",
+      "A lamp",
+      "A box of plates"
+     ]
+    },
+    {
+     "a": "你 的 腿 恢复 得 怎么样 了 ？",
+     "ae": "How is your leg recovering?",
+     "b": "医生 说 下 周 就 能 跑步 了 。",
+     "be": "The doctor says I'll be able to run next week.",
+     "x": [
+      "这 条 裤子 对 我 来说 有点儿 长 。",
+      "医生 的 办公室 就 在 三 层 。"
+     ],
+     "q": "What can the speaker do next week?",
+     "o": [
+      "Run",
+      "Leave hospital",
+      "Go back to work"
+     ]
+    },
+    {
+     "a": "地铁 突然 停 了 ， 是 什么 原因 造成 的 ？",
+     "ae": "The underground has suddenly stopped. What caused it?",
+     "b": "刚才 地震 了 ， 工作 人员 正在 检查 。",
+     "be": "There was an earthquake just now and the staff are checking things.",
+     "x": [
+      "我 每天 都 坐 地铁 去 上班 。",
+      "从 这儿 去 机场 只要 半 个 小时 。"
+     ],
+     "q": "Why did the underground stop?",
+     "o": [
+      "There was an earthquake",
+      "The power went off",
+      "A passenger fell ill"
+     ]
+    },
+    {
+     "a": "地下 停车场 的 地面 怎么 全 是 水 ？",
+     "ae": "Why is the floor of the underground car park covered in water?",
+     "b": "昨晚 的 雨 太 大 ， 水 流 进来 了 。",
+     "be": "The rain was so heavy last night that water came in.",
+     "x": [
+      "这 辆 车 是 我 去年 买 的 。",
+      "停车 一 个 小时 要 五 块 钱 。"
+     ],
+     "q": "Where did the water come from?",
+     "o": [
+      "Last night's rain",
+      "A broken tap",
+      "Someone washing a car"
+     ]
+    }
+   ],
+   "says": [
+    {
+     "t": "今天 升温 了 ， 可是 朋友 还 穿 着 厚 大衣 来 找 你 ， 你 说 ：",
+     "e": "It's warmed up today, but your friend turns up still wearing a thick coat. You say:",
+     "o": [
+      "你 穿 这么 多 ， 不 热 吗 ？",
+      "外面 这么 冷 ， 你 怎么 不 穿 大衣 ？"
+     ],
+     "oe": [
+      "Aren't you hot, wearing so much?",
+      "It's so cold out, why aren't you wearing a coat?"
+     ]
+    },
+    {
+     "t": "天空 突然 变 黑 了 ， 妹妹 却 还 想 去 公园 玩 ， 你 说 ：",
+     "e": "The sky has suddenly gone dark, but your little sister still wants to go and play in the park. You say:",
+     "o": [
+      "快要 下雨 了 ， 咱们 还是 别 去 了 。",
+      "今天 太阳 这么 好 ， 赶快 出门 吧 。"
+     ],
+     "oe": [
+      "It's about to rain, we'd better not go.",
+      "The sun's so nice today, let's hurry out."
+     ]
+    },
+    {
+     "t": "同事 又 记 错 了 开会 的 时间 ， 问 你 以后 怎么办 ， 你 说 ：",
+     "e": "A colleague has got the meeting time wrong again and asks you what to do in future. You say:",
+     "o": [
+      "写 在 手机 里 ， 就 能 避免 这 种 错误 。",
+      "今天 的 会议 很 成功 ， 大家 都 很 满意 。"
+     ],
+     "oe": [
+      "Put it in your phone and you'll avoid this kind of mistake.",
+      "Today's meeting was a success, everyone was pleased."
+     ]
+    },
+    {
+     "t": "办公室 着火 了 ， 同事 还 在 找 自己 的 手机 ， 你 说 ：",
+     "e": "The office is on fire and a colleague is still looking for their phone. You say:",
+     "o": [
+      "别 找 了 ， 赶紧 离开 这儿 ！",
+      "别 着急 ， 先 坐 下 喝 杯 茶 。"
+     ],
+     "oe": [
+      "Stop looking, get out of here quickly!",
+      "No rush, sit down and have a cup of tea first."
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "s": "大家 好 ， 现在 播放 天气 预报 。 今后 三 天 北方 没有 降水 ， 气温 会 继续 上升 ， 周日 能 达到 二十五 度 。",
+     "e": "Hello everyone, here is the weather forecast. There will be no rain in the north over the next three days, and temperatures will keep rising, reaching 25 degrees on Sunday.",
+     "q": "北方 这 几 天 不 会 下雨 。",
+     "qe": "It won't rain in the north over the next few days.",
+     "a": true
+    },
+    {
+     "s": "来 南方 以前 ， 我 以为 这里 的 冬天 很 温暖 。 没 想到 屋子 里 比 外面 还 冷 ， 我 每天 都 穿 着 毛衣 睡觉 。",
+     "e": "Before I came south, I thought winters here were warm. I never expected it to be even colder indoors than out; I sleep in a jumper every night.",
+     "q": "我 的 房间 里 十分 暖和 。",
+     "qe": "My room is very warm.",
+     "a": false
+    },
+    {
+     "s": "昨晚 停电 ， 导致 冰箱 停 了 几 个 小时 。 为了 不 浪费 ， 我们 一家 人 迅速 吃 完 了 所有 的 冰激凌 。",
+     "e": "A power cut last night left the fridge off for several hours. So as not to waste anything, our family swiftly ate all the ice cream.",
+     "q": "冰激凌 坏 了 ， 我们 都 扔 了 。",
+     "qe": "The ice cream went bad, so we threw it all away.",
+     "a": false
+    },
+    {
+     "s": "学校 通知 ： 最近 感冒 的 人 很 多 ， 为了 防止 更 多 学生 生病 ， 每 节 课 下课 以后 ， 教室 都 要 开 窗 。",
+     "e": "School notice: Many people have had colds recently. To prevent more students falling ill, classroom windows must be opened after every lesson.",
+     "q": "开 窗 是 为了 学生 的 健康 。",
+     "qe": "The windows are opened for the sake of the students' health.",
+     "a": true
+    }
+   ]
+  },
+  {
+   "id": "2b",
+   "chats": [
+    {
+     "a": "你 的 箱子 里 有 什么 ， 怎么 这么 沉 ？",
+     "ae": "What's in your case? Why is it so heavy?",
+     "b": "里面 是 我 从 海边 带 的 石头 。",
+     "be": "It's the stones I brought from the seaside.",
+     "x": [
+      "我 的 箱子 是 黑色 的 那个 。",
+      "我们 明天 早上 七点 出发 。"
+     ],
+     "q": "What is in the case?",
+     "o": [
+      "Stones",
+      "Books",
+      "Shoes"
+     ]
+    },
+    {
+     "a": "你 怎么 在 这么 暗 的 地方 看 书 ？",
+     "ae": "Why are you reading somewhere so dark?",
+     "b": "弟弟 在 睡觉 ， 我 不 敢 开 灯 。",
+     "be": "My little brother is asleep, so I don't dare turn the light on.",
+     "x": [
+      "这 本 书 是 我 跟 同学 借 的 。",
+      "图书馆 里 有 很多 外国 小说 。"
+     ],
+     "q": "Why is the light off?",
+     "o": [
+      "Someone is asleep",
+      "The light is broken",
+      "To save electricity"
+     ]
+    },
+    {
+     "a": "周末 的 户外 活动 你 怎么 不 参加 了 ？",
+     "ae": "Why aren't you joining the outdoor activity this weekend after all?",
+     "b": "昨天 路 太 滑 ， 我 的 脚 受伤 了 。",
+     "be": "The road was too slippery yesterday and I hurt my foot.",
+     "x": [
+      "这 次 活动 有 三十 个 人 报名 。",
+      "昨天 我 买 了 两 双 新 袜子 。"
+     ],
+     "q": "What did the speaker hurt?",
+     "o": [
+      "A foot",
+      "An arm",
+      "Their back"
+     ]
+    },
+    {
+     "a": "眼看 就要 开会 了 ， 经理 怎么 还 没 来 ？",
+     "ae": "The meeting's about to start. Why isn't the manager here yet?",
+     "b": "他 还 在 外面 找 车位 呢 。",
+     "be": "He's still outside looking for a parking space.",
+     "x": [
+      "会议 昨天 开 了 两 个 小时 。",
+      "经理 的 办公室 又 大 又 亮 。"
+     ],
+     "q": "What is the manager doing?",
+     "o": [
+      "Looking for a parking space",
+      "Having breakfast",
+      "Making a phone call"
+     ]
+    },
+    {
+     "a": "咱们 的 船 怎么 越 划 越 慢 了 ？",
+     "ae": "Why is our boat getting slower the more we row?",
+     "b": "因为 只有 我 一 个 人 在 划 。",
+     "be": "Because I'm the only one rowing.",
+     "x": [
+      "这 条 船 是 红色 和 白色 的 。",
+      "上 船 的 时候 要 看 船 票 。"
+     ],
+     "q": "Why is the boat slow?",
+     "o": [
+      "Only one person is rowing",
+      "There are too many people",
+      "The wind is strong"
+     ]
+    },
+    {
+     "a": "让 孩子 在 这个 池 里 玩 ， 安全 吗 ？",
+     "ae": "Is it safe to let the children play in this pool?",
+     "b": "放心 吧 ， 这边 的 水 特别 浅 。",
+     "be": "Don't worry, the water on this side is very shallow.",
+     "x": [
+      "孩子 们 明天 还 要 参加 考试 。",
+      "我 小时候 就 住 在 这 附近 。"
+     ],
+     "q": "Why is it safe?",
+     "o": [
+      "The water is shallow",
+      "A teacher is watching",
+      "The children can swim"
+     ]
+    },
+    {
+     "a": "你 怎么 搬 不 动 这 张 小 桌子 ？",
+     "ae": "How come you can't move this little table?",
+     "b": "我 没 吃 早饭 ， 使 不 上 力 。",
+     "be": "I haven't had breakfast, I've got no strength.",
+     "x": [
+      "这 张 桌子 是 我 哥哥 做 的 。",
+      "我 是 上 个 月 搬 的 家 。"
+     ],
+     "q": "Why can't the speaker move the table?",
+     "o": [
+      "They skipped breakfast",
+      "They hurt their arm",
+      "The table is stuck"
+     ]
+    },
+    {
+     "a": "天上 那个 很 亮 的 东西 是 什么 ？",
+     "ae": "What's that bright thing in the sky?",
+     "b": "那 是 从 北京 飞 来 的 飞机 。",
+     "be": "That's a plane flying in from Beijing.",
+     "x": [
+      "我 房间 的 灯 昨天 坏 了 。",
+      "今天 晚上 我 想 早点儿 睡 。"
+     ],
+     "q": "What is the bright thing?",
+     "o": [
+      "A plane",
+      "A star",
+      "The moon"
+     ]
+    }
+   ],
+   "says": [
+    {
+     "t": "你们 在 山 下 拍照 ， 突然 几 块 石头 从 山 上 滚 了 下来 ， 你 说 ：",
+     "e": "You are taking photos at the foot of a mountain when some rocks suddenly come rolling down. You say:",
+     "o": [
+      "太 危险 了 ， 咱们 快 跑 ！",
+      "站 着 别 动 ， 我 再 拍 一 张 。"
+     ],
+     "oe": [
+      "It's too dangerous, let's run!",
+      "Stand still, I'll take one more."
+     ]
+    },
+    {
+     "t": "朋友 在 屋子 里 给 你 拍照 ， 可是 你 的 脸 看 不 清楚 ， 你 说 ：",
+     "e": "A friend is taking your photo indoors, but your face isn't clear. You say:",
+     "o": [
+      "这儿 光线 不 好 ， 去 窗户 旁边 拍 吧 。",
+      "这 张 拍 得 真 清楚 ， 快 发 给 我 。"
+     ],
+     "oe": [
+      "The light's bad here, let's take it by the window.",
+      "This one's really clear, send it to me quickly."
+     ]
+    },
+    {
+     "t": "儿子 从 海边 回来 ， 身上 都 是 沙子 ， 他 正 要 坐 到 沙发 上 ， 你 说 ：",
+     "e": "Your son is back from the beach covered in sand and is about to sit on the sofa. You say:",
+     "o": [
+      "等 一下 ， 你 先 去 洗澡 ！",
+      "海边 太 远 了 ， 咱们 别 去 了 。"
+     ],
+     "oe": [
+      "Hang on, go and have a wash first!",
+      "The beach is too far, let's not go."
+     ]
+    },
+    {
+     "t": "朋友 的 车 停 在 路 中间 不 动 了 ， 他 一 个 人 推 不 动 ， 你 说 ：",
+     "e": "Your friend's car has stopped in the middle of the road and he can't push it alone. You say:",
+     "o": [
+      "我 来 帮 你 ， 两 个 人 的 力量 更 大 。",
+      "你 开 得 太 快 了 ， 慢 一点儿 。"
+     ],
+     "oe": [
+      "Let me help, two people are stronger than one.",
+      "You're driving too fast, slow down a bit."
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "s": "我们 在 山 上 发现 了 一 个 洞 。 哥哥 说 里面 有 熊 ， 谁 也 不 敢 进去 。 没 想到 ， 最后 走 出来 的 是 一 只 小 猫 。",
+     "e": "We found a cave on the mountain. My brother said there was a bear inside, so nobody dared go in. To our surprise, what finally walked out was a little cat.",
+     "q": "哥哥 猜 对 了 洞 里 是 什么 动物 。",
+     "qe": "My brother guessed correctly what animal was in the cave.",
+     "a": false
+    },
+    {
+     "s": "儿子 第一 次 坐 飞机 。 飞机 在 地上 缓慢 地 往 前 走 ， 他 兴奋 得 一直 说话 。 到 了 空中 ， 他 却 睡着 了 。",
+     "e": "It was my son's first time on a plane. As it moved slowly along the ground he was so excited he couldn't stop talking. Once we were in the air, though, he fell asleep.",
+     "q": "飞机 起飞 以前 ， 儿子 没有 睡觉 。",
+     "qe": "My son was not asleep before the plane took off.",
+     "a": true
+    },
+    {
+     "s": "我 找到 了 一 块 很 平 的 草地 ， 准备 好好 睡 一会儿 。 可是 我 刚 躺 下 ， 一 只 大 狗 就 坐 到 了 我 身上 。",
+     "e": "I found a nice flat patch of grass and got ready for a good nap. But I'd only just lain down when a big dog came and sat on me.",
+     "q": "一 只 狗 打扰 了 我 休息 。",
+     "qe": "A dog disturbed my rest.",
+     "a": true
+    },
+    {
+     "s": "太阳 渐渐 消失 在 大山 后面 ， 来 玩 的 人 都 回家 了 。 只有 爷爷 还 坐 在 湖 边 ， 走 近 一 看 ， 他 睡着 了 。",
+     "e": "The sun gradually disappeared behind the mountains and all the visitors went home. Only Grandpa was still sitting by the lake. When we came closer, we saw he was asleep.",
+     "q": "爷爷 跟 大家 一起 回家 了 。",
+     "qe": "Grandpa went home with everybody else.",
+     "a": false
+    }
+   ]
+  },
+  {
+   "id": "3a",
+   "chats": [
+    {
+     "a": "你 这 次 物理 考试 考 得 怎么样 ？",
+     "ae": "How did you do in this physics exam?",
+     "b": "考 了 五十九 分 ， 就 差 一 分 。",
+     "be": "I got fifty-nine, just one mark short.",
+     "x": [
+      "物理 老师 今天 穿 了 新 衬衫 。",
+      "考试 的 时候 不 能 看 手机 。"
+     ],
+     "q": "What mark did the speaker get?",
+     "o": [
+      "59",
+      "61",
+      "95"
+     ]
+    },
+    {
+     "a": "化学 教室 里 怎么 有 这么 多 烟 ？",
+     "ae": "Why is there so much smoke in the chemistry classroom?",
+     "b": "有 个 学生 放 错 了 材料 。",
+     "be": "A student put in the wrong material.",
+     "x": [
+      "化学 课 每 周 只有 两 节 。",
+      "我 的 化学 笔记本 找 不 到 了 。"
+     ],
+     "q": "What went wrong?",
+     "o": [
+      "A student used the wrong material",
+      "Someone was cooking",
+      "A computer caught fire"
+     ]
+    },
+    {
+     "a": "这 种 饮料 含 牛奶 吗 ？ 我 不 能 喝 牛奶 。",
+     "ae": "Does this drink contain milk? I can't have milk.",
+     "b": "不 含 ， 里面 只有 茶 和 水果 。",
+     "be": "No, there's only tea and fruit in it.",
+     "x": [
+      "这 种 饮料 最近 特别 流行 。",
+      "您 可以 用 手机 扫码 付 钱 。"
+     ],
+     "q": "What is in the drink?",
+     "o": [
+      "Tea and fruit",
+      "Milk and coffee",
+      "Fruit and yoghurt"
+     ]
+    },
+    {
+     "a": "你 知道 网上 这个 消息 的 来源 吗 ？",
+     "ae": "Do you know the source of this news online?",
+     "b": "听说 是 一 个 出租车 司机 写 的 。",
+     "be": "I hear a taxi driver wrote it.",
+     "x": [
+      "网上 买 衣服 比 商场 便宜 。",
+      "我 家 上网 的 速度 特别 慢 。"
+     ],
+     "q": "Who wrote the news, supposedly?",
+     "o": [
+      "A taxi driver",
+      "A journalist",
+      "A student"
+     ]
+    },
+    {
+     "a": "你们 公司 的 经理 怎么 都 这么 年轻 ？",
+     "ae": "Why are the managers at your company all so young?",
+     "b": "因为 公司 希望 管理 人员 年轻 化 。",
+     "be": "Because the company wants its management to be younger.",
+     "x": [
+      "我们 公司 附近 有 两 家 餐厅 。",
+      "经理 每天 都 坐 地铁 来 上班 。"
+     ],
+     "q": "What does the company want?",
+     "o": [
+      "Younger management",
+      "Lower costs",
+      "Fewer meetings"
+     ]
+    },
+    {
+     "a": "这个 小 城市 的 人口 怎么 一直 在 减少 ？",
+     "ae": "Why does this small city's population keep falling?",
+     "b": "年轻 人 都 去 大 城市 工作 了 。",
+     "be": "The young people have all gone to work in big cities.",
+     "x": [
+      "我 有 两 个 朋友 住 在 这里 。",
+      "这里 的 人 说话 都 特别 快 。"
+     ],
+     "q": "Where have the young people gone?",
+     "o": [
+      "To big cities",
+      "Abroad",
+      "To the countryside"
+     ]
+    },
+    {
+     "a": "明天 的 旅行 计划 有 变动 吗 ？",
+     "ae": "Has tomorrow's travel plan changed?",
+     "b": "有 ， 出发 时间 改 到 下午 了 。",
+     "be": "Yes, the departure time has been moved to the afternoon.",
+     "x": [
+      "我 的 相机 是 上 个 月 买 的 。",
+      "去年 我们 一共 去 了 三 个 国家 。"
+     ],
+     "q": "When will they set off now?",
+     "o": [
+      "In the afternoon",
+      "At dawn",
+      "The day after tomorrow"
+     ]
+    },
+    {
+     "a": "选 工作 的 时候 ， 你 觉得 什么 因素 最 重要 ？",
+     "ae": "When choosing a job, what factor do you think matters most?",
+     "b": "离 家 近 ， 早上 能 多 睡 一会儿 。",
+     "be": "Being close to home, so I can sleep a bit longer in the morning.",
+     "x": [
+      "我 在 银行 已经 工作 了 三 年 。",
+      "我 昨天 忙 到 很 晚 才 下班 。"
+     ],
+     "q": "What matters most to the speaker?",
+     "o": [
+      "A short distance from home",
+      "A high salary",
+      "Friendly colleagues"
+     ]
+    }
+   ],
+   "says": [
+    {
+     "t": "你们 在 院子 里 烤 肉 ， 火 燃烧 得 很 厉害 ， 朋友 还 想 往 里面 加 纸 ， 你 说 ：",
+     "e": "You're having a barbecue in the yard. The fire is burning fiercely and your friend still wants to add paper. You say:",
+     "o": [
+      "别 加 了 ， 火 已经 够 大 了 ！",
+      "火 太 小 了 ， 你 再 多 加 点儿 纸 。"
+     ],
+     "oe": [
+      "No more, the fire's big enough already!",
+      "The fire's too small, add some more paper."
+     ]
+    },
+    {
+     "t": "同事 感冒 了 ， 刚 吃 完 药 就 准备 自己 开车 回家 ， 你 说 ：",
+     "e": "A colleague has a cold, has just taken some medicine and is about to drive home. You say:",
+     "o": [
+      "药 里 含有 让 人 想 睡觉 的 物质 ， 你 打车 吧 。",
+      "吃 了 这 种 药 ， 开车 会 更 安全 。"
+     ],
+     "oe": [
+      "The medicine contains a substance that makes you sleepy. Take a taxi.",
+      "Driving is safer once you've taken this medicine."
+     ]
+    },
+    {
+     "t": "爸爸 又 在 客厅 里 吸 烟 ， 孩子 就 在 旁边 玩 ， 你 说 ：",
+     "e": "Dad is smoking in the living room again and the child is playing right beside him. You say:",
+     "o": [
+      "爸 ， 烟 对 孩子 有害 ， 您 去 外面 吧 。",
+      "爸 ， 客厅 里 的 空气 真 新鲜 啊 。"
+     ],
+     "oe": [
+      "Dad, smoke is harmful to children. Please go outside.",
+      "Dad, the air in the living room is so fresh."
+     ]
+    },
+    {
+     "t": "电影 里 的 人 都 要 离开 地球 ， 朋友 没 看 懂 为什么 ， 你 说 ：",
+     "e": "In the film everyone is leaving the Earth, and your friend doesn't get why. You say:",
+     "o": [
+      "地球 上 的 资源 用 完 了 ， 人类 无法 生存 。",
+      "地球 的 环境 越来越 好 ， 大家 都 不 想 走 。"
+     ],
+     "oe": [
+      "The Earth's resources have run out and humans can't survive.",
+      "The Earth's environment keeps getting better and nobody wants to leave."
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "s": "妈妈 说 巧克力 的 糖 含量 太 高 ， 不 让 我 吃 。 晚上 我 去 厨房 喝 水 ， 却 看见 她 一 个 人 在 那儿 吃 巧克力 。",
+     "e": "Mum says chocolate has too much sugar and won't let me eat it. In the evening I went to the kitchen for some water and found her there alone, eating chocolate.",
+     "q": "妈妈 自己 也 喜欢 吃 甜 的 。",
+     "qe": "Mum likes sweet things herself.",
+     "a": true
+    },
+    {
+     "s": "我 本来 想 学 化学 ， 可是 报名 的 时候 填 错 了 ， 进 了 物理 专业 。 没 想到 ， 我 后来 越 学 越 喜欢 。",
+     "e": "I'd meant to study chemistry, but I filled in the form wrongly and ended up on the physics course. To my surprise, the more I studied it the more I liked it.",
+     "q": "我 一直 不 喜欢 自己 的 专业 。",
+     "qe": "I have never liked my course.",
+     "a": false
+    },
+    {
+     "s": "刚 来 的 时候 ， 我 觉得 这里 的 菜 太 辣 ， 每 顿 都 吃 不 饱 。 后来 我 逐渐 习惯 了 ， 现在 没有 辣 的 就 吃 不 下 饭 。",
+     "e": "When I first came I found the food here too spicy and never ate my fill. Then I gradually got used to it, and now I can't enjoy a meal without something spicy.",
+     "q": "我 现在 还是 怕 吃 辣 的 。",
+     "qe": "I still can't cope with spicy food.",
+     "a": false
+    },
+    {
+     "s": "健康 小 知识 ： 一直 坐 着 不 动 会 危害 健康 。 每 坐 一 个 小时 ， 最好 站 起来 走 几 分钟 ， 喝 点儿 水 。",
+     "e": "Health tip: Sitting still all the time endangers your health. For every hour you sit, it is best to get up, walk for a few minutes and drink some water.",
+     "q": "坐 得 太 久 对 身体 不 好 。",
+     "qe": "Sitting for too long is bad for you.",
+     "a": true
+    }
+   ]
+  },
+  {
+   "id": "3b",
+   "chats": [
+    {
+     "a": "你 预测 今天 晚上 哪个 队 会 赢 ？",
+     "ae": "Which team do you predict will win tonight?",
+     "b": "我 觉得 穿 红 衣服 的 队 能 赢 。",
+     "be": "I think the team in red can win.",
+     "x": [
+      "我 中学 的 时候 也 踢 过 足球 。",
+      "今天 晚上 的 票 已经 卖 完 了 。"
+     ],
+     "q": "Which team does the speaker pick?",
+     "o": [
+      "The team in red",
+      "The team in white",
+      "Neither team"
+     ]
+    },
+    {
+     "a": "大夫 ， 怎么 才 能 预防 牙 疼 ？",
+     "ae": "Doctor, how can I prevent toothache?",
+     "b": "少 吃 糖 ， 每天 刷 两 次 牙 。",
+     "be": "Eat less sugar and brush your teeth twice a day.",
+     "x": [
+      "你 的 体温 很 正常 ， 没有 发烧 。",
+      "请 您 先 在 外面 坐 一会儿 。"
+     ],
+     "q": "How often should the patient brush?",
+     "o": [
+      "Twice a day",
+      "Once a day",
+      "After every meal"
+     ]
+    },
+    {
+     "a": "听说 你 当 了 研究生 ， 你 研究 什么 ？",
+     "ae": "I hear you're a postgraduate now. What do you research?",
+     "b": "我 研究 海洋 里 的 小 生物 。",
+     "be": "I study small creatures in the ocean.",
+     "x": [
+      "我们 学校 有 三 个 大 食堂 。",
+      "我 是 坐 火车 来 学校 的 。"
+     ],
+     "q": "What does the speaker study?",
+     "o": [
+      "Small sea creatures",
+      "Ocean weather",
+      "Old ships"
+     ]
+    },
+    {
+     "a": "他 以前 讨厌 做饭 ， 现在 怎么 转变 了 ？",
+     "ae": "He used to hate cooking. What made him change?",
+     "b": "因为 他 交 了 一 个 女朋友 。",
+     "be": "Because he's got a girlfriend.",
+     "x": [
+      "他 家 的 厨房 在 客厅 右边 。",
+      "他 昨天 坐 飞机 去 了 上海 。"
+     ],
+     "q": "Why did he change?",
+     "o": [
+      "He has a girlfriend",
+      "He lost his job",
+      "He moved abroad"
+     ]
+    },
+    {
+     "a": "奇怪 ， 我 的 鼠标 怎么 不 动 了 ？",
+     "ae": "Strange, why has my mouse stopped working?",
+     "b": "你 手 里 拿 的 是 我 的 手机 ！",
+     "be": "That's my phone you've got in your hand!",
+     "x": [
+      "我 的 电脑 比 你 的 重 一点儿 。",
+      "我 中午 想 去 楼下 吃 面条儿 。"
+     ],
+     "q": "What is the first speaker holding?",
+     "o": [
+      "A phone",
+      "A mouse",
+      "A bar of chocolate"
+     ]
+    },
+    {
+     "a": "这 块 木头 的 厚度 是 多少 ？",
+     "ae": "How thick is this piece of wood?",
+     "b": "差不多 有 五 厘米 ， 能 做 椅子 。",
+     "be": "It's about five centimetres; it can be made into a chair.",
+     "x": [
+      "这 种 椅子 三百 块 钱 一 把 。",
+      "木头 做 的 房子 住 着 很 舒服 。"
+     ],
+     "q": "How thick is the wood?",
+     "o": [
+      "About 5 cm",
+      "About 15 cm",
+      "About 50 cm"
+     ]
+    },
+    {
+     "a": "这个 周末 咱们 去 商场 逛 逛 吧 ？",
+     "ae": "Shall we go round the shops this weekend?",
+     "b": "与其 去 逛 商场 ， 不如 在 家 睡觉 。",
+     "be": "I'd rather sleep at home than go round the shops.",
+     "x": [
+      "那 家 商场 一共 有 六 层 。",
+      "我 的 毛衣 是 妈妈 给 我 买 的 。"
+     ],
+     "q": "What would the speaker rather do?",
+     "o": [
+      "Sleep at home",
+      "See a film",
+      "Go to the park"
+     ]
+    },
+    {
+     "a": "你 是 怎么 平衡 工作 和 生活 的 ？",
+     "ae": "How do you balance work and life?",
+     "b": "我 从来 不 把 工作 带 回家 。",
+     "be": "I never take work home.",
+     "x": [
+      "我 的 工作 是 朋友 给 介绍 的 。",
+      "我 的 同事 都 比 我 年轻 。"
+     ],
+     "q": "What does the speaker never do?",
+     "o": [
+      "Take work home",
+      "Work at weekends",
+      "Answer the phone at night"
+     ]
+    }
+   ],
+   "says": [
+    {
+     "t": "朋友 每天 晚上 两点 才 睡 ， 白天 总是 很 困 ， 他 问 你 怎么办 ， 你 说 ：",
+     "e": "Your friend never goes to bed before 2 a.m. and is always sleepy in the day. He asks you what to do. You say:",
+     "o": [
+      "生活 要 有 规律 ， 今天 十一点 就 睡 吧 。",
+      "今晚 咱们 看 电影 看 到 三点 吧 。"
+     ],
+     "oe": [
+      "You need a regular routine. Go to bed at eleven tonight.",
+      "Let's watch films until three tonight."
+     ]
+    },
+    {
+     "t": "你 是 老师 ， 有 个 学生 没 考 好 ， 觉得 将来 没有 希望 了 ， 你 说 ：",
+     "e": "You are a teacher. A student has done badly in an exam and feels there is no hope for the future. You say:",
+     "o": [
+      "别 难过 ， 你 的 将来 还是 很 光明 的 。",
+      "祝贺 你 ， 这 次 又 考 了 第一 名 。"
+     ],
+     "oe": [
+      "Don't be sad, your future is still bright.",
+      "Congratulations, you came first again this time."
+     ]
+    },
+    {
+     "t": "你 陪 朋友 买 车 ， 他 看 上 了 一 辆 漂亮 但是 总 坏 的 旧 车 ， 你 说 ：",
+     "e": "You're helping a friend buy a car, and he's taken a fancy to an old one that is pretty but always breaking down. You say:",
+     "o": [
+      "别 只 看 外观 ， 质量 更 重要 。",
+      "这 辆 车 从来 不 坏 ， 赶紧 买 吧 。"
+     ],
+     "oe": [
+      "Don't just look at the outside. Quality matters more.",
+      "This car never breaks down, buy it quickly."
+     ]
+    },
+    {
+     "t": "同事 讲 了 自己 去 沙漠 旅行 的 故事 ， 大家 都 听 得 很 高兴 ， 你 说 ：",
+     "e": "A colleague has told the story of their trip to the desert and everyone enjoyed it. You say:",
+     "o": [
+      "你 讲 得 太 生动 了 ， 我 也 想 去 ！",
+      "你 讲 得 太 无聊 了 ， 大家 都 睡着 了 。"
+     ],
+     "oe": [
+      "You told it so vividly, I want to go too!",
+      "You told it so boringly, everyone fell asleep."
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "s": "今天 的 课 是 关于 人体 的 。 老师 说 我们 身体 里 大部分 都 是 水 。 小 张 听 了 很 高兴 ， 说 自己 不 胖 ， 只是 水 多 。",
+     "e": "Today's class was about the human body. The teacher said most of our body is water. Xiao Zhang was delighted and said he wasn't fat, he just had a lot of water in him.",
+     "q": "听 了 老师 的 话 ， 小 张 很 难过 。",
+     "qe": "Xiao Zhang was sad after hearing what the teacher said.",
+     "a": false
+    },
+    {
+     "s": "开始 的 时候 ， 我 每天 只 走 十 分钟 ， 后来 逐步 加 到 了 一 个 小时 。 现在 ， 晚饭 后 散步 已经 形成 了 习惯 。",
+     "e": "At first I only walked ten minutes a day, then I built up step by step to an hour. Now a walk after dinner has become a habit.",
+     "q": "我 现在 比 刚 开始 的 时候 走 得 多 。",
+     "qe": "I walk more now than when I first started.",
+     "a": true
+    },
+    {
+     "s": "爸爸 用 木头 给 我 做 了 一 只 小 狗 ， 可是 看 外形 ， 它 更 像 一 只 熊 。 我 没有 告诉 他 ， 只 说 自己 很 喜欢 。",
+     "e": "Dad made me a little dog out of wood, but from its shape it looks more like a bear. I didn't tell him; I just said I loved it.",
+     "q": "爸爸 做 的 小 狗 不 太 像 狗 。",
+     "qe": "The dog Dad made doesn't look much like a dog.",
+     "a": true
+    },
+    {
+     "s": "活动 通知 ： 本 周六 上午 有 骑车 课 ， 专门 教 大人 怎么 在 自行车 上 找到 平衡 。 课程 免费 ， 请 自己 带 车 。",
+     "e": "Activity notice: There is a cycling class this Saturday morning, specially for teaching adults how to find their balance on a bicycle. The class is free; please bring your own bike.",
+     "q": "参加 这个 课 的 人 要 付 学费 。",
+     "qe": "People who take part in this class have to pay a fee.",
+     "a": false
+    }
+   ]
+  }
+ ]
+}

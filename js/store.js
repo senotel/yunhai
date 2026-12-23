@@ -1,7 +1,7 @@
 // Progress lives in this browser, and also in the artifact's private per-person store when hosted there.
 // Everything merges by "latest wins" per card and per lesson, so two devices never erase each other.
 const KEY = 'pomron.v1';
-const blank = () => ({ cards: {}, done: {}, stars: {}, days: {}, opt: { pinyin: 'on', sound: 'on', rate: 0.9, fresh: 15, dir: 'read', t: 0 } });
+const blank = () => ({ cards: {}, done: {}, stars: {}, days: {}, opt: { show: 'both', sound: 'on', speed: 1, size: 'm', count: 20, mode: 'read', t: 0 } });
 export const state = blank();
 let remote = null, timer = 0;
 const sent = {};
@@ -27,6 +27,9 @@ export function save() {
   clearTimeout(timer);
   if (remote) timer = setTimeout(push, 1500);
 }
+
+// settings saved by the first version
+if (state.opt.pinyin) { if (state.opt.pinyin === 'off') state.opt.show = 'zh'; ['pinyin', 'rate', 'dir', 'fresh'].forEach(k => delete state.opt[k]); }
 
 // One document per theme keeps each well under the size cap.
 function docs() {

@@ -4,6 +4,7 @@ import csv, json, os, re, collections, unicodedata, io, base64, functools
 import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from readings import rule, tidy
+from cast import pair, woman
 from PIL import Image
 from pypinyin import pinyin, Style
 
@@ -46,6 +47,7 @@ def sentence(raw, en, key=None, reading=None):
     return s
 
 seg = lambda x: sentence(x['s'], x['e'])
+scenery = json.load(open('content/scenery.json', encoding='utf-8')) if os.path.exists('content/scenery.json') else {}   # what stands beside each unit's road
 here = set()
 words, outline, art, strokes, seen = [], [], set(), {}, set()
 PACKS = os.environ.get('POMRON_PACKS', 'packs')   # unpacked npm packages, see README
@@ -98,6 +100,40 @@ def characters(ks, ink):
         taken.add(x['c'])
         if x['c'] not in ink: d = json.load(open(f"{PACKS}/hz/package/{x['c']}.json", encoding='utf-8')); ink[x['c']] = {'strokes': d['strokes'], 'medians': d['medians']}
     return best
+# short conversations, situations and notes: the practice steps are built from these
+def practice(n, i, halves):
+    f = f'content/chats/theme{n}.json'
+    if not os.path.exists(f): return {'chats': [], 'says': [], 'notes': []}
+    u = json.load(open(f, encoding='utf-8'))['units'][i]
+    uses = lambda *ss: [k for h in halves for k in h if any(byk[k] in s.split() for s in ss)]
+    faces = {True: ['👩‍🦰', '👩‍🦱', '👱‍♀️', '👩'], False: ['👨‍🦱', '🧔', '👱‍♂️', '👨‍🦰']}
+    chats = []
+    for j, c in enumerate(u['chats']):
+        a, b = pair(c['a'], c['b'])
+        chats.append({'a': seg({'s': c['a'], 'e': c['ae']}), 'b': seg({'s': c['b'], 'e': c['be']}), 'f': [emoji(faces[woman(v)][(j + z) % 4]) for z, v in enumerate((a, b))],
+                      'x': [seg({'s': x, 'e': ''}) for x in c['x']], 'q': c['q'], 'o': c['o'], 'h': j // 4, 'w': uses(c['a'], c['b'])})
+    return {'chats': chats,
+            'says': [{'t': seg({'s': c['t'], 'e': c['e']}), 'o': [seg({'s': x, 'e': e}) for x, e in zip(c['o'], c['oe'])], 'h': j // 2, 'w': uses(c['t'], c['o'][0])} for j, c in enumerate(u['says'])],
+            'notes': [{'s': seg(c), 'q': seg({'s': c['q'], 'e': c['qe']}), 'a': c['a'], 'h': j // 2, 'w': uses(c['s'], c['q'])} for j, c in enumerate(u['notes'])]}
+# a character and the pieces it is built from, two at most
+tidym = lambda d: '; '.join(x.strip() for x in re.split('[;,]', re.sub(r'\(.*?\)', '', d or '')) if x.strip())[:44].rsplit(';', 1)[0] if len(d or '') > 44 else (d or '')
+def tree(ch):
+    x = parts.get(ch)
+    if not x: return None
+    d, top = x.get('decomposition', ''), []
+    def read(i):
+        if i >= len(d): return i, None
+        if d[i] in '⿲⿳': n = 3
+        elif '⿰' <= d[i] <= '⿻': n = 2
+        else: return i + 1, d[i]
+        i += 1
+        for _ in range(n): i, _x = read(i)
+        return i, ''
+    if d and '⿰' <= d[0] <= '⿻':
+        i, n = 1, 3 if d[0] in '⿲⿳' else 2
+        for _ in range(n): i, c = read(i); top.append(c)
+    ok = top and all(c and c != '？' and parts.get(c, {}).get('definition') for c in top)
+    return {'p': (x['pinyin'] or [''])[0], 'm': tidym(x.get('definition')), **({'b': [[c, (parts[c]['pinyin'] or [''])[0], tidym(parts[c]['definition'])] for c in top]} if ok else {})}
 dump = lambda o, f: json.dump(o, open(f, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 os.makedirs('data', exist_ok=True); os.makedirs('art', exist_ok=True)
 need = {}
@@ -138,22 +174,34 @@ for n in range(1, 17):
                 face[w] = emoji(e)
             dl.append({'en': l['en'], 'zh': l['zh'], 'face': face, 'l': [{'w': x['w'], 's': seg(x)} for x in l['dialogue']], 'qs': l['qs']})
         st = u['story']
+        halves = [[w['k'] for w in l['words']] for l in old]
+        pr = practice(n, i, halves)
         # these lessons branch off the path once the second pit stop is behind you
         chars = characters([w['k'] for l in old for w in l['words']], ink) if n > 1 or i > 1 else []
-        units.append({'id': uid, 'lead': {'en': u['lead']['en'], 'pic': scene(u['lead'])}, 'lessons': ls,
+        sc = [[emoji(e) for e in g.split()] for g in scenery.get(uid, [])]
+        units.append({'id': uid, 'scenery': sc, 'lead': {'en': u['lead']['en'], 'pic': scene(u['lead'])}, 'lessons': ls,
                       'pics': [[{'pic': scene(p), 's': seg(p), 'hint': p['hint']} for p in row] for row in u['pics']],
                       'talks': [{'t': t['t'], 'b': t['b'], 'ex': [{'s': seg(x), 'ok': x['ok']} for x in t['ex']], 'q': t['q']} for t in u['talks']],
-                      'dialogues': dl, 'chars': chars, 'story': {'en': st['en'], 'zh': st['zh'], 'pic': scene(st), 'p': [seg(x) for x in st['p']], 'qs': st['qs']}})
+                      'dialogues': dl, **pr, 'chars': chars, 'story': {'en': st['en'], 'zh': st['zh'], 'pic': scene(st), 'p': [seg(x) for x in st['p']], 'qs': st['qs']}})
         out.append({'id': uid, 'en': u['en'], 'zh': u['zh'], 'icon': emoji(u['icon']), 'n': sum(len(l['words']) for l in ls),
                     'story': st['en'], 'c': ''.join(x['c'] for x in chars), 'talks': [t['t'] for t in u['talks']]})
     dump({'units': units}, f'data/theme{n}.json')
+    # the back of each flash card: a second sentence and how its characters are built
+    lines = [s for u in units for s in [x[y] for x in u['chats'] for y in 'ba'] + [x['s'] for x in u['notes']] + [x['s'] for d in u['dialogues'] for x in d['l']] + [s for l in u['lessons'] if l['grammar'] for s in l['grammar']['ex']] + u['story']['p']]
+    second = {}
+    for w in words:
+        if w['th'] != n: continue
+        s = next((s for s in lines if w['w'] in s['t'] and s['t'] != w['s']['t']), None)
+        if s: j = s['t'].index(w['w']); second[w['k']] = {**s, 'i': j, 'p': s['p'][:j] + [w['s']['p'][w['s']['i']]] + s['p'][j + 1:]}
+    dump({'s': second, 'c': {c: t for c in dict.fromkeys(''.join(w['w'] for w in words if w['th'] == n)) if (t := tree(c))}}, f'data/more{n}.json')
     need[n] = set(here)
     dump(ink, f'data/strokes{n}.json')
-    outline.append({'n': n, **names[n - 1], 'units': out})
+    outline.append({'n': n, 'icon': emoji('💒🛋🥟🎢🩺✈🛍💼🏭🎓💻🎬🌿⚖🏮📣'[n - 1]), **names[n - 1], 'units': out})
 # pictures travel in packs: one for the home screen, one per theme
 here.clear()
-for e in '🎉🏆🥇📖⭐💪': emoji(e)
+for e in '🎉🏆🥇📖⭐💪🥺🔥🎯👋🎧✨🌱🧠🗂🌙☕🎁': emoji(e)
 for t in outline:
+    emoji(t['icon'])
     for u in t['units']: emoji(u['icon'])
 need['core'] = set(here)
 @functools.lru_cache(None)

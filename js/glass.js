@@ -19,7 +19,7 @@ function map(w, h, r, rim) {
   g.putImageData(d, 0, 0);
   return c.toDataURL();
 }
-const made = {}, on = new WeakMap(), WHICH = '.lens,.btn:not(.soft),.orbplay,.now,.duecard,.deckbar .round';
+const made = {}, on = new WeakMap(), WHICH = '.lens,.orbplay,.now,.duecard,.deckbar .round';
 const ro = lens && new ResizeObserver(es => es.forEach(({ target: el }) => {
   const w = Math.round(el.offsetWidth), h = Math.round(el.offsetHeight);
   if (!w || !h) return;
@@ -29,7 +29,7 @@ const ro = lens && new ResizeObserver(es => es.forEach(({ target: el }) => {
     if (!host) { host = document.createElementNS(NS, 'svg'); host.setAttribute('aria-hidden', 'true'); host.style.cssText = 'position:absolute;width:0;height:0'; document.body.append(host); }
     const f = document.createElementNS(NS, 'filter');
     for (const [k, v] of Object.entries({ id: 'lens' + n, x: 0, y: 0, width: w, height: h, filterUnits: 'userSpaceOnUse', primitiveUnits: 'userSpaceOnUse', 'color-interpolation-filters': 'sRGB' })) f.setAttribute(k, v);
-    f.innerHTML = `<feImage href="${map(w, h, r, Math.min(24, h / 2))}" x="0" y="0" width="${w}" height="${h}" result="m"/><feGaussianBlur in="SourceGraphic" stdDeviation="${el.id === 'tabs' ? 3 : 1.4}" result="b"/><feDisplacementMap in="b" in2="m" scale="60" xChannelSelector="R" yChannelSelector="G"/><feColorMatrix type="saturate" values="1.2"/>`;
+    f.innerHTML = `<feImage href="${map(w, h, r, Math.min(24, h / 2))}" x="0" y="0" width="${w}" height="${h}" result="m"/><feGaussianBlur in="SourceGraphic" stdDeviation="${el.id === 'tabs' ? 5 : 2}" result="b"/><feDisplacementMap in="b" in2="m" scale="54" xChannelSelector="R" yChannelSelector="G"/><feColorMatrix type="saturate" values="1.35"/>`;
     host.append(f); made[key] = 'lens' + n++;
   }
   el.style.backdropFilter = `url(#${made[key]})`; on.set(el, key);

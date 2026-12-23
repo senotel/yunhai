@@ -1,0 +1,1283 @@
+{
+ "theme": 3,
+ "units": [
+  {
+   "id": "1a",
+   "chats": [
+    {
+     "a": "你 每天 早饭 都 吃 些 什么 ？",
+     "ae": "What do you have for breakfast every day?",
+     "b": "一 杯 豆浆 就 够 了 。",
+     "be": "A cup of soy milk is enough for me.",
+     "x": [
+      "我 每天 六点 半 起床 。",
+      "楼下 的 超市 还 没 开门 。"
+     ],
+     "q": "What does the speaker have for breakfast?",
+     "o": [
+      "Soy milk",
+      "Coffee",
+      "Eggs"
+     ]
+    },
+    {
+     "a": "你 最近 怎么 天天 吃 玉米 ？",
+     "ae": "Why have you been eating corn every day lately?",
+     "b": "医生 让 我 拿 玉米 当 主食 。",
+     "be": "The doctor told me to have corn as my staple food.",
+     "x": [
+      "羊肉 比 牛肉 贵 一点儿 。",
+      "我 每天 走路 去 上班 。"
+     ],
+     "q": "Whose idea was it to eat corn?",
+     "o": [
+      "The doctor's",
+      "The speaker's mother's",
+      "A friend's"
+     ]
+    },
+    {
+     "a": "鸡蛋 要 煮 多 久 才 能 熟 ？",
+     "ae": "How long do you have to boil an egg until it's done?",
+     "b": "水 开 了 再 煮 八 分钟 。",
+     "be": "Once the water boils, cook it for another eight minutes.",
+     "x": [
+      "鸡蛋 六 块 钱 一 斤 。",
+      "我 早上 不 喝 牛奶 。"
+     ],
+     "q": "How long should the egg boil?",
+     "o": [
+      "Eight minutes",
+      "Three minutes",
+      "Twenty minutes"
+     ]
+    },
+    {
+     "a": "这些 饼 真 香 ， 是 你 做 的 吗 ？",
+     "ae": "These flatbreads smell great. Did you make them?",
+     "b": "是 跟 邻居 阿姨 学 着 做 的 。",
+     "be": "Yes, I learnt how from the lady next door.",
+     "x": [
+      "一 张 饼 要 三 块 钱 。",
+      "邻居 阿姨 今天 不 在 家 。"
+     ],
+     "q": "Who taught the speaker to make them?",
+     "o": [
+      "A neighbour",
+      "A chef",
+      "Their grandmother"
+     ]
+    },
+    {
+     "a": "孩子 不 爱 吃 蔬菜 ， 怎么办 ？",
+     "ae": "My child doesn't like vegetables. What should I do?",
+     "b": "把 蔬菜 包 在 饺子 里 。",
+     "be": "Wrap the vegetables up in dumplings.",
+     "x": [
+      "孩子 今年 九 岁 了 。",
+      "超市 的 鸡蛋 又 降价 了 。"
+     ],
+     "q": "What does the speaker suggest?",
+     "o": [
+      "Hiding vegetables in dumplings",
+      "Buying more fruit",
+      "Making a soup"
+     ]
+    },
+    {
+     "a": "老板 ， 这些 土豆 怎么 卖 ？",
+     "ae": "How much are these potatoes?",
+     "b": "三 块 一 斤 ， 您 随便 挑 。",
+     "be": "Three yuan for half a kilo. Pick any you like.",
+     "x": [
+      "市场 下午 五点 关门 。",
+      "我 不 太 会 用 手机 。"
+     ],
+     "q": "How much is half a kilo of potatoes?",
+     "o": [
+      "Three yuan",
+      "Five yuan",
+      "Ten yuan"
+     ]
+    },
+    {
+     "a": "今天 晚上 吃 豆腐 还是 吃 鱼 ？",
+     "ae": "Shall we have tofu or fish tonight?",
+     "b": "女儿 非 吃 鱼 不可 。",
+     "be": "Our daughter insists on having fish.",
+     "x": [
+      "女儿 今天 有 数学课 。",
+      "这 条 河 里 没有 鱼 。"
+     ],
+     "q": "What will they probably eat?",
+     "o": [
+      "Fish",
+      "Tofu",
+      "Noodles"
+     ]
+    },
+    {
+     "a": "你们 村 去年 卖 了 多少 黄瓜 ？",
+     "ae": "How many cucumbers did your village sell last year?",
+     "b": "比 前年 多 卖 了 五十 吨 。",
+     "be": "We sold fifty tons more than the year before.",
+     "x": [
+      "我们 村 有 两 个 小学 。",
+      "黄瓜 又 便宜 又 好吃 。"
+     ],
+     "q": "How did last year's sales compare?",
+     "o": [
+      "Fifty tons more",
+      "About the same",
+      "Ten tons less"
+     ]
+    }
+   ],
+   "says": [
+    {
+     "t": "早上 你 去 买 早饭 ， 看见 师傅 正在 做 你 最 爱 吃 的 油条 ， 你 说 ：",
+     "e": "You're out buying breakfast and see the cook making your favourite fried dough sticks. You say:",
+     "o": [
+      "师傅 ， 我 要 两 根 刚 炸 好 的 。",
+      "师傅 ， 这 辆 车 还 能 修 吗 ？"
+     ],
+     "oe": [
+      "Two of the freshly fried ones, please.",
+      "Can this car still be fixed?"
+     ]
+    },
+    {
+     "t": "家 里 没有 大米 了 ， 你 丈夫 正好 要 去 超市 ， 你 对 他 说 ：",
+     "e": "You're out of rice at home, and your husband happens to be going to the supermarket. You say to him:",
+     "o": [
+      "顺便 买 一 袋 大米 回来 吧 。",
+      "你 看 ， 外面 的 月亮 真 圆 啊 。"
+     ],
+     "oe": [
+      "Pick up a bag of rice while you're there.",
+      "Look how full the moon is tonight."
+     ]
+    },
+    {
+     "t": "你 在 饭馆 点 菜 ， 服务员 说 鱼 已经 卖 完 了 ， 你 说 ：",
+     "e": "You're ordering in a restaurant and the waiter says the fish has sold out. You say:",
+     "o": [
+      "那 来 一 碗 番茄 鸡蛋 面 吧 。",
+      "那 我 坐 下 一 班 高铁 吧 。"
+     ],
+     "oe": [
+      "Then I'll have a bowl of tomato and egg noodles.",
+      "Then I'll take the next high-speed train."
+     ]
+    },
+    {
+     "t": "你 在 水果店 看见 好几 种 苹果 ， 不 知道 该 买 哪 种 ， 你 问 老板 ：",
+     "e": "In a fruit shop you see several kinds of apple and don't know which to buy. You ask the owner:",
+     "o": [
+      "这 几 个 品种 ， 哪个 最 甜 ？",
+      "您 这儿 能 修 手表 吗 ？"
+     ],
+     "oe": [
+      "Which of these varieties is the sweetest?",
+      "Can you repair watches here?"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "s": "妹妹 说 她 晚上 不 吃 主食 了 ， 可是 到 了 九点 她 又 饿 了 ， 给 自己 煮 了 一 大 碗 面条儿 。",
+     "e": "My sister said she wouldn't eat any staple food in the evenings. But by nine she was hungry again and cooked herself a big bowl of noodles.",
+     "q": "妹妹 晚上 什么 都 没 吃 。",
+     "qe": "The sister ate nothing in the evening.",
+     "a": false
+    },
+    {
+     "s": "楼下 那 家 店 的 豆浆 都 是 早上 自己 做 的 ， 去 晚 了 就 没有 了 ， 我 今天 六点 就 去 排队 了 。",
+     "e": "The shop downstairs makes its own soy milk every morning, and if you go late there's none left. I was queueing by six today.",
+     "q": "那 家 店 的 豆浆 很 受 欢迎 。",
+     "qe": "That shop's soy milk is very popular.",
+     "a": true
+    },
+    {
+     "s": "今天 跟 爸爸 去 买 番茄 ， 他 挑 了 二十 分钟 ， 还 跟 老板 聊 起 了 足球 ， 最后 只 买 了 两 个 。",
+     "e": "Went to buy tomatoes with Dad today. He spent twenty minutes choosing, got chatting to the stallholder about football, and in the end bought just two.",
+     "q": "爸爸 买 番茄 花 了 不 少 时间 。",
+     "qe": "Dad took quite a while to buy tomatoes.",
+     "a": true
+    },
+    {
+     "s": "各位 顾客 ， 我们 店 从 明天 起 增加 五 个 蔬菜 品种 ， 只有 早上 八点 以前 来 买 才 能 打折 。",
+     "e": "Dear customers, from tomorrow our shop will have five new kinds of vegetables. You can only get the discount if you come before eight in the morning.",
+     "q": "下午 去 买 蔬菜 也 能 打折 。",
+     "qe": "You can also get the discount in the afternoon.",
+     "a": false
+    }
+   ]
+  },
+  {
+   "id": "1b",
+   "chats": [
+    {
+     "a": "你 做 的 鱼 跟 饭馆 的 一样 好吃 ！",
+     "ae": "Your fish is as good as a restaurant's!",
+     "b": "我 向 一 位 厨师 请教 过 。",
+     "be": "I once asked a chef for advice.",
+     "x": [
+      "那 家 饭馆 星期一 休息 。",
+      "我 爸爸 不 太 爱 吃 鱼 。"
+     ],
+     "q": "Who gave the speaker advice?",
+     "o": [
+      "A chef",
+      "Their mother",
+      "A neighbour"
+     ]
+    },
+    {
+     "a": "这 个 西瓜 要 怎么 切 才 好 ？",
+     "ae": "What's the best way to cut this watermelon?",
+     "b": "切 成 小 块 ， 孩子 好 拿 。",
+     "be": "Cut it into small pieces, so it's easy for the children to hold.",
+     "x": [
+      "西瓜 是 在 门口 买 的 。",
+      "孩子 正在 房间 里 睡觉 。"
+     ],
+     "q": "Who will be eating the watermelon?",
+     "o": [
+      "Children",
+      "Grandparents",
+      "Colleagues"
+     ]
+    },
+    {
+     "a": "我 这 件 蓝 衬衫 配 什么 裤子 好 ？",
+     "ae": "Which trousers go with this blue shirt of mine?",
+     "b": "配 那 条 黑色 的 就 很 好 。",
+     "be": "It goes very well with that black pair.",
+     "x": [
+      "这 件 衬衫 洗 过 两 次 。",
+      "商场 里 的 人 真 多 。"
+     ],
+     "q": "What colour are the trousers?",
+     "o": [
+      "Black",
+      "White",
+      "Brown"
+     ]
+    },
+    {
+     "a": "你 觉得 这个 菜 口味 怎么样 ？",
+     "ae": "What do you think of the taste of this dish?",
+     "b": "有点儿 辣 ， 不过 很 香 。",
+     "be": "It's a bit hot, but delicious.",
+     "x": [
+      "这个 菜 要 四十 块 钱 。",
+      "厨房 的 灯 还 没 关 。"
+     ],
+     "q": "What does the speaker say about the dish?",
+     "o": [
+      "It is a little spicy",
+      "It is too salty",
+      "It is rather sweet"
+     ]
+    },
+    {
+     "a": "这个 季节 有 什么 水果 ？",
+     "ae": "What fruit is there at this time of year?",
+     "b": "以 桃 为 主 ， 梨 还 没 熟 。",
+     "be": "Mainly peaches. The pears aren't ripe yet.",
+     "x": [
+      "水果店 在 银行 旁边 。",
+      "这个 季节 常常 刮风 。"
+     ],
+     "q": "Which fruit isn't ready yet?",
+     "o": [
+      "Pears",
+      "Peaches",
+      "Apples"
+     ]
+    },
+    {
+     "a": "山上 的 花 开 了 ， 你们 去 赏 花 吗 ？",
+     "ae": "The flowers are out on the hills. Are you going to see them?",
+     "b": "去 ， 火车票 都 买 好 了 。",
+     "be": "Yes, we've already bought the train tickets.",
+     "x": [
+      "这些 花 是 朋友 送 的 。",
+      "山 下面 有 一 条 河 。"
+     ],
+     "q": "How will they get there?",
+     "o": [
+      "By train",
+      "By car",
+      "On foot"
+     ]
+    },
+    {
+     "a": "你们 这儿 的 橘子 怎么 这么 甜 ？",
+     "ae": "Why are the mandarins here so sweet?",
+     "b": "因为 我们 这儿 阳光 很 充足 。",
+     "be": "Because we get plenty of sunshine here.",
+     "x": [
+      "橘子 一 箱 有 二十 斤 。",
+      "我 家 有 两 个 孩子 。"
+     ],
+     "q": "Why are the mandarins sweet?",
+     "o": [
+      "There's lots of sun",
+      "There's lots of rain",
+      "Sugar is added"
+     ]
+    },
+    {
+     "a": "这些 照片 是 按 什么 排列 的 ？",
+     "ae": "How are these photos arranged?",
+     "b": "按 孩子 的 年龄 从 小 到 大 排列 。",
+     "be": "By the children's ages, from youngest to oldest.",
+     "x": [
+      "照片 是 用 手机 拍 的 。",
+      "孩子 的 眼睛 很 像 妈妈 。"
+     ],
+     "q": "How are the photos arranged?",
+     "o": [
+      "By age",
+      "By colour",
+      "By size"
+     ]
+    }
+   ],
+   "says": [
+    {
+     "t": "爷爷 每天 坐 着 看 电视 ， 很 少 出门 ， 你 有点儿 担心 ， 你 说 ：",
+     "e": "Grandpa sits watching television every day and seldom goes out. You're a bit worried. You say:",
+     "o": [
+      "爷爷 ， 适当 出去 走走 对 身体 好 。",
+      "爷爷 ， 您 今天 跑 得 太 远 了 。"
+     ],
+     "oe": [
+      "Grandpa, going out for a bit of a walk is good for you.",
+      "Grandpa, you ran too far today."
+     ]
+    },
+    {
+     "t": "朋友 第一 次 做 蛋糕 就 失败 了 ， 他 说 再 也 不 做 了 ， 你 说 ：",
+     "e": "Your friend's first cake was a failure and he says he'll never bake again. You say:",
+     "o": [
+      "别 放弃 ， 再 尝试 一 次 吧 。",
+      "祝贺 你 得 了 第一 名 ！"
+     ],
+     "oe": [
+      "Don't give up. Give it another try.",
+      "Congratulations on coming first!"
+     ]
+    },
+    {
+     "t": "你 要 去 见 女朋友 的 父母 ， 不 知道 带 什么 礼物 ， 你 对 姐姐 说 ：",
+     "e": "You're going to meet your girlfriend's parents and don't know what present to take. You say to your sister:",
+     "o": [
+      "你 能 帮 我 挑选 礼物 吗 ？",
+      "你 能 帮 我 打印 作业 吗 ？"
+     ],
+     "oe": [
+      "Could you help me choose a present?",
+      "Could you print my homework for me?"
+     ]
+    },
+    {
+     "t": "同事 咳嗽 好 几 天 了 ， 你 从 家 里 带 了 水果 给 他 ， 你 说 ：",
+     "e": "Your colleague has been coughing for days. You've brought him some fruit from home. You say:",
+     "o": [
+      "吃 个 梨 吧 ， 对 咳嗽 有 好处 。",
+      "你 唱 得 真 好 ， 再 来 一 首 ！"
+     ],
+     "oe": [
+      "Have a pear. It's good for a cough.",
+      "You sing so well. Give us another one!"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "s": "爸爸 说 他 会 炒 十 种 菜 ， 妈妈 出差 以后 我们 才 知道 ， 每 一 种 里面 都 有 鸡蛋 。",
+     "e": "Dad says he can stir-fry ten different dishes. Only when Mum went away on business did we discover that every one of them has egg in it.",
+     "q": "爸爸 炒 菜 总是 放 鸡蛋 。",
+     "qe": "Dad always puts egg in his stir-fries.",
+     "a": true
+    },
+    {
+     "s": "南方 来 的 同事 说 食堂 的 菜 太 咸 ， 北方 来 的 说 不够 咸 ， 师傅 说 两 种 口味 他 都 会 照顾 到 。",
+     "e": "Colleagues from the south say the canteen food is too salty, and those from the north say it isn't salty enough. The cook says he'll cater for both tastes.",
+     "q": "师傅 只 关心 北方人 的 口味 。",
+     "qe": "The cook only cares about northerners' tastes.",
+     "a": false
+    },
+    {
+     "s": "奶奶 院子 里 的 苹果树 今年 第一 次 有 了 果实 ， 只有 三 个 ， 奶奶 谁 也 不 让 吃 ， 天天 去 看 。",
+     "e": "The apple tree in Grandma's yard has borne fruit for the first time this year. There are only three apples. Grandma won't let anyone eat them and goes to look at them every day.",
+     "q": "树 上 的 苹果 多 得 吃 不 完 。",
+     "qe": "There are more apples on the tree than they can eat.",
+     "a": false
+    },
+    {
+     "s": "妈妈 ， 我 寄 了 一 箱 桃 给 你们 ， 今天 下午 到 。 桃 放 不 久 ， 快 点儿 吃 ， 别 又 全 送 给 邻居 ！",
+     "e": "Mum, I've sent you a box of peaches, arriving this afternoon. Peaches don't keep, so eat them soon, and don't give them all to the neighbours again!",
+     "q": "妈妈 以前 把 东西 送 给 过 邻居 。",
+     "qe": "Mum has given things to the neighbours before.",
+     "a": true
+    }
+   ]
+  },
+  {
+   "id": "2a",
+   "chats": [
+    {
+     "a": "你 不 是 在 减肥 吗 ？ 怎么 还 吃 蛋糕 ？",
+     "ae": "Aren't you on a diet? Why are you still eating cake?",
+     "b": "吃 饱 了 才 有 力气 减肥 。",
+     "be": "You need a full stomach to have the energy to lose weight.",
+     "x": [
+      "蛋糕 是 在 楼下 买 的 。",
+      "我 朋友 的 生日 在 十月 。"
+     ],
+     "q": "What is the speaker eating?",
+     "o": [
+      "Cake",
+      "Fruit",
+      "Noodles"
+     ]
+    },
+    {
+     "a": "医生 说 你 的 饮食 有 什么 问题 ？",
+     "ae": "What did the doctor say was wrong with your diet?",
+     "b": "肉 吃 得 太 多 ， 水果 太 少 。",
+     "be": "I eat too much meat and too little fruit.",
+     "x": [
+      "医院 下午 五点 下班 。",
+      "那 位 医生 很 年轻 。"
+     ],
+     "q": "What should the speaker eat more of?",
+     "o": [
+      "Fruit",
+      "Meat",
+      "Rice"
+     ]
+    },
+    {
+     "a": "这些 水 够 咱们 爬山 喝 吗 ？",
+     "ae": "Is this enough water for our hike?",
+     "b": "六 瓶 水 足够 两 个 人 喝 。",
+     "be": "Six bottles is plenty for two people.",
+     "x": [
+      "那 座 山 有 一千 米 高 。",
+      "我 喜欢 喝 热 牛奶 。"
+     ],
+     "q": "How many people are going hiking?",
+     "o": [
+      "Two",
+      "Four",
+      "Six"
+     ]
+    },
+    {
+     "a": "昨天 的 足球 比赛 有 多少 观众 ？",
+     "ae": "How many spectators were there at the football match yesterday?",
+     "b": "人 很 少 ， 不足 一百 个 。",
+     "be": "Very few, fewer than a hundred.",
+     "x": [
+      "比赛 是 两点 开始 的 。",
+      "我 昨天 穿 了 新 球鞋 。"
+     ],
+     "q": "How many people watched the match?",
+     "o": [
+      "Under a hundred",
+      "About five hundred",
+      "Over a thousand"
+     ]
+    },
+    {
+     "a": "你 不 舒服 吗 ？ 怎么 不 吃饭 ？",
+     "ae": "Aren't you well? Why aren't you eating?",
+     "b": "胃 有点儿 疼 ， 吃 不 下 。",
+     "be": "My stomach hurts a bit, and I can't eat.",
+     "x": [
+      "食堂 在 图书馆 的 后面 。",
+      "我 晚上 七点 才 下班 。"
+     ],
+     "q": "What is wrong with the speaker?",
+     "o": [
+      "Stomach ache",
+      "A headache",
+      "A cold"
+     ]
+    },
+    {
+     "a": "牙 疼 得 咬 不 了 东西 ， 你 还 不 去 医院 ？",
+     "ae": "Your tooth hurts too much to bite anything, and you still won't go to the hospital?",
+     "b": "我 宁可 疼 着 也 不 去 看 牙 。",
+     "be": "I'd rather be in pain than go to the dentist.",
+     "x": [
+      "医院 旁边 有 一 家 花店 。",
+      "我 每天 刷 两 次 牙 。"
+     ],
+     "q": "How does the speaker feel about dentists?",
+     "o": [
+      "They avoid them",
+      "They like them",
+      "They want to become one"
+     ]
+    },
+    {
+     "a": "你 出差 的 时候 ， 谁 喂 小猫 ？",
+     "ae": "Who feeds the kitten when you're away on business?",
+     "b": "楼上 的 邻居 会 来 帮忙 。",
+     "be": "The neighbour upstairs comes to help.",
+     "x": [
+      "小猫 是 去年 春天 生 的 。",
+      "我 坐 明天 的 飞机 走 。"
+     ],
+     "q": "Who feeds the kitten?",
+     "o": [
+      "A neighbour",
+      "A colleague",
+      "The speaker's sister"
+     ]
+    },
+    {
+     "a": "你 的 手 怎么 受伤 了 ？",
+     "ae": "How did you hurt your hand?",
+     "b": "被 朋友 家 的 狗 咬 了 。",
+     "be": "My friend's dog bit me.",
+     "x": [
+      "我 朋友 家 在 十二 楼 。",
+      "我 的 手机 没 电 了 。"
+     ],
+     "q": "What happened to the speaker's hand?",
+     "o": [
+      "A dog bit it",
+      "They cut it",
+      "They burnt it"
+     ]
+    }
+   ],
+   "says": [
+    {
+     "t": "朋友 想 变 瘦 ， 可是 他 每天 都 要 喝 两 杯 奶茶 ， 你 提醒 他 ：",
+     "e": "Your friend wants to get slimmer but drinks two cups of milk tea every day. You remind him:",
+     "o": [
+      "奶茶 热量 很 高 ， 少 喝 点儿 吧 。",
+      "奶茶店 的 服务员 都 很 热情 。"
+     ],
+     "oe": [
+      "Milk tea is high in calories. Try to drink less.",
+      "The staff at the milk tea shop are all very friendly."
+     ]
+    },
+    {
+     "t": "同事 第一 天 去 健身房 就 跑 了 三 个 小时 ， 现在 腿 很 疼 ， 你 说 ：",
+     "e": "Your colleague ran for three hours on his first day at the gym and now his legs ache. You say:",
+     "o": [
+      "运动 不 能 过度 ， 你 得 慢慢 来 。",
+      "你 总 不 运动 ， 应该 多 跑 跑 。"
+     ],
+     "oe": [
+      "You mustn't overdo exercise. Take it gradually.",
+      "You never exercise. You should run more."
+     ]
+    },
+    {
+     "t": "你 是 牙医 ， 要 给 一 个 五 岁 的 小朋友 检查 牙齿 ， 他 很 害怕 ， 你 说 ：",
+     "e": "You're a dentist about to check a five-year-old's teeth. He's scared. You say:",
+     "o": [
+      "别 怕 ， 张开 嘴巴 让 我 看看 。",
+      "别 说话 ， 电影 马上 开始 了 。"
+     ],
+     "oe": [
+      "Don't be afraid. Open your mouth and let me see.",
+      "Shh, the film's about to start."
+     ]
+    },
+    {
+     "t": "朋友 请 你 周末 参加 聚会 ， 可是 你 那天 可能 要 加班 ， 你 说 ：",
+     "e": "A friend invites you to a get-together at the weekend, but you may have to work that day. You say:",
+     "o": [
+      "我 尽量 去 ， 去 不 了 就 告诉 你 。",
+      "昨天 的 聚会 真 有意思 ， 谢谢 你 。"
+     ],
+     "oe": [
+      "I'll do my best to come. If I can't, I'll let you know.",
+      "Yesterday's party was great fun. Thank you."
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "s": "妈妈 每天 给 我 发 一 篇 关于 营养 的 文章 ， 今天 我 也 给 她 发 了 一 篇 ： 《 怎样 少 看 手机 》 。",
+     "e": "Mum sends me an article about nutrition every day. Today I sent her one too: \"How to Look at Your Phone Less\".",
+     "q": "妈妈 很 关心 孩子 吃 得 健康 不 健康 。",
+     "qe": "Mum cares about whether her child eats healthily.",
+     "a": true
+    },
+    {
+     "s": "我 告诉 教练 我 要 减 十 公斤 ， 三 个 月 过去 了 ， 我 瘦 了 不足 一 公斤 ， 教练 却 瘦 了 五 公斤 。",
+     "e": "I told my trainer I wanted to lose ten kilos. Three months on, I've lost less than one kilo, while my trainer has lost five.",
+     "q": "作者 三 个 月 瘦 了 十 公斤 。",
+     "qe": "The writer lost ten kilos in three months.",
+     "a": false
+    },
+    {
+     "s": "奶奶 说 吃 太 快 不 好 消化 ， 让 我 慢慢 吃 ， 结果 我 还 没 吃 完 ， 大家 已经 把 碗 都 洗 好 了 。",
+     "e": "Grandma says eating too fast is bad for digestion and told me to eat slowly. As a result, everyone had already washed up before I'd finished.",
+     "q": "作者 是 最后 一 个 吃 完 饭 的 。",
+     "qe": "The writer was the last to finish eating.",
+     "a": true
+    },
+    {
+     "s": "女儿 今天 掉 了 一 颗 牙齿 ， 她 不但 没 哭 ， 还 很 高兴 ， 因为 姐姐 说 掉 了 牙 就 是 大 孩子 了 。",
+     "e": "My daughter lost a tooth today. Not only did she not cry, she was thrilled, because her sister said losing a tooth means you're a big girl.",
+     "q": "女儿 因为 掉 了 牙 很 难过 。",
+     "qe": "The daughter is sad about losing a tooth.",
+     "a": false
+    }
+   ]
+  },
+  {
+   "id": "2b",
+   "chats": [
+    {
+     "a": "今天 晚上 去 吃 海鲜 怎么样 ？",
+     "ae": "How about going for seafood tonight?",
+     "b": "不行 ， 我 吃 海鲜 会 过敏 。",
+     "be": "I can't. I'm allergic to seafood.",
+     "x": [
+      "我 昨天 晚上 十点 睡 的 。",
+      "海边 的 风 特别 大 。"
+     ],
+     "q": "Why does the speaker refuse?",
+     "o": [
+      "They have an allergy",
+      "They are too busy",
+      "It costs too much"
+     ]
+    },
+    {
+     "a": "冰箱 里 的 酸奶 还 能 喝 吗 ？",
+     "ae": "Is the yoghurt in the fridge still all right?",
+     "b": "不 能 ， 都 过期 一 个 星期 了 。",
+     "be": "No, it's a whole week out of date.",
+     "x": [
+      "酸奶 比 牛奶 贵 两 块 钱 。",
+      "冰箱 放 在 厨房 门口 。"
+     ],
+     "q": "What is wrong with the yoghurt?",
+     "o": [
+      "It is out of date",
+      "It is too sour",
+      "It is frozen"
+     ]
+    },
+    {
+     "a": "房租 里 包含 水费 和 电费 吗 ？",
+     "ae": "Does the rent include water and electricity?",
+     "b": "只 包含 水费 ， 电费 自己 付 。",
+     "be": "It only includes water. You pay for electricity yourself.",
+     "x": [
+      "房东 在 国外 工作 。",
+      "房间 里 有 一 张 大 床 。"
+     ],
+     "q": "What does the tenant pay for separately?",
+     "o": [
+      "Electricity",
+      "Water",
+      "Internet"
+     ]
+    },
+    {
+     "a": "这 种 饼干 的 保质期 有 多 长 ？",
+     "ae": "How long do these biscuits keep?",
+     "b": "打开 以前 可以 放 半 年 。",
+     "be": "They keep for six months before opening.",
+     "x": [
+      "饼干 在 桌子 上 的 盒子 里 。",
+      "我 更 喜欢 吃 巧克力 。"
+     ],
+     "q": "How long will an unopened packet keep?",
+     "o": [
+      "Six months",
+      "One month",
+      "Two years"
+     ]
+    },
+    {
+     "a": "你 觉得 那 部 电影 怎么样 ？",
+     "ae": "What did you think of that film?",
+     "b": "相当 精彩 ， 我 看 了 两 遍 。",
+     "be": "It was really brilliant. I watched it twice.",
+     "x": [
+      "电影院 在 商场 五 楼 。",
+      "我 没 买 到 明天 的 票 。"
+     ],
+     "q": "How many times did the speaker see the film?",
+     "o": [
+      "Twice",
+      "Once",
+      "Three times"
+     ]
+    },
+    {
+     "a": "你 还 欠 小王 多少 钱 ？",
+     "ae": "How much do you still owe Xiao Wang?",
+     "b": "不 欠 了 ， 昨天 全 还 了 。",
+     "be": "Nothing now. I paid it all back yesterday.",
+     "x": [
+      "小王 比 我 大 两 岁 。",
+      "我 想 学 三 种 外语 。"
+     ],
+     "q": "When did the speaker pay the money back?",
+     "o": [
+      "Yesterday",
+      "This morning",
+      "Last month"
+     ]
+    },
+    {
+     "a": "他 拿 你 的 名字 开玩笑 ， 你 生气 吗 ？",
+     "ae": "He made jokes about your name. Are you angry?",
+     "b": "生气 ， 他 说 得 太 过分 了 。",
+     "be": "Yes, what he said went too far.",
+     "x": [
+      "我 的 名字 是 爷爷 起 的 。",
+      "他 的 生日 在 星期天 。"
+     ],
+     "q": "What did he joke about?",
+     "o": [
+      "A name",
+      "A haircut",
+      "An accent"
+     ]
+    },
+    {
+     "a": "今天 是 什么 特殊 的 日子 吗 ？",
+     "ae": "Is today a special day of some kind?",
+     "b": "今天 是 我们 结婚 十 年 的 日子 。",
+     "be": "Today is our tenth wedding anniversary.",
+     "x": [
+      "昨天 比 前天 冷 一点儿 。",
+      "我们 家 住 在 三 楼 。"
+     ],
+     "q": "How long has the couple been married?",
+     "o": [
+      "Ten years",
+      "One year",
+      "Twenty years"
+     ]
+    }
+   ],
+   "says": [
+    {
+     "t": "你 女儿 不 能 喝 牛奶 ， 你 给 她 买 面包 的 时候 问 服务员 ：",
+     "e": "Your daughter can't have milk. When buying her some bread, you ask the assistant:",
+     "o": [
+      "这 种 面包 的 成分 里 有 牛奶 吗 ？",
+      "请问 我 的 面试 几点 开始 ？"
+     ],
+     "oe": [
+      "Is there milk in the ingredients of this bread?",
+      "Excuse me, what time does my interview start?"
+     ]
+    },
+    {
+     "t": "朋友 吃 了 几 口 海鲜 ， 脸 马上 就 红 了 ， 说 很 不 舒服 ， 你 说 ：",
+     "e": "Your friend has a few bites of seafood, his face goes red at once and he says he feels awful. You say:",
+     "o": [
+      "你 可能 是 过敏 了 ， 快 去 医院 ！",
+      "你 吃 得 太 少 了 ， 再 多 吃 点儿 ！"
+     ],
+     "oe": [
+      "It might be an allergy. Let's get you to hospital, quick!",
+      "You've hardly eaten. Have some more!"
+     ]
+    },
+    {
+     "t": "同事 第一 次 去 你 家 ， 一直 站 在 客厅 里 不 好意思 坐 ， 你 说 ：",
+     "e": "A colleague is at your home for the first time and keeps standing in the living room, too shy to sit down. You say:",
+     "o": [
+      "别 站 着 了 ， 随意 坐 吧 ！",
+      "会议 已经 结束 了 ， 你 回去 吧 。"
+     ],
+     "oe": [
+      "Don't just stand there. Sit wherever you like!",
+      "The meeting's over. You can go back now."
+     ]
+    },
+    {
+     "t": "女儿 明天 要 考试 ， 紧张 得 吃 不 下 饭 ， 你 对 她 说 ：",
+     "e": "Your daughter has an exam tomorrow and is too nervous to eat. You say to her:",
+     "o": [
+      "别 过于 担心 ， 你 准备 得 很 好 。",
+      "你 的 成绩 出来 了 ， 祝贺 你 ！"
+     ],
+     "oe": [
+      "Don't worry too much. You're well prepared.",
+      "Your results are out. Congratulations!"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "s": "蛋糕 已经 做 好 了 ， 请 您 下午 五点 以前 来 店 里 取 ， 放 在 冰箱 里 ， 最好 明天 中午 以前 食用 。",
+     "e": "Your cake is ready. Please collect it from the shop before 5 p.m., keep it in the fridge, and ideally eat it before noon tomorrow.",
+     "q": "蛋糕 可以 放 一 个 星期 再 吃 。",
+     "qe": "The cake can be kept for a week before eating.",
+     "a": false
+    },
+    {
+     "s": "说明书 上 说 ， 这 种 药 一旦 过期 就 不 能 再 吃 ， 爷爷 却 觉得 扔 了 可惜 ， 最后 妈妈 等 他 睡觉 以后 把 药 扔 了 。",
+     "e": "The leaflet says that once this medicine is out of date you can't take it. Grandpa thought it was a waste to throw it away, so in the end Mum waited until he'd gone to bed and threw it out.",
+     "q": "过期 的 药 最后 还是 被 扔 了 。",
+     "qe": "The out-of-date medicine was thrown away in the end.",
+     "a": true
+    },
+    {
+     "s": "张 师傅 开 了 三十 年 出租车 ， 他 说 每 位 乘客 都 有 自己 的 酸甜苦辣 ， 他 只要 听 着 就 行 。",
+     "e": "Mr Zhang has driven a taxi for thirty years. He says every passenger has their own ups and downs, and all he has to do is listen.",
+     "q": "乘客 常常 跟 张 师傅 聊 自己 的 生活 。",
+     "qe": "Passengers often chat to Mr Zhang about their lives.",
+     "a": true
+    },
+    {
+     "s": "弟弟 ， 你 上 个 月 借 的 五百 块 还 没 还 我 ， 还 欠 我 一 顿 饭 。 不过 我 不 急 ， 你 先 好好 准备 考试 。",
+     "e": "Little brother, you still haven't paid back the five hundred you borrowed last month, and you owe me a meal too. But there's no hurry. Focus on getting ready for your exam first.",
+     "q": "弟弟 已经 把 钱 都 还 了 。",
+     "qe": "The younger brother has already paid back all the money.",
+     "a": false
+    }
+   ]
+  },
+  {
+   "id": "3a",
+   "chats": [
+    {
+     "a": "您好 ， 我 想 找 王 大夫 看病 。",
+     "ae": "Hello, I'd like to see Dr Wang.",
+     "b": "请问 您 提前 预约 了 吗 ？",
+     "be": "Did you make an appointment in advance?",
+     "x": [
+      "王 大夫 的 女儿 是 老师 。",
+      "这 种 药 一 天 吃 三 次 。"
+     ],
+     "q": "What does the receptionist ask about?",
+     "o": [
+      "An appointment",
+      "A phone number",
+      "The patient's age"
+     ]
+    },
+    {
+     "a": "生日 那天 你 想 去 哪儿 吃饭 ？",
+     "ae": "Where would you like to eat on your birthday?",
+     "b": "想 去 新 开 的 饭馆 吃 西餐 。",
+     "be": "I'd like to go to the newly opened restaurant for Western food.",
+     "x": [
+      "我 今天 的 早饭 是 包子 。",
+      "饭馆 的 服务员 都 很 年轻 。"
+     ],
+     "q": "What kind of food does the speaker want?",
+     "o": [
+      "Western food",
+      "Hotpot",
+      "Seafood"
+     ]
+    },
+    {
+     "a": "你 戴 的 这 副 眼镜 是 新 的 吗 ？",
+     "ae": "Are those glasses you're wearing new?",
+     "b": "对 ， 花 了 我 八百 块 。",
+     "be": "Yes, they cost me eight hundred yuan.",
+     "x": [
+      "眼镜店 在 银行 对面 。",
+      "我 妹妹 也 想 学 画画 。"
+     ],
+     "q": "How much were the glasses?",
+     "o": [
+      "Eight hundred yuan",
+      "One hundred yuan",
+      "Two thousand yuan"
+     ]
+    },
+    {
+     "a": "考试 结果 什么 时候 出来 ？",
+     "ae": "When will the exam results come out?",
+     "b": "还 得 耐心 等待 几 天 。",
+     "be": "We'll have to wait patiently for a few more days.",
+     "x": [
+      "考试 一共 有 八十 道 题 。",
+      "我 坐 在 教室 最 后面 。"
+     ],
+     "q": "When will the results be out?",
+     "o": [
+      "In a few days",
+      "This afternoon",
+      "Next month"
+     ]
+    },
+    {
+     "a": "这 种 票 真 便宜 ， 我 能 买 吗 ？",
+     "ae": "These tickets are really cheap. Can I buy one?",
+     "b": "不 能 ， 它 只 适用 于 学生 。",
+     "be": "No, it's only valid for students.",
+     "x": [
+      "我 的 座位 在 窗户 旁边 。",
+      "现在 去 看 演出 的 人 很 多 。"
+     ],
+     "q": "Who can use the ticket?",
+     "o": [
+      "Students",
+      "Old people",
+      "Everyone"
+     ]
+    },
+    {
+     "a": "这么 多 菜 没 吃 完 ， 怎么办 ？",
+     "ae": "There's so much food left. What shall we do?",
+     "b": "打包 带 回去 当 早饭 吃 。",
+     "be": "Pack it up and take it home to eat for breakfast.",
+     "x": [
+      "这 家 饭馆 开 了 十 年 。",
+      "菜单 上 有 中文 和 英文 。"
+     ],
+     "q": "When will they eat the leftovers?",
+     "o": [
+      "At breakfast",
+      "At midnight",
+      "At the weekend"
+     ]
+    },
+    {
+     "a": "中午 你 打算 吃 什么 ？",
+     "ae": "What are you planning to have for lunch?",
+     "b": "跟 同事 一起 订 盒饭 吃 。",
+     "be": "I'm ordering boxed meals with my colleagues.",
+     "x": [
+      "我 昨天 没 睡 午觉 。",
+      "会议 下午 两点 开始 。"
+     ],
+     "q": "What will the speaker have for lunch?",
+     "o": [
+      "A boxed meal",
+      "A sandwich",
+      "Nothing"
+     ]
+    },
+    {
+     "a": "你 怎么 给 自己 的 照片 点赞 啊 ？",
+     "ae": "Why are you liking your own photo?",
+     "b": "因为 没有 别人 给 我 点 。",
+     "be": "Because nobody else has given me a like.",
+     "x": [
+      "照片 是 在 海边 拍 的 。",
+      "我 的 手机 用 了 四 年 。"
+     ],
+     "q": "How many other people liked the photo?",
+     "o": [
+      "None",
+      "Three",
+      "Hundreds"
+     ]
+    }
+   ],
+   "says": [
+    {
+     "t": "你 要 请 五 个 朋友 星期六 晚上 去 饭店 吃饭 ， 你 给 饭店 打电话 说 ：",
+     "e": "You're taking five friends out to a restaurant on Saturday evening. You ring the restaurant and say:",
+     "o": [
+      "我 想 预订 星期六 晚上 的 座位 。",
+      "我 想 买 星期六 晚上 的 火车票 。"
+     ],
+     "oe": [
+      "I'd like to book a table for Saturday evening.",
+      "I'd like to buy a train ticket for Saturday evening."
+     ]
+    },
+    {
+     "t": "你 在 宾馆 工作 ， 客人 说 房间 里 的 空调 坏 了 ， 你 说 ：",
+     "e": "You work in a hotel. A guest says the air conditioning in their room is broken. You say:",
+     "o": [
+      "对不起 ， 我们 会 尽快 去 修 。",
+      "对不起 ， 您 的 飞机 已经 起飞 了 。"
+     ],
+     "oe": [
+      "I'm sorry. We'll go and fix it as soon as possible.",
+      "I'm sorry, your plane has already taken off."
+     ]
+    },
+    {
+     "t": "女儿 想 喝 果汁 ， 可是 杯子 太 大 ， 她 拿 不 起来 ， 你 问 服务员 ：",
+     "e": "Your daughter wants to drink her juice, but the glass is too big for her to lift. You ask the waiter:",
+     "o": [
+      "您好 ， 能 给 我 一 根 吸管 吗 ？",
+      "您好 ， 这儿 能 不 能 停车 ？"
+     ],
+     "oe": [
+      "Hello, could I have a straw, please?",
+      "Hello, can I park here?"
+     ]
+    },
+    {
+     "t": "你 在 超市 买 了 四 箱 水 ， 自己 拿 不 动 ， 你 问 服务员 ：",
+     "e": "You've bought four boxes of water at the supermarket and can't carry them yourself. You ask the assistant:",
+     "o": [
+      "你们 可以 配送 到 我 家 吗 ？",
+      "这 件 大衣 可以 试 一下 吗 ？"
+     ],
+     "oe": [
+      "Can you deliver to my home?",
+      "Can I try this coat on?"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "s": "各位 乘客 ， 开往 上海 的 火车 晚点 四十 分钟 ， 请 在 二 楼 等候 ， 需要 热水 可以 找 工作 人员 。",
+     "e": "Dear passengers, the train to Shanghai is running forty minutes late. Please wait on the second floor. If you need hot water, please ask our staff.",
+     "q": "去 上海 的 火车 会 准时 出发 。",
+     "qe": "The train to Shanghai will leave on time.",
+     "a": false
+    },
+    {
+     "s": "今天 带 爷爷 奶奶 去 吃 西餐 ， 奶奶 很 快 就 学会 了 用 刀 ， 爷爷 却 从 包 里 拿出 了 一 双 筷子 。",
+     "e": "Took Grandma and Grandpa for Western food today. Grandma soon learnt to use a knife, but Grandpa took a pair of chopsticks out of his bag.",
+     "q": "爷爷 自己 带 了 筷子 。",
+     "qe": "Grandpa brought his own chopsticks.",
+     "a": true
+    },
+    {
+     "s": "哥哥 放弃 了 银行 的 工作 ， 去 做 餐饮 ， 开始 没 什么 客人 ， 现在 想 吃 他 做 的 面 得 排队 。",
+     "e": "My brother gave up his job at the bank to go into catering. At first he had hardly any customers. Now you have to queue to eat his noodles.",
+     "q": "哥哥 的 生意 现在 很 不错 。",
+     "qe": "The brother's business is doing well now.",
+     "a": true
+    },
+    {
+     "s": "您 订 的 盒饭 放 在 一 楼 门口 了 ， 因为 下雨 堵车 ， 配送 晚 了 十五 分钟 ， 非常 抱歉 ！",
+     "e": "The boxed meal you ordered is at the ground-floor entrance. Rain and heavy traffic made the delivery fifteen minutes late. We're very sorry!",
+     "q": "盒饭 提前 送 到 了 。",
+     "qe": "The boxed meal arrived early.",
+     "a": false
+    }
+   ]
+  },
+  {
+   "id": "3b",
+   "chats": [
+    {
+     "a": "天 这么 冷 ， 晚上 吃 什么 ？",
+     "ae": "It's so cold. What shall we eat tonight?",
+     "b": "咱们 找 个 地方 吃 火锅 吧 。",
+     "be": "Let's find somewhere to have hotpot.",
+     "x": [
+      "昨天 晚上 的 电影 很 长 。",
+      "冬天 的 衣服 都 洗 好 了 。"
+     ],
+     "q": "What does the speaker want to eat?",
+     "o": [
+      "Hotpot",
+      "Noodles",
+      "Barbecue"
+     ]
+    },
+    {
+     "a": "要 不 要 去 酒吧 坐 一会儿 ？",
+     "ae": "Do you want to go and sit in a bar for a while?",
+     "b": "与其 去 酒吧 ， 不如 去 夜市 。",
+     "be": "Rather than going to a bar, let's go to the night market.",
+     "x": [
+      "我 在 门口 站 了 一会儿 。",
+      "那 家 酒吧 的 老板 姓 林 。"
+     ],
+     "q": "Where does the speaker prefer to go?",
+     "o": [
+      "The night market",
+      "A bar",
+      "Home"
+     ]
+    },
+    {
+     "a": "他 昨天 晚上 怎么 回家 的 ？",
+     "ae": "How did he get home last night?",
+     "b": "他 醉 了 ， 是 朋友 送 的 。",
+     "be": "He was drunk. A friend took him home.",
+     "x": [
+      "他 家 有 一 个 大 院子 。",
+      "他 明天 早上 要 开会 。"
+     ],
+     "q": "Who took him home?",
+     "o": [
+      "A friend",
+      "His wife",
+      "A policeman"
+     ]
+    },
+    {
+     "a": "你 为什么 总 来 这儿 吃 烧烤 ？",
+     "ae": "Why do you always come here for barbecue?",
+     "b": "这儿 的 羊肉 格外 香 。",
+     "be": "The lamb here is especially tasty.",
+     "x": [
+      "我 是 坐 公交车 来 的 。",
+      "他们 晚上 十一点 关门 。"
+     ],
+     "q": "What does the speaker like here?",
+     "o": [
+      "The lamb",
+      "The music",
+      "The low prices"
+     ]
+    },
+    {
+     "a": "你 最 喜欢 吃 哪 种 甜品 ？",
+     "ae": "What kind of dessert do you like best?",
+     "b": "凡是 有 巧克力 的 都 行 。",
+     "be": "Anything with chocolate in it is fine.",
+     "x": [
+      "我 晚饭 吃 了 一 碗 面 。",
+      "那 家 店 在 地铁站 里 。"
+     ],
+     "q": "What must the dessert contain?",
+     "o": [
+      "Chocolate",
+      "Fruit",
+      "Cream"
+     ]
+    },
+    {
+     "a": "冰箱 里 的 雪糕 呢 ？ 谁 吃 了 ？",
+     "ae": "Where are the ice creams from the fridge? Who ate them?",
+     "b": "爷爷 一 个 人 全 吃 了 。",
+     "be": "Grandpa ate them all by himself.",
+     "x": [
+      "冰箱 昨天 刚 修 好 。",
+      "爷爷 明天 要 去 医院 检查 。"
+     ],
+     "q": "Who ate the ice creams?",
+     "o": [
+      "Grandpa",
+      "The children",
+      "The dog"
+     ]
+    },
+    {
+     "a": "请问 ， 新 课本 在 哪儿 领 ？",
+     "ae": "Excuse me, where do we collect the new textbooks?",
+     "b": "在 二 楼 最 里面 的 办公室 。",
+     "be": "In the office at the far end of the second floor.",
+     "x": [
+      "新 课本 比 旧 的 贵 。",
+      "我 下 个 星期 才 开学 。"
+     ],
+     "q": "Where are the textbooks?",
+     "o": [
+      "In an office",
+      "In the library",
+      "In a bookshop"
+     ]
+    },
+    {
+     "a": "这 种 茶 你 品 出 什么 味道 了 ？",
+     "ae": "What flavour do you notice when you sip this tea?",
+     "b": "有点儿 像 花 的 香味 。",
+     "be": "It's a bit like the scent of flowers.",
+     "x": [
+      "这 种 茶 是 春天 买 的 。",
+      "我 一 天 只 喝 一 杯 咖啡 。"
+     ],
+     "q": "What does the tea remind the speaker of?",
+     "o": [
+      "Flowers",
+      "Chocolate",
+      "Wood"
+     ]
+    }
+   ],
+   "says": [
+    {
+     "t": "朋友 喝 了 很 多 酒 ， 还 说 自己 能 开车 回家 ， 你 说 ：",
+     "e": "Your friend has drunk a lot but still says he can drive home. You say:",
+     "o": [
+      "你 醉 了 ， 我 帮 你 叫 车 吧 。",
+      "你 的 新 车 真 漂亮 ， 贵 不 贵 ？"
+     ],
+     "oe": [
+      "You're drunk. Let me call you a cab.",
+      "Your new car's lovely. Was it expensive?"
+     ]
+    },
+    {
+     "t": "外国 朋友 想 尝尝 这儿 的 小吃 ， 问 你 晚上 去 哪儿 最 好 ， 你 说 ：",
+     "e": "A foreign friend wants to try the local snacks and asks you where's best to go in the evening. You say:",
+     "o": [
+      "去 夜市 吧 ， 什么 小吃 都 有 。",
+      "去 图书馆 吧 ， 那儿 特别 安静 。"
+     ],
+     "oe": [
+      "Go to the night market. They have every kind of snack.",
+      "Go to the library. It's really quiet there."
+     ]
+    },
+    {
+     "t": "商场 里 有 一 种 新 牙刷 ， 服务员 说 可以 先 拿 回家 用 一 个 星期 ， 你 说 ：",
+     "e": "There's a new toothbrush at the shopping centre. The assistant says you can take one home and use it for a week first. You say:",
+     "o": [
+      "太 好 了 ， 试用 要 付 钱 吗 ？",
+      "太 好 了 ， 我 的 牙 不 疼 了 。"
+     ],
+     "oe": [
+      "Great! Is there a charge for the trial?",
+      "Great! My tooth has stopped hurting."
+     ]
+    },
+    {
+     "t": "客人 要 走 了 ， 你 想 送 他 一 盒 你 自己 做 的 点心 ， 你 说 ：",
+     "e": "Your guest is leaving. You want to give him a box of the pastries you've made. You say:",
+     "o": [
+      "这 盒 点心 带 回去 给 孩子 尝尝 。",
+      "你 怎么 现在 才 来 ？ 快 请 坐 ！"
+     ],
+     "oe": [
+      "Take this box of pastries home for the children to try.",
+      "What took you so long? Come and sit down!"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "s": "搬家 以后 的 第一 个 晚上 ， 十几 个 朋友 来 吃 火锅 ， 小小 的 客厅 里 充满 了 笑声 ， 我 一点儿 也 不 想家 了 。",
+     "e": "On my first night after moving, a dozen or so friends came round for hotpot. The little living room was full of laughter, and I didn't feel homesick at all.",
+     "q": "那天 晚上 家 里 只有 作者 一 个 人 。",
+     "qe": "The writer was alone at home that evening.",
+     "a": false
+    },
+    {
+     "s": "爸爸 昨天 第一 次 陪 我 去 酒吧 ， 他 点 了 一 杯 热 茶 ， 还 说 酒吧 的 茶 格外 贵 ， 也 格外 香 。",
+     "e": "Yesterday Dad came to a bar with me for the first time. He ordered a hot tea and said that tea in a bar was especially expensive, and especially good.",
+     "q": "爸爸 在 酒吧 没有 点 酒 。",
+     "qe": "Dad didn't order alcohol at the bar.",
+     "a": true
+    },
+    {
+     "s": "各位 同学 ， 凡是 参加 了 比赛 的 人 都 可以 领取 一 份 小 礼物 ， 请 星期五 中午 来 操场 旁边 的 办公室 。",
+     "e": "Dear students, everyone who took part in the competition can collect a small present. Please come to the office next to the playground at noon on Friday.",
+     "q": "只有 得奖 的 人 才 有 礼物 。",
+     "qe": "Only the winners will get a present.",
+     "a": false
+    },
+    {
+     "s": "妈妈 来 看 我 ， 我 带 她 吃 了 三 天 城 里 的 美味 ， 她 最后 说 ： “ 还是 回家 吃 我 做 的 面条儿 吧 。 ”",
+     "e": "Mum came to see me, and for three days I took her to eat all the delicious things in town. In the end she said, \"Let's just go home and have my noodles.\"",
+     "q": "妈妈 更 喜欢 自己 做 的 面条儿 。",
+     "qe": "Mum prefers the noodles she makes herself.",
+     "a": true
+    }
+   ]
+  }
+ ]
+}
