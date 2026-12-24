@@ -4,17 +4,16 @@
 // Three layers: a WebGL sky (clouds with real parallax, lit), a 2D canvas (falling characters, the words streaming past),
 // and type in the DOM, scrubbed by the same clock so that holding a finger down freezes every part of the picture at once.
 // Clock: BEAT = 0.5 s (120 beats a minute). Every cue below sits on a beat, so music can be laid under it later.
+import { MARK, markSvg as mark, drawMark } from './replay-mark.js';
 import { nextOpens, markSeen } from './replay-data.js';
 import { sfx } from './sfx.js';
 // the composed score, when there is one (js/replay-score.js: open(ids), scene(id, at), hold(on), close()). The picture owns the clock.
 let score = null, scoreReady = null; import('./replay-score.js').then(m => { score = m; scoreReady?.(); }, () => {});
 const snd = f => { try { f(); } catch { /* the film never waits for sound */ } };
 export const BEAT = .5;
-const MARK = ['M22.5 12H41.5', 'M6 26H58', 'M31 26L16.9 46.9Q13.5 52 18.5 52H47.3A8.2 8.2 0 1 0 43.77 36.4A12.5 12.5 0 0 0 41.1 26'];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), sstep = (a, b, x) => { const t = clamp((x - a) / (b - a)); return t * t * (3 - 2 * t); }, mix = (a, b, t) => a + (b - a) * t;
 const outCubic = t => 1 - Math.pow(1 - clamp(t), 3), GB = (k, o) => new Date(k + 'T12:00').toLocaleDateString('en-GB', o);
-const mark = (at, cls = '', drop = '') => `<svg class="yr-mark ${cls}" viewBox="0 0 64 64" aria-hidden="true">${drop}${MARK.map((d, i) => `<path class="a draw" style="--at:${at + i * BEAT}${i === 2 ? ';--len:2.2s' : ''}" pathLength="1" d="${d}"/>`).join('')}</svg>`;
 const a = (at, html, cls = '', tag = 'p') => `<${tag} class="a ${cls}" style="--at:${at}">${html}</${tag}>`;
 const count = (n, at, dur = 1.5, suffix = '') => `<b class="num" data-n="${n}" data-at="${at}" data-dur="${dur}" data-s="${suffix}">0${suffix}</b>`;
 const ring = (p, at) => `<svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="53"/><circle class="a arc" style="--at:${at};--p:${p}" cx="60" cy="60" r="53" pathLength="100"/></svg>`;
@@ -23,8 +22,8 @@ const ring = (p, at) => `<svg viewBox="0 0 120 120" aria-hidden="true"><circle c
 // Each scene is its own shot: where the type sits, what the camera does (SHOT, below) and one idea nobody expects.
 export function scenes(s) {
   const m = s.month, list = [];
-  // a drop of ink falls and becomes the first stroke of the mark
-  list.push({ id: 'title', dur: 7, html: `${mark(.5, '', '<circle class="a rip" style="--at:.5" cx="22.5" cy="12" r="3"/><circle class="a drop" style="--at:0" cx="22.5" cy="12" r="2.875"/>')}${a(2.5, 'Yunhai Replay', 'yr-over')}${a(3, esc(m), 'yr-title trk', 'h2')}${a(3.5, s.year, 'yr-year num')}` });
+  // one full cloud, whose three pieces become the three strokes of the mark
+  list.push({ id: 'title', dur: 7, html: `${mark(.1)}${a(2.5, 'Yunhai Replay', 'yr-over')}${a(3, esc(m), 'yr-title trk', 'h2')}${a(3.5, s.year, 'yr-year num')}` });
   // the figure is built by falling characters; the camera then dives through it
   list.push({ id: 'words', dur: 7, fall: s.words, html: `${a(.5, `In ${esc(m)} you met`, 'yr-over')}<div class="yr-gap" role="img" aria-label="${s.words}"></div>${a(3.5, s.words === 1 ? 'new word' : 'new words', 'yr-big2')}${a(4.5, `${s.stops.toLocaleString()} ${s.stops === 1 ? 'stop' : 'stops'} finished along the way`, 'yr-sub num')}` });
   if (s.list.length >= 6) list.push({ id: 'stream', dur: 6, stream: 1, html: `${a(1, 'Some of them', 'yr-big2 ylow')}` });
@@ -48,7 +47,7 @@ export function scenes(s) {
   const lit = s.per.filter(p => p[1] > 0).length;
   list.push({ id: 'streak', dur: 6, html: `<div class="yr-dots" aria-hidden="true">${s.per.map(([, v], i) => `<i class="a ydot${v > 0 ? ' on' : ''}" style="--at:${(2.5 + i * 1.5 / s.per.length).toFixed(2)};--x:${((i * .618) % 1).toFixed(3)};--y:${(i / s.per.length).toFixed(3)}"></i>`).join('')}</div>${a(.5, 'Your longest run', 'yr-over')}<h2 class="a yr-fig" style="--at:2.5">${count(s.streak, 1, 1.5)}</h2>${a(2.5, s.streak === 1 ? 'day' : 'days in a row', 'yr-big2')}${a(4.5, `${lit} of ${s.len} days had Chinese in them`, 'yr-sub num')}` });
   // pulls all the way back: the month is one mark on a calm sea
-  list.push({ id: 'end', dur: 8, end: 1, html: `${mark(.5, 'sm')}${a(2, `That was ${esc(m)}.`, 'yr-title', 'h2')}${a(3, `The next Replay opens on ${nextOpens()}.`, 'yr-sub')}
+  list.push({ id: 'end', dur: 8, end: 1, html: `${mark(.1, 'sm')}${a(2, `That was ${esc(m)}.`, 'yr-title', 'h2')}${a(3, `The next Replay opens on ${nextOpens()}.`, 'yr-sub')}
     <div class="a yr-acts" style="--at:4"><button class="yr-btn main" data-do="share">Share</button><button class="yr-btn" data-do="again">Watch again</button><button class="yr-btn soft" data-do="close">Done</button></div>` });
   // fallback score when there is no composed one: the app's own Bright set, quiet, on the beat (js/sfx.js follows the sound switch)
   const SCORE = { title: [[.5, 'tap'], [1, 'tap'], [1.5, 'tap'], [3, 'match']], words: [[2, 'tap'], [2.5, 'tap'], [3, 'tap'], [4.5, 'right']], best: [[3, 'match']], avg: [[2.5, 'right']], skills: [[3, 'match'], [4, 'match']],
@@ -182,7 +181,7 @@ export function openReplay(stats) {
     ${stats.sample ? '<p class="yr-sample">Sample</p>' : ''}<p class="yr-hold" aria-hidden="true">Paused</p><p class="yr-hint">Tap to move on. Hold to pause.</p>`;
   document.body.append(root); document.documentElement.classList.add('yr-open');
   const $ = (q, r = root) => r.querySelector(q), $$ = (q, r = root) => [...r.querySelectorAll(q)], secs = $$('.yr-s'), segs = $$('.yr-bar b'), glc = $('.yr-gl'), cv = $('.yr-2d'), g = cv.getContext('2d');
-  const counts = secs.map(s => $$('[data-n]', s));
+  const marks = secs.map(s => s.querySelector('.yr-mark')), counts = secs.map(s => $$('[data-n]', s));
   const settle = secs.map(s => Math.max(...$$('.a', s).map(e => parseFloat(e.style.getPropertyValue('--at')) || 0)) + 2.6);
   const pans = secs.map(s => $('.yr-pan', s)), hint = $('.yr-hint');
   let W = 0, H = 0, dpr = 1, glScale = 1, S = null, T = 0, last = 0, raf = 0, held = false, target = null, cur = -1, layers = 3, slow = 0, frames = 0, parts = null, atlas = null, dead = false;
@@ -279,6 +278,7 @@ export function openReplay(stats) {
     if (pans[i]) shot(sc, pans[i], calm ? (sc.id === 'best' ? 3.1 : 4.6) : local);
     // the clock is handed to the type only while something in the scene is still arriving: after that the scene costs nothing
     const tt = calm ? 99 : Math.min(local, settle[i]); if (tt !== sec._t) { sec._t = tt; sec.style.setProperty('--t', tt.toFixed(3)); } sec.style.opacity = calm ? 1 : (inn * (1 - out)).toFixed(3); sec.style.transform = calm ? '' : `translate3d(0,${(out * out * 120 - (1 - inn) * 26).toFixed(1)}px,0) scale(${(1 - .05 * out).toFixed(4)})`;
+    if (marks[i]) drawMark(marks[i], calm ? 99 : local - marks[i].dataset.at);
     for (const el of counts[i]) { const k = calm ? 1 : outCubic((local - el.dataset.at) / el.dataset.dur), v = Math.round(el.dataset.n * k).toLocaleString() + el.dataset.s; if (el.textContent !== v) el.textContent = v; }
     segs.forEach((b, j) => { b.style.transform = `scaleX(${j < i ? 1 : j > i ? 0 : clamp(local / sc.dur).toFixed(4)})`; });
     g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, cv.width, cv.height);
