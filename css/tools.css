@@ -50,7 +50,7 @@
 .tq{display:grid;gap:16px}.task{font-size:var(--t-xl);letter-spacing:-.03em}
 .thear{display:flex;align-items:center;justify-content:center;gap:14px;padding:4px 0 2px}.thear.flat{padding:0}
 .tools .round.big{width:76px;height:76px;font-size:30px}.tools .round.on .ic{animation:s-puls .7s ease-in-out infinite alternate}
-.tslow,.tspd{min-width:52px;height:44px;padding:0 12px;border-radius:var(--r-full);background:var(--fill);font-size:var(--t-sm);font-weight:500;color:var(--ink2)}.tslow:active,.tspd:active{background:var(--fill2)}
+.tslow,.tspd{min-width:52px;height:44px;padding:0 12px;border-radius:var(--r-full);background:var(--fill);font-size:var(--t-sm);font-weight:500;color:var(--ink2)}.tslow:active,.tspd:active{background:var(--fill2)}.tspd{width:68px;padding:0;text-align:center}
 .tools .opts{margin-top:4px}.tools .opts button:disabled{color:inherit}
 .tfb{scroll-margin-bottom:128px;display:grid;gap:14px;margin-top:18px;padding:18px;border-radius:var(--r-lg);background:var(--card);box-shadow:var(--sh-1);animation:tup var(--d-base) var(--ease)}@keyframes tup{from{opacity:0;translate:0 10px}}
 .tfbt{display:flex;align-items:center;gap:8px;font-size:var(--t-md)}.tfbt b{font-weight:500}.tfbt .ic{width:22px;height:22px}.tfb.ok .tfbt{color:var(--good)}.tfb.no .tfbt{color:var(--bad)}
@@ -114,7 +114,7 @@
 .tpad{width:min(290px,74vw,40vh)}.tink{position:absolute;inset:0;cursor:crosshair}.tpadrow{display:flex;justify-content:center;gap:10px}.twrite .tres{min-height:24px}
 
 /* match */
-.tmhead{display:grid;justify-items:center;gap:2px;margin-bottom:16px}.tclock{font-size:var(--t-3xl);line-height:1;font-weight:500;letter-spacing:-.04em}
+.tmhead{display:grid;justify-items:center;gap:2px;margin-bottom:16px}.tclock{font-size:var(--t-3xl);line-height:1;font-weight:500;letter-spacing:-.04em;min-width:4.2em;text-align:center}
 .tpairs{display:grid;grid-template-columns:1fr 1.25fr;gap:10px}.tpairs>div{display:grid;gap:10px;grid-auto-rows:1fr}
 .tpairs button{min-height:64px;padding:8px 12px;border-radius:var(--r-md);background:var(--solid);box-shadow:var(--sh-2);font-size:15px;line-height:1.25;transition:transform var(--d-base) var(--spring-soft),opacity var(--d-base),box-shadow var(--d-fast)}
 .tpairs .tpl{font:400 calc(23px*var(--z))/1.2 var(--zh)}.tpairs button:active{transform:scale(.96)}.tpairs .sel{box-shadow:0 0 0 2px var(--ink),var(--sh-2)}
@@ -133,3 +133,10 @@
 /* the microphone stays under the thumb however long the sentence is */
 @media(max-width:899px){.tmicw:not(.small){position:sticky;bottom:max(14px,env(safe-area-inset-bottom));z-index:2;justify-self:center}.tmicw:not(.small) .tmic{width:72px;height:72px}}
 @media(max-width:899px) and (max-height:800px){.tools:has(.tmicw) .tbox h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.tools:has(.tmicw) .tcard{padding-block:14px}.tools:has(.tmicw) .tprog{margin-bottom:12px}}
+
+/* The answer rises from the bottom edge over the page: the question and the choices stay exactly where they were, and Next is always
+   in the same place under the thumb. The page can still be scrolled to see what is underneath. */
+.tin :not(.tqs)>.tfb{position:sticky;bottom:max(12px,env(safe-area-inset-bottom));z-index:3;max-height:72dvh;overflow:auto;overscroll-behavior:contain;padding-bottom:0;background:light-dark(#fff,#222225);box-shadow:0 0 0 .5px light-dark(#0000000f,#ffffff24),var(--sh-4);animation:trise .28s var(--ease)}
+.tin :not(.tqs)>.tfb>.tnext{position:sticky;bottom:18px;margin-bottom:18px}
+@keyframes trise{from{translate:0 calc(100% + 20px)}}
+@media(prefers-reduced-motion:reduce){.tin :not(.tqs)>.tfb{animation:none}}

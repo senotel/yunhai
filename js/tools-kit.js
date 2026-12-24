@@ -117,7 +117,7 @@ export function round(box, { tool, n, ask, again, done, still = false, label = o
       const fb = $('.tfb', box); fb.hidden = false; fb.classList.add(ok ? 'ok' : 'no');
       fb.innerHTML = `<p class="tfbt">${icon(ok ? 'yes' : 'no')}<b>${label(!!ok)}</b></p>${html}<button class="btn main wide tnext">${i + 1 < n ? 'Next' : 'See the result'}</button>`;
       $('.tnext', fb).onclick = () => { stop(); i++; next(); };
-      requestAnimationFrame(() => fb.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }));
+      if (still) requestAnimationFrame(() => fb.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }));   // elsewhere it rises over the page (css/tools.css) and nothing under it moves
     });
     if (!still) scrollTo(0, 0);
   };
