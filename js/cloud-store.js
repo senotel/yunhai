@@ -11,16 +11,16 @@ for (const k of ['stars', 'known']) if (!C[k] || typeof C[k] !== 'object') C[k] 
 export const keep = () => { try { mem?.setItem(KEY, JSON.stringify(C)); } catch { /* storage may be blocked: it lasts until the page closes */ } };
 
 /* ---------- translator ---------- */
-const same = (a, b) => a.text.trim().toLowerCase() === b.text.trim().toLowerCase() && a.mode === b.mode;
+const same = (a, b) => a.text.trim().toLowerCase() === b.text.trim().toLowerCase() && a.mode === b.mode && (a.sense || '') === (b.sense || '');
 // newest first, one entry for the same words in the same mode, at most 60
 export function remember(item, now = Date.now()) {
-  const it = { text: item.text.trim(), mode: item.mode, zh: item.zh || '', t: now };
+  const it = { text: item.text.trim(), mode: item.mode, zh: item.zh || '', t: now, ...(item.sense ? { sense: item.sense } : {}) };
   if (!it.text) return C.hist;
   C.hist = [it, ...C.hist.filter(x => !same(x, it))].slice(0, 60); keep(); return C.hist;
 }
 export const isSaved = it => C.saved.some(x => same(x, it));
 export function toggleSaved(item, now = Date.now()) {
-  const it = { text: item.text.trim(), mode: item.mode, zh: item.zh || '', t: now }, on = !isSaved(it);
+  const it = { text: item.text.trim(), mode: item.mode, zh: item.zh || '', t: now, ...(item.sense ? { sense: item.sense } : {}) }, on = !isSaved(it);
   C.saved = on ? [it, ...C.saved].slice(0, 200) : C.saved.filter(x => !same(x, it)); keep(); return on;
 }
 export const clearHistory = () => { C.hist = []; keep(); };

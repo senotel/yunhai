@@ -128,8 +128,12 @@ export function wordsIn(text, has) {
 function knownPage() {
   let q = '';
   const has = w => !!H?.level.has(w) || !!D.byWord[w], on = w => isKnown(K, w, H?.level);
-  const head = () => { const V = vocab(); return `${V.total.toLocaleString()} ${V.total === 1 ? 'word' : 'words'} in your vocabulary${V.added ? `, ${V.added.toLocaleString()} added by you` : ''}`; };
-  const levels = () => LV.map(([lv, name]) => { const ws = H?.by[lv] || [], n = ws.filter(on).length, all = (K.lv[lv] || 0) > 0; return `<li><button data-lv="${lv}" role="switch" aria-checked="${all}"><span><b>${name}</b><small class="num">${all && n < ws.length ? `${n.toLocaleString()} of ${ws.length.toLocaleString()} words, some taken back` : `${ws.length.toLocaleString()} words`}</small></span><i class="switch"></i></button></li>`; }).join('');
+  // always two short lines, each with its own place: a press changes the numbers and nothing moves
+  const head = () => { const V = vocab(); return `<b>${V.total.toLocaleString()} ${V.total === 1 ? 'word' : 'words'} in your vocabulary</b><span>${V.added ? V.added.toLocaleString() : 'None'} added by you</span>`; };
+  const many = (n, all, of) => all && n < of ? `${n.toLocaleString()} of ${of.toLocaleString()} words` : `${of.toLocaleString()} words`;
+  // the list is written once; after that only the switches and the numbers change
+  const paintLv = () => { const ul = $('.pk-lv'); if (!H) return; if (!$('[data-lv]', ul)) { ul.innerHTML = levels(); return; } $$('[data-lv]', ul).forEach(b => { const ws = H.by[b.dataset.lv] || [], all = (K.lv[b.dataset.lv] || 0) > 0; b.setAttribute('aria-checked', all); $('small', b).textContent = many(ws.filter(on).length, all, ws.length); }); };
+  const levels = () => LV.map(([lv, name]) => { const ws = H?.by[lv] || [], n = ws.filter(on).length, all = (K.lv[lv] || 0) > 0; return `<li><button data-lv="${lv}" role="switch" aria-checked="${all}"><span><b>${name}</b><small class="num">${many(n, all, ws.length)}</small></span><i class="switch"></i></button></li>`; }).join('');
   const found = () => {
     const s = q.trim(), b = bare(s); if (!s) return '';
     const hits = (H?.rows || []).filter(r => /[\u3400-\u9fff]/.test(s) ? r.w.includes(s) : b && r.b.startsWith(b)).sort((a, c) => a.w.length - c.w.length || LV.findIndex(l => l[0] === a.lv) - LV.findIndex(l => l[0] === c.lv)).slice(0, 40);
@@ -144,9 +148,9 @@ function knownPage() {
     <p class="fine">Turn on every level you have finished elsewhere. You can still take single words back by searching for them.</p>
     <h3>Paste a list</h3><section class="card pk-paste"><textarea rows="4" placeholder="你好 谢谢 朋友 …" aria-label="Chinese words, in any layout" lang="zh-CN"></textarea><button class="btn main wide" disabled>Add these words</button><p class="fine">From a spreadsheet, a notes app or another course. Only the Chinese is read; pinyin and English are ignored.</p></section></div>`;
   const res = $('.pk-res'), sumEl = $('.pk-sum'), ta = $('.pk-paste textarea'), go = $('.pk-paste .btn');
-  const paint = () => { sumEl.textContent = head(); if (H) $('.pk-lv').innerHTML = levels(); res.innerHTML = found(); res.hidden = !q.trim(); };
+  const paint = () => { sumEl.innerHTML = head(); paintLv(); res.innerHTML = found(); res.hidden = !q.trim(); };
   $('.pk-find input').oninput = e => { q = e.target.value; res.innerHTML = found(); res.hidden = !q.trim(); };
-  res.onclick = e => { const b = e.target.closest('[data-w]'); if (!b) return; const w = b.dataset.w, to = !on(w); setKnown(K, w, to); keepKnown(); b.setAttribute('aria-checked', to); sumEl.textContent = head(); if (H) $('.pk-lv').innerHTML = levels(); navigator.vibrate?.(8); };
+  res.onclick = e => { const b = e.target.closest('[data-w]'); if (!b) return; const w = b.dataset.w, to = !on(w); setKnown(K, w, to); keepKnown(); b.setAttribute('aria-checked', to); sumEl.innerHTML = head(); paintLv(); navigator.vibrate?.(8); };
   $('.pk-lv').onclick = e => {
     const b = e.target.closest('[data-lv]'); if (!b || !H) return; const lv = b.dataset.lv, to = !((K.lv[lv] || 0) > 0), was = JSON.stringify(K);
     setLevel(K, lv, to, H.by[lv]); keepKnown(); paint(); navigator.vibrate?.(8);

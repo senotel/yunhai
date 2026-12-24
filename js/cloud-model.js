@@ -3,7 +3,9 @@
 // TODAY   the answer comes from worked examples written by hand (data/cloud-examples.json): each English line in all eight modes,
 //         with pinyin and a note on what changed and why. Anything else gets an honest "opens soon", never a made-up line.
 // LATER   set config.endpoint to the server. translate() then POSTs { text, mode, from, to } and expects
-//         { t: string[], p: string[], note: string } (words, their pinyin with '' for punctuation, why this wording).
+//         { t: string[], p: string[], note: string, meaning?: { ask, options: [{ id, label, zh }], sense } | { alt, zh } }
+//         (words, their pinyin with '' for punctuation, why this wording, and only where the line can mean more than one thing: what
+//         else it may mean). One mode is asked for at a time, and only when it is chosen; `sense` carries the meaning the learner picked.
 //         Nothing else in the app needs to change. The examples stay as the instant, offline answers.
 export const config = { endpoint: '', timeout: 20000 };
 export const MODES = [
@@ -44,17 +46,20 @@ const shape = (text, mode, r, extra) => ({ ok: true, text, mode, t: r.t, p: r.p,
 
 // -> { ok: true, text, mode, t, p, zh, note, source: 'example' | 'server', id }
 //    { ok: false, reason: 'empty' | 'soon' | 'language' | 'offline', message, near: example[] }
-export async function translate({ text, mode = 'natural', from = 'en', to = 'zh' }, { examples, fetch: f = globalThis.fetch } = {}) {
+export async function translate({ text, mode = 'natural', from = 'en', to = 'zh', sense = '' }, { examples, fetch: f = globalThis.fetch } = {}) {
   text = String(text || '').trim();
   if (!MODES.some(m => m[0] === mode)) mode = 'natural';
   if (!text) return { ok: false, reason: 'empty', message: '', near: [] };
   if (from !== 'en' || to !== 'zh') return { ok: false, reason: 'language', message: 'This pair opens soon. English to Chinese is ready now.', near: [] };
   const all = examples || EX || await loadExamples(), hit = match(text, all);
-  if (hit) return shape(text, mode, hit.m[mode], { source: 'example', id: hit.id });
+  if (hit) {
+    const S = hit.senses, one = S && (S.list.find(x => x.id === sense) || S.list[0]);
+    return shape(text, mode, (one || hit).m[mode], { source: 'example', id: hit.id, ...(one ? { sense: one.id, meaning: { ask: S.ask, options: S.list.map(x => ({ id: x.id, label: x.label, zh: x.m[mode].t.join('') })) } } : hit.alt ? { meaning: { alt: hit.alt.n, zh: hit.alt.t.join(''), t: hit.alt.t, p: hit.alt.p } } : {}) });
+  }
   if (config.endpoint) {
     try {
       const ctl = new AbortController(), timer = setTimeout(() => ctl.abort(), config.timeout);
-      const r = await f(config.endpoint, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ text, mode, from, to }), signal: ctl.signal });
+      const r = await f(config.endpoint, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ text, mode, from, to, ...(sense ? { sense } : {}) }), signal: ctl.signal });
       clearTimeout(timer);
       if (!r.ok) throw new Error('translate ' + r.status);
       const d = await r.json();

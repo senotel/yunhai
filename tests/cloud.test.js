@@ -21,7 +21,7 @@ test('eight modes, Natural first, each with one line saying what it does', () =>
 });
 test('about twelve worked examples, each in all eight modes, each mode truly different', () => {
   assert.ok(EX.examples.length >= 12);
-  for (const e of EX.examples) {
+  for (const e of EX.examples.flatMap(e => e.senses ? e.senses.list.map(x => ({ ...x, id: e.id + '.' + x.id })) : [e])) {
     const seen = new Set();
     for (const [id] of MODES) {
       const r = e.m[id]; assert.ok(r, `${e.id} lacks ${id}`);
@@ -37,10 +37,16 @@ test('about twelve worked examples, each in all eight modes, each mode truly dif
 test('translate answers an example however it is typed, in the mode asked', async () => {
   const o = { examples: EX.examples };
   const a = await translate({ text: "  sorry i'm late, the traffic was terrible ", mode: 'casual' }, o);
-  assert.equal(a.ok, true); assert.equal(a.source, 'example'); assert.equal(a.zh, EX.examples[0].m.casual.t.join('')); assert.ok(a.note);
+  assert.equal(a.ok, true); assert.equal(a.source, 'example'); assert.equal(a.zh, EX.examples.find(e => e.id === 'late').m.casual.t.join('')); assert.ok(a.note);
   const b = await translate({ text: 'I am really tired today.' }, o); assert.equal(b.ok, true); assert.equal(b.mode, 'natural');
   const c = await translate({ text: 'Thank you so much for your hlep', mode: 'formal' }, o); assert.equal(c.ok, true, 'one slip of the finger is forgiven');
   assert.equal((await translate({ text: 'I miss my hometown.', mode: 'nonsense' }, o)).mode, 'natural');
+});
+test('a line with more than one meaning says so, and the meaning can be chosen', async () => {
+  const o = { examples: EX.examples }, a = await translate({ text: "I'm dying" }, o);
+  assert.equal(a.zh, '我快笑死了。'); assert.deepEqual(a.meaning.options.map(x => x.zh), ['我快笑死了。', '我快累死了。', '我快不行了。']); assert.equal(a.sense, 'laugh');
+  const b = await translate({ text: "I'm dying", sense: 'danger', mode: 'technical' }, o); assert.equal(b.zh, '我目前有生命危险。'); assert.equal(b.sense, 'danger');
+  assert.ok((await translate({ text: 'We need to finish this by Friday.' }, o)).meaning.alt); assert.equal((await translate({ text: 'I miss my hometown.' }, o)).meaning, undefined, 'a clear line gets no note');
 });
 test('free text is never faked: it gets a short, positive line and the ready examples', async () => {
   const r = await translate({ text: 'Where is the nearest hospital?' }, { examples: EX.examples });

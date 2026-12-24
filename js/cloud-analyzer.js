@@ -42,7 +42,7 @@ function page() {
     <div class="aout" aria-live="polite"></div>
     <div class="cbar"><button class="btn main wide ado" disabled>Analyze</button></div></div>`;
   const input = $('#ain'), out = $('.aout'), go = $('.ado'), clr = $('.cclr'); let shown = '';
-  const grow = () => { input.style.height = 'auto'; input.style.height = Math.min(220, input.scrollHeight) + 'px'; clr.hidden = !input.value; const v = input.value.trim(); go.disabled = !v || v === shown; go.hidden = !!v && v === shown; };
+  const grow = () => { input.style.height = 'auto'; input.style.height = Math.min(220, input.scrollHeight) + 'px'; clr.hidden = !input.value; const v = input.value.trim(); go.disabled = !v || v === shown; go.classList.toggle('rest', !!v && v === shown); };
   const run = async () => {
     const text = input.value.trim(); hidePop(); if (!text) return;
     let lex; try { lex = await loadLex(); } catch { out.innerHTML = '<div class="card tfail"><p>The word list did not load. Check your connection.</p><button class="btn main small">Try again</button></div>'; $('button', out).onclick = run; return; }

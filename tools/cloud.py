@@ -172,10 +172,12 @@ def text(d=None):
                 w, py, *_ = l.split('\t'); C[w] = (py,)
     src = R('content/cloud-translator.json'); out = {'modes': src['modes'], 'examples': []}
     for e in src['examples']:
-        m = {}
-        for k, (zh, note) in e['m'].items():
-            t, p = tokens(zh, H, C); m[k] = {'t': t, 'p': p, 'n': note}
-        out['examples'].append({'id': e['id'], 'label': e['label'], 'en': e['en'], 'm': m})
+        def modes(src): return {k: dict(zip('tp', tokens(zh, H, C)), n=note) for k, (zh, note) in src.items()}
+        o = {'id': e['id'], 'label': e['label'], 'en': e['en']}
+        if 'senses' in e: o['senses'] = {'ask': e['senses']['ask'], 'list': [{'id': x['id'], 'label': x['label'], 'm': modes(x['m'])} for x in e['senses']['list']]}
+        else: o['m'] = modes(e['m'])
+        if 'alt' in e: o['alt'] = dict(zip('tp', tokens(e['alt'][1], H, C)), n=e['alt'][0])
+        out['examples'].append(o)
     W('data/cloud-examples.json', out)
     p = os.path.join(ROOT, 'content/cloud-explorer.json')
     if os.path.exists(p):
