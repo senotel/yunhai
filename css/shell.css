@@ -157,3 +157,8 @@
 .page.me::after{content:"";display:block;width:64px;height:64px;margin:44px auto 0}
 @media(prefers-reduced-motion:reduce){.end::before{animation:none}}
 @media(min-width:900px){.yh,.page.me::after{display:none}.tbar-r:empty{background:none}.brand{gap:9px;font-size:26px;letter-spacing:-.05em;z-index:9}.brand .ymk{width:48px;height:48px}}
+
+/* the chapter's open question (js/hooks.js) */
+.hookq{margin:0;font-size:var(--t-lg);font-weight:500;line-height:1.25;letter-spacing:-.02em;text-wrap:balance}
+.leads{margin:0;font-size:var(--t-base);line-height:1.5;color:var(--muted)}@media(max-height:780px){.is-lead .hero-pic .photo{aspect-ratio:16/8.4}}
+.hookb{width:100%;margin:20px 0 4px;padding:18px 20px;border-radius:var(--r-lg);background:var(--card);box-shadow:var(--sh-1);text-align:left}.hookb small{font-size:var(--t-sm);color:var(--muted)}.hookb p{margin:4px 0 0;font-size:var(--t-md);font-weight:500;line-height:1.35;color:var(--ink);text-wrap:balance}

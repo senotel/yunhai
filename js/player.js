@@ -1,3 +1,4 @@
+import { hook, open as openQ } from './hooks.js';
 import { state, save, countReview, setOption, stopDone } from './store.js';
 import { speak, stop, canListen, listen, warm } from './audio.js';
 import { chime, sfx, sfxReset } from './sfx.js';
@@ -368,7 +369,7 @@ function keypad(st, w, el, foot, blank, done) {
 
 const STEPS = {
   lead(st, w, el, foot) {
-    el.innerHTML = `<div class="hero-pic">${photo(run.unit.lead.pic)}</div><div class="intro">${kick(`Chapter ${run.u.i + 1}`)}<h1>${esc(run.u.en)}</h1><p class="sub" lang="zh-CN">${esc(run.u.zh)}</p></div><p class="lead">${esc(run.unit.lead.en)}</p>${run.unit.lead.last ? `<p class="lastl">${esc(run.unit.lead.last)}</p>` : ''}`;
+    el.innerHTML = `<div class="hero-pic">${photo(run.unit.lead.pic)}</div><div class="intro">${kick(`Chapter ${run.u.i + 1}`)}<h1>${esc(run.u.en)}</h1><p class="sub" lang="zh-CN">${esc(run.u.zh)}</p></div>${hook(run.u.id) ? `<p class="hookq">${esc(hook(run.u.id))}</p>` : run.unit.lead.last ? `<p class="lastl">${esc(run.unit.lead.last)}</p>` : ''}<p class="leads">${esc(run.unit.lead.en)}</p>`;
     cont(foot, 'Start');
   },
   // Meeting a word: the character first, its sound, what it means, then the word at work (with a picture when the unit has one for it)
@@ -766,12 +767,13 @@ export function finish(r) {
   const low = !medal && r.asked > 0 && score < 60, lost = (r.missed || []).filter(k => D.byKey[k]).length;
   const n = r.deck ? r.n ?? D.words.filter(w => w.u === r.u.id).length : 0, big = low || medal || !r.asked && !r.deck ? '' : `<p class="fig num"><span data-to="${r.deck ? n : score}">${r.deck ? n : score}</span>${r.deck ? '' : '<small>%</small>'}</p>`;
   const stats = [r.asked && medal ? stat(score, 'Accuracy', '%') : '', taught.length ? stat(taught.length, taught.length === 1 ? 'New word' : 'New words') : '', stat(days, 'Day streak'), '<div><b class="num">+10</b><span>XP</span></div>'].filter(Boolean);
+  const still = r.deck || low || !r.node || !r.u ? '' : openQ(r.u.id, medal ? 'chapter' : 'stop', nx && !same ? nx.split('.')[0] : '', !!state.done[r.u.id + '.s'] || r.node.type === 'story');
   main.innerHTML = `<div class="play end">${medal ? `<div class="won">${medalOf(r.u, 'xl')}</div>` : `<p class="kick">${esc(nodeTitle(r.u, r.node))} · ${esc(r.u.en)}</p>${big}`}
     <h1${big || medal ? '' : ' class="solo"'}>${medal ? 'Chapter complete' : low ? lost ? `${lost} word${lost === 1 ? '' : 's'} to look at again` : 'Worth one more go' : r.deck ? `Card${n === 1 ? '' : 's'} reviewed` : score >= 90 ? 'Sharp work' : `${esc(r.node.t)} complete`}</h1>${medal ? `<p class="lead">You earned the ${esc(r.u.en)} medal.</p>` : low ? `<p class="lead lowl">${lost ? 'They come back in your next stops and in your cards, sooner than the rest.' : 'Going through this stop once more will help it stay.'}<small class="num">${r.right} of ${r.asked} right first time</small></p>` : ''}
-    <div class="score">${stats.join('')}</div>${quicker >= 5 ? `<p class="pace num">${icon('bolt')}Second time through: ${quicker}% quicker</p>` : ''}
+    <div class="score">${stats.join('')}</div>${still ? `<div class="hookb"><small>${medal ? 'Next chapter' : 'Still open'}</small><p>${esc(still)}</p></div>` : ''}${quicker >= 5 ? `<p class="pace num">${icon('bolt')}Second time through: ${quicker}% quicker</p>` : ''}
     ${rest ? `<div class="rest"><i class="sq">${icon('clock')}</i><div><b>A good place to stop for today</b><p>Words settle while you sleep, so four stops a day is plenty. The next one stays open whenever you want it.</p>${due ? `<a class="lit" href="#cards">Review ${due} due card${due === 1 ? '' : 's'} instead${icon('right')}</a>` : ''}</div></div>` : ''}
     ${ks.length ? `<h3>${taught.length ? 'Words you met' : 'Worth another look'}</h3><ul class="recap card">${ks.map(k => D.byKey[k]).filter(Boolean).map(recapRow).join('')}</ul>${taught.length ? '<p class="stopl">They are in your flash cards now.</p>' : ''}` : ''}</div>
-    <footer class="foot endf"><a class="btn main go" href="#learn">Done</a>${low ? `<button class="btn soft re1">Go again${icon('redo')}</button>` : nx ? `<a class="btn soft" href="#${nx}" aria-label="${same ? `Next: ${esc(nn.t)}` : 'Start the next chapter'}">Next${icon('right')}</a>` : ''}</footer>`;
+    <footer class="foot endf">${nx && !low && !rest ? `<a class="btn main go" href="#${nx}" aria-label="${same ? `Next: ${esc(nn.t)}` : 'Start the next chapter'}">Next${icon('right')}</a><a class="btn soft" href="#learn">Done</a>` : `<a class="btn main go" href="#learn">Done</a>`}${nx && !low && !rest ? '' : low ? `<button class="btn soft re1">Go again${icon('redo')}</button>` : nx ? `<a class="btn soft" href="#${nx}" aria-label="${same ? `Next: ${esc(nn.t)}` : 'Start the next chapter'}">Next${icon('right')}</a>` : ''}</footer>`;
   if (!calm()) $$('[data-to]', main).forEach(el => {
     const to = +el.dataset.to, t0 = performance.now() + 380, tick = t => { const k = Math.min(1, Math.max(0, (t - t0) / 700)); el.textContent = Math.round(to * (1 - (1 - k) ** 3)); if (k < 1 && el.isConnected) requestAnimationFrame(tick); };
     el.textContent = 0; requestAnimationFrame(tick);
