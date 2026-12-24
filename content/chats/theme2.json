@@ -243,6 +243,40 @@
    "id": "1b",
    "chats": [
     {
+     "a": "你 下楼 做 什么 ？",
+     "ae": "What are you going downstairs for?",
+     "b": "我 去 取 一 个 包裹 。",
+     "be": "I'm going to collect a parcel.",
+     "x": [
+      "包裹 里 全 是 吃 的 。",
+      "我 昨天 给 妈妈 寄 了 包裹 。"
+     ],
+     "q": "Why is the speaker going downstairs?",
+     "o": [
+      "To collect a parcel",
+      "To post a parcel",
+      "To buy some food"
+     ],
+     "h": 0
+    },
+    {
+     "a": "你 的 头发 怎么 变 短 了 ？",
+     "ae": "Why is your hair shorter?",
+     "b": "我 昨天 去 剪 头发 了 。",
+     "be": "I went for a haircut yesterday.",
+     "x": [
+      "我 的 头发 太 长 了 。",
+      "我 觉得 长 头发 更 好看 。"
+     ],
+     "q": "What did the speaker do yesterday?",
+     "o": [
+      "Had a haircut",
+      "Washed their hair",
+      "Bought a hat"
+     ],
+     "h": 0
+    },
+    {
      "a": "你 的 包裹 怎么 还 没 拆 ？",
      "ae": "Why haven't you opened your parcel yet?",
      "b": "我 找 不 到 剪刀 了 。",
@@ -256,7 +290,8 @@
       "Scissors",
       "A knife",
       "A key"
-     ]
+     ],
+     "h": 0
     },
     {
      "a": "这些 新 书 放 在 哪儿 好 ？",
@@ -272,7 +307,8 @@
       "Next to the desk",
       "On top of the desk",
       "Next to the bookshelf"
-     ]
+     ],
+     "h": 0
     },
     {
      "a": "你 看见 我 的 钥匙 了 吗 ？",
@@ -288,7 +324,8 @@
       "In a coat pocket",
       "In a trouser pocket",
       "Under a coat"
-     ]
+     ],
+     "h": 0
     },
     {
      "a": "你 妹妹 的 头发 是 谁 剪 的 ？",
@@ -304,39 +341,25 @@
       "She did it herself",
       "Her sister did it",
       "A hairdresser did it"
-     ]
+     ],
+     "h": 0
     },
     {
-     "a": "你 今天 怎么 又 迟到 了 ？",
-     "ae": "Why are you late again today?",
-     "b": "我 没 听见 闹钟 响 。",
-     "be": "I didn't hear the alarm clock ring.",
+     "a": "我 来 了 三 次 ， 你 怎么 都 没 开门 ？",
+     "ae": "I came three times. Why didn't you open the door?",
+     "b": "我 睡着 了 ， 没 听见 铃 响 。",
+     "be": "I was asleep and didn't hear the bell.",
      "x": [
-      "我 的 闹钟 是 新 买 的 。",
-      "闹钟 一 响 我 就 起床 了 。"
+      "我 听见 铃 响 就 去 开门 了 。",
+      "我 家 的 门 是 红色 的 。"
      ],
-     "q": "Why was the speaker late?",
+     "q": "Why did nobody open the door?",
      "o": [
-      "They didn't hear the alarm",
-      "They forgot to set the alarm",
-      "Their alarm clock broke"
-     ]
-    },
-    {
-     "a": "你 怎么 感冒 了 ？ 昨晚 没 睡 好 ？",
-     "ae": "How did you catch a cold? Did you sleep badly last night?",
-     "b": "被子 太 薄 ， 我 冻 醒 了 。",
-     "be": "The quilt was too thin, and I woke up freezing.",
-     "x": [
-      "被子 很 厚 ， 我 睡 得 特别 好 。",
-      "床单 是 昨天 刚 换 的 。"
+      "They didn't hear the bell",
+      "They were out",
+      "The bell was broken"
      ],
-     "q": "What was wrong last night?",
-     "o": [
-      "The quilt was too thin",
-      "The quilt was too heavy",
-      "The sheet was too thin"
-     ]
+     "h": 1
     },
     {
      "a": "昨天 的 作业 你 写 完 了 吗 ？",
@@ -352,7 +375,59 @@
       "By staying up late",
       "By getting up early",
       "By asking a classmate"
-     ]
+     ],
+     "h": 1
+    },
+    {
+     "a": "你 怎么 感冒 了 ？ 昨晚 没 睡 好 ？",
+     "ae": "How did you catch a cold? Did you sleep badly last night?",
+     "b": "被子 太 薄 ， 我 冻 醒 了 。",
+     "be": "The quilt was too thin, and I woke up freezing.",
+     "x": [
+      "被子 很 厚 ， 我 睡 得 特别 好 。",
+      "床单 是 昨天 刚 换 的 。"
+     ],
+     "q": "What was wrong last night?",
+     "o": [
+      "The quilt was too thin",
+      "The quilt was too heavy",
+      "The sheet was too thin"
+     ],
+     "h": 1
+    },
+    {
+     "a": "刚才 是 谁 按 铃 ？",
+     "ae": "Who rang the bell just now?",
+     "b": "是 邻居 ， 他 来 还 剪刀 。",
+     "be": "The neighbour. He came to return the scissors.",
+     "x": [
+      "上课 铃 已经 响 了 。",
+      "我 按 了 三 次 铃 。"
+     ],
+     "q": "Why did the neighbour come?",
+     "o": [
+      "To return the scissors",
+      "To borrow the scissors",
+      "To bring a parcel"
+     ],
+     "h": 1
+    },
+    {
+     "a": "你 今天 怎么 又 迟到 了 ？",
+     "ae": "Why are you late again today?",
+     "b": "我 没 听见 闹钟 响 。",
+     "be": "I didn't hear the alarm clock ring.",
+     "x": [
+      "我 的 闹钟 是 新 买 的 。",
+      "闹钟 一 响 我 就 起床 了 。"
+     ],
+     "q": "Why was the speaker late?",
+     "o": [
+      "They didn't hear the alarm",
+      "They forgot to set the alarm",
+      "Their alarm clock broke"
+     ],
+     "h": 1
     },
     {
      "a": "这 双 拖鞋 是 给 谁 准备 的 ？",
@@ -368,7 +443,25 @@
       "Visiting friends",
       "Visiting relatives",
       "The speaker's flatmate"
-     ]
+     ],
+     "h": 1
+    },
+    {
+     "a": "外面 真 冷 ， 我 的 手 都 冻 红 了 。",
+     "ae": "It's really cold outside. My hands have gone red.",
+     "b": "快 把 手 放 进 口袋 里 吧 。",
+     "be": "Put your hands in your pockets, quick.",
+     "x": [
+      "我 的 口袋 里 没有 钱 。",
+      "今天 比 昨天 暖和 。"
+     ],
+     "q": "What should the first speaker do?",
+     "o": [
+      "Put their hands in their pockets",
+      "Put on some gloves",
+      "Wash their hands"
+     ],
+     "h": 1
     }
    ],
    "says": [
@@ -456,22 +549,6 @@
    "id": "2a",
    "chats": [
     {
-     "a": "楼上 怎么 天天 都 这么 响 ？",
-     "ae": "Why is it so noisy upstairs every day?",
-     "b": "他们 家 正在 装修 房子 。",
-     "be": "They're doing up their flat.",
-     "x": [
-      "他们 家 去年 就 装修 完 了 。",
-      "楼上 的 房子 比 我们 家 大 。"
-     ],
-     "q": "What are the people upstairs doing?",
-     "o": [
-      "Doing up their flat",
-      "Moving out of their flat",
-      "Holding parties"
-     ]
-    },
-    {
      "a": "你 看 ， 这 张 画 挂 得 怎么样 ？",
      "ae": "Look, how does this picture hang?",
      "b": "有点儿 斜 ， 左边 再 高 一点儿 。",
@@ -485,7 +562,42 @@
       "It isn't straight",
       "It's hung too high",
       "It's on the wrong wall"
-     ]
+     ],
+     "h": 0
+    },
+    {
+     "a": "这 张 照片 贴 在 哪儿 好 ？",
+     "ae": "Where should I stick this photo?",
+     "b": "贴 在 门 旁边 的 墙 上 吧 。",
+     "be": "Stick it on the wall next to the door.",
+     "x": [
+      "这 张 照片 是 去年 照 的 。",
+      "墙 上 的 画 是 我 画 的 。"
+     ],
+     "q": "Where should the photo go?",
+     "o": [
+      "On the wall by the door",
+      "On the door",
+      "On the bookshelf"
+     ],
+     "h": 0
+    },
+    {
+     "a": "楼上 怎么 天天 都 这么 响 ？",
+     "ae": "Why is it so noisy upstairs every day?",
+     "b": "他们 家 正在 装修 房子 。",
+     "be": "They're doing up their flat.",
+     "x": [
+      "他们 家 去年 就 装修 完 了 。",
+      "楼上 的 房子 比 我们 家 大 。"
+     ],
+     "q": "What are the people upstairs doing?",
+     "o": [
+      "Doing up their flat",
+      "Moving out of their flat",
+      "Holding parties"
+     ],
+     "h": 0
     },
     {
      "a": "这 台 空调 你 自己 会 安装 吗 ？",
@@ -501,7 +613,8 @@
       "A workman",
       "A neighbour",
       "The speaker"
-     ]
+     ],
+     "h": 0
     },
     {
      "a": "你 说 这 张 床 能 放 这儿 吗 ？",
@@ -517,23 +630,93 @@
       "Measure the space",
       "Move the bed",
       "Lie on the bed"
-     ]
+     ],
+     "h": 0
     },
     {
-     "a": "厨房 又 漏 水 了 ， 怎么办 ？",
-     "ae": "The kitchen's leaking again. What shall we do?",
-     "b": "我 去 给 物业 打电话 。",
-     "be": "I'll go and ring the property management.",
+     "a": "那 条 路 好 走 吗 ？",
+     "ae": "Is that road easy to drive?",
+     "b": "又 窄 又 弯 ， 你 开车 小心 点儿 。",
+     "be": "It's narrow and winding. Drive carefully.",
      "x": [
-      "物业 昨天 来 过 电话 。",
-      "厨房 的 设备 都 是 新 的 。"
+      "那 条 路 离 我 家 不 远 。",
+      "那 条 路 没有 名字 。"
      ],
-     "q": "Who will the speaker ring?",
+     "q": "What is the road like?",
      "o": [
-      "Property management",
-      "The upstairs neighbour",
-      "A repair shop"
-     ]
+      "Narrow and winding",
+      "Wide and straight",
+      "Busy with cars"
+     ],
+     "h": 0
+    },
+    {
+     "a": "你 在 找 什么 ？",
+     "ae": "What are you looking for?",
+     "b": "工具 。 我 要 把 书架 固定 在 墙 上 。",
+     "be": "My tools. I'm going to fix the bookshelf to the wall.",
+     "x": [
+      "我 找 到 工具 了 。",
+      "我 想 买 几 本 新 书 。"
+     ],
+     "q": "What will the speaker do with the bookshelf?",
+     "o": [
+      "Fix it to the wall",
+      "Take it apart",
+      "Sell it"
+     ],
+     "h": 0
+    },
+    {
+     "a": "你 住 的 小区 怎么样 ？",
+     "ae": "What's your estate like?",
+     "b": "设施 很 全 ， 就是 早晚 有点儿 吵 。",
+     "be": "It has good facilities, but it's a bit noisy in the morning and evening.",
+     "x": [
+      "小区 门口 有 一 个 车站 。",
+      "我 住 在 三 号 楼 五 层 。"
+     ],
+     "q": "What is the problem with the estate?",
+     "o": [
+      "It is noisy at times",
+      "The facilities are old",
+      "The rent is high"
+     ],
+     "h": 1
+    },
+    {
+     "a": "店里 的 电器 设备 都 关 了 吗 ？",
+     "ae": "Is all the electrical equipment in the shop switched off?",
+     "b": "都 关 了 ， 窗户 也 关 好 了 。",
+     "be": "They're all off, and the windows are shut too.",
+     "x": [
+      "店里 的 设备 都 是 新 买 的 。",
+      "窗户 太 大 了 ， 关 不 上 。"
+     ],
+     "q": "What did the speaker do?",
+     "o": [
+      "Switched everything off",
+      "Left a window open",
+      "Bought new equipment"
+     ],
+     "h": 1
+    },
+    {
+     "a": "地 上 怎么 放 着 一 个 盆 ？",
+     "ae": "Why is there a basin on the floor?",
+     "b": "房顶 漏 水 ， 我 用 盆 接 水 。",
+     "be": "The roof is leaking, and I'm catching the water.",
+     "x": [
+      "这 个 盆 是 红色 的 。",
+      "我 想 用 盆 洗 衣服 。"
+     ],
+     "q": "Why is the basin on the floor?",
+     "o": [
+      "To catch water from a leak",
+      "To wash clothes",
+      "To wash the floor"
+     ],
+     "h": 1
     },
     {
      "a": "你 的 鞋 怎么 全 湿 了 ？",
@@ -549,7 +732,25 @@
       "It's raining hard",
       "It has just snowed",
       "The kitchen is leaking"
-     ]
+     ],
+     "h": 1
+    },
+    {
+     "a": "厨房 又 漏 水 了 ， 怎么办 ？",
+     "ae": "The kitchen's leaking again. What shall we do?",
+     "b": "我 去 给 物业 打电话 。",
+     "be": "I'll go and ring the property management.",
+     "x": [
+      "物业 昨天 来 过 电话 。",
+      "厨房 的 设备 都 是 新 的 。"
+     ],
+     "q": "Who will the speaker ring?",
+     "o": [
+      "Property management",
+      "The upstairs neighbour",
+      "A repair shop"
+     ],
+     "h": 1
     },
     {
      "a": "他 今天 又 把 伞 忘 在 地铁 上 了 。",
@@ -565,7 +766,8 @@
       "His umbrella",
       "His phone",
       "His briefcase"
-     ]
+     ],
+     "h": 1
     },
     {
      "a": "你 觉得 这 家 健身房 怎么样 ？",
@@ -581,7 +783,8 @@
       "New equipment, fair price",
       "New equipment, high price",
       "Old equipment, low price"
-     ]
+     ],
+     "h": 1
     }
    ],
    "says": [
@@ -682,23 +885,42 @@
       "To charge the phone",
       "To switch the phone on",
       "To bring the phone"
-     ]
+     ],
+     "h": 0
     },
     {
-     "a": "去 旅行 带 这么 多 电池 干 什么 ？",
-     "ae": "Why take so many batteries on a trip?",
-     "b": "多 准备 一些 ， 以免 路上 没 电 。",
-     "be": "I'm packing extra so we don't run out of power on the way.",
+     "a": "这 次 考试 考 得 怎么样 ？",
+     "ae": "How did the exam go this time?",
+     "b": "很 糟糕 ， 一半 的 题 我 都 不 会 。",
+     "be": "Terribly. I couldn't do half the questions.",
      "x": [
-      "少 带 一些 ， 以免 行李 太 重 。",
-      "电池 是 在 机场 的 商店 买 的 。"
+      "考试 在 下 个 星期三 。",
+      "考试 以前 我 没 睡 好 。"
      ],
-     "q": "Why is the speaker packing batteries?",
+     "q": "How did the exam go?",
      "o": [
-      "So as not to run out of power",
-      "So as to sell them on the way",
-      "So as to keep the bags light"
-     ]
+      "Badly",
+      "Very well",
+      "It was put off"
+     ],
+     "h": 0
+    },
+    {
+     "a": "电动 牙刷 怎么 不 动 了 ？",
+     "ae": "Why has the electric toothbrush stopped?",
+     "b": "电池 没 电 了 ， 换 一 个 吧 。",
+     "be": "The battery is dead. Put in a new one.",
+     "x": [
+      "电动 牙刷 是 朋友 送 的 。",
+      "我 每天 刷 两 次 牙 。"
+     ],
+     "q": "What is wrong with the toothbrush?",
+     "o": [
+      "The battery is dead",
+      "It fell and broke",
+      "It got wet"
+     ],
+     "h": 0
     },
     {
      "a": "这 碗 汤 已经 凉 了 ， 还 能 喝 吗 ？",
@@ -714,55 +936,25 @@
       "Heat it in the pan",
       "Put it in the fridge",
       "Pour it away"
-     ]
+     ],
+     "h": 0
     },
     {
-     "a": "你 爷爷 平时 怎么 去 买 菜 ？",
-     "ae": "How does your grandpa usually go to do the food shopping?",
-     "b": "他 骑 电动 自行车 去 。",
-     "be": "He goes on his electric bike.",
+     "a": "你们 的 新家 还 缺 什么 ？",
+     "ae": "What does your new home still need?",
+     "b": "家电 都 还 没 买 呢 。",
+     "be": "We haven't bought any of the appliances yet.",
      "x": [
-      "他 每天 早上 七 点 去 。",
-      "他 去 附近 的 超市 买 。"
+      "新家 离 公司 很 近 。",
+      "新家 的 客厅 很 大 。"
      ],
-     "q": "How does the grandfather travel?",
+     "q": "What haven't they bought yet?",
      "o": [
-      "By electric bike",
-      "By ordinary bike",
-      "By electric car"
-     ]
-    },
-    {
-     "a": "你 的 腿 怎么 受伤 了 ？",
-     "ae": "How did you hurt your leg?",
-     "b": "下 楼 的 时候 摔 了 一下 。",
-     "be": "I had a fall while going downstairs.",
-     "x": [
-      "是 上 个 周末 受伤 的 。",
-      "下 楼 的 时候 捡 了 个 手机 。"
+      "The appliances",
+      "The furniture",
+      "The curtains"
      ],
-     "q": "How did the speaker get hurt?",
-     "o": [
-      "Falling on the stairs",
-      "Falling off a bike",
-      "Crashing into a door"
-     ]
-    },
-    {
-     "a": "冰箱 里 是 什么 味道 ？ 真 难闻 ！",
-     "ae": "What's that smell in the fridge? It's awful!",
-     "b": "上 个 星期 的 鱼 臭 了 。",
-     "be": "Last week's fish has gone off.",
-     "x": [
-      "锅 里 的 鱼 闻 着 真 香 。",
-      "冰箱 是 上 个 星期 买 的 。"
-     ],
-     "q": "What is causing the smell?",
-     "o": [
-      "Last week's fish",
-      "Last week's milk",
-      "This morning's fish"
-     ]
+     "h": 0
     },
     {
      "a": "你 骑 车 怎么 不 看 路 啊 ？",
@@ -778,7 +970,93 @@
       "The cyclist nearly hit someone",
       "The cyclist nearly fell off",
       "A car nearly hit the cyclist"
-     ]
+     ],
+     "h": 1
+    },
+    {
+     "a": "你 的 手 怎么 受伤 了 ？",
+     "ae": "How did you hurt your hand?",
+     "b": "捡 碎 玻璃 的 时候 不 小心 弄 伤 了 。",
+     "be": "I cut it by accident when I was picking up broken glass.",
+     "x": [
+      "我 用 手 把 杯子 洗 干净 了 。",
+      "我 的 手 比 你 的 大 。"
+     ],
+     "q": "How did the speaker get hurt?",
+     "o": [
+      "Picking up broken glass",
+      "Cutting vegetables",
+      "Falling off a bike"
+     ],
+     "h": 1
+    },
+    {
+     "a": "糟 了 ， 鱼 都 臭 了 ！ 客人 马上 就 到 ！",
+     "ae": "Oh no, the fish has gone off! The guests will be here any minute!",
+     "b": "别 急 ， 我们 请 客人 出去 吃 吧 。",
+     "be": "Don't worry. Let's take the guests out to eat.",
+     "x": [
+      "这 条 鱼 真 新鲜 ， 快 做 吧 。",
+      "客人 昨天 就 走 了 。"
+     ],
+     "q": "What will they do?",
+     "o": [
+      "Eat out with the guests",
+      "Cook the fish",
+      "Ask the guests not to come"
+     ],
+     "h": 1
+    },
+    {
+     "a": "开水 放 在 这儿 ， 行 吗 ？",
+     "ae": "Can I put the boiled water here?",
+     "b": "先 把 盖子 盖 好 ， 别 洒 了 。",
+     "be": "Put the lid on properly first, so it doesn't spill.",
+     "x": [
+      "开水 是 我 刚才 烧 的 。",
+      "这 杯 茶 真 好喝 。"
+     ],
+     "q": "What should be done first?",
+     "o": [
+      "Put the lid on",
+      "Pour the water away",
+      "Boil the water again"
+     ],
+     "h": 1
+    },
+    {
+     "a": "你 的 腿 怎么 受伤 了 ？",
+     "ae": "How did you hurt your leg?",
+     "b": "下 楼 的 时候 摔 了 一下 。",
+     "be": "I had a fall while going downstairs.",
+     "x": [
+      "是 上 个 周末 受伤 的 。",
+      "下 楼 的 时候 捡 了 个 手机 。"
+     ],
+     "q": "How did the speaker get hurt?",
+     "o": [
+      "Falling on the stairs",
+      "Falling off a bike",
+      "Crashing into a door"
+     ],
+     "h": 1
+    },
+    {
+     "a": "冰箱 里 是 什么 味道 ？ 真 难闻 ！",
+     "ae": "What's that smell in the fridge? It's awful!",
+     "b": "上 个 星期 的 鱼 臭 了 。",
+     "be": "Last week's fish has gone off.",
+     "x": [
+      "锅 里 的 鱼 闻 着 真 香 。",
+      "冰箱 是 上 个 星期 买 的 。"
+     ],
+     "q": "What is causing the smell?",
+     "o": [
+      "Last week's fish",
+      "Last week's milk",
+      "This morning's fish"
+     ],
+     "h": 1
     },
     {
      "a": "这 杯 水 现在 可以 喝 吗 ？",
@@ -794,7 +1072,42 @@
       "It's still too hot",
       "It's still too cold",
       "It isn't clean"
-     ]
+     ],
+     "h": 1
+    },
+    {
+     "a": "你 爷爷 平时 怎么 去 买 菜 ？",
+     "ae": "How does your grandpa usually go to do the food shopping?",
+     "b": "他 骑 电动 自行车 去 。",
+     "be": "He goes on his electric bike.",
+     "x": [
+      "他 每天 早上 七 点 去 。",
+      "他 去 附近 的 超市 买 。"
+     ],
+     "q": "How does the grandfather travel?",
+     "o": [
+      "By electric bike",
+      "By ordinary bike",
+      "By electric car"
+     ],
+     "h": 1
+    },
+    {
+     "a": "去 旅行 带 这么 多 电池 干 什么 ？",
+     "ae": "Why take so many batteries on a trip?",
+     "b": "多 准备 一些 ， 以免 路上 没 电 。",
+     "be": "I'm packing extra so we don't run out of power on the way.",
+     "x": [
+      "少 带 一些 ， 以免 行李 太 重 。",
+      "电池 是 在 机场 的 商店 买 的 。"
+     ],
+     "q": "Why is the speaker packing batteries?",
+     "o": [
+      "So as not to run out of power",
+      "So as to sell them on the way",
+      "So as to keep the bags light"
+     ],
+     "h": 1
     }
    ],
    "says": [
@@ -895,7 +1208,8 @@
       "Whoever gets home first",
       "Whoever gets home last",
       "Whoever has the day off"
-     ]
+     ],
+     "h": 0
     },
     {
      "a": "这些 花 每天 都 要 浇 水 吗 ？",
@@ -911,23 +1225,8 @@
       "Once every three days",
       "Three times a day",
       "Once every three weeks"
-     ]
-    },
-    {
-     "a": "这 个 旧 盒子 你 留 着 干 什么 ？",
-     "ae": "What are you keeping this old box for?",
-     "b": "它 的 用途 多 着 呢 。",
-     "be": "It has loads of uses.",
-     "x": [
-      "它 一点儿 用途 也 没有 。",
-      "它 是 我 随手 扔 掉 的 。"
      ],
-     "q": "What does the speaker say about the box?",
-     "o": [
-      "It has many uses",
-      "It has no use now",
-      "It holds old toys"
-     ]
+     "h": 0
     },
     {
      "a": "明天 去 公园 吃 午饭 ， 你 准备 了 什么 ？",
@@ -943,7 +1242,59 @@
       "Only chopsticks",
       "Only paper cups",
       "Lunch for everyone"
-     ]
+     ],
+     "h": 0
+    },
+    {
+     "a": "你 怎么 进 了 门 也 不 摘 帽子 ？",
+     "ae": "Why haven't you taken your hat off, now you're indoors?",
+     "b": "头发 剪 坏 了 ， 我 不 敢 摘 。",
+     "be": "My haircut went wrong. I don't dare take it off.",
+     "x": [
+      "这 个 帽子 是 昨天 刚 买 的 。",
+      "我 进门 以前 就 摘 了 。"
+     ],
+     "q": "Why won't the speaker take the hat off?",
+     "o": [
+      "A bad haircut",
+      "It's cold inside",
+      "It's a new hat"
+     ],
+     "h": 0
+    },
+    {
+     "a": "这 种 一次性 盒子 可以 加热 吗 ？",
+     "ae": "Can you heat this kind of disposable box?",
+     "b": "不行 ， 一 加热 就 变 臭 了 。",
+     "be": "No, it starts to smell as soon as you heat it.",
+     "x": [
+      "可以 ， 这 种 盒子 特别 便宜 。",
+      "我 已经 把 菜 加热 好 了 。"
+     ],
+     "q": "What happens if you heat the box?",
+     "o": [
+      "It smells",
+      "It breaks",
+      "Nothing at all"
+     ],
+     "h": 0
+    },
+    {
+     "a": "这 个 旧 盒子 你 留 着 干 什么 ？",
+     "ae": "What are you keeping this old box for?",
+     "b": "它 的 用途 多 着 呢 。",
+     "be": "It has loads of uses.",
+     "x": [
+      "它 一点儿 用途 也 没有 。",
+      "它 是 我 随手 扔 掉 的 。"
+     ],
+     "q": "What does the speaker say about the box?",
+     "o": [
+      "It has many uses",
+      "It has no use now",
+      "It holds old toys"
+     ],
+     "h": 1
     },
     {
      "a": "你 家 的 猫 怎么 不 出来 ？",
@@ -959,7 +1310,8 @@
       "Under the bed",
       "On top of the bed",
       "Behind the door"
-     ]
+     ],
+     "h": 1
     },
     {
      "a": "我 可以 摸 一下 你 的 狗 吗 ？",
@@ -975,7 +1327,25 @@
       "Children",
       "Other dogs",
       "Its toys"
-     ]
+     ],
+     "h": 1
+    },
+    {
+     "a": "你 家 的 两 只 猫 相处 得 怎么样 ？",
+     "ae": "How do your two cats get on?",
+     "b": "像 闹 离婚 一样 ， 彼此 躲 着 ， 谁 也 不 看 谁 。",
+     "be": "It's like they're getting a divorce. They hide from each other and won't even look at each other.",
+     "x": [
+      "两 只 猫 都 是 去年 来 我 家 的 。",
+      "一 只 是 白 的 ， 一 只 是 黑 的 。"
+     ],
+     "q": "How do the two cats get on?",
+     "o": [
+      "They avoid each other",
+      "They always play together",
+      "They have never met"
+     ],
+     "h": 1
     },
     {
      "a": "你 坐 在 后面 看 得 见 吗 ？",
@@ -991,7 +1361,8 @@
       "Someone is blocking the view",
       "The seat is too far back",
       "The speaker is blocking others"
-     ]
+     ],
+     "h": 1
     },
     {
      "a": "孩子 抱 着 玩具 哭 什么 呢 ？",
@@ -1007,7 +1378,8 @@
       "An injection",
       "A bath",
       "A new toy"
-     ]
+     ],
+     "h": 1
     }
    ],
    "says": [
@@ -1095,38 +1467,6 @@
    "id": "3b",
    "chats": [
     {
-     "a": "我 做 的 鱼 味道 怎么样 ？",
-     "ae": "How does my fish taste?",
-     "b": "有点儿 淡 ， 应该 多 放 点儿 盐 。",
-     "be": "It's a bit bland. You should add more salt.",
-     "x": [
-      "有点儿 淡 ， 应该 少 放 点儿 盐 。",
-      "这 条 鱼 是 早上 刚 买 的 。"
-     ],
-     "q": "What does the fish need?",
-     "o": [
-      "More salt",
-      "Less salt",
-      "More sugar"
-     ]
-    },
-    {
-     "a": "您 要 筷子 还是 叉子 ？",
-     "ae": "Would you like chopsticks or a fork?",
-     "b": "叉子 吧 ， 我 不 会 用 筷子 。",
-     "be": "A fork, please. I can't use chopsticks.",
-     "x": [
-      "叉子 和 筷子 都 在 桌子 上 。",
-      "我 要 一 杯 果汁 。"
-     ],
-     "q": "What does the customer want?",
-     "o": [
-      "A fork",
-      "Chopsticks",
-      "A spoon"
-     ]
-    },
-    {
      "a": "傍晚 咱们 去 河边 散步 吧 ？",
      "ae": "Shall we go for a walk by the river early this evening?",
      "b": "好 ， 趁 天 还 没 黑 早点儿 去 。",
@@ -1140,7 +1480,42 @@
       "Before it gets dark",
       "After it gets dark",
       "Before it gets light"
-     ]
+     ],
+     "h": 0
+    },
+    {
+     "a": "你 周末 一般 怎么 休闲 ？",
+     "ae": "How do you usually relax at weekends?",
+     "b": "在 家 躺 着 ， 连 日用品 都 在 网 上 买 。",
+     "be": "I lie down at home. I even buy my everyday things online.",
+     "x": [
+      "周末 的 公园 人 特别 多 。",
+      "我 上 个 周末 加班 了 。"
+     ],
+     "q": "How does the speaker spend the weekend?",
+     "o": [
+      "Lying down at home",
+      "Walking in the park",
+      "Shopping in town"
+     ],
+     "h": 0
+    },
+    {
+     "a": "我 做 的 鱼 味道 怎么样 ？",
+     "ae": "How does my fish taste?",
+     "b": "有点儿 淡 ， 应该 多 放 点儿 盐 。",
+     "be": "It's a bit bland. You should add more salt.",
+     "x": [
+      "有点儿 淡 ， 应该 少 放 点儿 盐 。",
+      "这 条 鱼 是 早上 刚 买 的 。"
+     ],
+     "q": "What does the fish need?",
+     "o": [
+      "More salt",
+      "Less salt",
+      "More sugar"
+     ],
+     "h": 0
     },
     {
      "a": "停电 了 ， 这么 热 怎么 睡 ？",
@@ -1156,7 +1531,42 @@
       "By fanning them",
       "By opening a window",
       "By turning on the fan"
-     ]
+     ],
+     "h": 0
+    },
+    {
+     "a": "你 怎么 买 了 这么 多 橙子 ？",
+     "ae": "Why did you buy so many oranges?",
+     "b": "大爷 傍晚 急 着 回家 ， 便宜 卖 给 我 了 。",
+     "be": "The old man was in a hurry to get home for the evening, so he sold them to me cheaply.",
+     "x": [
+      "橙子 在 冰箱 最 下面 一 层 。",
+      "我 不 太 喜欢 吃 橙子 。"
+     ],
+     "q": "Why did the speaker buy so many?",
+     "o": [
+      "They were cheap",
+      "They were for guests",
+      "They looked fresh"
+     ],
+     "h": 0
+    },
+    {
+     "a": "您 要 筷子 还是 叉子 ？",
+     "ae": "Would you like chopsticks or a fork?",
+     "b": "叉子 吧 ， 我 不 会 用 筷子 。",
+     "be": "A fork, please. I can't use chopsticks.",
+     "x": [
+      "叉子 和 筷子 都 在 桌子 上 。",
+      "我 要 一 杯 果汁 。"
+     ],
+     "q": "What does the customer want?",
+     "o": [
+      "A fork",
+      "Chopsticks",
+      "A spoon"
+     ],
+     "h": 1
     },
     {
      "a": "你 把 巧克力 藏 到 哪儿 了 ？",
@@ -1172,7 +1582,8 @@
       "At the bottom of the fridge",
       "At the top of the fridge",
       "At the bottom of a drawer"
-     ]
+     ],
+     "h": 1
     },
     {
      "a": "孩子 又 忘 了 锁 门 ， 真 让 人 生气 。",
@@ -1188,7 +1599,25 @@
       "To lock the door",
       "To close the window",
       "To bring the key"
-     ]
+     ],
+     "h": 1
+    },
+    {
+     "a": "弟弟 失恋 了 ， 要 不 要 去 安慰 他 ？",
+     "ae": "My little brother has had his heart broken. Shall we go and comfort him?",
+     "b": "他 把 自己 锁 在 房间 里 了 ， 改天 吧 。",
+     "be": "He's locked himself in his room. Another day.",
+     "x": [
+      "好 啊 ， 他 明天 就 要 结婚 了 。",
+      "弟弟 的 房间 在 二 楼 。"
+     ],
+     "q": "Why not today?",
+     "o": [
+      "He's locked himself in",
+      "He's fast asleep",
+      "He's gone out"
+     ],
+     "h": 1
     },
     {
      "a": "今晚 一起 去 吃 烤鸭 怎么样 ？",
@@ -1204,7 +1633,8 @@
       "They are too tired",
       "They are too full",
       "They are too busy"
-     ]
+     ],
+     "h": 1
     },
     {
      "a": "你们 宾馆 夜间 还 能 办 入住 吗 ？",
@@ -1220,7 +1650,8 @@
       "If they can check in at night",
       "If they can check out at night",
       "If rooms cost less at night"
-     ]
+     ],
+     "h": 1
     }
    ],
    "says": [

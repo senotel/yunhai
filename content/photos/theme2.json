@@ -125,16 +125,15 @@
   "pics": [
    [
     {
-     "p": 4247734,
-     "f": "60 60",
+     "p": 17888328,
+     "f": "50 40",
      "s": "他 正在 拆 一 个 大 箱子 。",
      "e": "He is opening a big box.",
      "hint": "He is opening up a big box",
      "no": [
       "包裹",
       "剪刀",
-      "剪",
-      "堆"
+      "剪"
      ]
     },
     {
@@ -221,21 +220,32 @@
      "f": "70 60",
      "s": "这 座 塔 是 斜 的 ， 好像 快要 倒 了 。",
      "e": "This tower is leaning, as if it were about to fall over.",
-     "hint": "A leaning tower that looks ready to fall"
+     "hint": "A leaning tower that looks ready to fall",
+     "no": [
+      "弯"
+     ]
     },
     {
      "p": 15084270,
      "f": "50 50",
      "s": "红色 的 墙 上 贴 着 一 张 纸 。",
      "e": "A piece of paper is stuck on the red wall.",
-     "hint": "A piece of paper stuck on a red wall"
+     "hint": "A piece of paper stuck on a red wall",
+     "no": [
+      "墙",
+      "贴"
+     ]
     },
     {
      "p": 19679304,
      "f": "60 55",
      "s": "黄色 的 尺子 上 有 很 多 数字 。",
      "e": "There are lots of numbers on the yellow tape measure.",
-     "hint": "A yellow tape measure covered in numbers"
+     "hint": "A yellow tape measure covered in numbers",
+     "no": [
+      "尺子",
+      "工具"
+     ]
     }
    ],
    [
@@ -244,21 +254,45 @@
      "f": "50 50",
      "s": "这 条 山 路 很 弯 ， 开车 要 小心 。",
      "e": "This mountain road is very winding; drive carefully.",
-     "hint": "A very winding mountain road; drive carefully"
+     "hint": "A very winding mountain road; drive carefully",
+     "no": [
+      "弯",
+      "斜",
+      "设施"
+     ]
     },
     {
      "p": 8486929,
      "f": "50 45",
      "s": "工人 用力 地 在 墙 上 打 洞 。",
      "e": "The workman is drilling hard into the wall.",
-     "hint": "A workman drilling hard into the wall"
+     "hint": "A workman drilling hard into the wall",
+     "no": [
+      "用力",
+      "墙",
+      "工具",
+      "装修",
+      "安装",
+      "固定",
+      "设备",
+      "维修"
+     ]
     },
     {
      "p": 11972116,
      "f": "50 50",
      "s": "他 坐 在 店 里 维修 自行车 。",
      "e": "He is sitting in the shop repairing a bicycle.",
-     "hint": "Sitting in his shop repairing a bicycle"
+     "hint": "Sitting in his shop repairing a bicycle",
+     "no": [
+      "维修",
+      "工具",
+      "设备",
+      "安装",
+      "固定",
+      "用力",
+      "墙"
+     ]
     }
    ]
   ]
@@ -275,25 +309,45 @@
   "pics": [
    [
     {
-     "p": 9858654,
+     "p": 12011650,
      "f": "50 50",
      "s": "锅 上 盖 着 盖子 ， 下面 的 火 很 大 。",
      "e": "The pot has its lid on, and the flame underneath is high.",
-     "hint": "A lidded pot over a strong flame"
+     "hint": "A lidded pot over a strong flame",
+     "no": [
+      "锅",
+      "盖",
+      "烧",
+      "加热",
+      "开水",
+      "家电"
+     ]
     },
     {
      "p": 4195332,
      "f": "50 55",
      "s": "手机 旁边 放 着 一 根 充电 线 。",
      "e": "A charging cable is lying next to the phone.",
-     "hint": "A charging cable lying beside the phone"
+     "hint": "A charging cable lying beside the phone",
+     "no": [
+      "充电",
+      "电池",
+      "电动",
+      "家电"
+     ]
     },
     {
      "p": 17516407,
      "f": "50 55",
      "s": "咖啡 豆 从 杯子 里 洒 了 出来 。",
      "e": "The coffee beans have spilled out of the cup.",
-     "hint": "Coffee beans spilled out of the cup"
+     "hint": "Coffee beans spilled out of the cup",
+     "no": [
+      "洒",
+      "碎",
+      "摔",
+      "撞"
+     ]
     }
    ],
    [
@@ -302,21 +356,45 @@
      "f": "50 50",
      "s": "窗户 上 的 玻璃 都 碎 了 。",
      "e": "All the glass in the windows is broken.",
-     "hint": "Every pane of glass in the windows is broken"
+     "hint": "Every pane of glass in the windows is broken",
+     "no": [
+      "玻璃",
+      "碎",
+      "撞",
+      "糟糕",
+      "糟",
+      "摔"
+     ]
     },
     {
      "p": 12419265,
      "f": "50 50",
      "s": "黑色 的 壶 里 ， 开水 已经 烧 好 了 。",
      "e": "In the black kettle, the water has already boiled.",
-     "hint": "The water in the black kettle has boiled"
+     "hint": "The water in the black kettle has boiled",
+     "no": [
+      "烧",
+      "开水",
+      "加热",
+      "盖",
+      "家电",
+      "锅"
+     ]
     },
     {
      "p": 20214508,
      "f": "45 45",
      "s": "锅 里 的 绿色 粽子 正在 加热 。",
      "e": "The green rice dumplings in the pot are being heated.",
-     "hint": "Green rice dumplings heating in the pot"
+     "hint": "Green rice dumplings heating in the pot",
+     "no": [
+      "锅",
+      "加热",
+      "烧",
+      "盖",
+      "开水",
+      "家电"
+     ]
     }
    ]
   ],
@@ -338,24 +416,41 @@
    [
     {
      "p": 18728888,
-     "f": "50 45",
+     "f": "50 58",
      "s": "她 拿 着 红色 的 水壶 给 花 浇 水 。",
      "e": "She is watering the plants with a red watering can.",
-     "hint": "Watering the plants with a red can"
+     "hint": "Watering the plants with a red can",
+     "no": [
+      "家务",
+      "摘",
+      "晒",
+      "用品",
+      "日用品"
+     ]
     },
     {
      "p": 18430699,
      "f": "55 40",
      "s": "小 猫 躲 在 木 箱子 里 往 外 看 。",
      "e": "The kitten is hiding in a wooden box, peeping out.",
-     "hint": "A kitten hiding in a wooden box, peeping out"
+     "hint": "A kitten hiding in a wooden box, peeping out",
+     "no": [
+      "宠物",
+      "挡",
+      "寻找"
+     ]
     },
     {
      "p": 20278264,
      "f": "70 45",
      "s": "小 女孩 在 树 下 摘 橙子 。",
      "e": "The little girl is picking oranges under the tree.",
-     "hint": "A little girl picking oranges from the tree"
+     "hint": "A little girl picking oranges from the tree",
+     "no": [
+      "抓",
+      "摸",
+      "晒"
+     ]
     }
    ],
    [
@@ -364,21 +459,34 @@
      "f": "45 40",
      "s": "一 只 手 轻轻 地 摸 着 猫 的 头 。",
      "e": "A hand is gently stroking the cat's head.",
-     "hint": "A hand gently stroking the cat's head"
+     "hint": "A hand gently stroking the cat's head",
+     "no": [
+      "宠物",
+      "抓",
+      "晒"
+     ]
     },
     {
      "p": 18070274,
      "f": "50 50",
      "s": "她 把 一 朵 红 花 插 进 玻璃 瓶 里 。",
      "e": "She is putting a red flower into a glass vase.",
-     "hint": "Putting a red flower into a glass vase"
+     "hint": "Putting a red flower into a glass vase",
+     "no": [
+      "摘",
+      "家务"
+     ]
     },
     {
      "p": 5692655,
      "f": "50 55",
      "s": "孩子 正在 玩 木头 做 的 玩具 。",
      "e": "The child is playing with wooden toys.",
-     "hint": "A child playing with toys made of wood"
+     "hint": "A child playing with toys made of wood",
+     "no": [
+      "抓",
+      "摸"
+     ]
     }
    ]
   ],
@@ -407,7 +515,10 @@
      "f": "50 50",
      "s": "这里 摆 满 了 各 种 颜色 的 扇子 。",
      "e": "The place is covered with fans of every colour.",
-     "hint": "Fans of every colour laid out everywhere"
+     "hint": "Fans of every colour laid out everywhere",
+     "no": [
+      "扇"
+     ]
     },
     {
      "p": 4230629,
@@ -430,21 +541,34 @@
      "f": "50 50",
      "s": "叉子 和 刀 中间 的 盘子 里 有 四 个 橙子 。",
      "e": "On the plate between the fork and knife are four oranges.",
-     "hint": "Four oranges on a plate between fork and knife"
+     "hint": "Four oranges on a plate between fork and knife",
+     "no": [
+      "橙子"
+     ]
     },
     {
      "p": 20115176,
      "f": "50 50",
      "s": "傍晚 ， 河 边 的 老 房子 很 安静 。",
      "e": "At dusk, the old houses by the river are very quiet.",
-     "hint": "Quiet old houses by the river at dusk"
+     "hint": "Quiet old houses by the river at dusk",
+     "no": [
+      "夜间",
+      "住宿",
+      "休闲",
+      "淡"
+     ]
     },
     {
      "p": 13015492,
      "f": "50 35",
      "s": "这 个 人 把 脸 藏 在 红色 的 扇子 后面 。",
      "e": "This person is hiding their face behind a red fan.",
-     "hint": "A face hidden behind a red fan"
+     "hint": "A face hidden behind a red fan",
+     "no": [
+      "扇子",
+      "扇"
+     ]
     }
    ]
   ]

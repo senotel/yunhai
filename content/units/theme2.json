@@ -279,6 +279,7 @@
    "goal": "Say where things go when you unpack, describe bedding and night-time things, and say you stayed up late.",
    "icon": "📦",
    "lead": {
+    "last": "Last time: Chen Hao stared at the ceiling of the new room and said nothing.",
     "en": "Day one in your new home. Your duvet is in one of these thirty boxes, the scissors are in another, and you labelled every single box “things”.",
     "b": "night",
     "o": "📦 18 92 30; 📦 46 94 32; 📦 30 54 28 -6; 🥶 80 90 38"
@@ -504,6 +505,31 @@
       "a": 2
      }
     ]
+   },
+   "chars": {
+    "放": {
+     "kin": [
+      {
+       "c": "房",
+       "w": "房间",
+       "p": "fáng"
+      },
+      {
+       "c": "访",
+       "w": "访问",
+       "p": "fǎng"
+      }
+     ]
+    },
+    "钟": {
+     "kin": [
+      {
+       "c": "种",
+       "w": "各种",
+       "p": "zhǒng"
+      }
+     ]
+    }
    }
   },
   {
@@ -513,6 +539,7 @@
    "goal": "Say what is leaking, crooked or broken, name tools and ask the building's staff for a repair.",
    "icon": "🔨",
    "lead": {
+    "last": "Last time: at midnight, water dripped through the ceiling onto Xiaoyu's bed.",
     "en": "How hard can one shelf be? You have a hammer, a ruler, a video you half watched, and a landlord who must never find out.",
     "b": "room",
     "o": "🧱 78 72 40; 🪚 86 94 26; 👷 34 90 44; 🔨 60 78 24 -20"
@@ -734,6 +761,31 @@
       "a": 2
      }
     ]
+   },
+   "chars": {
+    "固": {
+     "kin": [
+      {
+       "c": "故",
+       "w": "故事",
+       "p": "gù"
+      },
+      {
+       "c": "苦",
+       "w": "辛苦",
+       "p": "kǔ"
+      }
+     ]
+    },
+    "物": {
+     "kin": [
+      {
+       "c": "忽",
+       "w": "忽然",
+       "p": "hū"
+      }
+     ]
+    }
    }
   },
   {
@@ -743,6 +795,7 @@
    "goal": "Say what fell, broke, spilt or burnt, and warn someone before it happens again.",
    "icon": "🍳",
    "lead": {
+    "last": "Last time: the new shelf was crooked. Chen Hao picked up his tools and gave it one hard push…",
     "en": "The microwave has died, the pan is smoking, and something in the fridge has begun to smell. Your guests are parking the car.",
     "b": "kitchen",
     "o": "🍳 30 78 40; 🔥 30 94 24; 💨 52 40 20; 😰 78 90 40"
@@ -968,7 +1021,8 @@
       "a": 0
      }
     ]
-   }
+   },
+   "chars": {}
   },
   {
    "id": "3a",
@@ -979,7 +1033,8 @@
    "lead": {
     "en": "You promised to spend Saturday cleaning. So far you've watered one plant, found an old toy, and lost the cat behind a balloon.",
     "b": "room",
-    "o": "🧹 18 88 34 -10; 🪴 86 92 28; 🎈 60 62 34; 🐱 54 94 32"
+    "o": "🧹 18 88 34 -10; 🪴 86 92 28; 🎈 60 62 34; 🐱 54 94 32",
+    "last": "Last time: the lights came on, and a note went up on the teahouse door. See you next month!"
    },
    "pics": [
     [
@@ -1031,6 +1086,44 @@
    ],
    "talks": [
     {
+     "t": "一次性 is not only for cups",
+     "b": [
+      "It literally means “one-time”: 一次性筷子 are the chopsticks you throw away. But put it before a verb and it means “all in one go”: 一次性付一年的租金.",
+      "So a landlord who says 一次性 isn't talking about paper plates. Check your bank account. It doesn't count experiences, though: that's 一次."
+     ],
+     "ex": [
+      {
+       "s": "请 给 我 一 双 一次性 筷子 。",
+       "e": "A pair of disposable chopsticks, please.",
+       "ok": true
+      },
+      {
+       "s": "租金 要 一次性 付 清 。",
+       "e": "The rent must be paid in full in one go.",
+       "ok": true
+      },
+      {
+       "s": "家电 的 钱 可以 一次性 付 ， 也 可以 分 几 个 月 付 。",
+       "e": "You can pay for the appliances all at once, or over a few months.",
+       "ok": true
+      },
+      {
+       "s": "我 一次性 去 过 上海 。",
+       "e": "To count visits, use 一次: 我去过一次上海.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Landlord: 押金一次性付。 You must pay:",
+      "o": [
+       "all at once",
+       "every month",
+       "with paper money"
+      ],
+      "a": 0
+     }
+    },
+    {
      "t": "摸, 碰 or 抓: how do you touch it?",
      "b": [
       "摸 is feeling something with your hand on purpose, often gently: 摸小狗. 碰 is contact, often by accident: 碰到桌子. 抓 grabs and holds on: 抓小偷, catch a thief.",
@@ -1045,6 +1138,11 @@
       {
        "s": "别 碰 那 个 锅 ， 很 热 ！",
        "e": "Don't touch that pan, it's hot!",
+       "ok": true
+      },
+      {
+       "s": "小猫 抓 住 了 我 的 拖鞋 ， 怎么 也 不 放 。",
+       "e": "The kitten grabbed my slipper and just wouldn't let go.",
        "ok": true
       },
       {
@@ -1081,6 +1179,11 @@
        "ok": true
       },
       {
+       "s": "寻找 丢失 的 宠物 ： 一 只 黑 猫 ， 从不 怕 人 。",
+       "e": "Lost pet: a black cat, never afraid of people. (a notice)",
+       "ok": true
+      },
+      {
        "s": "妈 ， 帮 我 寻找 一下 袜子 。",
        "e": "Very grand for socks. Say 帮我找一下.",
        "ok": false
@@ -1095,39 +1198,6 @@
       ],
       "a": 2
      }
-    },
-    {
-     "t": "一次性 is not only for cups",
-     "b": [
-      "It literally means “one-time”: 一次性筷子 are the chopsticks you throw away. But put it before a verb and it means “all in one go”: 一次性付一年的租金.",
-      "So a landlord who says 一次性 isn't talking about paper plates. Check your bank account. It doesn't count experiences, though: that's 一次."
-     ],
-     "ex": [
-      {
-       "s": "请 给 我 一 双 一次性 筷子 。",
-       "e": "A pair of disposable chopsticks, please.",
-       "ok": true
-      },
-      {
-       "s": "租金 要 一次性 付 清 。",
-       "e": "The rent must be paid in full in one go.",
-       "ok": true
-      },
-      {
-       "s": "我 一次性 去 过 上海 。",
-       "e": "To count visits, use 一次: 我去过一次上海.",
-       "ok": false
-      }
-     ],
-     "q": {
-      "q": "Landlord: 押金一次性付。 You must pay:",
-      "o": [
-       "all at once",
-       "every month",
-       "with paper money"
-      ],
-      "a": 0
-     }
     }
    ],
    "story": {
@@ -1141,27 +1211,27 @@
       "e": "Before opening day, Xiaoyu was busy with housework every day: wiping tables, airing quilts, watering the flowers. At night she even dreamt of cleaning windows."
      },
      {
-      "s": "陈浩 买 来 一 大 包 日用品 ， 还有 十 个 红 气球 。 “ 一次性 杯子 呢 ？ 我 忘 了 买 。 ” “ 茶馆 不用 那个 ！ ” 姥姥 说 。",
-      "e": "Chen Hao brought a big bag of daily necessities, and ten red balloons too. “Paper cups? I forgot to buy them.” “A teahouse has no use for those!” said Grandma."
+      "s": "陈浩 买 来 一 大 包 日用品 ， 还有 十 个 红 气球 。 “ 糟糕 ， 我 忘 了 买 一次性 杯子 ！ ” “ 茶馆 不用 那个 ！ ” 姥姥 说 。",
+      "e": "Chen Hao brought a big bag of everyday things, and ten red balloons too. “Oh no, I forgot to buy disposable cups!” “A teahouse has no use for those!” said Grandma."
      },
      {
-      "s": "这 天 ， 晓雨 开始 收拾 楼下 的 旧 柜子 。 门 一 开 就 响 ， 好像 在 抱怨 ： 谁 呀 ？",
-      "e": "That day Xiaoyu started to clear out the old cupboard downstairs. The door creaked as it opened, as if it were grumbling: who is it?"
+      "s": "这 天 ， 晓雨 开始 收拾 楼下 的 旧 柜子 。 门 一 开 就 响 ， 好像 在 抱怨 ： 谁 呀 ？ 这么 吵 ！",
+      "e": "That day Xiaoyu started to clear out the old cupboard downstairs. The door creaked as it opened, as if it were grumbling: who is it? So noisy!"
      },
      {
-      "s": "里面 有 旧 报纸 ， 有 不 知道 什么 用途 的 小 瓶子 ， 还有 一 只 玩具 熊 。",
-      "e": "Inside were old newspapers, little bottles for who knows what purpose, and a toy bear."
+      "s": "里面 堆 着 旧 报纸 、 坏 了 的 闹钟 、 不 知道 什么 用途 的 小 瓶子 ， 还有 一 只 玩具 熊 。",
+      "e": "Inside was a heap of old newspapers, a broken alarm clock, little bottles for who knows what purpose, and a toy bear."
      },
      {
       "s": "“ 原来 你 躲 在 这儿 ！ ” 她 摸 了 摸 小 熊 的 头 。 小时候 ， 她 找 了 它 很 久 。 现在 ， 它 只 有 一 只 耳朵 了 。",
       "e": "“So this is where you were hiding!” She stroked the little bear’s head. As a child she had looked for it for ages. Now it had only one ear."
      },
      {
-      "s": "柜子 里 黑黑 的 ， 最 里面 被 报纸 挡住 了 ， 什么 也 看 不 见 。 晓雨 随手 往 里面 一 摸 。",
-      "e": "It was dark in the cupboard, and the very back was blocked by newspapers, and she couldn’t see a thing. Without thinking, Xiaoyu felt around inside."
+      "s": "柜子 里 黑黑 的 ， 台灯 的 光 照 不 进去 ， 最 里面 还 被 报纸 挡 住 了 。 晓雨 随手 往 里面 一 摸 。",
+      "e": "It was dark in the cupboard. The light of the lamp didn't reach inside, and newspapers blocked the very back as well. Without thinking, Xiaoyu put her hand in and felt around."
      },
      {
-      "s": "咦 ？ 不 是 报纸 ， 也 不 是 玩具 。 她 摸到 了 一 个 小小 的 、 冷冷 的 东西 ！",
+      "s": "咦 ？ 不 是 报纸 ， 也 不 是 玩具 。 她 摸 到 了 一 个 小小 的 、 冷冷 的 东西 ！",
       "e": "Eh? It wasn’t newspaper, and it wasn’t a toy. She had touched something small and cold!"
      },
      {
@@ -1198,6 +1268,17 @@
       "a": 2
      }
     ]
+   },
+   "chars": {
+    "途": {
+     "kin": [
+      {
+       "c": "除",
+       "w": "除了",
+       "p": "chú"
+      }
+     ]
+    }
    }
   },
   {
@@ -1209,7 +1290,8 @@
    "lead": {
     "en": "It's too hot to think. The old men downstairs have given you a fan, half an orange and a great deal of advice about guesthouses.",
     "b": "park",
-    "o": "👴 28 88 42; 🪭 54 72 24 -10; 🍊 56 94 18; 🥵 80 90 36"
+    "o": "👴 28 88 42; 🪭 54 72 24 -10; 🍊 56 94 18; 🥵 80 90 36",
+    "last": "Last time: in the old cupboard, Xiaoyu's hand touched something small and cold."
    },
    "pics": [
     [
@@ -1261,6 +1343,44 @@
    ],
    "talks": [
     {
+     "t": "Light tea, light box, light coat",
+     "b": [
+      "One English word, many Chinese ones. 淡 is weak in taste or pale in colour: 茶很淡. 轻 is light in weight. 薄 is a thin, light coat.",
+      "If a cook asks whether the soup is 淡, they mean “does it need salt?” The opposite of 淡 is 咸 for salt and 浓 for tea."
+     ],
+     "ex": [
+      {
+       "s": "汤 有点儿 淡 ， 再 放 点儿 盐 吧 。",
+       "e": "The soup's a bit bland. Add a little salt.",
+       "ok": true
+      },
+      {
+       "s": "我 喜欢 淡 一点儿 的 颜色 。",
+       "e": "I like paler colours.",
+       "ok": true
+      },
+      {
+       "s": "她 只 穿 颜色 淡 的 衣服 ， 舍不得 穿 那 条 红 裙子 。",
+       "e": "She only wears pale colours. She can't bring herself to wear that red dress.",
+       "ok": true
+      },
+      {
+       "s": "这 个 箱子 很 淡 ， 我 自己 搬 吧 。",
+       "e": "Did you lick it? Weight is 轻.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "Your tea is too weak. You say:",
+      "o": [
+       "茶太淡了。",
+       "茶太轻了。",
+       "茶太薄了。"
+      ],
+      "a": 0
+     }
+    },
+    {
      "t": "Is it 傍晚, 晚上 or 夜间?",
      "b": [
       "傍晚 is a short, golden slot: the sun is setting and grannies are dancing in the square. 晚上 is the whole evening until bedtime. For everyday plans, use 晚上.",
@@ -1275,6 +1395,11 @@
       {
        "s": "夜间 请 不要 大声 说话 。",
        "e": "Please do not talk loudly at night. (notice)",
+       "ok": true
+      },
+      {
+       "s": "夜间 丢失 钥匙 的 客人 ， 请 打电话 到 一 楼 。",
+       "e": "Guests who lose their key at night, please ring the ground floor. (a notice)",
        "ok": true
       },
       {
@@ -1311,6 +1436,11 @@
        "ok": true
       },
       {
+       "s": "这 是 别人 的 秘密 ， 我 改天 再 悄悄 告诉 你 。",
+       "e": "This is someone else's secret. I'll tell you quietly another day.",
+       "ok": true
+      },
+      {
        "s": "我们 改天 星期三 见面 吧 。",
        "e": "改天 is an unnamed day. Choose one: 改天见面 or 星期三见面.",
        "ok": false
@@ -1325,39 +1455,6 @@
       ],
       "a": 2
      }
-    },
-    {
-     "t": "Light tea, light box, light coat",
-     "b": [
-      "One English word, many Chinese ones. 淡 is weak in taste or pale in colour: 茶很淡. 轻 is light in weight. 薄 is a thin, light coat.",
-      "If a cook asks whether the soup is 淡, they mean “does it need salt?” The opposite of 淡 is 咸 for salt and 浓 for tea."
-     ],
-     "ex": [
-      {
-       "s": "汤 有点儿 淡 ， 再 放 点儿 盐 吧 。",
-       "e": "The soup's a bit bland. Add a little salt.",
-       "ok": true
-      },
-      {
-       "s": "我 喜欢 淡 一点儿 的 颜色 。",
-       "e": "I like paler colours.",
-       "ok": true
-      },
-      {
-       "s": "这 个 箱子 很 淡 ， 我 自己 搬 吧 。",
-       "e": "Did you lick it? Weight is 轻.",
-       "ok": false
-      }
-     ],
-     "q": {
-      "q": "Your tea is too weak. You say:",
-      "o": [
-       "茶太淡了。",
-       "茶太轻了。",
-       "茶太薄了。"
-      ],
-      "a": 0
-     }
     }
    ],
    "story": {
@@ -1367,8 +1464,8 @@
     "o": "🪭 14 92 22 -10; 🧰 48 92 38; 🔒 48 88 14; 👵 82 88 34; ❓ 48 40 14",
     "p": [
      {
-      "s": "傍晚 的 光 照 进 茶馆 。 晓雨 又 往 柜子 里 看 ， 先 拿出 几 把 扇子 和 一 本 四十 年 前 的 日历 。",
-      "e": "The dusk light shone into the teahouse. Xiaoyu looked into the cupboard again and first took out a few fans and a calendar from forty years ago."
+      "s": "傍晚 的 光 照 进 茶馆 。 晓雨 把 玩具 熊 放 在 桌子 上 ， 又 往 柜子 里 看 ， 先 拿出 几 把 扇子 和 一 本 四十 年 前 的 日历 。",
+      "e": "The dusk light shone into the teahouse. Xiaoyu put the toy bear on the table and looked into the cupboard again. First she took out a few fans and a calendar from forty years ago."
      },
      {
       "s": "她 用 扇子 扇 了 两 下 ， 旧 报纸 飞 了 起来 。 原来 ， 后面 藏 着 一 个 木 盒子 ， 上面 有 一 把 小 锁 。 刚才 那个 冷冷 的 东西 就 是 它 ！",
@@ -1383,20 +1480,20 @@
       "e": "When Grandma saw the box, her expression changed at once. “The key was lost long ago.” She said it very quickly."
      },
      {
-      "s": "“ 要不 ， 我 找 人 打开 ？ ” “ 不用 ！ ” 姥姥 用 手 挡住 了 盒子 ， “ 都 是 些 没有 用途 的 东西 ， 改天 再 说 吧 。 ”",
+      "s": "“ 要不 ， 我 找 人 打开 ？ ” “ 不用 ！ ” 姥姥 用 手 挡 住 了 盒子 ， “ 都 是 些 没有 用途 的 东西 ， 改天 再 说 吧 。 ”",
       "e": "“Shall I find someone to open it, then?” “No need!” Grandma put her hand over the box. “It’s only useless old things. Let’s talk about it another day.”"
      },
      {
-      "s": "晓雨 看 着 姥姥 。 姥姥 从来 不 骗 人 ， 可是 今天 ， 她 在 躲 着 晓雨 的 眼睛 。",
-      "e": "Xiaoyu looked at Grandma. Grandma never lied, but today she was avoiding Xiaoyu’s eyes."
+      "s": "晓雨 看 着 姥姥 。 姥姥 从来 不 骗 人 ， 家 里 也 没有 秘密 ， 可是 今天 ， 她 在 躲 着 晓雨 的 眼睛 。",
+      "e": "Xiaoyu looked at Grandma. Grandma never lied, and there were no secrets at home, but today she was avoiding Xiaoyu’s eyes."
      },
      {
-      "s": "那天 夜间 ， 晓雨 下楼 喝 水 ， 看见 姥姥 坐 在 柜子 前 ， 两 只 手 紧紧 地 抱 着 那 个 盒子 。",
-      "e": "That night Xiaoyu came downstairs for some water and saw Grandma sitting in front of the cupboard, holding the box tightly in both hands."
+      "s": "那天 夜间 ， 晓雨 悄悄 下楼 喝 水 ， 看见 姥姥 坐 在 柜子 前 ， 两 只 手 紧紧 地 抱 着 那 个 盒子 。",
+      "e": "That night Xiaoyu crept downstairs for some water and saw Grandma sitting in front of the cupboard, holding the box tightly in both hands."
      },
      {
-      "s": "桌子 上 有 一 杯 茶 ， 早 就 凉 了 。 盒子 里 到底 有 什么 ？ 晓雨 没有 问 ， 轻轻 地 走回 了 楼上 。",
-      "e": "On the table was a cup of tea, long since cold. What was in the box? Xiaoyu didn’t ask. She quietly went back upstairs."
+      "s": "桌子 上 那 杯 淡 茶 早已 凉 了 。 盒子 里 到底 有 什么 ？ 晓雨 想 安慰 姥姥 ， 却 没有 问 ， 轻轻 地 走回 了 楼上 。",
+      "e": "The cup of weak tea on the table had long gone cold. What was in the box? Xiaoyu wanted to comfort Grandma, but she didn’t ask. She quietly went back upstairs."
      }
     ],
     "qs": [
@@ -1428,6 +1525,25 @@
       "a": 1
      }
     ]
+   },
+   "chars": {
+    "淡": {
+     "kin": [
+      {
+       "c": "谈",
+       "w": "谈",
+       "p": "tán"
+      }
+     ]
+    },
+    "傍": {
+     "split": {
+      "a": "亻",
+      "ag": "person",
+      "b": "旁",
+      "bp": "páng"
+     }
+    }
    }
   }
  ]

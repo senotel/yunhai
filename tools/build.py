@@ -211,7 +211,7 @@ need, leads, second2 = {}, [], {}
 # Chapters rebuilt to content/plan.json: their four groups of new words, the word each group writes by hand and their characters come from
 # the plan. Every other chapter still teaches its words in the old halves. Add an id here when the chapter's sentences have been checked
 # against its new groups (docs/course-blueprint.md, section 12). A word that changes chapter needs both chapters added together.
-PLANNED = ['t1u1', 't1u2', 't1u3', 't1u4', 't1u5', 't1u6', 't2u1']
+PLANNED = ['t1u1', 't1u2', 't1u3', 't1u4', 't1u5', 't1u6', 't2u1', 't2u2', 't2u3', 't2u4', 't2u5', 't2u6']
 course = json.load(open('content/plan.json', encoding='utf-8'))
 plan = {c['id']: c for c in course['chapters'] if c['id'] in PLANNED}
 # words whose stop is not the one they had: js/player.js teaches them at the next stop opened when that stop was finished before the change

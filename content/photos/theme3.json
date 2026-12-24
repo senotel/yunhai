@@ -78,21 +78,37 @@
      "f": "50 50",
      "s": "锅 里 正在 炒 面条 和 蔬菜 。",
      "e": "Noodles and vegetables are being stir-fried in the wok.",
-     "hint": "Noodles and vegetables stir-frying in a wok"
+     "hint": "Noodles and vegetables stir-frying in a wok",
+     "no": [
+      "切",
+      "口味",
+      "配"
+     ]
     },
     {
      "p": 6593597,
      "f": "50 60",
      "s": "她 正在 用 刀 把 菜 切 成 小 块 。",
      "e": "She is cutting the vegetables into small pieces with a knife.",
-     "hint": "Cutting vegetables into small pieces"
+     "hint": "Cutting vegetables into small pieces",
+     "no": [
+      "配",
+      "炒"
+     ]
     },
     {
      "p": 18212064,
      "f": "50 50",
      "s": "各 种 水果 排列 得 非常 整齐 。",
      "e": "All kinds of fruit are arranged very neatly.",
-     "hint": "Fruit laid out in neat rows"
+     "hint": "Fruit laid out in neat rows",
+     "no": [
+      "桃",
+      "梨",
+      "橘子",
+      "果实",
+      "挑选"
+     ]
     }
    ],
    [
@@ -101,21 +117,30 @@
      "f": "50 50",
      "s": "树 上 的 桃 已经 变 成 红色 了 。",
      "e": "The peaches on the tree have already turned red.",
-     "hint": "Ripe red peaches on the tree"
+     "hint": "Ripe red peaches on the tree",
+     "no": [
+      "果实"
+     ]
     },
     {
      "p": 18858884,
      "f": "50 50",
      "s": "这 个 绿色 的 梨 上 还 有 水 。",
      "e": "There is still water on this green pear.",
-     "hint": "A green pear covered in water drops"
+     "hint": "A green pear covered in water drops",
+     "no": [
+      "果实"
+     ]
     },
     {
      "p": 19809480,
      "f": "50 50",
      "s": "这些 橘子 都 带 着 绿色 的 叶子 。",
      "e": "These tangerines still have their green leaves.",
-     "hint": "Tangerines with green leaves in a basket"
+     "hint": "Tangerines with green leaves in a basket",
+     "no": [
+      "果实"
+     ]
     }
    ]
   ],

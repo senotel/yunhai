@@ -1421,6 +1421,46 @@
    "是在附近的超市买的。": {
     "e": "They were bought at a supermarket nearby.",
     "why": "This says where they were bought, not who they are for."
+   },
+   "包裹里全是吃的。": {
+    "e": "The parcel is full of food.",
+    "why": "This says what is in the parcel, not why you are going down."
+   },
+   "我昨天给妈妈寄了包裹。": {
+    "e": "I sent Mum a parcel yesterday.",
+    "why": "This is about yesterday, not what you are going to do now."
+   },
+   "我的头发太长了。": {
+    "e": "My hair is too long.",
+    "why": "Your friend can see it is short now, so this cannot be true."
+   },
+   "我觉得长头发更好看。": {
+    "e": "I think long hair looks nicer.",
+    "why": "This is an opinion and does not explain why your hair is short."
+   },
+   "上课铃已经响了。": {
+    "e": "The bell for class has already rung.",
+    "why": "This is about the school bell, not who was at the door."
+   },
+   "我按了三次铃。": {
+    "e": "I rang the bell three times.",
+    "why": "You are inside, so this was not you. They ask who it was."
+   },
+   "我的口袋里没有钱。": {
+    "e": "There's no money in my pocket.",
+    "why": "Nobody asked about money. The problem is cold hands."
+   },
+   "今天比昨天暖和。": {
+    "e": "Today is warmer than yesterday.",
+    "why": "Red, cold hands do not fit with a warm day."
+   },
+   "我听见铃响就去开门了。": {
+    "e": "I heard the bell and went straight to open the door.",
+    "why": "Your friend says nobody opened the door, so this does not fit."
+   },
+   "我家的门是红色的。": {
+    "e": "My front door is red.",
+    "why": "The colour of the door does not explain why you did not open it."
    }
   },
   "q": {
@@ -1527,7 +1567,12 @@
    "你今天怎么又迟到了？｜我没听见闹钟响。": "没听见闹钟响: the alarm rang but was not heard.",
    "你怎么感冒了？昨晚没睡好？｜被子太薄，我冻醒了。": "被子太薄: 被子 is the quilt and 薄 is thin.",
    "昨天的作业你写完了吗？｜要不是熬夜，就写不完了。": "要不是熬夜，就写不完了: without staying up it would not have been finished.",
-   "这双拖鞋是给谁准备的？｜是给来做客的朋友穿的。": "来做客的朋友: friends who come as guests."
+   "这双拖鞋是给谁准备的？｜是给来做客的朋友穿的。": "来做客的朋友: friends who come as guests.",
+   "你下楼做什么？｜我去取一个包裹。": "取一个包裹 means to collect a parcel.",
+   "你的头发怎么变短了？｜我昨天去剪头发了。": "剪头发 means to have a haircut.",
+   "刚才是谁按铃？｜是邻居，他来还剪刀。": "来还剪刀 means came to return the scissors.",
+   "外面真冷，我的手都冻红了。｜快把手放进口袋里吧。": "把手放进口袋里 means put your hands in your pockets.",
+   "我来了三次，你怎么都没开门？｜我睡着了，没听见铃响。": "没听见铃响 means did not hear the bell ring."
   },
   "n": {
    "妈妈的柜子里挂满了衣服，可是每次出门以前，她都说自己没有衣服穿。｜妈妈的衣服其实不少。": "柜子里挂满了衣服: her wardrobe is full of clothes.",
@@ -1601,6 +1646,54 @@
    "我觉得那家饭馆价格合适。": {
     "e": "I think that restaurant is reasonably priced.",
     "why": "This is about a restaurant, not the gym."
+   },
+   "这张照片是去年照的。": {
+    "e": "This photo was taken last year.",
+    "why": "This says when it was taken, not where to stick it."
+   },
+   "墙上的画是我画的。": {
+    "e": "I painted the picture on the wall.",
+    "why": "This is about a painting, not where the photo should go."
+   },
+   "那条路离我家不远。": {
+    "e": "That road isn't far from my home.",
+    "why": "This says where the road is, not whether it is easy to drive."
+   },
+   "那条路没有名字。": {
+    "e": "That road has no name.",
+    "why": "A name does not tell you if the road is easy to drive."
+   },
+   "我找到工具了。": {
+    "e": "I have found the tools.",
+    "why": "If you had found them, you would not still be looking."
+   },
+   "我想买几本新书。": {
+    "e": "I want to buy a few new books.",
+    "why": "This is what you want to buy, not what you are looking for now."
+   },
+   "这个盆是红色的。": {
+    "e": "This basin is red.",
+    "why": "The colour does not explain why it is on the floor."
+   },
+   "我想用盆洗衣服。": {
+    "e": "I'd like to wash clothes in the basin.",
+    "why": "This is something you want to do, not why the basin is on the floor."
+   },
+   "小区门口有一个车站。": {
+    "e": "There's a bus stop at the gate of the estate.",
+    "why": "This says what is outside the gate, not what the estate is like."
+   },
+   "我住在三号楼五层。": {
+    "e": "I live on the fifth floor of Building 3.",
+    "why": "This says where you live, not what the estate is like."
+   },
+   "窗户太大了，关不上。": {
+    "e": "The window is too big to close.",
+    "why": "They ask about the equipment, not a window that will not close."
+   },
+   "店里的设备都是新买的。": {
+    "e": "The equipment in the shop is all new.",
+    "why": "They ask if it is switched off, not if it is new."
    }
   },
   "q": {
@@ -1711,7 +1804,13 @@
    "厨房又漏水了，怎么办？｜我去给物业打电话。": "给物业打电话: 物业 is the building's management office.",
    "你的鞋怎么全湿了？｜外面的雨下得太大了。": "外面的雨下得太大了: the rain outside is very heavy.",
    "他今天又把伞忘在地铁上了。｜他早晚会把自己也丢了。": "The first speaker says 把伞忘在地铁上: the umbrella.",
-   "你觉得这家健身房怎么样？｜设备很新，价格也合适。": "设备很新，价格也合适: new equipment and a fair price."
+   "你觉得这家健身房怎么样？｜设备很新，价格也合适。": "设备很新，价格也合适: new equipment and a fair price.",
+   "这张照片贴在哪儿好？｜贴在门旁边的墙上吧。": "门旁边的墙上 means on the wall next to the door.",
+   "那条路好走吗？｜又窄又弯，你开车小心点儿。": "又窄又弯 means both narrow and winding.",
+   "你在找什么？｜工具。我要把书架固定在墙上。": "把书架固定在墙上 means to fix the bookshelf to the wall.",
+   "地上怎么放着一个盆？｜房顶漏水，我用盆接水。": "房顶漏水 means the roof is leaking, and 接水 is to catch the water.",
+   "你住的小区怎么样？｜设施很全，就是早晚有点儿吵。": "就是 brings in the one problem: 早晚有点儿吵, a bit noisy in the morning and evening.",
+   "店里的电器设备都关了吗？｜都关了，窗户也关好了。": "都关了 means everything is switched off."
   },
   "n": {
    "儿子在墙上贴满了球星的照片，我说太乱了，他说等他有名了，就贴自己的。｜儿子希望自己将来有名。": "等他有名了: he talks about when he is famous.",
@@ -1785,6 +1884,54 @@
    "杯子的盖是玻璃做的。": {
     "e": "The lid of the cup is made of glass.",
     "why": "This describes the lid, not whether the water is ready to drink."
+   },
+   "考试在下个星期三。": {
+    "e": "The exam is next Wednesday.",
+    "why": "They ask about an exam you have already taken."
+   },
+   "考试以前我没睡好。": {
+    "e": "I didn't sleep well before the exam.",
+    "why": "This is about the night before, not how the exam went."
+   },
+   "新家离公司很近。": {
+    "e": "The new home is close to the office.",
+    "why": "This says where the home is, not what it still needs."
+   },
+   "新家的客厅很大。": {
+    "e": "The new living room is very big.",
+    "why": "The size of the room is not something you still need."
+   },
+   "我用手把杯子洗干净了。": {
+    "e": "I washed the glass clean by hand.",
+    "why": "Washing a glass does not say how you got hurt."
+   },
+   "我的手比你的大。": {
+    "e": "My hand is bigger than yours.",
+    "why": "This compares hands and says nothing about the injury."
+   },
+   "开水是我刚才烧的。": {
+    "e": "I boiled the water just now.",
+    "why": "They ask where to put it, not who boiled it."
+   },
+   "这杯茶真好喝。": {
+    "e": "This tea is really good.",
+    "why": "This is about tea, not about putting down the hot water."
+   },
+   "电动牙刷是朋友送的。": {
+    "e": "The electric toothbrush was a present from a friend.",
+    "why": "This says who gave it, not why it stopped."
+   },
+   "我每天刷两次牙。": {
+    "e": "I brush my teeth twice a day.",
+    "why": "This is your habit, not the reason it stopped."
+   },
+   "这条鱼真新鲜，快做吧。": {
+    "e": "This fish is really fresh. Cook it now.",
+    "why": "The fish smells bad, so it is not fresh."
+   },
+   "客人昨天就走了。": {
+    "e": "The guests left yesterday.",
+    "why": "They will be here any minute, so they cannot have left."
    }
   },
   "q": {
@@ -1887,7 +2034,13 @@
    "你的腿怎么受伤了？｜下楼的时候摔了一下。": "下楼的时候摔了一下: a fall while going downstairs.",
    "冰箱里是什么味道？真难闻！｜上个星期的鱼臭了。": "上个星期的鱼臭了: last week's fish has gone off.",
    "你骑车怎么不看路啊？｜对不起，我差点儿撞到你。": "差点儿撞到你: nearly ran into the other person.",
-   "这杯水现在可以喝吗？｜不行，开水得放凉了再喝。": "开水得放凉了再喝: boiled water must cool first."
+   "这杯水现在可以喝吗？｜不行，开水得放凉了再喝。": "开水得放凉了再喝: boiled water must cool first.",
+   "这次考试考得怎么样？｜很糟糕，一半的题我都不会。": "很糟糕 means it went terribly.",
+   "你们的新家还缺什么？｜家电都还没买呢。": "家电 are household appliances, and 还没买 means not bought yet.",
+   "你的手怎么受伤了？｜捡碎玻璃的时候不小心弄伤了。": "捡碎玻璃的时候 means while picking up broken glass.",
+   "开水放在这儿，行吗？｜先把盖子盖好，别洒了。": "把盖子盖好 means to put the lid on properly.",
+   "电动牙刷怎么不动了？｜电池没电了，换一个吧。": "电池没电了 means the battery is dead.",
+   "糟了，鱼都臭了！客人马上就到！｜别急，我们请客人出去吃吧。": "出去吃 means to go out to eat."
   },
   "n": {
    "这家商场的家电周末打折，我本来只想买洗衣机，最后连冰箱和电视也买了。｜作者买的比计划的多。": "连冰箱和电视也买了: a fridge and a television as well.",
@@ -1961,6 +2114,30 @@
    "他打针的时候一点儿也没哭。": {
     "e": "He didn't cry at all when he had his injection.",
     "why": "This says he did not cry, but he is crying now."
+   },
+   "这个帽子是昨天刚买的。": {
+    "e": "I only bought this hat yesterday.",
+    "why": "This says when you bought the hat, not why you keep it on."
+   },
+   "我进门以前就摘了。": {
+    "e": "I took it off before I came in.",
+    "why": "You are still wearing it, so you did not take it off."
+   },
+   "可以，这种盒子特别便宜。": {
+    "e": "Yes, this kind of box is really cheap.",
+    "why": "Being cheap has nothing to do with heating it."
+   },
+   "我已经把菜加热好了。": {
+    "e": "I've already heated up the food.",
+    "why": "This is about the food, not whether the box can be heated."
+   },
+   "两只猫都是去年来我家的。": {
+    "e": "Both cats came to us last year.",
+    "why": "This says when they came, not how they get on."
+   },
+   "一只是白的，一只是黑的。": {
+    "e": "One's white and one's black.",
+    "why": "This describes their colours, not how they get on."
    }
   },
   "q": {
@@ -2002,7 +2179,7 @@
    },
    "陈浩忘了买什么？｜红气球｜一次性杯子｜日用品": {
     "qe": "What did Chen Hao forget to buy?",
-    "why": "He says 一次性杯子呢？我忘了买.",
+    "why": "He says 我忘了买一次性杯子.",
     "o": {
      "红气球": "Red balloons",
      "一次性杯子": "Disposable cups",
@@ -2020,7 +2197,7 @@
    },
    "晓雨为什么看不见柜子最里面？｜灯坏了｜柜子门关着｜报纸挡住了": {
     "qe": "Why couldn't Xiaoyu see the very back of the cupboard?",
-    "why": "The story says 最里面被报纸挡住了.",
+    "why": "The story says 最里面还被报纸挡住了.",
     "o": {
      "灯坏了": "The light was broken",
      "柜子门关着": "The cupboard door was shut",
@@ -2067,7 +2244,10 @@
    "你家的猫怎么不出来？｜它害怕客人，躲在床下面。": "躲在床下面: hiding under the bed.",
    "我可以摸一下你的狗吗？｜可以，它特别喜欢小孩儿。": "特别喜欢小孩儿: it is especially fond of children.",
    "你坐在后面看得见吗？｜前面的人挡住我了。": "前面的人挡住我了: the person in front is in the way.",
-   "孩子抱着玩具哭什么呢？｜他怎么也不愿意打针。": "怎么也不愿意打针: he refuses to have the injection."
+   "孩子抱着玩具哭什么呢？｜他怎么也不愿意打针。": "怎么也不愿意打针: he refuses to have the injection.",
+   "你怎么进了门也不摘帽子？｜头发剪坏了，我不敢摘。": "头发剪坏了: the haircut went wrong, so the hat stays on.",
+   "这种一次性盒子可以加热吗？｜不行，一加热就变臭了。": "一加热就变臭了: heat it and it smells at once.",
+   "你家的两只猫相处得怎么样？｜像闹离婚一样，彼此躲着，谁也不看谁。": "彼此躲着，谁也不看谁: each one keeps away from the other."
   },
   "n": {
    "我在院子里摘了几朵花，插在瓶子里送给奶奶，奶奶却说：“这是我种了一年的花！”｜那些花本来就是奶奶的。": "这是我种了一年的花: Grandma had grown them for a year.",
@@ -2141,6 +2321,30 @@
    "住宿一晚是三百块。": {
     "e": "A night's stay is three hundred yuan.",
     "why": "This gives the price, not whether night check-in is possible."
+   },
+   "周末的公园人特别多。": {
+    "e": "The park is really crowded at weekends.",
+    "why": "This is about the park, not what you do yourself."
+   },
+   "我上个周末加班了。": {
+    "e": "I worked overtime last weekend.",
+    "why": "This is work, and only last weekend. The question is how you usually relax."
+   },
+   "橙子在冰箱最下面一层。": {
+    "e": "The oranges are on the bottom shelf of the fridge.",
+    "why": "This says where the oranges are, not why there are so many."
+   },
+   "我不太喜欢吃橙子。": {
+    "e": "I don't really like oranges.",
+    "why": "If you do not like them, that is no reason to buy so many."
+   },
+   "好啊，他明天就要结婚了。": {
+    "e": "Yes, he's getting married tomorrow.",
+    "why": "He has just had his heart broken, so there is no wedding."
+   },
+   "弟弟的房间在二楼。": {
+    "e": "His room's on the first floor.",
+    "why": "This says where his room is, not whether to go and comfort him."
    }
   },
   "q": {
@@ -2251,7 +2455,10 @@
    "你把巧克力藏到哪儿了？｜在冰箱最下面一层。": "冰箱最下面一层: the bottom shelf of the fridge.",
    "孩子又忘了锁门，真让人生气。｜毕竟还是个孩子，别生气。": "The first speaker says 忘了锁门: he forgot to lock the door.",
    "今晚一起去吃烤鸭怎么样？｜今天太累了，改天吧。": "今天太累了: too tired today.",
-   "你们宾馆夜间还能办入住吗？｜可以，一楼一直有人。": "The caller asks 夜间还能入住吗: whether guests can check in at night."
+   "你们宾馆夜间还能办入住吗？｜可以，一楼一直有人。": "The caller asks 夜间还能入住吗: whether guests can check in at night.",
+   "你周末一般怎么休闲？｜在家躺着，连日用品都在网上买。": "在家躺着: at home, lying down.",
+   "你怎么买了这么多橙子？｜大爷傍晚急着回家，便宜卖给我了。": "便宜卖给我了: he sold them at a low price.",
+   "弟弟失恋了，要不要去安慰他？｜他把自己锁在房间里了，改天吧。": "把自己锁在房间里了: he has shut himself in and locked the door."
   },
   "n": {
    "傍晚楼下最热闹，孩子踢球，大人聊天儿，爷爷拿着扇子坐在旁边，说是看球，其实睡着了。｜爷爷一直在认真看孩子踢球。": "说是看球，其实睡着了: he says he is watching, but he is asleep.",

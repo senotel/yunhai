@@ -3693,7 +3693,7 @@
     "story": 15073738,
     "captions": [
      {
-      "photo": 4247734,
+      "photo": 17888328,
       "zh": "他正在拆一个大箱子。",
       "en": "He is opening a big box.",
       "hint": "He is opening up a big box"
@@ -4258,10 +4258,11 @@
      "minutes": 2.5,
      "words": [
       "充电",
+      "臭",
       "糟糕",
       "烧"
      ],
-     "handwrite": "充电"
+     "handwrite": "臭"
     },
     {
      "id": "t2u4.p1",
@@ -4277,7 +4278,8 @@
      "words": [
       "家电",
       "加热",
-      "锅"
+      "锅",
+      "洒"
      ],
      "handwrite": "锅"
     },
@@ -4309,10 +4311,9 @@
       "玻璃",
       "碎",
       "摔",
-      "洒",
       "撞"
      ],
-     "handwrite": "电池"
+     "handwrite": "碎"
     },
     {
      "id": "t2u4.p3",
@@ -4328,12 +4329,11 @@
      "words": [
       "电动",
       "糟",
-      "臭",
       "开水",
       "盖",
       "捡"
      ],
-     "handwrite": "臭"
+     "handwrite": "盖"
     },
     {
      "id": "t2u4.p4",
@@ -4444,7 +4444,7 @@
     "story": 14494703,
     "captions": [
      {
-      "photo": 9858654,
+      "photo": 12011650,
       "zh": "锅上盖着盖子，下面的火很大。",
       "en": "The pot has its lid on, and the flame underneath is high.",
       "hint": "A lidded pot over a strong flame"
@@ -4861,9 +4861,9 @@
     ]
    },
    "teacher_talks": [
+    "一次性 is not only for cups",
     "摸, 碰 or 抓: how do you touch it?",
-    "Lost your phone? Not 丢失!",
-    "一次性 is not only for cups"
+    "Lost your phone? Not 丢失!"
    ],
    "role_play": [
     {
@@ -5103,6 +5103,7 @@
      "type": "characters",
      "minutes": 3,
      "characters": [
+      "傍",
       "淡",
       "橙",
       "藏"
@@ -5147,6 +5148,15 @@
     }
    ],
    "characters": [
+    {
+     "c": "傍",
+     "word": "傍晚",
+     "parts": [
+      "亻",
+      "旁"
+     ],
+     "kin": []
+    },
     {
      "c": "淡",
      "word": "淡",
@@ -5220,9 +5230,9 @@
     ]
    },
    "teacher_talks": [
+    "Light tea, light box, light coat",
     "Is it 傍晚, 晚上 or 夜间?",
-    "改天 may mean never",
-    "Light tea, light box, light coat"
+    "改天 may mean never"
    ],
    "role_play": [
     {
@@ -39079,7 +39089,7 @@
    "sense": "smelly, stinking",
    "official": 2169,
    "chapter": "t2u4",
-   "stop": "t2u4.l4",
+   "stop": "t2u4.l1",
    "was_stop": "t2u4.l4",
    "new_chars": "臭",
    "returns": [
@@ -52203,7 +52213,7 @@
    "sense": "to spill, to sprinkle",
    "official": 2941,
    "chapter": "t2u4",
-   "stop": "t2u4.l3",
+   "stop": "t2u4.l2",
    "was_stop": "t2u4.l3",
    "new_chars": "洒",
    "returns": [

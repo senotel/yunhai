@@ -379,13 +379,14 @@ def slower(out, st=None):
         elif os.path.exists(g): os.remove(g)
     print(made, 'of them also have a gently slowed copy')
 
+FIRST = int(os.environ.get('FIRST', 1))   # units up to this one are recorded whole, at both speeds, before any later one
 def todo(out, k=0, of=1):
     """What still has to be recorded, in order: (order, slow, speaker, text)."""
     jobs = []
     for t, (o, v) in plan().items():
         if cast.h(t) % of != k: continue
         for slow in (0, 1)[:1 if o[1] == 2 else 2]:               # tiles are only ever played at normal speed
-            if not os.path.exists(f'{out}/{master(t, slow)}'): jobs.append(((0 if o[0] < 2 else 1 + slow, o[0], o[1] + slow / 2), slow, v, t))
+            if not os.path.exists(f'{out}/{master(t, slow)}'): jobs.append(((0 if o[0] <= FIRST else 1 + slow, o[0], o[1] + slow / 2), slow, v, t))
     return sorted(jobs)                                           # headwords and unit 1 in both speeds, then every line at normal speed, then slowly
 
 def make(out, share='0/1'):
