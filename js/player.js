@@ -1,6 +1,6 @@
 import { state, save, countReview, setOption, stopDone } from './store.js';
 import { speak, stop, canListen, listen, chime, warm } from './audio.js';
-import { stepsFor, again, isPunct, EAR, TIER } from './exercises.js';
+import { stepsFor, again, isPunct, EAR, TIER, strangers, taughtBefore } from './exercises.js';
 import { go } from './back.js';
 import { dueFor, known, mark, commit, restNow, stash, stashed, unstash, lastLeft, hasPlace, stamp, paintFade } from './learn-memory.js';
 import { diff, chars as marked, words as wordDiff } from './learn-diff.js';
@@ -29,7 +29,7 @@ export async function openNode(id) {
     const [theme, ink, more] = await Promise.all([loadTheme(u.th), loadStrokes(u.th), loadMore(u.th).catch(() => ({ s: {} }))]);
     if (mine !== live) return;
     const unit = theme.units.find(x => x.id === u.id), sig = stamp(unit, PLAN), old = stashed(id, sig);
-    const fresh = () => ({ id, i: 0, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0, q: stepsFor(node.n, unit, D.byKey, { pool: D.words.filter(w => w.th === u.th), audio: !quiet(), strokes: new Set(Object.keys(ink)), more: more.s, due: dueFor(u.id, D.byKey), known }) });
+    const fresh = () => ({ id, i: 0, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0, q: stepsFor(node.n, unit, D.byKey, { pool: D.words.filter(w => w.th === u.th), audio: !quiet(), strokes: new Set(Object.keys(ink)), hard: HARD, more: more.s, due: dueFor(u.id, D.byKey), known }) });
     const begin = r => { if (mine !== live) return; run = r; run.n ||= run.q.length; run.tally ||= {}; run.sp ||= [0, 0]; Object.assign(run, { unit, u, node, ink, sig }); pct = 100 * run.i / run.n; shell(); draw(); };
     if (!old) return begin(fresh());
     // a place was kept: carry on from it, or start the stop again
@@ -42,6 +42,25 @@ export async function openNode(id) {
     sheet.addEventListener('close', () => { if (!chosen) begin({ ...old, id }); }, { once: true });
   } catch (e) { console.error(e); if (mine === live) fail(); }
 }
+/* ---------- new words stand out; a word that has not been taught is explained ---------- */
+// data/above.json: the words above HSK 4 in the course's sentences that the course does not teach (tools/above.py)
+const HARD = new Set(), OLD = new Set(); fetch('data/above.json').then(r => r.json()).then(a => { for (const t of a.hard) HARD.add(t); for (const t of a.old) OLD.add(t); }).catch(() => {});
+const brief = g => (g || '').split(/[;(]/)[0].trim() || g;
+function dress(pane, st) {
+  const node = run.id.split('.')[1], kind = node[0], n = +node.slice(1), told = run.told ||= [];
+  const fresh = new Set(kind === 'l' || kind === 'p' ? run.unit.lessons[n - 1]?.words : []);
+  const met = new Set(run.q.slice(0, run.i + 1).filter(s => s.type === 'word').map(s => s.k));
+  const odd = strangers(st, run.unit, D.byKey, { limit: taughtBefore(node, run.unit, D.byKey), hard: HARD, old: OLD, met });
+  // this lesson's words: colour and a soft marker, every time. Untaught words: a dotted line. Both answer a tap with the meaning.
+  const paint = () => { for (const t of $$('.tok:not(.dr),.tile:not(.dr)', pane)) { t.classList.add('dr'); const x = t.dataset.t ?? ($('b', t) || t).textContent; if (fresh.has(x)) t.classList.add('nw'); else if (odd.includes(x)) t.classList.add('un'); } };
+  paint(); new MutationObserver(paint).observe(pane, { childList: true, subtree: true });
+  // one character alone can mean several things: it gets the dotted line and answers a tap, but no printed meaning that might be the wrong one
+  const first = odd.filter(t => !told.includes(t) && t.length > 1); if (!first.length) return;
+  told.push(...first);
+  const at = $('.step>.stim,.step>.talk,.step>.qline', pane), opts = $('.step>.opts,.step>.tiles', pane);
+  (at || opts || $('.step', pane).lastElementChild).insertAdjacentHTML(at || !opts ? 'afterend' : 'beforebegin', `<dl class="newh" aria-label="Words you have not met">${first.map(t => { const w = D.byWord[t]; return `<div><dt lang="zh-CN">${esc(t)}</dt><dd>${esc(brief(w?.g || D.dict[t]))}</dd></div>`; }).join('')}</dl>`);
+}
+
 function keep() { const { id, q, i, n, right, asked, missed, tally, sp, ms, sig } = run; stash(id, sig, { q, i, n, right, asked, missed, tally, sp, ms }); }
 
 /* ---------- the frame: it stays put while the steps slide past ---------- */
@@ -88,7 +107,7 @@ function draw() {
   $('.track').classList.remove('won'); $('.noear').hidden = quiet() || !(EAR.has(st.type) || ['pairs', 'reply'].includes(st.type));
   pane.className = 'pane is-' + st.type; pane.innerHTML = '<div class="step"></div><footer class="foot"></footer>';
   stage.append(pane); scrollTo(0, 0);
-  STEPS[st.type](st, w, $('.step', pane), $('.foot', pane)); glass(pane);
+  STEPS[st.type](st, w, $('.step', pane), $('.foot', pane)); glass(pane); if (run.unit && run.id) dress(pane, st);
   if (st.again) $('.step', pane).insertAdjacentHTML('afterbegin', `<p class="was">${icon('redo')}Previous mistake</p>`);
   if (old) {
     const a = $('.step>.ask:first-child', old), b = $('.step>.ask:first-child', pane), same = a && b && a.textContent === b.textContent;

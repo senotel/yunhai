@@ -60,20 +60,41 @@ export function asks(s, unit, byKey) {
 export const picOf = (unit, w) => { for (let a = 0; a < unit.pics.length; a++) { const i = unit.pics[a].findIndex(x => x.s.t.includes(w.w)); if (i >= 0) return [a, i]; } return null; };
 // The whole sentences a step puts in front of the learner, to read or to hear, by the time it is answered.
 // A sentence is only asked for as a build once it has been in one of these (tests/_content.js).
-export function reads(s, unit, byKey) {
+export const reads = (s, unit, byKey) => sents(s, unit, byKey, true).map(text);
+// Every sentence a step shows or asks about. whole: only those it gives to read or hear in full by the time it is answered.
+export function sents(s, unit, byKey, whole = false) {
   const w = byKey[s.k], t = s.type, c = unit.chats[s.n];
-  const ss = t === 'word' ? [(p => p ? unit.pics[p[0]][p[1]].s : w.s)(picOf(unit, w))]
+  return t === 'word' ? [(p => p ? unit.pics[p[0]][p[1]].s : w.s)(picOf(unit, w))]
     : t === 'cloze' || t === 'type' || t === 'speak' ? [s.s || w.s]
     : t === 'gist' ? s.opts.map(k => byKey[k].s)
     : t === 'grammar' ? unit.lessons[s.n].grammar.ex
     : t === 'talk' ? unit.talks[s.n].ex.map(x => x.s)
     : t === 'dialogue' ? unit.dialogues[s.n].l.map(l => l.s)
     : t === 'story' ? unit.story.p
-    : t === 'reply' || t === 'hear' ? [c.a, c.b]
-    : t === 'chat' ? [c.b]
+    : t === 'reply' ? [c.a, c.b, ...(whole ? [] : c.x)]
+    : t === 'hear' ? [c.a, c.b]
+    : t === 'chat' ? (whole ? [c.b] : [c.a, c.b])
     : t === 'caption' ? unit.pics[s.set].map(x => x.s)
-    : t === 'order' ? [s.s] : [];
-  return ss.map(text);
+    : t === 'order' ? [s.s]
+    : whole ? []
+    : t === 'say' ? [unit.says[s.n].t, ...unit.says[s.n].o]
+    : t === 'note' ? [unit.notes[s.n].s, unit.notes[s.n].q]
+    : t === 'picword' ? [unit.pics[s.pic[0]][s.pic[1]].s]
+    : ['meaning', 'listen', 'spell', 'write'].includes(t) && w ? [w.s] : [];
+}
+// How many of the course's words have been taught when a stop opens (a New words stop teaches its own as it goes)
+export function taughtBefore(node, unit, byKey) {
+  const { at } = course(byKey), kind = node[0], n = +node.slice(1) || 0, upto = kind === 'l' ? n - 1 : kind === 'p' ? n : kind === 'r' || kind === 't' ? n * 2 : 4;
+  return (at[unit.id]?.[0] ?? 0) + unit.lessons.slice(0, upto).reduce((a, l) => a + l.words.length, 0);
+}
+// The words in a step's sentences that the learner has not been taught: a course word that comes later (or, in its own
+// lesson, has not been shown yet), or a word above HSK 4 (hard). The player underlines these and gives their meaning.
+// A course word of one character is left out: in a sentence it is usually the everyday sense (白 white, 结 in 结了婚),
+// and the course's own meaning for it would be the wrong one.
+export function strangers(s, unit, byKey, { limit, hard = new Set(), old = new Set(), met = new Set() }) {
+  const { byWord, idx } = course(byKey), out = new Set();
+  for (const x of sents(s, unit, byKey)) for (const t of x.t) { const v = byWord[t]; if (v ? idx[v.k] >= limit && !met.has(v.k) && !old.has(t) && t.length > 1 : hard.has(t)) out.add(t); }
+  return [...out];
 }
 
 /* ---------- telling answers apart ---------- */
@@ -171,17 +192,20 @@ function plan(node, unit, byKey, ctx) {
   const upto = kind === 'l' || kind === 'p' ? n : kind === 'r' || kind === 't' ? n * 2 : 4, mine = groups.slice(0, upto).flat(), known = new Set(mine.map(w => w.k));
   const before = words.slice(0, at[unit.id]?.[0] ?? 0);
   let cand = [...mine, ...before.slice(-200)], unseen = [];   // unseen: this lesson's words that haven't been shown yet
-  if (cand.length < 40) cand = [...new Set([...cand, ...all, ...(ctx.pool || [])])];
+  // at the very start of the course too few words have been taught to choose among: then the chapter's own words fill in
+  const thin = cand.length < 40, wide = thin ? [...new Set([...cand, ...all, ...(ctx.pool || [])])] : cand; if (thin) cand = [...new Set([...cand, ...all])];   // wide: for meanings in English, where an untaught word does no harm
   // Near-twins (a shared character in the same part of speech, or meanings that overlap) are never each other's wrong
   // answer until both have been recalled on two separate days.
   const twin = (a, b) => a !== b && ((twins[a.k] ||= {})[b.k] ??= alike(a.g, b.g) || (sort(a) === sort(b) && [...a.w].some(c => b.w.includes(c))));
   const early = (w, v) => !!v && twin(w, v) && !(isKnown(w.k) && isKnown(v.k));
-  const safeX = w => w.x.filter(x => !early(w, byWord[x]));
+  // a wrong choice the learner can't know (a word taught later, or one above the level) teaches nothing and can't be explained
+  const hard = ctx.hard || new Set(), far = t => { const v = byWord[t]; return v ? !known.has(v.k) && idx[v.k] >= (at[unit.id]?.[0] ?? 0) && !(thin && v.u === unit.id) || unseen.includes(v) : hard.has(t); };
+  const safeX = w => w.x.filter(x => !early(w, byWord[x]) && !far(x));
   // Older words to bring back: the ones the schedule says are due. Without a schedule (tests, a first run), recent chapters.
   const dues = ctx.due ? ctx.due.map(k => byKey[k]).filter(w => w && w.u !== unit.id) : weave(mix(before.slice(-18)), mix(before.slice(-120, -18)).slice(0, 4));
 
   /* ----- one step of each kind ----- */
-  const glosses = (w, tight) => take(cand.filter(v => v.w !== w.w && !close(v.g, w.g) && !unseen.includes(v) && !early(w, v)), 3,
+  const glosses = (w, tight) => take(wide.filter(v => v.w !== w.w && !close(v.g, w.g) && !unseen.includes(v) && !early(w, v)), 3,
     v => (sort(v) === sort(w) ? 0 : tight ? 1 : 3) + Math.abs(v.g.length - w.g.length) / (w.g.length + 8) * (tight ? 14 : 4) + (v.u === w.u ? 0 : .8) + rnd() * 1.5,
     (v, got) => got.every(x => !alike(x.g, v.g))).map(v => v.g);
   const meaning = w => { let o = glosses(w); if (tells(w.g, o)) o = glosses(w, true); return { type: 'meaning', k: w.k, opts: mix([w.g, ...o]) }; };
@@ -202,6 +226,7 @@ function plan(node, unit, byKey, ctx) {
   // Read a whole sentence closely. The other choices are the lesson's own sentences, those sharing the most words with it,
   // so it has to be read to the end. dir en: Chinese, choose the English; zh: English, choose the Chinese.
   const gist = (w, dir, ws) => {
+    if (ws.length < 3) return null;
     const mineT = new Set(w.s.t.filter(t => !isPunct(t)));
     const o = take(ws.filter(v => v !== w), 3, v => -v.s.t.filter(t => mineT.has(t)).length + rnd() * .5, (v, got) => [w, ...got].every(x => text(x.s) !== text(v.s) && x.s.e !== v.s.e));
     return o.length < 2 ? null : { type: 'gist', of: w.k, dir, opts: mix([w.k, ...o.map(v => v.k)]) };
@@ -273,21 +298,20 @@ function plan(node, unit, byKey, ctx) {
   if (kind === 'l') {
     // Meet a word and recognise it at once, meet the next, then come back to the one before in a sentence.
     const ws = groups[n - 1], m = ws.length, q = n === 1 ? [{ type: 'lead' }] : [], g = les[n - 1].grammar, d2 = n > 1 ? due('meaning', 'cloze') : [];
-    // one guess per lesson, before the word is shown, for a word made of characters already met: it never counts
-    const gi = ws.findIndex(w => len(w) > 1 && [...w.w].every(c => born[c] < idx[w.k]));
     // Two of the words are read in whole sentences in place of a gap-fill: the one whose sentence is built at the end
     // (Chinese to English), and one more (English to Chinese). One word with a photograph comes back as the photograph alone.
-    const e = easy(ws), wr = written(ws), gx = g && spareLine(g.ex)[0], z = ws.slice(0, -1).find(w => w !== e);
+    // Its choices are sentences of words already shown, so the first of these comes after the third word.
+    const e = easy(ws), wr = written(ws), gx = g && spareLine(g.ex)[0], z = ws.slice(1, -1).find(w => w !== e);
     const pw = ws.slice(0, -1).filter(w => w !== e && w !== z && w !== wr).map(w => picword(w, ws)).find(Boolean);
     ws.forEach((w, i) => {
       unseen = ws.slice(i + 1);
-      if (i === gi) q.push({ ...meaning(w), type: 'guess' });
       q.push({ type: 'word', k: w.k }, meaning(w));
-      const b = ws[i - 1]; if (b) q.push(b === e && gist(b, 'en', ws) || b === z && gist(b, 'zh', ws) || cloze(b));
+      const b = ws[i - 1], met = ws.slice(0, i + 1); if (b) q.push(b === e && gist(b, 'en', met) || b === z && gist(b, 'zh', met) || cloze(b));
     });
     unseen = [];
+    const eRead = e && !q.some(s => s.type === 'gist' && s.of === e.k) && gist(e, 'en', ws);
     // the pattern is built with its model in view and no spare tiles: copying a shape comes before free building
-    const tail = arrange([pairs(ws, 5, true), cloze(ws[m - 1]), d2[0], g && { type: 'grammar', n: n - 1 }, gx && order(gx, null, 0, [], { g: n - 1 }), pw, d2[1], e && build(e, 2)], q.at(-1));
+    const tail = arrange([pairs(ws, 5, true), cloze(ws[m - 1]), d2[0], g && { type: 'grammar', n: n - 1 }, gx && order(gx, null, 0, [], { g: n - 1 }), pw, d2[1], eRead, e && build(e, 2)], q.at(-1));
     return [...q, ...tail, wr && write(wr)].filter(Boolean);
   }
   if (node === 'p1') {

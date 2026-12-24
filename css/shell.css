@@ -119,14 +119,35 @@
 .end h3{align-self:stretch;text-align:left;margin-top:32px}.end .recap{align-self:stretch;text-align:left;padding:4px 8px 4px 18px}.end .recap li{padding:11px 0;min-height:60px}.end .recap .wz{font-size:22px}.end .recap li:first-child{border:0}
 .endf .soft .ic{width:12px;height:12px;opacity:.6;margin-left:-2px}
 
-/* ---------- The brand: one first moment when the app opens, then a quiet mark where a page has room for it ---------- */
-#hello{position:fixed;inset:0;z-index:99;display:grid;place-content:center;justify-items:center;gap:14px;background:var(--paper);color:var(--ink);pointer-events:none;animation:hello-out .2s ease .47s forwards}
-#hello path{stroke-dasharray:1;stroke-dashoffset:1;animation:hello-draw .4s cubic-bezier(.3,0,.2,1) .04s forwards}
-#hello b{font-size:22px;font-weight:500;letter-spacing:-.04em;animation:hello-in .3s ease .12s backwards}
-@keyframes hello-draw{to{stroke-dashoffset:0}}@keyframes hello-in{from{opacity:0;transform:translateY(4px)}}@keyframes hello-out{to{opacity:0;visibility:hidden}}
+/* ---------- The brand ----------
+   The mark is shown as the app's own tile (dark glass, light mark) wherever a brand belongs: the head of Learn, the head of a
+   sub-page, the seal on a medal, the top of a finished stop, the foot of Me. Never inside an exercise, and one at a time:
+   at 900 px and up the tile in the top left corner is the one, so the small ones step back. */
+:root{--tile:url(../img/tile.png);--sea:#fff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--tile:url(../img/tile-light.png);--sea:#ffffff24}}
+:root[data-theme=dark]{--tile:url(../img/tile-light.png);--sea:#ffffff24}
+.ytile{display:block;flex:none;width:40px;height:40px;background:var(--tile) center/contain no-repeat;filter:drop-shadow(0 1px 2px light-dark(#00000030,#000000a6)) drop-shadow(0 5px 8px light-dark(#0000001f,#00000080))}
+.doinst .ytile{width:44px;height:44px}
+/* the opening moment: the mark writes itself, stroke by stroke, over a sea of cloud */
+#hello{position:fixed;inset:0;z-index:99;display:grid;place-content:center;justify-items:center;gap:10px;overflow:hidden;background:var(--paper);color:var(--ink);pointer-events:none;animation:hello-out .2s ease .49s forwards}
+#hello svg{position:relative;z-index:1;margin-top:-8vh}#hello path{stroke-dasharray:1;stroke-dashoffset:1;animation:hello-draw .4s cubic-bezier(.3,0,.2,1) .03s forwards}
+#hello b{position:relative;z-index:1;font-size:26px;font-weight:500;letter-spacing:-.04em;animation:hello-in .3s ease .12s backwards}
+#hello i{position:absolute;inset:auto -12% -6%;height:42%;filter:blur(16px);animation:hello-sea .7s ease-out both;
+  background:radial-gradient(60px 46px at 8% 46%,var(--sea) 98%,#0000),radial-gradient(84px 60px at 24% 52%,var(--sea) 98%,#0000),radial-gradient(70px 50px at 41% 44%,var(--sea) 98%,#0000),radial-gradient(96px 66px at 59% 54%,var(--sea) 98%,#0000),radial-gradient(74px 52px at 77% 45%,var(--sea) 98%,#0000),radial-gradient(88px 60px at 93% 52%,var(--sea) 98%,#0000),linear-gradient(#0000 52%,var(--sea) 53%)}
+@keyframes hello-draw{to{stroke-dashoffset:0}}@keyframes hello-in{from{opacity:0;transform:translateY(4px)}}@keyframes hello-out{to{opacity:0;visibility:hidden}}@keyframes hello-sea{from{transform:translate(3%,14%);opacity:0}}
 .seen #hello,[data-calm] #hello{display:none}@media(prefers-reduced-motion:reduce){#hello{display:none}}
-.yh{display:flex;align-items:center;gap:8px;padding:max(14px,env(safe-area-inset-top)) 0 0;margin-bottom:calc(-1*max(0px,env(safe-area-inset-top) - 12px));font-size:20px;font-weight:500;letter-spacing:-.04em;line-height:28px}.yh svg{width:28px;height:28px;flex:none}
-.page.me::after,.end::after{content:"";background:currentColor;-webkit-mask:url(../img/mark.svg) center/contain no-repeat;mask:url(../img/mark.svg) center/contain no-repeat}
-.page.me::after{display:block;width:28px;height:28px;margin:36px auto 0;color:var(--faint)}
-.end::after{width:26px;height:26px;margin-top:40px;color:var(--faint);flex:none}
-@media(min-width:900px){.yh{display:none}.brand{gap:11px;font-size:24px}.brand .mark{width:32px;height:32px}}
+/* waiting: the mark writes itself again and again, in place of a spinner */
+.wait .mark path{stroke-dasharray:1;animation:wait-draw 2.2s cubic-bezier(.4,0,.2,1) infinite}@keyframes wait-draw{0%{stroke-dashoffset:1;opacity:1}55%,80%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.wait:not(:has(svg))::before{content:"";display:block;width:64px;height:64px;margin:0 auto 14px;background:var(--ink);-webkit-mask:url(../img/mark.svg) center/contain no-repeat;mask:url(../img/mark.svg) center/contain no-repeat;animation:breathe 2.4s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.wait .mark path,.wait::before{animation:none!important}}[data-calm] .wait .mark path,[data-calm] .wait::before{animation:none!important}
+/* Learn, on a phone: the tile and the name head the page */
+.yh{display:flex;align-items:center;gap:11px;padding:max(16px,env(safe-area-inset-top)) 0 2px;margin-bottom:calc(-1*max(0px,env(safe-area-inset-top) - 12px));font-size:24px;font-weight:500;letter-spacing:-.045em;line-height:40px}
+/* the head of a sub-page (Streak, XP, Settings and the rest) when nothing else sits on the right */
+.tbar-r:empty{width:44px;height:44px;background:var(--tile) center/32px no-repeat;filter:drop-shadow(0 1px 2px light-dark(#0000002e,#000000a6))}
+/* a chapter medal carries the seal; a finished stop is headed by the tile */
+.won .medal::after{content:"";position:absolute;right:1%;bottom:1%;width:27%;aspect-ratio:1;border-radius:50%;background:#0d0d0e url(../img/icon-192-maskable.png) center/124%;box-shadow:0 0 0 3px var(--paper),0 0 0 3.5px var(--line),0 4px 10px -4px var(--shade);animation:seal .5s var(--spring) 1.3s backwards}@keyframes seal{from{transform:scale(0)}}
+.end:not(:has(.won))::before{content:"";width:48px;height:48px;margin-bottom:22px;flex:none;background:var(--tile) center/contain no-repeat;filter:drop-shadow(0 4px 8px light-dark(#00000033,#000000b3));animation:s-lift var(--d-slow) var(--ease) .15s backwards}
+/* the foot of Me: the tile and the name, as at the end of a book */
+.page.me::after{content:"Yunhai 云海";display:block;width:max-content;margin:44px auto 0;padding:52px 0 0;background:var(--tile) top center/44px no-repeat;font-size:15px;font-weight:500;letter-spacing:-.02em;color:var(--muted)}
+@media(prefers-reduced-motion:reduce){.won .medal::after,.end::before{animation:none}}
+@media(min-width:900px){.yh,.page.me::after{display:none}.tbar-r:empty{background:none;filter:none}.brand{gap:12px;font-size:26px;letter-spacing:-.045em}.brand .ytile{width:42px;height:42px}}

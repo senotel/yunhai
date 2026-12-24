@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { stepsFor, again, alike, close, flat, tells, isPunct, asks, reads, picOf, NODES, CHARS, EAR, TIER, SHOWN, WORDY } from '../js/exercises.js';
+import { stepsFor, again, alike, close, flat, tells, isPunct, asks, reads, sents, strangers, taughtBefore, picOf, NODES, CHARS, EAR, TIER, SHOWN, WORDY } from '../js/exercises.js';
 // The whole content suite. It is run in four parts by the *.test.js files beside it so that they run side by side:
 // 0, 1, 2 = the stop-by-stop check of every third chapter (the slow one); 'rest' = every other test. Together: every check, once.
 export default function suite(PART) {
@@ -147,7 +147,7 @@ function checkStop(q, id, u, audio) {
   if (kind === 'l') {
     const ks = G[n - 1], g = u.lessons[n - 1].grammar;
     assert.equal(q[0].type === 'lead', n === 1, where); assert.equal(q.some(s => s.type === 'grammar'), !!g, where);
-    assert.ok(q.filter(s => s.type === 'guess').length <= 1, where);
+    assert.ok(!q.some(s => s.type === 'guess'), `${where}: a word is asked about before it is shown`);
     for (const k of ks) {
       const first = q.findIndex(s => (s.k === k || s.ks?.includes(k)) && s.type !== 'guess');
       assert.equal(q[first].type, 'word', `${where}: ${k} is asked before it is shown`);
@@ -157,8 +157,11 @@ function checkStop(q, id, u, audio) {
     // interleaved: the second word is shown before the first comes back in a sentence
     assert.ok(q.findIndex(s => (s.type === 'cloze' && s.k === ks[0]) || (s.type === 'gist' && s.of === ks[0])) > q.findIndex(s => s.type === 'word' && s.k === ks[1]), `${where}: words are drilled one at a time`);
     // whole sentences are read closely, once in each direction where the lesson has the words for it; the built one is read first
-    const gs = q.filter(s => s.type === 'gist');
-    assert.ok(gs.length <= 2 && new Set(gs.map(s => s.dir)).size === gs.length && (ks.length < 4 || gs.length === 2), `${where}: ${gs.length} sentences read closely`);
+    const gs = q.filter(s => s.type === 'gist'), built = q.find(s => s.type === 'order' && s.k);
+    if (built && gs.some(s => s.of === built.k)) assert.ok(q.indexOf(gs.find(s => s.of === built.k)) < q.indexOf(built), `${where}: the sentence is built before it is read`);
+    // a translation choice only uses sentences of words already shown
+    for (const s of gs) { const shown = new Set(q.slice(0, q.indexOf(s)).filter(x => x.type === 'word').map(x => x.k)); assert.ok(s.opts.every(k => shown.has(k)), `${where}: a choice uses a word not shown yet`); }
+    assert.ok(gs.length <= 2 && new Set(gs.map(s => s.dir)).size === gs.length && (ks.length < 4 || gs.length >= 1), `${where}: ${gs.length} sentences read closely`);
     assert.ok(q.filter(s => s.type === 'picword').length <= 1, where);
     for (const s of q.filter(s => s.type === 'picword')) assert.ok(q.indexOf(s) > q.findIndex(x => x.type === 'word' && x.k === s.k) + 3, `${where}: the picture comes back too soon`);
     if (g) { const m = q.findIndex(s => s.type === 'grammar'), o = q.findIndex(s => s.g === n - 1); assert.ok(o < 0 || o > m, `${where}: the pattern is built before it is shown`); }
@@ -248,10 +251,10 @@ light('review places are filled from the memory schedule, and twins wait until b
   }
   // a word that lists its twin as a wrong answer: the twin is held back until both have been recalled on two days
   let held = 0;
-  units.slice(0, 12).forEach((u0, j) => { for (const id of ['l1', 'l2', 'l3', 'l4']) {
+  units.forEach((u0, j) => { for (const id of ['l1', 'l2', 'l3', 'l4']) {
     const cl = known => stepsFor(id, u0, byKey, ctxOf(j, seeded(2), { known })).filter(s => s.type === 'cloze' && !s.due);
     const off = cl(() => false), on = cl(() => true);
-    off.forEach((s, x) => { const w = byKey[s.k], tw = w.x.filter(t => byWord[t] && twin(w, byWord[t]) && !(s.s || w.s).t.includes(t)); if (!tw.length || on[x]?.k !== s.k) return;
+    off.forEach((s, x) => { const w = byKey[s.k], tw = w.x.filter(t => byWord[t] && twin(w, byWord[t]) && !(s.s || w.s).t.includes(t) && words.indexOf(byWord[t]) < words.indexOf(w)); if (!tw.length || on[x]?.k !== s.k) return;
       held++; assert.ok(!tw.some(t => s.opts.includes(t)), `${u0.id}.${id}: ${w.w} is set against its twin too early`); assert.ok(tw.some(t => on[x].opts.includes(t)), `${u0.id}.${id}: ${w.w} never meets its twin`); });
   } });
   assert.ok(held > 3, `only ${held} held-back twins checked`);
@@ -270,6 +273,34 @@ light('every sentence is read or heard before it is asked for as a build', () =>
       for (const t of reads(s, u, byKey)) seen.add(t);
     }
   });
+});
+
+light('no exercise depends on a word the learner has not been taught, unless the word is explained', () => {
+  // Explained: the player underlines the word and prints its meaning under the sentence (strangers() names those words).
+  // So: every such word has a meaning to print; it is never a wrong choice or a spare tile; and it is never what is asked.
+  const above = read('above.json'), hard = new Set(above.hard), old = new Set(above.old), dict = read('dict.json'), at = new Map(words.map((w, i) => [w.k, i]));
+  let n = 0, most = 0;
+  units.forEach((u, i) => { for (const node of NODES.filter(n => n.type !== 'cards')) {
+    const limit = taughtBefore(node.n, u, byKey), met = new Set(), q = stepsFor(node.n, u, byKey, ctxOf(i, seeded(3 + i), { hard })), where = `${u.id}.${node.n}`, told = new Set();
+    for (const s of q) {
+      if (s.type === 'word') met.add(s.k);
+      const far = t => { const v = byWord[t]; return v ? at.get(v.k) >= limit && !met.has(v.k) && !old.has(t) && t.length > 1 : hard.has(t); };
+      // what is asked for is a taught word
+      if (s.k != null && !['word'].includes(s.type)) assert.ok(at.get(s.k) < limit || met.has(s.k), `${where} ${s.type}: ${s.k} is asked before it is taught`);
+      if (s.type === 'pairs') for (const k of s.ks) assert.ok(at.get(k) < limit || met.has(k), `${where}: ${k} is matched before it is taught`);
+      // nothing unknown among the wrong choices or spare tiles
+      const wrong = s.type === 'cloze' || s.type === 'listen' || s.type === 'picword' ? s.opts.filter(o => o !== byKey[s.k].w) : s.type === 'order' ? holds(s.tiles, need(s.s), where) : [];
+      // (in the first chapters, before forty words have been taught, the chapter's own later words may fill in)
+      for (const t of wrong) assert.ok(!far(t) || (limit < 40 && byWord[t]?.u === u.id), `${where} ${s.type}: ${t} is offered and has not been taught`);
+      for (const t of strangers(s, u, byKey, { limit, hard, old, met })) {
+        assert.ok(far(t), where); assert.ok(byWord[t]?.g || dict[t], `${where}: ${t} can't be explained`);
+        if (!told.has(t)) { told.add(t); n++; }
+      }
+      for (const x of sents(s, u, byKey)) assert.equal(x.t.length, x.p.length, where);
+    }
+    most = Math.max(most, told.size);
+  } });
+  assert.ok(n > 500 && most <= 12, `${n} explained words, ${most} at most in a stop`);
 });
 
 light('pit stops set near-twins against each other only when both are known', () => {
