@@ -15,9 +15,11 @@
        "s": "姥姥 是 妈妈 的 妈妈 ， 今年 七十八 岁 了 。",
        "e": "Grandma is my mother's mother; she is seventy-eight this year.",
        "x": [
-        "姥爷",
-        "小姐"
-       ]
+        "医院",
+        "生日"
+       ],
+       "s2": "去 姥姥 家 的 火车票 买到 了 吗 ？",
+       "e2": "Did you get the train tickets to Grandma's?"
       },
       {
        "k": "姥爷",
@@ -25,9 +27,11 @@
        "s": "姥爷 和 姥姥 结婚 五十 年 了 ， 感情 一直 很 好 。",
        "e": "Grandpa and Grandma have been married for fifty years and have always been close.",
        "x": [
-        "外婆",
-        "儿女"
-       ]
+        "公司",
+        "比赛"
+       ],
+       "s2": "我 要 去 医院 看望 姥爷 。",
+       "e2": "I'm going to the hospital to visit my grandpa."
       },
       {
        "k": "外公",
@@ -35,9 +39,11 @@
        "s": "外公 是 妈妈 的 父亲 ， 小时候 他 教 我 打 乒乓球 。",
        "e": "My grandpa is my mother's father; he taught me table tennis when I was little.",
        "x": [
-        "外婆",
-        "太太"
-       ]
+        "长城",
+        "机场"
+       ],
+       "s2": "我 周末 去 看望 外公 。",
+       "e2": "I'm going to visit Grandpa at the weekend."
       },
       {
        "k": "外婆",
@@ -45,9 +51,11 @@
        "s": "很多 南方 人 把 妈妈 的 母亲 叫作 外婆 。",
        "e": "Many southerners call their mother's mother \"waipo\".",
        "x": [
-        "外公",
-        "新娘"
-       ]
+        "天气",
+        "季节"
+       ],
+       "s2": "你 觉得 我 外婆 怎么样 ？",
+       "e2": "What do you think of my grandma?"
       },
       {
        "k": "看望",
@@ -55,9 +63,11 @@
        "s": "下班 以后 ， 同事 们 带 着 鲜花 去 医院 看望 他 。",
        "e": "After work, his colleagues took flowers and went to visit him in hospital.",
        "x": [
-        "交往",
-        "分手"
-       ]
+        "参加",
+        "打扫"
+       ],
+       "s2": "我 要 去 医院 看望 姥爷 。",
+       "e2": "I'm going to the hospital to visit my grandpa."
       },
       {
        "k": "亲人",
@@ -65,9 +75,11 @@
        "s": "他 一 个 人 在 国外 ， 身边 没有 亲人 ， 常常 想 家 。",
        "e": "He is alone abroad with no family around him, and he often feels homesick.",
        "x": [
-        "婚礼",
-        "年纪"
-       ]
+        "新闻",
+        "季节"
+       ],
+       "s2": "过年 的 时候 ， 亲人 都 回来 了 。",
+       "e2": "At New Year the whole family came home."
       },
       {
        "k": "亲切",
@@ -75,9 +87,11 @@
        "s": "新 老师 说话 很 亲切 ， 学生 们 一点儿 也 不 紧张 。",
        "e": "The new teacher speaks so warmly that the students aren't nervous at all.",
        "x": [
-        "私人",
-        "秘密"
-       ]
+        "便宜",
+        "干净"
+       ],
+       "s2": "她 对 客人 特别 亲切 。",
+       "e2": "She's really warm towards guests."
       },
       {
        "k": "宝贝",
@@ -85,9 +99,11 @@
        "s": "小 女儿 是 全家 人 的 宝贝 ， 大家 都 特别 爱 她 。",
        "e": "The youngest daughter is the whole family's darling; everyone adores her.",
        "x": [
-        "贵姓",
-        "婚礼"
-       ]
+        "办法",
+        "成绩"
+       ],
+       "s2": "我 的 宝贝 回来 了 ！ 快 让 我 看看 。",
+       "e2": "My darling is back! Quick, let me look at you."
       },
       {
        "k": "拥抱",
@@ -95,9 +111,11 @@
        "s": "在 机场 ， 母亲 紧紧 地 拥抱 着 刚 回国 的 儿子 。",
        "e": "At the airport, the mother held her newly returned son in a tight embrace.",
        "x": [
-        "打听",
-        "离婚"
-       ]
+        "打扫",
+        "参观"
+       ],
+       "s2": "先 让 我 拥抱 您 一下 ！",
+       "e2": "Let me give you a hug first!"
       },
       {
        "k": "迎接",
@@ -105,9 +123,11 @@
        "s": "为了 迎接 远方 的 客人 ， 他们 把 屋子 打扫 得 干干净净 。",
        "e": "They cleaned the house spotless to welcome guests from far away.",
        "x": [
-        "抱怨",
-        "分手"
-       ]
+        "练习",
+        "打开"
+       ],
+       "s2": "他们 在 迎接 回国 的 亲人 。",
+       "e2": "They're welcoming family members coming home from abroad."
       }
      ],
      "grammar": {
@@ -128,7 +148,21 @@
       {
        "w": "林晓雨",
        "s": "姥姥 ， 我 回来 看望 您 了 ！",
-       "e": "Grandma, I've come back to see you!"
+       "e": "Grandma, I've come back to see you!",
+       "how": "pick",
+       "cue": "You have just arrived. Tell her you've come back to see her.",
+       "x": [
+        {
+         "s": "姥姥 ， 我 明天 再 来 看望 您 ！",
+         "e": "Grandma, I'll come and see you again tomorrow!",
+         "why": "明天再来 is for leaving, but you have only just arrived."
+        },
+        {
+         "s": "姥姥 ， 您 回来 看望 我 了 ！",
+         "e": "Grandma, you've come back to see me!",
+         "why": "This swaps the two of you: it is you who came back."
+        }
+       ]
       },
       {
        "w": "姥姥",
@@ -138,7 +172,21 @@
       {
        "w": "林晓雨",
        "s": "先 让 我 拥抱 您 一下 ！ 您 怎么 站 在 门口 ？",
-       "e": "Let me give you a hug first! Why are you standing at the door?"
+       "e": "Let me give you a hug first! Why are you standing at the door?",
+       "how": "pick",
+       "cue": "Ask for a hug first. Then ask why she is standing at the door.",
+       "x": [
+        {
+         "s": "先 让 我 喝 杯 茶 ！ 您 怎么 坐 在 门口 ？",
+         "e": "Let me have a cup of tea first! Why are you sitting at the door?",
+         "why": "喝杯茶 asks for tea, not a hug, and she is standing, not sitting."
+        },
+        {
+         "s": "先 让 姥爷 拥抱 您 一下 ！ 您 怎么 站 在 门口 ？",
+         "e": "Let Grandpa give you a hug first! Why are you standing at the door?",
+         "why": "Here Grandpa would hug her, but you want the hug yourself."
+        }
+       ]
       },
       {
        "w": "姥姥",
@@ -158,7 +206,10 @@
       {
        "w": "林晓雨",
        "s": "还是 有 亲人 在 身边 好 啊 ！",
-       "e": "It really is good to have family around!"
+       "e": "It really is good to have family around!",
+       "how": "build",
+       "cue": "Say how good it is to have family around you.",
+       "x": []
       }
      ],
      "qs": [
@@ -180,7 +231,8 @@
        ],
        "a": 2
       }
-     ]
+     ],
+     "me": "林晓雨"
     },
     {
      "en": "The Big Day",
@@ -192,19 +244,23 @@
        "s": "他们 的 婚礼 在 一 家 酒店 举行 ， 来 了 两百 多 位 客人 。",
        "e": "Their wedding was held at a hotel, with over two hundred guests.",
        "x": [
-        "亲情",
-        "年纪"
-       ]
+        "厨房",
+        "护照"
+       ],
+       "s2": "昨天 的 婚礼 来 了 多少 人 ？",
+       "e2": "How many people came to the wedding yesterday?"
       },
       {
        "k": "新郎",
        "g": "bridegroom",
-       "s": "新郎 穿 着 黑色 的 衣服 ， 紧张 地 等 着 他 的 新娘 。",
-       "e": "Dressed in black, the groom waited nervously for his bride.",
+       "s": "新郎 穿 着 黑色 的 衣服 ， 紧张 地 站 在 门口 。",
+       "e": "Dressed in black, the groom stood nervously at the door.",
        "x": [
-        "外婆",
-        "婚礼"
-       ]
+        "礼物",
+        "音乐"
+       ],
+       "s2": "新郎 是 我 的 大学 同学 。",
+       "e2": "The groom is a friend of mine from university."
       },
       {
        "k": "新娘",
@@ -212,9 +268,11 @@
        "s": "新娘 穿 着 白色 的 长裙 ， 拉 着 新郎 的 手 走 进来 。",
        "e": "The bride, in a long white dress, walked in holding the groom's hand.",
        "x": [
-        "外公",
-        "年纪"
-       ]
+        "天气",
+        "问题"
+       ],
+       "s2": "你 怎么 没 跟 新娘 的 爸爸 握手 ？",
+       "e2": "Why didn't you shake hands with the bride's father?"
       },
       {
        "k": "新人",
@@ -222,9 +280,11 @@
        "s": "让 我们 一起 祝 这 对 新人 永远 幸福 ！",
        "e": "Let's all wish the newlyweds lasting happiness!",
        "x": [
-        "他人",
-        "好评"
-       ]
+        "礼物",
+        "节日"
+       ],
+       "s2": "听 ， 音乐 响 了 ！ 新人 进来 了 ！",
+       "e2": "Listen, the music's started! Here come the newlyweds!"
       },
       {
        "k": "恭喜",
@@ -232,9 +292,11 @@
        "s": "听说 你 找到 了 理想 的 工作 ， 恭喜 你 ！",
        "e": "I hear you've found your ideal job. Congratulations!",
        "x": [
-        "安慰",
-        "骗"
-       ]
+        "小心",
+        "离开"
+       ],
+       "s2": "听说 你 儿子 考上 大学 了 ， 恭喜 恭喜 ！",
+       "e2": "I hear your son got into university. Congratulations!"
       },
       {
        "k": "亲朋好友",
@@ -242,19 +304,23 @@
        "s": "过年 的 时候 ， 他 给 亲朋好友 都 打 了 电话 。",
        "e": "At New Year he phoned all his relatives and friends.",
        "x": [
-        "婚礼",
-        "情感"
-       ]
+        "公共汽车",
+        "火车票"
+       ],
+       "s2": "亲朋好友 来 了 三百 多 人 。",
+       "e2": "More than three hundred friends and relatives came."
       },
       {
        "k": "热烈",
        "g": "enthusiastic, lively (of applause, discussion, welcome)",
-       "s": "演出 一 结束 ， 观众 就 热烈 地 鼓 起 掌 来 。",
-       "e": "As soon as the show ended, the audience broke into enthusiastic applause.",
+       "s": "同学 们 热烈 地 欢迎 新 来 的 老师 。",
+       "e": "The students gave the new teacher an enthusiastic welcome.",
        "x": [
-        "成熟",
-        "私人"
-       ]
+        "便宜",
+        "干净"
+       ],
+       "s2": "大家 谈 得 特别 热烈 ， 把 下班 时间 都 忘 了 。",
+       "e2": "The talk got so lively that everyone forgot it was time to go home."
       },
       {
        "k": "迎",
@@ -262,9 +328,11 @@
        "s": "我们 刚 进门 ， 服务员 就 笑 着 迎 了 上来 。",
        "e": "We had only just come in when a waiter came up to us with a smile.",
        "x": [
-        "骗",
-        "劝"
-       ]
+        "借",
+        "教"
+       ],
+       "s2": "姥姥 笑 着 迎 了 出来 。",
+       "e2": "Grandma came out to meet us with a smile."
       },
       {
        "k": "握手",
@@ -272,9 +340,11 @@
        "s": "比赛 结束 以后 ， 两 队 队员 互相 握手 ， 表示 友好 。",
        "e": "After the match, the players of both teams shook hands as a sign of friendship.",
        "x": [
-        "打听",
-        "离婚"
-       ]
+        "感冒",
+        "迟到"
+       ],
+       "s2": "两 个 年轻 人 笑 着 握手 。",
+       "e2": "Two young men shake hands with a smile."
       }
      ],
      "grammar": {
@@ -300,17 +370,45 @@
       {
        "w": "林晓雨",
        "s": "是 啊 ， 亲朋好友 差不多 都 来 了 。",
-       "e": "Yes, nearly all our relatives and friends are here."
+       "e": "Yes, nearly all our relatives and friends are here.",
+       "how": "pick",
+       "cue": "Agree. Nearly all the friends and relatives came.",
+       "x": [
+        {
+         "s": "是 啊 ， 亲朋好友 差不多 都 没 来 。",
+         "e": "Yes, hardly any of our relatives and friends came.",
+         "why": "没来 says they stayed away, but nearly all of them came."
+        },
+        {
+         "s": "是 啊 ， 亲朋好友 差不多 都 走 了 。",
+         "e": "Yes, nearly all our relatives and friends have left.",
+         "why": "走了 says they have left, not that they came."
+        }
+       ]
       },
       {
        "w": "陈浩",
-       "s": "新娘 真 漂亮 ， 新郎 看 起来 很 紧张 。",
+       "s": "新娘 真 漂亮 ， 新郎 看起来 很 紧张 。",
        "e": "The bride is lovely, and the groom looks nervous."
       },
       {
        "w": "林晓雨",
        "s": "刚才 他 跟 我 握手 ， 手 上 全 是 汗 。",
-       "e": "When he shook hands with me just now, his hand was all sweaty."
+       "e": "When he shook hands with me just now, his hand was all sweaty.",
+       "how": "pick",
+       "cue": "He shook your hand just now, and his was all sweaty.",
+       "x": [
+        {
+         "s": "刚才 他 跟 我 握手 ， 手 上 全 是 蛋糕 。",
+         "e": "When he shook hands with me just now, his hand was covered in cake.",
+         "why": "蛋糕 is cake. Sweat is 汗."
+        },
+        {
+         "s": "刚才 他 拥抱 了 我 ， 身 上 全 是 汗 。",
+         "e": "When he hugged me just now, he was all sweaty.",
+         "why": "拥抱 is a hug, but he shook your hand."
+        }
+       ]
       },
       {
        "w": "陈浩",
@@ -320,7 +418,10 @@
       {
        "w": "林晓雨",
        "s": "走 ， 我们 过去 恭喜 他们 。",
-       "e": "Come on, let's go and congratulate them."
+       "e": "Come on, let's go and congratulate them.",
+       "how": "build",
+       "cue": "Suggest going over to congratulate them.",
+       "x": []
       },
       {
        "w": "陈浩",
@@ -347,11 +448,13 @@
        ],
        "a": 1
       }
-     ]
+     ],
+     "me": "林晓雨"
     },
     {
      "en": "What Should I Call You?",
      "zh": "怎么称呼您",
+     "me": "马克",
      "words": [
       {
        "k": "大妈",
@@ -359,9 +462,11 @@
        "s": "楼下 的 大妈 每天 晚上 都 去 广场 跳舞 。",
        "e": "The older lady downstairs goes dancing in the square every evening.",
        "x": [
-        "年纪",
-        "婚礼"
-       ]
+        "婚礼",
+        "手机"
+       ],
+       "s2": "大妈 ， 请问 地铁站 怎么 走 ？",
+       "e2": "Excuse me, ma'am, how do I get to the underground station?"
       },
       {
        "k": "大爷",
@@ -369,7 +474,7 @@
        "s": "这 位 大爷 七十 多 岁 了 ， 身体 还 很 好 。",
        "e": "This old gentleman is over seventy and still in good health.",
        "x": [
-        "宝贝",
+        "护照",
         "婚礼"
        ]
       },
@@ -379,8 +484,8 @@
        "s": "“ 您 贵姓 ？ ” “ 我 姓 李 ， 叫 我 小 李 就 行 。 ”",
        "e": "\"May I ask your surname?\" \"It's Li. Just call me Xiao Li.\"",
        "x": [
-        "年纪",
-        "好评"
+        "机场",
+        "婚礼"
        ]
       },
       {
@@ -389,9 +494,11 @@
        "s": "李 小姐 ， 您 的 咖啡 好 了 ， 请 慢 用 。",
        "e": "Miss Li, your coffee is ready. Enjoy.",
        "x": [
-        "婚礼",
-        "年纪"
-       ]
+        "机场",
+        "生日"
+       ],
+       "s2": "王 小姐 ， 这 是 您 的 手机 吧 ？",
+       "e2": "Miss Wang, this is your phone, isn't it?"
       },
       {
        "k": "太太",
@@ -399,8 +506,8 @@
        "s": "张 先生 和 他 太太 结婚 三十 年 了 ， 感情 非常 好 。",
        "e": "Mr Zhang and his wife have been married for thirty years and are devoted to each other.",
        "x": [
-        "儿女",
-        "外公"
+        "婚礼",
+        "生日"
        ]
       },
       {
@@ -409,9 +516,11 @@
        "s": "因为 他 什么 都 懂 ， 同学 们 都 称 他 “ 小 老师 ” 。",
        "e": "He knows about everything, so his classmates call him \"little teacher\".",
        "x": [
-        "碰见",
-        "扶"
-       ]
+        "借",
+        "迎"
+       ],
+       "s2": "我 叫 马克 ， 朋友 们 都 称 我 “ 小 马 ” ！",
+       "e2": "My name's Mark, so my friends all call me \"Xiao Ma\"!"
       },
       {
        "k": "称为",
@@ -419,8 +528,8 @@
        "s": "中国 人 把 黄河 称为 “ 母亲河 ” 。",
        "e": "Chinese people call the Yellow River the \"Mother River\".",
        "x": [
-        "打听",
-        "迎接"
+        "迎接",
+        "恭喜"
        ]
       },
       {
@@ -429,8 +538,8 @@
        "s": "办理 护照 必须 本人 去 ， 不能 请 别人 帮忙 。",
        "e": "You must go in person to apply for a passport; you can't ask someone else to do it.",
        "x": [
-        "他人",
-        "彼此"
+        "礼物",
+        "天气"
        ]
       },
       {
@@ -439,9 +548,11 @@
        "s": "警察 正在 找 一 名 戴 黑色 帽子 的 男子 。",
        "e": "The police are looking for a man in a black hat.",
        "x": [
-        "双方",
-        "亲情"
-       ]
+        "天气",
+        "城市"
+       ],
+       "s2": "一 名 男子 跑 过来 拥抱 了 新娘 ， 可是 谁 也 不 认识 他 。",
+       "e2": "A man ran over and hugged the bride, but nobody knew who he was."
       },
       {
        "k": "女子",
@@ -449,9 +560,11 @@
        "s": "在 女子 一百 米 比赛 中 ， 她 得 了 第一 名 。",
        "e": "She came first in the women's 100 metres.",
        "x": [
-        "太太",
-        "主人"
-       ]
+        "城市",
+        "生日"
+       ],
+       "s2": "一 名 女子 把 外婆 送 到 了 医院 ， 没 说 名字 就 走 了 。",
+       "e2": "A woman took my grandma to the hospital and left without giving her name."
       }
      ],
      "grammar": {
@@ -477,7 +590,10 @@
       {
        "w": "马克",
        "s": "我 姓 马 。 我 来 替 一 位 大爷 取 包裹 。",
-       "e": "It's Ma. I'm here to pick up a parcel for an elderly gentleman."
+       "e": "It's Ma. I'm here to pick up a parcel for an elderly gentleman.",
+       "cue": "You are Mark. Say your surname is Ma and you're here to collect a parcel for an elderly gentleman.",
+       "how": "pick",
+       "x": [{"s": "我 姓 马 。 我 来 帮 一 位 大爷 寄 包裹 。", "e": "My surname is Ma. I'm here to help an elderly gentleman send a parcel.", "why": "寄 is to send. To collect a parcel is 取."}, {"s": "我 姓 马 。 这 位 大爷 来 替 我 取 包裹 。", "e": "My surname is Ma. This gentleman is here to pick up a parcel for me.", "why": "This swaps the two of you: you are collecting it for him."}]
       },
       {
        "w": "工作人员",
@@ -487,7 +603,10 @@
       {
        "w": "马克",
        "s": "可是 他 太太 病 了 ， 他 走 不 开 。",
-       "e": "But his wife is ill and he can't get away."
+       "e": "But his wife is ill and he can't get away.",
+       "cue": "Explain that his wife is ill and he can't get away.",
+       "how": "pick",
+       "x": [{"s": "可是 他 病 了 ， 他 太太 走 不 开 。", "e": "But he is ill, and his wife can't get away.", "why": "This swaps them: his wife is ill, and he is the one tied up."}, {"s": "可是 他 太太 不 在 家 ， 他 走 不 开 。", "e": "But his wife isn't at home, and he can't get away.", "why": "不在家 is not at home, but his wife is ill."}]
       },
       {
        "w": "工作人员",
@@ -507,7 +626,10 @@
       {
        "w": "马克",
        "s": "我 叫 马克 ， 朋友 们 都 称 我 “ 小 马 ” ！",
-       "e": "My name's Mark, so my friends all call me \"Xiao Ma\"!"
+       "e": "My name's Mark, so my friends all call me \"Xiao Ma\"!",
+       "cue": "Say your name is Mark, then what your friends all call you.",
+       "how": "build",
+       "x": []
       }
      ],
      "qs": [
@@ -534,6 +656,7 @@
     {
      "en": "Hosts, Guests and Kind Strangers",
      "zh": "主人、客人和热心人",
+     "me": "马克",
      "words": [
       {
        "k": "主人",
@@ -541,9 +664,11 @@
        "s": "主人 热情 地 给 客人 倒 茶 ， 还 准备 了 很多 水果 。",
        "e": "The host warmly poured tea for the guests and had prepared plenty of fruit.",
        "x": [
-        "婚礼",
-        "秘密"
-       ]
+        "生日",
+        "天气"
+       ],
+       "s2": "你 问 对 人 了 ！ 我 跟 主人 是 老 邻居 。",
+       "e2": "You've asked the right person! The owner and I are old neighbours."
       },
       {
        "k": "接待",
@@ -551,19 +676,21 @@
        "s": "这 家 宾馆 每天 要 接待 几百 位 游客 。",
        "e": "This hotel receives several hundred tourists a day.",
        "x": [
-        "恋爱",
-        "相处"
+        "毕业",
+        "结婚"
        ]
       },
       {
        "k": "熟人",
        "g": "acquaintance, someone one knows",
-       "s": "在 国外 旅行 时 碰见 熟人 ， 真 是 太 巧 了 ！",
-       "e": "Running into someone you know while travelling abroad, what a coincidence!",
+       "s": "参加 婚礼 的 客人 差不多 都 是 熟人 。",
+       "e": "Almost all the guests at the wedding were people we knew.",
        "x": [
-        "年纪",
-        "好评"
-       ]
+        "天气",
+        "护照"
+       ],
+       "s2": "我 碰见 熟人 ， 多 聊 了 一会儿 。",
+       "e2": "I ran into someone I know and chatted for a while longer."
       },
       {
        "k": "碰见",
@@ -571,9 +698,11 @@
        "s": "昨天 我 在 超市 碰见 了 小学 同学 ， 差点儿 没 认 出来 。",
        "e": "Yesterday I ran into a primary school classmate at the supermarket and almost didn't recognise them.",
        "x": [
-        "离婚",
-        "成长"
-       ]
+        "参加",
+        "毕业"
+       ],
+       "s2": "我 去 看望 外公 的 时候 ， 碰见 了 他 的 老 邻居 。",
+       "e2": "When I went to visit Grandpa, I ran into his old neighbour."
       },
       {
        "k": "打听",
@@ -582,8 +711,10 @@
        "e": "Hello, I'd like to ask you the way to the railway station.",
        "x": [
         "拥抱",
-        "成长"
-       ]
+        "打扫"
+       ],
+       "s2": "姥爷 到处 打听 哪 家 的 茶 又 好 又 便宜 。",
+       "e2": "Grandpa asks everywhere whose tea is both good and cheap."
       },
       {
        "k": "热心",
@@ -591,9 +722,11 @@
        "s": "这 位 阿姨 非常 热心 ， 谁 有 困难 她 都 愿意 帮忙 。",
        "e": "This lady is very warm-hearted; she'll help anyone in difficulty.",
        "x": [
-        "私人",
-        "吵"
-       ]
+        "便宜",
+        "新鲜"
+       ],
+       "s2": "您 真 热心 ， 谢谢 您 ！",
+       "e2": "You're so kind. Thank you!"
       },
       {
        "k": "年纪",
@@ -601,8 +734,8 @@
        "s": "爷爷 年纪 大 了 ， 走路 比 以前 慢 多 了 。",
        "e": "Grandpa is getting on in years and walks much more slowly than before.",
        "x": [
-        "秘密",
-        "亲情"
+        "天气",
+        "办法"
        ]
       },
       {
@@ -611,9 +744,11 @@
        "s": "三月 八日 是 国际 妇女 节 ， 妈妈 收到 了 一 束 花 。",
        "e": "March 8th is International Women's Day, and Mum received a bunch of flowers.",
        "x": [
-        "新郎",
-        "主人"
-       ]
+        "机场",
+        "生日"
+       ],
+       "s2": "在 这个 地方 ， 妇女 们 会 唱 着 歌 迎接 新娘 。",
+       "e2": "In this place, the women welcome the bride with songs."
       },
       {
        "k": "扶",
@@ -621,9 +756,11 @@
        "s": "看见 老人 倒 在 地上 ， 他 马上 跑 过去 把 老人 扶 起来 。",
        "e": "Seeing the old man on the ground, he ran straight over and helped him up.",
        "x": [
-        "骗",
-        "劝"
-       ]
+        "猜",
+        "寄"
+       ],
+       "s2": "您 慢点儿 ， 我 扶 着 您 吧 。",
+       "e2": "Take it slowly. Let me give you my arm."
       }
      ],
      "grammar": {
@@ -644,7 +781,10 @@
       {
        "w": "马克",
        "s": "大爷 ， 跟 您 打听 一下 ， 清风 茶馆 在 哪儿 ？",
-       "e": "Excuse me, sir, could you tell me where the Qingfeng Teahouse is?"
+       "e": "Excuse me, sir, could you tell me where the Qingfeng Teahouse is?",
+       "cue": "You are Mark. Ask the old man politely where the Qingfeng Teahouse is.",
+       "how": "pick",
+       "x": [{"s": "大爷 ， 跟 您 打听 一下 ， 清风 茶馆 几 点 开门 ？", "e": "Excuse me, sir, could you tell me what time the Qingfeng Teahouse opens?", "why": "几点 asks what time it opens, not where it is."}, {"s": "大爷 ， 您 认识 清风 茶馆 的 主人 吗 ？", "e": "Sir, do you know the owner of the Qingfeng Teahouse?", "why": "This asks about the owner, not where the teahouse is."}]
       },
       {
        "w": "王大爷",
@@ -654,7 +794,10 @@
       {
        "w": "马克",
        "s": "太 好 了 ！ 幸亏 碰见 了 您 。",
-       "e": "Great! How lucky that I ran into you."
+       "e": "Great! How lucky that I ran into you.",
+       "cue": "Say that's great, then that it's lucky you ran into him.",
+       "how": "build",
+       "x": []
       },
       {
        "w": "王大爷",
@@ -664,7 +807,10 @@
       {
        "w": "马克",
        "s": "您 慢点儿 ， 我 扶 着 您 吧 。",
-       "e": "Take it slowly. Let me give you my arm."
+       "e": "Take it slowly. Let me give you my arm.",
+       "cue": "The ground is uneven. Tell him to take it slowly and offer him your arm.",
+       "how": "pick",
+       "x": [{"s": "您 慢点儿 ， 我 先 走 了 。", "e": "Take it slowly. I'll be off now.", "why": "我先走了 means you are leaving, not helping him."}, {"s": "您 快点儿 ， 我 在 前面 等 您 。", "e": "Hurry up. I'll wait for you ahead.", "why": "快点儿 hurries him, but he should take it slowly."}]
       },
       {
        "w": "王大爷",
@@ -781,9 +927,11 @@
        "s": "他们 从 大学 就 开始 恋爱 ， 毕业 后 马上 结 了 婚 。",
        "e": "They started dating at university and married right after graduating.",
        "x": [
-        "离婚",
-        "去世"
-       ]
+        "护照",
+        "冰箱"
+       ],
+       "s2": "大妈 说 年轻 人 应该 先 工作 ， 再 谈 恋爱 。",
+       "e2": "The older lady says young people should work first and fall in love later."
       },
       {
        "k": "交往",
@@ -791,9 +939,11 @@
        "s": "他们 交往 了 两 年 ， 觉得 很 合适 ， 就 决定 结婚 了 。",
        "e": "They dated for two years, felt they were right for each other and decided to marry.",
        "x": [
-        "离婚",
-        "去世"
-       ]
+        "打开",
+        "感冒"
+       ],
+       "s2": "楼下 的 大妈 到处 打听 他 在 跟 谁 交往 。",
+       "e2": "The lady downstairs is asking everyone who he's dating."
       },
       {
        "k": "老公",
@@ -801,9 +951,11 @@
        "s": "她 和 老公 结婚 十 年 了 ， 两 个 人 还 像 刚 恋爱 时 一样 。",
        "e": "She and her husband have been married ten years, and they are still like a new couple.",
        "x": [
-        "子女",
-        "姥姥"
-       ]
+        "天气",
+        "蛋糕"
+       ],
+       "s2": "有的 人 把 老公 称为 “ 先生 ” 。",
+       "e2": "Some people call their husband “xiansheng”."
       },
       {
        "k": "老婆",
@@ -811,9 +963,11 @@
        "s": "他 和 老婆 是 大学 同学 ， 毕业 后 就 结 了 婚 。",
        "e": "He and his wife were university classmates and got married after graduating.",
        "x": [
-        "儿女",
-        "外公"
-       ]
+        "机场",
+        "季节"
+       ],
+       "s2": "我 老婆 昨天 在 超市 碰见 了 她 的 中学 老师 。",
+       "e2": "My wife ran into her secondary school teacher at the supermarket yesterday."
       },
       {
        "k": "夫妇",
@@ -821,9 +975,11 @@
        "s": "那 对 夫妇 结婚 多年 ， 每天 晚饭 后 都 一起 散步 。",
        "e": "That couple have been married for years and take a walk together every day after dinner.",
        "x": [
-        "婚礼",
-        "个人"
-       ]
+        "护照",
+        "季节"
+       ],
+       "s2": "楼上 那 对 夫妇 怎么 天天 去 跳舞 ？",
+       "e2": "Why does the couple upstairs go dancing every day?"
       },
       {
        "k": "沟通",
@@ -831,9 +987,11 @@
        "s": "父母 应该 多 和 孩子 沟通 ， 了解 他们 的 想法 。",
        "e": "Parents should communicate more with their children and understand what they think.",
        "x": [
-        "离婚",
-        "分手"
-       ]
+        "下雪",
+        "迟到"
+       ],
+       "s2": "接待 客人 的 时候 ， 沟通 很 重要 。",
+       "e2": "When you receive guests, communication matters a lot."
       },
       {
        "k": "彼此",
@@ -841,9 +999,11 @@
        "s": "好 朋友 之间 应该 彼此 信任 ， 互相 帮助 。",
        "e": "Good friends should trust one another and help each other.",
        "x": [
-        "本人",
-        "他人"
-       ]
+        "刚才",
+        "或者"
+       ],
+       "s2": "我们 是 老 熟人 了 ， 彼此 都 很 了解 。",
+       "e2": "We've known each other for years, and each of us knows the other well."
       },
       {
        "k": "成熟",
@@ -851,9 +1011,11 @@
        "s": "工作 了 几 年 以后 ， 他 变 得 成熟 多 了 ， 遇到 问题 很 冷静 。",
        "e": "After a few years of work he has become much more mature and stays calm when problems arise.",
        "x": [
-        "亲爱",
-        "私人"
-       ]
+        "便宜",
+        "方便"
+       ],
+       "s2": "她 才 十八 岁 ， 想法 却 很 成熟 。",
+       "e2": "She's only eighteen, but the way she thinks is very mature."
       },
       {
        "k": "相处",
@@ -861,9 +1023,11 @@
        "s": "她 性格 活泼 ， 跟 谁 都 能 相处 得 很 好 。",
        "e": "She has a lively personality and can get along well with anyone.",
        "x": [
-        "离婚",
-        "称赞"
-       ]
+        "下雪",
+        "出生"
+       ],
+       "s2": "你 跟 新 同事 相处 得 怎么样 ？",
+       "e2": "How are you getting on with your new colleague?"
       }
      ],
      "grammar": {
@@ -894,7 +1058,10 @@
       {
        "w": "女儿",
        "s": "这么 快 ？ 您 不 怕 选 错 人 吗 ？",
-       "e": "So fast? Weren't you afraid of choosing the wrong person?"
+       "e": "So fast? Weren't you afraid of choosing the wrong person?",
+       "how": "build",
+       "cue": "That was fast! Ask if she wasn't afraid of choosing the wrong person.",
+       "x": []
       },
       {
        "w": "妈妈",
@@ -904,7 +1071,21 @@
       {
        "w": "女儿",
        "s": "那 你们 现在 还 会 生气 吗 ？",
-       "e": "Do you two still get angry with each other now?"
+       "e": "Do you two still get angry with each other now?",
+       "how": "pick",
+       "cue": "Ask if the two of them still get angry these days.",
+       "x": [
+        {
+         "s": "那 你们 现在 还 会 见面 吗 ？",
+         "e": "Do you two still meet up now?",
+         "why": "见面 means to meet up. You want 生气, to get angry."
+        },
+        {
+         "s": "那 你们 那时 为什么 生气 ？",
+         "e": "So why were you two angry back then?",
+         "why": "那时 asks about back then, and you want to know about now."
+        }
+       ]
       },
       {
        "w": "妈妈",
@@ -914,7 +1095,21 @@
       {
        "w": "女儿",
        "s": "有 道理 ， 最 重要 的 是 彼此 理解 。",
-       "e": "That makes sense. What matters most is understanding each other."
+       "e": "That makes sense. What matters most is understanding each other.",
+       "how": "pick",
+       "cue": "Agree. Understanding each other matters most.",
+       "x": [
+        {
+         "s": "有 道理 ， 最 重要 的 是 早点儿 结婚 。",
+         "e": "That makes sense. What matters most is marrying early.",
+         "why": "This puts marrying early first, not understanding each other."
+        },
+        {
+         "s": "我 不 同意 ， 彼此 理解 不 太 重要 。",
+         "e": "I don't agree. Understanding each other isn't that important.",
+         "why": "不同意 disagrees, and the cue asks you to agree."
+        }
+       ]
       }
      ],
      "qs": [
@@ -936,7 +1131,8 @@
        ],
        "a": 1
       }
-     ]
+     ],
+     "me": "女儿"
     },
     {
      "en": "Quarrels at Home",
@@ -948,9 +1144,11 @@
        "s": "外面 太 吵 了 ， 我 根本 没 办法 睡觉 。",
        "e": "It's too noisy outside. I simply can't sleep.",
        "x": [
-        "傻",
-        "亲切"
-       ]
+        "短",
+        "甜"
+       ],
+       "s2": "大爷 和 大妈 又 为 看 什么 节目 吵 起来 了 。",
+       "e2": "The old couple are arguing again about which programme to watch."
       },
       {
        "k": "骂",
@@ -958,9 +1156,11 @@
        "s": "他 把 妈妈 最 喜欢 的 杯子 打破 了 ， 被 骂 了 一 顿 。",
        "e": "He broke his mum's favourite cup and got a scolding.",
        "x": [
-        "拥有",
-        "靠"
-       ]
+        "飞",
+        "读"
+       ],
+       "s2": "那 位 小姐 没 做 错 什么 ， 你 怎么 骂 人 呢 ？",
+       "e2": "That young lady did nothing wrong. Why are you shouting at her?"
       },
       {
        "k": "闹",
@@ -968,9 +1168,11 @@
        "s": "孩子 又 哭 又 闹 ， 一定 要 买 那 辆 小 汽车 。",
        "e": "The child cried and made a scene, insisting on having that toy car.",
        "x": [
-        "扶",
-        "靠"
-       ]
+        "借",
+        "寄"
+       ],
+       "s2": "孩子 们 在 客厅 里 闹 ， 主人 有点儿 不 高兴 。",
+       "e2": "The children are making a racket in the living room, and the host isn't too pleased."
       },
       {
        "k": "抱怨",
@@ -978,9 +1180,11 @@
        "s": "他 总是 抱怨 工作 太 累 、 工资 太 少 。",
        "e": "He's always complaining that the work is too tiring and the pay too low.",
        "x": [
-        "恭喜",
-        "陪伴"
-       ]
+        "参加",
+        "打扫"
+       ],
+       "s2": "几 位 妇女 抱怨 公园 里 没有 洗手间 。",
+       "e2": "Several women complained that there are no toilets in the park."
       },
       {
        "k": "怪",
@@ -988,9 +1192,11 @@
        "s": "这 件 事 是 我 的 错 ， 不能 怪 你 。",
        "e": "This was my fault. You can't be blamed.",
        "x": [
-        "迎",
-        "称"
-       ]
+        "穿",
+        "修"
+       ],
+       "s2": "别 怪 大妈 ， 她 只是 太 热心 了 。",
+       "e2": "Don't blame her. She's just too eager to help."
       },
       {
        "k": "忍",
@@ -998,9 +1204,11 @@
        "s": "他 牙 疼 得 厉害 ， 忍 了 一 夜 ， 第二 天 才 去 医院 。",
        "e": "He had a terrible toothache but put up with it all night and only went to hospital the next day.",
        "x": [
-        "骗",
-        "扶"
-       ]
+        "寄",
+        "短"
+       ],
+       "s2": "他 天天 抱怨 ， 我 真的 忍 不 下去 了 。",
+       "e2": "He complains every single day. I really can't take it any more."
       },
       {
        "k": "从不",
@@ -1008,9 +1216,11 @@
        "s": "他 从不 迟到 ， 每天 都 是 第一 个 到 公司 的 。",
        "e": "He is never late; he's the first to reach the office every day.",
        "x": [
-        "悄悄",
-        "亲自"
-       ]
+        "非常",
+        "互相"
+       ],
+       "s2": "楼上 的 大爷 从不 坐 电梯 。",
+       "e2": "The old man upstairs never takes the lift."
       },
       {
        "k": "离婚",
@@ -1018,9 +1228,11 @@
        "s": "他们 俩 因为 性格 不 合 ， 去年 离婚 了 。",
        "e": "The two of them divorced last year because they weren't compatible.",
        "x": [
-        "成年",
-        "打听"
-       ]
+        "下雨",
+        "新鲜"
+       ],
+       "s2": "大家 都 没 想到 他们 会 离婚 。",
+       "e2": "Nobody expected them to get divorced."
       },
       {
        "k": "双方",
@@ -1028,9 +1240,11 @@
        "s": "谈 了 三 个 小时 ， 双方 都 同意 了 对方 的 条件 。",
        "e": "After three hours of talks, both sides accepted each other's terms.",
        "x": [
-        "秘密",
-        "年纪"
-       ]
+        "天气",
+        "水果"
+       ],
+       "s2": "一 名 男子 和 一 名 女子 在 车站 吵 了 起来 ， 双方 都 说 自己 没 错 。",
+       "e2": "A man and a woman started arguing at the station, and both said they had done nothing wrong."
       }
      ],
      "grammar": {
@@ -1049,65 +1263,98 @@
      },
      "dialogue": [
       {
-       "w": "李明",
+       "w": "王大爷",
        "s": "你们 俩 怎么 又 吵 起来 了 ？",
        "e": "How come you two are arguing again?"
       },
       {
-       "w": "张丽",
+       "w": "妻子",
        "s": "他 从不 做饭 ， 还 抱怨 我 做 的 菜 不 好吃 ！",
-       "e": "He never cooks, and he still complains that my food isn't good!"
+       "e": "He never cooks, and he still complains that my food isn't good!",
+       "how": "pick",
+       "cue": "Say he never cooks, and on top of that he complains about your food.",
+       "x": [
+        {
+         "s": "他 天天 做饭 ， 可是 做 的 菜 不 好吃 ！",
+         "e": "He cooks every day, but his food isn't good!",
+         "why": "This says he cooks every day. He never cooks: 从不做饭."
+        },
+        {
+         "s": "我 从不 做饭 ， 他 还 抱怨 菜 不 好吃 ！",
+         "e": "I never cook, and he still complains that the food isn't good!",
+         "why": "我 makes you the one who never cooks. It should be 他."
+        }
+       ]
       },
       {
-       "w": "王强",
+       "w": "丈夫",
        "s": "我 只 说 了 一 句 ， 她 就 骂 我 。",
        "e": "I only said one thing, and she yelled at me."
       },
       {
-       "w": "张丽",
+       "w": "妻子",
        "s": "我 已经 忍 了 你 一 个 星期 了 ！",
-       "e": "I've been putting up with you for a week!"
+       "e": "I've been putting up with you for a week!",
+       "how": "pick",
+       "cue": "Tell him you've put up with him for a week.",
+       "x": [
+        {
+         "s": "我 已经 等 了 你 一 个 星期 了 ！",
+         "e": "I've been waiting for you for a week!",
+         "why": "等 means to wait for. To put up with is 忍."
+        },
+        {
+         "s": "你 已经 忍 了 我 一 个 星期 了 ！",
+         "e": "You've been putting up with me for a week!",
+         "why": "This swaps the two people: here he puts up with you."
+        }
+       ]
       },
       {
-       "w": "李明",
+       "w": "王大爷",
        "s": "好 了 ， 别 闹 了 。 双方 都 有 错 。",
        "e": "All right, stop this. You're both at fault."
       },
       {
-       "w": "王强",
+       "w": "丈夫",
        "s": "是 ， 不能 只 怪 她 。 今天 我 来 做饭 吧 。",
        "e": "Yes, it isn't only her fault. I'll cook today."
       },
       {
-       "w": "张丽",
+       "w": "妻子",
        "s": "你 会 做 什么 ？ 方便面 吗 ？",
-       "e": "What can you cook? Instant noodles?"
+       "e": "What can you cook? Instant noodles?",
+       "how": "build",
+       "cue": "He says he will cook. Ask what he can make. Instant noodles?",
+       "x": []
       }
      ],
      "qs": [
       {
-       "q": "张丽为什么生气？",
+       "q": "妻子为什么生气？",
        "o": [
-        "王强回家太晚",
-        "王强忘了买菜",
-        "王强不做饭还抱怨"
+        "丈夫回家太晚",
+        "丈夫忘了买菜",
+        "丈夫不做饭还抱怨"
        ],
        "a": 2
       },
       {
-       "q": "最后王强打算做什么？",
+       "q": "最后丈夫打算做什么？",
        "o": [
         "今天自己做饭",
         "出去吃饭",
-        "去李明家"
+        "去王大爷家"
        ],
        "a": 0
       }
-     ]
+     ],
+     "me": "妻子"
     },
     {
      "en": "After the Breakup",
      "zh": "失恋以后",
+     "me": "小周",
      "words": [
       {
        "k": "失恋",
@@ -1116,8 +1363,10 @@
        "e": "Only after his girlfriend left him did he learn how painful heartbreak is.",
        "x": [
         "握手",
-        "迎接"
-       ]
+        "恭喜"
+       ],
+       "s2": "外公 说 ， 他 年轻 的 时候 也 失恋 过 。",
+       "e2": "Grandpa says he had his heart broken too when he was young."
       },
       {
        "k": "分手",
@@ -1126,7 +1375,7 @@
        "e": "They dated for six months but finally broke up because they lived too far apart.",
        "x": [
         "恭喜",
-        "成年"
+        "打扫"
        ]
       },
       {
@@ -1136,8 +1385,10 @@
        "e": "When I failed the exam, my friends all came to comfort me and told me not to be sad.",
        "x": [
         "恭喜",
-        "骗"
-       ]
+        "参观"
+       ],
+       "s2": "看见 女儿 哭 着 回来 ， 妈妈 马上 迎 上去 安慰 她 。",
+       "e2": "Seeing her daughter come home crying, Mum went straight up to comfort her."
       },
       {
        "k": "劝",
@@ -1145,9 +1396,11 @@
        "s": "医生 劝 他 少 喝 酒 ， 多 锻炼 身体 。",
        "e": "The doctor advised him to drink less and exercise more.",
        "x": [
-        "靠",
-        "碰见"
-       ]
+        "借",
+        "抱"
+       ],
+       "s2": "亲朋好友 都 劝 他们 俩 别 离婚 。",
+       "e2": "All their friends and relatives are urging the two of them not to divorce."
       },
       {
        "k": "傻",
@@ -1155,9 +1408,11 @@
        "s": "你 真 傻 ， 这么 明显 的 假 话 也 相信 ！",
        "e": "You're so silly, believing such an obvious lie!",
        "x": [
-        "热烈",
-        "私人"
-       ]
+        "新",
+        "甜"
+       ],
+       "s2": "你 太 傻 了 ， 怎么 能 忘 了 老婆 的 生日 呢 ？",
+       "e2": "You're so silly. How could you forget your wife's birthday?"
       },
       {
        "k": "骗",
@@ -1165,9 +1420,11 @@
        "s": "那个 网站 是 假 的 ， 他 被 骗 了 两千 块 钱 。",
        "e": "That website was fake, and he was cheated out of two thousand yuan.",
        "x": [
-        "劝",
-        "扶"
-       ]
+        "抱",
+        "修"
+       ],
+       "s2": "宝贝 ， 妈妈 没 骗 你 ， 这个 药 一点儿 也 不 苦 。",
+       "e2": "Darling, Mummy isn't tricking you. This medicine isn't bitter at all."
       },
       {
        "k": "同情",
@@ -1176,8 +1433,10 @@
        "e": "Everyone sympathised with what he had been through and tried to find ways to help him.",
        "x": [
         "恭喜",
-        "接待"
-       ]
+        "打扫"
+       ],
+       "s2": "我 一点儿 也 不 同情 他 ， 他 从不 听 别人 劝 。",
+       "e2": "I don't feel sorry for him at all. He never listens to anyone's advice."
       },
       {
        "k": "舍不得",
@@ -1185,9 +1444,11 @@
        "s": "要 离开 住 了 十 年 的 城市 ， 她 心里 很 舍不得 。",
        "e": "She was about to leave the city where she'd lived for ten years, and it was hard to let go.",
        "x": [
-        "打听",
-        "成年"
-       ]
+        "方便",
+        "便宜"
+       ],
+       "s2": "要 去 国外 工作 了 ， 他 最 舍不得 的 是 亲人 。",
+       "e2": "He's about to go and work abroad, and it's his family he finds hardest to leave."
       }
      ],
      "grammar": {
@@ -1208,7 +1469,10 @@
       {
        "w": "小周",
        "s": "你 怎么 了 ？ 眼睛 这么 红 。",
-       "e": "What's wrong? Your eyes are so red."
+       "e": "What's wrong? Your eyes are so red.",
+       "cue": "You are Xiao Zhou. Xiao Liu's eyes are red. Ask what's wrong.",
+       "how": "pick",
+       "x": [{"s": "你 怎么 来 了 ？ 外面 这么 冷 。", "e": "What brings you here? It's so cold out.", "why": "This asks why she came, not what is wrong."}, {"s": "你 的 眼镜 呢 ？ 怎么 没 戴 ？", "e": "Where are your glasses? Why aren't you wearing them?", "why": "眼镜 is glasses. You want 眼睛, eyes."}]
       },
       {
        "w": "小刘",
@@ -1228,7 +1492,10 @@
       {
        "w": "小周",
        "s": "傻 的 是 他 。 你 还 舍不得 他 吗 ？",
-       "e": "He's the fool. Do you still have feelings for him?"
+       "e": "He's the fool. Do you still have feelings for him?",
+       "cue": "Say he's the fool, then ask if she still finds it hard to let him go.",
+       "how": "pick",
+       "x": [{"s": "傻 的 是 你 。 你 还 相信 他 吗 ？", "e": "You're the fool. Do you still believe him?", "why": "你 blames her, and 相信 asks about trust, not about letting go."}, {"s": "傻 的 是 他 。 他 还 舍不得 你 吗 ？", "e": "He's the fool. Does he still find it hard to let you go?", "why": "The second half asks about his feelings, not hers."}]
       },
       {
        "w": "小刘",
@@ -1238,7 +1505,10 @@
       {
        "w": "小周",
        "s": "与其 在 这儿 哭 ， 不如 去 吃 火锅 ， 我 请客 ！",
-       "e": "Rather than crying here, let's go for hotpot. My treat!"
+       "e": "Rather than crying here, let's go for hotpot. My treat!",
+       "cue": "Say that rather than crying here, you'd better go for hotpot, and it's your treat.",
+       "how": "build",
+       "x": []
       }
      ],
      "qs": [
@@ -1265,6 +1535,7 @@
     {
      "en": "Keeping a Secret",
      "zh": "保守秘密",
+     "me": "小高",
      "words": [
       {
        "k": "秘密",
@@ -1272,9 +1543,11 @@
        "s": "这 是 我们 俩 的 秘密 ， 你 千万 别 告诉 别人 。",
        "e": "This is our secret. Whatever you do, don't tell anyone.",
        "x": [
-        "好评",
-        "贵姓"
-       ]
+        "天气",
+        "机场"
+       ],
+       "s2": "这 对 新人 有 个 小 秘密 ， 只有 我 知道 。",
+       "e2": "These newlyweds have a little secret, and only I know it."
       },
       {
        "k": "悄悄",
@@ -1282,9 +1555,11 @@
        "s": "他 怕 影响 孩子 睡觉 ， 悄悄 地 关上 了 门 。",
        "e": "Afraid of disturbing the child's sleep, he quietly closed the door.",
        "x": [
-        "从不",
-        "热烈"
-       ]
+        "便宜",
+        "干净"
+       ],
+       "s2": "你们 刚才 悄悄 地 说 什么 呢 ？",
+       "e2": "What were you two whispering about just now?"
       },
       {
        "k": "背后",
@@ -1293,8 +1568,10 @@
        "e": "If you have a problem, tell me directly; don't bad-mouth me behind my back.",
        "x": [
         "年纪",
-        "亲情"
-       ]
+        "礼物"
+       ],
+       "s2": "他 脾气 不 好 ， 可是 从不 在 背后 骂 人 。",
+       "e2": "He has a bad temper, but he never calls people names behind their backs."
       },
       {
        "k": "私人",
@@ -1302,9 +1579,11 @@
        "s": "这 是 我 的 私人 问题 ， 我 不 想 在 公司 谈 。",
        "e": "This is a private matter, and I don't want to discuss it at work.",
        "x": [
-        "热烈",
-        "亲切"
-       ]
+        "便宜",
+        "好吃"
+       ],
+       "s2": "没 什么 ， 一些 私人 的 事情 。",
+       "e2": "Nothing much, just some private matters."
       },
       {
        "k": "他人",
@@ -1312,9 +1591,11 @@
        "s": "在 图书馆 里 请 不要 大声 说话 ， 这样 会 影响 他人 。",
        "e": "Please don't talk loudly in the library; it disturbs others.",
        "x": [
-        "年纪",
-        "贵姓"
-       ]
+        "贵姓",
+        "护照"
+       ],
+       "s2": "跟 他人 相处 ， 最 重要 的 是 沟通 。",
+       "e2": "When it comes to getting along with others, what matters most is communication."
       },
       {
        "k": "谈话",
@@ -1322,9 +1603,11 @@
        "s": "经理 正在 跟 新 同事 谈话 ， 你 等 一会儿 再 进去 。",
        "e": "The manager is having a talk with a new colleague. Wait a while before going in.",
        "x": [
-        "称赞",
-        "成年"
-       ]
+        "毕业",
+        "生日"
+       ],
+       "s2": "他们 俩 第一 次 谈话 就 谈 得 很 热烈 ， 好像 老 朋友 一样 。",
+       "e2": "The very first time they talked, the conversation was as lively as between old friends."
       },
       {
        "k": "转告",
@@ -1332,9 +1615,11 @@
        "s": "他 不 在 ， 请 你 转告 他 ， 明天 的 会议 取消 了 。",
        "e": "He's not here. Please let him know that tomorrow's meeting is cancelled.",
        "x": [
-        "打听",
-        "迎接"
-       ]
+        "打扫",
+        "参加"
+       ],
+       "s2": "我 不 能 去 婚礼 ， 请 转告 新郎 和 新娘 ， 恭喜 他们 ！",
+       "e2": "I can't go to the wedding. Please pass on my congratulations to the bride and groom!"
       },
       {
        "k": "关闭",
@@ -1342,9 +1627,11 @@
        "s": "因为 下 大雪 ， 机场 已经 关闭 ， 所有 航班 都 取消 了 。",
        "e": "Because of heavy snow, the airport has closed and all flights are cancelled.",
        "x": [
-        "离婚",
-        "告别"
-       ]
+        "结婚",
+        "毕业"
+       ],
+       "s2": "那 对 夫妇 开 的 饭馆 ， 上 个 月 关闭 了 。",
+       "e2": "The restaurant that couple ran closed down last month."
       },
       {
        "k": "碰",
@@ -1353,8 +1640,10 @@
        "e": "The painting isn't dry yet. Please don't touch it.",
        "x": [
         "劝",
-        "骗"
-       ]
+        "猜"
+       ],
+       "s2": "别 闹 了 ， 小心 碰 到 桌子 ！",
+       "e2": "Stop messing about. Mind you don't bump into the table!"
       }
      ],
      "grammar": {
@@ -1380,7 +1669,10 @@
       {
        "w": "小高",
        "s": "没 什么 ， 一些 私人 的 事情 。",
-       "e": "Nothing much, just some private matters."
+       "e": "Nothing much, just some private matters.",
+       "cue": "You are Xiao Gao. Say it's nothing, just some private matters.",
+       "how": "pick",
+       "x": [{"s": "没 什么 ， 一些 公司 的 事情 。", "e": "Nothing much, just some company matters.", "why": "公司的事情 is company business, not something private."}, {"s": "没 关系 ， 你 的 私人 事情 我 不 问 。", "e": "It's all right, I won't ask about your private matters.", "why": "This is about the other person's private matters, not yours."}]
       },
       {
        "w": "小陈",
@@ -1390,7 +1682,10 @@
       {
        "w": "小高",
        "s": "不 是 坏话 ！ 我 告诉 你 一 个 秘密 吧 。",
-       "e": "It's nothing bad! All right, I'll tell you a secret."
+       "e": "It's nothing bad! All right, I'll tell you a secret.",
+       "cue": "Say it's nothing bad, then offer to tell a secret.",
+       "how": "build",
+       "x": []
       },
       {
        "w": "小陈",
@@ -1410,7 +1705,10 @@
       {
        "w": "小高",
        "s": "不用 ， 你 一旦 开口 ， 全 公司 就 都 知道 了 ！",
-       "e": "No need. Once you open your mouth, the whole company will know!"
+       "e": "No need. Once you open your mouth, the whole company will know!",
+       "cue": "Say no need: once Xiao Chen opens his mouth, the whole company will know.",
+       "how": "pick",
+       "x": [{"s": "好 啊 ， 你 快 去 转告 全 公司 吧 ！", "e": "Great, hurry up and tell the whole company!", "why": "This accepts the offer, but you want to turn it down."}, {"s": "不用 ， 全 公司 早 就 都 知道 了 。", "e": "No need, the whole company has known for ages.", "why": "This says they already know, so it would no longer be a secret."}]
       }
      ],
      "qs": [
@@ -1521,9 +1819,11 @@
        "s": "他 的 两 个 孩子 都 已经 成年 ， 开始 自己 赚钱 了 。",
        "e": "His two children are both grown up and have started earning their own living.",
        "x": [
-        "去世",
-        "善于"
-       ]
+        "便宜",
+        "天气"
+       ],
+       "s2": "我 已经 成年 了 ， 私人 的 事 想 自己 决定 。",
+       "e2": "I'm an adult now, and I want to decide private matters for myself."
       },
       {
        "k": "成人",
@@ -1531,9 +1831,11 @@
        "s": "这 种 药 成人 一 次 吃 两 片 ， 儿童 一 次 吃 一 片 。",
        "e": "Adults take two tablets of this medicine at a time; children take one.",
        "x": [
-        "亲情",
-        "背后"
-       ]
+        "冰箱",
+        "天气"
+       ],
+       "s2": "傻 孩子 ， 你 已经 长大 成人 了 ， 怎么 还 怕 打针 ？",
+       "e2": "Silly child, you're all grown up now. How can you still be afraid of injections?"
       },
       {
        "k": "成长",
@@ -1541,9 +1843,11 @@
        "s": "每 个 孩子 的 成长 都 需要 父母 的 关心 和 鼓励 。",
        "e": "Every child needs parental care and encouragement as they grow up.",
        "x": [
-        "离婚",
-        "去世"
-       ]
+        "冰箱",
+        "下雨"
+       ],
+       "s2": "在 他 成长 的 路上 ， 姥姥 一直 在 背后 帮助 他 。",
+       "e2": "All the while he was growing up, Grandma was behind him, helping."
       },
       {
        "k": "儿女",
@@ -1551,9 +1855,11 @@
        "s": "这 对 老 夫妻 的 儿女 都 在 外地 工作 ， 过年 才 回来 。",
        "e": "The old couple's children all work in other places and only come back for New Year.",
        "x": [
-        "姥爷",
-        "亲情"
-       ]
+        "手机",
+        "牛奶"
+       ],
+       "s2": "儿女 劝 她 搬 到 城里 ， 可是 她 舍不得 老 邻居 。",
+       "e2": "Her children tried to persuade her to move into the city, but she can't bear to leave her old neighbours."
       },
       {
        "k": "子女",
@@ -1561,19 +1867,23 @@
        "s": "法律 规定 ， 子女 应该 照顾 年老 的 父母 。",
        "e": "The law says that children should look after their elderly parents.",
        "x": [
-        "新娘",
-        "秘密"
-       ]
+        "天气",
+        "护照"
+       ],
+       "s2": "子女 离婚 ， 父母 也 很 难过 ， 却 不 知道 怎么 劝 。",
+       "e2": "When their children divorce, parents are sad too, but they don't know what to say to them."
       },
       {
        "k": "个人",
        "g": "individual, personal",
-       "s": "这 只是 我 个人 的 看法 ， 不 代表 公司 的 意见 。",
-       "e": "This is only my personal view and does not represent the company's.",
+       "s": "这 只是 我 个人 的 看法 ， 不 是 公司 的 意见 。",
+       "e": "This is only my personal view, not the company's.",
        "x": [
-        "双方",
-        "彼此"
-       ]
+        "面包",
+        "季节"
+       ],
+       "s2": "这 是 我 个人 的 决定 ， 请 你 转告 经理 。",
+       "e2": "This is my personal decision. Please pass it on to the manager."
       },
       {
        "k": "看",
@@ -1581,9 +1891,11 @@
        "s": "我 出去 买 票 ， 你 帮 我 看 一下 行李 。",
        "e": "I'm going to buy tickets. Could you watch my luggage for me?",
        "x": [
-        "劝",
-        "骂"
-       ]
+        "喝",
+        "唱"
+       ],
+       "s2": "大妈 去 买 菜 ， 请 我 看 一会儿 孩子 。",
+       "e2": "The lady next door went to buy vegetables and asked me to mind her child for a while."
       },
       {
        "k": "当成",
@@ -1591,9 +1903,11 @@
        "s": "房东 把 我 当成 自己 的 孩子 ， 常常 给 我 做 好吃 的 。",
        "e": "My landlord treats me like their own child and often cooks nice things for me.",
        "x": [
-        "看望",
-        "转告"
-       ]
+        "参观",
+        "打扫"
+       ],
+       "s2": "他 把 那 个 人 当成 好 朋友 ， 没 想到 被 骗 了 。",
+       "e2": "He took that person for a good friend and never expected to be cheated."
       },
       {
        "k": "善于",
@@ -1601,9 +1915,11 @@
        "s": "这 位 老师 很 善于 和 孩子 沟通 ， 学生 都 喜欢 她 。",
        "e": "This teacher is very good at communicating with children, and her students all like her.",
        "x": [
-        "恋爱",
-        "拥有"
-       ]
+        "新鲜",
+        "下雪"
+       ],
+       "s2": "他 不 善于 安慰 人 ， 只 会 说 “ 别 哭 了 ” 。",
+       "e2": "He isn't good at comforting people. All he can say is “don't cry”."
       },
       {
        "k": "拥有",
@@ -1611,9 +1927,11 @@
        "s": "经过 多年 的 努力 ， 他 终于 拥有 了 自己 的 公司 。",
        "e": "After years of hard work, he finally had his own company.",
        "x": [
-        "恋爱",
-        "安慰"
-       ]
+        "感冒",
+        "出生"
+       ],
+       "s2": "他 以前 拥有 两 家 茶馆 ， 可惜 去年 都 关闭 了 。",
+       "e2": "He used to own two teahouses, but sadly both closed down last year."
       }
      ],
      "grammar": {
@@ -1632,44 +1950,75 @@
      },
      "dialogue": [
       {
-       "w": "王老师",
+       "w": "老师",
        "s": "您 儿子 今年 十八 岁 ， 已经 成年 了 。",
        "e": "Your son is eighteen this year. He's an adult now."
       },
       {
-       "w": "李先生",
+       "w": "爸爸",
        "s": "可是 我 总 把 他 当成 小孩子 。",
-       "e": "But I always treat him like a little kid."
+       "e": "But I always treat him like a little kid.",
+       "how": "pick",
+       "cue": "You are the dad. Say you still always treat him as a little kid.",
+       "x": [
+        {
+         "s": "可是 我 总 把 您 当成 小孩子 。",
+         "e": "But I always treat you like a little kid.",
+         "why": "您 is the teacher. You are talking about your son, 他."
+        },
+        {
+         "s": "可是 他 总 把 我 当成 小孩子 。",
+         "e": "But he always treats me like a little kid.",
+         "why": "This swaps the two people: here your son treats you as a child."
+        }
+       ]
       },
       {
-       "w": "王老师",
+       "w": "老师",
        "s": "很多 父母 都 这样 ， 舍不得 让 子女 离开 。",
        "e": "Many parents are like that; they can't bear to let their children go."
       },
       {
-       "w": "李先生",
+       "w": "爸爸",
        "s": "他 想 去 南方 上 大学 ， 我 不 放心 。",
-       "e": "He wants to go to university in the south, and I'm worried."
+       "e": "He wants to go to university in the south, and I'm worried.",
+       "how": "build",
+       "cue": "Say he wants to go to university in the south, and that you're worried.",
+       "x": []
       },
       {
-       "w": "王老师",
+       "w": "老师",
        "s": "上 哪个 大学 是 他 个人 的 决定 ， 这 是 好事 。",
        "e": "Which university to go to is his own personal decision. That's a good thing."
       },
       {
-       "w": "李先生",
+       "w": "爸爸",
        "s": "他 能 照顾 好 自己 吗 ？",
-       "e": "Can he look after himself?"
+       "e": "Can he look after himself?",
+       "how": "pick",
+       "cue": "Ask whether he can look after himself.",
+       "x": [
+        {
+         "s": "谁 能 照顾 好 他 呢 ？",
+         "e": "Who can look after him properly?",
+         "why": "This asks who can look after him, not whether he can manage alone."
+        },
+        {
+         "s": "他 能 照顾 好 您 吗 ？",
+         "e": "Can he look after you?",
+         "why": "您 is the teacher. You want 自己, himself."
+        }
+       ]
       },
       {
-       "w": "王老师",
+       "w": "老师",
        "s": "在 您 的 鼓励 下 ， 他 会 成长 得 更 快 。",
        "e": "With your encouragement, he'll grow up all the faster."
       }
      ],
      "qs": [
       {
-       "q": "李先生为什么不放心？",
+       "q": "爸爸为什么不放心？",
        "o": [
         "儿子成绩不好",
         "儿子不想上大学",
@@ -1678,7 +2027,7 @@
        "a": 2
       },
       {
-       "q": "王老师觉得孩子自己做决定怎么样？",
+       "q": "老师觉得孩子自己做决定怎么样？",
        "o": [
         "是好事",
         "太早了",
@@ -1686,7 +2035,8 @@
        ],
        "a": 0
       }
-     ]
+     ],
+     "me": "爸爸"
     },
     {
      "en": "Family Love",
@@ -1698,9 +2048,11 @@
        "s": "这 只 小狗 陪伴 了 老人 十 年 ， 是 他 最 好 的 朋友 。",
        "e": "This dog kept the old man company for ten years and was his best friend.",
        "x": [
-        "离婚",
-        "抱怨"
-       ]
+        "打开",
+        "下雨"
+       ],
+       "s2": "失恋 的 时候 ， 是 朋友 的 陪伴 让 她 好 起来 的 。",
+       "e2": "When she was heartbroken, it was her friends' company that got her through."
       },
       {
        "k": "亲情",
@@ -1708,19 +2060,23 @@
        "s": "那 部 电影 讲 的 是 母女 之间 的 亲情 ， 让 人 感动 。",
        "e": "That film is about the love between a mother and daughter, and it's very moving.",
        "x": [
-        "年纪",
-        "婚礼"
-       ]
+        "季节",
+        "牛奶"
+       ],
+       "s2": "他 对 弟弟 不 是 同情 ， 是 亲情 。",
+       "e2": "What he feels for his younger brother isn't pity. It's family love."
       },
       {
        "k": "情感",
        "g": "emotion, feeling",
-       "s": "这 首 歌 表现 了 歌手 对 家乡 的 真实 情感 。",
-       "e": "This song expresses the singer's genuine feelings for home.",
+       "s": "这 首 歌 表现 了 歌手 对 家乡 的 情感 。",
+       "e": "This song expresses the singer's feelings for home.",
        "x": [
-        "年纪",
-        "好评"
-       ]
+        "冰箱",
+        "超市"
+       ],
+       "s2": "他 和 父亲 很 少 谈话 ， 更 不 愿意 说 出 自己 的 情感 。",
+       "e2": "He and his father rarely talk, and he's even less willing to say what he feels."
       },
       {
        "k": "去世",
@@ -1728,9 +2084,11 @@
        "s": "他 爷爷 三 年 前 因为 生病 去世 了 ， 他 到 现在 还 很 难过 。",
        "e": "His grandfather passed away from an illness three years ago, and he is still sad about it.",
        "x": [
-        "成年",
-        "恭喜"
-       ]
+        "便宜",
+        "新鲜"
+       ],
+       "s2": "姥爷 去世 以后 ， 谁 也 不 敢 碰 他 的 旧 茶杯 。",
+       "e2": "After Grandpa passed away, nobody dared to touch his old teacup."
       },
       {
        "k": "珍惜",
@@ -1738,9 +2096,11 @@
        "s": "大学 时间 只有 四 年 ， 你 一定 要 好好 珍惜 。",
        "e": "You only have four years at university, so make the most of them.",
        "x": [
-        "打听",
-        "骗"
-       ]
+        "下雪",
+        "出生"
+       ],
+       "s2": "分手 以后 ， 他 才 知道 应该 珍惜 她 。",
+       "e2": "Only after they broke up did he realise he should have cherished her."
       },
       {
        "k": "告别",
@@ -1748,9 +2108,11 @@
        "s": "毕业 那天 ， 同学 们 互相 告别 ， 很多 人 都 哭 了 。",
        "e": "On graduation day the students said goodbye to one another, and many were in tears.",
        "x": [
-        "打听",
-        "拥有"
-       ]
+        "打开",
+        "便宜"
+       ],
+       "s2": "她 没 跟 大家 告别 ， 悄悄 地 走 了 。",
+       "e2": "She left quietly, without saying goodbye to anyone."
       },
       {
        "k": "尊敬",
@@ -1758,9 +2120,11 @@
        "s": "王 老师 对 学生 很 负责 ， 大家 都 非常 尊敬 他 。",
        "e": "Mr Wang is very responsible towards his students, and everyone respects him greatly.",
        "x": [
-        "转告",
-        "接待"
-       ]
+        "下雪",
+        "迟到"
+       ],
+       "s2": "他 从不 说 他人 的 坏话 ， 同事 们 都 很 尊敬 他 。",
+       "e2": "He never says a bad word about others, and his colleagues all respect him."
       },
       {
        "k": "亲爱",
@@ -1768,9 +2132,11 @@
        "s": "亲爱 的 妈妈 ， 祝 您 生日 快乐 ， 身体 健康 ！",
        "e": "Dear Mum, happy birthday, and good health to you!",
        "x": [
-        "热烈",
-        "私人"
-       ]
+        "便宜",
+        "新鲜"
+       ],
+       "s2": "亲爱 的 ， 别 忘 了 转告 姥姥 ， 我们 周末 回家 。",
+       "e2": "Darling, don't forget to tell Grandma we're coming home this weekend."
       },
       {
        "k": "靠",
@@ -1778,9 +2144,11 @@
        "s": "他 上 大学 没 花 家里 的 钱 ， 全 靠 自己 打工 。",
        "e": "He spent none of his family's money at university; he relied entirely on part-time work.",
        "x": [
-        "劝",
-        "骗"
-       ]
+        "寄",
+        "飞"
+       ],
+       "s2": "她 靠 在 朋友 身上 ， 说 出 了 心里 的 秘密 。",
+       "e2": "She leaned against her friend and told her the secret in her heart."
       }
      ],
      "grammar": {
@@ -1806,12 +2174,26 @@
       {
        "w": "小赵",
        "s": "是 啊 ， 平时 靠 一 只 小猫 陪伴 她 。",
-       "e": "Yes. Usually she just has a cat to keep her company."
+       "e": "Yes. Usually she just has a kitten to keep her company."
       },
       {
        "w": "小林",
        "s": "那 你 常常 去 看 她 吗 ？",
-       "e": "Do you go to see her often, then?"
+       "e": "Do you go to see her often, then?",
+       "how": "pick",
+       "cue": "You are Xiao Lin. Ask if Xiao Zhao often goes to see Grandma.",
+       "x": [
+        {
+         "s": "那 她 常常 来 看 你 吗 ？",
+         "e": "Does she often come to see you, then?",
+         "why": "This swaps the two people: it asks if Grandma does the visiting."
+        },
+        {
+         "s": "那 你 什么 时候 去 看 她 ？",
+         "e": "So when are you going to see her?",
+         "why": "什么时候 asks when, and you want to know how often."
+        }
+       ]
       },
       {
        "w": "小赵",
@@ -1821,17 +2203,34 @@
       {
        "w": "小林",
        "s": "你 做 得 对 ， 亲情 最 值得 珍惜 。",
-       "e": "You're doing the right thing. Family love is what's most worth cherishing."
+       "e": "You're doing the right thing. Family love is what's most worth cherishing.",
+       "how": "build",
+       "cue": "Say that is the right thing to do: family love is what's most worth cherishing.",
+       "x": []
       },
       {
        "w": "小赵",
-       "s": "每 次 告别 的 时候 ， 她 都 站 在 窗 前 看 我 。",
-       "e": "Every time we say goodbye, she stands at the window and watches me go."
+       "s": "每 次 告别 的 时候 ， 她 都 扶 着 门 ， 看 着 我 走 远 。",
+       "e": "Every time we say goodbye, she holds on to the door and watches me until I am far away."
       },
       {
        "w": "小林",
        "s": "听 你 这么 说 ， 我 也 想 奶奶 了 。",
-       "e": "Hearing you say that makes me miss my grandma too."
+       "e": "Hearing you say that makes me miss my grandma too.",
+       "how": "pick",
+       "cue": "Say that hearing this makes you miss your grandma too.",
+       "x": [
+        {
+         "s": "听 你 这么 说 ， 我 奶奶 也 想 我 了 。",
+         "e": "Hearing you say that, my grandma misses me too.",
+         "why": "Here Grandma is the one who misses you."
+        },
+        {
+         "s": "听 你 这么 说 ， 我 也 不 想 奶奶 了 。",
+         "e": "Hearing you say that, I don't miss my grandma any more either.",
+         "why": "不想……了 says you no longer miss her, the opposite of the cue."
+        }
+       ]
       }
      ],
      "qs": [
@@ -1853,11 +2252,13 @@
        ],
        "a": 0
       }
-     ]
+     ],
+     "me": "小林"
     },
     {
      "en": "Good Partners",
      "zh": "合作伙伴",
+     "me": "老板甲",
      "words": [
       {
        "k": "伙伴",
@@ -1865,9 +2266,11 @@
        "s": "他们 是 多年 的 合作 伙伴 ， 一起 开 了 三 家 店 。",
        "e": "They've been business partners for years and have opened three shops together.",
        "x": [
-        "亲情",
-        "年纪"
-       ]
+        "年纪",
+        "婚礼"
+       ],
+       "s2": "他 把 这 只 狗 当成 最 好 的 伙伴 。",
+       "e2": "He thinks of this dog as his best companion."
       },
       {
        "k": "信任",
@@ -1876,8 +2279,10 @@
        "e": "He has told too many lies, and now nobody trusts him.",
        "x": [
         "恋爱",
-        "善于"
-       ]
+        "分手"
+       ],
+       "s2": "亲爱 的 ， 你 应该 信任 自己 的 老婆 。",
+       "e2": "Darling, you should trust your own wife."
       },
       {
        "k": "联合",
@@ -1885,9 +2290,11 @@
        "s": "这 次 活动 是 由 两 所 大学 联合 举办 的 。",
        "e": "This event was jointly organised by two universities.",
        "x": [
-        "恋爱",
-        "热烈"
-       ]
+        "离婚",
+        "毕业"
+       ],
+       "s2": "几 个 邻居 联合 起来 ， 帮 大妈 修 好 了 房子 。",
+       "e2": "A few neighbours joined forces and repaired the old lady's house."
       },
       {
        "k": "真诚",
@@ -1896,8 +2303,10 @@
        "e": "His apology was sincere, so I decided to forgive him.",
        "x": [
         "私人",
-        "吵"
-       ]
+        "便宜"
+       ],
+       "s2": "他 说 得 很 真诚 ， 一点儿 也 不 像 在 骗 人 。",
+       "e2": "He spoke very sincerely. It didn't seem at all as if he was lying."
       },
       {
        "k": "称赞",
@@ -1905,9 +2314,11 @@
        "s": "客人 们 都 称赞 这 道 菜 做 得 又 香 又 好看 。",
        "e": "The guests all praised the dish for smelling delicious and looking beautiful.",
        "x": [
-        "拥抱",
-        "离婚"
-       ]
+        "离婚",
+        "打扫"
+       ],
+       "s2": "老师 称赞 他 善于 安慰 别人 。",
+       "e2": "The teacher praised him for being good at comforting others."
       },
       {
        "k": "好评",
@@ -1916,7 +2327,7 @@
        "e": "This film is moving and fun, and it has won praise from many viewers.",
        "x": [
         "年纪",
-        "伙伴"
+        "天气"
        ]
       },
       {
@@ -1925,9 +2336,11 @@
        "s": "他 几 次 请求 老板 再 给 他 一 次 机会 ， 老板 终于 同意 了 。",
        "e": "He asked his boss several times for one more chance, and the boss finally agreed.",
        "x": [
-        "称赞",
-        "拥有"
-       ]
+        "恋爱",
+        "参观"
+       ],
+       "s2": "他 从不 请求 别人 帮忙 ， 什么 事 都 靠 自己 。",
+       "e2": "He never asks others for help. He relies on himself for everything."
       },
       {
        "k": "各自",
@@ -1936,8 +2349,10 @@
        "e": "After class, the students each went back to their own rooms to rest.",
        "x": [
         "他人",
-        "本人"
-       ]
+        "护照"
+       ],
+       "s2": "成年 以后 ， 兄弟 俩 都 有 了 各自 的 生活 。",
+       "e2": "Once they were adults, the two brothers each had their own life."
       },
       {
        "k": "热爱",
@@ -1947,7 +2362,9 @@
        "x": [
         "离婚",
         "恭喜"
-       ]
+       ],
+       "s2": "他 热爱 自己 的 工作 ， 也 珍惜 跟 家人 在 一起 的 时间 。",
+       "e2": "He loves his job, and he also treasures his time with his family."
       }
      ],
      "grammar": {
@@ -1973,7 +2390,10 @@
       {
        "w": "老板甲",
        "s": "我们 都 热爱 做 面包 ， 就 联合 开 了 这 家 店 。",
-       "e": "We both love baking bread, so we joined forces and opened this shop."
+       "e": "We both love baking bread, so we joined forces and opened this shop.",
+       "cue": "You are one of the owners. Say you both love baking bread, so you joined forces and opened this shop.",
+       "how": "pick",
+       "x": [{"s": "我们 都 热爱 吃 面包 ， 就 天天 来 这 家 店 。", "e": "We both love eating bread, so we come to this shop every day.", "why": "吃面包 is eating bread. This sounds like a customer, not an owner."}, {"s": "我们 都 热爱 做 面包 ， 就 各自 开 了 一 家 店 。", "e": "We both love baking bread, so we each opened a shop.", "why": "各自 means each opened a separate shop. Doing it together is 联合."}]
       },
       {
        "w": "记者",
@@ -1993,12 +2413,23 @@
       {
        "w": "老板甲",
        "s": "常常 有 ！ 不过 我们 各自 负责 不同 的 工作 。",
-       "e": "Often! But we're each responsible for different things."
+       "e": "Often! But we're each responsible for different things.",
+       "cue": "Say it happens often, but each of you is in charge of different work.",
+       "how": "build",
+       "x": []
       },
       {
        "w": "老板乙",
        "s": "而且 ， 我们 信任 对方 。",
        "e": "And we trust each other."
+      },
+      {
+       "w": "老板甲",
+       "s": "对 ， 我们 不但 是 伙伴 ， 也 是 最 好 的 朋友 。",
+       "e": "Yes. We're not only partners, we're best friends too.",
+       "cue": "Agree, and say you're not only partners, you're best friends too.",
+       "how": "pick",
+       "x": [{"s": "对 ， 我们 不 是 伙伴 ， 只 是 普通 朋友 。", "e": "Yes. We aren't partners, just ordinary friends.", "why": "不是 denies it. Not only is 不但是."}, {"s": "对 ， 他们 不但 是 伙伴 ， 也 是 最 好 的 朋友 。", "e": "Yes. They're not only partners, they're best friends too.", "why": "他们 is they. You mean the two of you, so say 我们."}]
       }
      ],
      "qs": [
@@ -2025,6 +2456,7 @@
     {
      "en": "A Surprise from the Heart",
      "zh": "一份惊喜",
+     "me": "小美",
      "words": [
       {
        "k": "替",
@@ -2033,8 +2465,10 @@
        "e": "Something's come up today. Could you go to the meeting in my place?",
        "x": [
         "碰",
-        "成长"
-       ]
+        "借"
+       ],
+       "s2": "爸爸 妈妈 上班 的 时候 ， 姥姥 替 他们 看 孩子 。",
+       "e2": "While Mum and Dad are at work, Grandma looks after the children for them."
       },
       {
        "k": "亲自",
@@ -2042,9 +2476,11 @@
        "s": "这 位 客人 很 重要 ， 经理 要 亲自 去 机场 接 。",
        "e": "This guest is very important, so the manager will go to the airport in person.",
        "x": [
-        "从不",
-        "彼此"
-       ]
+        "彼此",
+        "便宜"
+       ],
+       "s2": "没 想到 ， 经理 亲自 来 跟 大家 告别 。",
+       "e2": "To our surprise, the manager came in person to say goodbye to everyone."
       },
       {
        "k": "善良",
@@ -2053,8 +2489,10 @@
        "e": "She's kind-hearted and often looks after homeless kittens by the roadside.",
        "x": [
         "私人",
-        "热烈"
-       ]
+        "方便"
+       ],
+       "s2": "他 很 善良 ， 也 很 尊敬 老人 ， 邻居 们 都 喜欢 他 。",
+       "e2": "He's kind-hearted and respects older people, and all the neighbours like him."
       },
       {
        "k": "惊喜",
@@ -2062,9 +2500,11 @@
        "s": "朋友 们 突然 拿出 蛋糕 ， 她 惊喜 得 说 不 出 话 来 。",
        "e": "Her friends suddenly brought out a cake, and she was so happily surprised that she couldn't speak.",
        "x": [
-        "善良",
-        "私人"
-       ]
+        "私人",
+        "便宜"
+       ],
+       "s2": "收到 儿女 送 的 礼物 ， 她 非常 惊喜 。",
+       "e2": "She was delighted and surprised to get a present from her children."
       },
       {
        "k": "舍得",
@@ -2105,7 +2545,10 @@
       {
        "w": "小美",
        "s": "快 把 灯 关 了 ， 老师 马上 就 到 ！",
-       "e": "Quick, turn the lights off. Our teacher will be here any minute!"
+       "e": "Quick, turn the lights off. Our teacher will be here any minute!",
+       "cue": "You are Xiaomei. Get Xiaodong to turn the lights off quickly. The teacher is almost here.",
+       "how": "pick",
+       "x": [{"s": "快 把 灯 打开 ， 老师 马上 就 到 ！", "e": "Quick, turn the lights on. Our teacher will be here any minute!", "why": "打开 turns a light on. To turn it off, use 关."}, {"s": "快 把 灯 关 了 ， 老师 刚 走 ！", "e": "Quick, turn the lights off. Our teacher has just left!", "why": "刚走 means she has just left, but she is about to arrive."}]
       },
       {
        "w": "小东",
@@ -2115,7 +2558,10 @@
       {
        "w": "小美",
        "s": "不 是 ， 是 我 亲自 做 的 。",
-       "e": "No, I made it myself."
+       "e": "No, I made it myself.",
+       "cue": "Say no, you made it yourself.",
+       "how": "pick",
+       "x": [{"s": "不 是 ， 是 我 亲自 去 买 的 。", "e": "No, I went and bought it myself.", "why": "买 is to buy, but you made the cake: 做."}, {"s": "不 是 ， 是 妈妈 替 我 做 的 。", "e": "No, Mum made it for me.", "why": "This says Mum made it in your place, but you made it."}]
       },
       {
        "w": "小东",
@@ -2125,7 +2571,10 @@
       {
        "w": "小美",
        "s": "等 一下 你 替 大家 把 花 别 在 她 衣服 上 。",
-       "e": "In a moment you'll pin it on her clothes on behalf of us all."
+       "e": "In a moment you'll pin it on her clothes on behalf of us all.",
+       "cue": "Ask him to pin the flower on her clothes in a moment, on behalf of everyone.",
+       "how": "pick",
+       "x": [{"s": "等 一下 我 替 你 把 花 别 在 她 衣服 上 。", "e": "In a moment I'll pin the flower on her clothes for you.", "why": "This swaps the roles: he should do it, on behalf of everyone."}, {"s": "等 一下 你 替 大家 把 花 放 在 桌子 上 。", "e": "In a moment, put the flower on the table for us all.", "why": "放在桌子上 puts it on the table. To pin it on is 别."}]
       },
       {
        "w": "小东",

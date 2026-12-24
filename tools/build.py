@@ -132,24 +132,28 @@ answers = json.load(open('content/answers.json', encoding='utf-8'))
 def wrong(ch, x):
     a = answers.get(ch, {}).get('x', {}).get(x.replace(' ', ''), {})
     return {**seg({'s': x, 'e': a.get('e', '')}), **({'why': a['why']} if a.get('why') else {})}
-def asked(ch, qs):
+def asked(ch, qs, kind='q'):
     out = []
     for q in qs:
-        a = answers.get(ch, {}).get('q', {}).get('｜'.join([q['q'], *q['o']]))   # known by its text and its choices
+        a = answers.get(ch, {}).get(kind, {}).get('｜'.join([q['q'], *q['o']]))   # known by its text and its choices
         out.append({**q, **({'qe': a['qe'], 'oe': [a['o'].get(o, '') for o in q['o']], 'why': a['why']} if a else {})})
     return out
+# the reason behind a situation's wrong line ('s'), a heard question ('h': the two lines) and a true or false note ('n': text and claim)
+def reason(ch, kind, *texts):
+    y = answers.get(ch, {}).get(kind, {}).get('｜'.join(t.replace(' ', '') for t in texts))
+    return {'why': y} if y else {}
 def practice(n, i, halves):
     f = f'content/chats/theme{n}.json'
     if not os.path.exists(f): return {'chats': [], 'says': [], 'notes': []}
-    u = json.load(open(f, encoding='utf-8'))['units'][i]
+    u, ch = json.load(open(f, encoding='utf-8'))['units'][i], f't{n}u{i + 1}'
     uses = lambda *ss: [k for h in halves for k in h if any(byk[k] in s.split() for s in ss)]
     chats = []
     for j, c in enumerate(u['chats']):
         chats.append({'a': seg({'s': c['a'], 'e': c['ae']}), 'b': seg({'s': c['b'], 'e': c['be']}),
-                      'x': [wrong(f't{n}u{i + 1}', x) for x in c['x']], 'q': c['q'], 'o': c['o'], 'h': c.get('h', j // 4), 'w': uses(c['a'], c['b'])})
+                      'x': [wrong(f't{n}u{i + 1}', x) for x in c['x']], 'q': c['q'], 'o': c['o'], 'h': c.get('h', j // 4), 'w': uses(c['a'], c['b']), **reason(ch, 'h', c['a'], c['b'])})
     return {'chats': chats,
-            'says': [{'t': seg({'s': c['t'], 'e': c['e']}), 'o': [seg({'s': x, 'e': e}) for x, e in zip(c['o'], c['oe'])], 'h': j // 2, 'w': uses(c['t'], c['o'][0])} for j, c in enumerate(u['says'])],
-            'notes': [{'s': seg(c), 'q': seg({'s': c['q'], 'e': c['qe']}), 'a': c['a'], 'h': j // 2, 'w': uses(c['s'], c['q'])} for j, c in enumerate(u['notes'])]}
+            'says': [{'t': seg({'s': c['t'], 'e': c['e']}), 'o': [{**seg({'s': x, 'e': e}), **(reason(ch, 's', c['t'], x) if k else {})} for k, (x, e) in enumerate(zip(c['o'], c['oe']))], 'h': j // 2, 'w': uses(c['t'], c['o'][0])} for j, c in enumerate(u['says'])],
+            'notes': [{'s': seg(c), 'q': seg({'s': c['q'], 'e': c['qe']}), 'a': c['a'], 'h': j // 2, 'w': uses(c['s'], c['q']), **reason(ch, 'n', c['s'], c['q'])} for j, c in enumerate(u['notes'])]}
 # a character and the pieces it is built from, two at most
 tidym = lambda d: '; '.join(x.strip() for x in re.split('[;,]', re.sub(r'\(.*?\)', '', d or '')) if x.strip())[:44].rsplit(';', 1)[0] if len(d or '') > 44 else (d or '')
 # What a character says inside a word: its own plain gloss and reading, content/chars.json
@@ -207,7 +211,7 @@ need, leads, second2 = {}, [], {}
 # Chapters rebuilt to content/plan.json: their four groups of new words, the word each group writes by hand and their characters come from
 # the plan. Every other chapter still teaches its words in the old halves. Add an id here when the chapter's sentences have been checked
 # against its new groups (docs/course-blueprint.md, section 12). A word that changes chapter needs both chapters added together.
-PLANNED = []
+PLANNED = ['t1u1', 't1u2', 't1u3', 't1u4', 't1u5']
 course = json.load(open('content/plan.json', encoding='utf-8'))
 plan = {c['id']: c for c in course['chapters'] if c['id'] in PLANNED}
 # words whose stop is not the one they had: js/player.js teaches them at the next stop opened when that stop was finished before the change
@@ -259,7 +263,7 @@ for n in range(1, 17):
         ph = shots[uid]; leads.append(ph['lead'])
         units.append({'id': uid, **({'moved': moved[uid]} if uid in plan else {}), 'lead': {'en': u['lead']['en'], **({'last': u['lead']['last']} if u['lead'].get('last') else {}), 'pic': shot(ph['lead'])}, 'lessons': ls,
                       'pics': [[{'pic': shot(p), 's': seg(p), 'hint': p['hint'], **({'no': p['no']} if p.get('no') else {})} for p in row] for row in ph['pics']],
-                      'talks': [{'t': t['t'], 'b': t['b'], 'ex': [{'s': seg(x), 'ok': x['ok']} for x in t['ex']], 'q': t['q']} for t in u['talks']],
+                      'talks': [{'t': t['t'], 'b': t['b'], 'ex': [{'s': seg(x), 'ok': x['ok']} for x in t['ex']], 'q': asked(uid, [t['q']], 't')[0]} for t in u['talks']],
                       'dialogues': dl, **pr, 'chars': chars, 'story': {'en': st['en'], 'zh': st['zh'], 'pic': shot(ph['story']), 'p': [seg(x) for x in st['p']], 'qs': asked(uid, st['qs'])}})
         out.append({'id': uid, 'en': u['en'], 'zh': u['zh'], 'goal': u['goal'], 'pic': ph['lead']['p'], 'n': sum(len(l['words']) for l in ls),
                     'story': st['en'], 'c': ''.join(x['c'] for x in chars), 'talks': [t['t'] for t in u['talks']]})

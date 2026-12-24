@@ -1,9 +1,10 @@
 // Every line has a recorded voice: MP3 clips packed one file per chapter (normal speed first, then spoken slowly as '~' + text), found through a small index.
+// A row marked 1 is a word read by a person: Slow plays its gently slowed copy ('~' + text) or, without one, the same clip again.
 // Anything without a clip falls back to the device's own Mandarin voice, then to the page's voice service.
 import { state } from './store.js';
 const clips = {}, indexes = {}, packs = new Map(), urls = new Map(), normal = {};
 const json = u => indexes[u] ||= fetch(u).then(r => r.ok ? r.json() : {}, () => ({})).then(ix => {
-  for (const [pack, rows] of Object.entries(ix)) { let at = 0; for (const [text, len] of rows) { clips[text] ||= [pack, at, len]; at += len; if (text[0] !== '~') normal[pack] = at; } }
+  for (const [pack, rows] of Object.entries(ix)) { let at = 0; for (const [text, len, person] of rows) { clips[text] ||= [pack, at, len, person]; at += len; if (text[0] !== '~') normal[pack] = at; } }
 });
 export const loadVoice = n => json(`data/voice${n}.json`);
 // Read bytes from..to of a file as they arrive, handing each piece to `put(offset, piece)`. Asks for just that range; a server that
@@ -77,7 +78,7 @@ export function stop() { turn++; player.pause(); settle?.(); settle = null; try 
 export async function speak(text, slow = false) {
   text = text.replace(/\s/g, ''); stop();
   const real = slow && clips['~' + text];   // spoken slowly by the same voice, not stretched
-  const mine = turn, rate = (+state.opt.speed || 1) * (slow && !real ? 0.75 : 1), ended = new Promise(r => { settle = r; });
+  const mine = turn, rate = (+state.opt.speed || 1) * (slow && !real && !clips[text]?.[3] ? 0.75 : 1), ended = new Promise(r => { settle = r; });
   try {
     const u = await clip(real ? '~' + text : text);
     if (mine !== turn) return;
@@ -107,21 +108,4 @@ export function listen() {
     r.onend = () => got ? ok(got) : fail('no-speech');
     r.start();
   });
-}
-
-// Soft chimes made on the spot: right, wrong, and a run of three for a finished lesson.
-let ctx;
-const TUNE = { yes: [784, 1175], no: [330, 262], tap: [620], done: [659, 784, 988, 1319] };
-export function chime(kind) {
-  if (kind !== 'tap') navigator.vibrate?.(kind === 'no' ? [12, 60, 12] : 8);
-  if (state.opt.sound === 'off') return;
-  try {
-    ctx ||= new (self.AudioContext || self.webkitAudioContext)();
-    TUNE[kind].forEach((f, i) => {
-      const o = ctx.createOscillator(), g = ctx.createGain(), t = ctx.currentTime + i * 0.09, loud = kind === 'tap' ? 0.025 : 0.08;
-      o.type = 'sine'; o.frequency.value = f;
-      g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(loud, t + 0.012); g.gain.exponentialRampToValueAtTime(0.0008, t + (kind === 'tap' ? 0.09 : 0.42));
-      o.connect(g).connect(ctx.destination); o.start(t); o.stop(t + 0.45);
-    });
-  } catch { /* no sound output */ }
 }

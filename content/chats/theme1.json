@@ -5,36 +5,38 @@
    "id": "1a",
    "chats": [
     {
-     "a": "你 这个 周末 有 什么 打算 ？",
-     "ae": "What are your plans for this weekend?",
-     "b": "我 要 去 医院 看望 姥爷 。",
-     "be": "I'm going to the hospital to visit my grandpa.",
+     "a": "周末 你 去 哪儿 ？",
+     "ae": "Where are you going at the weekend?",
+     "b": "我 去 看望 外公 。",
+     "be": "I'm going to visit my grandpa.",
      "x": [
-      "那 家 医院 周末 也 可以 看病 。",
-      "我 上 个 周末 去 看望 姥爷 了 。"
+      "我 外公 周末 不 在 家 。",
+      "外公 周末 来 看望 我 了 。"
      ],
-     "q": "Who is the speaker going to visit?",
+     "q": "Who is being visited?",
      "o": [
-      "Their grandfather",
-      "Their grandmother",
-      "A sick colleague"
-     ]
+      "The speaker's grandfather",
+      "The speaker's grandmother",
+      "The speaker's old teacher"
+     ],
+     "h": 0
     },
     {
-     "a": "你 觉得 我 外婆 怎么样 ？",
-     "ae": "What do you think of my grandma?",
-     "b": "她 对 客人 特别 亲切 。",
-     "be": "She's really warm towards guests.",
+     "a": "新 来 的 老师 怎么样 ？",
+     "ae": "What's the new teacher like?",
+     "b": "她 很 亲切 。",
+     "be": "She's very warm.",
      "x": [
-      "你 外公 对 客人 特别 亲切 。",
-      "外婆 觉得 你 特别 亲切 。"
+      "她 是 昨天 来 的 。",
+      "老师 在 教室 里 。"
      ],
-     "q": "What does the speaker say about the grandmother?",
+     "q": "What is the teacher like?",
      "o": [
-      "She is warm to guests",
-      "She is strict with guests",
-      "She is shy with guests"
-     ]
+      "Warm and friendly",
+      "Strict and serious",
+      "Young and nervous"
+     ],
+     "h": 0
     },
     {
      "a": "去 姥姥 家 的 火车票 买到 了 吗 ？",
@@ -50,7 +52,8 @@
       "Just one",
       "Not even one",
       "Only two"
-     ]
+     ],
+     "h": 0
     },
     {
      "a": "机场 门口 怎么 站 着 那么 多 人 ？",
@@ -66,7 +69,42 @@
       "To welcome relatives home",
       "To see relatives off",
       "To wait for a late flight"
-     ]
+     ],
+     "h": 0
+    },
+    {
+     "a": "你 这个 周末 有 什么 打算 ？",
+     "ae": "What are your plans for this weekend?",
+     "b": "我 要 去 医院 看望 姥爷 。",
+     "be": "I'm going to the hospital to visit my grandpa.",
+     "x": [
+      "那 家 医院 周末 也 可以 看病 。",
+      "我 上 个 周末 去 看望 姥爷 了 。"
+     ],
+     "q": "Who is the speaker going to visit?",
+     "o": [
+      "Their grandfather",
+      "Their grandmother",
+      "A sick colleague"
+     ],
+     "h": 0
+    },
+    {
+     "a": "你 觉得 我 外婆 怎么样 ？",
+     "ae": "What do you think of my grandma?",
+     "b": "她 对 客人 特别 亲切 。",
+     "be": "She's really warm towards guests.",
+     "x": [
+      "你 外公 对 客人 特别 亲切 。",
+      "外婆 觉得 你 特别 亲切 。"
+     ],
+     "q": "What does the speaker say about the grandmother?",
+     "o": [
+      "She is warm to guests",
+      "She is strict with guests",
+      "She is shy with guests"
+     ],
+     "h": 0
     },
     {
      "a": "婚礼 上 的 歌 由 谁 来 唱 ？",
@@ -82,7 +120,8 @@
       "The groom's sister",
       "The bride's sister",
       "The groom's mother"
-     ]
+     ],
+     "h": 1
     },
     {
      "a": "听说 你 儿子 考上 大学 了 ， 恭喜 恭喜 ！",
@@ -98,7 +137,8 @@
       "Her son got into university",
       "Her son finished university",
       "Her son got a job at a university"
-     ]
+     ],
+     "h": 1
     },
     {
      "a": "你 怎么 没 跟 新娘 的 爸爸 握手 ？",
@@ -114,7 +154,8 @@
       "Cake on their hands",
       "A cut on their hand",
       "Their hands were full"
-     ]
+     ],
+     "h": 1
     },
     {
      "a": "昨天 的 婚礼 来 了 多少 人 ？",
@@ -130,7 +171,8 @@
       "Over three hundred",
       "Under three hundred",
       "Over three thousand"
-     ]
+     ],
+     "h": 1
     }
    ],
    "says": [
@@ -159,8 +201,8 @@
      ]
     },
     {
-     "t": "你 参加 同事 的 婚礼 ， 两 位 新人 走 过来 给 你 倒 酒 ， 你 说 ：",
-     "e": "You're at a colleague's wedding and the newlyweds come over to pour you a drink. You say:",
+     "t": "你 去 参加 同事 的 婚礼 ， 两 位 新人 笑 着 迎 了 上来 ， 你 说 ：",
+     "e": "You arrive at a colleague's wedding and the newlyweds come up to greet you with a smile. You say:",
      "o": [
       "恭喜 恭喜 ， 祝 你们 一生 幸福 ！",
       "恭喜 恭喜 ， 祝 你们 生日 快乐 ！"
@@ -234,22 +276,6 @@
      ]
     },
     {
-     "a": "我 能 帮 我 太太 取 银行卡 吗 ？",
-     "ae": "Can I pick up my wife's bank card for her?",
-     "b": "只有 她 本人 才 能 取 。",
-     "be": "Only she herself can collect it.",
-     "x": [
-      "您 太太 可以 帮 您 取 。",
-      "我 太太 本人 没有 银行卡 。"
-     ],
-     "q": "Who can collect the card?",
-     "o": [
-      "The wife herself",
-      "The husband alone",
-      "Either of them"
-     ]
-    },
-    {
      "a": "大爷 ， 您 每天 来 公园 做 什么 ？",
      "ae": "Sir, what do you come to the park for every day?",
      "b": "我 来 教 孩子们 打 乒乓球 。",
@@ -263,6 +289,22 @@
       "Teaches table tennis",
       "Learns table tennis",
       "Watches table tennis"
+     ]
+    },
+    {
+     "a": "我 能 帮 我 太太 取 银行卡 吗 ？",
+     "ae": "Can I pick up my wife's bank card for her?",
+     "b": "只有 她 本人 才 能 取 。",
+     "be": "Only she herself can collect it.",
+     "x": [
+      "您 太太 可以 帮 您 取 。",
+      "我 太太 本人 没有 银行卡 。"
+     ],
+     "q": "Who can collect the card?",
+     "o": [
+      "The wife herself",
+      "The husband alone",
+      "Either of them"
      ]
     },
     {
@@ -444,23 +486,8 @@
       "Over three years",
       "Almost three years",
       "Over three months"
-     ]
-    },
-    {
-     "a": "你 老公 工作 那么 忙 ， 谁 做 晚饭 ？",
-     "ae": "Your husband's so busy with work. Who makes dinner?",
-     "b": "他 再 忙 也 会 回家 做饭 。",
-     "be": "However busy he is, he still comes home to cook.",
-     "x": [
-      "他 再 忙 也 会 回家 吃饭 。",
-      "他 工作 再 忙 也 不 抱怨 。"
      ],
-     "q": "Who usually cooks dinner?",
-     "o": [
-      "Her husband",
-      "She does",
-      "His mother"
-     ]
+     "h": 0
     },
     {
      "a": "你 跟 新 同事 相处 得 怎么样 ？",
@@ -476,23 +503,42 @@
       "Always helpful",
       "Always in a hurry",
       "Rather unfriendly"
-     ]
+     ],
+     "h": 0
     },
     {
-     "a": "楼上 那 对 夫妇 怎么 天天 去 跳舞 ？",
-     "ae": "Why does the couple upstairs go dancing every day?",
-     "b": "他们 是 跳舞 的 时候 认识 的 。",
-     "be": "They met while dancing.",
+     "a": "你 老公 工作 那么 忙 ， 谁 做 晚饭 ？",
+     "ae": "Your husband's so busy with work. Who makes dinner?",
+     "b": "他 再 忙 也 会 回家 做饭 。",
+     "be": "However busy he is, he still comes home to cook.",
      "x": [
-      "他们 是 去年 搬 到 楼上 的 。",
-      "他们 天天 晚上 七 点 去 跳舞 。"
+      "他 再 忙 也 会 回家 吃饭 。",
+      "他 每天 都 工作 到 很 晚 。"
      ],
-     "q": "How did the couple meet?",
+     "q": "Who usually cooks dinner?",
      "o": [
-      "While dancing",
-      "While studying",
-      "Through a neighbour"
-     ]
+      "Her husband",
+      "She does",
+      "His mother"
+     ],
+     "h": 0
+    },
+    {
+     "a": "你 见 到 他 本人 了 吧 ？ 怎么样 ？",
+     "ae": "So you met him in person? What is he like?",
+     "b": "他 年纪 不 大 ， 可是 很 成熟 。",
+     "be": "He's quite young, but very mature.",
+     "x": [
+      "我 明天 再 给 他 打 电话 。",
+      "他 的 电话 我 忘 了 。"
+     ],
+     "q": "What is the man like?",
+     "o": [
+      "Young but mature",
+      "Older than expected",
+      "Quiet and shy"
+     ],
+     "h": 0
     },
     {
      "a": "你 为什么 不 喜欢 你们 经理 ？",
@@ -500,7 +546,7 @@
      "b": "他 动不动 就 骂 人 。",
      "be": "He shouts at people at the drop of a hat.",
      "x": [
-      "他 动不动 就 请 我们 吃饭 。",
+      "他 上 个 月 才 来 我们 公司 。",
       "经理 从不 骂 我们 。"
      ],
      "q": "What is wrong with the manager?",
@@ -508,23 +554,8 @@
       "He scolds people a lot",
       "He never praises people",
       "He makes people work late"
-     ]
-    },
-    {
-     "a": "都 十二点 了 ， 你 怎么 还 没 睡 ？",
-     "ae": "It's already twelve. Why aren't you asleep yet?",
-     "b": "楼上 吵 得 我 睡不着 。",
-     "be": "The noise upstairs is keeping me awake.",
-     "x": [
-      "我 昨天 十二点 以前 就 睡 了 。",
-      "楼上 的 人 早 就 睡 了 。"
      ],
-     "q": "Why is the speaker still awake?",
-     "o": [
-      "Noise from upstairs",
-      "Noise from the street",
-      "A film on television"
-     ]
+     "h": 1
     },
     {
      "a": "这 场 比赛 输 了 ， 你 怪 不 怪 我 ？",
@@ -540,7 +571,8 @@
       "No, never",
       "Yes, a little",
       "Yes, always"
-     ]
+     ],
+     "h": 1
     },
     {
      "a": "他们 俩 要 离婚 ， 那 孩子 跟 谁 ？",
@@ -548,7 +580,7 @@
      "b": "双方 还 在 商量 这 件 事 。",
      "be": "The two of them are still discussing it.",
      "x": [
-      "双方 是 去年 冬天 离婚 的 。",
+      "他们 是 去年 冬天 结婚 的 。",
       "孩子 今年 该 上 小学 了 。"
      ],
      "q": "Who will the child live with?",
@@ -556,7 +588,42 @@
       "Not decided yet",
       "With the mother",
       "With the grandparents"
-     ]
+     ],
+     "h": 1
+    },
+    {
+     "a": "楼上 那 对 夫妇 怎么 天天 去 跳舞 ？",
+     "ae": "Why does the couple upstairs go dancing every day?",
+     "b": "他们 是 跳舞 的 时候 认识 的 。",
+     "be": "They met while dancing.",
+     "x": [
+      "他们 是 去年 搬 到 楼上 的 。",
+      "他们 天天 晚上 七 点 去 跳舞 。"
+     ],
+     "q": "How did the couple meet?",
+     "o": [
+      "While dancing",
+      "While studying",
+      "Through a neighbour"
+     ],
+     "h": 1
+    },
+    {
+     "a": "都 十二点 了 ， 你 怎么 还 没 睡 ？",
+     "ae": "It's already twelve. Why aren't you asleep yet?",
+     "b": "楼上 吵 得 我 睡不着 。",
+     "be": "The noise upstairs is keeping me awake.",
+     "x": [
+      "我 昨天 十二点 以前 就 睡 了 。",
+      "楼上 的 人 早 就 睡 了 。"
+     ],
+     "q": "Why is the speaker still awake?",
+     "o": [
+      "Noise from upstairs",
+      "Noise from the street",
+      "A film on television"
+     ],
+     "h": 1
     }
    ],
    "says": [
@@ -625,17 +692,17 @@
      "a": false
     },
     {
-     "s": "老张 天天 抱怨 食堂 的 菜 不 好吃 ， 可是 每 次 吃饭 他 都 第一 个 到 ， 还 总是 吃 两 份 。",
-     "e": "Lao Zhang complains every day that the canteen food isn't nice, yet he's always the first one there at mealtimes, and he always has two portions.",
+     "s": "大家 都 称 他 “ 老张 ” 。 他 天天 抱怨 食堂 的 菜 不 好吃 ， 可是 每 次 吃饭 都 第一 个 到 ， 还 总是 吃 两 份 。",
+     "e": "Everyone calls him Lao Zhang. He complains every day that the canteen food isn't nice, yet he's always the first one there at mealtimes, and he always has two portions.",
      "q": "老张 从不 去 食堂 吃饭 。",
      "qe": "Lao Zhang never eats in the canteen.",
      "a": false
     },
     {
-     "s": "邻居 夫妻 昨天 吵 着 要 离婚 ， 今天 早上 两 个 人 又 手 拉 着 手 去 买 菜 ， 真 让 人 看 不 懂 。",
-     "e": "The couple next door were shouting about divorce yesterday, and this morning they went food shopping hand in hand. I can't make sense of it.",
-     "q": "邻居 夫妻 今天 一起 出门 了 。",
-     "qe": "The couple next door went out together today.",
+     "s": "大家 都 说 他们 是 最 幸福 的 夫妇 ， 可是 昨天 两 个 人 吵 着 要 离婚 。 今天 早上 ， 他们 又 手 拉 着 手 去 买 菜 了 ， 真 让 人 看 不 懂 。",
+     "e": "Everyone says they're the happiest couple around, yet yesterday the two of them were shouting about divorce. This morning they went food shopping hand in hand again. I can't make sense of it.",
+     "q": "这 对 夫妇 今天 一起 出门 了 。",
+     "qe": "The couple went out together today.",
      "a": true
     }
    ]
@@ -657,7 +724,25 @@
       "He split up with his girlfriend",
       "He had a row with his girlfriend",
       "His girlfriend has moved abroad"
-     ]
+     ],
+     "h": 0
+    },
+    {
+     "a": "小红 今天 怎么 不 说话 ？",
+     "ae": "Why isn't Xiao Hong talking today?",
+     "b": "她 考试 没 通过 ， 你 去 安慰 一下 她 吧 。",
+     "be": "She failed her exam. Go and comfort her a bit.",
+     "x": [
+      "她 考试 通过 了 ， 大家 都 恭喜 她 。",
+      "她 昨天 安慰 了 我 半天 。"
+     ],
+     "q": "What happened to Xiao Hong?",
+     "o": [
+      "She failed an exam",
+      "She lost her phone",
+      "She fell ill"
+     ],
+     "h": 0
     },
     {
      "a": "这 件 旧 大衣 你 怎么 还 不 扔 ？",
@@ -673,7 +758,8 @@
       "A present from Grandma",
       "A present from Mum",
       "Bought with Grandma"
-     ]
+     ],
+     "h": 0
     },
     {
      "a": "小王 失恋 了 ， 我们 打电话 劝劝 他 吧 ？",
@@ -689,7 +775,8 @@
       "Going to see him",
       "Ringing him tonight",
       "Leaving him alone"
-     ]
+     ],
+     "h": 0
     },
     {
      "a": "你 怎么 会 相信 那 种 广告 呢 ？",
@@ -705,7 +792,8 @@
       "They were cheated",
       "They cheated someone",
       "They made an advert"
-     ]
+     ],
+     "h": 0
     },
     {
      "a": "王 老师 不 在 ， 您 有 什么 事 吗 ？",
@@ -721,7 +809,8 @@
       "No class tomorrow",
       "Class starts early tomorrow",
       "No class today"
-     ]
+     ],
+     "h": 1
     },
     {
      "a": "你 为什么 不 告诉 我 他们 俩 的 事 ？",
@@ -737,7 +826,8 @@
       "It was their secret",
       "It was the speaker's own secret",
       "They had simply forgotten"
-     ]
+     ],
+     "h": 1
     },
     {
      "a": "桌子 上 这 台 电脑 能 碰 吗 ？",
@@ -753,7 +843,8 @@
       "It will switch off",
       "It will not switch off",
       "It will fall off the desk"
-     ]
+     ],
+     "h": 1
     },
     {
      "a": "经理 在 办公室 跟 谁 谈话 ？",
@@ -769,7 +860,8 @@
       "The new driver",
       "The old driver",
       "The new manager"
-     ]
+     ],
+     "h": 1
     }
    ],
    "says": [
@@ -857,8 +949,8 @@
    "id": "3a",
    "chats": [
     {
-     "a": "你 能 帮 我 看 一会儿 孩子 吗 ？",
-     "ae": "Could you keep an eye on my child for a bit?",
+     "a": "大妈 ， 您 能 帮 我 看 一会儿 孩子 吗 ？",
+     "ae": "Excuse me, auntie, could you keep an eye on my child for a bit?",
      "b": "行 ， 我 正好 没有 别的 事 。",
      "be": "Sure, I happen to have nothing else on.",
      "x": [
@@ -870,23 +962,25 @@
       "Yes, they're free now",
       "No, they're busy now",
       "Yes, after dinner"
-     ]
+     ],
+     "h": 0
     },
     {
-     "a": "两 张 成人 票 一共 多少 钱 ？",
-     "ae": "How much are two adult tickets altogether?",
-     "b": "一共 六十 ， 孩子 不用 买 票 。",
-     "be": "Sixty altogether, and children don't need a ticket.",
+     "a": "请问 ， 子女 能 帮 父母 取 护照 吗 ？",
+     "ae": "Excuse me, can people collect a passport for their parents?",
+     "b": "不行 ， 必须 本人 来 取 。",
+     "be": "No, the holder has to come in person.",
      "x": [
-      "一共 两 张 ， 都 是 成人 票 。",
-      "成人 票 得 去 那边 排队 买 。"
+      "子女 都 在 国外 工作 。",
+      "我 父母 的 护照 不 见 了 。"
      ],
-     "q": "Who gets in free?",
+     "q": "Who has to collect the passport?",
      "o": [
-      "Children",
-      "Adults",
-      "Students"
-     ]
+      "The person it belongs to",
+      "A son or daughter",
+      "Anyone in the family"
+     ],
+     "h": 0
     },
     {
      "a": "你 以前 不 善于 说话 ， 怎么 变 了 ？",
@@ -902,23 +996,25 @@
       "A teacher",
       "A classmate",
       "A parent"
-     ]
+     ],
+     "h": 0
     },
     {
-     "a": "你 在 国外 的 时候 ， 谁 照顾 你 ？",
-     "ae": "Who looked after you when you were abroad?",
-     "b": "同学 的 父母 把 我 当成 女儿 。",
-     "be": "A classmate's parents treated me like a daughter.",
+     "a": "你 在 国外 住 在 别人 家里 ， 习惯 吗 ？",
+     "ae": "You were living in someone's home abroad. Did you get used to it?",
+     "b": "很 习惯 ， 主人 把 我 当成 女儿 。",
+     "be": "Yes, very much. The hosts treated me like a daughter.",
      "x": [
-      "我 在 国外 照顾 同学 的 女儿 。",
-      "同学 的 父母 明年 要 去 国外 。"
+      "主人 的 女儿 明年 要 出国 。",
+      "我 下 个 月 才 搬 到 国外 。"
      ],
-     "q": "Who was kind to the speaker abroad?",
+     "q": "How did the hosts treat the speaker?",
      "o": [
-      "A classmate's parents",
-      "A classmate's daughter",
-      "Her own parents"
-     ]
+      "Like a daughter",
+      "Like a guest",
+      "Like a teacher"
+     ],
+     "h": 0
     },
     {
      "a": "你 爷爷 去世 以后 ， 奶奶 怎么样 ？",
@@ -934,7 +1030,8 @@
       "A dog's company",
       "A grandchild's company",
       "A long holiday"
-     ]
+     ],
+     "h": 1
     },
     {
      "a": "明天 有 大雪 ， 你 还 去 机场 送 她 吗 ？",
@@ -950,7 +1047,8 @@
       "Go and say goodbye",
       "Say goodbye by phone",
       "Wait for the snow to stop"
-     ]
+     ],
+     "h": 1
     },
     {
      "a": "你 刚 来 上海 的 时候 靠 什么 生活 ？",
@@ -966,23 +1064,42 @@
       "Teaching the piano",
       "Learning the piano",
       "Selling pianos"
-     ]
+     ],
+     "h": 1
     },
     {
-     "a": "你 为什么 这么 尊敬 张 老师 ？",
-     "ae": "Why do you respect Mr Zhang so much?",
-     "b": "他 对 每 个 学生 都 很 有 耐心 。",
-     "be": "He's very patient with every student.",
+     "a": "你们 为什么 都 尊敬 王 大爷 ？",
+     "ae": "Why do you all respect Uncle Wang?",
+     "b": "他 很 热心 ， 邻居 有 事 他 都 帮忙 。",
+     "be": "He's so warm-hearted. He helps whenever a neighbour needs something.",
      "x": [
-      "张 老师 对 我 一点儿 耐心 都 没有 。",
-      "我 对 每 个 学生 都 很 有 耐心 。"
+      "他 刚才 碰见 了 一 个 熟人 。",
+      "邻居 有 事 ， 他 从不 帮忙 。"
      ],
-     "q": "What is Mr Zhang like?",
+     "q": "Why do people respect Uncle Wang?",
      "o": [
-      "Patient with students",
-      "Strict with students",
-      "Popular with parents"
-     ]
+      "He helps everyone",
+      "He is the oldest",
+      "He is very rich"
+     ],
+     "h": 1
+    },
+    {
+     "a": "两 张 成人 票 一共 多少 钱 ？",
+     "ae": "How much are two adult tickets altogether?",
+     "b": "一共 六十 ， 孩子 不用 买 票 。",
+     "be": "Sixty altogether, and children don't need a ticket.",
+     "x": [
+      "一共 两 张 ， 都 是 成人 票 。",
+      "成人 票 得 去 那边 排队 买 。"
+     ],
+     "q": "Who gets in free?",
+     "o": [
+      "Children",
+      "Adults",
+      "Students"
+     ],
+     "h": 1
     }
    ],
    "says": [
@@ -1037,31 +1154,31 @@
    ],
    "notes": [
     {
-     "s": "老两口 的 儿女 早就 成年 了 ， 邻居 怕 他们 在 家 没意思 ， 其实 他们 天天 跳舞 、 旅行 ， 忙 得 很 。",
-     "e": "The old couple's children grew up long ago. The neighbours worry they're bored at home, but in fact they're out dancing and travelling every day, busy as anything.",
-     "q": "老两口 每天 在 家 觉得 很 无聊 。",
-     "qe": "The old couple are bored at home every day.",
+     "s": "楼上 的 大爷 和 他 太太 年纪 大 了 ， 儿女 早就 成年 ， 不 在 身边 。 邻居 怕 他们 在 家 没意思 ， 其实 他们 天天 跳舞 、 旅行 ， 忙 得 很 。",
+     "e": "The old man upstairs and his wife are getting on, and their children grew up and left home long ago. The neighbours worry they're bored at home, but in fact they're out dancing and travelling every day, busy as anything.",
+     "q": "大爷 和 他 太太 每天 在 家 觉得 很 无聊 。",
+     "qe": "The old man and his wife are bored at home every day.",
      "a": false
     },
     {
-     "s": "星期六 上午 学校 请 专家 来 谈 子女 的 成长 问题 ， 欢迎 家长 参加 ， 每 位 家长 还 能 免费 得到 一 本 书 。",
-     "e": "On Saturday morning the school has invited an expert to talk about how children grow and develop. Parents are welcome, and each will also get a free book.",
+     "s": "星期六 上午 学校 请 一 位 教授 来 谈 怎样 教育 子女 ， 欢迎 家长 参加 。 门口 有 一 位 小姐 接待 大家 ， 每 位 家长 还 能 免费 得到 一 本 书 。",
+     "e": "On Saturday morning the school has invited a professor to talk about bringing up children. Parents are welcome. A young lady at the door will receive everyone, and each parent will also get a free book.",
      "q": "去 听 的 家长 不用 花钱 买 书 。",
      "qe": "Parents who attend won't have to pay for the book.",
      "a": true
     },
     {
-     "s": "这 本 小说 写 的 是 兄弟 之间 的 亲情 ， 故事 很 简单 ， 情感 却 很 深 ， 我 读 到 最后 都 哭 了 。",
-     "e": "This novel is about the love between brothers. The story is simple but the feelings run deep, and by the end I was in tears.",
+     "s": "这 本 小说 写 的 是 兄弟 之间 的 亲情 ： 一 名 男子 到处 打听 弟弟 的 消息 ， 找 了 十 年 。 故事 很 简单 ， 情感 却 很 深 ， 我 读 到 最后 都 哭 了 。",
+     "e": "This novel is about the love between brothers: a man asks everywhere for news of his younger brother and searches for ten years. The story is simple but the feelings run deep, and by the end I was in tears.",
      "q": "写 日记 的 人 觉得 小说 没意思 。",
      "qe": "The diary writer found the novel boring.",
      "a": false
     },
     {
-     "s": "爷爷 留下 的 旧 手表 早就 不 走 了 ， 可是 爸爸 每天 都 戴 着 ， 他 说 这样 就 像 爷爷 还 陪伴 着 他 。",
-     "e": "The old watch Grandpa left stopped working ages ago, but Dad wears it every day. He says it feels as if Grandpa were still with him.",
-     "q": "爸爸 戴 这 块 手表 不 是 为了 看 时间 。",
-     "qe": "Dad doesn't wear this watch to tell the time.",
+     "s": "昨天 我 碰见 一 位 熟人 ， 他 还 戴 着 爷爷 留下 的 旧 手表 。 手表 早就 不 走 了 ， 可是 他 每天 都 戴 ， 他 说 这样 就 像 爷爷 还 陪伴 着 他 。",
+     "e": "Yesterday I ran into someone I know. He still wears the old watch his grandfather left him. It stopped working ages ago, but he wears it every day. He says it feels as if his grandfather were still with him.",
+     "q": "他 戴 这 块 手表 不 是 为了 看 时间 。",
+     "qe": "He doesn't wear this watch to tell the time.",
      "a": true
     }
    ]
@@ -1083,7 +1200,25 @@
       "He can be trusted",
       "He cannot be trusted",
       "He has plenty of money"
-     ]
+     ],
+     "h": 0
+    },
+    {
+     "a": "客人 们 喜欢 我 做 的 菜 吗 ？",
+     "ae": "Did the guests like the food I made?",
+     "b": "喜欢 ， 他们 一直 在 称赞 你 呢 。",
+     "be": "Yes, they keep praising you.",
+     "x": [
+      "不 喜欢 ， 他们 把 菜 都 吃 完 了 。",
+      "他们 是 坐 出租车 来 的 。"
+     ],
+     "q": "What are the guests doing?",
+     "o": [
+      "Praising the cook",
+      "Ordering more dishes",
+      "Paying for the meal"
+     ],
+     "h": 0
     },
     {
      "a": "今天 晚上 这 顿 饭 谁 付 钱 ？",
@@ -1099,7 +1234,8 @@
       "Everyone pays their own",
       "The speaker pays for all",
       "They take turns paying"
-     ]
+     ],
+     "h": 0
     },
     {
      "a": "你 教 了 三十 年 书 ， 不 觉得 累 吗 ？",
@@ -1115,7 +1251,8 @@
       "They love it",
       "They're tired of it",
       "They find it easy"
-     ]
+     ],
+     "h": 0
     },
     {
      "a": "你们 饭馆 怎么 有 这么 多 好评 ？",
@@ -1131,7 +1268,8 @@
       "Its customers",
       "Its prices",
       "Its cooks"
-     ]
+     ],
+     "h": 0
     },
     {
      "a": "小王 拿到 奖学金 了 ， 你 听说 了 吗 ？",
@@ -1147,7 +1285,25 @@
       "Happy for him",
       "Sorry for him",
       "Surprised at him"
-     ]
+     ],
+     "h": 1
+    },
+    {
+     "a": "新 来 的 同事 是 什么样 的 人 ？",
+     "ae": "What kind of person is the new colleague?",
+     "b": "她 很 善良 ， 常常 帮助 别人 。",
+     "be": "She's kind-hearted and often helps others.",
+     "x": [
+      "她 是 上 个 星期 来 的 。",
+      "她 跟 我们 不 在 一 个 办公室 。"
+     ],
+     "q": "What is the new colleague like?",
+     "o": [
+      "Kind-hearted",
+      "Hard to get on with",
+      "Very quiet"
+     ],
+     "h": 1
     },
     {
      "a": "这么 贵 的 相机 ， 你 怎么 舍得 借 给 他 ？",
@@ -1163,7 +1319,8 @@
       "He uses it better",
       "He paid to borrow it",
       "His own one is broken"
-     ]
+     ],
+     "h": 1
     },
     {
      "a": "这 个 蛋糕 是 在 哪儿 买 的 ？",
@@ -1179,7 +1336,8 @@
       "Mum made it",
       "Mum bought it",
       "Mum was given it"
-     ]
+     ],
+     "h": 1
     },
     {
      "a": "她 头发 上 别 着 的 是 什么 ？",
@@ -1195,7 +1353,8 @@
       "A flower her daughter made",
       "A flower her daughter picked",
       "A pin her daughter bought"
-     ]
+     ],
+     "h": 1
     }
    ],
    "says": [

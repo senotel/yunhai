@@ -10,7 +10,7 @@ A Mandarin course and flash cards for the 1,600 new words of **HSK 3.0 level 5**
 - **Flash cards** scheduled with FSRS-5: Forgot or Remember, with two sentences and character breakdowns on the back.
 - **Word search** by characters, pinyin or English.
 - **Display:** pinyin, characters, both, or characters with tone marks; voice speed; text size.
-- **Voice:** every Chinese line is spoken at normal speed and again spoken slowly (a separate slow reading, not a stretched one).
+- **Voice:** single words are a real person's recordings; sentences are spoken by four computer voices, at normal speed and again slowly.
 
 ## Run it
 
@@ -44,5 +44,5 @@ To correct a line, edit `content/themeN.json` and rebuild.
 - Photographs (`art/`): [Pexels](https://www.pexels.com), under the [Pexels licence](https://www.pexels.com/license/), cropped and recompressed. There is no emoji or drawn picture anywhere in the app.
 - Stroke data (`data/strokes*.json`): [Make Me a Hanzi](https://github.com/skishore/makemeahanzi) by way of hanzi-writer-data, [Arphic Public License](tools/ARPHICPL.TXT). Drawn with [Hanzi Writer](https://hanziwriter.org), MIT.
 - Character parts (in `data/theme*.json`): derived from Make Me a Hanzi's dictionary, LGPL 3 or later.
-- Voices (`voice/`): made with [Kokoro-82M v1.1-zh](https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh) (voices zf_002, zf_018, zm_012, zm_011), Apache 2.0; its Mandarin voices were trained on recordings donated by LongMaoData. Each clip was checked with the [Paraformer](https://github.com/k2-fsa/sherpa-onnx) speech recogniser. Sentences not yet re-recorded still use [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS), Apache 2.0.
+- Voices (`voice/`): about 3,170 single words are recordings by Yue Tan from [Audio-CMN](https://github.com/hugolpz/audio-cmn) (CC BY-SA 4.0, 2015: Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez). We trimmed and levelled them, re-encoded them as MP3, made a copy slowed to 0.85 for Slow, and cut 的, 着 and 得 from her words 有的, 接着 and 觉得. These clips as changed remain under CC BY-SA 4.0: reuse them with the same credit and licence. Everything else is made with [Kokoro-82M v1.1-zh](https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh), Apache 2.0, or, for sentences not yet recorded again, [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS), Apache 2.0. Every clip was checked by speech recognisers ([Paraformer](https://github.com/k2-fsa/sherpa-onnx), SenseVoice).
 - Icons: [Phosphor](https://phosphoricons.com), MIT. Typeface: Geist, [OFL](fonts/LICENSE.txt). Logo: the character 云 drawn as a cloud, made for Yunhai (`img/mark.svg`, `img/icon.svg`). Yunhai is by Senotel (`img/senotel.svg`).

@@ -5,6 +5,10 @@
    "id": "1a",
    "en": "Greet family at a wedding",
    "zh": "看望亲人，参加婚礼", "goal": "Name your mother's side of the family, welcome someone warmly and congratulate a couple at their wedding.",
+   "chars": {
+    "姥": { "split": { "a": "女", "ag": "woman", "b": "老", "bp": "lǎo" } },
+    "烈": { "kin": [{ "c": "例", "w": "例如", "p": "lì" }] }
+   },
    "icon": "💒",
    "lead": {
     "en": "Grandma has been waiting at the door since breakfast, and tomorrow the whole family is coming to a wedding. Forty relatives will want to shake your hand, and you can name three of them.",
@@ -234,8 +238,14 @@
    "id": "1b",
    "en": "Address strangers politely",
    "zh": "怎么称呼别人", "goal": "Address older people and strangers politely, ask someone's name and ask around for information.",
+   "chars": {
+    "称": { "split": { "a": "禾", "ag": "grain, which people weigh", "b": "尔", "bp": "ěr", "bg": "only a shape here" } },
+    "妇": { "split": { "a": "女", "ag": "woman", "b": "彐", "bp": "jì", "bg": "what is left of a broom" } },
+    "扶": { "kin": [{ "c": "肤", "w": "皮肤", "p": "fū" }] }
+   },
    "icon": "🪪",
    "lead": {
+    "last": "Last time: the voice at the door was Uncle Wang, the hutong's living map.",
     "en": "You're collecting a parcel for your neighbour, and the queue is full of people to be polite to. Is she a Miss, a Mrs or an aunty? Choose carefully: she's holding your parcel.",
     "b": "office",
     "o": "👩‍💼 32 86 42; 📦 62 84 30; ❓ 60 36 16 12; 😅 86 92 24"
@@ -466,12 +476,14 @@
   {
    "id": "2a",
    "en": "Talk about a relationship and a quarrel",
-   "zh": "谈恋爱，说吵架", "goal": "Describe how a couple gets along, say who complained or blamed whom, and say what you can no longer put up with.",
+   "zh": "谈恋爱，说吵架",
+   "goal": "Describe how a couple gets along, say who complained or blamed whom, and say what you can no longer put up with.",
    "icon": "🌹",
    "lead": {
     "en": "Your flatmate has a new boyfriend, and the couple next door have a new argument. The wall between you is very thin, so you're following both stories.",
     "b": "room",
-    "o": "👂 22 78 30; 💑 74 86 42; 💢 48 42 16; 🍿 46 95 20"
+    "o": "👂 22 78 30; 💑 74 86 42; 💢 48 42 16; 🍿 46 95 20",
+    "last": "Last time: Grandma went pale at the wedding. She has something to tell Xiaoyu tonight."
    },
    "pics": [
     [
@@ -543,6 +555,11 @@
        "s": "张 经理 ， 您 老婆 也 来 吗 ？",
        "e": "Too chummy for a manager: polite 您 clashes with casual 老婆. Say 您太太.",
        "ok": false
+      },
+      {
+       "s": "请问 ， 您 先生 贵姓 ？",
+       "e": "Excuse me, what is your husband's surname?",
+       "ok": true
       }
      ],
      "q": {
@@ -601,8 +618,8 @@
        "ok": true
       },
       {
-       "s": "都 是 我 不 好 ， 别 怪 他 。",
-       "e": "It's all my fault. Don't blame him.",
+       "s": "这 件 事 都 怪 我 ， 不 怪 他 。",
+       "e": "This is all my fault, not his.",
        "ok": true
       },
       {
@@ -629,31 +646,31 @@
     "o": "🏮 14 38 18; 👵 28 90 42; 👧 76 90 42; 🍵 52 94 20",
     "p": [
      {
-      "s": "婚礼 结束 了 ， 那 对 年轻 的 夫妇 高兴 地 跟 大家 说 再见 。 回家 的 路上 ， 姥姥 却 一 句 话 也 没 说 。",
-      "e": "The wedding was over, and the young couple said a happy goodbye to everyone. But on the way home, Grandma didn't say a single word."
+      "s": "婚礼 结束 了 ， 那 对 年轻 的 夫妇 高兴 地 跟 亲朋好友 说 再见 。 回家 的 路上 ， 姥姥 碰见 熟人 也 只是 点 了 点头 ， 一 句 话 也 没 说 。",
+      "e": "The wedding was over, and the young couple said a happy goodbye to their friends and relatives. On the way home, even when Grandma ran into people she knew, she only nodded and didn't say a word."
      },
      {
-      "s": "晓雨 讲 了 一 个 笑话 ， 姥姥 没 笑 。 以前 ， 再 冷 的 笑话 她 也 会 笑 的 。",
-      "e": "Xiaoyu told a joke. Grandma didn’t laugh. She used to laugh at even the worst jokes."
+      "s": "晓雨 讲 了 一 个 笑话 ， 姥姥 没 笑 。 以前 ， 再 老 的 笑话 她 也 会 笑 的 。",
+      "e": "Xiaoyu told a joke. Grandma didn't laugh. She used to laugh at even the oldest jokes."
      },
      {
-      "s": "胡同 里 闹 了 一 天 ， 现在 终于 安静 了 。 回到 茶馆 ， 姥姥 给 晓雨 倒 了 一 杯 茶 。",
-      "e": "After a whole day of commotion the hutong was finally quiet. Back at the teahouse, Grandma poured Xiaoyu a cup of tea."
+      "s": "胡同 里 闹 了 一 天 ， 现在 终于 安静 了 。 回到 茶馆 ， 晓雨 扶 姥姥 坐下 ， 姥姥 却 先 给 她 倒 了 一 杯 茶 。",
+      "e": "After a whole day of commotion the hutong was finally quiet. Back at the teahouse, Xiaoyu helped Grandma to a chair, but it was Grandma who poured her a cup of tea first."
      },
      {
-      "s": "“ 有 件 事 ， 我 谁 也 没 告诉 。 下 个 月 ， 我 不 打算 再 开 茶馆 了 。 ”",
-      "e": "“There's something I haven't told anyone. From next month, I don't plan to run the teahouse any more.”"
+      "s": "“ 宝贝 ， 有 件 事 ， 我 谁 也 没 告诉 。 下 个 月 ， 我 不 打算 再 开 茶馆 了 。 ”",
+      "e": "“Darling, there's something I haven't told anyone. From next month, I don't plan to run the teahouse any more.”"
      },
      {
       "s": "晓雨 吃 了 一 惊 ， 手 里 的 杯子 差点儿 掉 了 。 “ 为什么 ？ 您 从不 抱怨 累 啊 ！ ”",
       "e": "Xiaoyu was so startled that she nearly dropped her cup. “Why? You never complain about being tired!”"
      },
      {
-      "s": "“ 我 只是 忍 着 没 说 。 客人 越来越 少 ， 我 也 老 了 。 ” 姥姥 的 声音 很 轻 。",
-      "e": "“I just put up with it and kept quiet. There are fewer and fewer customers, and I'm old now.” Grandma's voice was very soft."
+      "s": "“ 我 只是 忍 着 没 说 。 客人 越来越 少 ， 我 年纪 也 大 了 。 ” 姥姥 的 声音 很 轻 。",
+      "e": "“I just put up with it and kept quiet. There are fewer and fewer customers, and I'm getting old.” Grandma's voice was very soft."
      },
      {
-      "s": "“ 您 怎么 不 早点儿 告诉 我 ？ 亲人 应该 彼此 沟通 啊 ！ ” 晓雨 的 声音 大 了 起来 。",
+      "s": "“ 您 怎么 不 早点儿 告诉 我 ？ 亲人 之间 应该 彼此 沟通 啊 ！ ” 晓雨 的 声音 大 了 起来 。",
       "e": "“Why didn't you tell me sooner? Families should talk to each other!” Xiaoyu's voice grew louder."
      },
      {
@@ -694,14 +711,52 @@
       "a": 0
      }
     ]
+   },
+   "chars": {
+    "沟": {
+     "kin": [
+      {
+       "c": "购",
+       "w": "购物",
+       "p": "gòu"
+      }
+     ]
+    },
+    "通": {
+     "kin": [
+      {
+       "c": "痛",
+       "w": "头痛",
+       "p": "tòng"
+      },
+      {
+       "c": "桶",
+       "w": "桶",
+       "p": "tǒng"
+      }
+     ]
+    },
+    "此": {
+     "split": {
+      "a": "止",
+      "ag": "foot, to stop",
+      "b": "匕",
+      "bp": "bǐ",
+      "bg": "bent person"
+     }
+    }
    }
   },
   {
    "id": "2b",
    "en": "Comfort a friend and keep a secret",
    "zh": "安慰朋友，保守秘密", "goal": "Comfort someone after a break-up, give gentle advice and say what must stay private.",
+   "chars": {
+    "情": { "kin": [{ "c": "请", "w": "请问", "p": "qǐng" }, { "c": "清", "w": "清楚", "p": "qīng" }] }
+   },
    "icon": "💔",
    "lead": {
+    "last": "Last time: the tea went cold. Grandma means to close the teahouse, and told no one.",
     "en": "Your best friend has been dumped and is crying into the hotpot. She has also just told you an enormous secret, and your phone won't stop buzzing.",
     "b": "teahouse",
     "o": "😭 34 86 42; 🍲 64 94 34; 🤐 88 86 24; 📱 90 50 14 12"
@@ -928,12 +983,14 @@
   {
    "id": "3a",
    "en": "Talk about growing up and saying goodbye",
-   "zh": "说成长，说告别", "goal": "Talk about growing up, what parents and children owe each other, and say goodbye to someone you respect.",
+   "zh": "说成长，说告别",
+   "goal": "Talk about growing up, what parents and children owe each other, and say goodbye to someone you respect.",
    "icon": "🧳",
    "lead": {
     "en": "Your son turned eighteen this morning and is leaving for university this afternoon. You are perfectly calm. You are also hiding thirty eggs in his suitcase.",
     "b": "station",
-    "o": "🚆 26 80 42; 🥹 44 92 36; 🧳 74 92 32; 🥚 68 62 13 -10; 🥚 82 62 13 12"
+    "o": "🚆 26 80 42; 🥹 44 92 36; 🧳 74 92 32; 🥚 68 62 13 -10; 🥚 82 62 13 12",
+    "last": "Last time: Grandma can't let go either, and Xiaoyu's train is the day after tomorrow."
    },
    "pics": [
     [
@@ -992,13 +1049,13 @@
      ],
      "ex": [
       {
-       "s": "你 有 几 个 孩子 ？",
-       "e": "How many children do you have?",
+       "s": "请问 ， 您 贵姓 ？ 有 几 个 子女 ？",
+       "e": "Your surname, please? And how many children do you have? (at an office desk)",
        "ok": true
       },
       {
-       "s": "父母 都 希望 儿女 过 得 幸福 。",
-       "e": "All parents hope their children will have happy lives.",
+       "s": "这 位 妇女 有 三 个 儿女 ， 都 在 国外 工作 。",
+       "e": "This woman has three grown-up children, all working abroad.",
        "ok": true
       },
       {
@@ -1025,8 +1082,8 @@
      ],
      "ex": [
       {
-       "s": "他 爷爷 去年 去世 了 。",
-       "e": "His grandfather passed away last year.",
+       "s": "报纸 上 说 ， 那 名 女子 上 个 月 去世 了 。",
+       "e": "The paper says the woman passed away last month.",
        "ok": true
       },
       {
@@ -1063,8 +1120,8 @@
        "ok": true
       },
       {
-       "s": "尊敬 的 王 经理 ， 您 好 ！",
-       "e": "Dear Mr Wang, (formal letter)",
+       "s": "给 经理 写 信 ， 要 称 他 “ 尊敬 的 王 经理 ” 。",
+       "e": "When you write to your manager, address him as “尊敬的王经理”.",
        "ok": true
       },
       {
@@ -1091,36 +1148,36 @@
     "o": "🏠 80 72 42; 👵 74 88 28; 👧 32 92 44; 🧳 56 94 22",
     "p": [
      {
-      "s": "离开 那天 早上 ， 天 还 没 亮 ， 厨房 里 就 有 了 声音 。 姥姥 给 晓雨 做 了 早饭 ： 牛奶 、 鸡蛋 ， 还有 一 大 盘 饺子 。",
-      "e": "On the morning of her departure, there were noises in the kitchen before it was even light. Grandma had made Xiaoyu breakfast: milk, eggs and a huge plate of dumplings."
+      "s": "离开 那天 早上 ， 天 还 没 亮 ， 姥姥 就 悄悄 起床 了 。 她 给 晓雨 做 了 早饭 ： 牛奶 、 鸡蛋 ， 还有 一 大 盘 饺子 。",
+      "e": "On the morning of her departure, Grandma got up quietly before it was even light. She made Xiaoyu breakfast: milk, eggs and a huge plate of dumplings."
      },
      {
-      "s": "“ 姥姥 ， 这些 够 五 个 人 吃 了 ！ ” 姥姥 总是 把 她 当成 小孩子 。",
-      "e": "“Grandma, this is enough for five people!” Grandma always treated her like a little girl."
+      "s": "“ 姥姥 ， 这些 够 五 个 人 吃 了 ！ ” “ 傻 孩子 ， 路上 会 饿 的 。 ” 姥姥 总是 把 她 当成 小孩子 。",
+      "e": "“Grandma, this is enough for five people!” “Silly child, you'll get hungry on the way.” Grandma always treated her like a little girl."
      },
      {
-      "s": "可是 这 一 次 ， 姥姥 把 一 包 茶叶 放进 她 的 包 里 ， 说 ： “ 你 已经 成年 了 ， 应该 有 你 个人 的 生活 ， 不用 为 我 担心 。 ”",
-      "e": "But this time, Grandma put a packet of tea in her bag and said, “You're grown up now. You should have your own life. There's no need to worry about me.”"
+      "s": "可是 这 一 次 ， 姥姥 把 一 包 茶叶 放进 她 的 包 里 ， 说 ： “ 你 已经 成年 了 ， 应该 有 你 个人 的 生活 ， 别 为 我 担心 。 ”",
+      "e": "But this time, Grandma put a packet of tea in her bag and said, “You're an adult now. You should have a life of your own. Don't worry about me.”"
      },
      {
-      "s": "“ 那 谁 陪 您 呢 ？ ” “ 我 拥有 这么 多 茶杯 ， 还 怕 没有 伴儿 ？ ” 姥姥 笑 着 说 。",
-      "e": "“Then who will keep you company?” “I own all these teacups. How could I be short of company?” said Grandma with a smile."
+      "s": "“ 那 谁 陪 您 呢 ？ ” “ 我 拥有 这么 多 茶杯 ， 还 怕 没有 伴儿 ？ ” 姥姥 笑 着 说 。 晓雨 知道 ， 姥姥 是 在 安慰 她 。",
+      "e": "“Then who will keep you company?” “I own all these teacups. How could I be short of company?” said Grandma with a smile. Xiaoyu knew that Grandma was comforting her."
      },
      {
-      "s": "晓雨 告别 了 姥姥 ， 拉 着 箱子 往 外 走 ， 却 越 走 越 慢 。 箱子 不 重 ， 重 的 是 那 包 茶叶 。",
-      "e": "Xiaoyu said goodbye to Grandma and walked off, pulling her suitcase, but she went slower and slower. The suitcase wasn't heavy. It was the packet of tea that was heavy."
+      "s": "晓雨 拥抱 了 姥姥 ， 跟 她 告别 ， 然后 拉 着 箱子 往 外 走 ， 却 越 走 越 慢 。 箱子 不 重 ， 重 的 是 那 包 茶叶 。",
+      "e": "Xiaoyu hugged Grandma and said goodbye, then walked off pulling her suitcase, but she went slower and slower. The suitcase wasn't heavy. It was the packet of tea that was heavy."
      },
      {
       "s": "小时候 ， 是 姥姥 陪伴 她 在 茶馆 里 写 作业 的 。 她 靠 在 姥姥 身边 ， 写 着 写 着 就 睡着 了 。",
       "e": "When she was little, it was Grandma who had kept her company in the teahouse as she did her homework. She would lean against Grandma, writing and writing until she fell asleep."
      },
      {
-      "s": "姥姥 又 要 看 店 ， 又 要 看 孩子 ， 却 从来 没 说 过 累 。",
-      "e": "Grandma had had the shop to mind and a child to mind, yet she had never said she was tired."
+      "s": "姥姥 又 要 接待 客人 ， 又 要 看 孩子 ， 却 从不 抱怨 。",
+      "e": "Grandma had customers to look after and a child to mind, yet she never complained."
      },
      {
-      "s": "晓雨 就 是 在 这 条 胡同 里 长大 成人 的 。 她 正 想 着 ， 前面 忽然 有人 叫 她 的 名字 。",
-      "e": "This was the hutong where Xiaoyu had grown up. She was still lost in thought when someone ahead suddenly called her name."
+      "s": "晓雨 就 是 在 这 条 胡同 里 长大 成人 的 。 她 越 想 越 舍不得 。 忽然 ， 前面 有人 叫 她 的 名字 。",
+      "e": "This was the hutong where Xiaoyu had grown up. The more she thought about it, the harder it was to leave. Suddenly, someone ahead called her name."
      }
     ],
     "qs": [
@@ -1152,14 +1209,45 @@
       "a": 0
      }
     ]
+   },
+   "chars": {
+    "伴": {
+     "kin": [
+      {
+       "c": "胖",
+       "w": "胖",
+       "p": "pàng"
+      },
+      {
+       "c": "判",
+       "w": "判断",
+       "p": "pàn"
+      }
+     ]
+    },
+    "陪": {
+     "kin": [
+      {
+       "c": "倍",
+       "w": "两倍",
+       "p": "bèi"
+      }
+     ]
+    }
    }
   },
   {
    "id": "3b",
    "en": "Praise, trust and ask a favour",
    "zh": "称赞别人，请人帮忙", "goal": "Praise someone sincerely, say you trust them, ask a favour and say you did something in person.",
+   "chars": {
+    "诚": { "kin": [{ "c": "城", "w": "城市", "p": "chéng" }] },
+    "请": { "kin": [{ "c": "情", "w": "同情", "p": "qíng" }, { "c": "精", "w": "精彩", "p": "jīng" }] },
+    "惊": { "kin": [{ "c": "景", "w": "风景", "p": "jǐng" }] }
+   },
    "icon": "🎁",
    "lead": {
+    "last": "Last time: Xiaoyu was leaving, slower and slower. Then someone called her name.",
     "en": "You and your best friend have opened a bakery. Today's order is a surprise birthday cake, and it has only now come up that neither of you can bake.",
     "b": "kitchen",
     "o": "👩‍🍳 28 88 42; 🎂 58 92 32; 👨‍🍳 84 88 38; 🔥 58 58 18"

@@ -1,9 +1,12 @@
-"""Give every Chinese line in the course a recorded voice (Kokoro-82M v1.1-zh, Apache 2.0, runs on an ordinary computer).
+"""Give every Chinese line in the course a recorded voice: single words from a person's recordings where they exist, the rest from
+Kokoro-82M v1.1-zh (Apache 2.0, runs on an ordinary computer).
 
   python3 tools/voice.py make  CLIPS [K/N]   record what's missing, at normal speed and spoken slowly. Safe to stop and restart;
                                              run N of them side by side as 0/N, 1/N, ... (one processor core each)
   python3 tools/voice.py check CLIPS         what the listener did not hear word for word, and short words with an unsteady pitch
-  python3 tools/voice.py pack  CLIPS [OLD]   join the clips into voice/*.mp3 and write data/voice*.json
+  python3 tools/voice.py human SRC CLIPS     take single words from real recordings (a checkout of github.com/hugolpz/audio-cmn, CC BY-SA 4.0):
+                                             each is checked by two recognisers and its pitch, trimmed and set to the common loudness
+  python3 tools/voice.py pack  CLIPS [OLD]   join the clips into voice/*.mp3 and write data/voice*.json; a person's word comes before a computer's
 
 Needs ffmpeg and: pip install kokoro "misaki[zh]" onnx onnxruntime sherpa-onnx soundfile   (check also uses praat-parselmouth).
 The first run of make writes the engine to CLIPS/kokoro.onnx (a few minutes, 330 MB).
@@ -25,20 +28,27 @@ def lines():
     yield 0, 'common', 0, SAMPLE, 'zf_002'
     for w in ws: yield w['th'], f'w{w["th"]}', 0, clean(w['w']), word(clean(w['w']))
     for n in range(1, 17):
+        more = json.load(open(f)).get('s', {}) if os.path.exists(f := f'{R}data/more{n}.json') else {}
         for u in json.load(open(f'{R}data/theme{n}.json'))['units']:
             tiles = []
             def one(k, s, v=None):
                 tiles.extend(s['t']); return n, u['id'], k, text(s), v or cast.voice(text(s))
             for w in ws:
-                if w['u'] == u['id']: yield one(1, w['s']); tiles += w['x']
+                if w['u'] == u['id']:
+                    yield one(1, w['s']); tiles += w['x']
+                    if (k := w.get('k', w['w'])) in more: yield one(1, more[k])                      # the word's second sentence
             for c in u['chats']:
                 va, vb = cast.pair(text(c['a']), text(c['b'])); yield one(1, c['a'], va); yield one(1, c['b'], vb)
+                for x in c.get('x', []): tiles.extend(x['t'])                         # a wrong reply is never read out, but its words can be tapped
+            for c in u.get('chars', []): tiles += [c['c']] + [k['c'] for k in c.get('kin', []) if isinstance(k, dict) and k.get('c')]
             for c in u['notes']: yield one(1, c['s'])
             for c in u['says']: yield one(1, c['o'][0])
             for l in u['lessons']:
                 for x in (l['grammar'] or {}).get('ex', []): yield one(1, x)
             for g in u['dialogues']:
-                for x in g['l']: yield one(3, x['s'], cast.who(x['w']))
+                for x in g['l']:
+                    yield one(3, x['s'], cast.who(x['w']))
+                    for y in x.get('x', []): yield one(3, y, cast.who(x['w']))        # the replies a learner can choose wrongly
             for r in u['pics']:
                 for x in r: yield one(4, x['s'])
             for t in u['talks']:
@@ -82,8 +92,8 @@ def syllables(w, py):
             if rest.startswith(c) and (r := go(i + 1, rest[len(c):])) is not None: return [c] + r
     return go(0, py)
 
-def readings():
-    """Chinese text (characters only) -> its syllables, from every line and word in data/."""
+def readings(count=None):
+    """Chinese text (characters only) -> its syllables, from every line and word in data/. `count` (text -> Counter) is told every reading met."""
     out = {}
     def learn(node):
         if isinstance(node, dict):
@@ -91,7 +101,9 @@ def readings():
                 whole = []
                 for t, p in zip(node['t'], node['p']):
                     n, r = len(HAN.findall(t)), syllables(t, p) if p else None; whole += r or [None] * n
-                    if r and n == len(t): out.setdefault(t, r)
+                    if r and n == len(t):
+                        out.setdefault(t, r)
+                        if count is not None: count[t][tuple(r)] += 1
                 out[''.join(HAN.findall(''.join(node['t'])))] = whole
             for v in node.values(): learn(v)
         elif isinstance(node, list):
@@ -99,7 +111,9 @@ def readings():
     for n in range(1, 17): learn(json.load(open(f'{R}data/theme{n}.json')))
     for w in json.load(open(R + 'data/words.json')):
         learn(w)
-        if r := syllables(clean(w['w']), w['p']): out[clean(w['w'])] = r
+        if r := syllables(clean(w['w']), w['p']):
+            out[clean(w['w'])] = r
+            if count is not None: count[clean(w['w'])][tuple(r)] += 1
     return out
 
 DIGIT = dict(zip('0123456789', '零一二三四五六七八九'))
@@ -181,9 +195,9 @@ class Studio:
         x, d = self.model.run(None, {'input_ids': np.array([ids]), 'style': self.voices[v][len(ids) - 3], 'speed': np.array([speed], np.float32)})
         return x.astype(np.float32), np.cumsum(d) * 600
 
-    def level(self, x):
-        """trim the silence, set the loudness, soften both ends"""
-        np = self.np; e = np.convolve(np.abs(x), np.ones(240) / 240, 'same'); on = np.where(e > .015 * max(e.max(), 1e-6))[0]
+    def level(self, x, quiet=.015):
+        """trim the silence (what is below `quiet` times the loudest), set the loudness, soften both ends"""
+        np = self.np; e = np.convolve(np.abs(x), np.ones(240) / 240, 'same'); on = np.where(e > quiet * max(e.max(), 1e-6))[0]
         if len(on): x = x[max(0, on[0] - 1000):on[-1] + 2000].copy()
         if not len(x): return x
         loud = np.sqrt(np.mean(x[np.abs(x) > .02 * np.abs(x).max()] ** 2))
@@ -228,6 +242,142 @@ class Studio:
             for z in e[1200:-2400]: run = run + 1 if z else 0; gap = max(gap, run)
             if gap / HZ > (.36 if slow else .28) + .25 * len(re.findall('[，、；：]', t)): q -= .2; wrong.append('gap')   # a silence inside one word: something extra got in
         return q, heard, wrong
+
+# ---------------------------------------------------------------- real recordings: single words read by a person
+# audio-cmn (github.com/hugolpz/audio-cmn, CC BY-SA 4.0): words read by Yue Tan, syllables by Chen Wang. A clip is used when two recognisers
+# and the pitch track agree it is the course's reading of the word; it is trimmed and set to the same loudness as the other clips, nothing else.
+EAR2 = 'csukuangfj/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17'
+LETTER = {'b': 'bi', 'p': 'pi', 't': 'ti', 'd': 'di', 'i': 'ai', 'e': 'yi', 'tea': 'ti', 'go': 'gou', 'why': 'wai', 'hi': 'hai'}   # a lone syllable heard as an English letter
+PARTS = {'的': ('有的', '别的', '是的'), '着': ('接着', '随着'), '得': ('觉得', '记得', '认得')}      # a particle the speaker read with a full tone: taken from the end of a word instead
+hfile = lambda t, slow=False: 'h_' + master(t, slow)
+GENTLE = .85   # Slow for a person's word: stretched this much by overlap-add (ffmpeg atempo). Measured on 40 words: no loss in predicted quality or in
+               # harmonics-to-noise at .8 or .85, where the phase-vocoder kind (rubberband) lost a third of its score
+
+def contour(x, hz=HZ):
+    """Pitch of the voiced part, in semitones above 200 Hz, every 10 ms; frames tracked an octave low (creak) are dropped -> (pitch, creak met)."""
+    import numpy as np, parselmouth
+    f = parselmouth.Sound(x.astype(float), hz).to_pitch_ac(time_step=.01, pitch_floor=90, pitch_ceiling=500).selected_array['frequency']
+    st = 12 * np.log2(f[f > 0] / 200); return st[st > -7], bool((st <= -7).sum() > 2)
+
+def apart(x):
+    """Without a breath, click or lip sound that stands apart from the word: from the first to the last stretch of sound within 22 dB of the loudest."""
+    import numpy as np
+    e = np.convolve(np.abs(x), np.ones(240) / 240, 'same'); on = e > e.max() * .01
+    idx = np.flatnonzero(np.diff(np.r_[0, on.astype(int), 0])); parts = []
+    for a, b in zip(idx[::2], idx[1::2]):
+        if parts and a - parts[-1][1] < .05 * HZ: parts[-1][1] = b        # a gap under 50 ms is inside the word (a stop's closure)
+        else: parts.append([a, b])
+    strong = [p for p in parts if e[p[0]:p[1]].max() >= e.max() * .08]
+    return x[max(0, strong[0][0] - 1000):strong[-1][1] + 2000]
+
+def tone(c, creak):
+    """1 to 4 from the shape of a lone syllable's pitch (this speaker: high is about 8, low about -1); 0 for short and level in the middle."""
+    import numpy as np
+    if len(c) < 8: return None
+    k = max(2, len(c) // 4); s, e, lo, hi = c[:k].mean(), c[-k:].mean(), np.percentile(c, 5), np.percentile(c, 95)
+    if hi >= 8 and hi - e >= 5 and np.argmax(c) < .6 * len(c): return 4
+    if lo >= 5.5 and hi - lo <= 4.5: return 1
+    if creak or lo <= -.5: return 3
+    if e - s >= 1.5 or e - lo >= 3: return 2
+    return 0
+
+def human(src, out, *_):
+    """SRC: a checkout of audio-cmn. Writes OUT/h_*.flac for every headword and tile it has that passes, and OUT/human.jsonl saying why each passed or not."""
+    import numpy as np, sherpa_onnx, soundfile, librosa
+    from huggingface_hub import hf_hub_download as get
+    from pypinyin import pinyin, Style
+    from pypinyin.contrib.tone_convert import to_tone3, to_normal
+    st, count = Studio(out), collections.defaultdict(collections.Counter); readings(count)
+    e2 = [f'{out}/ear2/{x}' if os.path.exists(f'{out}/ear2/{x}') else get(EAR2, x) for x in ('model.int8.onnx', 'tokens.txt')]
+    ear2 = sherpa_onnx.OfflineRecognizer.from_sense_voice(model=e2[0], tokens=e2[1], num_threads=1, language='zh', use_itn=False)
+    def dec(f): return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-ac', '1', '-ar', str(HZ), '-af', 'highpass=f=90', '-f', 'f32le', '-'], capture_output=True).stdout, np.float32)   # her voice never goes below 170 Hz; the room's rumble does
+    def hear2(x):
+        s = ear2.create_stream(); s.accept_waveform(HZ, np.concatenate([np.zeros(7200, np.float32), x, np.zeros(7200, np.float32)])); ear2.decode_stream(s)
+        return re.sub('[^\u3400-\u9fffa-z]', '', s.result.text.lower())
+    num = lambda r: [to_tone3(x, neutral_tone_with_five=True).replace('ü', 'v') for x in r]
+    def same(t, heard):
+        """the recogniser wrote characters that can be read the way the course reads this word"""
+        want = st.target(t) or st.plain(''.join(HAN.findall(t))); got = [c for c in HAN.findall(heard) if c != '儿']
+        return (len(got) == len(want) and all(w in st.any(c) for w, c in zip(want, got))) or (len(want) == 1 and LETTER.get(heard) == want[0])
+    def feats(x): return librosa.feature.mfcc(y=x, sr=HZ, n_mfcc=13, hop_length=240)[1:]
+    def far(a, b):
+        d, _ = librosa.sequence.dtw(feats(a), feats(b), metric='euclidean'); return d[-1, -1] / (d.shape[0] + d.shape[1])
+    def other(t, y, want, heard):
+        """a lone character with a second reading made of other sounds (还 hái or huán): is the clip nearer to the other syllable, as Chen Wang reads it?"""
+        base = {to_normal(r[0]) for r in count[t]}
+        if len(base) < 2: return None
+        ref = lambda s: st.level(dec(f)) if os.path.exists(f := f'{src}/64k/syllabs/cmn-{s}.mp3') else None
+        mine = ref(want[0].replace('5', '1'))
+        if mine is None: return None
+        d0 = far(y, mine)
+        for r in {num(r)[0] for r in count[t]}:                                        # only readings the course itself uses
+            if to_normal(r) != to_normal(want[0]) and any(to_normal(r) in st.any(c) for c in HAN.findall(heard)) and (o := ref(r.replace('5', '1'))) is not None and far(y, o) < .9 * d0: return r
+    def measure(x):
+        fr = x[:len(x) // 480 * 480].reshape(-1, 480); db = 20 * np.log10(np.sqrt((fr ** 2).mean(1)) + 1e-9); on = np.where(db > db.max() - 35)[0]
+        quiet = np.r_[db[:on[0]], db[on[-1] + 1:]]
+        return {'peak': round(float(np.abs(x).max()), 3), 'clipped': int((np.abs(x) > .985).sum()), 'snr': round(float(np.percentile(db[on[0]:on[-1] + 1], 90) - (np.median(quiet) if len(quiet) > 2 else -60)), 1)}
+    def tail(t):
+        """the last syllable of a word the speaker read, cut where the sound stops before it -> clip or None"""
+        for w in PARTS.get(t, ()):
+            if not os.path.exists(f := f'{src}/96k/hsk/cmn-{w}.mp3'): continue
+            x = dec(f); e = np.convolve(np.abs(x), np.ones(240) / 240, 'same'); on = np.where(e > .03 * e.max())[0]; a, b = on[0], on[-1]
+            lo = a + int(.35 * (b - a)); cut = lo + int(np.argmin(e[lo:a + int(.85 * (b - a))]))
+            if e[cut] > .12 * min(e[a:cut].max(), e[cut:b].max()): continue            # no real stop between the syllables
+            y = st.level(x[cut:]); c, creak = contour(y)
+            if .12 < len(y) / HZ < .6 and tone(c, creak) in (0, 3, None) and same('这个词是' + t, st.hear(np.concatenate([st.sentence(LEAD, 'zf_002', False)[0], np.zeros(2900, np.float32), y]))): return y, w
+        return None, None
+    need = {t for t, (o, _) in plan().items() if o[1] in (0, 2) and len(HAN.findall(t)) == len(t)}
+    old = {r['t']: r for r in map(json.loads, open(f'{out}/human.jsonl'))} if os.path.exists(f'{out}/human.jsonl') and 'again' not in sys.argv else {}
+    log, kept, why = open(f'{out}/human.jsonl.new', 'w'), 0, collections.Counter()
+    for t in sorted(need):
+        f, r, y = f'{src}/96k/hsk/cmn-{t}.mp3', {'t': t}, None
+        if t in old and ('no' in old[t]) != os.path.exists(f'{out}/{hfile(t)}'):       # decided on an earlier run (add `again` to decide afresh)
+            r = old[t]; kept += 'no' not in r; why[r.get('no', '').split(',')[0][:30]] += 'no' in r; log.write(json.dumps(r, ensure_ascii=False) + '\n'); continue
+        if os.path.exists(f) and len(x := dec(f)) > 2400:
+            e = np.convolve(np.abs(x), np.ones(240) / 240, 'same'); bed = max(np.median(e[:2400]), np.median(e[-2400:])) / e.max()   # the room before and after the word
+            r.update(measure(x)); y = st.level(x - x.mean(), min(.1, max(.015, 2.5 * bed))); z = st.level(apart(y))
+            if len(z) < len(y) - 240 and st.hear(z) == st.hear(y): y, r['cut'] = z, round((len(y) - len(z)) / HZ, 2)     # nothing of the word went with it
+            r['secs'] = round(len(y) / HZ, 2)
+            q, r['heard'], wrong = st.judge(t, y, 0, False, 'zf_002'); r['heard2'] = hear2(y)
+            usual = num(count[t].most_common(1)[0][0]) if count[t] else None
+            fine = {int(num(a)[0][-1]) for a, n in count[t].items() if n == count[t].most_common(1)[0][1]} if len(t) == 1 else set()   # the tone of its usual reading
+            if r['clipped'] > 3 or r['snr'] < 25: r['no'] = 'signal'
+            elif 'heard' in wrong and not same(t, r['heard2']): r['no'] = 'not heard'
+            elif len(t) == 1 and usual:
+                c, creak = contour(y); k = r['tone'] = tone(c, creak); w = int(usual[0][-1]); r['voiced'] = round(len(c) / 100, 2)
+                alt = {int(a[-1]): to_normal(a) for a in pinyin(t, heteronym=True, style=Style.TONE3, neutral_tone_with_five=True)[0]}
+                alt.update({int(num(a)[0][-1]): to_normal(a[0]) for a in count[t]})
+                if w == 5 and not (k == 0 and len(c) <= 36 and np.percentile(c, 95) <= 6.5) and alt.get(k) != to_normal(usual[0]): r['no'] = 'particle read with a full tone'
+                elif w != 5 and k and k not in fine and k in alt and {k, w} != {2, 3}: r['no'] = f'read in tone {k}, the course mostly has {usual[0]}'   # 2 and 3: a rise that dips first and a low tone that rises last look alike here
+                elif (o := [a for a in {to_normal(a[0]) for a in count[t]} - {to_normal(usual[0])} for c in HAN.findall(r['heard'].split(' (')[0] + r['heard2']) if a in st.any(c) and to_normal(usual[0]) not in st.any(c)]):
+                    r['no'] = f'heard as {o[0]}, the course mostly has {usual[0]}'
+                elif (o := other(t, y, usual, r['heard'].split(' (')[0] + r['heard2'])): r['no'] = f'nearer to {o} than to {usual[0]}'
+        else: r['no'] = 'no recording'
+        if r.get('no') and r['no'] != 'signal' and t in PARTS:
+            y2, w = tail(t)
+            if y2 is not None: y, r['from'], r['secs'] = y2, w, round(len(y2) / HZ, 2); del r['no']
+        if 'no' in r:
+            why[r['no'].split(',')[0][:30]] += 1
+            if os.path.exists(f'{out}/{hfile(t)}'): os.remove(f'{out}/{hfile(t)}')
+        else: soundfile.write(f'{out}/{hfile(t)}', y, HZ, format='FLAC', subtype='PCM_16'); kept += 1
+        log.write(json.dumps(r, ensure_ascii=False) + '\n')
+    log.close(); os.replace(f'{out}/human.jsonl.new', f'{out}/human.jsonl')
+    print(kept, 'of', len(need), 'words and tiles have a real recording;', dict(why))
+    slower(out, st)
+
+def slower(out, st=None):
+    """A gently slowed copy of each person-read headword (tiles are never played slowly), kept only if it is heard the same and stays as clean."""
+    import numpy as np, parselmouth, soundfile
+    st = st or Studio(out); made = 0
+    hnr = lambda x: (lambda h: float(h[h > -100].mean()) if (h > -100).any() else 0)(parselmouth.Sound(x.astype(float), HZ).to_harmonicity().values)
+    for t, (o, _) in plan().items():
+        f, g = f'{out}/{hfile(t)}', f'{out}/{hfile(t, True)}'
+        if o[1] or not os.path.exists(f): os.path.exists(g) and os.remove(g); continue
+        x = soundfile.read(f, dtype='float32')[0]
+        y = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-af', f'atempo={GENTLE}', '-f', 'f32le', '-'], capture_output=True).stdout, np.float32)
+        if abs(len(y) / len(x) * GENTLE - 1) < .05 and st.hear(y) == st.hear(x) and hnr(y) > hnr(x) - 1.5: soundfile.write(g, y, HZ, format='FLAC', subtype='PCM_16'); made += 1
+        elif os.path.exists(g): os.remove(g)
+    print(made, 'of them also have a gently slowed copy')
 
 def todo(out, k=0, of=1):
     """What still has to be recorded, in order: (order, slow, speaker, text)."""
@@ -338,6 +488,7 @@ def pack(out, old=''):
     def write(f, b):
         if not os.path.exists(f) or open(f, 'rb').read() != b: open(f, 'wb').write(b)                                  # an unchanged file is not touched
     def clip(t, slow=False):
+        if hfile(t) in have: return mp3(out, hfile(t, slow)) if hfile(t, slow) in have else None   # read by a person; with no slowed copy the player repeats it as it is
         if master(t, slow) in have: return mp3(out, master(t, slow), slow and not short(t))
         if not slow and old and kind[t] and os.path.exists(f'{old}/{name(t)}'): borrowed.add(t); return open(f'{old}/{name(t)}', 'rb').read()   # never for a headword
     index, size, borrowed, slow = collections.defaultdict(dict), 0, set(), 0
@@ -346,10 +497,11 @@ def pack(out, old=''):
             a = [(t, b) for t, b in zip(ts, pool.map(clip, ts)) if b or lacking.add(t)]
             b = [('~' + t, b) for t, b in zip(ts, pool.map(lambda t: clip(t, True), ts)) if b]
             write(f'{R}voice/{p}.mp3', b''.join(x[1] for x in a + b))
-            index[n][p] = [[t, len(x)] for t, x in a + b]; size += sum(len(x) for _, x in a + b); slow += len(b)
+            index[n][p] = [[t, len(x)] + [1] * (hfile(t) in have) for t, x in a + b]; size += sum(len(x) for _, x in a + b); slow += len(b)
     for n in range(17): write(f'{R}data/voice{n}.json', json.dumps(index[n], ensure_ascii=False, separators=(',', ':')).encode())
     big = max(os.path.getsize(f'{R}voice/{p}.mp3') for _, p in rows)
-    print(f'{sum(len(r) for x in index.values() for r in x.values())} clips ({slow} of them slow) in {len(rows)} files, {size / 1e6:.0f} MB, largest {big / 1e6:.1f} MB; '
+    people = len({r[0] for x in index.values() for rs in x.values() for r in rs if len(r) > 2})
+    print(f'{sum(len(r) for x in index.values() for r in x.values())} clips ({slow} of them slow, {people} words read by a person) in {len(rows)} files, {size / 1e6:.0f} MB, largest {big / 1e6:.1f} MB; '
           f'{len(borrowed)} sentences and tiles still in the old voice; {len(lacking)} lines have no clip yet')
 
-if __name__ == '__main__': {'make': make, 'check': check, 'pack': pack}[sys.argv[1]](*sys.argv[2:])
+if __name__ == '__main__': {'make': make, 'check': check, 'pack': pack, 'human': human, 'slower': slower}[sys.argv[1]](*sys.argv[2:])
