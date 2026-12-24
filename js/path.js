@@ -4,7 +4,7 @@ import { NODES } from './exercises.js';
 import { icon } from './icons.js';
 import { hasPlace } from './player.js';
 import { stashed } from './learn-memory.js';
-import { chime } from './audio.js';
+import { sfx } from './sfx.js';
 import { planCard } from './calendar.js';
 import { $, $$, D, main, esc, photo, thumb, medal, loadTheme, nodeOf, nodeIds, nodeTitle, done, nextId, xp, streak } from './core.js';
 
@@ -106,7 +106,7 @@ export function learn() {
     fl.animate({ strokeDashoffset: [1 - fx.p0, 0] }, { duration: T, delay: D0, easing: ease, fill: 'both' });
     tp.animate({ strokeDashoffset: [-fx.p0, -1] }, { duration: T, delay: D0, easing: ease, fill: 'both' }); // a dot riding the leading end
     tp.animate({ opacity: [0, 1, 1, 0], offset: [0, .08, .8, 1] }, { duration: T, delay: D0, fill: 'both' });
-    setTimeout(() => { if (fel.isConnected) chime('yes'); }, D0);
+    setTimeout(() => { if (fel.isConnected) sfx('ring'); }, D0);
     setTimeout(() => { if (!fel.isConnected) return; fel.classList.remove('fresh'); fel.classList.add('done', 'pop'); }, D0 + T - 120);
     if (here && here !== fel) setTimeout(() => { if (here.isConnected) scrollTo({ top: Math.max(0, mid()), behavior: 'smooth' }); }, wait - 150);
   }

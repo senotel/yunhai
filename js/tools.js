@@ -5,7 +5,8 @@
 //   Going to China   a practical guide (content/guide.json, sources in docs/guide-sources.md)
 // Nothing is listed here before it works. Routes: #tools, #tools.speak, #tools.listen, #tools.read, #tools.read.<chapter>, #tools.china, #tools.china.<section>
 import { state, setOption } from './store.js';
-import { speak, stop, canListen, listen, chime } from './audio.js';
+import { speak, stop, canListen, listen } from './audio.js';
+import { chime } from './sfx.js';
 import { icon } from './icons.js';
 import { top } from './ui.js';
 import { NODES, isPunct } from './exercises.js';

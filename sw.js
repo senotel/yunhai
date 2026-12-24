@@ -6,7 +6,7 @@
 // a new copy is taken and the page is told, and it reloads itself between lessons. Saved progress is not touched here.
 // Lessons, pictures and sound are fetched when they are needed and kept up to a limit, newest first.
 const BASE = new URL('./', self.location).href;
-const SEEDS = ['./', 'manifest.webmanifest', 'data/outline.json', 'data/words.json', 'data/dict.json', 'data/voice0.json', 'content/guide.json', 'data/above.json',
+const SEEDS = ['./', 'manifest.webmanifest', 'data/outline.json', 'data/words.json', 'data/dict.json', 'data/voice0.json', 'content/guide.json', 'data/above.json', 'sfx/yunhai.mp3',
   'img/mark.svg', 'img/tile.png', 'img/tile-light.png', 'img/icon.svg', 'img/senotel.svg', 'img/icon-48.png', 'img/icon-180.png', 'img/icon-192.png', 'img/icon-512.png', 'img/icon-192-maskable.png', 'img/icon-512-maskable.png'];
 const META = 'yunhai-meta', PACKS = 'yunhai-packs', SOUND = 'yunhai-sound';
 const KEEP = { [PACKS]: 60, [SOUND]: 40 };   // files: lesson and picture packs (about 45 MB at most), sound (about 25 MB)

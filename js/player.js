@@ -1,5 +1,6 @@
 import { state, save, countReview, setOption, stopDone } from './store.js';
-import { speak, stop, canListen, listen, chime, warm } from './audio.js';
+import { speak, stop, canListen, listen, warm } from './audio.js';
+import { chime, sfx, sfxReset } from './sfx.js';
 import { stepsFor, again, isPunct, EAR, TIER, strangers, taughtBefore } from './exercises.js';
 import { go } from './back.js';
 import { dueFor, known, mark, commit, restNow, stash, stashed, unstash, lastLeft, hasPlace, stamp, paintFade } from './learn-memory.js';
@@ -277,7 +278,7 @@ function board(st, host, tiles, { onChange, limit = 99, grow }) {
   host.onclick = tiles.onclick = e => {
     const b = e.target.closest('.tile'); if (!b || locked || drag) return;
     const i = +b.dataset.i;
-    if (picked.includes(i)) { chime('tap'); fly(() => back(i), i); } else if (picked.length < limit) { speak(st.tiles[i]); fly(() => put(i), i); }
+    if (picked.includes(i)) { sfx('drop'); fly(() => back(i), i); } else if (picked.length < limit) { speak(st.tiles[i]); fly(() => put(i), i); }
   };
   // Reorder by dragging inside the answer line. Positions come from layout (offset*), so tiles still gliding don't confuse it.
   const follow = e => { const b = drag.b, h = host.getBoundingClientRect(); b.style.transform = `translate(${e.clientX - h.left - drag.ox - b.offsetLeft}px,${e.clientY - h.top - drag.oy - b.offsetTop}px) scale(1.06)`; };
@@ -372,8 +373,8 @@ const STEPS = {
         [a, b].forEach(x => { x.classList.add('bad'); setTimeout(() => x.classList.remove('bad'), 420); }); return;
       }
       [a, b].forEach(x => { x.disabled = true; x.classList.add('good'); if (x.dataset.s === 'l') x.innerHTML = face(x.dataset.k); setTimeout(() => x.classList.replace('good', 'gone'), 620); });
-      chime('yes');
-      if (--left) return;
+      if (--left) { sfx('match'); return; }
+      sfx('allmatched'); sfxReset();
       if (!st.again) { run.asked++; if (slips < 2) run.right++; st.ks.forEach(k => mark(run.tally, k, !slipped.has(k), false, 'pairs')); } bar(true);
       setTimeout(() => { if (!el.isConnected) return;
         $('.pairs', el).outerHTML = `<ul class="joined">${st.ks.map((k, i) => `<li style="--d:${i * 60}ms"${slipped.has(k) ? ' class="slip"' : ''}>${say(W(k).w)}<span>${token(W(k).w, W(k).p)}</span><span>${esc(W(k).g)}${slipped.has(k) ? `<em>${icon('no')}Mixed up once</em>` : ''}</span></li>`).join('')}</ul>`;
@@ -666,7 +667,7 @@ export function finish(r) {
     el.textContent = 0; requestAnimationFrame(tick);
   });
   $('.re1', main)?.addEventListener('click', () => openNode(id));
-  run = null; scrollTo(0, 0); chime('done');
+  run = null; scrollTo(0, 0); sfxReset('right'); sfx(medal ? 'medal' : r.asked && score === 100 ? 'perfect' : 'done');
 }
 addEventListener('keydown', e => {
   if (!document.body.classList.contains('playing') || e.metaKey || e.ctrlKey || $('dialog[open]') || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;

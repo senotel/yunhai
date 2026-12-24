@@ -1,7 +1,8 @@
 // Flash cards: one card on a deck. Turn it, then throw it left (forgot) or right (remember); a forgotten card goes back in.
 import { state, save, setOption, countReview, logReview, today } from './store.js';
 import { review, recall, waitLabel, stage } from './srs.js';
-import { speak, stop, chime, warm } from './audio.js';
+import { speak, stop, warm } from './audio.js';
+import { chime } from './sfx.js';
 import { icon } from './icons.js';
 import { shuffle } from './exercises.js';
 import { $, $$, D, main, esc, pos, thumb, plain, say, starBtn, starred, token, line, literalBtn, loadMore, dueCards, openSheet, closeSheet, hidePop } from './core.js';
