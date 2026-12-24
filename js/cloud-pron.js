@@ -91,7 +91,7 @@ function recorder(out, { T, PY, syl, line }) {
     const r = speech.ready();
     howEl.textContent = !r.mic ? '' : r.own ? 'Sounds and tones are checked on this phone. Your recording stays here.' : 'You are recorded on this phone to compare by ear and by tone line. Your recording stays here.';
     modelEl.innerHTML = r.mic && r.model && !r.own ? `<button class="btn small">Check sounds and tones: ${r.mb} MB</button>` : '';
-    const b = $('button', modelEl); if (b) b.onclick = async () => { b.disabled = true; try { await speech.prepare(p => { b.textContent = `Downloading ${Math.round(p * 100)}%`; }); } catch (e) { b.disabled = false; b.textContent = e.code === 'offline' ? 'No connection. Try again' : 'This phone cannot run it. Recording still works'; return; } foot(); };
+    const b = $('button', modelEl); if (b) b.onclick = async () => { b.disabled = true; b.style.width = b.offsetWidth + 'px'; try { await speech.prepare(p => { b.textContent = `Downloading ${Math.round(p * 100)}%`; }); } catch (e) { b.disabled = false; b.textContent = e.code === 'offline' ? 'No connection. Try again' : 'This phone cannot run it. Recording still works'; return; } foot(); };
   };
   if (!speech.ready().mic) { $('.tmicw', out).hidden = true; res.innerHTML = '<p class="pnote">This browser gives the page no microphone. Say it aloud after the model and compare by ear.</p>'; return; }
   foot();

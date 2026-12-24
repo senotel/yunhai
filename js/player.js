@@ -180,7 +180,7 @@ function judge(ok, foot, body, { retry = true, override = false, title, voice, m
   const o = $('.ovr', foot);
   if (o) o.onclick = () => { if (!st.again) { run.right++; if (st.k != null) { if (was) run.tally[st.k] = was; else delete run.tally[st.k]; mark(run.tally, st.k, true, made, st.type); } } if (retry && run.q.at(-1).again) run.q.pop(); run.missed = run.missed.filter(k => k !== st.k); next(); };
   // the page stays exactly where it is; the sheet is what moves. The room under the page lets the learner scroll if they want to
-  const step = $('.step', foot.parentNode); if (step) step.style.paddingBottom = foot.offsetHeight + 24 + 'px';
+  const step = $('.step', foot.parentNode); if (step) { const h = step.offsetHeight, was = parseFloat(getComputedStyle(step).paddingBottom), room = foot.offsetHeight + 24; if (room > was) { step.style.minHeight = h + room - was + 'px'; step.style.paddingBottom = room + 'px'; } }
   slideSheet(foot);
   const res = $('.res', foot), more = () => foot.classList.toggle('more', res.scrollHeight - res.scrollTop - res.clientHeight > 14);
   res.addEventListener('scroll', more, { passive: true }); new ResizeObserver(more).observe($('.full', res)); setTimeout(more, 420);
@@ -410,6 +410,7 @@ const STEPS = {
     el.innerHTML = `${ask('Tap the matching pairs')}<ul class="pdone" aria-label="Pairs matched so far"></ul><div class="pairs"></div>`;
     foot.innerHTML = '<button class="btn main go" disabled>Continue</button>';
     const grid = $('.pairs', el), done = $('.pdone', el);
+    if (all.length > 1) done.style.cssText = `display:flex;align-content:flex-start;min-height:${Math.ceil(new Set(all.flatMap(s => s.ks)).size / 4) * 36 - 6}px`;   // room for the finished pairs from the start, so the grid never shifts
     const deal = () => {
       const set = all[n]; mode = quiet() && set.mode !== 'wm' ? 'wm' : set.mode; left = set.ks.length; sel = null;
       grid.style.setProperty('--n', set.ks.length); grid.dataset.mode = mode; grid.dataset.set = n;

@@ -18,8 +18,9 @@
 .burst.go::before{animation:s-ring .6s var(--ease) .12s}
 @keyframes s-ring{from{transform:scale(.3);opacity:1}to{transform:scale(1.8);opacity:0}}
 /* the "can't listen" button only exists on listening steps: it folds in and out so the bar resizes instead of jumping */
-.ptop .noear{overflow:hidden;transition:width var(--d-base) var(--ease),opacity var(--d-fast),transform var(--d-base) var(--spring-soft),background var(--d-fast),visibility 0s}
-.ptop .noear[hidden]{display:grid!important;width:0;opacity:0;visibility:hidden;transform:scale(.6);transition:width var(--d-base) var(--ease),opacity var(--d-fast),transform var(--d-base),visibility 0s var(--d-base)}
+/* its place in the row stays when a step has nothing to hear, so the bar never changes length */
+.ptop .noear{transition:opacity var(--d-fast),background var(--d-fast),visibility 0s}
+.ptop .noear[hidden]{display:grid!important;opacity:0;visibility:hidden}
 
 /* ---------- Steps: the old one leaves to the left, the new one arrives from the right; an unchanged instruction stays put ---------- */
 .stage{position:relative;overflow-x:clip;margin:0 calc(-1*var(--gutter))}.pane{padding:0 var(--gutter)}

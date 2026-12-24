@@ -17,9 +17,9 @@ svg{--b1:#fff;--b2:#e4e6ea;--c:#fff;--co:.95;--cs:#aeb4bf;--so:.6;--m1:#3a3a3f;-
 <g filter="url(#f1)" fill="var(--cs)" opacity="var(--so)"><ellipse cx="120" cy="486" rx="150" ry="52"/><ellipse cx="392" cy="492" rx="170" ry="56"/></g>
 <g filter="url(#f2)" fill="var(--c)" opacity="var(--co)"><circle cx="70" cy="452" r="62"/><circle cx="168" cy="470" r="74"/><circle cx="270" cy="462" r="58"/><circle cx="362" cy="474" r="80"/><circle cx="462" cy="450" r="66"/><rect y="470" width="512" height="60"/></g>
 <g transform="translate(86 62) scale(5.3125)" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<g stroke="var(--d)" stroke-opacity="var(--do)" stroke-width="5.75" filter="url(#f3)" transform="translate(0 2.2)"><path d="M22.5 12H41.5M6 26H58M31 26L16.29 47.85Q13.5 52 18.5 52H47A8 8 0 1 0 41.97 37.78A9 9 0 0 0 27.24 31.58"/></g>
-<g stroke="url(#ink)" stroke-width="5.75"><path d="M22.5 12H41.5M6 26H58M31 26L16.29 47.85Q13.5 52 18.5 52H47A8 8 0 1 0 41.97 37.78A9 9 0 0 0 27.24 31.58"/></g>
-<g stroke="url(#sheen)" stroke-width="3.4" transform="translate(0 -.55)"><path d="M22.5 12H41.5M6 26H58M31 26L16.29 47.85Q13.5 52 18.5 52H47A8 8 0 1 0 41.97 37.78A9 9 0 0 0 27.24 31.58"/></g>
+<g stroke="var(--d)" stroke-opacity="var(--do)" stroke-width="5.75" filter="url(#f3)" transform="translate(0 2.2)"><path d="M22.5 12H41.5M6 26H58M31 26L16.9 46.9Q13.5 52 18.5 52H47.3A8.2 8.2 0 1 0 43.77 36.4A12.5 12.5 0 0 0 41.1 26"/></g>
+<g stroke="url(#ink)" stroke-width="5.75"><path d="M22.5 12H41.5M6 26H58M31 26L16.9 46.9Q13.5 52 18.5 52H47.3A8.2 8.2 0 1 0 43.77 36.4A12.5 12.5 0 0 0 41.1 26"/></g>
+<g stroke="url(#sheen)" stroke-width="3.4" transform="translate(0 -.55)"><path d="M22.5 12H41.5M6 26H58M31 26L16.9 46.9Q13.5 52 18.5 52H47.3A8.2 8.2 0 1 0 43.77 36.4A12.5 12.5 0 0 0 41.1 26"/></g>
 </g>
 </g>
 <rect x="1" y="1" width="510" height="510" rx="115" fill="none" stroke="var(--e)" stroke-opacity="var(--eo)" stroke-width="2"/>

@@ -7,7 +7,7 @@
 import { nextOpens, markSeen } from './replay-data.js';
 import { sfx } from './sfx.js';
 export const BEAT = .5;
-const MARK = ['M22.5 12H41.5', 'M6 26H58', 'M31 26L16.29 47.85Q13.5 52 18.5 52H47A8 8 0 1 0 41.97 37.78A9 9 0 0 0 27.24 31.58'];
+const MARK = ['M22.5 12H41.5', 'M6 26H58', 'M31 26L16.9 46.9Q13.5 52 18.5 52H47.3A8.2 8.2 0 1 0 43.77 36.4A12.5 12.5 0 0 0 41.1 26'];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), sstep = (a, b, x) => { const t = clamp((x - a) / (b - a)); return t * t * (3 - 2 * t); }, mix = (a, b, t) => a + (b - a) * t;
 const outCubic = t => 1 - Math.pow(1 - clamp(t), 3), GB = (k, o) => new Date(k + 'T12:00').toLocaleDateString('en-GB', o);

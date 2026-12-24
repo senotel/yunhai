@@ -30,7 +30,7 @@
 .opts button:active{transform:scale(.97);transition-duration:var(--d-press)}
 .opts [aria-checked=true],.opts .sel,.pairs .sel{box-shadow:0 0 0 2px var(--ink),var(--sh-2)}.opts [aria-checked=true]{animation:pick var(--d-base) var(--spring-soft)}@keyframes pick{from{transform:scale(.97)}}
 .opts .good,.pairs .good{background:var(--goodbg);color:var(--good);box-shadow:0 0 0 2px var(--good)}.opts .bad,.pairs .bad{background:light-dark(var(--badbg),var(--card));color:var(--bad);box-shadow:0 0 0 2px var(--bad)}.opts .good small,.opts .bad small,.opts .good em,.opts .bad em{color:inherit}
-.opts:has(.good) button:not(.good,.bad){opacity:.45}.opts .mark{position:absolute;right:14px;top:50%;margin-top:-11px;font-size:22px;font-style:normal;animation:pop var(--d-slow) var(--spring)}.opts:not(.zhs) :is(.good,.bad){padding-right:48px}
+.opts:has(.good) button:not(.good,.bad){opacity:.45}.opts .mark{position:absolute;right:14px;top:50%;margin-top:-11px;font-size:22px;font-style:normal;animation:pop var(--d-slow) var(--spring)}.opts:not(.zhs)>button{padding-right:48px}
 .opts .zh{font-size:calc(20px*var(--z));pointer-events:none}
 .zhs{grid-template-columns:repeat(var(--cols,2),1fr)}.zhs button{min-height:72px;padding:10px 8px;text-align:center;display:grid;place-items:center;font-size:calc(24px*var(--z));line-height:1.2}.zhs b{font-weight:400;font-family:var(--zh)}.zhs .mark{right:8px;top:8px;margin:0;font-size:18px}
 .zhs .sel{background:var(--fill);box-shadow:none}.zhs .sel b{opacity:.28}
