@@ -11,7 +11,7 @@ guesses, read and correct open.txt, then `python3 tools/senses.py save open.txt`
 import json, collections, functools, sys
 SRC = 'content/senses.json'
 data = json.load(open(SRC, encoding='utf-8'))
-WORDS = {w: [(None, s) if isinstance(s, str) else tuple(s) for s in ss] for w, ss in data['words'].items()}
+WORDS = {w: [(None, s) if isinstance(s, str) else tuple(s) for s in ([ss] if isinstance(ss, str) else ss)] for w, ss in data['words'].items()}
 flat = {k.replace(' ', ''): v for k, v in data['in'].items()}
 split = lambda v: [(x.rstrip('0123456789'), int(x[len(x.rstrip('0123456789')):])) for x in v.split()]
 guessed = {}

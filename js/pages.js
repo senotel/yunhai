@@ -133,7 +133,7 @@ export function openWord(k, dir = '', list) {
   const here = () => $('.word', sh)?.dataset.k === k, late = (sel, html) => { if (here() && html) $(sel, sh).insertAdjacentHTML('beforeend', html); };
   loadMore(w.th).then(m => {
     late('.wsents', m.s[k] ? `<div class="late">${sentence(m.s[k], { slow: true })}</div>` : '');
-    const cs = [...new Set(w.w)].map(ch => tree(ch, m.c[ch])).join(''); late('.wchars', cs ? `<div class="late"><h3>Characters</h3>${cs}</div>` : '');
+    const cs = [...new Set(w.w)].map(ch => tree(ch, m.c[k + ch] || m.c[ch])).join(''); late('.wchars', cs ? `<div class="late"><h3>Characters</h3>${cs}</div>` : '');
   }).catch(() => {});
   loadTheme(w.th).then(t => {
     const p = t.units.find(x => x.id === w.u)?.pics.flat().find(p => p.s.t.includes(w.w));

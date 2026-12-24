@@ -250,13 +250,17 @@ function plan(node, unit, byKey, ctx) {
     return o.length < 2 ? null : { type: 'picword', k: w.k, pic: at, opts: mix([w.w, ...o.map(v => v.w)]) };
   };
   // Put the words in order. A few tiles don't belong: never one that could stand in for a word of the sentence.
+  const ADDS = new Set(['很', '也', '都', '又', '就', '还', '才', '再', '最', '太', '真', '更', '不', '没', '非常', '已经', '一直', '常常', '经常']);
   const order = (s, k, m, x = [], more = {}) => {
     const need = s.t.filter(t => !isPunct(t)), near = need.map(t => byWord[t]).filter(Boolean);
     if (need.length < 3 || need.length > 22) return null;
-    const spare = mix(cand).filter(v => !need.some(n => n.includes(v.w) || v.w.includes(n)) && !near.some(o => alike(o.g, v.g) || early(o, v))).slice(0, 8).map(v => v.w);
+    // A spare tile must never make a second right answer: not a word of the same kind as one in the sentence (老婆 beside 老板,
+    // 骂 beside 怪), and not a small word that can simply be added (很, 也, 都). With no safe spare there is none.
+    const kinds = new Set(near.map(sort)), fits = v => kinds.has(sort(v)) || ADDS.has(v.w);
+    const spare = mix(cand).filter(v => !fits(v) && !need.some(n => n.includes(v.w) || v.w.includes(n)) && !near.some(o => alike(o.g, v.g) || early(o, v))).slice(0, 8).map(v => v.w);
     // a word that means the same as one in the sentence is never a spare tile: it would be a second right answer
     const inside = t => need.some(n => n !== t && (n.includes(t) || t.includes(n)));   // 抱 / 拥抱: either would be right
-    x = x.filter(t => { const v = byWord[t]; return !inside(t) && (!v || !near.some(o => o !== v && alike(o.g, v.g))); });
+    x = x.filter(t => { const v = byWord[t]; return !inside(t) && !ADDS.has(t) && (!v || (!fits(v) && !near.some(o => o !== v && alike(o.g, v.g)))); });
     return { type: 'order', s, k, tiles: mix([...need, ...[...new Set([...x, ...spare])].filter(t => !need.includes(t)).slice(0, Math.max(0, Math.min(m, 24 - need.length)))]), ...more };
   };
   const build = (w, m, s = w.s) => order(s, w.k, m, mix(safeX(w)).slice(0, m > 2 ? 2 : 1)) || (s !== w.s ? build(w, m) : null);

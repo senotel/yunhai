@@ -67,3 +67,8 @@ test('a character is explained as it sounds and means in that word', () => {
   const m = (k, c) => { const w = words.find(x => x.k === k); return (more[w.th][k + c] || more[w.th][c]).m; };
   for (const [k, c, want, not] of [['亲切', '切', /close/, /cut/], ['适当', '当', /right|suitable/, /act/], ['相册', '相', /photo/, /each/], ['成长', '长', /grow/, /long/], ['宿舍', '舍', /building/, /give up/], ['重复', '重', /again/, /heavy/], ['角色', '角', /role/, /corner/], ['好奇', '好', /like/, /good/], ['处a', '处', /get along/, /place/]]) { assert.match(m(k, c), want, k); assert.doesNotMatch(m(k, c), not, k); }
 });
+
+test('a meaning is a word or a phrase, never a single letter', () => {
+  const d = read('data/dict.json');
+  assert.deepEqual(Object.keys(d).filter(k => [d[k]].flat(2).some(g => g !== null && String(g).trim().length < 2 )), []);
+});

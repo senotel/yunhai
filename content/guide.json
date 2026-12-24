@@ -139,7 +139,8 @@
     [
      "我 扫 你 ， 还是 你 扫 我 ？",
      "wǒ sǎo nǐ háishi nǐ sǎo wǒ",
-     "Do I scan you, or do you scan me?"
+     "Do I scan you, or do you scan me?",
+     {"1": 2, "4": 2, "6": 2}
     ],
     [
      "可以 用 现金 吗 ？",
@@ -247,12 +248,14 @@
     [
      "我 要 一 张 去 上海 的 票 。",
      "wǒ yào yì zhāng qù Shànghǎi de piào",
-     "I would like one ticket to Shanghai."
+     "I would like one ticket to Shanghai.",
+     {"1": 5}
     ],
     [
      "师傅 ， 请 到 这个 地址 。",
      "shīfu qǐng dào zhège dìzhǐ",
-     "Driver, to this address, please."
+     "Driver, to this address, please.",
+     {"3": 4}
     ],
     [
      "在 这儿 停 就 行 。",
@@ -313,7 +316,8 @@
     [
      "这 次 我 来 ， 下次 你 请 。",
      "zhè cì wǒ lái xiàcì nǐ qǐng",
-     "This one is on me. You can treat me next time."
+     "This one is on me. You can treat me next time.",
+     {"3": 5, "7": 2}
     ],
     [
      "一点儿 小 意思 ， 请 收下 。",
@@ -323,7 +327,8 @@
     [
      "麻烦 你 了 。",
      "máfan nǐ le",
-     "Sorry to trouble you."
+     "Sorry to trouble you.",
+     {"0": 2}
     ]
    ]
   },
@@ -361,12 +366,14 @@
     [
      "哪里 哪里 ， 还 差 得 远 呢 。",
      "nǎlǐ nǎlǐ hái chà de yuǎn ne",
-     "Not at all, I still have a long way to go."
+     "Not at all, I still have a long way to go.",
+     {"0": 2, "1": 2, "7": 2}
     ],
     [
      "我 不 太 了解 ， 你 怎么 看 ？",
      "wǒ bú tài liǎojiě nǐ zěnme kàn",
-     "I do not know much about it. What do you think?"
+     "I do not know much about it. What do you think?",
+     {"7": 3}
     ],
     [
      "服务员 ， 买单 。",
@@ -420,17 +427,20 @@
     [
      "我 的 护照 丢 了 。",
      "wǒ de hùzhào diū le",
-     "I have lost my passport."
+     "I have lost my passport.",
+     {"4": 2}
     ],
     [
      "我 不 舒服 ， 要 去 医院 。",
      "wǒ bù shūfu yào qù yīyuàn",
-     "I feel unwell. I need to go to hospital."
+     "I feel unwell. I need to go to hospital.",
+     {"4": 3}
     ],
     [
      "我 对 花生 过敏 。",
      "wǒ duì huāshēng guòmǐn",
-     "I am allergic to peanuts."
+     "I am allergic to peanuts.",
+     {"1": 2}
     ],
     [
      "请 说 慢 一点儿 。",
@@ -541,7 +551,8 @@
     [
      "可以 帮 我 拍 张 照 吗 ？",
      "kěyǐ bāng wǒ pāi zhāng zhào ma",
-     "Could you take a photo for me?"
+     "Could you take a photo for me?",
+     {"5": 5}
     ],
     [
      "今天 人 真 多 ！",
@@ -584,12 +595,14 @@
     [
      "你 会 说 普通话 吗 ？",
      "nǐ huì shuō pǔtōnghuà ma",
-     "Do you speak Mandarin?"
+     "Do you speak Mandarin?",
+     {"1": 2}
     ],
     [
      "这个 字 用 繁体 怎么 写 ？",
      "zhège zì yòng fántǐ zěnme xiě",
-     "How is this character written in traditional form?"
+     "How is this character written in traditional form?",
+     {"2": 2}
     ]
    ]
   }

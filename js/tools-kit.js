@@ -1,0 +1,129 @@
+// What every tool shares: the learner's level and topic (kept under pomron.tools and nowhere else), the pools of sentences and
+// words for that level, sound that only plays what can be played, and the frame of a short session: progress, feedback on
+// every answer, a result and "Again". Nothing here needs a finished lesson.
+import { state, save, countReview, setOption } from './store.js';
+import { speak, stop, loadVoice } from './audio.js';
+import { sfx, sfxReset } from './sfx.js';
+import { icon } from './icons.js';
+import { top } from './ui.js';
+import { SPEEDS, nearSpeed } from './display.js';
+import { $, D, main, esc, seg, line, say, plain } from './core.js';
+import { LEVELS, levelNote, fromRow, levelMap, offered, pickLevel, verdict, xpFor } from './tools-level.js';
+
+/* ---------- what is remembered ---------- */
+const KEY = 'pomron.tools', BLANK = { lv: '', topic: 0, n: {}, xp: 0, best: {}, read: {}, mode: {}, last: '' };
+export const T = (() => { try { return { ...BLANK, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { return { ...BLANK }; } })();
+export const keep = () => { try { localStorage.setItem(KEY, JSON.stringify(T)); } catch { /* storage may be blocked: the choice lasts until the page closes */ } };
+
+/* ---------- one screen at a time ---------- */
+export const R = { n: 0 };   // every screen that plays, listens or counts holds a turn; leaving the screen ends it
+export const turn = () => ++R.n;
+addEventListener('yh:nav', () => { R.n++; });
+export const wait = ms => new Promise(r => setTimeout(r, ms));
+export const plural = (n, w, ws = w + 's') => `${n.toLocaleString()} ${n === 1 ? w : ws}`;
+
+/* ---------- data ---------- */
+export let IX = null;   // data/tools.json once it is here
+let ixP = null; const files = {};
+const json = u => fetch(u).then(r => { if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); });
+export const index = () => ixP ||= json('data/tools.json').then(d => { d.map = levelMap(d.lv); IX = d; return d; }).catch(e => { ixP = null; throw e; });
+const graded = k => files[k] ||= json(`data/tools${k}.json`).then(rows => rows.map(fromRow)).catch(e => { delete files[k]; throw e; });
+export const gradedAll = () => Promise.all([graded('3'), graded('4')]).then(a => a.flat());
+export const known = () => D.words.filter(w => !w.own && state.cards[w.k]);
+const course = () => D.words.filter(w => !w.own && w.s);
+export const counts = () => ({ 3: IX?.n[3] ?? 99, 4: IX?.n[4] ?? 99, 5: course().length, mine: known().length, me: known().filter(w => w.s).length });
+export const levels = () => offered(counts());
+export const level = () => pickLevel(T.lv, levels());
+export const topics = () => D.outline.map(t => [t.n, t.en]);
+export const topicName = () => D.outline.find(t => t.n === +T.topic)?.en || '';
+// The sentences of the chosen level, of the chosen topic when it has enough of them. list.wide says the topic was too thin.
+export async function sentences(min = 8) {
+  const lv = level(); let all;
+  if (lv === '3' || lv === '4') all = await graded(lv);
+  else all = (lv === 'me' ? known().filter(w => w.s) : course()).map(w => ({ th: w.th, lv: 5, s: w.s, w }));
+  const mine = +T.topic ? all.filter(x => x.th === +T.topic) : all;
+  if (mine.length >= min) return mine;
+  const out = [...all]; out.wide = !!+T.topic; return out;
+}
+// Words for the level: [{ w, p, g, th }]
+export function words() {
+  const lv = level();
+  if (lv === '3' || lv === '4') return (IX?.w || []).filter(x => lv === '3' ? x[2] <= 3 : x[2] === 4).map(([w, p]) => ({ w, p, g: D.dict[w] || '', th: 0 })).filter(x => x.g);
+  const all = lv === 'me' ? known() : D.words.filter(w => !w.own), mine = +T.topic ? all.filter(w => w.th === +T.topic) : all;
+  return mine.length >= 12 ? mine : all;
+}
+
+/* ---------- sound: play what exists ---------- */
+const zhVoice = () => !!self.claude || (self.speechSynthesis?.getVoices() || []).some(v => /^(zh|cmn)/i.test(v.lang));
+const rec = {};
+const recorded = n => rec[n] ||= json(`data/voice${n}.json`).then(ix => { const s = new Set(); for (const rows of Object.values(ix)) for (const [t] of rows) if (t[0] !== '~') s.add(t); return s; }).catch(() => new Set());
+// Keep only what this device can say: everything when it has a Chinese voice of its own, otherwise the lines that were recorded.
+export async function audible(items, text = x => plain(x.s)) {
+  if (!zhVoice() && self.speechSynthesis && !self.speechSynthesis.getVoices().length) await Promise.race([new Promise(r => self.speechSynthesis.addEventListener?.('voiceschanged', r, { once: true })), wait(250)]);
+  if (zhVoice()) return items;
+  const sets = {}; await Promise.all([...new Set(items.map(x => x.th || 0))].map(async n => { sets[n] = await recorded(n); }));
+  const common = await recorded(0), out = items.filter(x => { const t = text(x).replace(/\s/g, ''); return sets[x.th || 0].has(t) || common.has(t); });
+  out.recordedOnly = true; out.wide = items.wide; return out;
+}
+export const hear = async (text, th = 0, slow = false) => { const t = R.n; if (th) await loadVoice(th); if (t === R.n) return speak(text, slow); };
+export const speedBtn = () => `<button class="tspd num" aria-label="Speed, now ${nearSpeed()} times. Tap to change">${nearSpeed()}×</button>`;
+
+/* ---------- the page frame ---------- */
+let redraw = () => {};
+export const setRedraw = f => { redraw = f; };
+const scopeBar = () => { const ls = levels(); return `<div class="tscope">${seg('Level', 'tlv', LEVELS.filter(([v]) => ls.includes(v)), level())}</div>`; };
+// the topic lives in the title bar: a small button that opens the list of the course's sixteen sections
+const topicBtn = () => `<label class="ttopic${+T.topic ? ' set' : ''}" title="Topic"><span class="vh">Topic</span><select id="ttopic"><option value="0">All topics</option>${topics().map(([n, en]) => `<option value="${n}"${n === +T.topic ? ' selected' : ''}>${n}. ${esc(en)}</option>`).join('')}</select>${icon('list')}${+T.topic ? `<b class="num">${+T.topic}</b>` : ''}</label>`;
+export { scopeBar };
+// title bar with Back, the level (and topic) row, then the tool
+export function page(cls, title, body, { back = '#tools', scope = true, topic = false, right = '' } = {}) {
+  turn(); stop();
+  main.innerHTML = `<div class="page subp tools tin ${cls}">${top(title, { back, right: right || (topic ? topicBtn() : '') })}${scope ? scopeBar() : ''}${topic && +T.topic ? `<p class="ttopicn">${esc(topicName())}</p>` : ''}<div class="tbox">${body}</div></div>`;
+  return $('.tbox');
+}
+main.addEventListener('click', e => {
+  const b = e.target.closest('[data-o=tlv] [data-v]');
+  if (b) { if (b.dataset.v !== T.lv) { T.lv = b.dataset.v; keep(); setTimeout(redraw, 160); } return; }   // the thumb glides first
+  const s = e.target.closest('.tspd');
+  if (s) { const i = SPEEDS.indexOf(nearSpeed()), v = SPEEDS[(i + 1) % SPEEDS.length]; setOption('speed', v); document.querySelectorAll('.tspd').forEach(x => { x.textContent = v + '×'; }); s.dispatchEvent(new CustomEvent('tspeed', { bubbles: true })); }
+});
+main.addEventListener('change', e => { if (e.target.id === 'ttopic') { T.topic = +e.target.value; keep(); redraw(); } });
+export const notice = list => list.wide ? `<p class="tnote">${icon('info')}Few sentences on this topic at this level, so all topics are used.</p>` : list.recordedOnly ? `<p class="tnote">${icon('info')}This device has no Chinese voice, so only recorded lines are used.</p>` : '';
+export const loading = (box, what = 'Opening') => { box.innerHTML = `<p class="none">${what}…</p>`; };
+export const failed = (box, again) => { box.innerHTML = `<div class="card tfail"><p>This did not load. Check your connection.</p><button class="btn main small">Try again</button></div>`; $('button', box).onclick = again; };
+// what was asked, shown after the answer: the sentence, its English, and a button to hear it
+export const reveal = (s, th = 0) => `<div class="trev"><div>${line(s, { mark: -1 })}<p class="en">${esc(s.e)}</p></div>${say(plain(s))}</div>`;
+
+/* ---------- a session ---------- */
+// ask(i, el, answer): draw question i into el and call answer(ok, html) once. Every answer gets its feedback and a Next within thumb reach.
+export function round(box, { tool, n, ask, again, done, still = false, label = ok => ok ? 'Right' : 'Not quite' }) {
+  const t = R.n, marks = []; let i = 0;
+  sfxReset('right');
+  const bar = () => `<div class="tprog" role="progressbar" aria-valuemin="0" aria-valuemax="${n}" aria-valuenow="${i}" aria-label="Question ${Math.min(i + 1, n)} of ${n}">${Array.from({ length: n }, (_, j) => `<i class="${j < marks.length ? (marks[j] ? 'y' : 'x') : j === i ? 'now' : ''}"></i>`).join('')}</div>`;
+  const next = () => {
+    if (t !== R.n || !box.isConnected) return;
+    if (i >= n) return end();
+    box.innerHTML = `${bar()}<div class="tq"></div><div class="tfb" aria-live="polite" hidden></div>`;
+    let answered = false;
+    ask(i, $('.tq', box), (ok, html = '') => {
+      if (answered || t !== R.n || !box.isConnected) return; answered = true; marks.push(!!ok); sfx(ok ? 'right' : 'wrong');
+      $('.tprog', box).outerHTML = bar();
+      const fb = $('.tfb', box); fb.hidden = false; fb.classList.add(ok ? 'ok' : 'no');
+      fb.innerHTML = `<p class="tfbt">${icon(ok ? 'yes' : 'no')}<b>${label(!!ok)}</b></p>${html}<button class="btn main wide tnext">${i + 1 < n ? 'Next' : 'See the result'}</button>`;
+      $('.tnext', fb).onclick = () => { stop(); i++; next(); };
+      requestAnimationFrame(() => fb.scrollIntoView({ block: 'end', behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }));
+    });
+    if (!still) scrollTo(0, 0);
+  };
+  const end = () => { const right = marks.filter(Boolean).length; result(box, { tool, right, total: n, again, still, extra: done?.(marks) || '' }); };
+  next();
+}
+// The end of any session: what was done, plainly, and the way straight back in.
+export function result(box, { tool, right, total, again, big, still = false, line: said, extra = '' }) {
+  const xp = xpFor(right, total); T.n[tool] = (T.n[tool] || 0) + 1; T.xp += xp; T.last = tool; keep();
+  countReview(); save();   // a finished session is a day's practice, as a lesson is
+  sfx(right === total ? 'perfect' : 'done');
+  box.innerHTML = `<div class="tend"><p class="tbig num">${big ?? `${right}<small>of ${total}</small>`}</p><p class="tverdict">${esc(said ?? verdict(right, total))}</p>${extra}<p class="fine num">+${xp} XP</p>
+    <button class="btn main wide tagain">${icon('redo')}Again</button><a class="btn soft wide" href="#tools" data-back>All tools</a></div>`;
+  $('.tagain', box).onclick = again; if (!still) scrollTo(0, 0);
+}

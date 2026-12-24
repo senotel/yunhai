@@ -4,7 +4,7 @@ import { chime, sfx, sfxReset } from './sfx.js';
 import { stepsFor, again, isPunct, shuffle, EAR, TIER, WRITING, strangers, sents, taughtBefore } from './exercises.js';
 import { go } from './back.js';
 import { dueFor, known, mark, commit, restNow, stash, stashed, unstash, lastLeft, hasPlace, stamp, paintFade } from './learn-memory.js';
-import { diff, spot, chars as marked, words as wordDiff } from './learn-diff.js';
+import { diff, spot, press, chars as marked, words as wordDiff } from './learn-diff.js';
 import { icon } from './icons.js';
 import { glass } from './glass.js';
 import { $, $$, D, main, esc, pos, photo, monogram, medal as medalOf, plain, say, slow, starBtn, token, line, senseIn, glue, sentence, literalBtn, loadTheme, loadStrokes, loadMore, seg, dueCards, nodeOf, nodeTitle, after, done, nodeIds, openSheet, closeSheet, hidePop, streak } from './core.js';
@@ -341,8 +341,8 @@ function keypad(st, w, el, foot, blank, done) {
   pad.innerHTML = st.keys.map((k, i) => `<button class="key" data-i="${i}" lang="zh-CN">${esc(k)}</button>`).join('') + `<button class="key del" aria-label="Delete">${icon('back')}</button>`;
   el.append(pad);
   const paint = () => { blank.innerHTML = got.map(i => `<span class="ch">${esc(st.keys[i])}</span>`).join('') + '<i class="caret"></i>'; go.disabled = !got.length; $$('.key', pad).forEach((k, i) => { if (k.matches('.del')) k.disabled = !got.length; else { k.classList.toggle('used', got.includes(i)); k.setAttribute('aria-pressed', got.includes(i)); } }); };
-  // a used key gives its character back when tapped again
-  pad.onclick = e => { const b = e.target.closest('.key'); if (!b) return; const i = +b.dataset.i; if (b.matches('.del')) got.pop(); else if (got.includes(i)) got.splice(got.indexOf(i), 1); else if (got.length > 5) return; else got.push(i); chime('tap'); paint(); };
+  // a used key gives its character back when tapped again, unless the word needs that character twice (太太): see press()
+  pad.onclick = e => { const b = e.target.closest('.key'); if (!b) return; if (b.matches('.del')) got.pop(); else if (!press(got, st.keys, +b.dataset.i)) return; chime('tap'); paint(); };
   go.onclick = () => {
     pad.onclick = null; const v = got.map(i => st.keys[i]).join(''), ok = v === w.w, d = spot([...v], [...w.w]); blank.className += ok ? ' good' : ' bad'; $('.caret', blank)?.remove();
     $$('.ch', blank).forEach((c, i) => c.classList.toggle('off', d.off.includes(i))); done(ok, d.fix, { lab: 'You wrote', html: `<div class="gw"><span class="zh built" lang="zh-CN">${marked(v, d.off, 'off')}</span><p>${esc(meansOf(v)) || '<span class="nomean">not a word</span>'}</p></div>` });

@@ -103,7 +103,7 @@ def chosen(cs, ink):
     part itself, which would give the answer away)."""
     out = []
     for c in cs:
-        s, k = split_char(c['c']) or c.get('split'), next(w for w, x in byk.items() if x == c['word'])
+        s, k = c.get('split') or split_char(c['c']), next(w for w, x in byk.items() if x == c['word'])
         assert s, f"{c['c']}: no meaning part and sound part; add \"split\" beside its kin"
         w = byk[k]; out.append({'c': c['c'], 'p': pinyin(w, style=Style.TONE)[w.index(c['c'])][0], 'k': k, 'w': w, **s, 'kin': c.get('kin', [])})
         if c['c'] not in ink: d = json.load(open(f"{PACKS}/hz/package/{c['c']}.json", encoding='utf-8')); ink[c['c']] = {'strokes': d['strokes'], 'medians': d['medians']}
@@ -187,7 +187,7 @@ def tree(ch):
         for _ in range(n): i, c = read(i); top.append(c)
     ok = top and all(c and c != '？' and parts.get(c, {}).get('definition') for c in top)
     g = own['chars'][ch]
-    say = lambda c: own['read'].get(c) or heard[c].most_common(1)[0][0] if heard.get(c) else (parts[c]['pinyin'] or [''])[0]
+    say = lambda c: own['read'].get(c) or (heard[c].most_common(1)[0][0] if heard.get(c) else (parts[c]['pinyin'] or [''])[0])
     part = lambda c: own['parts'].get(c) or (lambda v: v if isinstance(v, str) else v[0])(own['chars'][c])
     return {'p': say(ch), 'm': g if isinstance(g, str) else g[0], **({'b': [[c, say(c), part(c)] for c in top]} if ok else {})}
 def inword(w):

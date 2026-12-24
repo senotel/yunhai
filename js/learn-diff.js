@@ -32,3 +32,12 @@ export function words(given, want) {
   const d = spot([...given], [...want]);
   return { given: chars(given, d.off, 'off'), want: chars(want, d.fix, 'fix'), d };
 }
+
+// One tap on the character keypad. got: the keys used so far (indexes into keys, in order); it is changed in place.
+// A used key gives its character back, but when the same character stands on another key that is still free, the tap
+// takes that one: tapping 太 twice writes 太太 instead of writing it and taking it away again. False: nothing changed.
+export function press(got, keys, i, max = 6) {
+  if (got.includes(i)) { const twin = keys.findIndex((k, j) => k === keys[i] && !got.includes(j)); if (twin < 0) { got.splice(got.indexOf(i), 1); return true; } i = twin; }
+  if (got.length >= max) return false;
+  got.push(i); return true;
+}
