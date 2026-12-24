@@ -44,7 +44,7 @@ for i, v in sorted({j[:2] for j in jobs}):
     for a in range(0, len(todo), 16):
         left, best = todo[a:a + 16], {}
         for take in range(4):
-            for (t, f), x in zip(left, say(v, [t for t, _ in left], 11 + a + 997 * take)):
+            for (t, f), x in zip(left, say(v, [t for t, _ in left], int(os.environ.get('SEED', '11')) + a + 997 * take)):
                 secs += len(x) / voice.HZ
                 if len(x) < 2400: continue
                 q, heard, wrong = st.judge(t, x, 0, v in ('d05', 'd07'))
