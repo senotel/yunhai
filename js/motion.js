@@ -13,7 +13,7 @@ export function arrive(root) {
   for (const el of page.children) {
     if (n > 7) break; if (el.matches('.tohere,.pf,.dendf,.foot,.course,dialog') || el.querySelector('.tohere,.pf,.dendf,.foot,.course')) continue;
     const glass = el.matches('.glass,.lens,.hud') || el.querySelector('.glass,.lens,.orbplay,.now,.duecard');
-    const a = el.animate(glass ? [{ transform: from }, { transform: 'none' }] : [{ transform: from, opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 260, delay: Math.min(n, 4) * 18, easing: EASE, fill: 'backwards' }); a.pause(); run.push(a); n++;
+    const a = el.animate(glass ? [{ transform: from }, { transform: 'none' }] : [{ transform: from, opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 180, delay: Math.min(n, 4) * 10, easing: EASE, fill: 'backwards' }); a.pause(); run.push(a); n++;
   }
   // Drawing a new page can take a few frames on a phone. The parts wait at their start until the page has been drawn once, and only then
   // move, so the motion is seen from its beginning and never starts half way.

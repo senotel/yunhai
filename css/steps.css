@@ -40,7 +40,7 @@
 .pairs button{position:relative;padding:8px 12px;border-radius:var(--r-md);background:var(--solid);box-shadow:var(--sh-2);font-size:var(--t-base);line-height:1.25;display:grid;place-items:center;text-align:center;transition:transform var(--d-base) var(--spring-soft),box-shadow var(--d-fast),background var(--d-base),opacity var(--d-base),color var(--d-base)}
 .pairs button:active{transform:scale(.96);transition-duration:var(--d-press)}.pairs b{font:400 calc(24px*var(--z))/1.2 var(--zh)}
 .pp{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--fill);font-size:20px;transition:background var(--d-fast),color var(--d-fast)}.sel .pp{background:var(--ink);color:var(--paper)}
-.pairs .good{animation:match var(--d-slow) var(--spring)}@keyframes match{40%{transform:scale(1.05)}}.pairs .bad{animation:nudge .3s var(--ease-io)}@keyframes nudge{30%{transform:translateX(-6px)}70%{transform:translateX(5px)}}
+.pairs .good{animation:match .3s var(--spring)}@keyframes match{40%{transform:scale(1.05)}}.pairs .bad{animation:nudge .3s var(--ease-io)}@keyframes nudge{30%{transform:translateX(-6px)}70%{transform:translateX(5px)}}
 .pairs .gone{background:var(--fill);box-shadow:none;color:var(--muted)}
 .joined{margin-block:auto;width:100%;background:var(--card);border-radius:var(--r-lg);box-shadow:var(--sh-1);overflow:hidden}
 .joined li{display:grid;grid-template-columns:44px 6.4em 1fr;align-items:center;gap:10px;min-height:68px;padding:8px 18px 8px 12px;font-size:var(--t-base);line-height:1.25;color:var(--ink2);animation:join var(--d-slow) var(--ease) var(--d) both}.joined li+li{box-shadow:inset 0 .5px 0 var(--line)}.joined .tok{font-size:22px;align-items:flex-start;color:var(--ink)}@keyframes join{from{transform:translateY(10px);opacity:0}}
@@ -198,7 +198,7 @@ html,body{overscroll-behavior:none}
 .rpn{line-height:1.4}.rpn b{color:var(--bad);font-weight:600}
 .alla{margin:10px 0 2px;display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--ink2,inherit);opacity:.8}.alla svg{width:14px;height:14px;transition:transform .2s}.alla[aria-expanded=true] svg{transform:rotate(180deg)}.allb{border-top:1px solid color-mix(in srgb,currentColor 12%,transparent);margin-top:6px}.alli{padding:8px 0;border-bottom:1px solid color-mix(in srgb,currentColor 8%,transparent)}.alli:last-child{border-bottom:0}.alli .why{margin-top:2px}
 .pdone{display:flex;flex-wrap:wrap;gap:6px;min-height:0;margin:2px 0 0}.pdone:empty{display:none}.pdone li{display:inline-flex;align-items:baseline;gap:6px;padding:5px 10px;border-radius:999px;background:var(--fill);font-size:var(--t-xs);line-height:1.2;color:var(--ink2);max-width:100%}.pdone li b{font:400 16px/1.2 var(--zh);color:var(--ink)}.pdone li span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:9em}
-.pairs.grow button{animation:deal .42s cubic-bezier(.3,1.2,.5,1) var(--d,0ms) backwards}@keyframes deal{from{opacity:0;transform:translateY(-14px) scale(.9)}}
+.pairs.grow button{animation:deal .3s cubic-bezier(.3,1.2,.5,1) var(--d,0ms) backwards}@keyframes deal{from{opacity:0;transform:translateY(-14px) scale(.9)}}
 @media (prefers-reduced-motion:reduce){.pairs.grow button{animation:none}}
 .pdone li{align-items:center}.pdone li .ic{width:12px;height:12px;color:var(--good)}
 .lab.said{margin:12px 0 4px;font-size:13px;font-weight:600;color:var(--muted);text-transform:none;letter-spacing:.02em}

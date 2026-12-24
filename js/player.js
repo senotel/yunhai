@@ -127,7 +127,7 @@ function draw() {
   if (old) {
     const a = $('.step>.ask:first-child', old), b = $('.step>.ask:first-child', pane), same = a && b && a.textContent === b.textContent;
     old.classList.add('out'); old.inert = true; pane.classList.add('in'); [old, pane].forEach(x => x.classList.toggle('keep', !!same));
-    setTimeout(() => old.remove(), calm() ? 0 : 260);
+    setTimeout(() => old.remove(), calm() ? 0 : 180);
   }
 }
 function bar(spark) {

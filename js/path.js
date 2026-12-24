@@ -164,7 +164,7 @@ function course(go) {
   const pr = panel.getBoundingClientRect(), from = `translate(${r.left - pr.left}px,${r.top - pr.top}px) scale(${(r.width / pr.width).toFixed(4)},${(r.height / pr.height).toFixed(4)})`;
   el.grow = from;
   if (!reduce()) {
-    panel.animate([{ transform: from, opacity: 0, borderRadius: '22px / 180px' }, { opacity: 1, offset: .18 }, { transform: 'none', opacity: 1 }], { duration: 520, easing: 'linear(0,.009,.035 2.1%,.141 4.4%,.723 12.9%,.938 16.7%,1.017,1.049,1.066,1.074 24.3%,1.076,1.074,1.07,1.062 29.9%,1.047 32.8%,1.02 39.6%,1.008 43.1%,.999,.995 51%,.994 53.8%,.995 57.1%,.999 69.8%,1.001 76.9%,1.001 83.8%,1)' });
+    panel.animate([{ transform: from, opacity: 0, borderRadius: '22px / 180px' }, { opacity: 1, offset: .18 }, { transform: 'none', opacity: 1 }], { duration: 360, easing: 'linear(0,.009,.035 2.1%,.141 4.4%,.723 12.9%,.938 16.7%,1.017,1.049,1.066,1.074 24.3%,1.076,1.074,1.07,1.062 29.9%,1.047 32.8%,1.02 39.6%,1.008 43.1%,.999,.995 51%,.994 53.8%,.995 57.1%,.999 69.8%,1.001 76.9%,1.001 83.8%,1)' });
     box.animate([{ opacity: 0 }, { opacity: 0, offset: .2 }, { opacity: 1 }], { duration: 320, easing: 'ease-out' });
   }
 }

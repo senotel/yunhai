@@ -18,8 +18,8 @@ function rest(i, animate) {
   put(x);
   if (!animate || calm() || !cell) return;
   // on the compositor, so drawing the new page cannot make the lens stutter
-  runs = [lens.animate([{ transform: `translate3d(${from}px,0,0)` }, { transform: `translate3d(${x}px,0,0)` }], { duration: 520, easing: 'cubic-bezier(.25,1.2,.35,1)' }),
-    skin.animate([{ transform: `scale(${sx0},${sy0})` }, { transform: `scale(${1 + Math.min(.3, .16 * far)},${1 - Math.min(.1, .05 * far)})`, offset: .26 }, { transform: 'scale(1,1)' }], { duration: 520, easing: 'cubic-bezier(.3,1.35,.5,1)' })];
+  runs = [lens.animate([{ transform: `translate3d(${from}px,0,0)` }, { transform: `translate3d(${x}px,0,0)` }], { duration: 360, easing: 'cubic-bezier(.25,1.2,.35,1)' }),
+    skin.animate([{ transform: `scale(${sx0},${sy0})` }, { transform: `scale(${1 + Math.min(.3, .16 * far)},${1 - Math.min(.1, .05 * far)})`, offset: .26 }, { transform: 'scale(1,1)' }], { duration: 360, easing: 'cubic-bezier(.3,1.35,.5,1)' })];
 }
 // called by the router: the page has changed, by a tap here, a link, the keyboard or the back button
 export function tabAt(i) { if (i < 0 || hold) return; if (!cell) measure(); if (i !== at || !placed) rest(i, placed); placed = true; }

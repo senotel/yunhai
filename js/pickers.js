@@ -58,8 +58,8 @@ export function slideList(root, { rows = '[role=option]', scroller = root } = {}
     if (!r) { lens.hidden = true; placed = false; return; }
     const from = y, s0 = skin.style.transform; lens.hidden = false; size(r); y = ty = r.t; v = lv = L = 0; put();
     if (animate && placed && !calm()) {
-      anim = lens.animate([{ transform: `translate3d(0,${from}px,0)` }, { transform: `translate3d(0,${y}px,0)` }], { duration: 460, easing: 'cubic-bezier(.25,1.2,.35,1)' });
-      skin.animate([{ transform: s0 || 'none' }, { transform: 'scale(1,1)' }], { duration: 460, easing: 'cubic-bezier(.3,1.35,.5,1)' });
+      anim = lens.animate([{ transform: `translate3d(0,${from}px,0)` }, { transform: `translate3d(0,${y}px,0)` }], { duration: 320, easing: 'cubic-bezier(.25,1.2,.35,1)' });
+      skin.animate([{ transform: s0 || 'none' }, { transform: 'scale(1,1)' }], { duration: 320, easing: 'cubic-bezier(.3,1.35,.5,1)' });
     }
     placed = true;
   }

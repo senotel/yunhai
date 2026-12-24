@@ -27,9 +27,9 @@
 .step{min-height:calc(100dvh - 56px - env(safe-area-inset-top));padding:8px 0 132px;display:flex;flex-direction:column;gap:18px}
 .pane.out{position:absolute;inset:0 0 auto;pointer-events:none}
 .pane.out .step>*{animation:s-leave var(--d-fast) var(--ease-in) both}
-.pane.in .step>*{animation:s-arrive .32s var(--ease) .15s backwards}.pane.in .step>:nth-child(2){animation-delay:.18s}.pane.in .step>:nth-child(3){animation-delay:.21s}.pane.in .step>:nth-child(n+4){animation-delay:.24s}
+.pane.in .step>*{animation:s-arrive .22s var(--ease) .05s backwards}.pane.in .step>:nth-child(2){animation-delay:.065s}.pane.in .step>:nth-child(3){animation-delay:.08s}.pane.in .step>:nth-child(n+4){animation-delay:.095s}
 .pane.keep.in .step>.ask:first-child{animation:none}.pane.keep.out .step>.ask:first-child{animation:none;visibility:hidden}
-.pane.out .foot{animation:s-fade var(--d-fast) both reverse}.pane.out .foot.result{animation:s-sink .22s var(--ease-in) both}.pane.in .foot{animation:s-fade var(--d-base) .17s backwards}
+.pane.out .foot{animation:s-fade var(--d-fast) both reverse}.pane.out .foot.result{animation:s-sink .16s var(--ease-in) both}.pane.in .foot{animation:s-fade var(--d-base) .05s backwards}
 @keyframes s-leave{to{transform:translateX(-48px);opacity:0}}@keyframes s-arrive{from{transform:translateX(56px);opacity:0}}@keyframes s-fade{from{opacity:0}}@keyframes s-sink{to{transform:translateY(110%)}}
 @keyframes s-lift{from{transform:translateY(12px);opacity:0}}
 .was{display:flex;align-items:center;gap:6px;font-size:var(--t-sm);font-weight:500;color:var(--bad);margin-bottom:-10px}.was .ic{width:15px;height:15px}
@@ -38,11 +38,11 @@
 .foot{position:fixed;left:50%;translate:-50% 0;bottom:0;z-index:9;width:min(600px,100vw);padding:16px var(--gutter) max(20px,env(safe-area-inset-bottom));display:flex;gap:10px;align-items:center}
 .foot:not(.result)::before{content:"";position:absolute;inset:-22px 0 0;z-index:-1;background:linear-gradient(#0000,light-dark(#e6e6e8,#0b0b0c) 52%);-webkit-mask:linear-gradient(90deg,#0000,#000 20px,#000 calc(100% - 20px),#0000);mask:linear-gradient(90deg,#0000,#000 20px,#000 calc(100% - 20px),#0000)}
 .foot>.btn{flex:1}.foot>.btn.soft:not(:only-child){flex:none;padding:0 16px}.foot .round{width:52px;height:52px;font-size:22px}
-.foot .go:enabled{animation:s-arm var(--d-slow) var(--spring-soft)}@keyframes s-arm{from{transform:scale(.95);opacity:.45}}
+.foot .go:enabled{animation:s-arm .24s var(--spring-soft)}@keyframes s-arm{from{transform:scale(.95);opacity:.45}}
 
 /* ---------- The answer sheet: an opaque wash that rises with some weight. The answer is the biggest thing on it ---------- */
 .foot.yes{--tone:var(--good);--wash:light-dark(#e9f6ee,#15211b)}.foot.no{--tone:var(--bad);--wash:light-dark(#f7f7f8,#1b1b1d)}
-.foot.result{flex-direction:column;align-items:stretch;gap:0;padding:0;max-height:min(68dvh,600px);border-radius:var(--r-xl) var(--r-xl) 0 0;background:var(--wash);box-shadow:inset 0 .5px 0 light-dark(#fff,#ffffff24),var(--sh-4);animation:s-rise .42s var(--ease) both}
+.foot.result{flex-direction:column;align-items:stretch;gap:0;padding:0;max-height:min(68dvh,600px);border-radius:var(--r-xl) var(--r-xl) 0 0;background:var(--wash);box-shadow:inset 0 .5px 0 light-dark(#fff,#ffffff24),var(--sh-4);animation:s-rise .28s var(--ease) both}
 .foot.result::after{content:"";position:absolute;inset:100% 0 -48px;background:var(--wash)}
 @keyframes s-rise{from{transform:translateY(105%)}}
 .res{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:2px var(--gutter)}
@@ -50,10 +50,10 @@
 .foot.result .res{flex:none;max-height:min(calc(68dvh - 116px),484px);transition:height .42s cubic-bezier(.2,1.1,.36,1)}.foot.drag .res{transition:none}.foot.result .rh,.foot.fits .res,.foot.low .res{touch-action:none}.foot.fits .res,.foot.low .res,.foot.drag .res{overflow:hidden}.foot.drag{user-select:none;-webkit-user-select:none}
 .foot.result .full{transition:opacity .25s}.foot.low .full{opacity:0;visibility:hidden;transition:opacity .2s,visibility 0s .2s}
 .rh{display:flex;align-items:center;gap:10px;min-height:44px;color:var(--tone)}
-.rh strong{flex:1;font-size:22px;font-weight:500;letter-spacing:-.025em;line-height:1.15;text-wrap:balance;animation:s-lift .36s var(--ease) .05s backwards}
+.rh strong{flex:1;font-size:22px;font-weight:500;letter-spacing:-.025em;line-height:1.15;text-wrap:balance;animation:s-lift .24s var(--ease) .02s backwards}
 .tick{flex:none;font-size:25px;margin-left:-2px;animation:pop var(--d-slow) var(--spring) .08s backwards}
 .rh .say{color:var(--tone);background:color-mix(in srgb,var(--tone) 13%,#0000)}
-.full{padding:8px 0 6px;animation:s-lift .36s var(--ease) .09s backwards}.full:empty{display:none}
+.full{padding:8px 0 6px;animation:s-lift .24s var(--ease) .04s backwards}.full:empty{display:none}
 .lab{font-size:15px;font-weight:500;color:var(--muted);margin-bottom:10px}
 .fl{display:flex;gap:12px;align-items:flex-start}.fl>div{flex:1}.fl .zh{font-size:calc(22px*var(--z))}.fl.big .zh{font-size:calc(28px*var(--z))}
 .fl .en{color:var(--ink2);margin-top:10px;line-height:1.4}.fl .lit{margin:2px 0 -6px}.fl .say{background:none;margin:-2px -8px 0 0}
@@ -62,7 +62,7 @@
 /* a word with its meaning */
 .gw{display:flex;flex-wrap:wrap;align-items:flex-end;gap:4px 16px}.gw .zh{font-size:calc(32px*var(--z))}.gw p{flex:1 1 9em;font-size:var(--t-md);line-height:1.35;padding-bottom:.3em}.gw+.fl .zh{font-size:calc(20px*var(--z))}
 .full>p:not(.lab){font-size:var(--t-md);line-height:1.5}.full>p b{font-weight:500}p.ans1{font-size:var(--t-lg);line-height:1.35;font-weight:500;letter-spacing:-.015em}p.eq{font:400 calc(30px*var(--z))/1.3 var(--zh)}
-.rf{display:flex;align-items:center;gap:4px;padding:12px var(--gutter) max(20px,env(safe-area-inset-bottom));animation:s-lift .36s var(--ease) .13s backwards}
+.rf{display:flex;align-items:center;gap:4px;padding:12px var(--gutter) max(20px,env(safe-area-inset-bottom));animation:s-lift .24s var(--ease) .06s backwards}
 .rf .go{flex:1;animation:none}.rf .ovr{flex:none;min-height:44px;padding:0 14px;margin-left:-14px;font-size:15px;color:var(--ink2)}
 @media(min-width:700px){.foot.result{bottom:20px;border-radius:var(--r-xl)}.foot.result::after{content:none}.rf{padding-bottom:20px}@keyframes s-rise{from{transform:translateY(calc(100% + 30px))}}@keyframes s-sink{to{transform:translateY(calc(100% + 30px))}}}
 
