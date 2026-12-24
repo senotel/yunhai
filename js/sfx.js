@@ -1,5 +1,4 @@
-// Yunhai's sounds: a real plucked zither (a 16-string dan tranh, cousin of the guzheng, tuned B C# D# F# G#), a wood block, a small
-// singing bowl and a hand bell, all recorded, none made by an oscillator. Why each sound is what it is: docs/sound-research.md.
+// Yunhai's sounds: the "Bright" set, chosen by the owner by ear (24 December 2026). Kenney Interface Sounds, CC0.
 //
 //   sfx('right')            a name from the list below; returns true when a sound was started
 //   sfx('star', { step: 2 })  the second of the three stars; `step` also overrides the ladders of 'right' and 'match'
@@ -11,51 +10,30 @@
 // context or a missing file all end in silence.
 import { state } from './store.js';
 
-// The owner turned down every sound in this file (24 December 2026). Until a new set is chosen all effects are silent; voices and the
-// buzz are not affected. Set to false when the new set is in: the switch in Settings comes back by itself.
-export const SILENT = true;
-const FILE = 'sfx/yunhai.mp3', FIRST = 0.10145;   // FIRST: where the first sound starts, to line up browsers that decode MP3 with a small offset
-// name: [starts at, lasts] in seconds. Written by the build (S/sfx/tools/build.py); do not edit by hand.
-const AT = {
-  drop1: [0.1, 0.1187], drop2: [0.3087, 0.1237], tap1: [0.5224, 0.0938], tap2: [0.7062, 0.0938], tap3: [0.89, 0.0938], tick: [1.0738, 0.0738],
-  match1: [1.2376, 0.5527], match2: [1.8804, 0.6675], match3: [2.6379, 0.6525], match4: [3.3804, 0.6126], match5: [4.083, 0.6076],
-  right1a: [4.7806, 0.8421], right1b: [5.7127, 0.7972], right1c: [6.5999, 0.872], right2: [7.5619, 0.877], right3: [8.5289, 0.882],
-  right4: [9.5009, 0.7922], right5a: [10.3831, 0.8221], right5b: [11.2952, 0.7373], wrong1: [12.1226, 0.5527], wrong2: [12.7653, 0.5178],
-  reveal: [13.3731, 0.418], turn: [13.8812, 0.2634], allmatched: [14.2346, 0.9917], done: [15.3163, 1.2811], medal: [16.6874, 2.3287],
-  perfect: [19.1061, 1.4657], ring: [20.6618, 1.7201], star1: [22.4719, 0.6525], star2: [23.2144, 0.5927], star3: [23.8971, 0.5078],
-  streak: [24.4949, 1.8997], unit: [26.4846, 3.2217], 'b/tap1': [29.7963, 0.0838], 'b/tap2': [29.9701, 0.0838], 'c/tap1': [30.1439, 0.0838],
-  'c/tap2': [30.3177, 0.0888], 'b/match1': [30.4965, 0.5078], 'b/match2': [31.0943, 0.4879], 'b/match3': [31.6722, 0.4031],
-  'b/match4': [32.1653, 0.4829], 'b/match5': [32.7382, 0.4679], 'b/right1': [33.2961, 0.6924], 'b/right2': [34.0786, 0.6525],
-  'b/right3': [34.8211, 0.5877], 'b/right4': [35.4988, 0.6475], 'b/right5': [36.2363, 0.6376], 'b/wrong1': [36.9638, 0.428],
-  'c/match1': [37.4819, 0.6226], 'c/match2': [38.1944, 0.6026], 'c/match3': [38.8871, 0.5777], 'c/match4': [39.5548, 0.5378],
-  'c/match5': [40.1825, 0.5128], 'c/right1': [40.7854, 0.8171], 'c/right2': [41.6925, 0.7872], 'c/right3': [42.5697, 0.7423],
-  'c/right4': [43.402, 0.7024], 'c/right5': [44.1944, 0.6924], 'c/wrong1': [44.9769, 0.5777], 'b/done': [45.6446, 1.0217], 'c/done': [46.7562, 1.1614]
-};
-// Which family plays the five everyday sounds: 'a' zither and wood block, 'b' kalimba and claves, 'c' marimba and bamboo.
-// Everything else is always the zither family. The owner chooses by ear (the listening page), then this is one letter each.
-const PICK = { tap: 'a', right: 'a', wrong: 'a', match: 'a', done: 'a' };
-const alt = (ev, list) => PICK[ev] === 'a' ? list : [...new Set(list.map(n => `${PICK[ev]}/${n.replace(/[ab]$/, '')}`))].filter(n => AT[n]);
-const fam = (ev, names) => Array.isArray(names[0]) ? names.map(l => alt(ev, l)) : alt(ev, names);
+export const SILENT = false;   // true turns every effect off and hides its switch; voices and the buzz are not affected
+const FILE = 'sfx/yunhai.mp3', FIRST = 0.10000;   // FIRST: where the first sound starts, to line up browsers that decode MP3 with a small offset
+// name: [starts at, lasts] in seconds
+const AT = { right1: [0.1, 0.2877], tap1: [0.4877, 0.0116], tap2: [0.5993, 0.0143], tap3: [0.7136, 0.059], wrong1: [0.8727, 0.329], match1: [1.3017, 0.1935], combo1: [1.5952, 0.2389], done1: [1.9341, 0.4854], streak1: [2.5195, 0.5329] };
 // Every event: its takes (one is picked, never the same twice running) or its steps (a ladder), and its buzz on phones that have one.
-// The levels are in the recordings: touches sit 20 dB under the voice, answers 7 to 10, the big moments 3 to 5, so nothing is louder
-// than speech. While a voice speaks everything but the touches steps back a further 14 dB.
+// The levels are in the recordings: touches sit 16 dB under the voice and nothing is louder than speech. While a voice speaks everything
+// but the touches steps back a further 14 dB.
 const EVENTS = {
-  tap:        { takes: fam('tap', ['tap1', 'tap2', 'tap3']), touch: true },                 // a tile picked up, a key, a choice
-  drop:       { takes: ['drop1', 'drop2'], touch: true },                                   // a tile put down or sent back
-  tick:       { takes: ['tick'], touch: true },                                             // the last seconds of a timer
-  turn:       { takes: ['turn'], buzz: 6 },                                                // your turn to speak in a role-play
-  reveal:     { takes: ['reveal'] },                                                       // a new word is shown
-  right:      { steps: fam('right', [['right1a', 'right1b', 'right1c'], ['right2'], ['right3'], ['right4'], ['right5a', 'right5b']]), buzz: 8 },
-  wrong:      { takes: fam('wrong', ['wrong1', 'wrong2']), buzz: [12, 60, 12] },
-  match:      { steps: fam('match', [['match1'], ['match2'], ['match3'], ['match4'], ['match5']]), buzz: 6 },
-  allmatched: { takes: ['allmatched'], buzz: [8, 50, 14] },
-  star:       { steps: [['star1'], ['star2'], ['star3']] },
-  ring:       { takes: ['ring'], buzz: [0, 780, 14] },                                    // starts with the 900 ms sweep; its top note lands as the ring closes
-  done:       { takes: fam('done', ['done']), buzz: 10 },
-  perfect:    { takes: ['perfect'], buzz: [10, 60, 10, 60, 18] },
-  medal:      { takes: ['medal'], buzz: [14, 70, 22] },
-  unit:       { takes: ['unit'], buzz: [0, 800, 16, 70, 26] },
-  streak:     { takes: ['streak'], buzz: [10, 120, 10] }
+  tap:        { takes: ['tap1', 'tap2', 'tap3'], touch: true },                            // a tile picked up, a key, a choice
+  drop:       { takes: ['tap1', 'tap2'], touch: true },                                    // a tile put down or sent back
+  tick:       { takes: ['tap1'], touch: true },                                            // the last seconds of a timer
+  turn:       { takes: ['match1'], buzz: 6 },                                              // your turn to speak in a role-play
+  reveal:     { takes: [] },
+  right:      { steps: [['right1'], ['right1'], ['combo1'], ['right1'], ['right1'], ['combo1']], buzz: 8 },   // every third in a row lifts
+  wrong:      { takes: ['wrong1'], buzz: [12, 60, 12] },
+  match:      { steps: [['match1']], buzz: 6 },
+  allmatched: { takes: ['combo1'], buzz: [8, 50, 14] },
+  star:       { steps: [['match1']] },
+  ring:       { takes: [], buzz: [0, 780, 14] },
+  done:       { takes: ['done1'], buzz: 10 },
+  perfect:    { takes: ['done1'], buzz: [10, 60, 10, 60, 18] },
+  medal:      { takes: ['done1'], buzz: [14, 70, 22] },
+  unit:       { takes: ['streak1'], buzz: [0, 800, 16, 70, 26] },
+  streak:     { takes: ['streak1'], buzz: [10, 120, 10] }
 };
 // Deliberately silent, so there is no entry for them: pressing Check (the answer's own sound follows at once), page and tab
 // changes, scrolling, opening a sheet, typing, and any tile that speaks its word when touched (the voice is the feedback).
@@ -157,7 +135,7 @@ export function sfx(kind, { step, quiet } = {}) {
     if (kind === 'allmatched') ladder.match = 0;
     let names = ev.takes;
     if (ev.steps) {
-      if (kind in ladder) { if (kind === 'match' && t - seen.match > 30000) ladder.match = 0; seen[kind] = t; step ??= ladder[kind] + 1; ladder[kind] = Math.min(step, ev.steps.length); }
+      if (kind in ladder) { if (kind === 'match' && t - seen.match > 30000) ladder.match = 0; seen[kind] = t; step ??= ladder[kind] + 1; ladder[kind] = kind === 'right' && step >= ev.steps.length ? 0 : Math.min(step, ev.steps.length); }
       step = Math.max(1, Math.min(step || 1, ev.steps.length)); names = ev.steps[step - 1];
     }
     if (!quiet && !ev.touch) buzz(ev.buzz);

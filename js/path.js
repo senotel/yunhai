@@ -90,9 +90,6 @@ export function learn() {
   const linked = CSS.supports('animation-timeline: scroll()'), H = () => parseFloat(root.style.getPropertyValue('--H')) || 0;
   const sink = () => { if (!hm.isConnected) return removeEventListener('scroll', sink); const p = H() ? Math.min(1, scrollY / H()) : 1; if (!linked) root.style.setProperty('--p', p); hm.tabIndex = p === 1 ? 0 : -1; };
   addEventListener('scroll', sink, { passive: true }); hm.onclick = () => scrollTo({ top: 0, behavior: reduce() ? 'auto' : 'smooth' }); requestAnimationFrame(sink);
-  // let go half way and it settles to the nearer end
-  const rest = () => { if (!hm.isConnected) return removeEventListener('scrollend', rest); const h = H(), y = scrollY; if (h && y > 1 && y < h - 1 && !reduce()) scrollTo({ top: y < h / 2 ? 0 : h, behavior: 'smooth' }); };
-  addEventListener('scrollend', rest, { passive: true });
   // the pills beside it never give way: when a number grows, the name is measured again
   if (self.ResizeObserver) { const ro = new ResizeObserver(fit); $$('.hud .chip').forEach(c => ro.observe(c)); ro.observe($('.hud')); }
   if ($('.nextsec')) $('.nextsec').onclick = () => go(nx.n);
@@ -144,10 +141,10 @@ function course(go) {
   if ($('.course')) return shutCourse();
   const badge = $('.badge'), r = badge.getBoundingClientRect(), el = document.createElement('div'), full = v => count(v) === NODES.length, got = D.outline.filter(s => s.units.every(full)).length;
   el.className = 'course';
-  el.innerHTML = `<div class="cpanel" role="dialog" aria-label="Course" style="top:${r.bottom + 8}px;left:${r.left}px;max-height:${innerHeight - r.bottom - 116}px"><header><h2>Course</h2><p>HSK 3.0, the new syllabus</p></header>
+  el.innerHTML = `<div class="cpanel" role="dialog" aria-label="Course" style="top:${r.bottom + 8}px;left:${Math.max(12, Math.min(r.left, innerWidth - 12 - Math.min(400, innerWidth - 24)))}px;transform-origin:${r.left + 26 - Math.max(12, Math.min(r.left, innerWidth - 12 - Math.min(400, innerWidth - 24)))}px 0;max-height:${innerHeight - r.bottom - 116}px"><header><h2>Course</h2><p>HSK 3.0, the new syllabus</p></header>
     <button class="lvl" aria-expanded="true"><span><b>HSK level 5</b><small class="num">${got} of ${D.outline.length} units complete · ${D.words.length.toLocaleString()} new words</small></span>${icon('down')}</button>
     <ul class="nodes clist">${D.outline.map(s => { const n = s.units.filter(full).length, all = n === s.units.length; return `<li${s.n === section ? ' class="next"' : ''}><button data-t="${s.n}"${s.n === section ? ' aria-current="true"' : ''}>${thumb(s.pic)}<span><b>${esc(s.en)}</b><small class="num">Unit ${s.n} · ${all ? 'complete' : `${n} of ${s.units.length} chapters`}</small></span>${all ? `<em class="gilt">${icon('medal')}</em>` : s.n === section ? `<em class="at">${icon('check')}</em>` : ''}</button></li>`; }).join('')}</ul>
-    <p class="fine">The other HSK 3.0 levels are not in Yunhai yet.</p></div>`;
+    <p class="fine">More HSK levels are on the way.</p></div>`;
   $('.learn').append(el); badge.setAttribute('aria-expanded', true);
   el.onclick = e => { const b = e.target.closest('[data-t]'), l = e.target.closest('.lvl'); if (l) { const o = l.getAttribute('aria-expanded') !== 'true'; l.setAttribute('aria-expanded', o); $('.clist', el).hidden = !o; } else if (b) { el.remove(); go(+b.dataset.t); } else if (!e.target.closest('.cpanel')) shutCourse(); };
   el.onkeydown = e => { if (e.key === 'Escape') { e.stopPropagation(); shutCourse(); badge.focus(); } };

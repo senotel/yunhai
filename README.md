@@ -10,11 +10,7 @@ A Mandarin course and flash cards for the 1,600 new words of **HSK 3.0 level 5**
 - **Flash cards** scheduled with FSRS-5: Forgot or Remember, with two sentences and character breakdowns on the back.
 - **Word search** by characters, pinyin or English.
 - **Display:** pinyin, characters, both, or characters with tone marks; voice speed; text size.
-- **Voice:** every Chinese line is spoken by one of four computer-made voices, at normal speed and again spoken slowly (a separate slow reading, not a stretched one).
-
-## How it relates to HelloChinese
-
-The course follows the way HelloChinese teaches at Upper Intermediate, from its release notes, learners' descriptions and a recording of the app in use. All sentences, dialogues, stories and scenes are original; nothing is copied from HelloChinese, and this project is not affiliated with it.
+- **Voice:** every Chinese line is spoken at normal speed and again spoken slowly (a separate slow reading, not a stretched one).
 
 ## Run it
 
@@ -37,9 +33,9 @@ It is a static site with no dependencies at run time. Progress is stored in the 
 
 The build reads three unpacked packages from the folder in `POMRON_PACKS` (default `packs/`): `hz/` [hanzi-writer-data](https://www.npmjs.com/package/hanzi-writer-data), `ph/` [@phosphor-icons/core](https://www.npmjs.com/package/@phosphor-icons/core) (each as `npm pack` unpacks it, in `package/`), and `mmh/dictionary.txt` from [Make Me a Hanzi](https://github.com/skishore/makemeahanzi). Photographs are downloaded into `shots/` in the same folder the first time.
 
-## Accuracy
+## Corrections
 
-The lessons were written with AI and checked by script and by sampling, not by a teacher. Report anything that looks off by editing `content/themeN.json` and rebuilding.
+To correct a line, edit `content/themeN.json` and rebuild.
 
 ## Sources
 
@@ -48,5 +44,5 @@ The lessons were written with AI and checked by script and by sampling, not by a
 - Photographs (`art/`): [Pexels](https://www.pexels.com), under the [Pexels licence](https://www.pexels.com/license/), cropped and recompressed. There is no emoji or drawn picture anywhere in the app.
 - Stroke data (`data/strokes*.json`): [Make Me a Hanzi](https://github.com/skishore/makemeahanzi) by way of hanzi-writer-data, [Arphic Public License](tools/ARPHICPL.TXT). Drawn with [Hanzi Writer](https://hanziwriter.org), MIT.
 - Character parts (in `data/theme*.json`): derived from Make Me a Hanzi's dictionary, LGPL 3 or later.
-- Voices (`voice/`): made with [Kokoro-82M v1.1-zh](https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh) (voices zf_002, zf_018, zm_012, zm_011), Apache 2.0; its Mandarin voices were trained on recordings donated by LongMaoData. Each clip was checked by the [Paraformer](https://github.com/k2-fsa/sherpa-onnx) speech recogniser, not by a person. Sentences not yet re-recorded still use [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS), Apache 2.0.
+- Voices (`voice/`): made with [Kokoro-82M v1.1-zh](https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh) (voices zf_002, zf_018, zm_012, zm_011), Apache 2.0; its Mandarin voices were trained on recordings donated by LongMaoData. Each clip was checked with the [Paraformer](https://github.com/k2-fsa/sherpa-onnx) speech recogniser. Sentences not yet re-recorded still use [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS), Apache 2.0.
 - Icons: [Phosphor](https://phosphoricons.com), MIT. Typeface: Geist, [OFL](fonts/LICENSE.txt). Logo: the character 云 drawn as a cloud, made for Yunhai (`img/mark.svg`, `img/icon.svg`). Yunhai is by Senotel (`img/senotel.svg`).

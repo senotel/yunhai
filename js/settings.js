@@ -46,8 +46,10 @@ if (alone && navigator.serviceWorker && (location.protocol === 'https:' || /^(lo
 const sw = (key, on, title, sub = '') => `<li><button data-sw="${key}" role="switch" aria-checked="${on}"><span><b>${title}</b>${sub ? `<small>${sub}</small>` : ''}</span><i class="switch"></i></button></li>`;
 const stepper = (key, v, less, more) => `<div class="step3" data-step="${key}"><button data-c="-5" aria-label="${less}">${icon('minus')}</button><output class="num" aria-live="polite">${v}</output><button data-c="5" aria-label="${more}">${icon('plus')}</button></div>`;
 const LIMIT = { goal: [5, 100], count: [5, 50] };
-const CREDITS = [['Voices', 'Kokoro-82M v1.1-zh, Apache 2.0. Computer-made; each clip was checked by a speech recogniser, not by a person.'], ['Photographs', 'Photographers on Pexels, under the Pexels licence.'], ['Sound effects', 'Recorded instruments, all CC0.'], ['Icons', 'Phosphor, MIT.'], ['Characters', 'Strokes and parts from Make Me a Hanzi (Arphic and LGPL licences), drawn with Hanzi Writer, MIT.'], ['Dictionary', 'CC-CEDICT, CC BY-SA 4.0.'], ['Word list', 'HSK 3.0 level 5, from harukicoder/hsk30, MIT.'], ['Review timing', 'FSRS-5, with its published weights.'], ['Type', 'Geist, OFL.']];
-export function settings() {
+const CREDITS = [['Voices', 'Kokoro-82M v1.1-zh, Apache 2.0.'], ['Photographs', 'Photographers on Pexels, under the Pexels licence.'], ['Sound effects', 'Kenney Interface Sounds, CC0.'], ['Icons', 'Phosphor, MIT.'], ['Characters', 'Strokes and parts from Make Me a Hanzi (Arphic and LGPL licences), drawn with Hanzi Writer, MIT.'], ['Dictionary', 'CC-CEDICT, CC BY-SA 4.0.'], ['Word list', 'HSK 3.0 level 5, from harukicoder/hsk30, MIT.'], ['Review timing', 'FSRS-5, with its published weights.'], ['Type', 'Geist, OFL.']];
+export function settings(sub) {
+  if (sub === 'more') return more();
+  if (sub === 'licences') return licences();
   const o = state.opt;
   main.innerHTML = `<div class="page subp set">${top('Settings')}
     <div class="cols"><div class="col">
@@ -63,13 +65,9 @@ export function settings() {
     <h3 class="grp">Display and sound</h3>${displayPanel()}
     </div><div class="col"><h3>Appearance</h3>${seg('Appearance', 'theme', [['auto', 'Automatic'], ['light', 'Light'], ['dark', 'Dark']], o.theme || 'auto')}
     <ul class="nodes below">${sw('calm', !!o.calm, 'Reduce motion', 'Things appear in place instead of gliding and springing.')}${sw('fest', o.fest !== false, 'Seasonal look', self.Yunhai?.name() ? `Now: ${self.Yunhai.name()}. A few accents and the light change with festivals and seasons.` : 'A few accents and the light change with festivals and seasons.')}</ul>
-    <h3>Your data</h3>
-    <ul class="nodes"><li><button class="dexp"><i class="sq">${icon('lock')}</i><span><b>Copy a backup</b><small>All progress as a piece of text to keep somewhere safe.</small></span></button></li>
-      <li><button class="dimp"><i class="sq">${icon('redo')}</i><span><b>Restore a backup</b><small>Adds to what is here. Nothing is erased.</small></span>${icon('right')}</button></li>
-      <li><button class="dera"><i class="sq">${icon('trash')}</i><span><b class="danger">Erase all progress</b><small>Lessons, cards, streak and your sets. Settings stay.</small></span></button></li></ul>
     <ul class="nodes inst"${offer ? '' : ' hidden'}><li><button class="doinst"><i class="ymk"></i><span><b>Install Yunhai</b><small>Puts it on your home screen with its own icon. It opens without a connection.</small></span></button></li></ul>
-    <h3>About</h3><div class="about"><i class="ymk"></i><span><b>Yunhai <span lang="zh-Hans">云海</span></b><small><img src="img/senotel.svg" alt="">by Senotel</small></span></div><p class="fine">Yunhai teaches the 1,600 new words of HSK 3.0 level 5 (November 2025 syllabus). Its lessons were written by AI and haven’t been checked by a teacher, and its voices are computer-made. Yunhai is independent and isn’t connected with HelloChinese.</p>
-    <ul class="nodes creds">${CREDITS.map(([a, b]) => `<li><div><span><b>${a}</b><small>${b}</small></span></div></li>`).join('')}</ul></div></div></div>`;
+    <ul class="nodes"><li><a href="#settings.more"><i class="sq">${icon('info')}</i><span><b>More</b></span>${icon('right')}</a></li></ul>
+    <div class="about"><i class="ymk"></i><span><b>Yunhai <span lang="zh-Hans">云海</span></b><small><img src="img/senotel.svg" alt="">by Senotel</small></span></div></div></div></div>`;
   const page = $('.set');
   let nameT; $('#pname').oninput = e => { clearTimeout(nameT); const v = e.target.value; $('.prof .avatar').innerHTML = v.trim() ? esc([...v.trim()][0].toUpperCase()) : icon('user'); nameT = setTimeout(() => setOption('name', v.trim()), 300); };
   $('#pname').onkeydown = e => { if (e.key === 'Enter') e.target.blur(); };
@@ -86,13 +84,24 @@ export function settings() {
     modeSheet(() => { $('.smode em').textContent = modeName(); });
   };
   $('.doinst').onclick = async () => { if (!offer) return; offer.prompt(); try { await offer.userChoice; } catch { /* dismissed */ } offer = null; $('.inst').hidden = true; };
+}
+/* deeper pages: a copy of one's progress, and the licences the open material asks to be named under */
+function more() {
+  main.innerHTML = `<div class="page subp set">${top('More', { back: '#settings' })}
+    <ul class="nodes"><li><button class="dexp"><i class="sq">${icon('lock')}</i><span><b>Copy a backup</b><small>All progress as a piece of text to keep somewhere safe.</small></span></button></li>
+      <li><button class="dimp"><i class="sq">${icon('redo')}</i><span><b>Restore a backup</b><small>Adds to what is here. Nothing is erased.</small></span>${icon('right')}</button></li>
+      <li><button class="dera"><i class="sq">${icon('trash')}</i><span><b class="danger">Erase all progress</b><small>Lessons, cards, streak and your sets. Settings stay.</small></span></button></li></ul>
+    <ul class="nodes"><li><a href="#settings.licences"><span><b>Licences</b></span>${icon('right')}</a></li></ul></div>`;
   $('.dexp').onclick = async () => { const code = exportCode(); try { await navigator.clipboard.writeText(code); toast('Backup copied'); } catch { backupSheet(code); } };
   $('.dimp').onclick = () => backupSheet();
   $('.dera').onclick = async () => {
     if (!await ask({ title: 'Erase all progress?', text: 'Finished stops, card memory, your streak, starred words and your own sets will be removed, here and wherever this account is signed in.', yes: 'Erase', danger: true })) return;
-    const keep = exportCode(); eraseAll(); ownCards(); settings();
-    snack('Progress erased', () => { importCode(keep); ownCards(); settings(); toast('Progress restored'); });
+    const keep = exportCode(); eraseAll(); ownCards(); more();
+    snack('Progress erased', () => { importCode(keep); ownCards(); more(); toast('Progress restored'); });
   };
+}
+function licences() {
+  main.innerHTML = `<div class="page subp set">${top('Licences', { back: '#settings.more' })}<ul class="nodes creds">${CREDITS.map(([a, b]) => `<li><div><span><b>${a}</b><small>${b}</small></span></div></li>`).join('')}</ul></div>`;
 }
 // Shown when copying is blocked (the text is selected to copy by hand), and for pasting a backup in.
 function backupSheet(code = '') {

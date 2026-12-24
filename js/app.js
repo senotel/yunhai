@@ -47,6 +47,7 @@ function onBack() {
   const c = $('.course:not(.bye)'); if (c) { c.click(); return 'stay'; }
   if (document.body.classList.contains('playing')) return deckBack() || backOut();
   if (page === 'tools' && key !== 'tools') return key.split('.').slice(0, -1).join('.');   // tools.china.pay, tools.china, tools
+  if (page === 'settings' && key !== 'settings') return key === 'settings.licences' ? 'settings.more' : 'settings';
   return UP[page] || (page === 'streak' || page === 'xp' ? (tab === 'learn' ? 'learn' : tab) : 'learn');
 }
 const layered = () => $('#sheet').open || !$('#pop').hidden || !!$('.course:not(.bye)') || document.body.classList.contains('playing');

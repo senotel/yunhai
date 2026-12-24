@@ -340,7 +340,7 @@
    "first_win": "the guess: answered within ten seconds of opening",
    "handwriting": "1 word",
    "hook": "Ends by showing the first line of the next stop.",
-   "hellochinese": "stays: 4 words, one new thing per sentence, closed set of sentences, pattern drill with model. changes: the new word is marked and glossed at first sight; one handwritten word."
+   "reference-app": "stays: 4 words, one new thing per sentence, closed set of sentences, pattern drill with model. changes: the new word is marked and glossed at first sight; one handwritten word."
   },
   "listening": {
    "name": "Listening",
@@ -371,7 +371,7 @@
    ],
    "handwriting": "none",
    "hook": "The exchange heard here is the one built at Sentences.",
-   "hellochinese": "new: HelloChinese mixes listening into Learn; a stop of its own makes sound the only cue."
+   "reference-app": "new: the reference app mixes listening into Learn; a stop of its own makes sound the only cue."
   },
   "characters": {
    "name": "Characters",
@@ -402,7 +402,7 @@
    ],
    "handwriting": "4 characters",
    "hook": "Its four characters return by hand in the next chapter's first pit stop.",
-   "hellochinese": "Yunhai's own; the owner's favourite. HelloChinese has a separate character course."
+   "reference-app": "Yunhai's own; the owner's favourite. the reference app has a separate character course."
   },
   "sentences": {
    "name": "Sentences",
@@ -425,7 +425,7 @@
    ],
    "handwriting": "none",
    "hook": "Next is a mixed review: everything so far, no score.",
-   "hellochinese": "stays: this is HelloChinese's Practice stop, production after recognition."
+   "reference-app": "stays: this is the reference app's Practice stop, production after recognition."
   },
   "pit_stop": {
    "name": "Pit stop",
@@ -452,7 +452,7 @@
    ],
    "handwriting": "1 word",
    "hook": "\"Good place to stop for today\" with the count of words that are now on the schedule.",
-   "hellochinese": "stays: review stop with ear-first matching and no score. changes: look-alikes are matched against each other only once both are known."
+   "reference-app": "stays: review stop with ear-first matching and no score. changes: look-alikes are matched against each other only once both are known."
   },
   "teacher_talk": {
    "name": "Teacher talk",
@@ -479,7 +479,7 @@
    ],
    "handwriting": "none",
    "hook": "The note's title is a question; the answer is the stop.",
-   "hellochinese": "changes: HelloChinese puts notes behind a button; here it is the place look-alike words are finally compared."
+   "reference-app": "changes: the reference app puts notes behind a button; here it is the place look-alike words are finally compared."
   },
   "writing": {
    "name": "Writing",
@@ -502,7 +502,7 @@
    ],
    "handwriting": "5 or 6 words",
    "hook": "Shows the handwritten words side by side when done.",
-   "hellochinese": "changes: today's stop is choosing characters from a keypad, which is spelling. Real handwriting takes half; typing by pinyin takes the other half."
+   "reference-app": "changes: today's stop is choosing characters from a keypad, which is spelling. Real handwriting takes half; typing by pinyin takes the other half."
   },
   "replies": {
    "name": "Replies",
@@ -533,7 +533,7 @@
    ],
    "handwriting": "none",
    "hook": "The last reply is the first line of the role-play.",
-   "hellochinese": "stays: chat reply items, grouped into one stop."
+   "reference-app": "stays: chat reply items, grouped into one stop."
   },
   "pictures": {
    "name": "Pictures",
@@ -552,7 +552,7 @@
    ],
    "handwriting": "none",
    "hook": "The last photograph is the scene of the role-play.",
-   "hellochinese": "changes: pictures first carry meaning, then are the only cue; here the second job gets its own stop."
+   "reference-app": "changes: pictures first carry meaning, then are the only cue; here the second job gets its own stop."
   },
   "role_play": {
    "name": "Role-play",
@@ -579,7 +579,7 @@
    ],
    "handwriting": "none",
    "hook": "The conversation is the scene just before the story.",
-   "hellochinese": "stays: the Apply stop, a role-play of six learner turns with a read-back."
+   "reference-app": "stays: the Apply stop, a role-play of six learner turns with a read-back."
   },
   "speaking": {
    "name": "Speaking",
@@ -598,7 +598,7 @@
    ],
    "handwriting": "none",
    "hook": "Without a microphone: repeat after the model and mark yourself.",
-   "hellochinese": "changes: recall first, model second (imitation alone is weaker)."
+   "reference-app": "changes: recall first, model second (imitation alone is weaker)."
   },
   "story": {
    "name": "Story",
@@ -625,7 +625,7 @@
    ],
    "handwriting": "none",
    "hook": "Ends on an open question. The next chapter's first screen answers it in one line.",
-   "hellochinese": "new for a main course: a serial story with a recurring cast."
+   "reference-app": "new for a main course: a serial story with a recurring cast."
   },
   "recall_check": {
    "name": "Recall check",
@@ -640,7 +640,7 @@
    ],
    "handwriting": "none",
    "hook": "Shows the chapter goal as done (\"You can now ...\") and the date the first words are due.",
-   "hellochinese": "changes: HelloChinese ends a chapter with a score; here it ends with the words placed on the schedule."
+   "reference-app": "changes: the reference app ends a chapter with a score; here it ends with the words placed on the schedule."
   }
  },
  "sittings": [
@@ -701,7 +701,7 @@
    "minutes": 9
   }
  ],
- "hellochinese": {
+ "reference-app": {
   "stays": [
    "A chapter is a road of short stops, each whole in itself",
    "Four or five new words to a Learn stop, each met from several sides",

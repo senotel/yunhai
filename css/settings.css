@@ -21,3 +21,5 @@
 .inbox .blank{padding:44px 8px 20px}
 .nt-from.dim{opacity:.45;pointer-events:none}.nt-from output{min-width:58px}
 .note2{margin:12px 6px 0}
+
+.set .nodes + .nodes{margin-top:12px}.set .nodes + .about{margin-top:24px}

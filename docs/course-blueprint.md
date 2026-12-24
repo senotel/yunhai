@@ -296,7 +296,7 @@ About 6 of a chapter's 52 minutes, so 10 to 12 per cent. Never in the first meet
 
 **The Characters stop is kept exactly as it is.** The owner likes it, and it is the standard for all handwriting in the course: parts first, then the whole, guidance that fades, a stroke-by-stroke check. What changes is only where it is offered: in every chapter (today 6 chapters have none and 27 have fewer than four characters), opening after the second pit stop, when every word of the chapter has been met.
 
-## 5. What stays from HelloChinese, what changes, what goes
+## 5. What stays from the reference app, what changes, what goes
 
 | Stays | Why |
 |---|---|
@@ -514,7 +514,7 @@ The present course holds about 10,600 sentences, 96 story episodes, 192 dialogue
 | Voices | Per VOICE's work | All lines re-cast to the nine |
 | Exam prep, Fluency, Travel, festivals | Vocabulary and cast | Everything else |
 
-Nothing is copied from HelloChinese or from any textbook: only structure. All Chinese still needs a teacher's read.
+Nothing is copied from the reference app or from any textbook: only structure. All Chinese still needs a teacher's read.
 
 ## 11. Saved progress
 
@@ -781,6 +781,50 @@ End: "You can now name your mother's side of the family, welcome someone warmly 
 - Data for the four characters (parts and stroke data; 姥, 婆, 握 and 烈 are all in common stroke sets).
 - Per-sentence glosses for 鼓掌 and 显得 in the story, and a check of every literal view in the chapter.
 - Nothing else: photographs, story, teacher talks, most sentences and chats are in the app.
+
+### Lessons from chapter 1
+
+Chapter 1 was built from this section on 24 December 2026. What the next builder should know:
+
+**How to switch a chapter on.** Check its sentences against the new groups, then add its id to `PLANNED` in `tools/build.py`. The build then takes the four word groups, the handwritten word of each group, the moved words and the four characters from `content/plan.json`. A chapter that is not in the list is built exactly as before; compare `data/` before and after to be sure.
+
+**New optional fields.**
+
+| Where | Field | Meaning |
+|---|---|---|
+| word, `content/themeN.json` | `s2`, `e2` | The second sentence written for this word. Without it the build looks for a line in the chapter |
+| dialogue lesson, same file | `me`, and on that person's lines `cue`, `how`, `x` | The learner's part. `how` is `pick` (give two wrong lines in `x`) or `build` |
+| chat, `content/chats/themeN.json` | `h` | 0 for the first half, 1 for the second. The first two chats with `h` 0 are the ones heard at Listening |
+| caption, `content/photos/themeN.json` | `no` | Chapter words that would also be right for the photograph |
+| opening, `content/units/themeN.json` | `last` | Inside `lead`: the "Last time:" line. Keep it to two short lines, or it slides under the button |
+| chapter, `content/units/themeN.json` | `chars` | `kin`: known characters with the same sound part. `split`: the two parts, where the character data calls a character a picture (姥); add `bg`, a few English words, when the second part does not give the sound (称, 妇) |
+
+**What this blueprint had wrong.**
+- Moved words must be taught at the next stop opened, not at the next pit stop: Listening and Sentences come first and would test them untaught.
+- A character's sound part is not a relative (老 for 姥, 屋 for 握): the question would show its own answer. Only 烈 has one here (例), so three of the four characters have no relative question. That is normal.
+- A wrong choice must not fit the second sentence either, because later stops reuse it. 老师 and 邻居 both fit 去＿＿家的火车票买到了吗？, and 紧张 already stands in the sentence of 亲切.
+- Wrong words for a photograph: 新郎 and 亲人 are both in the wedding picture, 拥抱 is in the picture for 宝贝.
+- The guess before a new word is gone: the owner wants every word taught before it is asked.
+- The Writing stop is handwriting only (three characters in four stages, then a whole word). Typing is in the pit stops and Replies.
+- Items are chosen by `js/exercises.js`, not written one by one. A builder decides the words, sentences, chats and wrong choices; the order inside a stop differs each time.
+
+**From chapter 2.**
+- 称 and 妇 are the only characters in the plan with no sound part. The plan's relatives for them (你, 扫) are not relatives in sound: leave them out.
+- "Returning words" in the plan are counted loosely. Chapter 2 had only five of chapter 1's nineteen words in its texts, not eighteen. Put them in the new second sentences.
+- Many old wrong choices are words from later chapters. Replace them with known words.
+- A line built from tiles must have one right order. 您慢点儿，我扶着您吧 can be said both ways round, so it is picked, not built.
+
+**How to check a chapter.** Print every step that `stepsFor` makes for it and read them as a learner: that found two questions with two right answers which no test had caught. Read the sense of every word in every sentence: that found seven wrong literal meanings (for example 味道 as "taste" for a smell). Count the words: 迎 came up only eight times until one situation was reworded.
+
+**Sound.** A new sentence has no recording. The app then uses the phone's own Chinese voice, and where there is none it stays silent, so a new chat at Listening cannot be answered. Change recorded sentences only for a reason, and list what is new.
+
+From chapter 4:
+
+- Every wrong chat reply and every dialogue or story question gets its English and its reason in `content/answers.json`, found by the exact Chinese text. A changed line needs a new entry.
+- Every wrong role-play line gets `why` beside `s` and `e`.
+- Photographs that could share a caption (two people clinking cups, two people talking) go in different sets, because a set is also the list of choices.
+- A chapter's own `split` wins over the character data, for characters whose sound part is doubtful.
+- 14 to 17 items means answers. Word cards, the opening and the grammar note do not count.
 
 ## 14. Open points
 

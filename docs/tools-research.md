@@ -7,7 +7,7 @@ How to read it: **Confirmed** means a public page said so today (store listing, 
 were closed to this session: `www.fluentu.com`, `www.alllanguageresources.com`, `blog.duolingo.com`. Methods were studied;
 no art, text or name was copied.
 
-## HelloChinese outside its lessons
+## the reference app outside its lessons
 
 | Tool | How it works | Status |
 |---|---|---|

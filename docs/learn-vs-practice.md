@@ -1,4 +1,4 @@
-# Learn against Practice: what two recordings of HelloChinese show
+# Learn against Practice: what two recordings of the reference app show
 
 Written 23 December 2026. Source: two screen recordings by the owner, 142 seconds and 407 seconds (the second was recorded at double speed and slowed back to real time), both with sound. Times below are seconds into each recording: **B** is the shorter one, **A** the longer one. The raw log and the speech transcript are kept outside the repository.
 
@@ -198,10 +198,10 @@ Read for this section: `docs/retention-research.md`, `js/exercises.js`, `js/play
 
 ### What Pomron already does as well or better
 
-- **A memory schedule.** Older words come back because they are due, and every graded recall is reported. Nothing in the recordings shows HelloChinese doing this inside a stop.
+- **A memory schedule.** Older words come back because they are due, and every graded recall is reported. Nothing in the recordings shows the reference app doing this inside a stop.
 - **Missed steps return** at the end of the stop with the choices moved. In the role-play the missed turn was shown and left.
-- **Typing and handwriting.** HelloChinese never asked for more than tapping tiles.
-- **Near-twins are kept apart** until both are known. HelloChinese did the same in Learn; Pomron enforces it in code.
+- **Typing and handwriting.** the reference app never asked for more than tapping tiles.
+- **Near-twins are kept apart** until both are known. the reference app did the same in Learn; Pomron enforces it in code.
 - **Each stop has its own job** across 17 stops, where the recordings show Learn and Practice pairs repeated.
 - **A word page with a photograph, a slow-speed button and a star** when a word is first met.
 - **Sound-tile matching that joins into rows** at the end is already there, as are the answer sheet, the literal translation, the hint before a chat line, pinyin that fades, and a place kept when a stop is left.
@@ -220,7 +220,7 @@ Research: agrees. Recall beats imitation and reading. It changes stop 14 of the 
 Evidence: B 25 s, 37 s, 78 s. Pomron's `meaning` step is word-level only, and its sentence steps are gap-fill and build. There is no step where the learner must read a whole new sentence closely.
 Change: a `gist` step in both directions. Chinese with sound to four English sentences; English to four Chinese sentences. Wrong choices are the other example sentences of the same lesson and its grammar note, chosen to share the most words with the answer. One of each per lesson, placed before the sentence is built.
 Files: `js/exercises.js` (`plan`, lesson branch; a `gist` builder beside `cloze`), `js/player.js`.
-Research: partly disagrees. The research file says to vary sentences and never ask the same form of the same item twice. HelloChinese recycles eight sentences hard. Keep Pomron's rule for what is *asked*; let a sentence appear as a wrong choice before it is asked, which is exposure, not a repeat.
+Research: partly disagrees. The research file says to vary sentences and never ask the same form of the same item twice. the reference app recycles eight sentences hard. Keep Pomron's rule for what is *asked*; let a sentence appear as a wrong choice before it is asked, which is exposure, not a repeat.
 
 **3. Read before build, inside the lesson and across the pair.**
 Evidence: the longest sentence was read at B 78 s and built at B 116 s; the first Practice sentence had been a wrong choice at B 37 s.
@@ -262,7 +262,7 @@ Research: agrees with the "thin words" finding, applied to patterns.
 Evidence: the path bubble's Redo counter and gold level (B 0 s, A 195 s). The owner redid a stop at once; the research file says same-day repeats add little.
 Change: the bubble of a finished stop shows "Again 1 of 2". The second run counts toward the medal only from the next day on, and is rebuilt with the stop's words in new sentences (`more`) so it is not the same run.
 Files: `js/path.js` (bubble), `js/progress.js`, `js/player.js` (`finish`).
-Research: disagrees with HelloChinese allowing it at once; agrees with the idea.
+Research: disagrees with the reference app allowing it at once; agrees with the idea.
 
 **10. A review stop between chapters.**
 Evidence: the pit stop unit at A 4 s and A 395 s.
@@ -278,7 +278,7 @@ Research: agrees (bring back what is due; lessons and cards share one schedule).
 
 ### Where the recordings and the research pull apart
 
-| HelloChinese does | Research file says | Take |
+| the reference app does | Research file says | Take |
 |---|---|---|
 | Recycles 8 sentences through a stop | Vary sentences | Recycle inside a stop, vary across stops |
 | Review is half matching | Recognition is the weakest recall | Use matching by ear, keep it to a quarter |

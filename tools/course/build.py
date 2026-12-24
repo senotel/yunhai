@@ -89,7 +89,7 @@ plan = dict(
                 order='by real situations; the official list is alphabetical and no official level 5 textbook was published by 17 December 2026 (docs/course-research.md, section 6). Each word carries its official number so the course can be compared with a textbook order later.',
                 head_start=dict(known=2000, total=3600, reason='You already know 2,000 of the 3,600 words up to level 5.'),
                 finale=dict(id='finale', en='The last cup', purpose='Three review sittings and the last scene of the story; brings back the words of the last eight chapters.', brings_back=fin)),
-    rules=RULES, paces=PACES, stop_types=STOP_TYPES, sittings=SITTINGS, hellochinese=HELLO, cast=CAST, narrator=NARRATOR,
+    rules=RULES, paces=PACES, stop_types=STOP_TYPES, sittings=SITTINGS, reference-app=HELLO, cast=CAST, narrator=NARRATOR,
     units=units, chapters=chapters, words=sorted(words.values(), key=lambda w: w['official']),
     calendar=CALENDAR, other_courses=OTHER, progress=MAPPING)
 json.dump(plan, open('content/plan.json', 'w'), ensure_ascii=False, indent=1)

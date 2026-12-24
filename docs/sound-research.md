@@ -3,6 +3,10 @@
 24 December 2026. Written by the sound agent for round 3. The owner's words: the current effects "sound ai"; "extensive research on how to
 reward people through sound alone and keep people hooked with just sound".
 
+> **Status, later on 24 December 2026.** The owner listened to the set described in sections 3 to 6 (zither, kalimba, marimba) and rejected
+> all of it. The research in section 2 stands; the set does not. Round 2 offers five ready-made interface sound sets to choose from by ear
+> (SND01, SND02, SND03, Kenney Interface Sounds, UI SFX "soft"). Sections 3 to 6 are kept only as a record of what was tried.
+
 Honest limits first. Nobody on the team can hear. Everything below about level, tuning, timing, clicks and masking was measured; whether
 the set is *pleasant* is for the owner's ears, on the listening page. Sources marked (opened) were read or confirmed by search in this
 session; the rest are cited from the literature as known and were not re-opened, so check them before quoting them anywhere public.
@@ -94,7 +98,7 @@ not an achievement; sound there turns into noise within a day), scrolling, sheet
 - *Duolingo*: a rising, bright correct chime; a soft descending tone for wrong; a short fanfare at lesson end; the same chime is reused
   in notifications, so the cue itself calls people back. Their design lead's line in Apple's "Behind the Design" (opened): "we're not an
   education company. We're a fun and motivation company." Third-party descriptions only; Duolingo has not published its sound design.
-- *HelloChinese*: nothing published. From use: a small set (right, wrong, finish), voice always in front.
+- *the reference app*: nothing published. From use: a small set (right, wrong, finish), voice always in front.
 - *Headspace*: a dedicated audio team (Scott Sorenson, interviewed by Native Instruments, found by search); soft attacks, long tails, few
   sounds, a lot of silence. The lesson for us is the streak sound: calm, not triumphant.
 - *Games*: several takes per frequent sound chosen at random without immediate repeats; a pitch ladder for combos; the biggest sound

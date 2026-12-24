@@ -41,7 +41,7 @@ What it changes: (a) the new word is marked (`.tok.mark`) in every sentence wher
 - No study found gives a best number of new words per session. Splitting a list into small sets does not help by itself; spacing does (Nakata and Webb, 2016, from the earlier file).
 - More recalls in one sitting have fast-falling returns (Nakata, 2017, earlier file). So a stop should touch each new word about three to five times and stop.
 - The practical limit is the review load. By the app's own schedule a word needs about six reviews in its first year at 90%. Anki's manual warns that 20 new cards a day builds to about 200 reviews a day in the early weeks; that is a rule of thumb from a tool's documentation, not a study.
-- HelloChinese's Learn stop taught 4 words in 14 items in 2 minutes 11 seconds (the owner's recording, `learn-vs-practice.md`).
+- the reference app's Learn stop taught 4 words in 14 items in 2 minutes 11 seconds (the owner's recording, `learn-vs-practice.md`).
 
 Rating: weak for any exact number; strong that load, not set size, is the constraint.
 
@@ -110,7 +110,7 @@ What it changes: each stop opens with a question the stop answers (the "lead" li
 
 ### 3.3 Variety and pace inside a stop
 
-- HelloChinese's stops never repeat an item type more than twice running and average about 9 seconds an item (the owner's recordings).
+- the reference app's stops never repeat an item type more than twice running and average about 9 seconds an item (the owner's recordings).
 - Mixed question formats did best in the big review of practice testing (Adesope and others, 2017, earlier file).
 - No controlled study of within-session variety in language apps was found.
 
@@ -167,7 +167,7 @@ Nothing reliable was found for language apps beyond company claims, and the one 
 ### 3.8 What other apps have published
 
 - Duolingo: as above (streaks, notifications, Stories, a personal difficulty model called Birdbrain with no published engagement result I could confirm, and a memory model in the earlier file).
-- HelloChinese: no published research was found. What is known comes from the owner's two recordings (`learn-vs-practice.md`).
+- the reference app: no published research was found. What is known comes from the owner's two recordings (`learn-vs-practice.md`).
 - Babbel and Busuu: efficacy studies exist; none found on attention or session design.
 
 ## 4. Showing 1,600 words without frightening anyone
@@ -257,7 +257,7 @@ Festival dates for the holiday courses (2027, several calendars agree): New Year
 
 - The official syllabus PDF, the test body's exam pages and the publisher's series page: hosts refused. The level 5 grammar list (70 points), topic list and handwriting list were therefore not read. The plan keeps the present grammar patterns and marks them "to be matched to the official 70".
 - Any study of alphabetical teaching order, of session length in language apps, of serial stories in language apps, or of variable rewards in short video.
-- Any research published by HelloChinese.
+- Any research published by the reference app.
 - Effect sizes for "Save Your Strokes", the Mogavi study's findings, and the Koo and Fishbach paper itself.
 - Nearly all memory studies use students over days or weeks. Nothing here follows adults past HSK 4 for a year.
 - The Chinese in the course has still not been checked by a teacher.
