@@ -206,7 +206,7 @@ export function pickDate({ value = '', min = '2020-01-01', max = '2099-12-31', t
   const tr = tracker();
   view.addEventListener('pointerdown', e => {
     if (!e.isPrimary || e.button) return; W = view.offsetWidth; moved = false;
-    sw = { id: e.pointerId, x0: e.clientX, y0: e.clientY, on: false, base: dx }; tr.clear();
+    sw = { id: e.pointerId, x0: e.clientX, y0: e.clientY, on: false, base: dx }; tr.clear(); tr.add(e.clientX);
     if (run) { run.stop(); run = null; sw.on = true; moved = true; try { view.setPointerCapture(e.pointerId); } catch { /* fine */ } }
   });
   view.addEventListener('pointermove', e => {

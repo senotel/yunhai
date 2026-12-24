@@ -11,8 +11,9 @@ import { loadLex } from './cloud-lex.js';
 import { zline, dialHTML, dial, copy, PUNCT } from './cloud-ui.js';
 import { dictionaryPage } from './cloud-dict.js';
 import { analyzerPage } from './cloud-analyzer.js';
+import { explorerPage } from './cloud-explorer.js';
 
-const SUB = { dictionary: dictionaryPage, analyzer: analyzerPage };   // the other tools
+const SUB = { dictionary: dictionaryPage, analyzer: analyzerPage, explorer: explorerPage };   // the other tools
 const mline = id => MODES.find(m => m[0] === id)?.[2] || '';
 const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
 // swap what a box shows so that the new content rises into place

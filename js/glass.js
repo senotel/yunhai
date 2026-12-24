@@ -37,3 +37,5 @@ const ro = lens && new ResizeObserver(es => es.forEach(({ target: el }) => {
 export function glass(root = document) { if (lens) root.querySelectorAll(WHICH).forEach(el => ro.observe(el)); }
 // lessons redraw their buttons as you answer
 if (lens) new MutationObserver(ms => { for (const m of ms) for (const x of m.addedNodes) if (x.nodeType === 1) { if (x.matches(WHICH)) ro.observe(x); glass(x); } }).observe(document.querySelector('#main'), { childList: true, subtree: true });
+// the light that lives in the glass under a finger
+import './touch-light.js';

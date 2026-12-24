@@ -5,6 +5,7 @@
 // and type in the DOM, scrubbed by the same clock so that holding a finger down freezes every part of the picture at once.
 // Clock: BEAT = 0.5 s (120 beats a minute). Every cue below sits on a beat, so music can be laid under it later.
 import { nextOpens, markSeen } from './replay-data.js';
+import { sfx } from './sfx.js';
 export const BEAT = .5;
 const MARK = ['M22.5 12H41.5', 'M6 26H58', 'M31 26L16.29 47.85Q13.5 52 18.5 52H47A8 8 0 1 0 41.97 37.78A9 9 0 0 0 27.24 31.58'];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -18,7 +19,7 @@ const ring = (p, at) => `<svg viewBox="0 0 120 120" aria-hidden="true"><circle c
 /* ---------- the scenes: what is said, and for how many seconds (always whole beats) ---------- */
 export function scenes(s) {
   const m = s.month, list = [];
-  list.push({ id: 'title', dur: 7, html: `${mark(.5)}${a(2.5, 'Yunhai Replay', 'yr-over')}${a(3, esc(m), 'yr-title', 'h2')}${a(3.5, s.year, 'yr-year num')}${a(5, 'Tap to move on. Hold to pause.', 'yr-hint')}` });
+  list.push({ id: 'title', dur: 7, html: `${mark(.5)}${a(2.5, 'Yunhai Replay', 'yr-over')}${a(3, esc(m), 'yr-title trk', 'h2')}${a(3.5, s.year, 'yr-year num')}${a(5, 'Tap to move on. Hold to pause.', 'yr-hint')}` });
   list.push({ id: 'words', dur: 7, fall: s.words, html: `${a(.5, `In ${esc(m)} you met`, 'yr-over')}<div class="yr-gap" role="img" aria-label="${s.words}"></div>${a(3.5, s.words === 1 ? 'new word' : 'new words', 'yr-big2')}${a(4.5, `${s.stops.toLocaleString()} ${s.stops === 1 ? 'stop' : 'stops'} finished along the way`, 'yr-sub num')}` });
   if (s.list.length >= 6) list.push({ id: 'stream', dur: 6, stream: 1, html: `${a(.5, 'Some of them', 'yr-over ytop')}${a(4, 'Each one is yours now.', 'yr-sub ylow')}` });
   const bd = s.best, max = Math.max(1, ...s.per.map(p => p[1]));
@@ -38,7 +39,10 @@ export function scenes(s) {
     <div class="yr-dots" aria-hidden="true">${s.per.map(([, v], i) => `<i class="a ydot${v > 0 ? ' on' : ''}" style="--at:${(2.5 + i * .05).toFixed(2)}"></i>`).join('')}</div>${a(4.5, `${lit} of ${s.len} days had Chinese in them`, 'yr-sub num')}` });
   list.push({ id: 'end', dur: 8, end: 1, html: `${mark(.5, 'sm')}${a(2, `That was ${esc(m)}.`, 'yr-title', 'h2')}${a(3, `The next Replay opens on ${nextOpens()}.`, 'yr-sub')}
     <div class="a yr-acts" style="--at:4"><button class="yr-btn main" data-do="share">Share</button><button class="yr-btn" data-do="again">Watch again</button><button class="yr-btn soft" data-do="close">Done</button></div>` });
-  let t = 0; for (const sc of list) { sc.t0 = t; t += sc.dur; }
+  // the score: the app's own Bright set, quiet, on the beat. [seconds into the scene, sound]. It follows the sound switch (js/sfx.js).
+  const SCORE = { title: [[.5, 'tap'], [1, 'tap'], [1.5, 'tap'], [3, 'match']], words: [[2, 'tap'], [2.5, 'tap'], [3, 'tap'], [4.5, 'right']], best: [[3, 'match']], avg: [[2.5, 'right']], skills: [[3, 'match'], [4, 'match']],
+    hard: [[1.5, 'tap'], [2, 'tap'], [2.5, 'tap'], [4, 'match']], level: [[.5, 'streak'], [3.5, 'match']], kept: [[2.5, 'right']], streak: [[2.5, 'tap'], [3, 'tap'], [3.5, 'tap'], [4, 'match']], end: [[2, 'done']] };
+  let t = 0; for (const sc of list) { sc.t0 = t; t += sc.dur; sc.score = SCORE[sc.id] || []; }
   return list;
 }
 
@@ -49,12 +53,12 @@ precision highp float;
 #else
 precision mediump float;
 #endif
-uniform vec2 uRes;uniform vec3 uCam;uniform float uPitch,uLight,uSun,uTop,uN,uTime;uniform sampler2D uTex;
+uniform vec2 uRes;uniform vec3 uCam;uniform float uPitch,uLight,uSun,uTop,uN,uTime,uFov;uniform sampler2D uTex;
 const float TH=.34;
 float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
 void main(){
   vec2 uv=(gl_FragCoord.xy-.5*uRes)/uRes.y;
-  vec3 d=normalize(vec3(uv.x,uv.y+uPitch,1.1));
+  vec3 d=normalize(vec3(uv.x,uv.y+uPitch,uFov));
   // sky: ink at night, silver by day, a pale band at the horizon
   float hz=exp(-abs(d.y)*6.);
   vec3 night=mix(vec3(.008,.01,.016),vec3(.085,.095,.115),hz),day=mix(vec3(.46,.5,.56),vec3(.98,.97,.96),hz);
@@ -122,8 +126,8 @@ function sky(canvas) {
   const loc = gl.getAttribLocation(pr, 'p'); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
   gl.bindTexture(gl.TEXTURE_2D, gl.createTexture()); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, 256, 256, 0, gl.RGBA, gl.UNSIGNED_BYTE, noiseTex());
   gl.generateMipmap(gl.TEXTURE_2D); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
-  const U = Object.fromEntries(['uRes', 'uCam', 'uPitch', 'uLight', 'uSun', 'uTop', 'uN', 'uTime'].map(n => [n, gl.getUniformLocation(pr, n)]));
-  return { draw(c) { gl.viewport(0, 0, canvas.width, canvas.height); gl.uniform2f(U.uRes, canvas.width, canvas.height); gl.uniform3f(U.uCam, c.x, c.y, c.z); gl.uniform1f(U.uPitch, c.pitch); gl.uniform1f(U.uLight, c.light); gl.uniform1f(U.uSun, c.sun); gl.uniform1f(U.uTop, c.top); gl.uniform1f(U.uN, c.n); gl.uniform1f(U.uTime, c.time % 100); gl.drawArrays(gl.TRIANGLES, 0, 3); },
+  const U = Object.fromEntries(['uRes', 'uCam', 'uPitch', 'uLight', 'uSun', 'uTop', 'uN', 'uTime', 'uFov'].map(n => [n, gl.getUniformLocation(pr, n)]));
+  return { draw(c) { gl.viewport(0, 0, canvas.width, canvas.height); gl.uniform2f(U.uRes, canvas.width, canvas.height); gl.uniform3f(U.uCam, c.x, c.y, c.z); gl.uniform1f(U.uPitch, c.pitch); gl.uniform1f(U.uLight, c.light); gl.uniform1f(U.uSun, c.sun); gl.uniform1f(U.uTop, c.top); gl.uniform1f(U.uN, c.n); gl.uniform1f(U.uTime, c.time % 100); gl.uniform1f(U.uFov, c.fov); gl.drawArrays(gl.TRIANGLES, 0, 3); },
     lose() { gl.getExtension('WEBGL_lose_context')?.loseContext(); } };
 }
 // no WebGL: a still sky that only changes its light. Plain, never broken.
@@ -135,8 +139,10 @@ export function camera(T, list, topAt) {
   const last = list.length - 1; let i = list.findIndex(s => T < s.t0 + s.dur); if (i < 0) i = last;
   const s = list[i], u = clamp((T - s.t0) / s.dur), q = 2 * u - 1, r = .5 + .38 * q * q * q * q * q + .12 * q;
   const y = i + (i === last ? Math.min(r, .5 + .04 * q) : i === 0 ? Math.max(r, .46 + .08 * u) : r), rise = clamp((y - topAt) / 1.2);
-  return { i, u, y, x: Math.sin(T * .11) * .9, z: T * .5 + Math.sin(T * .37) * .2, pitch: -.14 + .025 * Math.sin(T * .23) - .1 * rise,
-    light: y < topAt ? .02 + .26 * Math.pow(y / topAt, 1.7) : mix(.28, 1, outCubic((y - topAt) / 2.2)), sun: y < topAt - .3 ? -.3 : mix(-.12, .09, sstep(topAt - .3, topAt + 3, y)), top: topAt };
+  // at a cut the lens opens wide and the camera surges forward, so going through the deck is felt; out of the last deck the light floods in
+  const cut = Math.pow(Math.abs(q), 6) * (i === last && q > 0 ? 0 : i === 0 && q < 0 ? 0 : 1), up = y - topAt;
+  return { i, u, y, x: Math.sin(T * .11) * .9, z: T * .5 + 1.6 * (i + .5 + .5 * q * q * q * q * q) + Math.sin(T * .37) * .2, pitch: -.14 + .025 * Math.sin(T * .23) - .1 * rise - .05 * cut, fov: 1.1 - .42 * cut,
+    light: y < topAt ? .02 + .26 * Math.pow(y / topAt, 1.7) : mix(.28, 1, outCubic(up / 2.2)) + .4 * Math.exp(-Math.pow((up - .22) / .16, 2)), sun: y < topAt - .3 ? -.3 : mix(-.12, .09, sstep(topAt - .3, topAt + 3, y)), top: topAt };
 }
 
 /* ---------- the film ---------- */
@@ -160,7 +166,7 @@ export function openReplay(stats) {
   const glEl = $('.yr-gl');
   function size() {
     W = root.clientWidth; H = root.clientHeight; dpr = Math.min(2, devicePixelRatio || 1);
-    const gw = Math.round(clamp(W * .55, 300, 620) * glScale); glEl.width = gw; glEl.height = Math.round(gw * H / W);
+    const gw = Math.round(clamp(W * .55, 300, 860) * glScale); glEl.width = gw; glEl.height = Math.round(gw * H / W);
     cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); parts = null;
   }
   /* glyphs for the falling characters: the learner's own words, drawn once into a strip */
@@ -182,12 +188,14 @@ export function openReplay(stats) {
     if (!parts) makeParts(list[cur].fall); if (!atlas) makeAtlas();
     const out = sstep(dur - 1, dur - .15, local), sz = parts.size * dpr, row = day ? G : 0, solid = sstep(3.5, 4.5, local);
     // once the characters have landed, the figure they made comes up through them
-    if (solid > 0) { g.globalAlpha = solid * (1 - out); g.fillStyle = day ? '#111112' : '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = `500 ${parts.fs * dpr}px Geist,-apple-system,"Helvetica Neue",Arial,sans-serif`; g.fillText(parts.txt, W / 2 * dpr, (parts.cy + out * out * H * .5) * dpr); }
+    if (solid > 0 && out < .5) { g.globalAlpha = solid * (1 - out * 2); g.fillStyle = day ? '#111112' : '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = `500 ${parts.fs * dpr * (1 + out * .5)}px Geist,-apple-system,"Helvetica Neue",Arial,sans-serif`; g.fillText(parts.txt, W / 2 * dpr, parts.cy * dpr); }
     for (const p of parts.p) {
       const k = clamp((local - p.d) / 1.5); if (k <= 0) continue;
       // falls faster and faster, lands, gives a little
       const e = k < .82 ? Math.pow(k / .82, 2.2) : 1 + Math.sin((k - .82) / .18 * Math.PI) * .035 * (1 - (k - .82) / .18);
-      const x = mix(p.sx, p.tx, outCubic(k)) + (k >= 1 ? Math.sin(local * 1.3 + p.w) * .35 : 0), y = mix(p.sy, p.ty, e) + out * out * (H * .5 + p.w * 30), s = sz * (k < 1 ? mix(1.9, 1, k) : 1);
+      // at the end the figure bursts towards the lens: every character flies out along its own line from the middle, growing as it comes
+      const b = out * out * (2.2 + p.w * .5), x0 = mix(p.sx, p.tx, outCubic(k)) + (k >= 1 ? Math.sin(local * 1.3 + p.w) * .35 : 0), y0 = mix(p.sy, p.ty, e);
+      const x = x0 + (x0 - W / 2) * b + Math.cos(p.w) * b * 40, y = y0 + (y0 - H * .43) * b * 2.4 + Math.sin(p.w) * b * 60, s = sz * (k < 1 ? mix(1.9, 1, k) : 1) * (1 + b * 1.6);
       g.globalAlpha = (k < 1 ? mix(.25, .95, k) : .78 + .22 * Math.sin(local * 2 + p.w)) * (1 - out) * (1 - .62 * solid);
       g.drawImage(atlas, p.g * G, row, G, G, x * dpr - s / 2, y * dpr - s / 2, s, s);
     }
@@ -203,13 +211,13 @@ export function openReplay(stats) {
   }
   function drawStream(local, dur, day) {
     if (!sprites || sprites.day !== day) makeSprites(day);
-    const n = sprites.length, fade = sstep(0, .6, local) * (1 - sstep(dur - .8, dur - .1, local));
+    const n = Math.min(sprites.length, 14), fade = sstep(0, .35, local) * (1 - sstep(dur - .8, dur - .1, local));
     for (let i = 0; i < n; i++) {
-      // each word keeps its own lane; it comes out of the distance, grows, and leaves past the edge of the picture
-      const ph = (i * .6180339) % 1, k = ((local * .15 + ph) % 1 + 1) % 1, near = k * k;                                    // 0 far … 1 at the lens
-      let lx = ((i * .7548) % 1 - .5) * 2, ly = ((i * .5698 + .13) % 1 - .5) * 2; if (Math.abs(lx) < .28 && Math.abs(ly) < .3) lx += lx < 0 ? -.45 : .45;
-      const sp = .3 + near * 1.5, x = W / 2 + lx * W * .4 * sp, y = H * .5 + ly * H * .3 * sp, sc = (11 + near * 62) * dpr / sprites.fs, c = sprites[i];
-      const al = fade * sstep(0, .14, k) * sstep(1, .8, k) * sstep(H * .1, H * .2, y) * sstep(H * .95, H * .84, y) * (.35 + .65 * near); if (al < .02) continue;
+      // Depth lanes: every word has its own ray out of the middle of the picture and its own moment on it. Rays spread as they come
+      // near, and neighbours on the ring are never near at the same time, so no two large words cover each other.
+      const ang = (i + .5) / n * 6.2832 + .35, k = ((local * .17 + ((i * 5) % n) / n) % 1 + 1) % 1, near = k * k * k, rad = .1 + near * 1.15;
+      const x = W / 2 + Math.cos(ang) * rad * Math.max(W * .62, 250), y = H * .5 + Math.sin(ang) * rad * H * .44, c = sprites[i], sc = (10 + near * 66) * dpr / sprites.fs;
+      const al = fade * sstep(0, .1, k) * sstep(1, .86, k) * sstep(H * .08, H * .17, y) * sstep(H * .96, H * .86, y) * (.3 + .7 * sstep(0, .25, near)); if (al < .02) continue;
       g.globalAlpha = al; g.drawImage(c, x * dpr - c.width * sc / 2, y * dpr - c.height * sc * .62, c.width * sc, c.height * sc);
     }
     g.globalAlpha = 1;
@@ -221,15 +229,16 @@ export function openReplay(stats) {
     const dt = Math.min(.05, (now - last) / 1000 || .016); last = now;
     // slow device: fewer decks first, then a smaller sky
     if (!held && target == null && document.visibilityState === 'visible') { frames++; if (dt > .024) slow++; if (frames === 90) { if (slow > 40) { if (glScale > .6) { glScale *= .78; size(); } else if (layers > 2) layers = 2; else if (glScale > .4) { glScale *= .72; size(); } } frames = slow = 0; } }
-    if (target != null) { const to = list[target].t0, dir = Math.sign(to - T) || 1; T += dir * dt * Math.max(9, Math.abs(to - T) * 7); if ((to - T) * dir <= 0) { T = to; target = null; } }
+    if (target != null) { const to = list[target].t0 + (target ? .46 : 0), dir = Math.sign(to - T) || 1; T += dir * dt * Math.max(16, Math.abs(to - T) * 14); if ((to - T) * dir <= 0) { T = to; target = null; } }
     else if (!held) { const end = list[list.length - 1]; T = Math.min(T + dt, end.t0 + end.dur - .01); }
     paint(now / 1000); raf = requestAnimationFrame(frame);
   }
   function paint(clock) {
     const i = sceneAt(), sc = list[i], local = T - sc.t0, C = camera(calm ? sc.t0 + sc.dur * .5 : T, list, topAt), day = C.light > .58;
     if (!noSky) S.draw({ ...C, n: layers, time: calm ? 0 : clock });
-    if (i !== cur) { cur = i; parts = null; root.classList.toggle('last', !!sc.end); secs.forEach((s, j) => { s.classList.toggle('on', j === i); s.setAttribute('aria-hidden', j !== i); if (j !== i) s.style.opacity = 0; }); if (!held && target == null) navigator.vibrate?.(sc.rise ? [10, 60, 18] : 8); if (sc.end) { markSeen(stats.ym); dispatchEvent(new Event('yh:replay')); } }
-    root.classList.toggle('day', day);
+    if (i !== cur) { cur = i; parts = null; root.classList.toggle('last', !!sc.end); secs.forEach((s, j) => { s.classList.toggle('on', j === i); s.setAttribute('aria-hidden', j !== i); if (j !== i) s.style.opacity = 0; }); if (!held && target == null && sc.rise) navigator.vibrate?.([10, 60, 18]); if (sc.end) { markSeen(stats.ym); dispatchEvent(new Event('yh:replay')); } }
+    if (!calm && !held && target == null && local > prevLocal && local - prevLocal < .2) for (const [at, k] of sc.score) if (at > prevLocal && at <= local) sfx(k, { quiet: true });
+    prevLocal = local; root.classList.toggle('day', C.light > .5);
     const sec = secs[i], inn = sstep(0, .35, local), out = sc.end ? 0 : sstep(sc.dur - .75, sc.dur - .1, local);
     // the clock is handed to the type only while something in the scene is still arriving: after that the scene costs nothing
     const tt = calm ? 99 : Math.min(local, settle[i]); if (tt !== sec._t) { sec._t = tt; sec.style.setProperty('--t', tt.toFixed(3)); } sec.style.opacity = calm ? 1 : (inn * (1 - out)).toFixed(3); sec.style.transform = calm ? '' : `translate3d(0,${(out * out * 120 - (1 - inn) * 26).toFixed(1)}px,0) scale(${(1 - .05 * out).toFixed(4)})`;
@@ -243,7 +252,7 @@ export function openReplay(stats) {
   function drawStill(day) { g.fillStyle = day ? '#111112' : '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = `500 ${26 * dpr}px "PingFang SC","Noto Sans SC","Noto Sans CJK SC",sans-serif`; stats.list.slice(0, 12).forEach((w, i) => g.fillText(w.w, (W * (.25 + .25 * (i % 3))) * dpr, (H * .3 + (i / 3 | 0) * 52) * dpr)); }
 
   /* ---------- hands: tap right to move on, left to go back, hold to pause ---------- */
-  let down = null, holdT = 0, noSky = false;
+  let down = null, holdT = 0, noSky = false, prevLocal = 0;
   const setHeld = v => { held = v; root.classList.toggle('held', v); };
   root.addEventListener('pointerdown', e => { if (e.target.closest('button')) return; down = { x: e.clientX, t: performance.now() }; clearTimeout(holdT); holdT = setTimeout(() => { if (down) setHeld(true); }, 200); });
   const up = e => { clearTimeout(holdT); if (!down) return; const d = down; down = null; if (held) return setHeld(false); if (e.type !== 'pointerup') return;

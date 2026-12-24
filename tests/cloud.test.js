@@ -184,3 +184,43 @@ test('the whole answer: sentences, clauses, levels and the hardest words', () =>
   const role = analyze('他把作业做完了。', lex).sentences[0].role; assert.match(Object.values(role).join(' '), /object/);
 });
 export { lex, R, J, HAN };
+
+/* ---------- explorer ---------- */
+import { explore, find, plain, groupsByLevel } from '../js/cloud-explore.js';
+const XD = { ex: J('data/cloud-explorer.json'), rel: J('data/cloud-rel.json'), lex };
+test('at least 60 hand-written comparisons, each whole: a tip, and for every word a meaning, a use and an example that contains it', () => {
+  const G = XD.ex.groups; assert.ok(G.length >= 60, G.length + ' groups'); assert.equal(new Set(G.map(g => g.id)).size, G.length);
+  for (const g of G) {
+    assert.ok(g.w.length >= 2 && g.w.length <= 4, g.id); assert.ok(g.lv >= 3 && g.lv <= 6, g.id);
+    assert.ok(g.tip.length > 40 && g.tip.length < 240 && /\.$/.test(g.tip) && !/—|!/.test(g.tip), g.id + ' tip');
+    for (const x of g.w) {
+      assert.ok(g.tip.includes(x.w) || g.w.length > 2 || /Both|All|Same/.test(g.tip), `${g.id}: the tip names ${x.w}`);
+      assert.ok(x.g && x.u.length > 20 && x.u.length < 170 && !/—/.test(x.u), `${g.id} ${x.w}: meaning and use`);
+      assert.ok(x.p && !HAN.test(x.p) && !/\d/.test(x.p), `${g.id} ${x.w}: pinyin`);
+      assert.equal(x.x.t[x.x.i], x.w, `${g.id}: the example for ${x.w} uses it`); assert.equal(x.x.t.length, x.x.p.length);
+      x.x.t.forEach((t, i) => assert.equal(!!x.x.p[i], HAN.test(t), `${g.id} ${x.w}: pinyin for ${t}`));
+      assert.ok(/[.?!]$/.test(x.x.e) && x.x.e.length > 8, `${g.id} ${x.w}: English`); assert.ok(x.x.t.length >= 4 && x.x.t.length <= 16, `${g.id} ${x.w}: a sentence of natural length`);
+      assert.ok(lex.has(x.w), `${x.w} is in the word list`);
+    }
+  }
+  assert.ok(G.filter(g => g.lv >= 4).length >= 60, 'sixty for HSK 4 to 6');
+  assert.ok(XD.ex.ant.length >= 50); for (const [a, b] of XD.ex.ant) assert.ok(lex.has(a) && lex.has(b) && a !== b, a + b);
+  assert.deepEqual(groupsByLevel(XD).map(x => x[0]), [3, 4, 5, 6]);
+});
+test('a word shows what is recorded, and only that', () => {
+  const a = explore('以为', XD); assert.equal(a.groups.length, 1); assert.deepEqual(a.groups[0].w.map(x => x.w), ['以为', '认为', '觉得']); assert.equal(a.p, 'yǐwéi');
+  assert.ok(!a.syn.some(x => ['认为', '觉得'].includes(x.w)), 'words already compared are not listed again');
+  assert.equal(explore('了解', XD).groups.length, 2, 'a word can sit in two comparisons');
+  assert.deepEqual(explore('大', XD).ant.map(x => x.w).slice(0, 1), ['小']); assert.ok(explore('成功', XD).ant.some(x => x.w === '失败'));
+  const h = explore('帮助', XD); assert.ok(!h.syn.some(x => ['对手', '斗', '使劲', '吃'].includes(x.w)), 'no dialect look-alikes');
+  assert.ok(!explore('知道', XD).syn.some(x => x.w === '吃')); assert.ok(explore('高兴', XD).groups.length === 1);
+  const n = explore('桌子', XD); assert.deepEqual([n.groups, n.syn, n.ant], [[], [], []]); assert.ok(n.known && n.family.every(x => x.w.includes('桌')), '桌子 is about 桌, not 子');
+  const f = explore('电脑', XD).family; assert.ok(f.length && f.every(x => x.w.includes('电') || x.w.includes('脑')));
+  const z = explore('㐀㐀', XD); assert.deepEqual([z.groups.length, z.syn.length, z.ant.length, z.family.length, z.known], [0, 0, 0, 0, false]);
+  for (const k of Object.keys(XD.rel.syn).slice(0, 400)) for (const s of XD.rel.syn[k]) assert.ok(lex.has(s) && s !== k);
+});
+test('the Explorer is searched by characters, pinyin or English', () => {
+  assert.equal(find('以为', XD)[0].w, '以为'); assert.equal(find('yiwei', XD)[0].w, '以为'); assert.equal(find('yǐwéi', XD)[0].w, '以为');
+  assert.ok(find('suddenly', XD).slice(0, 3).some(x => ['突然', '忽然'].includes(x.w))); assert.ok(find('经', XD).some(x => x.w === '经验'));
+  assert.deepEqual(find('', XD), []); assert.deepEqual(find('qqqqzz', XD), []); assert.equal(plain('Lǚyóu'), 'lvyou');
+});

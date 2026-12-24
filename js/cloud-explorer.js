@@ -1,0 +1,66 @@
+// Cloud's Explorer: for a word, the words beside it. How near-synonyms differ in use (hand-written, with an example each),
+// words close in meaning, opposites, and words built with the same character. What is not recorded is not shown.
+import { stop } from './audio.js';
+import { icon } from './icons.js';
+import { top } from './ui.js';
+import { $, main, esc, say, hidePop } from './core.js';
+import { loadLex, levelName } from './cloud-lex.js';
+import { explore, find, groupsByLevel } from './cloud-explore.js';
+import { zline, lv } from './cloud-ui.js';
+
+let DATA = null, P = null;
+const get = u => fetch(u).then(r => { if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); });
+const load = () => DATA ? Promise.resolve(DATA) : P || (P = Promise.all([get('data/cloud-explorer.json'), get('data/cloud-rel.json').catch(() => ({ syn: {}, ant: {} })), loadLex().catch(() => null)])
+  .then(([ex, rel, lex]) => DATA = { ex, rel, lex }, e => { P = null; throw e; }));
+const href = w => '#cloud.explorer.' + encodeURIComponent(w);
+const ui = { q: '' };
+const fail = again => { $('.xres').innerHTML = '<div class="card tfail"><p>The Explorer did not load. Check your connection.</p><button class="btn main small">Try again</button></div>'; $('.xres button').onclick = again; };
+const row = x => `<li><a class="go" href="${href(x.w)}"><span class="wz"><span class="face" lang="zh-CN"><small>${esc(x.p)}</small><b>${esc(x.w)}</b></span></span><span class="g">${esc(x.g)}</span>${lv(x.lv < 8 ? x.lv : 0)}</a></li>`;
+
+function home() {
+  main.innerHTML = `<div class="page subp cl tin cdict cex">${top('Explorer', { back: '#cloud' })}
+    <label class="search">${icon('search')}<input id="xfind" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Characters, pinyin or English" aria-label="Explore a word" value="${esc(ui.q)}"><button class="clr ib" type="button" aria-label="Clear search" hidden>${icon('x')}</button></label>
+    <div class="xres" aria-live="polite"></div></div>`;
+  const input = $('#xfind'), res = $('.xres'); let turn = 0;
+  const paint = async () => {
+    const q = input.value.trim(), t = ++turn; ui.q = input.value; $('.clr').hidden = !q;
+    let d; try { d = await load(); } catch { return fail(paint); }
+    if (t !== turn || !res.isConnected) return;
+    if (!q) {
+      res.innerHTML = `<p class="xlead">Words that look alike in a dictionary and behave differently in a sentence. Pick a set, or search for any word.</p>
+        ${groupsByLevel(d).map(([n, gs]) => `<h3>${levelName(n)}</h3><ul class="nodes xsets">${gs.map(g => `<li><a href="${href(g.w[0].w)}"><span lang="zh-CN">${g.w.map(x => `<b>${esc(x.w)}</b>`).join('')}</span><em>${esc(g.w.map(x => x.g.split(/[,;(]/)[0].trim()).join(' · '))}</em>${icon('right')}</a></li>`).join('')}</ul>`).join('')}`;
+      return;
+    }
+    const hits = find(q, d);
+    res.innerHTML = hits.length ? `<ul class="nodes wl dhits">${hits.map(row).join('')}</ul>`
+      : `<div class="blank">${icon('search')}<h2>Nothing recorded for “${esc(q)}” yet</h2><p>The Explorer shows a word once it has neighbours to compare.</p><a class="btn" href="#cloud.dictionary">Look it up in the Dictionary</a></div>`;
+  };
+  input.addEventListener('input', paint);
+  $('.clr').onclick = () => { input.value = ''; paint(); input.focus(); };
+  paint();
+}
+
+function word(w) {
+  stop(); hidePop();
+  main.innerHTML = `<div class="page subp cl tin cdict cex">${top('Explorer', { back: '#cloud.explorer' })}<div class="xres"></div></div>`;
+  const res = $('.xres');
+  const paint = async () => {
+    let d; try { d = await load(); } catch { return fail(paint); }
+    if (!res.isConnected) return;
+    const r = explore(w, d), sec = (title, note, list) => list.length ? `<h3>${title}</h3><ul class="nodes wl">${list.map(row).join('')}</ul>${note ? `<p class="fine xnote">${note}</p>` : ''}` : '';
+    const group = g => `<section class="xgroup"><h3>How they differ</h3><p class="xtip">${esc(g.tip)}</p>
+      ${g.w.map(x => `<article class="xw${x.w === r.w ? ' on' : ''}"><header><span class="face" lang="zh-CN"><small>${esc(x.p)}</small><b>${esc(x.w)}</b></span><span class="xg">${esc(x.g)}</span>${x.w === r.w ? '' : `<a class="ib" href="${href(x.w)}" aria-label="Explore ${esc(x.w)}">${icon('right')}</a>`}</header>
+        <p class="xu">${esc(x.u)}</p><div class="dsent"><div>${zline(x.x.t, x.x.p, { cls: 'm', mark: x.x.i >= 0 ? [x.x.i] : [] })}<p class="en">${esc(x.x.e)}</p></div>${say(x.x.t.join(''), 'Listen')}</div></article>`).join('')}</section>`;
+    const nothing = !r.groups.length && !r.syn.length && !r.ant.length;
+    res.innerHTML = `<div class="cin"><header class="dhead xhead"><p class="py">${esc(r.p)}</p><h1 lang="zh-CN">${esc(r.w)}</h1><p class="xmean">${esc(r.g)}</p><div class="dmeta">${lv(r.lv)}${say(r.w, 'Listen')}</div></header>
+      ${r.groups.map(group).join('')}
+      ${sec('Close in meaning', r.syn.length ? 'Close, and each with its own use. Open one to see what is recorded for it.' : '', r.syn)}
+      ${sec('Opposites', '', r.ant)}
+      ${nothing ? `<p class="xnone">${r.family.length || r.g ? 'No comparison, close word or opposite is recorded for this word yet.' : 'Nothing is recorded for this word yet.'}</p>` : ''}
+      ${sec('Built with the same character', '', r.family)}
+      <a class="btn wide xdict" href="#cloud.dictionary.${encodeURIComponent(r.w)}">Open ${esc(r.w)} in the Dictionary</a>
+      <p class="fine afoot">Comparisons are written for Yunhai. Close words and opposites come from Wiktionary (CC BY-SA 4.0).</p></div>`;
+  };
+  paint();
+}
+export function explorerPage(rest = '') { let w = Array.isArray(rest) ? rest[0] || '' : String(rest || ''); try { w = decodeURIComponent(w); } catch {} return w ? word(w) : home(); }

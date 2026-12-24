@@ -150,10 +150,11 @@ def rel(d, H, t2s, rows):
     # the two words share a word, or when they share a character and a part of speech. Fewer pairs, all of them sound.
     STOP = set('to a an the of be is or and in on at for with one not sth sb up out make do get have it by as from into than very more'.split())
     pos = lambda w: set(filter(None, H[w][2].split('、')))
-    key = lambda w: {x[:5] for x in re.findall(r'[a-z]+', rows[w][3].lower()) if x not in STOP and len(x) > 2}
+    key = lambda w: {x[:5] for x in re.findall(r'[a-z]+', ' '.join(re.split(r'[,;(]', rows[w][3].lower())[:2])) if x not in STOP and len(x) > 2}   # the first two meanings only
+    DENY = {frozenset(x) for x in (('桌子', '柜台'), ('弟弟', '兄弟'), ('退役', '退休'), ('冰棍儿', '冰'))}   # read and found wrong
     raw = {k: list(v) for k, v in syn.items()}
     for a in list(syn):
-        syn[a] = [b for b in raw[a] if key(a) & key(b) and (not pos(a) or not pos(b) or pos(a) & pos(b))]
+        syn[a] = [b for b in raw[a] if frozenset((a, b)) not in DENY and key(a) & key(b) and (not pos(a) or not pos(b) or pos(a) & pos(b))]
         if not syn[a]: del syn[a]
     raw = {k: list(v) for k, v in ant.items()}
     for a in list(ant):

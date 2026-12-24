@@ -1370,9 +1370,9 @@
      },
      {
       "photo": 5693383,
-      "zh": "外婆从后面抱着她的小宝贝。",
-      "en": "Grandma has her arms round her little darling from behind.",
-      "hint": "Grandma holding her little darling from behind"
+      "zh": "外婆坐在小宝贝旁边，笑着看她。",
+      "en": "Grandma sits beside her little darling, looking at her with a smile.",
+      "hint": "Grandma smiles at the little one beside her"
      },
      {
       "photo": 15959571,
@@ -1648,10 +1648,10 @@
     "story": 19521043,
     "captions": [
      {
-      "photo": 14441382,
-      "zh": "几位大爷坐在门口聊天。",
-      "en": "A few old gentlemen are sitting by the door, chatting.",
-      "hint": "Several old men chatting outside the door"
+      "photo": 19287220,
+      "zh": "几位大爷大妈坐在门口聊天。",
+      "en": "A few older men and women are sitting by the door, chatting.",
+      "hint": "Older men and women chatting by the door"
      },
      {
       "photo": 5731846,
@@ -2291,10 +2291,10 @@
     "story": 5662139,
     "captions": [
      {
-      "photo": 8297499,
-      "zh": "小女孩悄悄地跟姥爷说了一件事。",
-      "en": "The little girl quietly says something to her grandpa.",
-      "hint": "A girl quietly tells Grandpa something"
+      "photo": 6185374,
+      "zh": "小女孩悄悄地跟爸爸说了一件事。",
+      "en": "The little girl quietly tells her dad something.",
+      "hint": "A girl quietly tells Dad something"
      },
      {
       "photo": 5709253,
@@ -2303,22 +2303,22 @@
       "hint": "The two women clink coffee cups"
      },
      {
-      "photo": 6382464,
-      "zh": "两个人坐在桌子两边，正在谈话。",
-      "en": "Two people sit face to face, having a talk.",
-      "hint": "Two people talking face to face at a table"
-     },
-     {
-      "photo": 7659454,
-      "zh": "她抱着难过的朋友，安慰她。",
-      "en": "She holds her friend tight to comfort her.",
-      "hint": "Comforting a friend with a tight hug"
-     },
-     {
       "photo": 5428622,
       "zh": "这只白色的狗笑得有点儿傻。",
       "en": "This white dog has a rather silly grin.",
       "hint": "A white dog with a slightly silly grin"
+     },
+     {
+      "photo": 6382625,
+      "zh": "她的朋友很难过，她在安慰她。",
+      "en": "Her friend is very upset, and she is comforting her.",
+      "hint": "Comforting a friend who is upset"
+     },
+     {
+      "photo": 6382464,
+      "zh": "两个人坐在桌子两边，正在谈话。",
+      "en": "Two people sit face to face, having a talk.",
+      "hint": "Two people talking face to face at a table"
      },
      {
       "photo": 19798850,
@@ -2974,10 +2974,10 @@
       "hint": "Two partners baking a cake, cracking an egg"
      },
      {
-      "photo": 16219625,
-      "zh": "他的衣服上别着一只金色的小动物。",
-      "en": "A little golden creature is pinned to his jacket.",
-      "hint": "A small golden creature pinned on his jacket"
+      "photo": 17717574,
+      "zh": "他的衣服上别着一朵蓝色的花。",
+      "en": "A blue flower is pinned to his jacket.",
+      "hint": "A blue flower pinned on his jacket"
      },
      {
       "photo": 7363976,
@@ -2987,9 +2987,9 @@
      },
      {
       "photo": 7364148,
-      "zh": "收到红包，小男孩又惊喜又开心。",
-      "en": "Given a red envelope, the little boy is surprised and delighted.",
-      "hint": "A boy thrilled with his red envelope"
+      "zh": "小男孩手里拿着红包，这是姐姐给他的惊喜。",
+      "en": "The little boy is holding a red envelope, a surprise from his big sister.",
+      "hint": "A red envelope, a surprise from his sister"
      },
      {
       "photo": 11770961,
@@ -10802,7 +10802,7 @@
     }
    ],
    "photos": {
-    "lead": 3985304,
+    "lead": 8459996,
     "story": 4483323,
     "captions": [
      {
@@ -11176,8 +11176,8 @@
     }
    ],
    "photos": {
-    "lead": 14175827,
-    "story": 18680819,
+    "lead": 19921278,
+    "story": 11198228,
     "captions": [
      {
       "photo": 15226913,
@@ -25064,7 +25064,7 @@
    ],
    "photos": {
     "lead": 8294594,
-    "story": 5389624,
+    "story": 17555410,
     "captions": [
      {
       "photo": 9029803,
@@ -30278,7 +30278,7 @@
     }
    ],
    "photos": {
-    "lead": 7715241,
+    "lead": 19899487,
     "story": 8951778,
     "captions": [
      {
@@ -31683,7 +31683,7 @@
     }
    ],
    "photos": {
-    "lead": 15105668,
+    "lead": 19020139,
     "story": 8761536,
     "captions": [
      {
@@ -35383,7 +35383,7 @@
    ],
    "photos": {
     "lead": 19896960,
-    "story": 20252182,
+    "story": 20112684,
     "captions": [
      {
       "photo": 19150017,

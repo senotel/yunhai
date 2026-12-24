@@ -2,9 +2,9 @@
    Every .a element is a paused animation whose place in time is (--t - --at): hold a finger down and the whole picture stands still.
    Colourless: white type in the dark, ink once the camera is above the clouds. Crimson (--acc) once or twice, small. */
 html.yr-open{overflow:hidden}
-.yr{position:fixed;inset:0;z-index:400;overflow:hidden;background:#050506;color:var(--fg);--fg:#fff;--fg2:#ffffffbd;--fg3:#ffffff38;--acc:#ff5c80;--glow:0 2px 26px #000000a6;
+.yr{position:fixed;inset:0;z-index:400;overflow:hidden;background:#050506;color:var(--fg);--fg:#fff;--fg2:#ffffffeb;--fg3:#ffffff38;--acc:#ff5c80;--glow:0 0 10px #000000b3,0 2px 30px #000000cc;
   font:400 16px/1.4 Geist,-apple-system,"Helvetica Neue",Arial,sans-serif;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;outline:0;animation:yr-open .5s cubic-bezier(.22,1,.36,1) backwards;transition:color .7s}
-.yr.day{--fg:#111112;--fg2:#111112c7;--fg3:#11111233;--acc:#ba163f;--glow:0 1px 22px #ffffffb3}
+.yr.day{--fg:#111112;--fg2:#111112f0;--fg3:#11111233;--acc:#ba163f;--glow:0 0 10px #ffffffcc,0 1px 26px #ffffffe6}
 .yr.bye{opacity:0;transform:scale(1.03);transition:opacity .4s,transform .4s cubic-bezier(.5,0,.75,0)}
 @keyframes yr-open{from{opacity:0;transform:scale(1.04)}}
 .yr-gl,.yr-2d{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
@@ -61,3 +61,7 @@ html.yr-open{overflow:hidden}
 @media(min-width:900px){.yr-s{padding-inline:max(26px,calc(50vw - 330px))}}
 /* the small line over the streaming words keeps clear of them */
 .yr .ytop{z-index:2;text-shadow:0 0 14px #000,0 0 28px #000}
+/* type with an idea of its own: the month closes up from wide spacing, a figure lands with weight */
+.yr .trk{animation-name:yr-trk;animation-duration:1.4s}@keyframes yr-trk{from{opacity:0;letter-spacing:.32em;transform:translate3d(0,-10px,0)}}
+.yr .yr-fig{animation-name:yr-fig;animation-duration:1s;animation-timing-function:cubic-bezier(.2,1.25,.35,1)}@keyframes yr-fig{from{opacity:0;transform:translate3d(0,-60px,0) scale(.55)}}
+.yr-sub{font-weight:500}

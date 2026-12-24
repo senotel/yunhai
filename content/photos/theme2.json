@@ -56,7 +56,11 @@
      "hint": "A study with bookshelf, desk and computer"
     }
    ]
-  ]
+  ],
+  "cover": {
+   "p": 10628391,
+   "f": "55 50"
+  }
  },
  "t2u2": {
   "lead": {
@@ -74,21 +78,36 @@
      "f": "60 60",
      "s": "他 正在 拆 一 个 大 箱子 。",
      "e": "He is opening a big box.",
-     "hint": "He is opening up a big box"
+     "hint": "He is opening up a big box",
+     "no": [
+      "包裹",
+      "剪刀",
+      "剪",
+      "堆"
+     ]
     },
     {
      "p": 7937987,
      "f": "45 60",
      "s": "地 上 有 一 双 很 暖和 的 拖鞋 。",
      "e": "There is a pair of very warm slippers on the floor.",
-     "hint": "A pair of warm slippers on the floor"
+     "hint": "A pair of warm slippers on the floor",
+     "no": [
+      "整齐"
+     ]
     },
     {
      "p": 16816326,
      "f": "50 50",
      "s": "窗户 里 的 书架 上 放 满 了 书 。",
      "e": "The bookshelves inside the window are full of books.",
-     "hint": "Through the window: bookshelves full of books"
+     "hint": "Through the window: bookshelves full of books",
+     "no": [
+      "整齐",
+      "存放",
+      "堆",
+      "柜子"
+     ]
     }
    ],
    [
@@ -97,21 +116,36 @@
      "f": "50 50",
      "s": "半夜 四 点 多 了 ， 闹钟 旁边 的 灯 还 亮 着 。",
      "e": "It's past four in the middle of the night, and the lamp by the alarm clock is still on.",
-     "hint": "Past 4 a.m.; lamp by the clock still on"
+     "hint": "Past 4 a.m.; lamp by the clock still on",
+     "no": [
+      "台灯",
+      "熬夜",
+      "铃"
+     ]
     },
     {
      "p": 5838309,
      "f": "50 75",
      "s": "床 上 的 白色 被子 还 没有 整理 。",
      "e": "The white duvet on the bed hasn't been straightened yet.",
-     "hint": "The white duvet on the bed is still unmade"
+     "hint": "The white duvet on the bed is still unmade",
+     "no": [
+      "床单",
+      "薄",
+      "堆",
+      "整齐"
+     ]
     },
     {
      "p": 7063775,
      "f": "45 45",
      "s": "他 在 绿色 的 台灯 下 熬夜 看 书 。",
      "e": "He is staying up late reading under a green desk lamp.",
-     "hint": "Up late reading under a green desk lamp"
+     "hint": "Up late reading under a green desk lamp",
+     "no": [
+      "半夜",
+      "书架"
+     ]
     }
    ]
   ],
@@ -236,8 +270,8 @@
    ]
   ],
   "cover": {
-   "p": 13970349,
-   "f": "45 50"
+   "p": 16083161,
+   "f": "60 50"
   }
  },
  "t2u5": {
@@ -298,11 +332,15 @@
    ]
   ],
   "cover": {
-   "p": 18010461,
-   "f": "45 50"
+   "p": 16597605,
+   "f": "60 50"
   }
  },
  "t2u6": {
+  "cover": {
+   "p": 16816328,
+   "f": "50 55"
+  },
   "lead": {
    "p": 18655526,
    "f": "50 50"

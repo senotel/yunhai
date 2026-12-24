@@ -23,10 +23,12 @@ export const project = (v, rate = .998) => v / 1000 * rate / (1 - rate) * .5;
 // Past an edge the thing still follows, less and less.
 export const rubber = (d, room = 240) => d * room * .55 / (room + .55 * d);
 // Speed from the last moments of a gesture only: what the finger was doing when it left, not its average.
+// Times are the finger's own (the event's time stamp), not when the page got round to it: on a slow phone the two are a frame or more apart.
+const when = () => globalThis.event?.timeStamp || performance.now();
 export function tracker() {
   let s = [];
-  return { add(y, t = performance.now()) { s.push([t, y]); while (s.length > 2 && t - s[0][0] > 90) s.shift(); },
-    v(now = performance.now()) { if (s.length < 2 || now - s.at(-1)[0] > 80) return 0; const [t0, y0] = s[0], [t1, y1] = s.at(-1); return t1 > t0 ? (y1 - y0) / (t1 - t0) * 1000 : 0; },
+  return { add(y, t = when()) { s.push([t, y]); while (s.length > 2 && t - s[0][0] > 90) s.shift(); },
+    v(now = when()) { if (s.length < 2 || now - s.at(-1)[0] > 80) return 0; const [t0, y0] = s[0], [t1, y1] = s.at(-1); return t1 > t0 ? (y1 - y0) / (t1 - t0) * 1000 : 0; },
     clear() { s = []; } };
 }
 // Should a sheet let go at offset y (px down) with speed v (px/s) leave? It leaves when its own momentum would carry it past half way.
@@ -57,9 +59,9 @@ export function sheetDrag(dlg, { close = () => dlg.close() } = {}) {
     if (!g.on) {
       const dy = cy - g.y0, dx = g.cx - g.x0;
       if (g.lock || (Math.abs(dx) > 8 && Math.abs(dx) > Math.abs(dy))) { g.lock = true; return; }   // a sideways gesture belongs to what is under it
-      if (!run && (g.sc.scrollTop > 0 || dy <= 0)) { g.y0 = cy; return; }                          // the content is scrolling, or the finger is going up
+      if (!run && (g.sc.scrollTop > 0 || dy <= 0)) { g.y0 = cy; g.t0 = when(); return; }           // the content is scrolling, or the finger is going up
       if (!run && dy < 4) return;
-      hold(); g.on = true; g.base = cy - y; dlg.classList.add('held'); tr.clear();
+      hold(); g.on = true; g.base = cy - y; dlg.classList.add('held'); tr.clear(); tr.add(g.y0, g.t0);   // a quick flick may bring a single move: it is measured from where it began
     }
     if (e?.cancelable) e.preventDefault();
     const d = cy - g.base; y = d < 0 ? -rubber(-d, 120) : d; tr.add(cy); put();
@@ -68,7 +70,7 @@ export function sheetDrag(dlg, { close = () => dlg.close() } = {}) {
 
   dlg.addEventListener('touchstart', e => {
     if (e.touches.length > 1 || e.target.closest('[data-nodrag]')) { g = null; return; }
-    const t = e.touches[0]; g = { id: t.identifier, x0: t.clientX, y0: t.clientY, cx: t.clientX, sc: scrollerOf(e.target, dlg), on: false };
+    const t = e.touches[0]; g = { id: t.identifier, x0: t.clientX, y0: t.clientY, cx: t.clientX, t0: when(), sc: scrollerOf(e.target, dlg), on: false };
     if (run) { hold(); g.on = true; g.base = t.clientY - y; dlg.classList.add('held'); tr.clear(); tr.add(t.clientY); }   // caught in flight
   }, { passive: true });
   dlg.addEventListener('touchmove', e => { if (!g) return; const t = [...e.touches].find(x => x.identifier === g.id); if (!t) return; g.cx = t.clientX; move(t.clientY, e); }, { passive: false });
@@ -78,7 +80,7 @@ export function sheetDrag(dlg, { close = () => dlg.close() } = {}) {
   dlg.addEventListener('pointerdown', e => {
     if (e.pointerType === 'touch' || e.button || e.target.closest('input,textarea,[contenteditable],[data-nodrag]')) return;
     const inside = e.target !== dlg; if (!inside && !run) return;
-    g = { id: e.pointerId, x0: e.clientX, y0: e.clientY, cx: e.clientX, sc: scrollerOf(e.target, dlg), on: false, mouse: true };
+    g = { id: e.pointerId, x0: e.clientX, y0: e.clientY, cx: e.clientX, t0: when(), sc: scrollerOf(e.target, dlg), on: false, mouse: true };
     if (run) { hold(); g.on = true; g.base = e.clientY - y; tr.clear(); }
     const mv = ev => { if (!g || ev.pointerId !== g.id) return; g.cx = ev.clientX; if (!g.on && g.sc.scrollTop > 0) return; move(ev.clientY); if (g?.on) ev.preventDefault(); };
     const up = ev => {
