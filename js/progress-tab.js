@@ -167,12 +167,22 @@ function knownPage() {
   hskPinyin().then(paint, () => {}); hsk().then(paint, () => { $('.pk-lv').innerHTML = '<li class="none">The word list did not load. Check your connection and open this page again.</li>'; });
 }
 
-/* ---------- the tab shines while a Replay waits ---------- */
-export function paintShine() { const a = $('#tabs a[data-i=progress]'); if (a) a.toggleAttribute('data-replay', replayWaiting()); }
+/* ---------- the tab glints when there is something new behind it ---------- */
+// A mark that is always there stops being seen, so the glint has a reason (a Replay to watch, a milestone passed, last week to
+// look back on), goes the moment the page is opened, and comes back only with the next reason.
+const GLINT = 'yunhai.glint', STEPS = [10, 25, 50, 100, 200, 400, 800, 1200, 1600];
+const reason = () => {
+  if (replayWaiting()) return 'replay ' + lastMonth();
+  const met = Object.keys(state.cards || {}).filter(k => D.byKey[k]).length, m = STEPS.findLast(x => met >= x); if (m) { const seen = +(/^met (\d+)/.exec(last())?.[1] || 0); if (m > seen) return `met ${m} week ${monday(dayNum(dayKey()))}`; }
+  const mon = monday(dayNum(dayKey())); return Object.keys(state.days || {}).some(k => dayNum(k) >= mon - 7 && dayNum(k) < mon) ? `met ${m || 0} week ${mon}` : '';
+};
+const last = () => { try { return localStorage.getItem(GLINT) || ''; } catch { return ''; } };
+export function paintShine() { const a = $('#tabs a[data-i=progress]'), r = reason(); if (a) a.toggleAttribute('data-replay', !!r && r !== last()); }
+const seenShine = () => { const r = reason(); if (r) try { localStorage.setItem(GLINT, r); } catch { /* storage may be blocked */ } paintShine(); };
 paintShine(); addEventListener('yh:nav', paintShine); addEventListener('yh:replay', paintShine);
 
 export function progressTab(rest = '') {
-  paintShine();
+  seenShine();
   if (rest === 'known') return knownPage();
   overview();
   if (rest === 'replay') playReplay();

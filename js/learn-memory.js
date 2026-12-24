@@ -65,5 +65,5 @@ export function stashed(id, sig) {
 }
 export function unstash(id) { const o = all(); if (o[id]) { delete o[id]; put(o); } }
 // the stop left most recently, and whether a given stop has a place saved (the path's labels)
-export const lastLeft = () => { const o = all(), now = Date.now(); return Object.keys(o).filter(k => o[k].i > 0 && now - o[k].t < AGE).sort((a, b) => o[b].t - o[a].t)[0] || null; };
+export const lastLeft = () => { const o = all(), now = Date.now(); return Object.keys(o).filter(k => o[k].i > 0 && !k.startsWith('z-') && now - o[k].t < AGE).sort((a, b) => o[b].t - o[a].t)[0] || null; };
 export const hasPlace = id => !!stashed(id);

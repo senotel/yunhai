@@ -20,10 +20,10 @@ import { arrive } from './motion.js';
 // Cloud and Progress are fetched just after the start, so that Learn opens at once; when one is asked for sooner, it is drawn as it lands.
 const later = (load, name) => { let m = null; const get = () => load().then(x => m = x).catch(() => null); (self.requestIdleCallback || (f => setTimeout(f, 1200)))(get);
   return rest => { if (m) return m[name](rest); const k = key; main.innerHTML = ''; get().then(() => { if (key !== k) return; if (m) { m[name](rest); glass(); } else main.innerHTML = '<div class="page"><h1>This page didn’t load</h1><p>Check your connection, then try again.</p></div>'; }); }; };
-const cloud = later(() => import('./cloud.js'), 'cloudPage'), progress = later(() => import('./progress-tab.js'), 'progressTab');
-const PAGES = { learn, cards: cardsPage, allwords: allWords, words: () => cloud('dictionary'), me, streak: streakPage, xp: xpPage, settings, inbox, set: setPage, tools: toolsPage, cloud, progress };
+const cloud = later(() => import('./cloud.js'), 'cloudPage'), progress = later(() => import('./progress-tab.js'), 'progressTab'), disc = () => import('./discover.js'), discover = later(disc, 'discoverPage'), getShared = later(disc, 'getPage');
+const PAGES = { learn, cards: cardsPage, allwords: allWords, words: () => cloud('dictionary'), me, streak: streakPage, xp: xpPage, settings, inbox, set: setPage, tools: rest => rest ? toolsPage(rest) : go('cloud'), cloud, progress, discover, get: getShared };
 // pages that belong to a tab; the streak and XP pages keep whichever tab they were opened from
-const TAB = { learn: 'learn', cards: 'tools', allwords: 'tools', set: 'tools', words: 'cloud', tools: 'tools', cloud: 'cloud', progress: 'progress', me: 'me', settings: 'me', inbox: 'me' };
+const TAB = { learn: 'learn', cards: 'cloud', allwords: 'cloud', set: 'cloud', words: 'cloud', tools: 'cloud', cloud: 'cloud', discover: 'discover', get: 'discover', progress: 'progress', me: 'me', settings: 'me', inbox: 'me' };
 let page = '', key = '', tab = 'learn', scrolls = {};
 function badge() {
   const n = dueCards().length, b = $('#due'); b.hidden = !n; b.textContent = n > 99 ? '99+' : n;
@@ -34,6 +34,7 @@ function route({ back = false } = {}) {
   if (key) scrolls[key] = scrollY;
   closeSheet(); hidePop();
   if (D.unit[uid] && nodeOf(uid + '.' + rest)) { page = key = ''; leave(); openNode(uid + '.' + rest); return; }
+  if (uid === 'play' && rest) { page = key = ''; leave(); tab = 'discover'; main.innerHTML = ''; disc().then(m => { if (here() === h) m.playPage(rest); }).catch(() => go('discover')); return; }   // a lesson from Discover
   leave(); stop();
   page = PAGES[uid] ? uid : 'learn'; key = PAGES[uid] ? h : 'learn'; tab = TAB[page] || tab;
   $$('#tabs a').forEach(a => a.dataset.i === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
@@ -45,14 +46,17 @@ function route({ back = false } = {}) {
 }
 export const redraw = () => { if (page && !document.body.classList.contains('playing')) { const y = scrollY; PAGES[page](key.split('.').slice(1).join('.')); badge(); scrollTo(0, y); } };
 // What Back does, from the top layer down (js/back.js calls this): 'stay', 'learn', or the page to show instead
-const UP = { settings: 'me', inbox: 'me', allwords: 'tools', set: 'cards', cards: 'tools', words: 'cloud' };
+const UP = { settings: 'me', inbox: 'me', allwords: 'cloud', set: 'cards', cards: 'cloud', words: 'cloud', get: 'discover' };
 function onBack() {
   if (!$('#pop').hidden) { hidePop(); return 'stay'; }
   if ($('#sheet').open) { closeSheet(); return 'stay'; }
   const film = $('.yr .yr-x'); if (film) { film.click(); return 'stay'; }
   const c = $('.course:not(.bye)'); if (c) { c.click(); return 'stay'; }
   if (document.body.classList.contains('playing')) return deckBack() || backOut();
-  if ((page === 'tools' || page === 'cloud' || page === 'progress') && key !== page) return key.split('.').slice(0, -1).join('.');   // tools.china.pay, tools.china, tools
+  const at = /^discover\.make\.(\d)$/.exec(key); if (at) return +at[1] > 1 ? 'discover.make.' + (at[1] - 1) : 'discover';   // designing: one step back, nothing lost
+  if (page === 'discover' && key !== page) return 'discover';
+  if (page === 'tools') return key.split('.').length > 2 ? key.split('.').slice(0, -1).join('.') : 'cloud';
+  if ((page === 'cloud' || page === 'progress') && key !== page) return key.split('.').slice(0, -1).join('.');   // cloud.explorer.<word>, cloud.explorer, cloud
   if (page === 'settings' && key !== 'settings') return key === 'settings.licences' ? 'settings.more' : 'settings';
   return UP[page] || (page === 'streak' || page === 'xp' ? (tab === 'learn' ? 'learn' : tab) : 'learn');
 }
@@ -64,7 +68,7 @@ loadCourse().then(() => {
   // A fresh launch always opens on Learn. Inside a session (a reload, a link) the address is respected, and a link to a lesson always is.
   let live = false; try { live = !!sessionStorage.getItem('pomron.live'); sessionStorage.setItem('pomron.live', '1'); } catch { /* storage may be blocked */ }
   const [uid, n] = decodeURIComponent(location.hash.slice(1)).split('.');
-  if (!live && location.hash && !(D.unit[uid] && nodeOf(uid + '.' + n))) history.replaceState(null, '', location.pathname + location.search);
+  if (!live && location.hash && uid !== 'get' && !(D.unit[uid] && nodeOf(uid + '.' + n))) history.replaceState(null, '', location.pathname + location.search);
   ownCards(); start(location.hash, route, onBack, layered); route();
   connect(() => { applyPrefs(); paintDisplay(); ownCards(); redraw(); });
 }).catch(e => { console.error(e); main.innerHTML = '<div class="page"><h1>The course didn’t load</h1><p>Check your connection, then reload the page.</p></div>'; });

@@ -1,6 +1,7 @@
 // Cloud: the language intelligence hub. The Cloud Translator leads; Dictionary, Explorer and Sentence Analyzer stand beside it.
 // Routes: #cloud, #cloud.translate, #cloud.dictionary(.word), #cloud.explorer(.word), #cloud.analyzer
 // The translator's model is one function in js/cloud-model.js. What is remembered lives under pomron.cloud (js/cloud-store.js).
+import { toolsPart } from './tools.js';
 import { stop } from './audio.js';
 import { icon } from './icons.js';
 import { top, ask } from './ui.js';
@@ -31,7 +32,7 @@ const TOOLS = [
 ];
 const SHOW = 'eat';   // the line the hub plays with
 function hub() {
-  stop();
+  stop(); const part = toolsPart();
   main.innerHTML = `<div class="page cl chub"><h1 class="big">Cloud</h1>
     <section class="chero glass" aria-label="Cloud Translator">
       <a class="chead" href="#cloud.translate"><i class="ymk" aria-hidden="true"></i><span><b>Cloud Translator</b><small>English to Chinese, eight modes</small></span>${icon('right')}</a>
@@ -40,7 +41,7 @@ function hub() {
       <p class="cmline">${esc(mline(C.mode))}</p>
       <a class="btn main wide cgo" href="#cloud.translate">Translate something</a>
     </section>
-    <div class="ctiles">${TOOLS.filter(t => SUB[t[0]]).map(([r, g, name, what]) => `<a class="ctile glass" href="#${SUB[r] ? 'cloud.' + r : r === 'dictionary' ? 'words' : 'cloud.' + r}"><b class="cg" lang="zh-CN" aria-hidden="true">${g}</b><span><b>${name}</b><small>${what}</small></span></a>`).join('')}</div></div>`;
+    <div class="ctiles">${TOOLS.filter(t => SUB[t[0]]).map(([r, g, name, what]) => `<a class="ctile glass" href="#${SUB[r] ? 'cloud.' + r : r === 'dictionary' ? 'words' : 'cloud.' + r}"><b class="cg" lang="zh-CN" aria-hidden="true">${g}</b><span><b>${name}</b><small>${what}</small></span></a>`).join('')}</div>${part.html}</div>`; part.bind();
   const zh = $('.cdzh'), en = $('.cden');
   const paint = (m, first) => { const e = examplesNow()?.find(x => x.id === SHOW); if (!e) return; en.textContent = e.en; const r = e.m[m]; first ? (zh.innerHTML = zline(r.t, r.p, { cls: 'l' })) : put(zh, zline(r.t, r.p, { cls: 'l' })); };
   const room = () => { const e = examplesNow()?.find(x => x.id === SHOW); if (e) hold(zh, Object.values(e.m).map(r => zline(r.t, r.p, { cls: 'l' }))); };

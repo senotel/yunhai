@@ -140,3 +140,6 @@
 .tin :not(.tqs)>.tfb>.tnext{position:sticky;bottom:18px;margin-bottom:18px}
 @keyframes trise{from{translate:0 calc(100% + 20px)}}
 @media(prefers-reduced-motion:reduce){.tin :not(.tqs)>.tfb{animation:none}}
+
+/* under Cloud's own tools */
+.tpart{margin-top:44px}.tpart .tsec2{margin:0 4px 14px;font-size:var(--t-2xl);font-weight:500;letter-spacing:-.035em;line-height:1.1}.tlev{margin-top:22px}

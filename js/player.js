@@ -19,10 +19,37 @@ const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
 // PLAN: bump when the shape of steps changes. A place saved under an older plan, or before the chapter's content changed, is dropped.
 const PLAN = 4, forget = id => unstash(id);
 export const resumeId = lastLeft;
+const home = () => run?.made ? 'discover.item.' + run.made.id : 'learn';   // where leaving a lesson leads
 export { hasPlace };
 export const leave = () => { live++; stop(); closeDeck(); run = null; document.body.classList.remove('playing'); };
 const fail = () => { main.innerHTML = '<div class="play end"><h1>This lesson didn’t load</h1><p>Check your connection, then try again.</p><div class="acts"><button class="btn" onclick="location.reload()">Try again</button></div></div>'; };
 const quiet = () => Date.now() < quietUntil;
+
+// A lesson made in Discover: the same player over a small chapter of its own, put together from the words' home chapters (js/made.js)
+export async function openMade(item, n) {
+  const mine = ++live, les = item.lessons[n], ws = les.words.map(k => D.byKey[k]).filter(Boolean), id = `z-${item.id}.z${n + 1}`, sig = 'z' + ws.map(w => w.k).join('') + item.flow.join(), u = { id: 'z-' + item.id, en: item.name, th: ws[0]?.th };
+  document.body.classList.add('playing'); paintFade(); main.innerHTML = '<p class="wait">Opening…</p>';
+  try {
+    const ths = [...new Set(ws.map(w => w.th))], [themes, inks] = await Promise.all([Promise.all(ths.map(loadTheme)), Promise.all(ths.map(loadStrokes))]);
+    if (mine !== live) return;
+    const homes = new Set(ws.map(w => w.u)), pics = themes.flatMap(t => t.units).filter(x => homes.has(x.id)).flatMap(x => x.pics.flat()).filter(p => ws.some(w => p.s.t.includes(w.w)));
+    const none = { chats: [], says: [], notes: [], chars: [], talks: [], dialogues: [] }, unit = { ...none, id: u.id, lessons: [{ words: ws.map(w => w.k) }], pics: [pics] }, ink = Object.assign({}, ...inks);
+    const near = D.words.filter(w => !w.own && homes.has(w.u) && !ws.includes(w)), pool = [...near, ...shuffle(D.words.filter(w => !w.own && !homes.has(w.u))).slice(0, 60)];
+    const old = stashed(id, sig), q = old?.q || stepsFor('z', unit, D.byKey, { flow: item.flow, pool, audio: !quiet(), strokes: new Set(Object.keys(ink)), hard: HARD, easy: EASY.c, due: [], known });
+    run = { id, i: 0, n: q.length, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0, ...old, q, unit, u, node: { n: 'z', t: item.lessons.length > 1 ? `Lesson ${n + 1}` : item.name, type: 'made' }, ink, sig, made: item, at: 0, no: n };   // a lesson left half way carries on where it was
+    pct = 100 * run.i / run.n; shell(); draw();
+  } catch (e) { console.error(e); if (mine === live) fail(); }
+}
+function finishMade(r, score, taught) {
+  const key = `z-${r.made.id}.z${r.no + 1}`, met = [...new Set((r.q || []).filter(s => s.type === 'word').map(s => s.k))], more = r.made.lessons[r.no + 1];
+  stopDone(key, score); countReview(); save();
+  const ks = met.length ? met : r.missed || [];
+  main.innerHTML = `<div class="play end"><p class="kick">${esc(r.made.name)}</p>${r.asked ? `<p class="fig num"><span>${score}</span><small>%</small></p>` : ''}<h1>${more ? `${esc(r.node.t)} complete` : r.made.lessons.length > 1 ? 'Course complete' : 'Lesson complete'}</h1>
+    <div class="score">${met.length ? `<div><b class="num">${met.length}</b><span>New word${met.length === 1 ? '' : 's'}</span></div>` : ''}<div><b class="num">${streak()}</b><span>Day streak</span></div><div><b class="num">+10</b><span>XP</span></div></div>
+    ${ks.length ? `<h3>${met.length ? 'Words you met' : 'Worth another look'}</h3><ul class="recap card">${ks.map(k => D.byKey[k]).filter(Boolean).map(recapRow).join('')}</ul>` : ''}</div>
+    <footer class="foot endf">${more ? `<a class="btn main go" href="#play.${r.made.id}.${r.no + 1}">Next${icon('right')}</a><a class="btn soft" href="#discover.item.${r.made.id}">Done</a>` : `<a class="btn main go" href="#discover.item.${r.made.id}">Done</a>`}</footer>`;
+  run = null; scrollTo(0, 0); sfxReset('right'); sfx(r.asked && score === 100 ? 'perfect' : 'done');
+}
 
 export async function openNode(id) {
   const u = D.unit[id.split('.')[0]], node = nodeOf(id), mine = ++live;
@@ -52,8 +79,8 @@ const HARD = new Set(), OLD = new Set(), EASY = { c: '' }; fetch('data/above.jso
 const brief = g => (g || '').split(/[;(]/)[0].trim() || g;
 function dress(pane, st) {
   const node = run.id.split('.')[1], kind = node[0], n = +node.slice(1), told = run.told ||= [];
-  const fresh = new Set(kind === 'l' || kind === 'p' ? run.unit.lessons[n - 1]?.words : kind === 's' ? run.unit.lessons.flatMap(l => l.words) : []);   // in the story, all the chapter's words
-  const met = new Set(run.q.slice(0, run.i + 1).filter(s => s.type === 'word').map(s => s.k));
+  const fresh = new Set(kind === 'l' || kind === 'p' ? run.unit.lessons[n - 1]?.words : kind === 's' || kind === 'z' ? run.unit.lessons.flatMap(l => l.words) : []);   // in the story, all the chapter's words
+  const met = new Set(kind === 'z' ? [...run.unit.lessons[0].words, ...Object.keys(state.cards)] : run.q.slice(0, run.i + 1).filter(s => s.type === 'word').map(s => s.k));
   // the meaning printed is the one the word has in this sentence (core.js senseIn). A later course word used in an
   // everyday sense (白 as white, 才 as only then) is no stranger; used in the sense the course will teach, it is.
   const here = {}; for (const s of sents(st, run.unit, D.byKey)) s.t.forEach((t, i) => { here[t] ||= senseIn(s, i); });
@@ -87,11 +114,11 @@ function shell() {
   $('.quit').onclick = quit; $('.disp').onclick = openDisplay; $('.more').onclick = menu; $('.noear').onclick = cantListen;
 }
 // Back inside a lesson: ask once there is something to lose; otherwise (not started, or the finish page) just go to Learn
-export const backOut = () => { if (run && run.i > 0 && run.i < run.q.length) { quit(); return 'stay'; } return 'learn'; };
+export const backOut = () => { if (run && run.i > 0 && run.i < run.q.length) { quit(); return 'stay'; } return home(); };
 function quit() {
-  if (!run.i || run.i >= run.q.length) { go('learn'); return; }
+  if (!run.i || run.i >= run.q.length) { go(home()); return; }
   const left = run.q.length - run.i;
-  openSheet(`<div class="ask2"><div class="prog" role="img" aria-label="${run.i} of ${run.q.length} done"><i style="width:${100 * run.i / run.q.length}%"></i></div><h1>Leaving already?</h1><p>${left < 5 ? `Only ${left} more to go.` : run.i * 2 > run.q.length ? 'You’re over halfway there.' : 'You’re doing well.'} Your place is saved either way.</p><button class="btn wide main stay">Keep going</button><a class="btn soft wide" href="#learn">Leave for now</a></div>`, 'dialog');
+  openSheet(`<div class="ask2"><div class="prog" role="img" aria-label="${run.i} of ${run.q.length} done"><i style="width:${100 * run.i / run.q.length}%"></i></div><h1>Leaving already?</h1><p>${left < 5 ? `Only ${left} more to go.` : run.i * 2 > run.q.length ? 'You’re over halfway there.' : 'You’re doing well.'} Your place is saved either way.</p><button class="btn wide main stay">Keep going</button><a class="btn soft wide" href="#${home()}">Leave for now</a></div>`, 'dialog');
   $('.stay').onclick = closeSheet;
 }
 // Speaking speed lives in state.opt.speed, the same setting as in Settings; a change is heard at once.
@@ -103,7 +130,7 @@ function menu() {
     <li><button class="m1">${icon('list')}<span><b>Words in this chapter</b></span>${icon('right')}</button></li><li><button class="m2">${icon('next')}<span><b>Skip this exercise</b></span></button></li><li><button class="m3">${icon('redo')}<span><b>Start this stop again</b></span></button></li></ul>`);
   $('#sheet .seg').onclick = e => { const b = e.target.closest('[data-v]'); if (!b || +b.dataset.v === +state.opt.speed) return; setOption('speed', +b.dataset.v); speak(SAMPLE); };
   $('.m4').onclick = e => { const on = state.opt.fade === 'off'; setOption('fade', on ? 'on' : 'off'); e.currentTarget.setAttribute('aria-checked', on); paintFade(); };
-  $('.m1').onclick = () => openSheet(`<h1 class="mid">Words in this chapter</h1><ul class="recap">${D.words.filter(w => w.u === run.u.id).map(recapRow).join('')}</ul>`);
+  $('.m1').onclick = () => openSheet(`<h1 class="mid">Words in this chapter</h1><ul class="recap">${(run.made ? run.unit.lessons[0].words.map(k => D.byKey[k]) : D.words.filter(w => w.u === run.u.id)).map(recapRow).join('')}</ul>`);
   $('.m2').onclick = next; $('.m3').onclick = () => { const id = run.id; closeSheet(); forget(id); openNode(id); };
 }
 function cantListen() {
@@ -376,14 +403,16 @@ const STEPS = {
   // The hook: a question from the story and one line that can't be read yet. Nothing is asked; the stop is the way to the answer.
   hook(st, w, el, foot) {
     const o = run.unit.open[st.n], [a, i] = o.pic;
-    el.innerHTML = `<div class="hero-pic hookp">${photo(run.unit.pics[a][i].pic)}</div><h1 class="hookh">${esc(o.q)}</h1><div class="hookl">${say(plain(o.s), 'Play the line')}<div><p lang="zh-CN">${esc(plain(o.s))}</p><small>You’ll understand this line in ${mins(run.q)} minutes.</small></div></div>`;
+    el.innerHTML = `<div class="hero-pic hookp">${photo(run.unit.pics[a][i].pic)}</div><h1 class="hookh">${esc(o.q)}</h1><div class="hookg" role="radiogroup" aria-label="Your guess">${o.g.map((g, i) => `<button role="radio" aria-checked="${st.g === i}" data-g="${i}">${esc(g)}</button>`).join('')}</div><div class="hookl">${say(plain(o.s), 'Play the line')}<div><p lang="zh-CN">${esc(plain(o.s))}</p><small>You’ll understand this line in ${mins(run.q)} minutes.</small></div></div>`;
+    // a guess first: people who have guessed want the answer more and remember it better. It is never marked.
+    $('.hookg', el).onclick = e => { const b = e.target.closest('[data-g]'); if (!b) return; st.g = +b.dataset.g; chime('tap'); $$('[data-g]', el).forEach(x => x.setAttribute('aria-checked', x === b)); };
     cont(foot, 'Find out'); speak(plain(o.s));
   },
   // The payoff: the same line, after its words have been learned
   payoff(st, w, el, foot) {
-    const o = run.unit.open[st.n], s = o.s, E = [s.e, ...o.x];
+    const o = run.unit.open[st.n], s = o.s, E = [s.e, ...o.x], g = run.q.find(x => x.type === 'hook' && x.n === st.n)?.g, mine = g == null ? '' : g === o.a ? 'Your guess was right. ' : `You guessed “${o.g[g]}”. `;
     el.innerHTML = `<p class="kick hookk">${esc(o.q)}</p>${ask('Now you can read it')}<div class="stim"><div class="qline">${say(plain(s), 'Play the line')}<p class="zhq">${line(s, { mark: -1 })}</p></div></div>`;
-    choices(el, foot, st.opts, 0, (ok, pick) => judge(ok, foot, `${full([{ s }])}<p class="sohk">${esc(o.so)}</p>`, { voice: plain(s), mine: { lab: 'You chose', html: textMine(E[pick]) } }), k => esc(E[k]), 'long'); speak(plain(s));
+    choices(el, foot, st.opts, 0, (ok, pick) => judge(ok, foot, `${full([{ s }])}<p class="sohk">${esc(mine + o.so)}</p>`, { voice: plain(s), mine: { lab: 'You chose', html: textMine(E[pick]) } }), k => esc(E[k]), 'long'); speak(plain(s));
   },
   // Meeting a word: the character first, its sound, what it means, then the word at work (with a picture when the unit has one for it)
   word(st, w, el, foot) {
@@ -768,10 +797,11 @@ export function finish(r) {
   stop(); forget(r.id); hidePop();
   const score = r.asked ? Math.round(100 * r.right / r.asked) : 100, id = r.id;
   // a late word (one that moved into a stop already finished) gets its card here too, though it was only shown and checked
-  const taught = [...(r.node.type === 'lesson' ? r.unit.lessons[+r.node.n[1] - 1].words : []), ...(r.q || []).filter(s => s.late && s.type === 'word').map(s => s.k)];
+  const taught = [...(r.node.type === 'lesson' ? r.unit.lessons[+r.node.n[1] - 1].words : []), ...(r.q || []).filter(s => (s.late || r.made) && s.type === 'word').map(s => s.k)];
   // one report per word this stop tested goes to the memory schedule the flash cards use
   if (!r.deck) commit(r.tally || {}, taught, r.asked ? Math.round((r.ms || 0) / r.asked / 1000) : 0);
   const [t1, t2] = r.sp || [0, 0], quicker = t1 && t2 && t2 < t1 ? Math.round(100 * (1 - t2 / t1)) : 0;
+  if (r.made) return finishMade(r, score, taught);
   const medal = complete(id, score), nx = after(id), ks = taught.length ? taught : r.missed || [], same = nx && nx.split('.')[0] === r.u.id, nn = nx && nodeOf(nx);
   const days = streak(), rest = restNow(), due = rest ? dueCards().length : 0;
   const stat = (v, label, unit = '') => `<div><b class="num"><span data-to="${v}">${v}</span>${unit}</b><span>${label}</span></div>`;

@@ -54,7 +54,7 @@ export function startDeck(ks, { onDone = null, again = null, mode = null, form =
   $('.fr').onclick = e => { const g = +e.target.closest('button')?.dataset.g; if (g) grade(g); };
   scrollTo(0, 0); card(true);
 }
-const home = () => /^(tools$|cards|allwords|set\.|me$)/.test(here()) ? here() : deck?.onDone ? 'learn' : 'cards';
+const home = () => /^(cloud$|discover|cards|allwords|set\.|me$)/.test(here()) ? here() : deck?.onDone ? 'learn' : 'cards';
 const exit = () => { closeSheet(); go(home()); };
 // Back inside a deck: ask once a card has been answered, otherwise return to the page the deck was opened from
 export const deckBack = () => { if (!deck) return $('.deck') ? home() : null; if (deck.n) { quit(); return 'stay'; } return home(); };
@@ -230,7 +230,7 @@ export function cardsPage() {
 const pickState = { th: 1, on: new Set() };
 export function allWords() {
   const t = D.outline.find(x => x.n === pickState.th), of = id => D.words.filter(w => w.u === id), count = () => D.words.filter(w => pickState.on.has(w.u)).length;
-  main.innerHTML = `<div class="page picker"><header class="pt mid2"><a class="ib" href="#tools" aria-label="Back">${icon('left')}</a><h1>Words</h1><a class="ib" href="#words" aria-label="Search">${icon('search')}</a></header>
+  main.innerHTML = `<div class="page picker"><header class="pt mid2"><a class="ib" href="#cloud" aria-label="Back">${icon('left')}</a><h1>Words</h1><a class="ib" href="#words" aria-label="Search">${icon('search')}</a></header>
     <div class="srow"><button class="drop sect"><span>${esc(t.en)}</span>${icon('down')}</button><button class="btn soft small all"></button></div>
     <ul class="units">${t.units.map(u => { const ws = of(u.id), got = ws.filter(w => state.cards[w.k]).length; return `<li><div class="ur"><button class="un">${thumb(u.pic)}<span><b>${esc(u.en)}</b><small>${ws.length} words${got ? `, ${got} met` : ''}</small></span></button><button class="ex" aria-expanded="false" aria-label="Show words">${icon('down')}</button><button class="ck" role="checkbox" aria-checked="${pickState.on.has(u.id)}" data-u="${u.id}" aria-label="${esc(u.en)}"><i>${icon('check')}</i></button></div><div class="fold"><ul class="recap">${ws.map(w => `<li><span class="wz">${token(w.w, w.p)}</span><span>${esc(w.g)}</span>${starBtn(w.k)}</li>`).join('')}</ul></div></li>`; }).join('')}</ul>
     <footer class="pf glass"><button class="drop mode" aria-label="Mode"><em>${modeName()}</em>${icon('down')}</button><button class="btn main begin"></button></footer></div>`;

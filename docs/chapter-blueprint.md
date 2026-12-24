@@ -33,6 +33,7 @@ The last page of a stop shows the chapter's question again while it is still ope
 - `s`, `e`: a line from the chapter's own dialogue or story, so it is already recorded, using at least one word of this stop.
 - `x`: two wrong readings that differ in one fact each (who, or what happened). Never silly.
 - `so`: one or two short sentences that settle the question and add a smile.
+- `g`, `a`: three short guesses and which one is right. The learner may guess before learning; it is never marked, and the payoff remembers it.
 - `pic`: a photograph of the chapter that shows the scene without giving the answer away.
 
 ## Before a chapter counts as done

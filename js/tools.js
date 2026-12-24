@@ -1,12 +1,11 @@
 // Tools: practice outside the lessons. Nothing here is locked: a learner who has never opened a lesson chooses a level and starts.
 //   Flashcards on top (js/deck.js does the reviewing), then Listening  Speaking  Reading  Characters  Tones  Match  Patterns  Going to China
-// Routes: #tools, #tools.listen, .speak, .read, .read.<chapter>, .write, .write.<character>, .tones, .match, .grammar, .china, .china.<section>
+// Their front page is the lower half of Cloud (toolsPart). Routes: #tools.listen, .speak, .read, .read.<chapter>, .write, .write.<character>, .tones, .match, .grammar, .china, .china.<section>
 // The level and topic live in js/tools-kit.js (localStorage key pomron.tools); the sentences are graded by tools/tools_index.py.
 import { state } from './store.js';
-import { stop } from './audio.js';
 import { startDeck, neediest } from './deck.js';
 import { $, D, main, esc, dueCards, starred } from './core.js';
-import { T, turn, scopeBar, setRedraw, index, counts, level, plural } from './tools-kit.js';
+import { T, turn, scopeBar, setRedraw, index, counts, level } from './tools-kit.js';
 import { levelNote } from './tools-level.js';
 import { listenPage, tonesPage } from './tools-ear.js';
 import { speakPage } from './tools-say.js';
@@ -39,20 +38,21 @@ function cardsHero() {
       <nav class="tclinks" aria-label="More cards"><a href="#allwords"><b>All words</b><em class="num">${D.words.filter(w => !w.own).length.toLocaleString('en')}</em></a>${stars.length ? `<button class="tcstars"><b>Starred</b><em class="num">${stars.length}</em></button>` : '<a href="#cards"><b>Starred</b><em class="num">0</em></a>'}<a href="#cards"><b>Sets</b><em>${sets ? `<span class="num">${sets}</span>, ` : ''}${sets ? 'mode' : 'Mode, count'}</em></a></nav>
     </section>` };
 }
-function home() {
-  setRedraw(home); turn(); stop();
-  const total = Object.values(T.n).reduce((a, b) => a + b, 0), hero = cardsHero();
-  main.innerHTML = `<div class="page tools thomep"><h1 class="big">Tools</h1>
-    ${hero.html}
-    <h3 class="tsec">Practice</h3>${scopeBar()}<p class="tlevel">${esc(levelNote(level(), counts()))}</p>
-    <div class="tgrid">${TOOLS.map(([r, g, name, what, min]) => `<a class="ttool glass" href="#tools.${r}"><b class="tg" lang="zh-CN" aria-hidden="true">${g}</b><span><b>${name}</b><small>${what}</small></span>${T.n[r] ? `<em class="num">${T.n[r]}×</em>` : min ? `<em>${min}</em>` : ''}</a>`).join('')}</div>
-    <p class="fine tfoot">${total ? `${plural(total, 'session')} done here, ${T.xp} XP. ` : ''}Everything is open from the first day. Your level is remembered.</p></div>`;
-  const go = () => startDeck(hero.ks);
-  $('.tcgo').onclick = go; $('.tcstack').onclick = go;
-  if ($('.tcstars')) $('.tcstars').onclick = () => startDeck([...hero.stars].sort(() => Math.random() - .5));
-  index().then(() => { const p = $('.thomep .tlevel'); if (p) p.textContent = levelNote(level(), counts()); }, () => {});
+// The tools stand under Cloud's own, on the same page (js/cloud.js hub). html, and what to do once it is on the page.
+export function toolsPart() {
+  turn(); const hero = cardsHero();
+  const html = `<section class="tools tpart" id="tools"><h2 class="tsec2">Practice</h2>${hero.html}
+    <div class="tlev">${scopeBar()}<p class="tlevel">${esc(levelNote(level(), counts()))}</p></div>
+    <div class="tgrid">${TOOLS.map(([r, g, name, what, min]) => `<a class="ttool glass" href="#tools.${r}"><b class="tg" lang="zh-CN" aria-hidden="true">${g}</b><span><b>${name}</b><small>${what}</small></span>${T.n[r] ? `<em class="num">${T.n[r]}×</em>` : min ? `<em>${min}</em>` : ''}</a>`).join('')}</div></section>`;
+  return { html, bind() {
+    const box = $('.tpart'), go = () => startDeck(hero.ks); if (!box) return;
+    setRedraw(() => { const old = $('.tpart'); if (!old) return; const p = toolsPart(); old.outerHTML = p.html; p.bind(); });
+    $('.tcgo', box).onclick = go; $('.tcstack', box).onclick = go;
+    if ($('.tcstars', box)) $('.tcstars', box).onclick = () => startDeck([...hero.stars].sort(() => Math.random() - .5));
+    index().then(() => { const p = $('.tpart .tlevel'); if (p) p.textContent = levelNote(level(), counts()); }, () => {});
+  } };
 }
 export function toolsPage(rest = '') {
   const [a, ...b] = rest.split('.');
-  (PAGES[a] || home)(b.join('.'));
+  (PAGES[a] || listenPage)(b.join('.'));
 }

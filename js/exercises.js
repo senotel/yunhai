@@ -177,7 +177,7 @@ export function stepsFor(node, unit, byKey, ctx = {}) {
   // never shown. The next stop opened shows them first (a New word card marked late, then its meaning), before its own steps.
   ctx = { ...ctx };
   const q0 = plan(node, unit, byKey, ctx), own = new Set(q0.filter(s => s.type === 'word').map(s => s.k));
-  const late = node === 'c' || node === 'v' ? [] : [...new Set(ctx.owed || [])].filter(k => byKey[k]?.u === unit.id && !own.has(k)).flatMap(k => [{ type: 'word', k, late: 1 }, { ...ctx.mk(byKey[k]), late: 1 }]);
+  const late = node === 'c' || node === 'v' || node === 'z' ? [] : [...new Set(ctx.owed || [])].filter(k => byKey[k]?.u === unit.id && !own.has(k)).flatMap(k => [{ type: 'word', k, late: 1 }, { ...ctx.mk(byKey[k]), late: 1 }]);
   const q = late.length ? [...q0.filter(s => s.type === 'lead'), ...late, ...q0.filter(s => s.type !== 'lead')] : q0, twice = (a, b) => a && b && a.k != null && a.k === b.k && WORDY.has(a.type) && WORDY.has(b.type) && !a.stage && !b.stage;   // (stages of writing one character belong together)
   const lo = q.findLastIndex(s => s.type === 'word') + 2;   // a lesson's run of meeting words stays as it is
   const bad = i => twice(q[i - 1], q[i]) || twice(q[i], q[i + 1]), end = q.length - 1, last = q[end]?.type;
@@ -201,7 +201,7 @@ function plan(node, unit, byKey, ctx) {
   // what has been taught when this stop opens, and what came before the chapter
   const upto = kind === 'l' || kind === 'p' ? n : kind === 'r' || kind === 't' ? n * 2 : 4, mine = groups.slice(0, upto).flat(), known = new Set(mine.map(w => w.k));
   const before = words.slice(0, at[unit.id]?.[0] ?? 0);
-  let cand = [...mine, ...before.slice(-200)], unseen = [];   // unseen: this lesson's words that haven't been shown yet
+  let cand = [...mine, ...before.slice(-200), ...(kind === 'z' ? ctx.pool || [] : [])], unseen = [];   // unseen: this lesson's words that haven't been shown yet
   // at the very start of the course too few words have been taught to choose among: then the chapter's own words fill in
   const thin = cand.length < 40, wide = thin ? [...new Set([...cand, ...all, ...(ctx.pool || [])])] : cand; if (thin) cand = [...new Set([...cand, ...all])];   // wide: for meanings in English, where an untaught word does no harm
   // Near-twins (a shared character in the same part of speech, or meanings that overlap) are never each other's wrong
@@ -209,7 +209,7 @@ function plan(node, unit, byKey, ctx) {
   const twin = (a, b) => a !== b && ((twins[a.k] ||= {})[b.k] ??= alike(a.g, b.g) || (sort(a) === sort(b) && [...a.w].some(c => b.w.includes(c))));
   const early = (w, v) => !!v && twin(w, v) && !(isKnown(w.k) && isKnown(v.k));
   // a wrong choice the learner can't know (a word taught later, or one above the level) teaches nothing and can't be explained
-  const hard = ctx.hard || new Set(), far = t => { const v = byWord[t]; return v ? !known.has(v.k) && idx[v.k] >= (at[unit.id]?.[0] ?? 0) && !(thin && v.u === unit.id) || unseen.includes(v) : hard.has(t); };
+  const hard = ctx.hard || new Set(), far = t => { const v = byWord[t]; return v ? !known.has(v.k) && idx[v.k] >= (at[unit.id]?.[0] ?? 0) && !(thin && v.u === unit.id) && kind !== 'z' || unseen.includes(v) : hard.has(t); };
   const safeX = w => w.x.filter(x => !early(w, byWord[x]) && !far(x));
   // Older words to bring back: the ones the schedule says are due. Without a schedule (tests, a first run), recent chapters.
   const dues = ctx.due ? ctx.due.map(k => byKey[k]).filter(w => w && w.u !== unit.id) : weave(mix(before.slice(-18)), mix(before.slice(-120, -18)).slice(0, 4));
@@ -460,6 +460,19 @@ function plan(node, unit, byKey, ctx) {
     const inIt = new Set(unit.story.p.flatMap(p => p.t)), told = mix(all.filter(w => inIt.has(w.w) && alt(w))), p = spareLine(unit.story.p)[0], qs = unit.story.qs, d2 = due('meaning', 'cloze');
     const mid = [[told[0] && cloze(told[0], alt(told[0])), d2[0]], [p && order(p, wordIn(p), 2), d2[1]]];
     return [{ type: 'story' }, ...qs.flatMap((_, j) => [ask('story', j), ...(mid[j] || [])])].filter(Boolean);
+  }
+  // A lesson someone designed in Discover (js/made.js): the kinds of teaching they chose, in their order (ctx.flow)
+  if (node === 'z') {
+    const ws = groups[0], some = (f, n = ws.length) => mix(ws).slice(0, n).map(f).filter(Boolean), chunks = a => { const o = []; for (let i = 0; i < a.length; i += 5) o.push(a.slice(i, i + 5)); if (o.length > 1 && o.at(-1).length < 3) o.at(-2).push(...o.pop()); return o; };
+    const BLOCK = {
+      words: () => ws.flatMap((w, i) => { unseen = ws.slice(i + 1); const r = [{ type: 'word', k: w.k }, meaning(w), !ctx.flow.includes('fill') && ws[i - 1] && cloze(ws[i - 1])]; unseen = []; return r; }),
+      pairs: () => { const r = chunks(mix(ws)).map(g => sets(pairs(g, 5, true), ...(ear ? ['sm'] : []))).filter(Boolean); return r.length ? r : some(meaning); },   // (words too alike to be told apart are asked one by one)
+      listen: () => some(listen), fill: () => some(w => cloze(w)), read: () => some((w, i) => gist(w, i % 2 ? 'zh' : 'en', ws)),
+      build: () => [...ws].sort((a, b) => size(a.s) - size(b.s)).map(w => build(w, 2)), type: () => some(w => type(w)), check: () => some(meaning),
+      write: () => some(w => { const c = [...w.w].find(c => ink.has(c)); return c && { type: 'write', k: w.k, c }; }, 5),
+      speak: () => [...ws].filter(w => w.s.t.length <= 18).sort((a, b) => size(a.s) - size(b.s)).slice(0, 5).map(w => ({ type: 'speak', k: w.k, pass: 1 })), pic: () => some(w => picword(w, ws))
+    };
+    return (ctx.flow || []).flatMap(b => BLOCK[b]?.() || []).filter(Boolean);
   }
   // Speaking: see the meaning, say it from memory, then hear the model. Short sentences first; then all of them once more.
   if (node === 'k') {

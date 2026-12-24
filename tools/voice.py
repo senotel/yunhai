@@ -10,6 +10,7 @@ Kokoro-82M v1.1-zh (Apache 2.0, runs on an ordinary computer).
 
 Needs ffmpeg and: pip install kokoro "misaki[zh]" onnx onnxruntime sherpa-onnx soundfile   (check also uses praat-parselmouth).
 The first run of make writes the engine to CLIPS/kokoro.onnx (a few minutes, 330 MB).
+Sentences are spoken by the twelve voices of tools/cast.py: see tools/voice_cast.py.
 Every clip is listened to by a speech recogniser as it is made and recorded again when a syllable is missing, added or wrong.
 A lone word is spoken inside a phrase ("请跟我读：…") and cut out at the pauses, which keeps it steady and at a normal pace.
 """
@@ -53,7 +54,7 @@ def lines():
                 for x in r: yield one(4, x['s'])
             for t in u['talks']:
                 for x in t['ex']: yield one(4, x['s'])
-            for x in u['story']['p']: yield one(5, x, 'zf_002')
+            for x in u['story']['p']: yield one(5, x, cast.NARRATOR)
             for t in dict.fromkeys(map(clean, tiles)): yield n, u['id'], 't', t, word(t)
 
 def plan():
@@ -386,6 +387,7 @@ def todo(out, k=0, of=1):
     for t, (o, v) in plan().items():
         if cast.h(t) % of != k: continue
         for slow in (0, 1)[:1 if o[1] == 2 else 2]:               # tiles are only ever played at normal speed
+            if v not in PACE: continue                                    # a designed voice says it: tools/voice_cast.py
             if not os.path.exists(f'{out}/{master(t, slow)}'): jobs.append(((0 if o[0] <= FIRST else 1 + slow, o[0], o[1] + slow / 2), slow, v, t))
     return sorted(jobs)                                           # headwords and unit 1 in both speeds, then every line at normal speed, then slowly
 
@@ -510,6 +512,8 @@ def pack(out, old=''):
     def write(f, b):
         if not os.path.exists(f) or open(f, 'rb').read() != b: open(f, 'wb').write(b)                                  # an unchanged file is not touched
     def clip(t, slow=False):
+        if 'q_' + name(t)[:-3] + 'flac' in have and kind[t] not in (0, 2):              # one of the twelve chosen voices
+            f = ('qs_' if slow else 'q_') + name(t)[:-3] + 'flac'; return mp3(out, f, slow) if f in have else None
         if hfile(t) in have: return mp3(out, hfile(t, slow)) if hfile(t, slow) in have else None   # read by a person; with no slowed copy the player repeats it as it is
         if master(t, slow) in have: return mp3(out, master(t, slow), slow and not short(t))
         if not slow and old and kind[t] and os.path.exists(f'{old}/{name(t)}'): borrowed.add(t); return open(f'{old}/{name(t)}', 'rb').read()   # never for a headword

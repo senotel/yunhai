@@ -82,7 +82,7 @@ function pickTopic() {
 }
 export { scopeBar };
 // title bar with Back, the level (and topic) row, then the tool
-export function page(cls, title, body, { back = '#tools', scope = true, topic = false, right = '' } = {}) {
+export function page(cls, title, body, { back = '#cloud', scope = true, topic = false, right = '' } = {}) {
   turn(); stop();
   main.innerHTML = `<div class="page subp tools tin ${cls}">${top(title, { back, right: right || (topic ? topicBtn() : '') })}${scope ? scopeBar() : ''}${topic && +T.topic ? `<p class="ttopicn">${esc(topicName())}</p>` : ''}<div class="tbox">${body}</div></div>`;
   return $('.tbox');
@@ -130,6 +130,6 @@ export function result(box, { tool, right, total, again, big, still = false, lin
   countReview(); save();   // a finished session is a day's practice, as a lesson is
   sfx(right === total ? 'perfect' : 'done');
   box.innerHTML = `<div class="tend"><p class="tbig num">${big ?? `${right}<small>of ${total}</small>`}</p><p class="tverdict">${esc(said ?? verdict(right, total))}</p>${extra}<p class="fine num">+${xp} XP</p>
-    <button class="btn main wide tagain">${icon('redo')}Again</button><a class="btn soft wide" href="#tools" data-back>All tools</a></div>`;
+    <button class="btn main wide tagain">${icon('redo')}Again</button><a class="btn soft wide" href="#cloud" data-back>All tools</a></div>`;
   $('.tagain', box).onclick = again; if (!still) scrollTo(0, 0);
 }

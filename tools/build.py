@@ -152,7 +152,7 @@ def practice(n, i, halves):
         chats.append({'a': seg({'s': c['a'], 'e': c['ae']}), 'b': seg({'s': c['b'], 'e': c['be']}),
                       'x': [wrong(f't{n}u{i + 1}', x) for x in c['x']], 'q': c['q'], 'o': c['o'], 'h': c.get('h', j // 4), 'w': uses(c['a'], c['b']), **reason(ch, 'h', c['a'], c['b'])})
     # a hook for each new-words stop: a question, and one line of the story that can't be read yet and can be at the end
-    hooks = [{'q': o['q'], 's': seg({'s': o['s'], 'e': o['e']}), 'x': o['x'], 'so': o['so'], 'pic': o['pic']} for o in u.get('open', [])]
+    hooks = [{'q': o['q'], 's': seg({'s': o['s'], 'e': o['e']}), 'x': o['x'], 'so': o['so'], 'pic': o['pic'], 'g': o['g'], 'a': o['a']} for o in u.get('open', [])]
     return {**({'open': hooks} if hooks else {}), 'chats': chats,
             'says': [{'t': seg({'s': c['t'], 'e': c['e']}), 'o': [{**seg({'s': x, 'e': e}), **(reason(ch, 's', c['t'], x) if k else {})} for k, (x, e) in enumerate(zip(c['o'], c['oe']))], 'h': j // 2, 'w': uses(c['t'], c['o'][0])} for j, c in enumerate(u['says'])],
             'notes': [{'s': seg(c), 'q': seg({'s': c['q'], 'e': c['qe']}), 'a': c['a'], 'h': j // 2, 'w': uses(c['s'], c['q']), **reason(ch, 'n', c['s'], c['q'])} for j, c in enumerate(u['notes'])]}

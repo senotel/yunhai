@@ -73,7 +73,7 @@ const sent = ([z, p, e, m]) => { const t = z.split(' '), py = p.split(' '); let 
 const GBd = k => new Date(k + 'T12:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 export async function chinaPage(id) {
   setRedraw(() => chinaPage(id));
-  const box = page('tguide', 'Going to China', '', { back: id ? '#tools.china' : '#tools', scope: false }), t = R.n; loading(box, 'Opening the guide');
+  const box = page('tguide', 'Going to China', '', { back: id ? '#tools.china' : '#cloud', scope: false }), t = R.n; loading(box, 'Opening the guide');
   let g; try { g = await getGuide(); } catch { if (t === R.n) failed(box, () => chinaPage(id)); return; }
   if (t !== R.n) return; const s = g.sections.find(x => x.id === id);
   if (!s) { box.innerHTML = `<p class="tlead">What to know before a first visit, in plain words, with sentences you can use.</p>

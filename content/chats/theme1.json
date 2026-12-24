@@ -268,7 +268,13 @@
      "pic": [
       0,
       0
-     ]
+     ],
+     "g": [
+      "A neighbour",
+      "Her old teacher",
+      "Her grandma"
+     ],
+     "a": 2
     },
     {
      "q": "The door opens. What does Grandma call her?",
@@ -282,7 +288,13 @@
      "pic": [
       1,
       1
-     ]
+     ],
+     "g": [
+      "Her full name",
+      "A sweet nickname",
+      "Nothing, she cries"
+     ],
+     "a": 1
     },
     {
      "q": "The wedding has begun. Who is the most nervous person here?",
@@ -296,7 +308,13 @@
      "pic": [
       1,
       2
-     ]
+     ],
+     "g": [
+      "The groom",
+      "The bride",
+      "Grandma"
+     ],
+     "a": 0
     },
     {
      "q": "The groom shakes your hand. Something isn’t right. What is it?",
@@ -310,7 +328,13 @@
      "pic": [
       0,
       2
-     ]
+     ],
+     "g": [
+      "It’s ice cold",
+      "He won’t let go",
+      "It’s soaking wet"
+     ],
+     "a": 2
     }
    ]
   },
