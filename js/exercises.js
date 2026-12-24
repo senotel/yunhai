@@ -38,9 +38,9 @@ export const EAR = new Set(['listen', 'hear']);
 // chars: how many characters are learned by hand; stages: what is done with each, in order (watch the strokes, trace over
 // the outline, write while the outline fades, write from memory); words: how many whole words are then written into a sentence.
 export const WRITING = { chars: 3, stages: ['watch', 'trace', 'fade', 'memory'], words: 2 };
-export const TIER = { pairs: 1, gist: 1, picword: 1, meaning: 1, listen: 1, cloze: 1, hear: 1, reply: 1, say: 1, note: 1, caption: 1, order: 2, chat: 2, type: 3, spell: 3, write: 3, speak: 3 };
+export const TIER = { pairs: 1, gist: 1, picword: 1, meaning: 1, listen: 1, cloze: 1, hear: 1, reply: 1, say: 1, note: 1, caption: 1, payoff: 1, order: 2, chat: 2, type: 3, spell: 3, write: 3, speak: 3 };
 // Steps that only show something: nothing is asked. guess asks, but before the word is taught, so it never counts.
-export const SHOWN = new Set(['lead', 'word', 'grammar', 'talk', 'dialogue', 'story', 'char', 'guess']);
+export const SHOWN = new Set(['lead', 'hook', 'word', 'grammar', 'talk', 'dialogue', 'story', 'char', 'guess']);
 const text = s => s.t.join('');
 // steps that are about one word (the others are about a chat, a picture or a text, and only carry the word they exercise)
 export const WORDY = new Set(['meaning', 'listen', 'cloze', 'type', 'spell', 'write', 'order', 'picword']);
@@ -70,6 +70,7 @@ export function sents(s, unit, byKey, whole = false) {
   const w = byKey[s.k], t = s.type, c = unit.chats[s.n];
   return t === 'word' ? [(p => p ? unit.pics[p[0]][p[1]].s : w.s)(picOf(unit, w))]
     : t === 'cloze' || t === 'type' || t === 'speak' ? [s.s || w.s]
+    : t === 'payoff' ? [unit.open[s.n].s]
     : t === 'gist' ? s.opts.map(k => byKey[k].s)
     : t === 'grammar' ? unit.lessons[s.n].grammar.ex
     : t === 'talk' ? unit.talks[s.n].ex.map(x => x.s)
@@ -320,7 +321,7 @@ function plan(node, unit, byKey, ctx) {
 
   if (kind === 'l') {
     // Meet a word and recognise it at once, meet the next, then come back to the one before in a sentence.
-    const ws = groups[n - 1], m = ws.length, q = n === 1 ? [{ type: 'lead' }] : [], g = les[n - 1].grammar, d2 = n > 1 ? due('meaning', 'cloze') : [];
+    const ws = groups[n - 1], m = ws.length, hk = unit.open?.[n - 1], q = [...(n === 1 ? [{ type: 'lead' }] : []), ...(hk ? [{ type: 'hook', n: n - 1 }] : [])], g = les[n - 1].grammar, d2 = n > 1 ? due('meaning', 'cloze') : [];
     // Two of the words are read in whole sentences in place of a gap-fill: the one whose sentence is built at the end
     // (Chinese to English), and one more (English to Chinese). One word with a photograph comes back as the photograph alone.
     // Its choices are sentences of words already shown, so the first of these comes after the third word.
@@ -336,13 +337,20 @@ function plan(node, unit, byKey, ctx) {
     unseen = [];
     const eRead = e && !q.some(s => s.type === 'gist' && s.of === e.k) && gist(e, 'en', ws);
     // the pattern is built with its model in view and no spare tiles: copying a shape comes before free building
-    const tail = arrange([sets(pairs(ws, 5, true), ...(ear ? ['sm'] : [])), cloze(ws[m - 1]), d2[0], g && { type: 'grammar', n: n - 1 }, gx && order(gx, null, 0, [], { g: n - 1 }), pw, d2[1], eRead, e && build(e, 2)], q.at(-1));
-    return [...q, ...tail, hand || wr && write(wr)].filter(Boolean);
+    const tail = arrange([sets(pairs(ws, 5, true), ...(ear ? ['sm'] : [])), cloze(ws[m - 1]), d2[0], g && { type: 'grammar', n: n - 1 }, gx && order(gx, null, 0, [], { g: n - 1 }), !(hk && m > 5) && pw, d2[1], eRead, e && build(e, 2)], q.at(-1));
+    // the line the stop opened with comes back last: now it can be read (unit.open, written with the chapter)
+    return [...q, ...tail, hand || wr && write(wr), hk && { type: 'payoff', n: n - 1, opts: mix([0, 1, 2]) }].filter(Boolean);
   }
+  // Typing is spread among the listening, never in a row: a word is typed once it has been picked out by ear at least two steps before
+  const weaveTyped = (hears, types) => {
+    const out = [], left = [...types], met = {};
+    hears.forEach(h => { out.push(h); if (h.k) met[h.k] ??= out.length; const i = left.findIndex(t => met[t.k] && out.length - met[t.k] >= 2); if (i >= 0) out.push(left.splice(i, 1)[0]); });
+    return [...out, ...left];
+  };
   if (node === 'p1') {
     // Listening: the first group by ear alone. Hear and choose, hear a line and answer, then type what was heard.
     const A = groups[0], c = ready('chats', 0).slice(0, 2);
-    return [sets(pairs(mix(A), 5), ...(ear ? ['sw'] : ['wm'])), ...weave(mix(A).map(listen).filter(s => s.type === 'listen'), ear ? [...c.map(hear), ...due('listen', 'listen')] : []), ...mix(A).filter(w => !keeps(w)).map(w => type(w))].filter(Boolean);
+    return [sets(pairs(mix(A), 5), ...(ear ? ['sw'] : ['wm'])), ...weaveTyped(weave(mix(A).map(listen).filter(s => s.type === 'listen'), ear ? [...c.map(hear), ...due('listen', 'listen')] : []), mix(A).filter(w => !keeps(w)).map(w => type(w)))].filter(Boolean);
   }
   if (node === 'p2') {
     // Sentences: every word of the first two groups in a whole sentence, shortest first, and the chats built tile by tile.

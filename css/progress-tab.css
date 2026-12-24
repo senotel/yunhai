@@ -46,15 +46,13 @@
 .pg-sky::before{content:"";position:absolute;inset:-40% -60%;background:linear-gradient(105deg,#0000 42%,light-dark(#ffffffe6,#ffffff3d) 50%,#0000 58%);animation:pg-sweep 4.8s var(--ease-io) infinite}
 @keyframes pg-sweep{0%,18%{transform:translateX(-62%)}82%,100%{transform:translateX(62%)}}
 .pg-replay.seen{min-height:84px}.pg-replay.seen small{color:var(--muted)}.pg-replay.seen .pg-play{width:44px;height:44px;font-size:15px;background:var(--fill);color:var(--ink);box-shadow:none}
-/* the tab itself while a Replay waits: light passes through its glass and it holds a soft glow. Only transform and opacity move. */
-#tabs a[data-replay]{color:var(--ink)}
-#tabs a[data-replay]::before{content:"";position:absolute;z-index:-1;inset:5px 4px;border-radius:var(--r-full);pointer-events:none;
-  background:radial-gradient(70% 90% at 50% 40%,light-dark(#ffffff,#ffffff38),#0000 72%);box-shadow:0 0 0 .5px light-dark(#1112141f,#ffffff2e),0 0 18px 2px light-dark(#ffffffcc,#ffffff29),0 6px 16px -8px light-dark(#11121466,#000);animation:pg-glow 3.2s var(--ease-io) infinite alternate}
-#tabs a[data-replay]::after{content:"";position:absolute;top:5px;bottom:5px;left:4px;width:calc(55% - 4px);border-radius:var(--r-full);pointer-events:none;
-  background:linear-gradient(105deg,#0000 12%,light-dark(#ffffffd9,#ffffff73) 50%,#0000 88%);animation:pg-pass 3.2s var(--ease-io) infinite}
-@keyframes pg-glow{from{opacity:.5;transform:scale(.94)}to{opacity:1;transform:scale(1.03)}}
-@keyframes pg-pass{0%,25%{transform:none;opacity:0}40%{opacity:1}65%{opacity:1}80%,100%{transform:translateX(82%);opacity:0}}
-#tabs a[data-replay][data-new]::after{top:7px;bottom:auto;left:calc(50% + 9px);width:8px;background:var(--crimson);animation:none}
+/* the tab while a Replay waits: a small glint beside the icon that catches the light. It never fills the tab, which would read as selected. */
+#tabs a[data-replay]::before{content:"";position:absolute;pointer-events:none;top:3px;left:calc(50% + 7px);width:15px;height:15px;background:light-dark(var(--crimson),#fff);
+  clip-path:path("M7.5 0C8 4.6 10.4 7 15 7.5C10.4 8 8 10.4 7.5 15C7 10.4 4.6 8 0 7.5C4.6 7 7 4.6 7.5 0Z");animation:pg-glint 3.4s var(--ease-io) infinite}
+#tabs a[data-replay]::after{content:"";position:absolute;pointer-events:none;top:-3px;left:calc(50% + 1px);width:27px;height:27px;border-radius:50%;background:radial-gradient(circle,light-dark(#c8102e2e,#ffffff59),#0000 68%);animation:pg-halo 3.4s var(--ease-io) infinite}
+@keyframes pg-glint{0%,55%,100%{transform:scale(.72) rotate(0);opacity:.85}72%{transform:scale(1.18) rotate(45deg);opacity:1}88%{transform:scale(.72) rotate(90deg);opacity:.85}}
+@keyframes pg-halo{0%,55%,100%{opacity:.25;transform:scale(.7)}72%{opacity:1;transform:scale(1.15)}}
+#tabs a[data-replay][data-new]::after{animation:none}
 /* words I already know */
 .pk-sum{margin:6px 4px 16px;color:var(--muted);font-size:var(--t-sm)}.pk-sum b{display:block;font-size:var(--t-base);font-weight:500;color:var(--ink)}.pk-sum span{display:block}.pk-find{margin-bottom:10px}
 .pk-res{margin-bottom:8px;max-height:52vh;overflow-y:auto;overscroll-behavior:contain}.pk-res button{gap:14px}.pk-res .face{flex:none;min-width:64px;align-items:flex-start;font-size:22px}.pk-res .face small{margin-left:0}
@@ -66,5 +64,5 @@
 .pkp .fine{margin:10px 4px 0}.pk-paste{display:grid;gap:12px;padding:16px}.pk-paste .fine{margin:0 4px}
 .pk-paste textarea{width:100%;min-height:104px;padding:14px 16px;border:0;border-radius:var(--r-md);background:var(--fill);font:400 20px/1.5 Geist,var(--zh);resize:vertical;outline:0}.pk-paste textarea:focus-visible{box-shadow:inset 0 0 0 2px var(--ink)}.pk-paste textarea::placeholder{color:var(--faint)}
 @media(min-width:1100px){.page.pgp{max-width:1000px}.pgp .pg-replay{max-width:none}}
-@media(prefers-reduced-motion:reduce){.pg-sky::before,#tabs a[data-replay]::before,#tabs a[data-replay]::after{animation:none}#tabs a[data-replay]::after{background-position:50% 0;opacity:.6}}
+@media(prefers-reduced-motion:reduce){.pg-sky::before,#tabs a[data-replay]::before,#tabs a[data-replay]::after{animation:none}}
 [data-calm] .pg-sky::before,[data-calm] #tabs a[data-replay]::before,[data-calm] #tabs a[data-replay]::after{animation:none}

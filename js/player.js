@@ -367,10 +367,23 @@ function keypad(st, w, el, foot, blank, done) {
   paint();
 }
 
+const mins = q => Math.max(2, Math.round(q.length * 11 / 60));   // a step takes about eleven seconds
 const STEPS = {
   lead(st, w, el, foot) {
     el.innerHTML = `<div class="hero-pic">${photo(run.unit.lead.pic)}</div><div class="intro">${kick(`Chapter ${run.u.i + 1}`)}<h1>${esc(run.u.en)}</h1><p class="sub" lang="zh-CN">${esc(run.u.zh)}</p></div>${hook(run.u.id) ? `<p class="hookq">${esc(hook(run.u.id))}</p>` : run.unit.lead.last ? `<p class="lastl">${esc(run.unit.lead.last)}</p>` : ''}<p class="leads">${esc(run.unit.lead.en)}</p>`;
     cont(foot, 'Start');
+  },
+  // The hook: a question from the story and one line that can't be read yet. Nothing is asked; the stop is the way to the answer.
+  hook(st, w, el, foot) {
+    const o = run.unit.open[st.n], [a, i] = o.pic;
+    el.innerHTML = `<div class="hero-pic hookp">${photo(run.unit.pics[a][i].pic)}</div><h1 class="hookh">${esc(o.q)}</h1><div class="hookl">${say(plain(o.s), 'Play the line')}<div><p lang="zh-CN">${esc(plain(o.s))}</p><small>You’ll understand this line in ${mins(run.q)} minutes.</small></div></div>`;
+    cont(foot, 'Find out'); speak(plain(o.s));
+  },
+  // The payoff: the same line, after its words have been learned
+  payoff(st, w, el, foot) {
+    const o = run.unit.open[st.n], s = o.s, E = [s.e, ...o.x];
+    el.innerHTML = `<p class="kick hookk">${esc(o.q)}</p>${ask('Now you can read it')}<div class="stim"><div class="qline">${say(plain(s), 'Play the line')}<p class="zhq">${line(s, { mark: -1 })}</p></div></div>`;
+    choices(el, foot, st.opts, 0, (ok, pick) => judge(ok, foot, `${full([{ s }])}<p class="sohk">${esc(o.so)}</p>`, { voice: plain(s), mine: { lab: 'You chose', html: textMine(E[pick]) } }), k => esc(E[k]), 'long'); speak(plain(s));
   },
   // Meeting a word: the character first, its sound, what it means, then the word at work (with a picture when the unit has one for it)
   word(st, w, el, foot) {

@@ -254,6 +254,64 @@
      "qe": "Both the time and the place of the wedding have changed.",
      "a": false
     }
+   ],
+   "open": [
+    {
+     "q": "Someone has been waiting at the door since morning. Who is it?",
+     "s": "姥姥 ， 我 回来 看望 您 了 ！",
+     "e": "Grandma, I've come back to see you!",
+     "x": [
+      "Grandpa, I've come to pick you up!",
+      "Grandma, are you coming to see me?"
+     ],
+     "so": "It’s 姥姥, her mum’s mum. She has been listening for that suitcase all day.",
+     "pic": [
+      0,
+      0
+     ]
+    },
+    {
+     "q": "The door opens. What does Grandma call her?",
+     "s": "我 的 宝贝 回来 了 ！ 快 让 我 看看 。",
+     "e": "My darling is back! Quick, let me look at you.",
+     "x": [
+      "My darling, come back soon! I’ll watch for you.",
+      "My brother is back! Quick, let him in."
+     ],
+     "so": "Xiaoyu is a grown woman with a job in Shanghai. She is still Grandma’s 宝贝.",
+     "pic": [
+      1,
+      1
+     ]
+    },
+    {
+     "q": "The wedding has begun. Who is the most nervous person here?",
+     "s": "新郎 穿 着 黑色 的 衣服 ， 紧张 地 站 在 门口 。",
+     "e": "Dressed in black, the groom stood nervously at the door.",
+     "x": [
+      "Dressed in black, the guest waited happily at the door.",
+      "The groom took off his black coat and stood by the window."
+     ],
+     "so": "The 新郎 himself. In the story he nearly walks the wrong way.",
+     "pic": [
+      1,
+      2
+     ]
+    },
+    {
+     "q": "The groom shakes your hand. Something isn’t right. What is it?",
+     "s": "刚才 他 跟 我 握手 ， 手 上 全 是 汗 。",
+     "e": "When he shook hands with me just now, his hand was all sweaty.",
+     "x": [
+      "When he shook hands with me just now, his hand was ice cold.",
+      "He wanted to shake my hand just now, but his hands were full."
+     ],
+     "so": "One very wet 握手. He is getting married, after all.",
+     "pic": [
+      0,
+      2
+     ]
+    }
    ]
   },
   {
