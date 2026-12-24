@@ -103,6 +103,7 @@ function overview() {
     <ul class="nodes pg-links"><li><a href="#streak"><i class="sq">${icon('flame')}</i><span><b>Streak</b><small>${S.n ? plural(S.n, 'day') + ' running' : 'Start with one step today'}</small></span>${icon('right')}</a></li><li><a href="#xp"><i class="sq">${icon('bolt')}</i><span><b>XP</b><small>${xp().toLocaleString()} so far</small></span>${icon('right')}</a></li></ul>
     </div></div></div>`;
   $('.pg-replay').onclick = playReplay;
+  import('./replay.js').catch(() => {}); // warm, so the tap that opens the film is also the tap that starts its sound
 }
 export async function playReplay() {
   const ym = lastMonth(), M = monthOf(ym);
