@@ -1,0 +1,182 @@
+{
+  "checked": "2026-12-24",
+  "note": "Written for visitors, in plain words. Rules marked \"changes often\" move from year to year: read the official page named in the sources before you book. Sources and what could not be checked are listed in docs/guide-sources.md.",
+  "sections": [
+    {
+      "id": "before", "t": "Before you go", "lead": "Four things to settle at home, while you still have your usual internet.",
+      "items": [
+        { "h": "Entry", "p": "Many passports can enter mainland China without a visa for short stays, under a policy that has been renewed a year at a time and was last set to run to 31 December 2026. A separate rule lets travellers in transit to a third country stay up to 240 hours in set regions. Which passports are covered, and for how long, is decided by the National Immigration Administration and the Ministry of Foreign Affairs.", "often": true, "src": ["nia", "mfa"] },
+        { "h": "Your passport is your ticket", "p": "Train tickets, hotel check-in, SIM cards and many museums are booked against your passport number. Carry the passport itself, not a photo, on travel days.", "src": ["12306", "dpm"] },
+        { "h": "Set up paying before you land", "p": "Install Alipay or WeChat and add your bank card at home, where the confirmation text from your bank can reach you.", "src": ["pbc"] },
+        { "h": "Hotels register you", "p": "A hotel registers foreign guests with the police at check-in. If you stay in a private home, the law asks you to register at the local police station within 24 hours of arriving.", "src": ["nia"] }
+      ],
+      "say": [
+        ["这 是 我 的 护照 。", "zhè shì wǒ de hùzhào", "This is my passport."],
+        ["我 来 旅游 ， 住 十 天 。", "wǒ lái lǚyóu zhù shí tiān", "I am here as a tourist, for ten days."]
+      ]
+    },
+    {
+      "id": "apps", "t": "Apps to install", "lead": "Download these before you fly. App stores and sign-up texts are easier to reach from home.",
+      "items": [
+        { "h": "Alipay (支付宝)", "p": "Pays almost everywhere by QR code. It also holds mini-apps for taxis (DiDi), metro and bus codes in many cities, and bike hire. It has an English version." },
+        { "h": "WeChat (微信)", "p": "The messaging app everyone uses, with payment built in. Restaurants often take orders through a WeChat or Alipay QR code on the table. A new account sometimes needs an existing user to confirm it.", "often": true },
+        { "h": "A map that works there", "p": "Amap (高德地图) has an English setting and is accurate for walking, metro and buses. Apple Maps works in mainland China. Google Maps is not reachable on local networks and its map of China is out of date." },
+        { "h": "Railway 12306", "p": "The official railway app and website, with an English version, sells train tickets against your passport. Trip.com sells the same tickets in more languages for a fee.", "src": ["12306"] },
+        { "h": "A dictionary and a translator", "p": "Pleco is the standard offline Chinese dictionary. Add a translation app with camera mode that works offline: menus are often only in Chinese." },
+        { "h": "DiDi (滴滴)", "p": "Ride hailing, also inside Alipay. The English version translates your messages to the driver." }
+      ],
+      "say": [
+        ["可以 扫码 吗 ？", "kěyǐ sǎomǎ ma", "Can I scan the code?"],
+        ["我 加 你 微信 吧 。", "wǒ jiā nǐ Wēixìn ba", "Let me add you on WeChat."]
+      ]
+    },
+    {
+      "id": "pay", "t": "Paying", "lead": "Mainland China pays by phone. Cash is legal tender and must be accepted, but small shops may have no change.",
+      "items": [
+        { "h": "Two ways to scan", "p": "Either the shop scans your payment code, or you scan the shop's code and type the amount. Say which you are doing and show your screen." },
+        { "h": "Foreign cards inside the apps", "p": "Alipay and WeChat Pay accept Visa, Mastercard and other international cards. Small payments have carried no fee and larger ones a fee of about 3 per cent; limits for each payment and each year apply. The apps publish the current figures.", "often": true, "src": ["pbc", "alipay", "wechatpay"] },
+        { "h": "Cards and cash", "p": "Foreign cards work directly at large hotels, airports and some shopping centres, rarely elsewhere. Bank ATMs of the large banks give yuan on foreign cards. Keep a few hundred yuan in cash as a fallback.", "src": ["pbc"] },
+        { "h": "Tipping", "p": "There is no tipping in restaurants, taxis or hotels on the mainland. Leaving money on the table can cause confusion." }
+      ],
+      "say": [
+        ["我 扫 你 ， 还是 你 扫 我 ？", "wǒ sǎo nǐ háishi nǐ sǎo wǒ", "Do I scan you, or do you scan me?"],
+        ["可以 用 现金 吗 ？", "kěyǐ yòng xiànjīn ma", "Can I pay in cash?"],
+        ["多少 钱 ？", "duōshao qián", "How much is it?"]
+      ]
+    },
+    {
+      "id": "online", "t": "Phone and internet", "lead": "Facts to plan around, not advice on getting round them.",
+      "items": [
+        { "h": "What is not reachable", "p": "On mainland networks, including hotel and café Wi-Fi, many foreign services do not load: Google (search, Maps, Gmail), YouTube, WhatsApp, Instagram, Facebook, X and a number of news sites. This has been the case for years and the list shifts.", "often": true },
+        { "h": "Roaming", "p": "A foreign SIM or travel eSIM that roams in China sends your data through your home network, so your usual apps keep working at roaming prices. Check your operator's price before you go." },
+        { "h": "A local SIM", "p": "China Mobile, China Unicom and China Telecom sell SIM cards at airports and their own shops. The law requires real-name registration: bring your passport and expect a face photo. A local number makes app sign-ups and deliveries easier.", "src": ["miit"] },
+        { "h": "Tell people at home", "p": "Agree on a way to keep in touch that works from the mainland, such as WeChat or email with a provider that loads there, before you leave." },
+        { "h": "Power", "p": "Mains power is 220 V. Sockets take two flat pins or three angled flat pins. Power banks on flights must carry a clear capacity label, and since 2025 domestic flights have required China's 3C safety mark on them.", "often": true, "src": ["caac"] }
+      ],
+      "say": [
+        ["有 无线 网络 吗 ？ 密码 是 多少 ？", "yǒu wúxiàn wǎngluò ma mìmǎ shì duōshao", "Is there Wi-Fi? What is the password?"],
+        ["我 想 办 一 张 手机卡 。", "wǒ xiǎng bàn yì zhāng shǒujīkǎ", "I would like to get a SIM card."]
+      ]
+    },
+    {
+      "id": "trains", "t": "Trains and getting about", "lead": "High-speed rail joins most large cities and is usually simpler than flying.",
+      "items": [
+        { "h": "Buying", "p": "Tickets go on sale about 15 days ahead and sell out round public holidays. Your passport number is the ticket: there is no paper ticket unless you ask for one.", "often": true, "src": ["12306"] },
+        { "h": "At the station", "p": "Stations are large and work like airports. Arrive 30 to 45 minutes early: there is an identity check and a bag scan, and gates close a few minutes before departure. Foreign passports often use the staffed gate, not the automatic ones." },
+        { "h": "Seats", "p": "Second class (二等座) is comfortable. First class (一等座) has more room. Business class (商务座) is the most expensive. Train numbers starting with G and D are high-speed." },
+        { "h": "Metro and buses", "p": "City metros have English signs and announcements. Pay with the transport code in Alipay or by a ticket from the machine. Bags are scanned at every metro entrance." },
+        { "h": "Taxis", "p": "Use the marked taxi rank or DiDi. Drivers rarely speak English: show the address in Chinese characters. Seat belts in the back are often tucked away; ask or dig them out." },
+        { "h": "Crossing the road", "p": "Electric scooters are silent and use the cycle lanes and sometimes the pavement. Look both ways even on a green light." }
+      ],
+      "say": [
+        ["请问 ， 地铁站 怎么 走 ？", "qǐngwèn dìtiězhàn zěnme zǒu", "Excuse me, how do I get to the metro station?"],
+        ["我 要 一 张 去 上海 的 票 。", "wǒ yào yì zhāng qù Shànghǎi de piào", "I would like one ticket to Shanghai."],
+        ["师傅 ， 请 到 这个 地址 。", "shīfu qǐng dào zhège dìzhǐ", "Driver, to this address, please."],
+        ["在 这儿 停 就 行 。", "zài zhèr tíng jiù xíng", "Stopping here is fine."]
+      ]
+    },
+    {
+      "id": "manners", "t": "Manners", "lead": "Nobody expects a visitor to know all of this. Trying is noticed and liked.",
+      "items": [
+        { "h": "Greeting", "p": "A nod or a light handshake. Use a title with the family name: 王老师 (Teacher Wang), 李经理 (Manager Li). First names are for friends. 您 is the polite \"you\" for older people and strangers." },
+        { "h": "At the table", "p": "Dishes are shared. Wait to be shown your seat; the host usually orders and starts. Never stand chopsticks upright in rice: it looks like incense for the dead. Do not tap the bowl with them or point with them." },
+        { "h": "Tea and toasts", "p": "Fill other people's cups before your own. For a toast (干杯), hold your glass a little lower than an older person's. You may say you do not drink; a toast with tea is accepted." },
+        { "h": "The bill", "p": "The person who invited pays, and friends will argue for the honour. Offer once or twice, then thank them and offer to pay next time. Splitting item by item is unusual among older people, common among students." },
+        { "h": "Gifts", "p": "Give and receive with both hands. A gift is often put aside and opened later. Avoid clocks (送钟 sounds like seeing someone off at their death), pears for couples (分梨 sounds like parting), sharp things, and anything in sets of four. Fruit, tea, or something from your home are safe." },
+        { "h": "Numbers and colours", "p": "Four (四) sounds like death and is skipped in some lifts. Eight is lucky. Red is for good fortune; money gifts go in red envelopes. White and black are for funerals. Do not write a living person's name in red ink." },
+        { "h": "Face", "p": "Correcting or refusing someone bluntly in front of others costs them face. Say it privately, or soften it: 不太方便 (not very convenient) is a polite no. A direct \"no\" to you may also come as \"maybe\" or \"we will see\"." },
+        { "h": "Everyday", "p": "Queues can be loose at busy counters; stand close. Personal questions about your age, pay or marriage are friendly small talk, not rudeness. Ask before photographing people. Shoes come off at the door of a home." }
+      ],
+      "say": [
+        ["您 贵姓 ？", "nín guìxìng", "May I ask your family name?"],
+        ["我 敬 您 一 杯 。", "wǒ jìng nín yì bēi", "A toast to you."],
+        ["这 次 我 来 ， 下次 你 请 。", "zhè cì wǒ lái xiàcì nǐ qǐng", "This one is on me. You can treat me next time."],
+        ["一点儿 小 意思 ， 请 收下 。", "yìdiǎnr xiǎo yìsi qǐng shōuxià", "A small something. Please accept it."],
+        ["麻烦 你 了 。", "máfan nǐ le", "Sorry to trouble you."]
+      ]
+    },
+    {
+      "id": "avoid", "t": "What not to say", "lead": "Talk freely about food, family, work, travel and sport. A few subjects are better left to your host.",
+      "items": [
+        { "h": "Politics", "p": "The status of Taiwan, Tibet, Xinjiang and Hong Kong, the events of 1989, and criticism of the country's leaders are sensitive. Most people will not want to discuss them with a stranger, and an argument helps nobody. If the subject comes up, listen." },
+        { "h": "How you name places", "p": "On the mainland, Taiwan, Hong Kong and Macau are spoken of as parts of China. Calling them countries will offend. In Taiwan and Hong Kong people hold a range of views: let them choose the words." },
+        { "h": "History with Japan", "p": "The war of 1937 to 1945 is remembered with strong feeling. Jokes about it are not taken as jokes." },
+        { "h": "Comparisons", "p": "Remarks that China is \"behind\" or \"just like\" another country land badly. Curiosity lands well: ask how something works." },
+        { "h": "Praise", "p": "A compliment is often turned away with 哪里哪里 or 没有没有 (\"not at all\"). That is modesty, not disagreement. You can do the same." },
+        { "h": "Words for people", "p": "小姐 for a waitress is avoided in parts of the mainland; say 服务员 or 你好. 同志 once meant comrade and now usually means gay. 老外 for a foreigner is casual, not an insult." }
+      ],
+      "say": [
+        ["哪里 哪里 ， 还 差 得 远 呢 。", "nǎlǐ nǎlǐ hái chà de yuǎn ne", "Not at all, I still have a long way to go."],
+        ["我 不 太 了解 ， 你 怎么 看 ？", "wǒ bú tài liǎojiě nǐ zěnme kàn", "I do not know much about it. What do you think?"],
+        ["服务员 ， 买单 。", "fúwùyuán mǎidān", "Excuse me, the bill, please."]
+      ]
+    },
+    {
+      "id": "help", "t": "If something goes wrong", "lead": "Numbers work from any phone, without a SIM, and are free.",
+      "items": [
+        { "h": "Police 110", "p": "Also for lost passports and theft. In large cities an English speaker can usually be found; speak slowly and give your location first." },
+        { "h": "Ambulance 120, fire 119, traffic accident 122", "p": "Ambulances take you to the nearest public hospital. Hospitals ask for payment or a deposit before treatment: travel insurance that pays the hospital directly is worth having." },
+        { "h": "A lost passport", "p": "Report it to the police, then to your embassy or consulate for an emergency document, then to the exit and entry office for a new visa or stay record. Keep a copy of the photo page and your entry stamp apart from the passport.", "src": ["nia"] },
+        { "h": "Pharmacies and hospitals", "p": "Pharmacies (药店) are everywhere and sell many common medicines without a prescription. Large public hospitals have international departments (国际部) with English-speaking staff at higher prices. Bring your regular medicine in its box with the prescription." },
+        { "h": "Help lines", "p": "12345 is the city government help line in every city, often with an English option. 12306 is the railway. Your own embassy lists an emergency number on its website: save it before you go." },
+        { "h": "Water and food", "p": "Tap water is not drunk unboiled. Hotels give a kettle and bottled water. Busy restaurants with a fast turnover are the safe choice." }
+      ],
+      "say": [
+        ["请 帮 我 报警 。", "qǐng bāng wǒ bàojǐng", "Please call the police for me."],
+        ["我 的 护照 丢 了 。", "wǒ de hùzhào diū le", "I have lost my passport."],
+        ["我 不 舒服 ， 要 去 医院 。", "wǒ bù shūfu yào qù yīyuàn", "I feel unwell. I need to go to hospital."],
+        ["我 对 花生 过敏 。", "wǒ duì huāshēng guòmǐn", "I am allergic to peanuts."],
+        ["请 说 慢 一点儿 。", "qǐng shuō màn yìdiǎnr", "Please speak a little more slowly."]
+      ]
+    },
+    {
+      "id": "regions", "t": "Across the regions", "lead": "One country, many habits. Standard Mandarin (普通话) is understood everywhere, spoken with local accents.",
+      "items": [
+        { "h": "North", "p": "Beijing and the north-east are direct and talkative. Wheat rules the table: noodles, dumplings, steamed bread. Beijing speech adds an \"r\" to many words (这儿, 一点儿). Winters are dry and well below freezing." },
+        { "h": "Shanghai and the lower Yangtze", "p": "Brisk, business-minded, sweeter food. Shanghainese and other Wu dialects are spoken at home, Mandarin with strangers." },
+        { "h": "Guangdong", "p": "Cantonese is the home language. Morning tea (早茶) with small dishes is a social habit. Tap two fingers on the table to thank whoever pours your tea." },
+        { "h": "Sichuan, Chongqing and Hunan", "p": "Relaxed, and very fond of chilli. 微辣 (a little spicy) is still hot. Teahouses and hotpot are where people spend an evening." },
+        { "h": "The west", "p": "Tibet needs a separate travel permit arranged through an agency, and independent travel there is not allowed for foreign visitors. In Xinjiang and other Muslim areas, eat halal (清真) where your hosts do and dress modestly at mosques. Altitude in Tibet, Qinghai and parts of Yunnan needs a few days to get used to.", "often": true },
+        { "h": "Accents", "p": "In the south, zh, ch, sh often sound like z, c, s, and n and l can swap. 四 and 十 may sound alike: hold up fingers when prices matter." }
+      ],
+      "say": [
+        ["不要 太 辣 。", "búyào tài là", "Not too spicy, please."],
+        ["你 是 哪里 人 ？", "nǐ shì nǎlǐ rén", "Where are you from?"],
+        ["有 什么 本地 的 特色菜 ？", "yǒu shénme běndì de tèsècài", "What are the local specialities?"]
+      ]
+    },
+    {
+      "id": "places", "t": "Places worth the journey", "lead": "A first trip, in rough order of how often people are glad they went. Famous sights sell timed tickets against your passport and sell out in holiday weeks.",
+      "items": [
+        { "h": "Beijing", "p": "The Forbidden City (book ahead; closed on Mondays), the Temple of Heaven at dawn when locals exercise, the hutong lanes, and the Great Wall at Mutianyu or Jinshanling rather than crowded Badaling.", "often": true, "src": ["dpm"] },
+        { "h": "Xi'an", "p": "The Terracotta Army, the city wall you can cycle round, and the Muslim Quarter for food." },
+        { "h": "Shanghai, Suzhou and Hangzhou", "p": "The Bund and the old lanes of Shanghai; the classical gardens of Suzhou; West Lake and tea fields in Hangzhou. All three are under an hour apart by train." },
+        { "h": "Chengdu", "p": "The giant panda base early in the morning, teahouses in People's Park, and Sichuan food. A base for Leshan's giant Buddha and Mount Emei." },
+        { "h": "Guilin and Yangshuo", "p": "Limestone hills along the Li River, best seen by boat or bicycle." },
+        { "h": "Yunnan", "p": "Dali, Lijiang and Shangri-La: old towns, mountains and the homes of many of China's ethnic groups. Mild weather all year." },
+        { "h": "Zhangjiajie and Huangshan", "p": "Sandstone pillars and granite peaks in cloud: the landscapes of ink paintings. Expect steps and queues for cable cars." },
+        { "h": "When to go", "p": "April to May and September to October are mild. Avoid the first week of October and the Spring Festival week unless you enjoy crowds: half the country is travelling. Harbin's ice festival runs in January and February." }
+      ],
+      "say": [
+        ["门票 在 哪儿 买 ？", "ménpiào zài nǎr mǎi", "Where do I buy entrance tickets?"],
+        ["可以 帮 我 拍 张 照 吗 ？", "kěyǐ bāng wǒ pāi zhāng zhào ma", "Could you take a photo for me?"],
+        ["今天 人 真 多 ！", "jīntiān rén zhēn duō", "It is really crowded today!"]
+      ]
+    },
+    {
+      "id": "elsewhere", "t": "Taiwan, Hong Kong, Singapore and Malaysia", "lead": "Your Mandarin travels. The writing, some words and all the practical rules change. Each has its own entry rules, money and plugs: nothing in the sections above applies automatically.",
+      "items": [
+        { "h": "Taiwan", "p": "Mandarin is called 國語 and written in traditional characters (臺灣, not 台湾). Schools teach sounds with Zhuyin (ㄅㄆㄇㄈ), not pinyin, and street-name spellings vary. Speech is softer, with little of the northern \"r\". Taiwanese Hokkien is widely spoken too. Pay with cash, cards or an EasyCard (悠遊卡). Google, WhatsApp and the rest work normally." },
+        { "h": "Words that differ in Taiwan", "p": "Taxi is 計程車 (mainland 出租车). Metro is 捷運 (地铁). Bicycle is 腳踏車 (自行车). Potato is 馬鈴薯; 土豆 there means peanut. Software is 軟體 (软件). 小姐 is a normal polite word for a young woman. People say 不會 where the mainland says 不客气." },
+        { "h": "Hong Kong and Macau", "p": "Cantonese is the daily language, written in traditional characters; English is official in Hong Kong and widely used. Mandarin is understood, more so by younger people, but opening in English or Cantonese is often better received. Hong Kong has its own border, currency (Hong Kong dollar) and three-pin British plugs, and traffic drives on the left. Pay with an Octopus card (八達通) or cards. A taxi is 的士, a bus 巴士." },
+        { "h": "Singapore", "p": "English is the working language. Mandarin (华语) is one of four official languages and is written in simplified characters, as on the mainland. Many older people also speak Hokkien, Teochew or Cantonese. Expect English and Malay words mixed in: 巴刹 (market), 德士 (taxi)." },
+        { "h": "Malaysia", "p": "About a fifth of the population is Chinese, and many speak Mandarin (华语) learned in Chinese-medium schools, with simplified characters taught and traditional ones common on shop signs. Cantonese is strong in Kuala Lumpur, Hokkien in Penang. Malay and English are used with everyone else. Food and manners follow a Muslim-majority country: ask before offering alcohol or pork." },
+        { "h": "One habit for all four", "p": "Let people tell you what they call their language and their home. 华语, 國語, 普通话 and 中文 name nearly the same speech, and the choice of word matters to the speaker." }
+      ],
+      "say": [
+        ["你 会 说 普通话 吗 ？", "nǐ huì shuō pǔtōnghuà ma", "Do you speak Mandarin?"],
+        ["这个 字 用 繁体 怎么 写 ？", "zhège zì yòng fántǐ zěnme xiě", "How is this character written in traditional form?"]
+      ]
+    }
+  ]
+}

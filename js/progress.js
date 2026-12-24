@@ -53,7 +53,7 @@ export function calendar(host) {
   };
   host.innerHTML = `<div class="cal-h"><div><b class="cal-m"></b><span class="cal-n num"></span></div><button class="btn soft small cal-now" hidden>Today</button><button class="ib cal-prev" aria-label="Previous month">${icon('left')}</button><button class="ib cal-next" aria-label="Next month">${icon('right')}</button></div>
     <div class="cal-w" aria-hidden="true">${[...'MTWTFSS'].map(d => `<span>${d}</span>`).join('')}</div><div class="cal-g"></div>
-    <div class="cal-k" aria-hidden="true"><b><i class="kd"></i>Your dates</b><b><i class="kh"></i>Holiday in China</b><em></em><span>Less</span><i class="l0"></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i><span>More</span></div><div class="cal-d" aria-live="polite"></div>`;
+    <div class="cal-k" aria-hidden="true"><b><i class="kd"></i>Your dates</b><b><i class="kh"></i>Holiday in China</b><em></em><u><span>Less</span><i class="l0"></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i><span>More</span></u></div><div class="cal-d" aria-live="polite"></div>`;
   const g = $('.cal-g', host);
   const turn = d => {
     const to = shift(ym, d); if ((d < 0 && $('.cal-prev', host).disabled) || (d > 0 && $('.cal-next', host).disabled)) return;

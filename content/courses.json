@@ -1,0 +1,12 @@
+{
+  "v": 1,
+  "about": "The courses the course panel can hold. Shape only: today the app reads none of this and shows the main course. Rules for whoever wires it: (1) list a course only when live is true, nothing unbuilt is ever a button; (2) the chosen course is state.opt.course, absent means main; (3) every course has its own unit-id prefix so finished stops in state.done never collide (main keeps t<unit>u<chapter>); (4) a holiday course is offered from 'from' to 'to', counted in days before and after its festival (the festival's date comes from holiday() in js/calendar.js), and stays open once started; (5) exam and travel courses are what a date in the learner's calendar (state.dates, kind exam or trip) points its plan at once they exist.",
+  "courses": [
+    { "id": "main", "kind": "main", "t": "Main course", "sub": "HSK 3.0 level 5", "live": true, "prefix": "t", "outline": "data/outline.json" },
+    { "id": "exam", "kind": "exam", "t": "Exam prep", "sub": "HSK 5 papers and technique", "live": false, "prefix": "x", "outline": null, "needs": "main" },
+    { "id": "fluency", "kind": "fluency", "t": "Fluency", "sub": "Speaking and listening at speed", "live": false, "prefix": "f", "outline": null },
+    { "id": "travel", "kind": "travel", "t": "Travel", "sub": "What a trip needs", "live": false, "prefix": "v", "outline": null },
+    { "id": "h-spring", "kind": "holiday", "t": "Spring Festival", "sub": "", "live": false, "prefix": "h1", "outline": null, "festival": "Spring Festival", "from": "-21", "to": "+15" },
+    { "id": "h-midautumn", "kind": "holiday", "t": "Mid-Autumn Festival", "sub": "", "live": false, "prefix": "h2", "outline": null, "festival": "Mid-Autumn Festival", "from": "-14", "to": "+3" }
+  ]
+}

@@ -4,6 +4,7 @@ import { icon } from './icons.js';
 import { glass } from './glass.js';
 import { openNode, leave, backOut } from './player.js';
 import { start, here, go } from './back.js';
+import { toolsPage } from './tools.js';
 import { cardsPage, allWords, deckBack } from './deck.js';
 import { learn, home } from './path.js';
 import { words, me } from './pages.js';
@@ -15,9 +16,9 @@ import { paintDisplay } from './display.js';
 import { $, $$, D, main, loadCourse, nodeOf, dueCards, closeSheet, hidePop } from './core.js';
 
 /* ---------- routing ---------- */
-const PAGES = { learn, cards: cardsPage, allwords: allWords, words, me, streak: streakPage, xp: xpPage, settings, inbox, set: setPage };
+const PAGES = { learn, cards: cardsPage, allwords: allWords, words, me, streak: streakPage, xp: xpPage, settings, inbox, set: setPage, tools: toolsPage };
 // pages that belong to a tab; the streak and XP pages keep whichever tab they were opened from
-const TAB = { learn: 'learn', cards: 'cards', allwords: 'cards', set: 'cards', words: 'words', me: 'me', settings: 'me', inbox: 'me' };
+const TAB = { learn: 'learn', cards: 'cards', allwords: 'cards', set: 'cards', words: 'words', tools: 'tools', me: 'me', settings: 'me', inbox: 'me' };
 let page = '', key = '', tab = 'learn', scrolls = {};
 function badge() {
   const n = dueCards().length, b = $('#due'); b.hidden = !n; b.textContent = n > 99 ? '99+' : n;
@@ -45,6 +46,7 @@ function onBack() {
   if ($('#sheet').open) { closeSheet(); return 'stay'; }
   const c = $('.course:not(.bye)'); if (c) { c.click(); return 'stay'; }
   if (document.body.classList.contains('playing')) return deckBack() || backOut();
+  if (page === 'tools' && key !== 'tools') return key.split('.').slice(0, -1).join('.');   // tools.china.pay, tools.china, tools
   return UP[page] || (page === 'streak' || page === 'xp' ? (tab === 'learn' ? 'learn' : tab) : 'learn');
 }
 const layered = () => $('#sheet').open || !$('#pop').hidden || !!$('.course:not(.bye)') || document.body.classList.contains('playing');

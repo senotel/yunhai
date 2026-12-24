@@ -30,7 +30,8 @@ const hop = n => () => n ? new Promise(done => {
 const set = (i, h, push) => () => { try { history[push ? 'pushState' : 'replaceState']({ yh: i }, '', url(h)); } catch { /* a sandbox may refuse: Back then behaves as the browser decides */ } };
 const mute = () => { traversing = true; setTimeout(() => { traversing = false; }, 0); };
 const keep = () => { try { sessionStorage.setItem('pomron.at', cur); } catch { /* storage may be blocked */ } };
-const show = (how = {}) => { keep(); route(how); dispatchEvent(new Event('yh:nav')); };
+// the old page hears that it is being left before the new one opens
+const show = (how = {}) => { keep(); dispatchEvent(new Event('yh:nav')); route(how); };
 
 // Go to a page of the app. Learn is always E0; anything else lives in E1.
 export function go(h, how = {}) {

@@ -168,7 +168,7 @@ transition:left var(--d-glide) var(--settle),right var(--d-glide) var(--settle),
 .seg::before{background:light-dark(#fff,#5e5e63);box-shadow:0 0 0 .5px var(--line),0 1px 1px light-dark(#1011140f,#0006),0 4px 10px -4px var(--shade)}
 .seg button{position:relative;flex:1;min-height:44px;border-radius:var(--r-full);font-weight:500;font-size:15px;padding:0 8px;line-height:1.15;color:var(--muted);transition:color var(--d-base)}.seg [aria-pressed=true]{color:var(--ink)}
 /* Tab bar: the one always-present piece of glass */
-nav#tabs{--n:4;--pad:5px;position:fixed;z-index:20;left:50%;bottom:max(14px,env(safe-area-inset-bottom));translate:-50% 0;display:grid;grid-template-columns:repeat(4,1fr);width:min(380px,100vw - 32px);padding:5px;border-radius:var(--r-full)}
+nav#tabs{--n:5;--pad:5px;position:fixed;z-index:20;left:50%;bottom:max(14px,env(safe-area-inset-bottom));translate:-50% 0;display:grid;grid-template-columns:repeat(5,1fr);width:min(420px,100vw - 24px);padding:5px;border-radius:var(--r-full)}
 nav#tabs::before{background:light-dark(#11121412,#ffffff1f);box-shadow:inset 0 .5px 0 light-dark(#ffffffb3,#ffffff26)}
 nav#tabs a{position:relative;display:grid;justify-items:center;gap:2px;padding:8px 0 7px;font-size:11.5px;font-weight:500;letter-spacing:.005em;border-radius:var(--r-full);color:var(--ink2);transition:color var(--d-base)}
 nav#tabs .ic{width:24px;height:24px;transition:transform var(--d-slow) var(--spring)}nav#tabs a:active .ic{transform:scale(.86);transition-duration:var(--d-press)}nav#tabs a[aria-current]{color:var(--tint)}
