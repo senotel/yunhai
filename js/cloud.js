@@ -27,28 +27,27 @@ const put = (el, html) => { if (el && el.innerHTML !== html) swap(el, html, 'cno
 
 /* ---------- the hub ---------- */
 const TOOLS = [
-  ['check', '改', 'Writing Check', 'Is my Chinese right?'],
-  ['dictionary', '典', 'Dictionary', 'What does it mean?'],
-  ['explorer', '辨', 'Word Explorer', 'What words are related to it?'],
-  ['pronunciation', '音', 'Pronunciation', 'How do I say it correctly?'],
-  ['analyzer', '析', 'Sentence Analyzer', 'How is this sentence built?']
+  ['check', '改', 'Writing Check'],
+  ['dictionary', '典', 'Dictionary'],
+  ['explorer', '辨', 'Word Explorer'],
+  ['pronunciation', '音', 'Pronunciation'],
+  ['analyzer', '析', 'Sentence Analyzer']
 ];
 const SHOW = 'eat';   // the line the hub plays with
 function hub() {
   stop(); const part = toolsPart();
   main.innerHTML = `<div class="page cl chub"><h1 class="big">Cloud</h1>
     <section class="chero glass" aria-label="Cloud Translator">
-      <a class="chead" href="#cloud.translate"><i class="ymk" aria-hidden="true"></i><span><b>Cloud Translator</b><small>English to Chinese, eight modes</small></span>${icon('right')}</a>
+      <a class="chead" href="#cloud.translate"><i class="ymk" aria-hidden="true"></i><span><b>Cloud Translator</b></span>${icon('right')}</a>
       <div class="cdemo" aria-live="polite"><p class="cden"></p><div class="cdzh"></div></div>
       ${dialHTML(MODES, C.mode)}
-      <p class="cmline">${esc(mline(C.mode))}</p>
       <a class="btn main wide cgo" href="#cloud.translate">Translate something</a>
     </section>
-    <div class="ctiles">${TOOLS.filter(t => SUB[t[0]] && (t[0] !== 'check' || online())).map(([r, g, name, what]) => `<a class="ctile glass" href="#${SUB[r] ? 'cloud.' + r : r === 'dictionary' ? 'words' : 'cloud.' + r}"><b class="cg" lang="zh-CN" aria-hidden="true">${g}</b><span><b>${name}</b><small>${what}</small></span></a>`).join('')}</div>${part.html}</div>`; part.bind();
+    <div class="ctiles">${TOOLS.filter(t => SUB[t[0]] && (t[0] !== 'check' || online())).map(([r, g, name]) => `<a class="ctile glass" href="#${SUB[r] ? 'cloud.' + r : r === 'dictionary' ? 'words' : 'cloud.' + r}"><b class="cg" lang="zh-CN" aria-hidden="true">${g}</b><span><b>${name}</b></span></a>`).join('')}</div>${part.html}</div>`; part.bind();
   const zh = $('.cdzh'), en = $('.cden');
   const paint = (m, first) => { const e = examplesNow()?.find(x => x.id === SHOW); if (!e) return; en.textContent = e.en; const r = e.m[m]; first ? (zh.innerHTML = zline(r.t, r.p, { cls: 'l' })) : put(zh, zline(r.t, r.p, { cls: 'l' })); };
   const room = () => { const e = examplesNow()?.find(x => x.id === SHOW); if (e) hold(zh, Object.values(e.m).map(r => zline(r.t, r.p, { cls: 'l' }))); };
-  dial($('.cdial'), { onInput: m => { C.mode = m; $('.cmline').textContent = mline(m); paint(m); }, onChange: keep });
+  dial($('.cdial'), { onInput: m => { C.mode = m; paint(m); }, onChange: keep });
   loadExamples().then(() => { if (zh.isConnected) { room(); paint(C.mode, true); document.fonts?.ready.then(room); } }, () => {});
   loadLex().catch(() => {});
 }
@@ -165,7 +164,7 @@ function history(use) {
 // Our own language list. One pair today; the control already has its final shape.
 function languages() {
   const col = (set, title) => `<h3>${title}</h3><ul class="nodes pick">${LANGS[set].map(([v, n]) => `<li><button data-set="${set}" data-v="${v}" aria-pressed="${C[set] === v}"><span><b>${n}</b></span><i class="dot"></i></button></li>`).join('')}</ul>`;
-  openSheet(`<h1 class="mid">Languages</h1>${col('from', 'From')}${col('to', 'To')}<p class="fine clmore">More languages will join this list.</p>`, 'csheet');
+  openSheet(`<h1 class="mid">Languages</h1>${col('from', 'From')}${col('to', 'To')}`, 'csheet');
   $$('#sheet .pick button').forEach(b => { b.onclick = () => { C[b.dataset.set] = b.dataset.v; keep(); closeSheet(); }; });
 }
 

@@ -185,8 +185,7 @@ export function me() {
     <div class="hrow" id="medals"><h3>Medals</h3><span class="num">${got} of ${D.units.length}</span></div>
     <section class="card mwrap${medalsOpen ? ' all' : ''}">${D.outline.map((o, j) => { const cs = o.units, n = cs.filter(c => prog[c.i][0] === prog[c.i][1]).length;
       return `<div class="mrow${j < shown ? '' : ' far'}"><p><b>Unit ${o.n}</b><span>${esc(o.en)}</span><em class="num">${n ? `${n} of ${cs.length}` : ''}</em></p><div class="medals">${cs.map(c => { const [a, b] = prog[c.i]; return `<button data-u="${c.i}" aria-label="Chapter ${c.i + 1}, ${esc(c.en)}, ${a === b ? 'medal earned' : `${a} of ${b} stops`}">${coin(c, a, b)}<small class="num">${c.i + 1}</small></button>`; }).join('')}</div></div>`; }).join('')}
-      ${shown < D.outline.length ? `<button class="btn soft small wide mall" aria-expanded="${medalsOpen}"><span class="t1">Show all ${D.units.length}</span><span class="t2">Show less</span></button><div class="mless"><button class="glass">${icon('up')}Show less</button></div>` : ''}</section>
-    <p class="fine mfoot">A medal is earned by finishing every stop of a chapter.</p></div></div></div>`;
+      ${shown < D.outline.length ? `<button class="btn soft small wide mall" aria-expanded="${medalsOpen}"><span class="t1">Show all ${D.units.length}</span><span class="t2">Show less</span></button><div class="mless"><button class="glass">${icon('up')}Show less</button></div>` : ''}</section></div></div></div>`;
   calendar($('.cal')); bindMemory();
   // a date added or changed in the calendar shows at once in the plan and in the list of what is ahead
   $('.cal').addEventListener('dates', () => { $('.plan-slot').innerHTML = planCard(); $('.ahead-slot').innerHTML = ahead(); });

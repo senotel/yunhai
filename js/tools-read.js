@@ -19,8 +19,7 @@ export async function readPage(id) {
   const list = col == null ? [...mine] : [...mine].sort((a, b) => IX.st[b.id][col] - IX.st[a.id][col] || a.i - b.i);
   const fact = u => col == null ? `Chapter ${u.i + 1}` : `${IX.st[u.id][col]}% ${UPTO[lv]} words`;
   const nread = Object.keys(T.read).length;
-  box.innerHTML = `<p class="tlead">${col == null ? 'Every story of the course, in its order.' : `${plural(list.length, 'story', 'stories')}, the easiest for you first. All were written for HSK 5, so each has new words: tap any word to see it.`}${nread ? ` You have read ${nread}.` : ''}</p>
-    <ul class="nodes tlib">${list.map(u => `<li><a href="#tools.read.${u.id}">${thumb(u.pic)}<span><b>${esc(u.story)}</b><small>${fact(u)}</small></span>${T.read[u.id] != null ? `<em>${icon('check')}</em>` : icon('right')}</a></li>`).join('')}</ul>`;
+  box.innerHTML = `<ul class="nodes tlib">${list.map(u => `<li><a href="#tools.read.${u.id}">${thumb(u.pic)}<span><b>${esc(u.story)}</b><small>${fact(u)}</small></span>${T.read[u.id] != null ? `<em>${icon('check')}</em>` : icon('right')}</a></li>`).join('')}</ul>`;
 }
 async function story(u) {
   setRedraw(() => story(u));
@@ -76,13 +75,12 @@ export async function chinaPage(id) {
   const box = page('tguide', 'Going to China', '', { back: id ? '#tools.china' : '#cloud', scope: false }), t = R.n; loading(box, 'Opening the guide');
   let g; try { g = await getGuide(); } catch { if (t === R.n) failed(box, () => chinaPage(id)); return; }
   if (t !== R.n) return; const s = g.sections.find(x => x.id === id);
-  if (!s) { box.innerHTML = `<p class="tlead">What to know before a first visit, in plain words, with sentences you can use.</p>
-    <ul class="nodes tlib">${g.sections.map((x, i) => `<li><a href="#tools.china.${x.id}"><i class="sq num">${i + 1}</i><span><b>${esc(x.t)}</b><small>${esc(x.lead)}</small></span>${icon('right')}</a></li>`).join('')}</ul>
-    <p class="fine tfoot">Checked ${GBd(g.checked)}. Entry, payment and phone rules change often: where an item says so, read the official source before you book. This is a guide, not legal advice.</p>`; return; }
+  if (!s) { box.innerHTML = `<ul class="nodes tlib">${g.sections.map((x, i) => `<li><a href="#tools.china.${x.id}"><i class="sq num">${i + 1}</i><span><b>${esc(x.t)}</b></span>${icon('right')}</a></li>`).join('')}</ul>
+    <p class="fine tfoot">Checked ${GBd(g.checked)}. Entry, payment and phone rules change: confirm them before you book.</p>`; return; }
   const i = g.sections.indexOf(s), nx = g.sections[i + 1];
   box.innerHTML = `<h2 class="ttitle">${esc(s.t)}</h2><p class="tlead">${esc(s.lead)}</p>
     <div class="titems">${s.items.map(it => `<section class="card"><h3>${esc(it.h)}</h3><p>${esc(it.p)}</p>${it.often || it.checked ? `<p class="toften">${icon('clock')}${it.checked ? `Checked ${GBd(it.checked)}. ` : ''}${it.often ? 'Changes often. Check before you book.' : ''}</p>` : ''}</section>`).join('')}</div>
-    ${s.say?.length ? `<h3>Useful to say</h3><div class="card tsays">${s.say.map(x => { const o = sent(x); return `<div class="tp"><div>${line(o, { mark: -1 })}<p class="en">${esc(o.e)}</p></div>${say(plain(o))}</div>`; }).join('')}</div><p class="fine">These sentences are said by your device’s own Chinese voice, if it has one. They are not recordings.</p>` : ''}
+    ${s.say?.length ? `<h3>Useful to say</h3><div class="card tsays">${s.say.map(x => { const o = sent(x); return `<div class="tp"><div>${line(o, { mark: -1 })}<p class="en">${esc(o.e)}</p></div>${say(plain(o))}</div>`; }).join('')}</div>` : ''}
     ${nx ? `<a class="btn wide tnextsec" href="#tools.china.${nx.id}">Next: ${esc(nx.t)}${icon('right')}</a>` : ''}
     <p class="fine tfoot">Checked ${GBd(g.checked)}.</p>`;
 }

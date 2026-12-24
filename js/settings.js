@@ -57,15 +57,15 @@ export function settings(sub) {
       <div class="tones" role="radiogroup" aria-label="Colour">${TONES.map((c, i) => `<button role="radio" aria-checked="${(+o.tone || 0) === i}" data-tone="${i}" style="--tone:${c}" aria-label="Colour ${i + 1}"></button>`).join('')}</div>
       <p class="pf-sync"><b>${SAVED[sync.mode][0]}.</b> ${SAVED[sync.mode][1]}</p></section>
     <h3>Learning</h3>
-    <ul class="nodes"><li><div><span><b>Daily goal</b><small>Steps a day. Shades your calendar.</small></span>${stepper('goal', goal(), 'Lower goal', 'Higher goal')}</div></li>
+    <ul class="nodes"><li><div><span><b>Daily goal</b><small>Steps a day</small></span>${stepper('goal', goal(), 'Lower goal', 'Higher goal')}</div></li>
       <li><div><span><b>Cards in a review</b></span>${stepper('count', +o.count || 20, 'Fewer cards', 'More cards')}</div></li>
       <li><button class="smode"><span><b>Card mode</b></span><em class="n">${modeName()}</em>${icon('right')}</button></li>
-      ${sw('quiet', o.quiet !== true, 'Say each card aloud', 'The word is spoken when its card appears.')}
-      ${sw('fade', o.fade !== 'off', 'Hide pinyin on words you know', 'In sentences, once you have recalled a word on two days. Tap the word to see it.')}</ul>
+      ${sw('quiet', o.quiet !== true, 'Say each card aloud', '')}
+      ${sw('fade', o.fade !== 'off', 'Hide pinyin on words you know', 'Tap a word to see it.')}</ul>
     <h3 class="grp">Display and sound</h3>${displayPanel()}
     </div><div class="col"><h3>Appearance</h3>${seg('Appearance', 'theme', [['auto', 'Automatic'], ['light', 'Light'], ['dark', 'Dark']], o.theme || 'auto')}
     <ul class="nodes below">${sw('calm', !!o.calm, 'Reduce motion', 'Things appear in place instead of gliding and springing.')}${sw('fest', o.fest !== false, 'Seasonal look', self.Yunhai?.name() ? `Now: ${self.Yunhai.name()}. A few accents and the light change with festivals and seasons.` : 'A few accents and the light change with festivals and seasons.')}</ul>
-    <ul class="nodes inst"${offer ? '' : ' hidden'}><li><button class="doinst"><i class="ymk"></i><span><b>Install Yunhai</b><small>Puts it on your home screen with its own icon. It opens without a connection.</small></span></button></li></ul>
+    <ul class="nodes inst"${offer ? '' : ' hidden'}><li><button class="doinst"><i class="ymk"></i><span><b>Install Yunhai</b></span></button></li></ul>
     <ul class="nodes"><li><a href="#settings.more"><i class="sq">${icon('info')}</i><span><b>More</b></span>${icon('right')}</a></li></ul>
     <div class="about"><i class="ymk"></i><span><b>Yunhai <span lang="zh-Hans">云海</span></b><small><img src="img/senotel.svg" alt="">by Senotel</small></span></div></div></div></div>`;
   const page = $('.set');
@@ -88,7 +88,7 @@ export function settings(sub) {
 /* deeper pages: a copy of one's progress, and the licences the open material asks to be named under */
 function more() {
   main.innerHTML = `<div class="page subp set">${top('More', { back: '#settings' })}
-    <ul class="nodes"><li><button class="dexp"><i class="sq">${icon('lock')}</i><span><b>Copy a backup</b><small>All progress as a piece of text to keep somewhere safe.</small></span></button></li>
+    <ul class="nodes"><li><button class="dexp"><i class="sq">${icon('lock')}</i><span><b>Copy a backup</b></span></button></li>
       <li><button class="dimp"><i class="sq">${icon('redo')}</i><span><b>Restore a backup</b><small>Adds to what is here. Nothing is erased.</small></span>${icon('right')}</button></li>
       <li><button class="dera"><i class="sq">${icon('trash')}</i><span><b class="danger">Erase all progress</b><small>Lessons, cards, streak and your sets. Settings stay.</small></span></button></li></ul>
     <ul class="nodes"><li><a href="#settings.licences"><span><b>Licences</b></span>${icon('right')}</a></li></ul></div>`;
@@ -101,7 +101,7 @@ function more() {
   };
 }
 function licences() {
-  main.innerHTML = `<div class="page subp set">${top('Licences', { back: '#settings.more' })}<ul class="nodes creds">${CREDITS.map(([a, b]) => `<li><div><span><b>${a}</b><small>${b}</small></span></div></li>`).join('')}</ul></div>`;
+  main.innerHTML = `<div class="page subp set">${top('Licences', { back: '#settings.more' })}<ul class="nodes creds">${CREDITS.map(([a, b]) => `<li><div><span><b>${a}</b>${b ? `<small>${b}</small>` : ''}</span></div></li>`).join('')}</ul></div>`;
 }
 // Shown when copying is blocked (the text is selected to copy by hand), and for pasting a backup in.
 function backupSheet(code = '') {
@@ -145,7 +145,7 @@ export function inbox() {
     <ul class="nodes">${sw('ntDue', want('ntDue'), 'Words due', 'When cards are ready to review.')}${sw('ntStreak', want('ntStreak'), 'Streak and daily goal', 'If nothing is done yet by the time below.')}
       <li class="nt-from"><div><span><b>Streak reminder from</b></span><div class="step3" data-step="ntFrom"><button data-c="-1" aria-label="Earlier">${icon('minus')}</button><output class="num" aria-live="polite"></output><button data-c="1" aria-label="Later">${icon('plus')}</button></div></div></li>
       ${sw('ntCourse', want('ntCourse'), 'Chapters and medals', 'A new chapter is ready, or a medal is earned.')}</ul>
-    <p class="fine note2">Reminders appear here and as a dot on the Me tab while Yunhai is open. It runs inside a web page, so it can’t send notifications to your phone.</p></div>`;
+    <p class="fine note2">Shown here while Yunhai is open.</p></div>`;
   const paint = () => { const h = hourFrom(), el = $('[data-step=ntFrom]'); $('output', el).textContent = String(h).padStart(2, '0') + ':00'; $('[data-c="-1"]', el).disabled = h <= 6; $('[data-c="1"]', el).disabled = h >= 23; $('.nt-from').classList.toggle('dim', !want('ntStreak')); }; paint();
   $('.inbox').onclick = e => {
     const s = e.target.closest('[data-sw]'), st = e.target.closest('[data-step] button');

@@ -35,7 +35,7 @@ function home() {
     <label class="search">${icon('search')}<input id="dq" type="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="A word or a theme" aria-label="Search courses" value="${esc(q)}"></label>
     <div class="dideas chips" role="group" aria-label="Ideas">${IDEAS.map(x => `<button data-idea="${x}">${x}</button>`).join('')}</div>
     <div class="zres" aria-live="polite"></div>
-    <div class="dhome"><section class="dmake glass"><div class="dblocks" aria-hidden="true">${['words', 'listen', 'build', 'speak'].map(b => `<i>${icon(BLOCK[b][3])}</i>`).join('')}</div><h2>Design your own</h2><p>Pick a theme or your own words, choose how to learn them, and play it a minute later.</p>
+    <div class="dhome"><section class="dmake glass"><div class="dblocks" aria-hidden="true">${['words', 'listen', 'build', 'speak'].map(b => `<i>${icon(BLOCK[b][3])}</i>`).join('')}</div><h2>Design your own</h2>
       <a class="btn main wide" href="#discover.make.${d ? d.step || 1 : 1}">${d ? 'Carry on designing' : 'Create'}</a></section>
     ${own.length ? `<h3>Yours</h3>${list(own)}` : ''}<h3>Courses</h3>${list(shelf())}</div></div>`;
   const inp = $('#dq'); let t = 0;
@@ -117,7 +117,7 @@ const THEMES = ['Weddings', 'Technology', 'Food', 'Travel', 'Work', 'Money', 'He
 function step2() {
   frame(2, 'What should it teach?', '', `<label class="search">${icon('search')}<input id="dt" enterkeyhint="done" autocomplete="off" autocorrect="off" spellcheck="false" maxlength="60" placeholder="A theme, in English or Chinese" aria-label="Theme" value="${esc(W.from === 'theme' ? W.theme : '')}"></label>
     <div class="chips dthemes" role="group" aria-label="Themes">${THEMES.map(x => `<button data-t="${x}" aria-pressed="${W.from === 'theme' && W.theme === x}">${x}</button>`).join('')}</div>
-    <button class="dbig dmine" role="checkbox" aria-checked="${W.from === 'words'}"><i>${icon('pencil')}</i><span><b>I’ll choose the words</b><small>Search and add them one by one</small></span></button>`, 'Next', W.from === 'words' || !!W.theme.trim());
+    <button class="dbig dmine" role="checkbox" aria-checked="${W.from === 'words'}"><i>${icon('pencil')}</i><span><b>I’ll choose the words</b></span></button>`, 'Next', W.from === 'words' || !!W.theme.trim());
   const inp = $('#dt'), show = () => { $$('[data-t]').forEach(b => b.setAttribute('aria-pressed', W.from === 'theme' && W.theme === b.dataset.t)); $('.dmine').setAttribute('aria-checked', W.from === 'words'); able(W.from === 'words' || !!W.theme.trim()); keep(); };
   const theme = t => { if (t !== W.theme || W.from !== 'theme') { W.words = []; W.out = []; } W.theme = t; W.from = 'theme'; show(); };
   inp.oninput = () => theme(inp.value); inp.onkeydown = e => { if (e.key === 'Enter' && !$('.dnext').disabled) { inp.blur(); $('.dnext').click(); } };

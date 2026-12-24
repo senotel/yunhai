@@ -110,7 +110,7 @@ export function dateSheet(from = {}, after) {
     ${f('name', 'Name', 'maxlength="40" autocomplete="off" placeholder="What is it?"', e.name || '')}
     ${f('place', 'Place', 'maxlength="40" autocomplete="off" placeholder="Optional"', e.place || '')}
     <div class="two">${dateField('d', 'Date', e.d)}${dateField('to', 'Until', e.to || '', { empty: 'No date' })}</div>
-    ${sug.length ? `<div class="dsug" data-f="sug"><small>HSK dates reported for 2027. Check with your test centre.</small>${sug.map(k => `<button type="button" data-k="${k}" aria-pressed="${k === e.d}">${GB(k, { day: 'numeric', month: 'short' })}</button>`).join('')}</div>` : ''}
+    ${sug.length ? `<div class="dsug" data-f="sug"><small>Reported dates. Check with your test centre.</small>${sug.map(k => `<button type="button" data-k="${k}" aria-pressed="${k === e.d}">${GB(k, { day: 'numeric', month: 'short' })}</button>`).join('')}</div>` : ''}
     <p class="fine derr" role="alert" hidden></p>
     <button class="btn main wide">${old ? 'Save' : 'Add to calendar'}</button>${old ? '<button type="button" class="btn soft wide ddel">Delete</button>' : ''}</form>`);
   const form = $('.dform', sh), pressed = o => $(`[data-o=${o}] [aria-pressed=true]`, form).dataset.v, kind = () => pressed('dkind');

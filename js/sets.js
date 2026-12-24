@@ -23,11 +23,7 @@ export function newSet(name = '', items = []) { const id = uid(), n = liveSets()
 export function toggleIn(id, k) { const s = state.sets[id]; if (!s) return false; const i = s.items.indexOf(k), on = i < 0; on ? s.items.push(k) : s.items.splice(i, 1); touch(s); return on; }
 
 /* ---------- on the Cards tab ---------- */
-export const setsBlock = () => {
-  const ss = liveSets();
-  return `<div class="hrow"><h3>Your sets</h3>${ss.length ? `<span class="num">${ss.length}</span>` : ''}</div><ul class="nodes sets">${ss.map(s => `<li><a href="#set.${s.id}"><i class="sq zhsq" lang="zh-CN">${esc([...(D.byKey[cardsOf(s)[0]]?.w || s.name)][0] || '')}</i><span><b>${esc(s.name)}</b><small class="num">${sub(s)}</small></span>${icon('right')}</a></li>`).join('')}
-    <li><button class="newset"><i class="sq">${icon('plus')}</i><span><b>New set</b>${ss.length ? '' : '<small>Collect words, or write cards of your own.</small>'}</span></button></li></ul>`;
-};
+export const newSetBtn = n => `<button class="btn wide newset${n ? '' : ' first'}">${icon('plus')}New set</button>`;
 document.addEventListener('click', e => { if (e.target.closest('.newset')) { fresh = newSet(); location.hash = 'set.' + fresh; } });
 let fresh = '';
 
@@ -35,7 +31,7 @@ let fresh = '';
 const order = s => { const now = Date.now(), ks = cardsOf(s), due = ks.filter(k => state.cards[k]?.due <= now), unseen = ks.filter(k => !state.cards[k]); return [...due, ...unseen, ...ks.filter(k => !due.includes(k) && state.cards[k])]; };
 export function setPage(id) {
   const s = state.sets[id];
-  if (!s || s.gone) { main.innerHTML = `<div class="page subp">${top('Set', { back: '#cards' })}<div class="blank">${icon('cards')}<h2>This set is gone</h2><p>It may have been deleted on another device.</p><a class="btn small" href="#cards">Back to Cards</a></div></div>`; return; }
+  if (!s || s.gone) { main.innerHTML = `<div class="page subp">${top('Set', { back: '#cards' })}<div class="blank">${icon('cards')}<h2>This set is gone</h2><p>It may have been deleted on another device.</p><a class="btn small" href="#cards">Back to Review</a></div></div>`; return; }
   let edit = fresh === id; fresh = '';
   const row = (it, i) => {
     const k = keyOf(it), w = D.byKey[k]; if (!w) return '';
@@ -47,7 +43,7 @@ export function setPage(id) {
       ${edit ? `<label class="sname"><span>Name</span><input id="sname" type="text" maxlength="40" autocomplete="off" spellcheck="false" enterkeyhint="done" value="${esc(s.name)}" aria-label="Set name"></label>` : `<h1 class="big">${esc(s.name)}</h1>`}
       ${n ? `<p class="scount num">${sub(s)}</p>` : ''}
       ${edit ? '' : `<div class="sgo"><button class="btn main study" ${n ? '' : 'disabled'}>${d && d < n ? `Review ${d} due` : 'Study'}</button><div>${d && d < n ? `<button class="btn small studyall">Study all ${n}</button>` : ''}<button class="drop smode" aria-label="Mode"><em>${mode}</em>${icon('down')}</button></div></div>`}
-      ${n ? `<ul class="nodes wl slist">${s.items.map(row).join('')}</ul>` : `<div class="blank">${icon('cards')}<h2>No cards yet</h2><p>Add words from the course, a whole chapter, or write a card of your own.</p></div>`}
+      ${n ? `<ul class="nodes wl slist">${s.items.map(row).join('')}</ul>` : `<div class="blank">${icon('cards')}<h2>No cards yet</h2></div>`}
       <button class="btn wide sadd">${icon('plus')}Add cards</button>
       ${edit ? `<button class="btn soft wide sdel">Delete set</button>` : ''}</div>`;
     bind();
@@ -129,14 +125,14 @@ function addSheet(id, after) {
   const body = $('.addb', sh);
   const wrow = w => `<li><button class="go tog" data-k="${esc(w.k)}" aria-pressed="${has(w.k)}"><span class="wz"><span class="face" lang="zh-CN"><small>${esc(w.p)}</small><b>${esc(w.w)}</b></span></span><span class="g">${esc(w.g)}</span><i class="ckm">${icon('check')}</i></button></li>`;
   const show = () => {
-    if (addTab === 'own') { body.innerHTML = `<p class="lead2">Write a card for anything the course does not have: a name, a phrase you heard, a word from another book.</p><button class="btn main wide mkown">Write a card</button>`; $('.mkown', body).onclick = () => ownSheet(id, null, after); return; }
+    if (addTab === 'own') { body.innerHTML = `<button class="btn main wide mkown">Write a card</button>`; $('.mkown', body).onclick = () => ownSheet(id, null, after); return; }
     if (addTab === 'chap') {
       body.innerHTML = D.outline.map(o => `<h3>Unit ${o.n} · ${esc(o.en)}</h3><ul class="nodes chaps">${o.units.map(u => { const ws = D.words.filter(w => w.u === u.id), n = ws.filter(w => has(w.k)).length; return `<li><button data-u="${u.id}" aria-pressed="${n === ws.length}">${thumb(u.pic)}<span><b>${esc(u.en)}</b><small class="num">Chapter ${u.i + 1} · ${ws.length} words${n && n < ws.length ? ` · ${n} in the set` : ''}</small></span><i class="ckm">${icon('check')}</i></button></li>`; }).join('')}</ul>`).join('');
       return;
     }
     body.innerHTML = `<label class="search">${icon('search')}<input id="afind" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Character, pinyin or English" aria-label="Search words"></label><ul class="nodes wl ares"></ul><p class="fine ahint"></p>`;
     const find = $('#afind', body), res = $('.ares', body), hint = $('.ahint', body);
-    const paint = () => { const q = find.value.trim(), ws = q ? findWords(q).slice(0, 40) : []; res.innerHTML = ws.map(wrow).join(''); res.hidden = !ws.length; hint.textContent = !q ? 'Search all 1,600 words of the course. Tap a word to add it.' : ws.length ? '' : 'No word matches that.'; };
+    const paint = () => { const q = find.value.trim(), ws = q ? findWords(q).slice(0, 40) : []; res.innerHTML = ws.map(wrow).join(''); res.hidden = !ws.length; hint.textContent = !q ? '' : ws.length ? '' : 'No word matches that.'; };
     find.oninput = paint; paint();
     if (matchMedia('(hover:hover) and (pointer:fine)').matches) find.focus();
   };

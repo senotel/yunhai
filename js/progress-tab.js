@@ -79,23 +79,23 @@ function overview() {
   const sl = skill(recent, 'l'), sr = skill(recent, 'r'), fresh = !rows.length && !V.total, wait = replayWaiting(), ym = lastMonth();
   const kept = trend(weekly(state.log.filter(r => r[3] >= 1).map(r => ({ day: dayKey(r[1]), ok: r[2] > 1 })), r => [r.ok ? 1 : 0, 1]), 'Remembered at review, each week');
   main.innerHTML = `<div class="page pgp"><h1 class="big">Progress</h1>
-    ${wait ? `<button class="pg-replay glass" aria-label="Play your Yunhai Replay for ${monthOf(ym).name}"><i class="pg-sky" aria-hidden="true"></i><span><small>Yunhai Replay</small><b>${monthOf(ym).name}, as a film</b><em>About a minute. Yours to keep and share.</em></span><i class="pg-play">${icon('play')}</i></button>` : `<button class="pg-replay glass seen"><span><small>Yunhai Replay</small><b>Watch ${monthOf(ym).name} again</b><em>The next one opens on ${nextOpens()}.</em></span><i class="pg-play">${icon('play')}</i></button>`}
+    ${wait ? `<button class="pg-replay glass" aria-label="Play your Yunhai Replay for ${monthOf(ym).name}"><i class="pg-sky" aria-hidden="true"></i><span><small>Yunhai Replay</small><b>${monthOf(ym).name}, as a film</b></span><i class="pg-play">${icon('play')}</i></button>` : `<button class="pg-replay glass seen"><span><small>Yunhai Replay</small><b>Watch ${monthOf(ym).name} again</b><em>The next one opens on ${nextOpens()}.</em></span><i class="pg-play">${icon('play')}</i></button>`}
     <div class="cols"><div class="col">
     <section class="pg-hero" aria-label="${V.total} words known"><b class="num">${V.total.toLocaleString()}</b><span>${V.total === 1 ? 'word' : 'words'} you know</span>
-      <p>${fresh ? 'Your first lesson puts the first words here. Words you already know can be added in a moment.' : `${V.here.toLocaleString()} learned here${V.added ? `, ${V.added.toLocaleString()} added by you` : ''}.`}</p>
+      <p>${fresh ? '' : `${V.here.toLocaleString()} learned here${V.added ? `, ${V.added.toLocaleString()} added by you` : ''}.`}</p>
       <a class="btn small pg-add" href="#progress.known">${icon('plus')}Words I already know</a></section>
     <div class="trio pg-trio"><a href="#streak"><b class="num">${S.n.toLocaleString()}</b><span>${icon('flame')}Day streak</span></a><div><b class="num">${wkSec ? span(wkSec) : '0 min'}</b><span>${icon('clock')}This week</span></div><a href="#xp"><b class="num">${xp().toLocaleString()}</b><span>${icon('bolt')}XP</span></a></div>
     <h3>Study time</h3>
     ${allSec ? `    <section class="card pg-time"><div class="pg-h"><b class="num">${span(wkSec)}</b><span>this week</span><em class="num">${span(allSec)} in total</em></div>${weekBars(wk, 'minutes')}
-      <p class="fine">Only active minutes count.${A.since && A.since < now ? ` Measured since ${GB(A.since, { day: 'numeric', month: 'long' })}.` : ''}</p></section>` : `<section class="card pg-mini"><p>Your active minutes show here, day by day, from your first lesson.</p><a class="btn small" href="#learn">Start a lesson</a></section>`}
+      </section>` : `<section class="card pg-mini"><a class="btn small" href="#learn">Start a lesson</a></section>`}
     <h3>Course</h3>
     <section class="card pg-course">${ring(100 * C.got / C.n, `${C.got} of ${C.n} stops finished`)}<div><b class="num">${Math.floor(100 * C.got / C.n)}<small>%</small></b><span>${C.got.toLocaleString()} of ${C.n.toLocaleString()} stops</span><span>${C.ch} of ${C.chs} chapters whole</span></div>
       <div class="pg-units" role="img" aria-label="The sixteen units, how far each is done">${C.units.map(p => `<i style="--p:${p.toFixed(3)}"></i>`).join('')}</div></section>
     </div><div class="col">
     <h3>Listening and reading</h3>
-    ${sl.n >= 20 || sr.n >= 20 ? `    <section class="card pg-skills">${skillCard('Listening', 'headphones', sl, rows, 'l')}${skillCard('Reading', 'book', sr, rows, 'r')}<p class="fine">The share of answers right at the first try over the last 30 days, in lessons and tools. The line is week by week.</p></section>` : `<section class="card pg-mini"><p>Your scores show here after 20 answers in each. ${sl.n + sr.n ? `${sl.n + sr.n} so far.` : 'Every answer counts from today.'}</p><a class="btn small" href="#tools.listen">Practise listening</a></section>`}
+    ${sl.n >= 20 || sr.n >= 20 ? `    <section class="card pg-skills">${skillCard('Listening', 'headphones', sl, rows, 'l')}${skillCard('Reading', 'book', sr, rows, 'r')}</section>` : `<section class="card pg-mini"><p class="num">${Math.max(sl.n, sr.n)} of 20 answers</p><a class="btn small" href="#tools.listen">Practise listening</a></section>`}
     <h3>Flashcard memory</h3>
-    <section class="card ${M.pct != null ? 'pg-keep' : 'pg-mini'}">${M.pct != null ? '' : `<p>How often you still know a word when its card comes back. Shown after 30 reviews made a day or more apart. ${M.n ? `${M.n} so far.` : ''}</p><a class="btn small" href="#cards">Review cards</a>`}${M.pct != null ? `<div class="pg-h"><b class="num">${M.pct}<small>%</small></b><span>remembered at review</span></div>${kept}<p class="fine">From ${plural(M.n, 'review')} that came a day or more after the last one. Around 85 to 92% is the aim.</p>`
+    <section class="card ${M.pct != null ? 'pg-keep' : 'pg-mini'}">${M.pct != null ? '' : `<p class="num">${M.n} of 30 reviews</p><a class="btn small" href="#cards">Review cards</a>`}${M.pct != null ? `<div class="pg-h"><b class="num">${M.pct}<small>%</small></b><span>remembered at review</span></div>${kept}<p class="fine">From ${plural(M.n, 'review')}. Aim for 85 to 92%.</p>`
       : ''}</section>
     <h3>HSK levels</h3>
     <section class="card pg-hsk">${H ? `<ul>${V.per.map(p => `<li class="${p.lv === V.at[0] ? 'at' : ''}"><span>${p.name}</span><i class="bar" role="img" aria-label="${p.n} of ${p.of} words"><i style="width:${(100 * p.pct).toFixed(1)}%"></i></i><b class="num">${p.n.toLocaleString()}<small> of ${p.of.toLocaleString()}</small></b></li>`).join('')}</ul>
@@ -146,7 +146,7 @@ function knownPage() {
     <label class="search pk-find">${icon('search')}<input type="search" inputmode="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Character or pinyin" aria-label="Find a word to add"></label>
     <ul class="nodes pk-res" hidden></ul>
     <h3>A whole level at once</h3><ul class="nodes pk-lv">${H ? levels() : '<li class="none">Opening the word list…</li>'}</ul>
-    <p class="fine">Turn on every level you have finished elsewhere. You can still take single words back by searching for them.</p>
+    
     <h3>Paste a list</h3><section class="card pk-paste"><textarea rows="4" placeholder="你好 谢谢 朋友 …" aria-label="Chinese words, in any layout" lang="zh-CN"></textarea><button class="btn main wide" disabled>Add these words</button><p class="fine">From a spreadsheet, a notes app or another course. Only the Chinese is read; pinyin and English are ignored.</p></section></div>`;
   const res = $('.pk-res'), sumEl = $('.pk-sum'), ta = $('.pk-paste textarea'), go = $('.pk-paste .btn');
   const paint = () => { sumEl.innerHTML = head(); paintLv(); res.innerHTML = found(); res.hidden = !q.trim(); };

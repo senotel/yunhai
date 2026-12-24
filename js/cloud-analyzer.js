@@ -53,8 +53,7 @@ function page(rest = '') {
     const r = analyze(text, lex), top3 = r.hardest.slice(0, 5), lvls = Object.entries(r.levels).filter(([k]) => +k).sort((a, b) => a[0] - b[0]);
     out.innerHTML = `<div class="cin">${r.sentences.map((s, i) => sentenceHTML(s, i + 1, r.sentences.length > 1)).join('')}
       <h3>Level</h3><div class="alv">${lvls.map(([k, n]) => `<span><b class="num">${n}</b>${levelName(+k)}</span>`).join('')}</div>
-      ${top3.length ? `<h3>Hardest words</h3><ul class="nodes wl awords">${top3.map(t => `<li><a class="go" href="${href(t.w)}"><span class="wz"><span class="face" lang="zh-CN"><small>${esc(t.p)}</small><b>${esc(t.w)}</b></span></span><span class="g" data-w="${esc(t.w)}">${esc(t.g)}</span>${lv(t.lv)}</a></li>`).join('')}</ul>` : ''}
-      <p class="fine afoot">Worked out on this device. Patterns are shown only where the words prove them.</p></div>`;
+      ${top3.length ? `<h3>Hardest words</h3><ul class="nodes wl awords">${top3.map(t => `<li><a class="go" href="${href(t.w)}"><span class="wz"><span class="face" lang="zh-CN"><small>${esc(t.p)}</small><b>${esc(t.w)}</b></span></span><span class="g" data-w="${esc(t.w)}">${esc(t.g)}</span>${lv(t.lv)}</a></li>`).join('')}</ul>` : ''}</div>`;
     grow();
     // words the list has no meaning for: ask the dictionary, quietly
     const missing = [...new Set(r.sentences.flatMap(s => s.tokens).filter(t => !t.g && !isPunct(t.w) && t.kind !== 'other' && t.kind !== 'num').map(t => t.w))].slice(0, 12);

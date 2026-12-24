@@ -8,7 +8,6 @@ import { shuffle } from './exercises.js';
 import { $, $$, D, main, esc, pos, thumb, plain, say, starBtn, starred, token, line, literalBtn, loadMore, dueCards, openSheet, closeSheet, hidePop } from './core.js';
 import { openDisplay } from './display.js';
 import { go, here } from './back.js';
-import { setsBlock } from './sets.js';
 
 let deck = null;
 export const closeDeck = () => { deck = null; };
@@ -112,7 +111,7 @@ async function turn() {
   el.slow = slow; if (typed) { el.fixed = el.typed === w.w ? (slow ? 2 : 3) : 1; $('.a', el).insertAdjacentHTML('afterbegin', el.fixed > 1 ? `<p class="verdict ok">${icon('check')}Correct</p>` : `<p class="verdict no">${el.typed ? `${icon('x')}You typed <b lang="zh-CN">${esc(el.typed)}</b>` : 'It comes round again in a moment'}</p>`); }
   const ss = [w.s, more.s[w.k]].filter(Boolean).filter((s, i) => !i && s === w.s || alone(s)), chars = [...new Set(w.w)].map(c => treeOf(c, more.c[w.k + c] || more.c[c])).filter(Boolean);
   $('.scroll', el).insertAdjacentHTML('beforeend', `<div class="bk"><p class="fpos">${esc(pos(w.pos))}</p><p class="fgl${w.g.length > 56 ? ' long' : ''}">${esc(w.g)}</p>
-    ${stuck || hint ? `<div class="stuck">${stuck ? `<h3>This one keeps slipping</h3><p class="fine">More of the same review won’t fix it. Look at it another way.</p>${tw ? `<div class="twins"><div><b lang="zh-CN">${esc(w.w)}</b><i>${esc(w.p)}</i><span>${esc(w.g)}</span></div><div><b lang="zh-CN">${esc(tw.w)}</b><i>${esc(tw.p)}</i><span>${esc(tw.g)}</span></div></div><p class="fine tw2">Easy to mix up. Say both aloud and hear the difference.</p>` : ''}` : ''}
+    ${stuck || hint ? `<div class="stuck">${stuck ? `<h3>This one keeps slipping</h3>${tw ? `<div class="twins"><div><b lang="zh-CN">${esc(w.w)}</b><i>${esc(w.p)}</i><span>${esc(w.g)}</span></div><div><b lang="zh-CN">${esc(tw.w)}</b><i>${esc(tw.p)}</i><span>${esc(tw.g)}</span></div></div><p class="fine tw2">Easy to mix up. Say both aloud and hear the difference.</p>` : ''}` : ''}
       <label class="hint"><span>Your own hint</span><input maxlength="90" value="${esc(hint)}" placeholder="A line of your own that brings it back" autocomplete="off" enterkeyhint="done"></label></div>` : ''}
     ${ss.length ? `<h3>Sentences</h3>${ss.map(s => `<div class="bs"><div>${line(s).replace('class="zh"', 'class="zh full"')}<p class="en">${esc(s.e)}</p>${literalBtn(s)}</div>${say(plain(s))}</div>`).join('')}` : ''}
     ${chars.length ? `<h3>Characters</h3><div class="trees">${chars.join('')}</div>` : ''}</div>`);
@@ -177,7 +176,7 @@ function done() {
   if (chk) { state.opt.chk = { t: now, n: d.total, ok: kept }; state.opt.t = now; save(); }
   const rows = [...d.seen].map(k => D.byKey[k]).sort((a, b) => d.forgot.has(b.k) - d.forgot.has(a.k) || state.cards[a.k].due - state.cards[b.k].due);
   main.innerHTML = `<div class="dend"><p class="fig num">${kept}<small> of ${d.total}</small></p> <h1>${chk ? 'Monthly check done' : lost ? 'Review done' : 'You remembered them all'}</h1>
-    <p class="sub">${chk ? `${kept} of ${d.total} typed from memory after a month or more away.` : lost ? `${lost} slipped. You’ll see ${lost === 1 ? 'it' : 'them'} again first.` : 'You’ll see them again later.'}</p>
+    <p class="sub">${chk ? `${kept} of ${d.total} typed from memory after a month or more away.` : lost ? `${lost} slipped. You’ll see ${lost === 1 ? 'it' : 'them'} again first.` : ''}</p>
     ${d.bonus ? `<p class="bonus">${icon('bolt')}<b class="num">+10 XP</b> Everything due today is cleared</p>` : ''}
     
     <h3>When they come back</h3><ul class="recap card when">${rows.map(w => `<li${d.forgot.has(w.k) ? ' class="lost"' : ''}><span class="wz">${token(w.w, w.p)}</span><span>${esc(w.g)}</span><em class="num">${waitLabel(state.cards[w.k].due - now < 36e5 ? Math.max(6e4, state.cards[w.k].due - now) : Math.ceil((state.cards[w.k].due - now) / 36e5) * 36e5)}</em></li>`).join('')}</ul></div>
@@ -197,53 +196,12 @@ addEventListener('keydown', e => {
 export const checkWords = () => { const now = Date.now(); return Object.keys(state.cards).filter(k => D.byKey[k] && !D.byKey[k].own && canType(D.byKey[k]) && now - state.cards[k].t >= 30 * 864e5); };
 export const startCheck = () => startDeck(shuffle(checkWords()).slice(0, 10), { mode: 'type', form: 'check' });
 
-/* ---------- the Cards tab ---------- */
+/* ---------- how a card asks, and which unit ---------- */
 export const modeName = () => MODES.find(([v]) => v === state.opt.mode)?.[1] || 'Automatic';
 const picks = () => `<h1 class="mid">Mode</h1><ul class="nodes pick">${MODES.map(([v, t, d]) => `<li><button data-m="${v}" aria-pressed="${(MODES.some(m => m[0] === state.opt.mode) ? state.opt.mode : 'auto') === v}"><span><b>${t}</b><small>${d}</small></span><i class="dot"></i></button></li>`).join('')}</ul>`;
 export function modeSheet(after) {
   openSheet(picks())
     .querySelector('.pick').onclick = e => { const b = e.target.closest('[data-m]'); if (!b) return; setOption('mode', b.dataset.m); closeSheet(); after?.(); };
-}
-function bindMode(root) {
-  $('.mode', root).onclick = () => {
-    openSheet(picks())
-      .querySelector('.pick').onclick = e => { const b = e.target.closest('[data-m]'); if (!b) return; setOption('mode', b.dataset.m); $('.mode em', root).textContent = modeName(); closeSheet(); };
-  };
-}
-export function cardsPage() {
-  const due = dueCards(), stars = Object.keys(state.stars).filter(k => starred(k) && D.byKey[k]), met = known().length, n = () => +state.opt.count || 20, top = [...neediest(3).map(k => D.byKey[k].w), D.words[0].w];
-  main.innerHTML = `<div class="page setup"><header class="pt"><h1 class="big">Cards</h1></header>
-    <div class="fan" aria-hidden="true"><i class="m3"></i><i class="m2"></i><i class="m1"><b lang="zh-CN" class="n${[...top[0]].length}">${esc(top[0])}</b></i></div>
-    <div class="dueh">${due.length ? `<b class="num">${due.length}</b><span>${due.length === 1 ? 'word' : 'words'} due today</span>` : `<span>${met ? 'All caught up' : 'No cards yet'}</span>`}</div>
-    <p class="say1">${due.length ? 'Review the words you need the most' : met ? 'Nothing is due. Start anyway to strengthen your weakest words.' : 'Words join your cards as you meet them in lessons.'}</p>
-    <ul class="nodes"><li><button class="mode"><span><b>Mode</b></span><em class="n">${modeName()}</em>${icon('right')}</button></li>
-      <li><div><span><b>Count</b></span><div class="step3"><button data-c="-5" aria-label="Fewer cards">${icon('minus')}</button><output class="num" aria-live="polite">${n()}</output><button data-c="5" aria-label="More cards">${icon('plus')}</button></div></div></li></ul>
-    ${met ? '<button class="btn main wide begin">Start</button>' : '<a class="btn main wide begin" href="#learn">Go to lessons</a>'}
-    ${setsBlock()}
-    <h3>From the course</h3><ul class="nodes"><li><a href="#allwords"><i class="sq">${icon('list')}</i><span><b>All words</b><small>Pick chapters to review</small></span><em class="n">${D.words.length.toLocaleString('en')}</em>${icon('right')}</a></li>
-      <li><button class="stars" ${stars.length ? '' : 'disabled'}><i class="sq">${icon('star')}</i><span><b>Starred</b>${stars.length ? '' : '<small>Star a word to keep it here</small>'}</span><em class="n">${stars.length}</em>${icon('right')}</button></li></ul></div>`;
-  bindMode(main);
-  const paint = () => { $('.step3 output').textContent = n(); $('[data-c="-5"]').disabled = n() <= 5; $('[data-c="5"]').disabled = n() >= 50; }; paint();
-  $('.step3').onclick = e => { const b = e.target.closest('button'); if (!b) return; setOption('count', Math.max(5, Math.min(50, n() + +b.dataset.c))); paint(); };
-  if (met) $('.begin').onclick = () => startDeck(neediest(n())); $('.stars').onclick = () => startDeck(shuffle(stars));
-}
-const pickState = { th: 1, on: new Set() };
-export function allWords() {
-  const t = D.outline.find(x => x.n === pickState.th), of = id => D.words.filter(w => w.u === id), count = () => D.words.filter(w => pickState.on.has(w.u)).length;
-  main.innerHTML = `<div class="page picker"><header class="pt mid2"><a class="ib" href="#cloud" aria-label="Back">${icon('left')}</a><h1>Words</h1><a class="ib" href="#words" aria-label="Search">${icon('search')}</a></header>
-    <div class="srow"><button class="drop sect"><span>${esc(t.en)}</span>${icon('down')}</button><button class="btn soft small all"></button></div>
-    <ul class="units">${t.units.map(u => { const ws = of(u.id), got = ws.filter(w => state.cards[w.k]).length; return `<li><div class="ur"><button class="un">${thumb(u.pic)}<span><b>${esc(u.en)}</b><small>${ws.length} words${got ? `, ${got} met` : ''}</small></span></button><button class="ex" aria-expanded="false" aria-label="Show words">${icon('down')}</button><button class="ck" role="checkbox" aria-checked="${pickState.on.has(u.id)}" data-u="${u.id}" aria-label="${esc(u.en)}"><i>${icon('check')}</i></button></div><div class="fold"><ul class="recap">${ws.map(w => `<li><span class="wz">${token(w.w, w.p)}</span><span>${esc(w.g)}</span>${starBtn(w.k)}</li>`).join('')}</ul></div></li>`; }).join('')}</ul>
-    <footer class="pf glass"><button class="drop mode" aria-label="Mode"><em>${modeName()}</em>${icon('down')}</button><button class="btn main begin"></button></footer></div>`;
-  const every = () => t.units.every(u => pickState.on.has(u.id));
-  const paint = () => { const n = count(), b = $('.begin'); b.textContent = n ? `Review ${n}` : 'Pick chapters'; b.disabled = !n; $('.all').textContent = every() ? 'Clear' : 'Select all'; $$('.ck').forEach(c => c.setAttribute('aria-checked', pickState.on.has(c.dataset.u))); }; paint(); bindMode(main);
-  $('.all').onclick = () => { const on = !every(); t.units.forEach(u => on ? pickState.on.add(u.id) : pickState.on.delete(u.id)); chime('tap'); paint(); };
-  $('.units').onclick = e => {
-    const li = e.target.closest('.units>li'); if (!li || e.target.closest('.fold')) return;
-    if (e.target.closest('.ex')) { const o = li.classList.toggle('open'); $('.ex', li).setAttribute('aria-expanded', o); return; }
-    const id = $('.ck', li).dataset.u; pickState.on.has(id) ? pickState.on.delete(id) : pickState.on.add(id); chime('tap'); paint();
-  };
-  $('.begin').onclick = () => startDeck(shuffle(D.words.filter(w => pickState.on.has(w.u)).map(w => w.k)));
-  $('.sect').onclick = () => sections(n => { pickState.th = n; allWords(); });
 }
 // The course sections, for the path and for the card picker
 export function sections(pick, { here = 0, right } = {}) {

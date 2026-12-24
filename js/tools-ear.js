@@ -80,8 +80,8 @@ function playlist(stage, pool) {
       <div class="tctl"><button class="round tpv" aria-label="Previous sentence">${icon('prev')}</button><button class="round big tgo" aria-label="Play">${icon('play')}</button><button class="round tnx" aria-label="Next sentence">${icon('next')}</button></div>
       <div class="tbar2"><i></i></div><div class="thear flat">${speedBtn()}</div></section>
     ${seg('Gap after each sentence', 'tgap', GAPS, pl.gap)}
-    <ul class="nodes fxrow"><li><button class="tshow" role="switch" aria-checked="${pl.show}"><span><b>Show the text</b><small>Off trains the ear. Tap the card to see one sentence.</small></span><i class="switch"></i></button></li></ul>
-    <p class="fine tfoot">${list.length} sentences, in a new order each time. Playing stops when the screen locks: a web page may not speak in the background.</p>`;
+    <ul class="nodes fxrow"><li><button class="tshow" role="switch" aria-checked="${pl.show}"><span><b>Show the text</b></span><i class="switch"></i></button></li></ul>
+    `;
   let playing = false, peek = false;
   const cur = () => list[pl.i % list.length];
   const paint = () => { const x = cur(), on = pl.show || peek; $('.tcount', stage).textContent = `${pl.i % list.length + 1} of ${list.length}`; $('.tnow', stage).innerHTML = on ? `${line(x.s, { mark: -1 })}<p class="en">${esc(x.s.e)}</p>` : `<button class="thid">${icon('eye')}Show this sentence</button>`; $('.tbar2 i', stage).style.transform = `scaleX(${(pl.i % list.length + 1) / list.length})`; };

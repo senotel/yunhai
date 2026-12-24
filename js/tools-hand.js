@@ -96,7 +96,7 @@ export async function matchPage() {
       const ws = picked.slice(b * PAIRS, b * PAIRS + PAIRS), left = shuffle(ws), right = shuffle(ws); let sel = null, open = ws.length;
       box.innerHTML = `<div class="tmhead"><p class="tclock num" role="timer">${clock(now())}</p><p class="tcount num">Board ${b + 1} of ${BOARDS}${T.best[key] ? ` · best ${clock(T.best[key])}` : ''}</p></div>
         <div class="tpairs"><div>${left.map(w => `<button class="tpl" lang="zh-CN" data-w="${esc(w.w)}">${esc(w.w)}</button>`).join('')}</div><div>${right.map(w => `<button class="tpr" data-w="${esc(w.w)}">${esc(w.g.split('; ')[0])}</button>`).join('')}</div></div>
-        <p class="fine tfoot">The clock starts with your first tap. A wrong pair costs two seconds.</p>`;
+        `;
       $('.tpairs', box).onclick = e => {
         const btn = e.target.closest('button'); if (!btn || btn.disabled) return;
         if (!t0) { t0 = Date.now(); clearInterval(tick); tick = setInterval(() => { const c = $('.tclock', box); if (me !== R.n || !c) return clearInterval(tick); c.textContent = clock(now()); }, 100); }

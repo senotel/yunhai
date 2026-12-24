@@ -15,9 +15,10 @@ export function remembered(log = state.log) {
 const GB = t => new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'long' });
 export function memoryBlock() {
   const m = remembered(), c = state.opt.chk, ready = checkWords().length, open = ready >= 10 && (!c || Date.now() - c.t > 28 * 864e5), shown = m.bands.filter(b => b.pct != null);
+  if (m.pct == null && !open && !c) return '';
   const head = m.pct != null ? `<div class="mm-fig"><b class="num">${m.pct}<small>%</small></b><span>remembered at review<small>${m.n.toLocaleString()} reviews that came a day or more after the last</small></span></div>`
-    : `<div class="mm-wait"><b>Not enough reviews yet</b><p>This shows how often you still know a word when it comes back. It needs ${NEED} reviews made a day or more after the last one. ${m.n ? `You have ${m.n}.` : 'You have none so far.'}</p><div class="bar" role="img" aria-label="${m.n} of ${NEED} reviews"><i style="width:${100 * Math.min(1, m.n / NEED)}%"></i></div></div>`;
-  const bands = shown.length > 1 ? `<ul class="mm-bands" aria-label="Remembered, by how long since the last review">${shown.map(b => `<li><span>${b.label}</span><i class="bar"><i style="width:${b.pct}%"></i></i><b class="num">${b.pct}%</b></li>`).join('')}</ul><p class="fine mm-aim">Around 85 to 92% is the aim. Much higher means reviewing more often than you need to.</p>` : '';
+    : '';
+  const bands = shown.length > 1 ? `<ul class="mm-bands" aria-label="Remembered, by how long since the last review">${shown.map(b => `<li><span>${b.label}</span><i class="bar"><i style="width:${b.pct}%"></i></i><b class="num">${b.pct}%</b></li>`).join('')}</ul><p class="fine mm-aim">Around 85 to 92% is the aim.</p>` : '';
   const last = c ? `Last check: ${c.ok} of ${c.n} on ${GB(c.t)}.` : '';
   const check = open ? `<div class="mm-chk"><span><b>Monthly check</b><small>Ten words you have not seen for a month, typed from memory. Optional. ${last}</small></span><button class="btn small mm-go">Start</button></div>`
     : `<div class="mm-chk idle"><span><b>Monthly check</b><small>${c && ready >= 10 ? `${last} The next opens ${GB(c.t + 28 * 864e5)}.` : `${last} ${c ? 'The next opens' : 'Opens'} when ten words have gone a month unseen. ${ready ? `${ready} so far.` : 'None have yet.'}`}</small></span>${icon('clock')}</div>`;

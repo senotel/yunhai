@@ -129,7 +129,7 @@ const SPEEDS = [0.75, 0.9, 1, 1.15], SAMPLE = '这样听得清楚吗？';
 function menu() {
   const now = +state.opt.speed || 1, at = SPEEDS.reduce((a, b) => Math.abs(b - now) < Math.abs(a - now) ? b : a);
   openSheet(`<h1 class="mid">${esc(run.node.t)}</h1><h3>Speaking speed</h3>${seg('Speaking speed', 'lspeed', SPEEDS.map(v => [v, `<span class="num">${v}×</span>`]), at)}
-    <ul class="nodes lmenu"><li><button class="m4" role="switch" aria-checked="${state.opt.fade !== 'off'}">${icon('display')}<span><b>Hide pinyin on words you know</b><small>Tap any word to see it again</small></span><i class="switch"></i></button></li>
+    <ul class="nodes lmenu"><li><button class="m4" role="switch" aria-checked="${state.opt.fade !== 'off'}">${icon('display')}<span><b>Hide pinyin on words you know</b></span><i class="switch"></i></button></li>
     <li><button class="m1">${icon('list')}<span><b>Words in this chapter</b></span>${icon('right')}</button></li><li><button class="m2">${icon('next')}<span><b>Skip this exercise</b></span></button></li><li><button class="m3">${icon('redo')}<span><b>Start this stop again</b></span></button></li></ul>`);
   $('#sheet .seg').onclick = e => { const b = e.target.closest('[data-v]'); if (!b || +b.dataset.v === +state.opt.speed) return; setOption('speed', +b.dataset.v); speak(SAMPLE); };
   $('.m4').onclick = e => { const on = state.opt.fade === 'off'; setOption('fade', on ? 'on' : 'off'); e.currentTarget.setAttribute('aria-checked', on); paintFade(); };

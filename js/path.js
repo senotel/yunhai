@@ -152,7 +152,7 @@ function course(go) {
   el.innerHTML = `<div class="cpanel glass lens" data-blur="16" role="dialog" aria-label="Course" style="top:${r.bottom + 8}px;left:${left}px;max-height:${innerHeight - r.bottom - 116}px"><div class="cscroll"><header><h2>Course</h2><p>HSK 3.0, the new syllabus</p></header>
     <button class="lvl" aria-expanded="true"><span><b>HSK level 5</b><small class="num">${got} of ${D.outline.length} units complete · ${D.words.length.toLocaleString()} new words</small></span>${icon('down')}</button>
     <ul class="nodes clist">${D.outline.map(s => { const n = s.units.filter(full).length, all = n === s.units.length; return `<li${s.n === section ? ' class="next"' : ''}><button data-t="${s.n}"${s.n === section ? ' aria-current="true"' : ''}>${thumb(s.pic)}<span><b>${esc(s.en)}</b><small class="num">Unit ${s.n} · ${all ? 'complete' : `${n} of ${s.units.length} chapters`}</small></span>${all ? `<em class="gilt">${icon('medal')}</em>` : s.n === section ? `<em class="at">${icon('check')}</em>` : ''}</button></li>`; }).join('')}</ul>
-    <p class="fine">More HSK levels are on the way.</p></div></div>`;
+    </div></div>`;
   $('.learn').append(el); badge.setAttribute('aria-expanded', true);
   const panel = $('.cpanel', el), box = $('.cscroll', el), cur = $('[aria-current]', el);
   // press and hold a unit: the highlight lifts out as a lens and follows the finger from unit to unit; letting go opens that unit

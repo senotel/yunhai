@@ -31,7 +31,7 @@ export function calendar(host) {
   const detail = () => {
     const st = by[sel] || [], n = Math.max(state.days[sel] || 0, st.length), cards = Math.max(0, n - st.length), rest = S.rest[sel];
     const ev = datesOn(sel), h = holiday(sel), away = daysTo(sel, now);
-    const what = n ? [st.length ? plural(st.length, 'stop') + ' finished' : '', cards ? plural(cards, 'card review') : ''].filter(Boolean).join(' · ') : rest ? 'Rest day. The streak carried on.' : sel > now ? (ev.length || h ? '' : `In ${plural(away, 'day')}`) : sel === now ? 'Nothing yet today' : sel < first ? 'Before your first day' : 'Nothing that day';
+    const what = n ? [st.length ? plural(st.length, 'stop') + ' finished' : '', cards ? plural(cards, 'card review') : ''].filter(Boolean).join(' · ') : rest ? 'Rest day. The streak carried on.' : sel > now ? (ev.length || h ? '' : `In ${plural(away, 'day')}`) : '';
     $('.cal-d', host).innerHTML = `<div class="cal-dh"><b>${sel === now ? 'Today' : GB(sel, { weekday: 'long', day: 'numeric', month: 'long', ...(sel.slice(0, 4) === now.slice(0, 4) ? {} : { year: 'numeric' }) })}</b><span class="num">${n ? plural(n, 'step') : ''}</span></div>
       ${sel === first ? `<p class="cal-1">Day 1. You started here.</p>` : ''}${what ? `<p>${what}</p>` : ''}
       ${ev.map(e => `<button class="cal-e" data-date="${e.id}"><i class="sq">${icon(e.kind === 'exam' ? 'target' : e.kind === 'trip' ? 'flag' : 'calendar')}</i><span><b>${esc(title(e))}</b><small>${[e.to && e.to > e.d ? `${GB(e.d, { day: 'numeric', month: 'short' })} to ${GB(e.to, { day: 'numeric', month: 'short' })}` : '', e.kind !== 'trip' ? e.place : '', e.d > now ? `in ${plural(daysTo(e.d, now), 'day')}` : ''].filter(Boolean).map(esc).join(' · ') || 'Your date'}</small></span>${icon('pencil')}</button>`).join('')}
@@ -96,7 +96,7 @@ export function streakPage() {
     <h3>What keeps it going</h3>
     <ul class="nodes facts"><li><div><i class="sq">${icon('check')}</i><span><b>One step a day</b><small>A finished stop or a single card review counts.</small></span></div></li>
       <li><div><i class="sq">${icon('heart')}</i><span><b>A rest day</b><small>${restLine}</small></span></div></li>
-      <li><div><i class="sq">${icon('target')}</i><span><b>Daily goal: ${g} steps</b><small>The goal shades the calendar. It never breaks a streak.</small></span><a class="btn small soft" href="#settings">Change</a></div></li></ul></div></div></div>`;
+      <li><div><i class="sq">${icon('target')}</i><span><b>Daily goal: ${g} steps</b></span><a class="btn small soft" href="#settings">Change</a></div></li></ul></div></div></div>`;
   calendar($('.cal'));
 }
 

@@ -54,7 +54,7 @@ function page(text) {
   input.addEventListener('input', () => { $('.cclr').hidden = !input.value; });
   input.addEventListener('change', go);
   $('.cclr').onclick = () => { input.value = ''; $('.cclr').hidden = true; input.focus(); };
-  if (!text) { out.innerHTML = `<p class="xlead">Type or paste something in Chinese to see how it is said: each syllable, its tone as spoken, and the sounds to take care with. Then record yourself and compare.</p>`; return; }
+  if (!text) { out.innerHTML = ``; return; }
   show(text, out);
 }
 
@@ -75,7 +75,7 @@ async function show(text, out) {
       <div class="pplay">${say(line, 'Listen')}${slow(line)}<span class="pvoice"></span></div></section>
     ${whys.length ? `<h3>Tones as they are said</h3><ul class="pwhy">${whys.map(s => `<li><span class="pk" lang="zh-CN">${esc(s.cs.join(' '))}</span><p>${s.cs.length === 1 ? `<b>${esc(s.r ? 'r' : s.saidP)}</b>${s.differs && s.saidP !== s.p ? ` <i>written ${esc(s.p)}</i>` : ''}<br>` : ''}${esc(s.why)}</p></li>`).join('')}</ul>` : ''}
     ${tips.length ? `<h3>Sounds to take care with</h3><ul class="ptips">${tips.map(t => `<li><h4>${esc(t.title)}</h4><p>${esc(t.how)}</p>${t.slip ? `<p class="pslip">${esc(t.slip)}</p>` : ''}</li>`).join('')}</ul>` : ''}
-    ${near.length ? `<h3>Compare by ear</h3><div class="pnear">${near.slice(0, 5).map(({ s, ns }) => `<div class="pnrow"><button class="pn on" data-say="${esc(s.c)}"><b>${esc(s.saidP)}</b><span lang="zh-CN">${esc(s.c)}</span></button>${ns.map(x => `<button class="pn" data-say="${esc(x.ch.w)}" aria-label="${esc(x.p)}, ${esc(x.why)}"><b>${esc(x.p)}</b><span lang="zh-CN">${esc(x.ch.w)}</span></button>`).join('')}<p>${esc([...new Set(ns.map(x => x.why))].join(' · '))}</p></div>`).join('')}</div><p class="fine xnote">Tap each one and listen for the difference. Where there is no recording, your phone’s own voice reads it.</p>` : ''}
+    ${near.length ? `<h3>Compare by ear</h3><div class="pnear">${near.slice(0, 5).map(({ s, ns }) => `<div class="pnrow"><button class="pn on" data-say="${esc(s.c)}"><b>${esc(s.saidP)}</b><span lang="zh-CN">${esc(s.c)}</span></button>${ns.map(x => `<button class="pn" data-say="${esc(x.ch.w)}" aria-label="${esc(x.p)}, ${esc(x.why)}"><b>${esc(x.p)}</b><span lang="zh-CN">${esc(x.ch.w)}</span></button>`).join('')}<p>${esc([...new Set(ns.map(x => x.why))].join(' · '))}</p></div>`).join('')}</div>` : ''}
     <h3>Your turn</h3><section class="prec">
       <div class="tmicw small"><button class="tmic" aria-label="Start recording"><i></i>${icon('speaking')}</button><p class="tstate" aria-live="polite">Tap and say it</p></div>
       <div class="pres"></div><p class="fine phow"></p><div class="pmodel"></div></section>
