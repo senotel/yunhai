@@ -6,6 +6,8 @@ import { dayNum, numKey } from './streak.js';
 import { icon } from './icons.js';
 import { snack } from './ui.js';
 import { $, $$, D, esc, seg, openSheet, closeSheet } from './core.js';
+import { pickDate, pickChoice, dateField, choiceField, setField, dateText } from './pickers.js';
+import { EXAMS, OWN, MODES, examOf, examName, hskOf, hasMode, isHsk } from './exams.js';
 
 const KEY = /^\d{4}-\d\d-\d\d$/;
 export const KINDS = [['exam', 'Exam'], ['trip', 'Trip'], ['holiday', 'Holiday'], ['own', 'Other']];
@@ -35,7 +37,7 @@ export const datesOn = k => dates().filter(e => e.d <= k && k <= (e.to && e.to >
 export const daysTo = (k, now = today()) => dayNum(k) - dayNum(now);
 // the date the plan works towards: the nearest exam or trip that has not begun
 export const target = (now = today()) => dates().find(e => (e.kind === 'exam' || e.kind === 'trip') && e.d >= now) || null;
-export const title = e => e.name || (e.kind === 'exam' ? (+e.level === 7 ? "HSK 7 to 9" : `HSK ${e.level || 5}`) : e.kind === 'trip' ? (e.place ? `Trip to ${e.place}` : 'Trip') : e.kind === 'holiday' ? 'Holiday' : 'Date');
+export const title = e => e.name || (e.kind === 'exam' ? examName(examOf(e)) || 'Exam' : e.kind === 'trip' ? (e.place ? `Trip to ${e.place}` : 'Trip') : e.kind === 'holiday' ? 'Holiday' : 'Date');
 function put(e) { const id = e.id || 'd' + Date.now().toString(36) + Math.random().toString(36).slice(2, 5); state.dates[id] = { ...e, id, t: Date.now() }; save(); return state.dates[id]; }
 function drop(id, after) {
   const e = state.dates[id]; if (!e) return;
@@ -81,7 +83,7 @@ export function planCard() {
   const p = planFor(e), n = p.days, bar = (a, b, label) => `<div class="pl-row"><span>${label}</span><b class="num">${Math.min(a, b).toLocaleString()} of ${b.toLocaleString()}</b><i class="bar"><i style="width:${b ? Math.min(100, 100 * a / b) : 100}%"></i></i></div>`;
   const behind = e.n0 && p.ok && p.perDay > e.n0 ? `<p class="pl-note">The words left are now spread over fewer days, so each day carries a little more than at the start. That is all it means.</p>` : '';
   const soonNote = e.kind === 'exam' ? 'Exam practice is coming. For now the plan covers words and sentence patterns, not exam technique.' : 'The Travel course is coming. For now the plan covers the course’s food, transport and shopping words. The guide under Tools has what to know before you go.';
-  const other = e.kind === 'exam' && +e.level !== 5 ? ' Yunhai teaches the HSK 5 words today, so the plan counts those.' : '';
+  const other = e.kind === 'exam' && hskOf(examOf(e)) !== 5 ? ' Yunhai teaches the HSK 5 words today, so the plan counts those.' : '';
   return `<section class="card plan" aria-label="Today’s goal"><div class="pl-h"><b class="num">${Math.max(0, n)}</b><span>${n === 1 ? 'day' : 'days'} to<br><strong>${esc(title(e))}</strong></span><a class="more" href="#streak" aria-label="Open the calendar">${GB(e.d, { day: 'numeric', month: 'short' })}${icon('right')}</a></div>
     <p class="pl-say">${esc(planLine(p))}</p>
     ${n > 0 ? `<h4>Today</h4>${p.left + p.fresh ? bar(p.fresh, p.perDay, 'New words') : ''}${bar(p.seen, Math.max(1, p.reviews), 'Reviews')}` : ''}${behind}
@@ -98,32 +100,42 @@ export function ahead(max = 3) {
 const HSK = ['2027-01-09', '2027-03-14', '2027-04-10', '2027-05-16', '2027-06-26', '2027-09-12', '2027-10-16', '2027-11-07', '2027-12-11'];
 export function dateSheet(from = {}, after) {
   const old = from.id ? state.dates[from.id] : null, e = { kind: 'exam', d: from.d || numKey(dayNum(today()) + 30), level: 5, ...old };
-  const sug = HSK.filter(k => k >= today()).slice(0, 4);
+  let ex = examOf(e);
+  const sug = HSK.filter(k => k >= today()).slice(0, 4), exText = id => id === OWN ? 'Another exam' : examName(id);
   const f = (name, label, attrs, val = '') => `<label data-f="${name}"><span>${label}</span><input name="${name}" value="${esc(val)}" ${attrs}></label>`;
   const sh = openSheet(`<h1 class="mid">${old ? 'Change date' : 'Add a date'}</h1><form class="own dform" novalidate>
     ${seg('Kind of date', 'dkind', KINDS.map(([v, t]) => [v, t]), e.kind)}
-    <label data-f="level"><span>Which exam</span><select name="level">${[4, 5, 6].map(n => `<option value="${n}"${+e.level === n ? ' selected' : ''}>HSK ${n}</option>`).join('')}<option value="7"${+e.level === 7 ? ' selected' : ''}>HSK 7 to 9</option><option value="0"${e.level === 0 || (old && ![4, 5, 6, 7].includes(+e.level)) ? ' selected' : ''}>Another exam</option></select></label>
+    ${choiceField('exam', 'Which exam', ex, exText(ex))}
+    <div class="pkf" data-f="mode"><span>How you sit it</span>${seg('How you sit it', 'dmode', MODES, e.mode || '')}</div>
     ${f('name', 'Name', 'maxlength="40" autocomplete="off" placeholder="What is it?"', e.name || '')}
     ${f('place', 'Place', 'maxlength="40" autocomplete="off" placeholder="Optional"', e.place || '')}
-    <div class="two">${f('d', 'Date', 'type="date" required min="2020-01-01" max="2099-12-31"', e.d)}${f('to', 'Until', 'type="date" min="2020-01-01" max="2099-12-31"', e.to || '')}</div>
+    <div class="two">${dateField('d', 'Date', e.d)}${dateField('to', 'Until', e.to || '', { empty: 'No date' })}</div>
     ${sug.length ? `<div class="dsug" data-f="sug"><small>HSK dates reported for 2027. Check with your test centre.</small>${sug.map(k => `<button type="button" data-k="${k}" aria-pressed="${k === e.d}">${GB(k, { day: 'numeric', month: 'short' })}</button>`).join('')}</div>` : ''}
     <p class="fine derr" role="alert" hidden></p>
     <button class="btn main wide">${old ? 'Save' : 'Add to calendar'}</button>${old ? '<button type="button" class="btn soft wide ddel">Delete</button>' : ''}</form>`);
-  const form = $('.dform', sh), kind = () => $('[data-o=dkind] [aria-pressed=true]', form).dataset.v;
-  const show = () => { const k = kind(), on = { level: k === 'exam', name: k !== 'trip' && (k !== 'exam' || form.elements.level.value === '0'), to: k === 'trip' || k === 'holiday', place: true, sug: k === 'exam' && form.elements.level.value !== '0' };
+  const form = $('.dform', sh), pressed = o => $(`[data-o=${o}] [aria-pressed=true]`, form).dataset.v, kind = () => pressed('dkind');
+  const show = () => { const k = kind(), on = { exam: k === 'exam', mode: k === 'exam' && hasMode(ex), name: k !== 'trip' && (k !== 'exam' || ex === OWN), to: k === 'trip' || k === 'holiday', place: true, sug: k === 'exam' && isHsk(ex) };
     for (const l of $$('[data-f]', form)) if (l.dataset.f in on) l.hidden = !on[l.dataset.f];
     $('[data-f=place] span', form).textContent = k === 'trip' ? 'Where to' : k === 'exam' ? 'Test centre' : 'Place';
-    $('[data-f=name] span', form).textContent = k === 'exam' ? 'Which exam' : 'Name'; $('[data-f=d] span', form).textContent = k === 'trip' || k === 'holiday' ? 'From' : 'Date'; };
+    $('[data-f=name] span', form).textContent = k === 'exam' ? 'Name of the exam' : 'Name'; $('#pf-d', form).textContent = k === 'trip' || k === 'holiday' ? 'From' : 'Date'; };
   $('[data-o=dkind]', form).addEventListener('click', ev => { const b = ev.target.closest('[data-v]'); if (!b) return; ev.preventDefault(); $$('[data-o=dkind] button', form).forEach((x, i) => { x.setAttribute('aria-pressed', x === b); if (x === b) x.parentNode.style.setProperty('--i', i); }); show(); });
-  $$('[data-o=dkind] button', form).forEach(b => b.type = 'button'); show();
-  form.elements.level.onchange = show;
+  $$('.seg button', form).forEach(b => b.type = 'button'); show();
   const mark = () => $$('.dsug button', form).forEach(b => b.setAttribute('aria-pressed', b.dataset.k === form.elements.d.value));
-  form.elements.d.oninput = mark; if ($('.dsug', form)) $('.dsug', form).onclick = ev => { const b = ev.target.closest('[data-k]'); if (b) { form.elements.d.value = b.dataset.k; mark(); } };
+  const setDate = (n, v) => { setField(form, n, v, dateText(v) || 'No date'); if (n === 'd') { mark(); if (form.elements.to.value && form.elements.to.value < v) setField(form, 'to', '', 'No date'); } };
+  if ($('.dsug', form)) $('.dsug', form).onclick = ev => { const b = ev.target.closest('[data-k]'); if (b) setDate('d', b.dataset.k); };
+  // the exam and the dates are chosen in our own pickers, which open over this sheet
+  form.addEventListener('click', async ev => {
+    const b = ev.target.closest('[data-pick]'); if (!b) return; const n = b.dataset.pick;
+    if (n === 'exam') { const v = await pickChoice({ title: 'Which exam', groups: EXAMS, value: ex, last: { v: OWN, t: 'Another exam', sub: 'Give it its own name' } }); if (v) { ex = v; setField(form, 'exam', v, exText(v)); show(); } return; }
+    const d = form.elements.d.value, v = await pickDate({ title: $('#pf-' + n, form).textContent, value: form.elements[n].value || d, min: n === 'to' && d ? d : '2020-01-01', clear: n === 'to',
+      marks: k => [...datesOn(k).filter(x => x.id !== old?.id).map(title), holiday(k)?.[0]].filter(Boolean).join(', ') });
+    if (v != null) setDate(n, v);
+  });
   form.onsubmit = ev => {
     ev.preventDefault(); const v = n => form.elements[n].value.trim(), k = kind(), d = v('d'), to = k === 'trip' || k === 'holiday' ? v('to') : '', err = $('.derr', form);
-    const bad = !KEY.test(d) ? 'Choose a date.' : to && !KEY.test(to) ? 'Choose the last day, or leave it empty.' : to && to < d ? 'The last day is before the first.' : (k === 'exam' ? v('level') === '0' : k !== 'trip') && !v('name') ? 'Give it a name.' : k === 'trip' && !v('place') ? 'Say where you are going.' : '';
+    const bad = !KEY.test(d) ? 'Choose a date.' : to && !KEY.test(to) ? 'Choose the last day, or leave it empty.' : to && to < d ? 'The last day is before the first.' : (k === 'exam' ? ex === OWN : k !== 'trip') && !v('name') ? 'Give it a name.' : k === 'trip' && !v('place') ? 'Say where you are going.' : '';
     err.hidden = !bad; err.textContent = bad; if (bad) return;
-    const lvl = +v('level'), rec = { ...(old || {}), kind: k, d, to: to && to > d ? to : '', name: k === 'trip' || (k === 'exam' && lvl) ? '' : v('name'), place: v('place'), level: k === 'exam' ? lvl : undefined };
+    const rec = { ...(old || {}), kind: k, d, to: to && to > d ? to : '', name: k === 'trip' || (k === 'exam' && ex !== OWN) ? '' : v('name'), place: v('place'), level: k === 'exam' ? hskOf(ex) : undefined, exam: k === 'exam' ? ex : undefined, mode: k === 'exam' && hasMode(ex) ? pressed('dmode') : undefined };
     // what the plan asked for on the day the date was set, so a later, heavier day can be explained
     if (k === 'exam' || k === 'trip') { const p = planFor({ ...rec }); rec.n0 = old?.d === d && old?.n0 ? old.n0 : p.ok ? p.perDay : 0; }
     put(rec); closeSheet(); after?.(d);

@@ -6,8 +6,9 @@ import { speak, stop, loadVoice } from './audio.js';
 import { sfx, sfxReset } from './sfx.js';
 import { icon } from './icons.js';
 import { top } from './ui.js';
+import { noteAnswer } from './activity.js';
 import { SPEEDS, nearSpeed } from './display.js';
-import { $, D, main, esc, seg, line, say, plain } from './core.js';
+import { $, D, main, esc, seg, line, say, plain, openSheet, closeSheet } from './core.js';
 import { LEVELS, levelNote, fromRow, levelMap, offered, pickLevel, verdict, xpFor } from './tools-level.js';
 
 /* ---------- what is remembered ---------- */
@@ -72,8 +73,13 @@ export const speedBtn = () => `<button class="tspd num" aria-label="Speed, now $
 let redraw = () => {};
 export const setRedraw = f => { redraw = f; };
 const scopeBar = () => { const ls = levels(); return `<div class="tscope">${seg('Level', 'tlv', LEVELS.filter(([v]) => ls.includes(v)), level())}</div>`; };
-// the topic lives in the title bar: a small button that opens the list of the course's sixteen sections
-const topicBtn = () => `<label class="ttopic${+T.topic ? ' set' : ''}" title="Topic"><span class="vh">Topic</span><select id="ttopic"><option value="0">All topics</option>${topics().map(([n, en]) => `<option value="${n}"${n === +T.topic ? ' selected' : ''}>${n}. ${esc(en)}</option>`).join('')}</select>${icon('list')}${+T.topic ? `<b class="num">${+T.topic}</b>` : ''}</label>`;
+// The topic lives in the title bar: a small button that opens our own sheet with the course's sixteen sections. No native control.
+const topicBtn = () => `<button class="ttopic${+T.topic ? ' set' : ''}" aria-haspopup="dialog" aria-label="Topic: ${+T.topic ? esc(topicName()) : 'all topics'}">${icon('list')}${+T.topic ? `<b class="num">${+T.topic}</b>` : ''}</button>`;
+function pickTopic() {
+  const row = (n, name) => `<li><button role="radio" aria-checked="${n === +T.topic}" data-n="${n}"><i class="sq num">${n || icon('list')}</i><span><b>${esc(name)}</b></span><em>${n === +T.topic ? icon('check') : ''}</em></button></li>`;
+  const sh = openSheet(`<h1 class="mid">Topic</h1><ul class="nodes ttopics" role="radiogroup" aria-label="Topic">${row(0, 'All topics')}${topics().map(([n, en]) => row(n, en)).join('')}</ul>`, 'ttsheet');
+  $('.ttopics', sh).onclick = e => { const b = e.target.closest('[data-n]'); if (!b) return; T.topic = +b.dataset.n; keep(); closeSheet(); redraw(); };
+}
 export { scopeBar };
 // title bar with Back, the level (and topic) row, then the tool
 export function page(cls, title, body, { back = '#tools', scope = true, topic = false, right = '' } = {}) {
@@ -84,10 +90,10 @@ export function page(cls, title, body, { back = '#tools', scope = true, topic = 
 main.addEventListener('click', e => {
   const b = e.target.closest('[data-o=tlv] [data-v]');
   if (b) { if (b.dataset.v !== T.lv) { T.lv = b.dataset.v; keep(); setTimeout(redraw, 160); } return; }   // the thumb glides first
+  if (e.target.closest('.ttopic')) return pickTopic();
   const s = e.target.closest('.tspd');
   if (s) { const i = SPEEDS.indexOf(nearSpeed()), v = SPEEDS[(i + 1) % SPEEDS.length]; setOption('speed', v); document.querySelectorAll('.tspd').forEach(x => { x.textContent = v + '×'; }); s.dispatchEvent(new CustomEvent('tspeed', { bubbles: true })); }
 });
-main.addEventListener('change', e => { if (e.target.id === 'ttopic') { T.topic = +e.target.value; keep(); redraw(); } });
 export const notice = list => list.wide ? `<p class="tnote">${icon('info')}Few sentences on this topic at this level, so all topics are used.</p>` : list.recordedOnly ? `<p class="tnote">${icon('info')}This device has no Chinese voice, so only recorded lines are used.</p>` : '';
 export const loading = (box, what = 'Opening') => { box.innerHTML = `<p class="none">${what}…</p>`; };
 export const failed = (box, again) => { box.innerHTML = `<div class="card tfail"><p>This did not load. Check your connection.</p><button class="btn main small">Try again</button></div>`; $('button', box).onclick = again; };
@@ -106,7 +112,7 @@ export function round(box, { tool, n, ask, again, done, still = false, label = o
     box.innerHTML = `${bar()}<div class="tq"></div><div class="tfb" aria-live="polite" hidden></div>`;
     let answered = false;
     ask(i, $('.tq', box), (ok, html = '') => {
-      if (answered || t !== R.n || !box.isConnected) return; answered = true; marks.push(!!ok); sfx(ok ? 'right' : 'wrong');
+      if (answered || t !== R.n || !box.isConnected) return; answered = true; marks.push(!!ok); noteAnswer(tool, !!ok); sfx(ok ? 'right' : 'wrong');
       $('.tprog', box).outerHTML = bar();
       const fb = $('.tfb', box); fb.hidden = false; fb.classList.add(ok ? 'ok' : 'no');
       fb.innerHTML = `<p class="tfbt">${icon(ok ? 'yes' : 'no')}<b>${label(!!ok)}</b></p>${html}<button class="btn main wide tnext">${i + 1 < n ? 'Next' : 'See the result'}</button>`;

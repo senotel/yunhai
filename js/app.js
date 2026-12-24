@@ -7,7 +7,7 @@ import { start, here, go } from './back.js';
 import { toolsPage } from './tools.js';
 import { cardsPage, allWords, deckBack } from './deck.js';
 import { learn, home } from './path.js';
-import { words, me } from './pages.js';
+import { me } from './pages.js';
 import { streakPage, xpPage } from './progress.js';
 import { settings, inbox, applyPrefs, unread } from './settings.js';
 import { setPage, ownCards } from './sets.js';
@@ -16,9 +16,13 @@ import { paintDisplay } from './display.js';
 import { $, $$, D, main, loadCourse, nodeOf, dueCards, closeSheet, hidePop } from './core.js';
 
 /* ---------- routing ---------- */
-const PAGES = { learn, cards: cardsPage, allwords: allWords, words, me, streak: streakPage, xp: xpPage, settings, inbox, set: setPage, tools: toolsPage };
+// Cloud and Progress are fetched just after the start, so that Learn opens at once; when one is asked for sooner, it is drawn as it lands.
+const later = (load, name) => { let m = null; const get = () => load().then(x => m = x).catch(() => null); (self.requestIdleCallback || (f => setTimeout(f, 1200)))(get);
+  return rest => { if (m) return m[name](rest); const k = key; main.innerHTML = ''; get().then(() => { if (key !== k) return; if (m) { m[name](rest); glass(); } else main.innerHTML = '<div class="page"><h1>This page didn’t load</h1><p>Check your connection, then try again.</p></div>'; }); }; };
+const cloud = later(() => import('./cloud.js'), 'cloudPage'), progress = later(() => import('./progress-tab.js'), 'progressTab');
+const PAGES = { learn, cards: cardsPage, allwords: allWords, words: () => cloud('dictionary'), me, streak: streakPage, xp: xpPage, settings, inbox, set: setPage, tools: toolsPage, cloud, progress };
 // pages that belong to a tab; the streak and XP pages keep whichever tab they were opened from
-const TAB = { learn: 'learn', cards: 'cards', allwords: 'cards', set: 'cards', words: 'words', tools: 'tools', me: 'me', settings: 'me', inbox: 'me' };
+const TAB = { learn: 'learn', cards: 'tools', allwords: 'tools', set: 'tools', words: 'cloud', tools: 'tools', cloud: 'cloud', progress: 'progress', me: 'me', settings: 'me', inbox: 'me' };
 let page = '', key = '', tab = 'learn', scrolls = {};
 function badge() {
   const n = dueCards().length, b = $('#due'); b.hidden = !n; b.textContent = n > 99 ? '99+' : n;
@@ -40,13 +44,13 @@ function route({ back = false } = {}) {
 }
 export const redraw = () => { if (page && !document.body.classList.contains('playing')) { const y = scrollY; PAGES[page](key.split('.').slice(1).join('.')); badge(); scrollTo(0, y); } };
 // What Back does, from the top layer down (js/back.js calls this): 'stay', 'learn', or the page to show instead
-const UP = { settings: 'me', inbox: 'me', allwords: 'cards', set: 'cards' };
+const UP = { settings: 'me', inbox: 'me', allwords: 'tools', set: 'cards', cards: 'tools', words: 'cloud' };
 function onBack() {
   if (!$('#pop').hidden) { hidePop(); return 'stay'; }
   if ($('#sheet').open) { closeSheet(); return 'stay'; }
   const c = $('.course:not(.bye)'); if (c) { c.click(); return 'stay'; }
   if (document.body.classList.contains('playing')) return deckBack() || backOut();
-  if (page === 'tools' && key !== 'tools') return key.split('.').slice(0, -1).join('.');   // tools.china.pay, tools.china, tools
+  if ((page === 'tools' || page === 'cloud' || page === 'progress') && key !== page) return key.split('.').slice(0, -1).join('.');   // tools.china.pay, tools.china, tools
   if (page === 'settings' && key !== 'settings') return key === 'settings.licences' ? 'settings.more' : 'settings';
   return UP[page] || (page === 'streak' || page === 'xp' ? (tab === 'learn' ? 'learn' : tab) : 'learn');
 }

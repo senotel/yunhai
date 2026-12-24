@@ -40,6 +40,7 @@ To correct a line, edit `content/themeN.json` and rebuild.
 ## Sources
 
 - Level 5 list: `content/hsk2026.tsv`, from [harukicoder/hsk30](https://github.com/harukicoder/hsk30) (MIT), cross-checked against [profesorm/hsk30](https://github.com/profesorm/hsk30) and [Punpuf/hsk-syllabus-vocabulary-parser](https://github.com/Punpuf/hsk-syllabus-vocabulary-parser).
+- Cloud dictionary (`data/dict/`): adapted from [CC-CEDICT](https://cc-cedict.org/) and [Wiktionary](https://www.wiktionary.org/), CC BY-SA 4.0 (the adapted data stays under the same licence); example sentences from [Tatoeba](https://tatoeba.org/), CC BY 2.0. Made by `tools/dictionary.py`.
 - Tap dictionary and some readings (`content/gloss.json`, `content/readings.json`, `data/dict.json`): adapted from [CC-CEDICT](https://cc-cedict.org/), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - Photographs (`art/`): [Pexels](https://www.pexels.com), under the [Pexels licence](https://www.pexels.com/license/), cropped and recompressed. There is no emoji or drawn picture anywhere in the app.
 - Stroke data (`data/strokes*.json`): [Make Me a Hanzi](https://github.com/skishore/makemeahanzi) by way of hanzi-writer-data, [Arphic Public License](tools/ARPHICPL.TXT). Drawn with [Hanzi Writer](https://hanziwriter.org), MIT.

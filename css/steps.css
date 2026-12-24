@@ -201,3 +201,9 @@ html,body{overscroll-behavior:none}
 .pairs.grow button{animation:deal .42s cubic-bezier(.3,1.2,.5,1) var(--d,0ms) backwards}@keyframes deal{from{opacity:0;transform:translateY(-14px) scale(.9)}}
 @media (prefers-reduced-motion:reduce){.pairs.grow button{animation:none}}
 .pdone li{align-items:center}.pdone li .ic{width:12px;height:12px;color:var(--good)}
+.lab.said{margin:12px 0 4px;font-size:13px;font-weight:600;color:var(--muted);text-transform:none;letter-spacing:.02em}
+.foot.result .rf{position:relative}.foot.result .rf::before{content:"More below";position:absolute;left:50%;top:-34px;transform:translate(-50%,6px);padding:5px 13px;border-radius:999px;background:var(--ink);color:var(--solid);font-size:12px;font-weight:600;line-height:1.2;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .2s,transform .2s;box-shadow:var(--sh-2)}
+.foot.result.more:not(.low):not(.drag) .rf::before{opacity:1;transform:translate(-50%,0)}
+@media (max-height:780px){.foot.result .lab.right1{margin-top:8px;padding-top:8px}.foot.result .lab.yours,.foot.result .lab.right1{margin-bottom:3px}.foot.result .full>p.why{margin-top:8px;padding:8px 11px;font-size:14.5px;line-height:1.35}.foot.result .rh{margin-bottom:8px}.lab.said{margin-top:9px}}
+.full>.mineb+p.why{margin-top:8px}
+.foot.result.more:not(.low):not(.drag) .res{-webkit-mask-image:linear-gradient(#000 calc(100% - 46px),transparent);mask-image:linear-gradient(#000 calc(100% - 46px),transparent)}

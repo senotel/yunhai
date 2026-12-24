@@ -6,6 +6,7 @@ import { hasPlace } from './player.js';
 import { stashed } from './learn-memory.js';
 import { sfx } from './sfx.js';
 import { planCard } from './calendar.js';
+import { slideList } from './pickers.js';
 import { $, $$, D, main, esc, photo, thumb, medal, loadTheme, nodeOf, nodeIds, nodeTitle, done, nextId, xp, streak } from './core.js';
 
 const STEP = 112, wideQ = matchMedia('(min-width:700px)');
@@ -140,17 +141,34 @@ export function learn() {
 function course(go) {
   if ($('.course')) return shutCourse();
   const badge = $('.badge'), r = badge.getBoundingClientRect(), el = document.createElement('div'), full = v => count(v) === NODES.length, got = D.outline.filter(s => s.units.every(full)).length;
+  const w = Math.min(400, innerWidth - 24), left = Math.max(12, Math.min(r.left, innerWidth - 12 - w));
   el.className = 'course';
-  el.innerHTML = `<div class="cpanel" role="dialog" aria-label="Course" style="top:${r.bottom + 8}px;left:${Math.max(12, Math.min(r.left, innerWidth - 12 - Math.min(400, innerWidth - 24)))}px;transform-origin:${r.left + 26 - Math.max(12, Math.min(r.left, innerWidth - 12 - Math.min(400, innerWidth - 24)))}px 0;max-height:${innerHeight - r.bottom - 116}px"><header><h2>Course</h2><p>HSK 3.0, the new syllabus</p></header>
+  // clear glass, like the tab bar: the panel is the glass, the list scrolls inside it
+  el.innerHTML = `<div class="cpanel glass lens" data-blur="16" role="dialog" aria-label="Course" style="top:${r.bottom + 8}px;left:${left}px;max-height:${innerHeight - r.bottom - 116}px"><div class="cscroll"><header><h2>Course</h2><p>HSK 3.0, the new syllabus</p></header>
     <button class="lvl" aria-expanded="true"><span><b>HSK level 5</b><small class="num">${got} of ${D.outline.length} units complete · ${D.words.length.toLocaleString()} new words</small></span>${icon('down')}</button>
     <ul class="nodes clist">${D.outline.map(s => { const n = s.units.filter(full).length, all = n === s.units.length; return `<li${s.n === section ? ' class="next"' : ''}><button data-t="${s.n}"${s.n === section ? ' aria-current="true"' : ''}>${thumb(s.pic)}<span><b>${esc(s.en)}</b><small class="num">Unit ${s.n} · ${all ? 'complete' : `${n} of ${s.units.length} chapters`}</small></span>${all ? `<em class="gilt">${icon('medal')}</em>` : s.n === section ? `<em class="at">${icon('check')}</em>` : ''}</button></li>`; }).join('')}</ul>
-    <p class="fine">More HSK levels are on the way.</p></div>`;
+    <p class="fine">More HSK levels are on the way.</p></div></div>`;
   $('.learn').append(el); badge.setAttribute('aria-expanded', true);
-  el.onclick = e => { const b = e.target.closest('[data-t]'), l = e.target.closest('.lvl'); if (l) { const o = l.getAttribute('aria-expanded') !== 'true'; l.setAttribute('aria-expanded', o); $('.clist', el).hidden = !o; } else if (b) { el.remove(); go(+b.dataset.t); } else if (!e.target.closest('.cpanel')) shutCourse(); };
+  const panel = $('.cpanel', el), box = $('.cscroll', el), cur = $('[aria-current]', el);
+  // press and hold a unit: the highlight lifts out as a lens and follows the finger from unit to unit; letting go opens that unit
+  const sl = slideList(box, { rows: '[data-t]' });
+  el.onclick = e => { const b = e.target.closest('[data-t]'), l = e.target.closest('.lvl'); if (l) { const o = l.getAttribute('aria-expanded') !== 'true'; l.setAttribute('aria-expanded', o); $('.clist', el).hidden = !o; sl.place(o ? cur : null); } else if (b) { el.remove(); badge.setAttribute('aria-expanded', false); go(+b.dataset.t); } else if (!e.target.closest('.cpanel')) shutCourse(); };
   el.onkeydown = e => { if (e.key === 'Escape') { e.stopPropagation(); shutCourse(); badge.focus(); } };
-  const cur = $('[aria-current]', el); cur?.scrollIntoView({ block: 'center' }); (cur || $('.lvl', el)).focus({ preventScroll: true });
+  cur?.scrollIntoView({ block: 'center' }); sl.place(cur); (cur || $('.lvl', el)).focus({ preventScroll: true });
+  // it grows out of the pill it belongs to: from the pill's own place and size to its own, and goes back the same way
+  const pr = panel.getBoundingClientRect(), from = `translate(${r.left - pr.left}px,${r.top - pr.top}px) scale(${(r.width / pr.width).toFixed(4)},${(r.height / pr.height).toFixed(4)})`;
+  el.grow = from;
+  if (!reduce()) {
+    panel.animate([{ transform: from, opacity: 0, borderRadius: '22px / 180px' }, { opacity: 1, offset: .18 }, { transform: 'none', opacity: 1 }], { duration: 520, easing: 'linear(0,.009,.035 2.1%,.141 4.4%,.723 12.9%,.938 16.7%,1.017,1.049,1.066,1.074 24.3%,1.076,1.074,1.07,1.062 29.9%,1.047 32.8%,1.02 39.6%,1.008 43.1%,.999,.995 51%,.994 53.8%,.995 57.1%,.999 69.8%,1.001 76.9%,1.001 83.8%,1)' });
+    box.animate([{ opacity: 0 }, { opacity: 0, offset: .2 }, { opacity: 1 }], { duration: 320, easing: 'ease-out' });
+  }
 }
-function shutCourse() { const el = $('.course'); if (!el || el.matches('.bye')) return; el.classList.add('bye'); $('.badge')?.setAttribute('aria-expanded', false); setTimeout(() => el.remove(), 170); }
+function shutCourse() {
+  const el = $('.course'); if (!el || el.matches('.bye')) return; el.classList.add('bye'); $('.badge')?.setAttribute('aria-expanded', false);
+  if (reduce()) return el.remove();
+  $('.cscroll', el).animate({ opacity: [1, 0] }, { duration: 110, fill: 'forwards' });
+  $('.cpanel', el).animate([{ transform: 'none', opacity: 1 }, { opacity: 1, offset: .6 }, { transform: el.grow, opacity: 0 }], { duration: 240, easing: 'cubic-bezier(.5,0,.75,.35)', fill: 'forwards' }).finished.then(() => el.remove(), () => el.remove());
+}
 const shut = () => { const b = $('.bub1:not(.bye)'); if (b) { b.classList.add('bye'); setTimeout(() => b.remove(), 160); } $$('.stop.sel').forEach(x => x.classList.remove('sel')); };
 function bubble(el) {
   const id = el.dataset.id, was = $('.bub1:not(.bye)'), again = was?.dataset.for === id; shut(); if (again) return;

@@ -69,13 +69,18 @@
 .tohere{right:calc(50vw - 96px)}}
 
 /* the course list grows down out of its pill */
-.course{position:fixed;inset:0;z-index:7;background:light-dark(#11111224,#00000066);animation:s-fade var(--d-fast) both}
-.cpanel{position:absolute;width:min(400px,100vw - 24px);overflow-y:auto;overscroll-behavior:contain;padding:18px 6px 10px;border-radius:var(--r-lg);background:light-dark(#f7f7f8,#1b1b1d);box-shadow:var(--sh-3),0 0 0 .5px var(--line);animation:c-drop .34s var(--spring-soft) both}
-@keyframes c-drop{from{transform:scale(.55,.3);opacity:0}}.course.bye{opacity:0;transition:opacity .16s}.course.bye .cpanel{transform:scale(.8,.6);transition:transform .16s var(--ease-in)}
+.course{position:fixed;inset:0;z-index:7;touch-action:none;background:light-dark(#1111121f,#00000061);animation:c-veil var(--d-base) backwards}
+/* the veil fades by colour, never by opacity: an opacity on the parent switches the panel's blur off */
+@keyframes c-veil{from{background:#0000}}
+/* clear glass like the tab bar: a faint neutral veil so the names stay readable over the road, a lit rim, no colour. The list scrolls inside it */
+.cpanel{position:absolute;display:flex;flex-direction:column;width:min(400px,100vw - 24px);overflow:hidden;border-radius:var(--r-lg);transform-origin:0 0;will-change:transform;-webkit-backdrop-filter:blur(26px) saturate(1.3);backdrop-filter:blur(26px) saturate(1.3);background:linear-gradient(155deg,var(--g1),var(--g2) 46%,var(--g2) 64%,var(--g1)),light-dark(#f4f4f5d1,#161618d1)}
+.cscroll{position:relative;min-height:0;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;padding:18px 6px 10px;scrollbar-width:none}.cscroll::-webkit-scrollbar{display:none}
+.course.bye{background:#0000;transition:background .2s;pointer-events:none}
+@media(prefers-reduced-transparency:reduce){.cpanel{background:var(--solid);-webkit-backdrop-filter:none;backdrop-filter:none}}
 .cpanel header{padding:0 14px 12px}.cpanel h2{font-size:var(--t-xl)}.cpanel header p{margin-top:2px;color:var(--muted)}
 .lvl{display:flex;align-items:center;gap:12px;width:100%;min-height:60px;padding:8px 14px;border-radius:var(--r-md);text-align:left;box-shadow:inset 0 .5px 0 var(--line);transition:background var(--d-fast)}.lvl:active{background:var(--fill)}
 .lvl span{flex:1}.lvl b{font-weight:500;font-size:var(--t-md)}.lvl small{display:block;font-size:var(--t-sm);color:var(--muted)}.lvl .ic{width:13px;height:13px;color:var(--muted);transition:rotate var(--d-base) var(--ease)}.lvl[aria-expanded=true] .ic{rotate:180deg}
-.clist{background:none;box-shadow:none;border-radius:0}.clist li>:first-child{padding-inline:14px;border-radius:var(--r-md)}.clist li+li{box-shadow:none}.clist .next>button{background:var(--fill)}.clist .next b{color:var(--ink)}.clist em.at{color:var(--ink)}.clist em.at .ic{width:16px;height:16px}
+.clist{background:none;box-shadow:none;border-radius:0}.clist li>:first-child{padding-inline:14px;border-radius:var(--r-md)}.clist li+li{box-shadow:none}.clist li>button{position:relative;z-index:1;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;transition:transform var(--d-base) var(--spring-soft)}.cscroll[data-hold] .clist [data-over]{transform:scale(1.02)}.clist button:active{background:none}.clist .next b{color:var(--ink)}.clist em.at{color:var(--ink)}.clist em.at .ic{width:16px;height:16px}
 .cpanel .fine{padding:12px 14px 8px;font-size:var(--t-sm);color:var(--muted)}
 .bub1 .ws{word-spacing:.3em;line-height:1.35}
 .utitle{position:relative;padding:14px 0 2px;text-align:center}.utitle small{font-size:var(--t-sm);color:var(--muted)}.utitle h1{margin-top:4px;font-size:var(--t-2xl);text-wrap:balance}.utitle p{margin-top:6px;font-size:var(--t-lg);letter-spacing:.04em;color:var(--ink2)}

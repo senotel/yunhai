@@ -1,16 +1,17 @@
 // Tools: practice outside the lessons. Nothing here is locked: a learner who has never opened a lesson chooses a level and starts.
-//   Listening  Speaking  Reading  Characters  Tones  Match  Patterns  Look up  Going to China
-// Routes: #tools, #tools.listen, .speak, .read, .read.<chapter>, .write, .write.<character>, .tones, .match, .grammar, .find, .china, .china.<section>
+//   Flashcards on top (js/deck.js does the reviewing), then Listening  Speaking  Reading  Characters  Tones  Match  Patterns  Going to China
+// Routes: #tools, #tools.listen, .speak, .read, .read.<chapter>, .write, .write.<character>, .tones, .match, .grammar, .china, .china.<section>
 // The level and topic live in js/tools-kit.js (localStorage key pomron.tools); the sentences are graded by tools/tools_index.py.
+import { state } from './store.js';
 import { stop } from './audio.js';
-import { icon } from './icons.js';
-import { $, main, esc } from './core.js';
+import { startDeck, neediest } from './deck.js';
+import { $, D, main, esc, dueCards, starred } from './core.js';
 import { T, turn, scopeBar, setRedraw, index, counts, level, plural } from './tools-kit.js';
 import { levelNote } from './tools-level.js';
 import { listenPage, tonesPage } from './tools-ear.js';
 import { speakPage } from './tools-say.js';
 import { readPage, chinaPage } from './tools-read.js';
-import { writePage, matchPage, grammarPage, findPage } from './tools-hand.js';
+import { writePage, matchPage, grammarPage } from './tools-hand.js';
 
 // each tool: route, the character that stands for it, name, what you do, how long
 const TOOLS = [
@@ -21,19 +22,34 @@ const TOOLS = [
   ['tones', '调', 'Tones', 'Hear a word, pick its tones', '1 min'],
   ['match', '配', 'Match', 'Fifteen pairs against the clock', '1 min'],
   ['grammar', '句', 'Patterns', 'Build a sentence around a pattern', '2 min'],
-  ['find', '查', 'Look up', 'Any word, with a sentence', '']
+  ['china', '行', 'Going to China', 'Manners, apps, paying, trains', '']
 ];
-const PAGES = { listen: listenPage, speak: speakPage, read: readPage, write: writePage, tones: tonesPage, match: matchPage, grammar: grammarPage, find: findPage, china: chinaPage };
+const PAGES = { listen: listenPage, speak: speakPage, read: readPage, write: writePage, tones: tonesPage, match: matchPage, grammar: grammarPage, china: chinaPage };
+// Flashcards lead the page: the card that needs you most lies on top, and one tap starts the review.
+// Everything the Cards page offers is one tap from here: all words, starred words, your sets, mode and count (#cards, #allwords).
+function cardsHero() {
+  const due = dueCards(), met = Object.keys(state.cards).filter(k => D.byKey[k]).length, n = Math.max(5, +state.opt.count || 20);
+  const ks = met ? neediest(n) : D.words.filter(w => !w.own).slice(0, n).map(w => w.k), topw = D.byKey[ks[0]] || D.words[0];
+  const stars = Object.keys(state.stars).filter(k => starred(k) && D.byKey[k]), sets = Object.values(state.sets || {}).filter(x => x && !x.gone).length, len = [...topw.w].length;
+  const head = due.length ? `<b class="num">${due.length}</b><span>due today</span>` : met ? '<span>All caught up</span>' : `<b class="num">${D.words.filter(w => !w.own).length.toLocaleString('en')}</b><span>words to learn</span>`;
+  const sayit = due.length ? 'The words you need the most, weakest first.' : met ? 'Nothing is due. A round now keeps your weakest words strong.' : 'Start with the first twenty. Turn a card, then keep it or see it again.';
+  return { ks, stars, html: `<section class="tcards glass" aria-label="Flashcards">
+      <button class="tcstack" aria-label="Review now"><i></i><i></i><span><b lang="zh-CN" class="n${Math.min(len, 5)}">${esc(topw.w)}</b></span></button>
+      <div class="tcinfo"><small>Flashcards</small><p class="tcdue">${head}</p><p class="tcsay">${sayit}</p><button class="btn main tcgo">${due.length ? 'Review now' : met ? 'Review anyway' : 'Start'}</button></div>
+      <nav class="tclinks" aria-label="More cards"><a href="#allwords"><b>All words</b><em class="num">${D.words.filter(w => !w.own).length.toLocaleString('en')}</em></a>${stars.length ? `<button class="tcstars"><b>Starred</b><em class="num">${stars.length}</em></button>` : '<a href="#cards"><b>Starred</b><em class="num">0</em></a>'}<a href="#cards"><b>Sets</b><em>${sets ? `<span class="num">${sets}</span>, ` : ''}${sets ? 'mode' : 'Mode, count'}</em></a></nav>
+    </section>` };
+}
 function home() {
   setRedraw(home); turn(); stop();
-  const quick = ['listen', 'tones', 'match', 'speak', 'write'], q = TOOLS.find(t => t[0] === [...quick].sort((a, b) => (T.n[a] || 0) - (T.n[b] || 0))[0]);
-  const total = Object.values(T.n).reduce((a, b) => a + b, 0);
+  const total = Object.values(T.n).reduce((a, b) => a + b, 0), hero = cardsHero();
   main.innerHTML = `<div class="page tools thomep"><h1 class="big">Tools</h1>
-    ${scopeBar()}<p class="tlevel">${esc(levelNote(level(), counts()))}</p>
-    <a class="tquick glass" href="#tools.${q[0]}"><span><small>Quick start · ${q[4]}</small><b>${q[2]}</b><i>${q[3]}</i></span><em>${icon('play')}</em></a>
+    ${hero.html}
+    <h3 class="tsec">Practice</h3>${scopeBar()}<p class="tlevel">${esc(levelNote(level(), counts()))}</p>
     <div class="tgrid">${TOOLS.map(([r, g, name, what, min]) => `<a class="ttool glass" href="#tools.${r}"><b class="tg" lang="zh-CN" aria-hidden="true">${g}</b><span><b>${name}</b><small>${what}</small></span>${T.n[r] ? `<em class="num">${T.n[r]}×</em>` : min ? `<em>${min}</em>` : ''}</a>`).join('')}</div>
-    <a class="tchina glass" href="#tools.china"><span><b>Going to China</b><small>Manners, apps, paying, trains and what to know first</small></span>${icon('right')}</a>
-    <p class="fine tfoot">${total ? `${plural(total, 'session')} done here, ${T.xp} XP. ` : ''}Everything is open from the first day. Change the level any time: it is remembered.</p></div>`;
+    <p class="fine tfoot">${total ? `${plural(total, 'session')} done here, ${T.xp} XP. ` : ''}Everything is open from the first day. Your level is remembered.</p></div>`;
+  const go = () => startDeck(hero.ks);
+  $('.tcgo').onclick = go; $('.tcstack').onclick = go;
+  if ($('.tcstars')) $('.tcstars').onclick = () => startDeck([...hero.stars].sort(() => Math.random() - .5));
   index().then(() => { const p = $('.thomep .tlevel'); if (p) p.textContent = levelNote(level(), counts()); }, () => {});
 }
 export function toolsPage(rest = '') {

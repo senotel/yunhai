@@ -5,6 +5,7 @@ import { stepsFor, again, isPunct, shuffle, EAR, TIER, WRITING, strangers, sents
 import { go } from './back.js';
 import { dueFor, known, mark, commit, restNow, stash, stashed, unstash, lastLeft, hasPlace, stamp, paintFade } from './learn-memory.js';
 import { noteAnswer } from './activity.js';
+import { spring, tracker, project, rubber } from './sheet-drag.js';
 import { diff, spot, press, chars as marked, words as wordDiff } from './learn-diff.js';
 import { icon } from './icons.js';
 import { glass } from './glass.js';
@@ -159,7 +160,7 @@ function builtMine(given, s, off) {
   return { mine: { lab: 'You built', html: `<div class="fl"><div><span class="zh built" lang="zh-CN">${given.map((t, i) => `<span class="tok${off.includes(i) ? ' off' : ''}"><b>${esc(t)}</b></span>`).join('')}</span></div></div>` }, why };
 }
 // rest: the other options, each with its meaning, kept under one tap ("All answers")
-function judge(ok, foot, body, { retry = true, override = false, title, voice, mine, why, rest } = {}) {
+function judge(ok, foot, body, { retry = true, override = false, title, voice, mine, why, rest, ctx, own } = {}) {
   const st = run.q[run.i];
   const was = st.k == null ? null : run.tally[st.k] && { ...run.tally[st.k] }, made = TIER[st.type] > 1 && !run.hint;
   if (!st.again) { run.asked++; run.ms += Math.min(Date.now() - run.at, 12e4); mark(run.tally, st.k, ok, made, st.type); noteAnswer(st.type, ok, run.node?.type); }
@@ -172,7 +173,7 @@ function judge(ok, foot, body, { retry = true, override = false, title, voice, m
   chime(ok ? 'yes' : 'no'); if (ok) bar(true);
   foot.className = 'foot result ' + (ok ? 'yes' : 'no');
   foot.innerHTML = `<button class="grab" aria-label="Hide the answer" aria-expanded="true"><i></i></button><div class="res" role="status"><div class="rh">${MARK(ok)}<strong>${title || (!ok ? 'Not quite' : [3, 5, 8, 12].includes(run.combo) ? `${run.combo} in a row` : PRAISE[run.i % PRAISE.length])}</strong>${voice ? say(voice) : ''}</div>
-    <div class="full">${!ok && mine ? `<p class="lab yours">${icon('no')}${mine.lab}</p><div class="mineb">${mine.html}</div>` : ''}${!ok && body && (!title || mine) ? `<p class="lab right1">${icon('yes')}Correct answer</p>` : ''}${Array.isArray(body) ? full(body) : body || ''}${!ok && why ? `<p class="why">${esc(why)}</p>` : ''}${rest?.length ? `<button class="lit alla" aria-expanded="false">${icon('down')}All answers</button><div class="allb" hidden>${rest.map(h => `<div class="alli">${h}</div>`).join('')}</div>` : ''}</div></div>
+    <div class="full">${!ok && mine ? `<p class="lab yours">${icon('no')}${mine.lab}</p><div class="mineb">${mine.html}</div>${why && own ? `<p class="why">${esc(why)}</p>` : ''}` : ''}${!ok && body && (!title || mine) ? `<p class="lab right1">${icon('yes')}Correct answer</p>` : ''}${Array.isArray(body) ? full(body) : body || ''}${!ok && why && !(own && mine) ? `<p class="why">${esc(why)}</p>` : ''}${ctx || ''}${rest?.length ? `<button class="lit alla" aria-expanded="false">${icon('down')}All answers</button><div class="allb" hidden>${rest.map(h => `<div class="alli">${h}</div>`).join('')}</div>` : ''}</div></div>
     <div class="rf">${!ok && override ? '<button class="btn soft ovr">Accept my answer</button>' : ''}<button class="btn ${ok ? 'good' : 'main'} go">Continue</button></div>`;
   $('.go', foot).onclick = next; $('.go', foot).focus({ preventScroll: true });
   const aa = $('.alla', foot); if (aa) aa.onclick = () => { const b = $('.allb', foot), open = b.hidden; b.hidden = !open; aa.setAttribute('aria-expanded', open); if (open) b.scrollIntoView({ block: 'nearest', behavior: calm() ? 'auto' : 'smooth' }); };
@@ -181,6 +182,8 @@ function judge(ok, foot, body, { retry = true, override = false, title, voice, m
   // the page stays exactly where it is; the sheet is what moves. The room under the page lets the learner scroll if they want to
   const step = $('.step', foot.parentNode); if (step) step.style.paddingBottom = foot.offsetHeight + 24 + 'px';
   slideSheet(foot);
+  const res = $('.res', foot), more = () => foot.classList.toggle('more', res.scrollHeight - res.scrollTop - res.clientHeight > 14);
+  res.addEventListener('scroll', more, { passive: true }); new ResizeObserver(more).observe($('.full', res)); setTimeout(more, 420);
   if (voice) speak(voice);
 }
 // Pull the sheet down to look at your own answer, up to read the right one again. Continue stays in reach either way.
@@ -189,23 +192,32 @@ function slideSheet(foot) {
   if (full - low < 24) { grab.disabled = true; return; }
   let fits; const size = () => { const h = res.style.height; res.style.transition = 'none'; res.style.height = 'auto'; full = res.offsetHeight; fits = res.scrollHeight <= res.clientHeight + 1; res.style.height = h || full + 'px'; void res.offsetHeight; res.style.transition = ''; foot.classList.toggle('fits', fits); if (open) res.style.height = full + 'px'; };
   size(); new ResizeObserver(() => { if (open && !moved) size(); }).observe($('.full', res)); // the literal translation opens inside it
-  const settle = to => { open = to; foot.classList.remove('drag'); foot.classList.toggle('low', !to); if (!to) res.scrollTop = 0; res.style.height = (to ? full : low) + 'px'; grab.setAttribute('aria-expanded', to); grab.setAttribute('aria-label', to ? 'Hide the answer' : 'Show the answer'); };
+  // The sheet keeps the speed it is let go with and springs to rest in that one motion; a touch at any moment takes hold of it again.
+  let sp = null; const halt = () => { sp?.stop(); sp = null; };
+  const settle = (to, v = 0) => {
+    open = to; halt(); foot.classList.toggle('low', !to); if (!to) res.scrollTop = 0; grab.setAttribute('aria-expanded', to); grab.setAttribute('aria-label', to ? 'Hide the answer' : 'Show the answer');
+    const end = to ? full : low, from = res.offsetHeight;
+    if (calm() || Math.abs(from - end) < 1) { foot.classList.remove('drag'); res.style.height = end + 'px'; return; }
+    foot.classList.add('drag');
+    sp = spring({ from, to: end, v, zeta: Math.abs(v) > 300 ? .8 : 1, tick: h => { res.style.height = h + 'px'; }, done: () => { sp = null; foot.classList.remove('drag'); } });
+  };
   grab.onclick = () => { if (!moved) settle(!open); };
   foot.addEventListener('click', e => { if (moved) { e.stopPropagation(); e.preventDefault(); moved = false; } }, true);
   foot.onpointerdown = e => {
     moved = false; if (e.button || e.target.closest('.rf') || !(fits || !open || e.target.closest('.grab,.rh'))) return;
-    const y0 = e.clientY, h0 = res.offsetHeight; let y = y0, t = e.timeStamp, v = 0;
+    const held = !!sp; halt(); const y0 = e.clientY, h0 = res.offsetHeight, tr = tracker(); tr.add(y0);
     const move = m => {
       if (m.pointerId !== e.pointerId) return;
       if (!moved && Math.abs(m.clientY - y0) < 6) return;
       if (!moved) { moved = true; try { foot.setPointerCapture(e.pointerId); } catch {} foot.classList.add('drag'); }
-      v = (m.clientY - y) / Math.max(1, m.timeStamp - t); y = m.clientY; t = m.timeStamp;
-      const h = h0 - (y - y0); res.style.height = (h > full ? full + (h - full) * .18 : h < low ? low - (low - h) * .18 : h) + 'px';
+      tr.add(m.clientY); const h = h0 - (m.clientY - y0); res.style.height = (h > full ? full + rubber(h - full, 160) : h < low ? low - rubber(low - h, 160) : h) + 'px';
     };
     const up = m => {
       if (m.pointerId !== e.pointerId) return;
       foot.removeEventListener('pointermove', move); ['pointerup', 'pointercancel'].forEach(x => foot.removeEventListener(x, up));
-      if (moved) { settle(Math.abs(v) > .35 ? v < 0 : res.offsetHeight > (full + low) / 2); setTimeout(() => { moved = false; }, 60); }
+      const v = -tr.v();   // px/s of height: up is positive
+      if (moved) { settle(res.offsetHeight + project(v) > (full + low) / 2, v); setTimeout(() => { moved = false; }, 60); }
+      else if (held) settle(open);   // a touch that only stopped it in flight: let it finish
     };
     foot.addEventListener('pointermove', move); ['pointerup', 'pointercancel'].forEach(x => foot.addEventListener(x, up));
   };
@@ -477,7 +489,7 @@ const STEPS = {
       // wrong: the reply chosen stays in the bubble with its wrong words marked
       const d = ok ? null : contrast(box, st.opts, 0, i => all[i]);
       $('.slot', el).outerHTML = d ? line(d.a, { mark: -1, off: d.off }) : line(c.b, { mark: -1 }); $('.ans', el).classList.add(ok ? 'good' : 'bad');
-      judge(ok, foot, ok ? [{ s: c.a, who: 'A' }, { s: c.b, who: 'B' }] : [{ s: c.b, who: 'B', fix: d.fix }, { s: c.a, who: 'A' }], { ...(d ? { mine: { lab: 'You chose', html: sentMine(all[pick], d.off) }, why: all[pick].why } : {}), rest: others(st.opts, pick, 0, i => sentMine(all[i]) + (all[i].why ? `<p class="why">${esc(all[i].why)}</p>` : '')) });   // wrong: the right reply first, the line it answers under it speak(plain(c.b));
+      judge(ok, foot, ok ? [{ s: c.a, who: 'A' }, { s: c.b, who: 'B' }] : [{ s: c.b, who: 'B', fix: d.fix }], { ...(d ? { mine: { lab: 'You chose', html: sentMine(all[pick], d.off) }, why: all[pick].why, own: 1, ctx: `<p class="lab said">It answers</p>${full([{ s: c.a, who: 'A' }])}` } : {}), rest: others(st.opts, pick, 0, i => sentMine(all[i]) + (all[i].why ? `<p class="why">${esc(all[i].why)}</p>` : '')) });   // wrong: the right reply first, the line it answers under it speak(plain(c.b));
     }, i => line(all[i], { mark: -1 }), 'long');
     box.addEventListener('click', e => { const b = e.target.closest('[data-i]'), s = $('.slot', el); if (b && s) { s.innerHTML = line(all[st.opts[b.dataset.i]], { mark: -1 }); $('.ans', el).classList.add('has'); } });
     if (!quiet()) voice(el, text);
@@ -488,19 +500,19 @@ const STEPS = {
     const snd = $('.snd', el), live = () => el.isConnected && !foot.matches('.result') && !el.closest('.out');
     const both = async slowly => { snd.classList.add('on'); await speak(plain(c.a), slowly); if (live()) await speak(plain(c.b), slowly); snd.classList.remove('on'); };
     snd.onclick = () => both(false); $('.slow', el).onclick = () => both(true);
-    choices(el, foot, st.opts, 0, (ok, pick) => { judge(ok, foot, textMine(c.o[0]) + full([{ s: c.a, who: 'A' }, { s: c.b, who: 'B' }]), { mine: { lab: 'You chose', html: textMine(c.o[pick]) }, why: c.why }); }, i => esc(c.o[i]), 'long'); both(false);
+    choices(el, foot, st.opts, 0, (ok, pick) => { judge(ok, foot, textMine(c.o[0]) + (ok ? full([{ s: c.a, who: 'A' }, { s: c.b, who: 'B' }]) : ''), { mine: { lab: 'You chose', html: textMine(c.o[pick]) }, why: c.why, ctx: `<p class="lab said">What was said</p>${full([{ s: c.a, who: 'A' }, { s: c.b, who: 'B' }])}` }); }, i => esc(c.o[i]), 'long'); both(false);
   },
   say(st, _, el, foot) {
     const c = run.unit.says[st.n]; st.k ||= c.w[0];
     el.innerHTML = `${ask('Select the correct answer')}<div class="stim"><div class="passage">${line(c.t, { mark: -1 })}</div></div>`;
-    const box = choices(el, foot, st.opts, 0, (ok, pick) => { const d = ok ? null : contrast(box, st.opts, 0, i => c.o[i]); judge(ok, foot, [{ s: c.o[0], fix: d?.fix }], { voice: plain(c.o[0]), mine: d && { lab: 'You chose', html: sentMine(c.o[pick], d.off) }, why: c.o[pick]?.why, rest: others(st.opts, pick, 0, i => sentMine(c.o[i]) + (c.o[i].why ? `<p class="why">${esc(c.o[i].why)}</p>` : '')) }); }, i => line(c.o[i], { mark: -1 }), 'long');
+    const box = choices(el, foot, st.opts, 0, (ok, pick) => { const d = ok ? null : contrast(box, st.opts, 0, i => c.o[i]); judge(ok, foot, [{ s: c.o[0], fix: d?.fix }], { voice: plain(c.o[0]), mine: d && { lab: 'You chose', html: sentMine(c.o[pick], d.off) }, why: c.o[pick]?.why, own: 1, rest: others(st.opts, pick, 0, i => sentMine(c.o[i]) + (c.o[i].why ? `<p class="why">${esc(c.o[i].why)}</p>` : '')) }); }, i => line(c.o[i], { mark: -1 }), 'long');
     $$('.passage', el).forEach(p => p.insertAdjacentHTML('beforeend', trBtn(c.t.e)));
   },
   note(st, _, el, foot) {
     const c = run.unit.notes[st.n], text = plain(c.s); st.k ||= c.w[0];
     el.innerHTML = `${ask('Read and choose True or False')}<div class="stim"><div class="ticket">${say(text)}<div>${line(c.s, { mark: -1 })}</div></div><div class="claim"><p class="tfq">True or false?</p>${line(c.q, { mark: -1 })}</div></div>`;
     foot.innerHTML = `<div class="tf"><button class="btn" data-a="1">${icon('yes')}True</button><button class="btn" data-a="">${icon('no')}False</button></div>`;
-    $('.tf', foot).onclick = e => { const b = e.target.closest('button'); if (!b) return; $('.ticket>div', el).insertAdjacentHTML('beforeend', `<p class="en">${esc(c.s.e)}</p>`); judge(!!b.dataset.a === c.a, foot, textMine(c.a ? 'True' : 'False') + full([{ s: c.q }]), { mine: { lab: 'You chose', html: textMine(b.dataset.a ? 'True' : 'False') }, why: c.why }); };
+    $('.tf', foot).onclick = e => { const b = e.target.closest('button'); if (!b) return; $('.ticket>div', el).insertAdjacentHTML('beforeend', `<p class="en">${esc(c.s.e)}</p>`); { const ok = !!b.dataset.a === c.a; judge(ok, foot, textMine(c.a ? 'True' : 'False') + (ok ? full([{ s: c.q }]) : ''), { mine: { lab: 'You chose', html: textMine(b.dataset.a ? 'True' : 'False') }, why: c.why, ctx: full([{ s: c.q }]) }); } };
   },
   type(st, w, el, foot) {
     const s = st.s || w.s, i = s.i;

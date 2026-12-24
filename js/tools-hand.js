@@ -1,12 +1,11 @@
 // Characters: write any character that has stroke data, five at a time or one you searched for.
-// Match: pair words with meanings against the clock. Patterns: build a sentence around a grammar pattern. Look up: find a word or a sentence.
-import { state } from './store.js';
+// Match: pair words with meanings against the clock. Patterns: build a sentence around a grammar pattern.
 import { stop, speak } from './audio.js';
 import { sfx, sfxReset } from './sfx.js';
 import { icon } from './icons.js';
 import { isPunct } from './exercises.js';
 import { $, $$, D, esc, seg, line, say, plain, loadTheme, loadStrokes } from './core.js';
-import { T, keep, R, page, setRedraw, level, words, loading, failed, round, result, index, IX, reveal, known, plural, gradedAll } from './tools-kit.js';
+import { T, keep, R, page, setRedraw, level, words, loading, failed, round, result, index, IX, known, plural } from './tools-kit.js';
 import { shuffle, draw, clock, lookUp } from './tools-level.js';
 import { build } from './tools-ear.js';
 
@@ -141,50 +140,4 @@ export async function grammarPage() {
     } });
   };
   if (t === R.n) start();
-}
-
-/* ---------- look up ---------- */
-let book = null;
-function entries() {
-  if (book) return book;
-  const py = {}, lv = IX.map;
-  for (const w of D.words) { py[w.w] ||= w.p; if (w.s) w.s.t.forEach((x, i) => { if (w.s.p[i]) py[x] ||= w.s.p[i]; }); }
-  for (const [w, p] of IX.w) py[w] ||= p;
-  for (const [c, v] of Object.entries(IX.ch)) py[c] ||= v[2];
-  return book = Object.keys(D.senses).map(w => ({ w, p: py[w] || '', g: D.dict[w] || '', l: lv[w] ?? 0 }));
-}
-const tag = l => l ? `<em class="tlvl num">${l >= 7 ? 'HSK 7+' : 'HSK ' + l}</em>` : '';
-export async function findPage() {
-  setRedraw(findPage);
-  const box = page('tfindp', 'Look up', '', { scope: false }), t = R.n; loading(box);
-  try { await index(); } catch { if (t === R.n) failed(box, findPage); return; }
-  if (t !== R.n) return;
-  const all = entries();
-  box.innerHTML = `<label class="tfind"><span class="vh">Look up</span>${icon('search')}<input type="search" id="tq" placeholder="Chinese, pinyin or English" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"></label>
-    <div class="tfound"></div>`;
-  const f = $('.tfound', box), q0 = T.q || '';
-  const idle = () => { const ex = shuffle(D.words.filter(w => !w.own)).slice(0, 6); f.innerHTML = `<p class="tlead">${plural(all.length, 'word')} from the course and its sentences, each with a sentence that uses it. Try one:</p><div class="tchips">${ex.map(w => `<button class="tchip" lang="zh-CN" data-q="${esc(w.w)}">${esc(w.w)}</button>`).join('')}<button class="tchip" data-q="hug">hug</button><button class="tchip" data-q="yinyue">yinyue</button></div>`; };
-  const show = q => {
-    T.q = q; if (!q.trim()) return idle();
-    const hits = lookUp(q, all, 30), zh = /[\u4e00-\u9fff]{2,}/.test(q.trim());
-    const sents = zh ? D.words.filter(w => w.s && plain(w.s).includes(q.trim())).slice(0, 5) : [];
-    f.innerHTML = (hits.length ? `<ul class="nodes tdict">${hits.map(h => `<li><button data-w="${esc(h.w)}" aria-expanded="false"><span><b lang="zh-CN">${esc(h.w)}</b> <i>${esc(h.p)}</i><small>${esc(h.g)}</small></span>${tag(h.l)}</button></li>`).join('')}</ul>` : '')
-      + (sents.length ? `<h3>In sentences</h3><div class="card tsays">${sents.map(w => `<div class="tp">${reveal(w.s).replace('class="trev"', 'class="trev flat"')}</div>`).join('')}</div>` : '')
-      || `<p class="none">Nothing found for “${esc(q.trim())}”. The look-up knows the course’s words and the words of its sentences, not every word of Chinese.</p>`;
-  };
-  $('#tq', box).value = q0; show(q0);
-  $('#tq', box).oninput = e => show(e.target.value);
-  f.onclick = e => {
-    const chip = e.target.closest('.tchip'); if (chip) { $('#tq', box).value = chip.dataset.q; return show(chip.dataset.q); }
-    const b = e.target.closest('.tdict button'); if (!b) return;
-    const li = b.parentNode, w = b.dataset.w, was = b.getAttribute('aria-expanded') === 'true';
-    $$('.tdict .tmore', f).forEach(x => x.remove()); $$('.tdict [aria-expanded=true]', f).forEach(x => x.setAttribute('aria-expanded', 'false'));
-    if (was) return;
-    b.setAttribute('aria-expanded', 'true'); speak(w);
-    const d = D.senses[w], senses = typeof d === 'string' ? [d] : d.map(x => typeof x === 'string' ? x : `${x[1]} (${x[0]})`), cw = D.byWord[w];
-    const ex = [cw?.s, ...D.words.filter(o => o.s && o !== cw && o.s.t.includes(w)).slice(0, 2).map(o => o.s)].filter(Boolean).slice(0, 3);
-    li.insertAdjacentHTML('beforeend', `<div class="tmore">${senses.length > 1 ? `<ol>${senses.map(s => `<li>${esc(s)}</li>`).join('')}</ol>` : ''}<div class="tex">${ex.map(s => reveal(s)).join('')}</div>${cw ? `<p class="fine">Taught in chapter ${D.unit[cw.u].i + 1}${state.cards[cw.k] ? ', and you have met it' : ''}.</p>` : ''}</div>`);
-    // easier words live in the graded sentences: fetch them when the course's own have none
-    if (!ex.length) gradedAll().then(all => { const box = $('.tex', li); if (!box) return; const got = all.filter(o => o.s.t.includes(w)).slice(0, 3); box.innerHTML = got.map(o => reveal(o.s)).join('') || '<p class="en">No sentence with this word here.</p>'; }, () => {});
-  };
 }

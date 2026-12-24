@@ -8,8 +8,8 @@
 const BASE = new URL('./', self.location).href;
 const SEEDS = ['./', 'manifest.webmanifest', 'data/outline.json', 'data/words.json', 'data/dict.json', 'data/voice0.json', 'content/guide.json', 'data/above.json', 'sfx/yunhai.mp3',
   'img/mark.svg', 'img/senotel.svg', 'img/icon-48.png', 'img/icon-180.png', 'img/icon-192.png', 'img/icon-512.png', 'img/icon-192-maskable.png', 'img/icon-512-maskable.png'];
-const META = 'yunhai-meta', PACKS = 'yunhai-packs', SOUND = 'yunhai-sound';
-const KEEP = { [PACKS]: 60, [SOUND]: 40 };   // files: lesson and picture packs (about 45 MB at most), sound (about 25 MB)
+const META = 'yunhai-meta', PACKS = 'yunhai-packs', SOUND = 'yunhai-sound', DICT = 'yunhai-dict';
+const KEEP = { [PACKS]: 60, [SOUND]: 40, [DICT]: 150 };   // files: lesson and picture packs (about 45 MB at most), sound (about 25 MB)
 
 // What a server says about a file's version. Servers behind several machines (GitHub Pages is one) give the same file
 // slightly different version marks from one request to the next: the mark is "time-size" and the machines' clocks for
@@ -97,13 +97,13 @@ async function keep(name, url, res) {
 }
 
 // Lesson and picture packs: the server's copy when there is a connection, the kept one when there isn't.
-async function pack(req) {
+async function pack(req, name = PACKS) {
   try {
     const r = await fetch(req);
-    if (r.ok && r.status === 200) keep(PACKS, req.url, r.clone()).catch(() => {});
+    if (r.ok && r.status === 200) keep(name, req.url, r.clone()).catch(() => {});
     return r;
   } catch (e) {
-    const hit = await (await caches.open(PACKS)).match(req.url);
+    const hit = await (await caches.open(name)).match(req.url);
     if (hit) return hit;
     throw e;
   }
@@ -143,6 +143,6 @@ self.addEventListener('fetch', e => {
       const c = await caches.open(name), hit = await c.match(req.mode === 'navigate' ? BASE : url, { ignoreSearch: req.mode === 'navigate' });
       if (hit) return hit;
     }
-    return /^(data|art)\//.test(path) ? pack(req) : fetch(req);
+    return /^(data|art)\//.test(path) ? pack(req, path.startsWith('data/dict/') ? DICT : PACKS) : fetch(req);
   })());
 });

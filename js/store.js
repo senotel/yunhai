@@ -1,5 +1,6 @@
 // Progress lives in this browser, and also in the artifact's private per-person store when hosted there.
 // Everything merges by "latest wins" per card and per lesson, so two devices never erase each other.
+import { extra, takeExtra, eraseExtra } from './activity.js';
 const KEY = 'pomron.v1';
 // sets: the learner's own card sets, { id: { name, t, items: [word key, or { id, f, p, m } for a card of their own], gone } }
 // hints: the learner's own memory line for a stubborn word, { word key: { h, t } }
@@ -61,6 +62,7 @@ if (state.opt.pinyin) { if (state.opt.pinyin === 'off') state.opt.show = 'zh'; [
 // One document per theme keeps each well under the size cap.
 function docs() {
   const e = state.epoch, out = { meta: { epoch: e, days: state.days, opt: state.opt, stars: state.stars, done: state.done }, sets: { epoch: e, sets: state.sets, hints: state.hints, dates: state.dates, day1: state.day1 } };
+  out.extra = extra();
   for (let i = 0; i < state.log.length || (e && i < LOG); i += 2500) out['log' + i / 2500] = { epoch: e, log: state.log.slice(i, i + 2500) };
   // after an erase every document is written again, the empty ones too
   if (e) for (let i = 0; i < 16; i++) out['cards' + i] = { epoch: e, cards: {} };
@@ -96,7 +98,7 @@ export async function connect(onChange) {
     if (!id) return;
     const col = db.collection('data/users/' + id);
     const snap = await col.get();
-    for (const d of snap.docs) { try { merge(state, JSON.parse(d.data().json)); } catch { /* skip a bad document */ } }
+    for (const d of snap.docs) { try { const x = JSON.parse(d.data().json); merge(state, x); takeExtra(x); } catch { /* skip a bad document */ } }
     remote = col;
     sync.mode = 'account';
     save();
@@ -128,12 +130,12 @@ export function firstDay() {
 export function countReview() { state.days[today()] = (state.days[today()] || 0) + 1; if (!state.day1) state.day1 = today(); }
 export function setOption(k, v) { state.opt[k] = v; state.opt.t = Date.now(); save(); }
 
-export const exportCode = () => JSON.stringify(state);
+export const exportCode = () => JSON.stringify({ ...state, ...extra() });
 export function importCode(text) {
   const data = JSON.parse(text);
   if (!data || typeof data.cards !== 'object' || typeof data.done !== 'object') throw new Error('not a Yunhai backup');
   // a backup made before an erase is still wanted when it is restored by hand
-  merge(state, { ...data, epoch: state.epoch });
+  merge(state, { ...data, epoch: state.epoch }); takeExtra(data, true);
   save();
 }
 // Erase progress here and, through the epoch, everywhere this account is signed in. Settings stay.
@@ -141,6 +143,7 @@ export function eraseAll() {
   for (const k of ['cards', 'done', 'stars', 'days', 'sets', 'hints']) state[k] = {};
   state.log = [];
   state.epoch = Date.now();
+  eraseExtra(state.epoch);
   try { localStorage.removeItem('pomron.recent'); } catch { /* storage may be blocked */ }
   save();
 }

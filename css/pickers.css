@@ -1,0 +1,77 @@
+/* Our own pickers (js/pickers.js) and the drag every sheet shares (js/sheet-drag.js). Nothing here is the browser's own control. */
+
+/* ---------- every sheet: it follows the finger, and its backdrop clears in step with it ---------- */
+.sheet{overscroll-behavior:none}
+.sheet::backdrop{opacity:var(--sd,1)}
+.sheet.drag,.sheet.drag::backdrop{transition:none}
+.sheet.snap,.sheet.snap::backdrop{transition:none!important}
+.sheet.held{user-select:none;-webkit-user-select:none}
+/* a picker stands over the sheet that asked for it: one step deeper in shade, the same material */
+.sheet.pick{width:min(480px,100vw)}
+.pick .inner{padding:8px 18px max(18px,env(safe-area-inset-bottom))}
+
+/* ---------- a field that opens a picker: reads like the text fields beside it ---------- */
+.pkf{display:grid;gap:6px;min-width:0}.pkf>span{margin-left:4px;font-size:15px;font-weight:500;color:var(--muted)}
+.pkb{display:flex;align-items:center;gap:8px;width:100%;height:52px;padding:0 16px;border-radius:var(--r-md);background:var(--fill);font-size:var(--t-md);text-align:left;transition:background var(--d-fast),transform var(--d-base) var(--spring-soft)}
+.pkb:active{background:var(--fill2);transform:scale(.985);transition-duration:var(--d-press)}.pkb:focus-visible{outline:0;box-shadow:0 0 0 2px var(--ink)}
+.pkb b{flex:1;font-weight:400;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-variant-numeric:tabular-nums}.pkb b.none{color:var(--muted)}
+.pkb .ic{width:12px;height:12px;color:var(--muted)}
+
+/* ---------- the highlight that follows a held finger (slideList) ---------- */
+.sl{position:absolute;z-index:0;top:0;left:0;pointer-events:none;will-change:transform}.sl[hidden]{display:none}
+.sl i{position:absolute;inset:0;border-radius:var(--r-md);will-change:transform}
+.sl i::before,.sl i::after{content:"";position:absolute;inset:0;border-radius:inherit;transition:opacity var(--d-base) var(--ease)}
+.sl i::before{background:var(--fill)}
+/* held: a clear bead with a lit rim and its own shadow */
+.sl i::after{opacity:0;background:radial-gradient(120% 95% at 50% -25%,light-dark(#fff,#ffffff5c) 0,#0000 56%),radial-gradient(90% 70% at 50% 128%,light-dark(#ffffffeb,#ffffff33) 0,#0000 62%),linear-gradient(light-dark(#ffffffb3,#ffffff24),light-dark(#f4f4f680,#ffffff12));
+  box-shadow:inset 0 0 0 1px light-dark(#ffffffeb,#ffffff4d),inset 0 1.5px 1px light-dark(#fff,#ffffffbf),inset 0 0 10px 1px light-dark(#1011141f,#00000066),0 0 0 .5px light-dark(#10111429,#000000b3),0 14px 26px -10px light-dark(#10111452,#000000eb),0 3px 7px -1px light-dark(#10111424,#00000085)}
+[data-hold]>.sl i::before{opacity:0}[data-hold]>.sl i::after{opacity:1}
+[data-hold]{user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+
+/* ---------- a choice ---------- */
+.cp{position:relative;display:grid;gap:6px;padding-bottom:6px}
+.cp h3{display:flex;align-items:baseline;gap:10px;margin:18px 14px 4px}.cp section:first-of-type h3{margin-top:6px}.cp h3 span{font-size:var(--t-sm);font-weight:400;letter-spacing:.02em}
+.cp .fine{margin:2px 14px 0;font-size:var(--t-sm);line-height:1.4;color:var(--muted);text-wrap:pretty}
+.cp-g{display:grid}
+.cp-i{position:relative;z-index:1;display:flex;align-items:center;gap:12px;min-height:56px;padding:8px 14px;border-radius:var(--r-md);text-align:left;touch-action:pan-y;user-select:none;-webkit-user-select:none;transition:transform var(--d-base) var(--spring-soft)}
+.cp-i span{flex:1;line-height:1.25}.cp-i b{display:block;font-weight:500;font-size:var(--t-md);letter-spacing:-.01em}.cp-i small{display:block;margin-top:1px;font-size:var(--t-sm);color:var(--muted)}
+.cp-i em{flex:none;width:18px;color:var(--ink);opacity:0;scale:.5;transition:opacity var(--d-fast),scale var(--d-base) var(--spring-soft)}.cp-i em .ic{width:18px;height:18px}.cp-i[aria-selected=true] em{opacity:1;scale:1}
+.cp-i:focus-visible{outline-offset:-3px}
+.cp:not([data-hold]) .cp-i:active{transform:scale(.985)}
+.cp[data-hold] .cp-i[data-over]{transform:scale(1.02)}
+
+/* ---------- a date ---------- */
+.dp{display:grid;gap:4px}
+.dp-h{display:flex;align-items:center;min-height:48px}.dp-h span{flex:1}
+.dp-my{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 12px;margin-left:-4px;border-radius:var(--r-full);font-size:var(--t-lg);letter-spacing:-.02em;transition:background var(--d-fast)}.dp-my b{font-weight:500;font-variant-numeric:tabular-nums}
+.dp-my:active,.dp-my[aria-expanded=true]{background:var(--fill)}.dp-my .ic{width:12px;height:12px;color:var(--muted);transition:rotate var(--d-base) var(--ease)}.dp-my[aria-expanded=true] .ic{rotate:180deg}
+.dp-h .ib:disabled{opacity:.3}.dp-h .ib[hidden]{display:none}
+.dp-b{position:relative}
+.dp-cal{transition:opacity var(--d-fast),scale var(--d-base) var(--ease)}.dp.wheels .dp-cal{opacity:0;scale:.96;pointer-events:none}
+.dp-w{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;font-size:var(--t-xs);font-weight:500;color:var(--muted);padding:2px 0 4px}
+.dp-v{overflow:hidden;touch-action:pan-y;margin:0 -18px}
+.dp-t{display:flex;width:300%;margin-left:-100%;will-change:transform}
+.dp-m{flex:1;display:grid;grid-template-columns:repeat(7,1fr);grid-auto-rows:46px;padding:0 18px}
+.dp-c{display:grid;place-items:center;border-radius:50%;font-size:var(--t-md);user-select:none;-webkit-user-select:none}
+.dp-c span{position:relative;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;transition:background var(--d-fast),color var(--d-fast),transform var(--d-base) var(--spring-soft)}
+.dp-c:active span{background:var(--fill2);transform:scale(.9);transition-duration:var(--d-press)}
+.dp-c.now span{color:var(--tint);font-weight:500;box-shadow:inset 0 0 0 1.5px var(--fill2)}
+.dp-c[aria-pressed=true] span{background:var(--ink);color:var(--paper);font-weight:500;box-shadow:none;animation:dp-in var(--d-base) var(--spring-soft)}@keyframes dp-in{from{transform:scale(.8)}}
+.dp-c:disabled{color:var(--faint)}.dp-c:disabled:active span{background:none;transform:none}
+.dp-c.ev span::after{content:"";position:absolute;bottom:4px;left:50%;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:currentColor;opacity:.7}
+.dp-c:focus-visible{outline:0}.dp-c:focus-visible span{outline:2.5px solid var(--ink);outline-offset:2px}
+.dp-say{min-height:24px;text-align:center;font-size:15px;color:var(--ink2)}
+.dp-f{display:flex;align-items:center;gap:4px;padding-top:6px}.pick .dp-f .btn{margin:0}.pick .dp-f .dp-ok{margin-left:auto;min-width:112px}.dp-f .soft{padding:0 14px}
+
+/* month and year on two wheels: a column turns under the finger and rests on a row, held in a band of clear glass */
+.dp-wh{position:absolute;inset:0;display:flex;justify-content:center;align-items:center;gap:8px;animation:wh-in var(--d-base) var(--ease)}.dp-wh[hidden]{display:none}@keyframes wh-in{from{opacity:0;scale:1.04}}
+.wh{position:relative;height:220px;border-radius:var(--r-md)}#whm{width:176px}#why{width:112px}
+.wh:focus-visible{outline:0}.wh:focus-visible .wh-band{box-shadow:0 0 0 2px var(--ink)}
+.wh-s{height:100%;overflow-y:auto;overscroll-behavior:contain;scroll-snap-type:y mandatory;padding:88px 0;scrollbar-width:none;touch-action:pan-y;-webkit-mask:linear-gradient(#0000,#000 34%,#000 66%,#0000);mask:linear-gradient(#0000,#000 34%,#000 66%,#0000);cursor:grab}.wh-s::-webkit-scrollbar{display:none}
+.wh-i{height:44px;display:grid;place-items:center;scroll-snap-align:center;font-size:var(--t-lg);letter-spacing:-.015em;font-variant-numeric:tabular-nums;color:var(--muted);user-select:none;-webkit-user-select:none;transition:color var(--d-fast)}
+.wh-i[aria-selected=true]{color:var(--ink);font-weight:500}
+@supports(animation-timeline:view()){.wh-i{animation:wh-turn linear both;animation-timeline:view(block);animation-range:cover}@keyframes wh-turn{0%{opacity:.2;transform:perspective(300px) rotateX(48deg) scale(.86)}50%{opacity:1;transform:none}100%{opacity:.2;transform:perspective(300px) rotateX(-48deg) scale(.86)}}}
+.wh-band{position:absolute;z-index:-1;left:0;right:0;top:88px;height:44px;border-radius:var(--r-sm);background:var(--fill);box-shadow:inset 0 .5px 0 light-dark(#ffffffcc,#ffffff26);pointer-events:none}
+@media(prefers-reduced-motion:reduce){.wh-i{animation:none!important}.wh-s{scroll-behavior:auto}}
+/* the add-a-date form: one field takes the row when the other is not asked for */
+.dform .two:has(.pkf[hidden]){grid-template-columns:1fr}.dform .pkf .seg{margin:0}

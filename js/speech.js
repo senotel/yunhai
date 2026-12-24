@@ -4,6 +4,7 @@
 //   await prepare(onProgress)   fetch the listening model once (about 7 MB, kept on the device); onProgress(0..1)
 //   await listen({ text, pinyin, onLevel, onState, signal })
 //        -> { heard, pinyin, score, chars: [{ c, p, ok, tone: { said, want, ok } | null, sound }], url, how }
+//           heard is in characters when every sound was right (a wrong tone still shows in pinyin), otherwise what was said, in pinyin
 //        or throws an Error with .code 'denied' | 'unsupported' | 'silent' | 'offline' | 'stopped' and a .message fit to show
 //
 // Three ways of listening, best first:
@@ -22,6 +23,7 @@ const TELL = {
   nomic: 'No microphone was found. Check that nothing else is using it, then try again.',
   unsupported: 'This browser cannot check speech. You can still record yourself and compare.',
   silent: 'Nothing was heard. Hold the phone a little closer and try again.',
+  unclear: 'That was not clear enough to check. Say it once more, a little slower.',
   offline: 'This check needs a connection. Download the listening model to use it anywhere.',
   stopped: 'Stopped.'
 };
@@ -190,7 +192,7 @@ export async function listen({ text, pinyin, onLevel, onState, signal, how } = {
     if (how === 'record') return { heard: '', pinyin: '', score: null, chars: (want || []).map(({ c, p }) => ({ c, p, ok: null, tone: null, sound: null })), url, how };
     const res = await own.judge(heard ? null : x, want);
     if (me.signal.aborted) throw oops('stopped');
-    if (!res) throw oops('silent');
+    if (!res) throw oops('silent', 'unclear');
     return { ...res, url, how };
   } finally { signal?.removeEventListener('abort', pass); if (busy === me) busy = null; }
 }

@@ -4,6 +4,7 @@ import { isPunct, NODES, CHARS } from './exercises.js';
 import { icon } from './icons.js';
 import { streaks } from './streak.js';
 import { fades } from './learn-memory.js';
+import { sheetDrag } from './sheet-drag.js';
 
 export const $ = (s, r = document) => r.querySelector(s);
 export const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -177,11 +178,8 @@ export function openSheet(html, cls = '') {
 sheet.addEventListener('scroll', () => sheet.classList.toggle('scrolled', sheet.scrollTop > 6), { passive: true });
 export const closeSheet = () => { if (sheet.open) sheet.close(); };
 sheet.addEventListener('click', e => { if (e.target === sheet || e.target.closest('.x')) closeSheet(); });
-// drag the sheet down to dismiss it
-let y0 = null;
-sheet.addEventListener('touchstart', e => { y0 = sheet.scrollTop <= 0 ? e.touches[0].clientY : null; sheet.classList.toggle('drag', y0 != null); }, { passive: true });
-sheet.addEventListener('touchmove', e => { if (y0 == null) return; const d = e.touches[0].clientY - y0; if (d > 0 && sheet.scrollTop <= 0) sheet.style.translate = `0 ${d}px`; }, { passive: true });
-sheet.addEventListener('touchend', () => { sheet.classList.remove('drag'); const d = parseFloat(sheet.style.translate.split(' ')[1]) || 0; sheet.style.translate = ''; if (d > 110) closeSheet(); y0 = null; });
+// every sheet is dragged the same way (js/sheet-drag.js): it follows the finger and leaves, or springs back, in one motion
+sheetDrag(sheet, { close: closeSheet });
 
 export function hidePop() { pop.hidden = true; $$('.tok.sel').forEach(x => x.classList.remove('sel')); }
 function showPop(el) {
