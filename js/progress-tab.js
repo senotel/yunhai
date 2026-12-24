@@ -194,12 +194,12 @@ function drawIcon(a, lit) {
 export function paintShine() { const a = $('#tabs a[data-i=progress]'), r = reason(), lit = !!r && r !== last(); if (!a) return; a.toggleAttribute('data-replay', lit); drawIcon(a, lit); if (lit) setTimeout(() => tease(a, r), 1400); }
 // Once a visit, a small note rises from the tab and says exactly what is new. It is a way in, it goes by itself, and it never covers a lesson.
 const tease = (a, r) => {
-  if ($('.pgtip') || r === last() || document.body.classList.contains('making') || $('.play,.deck,dialog[open]') || a.hasAttribute('aria-current') || !a.offsetWidth) return;
+  if ($('.pgtip') || r === last() || document.body.classList.contains('making') || $('.play,.deck,.pf,.goals,dialog[open]') || a.hasAttribute('aria-current') || !a.offsetWidth) return;
   try { if (sessionStorage.getItem(GLINT)) return; sessionStorage.setItem(GLINT, 1); } catch { return; }
   const m = +(/^met (\d+)/.exec(r)?.[1] || 0), was = +(/^met (\d+)/.exec(last())?.[1] || 0), text = r[0] === 'r' ? `Your ${GB(lastMonth() + '-15', { month: 'long' })} is ready to watch` : m > was ? `${m} words. See how far you’ve come` : 'See how last week went';
   const tip = document.createElement('a'); tip.className = 'pgtip'; tip.href = '#progress'; tip.textContent = text; document.body.append(tip);
   const nav = $('#tabs').getBoundingClientRect(), t = a.getBoundingClientRect(), mid = t.left + t.width / 2, w = tip.offsetWidth, x = Math.min(innerWidth - w - 12, Math.max(12, mid - w / 2)); tip.style.left = x + 'px'; tip.style.bottom = innerHeight - nav.top + 12 + 'px'; tip.style.setProperty('--at', mid - x + 'px');
-  const go = () => { tip.classList.add('out'); setTimeout(() => tip.remove(), 260); removeEventListener('yh:nav', go); }; addEventListener('yh:nav', go); setTimeout(go, 6500);
+  const go = () => { tip.classList.add('out'); setTimeout(() => tip.remove(), 260); removeEventListener('yh:nav', go); }; addEventListener('yh:nav', go); addEventListener('hashchange', go, { once: true }); setTimeout(go, 6500);
 };
 const seenShine = () => { const r = reason(); if (r) try { localStorage.setItem(GLINT, r); } catch { /* storage may be blocked */ } paintShine(); };
 paintShine(); addEventListener('yh:nav', paintShine); addEventListener('yh:replay', paintShine);

@@ -7,6 +7,7 @@ import { start, here, go } from './back.js';
 import { toolsPage } from './tools.js';
 import { deckBack } from './deck.js';
 import { reviewPage } from './review.js';
+import { planPage } from './plan-page.js';
 import { learn, home } from './path.js';
 import { me } from './pages.js';
 import { streakPage, xpPage } from './progress.js';
@@ -22,7 +23,7 @@ import { arrive } from './motion.js';
 const later = (load, name) => { let m = null; const get = () => load().then(x => m = x).catch(() => null); (self.requestIdleCallback || (f => setTimeout(f, 1200)))(get);
   return rest => { if (m) return m[name](rest); const k = key; main.innerHTML = ''; get().then(() => { if (key !== k) return; if (m) { m[name](rest); glass(); } else main.innerHTML = '<div class="page"><h1>This page didn’t load</h1><p>Check your connection, then try again.</p></div>'; }); }; };
 const cloud = later(() => import('./cloud.js'), 'cloudPage'), progress = later(() => import('./progress-tab.js'), 'progressTab'), disc = () => import('./discover.js'), discover = later(disc, 'discoverPage'), getShared = later(disc, 'getPage');
-const PAGES = { learn, cards: () => reviewPage(), allwords: () => reviewPage('chapters'), words: () => cloud('dictionary'), me, streak: streakPage, xp: xpPage, settings, inbox, set: setPage, tools: rest => rest ? toolsPage(rest) : go('cloud'), cloud, progress, discover, get: getShared };
+const PAGES = { learn, cards: () => reviewPage(), allwords: () => reviewPage('chapters'), words: () => cloud('dictionary'), me, plan: planPage, streak: streakPage, xp: xpPage, settings, inbox, set: setPage, tools: rest => rest ? toolsPage(rest) : go('cloud'), cloud, progress, discover, get: getShared };
 // pages that belong to a tab; the streak and XP pages keep whichever tab they were opened from
 const TAB = { learn: 'learn', cards: 'cloud', allwords: 'cloud', set: 'cloud', words: 'cloud', tools: 'cloud', cloud: 'cloud', discover: 'discover', get: 'discover', progress: 'progress', me: 'me', settings: 'me', inbox: 'me' };
 let page = '', key = '', tab = 'learn', scrolls = {};
@@ -47,7 +48,7 @@ function route({ back = false } = {}) {
 }
 export const redraw = () => { if (page && !document.body.classList.contains('playing')) { const y = scrollY; PAGES[page](key.split('.').slice(1).join('.')); badge(); scrollTo(0, y); } };
 // What Back does, from the top layer down (js/back.js calls this): 'stay', 'learn', or the page to show instead
-const UP = { settings: 'me', inbox: 'me', allwords: 'cloud', set: 'cards', cards: 'cloud', words: 'cloud', get: 'discover' };
+const UP = { settings: 'me', inbox: 'me', allwords: 'cloud', set: 'cards', plan: 'learn', cards: 'cloud', words: 'cloud', get: 'discover' };
 function onBack() {
   if (!$('#pop').hidden) { hidePop(); return 'stay'; }
   if ($('#sheet').open) { closeSheet(); return 'stay'; }

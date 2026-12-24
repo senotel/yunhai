@@ -1,5 +1,5 @@
-// The learner's own dates (an exam, a trip, a holiday, anything), the public holidays of mainland China, and the daily plan
-// that an exam or a trip asks for. Dates are calendar days ('YYYY-MM-DD'), compared as strings and counted as whole days,
+// The learner's own dates (an exam, a trip, a holiday, anything), the public holidays of mainland China, and the sheet
+// that adds one (its study plan: js/plan-page.js). Dates are calendar days ('YYYY-MM-DD'), compared as strings and counted as whole days,
 // so nothing here depends on the time zone or on how a browser parses a date without a time.
 import { state, save, today } from './store.js';
 import { dayNum, numKey } from './streak.js';
@@ -7,6 +7,7 @@ import { icon } from './icons.js';
 import { snack } from './ui.js';
 import { $, $$, D, esc, seg, openSheet, closeSheet } from './core.js';
 import { pickDate, pickChoice, dateField, choiceField, setField, dateText } from './pickers.js';
+import { offerPlan } from './plan-page.js';
 import { EXAMS, OWN, MODES, examOf, examName, hskOf, hasMode, isHsk } from './exams.js';
 
 const KEY = /^\d{4}-\d\d-\d\d$/;
@@ -35,60 +36,14 @@ export const dates = () => Object.values(state.dates).filter(e => e && !e.gone &
 // every date that touches this day (a trip covers each of its days)
 export const datesOn = k => dates().filter(e => e.d <= k && k <= (e.to && e.to > e.d ? e.to : e.d));
 export const daysTo = (k, now = today()) => dayNum(k) - dayNum(now);
-// the date the plan works towards: the nearest exam or trip that has not begun
-export const target = (now = today()) => dates().find(e => (e.kind === 'exam' || e.kind === 'trip') && e.d >= now) || null;
 export const title = e => e.name || (e.kind === 'exam' ? examName(examOf(e)) || 'Exam' : e.kind === 'trip' ? (e.place ? `Trip to ${e.place}` : 'Trip') : e.kind === 'holiday' ? 'Holiday' : 'Date');
-function put(e) { const id = e.id || 'd' + Date.now().toString(36) + Math.random().toString(36).slice(2, 5); state.dates[id] = { ...e, id, t: Date.now() }; save(); return state.dates[id]; }
+export function put(e) { const id = e.id || 'd' + Date.now().toString(36) + Math.random().toString(36).slice(2, 5); state.dates[id] = { ...e, id, t: Date.now() }; save(); return state.dates[id]; }
 function drop(id, after) {
   const e = state.dates[id]; if (!e) return;
   state.dates[id] = { ...e, gone: 1, t: Date.now() }; save(); after?.();
   snack(`“${title(e)}” deleted`, () => { state.dates[id] = { ...e, t: Date.now() }; save(); after?.(); });
 }
 
-/* ---------- the plan ----------
-   Honest arithmetic, nothing else. A new word is met once and then comes back after about 1, 3, 7, 16 and 35 days (js/srs.js for a word
-   that is remembered each time), so the reviews a plan brings can be counted. More than MAX new words a day is not a plan anyone keeps. */
-export const MAX = 20, EASY = 12, STEPS = [1, 4, 11, 27, 62];
-export function plan({ left, days, due = 0, soon = 0 }) {
-  if (days <= 0) return { days: 0, perDay: 0, covers: 0, left, reviews: 0, ok: left === 0, need: 0 };
-  const need = Math.ceil(left / days), ok = need <= MAX, perDay = ok ? need : EASY, covers = Math.min(left, perDay * days);
-  // reviews the new words bring before the day, plus what is already waiting or falls due before it
-  let rv = 0; for (let i = 0; i < days; i++) rv += Math.min(perDay, Math.max(0, covers - perDay * i)) * STEPS.filter(s => s <= days - 1 - i).length;
-  const reviews = Math.round((rv + due + soon) / days);
-  return { days, perDay, covers, left, reviews, ok, need };
-}
-const TRAVEL = [3, 6, 7]; // Eating well, Travel and transport, Money and shopping: the course's most travel-useful units, until the Travel course is out
-export function planFor(e, now = today()) {
-  const days = daysTo(e.d, now), pool = D.words.filter(w => !w.own && (e.kind !== 'trip' || TRAVEL.includes(w.th))), left = pool.filter(w => !state.cards[w.k]).length;
-  const end = Date.parse(e.d + 'T00:00'), t = Date.now(), cs = Object.values(state.cards), due = cs.filter(c => c.due <= t).length, soon = cs.filter(c => c.due > t && c.due < end).length;
-  const first = {};
-  for (const r of state.log) if (!(r[0] in first)) first[r[0]] = r[1];
-  const fresh = Object.keys(first).filter(k => today(first[k]) === now && D.byKey[k] && !D.byKey[k].own).length, seen = state.log.filter(r => today(r[1]) === now).length;
-  // today's share is worked out from where the day began, so it does not shrink under the learner's feet as they go
-  const q = plan({ left: left + fresh, days, due: due + Math.max(0, seen - fresh), soon });
-  return { ...q, left, total: pool.length, met: pool.length - left, fresh, seen: Math.max(0, seen - fresh), e };
-}
-// one sentence that says what the days left ask for, and says so plainly when the whole of it does not fit
-export function planLine(p) {
-  const e = p.e, what = e.kind === 'trip' ? 'travel words' : 'words', on = `${e.kind === 'trip' ? 'your trip' : 'your exam'} on ${GB(e.d)}`;
-  if (p.days <= 0) return e.kind === 'trip' ? 'Your trip starts today. Have a good journey.' : 'Your exam is today. Good luck.';
-  const head = `${plural(p.days, 'day')} to ${on}`;
-  if (!p.left) return `${head}: you have met every one of the ${p.total.toLocaleString()} ${what}. About ${plural(Math.max(p.reviews, 1), 'review')} a day keeps them.`;
-  if (p.ok) return `${head}: ${plural(p.perDay, 'new word')} and about ${plural(p.reviews, 'review')} a day covers the ${p.left.toLocaleString()} ${what} you have not met.`;
-  return `${head}: all ${p.left.toLocaleString()} ${what} left would take ${p.need} new a day, more than stays in memory. ${p.perDay} a day is realistic and covers ${p.covers.toLocaleString()} of them, with about ${plural(p.reviews, 'review')} a day.`;
-}
-// Today's goal, for Learn and Me. Nothing is shown when no exam or trip is ahead.
-export function planCard() {
-  const e = target(); if (!e || !D.words.length) return '';
-  const p = planFor(e), n = p.days, bar = (a, b, label) => `<div class="pl-row"><span>${label}</span><b class="num">${Math.min(a, b).toLocaleString()} of ${b.toLocaleString()}</b><i class="bar"><i style="width:${b ? Math.min(100, 100 * a / b) : 100}%"></i></i></div>`;
-  const behind = e.n0 && p.ok && p.perDay > e.n0 ? `<p class="pl-note">The words left are now spread over fewer days, so each day carries a little more than at the start. That is all it means.</p>` : '';
-  const soonNote = e.kind === 'exam' ? 'Exam practice is coming. For now the plan covers words and sentence patterns, not exam technique.' : 'The Travel course is coming. For now the plan covers the course’s food, transport and shopping words. The guide under Tools has what to know before you go.';
-  const other = e.kind === 'exam' && hskOf(examOf(e)) !== 5 ? ' Yunhai teaches the HSK 5 words today, so the plan counts those.' : '';
-  return `<section class="card plan" aria-label="Today’s goal"><div class="pl-h"><b class="num">${Math.max(0, n)}</b><span>${n === 1 ? 'day' : 'days'} to<br><strong>${esc(title(e))}</strong></span><a class="more" href="#streak" aria-label="Open the calendar">${GB(e.d, { day: 'numeric', month: 'short' })}${icon('right')}</a></div>
-    <p class="pl-say">${esc(planLine(p))}</p>
-    ${n > 0 ? `<h4>Today</h4>${p.left + p.fresh ? bar(p.fresh, p.perDay, 'New words') : ''}${bar(p.seen, Math.max(1, p.reviews), 'Reviews')}` : ''}${behind}
-    <p class="fine">${soonNote}${other}</p></section>`;
-}
 // the dates ahead, nearest first, as a short list with days left (Me)
 export function ahead(max = 3) {
   const now = today(), list = dates().filter(e => (e.to || e.d) >= now).slice(0, max);
@@ -112,7 +67,7 @@ export function dateSheet(from = {}, after) {
     <div class="two">${dateField('d', 'Date', e.d)}${dateField('to', 'Until', e.to || '', { empty: 'No date' })}</div>
     ${sug.length ? `<div class="dsug" data-f="sug"><small>Reported dates. Check with your test centre.</small>${sug.map(k => `<button type="button" data-k="${k}" aria-pressed="${k === e.d}">${GB(k, { day: 'numeric', month: 'short' })}</button>`).join('')}</div>` : ''}
     <p class="fine derr" role="alert" hidden></p>
-    <button class="btn main wide">${old ? 'Save' : 'Add to calendar'}</button>${old ? '<button type="button" class="btn soft wide ddel">Delete</button>' : ''}</form>`);
+    <button class="btn main wide">${old ? 'Save' : 'Add to calendar'}</button>${old && old.kind !== 'own' && daysTo(old.d) > 0 ? `<button type="button" class="btn soft wide dplan">${old.plan?.on ? 'Open the study plan' : 'Make a study plan'}</button>` : ''}${old ? '<button type="button" class="btn soft wide ddel">Delete</button>' : ''}</form>`);
   const form = $('.dform', sh), pressed = o => $(`[data-o=${o}] [aria-pressed=true]`, form).dataset.v, kind = () => pressed('dkind');
   const show = () => { const k = kind(), on = { exam: k === 'exam', mode: k === 'exam' && hasMode(ex), name: k !== 'trip' && (k !== 'exam' || ex === OWN), to: k === 'trip' || k === 'holiday', place: true, sug: k === 'exam' && isHsk(ex) };
     for (const l of $$('[data-f]', form)) if (l.dataset.f in on) l.hidden = !on[l.dataset.f];
@@ -136,10 +91,12 @@ export function dateSheet(from = {}, after) {
     const bad = !KEY.test(d) ? 'Choose a date.' : to && !KEY.test(to) ? 'Choose the last day, or leave it empty.' : to && to < d ? 'The last day is before the first.' : (k === 'exam' ? ex === OWN : k !== 'trip') && !v('name') ? 'Give it a name.' : k === 'trip' && !v('place') ? 'Say where you are going.' : '';
     err.hidden = !bad; err.textContent = bad; if (bad) return;
     const rec = { ...(old || {}), kind: k, d, to: to && to > d ? to : '', name: k === 'trip' || (k === 'exam' && ex !== OWN) ? '' : v('name'), place: v('place'), level: k === 'exam' ? hskOf(ex) : undefined, exam: k === 'exam' ? ex : undefined, mode: k === 'exam' && hasMode(ex) ? pressed('dmode') : undefined };
-    // what the plan asked for on the day the date was set, so a later, heavier day can be explained
-    if (k === 'exam' || k === 'trip') { const p = planFor({ ...rec }); rec.n0 = old?.d === d && old?.n0 ? old.n0 : p.ok ? p.perDay : 0; }
-    put(rec); closeSheet(); after?.(d);
+    const was = old?.plan?.on && old.d === d && old.exam === rec.exam && old.place === rec.place; if (rec.plan?.on && !was) rec.plan = { ...rec.plan, day: null };   // the rest of the plan is worked out again
+    const e = put(rec); closeSheet(); after?.(d);
+    // a study plan is offered for every kind of date but "Other", once; after that it waits in this sheet
+    if (k !== 'own' && daysTo(d) > 0 && !e.plan) offerPlan(e, () => after?.(d));
   };
+  if ($('.dplan', form)) $('.dplan', form).onclick = () => { closeSheet(); old.plan?.on ? location.hash = 'plan.' + old.id : offerPlan(state.dates[old.id], () => after?.(old.d)); };
   if (old) $('.ddel', form).onclick = () => { closeSheet(); drop(old.id, after); };
   return sh;
 }

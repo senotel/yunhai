@@ -42,10 +42,10 @@ export function unitDeck(u, id, onDone) {
   const mine = D.words.filter(w => w.u === u.id).map(w => w.k), due = dueCards().filter(k => !mine.includes(k));
   startDeck([...new Set([...mine, ...due])].slice(0, Math.max(mine.length, 20)), { onDone });
 }
-export function startDeck(ks, { onDone = null, again = null, mode = null, form = null } = {}) {
+export function startDeck(ks, { onDone = null, again = null, mode = null, form = null, after = null } = {}) {
   if (!ks.length) return;
   document.body.classList.add('playing'); hidePop();
-  deck = { q: [...ks], i: 0, n: 0, total: ks.length, forgot: new Set(), seen: new Set(), back: {}, onDone, again, mode, form, due0: dueCards().length };
+  deck = { q: [...ks], i: 0, n: 0, total: ks.length, forgot: new Set(), seen: new Set(), back: {}, onDone, again, mode, form, after, due0: dueCards().length };
   main.innerHTML = `<div class="deck"><header class="dtop"><button class="ib quit" aria-label="Leave">${icon('x')}</button><div class="dbar" role="progressbar" aria-label="Cards done" aria-valuemin="0"><i></i></div><b class="count num"></b><button class="ib disp" aria-label="Display">${icon('display')}</button></header>
     <div class="table"><i class="under u2"></i><i class="under u1"></i></div>
     <footer class="dfoot"><button class="btn main show"><span>Show answer</span><kbd>space</kbd></button><button class="btn main next">Continue<kbd>space</kbd></button><div class="fr glass"><button data-g="1">${icon('x')}<span>Forgot</span><kbd>←</kbd></button><button data-g="3">${icon('check')}<span>Remember</span><kbd>→</kbd></button></div></footer></div>`;
@@ -53,7 +53,7 @@ export function startDeck(ks, { onDone = null, again = null, mode = null, form =
   $('.fr').onclick = e => { const g = +e.target.closest('button')?.dataset.g; if (g) grade(g); };
   scrollTo(0, 0); card(true);
 }
-const home = () => /^(cloud$|discover|cards|allwords|set\.|me$)/.test(here()) ? here() : deck?.onDone ? 'learn' : 'cards';
+const home = () => /^(cloud$|discover|cards|allwords|set\.|plan|me$)/.test(here()) ? here().replace(/\.new$/, '') : deck?.onDone ? 'learn' : 'cards';
 const exit = () => { closeSheet(); go(home()); };
 // Back inside a deck: ask once a card has been answered, otherwise return to the page the deck was opened from
 export const deckBack = () => { if (!deck) return $('.deck') ? home() : null; if (deck.n) { quit(); return 'stay'; } return home(); };
@@ -170,6 +170,7 @@ function swipe(el) {
   el.addEventListener('pointerup', end); el.addEventListener('pointercancel', end);
 }
 function done() {
+  deck.after?.();
   // a stop made of cards hands its true first-try result to the finish page
   const d = deck; if (d.onDone) { deck = null; return d.onDone({ asked: d.total, right: d.total - d.forgot.size, missed: [...d.forgot], n: d.total }); }
   const now = Date.now(), lost = d.forgot.size, kept = d.total - lost, chk = d.form === 'check'; chime('done');

@@ -71,7 +71,7 @@
     },
     {
      "h": "A map that works there",
-     "p": "Amap (高德地图) has an English setting and is accurate for walking, metro and buses. Apple Maps works in mainland China. Google Maps is not reachable on local networks and its map of China is out of date."
+     "p": "Amap (高德地图) has an English setting and is accurate for walking, metro and buses. Apple Maps works in mainland China. Many foreign map apps do not load on local networks."
     },
     {
      "h": "Railway 12306",
@@ -83,7 +83,7 @@
     },
     {
      "h": "A dictionary and a translator",
-     "p": "Pleco is the standard offline Chinese dictionary. Add a translation app with camera mode that works offline: menus are often only in Chinese."
+     "p": "Yunhai’s dictionary covers what you will meet on signs and menus. Add a translation app with camera mode that works offline: menus are often only in Chinese."
     },
     {
      "h": "DiDi (滴滴)",
@@ -161,7 +161,7 @@
    "items": [
     {
      "h": "What is not reachable",
-     "p": "On mainland networks, including hotel and café Wi-Fi, many foreign services do not load: Google (search, Maps, Gmail), YouTube, WhatsApp, Instagram, Facebook, X and a number of news sites. This has been the case for years and the list shifts.",
+     "p": "On mainland networks, including hotel and café Wi-Fi, many foreign services do not load: the search engines, email, video and chat apps used in most other countries, and a number of news sites. This has been the case for years and the list shifts.",
      "often": true
     },
     {
@@ -568,7 +568,7 @@
    "items": [
     {
      "h": "Taiwan",
-     "p": "Mandarin is called 國語 and written in traditional characters (臺灣, not 台湾). Schools teach sounds with Zhuyin (ㄅㄆㄇㄈ), not pinyin, and street-name spellings vary. Speech is softer, with little of the northern \"r\". Taiwanese Hokkien is widely spoken too. Pay with cash, cards or an EasyCard (悠遊卡). Google, WhatsApp and the rest work normally."
+     "p": "Mandarin is called 國語 and written in traditional characters (臺灣, not 台湾). Schools teach sounds with Zhuyin (ㄅㄆㄇㄈ), not pinyin, and street-name spellings vary. Speech is softer, with little of the northern \"r\". Taiwanese Hokkien is widely spoken too. Pay with cash, cards or an EasyCard (悠遊卡). The apps you use at home work normally."
     },
     {
      "h": "Words that differ in Taiwan",

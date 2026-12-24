@@ -5,7 +5,7 @@ import { icon } from './icons.js';
 import { hasPlace } from './player.js';
 import { stashed } from './learn-memory.js';
 import { sfx } from './sfx.js';
-import { planCard } from './calendar.js';
+import { planCard } from './plan-page.js';
 import { slideList } from './pickers.js';
 import { $, $$, D, main, esc, photo, thumb, medal, loadTheme, nodeOf, nodeIds, nodeTitle, done, nextId, xp, streak } from './core.js';
 

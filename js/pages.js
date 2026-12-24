@@ -1,5 +1,6 @@
 // The Words tab and the Me tab.
-import { planCard, ahead } from './calendar.js';
+import { ahead } from './calendar.js';
+import { planCard } from './plan-page.js';
 import { state, today } from './store.js';
 import { loadVoice } from './audio.js';
 import { waitLabel } from './srs.js';

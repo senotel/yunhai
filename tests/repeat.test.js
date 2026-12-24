@@ -40,11 +40,8 @@ test('dates and the first day survive a merge, an erase and a bad entry; the fir
   merge(into, { cards: {}, done: {} }); // a backup from before there was a calendar
   assert.equal(into.dates.a.d, '2027-01-09');
 });
-test('the plan is plain arithmetic and says when the whole does not fit', async () => {
+test('days are counted across a year end, and festivals are known', async () => {
   let cal; try { cal = await import('../js/calendar.js'); } catch { return; } // needs a page to load; the arithmetic is checked in the browser run
-  const a = cal.plan({ left: 190, days: 16 }); assert.deepEqual([a.perDay, a.ok, a.covers], [12, true, 190]);
-  const b = cal.plan({ left: 1592, days: 16 }); assert.deepEqual([b.ok, b.need, b.perDay, b.covers], [false, 100, 12, 192]);
-  assert.equal(cal.plan({ left: 50, days: 0 }).perDay, 0);
   assert.deepEqual([cal.daysTo('2027-01-09', '2026-12-24'), cal.daysTo('2027-03-29', '2027-03-27')], [16, 2]); // across a year end and a clock change
   assert.deepEqual([cal.holiday('2027-02-06')[0], cal.holiday('2026-12-25')], ['Spring Festival', null]);
 });

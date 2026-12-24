@@ -1,0 +1,297 @@
+# Yunhai's own trip and festival material, written for the study plans. tools/trip.py turns it into data/trip.json.
+# P easy|characters|pinyin as spoken|English     easy = 1: someone above HSK 2 already has it. The order is the order they are learned in.
+P1|你好|nǐ hǎo|Hello
+P1|谢谢|xièxie|Thank you
+P1|不用了，谢谢|búyòng le, xièxie|No, thank you
+P1|对不起|duìbuqǐ|Sorry
+P|不好意思，请问|bù hǎoyìsi, qǐngwèn|Excuse me, may I ask
+P1|我听不懂|wǒ tīng bu dǒng|I don't understand
+P|请再说一遍|qǐng zài shuō yí biàn|Please say that again
+P|请说慢一点儿|qǐng shuō màn yìdiǎnr|Please speak a little slower
+P1|你会说英语吗？|nǐ huì shuō Yīngyǔ ma|Do you speak English?
+P1|多少钱？|duōshao qián|How much is it?
+P|可以扫码吗？|kěyǐ sǎomǎ ma|Can I pay by scanning?
+P|厕所在哪儿？|cèsuǒ zài nǎr|Where is the toilet?
+P1|我要这个|wǒ yào zhège|I'd like this one
+P|不要辣|búyào là|No chilli, please
+P|买单|mǎidān|The bill, please
+P|去这个地址|qù zhège dìzhǐ|To this address, please
+P|救命！|jiùmìng|Help!
+P|我需要帮助|wǒ xūyào bāngzhù|I need help
+P|这个怎么走？|zhège zěnme zǒu|How do I get here?
+P1|没关系|méi guānxi|That's all right
+P|我的护照丢了|wǒ de hùzhào diū le|I have lost my passport
+P|我不舒服|wǒ bù shūfu|I don't feel well
+P|请帮我叫救护车|qǐng bāng wǒ jiào jiùhùchē|Please call me an ambulance
+P|我对花生过敏|wǒ duì huāshēng guòmǐn|I am allergic to peanuts
+P|附近有药店吗？|fùjìn yǒu yàodiàn ma|Is there a pharmacy nearby?
+P|地铁站在哪儿？|dìtiězhàn zài nǎr|Where is the metro station?
+P|我要去火车站|wǒ yào qù huǒchēzhàn|I want to go to the railway station
+P|请在这儿停|qǐng zài zhèr tíng|Please stop here
+P|可以刷卡吗？|kěyǐ shuākǎ ma|Can I pay by card?
+P|可以付现金吗？|kěyǐ fù xiànjīn ma|Can I pay in cash?
+P|我有预订|wǒ yǒu yùdìng|I have a booking
+P|这是我的护照|zhè shì wǒ de hùzhào|This is my passport
+P|密码是多少？|mìmǎ shì duōshao|What is the password?
+P|几点退房？|jǐ diǎn tuìfáng|What time is check-out?
+P|可以寄存行李吗？|kěyǐ jìcún xíngli ma|Can I leave my luggage?
+P|房间里没有热水|fángjiān li méiyǒu rèshuǐ|There is no hot water in the room
+P|有英文菜单吗？|yǒu Yīngwén càidān ma|Do you have an English menu?
+P|两位|liǎng wèi|A table for two
+P|你推荐什么？|nǐ tuījiàn shénme|What do you recommend?
+P|微辣就行|wēi là jiù xíng|Just a little spicy
+P|我吃素|wǒ chīsù|I am vegetarian
+P|我不吃猪肉|wǒ bù chī zhūròu|I don't eat pork
+P|不要香菜|búyào xiāngcài|No coriander, please
+P|再来一个|zài lái yí ge|One more of these, please
+P|打包|dǎbāo|To take away, please
+P|很好吃！|hěn hǎochī|It's delicious!
+P|来一瓶矿泉水|lái yì píng kuàngquánshuǐ|A bottle of mineral water, please
+P|不加冰|bù jiā bīng|No ice, please
+P|少糖|shǎo táng|Less sugar, please
+P|要排队吗？|yào páiduì ma|Do I have to queue?
+P|太贵了|tài guì le|That's too expensive
+P|便宜一点儿吧|piányi yìdiǎnr ba|Could you make it a bit cheaper?
+P|我只是看看|wǒ zhǐshì kànkan|I'm just looking
+P|有大一点儿的吗？|yǒu dà yìdiǎnr de ma|Do you have a bigger one?
+P|可以试一下吗？|kěyǐ shì yíxià ma|Can I try it on?
+P|可以退吗？|kěyǐ tuì ma|Can I return it?
+P|我就要这个了|wǒ jiù yào zhège le|I'll take this one
+P|要一张票|yào yì zhāng piào|One ticket, please
+P|门票在哪儿买？|ménpiào zài nǎr mǎi|Where do I buy tickets?
+P|几点关门？|jǐ diǎn guānmén|What time do you close?
+P|可以拍照吗？|kěyǐ pāizhào ma|May I take photos?
+P|可以帮我拍张照吗？|kěyǐ bāng wǒ pāi zhāng zhào ma|Could you take a photo of me?
+P|离这儿远吗？|lí zhèr yuǎn ma|Is it far from here?
+P|走路要多久？|zǒulù yào duōjiǔ|How long is it on foot?
+P|一直走|yìzhí zǒu|Go straight on
+P|往左拐|wǎng zuǒ guǎi|Turn left
+P|往右拐|wǎng yòu guǎi|Turn right
+P|在哪儿换乘？|zài nǎr huànchéng|Where do I change lines?
+P|下一站是哪儿？|xià yí zhàn shì nǎr|What is the next stop?
+P|我要下车|wǒ yào xiàchē|I'd like to get off
+P|这趟车去机场吗？|zhè tàng chē qù jīchǎng ma|Does this one go to the airport?
+P|师傅，请开快一点儿|shīfu, qǐng kāi kuài yìdiǎnr|Driver, a bit faster, please
+P|我赶时间|wǒ gǎn shíjiān|I'm in a hurry
+P|我坐错车了|wǒ zuò cuò chē le|I took the wrong bus
+P|我迷路了|wǒ mílù le|I'm lost
+P|这儿有人吗？|zhèr yǒu rén ma|Is this seat taken?
+P|借过一下|jièguò yíxià|Excuse me, coming through
+P|麻烦你了|máfan nǐ le|Sorry to trouble you
+P|没事儿|méi shìr|It's nothing
+P1|我叫……|wǒ jiào|My name is …
+P1|我是来旅游的|wǒ shì lái lǚyóu de|I'm here on holiday
+P|您贵姓？|nín guìxìng|May I ask your family name?
+P1|很高兴认识你|hěn gāoxìng rènshi nǐ|Nice to meet you
+P|你是本地人吗？|nǐ shì běndì rén ma|Are you from here?
+P|我第一次来中国|wǒ dì yī cì lái Zhōngguó|It's my first time in China
+P|我在学中文|wǒ zài xué Zhōngwén|I'm learning Chinese
+P|这个用中文怎么说？|zhège yòng Zhōngwén zěnme shuō|How do you say this in Chinese?
+P|这是什么意思？|zhè shì shénme yìsi|What does this mean?
+P|可以加你微信吗？|kěyǐ jiā nǐ Wēixìn ma|Can I add you on WeChat?
+P|哪里哪里|nǎlǐ nǎlǐ|You flatter me
+P|干杯！|gānbēi|Cheers!
+P|我请客|wǒ qǐngkè|It's on me
+P|慢慢来|mànmàn lái|Take your time
+P|真的吗？|zhēn de ma|Really?
+P|有什么本地特色菜？|yǒu shénme běndì tèsècài|What are the local dishes?
+P|今天人真多|jīntiān rén zhēn duō|It's really crowded today
+P|天气真好|tiānqì zhēn hǎo|Lovely weather
+P|有充电宝吗？|yǒu chōngdiànbǎo ma|Do you have a power bank?
+P|手机没电了|shǒujī méi diàn le|My phone is dead
+P|我想办一张电话卡|wǒ xiǎng bàn yì zhāng diànhuàkǎ|I'd like a SIM card
+P|可以便宜点儿吗？|kěyǐ piányi diǎnr ma|Any chance of a discount?
+P|请等一下|qǐng děng yíxià|One moment, please
+P|快一点儿|kuài yìdiǎnr|Hurry up a little
+P|辛苦了|xīnkǔ le|Thank you for your hard work
+P|路上小心|lùshang xiǎoxīn|Take care on the way
+P|下次见|xià cì jiàn|See you next time
+P|一路平安|yí lù píng'ān|Have a safe journey
+# T places|title|what to know       zh = anywhere Chinese is the everyday culture, cn = the mainland
+Tzh|Two hands|Give and take cards, gifts and cups with both hands. It shows respect without a word.
+Tzh|Chopsticks lie flat|Never stand chopsticks upright in rice. It looks like incense for the dead.
+Tcn|Hot water is normal|You will be offered hot water, in summer too. It is care, not a mistake.
+Tzh|Family name first|王老师 is Teacher Wang. Use the family name with a title until someone offers a first name.
+Tcn|The phone is the wallet|From street food to taxis, people scan a code to pay. Have yours open before you reach the front.
+Tzh|Fight for the bill|The host pays, and friends will argue for it. Offer once or twice, then thank them.
+Tzh|哪里哪里|Praise is turned away politely. 哪里哪里 means “not at all”, not that you were wrong.
+Tzh|Pour for others first|Fill the cups of the people next to you before your own.
+Tzh|Lower your glass|In a toast, hold your glass a little lower than an older person's.
+Tzh|Leave the last bite|An empty plate can say there was not enough. Leaving a little is polite when you are a guest.
+Tcn|不方便 means no|“It is not very convenient” is a soft refusal. Do not ask a second time.
+Tcn|Personal questions are friendly|Your age, job or whether you are married may come up in minutes. A smile and a vague answer is fine.
+Tzh|No clocks as gifts|送钟, giving a clock, sounds like 送终, attending a funeral. Fruit or something from home is safe.
+Tzh|Four and eight|四 sounds like 死, death, and is skipped in some lifts. 八 is lucky.
+Tcn|Count on one hand|From six to ten there is a sign for each number, all on one hand. You will see it at markets.
+Tcn|叫 the waiter|Calling 服务员 across the room is normal. Nobody comes until you do.
+Tcn|Shoes off at the door|In a home, take your shoes off. Your host will find you slippers.
+Tcn|Stand close in a queue|A gap looks like you are not waiting. Keep near the person in front.
+Tcn|No tipping|Restaurants, taxis and hotels do not expect a tip. The price is the price.
+Tcn|Tissues in your pocket|Many public toilets have no paper. Everyone carries a small pack.
+Tzh|Face|Correct or refuse someone in private. In front of others it costs them face.
+Tzh|A gift stays closed|Your host may put your present aside unopened. Opening it in front of you can feel greedy.
+Tcn|慢走|Shops say 慢走 as you leave: “walk slowly”, take care. Just nod or say 再见.
+Tcn|You will be photographed|In smaller places people may ask for a photo with you. You can say 不好意思 and walk on.
+Tbeijing|哪儿, not 哪里|Beijing adds an r to many words: 哪儿, 一会儿, 好玩儿. Listen for the curl at the end.
+Tbeijing|您 for everyone older|Beijingers use the polite 您 a lot, with elders, customers and strangers. Use it back.
+Tbeijing|North, not left|Directions often come as compass points: 往北走, go north. Keep a map open.
+Tbeijing|劳驾|Old Beijing says 劳驾 (láojià) to get past or to ask a favour, where others say 不好意思.
+Tbeijing|吃了吗？|Older neighbours greet you with “Have you eaten?”. It is hello. Answer 吃了，您呢？
+Tbeijing|Call the driver 师傅|师傅 (shīfu) is right for taxi drivers, repairmen and anyone skilled. Beijing drivers love to chat.
+Tbeijing|Hutongs are homes|The old lanes are where people live. Look through a gate, but do not walk into a courtyard.
+Tbeijing|甭|甭 (béng) is 不用 said in one syllable: no need. You will hear it, no need to use it.
+Tbeijing|倍儿棒|倍儿 (bèir) means “very” in Beijing speech. 倍儿棒 is really great.
+Tbeijing|Roast duck, your turn|Lay duck, spring onion and sweet sauce on a thin pancake, roll it and use your fingers.
+Tbeijing|豆汁|This sour, grey bean drink is a local breakfast. Beijingers will watch your face on the first sip.
+Tbeijing|遛弯儿|After dinner people 遛弯儿, take a slow walk. Parks fill with dancing, cards and singing. Joining in is welcome.
+Tshanghai|侬好|侬好 (nóng hǎo) is hello in Shanghainese. One word of it earns a smile.
+Tshanghai|小笼包 have soup inside|Lift one gently, bite a small hole, sip the soup, then eat it with vinegar and ginger.
+Tshanghai|阿姨|阿姨 (āyí) is the polite word for a woman of your mother's age, and for a cleaner or nanny.
+Tshanghai|They speak it among themselves|Shanghainese is another language to the ear. People switch to Mandarin for you without being asked.
+Tshanghai|Food is sweeter|Sugar goes into savoury dishes here. 不要太甜 means not too sweet.
+Tshanghai|弄堂|The old lanes, 弄堂 (lòngtáng), are lived in. Keep your voice down and ask before a photo.
+Txian|Tear your own bread|For 羊肉泡馍 you get flat bread and a bowl. Tear the bread small, then the kitchen adds the soup.
+Txian|The Muslim Quarter|Do not bring pork or alcohol into its halal restaurants.
+Txian|Belt-wide noodles|Biángbiáng noodles are as wide as a belt, and portions are large. One bowl is a meal.
+Txian|肉夹馍|Chopped meat in a crisp flat bread, eaten standing up. Ask for it lean or fatty: 瘦的 or 肥瘦.
+Tchengdu|巴适|巴适 (bāshì) is Sichuan for comfortable, just right. Say it about the food.
+Tchengdu|Tea takes all afternoon|In a teahouse you pay for one cup and stay. Leave the lid tilted when you want more hot water.
+Tchengdu|微辣 is still hot|A little spicy here is a lot elsewhere. 不要辣 is the safe order.
+Tchengdu|Hotpot needs a cold dip|The bowl of sesame oil and garlic beside you cools each bite down.
+Tchengdu|n or l|Many Sichuan speakers mix n and l. 牛奶 may sound like liúlǎi.
+Tchengdu|麻将 everywhere|Mahjong clicks in parks and teahouses all day. Watching is fine, advice is not.
+Tchongqing|A city on floors|You can enter a building at street level on the 1st floor and leave at street level on the 11th. Ask 几楼出去？, which floor is the way out.
+Tchongqing|Hotpot with nine squares|The grid in the pot, 九宫格, separates your food from your neighbour's, and the middle boils hardest.
+Tchongqing|微辣 is still hot|A little spicy here is a lot elsewhere. 不要辣 is the safe order.
+Tguangdong|Tap two fingers|When someone pours your tea, tap two fingers on the table. It means thank you.
+Tguangdong|早茶|Morning tea is small dishes, family and hours of talk. Go early at weekends.
+Tguangdong|Rinse your bowl|Many people rinse their cups and chopsticks with the first pot of hot tea. Follow the table.
+Tguangdong|靓仔, 靓女|Sellers call everyone handsome or beautiful. It means “you there”. Smile and carry on.
+Tguangdong|Soup comes first|A long-cooked soup opens the meal, before the rice.
+Tguangdong|Cantonese at home|In Guangzhou people speak Cantonese together and Mandarin with you. In Shenzhen Mandarin is the common tongue.
+Thongkong|唔该|唔該 (m̀h'gōi) is thank you for a service, and excuse me. Cantonese, not Mandarin, is the daily language.
+Thongkong|Stand on the right|On escalators stand on the right and let people walk past on the left.
+Thongkong|Share a table|In busy cafés strangers are seated together, 搭枱. A nod is enough.
+Thongkong|Octopus|One Octopus card pays for trains, buses, trams and most small shops.
+Thongkong|Traditional characters|Signs use traditional characters: 廣東, not 广东. English is on nearly all of them.
+Ttaiwan|不好意思 for everything|Said to pass, to order, to thank and to apologise. Use it freely.
+Ttaiwan|Nothing to eat on the metro|Food, drink and even chewing gum are banned in the Taipei metro, and fines are real.
+Ttaiwan|Stand on the right|On escalators stand on the right.
+Ttaiwan|捷運, 計程車|The metro is 捷運 (jiéyùn), a taxi is 計程車 (jìchéngchē). Mainland words are understood.
+Ttaiwan|The bin lorry plays music|People come out with their rubbish when they hear it. Public bins are few: keep your litter with you.
+Ttaiwan|Temple doors|Go in by the door on your right as you face the temple, out by the one on your left, and step over the threshold, not on it.
+Tsingapore|A tissue packet means taken|In food courts a packet of tissues on a table reserves it. This is called chope.
+Tsingapore|Return your tray|Clearing your own table at a hawker centre is the law.
+Tsingapore|Auntie, uncle|Older sellers are auntie and uncle, in English and in Mandarin: 阿姨, 叔叔.
+Tsingapore|No durian on the train|The fruit is banned on public transport because of its smell.
+Tmalaysia|Use your right hand|With Malay hosts, give, take and eat with the right hand.
+Tmalaysia|巴刹|The market is 巴刹 (bāshā), from the Malay pasar. Malaysian Mandarin has many such words.
+Tmalaysia|Shoes off|Take your shoes off at homes, mosques and many temples.
+Tharbin|Your phone will die|Batteries fail in deep cold. Keep the phone inside your coat and carry cash or a power bank.
+Tharbin|Indoors is hot|Heating is strong all winter. Dress in layers you can take off.
+Tharbin|Plates are huge|North-eastern portions feed a table. Order fewer dishes than people.
+Tyunnan|Mind the height|Lijiang is at about 2,400 metres and Shangri-La at about 3,200. Take the first day slowly.
+Tyunnan|过桥米线|The soup looks still but is scalding under its oil. Add the raw meat first, then vegetables, then noodles.
+Thangzhou|龙井|West Lake's green tea is drunk loose in a glass. Blow the leaves aside, or wait for them to sink.
+Thangzhou|Food is sweeter|Sugar goes into savoury dishes here. 不要太甜 means not too sweet.
+# D days before|what to do|where the app tells more
+D90|Check that your passport is valid for six months|tools.china.before
+D75|Find out whether you need a visa|tools.china.before
+D24|Install Alipay and add your card|tools.china.pay
+D22|Install WeChat and add your card|tools.china.pay
+D18|Install a map that works in China|tools.china.apps
+D15|Book your trains, sales open 15 days ahead|tools.china.trains
+D12|Decide on roaming, an eSIM or a local SIM|tools.china.online
+D9|Book the big sights with your passport|tools.china.places
+D7|Save your hotel's address in Chinese|
+D5|Tell your family how to reach you|tools.china.online
+D4|Pack a plug adapter and your medicines|tools.china.online
+D2|Keep a photo of your passport on your phone|tools.china.help
+D1|Take some cash for the first day|tools.china.pay
+# F id|characters|name|other names, in lower case     then its phrases and customs
+F spring|春节|Spring Festival|spring festival,chinese new year,lunar new year,cny,春节,过年,新年,除夕
+P|新年快乐！|xīnnián kuàilè|Happy New Year!
+P|春节快乐！|Chūnjié kuàilè|Happy Spring Festival!
+P|恭喜发财！|gōngxǐ fācái|Wishing you wealth!
+P|万事如意|wànshì rúyì|May all go as you wish
+P|身体健康|shēntǐ jiànkāng|Good health to you
+P|年年有余|niánnián yǒu yú|Plenty to spare every year
+P|给您拜年了|gěi nín bàinián le|I've come to wish you a happy New Year
+P|回家过年|huí jiā guònián|Going home for the New Year
+P|年夜饭|niányèfàn|The New Year's Eve dinner
+P|红包|hóngbāo|A red envelope of money
+P|包饺子|bāo jiǎozi|To make dumplings
+P|贴春联|tiē chūnlián|To put up spring couplets
+P|放烟花|fàng yānhuā|To set off fireworks
+P|大吉大利|dàjí dàlì|Great luck and great profit
+P|岁岁平安|suìsuì píng'ān|Peace year after year
+T|Red envelopes|Married people give 红包 to children and unmarried juniors. Take it with both hands and open it later.
+T|Fish stays unfinished|鱼 sounds like 余, surplus. Some of the fish is left on purpose, for the year to come.
+T|Something broke?|Say 岁岁平安. 岁 sounds like 碎, broken, and turns bad luck into good.
+T|No sweeping on day one|Cleaning on New Year's Day sweeps the luck out. The house is cleaned before.
+T|What to bring|Fruit in even numbers, in red. Not pears: 梨 sounds like 离, parting.
+T|Wear red|Red for luck, never all white or all black.
+T|福 upside down|倒, upside down, sounds like 到, arrived. A 福 on its head means luck has arrived.
+T|Elders first|Greet the oldest person in the room before anyone else.
+F lantern|元宵节|Lantern Festival|lantern festival,元宵节,元宵
+P|元宵节快乐！|Yuánxiāojié kuàilè|Happy Lantern Festival!
+P|吃汤圆|chī tāngyuán|To eat sweet rice balls
+P|看花灯|kàn huādēng|To look at the lanterns
+P|猜灯谜|cāi dēngmí|To guess lantern riddles
+P|团团圆圆|tuántuán yuányuán|All the family together
+T|Round means together|汤圆 are round like the full moon, and like a family that is whole.
+T|Riddles on the lanterns|Guess the riddle on a lantern and you may win a small prize.
+F qingming|清明节|Qingming Festival|qingming,tomb sweeping,tomb-sweeping,清明节,清明
+P|扫墓|sǎomù|To tend the family graves
+P|踏青|tàqīng|A walk in the spring green
+P|吃青团|chī qīngtuán|To eat green rice cakes
+P|纪念家人|jìniàn jiārén|To remember family members
+P|献花|xiànhuā|To lay flowers
+T|Do not wish it happy|Families remember their dead. Say 清明安康 or nothing, not 快乐.
+T|The day has two sides|Graves in the morning, a walk among spring flowers after.
+F dragon|端午节|Dragon Boat Festival|dragon boat,端午节,端午
+P|端午安康|Duānwǔ ānkāng|Be well this Dragon Boat Festival
+P|吃粽子|chī zòngzi|To eat rice dumplings in leaves
+P|赛龙舟|sài lóngzhōu|To race dragon boats
+P|甜的还是咸的？|tián de háishi xián de|Sweet or salty?
+P|挂艾草|guà àicǎo|To hang up mugwort
+T|安康 or 快乐|Some people find 快乐 wrong for a day that remembers Qu Yuan. 安康 is always welcome.
+T|Sweet or salty|The north eats 粽子 sweet, the south with meat. It is a friendly argument to start.
+T|Do not eat the leaf|Unwrap the bamboo leaf first. It only gives its scent.
+F moon|中秋节|Mid-Autumn Festival|mid-autumn,mid autumn,moon festival,mooncake,中秋节,中秋
+P|中秋快乐！|Zhōngqiū kuàilè|Happy Mid-Autumn Festival!
+P|阖家团圆|héjiā tuányuán|May your family be together
+P|吃月饼|chī yuèbing|To eat mooncakes
+P|赏月|shǎng yuè|To enjoy the moon
+P|今晚的月亮真圆|jīnwǎn de yuèliang zhēn yuán|The moon is really round tonight
+P|送月饼|sòng yuèbing|To give mooncakes
+T|Share, do not finish|A mooncake is rich and cut into small pieces for everyone, with tea.
+T|Bring a box|A box of mooncakes in the weeks before is the right gift for a host, a teacher or a client.
+T|The moon is family|People far apart look at the same full moon that night.
+F national|国庆节|National Day|national day,golden week,国庆节,国庆,十一
+P|国庆节快乐！|Guóqìngjié kuàilè|Happy National Day!
+P|放假了|fàngjià le|The holiday has begun
+P|人山人海|rénshān rénhǎi|A sea of people
+P|提前订票|tíqián dìng piào|To book tickets in advance
+P|你假期去哪儿？|nǐ jiàqī qù nǎr|Where are you going for the holiday?
+T|Everyone travels|Trains and sights fill up in the first week of October. Book early or stay in the city.
+T|Ask about the trip|放假去哪儿？ is the easiest conversation of the week.
+F qixi|七夕节|Qixi Festival|qixi,七夕节,七夕
+P|七夕快乐！|Qīxī kuàilè|Happy Qixi!
+P|我喜欢你|wǒ xǐhuan nǐ|I like you
+P|牛郎织女|Niúláng Zhīnǚ|The cowherd and the weaver girl
+P|送你一束花|sòng nǐ yí shù huā|These flowers are for you
+T|One night a year|The cowherd and the weaver girl meet on a bridge of magpies on the seventh night of the seventh month.
+T|喜欢 before 爱|我喜欢你 is what people say. 我爱你 is kept for much later.
+# G phrases for being a guest, for any festival
+G
+P|打扰了|dǎrǎo le|Sorry to disturb you
+P|一点儿小意思|yìdiǎnr xiǎo yìsi|Just a small something
+P|您太客气了|nín tài kèqi le|You are too kind
+P|菜做得真好吃|cài zuò de zhēn hǎochī|The food is delicious
+P|我吃饱了|wǒ chībǎo le|I'm full
+P|我敬您一杯|wǒ jìng nín yì bēi|A toast to you
+P|祝您身体健康|zhù nín shēntǐ jiànkāng|I wish you good health
+P|谢谢您的招待|xièxie nín de zhāodài|Thank you for having me
+P|早点儿休息|zǎodiǎnr xiūxi|Get some rest
+P|有空来玩儿|yǒu kòng lái wánr|Come and visit when you're free
