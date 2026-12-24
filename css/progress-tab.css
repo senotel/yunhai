@@ -46,13 +46,15 @@
 .pg-sky::before{content:"";position:absolute;inset:-40% -60%;background:linear-gradient(105deg,#0000 42%,light-dark(#ffffffe6,#ffffff3d) 50%,#0000 58%);animation:pg-sweep 4.8s var(--ease-io) infinite}
 @keyframes pg-sweep{0%,18%{transform:translateX(-62%)}82%,100%{transform:translateX(62%)}}
 .pg-replay.seen{min-height:84px}.pg-replay.seen small{color:var(--muted)}.pg-replay.seen .pg-play{width:44px;height:44px;font-size:15px;background:var(--fill);color:var(--ink);box-shadow:none}
-/* the tab while a Replay waits: a small glint beside the icon that catches the light. It never fills the tab, which would read as selected. */
-#tabs a[data-replay]::before{content:"";position:absolute;pointer-events:none;top:3px;left:calc(50% + 7px);width:15px;height:15px;background:light-dark(var(--crimson),#fff);
-  clip-path:path("M7.5 0C8 4.6 10.4 7 15 7.5C10.4 8 8 10.4 7.5 15C7 10.4 4.6 8 0 7.5C4.6 7 7 4.6 7.5 0Z");animation:pg-glint 3.4s var(--ease-io) infinite}
-#tabs a[data-replay]::after{content:"";position:absolute;pointer-events:none;top:-3px;left:calc(50% + 1px);width:27px;height:27px;border-radius:50%;background:radial-gradient(circle,light-dark(#c8102e2e,#ffffff59),#0000 68%);animation:pg-halo 3.4s var(--ease-io) infinite}
-@keyframes pg-glint{0%,55%,100%{transform:scale(.72) rotate(0);opacity:.85}72%{transform:scale(1.18) rotate(45deg);opacity:1}88%{transform:scale(.72) rotate(90deg);opacity:.85}}
-@keyframes pg-halo{0%,55%,100%{opacity:.25;transform:scale(.7)}72%{opacity:1;transform:scale(1.15)}}
-#tabs a[data-replay][data-new]::after{animation:none}
+/* the tab: a live icon (js/progress-tab.js). With something new it turns to gold, light runs over it and a spark turns beside it. Only the icon changes, never the tab's own shape, which would read as selected. */
+.pgic .g1{stop-color:light-dark(#b87700,#ffc247)}.pgic .g2{stop-color:light-dark(#ffcf5c,#fffaf0)}
+#tabs a[data-replay]:not([aria-current]) span{color:light-dark(#8f5c00,#ffd98a)}
+#tabs a[data-replay]::after{content:"";position:absolute;z-index:-1;pointer-events:none;top:-6px;left:calc(50% - 27px);width:54px;height:54px;border-radius:50%;background:radial-gradient(circle,light-dark(#ffb8004d,#ffc24752),#0000 66%);animation:pg-halo 3.2s var(--ease-io) infinite}
+#tabs a[data-replay]::before{content:"";position:absolute;pointer-events:none;top:1px;left:calc(50% + 7px);width:14px;height:14px;background:light-dark(#d99400,#fff);clip-path:path("M7 0C7.5 4.3 9.7 6.5 14 7C9.7 7.5 7.5 9.7 7 14C6.5 9.7 4.3 7.5 0 7C4.3 6.5 6.5 4.3 7 0Z");animation:pg-glint 3.2s var(--ease-io) infinite}
+@keyframes pg-glint{0%,34%,100%{transform:scale(.4) rotate(0);opacity:.5}48%{transform:scale(1.2) rotate(45deg);opacity:1}66%{transform:scale(.4) rotate(90deg);opacity:.5}}
+@keyframes pg-halo{0%,100%{opacity:.45;transform:scale(.86)}46%{opacity:1;transform:scale(1.08)}}
+.pgtip{position:fixed;z-index:21;padding:11px 16px;border-radius:18px;background:var(--ink);color:var(--paper);font-size:14.5px;font-weight:500;letter-spacing:-.01em;white-space:nowrap;box-shadow:var(--sh-2);transform-origin:var(--at,50%) calc(100% + 8px);animation:pg-tip .5s cubic-bezier(.3,1.5,.5,1)}.pgtip::after{content:"";position:absolute;left:calc(var(--at,50%) - 7px);bottom:-5px;width:14px;height:14px;border-radius:3px;background:inherit;rotate:45deg}
+.pgtip.out{opacity:0;transform:scale(.7);transition:.22s var(--ease)}@keyframes pg-tip{0%{opacity:0;transform:scale(.3)}}
 /* words I already know */
 .pk-sum{margin:6px 4px 16px;color:var(--muted);font-size:var(--t-sm)}.pk-sum b{display:block;font-size:var(--t-base);font-weight:500;color:var(--ink)}.pk-sum span{display:block}.pk-find{margin-bottom:10px}
 .pk-res{margin-bottom:8px;max-height:52vh;overflow-y:auto;overscroll-behavior:contain}.pk-res button{gap:14px}.pk-res .face{flex:none;min-width:64px;align-items:flex-start;font-size:22px}.pk-res .face small{margin-left:0}
@@ -64,5 +66,5 @@
 .pkp .fine{margin:10px 4px 0}.pk-paste{display:grid;gap:12px;padding:16px}.pk-paste .fine{margin:0 4px}
 .pk-paste textarea{width:100%;min-height:104px;padding:14px 16px;border:0;border-radius:var(--r-md);background:var(--fill);font:400 20px/1.5 Geist,var(--zh);resize:vertical;outline:0}.pk-paste textarea:focus-visible{box-shadow:inset 0 0 0 2px var(--ink)}.pk-paste textarea::placeholder{color:var(--faint)}
 @media(min-width:1100px){.page.pgp{max-width:1000px}.pgp .pg-replay{max-width:none}}
-@media(prefers-reduced-motion:reduce){.pg-sky::before,#tabs a[data-replay]::before,#tabs a[data-replay]::after{animation:none}}
-[data-calm] .pg-sky::before,[data-calm] #tabs a[data-replay]::before,[data-calm] #tabs a[data-replay]::after{animation:none}
+@media(prefers-reduced-motion:reduce){.pgtip,.pg-sky::before,#tabs a[data-replay]::before,#tabs a[data-replay]::after{animation:none}}
+[data-calm] .pgtip,[data-calm] .pg-sky::before,[data-calm] #tabs a[data-replay]::before,[data-calm] #tabs a[data-replay]::after{animation:none}

@@ -173,11 +173,34 @@ function knownPage() {
 const GLINT = 'yunhai.glint', STEPS = [10, 25, 50, 100, 200, 400, 800, 1200, 1600];
 const reason = () => {
   if (replayWaiting()) return 'replay ' + lastMonth();
-  const met = Object.keys(state.cards || {}).filter(k => D.byKey[k]).length, m = STEPS.findLast(x => met >= x); if (m) { const seen = +(/^met (\d+)/.exec(last())?.[1] || 0); if (m > seen) return `met ${m} week ${monday(dayNum(dayKey()))}`; }
+  const met = metWords(), m = STEPS.findLast(x => met >= x); if (m) { const seen = +(/^met (\d+)/.exec(last())?.[1] || 0); if (m > seen) return `met ${m} week ${monday(dayNum(dayKey()))}`; }
   const mon = monday(dayNum(dayKey())); return Object.keys(state.days || {}).some(k => dayNum(k) >= mon - 7 && dayNum(k) < mon) ? `met ${m || 0} week ${mon}` : '';
 };
 const last = () => { try { return localStorage.getItem(GLINT) || ''; } catch { return ''; } };
-export function paintShine() { const a = $('#tabs a[data-i=progress]'), r = reason(); if (a) a.toggleAttribute('data-replay', !!r && r !== last()); }
+const metWords = () => Object.keys(state.cards || {}).filter(k => D.byKey[k]).length;
+// The icon is alive: a ring that closes on the next word milestone (never quite finished, so it asks to be), and three bars
+// for the last three days. With something new behind the tab both turn to gold and light runs across them.
+const STILL = () => matchMedia('(prefers-reduced-motion:reduce)').matches || document.documentElement.hasAttribute('data-calm');
+let drawn = '';
+function drawIcon(a, lit) {
+  const n = metWords(), next = STEPS.find(x => x > n) || STEPS.at(-1), prev = STEPS.findLast(x => x <= n) || 0, part = n >= STEPS.at(-1) ? 1 : Math.max(.06, (n - prev) / (next - prev));
+  const d0 = dayNum(dayKey()), by = Object.fromEntries(Object.entries(state.days || {}).map(([k, v]) => [dayNum(k), v])), v = [2, 1, 0].map(b => by[d0 - b] || 0), top = Math.max(...v, 1);
+  const hs = v.some(Boolean) ? v.map(x => 26 + 62 * x / top) : [30, 52, 76], key = [part.toFixed(3), hs, lit, STILL()].join(); if (key === drawn) return; drawn = key;
+  const ink = lit ? 'url(#pgAu)' : 'currentColor', run = lit && !STILL() ? '<animateTransform attributeName="gradientTransform" type="translate" values="-300 0;300 0;300 0" keyTimes="0;.42;1" dur="3.2s" repeatCount="indefinite"/>' : '';
+  $('.ic', a).outerHTML = `<svg class="ic pgic" viewBox="0 0 256 256" aria-hidden="true">${lit ? `<defs><linearGradient id="pgAu" gradientUnits="userSpaceOnUse" x1="0" y1="40" x2="256" y2="216"><stop offset="0" class="g1"/><stop offset=".38" class="g1"/><stop offset=".5" class="g2"/><stop offset=".62" class="g1"/><stop offset="1" class="g1"/>${run}</linearGradient></defs>` : ''}
+    <circle cx="128" cy="128" r="106" fill="none" stroke="${lit ? 'url(#pgAu)' : 'currentColor'}" stroke-width="22" opacity="${lit ? .5 : .32}"/><circle cx="128" cy="128" r="106" fill="none" stroke="${ink}" stroke-width="22" stroke-linecap="round" pathLength="1" stroke-dasharray="${part} 1" transform="rotate(-90 128 128)"/>
+    <g fill="${ink}">${hs.map((h, i) => `<rect x="${66 + i * 46}" y="${(174 - h).toFixed(1)}" width="32" height="${h.toFixed(1)}" rx="12"/>`).join('')}</g></svg>`;
+}
+export function paintShine() { const a = $('#tabs a[data-i=progress]'), r = reason(), lit = !!r && r !== last(); if (!a) return; a.toggleAttribute('data-replay', lit); drawIcon(a, lit); if (lit) setTimeout(() => tease(a, r), 1400); }
+// Once a visit, a small note rises from the tab and says exactly what is new. It is a way in, it goes by itself, and it never covers a lesson.
+const tease = (a, r) => {
+  if ($('.pgtip') || r === last() || document.body.classList.contains('making') || $('.play,.deck,dialog[open]') || a.hasAttribute('aria-current') || !a.offsetWidth) return;
+  try { if (sessionStorage.getItem(GLINT)) return; sessionStorage.setItem(GLINT, 1); } catch { return; }
+  const m = +(/^met (\d+)/.exec(r)?.[1] || 0), was = +(/^met (\d+)/.exec(last())?.[1] || 0), text = r[0] === 'r' ? `Your ${GB(lastMonth() + '-15', { month: 'long' })} is ready to watch` : m > was ? `${m} words. See how far you’ve come` : 'See how last week went';
+  const tip = document.createElement('a'); tip.className = 'pgtip'; tip.href = '#progress'; tip.textContent = text; document.body.append(tip);
+  const nav = $('#tabs').getBoundingClientRect(), t = a.getBoundingClientRect(), mid = t.left + t.width / 2, w = tip.offsetWidth, x = Math.min(innerWidth - w - 12, Math.max(12, mid - w / 2)); tip.style.left = x + 'px'; tip.style.bottom = innerHeight - nav.top + 12 + 'px'; tip.style.setProperty('--at', mid - x + 'px');
+  const go = () => { tip.classList.add('out'); setTimeout(() => tip.remove(), 260); removeEventListener('yh:nav', go); }; addEventListener('yh:nav', go); setTimeout(go, 6500);
+};
 const seenShine = () => { const r = reason(); if (r) try { localStorage.setItem(GLINT, r); } catch { /* storage may be blocked */ } paintShine(); };
 paintShine(); addEventListener('yh:nav', paintShine); addEventListener('yh:replay', paintShine);
 
