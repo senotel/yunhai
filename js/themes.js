@@ -40,6 +40,9 @@
   function apply(on) {
     var look = on === false ? null : wanted();
     if (look) r.setAttribute('data-season', look[0]); else r.removeAttribute('data-season');
+    // the layer that carries what moves on the wall: made once, moved by transform only (css/themes.css)
+    var fx = function () { var w = document.querySelector('.wall'); if (w && !w.querySelector('.fx')) w.appendChild(document.createElement('i')).className = 'fx'; };
+    if (document.querySelector('.wall')) fx(); else document.addEventListener('DOMContentLoaded', fx);
     return look;
   }
   self.Yunhai = { looks: LOOKS, lookOn: lookOn, season: apply, name: function () { var l = wanted(); return l ? l[1] : ''; } };

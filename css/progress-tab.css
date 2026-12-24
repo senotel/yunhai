@@ -50,13 +50,11 @@
 #tabs a[data-replay]{color:var(--ink)}
 #tabs a[data-replay]::before{content:"";position:absolute;z-index:-1;inset:5px 4px;border-radius:var(--r-full);pointer-events:none;
   background:radial-gradient(70% 90% at 50% 40%,light-dark(#ffffff,#ffffff38),#0000 72%);box-shadow:0 0 0 .5px light-dark(#1112141f,#ffffff2e),0 0 18px 2px light-dark(#ffffffcc,#ffffff29),0 6px 16px -8px light-dark(#11121466,#000);animation:pg-glow 3.2s var(--ease-io) infinite alternate}
-#tabs a[data-replay]::after{content:"";position:absolute;top:5px;bottom:5px;left:4px;right:4px;border-radius:var(--r-full);pointer-events:none;
-  background:linear-gradient(105deg,#0000 30%,light-dark(#ffffff,#ffffffb3) 50%,#0000 70%) no-repeat;background-size:55% 100%;animation:pg-pass 3.2s var(--ease-io) infinite;mix-blend-mode:plus-lighter}
-#tabs a[data-replay] .ic{animation:pg-lift 3.2s var(--ease-io) infinite}
+#tabs a[data-replay]::after{content:"";position:absolute;top:5px;bottom:5px;left:4px;width:calc(55% - 4px);border-radius:var(--r-full);pointer-events:none;
+  background:linear-gradient(105deg,#0000 12%,light-dark(#ffffffd9,#ffffff73) 50%,#0000 88%);animation:pg-pass 3.2s var(--ease-io) infinite}
 @keyframes pg-glow{from{opacity:.5;transform:scale(.94)}to{opacity:1;transform:scale(1.03)}}
-@keyframes pg-pass{0%,25%{background-position:-140% 0;opacity:0}35%{opacity:1}70%{opacity:1}80%,100%{background-position:240% 0;opacity:0}}
-@keyframes pg-lift{0%,30%,75%,100%{filter:none}50%{filter:drop-shadow(0 0 5px light-dark(#fff,#ffffffb3))}}
-#tabs a[data-replay][data-new]::after{top:7px;bottom:auto;left:calc(50% + 9px);right:auto}
+@keyframes pg-pass{0%,25%{transform:none;opacity:0}40%{opacity:1}65%{opacity:1}80%,100%{transform:translateX(82%);opacity:0}}
+#tabs a[data-replay][data-new]::after{top:7px;bottom:auto;left:calc(50% + 9px);width:8px;background:var(--crimson);animation:none}
 /* words I already know */
 .pk-sum{margin:6px 4px 16px;color:var(--ink2)}.pk-find{margin-bottom:10px}
 .pk-res{margin-bottom:8px;max-height:52vh;overflow-y:auto;overscroll-behavior:contain}.pk-res button{gap:14px}.pk-res .face{flex:none;min-width:64px;align-items:flex-start;font-size:22px}.pk-res .face small{margin-left:0}
@@ -68,5 +66,5 @@
 .pkp .fine{margin:10px 4px 0}.pk-paste{display:grid;gap:12px;padding:16px}.pk-paste .fine{margin:0 4px}
 .pk-paste textarea{width:100%;min-height:104px;padding:14px 16px;border:0;border-radius:var(--r-md);background:var(--fill);font:400 20px/1.5 Geist,var(--zh);resize:vertical;outline:0}.pk-paste textarea:focus-visible{box-shadow:inset 0 0 0 2px var(--ink)}.pk-paste textarea::placeholder{color:var(--faint)}
 @media(min-width:1100px){.page.pgp{max-width:1000px}.pgp .pg-replay{max-width:none}}
-@media(prefers-reduced-motion:reduce){.pg-sky::before,#tabs a[data-replay]::before,#tabs a[data-replay]::after,#tabs a[data-replay] .ic{animation:none}#tabs a[data-replay]::after{background-position:50% 0;opacity:.6}}
-[data-calm] .pg-sky::before,[data-calm] #tabs a[data-replay]::before,[data-calm] #tabs a[data-replay]::after,[data-calm] #tabs a[data-replay] .ic{animation:none}
+@media(prefers-reduced-motion:reduce){.pg-sky::before,#tabs a[data-replay]::before,#tabs a[data-replay]::after{animation:none}#tabs a[data-replay]::after{background-position:50% 0;opacity:.6}}
+[data-calm] .pg-sky::before,[data-calm] #tabs a[data-replay]::before,[data-calm] #tabs a[data-replay]::after{animation:none}

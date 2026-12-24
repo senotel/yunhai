@@ -76,16 +76,17 @@ function on(e) {
   kick();
 }
 // When the page takes a touch over to scroll, the pointer is cancelled but the finger is still there. Its place then comes from the
-// touch itself (passive, so scrolling never waits for it), the glass is measured again only if the page really moved, and then at most five times a second, and nothing leans.
+// touch itself (passive, so scrolling never waits for it), for as long as nothing has actually scrolled, and nothing leans.
 function follow(e) {
   if (!drift) return;
   const t = e.touches[0]; if (!t || e.type !== 'touchmove') { drift = false; seen = false; return kick(); }
-  px = t.clientX; py = t.clientY; if (stale && performance.now() - at > 200) measure(); kick();
+  px = t.clientX; py = t.clientY; kick();
 }
 for (const t of ['touchmove', 'touchend', 'touchcancel']) addEventListener(t, follow, { passive: true });
 for (const t of ['pointerdown', 'pointermove', 'pointerup', 'pointercancel']) addEventListener(t, on, { passive: true });
 // anything that moves the page only marks the measurements as old; nothing is read here
-addEventListener('scroll', () => { stale = true; }, { passive: true, capture: true });
+// and once the page really scrolls under a finger, the light lets go: nothing of it runs during a scroll
+addEventListener('scroll', () => { stale = true; if (drift) { drift = false; seen = false; kick(); } }, { passive: true, capture: true });
 addEventListener('resize', () => { stale = true; }, { passive: true });
 document.documentElement.addEventListener('pointerleave', () => { if (drift) return; seen = false; down = false; kick(); });
 export const lightStats = () => ({ pieces: G.length, lit: wins.filter(w => w.el).length, leaning: live.size, ...cost });

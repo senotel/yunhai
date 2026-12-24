@@ -10,25 +10,27 @@
 @media(max-width:379px){.yh::after{content:var(--gz)}}
 @media(min-width:900px){[data-season] .utitle::before{content:var(--gz) var(--ge);display:block;margin-bottom:10px;font-size:var(--t-sm);font-weight:500;letter-spacing:.01em;color:var(--fest)}}
 [data-season] .wall::before{content:"";position:absolute;z-index:1;inset:0;background:radial-gradient(90% 55% at 84% -6%,var(--glow),#0000 70%);transition:opacity var(--d-slow)}
-[data-season] .wall::after{content:"";position:absolute;z-index:1;inset:0;opacity:.9;transition:opacity var(--d-slow)}
-.playing .wall::before{opacity:.35}.playing .wall::after{opacity:0}
+/* What moves on the wall is drawn once in .fx (js/themes.js adds it) and then only slid by transform, so it never repaints. */
+.wall .fx{position:absolute;z-index:1;inset:0;overflow:hidden;transition:opacity var(--d-slow)}[data-season] .wall .fx::after{content:"";position:absolute;inset:0;opacity:.9}
+.playing .wall::before{opacity:.35}.playing .wall .fx{opacity:0}
 [data-season] .ymark{outline:1px solid color-mix(in srgb,var(--fest) 50%,#0000);outline-offset:-1px}
 /* small points of light, set out by three grids of different sizes so that no pattern shows */
-[data-season=newyear] .wall::after,[data-season=springfestival] .wall::after,[data-season=winter] .wall::after,[data-season=qixi] .wall::after{--dot:var(--fest);
+[data-season=newyear] .wall .fx,[data-season=springfestival] .wall .fx,[data-season=winter] .wall .fx,[data-season=qixi] .wall .fx{-webkit-mask:linear-gradient(#000 10%,#0000 62%);mask:linear-gradient(#000 10%,#0000 62%)}
+[data-season=newyear] .wall .fx::after,[data-season=springfestival] .wall .fx::after,[data-season=winter] .wall .fx::after,[data-season=qixi] .wall .fx::after{--dot:var(--fest);
   background-image:radial-gradient(circle,var(--dot) 0 1px,#0000 1.7px),radial-gradient(circle,var(--dot) 0 1.4px,#0000 2.1px),radial-gradient(circle,var(--dot) 0 .8px,#0000 1.5px),radial-gradient(circle,var(--dot) 0 1.1px,#0000 1.8px);
-  background-size:311px 397px,419px 523px,233px 349px,547px 431px;background-position:40px 30px,250px 170px,120px 260px,330px 80px;
-  -webkit-mask:linear-gradient(#000 10%,#0000 62%);mask:linear-gradient(#000 10%,#0000 62%)}
+  /* every grid repeats within 720px, the distance of one loop */
+  background-size:311px 360px,419px 720px,233px 240px,547px 360px;background-position:40px 30px,250px 170px,120px 260px,330px 80px}
 
 /* New Year: midnight and champagne. Points of light rise slowly. */
 [data-season=newyear]{--fest:light-dark(#7d5a12,#e9c877);--glow:light-dark(#fff3d24d,#e9c8771f);--gz:"新年快乐";--ge:" · Happy New Year"}
-[data-season=newyear] .wall::after{opacity:.75;animation:t-rise 90s linear infinite}
-@keyframes t-rise{to{background-position:40px -367px,250px -353px,120px -89px,330px -351px}}
+[data-season=newyear] .wall .fx::after{inset:0 0 -720px;opacity:.75;animation:t-rise 140s linear infinite}
+@keyframes t-rise{to{transform:translateY(-720px)}}
 
 /* Spring Festival: red as it already is, gold as a hairline. Flecks of gold leaf come down slowly. */
 [data-season=springfestival]{--fest:light-dark(#8a5a00,#f0c35a);--glow:light-dark(#ffd9c94d,#ff6b5a1f);--gz:"新春快乐";--ge:" · Happy Spring Festival"}
 [data-season=springfestival] .yh::after,[data-season=springfestival] .utitle::before{color:var(--tint)}
-[data-season=springfestival] .wall::after{opacity:.75;animation:t-fall 120s linear infinite}
-@keyframes t-fall{to{background-position:40px 427px,250px 693px,120px 609px,330px 511px}}
+[data-season=springfestival] .wall .fx::after{inset:-720px 0 0;opacity:.75;animation:t-fall 170s linear infinite}
+@keyframes t-fall{to{transform:translateY(720px)}}
 
 /* Lantern Festival: one warm light, breathing. */
 [data-season=lantern]{--fest:light-dark(#8a4a00,#ffb866);--glow:light-dark(#ffcf9a66,#ff9a3c2e);--gz:"元宵节快乐";--ge:" · Lantern Festival"}
@@ -37,17 +39,16 @@
 
 /* Qingming: fine rain, and no greeting beyond the name of the day. */
 [data-season=qingming]{--fest:light-dark(#3f6654,#9fc9b3);--glow:light-dark(#d5eadf66,#7fb39a1a);--gz:"清明";--ge:" · Qingming"}
-[data-season=qingming] .wall::after{opacity:.4;background-image:repeating-linear-gradient(102deg,#0000 0 46px,light-dark(#11121414,#ffffff14) 46px 46.6px,#0000 46.6px 97px);background-size:200% 200%;animation:t-rain 14s linear infinite}
-@keyframes t-rain{to{background-position:-97px 456px}}
+[data-season=qingming] .wall .fx::after{opacity:.4;background-image:repeating-linear-gradient(102deg,#0000 0 46px,light-dark(#11121414,#ffffff14) 46px 46.6px,#0000 46.6px 97px);background-size:200% 200%}
 
 /* Dragon Boat: river green, slow water. */
 [data-season=dragonboat]{--fest:light-dark(#1f6b4f,#7fd6ae);--glow:light-dark(#cfeee066,#3fb88a1f);--gz:"端午安康";--ge:" · Dragon Boat"}
-[data-season=dragonboat] .wall::after{inset:auto -20% 0;height:46%;opacity:.4;background-image:repeating-radial-gradient(140% 60% at 50% 130%,#0000 0 30px,light-dark(#1f6b4f14,#7fd6ae12) 30px 31px,#0000 31px 62px);animation:t-water 16s ease-in-out infinite alternate}
+[data-season=dragonboat] .wall .fx::after{inset:auto -20% 0;height:46%;opacity:.4;background-image:repeating-radial-gradient(140% 60% at 50% 130%,#0000 0 30px,light-dark(#1f6b4f14,#7fd6ae12) 30px 31px,#0000 31px 62px);animation:t-water 16s ease-in-out infinite alternate}
 @keyframes t-water{to{transform:translateX(3%) scaleY(1.06)}}
 
 /* Qixi: a clear night, stars that do not move. */
 [data-season=qixi]{--fest:light-dark(#5a4a8a,#c3b6ff);--glow:light-dark(#e3dcff66,#8f7dff1f);--gz:"七夕快乐";--ge:" · Qixi"}
-[data-season=qixi] .wall::after{opacity:.8;animation:t-twinkle 6s ease-in-out infinite}
+[data-season=qixi] .wall .fx::after{opacity:.8;animation:t-twinkle 6s ease-in-out infinite}
 @keyframes t-twinkle{50%{opacity:.35}}
 
 /* Mid-Autumn: moonlight, wide and pale, breathing slowly. */
@@ -63,8 +64,8 @@
 [data-season=summer]{--fest:light-dark(#1f5f8a,#8cc8f0);--glow:light-dark(#d6ecfb66,#5ab0f014)}
 [data-season=autumn]{--fest:light-dark(#8a4f12,#e8b071);--glow:light-dark(#ffe6c766,#e8a05a17)}
 [data-season=winter]{--fest:light-dark(#4a5f7a,#c9d8ea);--glow:light-dark(#e6f0fb80,#a9c6ea14)}
-[data-season=winter] .wall::after{--dot:light-dark(#ffffff,#ffffffb3);opacity:.5;animation:t-fall 110s linear infinite}
+[data-season=winter] .wall .fx::after{--dot:light-dark(#ffffff,#ffffffb3);inset:-720px 0 0;opacity:.5;animation:t-fall 180s linear infinite}
 [data-season=spring] .ymark,[data-season=summer] .ymark,[data-season=autumn] .ymark,[data-season=winter] .ymark{outline:0}
 
-@media(prefers-reduced-motion:reduce){.wall::before,.wall::after{animation:none!important}}
-[data-calm] .wall::before,[data-calm] .wall::after{animation:none!important}
+@media(prefers-reduced-motion:reduce){.wall::before,.wall .fx::after{animation:none!important}}
+[data-calm] .wall::before,[data-calm] .wall .fx::after{animation:none!important}

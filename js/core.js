@@ -181,7 +181,7 @@ sheet.addEventListener('click', e => { if (e.target === sheet || e.target.closes
 // every sheet is dragged the same way (js/sheet-drag.js): it follows the finger and leaves, or springs back, in one motion
 sheetDrag(sheet, { close: closeSheet });
 
-export function hidePop() { pop.hidden = true; $$('.tok.sel').forEach(x => x.classList.remove('sel')); }
+export function hidePop() { if (pop.hidden) return; pop.hidden = true; $$('.tok.sel').forEach(x => x.classList.remove('sel')); }
 function showPop(el) {
   const t = el.dataset.t, { w, g, main: taught, more } = senseOf(t, el.dataset.p, el.dataset.m == null ? null : +el.dataset.m), host = el.closest('dialog') || document.body;
   // exactly this word is outlined while its bubble is open, and it is said at once

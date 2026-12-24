@@ -90,7 +90,11 @@ export function learn() {
   gauge(); addEventListener('resize', gauge); document.fonts?.ready.then(gauge);
   const linked = CSS.supports('animation-timeline: scroll()'), H = () => parseFloat(root.style.getPropertyValue('--H')) || 0;
   const sink = () => { if (!hm.isConnected) return removeEventListener('scroll', sink); const p = H() ? Math.min(1, scrollY / H()) : 1; if (!linked) root.style.setProperty('--p', p); hm.tabIndex = p === 1 ? 0 : -1; };
-  addEventListener('scroll', sink, { passive: true }); hm.onclick = () => scrollTo({ top: 0, behavior: reduce() ? 'auto' : 'smooth' }); requestAnimationFrame(sink);
+  // Where the browser moves the head by the scroll itself, nothing here runs while the page scrolls: the mark only needs to know when the
+  // large name has left the screen, and an observer tells it. Older browsers get the position once a frame.
+  if (linked && self.IntersectionObserver) { const io = new IntersectionObserver(es => { if (!hm.isConnected) return io.disconnect(); hm.tabIndex = es.at(-1).isIntersecting ? -1 : 0; }); io.observe(yh); hm.tabIndex = -1; }
+  else { let due = 0; addEventListener('scroll', () => { if (!hm.isConnected || due) return; due = requestAnimationFrame(() => { due = 0; sink(); }); }, { passive: true }); requestAnimationFrame(sink); }
+  hm.onclick = () => scrollTo({ top: 0, behavior: reduce() ? 'auto' : 'smooth' });
   // the pills beside it never give way: when a number grows, the name is measured again
   if (self.ResizeObserver) { const ro = new ResizeObserver(fit); $$('.hud .chip').forEach(c => ro.observe(c)); ro.observe($('.hud')); }
   if ($('.nextsec')) $('.nextsec').onclick = () => go(nx.n);
@@ -131,8 +135,9 @@ export function learn() {
   }
   if (jump) {
     jump.onclick = () => { if (here) scrollTo({ top: mid(), behavior: 'smooth' }); else go(u.th); };
-    const look = () => { if (!jump.isConnected) return removeEventListener('scroll', look); const d = here ? here.getBoundingClientRect().top : 9e3; jump.classList.toggle('off', here ? d > -40 && d < innerHeight - 60 : false); jump.classList.toggle('up', here ? d < 0 : u.th < section); };
-    addEventListener('scroll', look, { passive: true }); look();
+    // whether the place you are at is on screen: an observer says so when it changes, nothing is measured while the page scrolls
+    if (here && self.IntersectionObserver) { const io = new IntersectionObserver(es => { if (!jump.isConnected) return io.disconnect(); const e = es.at(-1); jump.classList.toggle('off', e.isIntersecting); jump.classList.toggle('up', !e.isIntersecting && e.boundingClientRect.top < 0); }, { rootMargin: '40px 0px -60px 0px' }); io.observe(here); }
+    else { jump.classList.toggle('off', false); jump.classList.toggle('up', !here && u.th < section); }
   }
   // the section's photographs arrive on their own and develop over the small ones already hanging
   loadTheme(t.n).then(th => { TH[t.n] = th; }).catch(() => {}); if (u && u.th !== t.n && matchMedia('(min-width:1200px)').matches) loadTheme(u.th).catch(() => {});
