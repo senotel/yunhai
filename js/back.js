@@ -43,6 +43,7 @@ export function go(h, how = {}) {
 }
 // A sheet or popup opened on Learn needs E1 under it, and gives it back when it closes.
 function arm() {
+  if (history.state?.yh == null) return;   // a page set through location.hash is on its way: its own hashchange, a moment later, puts the entries in order
   if (idx === 0 && (!ROOT(cur) || layered())) { work(set(0, 'learn')); work(set(1, cur, true)); idx = 1; }
   else if (idx > 0 && ROOT(cur) && !layered()) { work(hop(-idx)); idx = 0; }
 }
