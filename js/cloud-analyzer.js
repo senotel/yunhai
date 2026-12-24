@@ -31,7 +31,8 @@ function sentenceHTML(s, n, many) {
     <div class="ahero"><div>${zline(T.map(t => t.w), T.map(t => t.p), { cls: 'l', mark: marked })}</div>${say(s.text, 'Listen')}</div>
     <h3>Patterns</h3>${s.patterns.length ? `<ul class="apats">${s.patterns.map(p => `<li><h4 lang="zh-CN">${esc(p.name)}</h4><p class="afr" lang="zh-CN">${esc(p.frame)}</p><p>${esc(p.note)}</p><p class="ahere"><span>Here</span><b lang="zh-CN">${p.at.map((i, k) => (k && p.at[k - 1] !== i - 1 ? ' … ' : '') + esc(T[i].w)).join('')}</b></p></li>`).join('')}</ul>` : '<p class="anone">No special pattern here: the words stand in the plain order of who, when, where, does what.</p>'}
     <h3>Structure</h3><div class="astrip">${s.clauses.map(([a, b]) => `<div class="acl">${T.slice(a, b).map((t, k) => blk(t, a + k)).join('')}</div>`).join('')}</div>
-    <h3>Word by word</h3><ul class="nodes wl awords">${T.map(row).join('')}</ul></section>`;
+    <h3>Word by word</h3><ul class="nodes wl awords">${T.map(row).join('')}</ul>
+    <ul class="nodes dlinks"><li><a href="#cloud.pronunciation.${encodeURIComponent(s.text)}"><span><b>How do I say it correctly?</b></span>${icon('right')}</a></li></ul></section>`;
 }
 function page() {
   stop();

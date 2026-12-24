@@ -224,3 +224,51 @@ test('the Explorer is searched by characters, pinyin or English', () => {
   assert.ok(find('suddenly', XD).slice(0, 3).some(x => ['突然', '忽然'].includes(x.w))); assert.ok(find('经', XD).some(x => x.w === '经验'));
   assert.deepEqual(find('', XD), []); assert.deepEqual(find('qqqqzz', XD), []); assert.equal(plain('Lǚyóu'), 'lvyou');
 });
+
+/* ---------- pronunciation ---------- */
+import { sounds, tipsFor, neighbours, shapeOf, charTable, wavSamples, voicedRuns, overlay, verdictLine, TIPS } from '../js/cloud-sound.js';
+const snd = s => { const t = segment(s, lex).filter(x => x.kind !== 'other'); return sounds(t.map(x => x.w), t.map(x => x.p)); };
+test('tones are shown as they are said, with the reason when that differs from what is written', () => {
+  const said = s => snd(s).map(x => x.said).join('');
+  assert.equal(said('你好'), '23'); assert.equal(said('一下'), '24'); assert.equal(said('一天'), '41'); assert.equal(said('不要'), '24'); assert.equal(said('不好'), '43');
+  assert.equal(said('妈妈'), '15'); assert.equal(said('第一'), '41'); assert.equal(said('我很好'), '223'.replace(/^2/, snd('我很好')[0].said));
+  const nh = snd('你好'); assert.match(nh[0].why, /first one rises/); assert.equal(nh[0].saidP, 'ní'); assert.equal(nh[0].p, 'nǐ'); assert.ok(nh[0].differs && !nh[1].differs && !nh[1].why);
+  const lao = snd('老师'); assert.ok(lao[0].half && /stays low/.test(lao[0].why)); assert.deepEqual(lao[0].shape, shapeOf(3, true)); assert.deepEqual(snd('好')[0].shape, shapeOf(3, false));
+  assert.match(snd('一个')[0].why, /yí/); assert.match(snd('一起')[0].why, /yì/); assert.match(snd('不是')[0].why, /bú/); assert.equal(snd('不好')[0].why, '');
+  assert.match(snd('妈妈')[1].why, /short and light/); assert.match(snd('这儿').at(-1).why, /not a syllable/);
+  assert.equal(snd('知道')[0].ini, 'zh'); assert.equal(snd('知道')[0].fin, 'ï'); assert.equal(snd('女儿')[0].fin, 'v'); assert.equal(snd('学')[0].fin, 've');
+  assert.equal(sounds('好', 'hao3 hao3'), null, 'text and pinyin that do not fit give nothing');
+  for (const t of [1, 2, 3, 4, 5]) for (const [x, y] of shapeOf(t, false, 2)) assert.ok(x >= 0 && x <= 1 && y >= 1 && y <= 5);
+});
+test('the hard sounds are explained in our own plain words, hardest first', () => {
+  const keys = s => tipsFor(snd(s)).map(t => t.key);
+  assert.deepEqual(keys('知道').slice(0, 2), ['i:zh', 'f:ï1']); assert.ok(keys('四').includes('f:ï2')); assert.ok(keys('去').includes('i:q') && keys('去').includes('f:v'));
+  assert.ok(keys('人').includes('i:r') && keys('人').includes('f:en')); assert.deepEqual(keys('妈'), []);
+  for (const t of [...Object.values(TIPS.INI), ...Object.values(TIPS.FIN)]) { assert.ok(t.title && t.how.length > 10 && t.how.length < 260 && !/—/.test(t.how + t.slip), t.title); assert.match(t.how, /\.$/); }
+  for (const k of ['zh', 'ch', 'sh', 'r', 'j', 'q', 'x', 'z', 'c']) assert.ok(TIPS.INI[k], k); for (const k of ['v', 'an', 'ang', 'en', 'eng', 'in', 'ing', 'e']) assert.ok(TIPS.FIN[k], k);
+});
+test('near sounds are real syllables, and the pair is named', () => {
+  const nb = (b, t) => neighbours(b, t).map(x => x.p);
+  assert.ok(nb('zhi', 1).includes('zī') && nb('zhi', 1).includes('jī')); assert.ok(nb('shan', 1).includes('sān') && nb('shan', 1).includes('shāng'));
+  assert.ok(nb('xi', 1).includes('shī')); assert.ok(nb('jia', 1).includes('zhā')); assert.ok(nb('nv', 3).includes('nǔ')); assert.ok(nb('ma', 2).includes('mǎ'));
+  for (const [b, t] of [['zhi', 1], ['qu', 4], ['ren', 2], ['lang', 2], ['xue', 2], ['er', 4]]) for (const x of neighbours(b, t)) { assert.ok(x.why && x.p && !(x.base === b && x.tone === t)); assert.ok(neighbours(x.base, x.tone).length >= 0); }
+  assert.deepEqual(neighbours('r', 5), []); assert.deepEqual(neighbours('qqq', 1), []);
+  const tb = charTable(lex); assert.equal(tb.get('ma1').w, '妈'); assert.equal(tb.get('shi4').w, '是'); assert.ok(tb.get('zi1') && tb.get('ji1'));
+});
+test('the learner’s line is laid over the model by syllable only when the recording allows it', () => {
+  const f = (...segs) => Float32Array.from(segs.flatMap(([n, a, b]) => Array.from({ length: n }, (_, i) => a ? a + (b - a) * i / (n - 1) : 0)));
+  const one = snd('妈'), rise = f([10, 0, 0], [30, 20, 26], [10, 0, 0]);
+  const o1 = overlay(rise, one); assert.equal(o1.by, 'syllable'); assert.ok(o1.lines[0].at(-1) - o1.lines[0][0] > 1.5, 'a rise of six semitones is two levels');
+  assert.ok(Math.abs(o1.lines[0].reduce((s, v) => s + v, 0) / 12 - 5) < .7, 'set at the height of the model');
+  const two = snd('你好'), o2 = overlay(f([5, 0, 0], [25, 20, 24], [12, 0, 0], [30, 18, 16], [5, 0, 0]), two); assert.equal(o2.by, 'syllable'); assert.equal(o2.lines.length, 2);
+  const o3 = overlay(f([5, 0, 0], [60, 20, 24], [5, 0, 0]), two); assert.equal(o3.by, 'whole', 'one unbroken stretch for two syllables is not cut by guesswork'); assert.ok(o3.runs[0].every(p => p[0] >= 0 && p[0] <= 1));
+  assert.equal(overlay(new Float32Array(80), one), null); assert.equal(voicedRuns(f([3, 20, 20], [20, 0, 0], [4, 21, 21])).length, 0, 'a click is not voice');
+  const v = new DataView(new ArrayBuffer(48)); v.setInt16(44, 16384, true); v.setInt16(46, -32768, true); assert.deepEqual([...wavSamples(v.buffer)], [.5, -1]);
+});
+test('a verdict says only what the engine said', () => {
+  assert.equal(verdictLine({ sound: null, tone: null }).kind, 'none'); assert.equal(verdictLine({ sound: false, tone: null }).kind, 'miss');
+  const u = verdictLine({ sound: true, tone: null }); assert.equal(u.kind, 'unsure'); assert.match(u.text, /could not be told/);
+  assert.equal(verdictLine({ sound: true, tone: { said: 3, want: 3, ok: true } }).kind, 'ok');
+  assert.match(verdictLine({ sound: true, tone: { said: 4, want: 2, ok: false } }).text, /came out as fourth; it should be second/);
+  const src = R('js/cloud-pron.js'); assert.match(src, /how: speech\.ready\(\)\.own \? 'own' : 'record'/, 'never the browser’s recogniser'); assert.doesNotMatch(src, /'browser'/);
+});

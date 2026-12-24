@@ -1,0 +1,107 @@
+// The dictionary: every HSK word is there at its level, search finds what people type, and every sentence contains its word.
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync, readdirSync, statSync } from 'node:fs';
+import { gzipSync } from 'node:zlib';
+import { LEVELS, credits, ready, search, entry, browse, segment, levelOf, useReader } from '../js/dictionary.js';
+const ROOT = new URL('../', import.meta.url), DIR = new URL('data/dict/', ROOT);
+const text = f => readFileSync(new URL(f, DIR), 'utf8');
+useReader(async f => JSON.parse(text(f)));
+await ready();
+const top = async (q, o) => (await search(q, o)).hits[0]?.w;
+const words = async (q, o) => (await search(q, o)).hits.map(h => h.w);
+
+test('levels carry a count and add up to a whole dictionary', () => {
+  assert.deepEqual(LEVELS.map(l => l.name), ['HSK 1', 'HSK 2', 'HSK 3', 'HSK 4', 'HSK 5', 'HSK 6', 'HSK 7 to 9', 'Beyond HSK']);
+  assert.ok(LEVELS.every(l => l.count > 0));
+  assert.ok(LEVELS.reduce((n, l) => n + l.count, 0) > 170000);
+});
+test('every word of the official HSK list is in the dictionary at its level', async () => {
+  const rows = readFileSync(new URL('content/hsk2026.tsv', ROOT), 'utf8').trim().split('\n').map(l => l.split('\t')).filter(r => /^\d/.test(r[0]));
+  assert.ok(rows.length > 10900, 'rows ' + rows.length);
+  const low = new Map();
+  for (const r of rows) { const n = Math.min(7, parseInt(r[1])), w = r[3].replace(/\d/g, ''); if (!(low.get(w) <= n)) low.set(w, n); }   // 本1, 本2: the list numbers its homographs
+  const miss = [];
+  for (const [w, n] of low) if (await levelOf(w) !== n) miss.push(w + ' ' + n + '/' + await levelOf(w));
+  assert.deepEqual(miss, []);
+});
+test('characters, simplified or traditional', async () => {
+  assert.equal(await top('学习'), '学习'); assert.equal(await top('學習'), '学习');
+  assert.equal((await search('学习')).kind, 'zh');
+  assert.ok((await words('学')).includes('学生'));
+});
+test('pinyin with marks, numbers, spaces or nothing', async () => {
+  for (const q of ['nihao', 'ni hao', 'ni3hao3', 'ni3 hao3', 'nǐ hǎo', 'nǐhǎo', 'NiHao']) assert.equal(await top(q), '你好', q);
+  assert.equal(await top('lǜsè'), '绿色'); assert.equal(await top('lvse'), '绿色');
+  assert.ok(!(await words('mai3')).slice(0, 1).includes('卖')); assert.equal(await top('mài'), '卖');
+});
+test('English, in British or American spelling', async () => {
+  assert.equal(await top('colour'), await top('color'));
+  assert.ok((await words('hospital')).slice(0, 3).includes('医院'));
+  assert.ok((await words('happy')).slice(0, 6).includes('高兴'));
+});
+test('a typing mistake gets near matches, nonsense and an empty field get nothing', async () => {
+  assert.ok((await search('nihoa')).near.some(h => h.w === '你好'));
+  const none = await search(''); assert.deepEqual([none.kind, none.hits.length, none.near.length], ['', 0, 0]);
+  assert.equal((await search('   ')).hits.length, 0);
+  for (const q of ['<b>', '%', '(', '\\', '😀', 'a'.repeat(300)]) assert.ok(Array.isArray((await search(q)).hits), q);
+});
+test('level and limit are kept, and more says how many are left', async () => {
+  const r = await search('to eat', { level: [1, 2], limit: 5 });
+  assert.ok(r.hits.length && r.hits.length <= 5 && r.hits.every(h => h.level <= 2));
+  const a = await search('shi', { limit: 3 }); assert.equal(a.hits.length, 3); assert.ok(a.more > 0);
+});
+test('readings of the same characters stay apart', async () => {
+  const x = await entry('行', 'xíng'), h = await entry('行', 'háng');
+  assert.equal(x.p, 'xíng'); assert.equal(h.p, 'háng'); assert.ok(x.others.some(o => o.p === 'háng'));
+  assert.equal((await entry('學習')).w, '学习'); assert.equal(await entry('没有这个词呀呀'), null);
+});
+test('browse goes through a level without gaps', async () => {
+  for (const l of LEVELS) {
+    const a = await browse(l.n, 0, 20), b = await browse(l.n, 10, 20);
+    assert.equal(a.total, l.count); assert.deepEqual(a.hits.slice(10), b.hits.slice(0, 10)); assert.ok(a.hits.every(h => h.level === l.n));
+  }
+  assert.equal((await browse(1, 999999, 5)).hits.length, 0);
+});
+test('a sentence is cut into words and nothing is lost', async () => {
+  const s = '我昨天在图书馆学习汉语。', r = await segment(s);
+  assert.equal(r.map(x => x.w).join(''), s); assert.ok(r.some(x => x.w === '图书馆'));
+});
+test('entries of HSK 1 to 4: meanings, sentences in the app\'s own shape, and the word in each', async () => {
+  let n = 0;
+  for (const l of [1, 2, 3, 4]) for (const h of (await browse(l, 0, 5000)).hits) {
+    const e = await entry(h.w, h.p), id = h.w + ' ' + h.p;
+    assert.ok(e && e.p === h.p, id); assert.ok(e.senses.length, id + ' has no meaning');
+    assert.equal(new Set(e.senses.map(s => s.g + s.kind)).size, e.senses.length, id + ' repeats a meaning');
+    for (const s of e.senses) {
+      assert.ok(s.g.trim(), id); assert.ok(s.x.length <= 2, id);
+      for (const x of s.x) {
+        n++; assert.equal(x.t.length, x.p.length, id); assert.ok(x.e.trim(), id);
+        assert.ok(['course', 'tatoeba', 'wiktionary', 'own'].includes(x.src), id);
+        if (x.i >= 0) assert.equal(x.t[x.i], h.w, id + ': ' + x.t.join(''));
+        x.t.forEach((w, i) => assert.equal(/[\u3400-\u9fff]/.test(w), !!x.p[i], id + ': ' + x.t.join(' ')));
+      }
+    }
+  }
+  assert.ok(n > 4000, 'sentences ' + n);
+});
+test('our own sentences and meanings are used, and hold no template or empty text', async () => {
+  const own = JSON.parse(readFileSync(new URL('content/dict-own.json', ROOT), 'utf8')), seen = new Set();
+  for (const [k, by] of Object.entries(own)) {
+    const [w, ...p] = k.split(' '), e = await entry(w, p.join(' ')); assert.ok(e, k);
+    for (const [g, xs] of Object.entries(by)) for (const [zh, en] of xs) {
+      assert.ok(zh.includes(w), k + ': ' + zh); assert.match(zh, /[。！？”]$/, zh); assert.match(en, /[.!?"]$/, en); assert.ok(!en.includes('\u2014'), en);
+      assert.ok(!seen.has(k + zh), zh); seen.add(k + zh);
+    }
+  }
+  assert.ok(seen.size > 900);
+});
+test('the first load stays small, and the shards too', () => {
+  const kb = f => gzipSync(text(f)).length / 1024;
+  assert.ok(kb('index.json') + kb('g0.json') < 1500, 'index and g0: ' + (kb('index.json') + kb('g0.json')));
+  let all = 0; for (const f of readdirSync(DIR, { recursive: true })) { const s = statSync(new URL(f, DIR)); if (s.isFile()) { all += s.size; assert.ok(s.size < 3e6, f); } }
+  assert.ok(all < 40e6, 'all ' + all);
+});
+test('the sources are credited', () => {
+  for (const s of ['CC-CEDICT', 'Wiktionary', 'Tatoeba', 'CC BY-SA 4.0', 'Leipzig']) assert.ok(credits.join(' ').includes(s), s);
+});

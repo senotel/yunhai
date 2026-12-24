@@ -12,8 +12,9 @@ import { zline, dialHTML, dial, copy, PUNCT } from './cloud-ui.js';
 import { dictionaryPage } from './cloud-dict.js';
 import { analyzerPage } from './cloud-analyzer.js';
 import { explorerPage } from './cloud-explorer.js';
+import { pronunciationPage } from './cloud-pron.js';
 
-const SUB = { dictionary: dictionaryPage, analyzer: analyzerPage, explorer: explorerPage };   // the other tools
+const SUB = { dictionary: dictionaryPage, analyzer: analyzerPage, explorer: explorerPage, pronunciation: pronunciationPage };   // the other tools
 const mline = id => MODES.find(m => m[0] === id)?.[2] || '';
 const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
 // swap what a box shows so that the new content rises into place
@@ -21,9 +22,10 @@ function swap(el, html) { el.innerHTML = html; if (calm()) return; el.classList.
 
 /* ---------- the hub ---------- */
 const TOOLS = [
-  ['dictionary', '典', 'Dictionary', 'Every word, with examples'],
-  ['explorer', '辨', 'Explorer', 'Near words and how they differ'],
-  ['analyzer', '析', 'Sentence Analyzer', 'Any sentence, word by word and pattern by pattern']
+  ['dictionary', '典', 'Dictionary', 'What does it mean?'],
+  ['explorer', '辨', 'Word Explorer', 'What words are related to it?'],
+  ['pronunciation', '音', 'Pronunciation', 'How do I say it correctly?'],
+  ['analyzer', '析', 'Sentence Analyzer', 'How is this sentence built?']
 ];
 const SHOW = 'eat';   // the line the hub plays with
 function hub() {

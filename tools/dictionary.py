@@ -80,9 +80,10 @@ def british(s):
         w = m[0]; lo = w.lower()
         n = UK.get(lo)
         if lo in ('program', 'programs') and re.search(r'comput|softw|code|debug|script|install|\bapp\b|operating system|to program', s): n = None
+        if lo in ('meter', 'meters') and re.search(r'gauge|electric|gas|water|parking|taxi|instrument|measuring|power|flow|light meter|reader', s): n = None
         if not n:
             k = re.fullmatch(r'([a-z-]{3,})(iz)(e|es|ed|er|ers|ing|ation|ations|ational)', lo)
-            if k and (k[1] + 'ize') not in KEEPZ and k[1] not in ('citi', 'deni', 'cit', 'den', 'bl', 'gl'): n = k[1] + 'is' + k[3]
+            if k and (k[1] + 'ize') not in KEEPZ and k[1] not in ('s', 'pr', 'se', 'resi', 'downs', 'citi', 'deni', 'cit', 'den', 'bl', 'gl'): n = k[1] + 'is' + k[3]
         if not n or w[:1].isupper() and k_name(s, m): return w
         return n.capitalize() if w[:1].isupper() else n
     return re.sub(r"(?<![\w'’])[A-Za-z][A-Za-z-]*[A-Za-z]", one, s).replace('car tire', 'car tyre').replace('tires (', 'tyres (')
@@ -154,16 +155,24 @@ def kind(g):
     if re.match(r'(?:classifier|measure word) ', b): return 'measure'
     if re.match(r'\((?:[^)]*\b)?(?:archaic|old|obsolete|old usage)\b', g): return 'old'
     return ''
+PLAIN = [(re.compile(a), b) for a, b in ((r'\(bound form\)', '(in compounds)'), (r'\(coll\.\)', '(informal)'), (r'\bcoll\. ', 'informal '), (r'\(fig\.\)', '(figurative)'), (r'\(lit\.\)', '(literal)'), (r'\blit\. ', 'literally '), (r'\bfig\. ', 'figuratively '),
+    (r'\(Tw\)', '(Taiwan)'), (r"\bsb's\b", "someone's"), (r'\bsb\b', 'someone'), (r'\bsth\b', 'something'), (r'\babbr\. (?:for|of)\b', 'short for'), (r'\(esp\.\) ?', 'especially '), (r'\besp\. ', 'especially '), (r'\babbr\. to\b', 'short form:'), (r'\betc\.?(?=[ ,;)]|$)', 'etc.'), (r'\bprep\. ', ''), (r'\((?:PRC)\)', '(mainland China)'), (r'\(derog\.\)', '(rude)'), (r'\(loanword\) ?', ''), (r'\(onom\.\)', '(sound)'), (r'\(euph\.\)', '(polite)'), (r'\s*\(loanword\)', ''), (r'\(math\.\)', '(maths)'), (r'(?i)\bchinese chess\b', 'Chinese chess'))]
+SAY = [(re.compile(a), b) for a, b in ((r"\bdriver's license", 'driving licence'), (r'\bmovie theat(?:er|re)', 'cinema'), (r'\bmovies\b', 'films'), (r'\bmovie\b', 'film'), (r'\bsoccer\b', 'football'), (r'\bmath\b', 'maths'), (r'\banymore\b', 'any more'), (r'\bgotten\b', 'got'), (r'\bcell ?phone', 'mobile phone'), (r'\bsubway\b', 'underground'), (r'\belevator\b', 'lift'), (r'\btrash\b', 'rubbish'), (r'\bgarbage\b', 'rubbish'), (r'\bsidewalk\b', 'pavement'), (r'\bcandy\b', 'sweets'), (r'\bfall\b(?= (?:is|and winter))', 'autumn'), (r'\bapartment\b', 'flat'), (r'\ban flat\b', 'a flat'), (r'\bgas station\b', 'petrol station'), (r'\bdollars\b', 'dollars'))]
+def sentence(e):
+    for a, b in SAY: e = a.sub(b, e)
+    return british(e)
 def clean(g, t2s):
     """Traditional|simplified pairs keep the simplified form; numbered pinyin becomes marked; American spelling becomes British."""
     g = re.sub(r'([^\s|(,;"“]*[\u3400-\u9fff〇][^\s|(,;"“]*)[|／]([^\s\[(,;"“|／]*[\u3400-\u9fff][^\s\[(,;"“|／)]*)', r'\2', g)
     g = re.sub(r'([\u3400-\u9fff〇·，]+)', lambda m: t2s(m[1]), g)
+    g = re.sub(r'u ?: ?(?=[1-5n])', 'ü', g)
     g = re.sub(r'\[([^\]]*\d[^\]]*)\]', lambda m: ' (' + join([mark(x) for x in m[1].split()]) + ')', g)
     g = re.sub(r'\s*\(Classifier:[^()]*(?:\([^()]*\)[^()]*)*\)', '', g)
     g = re.sub(r'\bpr\.\s*\(([^)]*)\)', r'pr. \1', re.sub(r'\s*\((?:CL|Classifier):[^()]*(?:\([^()]*\)[^()]*)*\)', '', g)).replace('classifier for', 'measure word for')
     g = g.replace('...', '…').replace(' (as in ', ' (as in ').replace("“", '"').replace("”", '"')
+    for a, b in PLAIN: g = a.sub(b, g)
     return british(re.sub(r'\s+', ' ', g).strip(' ;,.'))
-LABEL = re.compile(r'^\((?:bound form|coll\.|literary|fig\.|lit\.|loanword|dialect|slang|Tw|old|archaic|polite|courteous|derog\.)\)\s*')
+LABEL = re.compile(r'^\((?:in compounds|informal|literary|figurative|literal|dialect|slang|Taiwan|old|archaic|polite|courteous|derog\.)\)\s*')
 
 class Syn:
     """Which short glosses mean the same: they stand side by side in one meaning somewhere in the two dictionaries."""
@@ -216,7 +225,7 @@ def group(items, syn, own):
     for g in items:
         k, verb = keys(g), bool(re.match(r'(?:\([^)]*\)\s*)*to ', g))
         short = len(g) < 34 and not LABEL.match(g) and not kind(g) and '(' not in g and len(k) == 1
-        if short and out and out[-1]['m'] and out[-1]['v'] == verb and len(out[-1]['k']) < 6 and any(syn(a, b) >= (1 if (a, b) in own or (b, a) in own else 2) for a in out[-1]['k'] for b in k):
+        if short and out and out[-1]['m'] and out[-1]['v'] == verb and len(out[-1]['k']) < 6 and any(syn(a, b) or (a, b) in own or (b, a) in own for a in out[-1]['k'] for b in k):
             out[-1]['g'] += '; ' + g; out[-1]['k'] += k
         else: out.append({'g': g, 'k': list(k), 'm': short, 'v': verb})
     return out
@@ -317,6 +326,8 @@ def inventory(D):
         for n, s in enumerate([g] if isinstance(g, str) else g, 1): course[w].append((n, *((None, s) if isinstance(s, str) else s)))
     return dict(E=E, by=by, freq=freq, ch=ch, t2s=t2s, syn=syn, course=course, miss=miss, G=G)
 
+BARE = set('to a an the be or and'.split())
+def bare(g): return {re.sub(r'(?:ing|ed|s|e)$', '', w) for w in re.findall(r'[a-z]+', g.lower())} - BARE
 def assemble(x, I):
     """The meanings of one entry, best first: the course's own words for them, then CC-CEDICT, then what only Wiktionary has."""
     t2s, syn = I['t2s'], I['syn']; own = set()
@@ -333,7 +344,7 @@ def assemble(x, I):
     for o, ss in x['wk']:
         for s in ss:
             g = clean(s['g'][-1], t2s); k = keys(g)
-            if not g: continue
+            if not g or out and re.match(r'(?:Used |Classifier|Particle|Indicat|A (?:verbal|light)|Referring|Sentence-final|Indefinite|Lenition|synonym of|Suffix|With object|used (?:to|with|before|after)|indicat)', g): continue
             old = bool(set(s['t']) & OLD); kd = kind(g) or ('old' if old else '')
             ex = []
             for zh, ro, en, tg in s['x']:
@@ -345,10 +356,13 @@ def assemble(x, I):
             if out and (extra >= 4 or not any(z[-1] in ENDS and len(z) > 4 for z, _, _ in ex)): continue   # a further meaning needs a sentence to show for it
             extra += bool(out); out.append({'g': g, 'k': k, 'kind': kd, 't': o['w'], 'x': ex, 'wn': True, 'w': True})
     # the course's senses
-    mine = [(n, g) for n, r, g in I['course'].get(x['w'], []) if (r and cut(r, len(x['w'])) and same(x['k'], cut(r, len(x['w'])), x['w'])) or (not r and x is I['main'][x['w']])]
+    def home(r):   # the entry that has this reading
+        k = cut(r, len(x['w'])) or cut(r); y = max(I['by'][x['w']], key=lambda y: same(y['k'], k or (), x['w']))
+        return y if same(y['k'], k or (), x['w']) else None
+    mine = [(n, g) for n, r, g in I['course'].get(x['w'], []) if (home(r) if r else I['main'][x['w']]) is x]
     first = []
     for n, g in mine:
-        g = british(g); q = {'g': g, 'k': keys(g), 'kind': '', 't': trads[0], 'x': [], 'n': n}
+        g = british(re.sub(r'\besp\. ', 'especially ', re.sub(r'\bsth\b\.?', 'something', re.sub(r'\bsb\b\.?', 'someone', g)))); q = {'g': g, 'k': keys(g), 'kind': '', 't': trads[0], 'x': [], 'n': n}
         if q['g'].startswith('measure word'): q['kind'] = 'measure'
         if kind(g) == 'surname': q['kind'] = 'surname'
         for y in [y for y in out if y['kind'] in ('', 'measure', 'old', 'surname') and (near(y['k'], q['k']) or q['kind'] in ('measure', 'surname') and y['kind'] == q['kind'] or y['kind'] == '' and alike(q, y['g'], y['k'], syn))]:
@@ -357,15 +371,18 @@ def assemble(x, I):
         first.append(q)
     out = first + sorted(out, key=lambda q: RANK[q['kind']])
     fix = I['fix'].get(x['w'] + ' ' + x['p'])
-    if fix:   # our own order and wording; each takes over the examples of the meaning it replaces
-        new = []
+    if fix == [] and not first: fix = [out[0]['g'] + (' #' + out[0]['kind'] if out and out[0]['kind'] else '')] if out else None
+    if fix is not None:   # our own choice of the further meanings; each takes over the examples of the ones it replaces
+        rest = out[len(first):]; out = list(first)
         for f in fix:
-            g, _, kd = f.partition(' #'); k = keys(g); hit = [q for q in out if near(q['k'], k)]
-            q = {'g': g, 'k': k, 'kind': kd or kind(g), 't': hit[0]['t'] if hit else trads[0], 'x': sum((h['x'] for h in hit), []), 'fix': True}
-            if any('n' in h for h in hit): q['n'] = next(h['n'] for h in hit if 'n' in h)
-            for h in hit: out.remove(h)
-            new.append(q)
-        out = new + [q for q in out if q['kind'] == 'surname']
+            g, _, kd = f.partition(' #')
+            same_ = next((q for q in first if bare(g) <= bare(q['g'])), None)   # the course already says this
+            if same_: I['alias'][(x['w'] + ' ' + x['p'], g)] = same_['g']; continue
+            k = keys(g); hit = [q for q in rest if near(q['k'], k) or alike(q, g, k, syn)]
+            out.append({'g': g, 'k': k, 'kind': kd or kind(g), 't': hit[0]['t'] if hit else trads[0], 'x': sum((h['x'] for h in hit), []), 'fix': True})
+            for h in hit: rest.remove(h)
+        x['fixed'] = True
+    elif first: out = [q for q in out if not re.fullmatch(r'\([^()]*(?:\([^()]*\)[^()]*)*\)', q['g'])]   # a remark in brackets says less than the course's own words
     if x['lv'] < 8 and any(q['kind'] in ('', 'measure') for q in out): out = [q for q in out if q['kind'] not in ('variant', 'note') or not (re.search(r'(?:variant|form) of ' + x['w'], q['g']) or q['g'].startswith('used in') or 'pr.' in q['g'])]
     if not out and I['G'].get(x['w']): out = [{'g': british(I['G'][x['w']]), 'k': keys(I['G'][x['w']]), 'kind': '', 't': x['raw'][0][0], 'x': []}]
     x['senses'] = out
@@ -390,9 +407,9 @@ def order(I):
 # ---------- sentences ----------
 ENDS = '。！？'
 PUNCT = re.compile(r'^[^\w\s]+$')
-BAD_ZH = re.compile('杀|尸|妓|强奸|性交|自杀|操你|他妈的|婊|屎|尿|屁|纳粹|希特勒|毒品|吸毒|做爱|裸|乳|阴茎|处女|堕胎|共产党|法轮|台独|西藏|恐怖|炸弹|枪|上帝|耶稣|真主|穆斯林|犹太|黑鬼|白痴|去死|该死|贱|奴隶|怀孕|避孕|世界语|战争|监狱|谋杀|血|傻瓜|笨蛋|胖子|丑|胸部|色情|同性恋|酒鬼|醉|离婚|癌|葬')
-OTHER = re.compile('[侬勿伊嘅佢冇咗唔啲嚟睇俾喺咁乜嘢哋阮恁毋啥]')   # Cantonese, Wu and the like
-BAD_EN = re.compile(r'\b(?:kill|murder|sex|suicide|rape|bitch|shit|fuck|damn|hell|naked|nazi|hitler|jew|muslim|god|jesus|gay|bomb|gun|corpse|penis|breasts?|idiot|stupid|dumb|esperanto|dead|virgin|ass|piss|slut|whore|drunk)\b', re.I)
+BAD_ZH = re.compile('甚|鸡巴|射了|大麻|计画|着名|名子|髪|鉄|味口|瓦斯|义大利|结他|他妈|计程|脚踏车|电脑程式|罪|杀|尸|妓|强奸|性交|自杀|操你|他妈的|婊|屎|尿|屁|纳粹|希特勒|毒品|吸毒|做爱|裸|乳|阴茎|处女|堕胎|共产党|法轮|台独|西藏|恐怖|炸弹|枪|上帝|耶稣|真主|穆斯林|犹太|黑鬼|白痴|去死|该死|贱|奴隶|怀孕|避孕|世界语|战争|监狱|谋杀|血|傻瓜|笨蛋|胖子|丑|胸部|色情|同性恋|酒鬼|醉|离婚|癌|葬')
+OTHER = re.compile('㗎|㨴|嗰|㖞|啩|而家|噉|呢[个块只]|仲系|真系|喇。|畀|揸|阻住|噇|日落雨|水喉|找返|𣬠|[侬勿伊嘅佢冇咗唔啲嚟睇俾喺咁乜嘢哋阮恁毋啥]')   # Cantonese, Wu and the like
+BAD_EN = re.compile(r'\b(?:kill|murder|sex|suicide|rape|bitch|shit|fuck|damn|hell|naked|nazi|hitler|jew|muslim|god|jesus|gay|bomb|gun|corpse|penis|breasts?|idiot|stupid|dumb|esperanto|dead|virgin|ass|piss|slut|whore|drunk|sociopaths?|reactor|exploded?)\b|\b(?:fuck|shit|rape|kill|murder|sex)', re.I)
 class Sent:
     __slots__ = 't p e src m st lv ro'.split()
 def sentences(I, D):
@@ -402,7 +419,7 @@ def sentences(I, D):
     out, texts = [], set()
     def add(t, e, src, p=None, m=None, ro=None):
         s = Sent(); s.t, s.p, s.e, s.src, s.m, s.ro = t, p, e, src, m, ro
-        s.st = frozenset(stems(e)); out.append(s); texts.add(''.join(t)); return s
+        out.append(s); texts.add(''.join(t)); return s
     # the course: every sentence with its reading and English, except the answers that are there to be wrong
     def walk(o, key=''):
         if isinstance(o, dict):
@@ -444,7 +461,7 @@ def sentences(I, D):
             if len(c) > 1:
                 r = (RD.rule(t, i) if len(w) == 1 and w not in RD.ALWAYS else None) or join(here)
                 c.sort(key=lambda x: x != r)
-            p.append(c if ro else c[0] if c else join(here))
+            p.append(c if ro and c else c[0] if c else join(here))
         if not ro: return p
         # Wiktionary writes the reading of the whole sentence: take the readings that spell it
         goal = [ch for ch in unicodedata.normalize('NFC', ro.lower()) if ch.isalpha()]; sol = []
@@ -462,10 +479,14 @@ def sentences(I, D):
     for key, ms in (json.load(open(ownp, encoding='utf-8')) if os.path.exists(ownp) else {}).items():
         for g, xs in ms.items():
             for zh, en in xs:
-                t = re.findall(r'[，。！？；：、“”…—《》]+|[^\s，。！？；：、“”…—《》]+', zh); w, p = key.split(' ', 1); s = add(t, en, 'own', pinyin(t))
-                for i, a in enumerate(t):
-                    if a == w: s.p[i] = seen[w].most_common(1)[0][0] if len(seen[w]) == 1 and plain(p) == plain(next(iter(seen[w]))) else p.split(' ')[0] if len(w) == 1 else p
-                I['own'].setdefault((key, g), []).append(s); s.lv = []
+                w, p = key.split(' ', 1); t = zh.split(' ') if ' ' in zh else []   # with spaces we say ourselves where the words end
+                for z in [] if t else re.findall(r'[，。！？；：、“”…—《》]|[^，。！？；：、“”…—《》]+', zh): t += [z] if PUNCT.match(z) else segment(z)
+                s = add(t, [british(en)], 'own'); retoken(s, w); s.p = pinyin(s.t)
+                for i, a in enumerate(s.t):
+                    if a == w and len({plain(y['p']) + str(y['k']) for y in by.get(w, ())}) > 1: s.p[i] = p.split(' ')[0] if len(w) == 1 else p
+                if g[0] == '*':   # the n-th of the course's own meanings
+                    x = next((x for x in by.get(w, ()) if x['p'] == p), None); c = [q['g'] for q in x['senses'] if 'n' in q] if x else []; g = c[int(g[1:]) - 1] if int(g[1:]) <= len(c) else g
+                g = I['alias'].get((key, g), g); I['own'].setdefault((key, g), []).append(s); s.lv = []
     # Tatoeba
     en = collections.defaultdict(list); src = {}
     for i, z, e in json.load(open(D + '/tatoeba/pairs.json', encoding='utf-8')):
@@ -474,7 +495,7 @@ def sentences(I, D):
         if e not in en[z]: en[z].append(e)
     for z in sorted(en):
         if z in texts: continue
-        s = Sent(); s.t, s.p, s.e, s.src, s.m, s.ro = segment(z), None, [british(e) for e in en[z]], 'tatoeba', None, None; s.st = None; out.append(s)
+        s = Sent(); s.t, s.p, s.e, s.src, s.m, s.ro = segment(z), None, [sentence(e) for e in en[z]], 'tatoeba', None, None; s.st = None; out.append(s)
     for s in out:
         s.lv = sorted((lv1(w) for w in s.t if CJK.search(w)), reverse=True)
         if isinstance(s.e, str): s.e = [s.e]
@@ -532,26 +553,31 @@ def match(I):
                     q = next((q for q in own if q['n'] == m), None) if m else own[0] if I['usual'](w, p) == own[0]['n'] or len(own) == 1 else next((q for q in own if q['n'] == I['usual'](w, p)), None)
                 elif alone: q = live[0][1]
                 else: h = [q for y, q in live if y is x and says(s, q, w, I, q is xs[0]['senses'][0]) is not None]; q = h[0] if len(h) == 1 else None
-                if q: q['n_use'] += 1; cand[id(q)].append((0, 0, quality(s, x), j, 0))
+                if q and w + ' ' + ''.join(s.t) not in I['bad']: q['n_use'] += 1; cand[id(q)].append((0, 0, quality(s, x), j, 0))
                 continue
-            h = [(x, q, i) for x, q in live for i in [says(s, q, w, I, q is xs[0]['senses'][0])] if i is not None]
-            if len(h) == 1 and (len(live) > 1 or alone or h[0][1]['k']):
-                x, q, i = h[0]; q['n_use'] += 1; cand[id(q)].append((2, 0, quality(s, x), j, i))
+            h = [(x, q, i) for x, q in live if w + ' ' + x['p'] + ' ' + q['g'] not in I['shy'] for i in [says(s, q, w, I, q is xs[0]['senses'][0])] if i is not None]
+            if len(h) == 1:
+                x, q, i = h[0]; q['n_use'] += 1
+                if w + ' ' + ''.join(s.t) in I['bad']: continue
+                cand[id(q)].append((2, 0, quality(s, x), j, i))
             elif not h and alone: x, q = live[0]; cand[id(q)].append((2, 1, quality(s, x) + 2, j, 0))
-        for x in multi:   # what the sentences show about how common the meanings are
+        for x in (x for x in multi if not x.get('fixed')):   # what the sentences show about how common the meanings are
             fixed = [q for q in x['senses'] if 'n' in q or 'fix' in q]
             rest = [q for q in x['senses'] if q not in fixed]
             if max((q['n_use'] for q in rest), default=0) >= 5: rest.sort(key=lambda q: (RANK[q['kind']], -(q['n_use'] + 1).bit_length()))
             if not fixed or any('fix' in q for q in fixed): x['senses'] = fixed + rest
-            else: x['senses'] = sorted(fixed, key=lambda q: 0) + rest
+            elif not x.get('fixed'): x['senses'] = fixed + rest
         for x in xs:
             for q in x['senses']:
                 c = cand.get(id(q), [])
                 for zh, ro, en in q['x']:
                     z = I['ptext'](zh)
-                    if not 5 <= len(z) <= 26 or z[-1] not in ENDS or not all(CJK.match(a) or a in '，。！？、' for a in z) or BAD_ZH.search(z) or OTHER.search(z) or BAD_EN.search(en): continue
+                    if not 5 <= len(z) <= 26 or z[-1] not in ENDS or not all(CJK.match(a) or a in '，。！？、' for a in z) or BAD_ZH.search(z) or OTHER.search(z) or BAD_EN.search(en) or w + ' ' + z in I['bad']: continue
+                    en = re.sub(r'\s*(?:\((?!s\))[^()]*\)|\[[^\]]*\])', '', en).strip()   # an editor's remark, not part of the translation
+                    if not en or re.search(r'\w[.!?]? ?/ ?\w', en): continue
+                    if en[-1:].isalpha(): en += '.'
                     if z not in memo:
-                        s = Sent(); s.t = I['segment'](z); s.p = None; s.e = [british(re.sub(r'\s*\[(?:lit|from)[^\]]*\]', '', en))]; s.src, s.m, s.ro = 'wiktionary', None, ro; s.st = []
+                        s = Sent(); s.t = I['segment'](z); s.p = None; s.e = [sentence(re.sub(r'\s*\[(?:lit|from)[^\]]*\]', '', en))]; s.src, s.m, s.ro = 'wiktionary', None, ro; s.st = []
                         s.lv = sorted((min((y['lv'] for y in I['by'].get(a, ())), default=9) for a in s.t if CJK.search(a)), reverse=True); S.append(s); memo[z] = len(S) - 1
                     s = S[memo[z]]
                     if w not in s.t: retoken(s, w)
@@ -563,13 +589,13 @@ def match(I):
             for q in x['senses']:
                 ln = []; key = x['w'] + ' ' + x['p']
                 pool = [(s, 0) for s in I['own'].get((key, q['g']), [])]
-                block = I['block'].get(key, ())
-                pool += [(S[c[3]], c[4]) for c in q.pop('c', []) if ''.join(S[c[3]].t) not in block]
+                pool += [(S[c[3]], c[4]) for c in q.pop('c', [])]
                 for s, e in pool:
                     if len(ln) == 2: break
                     a = set(s.t); z = ''.join(s.t)
                     if ln and (len(a & set(ln[0][0].t)) / len(a | set(ln[0][0].t)) > .6 or s.e[e] == ln[0][0].e[ln[0][1]]): continue
                     if s.p is None: s.p = I['pinyin'](s.t, s.ro)
+                    if any(CJK.search(a) and (not b or CJK.search(b)) for a, b in zip(s.t, s.p)): continue   # a character nobody can read out
                     if s.src == 'tatoeba' and not agree(s, w, x): continue
                     ln.append((s, e))
                 # course sentences are easier company than a long one: shortest first
@@ -612,7 +638,7 @@ def short(x):
     """One line for a list of results: the first meanings, without the asides."""
     qs = [q for q in x['senses'] if q['kind'] in ('', 'measure')] or x['senses']; out = ''
     for q in qs[:3]:
-        g = re.sub(r'\s*\([^()]{18,}\)', '', q['g']).strip() or q['g']; g = re.sub(r'^\(bound form\) ', '', g)
+        g = re.sub(r'\s*\([^()]{18,}\)', '', q['g']).strip() or q['g']; g = re.sub(r'^\(in compounds\) ', '', g)
         if len(g) > 60: g = g[:60].rsplit(' ', 1)[0].rstrip(',;(') + '…'
         if out and len(out) + len(g) > 60: break
         out += ('; ' if out else '') + g
@@ -693,13 +719,16 @@ def report(L):
 def build(D):
     I = inventory(D); I['main'] = {}
     cor = os.path.join(ROOT, 'content/dict-senses.json'); C = json.load(open(cor, encoding='utf-8')) if os.path.exists(cor) else {}
-    I['fix'], I['block'] = C.get('senses', {}), C.get('not', {})
+    I['alias'] = {}; I['shy'] = set(C.get('noTatoeba', [])); I['bad'] = {f'{w} {z}' for w, zs in C.get('wrong', {}).items() for z in zs}; I['fix'] = {k: [british(g) for g in v] for k, v in C.get('senses', {}).items()}
     W = I['course']
     def usual(t, p): return next((n for n, r, _ in W[t] if r in (None, p)), 1)
     I['usual'] = usual
     L = order(I)
     for x in L: assemble(x, I)
     sentences(I, D); match(I)
+    have = {(x['w'] + ' ' + x['p'], q['g']) for x in L for q in x['senses']}; ks = {k for k, _ in have}
+    lost = [k for k in I['fix'] if k not in ks] + [k for k in I['own'] if k not in have]
+    if lost: print('written by us but matching no entry or meaning:', lost)
     return I, L
 if __name__ == '__main__':
     a = sys.argv[1:]

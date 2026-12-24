@@ -49,3 +49,13 @@ This favours fewer pairs over doubtful ones; a sample of the result was read, no
 
 A pattern is reported only when its words are present in the right order. Where the words do not decide, nothing is said.
 Every pattern has a sentence in the tests that must show it, and there are sentences that must not.
+
+## Pronunciation
+
+`#cloud.pronunciation` and `#cloud.pronunciation.<text>`: `js/cloud-sound.js` (engine) and `js/cloud-pron.js` (page).
+Syllables and spoken tones come from the speaking engine's own `js/speech-text.js`, so the page and the listener agree.
+The notes on how to make each sound, and the reasons given for tone changes, are written for Yunhai.
+Recording uses `listen()` from `js/speech.js` with `how: 'own'` when the listening model is on the device and `how: 'record'`
+otherwise. The browser's recogniser, which sends sound away, is never used here. The learner's tone line is drawn from the
+recording with `pitch()` from `js/speech-dsp.js`; it is cut by syllable only when the recording falls into as many voiced
+stretches as there are syllables, and shown whole otherwise.
