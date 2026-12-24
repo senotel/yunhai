@@ -12,9 +12,10 @@ export const MODEL = '@cf/qwen/qwen3-30b-a3b-fp8';
 export const PLAN = { free: { check: { once: 300, day: 1000 }, translate: { once: 500, day: 3000 } }, paid: { check: { once: 2000, day: Infinity }, translate: { once: 5000, day: Infinity } } };
 const HAN = /[\u3400-\u9fff]/, len = s => [...s].length, tidy = s => String(s ?? '').normalize('NFC').replace(/\s+/g, ' ').trim(), bare = s => s.replace(/[\s，。！？、；：“”‘’（）…,.!?;:'"()]/g, '');
 
+// the eight modes of the app (js/cloud-model.js)
 export const MODES = {
-  natural: 'the most fluent Chinese a native speaker would use', conversational: 'everyday speech between people who know each other', casual: 'relaxed talk with close friends, never rude', polite: 'courteous, with 您 where it fits', formal: 'official or written style',
-  business: 'clear workplace Chinese', literary: 'elegant written Chinese', simple: 'only common words a learner at HSK 4 knows, in short sentences' };
+  natural: 'the most fluent Chinese a native speaker would use', conversational: 'everyday spoken Chinese, how people really talk', casual: 'relaxed talk with close friends, never rude', formal: 'polite and well structured, with 您 where it fits',
+  academic: 'scholarly writing for essays and reports', business: 'clear workplace Chinese for meetings and proposals', technical: 'exact terms for science, technology and finance', creative: 'expressive language for stories and descriptions' };
 const CHECK = `You check Chinese written by a learner. Reply with JSON only:
 {"better": string, "en": string, "changes": [{"from": string, "to": string, "why": string}]}
 Rules:

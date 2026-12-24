@@ -56,6 +56,7 @@ function onBack() {
   const at = /^discover\.make\.(\d)$/.exec(key); if (at) return +at[1] > 1 ? 'discover.make.' + (at[1] - 1) : 'discover';   // designing: one step back, nothing lost
   if (page === 'discover' && key !== page) return 'discover';
   if (page === 'tools') return key.split('.').length > 2 ? key.split('.').slice(0, -1).join('.') : 'cloud';
+  if (key.startsWith('cloud.analyzer.')) return 'cloud.check';   // a checked sentence taken apart
   if ((page === 'cloud' || page === 'progress') && key !== page) return key.split('.').slice(0, -1).join('.');   // cloud.explorer.<word>, cloud.explorer, cloud
   if (page === 'settings' && key !== 'settings') return key === 'settings.licences' ? 'settings.more' : 'settings';
   return UP[page] || (page === 'streak' || page === 'xp' ? (tab === 'learn' ? 'learn' : tab) : 'learn');

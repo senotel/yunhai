@@ -34,9 +34,10 @@ function sentenceHTML(s, n, many) {
     <h3>Word by word</h3><ul class="nodes wl awords">${T.map(row).join('')}</ul>
     <ul class="nodes dlinks"><li><a href="#cloud.pronunciation.${encodeURIComponent(s.text)}"><span><b>How do I say it correctly?</b></span>${icon('right')}</a></li></ul></section>`;
 }
-function page() {
+function page(rest = '') {
+  if (rest) { let t = rest; try { t = decodeURIComponent(rest); } catch { /* as it came */ } A.text = t.slice(0, 400); }
   stop();
-  main.innerHTML = `<div class="page subp cl tin can">${top('Sentence Analyzer', { back: '#cloud' })}
+  main.innerHTML = `<div class="page subp cl tin can">${top('Sentence Analyzer', { back: rest ? '#cloud.check' : '#cloud' })}
     <div class="cin0"><label class="cfield"><span class="vh">Chinese to analyze</span><textarea id="ain" rows="2" maxlength="400" lang="zh-CN" placeholder="Paste a Chinese sentence" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go">${esc(A.text)}</textarea></label><button class="ib cclr" aria-label="Clear" hidden>${icon('x')}</button></div>
     <div class="ctry"><span>Try</span><div class="ctryrow">${TRY.map((t, i) => `<button data-try="${i}" lang="zh-CN">${esc(t.slice(0, 9))}…</button>`).join('')}</div></div>
     <div class="aout" aria-live="polite"></div>

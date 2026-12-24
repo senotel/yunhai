@@ -3,7 +3,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
-import { MODES, LANGS, translate, match, near, norm, config } from '../js/cloud-model.js';
+import { MODES, LANGS, translate, match, near, norm } from '../js/cloud-model.js';
+import { SERVER, open as online, left, ONCE, added, marked } from '../js/cloud-server.js';
+import { MODES as HOW, PLAN } from '../server/worker.js';
 import { parseLex, levelName } from '../js/cloud-lex.js';
 import { segment, analyze, patterns, PATTERNS } from '../js/cloud-analyze.js';
 import { make } from '../js/cloud-dictfb.js';
@@ -58,15 +60,22 @@ test('free text is never faked: it gets a short, positive line and the ready exa
   assert.equal((await translate({ text: 'hello', to: 'fr' }, { examples: EX.examples })).reason, 'language');
   assert.equal(match('', EX.examples), null); assert.equal(norm('It’s  RAINING — heavily, outside!'), "it's raining heavily outside");
 });
-test('the seam for a server: one endpoint, one shape', async () => {
-  let sent = null; config.endpoint = 'https://example.invalid/translate';
-  const fetch = async (u, o) => { sent = [u, JSON.parse(o.body)]; return { ok: true, json: async () => ({ t: ['你好', '。'], p: ['nǐhǎo', ''], note: 'A greeting.' }) }; };
-  const r = await translate({ text: 'Hello there', mode: 'formal' }, { examples: EX.examples, fetch });
-  assert.deepEqual(sent, ['https://example.invalid/translate', { text: 'Hello there', mode: 'formal', from: 'en', to: 'zh' }]);
-  assert.deepEqual([r.ok, r.source, r.zh, r.note], [true, 'server', '你好。', 'A greeting.']);
-  const bad = await translate({ text: 'Hello there' }, { examples: EX.examples, fetch: async () => ({ ok: false, status: 500 }) }); assert.equal(bad.reason, 'offline');
-  const ex = await translate({ text: 'I miss my hometown.' }, { examples: EX.examples, fetch: async () => { throw new Error('no'); } }); assert.equal(ex.source, 'example', 'examples answer without the network');
-  config.endpoint = '';
+test('the seam for a server: one address, plain Chinese back, words and readings added here', async () => {
+  let sent = null; SERVER.at = 'https://example.invalid';
+  const fetch = async (u, o) => { sent = [u, JSON.parse(o.body)]; return { json: async () => ({ ok: true, zh: '你好。', note: 'A greeting.', left: 2989 }) }; }, o = { examples: EX.examples, lex };
+  const r = await translate({ text: 'Hello there', mode: 'formal' }, { ...o, fetch });
+  assert.equal(sent[0], 'https://example.invalid/translate'); assert.deepEqual([sent[1].text, sent[1].mode], ['Hello there', 'formal']); assert.match(sent[1].id, /^[0-9a-f]{24}$/); assert.ok(!('plan' in sent[1]));
+  assert.deepEqual([r.ok, r.source, r.zh, r.note, r.t.length === r.p.length], [true, 'server', '你好。', 'A greeting.', true]); assert.equal(left('translate'), 2989);
+  assert.equal((await translate({ text: 'Hello there' }, { ...o, fetch: async () => { throw new Error('no'); } })).reason, 'offline');
+  const lim = await translate({ text: 'Hello there' }, { ...o, fetch: async () => ({ json: async () => ({ ok: false, reason: 'limit', left: 0 }) }) }); assert.equal(lim.reason, 'limit'); assert.match(lim.message, /tomorrow/);
+  assert.equal((await translate({ text: 'I miss my hometown.' }, { ...o, fetch: async () => { throw new Error('no'); } })).source, 'example', 'examples answer without the network');
+  SERVER.at = ''; assert.equal(online(), false);
+});
+test('Writing Check marks only the words that hold a change, and server and app agree on modes and limits', () => {
+  assert.deepEqual(marked('我昨天去了看望姥姥。', '我昨天去看望了姥姥。', ['我', '昨天', '去', '看望', '了', '姥姥', '。']), [4]);
+  assert.deepEqual(marked('你好', '你好', ['你好']), []); assert.deepEqual([...added('', '好')], [0]);
+  assert.deepEqual(Object.keys(HOW), MODES.map(m => m[0])); for (const k of ['check', 'translate']) assert.equal(ONCE[k], PLAN.free[k].once);
+  assert.equal(SERVER.at, '', 'the page opens only when a server that passed its exam is set here: then change this line');
 });
 
 /* ---------- what is remembered ---------- */

@@ -2,12 +2,11 @@
 //
 // TODAY   the answer comes from worked examples written by hand (data/cloud-examples.json): each English line in all eight modes,
 //         with pinyin and a note on what changed and why. Anything else gets an honest "opens soon", never a made-up line.
-// LATER   set config.endpoint to the server. translate() then POSTs { text, mode, from, to } and expects
-//         { t: string[], p: string[], note: string, meaning?: { ask, options: [{ id, label, zh }], sense } | { alt, zh } }
-//         (words, their pinyin with '' for punctuation, why this wording, and only where the line can mean more than one thing: what
-//         else it may mean). One mode is asked for at a time, and only when it is chosen; `sense` carries the meaning the learner picked.
-//         Nothing else in the app needs to change. The examples stay as the instant, offline answers.
-export const config = { endpoint: '', timeout: 20000 };
+// LATER   once js/cloud-server.js has the server's address, any other line is asked for there: one mode at a time, and only when it
+//         is chosen. The examples stay as the instant, offline answers.
+import { loadLex } from './cloud-lex.js';
+import { analyze } from './cloud-analyze.js';
+import { open as online, post } from './cloud-server.js';
 export const MODES = [
   ['natural', 'Natural', 'The most fluent, native-sounding Chinese'],
   ['conversational', 'Conversational', 'Everyday spoken Chinese, how people really talk'],
@@ -46,7 +45,7 @@ const shape = (text, mode, r, extra) => ({ ok: true, text, mode, t: r.t, p: r.p,
 
 // -> { ok: true, text, mode, t, p, zh, note, source: 'example' | 'server', id }
 //    { ok: false, reason: 'empty' | 'soon' | 'language' | 'offline', message, near: example[] }
-export async function translate({ text, mode = 'natural', from = 'en', to = 'zh', sense = '' }, { examples, fetch: f = globalThis.fetch } = {}) {
+export async function translate({ text, mode = 'natural', from = 'en', to = 'zh', sense = '' }, { examples, lex, fetch: f = globalThis.fetch } = {}) {
   text = String(text || '').trim();
   if (!MODES.some(m => m[0] === mode)) mode = 'natural';
   if (!text) return { ok: false, reason: 'empty', message: '', near: [] };
@@ -56,16 +55,12 @@ export async function translate({ text, mode = 'natural', from = 'en', to = 'zh'
     const S = hit.senses, one = S && (S.list.find(x => x.id === sense) || S.list[0]);
     return shape(text, mode, (one || hit).m[mode], { source: 'example', id: hit.id, ...(one ? { sense: one.id, meaning: { ask: S.ask, options: S.list.map(x => ({ id: x.id, label: x.label, zh: x.m[mode].t.join('') })) } } : hit.alt ? { meaning: { alt: hit.alt.n, zh: hit.alt.t.join(''), t: hit.alt.t, p: hit.alt.p } } : {}) });
   }
-  if (config.endpoint) {
-    try {
-      const ctl = new AbortController(), timer = setTimeout(() => ctl.abort(), config.timeout);
-      const r = await f(config.endpoint, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ text, mode, from, to, ...(sense ? { sense } : {}) }), signal: ctl.signal });
-      clearTimeout(timer);
-      if (!r.ok) throw new Error('translate ' + r.status);
-      const d = await r.json();
-      if (!Array.isArray(d.t) || !Array.isArray(d.p) || d.t.length !== d.p.length) throw new Error('translate: bad answer');
-      return shape(text, mode, d, { source: 'server', id: '' });
-    } catch { return { ok: false, reason: 'offline', message: 'The translator did not answer. Check your connection and try again.', near: near(text, all) }; }
+  if (online()) {
+    const r = await post('translate', { text, mode }, f);
+    if (!r.ok) return { ok: false, reason: r.reason, message: r.message, near: near(text, all) };
+    // the server sends plain Chinese; its words and readings come from the word list on the device
+    const T = analyze(r.zh, lex || await loadLex(), { max: 9000 }).sentences.flatMap(s => s.tokens);
+    return shape(text, mode, { t: T.map(t => t.w), p: T.map(t => t.p || ''), note: r.note }, { source: 'server', id: '' });
   }
   return { ok: false, reason: 'soon', message: 'Free translation opens soon. These lines are ready in all eight modes.', near: near(text, all) };
 }

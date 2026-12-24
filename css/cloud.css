@@ -182,3 +182,13 @@ button.dcred{display:block;width:100%;min-height:44px;padding:10px 4px;text-alig
 .ptone.wide{width:100%;height:76px}
 .pwhy li{grid-template-columns:auto 1fr}.pwhy .pk{min-width:36px;white-space:nowrap}
 @media(max-width:480px){.cdemo{justify-content:flex-start;min-height:148px;padding-top:12px}}
+
+/* ---------- writing check ---------- */
+.kck .cfield textarea{min-height:120px;font-family:var(--zh);font-size:22px;line-height:1.5}
+.kq{display:flex;justify-content:space-between;min-height:20px;margin:10px 6px 14px;font-size:var(--t-sm);color:var(--muted)}.kq .over{color:var(--crimson)}
+.kpriv{margin:0 6px;font-size:var(--t-sm);color:var(--muted)}
+.kstate{display:flex;align-items:center;gap:8px;margin-bottom:14px;font-size:15px;font-weight:500;color:var(--ink2)}.kstate .ic{width:18px;height:18px}
+.ken{margin-top:8px;color:var(--muted);line-height:1.45}
+.kwhy{list-style:none;margin:18px 0 0;padding:0}.kwhy li{padding:16px 0;border-top:.5px solid var(--line);font-size:15px;line-height:1.5;color:var(--ink2)}
+.kc{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;margin-bottom:6px;font:400 20px/1.4 var(--zh);color:var(--ink)}.kc s{color:var(--muted);text-decoration-color:var(--crimson);text-decoration-thickness:1.5px}.kc b{font-weight:500}.kc em{font:500 15px/1.4 var(--sans,inherit);color:var(--muted)}.kc .ic{width:14px;height:14px;color:var(--faint)}
+.kres .dlinks{margin-top:0;background:none;box-shadow:none}.zhs{font-family:var(--zh)}

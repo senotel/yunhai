@@ -1,5 +1,5 @@
 // Cloud: the language intelligence hub. The Cloud Translator leads; Dictionary, Explorer and Sentence Analyzer stand beside it.
-// Routes: #cloud, #cloud.translate, #cloud.dictionary(.word), #cloud.explorer(.word), #cloud.analyzer
+// Routes: #cloud, #cloud.translate, #cloud.dictionary(.word), #cloud.explorer(.word), #cloud.analyzer(.text), #cloud.check
 // The translator's model is one function in js/cloud-model.js. What is remembered lives under pomron.cloud (js/cloud-store.js).
 import { toolsPart } from './tools.js';
 import { stop } from './audio.js';
@@ -13,9 +13,11 @@ import { zline, dialHTML, dial, copyBtn, hold, PUNCT } from './cloud-ui.js';
 import { dictionaryPage } from './cloud-dict.js';
 import { analyzerPage } from './cloud-analyzer.js';
 import { explorerPage } from './cloud-explorer.js';
+import { checkPage } from './cloud-check.js';
+import { open as online } from './cloud-server.js';
 import { pronunciationPage } from './cloud-pron.js';
 
-const SUB = { dictionary: dictionaryPage, analyzer: analyzerPage, explorer: explorerPage, pronunciation: pronunciationPage };   // the other tools
+const SUB = { dictionary: dictionaryPage, analyzer: analyzerPage, explorer: explorerPage, pronunciation: pronunciationPage, check: checkPage };   // the other tools
 const mline = id => MODES.find(m => m[0] === id)?.[2] || '';
 const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
 // swap what a box shows so that the new content rises into place
@@ -25,6 +27,7 @@ const put = (el, html) => { if (el && el.innerHTML !== html) swap(el, html, 'cno
 
 /* ---------- the hub ---------- */
 const TOOLS = [
+  ['check', '改', 'Writing Check', 'Is my Chinese right?'],
   ['dictionary', '典', 'Dictionary', 'What does it mean?'],
   ['explorer', '辨', 'Word Explorer', 'What words are related to it?'],
   ['pronunciation', '音', 'Pronunciation', 'How do I say it correctly?'],
@@ -41,7 +44,7 @@ function hub() {
       <p class="cmline">${esc(mline(C.mode))}</p>
       <a class="btn main wide cgo" href="#cloud.translate">Translate something</a>
     </section>
-    <div class="ctiles">${TOOLS.filter(t => SUB[t[0]]).map(([r, g, name, what]) => `<a class="ctile glass" href="#${SUB[r] ? 'cloud.' + r : r === 'dictionary' ? 'words' : 'cloud.' + r}"><b class="cg" lang="zh-CN" aria-hidden="true">${g}</b><span><b>${name}</b><small>${what}</small></span></a>`).join('')}</div>${part.html}</div>`; part.bind();
+    <div class="ctiles">${TOOLS.filter(t => SUB[t[0]] && (t[0] !== 'check' || online())).map(([r, g, name, what]) => `<a class="ctile glass" href="#${SUB[r] ? 'cloud.' + r : r === 'dictionary' ? 'words' : 'cloud.' + r}"><b class="cg" lang="zh-CN" aria-hidden="true">${g}</b><span><b>${name}</b><small>${what}</small></span></a>`).join('')}</div>${part.html}</div>`; part.bind();
   const zh = $('.cdzh'), en = $('.cden');
   const paint = (m, first) => { const e = examplesNow()?.find(x => x.id === SHOW); if (!e) return; en.textContent = e.en; const r = e.m[m]; first ? (zh.innerHTML = zline(r.t, r.p, { cls: 'l' })) : put(zh, zline(r.t, r.p, { cls: 'l' })); };
   const room = () => { const e = examplesNow()?.find(x => x.id === SHOW); if (e) hold(zh, Object.values(e.m).map(r => zline(r.t, r.p, { cls: 'l' }))); };
@@ -169,6 +172,6 @@ function languages() {
 export function cloudPage(rest = '') {
   const [a, ...b] = rest.split('.');
   if (a === 'translate') return translator();
-  if (SUB[a]) return SUB[a](b.join('.'));
+  if (SUB[a] && (a !== 'check' || online())) return SUB[a](b.join('.'));
   hub();
 }
