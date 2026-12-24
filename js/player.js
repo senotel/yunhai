@@ -10,7 +10,7 @@ import { spring, tracker, project, rubber } from './sheet-drag.js';
 import { diff, spot, press, chars as marked, words as wordDiff } from './learn-diff.js';
 import { icon } from './icons.js';
 import { glass } from './glass.js';
-import { $, $$, D, main, esc, pos, photo, monogram, medal as medalOf, plain, say, slow, starBtn, token, line, senseIn, glue, sentence, literalBtn, loadTheme, loadStrokes, loadMore, seg, dueCards, nodeOf, nodeTitle, after, done, nodeIds, openSheet, closeSheet, hidePop, streak } from './core.js';
+import { $, $$, D, libOf, main, esc, pos, photo, monogram, medal as medalOf, plain, say, slow, starBtn, token, line, senseIn, glue, sentence, literalBtn, loadTheme, loadStrokes, loadMore, seg, dueCards, nodeOf, nodeTitle, after, done, nodeIds, openSheet, closeSheet, hidePop, streak } from './core.js';
 import { openDisplay } from './display.js';
 import { unitDeck, closeDeck } from './deck.js';
 
@@ -32,11 +32,14 @@ export async function openMade(item, n) {
   try {
     const ths = [...new Set(ws.map(w => w.th))], [themes, inks] = await Promise.all([Promise.all(ths.map(loadTheme)), Promise.all(ths.map(loadStrokes))]);
     if (mine !== live) return;
+    // the sentence chosen for a word by whoever made the lesson; only one the library really has is used
+    const said = {}; for (const w of ws) { const z = item.say?.[w.k]; if (z) { const s = (await libOf(w).catch(() => [])).find(s => plain(s) === z); if (s) said[w.k] = s; } }
+    if (mine !== live) return;
     const homes = new Set(ws.map(w => w.u)), pics = themes.flatMap(t => t.units).filter(x => homes.has(x.id)).flatMap(x => x.pics.flat()).filter(p => ws.some(w => p.s.t.includes(w.w)));
     const none = { chats: [], says: [], notes: [], chars: [], talks: [], dialogues: [] }, unit = { ...none, id: u.id, lessons: [{ words: ws.map(w => w.k) }], pics: [pics] }, ink = Object.assign({}, ...inks);
     const near = D.words.filter(w => !w.own && homes.has(w.u) && !ws.includes(w)), pool = [...near, ...shuffle(D.words.filter(w => !w.own && !homes.has(w.u))).slice(0, 60)];
     const old = stashed(id, sig), q = old?.q || stepsFor('z', unit, D.byKey, { flow: item.flow, pool, audio: !quiet(), strokes: new Set(Object.keys(ink)), hard: HARD, easy: EASY.c, due: [], known });
-    run = { id, i: 0, n: q.length, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0, ...old, q, unit, u, node: { n: 'z', t: item.lessons.length > 1 ? `Lesson ${n + 1}` : item.name, type: 'made' }, ink, sig, made: item, at: 0, no: n };   // a lesson left half way carries on where it was
+    run = { id, i: 0, n: q.length, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0, ...old, q, unit, u, node: { n: 'z', t: item.lessons.length > 1 ? `Lesson ${n + 1}` : item.name, type: 'made' }, ink, sig, made: item, said, at: 0, no: n };   // a lesson left half way carries on where it was
     pct = 100 * run.i / run.n; shell(); draw();
   } catch (e) { console.error(e); if (mine === live) fail(); }
 }
@@ -416,7 +419,7 @@ const STEPS = {
   },
   // Meeting a word: the character first, its sound, what it means, then the word at work (with a picture when the unit has one for it)
   word(st, w, el, foot) {
-    const p = run.unit.pics.flat().find(x => x.s.t.includes(w.w)), s = p ? { ...p.s, i: p.s.t.indexOf(w.w) } : w.s;
+    const p = run.unit.pics.flat().find(x => x.s.t.includes(w.w)), s = run.said?.[w.k] || (p ? { ...p.s, i: p.s.t.indexOf(w.w) } : w.s);
     el.innerHTML = `${ask('New word')}<div class="meet"><p class="pin">${esc(w.p)}</p><h2 lang="zh-CN" style="--c:${Math.max(2, [...w.w].length)}"><button data-say="${esc(w.w)}">${esc(w.w)}</button></h2><div class="says">${say(w.w, 'Play audio', 'bigsay')}${slow(w.w)}${starBtn(w.k)}</div>
       <p class="gl">${esc(w.g)}</p><p class="pos">${esc(pos(w.pos))}</p>${st.late ? '<p class="latew">New for you: this word has moved here</p>' : ''}</div>
       <div class="eg">${p ? `<div class="hero-pic">${photo(p.pic, p.hint, 'two')}</div>` : ''}<div class="egl"><div>${line(s)}<p class="en">${esc(s.e)}</p>${literalBtn(s)}</div>${say(plain(s))}</div></div>`;

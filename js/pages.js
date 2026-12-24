@@ -9,7 +9,7 @@ import { calendar } from './progress.js';
 import { avatar, unread } from './settings.js';
 import { addToSetBtn } from './sets.js';
 import { memoryBlock, bindMemory } from './memory.js';
-import { $, $$, D, main, esc, photo, thumb, sentence, pos, say, slow, starBtn, starred, seg, loadTheme, loadMore, nodeIds, done, openSheet, xp } from './core.js';
+import { libOf, plain, $, $$, D, main, esc, photo, thumb, sentence, pos, say, slow, starBtn, starred, seg, loadTheme, loadMore, nodeIds, done, openSheet, xp } from './core.js';
 
 /* ---------- words: search ---------- */
 // Pinyin is matched without tones or spaces; ü may be typed as v or u.
@@ -115,7 +115,8 @@ addEventListener('keydown', e => {
 /* ---------- words: one word, opened from its row ---------- */
 const chr = (c, p, m, cls = '') => `<div class="chr ${cls}"><b lang="zh-CN">${esc(c)}</b><span><small>${esc(p)}</small>${esc(m)}</span></div>`;
 const tree = (c, t) => t ? `<div class="ctree">${chr(c, t.p, t.m)}${t.b ? `<div class="parts">${t.b.map(x => chr(...x, 'sm')).join('')}</div>` : ''}</div>` : '';
-export function openWord(k, dir = '', list) {
+// pick: { now: text, set(text) } when a lesson is being designed and one of these can be chosen for it
+export function openWord(k, dir = '', list, pick) {
   const w = D.byKey[k]; if (!w) return; if (list) hits = list;
   const u = D.unit[w.u], c = state.cards[k], i = hits.indexOf(k), kb = document.activeElement?.closest?.('.wnav');
   const when = !c ? 'Not met yet' : c.due <= Date.now() ? 'Due for review' : 'Next review in ' + waitLabel(c.due - Date.now());
@@ -123,7 +124,7 @@ export function openWord(k, dir = '', list) {
   const sh = openSheet(`<article class="word ${dir}" data-k="${esc(k)}">
     <header class="whead"><p class="pin">${esc(w.p)}</p><h2 lang="zh-CN">${esc(w.w)}</h2><div class="says">${say(w.w)}${slow(w.w)}${starBtn(w.k)}</div></header>
     <p class="gl">${esc(w.g)}</p><p class="fine">${[pos(w.pos), when].filter(Boolean).map(esc).join(' · ')}</p>${addToSetBtn(k)}
-    <h3>In a sentence</h3><div class="wsents">${sentence(w.s, { slow: true })}</div><div class="wchars"></div>
+    <h3>In a sentence</h3><div class="wsents">${sentence(w.s, { slow: true })}</div><div class="wlib"></div><div class="wchars"></div>
     <p class="fine from">Chapter ${u.i + 1} · ${esc(u.en)}</p></article>
     ${i >= 0 && hits.length > 1 ? `<nav class="wnav" aria-label="Other words">${side(-1, D.byKey[hits[i - 1]])}<span class="num">${(i + 1).toLocaleString()} of ${hits.length.toLocaleString()}</span>${side(1, D.byKey[hits[i + 1]])}</nav>` : ''}`, 'wordsheet');
   seen(k); loadVoice(w.th);
@@ -131,6 +132,7 @@ export function openWord(k, dir = '', list) {
   if (nav) { nav.onclick = e => { const b = e.target.closest('[data-k]'); if (b) openWord(b.dataset.k, b.matches('.prev') ? 'b' : 'f'); }; if (kb) (dir === 'b' ? $('.prev:enabled', nav) || $('.next', nav) : $('.next:enabled', nav) || $('.prev', nav)).focus(); }
   // a second sentence, a picture and the characters arrive when their files do
   const here = () => $('.word', sh)?.dataset.k === k, late = (sel, html) => { if (here() && html) $(sel, sh).insertAdjacentHTML('beforeend', html); };
+  libOf(w).then(ls => { if (here()) wordLib($('.wlib', sh), w, ls, pick); }).catch(() => {});
   loadMore(w.th).then(m => {
     late('.wsents', m.s[k] ? `<div class="late">${sentence(m.s[k], { slow: true })}</div>` : '');
     const cs = [...new Set(w.w)].map(ch => tree(ch, m.c[k + ch] || m.c[ch])).join(''); late('.wchars', cs ? `<div class="late"><h3>Characters</h3>${cs}</div>` : '');
@@ -139,6 +141,21 @@ export function openWord(k, dir = '', list) {
     const p = t.units.find(x => x.id === w.u)?.pics.flat().find(p => p.s.t.includes(w.w));
     late('.wsents', p ? `<figure class="wpic late">${photo(p.pic, p.hint)}<figcaption>${sentence({ ...p.s, i: p.s.t.indexOf(w.w) }, { slow: true })}</figcaption></figure>` : '');
   }).catch(() => {});
+}
+
+// Every other sentence we have for the word, in three grades. Three are open; the rest wait behind one button, and nothing above them moves.
+function wordLib(box, w, all, pick) {
+  const own = plain(w.s), ls = pick ? all : all.filter(s => plain(s) !== own), G = [['0', 'Easy'], ['1', 'Medium'], ['2', 'Hard']].filter(([g]) => ls.some(s => s.g === +g)); if (!ls.length) return;
+  let g = +G[0][0], open = false;
+  const row = s => `<div class="wl1">${sentence(s, { slow: true })}${pick ? `<button class="btn soft wuse" data-use="${esc(plain(s))}" aria-pressed="${pick.now === plain(s)}">${icon('check')}<span>Use this one</span></button>` : ''}</div>`;
+  const draw = () => { const xs = ls.filter(s => s.g === g), cut = open || pick ? xs.length : 3; $('.wlist', box).innerHTML = xs.slice(0, cut).map(row).join('') + (xs.length > cut ? `<button class="btn soft wmore">Show ${xs.length - cut} more</button>` : ''); };
+  box.innerHTML = `<div class="late"><h3>${pick ? 'Choose its sentence' : `${ls.length} more sentence${ls.length === 1 ? '' : 's'}`}</h3>${G.length > 1 ? seg('Difficulty', 'wg', G, String(g)) : ''}<div class="wsents wlist"></div></div>`; draw();
+  box.onclick = e => {
+    const b = e.target.closest('.seg [data-v]'), u = e.target.closest('[data-use]');
+    if (b) { g = +b.dataset.v; open = false; const sg = b.closest('.seg'); sg.style.setProperty('--i', G.findIndex(x => +x[0] === g)); $$('button', sg).forEach(x => x.setAttribute('aria-pressed', x === b)); draw(); }
+    else if (e.target.closest('.wmore')) { open = true; draw(); }
+    else if (u) { pick.now = pick.now === u.dataset.use ? '' : u.dataset.use; pick.set(pick.now); $$('[data-use]', box).forEach(x => x.setAttribute('aria-pressed', x.dataset.use === pick.now)); }
+  };
 }
 
 /* ---------- me ---------- */

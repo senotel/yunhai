@@ -19,6 +19,8 @@ const memo = {};
 async function getJSON(u) { const r = await fetch(u); if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); }
 const once = u => memo[u] ||= getJSON(u).catch(e => { delete memo[u]; throw e; });
 export const loadTheme = n => { loadArt(n); return Promise.all([once(`data/theme${n}.json`), loadVoice(n)]).then(([t]) => t); };
+// The sentence library (tools/library.py): sixteen files, one a unit. libOf(word) gives its sentences, easiest first: {t, p, e, i, g: 0 easy, 1 medium, 2 hard}
+export const libOf = async w => { const L = await once(`data/lib/${w.th}.json`); return (L.w[w.k] || []).map(([n, g]) => { const [t, p, e] = L.s[n]; return { t, p, e, g, i: t.indexOf(w.w) }; }); };
 export const loadMore = n => Promise.all([once(`data/more${n}.json`), loadVoice(n)]).then(([m]) => m);
 export const loadStrokes = n => once(`data/strokes${n}.json`);
 export async function loadCourse() {

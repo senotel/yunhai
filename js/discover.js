@@ -80,7 +80,7 @@ function item(id, it = find(id)) {
   if (u) loadTheme(u.th).catch(() => {});
   $('.ditem').addEventListener('click', e => { const w = e.target.closest('[data-word]'); if (w) openWord(w.dataset.word, '', ws); });
   $('.dshare').onclick = () => share(it);
-  const edit = own => { saveDraft({ step: 3, kind: it.kind, from: 'words', theme: '', words: ws.map(w => w.k), n: ws.length, flow: [...it.flow], tpl: '', name: own ? it.name : '', about: own ? it.about : '', ...(own ? { id: it.id, t: it.t } : {}) }); go('discover.make.3'); };
+  const edit = own => { saveDraft({ step: 3, kind: it.kind, from: 'words', theme: '', words: ws.map(w => w.k), n: ws.length, say: { ...it.say }, flow: [...it.flow], tpl: '', name: own ? it.name : '', about: own ? it.about : '', ...(own ? { id: it.id, t: it.t } : {}) }); go('discover.make.3'); };
   $('.ded')?.addEventListener('click', () => edit(true)); $('.dcopy')?.addEventListener('click', () => edit(false));
   $('.ddel')?.addEventListener('click', async () => { if (!await ask({ title: `Delete “${it.name}”?`, text: 'What you learned from it stays.', yes: 'Delete', danger: true })) return; const undo = remove(it.id); go('discover'); snack('Deleted', () => { undo(); go('discover'); }); });
 }
@@ -126,7 +126,7 @@ function step2() {
 }
 async function step3() {
   const [lo, hi, mid] = RANGE[W.kind]; W.n ||= mid; const auto = W.from === 'theme';
-  frame(3, auto ? 'The words' : 'Your words', auto ? `Picked for “${esc(W.theme)}”. Swap anything you don’t want.` : '', `<div class="dcount"><span><b class="num">0</b> words</span><div class="dstep"><button class="ib" data-by="-1" aria-label="Fewer words">${icon('minus')}</button><button class="ib" data-by="1" aria-label="More words">${icon('plus')}</button></div></div>
+  frame(3, auto ? 'The words' : 'Your words', auto ? `Picked for “${esc(W.theme)}”. Swap anything you don’t want, or tap a word to choose its sentence.` : 'Tap a word to choose its sentence.', `<div class="dcount"><span><b class="num">0</b> words</span><div class="dstep"><button class="ib" data-by="-1" aria-label="Fewer words">${icon('minus')}</button><button class="ib" data-by="1" aria-label="More words">${icon('plus')}</button></div></div>
     <ul class="zlist card dpick"></ul><label class="search dadd">${icon('plus')}<input id="da" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="Add a word: English, pinyin or 汉字" aria-label="Add a word"></label><ul class="zlist card dfound" hidden></ul>`, 'Next', false);
   const box = $('.dpick'); let rank = [], sure = true;
   if (auto) { box.innerHTML = '<li class="none">Picking words…</li>'; try { ({ words: rank, sure } = await themeWords(W.theme, 90)); } catch { box.innerHTML = '<li class="none">The word finder did not load. Check your connection, or go back and choose the words yourself.</li>'; return; } if (!box.isConnected) return; if (!sure) $('.zsub').textContent = `Nothing matches “${W.theme}” exactly. These are the closest.`; }
@@ -137,7 +137,7 @@ async function step3() {
   const paint = () => { box.innerHTML = W.words.map(row).join(''); box.hidden = !W.words.length; count(); }; paint();
   const add = (k, end = true) => { if (W.words.includes(k) || W.words.length >= hi) return; W.words[end ? 'push' : 'unshift'](k); box.hidden = false; box.insertAdjacentHTML(end ? 'beforeend' : 'afterbegin', row(k)); (end ? box.lastElementChild : box.firstElementChild).classList.add('zfresh'); W.n = W.words.length; count(); };
   // a word that goes is replaced where it stood by the next best one, so the list keeps its length and nothing else moves
-  box.onclick = e => { const x = e.target.closest('.drm'), li = e.target.closest('[data-k]'); if (!li) return; if (!x) return openWord(li.dataset.k); const k = li.dataset.k, i = W.words.indexOf(k); W.out.push(k); const s = auto && spare(); chime('tap'); if (s) { W.words[i] = s.k; li.outerHTML = row(s.k); box.children[i].classList.add('zfresh'); } else { W.words.splice(i, 1); li.remove(); box.hidden = !W.words.length; } W.n = W.words.length; count(); };
+  box.onclick = e => { const x = e.target.closest('.drm'), li = e.target.closest('[data-k]'); if (!li) return; if (!x) { const k = li.dataset.k; W.say ||= {}; return openWord(k, '', null, { now: W.say[k] || '', set: z => { W.say[k] = z; keep(); } }); } const k = li.dataset.k, i = W.words.indexOf(k); W.out.push(k); const s = auto && spare(); chime('tap'); if (s) { W.words[i] = s.k; li.outerHTML = row(s.k); box.children[i].classList.add('zfresh'); } else { W.words.splice(i, 1); li.remove(); box.hidden = !W.words.length; } W.n = W.words.length; count(); };
   $('.dstep').onclick = e => { const b = e.target.closest('[data-by]'); if (!b) return; chime('tap'); if (b.dataset.by === '1') { const s = spare(); if (s) add(s.k); } else { W.words.pop(); box.lastElementChild.remove(); W.n = W.words.length; count(); } };
   const inp = $('#da'), found = $('.dfound');
   const look = async () => { const t = inp.value.trim(); if (!t) { found.hidden = true; return; } let ws = exact(t); if (!ws.length) try { ws = (await themeWords(t, 6)).words; } catch { ws = []; } if (inp.value.trim() !== t) return; ws = ws.filter(w => !W.words.includes(w.k)).slice(0, 6); found.hidden = false; found.innerHTML = ws.length ? ws.map(w => `<li class="dword"><button data-add="${esc(w.k)}"><b lang="zh-CN">${esc(w.w)}</b><span><small>${esc(w.p)}</small>${esc(w.g)}</span>${icon('plus')}</button></li>`).join('') : '<li class="none">Already in your list.</li>'; };
@@ -167,7 +167,7 @@ function step5() {
   $('.dback').onclick = () => go('discover.make.4', { back: true });
   $('#dn').oninput = e => { W.name = e.target.value; able2(); keep(); }; $('#dd').oninput = e => { W.about = e.target.value; keep(); };
   const able2 = () => { $('.dsave').disabled = $('.dsend').disabled = !$('#dn').value.trim(); };
-  const done = () => { const it = { id: W.id || newId(), kind: W.kind, name: $('#dn').value.trim(), about: $('#dd').value.trim(), flow: W.flow, lessons: split(W.words, W.kind), ...(W.t ? { t: W.t } : {}) }; store(it); dropDraft(); W = null; go('discover.item.' + it.id); return it; };
+  const done = () => { const it = { id: W.id || newId(), kind: W.kind, name: $('#dn').value.trim(), about: $('#dd').value.trim(), flow: W.flow, lessons: split(W.words, W.kind), say: Object.fromEntries(Object.entries(W.say || {}).filter(([k, z]) => z && W.words.includes(k))), ...(W.t ? { t: W.t } : {}) }; store(it); dropDraft(); W = null; go('discover.item.' + it.id); return it; };
   $('.dsave').onclick = done; $('.dsend').onclick = () => share(find(done().id));
 }
 function make(n) {

@@ -53,6 +53,7 @@ export const find = id => M.items[id] || M.liked[id] || shelf().find(x => x.id =
 /* ---------- a link that carries the whole lesson, so it can be shared with no server ---------- */
 const visits = {};
 export const link = it => { const d = { k: it.kind[0], n: it.name, a: it.about || '', f: it.flow, w: it.lessons.map(l => l.words.map(k => D.byKey[k]?.w).filter(Boolean).join(' ')) };
+  const s = Object.entries(it.say || {}).map(([k, z]) => [D.byKey[k]?.w, z]).filter(x => x[0]); if (s.length) d.s = s;
   return `${location.origin}${location.pathname}#get.${btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify(d)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')}`; };
 export function open(code) {
   try {
@@ -60,7 +61,7 @@ export function open(code) {
     const lessons = d.w.slice(0, 20).map(s => ({ words: String(s).split(' ').map(w => D.byWord[w]).filter(w => w && !w.own).map(w => w.k).slice(0, 12) })).filter(l => l.words.length), flow = d.f.filter(b => BLOCK[b]).slice(0, 12);
     if (!lessons.length || !flow.length) return null;
     let h = 7; for (const c of code) h = (h * 31 + c.charCodeAt(0)) >>> 0;
-    const it = { id: 's' + h.toString(36), kind: d.k === 'c' ? 'course' : 'lesson', name: text(d.n, 60) || 'A shared lesson', about: text(d.a, 200), by: 'Shared with you', flow, lessons }; visits[it.id] = it; return it;
+    const it = { id: 's' + h.toString(36), kind: d.k === 'c' ? 'course' : 'lesson', name: text(d.n, 60) || 'A shared lesson', about: text(d.a, 200), by: 'Shared with you', flow, lessons, say: Object.fromEntries((Array.isArray(d.s) ? d.s : []).map(([w, z]) => [D.byWord[w]?.k, text(z, 60)]).filter(x => x[0])) }; visits[it.id] = it; return it;
   } catch { return null; }
 }
 

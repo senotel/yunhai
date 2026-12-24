@@ -1,0 +1,13 @@
+name = "yunhai-ai"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[ai]
+binding = "AI"
+
+# npx wrangler d1 create yunhai-ai; put its id here; then: npx wrangler d1 execute yunhai-ai --remote --file schema.sql
+[[d1_databases]]
+binding = "DB"
+database_name = "yunhai-ai"
+database_id = "fill in"
