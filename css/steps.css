@@ -180,3 +180,19 @@ html,body{overscroll-behavior:none}
 .rptray{min-height:48px;display:flex;flex-wrap:wrap;gap:6px;padding:6px 0 10px;border-bottom:1.5px solid var(--line);margin-bottom:10px}.rptiles{display:flex;flex-wrap:wrap;gap:6px}.rptiles .tile:disabled{opacity:.25}
 .ln.mine .bb{box-shadow:inset 3px 0 0 var(--tint)}.ln.mine.given .bb{box-shadow:inset 3px 0 0 var(--muted)}
 .rp .tile{min-height:44px;padding:8px 14px;font-size:20px;font-family:var(--zh);border-radius:var(--r-sm);background:var(--solid);box-shadow:0 0 0 1px var(--line)}.rptiles,.rptray{gap:8px}
+.lastl{margin:10px 0 0;font-size:15px;line-height:1.4;color:var(--muted)}
+
+/* ---------- the answer sheet: what you gave, the right answer, and why ---------- */
+.lab.yours,.lab.right1{display:flex;align-items:center;gap:6px;margin:0 0 6px;font-size:13px;font-weight:600;letter-spacing:.02em;text-transform:none}
+.lab.yours{color:var(--bad)}.lab.right1{color:var(--good);margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.lab.yours svg,.lab.right1 svg{width:15px;height:15px;flex:none}
+.mineb{opacity:.92}.mineb .gw,.mineb .fl{margin-bottom:0}.mineb .ans1{font-size:var(--t-md);font-weight:400}
+.mineb .zh.built{font:400 calc(22px*var(--z))/1.5 var(--zh)}.mineb .built .tok{display:inline-block;margin-right:.28em}
+.mineb .off b,.mineb i.off{color:var(--bad);text-decoration:underline wavy;text-decoration-thickness:1px;text-underline-offset:5px;font-style:normal}
+.nomean{color:var(--muted)}
+.full>p.why{margin:12px 0 2px;padding:10px 12px;border-radius:var(--r-sm);background:var(--fill);font-size:15px;line-height:1.4}
+.qe{margin:6px 0 0}
+/* the sheet opens short: what you gave and the right answer first, the rest by scrolling inside it; the page never moves */
+/* tall enough to show both answers and the reason: the learner's own choice is repeated at the top of the sheet */
+.foot.result{max-height:min(68dvh,640px)}.foot.result .res{max-height:min(calc(68dvh - 116px),524px)}
+.rpn{line-height:1.4}.rpn b{color:var(--bad);font-weight:600}

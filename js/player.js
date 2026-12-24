@@ -142,7 +142,21 @@ const MARK = ok => `<i class="tick">${icon(ok ? 'yes' : 'no')}</i>`;
 // body: [{ s, who }] sentences to show in full, or plain HTML
 // fix: the words of s the learner did not get, shown in the colour of a right answer (and heavier, underlined)
 const full = ls => ls.map(({ s, who, fix, fixc }) => `<div class="fl${who || plain(s).length > 12 ? '' : ' big'}">${who ? `<i class="ab">${who}</i>` : ''}<div>${line(s, { mark: -1, fix, fixc })}<p class="en">${esc(s.e)}</p>${ls.length < 2 ? literalBtn(s) : ''}</div>${who ? say(plain(s)) : ''}</div>`).join('');
-function judge(ok, foot, body, { retry = true, override = false, title, voice } = {}) {
+/* What the learner gave, and what it means: every wrong answer is shown beside the right one.
+   mine: { lab: 'You chose' | 'You wrote' | 'You built', html }; why: one short line, only where the reason is known. */
+const meansOf = t => brief(D.byWord[t]?.g || D.dict[t] || '');
+const wordMine = t => `<div class="gw"><span class="zh" lang="zh-CN">${token(t, D.byWord[t]?.p || pyOf[t] || '')}</span><p>${esc(meansOf(t)) || '<span class="nomean">not a word on its own</span>'}</p></div>`;
+// (a line that differs in most of its words is a different sentence: marking every word would say nothing)
+const sentMine = (s, off) => `<div class="fl"><div>${line(s, { mark: -1, off: off && off.length * 2 <= s.t.length ? off : null })}${s.e ? `<p class="en">${esc(s.e)}</p>` : ''}</div></div>`;
+const textMine = (t, sub) => `<p class="ans1">${esc(t)}</p>${sub ? `<p class="en">${sub}</p>` : ''}`;
+// a sentence put together from tiles: the words as given, the wrong ones marked, and what can honestly be said about the slip
+function builtMine(given, s, off) {
+  const want = s.t.filter(t => !isPunct(t)), extra = given.filter(t => !want.includes(t)), sorted = a => [...a].sort().join('|');
+  const why = sorted(given) === sorted(want) ? 'All the right words, in a different order.'
+    : extra.length ? `${extra.map(t => `${t}${meansOf(t) ? ` (${meansOf(t)})` : ''}`).join(', ')} ${extra.length > 1 ? 'do' : 'does'} not belong in this sentence.` : '';
+  return { mine: { lab: 'You built', html: `<div class="fl"><div><span class="zh built" lang="zh-CN">${given.map((t, i) => `<span class="tok${off.includes(i) ? ' off' : ''}"><b>${esc(t)}</b></span>`).join('')}</span></div></div>` }, why };
+}
+function judge(ok, foot, body, { retry = true, override = false, title, voice, mine, why } = {}) {
   const st = run.q[run.i];
   const was = st.k == null ? null : run.tally[st.k] && { ...run.tally[st.k] }, made = TIER[st.type] > 1 && !run.hint;
   if (!st.again) { run.asked++; run.ms += Math.min(Date.now() - run.at, 12e4); mark(run.tally, st.k, ok, made, st.type); }
@@ -155,7 +169,7 @@ function judge(ok, foot, body, { retry = true, override = false, title, voice } 
   chime(ok ? 'yes' : 'no'); if (ok) bar(true);
   foot.className = 'foot result ' + (ok ? 'yes' : 'no');
   foot.innerHTML = `<button class="grab" aria-label="Hide the answer" aria-expanded="true"><i></i></button><div class="res" role="status"><div class="rh">${MARK(ok)}<strong>${title || (!ok ? 'Not quite' : [3, 5, 8, 12].includes(run.combo) ? `${run.combo} in a row` : PRAISE[run.i % PRAISE.length])}</strong>${voice ? say(voice) : ''}</div>
-    <div class="full">${!ok && !title && body ? '<p class="lab">Correct answer</p>' : ''}${Array.isArray(body) ? full(body) : body || ''}</div></div>
+    <div class="full">${!ok && mine ? `<p class="lab yours">${icon('no')}${mine.lab}</p><div class="mineb">${mine.html}</div>` : ''}${!ok && body && (!title || mine) ? `<p class="lab right1">${icon('yes')}Correct answer</p>` : ''}${Array.isArray(body) ? full(body) : body || ''}${!ok && why ? `<p class="why">${esc(why)}</p>` : ''}</div></div>
     <div class="rf">${!ok && override ? '<button class="btn soft ovr">Accept my answer</button>' : ''}<button class="btn ${ok ? 'good' : 'main'} go">Continue</button></div>`;
   $('.go', foot).onclick = next; $('.go', foot).focus({ preventScroll: true });
   const o = $('.ovr', foot);
@@ -331,14 +345,14 @@ function keypad(st, w, el, foot, blank, done) {
   pad.onclick = e => { const b = e.target.closest('.key'); if (!b) return; const i = +b.dataset.i; if (b.matches('.del')) got.pop(); else if (got.includes(i)) got.splice(got.indexOf(i), 1); else if (got.length > 5) return; else got.push(i); chime('tap'); paint(); };
   go.onclick = () => {
     pad.onclick = null; const v = got.map(i => st.keys[i]).join(''), ok = v === w.w, d = spot([...v], [...w.w]); blank.className += ok ? ' good' : ' bad'; $('.caret', blank)?.remove();
-    $$('.ch', blank).forEach((c, i) => c.classList.toggle('off', d.off.includes(i))); done(ok, d.fix);
+    $$('.ch', blank).forEach((c, i) => c.classList.toggle('off', d.off.includes(i))); done(ok, d.fix, { lab: 'You wrote', html: `<div class="gw"><span class="zh built" lang="zh-CN">${marked(v, d.off, 'off')}</span><p>${esc(meansOf(v)) || '<span class="nomean">not a word</span>'}</p></div>` });
   };
   paint();
 }
 
 const STEPS = {
   lead(st, w, el, foot) {
-    el.innerHTML = `<div class="hero-pic">${photo(run.unit.lead.pic)}</div><div class="intro">${kick(`Chapter ${run.u.i + 1}`)}<h1>${esc(run.u.en)}</h1><p class="sub" lang="zh-CN">${esc(run.u.zh)}</p></div><p class="lead">${esc(run.unit.lead.en)}</p>`;
+    el.innerHTML = `<div class="hero-pic">${photo(run.unit.lead.pic)}</div><div class="intro">${kick(`Chapter ${run.u.i + 1}`)}<h1>${esc(run.u.en)}</h1><p class="sub" lang="zh-CN">${esc(run.u.zh)}</p></div><p class="lead">${esc(run.unit.lead.en)}</p>${run.unit.lead.last ? `<p class="lastl">${esc(run.unit.lead.last)}</p>` : ''}`;
     cont(foot, 'Start');
   },
   // Meeting a word: the character first, its sound, what it means, then the word at work (with a picture when the unit has one for it)
@@ -351,11 +365,11 @@ const STEPS = {
   },
   meaning(st, w, el, foot) {
     el.innerHTML = `${ask('Select the correct meaning')}<div class="stim mid"><div class="hero" lang="zh-CN">${wordFace(w.w)}</div>${say(w.w, 'Play audio', 'snd')}</div>`;
-    choices(el, foot, st.opts, w.g, ok => judge(ok, foot, gloss(w) + full([{ s: w.s }]), { voice: w.w })); voice(el, w.w);
+    choices(el, foot, st.opts, w.g, (ok, pick) => { const v = D.words.find(x => x.g === pick && x.w !== w.w); judge(ok, foot, gloss(w) + full([{ s: w.s }]), { voice: w.w, mine: { lab: 'You chose', html: v ? `<div class="gw"><span class="zh" lang="zh-CN">${token(v.w, v.p)}</span><p>${esc(pick)}</p></div>` : textMine(pick) } }); }); voice(el, w.w);
   },
   listen(st, w, el, foot) {
     el.innerHTML = `${ask('Select what you hear')}<div class="stim">${ears(w.w)}</div>`;
-    const box = choices(el, foot, st.opts, w.w, (ok, pick) => { const d = ok ? null : contrastWord(box, pick, w.w); judge(ok, foot, gloss(w, d?.d.fix) + full([{ s: w.s }]), { voice: w.w }); }, o => `<b lang="zh-CN">${esc(o)}</b>`, 'zhs'); voice(el, w.w);
+    const box = choices(el, foot, st.opts, w.w, (ok, pick) => { const d = ok ? null : contrastWord(box, pick, w.w); judge(ok, foot, gloss(w, d?.d.fix) + full([{ s: w.s }]), { voice: w.w, mine: { lab: 'You chose', html: wordMine(pick) } }); }, o => `<b lang="zh-CN">${esc(o)}</b>`, 'zhs'); voice(el, w.w);
   },
   cloze(st, w, el, foot) {
     const s = st.s || w.s; w.x.forEach((x, i) => { pyOf[x] ||= w.xp[i]; });
@@ -364,7 +378,7 @@ const STEPS = {
       let d = null;
       // right: the sentence closes up. Wrong: the word chosen stays in the gap, its wrong characters marked
       if (ok) $('#cl', el).innerHTML = `${line(s)}<p class="en">${esc(s.e)}</p>`; else { gap.classList.add('bad'); gap.innerHTML = (d = contrastWord(box, pick, w.w)).given; }
-      judge(ok, foot, [{ s, fix: ok ? null : [s.i], fixc: d && { i: s.i, at: d.d.fix } }], { voice: plain(s) });
+      judge(ok, foot, ok ? [{ s }] : gloss(w, d.d.fix) + full([{ s, fix: [s.i], fixc: { i: s.i, at: d.d.fix } }]), { voice: plain(s), mine: { lab: 'You chose', html: wordMine(pick) } });
     }, wordFace, 'zhs');
     $$('[data-i]', box).forEach((b, i) => { b.dataset.voice = st.opts[i]; });
     box.addEventListener('click', e => { const b = e.target.closest('[data-i]'); if (b && !b.disabled) { gap.classList.add('live'); gap.textContent = st.opts[b.dataset.i]; } });
@@ -406,11 +420,11 @@ const STEPS = {
       t.onkeydown = e => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); if (!go.disabled) go.click(); } };
     };
     go.onclick = () => {
-      b.lock(); const t = $('.typed', el), ok = same(now, want); let fix = null;
+      b.lock(); const t = $('.typed', el), ok = same(now, want); let fix = null, mw = {};
       // wrong: the tiles (or typed characters) that are not right are marked where they stand; the answer shows what was needed
-      if (t && !ok) { const d = typedDiff(now, s); fix = d.fix; t.outerHTML = `<div class="typed shown" lang="zh-CN">${d.html}</div>`; } else if (t) t.disabled = true;
-      else if (!ok) { const d = sentDiff(got, s); b.mark(d.off); fix = d.fix; }
-      $('.tray', el)?.classList.add(ok ? 'good' : 'bad'); judge(ok, foot, [{ s, fix }], { override: true, voice: plain(s) });
+      if (t && !ok) { const d = typedDiff(now, s); fix = d.fix; mw = { mine: { lab: 'You wrote', html: `<div class="fl"><div><span class="zh built" lang="zh-CN">${d.html}</span></div></div>` } }; t.outerHTML = `<div class="typed shown" lang="zh-CN">${d.html}</div>`; } else if (t) t.disabled = true;
+      else if (!ok) { const d = sentDiff(got, s); b.mark(d.off); fix = d.fix; mw = builtMine(got, s, d.off); }
+      $('.tray', el)?.classList.add(ok ? 'good' : 'bad'); judge(ok, foot, [{ s, fix }], { override: true, voice: plain(s), ...mw });
     };
   },
   chat(st, _, el, foot) {
@@ -418,17 +432,17 @@ const STEPS = {
     el.innerHTML = `${ask('Complete the chat using <mark>all the words</mark>')}<div class="talk">${turn(c.a, 'l')}<div class="turn r"><div class="bub ans"><div class="tray"></div></div>${hintBtns(plain(c.b))}</div></div><div class="tiles"></div>`;
     const go = checkBtn(foot); let now = [];
     const b = board(st, $('.ans .tray', el), $('.tiles', el), { grow: $('.ans', el), onChange: ws => { now = ws; go.disabled = ws.length !== st.tiles.length; $('.ans', el).classList.toggle('has', !!ws.length); } });
-    go.onclick = () => { b.lock(); const ok = same(now.join(''), plain(c.b)), d = ok ? null : sentDiff(now, c.b); if (d) b.mark(d.off); $('.ans', el).classList.add(ok ? 'good' : 'bad'); judge(ok, foot, [{ s: c.a, who: 'A' }, { s: c.b, who: 'B', fix: d?.fix }], { override: true }); speak(plain(c.b)); };
+    go.onclick = () => { b.lock(); const ok = same(now.join(''), plain(c.b)), d = ok ? null : sentDiff(now, c.b); if (d) b.mark(d.off); $('.ans', el).classList.add(ok ? 'good' : 'bad'); judge(ok, foot, ok ? [{ s: c.a, who: 'A' }, { s: c.b, who: 'B' }] : [{ s: c.b, who: 'B', fix: d.fix }, { s: c.a, who: 'A' }], { override: true, ...(d ? builtMine(now, c.b, d.off) : {}) }); speak(plain(c.b)); };
     voice(el, plain(c.a), '.turn .say');
   },
   reply(st, _, el, foot) {
     const c = run.unit.chats[st.n], all = [c.b, ...c.x], text = plain(c.a); st.k ||= c.w[0];
     el.innerHTML = `${ask('Select the correct sentence to complete the dialogue')}<div class="stim"><div class="talk"><div class="turn l"><div class="bub">${quiet() ? line(c.a, { mark: -1 }) : wave(text)}</div></div><div class="turn r"><div class="bub ans"><div class="slot"></div></div>${hintBtns(plain(c.b))}</div></div></div>`;
-    const box = choices(el, foot, st.opts, 0, ok => {
+    const box = choices(el, foot, st.opts, 0, (ok, pick) => {
       // wrong: the reply chosen stays in the bubble with its wrong words marked
       const d = ok ? null : contrast(box, st.opts, 0, i => all[i]);
       $('.slot', el).outerHTML = d ? line(d.a, { mark: -1, off: d.off }) : line(c.b, { mark: -1 }); $('.ans', el).classList.add(ok ? 'good' : 'bad');
-      judge(ok, foot, [{ s: c.a, who: 'A' }, { s: c.b, who: 'B', fix: d?.fix }]); speak(plain(c.b));
+      judge(ok, foot, ok ? [{ s: c.a, who: 'A' }, { s: c.b, who: 'B' }] : [{ s: c.b, who: 'B', fix: d.fix }, { s: c.a, who: 'A' }], d ? { mine: { lab: 'You chose', html: sentMine(all[pick], d.off) }, why: all[pick].why } : {});   // wrong: the right reply first, the line it answers under it speak(plain(c.b));
     }, i => line(all[i], { mark: -1 }), 'long');
     box.addEventListener('click', e => { const b = e.target.closest('[data-i]'), s = $('.slot', el); if (b && s) { s.innerHTML = line(all[st.opts[b.dataset.i]], { mark: -1 }); $('.ans', el).classList.add('has'); } });
     if (!quiet()) voice(el, text);
@@ -439,29 +453,29 @@ const STEPS = {
     const snd = $('.snd', el), live = () => el.isConnected && !foot.matches('.result') && !el.closest('.out');
     const both = async slowly => { snd.classList.add('on'); await speak(plain(c.a), slowly); if (live()) await speak(plain(c.b), slowly); snd.classList.remove('on'); };
     snd.onclick = () => both(false); $('.slow', el).onclick = () => both(true);
-    choices(el, foot, st.opts, 0, ok => { judge(ok, foot, [{ s: c.a, who: 'A' }, { s: c.b, who: 'B' }]); }, i => esc(c.o[i]), 'long'); both(false);
+    choices(el, foot, st.opts, 0, (ok, pick) => { judge(ok, foot, textMine(c.o[0]) + full([{ s: c.a, who: 'A' }, { s: c.b, who: 'B' }]), { mine: { lab: 'You chose', html: textMine(c.o[pick]) }, why: c.why }); }, i => esc(c.o[i]), 'long'); both(false);
   },
   say(st, _, el, foot) {
     const c = run.unit.says[st.n]; st.k ||= c.w[0];
     el.innerHTML = `${ask('Select the correct answer')}<div class="stim"><div class="passage">${line(c.t, { mark: -1 })}</div></div>`;
-    const box = choices(el, foot, st.opts, 0, ok => { const d = ok ? null : contrast(box, st.opts, 0, i => c.o[i]); judge(ok, foot, [{ s: c.o[0], fix: d?.fix }], { voice: plain(c.o[0]) }); }, i => line(c.o[i], { mark: -1 }), 'long');
+    const box = choices(el, foot, st.opts, 0, (ok, pick) => { const d = ok ? null : contrast(box, st.opts, 0, i => c.o[i]); judge(ok, foot, [{ s: c.o[0], fix: d?.fix }], { voice: plain(c.o[0]), mine: d && { lab: 'You chose', html: sentMine(c.o[pick], d.off) }, why: c.o[pick]?.why }); }, i => line(c.o[i], { mark: -1 }), 'long');
     $$('.passage', el).forEach(p => p.insertAdjacentHTML('beforeend', trBtn(c.t.e)));
   },
   note(st, _, el, foot) {
     const c = run.unit.notes[st.n], text = plain(c.s); st.k ||= c.w[0];
     el.innerHTML = `${ask('Read and choose True or False')}<div class="stim"><div class="ticket">${say(text)}<div>${line(c.s, { mark: -1 })}</div></div><div class="claim"><p class="tfq">True or false?</p>${line(c.q, { mark: -1 })}</div></div>`;
     foot.innerHTML = `<div class="tf"><button class="btn" data-a="1">${icon('yes')}True</button><button class="btn" data-a="">${icon('no')}False</button></div>`;
-    $('.tf', foot).onclick = e => { const b = e.target.closest('button'); if (!b) return; $('.ticket>div', el).insertAdjacentHTML('beforeend', `<p class="en">${esc(c.s.e)}</p>`); judge(!!b.dataset.a === c.a, foot, [{ s: c.q }], { title: `This statement is ${c.a ? 'true' : 'false'}:` }); };
+    $('.tf', foot).onclick = e => { const b = e.target.closest('button'); if (!b) return; $('.ticket>div', el).insertAdjacentHTML('beforeend', `<p class="en">${esc(c.s.e)}</p>`); judge(!!b.dataset.a === c.a, foot, textMine(c.a ? 'True' : 'False') + full([{ s: c.q }]), { mine: { lab: 'You chose', html: textMine(b.dataset.a ? 'True' : 'False') }, why: c.why }); };
   },
   type(st, w, el, foot) {
     const s = st.s || w.s, i = s.i;
     el.innerHTML = `${ask('Type the missing word')}<div class="stim">${ears(plain(s), 'sm')}<div class="passage plainp">${line(s, { hide: i })}<p class="en">${esc(s.e)}</p></div></div>`;
     const blank = $('.gap', el); blank.classList.add('live');
-    keypad(st, w, el, foot, blank, (ok, at) => judge(ok, foot, [{ s, fix: ok ? null : [i], fixc: ok ? null : { i, at } }], { voice: plain(s) })); if (!quiet()) voice(el, plain(s));
+    keypad(st, w, el, foot, blank, (ok, at, mine) => judge(ok, foot, ok ? [{ s }] : gloss(w, at) + full([{ s, fix: [i], fixc: { i, at } }]), { voice: plain(s), mine })); if (!quiet()) voice(el, plain(s));
   },
   spell(st, w, el, foot) {
     el.innerHTML = `${ask('Write this in Chinese')}<div class="stim mid"><p class="qq big">${esc(w.g)}</p><span class="tag">${esc(pos(w.pos))}</span><div class="gap live solo" lang="zh-CN"></div></div>`;
-    keypad(st, w, el, foot, $('.solo', el), (ok, fix) => judge(ok, foot, gloss(w, fix) + full([{ s: w.s }]), { voice: w.w }));
+    keypad(st, w, el, foot, $('.solo', el), (ok, fix, mine) => judge(ok, foot, gloss(w, fix) + full([{ s: w.s }]), { voice: w.w, mine }));
   },
   // Before a word made of characters already met is taught: what might it mean? Never counted, never wrong on the record.
   guess(st, w, el, foot) {
@@ -477,19 +491,19 @@ const STEPS = {
   gist(st, _, el, foot) {
     const w = D.byKey[st.of], s = w.s, zh = st.dir === 'zh', S = k => D.byKey[k].s;
     el.innerHTML = `${ask('Select the correct translation')}<div class="stim">${zh ? `<p class="qq big">${esc(s.e)}</p>` : `<div class="qline">${say(plain(s), 'Play the sentence')}<p class="zhq">${line(s, { mark: -1 })}</p></div>`}</div>`;
-    const box = choices(el, foot, st.opts, st.of, ok => { const d = ok || !zh ? null : contrast(box, st.opts, st.of, S); judge(ok, foot, [{ s, fix: d?.fix }], { voice: plain(s) }); }, k => zh ? line(S(k), { mark: -1 }) : esc(S(k).e), 'long');
+    const box = choices(el, foot, st.opts, st.of, (ok, pick) => { const d = ok || !zh ? null : contrast(box, st.opts, st.of, S); judge(ok, foot, [{ s, fix: d?.fix }], { voice: plain(s), mine: { lab: 'You chose', html: sentMine(S(pick), d?.off) } }); }, k => zh ? line(S(k), { mark: -1 }) : esc(S(k).e), 'long');
     if (!zh) speak(plain(s));
   },
   // the photograph the word was met with, alone: no English
   picword(st, w, el, foot) {
     const p = run.unit.pics[st.pic[0]][st.pic[1]];
     el.innerHTML = `${ask('Which word goes with the picture?')}<div class="hero-pic">${photo(p.pic, '', 'two')}</div>`;
-    const box = choices(el, foot, st.opts, w.w, (ok, pick) => { const d = ok ? null : contrastWord(box, pick, w.w); judge(ok, foot, gloss(w, d?.d.fix) + full([{ s: { ...p.s, i: p.s.t.indexOf(w.w) } }]), { voice: w.w }); }, o => `<b lang="zh-CN">${esc(o)}</b>`, 'zhs');
+    const box = choices(el, foot, st.opts, w.w, (ok, pick) => { const d = ok ? null : contrastWord(box, pick, w.w); judge(ok, foot, gloss(w, d?.d.fix) + full([{ s: { ...p.s, i: p.s.t.indexOf(w.w) } }]), { voice: w.w, mine: { lab: 'You chose', html: wordMine(pick) } }); }, o => `<b lang="zh-CN">${esc(o)}</b>`, 'zhs');
   },
   caption(st, _, el, foot) {
     const set = run.unit.pics[st.set], p = set[st.n];
     el.innerHTML = `${ask('Select the sentence that fits the picture')}<div class="hero-pic">${photo(p.pic, p.hint, 'two')}</div>`;
-    const box = choices(el, foot, st.opts, st.n, ok => { const d = ok ? null : contrast(box, st.opts, st.n, i => set[i].s); judge(ok, foot, [{ s: p.s, fix: d?.fix }], { voice: plain(p.s) }); }, i => line(set[i].s, { mark: -1 }), 'long');
+    const box = choices(el, foot, st.opts, st.n, (ok, pick) => { const d = ok ? null : contrast(box, st.opts, st.n, i => set[i].s); judge(ok, foot, [{ s: p.s, fix: d?.fix }], { voice: plain(p.s), mine: d && { lab: 'You chose', html: sentMine(set[pick].s, d.off) }, why: d && 'That sentence describes another picture.' }); }, i => line(set[i].s, { mark: -1 }), 'long');
   },
   write(st, w, el, foot) {
     // one new character in a lesson; in the Writing stop the whole word, one character after another on the same pad
@@ -501,7 +515,7 @@ const STEPS = {
     // The Writing stop takes one character through stages (exercises.js, WRITING): watch, trace, fade, memory; then the word in its sentence.
     const sg = st.stage, sn = WRITING.stages.indexOf(sg), part = sg && sg !== 'word' && run.unit.chars.find(x => x.c === st.c), sent = sg === 'word' && w.s.i >= 0 ? w.s : null;
     const title = { watch: 'Watch the stroke order', trace: 'Trace the character', fade: 'Write it as the outline fades', memory: 'Write it from memory', word: 'Write the word from memory' }[sg];
-    el.innerHTML = `${ask(title || (cs.length > 1 ? 'Write the word' : 'Write the character'))}${sent ? `<div class="wsent"><div>${line(sent, { hide: sent.i })}</div><p class="en">${esc(sent.e)}</p></div>` : ''}<div class="wordhead"><p class="pin" data-w="${esc(w.w)}">${esc(w.p)}</p><h2 lang="zh-CN"></h2>${say(w.w)}</div><p class="gl center">${esc(w.g)}</p>${part ? `<p class="cparts"><span><b lang="zh-CN">${esc(part.a)}</b> ${esc(part.ag)}</span><i>+</i><span><b lang="zh-CN">${esc(part.b)}</b> sounds like ${esc(part.bp)}</span></p>` : ''}${cs.length > 1 ? '<p class="wn num" role="status"></p>' : sn >= 0 ? `<p class="wn num">Step ${sn + 1} of ${WRITING.stages.length}</p>` : ''}
+    el.innerHTML = `${ask(title || (cs.length > 1 ? 'Write the word' : 'Write the character'))}${sent ? `<div class="wsent"><div>${line(sent, { hide: sent.i })}</div><p class="en">${esc(sent.e)}</p></div>` : ''}<div class="wordhead"><p class="pin" data-w="${esc(w.w)}">${esc(w.p)}</p><h2 lang="zh-CN"></h2>${say(w.w)}</div><p class="gl center">${esc(w.g)}</p>${part ? `<p class="cparts"><span><b lang="zh-CN">${esc(part.a)}</b> ${esc(part.ag)}</span><i>+</i><span><b lang="zh-CN">${esc(part.b)}</b> ${part.bg ? esc(part.bg) : `sounds like ${esc(part.bp)}`}</span></p>` : ''}${cs.length > 1 ? '<p class="wn num" role="status"></p>' : sn >= 0 ? `<p class="wn num">Step ${sn + 1} of ${WRITING.stages.length}</p>` : ''}
       <div class="pad"><svg class="grid" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0v100M0 50h100M0 0l100 100M100 0 0 100"/></svg><div id="ink"></div></div>`;
     head(); el.classList.toggle('ws', !!sent);
     foot.innerHTML = sg === 'watch' ? `<button class="round eye" aria-label="Watch again">${icon('redo')}</button><button class="btn go">Continue</button>`
@@ -531,14 +545,14 @@ const STEPS = {
   char(st, _, el, foot) {
     const c = run.unit.chars[st.n];
     el.innerHTML = `${ask('Learn characters')}<div class="card wordcard"><p class="pin">${esc(c.p)}</p><h2 class="hz" lang="zh-CN">${esc(c.c)}</h2><p class="gl">as in <span lang="zh-CN">${esc(c.w)}</span>, ${esc(D.byKey[c.k].g)}</p><div class="says">${say(c.c)}</div></div>
-      <div class="halves"><div class="card"><small>Meaning part</small><b lang="zh-CN">${esc(c.a)}</b><span>${esc(c.ag)}</span></div><i>+</i><div class="card"><small>Sound part</small><b lang="zh-CN">${esc(c.b)}</b><span>${esc(c.bp)}</span></div></div>
+      <div class="halves"><div class="card"><small>Meaning part</small><b lang="zh-CN">${esc(c.a)}</b><span>${esc(c.ag)}</span></div><i>+</i><div class="card"><small>${c.bg ? 'Other part' : 'Sound part'}</small><b lang="zh-CN">${esc(c.b)}</b><span>${esc(c.bg || c.bp)}</span></div></div>
       ${c.kin.length ? `<p class="body"><span lang="zh-CN">${esc(c.b)}</span> also gives the sound in ${c.kin.map(x => `<span class="kin">${token(x.c, x.p)}</span>`).join('')}</p>` : ''}`;
     cont(foot); speak(c.c);
   },
   part(st, _, el, foot) {
     const c = run.unit.chars[st.n];
     el.innerHTML = `${ask('Which part hints at the meaning?')}<div class="stim mid"><p class="pin">${esc(c.p)}</p><h2 class="hz" lang="zh-CN">${esc(c.c)}</h2><p class="cap">as in <span lang="zh-CN">${esc(c.w)}</span>, ${esc(D.byKey[c.k].g)}</p></div>`;
-    choices(el, foot, st.opts, c.a, ok => judge(ok, foot, `<p><b lang="zh-CN">${esc(c.a)}</b> is ${esc(c.ag)}. <b lang="zh-CN">${esc(c.b)}</b> (${esc(c.bp)}) gives the sound.</p>`), o => `<b lang="zh-CN">${esc(o)}</b>`, 'zhs');
+    choices(el, foot, st.opts, c.a, (ok, pick) => judge(ok, foot, `<p><b lang="zh-CN">${esc(c.a)}</b> is ${esc(c.ag)}. ${c.bg ? `<b lang="zh-CN">${esc(c.b)}</b> is ${esc(c.bg)}; it does not give the sound.` : `<b lang="zh-CN">${esc(c.b)}</b> (${esc(c.bp)}) gives the sound.`}</p>`, { mine: { lab: 'You chose', html: `<p><b lang="zh-CN">${esc(pick)}</b>${pick === c.b ? c.bg ? `: ${esc(c.bg)}` : `: the sound part (${esc(c.bp)})` : ''}</p>` } }), o => `<b lang="zh-CN">${esc(o)}</b>`, 'zhs');
   },
   join(st, _, el, foot) {
     const c = run.unit.chars[st.n], got = [];
@@ -546,13 +560,13 @@ const STEPS = {
     foot.innerHTML = '<button class="btn main go" disabled>Check</button>';
     const box = $('.opts', el), paint = () => { $$('.pickd b', el).forEach((b, i) => { b.textContent = got[i] == null ? '' : st.tiles[got[i]]; }); $$('button', box).forEach((b, i) => b.classList.toggle('sel', got.includes(i))); $('.go', foot).disabled = got.length !== 2; };
     box.onclick = e => { const b = e.target.closest('button'); if (!b) return; const i = +b.dataset.i, at = got.indexOf(i); if (at >= 0) got.splice(at, 1); else if (got.length < 2) got.push(i); else return; chime('tap'); paint(); };
-    $('.go', foot).onclick = () => { box.onclick = null; const s = got.map(i => st.tiles[i]); judge(s.includes(c.a) && s.includes(c.b), foot, `<p class="eq" lang="zh-CN">${esc(c.a)} + ${esc(c.b)} = ${esc(c.c)}</p>`); speak(c.c); };
+    $('.go', foot).onclick = () => { box.onclick = null; const s = got.map(i => st.tiles[i]); judge(s.includes(c.a) && s.includes(c.b), foot, `<p class="eq" lang="zh-CN">${esc(c.a)} + ${esc(c.b)} = ${esc(c.c)}</p><p class="en">${esc(c.ag)} + ${esc(c.bg || `the sound ${c.bp}`)}: ${esc(c.c)} ${esc(c.p)}, as in ${esc(c.w)}, ${esc(D.byKey[c.k].g)}</p>`, { mine: { lab: 'You built', html: `<p class="eq" lang="zh-CN">${s.map(esc).join(' + ')}</p>` } }); speak(c.c); };
     speak(c.c);
   },
   kin(st, _, el, foot) {
     const c = run.unit.chars[st.n], k = c.kin.find(x => x.c === st.a);
     el.innerHTML = `${ask('Spot the pattern')}<div class="stim mid"><p class="pin">${esc(c.p)}</p><h2 class="hz" lang="zh-CN">${esc(c.c)}</h2><p class="cap">Which character shares its sound part?</p></div>`;
-    choices(el, foot, st.opts, st.a, ok => { judge(ok, foot, `<p>Both use <b lang="zh-CN">${esc(c.b)}</b>: <span lang="zh-CN">${esc(c.c)}</span> ${esc(c.p)}, <span lang="zh-CN">${esc(k.c)}</span> ${esc(k.p)}, as in <span lang="zh-CN">${esc(k.w)}</span>.</p>`); speak(k.c); }, o => `<b lang="zh-CN">${esc(o)}</b>`, 'zhs');
+    choices(el, foot, st.opts, st.a, (ok, pick) => { judge(ok, foot, `<p>Both use <b lang="zh-CN">${esc(c.b)}</b>: <span lang="zh-CN">${esc(c.c)}</span> ${esc(c.p)}, <span lang="zh-CN">${esc(k.c)}</span> ${esc(k.p)}, as in <span lang="zh-CN">${esc(k.w)}</span>.</p>`, { mine: { lab: 'You chose', html: `<p><b lang="zh-CN">${esc(pick)}</b>: no ${esc(c.b)} in it.</p>` } }); speak(k.c); }, o => `<b lang="zh-CN">${esc(o)}</b>`, 'zhs');
   },
   grammar(st, _, el, foot) {
     const g = run.unit.lessons[st.n].grammar;
@@ -586,7 +600,8 @@ const STEPS = {
       const x = d.l[n], want = x.s.t.filter(t => !isPunct(t)), box = document.createElement('div'); let tries = 0;
       box.className = 'rp'; go.disabled = true; go.textContent = 'Your turn';
       const done = ok => { box.remove(); go.disabled = false; go.textContent = 'Next line'; add(true); chat.lastElementChild.classList.add('mine', ok ? 'got' : 'given'); if (cued()) turn(); };
-      const slip = () => { if (++tries > 1) return setTimeout(() => done(false), 500); $('.rpn', box).textContent = 'Not quite. One more try.'; };
+      // a wrong line: what it means, why it is wrong where that is known, then one more try
+      const slip = said => { const n = $('.rpn', box), last = ++tries > 1; n.innerHTML = `<b>Not quite.</b>${said?.e ? ` You said: “${esc(said.e)}”` : ''}${said?.why ? ` ${esc(said.why)}` : ''}${last ? '' : ' One more try.'}`; if (last) setTimeout(() => done(false), said?.e ? 2600 : 500); };
       if (x.how === 'build') {
         const tiles = shuffle(want.map((t, i) => ({ t, i }))), got = [];
         box.innerHTML = `<p class="cue">${esc(x.cue)}</p><p class="rpn" role="status"></p><div class="rptray" lang="zh-CN"></div><div class="rptiles" lang="zh-CN">${tiles.map((o, j) => `<button class="tile" data-j="${j}">${esc(o.t)}</button>`).join('')}</div>`;
@@ -596,7 +611,7 @@ const STEPS = {
       } else {
         const opts = shuffle([x.s, ...(x.x || [])]);
         box.innerHTML = `<p class="cue">${esc(x.cue)}</p><p class="rpn" role="status"></p><div class="rpo">${opts.map((s, j) => `<button class="rpb" data-j="${j}">${line(s, { mark: -1 })}</button>`).join('')}</div>`;
-        box.onclick = e => { const b = e.target.closest('.rpb'); if (!b || b.disabled) return; if (opts[+b.dataset.j] === x.s) return done(true); b.disabled = true; b.classList.add('no'); slip(); };
+        box.onclick = e => { const b = e.target.closest('.rpb'); if (!b || b.disabled) return; if (opts[+b.dataset.j] === x.s) return done(true); b.disabled = true; b.classList.add('no'); slip(opts[+b.dataset.j]); if (tries > 1) box.onclick = null; };
       }
       chat.append(box); box.scrollIntoView({ block: 'center', behavior: calm() ? 'auto' : 'smooth' });
     };
@@ -628,7 +643,8 @@ const STEPS = {
     const src = st.from === 'talk' ? run.unit.talks[st.n] : st.from === 'story' ? run.unit.story : run.unit.dialogues[st.d], x = st.from === 'talk' ? src.q : src.qs[st.n];
     const back = st.from === 'story' ? src.p : st.from === 'dialogue' ? src.l.map(l => l.s) : null;
     el.innerHTML = `${ask(st.from === 'talk' ? 'Quick check' : 'Answer the question')}<div class="stim"><p class="qq big">${esc(x.q)}</p>${back ? `<button class="lit look">${icon('story')}Look back at the ${st.from}</button>` : ''}</div>`;
-    choices(el, foot, x.o, x.o[x.a], ok => judge(ok, foot, `<p class="ans1">${esc(x.o[x.a])}</p>`), o => /[\u4e00-\u9fff]/.test(o) ? `<span class="ozh" lang="zh-CN">${esc(o)}</span>` : esc(o), 'long');
+    const oe = i => x.oe?.[i] && /[\u4e00-\u9fff]/.test(x.o[i]) ? esc(x.oe[i]) : '';
+    choices(el, foot, x.o, x.o[x.a], (ok, pick) => { if (x.qe) $('.qq', el).insertAdjacentHTML('afterend', `<p class="en qe">${esc(x.qe)}</p>`); judge(ok, foot, textMine(x.o[x.a], oe(x.a)) + (ok && x.why ? `<p class="why">${esc(x.why)}</p>` : ''), { mine: { lab: 'You chose', html: textMine(pick, oe(x.o.indexOf(pick))) }, why: x.why }); }, o => /[\u4e00-\u9fff]/.test(o) ? `<span class="ozh" lang="zh-CN">${esc(o)}</span>` : esc(o), 'long');
     if (back) $('.look', el).onclick = () => openSheet(`<div class="tale">${back.map(s => `<div class="para">${line(s, { mark: -1 })}</div>`).join('')}</div>`);
   },
   // Say it from the meaning, then hear the model. The second time round there is only the meaning to go on.

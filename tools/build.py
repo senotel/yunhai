@@ -126,6 +126,18 @@ def characters(ks, ink):
         if x['c'] not in ink: d = json.load(open(f"{PACKS}/hz/package/{x['c']}.json", encoding='utf-8')); ink[x['c']] = {'strokes': d['strokes'], 'medians': d['medians']}
     return best
 # short conversations, situations and notes: the practice steps are built from these
+# What every wrong reply and every question means, and why (content/answers.json): chapter, then the exact Chinese text,
+# so a line that is changed can never carry the translation of the old one. A line with no entry is left without: tests say so.
+answers = json.load(open('content/answers.json', encoding='utf-8'))
+def wrong(ch, x):
+    a = answers.get(ch, {}).get('x', {}).get(x.replace(' ', ''), {})
+    return {**seg({'s': x, 'e': a.get('e', '')}), **({'why': a['why']} if a.get('why') else {})}
+def asked(ch, qs):
+    out = []
+    for q in qs:
+        a = answers.get(ch, {}).get('q', {}).get('｜'.join([q['q'], *q['o']]))   # known by its text and its choices
+        out.append({**q, **({'qe': a['qe'], 'oe': [a['o'].get(o, '') for o in q['o']], 'why': a['why']} if a else {})})
+    return out
 def practice(n, i, halves):
     f = f'content/chats/theme{n}.json'
     if not os.path.exists(f): return {'chats': [], 'says': [], 'notes': []}
@@ -134,12 +146,30 @@ def practice(n, i, halves):
     chats = []
     for j, c in enumerate(u['chats']):
         chats.append({'a': seg({'s': c['a'], 'e': c['ae']}), 'b': seg({'s': c['b'], 'e': c['be']}),
-                      'x': [seg({'s': x, 'e': ''}) for x in c['x']], 'q': c['q'], 'o': c['o'], 'h': c.get('h', j // 4), 'w': uses(c['a'], c['b'])})
+                      'x': [wrong(f't{n}u{i + 1}', x) for x in c['x']], 'q': c['q'], 'o': c['o'], 'h': c.get('h', j // 4), 'w': uses(c['a'], c['b'])})
     return {'chats': chats,
             'says': [{'t': seg({'s': c['t'], 'e': c['e']}), 'o': [seg({'s': x, 'e': e}) for x, e in zip(c['o'], c['oe'])], 'h': j // 2, 'w': uses(c['t'], c['o'][0])} for j, c in enumerate(u['says'])],
             'notes': [{'s': seg(c), 'q': seg({'s': c['q'], 'e': c['qe']}), 'a': c['a'], 'h': j // 2, 'w': uses(c['s'], c['q'])} for j, c in enumerate(u['notes'])]}
 # a character and the pieces it is built from, two at most
 tidym = lambda d: '; '.join(x.strip() for x in re.split('[;,]', re.sub(r'\(.*?\)', '', d or '')) if x.strip())[:44].rsplit(';', 1)[0] if len(d or '') > 44 else (d or '')
+# What a character says inside a word: its own plain gloss and reading, content/chars.json
+own = json.load(open('content/chars.json', encoding='utf-8'))
+def syllables(w):
+    out, p = [], w['p'].lower().replace(' ', '').replace('-', '').replace('’', '').replace("'", '')
+    for i, c in enumerate(w['w']):
+        ps = {x for h in pinyin(c, style=Style.TONE, heteronym=True) for x in h} | {bare(x) for h in pinyin(c, style=Style.TONE, heteronym=True) for x in h}
+        if c == '儿': ps.add('r')
+        if c == '一': ps |= {'yí', 'yì'}
+        if c == '不': ps.add('bú')
+        out.append(sorted(ps, key=len, reverse=True))
+    def fit(i, rest):
+        if i == len(out): return [] if not rest else None
+        for x in out[i]:
+            if rest.startswith(x) and (r := fit(i + 1, rest[len(x):])) is not None: return [x] + r
+    r = fit(0, p)
+    if r is None: print('no syllables for', w['w'], w['p'])
+    return r or []
+heard, backs = collections.defaultdict(collections.Counter), {}
 def tree(ch):
     x = parts.get(ch)
     if not x: return None
@@ -156,7 +186,21 @@ def tree(ch):
         i, n = 1, 3 if d[0] in '⿲⿳' else 2
         for _ in range(n): i, c = read(i); top.append(c)
     ok = top and all(c and c != '？' and parts.get(c, {}).get('definition') for c in top)
-    return {'p': (x['pinyin'] or [''])[0], 'm': tidym(x.get('definition')), **({'b': [[c, (parts[c]['pinyin'] or [''])[0], tidym(parts[c]['definition'])] for c in top]} if ok else {})}
+    g = own['chars'][ch]
+    say = lambda c: own['read'].get(c) or heard[c].most_common(1)[0][0] if heard.get(c) else (parts[c]['pinyin'] or [''])[0]
+    part = lambda c: own['parts'].get(c) or (lambda v: v if isinstance(v, str) else v[0])(own['chars'][c])
+    return {'p': say(ch), 'm': g if isinstance(g, str) else g[0], **({'b': [[c, say(c), part(c)] for c in top]} if ok else {})}
+def inword(w):
+    # the characters that sound or mean something else in this word: {word key + character: tree}
+    out = {}
+    for c, p in zip(w['w'], syllables(w)):
+        t = tree(c); g = own['chars'].get(c)
+        if not t: continue
+        m = next((x[0] for x in g[1:] if w['k'] in x[1] or len(w['w']) > 1 and w['w'] in x[1]), None) if isinstance(g, list) else None
+        # a light or shifted syllable keeps the character's own tone; another reading is shown
+        q = t['p'] if bare(p) == bare(t['p']) and (p == bare(p) or c in '一不') else p
+        if m or q != t['p']: out[w['k'] + c] = {**t, 'p': q, 'm': m or t['m']}
+    return out
 dump = lambda o, f: json.dump(o, open(f, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 os.makedirs('data', exist_ok=True); os.makedirs('art', exist_ok=True)
 need, leads, second2 = {}, [], {}
@@ -205,18 +249,18 @@ for n in range(1, 17):
                 ls.append({'words': [w['k'] for w in part], 'grammar': {'p': g['p'], 'n': g['n'], 'ex': [seg(x) for x in g['ex']]} if half else None, **({'hand': h} if (h := hands[len(ls)]) else {})})
             who = list(dict.fromkeys(x['w'] for x in l['dialogue']))
             # a role-play: `me` is the learner's part, and each of their turns has a cue in English and either two wrong lines (pick) or tiles (build)
-            turn = lambda x: {'cue': x['cue'], 'how': x['how'], **({'x': [seg(y) for y in x['x']]} if x['x'] else {})} if x.get('cue') else {}
-            dl.append({'en': l['en'], 'zh': l['zh'], **({'me': l['me']} if l.get('me') else {}), 'l': [{'w': x['w'], 's': seg(x), **turn(x)} for x in l['dialogue']], 'qs': l['qs']})
+            turn = lambda x: {'cue': x['cue'], 'how': x['how'], **({'x': [{**seg(y), **({'why': y['why']} if y.get('why') else {})} for y in x['x']]} if x['x'] else {})} if x.get('cue') else {}
+            dl.append({'en': l['en'], 'zh': l['zh'], **({'me': l['me']} if l.get('me') else {}), 'l': [{'w': x['w'], 's': seg(x), **turn(x)} for x in l['dialogue']], 'qs': asked(uid, l['qs'])})
         st = u['story']
         halves = [[w['k'] for w in groups[j] + groups[j + 1]] for j in (0, 2)]
         pr = practice(n, i, halves)
         # these lessons branch off the path once the second pit stop is behind you
         chars = chosen([{**c, 'kin': [], **u.get('chars', {}).get(c['c'], {})} for c in plan[uid]['characters']], ink) if uid in plan else characters([k for h in halves for k in h], ink) if n > 1 or i > 1 else []
         ph = shots[uid]; leads.append(ph['lead'])
-        units.append({'id': uid, **({'moved': moved[uid]} if uid in plan else {}), 'lead': {'en': u['lead']['en'], 'pic': shot(ph['lead'])}, 'lessons': ls,
+        units.append({'id': uid, **({'moved': moved[uid]} if uid in plan else {}), 'lead': {'en': u['lead']['en'], **({'last': u['lead']['last']} if u['lead'].get('last') else {}), 'pic': shot(ph['lead'])}, 'lessons': ls,
                       'pics': [[{'pic': shot(p), 's': seg(p), 'hint': p['hint'], **({'no': p['no']} if p.get('no') else {})} for p in row] for row in ph['pics']],
                       'talks': [{'t': t['t'], 'b': t['b'], 'ex': [{'s': seg(x), 'ok': x['ok']} for x in t['ex']], 'q': t['q']} for t in u['talks']],
-                      'dialogues': dl, **pr, 'chars': chars, 'story': {'en': st['en'], 'zh': st['zh'], 'pic': shot(ph['story']), 'p': [seg(x) for x in st['p']], 'qs': st['qs']}})
+                      'dialogues': dl, **pr, 'chars': chars, 'story': {'en': st['en'], 'zh': st['zh'], 'pic': shot(ph['story']), 'p': [seg(x) for x in st['p']], 'qs': asked(uid, st['qs'])}})
         out.append({'id': uid, 'en': u['en'], 'zh': u['zh'], 'goal': u['goal'], 'pic': ph['lead']['p'], 'n': sum(len(l['words']) for l in ls),
                     'story': st['en'], 'c': ''.join(x['c'] for x in chars), 'talks': [t['t'] for t in u['talks']]})
     dump({'units': units}, f'data/theme{n}.json')
@@ -231,7 +275,7 @@ for n in range(1, 17):
         s = next((s for s in fit if s.get('m', {}).get(j(s)) == w['s'].get('m', {}).get(at)), fit[0] if fit else None)
         if s: second[w['k']] = {**s, 'i': j(s)}
         if w['k'] in second2: second[w['k']] = second2[w['k']]   # written for the word: it comes before any line found
-    dump({'s': second, 'c': {c: t for c in dict.fromkeys(''.join(w['w'] for w in words if w['th'] == n)) if (t := tree(c))}}, f'data/more{n}.json')
+    backs[n] = second
     need[n] = set(here)
     dump(ink, f'data/strokes{n}.json')
     outline.append({'n': n, 'pic': shots[shots['cover']]['lead']['p'], **names[n - 1], 'units': out})
@@ -240,6 +284,11 @@ jobs = [(k, p, f) for k, fs in need.items() for p, f in sorted(fs)] + [('core', 
 def fit(j): k, p, f = j; return pack(crop(photo(p), f, 1), 192, 192, 78) if k == 'core' else pack(crop(photo(p), f, 1.5), 840, 560, 62)
 with concurrent.futures.ThreadPoolExecutor(4) as ex: done = list(ex.map(fit, jobs))
 for k in ['core', *need]: dump({str(p): d for (x, p, _), d in zip(jobs, done) if x == k}, f'art/{k}.json')
+for w in words:
+    for c, p in zip(w['w'], syllables(w)):
+        if p != bare(p) and not (c in '一不' and p not in ('yī', 'bù')): heard[c][p] += 1
+for n, second in backs.items():
+    dump({'s': second, 'c': {k: t for w in words if w['th'] == n for k, t in inword(w).items()} | {c: t for c in dict.fromkeys(''.join(w['w'] for w in words if w['th'] == n)) if (t := tree(c))}}, f'data/more{n}.json')
 dump(words, 'data/words.json')
 dump(outline, 'data/outline.json')
 print(len(art), 'pictures;', len(seen), 'characters with strokes')
@@ -248,7 +297,10 @@ def look(t):
     if t in WORDS: ss = [m if r is None else [r, m] for r, m in WORDS[t]]; return ss if len(ss) > 1 else WORDS[t][0][1]
     return extra['gloss'].get(t) or gloss.get(t, '')   # not in the inventory yet: tests/senses.test.js asks for it
 own = {w['w'] for w in words}
-d = {t: look(t) for t in used if t not in own or len(WORDS.get(t, ())) > 1}
+# the sentences of the travel guide say themselves which sense they mean (content/guide.json, fourth value of a sentence)
+said = lambda o: [o] if isinstance(o, list) and len(o) > 2 and isinstance(o[0], str) and han.search(o[0]) else [y for x in (o if isinstance(o, list) else o.values() if isinstance(o, dict) else ()) for y in said(x)]
+abroad = [t for x in said(json.load(open('content/guide.json', encoding='utf-8'))) for t in x[0].split(' ') if han.search(t)]
+d = {t: look(t) for t in dict.fromkeys([*used, *abroad]) if t not in own or len(WORDS.get(t, ())) > 1}
 dump(d, 'data/dict.json')
 if guessed: print(len(guessed), 'sentences with a guessed sense: python3 tools/senses.py lists them; first:', next(iter(guessed)))
 print(len(words), 'words;', len(d), 'dictionary entries; no gloss:', [t for t, g in d.items() if not g][:60])

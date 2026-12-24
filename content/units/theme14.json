@@ -129,7 +129,7 @@
 {"s":"第四 天 ， 有 人 敲 门 。 是 刘 阿姨 ！ 林晓雨 紧张 得 差点儿 把 茶 倒 在 本子 上 。","e":"On the fourth day, there was a knock at the door. It was Auntie Liu! Lin Xiaoyu was so nervous that she nearly poured tea over the notebook."},
 {"s":"“ 如果 能 修 房子 ， 又 不用 搬走 ， 我 就 签 。 ” 刘 阿姨 坐 了 下来 ， “ 你们 这儿 的 茶 ， 给 我 也 来 一 杯 。 ”","e":"'If the houses can be repaired and we don't have to move out, I'll sign.' Auntie Liu sat down. 'And I'll have a cup of that tea of yours.'"},
 {"s":"林晓雨 笑 了 。 原来 矛盾 没有 那么 大 ， 大家 想 要 的 都 是 稳定 的 生活 。","e":"Lin Xiaoyu smiled. The conflict wasn't so big after all. What everyone wanted was a stable life."}],
-"qs":[{"q":"林晓雨觉得什么样的意见才有用？","o":["支持他们的意见","真实的意见","专家的意见"],"a":1},{"q":"姥姥拿出了什么？","o":["一份协议","一封信","一张老照片"],"a":2},{"q":"刘阿姨什么时候会签名？","o":["房子能修，又不用搬走","茶馆送她面条","新楼有电梯"],"a":0}]}},
+"qs":[{"q":"林晓雨觉得什么样的意见才有用？","o":["支持他们的意见","真实的意见","专家的意见"],"a":1},{"q":"姥姥拿出了什么？","o":["一份协议","一封信","一张老照片"],"a":2},{"q":"在什么情况下，刘阿姨会签名？","o":["房子能修，又不用搬走","茶馆送她面条","新楼有电梯"],"a":0}]}},
 
 {"id":"3a","en":"Follow political news","zh":"看懂时事新闻", "goal": "Follow news about leaders, major events and what drives change.","icon":"📺",
 "lead":{"en":"It's film night, and you picked the political drama. Your uncle has already paused it four times to explain the history of a country that doesn't exist.","b":"room","o":"📺 78 80 36; 🧔 48 90 38; 😩 16 92 28; 🍿 72 95 19"},

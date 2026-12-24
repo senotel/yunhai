@@ -53,3 +53,17 @@ test(`${TRAPS.length} traps`, () => {
     assert.ok(n, `no sentence has “${part}” any more: pick another`);
   }
 });
+
+// The characters on the back of a card: content/chars.json, tree() in tools/build.py
+test('a character is explained as it sounds and means in that word', () => {
+  const bare = p => p.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase(), flatten = p => p.toLowerCase().replace(/[ '’-]/g, '');
+  const more = Object.fromEntries(readdirSync(root + 'data').filter(f => /^more\d+\.json$/.test(f)).map(f => [+f.match(/\d+/)[0], read('data/' + f).c]));
+  for (const w of words) {
+    const says = [...w.w].map(c => { const t = more[w.th][w.k + c] || more[w.th][c]; assert.ok(t?.m && t.p, `${w.w}: ${c} has no meaning`); for (const x of t.b || []) assert.ok(x[1] && x[2] || x[2], `${c}: ${x[0]}`); return t.p; });
+    // syllable by syllable; a light syllable, 一, 不 and the r of 儿 may sound another way in the word
+    const words1 = flatten(w.p), fit = (i, r) => i === says.length ? !r : [says[i], bare(says[i]), ...('一不'.includes(w.w[i]) ? ['yí', 'yì', 'bú'] : []), ...(w.w[i] === '儿' ? ['r'] : [])].some(s => r.startsWith(s) && fit(i + 1, r.slice(s.length)));
+    assert.ok(fit(0, words1), `${w.w} ${w.p}: its characters say ${says.join(' ')}`);
+  }
+  const m = (k, c) => { const w = words.find(x => x.k === k); return (more[w.th][k + c] || more[w.th][c]).m; };
+  for (const [k, c, want, not] of [['亲切', '切', /close/, /cut/], ['适当', '当', /right|suitable/, /act/], ['相册', '相', /photo/, /each/], ['成长', '长', /grow/, /long/], ['宿舍', '舍', /building/, /give up/], ['重复', '重', /again/, /heavy/], ['角色', '角', /role/, /corner/], ['好奇', '好', /like/, /good/], ['处a', '处', /get along/, /place/]]) { assert.match(m(k, c), want, k); assert.doesNotMatch(m(k, c), not, k); }
+});

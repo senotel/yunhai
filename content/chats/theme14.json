@@ -714,7 +714,7 @@
      "be": "Because this job is fairly stable.",
      "x": [
       "因为 这 份 工作 特别 不 稳定 。",
-      "因为 我 明天 就 去 新 公司 上班 。"
+      "我 是 三 年 前 换 的 工作 。"
      ],
      "q": "Why does the speaker stay in the job?",
      "o": [
@@ -1188,7 +1188,7 @@
      "be": "Just send them to the school's email address.",
      "x": [
       "下 星期五 以前 提交 就 行 。",
-      "交 两 张 照片 就 行 。"
+      "报名 的 人 一共 有 两百 个 。"
      ],
      "q": "How should the documents be sent?",
      "o": [

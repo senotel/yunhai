@@ -106,7 +106,7 @@
      "b": "没 病 ， 就是 有点儿 饿 。",
      "be": "I'm not ill, just a bit hungry.",
      "x": [
-      "没 病 ， 就是 有点儿 发烧 。",
+      "没 病 ， 你 的 脸色 很 好 。",
       "他 病 了 ， 脸色 很 不 好 。"
      ],
      "q": "What is wrong with the speaker?",
@@ -256,7 +256,7 @@
      "be": "Don't rush me, I'm looking for the tickets.",
      "x": [
       "别 催 ， 电影 已经 结束 了 。",
-      "你 快 点儿 ， 我 都 等 半天 了 。"
+      "电影 是 昨天 晚上 八 点 开始 的 。"
      ],
      "q": "What is the speaker doing?",
      "o": [
@@ -710,8 +710,8 @@
     {
      "a": "你 腿 上 的 疼痛 好 一点儿 了 吗 ？",
      "ae": "Is the pain in your leg any better?",
-     "b": "再 疼 也 得 坚持 锻炼 。",
-     "be": "However much it hurts, I have to keep exercising.",
+     "b": "好 多 了 ， 不过 再 疼 也 得 坚持 锻炼 。",
+     "be": "Much better, but however much it hurts I have to keep exercising.",
      "x": [
       "他 的 腿 比 昨天 好 多 了 。",
       "我 的 腿 从来 没 疼 过 。"

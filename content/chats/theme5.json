@@ -436,7 +436,7 @@
      "b": "对不起 ， 今天 的 号 都 挂 完 了 。",
      "be": "Sorry, today's appointments have all gone.",
      "x": [
-      "挂号 的 地方 在 一 楼 门口 。",
+      "我 昨天 也 来 这儿 挂 过 号 。",
       "他 昨天 下午 就 挂 上 号 了 。"
      ],
      "q": "Can they see a doctor today?",
@@ -895,7 +895,7 @@
      "be": "Yes, but it'll take a while.",
      "x": [
       "我 的 头痛 已经 治 好 了 。",
-      "治 头痛 的 医生 在 二 楼 。"
+      "你 的 头痛 是 上 个 月 开始 的 。"
      ],
      "q": "What does the doctor say?",
      "o": [
