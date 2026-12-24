@@ -87,5 +87,20 @@
 .planp:empty{display:none}.planp{margin:18px 0 6px}.planp .plan{margin-top:0}.side>.plan{margin:0 0 16px}@media(min-width:1200px){.planp{display:none}}
 
 /* the mark in the row of pills: it takes its place as the page's own header scrolls away, so the name is always in sight */
-.hm{flex:none;width:0;height:44px;margin-right:-6px;padding:0;display:grid;place-items:center;overflow:hidden;opacity:0;color:var(--ink);transition:width var(--d-base) var(--ease),margin var(--d-base) var(--ease),opacity var(--d-fast)}
-.hm svg{width:32px;height:32px;flex:none}.hm.on{width:38px;margin-right:0;opacity:1}.hm:active svg{transform:scale(.92)}
+/* ---------- the head of Learn ----------
+   The large mark and the row of pills are one thing in two states. Over the first --H pixels of the page the mark shrinks into its place,
+   the name fades where it stands, the pill makes room and the row gains its ground, all driven by the scroll itself, so nothing pops,
+   lags behind the finger or changes its text. --H, --hx, --hy: measured in js/path.js. */
+.hm{flex:none;width:34px;height:44px;margin-right:4px;padding:0;display:grid;place-items:center;color:var(--ink);z-index:1}
+.hm svg{width:48px;height:48px;margin:0 -9px 0 -5px;scale:.7}
+/* the ground reaches up past the top of the page, so its edge is never seen on the way */
+.learn .hud::before{top:calc(-1*var(--H,0px))}
+.yh .ymk{visibility:hidden}.yh b{font-weight:inherit}
+@keyframes h-mark{from{transform:translate(var(--hx,0),var(--hy,0))}}@keyframes h-size{from{scale:1}}
+@keyframes h-name{from{transform:none;opacity:1}42%{opacity:0}to{transform:translateY(var(--H,0));opacity:0}}
+@keyframes h-pill{from{translate:-44px}55%{translate:none}}@keyframes h-ground{from{opacity:0}}
+.learn .hm{animation:h-mark linear both}.learn .hm svg{animation:h-size linear both}.learn .yh b{animation:h-name linear both}.learn .badge{animation:h-pill linear both}.learn .hud::before{animation:h-ground linear both}
+@supports(animation-timeline:scroll()){.learn .hm,.learn .hm svg,.learn .yh b,.learn .badge,.learn .hud::before{animation-timeline:scroll(root);animation-range:0 var(--H,64px)}}
+@supports not (animation-timeline:scroll()){.learn .hm,.learn .hm svg,.learn .yh b,.learn .badge,.learn .hud::before{animation-duration:1s;animation-play-state:paused;animation-delay:calc(var(--p,0)*-1s)}}
+@media(prefers-reduced-motion:reduce){.learn .hm,.learn .hm svg,.learn .yh b,.learn .badge,.learn .hud::before{animation:none!important}.yh .ymk{visibility:visible}}
+@media(min-width:900px){.hm{display:none}.learn .badge,.learn .hud::before{animation:none}}

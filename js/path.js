@@ -69,19 +69,30 @@ export function learn() {
   const cur = {}; for (const v of t.units) for (const id of nodeIds(v)) cur[id] = { p: share(id), g: state.done[id]?.g ? 1 : 0 };
   const ids = seen && !reduce() ? Object.keys(cur).filter(id => seen[id]) : [], fid = ids.find(id => cur[id].p === 1 && seen[id].p < 1) || ids.find(id => cur[id].g && !seen[id].g);
   const fx = fid ? { id: fid, gold: seen[fid].p === 1, p0: seen[fid].p === 1 ? 0 : seen[fid].p } : null; seen = { ...seen, ...cur };
-  main.innerHTML = `<div class="learn"><div class="yh" aria-hidden="true"><i class="ymk"></i>Yunhai</div><header class="hud"><button class="hm" tabindex="-1" aria-label="Yunhai. Back to the top"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="5.75" stroke-linecap="round" stroke-linejoin="round" d="M22.5 12H41.5M6 26H58M31 26L16.29 47.85Q13.5 52 18.5 52H47A8 8 0 1 0 41.97 37.78A9 9 0 0 0 27.24 31.58"/></svg></button><button class="badge glass" aria-haspopup="dialog" aria-expanded="false" aria-label="Unit ${t.n}, ${esc(t.en)}. Open the course"><span class="num"><i>${esc(t.en)}</i><b>Unit ${t.n}</b></span>${icon('down')}</button><span class="sp"></span>
+  main.innerHTML = `<div class="learn"><div class="yh" aria-hidden="true"><i class="ymk"></i><b>Yunhai</b></div><header class="hud"><button class="hm" tabindex="-1" aria-label="Yunhai. Back to the top"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="5.75" stroke-linecap="round" stroke-linejoin="round" d="M22.5 12H41.5M6 26H58M31 26L16.29 47.85Q13.5 52 18.5 52H47A8 8 0 1 0 41.97 37.78A9 9 0 0 0 27.24 31.58"/></svg></button><button class="badge glass" aria-haspopup="dialog" aria-expanded="false" aria-label="Unit ${t.n}, ${esc(t.en)}. Open the course"><span class="num"><i>${esc(t.en)}</i><b>Unit ${t.n}</b></span>${icon('down')}</button><span class="sp"></span>
     <a href="#streak" class="chip glass c-fl${st ? '' : ' cold'}" aria-label="Streak: ${st} day${st === 1 ? '' : 's'} in a row">${icon('flame')}${st}</a><a href="#xp" class="chip glass c-xp${up ? ' up' : ''}" aria-label="${pts} experience points">${icon('bolt')}${pts.toLocaleString()}</a></header>
     <div class="utitle"><small class="num">HSK 3.0 · Level 5 · Unit ${t.n} of ${D.outline.length}</small><h1>${esc(t.en)}</h1><p lang="zh-CN">${esc(t.zh)}</p></div><div class="planp">${planCard()}</div>
     ${road(t, now, from, fx)}${finish(t, nx)}${aside(t, now, u)}
     ${u ? `<button class="round tohere off" aria-label="Go to your place">${icon('down')}</button>` : ''}</div>`;
   const go = n => { section = n; learn(); scrollTo(0, 0); };
   $('.badge').onclick = () => course(go);
-  // the pill never cuts a name short: it carries the unit's name where the whole name fits, and "Unit N" where it does not
+  // the pill never cuts a name short: it carries the unit's name where the whole name fits beside the mark, and "Unit N" where it does
+  // not. The place of the mark is always kept free, so the answer is the same at the top of the page and further down.
   const fit = () => { const b = $('.badge'); if (!b) return removeEventListener('resize', fit); b.classList.remove('short'); const sp = $('span', b); b.classList.toggle('short', sp.scrollWidth > sp.clientWidth + 1); };
   fit(); addEventListener('resize', fit); document.fonts?.ready.then(fit);
-  // the mark joins the row of pills once the name of the app has left the top of the page; a tap on it goes back up
-  const hm = $('.hm'), sink = () => { if (!hm.isConnected) return removeEventListener('scroll', sink); const on = scrollY > 44; if (on !== hm.classList.contains('on')) { hm.classList.toggle('on', on); hm.tabIndex = on ? 0 : -1; } };
-  addEventListener('scroll', sink, { passive: true }); hm.onclick = () => scrollTo({ top: 0, behavior: reduce() ? 'auto' : 'smooth' }); hm.addEventListener('transitionend', fit); requestAnimationFrame(sink);
+  // One mark: large beside the name of the app at the top, and it shrinks into the row of pills as the page moves. Every part follows the
+  // finger (css/path.css, "the head of Learn"); here only the distances are measured, and older browsers are told how far along it is.
+  const hm = $('.hm'), hud = $('.hud'), yh = $('.yh'), root = $('.learn');
+  const gauge = () => { if (!hm.isConnected) return removeEventListener('resize', gauge); const big = $('.ymk', yh), H = yh.offsetHeight ? hud.offsetTop - yh.offsetTop : 0;
+    root.style.setProperty('--H', H + 'px'); root.style.setProperty('--hx', big.offsetLeft + big.offsetWidth / 2 - hm.offsetLeft - hm.offsetWidth / 2 - hud.offsetLeft + 'px');
+    root.style.setProperty('--hy', big.offsetTop + big.offsetHeight / 2 - hud.offsetTop - hm.offsetTop - hm.offsetHeight / 2 + 'px'); };
+  gauge(); addEventListener('resize', gauge); document.fonts?.ready.then(gauge);
+  const linked = CSS.supports('animation-timeline: scroll()'), H = () => parseFloat(root.style.getPropertyValue('--H')) || 0;
+  const sink = () => { if (!hm.isConnected) return removeEventListener('scroll', sink); const p = H() ? Math.min(1, scrollY / H()) : 1; if (!linked) root.style.setProperty('--p', p); hm.tabIndex = p === 1 ? 0 : -1; };
+  addEventListener('scroll', sink, { passive: true }); hm.onclick = () => scrollTo({ top: 0, behavior: reduce() ? 'auto' : 'smooth' }); requestAnimationFrame(sink);
+  // let go half way and it settles to the nearer end
+  const rest = () => { if (!hm.isConnected) return removeEventListener('scrollend', rest); const h = H(), y = scrollY; if (h && y > 1 && y < h - 1 && !reduce()) scrollTo({ top: y < h / 2 ? 0 : h, behavior: 'smooth' }); };
+  addEventListener('scrollend', rest, { passive: true });
   // the pills beside it never give way: when a number grows, the name is measured again
   if (self.ResizeObserver) { const ro = new ResizeObserver(fit); $$('.hud .chip').forEach(c => ro.observe(c)); ro.observe($('.hud')); }
   if ($('.nextsec')) $('.nextsec').onclick = () => go(nx.n);
