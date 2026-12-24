@@ -2,14 +2,9 @@
 import { icon } from './icons.js';
 import { $, esc, openSheet, closeSheet } from './core.js';
 
-// Back goes back when this page was reached from inside the app; opened cold, it goes to the page it belongs under.
-let moves = 0;
-addEventListener('hashchange', () => { moves++; if (Date.now() - snackAt > 600) hideSnack(); }); // an Undo belongs to the page it was offered on
+// Back in the top row goes to the page this one belongs under (js/back.js keeps the place on that page).
+addEventListener('yh:nav', () => { if (Date.now() - snackAt > 600) hideSnack(); }); // an Undo belongs to the page it was offered on
 export const top = (title, { back = '#me', right = '', cls = '' } = {}) => `<header class="tbar ${cls}"><a class="ib" data-back href="${back}" aria-label="Back">${icon('left')}</a><h1>${esc(title)}</h1><span class="tbar-r">${right}</span></header>`;
-document.addEventListener('click', e => {
-  const a = e.target.closest('a[data-back]'); if (!a || e.metaKey || e.ctrlKey) return;
-  if (moves > 0) { e.preventDefault(); moves -= 2; history.back(); }
-});
 
 // A question with two answers. Resolves true only when the action is chosen.
 export function ask({ title, text = '', yes, no = 'Cancel', danger = false }) {

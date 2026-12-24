@@ -1,0 +1,25 @@
+{
+  "name": "Yunhai",
+  "short_name": "Yunhai",
+  "description": "A Mandarin course for the new words of HSK 3.0 level 5, with flash cards.",
+  "lang": "en",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0d0d0e",
+  "theme_color": "#0d0d0e",
+  "categories": ["education"],
+  "icons": [
+    { "src": "img/icon-48.png", "sizes": "48x48", "type": "image/png" },
+    { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "img/icon-192-maskable.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "img/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Learn", "url": "./#learn", "icons": [{ "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Cards", "url": "./#cards", "icons": [{ "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png" }] }
+  ]
+}

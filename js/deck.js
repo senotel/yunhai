@@ -6,6 +6,7 @@ import { icon } from './icons.js';
 import { shuffle } from './exercises.js';
 import { $, $$, D, main, esc, pos, thumb, plain, say, starBtn, starred, token, line, literalBtn, loadMore, dueCards, openSheet, closeSheet, hidePop } from './core.js';
 import { openDisplay } from './display.js';
+import { go, here } from './back.js';
 import { setsBlock } from './sets.js';
 
 let deck = null;
@@ -52,7 +53,10 @@ export function startDeck(ks, { onDone = null, again = null, mode = null, form =
   $('.fr').onclick = e => { const g = +e.target.closest('button')?.dataset.g; if (g) grade(g); };
   scrollTo(0, 0); card(true);
 }
-const exit = () => { closeSheet(); if (/^#(cards|allwords|set\.|me$)/.test(location.hash)) dispatchEvent(new Event('hashchange')); else location.hash = deck?.onDone ? 'learn' : 'cards'; };
+const home = () => /^(cards|allwords|set\.|me$)/.test(here()) ? here() : deck?.onDone ? 'learn' : 'cards';
+const exit = () => { closeSheet(); go(home()); };
+// Back inside a deck: ask once a card has been answered, otherwise return to the page the deck was opened from
+export const deckBack = () => { if (!deck) return $('.deck') ? home() : null; if (deck.n) { quit(); return 'stay'; } return home(); };
 function quit() {
   if (!deck.n) return exit();
   const left = deck.q.length - deck.i;

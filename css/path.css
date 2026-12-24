@@ -81,3 +81,6 @@
 @media(min-width:1200px){.utitle{grid-column:1}.side{grid-row:1/span 4}}
 .clist .gilt .ic{color:var(--gold)}
 .bub1 .btn em{margin-left:8px;padding:2px 8px;border-radius:var(--r-full);font-style:normal;font-size:var(--t-xs);font-weight:500;background:color-mix(in srgb,currentColor 12%,#0000)}
+
+/* the plan for an exam or a trip, when there is one: under the unit title on phones, at the head of the side column on wide screens */
+.planp:empty{display:none}.planp{margin:18px 0 6px}.planp .plan{margin-top:0}.side>.plan{margin:0 0 16px}@media(min-width:1200px){.planp{display:none}}

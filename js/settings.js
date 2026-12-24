@@ -23,6 +23,23 @@ export function applyPrefs() {
   $$('meta[name=theme-color]').forEach(m => { m.dataset.media ||= m.media; m.media = dark === null ? m.dataset.media : ''; if (dark !== null) m.content = dark ? '#0d0d0e' : '#ececed'; else m.content = /dark/.test(m.dataset.media) ? '#0d0d0e' : '#ececed'; });
 }
 
+/* ---------- the app on its own address: installing, starting without a connection, staying up to date ----------
+   None of this runs inside another page's frame (where service workers are not allowed) or on plain http. */
+let offer = null, fresh = false;
+const alone = (() => { try { return self.top === self; } catch { return false; } })();
+const busy = () => !!document.querySelector('.play,.deck,.dend,dialog[open]');   // a lesson, a deck, their summaries, or an open sheet
+const renew = () => { if (fresh && !busy()) location.reload(); };
+if (alone && navigator.serviceWorker && (location.protocol === 'https:' || /^(localhost|127\.0\.0\.1)$/.test(location.hostname))) {
+  let last = 0;
+  const ask = () => { if (Date.now() - last < 60000) return; last = Date.now(); navigator.serviceWorker.ready.then(r => { r.update().catch(() => {}); r.active?.postMessage('check'); }).catch(() => {}); };
+  navigator.serviceWorker.register('sw.js').then(ask).catch(() => {});
+  navigator.serviceWorker.addEventListener('message', e => { if (e.data === 'fresh') { fresh = true; renew(); } });
+  addEventListener('hashchange', () => setTimeout(renew, 400));
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) { ask(); renew(); } });
+  addEventListener('beforeinstallprompt', e => { e.preventDefault(); offer = e; const b = document.querySelector('.inst'); if (b) b.hidden = false; });
+  addEventListener('appinstalled', () => { offer = null; const b = document.querySelector('.inst'); if (b) b.hidden = true; });
+}
+
 /* ---------- settings ---------- */
 const sw = (key, on, title, sub = '') => `<li><button data-sw="${key}" role="switch" aria-checked="${on}"><span><b>${title}</b>${sub ? `<small>${sub}</small>` : ''}</span><i class="switch"></i></button></li>`;
 const stepper = (key, v, less, more) => `<div class="step3" data-step="${key}"><button data-c="-5" aria-label="${less}">${icon('minus')}</button><output class="num" aria-live="polite">${v}</output><button data-c="5" aria-label="${more}">${icon('plus')}</button></div>`;
@@ -48,6 +65,7 @@ export function settings() {
     <ul class="nodes"><li><button class="dexp"><i class="sq">${icon('lock')}</i><span><b>Copy a backup</b><small>All progress as a piece of text to keep somewhere safe.</small></span></button></li>
       <li><button class="dimp"><i class="sq">${icon('redo')}</i><span><b>Restore a backup</b><small>Adds to what is here. Nothing is erased.</small></span>${icon('right')}</button></li>
       <li><button class="dera"><i class="sq">${icon('trash')}</i><span><b class="danger">Erase all progress</b><small>Lessons, cards, streak and your sets. Settings stay.</small></span></button></li></ul>
+    <ul class="nodes inst"${offer ? '' : ' hidden'}><li><button class="doinst"><i class="sq">${icon('plus')}</i><span><b>Install Yunhai</b><small>Puts it on your home screen with its own icon. It opens without a connection.</small></span></button></li></ul>
     <h3>About</h3><div class="about"><img src="img/icon.svg" alt="" width="60" height="60"><span><b>Yunhai <span lang="zh-Hans">云海</span></b><small><img src="img/senotel.svg" alt="">by Senotel</small></span></div><p class="fine">Yunhai teaches the 1,600 new words of HSK 3.0 level 5 (November 2025 syllabus). Its lessons were written by AI and haven’t been checked by a teacher, and its voices are computer-made. Yunhai is independent and isn’t connected with HelloChinese.</p>
     <ul class="nodes creds">${CREDITS.map(([a, b]) => `<li><div><span><b>${a}</b><small>${b}</small></span></div></li>`).join('')}</ul></div></div></div>`;
   const page = $('.set');
@@ -65,6 +83,7 @@ export function settings() {
   $('.smode').onclick = () => {
     modeSheet(() => { $('.smode em').textContent = modeName(); });
   };
+  $('.doinst').onclick = async () => { if (!offer) return; offer.prompt(); try { await offer.userChoice; } catch { /* dismissed */ } offer = null; $('.inst').hidden = true; };
   $('.dexp').onclick = async () => { const code = exportCode(); try { await navigator.clipboard.writeText(code); toast('Backup copied'); } catch { backupSheet(code); } };
   $('.dimp').onclick = () => backupSheet();
   $('.dera').onclick = async () => {

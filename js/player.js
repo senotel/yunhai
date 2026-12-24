@@ -1,6 +1,7 @@
 import { state, save, countReview, setOption, stopDone } from './store.js';
 import { speak, stop, canListen, listen, chime, warm } from './audio.js';
 import { stepsFor, again, isPunct, EAR, TIER } from './exercises.js';
+import { go } from './back.js';
 import { dueFor, known, mark, commit, restNow, stash, stashed, unstash, lastLeft, hasPlace, stamp, paintFade } from './learn-memory.js';
 import { diff, chars as marked, words as wordDiff } from './learn-diff.js';
 import { icon } from './icons.js';
@@ -50,8 +51,10 @@ function shell() {
     <button class="ib noear" aria-label="I can’t listen now" hidden>${icon('noear')}</button><button class="ib disp" aria-label="Display">${icon('display')}</button><button class="ib more" aria-label="More">${icon('more')}</button></header><div class="stage"></div></div>`;
   $('.quit').onclick = quit; $('.disp').onclick = openDisplay; $('.more').onclick = menu; $('.noear').onclick = cantListen;
 }
+// Back inside a lesson: ask once there is something to lose; otherwise (not started, or the finish page) just go to Learn
+export const backOut = () => { if (run && run.i > 0 && run.i < run.q.length) { quit(); return 'stay'; } return 'learn'; };
 function quit() {
-  if (!run.i || run.i >= run.q.length) { location.hash = 'learn'; return; }
+  if (!run.i || run.i >= run.q.length) { go('learn'); return; }
   const left = run.q.length - run.i;
   openSheet(`<div class="ask2"><div class="prog" role="img" aria-label="${run.i} of ${run.q.length} done"><i style="width:${100 * run.i / run.q.length}%"></i></div><h1>Leaving already?</h1><p>${left < 5 ? `Only ${left} more to go.` : run.i * 2 > run.q.length ? 'You’re over halfway there.' : 'You’re doing well.'} Your place is saved either way.</p><button class="btn wide main stay">Keep going</button><a class="btn soft wide" href="#learn">Leave for now</a></div>`, 'dialog');
   $('.stay').onclick = closeSheet;

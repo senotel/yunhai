@@ -2,8 +2,9 @@ import { connect } from './store.js';
 import { stop } from './audio.js';
 import { icon } from './icons.js';
 import { glass } from './glass.js';
-import { openNode, leave } from './player.js';
-import { cardsPage, allWords } from './deck.js';
+import { openNode, leave, backOut } from './player.js';
+import { start, here, go } from './back.js';
+import { cardsPage, allWords, deckBack } from './deck.js';
 import { learn, home } from './path.js';
 import { words, me } from './pages.js';
 import { streakPage, xpPage } from './progress.js';
@@ -17,13 +18,13 @@ import { $, $$, D, main, loadCourse, nodeOf, dueCards, closeSheet, hidePop } fro
 const PAGES = { learn, cards: cardsPage, allwords: allWords, words, me, streak: streakPage, xp: xpPage, settings, inbox, set: setPage };
 // pages that belong to a tab; the streak and XP pages keep whichever tab they were opened from
 const TAB = { learn: 'learn', cards: 'cards', allwords: 'cards', set: 'cards', words: 'words', me: 'me', settings: 'me', inbox: 'me' };
-let page = '', key = '', tab = 'learn', scrolls = {}, popped = false;
+let page = '', key = '', tab = 'learn', scrolls = {};
 function badge() {
   const n = dueCards().length, b = $('#due'); b.hidden = !n; b.textContent = n > 99 ? '99+' : n;
   $('#tabs a[data-i=me]').toggleAttribute('data-new', unread() > 0);
 }
-function route() {
-  const h = decodeURIComponent(location.hash.slice(1)) || 'learn', [uid, ...more] = h.split('.'), rest = more.join('.'), back = popped; popped = false;
+function route({ back = false } = {}) {
+  const h = here() || 'learn', [uid, ...more] = h.split('.'), rest = more.join('.');
   if (key) scrolls[key] = scrollY;
   closeSheet(); hidePop();
   if (D.unit[uid] && nodeOf(uid + '.' + rest)) { page = key = ''; leave(); openNode(uid + '.' + rest); return; }
@@ -37,7 +38,16 @@ function route() {
   if (back && scrolls[key] && page !== 'learn') scrollTo(0, scrolls[key]);
 }
 export const redraw = () => { if (page && !document.body.classList.contains('playing')) { const y = scrollY; PAGES[page](key.split('.').slice(1).join('.')); badge(); scrollTo(0, y); } };
-addEventListener('popstate', () => { popped = true; });
+// What Back does, from the top layer down (js/back.js calls this): 'stay', 'learn', or the page to show instead
+const UP = { settings: 'me', inbox: 'me', allwords: 'cards', set: 'cards' };
+function onBack() {
+  if (!$('#pop').hidden) { hidePop(); return 'stay'; }
+  if ($('#sheet').open) { closeSheet(); return 'stay'; }
+  const c = $('.course:not(.bye)'); if (c) { c.click(); return 'stay'; }
+  if (document.body.classList.contains('playing')) return deckBack() || backOut();
+  return UP[page] || (page === 'streak' || page === 'xp' ? (tab === 'learn' ? 'learn' : tab) : 'learn');
+}
+const layered = () => $('#sheet').open || !$('#pop').hidden || !!$('.course:not(.bye)') || document.body.classList.contains('playing');
 try { history.scrollRestoration = 'manual'; } catch { /* not supported */ }
 $$('#tabs a').forEach(a => a.insertAdjacentHTML('afterbegin', icon(a.dataset.i)));
 applyPrefs(); paintDisplay();
@@ -46,6 +56,6 @@ loadCourse().then(() => {
   let live = false; try { live = !!sessionStorage.getItem('pomron.live'); sessionStorage.setItem('pomron.live', '1'); } catch { /* storage may be blocked */ }
   const [uid, n] = decodeURIComponent(location.hash.slice(1)).split('.');
   if (!live && location.hash && !(D.unit[uid] && nodeOf(uid + '.' + n))) history.replaceState(null, '', location.pathname + location.search);
-  ownCards(); addEventListener('hashchange', route); route();
+  ownCards(); start(location.hash, route, onBack, layered); route();
   connect(() => { applyPrefs(); paintDisplay(); ownCards(); redraw(); });
 }).catch(e => { console.error(e); main.innerHTML = '<div class="page"><h1>The course didn’t load</h1><p>Check your connection, then reload the page.</p></div>'; });

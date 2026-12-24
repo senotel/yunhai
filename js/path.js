@@ -5,6 +5,7 @@ import { icon } from './icons.js';
 import { hasPlace } from './player.js';
 import { stashed } from './learn-memory.js';
 import { chime } from './audio.js';
+import { planCard } from './calendar.js';
 import { $, $$, D, main, esc, photo, thumb, medal, loadTheme, nodeOf, nodeIds, nodeTitle, done, nextId, xp, streak } from './core.js';
 
 const STEP = 112, wideQ = matchMedia('(min-width:700px)');
@@ -53,7 +54,7 @@ const row = t => `<div class="won6">${t.units.map(u => medal(u)).join('')}</div>
 // wide screens: the next step and the section's units stay in view beside the road
 function aside(t, now, u) {
   const n = now && nodeOf(now), first = !Object.keys(state.done).length;
-  return `<aside class="side"><div class="card upnext">${now ? `${photo(u.pic, '', 'two')}<h3>${first ? 'Start here' : 'Up next'}</h3><h2>${esc(n.type === 'talk' || n.type === 'story' ? nodeTitle(u, n) : n.t)}</h2><p class="sub">Chapter ${u.i + 1}, ${esc(u.en)}</p><a class="btn main wide" href="#${now}">${hasPlace(now) ? 'Carry on' : first ? 'Start' : 'Continue'}</a>`
+  return `<aside class="side">${planCard()}<div class="card upnext">${now ? `${photo(u.pic, '', 'two')}<h3>${first ? 'Start here' : 'Up next'}</h3><h2>${esc(n.type === 'talk' || n.type === 'story' ? nodeTitle(u, n) : n.t)}</h2><p class="sub">Chapter ${u.i + 1}, ${esc(u.en)}</p><a class="btn main wide" href="#${now}">${hasPlace(now) ? 'Carry on' : first ? 'Start' : 'Continue'}</a>`
     : `<h3>All done</h3><h2>Course complete</h2><p class="sub">Every stop is finished. Your cards keep the words fresh.</p><a class="btn main wide" href="#cards">Review cards</a>`}</div>
     <h3>Unit ${t.n} · ${esc(t.en)}</h3><ul class="nodes ulist">${t.units.map(v => { const c = count(v), all = c === NODES.length; return `<li${v === u ? ' class="next"' : ''}><button data-u="${v.id}">${medal(v, 's')}<span><b>${esc(v.en)}</b><small class="num">Chapter ${v.i + 1}${all ? ' · complete' : c ? ' · started' : ''}</small></span></button></li>`; }).join('')}</ul></aside>`;
 }
@@ -68,9 +69,9 @@ export function learn() {
   const cur = {}; for (const v of t.units) for (const id of nodeIds(v)) cur[id] = { p: share(id), g: state.done[id]?.g ? 1 : 0 };
   const ids = seen && !reduce() ? Object.keys(cur).filter(id => seen[id]) : [], fid = ids.find(id => cur[id].p === 1 && seen[id].p < 1) || ids.find(id => cur[id].g && !seen[id].g);
   const fx = fid ? { id: fid, gold: seen[fid].p === 1, p0: seen[fid].p === 1 ? 0 : seen[fid].p } : null; seen = { ...seen, ...cur };
-  main.innerHTML = `<div class="learn"><header class="hud"><button class="badge glass" aria-haspopup="dialog" aria-expanded="false" aria-label="Unit ${t.n}, ${esc(t.en)}. Open the course"><span class="num"><i>${esc(t.en)}</i><b>Unit ${t.n}</b></span>${icon('down')}</button><span class="sp"></span>
+  main.innerHTML = `<div class="learn"><div class="yh" aria-hidden="true"><svg viewBox="0 0 64 64"><path fill="none" stroke="currentColor" stroke-width="5.75" stroke-linecap="round" stroke-linejoin="round" d="M22.5 12H41.5M6 26H58M31 26L16.29 47.85Q13.5 52 18.5 52H47A8 8 0 1 0 41.97 37.78A9 9 0 0 0 27.24 31.58"/></svg>Yunhai</div><header class="hud"><button class="badge glass" aria-haspopup="dialog" aria-expanded="false" aria-label="Unit ${t.n}, ${esc(t.en)}. Open the course"><span class="num"><i>${esc(t.en)}</i><b>Unit ${t.n}</b></span>${icon('down')}</button><span class="sp"></span>
     <a href="#streak" class="chip glass c-fl${st ? '' : ' cold'}" aria-label="Streak: ${st} day${st === 1 ? '' : 's'} in a row">${icon('flame')}${st}</a><a href="#xp" class="chip glass c-xp${up ? ' up' : ''}" aria-label="${pts} experience points">${icon('bolt')}${pts.toLocaleString()}</a></header>
-    <div class="utitle"><small class="num">HSK 3.0 · Level 5 · Unit ${t.n} of ${D.outline.length}</small><h1>${esc(t.en)}</h1><p lang="zh-CN">${esc(t.zh)}</p></div>
+    <div class="utitle"><small class="num">HSK 3.0 · Level 5 · Unit ${t.n} of ${D.outline.length}</small><h1>${esc(t.en)}</h1><p lang="zh-CN">${esc(t.zh)}</p></div><div class="planp">${planCard()}</div>
     ${road(t, now, from, fx)}${finish(t, nx)}${aside(t, now, u)}
     ${u ? `<button class="round tohere off" aria-label="Go to your place">${icon('down')}</button>` : ''}</div>`;
   const go = n => { section = n; learn(); scrollTo(0, 0); };
@@ -93,7 +94,8 @@ export function learn() {
   if (here) {
     const first = here.getBoundingClientRect().bottom + scrollY < innerHeight - 116;
     scrollTo(0, first ? 0 : Math.max(0, mid()));
-    for (let i = 0; !first && i < 4 && scrollY; i++) { const cut = $$('.utitle>*,.uh h2').find(el => { const r = el.getBoundingClientRect(); return r.bottom > 0 && r.top < 96; }); if (!cut) break; scrollBy(0, cut.getBoundingClientRect().top - 104); }
+  for (let i = 0; !first && i < 4 && scrollY; i++) { const cut = $$('.utitle>*,.uh h2').find(el => { const r = el.getBoundingClientRect(); return r.bottom > 0 && r.top < 96; }); if (!cut) break; scrollBy(0, cut.getBoundingClientRect().top - 104); }
+    if (scrollY < 64) scrollTo(0, 0);   // never half of the name of the app
   }
   // A stop was just finished: its coin is brought into view, the ring sweeps round from the top (or on from where it stood) and closes,
   // the coin gives one press and takes its done look; only then does the road fill and the dish move on.

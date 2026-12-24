@@ -118,3 +118,15 @@
 .stopl{margin-top:10px;font-size:var(--t-sm);color:var(--muted)}
 .end h3{align-self:stretch;text-align:left;margin-top:32px}.end .recap{align-self:stretch;text-align:left;padding:4px 8px 4px 18px}.end .recap li{padding:11px 0;min-height:60px}.end .recap .wz{font-size:22px}.end .recap li:first-child{border:0}
 .endf .soft .ic{width:12px;height:12px;opacity:.6;margin-left:-2px}
+
+/* ---------- The brand: one first moment when the app opens, then a quiet mark where a page has room for it ---------- */
+#hello{position:fixed;inset:0;z-index:99;display:grid;place-content:center;justify-items:center;gap:14px;background:var(--paper);color:var(--ink);pointer-events:none;animation:hello-out .2s ease .47s forwards}
+#hello path{stroke-dasharray:1;stroke-dashoffset:1;animation:hello-draw .4s cubic-bezier(.3,0,.2,1) .04s forwards}
+#hello b{font-size:22px;font-weight:500;letter-spacing:-.04em;animation:hello-in .3s ease .12s backwards}
+@keyframes hello-draw{to{stroke-dashoffset:0}}@keyframes hello-in{from{opacity:0;transform:translateY(4px)}}@keyframes hello-out{to{opacity:0;visibility:hidden}}
+.seen #hello,[data-calm] #hello{display:none}@media(prefers-reduced-motion:reduce){#hello{display:none}}
+.yh{display:flex;align-items:center;gap:8px;padding:max(14px,env(safe-area-inset-top)) 0 0;margin-bottom:calc(-1*max(0px,env(safe-area-inset-top) - 12px));font-size:20px;font-weight:500;letter-spacing:-.04em;line-height:28px}.yh svg{width:28px;height:28px;flex:none}
+.page.me::after,.end::after{content:"";background:currentColor;-webkit-mask:url(../img/mark.svg) center/contain no-repeat;mask:url(../img/mark.svg) center/contain no-repeat}
+.page.me::after{display:block;width:28px;height:28px;margin:36px auto 0;color:var(--faint)}
+.end::after{width:26px;height:26px;margin-top:40px;color:var(--faint);flex:none}
+@media(min-width:900px){.yh{display:none}.brand{gap:11px;font-size:24px}.brand .mark{width:32px;height:32px}}
