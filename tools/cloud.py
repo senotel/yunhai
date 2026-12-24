@@ -116,6 +116,12 @@ def lex(d):
         f = freq.get(w, 0)
         if (len(w) == 1 and (f > 0 or not weak)) or (2 <= len(w) <= 4 and f >= 180 and not (weak and f < 2000)):
             rows[w] = [SOLO.get(w, p), 8, '', gl2(w), f]
+    # everyday words the list writes only inside longer entries
+    if rows.get('越来越', [0, 8])[1] == 8: rows['越来越'] = ['yuèláiyuè', 2, '副', 'more and more', 9000]
+    rows['没'] = ['méi', 1, '副、动', 'not (did not, have not)', freq.get('没', 90000)]
+    for dd, py, en in zip('一二三四五六日天', ['yī', 'èr', 'sān', 'sì', 'wǔ', 'liù', 'rì', 'tiān'], ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday', 'Sunday']):
+        for head, hp in (('周', 'zhōu'), ('星期', 'xīngqī')):
+            if not (head == '周' and dd == '天') and rows.get(head + dd, [0, 8])[1] == 8: rows[head + dd] = [hp + py, 2, '名', en, 4000]
     tot = sum(r[4] for r in rows.values()) or 1
     for w, r in rows.items():
         f = r[4] or {1: 3000, 2: 1500, 3: 700, 4: 300, 5: 120, 6: 60, 7: 20, 8: 3}[r[1]]
@@ -123,9 +129,9 @@ def lex(d):
     txt = '\n'.join('\t'.join([w, r[0], str(r[1]), r[2], r[3], str(r[4])]) for w, r in sorted(rows.items(), key=lambda x: (x[1][1], x[0])))
     open(os.path.join(ROOT, 'data/cloud-lex.txt'), 'w', encoding='utf-8').write(txt)
     print('data/cloud-lex.txt', len(rows), 'words', len(txt.encode()) // 1024, 'KB', collections.Counter(r[1] for r in rows.values()))
-    rel(d, H, t2s)
+    rel(d, H, t2s, rows)
 
-def rel(d, H, t2s):
+def rel(d, H, t2s, rows):
     """Synonyms and antonyms from Wiktionary, kept only when both words are in the HSK list (so both are standard Mandarin)."""
     f = os.path.join(d, 'zh.min.jsonl')
     if not os.path.exists(f): print('no Wiktionary extract: data/cloud-rel.json left as it is'); return
@@ -139,9 +145,20 @@ def rel(d, H, t2s):
             for x in o.get(key, []) + [y for s in o['s'] for y in s.get(key, [])]:
                 x = simp(x)
                 if x in H and x != w and x not in into[w]: into[w].append(x)
+    # Wiktionary lists dialect words beside standard ones, and a dialect word can look like a Mandarin word that means
+    # something else (對手 is 'to help' in Min, 'opponent' in Mandarin). Keep a pair only when our own short meanings of
+    # the two words share a word, or when they share a character and a part of speech. Fewer pairs, all of them sound.
+    STOP = set('to a an the of be is or and in on at for with one not sth sb up out make do get have it by as from into than very more'.split())
+    pos = lambda w: set(filter(None, H[w][2].split('、')))
+    key = lambda w: {x[:5] for x in re.findall(r'[a-z]+', rows[w][3].lower()) if x not in STOP and len(x) > 2}
+    raw = {k: list(v) for k, v in syn.items()}
+    for a in list(syn):
+        syn[a] = [b for b in raw[a] if key(a) & key(b) and (not pos(a) or not pos(b) or pos(a) & pos(b))]
+        if not syn[a]: del syn[a]
+    raw = {k: list(v) for k, v in ant.items()}
     for a in list(ant):
-        for b in ant[a]:
-            if a not in ant[b]: ant[b].append(a)
+        ant[a] = [b for b in raw[a] if not key(a) & key(b) and a in raw.get(b, ()) and len(a) == len(b)]   # each page names the other
+        if not ant[a]: del ant[a]
     W('data/cloud-rel.json', {'syn': {k: v[:8] for k, v in sorted(syn.items())}, 'ant': {k: v[:6] for k, v in sorted(ant.items())}})
     print(len(syn), 'words with synonyms,', len(ant), 'with antonyms')
 

@@ -48,6 +48,7 @@ const UP = { settings: 'me', inbox: 'me', allwords: 'tools', set: 'cards', cards
 function onBack() {
   if (!$('#pop').hidden) { hidePop(); return 'stay'; }
   if ($('#sheet').open) { closeSheet(); return 'stay'; }
+  const film = $('.yr .yr-x'); if (film) { film.click(); return 'stay'; }
   const c = $('.course:not(.bye)'); if (c) { c.click(); return 'stay'; }
   if (document.body.classList.contains('playing')) return deckBack() || backOut();
   if ((page === 'tools' || page === 'cloud' || page === 'progress') && key !== page) return key.split('.').slice(0, -1).join('.');   // tools.china.pay, tools.china, tools

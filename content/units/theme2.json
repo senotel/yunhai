@@ -236,7 +236,7 @@
    "zh": "搬家，收拾东西", "goal": "Say where things go when you unpack, describe bedding and night-time things, and say you stayed up late.",
    "icon": "📦",
    "lead": {
-    "en": "It's midnight in your new home. Your duvet is in one of these thirty boxes, the scissors are in another, and you labelled every single box “things”.",
+    "en": "Day one in your new home. Your duvet is in one of these thirty boxes, the scissors are in another, and you labelled every single box “things”.",
     "b": "night",
     "o": "📦 18 92 30; 📦 46 94 32; 📦 30 54 28 -6; 🥶 80 90 38"
    },

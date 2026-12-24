@@ -92,3 +92,26 @@
 .dchars li>a{min-height:64px}.dch{font:400 30px/1 var(--zh)!important;width:40px;text-align:center;flex:none}.dchars span{font-size:15px;color:var(--ink2);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
 .dlinks{margin-top:24px}.dfrom{margin:16px 4px 0}
 @media(min-width:900px){.page.cdict,.page.cword{max-width:720px;padding-bottom:140px}}
+
+/* ---------- sentence analyzer ---------- */
+.can{display:flex;flex-direction:column;min-height:100dvh}.aout{flex:1}
+.can .ctryrow button{font-family:var(--zh);font-size:16px}
+.ahero{display:flex;gap:14px;align-items:flex-start;justify-content:space-between;padding:22px 16px 20px 20px;border-radius:var(--r-lg);background:var(--card);box-shadow:var(--sh-1)}
+.apats{display:grid;gap:10px}.apats li{padding:18px 20px;border-radius:var(--r-lg);background:var(--card);box-shadow:var(--sh-1)}
+.apats h4{margin:0;font:500 calc(24px*var(--z))/1.25 var(--zh);color:var(--tint)}
+.afr{margin:4px 0 8px;font-size:15px;color:var(--muted)}.apats p{font-size:15px;line-height:1.5;color:var(--ink2)}
+.ahere{display:flex;align-items:baseline;gap:10px;margin-top:10px;padding-top:10px;border-top:.5px solid var(--line)}.ahere span{font-size:var(--t-sm);color:var(--muted)}.ahere b{font:400 18px/1.3 var(--zh);color:var(--ink)}
+.anone{padding:0 4px;font-size:15px;color:var(--muted)}
+.astrip{display:grid;gap:10px}.acl{display:flex;flex-wrap:wrap;gap:6px}
+.ablk{display:grid;justify-items:center;align-content:start;gap:1px;min-width:52px;padding:8px 9px 9px;border-radius:var(--r-sm);background:var(--card);box-shadow:var(--sh-1)}
+.ablk small{font-size:11.5px;line-height:1.2;color:var(--muted)}.ablk b{font:400 calc(22px*var(--z))/1.25 var(--zh)}.ablk i{font-style:normal;font-size:11.5px;line-height:1.3;color:var(--muted);min-height:15px}
+.ablk.on b{color:var(--tint);font-weight:500}
+.awords .go{min-height:62px;gap:12px}.awords .g{flex:1}.awords .g em{display:block;font-style:normal;color:var(--tint)}.awords .clv{margin-right:14px}
+.alv{display:flex;flex-wrap:wrap;gap:8px}.alv span{display:flex;align-items:baseline;gap:7px;min-height:40px;padding:8px 14px;border-radius:var(--r-full);background:var(--card);box-shadow:var(--sh-1);font-size:var(--t-sm);color:var(--muted)}.alv b{font-size:var(--t-md);font-weight:500;color:var(--ink)}
+.afoot{margin:18px 4px 0}
+@media(min-width:900px){.page.can{max-width:720px;min-height:0;padding-bottom:140px}}
+/* narrow phones: the example sits right under the heading; spare room (for modes that need two lines) waits above the dial */
+@media(max-width:380px){.cdemo{justify-content:flex-start;min-height:148px;padding-top:12px}}
+.dcred{margin:26px 4px 0;font-size:var(--t-sm);line-height:1.5;color:var(--muted)}
+button.dcred{display:block;width:100%;min-height:44px;padding:10px 4px;text-align:left;background:none;border:0;font-family:inherit}
+.dcredl{margin:0 0 12px;font-size:15px;line-height:1.5;color:var(--ink2)}

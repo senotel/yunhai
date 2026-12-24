@@ -79,7 +79,7 @@ function overview() {
   const sl = skill(recent, 'l'), sr = skill(recent, 'r'), fresh = !rows.length && !V.total, wait = replayWaiting(), ym = lastMonth();
   const kept = trend(weekly(state.log.filter(r => r[3] >= 1).map(r => ({ day: dayKey(r[1]), ok: r[2] > 1 })), r => [r.ok ? 1 : 0, 1]), 'Remembered at review, each week');
   main.innerHTML = `<div class="page pgp"><h1 class="big">Progress</h1>
-    ${wait ? `<button class="pg-replay glass" aria-label="Play your Yunhai Replay for ${monthOf(ym).name}"><i class="pg-sky" aria-hidden="true"></i><span><small>Yunhai Replay</small><b>${monthOf(ym).name}, as a film</b><em>About a minute. Yours to keep and share.</em></span><i class="pg-play">${icon('play')}</i></button>` : ''}
+    ${wait ? `<button class="pg-replay glass" aria-label="Play your Yunhai Replay for ${monthOf(ym).name}"><i class="pg-sky" aria-hidden="true"></i><span><small>Yunhai Replay</small><b>${monthOf(ym).name}, as a film</b><em>About a minute. Yours to keep and share.</em></span><i class="pg-play">${icon('play')}</i></button>` : `<button class="pg-replay glass seen"><span><small>Yunhai Replay</small><b>Watch ${monthOf(ym).name} again</b><em>The next one opens on ${nextOpens()}.</em></span><i class="pg-play">${icon('play')}</i></button>`}
     <div class="cols"><div class="col">
     <section class="pg-hero" aria-label="${V.total} words known"><b class="num">${V.total.toLocaleString()}</b><span>${V.total === 1 ? 'word' : 'words'} you know</span>
       <p>${fresh ? 'Your first lesson puts the first words here. Words you already know can be added in a moment.' : `${V.here.toLocaleString()} learned here${V.added ? `, ${V.added.toLocaleString()} added by you` : ''}.`}</p>
@@ -95,14 +95,14 @@ function overview() {
     <h3>Listening and reading</h3>
     ${sl.n >= 20 || sr.n >= 20 ? `    <section class="card pg-skills">${skillCard('Listening', 'headphones', sl, rows, 'l')}${skillCard('Reading', 'book', sr, rows, 'r')}<p class="fine">The share of answers right at the first try over the last 30 days, in lessons and tools. The line is week by week.</p></section>` : `<section class="card pg-mini"><p>Your scores show here after 20 answers in each. ${sl.n + sr.n ? `${sl.n + sr.n} so far.` : 'Every answer counts from today.'}</p><a class="btn small" href="#tools.listen">Practise listening</a></section>`}
     <h3>Flashcard memory</h3>
-    <section class="card pg-keep">${M.pct != null ? `<div class="pg-h"><b class="num">${M.pct}<small>%</small></b><span>remembered at review</span></div>${kept}<p class="fine">From ${plural(M.n, 'review')} that came a day or more after the last one. Around 85 to 92% is the aim.</p>`
-      : `<div class="pg-skill wait"><b>Not enough reviews yet</b><em>How often you still know a word when its card comes back. Shown after 30 reviews made a day or more after the last. ${M.n ? `You have ${M.n}.` : 'You have none so far.'}</em><i class="bar"><i style="width:${100 * Math.min(1, M.n / 30)}%"></i></i></div>`}</section>
+    <section class="card ${M.pct != null ? 'pg-keep' : 'pg-mini'}">${M.pct != null ? '' : `<p>How often you still know a word when its card comes back. Shown after 30 reviews made a day or more apart. ${M.n ? `${M.n} so far.` : ''}</p><a class="btn small" href="#cards">Review cards</a>`}${M.pct != null ? `<div class="pg-h"><b class="num">${M.pct}<small>%</small></b><span>remembered at review</span></div>${kept}<p class="fine">From ${plural(M.n, 'review')} that came a day or more after the last one. Around 85 to 92% is the aim.</p>`
+      : ''}</section>
     <h3>HSK levels</h3>
     <section class="card pg-hsk">${H ? `<ul>${V.per.map(p => `<li class="${p.lv === V.at[0] ? 'at' : ''}"><span>${p.name}</span><i class="bar" role="img" aria-label="${p.n} of ${p.of} words"><i style="width:${(100 * p.pct).toFixed(1)}%"></i></i><b class="num">${p.n.toLocaleString()}<small> of ${p.of.toLocaleString()}</small></b></li>`).join('')}</ul>
       <p class="fine">Each bar is the words you know out of the official HSK 3.0 list for that level (${H.rows.length.toLocaleString()} different words in all; a word on two levels counts at the lower one). A word counts when you have recalled it here, or added it yourself.</p>` : `<p class="none">Opening the word list…</p>`}</section>
     <ul class="nodes pg-links"><li><a href="#streak"><i class="sq">${icon('flame')}</i><span><b>Streak</b><small>${S.n ? plural(S.n, 'day') + ' running' : 'Start with one step today'}</small></span>${icon('right')}</a></li><li><a href="#xp"><i class="sq">${icon('bolt')}</i><span><b>XP</b><small>${xp().toLocaleString()} so far</small></span>${icon('right')}</a></li></ul>
     </div></div></div>`;
-  const rp = $('.pg-replay'); if (rp) rp.onclick = playReplay;
+  $('.pg-replay').onclick = playReplay;
 }
 export async function playReplay() {
   const ym = lastMonth(), M = monthOf(ym);
@@ -171,5 +171,5 @@ export function progressTab(rest = '') {
   if (rest === 'known') return knownPage();
   overview();
   if (rest === 'replay') playReplay();
-  if (!H) hsk().then(() => { if ($('.pgp') && !$('.rp')) { const y = scrollY; overview(); scrollTo(0, y); } }, () => { const p = $('.pg-hsk .none'); if (p) p.textContent = 'The word list did not load. Check your connection.'; });
+  if (!H) hsk().then(() => { if ($('.pgp') && !$('.yr')) { const y = scrollY; overview(); scrollTo(0, y); } }, () => { const p = $('.pg-hsk .none'); if (p) p.textContent = 'The word list did not load. Check your connection.'; });
 }

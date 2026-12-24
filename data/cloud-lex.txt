@@ -42,7 +42,7 @@
 今年	jīnnián	1	名	this year	86
 他	tā	1	代	he, him	49
 他们	tāmen	1	代	they, them	63
-们	men	1	后缀	(makes a word for people plural)	71
+们	men	1	后缀	(makes a word for people plural)	72
 件	jiàn	1	量	measure word for clothes, matters	90
 休息	xiūxi	1	动	to rest, to have a break	95
 会	huì	1	动	will, be likely to	63
@@ -51,7 +51,7 @@
 你们	nǐmen	1	代	you (plural)	78
 你好	nǐhǎo	1		hello	112
 便宜	piányi	1	形	cheap	102
-做	zuò	1	动	to do	69
+做	zuò	1	动	to do	70
 做饭	zuòfàn	1		to cook	109
 儿子	érzi	1	名	son	86
 元	yuán	1	量	yuan	75
@@ -63,7 +63,7 @@
 再见	zàijiàn	1	动	goodbye	119
 写	xiě	1	动	to write	80
 冷	lěng	1	形	cold	92
-几	jǐ	1	代、数	how many	87
+几	jǐ	1	代、数	how many	88
 出租车	chūzūchē	1	名	taxi	118
 分	fēn	1	量、动、名	point, mark	73
 分钟	fēnzhōng	1	量	minute	90
@@ -146,7 +146,7 @@
 它们	tāmen	1	代	they, them (things, animals)	84
 家	jiā	1	名、量、后缀	home, family	72
 家人	jiārén	1	名	family (members)	110
-对	duì	1	形、介、动、量	right, correct	56
+对	duì	1	形、介、动、量	right, correct	57
 对不起	duìbuqǐ	1	动	sorry	108
 小	xiǎo	1	形、前缀	small, little	68
 小学	xiǎoxué	1	名	primary school	97
@@ -195,7 +195,7 @@
 有些	yǒuxiē	1	代、副	some	81
 有点儿	yǒudiǎnr	1	副	a bit, rather	116
 有的	yǒude	1	代	some	98
-朋友	péngyou	1	名	friend	86
+朋友	péngyou	1	名	friend	87
 本	běn	1	量	measure word for books	71
 来	lái	1	动	to come	58
 杯子	bēizi	1	名	cup, glass	117
@@ -207,6 +207,7 @@
 水果	shuǐguǒ	1	名	fruit	105
 汉字	Hànzì	1	名	Chinese character	110
 汉语	Hànyǔ	1	名	Chinese (language)	104
+没	méi	1	副、动	not (did not, have not)	69
 没事	méishì	1	动	it's nothing, it's all right	115
 没关系	méiguānxi	1		it doesn't matter	123
 没有	méiyǒu	1	动、副	not have, there is no	64
@@ -339,6 +340,13 @@
 后面	hòumiàn	2	名	behind, at the back	94
 告诉	gàosu	2	动	to tell	85
 周	zhōu	2	名、量	week	87
+周一	zhōuyī	2	名	Monday	95
+周三	zhōusān	2	名	Wednesday	95
+周二	zhōuèr	2	名	Tuesday	95
+周五	zhōuwǔ	2	名	Friday	95
+周六	zhōuliù	2	名	Saturday	95
+周四	zhōusì	2	名	Thursday	95
+周日	zhōurì	2	名	Sunday	95
 咖啡	kāfēi	2	名	coffee	105
 商场	shāngchǎng	2	名	shopping centre	112
 啊	a	2	助	(at the end) softens the sentence or adds feeling	78
@@ -391,6 +399,12 @@
 旁边	pángbiān	2	名	beside, next to	96
 旅游	lǚyóu	2	动	to travel; tourism	81
 时	shí	2	名、量	when, at the time of	62
+星期一	xīngqīyī	2	名	Monday	95
+星期三	xīngqīsān	2	名	Wednesday	95
+星期二	xīngqīèr	2	名	Tuesday	95
+星期五	xīngqīwǔ	2	名	Friday	95
+星期六	xīngqīliù	2	名	Saturday	95
+星期四	xīngqīsì	2	名	Thursday	95
 晴	qíng	2	形	sunny	110
 最	zuì	2	副	most, -est	68
 有意思	yǒuyìsi	2		interesting, fun	117
@@ -444,17 +458,18 @@
 药店	yàodiàn	2	名	pharmacy	116
 虽然	suīrán	2	连	although	77
 裤子	kùzi	2	名	trousers	113
-让	ràng	2	动、介	to let, to allow	69
+让	ràng	2	动、介	to let, to allow	70
 记得	jìde	2	动	to remember	99
 词	cí	2	名	word	91
 走	zǒu	2	动	to walk; to go (a way)	69
 走路	zǒulù	2	动	to walk	111
 起来	qǐlái	2	动	(after a verb) up, together	72
+越来越	yuèláiyuè	2	副	more and more	87
 足球	zúqiú	2	名	football	102
 跑	pǎo	2	动	to run	84
 跑步	pǎobù	2	动	to run, to jog	127
 跟	gēn	2	介、连、名、动	with	74
-路	lù	2	名	road, way	75
+路	lù	2	名	road, way	76
 路上	lùshang	2	名	on the way	99
 跳舞	tiàowǔ	2	动	to dance	120
 踢	tī	2	动	to kick, to play (football)	98
@@ -751,7 +766,7 @@
 搬家	bānjiā	3	动	to move house	123
 收	shōu	3	动	to receive, to accept	88
 收到	shōudào	3	动	to receive	103
-放	fàng	3	动	to put, to place	81
+放	fàng	3	动	to put, to place	82
 放假	fàngjià	3	动	to have a holiday	125
 放学	fàngxué	3	动	school is over	127
 放心	fàngxīn	3	动	not to worry, to relax	95
@@ -806,7 +821,7 @@
 洗衣机	xǐyījī	3	名	washing machine	125
 海	hǎi	3	名	sea	86
 清楚	qīngchu	3	形、动	clear	87
-渴	kě	3	形	thirsty	115
+渴	kě	3	形	thirsty	116
 游客	yóukè	3	名	tourist	93
 游戏	yóuxì	3	名	game	98
 满意	mǎnyì	3	动	satisfied	96
@@ -1251,7 +1266,7 @@
 咸	xián	4	形	salty	117
 响	xiǎng	4	动、形	to ring, to sound	92
 售票员	shòupiàoyuán	4	名	ticket seller	136
-商品	shāngpǐn	4	名	goods, product	85
+商品	shāngpǐn	4	名	goods, product	86
 商量	shāngliang	4	动	to talk over	99
 喊	hǎn	4	动	to shout	93
 嗯	ǹg	4	叹	mm, yes	101
@@ -1274,12 +1289,12 @@
 城	chéng	4	名	city, town	79
 基本	jīběn	4	形、副	basic, basically	78
 基本上	jīběnshàng	4	副	basically; on the whole	99
-基础	jīchǔ	4	名	foundation, basis	79
+基础	jīchǔ	4	名	foundation, basis	80
 堵车	dǔchē	4	动	traffic jam; to be stuck in traffic	139
 塑料	sùliào	4	名	plastic	109
 填写	tiánxiě	4	动	to fill in	115
 增加	zēngjiā	4	动	to increase	81
-增长	zēngzhǎng	4	动	to grow, to increase	78
+增长	zēngzhǎng	4	动	to grow, to increase	79
 复印	fùyìn	4	动	to photocopy	126
 复杂	fùzá	4	形	complicated	91
 外出	wàichū	4	动	to go out	112
@@ -1347,7 +1362,7 @@
 小说	xiǎoshuō	4	名	novel	92
 少年	shàonián	4	名	early youth; youngster; youth; young man	95
 少数	shǎoshù	4	名	small number; few; minority	94
-少见	shǎojiàn	4	形	rare	116
+少见	shǎojiàn	4	形	rare	117
 少量	shǎoliàng	4	形	a small amount	106
 尤其	yóuqí	4	副	especially; particularly	89
 就是	jiùshì	4	助、副、连	is exactly, is just	86
@@ -1477,7 +1492,7 @@
 播放	bōfàng	4	动	to play, to broadcast	115
 操场	cāochǎng	4	名	playground, sports ground	121
 擦	cā	4	动	to wipe	98
-支付	zhīfù	4	动	to pay	96
+支付	zhīfù	4	动	to pay	97
 支持	zhīchí	4	动	to support; support	85
 收入	shōurù	4	动、名	income	85
 收听	shōutīng	4	动	to listen to (a radio broadcast)	130
@@ -1537,7 +1552,7 @@
 暂停	zàntíng	4	动	to suspend; time-out (e.g. in sports); stoppage	114
 暂时	zànshí	4	形	for the time being	99
 暑假	shǔjià	4	名	summer holiday	123
-暖和	nuǎnhuo	4	形、动	warm	120
+暖和	nuǎnhuo	4	形、动	warm	121
 更加	gèngjiā	4	副	even more	87
 最终	zuìzhōng	4	名	final; ultimate	91
 月份	yuèfèn	4	名	month	103
@@ -1668,7 +1683,7 @@
 男士	nánshì	4	名	man; gentleman	123
 男性	nánxìng	4	名	male, man	99
 留	liú	4	动	to stay	90
-留下	liúxia	4	动	to stay behind	91
+留下	liúxia	4	动	to stay behind	92
 痛	tòng	4	形、副	ache; pain; sorrow	96
 登机	dēngjī	4	动	to board a plane	132
 白酒	báijiǔ	4	名	baijiu, a spirit usually distilled from sorghum	123
@@ -1790,7 +1805,7 @@
 脱	tuō	4	动	to take off (clothes)	95
 脾气	píqi	4	名	temper	104
 自	zì	4	介	from	74
-自习	zìxí	4	动	to study outside of class time (reviewing one's lessons)	142
+自习	zìxí	4	动	to study outside of class time (reviewing one's lessons)	143
 自信	zìxìn	4	动、名、形	confident; confidence	106
 自学	zìxué	4	动	self-study; to study on one's own	111
 自然	zìrán	4	名、形、副	nature	79
@@ -1906,7 +1921,7 @@
 邀请	yāoqǐng	4	动	to invite; invitation	97
 郊区	jiāoqū	4	名	suburbs	113
 部	bù	4	名、量	measure word for films, phones, vehicles	83
-部分	bùfen	4	名	part	75
+部分	bùfen	4	名	part	76
 部门	bùmén	4	名	department	81
 酸	suān	4	形	sour	95
 酸奶	suānnǎi	4	名	yoghurt	131
@@ -2515,7 +2530,7 @@
 客观	kèguān	5	形	objective; impartial	98
 宣传	xuānchuán	5	动	to disseminate; to give publicity to; propaganda	93
 宣布	xuānbù	5	动	to declare; to announce; to proclaim	88
-家务	jiāwù	5	名	household duties; housework	108
+家务	jiāwù	5	名	household duties; housework	109
 家电	jiādiàn	5	名	household electric appliance	113
 宽	kuān	5	形、名、动	wide; broad; loose	87
 宽度	kuāndù	5	名	width	115
@@ -2652,7 +2667,7 @@
 性质	xìngzhì	5	名	nature; characteristic	88
 怪	guài	5	形、动、副	strange	91
 总之	zǒngzhī	5	连	in a word; in short; in brief	105
-总体	zǒngtǐ	5	名	completely; totally; total	99
+总体	zǒngtǐ	5	名	completely; totally; total	100
 总共	zǒnggòng	5	副	altogether; in sum; in all; in total	113
 总数	zǒngshù	5	名	total; sum; aggregate	99
 总统	zǒngtǒng	5	名	president (of a country)	90
@@ -2773,7 +2788,7 @@
 提起	tíqǐ	5	动	to mention, to bring up	104
 提问	tíwèn	5	动	to question; to quiz; to grill	105
 插	chā	5	动	to insert; stick in; pierce	95
-握	wò	5	动	to hold; to grasp; to clench (one's fist)	100
+握	wò	5	动	to hold; to grasp; to clench (one's fist)	101
 握手	wòshǒu	5	动	to shake hands	118
 搜	sōu	5	动	to search	101
 搜索	sōusuǒ	5	动	to search (a place, a database, online etc); to search for (sth)	100
@@ -2945,7 +2960,7 @@
 洒	sǎ	5	动	to sprinkle; to spray; to spill	108
 洞	dòng	5	名	cave; hole	89
 派	pài	5	动、名、量	tributary; branch of a river; clique; school; group; faction	78
-派出所	pàichūsuǒ	5	名	local police station	118
+派出所	pàichūsuǒ	5	名	local police station	119
 流传	liúchuán	5	动	to spread; to circulate; to hand down	104
 流感	liúgǎn	5	名	flu; influenza	130
 浅	qiǎn	5	形	sound of moving water	98
@@ -2988,7 +3003,7 @@
 灵活	línghuó	5	形	flexible	105
 炒	chǎo	5	动	to sauté; to stir-fry; to speculate (in real estate etc)	94
 炸	zhá	5	动	to deep-fry	101
-点心	diǎnxin	5	名	light refreshments; pastry; dim sum (in Cantonese cooking)	119
+点心	diǎnxin	5	名	light refreshments; pastry; dim sum (in Cantonese cooking)	120
 点赞	diǎnzàn	5	动	to like; to upvote (on social media)	130
 烧	shāo	5	动、名	to boil, to cook	93
 烧烤	shāokǎo	5	名	barbecue; to roast	110
@@ -2996,8 +3011,8 @@
 热烈	rèliè	5	形	enthusiastic; ardent; warm	102
 热爱	rè’ài	5	动	to love ardently; to adore	110
 热量	rèliàng	5	名	heat; quantity of heat; calorific value	108
-煮	zhǔ	5	动	to cook; to boil	100
-熟人	shúrén	5	名	acquaintance; friend	115
+煮	zhǔ	5	动	to cook; to boil	101
+熟人	shúrén	5	名	acquaintance; friend	116
 熟练	shúliàn	5	形	practiced; proficient; skilled	113
 熬夜	áoyè	5	动	to stay up late or all night	127
 燃烧	ránshāo	5	动	to ignite; to combust; to burn	104
@@ -3048,7 +3063,7 @@
 用品	yòngpǐn	5	名	articles for use; products; goods	111
 用户	yònghù	5	名	user; consumer; subscriber	89
 用法	yòngfǎ	5	名	usage	125
-用途	yòngtú	5	名	use; application	105
+用途	yòngtú	5	名	use; application	106
 由此	yóucǐ	5		hereby; from this	96
 甲	jiǎ	5	名	first of the ten Heavenly Stems 十天干	93
 电动	diàndòng	5	形	electric-powered; video game	123
@@ -3151,7 +3166,7 @@
 签名	qiānmíng	5	动、名	to sign (one's name with a pen etc); to autograph; signature	114
 签字	qiānzì	5	动、名	to sign (one's name); signature	107
 签订	qiāndìng	5	动	to agree to and sign (a treaty etc)	97
-简历	jiǎnlì	5	名	curriculum vitae (CV); résumé; biographical notes	104
+简历	jiǎnlì	5	名	curriculum vitae (CV); résumé; biographical notes	105
 简直	jiǎnzhí	5	副	simply; really	100
 类	lèi	5	名、量	kind; type; class; category; (classifier) kind; type	82
 类似	lèisì	5	动	similar; analogous	92
@@ -3160,7 +3175,7 @@
 精力	jīnglì	5	名	energy	105
 精神	jīngshen	5	名、形	spirit, mind	83
 糟	zāo	5	形	dregs; draff; pickled in wine	111
-糟糕	zāogāo	5	形	terrible, bad	111
+糟糕	zāogāo	5	形	terrible, bad	112
 系	xì	5	动	department (of a university)	85
 系统	xìtǒng	5	名、形	system	78
 紧	jǐn	5	形、动	tight	91
@@ -3289,7 +3304,7 @@
 角色	juésè	5	名	role; part (in a play or movie etc); also pr.	102
 计算	jìsuàn	5	动	to calculate; to compute; to consider; to think over; to plot	92
 计算机	jìsuànjī	5	名	computer; calculator	90
-认	rèn	5	动	to recognise	99
+认	rèn	5	动	to recognise	100
 训练	xùnliàn	5	动	to train; to drill; training	88
 记录	jìlù	5	动、名	to record; record (written account); note-taker	96
 记忆	jìyì	5	动、名	to remember; to recall; memory	104
@@ -3424,7 +3439,7 @@
 递	dì	5	动	to hand over; to pass on; to deliver; progressively	100
 通常	tōngcháng	5	形、副	regular; usual; normal; usually; normally	88
 通行	tōngxíng	5	动	to go through; to pass through; to be in general use	106
-造	zào	5	动	to build, to make	97
+造	zào	5	动	to build, to make	98
 造成	zàochéng	5	动	to bring about; to create; to cause	86
 逻辑	luójí	5	名	logic	101
 道理	dàolǐ	5	名	reason; argument; sense	97
@@ -3554,7 +3569,7 @@
 鼓掌	gǔzhǎng	5	动	to applaud; to clap	121
 鼠标	shǔbiāo	5	名	(computing) mouse	123
 齐	qí	5	形、动、副	all here, complete	94
-龙	lóng	5	名	Chinese dragon; loong; emperor; dragon	86
+龙	lóng	5	名	Chinese dragon; loong; emperor; dragon	87
 一一	yīyī	6	副	one by one; one after another	104
 一再	yízài	6	副	repeatedly	107
 一口气	yìkǒuqì	6	副	in one go	102
@@ -3617,7 +3632,7 @@
 中央	zhōngyāng	6	名	central; middle; center	81
 中奖	zhòngjiǎng	6	动	to win a prize (in a lottery etc)	127
 中断	zhōngduàn	6	动	to cut short; to break off; to discontinue	110
-中旬	zhōngxún	6	名	middle third of a month	109
+中旬	zhōngxún	6	名	middle third of a month	110
 中暑	zhòngshǔ	6	名、动	to suffer heat exhaustion; sunstroke; heatstroke	133
 中毒	zhòngdú	6	动	to be poisoned	105
 中等	zhōngděng	6	形	medium	104
@@ -3688,7 +3703,7 @@
 仪式	yíshì	6	名	ceremony	96
 仰	yǎng	6	动	to face upward; to look up; to admire	107
 众人	zhòngrén	6	名	everyone	86
-众所周知	zhòngsuǒzhōuzhī	6		as everyone knows	119
+众所周知	zhòngsuǒzhōuzhī	6		as everyone knows	120
 优先	yōuxiān	6	动	to have priority; to take precedence	107
 优化	yōuhuà	6	动	to optimize	109
 优异	yōuyì	6	形	exceptional; outstandingly good	115
@@ -3711,7 +3726,7 @@
 体积	tǐjī	6	名	volume (amount of space an object occupies)	105
 体系	tǐxì	6	名	system; setup	88
 余额	yú’é	6	名	balance (of an account, bill etc); surplus; remainder	115
-佩服	pèifú	6	动	to admire	106
+佩服	pèifú	6	动	to admire	107
 使劲	shǐjìn	6	动	to exert all one's strength	110
 侄子	zhízi	6	名	brother's son; nephew	125
 例外	lìwài	6	动、名	exception; to be an exception	107
@@ -3794,7 +3809,7 @@
 军人	jūnrén	6	名	soldier	99
 军队	jūnduì	6	名	armed forces; troops	84
 农产品	nóngchǎnpǐn	6	名	agricultural produce	104
-农田	nóngtián	6	名	farmland; cultivated land	113
+农田	nóngtián	6	名	farmland; cultivated land	114
 冲击	chōngjī	6	动	to attack; to batter; (of waves) to pound against	102
 冲动	chōngdòng	6	名、形	to have an urge; to be impetuous; impulse	109
 冲突	chōngtū	6	动	conflict; to conflict; clash of opposing forces	99
@@ -3864,7 +3879,7 @@
 化妆	huàzhuāng	6	动	to put on makeup	121
 化石	huàshí	6	名	fossil	103
 北极	běijí	6	名	the North Pole; the Arctic Pole; the north magnetic pole	118
-北美洲	Běiměizhōu	6	名	North America	118
+北美洲	Běiměizhōu	6	名	North America	119
 区分	qūfēn	6	动	to differentiate; to draw a distinction	106
 医药	yīyào	6	名	medical care and medicines; medicine (drug); medical	96
 十足	shízú	6	形	full of, 100 per cent	112
@@ -3920,7 +3935,7 @@
 口感	kǒugǎn	6	名	mouthfeel; texture (of food)	129
 口腔	kǒuqiāng	6	名	oral cavity	112
 古人	gǔrén	6	名	people of ancient times; the ancients	106
-古典	gǔdiǎn	6	形	classical	106
+古典	gǔdiǎn	6	形	classical	107
 古迹	gǔjì	6	名	places of historic interest; historical sites	106
 只得	zhǐdé	6	副	to have no alternative but to; to be obliged to	98
 只顾	zhǐgù	6	副	to focus solely on; to pay attention only to	111
@@ -4057,7 +4072,7 @@
 大地	dàdì	6	名	earth; mother earth	104
 大师	dàshī	6	名	great master; master	98
 大幅	dàfú	6	副	large-format (picture, banner, photo etc); substantially	104
-大方	dàfang	6	形	expert; scholar; mother earth	114
+大方	dàfang	6	形	expert; scholar; mother earth	115
 大洋洲	Dàyángzhōu	6	名	Oceania	120
 大臣	dàchén	6	名	chancellor (of a monarchy); cabinet minister	91
 大致	dàzhì	6	形、副	more or less; roughly; approximately	102
@@ -4200,7 +4215,7 @@
 干旱	gānhàn	6	形	drought; arid; dry	107
 干燥	gānzào	6	形	dry	106
 干脆	gāncuì	6	形、副	candid; direct and to the point; simply	106
-平凡	píngfán	6	形	commonplace; ordinary; mediocre	118
+平凡	píngfán	6	形	commonplace; ordinary; mediocre	119
 平方	píngfāng	6	名、量	square (as in square foot, square mile, square root)	122
 平方米	píngfāngmǐ	6	量	square metre	102
 平等	píngděng	6	形	equal; equality	93
@@ -4332,7 +4347,7 @@
 打交道	dǎjiāodao	6		to come into contact with; to have dealings	116
 打仗	dǎzhàng	6	动	to fight a battle; to go to war	107
 打击	dǎjī	6	动	to hit; to strike; to attack	94
-打动	dǎdòng	6	动	to move (to pity); arousing (sympathy); touching	119
+打动	dǎdòng	6	动	to move (to pity); arousing (sympathy); touching	120
 打卡	dǎkǎ	6	动	(of an employee) to clock on (or off); to punch in (or out)	144
 打架	dǎjià	6	动	to fight; to scuffle; to come to blows	114
 打造	dǎzào	6	动	to forge (metal); to create; to build; to develop	113
@@ -4377,7 +4392,7 @@
 拥挤	yōngjǐ	6	动、形	crowded; to throng; congestion	115
 拦	lán	6	动	to block sb's path; to obstruct; to flag down (a taxi)	107
 拾	shí	6	动	to ascend in light steps	105
-持久	chíjiǔ	6	形	lasting; enduring; persistent	111
+持久	chíjiǔ	6	形	lasting; enduring; persistent	112
 持有	chíyǒu	6	动	to hold (passport, views etc)	104
 指定	zhǐdìng	6	动	to appoint; to assign; to indicate clearly and with certainty	103
 指挥	zhǐhuī	6	动、名	to conduct; to command; to direct	88
@@ -4487,7 +4502,7 @@
 显	xiǎn	6	形、动	to make visible; to reveal; prominent	93
 显著	xiǎnzhù	6	形	outstanding; notable; remarkable	99
 晕	yūn	6	形、动	confused; dizzy; giddy	106
-晕车	yùnchē	6	动	to be carsick	142
+晕车	yùnchē	6	动	to be carsick	143
 景观	jǐngguān	6	名	landscape	103
 景象	jǐngxiàng	6	名	scene; sight (to behold)	107
 晴朗	qínglǎng	6	形	sunny and cloudless	126
@@ -4535,7 +4550,7 @@
 松	sōng	6	形、动	pine	96
 极为	jíwéi	6	副	extremely; exceedingly	97
 极端	jíduān	6	名、副、形	extreme	104
-构造	gòuzào	6	动	structure; composition; tectonic (geology)	99
+构造	gòuzào	6	动	structure; composition; tectonic (geology)	100
 枕头	zhěntou	6	名	pillow	114
 枝	zhī	6	名、量	branch; classifier for sticks, rods, pencils etc	105
 枪	qiāng	6	名	gun; firearm; rifle	92
@@ -4620,7 +4635,7 @@
 汇	huì	6	动	to remit; to converge (of rivers); to exchange	107
 汇报	huìbào	6	动	to report; to give an account of	104
 汇款	huìkuǎn	6	动、名	to remit money; remittance	132
-污水	wūshuǐ	6	名	sewage	116
+污水	wūshuǐ	6	名	sewage	117
 汤圆	tāngyuán	6	名	boiled or deep-fried balls of glutinous rice flour, usually eate	134
 沉重	chénzhòng	6	形	heavy; hard; serious	100
 沟	gōu	6	名	ditch; gutter; groove	100
@@ -5076,7 +5091,7 @@
 试图	shìtú	6	动	to attempt; to try	105
 诗歌	shīgē	6	名	poem	104
 诗词	shīcí	6	名	verse	118
-诚信	chéngxìn	6	形	honesty; trustworthiness; good faith	112
+诚信	chéngxìn	6	形	honesty; trustworthiness; good faith	113
 话筒	huàtǒng	6	名	microphone	125
 诞生	dànshēng	6	动	to be born	102
 误	wù	6	动	mistake; error; to miss	103
@@ -5134,7 +5149,7 @@
 踏实	tāshi	6	形	firmly-based; steady; steadfast	115
 踩	cǎi	6	动	to step on; to tread; to stamp	107
 蹲	dūn	6	动	to sprain one's foot or leg due to a sudden impact or landing	106
-身心	shēnxīn	6	名	body and mind; mental and physical	113
+身心	shēnxīn	6	名	body and mind; mental and physical	114
 躲避	duǒbì	6	动	to hide; to evade; to dodge	112
 轨道	guǐdào	6	名	track (for trains etc); orbit (of a satellite)	100
 转交	zhuǎnjiāo	6	动	to pass on to sb; to carry and give to sb else	125
@@ -5242,10 +5257,10 @@
 铜牌	tóngpái	6	名	bronze medal; bronze plaque bearing a business name or logo etc	120
 银	yín	6	名	silver; silver-colored; relating to money or currency	91
 银牌	yínpái	6	名	silver medal	125
-铺	pū	6	动	store	89
+铺	pū	6	动	store	90
 链接	liànjiē	6	动	to link; to catenate; link (on a web page); hyperlink	112
 镇	zhèn	6	动、名	to press down; to calm; to subdue	85
-镜头	jìngtóu	6	名	camera, lens	113
+镜头	jìngtóu	6	名	camera, lens	114
 长寿	chángshòu	6	形	longevity; long-lived	121
 长短	chángduǎn	6	名	length; accident; mishap; right and wrong; good and bad	116
 长辈	zhǎngbèi	6	名	one's elders; older generation	118
@@ -5304,7 +5319,7 @@
 风雨	fēngyǔ	6	名	wind and rain; the elements; trials and hardships	114
 飘	piāo	6	动、形	to float, to drift	105
 飞速	fēisù	6	副	swift; rapidly	121
-食欲	shíyù	6	名	appetite	115
+食欲	shíyù	6	名	appetite	116
 饥饿	jī’è	6	形	hunger; starvation; famine	114
 饮用水	yǐnyòngshuǐ	6	名	drinking water; potable water	131
 首要	shǒuyào	6	形	the most important; of chief importance	109
@@ -5374,7 +5389,7 @@
 一针见血	yìzhēnjiànxiě	7		lit. to draw blood on the first prick	135
 一面	yímiàn	7	名、副	one side	90
 一鼓作气	yìgǔzuòqì	7		in a spurt of energy	133
-一齐	yìqí	7	副	at the same time; simultaneously	98
+一齐	yìqí	7	副	at the same time; simultaneously	99
 丁	dīng	7	名	male adult; the 4th of the 10 Heavenly Stems 天干	96
 七嘴八舌	qīzuǐbāshé	7		lively discussion with everybody talking at once	130
 万万	wànwàn	7	副	hundred million; enormous quantity; absolutely	109
@@ -5646,7 +5661,7 @@
 人气	rénqì	7	名	popularity; personality; character	117
 人缘儿	rényuánr	7	名	erhua variant of 人缘	171
 人质	rénzhì	7	名	hostage	123
-人身	rénshēn	7	名	person; personal; human body	105
+人身	rénshēn	7	名	person; personal; human body	106
 人选	rénxuǎn	7	名	choice of person; candidate	102
 人造	rénzào	7	形	man-made; artificial; synthetic	106
 人道	réndào	7	名、形	human sympathy; humanitarianism; humane	129
@@ -5709,7 +5724,7 @@
 传媒	chuánméi	7	名	media	108
 传言	chuányán	7	名、动	rumor; hearsay	119
 传记	zhuànjì	7	名	biography	118
-传闻	chuánwén	7	动、名	rumor	115
+传闻	chuánwén	7	动、名	rumor	116
 伤势	shāngshì	7	名	condition of an injury	113
 伤感	shānggǎn	7	形	sad; emotional; sentimental	117
 伤残	shāngcán	7	动	disabled; maimed; crippled	127
@@ -5732,7 +5747,7 @@
 伺机	sìjī	7	动	to wait for an opportunity; to watch for one's chance	127
 似是而非	sìshìérfēi	7		apparently right but actually wrong; specious	133
 似曾相识	sìcéngxiāngshí	7		déjà vu (the experience of seeing exactly the same situation a s	134
-但愿	dànyuàn	7	动	if only (sth were possible); I wish (that)	116
+但愿	dànyuàn	7	动	if only (sth were possible); I wish (that)	117
 位子	wèizi	7	名	seat	120
 低下	dīxià	7	形	to lower	107
 低估	dīgū	7	动	to underestimate; to underrate	121
@@ -5783,7 +5798,7 @@
 供奉	gòngfèng	7	动、名	to consecrate; to enshrine and worship	107
 供应链	gōngyìngliàn	7	名	supply chain	128
 供暖	gōngnuǎn	7	动	to supply heating (in a building); heating	142
-供求	gōngqiú	7	名	supply and demand (economics)	115
+供求	gōngqiú	7	名	supply and demand (economics)	116
 供需	gōngxū	7	名	supply and demand	127
 依	yī	7	动、介	to depend on; to comply with or listen to sb; according to	93
 依依不舍	yīyībùshě	7		reluctant to part ; broken-hearted at having to leave	134
@@ -5858,7 +5873,7 @@
 倾销	qīngxiāo	7	动	to dump (goods, products)	131
 假使	jiǎshǐ	7	连	if; in case; suppose	113
 假冒	jiǎmào	7	动	to impersonate; to pose as (someone else); to counterfeit	119
-假定	jiǎdìng	7	动	to assume; to suppose; supposed	105
+假定	jiǎdìng	7	动	to assume; to suppose; supposed	106
 假装	jiǎzhuāng	7	动	to feign; to pretend	113
 偏	piān	7	形、动、副	to lean; to slant; oblique	95
 偏偏	piānpiān	7	副	(indicating that sth turns out just the opposite of what one wou	106
@@ -6010,7 +6025,7 @@
 农历	nónglì	7	名	the traditional Chinese calendar; the lunar calendar	113
 农场	nóngchǎng	7	名	farm	113
 农民工	nóngmíngōng	7	名	migrant worker (who moved from a rural area of China to a city t	123
-冤	yuān	7	名、形	injustice; grievance; wrong	110
+冤	yuān	7	名、形	injustice; grievance; wrong	111
 冤枉	yuānwang	7	形、动	to accuse wrongly; to treat unjustly; injustice	114
 冰天雪地	bīngtiānxuědì	7		a world of ice and snow	133
 冰山一角	bīngshānyìjiǎo	7		tip of the iceberg	167
@@ -6218,7 +6233,7 @@
 动感	dònggǎn	7	名	sense of movement (often in a static work of art); dynamic	128
 动摇	dòngyáo	7	形、动	to sway; to waver; to rock	111
 动用	dòngyòng	7	动	to utilize; to put sth to use	114
-动脉	dòngmài	7	名	artery	116
+动脉	dòngmài	7	名	artery	117
 动荡	dòngdàng	7	动、形	unrest (social or political); turmoil; upheaval	113
 动身	dòngshēn	7	动	to go on a journey; to leave	113
 动静	dòngjing	7	名	(detectable) movement; (sign of) activity	105
@@ -6273,7 +6288,7 @@
 升华	shēnghuá	7	动	to sublimate; sublimation (physics); to raise to a higher level	123
 半信半疑	bànxìnbànyí	7		half believing, half doubting; not quite convinced; skeptical	132
 半导体	bàndǎotǐ	7	名	semiconductor	110
-半岛	bàndǎo	7	名	peninsula	104
+半岛	bàndǎo	7	名	peninsula	105
 半径	bànjìng	7	名	radius	113
 半数	bànshù	7	名	half the number; half	107
 半边天	bànbiāntiān	7	名	half the sky; women of the new society; womenfolk	140
@@ -6343,7 +6358,7 @@
 原型	yuánxíng	7	名	model; prototype; archetype	116
 原汁原味	yuánzhīyuánwèi	7		original; authentic	137
 原装	yuánzhuāng	7	形	genuine	139
-去向	qùxiàng	7	名	direction in which sb or sth has gone; whereabouts	120
+去向	qùxiàng	7	名	direction in which sb or sth has gone; whereabouts	121
 去处	qùchù	7	名	place; destination	116
 去除	qùchú	7	动	to remove; to dislodge	124
 参照	cānzhào	7	动	to consult a reference; to refer to (another document)	115
@@ -6535,7 +6550,7 @@
 吻合	wěnhé	7	形	to be a good fit; to be identical with; to adjust oneself to	120
 吼	hǒu	7	动	to roar; to howl; to shriek	108
 呈	chéng	7	动	to present to a superior; memorial; petition	87
-告	gào	7	动	to say; to tell; to announce; to report; to denounce	95
+告	gào	7	动	to say; to tell; to announce; to report; to denounce	96
 告状	gàozhuàng	7	动	to tell on sb; to complain (to a teacher, a superior etc)	119
 告知	gàozhī	7	动	to inform	112
 告示	gàoshi	7	名	announcement	124
@@ -6626,7 +6641,7 @@
 喜糖	xǐtáng	7	名	sweet given on a happy occasion (esp. wedding)	152
 喜酒	xǐjiǔ	7	名	wedding feast; liquor drunk at a wedding feast	127
 喜闻乐见	xǐwénlèjiàn	7		to love to hear and see; well received; to one's liking	132
-喝彩	hècǎi	7	动	to acclaim; to cheer	120
+喝彩	hècǎi	7	动	to acclaim; to cheer	121
 喧哗	xuānhuá	7	形、动	hubbub; clamor; to make a racket	117
 喧闹	xuānnào	7	形、动	to make a noise; noisy	127
 喷泉	pēnquán	7	名	fountain	125
@@ -6695,7 +6710,7 @@
 圣贤	shèngxián	7	名	a sage; wise and holy man; virtuous ruler	125
 在所难免	zàisuǒnánmiǎn	7		to be unavoidable	133
 在职	zàizhí	7	动	to be employed; to be in post; on-the-job	113
-地下水	dìxiàshuǐ	7	名	groundwater	106
+地下水	dìxiàshuǐ	7	名	groundwater	107
 地势	dìshì	7	名	terrain; topography relief	98
 地带	dìdài	7	名	zone	99
 地板	dìbǎn	7	名	floor	113
@@ -6963,7 +6978,7 @@
 孔	kǒng	7	名	hole; classifier for cave dwellings	97
 孕妇	yùnfù	7	名	pregnant woman	116
 孕育	yùnyù	7	动	to be pregnant; to produce offspring	119
-字体	zìtǐ	7	名	calligraphic style; typeface; font	113
+字体	zìtǐ	7	名	calligraphic style; typeface; font	114
 字眼	zìyǎn	7	名	wording	121
 字迹	zìjì	7	名	handwriting	116
 存心	cúnxīn	7	动、副	deliberately	118
@@ -6974,7 +6989,7 @@
 孝顺	xiàoshùn	7	动	filial; dutiful; devoted to one's parents (and grandparents etc)	124
 孤儿	gū’ér	7	名	orphan	117
 孤单	gūdān	7	形	lone; lonely; loneliness	124
-孤立	gūlì	7	形、动	to isolate; isolated; unrelated; irrelevant	104
+孤立	gūlì	7	形、动	to isolate; isolated; unrelated; irrelevant	105
 孤陋寡闻	gūlòuguǎwén	7		ignorant and inexperienced; ill-informed and narrow-minded	138
 孤零零	gūlínglíng	7	形	lone; isolated and without help; all alone	126
 学业	xuéyè	7	名	studies; schoolwork	118
@@ -7184,7 +7199,7 @@
 屡屡	lǚlǚ	7	副	again and again; repeatedly	121
 屡次	lǚcì	7	副	repeatedly; time and again	120
 山寨	shānzhài	7	名、形	fortified hill village; mountain stronghold (esp. of bandits)	111
-山岭	shānlǐng	7	名	mountain ridge	119
+山岭	shānlǐng	7	名	mountain ridge	120
 山川	shānchuān	7	名	mountains and rivers; landscape	118
 山脉	shānmài	7	名	mountain range	102
 山谷	shāngǔ	7	名	valley; ravine	108
@@ -7246,7 +7261,7 @@
 常人	chángrén	7	名	ordinary person	115
 常态	chángtài	7	名	normal state	125
 常理	chánglǐ	7	名	common sense; conventional reasoning and morals	126
-幕	mù	7	量	curtain or screen; canopy or tent; headquarters of a general	104
+幕	mù	7	量	curtain or screen; canopy or tent; headquarters of a general	105
 幕后	mùhòu	7	名	behind the scenes	124
 幢	zhuàng	7	量	banner; pennant (in ancient China)	116
 干事	gànshi	7	名	administrator; executive secretary	118
@@ -7396,7 +7411,7 @@
 当之无愧	dāngzhīwúkuì	7		fully deserving, without any reservations	123
 当事人	dāngshìrén	7	名	persons involved or implicated; party (to an affair)	107
 当众	dāngzhòng	7	副	in public; in front of everybody	118
-当务之急	dāngwùzhījí	7		top priority job; a matter of the greatest urgency	120
+当务之急	dāngwùzhījí	7		top priority job; a matter of the greatest urgency	121
 当即	dāngjí	7	副	at once; on the spot	97
 当心	dāngxīn	7	动	to take care; to look out	127
 当日	dāngrì	7	名	on that day	102
@@ -7427,7 +7442,7 @@
 得当	dédàng	7	形	appropriate; suitable	124
 得心应手	déxīnyìngshǒu	7		lit. what the heart wishes, the hand accomplishes skilled at the	128
 得意扬扬	déyìyángyáng	7		variant of 得意洋洋	160
-得手	déshǒu	7	形	to go smoothly; to come off; to succeed	119
+得手	déshǒu	7	形	to go smoothly; to come off; to succeed	120
 得益	déyì	7	动	to derive benefit	127
 得罪	dézuì	7	动	to commit an offense; to violate the law; excuse me! (formal)	105
 徘徊	páihuái	7	动	to pace back and forth; to dither; to hesitate	114
@@ -7502,13 +7517,13 @@
 急于	jíyú	7	动	eager to; in a hurry to	110
 急于求成	jíyúqiúchéng	7		anxious for quick results ; to demand instant success	127
 急促	jícù	7	形	urgent; hurried and brief; rushing	118
-急剧	jíjù	7	形	rapid; sudden	110
+急剧	jíjù	7	形	rapid; sudden	111
 急功近利	jígōngjìnlì	7		seeking instant benefit	132
 急性	jíxìng	7	形	acute	109
 急躁	jízào	7	形	irritable; irascible; impetuous	124
 急迫	jípò	7	形	urgent; pressing; imperative	133
 性命	xìngmìng	7	名	life	94
-性情	xìngqíng	7	名	nature; temperament	111
+性情	xìngqíng	7	名	nature; temperament	112
 性感	xìnggǎn	7	形	sex appeal; eroticism; sexuality	123
 怨	yuàn	7	动	to blame; resentment; hatred; grudge	105
 怨恨	yuànhèn	7	动、名	to resent; to harbor a grudge against; to loathe	121
@@ -7617,7 +7632,7 @@
 感慨	gǎnkǎi	7	动	to sigh with sorrow, regret etc; rueful; deeply moved	112
 感触	gǎnchù	7	名	one's thoughts and feelings; emotional stirring; moved	125
 愣	lèng	7	动、形、副	to look distracted; to stare blankly; distracted	103
-慈善	císhàn	7	形	benevolent; charitable	114
+慈善	císhàn	7	形	benevolent; charitable	115
 慈祥	cíxiáng	7	形	kindly; benevolent (often of older person)	126
 慌	huāng	7	形	to get panicky; to lose one's head; (after 得) unbearably	102
 慌乱	huāngluàn	7	形	frenetic; hurried	116
@@ -7745,7 +7760,7 @@
 抖	dǒu	7	动	to shake, to tremble	105
 抗争	kàngzhēng	7	动	to resist; to make a stand and fight (against)	114
 抗拒	kàngjù	7	动	to resist; to defy; to oppose	115
-抗生素	kàngshēngsù	7	名	antibiotic	113
+抗生素	kàngshēngsù	7	名	antibiotic	114
 抗衡	kànghéng	7	动	to compete with; to vie with; to counter	118
 抗议	kàngyì	7	动	to protest; protest	107
 折叠	zhédié	7	动	to fold; collapsible; folding (bicycle, antenna, bed etc)	123
@@ -8069,7 +8084,7 @@
 放射	fàngshè	7	动	to radiate; radioactive	116
 放映	fàngyìng	7	动	to project (an image onto a screen)	123
 放水	fàngshuǐ	7	动	to turn on the water; to let water out; (sports) to throw a game	132
-放纵	fàngzòng	7	动、形	to indulge; to pamper; to connive at	119
+放纵	fàngzòng	7	动、形	to indulge; to pamper; to connive at	120
 放置	fàngzhì	7	动	to put	117
 放肆	fàngsì	7	形	wanton; unbridled; presumptuous	120
 放过	fàngguò	7	动	to let off; to let slip by; to let sb get away with sth	116
@@ -8300,7 +8315,7 @@
 本着	běnzhe	7	介	based on...; in conformance with..	119
 本色	běnsè	7	名	inherent qualities; natural qualities; distinctive character	122
 本钱	běnqián	7	名	capital; asset; advantage; the means (to do sth)	123
-朱红	zhūhóng	7	形	vermilion	113
+朱红	zhūhóng	7	形	vermilion	114
 朴实	pǔshí	7	形	plain; simple; guileless	115
 机关	jīguān	7	名、形	mechanism; gear; machine-operated; office; agency; organ	77
 机动	jīdòng	7	形	locomotive; motorized; power-driven	105
@@ -8399,7 +8414,7 @@
 根源	gēnyuán	7	名、动	origin; root (cause)	111
 格子	gézi	7	名	lattice; check (pattern of squares)	127
 格局	géjú	7	名	structure; pattern; layout	104
-格式	géshi	7	名	form; specification; format	112
+格式	géshi	7	名	form; specification; format	113
 格格不入	gégébúrù	7		inharmonious; incompatible	133
 栽	zāi	7	动	to plant; to grow; to insert; to erect (e.g. a bus stop sign)	110
 栽培	zāipéi	7	动	to grow; to cultivate; to train	107
@@ -8509,7 +8524,7 @@
 民营	mínyíng	7	形	privately run (i.e. by a company, not the state)	115
 气势	qìshì	7	名	imposing manner; loftiness; grandeur	107
 气压	qìyā	7	名	atmospheric pressure; barometric pressure	120
-气息	qìxī	7	名	breath; smell; odor	105
+气息	qìxī	7	名	breath; smell; odor	106
 气愤	qìfèn	7	形	indignant; furious	113
 气泡	qìpào	7	名	bubble; blister (in metal); (of beverages) sparkling	126
 气派	qìpài	7	名、形	impressive; stylish; magnificent	114
@@ -8715,7 +8730,7 @@
 渔民	yúmín	7	名	fisherman; fisher folk	114
 渔船	yúchuán	7	名	fishing boat	122
 渗	shèn	7	动	to seep; to ooze; to horrify	118
-渗透	shèntòu	7	动	(lit. and fig.) to permeate; to seep into	110
+渗透	shèntòu	7	动	(lit. and fig.) to permeate; to seep into	111
 渣	zhā	7	名	slag (in mining or smelting); dregs	118
 温习	wēnxí	7	动	to review (a lesson etc)	138
 温室	wēnshì	7	名	greenhouse	122
@@ -8756,7 +8771,7 @@
 滥用	lànyòng	7	动	to misuse; to abuse	115
 漂泊	piāobó	7	动	(of a boat) to float; to drift; to lie at anchor; to roam	129
 漂流	piāoliú	7	动	to float on the current; to drift along or about; rafting	123
-漂浮	piāofú	7	动	to float; to hover	120
+漂浮	piāofú	7	动	to float; to hover	121
 漆	qī	7	名、动	paint; lacquer; to paint (furniture, walls etc)	107
 漆黑	qīhēi	7	形	pitch-black	114
 演习	yǎnxí	7	动	(military, firefighting etc) (verb and noun) drill; exercise	95
@@ -9302,7 +9317,7 @@
 稠	chóu	7	形	dense; crowded; thick	123
 稠密	chóumì	7	形	dense	119
 稳	wěn	7	形、动	steady	102
-稳健	wěnjiàn	7	形	firm; stable and steady	119
+稳健	wěnjiàn	7	形	firm; stable and steady	120
 稳固	wěngù	7	形、动	stable; steady; firm	120
 稳妥	wěntuǒ	7	形	dependable	123
 稳重	wěnzhòng	7	形	steady; earnest; staid	125
@@ -9412,7 +9427,7 @@
 精华	jīnghuá	7	名	best feature; most important part of an object; quintessence	103
 精品	jīngpǐn	7	名	quality goods; premium product; fine work (of art)	102
 精妙	jīngmiào	7	形	exquisite; fine and delicate (usu. of works of art)	119
-精密	jīngmì	7	形	accuracy; exact; precise	114
+精密	jīngmì	7	形	accuracy; exact; precise	115
 精巧	jīngqiǎo	7	形	elaborate	109
 精度	jīngdù	7	名	precision	109
 精彩纷呈	jīngcǎifēnchéng	7			145
@@ -9732,7 +9747,7 @@
 自强不息	zìqiángbùxī	7		to strive unremittingly; self-improvement	135
 自治区	zìzhìqū	7	名	autonomous region – a provincial-level administrative division o	82
 自满	zìmǎn	7	形	complacent; self-satisfied	136
-自然界	zìránjiè	7	名	nature; the natural world	109
+自然界	zìránjiè	7	名	nature; the natural world	110
 自然而然	zìrán’érrán	7		involuntary; automatically	117
 自理	zìlǐ	7	动	to take care of oneself; to provide for oneself	129
 自相矛盾	zìxiāngmáodùn	7		to contradict oneself; self-contradictory; inconsistent	132
@@ -9811,7 +9826,7 @@
 茉莉	mòlì	7	名	jasmine	134
 茎	jīng	7	名	stalk; stem	106
 茫然	mángrán	7	形	blankly; vacantly; at a loss	112
-茫茫	mángmáng	7	形	boundless; vast and obscure	114
+茫茫	mángmáng	7	形	boundless; vast and obscure	115
 荆棘	jīngjí	7	名	thistles and thorns; brambles; thorny undergrowth	125
 草丛	cǎocóng	7	名	underbrush	111
 草坪	cǎopíng	7	名	lawn	121
@@ -9871,7 +9886,7 @@
 蔓延	mànyán	7	动	to extend; to spread	114
 蔚蓝	wèilán	7	形	azure; sky-blue	137
 蕴含	yùnhán	7	动	to contain; to accumulate	124
-蕴藏	yùncáng	7	动	to hold in store; to contain (untapped reserves etc)	110
+蕴藏	yùncáng	7	动	to hold in store; to contain (untapped reserves etc)	111
 薪酬	xīnchóu	7	名	pay; remuneration; salary	114
 藏匿	cángnì	7	动	to cover up; to conceal; to go into hiding	131
 藏品	cángpǐn	7	名	museum piece; collector's item; precious object	129
@@ -9914,7 +9929,7 @@
 行政	xíngzhèng	7	动、名	administration; (attributive) administrative; executive	78
 行星	xíngxīng	7	名	planet	112
 衍生	yǎnshēng	7	动	to give rise to; to derive; derivative	120
-衔接	xiánjiē	7	动	to link up; to connect; to join	114
+衔接	xiánjiē	7	动	to link up; to connect; to join	115
 街坊	jiēfang	7	名	neighborhood; neighbor	117
 衣裳	yīshang	7	名	clothes	113
 补助	bǔzhù	7	动、名	to subsidize; subsidy; allowance	119
@@ -9990,7 +10005,7 @@
 解渴	jiěkě	7	动	to quench	135
 解约	jiěyuē	7	动	to terminate an agreement; to cancel a contract	139
 解脱	jiětuō	7	动	to untie; to free; to absolve of	115
-解除	jiěchú	7	动	to remove; to sack; to get rid of	107
+解除	jiěchú	7	动	to remove; to sack; to get rid of	108
 解雇	jiěgù	7	动	to fire; to sack; to dismiss	129
 触动	chùdòng	7	动	to touch; to stir up (trouble or emotions)	119
 触摸	chùmō	7	动	to touch	128
@@ -10226,7 +10241,7 @@
 践踏	jiàntà	7	动	to trample	123
 踊跃	yǒngyuè	7	动、形	to leap; to jump; eager	122
 踏	tà	7	动	to tread; to stamp; to step on	103
-踪迹	zōngjì	7	名	tracks; trail; footprint	116
+踪迹	zōngjì	7	名	tracks; trail; footprint	117
 踹	chuài	7	动	to kick; to trample; to tread on	120
 蹊跷	qīqiao	7	形	odd; queer; strange; fishy	122
 蹦	bèng	7	动	to jump; to bounce; to hop	116
@@ -10284,7 +10299,7 @@
 辩护	biànhù	7	动	to speak in defense of; to argue in favor of; to defend	118
 辩解	biànjiě	7	动	to explain; to justify; to defend (a point of view etc)	122
 辩论	biànlùn	7	动	debate; argument; to argue over	116
-辩证	biànzhèng	7	动、形	to investigate; dialectical	119
+辩证	biànzhèng	7	动、形	to investigate; dialectical	120
 辫子	biànzi	7	名	plait; braid; pigtail	117
 边境	biānjìng	7	名	frontier; border	103
 边界	biānjiè	7	名	boundary; border	103
@@ -10659,7 +10674,7 @@
 雌性	cíxìng	7	名	female	122
 雕	diāo	7	动	to carve; to engrave; shrewd	98
 雕像	diāoxiàng	7	名	sculpture; (carved) statue	119
-雕刻	diāokè	7	动、名	to carve; to engrave; carving	104
+雕刻	diāokè	7	动、名	to carve; to engrave; carving	105
 雕塑	diāosù	7	动、名	a statue; a Buddhist image; sculpture	110
 雪上加霜	xuěshàngjiāshuāng	7		to make matters even worse; to add insult to injury	135
 雪山	xuěshān	7	名	snow mountain	110
@@ -10777,7 +10792,7 @@
 风波	fēngbō	7	名	disturbance; crisis; disputes	106
 风流	fēngliú	7	形	distinguished and accomplished; outstanding	115
 风浪	fēnglàng	7	名	wind and waves; rough waters; hardship	120
-风筝	fēngzheng	7	名	kite (lit. "wind zither", traditionally explained as being named	118
+风筝	fēngzheng	7	名	kite (lit. "wind zither", traditionally explained as being named	119
 风范	fēngfàn	7	名	air; manner; model	126
 风貌	fēngmào	7	名	style; manner; ethos	118
 风趣	fēngqù	7	形	charm; humor; wit	128
@@ -11211,7 +11226,7 @@
 不易	bùyì	8		not easy to do sth; difficult; unchanging	104
 不是	bùshì	8		not to be, is not	70
 不期	bùqī	8		unexpectedly; to one's surprise	117
-不朽	bùxiǔ	8		to last forever; eternal; enduring	119
+不朽	bùxiǔ	8		to last forever; eternal; enduring	120
 不济	bùjì	8		no good; of no use	123
 不消	bùxiāo	8		to not need; needless (to say)	125
 不灵	bùlíng	8		not work; be ineffective	125
@@ -11223,7 +11238,7 @@
 不知	bùzhī	8		not to know; unaware; unknowingly	82
 不知去向	bùzhīqùxiàng	8		whereabouts unknown; gone missing	121
 不祥	bùxiáng	8		ominous; inauspicious	121
-不等	bùděng	8		unequal; varied	107
+不等	bùděng	8		unequal; varied	108
 不管怎样	bùguǎnzěnyàng	8		in any case; no matter what	121
 不育	bùyù	8		to be infertile; to have no offspring	126
 不胜	bùshèng	8		cannot bear or stand; be unequal to; very	116
@@ -11322,14 +11337,14 @@
 两院制	liǎngyuànzhì	8		bicameralism; bicameral legislative system	106
 两面	liǎngmiàn	8		both sides	107
 严严实实	yányánshíshí	8		(sealed) tightly; (wrapped) closely; (covered) completely	124
-严刑	yánxíng	8		strict law; cruel punishment; to carry out cruel law rigorously	119
+严刑	yánxíng	8		strict law; cruel punishment; to carry out cruel law rigorously	120
 严加	yánjiā	8		sternly; strictly; harshly	122
 严守	yánshǒu	8		to strictly maintain	116
-严惩	yánchéng	8		to punish severely	118
+严惩	yánchéng	8		to punish severely	119
 严整	yánzhěng	8		(of troops) in neat formation; orderly	118
 严明	yánmíng	8		strict and impartial; firm	124
 严正	yánzhèng	8		sternly; solemn	120
-严酷	yánkù	8		bitter; harsh; grim	120
+严酷	yánkù	8		bitter; harsh; grim	121
 丧	sāng	8		mourning; funeral; corpse	109
 丧事	sāngshì	8		funeral arrangements	121
 丧命	sàngmìng	8		to lose one's life	125
@@ -11374,7 +11389,7 @@
 中枢神经	zhōngshūshénjīng	8		(anatomy) central nervous system	121
 中段	zhōngduàn	8		middle section; middle period; middle area; mid-	111
 中流砥柱	zhōngliúdǐzhù	8		mainstay; cornerstone; tower of strength	119
-中游	zhōngyóu	8		the middle stretches of a river; middle level; middle echelon	108
+中游	zhōngyóu	8		the middle stretches of a river; middle level; middle echelon	109
 中生代	zhōngshēngdài	8		the middle generation (between senior and junior cohorts, esp. i	123
 中用	zhōngyòng	8		useful; helpful; Taiwan pr.	124
 中程	zhōngchéng	8		medium-range	122
@@ -11416,7 +11431,7 @@
 主动权	zhǔdòngquán	8		initiative (as in "seize the initiative")	123
 主场	zhǔchǎng	8		(sports) home ground; home field; (sports) home game	106
 主子	zhǔzi	8		Master (term used by servant); Your Majesty	116
-主将	zhǔjiàng	8		commander-in-chief (military); star player (sports)	119
+主将	zhǔjiàng	8		commander-in-chief (military); star player (sports)	120
 主峰	zhǔfēng	8		main peak (of a mountain range)	107
 主帅	zhǔshuài	8		(military) commander-in-chief; (sports) team manager; coach	113
 主席台	zhǔxítái	8		rostrum; platform	117
@@ -11457,7 +11472,7 @@
 义和团	Yìhétuán	8		the Righteous and Harmonious Fists; the Boxers (history)	101
 义士	yìshì	8		high-minded and righteous person; patriot; loyalist	125
 义愤填膺	yìfèntiányīng	8		righteous indignation fills one's breast	124
-义气	yìqì	8		spirit of loyalty and self-sacrifice; code of brotherhood	118
+义气	yìqì	8		spirit of loyalty and self-sacrifice; code of brotherhood	119
 义父	yìfù	8		adoptive father	112
 乊	xx	8		one of the characters used in kwukyel (phonetic "ho"), an ancien	162
 之一	zhīyī	8		one of	78
@@ -11466,7 +11481,7 @@
 之内	zhīnèi	8		inside; within	100
 之外	zhīwài	8		outside; excluding	91
 之类	zhīlèi	8		and so on; and such	100
-乌	wū	8		crow; black	103
+乌	wū	8		crow; black	104
 乌桕	wūjiù	8		Tallow tree; Sapium sebiferum	120
 乌鱼	wūyú	8		gray mullet (Mugil cephalus); snakehead fish (family Channidae)	122
 乌鸦	wūyā	8		crow; raven	120
@@ -11584,7 +11599,7 @@
 云盘	yúnpán	8		cloud storage service	118
 云集	yúnjí	8		to gather (in a crowd); to converge; to swarm	108
 云雾	yúnwù	8		clouds and mist	113
-互	hù	8		mutual	101
+互	hù	8		mutual	102
 互利	hùlì	8		mutually beneficial	124
 互联	hùlián	8		interconnected	125
 互通	hùtōng	8		to intercommunicate; to interoperate	123
@@ -11606,7 +11621,7 @@
 亖	sì	8		old variant of 四	164
 亘	gèn	8		extending all the way across; running all the way through	146
 亚	yà	8		second; next to; inferior	91
-亚热带	yàrèdài	8		subtropical (zone or climate)	100
+亚热带	yàrèdài	8		subtropical (zone or climate)	101
 亚科	yàkē	8		subfamily (taxonomy)	121
 亚纲	yàgāng	8		subclass (taxonomy)	125
 亚麻	yàmá	8		flax	123
@@ -11778,9 +11793,9 @@
 仲	zhòng	8		second month of a season; middle; intermediate	122
 仳	pǐ	8		to part	167
 仵	wǔ	8		equal; well-matched; to violate	157
-价	jiè	8		messenger; servant	97
+价	jiè	8		messenger; servant	98
 价值量	jiàzhíliàng	8		magnitude of value	121
-任免	rènmiǎn	8		to appoint and dismiss	93
+任免	rènmiǎn	8		to appoint and dismiss	94
 任凭	rènpíng	8		no matter what; despite; to allow (sb to act arbitrarily)	122
 任意球	rènyìqiú	8		free kick	121
 任教	rènjiào	8		to hold a teaching position	109
@@ -11841,7 +11856,7 @@
 传呼	chuánhū	8		to notify sb of a call; to call sb to the phone	118
 传导	chuándǎo	8		to conduct (heat, electricity etc)	121
 传感器	chuángǎnqì	8		sensor; transducer	116
-传教	chuánjiào	8		to preach; missionary; to evangelize	120
+传教	chuánjiào	8		to preach; missionary; to evangelize	121
 传教士	chuánjiàoshì	8		missionary	120
 传来	chuánlái	8		to come from, to be heard (a sound, news)	100
 传球	chuánqiú	8		(sports) to pass the ball	119
@@ -11861,7 +11876,7 @@
 伧	cāng	8		low fellow; rustic; rude	147
 伩	xìn	8		variant of 信 (originally meant as part of the second round of si	145
 伪	wěi	8		false; fake; forged	109
-伪军	wěijūn	8		puppet army	116
+伪军	wěijūn	8		puppet army	117
 伫	zhù	8		to stand for a long time; to wait; to look forward to	147
 伭	xián	8		cruel; ruthless; dark red; black	167
 伯	bǎi	8		one hundred	104
@@ -12128,7 +12143,7 @@
 借以	jièyǐ	8		so as to; for the purpose of; in order to	115
 借机	jièjī	8		to seize the opportunity	123
 借款	jièkuǎn	8		to lend money; to borrow money; loan	113
-借着	jièzhe	8		by means of; through; with the help of	116
+借着	jièzhe	8		by means of; through; with the help of	117
 借给	jiègěi	8		to lend to sb	124
 借贷	jièdài	8		to borrow or lend money	117
 借钱	jièqián	8		to borrow money; to lend money	125
@@ -12175,7 +12190,7 @@
 做人	zuòrén	8		to conduct oneself; to behave with integrity	114
 做出	zuòchū	8		to make, to come up with	97
 做到	zuòdào	8		to manage to do	99
-做官	zuòguān	8		to take an official post; to become a government employee	120
+做官	zuòguān	8		to take an official post; to become a government employee	121
 做工	zuògōng	8		to work with one's hands; manual work; workmanship	123
 做生意	zuòshēngyì	8		to do business	119
 停下	tíngxià	8		to stop	114
@@ -12263,7 +12278,7 @@
 儍	shǎ	8		variant of 傻	171
 儒	rú	8		scholar; Confucian	114
 儒生	rúshēng	8		Confucian scholar	124
-儓	tái	8		servant	142
+儓	tái	8		servant	143
 儜	níng	8		weak; wearied; in distress	142
 儡	lěi	8		used in 傀儡	167
 儤	bào	8		on night duty	164
@@ -12299,7 +12314,7 @@
 先期	xiānqī	8		the time before a certain date; in advance; beforehand	117
 先民	xiānmín	8		forebears	126
 先烈	xiānliè	8		martyr	124
-先秦	xiānQín	8		pre-Qin, Chinese history up to the foundation of the Qin imperia	115
+先秦	xiānQín	8		pre-Qin, Chinese history up to the foundation of the Qin imperia	116
 先行	xiānxíng	8		to start off before the others; to precede	107
 先驱	xiānqū	8		to pioneer; pioneer; trailblazer	115
 光亮	guāngliàng	8		bright	115
@@ -12328,7 +12343,7 @@
 免于	miǎnyú	8		to be saved from; to be spared (something)	119
 免疫力	miǎnyìlì	8		immunity	124
 児	ér	8		Japanese variant of 儿	157
-兔	tù	8		rabbit	112
+兔	tù	8		rabbit	113
 兕	sì	8		animal cited in ancient texts, resembling a buffalo (some say rh	149
 兖	yǎn	8		used in 兖州 (the name of a place in Shandong)	130
 兘	shǐ	8		old variant of 始	108
@@ -12615,7 +12630,7 @@
 决战	juézhàn	8		decisive battle; to fight a decisive battle	110
 决断	juéduàn	8		to make a decision; resolution; decisiveness	119
 决策者	juécèzhě	8		policymaker	124
-决议案	juéyì’àn	8		resolution (of a meeting)	120
+决议案	juéyì’àn	8		resolution (of a meeting)	121
 况	kuàng	8		moreover; situation	119
 冶	yě	8		to smelt; to cast; seductive in appearance	117
 冶炼	yěliàn	8		to smelt metal	117
@@ -12670,7 +12685,7 @@
 几率	jīlǜ	8		probability; odds	123
 几经	jǐjīng	8		to go through numerous (setbacks, revisions etc)	113
 凡	fán	8		ordinary; commonplace; mundane	92
-凡事	fánshì	8		everything	120
+凡事	fánshì	8		everything	121
 凤	fèng	8		phoenix	110
 処	chǔ	8		old variant of 处	164
 凫	fú	8		mallard; Anas platyrhyncha	139
@@ -12815,7 +12830,7 @@
 初始	chūshǐ	8		initial; starting (point)	121
 初年	chūnián	8		early years	113
 初次	chūcì	8		for the first time; first (meeting, attempt etc)	116
-初等教育	chūděngjiàoyù	8		primary education; junior school education	120
+初等教育	chūděngjiàoyù	8		primary education; junior school education	121
 刞	qù	8		old variant of 耝	142
 刡	mǐn	8		to scrape; to pare	167
 判刑	pànxíng	8		to sentence (to prison etc)	122
@@ -12841,7 +12856,7 @@
 制剂	zhìjì	8		(chemical or pharmaceutical) preparation	116
 制取	zhìqǔ	8		(chemistry) to produce	120
 制备	zhìbèi	8		to prepare; preparation (chemistry)	117
-制导	zhìdǎo	8		to control (the course of sth); to guide (a missile)	109
+制导	zhìdǎo	8		to control (the course of sth); to guide (a missile)	110
 制度化	zhìdùhuà	8		systematization	116
 制式	zhìshì	8		standardized; standard (service, method etc)	117
 制成	zhìchéng	8		to manufacture; to turn out (a product)	98
@@ -12860,7 +12875,7 @@
 刺杀	cìshā	8		to assassinate; (military) to fight with a bayonet	119
 刺激性	cìjīxìng	8		thrilling; exciting; stimulating	123
 刺痛	cìtòng	8		to tingle; to sting; to have a sudden sharp pain; to hurt deeply	125
-刻本	kèběn	8		block printed edition	119
+刻本	kèběn	8		block printed edition	120
 刽	guì	8		to amputate; to cut off; also pr.	149
 刿	guì	8		cut; injure	155
 剀	kǎi	8		used in 剀切	149
@@ -13051,9 +13066,9 @@
 匕	bǐ	8		dagger; ladle; ancient type of spoon	130
 匕首	bǐshǒu	8		dagger	108
 化作	huàzuò	8		to change into; to turn into; to become	125
-化合物	huàhéwù	8		chemical compound	103
+化合物	huàhéwù	8		chemical compound	104
 化名	huàmíng	8		to go by an alias; to assume a false name; alias; pseudonym	125
-化妆品	huàzhuāngpǐn	8		cosmetic; makeup product	116
+化妆品	huàzhuāngpǐn	8		cosmetic; makeup product	117
 化学元素	huàxuéyuánsù	8		chemical element	122
 化学反应	huàxuéfǎnyìng	8		chemical reaction	119
 化学家	huàxuéjiā	8		chemist	119
@@ -13186,7 +13201,7 @@
 单行	dānxíng	8		to come individually; to treat separately; separate edition	104
 单词	dāncí	8		word	113
 单项	dānxiàng	8		single-item	123
-卖出	màichū	8		to sell	119
+卖出	màichū	8		to sell	120
 卖国	màiguó	8		to betray one's country	110
 卖国贼	màiguózéi	8		traitor	106
 卖掉	màidiào	8		to sell off	121
@@ -13213,7 +13228,7 @@
 卝	guàn	8		two bunches of hair on a child	167
 卞	biàn	8		hurried	106
 卟	bǔ	8		used in the transliteration of the names of organic compounds po	131
-占优势	zhànyōushì	8		to predominate; to occupy a dominant position	119
+占优势	zhànyōushì	8		to predominate; to occupy a dominant position	120
 占地	zhàndì	8		to take up space; to occupy (space)	106
 卡拉	kǎlā	8		karaoke; (of chicken etc) crispy, deep-fried	119
 卢	lú	8		rice vessel; black; troublesome	111
@@ -13256,7 +13271,7 @@
 卿	qīng	8		high ranking official; term of endearment between spouses	108
 厂房	chǎngfáng	8		a building used as a factory; factory (building)	120
 厂长	chǎngzhǎng	8		factory director	111
-厄	è	8		distressed	112
+厄	è	8		distressed	113
 厅	tīng	8		(reception) hall; living room; office	94
 厅堂	tīngtáng	8		hall	119
 厅长	tīngzhǎng	8		head of provincial PRC government department	118
@@ -13382,7 +13397,7 @@
 反应堆	fǎnyìngduī	8		reactor	125
 反恐	fǎnkǒng	8		anti-terrorism; to fight against terrorism	119
 反手	fǎnshǒu	8		to turn a hand over; to put one's hand behind one's back	115
-反攻	fǎngōng	8		to counterattack; a counteroffensive	113
+反攻	fǎngōng	8		to counterattack; a counteroffensive	114
 反潜	fǎnqián	8		anti-submarine; antisubmarine	113
 反贼	fǎnzéi	8		(imperial China) rebel; traitor; (post-1949) enemy of the state	123
 反过来	fǎnguolái	8		conversely; in reverse order; in an opposite direction	118
@@ -13499,7 +13514,7 @@
 可比	kěbǐ	8		comparable	112
 可知	kězhī	8		evidently; clearly; no wonder	111
 可能性	kěnéngxìng	8		possibility; probability	104
-可行性	kěxíngxìng	8		feasibility	119
+可行性	kěxíngxìng	8		feasibility	120
 可见光	kějiànguāng	8		visible light; light in optical spectrum	125
 可言	kěyán	8		it may be said	121
 可逆	kěnì	8		reversible; (math.) invertible	124
@@ -13544,7 +13559,7 @@
 吃喝	chīhē	8		to eat and drink; food and drink	120
 吃掉	chīdiào	8		to eat up; to consume	120
 吃水	chīshuǐ	8		drinking water; to obtain water (for daily needs)	126
-吃法	chīfǎ	8		way of eating; how something is eaten; how a dish is prepared	114
+吃法	chīfǎ	8		way of eating; how something is eaten; how a dish is prepared	115
 吃药	chīyào	8		to take medicine	123
 吃饭	chīfàn	8		to eat, to have a meal	97
 各人	gèrén	8		each one; everyone	103
@@ -13637,7 +13652,7 @@
 向着	xiàngzhe	8		towards; facing (sb or sth); to side with	111
 向量	xiàngliàng	8		(math.) vector	123
 向阳	xiàngyáng	8		facing the sun; exposed to the sun	113
-吒	zhā	8		used for the sound "zha" in the names of certain legendary figur	142
+吒	zhā	8		used for the sound "zha" in the names of certain legendary figur	143
 吓倒	xiàdǎo	8		to be frightened	124
 吓坏	xiàhuài	8		to frighten badly	120
 吔	yē	8		onomat. for surprise, amazement and sigh	158
@@ -13658,7 +13673,7 @@
 吟	yín	8		to chant; to recite; verse	114
 吠	fèi	8		to bark	122
 吡	bǐ	8		used as phonetic bi- or pi-	133
-吣	qìn	8		to vomit (of dogs and cats); to rail against; to talk nonsense	142
+吣	qìn	8		to vomit (of dogs and cats); to rail against; to talk nonsense	143
 吥	bù	8		used for transcription in 唝吥	162
 否	fǒu	8		to negate; to deny; not	109
 吩	fēn	8		used in 吩咐; used in transliteration of chemical compounds	141
@@ -13721,7 +13736,6 @@
 周全	zhōuquán	8		comprehensive; thorough; to bring one's help	122
 周刊	zhōukān	8		weekly publication; weekly	109
 周恩来	zhōu’ēnlái	8		Zhou Enlai (1898-1976), Chinese communist leader, prime minister	97
-周日	zhōurì	8		Sunday	120
 周期性	zhōuqīxìng	8		periodic; periodicity (math); cyclicity	118
 周详	zhōuxiáng	8		meticulous; thorough; comprehensive	125
 周身	zhōushēn	8		whole body	119
@@ -13964,7 +13978,7 @@
 喇嘛	lǎma	8		lama, spiritual teacher in Tibetan Buddhism	108
 喈	jiē	8		harmonious (of music)	164
 喉	hóu	8		throat; larynx	114
-喉头	hóutóu	8		throat; larynx	120
+喉头	hóutóu	8		throat; larynx	121
 喊叫	hǎnjiào	8		to cry out; to shout	119
 喊声	hǎnshēng	8		to yell; hubbub	113
 喊道	hǎndào	8		to yell	114
@@ -14320,7 +14334,7 @@
 地表	dìbiǎo	8		the surface (of the earth)	109
 地表水	dìbiǎoshuǐ	8		surface water	119
 地貌	dìmào	8		(geology) landform; geomorphology	105
-地质学	dìzhìxué	8		geology	118
+地质学	dìzhìxué	8		geology	119
 地雷	dìléi	8		land mine (CL:颗); sore point; weak spot	116
 圱	qiān	8		a field of three li	167
 圳	zhèn	8		drainage ditch between fields (Taiwan pr. )	144
@@ -14564,7 +14578,7 @@
 墨鱼	mòyú	8		cuttlefish	121
 墩	dūn	8		block; gate pillar; pier	104
 墬	dì	8		variant of 地	164
-墰	tán	8		variant of 坛	142
+墰	tán	8		variant of 坛	143
 墵	tán	8		old variant of 壜	164
 墺	ào	8		building-plot	153
 墼	jī	8		unfired brick; briquette (made of coal etc); Taiwan pr.	150
@@ -14626,7 +14640,7 @@
 复合材料	fùhécáiliào	8		composite material	125
 复方	fùfāng	8		compound prescription (involving several medicines)	125
 复明	fùMíng	8		to restore the Ming dynasty	121
-复杂性	fùzáxìng	8		complexity	120
+复杂性	fùzáxìng	8		complexity	121
 复线	fùxiàn	8		multiple track (e.g. rail); multilane (e.g. highway)	120
 复试	fùshì	8		to sit for the second round of a two-stage exam	123
 复辟	fùbì	8		to recover one's power or authority	116
@@ -14641,7 +14655,7 @@
 外交部	Wàijiāobù	8		Ministry of Foreign Affairs; foreign office; Dept. of State	89
 外交部长	wàijiāobùzhǎng	8		minister of foreign affairs	114
 外人	wàirén	8		outsider; foreigner; stranger	112
-外企	wàiqǐ	8		foreign enterprise	116
+外企	wàiqǐ	8		foreign enterprise	117
 外传	wàichuán	8		to tell others (a secret); to divulge to an outsider	124
 外侧	wàicè	8		outer side	116
 外债	wàizhài	8		foreign debt	119
@@ -14675,7 +14689,7 @@
 多寡	duōguǎ	8		number; amount	125
 多年	duōnián	8		many years	89
 多年生	duōniánshēng	8		(botany) (of a plant) perennial	123
-多方	duōfāng	8		in many ways; from all sides	115
+多方	duōfāng	8		in many ways; from all sides	116
 多样化	duōyànghuà	8		diversification; to diversify	116
 多样性	duōyàngxìng	8		variegation; diversity	119
 多次	duōcì	8		many times	92
@@ -14718,7 +14732,7 @@
 大半	dàbàn	8		more than half; greater part; most	118
 大叔	dàshū	8		uncle (polite, to a middle-aged man)	121
 大名	dàmíng	8		famous name; your distinguished name; one's formal personal name	110
-大哥	dàgē	8		eldest brother	97
+大哥	dàgē	8		eldest brother	98
 大哭	dàkū	8		to cry loudly	109
 大喊	dàhǎn	8		to shout	121
 大喜	dàxǐ	8		exultation	116
@@ -14803,7 +14817,7 @@
 大面积	dàmiànjī	8		large area; (of a problem) (occurring) on a massive scale	114
 大风	dàfēng	8		strong wind	118
 大鲵	dàní	8		giant salamander (Andrias japonicus)	121
-大麦	dàmài	8		barley	119
+大麦	dàmài	8		barley	120
 天下第一	tiānxiàdìyī	8		first under heaven; number one in the country	113
 天井	tiānjǐng	8		courtyard; atrium; opening in a roof	123
 天亮	tiānliàng	8		daybreak, to get light	113
@@ -14819,7 +14833,7 @@
 天文学家	tiānwénxuéjiā	8		astronomer	118
 天明	tiānmíng	8		dawn; daybreak	118
 天棚	tiānpéng	8		ceiling; awning	118
-天池	tiānchí	8		"heavenly lake", lake situated on a mountain	118
+天池	tiānchí	8		"heavenly lake", lake situated on a mountain	119
 天津	Tiānjīn	8		Tianjin (city)	93
 天王	tiānwáng	8		emperor; god; Hong Xiuquan's self-proclaimed title	116
 天神	tiānshén	8		god; deity	122
@@ -14894,9 +14908,9 @@
 奇	jī	8		odd (number)	93
 奇异	qíyì	8		fantastic; bizarre; odd	116
 奇才	qícái	8		genius	121
-奇珍	qízhēn	8		a rare treasure; sth priceless and unique	120
+奇珍	qízhēn	8		a rare treasure; sth priceless and unique	121
 奈	nài	8		used for its phonetic value in writing foreign words	111
-奈何	nàihé	8		to do something to sb; to deal with; to cope	113
+奈何	nàihé	8		to do something to sb; to deal with; to cope	114
 奉	fèng	8		to offer (tribute)	94
 奉命	fèngmìng	8		to receive orders; to follow orders; to act under orders	112
 奉承	fèngcheng	8		to fawn on; to flatter; to ingratiate oneself	123
@@ -14938,7 +14952,7 @@
 女工	nǚgōng	8		working woman	118
 女排	nǚpái	8		women's volleyball	123
 女王	nǚwáng	8		queen	115
-女神	nǚshén	8		goddess; nymph	120
+女神	nǚshén	8		goddess; nymph	121
 女童	nǚtóng	8		little girl	121
 女郎	nǚláng	8		young woman; maiden; girl	111
 奴	nú	8		slave	105
@@ -15003,7 +15017,7 @@
 妓	jì	8		prostitute	117
 妓女	jìnǚ	8		prostitute; hooker	117
 妓院	jìyuàn	8		brothel; whorehouse	121
-妖	yāo	8		goblin; witch; devil	99
+妖	yāo	8		goblin; witch; devil	100
 妖精	yāojing	8		evil spirit; alluring woman	112
 妖魔	yāomó	8		demon	122
 妗	jìn	8		wife of mother's brother	121
@@ -15096,7 +15110,7 @@
 娒	méi	8		(used in personal names)	167
 娓	wěi	8		used in 娓娓	123
 娘娘	niángniang	8		queen; empress; imperial concubine	109
-娘子	niángzǐ	8		form of address for one's wife	107
+娘子	niángzǐ	8		form of address for one's wife	108
 娘家	niángjiā	8		wife's family (before marriage)	116
 娜	nà	8		(phonetic na)	108
 娟	juān	8		beautiful; graceful	107
@@ -15186,7 +15200,7 @@
 嫖	piáo	8		to visit a prostitute	127
 嫘	Léi	8		surname Lei	146
 嫙	xuán	8		beautiful; fine	152
-嫚	mān	8		girl	142
+嫚	mān	8		girl	143
 嫜	zhāng	8		husband's father	154
 嫠	lí	8		widow	141
 嫡	dí	8		of or by the wife, as opposed to a concubine (contrasted with 庶)	122
@@ -15384,7 +15398,7 @@
 宧	yí	8		northeastern corner of a room	167
 宩	shǐ	8		old variant of 屎	171
 宪	xiàn	8		statute; constitution	121
-宪兵	xiànbīng	8		military police	119
+宪兵	xiànbīng	8		military police	120
 宪政	xiànzhèng	8		constitutional government	118
 宪章	xiànzhāng	8		charter	121
 宫女	gōngnǚ	8		palace maid	101
@@ -15580,7 +15594,7 @@
 尢	wāng	8		lame	151
 尤	yóu	8		outstanding; particularly, especially; a fault	99
 尥	liào	8		to give a backward kick (e.g. of a horse)	144
-尧	Yáo	8		Yao or Tang Yao (c. 2200 BC), one of the Five legendary Emperors	120
+尧	Yáo	8		Yao or Tang Yao (c. 2200 BC), one of the Five legendary Emperors	121
 尨	máng	8		shaggy dog; striped	153
 尩	wāng	8		variant of 尪	171
 尪	wāng	8		feeble; lame	146
@@ -15604,7 +15618,7 @@
 尽可能	jǐnkěnéng	8		as far as possible; to the best of one's ability	108
 尽心	jìnxīn	8		with all of one's heart	124
 尽忠	jìnzhōng	8		to display utter loyalty; to be loyal to the end	125
-尽数	jǐnshù	8		in its entirety; all of it; all of them	110
+尽数	jǐnshù	8		in its entirety; all of it; all of them	111
 尾	wěi	8		tail; remainder; remnant	98
 尾翼	wěiyì	8		empennage (of an aircraft); fletching (of an arrow)	124
 尾部	wěibù	8		back part; rear section; tail section	120
@@ -15618,7 +15632,7 @@
 屄	bī	8		cunt (vulgar)	167
 居	jī	8		sentence-final particle expressing a doubting attitude	87
 居中	jūzhōng	8		to be between two parties (as in mediation); to be in the middle	122
-居多	jūduō	8		to be in the majority	113
+居多	jūduō	8		to be in the majority	114
 居委会	jūwěihuì	8		neighbourhood committee	118
 居留	jūliú	8		to reside	125
 居里	jūlǐ	8		curie (Ci)	125
@@ -15626,7 +15640,7 @@
 屈	qū	8		bent; to feel wronged	114
 屈辱	qūrǔ	8		to humiliate; humiliating	119
 屉	tì	8		drawer; tier; tray	143
-屋	wū	8		room, house	98
+屋	wū	8		room, house	99
 屋外	wūwài	8		outdoors; outside	123
 屋脊	wūjǐ	8		roof ridge	111
 屋面	wūmiàn	8		roof	125
@@ -15718,7 +15732,7 @@
 岵	hù	8		mountain covered with vegetation	140
 岷	mín	8		name of a river in Sichuan	130
 岸上	ànshàng	8		ashore; on the riverbank	115
-岸边	ànbiān	8		shore	115
+岸边	ànbiān	8		shore	116
 岽	Dōng	8		place name in Guangxi province	147
 岿	kuī	8		high and mighty (of mountain); hilly	167
 峁	mǎo	8		round yellow dirt mount (in the Northwest of China)	121
@@ -15774,9 +15788,9 @@
 崧	sōng	8		variant of 嵩	128
 崩	bēng	8		to collapse; to fall into ruins; death of king or emperor	115
 崭	zhǎn	8		towering; prominent; very	139
-崮	gù	8		steep-sided flat-topped mountain; mesa	142
+崮	gù	8		steep-sided flat-topped mountain; mesa	143
 崯	yín	8		variant of 崟	152
-崱	zé	8		lofty	142
+崱	zé	8		lofty	143
 崳	yú	8		county in Shandong province	145
 崴	wǎi	8		to sprain (one's ankle)	136
 崶	fēng	8		name of a legendary hill	167
@@ -15911,7 +15925,7 @@
 市镇	shìzhèn	8		small town	116
 市长	shìzhǎng	8		mayor	87
 布满	bùmǎn	8		to be covered with; to be filled with	113
-布袋	bùdài	8		pouch; sack; bag	119
+布袋	bùdài	8		pouch; sack; bag	120
 布雷	bùléi	8		to lay mines	120
 帄	dīng	8		patch (for mending clothes)	167
 师	shī	8		teacher; master; expert	84
@@ -15922,7 +15936,7 @@
 师娘	shīniáng	8		term of respect for a teacher's wife; sorceress	116
 师弟	shīdì	8		young disciple (of the same master)	108
 师徒	shītú	8		master and disciple	112
-师母	shīmǔ	8		term of respect for a teacher's wife	114
+师母	shīmǔ	8		term of respect for a teacher's wife	115
 师范大学	shīfàndàxué	8		normal university; teacher training college	117
 师范学院	shīfànxuéyuàn	8		teacher's college; normal school	107
 希	xī	8		to hope; to admire	105
@@ -16259,7 +16273,7 @@
 弹药	dànyào	8		ammunition	108
 弹道	dàndào	8		trajectory (of a projectile); ballistic curve	120
 弹道导弹	dàndàodǎodàn	8		ballistic missile	110
-强力	qiánglì	8		powerful	114
+强力	qiánglì	8		powerful	115
 强国	qiángguó	8		powerful country; great power	119
 强奸	qiángjiān	8		to rape	124
 强弱	qiángruò	8		strong or weak; intensity; amount of force or pressure	120
@@ -16371,12 +16385,12 @@
 徭	yáo	8		compulsory service	129
 徭役	yáoyì	8		forced labor; corvee	121
 微光	wēiguāng	8		glimmer	125
-微分	wēifēn	8		(math.) differential (of a function)	120
+微分	wēifēn	8		(math.) differential (of a function)	121
 微分方程	wēifēnfāngchéng	8		(math.) differential equation	119
 微机	wēijī	8		micro (computer)	126
 微波	wēibō	8		ripple; microwave	113
 微积分	wēijīfēn	8		calculus; differentiation and integration	126
-微米	wēimǐ	8		micron (one thousandth of a millimeter or 10^-6 meter)	120
+微米	wēimǐ	8		micron (one thousandth of a millimeter or 10^-6 meter)	121
 微粒	wēilì	8		speck; particle	123
 微臣	wēichén	8		this small official; humble servant	124
 微量	wēiliàng	8		a smidgen; minute; micro-	124
@@ -16537,7 +16551,7 @@
 总产量	zǒngchǎnliàng	8		total output	104
 总人口	zǒngrénkǒu	8		total population	97
 总值	zǒngzhí	8		total value	119
-总公司	zǒnggōngsī	8		parent company; head office	115
+总公司	zǒnggōngsī	8		parent company; head office	116
 总分	zǒngfēn	8		overall score; total points	119
 总动员	zǒngdòngyuán	8		general mobilization (for war etc)	120
 总参谋长	zǒngcānmóuzhǎng	8		(military) Chief of Staff	119
@@ -16634,7 +16648,7 @@
 悒	yì	8		anxiety; worry	158
 悔	huǐ	8		to regret; to repent	112
 悕	xī	8		to wish; to hope; sad	130
-悖	bèi	8		to go against; to be contrary to; perverse	120
+悖	bèi	8		to go against; to be contrary to; perverse	121
 悖论	bèilùn	8		paradox (logic)	123
 悚	sǒng	8		frightened	133
 悛	quān	8		to reform	164
@@ -16644,7 +16658,7 @@
 悠	yōu	8		long or drawn out; remote in time or space; leisurely	130
 悠悠	yōuyōu	8		lasting for ages; long drawn out; remote in time or space	119
 悢	liàng	8		sad; melancholy	167
-患有	huànyǒu	8		to contract (an illness); to be afflicted with; to suffer from	119
+患有	huànyǒu	8		to contract (an illness); to be afflicted with; to suffer from	120
 患病	huànbìng	8		to fall ill	120
 患难	huànnàn	8		trials and tribulations	124
 悦	yuè	8		pleased	121
@@ -16868,7 +16882,7 @@
 成行	chéngxíng	8		to embark on a journey	123
 成规	chéngguī	8		established rules; the beaten track	125
 成败	chéngbài	8		success or failure	120
-成都	Chéngdū	8		see 成都市	98
+成都	Chéngdū	8		see 成都市	99
 我国	wǒguó	8		my country; our country	78
 我方	wǒfāng	8		our side; we	125
 我辈	wǒbèi	8		we; us	123
@@ -16900,7 +16914,7 @@
 战线	zhànxiàn	8		battle line; battlefront; front	106
 战绩	zhànjì	8		military achievements	116
 战舰	zhànjiàn	8		battleship; warship	116
-战船	zhànchuán	8		warship	119
+战船	zhànchuán	8		warship	120
 战败	zhànbài	8		to lose a war	113
 战车	zhànchē	8		war chariot; tank	110
 战马	zhànmǎ	8		warhorse	113
@@ -16921,7 +16935,7 @@
 戭	yǎn	8		spear	167
 戮	lù	8		to peel with a knife	125
 户口	hùkǒu	8		population (counted as number of households for census or taxati	108
-户籍	hùjí	8		census register; household register	113
+户籍	hùjí	8		census register; household register	114
 戺	shì	8		door pivot	167
 戻	lì	8		Japanese variant of 戾	167
 戽	hù	8		water bucket for irrigation	164
@@ -17041,7 +17055,7 @@
 把门	bǎmén	8		to stand as a goalkeeper; to keep guard on a gate	125
 抌	dǎn	8		to strike forcefully; to stab; Taiwan pr.	167
 抏	wán	8		to consume; to exhaust; to play	167
-抑	yì	8		to restrain; to restrict; to keep down	116
+抑	yì	8		to restrain; to restrict; to keep down	117
 抑或	yìhuò	8		or; could it be that...?	122
 抒	shū	8		to express; to give expression to; to relieve	129
 抒发	shūfā	8		to express (an emotion); to give vent	124
@@ -17093,7 +17107,7 @@
 抦	bǐng	8		handle; shaft	167
 抨	pēng	8		attack; impeach	158
 披挂	pīguà	8		to put on a suit of armor; to put on dress; to wear	123
-披甲	pījiǎ	8		to don armor	120
+披甲	pījiǎ	8		to don armor	121
 抬起	táiqǐ	8		to lift up	103
 抬高	táigāo	8		to raise (price etc)	115
 抱拳	bàoquán	8		to cup one's fist in the other hand (as a sign of respect)	121
@@ -17124,7 +17138,7 @@
 拍马	pāimǎ	8		to urge on a horse by patting its bottom; fig. to encourage	124
 拍马屁	pāimǎpì	8		to flatter; to fawn on; to butter sb up	122
 拑	qián	8		pliers; pincers; to clamp	162
-拒	jù	8		to resist; to repel; to refuse	106
+拒	jù	8		to resist; to repel; to refuse	107
 拓	tà	8		to make a rubbing (e.g. of an inscription)	122
 拔牙	báyá	8		to extract a tooth	121
 拖拉机	tuōlājī	8		tractor	117
@@ -17235,7 +17249,7 @@
 捆绑	kǔnbǎng	8		to bind	124
 捉住	zhuōzhù	8		to catch; to grapple with; to hold onto	120
 捉拿	zhuōná	8		to arrest; to catch a criminal	122
-捋	lǚ	8		to smooth or arrange sth using one's fingers; to stroke	115
+捋	lǚ	8		to smooth or arrange sth using one's fingers; to stroke	116
 捌	bā	8		eight (banker's anti-fraud numeral); split	136
 捍	hàn	8		to ward off (a blow); to withstand; to defend	136
 捕捞	bǔlāo	8		to fish for (aquatic animals and plants); to catch	111
@@ -17413,7 +17427,7 @@
 搧	shān	8		variant of 扇	131
 搨	tà	8		to make a rubbing	160
 搪	táng	8		to keep out; to hold off; to ward off	139
-搬运	bānyùn	8		to transport; to carry	118
+搬运	bānyùn	8		to transport; to carry	119
 搭救	dājiù	8		to rescue	125
 搭载	dāzài	8		(of a vehicle) to carry (a passenger or payload)	123
 搰	hú	8		to dig; to mix	151
@@ -17499,7 +17513,7 @@
 擀	gǎn	8		to roll (dough etc)	130
 擂	léi	8		to pound (with a mortar and pestle); to hit (a person)	124
 擂台	lèitái	8		elevated stage on which martial competitions or duels were held	124
-擅	shàn	8		without authority; to usurp; to arrogate to oneself	108
+擅	shàn	8		without authority; to usurp; to arrogate to oneself	109
 擉	chuò	8		to pierce; to break through	167
 操	cāo	8		to grasp; to hold; to operate	97
 操作系统	cāozuòxìtǒng	8		operating system	111
@@ -17681,7 +17695,7 @@
 敦	dūn	8		kindhearted; place name	122
 敧	qǐ	8		to pick up thing with chopsticks or pincers.	156
 敪	duó	8		to weigh; to cut; to come without being invited	167
-敫	jiǎo	8		bright; glittery; Taiwan pr.	142
+敫	jiǎo	8		bright; glittery; Taiwan pr.	143
 敬仰	jìngyǎng	8		to revere; highly esteemed	121
 敬酒	jìngjiǔ	8		to toast; to propose a toast	124
 数万	shùwàn	8		several tens of thousands; many thousand	114
@@ -17780,7 +17794,7 @@
 新纪元	xīnjìyuán	8		new era; new epoch	115
 新编	xīnbiān	8		to compile anew; new (version)	123
 新近	xīnjìn	8		newly	120
-新闻界	xīnwénjiè	8		the press; the media	118
+新闻界	xīnwénjiè	8		the press; the media	119
 新闻稿	xīnwéngǎo	8		press release	126
 新闻网	xīnwénwǎng	8		news agency	119
 新风	xīnfēng	8		new trend; new custom	114
@@ -17829,7 +17843,7 @@
 旗下	qíxià	8		under the banner of	114
 旗号	qíhào	8		military banner (often used figuratively, usually pejoratively,	118
 旗子	qízi	8		flag; banner	123
-旗杆	qígān	8		flagpole	119
+旗杆	qígān	8		flagpole	120
 旗舰	qíjiàn	8		flagship	124
 旛	fān	8		pennant	167
 旝	kuài	8		standard; banner (raised for battle)	167
@@ -18042,7 +18056,7 @@
 智	zhì	8		wise; wisdom	97
 晿	chēng	8		(used in names)	171
 暁	xiǎo	8		Japanese variant of 晓	158
-暂行	zànxíng	8		provisional	120
+暂行	zànxíng	8		provisional	121
 暄	xuān	8		genial and warm	141
 暆	yí	8		(of the sun) declining	164
 暇	xiá	8		leisure	121
@@ -18130,7 +18144,7 @@
 月经	yuèjīng	8		menstruation; a woman's period	112
 月色	yuèsè	8		moonlight	125
 月薪	yuèxīn	8		monthly income (in kind)	116
-有事	yǒushì	8		to be busy, to have something to do	116
+有事	yǒushì	8		to be busy, to have something to do	117
 有人	yǒurén	8		someone; some people	82
 有余	yǒuyú	8		to have an abundance	115
 有利于	yǒulìyú	8		to be advantageous to; to be beneficial for	97
@@ -18222,10 +18236,10 @@
 末端	mòduān	8		tip; extremity	115
 本体	běntǐ	8		main part; torso; the thing in itself	122
 本国	běnguó	8		one's own country	105
-本届	běnjiè	8		current; this year	111
+本届	běnjiè	8		current; this year	112
 本市	běnshì	8		this city; our city	105
 本报	běnbào	8		this newspaper	91
-本文	běnwén	8		this text; article; the main body of a book	115
+本文	běnwén	8		this text; article; the main body of a book	116
 本月	běnyuè	8		this month; the current month	105
 本期	běnqī	8		the current period; this term (usually in finance)	120
 本科生	běnkēshēng	8		undergraduate student	116
@@ -18292,7 +18306,7 @@
 杌	wù	8		low stool	137
 李	lǐ	8		Li (surname)	86
 李子	lǐzi	8		plum	119
-李自成	LǐZìchéng	8		Li Zicheng (1605-1645), leader of peasant rebellion at the end o	91
+李自成	LǐZìchéng	8		Li Zicheng (1605-1645), leader of peasant rebellion at the end o	92
 李鸿章	LǐHóngzhāng	8		Li Hung-chang or Li Hongzhang (1823-1901), Qing dynasty general,	99
 杏	xìng	8		apricot; almond	117
 材	cái	8		material; timber; ability	110
@@ -18348,7 +18362,7 @@
 松手	sōngshǒu	8		to relinquish one's grip; to let go	124
 松散	sōngsan	8		to relax; loose; not consolidated	121
 松软	sōngruǎn	8		flexible; not rigid; spongy	117
-板	bǎn	8		board	92
+板	bǎn	8		board	93
 板凳	bǎndèng	8		wooden bench or stool	121
 板栗	bǎnlì	8		Chinese chestnut	113
 极了	jíle	8		(after an adjective) extremely	106
@@ -18447,7 +18461,7 @@
 柔	róu	8		soft; flexible; supple	104
 柔情	róuqíng	8		gentle feelings; tender sentiments	124
 柘	zhè	8		a thorny tree; sugarcane; Cudrania triloba	138
-柙	xiá	8		cage; pen; scabbard	142
+柙	xiá	8		cage; pen; scabbard	143
 柚	yòu	8		pomelo (Citrus maxima or C. grandis); shaddock	134
 柜	jǔ	8		Salix multinervis	113
 柝	tuò	8		watchman's rattle	153
@@ -18540,7 +18554,7 @@
 栾	luán	8		Koelreuteria paniculata	151
 桀	jié	8		(emperor of Xia dynasty); cruel	133
 桁	háng	8		cangue (stocks to punish criminals)	133
-桂	guì	8		cassia; laurel	107
+桂	guì	8		cassia; laurel	108
 桂鱼	guìyú	8		mandarin fish	122
 桃花	táohuā	8		peach blossom; love affair	95
 桄	guàng	8		woven wood and bamboo utensil	171
@@ -18731,7 +18745,7 @@
 榄	lǎn	8		olive	130
 榅	wēn	8		used in 榅桲	167
 榆	yú	8		elm	125
-榇	chèn	8		Sterculia plantanifolia; coffin	142
+榇	chèn	8		Sterculia plantanifolia; coffin	143
 榈	lǘ	8		palm tree	136
 榉	jǔ	8		Zeikowa acuminata	144
 榊	shén	8		(Japanese kokuji) sakaki (Cleyera japonica), evergreen tree used	167
@@ -18774,7 +18788,7 @@
 槜	zuì	8		see 槜李; see 槜李	160
 槟	bīng	8		Taiwan pr.	146
 槠	zhū	8		Quercus glanca	149
-槢	xí	8		a hard wood	142
+槢	xí	8		a hard wood	143
 槥	huì	8		coffin	171
 槭	qì	8		maple; also pr. ; Taiwan pr.	128
 槱	yǒu	8		ritual bonfire	158
@@ -18870,7 +18884,7 @@
 欀	xiāng	8		inner lining of wooden utensils	167
 欂	bó	8		rafter	167
 欃	chán	8		sandalwood (Santalum album), a Nepalese tree producing valuable	167
-欎	yù	8		old variant of 郁	108
+欎	yù	8		old variant of 郁	109
 欐	lì	8		beam	112
 欑	zàn	8		gather	119
 欙	léi	8		sedan	119
@@ -18955,7 +18969,7 @@
 武汉	Wǔhàn	8		see 武汉市	77
 武汉市	WǔhànShì	8		Wuhan, sub-provincial city and capital of Hubei Province 湖北省	77
 武职	wǔzhí	8		military official; military position (i.e. job)	124
-武艺	wǔyì	8		martial art; military skill	108
+武艺	wǔyì	8		martial art; military skill	109
 武装力量	wǔzhuānglìliàng	8		armed force	103
 武装部队	wǔzhuāngbùduì	8		armed forces	120
 武警	wǔjǐng	8		armed police	112
@@ -19003,7 +19017,7 @@
 残害	cánhài	8		to injure; to devastate; to slaughter	125
 残废	cánfèi	8		deformity; handicapped	122
 残暴	cánbào	8		brutal; vicious; ruthless	119
-残疾人	cánjírén	8		disabled person	109
+残疾人	cánjírén	8		disabled person	110
 残破	cánpò	8		broken; dilapidated	123
 殍	piǎo	8		to die of starvation	167
 殑	qíng	8		swoon	90
@@ -19011,7 +19025,7 @@
 殓	liàn	8		to prepare a dead body for coffin	130
 殖	zhí	8		to grow; to reproduce	116
 殖民	zhímín	8		colony; colonial	109
-殖民主义	zhímínzhǔyì	8		colonialism	120
+殖民主义	zhímínzhǔyì	8		colonialism	121
 殖民地	zhímíndì	8		colony	104
 殖民者	zhímínzhě	8		colonizer; colonist; settler	113
 殗	yè	8		sickness; repeated	145
@@ -19148,13 +19162,13 @@
 氡	dōng	8		radon (chemistry)	135
 氢	qīng	8		hydrogen (chemistry)	109
 氢气	qīngqì	8		hydrogen (gas)	124
-氤	yīn	8		used in 氤氲	142
+氤	yīn	8		used in 氤氲	143
 氥	xī	8		xenon (chemistry)	138
 氦	hài	8		helium (chemistry)	119
 氧	yǎng	8		oxygen (chemistry)	106
 氧化	yǎnghuà	8		to oxidize	106
 氧化物	yǎnghuàwù	8		oxide	119
-氨	ān	8		ammonia	98
+氨	ān	8		ammonia	99
 氨基	ānjī	8		amino; amino group	117
 氨基酸	ānjīsuān	8		amino acid	115
 氩	yà	8		argon (chemistry)	131
@@ -19178,12 +19192,12 @@
 水壶	shuǐhú	8		kettle, water bottle	125
 水师	shuǐshī	8		navy (in Qing times)	123
 水底	shuǐdǐ	8		bottom of the water	114
-水性	shuǐxìng	8		swimming ability	119
+水性	shuǐxìng	8		swimming ability	120
 水手	shuǐshǒu	8		mariner; sailor; seaman	116
 水文	shuǐwén	8		hydrology	113
 水族	shuǐzú	8		collective term for aquatic animals	119
 水池	shuǐchí	8		pond; pool; sink	125
-水泡	shuǐpào	8		bubble; blister	118
+水泡	shuǐpào	8		bubble; blister	119
 水泵	shuǐbèng	8		water pump	114
 水深	shuǐshēn	8		depth (of waterway); sounding	106
 水温	shuǐwēn	8		water temperature	116
@@ -19315,11 +19329,10 @@
 沙土	shātǔ	8		sandy soil	124
 沙场	shāchǎng	8		sandpit; battleground; battlefield	126
 沙洲	shāzhōu	8		sandbank; sandbar	124
-沙皇	shāhuáng	8		czar	115
+沙皇	shāhuáng	8		czar	116
 沚	zhǐ	8		islet	154
 沛	pèi	8		copious; abundant	130
 沟渠	gōuqú	8		channel; moat; irrigation canal	118
-没	méi	8		not (did not, have not)	69
 没什么	méishénme	8		it doesn't matter; it's nothing; never mind; think nothing of it	101
 没底	méidǐ	8		unsure; uncertain; unending	124
 没想到	méixiǎngdào	8		did not expect	98
@@ -19339,7 +19352,7 @@
 沪	Hù	8		short name for Shanghai	100
 沫	mò	8		foam; suds	122
 沬	mèi	8		dawn; place name	160
-沭	shù	8		river in Shandong	142
+沭	shù	8		river in Shandong	143
 沮	jǔ	8		to destroy; to stop	125
 沰	tuō	8		to let drop	171
 沱	tuó	8		tearful; to branch (of river)	132
@@ -19399,7 +19412,7 @@
 法名	fǎmíng	8		name in religion (of Buddhist or Daoist within monastery)	124
 法国	Fǎguó	8		France	84
 法子	fǎzi	8		way; method; Taiwan pr.	107
-法学	fǎxué	8		law; legal studies	106
+法学	fǎxué	8		law; legal studies	107
 法宝	fǎbǎo	8		Buddha's teaching; Buddhist monk's apparel, staff etc	123
 法师	fǎshī	8		one who has mastered the sutras (Buddhism)	125
 法度	fǎdù	8		(a) law	124
@@ -19416,7 +19429,7 @@
 泝	sù	8		variant of 溯	167
 泞	nìng	8		muddy	171
 泠	líng	8		sound of water flowing	137
-波	bō	8		wave; ripple; storm	95
+波	bō	8		wave; ripple; storm	96
 波段	bōduàn	8		wave band	118
 波长	bōcháng	8		wavelength	113
 波音	bōyīn	8		mordent (music)	119
@@ -19495,10 +19508,10 @@
 洹	huán	8		name of a river	127
 洺	míng	8		name of a river	115
 活人	huórén	8		living person	116
-活佛	huófó	8		Living Buddha; title of Mongolian Lamas from 17th century	120
+活佛	huófó	8		Living Buddha; title of Mongolian Lamas from 17th century	121
 活儿	huór	8		work; (lots of) things to do	116
 活塞	huósāi	8		piston	113
-活性	huóxìng	8		(chemistry) activity; active; activated	114
+活性	huóxìng	8		(chemistry) activity; active; activated	115
 活捉	huózhuō	8		to capture alive	119
 活活	huóhuó	8		while still alive; simply; totally	118
 活生生	huóshēngshēng	8		real (people); living (artist)	121
@@ -19599,7 +19612,7 @@
 浸透	jìntòu	8		to soak; to saturate; to drench; to permeate	123
 浼	měi	8		to ask a favor of	109
 涂抹	túmǒ	8		to paint; to smear; to apply (makeup etc)	123
-涂料	túliào	8		paint	114
+涂料	túliào	8		paint	115
 涄	pīng	8		runny; watery; fluid	167
 涅	niè	8		alunite (formerly used as a black dye); to dye black	113
 消亡	xiāowáng	8		to die out; to wither away	122
@@ -19689,7 +19702,7 @@
 深感	shēngǎn	8		to feel deeply	116
 深海	shēnhǎi	8		deep sea	119
 深深	shēnshēn	8		deep; profound	102
-深渊	shēnyuān	8		abyss	120
+深渊	shēnyuān	8		abyss	121
 深知	shēnzhī	8		to know well; to be fully aware of	116
 深藏	shēncáng	8		to be deeply hidden; to lie deep (in some place)	126
 深谷	shēngǔ	8		deep valley; ravine	119
@@ -19709,7 +19722,7 @@
 淼	miǎo	8		a flood; infinity	128
 清亮	qīngliàng	8		(of sound) clear and resonant; bright; (of eyes) bright	118
 清代	Qīngdài	8		Qing dynasty (1644-1911)	95
-清兵	qīngbīng	8		Qing troops; Manchu soldiers	105
+清兵	qīngbīng	8		Qing troops; Manchu soldiers	106
 清净	qīngjìng	8		peaceful; quiet; tranquil	125
 清幽	qīngyōu	8		(of a location) quiet and secluded; beautiful and secluded	125
 清早	qīngzǎo	8		first thing in the morning; at daybreak	122
@@ -19811,7 +19824,7 @@
 湮	yān	8		to sink into oblivion; to silt up; Taiwan pr.	136
 湱	huò	8		dashing of waves	167
 湲	yuán	8		rushing (water)	160
-湳	nǎn	8		(used in place names)	142
+湳	nǎn	8		(used in place names)	143
 湴	bàn	8		mud; slush; ooze	107
 湾	wān	8		bay; gulf; to cast anchor	102
 満	mǎn	8		Japanese variant of 满	122
@@ -19880,7 +19893,7 @@
 满腹	mǎnfù	8		filled with; preoccupied with	125
 满身	mǎnshēn	8		covered all over	119
 满载	mǎnzài	8		full to capacity; fully loaded	119
-满面	mǎnmiàn	8		across one's whole face; (smiling) from ear to ear	120
+满面	mǎnmiàn	8		across one's whole face; (smiling) from ear to ear	121
 滢	yíng	8		clear; limpid (of water)	158
 滤	lǜ	8		to strain; to filter	122
 滥	làn	8		overflowing; excessive; indiscriminate	116
@@ -19974,7 +19987,7 @@
 澬	zī	8		to rain continuously	167
 澰	liàn	8		to moisten; to wet; to soak in water	167
 澳	ào	8		deep bay; cove; harbor	113
-澳大利亚	àodàlìyà	8		Australia	101
+澳大利亚	àodàlìyà	8		Australia	102
 澴	huán	8		to return (of waves)	171
 澶	chán	8		still (as of water); still water	96
 澹	dàn	8		tranquil; placid; quiet	113
@@ -20000,7 +20013,7 @@
 濠	háo	8		trench	125
 濡	rú	8		dilatory; to moisten	115
 濩	huò	8		cook; dashing of water	153
-濮	Pú	8		name of a river	113
+濮	Pú	8		name of a river	114
 濯	zhuó	8		to wash; to cleanse of evil	136
 濲	gǔ	8		name of a river in Hunan	167
 瀁	yàng	8		ripples	167
@@ -20144,7 +20157,7 @@
 烟雾	yānwù	8		smoke; mist; vapor	114
 烤鸡	kǎojī	8		roast chicken	122
 烧伤	shāoshāng	8		burn (injury)	125
-烧制	shāozhì	8		to fire (in a kiln)	118
+烧制	shāozhì	8		to fire (in a kiln)	119
 烧死	shāosǐ	8		to burn to death	124
 烧饼	shāobing	8		baked sesame seed-coated cake	114
 烧香	shāoxiāng	8		to burn incense	123
@@ -20314,9 +20327,9 @@
 牄	qiāng	8		to walk rapidly	167
 片名	piānmíng	8		movie title	124
 片断	piànduàn	8		section; fragment; segment	125
-版图	bǎntú	8		domain; territory	112
+版图	bǎntú	8		domain; territory	113
 版画	bǎnhuà	8		printmaking; a print	125
-牌位	páiwèi	8		memorial tablet	118
+牌位	páiwèi	8		memorial tablet	119
 牌坊	páifāng	8		memorial arch	108
 牌楼	páilou	8		decorated archway	114
 牍	dú	8		documents	132
@@ -20487,7 +20500,7 @@
 猛禽	měngqín	8		bird of prey	122
 猛虎	měnghǔ	8		fierce tiger	123
 猜疑	cāiyí	8		to suspect; to have misgivings; suspicious	122
-猝	cù	8		abruptly; suddenly; unexpectedly	142
+猝	cù	8		abruptly; suddenly; unexpectedly	143
 猞	shē	8		Taiwan pr.	167
 猟	liè	8		Japanese variant of 猎	167
 猡	luó	8		name of a tribe	167
@@ -20513,7 +20526,7 @@
 猹	chá	8		Badger-like wild animal	167
 猺	yáo	8		Yao tribe	157
 猾	huá	8		sly	149
-猿	yuán	8		ape	114
+猿	yuán	8		ape	115
 獀	sōu	8		dog (dial.); to hunt	167
 獉	zhēn	8		jungle	167
 獍	jìng	8		a mythical animal that eats its mother	148
@@ -20600,7 +20613,7 @@
 现世	xiànshì	8		this life; to lose face; to be disgraced	125
 现今	xiànjīn	8		now; nowadays; modern	109
 现代人	xiàndàirén	8		modern man; Homo sapiens	120
-现实主义	xiànshízhǔyì	8		realism	114
+现实主义	xiànshízhǔyì	8		realism	115
 现役	xiànyì	8		(military) active duty	111
 现时	xiànshí	8		current	124
 现身	xiànshēn	8		to show oneself; to appear; (of a deity) to appear in the flesh	122
@@ -20688,7 +20701,7 @@
 琏	liǎn	8		sacrificial vessel used for grain offerings; also pr.	127
 琐	suǒ	8		fragmentary; trifling	123
 琖	zhǎn	8		wine cup	167
-琚	jū	8		ornamental gems for belt	120
+琚	jū	8		ornamental gems for belt	121
 琛	chēn	8		precious stone; gem	114
 琠	diǎn	8		gem used as ear plug; jade earrings	167
 琢	zhuó	8		to cut (gems)	125
@@ -20715,7 +20728,7 @@
 瑁	mào	8		(jade)	124
 瑂	méi	8		(stone which resembles jade)	167
 瑃	chūn	8		(a kind of jade)	167
-瑄	xuān	8		ornamental piece of jade	142
+瑄	xuān	8		ornamental piece of jade	143
 瑏	chuān	8		(jade)	167
 瑑	zhuàn	8		engraved lines	171
 瑔	quán	8		jade; shell	167
@@ -20842,10 +20855,10 @@
 生物体	shēngwùtǐ	8		organism	117
 生物圈	shēngwùquān	8		biosphere	122
 生物学	shēngwùxué	8		biology	113
-生物学家	shēngwùxuéjiā	8		biologist	118
+生物学家	shēngwùxuéjiā	8		biologist	119
 生猪	shēngzhū	8		live pig; pig on the hoof	116
 生理学	shēnglǐxué	8		physiology	119
-生计	shēngjì	8		livelihood	118
+生计	shēngjì	8		livelihood	119
 生铁	shēngtiě	8		pig iron	126
 甡	shēn	8		multitude; crowd	167
 甥	shēng	8		sister's son; nephew	133
@@ -20857,7 +20870,7 @@
 用量	yòngliàng	8		quantity used; usage; consumption; dose	125
 甩开	shuǎikāi	8		to shake off; to get rid of	123
 甪	Lù	8		place name	160
-甫	fǔ	8		(classical) barely; just; just now	114
+甫	fǔ	8		(classical) barely; just; just now	115
 甬	tǒng	8		(classifier) cubic dry measure (5 pecks 五斗, approx half-liter)	138
 甬道	yǒngdào	8		walled-in path; paved pathway; canopied passageway	123
 甭	béng	8		contracted form of 不用	115
@@ -20887,7 +20900,7 @@
 电报	diànbào	8		telegram; cable; telegraph	111
 电机	diànjī	8		electrical machinery	115
 电极	diànjí	8		electrode	116
-电气	diànqì	8		electricity; electric; electrical	115
+电气	diànqì	8		electricity; electric; electrical	116
 电气化	diànqìhuà	8		electrification	117
 电波	diànbō	8		electric wave; alternating current	126
 电流	diànliú	8		an electric current; current intensity	108
@@ -20938,7 +20951,7 @@
 留守	liúshǒu	8		to stay behind to take care of things	117
 留待	liúdài	8		to leave sth for later; to postpone (work, a decision etc)	126
 留情	liúqíng	8		to relent (to spare sb's feelings); to show mercy or forgiveness	122
-留有	liúyǒu	8		to remain in existence; to retain	119
+留有	liúyǒu	8		to remain in existence; to retain	120
 留给	liúgěi	8		to set aside for	111
 畚	běn	8		a basket or pan used for earth, manure etc	139
 畛	zhěn	8		border; boundary; field-path	142
@@ -21034,11 +21047,11 @@
 痘	dòu	8		pimple; pustule	127
 痚	xiāo	8		asthma; difficulty in breathing	171
 痛哭	tòngkū	8		to cry bitterly	113
-痛恨	tònghèn	8		to detest; to loathe; to abhor	118
+痛恨	tònghèn	8		to detest; to loathe; to abhor	119
 痛打	tòngdǎ	8		to beat sb soundly	125
 痛楚	tòngchǔ	8		pain; anguish; suffering	121
 痜	tū	8		bald	167
-痞	pǐ	8		constipation; lump in the abdomen	142
+痞	pǐ	8		constipation; lump in the abdomen	143
 痠	suān	8		to ache; to be sore	156
 痡	pū	8		sick; disabled	167
 痢	lì	8		dysentery	127
@@ -21080,7 +21093,7 @@
 瘚	jué	8		to hiccup; the humours of the body	164
 瘛	chì	8		Taiwan pr.	132
 瘜	xī	8		a polypus	150
-瘝	guān	8		incapacitated; inefficient	142
+瘝	guān	8		incapacitated; inefficient	143
 瘟	wēn	8		epidemic; pestilence; plague; stupid; dull	129
 瘠	jí	8		barren; lean	139
 瘢	bān	8		mark; scar on the skin	133
@@ -21342,7 +21355,7 @@
 眼中	yǎnzhōng	8		in (sb's) eyes	105
 眼圈	yǎnquān	8		rim of the eye; eye socket	123
 眼珠	yǎnzhū	8		one's eyes; eyeball	118
-眼球	yǎnqiú	8		eyeball; attention	114
+眼球	yǎnqiú	8		eyeball; attention	115
 眼皮	yǎnpí	8		eyelid	116
 眼眶	yǎnkuàng	8		eye socket; rim of the eye	116
 眼睁睁	yǎnzhēngzhēng	8		to stare blankly; to look on helplessly; to look on unfeelingly	120
@@ -21415,7 +21428,7 @@
 瞵	lín	8		to stare at	171
 瞷	jiàn	8		to spy	167
 瞻	zhān	8		to gaze; to view	117
-瞽	gǔ	8		blind; undiscerning	142
+瞽	gǔ	8		blind; undiscerning	143
 瞿	qú	8		startled; Taiwan pr.	125
 矉	pín	8		to glare angrily; to open the eyes with anger; to knit the brows	139
 矍	jué	8		to glance fearfully	141
@@ -21551,7 +21564,7 @@
 砻	lóng	8		tool used to hull rice (similar to a grain mill)	132
 砼	tóng	8		concrete (building material)	157
 砾	lì	8		gravel; small stone	130
-础	chǔ	8		foundation; base	120
+础	chǔ	8		foundation; base	121
 硁	kēng	8		obstinate	156
 硅	guī	8		silicon (chemistry)	108
 硅灰石	guīhuīshí	8		wollastonite CaSiO3	122
@@ -21587,7 +21600,7 @@
 碃	qìng	8		(stone)	167
 碇	dìng	8		anchor	138
 碉	diāo	8		rock cave	129
-碌	liù	8		Taiwan pr.	120
+碌	liù	8		Taiwan pr.	121
 碍	ài	8		to hinder; to obstruct; to block	115
 碎屑	suìxiè	8		fragments; particles	123
 碎片	suìpiàn	8		chip; fragment; splinter; tatter	118
@@ -21815,7 +21828,7 @@
 种群	zhǒngqún	8		population (of a species); community (of animals or plants)	121
 种菜	zhòngcài	8		to grow vegetables	126
 秏	hào	8		variant of 耗	167
-科举	kējǔ	8		imperial examination	108
+科举	kējǔ	8		imperial examination	109
 科学家	kēxuéjiā	8		scientist	98
 科学技术	kēxuéjìshù	8		science and technology	100
 科学院	kēxuéyuàn	8		academy of sciences	109
@@ -21932,7 +21945,7 @@
 突破性	tūpòxìng	8		groundbreaking	125
 突袭	tūxí	8		to raid; to storm; surprise attack	123
 突起	tūqǐ	8		to appear suddenly; projection; bit sticking out	120
-窃	qiè	8		to steal; secretly; (humble) I	112
+窃	qiè	8		to steal; secretly; (humble) I	113
 窅	yǎo	8		sunken eyes; deep and hollow; remote and obscure	167
 窆	biǎn	8		to put a coffin in the grave	146
 窈	yǎo	8		deep; profound; dim (variant of 杳)	139
@@ -22239,7 +22252,7 @@
 粒子	lìzǐ	8		(elementary) particle; grain	105
 粔	jù	8		cakes made from rice flour twisted into rings	171
 粕	pò	8		grains in distilled liquor	140
-粗壮	cūzhuàng	8		thick and solid	119
+粗壮	cūzhuàng	8		thick and solid	120
 粗大	cūdà	8		thick; bulky; loud	114
 粗细	cūxì	8		thick and thin; coarse and fine; thickness (caliber)	121
 粛	sù	8		Japanese variant of 肃	136
@@ -22266,7 +22279,7 @@
 粽	zòng	8		rice dumplings wrapped in leaves	134
 精于	jīngyú	8		skillful in; proficient in; adept at	119
 精光	jīngguāng	8		nothing left (money, food etc); all finished; bright and shiny	124
-精兵	jīngbīng	8		elite troops	116
+精兵	jīngbīng	8		elite troops	117
 精制	jīngzhì	8		refined	119
 精子	jīngzǐ	8		sperm cell; spermatozoon	116
 精神文明	jīngshénwénmíng	8		spiritual culture	108
@@ -22419,7 +22432,7 @@
 约莫	yuēmo	8		to estimate; to guess; about; around; approximately	121
 级差	jíchā	8		differential (between grades); salary differential	117
 级数	jíshù	8		(math.) series	122
-纨	wán	8		fine white silk; delicate silk fabric	115
+纨	wán	8		fine white silk; delicate silk fabric	116
 纩	kuàng	8		fine floss-silk or cotton	156
 纪	jì	8		order; discipline; age	111
 纪委	jìwěi	8		discipline inspection commission	121
@@ -22629,7 +22642,7 @@
 编修	biānxiū	8		to compile and edit	121
 编入	biānrù	8		to include (in a list etc)	121
 编印	biānyìn	8		to compile and print; to publish	120
-编导	biāndǎo	8		to write and direct (a play, film etc); playwright-director	119
+编导	biāndǎo	8		to write and direct (a play, film etc); playwright-director	120
 编成	biānchéng	8		to organize; to put together; to edit	111
 编码	biānmǎ	8		to code; to encode; code	120
 编纂	biānzuǎn	8		to compile (an encyclopedia etc)	116
@@ -22854,7 +22867,7 @@
 考古学	kǎogǔxué	8		archaeology	116
 考古学家	kǎogǔxuéjiā	8		archaeologist	123
 考场	kǎochǎng	8		exam room	118
-考官	kǎoguān	8		an examiner (for tests, interviews etc)	119
+考官	kǎoguān	8		an examiner (for tests, interviews etc)	120
 考点	kǎodiǎn	8		exam site; test center; key topic (to be tested in an exam)	124
 考研	kǎoyán	8		to sit an entrance exam for a graduate program	101
 考究	kǎojiū	8		to investigate; to check and research; exquisite	122
@@ -22976,7 +22989,7 @@
 股价	gǔjià	8		stock price; share price	109
 股份公司	gǔfèngōngsī	8		joint-stock company	117
 股指	gǔzhǐ	8		stock market index; share price index	118
-股本	gǔběn	8		capital stock; investment	114
+股本	gǔběn	8		capital stock; investment	115
 股权	gǔquán	8		equity shares; stock right	96
 肢	zhī	8		limb	117
 肤	fū	8		skin	124
@@ -23323,7 +23336,7 @@
 舲	líng	8		small boat with windows	171
 舳	zhú	8		poopdeck; stern of boat	146
 舴	zé	8		used in 舴艋	142
-舵	duò	8		helm; rudder	107
+舵	duò	8		helm; rudder	108
 舶	bó	8		ship	132
 舷	xián	8		side of a ship or an aircraft	126
 舸	gě	8		barge	145
@@ -23396,7 +23409,7 @@
 芗	xiāng	8		aromatic herb used for seasoning	134
 芘	pí	8		Malva sylvestris	149
 芙	fú	8		used in 芙蓉, lotus	100
-芙蓉	fúróng	8		cotton rose hibiscus (Hibiscus mutabilis); lotus	111
+芙蓉	fúróng	8		cotton rose hibiscus (Hibiscus mutabilis); lotus	112
 芚	tún	8		green sprout; foolish	167
 芜	wú	8		overgrown with weeds	116
 芝	zhī	8		Zoysia pungens	112
@@ -23437,7 +23450,7 @@
 芲	lún	8		tree name	147
 芳	fāng	8		fragrant	110
 芳香	fāngxiāng	8		fragrant; aromatic; fragrance	119
-芴	hū	8		vaguely; suddenly	142
+芴	hū	8		vaguely; suddenly	143
 芷	zhǐ	8		angelica (type of iris); plant root used in TCM	127
 芸	yì	8		Japanese variant of 艺	119
 芹	qín	8		Chinese celery	135
@@ -24023,7 +24036,7 @@
 蚜	yá	8		aphis	130
 蚝	háo	8		oyster	135
 蚡	fén	8		(mole)	134
-蚣	gōng	8		used in 蜈蚣	142
+蚣	gōng	8		used in 蜈蚣	143
 蚤	zǎo	8		flea	132
 蚦	rán	8		variant of 蚺	131
 蚧	jiè	8		see 蛤蚧	126
@@ -24297,7 +24310,7 @@
 衣食	yīshí	8		clothes and food	119
 衤	yī	8		the left-radical form of Kangxi radical 145, 衣	149
 补缺	bǔquē	8		to fill a vacancy; to make up for a shortage	125
-补血	bǔxuè	8		to enrich the blood	119
+补血	bǔxuè	8		to enrich the blood	120
 补选	bǔxuǎn	8		by-election	121
 表决权	biǎojuéquán	8		right to vote; vote	109
 表哥	biǎogē	8		older male cousin through a female relative	117
@@ -24409,7 +24422,7 @@
 褔	fù	8		full up; classifier for items of clothing	167
 褕	yú	8		loose garment	167
 褙	bèi	8		paper or cloth pasted together	157
-褚	zhǔ	8		padding (in garment); to store up; pocket	118
+褚	zhǔ	8		padding (in garment); to store up; pocket	119
 褛	lǚ	8		used in 褴褛	164
 褟	tā	8		inner shirt; to sew onto clothing	138
 褡	dā	8		pouch; sleeveless jacket	140
@@ -24776,7 +24789,7 @@
 诸事	zhūshì	8		everything; every matter	123
 诸侯	zhūhóu	8		dukes or princes who rule a part of the country under the empero	110
 诸如	zhūrú	8		(various things) such as; such as (the following)	109
-诸般	zhūbān	8		various; many different kinds of	119
+诸般	zhūbān	8		various; many different kinds of	120
 诹	zōu	8		to choose; to consult	136
 诺	nuò	8		to consent; to promise; yes!	105
 读书人	dúshūrén	8		scholar; intellectual	115
@@ -24908,7 +24921,7 @@
 貌	mào	8		appearance; looks; outward form	110
 貔	pí	8		see 貔貅, composite mythical animal (originally 貔 was the male)	158
 貘	mò	8		tapir	140
-貜	jué	8		(ape)	114
+貜	jué	8		(ape)	115
 貤	yí	8		to promote; to reward	167
 賏	yìng	8		pearls or shells strung together	167
 賝	chēn	8		(gem)	167
@@ -24974,7 +24987,7 @@
 贮	zhù	8		to store; to save; stockpile	119
 贮存	zhùcún	8		to store; to deposit	117
 贯	guàn	8		to pierce through; to pass through; to be stringed together	112
-贰	èr	8		two (banker's anti-fraud numeral); to betray	120
+贰	èr	8		two (banker's anti-fraud numeral); to betray	121
 贱人	jiànrén	8		slut; cheap person	122
 贲	bēn	8		energetic	135
 贳	shì	8		to borrow; to buy on credit; to rent out	167
@@ -25014,13 +25027,13 @@
 赋税	fùshuì	8		taxation	113
 赌场	dǔchǎng	8		casino	124
 赌气	dǔqì	8		to act in a fit of pique; to get in a huff; to be peeved	124
-赍	jī	8		to present (a gift); to harbor (a feeling)	119
+赍	jī	8		to present (a gift); to harbor (a feeling)	120
 赏赐	shǎngcì	8		to bestow a reward; a reward	113
 赐予	cìyǔ	8		to grant; to bestow	122
 赑	bì	8		used in 赑屃	145
 赒	zhōu	8		to give to the needy; to bestow alms; charity	162
 赓	gēng	8		to continue; to carry on	147
-赔款	péikuǎn	8		reparations; to pay reparations	119
+赔款	péikuǎn	8		reparations; to pay reparations	120
 赔率	péilǜ	8		betting odds	126
 赕	dǎn	8		(old barbarian dialects) to pay a fine in atonement; river	162
 赖以	làiyǐ	8		to rely on; to depend on	122
@@ -25081,7 +25094,6 @@
 超额	chāo’é	8		above quota	122
 超额利润	chāo’élìrùn	8		superprofit; excess profit	124
 越冬	yuèdōng	8		to pass the winter; to overwinter; to live through the winter	123
-越来越	yuèláiyuè	8		more and more	88
 越野	yuèyě	8		cross country	124
 趋	qū	8		to hasten; to hurry; to walk fast	106
 趋向	qūxiàng	8		direction; trend; to incline	109
@@ -25282,7 +25294,7 @@
 輀	ér	8		hearse	167
 輂	jú	8		horse carriage	160
 輠	guǒ	8		grease-pot under a cart	167
-輣	péng	8		war chariot	142
+輣	péng	8		war chariot	143
 輤	qiàn	8		a pall to cover the hearse	167
 輫	pái	8		carriage	167
 輴	chūn	8		hearse	167
@@ -25304,7 +25316,7 @@
 车轮	chēlún	8		wheel	121
 车道	chēdào	8		traffic lane; driveway	126
 车队	chēduì	8		line of cars, motorcade	124
-轧	gá	8		to crush together (in a crowd); to make friends	119
+轧	gá	8		to crush together (in a crowd); to make friends	120
 轨	guǐ	8		rail; track; course; path	115
 轩	xuān	8		pavilion with a view; high; tall	113
 轩然大波	xuānrándàbō	8		huge waves; ruckus; controversy	124
@@ -25489,7 +25501,7 @@
 进深	jìnshēn	8		(of a house or room) distance from the entrance to the rear	109
 进犯	jìnfàn	8		to invade	119
 进球	jìnqiú	8		to score a goal; goal (sport)	108
-进行曲	jìnxíngqǔ	8		march (musical)	118
+进行曲	jìnxíngqǔ	8		march (musical)	119
 进贡	jìngòng	8		to present tribute (to a suzerain, the emperor etc)	126
 进退	jìntuì	8		to advance or retreat; knowing when to come and when to leave	124
 进逼	jìnbī	8		to advance on sth; to press closely (on some goal)	125
@@ -25626,7 +25638,7 @@
 速率	sùlǜ	8		speed; rate	117
 造化	zàohuà	8		Nature; the Creator	119
 造反	zàofǎn	8		to rebel; to revolt	106
-造反派	zàofǎnpài	8		rebel faction	120
+造反派	zàofǎnpài	8		rebel faction	121
 造林	zàolín	8		forestation	108
 造纸	zàozhǐ	8		papermaking	111
 造船	zàochuán	8		shipbuilding	113
@@ -25772,7 +25784,7 @@
 郧阳	Yúnyáng	8		see 郧阳区	101
 部下	bùxià	8		troops under one's command; subordinate	110
 部委	bùwěi	8		ministries and commissions	109
-部属	bùshǔ	8		troops under one's command; subordinate	107
+部属	bùshǔ	8		troops under one's command; subordinate	108
 部族	bùzú	8		tribe; clan	113
 部类	bùlèi	8		category; division	107
 部落	bùluò	8		tribe	102
@@ -25791,7 +25803,7 @@
 都尉	dūwèi	8		military rank	125
 都督	dūdū	8		(army) commander-in-chief	109
 郾	yǎn	8		place name	139
-郿	méi	8		ancient place name	142
+郿	méi	8		ancient place name	143
 鄀	ruò	8		place name	128
 鄂	è	8		Hubei Province (abbr. for 湖北省)	87
 鄄	Juàn	8		name of a district in Shandong	129
@@ -25925,7 +25937,7 @@
 里边	lǐbian	8		inside	113
 里里外外	lǐlǐwàiwài	8		inside and out	123
 重伤	zhòngshāng	8		serious injury; seriously injured	105
-重修	chóngxiū	8		to reconstruct; to repair; to revamp	110
+重修	chóngxiū	8		to reconstruct; to repair; to revamp	111
 重兵	zhòngbīng	8		massive military force	117
 重力	zhònglì	8		gravity	114
 重围	chóngwéi	8		to redouble a siege	123
@@ -25954,7 +25966,7 @@
 金字塔	jīnzìtǎ	8		pyramid (building or structure)	117
 金星	jīnxīng	8		gold star; stars (that one sees from blow to the head etc)	112
 金石	jīnshí	8		metal and stone; fig. hard objects	117
-金碧辉煌	jīnbìhuīhuáng	8		gold and jade in glorious splendor	118
+金碧辉煌	jīnbìhuīhuáng	8		gold and jade in glorious splendor	119
 金箔	jīnbó	8		gold leaf	117
 金色	jīnsè	8		golden	117
 金融市场	jīnróngshìchǎng	8		financial market	125
@@ -26151,7 +26163,7 @@
 铗	jiá	8		pincers for use at a fire; sword	155
 铙	náo	8		big cymbals	136
 铚	zhì	8		sickle	146
-铛	chēng	8		frying pan; griddle	142
+铛	chēng	8		frying pan; griddle	143
 铜器	tóngqì	8		copper ware; bronze ware	120
 铜矿	tóngkuàng	8		copper mine; copper ore	120
 铜钱	tóngqián	8		copper coin (round with a square hole in the middle, used in for	121
@@ -26372,7 +26384,7 @@
 门洞	méndòng	8		passageway; archway	108
 门派	ménpài	8		sect; school (group of followers of a particular doctrine)	123
 门生	ménshēng	8		disciple; student (of a famous master)	124
-门类	ménlèi	8		category; kind; class	112
+门类	ménlèi	8		category; kind; class	113
 门道	méndào	8		doorway; gateway	125
 门闩	ménshuān	8		horizontal bar to hold a door closed (made of wood or metal)	125
 门阀	ménfá	8		rich and powerful family	123
@@ -26607,7 +26619,7 @@
 集群	jíqún	8		clan; to clan together; to flock together	124
 集训	jíxùn	8		to train together; to practice as a group	119
 集镇	jízhèn	8		town	119
-雇用	gùyòng	8		to employ; to hire	118
+雇用	gùyòng	8		to employ; to hire	119
 雈	huán	8		type of owl	167
 雉	zhì	8		ringed pheasant	125
 雊	gòu	8		crowing of pheasant	167
@@ -26625,7 +26637,7 @@
 雚	guàn	8		stork; heron	167
 雟	suí	8		sparrow; revolve; place name	164
 雠	chóu	8		to collate; to proofread	130
-雨季	yǔjì	8		rainy season	119
+雨季	yǔjì	8		rainy season	120
 雨量	yǔliàng	8		rainfall	122
 雩	yú	8		summer sacrifice for rain	154
 雪地	xuědì	8		snow-covered ground	119
@@ -26657,7 +26669,7 @@
 霍地	huòdì	8		suddenly; abruptly	124
 霎	shà	8		all of a sudden; drizzle	136
 霎时	shàshí	8		in a split second	115
-霎时间	shàshíjiān	8		in a split second	120
+霎时间	shàshíjiān	8		in a split second	121
 霏	fēi	8		fall of snow	122
 霓	ní	8		Japanese cicada	120
 霖	lín	8		continued rain	134
@@ -26809,7 +26821,7 @@
 頄	qiú	8		cheekbone	167
 頖	pàn	8		disperse	167
 頞	è	8		junction of nose and forehead	147
-頬	jiá	8		variant of 颊	142
+頬	jiá	8		variant of 颊	143
 頯	kuí	8		cheekbone; protrude	167
 顑	kǎn	8		yellow	167
 顕	xiǎn	8		Japanese variant of 显	167
@@ -26831,7 +26843,7 @@
 顺着	shùnzhe	8		to follow; following; along	107
 须臾	xūyú	8		in a flash; in a jiffy	124
 顼	xū	8		Taiwan pr.	158
-顽	wán	8		mischievous; obstinate; to play	114
+顽	wán	8		mischievous; obstinate; to play	115
 顽童	wántóng	8		urchin	115
 顾不上	gùbushàng	8		cannot attend to or manage	119
 顾不得	gùbude	8		unable to change sth; unable to deal with	117
@@ -26876,7 +26888,7 @@
 颖	yǐng	8		head of grain; husk; tip	115
 题写	tíxiě	8		to create a work of calligraphy for display in a prominent place	123
 题词	tící	8		inscription; dedication	119
-颙	yóng	8		grand; majestic; just	142
+颙	yóng	8		grand; majestic; just	143
 颚	è	8		jaw; palate	130
 颛	zhuān	8		good; simple	156
 颜	yán	8		color; face; countenance	117
@@ -26970,7 +26982,7 @@
 饮	yǐn	8		to drink	97
 饮宴	yǐnyàn	8		banquet; dinner; drinking party	124
 饮用	yǐnyòng	8		drink; drinking or drinkable (water)	119
-饮酒	yǐnjiǔ	8		to drink wine	109
+饮酒	yǐnjiǔ	8		to drink wine	110
 饯	jiàn	8		farewell dinner; preserves	148
 饰	shì	8		decoration; ornament; to decorate	109
 饰演	shìyǎn	8		to act; to play a part	125
@@ -27104,7 +27116,7 @@
 驾崩	jiàbēng	8		(of an emperor) to pass away	125
 驾车	jiàchē	8		to drive a vehicle	122
 驾驶员	jiàshǐyuán	8		pilot; driver	115
-驿	yì	8		post horse; relay station	112
+驿	yì	8		post horse; relay station	113
 驿站	yìzhàn	8		relay station for post horses	122
 骀	tái	8		tired; worn out horse	155
 骁	xiāo	8		good horse; valiant	137
@@ -27114,7 +27126,7 @@
 骅	huá	8		chestnut horse	157
 骆	luò	8		camel; white horse with a black mane	122
 骆驼	luòtuo	8		camel (CL:峰,匹,头); blockhead; ninny	112
-骇	hài	8		to astonish; to startle; to hack (computing, loanword)	114
+骇	hài	8		to astonish; to startle; to hack (computing, loanword)	115
 骇然	hàirán	8		overwhelmed with shock, horror or amazement; dumbstruck; aghast	120
 骈	pián	8		(of a pair of horses) to pull side by side; to be side by side	128
 骉	biāo	8		a horde of horses	167
@@ -27176,7 +27188,7 @@
 髆	bó	8		shoulder blade	167
 髇	xiāo	8		(onom.) sound of arrows	167
 髋	kuān	8		pelvis; pelvic	144
-髌	bìn	8		kneecapping; to cut or smash the kneecaps as corporal punishment	142
+髌	bìn	8		kneecapping; to cut or smash the kneecaps as corporal punishment	143
 髍	mó	8		paralysis of one side of the body	167
 髎	liáo	8		hip bone; (TCM) space between two joints	167
 髑	dú	8		used in 髑髅	146
@@ -27260,7 +27272,7 @@
 鬯	chàng	8		a kind of sacrificial wine used in ancient times	145
 鬲	gé	8		earthen pot; iron cauldron	138
 鬴	fǔ	8		variant of 釜	132
-鬵	qián	8		big iron pot; cauldron	142
+鬵	qián	8		big iron pot; cauldron	143
 鬷	zōng	8		kettle on legs	167
 鬻	yù	8		to sell, esp. in strained circumstances	138
 鬼子	guǐzi	8		devil (derog. term for foreign invaders)	114
@@ -27358,7 +27370,7 @@
 鲜红	xiānhóng	8		scarlet; bright red	115
 鲝	zhǎ	8		variant of 鲊; variant of 苲	149
 鲞	xiǎng	8		dried fish	151
-鲟	xún	8		sturgeon; Acipenser sturio	142
+鲟	xún	8		sturgeon; Acipenser sturio	143
 鲟鱼	xúnyú	8		sturgeon	115
 鲠	gěng	8		to choke on a piece of food	155
 鲡	lí	8		eel	167
@@ -27480,14 +27492,14 @@
 鸨	bǎo	8		Chinese bustard; procuress	139
 鸩	zhèn	8		legendary bird whose feathers can be used as poison; poisonous	128
 鸪	gū	8		partridge; Francolinus chinensis	139
-鸫	dōng	8		thrush (bird of genus Turdus)	142
+鸫	dōng	8		thrush (bird of genus Turdus)	143
 鸬	lú	8		used in 鸬鹚	130
 鸭	yā	8		duck (CL:只); male prostitute	104
 鸮	xiāo	8		owl (order Strigiformes)	135
 鸯	yāng	8		used in 鸳鸯	138
 鸰	líng	8		used in 鹡鸰	151
 鸱	chī	8		scops owl	136
-鸲	qú	8		(bound form, used in the names of various kinds of bird, esp. ro	142
+鸲	qú	8		(bound form, used in the names of various kinds of bird, esp. ro	143
 鸳	yuān	8		mandarin duck	135
 鸳鸯	yuānyāng	8		(bird species of China) mandarin duck (Aix galericulata)	112
 鸴	xué	8		various species of finch	167
@@ -27686,7 +27698,7 @@
 齌	jì	8		used in 齌怒	171
 齐名	qímíng	8		equally famous	116
 齐声	qíshēng	8		all speaking together; in chorus	104
-齑	jī	8		finely chopped meat or vegetables; powdered or fragmentary	142
+齑	jī	8		finely chopped meat or vegetables; powdered or fragmentary	143
 齞	niàn	8		to display the teeth	167
 齢	líng	8		Japanese variant of 龄	167
 齰	zé	8		to bite	167

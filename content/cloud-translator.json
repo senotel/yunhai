@@ -104,7 +104,7 @@
     {"id": "results", "label": "A clear improvement", "en": "The results show a clear improvement.", "m": {
       "natural": ["从 结果 来看 ， 进步 很 明显 。", "从…来看, judging from, is how Chinese starts this thought. The verb show is not needed."],
       "conversational": ["看 结果 ， 确实 好 了 不少 。", "好了不少, a good deal better, is what people say. 确实 adds indeed."],
-      "casual": ["从 结果 看 ， 好 多 啦 ！", "好多啦, way better, with a happy 啦."],
+      "casual": ["从 结果 看 ， 好 多 啦 ！", "好多啦 is way better, and the happy 啦 at the end shows the relief."],
       "formal": ["结果 显示 ， 情况 有 了 明显 改善 。", "显示 is the neutral show, and 有了明显改善 is the standard phrase for a clear improvement."],
       "academic": ["结果 表明 ， 改善 效果 显著 。", "表明 and 显著 are the fixed academic pair. 显著 is also the word for statistically significant."],
       "business": ["从 结果 来看 ， 成效 十分 明显 。", "成效, results achieved, is what a report to managers talks about."],

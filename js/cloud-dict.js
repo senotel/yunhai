@@ -9,7 +9,7 @@ import { icon } from './icons.js';
 import { top } from './ui.js';
 import { waitLabel } from './srs.js';
 import { liveSets, newSet, ownCards } from './sets.js';
-import { $, $$, D, main, esc, say, slow, pos, toast } from './core.js';
+import { $, $$, D, main, esc, say, slow, pos, toast, openSheet } from './core.js';
 import { C, flag, setFlag, looked } from './cloud-store.js';
 import { loadLex, levelName } from './cloud-lex.js';
 import { make } from './cloud-dictfb.js';
@@ -43,7 +43,9 @@ function home() {
     const rec = C.recent.slice(0, 8), n = k => MINE[k][4]().length;
     res.innerHTML = `${rec.length ? `<div class="starts"><span>Recent</span>${rec.map(w => `<a href="${href(w)}" lang="zh-CN">${esc(w)}</a>`).join('')}</div>` : ''}
       <h3>Your words</h3><ul class="nodes">${Object.entries(MINE).map(([k, [name, ic]]) => `<li><a href="#cloud.dictionary.${k}"><i class="sq">${icon(ic)}</i><span><b>${name}</b></span><em class="n">${n(k).toLocaleString()}</em>${icon('right')}</a></li>`).join('')}</ul>
-      <h3>Browse by level</h3><ul class="nodes dlv">${d.LEVELS.map(l => `<li><a href="#cloud.dictionary.lv${l.n}"><span><b>${l.name}</b></span><em class="n">${l.count ? l.count.toLocaleString() + ' words' : ''}</em>${icon('right')}</a></li>`).join('')}</ul>`;
+      <h3>Browse by level</h3><ul class="nodes dlv">${d.LEVELS.map(l => `<li><a href="#cloud.dictionary.lv${l.n}"><span><b>${l.name}</b></span><em class="n">${l.count ? l.count.toLocaleString() + ' words' : ''}</em>${icon('right')}</a></li>`).join('')}</ul>
+      ${(d.credits || []).length ? `<button class="dcred">${d.credits.length > 1 ? 'Sources: CC-CEDICT, Wiktionary, Tatoeba and the Yunhai course' : 'Sources: the HSK syllabus and CC-CEDICT'}</button>` : ''}`;
+    const cr = $('.dcred', res); if (cr) cr.onclick = () => openSheet(`<h1 class="mid">Sources</h1>${d.credits.map(c => `<p class="fine dcredl">${esc(c)}</p>`).join('')}`, 'csheet');
   };
   let turn = 0;
   const paint = async () => {
@@ -129,3 +131,4 @@ export function dictionaryPage(rest = '') {
   word(w);
 }
 export const dictCredits = () => api().then(d => d.credits || [], () => []);
+export { api as dictApi };

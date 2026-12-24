@@ -2,7 +2,7 @@
  "cover": "t7u1",
  "t7u1": {
   "lead": {
-   "p": 5404026,
+   "p": 19891628,
    "f": "50 50"
   },
   "story": {
@@ -56,12 +56,16 @@
      "hint": "The old bike saves me plenty of money"
     }
    ]
-  ]
+  ],
+  "cover": {
+   "p": 5404026,
+   "f": "50 50"
+  }
  },
  "t7u2": {
   "lead": {
-   "p": 19845598,
-   "f": "50 55"
+   "p": 19759118,
+   "f": "55 50"
   },
   "story": {
    "p": 7898191,
@@ -114,7 +118,11 @@
      "hint": "Small restaurant, bikes parked all along the front"
     }
    ]
-  ]
+  ],
+  "cover": {
+   "p": 19845598,
+   "f": "50 55"
+  }
  },
  "t7u3": {
   "lead": {
@@ -176,8 +184,8 @@
  },
  "t7u4": {
   "lead": {
-   "p": 20310515,
-   "f": "70 40"
+   "p": 12960403,
+   "f": "55 50"
   },
   "story": {
    "p": 8952142,
@@ -230,16 +238,20 @@
      "hint": "Wrapping a present in red and white paper"
     }
    ]
-  ]
+  ],
+  "cover": {
+   "p": 20310515,
+   "f": "70 40"
+  }
  },
  "t7u5": {
   "lead": {
-   "p": 16419802,
-   "f": "45 50"
+   "p": 16729584,
+   "f": "50 50"
   },
   "story": {
-   "p": 8952779,
-   "f": "50 45"
+   "p": 19882182,
+   "f": "50 50"
   },
   "pics": [
    [
@@ -288,15 +300,19 @@
      "hint": "Businessmen talking things over by the window"
     }
    ]
-  ]
+  ],
+  "cover": {
+   "p": 16419802,
+   "f": "45 50"
+  }
  },
  "t7u6": {
   "lead": {
-   "p": 20216774,
-   "f": "40 50"
+   "p": 19524345,
+   "f": "50 12"
   },
   "story": {
-   "p": 12367500,
+   "p": 6373931,
    "f": "60 50"
   },
   "pics": [
@@ -346,6 +362,10 @@
      "hint": "Using the wind to make electricity"
     }
    ]
-  ]
+  ],
+  "cover": {
+   "p": 20216774,
+   "f": "40 50"
+  }
  }
 }

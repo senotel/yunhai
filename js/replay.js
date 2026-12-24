@@ -10,7 +10,7 @@ const MARK = ['M22.5 12H41.5', 'M6 26H58', 'M31 26L16.29 47.85Q13.5 52 18.5 52H4
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), sstep = (a, b, x) => { const t = clamp((x - a) / (b - a)); return t * t * (3 - 2 * t); }, mix = (a, b, t) => a + (b - a) * t;
 const outCubic = t => 1 - Math.pow(1 - clamp(t), 3), GB = (k, o) => new Date(k + 'T12:00').toLocaleDateString('en-GB', o);
-const mark = (at, cls = '') => `<svg class="rp-mark ${cls}" viewBox="0 0 64 64" aria-hidden="true">${MARK.map((d, i) => `<path class="a draw" style="--at:${at + i * BEAT}${i === 2 ? ';--len:2.2s' : ''}" pathLength="1" d="${d}"/>`).join('')}</svg>`;
+const mark = (at, cls = '') => `<svg class="yr-mark ${cls}" viewBox="0 0 64 64" aria-hidden="true">${MARK.map((d, i) => `<path class="a draw" style="--at:${at + i * BEAT}${i === 2 ? ';--len:2.2s' : ''}" pathLength="1" d="${d}"/>`).join('')}</svg>`;
 const a = (at, html, cls = '', tag = 'p') => `<${tag} class="a ${cls}" style="--at:${at}">${html}</${tag}>`;
 const count = (n, at, dur = 1.5, suffix = '') => `<b class="num" data-n="${n}" data-at="${at}" data-dur="${dur}" data-s="${suffix}">0${suffix}</b>`;
 const ring = (p, at) => `<svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="53"/><circle class="a arc" style="--at:${at};--p:${p}" cx="60" cy="60" r="53" pathLength="100"/></svg>`;
@@ -18,26 +18,26 @@ const ring = (p, at) => `<svg viewBox="0 0 120 120" aria-hidden="true"><circle c
 /* ---------- the scenes: what is said, and for how many seconds (always whole beats) ---------- */
 export function scenes(s) {
   const m = s.month, list = [];
-  list.push({ id: 'title', dur: 7, html: `${mark(.5)}${a(2.5, 'Yunhai Replay', 'rp-over')}${a(3, esc(m), 'rp-title', 'h2')}${a(3.5, s.year, 'rp-sub num')}${a(5, 'Tap to move on. Hold to pause.', 'rp-hint')}` });
-  list.push({ id: 'words', dur: 7, fall: s.words, html: `${a(.5, `In ${esc(m)} you met`, 'rp-over')}<div class="rp-gap" role="img" aria-label="${s.words}"></div>${a(3.5, s.words === 1 ? 'new word' : 'new words', 'rp-big2')}${a(4.5, `${s.stops.toLocaleString()} ${s.stops === 1 ? 'stop' : 'stops'} finished along the way`, 'rp-sub num')}` });
-  if (s.list.length >= 6) list.push({ id: 'stream', dur: 6, stream: 1, html: `${a(.5, 'Some of them', 'rp-over top')}${a(4, 'Each one is yours now.', 'rp-sub low')}` });
+  list.push({ id: 'title', dur: 7, html: `${mark(.5)}${a(2.5, 'Yunhai Replay', 'yr-over')}${a(3, esc(m), 'yr-title', 'h2')}${a(3.5, s.year, 'yr-year num')}${a(5, 'Tap to move on. Hold to pause.', 'yr-hint')}` });
+  list.push({ id: 'words', dur: 7, fall: s.words, html: `${a(.5, `In ${esc(m)} you met`, 'yr-over')}<div class="yr-gap" role="img" aria-label="${s.words}"></div>${a(3.5, s.words === 1 ? 'new word' : 'new words', 'yr-big2')}${a(4.5, `${s.stops.toLocaleString()} ${s.stops === 1 ? 'stop' : 'stops'} finished along the way`, 'yr-sub num')}` });
+  if (s.list.length >= 6) list.push({ id: 'stream', dur: 6, stream: 1, html: `${a(.5, 'Some of them', 'yr-over ytop')}${a(4, 'Each one is yours now.', 'yr-sub ylow')}` });
   const bd = s.best, max = Math.max(1, ...s.per.map(p => p[1]));
-  list.push({ id: 'best', dur: 6, html: `${a(.5, 'Your best day', 'rp-over')}${a(1, esc(GB(bd.day, { weekday: 'long' })), 'rp-title', 'h2')}${a(1.5, esc(GB(bd.day, { day: 'numeric', month: 'long' })), 'rp-big2')}
-    <div class="rp-sky" aria-hidden="true">${s.per.map(([d, v], i) => `<i class="a bar${d === +bd.day.slice(8) ? ' top' : ''}" style="--at:${(d === +bd.day.slice(8) ? 3 : 2 + i * .03).toFixed(2)};--h:${(v / max).toFixed(3)}"></i>`).join('')}</div>
-    ${a(3.5, [bd.steps ? `${bd.steps.toLocaleString()} steps` : '', bd.nw ? `${bd.nw} new words` : '', bd.st ? `${bd.st} stops` : ''].filter(Boolean).slice(0, 2).join(', '), 'rp-sub num')}` });
-  list.push({ id: 'avg', dur: 5, html: `${a(.5, 'You averaged', 'rp-over')}<h2 class="a rp-fig" style="--at:1">${count(s.avg, 1, 1.5)}</h2>${a(2, s.avg === 1 ? 'word a day' : 'words a day', 'rp-big2')}${a(3, `across ${s.days} ${s.days === 1 ? 'day' : 'days'} of study${s.minutes >= 20 ? `, ${s.minutes >= 120 ? Math.round(s.minutes / 60) + ' hours' : s.minutes + ' minutes'} of it with your whole attention` : ''}`, 'rp-sub num')}` });
-  if (s.listen != null || s.read != null) list.push({ id: 'skills', dur: 6, html: `${a(.5, 'Right at the first try', 'rp-over')}<div class="rp-rings">${[['Listening', s.listen, 1], ['Reading', s.read, 2]].filter(x => x[1] != null).map(([n, v, at]) => `<div class="a" style="--at:${at}">${ring(v, at + .5)}<h2>${count(v, at + .5, 1.5, '%')}</h2><p>${n}</p></div>`).join('')}</div>${a(4, 'Your ear and your eye, measured answer by answer.', 'rp-sub')}` });
-  if (s.hard) list.push({ id: 'hard', dur: 6, html: `${a(.5, 'The one that fought back', 'rp-over')}${a(1.5, esc(s.hard.p), 'rp-py')}<h2 class="rp-zi" lang="zh-CN">${[...s.hard.w].map((c, i) => `<span class="a zi" style="--at:${1.5 + i * BEAT}">${esc(c)}</span>`).join('')}</h2>${a(3, esc(s.hard.g), 'rp-big2')}${a(4, `Missed ${s.hard.l} ${s.hard.l === 1 ? 'time' : 'times'}. Then it stayed.`, 'rp-sub num')}` });
+  list.push({ id: 'best', dur: 6, html: `${a(.5, 'Your best day', 'yr-over')}${a(1, esc(GB(bd.day, { weekday: 'long' })), 'yr-title', 'h2')}${a(1.5, esc(GB(bd.day, { day: 'numeric', month: 'long' })), 'yr-big2')}
+    <div class="yr-sky" aria-hidden="true">${s.per.map(([d, v], i) => `<i class="a ybar${d === +bd.day.slice(8) ? ' ytop' : ''}" style="--at:${(d === +bd.day.slice(8) ? 3 : 2 + i * .03).toFixed(2)};--h:${(v / max).toFixed(3)}"></i>`).join('')}</div>
+    ${a(3.5, [bd.steps ? `${bd.steps.toLocaleString()} steps` : '', bd.nw ? `${bd.nw} new words` : '', bd.st ? `${bd.st} stops` : ''].filter(Boolean).slice(0, 2).join(', '), 'yr-sub num')}` });
+  list.push({ id: 'avg', dur: 5, html: `${a(.5, 'You averaged', 'yr-over')}<h2 class="a yr-fig" style="--at:1">${count(s.avg, 1, 1.5)}</h2>${a(2, s.avg === 1 ? 'word a day' : 'words a day', 'yr-big2')}${a(3, `across ${s.days} ${s.days === 1 ? 'day' : 'days'} of study${s.minutes >= 20 ? `, ${s.minutes >= 120 ? Math.round(s.minutes / 60) + ' hours' : s.minutes + ' minutes'} of it with your whole attention` : ''}`, 'yr-sub num')}` });
+  if (s.listen != null || s.read != null) list.push({ id: 'skills', dur: 6, html: `${a(.5, 'Right at the first try', 'yr-over')}<div class="yr-rings">${[['Listening', s.listen, 1], ['Reading', s.read, 2]].filter(x => x[1] != null).map(([n, v, at]) => `<div class="a" style="--at:${at}">${ring(v, at + .5)}<h2>${count(v, at + .5, 1.5, '%')}</h2><p>${n}</p></div>`).join('')}</div>${a(4, 'Your ear and your eye, measured answer by answer.', 'yr-sub')}` });
+  if (s.hard) list.push({ id: 'hard', dur: 6, html: `${a(.5, 'The one that fought back', 'yr-over')}${a(1.5, esc(s.hard.p), 'yr-py')}<h2 class="yr-zi" lang="zh-CN">${[...s.hard.w].map((c, i) => `<span class="a zi" style="--at:${1.5 + i * BEAT}">${esc(c)}</span>`).join('')}</h2>${a(3, esc(s.hard.g), 'yr-big2')}${a(4, `Missed ${s.hard.l} ${s.hard.l === 1 ? 'time' : 'times'}. Then it stayed.`, 'yr-sub num')}` });
   if (s.hsk) { const [b, bp] = s.hsk.before, [e, ep] = s.hsk.after, same = b === e, nm = x => x === '7-9' || x === 7 ? '7 to 9' : x;
-    list.push({ id: 'level', dur: 7, rise: 1, html: `${a(.5, 'Your level', 'rp-over')}<div class="rp-lv">${same ? `<h2 class="a" style="--at:1.5">HSK ${nm(e)}</h2>` : `<h2 class="a from" style="--at:1.5">HSK ${nm(b)}</h2><i class="a line" style="--at:2.5"></i><h2 class="a" style="--at:3.5">HSK ${nm(e)}</h2>`}</div>
-      ${a(same ? 3 : 4.5, same ? (ep > bp ? `From ${bp}% to ${ep}% of its words in a month` : `${ep}% of its words are yours`) : `From HSK level ${nm(b)} to ${nm(e)} in a month`, 'rp-big2 num')}${a(same ? 4 : 5.5, 'Above the clouds, the view changes.', 'rp-sub')}` }); }
-  list.push(s.kept != null ? { id: 'kept', dur: 5, html: `${a(.5, 'When your cards came back', 'rp-over')}<h2 class="a rp-fig" style="--at:1">${count(s.kept, 1, 1.5, '%')}</h2>${a(2, 'remembered', 'rp-big2')}${a(3, `${s.reviews.toLocaleString()} reviews in ${esc(m)}`, 'rp-sub num')}` }
-    : { id: 'kept', dur: 5, html: `${a(.5, 'You came back to your cards', 'rp-over')}<h2 class="a rp-fig" style="--at:1">${count(s.reviews, 1, 1.5)}</h2>${a(2, s.reviews === 1 ? 'review' : 'reviews', 'rp-big2')}${a(3, 'Every one makes a word last longer.', 'rp-sub')}` });
+    list.push({ id: 'level', dur: 7, rise: 1, html: `${a(.5, 'Your level', 'yr-over')}<div class="yr-lv">${same ? `<h2 class="a" style="--at:1.5">HSK ${nm(e)}</h2>` : `<h2 class="a yfrom" style="--at:1.5">HSK ${nm(b)}</h2><i class="a yline" style="--at:2.5"></i><h2 class="a" style="--at:3.5">HSK ${nm(e)}</h2>`}</div>
+      ${a(same ? 3 : 4.5, same ? (ep > bp ? `From ${bp}% to ${ep}% of its words in a month` : `${ep}% of its words are yours`) : `From HSK level ${nm(b)} to ${nm(e)} in a month`, 'yr-big2 num')}${a(same ? 4 : 5.5, 'Above the clouds, the view changes.', 'yr-sub')}` }); }
+  list.push(s.kept != null ? { id: 'kept', dur: 5, html: `${a(.5, 'When your cards came back', 'yr-over')}<h2 class="a yr-fig" style="--at:1">${count(s.kept, 1, 1.5, '%')}</h2>${a(2, 'remembered', 'yr-big2')}${a(3, `${s.reviews.toLocaleString()} reviews in ${esc(m)}`, 'yr-sub num')}` }
+    : { id: 'kept', dur: 5, html: `${a(.5, 'You came back to your cards', 'yr-over')}<h2 class="a yr-fig" style="--at:1">${count(s.reviews, 1, 1.5)}</h2>${a(2, s.reviews === 1 ? 'review' : 'reviews', 'yr-big2')}${a(3, 'Every one makes a word last longer.', 'yr-sub')}` });
   const lit = s.per.filter(p => p[1] > 0).length;
-  list.push({ id: 'streak', dur: 6, html: `${a(.5, 'Your longest run', 'rp-over')}<h2 class="a rp-fig" style="--at:1">${count(s.streak, 1, 1.5)}</h2>${a(2, s.streak === 1 ? 'day' : 'days in a row', 'rp-big2')}
-    <div class="rp-dots" aria-hidden="true">${s.per.map(([, v], i) => `<i class="a dot${v > 0 ? ' on' : ''}" style="--at:${(2.5 + i * .05).toFixed(2)}"></i>`).join('')}</div>${a(4.5, `${lit} of ${s.len} days had Chinese in them`, 'rp-sub num')}` });
-  list.push({ id: 'end', dur: 8, end: 1, html: `${mark(.5, 'sm')}${a(2, `That was ${esc(m)}.`, 'rp-title', 'h2')}${a(3, `The next Replay opens on ${nextOpens()}.`, 'rp-sub')}
-    <div class="a rp-acts" style="--at:4"><button class="rp-btn main" data-do="share">Share</button><button class="rp-btn" data-do="again">Watch again</button><button class="rp-btn soft" data-do="close">Done</button></div>` });
+  list.push({ id: 'streak', dur: 6, html: `${a(.5, 'Your longest run', 'yr-over')}<h2 class="a yr-fig" style="--at:1">${count(s.streak, 1, 1.5)}</h2>${a(2, s.streak === 1 ? 'day' : 'days in a row', 'yr-big2')}
+    <div class="yr-dots" aria-hidden="true">${s.per.map(([, v], i) => `<i class="a ydot${v > 0 ? ' on' : ''}" style="--at:${(2.5 + i * .05).toFixed(2)}"></i>`).join('')}</div>${a(4.5, `${lit} of ${s.len} days had Chinese in them`, 'yr-sub num')}` });
+  list.push({ id: 'end', dur: 8, end: 1, html: `${mark(.5, 'sm')}${a(2, `That was ${esc(m)}.`, 'yr-title', 'h2')}${a(3, `The next Replay opens on ${nextOpens()}.`, 'yr-sub')}
+    <div class="a yr-acts" style="--at:4"><button class="yr-btn main" data-do="share">Share</button><button class="yr-btn" data-do="again">Watch again</button><button class="yr-btn soft" data-do="close">Done</button></div>` });
   let t = 0; for (const sc of list) { sc.t0 = t; t += sc.dur; }
   return list;
 }
@@ -63,8 +63,8 @@ void main(){
   vec2 sp=d.xy/(d.z+.4)*110.;float st=hash(floor(sp));
   col+=step(.99,st)*smoothstep(.45,.0,length(fract(sp)-.5))*(1.-uLight)*(1.-uLight)*smoothstep(.0,.2,d.y)*(.55+.45*sin(uTime*2.+st*40.));
   // the sun: a small crimson disc with a white bloom, low over the sea and off to one side
-  vec3 sd=normalize(vec3(.2,uSun,1.));float sa=max(dot(d,sd),0.);
-  float disc=smoothstep(.99962,.99974,sa),up=smoothstep(-.1,.03,uSun);
+  vec3 sd=normalize(vec3(.1,uSun,1.));float sa=max(dot(d,sd),0.);
+  float disc=smoothstep(.99972,.99982,sa),up=smoothstep(-.1,.03,uSun);
   col+=vec3(1.,.97,.95)*(pow(sa,40.)*.3+pow(sa,700.)*.55)*up;
   col=mix(col,vec3(.87,.1,.25),disc*up);
   // Decks of cloud at whole heights. Each deck is a few thin slices, fuller in the middle than at its top and bottom, so the
@@ -81,10 +81,10 @@ void main(){
       float t=(n+r*TH-uCam.y)/(d.y+sg*1e-4);
       if(t<=.02||t>60.)continue;
       vec2 p=uCam.xz+d.xz*t+off;
-      float den=texture2D(uTex,p*.11).r*.66+texture2D(uTex,p*.37+.31).g*.34-abs(r)*.3;
-      float al=smoothstep(.93-cov,1.1-cov,den)*.8;
+      float den=texture2D(uTex,p*.11).r*.62+texture2D(uTex,p*.53+.31).g*.38-abs(r)*.3;
+      float al=smoothstep(.93-cov,1.1-cov,den)*.8*smoothstep(.0,.05,abs(n+r*TH-uCam.y));
       // lit from above: tops bright, floors and thick middles in their own shadow
-      float sh=clamp(.5+r*1.25-(den-(.95-cov))*1.3,0.,1.);
+      float sh=clamp(.5+r*1.25-(den-(.95-cov))*1.3,0.,1.)*mix(.4,1.,down);
       vec3 c=mix(shade,lit,sh*sh*(3.-2.*sh));
       c+=vec3(1.,.95,.92)*pow(sa,10.)*.5*up*(.4+r);
       float fog=1.-exp(-t*.075);c=mix(c,haze,fog);al*=1.-smoothstep(34.,60.,t);
@@ -136,7 +136,7 @@ export function camera(T, list, topAt) {
   const s = list[i], u = clamp((T - s.t0) / s.dur), q = 2 * u - 1, r = .5 + .38 * q * q * q * q * q + .12 * q;
   const y = i + (i === last ? Math.min(r, .5 + .04 * q) : i === 0 ? Math.max(r, .46 + .08 * u) : r), rise = clamp((y - topAt) / 1.2);
   return { i, u, y, x: Math.sin(T * .11) * .9, z: T * .5 + Math.sin(T * .37) * .2, pitch: -.14 + .025 * Math.sin(T * .23) - .1 * rise,
-    light: y < topAt ? .02 + .26 * Math.pow(y / topAt, 1.7) : mix(.28, 1, outCubic((y - topAt) / 2.2)), sun: y < topAt - .3 ? -.3 : mix(-.12, .2, sstep(topAt - .3, topAt + 3, y)), top: topAt };
+    light: y < topAt ? .02 + .26 * Math.pow(y / topAt, 1.7) : mix(.28, 1, outCubic((y - topAt) / 2.2)), sun: y < topAt - .3 ? -.3 : mix(-.12, .09, sstep(topAt - .3, topAt + 3, y)), top: topAt };
 }
 
 /* ---------- the film ---------- */
@@ -144,19 +144,20 @@ let open = null;
 export function openReplay(stats) {
   if (open) return open; const calm = matchMedia('(prefers-reduced-motion:reduce)').matches, list = scenes(stats), total = list[list.length - 1].t0 + list[list.length - 1].dur;
   const lvI = list.findIndex(s => s.rise), topAt = lvI < 0 ? list.length - 3 : lvI;
-  const root = document.createElement('div'); root.className = 'rp' + (calm ? ' calm' : ''); root.setAttribute('role', 'dialog'); root.setAttribute('aria-label', `Yunhai Replay, ${stats.month} ${stats.year}`); root.tabIndex = -1;
-  root.innerHTML = `<canvas class="rp-gl" aria-hidden="true"></canvas><canvas class="rp-2d" aria-hidden="true"></canvas>
-    ${list.map((s, i) => `<section class="rp-s rp-${s.id}" data-i="${i}" aria-hidden="true">${s.html}</section>`).join('')}
-    <div class="rp-bar" aria-hidden="true">${list.map(() => '<i><b></b></i>').join('')}</div>
-    <header class="rp-top"><span>Yunhai Replay</span><button class="rp-x" data-do="close" aria-label="Close">×</button></header>
-    ${stats.sample ? '<p class="rp-sample">Sample</p>' : ''}<p class="rp-hold" aria-hidden="true">Paused</p>`;
-  document.body.append(root); document.documentElement.classList.add('rp-open');
-  const $ = (q, r = root) => r.querySelector(q), $$ = (q, r = root) => [...r.querySelectorAll(q)], secs = $$('.rp-s'), segs = $$('.rp-bar b'), glc = $('.rp-gl'), cv = $('.rp-2d'), g = cv.getContext('2d');
+  const root = document.createElement('div'); root.className = 'yr' + (calm ? ' calm' : ''); root.setAttribute('role', 'dialog'); root.setAttribute('aria-label', `Yunhai Replay, ${stats.month} ${stats.year}`); root.tabIndex = -1;
+  root.innerHTML = `<canvas class="yr-gl" aria-hidden="true"></canvas><canvas class="yr-2d" aria-hidden="true"></canvas>
+    ${list.map((s, i) => `<section class="yr-s yr-${s.id}" data-i="${i}" aria-hidden="true">${s.html}</section>`).join('')}
+    <div class="yr-bar" aria-hidden="true">${list.map(() => '<i><b></b></i>').join('')}</div>
+    <header class="yr-top"><span>Yunhai Replay</span><button class="yr-x" data-do="close" aria-label="Close">×</button></header>
+    ${stats.sample ? '<p class="yr-sample">Sample</p>' : ''}<p class="yr-hold" aria-hidden="true">Paused</p>`;
+  document.body.append(root); document.documentElement.classList.add('yr-open');
+  const $ = (q, r = root) => r.querySelector(q), $$ = (q, r = root) => [...r.querySelectorAll(q)], secs = $$('.yr-s'), segs = $$('.yr-bar b'), glc = $('.yr-gl'), cv = $('.yr-2d'), g = cv.getContext('2d');
   const counts = secs.map(s => $$('[data-n]', s));
+  const settle = secs.map(s => Math.max(...$$('.a', s).map(e => parseFloat(e.style.getPropertyValue('--at')) || 0)) + 2.4);
   let W = 0, H = 0, dpr = 1, glScale = 1, S = null, T = 0, last = 0, raf = 0, held = false, target = null, cur = -1, layers = 3, slow = 0, frames = 0, parts = null, atlas = null, dead = false;
   try { S = sky(glc); } catch { S = null; }
-  if (!S) { const c2 = document.createElement('canvas'); c2.className = 'rp-gl'; glc.replaceWith(c2); S = flatSky(c2); }
-  const glEl = $('.rp-gl');
+  if (!S) { const c2 = document.createElement('canvas'); c2.className = 'yr-gl'; glc.replaceWith(c2); S = flatSky(c2); }
+  const glEl = $('.yr-gl');
   function size() {
     W = root.clientWidth; H = root.clientHeight; dpr = Math.min(2, devicePixelRatio || 1);
     const gw = Math.round(clamp(W * .55, 300, 620) * glScale); glEl.width = gw; glEl.height = Math.round(gw * H / W);
@@ -173,35 +174,45 @@ export function openReplay(stats) {
     x.setTransform(k, 0, 0, k, ow / 2, oh / 2); x.fillText(txt, 0, 8); const d = x.getImageData(0, 0, ow, oh).data;
     const scale = Math.min((W - 28) / (tw * k), H * .3 / 150, 1.5), pts = []; let step = 6;
     const scan = () => { pts.length = 0; for (let y = step / 2; y < oh; y += step) for (let px = step / 2; px < ow; px += step) if (d[((y | 0) * ow + (px | 0)) * 4 + 3] > 120) pts.push([px, y]); };
-    scan(); while (pts.length > 640 && step < 20) { step += 1; scan(); }
+    scan(); while (pts.length > 380 && step < 24) { step += 1; scan(); }
     const rnd = (() => { let s = 7; return () => (s = (s * 16807) % 2147483647) / 2147483647; })(), cy = H * .43;
-    parts = { size: Math.max(7, step * scale * 1.04), p: pts.map(([px, py]) => { const tx = W / 2 + (px - ow / 2) * scale, ty = cy + (py - oh / 2) * scale, r = rnd(), r2 = rnd(); return { tx, ty, sx: tx + (r2 - .5) * 90, sy: -30 - r * H * .9, d: 1 + (px / ow) * 1.1 + r * 1.3, g: (rnd() * chars.length) | 0, w: rnd() * 6.28 }; }) };
+    parts = { txt, fs: 200 * k * scale, cy: cy + 8 * k * scale, size: Math.max(8, step * scale * 1.12), p: pts.map(([px, py]) => { const tx = W / 2 + (px - ow / 2) * scale, ty = cy + (py - oh / 2) * scale, r = rnd(), r2 = rnd(); return { tx, ty, sx: tx + (r2 - .5) * 90, sy: -30 - r * H * .9, d: 1 + (px / ow) * 1.1 + r * 1.3, g: (rnd() * chars.length) | 0, w: rnd() * 6.28 }; }) };
   }
   function drawFall(local, dur, day) {
     if (!parts) makeParts(list[cur].fall); if (!atlas) makeAtlas();
-    const out = sstep(dur - 1, dur - .15, local), sz = parts.size * dpr, row = day ? G : 0;
+    const out = sstep(dur - 1, dur - .15, local), sz = parts.size * dpr, row = day ? G : 0, solid = sstep(3.5, 4.5, local);
+    // once the characters have landed, the figure they made comes up through them
+    if (solid > 0) { g.globalAlpha = solid * (1 - out); g.fillStyle = day ? '#111112' : '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = `500 ${parts.fs * dpr}px Geist,-apple-system,"Helvetica Neue",Arial,sans-serif`; g.fillText(parts.txt, W / 2 * dpr, (parts.cy + out * out * H * .5) * dpr); }
     for (const p of parts.p) {
       const k = clamp((local - p.d) / 1.5); if (k <= 0) continue;
       // falls faster and faster, lands, gives a little
       const e = k < .82 ? Math.pow(k / .82, 2.2) : 1 + Math.sin((k - .82) / .18 * Math.PI) * .035 * (1 - (k - .82) / .18);
       const x = mix(p.sx, p.tx, outCubic(k)) + (k >= 1 ? Math.sin(local * 1.3 + p.w) * .35 : 0), y = mix(p.sy, p.ty, e) + out * out * (H * .5 + p.w * 30), s = sz * (k < 1 ? mix(1.9, 1, k) : 1);
-      g.globalAlpha = (k < 1 ? mix(.25, .95, k) : .78 + .22 * Math.sin(local * 2 + p.w)) * (1 - out);
+      g.globalAlpha = (k < 1 ? mix(.25, .95, k) : .78 + .22 * Math.sin(local * 2 + p.w)) * (1 - out) * (1 - .62 * solid);
       g.drawImage(atlas, p.g * G, row, G, G, x * dpr - s / 2, y * dpr - s / 2, s, s);
     }
     g.globalAlpha = 1;
   }
-  // the month's words coming out of the distance and past the camera
+  // the month's words coming out of the distance and past the camera. Each word is drawn once, large, and only scaled after that.
+  let sprites = null;
+  function makeSprites(day) {
+    const ZH = '"PingFang SC","Hiragino Sans GB","Noto Sans SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif', fs = 64 * Math.min(dpr, 1.5);
+    sprites = stats.list.slice(0, 26).map(w => { const c = document.createElement('canvas'), x = c.getContext('2d'); x.font = `500 ${fs}px ${ZH}`; const tw = Math.max(x.measureText(w.w).width, fs * 1.6) + 8; c.width = Math.ceil(tw); c.height = Math.ceil(fs * 1.75);
+      x.fillStyle = day ? '#111112' : '#fff'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.font = `500 ${fs}px ${ZH}`; x.fillText(w.w, c.width / 2, fs * 1.18); x.globalAlpha = .6; x.font = `400 ${fs * .34}px Geist,sans-serif`; x.fillText(w.p, c.width / 2, fs * .3); return c; });
+    sprites.day = day; sprites.fs = fs;
+  }
   function drawStream(local, dur, day) {
-    const ws = stats.list, n = Math.min(ws.length, 26), ink = day ? '17,17,18' : '255,255,255', fade = sstep(0, .6, local) * (1 - sstep(dur - .8, dur - .1, local));
-    g.textAlign = 'center'; g.textBaseline = 'middle';
+    if (!sprites || sprites.day !== day) makeSprites(day);
+    const n = sprites.length, fade = sstep(0, .6, local) * (1 - sstep(dur - .8, dur - .1, local));
     for (let i = 0; i < n; i++) {
-      const ph = (i * .6180339) % 1, z = 1 - (((local * .16 + ph) % 1 + 1) % 1), depth = .12 + z * z * 1.9;                // 1 far … 0 near
-      const ang = i * 2.399, rad = .2 + ((i * 7) % 5) * .07, sc = 1 / depth, x = W / 2 + Math.cos(ang) * rad * W * sc * .55, y = H * .47 + Math.sin(ang) * rad * H * sc * .5 + 20 * sc;
-      const al = fade * sstep(1, .75, z) * sstep(0, .12, z) * (.35 + .65 * sstep(.9, .2, z)); if (al < .02 || x < -200 || x > W + 200) continue;
-      const fs = clamp(13 * sc, 8, 120) * dpr, w = ws[i % ws.length];
-      g.fillStyle = `rgba(${ink},${al.toFixed(3)})`; g.font = `500 ${fs}px "PingFang SC","Hiragino Sans GB","Noto Sans SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif`; g.fillText(w.w, x * dpr, y * dpr);
-      if (fs > 20 * dpr) { g.fillStyle = `rgba(${ink},${(al * .6).toFixed(3)})`; g.font = `400 ${fs * .36}px Geist,sans-serif`; g.fillText(w.p, x * dpr, y * dpr - fs * .78); }
+      // each word keeps its own lane; it comes out of the distance, grows, and leaves past the edge of the picture
+      const ph = (i * .6180339) % 1, k = ((local * .15 + ph) % 1 + 1) % 1, near = k * k;                                    // 0 far … 1 at the lens
+      let lx = ((i * .7548) % 1 - .5) * 2, ly = ((i * .5698 + .13) % 1 - .5) * 2; if (Math.abs(lx) < .28 && Math.abs(ly) < .3) lx += lx < 0 ? -.45 : .45;
+      const sp = .3 + near * 1.5, x = W / 2 + lx * W * .4 * sp, y = H * .5 + ly * H * .3 * sp, sc = (11 + near * 62) * dpr / sprites.fs, c = sprites[i];
+      const al = fade * sstep(0, .14, k) * sstep(1, .8, k) * sstep(H * .1, H * .2, y) * sstep(H * .95, H * .84, y) * (.35 + .65 * near); if (al < .02) continue;
+      g.globalAlpha = al; g.drawImage(c, x * dpr - c.width * sc / 2, y * dpr - c.height * sc * .62, c.width * sc, c.height * sc);
     }
+    g.globalAlpha = 1;
   }
   const sceneAt = () => { const i = list.findIndex(s => T < s.t0 + s.dur); return i < 0 ? list.length - 1 : i; };
   const go = i => { target = clamp(i, 0, list.length - 1); if (calm) { T = list[target].t0; target = null; } };
@@ -216,11 +227,12 @@ export function openReplay(stats) {
   }
   function paint(clock) {
     const i = sceneAt(), sc = list[i], local = T - sc.t0, C = camera(calm ? sc.t0 + sc.dur * .5 : T, list, topAt), day = C.light > .58;
-    S.draw({ ...C, n: layers, time: calm ? 0 : clock });
+    if (!noSky) S.draw({ ...C, n: layers, time: calm ? 0 : clock });
     if (i !== cur) { cur = i; parts = null; root.classList.toggle('last', !!sc.end); secs.forEach((s, j) => { s.classList.toggle('on', j === i); s.setAttribute('aria-hidden', j !== i); if (j !== i) s.style.opacity = 0; }); if (!held && target == null) navigator.vibrate?.(sc.rise ? [10, 60, 18] : 8); if (sc.end) { markSeen(stats.ym); dispatchEvent(new Event('yh:replay')); } }
     root.classList.toggle('day', day);
     const sec = secs[i], inn = sstep(0, .35, local), out = sc.end ? 0 : sstep(sc.dur - .75, sc.dur - .1, local);
-    sec.style.setProperty('--t', calm ? 99 : local.toFixed(3)); sec.style.opacity = calm ? 1 : (inn * (1 - out)).toFixed(3); sec.style.transform = calm ? '' : `translate3d(0,${(out * out * 120 - (1 - inn) * 26).toFixed(1)}px,0) scale(${(1 - .05 * out).toFixed(4)})`;
+    // the clock is handed to the type only while something in the scene is still arriving: after that the scene costs nothing
+    const tt = calm ? 99 : Math.min(local, settle[i]); if (tt !== sec._t) { sec._t = tt; sec.style.setProperty('--t', tt.toFixed(3)); } sec.style.opacity = calm ? 1 : (inn * (1 - out)).toFixed(3); sec.style.transform = calm ? '' : `translate3d(0,${(out * out * 120 - (1 - inn) * 26).toFixed(1)}px,0) scale(${(1 - .05 * out).toFixed(4)})`;
     for (const el of counts[i]) { const k = calm ? 1 : outCubic((local - el.dataset.at) / el.dataset.dur), v = Math.round(el.dataset.n * k).toLocaleString() + el.dataset.s; if (el.textContent !== v) el.textContent = v; }
     segs.forEach((b, j) => { b.style.transform = `scaleX(${j < i ? 1 : j > i ? 0 : clamp(local / sc.dur).toFixed(4)})`; });
     g.clearRect(0, 0, cv.width, cv.height);
@@ -231,7 +243,7 @@ export function openReplay(stats) {
   function drawStill(day) { g.fillStyle = day ? '#111112' : '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = `500 ${26 * dpr}px "PingFang SC","Noto Sans SC","Noto Sans CJK SC",sans-serif`; stats.list.slice(0, 12).forEach((w, i) => g.fillText(w.w, (W * (.25 + .25 * (i % 3))) * dpr, (H * .3 + (i / 3 | 0) * 52) * dpr)); }
 
   /* ---------- hands: tap right to move on, left to go back, hold to pause ---------- */
-  let down = null, holdT = 0;
+  let down = null, holdT = 0, noSky = false;
   const setHeld = v => { held = v; root.classList.toggle('held', v); };
   root.addEventListener('pointerdown', e => { if (e.target.closest('button')) return; down = { x: e.clientX, t: performance.now() }; clearTimeout(holdT); holdT = setTimeout(() => { if (down) setHeld(true); }, 200); });
   const up = e => { clearTimeout(holdT); if (!down) return; const d = down; down = null; if (held) return setHeld(false); if (e.type !== 'pointerup') return;
@@ -242,9 +254,9 @@ export function openReplay(stats) {
   const vis = () => { last = performance.now(); };
   function close() {
     if (dead) return; dead = true; open = null; cancelAnimationFrame(raf); removeEventListener('keydown', key); removeEventListener('resize', size); removeEventListener('hashchange', close); document.removeEventListener('visibilitychange', vis);
-    document.documentElement.classList.remove('rp-open'); root.classList.add('bye'); setTimeout(() => { S.lose(); root.remove(); }, calm ? 0 : 420);
+    document.documentElement.classList.remove('yr-open'); root.classList.add('bye'); setTimeout(() => { S.lose(); root.remove(); }, calm ? 0 : 420);
   }
-  addEventListener('keydown', key); addEventListener('resize', size); addEventListener('hashchange', close); document.addEventListener('visibilitychange', vis);
+  addEventListener('keydown', key); addEventListener('resize', size); setTimeout(() => { if (!dead) addEventListener('hashchange', close); }, 500); document.addEventListener('visibilitychange', vis);
 
   /* ---------- the share card: an image made here, on the device ---------- */
   async function share(btn) {
@@ -268,10 +280,10 @@ export function openReplay(stats) {
     figs.forEach(([v, l], i) => { const cx = 92 + (i % 2) * 470, cy = 900 + (i / 2 | 0) * 270; x.fillStyle = ink; x.font = F(124); x.fillText(v, cx - 4, cy); x.fillStyle = soft; x.font = F(40, 400); x.fillText(l, cx, cy + 62); });
     if (stats.hsk) { const [b] = stats.hsk.before, [e, ep] = stats.hsk.after; x.fillStyle = ink; x.font = F(46); x.fillText(b === e ? `HSK ${e}, ${ep}% of its words` : `From HSK ${b} to HSK ${e} in a month`, 92, 1700); }
     x.fillStyle = '#ba163f'; x.beginPath(); x.arc(104, 1790, 12, 0, 7); x.fill(); x.fillStyle = soft; x.font = F(38, 400); x.fillText('Yunhai · learn Mandarin', 134, 1803);
-    if (stats.sample) { x.fillStyle = ink; x.font = F(40); x.textAlign = 'right'; x.fillText('Sample', w - 92, 150); }
+    if (stats.sample) { x.fillStyle = ink; x.font = F(40); x.textAlign = 'right'; x.fillText('Sample', w - 92, 1803); }
     return new Promise((ok, no) => c.toBlob(b => b ? ok(b) : no(), 'image/png'));
   }
-  open = { close, card, seek: t => { T = clamp(t, 0, total - .01); target = null; }, hold: setHeld, paint: () => paint(performance.now() / 1000), list, total, stats: () => ({ layers, glScale, T }) };
+  open = { close, card, seek: t => { T = clamp(t, 0, total - .01); target = null; }, hold: setHeld, paint: () => paint(performance.now() / 1000), list, total, stats: () => ({ layers, glScale, T }), sky: v => { noSky = !v; } };
   size(); last = performance.now(); root.focus({ preventScroll: true }); paint(0);
   if (calm) { let at = performance.now(); const tick = () => { if (dead) return; const now = performance.now(); if (!held) T = Math.min(T + (now - at) / 1000, total - .01); at = now; paint(0); setTimeout(tick, 250); }; tick(); }
   else raf = requestAnimationFrame(frame);

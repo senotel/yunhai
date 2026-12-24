@@ -62,7 +62,7 @@ PACKS = os.environ.get('POMRON_PACKS', 'packs')   # unpacked npm packages, see R
 SHOTS, PHOTOS = f'{PACKS}/shots/', 'content/photos'
 os.makedirs(SHOTS, exist_ok=True)
 urls = json.load(open(PHOTOS + '/sources.json', encoding='utf-8')) if os.path.exists(PHOTOS + '/sources.json') else {}
-@functools.lru_cache(None)
+@functools.lru_cache(8)   # a decoded photo is 3 MB: keeping all of them took over 4 GB
 def photo(i):
     f = f'{SHOTS}{i}.jpg'
     if not os.path.exists(f):
@@ -260,12 +260,12 @@ for n in range(1, 17):
         pr = practice(n, i, halves)
         # these lessons branch off the path once the second pit stop is behind you
         chars = chosen([{**c, 'kin': [], **u.get('chars', {}).get(c['c'], {})} for c in plan[uid]['characters']], ink) if uid in plan else characters([k for h in halves for k in h], ink) if n > 1 or i > 1 else []
-        ph = shots[uid]; leads.append(ph['lead'])
+        ph = shots[uid]; cover = ph.get('cover', ph['lead']); shot(cover); leads.append(cover)   # the cover on Learn matches the chapter's title, the lead its opening line
         units.append({'id': uid, **({'moved': moved[uid]} if uid in plan else {}), 'lead': {'en': u['lead']['en'], **({'last': u['lead']['last']} if u['lead'].get('last') else {}), 'pic': shot(ph['lead'])}, 'lessons': ls,
                       'pics': [[{'pic': shot(p), 's': seg(p), 'hint': p['hint'], **({'no': p['no']} if p.get('no') else {})} for p in row] for row in ph['pics']],
                       'talks': [{'t': t['t'], 'b': t['b'], 'ex': [{'s': seg(x), 'ok': x['ok']} for x in t['ex']], 'q': asked(uid, [t['q']], 't')[0]} for t in u['talks']],
                       'dialogues': dl, **pr, 'chars': chars, 'story': {'en': st['en'], 'zh': st['zh'], 'pic': shot(ph['story']), 'p': [seg(x) for x in st['p']], 'qs': asked(uid, st['qs'])}})
-        out.append({'id': uid, 'en': u['en'], 'zh': u['zh'], 'goal': u['goal'], 'pic': ph['lead']['p'], 'n': sum(len(l['words']) for l in ls),
+        out.append({'id': uid, 'en': u['en'], 'zh': u['zh'], 'goal': u['goal'], 'pic': cover['p'], 'n': sum(len(l['words']) for l in ls),
                     'story': st['en'], 'c': ''.join(x['c'] for x in chars), 'talks': [t['t'] for t in u['talks']]})
     dump({'units': units}, f'data/theme{n}.json')
     # the back of each flash card: a second sentence and how its characters are built
@@ -282,7 +282,7 @@ for n in range(1, 17):
     backs[n] = second
     need[n] = set(here)
     dump(ink, f'data/strokes{n}.json')
-    outline.append({'n': n, 'pic': shots[shots['cover']]['lead']['p'], **names[n - 1], 'units': out})
+    outline.append({'n': n, 'pic': (shots[shots['cover']].get('cover') or shots[shots['cover']]['lead'])['p'], **names[n - 1], 'units': out})
 # pictures travel in packs: small squares of each unit's opening photo for the home screen, and one pack per theme for its lessons
 jobs = [(k, p, f) for k, fs in need.items() for p, f in sorted(fs)] + [('core', p['p'], p['f']) for p in leads]
 def fit(j): k, p, f = j; return pack(crop(photo(p), f, 1), 192, 192, 78) if k == 'core' else pack(crop(photo(p), f, 1.5), 840, 560, 62)

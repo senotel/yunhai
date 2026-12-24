@@ -392,7 +392,7 @@ light('every photograph is in its pack, and nothing is an emoji', () => {
   themes.forEach((us, i) => {
     const p = pack(i + 1); Object.values(p).forEach(webp);
     for (const u of us) {
-      assert.equal(u.lead.pic.p, outline[i].units.find(x => x.id === u.id).pic, `${u.id} opens with its own photo`);
+      assert.ok(p[outline[i].units.find(x => x.id === u.id).pic], `${u.id} has its cover`);   // the cover on Learn matches the title, the lead its opening line
       for (const x of [u.lead.pic, u.story.pic, ...u.pics.flat().map(x => x.pic)]) { assert.ok(p[x.p], `${u.id} ${x.p}`); assert.match(x.c, /^#[0-9a-f]{6}$/, `${u.id} ${x.p}`); }
       for (const x of u.pics.flat()) assert.ok(x.hint, `${u.id} picture without alt text`);
       for (const d of u.dialogues) assert.ok(!('face' in d), u.id);
