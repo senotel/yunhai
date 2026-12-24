@@ -57,12 +57,18 @@ function dress(pane, st) {
   const odd = strangers(st, run.unit, D.byKey, { limit: taughtBefore(node, run.unit, D.byKey), hard: HARD, old: OLD, met, one: true })
     .filter(t => !D.byWord[t] || (here[t] ? here[t].main : !OLD.has(t) && t.length > 1));
   // this lesson's words: colour and a soft marker, every time. Untaught words: a dotted line. Both answer a tap with the meaning.
-  const paint = () => { for (const t of $$('.tok:not(.dr),.tile:not(.dr)', pane)) { t.classList.add('dr'); const x = t.dataset.t ?? ($('b', t) || t).textContent; if (fresh.has(x)) t.classList.add('nw'); else if (odd.includes(x)) t.classList.add('un'); } };
+  // The meaning is printed the first time the word is actually on the page (a sentence heard but not shown, or shown only
+  // after the answer, explains nothing before then): under its sentence, or above the choices or tiles it sits in.
+  const tell = (t, x) => {
+    if (told.includes(x)) return; told.push(x);
+    const w = D.byWord[x], row = `<div><dt lang="zh-CN">${esc(x)}</dt><dd>${esc(brief(here[x]?.g || w?.g || D.dict[x]))}</dd></div>`;
+    const inChoice = t.closest('button,.tiles,.tray') && !t.closest('.foot'), host = inChoice ? $('.step', pane) : t.closest('.zh')?.parentElement || $('.step', pane);
+    let dl = [...host.children].find(c => c.matches('dl.newh'));
+    if (!dl) { dl = document.createElement('dl'); dl.className = 'newh'; dl.setAttribute('aria-label', 'Words you have not met'); const before = inChoice && $('.step>.opts,.step>.tiles', pane); if (before) before.before(dl); else host.append(dl); }
+    dl.insertAdjacentHTML('beforeend', row);
+  };
+  const paint = () => { for (const t of $$('.tok:not(.dr),.tile:not(.dr)', pane)) { t.classList.add('dr'); const x = t.dataset.t ?? ($('b', t) || t).textContent; if (fresh.has(x)) t.classList.add('nw'); else if (odd.includes(x)) { t.classList.add('unk'); tell(t, x); } } };
   paint(); new MutationObserver(paint).observe(pane, { childList: true, subtree: true });
-  const first = odd.filter(t => !told.includes(t)); if (!first.length) return;
-  told.push(...first);
-  const at = $('.step>.stim,.step>.talk,.step>.qline', pane), opts = $('.step>.opts,.step>.tiles', pane);
-  (at || opts || $('.step', pane).lastElementChild).insertAdjacentHTML(at || !opts ? 'afterend' : 'beforebegin', `<dl class="newh" aria-label="Words you have not met">${first.map(t => { const w = D.byWord[t]; return `<div><dt lang="zh-CN">${esc(t)}</dt><dd>${esc(brief(here[t]?.g || w?.g || D.dict[t]))}</dd></div>`; }).join('')}</dl>`);
 }
 
 // Words of a chapter that moved into a New words stop already finished (unit.moved, set by the course data) and so have no card yet
@@ -566,7 +572,7 @@ const STEPS = {
     const chat = $('.conv', el), go = $('.go', foot);
     const add = talk => {
       const x = d.l[n++], div = document.createElement('div');
-      div.className = 'ln' + (x.w === first ? '' : ' me');
+      div.className = 'ln' + ((d.me ? x.w === d.me : x.w !== first) ? ' me' : '');   // in a role-play the learner's side is the learner's
       div.innerHTML = `<div class="spk">${monogram(x.w)}<span lang="zh-CN">${esc(x.w)}</span>${say(plain(x.s))}<button class="tr" aria-label="Show English" aria-pressed="false">${icon('literal')}</button></div><div class="bb">${line(x.s, { mark: -1 })}<p class="en">${esc(x.s.e)}</p></div>`;
       chat.append(div); $('.tr', div).onclick = e => e.currentTarget.setAttribute('aria-pressed', div.classList.toggle('open'));
       if (talk) { speak(plain(x.s)); if (n > 1) div.scrollIntoView({ block: 'center', behavior: calm() ? 'auto' : 'smooth' }); }
