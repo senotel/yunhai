@@ -1,7 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { stepsFor, again, alike, close, flat, tells, isPunct, asks, reads, sents, strangers, taughtBefore, picOf, NODES, CHARS, EAR, TIER, SHOWN, WORDY } from '../js/exercises.js';
+import { spot } from '../js/learn-diff.js';
+import { stepsFor, again, alike, close, flat, tells, isPunct, asks, reads, sents, strangers, taughtBefore, picOf, NODES, WRITING, CHARS, EAR, TIER, SHOWN, WORDY } from '../js/exercises.js';
 // The whole content suite. It is run in four parts by the *.test.js files beside it so that they run side by side:
 // 0, 1, 2 = the stop-by-stop check of every third chapter (the slow one); 'rest' = every other test. Together: every check, once.
 export default function suite(PART) {
@@ -19,10 +20,11 @@ const plain = s => s.t.join(''), need = s => s.t.filter(t => !isPunct(t)), sorte
 const perm = (a, n, where) => assert.deepEqual(sorted(a), Array.from({ length: n }, (_, i) => i), where);
 const holds = (tiles, want, where) => { const have = [...tiles]; for (const t of want) { const j = have.indexOf(t); assert.ok(j >= 0, `${where}: no tile for ${t}`); have.splice(j, 1); } return have; };
 const stopsOf = u => [...NODES.filter(n => n.type !== 'cards').map(n => n.n), ...(u.chars.length ? [CHARS.n] : [])];
-const RANGE = { l: [10, 26], p1: [8, 18], p2: [8, 18], p3: [10, 24], p4: [8, 16], r: [14, 27], x: [10, 10], d: [6, 10], s: [5, 8], k: [8, 12], c: [3, 21] };
+const RANGE = { l: [10, 26], p1: [8, 18], p2: [8, 18], p3: [8, 24], p4: [8, 16], r: [14, 27], x: [10, 10], d: [6, 10], s: [5, 8], k: [8, 12], c: [3, 21] };
 const sort = w => w.pos.replace(/[（）()]/g, '').split('、')[0];
 const twin = (a, b) => a !== b && (alike(a.g, b.g) || (sort(a) === sort(b) && [...a.w].some(c => b.w.includes(c))));
-const ctxOf = (i, rnd, more = {}) => { const th = Math.floor(i / 6); return { pool: words.filter(w => w.th === th + 1), strokes: ink[th], more: mores[th].s, rnd, ...more }; };
+const EASYC = JSON.parse(fs.readFileSync(new URL('../data/above.json', import.meta.url))).easy;
+const ctxOf = (i, rnd, more = {}) => { const th = Math.floor(i / 6); return { pool: words.filter(w => w.th === th + 1), strokes: ink[th], more: mores[th].s, easy: EASYC, rnd, ...more }; };
 
 light('1,600 distinct words, each taught once, in 96 units', () => {
   assert.equal(words.length, 1600);
@@ -129,17 +131,18 @@ function checkStep(s, u, th, where, taught) {
 }
 
 // One stop, read from the first step to the last: it is whole in itself and does its one job.
+let p3typed = 0;
 function checkStop(q, id, u, audio) {
   const where = `${u.id}.${id}${audio ? '' : ' (sound off)'}`, kind = id[0], n = +id.slice(1), types = q.map(s => s.type).join(' ');
   const range = kind === 't' ? [5, 9] : RANGE[id] || RANGE[kind], G = u.lessons.map(l => l.words), has = (k, ...ts) => q.some(s => s.k === k && !s.due && ts.includes(s.type));
   assert.ok(q.length >= (id === 'p1' && !audio ? 3 : range[0]) && q.length <= range[1], `${where} has ${q.length} steps: ${types}`);
-  q.forEach((s, i) => { const p = q[i - 1]; if (p && s.k != null && s.k === p.k) assert.ok(!WORDY.has(p.type) || !WORDY.has(s.type), `${where}: ${s.k} twice running (${p.type}, ${s.type})`); });
+  q.forEach((s, i) => { const p = q[i - 1]; if (p && s.k != null && s.k === p.k && !s.stage) assert.ok(!WORDY.has(p.type) || !WORDY.has(s.type), `${where}: ${s.k} twice running (${p.type}, ${s.type})`); });
   assert.ok(!SHOWN.has(q.at(-1).type), `${where} ends on ${q.at(-1).type}`);
   // review places hold older words only, and never more than the plan gives the stop
   const dues = q.filter(s => s.due);
   for (const s of dues) assert.ok(byKey[s.k] && byKey[s.k].u !== u.id, `${where}: ${s.k} is not an older word`);
   assert.ok(dues.length <= (kind === 'r' ? 6 : 2), `${where}: ${dues.length} review places`);
-  if (u !== units[0] && id !== 'l1' && 'lprds'.includes(kind) && (audio || id !== 'p1')) assert.ok(dues.length >= (kind === 'r' ? 4 : 1), `${where} brings no older word back`);
+  if (u !== units[0] && id !== 'l1' && id !== 'p3' && 'lprds'.includes(kind) && (audio || id !== 'p1')) /* the Writing stop is the pad only */ assert.ok(dues.length >= (kind === 'r' ? 4 : 1), `${where} brings no older word back`);
   // an older word takes one place, or two when it is read in a new sentence and then built into it
   const twice = dues.filter((s, i) => dues.findIndex(x => x.k === s.k) !== i);
   for (const s of twice) { const f = dues.find(x => x.k === s.k); assert.ok(f.type === 'cloze' && (s.type === 'meaning' || (s.type === 'order' && plain(f.s || byKey[f.k].s) === plain(s.s))) && q.indexOf(f) < q.indexOf(s), `${where}: ${s.k} takes two review places`); }
@@ -173,7 +176,18 @@ function checkStop(q, id, u, audio) {
   const only = (...ts) => assert.ok(q.every(s => s.due || ts.includes(s.type)), `${where}: ${types}`);
   if (id === 'p1') { only('pairs', 'listen', 'hear', 'type'); for (const k of G[0]) assert.ok((!audio || has(k, 'listen') || q.some(s => s.type === 'pairs' && s.ks.includes(k))) && has(k, 'type'), `${where}: ${k} is not heard and typed`); }
   if (id === 'p2') { only('order', 'chat', 'reply', 'meaning'); for (const k of [...G[0], ...G[1]]) assert.ok(q.some(s => s.type === 'order' && s.k === k) || stepsFor('l' + (G[0].includes(k) ? 1 : 2), u, byKey, ctxOf(units.indexOf(u), seeded(1))).some(s => s.type === 'order' && s.k === k), `${where}: ${k} is never built`); }
-  if (id === 'p3') { only('spell', 'type', 'write'); for (const k of G.slice(0, 3).flat()) assert.ok(has(k, 'spell', 'type'), `${where}: ${k} is not typed`); }
+  if (id === 'p3') {
+    // real handwriting: each chosen character goes through every stage in order, then whole words into a sentence
+    const typed = q.filter(s => s.type !== 'write'); q = q.filter(s => s.type === 'write');
+    const each = q.filter(s => !s.all), whole = q.filter(s => s.all), n = each.length / WRITING.stages.length;
+    assert.ok(n <= WRITING.chars && Number.isInteger(n), `${where}: ${n} characters by hand`);
+    // typing only stands in where there is too little stroke data, and that is rare
+    if (n >= 2) assert.equal(typed.length, 0, where); else { p3typed++; assert.ok(typed.every(s => ['spell', 'type'].includes(s.type)), where); }
+    if (!n) return;
+    for (let i = 0; i < n; i++) { const mine = each.slice(i * WRITING.stages.length, (i + 1) * WRITING.stages.length); assert.deepEqual(mine.map(s => s.stage), WRITING.stages, where); assert.equal(new Set(mine.map(s => s.c)).size, 1, where); assert.ok(G.slice(0, 3).flat().includes(mine[0].k), where); }
+    assert.equal(new Set(each.map(s => s.c)).size, n, `${where}: a character twice`);
+    assert.ok(whole.length >= 1 && whole.length <= WRITING.words && whole.every(s => s.stage === 'word' && each.some(e => e.k === s.k)) && q.indexOf(whole[0]) === each.length, `${where}: the words come last`);
+  }
   if (id === 'p4') { only('reply', 'hear', 'say', 'chat', 'cloze', 'meaning'); assert.ok(q.filter(s => s.type === 'reply').length >= 2 && q.filter(s => s.type === 'chat').length >= 2, `${where}: ${types}`); }
   if (kind === 'r') {
     const [a, b] = [G[n * 2 - 2], G[n * 2 - 1]];
@@ -233,7 +247,9 @@ light('every word is met, then recalled across the chapter as the plan says', ()
       const where = `${u.id} ${k}`, inStop = id => stops[id].filter(s => !s.due && !SHOWN.has(s.type) && (s.k === k || s.ks?.includes(k)));
       const at = Object.keys(stops).filter(id => inStop(id).length), made = at.flatMap(inStop).filter(s => TIER[s.type] > 1);
       assert.equal(at[0], 'l' + (g + 1), `${where} is asked before its lesson`);
-      assert.ok(at.length >= (g < 3 ? 3 : 2), `${where} is recalled in only ${at.join(' ')}`);
+      // since the Writing stop became handwriting of a few characters, only the first group is sure of three stops in its chapter;
+      // the memory schedule brings the rest back at later stops
+      assert.ok(at.length >= (g < 1 ? 3 : 2), `${where} is recalled in only ${at.join(' ')}`);
       assert.ok(at.includes(g < 2 ? 'r1' : 'r2'), `${where} misses its pit stop`);
       assert.ok(made.length, `${where} is only ever chosen, never built or typed`);
       assert.ok(at.flatMap(inStop).some(s => ['listen', 'type', 'hear'].includes(s.type) || (s.type === 'pairs' && !s.see)) || g > 1, `${where} is never recalled by ear`);
@@ -246,7 +262,7 @@ light('review places are filled from the memory schedule, and twins wait until b
   const i = 20, u = units[i], older = words.slice(0, 200).filter((_, j) => j % 23 === 0).map(w => w.k);
   for (const id of ['l2', 'p1', 'p2', 'p3', 'p4', 'r1', 'r2', 'd', 's']) {
     const q = stepsFor(id, u, byKey, ctxOf(i, seeded(5), { due: older })), got = [...new Set(q.filter(s => s.due).map(s => s.k))];
-    assert.deepEqual(sorted(got), sorted(older.slice(0, got.length)), `${u.id}.${id}`); assert.ok(got.length >= (id === 'p2' ? 1 : 2), id);
+    assert.deepEqual(sorted(got), sorted(older.slice(0, got.length)), `${u.id}.${id}`); assert.ok(got.length >= (id === 'p3' ? 0 : id === 'p2' ? 1 : 2), id);
     assert.equal(stepsFor(id, u, byKey, ctxOf(i, seeded(5), { due: [] })).filter(s => s.due).length, 0, id);
   }
   // a word that lists its twin as a wrong answer: the twin is held back until both have been recalled on two days
@@ -301,6 +317,21 @@ light('no exercise depends on a word the learner has not been taught, unless the
     most = Math.max(most, told.size);
   } });
   assert.ok(n > 500 && most <= 12, `${n} explained words, ${most} at most in a stop`);
+});
+
+light('a spare tile never means the same as a word of the sentence', () => {
+  let n = 0;
+  units.forEach((u, i) => { for (const node of NODES.filter(n => n.type !== 'cards')) for (const s of stepsFor(node.n, u, byKey, ctxOf(i, seeded(11 + i)))) {
+    if (s.type !== 'order') continue; const want = need(s.s), near = want.map(t => byWord[t]).filter(Boolean);
+    for (const t of holds(s.tiles, want, u.id)) { const v = byWord[t]; n++; if (v) assert.ok(!near.some(o => o !== v && alike(o.g, v.g)), `${u.id}.${node.n}: ${t} is a spare tile and means the same as a word of “${s.s.t.join("")}”`); }
+  } });
+  assert.ok(n > 300, `${n} spare tiles checked`);
+});
+
+light('of two repeated characters, the one typed wrong is the one marked', () => {
+  assert.deepEqual(spot([...'马妈'], [...'妈妈']), { off: [0], fix: [0] });
+  assert.deepEqual(spot([...'妈马'], [...'妈妈']), { off: [1], fix: [1] });
+  assert.deepEqual(spot([...'妈'], [...'妈妈']).fix, [1]);
 });
 
 light('pit stops set near-twins against each other only when both are known', () => {

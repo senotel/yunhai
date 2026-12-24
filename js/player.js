@@ -1,10 +1,10 @@
 import { state, save, countReview, setOption, stopDone } from './store.js';
 import { speak, stop, canListen, listen, warm } from './audio.js';
 import { chime, sfx, sfxReset } from './sfx.js';
-import { stepsFor, again, isPunct, EAR, TIER, strangers, taughtBefore } from './exercises.js';
+import { stepsFor, again, isPunct, EAR, TIER, WRITING, strangers, taughtBefore } from './exercises.js';
 import { go } from './back.js';
 import { dueFor, known, mark, commit, restNow, stash, stashed, unstash, lastLeft, hasPlace, stamp, paintFade } from './learn-memory.js';
-import { diff, chars as marked, words as wordDiff } from './learn-diff.js';
+import { diff, spot, chars as marked, words as wordDiff } from './learn-diff.js';
 import { icon } from './icons.js';
 import { glass } from './glass.js';
 import { $, $$, D, main, esc, pos, photo, monogram, medal as medalOf, plain, say, slow, starBtn, token, line, glue, sentence, literalBtn, loadTheme, loadStrokes, loadMore, seg, dueCards, nodeOf, nodeTitle, after, done, nodeIds, openSheet, closeSheet, hidePop, streak } from './core.js';
@@ -30,7 +30,7 @@ export async function openNode(id) {
     const [theme, ink, more] = await Promise.all([loadTheme(u.th), loadStrokes(u.th), loadMore(u.th).catch(() => ({ s: {} }))]);
     if (mine !== live) return;
     const unit = theme.units.find(x => x.id === u.id), sig = stamp(unit, PLAN), old = stashed(id, sig);
-    const fresh = () => ({ id, i: 0, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0, q: stepsFor(node.n, unit, D.byKey, { pool: D.words.filter(w => w.th === u.th), audio: !quiet(), strokes: new Set(Object.keys(ink)), hard: HARD, more: more.s, due: dueFor(u.id, D.byKey), known }) });
+    const fresh = () => ({ id, i: 0, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0, q: stepsFor(node.n, unit, D.byKey, { pool: D.words.filter(w => w.th === u.th), audio: !quiet(), strokes: new Set(Object.keys(ink)), hard: HARD, easy: EASY.c, more: more.s, due: dueFor(u.id, D.byKey), known }) });
     const begin = r => { if (mine !== live) return; run = r; run.n ||= run.q.length; run.tally ||= {}; run.sp ||= [0, 0]; Object.assign(run, { unit, u, node, ink, sig }); pct = 100 * run.i / run.n; shell(); draw(); };
     if (!old) return begin(fresh());
     // a place was kept: carry on from it, or start the stop again
@@ -45,7 +45,7 @@ export async function openNode(id) {
 }
 /* ---------- new words stand out; a word that has not been taught is explained ---------- */
 // data/above.json: the words above HSK 4 in the course's sentences that the course does not teach (tools/above.py)
-const HARD = new Set(), OLD = new Set(); fetch('data/above.json').then(r => r.json()).then(a => { for (const t of a.hard) HARD.add(t); for (const t of a.old) OLD.add(t); }).catch(() => {});
+const HARD = new Set(), OLD = new Set(), EASY = { c: '' }; fetch('data/above.json').then(r => r.json()).then(a => { for (const t of a.hard) HARD.add(t); for (const t of a.old) OLD.add(t); EASY.c = a.easy || ''; }).catch(() => {});
 const brief = g => (g || '').split(/[;(]/)[0].trim() || g;
 function dress(pane, st) {
   const node = run.id.split('.')[1], kind = node[0], n = +node.slice(1), told = run.told ||= [];
@@ -318,7 +318,7 @@ function keypad(st, w, el, foot, blank, done) {
   // a used key gives its character back when tapped again
   pad.onclick = e => { const b = e.target.closest('.key'); if (!b) return; const i = +b.dataset.i; if (b.matches('.del')) got.pop(); else if (got.includes(i)) got.splice(got.indexOf(i), 1); else if (got.length > 5) return; else got.push(i); chime('tap'); paint(); };
   go.onclick = () => {
-    pad.onclick = null; const v = got.map(i => st.keys[i]).join(''), ok = v === w.w, d = diff([...v], [...w.w]); blank.className += ok ? ' good' : ' bad'; $('.caret', blank)?.remove();
+    pad.onclick = null; const v = got.map(i => st.keys[i]).join(''), ok = v === w.w, d = spot([...v], [...w.w]); blank.className += ok ? ' good' : ' bad'; $('.caret', blank)?.remove();
     $$('.ch', blank).forEach((c, i) => c.classList.toggle('off', d.off.includes(i))); done(ok, d.fix);
   };
   paint();
@@ -483,22 +483,32 @@ const STEPS = {
     // one new character in a lesson; in the Writing stop the whole word, one character after another on the same pad
     const cs = st.all ? [...w.w].filter(c => run.ink[c]) : [st.c]; if (!cs.includes(st.c)) cs.unshift(st.c);
     let at = 0, slips = 0, hw = null;
-    const head = () => { $('.wordhead h2', el).innerHTML = [...w.w].map(c => c === cs[at] ? `<u>${esc(c)}</u>` : esc(c)).join(''); $('#ink', el)?.setAttribute('aria-label', `Writing pad for ${cs[at]}`); const n = $('.wn', el); if (n) n.textContent = `Character ${at + 1} of ${cs.length}`; };
-    el.innerHTML = `${ask(cs.length > 1 ? 'Write the word' : 'Write the character')}<div class="wordhead"><p class="pin">${esc(w.p)}</p><h2 lang="zh-CN"></h2>${say(w.w)}</div><p class="gl center">${esc(w.g)}</p>${cs.length > 1 ? '<p class="wn num" role="status"></p>' : ''}
+    // from memory, the character being written (and, in a whole word, those still to come) is not on show
+    const blind = st.stage === 'memory' || st.stage === 'word', hid = (c, i) => blind && cs.indexOf(c) >= at && (st.stage === 'word' || c === cs[at]);
+    const head = () => { $('.wordhead h2', el).innerHTML = [...w.w].map((c, i) => c === cs[at] ? `<u data-c="${esc(c)}">${hid(c, i) ? '<i class="hidc"></i>' : esc(c)}</u>` : hid(c, i) ? '<i class="hidc"></i>' : esc(c)).join(''); $('#ink', el)?.setAttribute('aria-label', `Writing pad for ${cs[at]}`); const n = $('.wn', el); if (n && cs.length > 1) n.textContent = `Character ${at + 1} of ${cs.length}`; };
+    // The Writing stop takes one character through stages (exercises.js, WRITING): watch, trace, fade, memory; then the word in its sentence.
+    const sg = st.stage, sn = WRITING.stages.indexOf(sg), part = sg && sg !== 'word' && run.unit.chars.find(x => x.c === st.c), sent = sg === 'word' && w.s.i >= 0 ? w.s : null;
+    const title = { watch: 'Watch the stroke order', trace: 'Trace the character', fade: 'Write it as the outline fades', memory: 'Write it from memory', word: 'Write the word from memory' }[sg];
+    el.innerHTML = `${ask(title || (cs.length > 1 ? 'Write the word' : 'Write the character'))}${sent ? `<div class="wsent"><div>${line(sent, { hide: sent.i })}</div><p class="en">${esc(sent.e)}</p></div>` : ''}<div class="wordhead"><p class="pin" data-w="${esc(w.w)}">${esc(w.p)}</p><h2 lang="zh-CN"></h2>${say(w.w)}</div><p class="gl center">${esc(w.g)}</p>${part ? `<p class="cparts"><span><b lang="zh-CN">${esc(part.a)}</b> ${esc(part.ag)}</span><i>+</i><span><b lang="zh-CN">${esc(part.b)}</b> sounds like ${esc(part.bp)}</span></p>` : ''}${cs.length > 1 ? '<p class="wn num" role="status"></p>' : sn >= 0 ? `<p class="wn num">Step ${sn + 1} of ${WRITING.stages.length}</p>` : ''}
       <div class="pad"><svg class="grid" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0v100M0 50h100M0 0l100 100M100 0 0 100"/></svg><div id="ink"></div></div>`;
-    head();
-    foot.innerHTML = `<button class="round eye" aria-label="Show me the strokes">${icon('eye')}</button><button class="round again" aria-label="Start again">${icon('redo')}</button><button class="btn soft go">Skip</button>`;
-    $('.go', foot).onclick = next;
+    head(); el.classList.toggle('ws', !!sent);
+    foot.innerHTML = sg === 'watch' ? `<button class="round eye" aria-label="Watch again">${icon('redo')}</button><button class="btn go">Continue</button>`
+      : `<button class="round eye" aria-label="Show me the strokes">${icon('eye')}</button><button class="round again" aria-label="Start again">${icon('redo')}</button><button class="btn soft go">Skip</button>`;
+    $('.go', foot).onclick = next;   // Skip costs nothing: no mark, no score
     import('./hanzi-writer.js').then(({ default: HW }) => {
       const box = $('#ink', el); if (!box) return;
       const dark = getComputedStyle(document.body).color, px = box.clientWidth;
       const quiz = () => hw.quiz({ onComplete: d => {
         slips += d.totalMistakes;
         if (at < cs.length - 1) return setTimeout(() => { if (!box.isConnected || foot.classList.contains('result')) return; at++; head(); make(); }, 650);
+        // tracing and writing over the fading outline are practice: nothing is marked, the next step follows
+        if (sg === 'trace' || sg === 'fade') return setTimeout(() => { if (box.isConnected && live === run.i) next(); }, 700);
         judge(slips < 5 * cs.length, foot, gloss(w), { retry: false });
-      } });
-      const make = () => { box.innerHTML = ''; hw = HW.create(box, cs[at], { width: px, height: px, padding: px * .06, charDataLoader: (c, ok) => ok(run.ink[c]), showCharacter: false, showOutline: true, strokeColor: dark, outlineColor: 'rgba(136,136,136,.3)', drawingColor: dark, drawingWidth: 22, highlightColor: '#ba163f', showHintAfterMisses: 2 }); quiz(); };
+      }, onCorrectStroke: d => { if (sg === 'fade' && d.strokesRemaining <= Math.ceil((d.strokeNum + 1 + d.strokesRemaining) / 2)) hw.hideOutline(); } });
+      const live = run.i, show = () => { const h = hw; h.animateCharacter({ onComplete: () => setTimeout(() => { if (box.isConnected && h === hw) h.hideCharacter(); }, 900) }); };
+      const make = () => { box.innerHTML = ''; hw = HW.create(box, cs[at], { width: px, height: px, padding: px * .06, charDataLoader: (c, ok) => ok(run.ink[c]), showCharacter: false, showOutline: sg !== 'memory' && sg !== 'word', strokeColor: dark, outlineColor: 'rgba(136,136,136,.3)', drawingColor: dark, drawingWidth: 22, highlightColor: '#ba163f', showHintAfterMisses: sg === 'trace' ? 1 : sg === 'memory' || sg === 'word' ? 3 : 2, leniency: sg === 'trace' ? 1.6 : 1.35 }); if (sg === 'watch') show(); else quiz(); };
       make();
+      if (sg === 'watch') { $('.eye', foot).onclick = show; return; }
       $('.eye', foot).onclick = () => { const h = hw; h.cancelQuiz(); h.animateCharacter({ onComplete: () => setTimeout(() => { if (box.isConnected && h === hw && !foot.classList.contains('result')) { h.hideCharacter(); quiz(); } }, 500) }); };
       $('.again', foot).onclick = () => { hw.cancelQuiz(); hw.hideCharacter({ duration: 0 }); quiz(); };
     }).catch(next);
@@ -653,8 +663,8 @@ export function finish(r) {
   const stat = (v, label, unit = '') => `<div><b class="num"><span data-to="${v}">${v}</span>${unit}</b><span>${label}</span></div>`;
   // the result is the picture: the medal just earned, or the score, or the number of cards, set large
   // a low score is never set large: the page leads with what to do about it, and the count is small print
-  const low = !r.deck && !medal && r.asked > 0 && score < 60, lost = (r.missed || []).filter(k => D.byKey[k]).length;
-  const n = r.deck ? D.words.filter(w => w.u === r.u.id).length : 0, big = low || medal || !r.asked && !r.deck ? '' : `<p class="fig num"><span data-to="${r.deck ? n : score}">${r.deck ? n : score}</span>${r.deck ? '' : '<small>%</small>'}</p>`;
+  const low = !medal && r.asked > 0 && score < 60, lost = (r.missed || []).filter(k => D.byKey[k]).length;
+  const n = r.deck ? r.n ?? D.words.filter(w => w.u === r.u.id).length : 0, big = low || medal || !r.asked && !r.deck ? '' : `<p class="fig num"><span data-to="${r.deck ? n : score}">${r.deck ? n : score}</span>${r.deck ? '' : '<small>%</small>'}</p>`;
   const stats = [r.asked && medal ? stat(score, 'Accuracy', '%') : '', taught.length ? stat(taught.length, taught.length === 1 ? 'New word' : 'New words') : '', stat(days, 'Day streak'), '<div><b class="num">+10</b><span>XP</span></div>'].filter(Boolean);
   main.innerHTML = `<div class="play end">${medal ? `<div class="won">${medalOf(r.u, 'xl')}</div>` : `<p class="kick">${esc(nodeTitle(r.u, r.node))} · ${esc(r.u.en)}</p>${big}`}
     <h1${big || medal ? '' : ' class="solo"'}>${medal ? 'Chapter complete' : low ? lost ? `${lost} word${lost === 1 ? '' : 's'} to look at again` : 'Worth one more go' : r.deck ? `Card${n === 1 ? '' : 's'} reviewed` : score >= 90 ? 'Sharp work' : `${esc(r.node.t)} complete`}</h1>${medal ? `<p class="lead">You earned the ${esc(r.u.en)} medal.</p>` : low ? `<p class="lead lowl">${lost ? 'They come back in your next stops and in your cards, sooner than the rest.' : 'Going through this stop once more will help it stay.'}<small class="num">${r.right} of ${r.asked} right first time</small></p>` : ''}

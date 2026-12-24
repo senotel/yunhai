@@ -16,12 +16,19 @@ export function diff(given, want) {
   const m = lcs(given, want);
   return { off: given.map((_, i) => i).filter(i => !m.a.has(i)), fix: want.map((_, i) => i).filter(i => !m.b.has(i)) };
 }
+// A short typed word: when the lengths match, each place is judged on its own, so that of two repeated characters
+// (妈妈 typed as 马妈) the one that was actually wrong is the one marked.
+export function spot(given, want) {
+  if (given.length === want.length) { const at = given.map((_, i) => i).filter(i => given[i] !== want[i]); return { off: at, fix: at }; }
+  const m = lcs(given, want);
+  return { off: given.map((_, i) => i).filter(i => !m.a.has(i)), fix: want.map((_, i) => i).filter(i => !m.b.has(i)) };
+}
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 // Characters of a short answer, the marked ones wrapped: cls 'off' in the learner's answer, 'fix' in the correction.
 // Never by colour alone: base.css/steps.css give .off a wavy underline and .fix weight and a rule.
 export const chars = (s, at, cls) => { const set = new Set(at); return [...s].map((c, i) => set.has(i) ? `<i class="${cls}">${esc(c)}</i>` : esc(c)).join(''); };
 // Two short strings (a word typed on the keypad, a word picked from choices) against each other
 export function words(given, want) {
-  const d = diff([...given], [...want]);
+  const d = spot([...given], [...want]);
   return { given: chars(given, d.off, 'off'), want: chars(want, d.fix, 'fix'), d };
 }

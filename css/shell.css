@@ -151,4 +151,4 @@
 /* the foot of Me: the mark, as at the end of a book */
 .page.me::after{content:"";display:block;width:64px;height:64px;margin:44px auto 0}
 @media(prefers-reduced-motion:reduce){.end::before{animation:none}}
-@media(min-width:900px){.yh,.page.me::after{display:none}.tbar-r:empty{background:none}.brand{gap:10px;font-size:28px;letter-spacing:-.05em}.brand .ymk{width:48px;height:48px}}
+@media(min-width:900px){.yh,.page.me::after{display:none}.tbar-r:empty{background:none}.brand{gap:9px;font-size:26px;letter-spacing:-.05em;z-index:9}.brand .ymk{width:48px;height:48px}}

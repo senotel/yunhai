@@ -18,7 +18,7 @@ export const NODES = [
   { n: 'r1', type: 'review', t: 'Pit stop', job: 'Mixed review of the first half', ic: 'review', review: true },
   { n: 't1', type: 'talk', t: 'Teacher talk', job: 'Tell apart words that get confused', ic: 'talk' },
   { n: 'l3', ...NEW },
-  { n: 'p3', type: 'writing', t: 'Writing', job: 'Type and handwrite the characters', ic: 'pencil' },
+  { n: 'p3', type: 'writing', t: 'Writing', job: 'Write the characters by hand', ic: 'pencil' },
   { n: 'l4', ...NEW },
   { n: 'p4', type: 'replies', t: 'Replies', job: 'Choose and build what to say back', ic: 'tip' },
   { n: 'r2', type: 'review', t: 'Pit stop', job: 'Mixed review of the second half', ic: 'review', review: true },
@@ -34,6 +34,10 @@ export const CHARS = { n: 'c', type: 'characters', t: 'Characters', job: 'See ho
 // steps that can't be done with the sound off
 export const EAR = new Set(['listen', 'hear']);
 // how hard a step is: 1 choose, 2 build, 3 type, write or say. Only 2 and 3 show the word was produced, not picked.
+// The Writing stop: how much handwriting. Change the numbers here and the stop follows (tests read them too).
+// chars: how many characters are learned by hand; stages: what is done with each, in order (watch the strokes, trace over
+// the outline, write while the outline fades, write from memory); words: how many whole words are then written into a sentence.
+export const WRITING = { chars: 3, stages: ['watch', 'trace', 'fade', 'memory'], words: 2 };
 export const TIER = { pairs: 1, gist: 1, picword: 1, meaning: 1, listen: 1, cloze: 1, hear: 1, reply: 1, say: 1, note: 1, caption: 1, order: 2, chat: 2, type: 3, spell: 3, write: 3, speak: 3 };
 // Steps that only show something: nothing is asked. guess asks, but before the word is taught, so it never counts.
 export const SHOWN = new Set(['lead', 'word', 'grammar', 'talk', 'dialogue', 'story', 'char', 'guess']);
@@ -50,7 +54,7 @@ export function asks(s, unit, byKey) {
   if (t === 'gist') return [`gist-${s.dir}:` + text(byKey[s.of].s)];
   if (t === 'picword') return ['picword:' + s.k];
   if (t === 'chat') return ['order:' + text(unit.chats[s.n].b)];
-  if (t === 'write') return ['write:' + s.c];
+  if (t === 'write') return ['write:' + (s.all ? s.k : s.c) + (s.stage ? ':' + s.stage : '')];
   if (t === 'caption') return [`caption:${s.set}.${s.n}`];
   if (t === 'question') return [`question:${s.from}.${s.d ?? ''}.${s.n}`];
   return [t + ':' + (['meaning', 'listen', 'spell'].includes(t) ? s.k : s.n)];
@@ -80,7 +84,7 @@ export function sents(s, unit, byKey, whole = false) {
     : t === 'say' ? [unit.says[s.n].t, ...unit.says[s.n].o]
     : t === 'note' ? [unit.notes[s.n].s, unit.notes[s.n].q]
     : t === 'picword' ? [unit.pics[s.pic[0]][s.pic[1]].s]
-    : ['meaning', 'listen', 'spell', 'write'].includes(t) && w ? [w.s] : [];
+    : ['meaning', 'listen', 'spell', 'write'].includes(t) && w && !(s.stage && s.stage !== 'word') ? [w.s] : [];
 }
 // How many of the course's words have been taught when a stop opens (a New words stop teaches its own as it goes)
 export function taughtBefore(node, unit, byKey) {
@@ -129,9 +133,9 @@ const memo = new WeakMap();
 function course(byKey) {
   let c = memo.get(byKey);
   if (!c) {
-    const words = Object.values(byKey), at = {}, byWord = {}, seen = {}, twins = new Set(), said = {}, born = {}, idx = {};
-    words.forEach((w, i) => { idx[w.k] = i; for (const c of w.w) born[c] ??= i; (at[w.u] ||= [i, i])[1] = i + 1; byWord[w.w] ||= w; (said[w.w] ||= new Set()).add(flat(w.p)); if (seen[w.g]) twins.add(w.g); seen[w.g] = 1; });
-    memo.set(byKey, c = { words, at, byWord, twins, said, born, idx });
+    const words = Object.values(byKey), at = {}, byWord = {}, seen = {}, twins = new Set(), said = {}, born = {}, idx = {}, uses = {};
+    words.forEach((w, i) => { idx[w.k] = i; for (const c of w.w) { born[c] ??= i; uses[c] = (uses[c] || 0) + 1; } (at[w.u] ||= [i, i])[1] = i + 1; byWord[w.w] ||= w; (said[w.w] ||= new Set()).add(flat(w.p)); if (seen[w.g]) twins.add(w.g); seen[w.g] = 1; });
+    memo.set(byKey, c = { words, at, byWord, twins, said, born, idx, uses });
   }
   return c;
 }
@@ -168,7 +172,7 @@ const arrange = (q, prev) => { const out = settle(q, prev), all = q.filter(Boole
 //        known: key => the word has been recalled on two separate days }
 export function stepsFor(node, unit, byKey, ctx = {}) {
   // the same word never comes twice running, unless it has just been shown or is being said again
-  const q = plan(node, unit, byKey, ctx), twice = (a, b) => a && b && a.k != null && a.k === b.k && WORDY.has(a.type) && WORDY.has(b.type);
+  const q = plan(node, unit, byKey, ctx), twice = (a, b) => a && b && a.k != null && a.k === b.k && WORDY.has(a.type) && WORDY.has(b.type) && !a.stage && !b.stage;   // (stages of writing one character belong together)
   const lo = q.findLastIndex(s => s.type === 'word') + 2;   // a lesson's run of meeting words stays as it is
   const bad = i => twice(q[i - 1], q[i]) || twice(q[i], q[i + 1]), end = q.length - 1, last = q[end]?.type;
   for (let i = Math.max(1, lo); i <= end; i++) if (twice(q[i - 1], q[i])) {
@@ -242,6 +246,8 @@ function plan(node, unit, byKey, ctx) {
     const need = s.t.filter(t => !isPunct(t)), near = need.map(t => byWord[t]).filter(Boolean);
     if (need.length < 3 || need.length > 22) return null;
     const spare = mix(cand).filter(v => !near.some(o => alike(o.g, v.g) || early(o, v))).slice(0, 8).map(v => v.w);
+    // a word that means the same as one in the sentence is never a spare tile: it would be a second right answer
+    x = x.filter(t => { const v = byWord[t]; return !v || !near.some(o => o !== v && alike(o.g, v.g)); });
     return { type: 'order', s, k, tiles: mix([...need, ...[...new Set([...x, ...spare])].filter(t => !need.includes(t)).slice(0, Math.max(0, Math.min(m, 24 - need.length)))]), ...more };
   };
   const build = (w, m, s = w.s) => order(s, w.k, m, mix(safeX(w)).slice(0, m > 2 ? 2 : 1)) || (s !== w.s ? build(w, m) : null);
@@ -329,10 +335,18 @@ function plan(node, unit, byKey, ctx) {
   }
   if (node === 'p3') {
     // Writing: every word of the first three groups typed once, from its meaning or into a new sentence; new characters by hand.
-    const taken = groups.map(written), q = mix(mine.map((w, i) => (i % 2 && altOk(w) ? null : spell(w)) || (altOk(w) ? type(w, alt(w)) : type(w))));
-    // in the Writing stop a word is written whole, character after character
-    const hand = mine.filter(w => !taken.includes(w)).map(w => write(w)).filter(Boolean).slice(0, 3).map(x => ({ ...x, all: 1 }));
-    return weave(weave(q, hand), due('spell', 'type'));
+    // Writing: by hand on the pad. The most useful characters of the words so far: first the ones the chapter breaks into
+    // parts, then new characters before long-known ones, then the ones that turn up in the most words of the course. Each goes through every stage in turn, then
+    // the words they belong to are written whole, from memory, into a sentence. Typing is practised at the pit stops.
+    const use = c => course(byKey).uses[c] || 0, seen = new Set(), pick = [];
+    for (const w of mine) for (const c of w.w) if (ink.has(c) && !seen.has(c)) { seen.add(c); pick.push({ c, w, part: unit.chars.some(x => x.c === c) }); }
+    // a character an HSK 4 learner has long known (人, 外) is not worth four turns on the pad: those come last
+    const easyc = ctx.easy || '';
+    pick.sort((a, b) => b.part - a.part || easyc.includes(a.c) - easyc.includes(b.c) || use(b.c) - use(a.c));
+    const cs = pick.slice(0, WRITING.chars), ws3 = [...new Set(cs.map(x => x.w))].slice(0, WRITING.words);
+    // where the stroke data covers fewer than two characters, the words are typed instead (the step says so: Type the word)
+    const typed = cs.length < 2 ? mix(mine).slice(0, 8).map(w => spell(w) || type(w)) : [];
+    return [...typed, ...cs.flatMap(x => WRITING.stages.map(stage => ({ type: 'write', k: x.w.k, c: x.c, stage }))), ...ws3.map(w => ({ type: 'write', k: w.k, c: [...w.w].find(c => ink.has(c)), all: 1, stage: 'word' }))];
   }
   if (node === 'p4') {
     // Replies: choose what to say back, then build it. The chats of the second half, first by choice, then tile by tile.

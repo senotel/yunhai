@@ -85,3 +85,7 @@
 
 /* the plan for an exam or a trip, when there is one: under the unit title on phones, at the head of the side column on wide screens */
 .planp:empty{display:none}.planp{margin:18px 0 6px}.planp .plan{margin-top:0}.side>.plan{margin:0 0 16px}@media(min-width:1200px){.planp{display:none}}
+
+/* the mark in the row of pills: it takes its place as the page's own header scrolls away, so the name is always in sight */
+.hm{flex:none;width:0;height:44px;margin-right:-6px;padding:0;display:grid;place-items:center;overflow:hidden;opacity:0;color:var(--ink);transition:width var(--d-base) var(--ease),margin var(--d-base) var(--ease),opacity var(--d-fast)}
+.hm svg{width:32px;height:32px;flex:none}.hm.on{width:38px;margin-right:0;opacity:1}.hm:active svg{transform:scale(.92)}

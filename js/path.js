@@ -69,7 +69,7 @@ export function learn() {
   const cur = {}; for (const v of t.units) for (const id of nodeIds(v)) cur[id] = { p: share(id), g: state.done[id]?.g ? 1 : 0 };
   const ids = seen && !reduce() ? Object.keys(cur).filter(id => seen[id]) : [], fid = ids.find(id => cur[id].p === 1 && seen[id].p < 1) || ids.find(id => cur[id].g && !seen[id].g);
   const fx = fid ? { id: fid, gold: seen[fid].p === 1, p0: seen[fid].p === 1 ? 0 : seen[fid].p } : null; seen = { ...seen, ...cur };
-  main.innerHTML = `<div class="learn"><div class="yh" aria-hidden="true"><i class="ymk"></i>Yunhai</div><header class="hud"><button class="badge glass" aria-haspopup="dialog" aria-expanded="false" aria-label="Unit ${t.n}, ${esc(t.en)}. Open the course"><span class="num"><i>${esc(t.en)}</i><b>Unit ${t.n}</b></span>${icon('down')}</button><span class="sp"></span>
+  main.innerHTML = `<div class="learn"><div class="yh" aria-hidden="true"><i class="ymk"></i>Yunhai</div><header class="hud"><button class="hm" tabindex="-1" aria-label="Yunhai. Back to the top"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="5.75" stroke-linecap="round" stroke-linejoin="round" d="M22.5 12H41.5M6 26H58M31 26L16.29 47.85Q13.5 52 18.5 52H47A8 8 0 1 0 41.97 37.78A9 9 0 0 0 27.24 31.58"/></svg></button><button class="badge glass" aria-haspopup="dialog" aria-expanded="false" aria-label="Unit ${t.n}, ${esc(t.en)}. Open the course"><span class="num"><i>${esc(t.en)}</i><b>Unit ${t.n}</b></span>${icon('down')}</button><span class="sp"></span>
     <a href="#streak" class="chip glass c-fl${st ? '' : ' cold'}" aria-label="Streak: ${st} day${st === 1 ? '' : 's'} in a row">${icon('flame')}${st}</a><a href="#xp" class="chip glass c-xp${up ? ' up' : ''}" aria-label="${pts} experience points">${icon('bolt')}${pts.toLocaleString()}</a></header>
     <div class="utitle"><small class="num">HSK 3.0 · Level 5 · Unit ${t.n} of ${D.outline.length}</small><h1>${esc(t.en)}</h1><p lang="zh-CN">${esc(t.zh)}</p></div><div class="planp">${planCard()}</div>
     ${road(t, now, from, fx)}${finish(t, nx)}${aside(t, now, u)}
@@ -79,6 +79,9 @@ export function learn() {
   // the pill never cuts a name short: it carries the unit's name where the whole name fits, and "Unit N" where it does not
   const fit = () => { const b = $('.badge'); if (!b) return removeEventListener('resize', fit); b.classList.remove('short'); const sp = $('span', b); b.classList.toggle('short', sp.scrollWidth > sp.clientWidth + 1); };
   fit(); addEventListener('resize', fit); document.fonts?.ready.then(fit);
+  // the mark joins the row of pills once the name of the app has left the top of the page; a tap on it goes back up
+  const hm = $('.hm'), sink = () => { if (!hm.isConnected) return removeEventListener('scroll', sink); const on = scrollY > 44; if (on !== hm.classList.contains('on')) { hm.classList.toggle('on', on); hm.tabIndex = on ? 0 : -1; } };
+  addEventListener('scroll', sink, { passive: true }); hm.onclick = () => scrollTo({ top: 0, behavior: reduce() ? 'auto' : 'smooth' }); hm.addEventListener('transitionend', fit); requestAnimationFrame(sink);
   // the pills beside it never give way: when a number grows, the name is measured again
   if (self.ResizeObserver) { const ro = new ResizeObserver(fit); $$('.hud .chip').forEach(c => ro.observe(c)); ro.observe($('.hud')); }
   if ($('.nextsec')) $('.nextsec').onclick = () => go(nx.n);
@@ -92,7 +95,8 @@ export function learn() {
   // Open at the very top while the next stop is on the first screen, so the unit's title is read first. Further down, centre the stop,
   // then make sure no title is left half under the pills: it sits clear below them.
   if (here) {
-    const first = here.getBoundingClientRect().bottom + scrollY < innerHeight - 116;
+    // a unit not yet begun also opens at the top: its name and the name of the app are read before the first stop
+    const first = here === $('.stop') || here.getBoundingClientRect().bottom + scrollY < innerHeight - 116;
     scrollTo(0, first ? 0 : Math.max(0, mid()));
   for (let i = 0; !first && i < 4 && scrollY; i++) { const cut = $$('.utitle>*,.uh h2').find(el => { const r = el.getBoundingClientRect(); return r.bottom > 0 && r.top < 96; }); if (!cut) break; scrollBy(0, cut.getBoundingClientRect().top - 104); }
     if (scrollY < 64) scrollTo(0, 0);   // never half of the name of the app
