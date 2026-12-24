@@ -3,8 +3,8 @@
  "units": [
   {
    "id": "1a",
-   "en": "Stiff as a Board",
-   "zh": "动一动",
+   "en": "Describe aches and get moving",
+   "zh": "说身体哪儿不舒服", "goal": "Say where you are stiff or sore, and talk about sleep, walking and getting stronger.",
    "icon": "🪑",
    "lead": {
     "en": "You have been sitting at your desk since breakfast. When you finally stand up, your back makes a noise like a door in a horror film.",
@@ -236,8 +236,8 @@
   },
   {
    "id": "1b",
-   "en": "Flu and Flashing Lights",
-   "zh": "从流感到急诊",
+   "en": "Handle an emergency",
+   "zh": "遇到紧急情况", "goal": "Describe sudden symptoms, call an ambulance and tell people what to do at once.",
    "icon": "🚑",
    "lead": {
     "en": "Everyone in your office has the flu except you. You have one mask, two gloves and no plan at all.",
@@ -473,8 +473,8 @@
   },
   {
    "id": "2a",
-   "en": "The Doctor Will See You",
-   "zh": "先挂号，再看病",
+   "en": "Register and see a doctor",
+   "zh": "挂号，看病", "goal": "Register at a hospital, follow the steps and understand what the doctor says about a condition.",
    "icon": "🩺",
    "lead": {
     "en": "You came to the hospital with a small cough. An hour later you are holding four forms, two receipts and somebody else's umbrella.",
@@ -706,8 +706,8 @@
   },
   {
    "id": "2b",
-   "en": "Nearly a Disaster",
-   "zh": "有惊无险",
+   "en": "Talk about an operation and injuries",
+   "zh": "说手术，说受伤", "goal": "Understand talk of surgery, injuries and what is needed urgently, and say how long something will last.",
    "icon": "🩹",
    "lead": {
     "en": "Your cousin borrowed a motorbike \"just for five minutes\". Now you are in a hospital corridor, holding one shoe and waiting for news.",
@@ -943,8 +943,8 @@
   },
   {
    "id": "3a",
-   "en": "Bitter Medicine",
-   "zh": "苦药和好习惯",
+   "en": "Talk about treatment and getting better",
+   "zh": "说治疗和恢复", "goal": "Talk about medicine, Chinese and Western, say a condition is improving and what helps.",
    "icon": "🌿",
    "lead": {
     "en": "Your neighbour has heard you cough. Now she is at your door with a bowl of something black, and she isn't leaving until it is empty.",
@@ -1180,8 +1180,8 @@
   },
   {
    "id": "3b",
-   "en": "Little Clinic, Long Memories",
-   "zh": "小医院，老朋友",
+   "en": "Discuss health care where you live",
+   "zh": "谈医疗情况", "goal": "Describe what a local clinic can and cannot offer, with simple figures going up and down.",
    "icon": "🏥",
    "lead": {
     "en": "You have volunteered at a tiny mountain clinic. On day one you lose three games of chess to a ninety-year-old patient, and he isn't even trying.",

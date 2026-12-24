@@ -3,8 +3,8 @@
  "units": [
   {
    "id": "1a",
-   "en": "Flat Hunting",
-   "zh": "找房子",
+   "en": "View a flat and ask about rent",
+   "zh": "看房子，问房租", "goal": "Ask about rent, deposit and rooms, and say whether a place feels wide, narrow or comfortable.",
    "icon": "🔑",
    "lead": {
     "en": "The agent says the flat is “cosy, with character”. You can touch both walls of the bedroom at once, and the balcony is already taken by a pigeon.",
@@ -232,8 +232,8 @@
   },
   {
    "id": "1b",
-   "en": "Boxes and Blankets",
-   "zh": "搬家第一晚",
+   "en": "Unpack and settle in",
+   "zh": "搬家，收拾东西", "goal": "Say where things go when you unpack, describe bedding and night-time things, and say you stayed up late.",
    "icon": "📦",
    "lead": {
     "en": "It's midnight in your new home. Your duvet is in one of these thirty boxes, the scissors are in another, and you labelled every single box “things”.",
@@ -465,8 +465,8 @@
   },
   {
    "id": "2a",
-   "en": "Do It Yourself",
-   "zh": "自己动手",
+   "en": "Get something fixed at home",
+   "zh": "请人修东西", "goal": "Say what is leaking, crooked or broken, name tools and ask the building's staff for a repair.",
    "icon": "🔨",
    "lead": {
     "en": "How hard can one shelf be? You have a hammer, a ruler, a video you half watched, and a landlord who must never find out.",
@@ -694,8 +694,8 @@
   },
   {
    "id": "2b",
-   "en": "Kitchen Disasters",
-   "zh": "厨房里的麻烦",
+   "en": "Explain a kitchen accident",
+   "zh": "说说厨房里出的事", "goal": "Say what fell, broke, spilt or burnt, and warn someone before it happens again.",
    "icon": "🍳",
    "lead": {
     "en": "The microwave has died, the pan is smoking, and something in the fridge has begun to smell. Your guests are parking the car.",
@@ -927,8 +927,8 @@
   },
   {
    "id": "3a",
-   "en": "Chores, Pets, Balloons",
-   "zh": "家务和宠物",
+   "en": "Share chores and look after a pet",
+   "zh": "做家务，照顾宠物", "goal": "Divide the housework, talk about everyday things you use up, and say where the cat is hiding.",
    "icon": "🧹",
    "lead": {
     "en": "You promised to spend Saturday cleaning. So far you've watered one plant, found an old toy, and lost the cat behind a balloon.",
@@ -1156,8 +1156,8 @@
   },
   {
    "id": "3b",
-   "en": "Slow Summer Evenings",
-   "zh": "夏天的晚上",
+   "en": "Describe a quiet evening at home",
+   "zh": "说说在家的晚上", "goal": "Describe an evening in, say what is locked or put away, and put a plan off to another day.",
    "icon": "🪭",
    "lead": {
     "en": "It's too hot to think. The old men downstairs have given you a fan, half an orange and a great deal of advice about guesthouses.",

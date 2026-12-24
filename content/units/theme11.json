@@ -3,8 +3,8 @@
  "units": [
   {
    "id": "1a",
-   "en": "Old Machines",
-   "zh": "旧电脑，新程序",
+   "en": "Describe hardware and what you do with it",
+   "zh": "说电脑和设备", "goal": "Name the parts of a computer, say what needs replacing and what work you do.",
    "icon": "🖥️",
    "lead": {
     "en": "Your laptop has a cracked screen, three missing keys and a fan like a helicopter. The repair man looks at it, then very gently at you.",
@@ -230,8 +230,8 @@
   },
   {
    "id": "1b",
-   "en": "Our First App",
-   "zh": "第一个用户",
+   "en": "Set up and use an app",
+   "zh": "下载和使用软件", "goal": "Download, register, log in, scan a code and explain what an app's functions do.",
    "icon": "📱",
    "lead": {
     "en": "You once said you were \"good with computers\". Now you are building an app, and your first tester is Grandma, who is holding the phone upside down.",
@@ -458,8 +458,8 @@
   },
   {
    "id": "2a",
-   "en": "We're Live",
-   "zh": "我们直播了",
+   "en": "Sell and serve online",
+   "zh": "在网上卖东西", "goal": "Talk about live selling, customers, credit and getting connected.",
    "icon": "🎥",
    "lead": {
     "en": "You are going live for the first time. The tea is hot, the camera is on, and four people are watching. One of them is your mum.",
@@ -686,8 +686,8 @@
   },
   {
    "id": "2b",
-   "en": "Word Gets Out",
-   "zh": "消息传开了",
+   "en": "Search, share and delete",
+   "zh": "搜索、分享、删除", "goal": "Search, browse, upload, share and delete, and say what happens once something spreads.",
    "icon": "📢",
    "lead": {
     "en": "You have two hours of video of a kettle, and nobody will watch two hours of kettle. Meanwhile, someone online is telling the world that your tea is terrible.",
@@ -914,8 +914,8 @@
   },
   {
    "id": "3a",
-   "en": "Meet the Press",
-   "zh": "记者来了",
+   "en": "Give or follow an interview",
+   "zh": "接受采访，看报道", "goal": "Follow a news interview and say what was reported, by whom and how reliable it is.",
    "icon": "🎤",
    "lead": {
     "en": "A television crew is at your door and would like to film your kitchen. Now. You are in your slippers, and last night's pan is still in the sink.",
@@ -1142,8 +1142,8 @@
   },
   {
    "id": "3b",
-   "en": "The Long View",
-   "zh": "长远的打算",
+   "en": "Talk about the long term",
+   "zh": "谈长远的打算", "goal": "Compare short term and long term, and talk about inventions and the future.",
    "icon": "🤖",
    "lead": {
     "en": "Your uncle has bought a tea-making robot. He says it will run the family business for the next hundred years. So far, it has poured tea over the cat.",

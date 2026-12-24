@@ -1,5 +1,5 @@
 {"theme":13,"units":[
-{"id":"1a","en":"Maps and Monkeys","zh":"看地图，看动物","icon":"🗺️",
+{"id":"1a","en":"Describe landscape and animals","zh":"说地理和动物", "goal": "Describe mountains, rivers and deserts with their size, and name common animals.","icon":"🗺️",
 "lead":{"en":"You have planned the perfect weekend: mountains first, zoo second. You are holding the map upside down, and something with a tail is holding your lunch.","b":"mountain","o":"🗺️ 13 62 22 180; 😱 42 92 40; 🐒 80 88 34; 🥪 64 72 15 -10"},
 "pics":[
 [{"b":"park","o":"🐱 42 90 46; 🗺️ 74 92 28 8; 🐟 80 40 18 -10","s":"小猫 带 着 地图 去 找 湖 。","e":"The kitten sets off with a map to find a lake.","hint":"Map in paw, off to find a lake"},
@@ -32,7 +32,7 @@
 {"s":"笑 着 笑 着 ， 周岚 看 了 一 眼 远处 的 山顶 ， 忽然 不 说话 了 。 林晓雨 想 问 ， 车 已经 开 了 。","e":"Then, mid-laugh, Zhou Lan glanced at the distant mountaintop and suddenly went quiet. Lin Xiaoyu wanted to ask why, but the car was already moving."}],
 "qs":[{"q":"林晓雨为什么去云南？","o":["去看动物","去看春茶","去学地理"],"a":1},{"q":"林晓雨的面包去哪儿了？","o":["掉进河里了","周岚吃了","被猴子拿走了"],"a":2},{"q":"看到山顶以后，周岚怎么了？","o":["忽然不说话了","笑得更大声了","想下车走路"],"a":0}]}},
 
-{"id":"1b","en":"How Things Grow","zh":"花园和土地","icon":"🌱",
+{"id":"1b","en":"Talk about plants and farming","zh":"说植物和种地", "goal": "Talk about insects, flowers, planting, soil and how much a field yields.","icon":"🌱",
 "lead":{"en":"Your grandfather has trusted you with his garden for one week. He left three pages of instructions. The caterpillars have eaten page two.","b":"park","o":"🌹 14 82 28; 😰 46 92 42; 🐛 80 92 24; 📄 82 72 18 12; 🐛 18 95 18"},
 "pics":[
 [{"b":"street","o":"👨 38 92 46; 🌹 70 84 32 12; 💕 82 36 18","s":"他 买 了 一 朵 玫瑰 送 女朋友 。","e":"He bought a rose for his girlfriend.","hint":"He bought one flower for his girlfriend"},
@@ -65,7 +65,7 @@
 {"s":"林晓雨 看 了 很 久 ： “ 明天 ， 我 想 自己 上去 。 ”","e":"Lin Xiaoyu looked at it for a long time. 'Tomorrow,' she said, 'I want to go up there by myself.'"}],
 "qs":[{"q":"这里的茶为什么产量不高？","o":["因为不用农药，虫子多","因为没有雨水","因为没有人喜欢喝茶"],"a":0},{"q":"周岚的父亲住在哪儿？","o":["北京","河边","山顶"],"a":2},{"q":"明天林晓雨想做什么？","o":["回北京","自己上山","学做晚饭"],"a":1}]}},
 
-{"id":"2a","en":"Wild Weather","zh":"天气和地震","icon":"☔",
+{"id":"2a","en":"Understand a forecast and a disaster report","zh":"看天气预报和灾害新闻", "goal": "Understand a weather forecast and a report on what caused damage and how to avoid it.","icon":"☔",
 "lead":{"en":"The forecast said sunshine, so you wore sandals. Now it is pouring, the floor is trembling, and you are sharing the space under your desk with a colleague and their noodles.","b":"office","o":"🌧️ 82 40 28; 😱 32 92 42; 🍜 62 95 20; 😅 84 92 30; 🩴 10 97 14"},
 "pics":[
 [{"b":"snow","o":"📺 74 80 38; ⛄ 32 90 48","s":"天气 预报 说 这里 要 升温 了 。","e":"The weather forecast says it's about to warm up here.","hint":"Bad news from the TV: warmer weather coming"},
@@ -98,7 +98,7 @@
 {"s":"忽然 ， 身后 传 来 巨大 的 响声 ， 地面 也 动 了 一下 。 “ 地震 了 吗 ？ ” 她 慢慢 地 转 过 头 ……","e":"Suddenly there was an enormous noise behind her, and the ground shook. 'Is it an earthquake?' Slowly, she turned her head..."}],
 "qs":[{"q":"周岚为什么让林晓雨改天再去？","o":["因为下午有暴雨","因为山上有地震","因为没有面包了"],"a":0},{"q":"十点以后，山上怎么了？","o":["猴子来了","起雾了，下大雨了","天气更热了"],"a":1},{"q":"最后，林晓雨听到了什么？","o":["有人在唱歌","周岚叫她的名字","身后巨大的响声"],"a":2}]}},
 
-{"id":"2b","en":"Into the Wild","zh":"户外的一天","icon":"🛶",
+{"id":"2b","en":"Describe an outdoor trip","zh":"说户外活动", "goal": "Describe a path, rocks, water and light, and how things slowly change or vanish.","icon":"🛶",
 "lead":{"en":"'A gentle walk, then a little rowing,' you told your friends. One of them is now stuck in a cave, the boat is full of sand, and everybody is looking at you.","b":"mountain","o":"🪨 12 82 28; 😤 28 90 26; 🛶 76 94 38; 😅 52 94 40; 😭 86 74 22"},
 "pics":[
 [{"b":"night","o":"🪨 14 84 34; 🪨 88 84 32; 😀 46 92 40; 🔦 70 84 20 -20","s":"这个 洞 里 的 光线 太 暗 了 。","e":"The light in this cave is too dim.","hint":"Can't see a thing in this cave!"},
@@ -131,7 +131,7 @@
 {"s":"门 开 了 。 一 位 头发 全 白 的 老人 看 着 她 湿 透 的 衣服 ， 只 说 了 一 句 ： “ 快 进来 。 ”","e":"The door opened. An old man with completely white hair looked at her soaking clothes and said just one thing: 'Come in, quickly.'"}],
 "qs":[{"q":"林晓雨为什么不能回去？","o":["她的鞋丢了","她不想回去","石头落在了路上"],"a":2},{"q":"她为什么离开了那个洞？","o":["水流进来了","里面有动物","雨停了"],"a":0},{"q":"谁给她开了门？","o":["周岚","一位白头发的老人","一个小孩子"],"a":1}]}},
 
-{"id":"3a","en":"Science at Home","zh":"生活中的科学","icon":"🧪",
+{"id":"3a","en":"Explain everyday science","zh":"说生活中的科学", "goal": "Say what something contains, where it comes from and why it is harmful or not.","icon":"🧪",
 "lead":{"en":"You only asked why tea is bitter. Your friend the scientist has put on goggles, lit something, and started the answer with the beginning of humankind.","b":"school","o":"👩‍🔬 32 90 44; 🔥 60 82 18; 🫖 60 95 22; 😴 84 92 30"},
 "pics":[
 [{"b":"school","o":"🧪 84 78 26 10; 👨‍🔬 38 90 46; 🍳 68 92 28","s":"化学 老师 在 实验室 里 做 饭 。","e":"The chemistry teacher is cooking in the lab.","hint":"The chemistry teacher makes dinner at work"},
@@ -164,7 +164,7 @@
 {"s":"可是 ， 她 的 心 跳 得 很 快 。 她 慢慢 地 放 下 了 杯子 。","e":"But her heart was beating fast. Slowly, she put down her cup."}],
 "qs":[{"q":"老人的茶怎么样？","o":["没有味道","姜特别多","已经凉了"],"a":1},{"q":"老人觉得雨什么时候会停？","o":["明天早上","下个星期","天黑以前"],"a":2},{"q":"林晓雨的心为什么跳得很快？","o":["桌上的茶壶和姥姥的一样","她喝了太多咖啡","老人生气了"],"a":0}]}},
 
-{"id":"3b","en":"Good Habits, Good Design","zh":"规律和设计","icon":"🖱️",
+{"id":"3b","en":"Describe how things change step by step","zh":"说变化和规律", "goal": "Describe a gradual change, a regular pattern and what an object looks and measures like.","icon":"🖱️",
 "lead":{"en":"Your doctor wants you in bed by ten. Your boss wants a wooden computer mouse by nine. Your body would like a word with both of them.","b":"office","o":"⏰ 14 78 24; 😫 42 92 44; 🪵 72 94 28; 🖱️ 84 74 17 12"},
 "pics":[
 [{"b":"night","o":"⏰ 16 84 24; 🥴 48 92 44; 💻 78 94 32","s":"他 的 睡觉 时间 没有 规律 。","e":"His sleeping hours have no regular pattern.","hint":"His bedtimes follow no pattern"},

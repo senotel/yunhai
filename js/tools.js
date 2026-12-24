@@ -99,18 +99,19 @@ function speakPage() {
       stop(); b.disabled = true; $('span', b).textContent = 'Listening…'; res.innerHTML = '';
       const want = [...text].filter(c => !isPunct(c)), t = run;
       try {
-        const alts = await listen(); if (t !== run || !b.isConnected) return;
+        // some browsers offer speech recognition and then never answer: give up after a while and say so
+        const alts = await Promise.race([listen(), new Promise((_, no) => setTimeout(() => no('silent'), 12000))]); if (t !== run || !b.isConnected) return;
         const best = alts.map(h => [heard(want, [...h].filter(c => !isPunct(c))), h]).sort((a, z) => z[0].size - a[0].size)[0], all = best[0].size === want.length;
         chime(all ? 'yes' : 'tap');
         res.innerHTML = `<p class="theard" lang="zh-CN">${want.map((c, i) => `<i class="${best[0].has(i) ? 'ok' : 'miss'}">${esc(c)}</i>`).join('')}</p><p>${all ? 'Every character was recognised.' : `Recognised ${best[0].size} of ${want.length}. It heard “<span lang="zh-CN">${esc(best[1])}</span>”.`} Tones are not judged.</p>`;
-      } catch (err) { if (t !== run || !b.isConnected) return; res.innerHTML = `<p>${err === 'not-allowed' || err === 'service-not-allowed' ? 'The microphone is not allowed for this site.' : err === 'network' ? 'Speech recognition needs a connection and did not get one.' : 'Nothing was heard. Try again, a little closer to the microphone.'}</p>`; }
+      } catch (err) { if (t !== run || !b.isConnected) return; res.innerHTML = `<p>${err === 'not-allowed' || err === 'service-not-allowed' ? 'The microphone is not allowed for this site.' : err === 'network' ? 'Speech recognition needs a connection and did not get one.' : err === 'silent' ? 'Speech recognition did not answer. In this browser it may not work at all. Use Record yourself and your ear.' : 'Nothing was heard. Try again, a little closer to the microphone.'}</p>`; }
       if (b.isConnected) { b.disabled = false; $('span', b).textContent = 'Check what is heard'; }
     }
   };
 }
 
 /* ---------- listening ---------- */
-const GAPS = [['short', 'Short'], ['same', 'Time to repeat'], ['long', 'Long']];
+const GAPS = [['short', 'Short'], ['same', 'Repeat'], ['long', 'Long']];
 const wait = ms => new Promise(r => setTimeout(r, ms));
 function listenPage() {
   if (!pool().length) return page('tlisten', 'Listening', empty('The sentences of your lessons come here once you have met their words.'));
@@ -119,7 +120,7 @@ function listenPage() {
       <div class="tctl"><button class="round tpv" aria-label="Previous sentence">${icon('prev')}</button><button class="round big tgo" aria-label="Play">${icon('play')}</button><button class="round tnx" aria-label="Next sentence">${icon('next')}</button></div>
       <div class="bar"><i></i></div></section>
     <h3>Speed</h3>${seg('Speed', 'tspeed', SPEEDS.map(v => [v, `<span class="num">${v}×</span>`]), nearSpeed())}
-    <h3>Gap after each sentence</h3>${seg('Gap after each sentence', 'tgap', GAPS, ui.gap)}
+    <h3>Gap to say it yourself</h3>${seg('Gap after each sentence', 'tgap', GAPS, ui.gap)}
     <ul class="nodes fxrow"><li><button class="tshow" role="switch" aria-checked="${ui.show}"><span><b>Show the text</b><small>Off trains the ear. A tap on the card shows one sentence.</small></span><i class="switch"></i></button></li></ul>
     <h3>Quiz by ear</h3><section class="card tquiz"><p>Hear a sentence, choose what it means. Eight questions, nothing is recorded.</p><button class="btn main small tq">Start</button></section>
     <p class="fine tfoot">Playback stops when the screen locks or the page is hidden: browsers do not let a web page keep speaking in the background.</p>`);
@@ -210,7 +211,7 @@ async function chinaPage(id) {
     <p class="fine tfoot">Checked ${GBd(g.checked)}. Entry, payment and phone rules change often: where an item says so, read the official source before you book. This is a guide, not legal advice.</p>`; return; }
   const i = g.sections.indexOf(s), nx = g.sections[i + 1];
   $('.none').outerHTML = `<h2 class="ttitle">${esc(s.t)}</h2><p class="tlead">${esc(s.lead)}</p>
-    <div class="titems">${s.items.map(it => `<section class="card"><h3>${esc(it.h)}</h3><p>${esc(it.p)}</p>${it.often ? `<p class="toften">${icon('clock')}Changes often. Check before you book.</p>` : ''}</section>`).join('')}</div>
+    <div class="titems">${s.items.map(it => `<section class="card"><h3>${esc(it.h)}</h3><p>${esc(it.p)}</p>${it.often || it.checked ? `<p class="toften">${icon('clock')}${it.checked ? `Checked ${GBd(it.checked)}. ` : ''}${it.often ? 'Changes often. Check before you book.' : ''}</p>` : ''}</section>`).join('')}</div>
     ${s.say?.length ? `<h3>Useful to say</h3><div class="card tsays">${s.say.map(x => { const o = sent(x); return `<div class="tp"><div>${line(o, { mark: -1 })}<p class="en">${esc(o.e)}</p></div>${say(plain(o))}</div>`; }).join('')}</div><p class="fine">These sentences are said by your device’s own Chinese voice, if it has one. They are not recordings.</p>` : ''}
     ${nx ? `<a class="btn soft wide tnextsec" href="#tools.china.${nx.id}">Next: ${esc(nx.t)}${icon('right')}</a>` : ''}
     <p class="fine tfoot">Checked ${GBd(g.checked)}.</p>`;

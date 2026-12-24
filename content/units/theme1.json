@@ -3,8 +3,8 @@
  "units": [
   {
    "id": "1a",
-   "en": "Grandma and the Wedding",
-   "zh": "姥姥和婚礼",
+   "en": "Greet family at a wedding",
+   "zh": "看望亲人，参加婚礼", "goal": "Name your mother's side of the family, welcome someone warmly and congratulate a couple at their wedding.",
    "icon": "💒",
    "lead": {
     "en": "Grandma has been waiting at the door since breakfast, and tomorrow the whole family is coming to a wedding. Forty relatives will want to shake your hand, and you can name three of them.",
@@ -232,8 +232,8 @@
   },
   {
    "id": "1b",
-   "en": "Polite to Strangers",
-   "zh": "您贵姓？",
+   "en": "Address strangers politely",
+   "zh": "怎么称呼别人", "goal": "Address older people and strangers politely, ask someone's name and ask around for information.",
    "icon": "🪪",
    "lead": {
     "en": "You're collecting a parcel for your neighbour, and the queue is full of people to be polite to. Is she a Miss, a Mrs or an aunty? Choose carefully: she's holding your parcel.",
@@ -465,8 +465,8 @@
   },
   {
    "id": "2a",
-   "en": "Love and Quarrels",
-   "zh": "恋爱和吵架",
+   "en": "Talk about a relationship and a quarrel",
+   "zh": "谈恋爱，说吵架", "goal": "Describe how a couple gets along, say who complained or blamed whom, and say what you can no longer put up with.",
    "icon": "🌹",
    "lead": {
     "en": "Your flatmate has a new boyfriend, and the couple next door have a new argument. The wall between you is very thin, so you're following both stories.",
@@ -698,8 +698,8 @@
   },
   {
    "id": "2b",
-   "en": "Broken Hearts, Safe Secrets",
-   "zh": "失恋和秘密",
+   "en": "Comfort a friend and keep a secret",
+   "zh": "安慰朋友，保守秘密", "goal": "Comfort someone after a break-up, give gentle advice and say what must stay private.",
    "icon": "💔",
    "lead": {
     "en": "Your best friend has been dumped and is crying into the hotpot. She has also just told you an enormous secret, and your phone won't stop buzzing.",
@@ -927,8 +927,8 @@
   },
   {
    "id": "3a",
-   "en": "All Grown Up",
-   "zh": "孩子长大了",
+   "en": "Talk about growing up and saying goodbye",
+   "zh": "说成长，说告别", "goal": "Talk about growing up, what parents and children owe each other, and say goodbye to someone you respect.",
    "icon": "🧳",
    "lead": {
     "en": "Your son turned eighteen this morning and is leaving for university this afternoon. You are perfectly calm. You are also hiding thirty eggs in his suitcase.",
@@ -1156,8 +1156,8 @@
   },
   {
    "id": "3b",
-   "en": "Partners and Surprises",
-   "zh": "伙伴和惊喜",
+   "en": "Praise, trust and ask a favour",
+   "zh": "称赞别人，请人帮忙", "goal": "Praise someone sincerely, say you trust them, ask a favour and say you did something in person.",
    "icon": "🎁",
    "lead": {
     "en": "You and your best friend have opened a bakery. Today's order is a surprise birthday cake, and it has only now come up that neither of you can bake.",

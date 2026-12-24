@@ -10,7 +10,7 @@ Ratings: **strong** (several large studies or a meta-analysis agree), **moderate
 
 1. **The official HSK 3.0 word list has no teaching order.** Inside level 5 it is sorted by pinyin. No official level 5 textbook was on sale when this was checked. So the course follows real situations, as the owner decided, and keeps the official list as the contract: exactly those 1,600 words, each new once.
 2. **Alphabetical order would be the worst order available.** In the official order, 749 of 1,599 neighbouring words share their first character, and 282 of 320 five-word lessons would hold at least one pair sharing a character. Lists of look-alike words lower scores and raise mix-ups (moderate evidence).
-3. **Grouping by situation is right; grouping near-twins in one sitting is not.** The present course puts 姥姥, 姥爷, 外公 and 外婆 in one lesson. The new plan keeps them in one chapter but in different stops, and contrasts them only after each has been recalled on two days.
+3. **Grouping by situation is right; grouping near-twins in one sitting is not.** The present course puts 姥姥, 姥爷, 外公 and 外婆 in one lesson. The new plan keeps them in one chapter but in different stops (姥姥 with 外公, then 姥爷 with 外婆), and contrasts them only after each has been recalled on two days.
 4. **A new word must be unmistakable the first time.** A plain English meaning at first sight beats guessing from context, and marking the word in its sentence reliably pulls the eye to it. Every sentence that carries a new word marks it and shows its meaning for this sentence.
 5. **Four new words a stop, about sixteen a chapter, is a sound size.** No study gives a best number. What matters is spacing and the review load that follows: at 90% retention, each new word costs about six reviews in its first year.
 6. **Short sessions are right, but for spacing and for showing up, not because short is magic.** The evidence favours often over long. Stops stay at 2 to 4 minutes; nothing shorter is claimed to teach better.
@@ -45,7 +45,7 @@ What it changes: (a) the new word is marked (`.tok.mark`) in every sentence wher
 
 Rating: weak for any exact number; strong that load, not set size, is the constraint.
 
-What it changes: 4 or 5 new words in a new-word stop; four such stops a chapter; a suggested pace of one or two new-word stops a day (4 to 10 new words), with the path saying so. At 8 new words a day the 1,600 take 200 days; at 4, a little over a year. The app states this plainly in the plan page and lets the learner pick the pace.
+What it changes: 4 or 5 new words in a new-word stop; four such stops a chapter; a suggested pace counted in sittings of three stops (about 9 minutes), four of every six sittings holding one new-word stop. One sitting a day is about 3 new words a day and 19 months; two is about 9 and a half months; three is about 6 and a half. The app states this plainly on the plan page and lets the learner pick the pace.
 
 ### 2.3 Words that look, sound or mean alike
 
@@ -56,7 +56,7 @@ What it changes: 4 or 5 new words in a new-word stop; four such stops a chapter;
 
 Rating: moderate for harm from look-alikes in one sitting; contested for related meanings; none found for alphabetical order as such.
 
-What it changes: a hard rule, checked by the plan's test. Two words that share a character, or have the same toneless pinyin, or overlap in English meaning are never new in the same stop. Where a chapter needs both (north and south words for grandma), they sit in different halves of the chapter, a night apart if the learner follows the suggested pace. They are set against each other only in the Teacher talk and the pit stop's matching round, and only once each has been recalled on two separate days. This is the present code's `twin` rule, now applied to the word plan and not only to wrong answers.
+What it changes: a hard rule, checked by the plan's test. Two words that share a character, or have the same toneless pinyin, or overlap in English meaning are never new in the same stop. Where a chapter needs both (north and south words for grandma), they sit in different new-word stops, which fall in different sittings. They are set against each other only in the Teacher talk and the pit stop's matching round, and only once each has been recalled on two separate days. This is the present code's `twin` rule, now applied to the word plan and not only to wrong answers.
 
 ### 2.4 Number of meetings, and where they come from
 
@@ -158,7 +158,7 @@ The test for any hook: would the learner thank us for it a month later, and does
 
 Rating: moderate.
 
-What it changes: small real choices, few of them: the pace (4, 8 or 12 new words a day), which voice reads, whether to do the Characters stop now or later, which of two side stories to open. The order of chapters is not a choice: later stories rely on earlier words.
+What it changes: small real choices, few of them: the pace (one, two or three sittings a day), which voice reads, whether to do the Characters stop now or later, which of two side stories to open. The order of chapters is not a choice: later stories rely on earlier words.
 
 ### 3.7 Social proof
 
@@ -181,11 +181,11 @@ Rating: moderate, mostly from shopping and loyalty studies, not from learning.
 
 What it changes:
 
-1. **The path shows one chapter.** Six to eight things to do, about 45 minutes in all. Other chapters are a list of names with medals, one tap away, not a road stretching out of sight.
+1. **The path shows one chapter.** Three stops at a time, about 9 minutes; the chapter is six such sittings, a little under an hour in all. Other chapters are a list of names with medals, one tap away, not a road stretching out of sight.
 2. **Every level of the course has a near end.** Stop (3 minutes), chapter (about 16 words, one thing you can now do), unit (six chapters, about 100 words, a named part of life), course (16 units). There is always an end within a few minutes and another within a week.
 3. **An honest head start.** A learner who finished HSK 4 knows 2,000 of the 3,600 words up to level 5. The course ring starts at 2,000 of 3,600 with the reason stated: "You already know 2,000 of the 3,600 words up to level 5." That is true, and it is the reason the research says a head start needs.
 4. **Count what is done while it is the smaller number, what is left once that is smaller.** Before halfway: "312 words kept". After halfway: "480 words to go". Both numbers are always in the plan page.
-5. **Say the real size once, with a real plan.** On the plan page: 1,600 words, 96 chapters, about 80 hours of stops plus reviews, and what that means at the chosen pace ("at 8 words a day you finish in late July"). Nothing is hidden; it is just not the first thing on screen every day.
+5. **Say the real size once, with a real plan.** On the plan page: 1,600 words, 96 chapters, about 84 hours of stops plus reviews, and what that means at the chosen pace ("at two sittings a day you finish in early October"). Nothing is hidden; it is just not the first thing on screen every day.
 6. **No fake shortness.** No chapter is called short that is not; no percentage is rounded up; a unit is not marked done while its reviews are untouched (it shows "learned" and, later, "kept").
 
 ## 5. Writing: how much real handwriting, for whom, and where
@@ -200,7 +200,7 @@ So the plan is a fixed, small share, spent where it pays:
 
 | Where | What | How much |
 |---|---|---|
-| Characters stop, **every chapter** (the owner's favourite, kept as it is and extended from unit 3 back to unit 1) | Four characters: how each is built, its parts, its relatives, then written by hand with stroke guidance fading over three tries | About 3 minutes; 4 characters a chapter, 384 in all, covering the handwriting list first |
+| Characters stop, **every chapter** (the owner's favourite, kept as it is and added to the chapters that lack it) | Four characters: how each is built, its parts, its relatives, then written by hand with stroke guidance fading over three tries | About 3 minutes; 4 characters a chapter, 384 in all, covering the handwriting list first |
 | Each new-word stop | One word written whole by hand, last item of the stop, a word with a character new to the learner | 1 item of about 14 |
 | Writing stop (p3) | Half typing by pinyin into a sentence (sound to shape), half handwriting whole words from meaning with no model (shape from memory) | 5 or 6 handwritten words of about 14 items |
 | Pit stops | One handwritten word that was missed before | 1 item |

@@ -1,5 +1,5 @@
 {"theme":10,"units":[
-{"id":"1a","en":"Say It Again","zh":"再念一遍","icon":"🎙️",
+{"id":"1a","en":"Talk about pronunciation and words","zh":"说发音和词语", "goal": "Talk about pinyin, pronunciation and usage, and ask someone to say it again.","icon":"🎙️",
 "lead":{"en":"It is your turn to read aloud, and the word on the board is “tea”. You take a deep breath, smile, and proudly announce: “Insert!”","b":"school","o":"🧑‍🏫 24 88 38; 🍵 52 46 18; 😬 78 90 40"},
 "pics":[
 [{"b":"school","o":"🧑‍🏫 26 88 40; 🔤 56 46 22; 🦜 76 90 40","s":"鹦鹉 跟着 老师 念 拼音 。","e":"The parrot reads pinyin aloud after the teacher.","hint":"Parrot reads pinyin after the teacher"},
@@ -24,7 +24,7 @@
 {"s":"大家 都 笑 了 。 小女孩儿 没 笑 ， 她 看着 那 个 大大 的 “ 静 ” 字 ， 脸 一下子 红 了 。","e":"Everybody laughs. The little girl does not. She stares at that enormous 静, and her face goes bright red."}],
 "qs":[{"q":"九点的时候，来了几个人？","o":["二十个","三个","一个也没有"],"a":1},{"q":"姥姥教大家做什么？","o":["安静地倒茶","写自己的名字","背难的词汇"],"a":0},{"q":"小女孩儿为什么念错了？","o":["她没听见问题","马克写得太小","她只认识字的左边"],"a":2}]}},
 
-{"id":"1b","en":"Class Is Open","zh":"开课啦","icon":"📚",
+{"id":"1b","en":"Talk about courses and lectures","zh":"说课程和讲座", "goal": "Talk about textbooks, stages of a course, lectures and who spoke.","icon":"📚",
 "lead":{"en":"You wanted a book for beginners. The shop assistant kindly found you one. Your classmates are all four years old, and they are ahead of you.","b":"school","o":"👧 18 88 27; 👦 82 88 27; 😅 50 92 44; 📕 50 97 16"},
 "pics":[
 [{"b":"school","o":"🏫 76 66 34; 🦖 38 90 54; 🎒 72 92 20","s":"小 恐龙 高兴 地 去 上 幼儿园 。","e":"The little dinosaur happily goes to kindergarten.","hint":"Little dinosaur happily goes to kindergarten"},
@@ -48,7 +48,7 @@
 {"s":"第二天 ， 她 打开 手机 ， 吓 了 一 跳 ： 报名 的 人 超过 了 一百 个 ！ “ 快 ， 补充 教材 ！ ” 她 大声 喊 。","e":"The next day she opens her phone and gets a shock: more than a hundred people have signed up! “Quick, we need more textbooks!” she shouts."}],
 "qs":[{"q":"马克怎么帮助小女孩儿？","o":["给她一杯茶","让她先回家","在旁边写上拼音"],"a":2},{"q":"妈妈说，女儿今天怎么样？","o":["坐了一个小时","写了一百个字","一直想回家"],"a":0},{"q":"第二天，晓雨为什么吓了一跳？","o":["手机坏了","很多人报名了","教材不见了"],"a":1}]}},
 
-{"id":"2a","en":"Four Credits Short","zh":"还差四个学分","icon":"📋",
+{"id":"2a","en":"Handle credits, grades and a survey","zh":"说学分、成绩和调查", "goal": "Talk about credits, admission and passing, and report what a survey shows.","icon":"📋",
 "lead":{"en":"You need four more credits and three hundred finished questionnaires. So far you have eleven, and one was filled in by a cat.","b":"school","o":"📋 76 88 34; 😫 34 90 46; 🐾 77 74 12; 🐈 88 95 20"},
 "pics":[
 [{"b":"school","o":"🏫 76 66 36; 🐶 34 90 46; 🎒 64 92 20","s":"小狗 来 大学 咨询 报名 的 事 。","e":"The puppy came to the university to ask about enrolling.","hint":"Puppy asks university about signing up"},
@@ -72,7 +72,7 @@
 {"s":"“ 这 能 表明 什么 ？ ” 马克 着急 地 说 。 他 看着 电脑 上 的 四 个 字 ， 又 看着 问卷 上 的 四 个 字 ， 真 想 哭 。","e":"“What does that prove?” Mark says anxiously. He looks at the four characters on his computer, then at the four on the questionnaires, and feels like crying."}],
 "qs":[{"q":"马克还差几个学分？","o":["一个","四个","五个"],"a":1},{"q":"王大爷为什么填了五张问卷？","o":["他觉得自己来得多","他写错了四次","他想帮晓雨"],"a":0},{"q":"大多数客人的回答是什么？","o":["茶很便宜","离家很近","喜欢这里"],"a":2}]}},
 
-{"id":"2b","en":"Press Record","zh":"按下录音键","icon":"⌨️",
+{"id":"2b","en":"Plan and revise a piece of writing","zh":"写文章，改文章", "goal": "Talk about a title, background, analysis and revision, and about recording an interview.","icon":"⌨️",
 "lead":{"en":"Your thesis is late, your title is far too big, and your best witness is Granny, who is talking into the wrong end of the phone.","b":"room","o":"👵 30 88 44; 📱 54 70 17 180; 😅 82 90 34"},
 "pics":[
 [{"b":"school","o":"📄 74 88 34; 🐨 34 90 46; 🛏️ 74 74 18","s":"考拉 的 论文 题目 是 睡觉 。","e":"The koala's thesis topic is sleeping.","hint":"Koala's thesis topic is sleeping"},
@@ -96,7 +96,7 @@
 {"s":"“ 需要 修改 的 地方 不少 ， ” 老师 说 ， “ 可是 看完 以后 ， 我 真 想 去 那 家 茶馆 坐坐 。 ”","e":"“There's quite a lot to revise,” says the teacher. “But after reading it, I really want to go and sit in that teahouse.”"}],
 "qs":[{"q":"姥姥为什么知道王大爷喝什么？","o":["他每天都来","他写在问卷上了","他打电话说过"],"a":0},{"q":"马克明白了，他的论文缺什么？","o":["数字","题目","细节"],"a":2},{"q":"老师看完论文以后想做什么？","o":["写一个故事","去茶馆坐坐","给姥姥打电话"],"a":1}]}},
 
-{"id":"3a","en":"On the Top Shelf","zh":"书架最上面","icon":"🪜",
+{"id":"3a","en":"Talk about tests and books","zh":"说考试和图书", "goal": "Talk about tests, levels and how hard something is, and about publishing.","icon":"🪜",
 "lead":{"en":"Tomorrow there is a test with no marks, which somehow makes it worse. To calm down, you offer to dust a bookshelf that nobody has touched since 1978.","b":"room","o":"📚 74 88 36; 🤧 34 90 44; 🕸️ 84 42 22"},
 "pics":[
 [{"b":"hospital","o":"🧑‍⚕️ 24 88 40; 🔨 48 66 18; 🦥 77 90 44","s":"医生 正在 测试 树懒 的 反应 。","e":"The doctor is testing the sloth's reactions.","hint":"Doctor is testing the sloth's reactions"},
@@ -121,7 +121,7 @@
 {"s":"这时 ， 他 看见 纸 的 最后 还有 两 个 字 ： 周明 。","e":"Then he sees two more characters at the bottom of the page: Zhou Ming."}],
 "qs":[{"q":"那本旧书在哪儿？","o":["在椅子下面","在安娜的包里","在书架最上面"],"a":2},{"q":"什么东西从书里掉了出来？","o":["一张写着诗的纸","一片真的叶子","一张旧照片"],"a":0},{"q":"纸的最后写着什么？","o":["一个地址","一个人的名字","一个电话号码"],"a":1}]}},
 
-{"id":"3b","en":"Clear Wind, Bright Moon","zh":"清风明月","icon":"📜",
+{"id":"3b","en":"Express a deep thought or feeling","zh":"表达想法和感情", "goal": "Say what a text really expresses, describe a memory and a parting.","icon":"📜",
 "lead":{"en":"You have just read a poem of twenty characters about the moon. Everyone around you is crying. “It isn't about the moon,” they say.","b":"night","o":"🌕 80 40 26; 🤔 28 90 40; 😭 62 90 26; 😭 87 90 26"},
 "pics":[
 [{"b":"night","o":"🌕 76 48 34; 🐶 34 90 46; 📜 64 90 22 10; ❤️ 50 36 12","s":"狗 写 诗 表达 对 月亮 的 爱 。","e":"The dog writes a poem to express its love for the moon.","hint":"Dog's poem expresses love for the moon"},

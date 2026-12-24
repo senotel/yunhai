@@ -3,8 +3,8 @@
  "units": [
   {
    "id": "1a",
-   "en": "All Aboard",
-   "zh": "说走就走",
+   "en": "Plan a trip and take a long train",
+   "zh": "计划旅行，坐长途火车", "goal": "Plan a route, buy a return ticket, find your carriage and wish someone a good journey.",
    "icon": "🧳",
    "lead": {
     "en": "Your uncle has planned the family holiday himself: six cities, five days, four trains. You have been put in charge of the bags.",
@@ -236,8 +236,8 @@
   },
   {
    "id": "1b",
-   "en": "Cleared for Take-off",
-   "zh": "飞向远方",
+   "en": "Fly and get through arrivals",
+   "zh": "坐飞机，办手续", "goal": "Handle check-in, customs, forms and signatures, and talk about a stopover and jet lag.",
    "icon": "✈️",
    "lead": {
     "en": "Ten hours in the air, two films, one very small bread roll. Now somebody wants your signature, and you can't remember which country you are in.",
@@ -473,8 +473,8 @@
   },
   {
    "id": "2a",
-   "en": "Are We There Yet?",
-   "zh": "堵在路上",
+   "en": "Drive and deal with traffic",
+   "zh": "开车，说路上的情况", "goal": "Talk about driving, licences, jams and accidents, and say which way round to go.",
    "icon": "🚗",
    "lead": {
     "en": "Your friend passed the driving test yesterday. Today you are in the passenger seat, holding on to everything that can be held.",
@@ -706,8 +706,8 @@
   },
   {
    "id": "2b",
-   "en": "Hopelessly Lost",
-   "zh": "东南西北",
+   "en": "Ask the way and say where things are",
+   "zh": "问路，说位置", "goal": "Ask a passer-by the way, follow directions and say where a place lies in a town or region.",
    "icon": "🧭",
    "lead": {
     "en": "Your phone has one per cent of its battery left, and the map says you are standing in the middle of a lake. You are fairly sure you are not.",
@@ -939,8 +939,8 @@
   },
   {
    "id": "3a",
-   "en": "Return to Sender",
-   "zh": "信封里外",
+   "en": "Post a parcel and describe a scene",
+   "zh": "寄东西，说现场情况", "goal": "Send a parcel, ask about the cost and say who was present where something happened.",
    "icon": "📮",
    "lead": {
     "en": "You are posting a jar of chilli sauce to your brother in Canada. The clerk shakes it, smells it, and calls three colleagues over to look.",
@@ -1172,8 +1172,8 @@
   },
   {
    "id": "3b",
-   "en": "Onwards, Somehow",
-   "zh": "继续往前走",
+   "en": "Say what happened next and move on",
+   "zh": "说后来的事，继续往前", "goal": "Say where things stand, what you will do next and what skills you bring to it.",
    "icon": "🥾",
    "lead": {
     "en": "The summit is thirty minutes away, the fog is thicker than soup, and your guide has just asked you which way is up.",

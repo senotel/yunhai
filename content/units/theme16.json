@@ -3,8 +3,8 @@
  "units": [
   {
    "id": "1a",
-   "en": "To Speak or Not",
-   "zh": "讲还是不讲",
+   "en": "Open a topic and weigh a risk",
+   "zh": "提出话题，考虑风险", "goal": "Introduce a topic, look at it from an angle and weigh what could go wrong.",
    "icon": "🎤",
    "lead": {
     "en": "You have agreed to give a speech on Friday. You don't have a topic, or an opinion, or any idea why you said yes.",
@@ -235,8 +235,8 @@
   },
   {
    "id": "1b",
-   "en": "Win Them Over",
-   "zh": "说服大家",
+   "en": "Agree, disagree and persuade",
+   "zh": "同意、反对、说服", "goal": "Give reasons, admit or deny a point, and react when things turn out as expected or not.",
    "icon": "📣",
    "lead": {
     "en": "You want Friday off. Your boss wants a good reason. You have prepared three, and only one of them involves your neighbour's parrot.",
@@ -463,8 +463,8 @@
   },
   {
    "id": "2a",
-   "en": "Show Your Evidence",
-   "zh": "你有依据吗",
+   "en": "Back up a claim with evidence",
+   "zh": "用依据说话", "goal": "Draw a conclusion from evidence, and compare two things that look alike.",
    "icon": "🔍",
    "lead": {
     "en": "Your flatmate says that you finished the milk. You have a chart, two witnesses and a very strong theory about the cat.",
@@ -696,8 +696,8 @@
   },
   {
    "id": "2b",
-   "en": "Change of Heart",
-   "zh": "改变主意",
+   "en": "Change someone's mind, or your own",
+   "zh": "改变看法", "goal": "Say how you regard something, what a change really means and what follows from it.",
    "icon": "💡",
    "lead": {
     "en": "Your father has just found out what your job really is: you film cats for the internet. He has put his chopsticks down. He would like a word.",
@@ -924,8 +924,8 @@
   },
   {
    "id": "3a",
-   "en": "Hard Beginnings",
-   "zh": "万事开头难",
+   "en": "Tell how something hard began",
+   "zh": "讲开头的困难", "goal": "Tell the story of a hard start in formal, written-style Chinese.",
    "icon": "🌱",
    "lead": {
     "en": "You have moved to the mountains to grow tea. There is no road, no wifi and one very confident goat. Today is your first day.",
@@ -1147,8 +1147,8 @@
   },
   {
    "id": "3b",
-   "en": "All in All",
-   "zh": "总之",
+   "en": "Sum up and close a speech",
+   "zh": "总结和结束讲话", "goal": "Stress a point, sum up and end a talk well.",
    "icon": "🍵",
    "lead": {
     "en": "You are on stage in front of eight hundred people. They look friendly. The pigeon in the front row does not.",

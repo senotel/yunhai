@@ -1,5 +1,5 @@
 {"theme":9,"units":[
-{"id":"1a","en":"Open for Business","zh":"开门做生意","icon":"🧧",
+{"id":"1a","en":"Follow business news","zh":"看懂商业新闻", "goal": "Understand short formal news about openings, quarters and forecasts.","icon":"🧧",
 "lead":{"en":"You opened a tiny teahouse for a bit of fun. This morning there are forty people outside, and one teabag inside.","b":"teahouse","o":"😱 34 88 44; 🫖 72 88 26; 🍃 72 48 14 20"},
 "pics":[
 [{"b":"shop","o":"🎈 14 52 16 -8; 🎈 88 50 16 8; 🐼 48 90 48; 🥟 82 90 22","s":"熊猫 开 的 包子店 终于 开业 了 。","e":"The panda's bun shop has finally opened.","hint":"Opening day for the panda's bun shop"},
@@ -24,7 +24,7 @@
 {"s":"晓雨 慢慢 喝 了 一 口 。 经理 等 着 她 说 “ 好 ” ， 陈浩 也 看着 她 。 可是 ， 她 一 个 字 也 没 说 。","e":"Xiaoyu slowly takes a sip. The manager waits for her to say “good”, and Chen Hao is watching her too. But she does not say a word."}],
 "qs":[{"q":"晓雨打开柜子以后，为什么笑不出来了？","o":["柜子坏了","茶叶快没有了","杯子不见了"],"a":1},{"q":"陈浩觉得下个季度会怎么样？","o":["茶叶还会涨价","客人会变少","茶馆要关门"],"a":0},{"q":"喝了经理的茶以后，晓雨怎么了？","o":["说茶很香","马上买了很多","什么也没说"],"a":2}]}},
 
-{"id":"1b","en":"Bigger and Better","zh":"越做越大","icon":"📈",
+{"id":"1b","en":"Describe growth and trends","zh":"说增长和趋势", "goal": "Describe a trend with numbers: how much, how fast, at what level.","icon":"📈",
 "lead":{"en":"A TV reporter wants your expert view of the tea market. You have been drinking tea for three weeks, and you are holding the chart upside down.","b":"office","o":"📉 74 62 34 180; 😅 32 90 44; 🎤 56 92 24 -20"},
 "pics":[
 [{"b":"office","o":"🏢 78 66 34; 🐱 34 90 46; 💼 66 91 22","s":"猫 老板 想 扩大 公司 的 规模 。","e":"The cat boss wants to expand the company.","hint":"Cat boss wants a bigger company"},
@@ -48,7 +48,7 @@
 {"s":"桌上 只 留下 一 张 名片 ， 上面 写着 一 个 茶园 的 地址 。 晓雨 抬起 头 ： “ 陈浩 ， 我们 去 云南 ！ ”","e":"All that is left on the table is a business card with the address of a tea farm. Xiaoyu looks up. “Chen Hao, we're going to Yunnan!”"}],
 "qs":[{"q":"姥姥的原则是什么？","o":["只卖最贵的茶","只卖云南的茶","自己不爱喝的茶不卖"],"a":2},{"q":"角落里的茶为什么让晓雨愣住了？","o":["和姥姥那儿的茶味道一样","比开水还没有味道","一杯要一百块钱"],"a":0},{"q":"小桌子上留下了什么？","o":["一张机票","一张名片","一个进口的杯子"],"a":1}]}},
 
-{"id":"2a","en":"Up the Tea Hills","zh":"走进茶山","icon":"🍵",
+{"id":"2a","en":"Explain how something is made","zh":"说东西是怎么做的", "goal": "Say where a product comes from and how it is grown, processed and made.","icon":"🍵",
 "lead":{"en":"The bus has left you on a misty hillside in Yunnan. A farmer hands you a cup of tea so strong that it could carry your suitcase for you.","b":"mountain","o":"🧑‍🌾 28 88 40; 🍵 54 74 17; 😵 80 90 34"},
 "pics":[
 [{"b":"mountain","o":"🧑‍🌾 28 88 42; 🍵 68 90 40","s":"农民 泡 了 一 杯 很 浓 的 茶 。","e":"The farmer made a cup of very strong tea.","hint":"Farmer makes a very strong cup"},
@@ -73,7 +73,7 @@
 {"s":"“ 机器 造 得 出 茶饼 ， 造 不 出 这 个 味道 。 ” 身后 传来 一 个 女人 的 声音 。","e":"“A machine can make a tea cake, but it can't make this taste,” says a woman's voice behind them."}],
 "qs":[{"q":"晓雨为什么担心找错地方？","o":["司机不认识路","上次来云南迷了路","她没有带手机"],"a":1},{"q":"雾散了以后，他们看见了什么？","o":["一条大河","一家智能工厂","高大的茶树和农民"],"a":2},{"q":"老人们怎么制作茶饼？","o":["用手","用新机器","用开水"],"a":0}]}},
 
-{"id":"2b","en":"New Roads, New Ideas","zh":"新路和新办法","icon":"🔬",
+{"id":"2b","en":"Talk about research and development","zh":"谈科研和发展", "goal": "Talk about experts, new technology and what a region still lacks.","icon":"🔬",
 "lead":{"en":"A scientist has invented tea that brews in cold water, and you have been chosen to taste it. Behind you, the whole village is waiting for your face.","b":"hospital","o":"🧑‍🔬 27 90 42; 🧪 54 72 16 15; 😬 80 90 36"},
 "pics":[
 [{"b":"office","o":"🔬 76 90 34; 🐶 34 90 46; 👓 34 72 27","s":"小狗 在 一 家 科研 机构 上班 。","e":"The puppy works at a scientific research institute.","hint":"Puppy works at a research institute"},
@@ -98,7 +98,7 @@
 {"s":"女人 脸 上 的 笑 不见 了 。 她 手里 的 茶杯 一下子 掉 在 了 地上 。","e":"The smile vanishes from the woman's face. The teacup in her hand drops straight to the floor."}],
 "qs":[{"q":"专家来了，要先学什么？","o":["做饭","开车","采茶"],"a":2},{"q":"九十年代初，这里怎么样？","o":["交通不发达","有很多机器","来了很多客人"],"a":0},{"q":"女人的茶杯什么时候掉在了地上？","o":["喝到很烫的茶以后","听到“清风茶馆”以后","看见专家以后"],"a":1}]}},
 
-{"id":"3a","en":"A Team and a Box","zh":"小组和茶盒","icon":"📦",
+{"id":"3a","en":"Describe how an organisation is set up","zh":"说组织和结构", "goal": "Say what a group is made up of, how it was set up and how parts are combined.","icon":"📦",
 "lead":{"en":"Your new tea-buying team has three members and no plan. One of them has fallen asleep, and somebody still has to design the box by tonight.","b":"teahouse","o":"😴 22 88 32; 🤓 52 90 32; 📦 82 90 28; 🖍️ 80 56 14 20"},
 "pics":[
 [{"b":"stage","o":"🐱 20 88 30; 🐈‍⬛ 80 88 34; 😸 50 88 32; 🎸 34 94 20 20; 🥁 64 94 20","s":"三 只 猫 组成 了 一 个 乐队 。","e":"Three cats formed a band.","hint":"Three cats formed a band"},
@@ -122,7 +122,7 @@
 {"s":"周岚 没有 回答 。 她 看 了 晓雨 很 久 ， 好像 在 找 什么 。 桌上 的 茶 ， 慢慢 凉 了 。","e":"Zhou Lan does not answer. She looks at Xiaoyu for a long time, as if searching for something. On the table, the tea slowly goes cold."}],
 "qs":[{"q":"晓雨听到女人的名字，为什么心里一跳？","o":["因为她姓周","因为她认识陈浩","因为名字太长"],"a":0},{"q":"周岚把盒子上的牛看成了什么？","o":["小猫","茶树","小狗"],"a":2},{"q":"周岚为什么没同意和大公司合作？","o":["他们不付钱","他们只想赚钱","他们离得太远"],"a":1}]}},
 
-{"id":"3b","en":"Party A, Party B","zh":"甲方和乙方","icon":"🖋️",
+{"id":"3b","en":"Read the terms of a contract","zh":"看懂合同条款", "goal": "Follow the formal language of a contract: parties, periods and purposes.","icon":"🖋️",
 "lead":{"en":"You are about to sign your first contract in Chinese. The lawyer says you are Party A. You had brought balloons for a different kind of party.","b":"office","o":"🎈 14 52 18 -8; 🥳 32 90 42; 📄 62 90 26; 🧑‍💼 86 88 30"},
 "pics":[
 [{"b":"park","o":"🌅 80 52 28; 🐓 40 90 50; 📢 74 82 24 -10","s":"公鸡 发起 了 一 场 早起 活动 。","e":"The rooster launched an early-rising campaign.","hint":"Rooster starts an early-rising campaign"},

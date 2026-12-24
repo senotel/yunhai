@@ -1,5 +1,5 @@
 {"theme":14,"units":[
-{"id":"1a","en":"Meet the Neighbours","zh":"我们的社区","icon":"🏘️",
+{"id":"1a","en":"Take part in your neighbourhood","zh":"参加社区活动", "goal": "Talk about residents, security and volunteers, and say who contributes what.","icon":"🏘️",
 "lead":{"en":"You moved in yesterday. The security guard already knows your name, your flat number and your lunch, and somebody has signed you up as a volunteer for Saturday.","b":"street","o":"🏢 82 76 34; 😅 30 92 40; 📦 10 95 18; 👮 62 92 28; 📋 78 93 14 10"},
 "pics":[
 [{"b":"street","o":"🏢 82 78 36; 🐶 40 92 46; 👮 74 93 22","s":"我们 社区 的 保安 是 一 只 狗 。","e":"The security guard of our neighbourhood is a dog.","hint":"Our neighbourhood's guard has four legs"},
@@ -32,7 +32,7 @@
 {"s":"这时 ， 茶馆 的 门 慢慢 地 开 了 。 姥姥 站 在 门口 ， 手 里 拿 着 一 只 大 茶壶 。","e":"Just then, the teahouse door slowly opened. There stood Grandma, holding a very large teapot."}],
 "qs":[{"q":"墙上的通知说了什么？","o":["这条街可能要改造","茶馆要卖包子","社区要找保安"],"a":0},{"q":"为什么个别邻居很高兴？","o":["他们不喜欢猫","菜价便宜了","新楼有电梯"],"a":2},{"q":"最后，姥姥手里拿着什么？","o":["半个包子","一只大茶壶","一张通知"],"a":1}]}},
 
-{"id":"1b","en":"Rules and Changes","zh":"规则和变化","icon":"🚦",
+{"id":"1b","en":"Explain rules and what changed","zh":"说规定和变化", "goal": "Explain a rule, the fine for breaking it and what the city has changed.","icon":"🚦",
 "lead":{"en":"You stopped the car for two minutes to buy dumplings. In those two minutes the city announced a new parking rule, and a police officer has come to congratulate you on being first.","b":"street","o":"🚗 26 90 44; 🥟 48 60 16; 😨 58 93 32; 👮 84 90 30"},
 "pics":[
 [{"b":"street","o":"🚦 88 74 22; 🚗 46 92 58; 🐼 44 62 26; 💨 84 93 18","s":"熊猫 开车 违反 了 交通 规则 。","e":"The panda broke the traffic rules while driving.","hint":"The panda driver broke the traffic..."},
@@ -65,7 +65,7 @@
 {"s":"陈浩 第一 个 举 起 手 。 保安 也 举 了 ， 发现 手 里 还 有 包子 ， 又 换 了 一 只 手 。 其余 的 人 也 慢慢 举 起 了 手 。","e":"Chen Hao was the first to raise his hand. The guard raised his too, found there was still a bun in it, and switched hands. Slowly, everyone else put their hands up as well."}],
 "qs":[{"q":"姥姥出来以后，大家为什么不吵了？","o":["保安罚了他们的钱","他们都回家了","他们嘴里都是热茶"],"a":2},{"q":"通知的最后一行说了什么？","o":["居民可以提意见","老房子都要拆","明天开始改造"],"a":0},{"q":"林晓雨打算怎么做？","o":["写一张新通知","一家一家地去问","请政府的人喝茶"],"a":1}]}},
 
-{"id":"2a","en":"Know Your Rights","zh":"你的权利","icon":"⚖️",
+{"id":"2a","en":"Know your rights at work","zh":"了解自己的权利", "goal": "Talk about evidence, what is legal, who bears a loss and what is fair.","icon":"⚖️",
 "lead":{"en":"You've lost your job, your landlord has lost your deposit, and the fishmonger is taking your cat to court. It's Monday morning. You need a lawyer with a very calm face.","b":"office","o":"🧑‍⚖️ 78 82 32; 😵‍💫 36 92 42; 🐱 66 94 22; 🐟 86 95 16"},
 "pics":[
 [{"b":"office","o":"🧑‍⚖️ 78 80 34; 🐱 36 92 46; 🐟 66 95 20","s":"小猫 因为 一 条 鱼 上 了 法院 。","e":"The kitten ended up in court because of a fish.","hint":"The kitten's in court, all because of..."},
@@ -98,7 +98,7 @@
 {"s":"看到 刘 阿姨 那 一 页 ， 他 忽然 不 笑 了 ： “ 晓雨 ， 有 件 事 ， 我 想 单独 问问 你 。 ”","e":"When he came to Auntie Liu's page, his smile faded. 'Xiaoyu, there's something I'd like to ask you in private.'"}],
 "qs":[{"q":"刘阿姨为什么不签名？","o":["她觉得他们没想过她家的困难","她想要鸡蛋","她不会写字"],"a":0},{"q":"听了刘阿姨的话，林晓雨怎么做？","o":["马上走了","跟她吵架","把她的话写了下来"],"a":2},{"q":"晚上，陈浩怎么了？","o":["他被狗追了","他有事想问林晓雨","他又去敲门了"],"a":1}]}},
 
-{"id":"2b","en":"Keeping the Peace","zh":"解决矛盾","icon":"🤝",
+{"id":"2b","en":"Discuss a policy and a conflict","zh":"谈制度和矛盾", "goal": "Say how a policy is drawn up, approved and carried out, and how a conflict is handled.","icon":"🤝",
 "lead":{"en":"Upstairs plays the drums. Downstairs goes to bed at eight. You live in the middle, and at last night's meeting you were elected to write the rules.","b":"room","o":"🥁 20 50 26; 🤩 42 52 22; 😫 52 94 38; 😡 84 93 26; 📝 24 94 20 -8"},
 "pics":[
 [{"b":"room","o":"🍬 84 60 18 14; 👦 34 90 44; 📋 68 92 26 8","s":"儿子 制订 了 一 个 吃 糖 计划 。","e":"The son drew up a sweet-eating plan.","hint":"The son drew up a plan: sweets"},
@@ -131,7 +131,7 @@
 {"s":"林晓雨 笑 了 。 原来 矛盾 没有 那么 大 ， 大家 想 要 的 都 是 稳定 的 生活 。","e":"Lin Xiaoyu smiled. The conflict wasn't so big after all. What everyone wanted was a stable life."}],
 "qs":[{"q":"林晓雨觉得什么样的意见才有用？","o":["支持他们的意见","真实的意见","专家的意见"],"a":1},{"q":"姥姥拿出了什么？","o":["一份协议","一封信","一张老照片"],"a":2},{"q":"刘阿姨什么时候会签名？","o":["房子能修，又不用搬走","茶馆送她面条","新楼有电梯"],"a":0}]}},
 
-{"id":"3a","en":"Power and Progress","zh":"变化的力量","icon":"📺",
+{"id":"3a","en":"Follow political news","zh":"看懂时事新闻", "goal": "Follow news about leaders, major events and what drives change.","icon":"📺",
 "lead":{"en":"It's film night, and you picked the political drama. Your uncle has already paused it four times to explain the history of a country that doesn't exist.","b":"room","o":"📺 78 80 36; 🧔 48 90 38; 😩 16 92 28; 🍿 72 95 19"},
 "pics":[
 [{"b":"stage","o":"🐱 46 88 48; 🎩 46 36 24; 🎤 76 92 22 -10","s":"猫 总统 有 重大 的 事 要 宣布 。","e":"President Cat has something major to announce.","hint":"President Cat has a major announcement"},
@@ -164,7 +164,7 @@
 {"s":"“ 我 代表 …… ” 才 说 了 三 个 字 ， 台下 就 有 人 站 了 起来 。","e":"'I represent...' She had said just two words when somebody in the audience stood up."}],
 "qs":[{"q":"赵总觉得改造有什么好处？","o":["能带动经济，促进旅游","能让老人学电脑","能让大家免费喝茶"],"a":0},{"q":"王大爷听了赵总的话，差点儿怎么样？","o":["睡着了","走出去了","鼓掌了"],"a":2},{"q":"林晓雨站起来的时候，感觉怎么样？","o":["很生气","很紧张","很无聊"],"a":1}]}},
 
-{"id":"3b","en":"Speaking Up","zh":"说出我们的意见","icon":"🎤",
+{"id":"3b","en":"Speak up at a hearing","zh":"在会上说出意见", "goal": "State what is under threat, what you have the right to do and submit a view on behalf of a group.","icon":"🎤",
 "lead":{"en":"They want to turn your favourite noodle shop into a car park. The hearing starts at ten, and the whole street has decided that the person to do the talking is you.","b":"street","o":"🏪 16 80 32; 😳 48 92 42; 🎤 72 92 18 -12; 🍜 32 97 16; 🚜 84 82 30"},
 "pics":[
 [{"b":"kitchen","o":"🧊 20 86 26; 🍰 62 92 42; ✨ 86 44 18","s":"这 是 冰箱 里 唯一 的 蛋糕 。","e":"This is the only cake in the fridge.","hint":"No other cake in the fridge"},

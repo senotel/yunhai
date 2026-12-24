@@ -182,7 +182,7 @@ for n in range(1, 17):
                       'pics': [[{'pic': shot(p), 's': seg(p), 'hint': p['hint']} for p in row] for row in ph['pics']],
                       'talks': [{'t': t['t'], 'b': t['b'], 'ex': [{'s': seg(x), 'ok': x['ok']} for x in t['ex']], 'q': t['q']} for t in u['talks']],
                       'dialogues': dl, **pr, 'chars': chars, 'story': {'en': st['en'], 'zh': st['zh'], 'pic': shot(ph['story']), 'p': [seg(x) for x in st['p']], 'qs': st['qs']}})
-        out.append({'id': uid, 'en': u['en'], 'zh': u['zh'], 'pic': ph['lead']['p'], 'n': sum(len(l['words']) for l in ls),
+        out.append({'id': uid, 'en': u['en'], 'zh': u['zh'], 'goal': u['goal'], 'pic': ph['lead']['p'], 'n': sum(len(l['words']) for l in ls),
                     'story': st['en'], 'c': ''.join(x['c'] for x in chars), 'talks': [t['t'] for t in u['talks']]})
     dump({'units': units}, f'data/theme{n}.json')
     # the back of each flash card: a second sentence and how its characters are built

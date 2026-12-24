@@ -3,8 +3,8 @@
  "units": [
   {
    "id": "1a",
-   "en": "You’re Hired",
-   "zh": "找到工作了",
+   "en": "Apply for a job",
+   "zh": "找工作，谈合同", "goal": "Talk about your CV, an internship, the pay and the contract on offer.",
    "icon": "📄",
    "lead": {
     "en": "Your CV says you speak “some Chinese”. The interviewer has just smiled, put your CV down and started speaking it.",
@@ -240,8 +240,8 @@
   },
   {
    "id": "1b",
-   "en": "Meet the Boss",
-   "zh": "老板和员工",
+   "en": "Take part in a meeting",
+   "zh": "开会，认识同事", "goal": "Say who chairs, who attends and who asked what, and introduce the people in a company.",
    "icon": "📇",
    "lead": {
     "en": "You have a plate of free melon in one hand and forty business cards in the other. Someone at this huge conference has just called you “Chairman”.",
@@ -477,8 +477,8 @@
   },
   {
    "id": "2a",
-   "en": "Under Pressure",
-   "zh": "压力太大了",
+   "en": "Talk about pressure and getting better at work",
+   "zh": "说压力，说进步", "goal": "Say what you can and cannot bear, and talk about training, efficiency and reward.",
    "icon": "🔋",
    "lead": {
     "en": "It is ten at night and you are still at your desk. Your boss has just praised your efficiency, then given you somebody else’s work.",
@@ -714,8 +714,8 @@
   },
   {
    "id": "2b",
-   "en": "Better Together",
-   "zh": "一起想办法",
+   "en": "Agree a plan as a team",
+   "zh": "一起定方案", "goal": "Confirm details, propose a concrete plan and say who will work with whom.",
    "icon": "🧭",
    "lead": {
     "en": "You have two plans, one very long list and a coin that keeps landing on its edge. Everyone needs your decision by Friday.",
@@ -951,8 +951,8 @@
   },
   {
    "id": "3a",
-   "en": "The Big Quit",
-   "zh": "我辞职了",
+   "en": "Explain why you are changing jobs",
+   "zh": "说辞职和创业", "goal": "Say you are resigning, why, and what you want to build instead.",
    "icon": "📦",
    "lead": {
     "en": "You have just told your parents that you quit your job to open a café for cats. Your father has put down his chopsticks.",
@@ -1188,8 +1188,8 @@
   },
   {
    "id": "3b",
-   "en": "Open for Business",
-   "zh": "新公司开门了",
+   "en": "Present a new business",
+   "zh": "介绍一家新公司", "goal": "Say when a business was founded, who it is for and what it will achieve.",
    "icon": "🔑",
    "lead": {
     "en": "Your new company is eight hours old. It has two employees, one chair and a grand opening in ten minutes.",

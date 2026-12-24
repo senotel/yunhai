@@ -42,6 +42,7 @@
 .uh .photo{margin:0 8px;box-shadow:var(--sh-2);transition:filter .6s,opacity .6s}.uh.far .photo{filter:grayscale(1);opacity:.5}
 .uh h2{margin-top:18px;font-size:var(--t-xl);text-wrap:balance}.uh.far h2{color:var(--ink2)}
 .uh small{display:flex;align-items:center;justify-content:center;gap:5px;margin-bottom:4px;font-size:var(--t-sm);font-weight:400;letter-spacing:0;color:var(--muted)}.uh .ic{width:16px;height:16px}.gilt .ic{color:var(--gold)}
+.uh .goal{margin:10px auto 0;max-width:36em;font-size:15px;line-height:22px;color:var(--ink2);text-wrap:balance}
 .uh h2 span{display:block;margin-top:5px;font-size:var(--t-md);font-weight:400;letter-spacing:.02em;color:var(--muted)}
 @media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){.uh .photo img{height:116%;top:-8%;animation:p-drift linear both;animation-timeline:view()}@keyframes p-drift{from{translate:0 -6%}to{translate:0 6%}}}}
 
