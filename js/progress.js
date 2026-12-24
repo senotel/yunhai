@@ -1,6 +1,7 @@
 // The streak page, the XP page, and the month calendar they share with Me. Every figure is read from what was really done:
 // state.days (steps per day), state.done (each finished stop and when), nothing else.
-import { state } from './store.js';
+import { state, firstDay } from './store.js';
+import { holiday, datesOn, dateSheet, title, daysTo } from './calendar.js';
 import { streaks, dayKey, dayNum, numKey } from './streak.js';
 import { icon } from './icons.js';
 import { top } from './ui.js';
@@ -24,13 +25,18 @@ const monday = n => n - ((new Date(n * 864e5).getUTCDay() + 6) % 7); // day numb
 /* ---------- month calendar: how much was done each day ---------- */
 const level = n => !n ? 0 : n >= goal() ? 4 : n >= goal() * .6 ? 3 : n >= goal() * .25 ? 2 : 1;
 export function calendar(host) {
-  const S = streaks(state.days), by = stopsByDay(), now = dayKey(), first = Object.keys(state.days).filter(k => state.days[k] > 0).sort()[0] || now;
+  const S = streaks(state.days), by = stopsByDay(), now = dayKey(), first = firstDay() || now, last = `${+now.slice(0, 4) + 3}-12`; // from the first day ever to three years ahead
   let ym = now.slice(0, 7), sel = now;
   const shift = (m, d) => { const [y, mo] = m.split('-').map(Number), t = new Date(Date.UTC(y, mo - 1 + d, 1)); return t.toISOString().slice(0, 7); };
   const detail = () => {
     const st = by[sel] || [], n = Math.max(state.days[sel] || 0, st.length), cards = Math.max(0, n - st.length), rest = S.rest[sel];
-    const what = n ? [st.length ? plural(st.length, 'stop') + ' finished' : '', cards ? plural(cards, 'card review') : ''].filter(Boolean).join(' · ') : rest ? 'Rest day. The streak carried on.' : sel > now ? 'Not here yet' : sel === now ? 'Nothing yet today' : 'Nothing that day';
-    $('.cal-d', host).innerHTML = `<div class="cal-dh"><b>${sel === now ? 'Today' : GB(sel, { weekday: 'long', day: 'numeric', month: 'long' })}</b><span class="num">${n ? plural(n, 'step') : ''}</span></div><p>${what}</p>
+    const ev = datesOn(sel), h = holiday(sel), away = daysTo(sel, now);
+    const what = n ? [st.length ? plural(st.length, 'stop') + ' finished' : '', cards ? plural(cards, 'card review') : ''].filter(Boolean).join(' · ') : rest ? 'Rest day. The streak carried on.' : sel > now ? (ev.length || h ? '' : `In ${plural(away, 'day')}`) : sel === now ? 'Nothing yet today' : sel < first ? 'Before your first day' : 'Nothing that day';
+    $('.cal-d', host).innerHTML = `<div class="cal-dh"><b>${sel === now ? 'Today' : GB(sel, { weekday: 'long', day: 'numeric', month: 'long', ...(sel.slice(0, 4) === now.slice(0, 4) ? {} : { year: 'numeric' }) })}</b><span class="num">${n ? plural(n, 'step') : ''}</span></div>
+      ${sel === first ? `<p class="cal-1">Day 1. You started here.</p>` : ''}${what ? `<p>${what}</p>` : ''}
+      ${ev.map(e => `<button class="cal-e" data-date="${e.id}"><i class="sq">${icon(e.kind === 'exam' ? 'target' : e.kind === 'trip' ? 'flag' : 'calendar')}</i><span><b>${esc(title(e))}</b><small>${[e.to && e.to > e.d ? `${GB(e.d, { day: 'numeric', month: 'short' })} to ${GB(e.to, { day: 'numeric', month: 'short' })}` : '', e.kind !== 'trip' ? e.place : '', e.d > now ? `in ${plural(daysTo(e.d, now), 'day')}` : ''].filter(Boolean).map(esc).join(' · ') || 'Your date'}</small></span>${icon('pencil')}</button>`).join('')}
+      ${h ? `<p class="cal-hol"><span lang="zh-CN">${h[1]}</span>${h[0]}. A public holiday in mainland China.</p>` : ''}
+      ${sel >= now ? `<button class="btn soft small cal-add">${icon('plus')}Add a date</button>` : ''}
       ${st.length ? `<ul>${st.slice(0, 6).map(s => { const [t, u] = stopName(s.id); return `<li><span>${esc(t)}</span><small>${esc(u.en)}</small></li>`; }).join('')}${st.length > 6 ? `<li><small>and ${st.length - 6} more</small></li>` : ''}</ul>` : ''}`;
   };
   const grid = () => {
@@ -38,15 +44,16 @@ export function calendar(host) {
     const active = [...Array(len)].filter((_, i) => state.days[`${ym}-${String(i + 1).padStart(2, '0')}`] > 0).length;
     $('.cal-m', host).textContent = GB(ym + '-01', { month: 'long', year: 'numeric' });
     $('.cal-n', host).textContent = active ? plural(active, 'day') : '';
-    $('.cal-prev', host).disabled = ym <= first.slice(0, 7); $('.cal-next', host).disabled = ym >= now.slice(0, 7);
+    $('.cal-prev', host).disabled = ym <= first.slice(0, 7); $('.cal-next', host).disabled = ym >= last; $('.cal-now', host).hidden = ym === now.slice(0, 7);
     return '<i></i>'.repeat(lead) + [...Array(len)].map((_, i) => {
       const k = `${ym}-${String(i + 1).padStart(2, '0')}`, n = state.days[k] || 0;
-      return `<button class="cd l${level(n)}${k === now ? ' now' : ''}${S.rest[k] ? ' rd' : ''}${k > now ? ' later' : ''}" data-d="${k}" aria-pressed="${k === sel}" aria-label="${GB(k, { day: 'numeric', month: 'long' })}, ${n ? plural(n, 'step') : S.rest[k] ? 'rest day' : 'nothing'}"><span class="num">${i + 1}</span></button>`;
+      const ev = datesOn(k), h = holiday(k);
+      return `<button class="cd l${level(n)}${k === now ? ' now' : ''}${S.rest[k] ? ' rd' : ''}${k > now ? ' later' : ''}${k < first ? ' pre' : ''}${k === first ? ' d1' : ''}${ev.length ? ' ev' : ''}${h ? ' hol' : ''}" data-d="${k}" aria-pressed="${k === sel}" aria-label="${GB(k, { day: 'numeric', month: 'long' })}, ${[k === first ? 'day 1' : '', ...ev.map(title), h ? h[0] : '', n ? plural(n, 'step') : S.rest[k] ? 'rest day' : k > now ? '' : 'nothing'].filter(Boolean).map(esc).join(', ')}"><span class="num">${i + 1}</span>${k === first ? '<em>Day 1</em>' : ''}</button>`;
     }).join('');
   };
-  host.innerHTML = `<div class="cal-h"><div><b class="cal-m"></b><span class="cal-n num"></span></div><button class="ib cal-prev" aria-label="Previous month">${icon('left')}</button><button class="ib cal-next" aria-label="Next month">${icon('right')}</button></div>
+  host.innerHTML = `<div class="cal-h"><div><b class="cal-m"></b><span class="cal-n num"></span></div><button class="btn soft small cal-now" hidden>Today</button><button class="ib cal-prev" aria-label="Previous month">${icon('left')}</button><button class="ib cal-next" aria-label="Next month">${icon('right')}</button></div>
     <div class="cal-w" aria-hidden="true">${[...'MTWTFSS'].map(d => `<span>${d}</span>`).join('')}</div><div class="cal-g"></div>
-    <div class="cal-k" aria-hidden="true"><span>Less</span><i class="l0"></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i><span>More</span></div><div class="cal-d" aria-live="polite"></div>`;
+    <div class="cal-k" aria-hidden="true"><b><i class="kd"></i>Your dates</b><b><i class="kh"></i>Holiday in China</b><em></em><span>Less</span><i class="l0"></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i><span>More</span></div><div class="cal-d" aria-live="polite"></div>`;
   const g = $('.cal-g', host);
   const turn = d => {
     const to = shift(ym, d); if ((d < 0 && $('.cal-prev', host).disabled) || (d > 0 && $('.cal-next', host).disabled)) return;
@@ -54,13 +61,18 @@ export function calendar(host) {
   };
   g.innerHTML = grid(); detail();
   $('.cal-prev', host).onclick = () => turn(-1); $('.cal-next', host).onclick = () => turn(1);
+  const show = k => { sel = k; ym = k.slice(0, 7); g.innerHTML = grid(); detail(); host.dispatchEvent(new CustomEvent('dates', { bubbles: true })); };
+  $('.cal-now', host).onclick = () => show(now);
+  // a date is added on the chosen day, or changed where it stands; the month is drawn again around it
+  $('.cal-d', host).onclick = e => { const b = e.target.closest('[data-date]'); if (b) dateSheet({ id: b.dataset.date }, d => show(d || sel)); else if (e.target.closest('.cal-add')) dateSheet({ d: sel }, d => show(d || sel)); };
+  host.openDate = id => dateSheet({ id }, d => show(d || sel));
   g.onclick = e => { const b = e.target.closest('.cd'); if (!b) return; sel = b.dataset.d; $$('.cd', g).forEach(x => x.setAttribute('aria-pressed', x === b)); detail(); };
   // a sideways swipe turns the month; the arrow keys walk the days
   let sx = null; g.onpointerdown = e => { sx = e.isPrimary ? [e.clientX, e.clientY] : null; };
   g.onpointerup = e => { if (!sx) return; const dx = e.clientX - sx[0], dy = e.clientY - sx[1]; sx = null; if (Math.abs(dx) > 56 && Math.abs(dx) > 2 * Math.abs(dy)) turn(dx < 0 ? 1 : -1); };
   g.onkeydown = e => {
     const d = { ArrowLeft: -1, ArrowRight: 1, ArrowUp: -7, ArrowDown: 7 }[e.key], b = e.target.closest('.cd'); if (!d || !b) return; e.preventDefault();
-    const k = numKey(dayNum(b.dataset.d) + d); if (k > now || k < first.slice(0, 8) + '01') return;
+    const k = numKey(dayNum(b.dataset.d) + d); if (k.slice(0, 7) > last || k < first.slice(0, 8) + '01') return;
     if (k.slice(0, 7) !== ym) turn(k < ym ? -1 : 1);
     const nb = $(`.cd[data-d="${k}"]`, g); if (nb) { nb.focus(); nb.click(); }
   };

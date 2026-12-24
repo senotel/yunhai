@@ -75,3 +75,22 @@ body:has(.deck,.dend) #snack,.playing #snack{bottom:max(20px,env(safe-area-inset
   .cols{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:0 56px;align-items:start}
   .me .col:first-child,.streak .col:first-child,.xp .col:first-child{position:sticky;top:84px}
   .cols>.col>:first-child{margin-top:0}.set .cols{grid-template-columns:1fr 1fr}.col>.hrow:first-child h3,.col>h3:first-child{margin-top:0}}
+
+/* ---------- the calendar as a calendar: the first day, the learner's dates, holidays, and the plan a date asks for ---------- */
+.cd.later{color:var(--ink2)}.cd.pre{color:var(--faint)}
+.cd.ev::after,.cd.hol::before{content:"";position:absolute;bottom:1px;left:50%;width:5px;height:5px;margin-left:-2.5px;border-radius:50%}
+.cd.ev::after{background:var(--ink)}.cd.hol::before{box-shadow:inset 0 0 0 1.2px var(--muted)}.cd.ev.hol::before{margin-left:-7px}.cd.ev.hol::after{margin-left:2px}
+.cd em{position:absolute;bottom:-3px;left:50%;translate:-50% 0;padding:0 4px;border-radius:var(--r-full);background:var(--card);font-style:normal;font-size:9.5px;font-weight:600;letter-spacing:.02em;line-height:12px;white-space:nowrap;color:var(--ink2);z-index:1}
+.cal-now{margin-right:4px;height:32px;min-height:32px;padding:0 12px}
+.cal-k{flex-wrap:wrap;justify-content:flex-start;row-gap:6px}.cal-k b{display:flex;align-items:center;gap:5px;margin-right:10px;font-weight:400}.cal-k em{flex:1 1 20px}.cal-k b i{width:6px;height:6px;border-radius:50%}.cal-k .kd{background:var(--ink)}.cal-k .kh{box-shadow:inset 0 0 0 1.2px var(--muted)}
+.cal-d .cal-1{color:var(--ink);font-weight:500}.cal-hol{display:flex;align-items:baseline;gap:8px;margin-top:8px}.cal-hol span{color:var(--ink);font-size:var(--t-md)}
+.cal-e{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;margin-top:8px;padding:8px 12px 8px 8px;border-radius:var(--r-md);background:var(--fill);text-align:left}.cal-e span{flex:1;min-width:0;display:grid}.cal-e b{font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.cal-e small{font-size:var(--t-xs);color:var(--muted)}.cal-e>.ic{width:16px;height:16px;color:var(--muted)}
+.cal-add{margin-top:12px;gap:6px}.cal-add .ic{width:14px;height:14px}
+.plan{margin-top:14px;padding:18px 18px 16px}.pl-h{display:flex;align-items:center;gap:12px}.pl-h>b{font-size:52px;line-height:1;font-weight:500;letter-spacing:-.05em}.pl-h span{flex:1;min-width:0;font-size:var(--t-sm);color:var(--muted);line-height:1.25}.pl-h strong{display:block;font-size:var(--t-md);font-weight:500;color:var(--ink);letter-spacing:-.015em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pl-say{margin-top:12px;font-size:15px;line-height:1.4;color:var(--ink2);text-wrap:pretty}.plan h4{margin:16px 0 2px;font-size:var(--t-xs);font-weight:500;color:var(--muted);letter-spacing:.02em;text-transform:none}
+.pl-row{display:grid;grid-template-columns:1fr auto;gap:6px 12px;padding:8px 0 4px;font-size:15px}.pl-row b{font-weight:500}.pl-row .bar{grid-column:1/-1;margin:0}.pl-note{margin-top:10px;font-size:var(--t-sm);color:var(--ink2)}.plan .fine{margin-top:12px}
+.dlist{margin-top:10px}.dlist button{width:100%;text-align:left}.dlist em{white-space:nowrap}
+.dform .seg{margin-bottom:2px}.dform select{height:52px;padding:0 16px;border:0;border-radius:var(--r-md);background:var(--fill);font:inherit;font-size:var(--t-md);color:inherit;appearance:none;-webkit-appearance:none}.dform input[type=date]{min-width:0;width:100%;font:inherit;font-size:var(--t-md);color:inherit;color-scheme:light dark}
+.dform .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.dform .two label{min-width:0}.dform [hidden]{display:none}.dform .two:has(label[hidden]){grid-template-columns:1fr}.derr{color:var(--bad)}.dform .ddel{color:var(--bad)}
+.pl-h .more{display:flex;align-items:center;gap:4px;min-height:44px;white-space:nowrap;font-size:15px;color:var(--muted)}.pl-h .more .ic{width:12px;height:12px}
+@media(max-width:420px){.cal-k em{flex:1 1 100%;height:0}}

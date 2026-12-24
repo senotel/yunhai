@@ -3,18 +3,26 @@
 const KEY = 'pomron.v1';
 // sets: the learner's own card sets, { id: { name, t, items: [word key, or { id, f, p, m } for a card of their own], gone } }
 // hints: the learner's own memory line for a stubborn word, { word key: { h, t } }
+// dates: the learner's own calendar, { id: { id, kind: 'exam' | 'trip' | 'holiday' | 'own', name, d: 'YYYY-MM-DD', to, place, level, t, gone } }.
+//   Dates are plain calendar days, never moments: an exam on 9 January is on 9 January in every time zone. They are plans, not progress, so an erase keeps them.
+// day1: the first day this learner ever used the app, 'YYYY-MM-DD', written once and only ever moved earlier
 // epoch: when progress was last erased; anything written before it is ignored, so an erase holds on every device
-const blank = () => ({ cards: {}, done: {}, stars: {}, days: {}, sets: {}, hints: {}, log: [], epoch: 0, opt: { show: 'both', sound: 'on', speed: 1, size: 'm', count: 20, mode: 'auto', m2: 1, t: 0 } });
+const blank = () => ({ cards: {}, done: {}, stars: {}, days: {}, sets: {}, hints: {}, dates: {}, day1: '', log: [], epoch: 0, opt: { show: 'both', sound: 'on', speed: 1, size: 'm', count: 20, mode: 'auto', m2: 1, t: 0 } });
 export const state = blank();
 // Every review, newest last, as [word, time, grade, days since the last review, form, seconds]: what the memory figures are worked out from.
 const LOG = 20000;
 export function logReview({ k, t = Date.now(), g, gap = 0, form = '', sec = 0 }) { state.log.push([k, t, g, +(+gap).toFixed(1), form, Math.round(sec)]); if (state.log.length > LOG) state.log.splice(0, state.log.length - LOG); }
 let remote = null, timer = 0;
+const DAYKEY = /^\d{4}-\d\d-\d\d$/;
 const sent = {};
 export const sync = { mode: 'browser' };
 
 export function merge(into, from) {
   if (!from || typeof from !== 'object') return into;
+  // the calendar and the first day are kept through an erase, so they merge before the epoch is looked at
+  for (const [k, v] of Object.entries(from.dates || {}))
+    if (v && v.t > 0 && DAYKEY.test(v.d) && (!into.dates[k] || into.dates[k].t < v.t)) into.dates[k] = v;
+  if (DAYKEY.test(from.day1) && (!into.day1 || from.day1 < into.day1)) into.day1 = from.day1;
   const fe = +from.epoch || 0;
   if (fe < into.epoch) return into;
   if (fe > into.epoch) { for (const k of ['cards', 'done', 'stars', 'days', 'sets', 'hints']) into[k] = {}; into.log = []; into.epoch = fe; }
@@ -52,7 +60,7 @@ if (state.opt.pinyin) { if (state.opt.pinyin === 'off') state.opt.show = 'zh'; [
 
 // One document per theme keeps each well under the size cap.
 function docs() {
-  const e = state.epoch, out = { meta: { epoch: e, days: state.days, opt: state.opt, stars: state.stars, done: state.done }, sets: { epoch: e, sets: state.sets, hints: state.hints } };
+  const e = state.epoch, out = { meta: { epoch: e, days: state.days, opt: state.opt, stars: state.stars, done: state.done }, sets: { epoch: e, sets: state.sets, hints: state.hints, dates: state.dates, day1: state.day1 } };
   for (let i = 0; i < state.log.length || (e && i < LOG); i += 2500) out['log' + i / 2500] = { epoch: e, log: state.log.slice(i, i + 2500) };
   // after an erase every document is written again, the empty ones too
   if (e) for (let i = 0; i < 16; i++) out['cards' + i] = { epoch: e, cards: {} };
@@ -110,7 +118,14 @@ export function stopDone(id, score, now = Date.now()) {
 }
 // whether passing this finished stop again today would count
 export const repeatCounts = (id, now = Date.now()) => { const d = state.done[id]; return !!d && !d.g && today(d.t) !== today(now); };
-export function countReview() { state.days[today()] = (state.days[today()] || 0) + 1; }
+// The first day: the earliest dated thing in what is saved (a day with steps, a finished stop, a review). Found once, then kept.
+export function firstDay() {
+  const ts = [...Object.values(state.done).map(d => d?.t), ...Object.values(state.cards).map(c => c?.t), state.log[0]?.[1]].filter(t => t > 1e12);
+  const c = [state.day1, ...Object.keys(state.days).filter(k => state.days[k] > 0 && DAYKEY.test(k)), ts.length ? today(Math.min(...ts)) : ''].filter(Boolean).sort()[0] || '';
+  if (c && c !== state.day1) { state.day1 = c; save(); }
+  return state.day1;
+}
+export function countReview() { state.days[today()] = (state.days[today()] || 0) + 1; if (!state.day1) state.day1 = today(); }
 export function setOption(k, v) { state.opt[k] = v; state.opt.t = Date.now(); save(); }
 
 export const exportCode = () => JSON.stringify(state);

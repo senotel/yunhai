@@ -1,4 +1,5 @@
 // The Words tab and the Me tab.
+import { planCard, ahead } from './calendar.js';
 import { state, today } from './store.js';
 import { loadVoice } from './audio.js';
 import { waitLabel } from './srs.js';
@@ -159,15 +160,20 @@ export function me() {
     <div class="mwho">${avatar('big')}<h1>${name ? esc(name) : 'Me'}</h1><p>HSK 3.0 level 5 · ${fresh ? 'Not started yet' : `Chapter ${cur.i + 1} of ${D.units.length}`}</p></div>
     <section class="card mhero" aria-label="Progress"><div class="stats">${stat(S.n, 'day streak', 'flame', '#streak', did && S.n ? 'alive' : '')}${stat(pts, 'XP', 'bolt', '#xp', pts ? 'gilt2' : '')}${stat(met, `of ${total.toLocaleString()} words`, 'words', '#words')}${stat(got, `of ${D.units.length} medals`, 'medal', '#me-medals')}</div>
       <div class="bar" role="img" aria-label="${met} of ${total} words met"><i style="width:${met ? Math.max(1.5, 100 * met / total) : 0}%"></i></div><p class="note">${note}</p>${fresh ? '<a class="btn main wide" href="#learn">Start learning</a>' : ''}</section>
+    <div class="plan-slot">${planCard()}</div>
     ${fresh ? '' : memoryBlock()}</div><div class="col">
     <div class="hrow"><h3>Consistency</h3><a class="more" href="#streak">Streak${icon('right')}</a></div>
     <section class="card cal" aria-label="Calendar"></section>
+    <div class="ahead-slot">${ahead()}</div>
     <div class="hrow" id="medals"><h3>Medals</h3><span class="num">${got} of ${D.units.length}</span></div>
     <section class="card mwrap${medalsOpen ? ' all' : ''}">${D.outline.map((o, j) => { const cs = o.units, n = cs.filter(c => prog[c.i][0] === prog[c.i][1]).length;
       return `<div class="mrow${j < shown ? '' : ' far'}"><p><b>Unit ${o.n}</b><span>${esc(o.en)}</span><em class="num">${n ? `${n} of ${cs.length}` : ''}</em></p><div class="medals">${cs.map(c => { const [a, b] = prog[c.i]; return `<button data-u="${c.i}" aria-label="Chapter ${c.i + 1}, ${esc(c.en)}, ${a === b ? 'medal earned' : `${a} of ${b} stops`}">${coin(c, a, b)}<small class="num">${c.i + 1}</small></button>`; }).join('')}</div></div>`; }).join('')}
       ${shown < D.outline.length ? `<button class="btn soft small wide mall" aria-expanded="${medalsOpen}"><span class="t1">Show all ${D.units.length}</span><span class="t2">Show less</span></button><div class="mless"><button class="glass">${icon('up')}Show less</button></div>` : ''}</section>
     <p class="fine mfoot">A medal is earned by finishing every stop of a chapter.</p></div></div></div>`;
   calendar($('.cal')); bindMemory();
+  // a date added or changed in the calendar shows at once in the plan and in the list of what is ahead
+  $('.cal').addEventListener('dates', () => { $('.plan-slot').innerHTML = planCard(); $('.ahead-slot').innerHTML = ahead(); });
+  $('.ahead-slot').onclick = e => { const b = e.target.closest('[data-date]'); if (b) $('.cal').openDate(b.dataset.date); };
   const wrap = $('.mwrap'), hd = $('#medals');
   $('.stats [href="#me-medals"]').onclick = e => { e.preventDefault(); hd.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth', block: 'start' }); };
   // Show less is always within reach while the long list is open, and closing never throws you somewhere else:
