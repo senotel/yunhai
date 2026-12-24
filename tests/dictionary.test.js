@@ -69,7 +69,7 @@ test('a sentence is cut into words and nothing is lost', async () => {
 });
 test('entries of HSK 1 to 4: meanings, sentences in the app\'s own shape, and the word in each', async () => {
   let n = 0;
-  for (const l of [1, 2, 3, 4]) for (const h of (await browse(l, 0, 5000)).hits) {
+  for (const l of [1, 2, 3, 4, 5]) for (const h of (await browse(l, 0, 5000)).hits) {
     const e = await entry(h.w, h.p), id = h.w + ' ' + h.p;
     assert.ok(e && e.p === h.p, id); assert.ok(e.senses.length, id + ' has no meaning');
     assert.equal(new Set(e.senses.map(s => s.g + s.kind)).size, e.senses.length, id + ' repeats a meaning');
