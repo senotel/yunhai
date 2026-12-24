@@ -119,7 +119,7 @@ textarea{display:block;width:100%;border:0;border-radius:var(--r-md);padding:14p
 
 /* ---------- Word pop-up ---------- */
 #pop .ph{gap:8px}#pop .pw{flex:1;display:grid;color:var(--ink);padding-right:6px}#pop .pw small{font-size:var(--t-xs);line-height:1.3;color:var(--muted)}#pop .pw b{font:500 24px/1.2 var(--zh)}
-#pop p{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden;padding-top:6px;color:var(--ink2)}#pop p i{font-style:normal;color:var(--muted)}#pop p i::after{content:" ·"}
+#pop p{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden;padding-top:6px;color:var(--ink2)}#pop p i{font-style:normal;color:var(--muted)}#pop p i::after{content:" ·"}#pop .also{display:grid;gap:2px;margin-top:8px;padding-top:7px;border-top:.5px solid var(--line);font-size:var(--t-xs);line-height:1.35;color:var(--muted)}#pop .also b{font-weight:500}#pop .also i{font-style:normal;color:var(--ink2)}
 .fxrow{margin-top:22px}
 .dsub{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 

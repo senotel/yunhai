@@ -171,3 +171,12 @@ html,body{overscroll-behavior:none}
 .hidc{display:inline-block;width:.86em;height:.86em;margin:0 .04em;vertical-align:-.08em;border-radius:.16em;background:color-mix(in srgb,var(--ink) 12%,transparent)}
 .wsent{margin:0 0 10px}.wsent .en{margin:4px 0 0}
 .ws .wsent{font-size:.82em;margin-bottom:4px}.ws .wsent .tok b{font-size:.82em}.ws .wordhead{margin:0}.ws .wordhead h2{font-size:26px}.ws>.gl{display:none}.ws .wn{margin:0 0 4px}.ws .pad{width:min(250px,66vw,30vh)}
+.latew{margin:8px 0 0;font-size:14px;color:var(--muted)}
+
+/* ---------- role-play inside a dialogue ---------- */
+.rp{margin:14px 0 8px;padding:14px;border-radius:var(--r-lg);background:var(--card);box-shadow:var(--sh-1)}
+.rp .cue{margin:0 0 4px;font-size:16px;line-height:1.35;font-weight:500}.rpn{min-height:18px;margin:0 0 8px;font-size:13px;color:var(--muted)}
+.rpo{display:grid;gap:8px}.rpb{display:block;width:100%;text-align:left;padding:10px 12px;border-radius:var(--r-md);background:var(--bg);box-shadow:0 0 0 1px var(--line)}.rpb.no{opacity:.4;text-decoration:line-through}
+.rptray{min-height:48px;display:flex;flex-wrap:wrap;gap:6px;padding:6px 0 10px;border-bottom:1.5px solid var(--line);margin-bottom:10px}.rptiles{display:flex;flex-wrap:wrap;gap:6px}.rptiles .tile:disabled{opacity:.25}
+.ln.mine .bb{box-shadow:inset 3px 0 0 var(--tint)}.ln.mine.given .bb{box-shadow:inset 3px 0 0 var(--muted)}
+.rp .tile{min-height:44px;padding:8px 14px;font-size:20px;font-family:var(--zh);border-radius:var(--r-sm);background:var(--solid);box-shadow:0 0 0 1px var(--line)}.rptiles,.rptray{gap:8px}

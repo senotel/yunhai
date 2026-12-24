@@ -20,7 +20,7 @@ const plain = s => s.t.join(''), need = s => s.t.filter(t => !isPunct(t)), sorte
 const perm = (a, n, where) => assert.deepEqual(sorted(a), Array.from({ length: n }, (_, i) => i), where);
 const holds = (tiles, want, where) => { const have = [...tiles]; for (const t of want) { const j = have.indexOf(t); assert.ok(j >= 0, `${where}: no tile for ${t}`); have.splice(j, 1); } return have; };
 const stopsOf = u => [...NODES.filter(n => n.type !== 'cards').map(n => n.n), ...(u.chars.length ? [CHARS.n] : [])];
-const RANGE = { l: [10, 26], p1: [8, 18], p2: [8, 18], p3: [8, 24], p4: [8, 16], r: [14, 27], x: [10, 10], d: [6, 10], s: [5, 8], k: [8, 12], c: [3, 21] };
+const RANGE = { l: [10, 26], p1: [8, 18], p2: [8, 18], p3: [8, 24], p4: [8, 21], r: [14, 27], x: [10, 10], d: [6, 10], s: [5, 8], k: [8, 12], c: [3, 21] };
 const sort = w => w.pos.replace(/[（）()]/g, '').split('、')[0];
 const twin = (a, b) => a !== b && (alike(a.g, b.g) || (sort(a) === sort(b) && [...a.w].some(c => b.w.includes(c))));
 const EASYC = JSON.parse(fs.readFileSync(new URL('../data/above.json', import.meta.url))).easy;
@@ -186,9 +186,9 @@ function checkStop(q, id, u, audio) {
     if (!n) return;
     for (let i = 0; i < n; i++) { const mine = each.slice(i * WRITING.stages.length, (i + 1) * WRITING.stages.length); assert.deepEqual(mine.map(s => s.stage), WRITING.stages, where); assert.equal(new Set(mine.map(s => s.c)).size, 1, where); assert.ok(G.slice(0, 3).flat().includes(mine[0].k), where); }
     assert.equal(new Set(each.map(s => s.c)).size, n, `${where}: a character twice`);
-    assert.ok(whole.length >= 1 && whole.length <= WRITING.words && whole.every(s => s.stage === 'word' && each.some(e => e.k === s.k)) && q.indexOf(whole[0]) === each.length, `${where}: the words come last`);
+    assert.ok(whole.length >= (u.lessons.some(l => l.hand) ? 0 : 1) && whole.length <= WRITING.words && whole.every(s => s.stage === 'word' && each.some(e => e.k === s.k)) && (!whole.length || q.indexOf(whole[0]) === each.length), `${where}: the words come last`);
   }
-  if (id === 'p4') { only('reply', 'hear', 'say', 'chat', 'cloze', 'meaning'); assert.ok(q.filter(s => s.type === 'reply').length >= 2 && q.filter(s => s.type === 'chat').length >= 2, `${where}: ${types}`); }
+  if (id === 'p4') { only('reply', 'hear', 'say', 'chat', 'cloze', 'meaning', 'type'); assert.ok(q.filter(s => s.type === 'reply').length >= 2 && q.filter(s => s.type === 'chat').length >= 2, `${where}: ${types}`); }
   if (kind === 'r') {
     const [a, b] = [G[n * 2 - 2], G[n * 2 - 1]];
     for (const k of [...a, ...b]) assert.ok(q.some(s => s.k === k && s.type !== 'pairs'), `${where}: ${k} is left out`);
@@ -247,9 +247,7 @@ light('every word is met, then recalled across the chapter as the plan says', ()
       const where = `${u.id} ${k}`, inStop = id => stops[id].filter(s => !s.due && !SHOWN.has(s.type) && (s.k === k || s.ks?.includes(k)));
       const at = Object.keys(stops).filter(id => inStop(id).length), made = at.flatMap(inStop).filter(s => TIER[s.type] > 1);
       assert.equal(at[0], 'l' + (g + 1), `${where} is asked before its lesson`);
-      // since the Writing stop became handwriting of a few characters, only the first group is sure of three stops in its chapter;
-      // the memory schedule brings the rest back at later stops
-      assert.ok(at.length >= (g < 1 ? 3 : 2), `${where} is recalled in only ${at.join(' ')}`);
+      assert.ok(at.length >= (g < 3 ? 3 : 2), `${where} is recalled in only ${at.join(' ')}`);
       assert.ok(at.includes(g < 2 ? 'r1' : 'r2'), `${where} misses its pit stop`);
       assert.ok(made.length, `${where} is only ever chosen, never built or typed`);
       assert.ok(at.flatMap(inStop).some(s => ['listen', 'type', 'hear'].includes(s.type) || (s.type === 'pairs' && !s.see)) || g > 1, `${where} is never recalled by ear`);
@@ -319,11 +317,25 @@ light('no exercise depends on a word the learner has not been taught, unless the
   assert.ok(n > 500 && most <= 12, `${n} explained words, ${most} at most in a stop`);
 });
 
+light('a word that moved into a finished stop is shown first at the next stop opened; a set word is written by hand', () => {
+  const u = units[3], [a, b] = u.lessons[0].words;
+  for (const id of ['l2', 'p1', 'p2', 'r1', 'd', 's']) {
+    const plain = stepsFor(id, u, byKey, ctxOf(3, seeded(2))), q = stepsFor(id, u, byKey, ctxOf(3, seeded(2), { owed: [a, b] })), at = q[0].type === 'lead' ? 1 : 0;
+    assert.deepEqual(q.slice(at, at + 4).map(s => `${s.type}:${s.k}:${s.late}`), [`word:${a}:1`, `meaning:${a}:1`, `word:${b}:1`, `meaning:${b}:1`], id);
+    assert.equal(q.length, plain.length + 4, id); assert.ok(!plain.some(s => s.late), id);
+  }
+  // the stop that teaches the word itself, and the two that need nothing, are left alone
+  for (const id of ['l1', 'c', 'v']) assert.ok(!stepsFor(id, u, byKey, ctxOf(3, seeded(2), { owed: [a] })).some(s => s.late), id);
+  const hand = u.lessons[1].words[0], u2 = { ...u, lessons: u.lessons.map((l, i) => i === 1 ? { ...l, hand } : l) }, q = stepsFor('l2', u2, byKey, ctxOf(3, seeded(2))), last = q.at(-1);
+  assert.deepEqual([last.type, last.k, last.all, last.stage], ['write', hand, 1, 'word']); assert.ok(byKey[hand].w.includes(last.c));
+  assert.ok(!q.some(s => s.type === 'order' && s.k === hand) && !q.some(s => s.type === 'picword' && s.k === hand), 'the set word is also built or shown as a picture');
+});
+
 light('a spare tile never means the same as a word of the sentence', () => {
   let n = 0;
   units.forEach((u, i) => { for (const node of NODES.filter(n => n.type !== 'cards')) for (const s of stepsFor(node.n, u, byKey, ctxOf(i, seeded(11 + i)))) {
     if (s.type !== 'order') continue; const want = need(s.s), near = want.map(t => byWord[t]).filter(Boolean);
-    for (const t of holds(s.tiles, want, u.id)) { const v = byWord[t]; n++; if (v) assert.ok(!near.some(o => o !== v && alike(o.g, v.g)), `${u.id}.${node.n}: ${t} is a spare tile and means the same as a word of “${s.s.t.join("")}”`); }
+    for (const t of holds(s.tiles, want, u.id)) { const v = byWord[t]; n++; assert.ok(!want.some(w => w !== t && (w.includes(t) || t.includes(w))), `${u.id}.${node.n}: the spare tile ${t} is part of a word of the sentence, or holds one`); if (v) assert.ok(!near.some(o => o !== v && alike(o.g, v.g)), `${u.id}.${node.n}: ${t} is a spare tile and means the same as a word of “${s.s.t.join("")}”`); }
   } });
   assert.ok(n > 300, `${n} spare tiles checked`);
 });

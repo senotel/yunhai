@@ -1,13 +1,13 @@
 import { state, save, countReview, setOption, stopDone } from './store.js';
 import { speak, stop, canListen, listen, warm } from './audio.js';
 import { chime, sfx, sfxReset } from './sfx.js';
-import { stepsFor, again, isPunct, EAR, TIER, WRITING, strangers, taughtBefore } from './exercises.js';
+import { stepsFor, again, isPunct, shuffle, EAR, TIER, WRITING, strangers, sents, taughtBefore } from './exercises.js';
 import { go } from './back.js';
 import { dueFor, known, mark, commit, restNow, stash, stashed, unstash, lastLeft, hasPlace, stamp, paintFade } from './learn-memory.js';
 import { diff, spot, chars as marked, words as wordDiff } from './learn-diff.js';
 import { icon } from './icons.js';
 import { glass } from './glass.js';
-import { $, $$, D, main, esc, pos, photo, monogram, medal as medalOf, plain, say, slow, starBtn, token, line, glue, sentence, literalBtn, loadTheme, loadStrokes, loadMore, seg, dueCards, nodeOf, nodeTitle, after, done, nodeIds, openSheet, closeSheet, hidePop, streak } from './core.js';
+import { $, $$, D, main, esc, pos, photo, monogram, medal as medalOf, plain, say, slow, starBtn, token, line, senseIn, glue, sentence, literalBtn, loadTheme, loadStrokes, loadMore, seg, dueCards, nodeOf, nodeTitle, after, done, nodeIds, openSheet, closeSheet, hidePop, streak } from './core.js';
 import { openDisplay } from './display.js';
 import { unitDeck, closeDeck } from './deck.js';
 
@@ -30,7 +30,7 @@ export async function openNode(id) {
     const [theme, ink, more] = await Promise.all([loadTheme(u.th), loadStrokes(u.th), loadMore(u.th).catch(() => ({ s: {} }))]);
     if (mine !== live) return;
     const unit = theme.units.find(x => x.id === u.id), sig = stamp(unit, PLAN), old = stashed(id, sig);
-    const fresh = () => ({ id, i: 0, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0, q: stepsFor(node.n, unit, D.byKey, { pool: D.words.filter(w => w.th === u.th), audio: !quiet(), strokes: new Set(Object.keys(ink)), hard: HARD, easy: EASY.c, more: more.s, due: dueFor(u.id, D.byKey), known }) });
+    const fresh = () => ({ id, i: 0, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0, q: stepsFor(node.n, unit, D.byKey, { pool: D.words.filter(w => w.th === u.th), audio: !quiet(), strokes: new Set(Object.keys(ink)), hard: HARD, easy: EASY.c, owed: owedIn(unit), more: more.s, due: dueFor(u.id, D.byKey), known }) });
     const begin = r => { if (mine !== live) return; run = r; run.n ||= run.q.length; run.tally ||= {}; run.sp ||= [0, 0]; Object.assign(run, { unit, u, node, ink, sig }); pct = 100 * run.i / run.n; shell(); draw(); };
     if (!old) return begin(fresh());
     // a place was kept: carry on from it, or start the stop again
@@ -49,18 +49,24 @@ const HARD = new Set(), OLD = new Set(), EASY = { c: '' }; fetch('data/above.jso
 const brief = g => (g || '').split(/[;(]/)[0].trim() || g;
 function dress(pane, st) {
   const node = run.id.split('.')[1], kind = node[0], n = +node.slice(1), told = run.told ||= [];
-  const fresh = new Set(kind === 'l' || kind === 'p' ? run.unit.lessons[n - 1]?.words : []);
+  const fresh = new Set(kind === 'l' || kind === 'p' ? run.unit.lessons[n - 1]?.words : kind === 's' ? run.unit.lessons.flatMap(l => l.words) : []);   // in the story, all the chapter's words
   const met = new Set(run.q.slice(0, run.i + 1).filter(s => s.type === 'word').map(s => s.k));
-  const odd = strangers(st, run.unit, D.byKey, { limit: taughtBefore(node, run.unit, D.byKey), hard: HARD, old: OLD, met });
+  // the meaning printed is the one the word has in this sentence (core.js senseIn). A later course word used in an
+  // everyday sense (白 as white, 才 as only then) is no stranger; used in the sense the course will teach, it is.
+  const here = {}; for (const s of sents(st, run.unit, D.byKey)) s.t.forEach((t, i) => { here[t] ||= senseIn(s, i); });
+  const odd = strangers(st, run.unit, D.byKey, { limit: taughtBefore(node, run.unit, D.byKey), hard: HARD, old: OLD, met, one: true })
+    .filter(t => !D.byWord[t] || (here[t] ? here[t].main : !OLD.has(t) && t.length > 1));
   // this lesson's words: colour and a soft marker, every time. Untaught words: a dotted line. Both answer a tap with the meaning.
   const paint = () => { for (const t of $$('.tok:not(.dr),.tile:not(.dr)', pane)) { t.classList.add('dr'); const x = t.dataset.t ?? ($('b', t) || t).textContent; if (fresh.has(x)) t.classList.add('nw'); else if (odd.includes(x)) t.classList.add('un'); } };
   paint(); new MutationObserver(paint).observe(pane, { childList: true, subtree: true });
-  // one character alone can mean several things: it gets the dotted line and answers a tap, but no printed meaning that might be the wrong one
-  const first = odd.filter(t => !told.includes(t) && t.length > 1); if (!first.length) return;
+  const first = odd.filter(t => !told.includes(t)); if (!first.length) return;
   told.push(...first);
   const at = $('.step>.stim,.step>.talk,.step>.qline', pane), opts = $('.step>.opts,.step>.tiles', pane);
-  (at || opts || $('.step', pane).lastElementChild).insertAdjacentHTML(at || !opts ? 'afterend' : 'beforebegin', `<dl class="newh" aria-label="Words you have not met">${first.map(t => { const w = D.byWord[t]; return `<div><dt lang="zh-CN">${esc(t)}</dt><dd>${esc(brief(w?.g || D.dict[t]))}</dd></div>`; }).join('')}</dl>`);
+  (at || opts || $('.step', pane).lastElementChild).insertAdjacentHTML(at || !opts ? 'afterend' : 'beforebegin', `<dl class="newh" aria-label="Words you have not met">${first.map(t => { const w = D.byWord[t]; return `<div><dt lang="zh-CN">${esc(t)}</dt><dd>${esc(brief(here[t]?.g || w?.g || D.dict[t]))}</dd></div>`; }).join('')}</dl>`);
 }
+
+// Words of a chapter that moved into a New words stop already finished (unit.moved, set by the course data) and so have no card yet
+const owedIn = unit => { const mv = new Set(unit.moved || []); return !mv.size ? [] : unit.lessons.flatMap((l, i) => state.done[`${unit.id}.l${i + 1}`] ? l.words.filter(k => mv.has(k) && !state.cards[k]) : []); };
 
 function keep() { const { id, q, i, n, right, asked, missed, tally, sp, ms, sig } = run; stash(id, sig, { q, i, n, right, asked, missed, tally, sp, ms }); }
 
@@ -333,7 +339,7 @@ const STEPS = {
   word(st, w, el, foot) {
     const p = run.unit.pics.flat().find(x => x.s.t.includes(w.w)), s = p ? { ...p.s, i: p.s.t.indexOf(w.w) } : w.s;
     el.innerHTML = `${ask('New word')}<div class="meet"><p class="pin">${esc(w.p)}</p><h2 lang="zh-CN" style="--c:${Math.max(2, [...w.w].length)}"><button data-say="${esc(w.w)}">${esc(w.w)}</button></h2><div class="says">${say(w.w, 'Play audio', 'bigsay')}${slow(w.w)}${starBtn(w.k)}</div>
-      <p class="gl">${esc(w.g)}</p><p class="pos">${esc(pos(w.pos))}</p></div>
+      <p class="gl">${esc(w.g)}</p><p class="pos">${esc(pos(w.pos))}</p>${st.late ? '<p class="latew">New for you: this word has moved here</p>' : ''}</div>
       <div class="eg">${p ? `<div class="hero-pic">${photo(p.pic, p.hint, 'two')}</div>` : ''}<div class="egl"><div>${line(s)}<p class="en">${esc(s.e)}</p>${literalBtn(s)}</div>${say(plain(s))}</div></div>`;
     cont(foot); speak(w.w);
   },
@@ -503,6 +509,7 @@ const STEPS = {
         if (at < cs.length - 1) return setTimeout(() => { if (!box.isConnected || foot.classList.contains('result')) return; at++; head(); make(); }, 650);
         // tracing and writing over the fading outline are practice: nothing is marked, the next step follows
         if (sg === 'trace' || sg === 'fade') return setTimeout(() => { if (box.isConnected && live === run.i) next(); }, 700);
+        if (blind) $('.wordhead h2', el).textContent = w.w;   // written: now it can be seen
         judge(slips < 5 * cs.length, foot, gloss(w), { retry: false });
       }, onCorrectStroke: d => { if (sg === 'fade' && d.strokesRemaining <= Math.ceil((d.strokeNum + 1 + d.strokesRemaining) / 2)) hw.hideOutline(); } });
       const live = run.i, show = () => { const h = hw; h.animateCharacter({ onComplete: () => setTimeout(() => { if (box.isConnected && h === hw) h.hideCharacter(); }, 900) }); };
@@ -563,11 +570,33 @@ const STEPS = {
       div.innerHTML = `<div class="spk">${monogram(x.w)}<span lang="zh-CN">${esc(x.w)}</span>${say(plain(x.s))}<button class="tr" aria-label="Show English" aria-pressed="false">${icon('literal')}</button></div><div class="bb">${line(x.s, { mark: -1 })}<p class="en">${esc(x.s.e)}</p></div>`;
       chat.append(div); $('.tr', div).onclick = e => e.currentTarget.setAttribute('aria-pressed', div.classList.toggle('open'));
       if (talk) { speak(plain(x.s)); if (n > 1) div.scrollIntoView({ block: 'center', behavior: calm() ? 'auto' : 'smooth' }); }
-      if (n === d.l.length) { go.textContent = 'Answer questions'; go.onclick = next; $('.all', foot).remove(); }
+      if (n === d.l.length) { go.textContent = 'Answer questions'; go.onclick = next; $('.all', foot)?.remove(); }
     };
-    go.onclick = () => add(true);
-    $('.all', foot).onclick = () => { while (n < d.l.length) add(false); };
-    add(true);
+    // Role-play (dialogues[n].me): the learner takes that person's cued lines. The partner's line plays, then the cue is
+    // shown and the line is picked from three or built from tiles; one more try after a slip, then the line is given and
+    // said in the conversation. Practice only: nothing is marked. At the end the whole conversation stands to read back.
+    const cued = () => d.me && d.l[n] && d.l[n].w === d.me && d.l[n].cue;
+    const turn = () => {
+      const x = d.l[n], want = x.s.t.filter(t => !isPunct(t)), box = document.createElement('div'); let tries = 0;
+      box.className = 'rp'; go.disabled = true; go.textContent = 'Your turn';
+      const done = ok => { box.remove(); go.disabled = false; go.textContent = 'Next line'; add(true); chat.lastElementChild.classList.add('mine', ok ? 'got' : 'given'); if (cued()) turn(); };
+      const slip = () => { if (++tries > 1) return setTimeout(() => done(false), 500); $('.rpn', box).textContent = 'Not quite. One more try.'; };
+      if (x.how === 'build') {
+        const tiles = shuffle(want.map((t, i) => ({ t, i }))), got = [];
+        box.innerHTML = `<p class="cue">${esc(x.cue)}</p><p class="rpn" role="status"></p><div class="rptray" lang="zh-CN"></div><div class="rptiles" lang="zh-CN">${tiles.map((o, j) => `<button class="tile" data-j="${j}">${esc(o.t)}</button>`).join('')}</div>`;
+        const tray = $('.rptray', box), paint = () => { tray.innerHTML = got.map(j => `<button class="tile" data-j="${j}">${esc(tiles[j].t)}</button>`).join(''); $$('.rptiles .tile', box).forEach(b => { b.disabled = got.includes(+b.dataset.j); }); };
+        box.onclick = e => { const b = e.target.closest('.tile'); if (!b) return; const j = +b.dataset.j, at = got.indexOf(j); if (at >= 0) got.splice(at, 1); else got.push(j); paint();
+          if (got.length === tiles.length) { if (got.map(j => tiles[j].t).join('') === want.join('')) done(true); else { slip(); if (tries < 2) { got.length = 0; setTimeout(paint, 500); } } } };
+      } else {
+        const opts = shuffle([x.s, ...(x.x || [])]);
+        box.innerHTML = `<p class="cue">${esc(x.cue)}</p><p class="rpn" role="status"></p><div class="rpo">${opts.map((s, j) => `<button class="rpb" data-j="${j}">${line(s, { mark: -1 })}</button>`).join('')}</div>`;
+        box.onclick = e => { const b = e.target.closest('.rpb'); if (!b || b.disabled) return; if (opts[+b.dataset.j] === x.s) return done(true); b.disabled = true; b.classList.add('no'); slip(); };
+      }
+      chat.append(box); box.scrollIntoView({ block: 'center', behavior: calm() ? 'auto' : 'smooth' });
+    };
+    go.onclick = () => { add(true); if (cued()) turn(); };
+    if (d.me) $('.all', foot).remove(); else $('.all', foot).onclick = () => { while (n < d.l.length) add(false); };
+    if (cued()) turn(); else { add(true); if (cued()) turn(); }
   },
   story(st, _, el, foot) {
     const s = run.unit.story, no = run.u.i + 1; let at = 0, on = 0;
@@ -654,7 +683,8 @@ function complete(id, score) {
 export function finish(r) {
   stop(); forget(r.id); hidePop();
   const score = r.asked ? Math.round(100 * r.right / r.asked) : 100, id = r.id;
-  const taught = r.node.type === 'lesson' ? r.unit.lessons[+r.node.n[1] - 1].words : [];
+  // a late word (one that moved into a stop already finished) gets its card here too, though it was only shown and checked
+  const taught = [...(r.node.type === 'lesson' ? r.unit.lessons[+r.node.n[1] - 1].words : []), ...(r.q || []).filter(s => s.late && s.type === 'word').map(s => s.k)];
   // one report per word this stop tested goes to the memory schedule the flash cards use
   if (!r.deck) commit(r.tally || {}, taught, r.asked ? Math.round((r.ms || 0) / r.asked / 1000) : 0);
   const [t1, t2] = r.sp || [0, 0], quicker = t1 && t2 && t2 < t1 ? Math.round(100 * (1 - t2 / t1)) : 0;

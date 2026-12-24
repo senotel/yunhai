@@ -95,9 +95,9 @@ export function taughtBefore(node, unit, byKey) {
 // lesson, has not been shown yet), or a word above HSK 4 (hard). The player underlines these and gives their meaning.
 // A course word of one character is left out: in a sentence it is usually the everyday sense (白 white, 结 in 结了婚),
 // and the course's own meaning for it would be the wrong one.
-export function strangers(s, unit, byKey, { limit, hard = new Set(), old = new Set(), met = new Set() }) {
+export function strangers(s, unit, byKey, { limit, hard = new Set(), old = new Set(), met = new Set(), one = false }) {
   const { byWord, idx } = course(byKey), out = new Set();
-  for (const x of sents(s, unit, byKey)) for (const t of x.t) { const v = byWord[t]; if (v ? idx[v.k] >= limit && !met.has(v.k) && !old.has(t) && t.length > 1 : hard.has(t)) out.add(t); }
+  for (const x of sents(s, unit, byKey)) for (const t of x.t) { const v = byWord[t]; if (v ? idx[v.k] >= limit && !met.has(v.k) && (one || !old.has(t) && t.length > 1) : hard.has(t)) out.add(t); }   // one: the caller knows each word's sense in its sentence and sorts these out itself
   return [...out];
 }
 
@@ -172,7 +172,12 @@ const arrange = (q, prev) => { const out = settle(q, prev), all = q.filter(Boole
 //        known: key => the word has been recalled on two separate days }
 export function stepsFor(node, unit, byKey, ctx = {}) {
   // the same word never comes twice running, unless it has just been shown or is being said again
-  const q = plan(node, unit, byKey, ctx), twice = (a, b) => a && b && a.k != null && a.k === b.k && WORDY.has(a.type) && WORDY.has(b.type) && !a.stage && !b.stage;   // (stages of writing one character belong together)
+  // ctx.owed: words of this chapter that moved into a New words stop the learner had already finished, so they were
+  // never shown. The next stop opened shows them first (a New word card marked late, then its meaning), before its own steps.
+  ctx = { ...ctx };
+  const q0 = plan(node, unit, byKey, ctx), own = new Set(q0.filter(s => s.type === 'word').map(s => s.k));
+  const late = node === 'c' || node === 'v' ? [] : [...new Set(ctx.owed || [])].filter(k => byKey[k]?.u === unit.id && !own.has(k)).flatMap(k => [{ type: 'word', k, late: 1 }, { ...ctx.mk(byKey[k]), late: 1 }]);
+  const q = late.length ? [...q0.filter(s => s.type === 'lead'), ...late, ...q0.filter(s => s.type !== 'lead')] : q0, twice = (a, b) => a && b && a.k != null && a.k === b.k && WORDY.has(a.type) && WORDY.has(b.type) && !a.stage && !b.stage;   // (stages of writing one character belong together)
   const lo = q.findLastIndex(s => s.type === 'word') + 2;   // a lesson's run of meeting words stays as it is
   const bad = i => twice(q[i - 1], q[i]) || twice(q[i], q[i + 1]), end = q.length - 1, last = q[end]?.type;
   for (let i = Math.max(1, lo); i <= end; i++) if (twice(q[i - 1], q[i])) {
@@ -213,6 +218,7 @@ function plan(node, unit, byKey, ctx) {
     v => (sort(v) === sort(w) ? 0 : tight ? 1 : 3) + Math.abs(v.g.length - w.g.length) / (w.g.length + 8) * (tight ? 14 : 4) + (v.u === w.u ? 0 : .8) + rnd() * 1.5,
     (v, got) => got.every(x => !alike(x.g, v.g))).map(v => v.g);
   const meaning = w => { let o = glosses(w); if (tells(w.g, o)) o = glosses(w, true); return { type: 'meaning', k: w.k, opts: mix([w.g, ...o]) }; };
+  ctx.mk = meaning;
   const len = w => [...w.w].length;
   const listen = w => {
     const c = cand.filter(v => v.w !== w.w && !said[v.w].has(flat(w.p)) && len(v) === len(w) && !unseen.includes(v) && !early(w, v));
@@ -238,16 +244,19 @@ function plan(node, unit, byKey, ctx) {
   // The photograph the word was met with, now alone: which word is it? No English anywhere.
   const picword = (w, ws) => {
     const at = picOf(unit, w); if (!at) return null;
-    const cap = unit.pics[at[0]][at[1]].s.t, o = take([...ws, ...mine].filter(v => v !== w && !cap.includes(v.w) && !early(w, v) && !alike(v.g, w.g)), 3, v => (ws.includes(v) ? 0 : 2) + Math.abs(len(v) - len(w)) + rnd(), (v, got) => got.every(x => x.w !== v.w));
+    // a wrong choice is never part of a word of the caption or the other way round (抱 / 拥抱), nor a word the picture
+    // lists as also fitting it (pics[a][i].no)
+    const pc = unit.pics[at[0]][at[1]], cap = pc.s.t, o = take([...ws, ...mine].filter(v => v !== w && !cap.some(t => t.includes(v.w) || v.w.includes(t)) && !(pc.no || []).includes(v.w) && !early(w, v) && !alike(v.g, w.g)), 3, v => (ws.includes(v) ? 0 : 2) + Math.abs(len(v) - len(w)) + rnd(), (v, got) => got.every(x => x.w !== v.w));
     return o.length < 2 ? null : { type: 'picword', k: w.k, pic: at, opts: mix([w.w, ...o.map(v => v.w)]) };
   };
   // Put the words in order. A few tiles don't belong: never one that could stand in for a word of the sentence.
   const order = (s, k, m, x = [], more = {}) => {
     const need = s.t.filter(t => !isPunct(t)), near = need.map(t => byWord[t]).filter(Boolean);
     if (need.length < 3 || need.length > 22) return null;
-    const spare = mix(cand).filter(v => !near.some(o => alike(o.g, v.g) || early(o, v))).slice(0, 8).map(v => v.w);
+    const spare = mix(cand).filter(v => !need.some(n => n.includes(v.w) || v.w.includes(n)) && !near.some(o => alike(o.g, v.g) || early(o, v))).slice(0, 8).map(v => v.w);
     // a word that means the same as one in the sentence is never a spare tile: it would be a second right answer
-    x = x.filter(t => { const v = byWord[t]; return !v || !near.some(o => o !== v && alike(o.g, v.g)); });
+    const inside = t => need.some(n => n !== t && (n.includes(t) || t.includes(n)));   // 抱 / 拥抱: either would be right
+    x = x.filter(t => { const v = byWord[t]; return !inside(t) && (!v || !near.some(o => o !== v && alike(o.g, v.g))); });
     return { type: 'order', s, k, tiles: mix([...need, ...[...new Set([...x, ...spare])].filter(t => !need.includes(t)).slice(0, Math.max(0, Math.min(m, 24 - need.length)))]), ...more };
   };
   const build = (w, m, s = w.s) => order(s, w.k, m, mix(safeX(w)).slice(0, m > 2 ? 2 : 1)) || (s !== w.s ? build(w, m) : null);
@@ -286,7 +295,8 @@ function plan(node, unit, byKey, ctx) {
     return { ...(f === 'order' ? build(w, 2) || meaning(w) : DUE[f](w)), due: 1 };
   }).filter(Boolean); };
   // each lesson builds one sentence, the shortest (not the last word's: that one has only just been met); the rest are built at the Sentences stop
-  const easy = ws => ws.slice(0, -1).filter(w => size(w.s) > 2).sort((a, b) => size(a.s) - size(b.s) || idx[a.k] - idx[b.k])[0];
+  // (not the word the lesson sets to be written by hand either: lessons[i].hand)
+  const easy = ws => ws.slice(0, -1).filter(w => size(w.s) > 2 && w.k !== les[groups.indexOf(ws)]?.hand).sort((a, b) => size(a.s) - size(b.s) || idx[a.k] - idx[b.k])[0];
   // each lesson writes one new character by hand, in a word other than the one it builds a sentence with
   const written = ws => ws.find(w => w !== easy(ws) && mineToWrite(w).length);
   // a sentence another stop already builds must not be built here too
@@ -307,7 +317,9 @@ function plan(node, unit, byKey, ctx) {
     // Two of the words are read in whole sentences in place of a gap-fill: the one whose sentence is built at the end
     // (Chinese to English), and one more (English to Chinese). One word with a photograph comes back as the photograph alone.
     // Its choices are sentences of words already shown, so the first of these comes after the third word.
-    const e = easy(ws), wr = written(ws), gx = g && spareLine(g.ex)[0], z = ws.slice(1, -1).find(w => w !== e);
+    // lessons[i].hand (optional): the word this stop ends on, written whole by hand from memory
+    const hw = byKey[les[n - 1].hand], hc = hw && [...hw.w].find(c => ink.has(c)), hand = hc ? { type: 'write', k: hw.k, c: hc, all: 1, stage: 'word' } : null;
+    const e = easy(ws), wr = hand ? hw : written(ws), gx = g && spareLine(g.ex)[0], z = ws.slice(1, -1).find(w => w !== e);
     const pw = ws.slice(0, -1).filter(w => w !== e && w !== z && w !== wr).map(w => picword(w, ws)).find(Boolean);
     ws.forEach((w, i) => {
       unseen = ws.slice(i + 1);
@@ -318,7 +330,7 @@ function plan(node, unit, byKey, ctx) {
     const eRead = e && !q.some(s => s.type === 'gist' && s.of === e.k) && gist(e, 'en', ws);
     // the pattern is built with its model in view and no spare tiles: copying a shape comes before free building
     const tail = arrange([pairs(ws, 5, true), cloze(ws[m - 1]), d2[0], g && { type: 'grammar', n: n - 1 }, gx && order(gx, null, 0, [], { g: n - 1 }), pw, d2[1], eRead, e && build(e, 2)], q.at(-1));
-    return [...q, ...tail, wr && write(wr)].filter(Boolean);
+    return [...q, ...tail, hand || wr && write(wr)].filter(Boolean);
   }
   if (node === 'p1') {
     // Listening: the first group by ear alone. Hear and choose, hear a line and answer, then type what was heard.
@@ -333,17 +345,19 @@ function plan(node, unit, byKey, ctx) {
     const far = q.flatMap((s, j) => s.type === 'chat' && q[j - 1]?.type === 'reply' && q[j - 1].n === s.n && q[j + 1] ? [q[j + 1], s] : [s]);   // a step between choosing a reply and building it
     return weave([...new Set(far)], due('cloze', 'order'));
   }
+  // The characters the Writing stop takes by hand, most useful first: the ones the chapter breaks into parts, then new
+  // characters before long-known ones (人, 外: not worth four turns on the pad), then the ones in the most course words.
+  const byHand = () => {
+    const use = c => course(byKey).uses[c] || 0, seen = new Set(), pick = [], easyc = ctx.easy || '';
+    for (const w of groups.slice(0, 3).flat()) for (const c of w.w) if (ink.has(c) && !seen.has(c)) { seen.add(c); pick.push({ c, w, part: unit.chars.some(x => x.c === c) }); }
+    return pick.sort((a, b) => b.part - a.part || easyc.includes(a.c) - easyc.includes(b.c) || use(b.c) - use(a.c)).slice(0, WRITING.chars);
+  };
   if (node === 'p3') {
     // Writing: every word of the first three groups typed once, from its meaning or into a new sentence; new characters by hand.
     // Writing: by hand on the pad. The most useful characters of the words so far: first the ones the chapter breaks into
     // parts, then new characters before long-known ones, then the ones that turn up in the most words of the course. Each goes through every stage in turn, then
     // the words they belong to are written whole, from memory, into a sentence. Typing is practised at the pit stops.
-    const use = c => course(byKey).uses[c] || 0, seen = new Set(), pick = [];
-    for (const w of mine) for (const c of w.w) if (ink.has(c) && !seen.has(c)) { seen.add(c); pick.push({ c, w, part: unit.chars.some(x => x.c === c) }); }
-    // a character an HSK 4 learner has long known (人, 外) is not worth four turns on the pad: those come last
-    const easyc = ctx.easy || '';
-    pick.sort((a, b) => b.part - a.part || easyc.includes(a.c) - easyc.includes(b.c) || use(b.c) - use(a.c));
-    const cs = pick.slice(0, WRITING.chars), ws3 = [...new Set(cs.map(x => x.w))].slice(0, WRITING.words);
+    const cs = byHand(), ws3 = [...new Set(cs.map(x => x.w))].filter(w => !les.some(l => l.hand === w.k)).slice(0, WRITING.words);   // (a word its lesson already had written whole is not written whole again)
     // where the stroke data covers fewer than two characters, the words are typed instead (the step says so: Type the word)
     const typed = cs.length < 2 ? mix(mine).slice(0, 8).map(w => spell(w) || type(w)) : [];
     return [...typed, ...cs.flatMap(x => WRITING.stages.map(stage => ({ type: 'write', k: x.w.k, c: x.c, stage }))), ...ws3.map(w => ({ type: 'write', k: w.k, c: [...w.w].find(c => ink.has(c)), all: 1, stage: 'word' }))];
@@ -351,7 +365,10 @@ function plan(node, unit, byKey, ctx) {
   if (node === 'p4') {
     // Replies: choose what to say back, then build it. The chats of the second half, first by choice, then tile by tile.
     const c = ready('chats', 1), s = ready('says', 1), d = due('cloze', 'meaning');
-    return [reply(c[0]), hear(c[2]), reply(c[1]), say(s[0]), hear(c[3]), d[0], say(s[1]), reply(c[2]), chat(c[0]), reply(c[3]), chat(c[1]), d[1], chat(c[2]), say(s[2]), chat(c[3])].filter(Boolean);
+    // the words of the third group that the Writing stop did not take by hand come back here once, typed into their sentence:
+    // with their lesson and the pit stop that makes three sure recalls in the chapter
+    const hand = new Set(byHand().map(x => x.w)), g3 = groups[2].filter(w => !hand.has(w)).map(w => type(w)).filter(Boolean);   // typed: a form no other stop asks of them
+    return weave([reply(c[0]), hear(c[2]), reply(c[1]), say(s[0]), hear(c[3]), d[0], say(s[1]), reply(c[2]), chat(c[0]), reply(c[3]), chat(c[1]), d[1], chat(c[2]), say(s[2]), chat(c[3])].filter(Boolean), g3);
   }
   if (kind === 'r') {
     // Pit stop: everything mixed. Only exercises an earlier stop has done, or ones no later stop will do.
@@ -366,6 +383,9 @@ function plan(node, unit, byKey, ctx) {
       b.forEach((w, i) => q.push((i % 2 ? null : spell(w)) || type(w)));
       a.forEach(w => q.push(build(w, 3) || cloze(w)));
       [a[0], b[0], a[1]].filter(Boolean).forEach(w => q.push(listen(w)));
+      // a word of the second group that the Sentences stop could not build (its sentence was built in its lesson, or
+      // is too short or long for tiles) is typed here: its third sure recall
+      for (const w of groups[1]) if (w === easy(groups[1]) || size(w.s) < 3 || size(w.s) > 22) q.push(type(w));
       q.push(reply(c[0]), say(ready('says', 1)[0]), note(ready('notes', 0)[0]));
     }
     const wr = written(groups[n * 2 - 2]) || written(groups[n * 2 - 1]);
@@ -416,7 +436,8 @@ function plan(node, unit, byKey, ctx) {
     const used = [], d2 = due('cloze', 'meaning');
     return unit.dialogues.flatMap((d, i) => {
       const ls = spareLine(d.l.map(l => l.s), used), l = ls.find(s => wordIn(s)) || ls[0]; if (l) used.push(text(l));
-      return [{ type: 'dialogue', n: i }, ask('dialogue', 0, i), l && order(l, wordIn(l), 2), ...d.qs.slice(1).map((_, j) => ask('dialogue', j + 1, i)), ...(i ? [] : d2)].filter(Boolean);
+      // (a role-play, dialogues[i].me, has the learner pick and build its lines as it goes: no line is rebuilt afterwards)
+      return [{ type: 'dialogue', n: i }, ask('dialogue', 0, i), l && !d.me && order(l, wordIn(l), 2), ...d.qs.slice(1).map((_, j) => ask('dialogue', j + 1, i)), ...(i ? [] : d2)].filter(Boolean);
     });
   }
   if (node === 's') {

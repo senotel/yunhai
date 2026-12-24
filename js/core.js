@@ -13,7 +13,7 @@ const POS = { 名: 'noun', 动: 'verb', 形: 'adjective', 副: 'adverb', 量: 'm
 export const pos = p => p.replace(/[（）()]/g, '').split('、').map(x => POS[x] || x).filter(Boolean).join(', ');
 
 /* ---------- course data ---------- */
-export const D = { outline: [], words: [], dict: {}, byKey: {}, byWord: {}, units: [], unit: {} };
+export const D = { outline: [], words: [], dict: {}, senses: {}, byKey: {}, byWord: {}, units: [], unit: {} };
 const memo = {};
 async function getJSON(u) { const r = await fetch(u); if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); }
 const once = u => memo[u] ||= getJSON(u).catch(e => { delete memo[u]; throw e; });
@@ -21,7 +21,8 @@ export const loadTheme = n => { loadArt(n); return Promise.all([once(`data/theme
 export const loadMore = n => Promise.all([once(`data/more${n}.json`), loadVoice(n)]).then(([m]) => m);
 export const loadStrokes = n => once(`data/strokes${n}.json`);
 export async function loadCourse() {
-  [D.outline, D.words, D.dict] = await Promise.all(['outline', 'words', 'dict'].map(f => getJSON(`data/${f}.json`)));
+  [D.outline, D.words, D.senses] = await Promise.all(['outline', 'words', 'dict'].map(f => getJSON(`data/${f}.json`)));
+  for (const t in D.senses) D.dict[t] = sensesOf(t)[0][1];   // the usual meaning as plain text
   loadArt('core');
   loadVoice(0).then(() => warm('common'));
   D.words.forEach(w => { D.byKey[w.k] = w; D.byWord[w.w] ||= w; });
@@ -76,8 +77,24 @@ export function tones(p, n) {
 }
 const memoT = {};
 const toneRow = (t, p) => memoT[t + p] ||= tones(p, [...t].length).map(m => `<i>${m}</i>`).join('');
-// One token: pinyin above characters.
-export const token = (t, p, cls = 'tok') => `<span class="${cls}" data-t="${esc(t)}" data-p="${esc(p)}">${p ? `<small>${esc(p)}</small><em>${toneRow(t, p)}</em>` : ''}<b>${esc(t)}</b></span>`;
+// One token: pinyin above characters. m: the number of the sense it has in its sentence, 0 when the sentence only needs the usual one.
+export const token = (t, p, cls = 'tok', m = null) => `<span class="${cls}" data-t="${esc(t)}" data-p="${esc(p)}"${m == null ? '' : ` data-m="${m}"`}>${p ? `<small>${esc(p)}</small><em>${toneRow(t, p)}</em>` : ''}<b>${esc(t)}</b></span>`;
+/* ---------- what a word means here ----------
+   data/dict.json: a word's meaning, or a list when it has several, each a text or [reading, text]. A sentence says in s.m which one it uses,
+   { position: number from 1 }, and only where that is not the usual one: the first with the same reading (tools/senses.py). */
+const flatP = p => (p || '').replace(/ /g, '');
+const sensesOf = t => { const d = D.senses[t]; return d == null ? [] : typeof d === 'string' ? [['', d]] : d.map(x => typeof x === 'string' ? ['', x] : x); };
+const courseWord = (t, p) => { const w = D.byWord[t]; return w && flatP(w.p) !== flatP(p) && D.words.find(x => x.w === t && flatP(x.p) === flatP(p)) || w; };
+// n: the number the sentence gives; null for a word on its own, which means what the course teaches
+export function senseOf(t, p, n = null) {
+  const all = sensesOf(t), w = courseWord(t, p), usual = q => 1 + Math.max(0, all.findIndex(([r]) => !r || r === flatP(q)));
+  const taught = w && all.length ? w.s.m?.[w.s.i] || usual(w.p) : 0;
+  if (all.length < 2 || n == null && w) return { w, g: w ? w.g : all[0]?.[1] || '', main: true, more: [] };
+  const at = n || usual(p), [r, g] = all[at - 1] || all[0];
+  return { w, g, main: at === taught, more: all.filter((_, i) => i !== at - 1).map(([q, m]) => [q && q !== flatP(p) && q !== r ? q : '', m]) };
+}
+export const senseIn = (s, i) => senseOf(s.t[i], s.p[i], s.t.length > 1 ? s.m?.[i] || 0 : null);
+
 // Punctuation never starts a line: closing marks stay with the word before, opening marks with the word after.
 export function glue(ts, html) {
   const out = []; let open = '';
@@ -95,17 +112,17 @@ export function glue(ts, html) {
 export function line(s, { hide = -1, mark = s.i ?? -1, fill = '', fix = null, off = null, fixc = null } = {}) {
   const part = (t, i, h) => fixc?.i === i && fixc.at.length < [...t].length ? h.replace(/<b>.*<\/b>/, `<b>${[...t].map((c, j) => fixc.at.includes(j) ? `<i class="fix">${esc(c)}</i>` : esc(c)).join('')}</b>`) : h;
   return `<span class="zh" lang="zh-CN">${glue(s.t, s.t.map((t, i) => i === hide ? `<span class="gap">${esc(fill) || ''}</span>`
-    : isPunct(t) ? `<span class="pu${/^[“‘《（【「『〈]+$/.test(t) ? ' o' : /^[，。、；：）》】」』〉”’]+$/.test(t) ? '' : ' m'}">${esc(t)}</span>` : part(t, i, token(t, s.p[i], 'tok' + (i === mark ? ' mark' : '') + (fix?.includes(i) && !(fixc?.i === i && fixc.at.length < [...t].length) ? ' fix' : '') + (off?.includes(i) ? ' off' : '') + (fades(D.byWord[t]?.k) ? ' kn' : '')))))}</span>`;
+    : isPunct(t) ? `<span class="pu${/^[“‘《（【「『〈]+$/.test(t) ? ' o' : /^[，。、；：）》】」』〉”’]+$/.test(t) ? '' : ' m'}">${esc(t)}</span>` : part(t, i, token(t, s.p[i], 'tok' + (i === mark ? ' mark' : '') + (fix?.includes(i) && !(fixc?.i === i && fixc.at.length < [...t].length) ? ' fix' : '') + (off?.includes(i) ? ' off' : '') + (fades(D.byWord[t]?.k) ? ' kn' : ''), s.t.length > 1 && Array.isArray(D.senses[t]) ? s.m?.[i] || 0 : null))))}</span>`;
 }
 export const sentence = (s, o = {}) => `<div class="sent">${o.quiet ? '' : `<div class="says">${say(plain(s))}${o.slow ? slow(plain(s)) : ''}</div>`}<div>${line(s, o)}${o.en === false ? '' : `<p class="en">${esc(s.e)}</p>`}</div></div>`;
 
 /* ---------- word for word ---------- */
 const stash = [];
 export const literalBtn = s => { stash.push(s); if (stash.length > 60) stash[stash.length - 61] = null; return `<button class="lit" data-lit="${stash.length - 1}">${icon('literal')}View literal translation${icon('right')}</button>`; };
-const short = t => (D.byWord[t]?.g || D.dict[t] || '').split(/; | · /).slice(0, 2).join('; ');
+const short = (s, i) => senseIn(s, i).g.split('; ').slice(0, 2).join('; ');
 export function literal(s) {
-  // two columns: the word as it is written, and what it means on its own; tap a row to hear the word
-  openSheet(`<h1 class="mid">Literal translation</h1><div class="lt">${s.t.map((t, i) => isPunct(t) ? '' : `<button data-say="${esc(t)}"><span class="zh s full" lang="zh-CN">${token(t, s.p[i], i === s.i ? 'tok mark' : 'tok')}</span><span>${esc(short(t)) || '…'}</span></button>`).join('')}</div><h3>Natural translation</h3><p class="lnat">${esc(s.e)}</p>`, 'litsheet');
+  // two columns: the word as it is written, and what it means in this sentence; tap a row to hear the word
+  openSheet(`<h1 class="mid">Literal translation</h1><div class="lt">${s.t.map((t, i) => isPunct(t) ? '' : `<button data-say="${esc(t)}"><span class="zh s full" lang="zh-CN">${token(t, s.p[i], i === s.i ? 'tok mark' : 'tok')}</span><span>${esc(short(s, i)) || '…'}</span></button>`).join('')}</div><h3>Natural translation</h3><p class="lnat">${esc(s.e)}</p>`, 'litsheet');
 }
 
 /* ---------- a row of choices whose highlight glides to the one you pick ---------- */
@@ -147,13 +164,17 @@ export function toast(text) {
 
 /* ---------- sheets and word pop-up ---------- */
 const sheet = $('#sheet'), pop = $('#pop');
+// A solid head stays on top while the rest scrolls under it. A title written as the first thing in the sheet moves into it.
 export function openSheet(html, cls = '') {
+  const h = html.match(/^<h1 class="mid">[\s\S]*?<\/h1>/)?.[0] || '';
   sheet.className = 'sheet ' + cls;
-  sheet.innerHTML = `<div class="grab" aria-hidden="true"></div><button class="round x" aria-label="Close">${icon('x')}</button><div class="inner">${html}</div>`;
+  sheet.innerHTML = `<header class="shead${h ? ' titled' : ''}"><div class="grab" aria-hidden="true"></div>${h}<button class="round x" aria-label="Close">${icon('x')}</button></header><div class="inner">${html.slice(h.length)}</div>`;
   if (!sheet.open) sheet.showModal();
-  sheet.scrollTop = 0;
+  // Chrome can go on drawing the sheet where the last one was scrolled to, though scrollTop says 0: a one-pixel nudge makes it look again
+  sheet.scrollTop = 1; requestAnimationFrame(() => { sheet.scrollTop = 0; });
   return sheet;
 }
+sheet.addEventListener('scroll', () => sheet.classList.toggle('scrolled', sheet.scrollTop > 6), { passive: true });
 export const closeSheet = () => { if (sheet.open) sheet.close(); };
 sheet.addEventListener('click', e => { if (e.target === sheet || e.target.closest('.x')) closeSheet(); });
 // drag the sheet down to dismiss it
@@ -164,17 +185,19 @@ sheet.addEventListener('touchend', () => { sheet.classList.remove('drag'); const
 
 export function hidePop() { pop.hidden = true; $$('.tok.sel').forEach(x => x.classList.remove('sel')); }
 function showPop(el) {
-  const t = el.dataset.t, w = D.byWord[t], host = el.closest('dialog') || document.body;
+  const t = el.dataset.t, { w, g, main: taught, more } = senseOf(t, el.dataset.p, el.dataset.m == null ? null : +el.dataset.m), host = el.closest('dialog') || document.body;
   // exactly this word is outlined while its bubble is open, and it is said at once
   $$('.tok.sel').forEach(x => x.classList.remove('sel')); el.classList.add('sel'); speak(t);
   if (pop.parentNode !== host) host.append(pop);
-  pop.innerHTML = `<div class="ph"><span class="pw"><small>${esc(el.dataset.p)}</small><b lang="zh-CN">${esc(t)}</b></span>${say(t)}${w ? starBtn(w.k) : ''}</div><p>${w && pos(w.pos) ? `<i>${esc(pos(w.pos))}</i> ` : ''}${esc(w ? w.g : D.dict[t] || 'No entry')}</p>`;
+  pop.innerHTML = `<div class="ph"><span class="pw"><small>${esc(el.dataset.p)}</small><b lang="zh-CN">${esc(t)}</b></span>${say(t)}${w ? starBtn(w.k) : ''}</div><p>${w && taught && pos(w.pos) ? `<i>${esc(pos(w.pos))}</i> ` : ''}${esc(g || 'No entry')}</p>${more.length ? `<div class="also"><b>It can also mean</b>${more.slice(0, 4).map(([r, m]) => `<span>${r ? `<i>${esc(r)}</i> ` : ''}${esc(m)}</span>`).join('')}</div>` : ''}`;
   pop.hidden = false; pop.style.left = pop.style.top = '0'; pop.style.animation = 'none';
   // inside a sheet "fixed" is measured from the sheet, so find where 0,0 really is; the bubble then grows out of the word
-  const o = pop.getBoundingClientRect(), r = el.getBoundingClientRect(), W = document.documentElement.clientWidth, mid = r.left + r.width / 2;
-  // the bubble never covers its word: above it when there is room under the lesson's top bar, otherwise below
-  const x = Math.max(12, Math.min(W - o.width - 12, mid - o.width / 2)), up = r.top - o.height - 12 > (document.body.classList.contains('playing') ? 64 : 8) || r.bottom + o.height + 12 > innerHeight;
-  pop.style.left = x - o.left + 'px'; pop.style.top = (up ? Math.max(4, r.top - o.height - 12) : r.bottom + 12) - o.top + 'px';
+  const o = pop.getBoundingClientRect(), r = el.getBoundingClientRect(), mid = r.left + r.width / 2;
+  // it stays inside what holds it: a sheet cuts off whatever leaves it, a lesson has its top bar
+  const box = host.matches('dialog') ? host.getBoundingClientRect() : { left: 0, right: document.documentElement.clientWidth, top: document.body.classList.contains('playing') ? 56 : 0, bottom: innerHeight };
+  // the bubble never covers its word: above it when there is room, otherwise below
+  const x = Math.max(box.left + 12, Math.min(box.right - o.width - 12, mid - o.width / 2)), up = r.top - o.height - 12 > box.top + 8 || r.bottom + o.height + 12 > box.bottom;
+  pop.style.left = x - o.left + 'px'; pop.style.top = (up ? Math.max(box.top + 4, r.top - o.height - 12) : r.bottom + 12) - o.top + 'px';
   pop.style.transformOrigin = `${mid - x}px ${up ? '100%' : '0'}`; pop.style.animation = '';
 }
 document.addEventListener('click', e => {
