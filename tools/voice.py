@@ -466,6 +466,27 @@ def mp3(out, f, lean=False):
         os.replace(f'{m}.{os.getpid()}', m)
     return open(m, 'rb').read()
 
+def published():
+    """What the published course (the last commit) speaks, and its clips: (texts, {theme: {pack: [(text, bytes), ...]}}). Lessons that are
+    live keep their sound while the shared data is being rewritten: pack never drops a clip the published data still speaks."""
+    import tempfile
+    show = lambda f: subprocess.run(['git', '-C', R, 'show', 'HEAD:' + f], capture_output=True)
+    global R
+    here, texts, clips = R, set(), {}
+    try:
+        with tempfile.TemporaryDirectory() as d:
+            subprocess.run(f'git -C "{R}" archive HEAD data | tar -x -C "{d}"', shell=True, check=True); R = d + '/'
+            texts = {t for *_, t, _ in lines()}; texts |= {'~' + t for t in texts}
+            for n in range(17):
+                for name, rows in json.load(open(f'{d}/data/voice{n}.json')).items():
+                    raw, at = show(f'voice/{name}.mp3').stdout, 0
+                    for r in rows:
+                        if r[0] in texts: clips.setdefault(n, {}).setdefault(name, []).append((r, raw[at:at + r[1]]))
+                        at += r[1]
+    except Exception as e: print('no published course to compare with:', e)
+    finally: R = here
+    return texts, clips
+
 def pack(out, old=''):
     """Each chapter's file holds its lines at normal speed, then the same lines spoken slowly (indexed as '~' + text).
     OLD: a folder of earlier clips, used for a sentence or a tile (never a headword) that has no new clip yet."""
@@ -492,13 +513,21 @@ def pack(out, old=''):
         if master(t, slow) in have: return mp3(out, master(t, slow), slow and not short(t))
         if not slow and old and kind[t] and os.path.exists(f'{old}/{name(t)}'): borrowed.add(t); return open(f'{old}/{name(t)}', 'rb').read()   # never for a headword
     index, size, borrowed, slow = collections.defaultdict(dict), 0, set(), 0
+    live, kept = published()[1], 0
     with ThreadPoolExecutor(3) as pool:
         for (n, p), ts in rows.items():
             a = [(t, b) for t, b in zip(ts, pool.map(clip, ts)) if b or lacking.add(t)]
             b = [('~' + t, b) for t, b in zip(ts, pool.map(lambda t: clip(t, True), ts)) if b]
+            mine, flag = {t for t, _ in a + b}, {t: 1 for t in ts if hfile(t) in have}
+            for r, x in live.get(n, {}).pop(p, []):                                   # still spoken by the published course, no longer by the shared data
+                if r[0] not in mine: (b if r[0][0] == '~' else a).append((r[0], x)); flag[r[0]] = len(r) > 2; kept += 1
             write(f'{R}voice/{p}.mp3', b''.join(x[1] for x in a + b))
-            index[n][p] = [[t, len(x)] + [1] * (hfile(t) in have) for t, x in a + b]; size += sum(len(x) for _, x in a + b); slow += len(b)
+            index[n][p] = [[t, len(x)] + [1] * bool(flag.get(t)) for t, x in a + b]; size += sum(len(x) for _, x in a + b); slow += len(b)
+    for n, ps in live.items():                                                        # a whole file the shared data no longer has
+        for p, rs in ps.items():
+            rs.sort(key=lambda z: z[0][0][0] == '~'); write(f'{R}voice/{p}.mp3', b''.join(x for _, x in rs)); index[n][p] = [r for r, _ in rs]; kept += len(rs)
     for n in range(17): write(f'{R}data/voice{n}.json', json.dumps(index[n], ensure_ascii=False, separators=(',', ':')).encode())
+    print(kept, 'clips kept for lines only the published course still speaks')
     big = max(os.path.getsize(f'{R}voice/{p}.mp3') for _, p in rows)
     people = len({r[0] for x in index.values() for rs in x.values() for r in rs if len(r) > 2})
     print(f'{sum(len(r) for x in index.values() for r in x.values())} clips ({slow} of them slow, {people} words read by a person) in {len(rows)} files, {size / 1e6:.0f} MB, largest {big / 1e6:.1f} MB; '

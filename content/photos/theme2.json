@@ -1,9 +1,13 @@
 {
  "cover": "t2u1",
  "t2u1": {
+  "cover": {
+   "p": 10628391,
+   "f": "55 50"
+  },
   "lead": {
-   "p": 6568249,
-   "f": "50 30"
+   "p": 19491628,
+   "f": "50 55"
   },
   "story": {
    "p": 16209063,
@@ -16,21 +20,42 @@
      "f": "55 55",
      "s": "小 猫 躺 在 窗台 上 睡觉 。",
      "e": "The cat is lying asleep on the windowsill.",
-     "hint": "A cat asleep on the windowsill"
+     "hint": "A cat asleep on the windowsill",
+     "no": [
+      "舒适",
+      "房屋",
+      "住房",
+      "空间"
+     ]
     },
     {
      "p": 18995247,
      "f": "50 50",
      "s": "阳台 上 挂 着 刚 洗 的 衣服 。",
      "e": "Freshly washed clothes are hanging on the balcony.",
-     "hint": "Clean washing hanging on the balcony"
+     "hint": "Clean washing hanging on the balcony",
+     "no": [
+      "公寓",
+      "房屋",
+      "住房",
+      "装饰",
+      "窗台",
+      "二手"
+     ]
     },
     {
      "p": 19852365,
      "f": "50 65",
      "s": "长 长 的 台阶 一直 通 到 上面 。",
      "e": "The long flight of steps leads all the way up.",
-     "hint": "A long flight of steps leading up"
+     "hint": "A long flight of steps leading up",
+     "no": [
+      "窄",
+      "宽",
+      "房屋",
+      "住房",
+      "住址"
+     ]
     }
    ],
    [
@@ -39,28 +64,54 @@
      "f": "50 50",
      "s": "这 条 路 很 窄 ， 两 边 都 是 高 墙 。",
      "e": "This lane is very narrow, with high walls on both sides.",
-     "hint": "A narrow lane between two high walls"
+     "hint": "A narrow lane between two high walls",
+     "no": [
+      "台阶",
+      "宽",
+      "空间",
+      "房屋",
+      "住房"
+     ]
     },
     {
      "p": 14547139,
      "f": "70 60",
      "s": "卧室 里 有 一 张 大 床 ， 灯 开 着 。",
      "e": "There is a big bed in the bedroom, and the light is on.",
-     "hint": "A bedroom with a big bed, light on"
+     "hint": "A bedroom with a big bed, light on",
+     "no": [
+      "舒适",
+      "装饰",
+      "空间",
+      "公寓",
+      "宽",
+      "住房",
+      "房屋",
+      "窗台",
+      "书房"
+     ]
     },
     {
      "p": 19814650,
      "f": "30 60",
      "s": "书房 里 有 书架 、 桌子 和 电脑 。",
      "e": "The study has a bookshelf, a desk and a computer.",
-     "hint": "A study with bookshelf, desk and computer"
+     "hint": "A study with bookshelf, desk and computer",
+     "no": [
+      "舒适",
+      "空间",
+      "窗台",
+      "公寓",
+      "宽",
+      "住房",
+      "房屋",
+      "卧室",
+      "装饰",
+      "二手"
+     ]
     }
    ]
-  ],
-  "cover": {
-   "p": 10628391,
-   "f": "55 50"
-  }
+  ]
  },
  "t2u2": {
   "lead": {

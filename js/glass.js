@@ -32,8 +32,34 @@ const ro = lens && new ResizeObserver(es => es.forEach(({ target: el }) => {
     f.innerHTML = `<feImage href="${map(w, h, r, Math.min(24, h / 2))}" x="0" y="0" width="${w}" height="${h}" result="m"/><feGaussianBlur in="SourceGraphic" stdDeviation="${blur}" result="b"/><feDisplacementMap in="b" in2="m" scale="54" xChannelSelector="R" yChannelSelector="G"/><feColorMatrix type="saturate" values="1.35"/>`;
     host.append(f); made[key] = 'lens' + n++;
   }
-  el.style.backdropFilter = `url(#${made[key]})`; on.set(el, key);
+  on.set(el, key); el.dataset.lens = made[key]; if (!plain) el.style.backdropFilter = `url(#${made[key]})`;
 }));
+// A phone that cannot keep up. The lens is drawn again by the graphics chip on every frame in which the page moves under it. While the
+// page scrolls, the time between frames is watched; if a good part of them come late, the glass goes back to the plain kind the style
+// sheets already hold for other browsers (blur and a bright rim, no bending), once, when the scroll has come to rest, and stays that way
+// for the visit and for two weeks after. It never goes the other way during a visit. Watching ends after about five seconds of smooth scrolling.
+const KEY = 'yunhai.glass', DAYS = 14;
+let plain = false, judged = !lens;
+try { const t = +localStorage.getItem(KEY); if (t && Date.now() - t < DAYS * 864e5) plain = judged = true; } catch { /* no storage: judged again each visit */ }
+function goPlain() {
+  plain = judged = true; try { localStorage.setItem(KEY, Date.now()); } catch { /* as above */ }
+  document.querySelectorAll('[data-lens]').forEach(el => { el.style.backdropFilter = ''; });
+}
+export const glassKind = () => (lens && !plain ? 'lens' : 'plain');
+if (lens && !judged) {
+  let raf = 0, prev = 0, idle = 0, gaps = [], good = 0, want = false;
+  const tick = t => {
+    raf = 0; if (judged) return;
+    if (prev) { const d = t - prev; if (d < 250) gaps.push(d); }   // a longer gap is the app going to the background, not a slow frame
+    prev = t;
+    if (gaps.length >= 90) {
+      const g = gaps.slice().sort((a, b) => a - b), frame = g[9], late = gaps.filter(d => d > frame * 1.7 + 2).length; gaps = [];
+      if (late >= 27) want = true; else if ((good += 90) >= 270) judged = true;   // three frames in ten late: too much for this phone
+    }
+    if (performance.now() - idle < 120) raf = requestAnimationFrame(tick); else { prev = 0; if (want) goPlain(); }
+  };
+  addEventListener('scroll', () => { if (judged) return; idle = performance.now(); raf ||= requestAnimationFrame(tick); }, { passive: true });
+}
 export function glass(root = document) { if (lens) root.querySelectorAll(WHICH).forEach(el => ro.observe(el)); }
 // lessons redraw their buttons as you answer
 if (lens) new MutationObserver(ms => { for (const m of ms) for (const x of m.addedNodes) if (x.nodeType === 1) { if (x.matches(WHICH)) ro.observe(x); glass(x); } }).observe(document.querySelector('#main'), { childList: true, subtree: true });

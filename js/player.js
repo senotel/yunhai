@@ -81,7 +81,7 @@ function keep() { const { id, q, i, n, right, asked, missed, tally, sp, ms, sig 
 /* ---------- the frame: it stays put while the steps slide past ---------- */
 function shell() {
   main.innerHTML = `<div class="play"><header class="ptop"><button class="ib quit" aria-label="Leave">${icon('x')}</button>
-    <div class="track" role="progressbar" aria-label="Progress" aria-valuemin="0" aria-valuemax="100"><span style="width:${pct}%"><i class="burst"></i></span></div>
+    <div class="track" role="progressbar" aria-label="Progress" aria-valuemin="0" aria-valuemax="100" style="--v:${pct / 100}"><b><span></span></b><i class="tip"><i class="burst"></i></i></div>
     <button class="ib noear" aria-label="I can’t listen now" hidden>${icon('noear')}</button><button class="ib disp" aria-label="Display">${icon('display')}</button><button class="ib more" aria-label="More">${icon('more')}</button></header><div class="stage"></div></div>`;
   $('.quit').onclick = quit; $('.disp').onclick = openDisplay; $('.more').onclick = menu; $('.noear').onclick = cantListen;
 }
@@ -132,7 +132,7 @@ function draw() {
 }
 function bar(spark) {
   pct = Math.max(pct, 100 * run.i / Math.max(run.n, run.q.length)); if (spark) pct = Math.max(pct, 100 * (run.i + 1) / Math.max(run.n, run.q.length));
-  const t = $('.track'); t.setAttribute('aria-valuenow', Math.round(pct)); t.firstChild.style.width = pct + '%';
+  const t = $('.track'); t.setAttribute('aria-valuenow', Math.round(pct)); t.style.setProperty('--v', pct / 100);   // the bar is slid by transform (css/shell.css), never resized
   if (spark) { const b = $('.burst'); t.classList.add('won'); b.classList.remove('go'); void b.offsetWidth; b.classList.add('go'); }
 }
 const next = () => { closeSheet(); run.i++; draw(); };

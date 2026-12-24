@@ -44,7 +44,9 @@
 .uh small{display:flex;align-items:center;justify-content:center;gap:5px;margin-bottom:4px;font-size:var(--t-sm);font-weight:400;letter-spacing:0;color:var(--muted)}.uh .ic{width:16px;height:16px}.gilt .ic{color:var(--gold)}
 .uh .goal{margin:10px auto 0;max-width:36em;font-size:15px;line-height:22px;color:var(--ink2);text-wrap:balance}
 .uh h2 span{display:block;margin-top:5px;font-size:var(--t-md);font-weight:400;letter-spacing:.02em;color:var(--muted)}
-@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){.uh .photo img{height:116%;top:-8%;animation:p-drift linear both;animation-timeline:view()}@keyframes p-drift{from{translate:0 -6%}to{translate:0 6%}}}}
+@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){.uh .photo img{height:116%;top:-8%;animation:p-drift linear both;animation-timeline:view()}@keyframes p-drift{from{translate:0 -6%}to{translate:0 6%}}
+/* a photo that is greyed is drawn once and left alone: drifting inside a filter would redraw the filter on every frame of a scroll */
+.uh.far .photo img{animation:none;translate:none}}}
 
 /* the stop's bubble grows out of the stop: kind, title, where you stand, one button */
 .bub1{position:absolute;z-index:6;width:332px;padding:16px 18px 18px;border-radius:var(--r-lg);background:light-dark(#1b1b1d,#f6f6f7);color:light-dark(#fff,#111112);box-shadow:inset 0 1px 0 #ffffff2e,0 24px 44px -18px var(--shade),0 2px 6px light-dark(#10111426,#0006);transform-origin:var(--x) -12px;animation:p-grow .4s var(--spring-soft)}

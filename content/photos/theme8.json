@@ -86,9 +86,9 @@
     {
      "p": 7564236,
      "f": "50 50",
-     "s": "她 把 一 张 名片 放 到 别人 手 里 。",
-     "e": "She puts a business card into someone's hand.",
-     "hint": "A business card placed in someone's hand"
+     "s": "她 手 里 拿 着 一 张 名片 。",
+     "e": "She is holding a business card in her hand.",
+     "hint": "Holding a business card in one hand"
     }
    ],
    [
@@ -100,8 +100,8 @@
      "hint": "Empty red seats: nobody attended"
     },
     {
-     "p": 5673472,
-     "f": "45 40",
+     "p": 8937591,
+     "f": "50 40",
      "s": "老板 穿 着 西装 ， 低头 看 着 电脑 。",
      "e": "The boss, in a suit, is looking down at his computer.",
      "hint": "The boss in a suit, eyes on his screen"
@@ -213,7 +213,7 @@
    ],
    [
     {
-     "p": 4245986,
+     "p": 4245978,
      "f": "50 50",
      "s": "她 一 个 人 提起 了 一 个 大 纸箱 。",
      "e": "She has lifted a big cardboard box all by herself.",

@@ -12,15 +12,15 @@
   "pics": [
    [
     {
-     "p": 19101377,
-     "f": "50 40",
+     "p": 20185326,
+     "f": "50 25",
      "s": "她 走 在 路 上 ， 一直 低头 看 手机 。",
      "e": "She walks along with her head down, looking at her phone.",
      "hint": "Head down over her phone outdoors"
     },
     {
      "p": 8638040,
-     "f": "45 50",
+     "f": "50 30",
      "s": "她 把 手 放 在 腰 上 ， 好像 很 疼 。",
      "e": "She puts her hand on her lower back; it seems to hurt.",
      "hint": "Hand on her aching lower back"
@@ -356,11 +356,11 @@
      "hint": "Trying out writing on a red lantern"
     },
     {
-     "p": 8942123,
-     "f": "60 50",
-     "s": "他 打开 医疗 箱 ， 准备 工作 。",
-     "e": "He opens the orange medical kit and gets ready to work.",
-     "hint": "Opening an orange medical kit"
+     "p": 8942080,
+     "f": "50 60",
+     "s": "他 打开 医疗 包 ， 准备 工作 。",
+     "e": "He opens the medical bag and gets ready to work.",
+     "hint": "Opening a red medical bag"
     },
     {
      "p": 16246680,

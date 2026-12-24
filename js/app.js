@@ -14,6 +14,7 @@ import { setPage, ownCards } from './sets.js';
 import { tabAt } from './tabs.js';
 import { paintDisplay } from './display.js';
 import { $, $$, D, main, loadCourse, nodeOf, dueCards, closeSheet, hidePop } from './core.js';
+import { arrive } from './motion.js';
 
 /* ---------- routing ---------- */
 // Cloud and Progress are fetched just after the start, so that Learn opens at once; when one is asked for sooner, it is drawn as it lands.
@@ -38,7 +39,7 @@ function route({ back = false } = {}) {
   $$('#tabs a').forEach(a => a.dataset.i === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   tabAt($$('#tabs a').findIndex(a => a.hasAttribute('aria-current')));
   if (page === 'learn') home();
-  scrollTo(0, 0); PAGES[page](rest); badge(); glass();
+  scrollTo(0, 0); PAGES[page](rest); badge(); glass(); arrive(main);
   // going back returns to where you were on that page
   if (back && scrolls[key] && page !== 'learn') scrollTo(0, scrolls[key]);
 }

@@ -15,9 +15,11 @@
        "s": "她 在 公司 附近 租 了 一 套 公寓 ， 有 两 个 房间 。",
        "e": "She rented a flat with two rooms near her office.",
        "x": [
-        "押金",
-        "台灯"
-       ]
+        "牛奶",
+        "天气"
+       ],
+       "s2": "她 和 两 个 伙伴 一起 租 了 一 套 公寓 。",
+       "e2": "She rents a flat together with two companions."
       },
       {
        "k": "中介",
@@ -25,9 +27,11 @@
        "s": "我 是 通过 中介 找到 这 套 房子 的 ， 付 了 一些 服务费 。",
        "e": "I found this flat through an agent and paid a service fee.",
        "x": [
-        "押金",
-        "阳台"
-       ]
+        "季节",
+        "牛奶"
+       ],
+       "s2": "这个 中介 很 真诚 ， 我们 都 信任 他 。",
+       "e2": "This agent is very sincere, and we all trust him."
       },
       {
        "k": "押金",
@@ -35,9 +39,11 @@
        "s": "房东 说 ， 我 搬走 的 时候 会 把 押金 还 给 我 。",
        "e": "The landlord said I'd get my deposit back when I move out.",
        "x": [
-        "中介",
-        "台阶"
-       ]
+        "季节",
+        "天气"
+       ],
+       "s2": "房东 亲自 把 押金 送 了 过来 ， 真 让 人 惊喜 。",
+       "e2": "The landlord brought the deposit round himself. What a nice surprise!"
       },
       {
        "k": "租金",
@@ -45,19 +51,23 @@
        "s": "这 套 房子 的 租金 每 个 月 五千 块 ， 太 贵 了 。",
        "e": "The rent on this flat is five thousand yuan a month. It's too expensive.",
        "x": [
-        "空间",
-        "住址"
-       ]
+        "天气",
+        "护照"
+       ],
+       "s2": "他 请求 房东 少 收 一点儿 租金 。",
+       "e2": "He asked the landlord to take a little less rent."
       },
       {
        "k": "住房",
        "g": "housing",
-       "s": "这个 城市 的 人口 增加 得 太 快 ， 住房 越来越 紧张 。",
-       "e": "This city's population is growing too fast, and housing is in ever shorter supply.",
+       "s": "来 这个 城市 工作 的 人 越来越 多 ， 住房 也 越来越 紧张 。",
+       "e": "More and more people are coming to this city to work, and housing is getting scarcer and scarcer.",
        "x": [
-        "台阶",
-        "日历"
-       ]
+        "颜色",
+        "个子"
+       ],
+       "s2": "两 家 公司 联合 起来 ， 为 年轻 人 解决 住房 问题 。",
+       "e2": "Two companies have joined forces to solve the housing problem for young people."
       },
       {
        "k": "房屋",
@@ -65,9 +75,11 @@
        "s": "大风 过后 ， 村子 里 许多 房屋 都 倒 了 ， 人们 没有 地方 住 。",
        "e": "After the gale, many houses in the village had collapsed, and people had nowhere to live.",
        "x": [
-        "押金",
-        "住址"
-       ]
+        "饼干",
+        "季节"
+       ],
+       "s2": "她 舍得 花钱 ， 把 旧 房屋 重新 修 了 一 遍 。",
+       "e2": "She was willing to spend the money and had the old house done up from top to bottom."
       },
       {
        "k": "退还",
@@ -75,9 +87,11 @@
        "s": "商品 有 质量 问题 ， 商店 应该 把 钱 退还 给 顾客 。",
        "e": "If goods are faulty, the shop should refund the customer's money.",
        "x": [
-        "安装",
-        "寻找"
-       ]
+        "打扫",
+        "感冒"
+       ],
+       "s2": "商店 马上 把 钱 退还 给 我 ， 我 给 了 他们 一 个 好评 。",
+       "e2": "The shop refunded my money at once, and I gave them a good review."
       },
       {
        "k": "住址",
@@ -85,9 +99,11 @@
        "s": "请 在 表格 上 写 清楚 你 的 姓名 和 住址 。",
        "e": "Please write your name and home address clearly on the form.",
        "x": [
-        "台阶",
-        "窗台"
-       ]
+        "天气",
+        "冰箱"
+       ],
+       "s2": "请 大家 各自 写 下 自己 的 住址 。",
+       "e2": "Would everyone please write down their own address."
       },
       {
        "k": "二手",
@@ -95,9 +111,11 @@
        "s": "这 辆 二手 车 虽然 旧 了 点儿 ， 但是 价格 很 便宜 。",
        "e": "This second-hand car is a little old, but the price is very low.",
        "x": [
-        "舒适",
-        "整齐"
-       ]
+        "年轻",
+        "健康"
+       ],
+       "s2": "他 热爱 音乐 ， 用 第一 个 月 的 工资 买 了 二手 钢琴 。",
+       "e2": "He loves music, and he spent his first month's pay on a second-hand piano."
       },
       {
        "k": "宿舍",
@@ -105,9 +123,11 @@
        "s": "大学 四 年 ， 我 和 三 个 同学 住 在 同 一 间 宿舍 。",
        "e": "For four years at university I shared a dorm room with three classmates.",
        "x": [
-        "押金",
-        "柜子"
-       ]
+        "天气",
+        "颜色"
+       ],
+       "s2": "我们 宿舍 的 阿姨 很 善良 ， 同学 们 都 称赞 她 。",
+       "e2": "The lady who looks after our dormitory is very kind, and all the students praise her."
       },
       {
        "k": "调1",
@@ -115,9 +135,11 @@
        "s": "他 去年 被 公司 调 到 上海 工作 了 。",
        "e": "His company transferred him to Shanghai last year.",
        "x": [
-        "浇",
-        "剪"
-       ]
+        "喝",
+        "穿"
+       ],
+       "s2": "经理 想 把 他 调 走 ， 他 请求 留 下来 。",
+       "e2": "The manager wants to transfer him, but he has asked to stay."
       }
      ],
      "grammar": {
@@ -148,7 +170,21 @@
       {
        "w": "小孙",
        "s": "不错 。 租金 一 个 月 多少 钱 ？",
-       "e": "Not bad. How much is the rent per month?"
+       "e": "Not bad. How much is the rent per month?",
+       "how": "pick",
+       "cue": "You are Xiao Sun. Say it is not bad, then ask how much the rent is per month.",
+       "x": [
+        {
+         "s": "不错 。 押金 一共 多少 钱 ？",
+         "e": "Not bad. How much is the deposit altogether?",
+         "why": "押金 is the deposit. You want the monthly rent, 租金."
+        },
+        {
+         "s": "不错 。 这 套 公寓 有 几 个 房间 ？",
+         "e": "Not bad. How many rooms does this flat have?",
+         "why": "This asks how many rooms there are, not what it costs."
+        }
+       ]
       },
       {
        "w": "中介",
@@ -158,7 +194,10 @@
       {
        "w": "小孙",
        "s": "押金 以后 会 退还 吗 ？",
-       "e": "Will the deposit be refunded later?"
+       "e": "Will the deposit be refunded later?",
+       "how": "build",
+       "cue": "Ask if the deposit will be refunded later.",
+       "x": []
       },
       {
        "w": "中介",
@@ -168,7 +207,21 @@
       {
        "w": "小孙",
        "s": "太 贵 了 ， 我 还是 先 住 公司 的 宿舍 吧 。",
-       "e": "It's too expensive. I'd better stay in the company dormitory for now."
+       "e": "It's too expensive. I'd better stay in the company dormitory for now.",
+       "how": "pick",
+       "cue": "Say it is too expensive, so you will stay in the company dormitory for now.",
+       "x": [
+        {
+         "s": "不 太 贵 ， 我 明天 就 搬 进来 吧 。",
+         "e": "It's not too expensive. I'll move in tomorrow.",
+         "why": "This accepts the flat. You want to say it costs too much."
+        },
+        {
+         "s": "太 贵 了 ， 我 还是 先 住 朋友 的 公寓 吧 。",
+         "e": "It's too expensive. I'd better stay in a friend's flat for now.",
+         "why": "朋友的公寓 is a friend's flat. You want 公司的宿舍."
+        }
+       ]
       }
      ],
      "qs": [
@@ -190,7 +243,8 @@
        ],
        "a": 1
       }
-     ]
+     ],
+     "me": "小孙"
     },
     {
      "en": "Looking Round the Rooms",
@@ -202,9 +256,11 @@
        "s": "她 的 卧室 里 只 有 一 张 床 和 一 个 衣柜 。",
        "e": "There's only a bed and a wardrobe in her bedroom.",
        "x": [
-        "窗台",
-        "口袋"
-       ]
+        "杯子",
+        "护照"
+       ],
+       "s2": "他 的 卧室 很 小 ， 可是 他 舍不得 搬走 。",
+       "e2": "His bedroom is tiny, but he can't bear to move out."
       },
       {
        "k": "书房",
@@ -212,9 +268,11 @@
        "s": "爸爸 喜欢 一 个 人 在 书房 里 看书 、 写 文章 。",
        "e": "Dad likes to be alone in the study, reading and writing.",
        "x": [
-        "口袋",
-        "台阶"
-       ]
+        "冰箱",
+        "杯子"
+       ],
+       "s2": "爷爷 热爱 写字 ， 每天 都 要 在 书房 里 坐 两 个 小时 。",
+       "e2": "Grandpa loves calligraphy and sits in the study for two hours every day."
       },
       {
        "k": "阳台",
@@ -222,9 +280,11 @@
        "s": "妈妈 把 洗 好 的 衣服 挂 在 阳台 上 。",
        "e": "Mum hung the clean clothes on the balcony.",
        "x": [
-        "台阶",
-        "开水"
-       ]
+        "天气",
+        "生日"
+       ],
+       "s2": "奶奶 热爱 生活 ， 阳台 上 全 是 她 养 的 花 。",
+       "e2": "Grandma loves life, and the balcony is full of flowers she has grown."
       },
       {
        "k": "空间",
@@ -232,9 +292,11 @@
        "s": "客厅 里 东西 太 多 ， 一点儿 活动 的 空间 都 没有 。",
        "e": "There's so much stuff in the living room that there's no space to move.",
        "x": [
-        "墙",
-        "住址"
-       ]
+        "天气",
+        "饼干"
+       ],
+       "s2": "夫妻 之间 也 要 给 对方 一点儿 个人 空间 。",
+       "e2": "Even husbands and wives should give each other a little personal space."
       },
       {
        "k": "宽",
@@ -242,9 +304,11 @@
        "s": "这 条 马路 很 宽 ， 六 辆 车 可以 同时 通过 。",
        "e": "This road is wide enough for six cars side by side.",
        "x": [
-        "薄",
-        "窄"
-       ]
+        "甜",
+        "渴"
+       ],
+       "s2": "这 张 桌子 太 宽 了 ， 搬 不 进去 。",
+       "e2": "This table is too wide. It won't go in."
       },
       {
        "k": "窄",
@@ -252,9 +316,11 @@
        "s": "楼梯 太 窄 了 ， 两 个 人 不能 同时 走 。",
        "e": "The stairs are too narrow for two people at once.",
        "x": [
-        "宽",
-        "淡"
-       ]
+        "饿",
+        "咸"
+       ],
+       "s2": "这 条 胡同 很 窄 ， 汽车 开 不 进去 。",
+       "e2": "This alley is so narrow that cars can't get in."
       },
       {
        "k": "舒适",
@@ -262,19 +328,23 @@
        "s": "这 家 酒店 的 房间 干净 舒适 ， 客人 都 很 满意 。",
        "e": "The rooms in this hotel are clean and comfortable, and the guests are all pleased.",
        "x": [
-        "糟糕",
-        "斜"
-       ]
+        "迟到",
+        "生气"
+       ],
+       "s2": "这 双 鞋 又 舒适 又 便宜 ， 顾客 都 给 了 好评 。",
+       "e2": "These shoes are both comfortable and cheap, and customers have all given them good reviews."
       },
       {
        "k": "装饰",
        "g": "to decorate; decoration",
-       "s": "他们 用 鲜花 和 气球 装饰 了 整个 房间 。",
-       "e": "They decorated the whole room with flowers and balloons.",
+       "s": "他们 用 鲜花 装饰 了 整个 房间 。",
+       "e": "They decorated the whole room with flowers.",
        "x": [
-        "浇",
-        "寻找"
-       ]
+        "参加",
+        "感冒"
+       ],
+       "s2": "她 在 包 上 别 了 一 朵 小 花 做 装饰 。",
+       "e2": "She pinned a little flower to her bag as decoration."
       },
       {
        "k": "窗台",
@@ -282,9 +352,11 @@
        "s": "小猫 喜欢 坐 在 窗台 上 看 外面 的 鸟 。",
        "e": "The kitten likes to sit on the windowsill and watch the birds outside.",
        "x": [
-        "开水",
-        "租金"
-       ]
+        "天气",
+        "生日"
+       ],
+       "s2": "邻居 去 旅行 了 ， 我 替 她 照顾 窗台 上 的 花 。",
+       "e2": "My neighbour is away on a trip, so I look after the flowers on her windowsill for her."
       },
       {
        "k": "台阶",
@@ -292,9 +364,11 @@
        "s": "爷爷 扶 着 墙 ， 一 步 一 步 地 走 下 台阶 。",
        "e": "Holding on to the wall, Grandpa came down the steps one at a time.",
        "x": [
-        "口袋",
-        "书架"
-       ]
+        "天气",
+        "牛奶"
+       ],
+       "s2": "他 替 奶奶 拿 着 包 ， 扶 她 走 上 台阶 。",
+       "e2": "He carried Grandma's bag for her and helped her up the steps."
       }
      ],
      "grammar": {
@@ -325,7 +399,10 @@
       {
        "w": "小孙",
        "s": "能 不能 在 这儿 放 一 张 书桌 ？",
-       "e": "Could I put a desk here?"
+       "e": "Could I put a desk here?",
+       "how": "build",
+       "cue": "Ask if you could put a desk here.",
+       "x": []
       },
       {
        "w": "房东",
@@ -335,17 +412,45 @@
       {
        "w": "小孙",
        "s": "那 放 在 窗台 旁边 呢 ？",
-       "e": "What about next to the windowsill?"
+       "e": "What about next to the windowsill?",
+       "how": "pick",
+       "cue": "Suggest putting it next to the windowsill instead.",
+       "x": [
+        {
+         "s": "那 放 在 阳台 上 呢 ？",
+         "e": "What about on the balcony, then?",
+         "why": "阳台 is the balcony. The windowsill is 窗台."
+        },
+        {
+         "s": "那 从 窗台 旁边 搬走 呢 ？",
+         "e": "What about moving it away from the windowsill, then?",
+         "why": "搬走 takes it away. You want to put it there: 放在."
+        }
+       ]
       },
       {
        "w": "房东",
-       "s": "可以 ， 那儿 光线 好 ， 房间 也 显得 宽 一些 。",
-       "e": "That'll do. The light is good there, and it makes the room look wider."
+       "s": "可以 。 告诉 你 一 个 小 秘密 ， 那儿 早上 有 太阳 ， 房间 也 显得 宽 一些 。",
+       "e": "That'll do. I'll tell you a little secret: you get the sun there in the morning, and it makes the room look wider too."
       },
       {
        "w": "小孙",
        "s": "好 ， 我 自己 再 装饰 一下 ， 就 更 好 了 。",
-       "e": "Good. Once I've decorated it a bit myself, it'll be even better."
+       "e": "Good. Once I've decorated it a bit myself, it'll be even better.",
+       "how": "pick",
+       "cue": "Agree. Say it'll be even better once you've decorated it a bit yourself.",
+       "x": [
+        {
+         "s": "好 ， 请 您 再 装饰 一下 ， 就 更 好 了 。",
+         "e": "Good. If you'd decorate it a bit more, it would be even better.",
+         "why": "请您 asks the landlord to do it. You will do it: 我自己."
+        },
+        {
+         "s": "好 ， 我 自己 再 打扫 一下 ， 就 更 好 了 。",
+         "e": "Good. Once I've cleaned it a bit myself, it'll be even better.",
+         "why": "打扫 is to clean. To decorate is 装饰."
+        }
+       ]
       }
      ],
      "qs": [
@@ -367,7 +472,8 @@
        ],
        "a": 1
       }
-     ]
+     ],
+     "me": "小孙"
     },
     {
      "en": "Moving Day",

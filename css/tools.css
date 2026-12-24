@@ -73,7 +73,7 @@
 .tnow{min-height:104px;display:grid;align-content:center;justify-items:center;gap:8px;font-size:var(--t-lg)}.tnow .zh{justify-content:center}.tnow .en{font-size:15px;color:var(--ink2);max-width:36ch}
 .thid,.tpeek{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:var(--r-full);font-size:15px;color:var(--muted)}.thid .ic,.tpeek .ic{width:18px;height:18px}
 .tctl{display:flex;align-items:center;gap:22px}.tctl .round{background:var(--fill);box-shadow:none}.tctl .round::after{display:none}.tools .tctl .round.big{width:68px;height:68px;font-size:26px;background:var(--ink);color:var(--paper)}
-.tbar2{width:100%;height:4px;border-radius:2px;background:var(--fill2);overflow:hidden}.tbar2 i{display:block;height:100%;background:var(--ink);transition:width var(--d-base) var(--ease)}
+.tbar2{width:100%;height:4px;border-radius:2px;background:var(--fill2);overflow:hidden}.tbar2 i{display:block;height:100%;background:var(--ink);transform-origin:0 50%;transform:scaleX(0);transition:transform var(--d-base) var(--ease)}[dir=rtl] .tbar2 i{transform-origin:100% 50%}
 
 /* tones */
 .tshape{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:4px 6px}.tshape span{display:grid;justify-items:center;gap:1px;width:34px}.tshape svg{width:30px;height:28px;border-radius:6px;background:linear-gradient(var(--line),var(--line)) 0 50%/100% .5px no-repeat}

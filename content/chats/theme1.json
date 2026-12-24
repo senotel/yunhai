@@ -1272,19 +1272,19 @@
      "h": 0
     },
     {
-     "a": "小王 拿到 奖学金 了 ， 你 听说 了 吗 ？",
-     "ae": "Xiao Wang got a scholarship. Have you heard?",
-     "b": "听说 了 ， 大家 都 替 他 高兴 。",
-     "be": "Yes, everyone's happy for him.",
+     "a": "她 头发 上 别 着 的 是 什么 ？",
+     "ae": "What's that pinned in her hair?",
+     "b": "是 她 女儿 做 的 小 花 。",
+     "be": "It's a little flower her daughter made.",
      "x": [
-      "听说 了 ， 大家 都 替 他 难过 。",
-      "听说 了 ， 小王 也 替 我 高兴 。"
+      "是 她 女儿 帮 她 别 的 。",
+      "她 女儿 的 头发 特别 长 。"
      ],
-     "q": "How does everyone feel about the news?",
+     "q": "What is in her hair?",
      "o": [
-      "Happy for him",
-      "Sorry for him",
-      "Surprised at him"
+      "A flower her daughter made",
+      "A flower her daughter picked",
+      "A pin her daughter bought"
      ],
      "h": 1
     },
@@ -1323,6 +1323,40 @@
      "h": 1
     },
     {
+     "a": "这 朵 花 放 在 哪儿 好看 ？",
+     "ae": "Where would this flower look nice?",
+     "b": "别 在 衣服 上 吧 。",
+     "be": "Pin it on your clothes.",
+     "x": [
+      "这 朵 花 是 昨天 买 的 。",
+      "我 觉得 红色 的 更 好看 。"
+     ],
+     "q": "Where should the flower go?",
+     "o": [
+      "On the clothes",
+      "In a vase",
+      "In the hair"
+     ],
+     "h": 1
+    },
+    {
+     "a": "小王 拿到 奖学金 了 ， 你 听说 了 吗 ？",
+     "ae": "Xiao Wang got a scholarship. Have you heard?",
+     "b": "听说 了 ， 大家 都 替 他 高兴 。",
+     "be": "Yes, everyone's happy for him.",
+     "x": [
+      "听说 了 ， 大家 都 替 他 难过 。",
+      "听说 了 ， 小王 也 替 我 高兴 。"
+     ],
+     "q": "How does everyone feel about the news?",
+     "o": [
+      "Happy for him",
+      "Sorry for him",
+      "Surprised at him"
+     ],
+     "h": 1
+    },
+    {
      "a": "这 个 蛋糕 是 在 哪儿 买 的 ？",
      "ae": "Where did you buy this cake?",
      "b": "这 是 我 妈妈 亲自 做 的 。",
@@ -1336,23 +1370,6 @@
       "Mum made it",
       "Mum bought it",
       "Mum was given it"
-     ],
-     "h": 1
-    },
-    {
-     "a": "她 头发 上 别 着 的 是 什么 ？",
-     "ae": "What's that pinned in her hair?",
-     "b": "是 她 女儿 做 的 小 花 。",
-     "be": "It's a little flower her daughter made.",
-     "x": [
-      "是 她 女儿 帮 她 别 的 。",
-      "她 女儿 的 头发 特别 长 。"
-     ],
-     "q": "What is in her hair?",
-     "o": [
-      "A flower her daughter made",
-      "A flower her daughter picked",
-      "A pin her daughter bought"
      ],
      "h": 1
     }

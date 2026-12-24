@@ -969,7 +969,8 @@
    "这么贵的相机，你怎么舍得借给他？｜他比我更会用相机。": "The speaker says 他比我更会用相机.",
    "新来的同事是什么样的人？｜她很善良，常常帮助别人。": "The answer is 她很善良, she is kind-hearted.",
    "这个蛋糕是在哪儿买的？｜这是我妈妈亲自做的。": "The answer is 我妈妈亲自做的, so Mum made it herself.",
-   "她头发上别着的是什么？｜是她女儿做的小花。": "The answer is 她女儿做的小花, a flower her daughter made."
+   "她头发上别着的是什么？｜是她女儿做的小花。": "The answer is 她女儿做的小花, a flower her daughter made.",
+   "这朵花放在哪儿好看？｜别在衣服上吧。": "The answer is 别在衣服上, pin it on your clothes."
   },
   "n": {
    "两家小书店竞争了十年，去年终于联合开了一家大书店，现在生意比以前好多了。｜联合以后，书店的顾客更少了。": "The note says 生意比以前好多了, so there are more customers, not fewer.",
@@ -1086,6 +1087,14 @@
    "她女儿的头发特别长。": {
     "e": "Her daughter's hair is really long.",
     "why": "This is about the daughter's hair, not the thing pinned in hers."
+   },
+   "这朵花是昨天买的。": {
+    "e": "This flower was bought yesterday.",
+    "why": "This says when it was bought, not where it should go."
+   },
+   "我觉得红色的更好看。": {
+    "e": "I think the red one looks nicer.",
+    "why": "This compares colours and does not say where to put the flower."
    }
   },
   "q": {
@@ -1227,14 +1236,6 @@
    "这张桌子我已经卖给同学了。": {
     "e": "I've already sold this desk to a classmate.",
     "why": "This is about selling the desk, not whether it is new."
-   },
-   "租了四个月，押金还没退还。": {
-    "e": "I rented it for four months, and the deposit hasn't been returned yet.",
-    "why": "四个月 is how long you rented it, not what a month costs."
-   },
-   "这张二手桌子是我卖给同学的。": {
-    "e": "I sold this second-hand desk to a classmate.",
-    "why": "You still have the desk, so you cannot have sold it."
    }
   },
   "q": {
@@ -1338,21 +1339,21 @@
    "朋友来看你的新家，问你最喜欢家里的哪个地方，你说：｜卧室，又窄又冷，我最不喜欢。": "The question was which part you like best; this names the part you like least."
   },
   "h": {
-   "这套公寓一个月租金多少？｜每个月四千，您要是租一年，可以便宜点儿。": "押金也是四千: the deposit is four thousand as well.",
-   "窗台上那些花真漂亮，是你的吗？｜不是，是邻居的，我替她照顾几天。": "调到西安: the company moved the speaker's job to Xi'an.",
-   "我怕被骗，找房子一定要找中介吗？｜除非有朋友帮忙，否则很难找到。": "除非有朋友帮忙: the only other way named is a friend's help.",
-   "你房间里这张桌子是新的吗？｜不，是二手的，我舍不得买新的。": "同学卖给我的: a classmate sold it to the speaker.",
-   "你怎么突然要搬家？｜公司把我调到西安去了。": "东西少，就显得空间大: few things make the room look big.",
-   "你的卧室怎么看起来这么大？｜东西少，就显得空间大。": "门太窄: the door is too narrow for the sofa.",
-   "这张沙发能搬进去吗？｜不行，门太窄了，会碰坏的。": "在书房打电话: he is on the phone in the study.",
-   "你爸爸呢？怎么没来吃饭？｜他还在书房跟客人谈话呢。": "假花 are artificial flowers; nobody grew them.",
+   "这套公寓一个月租金多少？｜每个月四千，您要是租一年，可以便宜点儿。": "您要是租一年，可以便宜点儿: the lower price is for a full year.",
+   "窗台上那些花真漂亮，是你的吗？｜不是，是邻居的，我替她照顾几天。": "是邻居的 says they belong to the neighbour; the speaker only looks after them.",
+   "我怕被骗，找房子一定要找中介吗？｜除非有朋友帮忙，否则很难找到。": "除非有朋友帮忙 gives the one other way: a friend who helps.",
+   "你房间里这张桌子是新的吗？｜不，是二手的，我舍不得买新的。": "舍不得买新的 means not wanting to spend the money on a new one.",
+   "你怎么突然要搬家？｜公司把我调到西安去了。": "公司把我调到西安去了: the company moved the speaker to a job in Xi'an.",
+   "你的卧室怎么看起来这么大？｜东西少，就显得空间大。": "东西少，就显得空间大: with few things in it, a room looks bigger.",
+   "这张沙发能搬进去吗？｜不行，门太窄了，会碰坏的。": "门太窄了 names the problem: the door is not wide enough.",
+   "你爸爸呢？怎么没来吃饭？｜他还在书房跟客人谈话呢。": "在书房 tells you where he is; he is talking with a guest there.",
    "窗台上那些花是你养的吗？｜我悄悄告诉你，那些都是假花，只是装饰。": "假花 are not real flowers; they are only there as decoration."
   },
   "n": {
-   "我们宿舍四个人，一个爱唱歌，一个刚失恋，大家都同情他，天天安慰他到很晚。晚上的宿舍热闹得像个车站。｜作者的宿舍晚上很安静。": "One sings and one talks in his sleep, so the nights are noisy.",
-   "为了解决住房问题，市里把这些旧房屋重新修了一遍，下个月就低价租给刚毕业的大学生。请转告你身边的朋友！｜刚毕业的大学生可以花不多的钱租房。": "低价租给刚毕业的大学生: let at a low price to new graduates.",
-   "今天看的这套公寓又安静又舒适，离公司也近。中介劝我马上租，可是租金太高，我得再想想。｜作者已经决定租这套公寓了。": "我得再想想: the rent is high, so no decision yet.",
-   "楼下的路变宽以后，车是不堵了，路边的小店却关闭了。现在过一次马路要走半天，奶奶说像去旅行。｜现在过马路比以前花时间。": "过一次马路要走半天: the wider road takes ages to cross."
+   "我们宿舍四个人，一个爱唱歌，一个刚失恋，大家都同情他，天天安慰他到很晚。晚上的宿舍热闹得像个车站。｜作者的宿舍晚上很安静。": "热闹得像个车站 means as noisy and busy as a station, not quiet.",
+   "为了解决住房问题，市里把这些旧房屋重新修了一遍，下个月就低价租给刚毕业的大学生。请转告你身边的朋友！｜刚毕业的大学生可以花不多的钱租房。": "低价租给刚毕业的大学生: the homes are let cheaply to new graduates.",
+   "今天看的这套公寓又安静又舒适，离公司也近。中介劝我马上租，可是租金太高，我得再想想。｜作者已经决定租这套公寓了。": "我得再想想 means the writer is still thinking, so nothing is decided.",
+   "楼下的路变宽以后，车是不堵了，路边的小店却关闭了。现在过一次马路要走半天，奶奶说像去旅行。｜现在过马路比以前花时间。": "过一次马路要走半天: crossing the wider road now takes a very long time."
   }
  },
  "t2u2": {

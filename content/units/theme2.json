@@ -4,12 +4,14 @@
   {
    "id": "1a",
    "en": "View a flat and ask about rent",
-   "zh": "看房子，问房租", "goal": "Ask about rent, deposit and rooms, and say whether a place feels wide, narrow or comfortable.",
+   "zh": "看房子，问房租",
+   "goal": "Ask about rent, deposit and rooms, and say whether a place feels wide, narrow or comfortable.",
    "icon": "🔑",
    "lead": {
     "en": "The agent says the flat is “cosy, with character”. You can touch both walls of the bedroom at once, and the balcony is already taken by a pigeon.",
     "b": "room",
-    "o": "👨‍💼 28 90 42; 🔑 54 72 16 -15; 🪟 78 58 34; 🐦 78 56 18; 😬 82 94 24"
+    "o": "👨‍💼 28 90 42; 🔑 54 72 16 -15; 🪟 78 58 34; 🐦 78 56 18; 😬 82 94 24",
+    "last": "Last time: Xiaoyu let the train go. The teahouse is hers, once she can make tea."
    },
    "pics": [
     [
@@ -78,6 +80,11 @@
        "ok": true
       },
       {
+       "s": "这 是 私人 住房 ， 请 不要 进入 。",
+       "e": "This is private housing. Please do not enter. (on a sign)",
+       "ok": true
+      },
+      {
        "s": "周末 来 我 的 住房 玩儿 吧 ！",
        "e": "Friendly invitation, tax-office noun. Say 我家.",
        "ok": false
@@ -106,8 +113,13 @@
        "ok": true
       },
       {
-       "s": "住 满 一 年 ， 押金 全部 退还 。",
-       "e": "Stay a full year and the whole deposit is refunded.",
+       "s": "分手 以后 ， 她 把 礼物 都 还 给 了 他 。",
+       "e": "After they broke up, she gave him back all his presents.",
+       "ok": true
+      },
+      {
+       "s": "借 了 他人 的 东西 要 还 ， 收 了 顾客 的 押金 要 退还 。",
+       "e": "What you borrow from others you 还. A customer's deposit you 退还.",
        "ok": true
       },
       {
@@ -144,6 +156,11 @@
        "ok": true
       },
       {
+       "s": "同事 在 背后 说 她 ， 她 心里 很 不 舒服 。",
+       "e": "Her colleagues talk about her behind her back, and it makes her feel bad.",
+       "ok": true
+      },
+      {
        "s": "我 今天 不 舒适 ， 不 去 上班 了 。",
        "e": "People feel 舒服, not 舒适. Say 我今天不舒服.",
        "ok": false
@@ -167,36 +184,36 @@
     "o": "📦 18 92 28; 📦 42 92 28; 📦 30 57 26 6; 👦 74 90 42; 💦 88 40 14",
     "p": [
      {
-      "s": "晓雨 从 上海 寄来 的 东西 到 了 。 十几 个 箱子 放 在 茶馆 门口 ， 像 一 座 小山 。",
-      "e": "Xiaoyu's things had arrived from Shanghai. More than ten boxes stood at the teahouse door like a small mountain."
+      "s": "晓雨 从 上海 寄来 的 东西 到 了 。 十几 个 箱子 放 在 茶馆 门口 ， 像 一 座 小山 。 王 大爷 到处 打听 ： “ 茶馆 是 不 是 要 关闭 了 ？ ”",
+      "e": "Xiaoyu's things had arrived from Shanghai. More than ten boxes stood at the teahouse door like a small mountain. Uncle Wang was asking everyone, “Is the teahouse closing down?”"
      },
      {
       "s": "送 东西 的 人 看 着 住址 ， 有点儿 不 相信 ： “ 这儿 是 茶馆 ， 不 是 公寓 啊 ！ ” “ 没 错 ， 我 就 住 楼上 。 ”",
       "e": "The delivery man looked at the address in some disbelief. “This is a teahouse, not a block of flats!” “That's right. I live upstairs.”"
      },
      {
-      "s": "陈浩 来 帮忙 。 楼梯 又 窄 又 黑 ， 他 搬 着 箱子 ， 小心 地 走上 一 个 个 台阶 。",
-      "e": "Chen Hao came to help. The staircase was narrow and dark, and he climbed carefully, step by step, with a box in his arms."
+      "s": "陈浩 很 热心 ， 马上 来 帮忙 。 楼梯 又 窄 又 黑 ， 他 搬 着 箱子 ， 小心 地 走上 一 个 个 台阶 ， 还是 碰 了 头 。",
+      "e": "Chen Hao, helpful as ever, came at once to lend a hand. The staircase was narrow and dark. He climbed carefully, step by step, with a box in his arms, and still bumped his head."
      },
      {
-      "s": "“ 这 箱 是 什么 ？ 这么 重 ！ ” “ 书 。 ” “ 那 箱 呢 ？ ” “ 也 是 书 。 ” 陈浩 觉得 台阶 好像 越来越 多 了 。",
-      "e": "“What’s in this one? It’s so heavy!” “Books.” “And that one?” “Books too.” It seemed to Chen Hao that there were more and more steps."
+      "s": "“ 这 箱 是 什么 ？ 这么 重 ！ ” “ 书 。 ” “ 那 箱 呢 ？ ” “ 也 是 书 ， 我 舍不得 扔 。 ” 陈浩 觉得 台阶 好像 越来越 多 了 。",
+      "e": "“What's in this one? It's so heavy!” “Books.” “And that one?” “Books too. I couldn't bear to throw them away.” It seemed to Chen Hao that there were more and more steps."
      },
      {
       "s": "终于 到 了 。 卧室 真 小 ， 一 张 床 、 一 张 二手 桌子 ， 就 差不多 满 了 。 窗台 也 窄 得 只 能 放 一 个 杯子 。",
       "e": "They made it at last. The bedroom was tiny: one bed and one second-hand table all but filled it. The windowsill was so narrow that it could hold only a cup."
      },
      {
-      "s": "“ 你 以前 住 公寓 ， 现在 住 这么 小 的 卧室 ， 不 后悔 吗 ？ ” 他 问 。",
-      "e": "“You used to live in a flat, and now you've got such a small bedroom. Don't you regret it?” he asked."
+      "s": "“ 你 以前 住 公寓 ， 现在 住 这么 小 的 卧室 ， 是 不 是 有点儿 傻 ？ 你 不 后悔 吗 ？ ” 他 问 。",
+      "e": "“You used to live in a flat, and now you've got such a tiny bedroom. Isn't that a bit silly? Don't you regret it?” he asked."
      },
      {
-      "s": "“ 空间 是 小 ， 可是 不用 付 租金 呀 ！ ” 晓雨 笑 着 说 ， “ 也 没有 押金 。 房东 就 是 姥姥 ， 她 还 天天 给 我 做饭 呢 ！ ”",
-      "e": "“It’s a small space, true, but there’s no rent to pay!” Xiaoyu said with a laugh. “No deposit either. My landlady is Grandma, and she cooks for me every day!”"
+      "s": "“ 空间 是 小 ， 可是 不用 付 租金 呀 ！ ” 晓雨 笑 着 说 ， “ 也 没有 押金 。 房东 就 是 姥姥 ， 她 还 天天 亲自 给 我 做饭 呢 ！ ”",
+      "e": "“It's a small space, true, but there's no rent to pay!” Xiaoyu said with a laugh. “No deposit either. My landlady is Grandma, and she cooks for me herself every day!”"
      },
      {
-      "s": "“ 装饰 一下 ， 就 会 很 舒适 的 。 ” 陈浩 抬头 看 了 看 房顶 ， 想 说 什么 ， 却 没 说 。",
-      "e": "“A little decoration and it will be very cosy.” Chen Hao looked up at the ceiling. He was about to say something, but he didn’t."
+      "s": "“ 装饰 一下 ， 就 会 很 舒适 的 。 ” 晓雨 高兴 地 说 。 陈浩 抬头 看 了 看 房顶 ， 想 劝 她 ， 却 什么 也 没 说 。",
+      "e": "“A little decoration and it will be very cosy,” said Xiaoyu happily. Chen Hao looked up at the ceiling. He wanted to talk her out of it, but he said nothing."
      }
     ],
     "qs": [
@@ -228,12 +245,38 @@
       "a": 1
      }
     ]
+   },
+   "chars": {
+    "寓": {
+     "kin": [
+      {
+       "c": "遇",
+       "w": "遇到",
+       "p": "yù"
+      }
+     ]
+    },
+    "房": {
+     "kin": [
+      {
+       "c": "放",
+       "w": "放心",
+       "p": "fàng"
+      },
+      {
+       "c": "旁",
+       "w": "旁边",
+       "p": "páng"
+      }
+     ]
+    }
    }
   },
   {
    "id": "1b",
    "en": "Unpack and settle in",
-   "zh": "搬家，收拾东西", "goal": "Say where things go when you unpack, describe bedding and night-time things, and say you stayed up late.",
+   "zh": "搬家，收拾东西",
+   "goal": "Say where things go when you unpack, describe bedding and night-time things, and say you stayed up late.",
    "icon": "📦",
    "lead": {
     "en": "Day one in your new home. Your duvet is in one of these thirty boxes, the scissors are in another, and you labelled every single box “things”.",
@@ -466,7 +509,8 @@
   {
    "id": "2a",
    "en": "Get something fixed at home",
-   "zh": "请人修东西", "goal": "Say what is leaking, crooked or broken, name tools and ask the building's staff for a repair.",
+   "zh": "请人修东西",
+   "goal": "Say what is leaking, crooked or broken, name tools and ask the building's staff for a repair.",
    "icon": "🔨",
    "lead": {
     "en": "How hard can one shelf be? You have a hammer, a ruler, a video you half watched, and a landlord who must never find out.",
@@ -695,7 +739,8 @@
   {
    "id": "2b",
    "en": "Explain a kitchen accident",
-   "zh": "说说厨房里出的事", "goal": "Say what fell, broke, spilt or burnt, and warn someone before it happens again.",
+   "zh": "说说厨房里出的事",
+   "goal": "Say what fell, broke, spilt or burnt, and warn someone before it happens again.",
    "icon": "🍳",
    "lead": {
     "en": "The microwave has died, the pan is smoking, and something in the fridge has begun to smell. Your guests are parking the car.",
@@ -928,7 +973,8 @@
   {
    "id": "3a",
    "en": "Share chores and look after a pet",
-   "zh": "做家务，照顾宠物", "goal": "Divide the housework, talk about everyday things you use up, and say where the cat is hiding.",
+   "zh": "做家务，照顾宠物",
+   "goal": "Divide the housework, talk about everyday things you use up, and say where the cat is hiding.",
    "icon": "🧹",
    "lead": {
     "en": "You promised to spend Saturday cleaning. So far you've watered one plant, found an old toy, and lost the cat behind a balloon.",
@@ -1157,7 +1203,8 @@
   {
    "id": "3b",
    "en": "Describe a quiet evening at home",
-   "zh": "说说在家的晚上", "goal": "Describe an evening in, say what is locked or put away, and put a plan off to another day.",
+   "zh": "说说在家的晚上",
+   "goal": "Describe an evening in, say what is locked or put away, and put a plan off to another day.",
    "icon": "🪭",
    "lead": {
     "en": "It's too hot to think. The old men downstairs have given you a fan, half an orange and a great deal of advice about guesthouses.",

@@ -138,8 +138,8 @@
     {
      "p": 17164230,
      "f": "20 40",
-     "s": "小 猫 站 在 窗户 旁边 ， 好奇 地 往 上 看 。",
-     "e": "The cat stands by the window, looking up curiously.",
+     "s": "小 猫 坐 在 窗户 旁边 ， 好奇 地 往 上 看 。",
+     "e": "The kitten is sitting by the window, looking up curiously.",
      "hint": "A curious cat by the window, looking up"
     },
     {
@@ -229,7 +229,7 @@
     },
     {
      "p": 7363706,
-     "f": "50 75",
+     "f": "50 38",
      "s": "奶奶 和 孙女 拿 着 红包 微笑 。",
      "e": "Grandma and her granddaughter are smiling, red envelopes in hand.",
      "hint": "Grandma and granddaughter smiling with red envelopes"

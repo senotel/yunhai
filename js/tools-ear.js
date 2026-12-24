@@ -84,7 +84,7 @@ function playlist(stage, pool) {
     <p class="fine tfoot">${list.length} sentences, in a new order each time. Playing stops when the screen locks: a web page may not speak in the background.</p>`;
   let playing = false, peek = false;
   const cur = () => list[pl.i % list.length];
-  const paint = () => { const x = cur(), on = pl.show || peek; $('.tcount', stage).textContent = `${pl.i % list.length + 1} of ${list.length}`; $('.tnow', stage).innerHTML = on ? `${line(x.s, { mark: -1 })}<p class="en">${esc(x.s.e)}</p>` : `<button class="thid">${icon('eye')}Show this sentence</button>`; $('.tbar2 i', stage).style.width = `${100 * (pl.i % list.length + 1) / list.length}%`; };
+  const paint = () => { const x = cur(), on = pl.show || peek; $('.tcount', stage).textContent = `${pl.i % list.length + 1} of ${list.length}`; $('.tnow', stage).innerHTML = on ? `${line(x.s, { mark: -1 })}<p class="en">${esc(x.s.e)}</p>` : `<button class="thid">${icon('eye')}Show this sentence</button>`; $('.tbar2 i', stage).style.transform = `scaleX(${(pl.i % list.length + 1) / list.length})`; };
   const btn = () => { const b = $('.tgo', stage); if (!b) return; b.innerHTML = icon(playing ? 'pause' : 'play'); b.setAttribute('aria-label', playing ? 'Pause' : 'Play'); };
   const halt = () => { playing = false; turn(); stop(); btn(); };
   async function play() {

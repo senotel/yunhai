@@ -33,6 +33,17 @@ test('every wrong reply and every dialogue or story question says why', () => {
   assert.deepEqual(gaps.slice(0, 12), [], `${gaps.length} without a reason`);
 });
 
+test('teacher talk, situations, heard questions and notes each say why, and teacher talk options have English', () => {
+  const gaps = [];
+  for (const u of units) {
+    u.talks.forEach((t, i) => { if (!has(t.q.why)) gaps.push(`${u.id} talk ${i}`); t.q.o.forEach((o, j) => { if (zh.test(o) && !/[A-Za-z]{3}/.test(o) && !has(t.q.oe?.[j])) gaps.push(`${u.id} talk ${i} option ${j}: ${o}`); }); });
+    u.says.forEach((c, i) => { if (!has(c.o[1].why)) gaps.push(`${u.id} situation ${i}`); });
+    u.chats.forEach((c, i) => { if (!has(c.why)) gaps.push(`${u.id} heard question ${i}`); });
+    u.notes.forEach((c, i) => { if (!has(c.why)) gaps.push(`${u.id} note ${i}`); });
+  }
+  assert.deepEqual(gaps.slice(0, 12), [], `${gaps.length} without a reason`);
+});
+
 test('content/answers.json holds nothing for a line that no longer exists', () => {
   const a = JSON.parse(fs.readFileSync(new URL('../content/answers.json', import.meta.url))), stale = [];
   for (const u of units) {

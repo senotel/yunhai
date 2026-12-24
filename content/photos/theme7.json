@@ -207,9 +207,9 @@
     {
      "p": 20155215,
      "f": "50 50",
-     "s": "这 一 大 束 白 花 还 没有 包 好 。",
-     "e": "This big bunch of white flowers hasn't been wrapped up yet.",
-     "hint": "A big bunch of white flowers, still unwrapped"
+     "s": "这 一 大 束 白 花 用 纸 包 着 。",
+     "e": "This big bunch of white flowers is wrapped in paper.",
+     "hint": "A big bunch of white flowers in paper"
     },
     {
      "p": 5697675,

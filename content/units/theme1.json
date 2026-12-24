@@ -4,10 +4,26 @@
   {
    "id": "1a",
    "en": "Greet family at a wedding",
-   "zh": "看望亲人，参加婚礼", "goal": "Name your mother's side of the family, welcome someone warmly and congratulate a couple at their wedding.",
+   "zh": "看望亲人，参加婚礼",
+   "goal": "Name your mother's side of the family, welcome someone warmly and congratulate a couple at their wedding.",
    "chars": {
-    "姥": { "split": { "a": "女", "ag": "woman", "b": "老", "bp": "lǎo" } },
-    "烈": { "kin": [{ "c": "例", "w": "例如", "p": "lì" }] }
+    "姥": {
+     "split": {
+      "a": "女",
+      "ag": "woman",
+      "b": "老",
+      "bp": "lǎo"
+     }
+    },
+    "烈": {
+     "kin": [
+      {
+       "c": "例",
+       "w": "例如",
+       "p": "lì"
+      }
+     ]
+    }
    },
    "icon": "💒",
    "lead": {
@@ -237,11 +253,36 @@
   {
    "id": "1b",
    "en": "Address strangers politely",
-   "zh": "怎么称呼别人", "goal": "Address older people and strangers politely, ask someone's name and ask around for information.",
+   "zh": "怎么称呼别人",
+   "goal": "Address older people and strangers politely, ask someone's name and ask around for information.",
    "chars": {
-    "称": { "split": { "a": "禾", "ag": "grain, which people weigh", "b": "尔", "bp": "ěr", "bg": "only a shape here" } },
-    "妇": { "split": { "a": "女", "ag": "woman", "b": "彐", "bp": "jì", "bg": "what is left of a broom" } },
-    "扶": { "kin": [{ "c": "肤", "w": "皮肤", "p": "fū" }] }
+    "称": {
+     "split": {
+      "a": "禾",
+      "ag": "grain, which people weigh",
+      "b": "尔",
+      "bp": "ěr",
+      "bg": "only a shape here"
+     }
+    },
+    "妇": {
+     "split": {
+      "a": "女",
+      "ag": "woman",
+      "b": "彐",
+      "bp": "jì",
+      "bg": "what is left of a broom"
+     }
+    },
+    "扶": {
+     "kin": [
+      {
+       "c": "肤",
+       "w": "皮肤",
+       "p": "fū"
+      }
+     ]
+    }
    },
    "icon": "🪪",
    "lead": {
@@ -750,9 +791,23 @@
   {
    "id": "2b",
    "en": "Comfort a friend and keep a secret",
-   "zh": "安慰朋友，保守秘密", "goal": "Comfort someone after a break-up, give gentle advice and say what must stay private.",
+   "zh": "安慰朋友，保守秘密",
+   "goal": "Comfort someone after a break-up, give gentle advice and say what must stay private.",
    "chars": {
-    "情": { "kin": [{ "c": "请", "w": "请问", "p": "qǐng" }, { "c": "清", "w": "清楚", "p": "qīng" }] }
+    "情": {
+     "kin": [
+      {
+       "c": "请",
+       "w": "请问",
+       "p": "qǐng"
+      },
+      {
+       "c": "清",
+       "w": "清楚",
+       "p": "qīng"
+      }
+     ]
+    }
    },
    "icon": "💔",
    "lead": {
@@ -1239,11 +1294,41 @@
   {
    "id": "3b",
    "en": "Praise, trust and ask a favour",
-   "zh": "称赞别人，请人帮忙", "goal": "Praise someone sincerely, say you trust them, ask a favour and say you did something in person.",
+   "zh": "称赞别人，请人帮忙",
+   "goal": "Praise someone sincerely, say you trust them, ask a favour and say you did something in person.",
    "chars": {
-    "诚": { "kin": [{ "c": "城", "w": "城市", "p": "chéng" }] },
-    "请": { "kin": [{ "c": "情", "w": "同情", "p": "qíng" }, { "c": "精", "w": "精彩", "p": "jīng" }] },
-    "惊": { "kin": [{ "c": "景", "w": "风景", "p": "jǐng" }] }
+    "诚": {
+     "kin": [
+      {
+       "c": "城",
+       "w": "城市",
+       "p": "chéng"
+      }
+     ]
+    },
+    "请": {
+     "kin": [
+      {
+       "c": "情",
+       "w": "同情",
+       "p": "qíng"
+      },
+      {
+       "c": "精",
+       "w": "精彩",
+       "p": "jīng"
+      }
+     ]
+    },
+    "惊": {
+     "kin": [
+      {
+       "c": "景",
+       "w": "风景",
+       "p": "jǐng"
+      }
+     ]
+    }
    },
    "icon": "🎁",
    "lead": {

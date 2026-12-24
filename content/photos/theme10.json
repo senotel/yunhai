@@ -12,8 +12,8 @@
   "pics": [
    [
     {
-     "p": 18512873,
-     "f": "55 50",
+     "p": 17915094,
+     "f": "50 50",
      "s": "每 块 小 木头 上 都 有 一 个 字母 。",
      "e": "Every little wooden tile has a letter on it.",
      "hint": "A letter on every wooden tile"
@@ -285,9 +285,9 @@
     {
      "p": 19901924,
      "f": "50 55",
-     "s": "一 片 红 叶 落 在 水 的 表面 。",
-     "e": "A red leaf has landed on the surface of the water.",
-     "hint": "Red leaf on the water's surface"
+     "s": "一 片 叶子 落 在 水 的 表面 。",
+     "e": "A leaf has fallen on the surface of the water.",
+     "hint": "A leaf on the water's surface"
     },
     {
      "p": 10117905,

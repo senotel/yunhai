@@ -60,9 +60,9 @@ function load() {
   })().catch(() => { loading = null; });
 }
 // The context: made on the first touch, woken on every later one (a phone suspends it when the app goes to the background)
-function wake() {
+function wake(e) {
   try {
-    if (!AC) return;
+    if (!AC || (!ctx && e?.type === 'pointerdown' && e.pointerType === 'touch')) return;   // making it takes a tenth of a second: when the finger lifts, not while it presses
     if (!ctx) {
       ctx = new AC({ latencyHint: 'interactive' });
       out = ctx.createGain(); under = ctx.createGain(); under.connect(out); out.connect(ctx.destination);

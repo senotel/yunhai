@@ -17,7 +17,7 @@ const wins = [...host.children].map(w => ({ w, spot: w.firstChild, glint: w.last
 const raise = () => { if (!host.isConnected) document.body.append(host); };
 
 const facts = new WeakMap();   // per piece of glass, read once: its corner radius and whether it may lean
-let drift = false, G = [], stale = true, at = 0, px = 0, py = 0, down = false, seen = false, raf = 0, last = 0, onEl = null, live = new Map();
+let drift = false, need = false, G = [], stale = true, at = 0, px = 0, py = 0, down = false, seen = false, raf = 0, last = 0, onEl = null, live = new Map();
 const cost = { measure: 0, measures: 0, frame: 0, frames: 0 };   // what the light itself spends, for lightStats()
 function measure() {
   const t0 = performance.now(), W = innerWidth, H = innerHeight; G = [];
@@ -32,7 +32,7 @@ function measure() {
 const gap = (g, x, y) => Math.hypot(Math.max(g.l - x, 0, x - g.l - g.w), Math.max(g.t - y, 0, y - g.t - g.h));
 
 function frame(t) {
-  const t0 = performance.now(); raf = 0; const dt = Math.min(.034, (t - last) / 1000 || .016); last = t;
+  const t0 = performance.now(); raf = 0; if (need) { need = false; measure(); } const dt = Math.min(.034, (t - last) / 1000 || .016); last = t;
   // which pieces are within reach, nearest first
   const near = seen ? G.map(g => [g, 1 - gap(g, px, py) / REACH]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]).slice(0, MAX) : [];
   const want = new Map(near.map(([g, a]) => [g.el, [g, a]]));
@@ -65,11 +65,12 @@ const kick = () => { if (!raf) { last = performance.now(); raf = requestAnimatio
 function on(e) {
   if (!e.isPrimary) return;
   const type = e.type;
-  if (type === 'pointerdown' || (type === 'pointermove' && !seen)) { if (off()) return; raise(); if (stale || type === 'pointerdown' || performance.now() - at > 400) measure(); }
+  // the glass is measured in the next frame, not here: a touch must never wait for the page to be laid out
+  if (type === 'pointerdown' || (type === 'pointermove' && !seen)) { if (off()) return; raise(); if (stale || type === 'pointerdown' || performance.now() - at > 400) need = true; }
   if (type === 'pointerdown') { down = true; seen = true; px = e.clientX; py = e.clientY; onEl = null; }
   else if (type === 'pointermove') {
     if (off()) return; if (e.pointerType === 'touch' && !down) return;
-    const age = performance.now() - at; if ((stale && age > 150) || age > 1000) measure();   // the page may have changed under a resting mouse
+    const age = performance.now() - at; if ((stale && age > 150) || age > 1000) need = true;   // the page may have changed under a resting mouse
     seen = true; px = e.clientX; py = e.clientY;
     if (down) { const g = G.find(g => gap(g, px, py) === 0), el = g?.el || null; if (el !== onEl) { if (el && onEl !== null && el.id !== 'tabs' && !el.closest('#tabs')) { try { navigator.vibrate?.(4); } catch { /* not allowed here */ } } onEl = el; } }
   } else { down = false; drift = type === 'pointercancel' && e.pointerType === 'touch'; if (!drift && e.pointerType !== 'mouse') seen = false; }

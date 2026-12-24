@@ -24,8 +24,8 @@
 --t-xs:13px;--t-sm:14px;--t-base:16px;--t-md:17px;--t-lg:20px;--t-xl:24px;--t-2xl:32px;--t-3xl:44px;
 /* motion: press is quick in and sprung out, things that travel glide, things that arrive settle */
 --d-press:.12s;--d-fast:.18s;--d-base:.28s;--d-slow:.45s;--d-glide:.5s;
---ease:cubic-bezier(.22,1,.36,1);--ease-in:cubic-bezier(.5,0,.75,0);--ease-io:cubic-bezier(.65,0,.35,1);--spring:cubic-bezier(.3,1.5,.5,1);--spring-soft:cubic-bezier(.34,1.3,.64,1);
---settle:linear(0,.009,.035 2.1%,.141 4.4%,.723 12.9%,.938 16.7%,1.017,1.077,1.121,1.149 24.3%,1.159,1.163,1.161,1.154 29.9%,1.129 32.8%,1.051 39.6%,1.017 43.1%,.991,.977 51%,.974 53.8%,.975 57.1%,.997 69.8%,1.003 76.9%,1.004 83.8%,1);
+--ease:cubic-bezier(.22,1,.36,1);--ease-in:cubic-bezier(.5,0,.75,0);--ease-io:cubic-bezier(.65,0,.35,1);--spring:cubic-bezier(.3,1.28,.5,1);--spring-soft:cubic-bezier(.34,1.14,.64,1);
+--settle:linear(0,.026 3%,.118 7%,.246 11%,.386 15%,.522 19%,.645 23%,.75 27%,.835 31%,.901 35%,.959 40%,.996 45%,1.017 50%,1.027 56%,1.028 62%,1.022 70%,1.012 80%,1.005 90%,1);
 --zh:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
@@ -158,14 +158,12 @@ input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:28px
 .a1{font-size:14px}.a2{font-size:18px}.a3{font-size:23px}
 
 /* ---------- Gliding thumb, shared by .seg and the tab bar ----------
-   --i is the chosen index, --n the count. The edge facing the target leaves first and the other edge
-   catches up, so the pill stretches toward where it is going, then settles. core.js sets data-dir and handles drag. */
+   --i is the chosen index, --n the count. The thumb is one cell wide and is only ever moved by translate, so a change costs no layout.
+   core.js handles drag. */
 .seg,nav#tabs{--pad:4px;--cell:calc((100% - 2*var(--pad))/var(--n));touch-action:pan-y;user-select:none;-webkit-user-select:none}
-.seg::before,nav#tabs::before{content:"";position:absolute;top:var(--pad);bottom:var(--pad);width:auto;translate:none;inset-inline:calc(var(--pad) + var(--i,0)*var(--cell)) calc(var(--pad) + (var(--n) - 1 - var(--i,0))*var(--cell));border-radius:var(--r-full);
-transition:left var(--d-glide) var(--settle),right var(--d-glide) var(--settle),scale var(--d-base) var(--spring-soft)}
-.seg[data-dir=f]::before,nav#tabs[data-dir=f]::before{transition:right .3s var(--ease),left var(--d-glide) var(--settle) .04s,scale var(--d-base) var(--spring-soft)}
-.seg[data-dir=b]::before,nav#tabs[data-dir=b]::before{transition:left .3s var(--ease),right var(--d-glide) var(--settle) .04s,scale var(--d-base) var(--spring-soft)}
-.seg[data-drag]::before,nav#tabs[data-drag]::before{scale:1.06 1.1;transition:left .22s var(--ease),right .22s var(--ease),scale var(--d-base) var(--spring-soft)}
+.seg::before{content:"";position:absolute;top:var(--pad);bottom:var(--pad);left:var(--pad);width:var(--cell);translate:calc(var(--i,0)*100%) 0;border-radius:var(--r-full);
+transition:translate .34s var(--ease),scale var(--d-base) var(--spring-soft)}
+.seg[data-drag]::before{scale:1.06 1.1;transition:translate .22s var(--ease),scale var(--d-base) var(--spring-soft)}
 .seg{position:relative;display:flex;padding:4px;border-radius:var(--r-full);background:var(--fill)}
 .seg::before{background:light-dark(#fff,#5e5e63);box-shadow:0 0 0 .5px var(--line),0 1px 1px light-dark(#1011140f,#0006),0 4px 10px -4px var(--shade)}
 .seg button{position:relative;flex:1;min-height:44px;border-radius:var(--r-full);font-weight:500;font-size:15px;padding:0 8px;line-height:1.15;color:var(--muted);transition:color var(--d-base)}.seg [aria-pressed=true]{color:var(--ink)}

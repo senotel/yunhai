@@ -7,18 +7,70 @@
     {
      "a": "这 套 公寓 一 个 月 租金 多少 ？",
      "ae": "How much is the monthly rent on this flat?",
-     "b": "每 个 月 四千 ， 押金 也 是 四千 。",
-     "be": "Four thousand a month, and the deposit is four thousand too.",
+     "b": "每 个 月 四千 ， 您 要是 租 一 年 ， 可以 便宜 点儿 。",
+     "be": "Four thousand a month. If you take it for a year, it can be a bit cheaper.",
      "x": [
-      "租 了 四 个 月 ， 押金 还 没 退还 。",
+      "我 已经 租 了 四 个 月 了 。",
       "这 套 公寓 一共 有 四 个 房间 。"
      ],
-     "q": "How much is the deposit?",
+     "q": "When is the rent cheaper?",
      "o": [
-      "Four thousand",
-      "Eight thousand",
-      "Four hundred"
-     ]
+      "If you rent for a year",
+      "If you pay in cash",
+      "If you move in today"
+     ],
+     "h": 0
+    },
+    {
+     "a": "窗台 上 那些 花 真 漂亮 ， 是 你 的 吗 ？",
+     "ae": "Those flowers on the windowsill are lovely. Are they yours?",
+     "b": "不 是 ， 是 邻居 的 ， 我 替 她 照顾 几 天 。",
+     "be": "No, they're my neighbour's. I'm looking after them for a few days.",
+     "x": [
+      "是 啊 ， 花店 就 在 我 家 楼下 。",
+      "我 最 喜欢 的 花 是 白色 的 。"
+     ],
+     "q": "Whose flowers are they?",
+     "o": [
+      "A neighbour's",
+      "The speaker's",
+      "The landlord's"
+     ],
+     "h": 0
+    },
+    {
+     "a": "我 怕 被 骗 ， 找 房子 一定 要 找 中介 吗 ？",
+     "ae": "I'm afraid of being cheated. Do you have to use an agent to find a flat?",
+     "b": "除非 有 朋友 帮忙 ， 否则 很 难 找到 。",
+     "be": "Unless a friend helps you, it's hard to find one.",
+     "x": [
+      "我 是 通过 中介 认识 我 朋友 的 。",
+      "中介 一定 要 先 看看 你 的 房子 。"
+     ],
+     "q": "What can you do without an agent?",
+     "o": [
+      "Ask a friend for help",
+      "Ask the landlord for help",
+      "Look on the internet"
+     ],
+     "h": 0
+    },
+    {
+     "a": "你 房间 里 这 张 桌子 是 新 的 吗 ？",
+     "ae": "Is this desk in your room new?",
+     "b": "不 ， 是 二手 的 ， 我 舍不得 买 新 的 。",
+     "be": "No, it's second-hand. I couldn't bring myself to spend the money on a new one.",
+     "x": [
+      "这 张 桌子 我 已经 卖 给 同学 了 。",
+      "我 房间 里 没有 桌子 ， 只 有 床 。"
+     ],
+     "q": "Why is the desk second-hand?",
+     "o": [
+      "To save money",
+      "It looks nicer",
+      "A friend made it"
+     ],
+     "h": 0
     },
     {
      "a": "你 怎么 突然 要 搬家 ？",
@@ -34,39 +86,8 @@
       "A job transfer",
       "A rise in the rent",
       "A trip to Xi'an"
-     ]
-    },
-    {
-     "a": "找 房子 一定 要 找 中介 吗 ？",
-     "ae": "Do you have to use an agent to find a flat?",
-     "b": "除非 有 朋友 帮忙 ， 否则 很 难 找到 。",
-     "be": "Unless a friend helps you, it's hard to find one.",
-     "x": [
-      "我 是 通过 中介 认识 我 朋友 的 。",
-      "中介 一定 要 先 看看 你 的 房子 。"
      ],
-     "q": "What can you do without an agent?",
-     "o": [
-      "Ask a friend for help",
-      "Ask the landlord for help",
-      "Look on the internet"
-     ]
-    },
-    {
-     "a": "你 房间 里 这 张 桌子 是 新 的 吗 ？",
-     "ae": "Is this desk in your room new?",
-     "b": "不 ， 这 是 同学 卖 给 我 的 二手 桌子 。",
-     "be": "No, it's a second-hand desk a classmate sold me.",
-     "x": [
-      "这 张 二手 桌子 是 我 卖 给 同学 的 。",
-      "我 房间 里 没有 桌子 ， 只 有 床 。"
-     ],
-     "q": "Where did the desk come from?",
-     "o": [
-      "A classmate",
-      "A flatmate",
-      "A second-hand shop"
-     ]
+     "h": 0
     },
     {
      "a": "你 的 卧室 怎么 看 起来 这么 大 ？",
@@ -82,13 +103,14 @@
       "It has few things in it",
       "It has a big window",
       "It has no bed in it"
-     ]
+     ],
+     "h": 1
     },
     {
      "a": "这 张 沙发 能 搬 进去 吗 ？",
      "ae": "Can this sofa be moved in?",
-     "b": "不行 ， 你 家 的 门 太 窄 。",
-     "be": "No, your door is too narrow.",
+     "b": "不行 ， 门 太 窄 了 ， 会 碰 坏 的 。",
+     "be": "No, the door is too narrow. It'll get knocked and damaged.",
      "x": [
       "不行 ， 这 张 沙发 太 舒适 了 。",
       "沙发 是 昨天 搬 进去 的 。"
@@ -98,13 +120,14 @@
       "The door is too narrow",
       "The sofa is too heavy",
       "The stairs are too narrow"
-     ]
+     ],
+     "h": 1
     },
     {
      "a": "你 爸爸 呢 ？ 怎么 没 来 吃饭 ？",
      "ae": "Where's your dad? Why hasn't he come to eat?",
-     "b": "他 还 在 书房 打电话 呢 。",
-     "be": "He's still on the phone in the study.",
+     "b": "他 还 在 书房 跟 客人 谈话 呢 。",
+     "be": "He's still in the study, talking with a guest.",
      "x": [
       "爸爸 的 书房 在 卧室 旁边 。",
       "他 吃 完 饭 就 去 书房 了 。"
@@ -114,13 +137,14 @@
       "In the study",
       "In the bedroom",
       "On the balcony"
-     ]
+     ],
+     "h": 1
     },
     {
      "a": "窗台 上 那些 花 是 你 养 的 吗 ？",
      "ae": "Did you grow those flowers on the windowsill?",
-     "b": "那 是 假 花 ， 只是 装饰 。",
-     "be": "Those are fake flowers, just decoration.",
+     "b": "我 悄悄 告诉 你 ， 那些 都 是 假 花 ， 只是 装饰 。",
+     "be": "Between you and me, they're all fake flowers, just decoration.",
      "x": [
       "窗台 太 窄 ， 放 不 下 花 。",
       "我 把 花 都 搬 到 阳台 上 了 。"
@@ -130,7 +154,8 @@
       "They aren't real",
       "They aren't hers",
       "They need more sun"
-     ]
+     ],
+     "h": 1
     }
    ],
    "says": [
@@ -185,29 +210,29 @@
    ],
    "notes": [
     {
-     "s": "我们 宿舍 四 个 人 ， 一 个 爱 唱歌 ， 一 个 爱 说 梦话 ， 我 每天 晚上 都 像 在 听 广播 。",
-     "e": "There are four of us in our dorm room. One loves singing, one talks in his sleep, and every night it's like listening to the radio.",
+     "s": "我们 宿舍 四 个 人 ， 一 个 爱 唱歌 ， 一 个 刚 失恋 ， 大家 都 同情 他 ， 天天 安慰 他 到 很 晚 。 晚上 的 宿舍 热闹 得 像 个 车站 。",
+     "e": "There are four of us in our dorm room. One loves singing, and one has just had his heart broken. We all feel sorry for him and comfort him until late every night. In the evenings our room is as lively as a station.",
      "q": "作者 的 宿舍 晚上 很 安静 。",
      "qe": "The writer's dorm room is quiet at night.",
      "a": false
     },
     {
-     "s": "为了 解决 住房 问题 ， 市里 把 这些 旧 房屋 重新 修 了 一 遍 ， 下 个 月 就 低价 租 给 刚 毕业 的 大学生 。",
-     "e": "To solve the housing problem, the city has done up these old buildings. From next month they'll be let cheaply to new graduates.",
+     "s": "为了 解决 住房 问题 ， 市里 把 这些 旧 房屋 重新 修 了 一 遍 ， 下 个 月 就 低价 租 给 刚 毕业 的 大学生 。 请 转告 你 身边 的 朋友 ！",
+     "e": "To solve the housing problem, the city has done up these old buildings. From next month they'll be let cheaply to new graduates. Please pass this on to your friends!",
      "q": "刚 毕业 的 大学生 可以 花 不 多 的 钱 租房 。",
      "qe": "New graduates can rent a home without spending much.",
      "a": true
     },
     {
-     "s": "今天 看 的 这 套 公寓 又 安静 又 舒适 ， 离 公司 也 近 ， 只是 租金 太 高 ， 我 得 再 想想 。",
-     "e": "The flat I saw today is quiet and comfortable, and it's near work too. But the rent is too high, so I need to think about it.",
+     "s": "今天 看 的 这 套 公寓 又 安静 又 舒适 ， 离 公司 也 近 。 中介 劝 我 马上 租 ， 可是 租金 太 高 ， 我 得 再 想想 。",
+     "e": "The flat I saw today is quiet and comfortable, and it's near work too. The agent urged me to take it straight away, but the rent is too high, so I need to think about it.",
      "q": "作者 已经 决定 租 这 套 公寓 了 。",
      "qe": "The writer has already decided to rent this flat.",
      "a": false
     },
     {
-     "s": "楼下 的 路 变 宽 以后 ， 车 是 不 堵 了 ， 可是 过 一 次 马路 要 走 半天 ， 奶奶 说 像 去 旅行 。",
-     "e": "Since the road downstairs was widened, there are no more traffic jams, but it takes ages to cross. Grandma says it's like going on a journey.",
+     "s": "楼下 的 路 变 宽 以后 ， 车 是 不 堵 了 ， 路边 的 小 店 却 关闭 了 。 现在 过 一 次 马路 要 走 半天 ， 奶奶 说 像 去 旅行 。",
+     "e": "Since the road downstairs was widened, there are no more traffic jams, but the little shops along it have closed down. Now it takes ages to cross. Grandma says it's like going on a journey.",
      "q": "现在 过 马路 比 以前 花 时间 。",
      "qe": "Crossing the road takes longer now than before.",
      "a": true
