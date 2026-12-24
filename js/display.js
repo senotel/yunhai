@@ -1,4 +1,5 @@
 // Display, voice speed, sound effects and text size: one panel, opened from a lesson or from the Me page.
+import { SILENT } from './sfx.js';
 import { state, setOption } from './store.js';
 import { $, $$, seg, line, say, openSheet } from './core.js';
 import { speak } from './audio.js';
@@ -17,7 +18,7 @@ export const displayPanel = () => `<div class="panel" data-panel>
   <h3>Show</h3><ul class="nodes pick">${SHOW.map(([v, t, i]) => `<li><button data-show="${v}" aria-pressed="${state.opt.show === v}"><i class="sq">${i}</i><span><b>${t}</b></span><i class="dot"></i></button></li>`).join('')}</ul>
   <h3>Text size</h3>${seg('Text size', 'size', [['s', '<span class="a1">A</span>'], ['m', '<span class="a2">A</span>'], ['l', '<span class="a3">A</span>']], state.opt.size || 'm')}
   <h3>Voice speed</h3>${seg('Voice speed', 'speed', SPEEDS.map(v => [v, `<span class="num">${v}×</span>`]), nearSpeed())}
-  <ul class="nodes fxrow"><li><button data-fx role="switch" aria-checked="${state.opt.sound !== 'off'}"><span><b>Sound effects</b></span><i class="switch"></i></button></li></ul></div>`;
+  <ul class="nodes fxrow"${SILENT ? ' hidden' : ''}><li><button data-fx role="switch" aria-checked="${state.opt.sound !== 'off'}"><span><b>Sound effects</b></span><i class="switch"></i></button></li></ul></div>`;
 export const openDisplay = () => openSheet(`<h1 class="mid">Display</h1>${displayPanel()}`);
 document.addEventListener('click', e => {
   const p = e.target.closest('[data-panel]'), b = p && e.target.closest('button'); if (!b) return;

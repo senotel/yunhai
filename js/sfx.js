@@ -11,6 +11,9 @@
 // context or a missing file all end in silence.
 import { state } from './store.js';
 
+// The owner turned down every sound in this file (24 December 2026). Until a new set is chosen all effects are silent; voices and the
+// buzz are not affected. Set to false when the new set is in: the switch in Settings comes back by itself.
+export const SILENT = true;
 const FILE = 'sfx/yunhai.mp3', FIRST = 0.10145;   // FIRST: where the first sound starts, to line up browsers that decode MP3 with a small offset
 // name: [starts at, lasts] in seconds. Written by the build (S/sfx/tools/build.py); do not edit by hand.
 const AT = {
@@ -158,7 +161,7 @@ export function sfx(kind, { step, quiet } = {}) {
       step = Math.max(1, Math.min(step || 1, ev.steps.length)); names = ev.steps[step - 1];
     }
     if (!quiet && !ev.touch) buzz(ev.buzz);
-    if (!on() || !names?.length) return false;
+    if (SILENT || !on() || !names?.length) return false;
     const name = take(names, kind + (step || ''));
     if (!ctx) return false;                                   // no touch yet: the browser would not let it sound anyway
     if (ctx.state === 'running' && buf) return start(name, ev);
