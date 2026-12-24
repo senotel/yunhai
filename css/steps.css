@@ -196,3 +196,8 @@ html,body{overscroll-behavior:none}
 /* tall enough to show both answers and the reason: the learner's own choice is repeated at the top of the sheet */
 .foot.result{max-height:min(68dvh,640px)}.foot.result .res{max-height:min(calc(68dvh - 116px),524px)}
 .rpn{line-height:1.4}.rpn b{color:var(--bad);font-weight:600}
+.alla{margin:10px 0 2px;display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--ink2,inherit);opacity:.8}.alla svg{width:14px;height:14px;transition:transform .2s}.alla[aria-expanded=true] svg{transform:rotate(180deg)}.allb{border-top:1px solid color-mix(in srgb,currentColor 12%,transparent);margin-top:6px}.alli{padding:8px 0;border-bottom:1px solid color-mix(in srgb,currentColor 8%,transparent)}.alli:last-child{border-bottom:0}.alli .why{margin-top:2px}
+.pdone{display:flex;flex-wrap:wrap;gap:6px;min-height:0;margin:2px 0 0}.pdone:empty{display:none}.pdone li{display:inline-flex;align-items:baseline;gap:6px;padding:5px 10px;border-radius:999px;background:var(--fill);font-size:var(--t-xs);line-height:1.2;color:var(--ink2);max-width:100%}.pdone li b{font:400 16px/1.2 var(--zh);color:var(--ink)}.pdone li span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:9em}
+.pairs.grow button{animation:deal .42s cubic-bezier(.3,1.2,.5,1) var(--d,0ms) backwards}@keyframes deal{from{opacity:0;transform:translateY(-14px) scale(.9)}}
+@media (prefers-reduced-motion:reduce){.pairs.grow button{animation:none}}
+.pdone li{align-items:center}.pdone li .ic{width:12px;height:12px;color:var(--good)}

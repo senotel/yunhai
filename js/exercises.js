@@ -280,6 +280,9 @@ function plan(node, unit, byKey, ctx) {
     const ok = []; for (const w of ws) if (w && ok.length < size && !ok.some(v => alike(v.g, w.g) || v.w === w.w || flat(v.p) === flat(w.p) || early(v, w))) ok.push(w);
     return ok.length > 2 ? { type: 'pairs', ks: mix(ok).map(w => w.k), right: mix(ok.map(w => w.k)), ...(see ? { see: 1 } : {}) } : null;
   };
+  // Matching is one exercise of several sets on one page: the same words come back with another side showing.
+  // mode: sm = hear it, pick the meaning; wm = read the word, pick the meaning; sw = hear it, pick the written word.
+  const sets = (p, ...modes) => p && modes.length ? { ...p, more: modes.map(mode => ({ mode, ks: mix(p.ks), right: mix(p.ks) })) } : p;
   // chats, situations and notes of one half of the chapter that only need words taught so far
   const ready = (f, half) => unit[f].map((x, i) => ({ x, i })).filter(({ x }) => x.h === half && x.w.every(k => known.has(k))).map(({ i }) => i);
   const about = x => x.w.length ? { k: x.w[0] } : {};
@@ -333,13 +336,13 @@ function plan(node, unit, byKey, ctx) {
     unseen = [];
     const eRead = e && !q.some(s => s.type === 'gist' && s.of === e.k) && gist(e, 'en', ws);
     // the pattern is built with its model in view and no spare tiles: copying a shape comes before free building
-    const tail = arrange([pairs(ws, 5, true), cloze(ws[m - 1]), d2[0], g && { type: 'grammar', n: n - 1 }, gx && order(gx, null, 0, [], { g: n - 1 }), pw, d2[1], eRead, e && build(e, 2)], q.at(-1));
+    const tail = arrange([sets(pairs(ws, 5, true), ...(ear ? ['sm'] : [])), cloze(ws[m - 1]), d2[0], g && { type: 'grammar', n: n - 1 }, gx && order(gx, null, 0, [], { g: n - 1 }), pw, d2[1], eRead, e && build(e, 2)], q.at(-1));
     return [...q, ...tail, hand || wr && write(wr)].filter(Boolean);
   }
   if (node === 'p1') {
     // Listening: the first group by ear alone. Hear and choose, hear a line and answer, then type what was heard.
     const A = groups[0], c = ready('chats', 0).slice(0, 2);
-    return [pairs(mix(A), 5), ...weave(mix(A).map(listen).filter(s => s.type === 'listen'), ear ? [...c.map(hear), ...due('listen', 'listen')] : []), ...mix(A).filter(w => !keeps(w)).map(w => type(w))].filter(Boolean);
+    return [sets(pairs(mix(A), 5), ...(ear ? ['sw'] : ['wm'])), ...weave(mix(A).map(listen).filter(s => s.type === 'listen'), ear ? [...c.map(hear), ...due('listen', 'listen')] : []), ...mix(A).filter(w => !keeps(w)).map(w => type(w))].filter(Boolean);
   }
   if (node === 'p2') {
     // Sentences: every word of the first two groups in a whole sentence, shortest first, and the chats built tile by tile.

@@ -74,6 +74,8 @@ function checkStep(s, u, th, where, taught) {
     const ws = s.ks.map(k => byKey[k]);
     assert.ok(ws.length >= 3 && ws.length <= 5 && ws.every(Boolean), where); assert.deepEqual(sorted(s.right), sorted(s.ks), where);
     uniq(ws.map(v => v.w), where); uniq(ws.map(v => flat(v.p)), where + ' (sounds)');
+    // further sets of the same exercise: the same words, another side showing; never by ear when sound is off
+    for (const m of s.more || []) { assert.ok(['sm', 'wm', 'sw'].includes(m.mode), where); assert.deepEqual(sorted(m.ks), sorted(s.ks), where); assert.deepEqual(sorted(m.right), sorted(s.ks), where); }
     if (!s.tw) ws.forEach((a, i) => ws.slice(i + 1).forEach(b => assert.ok(!twin(a, b), `${where}: ${a.w} and ${b.w} are twins`)));
     ws.forEach((a, i) => ws.slice(i + 1).forEach(b => assert.ok(!alike(a.g, b.g), `${where}: ${a.w} and ${b.w} mean the same`)));
   }
