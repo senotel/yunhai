@@ -4,8 +4,9 @@
    --glow   the light on the wall, always faint
    --greet  one line above the unit's title, Chinese first
    and one slow movement far behind everything, which stops inside a lesson and with reduced motion. */
-:root{--fest:var(--tint);--glow:#0000;--greet:""}
-.yh::after,.brand::after{content:var(--greet);font-size:var(--t-xs);font-weight:500;letter-spacing:.01em;line-height:1.3;color:var(--fest);white-space:nowrap}
+:root{--fest:var(--tint);--glow:#0000;--gz:"";--ge:""}
+@media(max-width:379px){.yh::after{content:var(--gz)}}
+.yh::after,.brand::after{content:var(--gz) var(--ge);font-size:var(--t-xs);font-weight:500;letter-spacing:.01em;line-height:1.3;color:var(--fest);white-space:nowrap}
 .yh::after{flex:1;min-width:0;text-align:right;overflow:hidden;text-overflow:ellipsis}[data-season] .brand{z-index:9}.brand::after{position:absolute;top:100%;left:43px;margin-top:1px;font-size:12px}
 [data-season] .wall::before{content:"";position:absolute;z-index:1;inset:0;background:radial-gradient(90% 55% at 84% -6%,var(--glow),#0000 70%);transition:opacity var(--d-slow)}
 [data-season] .wall::after{content:"";position:absolute;z-index:1;inset:0;opacity:.9;transition:opacity var(--d-slow)}
@@ -18,42 +19,42 @@
   -webkit-mask:linear-gradient(#000 10%,#0000 62%);mask:linear-gradient(#000 10%,#0000 62%)}
 
 /* New Year: midnight and champagne. Points of light rise slowly. */
-[data-season=newyear]{--fest:light-dark(#7d5a12,#e9c877);--glow:light-dark(#fff3d24d,#e9c8771f);--greet:"新年快乐 · Happy New Year"}
+[data-season=newyear]{--fest:light-dark(#7d5a12,#e9c877);--glow:light-dark(#fff3d24d,#e9c8771f);--gz:"新年快乐";--ge:" · Happy New Year"}
 [data-season=newyear] .wall::after{opacity:light-dark(.5,.75);animation:t-rise 90s linear infinite}
 @keyframes t-rise{to{background-position:40px -367px,250px -353px,120px -89px,330px -351px}}
 
 /* Spring Festival: red as it already is, gold as a hairline. Flecks of gold leaf come down slowly. */
-[data-season=springfestival]{--fest:light-dark(#8a5a00,#f0c35a);--glow:light-dark(#ffd9c94d,#ff6b5a1f);--greet:"新春快乐 · Happy Spring Festival"}
+[data-season=springfestival]{--fest:light-dark(#8a5a00,#f0c35a);--glow:light-dark(#ffd9c94d,#ff6b5a1f);--gz:"新春快乐";--ge:" · Happy Spring Festival"}
 [data-season=springfestival] :is(.yh,.brand)::after{color:var(--tint)}
 [data-season=springfestival] .wall::after{opacity:light-dark(.5,.75);animation:t-fall 120s linear infinite}
 @keyframes t-fall{to{background-position:40px 427px,250px 693px,120px 609px,330px 511px}}
 
 /* Lantern Festival: one warm light, breathing. */
-[data-season=lantern]{--fest:light-dark(#8a4a00,#ffb866);--glow:light-dark(#ffcf9a66,#ff9a3c2e);--greet:"元宵节快乐 · Happy Lantern Festival"}
+[data-season=lantern]{--fest:light-dark(#8a4a00,#ffb866);--glow:light-dark(#ffcf9a66,#ff9a3c2e);--gz:"元宵节快乐";--ge:" · Lantern Festival"}
 [data-season=lantern] .wall::before{animation:t-breathe 7s ease-in-out infinite}
 @keyframes t-breathe{50%{opacity:.55}}
 
 /* Qingming: fine rain, and no greeting beyond the name of the day. */
-[data-season=qingming]{--fest:light-dark(#3f6654,#9fc9b3);--glow:light-dark(#d5eadf66,#7fb39a1a);--greet:"清明 · Qingming"}
+[data-season=qingming]{--fest:light-dark(#3f6654,#9fc9b3);--glow:light-dark(#d5eadf66,#7fb39a1a);--gz:"清明";--ge:" · Qingming"}
 [data-season=qingming] .wall::after{opacity:light-dark(.5,.4);background-image:repeating-linear-gradient(102deg,#0000 0 46px,light-dark(#11121414,#ffffff14) 46px 46.6px,#0000 46.6px 97px);background-size:200% 200%;animation:t-rain 14s linear infinite}
 @keyframes t-rain{to{background-position:-97px 456px}}
 
 /* Dragon Boat: river green, slow water. */
-[data-season=dragonboat]{--fest:light-dark(#1f6b4f,#7fd6ae);--glow:light-dark(#cfeee066,#3fb88a1f);--greet:"端午安康 · Dragon Boat Festival"}
+[data-season=dragonboat]{--fest:light-dark(#1f6b4f,#7fd6ae);--glow:light-dark(#cfeee066,#3fb88a1f);--gz:"端午安康";--ge:" · Dragon Boat"}
 [data-season=dragonboat] .wall::after{inset:auto -20% 0;height:46%;opacity:light-dark(.5,.4);background-image:repeating-radial-gradient(140% 60% at 50% 130%,#0000 0 30px,light-dark(#1f6b4f14,#7fd6ae12) 30px 31px,#0000 31px 62px);animation:t-water 16s ease-in-out infinite alternate}
 @keyframes t-water{to{transform:translateX(3%) scaleY(1.06)}}
 
 /* Qixi: a clear night, stars that do not move. */
-[data-season=qixi]{--fest:light-dark(#5a4a8a,#c3b6ff);--glow:light-dark(#e3dcff66,#8f7dff1f);--greet:"七夕快乐 · Qixi"}
+[data-season=qixi]{--fest:light-dark(#5a4a8a,#c3b6ff);--glow:light-dark(#e3dcff66,#8f7dff1f);--gz:"七夕快乐";--ge:" · Qixi"}
 [data-season=qixi] .wall::after{opacity:light-dark(.5,.8);animation:t-twinkle 6s ease-in-out infinite}
 @keyframes t-twinkle{50%{opacity:.35}}
 
-/* Mid-Autumn: the full moon, high on the right. */
-[data-season=midautumn]{--fest:light-dark(#7d5a12,#f1d48a);--glow:light-dark(#fff1c94d,#f1d48a1a);--greet:"中秋快乐 · Happy Mid-Autumn Festival"}
-[data-season=midautumn] .wall::after{background:radial-gradient(circle at 80% 13%,light-dark(#ffffff,#f4ecd6) 0 46px,light-dark(#fff6dc99,#f1d48a2e) 47px,#0000 150px);animation:t-breathe 9s ease-in-out infinite}
+/* Mid-Autumn: moonlight, wide and pale, breathing slowly. */
+[data-season=midautumn]{--fest:light-dark(#7d5a12,#f1d48a);--glow:light-dark(#fff1c980,#f1d48a2b);--gz:"中秋快乐";--ge:" · Mid-Autumn"}
+[data-season=midautumn] .wall::before{background:radial-gradient(70% 46% at 50% -10%,var(--glow),#0000 72%);animation:t-breathe 9s ease-in-out infinite}
 
 /* National Day: red and gold, nothing moving. */
-[data-season=national]{--fest:light-dark(#8a5a00,#f0c35a);--glow:light-dark(#ffd9c940,#ff6b5a1a);--greet:"国庆节快乐 · National Day"}
+[data-season=national]{--fest:light-dark(#8a5a00,#f0c35a);--glow:light-dark(#ffd9c940,#ff6b5a1a);--gz:"国庆节快乐";--ge:" · National Day"}
 [data-season=national] :is(.yh,.brand)::after{color:var(--tint)}
 
 /* The four seasons: only the light changes. Winter has slow snow. */

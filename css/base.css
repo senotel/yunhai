@@ -114,7 +114,7 @@ body{--z:1}body[data-size=s]{--z:.88}body[data-size=l]{--z:1.18}
 .wait .mark{color:var(--ink)}.wait p{margin:0}
 @keyframes breathe{50%{opacity:.35}}
 @media(prefers-reduced-motion:reduce){.wait .mark{animation:none}}[data-calm] .wait .mark{animation:none}
-.about{display:flex;align-items:center;gap:14px;margin:0 4px 14px}.about>img{width:60px;height:60px;border-radius:14px;box-shadow:var(--sh-2);flex:none}
+.about{display:flex;align-items:center;gap:14px;margin:0 4px 14px}.about .ymk{width:64px;height:64px}
 .about b{display:block;font-size:19px;font-weight:600;letter-spacing:-.02em}.about small{display:flex;align-items:center;gap:6px;margin-top:2px;color:var(--muted);font-size:13px}.about small img{width:11px;height:11px}
 
 /* ---------- Lists, the way Settings does them ---------- */

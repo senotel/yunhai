@@ -7,11 +7,18 @@
 // Lessons, pictures and sound are fetched when they are needed and kept up to a limit, newest first.
 const BASE = new URL('./', self.location).href;
 const SEEDS = ['./', 'manifest.webmanifest', 'data/outline.json', 'data/words.json', 'data/dict.json', 'data/voice0.json', 'content/guide.json', 'data/above.json', 'sfx/yunhai.mp3',
-  'img/mark.svg', 'img/tile.png', 'img/tile-light.png', 'img/icon.svg', 'img/senotel.svg', 'img/icon-48.png', 'img/icon-180.png', 'img/icon-192.png', 'img/icon-512.png', 'img/icon-192-maskable.png', 'img/icon-512-maskable.png'];
+  'img/mark.svg', 'img/senotel.svg', 'img/icon-48.png', 'img/icon-180.png', 'img/icon-192.png', 'img/icon-512.png', 'img/icon-192-maskable.png', 'img/icon-512-maskable.png'];
 const META = 'yunhai-meta', PACKS = 'yunhai-packs', SOUND = 'yunhai-sound';
 const KEEP = { [PACKS]: 60, [SOUND]: 40 };   // files: lesson and picture packs (about 45 MB at most), sound (about 25 MB)
 
+// What a server says about a file's version. Servers behind several machines (GitHub Pages is one) give the same file
+// slightly different version marks from one request to the next: the mark is "time-size" and the machines' clocks for
+// one publication differ by a few seconds. So two marks are the same version when the sizes match and the times are
+// within two minutes. This only decides whether to look closer; what counts in the end is the content itself (below).
 const tag = r => r.headers.get('etag') || r.headers.get('last-modified') || r.headers.get('content-length') || '';
+const parts = t => { const m = /^(?:W\/)?"([0-9a-f]{8})-([0-9a-f]+)"$/.exec(t); if (m) return [parseInt(m[1], 16), m[2]]; const d = Date.parse(t); return isNaN(d) ? null : [d / 1000, '']; };
+const sameTag = (a, b) => { if (a === b) return true; const x = parts(a), y = parts(b); return !!x && !!y && x[1] === y[1] && Math.abs(x[0] - y[0]) <= 120; };
+const digest = async r => [...new Uint8Array(await crypto.subtle.digest('SHA-256', await r.clone().arrayBuffer()))].map(b => b.toString(16).padStart(2, '0')).join('');
 const inside = u => u.startsWith(BASE);
 
 // Every file the app needs to start, found by reading the page, its styles and its scripts.
@@ -44,35 +51,40 @@ const meta = async (k, v) => {
 const current = async () => (await meta('current'))?.name;
 
 // Take a whole new copy; it becomes the one in use only when every file has arrived.
+// Answers whether its content differs from the copy before it (compared byte for byte, by digest).
 async function take() {
-  const got = await gather(), name = 'yunhai-app-' + Date.now(), c = await caches.open(name), tags = {};
-  try { await Promise.all([...got].map(([u, r]) => { tags[u] = tag(r); return c.put(u, r); })); }
+  const before = await meta('current');
+  const got = await gather(), name = 'yunhai-app-' + Date.now(), c = await caches.open(name), tags = {}, sums = {};
+  try { await Promise.all([...got].map(async ([u, r]) => { tags[u] = tag(r); sums[u] = await digest(r); return c.put(u, r); })); }
   catch (e) { await caches.delete(name); throw e; }
-  await meta('current', { name, tags });
+  await meta('current', { name, tags, sums });
   for (const k of await caches.keys()) if (k.startsWith('yunhai-app-') && k !== name) await caches.delete(k);
-  return name;
+  if (!before) return false;
+  const keys = Object.keys(sums);
+  return !before.sums || keys.length !== Object.keys(before.sums).length || keys.some(u => sums[u] !== before.sums[u]);
 }
+const tell = async () => { for (const cl of await self.clients.matchAll({ type: 'window', includeUncontrolled: true })) cl.postMessage('fresh'); };
 
-// Has anything on the server changed since the copy in use was taken?
+// Has anything on the server changed since the copy in use was taken? Version marks are asked for first (cheap);
+// only if one looks different is a new copy fetched, and the page is told only if the content really changed.
 let checking = null;
 function check() {
   return checking ||= (async () => {
     const m = await meta('current');
     if (!m) { await take(); return false; }
     const urls = Object.keys(m.tags);
-    const same = await Promise.all(urls.map(u => fetch(u, { method: 'HEAD', cache: 'no-cache' }).then(r => r.ok && tag(r) === m.tags[u])));
+    const same = await Promise.all(urls.map(u => fetch(u, { method: 'HEAD', cache: 'no-cache' }).then(r => r.ok && sameTag(tag(r), m.tags[u]))));
     if (same.every(Boolean)) return false;
-    await take();
-    // Say so only if the new copy really differs from the old one: a server that names versions differently must not cause endless reloads
-    const n = (await meta('current')).tags, keys = Object.keys(n);
-    if (keys.length === urls.length && keys.every(u => n[u] === m.tags[u])) return false;
-    for (const cl of await self.clients.matchAll({ type: 'window' })) cl.postMessage('fresh');
+    if (!await take()) return false;
+    await tell();
     return true;
   })().catch(() => false).finally(() => { checking = null; });   // no connection: keep what we have
 }
 
-self.addEventListener('install', e => e.waitUntil(take().then(() => self.skipWaiting())));
-self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
+// A new worker (this file changed) takes its own copy; if that differs from what the open page runs, the page is told.
+let changed = false;
+self.addEventListener('install', e => e.waitUntil(take().then(c => { changed = c; return self.skipWaiting(); })));
+self.addEventListener('activate', e => e.waitUntil(self.clients.claim().then(() => changed && tell())));
 self.addEventListener('message', e => { if (e.data === 'check') e.waitUntil(check()); });
 
 async function trim(name) {

@@ -69,7 +69,7 @@ export function learn() {
   const cur = {}; for (const v of t.units) for (const id of nodeIds(v)) cur[id] = { p: share(id), g: state.done[id]?.g ? 1 : 0 };
   const ids = seen && !reduce() ? Object.keys(cur).filter(id => seen[id]) : [], fid = ids.find(id => cur[id].p === 1 && seen[id].p < 1) || ids.find(id => cur[id].g && !seen[id].g);
   const fx = fid ? { id: fid, gold: seen[fid].p === 1, p0: seen[fid].p === 1 ? 0 : seen[fid].p } : null; seen = { ...seen, ...cur };
-  main.innerHTML = `<div class="learn"><div class="yh" aria-hidden="true"><i class="ytile"></i>Yunhai</div><header class="hud"><button class="badge glass" aria-haspopup="dialog" aria-expanded="false" aria-label="Unit ${t.n}, ${esc(t.en)}. Open the course"><span class="num"><i>${esc(t.en)}</i><b>Unit ${t.n}</b></span>${icon('down')}</button><span class="sp"></span>
+  main.innerHTML = `<div class="learn"><div class="yh" aria-hidden="true"><i class="ymk"></i>Yunhai</div><header class="hud"><button class="badge glass" aria-haspopup="dialog" aria-expanded="false" aria-label="Unit ${t.n}, ${esc(t.en)}. Open the course"><span class="num"><i>${esc(t.en)}</i><b>Unit ${t.n}</b></span>${icon('down')}</button><span class="sp"></span>
     <a href="#streak" class="chip glass c-fl${st ? '' : ' cold'}" aria-label="Streak: ${st} day${st === 1 ? '' : 's'} in a row">${icon('flame')}${st}</a><a href="#xp" class="chip glass c-xp${up ? ' up' : ''}" aria-label="${pts} experience points">${icon('bolt')}${pts.toLocaleString()}</a></header>
     <div class="utitle"><small class="num">HSK 3.0 · Level 5 · Unit ${t.n} of ${D.outline.length}</small><h1>${esc(t.en)}</h1><p lang="zh-CN">${esc(t.zh)}</p></div><div class="planp">${planCard()}</div>
     ${road(t, now, from, fx)}${finish(t, nx)}${aside(t, now, u)}
