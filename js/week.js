@@ -34,7 +34,7 @@ export function weekCard(main1 = '') {
 // the same thing as one line, always on screen on Learn until the day's words are safe
 export function daySlip() {
   const d = D.words.length ? slips() : null; if (!d || safe(d)) return ''; const ws = zh(d);
-  return `<a class="dayslip" href="#week" aria-label="You may be forgetting ${plural(ws.length, 'word')}"><span>You may be forgetting</span><b lang="zh-CN">${esc(ws[0])}${ws.length > 1 ? `<em class="num">+${ws.length - 1}</em>` : ''}</b><i class="btn small">Save</i></a>`;
+  return `<a class="dayslip" href="#week" aria-label="You may be forgetting ${plural(ws.length, 'word')}"><span>You may forget</span><b lang="zh-CN">${esc(ws[0])}${ws.length > 1 ? `<em class="num">+${ws.length - 1}</em>` : ''}</b><i class="btn small">Save</i></a>`;
 }
 const row = w => `<li><span class="wz">${token(w.w, w.p)}</span><span>${esc(w.g.replace(/\s*\([^)]*\)/g, '') || w.g)}</span>${say(w.w)}</li>`;
 export function weekPage() {
