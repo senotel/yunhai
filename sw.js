@@ -9,7 +9,7 @@ const BASE = new URL('./', self.location).href;
 const SEEDS = ['./', 'manifest.webmanifest', 'data/outline.json', 'data/words.json', 'data/dict.json', 'data/voice0.json', 'content/guide.json', 'data/above.json', 'data/trip.json', 'sfx/yunhai.mp3',
   'img/mark.svg', 'img/senotel.svg', 'img/icon-48.png', 'img/icon-180.png', 'img/icon-192.png', 'img/icon-512.png', 'img/icon-192-maskable.png', 'img/icon-512-maskable.png'];
 const META = 'yunhai-meta', PACKS = 'yunhai-packs', SOUND = 'yunhai-sound', DICT = 'yunhai-dict';
-const KEEP = { [PACKS]: 60, [SOUND]: 40, [DICT]: 150 };   // files: lesson and picture packs (about 45 MB at most), sound (about 25 MB)
+const KEEP = { [PACKS]: 60, [SOUND]: 40, [DICT]: 420 };   // files: lesson and picture packs (about 45 MB at most), sound (about 25 MB)
 
 // What a server says about a file's version. Servers behind several machines (GitHub Pages is one) give the same file
 // slightly different version marks from one request to the next: the mark is "time-size" and the machines' clocks for
@@ -109,6 +109,13 @@ async function pack(req, name = PACKS) {
   }
 }
 
+// The dictionary's files carry their version in the address, so a kept one is always right and is used at once.
+async function word(req) {
+  const c = await caches.open(DICT), hit = await c.match(req.url); if (hit) return hit;
+  const r = await fetch(req); if (r.status === 200) c.put(req.url, r.clone()).then(async () => { const v = new URL(req.url).search; for (const k of await c.keys()) if (new URL(k.url).search !== v) await c.delete(k); await trim(DICT); }).catch(() => {});
+  return r;
+}
+
 // Sound is asked for in pieces. With a connection the piece comes from the server, and the whole file is fetched
 // once in the background so that the chapter can be heard again without one.
 const filling = new Set();
@@ -143,6 +150,6 @@ self.addEventListener('fetch', e => {
       const c = await caches.open(name), hit = await c.match(req.mode === 'navigate' ? BASE : url, { ignoreSearch: req.mode === 'navigate' });
       if (hit) return hit;
     }
-    return /^(data|art)\//.test(path) ? pack(req, path.startsWith('data/dict/') ? DICT : PACKS) : fetch(req);
+    return /^(data|art)\//.test(path) ? path.startsWith('data/dict/') ? word(req) : pack(req) : fetch(req);
   })());
 });

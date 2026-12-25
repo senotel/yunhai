@@ -6,7 +6,7 @@ import { icon } from './icons.js';
 import { top, snack, hideSnack } from './ui.js';
 import { $, $$, D, main, esc } from './core.js';
 import { sortWords } from './wordlist.js';
-import { search, ready, isWord, plain } from './dictionary.js';
+import { search, quick, ready, isWord, plain } from './dictionary.js';
 import { exact } from './find.js';
 
 const plural = n => `${n.toLocaleString()} word${n === 1 ? '' : 's'}`;
@@ -36,7 +36,7 @@ export function knownPage({ LV, hsk, vocab }) {
     const mine = ++turn, s = q.trim(); if (!s) { hits = []; return paintRes(); }
     // several words typed or pasted here belong in the list view
     // the course's words answer at once, the whole dictionary a moment later the first time
-    if (!dict) { hits = exact(s).slice(0, 40).map(w => ({ w: w.w, p: w.p, g: w.g })); if (hits.length) paintRes(); }
+    if (!dict) { hits = quick(s, 40) || exact(s).slice(0, 40).map(w => ({ w: w.w, p: w.p, g: w.g })); if (hits.length) paintRes(); }
     const r = await search(s, { limit: 40 }).catch(() => null); if (mine !== turn || !res.isConnected) return;
     const seen = new Set(); hits = (r?.hits.length ? r.hits : r?.near || []).filter(h => !seen.has(h.w) && seen.add(h.w));
     if (/^[\u3400-\u9fff]{1,8}$/.test(s) && !hits.some(h => h.w === plain(s))) hits.unshift({ w: s, p: '', g: '' });

@@ -4,6 +4,8 @@
 // LEVELS                     [{ n: 1, name: 'HSK 1' }, … { n: 6, name: 'HSK 6' }, { n: 7, name: 'HSK 7 to 9' }, { n: 8, name: 'Beyond HSK' }],
 //                            each with `count` once ready() has resolved. Everywhere below `level` is the number n.
 // ready()                    -> Promise. Loads the search index. Optional: call it when the page opens so the first search is instant.
+// core()                     -> Promise. The 12,288 commonest words only: small, and there long before the whole index.
+// quick(q, limit = 40)       -> Hit[] | null, at once: the best of those words for q. null until core() is there. search() has the full answer.
 // search(q, { level, limit = 30 })
 //                            -> Promise<{ q, kind, hits: Hit[], more, near: Hit[] }>
 //                            q: characters (simplified or traditional), pinyin (nihao, ni3hao3, nǐ hǎo, ni hao) or English.
@@ -33,9 +35,10 @@
 // levelOf(word)              -> Promise<number | 0>: 1 to 8, 0 when it is not in the dictionary
 // credits: string[]          the lines a "Sources" page should show (the licences ask for it)
 
-const BASE = new URL('../data/dict/', import.meta.url);
-let read = async f => { const r = await fetch(new URL(f, BASE)); if (!r.ok) throw new Error(`${f} ${r.status}`); return r.json(); };
-export const useReader = fn => { read = fn; store.clear(); I = P = W = null; };   // for tests: fn(file) -> parsed JSON
+// VERSION is the fingerprint of data/dict (tools/dict_fast.py writes it): with it in the address a phone keeps a file until the data changes
+const BASE = new URL('../data/dict/', import.meta.url), VERSION = '6211a9bf';
+let read = async f => { const r = await fetch(new URL(`${f}?v=${VERSION}`, BASE)); if (!r.ok) throw new Error(`${f} ${r.status}`); return r.json(); };
+export const useReader = fn => { read = fn; store.clear(); I = P = W = Q = null; };   // for tests: fn(file) -> parsed JSON
 const store = new Map();
 const get = f => { if (!store.has(f)) store.set(f, read(f).catch(e => { store.delete(f); throw e; })); return store.get(f); };
 
@@ -48,12 +51,12 @@ export const credits = [
 const KIND = ['', 'surname', 'name', 'variant', 'measure', 'old', 'note'], SRC = ['course', 'tatoeba', 'wiktionary', 'own'];
 
 // ---------- the index ----------
-let I = null, P = null, W = null;
+let I = null, P = null, W = null, Q = null;
 const undelta = s => { if (!s) return []; let a = 0; return s.split(',').map(x => a += parseInt(x, 36)); };
 const pairs = s => new Map(s.split(' ').map(x => x.split(':')));
 export async function ready() {
   if (I) return;
-  const [d] = await Promise.all([get('index.json'), get('g0.json')]);
+  await core(); const d = await get('index.json');
   if (I) return;
   const at = new Int32Array(d.n + 1), text = '\n' + d.words + '\n';   // word i is text.slice(at[i], at[i + 1] - 1)
   for (let i = 0, k = 1; i < d.n; i++) { at[i] = k; k = text.indexOf('\n', k) + 1; at[i + 1] = k; }
@@ -68,7 +71,7 @@ const idAt = pos => { let a = 0, b = I.n; while (a < b - 1) { const m = a + b >>
 const simplify = s => [...s].map(c => I.t2s.get(c) || c).join('');
 const idsOf = w => { const out = []; if (!w || w.includes('\n')) return out; for (let k = -1; (k = I.text.indexOf(`\n${w}\n`, k + 1)) >= 0;) out.push(idAt(k + 1)); return out; };
 async function hit(i) {
-  const g = await get(`g${Math.floor(i / I.g)}.json`), k = i % I.g;
+  const [C, cut] = I.cut, near = i < C, g = near ? await get('core.json') : await get(`h/${Math.floor((i - C) / cut)}.json`), k = near ? i : (i - C) % cut;
   return { id: i, w: word(i), t: g.t[k] || '', p: g.p[k], level: lv(i), g: g.g[k] };
 }
 
@@ -94,7 +97,11 @@ function phon() {   // each word as numbers: which syllable (base) and which ton
     }
   }
   from[I.n] = n;
-  return P = { names, bi, B, T, from };
+  // where each syllable stands, so that a search looks only at words that have it
+  const head = new Int32Array(names.length + 3), own = new Int32Array(n); for (let i = 0; i < I.n; i++) own.fill(i, from[i], from[i + 1]);
+  for (let k = 0; k < n; k++) head[B[k] + 2]++; for (let b = 1; b < head.length; b++) head[b] += head[b - 1];
+  const at = new Int32Array(n); for (let k = 0; k < n; k++) at[head[B[k] + 1]++] = k;
+  return P = { names, bi, B, T, from, own, places: b => at.subarray(head[b], head[b + 1]) };
 }
 const letters = q => {   // 'nǐ hao3' -> letters, a tone and a break for each place
   const l = [], tone = [], brk = new Set();
@@ -128,18 +135,16 @@ function byPinyin(q) {
   if (short) {   // initials: nh -> 你好
     const { names } = phon(); ps.push([...q].map(c => ({ t: 0, set: new Set(names.map((n, j) => n[0] === c ? j + 1 : 0).filter(Boolean)) })));
   }
-  const { B, T, from } = phon(), free = new Set([...'一不'].map(c => c.charCodeAt(0)));
+  const { B, T, from, own, places } = phon(), free = new Set([...'一不'].map(c => c.charCodeAt(0)));
   const fits = (s, k, i, c) => (s.set ? s.set.has(B[k]) : s.b === B[k]) && (!s.t || s.t === T[k] || T[k] === 5 || s.t === 5 || free.has(I.text.charCodeAt(I.at[i] + c)));
   for (const p of ps) {
     const n = p.length, part = !!p.at(-1).set, add = part ? 1 : 0;
-    for (let i = 0; i < I.n; i++) {
-      const a = from[i], m = from[i + 1] - a; if (m < n) continue;
-      let r = -1;
-      for (let o = 0; o <= (n > 1 && !part ? m - n : 0); o++) {
-        let c = 0; while (c < n && fits(p[c], a + o + c, i, o + c)) c++;
-        if (c === n) { r = o ? 4 : m === n ? add : 2 + add; break; }
-      }
-      if (r < 0) continue;
+    let last = -1;
+    for (const b of p[0].set || [p[0].b]) for (const k of places(b)) {
+      const i = own[k], a = from[i], m = from[i + 1] - a, o = k - a; if (i === last || o + n > m || (o && (n < 2 || part))) continue;
+      let c = 0; while (c < n && fits(p[c], k + c, i, o + c)) c++;
+      if (c < n) continue;
+      last = i; let r = o ? 4 : m === n ? add : 2 + add;
       if (r < 2 && i > 60000) r = 3;   // a rare word that sounds like it comes after common ones that begin like it
       if (!(found.get(i) <= r)) found.set(i, r);
     }
@@ -240,6 +245,29 @@ async function nearest(q, limit) {
   const a = [...py.keys()], b = rank(en), out = [];
   for (let i = 0; i < Math.max(a.length, b.length); i++) { if (i < b.length) out.push(b[i]); if (i < a.length) out.push(a[i]); }
   return [...new Set(out)].slice(0, limit);
+}
+
+// ---------- the commonest words, at once ----------
+const MARK = /[\u0300-\u036f]/g, flat = s => s.toLowerCase().replace(/ü/g, 'v').normalize('NFD').replace(MARK, '').replace(/[^a-z]/g, '');
+export async function core() {
+  if (Q) return; const d = await get('core.json'); if (Q) return;
+  const w = d.w.split('\n'); LEVELS.forEach((l, i) => { l.count = d.starts[i + 1] - d.starts[i]; });
+  Q = { d, w, py: d.p.map(flat), en: d.g.map(g => ' ' + g.toLowerCase().replace(/\([^)]*\)/g, '')) };
+}
+export function quick(q, limit = 40) {
+  if (!Q) return null; const s = String(q ?? '').normalize('NFC').trim().toLowerCase(), { d, w, py, en } = Q, n = w.length, by = [[], [], [], [], []]; if (!s) return [];
+  if (/[\u3400-\u9fff]/.test(s)) { const z = s.replace(/\s+/g, ''); for (let i = 0; i < n; i++) { const x = w[i], t = d.t[i] || '', k = x.indexOf(z), j = k < 0 && t ? t.indexOf(z) : k; if (j >= 0) by[x === z || t === z ? 0 : j ? 2 : 1].push(i); } }
+  else {
+    if (/\d/.test(s)) return null;
+    const p = flat(s), tone = /[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/.test(s) && s.replace(/[\s'’-]/g, ''), e = tone ? '' : s.replace(/^(to|a|an|the) (?=.)/, ''), P = [[], [], [], [], []], E = [[], [], [], [], []];
+    for (let i = 0; i < n; i++) {
+      if (p && py[i].startsWith(p) && (!tone || d.p[i].toLowerCase().replace(/[\s'’-]/g, '').startsWith(tone))) P[py[i] === p ? 0 : 1].push(i);
+      if (e.length > 1) { const g = en[i], k = g.indexOf(' ' + e); if (k >= 0) { const parts = g.split(/[;,]/), full = parts.findIndex(x => x.trim().replace(/^(to|a|an|the) /, '') === e); E[full === 0 ? 0 : full > 0 ? 1 : /[a-z]/.test(g[k + e.length + 1] || '') ? 3 : 2].push(i); } }
+    }
+    const a = P[0][0] ?? 1e9, b = E[0][0] ?? 1e9, first = a === 1e9 && b === 1e9 ? E[1].length || E[2].length ? E : P : a < b ? P : E, then = first === P ? E : P;
+    by.splice(0, 5, first.flat(), then.flat());
+  }
+  return [...new Set(by.flat())].slice(0, limit).map(i => ({ id: i, w: w[i], t: d.t[i] || '', p: d.p[i], level: 1 + d.starts.findIndex((x, l) => i < d.starts[l + 1]), g: d.g[i] }));
 }
 
 // ---------- the functions pages use ----------

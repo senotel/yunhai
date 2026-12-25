@@ -3,7 +3,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { gzipSync } from 'node:zlib';
-import { LEVELS, credits, ready, search, entry, browse, segment, levelOf, useReader } from '../js/dictionary.js';
+import { createHash } from 'node:crypto';
+import { LEVELS, credits, ready, quick, search, entry, browse, segment, levelOf, useReader } from '../js/dictionary.js';
 const ROOT = new URL('../', import.meta.url), DIR = new URL('data/dict/', ROOT);
 const text = f => readFileSync(new URL(f, DIR), 'utf8');
 useReader(async f => JSON.parse(text(f)));
@@ -98,10 +99,19 @@ test('our own sentences and meanings are used, and hold no template or empty tex
 });
 test('the first load stays small, and the shards too', () => {
   const kb = f => gzipSync(text(f)).length / 1024;
-  assert.ok(kb('index.json') + kb('g0.json') < 1500, 'index and g0: ' + (kb('index.json') + kb('g0.json')));
+  assert.ok(kb('core.json') < 420, 'core: ' + kb('core.json')); assert.ok(kb('index.json') < 1300, 'index: ' + kb('index.json'));
   let all = 0; for (const f of readdirSync(DIR, { recursive: true })) { const s = statSync(new URL(f, DIR)); if (s.isFile()) { all += s.size; assert.ok(s.size < 3e6, f); } }
   assert.ok(all < 40e6, 'all ' + all);
 });
 test('the sources are credited', () => {
   for (const s of ['CC-CEDICT', 'Wiktionary', 'Tatoeba', 'CC BY-SA 4.0', 'Leipzig']) assert.ok(credits.join(' ').includes(s), s);
+});
+test('the commonest words answer at once, and agree with the whole dictionary', async () => {
+  for (const [q, w] of [['friend', '朋友'], ['pengyou', '朋友'], ['péngyou', '朋友'], ['學習', '学习'], ['学', '学'], ['to eat', '吃']]) { assert.equal(quick(q)[0].w, w, q); assert.equal((await search(q)).hits[0].w, w, q); }
+  let same = 0, n = 0; for (const q of ['happy', 'economy', 'shi', 'xuexi', 'water', 'to run', 'mai', 'tian', 'book', '天', 'doctor', 'cheap']) { n++; same += quick(q).slice(0, 8).some(h => h.id === null) ? 0 : +((await search(q)).hits[0].id === quick(q)[0].id); }
+  assert.ok(same >= n - 3, same + ' of ' + n);
+});
+test('the version in the address is the one of the data', () => {
+  const h = createHash('sha1'); for (const f of readdirSync(DIR, { recursive: true }).map(String).filter(f => f.endsWith('.json')).sort((a, b) => a < b ? -1 : 1)) { h.update(f); h.update(readFileSync(new URL(f, DIR))); }
+  assert.ok(readFileSync(new URL('js/dictionary.js', ROOT), 'utf8').includes(`VERSION = '${h.digest('hex').slice(0, 8)}'`), 'run tools/dict_fast.py');
 });

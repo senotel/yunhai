@@ -1,0 +1,25 @@
+"""Cuts the dictionary's lists for speed, after tools/dictionary.py: core.json (the 12,288 commonest words with reading and meaning, enough to
+answer most searches on its own), h/<k>.json (512 words each, for the rest), and the version in js/dictionary.js that lets a phone keep them.
+python3 tools/dict_fast.py"""
+import hashlib, json, os, re, glob
+D = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'data', 'dict'); CORE, CUT = 12288, 512
+def dump(f, o): os.makedirs(os.path.dirname(f), exist_ok=True); open(f, 'w', encoding='utf-8').write(json.dumps(o, ensure_ascii=False, separators=(',', ':')))
+def version(): 
+    h = hashlib.sha1()
+    for f in sorted(os.path.relpath(p, D).replace(os.sep, '/') for p in glob.glob(D + '/**/*.json', recursive=True)): h.update(f.encode()); h.update(open(os.path.join(D, f), 'rb').read())
+    return h.hexdigest()[:8]
+def main():
+    ix = json.load(open(D + '/index.json', encoding='utf-8')); n = ix['n']; gs = sorted(glob.glob(D + '/g*.json'), key=lambda f: int(re.search(r'g(\d+)\.json', f)[1]))
+    if gs:
+        p, g, t = [], [], {}
+        for f in gs:
+            x = json.load(open(f, encoding='utf-8')); a = len(p); p += x['p']; g += x['g']; t.update({int(k) + a: v for k, v in x['t'].items()})
+        assert len(p) == n
+        cut = lambda a, b: {'p': p[a:b], 'g': g[a:b], 't': {str(k - a): t[k] for k in range(a, b) if k in t}}
+        dump(D + '/core.json', {'w': '\n'.join(ix['words'].split('\n')[:CORE]), 'starts': ix['starts'], **cut(0, CORE)})
+        for i in range(CORE, n, CUT): dump(f'{D}/h/{(i - CORE) // CUT}.json', cut(i, min(n, i + CUT)))
+        ix.pop('g', None); ix['cut'] = [CORE, CUT]; dump(D + '/index.json', ix)
+        for f in gs: os.remove(f)
+    js = os.path.join(D, '..', '..', 'js', 'dictionary.js'); s = open(js, encoding='utf-8').read(); s, k = re.subn(r"VERSION = '\w*'", f"VERSION = '{version()}'", s); assert k == 1; open(js, 'w', encoding='utf-8').write(s)
+    print('version', version())
+if __name__ == '__main__': main()

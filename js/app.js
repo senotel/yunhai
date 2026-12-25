@@ -76,7 +76,7 @@ loadCourse().then(() => {
   if (!live && location.hash && uid !== 'get' && !(D.unit[uid] && nodeOf(uid + '.' + n))) history.replaceState(null, '', location.pathname + location.search);
   setTimeout(() => import('./speech.js').then(m => m.ahead()).catch(() => {}), 2500);   // what checks speech comes over by itself while the learner does something else
   // the dictionary too, so that the first search answers at the first letter
-  if (!navigator.connection?.saveData) setTimeout(() => (self.requestIdleCallback || setTimeout)(() => { import('./dictionary.js').then(m => m.ready()).catch(() => {}); import('./cloud-lex.js').then(m => m.loadLex()).catch(() => {}); }), 4500);
+  if (!navigator.connection?.saveData) setTimeout(() => import('./dictionary.js').then(m => m.core()).catch(() => {}), 900), setTimeout(() => (self.requestIdleCallback || setTimeout)(() => { import('./dictionary.js').then(m => m.ready()).catch(() => {}); import('./cloud-lex.js').then(m => m.loadLex()).catch(() => {}); }), 4500);
   ownCards(); filmWords(); start(location.hash, route, onBack, layered); route();
   connect(() => { applyPrefs(); paintDisplay(); ownCards(); redraw(); });
 }).catch(e => { console.error(e); main.innerHTML = '<div class="page"><h1>The course didn’t load</h1><p>Check your connection, then reload the page.</p></div>'; });

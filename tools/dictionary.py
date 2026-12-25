@@ -644,6 +644,7 @@ def short(x):
         out += ('; ' if out else '') + g
     return out
 def write(L, I):
+    """Run tools/dict_fast.py afterwards: it cuts these files the way js/dictionary.js reads them."""
     shutil.rmtree(OUT, ignore_errors=True); os.makedirs(OUT + '/en')
     n = len(L); starts = [next((x['id'] for x in L if x['lv'] >= l), n) for l in range(1, 9)] + [n]
     # the usual reading of each character; only words that differ from it are written out
