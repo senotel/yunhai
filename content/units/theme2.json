@@ -8,7 +8,7 @@
    "goal": "Ask about rent, deposit and rooms, and say whether a place feels wide, narrow or comfortable.",
    "icon": "🔑",
    "lead": {
-    "en": "The agent says the flat is “cosy, with character”. You can touch both walls of the bedroom at once, and the balcony is already taken by a pigeon.",
+    "en": "The agent says the apartment is “cozy, with character”. You can touch both walls of the bedroom at once, and the balcony is already taken by a pigeon.",
     "b": "room",
     "o": "👨‍💼 28 90 42; 🔑 54 72 16 -15; 🪟 78 58 34; 🐦 78 56 18; 😬 82 94 24",
     "last": "Last time: Xiaoyu let the train go. The teahouse is hers, once she can make tea."
@@ -19,8 +19,8 @@
       "b": "street",
       "o": "🏢 76 72 50; 👨‍💼 20 90 36; 🐘 58 92 46",
       "s": "中介 带 一 头 大象 去 看 公寓 。",
-      "e": "The agent takes an elephant to see a flat.",
-      "hint": "Agent takes an elephant to view a flat"
+      "e": "The agent takes an elephant to see an apartment.",
+      "hint": "Agent takes an elephant to view an apartment"
      },
      {
       "b": "room",
@@ -71,7 +71,7 @@
      "ex": [
       {
        "s": "周末 来 我 家 玩儿 吧 ！",
-       "e": "Come round to mine at the weekend!",
+       "e": "Come around to mine on the weekend!",
        "ok": true
       },
       {
@@ -141,7 +141,7 @@
     {
      "t": "Can a person be 舒适?",
      "b": [
-      "舒适 describes places and ways of living: a bed, a flat, a car, a quiet life. It sounds a little polished, so adverts adore it: 舒适的家.",
+      "舒适 describes places and ways of living: a bed, an apartment, a car, a quiet life. It sounds a little polished, so adverts adore it: 舒适的家.",
       "舒服 does all that in everyday speech, and it can also describe how you feel. That's why 我不舒服 means “I'm not well”. 舒适 can't do that job."
      ],
      "ex": [
@@ -189,7 +189,7 @@
      },
      {
       "s": "送 东西 的 人 看 着 住址 ， 有点儿 不 相信 ： “ 这儿 是 茶馆 ， 不 是 公寓 啊 ！ ” “ 没 错 ， 我 就 住 楼上 。 ”",
-      "e": "The delivery man looked at the address in some disbelief. “This is a teahouse, not a block of flats!” “That's right. I live upstairs.”"
+      "e": "The delivery man looked at the address in some disbelief. “This is a teahouse, not an apartment building!” “That's right. I live upstairs.”"
      },
      {
       "s": "陈浩 很 热心 ， 马上 来 帮忙 。 楼梯 又 窄 又 黑 ， 他 搬 着 箱子 ， 小心 地 走上 一 个 个 台阶 ， 还是 碰 了 头 。",
@@ -213,7 +213,7 @@
      },
      {
       "s": "“ 装饰 一下 ， 就 会 很 舒适 的 。 ” 晓雨 高兴 地 说 。 陈浩 抬头 看 了 看 房顶 ， 想 劝 她 ， 却 什么 也 没 说 。",
-      "e": "“A little decoration and it will be very cosy,” said Xiaoyu happily. Chen Hao looked up at the ceiling. He wanted to talk her out of it, but he said nothing."
+      "e": "“A little decoration and it will be very cozy,” said Xiaoyu happily. Chen Hao looked up at the ceiling. He wanted to talk her out of it, but he said nothing."
      }
     ],
     "qs": [
@@ -280,7 +280,7 @@
    "icon": "📦",
    "lead": {
     "last": "Last time: Chen Hao stared at the ceiling of the new room and said nothing.",
-    "en": "Day one in your new home. Your duvet is in one of these thirty boxes, the scissors are in another, and you labelled every single box “things”.",
+    "en": "Day one in your new home. Your duvet is in one of these thirty boxes, the scissors are in another, and you labeled every single box “things”.",
     "b": "night",
     "o": "📦 18 92 30; 📦 46 94 32; 📦 30 54 28 -6; 🥶 80 90 38"
    },
@@ -290,8 +290,8 @@
       "b": "room",
       "o": "📦 22 94 28; 📦 50 94 28; 📦 78 94 28; 📦 36 60 28 -5; 📦 64 60 28 6",
       "s": "门口 的 包裹 堆 得 像 山 一样 高 。",
-      "e": "The parcels at the door are piled as high as a mountain.",
-      "hint": "Parcels piled as high as a mountain"
+      "e": "The packages at the door are piled as high as a mountain.",
+      "hint": "Packages piled as high as a mountain"
      },
      {
       "b": "room",
@@ -304,8 +304,8 @@
       "b": "room",
       "o": "😱 20 88 34; 📦 64 94 44; ✂️ 48 52 20 -20; ✂️ 66 44 22 10; ✂️ 84 54 20 35",
       "s": "最后 一 个 包裹 里 全 是 剪刀 。",
-      "e": "The last parcel is full of nothing but scissors.",
-      "hint": "The last parcel is full of scissors"
+      "e": "The last package is full of nothing but scissors.",
+      "hint": "The last package is full of scissors"
      }
     ],
     [
@@ -334,9 +334,9 @@
    ],
    "talks": [
     {
-     "t": "拆 a parcel, 拆 a house",
+     "t": "拆 a package, 拆 a house",
      "b": [
-      "One verb for both! 拆 means taking apart what was closed or built. You 拆 a parcel, a letter, a present. Diggers 拆 old buildings.",
+      "One verb for both! 拆 means taking apart what was closed or built. You 拆 a package, a letter, a present. Diggers 拆 old buildings.",
       "In Chinese cities you may see 拆 painted in a circle on an old wall. It isn't graffiti. It means the building is coming down."
      ],
      "ex": [
@@ -402,7 +402,7 @@
     {
      "t": "Why do Chinese people “boil” the night?",
      "b": [
-      "熬 is what you do to soup or porridge: keep it on a low flame for hours. 熬夜 is doing that to yourself. The word already hints that it's bad for you, so expect a telling-off from mums.",
+      "熬 is what you do to soup or porridge: keep it on a low flame for hours. 熬夜 is doing that to yourself. The word already hints that it's bad for you, so expect a telling-off from moms.",
       "夜 is already the object, so nothing can follow 熬夜. Add another verb instead: 熬夜看球, 熬夜写作业."
      ],
      "ex": [
@@ -441,7 +441,7 @@
     "p": [
      {
       "s": "“ 剪刀 呢 ？ ” “ 在 我 口袋 里 。 ” 晓雨 笑 着 拆开 一 个 个 包裹 ， 把 书 整齐 地 放 在 书架 上 。",
-      "e": "“Where are the scissors?” “In my pocket.” Smiling, Xiaoyu opened parcel after parcel and put the books tidily on the bookshelf."
+      "e": "“Where are the scissors?” “In my pocket.” Smiling, Xiaoyu opened package after package and put the books tidily on the bookshelf."
      },
      {
       "s": "两 个 小时 以后 ， 衣服 进 了 柜子 ， 空 箱子 堆 在 门口 ， 房间 终于 像 个 房间 了 。",
@@ -597,7 +597,7 @@
      "t": "Never 装修 your phone",
      "b": [
       "All three contain 修, but they do different jobs. 修 is everyday fixing: 修手机, 修车. 维修 is the formal word, on signs and bills. 装修 is doing up a home or shop.",
-      "装修 is a big life event in China, as many new flats are sold as bare concrete. Ask anyone who has done it, and make yourself comfortable."
+      "装修 is a big life event in China, as many new apartments are sold as bare concrete. Ask anyone who has done it, and make yourself comfortable."
      ],
      "ex": [
       {
@@ -607,7 +607,7 @@
       },
       {
        "s": "他们 装修 房子 花 了 半 年 。",
-       "e": "It took them half a year to do up their flat.",
+       "e": "It took them half a year to do up their apartment.",
        "ok": true
       },
       {
@@ -617,7 +617,7 @@
       }
      ],
      "q": {
-      "q": "Your neighbours are putting in a new kitchen and floors. They are:",
+      "q": "Your neighbors are putting in a new kitchen and floors. They are:",
       "o": [
        "装修房子",
        "维修电器",
@@ -713,7 +713,7 @@
      },
      {
       "s": "第二 天 ， 陈浩 带来 了 一 大 包 工具 ， 要 在 窗户 旁边 安装 一 个 书架 。 “ 放心 ， 我 在 网上 学 过 。 ”",
-      "e": "The next day Chen Hao brought a big bag of tools; he was going to put up a bookshelf beside the window. “Don’t worry, I learnt how online.”"
+      "e": "The next day Chen Hao brought a big bag of tools; he was going to put up a bookshelf beside the window. “Don’t worry, I learned how online.”"
      },
      {
       "s": "王 大爷 听说 了 ， 也 搬 来 一 把 椅子 ， 坐 在 楼下 看 。 十 分钟 以后 ， 书架 上 了 墙 。 陈浩 高兴 地 问 ： “ 怎么样 ？ ”",
@@ -792,7 +792,7 @@
    "id": "2b",
    "en": "Explain a kitchen accident",
    "zh": "说说厨房里出的事",
-   "goal": "Say what fell, broke, spilt or burnt, and warn someone before it happens again.",
+   "goal": "Say what fell, broke, spilled or burnt, and warn someone before it happens again.",
    "icon": "🍳",
    "lead": {
     "last": "Last time: the new shelf was crooked. Chen Hao picked up his tools and gave it one hard push…",
@@ -813,8 +813,8 @@
       "b": "kitchen",
       "o": "👵 26 88 40; 🍲 56 94 34; ♨️ 56 44 14; 🤖 84 90 34",
       "s": "奶奶 给 它 烧 了 一 锅 汤 。",
-      "e": "Granny made it a pot of soup.",
-      "hint": "Granny cooked a pot of soup for it"
+      "e": "Grandma made it a pot of soup.",
+      "hint": "Grandma cooked a pot of soup for it"
      },
      {
       "b": "kitchen",
@@ -886,7 +886,7 @@
      "t": "What do you shout when it goes wrong?",
      "b": [
       "糟糕！ and 糟了！ are what you say when you notice the missing keys, the wrong train, the smoke. They're strong enough to feel good and clean enough for your grandmother.",
-      "糟糕 also works as an ordinary adjective for weather, exam marks or moods: 天气很糟糕. It's a bit stronger than 不好."
+      "糟糕 also works as an ordinary adjective for weather, exam grades or moods: 天气很糟糕. It's a bit stronger than 不好."
      ],
      "ex": [
       {
@@ -906,7 +906,7 @@
       }
      ],
      "q": {
-      "q": "At the till you find your wallet is at home. You say:",
+      "q": "At the register you find your wallet is at home. You say:",
       "o": [
        "糟了！",
        "恭喜！",
@@ -919,7 +919,7 @@
      "t": "开水 may be cold",
      "b": [
       "开水 is water that has been boiled, whatever its temperature now. That's why 凉开水, “cold boiled water”, makes perfect sense. Many people in China boil tap water before drinking it.",
-      "Water that is simply hot is 热水. 多喝热水 is China's favourite advice for colds, headaches and heartbreak."
+      "Water that is simply hot is 热水. 多喝热水 is China's favorite advice for colds, headaches and heartbreak."
      ],
      "ex": [
       {
@@ -941,7 +941,7 @@
      "q": {
       "q": "What is 凉开水?",
       "o": [
-       "Water from the tap",
+       "Water from the faucet",
        "Boiled water that has cooled",
        "Water with ice"
       ],
@@ -1042,8 +1042,8 @@
       "b": "room",
       "o": "👩 26 88 40; 👉 50 66 16; 👦 76 90 40; 🧹 92 92 24; 🧺 54 94 20",
       "s": "妈妈 让 儿子 帮 她 做 家务 。",
-      "e": "Mum asks her son to help her with the housework.",
-      "hint": "Mum asks her son to help with housework"
+      "e": "Mom asks her son to help her with the housework.",
+      "hint": "Mom asks her son to help with housework"
      },
      {
       "b": "room",
@@ -1127,7 +1127,7 @@
      "t": "摸, 碰 or 抓: how do you touch it?",
      "b": [
       "摸 is feeling something with your hand on purpose, often gently: 摸小狗. 碰 is contact, often by accident: 碰到桌子. 抓 grabs and holds on: 抓小偷, catch a thief.",
-      "So museum signs may say 请勿触摸, but a mum in a china shop shouts 别碰！ Even one finger is too much."
+      "So museum signs may say 请勿触摸, but a mom in a china shop shouts 别碰！ Even one finger is too much."
      ],
      "ex": [
       {
@@ -1208,7 +1208,7 @@
     "p": [
      {
       "s": "开门 以前 ， 晓雨 每 天 都 忙 着 做 家务 ： 擦 桌子 ， 晒 被子 ， 给 花 浇 水 ， 晚上 做梦 都 在 擦 窗户 。",
-      "e": "Before opening day, Xiaoyu was busy with housework every day: wiping tables, airing quilts, watering the flowers. At night she even dreamt of cleaning windows."
+      "e": "Before opening day, Xiaoyu was busy with housework every day: wiping tables, airing quilts, watering the flowers. At night she even dreamed of cleaning windows."
      },
      {
       "s": "陈浩 买 来 一 大 包 日用品 ， 还有 十 个 红 气球 。 “ 糟糕 ， 我 忘 了 买 一次性 杯子 ！ ” “ 茶馆 不用 那个 ！ ” 姥姥 说 。",
@@ -1345,7 +1345,7 @@
     {
      "t": "Light tea, light box, light coat",
      "b": [
-      "One English word, many Chinese ones. 淡 is weak in taste or pale in colour: 茶很淡. 轻 is light in weight. 薄 is a thin, light coat.",
+      "One English word, many Chinese ones. 淡 is weak in taste or pale in color: 茶很淡. 轻 is light in weight. 薄 is a thin, light coat.",
       "If a cook asks whether the soup is 淡, they mean “does it need salt?” The opposite of 淡 is 咸 for salt and 浓 for tea."
      ],
      "ex": [
@@ -1356,12 +1356,12 @@
       },
       {
        "s": "我 喜欢 淡 一点儿 的 颜色 。",
-       "e": "I like paler colours.",
+       "e": "I like paler colors.",
        "ok": true
       },
       {
        "s": "她 只 穿 颜色 淡 的 衣服 ， 舍不得 穿 那 条 红 裙子 。",
-       "e": "She only wears pale colours. She can't bring herself to wear that red dress.",
+       "e": "She only wears pale colors. She can't bring herself to wear that red dress.",
        "ok": true
       },
       {

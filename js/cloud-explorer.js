@@ -37,7 +37,7 @@ function home() {
     }
     const hits = find(q, d);
     res.innerHTML = hits.length ? `<ul class="nodes wl dhits">${hits.map(row).join('')}</ul>`
-      : `<div class="blank">${icon('search')}<h2>Nothing recorded for “${esc(q)}” yet</h2><p>The Explorer shows a word once it has neighbours to compare.</p><a class="btn" href="#cloud.dictionary">Look it up in the Dictionary</a></div>`;
+      : `<div class="blank">${icon('search')}<h2>Nothing recorded for “${esc(q)}” yet</h2><p>The Explorer shows a word once it has neighbors to compare.</p><a class="btn" href="#cloud.dictionary">Look it up in the Dictionary</a></div>`;
   };
   input.addEventListener('input', paint);
   $('.clr').onclick = () => { input.value = ''; paint(); input.focus(); };

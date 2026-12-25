@@ -2,11 +2,11 @@
  "t1u1": {
   "x": {
    "我外公周末不在家。": {
-    "e": "My grandpa won't be home at the weekend.",
+    "e": "My grandpa won't be home on the weekend.",
     "why": "This says where Grandpa won't be, not where you are going."
    },
    "外公周末来看望我了。": {
-    "e": "Grandpa came to visit me at the weekend.",
+    "e": "Grandpa came to visit me on the weekend.",
     "why": "Here Grandpa visited you, and it has already happened."
    },
    "她是昨天来的。": {
@@ -23,7 +23,7 @@
    },
    "我是坐火车去姥姥家的。": {
     "e": "I went to Grandma's by train.",
-    "why": "This says how you travelled, not whether you got the tickets."
+    "why": "This says how you traveled, not whether you got the tickets."
    },
    "我明天要去机场迎接亲人。": {
     "e": "I'm going to the airport tomorrow to welcome a relative.",
@@ -31,10 +31,10 @@
    },
    "他们是坐飞机回国的。": {
     "e": "They came back to the country by plane.",
-    "why": "This says how they travelled, not why they are standing there."
+    "why": "This says how they traveled, not why they are standing there."
    },
    "那家医院周末也可以看病。": {
-    "e": "You can see a doctor at that hospital at weekends too.",
+    "e": "You can see a doctor at that hospital on weekends too.",
     "why": "This is a fact about the hospital, not your own plan."
    },
    "我上个周末去看望姥爷了。": {
@@ -42,7 +42,7 @@
     "why": "上个周末 is last weekend, but the question is about this one."
    },
    "你外公对客人特别亲切。": {
-    "e": "Your grandpa is really warm towards guests.",
+    "e": "Your grandpa is really warm toward guests.",
     "why": "You were asked about her grandma, and this describes her grandpa."
    },
    "外婆觉得你特别亲切。": {
@@ -142,13 +142,13 @@
     "why": "The story says 新郎紧张得差点儿走错方向, so nerves were the cause.",
     "o": {
      "他没睡好": "He hadn't slept well",
-     "他在找糖吃": "He was looking for sweets to eat",
+     "他在找糖吃": "He was looking for candy to eat",
      "他太紧张了": "He was too nervous"
     }
    }
   },
   "t": {
-   "Your friend says 我外公病了. Who is ill?｜Their father's father｜Their mother's father｜Their husband's father": {
+   "Your friend says 我外公病了. Who is sick?｜Their father's father｜Their mother's father｜Their husband's father": {
     "qe": "",
     "why": "外 marks the mother's side of the family, so 外公 is her father.",
     "o": {}
@@ -159,10 +159,10 @@
     "o": {
      "新开的商店": "A newly opened shop",
      "一座有名的山": "A famous mountain",
-     "生病的同学": "A classmate who is ill"
+     "生病的同学": "A classmate who is sick"
     }
    },
-   "Your neighbour has just had a baby girl. You say:｜恭喜恭喜！｜祝你成功！｜周末愉快！": {
+   "Your neighbor has just had a baby girl. You say:｜恭喜恭喜！｜祝你成功！｜周末愉快！": {
     "qe": "",
     "why": "恭喜 is for something a person has achieved or gained, such as a new baby.",
     "o": {
@@ -184,7 +184,7 @@
    "去姥姥家的火车票买到了吗？｜我好不容易才买到一张。": "才买到一张: after all that trouble, only one ticket.",
    "机场门口怎么站着那么多人？｜他们在迎接回国的亲人。": "迎接 is to welcome someone arriving; 回国的亲人 are relatives coming home.",
    "你这个周末有什么打算？｜我要去医院看望姥爷。": "姥爷 is another word for the mother's father.",
-   "你觉得我外婆怎么样？｜她对客人特别亲切。": "对客人特别亲切: especially warm towards guests.",
+   "你觉得我外婆怎么样？｜她对客人特别亲切。": "对客人特别亲切: especially warm toward guests.",
    "婚礼上的歌由谁来唱？｜由新郎的妹妹来唱。": "新郎的妹妹: the groom's younger sister.",
    "听说你儿子考上大学了，恭喜恭喜！｜谢谢，我们全家都特别高兴。": "The first speaker says 考上大学了: the son got in, he has not finished yet.",
    "你怎么没跟新娘的爸爸握手？｜我手上都是蛋糕。": "手上都是蛋糕: cake all over the hands.",
@@ -245,7 +245,7 @@
    },
    "幸亏你打听了一下，要不然就走错了。": {
     "e": "Luckily you asked someone, otherwise you would have gone the wrong way.",
-    "why": "You are the one who travelled, so it should not be 你."
+    "why": "You are the one who traveled, so it should not be 你."
    },
    "她快要过生日了。": {
     "e": "It's nearly her birthday.",
@@ -285,10 +285,10 @@
    },
    "王大爷和茶馆主人是什么关系？｜同事｜邻居｜亲戚": {
     "qe": "What is the relationship between Uncle Wang and the teahouse owner?",
-    "why": "Uncle Wang says 我跟主人是老邻居, so they are old neighbours.",
+    "why": "Uncle Wang says 我跟主人是老邻居, so they are old neighbors.",
     "o": {
      "同事": "Colleagues",
-     "邻居": "Neighbours",
+     "邻居": "Neighbors",
      "亲戚": "Relatives"
     }
    },
@@ -377,7 +377,7 @@
   "n": {
    "新闻里说，昨天一名男子掉进了河里，一名路过的女子马上跳下去，把他拉了上来。｜那名男子是自己游上来的。": "一名路过的女子 jumped in and pulled him out; he did not get out alone.",
    "我们公司的王师傅什么都会修，大家都称他“王博士”，其实他连高中都没上过。｜王师傅不是真的博士。": "其实他连高中都没上过: the name is a joke about his skill.",
-   "楼下来了一名妇女，打听老王住哪儿，热心的邻居把她一直送到了老王家门口。｜邻居不知道老王住在哪儿。": "The neighbour took her right to Lao Wang's door, so he knew the way.",
+   "楼下来了一名妇女，打听老王住哪儿，热心的邻居把她一直送到了老王家门口。｜邻居不知道老王住在哪儿。": "The neighbor took her right to Lao Wang's door, so he knew the way.",
    "今天去新邻居家做客，主人很热情，可是他家的狗一直对着我叫，我没坐多久就走了。｜作者很快就离开了邻居家。": "没坐多久就走了: she left after a short while because of the dog."
   }
  },
@@ -408,7 +408,7 @@
     "why": "This confirms that he is busy but not who makes dinner."
    },
    "我明天再给他打电话。": {
-    "e": "I'll ring him again tomorrow.",
+    "e": "I'll call him again tomorrow.",
     "why": "This is about a phone call, not what he is like in person."
    },
    "他的电话我忘了。": {
@@ -436,7 +436,7 @@
     "why": "This is about when they married, not who the child will live with."
    },
    "孩子今年该上小学了。": {
-    "e": "The child should be starting primary school this year.",
+    "e": "The child should be starting elementary school this year.",
     "why": "This is about school, not which parent the child will live with."
    },
    "他们是去年搬到楼上的。": {
@@ -453,22 +453,22 @@
    },
    "楼上的人早就睡了。": {
     "e": "The people upstairs went to sleep ages ago.",
-    "why": "Neighbours who are asleep are no reason for you to be awake."
+    "why": "Neighbors who are asleep are no reason for you to be awake."
    }
   },
   "q": {
    "妈妈和爸爸以前是什么关系？｜同事｜邻居｜同学": {
-    "qe": "What was Mum and Dad's relationship before?",
-    "why": "Mum says 我们是同事, and they married after a year together.",
+    "qe": "What was Mom and Dad's relationship before?",
+    "why": "Mom says 我们是同事, and they married after a year together.",
     "o": {
      "同事": "Colleagues",
-     "邻居": "Neighbours",
+     "邻居": "Neighbors",
      "同学": "Classmates"
     }
    },
    "妈妈觉得生气的时候应该怎么做？｜不跟对方说话｜好好沟通｜马上出门": {
-    "qe": "What does Mum think people should do when they're angry?",
-    "why": "Mum says 再生气，也要好好沟通, however angry you are.",
+    "qe": "What does Mom think people should do when they're angry?",
+    "why": "Mom says 再生气，也要好好沟通, however angry you are.",
     "o": {
      "不跟对方说话": "Not speak to the other person",
      "好好沟通": "Talk it through properly",
@@ -541,26 +541,26 @@
   "s": {
    "你忘了老婆的生日，晚上回家看见她很不高兴，你说：｜老婆，你怎么又忘了我的生日？": "You are the one who forgot her birthday; this line blames her for it.",
    "朋友说男朋友总是不明白她的想法，问你该怎么办，你说：｜你们应该少沟通，让他自己猜。": "Less talking would leave him guessing even more, so it does not help.",
-   "朋友头疼好几天了，可是一直不愿意去医院，你说：｜别忍着了，你陪我去看医生吧。": "Your friend is the one who is ill, and this line sends you to the doctor.",
+   "朋友头疼好几天了，可是一直不愿意去医院，你说：｜别忍着了，你陪我去看医生吧。": "Your friend is the one who is sick, and this line sends you to the doctor.",
    "你在家开会，五岁的儿子跑进来要你陪他玩，你对他说：｜别闹，你开完会再陪爸爸玩。": "Dad has the meeting, not the child, and this turns the two round."
   },
   "t": {
    "Asking an important client about her husband:｜您老公也来吗？｜您先生也来吗？｜你们家男的来吗？": {
     "qe": "",
-    "why": "您先生 is the polite way to mention a client's husband. 老公 is too cosy.",
+    "why": "您先生 is the polite way to mention a client's husband. 老公 is too cozy.",
     "o": {
      "您老公也来吗？": "Is your hubby coming too?",
      "您先生也来吗？": "Is your husband coming too?",
      "你们家男的来吗？": "Is the man of your house coming?"
     }
    },
-   "He broke a cup and Mum shouted at him:｜他骂妈妈了。｜他跟妈妈骂了。｜他被妈妈骂了。": {
+   "He broke a cup and Mom shouted at him:｜他骂妈妈了。｜他跟妈妈骂了。｜他被妈妈骂了。": {
     "qe": "",
-    "why": "Mum did the shouting, so he is the one it was done to: 被妈妈骂了.",
+    "why": "Mom did the shouting, so he is the one it was done to: 被妈妈骂了.",
     "o": {
-     "他骂妈妈了。": "He shouted at Mum.",
+     "他骂妈妈了。": "He shouted at Mom.",
      "他跟妈妈骂了。": "(wrong: 骂 is not used with 跟)",
-     "他被妈妈骂了。": "He was told off by Mum."
+     "他被妈妈骂了。": "He was told off by Mom."
     }
    },
    "Your friend tastes your soup: 怪好喝的！ They think it is:｜rather nice｜very strange｜your fault": {
@@ -597,7 +597,7 @@
     "why": "The question is about an old coat, and this is about a new one."
    },
    "他昨天打电话劝了我半天。": {
-    "e": "He rang yesterday and spent ages trying to talk me round.",
+    "e": "He called yesterday and spent ages trying to talk me round.",
     "why": "Here he was advising you, but he is the one who needs help."
    },
    "他上次失恋是在两年前。": {
@@ -774,7 +774,7 @@
     "why": "This repeats how many tickets there are but gives no price."
    },
    "成人票得去那边排队买。": {
-    "e": "You have to queue over there to buy adult tickets.",
+    "e": "You have to wait in line over there to buy adult tickets.",
     "why": "This says where to buy them, not what they cost."
    },
    "老师在我的鼓励下改变了。": {
@@ -822,7 +822,7 @@
     "why": "Meeting someone he knows is no reason to respect him."
    },
    "邻居有事，他从不帮忙。": {
-    "e": "He never helps when a neighbour needs something.",
+    "e": "He never helps when a neighbor needs something.",
     "why": "从不帮忙 is a fault, not a reason to respect him."
    },
    "子女都在国外工作。": {
@@ -907,11 +907,11 @@
    "你爷爷去世以后，奶奶怎么样？｜小狗的陪伴让她开心多了。": "小狗的陪伴 is a dog's company, and that is what cheered her up.",
    "明天有大雪，你还去机场送她吗？｜哪怕下大雪也得去跟她告别。": "得去跟她告别 means having to go and say goodbye in person, snow or not.",
    "你刚来上海的时候靠什么生活？｜靠教孩子弹钢琴赚钱。": "靠教孩子弹钢琴 says teaching children the piano brought in the money.",
-   "你们为什么都尊敬王大爷？｜他很热心，邻居有事他都帮忙。": "邻居有事他都帮忙: he helps every time a neighbour needs something.",
+   "你们为什么都尊敬王大爷？｜他很热心，邻居有事他都帮忙。": "邻居有事他都帮忙: he helps every time a neighbor needs something.",
    "两张成人票一共多少钱？｜一共六十，孩子不用买票。": "孩子不用买票: children do not need a ticket."
   },
   "n": {
-   "楼上的大爷和他太太年纪大了，儿女早就成年，不在身边。邻居怕他们在家没意思，其实他们天天跳舞、旅行，忙得很。｜大爷和他太太每天在家觉得很无聊。": "They go dancing and travelling every day and are very busy, so they are not bored.",
+   "楼上的大爷和他太太年纪大了，儿女早就成年，不在身边。邻居怕他们在家没意思，其实他们天天跳舞、旅行，忙得很。｜大爷和他太太每天在家觉得很无聊。": "They go dancing and traveling every day and are very busy, so they are not bored.",
    "星期六上午学校请一位教授来谈怎样教育子女，欢迎家长参加。门口有一位小姐接待大家，每位家长还能免费得到一本书。｜去听的家长不用花钱买书。": "免费得到一本书: each parent is given the book free.",
    "这本小说写的是兄弟之间的亲情：一名男子到处打听弟弟的消息，找了十年。故事很简单，情感却很深，我读到最后都哭了。｜写日记的人觉得小说没意思。": "The writer was moved to tears by the end, so it was not boring.",
    "昨天我碰见一位熟人，他还戴着爷爷留下的旧手表。手表早就不走了，可是他每天都戴，他说这样就像爷爷还陪伴着他。｜他戴这块手表不是为了看时间。": "The watch stopped long ago. He wears it to feel close to his grandfather."
@@ -964,11 +964,11 @@
    "客人们喜欢我做的菜吗？｜喜欢，他们一直在称赞你呢。": "The answer says 他们一直在称赞你, they keep praising you.",
    "今天晚上这顿饭谁付钱？｜咱们各自付各自的吧。": "各自付各自的 means each person pays for their own.",
    "你教了三十年书，不觉得累吗？｜只要热爱这个工作，就不累。": "The speaker says 只要热爱这个工作，就不累, so it comes from love.",
-   "你们饭馆怎么有这么多好评？｜我们一直以顾客为中心。": "以顾客为中心 puts the customers at the centre.",
+   "你们饭馆怎么有这么多好评？｜我们一直以顾客为中心。": "以顾客为中心 puts the customers at the center.",
    "小王拿到奖学金了，你听说了吗？｜听说了，大家都替他高兴。": "替他高兴 means happy for him.",
    "这么贵的相机，你怎么舍得借给他？｜他比我更会用相机。": "The speaker says 他比我更会用相机.",
    "新来的同事是什么样的人？｜她很善良，常常帮助别人。": "The answer is 她很善良, she is kind-hearted.",
-   "这个蛋糕是在哪儿买的？｜这是我妈妈亲自做的。": "The answer is 我妈妈亲自做的, so Mum made it herself.",
+   "这个蛋糕是在哪儿买的？｜这是我妈妈亲自做的。": "The answer is 我妈妈亲自做的, so Mom made it herself.",
    "她头发上别着的是什么？｜是她女儿做的小花。": "The answer is 她女儿做的小花, a flower her daughter made.",
    "这朵花放在哪儿好看？｜别在衣服上吧。": "The answer is 别在衣服上, pin it on your clothes."
   },
@@ -976,7 +976,7 @@
    "两家小书店竞争了十年，去年终于联合开了一家大书店，现在生意比以前好多了。｜联合以后，书店的顾客更少了。": "The note says 生意比以前好多了, so there are more customers, not fewer.",
    "儿子请求我让他养一只狗，还保证天天带狗散步，结果才过了三天，带狗散步的就变成我了。｜儿子只带狗散了几天步。": "才过了三天 the dog walking had already become the parent's job.",
    "楼下的李阿姨很善良，冬天常给打扫街道的工人送热茶，工人们都叫她“李妈妈”。｜李阿姨常常关心打扫街道的人。": "She often takes hot tea to 打扫街道的工人, which shows care.",
-   "爸爸说今天他要亲自做晚饭，让妈妈休息，结果七点半来了一个送外卖的小伙子。｜他们今天的晚饭是爸爸做的。": "A young man 送外卖 arrived at half past seven, so dinner was a takeaway."
+   "爸爸说今天他要亲自做晚饭，让妈妈休息，结果七点半来了一个送外卖的小伙子。｜他们今天的晚饭是爸爸做的。": "A young man 送外卖 arrived at half past seven, so dinner was takeout."
   },
   "t": {
    "Which sentence deserves 亲自?｜校长____给学生做饭。｜我每天____睡觉。｜他____觉得很冷。": {
@@ -988,7 +988,7 @@
      "他____觉得很冷。": "He ____ feels very cold."
     }
    },
-   "小王 is ill, so you go to the meeting instead:｜我给小王开会。｜我替小王开会。｜我把小王开会。": {
+   "小王 is sick, so you go to the meeting instead:｜我给小王开会。｜我替小王开会。｜我把小王开会。": {
     "qe": "",
     "why": "You go in his place, and that is 替. 给 would mean holding a meeting for him.",
     "o": {
@@ -1073,7 +1073,7 @@
     "why": "This reverses it: you were the one who lent the camera."
    },
    "这是我给妈妈买的。": {
-    "e": "I bought this for Mum.",
+    "e": "I bought this for Mom.",
     "why": "This says who it is for, not where it was bought."
    },
    "这个蛋糕是昨天买的。": {
@@ -1094,7 +1094,7 @@
    },
    "我觉得红色的更好看。": {
     "e": "I think the red one looks nicer.",
-    "why": "This compares colours and does not say where to put the flower."
+    "why": "This compares colors and does not say where to put the flower."
    }
   },
   "q": {
@@ -1179,7 +1179,7 @@
    },
    "我是通过中介认识我朋友的。": {
     "e": "I met my friend through an agent.",
-    "why": "This is about meeting a friend, not finding a flat."
+    "why": "This is about meeting a friend, not finding an apartment."
    },
    "中介一定要先看看你的房子。": {
     "e": "The agent definitely has to look at your place first.",
@@ -1226,11 +1226,11 @@
     "why": "This says how long you have rented it, not what a month costs."
    },
    "是啊，花店就在我家楼下。": {
-    "e": "Yes, there's a flower shop right below my flat.",
+    "e": "Yes, there's a flower shop right below my apartment.",
     "why": "This tells where the flower shop is, not who owns these flowers."
    },
    "我最喜欢的花是白色的。": {
-    "e": "My favourite flowers are white ones.",
+    "e": "My favorite flowers are white ones.",
     "why": "This says which flowers you like, not whose these are."
    },
    "这张桌子我已经卖给同学了。": {
@@ -1250,7 +1250,7 @@
    },
    "小孙最后决定住在哪儿？｜那套公寓｜公司宿舍｜朋友家": {
     "qe": "Where does Xiao Sun decide to live in the end?",
-    "why": "He finds the flat too expensive and says 我还是先住公司的宿舍吧.",
+    "why": "He finds the apartment too expensive and says 我还是先住公司的宿舍吧.",
     "o": {
      "那套公寓": "That flat",
      "公司宿舍": "The company dormitory",
@@ -1333,14 +1333,14 @@
    }
   },
   "s": {
-   "你要搬走了，房子也打扫干净了，你想要回押金，你对房东说：｜我什么时候可以把押金退还给您？": "The landlord holds the deposit and returns it to you, not the other way round.",
+   "你要搬走了，房子也打扫干净了，你想要回押金，你对房东说：｜我什么时候可以把押金退还给您？": "The landlord holds the deposit and returns it to you, not the other way around.",
    "你给外地的朋友买了礼物，但是不知道寄到哪儿，你问他：｜我把我的住址发给你，好吗？": "You need his address to send the present; yours is no use.",
    "晚上你陪奶奶散步，灯坏了，路看不清楚，你提醒她说：｜奶奶快点儿，前面没有台阶。": "In the dark she should slow down, and there are steps ahead.",
    "朋友来看你的新家，问你最喜欢家里的哪个地方，你说：｜卧室，又窄又冷，我最不喜欢。": "The question was which part you like best; this names the part you like least."
   },
   "h": {
    "这套公寓一个月租金多少？｜每个月四千，您要是租一年，可以便宜点儿。": "您要是租一年，可以便宜点儿: the lower price is for a full year.",
-   "窗台上那些花真漂亮，是你的吗？｜不是，是邻居的，我替她照顾几天。": "是邻居的 says they belong to the neighbour; the speaker only looks after them.",
+   "窗台上那些花真漂亮，是你的吗？｜不是，是邻居的，我替她照顾几天。": "是邻居的 says they belong to the neighbor; the speaker only looks after them.",
    "我怕被骗，找房子一定要找中介吗？｜除非有朋友帮忙，否则很难找到。": "除非有朋友帮忙 gives the one other way: a friend who helps.",
    "你房间里这张桌子是新的吗？｜不，是二手的，我舍不得买新的。": "舍不得买新的 means not wanting to spend the money on a new one.",
    "你怎么突然要搬家？｜公司把我调到西安去了。": "公司把我调到西安去了: the company moved the speaker to a job in Xi'an.",
@@ -1360,10 +1360,10 @@
   "x": {
    "我用剪刀拆开了。": {
     "e": "I opened it with scissors.",
-    "why": "The parcel is still unopened, so this cannot be true."
+    "why": "The package is still unopened, so this cannot be true."
    },
    "包裹是昨天下午到的。": {
-    "e": "The parcel arrived yesterday afternoon.",
+    "e": "The package arrived yesterday afternoon.",
     "why": "This says when it came, not why it is still closed."
    },
    "这些书是上个星期买的。": {
@@ -1423,11 +1423,11 @@
     "why": "This says where they were bought, not who they are for."
    },
    "包裹里全是吃的。": {
-    "e": "The parcel is full of food.",
-    "why": "This says what is in the parcel, not why you are going down."
+    "e": "The package is full of food.",
+    "why": "This says what is in the package, not why you are going down."
    },
    "我昨天给妈妈寄了包裹。": {
-    "e": "I sent Mum a parcel yesterday.",
+    "e": "I sent Mom a package yesterday.",
     "why": "This is about yesterday, not what you are going to do now."
    },
    "我的头发太长了。": {
@@ -1460,7 +1460,7 @@
    },
    "我家的门是红色的。": {
     "e": "My front door is red.",
-    "why": "The colour of the door does not explain why you did not open it."
+    "why": "The color of the door does not explain why you did not open it."
    }
   },
   "q": {
@@ -1492,7 +1492,7 @@
     }
    },
    "他们周末要去做什么？｜看小说｜搬家｜买被子": {
-    "qe": "What are they going to do at the weekend?",
+    "qe": "What are they going to do on the weekend?",
     "why": "Xiao He offers 周末我陪你去买床厚被子吧.",
     "o": {
      "看小说": "Read novels",
@@ -1514,7 +1514,7 @@
     "why": "The story says 水是从房顶上掉下来的 while it was raining hard.",
     "o": {
      "雨水从房顶掉下来了": "Rainwater dripped from the roof",
-     "晓雨把茶倒在床上了": "Xiaoyu spilt tea on the bed",
+     "晓雨把茶倒在床上了": "Xiaoyu spilled tea on the bed",
      "窗户没关": "The window wasn't shut"
     }
    },
@@ -1568,7 +1568,7 @@
    "你怎么感冒了？昨晚没睡好？｜被子太薄，我冻醒了。": "被子太薄: 被子 is the quilt and 薄 is thin.",
    "昨天的作业你写完了吗？｜要不是熬夜，就写不完了。": "要不是熬夜，就写不完了: without staying up it would not have been finished.",
    "这双拖鞋是给谁准备的？｜是给来做客的朋友穿的。": "来做客的朋友: friends who come as guests.",
-   "你下楼做什么？｜我去取一个包裹。": "取一个包裹 means to collect a parcel.",
+   "你下楼做什么？｜我去取一个包裹。": "取一个包裹 means to collect a package.",
    "你的头发怎么变短了？｜我昨天去剪头发了。": "剪头发 means to have a haircut.",
    "刚才是谁按铃？｜是邻居，他来还剪刀。": "来还剪刀 means came to return the scissors.",
    "外面真冷，我的手都冻红了。｜快把手放进口袋里吧。": "把手放进口袋里 means put your hands in your pockets.",
@@ -1578,18 +1578,18 @@
    "妈妈的柜子里挂满了衣服，可是每次出门以前，她都说自己没有衣服穿。｜妈妈的衣服其实不少。": "柜子里挂满了衣服: her wardrobe is full of clothes.",
    "新买的书架昨天到了，我看了半天说明书，装了三个小时，最后发现上面和下面装错了。｜书架第一次就装对了。": "上面和下面装错了: the top and bottom were the wrong way round.",
    "今天太阳很好，我洗了床单，可是刚挂到外面就下大雨了，晚上只好去姐姐家睡。｜床单很快就干了。": "It poured as soon as they were hung out, and the writer had to sleep elsewhere.",
-   "半夜厨房里有声音，我拿着拖鞋走过去，打开灯一看，原来是爸爸在吃饼干。｜爸爸晚上起来吃东西了。": "原来是爸爸在吃饼干: the noise was Dad eating biscuits."
+   "半夜厨房里有声音，我拿着拖鞋走过去，打开灯一看，原来是爸爸在吃饼干。｜爸爸晚上起来吃东西了。": "原来是爸爸在吃饼干: the noise was Dad eating cookies."
   }
  },
  "t2u3": {
   "x": {
    "他们家去年就装修完了。": {
-    "e": "They finished doing up their flat last year.",
+    "e": "They finished doing up their apartment last year.",
     "why": "If the work ended last year, it cannot explain the noise now."
    },
    "楼上的房子比我们家大。": {
     "e": "The flat upstairs is bigger than ours.",
-    "why": "This compares the size of the flats and does not explain the noise."
+    "why": "This compares the size of the apartments and does not explain the noise."
    },
    "画得不错，你学了几年？": {
     "e": "It's nicely painted. How many years have you been learning?",
@@ -1616,7 +1616,7 @@
     "why": "This says when it was bought, not whether it fits."
    },
    "物业昨天来过电话。": {
-    "e": "The property management rang yesterday.",
+    "e": "The property management called yesterday.",
     "why": "This is about an earlier call, not what to do now."
    },
    "厨房的设备都是新的。": {
@@ -1632,7 +1632,7 @@
     "why": "This says when you bought them, not why they are wet."
    },
    "他早晚都坐地铁上班。": {
-    "e": "He takes the underground to work morning and evening.",
+    "e": "He takes the subway to work morning and evening.",
     "why": "Here 早晚 is morning and evening, and the lost umbrella is ignored."
    },
    "他从来没丢过东西。": {
@@ -1673,7 +1673,7 @@
    },
    "这个盆是红色的。": {
     "e": "This basin is red.",
-    "why": "The colour does not explain why it is on the floor."
+    "why": "The color does not explain why it is on the floor."
    },
    "我想用盆洗衣服。": {
     "e": "I'd like to wash clothes in the basin.",
@@ -1703,7 +1703,7 @@
     "o": {
      "右边低了": "The right side is low",
      "太大了": "It's too big",
-     "颜色不好看": "The colours don't look nice"
+     "颜色不好看": "The colors don't look nice"
     }
    },
    "妻子建议怎么做？｜换一幅画｜买新工具｜请师傅来": {
@@ -1762,7 +1762,7 @@
    }
   },
   "t": {
-   "Your neighbours are putting in a new kitchen and floors. They are:｜装修房子｜维修电器｜修理厨师": {
+   "Your neighbors are putting in a new kitchen and floors. They are:｜装修房子｜维修电器｜修理厨师": {
     "qe": "",
     "why": "装修 is fitting out or doing up a home. 维修 and 修理 are for mending broken things.",
     "o": {
@@ -1858,7 +1858,7 @@
     "why": "This says when it happened, not how."
    },
    "下楼的时候捡了个手机。": {
-    "e": "I picked up a mobile phone on my way downstairs.",
+    "e": "I picked up a cell phone on my way downstairs.",
     "why": "Finding a phone would not hurt your leg."
    },
    "锅里的鱼闻着真香。": {
@@ -1948,7 +1948,7 @@
     "qe": "What is the wife worried about?",
     "why": "She says not to charge it in the stairwell, 以免着火.",
     "o": {
-     "商场太远": "The shopping centre is too far away",
+     "商场太远": "The shopping center is too far away",
      "充电时着火": "Fire breaking out during charging",
      "自行车太贵": "The bike is too expensive"
     }
@@ -2005,7 +2005,7 @@
     "why": "With a person, 烧 is short for 发烧: to have a temperature.",
     "o": {}
    },
-   "At the till you find your wallet is at home. You say:｜糟了！｜恭喜！｜好评！": {
+   "At the register you find your wallet is at home. You say:｜糟了！｜恭喜！｜好评！": {
     "qe": "",
     "why": "糟了 is what you say when something has just gone wrong.",
     "o": {
@@ -2014,7 +2014,7 @@
      "好评！": "Good review!"
     }
    },
-   "What is 凉开水?｜Water from the tap｜Boiled water that has cooled｜Water with ice": {
+   "What is 凉开水?｜Water from the faucet｜Boiled water that has cooled｜Water with ice": {
     "qe": "",
     "why": "开水 is water that has been boiled, whatever its temperature now. 凉 says it has cooled.",
     "o": {}
@@ -2024,7 +2024,7 @@
    "你跟朋友到了电影院门口，突然想起来票没带，你说：｜太好了，票就在我包里！": "You forgot the tickets, so this is bad news, and they are not in your bag.",
    "客人刚进门，你想请他喝茶，可是没有热水了，你说：｜您先烧点儿水，我坐一会儿。": "The host boils the water and the guest sits; this swaps the two.",
    "孩子把杯子打碎了，想用手去拿地上的玻璃，你赶紧说：｜快用手捡起来，别等我！": "Broken glass cuts, so the child must not use bare hands.",
-   "吃饭的时候，你不小心把果汁洒在了朋友的衣服上，你说：｜没关系，你帮我擦擦吧。": "You spilled the juice, so you apologise and do the wiping."
+   "吃饭的时候，你不小心把果汁洒在了朋友的衣服上，你说：｜没关系，你帮我擦擦吧。": "You spilled the juice, so you apologize and do the wiping."
   },
   "h": {
    "你的手机怎么一直关机？｜没电了，我忘了充电。": "忘了充电: forgot to charge it.",
@@ -2044,7 +2044,7 @@
   },
   "n": {
    "这家商场的家电周末打折，我本来只想买洗衣机，最后连冰箱和电视也买了。｜作者买的比计划的多。": "连冰箱和电视也买了: a fridge and a television as well.",
-   "爸爸第一次做鱼，锅里的鱼都烧黑了，妈妈还是笑着吃完了，就是喝了五杯水。｜爸爸做的鱼很成功。": "烧黑了: the fish was burnt black, and Mum needed five glasses of water.",
+   "爸爸第一次做鱼，锅里的鱼都烧黑了，妈妈还是笑着吃完了，就是喝了五杯水。｜爸爸做的鱼很成功。": "烧黑了: the fish was burnt black, and Mom needed five glasses of water.",
    "今天真糟，出门忘了带伞，公交车又坏在路上，到了公司才想起来今天是星期六。｜作者今天其实不用上班。": "到了公司才想起来今天是星期六: it was Saturday.",
    "奶奶在菜上盖了一张纸，上面写着：“给孙子留的，爷爷别吃！”爷爷只好去吃方便面。｜奶奶给爷爷留了菜。": "The note says 给孙子留的，爷爷别吃: it was for the grandson."
   }
@@ -2137,13 +2137,13 @@
    },
    "一只是白的，一只是黑的。": {
     "e": "One's white and one's black.",
-    "why": "This describes their colours, not how they get on."
+    "why": "This describes their colors, not how they get on."
    }
   },
   "q": {
    "儿子去超市要买什么？｜一次性杯子｜牙膏｜鲜花": {
     "qe": "What is the son going to buy at the supermarket?",
-    "why": "Mum says 牙膏没了 and asks him to buy two.",
+    "why": "Mom says 牙膏没了 and asks him to buy two.",
     "o": {
      "一次性杯子": "Disposable cups",
      "牙膏": "Toothpaste",
@@ -2151,7 +2151,7 @@
     }
    },
    "妈妈为什么不要一次性杯子？｜浪费、不环保｜太贵了｜家里还有很多": {
-    "qe": "Why doesn't Mum want disposable cups?",
+    "qe": "Why doesn't Mom want disposable cups?",
     "why": "She says 又浪费又不环保.",
     "o": {
      "浪费、不环保": "They're wasteful and bad for the environment",
@@ -2287,8 +2287,8 @@
     "why": "The power is off, so the air conditioner will not work."
    },
    "我再给你拿一件毛衣。": {
-    "e": "I'll get you another jumper.",
-    "why": "It is too hot already, and a jumper makes it worse."
+    "e": "I'll get you another sweater.",
+    "why": "It is too hot already, and a sweater makes it worse."
    },
    "是昨天傍晚藏的。": {
     "e": "It was hidden early yesterday evening.",
@@ -2323,7 +2323,7 @@
     "why": "This gives the price, not whether night check-in is possible."
    },
    "周末的公园人特别多。": {
-    "e": "The park is really crowded at weekends.",
+    "e": "The park is really crowded on weekends.",
     "why": "This is about the park, not what you do yourself."
    },
    "我上个周末加班了。": {
@@ -2499,7 +2499,7 @@
    },
    "邻居阿姨最爱吃炸油条。": {
     "e": "The lady next door loves fried dough sticks.",
-    "why": "This is about what a neighbour likes, not who made the flatbreads."
+    "why": "This is about what a neighbor likes, not who made the flatbreads."
    },
    "把蔬菜放在冰箱里。": {
     "e": "Put the vegetables in the fridge.",
@@ -2600,7 +2600,7 @@
    }
   },
   "t": {
-   "Your chips need ketchup. What do you ask for?｜土豆酱｜番茄酱｜豆腐": {
+   "Your fries need ketchup. What do you ask for?｜土豆酱｜番茄酱｜豆腐": {
     "qe": "",
     "why": "Ketchup is made from tomatoes, and 番茄 is the tomato word used on labels.",
     "o": {
@@ -2609,7 +2609,7 @@
      "豆腐": "Tofu"
     }
    },
-   "A friend eats only white rice and crisps. They are very…｜挑食｜能干｜客气": {
+   "A friend eats only white rice and chips. They are very…｜挑食｜能干｜客气": {
     "qe": "",
     "why": "挑食 is to be picky about food: 挑 is to pick and choose.",
     "o": {
@@ -2629,7 +2629,7 @@
    }
   },
   "s": {
-   "早上你去买早饭，看见师傅正在做你最爱吃的油条，你说：｜师傅，我不吃炸的东西。": "They are your favourite, so you would not say you never eat fried food.",
+   "早上你去买早饭，看见师傅正在做你最爱吃的油条，你说：｜师傅，我不吃炸的东西。": "They are your favorite, so you would not say you never eat fried food.",
    "家里没有大米了，你丈夫正好要去超市，你对他说：｜家里大米还多，别再买了。": "You have run out of rice, so telling him not to buy any makes no sense.",
    "你在饭馆点菜，服务员说鱼已经卖完了，你说：｜那我就要一条鱼吧。": "The waiter has just said the fish is sold out.",
    "你在水果店看见好几种苹果，不知道该买哪种，你问老板：｜您觉得我该卖哪个品种？": "You are buying, not selling: 卖 is to sell and 买 is to buy."
@@ -2638,7 +2638,7 @@
    "你每天早饭都吃些什么？｜一杯豆浆就够了。": "一杯豆浆就够了: one cup of soy milk and nothing else.",
    "你最近怎么天天吃玉米？｜医生让我拿玉米当主食。": "医生让我: the doctor told the speaker to.",
    "鸡蛋要煮多久才能熟？｜水开了再煮八分钟。": "水开了再煮八分钟: eight more minutes after the water boils.",
-   "这些饼真香，是你做的吗？｜是跟邻居阿姨学着做的。": "跟邻居阿姨学着做的: learnt from the lady next door.",
+   "这些饼真香，是你做的吗？｜是跟邻居阿姨学着做的。": "跟邻居阿姨学着做的: learned from the lady next door.",
    "孩子不爱吃蔬菜，怎么办？｜把蔬菜包在饺子里。": "把蔬菜包在饺子里: wrap the vegetables inside dumplings.",
    "老板，这些土豆怎么卖？｜三块一斤，您随便挑。": "三块一斤: three yuan for one 斤, which is half a kilo.",
    "今天晚上吃豆腐还是吃鱼？｜女儿非吃鱼不可。": "非吃鱼不可: the daughter will accept nothing but fish.",
@@ -2646,8 +2646,8 @@
   },
   "n": {
    "妹妹说她晚上不吃主食了，可是到了九点她又饿了，给自己煮了一大碗面条儿。｜妹妹晚上什么都没吃。": "At nine she cooked herself a big bowl of noodles.",
-   "楼下那家店的豆浆都是早上自己做的，去晚了就没有了，我今天六点就去排队了。｜那家店的豆浆很受欢迎。": "去晚了就没有了: it sells out, and people queue from six.",
-   "今天跟爸爸去买番茄，他挑了二十分钟，还跟老板聊起了足球，最后只买了两个。｜爸爸买番茄花了不少时间。": "挑了二十分钟: twenty minutes choosing, plus a chat about football.",
+   "楼下那家店的豆浆都是早上自己做的，去晚了就没有了，我今天六点就去排队了。｜那家店的豆浆很受欢迎。": "去晚了就没有了: it sells out, and people wait in line from six.",
+   "今天跟爸爸去买番茄，他挑了二十分钟，还跟老板聊起了足球，最后只买了两个。｜爸爸买番茄花了不少时间。": "挑了二十分钟: twenty minutes choosing, plus a chat about soccer.",
    "各位顾客，我们店从明天起增加五个蔬菜品种，只有早上八点以前来买才能打折。｜下午去买蔬菜也能打折。": "只有早上八点以前: only before eight in the morning."
   }
  },
@@ -2670,12 +2670,12 @@
     "why": "This says who chose it, not how to cut it."
    },
    "这件衬衫的颜色很好看。": {
-    "e": "The colour of this shirt is lovely.",
-    "why": "This praises the shirt but suggests no trousers."
+    "e": "The color of this shirt is lovely.",
+    "why": "This praises the shirt but suggests no pants."
    },
    "配那件黑色的衬衫不错。": {
     "e": "It goes well with that black shirt.",
-    "why": "They asked about trousers, and 衬衫 is another shirt."
+    "why": "They asked about pants, and 衬衫 is another shirt."
    },
    "这个菜是用鸡蛋炒的。": {
     "e": "This dish is made by frying it with eggs.",
@@ -2802,7 +2802,7 @@
      "适当": "As appropriate"
     }
    },
-   "Two newlyweds, one pear. What would a superstitious granny say?｜一人吃一个！｜你们分着吃！｜送给新郎！": {
+   "Two newlyweds, one pear. What would a superstitious grandma say?｜一人吃一个！｜你们分着吃！｜送给新郎！": {
     "qe": "",
     "why": "分梨, to share a pear, sounds exactly like 分离, to part, so a couple never cuts one in two.",
     "o": {
@@ -2866,7 +2866,7 @@
     "why": "This gives the length of the match, not the number of spectators."
    },
    "观众都是坐地铁去的。": {
-    "e": "The spectators all came by underground.",
+    "e": "The spectators all came by subway.",
     "why": "This says how they came, not how many there were."
    },
    "胃不疼了，吃了两碗。": {
@@ -2923,7 +2923,7 @@
    },
    "小明哪儿不舒服？｜胃疼｜头疼｜牙疼": {
     "qe": "What is wrong with Xiaoming?",
-    "why": "His mum says 他牙齿疼 and that he has hardly eaten for two days.",
+    "why": "His mom says 他牙齿疼 and that he has hardly eaten for two days.",
     "o": {
      "胃疼": "He has a stomach ache",
      "头疼": "He has a headache",
@@ -2999,7 +2999,7 @@
   "s": {
    "朋友想变瘦，可是他每天都要喝两杯奶茶，你提醒他：｜奶茶很有营养，多喝点儿吧。": "You are reminding him it works against slimming; milk tea is high in calories.",
    "同事第一天去健身房就跑了三个小时，现在腿很疼，你说：｜你运动不足，明天再跑三个小时。": "Three hours on the first day was too much, not too little.",
-   "你是牙医，要给一个五岁的小朋友检查牙齿，他很害怕，你说：｜别怕，你来检查我的牙齿吧。": "The dentist checks the child's teeth, not the other way round.",
+   "你是牙医，要给一个五岁的小朋友检查牙齿，他很害怕，你说：｜别怕，你来检查我的牙齿吧。": "The dentist checks the child's teeth, not the other way around.",
    "朋友请你周末参加聚会，可是你那天可能要加班，你说：｜我尽量不去，去了再告诉你。": "You want to come if work allows. This says you will try not to."
   },
   "h": {
@@ -3009,7 +3009,7 @@
    "昨天的足球比赛有多少观众？｜人很少，不足一百个。": "不足一百个: fewer than a hundred.",
    "你不舒服吗？怎么不吃饭？｜胃有点儿疼，吃不下。": "胃有点儿疼: the stomach hurts a little.",
    "牙疼得咬不了东西，你还不去医院？｜我宁可疼着也不去看牙。": "宁可疼着也不去看牙: would rather bear the pain than go.",
-   "你出差的时候，谁喂小猫？｜楼上的邻居会来帮忙。": "楼上的邻居: the neighbour upstairs.",
+   "你出差的时候，谁喂小猫？｜楼上的邻居会来帮忙。": "楼上的邻居: the neighbor upstairs.",
    "你的手怎么受伤了？｜被朋友家的狗咬了。": "被朋友家的狗咬了: bitten by a friend's dog."
   },
   "n": {
@@ -3022,7 +3022,7 @@
  "t3u4": {
   "x": {
    "不行，我最爱吃海鲜了。": {
-    "e": "No, seafood is my favourite thing to eat.",
+    "e": "No, seafood is my favorite thing to eat.",
     "why": "不行 refuses, but loving seafood is a reason to say yes."
    },
    "那家海鲜饭馆是去年开的。": {
@@ -3035,7 +3035,7 @@
    },
    "冰箱里的牛奶是昨天买的。": {
     "e": "The milk in the fridge was bought yesterday.",
-    "why": "They asked about the yoghurt, not the milk."
+    "why": "They asked about the yogurt, not the milk."
    },
    "水费和电费每个月一百块。": {
     "e": "Water and electricity are a hundred yuan a month.",
@@ -3046,7 +3046,7 @@
     "why": "This says when you pay, not what is included."
    },
    "这种饼干半年前就过期了。": {
-    "e": "These biscuits went out of date six months ago.",
+    "e": "These cookies went out of date six months ago.",
     "why": "This says these ones are too old, not how long they keep."
    },
    "打开以后要放进冰箱。": {
@@ -3198,7 +3198,7 @@
   },
   "n": {
    "蛋糕已经做好了，请您下午五点以前来店里取，放在冰箱里，最好明天中午以前食用。｜蛋糕可以放一个星期再吃。": "最好明天中午以前食用: best eaten before noon tomorrow.",
-   "说明书上说，这种药一旦过期就不能再吃，爷爷却觉得扔了可惜，最后妈妈等他睡觉以后把药扔了。｜过期的药最后还是被扔了。": "妈妈等他睡觉以后把药扔了: Mum threw it out once he was asleep.",
+   "说明书上说，这种药一旦过期就不能再吃，爷爷却觉得扔了可惜，最后妈妈等他睡觉以后把药扔了。｜过期的药最后还是被扔了。": "妈妈等他睡觉以后把药扔了: Mom threw it out once he was asleep.",
    "张师傅开了三十年出租车，他说每位乘客都有自己的酸甜苦辣，他只要听着就行。｜乘客常常跟张师傅聊自己的生活。": "每位乘客都有自己的酸甜苦辣，他只要听着: they tell him their ups and downs.",
    "弟弟，你上个月借的五百块还没还我，还欠我一顿饭。不过我不急，你先好好准备考试。｜弟弟已经把钱都还了。": "还没还我: the five hundred has not been paid back."
   }
@@ -3303,7 +3303,7 @@
     "why": "Chen Hao says 三公里内免费, for orders of 五十块以上.",
     "o": {
      "只买冰茶的": "One with only iced tea",
-     "三公里内、五十块以上的": "One within three kilometres and over fifty yuan",
+     "三公里内、五十块以上的": "One within three kilometers and over fifty yuan",
      "晚上十点以后的": "One placed after ten at night"
     }
    },
@@ -3311,7 +3311,7 @@
     "qe": "How was the teahouse's business in the first week?",
     "why": "The story says 每天的客人不到十个.",
     "o": {
-     "每天有很多人排队": "Many people queued every day",
+     "每天有很多人排队": "Many people waited in line every day",
      "客人很少": "There were very few customers",
      "没有开门": "It wasn't open"
     }
@@ -3329,7 +3329,7 @@
     "qe": "What did Xiaoyu see when she opened the door?",
     "why": "The story ends with 门口排起了长队, everyone waiting for opening time.",
     "o": {
-     "很长的队": "A long queue",
+     "很长的队": "A long line",
      "一辆出租车": "A taxi",
      "一只小狗": "A puppy"
     }
@@ -3383,7 +3383,7 @@
   "n": {
    "各位乘客，开往上海的火车晚点四十分钟，请在二楼等候，需要热水可以找工作人员。｜去上海的火车会准时出发。": "晚点四十分钟: it is running forty minutes late.",
    "今天带爷爷奶奶去吃西餐，奶奶很快就学会了用刀，爷爷却从包里拿出了一双筷子。｜爷爷自己带了筷子。": "爷爷却从包里拿出了一双筷子: he took chopsticks out of his bag.",
-   "哥哥放弃了银行的工作，去做餐饮，开始没什么客人，现在想吃他做的面得排队。｜哥哥的生意现在很不错。": "现在想吃他做的面得排队: people queue for his noodles now.",
+   "哥哥放弃了银行的工作，去做餐饮，开始没什么客人，现在想吃他做的面得排队。｜哥哥的生意现在很不错。": "现在想吃他做的面得排队: people wait in line for his noodles now.",
    "您订的盒饭放在一楼门口了，因为下雨堵车，配送晚了十五分钟，非常抱歉！｜盒饭提前送到了。": "配送晚了十五分钟: the delivery was fifteen minutes late."
   }
  },
@@ -3495,7 +3495,7 @@
     "qe": "There weren't enough chairs. What happened?",
     "why": "The story says 邻居们就从家里搬来.",
     "o": {
-     "邻居们搬来了椅子": "The neighbours brought chairs over",
+     "邻居们搬来了椅子": "The neighbors brought chairs over",
      "晓雨去买椅子": "Xiaoyu went to buy chairs",
      "客人都回家了": "The customers all went home"
     }
@@ -3561,7 +3561,7 @@
    "这种茶你品出什么味道了？｜有点儿像花的香味。": "有点儿像花的香味: a little like the scent of flowers."
   },
   "n": {
-   "搬家以后的第一个晚上，十几个朋友来吃火锅，小小的客厅里充满了笑声，我一点儿也不想家了。｜那天晚上家里只有作者一个人。": "十几个朋友来吃火锅: a dozen or so friends came round.",
+   "搬家以后的第一个晚上，十几个朋友来吃火锅，小小的客厅里充满了笑声，我一点儿也不想家了。｜那天晚上家里只有作者一个人。": "十几个朋友来吃火锅: a dozen or so friends came around.",
    "爸爸昨天第一次陪我去酒吧，他点了一杯热茶，还说酒吧的茶格外贵，也格外香。｜爸爸在酒吧没有点酒。": "他点了一杯热茶: he ordered hot tea.",
    "各位同学，凡是参加了比赛的人都可以领取一份小礼物，请星期五中午来操场旁边的办公室。｜只有得奖的人才有礼物。": "凡是参加了比赛的人: everyone who took part.",
    "妈妈来看我，我带她吃了三天城里的美味，她最后说：“还是回家吃我做的面条儿吧。”｜妈妈更喜欢自己做的面条儿。": "还是回家吃我做的面条儿吧: she would rather have her own noodles at home."
@@ -3614,7 +3614,7 @@
     "why": "This is about the other person's temper, not your brother's mood."
    },
    "我弟弟今年上小学三年级。": {
-    "e": "My little brother is in the third year of primary school.",
+    "e": "My little brother is in the third year of elementary school.",
     "why": "This gives his school year, not what is wrong with him."
    },
    "他病了，脸色很不好。": {
@@ -3623,7 +3623,7 @@
    },
    "我太忙碌，一天假也没放。": {
     "e": "I'm too busy. I haven't had a single day off.",
-    "why": "They said you are on holiday, so this contradicts them."
+    "why": "They said you are on vacation, so this contradicts them."
    },
    "闲得住，我找了份工作。": {
     "e": "Yes, I can. I've found a job.",
@@ -3636,7 +3636,7 @@
   },
   "q": {
    "妈妈觉得儿子的短处是什么？｜不爱说话｜坐不住｜太胆小": {
-    "qe": "What does Mum think her son's weak point is?",
+    "qe": "What does Mom think her son's weak point is?",
     "why": "She says 他的短处我知道，就是坐不住.",
     "o": {
      "不爱说话": "He doesn't like talking",
@@ -3648,7 +3648,7 @@
     "qe": "What did the son do last week?",
     "why": "The teacher says the class party was 他独立安排的.",
     "o": {
-     "安排了晚会": "Organised a party",
+     "安排了晚会": "Organized a party",
      "参加了考试": "Took an exam",
      "请假在家": "Took leave and stayed at home"
     }
@@ -3799,7 +3799,7 @@
    },
    "我明年才打算学开车。": {
     "e": "I'm not planning to learn to drive until next year.",
-    "why": "You are driving already, so you must have learnt."
+    "why": "You are driving already, so you must have learned."
    },
    "我开了两个小时才到。": {
     "e": "I drove for two hours to get here.",
@@ -4100,7 +4100,7 @@
    "朋友学了三个月钢琴，觉得太难，不想学了，你说：｜你弹得太可怕了，快放弃吧。": "You want him to keep going, not to insult his playing and tell him to stop.",
    "你回到家，看见桌子上有一个大蛋糕，才想起来今天是你的生日，你说：｜呀，你们把我的生日忘了！": "The cake shows that the others remembered; you are the one who forgot.",
    "同事刚被经理批评了，非常生气，想马上去找经理，你说：｜对，马上去，越生气越好！": "Going in while furious would make things worse, so you tell him to calm down first.",
-   "朋友跑完十公里，腿疼得走不了路，样子很痛苦，你说：｜别坐，再跑十公里就不疼了。": "His legs hurt after ten kilometres, so he needs rest, not another ten."
+   "朋友跑完十公里，腿疼得走不了路，样子很痛苦，你说：｜别坐，再跑十公里就不疼了。": "His legs hurt after ten kilometers, so he needs rest, not another ten."
   },
   "h": {
    "你怎么把弟弟的礼物打开了？｜我太好奇，忍不住看了一下。": "太好奇，忍不住看了一下: too curious to resist a look.",
@@ -4188,7 +4188,7 @@
   },
   "q": {
    "李奶奶和丈夫是怎么认识的？｜朋友介绍的｜他救了她｜他们是同学": {
-    "qe": "How did Granny Li and her husband meet?",
+    "qe": "How did Grandma Li and her husband meet?",
     "why": "She says she fell into a river and 他救了我一命.",
     "o": {
      "朋友介绍的": "Friends introduced them",
@@ -4294,7 +4294,7 @@
   },
   "n": {
    "丈夫说我们认识是命运的安排，其实那时候我每天下班都故意从他公司门口走过。｜作者那时候很想见到他。": "每天下班都故意从他公司门口走过: she walked past his office on purpose.",
-   "医生说，是小狗救了爷爷的命。它一直叫，邻居过来看了一眼，才发现爷爷病倒了。｜爷爷是自己去找邻居帮忙的。": "The dog barked and the neighbour came; Grandpa had collapsed.",
+   "医生说，是小狗救了爷爷的命。它一直叫，邻居过来看了一眼，才发现爷爷病倒了。｜爷爷是自己去找邻居帮忙的。": "The dog barked and the neighbor came; Grandpa had collapsed.",
    "丈夫十年没做过饭，今天竟然做了四个菜，女儿说这是奇迹，我说：“先尝一口再说。”｜丈夫平时常常做饭。": "十年没做过饭: he has not cooked for ten years.",
    "妈妈在我们面前一直很坚强，昨天我才知道，她住院的那几天，每天晚上都怕得睡不着。｜妈妈住院的时候其实很害怕。": "每天晚上都怕得睡不着: too frightened to sleep each night."
   }
@@ -4302,12 +4302,12 @@
  "t4u5": {
   "x": {
    "他主动给你打了三次电话。": {
-    "e": "He took the initiative and rang you three times.",
+    "e": "He took the initiative and called you three times.",
     "why": "They said he does not ring, so this contradicts them."
    },
    "我一直在等你的电话呢。": {
     "e": "I've been waiting for your call all this time.",
-    "why": "They asked whether to ring him, not you."
+    "why": "They asked whether to call him, not you."
    },
    "不用，他一点儿也不自觉。": {
     "e": "No, he has no self-discipline at all.",
@@ -4422,8 +4422,8 @@
     }
    },
    "最后谁先打了电话？｜小张｜小刘｜让小张生气的那个朋友": {
-    "qe": "Who rang first in the end?",
-    "why": "Before Xiao Zhang can ring, Xiao Liu says 他正好给你打来了.",
+    "qe": "Who called first in the end?",
+    "why": "Before Xiao Zhang can call, Xiao Liu says 他正好给你打来了.",
     "o": {
      "小张": "Xiao Zhang",
      "小刘": "Xiao Liu",
@@ -4447,7 +4447,7 @@
     "o": {
      "美好的生活": "A good life",
      "一只跑了的鸡": "A chicken that ran away",
-     "最后一班地铁": "The last underground train"
+     "最后一班地铁": "The last subway train"
     }
    },
    "Why is “静静是谁？” funny?｜静静 is a famous singer｜静静 sounds like a name｜静静 means “noisy”": {
@@ -4682,11 +4682,11 @@
     "why": "This is about the sofa, not the bed."
    },
    "你的数学老师需要休息一下。": {
-    "e": "Your maths teacher needs a bit of a rest.",
+    "e": "Your math teacher needs a bit of a rest.",
     "why": "Your teacher being tired does not explain your mistakes."
    },
    "你今天的数学题都做对了。": {
-    "e": "You got all your maths questions right today.",
+    "e": "You got all your math questions right today.",
     "why": "This contradicts the question, which says you keep getting them wrong."
    },
    "你得每天下午三点来练。": {
@@ -4707,7 +4707,7 @@
    },
    "我天天锻炼，可是走得很慢。": {
     "e": "I exercise every day, but I walk very slowly.",
-    "why": "Grandad walks fast, so saying he walks slowly makes no sense."
+    "why": "Grandpa walks fast, so saying he walks slowly makes no sense."
    },
    "你天天锻炼，体力比我好。": {
     "e": "You exercise every day. You've got more stamina than me.",
@@ -4718,8 +4718,8 @@
     "why": "This says when he came back, not how I knew it was him."
    },
    "我听不出他的脚步声。": {
-    "e": "I can't recognise the sound of his footsteps.",
-    "why": "If I can't recognise his steps, that is not how I knew."
+    "e": "I can't recognize the sound of his footsteps.",
+    "why": "If I can't recognize his steps, that is not how I knew."
    },
    "衣服是我昨天洗的。": {
     "e": "I washed the clothes yesterday.",
@@ -4745,26 +4745,26 @@
     "why": "He says he will definitely be asleep before eleven tonight.",
     "o": {
      "换一份工作": "Change jobs",
-     "去医院检查": "Go to hospital for a check-up",
+     "去医院检查": "Go to the hospital for a check-up",
      "今晚早点儿睡": "Go to bed earlier tonight"
     }
    },
    "王大爷 每 天 走 多远 ？｜两公里｜五公里｜十公里": {
     "qe": "How far does Uncle Wang walk every day?",
-    "why": "He says 我每天步行五公里. Two kilometres is Mark's plan.",
+    "why": "He says 我每天步行五公里. Two kilometers is Mark's plan.",
     "o": {
-     "两公里": "Two kilometres",
-     "五公里": "Five kilometres",
-     "十公里": "Ten kilometres"
+     "两公里": "Two kilometers",
+     "五公里": "Five kilometers",
+     "十公里": "Ten kilometers"
     }
    },
    "马克 明天 打算 做 什么 ？｜在家休息｜跟王大爷比赛跑步｜再来走两公里": {
     "qe": "What does Mark plan to do tomorrow?",
-    "why": "Mark says he will come tomorrow too, but only walk two kilometres.",
+    "why": "Mark says he will come tomorrow too, but only walk two kilometers.",
     "o": {
      "在家休息": "Rest at home",
      "跟王大爷比赛跑步": "Race Uncle Wang",
-     "再来走两公里": "Come back and walk two kilometres"
+     "再来走两公里": "Come back and walk two kilometers"
     }
    },
    "晓雨 发现 姥姥 的 腰 怎么样 ？｜肌肉很硬｜有点儿胖｜全是汗水": {
@@ -4828,14 +4828,14 @@
    "朋友每天只睡四个小时，还说没关系，你提醒他：｜睡眠太多，对大脑一点儿好处也没有。": "He sleeps too little, four hours a night, not too much.",
    "你第一次学弹钢琴，弹了两个小时，老师问你怎么停了，你说：｜我的手指一点儿也不累。": "You stopped because your fingers are worn out after two hours.",
    "爸爸每天吃完晚饭就躺在沙发上，你想让他出去走走，你说：｜饭后躺着对身体有益，别动！": "You want Dad up and walking, so praising lying down defeats your aim.",
-   "跑步比赛只剩最后两百米了，你在旁边给朋友加油，你喊：｜慢一点儿，还剩两百米呢！": "With 200 metres left you urge a runner on, not to slow down."
+   "跑步比赛只剩最后两百米了，你在旁边给朋友加油，你喊：｜慢一点儿，还剩两百米呢！": "With 200 meters left you urge a runner on, not to slow down."
   },
   "h": {
    "你的腰今天怎么又疼了？｜我低头看了一晚上手机。": "低头看了一晚上手机: head down over the phone all evening.",
    "你家的新床睡着舒服吗？｜床太硬了，我想换软的。": "床太硬了: the bed is too hard.",
    "我今天做数学题怎么老是错？｜你的大脑需要休息一下。": "大脑需要休息: the brain needs a rest.",
    "教练，我多久才能练出肌肉？｜你得先坚持练三个月。": "先坚持练三个月: three months of steady training first.",
-   "咱们怎么去山下那家饭馆？｜步行就行，只有一公里。": "步行就行: walking will do, it is only a kilometre.",
+   "咱们怎么去山下那家饭馆？｜步行就行，只有一公里。": "步行就行: walking will do, it is only a kilometer.",
    "爷爷，您怎么走得比我还快？｜我天天锻炼，体力比你好。": "我天天锻炼: he exercises every day.",
    "你怎么知道是爸爸回来了？｜我听得出他的脚步声。": "听得出他的脚步声: can tell his footsteps by ear.",
    "你的衣服上怎么都是水？｜那不是水，是我的汗水。": "是我的汗水: it is sweat."
@@ -4946,7 +4946,7 @@
     "qe": "What does the operator tell the passer-by to do?",
     "why": "The operator says 先别动他, and the ambulance is setting out at once.",
     "o": {
-     "把老人背到医院": "Carry the old person to hospital",
+     "把老人背到医院": "Carry the old person to the hospital",
      "别动老人，等救护车": "Not move the old person, and wait for the ambulance",
      "给老人喝点儿水": "Give the old person some water"
     }
@@ -4998,7 +4998,7 @@
      "不好意思，我着凉了。": "Sorry, I've caught a chill."
     }
    },
-   "Smoke is pouring out of your neighbour's kitchen. Which number?｜120｜110｜119": {
+   "Smoke is pouring out of your neighbor's kitchen. Which number?｜120｜110｜119": {
     "qe": "",
     "why": "In China 119 is the fire service. 120 is the ambulance and 110 the police.",
     "o": {}
@@ -5006,7 +5006,7 @@
   },
   "s": {
    "外面零下十摄氏度，儿子只穿着毛衣就要出门，你说：｜脱了大衣和手套吧，以免太热。": "At minus ten he needs more clothes, not fewer.",
-   "同事问你为什么一回到办公室就去洗手，你说：｜最近流感已经过去了，不用防了。": "You wash your hands because the flu is going round, so it cannot be over.",
+   "同事问你为什么一回到办公室就去洗手，你说：｜最近流感已经过去了，不用防了。": "You wash your hands because the flu is going around, so it cannot be over.",
    "新同事怕问题太多会打扰你，你想让他放心，你说：｜我很忙，别总来打断我。": "You want to put the new colleague at ease, and this pushes him away.",
    "你在街上看见一位老人突然倒在地上，你对旁边的人说：｜别叫救护车，他自己会起来的。": "An old person who has collapsed needs an ambulance at once."
   },
@@ -5023,7 +5023,7 @@
   "n": {
    "天气新闻说，这次大风降温将持续到周五，请大家多穿衣服，晚上减少外出。｜星期四的天气还会很冷。": "持续到周五: the cold lasts until Friday, so Thursday is still cold.",
    "感冒刚好，我的身体还有点儿弱，妈妈每天都给我做鸡汤。现在我看见鸡就想跑。｜他还想多喝几天鸡汤。": "我看见鸡就想跑: the sight of a chicken now makes him want to run.",
-   "会开到一半，经理说有件紧急的事，立刻跑了出去。后来我们才知道，他是去拿外卖。｜经理跑出去是因为他突然生病了。": "他是去拿外卖: he went to collect his takeaway.",
+   "会开到一半，经理说有件紧急的事，立刻跑了出去。后来我们才知道，他是去拿外卖。｜经理跑出去是因为他突然生病了。": "他是去拿外卖: he went to collect his takeout.",
    "张大夫的手机从来不关，因为医院随时可能找他。昨天他看电影，被打断了四次。｜张大夫昨天没能安静地看完电影。": "被打断了四次: interrupted four times during the film."
   }
  },
@@ -5047,7 +5047,7 @@
    },
    "我是坐火车去的北京。": {
     "e": "I went to Beijing by train.",
-    "why": "This says how I travelled, but the trip was called off."
+    "why": "This says how I traveled, but the trip was called off."
    },
    "我一听见抽血就高兴。": {
     "e": "I'm happy the moment I hear \"blood test\".",
@@ -5123,7 +5123,7 @@
     }
    },
    "父亲 大概 要 住院 多久 ？｜三天｜十天｜一个月": {
-    "qe": "Roughly how long will the father be in hospital?",
+    "qe": "Roughly how long will the father be in the hospital?",
     "why": "The doctor says 住院十天左右, about ten days.",
     "o": {
      "三天": "Three days",
@@ -5173,7 +5173,7 @@
     "qe": "",
     "why": "疾病 is the formal, medical word for illness, used in health leaflets.",
     "o": {
-     "给妈妈的短信": "A text message to Mum",
+     "给妈妈的短信": "A text message to Mom",
      "朋友的生日卡": "A friend's birthday card",
      "医院里的健康介绍": "A health leaflet in a hospital"
     }
@@ -5190,7 +5190,7 @@
   },
   "s": {
    "妈妈今天出院，她已经穿好大衣，急着要走，你说：｜快走吧，出院手续不用办了。": "She cannot leave until the discharge paperwork is done.",
-   "你要去爬雪山，妈妈担心你受伤以后没钱看病，你说：｜放心吧，我从来不买保险。": "Mum worries about paying for treatment, so \"I never buy insurance\" is no comfort.",
+   "你要去爬雪山，妈妈担心你受伤以后没钱看病，你说：｜放心吧，我从来不买保险。": "Mom worries about paying for treatment, so \"I never buy insurance\" is no comfort.",
    "你是护士，发现病人突然发高烧，你给医生打电话，你说：｜病人病情没变化，您不用过来了。": "A sudden high fever is a change, and the doctor is needed.",
    "很久没见的老同学问你父母最近身体怎么样，你说：｜他们的经济状况都不错，谢谢。": "He asked about their health; 经济状况 is how they are doing for money."
   },
@@ -5368,7 +5368,7 @@
     "o": {
      "在一张过期的票上": "On an out-of-date ticket",
      "在一张生日卡上": "On a birthday card",
-     "在妈妈的短信里": "In a text from Mum"
+     "在妈妈的短信里": "In a text from Mom"
     }
    }
   },
@@ -5376,7 +5376,7 @@
    "你刚搬家，新房子里什么都没有，朋友问你最缺什么，你说：｜我什么都不缺，床也买好了。": "The place is empty and you slept on the floor, so you are short of a bed.",
    "朋友拿着一张上个月的电影票，今天还想用，你说：｜这张票没问题，直接进去吧。": "A ticket from last month is out of date and will not get him in.",
    "朋友开车出了事，车全坏了，人却没受伤，你说：｜幸亏你没系安全带，否则就危险了。": "The belt is what kept him safe; without it he would have been hurt.",
-   "朋友生气时对女朋友说了很难听的话，现在很后悔，你说：｜她的话伤害了你，让她道歉吧。": "He said the hurtful things, so he should be the one to apologise."
+   "朋友生气时对女朋友说了很难听的话，现在很后悔，你说：｜她的话伤害了你，让她道歉吧。": "He said the hurtful things, so he should be the one to apologize."
   },
   "h": {
    "昨天的手术做了多久？｜从早上一直做到下午三点。": "一直做到下午三点: it went on until three in the afternoon.",
@@ -5384,13 +5384,13 @@
    "张大夫怎么还没下班？｜他正在抢救一个病人。": "正在抢救一个病人: 抢救 is emergency treatment to save a life.",
    "图书馆还是六点关门吗？｜不，已经延长到九点了。": "延长到九点了: opening has been extended to nine.",
    "师傅，坐后面也要系安全带吗？｜对，坐哪儿都要系安全带。": "坐哪儿都要系安全带: wherever you sit, you belt up.",
-   "你的右腿是怎么伤的？｜是踢足球的时候伤的。": "踢足球的时候伤的: hurt while playing football.",
+   "你的右腿是怎么伤的？｜是踢足球的时候伤的。": "踢足球的时候伤的: hurt while playing soccer.",
    "你今天怎么看上去这么累？｜我连续加了五天班。": "连续加了五天班: overtime five days running.",
    "爸爸的眼镜怎么断了？｜弟弟不小心坐在上面了。": "弟弟不小心坐在上面了: the little brother sat on them."
   },
   "n": {
    "机场广播：飞往上海的航班即将起飞，还没登机的乘客，请赶快到八号登机口登机。｜去上海的飞机还没有起飞。": "即将起飞: about to take off, and passengers are still boarding.",
-   "我跟丈夫约好八点看电影，可是他始终没来。后来才知道，他在另一家电影院等了我一晚上。｜丈夫忘了看电影的事。": "He waited all evening at another cinema, so he had not forgotten.",
+   "我跟丈夫约好八点看电影，可是他始终没来。后来才知道，他在另一家电影院等了我一晚上。｜丈夫忘了看电影的事。": "He waited all evening at another movie theater, so he had not forgotten.",
    "运动会上，六十岁的王老师打破了学校的跑步纪录。他笑着说，自己的腿还很有力。｜王老师年龄不小，可是跑得很快。": "At sixty he 打破了学校的跑步纪录: broke the school running record.",
    "今天路上都是冰，我差点儿倒在地上。手机掉了，不过蛋糕保住了，妹妹说我做得对。｜蛋糕掉在地上，不能吃了。": "蛋糕保住了: the cake was saved; the phone was what fell."
   }
@@ -5406,8 +5406,8 @@
     "why": "This is about the bowl, not the black stuff in it."
    },
    "他是上个月开始生病的。": {
-    "e": "He fell ill last month.",
-    "why": "This says when he fell ill, not whether he is better."
+    "e": "He got sick last month.",
+    "why": "This says when he got sick, not whether he is better."
    },
    "我好多了，已经能下床走路了。": {
     "e": "I'm much better. I can already get out of bed and walk.",
@@ -5439,15 +5439,15 @@
    },
    "你还年轻，应该多笑。": {
     "e": "You're still young. You should laugh more.",
-    "why": "This is advice for you, not how Gran stays young."
+    "why": "This is advice for you, not how Grandma stays young."
    },
    "我的作文还没写完呢。": {
     "e": "I haven't finished writing my essay yet.",
     "why": "The teacher is being asked about your essay, not writing one."
    },
    "很好，你的数学题全都做对了。": {
-    "e": "Very good. You got all your maths questions right.",
-    "why": "You asked about an essay, not maths questions."
+    "e": "Very good. You got all your math questions right.",
+    "why": "You asked about an essay, not math questions."
    },
    "看手机有助于早点儿睡着。": {
     "e": "Looking at your phone helps you fall asleep sooner.",
@@ -5546,7 +5546,7 @@
      "爷爷，该治疗药物了。": "(wrong: not Chinese)"
     }
    },
-   "Your friend wants to quit after one kilometre. You shout:｜保持！｜好转！｜坚持！": {
+   "Your friend wants to quit after one kilometer. You shout:｜保持！｜好转！｜坚持！": {
     "qe": "",
     "why": "坚持 is to keep going when it is hard. 保持 is to keep a state as it is.",
     "o": {
@@ -5590,7 +5590,7 @@
     "why": "This says where they study, not whether numbers have grown."
    },
    "从北京到我家一共有两百多公里。": {
-    "e": "It's just over 200 kilometres in all from Beijing to my home.",
+    "e": "It's just over 200 kilometers in all from Beijing to my home.",
     "why": "This gives the distance, not the time."
    },
    "我两个小时以前就到家了。": {
@@ -5619,7 +5619,7 @@
    },
    "你的背疼得厉害吗？": {
     "e": "Does your back hurt badly?",
-    "why": "You asked Granny where it hurts, and she asks about your back."
+    "why": "You asked Grandma where it hurts, and she asks about your back."
    },
    "我打算在村里住两个星期。": {
     "e": "I'm planning to stay in the village for two weeks.",
@@ -5666,7 +5666,7 @@
     }
    },
    "小东 周末 做 了 什么 ？｜陪老人下棋｜帮老人做饭｜带老人看病": {
-    "qe": "What did Xiao Dong do at the weekend?",
+    "qe": "What did Xiao Dong do on the weekend?",
     "why": "He says 我陪一位爷爷下了一下午棋.",
     "o": {
      "陪老人下棋": "Played chess with an old man",
@@ -5716,7 +5716,7 @@
     "qe": "",
     "why": "需 is the short written form of 需要, at home in notices and rules.",
     "o": {
-     "在火车站的通知上": "On a notice at the railway station",
+     "在火车站的通知上": "On a notice at the train station",
      "在家里的饭桌上": "At the dinner table at home",
      "在朋友的电话里": "In a phone call from a friend"
     }
@@ -5859,7 +5859,7 @@
     }
    },
    "女儿 什么 时候 给 妈妈 打 电话 ？｜上车以后｜到达以后｜明天早上": {
-    "qe": "When will the daughter phone her mum?",
+    "qe": "When will the daughter phone her mom?",
     "why": "She says she arrives at nine tonight and will phone then.",
     "o": {
      "上车以后": "After she gets on the train",
@@ -6026,7 +6026,7 @@
    },
    "他们 到 的 时候 ， 那儿 是 什么 时间 ？｜早上｜晚上｜下午": {
     "qe": "What time of day will it be there when they arrive?",
-    "why": "Because of the time difference, Mum says 那儿还是下午呢.",
+    "why": "Because of the time difference, Mom says 那儿还是下午呢.",
     "o": {
      "早上": "Morning",
      "晚上": "Evening",
@@ -6065,7 +6065,7 @@
     "why": "The attendant says the rain ahead is too heavy and the line has a problem.",
     "o": {
      "雨太大了": "It was raining too hard",
-     "有人生病了": "Someone was ill",
+     "有人生病了": "Someone was sick",
      "已经到云南了": "It had reached Yunnan"
     }
    },
@@ -6080,7 +6080,7 @@
    }
   },
   "t": {
-   "You meet your favourite singer in a lift. What do you ask for?｜签订｜签名｜登记": {
+   "You meet your favorite singer in an elevator. What do you ask for?｜签订｜签名｜登记": {
     "qe": "",
     "why": "签名 is a signature or autograph. 签订 is for contracts and 登记 is to register.",
     "o": {
@@ -6111,7 +6111,7 @@
   "s": {
    "海关的工作人员问你包里有没有水果，你带了一个苹果，你说：｜没有，我包里什么水果都没带。": "You do have an apple, so saying you have no fruit is untrue.",
    "刚下飞机，机场的工作人员问你要在中国住多久，你说：｜我是两个星期以前到的。": "He asked how long you will stay, not when you arrived.",
-   "你是送快递的，顾客拿了东西就要关门，你说：｜等一下，我还没签字呢。": "The customer is the one who signs for a parcel.",
+   "你是送快递的，顾客拿了东西就要关门，你说：｜等一下，我还没签字呢。": "The customer is the one who signs for a package.",
    "你的新饭馆今天开门，来了很多朋友，你对大家说：｜感谢各位前来，今天的菜全部卖完了！": "On opening day you treat your friends; \"sold out\" sends them away hungry."
   },
   "h": {
@@ -6194,7 +6194,7 @@
     "why": "An empty road would not keep the taxi standing still."
    },
    "出租车一公里两块五。": {
-    "e": "The taxi is 2.5 yuan a kilometre.",
+    "e": "The taxi is 2.5 yuan a kilometer.",
     "why": "This gives the fare, not why the taxi is stuck."
    }
   },
@@ -6210,10 +6210,10 @@
    },
    "哥哥 忘了 做 什么 ？｜加油｜带驾照｜关车库的门": {
     "qe": "What did the elder brother forget to do?",
-    "why": "When she mentions the petrol, he says 糟了，我忘了加.",
+    "why": "When she mentions the gas, he says 糟了，我忘了加.",
     "o": {
-     "加油": "Fill up with petrol",
-     "带驾照": "Bring his licence",
+     "加油": "Fill up with gas",
+     "带驾照": "Bring his license",
      "关车库的门": "Shut the garage door"
     }
    },
@@ -6282,12 +6282,12 @@
      "我的心脏有病": "I have heart disease"
     }
    },
-   "Your friend is on the last kilometre of a marathon. You shout:｜超速！｜汽油！｜加油！": {
+   "Your friend is on the last kilometer of a marathon. You shout:｜超速！｜汽油！｜加油！": {
     "qe": "",
     "why": "加油, \"add fuel\", is the cheer for someone who needs one last push.",
     "o": {
      "超速！": "Speeding!",
-     "汽油！": "Petrol!",
+     "汽油！": "Gas!",
      "加油！": "Come on!"
     }
    }
@@ -6299,14 +6299,14 @@
    "你正在修桥，有一位司机想从桥上开过去，你说：｜桥已经修好了，车辆可以通行。": "You are still repairing the bridge, so nobody may drive over it."
   },
   "h": {
-   "车怎么停在这儿不走了？｜没汽油了，得等人来帮忙。": "没汽油了: the petrol has run out.",
+   "车怎么停在这儿不走了？｜没汽油了，得等人来帮忙。": "没汽油了: the gas has run out.",
    "你考驾照考了几次？｜考了四次才通过。": "考了四次才通过: passed on the fourth try.",
    "警察为什么让我们停车？｜你开得太快，超速了。": "开得太快，超速了: driving too fast, over the limit.",
    "你怎么不把车停进车库？｜车库里放满了旧家具。": "放满了旧家具: full of old furniture.",
    "你今天怎么走了这么远的路？｜桥坏了，我只好绕过来。": "桥坏了，我只好绕过来: the bridge is out, so it was the long way round.",
    "今天晚上的客人都到了吗？｜还没有，正在陆续进来。": "正在陆续进来: still coming in, a few at a time.",
    "从机场去城区可以坐几路车？｜有三条线路都能到。": "有三条线路: three routes.",
-   "出租车怎么半天都没动？｜前面堵了好几公里。": "前面堵了好几公里: a jam of several kilometres ahead."
+   "出租车怎么半天都没动？｜前面堵了好几公里。": "前面堵了好几公里: a jam of several kilometers ahead."
   },
   "n": {
    "通知：前方正在修路，请各位司机在左边行驶，注意安全，速度不要超过每小时四十公里。｜这段路不能开得太快。": "速度不要超过每小时四十公里: no faster than forty an hour.",
@@ -6354,7 +6354,7 @@
     "why": "You asked about me, but this is about him."
    },
    "当地人都很喜欢旅游。": {
-    "e": "The locals all love travelling.",
+    "e": "The locals all love traveling.",
     "why": "This is about local people in general, not about me."
    },
    "我们公司在十二楼。": {
@@ -6388,7 +6388,7 @@
     "why": "The tourist asks 火车站怎么走.",
     "o": {
      "邮局": "The post office",
-     "火车站": "The railway station",
+     "火车站": "The train station",
      "地铁站": "The metro station"
     }
    },
@@ -6406,8 +6406,8 @@
     "why": "He says 最好在市中心, because it is easy to get about.",
     "o": {
      "郊区": "On the outskirts",
-     "市中心": "In the city centre",
-     "火车站附近": "Near the railway station"
+     "市中心": "In the city center",
+     "火车站附近": "Near the train station"
     }
    },
    "晚上 大概 多少 度 ？｜十五度｜零下五度｜五度": {
@@ -6448,9 +6448,9 @@
    }
   },
   "t": {
-   "An advert wants to show off the flat's sunny balcony. It says:｜阳台往南｜阳台朝南｜阳台沿南": {
+   "An advert wants to show off the apartment's sunny balcony. It says:｜阳台往南｜阳台朝南｜阳台沿南": {
     "qe": "",
-    "why": "朝 gives the way something faces. 往 is for moving towards and 沿 for going along.",
+    "why": "朝 gives the way something faces. 往 is for moving toward and 沿 for going along.",
     "o": {
      "阳台往南": "(wrong: 往 is for movement)",
      "阳台朝南": "The balcony faces south",
@@ -6494,8 +6494,8 @@
   },
   "n": {
    "我在山里迷路了，四周都是树，手机也没信号。我朝有灯的地方走，结果走到了警察家。｜他迷路的时候不能打电话。": "手机也没信号: the phone had no signal.",
-   "房子出租：距地铁站三百米，附近有超市和医院，每月四千元，可以养猫，不可以养狗。｜从这儿去坐地铁很不方便。": "距地铁站三百米: three hundred metres from the metro.",
-   "我新租的房子位于市中心，楼下就是商场和地铁站。什么都好，就是半夜还有人唱歌。｜他住在安静的郊区。": "位于市中心: it is in the city centre, with singing at midnight.",
+   "房子出租：距地铁站三百米，附近有超市和医院，每月四千元，可以养猫，不可以养狗。｜从这儿去坐地铁很不方便。": "距地铁站三百米: three hundred meters from the metro.",
+   "我新租的房子位于市中心，楼下就是商场和地铁站。什么都好，就是半夜还有人唱歌。｜他住在安静的郊区。": "位于市中心: it is in the city center, with singing at midnight.",
    "妹妹去南方地区旅游，带了五条裙子。没想到那儿天天下雨，她只好每天穿着雨衣拍照。｜妹妹旅游的时候天气不好。": "那儿天天下雨: it rained there every day."
   }
  },
@@ -6530,11 +6530,11 @@
     "why": "弄丢 means lost, but the cups are here and broken."
    },
    "杯子是我上个月邮寄给你的。": {
-    "e": "I posted the cups to you last month.",
+    "e": "I mailed the cups to you last month.",
     "why": "This says when I sent them, not why they broke."
    },
    "是用足球打坏的。": {
-    "e": "It was broken with a football.",
+    "e": "It was broken with a soccer ball.",
     "why": "This says what broke it, not who did it."
    },
    "是昨天下午三点打坏的。": {
@@ -6573,7 +6573,7 @@
     "o": {
      "箱子太重了": "The box is too heavy",
      "书还没看完": "The customer has not finished reading them",
-     "书不能寄到国外": "Books can't be posted abroad"
+     "书不能寄到国外": "Books can't be mailed abroad"
     }
    },
    "顾客 担心 什么 ？｜运费太贵｜茶杯会坏｜地址写错了": {
@@ -6589,22 +6589,22 @@
     "qe": "Where was the shop assistant when the fire started?",
     "why": "The assistant says 我当时正在二楼上班.",
     "o": {
-     "商场外面": "Outside the shopping centre",
+     "商场外面": "Outside the shopping center",
      "家里": "At home",
      "二楼": "On level two"
     }
    },
    "顾客 们 怎么 离开 商场 ？｜走楼梯｜坐电梯｜从窗户出去": {
-    "qe": "How did the customers get out of the shopping centre?",
+    "qe": "How did the customers get out of the shopping center?",
     "why": "After the announcement they ran 从楼梯 down.",
     "o": {
      "走楼梯": "By the stairs",
-     "坐电梯": "By lift",
+     "坐电梯": "By elevator",
      "从窗户出去": "Through the windows"
     }
    },
    "邻居 们 为什么 打开 窗户 ？｜天气太热｜想买茶叶｜想看看陌生人": {
-    "qe": "Why did the neighbours open their windows?",
+    "qe": "Why did the neighbors open their windows?",
     "why": "They opened their windows 看这两个陌生人, to look at Xiaoyu and Mark.",
     "o": {
      "天气太热": "It was too hot",
@@ -6618,7 +6618,7 @@
     "o": {
      "马克找到了钥匙": "Mark found the key",
      "晓雨轻轻推开的": "Xiaoyu gave it a gentle push",
-     "邻居帮忙打开的": "A neighbour helped open it"
+     "邻居帮忙打开的": "A neighbor helped open it"
     }
    },
    "房子 里 有 什么 ？｜一个旧信封｜一包茶叶｜几张照片": {
@@ -6650,7 +6650,7 @@
      "省或者城市": "The province or city"
     }
    },
-   "The biscuits have vanished. You want to prove you are innocent. You say:｜我在现场！｜我不在场！｜我不现场！": {
+   "The cookies have vanished. You want to prove you are innocent. You say:｜我在现场！｜我不在场！｜我不现场！": {
     "qe": "",
     "why": "不在场 means not present when it happened. 现场 is a noun, the scene itself.",
     "o": {
@@ -6663,7 +6663,7 @@
   "s": {
    "你在邮局工作，规定是二十公斤，一位顾客的箱子有三十公斤，你说：｜没超出规定，您还可以再放一些。": "Thirty kilos is over the twenty-kilo limit, so nothing more can go in.",
    "朋友旅游时买了二十本书，背不动了，问你怎么办，你说：｜再买二十本，一起背回家吧。": "He already cannot carry twenty books; forty would be worse.",
-   "电影院里，坐在你旁边的人一直大声打电话，你说：｜这儿是公共场所，请大声一点儿。": "In a cinema you ask a loud talker to be quieter.",
+   "电影院里，坐在你旁边的人一直大声打电话，你说：｜这儿是公共场所，请大声一点儿。": "In a movie theater you ask a loud talker to be quieter.",
    "你在一座老房子工作，游客想在里面拍照，可是规定不允许，你说：｜欢迎，房子内部可以随便拍照。": "Photos inside are against the rules, so you cannot invite them."
   },
   "h": {
@@ -6678,7 +6678,7 @@
   },
   "n": {
    "上课的时候，两个学生互相传递纸条。老师拿过来一看，上面写着：“中午吃什么？”｜纸条上写的是考试答案。": "上面写着：“中午吃什么？”: it only asked what was for lunch.",
-   "搬家的时候，我找到一个旧信封，里面是爸爸年轻时写给妈妈的信，一页就有六个错字。｜爸爸给妈妈写过信。": "爸爸年轻时写给妈妈的信: a letter Dad wrote to Mum when young.",
+   "搬家的时候，我找到一个旧信封，里面是爸爸年轻时写给妈妈的信，一页就有六个错字。｜爸爸给妈妈写过信。": "爸爸年轻时写给妈妈的信: a letter Dad wrote to Mom when young.",
    "这家饭馆从外部看又小又旧，走进去却特别漂亮，菜也好吃，就是厕所太难找了。｜饭馆的里面比外面好看。": "从外部看又小又旧，走进去却特别漂亮: shabby outside, lovely inside.",
    "校长访问欧洲期间，学生们纷纷给他写邮件。他很感动，打开一看，都是问食堂什么时候换厨师的。｜学生们对食堂的菜很满意。": "They all asked when the canteen would get a new chef."
   }
@@ -6690,7 +6690,7 @@
     "why": "This says how we are going back, not what time."
    },
    "我们是昨天看的足球比赛。": {
-    "e": "We watched the football match yesterday.",
+    "e": "We watched the soccer match yesterday.",
     "why": "This is about yesterday's match, not when we return today."
    },
    "椅子再往右移一点儿。": {
@@ -6718,7 +6718,7 @@
     "why": "This is about my shoes today, not the day we met."
    },
    "新邻居住在我家楼上。": {
-    "e": "My new neighbours live upstairs from me.",
+    "e": "My new neighbors live upstairs from me.",
     "why": "This says where they live, not how we get on."
    },
    "他们是上个月才搬来的。": {
@@ -6726,7 +6726,7 @@
     "why": "This says when they moved in, not how we get on."
    },
    "他的个子有一米八上下。": {
-    "e": "He's about 1.8 metres tall.",
+    "e": "He's about 1.8 meters tall.",
     "why": "This gives his height, not his age."
    },
    "他来公司也就四十天上下。": {
@@ -6848,7 +6848,7 @@
    "朋友买了很多运动衣服，可是一次也没去过健身房，你说：｜你的行动真快，天天都去健身房！": "He has never once been to the gym, so this praise is untrue.",
    "路边有位老人腿受伤了，有人想把他抱起来，你说：｜快移动他，不用等医生了。": "Moving an injured person can do harm; you wait for the doctor.",
    "朋友请你吃他做的面条儿，你吃得很开心，你说：｜超级难吃，我一口也吃不下了。": "You are loving the noodles, and this says they are awful.",
-   "弟弟想当厨师，妈妈担心他以后赚不到钱，你支持弟弟，你说：｜厨师这一行没有前途，别让他去。": "You are backing your brother, and this takes Mum's side."
+   "弟弟想当厨师，妈妈担心他以后赚不到钱，你支持弟弟，你说：｜厨师这一行没有前途，别让他去。": "You are backing your brother, and this takes Mom's side."
   },
   "h": {
    "你们今天几点返回学校？｜看完足球比赛就回去。": "看完足球比赛就回去: back as soon as the match is over.",
@@ -6861,7 +6861,7 @@
    "今天的停车费怎么多了十块？｜咱们超了五分钟。": "咱们超了五分钟: five minutes over the time."
   },
   "n": {
-   "爷爷的饭馆去年还处于困难之中。后来我把他做面条儿的视频发到网上，现在天天有人排队。｜饭馆现在的生意比去年好。": "现在天天有人排队: people queue there every day now.",
+   "爷爷的饭馆去年还处于困难之中。后来我把他做面条儿的视频发到网上，现在天天有人排队。｜饭馆现在的生意比去年好。": "现在天天有人排队: people wait in line there every day now.",
    "我们向上爬了三个小时，雨越下越大，不能继续前进，只好下山回家，在家看别人爬山的视频。｜他们最后爬到了山顶。": "不能继续前进，只好下山回家: they had to turn back.",
    "奶奶有个特别的本领，看一下天上的云就知道会不会下雨，比我手机上的天气还准。｜奶奶说的天气常常不对。": "比我手机上的天气还准: more accurate than the phone forecast.",
    "这次面试有三个环节，最后一个要运用学过的知识解决实际问题，我的任务是修打印机。｜面试的时候，他修了打印机。": "我的任务是修打印机: his task was to mend the printer."
@@ -6973,7 +6973,7 @@
    },
    "房东为什么来茶馆？｜他想喝茶｜他要涨房租｜他来吃面条": {
     "qe": "Why does the landlord come to the teahouse?",
-    "why": "He won't drink tea; his letter says the rent will go up thirty per cent.",
+    "why": "He won't drink tea; his letter says the rent will go up thirty percent.",
     "o": {
      "他想喝茶": "He wants some tea",
      "他要涨房租": "He's putting the rent up",
@@ -7013,7 +7013,7 @@
     "qe": "",
     "why": "留 is to keep something back for someone. 省 is to save money and 存 is to deposit.",
     "o": {
-     "给我省一个！": "(wrong: 省 is to economise)",
+     "给我省一个！": "(wrong: 省 is to economize)",
      "给我存一个！": "(wrong: 存 is to deposit)",
      "给我留一个！": "Keep one for me!"
     }
@@ -7055,10 +7055,10 @@
   "x": {
    "你去商店再买一条短的吧。": {
     "e": "Go to the shop and buy another short pair.",
-    "why": "The trousers are too short, so another short pair does not help."
+    "why": "The pants are too short, so another short pair does not help."
    },
    "裤子太长了，你改短点儿吧。": {
-    "e": "The trousers are too long. Shorten them a bit.",
+    "e": "The pants are too long. Shorten them a bit.",
     "why": "They are too short, not too long."
    },
    "我推荐学校后面那家书店。": {
@@ -7125,7 +7125,7 @@
     "o": {
      "伞太小了": "It's too small",
      "伞坏了": "It's broken",
-     "颜色不好看": "The colour isn't nice"
+     "颜色不好看": "The color isn't nice"
     }
    },
    "一份包子有几个？｜三个｜七个｜五个": {
@@ -7184,7 +7184,7 @@
    }
   },
   "t": {
-   "Where does 便 (“then”) feel most at home?｜In a novel｜On the phone to Mum｜Shouting for a taxi": {
+   "Where does 便 (“then”) feel most at home?｜In a novel｜On the phone to Mom｜Shouting for a taxi": {
     "qe": "",
     "why": "便 is the written form of 就, found in stories rather than in speech.",
     "o": {}
@@ -7193,7 +7193,7 @@
     "qe": "",
     "why": "富有 is to be rich in something abstract, such as experience or feeling.",
     "o": {
-     "两套房子": "Two flats",
+     "两套房子": "Two apartments",
      "五百块钱": "Five hundred yuan",
      "经验": "Experience"
     }
@@ -7212,7 +7212,7 @@
    "在书店里，朋友问你平时喜欢看哪种小说，你说：｜我一般一个月看两本小说。": "The question was what kind of novels, not how many.",
    "你的厨房特别小，妈妈却要给你买一台大冰箱，你说：｜买台大的吧，小型的放不下。": "The kitchen is tiny, so it is the big fridge that will not fit.",
    "朋友每天练四个小时钢琴，终于得了第一名，你说：｜你什么都没付出，怎么能得第一？": "Four hours a day is a great deal of effort, so \"you put in nothing\" is untrue.",
-   "老师问，如果把妈妈比喻成一种东西，你会选什么，你说：｜我妈妈不喜欢太阳，她怕热。": "The teacher wants a comparison and a reason, not what Mum dislikes."
+   "老师问，如果把妈妈比喻成一种东西，你会选什么，你说：｜我妈妈不喜欢太阳，她怕热。": "The teacher wants a comparison and a reason, not what Mom dislikes."
   },
   "h": {
    "这条裤子太短了，怎么办？｜你去商店把它退了吧。": "把它退了: take it back for a refund.",
@@ -7234,7 +7234,7 @@
  "t7u3": {
   "x": {
    "我昨天穿的是灰西装。": {
-    "e": "I wore a grey suit yesterday.",
+    "e": "I wore a gray suit yesterday.",
     "why": "This says what I wore yesterday, not what you should wear."
    },
    "晚会七点开始，别迟到。": {
@@ -7246,11 +7246,11 @@
     "why": "You asked about the scarf, not jeans."
    },
    "这条围巾是我妈妈送的。": {
-    "e": "My mum gave me this scarf.",
-    "why": "This says who gave it to me, not which colour I want."
+    "e": "My mom gave me this scarf.",
+    "why": "This says who gave it to me, not which color I want."
    },
    "我明天要跑五公里。": {
-    "e": "I'm going to run five kilometres tomorrow.",
+    "e": "I'm going to run five kilometers tomorrow.",
     "why": "A run tomorrow can't make my face red now."
    },
    "他的脸一直都很白。": {
@@ -7258,8 +7258,8 @@
     "why": "This is about his face, and it is pale, not red."
    },
    "我的词典是灰色的。": {
-    "e": "My dictionary is grey.",
-    "why": "Here 灰色 is the colour grey, but you asked about 灰, dust."
+    "e": "My dictionary is gray.",
+    "why": "Here 灰色 is the color gray, but you asked about 灰, dust."
    },
    "这本词典我天天都在用。": {
     "e": "I use this dictionary every day.",
@@ -7286,7 +7286,7 @@
     "why": "This says when I bought mine, not whether there is a discount now."
    },
    "冰箱一起买两台打八折。": {
-    "e": "Fridges are 20 per cent off if you buy two together.",
+    "e": "Fridges are 20 percent off if you buy two together.",
     "why": "This discount is on fridges, not air conditioners."
    },
    "我是坐地铁去的动物园。": {
@@ -7300,11 +7300,11 @@
   },
   "q": {
    "晓雨觉得哪个颜色的西装好？｜黑色｜灰色｜紫色": {
-    "qe": "Which colour suit does Xiaoyu think is good?",
+    "qe": "Which color suit does Xiaoyu think is good?",
     "why": "She finds the black one old-fashioned and says 试试灰色的.",
     "o": {
      "黑色": "Black",
-     "灰色": "Grey",
+     "灰色": "Gray",
      "紫色": "Purple"
     }
    },
@@ -7331,7 +7331,7 @@
     "why": "Xiao Li says to ask 你姐姐, and Xiao Zhang says he will phone her now.",
     "o": {
      "商店经理": "The shop manager",
-     "小李的妈妈": "Xiao Li's mum",
+     "小李的妈妈": "Xiao Li's mom",
      "自己的姐姐": "His own sister"
     }
    },
@@ -7396,8 +7396,8 @@
   },
   "h": {
    "明天参加晚会，我应该穿什么？｜穿西装，别忘了打领带。": "穿西装，别忘了打领带: a suit, and do not forget the tie.",
-   "这条围巾你要黑的还是红的？｜都不要，我喜欢灰色的。": "我喜欢灰色的: the grey one.",
-   "你的脸怎么这么红？｜我刚跑了五公里。": "刚跑了五公里: has just run five kilometres.",
+   "这条围巾你要黑的还是红的？｜都不要，我喜欢灰色的。": "我喜欢灰色的: the gray one.",
+   "你的脸怎么这么红？｜我刚跑了五公里。": "刚跑了五公里: has just run five kilometers.",
    "你的词典上怎么都是灰？｜我买来以后就没打开过。": "买来以后就没打开过: never opened since it was bought.",
    "你抢到演唱会的票了吗？｜没有，半分钟就卖完了。": "半分钟就卖完了: sold out in half a minute.",
    "经理批你的假了吗？｜批了，我可以休息三天。": "可以休息三天: three days off.",
@@ -7430,7 +7430,7 @@
     "why": "This says when I bought it, not whether you can borrow it."
    },
    "不到十公里，你走得到。": {
-    "e": "Under ten kilometres. You'll be able to walk there.",
+    "e": "Under ten kilometers. You'll be able to walk there.",
     "why": "公里 measures distance, but you asked about weight."
    },
    "这个箱子的包装很漂亮。": {
@@ -7438,7 +7438,7 @@
     "why": "This is about how it looks, not what it weighs."
    },
    "面条儿是我妈妈做的。": {
-    "e": "My mum made the noodles.",
+    "e": "My mom made the noodles.",
     "why": "This says who made them, not why I have stopped eating."
    },
    "我头发长了，该理发了。": {
@@ -7466,11 +7466,11 @@
     "why": "This is about the taste, not the price."
    },
    "那家餐厅离这儿两百米。": {
-    "e": "That restaurant is two hundred metres from here.",
+    "e": "That restaurant is two hundred meters from here.",
     "why": "两百米 is the distance, not the price."
    },
    "它就停在我家楼下。": {
-    "e": "It's parked right downstairs from my flat.",
+    "e": "It's parked right downstairs from my apartment.",
     "why": "This says where it is, not what is good about it."
    },
    "它跑得慢，还特别贵。": {
@@ -7534,7 +7534,7 @@
     }
    },
    "穿灰色西装的客人在做什么？｜在画花｜在数桌子｜在买茶叶": {
-    "qe": "What is the customer in the grey suit doing?",
+    "qe": "What is the customer in the gray suit doing?",
     "why": "By the window, he is carefully counting how many tables the shop has.",
     "o": {
      "在画花": "Drawing flowers",
@@ -7592,7 +7592,7 @@
    "孙女把院子里的花一朵一朵地画下来，送给爷爷当生日礼物。爷爷说，这些花永远都会开着。｜孙女送的生日礼物是画。": "把院子里的花一朵一朵地画下来: she drew the flowers one by one.",
    "图书馆新来了一批书，总数有三百本。可是借书的人不多，因为天太热，大家都是来吹空调的。｜新书很快就都被借走了。": "借书的人不多: few people borrow; they come for the cool air.",
    "新闻说，现在的消费者越来越冷静，买东西以前先比较价格，不需要的不买，每个月的消费也少了。｜现在的人花钱比以前更随便。": "不需要的不买，每个月的消费也少了: they buy less and spend less.",
-   "弟弟这学期成绩优良，爸爸很高兴，要带他去高档餐厅吃饭。弟弟想了想，说他只想吃方便面。｜弟弟这学期学得不错。": "这学期成绩优良: good marks this term."
+   "弟弟这学期成绩优良，爸爸很高兴，要带他去高档餐厅吃饭。弟弟想了想，说他只想吃方便面。｜弟弟这学期学得不错。": "这学期成绩优良: good grades this term."
   }
  },
  "t7u5": {
@@ -7728,7 +7728,7 @@
    }
   },
   "t": {
-   "Your neighbour Mr Li told you. Which is right?｜李叔叔据说……｜据李叔叔说……｜我据说……": {
+   "Your neighbor Mr Li told you. Which is right?｜李叔叔据说……｜据李叔叔说……｜我据说……": {
     "qe": "",
     "why": "The source goes inside the phrase: 据 someone 说. 据说 alone means \"it is said\".",
     "o": {
@@ -7794,7 +7794,7 @@
     "why": "I broke his bike, so I owe him one, not the reverse."
    },
    "邻居的自行车是新买的。": {
-    "e": "The neighbour's bike is newly bought.",
+    "e": "The neighbor's bike is newly bought.",
     "why": "This says the bike is new, not whether I broke it."
    },
    "这套房子是十年前买的。": {
@@ -7803,7 +7803,7 @@
    },
    "对不起，我已经买了别的了。": {
     "e": "Sorry, I've already bought a different one.",
-    "why": "A buyer would say this, not the person selling the flat."
+    "why": "A buyer would say this, not the person selling the apartment."
    },
    "货物是昨天晚上到的。": {
     "e": "The goods arrived yesterday evening.",
@@ -7894,7 +7894,7 @@
    },
    "赵总觉得茶馆最大的优势是什么？｜老家具｜便宜的房租｜这里的人": {
     "qe": "What does Mr Zhao think is the teahouse's biggest advantage?",
-    "why": "Grandma talks of old friends and neighbours' children, and he says 这才是你们最大的优势.",
+    "why": "Grandma talks of old friends and neighbors' children, and he says 这才是你们最大的优势.",
     "o": {
      "老家具": "The old furniture",
      "便宜的房租": "The cheap rent",
@@ -7934,7 +7934,7 @@
   },
   "s": {
    "两个同事都想要窗户旁边的桌子，谁也不让谁，你说：｜为了自己的利益，你们谁也别让。": "You want them to share; this tells each to hold out.",
-   "妈妈问你这个周末打算跟谁一起去爬山，你说：｜我打算星期六早上去。": "Mum asked who with, not when.",
+   "妈妈问你这个周末打算跟谁一起去爬山，你说：｜我打算星期六早上去。": "Mom asked who with, not when.",
    "朋友每天坐两个小时地铁上班，觉得很浪费时间，你说：｜你可以利用这段时间开车啊。": "He travels by metro, so there is no driving to be done.",
    "面试的时候，经理问你跟别人比有什么优点，你说：｜别人的优势是会说三种语言。": "You were asked for your own strength, not other people's."
   },
@@ -7949,8 +7949,8 @@
    "你儿子找到对象了吗？｜没有，他说他不着急。": "他说他不着急: he says there is no hurry."
   },
   "n": {
-   "爸爸同女儿达成了一个交易：她每洗一次碗，他就少喝一杯酒。现在妈妈是家里最高兴的人。｜爸爸答应女儿以后少喝酒。": "她每洗一次碗，他就少喝一杯酒: one drink less for each washing-up.",
-   "出售旧钢琴一台，声音很好，只要三千元。钢琴没有问题，是我的邻居受不了我每天练琴了。｜钢琴坏了，所以他要卖掉。": "钢琴没有问题: nothing is wrong with it; the neighbours object to the practice.",
+   "爸爸同女儿达成了一个交易：她每洗一次碗，他就少喝一杯酒。现在妈妈是家里最高兴的人。｜爸爸答应女儿以后少喝酒。": "她每洗一次碗，他就少喝一杯酒: one drink less for each load of dishes.",
+   "出售旧钢琴一台，声音很好，只要三千元。钢琴没有问题，是我的邻居受不了我每天练琴了。｜钢琴坏了，所以他要卖掉。": "钢琴没有问题: nothing is wrong with it; the neighbors object to the practice.",
    "姐姐凭借优秀的成绩进了一家大公司。第一天，她就发现公司存在一个严重的问题：咖啡太难喝。｜姐姐觉得公司的咖啡很香。": "咖啡太难喝: the coffee is awful.",
    "妹妹养花失败过无数次，每次不到一个月花就死了。现在她买了一棵塑料的，天天跟它说话。｜妹妹不太会养花。": "每次不到一个月花就死了: every plant died within a month."
   }
@@ -7967,10 +7967,10 @@
    },
    "我有十年的工作经验。": {
     "e": "I have ten years' work experience.",
-    "why": "Ten years' experience would make a CV longer, not shorter."
+    "why": "Ten years' experience would make a resume longer, not shorter."
    },
    "简历是我昨天晚上写的。": {
-    "e": "I wrote my CV last night.",
+    "e": "I wrote my resume last night.",
     "why": "This says when I wrote it, not why it is so short."
    },
    "他是上个学期来学校的。": {
@@ -8036,7 +8036,7 @@
     "qe": "What will Xiao Yang do tonight?",
     "why": "He says 今晚我就改简历.",
     "o": {
-     "改简历": "Rework his CV",
+     "改简历": "Rework his resume",
      "去面试": "Go to an interview",
      "加班": "Work overtime"
     }
@@ -8064,7 +8064,7 @@
     "why": "The director says they saw 您设计的茶叶包装.",
     "o": {
      "茶叶包装": "Her tea packaging",
-     "简历": "Her CV",
+     "简历": "Her resume",
      "照片": "Her photos"
     }
    },
@@ -8146,7 +8146,7 @@
     "why": "This is about yesterday's conference, not our party."
    },
    "晚会周末晚上七点开始。": {
-    "e": "The party starts at seven in the evening at the weekend.",
+    "e": "The party starts at seven in the evening on the weekend.",
     "why": "This says when the party is, not whether he will come."
    },
    "谢谢，您的名片我收好了。": {
@@ -8476,7 +8476,7 @@
    "朋友觉得汉字太难，想放弃，你想鼓励他，你说：｜困难太大了，你肯定克服不了。": "You are encouraging him, and this tells him he will fail.",
    "你跟朋友约好三点见面，可是突然要开会，你给他打电话说：｜不好意思，开会的时间能调整一下吗？": "It is your meeting with the friend that needs moving, not the work meeting.",
    "你是牙科医生，有位病人每次都是牙疼了才来，你说：｜牙不用定期检查，疼了再来就行。": "A dentist advises regular checks, not waiting for pain.",
-   "你跑步比赛得了第一名，记者问你为什么能成功，你说：｜因为我每天都对教练进行指导。": "The coach guides the runner, not the other way round."
+   "你跑步比赛得了第一名，记者问你为什么能成功，你说：｜因为我每天都对教练进行指导。": "The coach guides the runner, not the other way around."
   },
   "h": {
    "昨天你坐的飞机晚点了多久？｜整整晚了六个小时。": "整整晚了六个小时: a full six hours late.",
@@ -8538,12 +8538,12 @@
     "why": "This says when the colleague came, not how we work together."
    },
    "队伍有一公里那么长。": {
-    "e": "The queue is a kilometre long.",
+    "e": "The line is a kilometer long.",
     "why": "This says how long it is, not why."
    },
    "我已经等了一个小时了。": {
     "e": "I've already been waiting for an hour.",
-    "why": "This says how long I have waited, not why the queue is long."
+    "why": "This says how long I have waited, not why the line is long."
    },
    "这本词典是朋友送的。": {
     "e": "A friend gave me this dictionary.",
@@ -8558,7 +8558,7 @@
     "why": "This says where the rule applies, not when it starts."
    },
    "规定是校长作出的。": {
-    "e": "The headmaster made the rule.",
+    "e": "The principal made the rule.",
     "why": "This says who made the rule, not when it starts."
    }
   },
@@ -8586,16 +8586,16 @@
     "why": "The captain says it was 因为配合得不好.",
     "o": {
      "配合得不好": "They didn't work well together",
-     "有人生病了": "Someone was ill",
+     "有人生病了": "Someone was sick",
      "天气不好": "The weather was bad"
     }
    },
    "新的练习方法是什么？｜每天跑步｜一个人练｜两个人一组": {
-    "qe": "What is the new way of practising?",
+    "qe": "What is the new way of practicing?",
     "why": "The coach says 两个人一组, two people to a group.",
     "o": {
      "每天跑步": "Running every day",
-     "一个人练": "Practising alone",
+     "一个人练": "Practicing alone",
      "两个人一组": "Working in pairs"
     }
    },
@@ -8655,7 +8655,7 @@
   "s": {
    "男朋友不喜欢你的猫，让你在他和猫中间选一个，你说：｜我已经作出决定了：你选猫。": "He told you to choose, and the choice is yours, not his.",
    "你是经理，开会时大家一直在讨论中午吃什么，你说：｜先讨论午饭，当前的问题一会儿再说。": "A manager brings the meeting back to work; lunch can wait.",
-   "阿姨问你弟弟喜欢不喜欢数学，你知道他最怕数学，你说：｜一提起数学，他就特别开心。": "He dreads maths, so he is not delighted by it.",
+   "阿姨问你弟弟喜欢不喜欢数学，你知道他最怕数学，你说：｜一提起数学，他就特别开心。": "He dreads math, so he is not delighted by it.",
    "有人在公园里随便扔垃圾，女儿问你这样做对不对，你说：｜这种行为很好，咱们也学他。": "Dropping litter is wrong, and you would not tell your daughter to copy it."
   },
   "h": {
@@ -8664,7 +8664,7 @@
    "您好，您打电话有什么事？｜我想确认一下明天的航班。": "确认一下明天的航班: to confirm tomorrow's flight.",
    "你知道晚会的具体地点吗？｜知道，在学校西边的体育馆。": "学校西边的体育馆: the sports hall on the west side.",
    "你跟新同事合作得怎么样？｜很好，他工作特别认真。": "他工作特别认真: he works very carefully.",
-   "前面的队伍怎么这么长？｜大家都在排队买月饼。": "排队买月饼: queueing for mooncakes.",
+   "前面的队伍怎么这么长？｜大家都在排队买月饼。": "排队买月饼: waiting in line for mooncakes.",
    "你觉得这本词典怎么样？｜内容很全面，就是太重了。": "就是太重了: the only fault is the weight.",
    "这个新规定什么时候开始实行？｜从下个月一号开始。": "从下个月一号开始: from the first of next month."
   },
@@ -8918,7 +8918,7 @@
     "why": "A new air con does not explain the sudden heat."
    },
    "火车站离这儿一公里。": {
-    "e": "The railway station is a kilometre from here.",
+    "e": "The train station is a kilometer from here.",
     "why": "This gives the distance to the station, not the time left."
    },
    "坐火车要十个小时，太慢了。": {
@@ -9046,7 +9046,7 @@
  "t9u1": {
   "x": {
    "新店就开在地铁站对面。": {
-    "e": "The new shop is right across from the underground station.",
+    "e": "The new shop is right across from the subway station.",
     "why": "This says where the shop is, not when it opens."
    },
    "老店是十年前开业的。": {
@@ -9058,7 +9058,7 @@
     "why": "This gives the opening time, but the question asks about closing."
    },
    "这家超市周末也营业。": {
-    "e": "This supermarket is open at weekends too.",
+    "e": "This supermarket is open on weekends too.",
     "why": "This says which days it opens, not what time it closes."
    },
    "他明年夏天才大学毕业。": {
@@ -9124,7 +9124,7 @@
     "qe": "What are they going to do tomorrow morning?",
     "why": "They plan to visit the tea company Grandpa Wang mentioned, which 刚开业.",
     "o": {
-     "去云南旅游": "Go travelling in Yunnan",
+     "去云南旅游": "Go traveling in Yunnan",
      "请王大爷喝茶": "Invite Grandpa Wang for tea",
      "去一家刚开业的企业": "Go to a company that has just opened"
     }
@@ -9176,7 +9176,7 @@
    }
   },
   "t": {
-   "A sign on your favourite noodle shop says 暂停营业. What now?｜Go in, it has just opened｜Find lunch elsewhere, it is closed for now｜Say goodbye, it has gone for ever": {
+   "A sign on your favorite noodle shop says 暂停营业. What now?｜Go in, it has just opened｜Find lunch elsewhere, it is closed for now｜Say goodbye, it has gone for ever": {
     "qe": "",
     "why": "暂停 is to stop for the time being, so the shop is shut for now and will reopen.",
     "o": {}
@@ -9213,7 +9213,7 @@
    "听说你们公司这个季度赚了不少？｜是啊，比上个季度多了一倍。": "比上个季度多了一倍: twice as much as last quarter.",
    "开幕式那天我们几点集合？｜早上七点在学校门口集合。": "在学校门口集合: gathering at the school gate.",
    "这届电影节你看了几部电影？｜一共看了五部中外电影。": "一共看了五部: five films in all.",
-   "你家客厅里怎么放着两架钢琴？｜左边那架是邻居家的。": "左边那架是邻居家的: the left one belongs to the neighbours.",
+   "你家客厅里怎么放着两架钢琴？｜左边那架是邻居家的。": "左边那架是邻居家的: the left one belongs to the neighbors.",
    "闭幕式的票还买得到吗？｜买不到了，上周就卖完了。": "上周就卖完了: sold out last week."
   },
   "n": {
@@ -9271,7 +9271,7 @@
    },
    "中级班的老师每周来两次。": {
     "e": "The intermediate class teacher comes twice a week.",
-    "why": "This is about the teacher's timetable, not the class you signed up for."
+    "why": "This is about the teacher's schedule, not the class you signed up for."
    },
    "四级考试一共考两个小时。": {
     "e": "The level four exam lasts two hours in total.",
@@ -9287,7 +9287,7 @@
    },
    "我朋友做事一点儿原则也没有。": {
     "e": "My friend has no principles at all in the way he does things.",
-    "why": "This describes a friend's behaviour, not your own rules for making friends."
+    "why": "This describes a friend's behavior, not your own rules for making friends."
    }
   },
   "q": {
@@ -9328,8 +9328,8 @@
     }
    },
    "姥姥的原则是什么？｜只卖最贵的茶｜只卖云南的茶｜自己不爱喝的茶不卖": {
-    "qe": "What is Granny's principle?",
-    "why": "Xiaoyu quotes Granny's principle to Chen Hao: 自己不爱喝的茶不卖.",
+    "qe": "What is Grandma's principle?",
+    "why": "Xiaoyu quotes Grandma's principle to Chen Hao: 自己不爱喝的茶不卖.",
     "o": {
      "只卖最贵的茶": "Only sell the most expensive tea",
      "只卖云南的茶": "Only sell tea from Yunnan",
@@ -9338,9 +9338,9 @@
    },
    "角落里的茶为什么让晓雨愣住了？｜和姥姥那儿的茶味道一样｜比开水还没有味道｜一杯要一百块钱": {
     "qe": "Why did the tea in the corner make Xiaoyu freeze?",
-    "why": "It tastes 一模一样 to the tea she drank at Granny's as a child.",
+    "why": "It tastes 一模一样 to the tea she drank at Grandma's as a child.",
     "o": {
-     "和姥姥那儿的茶味道一样": "It tasted the same as the tea at Granny's.",
+     "和姥姥那儿的茶味道一样": "It tasted the same as the tea at Grandma's.",
      "比开水还没有味道": "It had even less taste than boiled water.",
      "一杯要一百块钱": "It cost a hundred yuan a cup."
     }
@@ -9434,7 +9434,7 @@
     "why": "This is about the grandmother, and the question asks about the grandfather."
    },
    "是用一部旧手机制作的。": {
-    "e": "It was made with an old mobile phone.",
+    "e": "It was made with an old cell phone.",
     "why": "This says what it was made with, not who made it."
    },
    "是上个星期才制作完的。": {
@@ -9442,12 +9442,12 @@
     "why": "This says when it was finished, not who made it."
    },
    "本来想做成巧克力味道的。": {
-    "e": "I was originally trying to make them chocolate-flavoured.",
-    "why": "This is about the flavour, not the shape."
+    "e": "I was originally trying to make them chocolate-flavored.",
+    "why": "This is about the flavor, not the shape."
    },
    "饼干是给邻居家的小狗做的。": {
-    "e": "The biscuits were made for the neighbours' puppy.",
-    "why": "This says whom the biscuits are for, not what shape they are."
+    "e": "The cookies were made for the neighbors' puppy.",
+    "why": "This says whom the cookies are for, not what shape they are."
    },
    "是一家德国工厂生产的。": {
     "e": "It was produced by a German factory.",
@@ -9462,8 +9462,8 @@
     "why": "This says when building started, not how long it took."
    },
    "听说那条船差不多有一百米长。": {
-    "e": "I hear that ship is almost a hundred metres long.",
-    "why": "This is the ship's length in metres, not the building time."
+    "e": "I hear that ship is almost a hundred meters long.",
+    "why": "This is the ship's length in meters, not the building time."
    }
   },
   "q": {
@@ -9567,7 +9567,7 @@
    "你怎么困成这样？昨晚没睡吗？｜我一口气看了十集电视剧。": "一口气看了十集电视剧: ten episodes of a drama in one go.",
    "这杯茶怎么这么苦？｜茶叶放多了，味道太浓了。": "味道太浓了: the taste is too strong.",
    "你爷爷以前是做什么工作的？｜他是农民，种了四十年地。": "他是农民，种了四十年地: a farmer who worked the land for forty years.",
-   "这个视频真好看，是谁制作的？｜是由几个中学生制作的。": "由几个中学生制作的: made by some secondary school pupils.",
+   "这个视频真好看，是谁制作的？｜是由几个中学生制作的。": "由几个中学生制作的: made by some middle school pupils.",
    "你做的饼干是什么形状的？｜本来想做成小狗的形状。": "做成小狗的形状: meant to be shaped like puppies.",
    "这台机器是做什么用的？｜是用来生产塑料杯子的。": "生产塑料杯子: for producing plastic cups.",
    "那条大船造了多长时间？｜听说造了差不多五年。": "造了差不多五年: almost five years in the building."
@@ -9618,7 +9618,7 @@
     "why": "A five-hour walk is not easy, so it does not support 方便."
    },
    "城里上个月开通了新地铁。": {
-    "e": "A new underground line opened in town last month.",
+    "e": "A new subway line opened in town last month.",
     "why": "A line inside town does not say how you get there from the village."
    },
    "应该是一家外国公司建的。": {
@@ -9739,7 +9739,7 @@
   "s": {
    "你妈妈的病很少见，医生说他没有这方面的经验，你说：｜太好了，您就是这方面的专家！": "The doctor has just said he has no experience of it.",
    "爷爷第一次看见会说话的冰箱，吓了一跳，你说：｜别怕，这是五十年前的旧冰箱。": "A talking fridge is new technology, not fifty years old.",
-   "你十年前来过这个海边小城，现在差点儿认不出来了，你说：｜一点儿变化也没有，如今还是老样子。": "You hardly recognise the town, so a lot has changed.",
+   "你十年前来过这个海边小城，现在差点儿认不出来了，你说：｜一点儿变化也没有，如今还是老样子。": "You hardly recognize the town, so a lot has changed.",
    "朋友担心在这个城市生活没有车不方便，你说：｜不用担心，这里没有地铁也没有公交车。": "No underground and no buses would be exactly what your friend fears."
   },
   "h": {
@@ -9770,12 +9770,12 @@
     "why": "The four here counts songs, not people."
    },
    "是为新来的同事组织的。": {
-    "e": "It was organised for the new colleagues.",
-    "why": "This says whom the walk was for, not who organised it."
+    "e": "It was organized for the new colleagues.",
+    "why": "This says whom the walk was for, not who organized it."
    },
    "是上个星期六上午组织的。": {
-    "e": "It was organised last Saturday morning.",
-    "why": "This says when it was organised, not who did it."
+    "e": "It was organized last Saturday morning.",
+    "why": "This says when it was organized, not who did it."
    },
    "我睡觉以前把手机关了。": {
     "e": "I turned my phone off before going to sleep.",
@@ -9840,7 +9840,7 @@
     "qe": "What is Grandpa Wang going to do?",
     "why": "He does not understand computers, so he says 我来组织邻居们试喝.",
     "o": {
-     "组织邻居试喝": "Get the neighbours together to try the tea",
+     "组织邻居试喝": "Get the neighbors together to try the tea",
      "在电脑里设置提醒": "Set up a reminder on the computer",
      "去云南买茶": "Go to Yunnan to buy tea"
     }
@@ -9855,7 +9855,7 @@
     }
    },
    "几种盒子都用什么颜色？｜红色｜白色｜绿色": {
-    "qe": "What colour are all the boxes going to be?",
+    "qe": "What color are all the boxes going to be?",
     "why": "Xiaoyu agrees they should match and says 都用绿色.",
     "o": {
      "红色": "Red",
@@ -9920,7 +9920,7 @@
   },
   "h": {
    "你们的乐队有几个人？｜由四个大学同学组成。": "由四个大学同学组成: made up of four university classmates.",
-   "这次爬山活动是谁组织的？｜是我女朋友的公司组织的。": "我女朋友的公司组织的: organised by the girlfriend's company.",
+   "这次爬山活动是谁组织的？｜是我女朋友的公司组织的。": "我女朋友的公司组织的: organized by the girlfriend's company.",
    "你的手机怎么总是半夜响？｜我把起床的时间设置错了。": "把起床的时间设置错了: the wake-up time was set wrongly.",
    "这本外语书你看得懂吗？｜看不懂，句子结构太复杂了。": "句子结构太复杂了: the sentence structure is too complicated.",
    "你们家决定去哪儿度假了吗？｜没有，全家人的想法很难统一。": "全家人的想法很难统一: the family's ideas are hard to bring together.",
@@ -9929,7 +9929,7 @@
    "这次口语考试是什么形式的？｜每个人用汉语讲一个故事。": "每个人用汉语讲一个故事: each person tells a story in Chinese."
   },
   "n": {
-   "妹妹把红毛衣和绿裙子组合在一起，还戴了一个黄帽子。爸爸说，她看起来像一个红绿灯。｜妹妹全身只有一种颜色。": "Red jumper, green skirt, yellow hat: three colours, like traffic lights.",
+   "妹妹把红毛衣和绿裙子组合在一起，还戴了一个黄帽子。爸爸说，她看起来像一个红绿灯。｜妹妹全身只有一种颜色。": "Red sweater, green skirt, yellow hat: three colors, like traffic lights.",
    "爸爸做的早饭由三个部分构成：一杯咖啡、一块面包，还有一句“快点儿，要迟到了”。｜爸爸准备的早饭很简单。": "Coffee, one piece of bread and a reminder to hurry.",
    "弟弟没带钱，手机也没电了，就给饭馆老板唱了一首歌，换了一碗面。他说，机会要自己创造。｜弟弟花钱买了一碗面。": "唱了一首歌，换了一碗面: he sang a song in exchange for the noodles.",
    "新图书馆把学习和休息结合起来，一层能喝咖啡，二层能看书，三层还有沙发，可以睡午觉。｜想睡一会儿的人可以去三层。": "三层还有沙发，可以睡午觉: level three has sofas for a nap."
@@ -9978,11 +9978,11 @@
     "why": "再也没联系过 means no contact at all, so 有 is wrong."
    },
    "图书馆是去年暑假才开放的。": {
-    "e": "The library only opened in last year's summer holidays.",
+    "e": "The library only opened in last year's summer vacation.",
     "why": "This says when the library first opened, not whether it opens in summer."
    },
    "开放，暑假两个月都不开门。": {
-    "e": "It is. It's closed for both months of the summer holidays.",
+    "e": "It is. It's closed for both months of the summer vacation.",
     "why": "It cannot be open and also closed for both months."
    },
    "旧桌子是方的，放在窗户旁边。": {
@@ -10134,12 +10134,12 @@
     "why": "Writing your name in a book is ordinary, not a reason to laugh."
    },
    "我是三年前开始练发音的。": {
-    "e": "I started practising my pronunciation three years ago.",
-    "why": "This says when you started, not how you practised."
+    "e": "I started practicing my pronunciation three years ago.",
+    "why": "This says when you started, not how you practiced."
    },
    "是在学校旁边的公园里练的。": {
-    "e": "I practised in the park next to the school.",
-    "why": "This says where you practised, not how."
+    "e": "I practiced in the park next to the school.",
+    "why": "This says where you practiced, not how."
    },
    "这两个词都是昨天学的。": {
     "e": "Both these words were learned yesterday.",
@@ -10158,7 +10158,7 @@
     "why": "This says when you started, not how you remember the words."
    },
    "妈妈是五分钟以前生气的。": {
-    "e": "Mum got angry five minutes ago.",
+    "e": "Mom got angry five minutes ago.",
     "why": "This says when she got angry, not why."
    },
    "因为你的话让她特别高兴。": {
@@ -10186,7 +10186,7 @@
    },
    "晓雨要给安娜发什么？｜照片｜语音｜教材": {
     "qe": "What is Xiaoyu going to send Anna?",
-    "why": "Anna asks for 几条语音 to practise with, and Xiaoyu promises ten a day.",
+    "why": "Anna asks for 几条语音 to practice with, and Xiaoyu promises ten a day.",
     "o": {
      "照片": "Photos",
      "语音": "Voice messages",
@@ -10221,7 +10221,7 @@
     }
    },
    "姥姥教大家做什么？｜安静地倒茶｜写自己的名字｜背难的词汇": {
-    "qe": "What does Granny teach everyone to do?",
+    "qe": "What does Grandma teach everyone to do?",
     "why": "She skips the hard words and teaches 怎么安静地倒一杯茶.",
     "o": {
      "安静地倒茶": "Pour tea quietly",
@@ -10254,7 +10254,7 @@
     "why": "Voice messages cannot be skimmed, so five points for a new boss are clearer and politer in writing.",
     "o": {}
    },
-   "Why do people 拼车?｜To save money｜To build a car｜To practise pinyin": {
+   "Why do people 拼车?｜To save money｜To build a car｜To practice pinyin": {
     "qe": "",
     "why": "拼 is to put together or share, so 拼车 is sharing a ride to split the cost.",
     "o": {}
@@ -10272,7 +10272,7 @@
    "刚才上课的时候大家笑什么？｜我把自己的名字念错了。": "把自己的名字念错了: read out their own name wrongly.",
    "你的发音真好，是怎么练的？｜每天跟着广播念半个小时。": "跟着广播念半个小时: reads aloud after the radio for half an hour.",
    "这两个词有什么不一样？｜前一个的语气更客气一点儿。": "语气更客气一点儿: its tone is a little more polite.",
-   "你是怎么记住这么多词汇的？｜没有别的办法，就是反复练习。": "就是反复练习: simply practising over and over.",
+   "你是怎么记住这么多词汇的？｜没有别的办法，就是反复练习。": "就是反复练习: simply practicing over and over.",
    "妈妈刚才为什么生气了？｜因为一句话她重复了五遍。": "一句话她重复了五遍: she had to say one sentence five times.",
    "喝了酒以后真的不能开车吗？｜当然不能，这是常识。": "当然不能，这是常识: of course not, everyone knows that."
   },
@@ -10303,15 +10303,15 @@
    },
    "是啊，她上个月刚上幼儿园。": {
     "e": "Yes, she's just started nursery school, last month.",
-    "why": "幼儿园 comes before primary school, so 是啊 is wrong."
+    "why": "幼儿园 comes before elementary school, so 是啊 is wrong."
    },
    "还没有，她明年就小学毕业了。": {
-    "e": "Not yet. She'll finish primary school next year.",
-    "why": "If she finishes primary school next year, she is already there."
+    "e": "Not yet. She'll finish elementary school next year.",
+    "why": "If she finishes elementary school next year, she is already there."
    },
    "他最怕上语文课，特别怕写作文。": {
     "e": "He dreads Chinese lessons most. He's especially afraid of writing essays.",
-    "why": "This names the lesson he fears most, not his favourite."
+    "why": "This names the lesson he fears most, not his favorite."
    },
    "我妹妹最喜欢语文，特别爱写作文。": {
     "e": "My little sister likes Chinese best. She especially loves writing essays.",
@@ -10384,7 +10384,7 @@
     "o": {
      "一起喝酒": "People drink alcohol together.",
      "一起讨论": "Everyone has a discussion.",
-     "参观茶馆": "They look round the teahouse."
+     "参观茶馆": "They look around the teahouse."
     }
    },
    "马克怎么帮助小女孩儿？｜给她一杯茶｜让她先回家｜在旁边写上拼音": {
@@ -10397,7 +10397,7 @@
     }
    },
    "妈妈说，女儿今天怎么样？｜坐了一个小时｜写了一百个字｜一直想回家": {
-    "qe": "According to her mum, how did the girl do today?",
+    "qe": "According to her mom, how did the girl do today?",
     "why": "She usually cannot sit for five minutes, but today 坐了一个小时.",
     "o": {
      "坐了一个小时": "She sat still for an hour.",
@@ -10526,7 +10526,7 @@
     "why": "不是 says they are not everywhere, then the rest says they are."
    },
    "我弟弟这次数学没及格。": {
-    "e": "My younger brother failed maths this time.",
+    "e": "My younger brother failed math this time.",
     "why": "The question is about your result, not your brother's."
    },
    "这些书是上个月买的。": {
@@ -10625,7 +10625,7 @@
    }
   },
   "s": {
-   "你是汉语老师，新同学不知道自己该上哪个班，你说：｜你先测一下我的汉语水平吧。": "The teacher tests the new student, not the other way round.",
+   "你是汉语老师，新同学不知道自己该上哪个班，你说：｜你先测一下我的汉语水平吧。": "The teacher tests the new student, not the other way around.",
    "朋友想换专业，可是不清楚学校有什么规定，你说：｜你去办公室给老师讲讲规定吧。": "Your friend is the one who needs the rules explained.",
    "你们点了外卖，同学问还要等多久，你看了看手机，说：｜手机上显示现在是十二点十分。": "The question was how long the food will be, not the time now.",
    "你在酒店工作，经理问刚才那位客人有什么事，你说：｜我向他询问了周末房间的价格。": "The guest did the asking; you are reporting it."
@@ -10642,7 +10642,7 @@
   },
   "n": {
    "老师说，这学年一旦有两门课不及格，就不能参加篮球比赛。从那天起，篮球队的人天天都在图书馆。｜篮球队的学生开始努力学习了。": "The whole team has been in the library every day since.",
-   "姐姐什么学科都好，只有体育不行。上次跑八百米，老师等她的时候，去喝了一杯咖啡。｜姐姐跑步跑得特别快。": "The teacher had time for a coffee while she ran 800 metres.",
+   "姐姐什么学科都好，只有体育不行。上次跑八百米，老师等她的时候，去喝了一杯咖啡。｜姐姐跑步跑得特别快。": "The teacher had time for a coffee while she ran 800 meters.",
    "老师让小学生画自己的爸爸，一半的画里，爸爸都躺在沙发上看手机。老师说，这些画反映了真正的生活。｜画里的爸爸都在努力工作。": "Half the dads were drawn lying on the sofa with a phone.",
    "公司的调查显示，大家都觉得开会时间太长。为了讨论这个结果，老板又让我们开了三个小时的会。｜员工们不喜欢开会开那么久。": "The survey shows everyone thinks meetings are too long."
   }
@@ -10670,7 +10670,7 @@
     "why": "This says when it was taken, not what is in the background."
    },
    "是我老家的一位邻居拍的。": {
-    "e": "It was taken by a neighbour from my old home.",
+    "e": "It was taken by a neighbor from my old home.",
     "why": "This says who took the photo, not where it shows."
    },
    "从结果来看，我们赢得很轻松。": {
@@ -10734,7 +10734,7 @@
     }
    },
    "姥姥先说什么？｜她的家人｜一张老桌子｜茶叶的价格": {
-    "qe": "What does Granny talk about first?",
+    "qe": "What does Grandma talk about first?",
     "why": "She decides to start with 这张老桌子.",
     "o": {
      "她的家人": "Her family",
@@ -10743,7 +10743,7 @@
     }
    },
    "马克答应给姥姥什么？｜一部新手机｜一本日记｜一份录音": {
-    "qe": "What does Mark promise to give Granny?",
+    "qe": "What does Mark promise to give Grandma?",
     "why": "She wants to hear it afterwards, so he will 复制一份 for her.",
     "o": {
      "一部新手机": "A new phone",
@@ -10752,8 +10752,8 @@
     }
    },
    "姥姥为什么知道王大爷喝什么？｜他每天都来｜他写在问卷上了｜他打电话说过": {
-    "qe": "Why does Granny know what Grandpa Wang drinks?",
-    "why": "Granny says he sits 每天 in the same place, so he need not order.",
+    "qe": "Why does Grandma know what Grandpa Wang drinks?",
+    "why": "Grandma says he sits 每天 in the same place, so he need not order.",
     "o": {
      "他每天都来": "He comes every day.",
      "他写在问卷上了": "He wrote it on a questionnaire.",
@@ -10761,8 +10761,8 @@
     }
    },
    "马克明白了，他的论文缺什么？｜数字｜题目｜细节": {
-    "qe": "What does Mark realise his dissertation lacks?",
-    "why": "He realises 他缺的不是数字，是细节.",
+    "qe": "What does Mark realize his dissertation lacks?",
+    "why": "He realizes 他缺的不是数字，是细节.",
     "o": {
      "数字": "Figures",
      "题目": "A title",
@@ -10775,7 +10775,7 @@
     "o": {
      "写一个故事": "Write a story",
      "去茶馆坐坐": "Go and sit in the teahouse",
-     "给姥姥打电话": "Ring Granny"
+     "给姥姥打电话": "Ring Grandma"
     }
    }
   },
@@ -10886,7 +10886,7 @@
     "why": "Unhappy people would not be laughing."
    },
    "因为我的毛衣穿反了。": {
-    "e": "Because my jumper is on the wrong way round.",
+    "e": "Because my sweater is on the wrong way round.",
     "why": "They are laughing at the other speaker, so it should be 你的毛衣."
    },
    "难怪他最近一直不高兴。": {
@@ -10901,7 +10901,7 @@
   "q": {
    "安娜怎么了？｜她忘了带笔｜她的手疼｜她没有报名": {
     "qe": "What's the matter with Anna?",
-    "why": "Anna has practised too hard, and 手都疼了.",
+    "why": "Anna has practiced too hard, and 手都疼了.",
     "o": {
      "她忘了带笔": "She forgot to bring a brush.",
      "她的手疼": "Her hand hurts.",
@@ -10999,9 +10999,9 @@
    "你们的新游戏什么时候能玩？｜还在测试，下个月才能玩。": "还在测试: still being tested, out next month.",
    "听到这个消息，他有什么反应？｜他高兴得跳了起来。": "他高兴得跳了起来: so happy that he jumped up.",
    "这种运动可以天天做吗？｜不行，强度太大，身体受不了。": "强度太大，身体受不了: too intense for the body to take.",
-   "请问，儿童图书在几楼？｜在五楼，电梯在您的右边。": "在五楼: on 五楼, the fifth level; the lift is to the right.",
+   "请问，儿童图书在几楼？｜在五楼，电梯在您的右边。": "在五楼: on 五楼, the fifth level; the elevator is to the right.",
    "门上的那个标志是什么意思？｜意思是这里不能拍照。": "这里不能拍照: no photos here.",
-   "今天大家怎么都看着我笑？｜因为你的毛衣穿反了。": "毛衣穿反了: the jumper is on back to front.",
+   "今天大家怎么都看着我笑？｜因为你的毛衣穿反了。": "毛衣穿反了: the sweater is on back to front.",
    "小王的书出版了，卖得特别好。｜难怪他最近老请我们吃饭。": "最近老请我们吃饭: he keeps treating everyone to meals."
   },
   "n": {
@@ -11022,7 +11022,7 @@
     "why": "小说 is a novel, but the question asks about the film."
    },
    "是昨天下午在地铁上丢的。": {
-    "e": "I lost it on the underground yesterday afternoon.",
+    "e": "I lost it on the subway yesterday afternoon.",
     "why": "This says when and where you lost it, not what it looks like."
    },
    "是一个穿黑色衣服的小男孩儿。": {
@@ -11125,7 +11125,7 @@
     }
    },
    "看到那张纸，姥姥的反应怎么样？｜非常生气｜很平静｜大声哭了": {
-    "qe": "How did Granny react when she saw the paper?",
+    "qe": "How did Grandma react when she saw the paper?",
     "why": "The story says her reaction was 平静得让人意外.",
     "o": {
      "非常生气": "She was very angry.",
@@ -11135,7 +11135,7 @@
    },
    "分别那天，周明说了什么？｜他会回来｜茶太冷了｜什么也没说": {
     "qe": "What did Zhou Ming say on the day they parted?",
-    "why": "Granny remembers that on that day 他什么也没说.",
+    "why": "Grandma remembers that on that day 他什么也没说.",
     "o": {
      "他会回来": "That he would come back",
      "茶太冷了": "That the tea was too cold",
@@ -11144,11 +11144,11 @@
    }
   },
   "t": {
-   "Halfway to work you realise you are wearing slippers. You...｜意识到穿着拖鞋｜安慰拖鞋｜表达拖鞋": {
+   "Halfway to work you realize you are wearing slippers. You...｜意识到穿着拖鞋｜安慰拖鞋｜表达拖鞋": {
     "qe": "",
     "why": "意识到 is to become aware of something you had not noticed.",
     "o": {
-     "意识到穿着拖鞋": "Realise you are wearing slippers",
+     "意识到穿着拖鞋": "Realize you are wearing slippers",
      "安慰拖鞋": "Comfort the slippers",
      "表达拖鞋": "Express the slippers"
     }
@@ -11167,7 +11167,7 @@
   "s": {
    "弟弟说客人的衣服真难看，客人听了很难受，你对弟弟说：｜你说得对，这件衣服是很难看。": "He upset a guest, so you tell him off rather than agree.",
    "同学喜欢上一个女孩儿，可是不知道怎么告诉她，你说：｜她可以写首歌，表达她的感情。": "He is the one with feelings to express.",
-   "你马上要去国外上学了，妈妈在机场哭了，你说：｜妈，分离是永远的，你别给我打电话。": "You are comforting Mum: the parting is short and you will call.",
+   "你马上要去国外上学了，妈妈在机场哭了，你说：｜妈，分离是永远的，你别给我打电话。": "You are comforting Mom: the parting is short and you will call.",
    "朋友骑车的时候一直看手机，你觉得太危险了，你说：｜你的安全意识真强，接着看吧。": "Looking at a phone while cycling shows no sense of safety."
   },
   "h": {
@@ -11182,9 +11182,9 @@
   },
   "n": {
    "老师让我们描述自己的妈妈。我写：“妈妈一生气，连家里的狗都不敢动。”老师说我写得最好。｜老师对他写的内容不满意。": "The teacher said his was the best.",
-   "老师说：“与其天天担心明天，不如过好今天。”这句话给我的印象太深刻了，所以我没写作业就去踢球了。｜他玩之前没做作业。": "He went to play football without doing his homework.",
+   "老师说：“与其天天担心明天，不如过好今天。”这句话给我的印象太深刻了，所以我没写作业就去踢球了。｜他玩之前没做作业。": "He went to play soccer without doing his homework.",
    "我跟邻居在电梯里聊了十分钟，才意识到电梯一直没动。原来我们俩都以为对方已经按了。｜电梯坏了，所以一直没动。": "Neither had pressed the button; each thought the other had.",
-   "我跟小学同学分别二十年，今天在火车上意外地遇见了。我们俩都没认出对方，是我们的妈妈先打的招呼。｜他们的妈妈认识对方。": "The two mums greeted each other first."
+   "我跟小学同学分别二十年，今天在火车上意外地遇见了。我们俩都没认出对方，是我们的妈妈先打的招呼。｜他们的妈妈认识对方。": "The two moms greeted each other first."
   }
  },
  "t11u1": {
@@ -11277,8 +11277,8 @@
     "qe": "When did Chen Hao first have contact with programming?",
     "why": "He says 我高中就开始接触程序了, before his computer science degree.",
     "o": {
-     "小学": "At primary school",
-     "高中": "At secondary school",
+     "小学": "At elementary school",
+     "高中": "At middle school",
      "毕业以后": "After graduating"
     }
    },
@@ -11345,7 +11345,7 @@
    }
   },
   "s": {
-   "邻居想把坏了的冰箱扔在楼下，你觉得不好，你说：｜扔吧，楼下没有人回收冰箱。": "You think dumping it is wrong, so you would not urge the neighbour on.",
+   "邻居想把坏了的冰箱扔在楼下，你觉得不好，你说：｜扔吧，楼下没有人回收冰箱。": "You think dumping it is wrong, so you would not urge the neighbor on.",
    "朋友把十个箱子放得比自己还高，看起来很危险，你说：｜放心，再放十个也不会倒。": "The pile already looks dangerous. Saying ten more would be fine is the opposite of a warning.",
    "新同事第一次接触这么先进的技术，有点儿担心，你说：｜是该担心，这种技术你学不会。": "A worried new colleague needs calming, not to be told they will never learn it.",
    "经理问你小王工作怎么样，你觉得他电脑水平很高，你说：｜他在写程序方面一点儿经验也没有。": "You think he is very good with computers, so \"no experience at all\" is untrue."
@@ -11382,8 +11382,8 @@
     "why": "With the sound at its loudest, the phone would ring."
    },
    "我给你打了五次你都没接。": {
-    "e": "I rang you five times and you didn't pick up.",
-    "why": "This swaps the people: the other speaker is the one who rang."
+    "e": "I called you five times and you didn't pick up.",
+    "why": "This swaps the people: the other speaker is the one who called."
    },
    "它是我上个月在网上买的。": {
     "e": "I bought it online last month.",
@@ -11445,11 +11445,11 @@
     }
    },
    "姥姥对软件有什么要求？｜不能太复杂｜颜色要漂亮｜声音要大": {
-    "qe": "What does Granny require of the app?",
+    "qe": "What does Grandma require of the app?",
     "why": "She says 别太复杂, so that people her age can use it.",
     "o": {
      "不能太复杂": "It must not be too complicated.",
-     "颜色要漂亮": "The colours must be attractive.",
+     "颜色要漂亮": "The colors must be attractive.",
      "声音要大": "The sound must be loud."
     }
    },
@@ -11475,7 +11475,7 @@
     "qe": "Who was the first user to register?",
     "why": "Grandpa Wang downloads it first and becomes 第一个注册用户.",
     "o": {
-     "姥姥": "Granny",
+     "姥姥": "Grandma",
      "王大爷": "Grandpa Wang",
      "林晓雨": "Lin Xiaoyu"
     }
@@ -11493,7 +11493,7 @@
     "qe": "What do customers think needs upgrading?",
     "why": "One comment says 软件需要升级，姥姥的茶不用.",
     "o": {
-     "姥姥的茶": "Granny's tea",
+     "姥姥的茶": "Grandma's tea",
      "窗边的桌子": "The table by the window",
      "茶馆的软件": "The teahouse's app"
     }
@@ -11514,7 +11514,7 @@
     "why": "我扫你 means \"I'll scan you\", so you hold out your QR code for them to scan.",
     "o": {}
    },
-   "Your favourite video maker has gone quiet. You write:｜快升级吧！｜快更新吧！｜快注册吧！": {
+   "Your favorite video maker has gone quiet. You write:｜快升级吧！｜快更新吧！｜快注册吧！": {
     "qe": "",
     "why": "更新 is to put out something new, like a video. 升级 is to move up a version or level.",
     "o": {
@@ -11526,7 +11526,7 @@
   },
   "s": {
    "朋友的电脑用起来特别慢，他问你是什么原因，你说：｜你的系统是最新的，所以特别慢。": "The newest system would not be the reason a computer is slow. The sentence makes no sense.",
-   "你们公司刚做好一个软件，经理问现在该做什么，你说：｜先让用户收集一下我们的意见吧。": "The company needs the users' opinions, not the other way round.",
+   "你们公司刚做好一个软件，经理问现在该做什么，你说：｜先让用户收集一下我们的意见吧。": "The company needs the users' opinions, not the other way around.",
    "奶奶第一次用手机付钱，不知道接着该做什么，你说：｜现在把您的密码告诉大家就行了。": "A password is typed in privately. Telling everyone would put Grandma's money at risk.",
    "朋友的手机系统很旧，什么软件都打不开，问你怎么办，你说：｜不用管它，旧系统什么软件都能用。": "The old system is the very reason no apps will open."
   },
@@ -11566,7 +11566,7 @@
     "why": "This compares speeds and does not explain the failed connection."
    },
    "我是从火车站直走过来的。": {
-    "e": "I walked here straight from the railway station.",
+    "e": "I walked here straight from the train station.",
     "why": "This says how you came, not how to get there."
    },
    "火车还有五分钟就到站了。": {
@@ -11664,7 +11664,7 @@
     "qe": "Why did the number of people go up?",
     "why": "Grandpa Wang 突然唱起了京剧, and the number soon reaches three thousand.",
     "o": {
-     "姥姥介绍了茶叶": "Granny introduced the tea.",
+     "姥姥介绍了茶叶": "Grandma introduced the tea.",
      "马克跳了起来": "Mark jumped up.",
      "王大爷唱了京剧": "Grandpa Wang sang Peking opera."
     }
@@ -11723,7 +11723,7 @@
   "n": {
    "张老师在网上讲课的同时，还喜欢跟学生互动。昨天她问：“听得见吗？”一个学生留言说：“听不见。”｜张老师上课时从来不跟学生交流。": "She asked \"Can you hear me?\", which is talking with her students.",
    "山上的网络特别慢，发一张照片要半个小时。在等的同时，我躺在草地上看星星，觉得慢一点儿也挺好。｜网络慢，可是他没有不高兴。": "He lay on the grass looking at the stars and found slow rather nice.",
-   "同事们，今晚除非有急事，否则请别给我发消息。我的手机只接收一种消息：足球比赛的结果。｜他今晚很关心足球比赛。": "The only messages he wants tonight are the football results.",
+   "同事们，今晚除非有急事，否则请别给我发消息。我的手机只接收一种消息：足球比赛的结果。｜他今晚很关心足球比赛。": "The only messages he wants tonight are the soccer results.",
    "我和妻子约定，谁先生气谁洗碗。结果现在我们俩天天笑着说话，碗已经三天没人洗了。｜妻子昨天把碗洗了。": "Nobody has washed the dishes for three days."
   }
  },
@@ -11746,11 +11746,11 @@
     "why": "This says who has the phone now, not why it is faster."
    },
    "这条裤子的长度正合适。": {
-    "e": "The length of these trousers is just right.",
-    "why": "裤子 is trousers, but the question is about a skirt."
+    "e": "The length of these pants is just right.",
+    "why": "裤子 is pants, but the question is about a skirt."
    },
    "这条裙子是我妈妈送的。": {
-    "e": "My mum gave me this skirt.",
+    "e": "My mom gave me this skirt.",
     "why": "This says who gave it to you, not what you think of it."
    },
    "昨天开会的资料一共有五十页。": {
@@ -11770,11 +11770,11 @@
     "why": "If the news has reached other countries, 不 is the wrong start."
    },
    "是啊，我明年才高中毕业。": {
-    "e": "Yes, I don't finish secondary school until next year.",
+    "e": "Yes, I don't finish middle school until next year.",
     "why": "If you finish next year, you did not leave years ago."
    },
    "不，我高中毕业快三十年了。": {
-    "e": "No, it's nearly thirty years since I left secondary school.",
+    "e": "No, it's nearly thirty years since I left middle school.",
     "why": "Thirty years is a long time, so the answer should be yes."
    },
    "没有，时间是上个星期决定的。": {
@@ -11850,8 +11850,8 @@
     }
    },
    "姥姥有什么想法？｜马上关门｜让大家自己来看｜再直播一次": {
-    "qe": "What is Granny's idea?",
-    "why": "Granny says 茶好不好，让大家自己来看.",
+    "qe": "What is Grandma's idea?",
+    "why": "Grandma says 茶好不好，让大家自己来看.",
     "o": {
      "马上关门": "To close at once",
      "让大家自己来看": "To let everyone come and see for themselves",
@@ -11897,7 +11897,7 @@
   "h": {
    "你会做四川的牛肉面吗？｜不会，咱们上网搜一下吧。": "上网搜一下: let's search online.",
    "你的旧手机怎么突然变快了？｜我删了两千张旧照片。": "删了两千张旧照片: deleted two thousand old photos.",
-   "这条裙子你觉得怎么样？｜长度合适，就是颜色太深。": "颜色太深: the colour is too dark. The length is right.",
+   "这条裙子你觉得怎么样？｜长度合适，就是颜色太深。": "颜色太深: the color is too dark. The length is right.",
    "昨天开会的资料在哪儿能看到？｜我已经上传到共享文件里了。": "上传到共享文件里了: uploaded to the shared files.",
    "大家都知道你们要结婚了？｜是啊，消息传得太快了。": "消息传得太快了: the news has spread so fast.",
    "你高中毕业已经很多年了吧？｜是啊，可是我还时常梦见考试。": "时常梦见考试: I often dream about exams.",
@@ -11905,7 +11905,7 @@
    "医生刚才跟你说了什么？｜他让我控制喝咖啡的量。": "控制喝咖啡的量: control how much coffee I drink."
   },
   "n": {
-   "请大家把旅行的照片都上传到网上，以便共享。拍得难看的也不要删，我最爱看的就是那些。｜难看的照片应该先删掉。": "He asks people not to delete them: those are his favourites.",
+   "请大家把旅行的照片都上传到网上，以便共享。拍得难看的也不要删，我最爱看的就是那些。｜难看的照片应该先删掉。": "He asks people not to delete them: those are his favorites.",
    "我睡觉前总要浏览一下美食网站，以便第二天学着做。可是看着看着就饿了，只好半夜起来吃方便面。｜他常常在半夜吃东西。": "He gets hungry and ends up eating instant noodles in the night.",
    "我只告诉了姐姐一个人，说我想换工作。到了晚上，这件事已经传到了奶奶那儿，她帮我找了三个新工作。｜姐姐把他的事告诉了别人。": "He told only his sister, yet Grandma knew by evening.",
    "公园今天发布通知：一旦下大雨，周六的音乐会就改到周日。已经买了票的观众，周日可以直接入场。｜周日来的观众要重新买票。": "Anyone with a ticket can go straight in on Sunday."
@@ -11930,7 +11930,7 @@
     "why": "This says it closed, not what made it well known."
    },
    "我事先打电话约好了时间。": {
-    "e": "I rang beforehand and arranged a time.",
+    "e": "I called beforehand and arranged a time.",
     "why": "If you had arranged a time, you would not need to wait."
    },
    "我在楼下只等了三分钟。": {
@@ -11992,7 +11992,7 @@
     "qe": "Who is Grandpa Wang?",
     "why": "He puts on an apron but says 我是邻居.",
     "o": {
-     "茶馆的邻居": "A neighbour of the teahouse",
+     "茶馆的邻居": "A neighbor of the teahouse",
      "茶馆的厨师": "The teahouse's cook",
      "电视台的记者": "A TV journalist"
     }
@@ -12007,7 +12007,7 @@
     }
    },
    "姥姥希望他们怎么做？｜不说难听的话｜不要放到网上｜再检查一次": {
-    "qe": "What does Granny hope they will do?",
+    "qe": "What does Grandma hope they will do?",
     "why": "She tells them to write it clearly and 别说难听的话.",
     "o": {
      "不说难听的话": "Not say anything nasty",
@@ -12028,14 +12028,14 @@
     "qe": "What did the journalist see under the kitchen table?",
     "why": "There is only 半块饼干, and Grandpa Wang says it is his.",
     "o": {
-     "半块饼干": "Half a biscuit",
+     "半块饼干": "Half a cookie",
      "一份报告": "A report",
      "一条领带": "A tie"
     }
    },
    "姥姥觉得茶应当怎么样？｜又香又甜｜干干净净｜越贵越好": {
-    "qe": "What does Granny think tea should be like?",
-    "why": "Granny says tea, like people, should be 干干净净.",
+    "qe": "What does Grandma think tea should be like?",
+    "why": "Grandma says tea, like people, should be 干干净净.",
     "o": {
      "又香又甜": "Fragrant and sweet",
      "干干净净": "Perfectly clean",
@@ -12054,7 +12054,7 @@
     }
    },
    "Fill the gap: 去采访要____打电话约好。｜以前｜从前｜事先": {
-    "qe": "For an interview you must ring ____ to fix a time.",
+    "qe": "For an interview you must call ____ to fix a time.",
     "why": "事先 is \"beforehand\", ahead of one event. 以前 and 从前 mean earlier times in general.",
     "o": {
      "以前": "Before, in the past",
@@ -12074,7 +12074,7 @@
   },
   "s": {
    "孩子在海边玩水，妻子想去车里睡一会儿，你说：｜我也去睡一会儿，孩子自己玩没问题。": "A child in the sea must be watched. Both parents napping would be dangerous.",
-   "同事明天要采访一位作家，想听听你的建议，你说：｜你最好事先让作家读一读你的书。": "The interviewer prepares by reading the writer's books, not the other way round.",
+   "同事明天要采访一位作家，想听听你的建议，你说：｜你最好事先让作家读一读你的书。": "The interviewer prepares by reading the writer's books, not the other way around.",
    "同事不小心弄脏了客人的衣服，却什么都没说，你对他说：｜客人应当马上向你道歉。": "Your colleague dirtied the guest's clothes, so your colleague owes the apology.",
    "朋友想找人照顾孩子，问你王阿姨怎么样，你说：｜她不太可靠，你可以放心。": "\"Not very reliable\" and \"you needn't worry\" do not go together."
   },
@@ -12098,11 +12098,11 @@
  "t11u6": {
   "x": {
    "以前都是我妈妈帮我们打扫。": {
-    "e": "My mum always used to clean for us.",
+    "e": "My mom always used to clean for us.",
     "why": "以前 is the past, but the question asks about the future."
    },
    "当然是在周末不上班的时候。": {
-    "e": "At weekends when we're not at work, of course.",
+    "e": "On weekends when we're not at work, of course.",
     "why": "This says when, but the question asks who."
    },
    "是十二年前在国外发明的。": {
@@ -12174,7 +12174,7 @@
    },
    "王大爷为什么不想要机器人泡茶？｜机器人太贵｜机器人不会用手机｜机器人不会陪他聊天儿": {
     "qe": "Why doesn't Grandpa Wang want a robot to make tea?",
-    "why": "He prefers Granny, because 机器人不会陪我聊天儿.",
+    "why": "He prefers Grandma, because 机器人不会陪我聊天儿.",
     "o": {
      "机器人太贵": "Robots are too expensive.",
      "机器人不会用手机": "Robots can't use a phone.",
@@ -12204,7 +12204,7 @@
     "why": "He admits he wrote the review and says 对不起.",
     "o": {
      "来喝茶": "To drink tea",
-     "来道歉": "To apologise",
+     "来道歉": "To apologize",
      "来找工作": "To look for a job"
     }
    },
@@ -12286,16 +12286,16 @@
     "why": "上周 is last week, but the question asks about this weekend's plans."
    },
    "周末的活动是小王搞的。": {
-    "e": "Xiao Wang organised the weekend activity.",
-    "why": "This says who organised it, not what it is."
+    "e": "Xiao Wang organized the weekend activity.",
+    "why": "This says who organized it, not what it is."
    },
    "请了八十位观众来看节目。": {
-    "e": "They've invited eighty people to come and watch the programme.",
+    "e": "They've invited eighty people to come and watch the program.",
     "why": "These are eighty audience members, not the guest."
    },
    "嘉宾是坐飞机从上海来的。": {
     "e": "The guest came from Shanghai by plane.",
-    "why": "This says how the guest travelled, not who it is."
+    "why": "This says how the guest traveled, not who it is."
    },
    "以学生为主，还有几位老师。": {
     "e": "It's mostly students, plus a few teachers.",
@@ -12303,7 +12303,7 @@
    },
    "晚会上的歌曲都是学生唱的。": {
     "e": "The songs at the party are all sung by students.",
-    "why": "This says who sings, not what is on the programme."
+    "why": "This says who sings, not what is on the program."
    },
    "争取写到一万字左右。": {
     "e": "I'll try to get it to about ten thousand characters.",
@@ -12360,7 +12360,7 @@
     "qe": "Apart from the singer, who else is performing?",
     "why": "Xiaoyu says the other acts are 由邻居们来演.",
     "o": {
-     "邻居们": "The neighbours",
+     "邻居们": "The neighbors",
      "电影演员": "Film actors",
      "大学老师": "University teachers"
     }
@@ -12385,7 +12385,7 @@
    },
    "林晓雨为什么不笑了？｜歌手不能来了｜衣服没有做好｜鼓坏了": {
     "qe": "Why did Lin Xiaoyu stop smiling?",
-    "why": "The phone call tells her the singer is ill and 不能来了.",
+    "why": "The phone call tells her the singer is sick and 不能来了.",
     "o": {
      "歌手不能来了": "The singer couldn't come.",
      "衣服没有做好": "The clothes were not ready.",
@@ -12412,14 +12412,14 @@
    }
   },
   "t": {
-   "Your mum looks at your room and says 你在搞什么？ She is…｜asking about your hobby｜praising your work｜not pleased": {
+   "Your mom looks at your room and says 你在搞什么？ She is…｜asking about your hobby｜praising your work｜not pleased": {
     "qe": "",
     "why": "你在搞什么？ is \"What on earth are you up to?\" It is said in annoyance, never as praise.",
     "o": {}
    },
    "Which one can have a 名称?｜一家公司｜你姐姐｜你的老师": {
     "qe": "",
-    "why": "名称 is the name of a thing or an organisation. A person has a 名字.",
+    "why": "名称 is the name of a thing or an organization. A person has a 名字.",
     "o": {
      "一家公司": "A company",
      "你姐姐": "Your older sister",
@@ -12453,7 +12453,7 @@
    "你这幅画跟以前的不太一样。｜对，我想试试新的风格。": "想试试新的风格: I want to try a new style."
   },
   "n": {
-   "我们小区娱乐活动众多，唱歌、跳舞、打球，什么都有。可是我爷爷最大的爱好是坐在门口看别人停车。｜爷爷最喜欢的活动是跳舞。": "His favourite hobby is sitting by the gate watching people park.",
+   "我们小区娱乐活动众多，唱歌、跳舞、打球，什么都有。可是我爷爷最大的爱好是坐在门口看别人停车。｜爷爷最喜欢的活动是跳舞。": "His favorite hobby is sitting by the gate watching people park.",
    "通知：公司周五要搞一个晚会，节目以唱歌为主。老板最后一个唱，请大家不要提前离开。｜老板也会在晚会上唱歌。": "The notice says the boss will sing last.",
    "小林花了三年时间，为女朋友创作了一首动人的歌。歌写完的时候，她已经是他女儿的妈妈了。｜小林现在已经当爸爸了。": "By the time the song was done, she was the mother of his daughter.",
    "姐姐喜欢画动物，可是她画的老虎怎么看都像猫。老师笑着说：“没关系，这就是你的风格。”｜老师批评姐姐画得不好。": "The teacher smiled and called it her style."
@@ -12514,34 +12514,34 @@
     "why": "This says where an exhibition is, not what exhibitions there are."
    },
    "有一本关于旧手机的新书。": {
-    "e": "There's a new book about old mobile phones.",
+    "e": "There's a new book about old cell phones.",
     "why": "书 is a book, but the question asks about exhibitions."
    },
    "美术课，他最不喜欢画画儿。": {
     "e": "Art. He dislikes drawing more than anything.",
-    "why": "If he hates drawing, art would not be his favourite."
+    "why": "If he hates drawing, art would not be his favorite."
    },
    "他的美术老师最喜欢他。": {
     "e": "His art teacher likes him best.",
-    "why": "This is about whom the teacher likes, not his favourite lesson."
+    "why": "This is about whom the teacher likes, not his favorite lesson."
    }
   },
   "q": {
    "谁设计了姥姥的演出服装？｜王大爷｜姥姥自己｜林晓雨": {
-    "qe": "Who designed Granny's costume for the show?",
-    "why": "Xiaoyu tells Granny 我给您设计了一套中国式的服装.",
+    "qe": "Who designed Grandma's costume for the show?",
+    "why": "Xiaoyu tells Grandma 我给您设计了一套中国式的服装.",
     "o": {
      "王大爷": "Grandpa Wang",
-     "姥姥自己": "Granny herself",
+     "姥姥自己": "Grandma herself",
      "林晓雨": "Lin Xiaoyu"
     }
    },
    "姥姥觉得那套衣服怎么样？｜样式太旧｜颜色太大胆｜价格太贵": {
-    "qe": "What does Granny think of the outfit?",
-    "why": "It is red, and Granny says 这颜色太大胆了吧.",
+    "qe": "What does Grandma think of the outfit?",
+    "why": "It is red, and Grandma says 这颜色太大胆了吧.",
     "o": {
      "样式太旧": "The style is too old-fashioned.",
-     "颜色太大胆": "The colour is too bold.",
+     "颜色太大胆": "The color is too bold.",
      "价格太贵": "The price is too high."
     }
    },
@@ -12556,19 +12556,19 @@
    },
    "马克说的那张画有什么特别？｜天是绿色的｜画得特别大｜没有颜色": {
     "qe": "What is special about the picture Mark mentions?",
-    "why": "Mark says its colours are unusual because 天是绿色的.",
+    "why": "Mark says its colors are unusual because 天是绿色的.",
     "o": {
      "天是绿色的": "The sky is green.",
      "画得特别大": "It is especially big.",
-     "没有颜色": "It has no colour."
+     "没有颜色": "It has no color."
     }
    },
    "马克的歌写的是什么？｜一位生病的歌手｜一家大剧院｜一个外国学生和一条胡同": {
     "qe": "What is Mark's song about?",
     "why": "The story says it is about 一个外国学生和一条胡同.",
     "o": {
-     "一位生病的歌手": "A singer who is ill",
-     "一家大剧院": "A big theatre",
+     "一位生病的歌手": "A singer who is sick",
+     "一家大剧院": "A big theater",
      "一个外国学生和一条胡同": "A foreign student and a hutong"
     }
    },
@@ -12583,7 +12583,7 @@
    },
    "要是马克唱错了，大家会怎么做？｜请别的歌手来｜跟着他错｜让他重新写": {
     "qe": "If Mark sings it wrong, what will everyone do?",
-    "why": "Granny says 你唱错了，我们就跟着你错.",
+    "why": "Grandma says 你唱错了，我们就跟着你错.",
     "o": {
      "请别的歌手来": "Invite another singer",
      "跟着他错": "Go wrong along with him",
@@ -12594,7 +12594,7 @@
   "t": {
    "A waiter calls out 欢迎光临. You…｜shout 光临 back｜just nod or smile｜say 不客气": {
     "qe": "",
-    "why": "光临 honours the guest's arrival, so only the host says it. The guest simply nods or smiles.",
+    "why": "光临 honors the guest's arrival, so only the host says it. The guest simply nods or smiles.",
     "o": {}
    },
    "Fill the gap: 爸爸____了一件新衬衫。｜打扮｜样式｜穿": {
@@ -12610,9 +12610,9 @@
     "qe": "",
     "why": "彩色 is the word that goes before a noun: 彩色照片. 颜色 and 色彩 are nouns and cannot do this.",
     "o": {
-     "彩色照片": "A colour photo",
-     "颜色照片": "(wrong: 颜色 is a noun, \"colour\")",
-     "色彩照片": "(wrong: 色彩 is a noun, \"colouring\")"
+     "彩色照片": "A color photo",
+     "颜色照片": "(wrong: 颜色 is a noun, \"color\")",
+     "色彩照片": "(wrong: 色彩 is a noun, \"coloring\")"
     }
    }
   },
@@ -12629,7 +12629,7 @@
    "你奶奶家的家具是什么样的？｜都是中国式的老家具。": "中国式的老家具: old Chinese-style furniture.",
    "展出的这幅画是什么时候画的？｜应该是画于十八世纪。": "画于十八世纪: painted in the eighteenth century.",
    "你天天给大家做饭，不累吗？｜不累，这是我的乐趣。": "这是我的乐趣: it is my pleasure.",
-   "图书馆最近有什么展览？｜有一个关于旧手机的展览。": "关于旧手机的展览: an exhibition about old mobile phones.",
+   "图书馆最近有什么展览？｜有一个关于旧手机的展览。": "关于旧手机的展览: an exhibition about old cell phones.",
    "你儿子最喜欢上什么课？｜美术课，他一画就是半天。": "他一画就是半天: once he starts drawing he goes on for hours."
   },
   "n": {
@@ -12690,7 +12690,7 @@
     "why": "This says who will be in the photo, not where."
    },
    "奶奶教会了我用手机。": {
-    "e": "My grandma taught me to use a mobile phone.",
+    "e": "My grandma taught me to use a cell phone.",
     "why": "Here Grandma did the teaching, so it is her achievement."
    },
    "我觉得奶奶的成就最大。": {
@@ -12727,16 +12727,16 @@
    },
    "那张合影是什么时候拍的？｜茶馆开业那天｜周明离开那天｜姥姥生日那天": {
     "qe": "When was the group photo taken?",
-    "why": "Granny says it was 开业第一天, outside the teahouse.",
+    "why": "Grandma says it was 开业第一天, outside the teahouse.",
     "o": {
      "茶馆开业那天": "The day the teahouse opened",
      "周明离开那天": "The day Zhou Ming left",
-     "姥姥生日那天": "Granny's birthday"
+     "姥姥生日那天": "Grandma's birthday"
     }
    },
    "周明那天为什么紧张？｜不喜欢拍照｜杯子不够用｜怕没有客人": {
     "qe": "Why was Zhou Ming nervous that day?",
-    "why": "Granny says he kept hold of his teacup, 怕没有客人.",
+    "why": "Grandma says he kept hold of his teacup, 怕没有客人.",
     "o": {
      "不喜欢拍照": "He did not like having his photo taken.",
      "杯子不够用": "There were not enough cups.",
@@ -12744,7 +12744,7 @@
     }
    },
    "导演为什么说姥姥比熊猫难拍？｜她总是躲着镜头｜她喜欢吃竹子｜她走得很慢": {
-    "qe": "Why does the director say Granny is harder to film than a panda?",
+    "qe": "Why does the director say Grandma is harder to film than a panda?",
     "why": "She has 躲了五天镜头, moving away whenever the camera comes near.",
     "o": {
      "她总是躲着镜头": "She keeps hiding from the camera.",
@@ -12790,7 +12790,7 @@
      "人物": "Character"
     }
    },
-   "Why do people say 茄子 in photos?｜The sound makes you smile｜Aubergines bring luck｜Everyone is hungry": {
+   "Why do people say 茄子 in photos?｜The sound makes you smile｜Eggplants bring luck｜Everyone is hungry": {
     "qe": "",
     "why": "Saying 茄子 (qiézi) pulls the mouth wide, like \"cheese\" in English.",
     "o": {}
@@ -12809,7 +12809,7 @@
    "昨晚的新电影你喜欢吗？｜画面很美，可是故事没意思。": "故事没意思: the story was dull. The pictures were beautiful.",
    "你看相册怎么看哭了？｜翻着翻着，突然想奶奶了。": "突然想奶奶了: suddenly missed Grandma. 想 here is to miss someone.",
    "毕业那天咱们在哪儿合影？｜就在图书馆前面的草地上吧。": "图书馆前面的草地上: on the grass in front of the library.",
-   "你觉得自己最大的成就是什么？｜我教会了奶奶用手机。": "教会了奶奶用手机: taught Grandma to use a mobile phone.",
+   "你觉得自己最大的成就是什么？｜我教会了奶奶用手机。": "教会了奶奶用手机: taught Grandma to use a cell phone.",
    "你也听说他们要结婚了？｜对，消息早就在网上传播开了。": "在网上传播开了: it has spread online."
   },
   "n": {
@@ -12838,8 +12838,8 @@
     "why": "得过 says he has won one, then the rest says never."
    },
    "都说那家电影院的座位舒服。": {
-    "e": "They all say the seats in that cinema are comfortable.",
-    "why": "This is about the cinema's seats, not the film."
+    "e": "They all say the seats in that movie theater are comfortable.",
+    "why": "This is about the movie theater's seats, not the film."
    },
    "那部影片是两位明星演的。": {
     "e": "Two stars acted in that film.",
@@ -12924,8 +12924,8 @@
     }
    },
    "姥姥觉得周明怎么样？｜他演电影很出色｜没有他就没有茶馆｜他的武术很好": {
-    "qe": "What does Granny think of Zhou Ming?",
-    "why": "Granny says 没有他，就没有这家茶馆.",
+    "qe": "What does Grandma think of Zhou Ming?",
+    "why": "Grandma says 没有他，就没有这家茶馆.",
     "o": {
      "他演电影很出色": "He was an outstanding film actor.",
      "没有他就没有茶馆": "Without him there would be no teahouse.",
@@ -12942,7 +12942,7 @@
     }
    },
    "姥姥最后为什么同意了？｜她想当明星｜导演给了她钱｜也许周明会看到": {
-    "qe": "Why did Granny agree in the end?",
+    "qe": "Why did Grandma agree in the end?",
     "why": "She says 也许有一天，他也会看到.",
     "o": {
      "她想当明星": "She wanted to be a star.",
@@ -13038,7 +13038,7 @@
     "why": "不去了 says no, then the rest says you will go anyway."
    },
    "这次的冠军跳了一米九。": {
-    "e": "This year's champion jumped one metre ninety.",
+    "e": "This year's champion jumped one meter ninety.",
     "why": "This gives the height, not who won."
    },
    "十六个选手参加了这次跳高。": {
@@ -13089,7 +13089,7 @@
     "qe": "Which event is Xiaoli in?",
     "why": "Xiaoli says 八百米; Xiaogang is doing the two jumps.",
     "o": {
-     "八百米": "The 800 metres",
+     "八百米": "The 800 meters",
      "跳高": "The high jump",
      "跳远": "The long jump"
     }
@@ -13158,7 +13158,7 @@
   },
   "s": {
    "对方已经进了三个球，你是队长，要提醒队员，你说：｜守好球门，让他们再进三个球！": "A captain does not tell the team to let in three more goals.",
-   "朋友觉得裁判的决定不对，气得想跑过去找他，你说：｜别生气，裁判也得听你的。": "Players follow the referee, not the other way round.",
+   "朋友觉得裁判的决定不对，气得想跑过去找他，你说：｜别生气，裁判也得听你的。": "Players follow the referee, not the other way around.",
    "你的学生第一次参加比赛，紧张得不敢出去，你说：｜是该怕，赛场上没有人会给你加油。": "A nervous student needs courage. This would frighten them more.",
    "朋友参加跑步比赛，得了最后一名，很难过，你说：｜跑得这么慢，还不如不参加呢。": "Your friend is already feeling down, and this mocks them."
   },
@@ -13176,7 +13176,7 @@
    "比赛眼看就要结束了，小李突然冲过去，一脚把球踢进了球门。大家都不说话了，因为那是我们自己的球门。｜小李帮自己的球队得了一分。": "He kicked it into his own team's goal, which gives the point to the other side.",
    "昨晚的比赛太激烈了，爸爸激动得从沙发上跳起来，把茶杯都打坏了。妈妈说，下次他得站在门外看。｜爸爸看比赛的时候弄坏了杯子。": "He jumped up from the sofa and broke his teacup.",
    "跳远比赛的时候，一只小狗突然跑进赛场，跳得比所有选手都远。大家都说，它才是真正的冠军。｜那只小狗跳得最远。": "It jumped further than all the competitors.",
-   "弟弟说，再累也要跑完一万米。他在跑道上跑了八百米就坐下来说：“我先休息一下，明天接着跑。”｜弟弟今天跑完了一万米。": "He sat down after eight hundred metres."
+   "弟弟说，再累也要跑完一万米。他在跑道上跑了八百米就坐下来说：“我先休息一下，明天接着跑。”｜弟弟今天跑完了一万米。": "He sat down after eight hundred meters."
   }
  },
  "t12u6": {
@@ -13186,7 +13186,7 @@
     "why": "This says what the play is about, not who acted best."
    },
    "我妈妈觉得那场戏演得最好。": {
-    "e": "My mum thinks that play had the best acting.",
+    "e": "My mom thinks that play had the best acting.",
     "why": "This praises the whole play and names no actor in it."
    },
    "京剧也好，电影也好，票都不便宜。": {
@@ -13280,11 +13280,11 @@
     "o": {
      "演出开始前": "Before the show started",
      "马克唱歌时": "When Mark was singing",
-     "姥姥演讲以后": "After Granny's speech"
+     "姥姥演讲以后": "After Grandma's speech"
     }
    },
    "停电以后，小剧场为什么又亮了？｜陈浩买了新的灯｜星星出来了｜大家打开了手机的灯": {
-    "qe": "After the power cut, why did the little theatre light up again?",
+    "qe": "After the power cut, why did the little theater light up again?",
     "why": "Chen Hao and then the customers hold up their phones, 像星星一样.",
     "o": {
      "陈浩买了新的灯": "Chen Hao bought new lights.",
@@ -13296,13 +13296,13 @@
     "qe": "Who was the first to stand up and clap?",
     "why": "The story says 姥姥第一个站起来鼓掌.",
     "o": {
-     "姥姥": "Granny",
+     "姥姥": "Grandma",
      "王大爷": "Grandpa Wang",
      "陈浩": "Chen Hao"
     }
    },
    "姥姥为什么谢谢大家？｜大家给了她礼物｜灯灭了，也没有人走｜大家唱得很好": {
-    "qe": "Why does Granny thank everyone?",
+    "qe": "Why does Grandma thank everyone?",
     "why": "She says 灯灭了，没有一个人走, and then thanks them.",
     "o": {
      "大家给了她礼物": "They gave her presents.",
@@ -13312,7 +13312,7 @@
    }
   },
   "t": {
-   "Your friend asks the boss for a holiday and reports 没戏. So…｜the holiday is on｜there is no chance｜they are at the theatre": {
+   "Your friend asks the boss for a holiday and reports 没戏. So…｜the holiday is on｜there is no chance｜they are at the theater": {
     "qe": "",
     "why": "没戏 (\"no show\") means there is no hope of it. The opposite is 有戏.",
     "o": {}
@@ -13328,10 +13328,10 @@
    },
    "Which one goes with 一阵?｜一阵舞台｜一阵剧场｜一阵掌声": {
     "qe": "",
-    "why": "一阵 counts a short burst of something that comes and goes: applause, wind, rain. A stage or a theatre is not a burst.",
+    "why": "一阵 counts a short burst of something that comes and goes: applause, wind, rain. A stage or a theater is not a burst.",
     "o": {
      "一阵舞台": "(wrong: a stage is not a burst)",
-     "一阵剧场": "(wrong: a theatre is not a burst)",
+     "一阵剧场": "(wrong: a theater is not a burst)",
      "一阵掌声": "A burst of applause"
     }
    }
@@ -13356,14 +13356,14 @@
    "爸爸第一次陪妈妈看舞蹈表演，灯一关，他就睡着了。结束以后他对妈妈说：“太美了，像做梦一样。”｜爸爸认真地看完了表演。": "He fell asleep as soon as the lights went down.",
    "剧场通知：今晚的戏七点半开始。大人也好，孩子也好，都要买票。演出开始后十分钟以内，还可以进场。｜晚到五分钟的观众还能进去。": "You may still enter within ten minutes of the start.",
    "校长的演讲刚结束，下面就响起了一阵掌声。校长高兴得又讲了半个小时。这次讲完，没有人敢鼓掌了。｜校长第二次讲完时没有掌声。": "The second time, no one dared to clap.",
-   "昨晚一阵大风把我的袜子吹到了楼下。今天邻居把袜子送了回来，还洗得干干净净。真是完美的邻居！｜他的袜子找不到了。": "The neighbour brought them back, washed."
+   "昨晚一阵大风把我的袜子吹到了楼下。今天邻居把袜子送了回来，还洗得干干净净。真是完美的邻居！｜他的袜子找不到了。": "The neighbor brought them back, washed."
   }
  },
  "t13u1": {
   "x": {
    "我最喜欢的高中同学姓李。": {
-    "e": "My favourite classmate at secondary school had the surname Li.",
-    "why": "This names a favourite classmate, not a teacher whose class you liked."
+    "e": "My favorite classmate at middle school had the surname Li.",
+    "why": "This names a favorite classmate, not a teacher whose class you liked."
    },
    "李老师最喜欢上我们班的课。": {
     "e": "Teacher Li liked teaching our class best.",
@@ -13378,11 +13378,11 @@
     "why": "This gives the price of noodles, not what people usually eat."
    },
    "最深的地方差不多有二十米。": {
-    "e": "It's about twenty metres at its deepest point.",
+    "e": "It's about twenty meters at its deepest point.",
     "why": "最深 is about depth, but the question asks about width."
    },
    "这条河差不多有两百公里长。": {
-    "e": "This river is about two hundred kilometres long.",
+    "e": "This river is about two hundred kilometers long.",
     "why": "This gives the river's length, not its width."
    },
    "我最喜欢沙漠里的晚上。": {
@@ -13418,12 +13418,12 @@
     "why": "This is a tip for cooking fish, not this shop's duck."
    },
    "它是上个月从邻居家买的。": {
-    "e": "It was bought from the neighbour's last month.",
+    "e": "It was bought from the neighbor's last month.",
     "why": "This says where the pig came from, not where it has gone."
    },
    "邻居家的猪跑到我们家来了。": {
-    "e": "The neighbour's pig has run over to our place.",
-    "why": "This is about the neighbour's pig, not Granny's."
+    "e": "The neighbor's pig has run over to our place.",
+    "why": "This is about the neighbor's pig, not Grandma's."
    }
   },
   "q": {
@@ -13438,16 +13438,16 @@
    },
    "关于茶山，下面哪个是对的？｜在湖的旁边｜高度不到两千米｜面积比云南大": {
     "qe": "Which of these is true of the tea mountain?",
-    "why": "She says 不到两千米, which means under two thousand metres.",
+    "why": "She says 不到两千米, which means under two thousand meters.",
     "o": {
      "在湖的旁边": "It is beside the lake",
-     "高度不到两千米": "It is less than two thousand metres high",
+     "高度不到两千米": "It is less than two thousand meters high",
      "面积比云南大": "It covers a larger area than Yunnan"
     }
    },
    "他们先看什么动物？｜大象｜兔子｜猴子": {
     "qe": "Which animal do they see first?",
-    "why": "The boy asks about elephants, but Mum says 先看猴子吧, monkeys first.",
+    "why": "The boy asks about elephants, but Mom says 先看猴子吧, monkeys first.",
     "o": {
      "大象": "Elephants",
      "兔子": "Rabbits",
@@ -13455,8 +13455,8 @@
     }
    },
    "妈妈为什么现在不想养兔子？｜兔子会咬人｜家里太小｜孩子不喜欢": {
-    "qe": "Why doesn't Mum want to keep a rabbit now?",
-    "why": "Mum says 咱们家太小 and puts it off until after they move.",
+    "qe": "Why doesn't Mom want to keep a rabbit now?",
+    "why": "Mom says 咱们家太小 and puts it off until after they move.",
     "o": {
      "兔子会咬人": "Rabbits bite",
      "家里太小": "Their home is too small",
@@ -13520,21 +13520,21 @@
    "朋友想去湖里游泳，可是你们都是第一次来，你说：｜这个湖我每天都来游，一点儿也不深。": "It is the first time either of you has been here, so this is untrue and could put your friend in danger.",
    "朋友坐了两天船，觉得很难受，问你还要坐多久，你说：｜快到了，咱们离陆地越来越远了。": "If land were getting further away, the ship would not be nearly there.",
    "你和朋友在树林里散步，突然看见前面有一条蛇，你说：｜快往前走，离它越近越安全。": "Getting closer to a snake is more dangerous, not safer.",
-   "你带孩子去看鸟，孩子问为什么有的鸟不会飞，你说：｜它们的翅膀太大，身体又太轻。": "Big wings and a light body would help a bird fly. Birds that cannot fly have it the other way round."
+   "你带孩子去看鸟，孩子问为什么有的鸟不会飞，你说：｜它们的翅膀太大，身体又太轻。": "Big wings and a light body would help a bird fly. Birds that cannot fly have it the other way around."
   },
   "h": {
    "你上高中的时候最喜欢谁的课？｜我最喜欢李老师的地理课。": "李老师的地理课: Teacher Li's geography class.",
    "你们家乡的人平时都吃什么？｜我们山区的人以面条儿为主。": "以面条儿为主: they eat mainly noodles.",
-   "这条河流的宽度大概是多少？｜最宽的地方差不多有两百米。": "差不多有两百米: about two hundred metres.",
+   "这条河流的宽度大概是多少？｜最宽的地方差不多有两百米。": "差不多有两百米: about two hundred meters.",
    "去沙漠里旅行，你最怕什么？｜我最怕带的水不够喝。": "最怕带的水不够喝: most afraid of not bringing enough water.",
    "我能过去跟那只猴子拍照吗？｜不行，一旦靠近，它就会拿走你的手机。": "它就会拿走你的手机: it will take your phone.",
    "动物园的那头大象怎么不吃东西？｜大象牙疼，什么都不想吃。": "大象牙疼: the elephant has toothache.",
    "这家店的鸭子怎么做得这么香？｜师傅在里面放了一点儿啤酒。": "放了一点儿啤酒: put a little beer in it.",
-   "奶奶，您养的那头猪去哪儿了？｜它跑到邻居家吃菜去了。": "跑到邻居家吃菜去了: run off to the neighbour's to eat the vegetables."
+   "奶奶，您养的那头猪去哪儿了？｜它跑到邻居家吃菜去了。": "跑到邻居家吃菜去了: run off to the neighbor's to eat the vegetables."
   },
   "n": {
    "地理课上，老师让我们画家乡的地图。我把湖的面积画得比城市还大，同学们都笑了。｜在我画的地图上，城市比湖大。": "He drew the lake even bigger than the city.",
-   "各位游客，今天山上风很大，高度超过一千米的地方暂时不能去，请大家在山下游玩。｜因为天气，今天游客爬不到山顶。": "It is very windy, and everything above 1,000 metres is closed.",
+   "各位游客，今天山上风很大，高度超过一千米的地方暂时不能去，请大家在山下游玩。｜因为天气，今天游客爬不到山顶。": "It is very windy, and everything above 1,000 meters is closed.",
    "女儿的兔子不见了，全家人找了一个上午。最后，我在沙发后面看见了一条白色的小尾巴。｜兔子其实一直在家里。": "It was behind the sofa the whole time.",
    "公园通知：我们这里鸟的种类很多，欢迎大家来拍照。不过，请不要靠近它们，也不要给它们吃的。｜游客可以给公园里的鸟带点儿面包吃。": "The notice asks visitors not to feed the birds."
   }
@@ -13542,7 +13542,7 @@
  "t13u2": {
   "x": {
    "因为妈妈把玫瑰都送人了。": {
-    "e": "Because Mum gave all the roses away.",
+    "e": "Because Mom gave all the roses away.",
     "why": "With the roses gone, there would be nothing to attract the butterflies."
    },
    "蝴蝶是上个星期才飞来的。": {
@@ -13562,7 +13562,7 @@
     "why": "This describes the flowers, not the people buying them."
    },
    "他们大多是周末下午来的。": {
-    "e": "They mostly come at weekends in the afternoon.",
+    "e": "They mostly come on weekends in the afternoon.",
     "why": "This says when they come, not what sort of people they are."
    },
    "它在外面抱着竹子玩呢。": {
@@ -13636,7 +13636,7 @@
    },
    "农民为什么不用机器采茶？｜机器太贵｜机器容易弄坏叶子｜机器太慢": {
     "qe": "Why doesn't the farmer pick tea by machine?",
-    "why": "He says machines save labour but 容易弄坏叶子, easily damage the leaves.",
+    "why": "He says machines save labor but 容易弄坏叶子, easily damage the leaves.",
     "o": {
      "机器太贵": "Machines are too expensive",
      "机器容易弄坏叶子": "Machines easily damage the leaves",
@@ -13700,10 +13700,10 @@
    "你的小女儿掉了一颗牙，难过得哭了起来，你说：｜别哭了，这颗牙以后不会再长了。": "A child's lost tooth does grow back, and this would frighten her more.",
    "有个小朋友在公园里用力拉一棵小树，你说：｜咱们要爱护树木，你再用力一点儿。": "Pulling harder is the opposite of taking care of the tree.",
    "朋友的花快要死了，他说自己每天都给花加五次水，你说：｜五次太少了，你应该再多加几次。": "Five times a day is already far too much water. That is what is killing it.",
-   "你想在农村租一块土地种西瓜，妈妈担心你不会种，你说：｜放心吧，我从来没种过西瓜。": "Never having grown them is exactly what worries Mum."
+   "你想在农村租一块土地种西瓜，妈妈担心你不会种，你说：｜放心吧，我从来没种过西瓜。": "Never having grown them is exactly what worries Mom."
   },
   "h": {
-   "你家院子里怎么有这么多蝴蝶？｜因为妈妈种了许多玫瑰。": "妈妈种了许多玫瑰: Mum planted lots of roses.",
+   "你家院子里怎么有这么多蝴蝶？｜因为妈妈种了许多玫瑰。": "妈妈种了许多玫瑰: Mom planted lots of roses.",
    "服务员，这盘菜里有一条虫子！｜真抱歉，我马上给您换一盘。": "马上给您换一盘: I will change it for a new plate at once.",
    "来这儿买花的都是什么人？｜大多是准备去约会的男生。": "准备去约会的男生: boys about to go on a date.",
    "动物园的大熊猫怎么还不出来？｜它在屋里抱着竹子睡觉呢。": "抱着竹子睡觉呢: asleep, hugging its bamboo. It is not eating it.",
@@ -13713,10 +13713,10 @@
    "把这些书搬到五楼，需要多少人力？｜三个年轻的小伙子就够了。": "三个年轻的小伙子就够了: three young lads will be enough."
   },
   "n": {
-   "儿子最近爱上了昆虫，昨天带了五只回家。我妻子一看见，就跑到邻居家去了。｜妻子也很喜欢儿子带回来的昆虫。": "She ran off to the neighbour's the moment she saw them.",
+   "儿子最近爱上了昆虫，昨天带了五只回家。我妻子一看见，就跑到邻居家去了。｜妻子也很喜欢儿子带回来的昆虫。": "She ran off to the neighbor's the moment she saw them.",
    "办公室窗外种着竹子，大多数同事都觉得很好看。只有老王不高兴，他说屋里的阳光变少了。｜喜欢竹子的同事比不喜欢的多。": "Most colleagues like it. Only Lao Wang is unhappy.",
    "班级通知：这周五我们去农村，了解粮食是怎么种植的。请大家穿旧鞋，午饭由学校准备。｜学生需要自己带午饭。": "Lunch is provided by the school.",
-   "随着天气变暖和，我种的西红柿生长得特别快。可惜昨天我忘了关门，邻居家的鸡进来全吃了。｜我的西红柿一个也没剩下。": "The neighbour's chickens ate the lot."
+   "随着天气变暖和，我种的西红柿生长得特别快。可惜昨天我忘了关门，邻居家的鸡进来全吃了。｜我的西红柿一个也没剩下。": "The neighbor's chickens ate the lot."
   }
  },
  "t13u3": {
@@ -13770,11 +13770,11 @@
     "why": "This says how the leg was hurt, not how it is recovering."
    },
    "刚才地震了，地铁一分钟都没停。": {
-    "e": "There was an earthquake just now, but the underground didn't stop for even a minute.",
+    "e": "There was an earthquake just now, but the subway didn't stop for even a minute.",
     "why": "This says the train never stopped, but it has stopped."
    },
    "地铁是工作人员昨天检查的。": {
-    "e": "The staff inspected the underground yesterday.",
+    "e": "The staff inspected the subway yesterday.",
     "why": "This is about yesterday's inspection, not the cause of today's stop."
    },
    "昨晚没下雨，地面一直是干的。": {
@@ -13806,12 +13806,12 @@
     }
    },
    "地震时为什么不能坐电梯？｜电梯可能会停｜电梯太慢｜电梯里人太多": {
-    "qe": "Why can't you take the lift in an earthquake?",
-    "why": "The teacher says 电梯可能突然停下来, the lift may suddenly stop.",
+    "qe": "Why can't you take the elevator in an earthquake?",
+    "why": "The teacher says 电梯可能突然停下来, the elevator may suddenly stop.",
     "o": {
-     "电梯可能会停": "The lift may stop",
-     "电梯太慢": "The lift is too slow",
-     "电梯里人太多": "There are too many people in the lift"
+     "电梯可能会停": "The elevator may stop",
+     "电梯太慢": "The elevator is too slow",
+     "电梯里人太多": "There are too many people in the elevator"
     }
    },
    "地面不动以后，学生应该怎么做？｜坐电梯上楼｜继续躲在桌子底下｜走楼梯出去": {
@@ -13863,7 +13863,7 @@
    },
    "为了 ___ 堵车，我六点就出门了。｜避免｜造成｜恢复": {
     "qe": "To ____ the traffic jam, I left at six.",
-    "why": "避免 is to avoid something by going round it. 造成 is to cause and 恢复 is to recover.",
+    "why": "避免 is to avoid something by going around it. 造成 is to cause and 恢复 is to recover.",
     "o": {
      "避免": "Avoid",
      "造成": "Cause",
@@ -13898,7 +13898,7 @@
   },
   "n": {
    "大家好，现在播放天气预报。今后三天北方没有降水，气温会继续上升，周日能达到二十五度。｜北方这几天不会下雨。": "The forecast says no rain in the north for the next three days.",
-   "来南方以前，我以为这里的冬天很温暖。没想到屋子里比外面还冷，我每天都穿着毛衣睡觉。｜我的房间里十分暖和。": "It is colder indoors than out, and he sleeps in a jumper.",
+   "来南方以前，我以为这里的冬天很温暖。没想到屋子里比外面还冷，我每天都穿着毛衣睡觉。｜我的房间里十分暖和。": "It is colder indoors than out, and he sleeps in a sweater.",
    "昨晚停电，导致冰箱停了几个小时。为了不浪费，我们一家人迅速吃完了所有的冰激凌。｜冰激凌坏了，我们都扔了。": "They ate it all quickly so that nothing would be wasted.",
    "学校通知：最近感冒的人很多，为了防止更多学生生病，每节课下课以后，教室都要开窗。｜开窗是为了学生的健康。": "The windows are opened to stop more students falling ill."
   }
@@ -14052,11 +14052,11 @@
    },
    "What is the opposite of 浅绿色?｜深绿色｜重绿色｜高绿色": {
     "qe": "",
-    "why": "Colours are 浅 (light) or 深 (dark): 浅绿色, 深绿色.",
+    "why": "Colors are 浅 (light) or 深 (dark): 浅绿色, 深绿色.",
     "o": {
      "深绿色": "Dark green",
      "重绿色": "(wrong: 重 is not used for this)",
-     "高绿色": "(wrong: 高 is not used for colours)"
+     "高绿色": "(wrong: 高 is not used for colors)"
     }
    }
   },
@@ -14220,7 +14220,7 @@
     "qe": "Noise is harmful ____ the body.",
     "why": "The pattern is 对…有害: harmful to something.",
     "o": {
-     "对": "To (towards)",
+     "对": "To (toward)",
      "把": "(marks the thing acted on)",
      "被": "(marks the passive)"
     }
@@ -14314,15 +14314,15 @@
     "why": "Kilos measure weight, not thickness."
    },
    "差不多有两米长，能做桌子。": {
-    "e": "About two metres long; it could make a table.",
+    "e": "About two meters long; it could make a table.",
     "why": "This gives the length, not the thickness."
    },
    "好啊，我一到周末就不想出门。": {
-    "e": "OK, I never want to go out at weekends.",
+    "e": "OK, I never want to go out on weekends.",
     "why": "This agrees to go, then says you don't want to go out."
    },
    "不去了，我最喜欢逛商场了。": {
-    "e": "I'm not going; I love going round the shops more than anything.",
+    "e": "I'm not going; I love going around the shops more than anything.",
     "why": "Loving the shops is no reason to stay at home."
    },
    "我是三年前开始工作的。": {
@@ -14436,7 +14436,7 @@
    "听说你当了研究生，你研究什么？｜我研究海洋里的小生物。": "研究海洋里的小生物: studies small creatures in the ocean.",
    "他以前讨厌做饭，现在怎么转变了？｜因为他交了一个女朋友。": "他交了一个女朋友: he has got a girlfriend.",
    "奇怪，我的鼠标怎么不动了？｜你手里拿的是我的手机！": "你手里拿的是我的手机: that is my phone in your hand.",
-   "这块木头的厚度是多少？｜差不多有五厘米，能做椅子。": "差不多有五厘米: about five centimetres.",
+   "这块木头的厚度是多少？｜差不多有五厘米，能做椅子。": "差不多有五厘米: about five centimeters.",
    "这个周末咱们去商场逛逛吧？｜与其去逛商场，不如在家睡觉。": "与其…不如在家睡觉: rather than the shops, better to sleep at home.",
    "你是怎么平衡工作和生活的？｜我从来不把工作带回家。": "从来不把工作带回家: never takes work home."
   },
@@ -14450,7 +14450,7 @@
  "t14u1": {
   "x": {
    "外卖是十二点半送到的。": {
-    "e": "The takeaway was delivered at half past twelve.",
+    "e": "The takeout was delivered at half past twelve.",
     "why": "This says when it arrived, not where it was put."
    },
    "我是在小区门口那家店买的。": {
@@ -14535,7 +14535,7 @@
    },
    "志愿者大部分是什么人？｜学生｜退休老人｜公司经理": {
     "qe": "Who are most of the volunteers?",
-    "why": "The organiser says 大部分是学生; the retired people are 其余的, the rest.",
+    "why": "The organizer says 大部分是学生; the retired people are 其余的, the rest.",
     "o": {
      "学生": "Students",
      "退休老人": "Retired older people",
@@ -14544,11 +14544,11 @@
    },
    "小王这周末要做什么？｜照顾老人｜参加考试｜宣传垃圾分类": {
     "qe": "What will Xiao Wang do this weekend?",
-    "why": "The organiser asks him to go and promote 垃圾分类, sorting rubbish.",
+    "why": "The organizer asks him to go and promote 垃圾分类, sorting trash.",
     "o": {
      "照顾老人": "Look after elderly people",
      "参加考试": "Take an exam",
-     "宣传垃圾分类": "Promote sorting rubbish"
+     "宣传垃圾分类": "Promote sorting trash"
     }
    },
    "墙上的通知说了什么？｜这条街可能要改造｜茶馆要卖包子｜社区要找保安": {
@@ -14557,16 +14557,16 @@
     "o": {
      "这条街可能要改造": "This street may be redeveloped",
      "茶馆要卖包子": "The teahouse is going to sell steamed buns",
-     "社区要找保安": "The neighbourhood is looking for a security guard"
+     "社区要找保安": "The neighborhood is looking for a security guard"
     }
    },
    "为什么个别邻居很高兴？｜他们不喜欢猫｜菜价便宜了｜新楼有电梯": {
-    "qe": "Why are one or two neighbours pleased?",
-    "why": "They say 新楼有电梯，有什么不好, new buildings have lifts, what's wrong with that.",
+    "qe": "Why are one or two neighbors pleased?",
+    "why": "They say 新楼有电梯，有什么不好, new buildings have elevators, what's wrong with that.",
     "o": {
      "他们不喜欢猫": "They don't like cats",
      "菜价便宜了": "Vegetables have got cheaper",
-     "新楼有电梯": "The new buildings have lifts"
+     "新楼有电梯": "The new buildings have elevators"
     }
    },
    "最后，姥姥手里拿着什么？｜半个包子｜一只大茶壶｜一张通知": {
@@ -14580,7 +14580,7 @@
    }
   },
   "t": {
-   "Where would you most expect to see 居住?｜In a message to your flatmate｜On an official form｜In a chat in the lift": {
+   "Where would you most expect to see 居住?｜In a message to your roommate｜On an official form｜In a chat in the elevator": {
     "qe": "",
     "why": "居住 is formal and written, as in 居住地 on a form. In speech people say 住.",
     "o": {}
@@ -14599,7 +14599,7 @@
   "s": {
    "女儿第一次一个人坐飞机去外地，你送她到机场，你说：｜欢迎你回来，路上累不累？": "She is setting off, not coming home.",
    "路上有个找不到妈妈的小孩儿，他一直在哭，你说：｜再哭，我就叫保安把你带走。": "A lost child needs comfort and help, not a threat.",
-   "妈妈忙着做饭，弟弟却说洗碗不是他的事，你说：｜你说得对，这是妈妈一个人的义务。": "You want your brother to help, so you would not agree that it is Mum's job alone.",
+   "妈妈忙着做饭，弟弟却说洗碗不是他的事，你说：｜你说得对，这是妈妈一个人的义务。": "You want your brother to help, so you would not agree that it is Mom's job alone.",
    "朋友开了一家新饭馆，可是没有人知道，他很着急，你说：｜别宣传了，知道的人已经太多了。": "Nobody knows about the restaurant yet. That is the whole problem."
   },
   "h": {
@@ -14614,8 +14614,8 @@
   },
   "n": {
    "小区通知：最近有人丢了东西。凡是来小区做客的人，都要在门口说明自己的身份，才能进来。｜客人不能直接走进小区。": "Guests must say who they are at the gate first.",
-   "我们楼里居住着一位九十岁的奶奶。她每天自己买菜、做饭，还常常帮年轻的邻居照顾孩子。｜这位奶奶身体不好，需要邻居照顾。": "She shops and cooks for herself and even minds the neighbours' children.",
-   "班级通知：周六上午我们去公园打扫卫生。这是集体活动，希望每位同学都来参与。如果下雨，就改到周日。｜周六下雨的话，活动就取消了。": "If it rains it moves to Sunday. It is not cancelled.",
+   "我们楼里居住着一位九十岁的奶奶。她每天自己买菜、做饭，还常常帮年轻的邻居照顾孩子。｜这位奶奶身体不好，需要邻居照顾。": "She shops and cooks for herself and even minds the neighbors' children.",
+   "班级通知：周六上午我们去公园打扫卫生。这是集体活动，希望每位同学都来参与。如果下雨，就改到周日。｜周六下雨的话，活动就取消了。": "If it rains it moves to Sunday. It is not canceled.",
    "爷爷每天早上义务打扫小区的路，已经坚持了十年。大家都说他贡献很大，他却说自己只是起得早。｜爷爷打扫小区不收钱。": "He has done it unpaid for ten years."
   }
  },
@@ -14650,7 +14650,7 @@
     "why": "可以 agrees to lateness, then the coach demands an early arrival."
    },
    "他昨天生病了，所以迟到了。": {
-    "e": "He was ill yesterday, so he was late.",
+    "e": "He was sick yesterday, so he was late.",
     "why": "This explains someone else's lateness yesterday, not whether you may be late."
    },
    "我用糖代替香蕉，更甜。": {
@@ -14678,8 +14678,8 @@
     "why": "This is about workdays, but the question is about weekends."
    },
    "对，这儿很快就要变成商场了。": {
-    "e": "Yes, this place will soon be turned into a shopping centre.",
-    "why": "对 agrees it will be a park, then this says a shopping centre."
+    "e": "Yes, this place will soon be turned into a shopping center.",
+    "why": "对 agrees it will be a park, then this says a shopping center."
    },
    "这个公园六点就开门。": {
     "e": "This park opens at six.",
@@ -14785,8 +14785,8 @@
   "h": {
    "前面怎么堵车了，发生什么事了？｜听说有两辆车出了事故。": "两辆车出了事故: two cars have had an accident.",
    "你停车的时候怎么被罚款了？｜我把车停在医院门口了。": "把车停在医院门口了: parked right in front of the hospital.",
-   "你怎么在猫的房间里安了一台电视？｜它喜欢看关于鸟的节目。": "关于鸟的节目: programmes about birds.",
-   "教练，我明天可以晚到一会儿吗？｜不行，除非生病，否则不能迟到。": "除非生病，否则不能迟到: no lateness unless you are ill.",
+   "你怎么在猫的房间里安了一台电视？｜它喜欢看关于鸟的节目。": "关于鸟的节目: programs about birds.",
+   "教练，我明天可以晚到一会儿吗？｜不行，除非生病，否则不能迟到。": "除非生病，否则不能迟到: no lateness unless you are sick.",
    "你做蛋糕怎么一点儿糖都不放？｜我用香蕉代替糖，更健康。": "用香蕉代替糖: bananas instead of sugar.",
    "这次考试的成绩什么时候公布？｜老师说下星期三才能公布。": "下星期三才能公布: not until next Wednesday.",
    "周末不上班，你通常几点起床？｜我一般要睡到中午才起来。": "睡到中午才起来: sleeps until noon.",
@@ -14794,7 +14794,7 @@
   },
   "n": {
    "电梯里的通知：本电梯限制人数，一次最多只能坐十个人。早上人多，住在三楼以下的人，请走楼梯。｜这个电梯可以同时坐十五个人。": "At most ten people may ride at a time.",
-   "今天，我们公司某位同事违反规定，把狗带到了办公室。没想到经理没有生气，还出去给狗买了饼干。｜经理对这只狗很友好。": "He was not angry and even bought the dog biscuits.",
+   "今天，我们公司某位同事违反规定，把狗带到了办公室。没想到经理没有生气，还出去给狗买了饼干。｜经理对这只狗很友好。": "He was not angry and even bought the dog cookies.",
    "以前这条河的水很脏，谁都不愿意过去。这两年环境改善了，附近的老百姓晚上都来河边散步、跳舞。｜现在大家都喜欢去河边玩。": "People nearby all come to the riverside in the evening.",
    "各位市民，从下个月开始，市里的公园晚上十点才关门，比以前晚两个小时。欢迎大家下班以后来锻炼。｜以前公园晚上十点才关门。": "Ten is two hours later than before, so they used to close at eight."
   }
@@ -14815,7 +14815,7 @@
    },
    "这次旅行由王经理负责安排。": {
     "e": "Manager Wang is in charge of arranging this trip.",
-    "why": "This says who is organising the trip, not who is paying."
+    "why": "This says who is organizing the trip, not who is paying."
    },
    "我是上个月带学生去的。": {
     "e": "I took the students there last month.",
@@ -14943,7 +14943,7 @@
    },
    "When is 劳动节?｜The first of October｜The first of January｜The first of May": {
     "qe": "",
-    "why": "劳动节 is Labour Day, the first of May.",
+    "why": "劳动节 is Labor Day, the first of May.",
     "o": {}
    },
    "You want to praise a colleague's careful work. You say:｜你工作真认真！｜你工作真严肃！｜你工作真合法！": {
@@ -14970,11 +14970,11 @@
    "你失业以后都在做什么？｜我在网上教人做中国菜。": "在网上教人做中国菜: teaches people to cook Chinese food online.",
    "小区里的这只猫到底是谁的？｜它属于大家，我们一起养。": "它属于大家: it belongs to everyone.",
    "我能单独跟你聊几分钟吗？｜行，我们去外面走走吧。": "去外面走走吧: let's go for a stroll outside.",
-   "公司这些旧电脑应该怎么处理？｜送给农村的小学吧。": "送给农村的小学吧: give them to a primary school in the countryside."
+   "公司这些旧电脑应该怎么处理？｜送给农村的小学吧。": "送给农村的小学吧: give them to an elementary school in the countryside."
   },
   "n": {
    "弟弟开车的时候总爱看手机。今天他被警察罚了两百块，才知道这样做是违法的。他说以后再也不敢了。｜弟弟早就知道这样做违法。": "Only when he was fined did he learn it was against the law.",
-   "有人在网上说楼下的饭馆没有证件。我去问了一下，事实不是这样，他们是合法的，证件就挂在门口。｜网上的说法是错的。": "The licence is hanging by the door.",
+   "有人在网上说楼下的饭馆没有证件。我去问了一下，事实不是这样，他们是合法的，证件就挂在门口。｜网上的说法是错的。": "The license is hanging by the door.",
    "今天的劳动课上，老师教我们做西红柿鸡蛋面。我盐放多了，可是爸爸全吃了，还喝了三大杯水。｜我做的面太咸了。": "She put in too much salt, and Dad needed three big glasses of water.",
    "公司通知：每位同事都有休假的权利。今年还有假期没用完的人，请在十二月以前跟经理商量时间。｜今年没用完的假期不能用了。": "Holiday still left can be arranged with the manager before December."
   }
@@ -15058,16 +15058,16 @@
    },
    "新办法实施以后有什么变化？｜排队的人少了｜办事的时间长了｜公务员少了": {
     "qe": "What changed after the new system was brought in?",
-    "why": "The civil servant says the number of people queuing has halved.",
+    "why": "The civil servant says the number of people waiting in line has halved.",
     "o": {
-     "排队的人少了": "Fewer people queue",
+     "排队的人少了": "Fewer people wait in line",
      "办事的时间长了": "Things take longer to get done",
      "公务员少了": "There are fewer civil servants"
     }
    },
    "楼下的邻居为什么睡不好？｜楼上晚上弹琴｜工作压力大｜外面车太多": {
-    "qe": "Why does the downstairs neighbour sleep badly?",
-    "why": "The neighbour says the boy is still playing at eleven at night.",
+    "qe": "Why does the downstairs neighbor sleep badly?",
+    "why": "The neighbor says the boy is still playing at eleven at night.",
     "o": {
      "楼上晚上弹琴": "Someone upstairs plays the piano at night",
      "工作压力大": "Work is very stressful",
@@ -15076,9 +15076,9 @@
    },
    "他们最后怎么解决？｜楼下的邻居搬家｜孩子不再学琴｜孩子八点以前弹琴": {
     "qe": "How do they solve it in the end?",
-    "why": "The parent offers 只在八点以前弹, only before eight, and the neighbour agrees.",
+    "why": "The parent offers 只在八点以前弹, only before eight, and the neighbor agrees.",
     "o": {
-     "楼下的邻居搬家": "The downstairs neighbour moves house",
+     "楼下的邻居搬家": "The downstairs neighbor moves house",
      "孩子不再学琴": "The child stops learning the piano",
      "孩子八点以前弹琴": "The child plays before eight o'clock"
     }
@@ -15107,7 +15107,7 @@
     "o": {
      "房子能修，又不用搬走": "If the houses can be repaired and nobody has to move out",
      "茶馆送她面条": "If the teahouse gives her noodles",
-     "新楼有电梯": "If the new building has a lift"
+     "新楼有电梯": "If the new building has an elevator"
     }
    }
   },
@@ -15144,13 +15144,13 @@
    "你制订的健身计划执行得怎么样？｜只执行了一天就放弃了。": "只执行了一天就放弃了: kept it up for one day and gave up.",
    "公司新的制度从什么时候开始实施？｜从下个星期一开始实施。": "从下个星期一开始实施: it takes effect from next Monday.",
    "你工作这么累，怎么不换一个呢？｜因为这份工作比较稳定。": "这份工作比较稳定: this job is fairly stable.",
-   "你跟妻子有矛盾的时候怎么办？｜哪怕我没有错，也先道歉。": "哪怕我没有错，也先道歉: even if I am not wrong, I apologise first.",
+   "你跟妻子有矛盾的时候怎么办？｜哪怕我没有错，也先道歉。": "哪怕我没有错，也先道歉: even if I am not wrong, I apologize first.",
    "明天要降温十度，你准备怎么应对？｜在家睡觉，哪儿也不去。": "在家睡觉，哪儿也不去: sleep at home and go nowhere.",
    "这个歌手为什么这么受大众喜爱？｜他的歌简单，谁都会唱。": "他的歌简单，谁都会唱: his songs are simple and anyone can sing them."
   },
   "n": {
-   "学校食堂改革以后，菜的种类多了，价格却没变。以前大家都爱点外卖，现在中午去食堂要排队二十分钟。｜现在去食堂吃饭的人比以前多。": "People used to order takeaway. Now there is a twenty-minute queue.",
-   "妈妈给全家制定了一个新规定：吃饭的时候，谁都不能看手机。没想到，第一个违反规定的就是她自己。｜妈妈吃饭的时候从来不看手机。": "Mum was the first to break her own rule.",
+   "学校食堂改革以后，菜的种类多了，价格却没变。以前大家都爱点外卖，现在中午去食堂要排队二十分钟。｜现在去食堂吃饭的人比以前多。": "People used to order takeout. Now there is a twenty-minute line.",
+   "妈妈给全家制定了一个新规定：吃饭的时候，谁都不能看手机。没想到，第一个违反规定的就是她自己。｜妈妈吃饭的时候从来不看手机。": "Mom was the first to break her own rule.",
    "有个调查很有意思：早上六点在公园里的，不只是老年群体，还有一些年轻人，因为他们一晚上没睡。｜早上六点，公园里只有老人。": "Some young people are there too, having stayed up all night.",
    "小区通知：因为用水紧张，我们采取了新的措施，每天只有早上和晚上有水。这种情况会维持两个星期。｜这两个星期，小区中午没有水。": "There is water only in the mornings and evenings."
   }
@@ -15210,8 +15210,8 @@
     "why": "If nobody uses it, it hasn't become common."
    },
    "还没普及，连我奶奶都会用。": {
-    "e": "Not yet; even my granny can use it.",
-    "why": "\"Even Granny can use it\" suggests it is common, not 还没普及."
+    "e": "Not yet; even my grandma can use it.",
+    "why": "\"Even Grandma can use it\" suggests it is common, not 还没普及."
    },
    "不能，所以要天天聊工作。": {
     "e": "No, so you should talk about work every day.",
@@ -15329,13 +15329,13 @@
    "在这个游戏里，咱们的敌人是谁？｜就是那个骑着白马的人。": "那个骑着白马的人: the person riding the white horse.",
    "是什么促使你开始学习汉语的？｜我想看懂中国电视剧。": "我想看懂中国电视剧: I want to understand Chinese TV dramas.",
    "你们店的面包怎么比以前好吃了？｜我们根据顾客的意见改进了做法。": "根据顾客的意见改进了做法: improved the recipe from customers' comments.",
-   "手机支付在你们村里普及了吗？｜早就普及了，连我奶奶都会用。": "连我奶奶都会用: even my gran can use it.",
+   "手机支付在你们村里普及了吗？｜早就普及了，连我奶奶都会用。": "连我奶奶都会用: even my grandma can use it.",
    "夫妻多聊天儿真的能促进感情吗？｜能，不过别总是聊工作。": "别总是聊工作: don't talk about work all the time."
   },
   "n": {
    "今天的历史课讲了一个重大事件：两百多年前，一个小国家的人民终于得到了自由。老师说着说着就哭了。｜老师讲这个故事的时候很激动。": "Tears came as the teacher talked.",
    "吃晚饭的时候，爸爸严肃地说，他要宣布一件重大的事。我们都很紧张，原来是他学会骑自行车了。｜爸爸宣布的是一个坏消息。": "He had learned to ride a bicycle, which is good news.",
-   "我丈夫是体育老师。在他的推动下，学校每天多了一个小时的运动时间，生病的学生也比以前少了。｜学生们的身体比以前好了。": "Fewer students fall ill than before.",
+   "我丈夫是体育老师。在他的推动下，学校每天多了一个小时的运动时间，生病的学生也比以前少了。｜学生们的身体比以前好了。": "Fewer students get sick than before.",
    "超市通知：为了感谢广大顾客的支持，这周日所有水果都打五折。每位顾客最多可以买五斤，卖完就没有了。｜周日顾客想买多少水果都可以。": "Each customer may buy up to five jin."
   }
  },
@@ -15350,8 +15350,8 @@
     "why": "This says when they have lunch, not what they eat."
    },
    "没有，妈妈不让我出门。": {
-    "e": "No, Mum won't let me go out.",
-    "why": "没有 says nobody stopped you, but then Mum does."
+    "e": "No, Mom won't let me go out.",
+    "why": "没有 says nobody stopped you, but then Mom does."
    },
    "我家人都没有爬过雪山。": {
     "e": "Nobody in my family has ever climbed a snowy mountain.",
@@ -15391,11 +15391,11 @@
    },
    "你一点儿都没变，还是老样子。": {
     "e": "You haven't changed at all; you're just the same as ever.",
-    "why": "If nothing has changed, recognising the person should be easy."
+    "why": "If nothing has changed, recognizing the person should be easy."
    },
    "我的头发变短了，还戴了眼镜。": {
     "e": "My hair is shorter, and I'm wearing glasses.",
-    "why": "Changes in your own looks don't explain failing to recognise them."
+    "why": "Changes in your own looks don't explain failing to recognize them."
    },
    "下星期五以前提交就行。": {
     "e": "Just submit them before next Friday.",
@@ -15421,7 +15421,7 @@
     "why": "Mark says 我最喜欢的就是老街, what he likes best is old streets.",
     "o": {
      "新楼": "New buildings",
-     "大商场": "Big shopping centres",
+     "大商场": "Big shopping centers",
      "老街": "Old streets"
     }
    },
@@ -15503,8 +15503,8 @@
    "朋友通过了钢琴考试，高兴地拿着证书给你看，你说：｜没关系，下次你一定能通过。": "Your friend passed, so this comfort is for someone who failed."
   },
   "h": {
-   "你们上班族中午一般吃什么？｜我们办公室的人都点外卖。": "都点外卖: everyone orders takeaway.",
-   "你要一个人去爬雪山，家人没阻止你吗？｜没有，妈妈反而给我买了新鞋。": "妈妈反而给我买了新鞋: on the contrary, Mum bought me new shoes.",
+   "你们上班族中午一般吃什么？｜我们办公室的人都点外卖。": "都点外卖: everyone orders takeout.",
+   "你要一个人去爬雪山，家人没阻止你吗？｜没有，妈妈反而给我买了新鞋。": "妈妈反而给我买了新鞋: on the contrary, Mom bought me new shoes.",
    "你唯一不能吃的东西是什么？｜香蕉，我受不了那个味道。": "香蕉，我受不了那个味道: bananas, I can't stand the taste.",
    "你的小店现在面临的最大困难是什么？｜房租太高，赚的钱不够付。": "房租太高: the rent is too high.",
    "公司为什么派你去四川出差？｜因为同事里只有我能吃辣。": "只有我能吃辣: only I can eat spicy food.",
@@ -15531,7 +15531,7 @@
    },
    "您点的烤鱼马上就做好。": {
     "e": "The grilled fish you ordered will be ready right away.",
-    "why": "This updates an order, but the customer is still asking about specialities."
+    "why": "This updates an order, but the customer is still asking about specialties."
    },
    "我一定要尝尝你们的烤鱼。": {
     "e": "I must try your grilled fish.",
@@ -15555,15 +15555,15 @@
    },
    "由历史老师开车送大家过去。": {
     "e": "A history teacher will drive everyone there.",
-    "why": "This says who will drive, not who will show you round."
+    "why": "This says who will drive, not who will show you around."
    },
    "我给大家介绍一下这位老师。": {
     "e": "Let me introduce this teacher to everyone.",
     "why": "This introduces a teacher now, not tomorrow's museum guide."
    },
    "是的，只是颜色像黄金。": {
-    "e": "Yes, only the colour is like gold.",
-    "why": "If only the colour is like gold, the answer should be no."
+    "e": "Yes, only the color is like gold.",
+    "why": "If only the color is like gold, the answer should be no."
    },
    "是的，所以它卖得特别便宜。": {
     "e": "Yes, so it's sold especially cheaply.",
@@ -15625,10 +15625,10 @@
    },
    "赵总本来想在这儿建什么？｜一家茶馆｜一个大商场｜一家博物馆": {
     "qe": "What did Mr Zhao originally want to build here?",
-    "why": "He says he wanted to build 一个很大的商场, a very big shopping centre.",
+    "why": "He says he wanted to build 一个很大的商场, a very big shopping center.",
     "o": {
      "一家茶馆": "A teahouse",
-     "一个大商场": "A big shopping centre",
+     "一个大商场": "A big shopping center",
      "一家博物馆": "A museum"
     }
    },
@@ -15646,7 +15646,7 @@
     "why": "He shouts 通知出来了; he only nearly lost his shoes.",
     "o": {
      "通知出来了": "The notice is out",
-     "商场开门了": "The shopping centre has opened",
+     "商场开门了": "The shopping center has opened",
      "他的鞋丢了": "His shoe is lost"
     }
    }
@@ -15691,14 +15691,14 @@
    "你们这家饭馆有什么特色菜？｜您一定要尝尝我们的烤鱼。": "一定要尝尝我们的烤鱼: you must try our grilled fish.",
    "这座古老的建筑从前是做什么的？｜从前是一家卖茶叶的商店。": "从前是一家卖茶叶的商店: it used to be a shop selling tea.",
    "你手里的照片是什么年代拍的？｜七十年代，当年我才五岁。": "当年我才五岁: I was only five then. Seventies is the decade.",
-   "明天参观博物馆，由谁给我们介绍？｜由一位历史老师给大家介绍。": "由一位历史老师给大家介绍: a history teacher will show everyone round.",
-   "这个杯子真的是用黄金做的吗？｜不是，只是颜色像黄金。": "只是颜色像黄金: it is only the colour of gold.",
-   "爷爷为什么把这个旧盒子当宝？｜里面有奶奶写给他的信。": "奶奶写给他的信: the letters Granny wrote to him.",
+   "明天参观博物馆，由谁给我们介绍？｜由一位历史老师给大家介绍。": "由一位历史老师给大家介绍: a history teacher will show everyone around.",
+   "这个杯子真的是用黄金做的吗？｜不是，只是颜色像黄金。": "只是颜色像黄金: it is only the color of gold.",
+   "爷爷为什么把这个旧盒子当宝？｜里面有奶奶写给他的信。": "奶奶写给他的信: the letters Grandma wrote to him.",
    "你最近怎么这么神秘，天天晚上出去？｜我在学跳舞，别告诉别人。": "我在学跳舞: I am learning to dance."
   },
   "n": {
    "随着年龄的增长，奶奶常常忘事。可是，当年爷爷在胡同口跟她说的第一句话，她记得特别清楚。｜奶奶忘了爷爷第一次跟她说了什么。": "That is the one thing she remembers very clearly.",
-   "各位客人，这座建筑已经有一百年的历史。我们保留了从前的楼梯，所以没有电梯。需要搬行李的话，请找服务员帮忙。｜客人上楼只能走楼梯。": "The old staircase was kept and there is no lift.",
+   "各位客人，这座建筑已经有一百年的历史。我们保留了从前的楼梯，所以没有电梯。需要搬行李的话，请找服务员帮忙。｜客人上楼只能走楼梯。": "The old staircase was kept and there is no elevator.",
    "参观通知：这里的古代图书十分珍贵，请不要用手动。您可以拍照，但是不能把水和食物带进来。｜在这里拍照是不允许的。": "The notice says photos may be taken.",
    "今天在博物馆看到一把古代的勺子，跟我家厨房里的几乎一样。儿子小声问我：咱们家的勺子是不是也很珍贵？｜我家有一把样子差不多的勺子。": "The spoon in their kitchen is almost the same."
   }
@@ -15706,7 +15706,7 @@
  "t15u2": {
   "x": {
    "她是跟邻居们一起去的。": {
-    "e": "She goes with the neighbours.",
+    "e": "She goes with the neighbors.",
     "why": "This says who she goes with, not what she does there."
    },
    "她每天晚上七点去广场。": {
@@ -15722,7 +15722,7 @@
     "why": "This is about a meeting, not the race."
    },
    "这座桥一共有两公里长。": {
-    "e": "This bridge is two kilometres long in total.",
+    "e": "This bridge is two kilometers long in total.",
     "why": "This gives its length in distance, not the building time."
    },
    "这座桥是两年前建造的。": {
@@ -15809,7 +15809,7 @@
    },
    "王大爷高兴的时候抱住了谁？｜赵总｜陈浩｜晓雨": {
     "qe": "Who did Grandpa Wang hug when he was happy?",
-    "why": "Only after the hug did he realise the person was Mr Zhao.",
+    "why": "Only after the hug did he realize the person was Mr Zhao.",
     "o": {
      "赵总": "Mr Zhao",
      "陈浩": "Chen Hao",
@@ -15826,7 +15826,7 @@
     }
    },
    "赵总的商场要建在哪儿？｜茶馆旁边｜别的地方｜老街里": {
-    "qe": "Where will Mr Zhao's shopping centre be built?",
+    "qe": "Where will Mr Zhao's shopping center be built?",
     "why": "He says 我去别的地方修建, he will build it somewhere else.",
     "o": {
      "茶馆旁边": "Next to the teahouse",
@@ -15836,7 +15836,7 @@
    }
   },
   "t": {
-   "Your grandad built a house in his village. What would he say, chatting over tea?｜我修建了一座建筑。｜我建造了一家。｜我盖了一座房子。": {
+   "Your grandpa built a house in his village. What would he say, chatting over tea?｜我修建了一座建筑。｜我建造了一家。｜我盖了一座房子。": {
     "qe": "",
     "why": "In everyday talk you 盖 a house. 修建 and 建造 are formal words for big works, and 家 is not a building.",
     "o": {
@@ -15867,26 +15867,26 @@
    "朋友问你，大家为什么都来看村口的那棵老树，你说：｜听说，那棵树是上个星期才种的。": "Nobody would come to see a tree planted last week."
   },
   "h": {
-   "奶奶每天晚上去广场干什么？｜跟邻居们一起唱歌。": "跟邻居们一起唱歌: sings with the neighbours.",
+   "奶奶每天晚上去广场干什么？｜跟邻居们一起唱歌。": "跟邻居们一起唱歌: sings with the neighbors.",
    "这次跑步比赛，谁代表咱们班参加？｜小王去，他跑得最快。": "他跑得最快: he is the fastest runner.",
    "这座大桥建造了多长时间？｜前后一共用了两年半。": "一共用了两年半: two and a half years altogether.",
-   "你们工厂的工人怎么这么少？｜因为我们工厂已经现代化了。": "我们工厂已经现代化了: our factory has been modernised.",
+   "你们工厂的工人怎么这么少？｜因为我们工厂已经现代化了。": "我们工厂已经现代化了: our factory has been modernized.",
    "你怎么对这座城市这么熟悉？｜我曾经在这儿工作过三年。": "曾经在这儿工作过三年: once worked here for three years.",
    "这本旧书里都记载了什么？｜记载了我们村两百年的历史。": "我们村两百年的历史: two hundred years of our village's history.",
-   "这条街后来怎么繁荣起来了？｜因为旁边修建了火车站。": "旁边修建了火车站: a railway station was built beside it.",
+   "这条街后来怎么繁荣起来了？｜因为旁边修建了火车站。": "旁边修建了火车站: a train station was built beside it.",
    "开学以来，你迟到过几次？｜一次都没有，我就住在学校里。": "我就住在学校里: I live right here on campus."
   },
   "n": {
    "各位市民，广场前面正在修建地铁站，明年五月才能完成。这段时间，请大家走北边的小路。十分抱歉！｜地铁站现在已经可以用了。": "It will not be finished until next May.",
    "我的新家很现代，灯、空调和门都要用手机打开。昨天手机没电了，我在家门口坐了两个小时。｜手机没电，我就进不了家。": "The door works by phone, and he sat outside for two hours.",
    "哥哥十岁的时候吃过一次坏了的鱼，在医院住了三天。此后，他只要闻到鱼的味道，就马上离开。｜哥哥现在很怕闻到鱼的味道。": "He leaves the moment he smells fish.",
-   "今天我第一次坐船。此前，我一直跟朋友说自己什么都不怕。结果船还没动，我就开始喊妈妈了。｜我坐船的时候一点儿也不害怕。": "He was shouting for his mum before the boat even moved."
+   "今天我第一次坐船。此前，我一直跟朋友说自己什么都不怕。结果船还没动，我就开始喊妈妈了。｜我坐船的时候一点儿也不害怕。": "He was shouting for his mom before the boat even moved."
   }
  },
  "t15u3": {
   "x": {
    "年夜饭是我和妈妈一起做的。": {
-    "e": "Mum and I made the New Year's Eve dinner together.",
+    "e": "Mom and I made the New Year's Eve dinner together.",
     "why": "This says who cooked the dinner, not what the family does that evening."
    },
    "上个周末我们一起去爬山了。": {
@@ -15899,7 +15899,7 @@
    },
    "我的钱都存在银行里了。": {
     "e": "My money is all in the bank.",
-    "why": "This says where Mum's money is, not the child's."
+    "why": "This says where Mom's money is, not the child's."
    },
    "是昨天下午才写的。": {
     "e": "It was only written yesterday afternoon.",
@@ -15914,8 +15914,8 @@
     "why": "An uncle's daughter is a cousin, so the answer should be no."
    },
    "不是，她是我妈妈的小女儿。": {
-    "e": "No, she's my mum's youngest daughter.",
-    "why": "Mum's daughter is your own sister, so the answer should be yes."
+    "e": "No, she's my mom's youngest daughter.",
+    "why": "Mom's daughter is your own sister, so the answer should be yes."
    },
    "对，我比你小一岁，是龙。": {
     "e": "Yes, I'm a year younger than you, so I'm a dragon.",
@@ -15966,12 +15966,12 @@
     "o": {
      "他把马克当家里人": "He treats Mark as family",
      "马克帮他做了饭": "Mark helped him cook",
-     "马克还是个小学生": "Mark is still a primary school pupil"
+     "马克还是个小学生": "Mark is still an elementary school pupil"
     }
    },
    "妈妈说龙象征着什么？｜健康｜好运｜爱情": {
-    "qe": "What does Mum say the dragon symbolises?",
-    "why": "Mum says it 象征着好运, symbolises good luck.",
+    "qe": "What does Mom say the dragon symbolizes?",
+    "why": "Mom says it 象征着好运, symbolizes good luck.",
     "o": {
      "健康": "Health",
      "好运": "Good luck",
@@ -15980,7 +15980,7 @@
    },
    "奶奶的生肖是什么？｜龙｜马｜羊": {
     "qe": "What is Grandma's zodiac animal?",
-    "why": "Mum says 奶奶的生肖就是龙, Grandma's zodiac animal is the dragon.",
+    "why": "Mom says 奶奶的生肖就是龙, Grandma's zodiac animal is the dragon.",
     "o": {
      "龙": "Dragon",
      "马": "Horse",
@@ -16094,12 +16094,12 @@
     "why": "This describes the teacher, not the learners."
    },
    "我们县的特产都卖到国外了。": {
-    "e": "Our county's specialities are all sold abroad now.",
+    "e": "Our county's specialties are all sold abroad now.",
     "why": "This says where they are sold, not what they are."
    },
    "我们县在省会的北边。": {
     "e": "Our county is north of the provincial capital.",
-    "why": "This says where the county is, not its specialities."
+    "why": "This says where the county is, not its specialties."
    },
    "我的故乡是一个小县。": {
     "e": "My hometown is a small county.",
@@ -16119,7 +16119,7 @@
    },
    "我们明天才出发去旅行。": {
     "e": "We aren't leaving on our trip until tomorrow.",
-    "why": "The question assumes you've been travelling, but this says you haven't left."
+    "why": "The question assumes you've been traveling, but this says you haven't left."
    },
    "那些景点的门票都很贵。": {
     "e": "The tickets for those sights are all expensive.",
@@ -16178,7 +16178,7 @@
     "o": {
      "他不知道怎么见姥姥": "He doesn't know how to face Grandma",
      "他买不起票": "He can't afford the ticket",
-     "他生病了": "He is ill"
+     "他生病了": "He is sick"
     }
    },
    "姥姥想把筷子放在哪儿？｜箱子里｜自己旁边｜王大爷旁边": {
@@ -16246,7 +16246,7 @@
  "t15u5": {
   "x": {
    "是我上中学的时候学的。": {
-    "e": "I learned it when I was at secondary school.",
+    "e": "I learned it when I was at middle school.",
     "why": "This says when you learned it, not where it comes from."
    },
    "这句话的意思我不太懂。": {
@@ -16266,7 +16266,7 @@
     "why": "This is a story about the mountain, not the bridge."
    },
    "这座桥有一百多米长。": {
-    "e": "This bridge is over a hundred metres long.",
+    "e": "This bridge is over a hundred meters long.",
     "why": "This gives the bridge's length, not a story about it."
    },
    "五年了，我一直没时间看。": {
@@ -16298,8 +16298,8 @@
     "why": "Chopsticks have nothing to do with handwriting; you write with a brush."
    },
    "你应该每天都练书法。": {
-    "e": "You should practise calligraphy every day.",
-    "why": "The speaker already practises every day, so this explains nothing."
+    "e": "You should practice calligraphy every day.",
+    "why": "The speaker already practices every day, so this explains nothing."
    },
    "是老师上个星期赠我的。": {
     "e": "The teacher gave it to me last week.",
@@ -16315,7 +16315,7 @@
     "qe": "What does Mark say Li Bai was like?",
     "why": "Mark calls him 那位特别爱喝酒的诗人, the poet who really loved drinking.",
     "o": {
-     "喜欢旅行": "He liked travelling",
+     "喜欢旅行": "He liked traveling",
      "爱喝酒": "He loved drinking",
      "不爱说话": "He didn't like talking"
     }
@@ -16385,7 +16385,7 @@
     "qe": "",
     "why": "古老 is for things with a very long history: a city, a tradition. An old person is 老, and bread is not 古老.",
     "o": {
-     "邻居奶奶": "The granny next door",
+     "邻居奶奶": "The grandma next door",
      "一座城市": "A city",
      "昨天的面包": "Yesterday's bread"
     }
@@ -16402,12 +16402,12 @@
   },
   "s": {
    "妹妹说做家务很简单，结果她只做了一天就累坏了，你说：｜你今天什么都没做，怎么会累？": "She did the housework all day, so \"you did nothing\" is untrue.",
-   "奶奶给你们讲了一个老故事，朋友问你是谁写的，你说：｜是奶奶上个星期自己写的。": "It is an old story passed down, not something Granny wrote last week.",
+   "奶奶给你们讲了一个老故事，朋友问你是谁写的，你说：｜是奶奶上个星期自己写的。": "It is an old story passed down, not something Grandma wrote last week.",
    "奶奶喝汤一定要用她自己的小碗，客人觉得很奇怪，你说：｜没什么，她吃饭从来不讲究。": "Insisting on her own bowl is exactly what being particular means.",
-   "你买电脑的时候，店里的人说今天买有礼物，你说：｜太好了，那我赠送你什么呢？": "The shop gives the gift to the buyer, not the other way round."
+   "你买电脑的时候，店里的人说今天买有礼物，你说：｜太好了，那我赠送你什么呢？": "The shop gives the gift to the buyer, not the other way around."
   },
   "h": {
-   "这句话真美，是出自哪儿的？｜出自我最喜欢的一首诗。": "出自我最喜欢的一首诗: it comes from my favourite poem.",
+   "这句话真美，是出自哪儿的？｜出自我最喜欢的一首诗。": "出自我最喜欢的一首诗: it comes from my favorite poem.",
    "你学的是文学，怎么来卖手机了？｜因为写诗赚不到钱啊。": "写诗赚不到钱: you can't make money writing poems.",
    "这座古桥有什么故事吗？｜听说有位诗人在桥上哭过。": "有位诗人在桥上哭过: a poet once wept on the bridge.",
    "这部老电影你看过几遍了？｜五遍了，经典的电影看不够。": "五遍了: five times.",
@@ -16434,8 +16434,8 @@
     "why": "Since the age of three is since childhood, so 不 is wrong."
    },
    "已经有几千公里了。": {
-    "e": "It's already several thousand kilometres.",
-    "why": "Kilometres measure distance, not the length of a history."
+    "e": "It's already several thousand kilometers.",
+    "why": "Kilometers measure distance, not the length of a history."
    },
    "历史课已经上了几年了。": {
     "e": "We've been having history lessons for several years.",
@@ -16458,11 +16458,11 @@
     "why": "This describes a cat, but the question is about a dog."
    },
    "我教奶奶的，她学得特别快。": {
-    "e": "I taught it to Granny; she learned really fast.",
+    "e": "I taught it to Grandma; she learned really fast.",
     "why": "This says who you taught, not who taught you."
    },
    "是我上小学的时候学的。": {
-    "e": "I learned it when I was at primary school.",
+    "e": "I learned it when I was at elementary school.",
     "why": "This says when you learned it, not who from."
    },
    "我本想开出租车，后来当了画家。": {
@@ -16561,7 +16561,7 @@
     "why": "中华民族 is the set phrase for \"the Chinese nation\".",
     "o": {
      "中国人": "Chinese people",
-     "中华": "China (as a civilisation)",
+     "中华": "China (as a civilization)",
      "中文": "The Chinese language"
     }
    },
@@ -16591,13 +16591,13 @@
    "中华民族的历史有多悠久？｜已经有几千年了。": "已经有几千年了: several thousand years.",
    "这本书怎么有两页是白的？｜可能是印刷的时候出了错。": "印刷的时候出了错: a mistake when it was printed.",
    "你丢的那只狗有什么特征？｜它的脚是白的，尾巴很短。": "尾巴很短: its tail is short. White is its paws.",
-   "这首老歌你是跟谁学的？｜奶奶教的，我们家每代人都会。": "奶奶教的: Granny taught me.",
+   "这首老歌你是跟谁学的？｜奶奶教的，我们家每代人都会。": "奶奶教的: Grandma taught me.",
    "你本想当画家，怎么开出租车了？｜人得现实一点儿，我要付房租。": "我要付房租: I have rent to pay.",
    "你们俩的感情怎么这么深厚？｜我们从小就住在一起。": "从小就住在一起: lived together since they were little.",
    "不少年轻人不想结婚，这种现象怎么解释？｜房子太贵，谁敢结婚啊？": "房子太贵: homes are too expensive."
   },
   "n": {
-   "弟弟说，聪明人都有一个特征：桌子很乱。妈妈听了，笑着说：那你一定是全世界最聪明的人。｜弟弟的桌子很少整理。": "Mum jokes that by his own rule he must be the cleverest person in the world.",
+   "弟弟说，聪明人都有一个特征：桌子很乱。妈妈听了，笑着说：那你一定是全世界最聪明的人。｜弟弟的桌子很少整理。": "Mom jokes that by his own rule he must be the cleverest person in the world.",
    "活动通知：周六上午，博物馆请人介绍古代的印刷技术。大家可以自己试着印刷一张画，然后带回家。｜大家只能看，不能自己试。": "Everyone can try printing a picture and take it home.",
    "我们家的面馆开了一代又一代。我本不想卖面，只想拍视频。没想到，我拍的爷爷做面的视频特别受欢迎。｜许多人喜欢看爷爷做面。": "His videos of Grandpa making noodles are really popular.",
    "我的计划是今天早上六点起来跑步。现实却是：手机响了一次又一次，我十一点才起床，连早饭都没吃上。｜我今天早上去跑步了。": "He did not get up until eleven."
@@ -16614,7 +16614,7 @@
     "why": "This says what the child does, not what you talk about."
    },
    "这个广告是我妈妈拍的。": {
-    "e": "My mum filmed this advert.",
+    "e": "My mom filmed this advert.",
     "why": "This says who made the advert, not who it's aimed at."
    },
    "这个广告是上个月才有的。": {
@@ -16626,7 +16626,7 @@
     "why": "That is the benefit from a parent's point of view, not a child's."
    },
    "孩子放假以后我就更忙了。": {
-    "e": "I'm even busier once the children are on holiday.",
+    "e": "I'm even busier once the children are on vacation.",
     "why": "This is a parent's complaint, not a benefit for the child."
    },
    "会议主要由王经理安排。": {
@@ -16654,11 +16654,11 @@
     "why": "If his food is that good, you don't need to bring bread."
    },
    "要不咱们坐地铁回家吧。": {
-    "e": "Why don't we take the underground home?",
-    "why": "The last train has gone, so you can't take the underground."
+    "e": "Why don't we take the subway home?",
+    "why": "The last train has gone, so you can't take the subway."
    },
    "最后一班地铁十一点半开。": {
-    "e": "The last underground train leaves at half past eleven.",
+    "e": "The last subway train leaves at half past eleven.",
     "why": "This gives the time of a train you've already missed."
    },
    "我才五岁，不是故意的。": {
@@ -16686,7 +16686,7 @@
     "o": {
      "学校的历史": "The school's history",
      "怎么选专业": "How to choose a subject to study",
-     "学生怎么安排时间": "How students organise their time"
+     "学生怎么安排时间": "How students organize their time"
     }
    },
    "小李想做什么？｜开一家面包店｜换一个工作｜学做网站": {
@@ -16806,7 +16806,7 @@
     "why": "If your brother has admitted it, the answer should be yes."
    },
    "赞成，上班要多花一个小时。": {
-    "e": "I'm in favour; it'll take an extra hour to get to work.",
+    "e": "I'm in favor; it'll take an extra hour to get to work.",
     "why": "A longer journey is a reason against, not for."
    },
    "不赞成，郊区离我家特别近。": {
@@ -16826,7 +16826,7 @@
     "why": "This is about your brother's weight, not yours."
    },
    "我每天早上跑三公里。": {
-    "e": "I run three kilometres every morning.",
+    "e": "I run three kilometers every morning.",
     "why": "This says how far you run, not how much weight you've lost."
    },
    "不好看，显得你特别漂亮。": {
@@ -16834,8 +16834,8 @@
     "why": "Making you look beautiful contradicts 不好看."
    },
    "我觉得这条裤子有点儿长。": {
-    "e": "I think these trousers are a bit long.",
-    "why": "This is about trousers, not the skirt."
+    "e": "I think these pants are a bit long.",
+    "why": "This is about pants, not the skirt."
    },
    "我刚说完，他就点头了。": {
     "e": "As soon as I finished speaking, he nodded.",
@@ -16856,7 +16856,7 @@
   },
   "q": {
    "小李为什么不赞成周六开门？｜大家太累了｜客人太少了｜房租太贵了": {
-    "qe": "Why isn't Xiao Li in favour of opening on Saturdays?",
+    "qe": "Why isn't Xiao Li in favor of opening on Saturdays?",
     "why": "Xiao Li says 大家的确太累了, everyone really is too tired.",
     "o": {
      "大家太累了": "Everyone is too tired",
@@ -16931,16 +16931,16 @@
    },
    "“我说服了妈妈。” What do we know?｜妈妈同意了｜妈妈生气了｜妈妈还在想": {
     "qe": "",
-    "why": "说服 means the persuading worked, so Mum agreed.",
+    "why": "说服 means the persuading worked, so Mom agreed.",
     "o": {
-     "妈妈同意了": "Mum agreed",
-     "妈妈生气了": "Mum got angry",
-     "妈妈还在想": "Mum is still thinking"
+     "妈妈同意了": "Mom agreed",
+     "妈妈生气了": "Mom got angry",
+     "妈妈还在想": "Mom is still thinking"
     }
    },
    "They asked “Will you marry me?” and the answer was yes. Which word?｜赞成了｜承认了｜同意了": {
     "qe": "",
-    "why": "同意 is to say yes to a request. 赞成 is to be in favour of a plan, and 承认 is to admit.",
+    "why": "同意 is to say yes to a request. 赞成 is to be in favor of a plan, and 承认 is to admit.",
     "o": {
      "赞成了": "Approved of it",
      "承认了": "Admitted it",
@@ -17113,7 +17113,7 @@
      "这个故事很相似那个。": "(wrong: 相似 cannot take an object)"
     }
    },
-   "“你太主观了。” How should you feel?｜Praised｜Criticised｜Invited to dinner": {
+   "“你太主观了。” How should you feel?｜Praised｜Criticized｜Invited to dinner": {
     "qe": "",
     "why": "主观 is \"subjective\". 太主观 says you judge by your own feelings and ignore the facts.",
     "o": {}
@@ -17129,7 +17129,7 @@
    }
   },
   "s": {
-   "你在网上买了红毛衣，收到的却是绿的，你打电话给商店说：｜毛衣的颜色跟照片一样，我很满意。": "The jumper is the wrong colour, which is why you are ringing.",
+   "你在网上买了红毛衣，收到的却是绿的，你打电话给商店说：｜毛衣的颜色跟照片一样，我很满意。": "The sweater is the wrong color, which is why you are ringing.",
    "朋友看了十本关于游泳的书，却从来没下过水，你说：｜你天天下水，现在该看看理论了。": "Your friend has never been in the water. The books are the part already done.",
    "朋友说自己没哭，可是他的眼睛很红，手里还拿着纸巾，你说：｜很明显，你今天心情特别好。": "Red eyes and a tissue do not show a great mood.",
    "弟弟没问你就拿走了你的相机，还说自己是“借”的，你说：｜借和拿是同一个概念，没什么不同。": "Your brother took it without asking, and you are telling him that is not borrowing."
@@ -17182,7 +17182,7 @@
     "why": "If she thought phones safer, she would be willing to use one."
    },
    "奶奶的手机是我给她买的。": {
-    "e": "I bought Granny's phone for her.",
+    "e": "I bought Grandma's phone for her.",
     "why": "This says who bought the phone, not why she won't pay with it."
    },
    "这个菜是我丈夫教我做的。": {
@@ -17265,7 +17265,7 @@
     }
    },
    "晓雨明白了什么？｜老店一定比新店好｜演讲越短越好｜茶馆的意义在于人": {
-    "qe": "What does Xiaoyu realise?",
+    "qe": "What does Xiaoyu realize?",
     "why": "She sees it isn't about new or old, 而在于人, but about people.",
     "o": {
      "老店一定比新店好": "Old shops are always better than new ones",
@@ -17314,7 +17314,7 @@
   },
   "s": {
    "朋友参加比赛没有得奖，说自己什么都做不好，你说：｜你说得对，你应该彻底否定自己。": "Your friend is already too hard on themselves, and this agrees.",
-   "同事马上要在许多人面前说话，紧张得出汗，你说：｜别怕，他们都把你当作西瓜。": "The trick is for the speaker to picture the audience as watermelons, not the other way round.",
+   "同事马上要在许多人面前说话，紧张得出汗，你说：｜别怕，他们都把你当作西瓜。": "The trick is for the speaker to picture the audience as watermelons, not the other way around.",
    "孩子每天玩手机玩到很晚，上课的时候总想睡觉，你说：｜睡得这么晚，对学习很有好处。": "Late nights leave a child sleepy in class, which harms study.",
    "弟弟一点儿也没复习，考试没通过，他还觉得奇怪，你说：｜你复习得那么认真，当然能通过。": "He did not revise and he failed."
   },
@@ -17330,7 +17330,7 @@
   },
   "n": {
    "在我们店里，每位客人都被视为朋友。昨天有位老人只买了一个鸡蛋，我们同样热情地对待他，还送他到门口。｜老人买得少，所以我们对他不热情。": "They treated him just as warmly and saw him to the door.",
-   "数学老师把每道题都看作一个游戏。她说，觉得好玩儿，思维才会活起来。现在，连我也开始喜欢数学了。｜以前我不太喜欢数学。": "\"Even I have started to like maths\" means he did not before.",
+   "数学老师把每道题都看作一个游戏。她说，觉得好玩儿，思维才会活起来。现在，连我也开始喜欢数学了。｜以前我不太喜欢数学。": "\"Even I have started to like math\" means he did not before.",
    "去年，村里修了新路，使得进城的时间少了一半。水果到城里的时候更新鲜，因而卖得更好，大家都很高兴。｜新路给村里带来了好处。": "The trip takes half the time and the fruit sells better.",
    "公司通知：从下个月开始，大家每周三可以在家办公。这不意味着休息，请按时打开电脑，从而保证工作顺利进行。｜周三大家都不用工作。": "Working from home is not a day off."
   }
@@ -17390,7 +17390,7 @@
     "why": "A school nobody knows about isn't famous."
    },
    "这所小学是五十年前才有的。": {
-    "e": "This primary school has only existed for fifty years.",
+    "e": "This elementary school has only existed for fifty years.",
     "why": "This gives the school's age, not why it's famous."
    },
    "在家睡觉，因为外面下雨。": {
@@ -17510,7 +17510,7 @@
  "t16u6": {
   "x": {
    "那儿是一家很大的商场。": {
-    "e": "That's a big shopping centre over there.",
+    "e": "That's a big shopping center over there.",
     "why": "This says what the place is, not what the people are doing."
    },
    "他们是半个小时以前来的。": {
@@ -17538,8 +17538,8 @@
     "why": "依然 means still the same, so it contradicts 变了."
    },
    "没变，我都快不认识他了。": {
-    "e": "He hasn't changed; I could hardly recognise him.",
-    "why": "Being hard to recognise means he has changed."
+    "e": "He hasn't changed; I could hardly recognize him.",
+    "why": "Being hard to recognize means he has changed."
    },
    "我现在一个月赚八千。": {
     "e": "I earn eight thousand a month now.",
@@ -17558,12 +17558,12 @@
     "why": "This says what you like to eat, not who cooks best."
    },
    "绝对没有，我只告诉了妈妈。": {
-    "e": "Absolutely not; I only told Mum.",
-    "why": "Telling only Mum still means you told her."
+    "e": "Absolutely not; I only told Mom.",
+    "why": "Telling only Mom still means you told her."
    },
    "妈妈没把那件事告诉我。": {
-    "e": "Mum didn't tell me about that.",
-    "why": "This reverses it: the question is whether you told Mum."
+    "e": "Mom didn't tell me about that.",
+    "why": "This reverses it: the question is whether you told Mom."
    },
    "经理开会的时候声音很大。": {
     "e": "The manager has a very loud voice in meetings.",
@@ -17586,7 +17586,7 @@
    },
    "结束以后，很多人做了什么？｜问小张问题｜跟小张合影｜马上回家": {
     "qe": "What did many people do after it finished?",
-    "why": "Xiao Zhang says 好多人围着我提问题, lots of people crowded round asking questions.",
+    "why": "Xiao Zhang says 好多人围着我提问题, lots of people crowded around asking questions.",
     "o": {
      "问小张问题": "Asked Xiao Zhang questions",
      "跟小张合影": "Had their photo taken with Xiao Zhang",
@@ -17595,20 +17595,20 @@
    },
    "小王觉得大城市更需要什么？｜好医院｜好邻居｜好学校": {
     "qe": "What does Xiao Wang think big cities need more?",
-    "why": "Xiao Wang says 城市越大，越需要好邻居, the bigger the city, the more it needs good neighbours.",
+    "why": "Xiao Wang says 城市越大，越需要好邻居, the bigger the city, the more it needs good neighbors.",
     "o": {
      "好医院": "Good hospitals",
-     "好邻居": "Good neighbours",
+     "好邻居": "Good neighbors",
      "好学校": "Good schools"
     }
    },
    "关于年轻人，小王说了什么？｜都喜欢大城市｜常常帮助邻居｜认识邻居的人不多": {
     "qe": "What does Xiao Wang say about young people?",
-    "why": "Asked if many young people know their neighbours, Xiao Wang answers 不多, not many.",
+    "why": "Asked if many young people know their neighbors, Xiao Wang answers 不多, not many.",
     "o": {
      "都喜欢大城市": "They all like big cities",
-     "常常帮助邻居": "They often help their neighbours",
-     "认识邻居的人不多": "Not many know their neighbours"
+     "常常帮助邻居": "They often help their neighbors",
+     "认识邻居的人不多": "Not many know their neighbors"
     }
    },
    "晓雨觉得老店能活下来是因为什么？｜价格｜历史｜人": {
@@ -17622,9 +17622,9 @@
    },
    "跑过来的女孩儿想问什么？｜怎么帮奶奶的小店｜怎么参加比赛｜茶馆在哪儿": {
     "qe": "What does the girl who runs over want to ask?",
-    "why": "Her granny has a small shop, and she asks 该从哪儿动手, where to start.",
+    "why": "Her grandma has a small shop, and she asks 该从哪儿动手, where to start.",
     "o": {
-     "怎么帮奶奶的小店": "How to help her granny's small shop",
+     "怎么帮奶奶的小店": "How to help her grandma's small shop",
      "怎么参加比赛": "How to enter the competition",
      "茶馆在哪儿": "Where the teahouse is"
     }
@@ -17662,7 +17662,7 @@
     "qe": "",
     "why": "假如 suits an imagined, unreal case, such as being able to fly.",
     "o": {
-     "____我会飞，我就不坐地铁了。": "____ I could fly, I would not take the underground.",
+     "____我会飞，我就不坐地铁了。": "____ I could fly, I would not take the subway.",
      "____吃完饭，我们去散步。": "____ we finish eating, let's go for a walk.",
      "____八点上课，别迟到。": "____ class is at eight, don't be late."
     }
@@ -17672,7 +17672,7 @@
    "朋友的旧手机丢了，他已经难过了一整天，你说：｜往坏的一面想，你再也找不到它了。": "Your friend has been sad all day and needs cheering up.",
    "比赛以前你就说红队会赢，现在他们真的赢了，你说：｜太可惜了，红队又输了。": "The red team won, as you said.",
    "朋友问你新工作怎么样，你说了很多优点，最后你说：｜总之，我对这份工作很不满意。": "After listing good points, the summary has to be that you are happy.",
-   "妹妹为了买一双新鞋，早上四点就去排队了，你说：｜你怎么又睡到中午才起床？": "She got up at four to queue. She did not sleep until noon."
+   "妹妹为了买一双新鞋，早上四点就去排队了，你说：｜你怎么又睡到中午才起床？": "She got up at four to wait in line. She did not sleep until noon."
   },
   "h": {
    "那么多人围在那儿干什么呢？｜他们在看一只会跳舞的狗。": "看一只会跳舞的狗: watching a dog that can dance.",
@@ -17687,7 +17687,7 @@
   "n": {
    "晚上两点，外面极其安静。此时，厨房里突然有声音，随后又没有了。我走过去一看，原来是爸爸在找吃的。｜厨房里的人是爸爸。": "It turned out to be Dad hunting for food.",
    "各位观众，表演十分钟以后开始，请不要围在门口。表演结束以后，演员们会出来跟大家拍照，请耐心等一下。｜观众没有机会跟演员拍照。": "After the show the performers come out for photos.",
-   "我跟邻居关系很密切。假如我去外地出差，她就来帮我照顾猫。上次我回来的时候，猫胖了三斤。｜出差的时候，我会带着猫一起去。": "The neighbour comes to look after the cat.",
+   "我跟邻居关系很密切。假如我去外地出差，她就来帮我照顾猫。上次我回来的时候，猫胖了三斤。｜出差的时候，我会带着猫一起去。": "The neighbor comes to look after the cat.",
    "学校通知：为了让家长和老师的联系更加紧密，每个月最后一个周五下午，家长可以来学校听课。请提前报名。｜家长每个月有一次听课的机会。": "It is the last Friday afternoon of every month."
   }
  }

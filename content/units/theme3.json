@@ -8,7 +8,7 @@
    "goal": "Name everyday vegetables and staples, say how something is cooked and pick the best of a pile.",
    "icon": "🌽",
    "lead": {
-    "en": "You have skipped breakfast for ten years. Uncle Wang has just found out, and he is coming towards you with a frying pan.",
+    "en": "You have skipped breakfast for ten years. Uncle Wang has just found out, and he is coming toward you with a frying pan.",
     "b": "kitchen",
     "o": "👴 30 90 44; 🍳 56 66 28 -15; 😨 82 90 32"
    },
@@ -41,8 +41,8 @@
       "b": "room",
       "o": "👩 26 90 42; 🐶 68 90 38; 🧺 88 94 20",
       "s": "妈妈 让 狗 去 买 蔬菜 。",
-      "e": "Mum sent the dog out to buy vegetables.",
-      "hint": "Mum sends the dog shopping"
+      "e": "Mom sent the dog out to buy vegetables.",
+      "hint": "Mom sends the dog shopping"
      },
      {
       "b": "street",
@@ -55,8 +55,8 @@
       "b": "room",
       "o": "🥔 74 92 50; 😱 28 88 40; 🥒 52 94 16",
       "s": "妈妈 只 想要 一 根 黄瓜 。",
-      "e": "Mum only wanted one cucumber.",
-      "hint": "All Mum wanted was this green thing"
+      "e": "Mom only wanted one cucumber.",
+      "hint": "All Mom wanted was this green thing"
      }
     ]
    ],
@@ -65,7 +65,7 @@
      "t": "One tomato, two passports",
      "b": [
       "Tomatoes came to China from abroad, and both names say so: 番 and 西 each hint at “foreign”. 西红柿 is what you mostly hear at home in the north; 番茄 is common in the south and on packaging.",
-      "Everyone understands both, so pick one and relax. In one place there is little choice, though: ketchup is 番茄酱, wherever you order your chips."
+      "Everyone understands both, so pick one and relax. In one place there is little choice, though: ketchup is 番茄酱, wherever you order your fries."
      ],
      "ex": [
       {
@@ -85,7 +85,7 @@
       }
      ],
      "q": {
-      "q": "Your chips need ketchup. What do you ask for?",
+      "q": "Your fries need ketchup. What do you ask for?",
       "o": [
        "土豆酱",
        "番茄酱",
@@ -118,7 +118,7 @@
       }
      ],
      "q": {
-      "q": "A friend eats only white rice and crisps. They are very…",
+      "q": "A friend eats only white rice and chips. They are very…",
       "o": [
        "挑食",
        "能干",
@@ -309,7 +309,7 @@
       },
       {
        "s": "我 把 老板 炒 了 ， 明天 去 旅游 ！",
-       "e": "I've sacked my boss. I'm off travelling tomorrow!",
+       "e": "I've sacked my boss. I'm off traveling tomorrow!",
        "ok": true
       },
       {
@@ -365,7 +365,7 @@
      "t": "Why couples won't share a pear",
      "b": [
       "梨 sounds exactly like 离, “to leave”. So 分梨, sharing a pear, sounds just like 分离, parting. Some people really won't cut one pear in two for a couple. Everyone gets a whole one.",
-      "Mandarins have better luck. 橘 sounds a bit like 吉, “lucky”, so they are a favourite at New Year, especially in the south. Same fruit bowl, very different careers."
+      "Mandarins have better luck. 橘 sounds a bit like 吉, “lucky”, so they are a favorite at New Year, especially in the south. Same fruit bowl, very different careers."
      ],
      "ex": [
       {
@@ -380,7 +380,7 @@
       }
      ],
      "q": {
-      "q": "Two newlyweds, one pear. What would a superstitious granny say?",
+      "q": "Two newlyweds, one pear. What would a superstitious grandma say?",
       "o": [
        "一人吃一个！",
        "你们分着吃！",
@@ -874,7 +874,7 @@
      },
      {
       "s": "她 赶紧 陪 姑娘 去 医院 。 路上 ， 姑娘 的 脸 红 得 像 番茄 ， 晓雨 的 脸 白 得 像 豆腐 。",
-      "e": "She rushed the young woman to hospital. On the way, the young woman's face was as red as a tomato, and Xiaoyu's was as white as tofu."
+      "e": "She rushed the young woman to the hospital. On the way, the young woman's face was as red as a tomato, and Xiaoyu's was as white as tofu."
      },
      {
       "s": "还好 ， 医生 说 不 严重 。 “ 真 对不起 ， 我 欠 你 一 顿 饭 。 ” 晓雨 说 。",
@@ -996,7 +996,7 @@
      "t": "“Doggy bag, please!” Is that embarrassing?",
      "b": [
       "Not at all. Wrapping up leftovers is completely normal, and Chinese campaigns against food waste encourage it. Wave at the last three dumplings and say “打包！”. A box will appear.",
-      "打包 covers takeaway too: 打包带走. Outside restaurants it means packing things up, such as boxes before moving house. No dogs are involved in any of these."
+      "打包 covers takeout too: 打包带走. Outside restaurants it means packing things up, such as boxes before moving house. No dogs are involved in any of these."
      ],
      "ex": [
       {
@@ -1044,7 +1044,7 @@
       },
       {
        "s": "你 等待 我 一下 ， 我 去 洗手间 。",
-       "e": "Far too grand for a trip to the loo. Say 等我一下.",
+       "e": "Far too grand for a trip to the bathroom. Say 等我一下.",
        "ok": false
       }
      ],
@@ -1061,7 +1061,7 @@
     {
      "t": "点赞 has escaped from the phone",
      "b": [
-      "It began as tapping the thumbs-up on a post. Now people say it aloud to praise real life: 为你点赞！ You helped a granny carry her bags? 点赞.",
+      "It began as tapping the thumbs-up on a post. Now people say it aloud to praise real life: 为你点赞！ You helped a grandma carry her bags? 点赞.",
       "The person or post you like goes in front, with 给 or 为. And you can't turn it up with 很: 点赞 is something you do, not something you feel."
      ],
      "ex": [
@@ -1120,7 +1120,7 @@
      },
      {
       "s": "话 没 说完 ， 电话 就 响 了 。 有人 要 预订 座位 ， 有人 问 能不能 打包 ， 还有人 问 能不能 配送 到 上海 。",
-      "e": "Before he could finish, the phone rang. Some people wanted to book a table, some asked about takeaway, and someone even asked if they delivered to Shanghai."
+      "e": "Before he could finish, the phone rang. Some people wanted to book a table, some asked about takeout, and someone even asked if they delivered to Shanghai."
      },
      {
       "s": "“ 好 的 ， 我们 尽快 给 您 回 电话 ！ ” 晓雨 左手 拿 着 电话 ， 右手 写字 ， 头发 都 乱 了 。",
@@ -1132,7 +1132,7 @@
      },
      {
       "s": "十一 点 ， 晓雨 打开 门 ， 一下子 说 不 出 话 来 ： 门口 排 起 了 长队 ， 所有 人 都 在 等待 开门 。",
-      "e": "At eleven, Xiaoyu opened the door and was lost for words. There was a long queue outside, and everyone was waiting for them to open."
+      "e": "At eleven, Xiaoyu opened the door and was lost for words. There was a long line outside, and everyone was waiting for them to open."
      }
     ],
     "qs": [
@@ -1170,7 +1170,7 @@
    "id": "3b",
    "en": "Eat out at a night market",
    "zh": "逛夜市，吃小吃",
-   "goal": "Order snacks and sweets, say something tastes wonderful and collect what you ordered.",
+   "goal": "Order snacks and candy, say something tastes wonderful and collect what you ordered.",
    "icon": "🍢",
    "lead": {
     "en": "You only popped into the night market for a quick look. That was six skewers, one hotpot and two ice creams ago.",
@@ -1229,7 +1229,7 @@
     {
      "t": "Is 点心 just “dim sum”?",
      "b": [
-      "“Dim sum” is simply 点心 in Cantonese. In Guangdong it includes plenty of savoury things, like shrimp dumplings. In the north, 点心 makes people think of cakes and pastries, the kind you take to relatives.",
+      "“Dim sum” is simply 点心 in Cantonese. In Guangdong it includes plenty of savory things, like shrimp dumplings. In the north, 点心 makes people think of cakes and pastries, the kind you take to relatives.",
       "甜品 is always sweet and often arrives in a bowl or a glass. 小吃 is local street food, sweet or not. So stinky tofu is a 小吃 and never, ever a 甜品."
      ],
      "ex": [
@@ -1268,7 +1268,7 @@
      "ex": [
       {
        "s": "下雨天 ， 坐 在 窗边 慢慢 品茶 。",
-       "e": "On a rainy day, sit by the window and savour your tea slowly.",
+       "e": "On a rainy day, sit by the window and savor your tea slowly.",
        "ok": true
       },
       {
@@ -1278,7 +1278,7 @@
       },
       {
        "s": "渴 死 了 ， 快 让 我 品 一 瓶 水 ！",
-       "e": "Nobody savours a bottle of water when dying of thirst. Say 喝.",
+       "e": "Nobody savors a bottle of water when dying of thirst. Say 喝.",
        "ok": false
       }
      ],
@@ -1301,7 +1301,7 @@
      "ex": [
       {
        "s": "他 喝 醉 了 ， 抱 着 树 叫 妈妈 。",
-       "e": "He got drunk, hugged a tree and called it Mum.",
+       "e": "He got drunk, hugged a tree and called it Mom.",
        "ok": true
       },
       {
@@ -1333,7 +1333,7 @@
      },
      {
       "s": "椅子 不 够 ， 邻居 们 就 从 家 里 搬 来 。 小 院子 热闹 得 像 夜市 。",
-      "e": "There weren't enough chairs, so the neighbours carried some over from their homes. The little courtyard was as lively as a night market."
+      "e": "There weren't enough chairs, so the neighbors carried some over from their homes. The little courtyard was as lively as a night market."
      },
      {
       "s": "陈浩 端 茶 ， 马克 洗 碗 ， 谁 都 没 时间 说话 。",

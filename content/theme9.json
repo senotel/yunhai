@@ -176,7 +176,7 @@
        "k": "开幕",
        "g": "(of an event) to open, to begin",
        "s": "艺术节 昨天 晚上 在 市 剧院 开幕 ， 吸引 了 不少 观众 。",
-       "e": "The arts festival opened at the city theatre last night and drew a large audience.",
+       "e": "The arts festival opened at the city theater last night and drew a large audience.",
        "x": [
         "起飞",
         "出生"
@@ -262,7 +262,7 @@
        "k": "至",
        "g": "to, until (formal)",
        "s": "图书馆 周一 至 周五 开门 ， 周末 休息 。",
-       "e": "The library is open Monday to Friday and closed at weekends.",
+       "e": "The library is open Monday to Friday and closed on weekends.",
        "x": [
         "离",
         "被"
@@ -275,7 +275,7 @@
       "ex": [
        {
         "s": "茶叶 展览 自 五月 十 日 至 十五 日 举行 。",
-        "e": "The tea exhibition will be held from 10 to 15 May."
+        "e": "The tea exhibition will be held from May 10 to 15."
        },
        {
         "s": "自 早上 九 点 至 下午 五 点 ， 这 条 街 禁止 停车 。",
@@ -381,7 +381,7 @@
       },
       {
        "k": "规模",
-       "g": "scale, size (of an organisation or event)",
+       "g": "scale, size (of an organization or event)",
        "s": "这个 工厂 的 规模 很 大 ， 有 五千 多 名 工人 。",
        "e": "This factory is large-scale, with over five thousand workers.",
        "x": [
@@ -578,7 +578,7 @@
      ],
      "grammar": {
       "p": "以……为……",
-      "n": "\"To take … as …\". It is fairly formal and describes what something is based on or centred around, as in 以……为主 (mainly). 以 here is not the 以 of 以前 or 以后.",
+      "n": "\"To take … as …\". It is fairly formal and describes what something is based on or centered around, as in 以……为主 (mainly). 以 here is not the 以 of 以前 or 以后.",
       "ex": [
        {
         "s": "这 家 店 一直 以 质量 第一 为 原则 。",
@@ -951,7 +951,7 @@
        "k": "形状",
        "g": "shape",
        "s": "所有 饼干 都 是 星星 的 形状 。",
-       "e": "The biscuits are all star-shaped.",
+       "e": "The cookies are all star-shaped.",
        "x": [
         "价格",
         "脾气"
@@ -1110,9 +1110,9 @@
       },
       {
        "k": "机构",
-       "g": "institution, organisation",
+       "g": "institution, organization",
        "s": "这 家 教育 机构 专门 为 孩子 提供 英语 课程 。",
-       "e": "This educational organisation specialises in English courses for children.",
+       "e": "This educational organization specializes in English courses for children.",
        "x": [
         "心情",
         "规定"
@@ -1157,7 +1157,7 @@
       {
        "w": "陈浩",
        "s": "李 老师 ， 听说 你们 机构 专门 研究 茶叶 ？",
-       "e": "Teacher Li, I hear your institute specialises in tea research?"
+       "e": "Teacher Li, I hear your institute specializes in tea research?"
       },
       {
        "w": "李老师",
@@ -1480,9 +1480,9 @@
      "words": [
       {
        "k": "组织",
-       "g": "to organise; organisation",
+       "g": "to organize; organization",
        "s": "学校 每年 春天 都 组织 学生 去 山上 种 树 。",
-       "e": "Every spring the school organises a trip for students to plant trees on the hills.",
+       "e": "Every spring the school organizes a trip for students to plant trees on the hills.",
        "x": [
         "制造",
         "复印"
@@ -1502,7 +1502,7 @@
        "k": "组合",
        "g": "to combine, to put together; combination",
        "s": "这 两 种 颜色 的 组合 很 好看 。",
-       "e": "These two colours look good together.",
+       "e": "These two colors look good together.",
        "x": [
         "营业",
         "后悔"
@@ -1611,7 +1611,7 @@
       {
        "w": "王大爷",
        "s": "电脑 我 不 懂 ， 我 来 组织 邻居 们 试喝 ！",
-       "e": "I don't understand computers. I'll organise the neighbours for a tasting!"
+       "e": "I don't understand computers. I'll organize the neighbors for a tasting!"
       }
      ],
      "qs": [
@@ -1750,7 +1750,7 @@
       {
        "w": "陈浩",
        "s": "颜色 呢 ？ 几 种 盒子 应该 统一 吧 ？",
-       "e": "What about the colour? The different boxes should match, right?"
+       "e": "What about the color? The different boxes should match, right?"
       },
       {
        "w": "林晓雨",
@@ -1844,7 +1844,7 @@
        "k": "广泛",
        "g": "wide-ranging, extensive",
        "s": "手机 的 用途 非常 广泛 ， 几乎 什么 事 都 能 做 。",
-       "e": "Mobile phones have a very wide range of uses; they can do almost anything.",
+       "e": "Cell phones have a very wide range of uses; they can do almost anything.",
        "x": [
         "幽默",
         "礼貌"

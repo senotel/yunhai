@@ -93,7 +93,7 @@
      "t": "反正 is not your “anyway”",
      "b": [
       "反正 means “whatever happens, this stays true”: 不用着急，反正还早. It's relaxed and friendly when you comfort someone. With 我不去 after it, it's the sound of a door closing.",
-      "But English “anyway” also changes the subject, and 反正 can't. For “Anyway, how's your mum?”, use 对了."
+      "But English “anyway” also changes the subject, and 反正 can't. For “Anyway, how's your mom?”, use 对了."
      ],
      "ex": [
       {
@@ -241,7 +241,7 @@
    "goal": "Give reasons, admit or deny a point, and react when things turn out as expected or not.",
    "icon": "📣",
    "lead": {
-    "en": "You want Friday off. Your boss wants a good reason. You have prepared three, and only one of them involves your neighbour's parrot.",
+    "en": "You want Friday off. Your boss wants a good reason. You have prepared three, and only one of them involves your neighbor's parrot.",
     "b": "office",
     "o": "🧑‍💼 72 88 42; 😅 28 92 34; 🦜 30 42 22"
    },
@@ -364,7 +364,7 @@
      "ex": [
       {
        "s": "我 赞成 你 的 想法 。",
-       "e": "I'm in favour of your idea.",
+       "e": "I'm in favor of your idea.",
        "ok": true
       },
       {
@@ -470,7 +470,7 @@
    "goal": "Draw a conclusion from evidence, and compare two things that look alike.",
    "icon": "🔍",
    "lead": {
-    "en": "Your flatmate says that you finished the milk. You have a chart, two witnesses and a very strong theory about the cat.",
+    "en": "Your roommate says that you finished the milk. You have a chart, two witnesses and a very strong theory about the cat.",
     "b": "kitchen",
     "o": "📊 20 52 30; 🧐 40 90 38; 🥛 66 94 18; 🐱 86 92 26"
    },
@@ -503,14 +503,14 @@
       "b": "street",
       "o": "👩‍🦱 28 90 42; 🐩 72 90 44",
       "s": "妈妈 跟 小狗 的 头发 很 相似 。",
-      "e": "Mum's hair and the dog's are very alike.",
-      "hint": "Mum and dog: spot the difference"
+      "e": "Mom's hair and the dog's are very alike.",
+      "hint": "Mom and dog: spot the difference"
      },
      {
       "b": "shop",
       "o": "💈 50 72 26; 👩‍🦱 20 92 32; 🐩 80 92 34; ✂️ 50 94 14",
       "s": "原来 她们 去 同一 家 理发店 。",
-      "e": "It turns out they go to the same hairdresser's.",
+      "e": "It turns out they go to the same hair salon.",
       "hint": "Aha! One shop for both of them"
      },
      {
@@ -583,7 +583,7 @@
       "q": "“你太主观了。” How should you feel?",
       "o": [
        "Praised",
-       "Criticised",
+       "Criticized",
        "Invited to dinner"
       ],
       "a": 1
@@ -631,7 +631,7 @@
     "p": [
      {
       "s": "离 比赛 只有 十 天 了 ， 晓雨 第一 次 在 大家 面前 练习 。 王大爷 坐 在 最 前面 ， 还 带 了 吃 的 ， 像 看 电影 一样 。",
-      "e": "With only ten days to go, Xiaoyu practised in front of everyone for the first time. Grandpa Wang sat right at the front with snacks, as if he were at the cinema."
+      "e": "With only ten days to go, Xiaoyu practiced in front of everyone for the first time. Grandpa Wang sat right at the front with snacks, as if he were at the movie theater."
      },
      {
       "s": "她 讲 了 十 分钟 ， 概括 起来 只有 一 个 结论 ： 老 店 比 新 店 好 。",
@@ -761,7 +761,7 @@
      "t": "当: dāng or dàng?",
      "b": [
       "One character, two tones. With dāng you do the job: 当老师, 当经理. With dàng you only treat something as something: 我把他当弟弟. 当作 is always dàngzuò.",
-      "The favourite dàng is 当真, “to take seriously”. 我开玩笑的，别当真 saves many friendships. So: becoming a doctor is dāng, and being mistaken for one is dàng."
+      "The favorite dàng is 当真, “to take seriously”. 我开玩笑的，别当真 saves many friendships. So: becoming a doctor is dāng, and being mistaken for one is dàng."
      ],
      "ex": [
       {
@@ -1167,7 +1167,7 @@
       "b": "room",
       "o": "📦 50 76 34; 😯 16 88 28; 😮 84 88 28; 🤔 50 98 24; ❓ 50 26 12",
       "s": "大家 围 着 一 个 神秘 的 箱子 。",
-      "e": "Everyone is gathered round a mysterious box.",
+      "e": "Everyone is gathered around a mysterious box.",
       "hint": "Where is everyone standing?"
      },
      {
@@ -1214,7 +1214,7 @@
      "t": "依然 sounds like a love song",
      "b": [
       "依然 means “still”, but with long hair and a sad piano. 我依然爱你 is a song. 老街依然热闹 is good writing.",
-      "At home, use 还 or 还是. Ask your flatmate 你依然在洗澡吗？ and you've turned a queue for the bathroom into a poem. It takes just as long, though."
+      "At home, use 还 or 还是. Ask your roommate 你依然在洗澡吗？ and you've turned a line for the bathroom into a poem. It takes just as long, though."
      ],
      "ex": [
       {
@@ -1322,7 +1322,7 @@
      },
      {
       "s": "“ 我 姥姥 的 茶馆 曾经 就 是 这样 。 那 段 日子 很 艰苦 ， 我们 依靠 的 是 邻居 和 朋友 。 ”",
-      "e": "“My grandma's teahouse was once just like that. They were hard times, and what we relied on was our neighbours and friends.”"
+      "e": "“My grandma's teahouse was once just like that. They were hard times, and what we relied on was our neighbors and friends.”"
      },
      {
       "s": "“ 正如 姥姥 说 的 ， 茶 凉 了 可以 再 倒 ， 人 走 了 就 难以 再 见 。 总之 ， 老 店 能 活 下来 ， 是 因为 人 。 ”",
@@ -1342,7 +1342,7 @@
      },
      {
       "s": "此时 ， 院子 里 ， 大家 正 围 着 桌子 看 姥姥 和 周明 下棋 。",
-      "e": "At this moment, out in the courtyard, everyone was gathered round the table watching Grandma and Zhou Ming play chess."
+      "e": "At this moment, out in the courtyard, everyone was gathered around the table watching Grandma and Zhou Ming play chess."
      },
      {
       "s": "“ 四十 年 了 ， 你 还是 如此 粗心 ！ ” “ 我 绝对 没 看 错 ！ ” 王大爷 刚 想 帮忙 ， 两 位 老人 一起 说 ： “ 你 别 说话 ！ ”",

@@ -94,7 +94,7 @@
      ],
      "grammar": {
       "p": "动词 + 得 / 不 + 出来",
-      "n": "出来 after a verb can mean that something is produced or recognised, not only that it physically comes out. Put 得 or 不 in the middle to say whether you can do it. Any 了 goes at the end of the sentence, not after the verb.",
+      "n": "出来 after a verb can mean that something is produced or recognized, not only that it physically comes out. Put 得 or 不 in the middle to say whether you can do it. Any 了 goes at the end of the sentence, not after the verb.",
       "ex": [
        {
         "s": "键盘 坏 了 ， 这个 字 打 不 出来 。",
@@ -177,7 +177,7 @@
        "k": "程序",
        "g": "program (computer); procedure",
        "s": "先 退出 程序 ， 再 重新 打开 。",
-       "e": "Close the programme first, then open it again.",
+       "e": "Close the program first, then open it again.",
        "x": [
         "日记",
         "地址"
@@ -341,7 +341,7 @@
        "k": "软件",
        "g": "software, app",
        "s": "我 想 找 一 个 可以 练习 听力 的 手机 软件 。",
-       "e": "I want to find a phone app I can practise listening with.",
+       "e": "I want to find a phone app I can practice listening with.",
        "x": [
         "温度",
         "饮料"
@@ -663,7 +663,7 @@
      },
      {
       "s": "“ 订座 、 买 茶 、 看 活动 ， 三 个 功能 都 做 好 了 。 ” 他 把 屏幕 转 向 林晓雨 。",
-      "e": "\"Booking seats, buying tea, checking events: all three features are done.\" He turned the screen towards Lin Xiaoyu."
+      "e": "\"Booking seats, buying tea, checking events: all three features are done.\" He turned the screen toward Lin Xiaoyu."
      },
      {
       "s": "第二 天 ， 门口 贴 上 了 二维码 。 王大爷 第一 个 下载 ， 成 了 第一 个 注册 用户 。",
@@ -1031,7 +1031,7 @@
       {
        "w": "客服",
        "s": "是 我们 的 问题 。 查 到 了 ， 快递 今天 下午 就 到 。",
-       "e": "That's our fault. I've found it: the parcel will arrive this afternoon."
+       "e": "That's our fault. I've found it: the package will arrive this afternoon."
       },
       {
        "w": "客户",
@@ -1122,7 +1122,7 @@
        "k": "长度",
        "g": "length",
        "s": "这 条 裤子 的 长度 正好 ， 不用 改 了 。",
-       "e": "The length of these trousers is just right; no need to alter them.",
+       "e": "The length of these pants is just right; no need to alter them.",
        "x": [
         "温度",
         "速度"
@@ -1222,7 +1222,7 @@
      ]
     },
     {
-     "en": "A rumour spreads",
+     "en": "A rumor spreads",
      "zh": "消息传开了",
      "words": [
       {
@@ -1385,7 +1385,7 @@
      },
      {
       "s": "消息 传 得 很 快 ， 一 个 上午 就 有 十 位 客户 取消 了 订单 。",
-      "e": "Word spread fast. In a single morning, ten customers cancelled their orders."
+      "e": "Word spread fast. In a single morning, ten customers canceled their orders."
      },
      {
       "s": "“ 让 平台 把 它 删 了 ！ ” 王大爷 气 得 直 敲 桌子 。",
@@ -1455,7 +1455,7 @@
        "k": "电视台",
        "g": "TV station",
        "s": "她 在 电视台 工作 ， 负责 每天 的 天气 节目 。",
-       "e": "She works at a TV station, where she is in charge of the daily weather programme.",
+       "e": "She works at a TV station, where she is in charge of the daily weather program.",
        "x": [
         "冰箱",
         "袜子"
@@ -1562,7 +1562,7 @@
       {
        "w": "王大爷",
        "s": "我 是 邻居 ， 不过 时刻 准备 着 帮忙 ！",
-       "e": "I'm a neighbour, but I'm always ready to help!"
+       "e": "I'm a neighbor, but I'm always ready to help!"
       }
      ],
      "qs": [
@@ -2040,7 +2040,7 @@
      },
      {
       "s": "节目 播出 以后 ， 好 几 家 媒体 也 报道 了 这 件 事 。",
-      "e": "After the programme went out, several other media outlets reported the story too."
+      "e": "After the program went out, several other media outlets reported the story too."
      },
      {
       "s": "几 天 后 ， 一 个 年轻人 低 着 头 走 进来 ： “ 那 条 评论 是 我 写 的 。 别人 给 我 钱 ， 其实 我 没 来 过 。 对不起 。 ”",

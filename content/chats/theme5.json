@@ -38,7 +38,7 @@
     },
     {
      "a": "我 今天 做 数学 题 怎么 老是 错 ？",
-     "ae": "Why do I keep getting my maths wrong today?",
+     "ae": "Why do I keep getting my math wrong today?",
      "b": "你 的 大脑 需要 休息 一下 。",
      "be": "Your brain needs a bit of a rest.",
      "x": [
@@ -72,7 +72,7 @@
      "a": "咱们 怎么 去 山 下 那 家 饭馆 ？",
      "ae": "How shall we get to that restaurant at the foot of the hill?",
      "b": "步行 就 行 ， 只有 一 公里 。",
-     "be": "We can just walk. It's only a kilometre.",
+     "be": "We can just walk. It's only a kilometer.",
      "x": [
       "我们 是 步行 去 的 ， 不 远 。",
       "六 点 去 就 行 ， 现在 人 太 多 。"
@@ -86,14 +86,14 @@
     },
     {
      "a": "爷爷 ， 您 怎么 走 得 比 我 还 快 ？",
-     "ae": "Grandad, how come you walk even faster than me?",
+     "ae": "Grandpa, how come you walk even faster than me?",
      "b": "我 天天 锻炼 ， 体力 比 你 好 。",
      "be": "I exercise every day. I've got more stamina than you.",
      "x": [
       "我 天天 锻炼 ， 可是 走 得 很 慢 。",
       "你 天天 锻炼 ， 体力 比 我 好 。"
      ],
-     "q": "Why is Grandad so quick?",
+     "q": "Why is Grandpa so quick?",
      "o": [
       "He exercises every day",
       "He is in a great hurry",
@@ -104,7 +104,7 @@
      "a": "你 怎么 知道 是 爸爸 回来 了 ？",
      "ae": "How did you know it was Dad coming home?",
      "b": "我 听 得 出 他 的 脚步 声 。",
-     "be": "I can recognise the sound of his footsteps.",
+     "be": "I can recognize the sound of his footsteps.",
      "x": [
       "爸爸 是 昨天 晚上 回来 的 。",
       "我 听 不 出 他 的 脚步 声 。"
@@ -172,14 +172,14 @@
     },
     {
      "t": "跑步 比赛 只 剩 最后 两百 米 了 ， 你 在 旁边 给 朋友 加油 ， 你 喊 ：",
-     "e": "There are only 200 metres left in the race. You're cheering your friend on from the side. You shout:",
+     "e": "There are only 200 meters left in the race. You're cheering your friend on from the side. You shout:",
      "o": [
       "快 加速 ， 前面 只有 一 个 人 了 ！",
       "慢 一点儿 ， 还 剩 两百 米 呢 ！"
      ],
      "oe": [
       "Speed up! There's only one person ahead of you!",
-      "Slow down! There are still 200 metres to go!"
+      "Slow down! There are still 200 meters to go!"
      ]
     }
    ],
@@ -193,7 +193,7 @@
     },
     {
      "s": "昨天 爬 了 一 天 山 ， 今天 我 的 腿 软 得 像 面条儿 ， 下 楼 比 八十 岁 的 奶奶 还 慢 。",
-     "e": "I climbed a mountain all day yesterday. Today my legs are as limp as noodles and I go downstairs slower than my 80-year-old gran.",
+     "e": "I climbed a mountain all day yesterday. Today my legs are as limp as noodles and I go downstairs slower than my 80-year-old grandma.",
      "q": "爬 完 山 以后 ， 他 的 腿 没有 力气 了 。",
      "qe": "After climbing the mountain, his legs had no strength left.",
      "a": true
@@ -293,7 +293,7 @@
      "q": "Why is the ambulance late?",
      "o": [
       "A traffic jam",
-      "A flat tyre",
+      "A flat tire",
       "A wrong address"
      ]
     },
@@ -310,7 +310,7 @@
      "o": [
       "Rescued it from a river",
       "Found it in the street",
-      "Got it from a neighbour"
+      "Got it from a neighbor"
      ]
     },
     {
@@ -342,14 +342,14 @@
      "o": [
       "Their son has a fever",
       "Their son works there",
-      "Their father is ill"
+      "Their father is sick"
      ]
     }
    ],
    "says": [
     {
      "t": "外面 零下 十 摄氏度 ， 儿子 只 穿 着 毛衣 就 要 出门 ， 你 说 ：",
-     "e": "It's minus ten outside and your son is about to go out in just a jumper. You say:",
+     "e": "It's minus ten outside and your son is about to go out in just a sweater. You say:",
      "o": [
       "穿上 大衣 ， 戴上 手套 ， 以免 着凉 。",
       "脱 了 大衣 和 手套 吧 ， 以免 太 热 。"
@@ -406,16 +406,16 @@
     },
     {
      "s": "感冒 刚 好 ， 我 的 身体 还 有点儿 弱 ， 妈妈 每天 都 给 我 做 鸡 汤 。 现在 我 看见 鸡 就 想 跑 。",
-     "e": "I've just got over a cold and I'm still a bit weak, so Mum makes me chicken soup every day. Now when I see a chicken I want to run.",
+     "e": "I've just got over a cold and I'm still a bit weak, so Mom makes me chicken soup every day. Now when I see a chicken I want to run.",
      "q": "他 还 想 多 喝 几 天 鸡 汤 。",
      "qe": "He'd like a few more days of chicken soup.",
      "a": false
     },
     {
      "s": "会 开 到 一半 ， 经理 说 有 件 紧急 的 事 ， 立刻 跑 了 出去 。 后来 我们 才 知道 ， 他 是 去 拿 外卖 。",
-     "e": "Halfway through the meeting the manager said something urgent had come up and ran straight out. We found out later he'd gone to fetch his takeaway.",
+     "e": "Halfway through the meeting the manager said something urgent had come up and ran straight out. We found out later he'd gone to fetch his takeout.",
      "q": "经理 跑 出去 是 因为 他 突然 生病 了 。",
-     "qe": "The manager ran out because he suddenly felt ill.",
+     "qe": "The manager ran out because he suddenly felt sick.",
      "a": false
     },
     {
@@ -448,14 +448,14 @@
     },
     {
      "a": "请问 ， 李 奶奶 住 在 几 号 病房 ？",
-     "ae": "Excuse me, which ward is Granny Li in?",
+     "ae": "Excuse me, which ward is Grandma Li in?",
      "b": "她 住 在 三 楼 的 六 号 病房 。",
      "be": "She's in Ward 6 on floor three.",
      "x": [
       "她 是 上 个 星期六 住 进来 的 。",
       "她 在 这儿 住 了 六 天 了 。"
      ],
-     "q": "Where is Granny Li?",
+     "q": "Where is Grandma Li?",
      "o": [
       "Ward 6, third floor",
       "Ward 3, sixth floor",
@@ -474,7 +474,7 @@
      "q": "Why isn't the second person going to Beijing?",
      "o": [
       "Someone else is going",
-      "The trip was cancelled",
+      "The trip was canceled",
       "The date was changed"
      ]
     },
@@ -562,7 +562,7 @@
    "says": [
     {
      "t": "妈妈 今天 出院 ， 她 已经 穿 好 大衣 ， 急 着 要 走 ， 你 说 ：",
-     "e": "Mum is leaving hospital today. She has her coat on and is in a hurry to go. You say:",
+     "e": "Mom is leaving hospital today. She has her coat on and is in a hurry to go. You say:",
      "o": [
       "等 一下 ， 出院 手续 还 没 办 完 呢 。",
       "快 走 吧 ， 出院 手续 不用 办 了 。"
@@ -574,7 +574,7 @@
     },
     {
      "t": "你 要 去 爬 雪山 ， 妈妈 担心 你 受伤 以后 没 钱 看病 ， 你 说 ：",
-     "e": "You're off to climb a snowy mountain. Mum worries you couldn't pay for treatment if you got hurt. You say:",
+     "e": "You're off to climb a snowy mountain. Mom worries you couldn't pay for treatment if you got hurt. You say:",
      "o": [
       "放心 吧 ， 我 已经 买 了 保险 。",
       "放心 吧 ， 我 从来 不 买 保险 。"
@@ -727,15 +727,15 @@
      "a": "你 的 右 腿 是 怎么 伤 的 ？",
      "ae": "How did you hurt your right leg?",
      "b": "是 踢 足球 的 时候 伤 的 。",
-     "be": "I hurt it playing football.",
+     "be": "I hurt it playing soccer.",
      "x": [
       "是 上 个 星期天 下午 伤 的 。",
       "是 在 学校 门口 伤 的 。"
      ],
      "q": "How was the leg hurt?",
      "o": [
-      "Playing football",
-      "Watching football",
+      "Playing soccer",
+      "Watching soccer",
       "Playing basketball"
      ]
     },
@@ -751,7 +751,7 @@
      "q": "Why is the second person tired?",
      "o": [
       "Five days of overtime",
-      "Five days of travelling",
+      "Five days of traveling",
       "Five nights without sleep"
      ]
     },
@@ -787,7 +787,7 @@
     },
     {
      "t": "朋友 拿 着 一 张 上 个 月 的 电影 票 ， 今天 还 想 用 ， 你 说 ：",
-     "e": "A friend is holding a cinema ticket from last month and wants to use it today. You say:",
+     "e": "A friend is holding a movie theater ticket from last month and wants to use it today. You say:",
      "o": [
       "这 张 票 已经 无效 了 ， 重新 买 吧 。",
       "这 张 票 没 问题 ， 直接 进去 吧 。"
@@ -817,8 +817,8 @@
       "她 的 话 伤害 了 你 ， 让 她 道歉 吧 。"
      ],
      "oe": [
-      "Your words hurt her. Go and apologise, quickly.",
-      "Her words hurt you. Make her apologise."
+      "Your words hurt her. Go and apologize, quickly.",
+      "Her words hurt you. Make her apologize."
      ]
     }
    ],
@@ -832,7 +832,7 @@
     },
     {
      "s": "我 跟 丈夫 约 好 八 点 看 电影 ， 可是 他 始终 没 来 。 后来 才 知道 ， 他 在 另 一 家 电影院 等 了 我 一 晚上 。",
-     "e": "I'd arranged to see a film with my husband at eight, but he never came. I found out later he'd waited for me all evening at another cinema.",
+     "e": "I'd arranged to see a film with my husband at eight, but he never came. I found out later he'd waited for me all evening at another movie theater.",
      "q": "丈夫 忘 了 看 电影 的 事 。",
      "qe": "The husband forgot about the film.",
      "a": false
@@ -938,14 +938,14 @@
     },
     {
      "a": "奶奶 ， 您 怎么 保持 得 这么 年轻 ？",
-     "ae": "Gran, how do you stay so young?",
+     "ae": "Grandma, how do you stay so young?",
      "b": "我 每天 都 笑 ， 从来 不 生气 。",
      "be": "I laugh every day and never get angry.",
      "x": [
       "我 每天 都 生气 ， 从来 不 笑 。",
       "你 还 年轻 ， 应该 多 笑 。"
      ],
-     "q": "What is Gran's secret?",
+     "q": "What is Grandma's secret?",
      "o": [
       "Laughing every day",
       "Walking every day",
@@ -1000,7 +1000,7 @@
     },
     {
      "t": "你 在 药店 工作 ， 一 位 顾客 想 换 已经 打开 的 药 ， 你 说 ：",
-     "e": "You work in a chemist's. A customer wants to exchange medicine that has been opened. You say:",
+     "e": "You work in a pharmacy. A customer wants to exchange medicine that has been opened. You say:",
      "o": [
       "抱歉 ， 药品 打开 以后 就 不 能 换 了 。",
       "没 问题 ， 药品 打开 以后 才 能 换 。"
@@ -1038,9 +1038,9 @@
    "notes": [
     {
      "s": "在 王 大夫 的 治疗 下 ， 爷爷 的 腿 好 多 了 。 昨天 他 没 告诉 我们 ， 自己 去 公园 跳 了 两 个 小时 舞 。",
-     "e": "Under Dr Wang's treatment, Grandad's leg is much better. Yesterday, without telling us, he went to the park and danced for two hours.",
+     "e": "Under Dr Wang's treatment, Grandpa's leg is much better. Yesterday, without telling us, he went to the park and danced for two hours.",
      "q": "爷爷 现在 已经 可以 跳舞 了 。",
-     "qe": "Grandad is able to dance now.",
+     "qe": "Grandpa is able to dance now.",
      "a": true
     },
     {
@@ -1052,7 +1052,7 @@
     },
     {
      "s": "以前 我 总 说 妈妈 做饭 太 慢 ， 今天 自己 做 了 一 顿 晚饭 ， 才 体会 到 她 每天 有 多 辛苦 。",
-     "e": "I always used to say Mum was slow at cooking. Today I made dinner myself and finally understood how hard she works every day.",
+     "e": "I always used to say Mom was slow at cooking. Today I made dinner myself and finally understood how hard she works every day.",
      "q": "他 现在 知道 做饭 不 轻松 了 。",
      "qe": "He now knows that cooking isn't easy.",
      "a": true
@@ -1135,14 +1135,14 @@
     },
     {
      "a": "奶奶 ， 您 今天 哪儿 不 舒服 ？",
-     "ae": "Granny, what's bothering you today?",
+     "ae": "Grandma, what's bothering you today?",
      "b": "我 的 背 疼 得 睡 不 着 。",
      "be": "My back hurts so much I can't sleep.",
      "x": [
       "我 是 从 昨天 开始 不 舒服 的 。",
       "你 的 背 疼 得 厉害 吗 ？"
      ],
-     "q": "What is Granny's problem?",
+     "q": "What is Grandma's problem?",
      "o": [
       "Her back hurts",
       "Her leg hurts",
@@ -1194,7 +1194,7 @@
      "o": [
       "A trip together",
       "A job together",
-      "A flat together"
+      "An apartment together"
      ]
     }
    ],

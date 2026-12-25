@@ -46,15 +46,15 @@ if (alone && navigator.serviceWorker && (location.protocol === 'https:' || /^(lo
 const sw = (key, on, title, sub = '') => `<li><button data-sw="${key}" role="switch" aria-checked="${on}"><span><b>${title}</b>${sub ? `<small>${sub}</small>` : ''}</span><i class="switch"></i></button></li>`;
 const stepper = (key, v, less, more) => `<div class="step3" data-step="${key}"><button data-c="-5" aria-label="${less}">${icon('minus')}</button><output class="num" aria-live="polite">${v}</output><button data-c="5" aria-label="${more}">${icon('plus')}</button></div>`;
 const LIMIT = { count: [5, 50] };
-const CREDITS = [['Voices', 'Single words read by Yue Tan, from Audio-CMN (Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez, 2015), CC BY-SA 4.0, trimmed and levelled. Sentences by Qwen3-TTS and Kokoro-82M v1.1-zh, Apache 2.0.'], ['Photographs', 'Photographers on Pexels, under the Pexels licence.'], ['Sound effects', 'Kenney Interface Sounds, CC0.'], ['Icons', 'Phosphor, MIT.'], ['Characters', 'Strokes and parts from Make Me a Hanzi (Arphic and LGPL licences), drawn with Hanzi Writer, MIT.'], ['Dictionary', 'CC-CEDICT and Wiktionary, CC BY-SA 4.0, adapted. Example sentences from Tatoeba, CC BY 2.0, and Wiktionary, CC BY-SA 4.0.'], ['Word list', 'HSK 3.0 level 5, from harukicoder/hsk30, MIT.'], ['Review timing', 'FSRS-5, with its published weights.'], ['Type', 'Geist, OFL.']];
+const CREDITS = [['Voices', 'Single words read by Yue Tan, from Audio-CMN (Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez, 2015), CC BY-SA 4.0, trimmed and leveled. Sentences by Qwen3-TTS and Kokoro-82M v1.1-zh, Apache 2.0.'], ['Photographs', 'Photographers on Pexels, under the Pexels license.'], ['Sound effects', 'Kenney Interface Sounds, CC0.'], ['Icons', 'Phosphor, MIT.'], ['Characters', 'Strokes and parts from Make Me a Hanzi (Arphic and LGPL licenses), drawn with Hanzi Writer, MIT.'], ['Dictionary', 'CC-CEDICT and Wiktionary, CC BY-SA 4.0, adapted. Example sentences from Tatoeba, CC BY 2.0, and Wiktionary, CC BY-SA 4.0.'], ['Word list', 'HSK 3.0 level 5, from harukicoder/hsk30, MIT.'], ['Review timing', 'FSRS-5, with its published weights.'], ['Type', 'Geist, OFL.']];
 export function settings(sub) {
   if (sub === 'more') return more();
-  if (sub === 'licences') return licences(); if (sub === 'reports') return reportsPage();
+  if (sub === 'licenses') return licenses(); if (sub === 'reports') return reportsPage();
   const o = state.opt;
   main.innerHTML = `<div class="page subp set">${top('Settings')}
     <div class="cols"><div class="col">
     <section class="card prof"><div class="pf-top">${avatar('big')}<label><span>Name</span><input id="pname" type="text" maxlength="24" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="done" placeholder="Your name" value="${esc(o.name || '')}"></label></div>
-      <div class="tones" role="radiogroup" aria-label="Colour">${TONES.map((c, i) => `<button role="radio" aria-checked="${(+o.tone || 0) === i}" data-tone="${i}" style="--tone:${c}" aria-label="Colour ${i + 1}"></button>`).join('')}</div>
+      <div class="tones" role="radiogroup" aria-label="Color">${TONES.map((c, i) => `<button role="radio" aria-checked="${(+o.tone || 0) === i}" data-tone="${i}" style="--tone:${c}" aria-label="Color ${i + 1}"></button>`).join('')}</div>
       ${SAVED[sync.mode] ? `<p class="pf-sync"><b>${SAVED[sync.mode][0]}.</b> ${SAVED[sync.mode][1]}</p>` : ''}</section>
     <h3>Learning</h3>
     <ul class="nodes"><li><div><span><b>Cards in a review</b></span>${stepper('count', +o.count || 20, 'Fewer cards', 'More cards')}</div></li>
@@ -84,13 +84,13 @@ export function settings(sub) {
   };
   $('.doinst').onclick = async () => { if (!offer) return; offer.prompt(); try { await offer.userChoice; } catch { /* dismissed */ } offer = null; $('.inst').hidden = true; };
 }
-/* deeper pages: a copy of one's progress, and the licences the open material asks to be named under */
+/* deeper pages: a copy of one's progress, and the licenses the open material asks to be named under */
 function more() {
   main.innerHTML = `<div class="page subp set">${top('More', { back: '#settings' })}
     <ul class="nodes"><li><button class="dexp"><i class="sq">${icon('lock')}</i><span><b>Copy a backup</b></span></button></li>
       <li><button class="dimp"><i class="sq">${icon('redo')}</i><span><b>Restore a backup</b><small>Adds to what is here. Nothing is erased.</small></span>${icon('right')}</button></li>
       <li><button class="dera"><i class="sq">${icon('trash')}</i><span><b class="danger">Erase all progress</b><small>Lessons, cards, streak and your sets. Settings stay.</small></span></button></li></ul>
-    <ul class="nodes"><li><a href="#settings.reports"><span><b>Your reports</b></span>${icon('right')}</a></li><li><a href="#settings.licences"><span><b>Licences</b></span>${icon('right')}</a></li></ul></div>`;
+    <ul class="nodes"><li><a href="#settings.reports"><span><b>Your reports</b></span>${icon('right')}</a></li><li><a href="#settings.licenses"><span><b>Licenses</b></span>${icon('right')}</a></li></ul></div>`;
   $('.dexp').onclick = async () => { const code = exportCode(); try { await navigator.clipboard.writeText(code); toast('Backup copied'); } catch { backupSheet(code); } };
   $('.dimp').onclick = () => backupSheet();
   $('.dera').onclick = async () => {
@@ -99,8 +99,8 @@ function more() {
     snack('Progress erased', () => { importCode(keep); ownCards(); more(); toast('Progress restored'); });
   };
 }
-function licences() {
-  main.innerHTML = `<div class="page subp set">${top('Licences', { back: '#settings.more' })}<ul class="nodes creds">${CREDITS.map(([a, b]) => `<li><div><span><b>${a}</b>${b ? `<small>${b}</small>` : ''}</span></div></li>`).join('')}</ul></div>`;
+function licenses() {
+  main.innerHTML = `<div class="page subp set">${top('Licenses', { back: '#settings.more' })}<ul class="nodes creds">${CREDITS.map(([a, b]) => `<li><div><span><b>${a}</b>${b ? `<small>${b}</small>` : ''}</span></div></li>`).join('')}</ul></div>`;
 }
 // Shown when copying is blocked (the text is selected to copy by hand), and for pasting a backup in.
 function backupSheet(code = '') {
@@ -128,7 +128,7 @@ export function notices() {
     if (u && nx.endsWith('.l1') && u.i > 0) out.push({ id: 'ready:' + u.id, ic: 'learn', t: `Chapter ${u.i + 1} is ready`, s: u.en, href: '#learn', when: '' });
     const week = Date.now() - 14 * 864e5;
     D.units.map(c => [c, nodeIds(c)]).filter(([, ids]) => ids.every(done)).map(([c, ids]) => [c, Math.max(...ids.map(id => state.done[id].t || 0))]).filter(([, t]) => t > week).sort((a, b) => b[1] - a[1]).slice(0, 5)
-      .forEach(([c, t]) => out.push({ id: 'medal:' + c.id, ic: 'medal', t: `Medal earned: Chapter ${c.i + 1}`, s: c.en, href: '#me', when: dayKey(t) === now ? 'Today' : new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }) }));
+      .forEach(([c, t]) => out.push({ id: 'medal:' + c.id, ic: 'medal', t: `Medal earned: Chapter ${c.i + 1}`, s: c.en, href: '#me', when: dayKey(t) === now ? 'Today' : new Date(t).toLocaleDateString('en-US', { day: 'numeric', month: 'short' }) }));
   }
   return out;
 }

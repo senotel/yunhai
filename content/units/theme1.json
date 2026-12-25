@@ -83,28 +83,28 @@
     {
      "t": "姥姥 or 外婆: which grandma?",
      "b": [
-      "Both are your mum's mum. Northerners tend to say 姥姥 and 姥爷; in the south you hear 外婆 and 外公. Neither is more polite. Just copy what the family says.",
-      "The real trap is English “grandma”, which doesn't say whose mother she is. Chinese does: your dad's mum is 奶奶, never 姥姥."
+      "Both are your mom's mom. Northerners tend to say 姥姥 and 姥爷; in the south you hear 外婆 and 外公. Neither is more polite. Just copy what the family says.",
+      "The real trap is English “grandma”, which doesn't say whose mother she is. Chinese does: your dad's mom is 奶奶, never 姥姥."
      ],
      "ex": [
       {
        "s": "我 妈妈 是 北京 人 ， 我 叫 她 妈妈 “ 姥姥 ” 。",
-       "e": "My mum is from Beijing, so I call her mum “lǎolao”.",
+       "e": "My mom is from Beijing, so I call her mom “lǎolao”.",
        "ok": true
       },
       {
        "s": "外公 做 的 鱼 最 好吃 。",
-       "e": "Grandpa's fish is the best. (Mum's father)",
+       "e": "Grandpa's fish is the best. (Mom's father)",
        "ok": true
       },
       {
        "s": "我 爸爸 的 妈妈 是 我 姥姥 。",
-       "e": "Wrong side of the family: your dad's mum is 奶奶.",
+       "e": "Wrong side of the family: your dad's mom is 奶奶.",
        "ok": false
       }
      ],
      "q": {
-      "q": "Your friend says 我外公病了. Who is ill?",
+      "q": "Your friend says 我外公病了. Who is sick?",
       "o": [
        "Their father's father",
        "Their mother's father",
@@ -116,13 +116,13 @@
     {
      "t": "Can you 看望 the Great Wall?",
      "b": [
-      "No! 看望 is for people, and there is warmth in it: you go because you care. Think of grandparents, an old teacher, a friend in hospital.",
-      "It's a little formal. In everyday chat people simply say 去看姥姥. For places, use 参观 (looking round) or 去……玩儿."
+      "No! 看望 is for people, and there is warmth in it: you go because you care. Think of grandparents, an old teacher, a friend in the hospital.",
+      "It's a little formal. In everyday chat people simply say 去看姥姥. For places, use 参观 (looking around) or 去……玩儿."
      ],
      "ex": [
       {
        "s": "周末 我们 去 医院 看望 王 老师 。",
-       "e": "At the weekend we're going to visit Mr Wang in hospital.",
+       "e": "On the weekend we're going to visit Mr Wang in the hospital.",
        "ok": true
       },
       {
@@ -170,7 +170,7 @@
       }
      ],
      "q": {
-      "q": "Your neighbour has just had a baby girl. You say:",
+      "q": "Your neighbor has just had a baby girl. You say:",
       "o": [
        "恭喜恭喜！",
        "祝你成功！",
@@ -204,7 +204,7 @@
      },
      {
       "s": "第二 天 ， 亲朋好友 都 来 了 。 有的 是 来 看 新娘 的 ， 有的 好像 是 来 吃 糖 的 。",
-      "e": "The next day all the friends and relatives came. Some were there to see the bride; others, it seemed, were there for the sweets."
+      "e": "The next day all the friends and relatives came. Some were there to see the bride; others, it seemed, were there for the candy."
      },
      {
       "s": "音乐 响 了 ， 新郎 和 新娘 走 进来 ， 大家 热烈 地 鼓掌 。 新郎 紧张 得 差点儿 走错 方向 。",
@@ -216,7 +216,7 @@
      },
      {
       "s": "“ 恭喜 ， 恭喜 ！ ” 门口 忽然 有人 大声 喊 。 晓雨 回头 一 看 ： 啊 ， 是 他 ！",
-      "e": "“Congratulations, congratulations!” somebody suddenly shouted at the door. Xiaoyu looked round. Ah, it was him!"
+      "e": "“Congratulations, congratulations!” somebody suddenly shouted at the door. Xiaoyu looked around. Ah, it was him!"
      }
     ],
     "qs": [
@@ -287,7 +287,7 @@
    "icon": "🪪",
    "lead": {
     "last": "Last time: the voice at the door was Uncle Wang, the hutong's living map.",
-    "en": "You're collecting a parcel for your neighbour, and the queue is full of people to be polite to. Is she a Miss, a Mrs or an aunty? Choose carefully: she's holding your parcel.",
+    "en": "You're collecting a package for your neighbor, and the line is full of people to be polite to. Is she a Miss, a Mrs or an aunty? Choose carefully: she's holding your package.",
     "b": "office",
     "o": "👩‍💼 32 86 42; 📦 62 84 30; ❓ 60 36 16 12; 😅 86 92 24"
    },
@@ -343,8 +343,8 @@
     {
      "t": "Never use 贵 on yourself",
      "b": [
-      "贵 lifts the other person up: 您贵姓？ is “your honourable surname?” So answering 我贵姓马 is like introducing yourself as “the honourable me”.",
-      "Just say 我姓马. Old-school polite people reply 免贵姓马, “please skip the honourable”. And 贵姓 is for surnames only; it can't ask for a first name."
+      "贵 lifts the other person up: 您贵姓？ is “your honorable surname?” So answering 我贵姓马 is like introducing yourself as “the honorable me”.",
+      "Just say 我姓马. Old-school polite people reply 免贵姓马, “please skip the honorable”. And 贵姓 is for surnames only; it can't ask for a first name."
      ],
      "ex": [
       {
@@ -409,7 +409,7 @@
     {
      "t": "A 熟人 is not quite a friend",
      "b": [
-      "熟人 is anyone you know and recognise: a neighbour, an old colleague, the man at the noodle shop. You may never have had a real chat. A 朋友 is closer.",
+      "熟人 is anyone you know and recognize: a neighbor, an old colleague, the man at the noodle shop. You may never have had a real chat. A 朋友 is closer.",
       "熟人 have their uses, though. People say 熟人好办事: things get done more easily when you know somebody there."
      ],
      "ex": [
@@ -441,14 +441,14 @@
     }
    ],
    "story": {
-    "en": "What the Neighbour Said",
+    "en": "What the Neighbor Said",
     "zh": "邻居的话",
     "b": "street",
     "o": "👴 32 90 46; 👧 70 92 40; 💬 52 40 16; 🧧 90 92 16 10",
     "p": [
      {
       "s": "进来 的 是 邻居 王 大爷 。 胡同 里 的 人 都 称 他 “ 活 地图 ” ， 什么 事 都 可以 跟 他 打听 。",
-      "e": "In came their neighbour, Uncle Wang. Everyone in the hutong called him “the living map”; you could ask him about anything."
+      "e": "In came their neighbor, Uncle Wang. Everyone in the hutong called him “the living map”; you could ask him about anything."
      },
      {
       "s": "他 热心 地 帮 主人 接待 客人 ， 跟 每 个 人 握手 ， 比 新郎 还 忙 。",
@@ -521,7 +521,7 @@
    "goal": "Describe how a couple gets along, say who complained or blamed whom, and say what you can no longer put up with.",
    "icon": "🌹",
    "lead": {
-    "en": "Your flatmate has a new boyfriend, and the couple next door have a new argument. The wall between you is very thin, so you're following both stories.",
+    "en": "Your roommate has a new boyfriend, and the couple next door have a new argument. The wall between you is very thin, so you're following both stories.",
     "b": "room",
     "o": "👂 22 78 30; 💑 74 86 42; 💢 48 42 16; 🍿 46 95 20",
     "last": "Last time: Grandma went pale at the wedding. She has something to tell Xiaoyu tonight."
@@ -578,7 +578,7 @@
     {
      "t": "Your 老公, but her 先生",
      "b": [
-      "老公 and 老婆 are cosy, informal words. Use them for your own other half, or with close friends. They're everywhere in daily life, just not in a formal meeting.",
+      "老公 and 老婆 are cozy, informal words. Use them for your own other half, or with close friends. They're everywhere in daily life, just not in a formal meeting.",
       "Talking to a client or your boss about their other half? 您太太 and 您先生 are safer. 您老婆 sounds as if you're all at a barbecue."
      ],
      "ex": [
@@ -617,7 +617,7 @@
      "t": "吵 takes two, 骂 takes one",
      "b": [
       "吵架 is a match with two players, so you quarrel with someone: 跟他吵架. 骂 goes one way: somebody shouts, somebody listens. The listener comes straight after it: 骂我.",
-      "骂 covers both a telling-off and swearing. When a child says 妈妈骂我了, it usually just means Mum told them off."
+      "骂 covers both a telling-off and swearing. When a child says 妈妈骂我了, it usually just means Mom told them off."
      ],
      "ex": [
       {
@@ -637,7 +637,7 @@
       }
      ],
      "q": {
-      "q": "He broke a cup and Mum shouted at him:",
+      "q": "He broke a cup and Mom shouted at him:",
       "o": [
        "他骂妈妈了。",
        "他跟妈妈骂了。",
@@ -907,7 +907,7 @@
      "ex": [
       {
        "s": "傻 孩子 ， 哭 什么 ？ 有 妈妈 呢 。",
-       "e": "Silly thing, why are you crying? Mum's here.",
+       "e": "Silly thing, why are you crying? Mom's here.",
        "ok": true
       },
       {
@@ -1053,8 +1053,8 @@
       "b": "room",
       "o": "🧔 44 90 50; 🍼 68 84 20 -20; 🧸 88 92 24; 👵 14 90 28",
       "s": "妈妈 一直 把 我 当成 小 宝贝 。",
-      "e": "Mum has always treated me as her little darling.",
-      "hint": "Mum always treats me as a little darling"
+      "e": "Mom has always treated me as her little darling.",
+      "hint": "Mom always treats me as a little darling"
      },
      {
       "b": "room",
@@ -1100,7 +1100,7 @@
      "t": "Do you have 子女 or 孩子?",
      "b": [
       "子女 lives on forms, in law and in the news. 儿女 is warmer, a little literary, and often means grown-up children. In everyday chat, everyone says 孩子.",
-      "So a form may ask about 子女, but the granny on the bench will ask 你有孩子吗？ Answer the granny with 孩子 too."
+      "So a form may ask about 子女, but the grandma on the bench will ask 你有孩子吗？ Answer the grandma with 孩子 too."
      ],
      "ex": [
       {
@@ -1115,7 +1115,7 @@
       },
       {
        "s": "我 的 子女 在 外面 踢 球 呢 。",
-       "e": "It sounds like a government report on football. Say 我的孩子.",
+       "e": "It sounds like a government report on soccer. Say 我的孩子.",
        "ok": false
       }
      ],
@@ -1293,9 +1293,9 @@
   },
   {
    "id": "3b",
-   "en": "Praise, trust and ask a favour",
+   "en": "Praise, trust and ask a favor",
    "zh": "称赞别人，请人帮忙",
-   "goal": "Praise someone sincerely, say you trust them, ask a favour and say you did something in person.",
+   "goal": "Praise someone sincerely, say you trust them, ask a favor and say you did something in person.",
    "chars": {
     "诚": {
      "kin": [
@@ -1366,8 +1366,8 @@
       "b": "kitchen",
       "o": "👨‍🍳 36 88 46; 🎂 74 92 36; 💦 58 40 14",
       "s": "爸爸 亲自 给 妈妈 做 生日 蛋糕 。",
-      "e": "Dad is making Mum's birthday cake himself.",
-      "hint": "Dad himself makes Mum's birthday cake"
+      "e": "Dad is making Mom's birthday cake himself.",
+      "hint": "Dad himself makes Mom's birthday cake"
      },
      {
       "b": "kitchen",
@@ -1380,8 +1380,8 @@
       "b": "room",
       "o": "👩 26 88 40; ❗ 46 38 14; 🍽️ 58 94 32; 🐶 86 90 30; 😋 88 46 16",
       "s": "妈妈 的 惊喜 是 一 个 空 盘子 。",
-      "e": "Mum's surprise is an empty plate.",
-      "hint": "Mum's surprise is an empty plate"
+      "e": "Mom's surprise is an empty plate.",
+      "hint": "Mom's surprise is an empty plate"
      }
     ]
    ],
@@ -1443,7 +1443,7 @@
       }
      ],
      "q": {
-      "q": "小王 is ill, so you go to the meeting instead:",
+      "q": "小王 is sick, so you go to the meeting instead:",
       "o": [
        "我给小王开会。",
        "我替小王开会。",
@@ -1456,7 +1456,7 @@
      "t": "Can you 好评 your teacher?",
      "b": [
       "No: 好评 is a thing, not an action. You give it or get it: 给个好评, 得到好评. To praise a person, use 称赞: 老师称赞了他.",
-      "Online sellers are very fond of the word. A little card in your parcel may beg you for 五星好评, a five-star review."
+      "Online sellers are very fond of the word. A little card in your package may beg you for 五星好评, a five-star review."
      ],
      "ex": [
       {

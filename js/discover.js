@@ -39,7 +39,7 @@ function home() {
     <div class="zres" aria-live="polite"></div>
     <div class="dhome"><section class="dmake glass"><div class="dblocks" aria-hidden="true">${['words', 'listen', 'build', 'speak'].map(b => `<i>${icon(BLOCK[b][3])}</i>`).join('')}</div><h2>Design your own</h2>
       <a class="btn main wide" href="#discover.make.${d ? d.step || 1 : 1}">${d ? 'Carry on designing' : 'Create'}</a></section>
-    <section class="dfilm glass"><i>${icon('film')}</i><h2>Learn a film or series</h2><a class="btn wide" href="#discover.film">Add subtitles</a></section>
+    <section class="dfilm glass"><i>${icon('film')}</i><h2>Learn a movie or series</h2><a class="btn wide" href="#discover.film">Add subtitles</a></section>
     ${own.length ? `<h3>Yours</h3>${list(own)}` : ''}<h3>Courses</h3>${list(shelf())}</div></div>`;
   const inp = $('#dq'); let t = 0;
   let note = 0; inp.oninput = () => { q = inp.value; clearTimeout(t); t = setTimeout(results, 30); clearTimeout(note); note = setTimeout(() => noteSearch(q), 1500); };
@@ -117,7 +117,7 @@ function step1() {
   frame(1, 'What are you making?', '', `<div class="dopts" role="radiogroup" aria-label="Kind">${opt('lesson', 'lesson', 'A lesson', 'One sitting. 3 to 10 words.')}${opt('course', 'list', 'A course', 'Several lessons. 8 to 40 words.')}</div>`, 'Next', !!W.kind);
   $('.dopts').onclick = e => { const b = e.target.closest('[data-v]'); if (!b) return; const v = b.dataset.v; if (v !== W.kind) { W.kind = v; const [lo, hi, mid] = RANGE[v]; W.n = W.from === 'words' && W.words.length ? Math.max(lo, Math.min(hi, W.words.length)) : mid; if (W.from === 'theme') W.words = []; } keep(); pickOne($('.dopts'), '[data-v]', v); chime('tap'); able(true); };
 }
-const THEMES = ['Weddings', 'Technology', 'Food', 'Travel', 'Work', 'Money', 'Health', 'Feelings', 'Weather', 'Home', 'Films', 'University', 'Sport', 'Animals', 'Law', 'News'];
+const THEMES = ['Weddings', 'Technology', 'Food', 'Travel', 'Work', 'Money', 'Health', 'Feelings', 'Weather', 'Home', 'Movies', 'University', 'Sport', 'Animals', 'Law', 'News'];
 function step2() {
   frame(2, 'What should it teach?', '', `<label class="search">${icon('search')}<input id="dt" enterkeyhint="done" autocomplete="off" autocorrect="off" spellcheck="false" maxlength="60" placeholder="A theme, in English or Chinese" aria-label="Theme" value="${esc(W.from === 'theme' ? W.theme : '')}"></label>
     <div class="chips dthemes" role="group" aria-label="Themes">${THEMES.map(x => `<button data-t="${x}" aria-pressed="${W.from === 'theme' && W.theme === x}">${x}</button>`).join('')}</div>

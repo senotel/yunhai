@@ -13,7 +13,7 @@ const snd = f => { try { f(); } catch { /* the film never waits for sound */ } }
 export const BEAT = .5;
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), sstep = (a, b, x) => { const t = clamp((x - a) / (b - a)); return t * t * (3 - 2 * t); }, mix = (a, b, t) => a + (b - a) * t;
-const outCubic = t => 1 - Math.pow(1 - clamp(t), 3), GB = (k, o) => new Date(k + 'T12:00').toLocaleDateString('en-GB', o);
+const outCubic = t => 1 - Math.pow(1 - clamp(t), 3), GB = (k, o) => new Date(k + 'T12:00').toLocaleDateString('en-US', o);
 const a = (at, html, cls = '', tag = 'p') => `<${tag} class="a ${cls}" style="--at:${at}">${html}</${tag}>`;
 const count = (n, at, dur = 1.5, suffix = '') => `<b class="num" data-n="${n}" data-at="${at}" data-dur="${dur}" data-s="${suffix}">0${suffix}</b>`;
 const ring = (p, at) => `<svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="53"/><circle class="a arc" style="--at:${at};--p:${p}" cx="60" cy="60" r="53" pathLength="100"/></svg>`;

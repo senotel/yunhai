@@ -12,7 +12,7 @@ import { EXAMS, OWN, MODES, examOf, examName, hskOf, hasMode, isHsk } from './ex
 
 const KEY = /^\d{4}-\d\d-\d\d$/;
 export const KINDS = [['exam', 'Exam'], ['trip', 'Trip'], ['holiday', 'Holiday'], ['own', 'Other']];
-const GB = (k, o = { day: 'numeric', month: 'long' }) => new Date(k + 'T12:00').toLocaleDateString('en-GB', o);
+const GB = (k, o = { day: 'numeric', month: 'long' }) => new Date(k + 'T12:00').toLocaleDateString('en-US', o);
 const plural = (n, w) => `${n.toLocaleString()} ${w}${n === 1 ? '' : 's'}`;
 
 /* ---------- public holidays of mainland China ----------
@@ -27,7 +27,7 @@ const NAMES = [['Spring Festival', '春节'], ['Qingming Festival', '清明节']
 const hol = {};
 export function holiday(k) {
   const y = k.slice(0, 4);
-  if (!hol[y]) { hol[y] = { [`${y}-01-01`]: ['New Year’s Day', '元旦'], [`${y}-05-01`]: ['Labour Day', '劳动节'], [`${y}-10-01`]: ['National Day', '国庆节'] }; (LUNAR[y] || []).forEach((d, i) => { const at = `${y}-${d}`; hol[y][at] = hol[y][at] ? [hol[y][at][0] + ' and ' + NAMES[i][0], hol[y][at][1] + '、' + NAMES[i][1]] : NAMES[i]; }); }
+  if (!hol[y]) { hol[y] = { [`${y}-01-01`]: ['New Year’s Day', '元旦'], [`${y}-05-01`]: ['Labor Day', '劳动节'], [`${y}-10-01`]: ['National Day', '国庆节'] }; (LUNAR[y] || []).forEach((d, i) => { const at = `${y}-${d}`; hol[y][at] = hol[y][at] ? [hol[y][at][0] + ' and ' + NAMES[i][0], hol[y][at][1] + '、' + NAMES[i][1]] : NAMES[i]; }); }
   return hol[y][k] || null;
 }
 
@@ -65,13 +65,13 @@ export function dateSheet(from = {}, after) {
     ${f('name', 'Name', 'maxlength="40" autocomplete="off" placeholder="What is it?"', e.name || '')}
     ${f('place', 'Place', 'maxlength="40" autocomplete="off" placeholder="Optional"', e.place || '')}
     <div class="two">${dateField('d', 'Date', e.d)}${dateField('to', 'Until', e.to || '', { empty: 'No date' })}</div>
-    ${sug.length ? `<div class="dsug" data-f="sug"><small>Reported dates. Check with your test centre.</small>${sug.map(k => `<button type="button" data-k="${k}" aria-pressed="${k === e.d}">${GB(k, { day: 'numeric', month: 'short' })}</button>`).join('')}</div>` : ''}
+    ${sug.length ? `<div class="dsug" data-f="sug"><small>Reported dates. Check with your test center.</small>${sug.map(k => `<button type="button" data-k="${k}" aria-pressed="${k === e.d}">${GB(k, { day: 'numeric', month: 'short' })}</button>`).join('')}</div>` : ''}
     <p class="fine derr" role="alert" hidden></p>
     <button class="btn main wide">${old ? 'Save' : 'Add to calendar'}</button>${old && old.kind !== 'own' && daysTo(old.d) > 0 ? `<button type="button" class="btn wide dplan">${icon('calendar')}${old.plan?.on ? 'Open the study plan' : 'Make a study plan'}</button>` : ''}${old ? `<button type="button" class="btn del wide ddel">${icon('trash')}Delete</button>` : ''}</form>`);
   const form = $('.dform', sh), pressed = o => $(`[data-o=${o}] [aria-pressed=true]`, form).dataset.v, kind = () => pressed('dkind');
   const show = () => { const k = kind(), on = { exam: k === 'exam', mode: k === 'exam' && hasMode(ex), name: k !== 'trip' && (k !== 'exam' || ex === OWN), to: k === 'trip' || k === 'holiday', place: true, sug: k === 'exam' && isHsk(ex) };
     for (const l of $$('[data-f]', form)) if (l.dataset.f in on) l.hidden = !on[l.dataset.f];
-    $('[data-f=place] span', form).textContent = k === 'trip' ? 'Where to' : k === 'exam' ? 'Test centre' : 'Place';
+    $('[data-f=place] span', form).textContent = k === 'trip' ? 'Where to' : k === 'exam' ? 'Test center' : 'Place';
     $('[data-f=name] span', form).textContent = k === 'exam' ? 'Name of the exam' : 'Name'; $('#pf-d', form).textContent = k === 'trip' || k === 'holiday' ? 'From' : 'Date'; };
   $('[data-o=dkind]', form).addEventListener('click', ev => { const b = ev.target.closest('[data-v]'); if (!b) return; ev.preventDefault(); $$('[data-o=dkind] button', form).forEach((x, i) => { x.setAttribute('aria-pressed', x === b); if (x === b) x.parentNode.style.setProperty('--i', i); }); show(); });
   $$('.seg button', form).forEach(b => b.type = 'button'); show();

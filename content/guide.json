@@ -9,7 +9,7 @@
    "items": [
     {
      "h": "Entry",
-     "p": "Ordinary passports of 49 countries can enter mainland China without a visa for stays of up to 30 days. On 1 December 2026 the Foreign Ministry extended this to 31 December 2028, with the same list of countries; the United States is not on it. A separate rule lets travellers in transit to a third country stay up to 240 hours in set regions. The National Immigration Administration and the Ministry of Foreign Affairs publish the lists.",
+     "p": "Ordinary passports of 49 countries can enter mainland China without a visa for stays of up to 30 days. On December 1, 2026 the Foreign Ministry extended this to December 31, 2028, with the same list of countries; the United States is not on it. A separate rule lets travelers in transit to a third country stay up to 240 hours in set regions. The National Immigration Administration and the Ministry of Foreign Affairs publish the lists.",
      "often": true,
      "src": [
       "nia",
@@ -114,7 +114,7 @@
     },
     {
      "h": "Foreign cards inside the apps",
-     "p": "Alipay and WeChat Pay accept Visa, Mastercard and other international cards. Small payments have carried no fee and larger ones a fee of about 3 per cent; limits for each payment and each year apply. The apps publish the current figures.",
+     "p": "Alipay and WeChat Pay accept Visa, Mastercard and other international cards. Small payments have carried no fee and larger ones a fee of about 3 percent; limits for each payment and each year apply. The apps publish the current figures.",
      "often": true,
      "src": [
       "pbc",
@@ -125,7 +125,7 @@
     },
     {
      "h": "Cards and cash",
-     "p": "Foreign cards work directly at large hotels, airports and some shopping centres, rarely elsewhere. Bank ATMs of the large banks give yuan on foreign cards. Keep a few hundred yuan in cash as a fallback.",
+     "p": "Foreign cards work directly at large hotels, airports and some shopping centers, rarely elsewhere. Bank ATMs of the large banks give yuan on foreign cards. Keep a few hundred yuan in cash as a fallback.",
      "src": [
       "pbc"
      ]
@@ -183,7 +183,7 @@
     },
     {
      "h": "Power",
-     "p": "Mains power is 220 V. Sockets take two flat pins or three angled flat pins. Since 28 June 2025 a power bank is only allowed on flights within China if it carries China's 3C safety mark, clearly printed, and has not been recalled; others are taken at security. Foreign safety marks do not count.",
+     "p": "Mains power is 220 V. Sockets take two flat pins or three angled flat pins. Since June 28, 2025 a power bank is only allowed on flights within China if it carries China's 3C safety mark, clearly printed, and has not been recalled; others are taken at security. Foreign safety marks do not count.",
      "often": true,
      "src": [
       "caac"
@@ -236,7 +236,7 @@
     },
     {
      "h": "Crossing the road",
-     "p": "Electric scooters are silent and use the cycle lanes and sometimes the pavement. Look both ways even on a green light."
+     "p": "Electric scooters are silent and use the cycle lanes and sometimes the sidewalk. Look both ways even on a green light."
     }
    ],
    "say": [
@@ -283,14 +283,14 @@
     },
     {
      "h": "The bill",
-     "p": "The person who invited pays, and friends will argue for the honour. Offer once or twice, then thank them and offer to pay next time. Splitting item by item is unusual among older people, common among students."
+     "p": "The person who invited pays, and friends will argue for the honor. Offer once or twice, then thank them and offer to pay next time. Splitting item by item is unusual among older people, common among students."
     },
     {
      "h": "Gifts",
      "p": "Give and receive with both hands. A gift is often put aside and opened later. Avoid clocks (送钟 sounds like seeing someone off at their death), pears for couples (分梨 sounds like parting), sharp things, and anything in sets of four. Fruit, tea, or something from your home are safe."
     },
     {
-     "h": "Numbers and colours",
+     "h": "Numbers and colors",
      "p": "Four (四) sounds like death and is skipped in some lifts. Eight is lucky. Red is for good fortune; money gifts go in red envelopes. White and black are for funerals. Do not write a living person's name in red ink."
     },
     {
@@ -299,7 +299,7 @@
     },
     {
      "h": "Everyday",
-     "p": "Queues can be loose at busy counters; stand close. Personal questions about your age, pay or marriage are friendly small talk, not rudeness. Ask before photographing people. Shoes come off at the door of a home."
+     "p": "Lines can be loose at busy counters; stand close. Personal questions about your age, pay or marriage are friendly small talk, not rudeness. Ask before photographing people. Shoes come off at the door of a home."
     }
    ],
    "say": [
@@ -433,7 +433,7 @@
     [
      "我 不 舒服 ， 要 去 医院 。",
      "wǒ bù shūfu yào qù yīyuàn",
-     "I feel unwell. I need to go to hospital.",
+     "I feel unwell. I need to go to the hospital.",
      {"4": 3}
     ],
     [
@@ -495,7 +495,7 @@
     [
      "有 什么 本地 的 特色菜 ？",
      "yǒu shénme běndì de tèsècài",
-     "What are the local specialities?"
+     "What are the local specialties?"
     ]
    ]
   },
@@ -535,11 +535,11 @@
     },
     {
      "h": "Zhangjiajie and Huangshan",
-     "p": "Sandstone pillars and granite peaks in cloud: the landscapes of ink paintings. Expect steps and queues for cable cars."
+     "p": "Sandstone pillars and granite peaks in cloud: the landscapes of ink paintings. Expect steps and lines for cable cars."
     },
     {
      "h": "When to go",
-     "p": "April to May and September to October are mild. Avoid the first week of October and the Spring Festival week unless you enjoy crowds: half the country is travelling. Harbin's ice festival runs in January and February."
+     "p": "April to May and September to October are mild. Avoid the first week of October and the Spring Festival week unless you enjoy crowds: half the country is traveling. Harbin's ice festival runs in January and February."
     }
    ],
    "say": [

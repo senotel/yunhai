@@ -48,7 +48,7 @@
      "q": "What is the best thing about holidays for a child?",
      "o": [
       "Sleeping in",
-      "Seeing Granny",
+      "Seeing Grandma",
       "Playing games"
      ]
     },
@@ -102,7 +102,7 @@
     },
     {
      "a": "最后 一 班 地铁 已经 走 了 ， 怎么办 ？",
-     "ae": "The last underground train has gone. What shall we do?",
+     "ae": "The last subway train has gone. What shall we do?",
      "b": "要不 咱们 走路 回家 吧 。",
      "be": "How about we walk home?",
      "x": [
@@ -207,9 +207,9 @@
     },
     {
      "s": "奶奶 在 网上 买 苹果 ， 不 小心 买 了 二十 斤 。 她 说 ， 毕竟 是 第一 次 网购 ， 反正 苹果 也 不 会 马上 坏 ， 说不定 邻居 也 想 吃 。",
-     "e": "Granny bought apples online and accidentally ordered ten kilos. She said it was her first time shopping online, after all, and anyway apples don't go off straight away, and maybe the neighbours would like some too.",
+     "e": "Grandma bought apples online and accidentally ordered ten kilos. She said it was her first time shopping online, after all, and anyway apples don't go off straight away, and maybe the neighbors would like some too.",
      "q": "奶奶 本来 不 想 买 这么 多 苹果 。",
-     "qe": "Granny hadn't meant to buy so many apples.",
+     "qe": "Grandma hadn't meant to buy so many apples.",
      "a": true
     }
    ]
@@ -251,7 +251,7 @@
     },
     {
      "a": "你 赞成 公司 搬 到 郊区 去 吗 ？",
-     "ae": "Are you in favour of the company moving to the suburbs?",
+     "ae": "Are you in favor of the company moving to the suburbs?",
      "b": "不 赞成 ， 上班 要 多 花 一 个 小时 。",
      "be": "No, it'd take me an extra hour to get to work.",
      "x": [
@@ -385,7 +385,7 @@
     },
     {
      "t": "你 带 外国 朋友 去 看 了 大熊猫 ， 妈妈 问 他 喜欢 不 喜欢 ， 你 说 ：",
-     "e": "You took a foreign friend to see the pandas, and Mum asks whether he liked them. You say:",
+     "e": "You took a foreign friend to see the pandas, and Mom asks whether he liked them. You say:",
      "o": [
       "喜欢 得 不得了 ， 他 拍 了 三百 张 照片 。",
       "他 还 没 看 过 大熊猫 ， 下 周 才 去 。"
@@ -406,7 +406,7 @@
     },
     {
      "s": "网上 说 这 家 店 的 面条儿 最 好吃 ， 我 就 去 排 了 一 个 小时 的 队 。 味道 的确 不错 ， 可是 太 少 了 ， 我 出来 又 买 了 三 个 包子 。",
-     "e": "People online said this place had the best noodles, so I went and queued for an hour. They really were good, but there were too few; when I came out I bought three steamed buns as well.",
+     "e": "People online said this place had the best noodles, so I went and waited in line for an hour. They really were good, but there were too few; when I came out I bought three steamed buns as well.",
      "q": "我 吃 完 面条儿 就 饱 了 。",
      "qe": "I was full after eating the noodles.",
      "a": false
@@ -539,7 +539,7 @@
      "o": [
       "What to have for dinner",
       "What to buy for the home",
-      "Where to go on holiday"
+      "Where to go on vacation"
      ]
     },
     {
@@ -562,14 +562,14 @@
    "says": [
     {
      "t": "你 在 网上 买 了 红 毛衣 ， 收到 的 却 是 绿 的 ， 你 打电话 给 商店 说 ：",
-     "e": "You bought a red jumper online but received a green one. You ring the shop and say:",
+     "e": "You bought a red sweater online but received a green one. You call the shop and say:",
      "o": [
       "收到 的 毛衣 跟 照片 不符 ， 我 想 换 一 件 。",
       "毛衣 的 颜色 跟 照片 一样 ， 我 很 满意 。"
      ],
      "oe": [
-      "The jumper I got doesn't match the photo. I'd like to exchange it.",
-      "The colour is just like the photo, I'm very pleased."
+      "The sweater I got doesn't match the photo. I'd like to exchange it.",
+      "The color is just like the photo, I'm very pleased."
      ]
     },
     {
@@ -619,7 +619,7 @@
     },
     {
      "s": "女儿 说 ： 牛 吃 草 ， 我 吃 牛肉 ， 所以 我 也 算 吃 过 菜 了 。 妈妈 说 她 很 有 逻辑 ， 然后 又 给 她 加 了 一 大 勺 青菜 。",
-     "e": "My daughter said: cows eat grass and I eat beef, so I count as having eaten my greens. Mum said she was very logical, then gave her another big spoonful of vegetables.",
+     "e": "My daughter said: cows eat grass and I eat beef, so I count as having eaten my greens. Mom said she was very logical, then gave her another big spoonful of vegetables.",
      "q": "女儿 不 太 爱 吃 菜 。",
      "qe": "My daughter isn't keen on eating vegetables.",
      "a": true
@@ -693,14 +693,14 @@
     },
     {
      "a": "奶奶 为什么 不 愿意 用 手机 付 钱 ？",
-     "ae": "Why doesn't Granny want to pay with her phone?",
+     "ae": "Why doesn't Grandma want to pay with her phone?",
      "b": "她 的 观念 是 ， 现金 更 安全 。",
      "be": "Her idea is that cash is safer.",
      "x": [
       "她 的 观念 是 ， 手机 更 安全 。",
       "奶奶 的 手机 是 我 给 她 买 的 。"
      ],
-     "q": "What does Granny think about cash?",
+     "q": "What does Grandma think about cash?",
      "o": [
       "It is safer",
       "It is heavy",
@@ -832,9 +832,9 @@
     },
     {
      "s": "数学 老师 把 每 道 题 都 看作 一 个 游戏 。 她 说 ， 觉得 好玩儿 ， 思维 才 会 活 起来 。 现在 ， 连 我 也 开始 喜欢 数学 了 。",
-     "e": "Our maths teacher sees every problem as a game. She says your thinking only comes alive when you're having fun. Now even I have started to like maths.",
+     "e": "Our math teacher sees every problem as a game. She says your thinking only comes alive when you're having fun. Now even I have started to like math.",
      "q": "以前 我 不 太 喜欢 数学 。",
-     "qe": "I didn't use to like maths much.",
+     "qe": "I didn't use to like math much.",
      "a": true
     },
     {
@@ -916,7 +916,7 @@
      "q": "Why did the speaker miss the party?",
      "o": [
       "The car broke down",
-      "They were ill",
+      "They were sick",
       "They forgot"
      ]
     },
@@ -932,7 +932,7 @@
      "q": "Why did the speaker give the shirt away?",
      "o": [
       "Wrong size",
-      "Wrong colour",
+      "Wrong color",
       "Wrong style"
      ]
     },
@@ -954,7 +954,7 @@
     },
     {
      "a": "村 里 的 这 所 小学 为什么 这么 有名 ？",
-     "ae": "Why is this village primary school so famous?",
+     "ae": "Why is this village elementary school so famous?",
      "b": "因为 有 位 名人 在 这儿 读 过 书 。",
      "be": "Because a famous person once studied here.",
      "x": [
@@ -1071,7 +1071,7 @@
    "chats": [
     {
      "a": "那么 多 人 围 在 那儿 干 什么 呢 ？",
-     "ae": "What are all those people doing gathered round over there?",
+     "ae": "What are all those people doing gathered around over there?",
      "b": "他们 在 看 一 只 会 跳舞 的 狗 。",
      "be": "They're watching a dog that can dance.",
      "x": [
@@ -1081,7 +1081,7 @@
      "q": "What are the people watching?",
      "o": [
       "A dancing dog",
-      "A football match",
+      "A soccer match",
       "A singer"
      ]
     },
@@ -1161,13 +1161,13 @@
      "q": "Who cooks best?",
      "o": [
       "Dad",
-      "Mum",
+      "Mom",
       "Grandma"
      ]
     },
     {
      "a": "那 件 事 ， 你 没 告诉 妈妈 吧 ？",
-     "ae": "You didn't tell Mum about that, did you?",
+     "ae": "You didn't tell Mom about that, did you?",
      "b": "绝对 没有 ， 我 谁 都 没 告诉 。",
      "be": "Absolutely not, I haven't told anyone.",
      "x": [
@@ -1177,7 +1177,7 @@
      "q": "Who has the speaker told?",
      "o": [
       "Nobody",
-      "Only Mum",
+      "Only Mom",
       "Everyone"
      ]
     },
@@ -1237,7 +1237,7 @@
     },
     {
      "t": "妹妹 为了 买 一 双 新 鞋 ， 早上 四点 就 去 排队 了 ， 你 说 ：",
-     "e": "Your little sister went to queue at four in the morning for a pair of new shoes. You say:",
+     "e": "Your little sister went to wait in line at four in the morning for a pair of new shoes. You say:",
      "o": [
       "只是 一 双 鞋 ， 有 必要 如此 辛苦 吗 ？",
       "你 怎么 又 睡 到 中午 才 起床 ？"
@@ -1258,14 +1258,14 @@
     },
     {
      "s": "各位 观众 ， 表演 十 分钟 以后 开始 ， 请 不要 围 在 门口 。 表演 结束 以后 ， 演员 们 会 出来 跟 大家 拍照 ， 请 耐心 等 一下 。",
-     "e": "Dear audience, the show will begin in ten minutes; please do not crowd round the entrance. After the show the performers will come out to have photos taken with everyone, so please wait patiently.",
+     "e": "Dear audience, the show will begin in ten minutes; please do not crowd around the entrance. After the show the performers will come out to have photos taken with everyone, so please wait patiently.",
      "q": "观众 没有 机会 跟 演员 拍照 。",
      "qe": "The audience won't get a chance to have photos with the performers.",
      "a": false
     },
     {
      "s": "我 跟 邻居 关系 很 密切 。 假如 我 去 外地 出差 ， 她 就 来 帮 我 照顾 猫 。 上 次 我 回来 的 时候 ， 猫 胖 了 三 斤 。",
-     "e": "My neighbour and I are very close. If I go away on business, she comes to look after my cat for me. Last time I came back, the cat had put on three jin.",
+     "e": "My neighbor and I are very close. If I go away on business, she comes to look after my cat for me. Last time I came back, the cat had put on three jin.",
      "q": "出差 的 时候 ， 我 会 带 着 猫 一起 去 。",
      "qe": "When I go away on business, I take the cat with me.",
      "a": false

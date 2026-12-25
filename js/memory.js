@@ -12,7 +12,7 @@ export function remembered(log = state.log) {
   const bands = BANDS.map(([lo, hi, label]) => { const b = rows.filter(r => Math.round(r[3]) >= lo && Math.round(r[3]) <= hi); return { label, n: b.length, pct: b.length >= BAND_NEED ? Math.round(100 * b.filter(r => r[2] > 1).length / b.length) : null }; });
   return { n: rows.length, pct: rows.length >= NEED ? Math.round(100 * ok / rows.length) : null, bands };
 }
-const GB = t => new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'long' });
+const GB = t => new Date(t).toLocaleDateString('en-US', { day: 'numeric', month: 'long' });
 export function memoryBlock() {
   const m = remembered(), c = state.opt.chk, ready = checkWords().length, open = ready >= 10 && (!c || Date.now() - c.t > 28 * 864e5), shown = m.bands.filter(b => b.pct != null);
   if (m.pct == null && !open && !c) return '';

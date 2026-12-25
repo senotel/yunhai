@@ -12,7 +12,7 @@ import { $, $$, D, main, esc, nodeIds, done, xp } from './core.js';
 
 startActivity(state);
 const plural = (n, w, ws = w + 's') => `${n.toLocaleString()} ${n === 1 ? w : ws}`;
-const GB = (k, o) => new Date(k + 'T12:00').toLocaleDateString('en-GB', o);
+const GB = (k, o) => new Date(k + 'T12:00').toLocaleDateString('en-US', o);
 export { replayWaiting };
 
 /* ---------- the official list ---------- */

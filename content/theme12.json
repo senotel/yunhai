@@ -23,7 +23,7 @@
       },
       {
        "k": "搞",
-       "g": "to do, to organise, to be engaged in (informal)",
+       "g": "to do, to organize, to be engaged in (informal)",
        "s": "我们 班 打算 周末 搞 一 次 聚餐 ， 你 来 吗 ？",
        "e": "Our class is planning a dinner together this weekend. Are you coming?",
        "x": [
@@ -33,7 +33,7 @@
       },
       {
        "k": "名称",
-       "g": "name (of a thing, organisation)",
+       "g": "name (of a thing, organization)",
        "s": "请 在 这 张 表 上 写 清楚 公司 的 名称 和 地址 。",
        "e": "Please write the company's name and address clearly on this form.",
        "x": [
@@ -57,7 +57,7 @@
        "k": "嘉宾",
        "g": "guest (invited to an event or show)",
        "s": "今天 的 节目 请来 了 三 位 嘉宾 ， 都 是 有名 的 作家 。",
-       "e": "Today's programme has invited three guests, all of them well-known writers.",
+       "e": "Today's program has invited three guests, all of them well-known writers.",
        "x": [
         "材料",
         "颜色"
@@ -134,7 +134,7 @@
       {
        "w": "林晓雨",
        "s": "请 一 位 歌手 ， 别 的 节目 都 由 邻居 们 来 演 。",
-       "e": "One singer. The neighbours will do all the other acts."
+       "e": "One singer. The neighbors will do all the other acts."
       },
       {
        "w": "王大爷",
@@ -208,7 +208,7 @@
        "k": "鼓",
        "g": "drum",
        "s": "他 打 鼓 打 得 很 好 ， 每 周 都 去 学校 练习 。",
-       "e": "He plays the drums very well and goes to the school to practise every week.",
+       "e": "He plays the drums very well and goes to the school to practice every week.",
        "x": [
         "画",
         "舞"
@@ -238,7 +238,7 @@
        "k": "欣赏",
        "g": "to enjoy, to appreciate",
        "s": "周末 我 常 去 公园 散步 ， 欣赏 美丽 的 风景 。",
-       "e": "At weekends I often walk in the park and enjoy the beautiful scenery.",
+       "e": "On weekends I often walk in the park and enjoy the beautiful scenery.",
        "x": [
         "批评",
         "道歉"
@@ -335,7 +335,7 @@
        "k": "服装",
        "g": "clothing, costume",
        "s": "妈妈 在 一 家 服装 店 工作 ， 很 会 选 衣服 。",
-       "e": "Mum works in a clothes shop and is great at choosing clothes.",
+       "e": "Mom works in a clothes shop and is great at choosing clothes.",
        "x": [
         "污染",
         "脾气"
@@ -375,15 +375,15 @@
       },
       {
        "k": "彩色",
-       "g": "colour, multicoloured",
+       "g": "color, multicolored",
        "s": "孩子 用 彩色 铅笔 画 了 一 只 小鸟 。",
-       "e": "The child drew a little bird with coloured pencils.",
+       "e": "The child drew a little bird with colored pencils.",
        "x": [
         "夜晚",
         "声音"
        ],
        "s2": "盒子 里 放 着 彩色 的 笔 。",
-       "e2": "There are coloured pens in the box."
+       "e2": "There are colored pens in the box."
       },
       {
        "k": "式",
@@ -449,7 +449,7 @@
       {
        "w": "姥姥",
        "s": "红 的 ？ 这 颜色 太 大胆 了 吧 ！",
-       "e": "Red? Isn't that colour too daring?"
+       "e": "Red? Isn't that color too daring?"
       },
       {
        "w": "王大爷",
@@ -464,7 +464,7 @@
       {
        "w": "王大爷",
        "s": "我 ？ 彩色 衬衫 ， 早 就 准备 好 了 ！",
-       "e": "Me? A colourful shirt. I've had it ready for ages!"
+       "e": "Me? A colorful shirt. I've had it ready for ages!"
       }
      ],
      "qs": [
@@ -534,15 +534,15 @@
       },
       {
        "k": "色彩",
-       "g": "colour; colours (of a scene, picture)",
+       "g": "color; colors (of a scene, picture)",
        "s": "秋天 的 山 上 色彩 丰富 ， 好像 一 幅 画 。",
-       "e": "In autumn the mountains are rich in colour, like a painting.",
+       "e": "In autumn the mountains are rich in color, like a painting.",
        "x": [
         "国籍",
         "价格"
        ],
        "s2": "这 张 画 的 色彩 很 丰富 。",
-       "e2": "This picture is full of colour."
+       "e2": "This picture is full of color."
       },
       {
        "k": "独特",
@@ -556,7 +556,7 @@
       },
       {
        "k": "光临",
-       "g": "(polite) to honour with one's presence, welcome",
+       "g": "(polite) to honor with one's presence, welcome",
        "s": "欢迎 光临 我们 饭店 ， 请问 您 几 位 ？",
        "e": "Welcome to our restaurant. How many are you?",
        "x": [
@@ -585,7 +585,7 @@
        },
        {
         "s": "展览 将 于 五月 三 日 开始 。",
-        "e": "The exhibition will begin on 3 May."
+        "e": "The exhibition will begin on May 3."
        }
       ]
      },
@@ -603,12 +603,12 @@
       {
        "w": "林晓雨",
        "s": "邻居 孩子 们 的 图画 ， 画 的 都 是 我们 胡同 。",
-       "e": "Drawings by the neighbours' children. They're all of our hutong."
+       "e": "Drawings by the neighbors' children. They're all of our hutong."
       },
       {
        "w": "马克",
        "s": "这 张 色彩 真 独特 ， 天 是 绿色 的 ！",
-       "e": "The colours in this one are really unusual. The sky is green!"
+       "e": "The colors in this one are really unusual. The sky is green!"
       },
       {
        "w": "林晓雨",
@@ -662,7 +662,7 @@
      },
      {
       "s": "突然 ， 她 的 手机 响 了 。 请来 的 歌手 生病 了 ， 不 能 来 了 。",
-      "e": "Suddenly her phone rang. The singer they had invited was ill and couldn't come."
+      "e": "Suddenly her phone rang. The singer they had invited was sick and couldn't come."
      },
      {
       "s": "“ 只 剩 三 天 ， 去 哪儿 找 新 的 嘉宾 ？ ” 陈浩 急 得 走 来 走 去 。",
@@ -1081,7 +1081,7 @@
         "座位"
        ],
        "s2": "谁 是 你 最 喜爱 的 电视 明星 ？",
-       "e2": "Who is your favourite TV star?"
+       "e2": "Who is your favorite TV star?"
       },
       {
        "k": "评价",
@@ -1209,7 +1209,7 @@
        "k": "武术",
        "g": "martial arts",
        "s": "他 从小 练习 武术 ， 身体 一直 很 健康 。",
-       "e": "He has practised martial arts since childhood and has always been healthy.",
+       "e": "He has practiced martial arts since childhood and has always been healthy.",
        "x": [
         "天气",
         "消息"
@@ -1267,7 +1267,7 @@
       },
       {
        "k": "精力",
-       "g": "energy, vigour",
+       "g": "energy, vigor",
        "s": "孩子 们 精力 真 好 ， 跑 了 一 天 也 不 累 。",
        "e": "The children have so much energy; they've run around all day and aren't tired.",
        "x": [
@@ -1517,7 +1517,7 @@
        "k": "冲",
        "g": "to rush, to dash",
        "s": "孩子 一 听见 妈妈 的 声音 ， 就 冲 出 了 房间 。",
-       "e": "As soon as the child heard Mum's voice, they dashed out of the room.",
+       "e": "As soon as the child heard Mom's voice, they dashed out of the room.",
        "x": [
         "躺",
         "睡"
@@ -1539,7 +1539,7 @@
        "k": "直播",
        "g": "to broadcast live, to livestream",
        "s": "今晚 八 点 ， 电视 会 直播 这 场 足球 比赛 。",
-       "e": "The football match will be shown live on TV at eight tonight.",
+       "e": "The soccer match will be shown live on TV at eight tonight.",
        "x": [
         "打扮",
         "降落"
@@ -1648,7 +1648,7 @@
        "k": "跳远",
        "g": "long jump; to do the long jump",
        "s": "她 跳远 跳 了 五 米 多 ， 得 了 第一 名 。",
-       "e": "She jumped over five metres in the long jump and came first.",
+       "e": "She jumped over five meters in the long jump and came first.",
        "x": [
         "游泳",
         "考试"
@@ -1668,7 +1668,7 @@
        "k": "冠军",
        "g": "champion, first place",
        "s": "她 跑 得 最 快 ， 得 了 一百 米 比赛 的 冠军 。",
-       "e": "She ran the fastest and won the 100 metres.",
+       "e": "She ran the fastest and won the 100 meters.",
        "x": [
         "地址",
         "空气"
@@ -1733,7 +1733,7 @@
       {
        "w": "小丽",
        "s": "八百 米 。 去年 我 在 跑道 上 差点儿 放弃 了 。",
-       "e": "The 800 metres. Last year I almost gave up on the track."
+       "e": "The 800 meters. Last year I almost gave up on the track."
       },
       {
        "w": "小刚",
@@ -1783,21 +1783,21 @@
      "words": [
       {
        "k": "剧场",
-       "g": "theatre",
+       "g": "theater",
        "s": "剧场 里 坐 满 了 观众 ， 演出 马上 就要 开始 了 。",
-       "e": "The theatre is full, and the performance is about to begin.",
+       "e": "The theater is full, and the performance is about to begin.",
        "x": [
         "冰箱",
         "箱子"
        ],
        "s2": "剧场 晚上 七 点 半 开门 。",
-       "e2": "The theatre opens at half past seven in the evening."
+       "e2": "The theater opens at half past seven in the evening."
       },
       {
        "k": "戏",
        "g": "play, opera, drama; show",
        "s": "奶奶 爱 听 戏 ， 每 个 周末 都 去 剧院 。",
-       "e": "Grandma loves opera and goes to the theatre every weekend.",
+       "e": "Grandma loves opera and goes to the theater every weekend.",
        "x": [
         "饭",
         "伞"
@@ -1805,7 +1805,7 @@
       },
       {
        "k": "戏剧",
-       "g": "drama, theatre (as an art form)",
+       "g": "drama, theater (as an art form)",
        "s": "他 在 大学 里 研究 中国 戏剧 ， 自己 也 常 演出 。",
        "e": "He studies Chinese drama at university and often performs himself.",
        "x": [
@@ -1904,7 +1904,7 @@
       {
        "w": "林晓雨",
        "s": "也 对 ， 我们 本来 就 不是 大 剧场 。",
-       "e": "True, we're not a big theatre anyway."
+       "e": "True, we're not a big theater anyway."
       },
       {
        "w": "导演",
@@ -2098,7 +2098,7 @@
     "p": [
      {
       "s": "晚上 七 点 ， 茶馆 变成 了 一 个 小 剧场 ， 连 楼梯 上 都 坐 满 了 人 。",
-      "e": "At seven in the evening the teahouse turned into a small theatre. Even the stairs were full of people."
+      "e": "At seven in the evening the teahouse turned into a small theater. Even the stairs were full of people."
      },
      {
       "s": "孩子 们 的 舞蹈 刚 结束 ， 马克 走 上 舞台 。 他 才 唱 了 一 句 ， 灯光 突然 全 灭 了 。",

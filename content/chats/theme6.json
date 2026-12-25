@@ -172,7 +172,7 @@
     },
     {
      "t": "火车 还有 两 分钟 就 开 ， 朋友 还 在 商店 里 选 饼干 ， 你 说 ：",
-     "e": "The train leaves in two minutes and your friend is still in the shop choosing biscuits. You say:",
+     "e": "The train leaves in two minutes and your friend is still in the shop choosing cookies. You say:",
      "o": [
       "别 选 了 ， 车 眼看 就 要 开 了 ！",
       "别 着急 ， 离 开车 还 早 着 呢 ！"
@@ -207,7 +207,7 @@
     },
     {
      "s": "新 铁路 修 好 了 ， 从 我们 村 到 城里 只要 一 个 小时 。 奶奶 说 她 可以 天天 去 看 孙子 ， 孙子 听 完 没 说话 。",
-     "e": "The new railway is finished, and it's only an hour from our village to the city. Gran says she can visit her grandson every day. The grandson said nothing.",
+     "e": "The new railway is finished, and it's only an hour from our village to the city. Grandma says she can visit her grandson every day. The grandson said nothing.",
      "q": "现在 从 村 里 去 城市 更 方便 了 。",
      "qe": "It's easier now to get from the village to the city.",
      "a": true
@@ -373,7 +373,7 @@
     },
     {
      "t": "你 是 送 快递 的 ， 顾客 拿 了 东西 就 要 关 门 ， 你 说 ：",
-     "e": "You deliver parcels. The customer takes the parcel and is about to shut the door. You say:",
+     "e": "You deliver packages. The customer takes the package and is about to shut the door. You say:",
      "o": [
       "等 一下 ， 您 还 没 签字 呢 。",
       "等 一下 ， 我 还 没 签字 呢 。"
@@ -406,23 +406,23 @@
     },
     {
      "s": "妈妈 第一 次 坐 飞机 ， 登 上 飞机 以前 紧张 得 吃 不 下 饭 。 结果 飞行 了 五 个 小时 ， 她 睡 了 五 个 小时 。",
-     "e": "It was Mum's first time on a plane, and before boarding she was too nervous to eat. In the end the flight lasted five hours and she slept for five hours.",
+     "e": "It was Mom's first time on a plane, and before boarding she was too nervous to eat. In the end the flight lasted five hours and she slept for five hours.",
      "q": "妈妈 在 飞机 上 睡 得 很 好 。",
-     "qe": "Mum slept well on the plane.",
+     "qe": "Mom slept well on the plane.",
      "a": true
     },
     {
      "s": "两 家 公司 谈 了 三 个 月 ， 今天 终于 签订 了 合同 。 签 完 字 ， 两 位 经理 才 发现 他们 是 小学 同学 。",
-     "e": "The two companies talked for three months and finally signed a contract today. Only after signing did the two managers realise they'd been at primary school together.",
+     "e": "The two companies talked for three months and finally signed a contract today. Only after signing did the two managers realize they'd been at elementary school together.",
      "q": "两 家 公司 最后 没 谈 成功 。",
      "qe": "In the end the two companies failed to agree.",
      "a": false
     },
     {
      "s": "哥哥 的 衬衫 上 有 他 最 喜欢 的 歌手 的 签名 。 妈妈 不 知道 ， 把 衬衫 洗 得 干干净净 。",
-     "e": "My brother's shirt had his favourite singer's autograph on it. Mum didn't know, and washed the shirt spotlessly clean.",
+     "e": "My brother's shirt had his favorite singer's autograph on it. Mom didn't know, and washed the shirt spotlessly clean.",
      "q": "歌手 写 的 字 被 妈妈 洗 掉 了 。",
-     "qe": "Mum washed off what the singer had written.",
+     "qe": "Mom washed off what the singer had written.",
      "a": true
     }
    ]
@@ -434,15 +434,15 @@
      "a": "车 怎么 停 在 这儿 不 走 了 ？",
      "ae": "Why has the car stopped here?",
      "b": "没 汽油 了 ， 得 等 人 来 帮忙 。",
-     "be": "We're out of petrol. We'll have to wait for someone to help.",
+     "be": "We're out of gas. We'll have to wait for someone to help.",
      "x": [
       "汽油 加 满 了 ， 咱们 走 吧 。",
       "车 停 在 这儿 一 个 小时 十 块 。"
      ],
      "q": "Why has the car stopped?",
      "o": [
-      "It's out of petrol",
-      "It's got a flat tyre",
+      "It's out of gas",
+      "It's got a flat tire",
       "It's stuck in traffic"
      ]
     },
@@ -546,7 +546,7 @@
      "a": "出租车 怎么 半天 都 没 动 ？",
      "ae": "Why hasn't the taxi moved for ages?",
      "b": "前面 堵 了 好 几 公里 。",
-     "be": "It's jammed for several kilometres ahead.",
+     "be": "It's jammed for several kilometers ahead.",
      "x": [
       "前面 一 辆 车 也 没有 。",
       "出租车 一 公里 两 块 五 。"
@@ -574,7 +574,7 @@
     },
     {
      "t": "快 下雨 了 ， 你 看见 商场 门口 有 辆 车 没 关 窗户 ， 你 对 工作 人员 说 ：",
-     "e": "It's about to rain. Outside the shopping centre you see a car with its windows open. You tell a member of staff:",
+     "e": "It's about to rain. Outside the shopping center you see a car with its windows open. You tell a member of staff:",
      "o": [
       "请 广播 一下 ， 让 车主 来 关 窗户 。",
       "请 广播 一下 ， 让 车主 把 窗户 打开 。"
@@ -612,7 +612,7 @@
    "notes": [
     {
      "s": "通知 ： 前方 正在 修 路 ， 请 各位 司机 在 左边 行驶 ， 注意 安全 ， 速度 不要 超过 每 小时 四十 公里 。",
-     "e": "Notice: road works ahead. Drivers, please keep to the left, take care and do not exceed 40 kilometres an hour.",
+     "e": "Notice: road works ahead. Drivers, please keep to the left, take care and do not exceed 40 kilometers an hour.",
      "q": "这 段 路 不 能 开 得 太 快 。",
      "qe": "You mustn't drive too fast on this stretch.",
      "a": true
@@ -645,7 +645,7 @@
    "chats": [
     {
      "a": "请问 ， 去 火车 站 怎么 走 ？",
-     "ae": "Excuse me, how do I get to the railway station?",
+     "ae": "Excuse me, how do I get to the train station?",
      "b": "沿 着 这 条 街 一直 走 。",
      "be": "Go straight along this street.",
      "x": [
@@ -709,7 +709,7 @@
     },
     {
      "a": "您 是 本地 人 ， 还是 来 旅游 的 ？",
-     "ae": "Are you from round here, or visiting?",
+     "ae": "Are you from around here, or visiting?",
      "b": "我 是 在 这儿 长大 的 。",
      "be": "I grew up here.",
      "x": [
@@ -736,7 +736,7 @@
      "o": [
       "The one by the metro",
       "The one by the park",
-      "The one in the centre"
+      "The one in the center"
      ]
     },
     {
@@ -775,7 +775,7 @@
    "says": [
     {
      "t": "妈妈 到处 找 眼镜 ， 你 看见 眼镜 就 在 她 头上 ， 你 说 ：",
-     "e": "Mum is looking everywhere for her glasses. You can see they're on her head. You say:",
+     "e": "Mom is looking everywhere for her glasses. You can see they're on her head. You say:",
      "o": [
       "别 四处 找 了 ， 眼镜 在 您 头上 ！",
       "再 四处 找找 吧 ， 我 也 没 看见 。"
@@ -799,7 +799,7 @@
     },
     {
      "t": "朋友 要 去 外地 旅行 ， 问 你 怎样 才 能 找到 好吃 的 ， 你 说 ：",
-     "e": "A friend is going travelling and asks how to find good food. You say:",
+     "e": "A friend is going traveling and asks how to find good food. You say:",
      "o": [
       "去 当地 人 常 去 的 小 饭馆 。",
       "去 当地 人 从来 不 去 的 饭馆 。"
@@ -825,28 +825,28 @@
    "notes": [
     {
      "s": "我 在 山 里 迷路 了 ， 四周 都 是 树 ， 手机 也 没 信号 。 我 朝 有 灯 的 地方 走 ， 结果 走 到 了 警察 家 。",
-     "e": "I got lost in the mountains, with trees all round and no phone signal. I walked towards a light and ended up at a policeman's house.",
+     "e": "I got lost in the mountains, with trees all around and no phone signal. I walked toward a light and ended up at a policeman's house.",
      "q": "他 迷路 的 时候 不 能 打电话 。",
      "qe": "He couldn't make calls when he was lost.",
      "a": true
     },
     {
      "s": "房子 出租 ： 距 地铁 站 三百 米 ， 附近 有 超市 和 医院 ， 每 月 四千 元 ， 可以 养 猫 ， 不 可以 养 狗 。",
-     "e": "Flat to let: 300 metres from the metro, near a supermarket and a hospital, 4,000 yuan a month. Cats allowed, no dogs.",
+     "e": "Flat to let: 300 meters from the metro, near a supermarket and a hospital, 4,000 yuan a month. Cats allowed, no dogs.",
      "q": "从 这儿 去 坐 地铁 很 不 方便 。",
      "qe": "It's awkward to get to the metro from here.",
      "a": false
     },
     {
      "s": "我 新 租 的 房子 位于 市 中心 ， 楼下 就 是 商场 和 地铁 站 。 什么 都 好 ， 就是 半夜 还 有 人 唱歌 。",
-     "e": "My new flat is in the city centre, right above a shopping centre and a metro station. Everything's great, except that people are still singing at midnight.",
+     "e": "My new apartment is in the city center, right above a shopping center and a metro station. Everything's great, except that people are still singing at midnight.",
      "q": "他 住 在 安静 的 郊区 。",
      "qe": "He lives in the quiet suburbs.",
      "a": false
     },
     {
      "s": "妹妹 去 南方 地区 旅游 ， 带 了 五 条 裙子 。 没想到 那儿 天天 下雨 ， 她 只好 每天 穿 着 雨衣 拍照 。",
-     "e": "My sister went travelling in the south with five dresses. To her surprise it rained every day, and she had to take all her photos in a raincoat.",
+     "e": "My sister went traveling in the south with five dresses. To her surprise it rained every day, and she had to take all her photos in a raincoat.",
      "q": "妹妹 旅游 的 时候 天气 不 好 。",
      "qe": "The weather was bad during my sister's trip.",
      "a": true
@@ -1012,7 +1012,7 @@
     },
     {
      "t": "电影院 里 ， 坐 在 你 旁边 的 人 一直 大 声 打 电话 ， 你 说 ：",
-     "e": "In the cinema, the person next to you keeps talking loudly on the phone. You say:",
+     "e": "In the movie theater, the person next to you keeps talking loudly on the phone. You say:",
      "o": [
       "这儿 是 公共 场所 ， 请 小 声 一点儿 。",
       "这儿 是 公共 场所 ， 请 大 声 一点儿 。"
@@ -1045,21 +1045,21 @@
     },
     {
      "s": "搬家 的 时候 ， 我 找到 一 个 旧 信封 ， 里面 是 爸爸 年轻 时 写给 妈妈 的 信 ， 一 页 就 有 六 个 错字 。",
-     "e": "While moving house I found an old envelope. Inside was a letter Dad wrote to Mum when he was young, with six wrong characters on one page.",
+     "e": "While moving house I found an old envelope. Inside was a letter Dad wrote to Mom when he was young, with six wrong characters on one page.",
      "q": "爸爸 给 妈妈 写 过 信 。",
-     "qe": "Dad once wrote to Mum.",
+     "qe": "Dad once wrote to Mom.",
      "a": true
     },
     {
      "s": "这 家 饭馆 从 外部 看 又 小 又 旧 ， 走 进去 却 特别 漂亮 ， 菜 也 好吃 ， 就是 厕所 太 难 找 了 。",
-     "e": "From the outside this restaurant looks small and old, but inside it's really beautiful. The food's good too. It's just that the loo is so hard to find.",
+     "e": "From the outside this restaurant looks small and old, but inside it's really beautiful. The food's good too. It's just that the bathroom is so hard to find.",
      "q": "饭馆 的 里面 比 外面 好看 。",
      "qe": "The restaurant looks nicer inside than outside.",
      "a": true
     },
     {
      "s": "校长 访问 欧洲 期间 ， 学生们 纷纷 给 他 写 邮件 。 他 很 感动 ， 打开 一 看 ， 都 是 问 食堂 什么时候 换 厨师 的 。",
-     "e": "While the headmaster was visiting Europe, students emailed him in great numbers. He was very moved, until he opened them: they all asked when the canteen would get a new chef.",
+     "e": "While the principal was visiting Europe, students emailed him in great numbers. He was very moved, until he opened them: they all asked when the canteen would get a new chef.",
      "q": "学生们 对 食堂 的 菜 很 满意 。",
      "qe": "The students are happy with the canteen food.",
      "a": false
@@ -1073,7 +1073,7 @@
      "a": "你们 今天 几 点 返回 学校 ？",
      "ae": "What time are you getting back to school today?",
      "b": "看 完 足球 比赛 就 回去 。",
-     "be": "We'll head back as soon as the football match is over.",
+     "be": "We'll head back as soon as the soccer match is over.",
      "x": [
       "我们 坐 地铁 返回 学校 。",
       "我们 是 昨天 看 的 足球 比赛 。"
@@ -1135,14 +1135,14 @@
     },
     {
      "a": "你 跟 新 邻居 处 得 怎么样 ？",
-     "ae": "How are you getting on with your new neighbours?",
+     "ae": "How are you getting on with your new neighbors?",
      "b": "很 好 ， 他们 常 给 我 送 水果 。",
      "be": "Very well. They often bring me fruit.",
      "x": [
       "新 邻居 住 在 我 家 楼上 。",
       "他们 是 上 个 月 才 搬 来 的 。"
      ],
-     "q": "How are things with the neighbours?",
+     "q": "How are things with the neighbors?",
      "o": [
       "Very good",
       "Rather cold",
@@ -1237,7 +1237,7 @@
     },
     {
      "t": "弟弟 想 当 厨师 ， 妈妈 担心 他 以后 赚 不 到 钱 ， 你 支持 弟弟 ， 你 说 ：",
-     "e": "Your brother wants to be a chef. Mum worries he won't earn any money. You back your brother and say:",
+     "e": "Your brother wants to be a chef. Mom worries he won't earn any money. You back your brother and say:",
      "o": [
       "厨师 这 一 行 很 有 前途 ， 您 放心 吧 。",
       "厨师 这 一 行 没有 前途 ， 别 让 他 去 。"
@@ -1251,7 +1251,7 @@
    "notes": [
     {
      "s": "爷爷 的 饭馆 去年 还 处于 困难 之中 。 后来 我 把 他 做 面条儿 的 视频 发 到 网上 ， 现在 天天 有 人 排队 。",
-     "e": "Last year Grandad's restaurant was still struggling. Then I put a video of him making noodles online, and now there's a queue every day.",
+     "e": "Last year Grandpa's restaurant was still struggling. Then I put a video of him making noodles online, and now there's a line every day.",
      "q": "饭馆 现在 的 生意 比 去年 好 。",
      "qe": "The restaurant's business is better than last year.",
      "a": true
@@ -1265,9 +1265,9 @@
     },
     {
      "s": "奶奶 有 个 特别 的 本领 ， 看 一下 天上 的 云 就 知道 会 不会 下雨 ， 比 我 手机 上 的 天气 还 准 。",
-     "e": "Gran has a special talent: one look at the clouds and she knows whether it'll rain. She's more accurate than the weather on my phone.",
+     "e": "Grandma has a special talent: one look at the clouds and she knows whether it'll rain. She's more accurate than the weather on my phone.",
      "q": "奶奶 说 的 天气 常常 不 对 。",
-     "qe": "Gran is often wrong about the weather.",
+     "qe": "Grandma is often wrong about the weather.",
      "a": false
     },
     {

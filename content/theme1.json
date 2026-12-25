@@ -11,7 +11,7 @@
      "words": [
       {
        "k": "姥姥",
-       "g": "mum's mum (in the north)",
+       "g": "mom's mom (in the north)",
        "s": "姥姥 是 妈妈 的 妈妈 ， 今年 七十八 岁 了 。",
        "e": "Grandma is my mother's mother; she is seventy-eight this year.",
        "x": [
@@ -23,7 +23,7 @@
       },
       {
        "k": "姥爷",
-       "g": "mum's dad (in the north)",
+       "g": "mom's dad (in the north)",
        "s": "姥爷 和 姥姥 结婚 五十 年 了 ， 感情 一直 很 好 。",
        "e": "Grandpa and Grandma have been married for fifty years and have always been close.",
        "x": [
@@ -35,7 +35,7 @@
       },
       {
        "k": "外公",
-       "g": "mum's dad (in the south)",
+       "g": "mom's dad (in the south)",
        "s": "外公 是 妈妈 的 父亲 ， 小时候 他 教 我 打 乒乓球 。",
        "e": "My grandpa is my mother's father; he taught me table tennis when I was little.",
        "x": [
@@ -47,7 +47,7 @@
       },
       {
        "k": "外婆",
-       "g": "mum's mum (in the south)",
+       "g": "mom's mom (in the south)",
        "s": "很多 南方 人 把 妈妈 的 母亲 叫作 外婆 。",
        "e": "Many southerners call their mother's mother \"waipo\".",
        "x": [
@@ -61,7 +61,7 @@
        "k": "看望",
        "g": "to visit, to call on (a person)",
        "s": "下班 以后 ， 同事 们 带 着 鲜花 去 医院 看望 他 。",
-       "e": "After work, his colleagues took flowers and went to visit him in hospital.",
+       "e": "After work, his colleagues took flowers and went to visit him in the hospital.",
        "x": [
         "参加",
         "打扫"
@@ -91,7 +91,7 @@
         "干净"
        ],
        "s2": "她 对 客人 特别 亲切 。",
-       "e2": "She's really warm towards guests."
+       "e2": "She's really warm toward guests."
       },
       {
        "k": "宝贝",
@@ -140,7 +140,7 @@
        },
        {
         "s": "他 好不容易 找到 了 工作 ， 却 又 生病 了 。",
-        "e": "He had finally found a job after much effort, and then he fell ill."
+        "e": "He had finally found a job after much effort, and then he got sick."
        }
       ]
      },
@@ -357,7 +357,7 @@
        },
        {
         "s": "晚会 的 节目 由 陈浩 来 安排 。",
-        "e": "Chen Hao will arrange the programme for the party."
+        "e": "Chen Hao will arrange the program for the party."
        }
       ]
      },
@@ -466,7 +466,7 @@
         "手机"
        ],
        "s2": "大妈 ， 请问 地铁站 怎么 走 ？",
-       "e2": "Excuse me, ma'am, how do I get to the underground station?"
+       "e2": "Excuse me, ma'am, how do I get to the subway station?"
       },
       {
        "k": "大爷",
@@ -558,7 +558,7 @@
        "k": "女子",
        "g": "woman, female (formal; also in sports)",
        "s": "在 女子 一百 米 比赛 中 ， 她 得 了 第一 名 。",
-       "e": "She came first in the women's 100 metres.",
+       "e": "She came first in the women's 100 meters.",
        "x": [
         "城市",
         "生日"
@@ -590,18 +590,18 @@
       {
        "w": "马克",
        "s": "我 姓 马 。 我 来 替 一 位 大爷 取 包裹 。",
-       "e": "It's Ma. I'm here to pick up a parcel for an elderly gentleman.",
-       "cue": "You are Mark. Say your surname is Ma and you're here to collect a parcel for an elderly gentleman.",
+       "e": "It's Ma. I'm here to pick up a package for an elderly gentleman.",
+       "cue": "You are Mark. Say your surname is Ma and you're here to collect a package for an elderly gentleman.",
        "how": "pick",
        "x": [
         {
          "s": "我 姓 马 。 我 来 帮 一 位 大爷 寄 包裹 。",
-         "e": "My surname is Ma. I'm here to help an elderly gentleman send a parcel.",
-         "why": "寄 is to send. To collect a parcel is 取."
+         "e": "My surname is Ma. I'm here to help an elderly gentleman send a package.",
+         "why": "寄 is to send. To collect a package is 取."
         },
         {
          "s": "我 姓 马 。 这 位 大爷 来 替 我 取 包裹 。",
-         "e": "My surname is Ma. This gentleman is here to pick up a parcel for me.",
+         "e": "My surname is Ma. This gentleman is here to pick up a package for me.",
          "why": "This swaps the two of you: you are collecting it for him."
         }
        ]
@@ -614,19 +614,19 @@
       {
        "w": "马克",
        "s": "可是 他 太太 病 了 ， 他 走 不 开 。",
-       "e": "But his wife is ill and he can't get away.",
-       "cue": "Explain that his wife is ill and he can't get away.",
+       "e": "But his wife is sick and he can't get away.",
+       "cue": "Explain that his wife is sick and he can't get away.",
        "how": "pick",
        "x": [
         {
          "s": "可是 他 病 了 ， 他 太太 走 不 开 。",
-         "e": "But he is ill, and his wife can't get away.",
-         "why": "This swaps them: his wife is ill, and he is the one tied up."
+         "e": "But he is sick, and his wife can't get away.",
+         "why": "This swaps them: his wife is sick, and he is the one tied up."
         },
         {
          "s": "可是 他 太太 不 在 家 ， 他 走 不 开 。",
          "e": "But his wife isn't at home, and he can't get away.",
-         "why": "不在家 is not at home, but his wife is ill."
+         "why": "不在家 is not at home, but his wife is sick."
         }
        ]
       },
@@ -690,7 +690,7 @@
         "天气"
        ],
        "s2": "你 问 对 人 了 ！ 我 跟 主人 是 老 邻居 。",
-       "e2": "You've asked the right person! The owner and I are old neighbours."
+       "e2": "You've asked the right person! The owner and I are old neighbors."
       },
       {
        "k": "接待",
@@ -718,19 +718,19 @@
        "k": "碰见",
        "g": "to run into, to meet by chance",
        "s": "昨天 我 在 超市 碰见 了 小学 同学 ， 我们 聊 了 很 久 。",
-       "e": "Yesterday I ran into a primary school classmate at the supermarket and we chatted for ages.",
+       "e": "Yesterday I ran into an elementary school classmate at the supermarket and we chatted for ages.",
        "x": [
         "参加",
         "毕业"
        ],
        "s2": "我 去 看望 外公 的 时候 ， 碰见 了 他 的 老 邻居 。",
-       "e2": "When I went to visit Grandpa, I ran into his old neighbour."
+       "e2": "When I went to visit Grandpa, I ran into his old neighbor."
       },
       {
        "k": "打听",
        "g": "to ask about, to inquire",
        "s": "您好 ， 我 想 跟 您 打听 一下 去 火车站 的 路 。",
-       "e": "Hello, I'd like to ask you the way to the railway station.",
+       "e": "Hello, I'd like to ask you the way to the train station.",
        "x": [
         "拥抱",
         "打扫"
@@ -766,7 +766,7 @@
        "k": "妇女",
        "g": "woman, women (formal or collective)",
        "s": "三 月 八 日 是 国际 妇女 节 ， 妈妈 收到 了 很多 花 。",
-       "e": "The eighth of March is International Women's Day; Mum got lots of flowers.",
+       "e": "The eighth of March is International Women's Day; Mom got lots of flowers.",
        "x": [
         "机场",
         "生日"
@@ -824,7 +824,7 @@
       {
        "w": "王大爷",
        "s": "你 问 对 人 了 ！ 我 跟 主人 是 老 邻居 。",
-       "e": "You've asked the right person! The owner and I are old neighbours."
+       "e": "You've asked the right person! The owner and I are old neighbors."
       },
       {
        "w": "马克",
@@ -909,7 +909,7 @@
      },
      {
       "s": "“ 恭喜 ， 恭喜 ！ ” 邻居 王 大爷 热心 地 帮 主人 接待 客人 ， 跟 每 个 人 握手 。",
-      "e": "\"Congratulations, congratulations!\" Their neighbour Uncle Wang was eagerly helping the hosts receive guests, shaking hands with everyone."
+      "e": "\"Congratulations, congratulations!\" Their neighbor Uncle Wang was eagerly helping the hosts receive guests, shaking hands with everyone."
      },
      {
       "s": "他 看见 晓雨 ， 小声 问 ： “ 你 这 次 能 住 几 天 ？ ” “ 后天 就 走 ， 上海 的 工作 太 忙 了 。 ”",
@@ -1013,7 +1013,7 @@
         "季节"
        ],
        "s2": "我 老婆 昨天 在 超市 碰见 了 她 的 中学 老师 。",
-       "e2": "My wife ran into her secondary school teacher at the supermarket yesterday."
+       "e2": "My wife ran into her middle school teacher at the supermarket yesterday."
       },
       {
        "k": "夫妇",
@@ -1094,7 +1094,7 @@
       {
        "w": "女儿",
        "s": "妈 ， 您 和 爸爸 是 怎么 开始 恋爱 的 ？",
-       "e": "Mum, how did you and Dad start dating?"
+       "e": "Mom, how did you and Dad start dating?"
       },
       {
        "w": "妈妈",
@@ -1194,13 +1194,13 @@
         "甜"
        ],
        "s2": "大爷 和 大妈 又 为 看 什么 节目 吵 起来 了 。",
-       "e2": "The old couple are arguing again about which programme to watch."
+       "e2": "The old couple are arguing again about which program to watch."
       },
       {
        "k": "骂",
        "g": "to scold, to swear at",
        "s": "他 把 妈妈 最 喜欢 的 杯子 弄 坏 了 ， 被 骂 了 一 顿 。",
-       "e": "He broke his mum's favourite cup and got a telling-off.",
+       "e": "He broke his mom's favorite cup and got a telling-off.",
        "x": [
         "飞",
         "读"
@@ -1248,7 +1248,7 @@
        "k": "忍",
        "g": "to bear, to put up with",
        "s": "他 牙 疼 得 厉害 ， 忍 了 一 夜 ， 第二 天 才 去 医院 。",
-       "e": "He had a terrible toothache but put up with it all night and only went to hospital the next day.",
+       "e": "He had a terrible toothache but put up with it all night and only went to the hospital the next day.",
        "x": [
         "寄",
         "短"
@@ -1266,7 +1266,7 @@
         "互相"
        ],
        "s2": "楼上 的 大爷 从不 坐 电梯 。",
-       "e2": "The old man upstairs never takes the lift."
+       "e2": "The old man upstairs never takes the elevator."
       },
       {
        "k": "离婚",
@@ -1434,7 +1434,7 @@
         "参观"
        ],
        "s2": "看见 女儿 哭 着 回来 ， 妈妈 马上 迎 上去 安慰 她 。",
-       "e2": "Seeing her daughter come home crying, Mum went straight up to comfort her."
+       "e2": "Seeing her daughter come home crying, Mom went straight up to comfort her."
       },
       {
        "k": "劝",
@@ -1470,13 +1470,13 @@
         "修"
        ],
        "s2": "宝贝 ， 妈妈 没 骗 你 ， 这个 药 一点儿 也 不 苦 。",
-       "e2": "Darling, Mummy isn't tricking you. This medicine isn't bitter at all."
+       "e2": "Darling, Mommy isn't tricking you. This medicine isn't bitter at all."
       },
       {
        "k": "同情",
-       "g": "to sympathise with",
+       "g": "to sympathize with",
        "s": "大家 都 很 同情 他 的 经历 ， 想 办法 帮助 他 。",
-       "e": "Everyone sympathised with what he had been through and tried to find ways to help him.",
+       "e": "Everyone sympathized with what he had been through and tried to find ways to help him.",
        "x": [
         "恭喜",
         "打扫"
@@ -1681,7 +1681,7 @@
        "k": "转告",
        "g": "to pass on (a message)",
        "s": "他 不 在 ， 请 你 转告 他 ， 明天 的 会议 取消 了 。",
-       "e": "He's not here. Please let him know that tomorrow's meeting is cancelled.",
+       "e": "He's not here. Please let him know that tomorrow's meeting is canceled.",
        "x": [
         "打扫",
         "参加"
@@ -1693,7 +1693,7 @@
        "k": "关闭",
        "g": "to close, to shut down",
        "s": "因为 下 大雪 ， 机场 已经 关闭 ， 所有 航班 都 取消 了 。",
-       "e": "Because of heavy snow, the airport has closed and all flights are cancelled.",
+       "e": "Because of heavy snow, the airport has closed and all flights are canceled.",
        "x": [
         "结婚",
         "毕业"
@@ -1949,7 +1949,7 @@
         "牛奶"
        ],
        "s2": "儿女 劝 她 搬 到 城里 ， 可是 她 舍不得 老 邻居 。",
-       "e2": "Her children tried to persuade her to move into the city, but she can't bear to leave her old neighbours."
+       "e2": "Her children tried to persuade her to move into the city, but she can't bear to leave her old neighbors."
       },
       {
        "k": "子女",
@@ -2190,7 +2190,7 @@
         "出生"
        ],
        "s2": "分手 以后 ， 他 才 知道 应该 珍惜 她 。",
-       "e2": "Only after they broke up did he realise he should have cherished her."
+       "e2": "Only after they broke up did he realize he should have cherished her."
       },
       {
        "k": "告别",
@@ -2208,7 +2208,7 @@
        "k": "尊敬",
        "g": "to respect; respected",
        "s": "王 老师 对 学生 很 负责 ， 大家 都 非常 尊敬 他 。",
-       "e": "Mr Wang is very responsible towards his students, and everyone respects him greatly.",
+       "e": "Mr Wang is very responsible toward his students, and everyone respects him greatly.",
        "x": [
         "下雪",
         "迟到"
@@ -2220,7 +2220,7 @@
        "k": "亲爱",
        "g": "dear, beloved",
        "s": "亲爱 的 妈妈 ， 祝 您 生日 快乐 ， 身体 健康 ！",
-       "e": "Dear Mum, happy birthday, and good health to you!",
+       "e": "Dear Mom, happy birthday, and good health to you!",
        "x": [
         "便宜",
         "新鲜"
@@ -2384,7 +2384,7 @@
         "毕业"
        ],
        "s2": "几 个 邻居 联合 起来 ， 帮 大妈 修 好 了 房子 。",
-       "e2": "A few neighbours joined forces and repaired the old lady's house."
+       "e2": "A few neighbors joined forces and repaired the old lady's house."
       },
       {
        "k": "真诚",
@@ -2459,7 +2459,7 @@
      ],
      "grammar": {
       "p": "以……为……",
-      "n": "\"To take ... as ...; with ... as ...\". A formal pattern, common in writing: 以 A 为 B means A is treated as the centre, goal, standard or basis.",
+      "n": "\"To take ... as ...; with ... as ...\". A formal pattern, common in writing: 以 A 为 B means A is treated as the center, goal, standard or basis.",
       "ex": [
        {
         "s": "我们 店 一直 以 顾客 为 中心 。",
@@ -2580,7 +2580,7 @@
         "借"
        ],
        "s2": "爸爸 妈妈 上班 的 时候 ， 姥姥 替 他们 看 孩子 。",
-       "e2": "While Mum and Dad are at work, Grandma looks after the children for them."
+       "e2": "While Mom and Dad are at work, Grandma looks after the children for them."
       },
       {
        "k": "亲自",
@@ -2604,7 +2604,7 @@
         "方便"
        ],
        "s2": "他 很 善良 ， 也 很 尊敬 老人 ， 邻居 们 都 喜欢 他 。",
-       "e2": "He's kind-hearted and respects older people, and all the neighbours like him."
+       "e2": "He's kind-hearted and respects older people, and all the neighbors like him."
       },
       {
        "k": "惊喜",
@@ -2692,8 +2692,8 @@
         },
         {
          "s": "不 是 ， 是 妈妈 替 我 做 的 。",
-         "e": "No, Mum made it for me.",
-         "why": "This says Mum made it in your place, but you made it."
+         "e": "No, Mom made it for me.",
+         "why": "This says Mom made it in your place, but you made it."
         }
        ]
       },

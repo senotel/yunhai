@@ -48,8 +48,8 @@
       "b": "park",
       "o": "🌳 16 74 26; 🥵 54 90 46; 💦 84 56 20",
       "s": "爸爸 才 走 了 十 米 就 一脸 汗水 。",
-      "e": "Dad has only walked ten metres and his face is already dripping with sweat.",
-      "hint": "Dad, only ten metres, sweaty face"
+      "e": "Dad has only walked ten meters and his face is already dripping with sweat.",
+      "hint": "Dad, only ten meters, sweaty face"
      },
      {
       "b": "park",
@@ -98,7 +98,7 @@
      "t": "Where exactly is your 腰?",
      "b": [
       "Dictionaries say \"waist\", but when Chinese people complain about their 腰, they mean the lower back. After a day at a desk or a morning of moving boxes, the word you need is 腰疼.",
-      "English \"has\" a backache. Chinese simply says that the body part hurts: 我腰疼. No \"have\", no measure word. Trousers have a 腰 too, right where you would expect it."
+      "English \"has\" a backache. Chinese simply says that the body part hurts: 我腰疼. No \"have\", no measure word. Pants have a 腰 too, right where you would expect it."
      ],
      "ex": [
       {
@@ -108,7 +108,7 @@
       },
       {
        "s": "这 条 裤子 的 腰 太 大 了 。",
-       "e": "These trousers are too big at the waist.",
+       "e": "These pants are too big at the waist.",
        "ok": true
       },
       {
@@ -181,7 +181,7 @@
      },
      {
       "s": "王大爷 刚 步行 了 五 公里 ， 也 来 劝 她 ： “ 明天 跟 我 去 公园 吧 ， 走路 对 身体 有益 ！ ”",
-      "e": "Uncle Wang, fresh from a five-kilometre walk, tried to persuade her too. \"Come to the park with me tomorrow. Walking is good for you!\""
+      "e": "Uncle Wang, fresh from a five-kilometer walk, tried to persuade her too. \"Come to the park with me tomorrow. Walking is good for you!\""
      },
      {
       "s": "姥姥 看 了 看 他 脸上 的 汗水 ： “ 我 还是 喝 茶 吧 。 茶 对 大脑 有益 。 ”",
@@ -252,8 +252,8 @@
       "b": "snow",
       "o": "👵 32 90 46; 🐱 74 90 32",
       "s": "奶奶 总是 担心 小猫 会 着凉 。",
-      "e": "Granny is always worried that the kitten will catch a chill.",
-      "hint": "Granny worries about the kitten"
+      "e": "Grandma is always worried that the kitten will catch a chill.",
+      "hint": "Grandma worries about the kitten"
      },
      {
       "b": "room",
@@ -298,7 +298,7 @@
     {
      "t": "着凉: is the air conditioner out to get you?",
      "b": [
-      "着凉 is not the illness, it is how you got it: wet hair, a cold floor, or an air conditioner aimed at your stomach. Chinese grandparents fight 着凉 every day, usually with one more jumper.",
+      "着凉 is not the illness, it is how you got it: wet hair, a cold floor, or an air conditioner aimed at your stomach. Chinese grandparents fight 着凉 every day, usually with one more sweater.",
       "感冒 is the common cold that follows, and 流感 is real flu. You can 得流感, but 着凉 is already a verb: 我着凉了. Telling someone 别着凉 is a warm way to say you care."
      ],
      "ex": [
@@ -342,7 +342,7 @@
       },
       {
        "s": "妈妈 说话 的 时候 ， 别 打断 她 。",
-       "e": "Don't interrupt Mum when she's speaking.",
+       "e": "Don't interrupt Mom when she's speaking.",
        "ok": true
       },
       {
@@ -385,7 +385,7 @@
       }
      ],
      "q": {
-      "q": "Smoke is pouring out of your neighbour's kitchen. Which number?",
+      "q": "Smoke is pouring out of your neighbor's kitchen. Which number?",
       "o": [
        "120",
        "110",
@@ -435,7 +435,7 @@
      },
      {
       "s": "车 加速 向 医院 开 去 。 晓雨 紧紧 地 拉 着 那 只 冷冷 的 手 。",
-      "e": "The ambulance sped towards the hospital. Xiaoyu held on tightly to that cold hand."
+      "e": "The ambulance sped toward the hospital. Xiaoyu held on tightly to that cold hand."
      },
      {
       "s": "这时 ， 姥姥 慢慢 睁开 眼睛 ， 小声 说 ： “ 茶馆 的 灯 ， 别 关 。 ”",
@@ -490,7 +490,7 @@
       "b": "hospital",
       "o": "👵 16 80 24; 🐯 52 92 48; 🎫 82 82 20 -12",
       "s": "老虎 正在 医院 排队 挂号 。",
-      "e": "The tiger is queuing at the hospital to register.",
+      "e": "The tiger is waiting in line at the hospital to register.",
       "hint": "the tiger is waiting to register"
      },
      {
@@ -580,7 +580,7 @@
       },
       {
        "s": "我 生病 了 ， 今天 不能 上班 。",
-       "e": "I'm ill and can't come to work today.",
+       "e": "I'm sick and can't come to work today.",
        "ok": true
       },
       {
@@ -602,7 +602,7 @@
     {
      "t": "后果 never brings good news",
      "b": [
-      "结果 is any result: good, bad or simply the football score. 后果 is what you get after doing something foolish. If somebody says 后果, please put down the fireworks.",
+      "结果 is any result: good, bad or simply the soccer ball score. 后果 is what you get after doing something foolish. If somebody says 后果, please put down the fireworks.",
       "You will meet it in warnings: 后果很严重 means it will end badly, and 后果自负 on a sign means \"at your own risk\". Nobody ever won a prize as a 后果."
      ],
      "ex": [
@@ -645,7 +645,7 @@
      },
      {
       "s": "门诊 早 就 下班 了 ， 可是 这里 的 人 一点儿 也 不 少 。 有人 排队 挂号 ， 有人 等 着 抽 血 。",
-      "e": "The outpatient clinic had closed long ago, but there were just as many people here. Some were queuing to register, others waiting for blood tests."
+      "e": "The outpatient clinic had closed long ago, but there were just as many people here. Some were waiting in line to register, others waiting for blood tests."
      },
      {
       "s": "门 开 了 ， 医生 拿 着 检查 结果 走 出来 ： “ 诊断 出来 了 ， 是 心脏 的 问题 。 ”",
@@ -952,7 +952,7 @@
    "goal": "Talk about medicine, Chinese and Western, say a condition is improving and what helps.",
    "icon": "🌿",
    "lead": {
-    "en": "Your neighbour has heard you cough. Now she is at your door with a bowl of something black, and she isn't leaving until it is empty.",
+    "en": "Your neighbor has heard you cough. Now she is at your door with a bowl of something black, and she isn't leaving until it is empty.",
     "b": "room",
     "o": "👵 28 90 42; 🥣 52 92 20; 🤢 78 90 36"
    },
@@ -1008,7 +1008,7 @@
     {
      "t": "Please don't drink the 中医",
      "b": [
-      "中医 is the whole tradition of Chinese medicine, and also the doctor who practises it. 中药 is the stuff in the bowl: roots, leaves, bark and regret.",
+      "中医 is the whole tradition of Chinese medicine, and also the doctor who practices it. 中药 is the stuff in the bowl: roots, leaves, bark and regret.",
       "So you 看中医 and then you 喝中药. Western medicine makes the same pair: 西医 for the doctor or system, 西药 for the pills. Many families happily use both."
      ],
      "ex": [
@@ -1074,7 +1074,7 @@
     {
      "t": "保持 or 坚持: calm or sweaty?",
      "b": [
-      "保持 keeps a state as it is: quiet, healthy, clean, one metre apart. Nothing has to happen. That's why library signs say 保持安静.",
+      "保持 keeps a state as it is: quiet, healthy, clean, one meter apart. Nothing has to happen. That's why library signs say 保持安静.",
       "坚持 keeps doing something that is hard: running at six, learning characters, being nice before coffee. If you might want to give up, it's 坚持. After a workout, friends shout 坚持, never 保持."
      ],
      "ex": [
@@ -1095,7 +1095,7 @@
       }
      ],
      "q": {
-      "q": "Your friend wants to quit after one kilometre. You shout:",
+      "q": "Your friend wants to quit after one kilometer. You shout:",
       "o": [
        "保持！",
        "好转！",
@@ -1208,7 +1208,7 @@
       "o": "🏥 82 71 20; 🚶 40 92 40; 💦 62 60 16",
       "s": "去 医院 需 走 四 个 小时 山路 。",
       "e": "Getting to the hospital takes a four-hour walk on mountain paths.",
-      "hint": "the trip to hospital: four hours"
+      "hint": "the trip to the hospital: four hours"
      },
      {
       "b": "mountain",
@@ -1262,7 +1262,7 @@
       },
       {
        "s": "妈 ， 我 需 你 ！",
-       "e": "Mum is not a government office. Say 我需要你.",
+       "e": "Mom is not a government office. Say 我需要你.",
        "ok": false
       }
      ],

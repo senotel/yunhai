@@ -8,7 +8,7 @@ import { top } from './ui.js';
 import { todays } from './plan-page.js';
 import { $, $$, D, main, esc, nodeOf, nodeTitle, nodeIds, done } from './core.js';
 
-const GB = (k, o) => new Date(k + 'T12:00').toLocaleDateString('en-GB', o), plural = (n, w) => `${n.toLocaleString()} ${w}${n === 1 ? '' : 's'}`;
+const GB = (k, o) => new Date(k + 'T12:00').toLocaleDateString('en-US', o), plural = (n, w) => `${n.toLocaleString()} ${w}${n === 1 ? '' : 's'}`;
 const FULL = 20;   // exercises in a day that colour it fully in the calendar
 const xpOf = d => 10 + (d.g ? 5 : 0);
 // finished stops by the day they were last finished

@@ -22,7 +22,7 @@
     },
     {
      "a": "你们 这 家 饭馆 有 什么 特色 菜 ？",
-     "ae": "What are the specialities at this restaurant?",
+     "ae": "What are the specialties at this restaurant?",
      "b": "您 一定 要 尝 尝 我们 的 烤 鱼 。",
      "be": "You really must try our grilled fish.",
      "x": [
@@ -70,14 +70,14 @@
     },
     {
      "a": "明天 参观 博物馆 ， 由 谁 给 我们 介绍 ？",
-     "ae": "Who'll be showing us round when we visit the museum tomorrow?",
+     "ae": "Who'll be showing us around when we visit the museum tomorrow?",
      "b": "由 一 位 历史 老师 给 大家 介绍 。",
-     "be": "A history teacher will show everyone round.",
+     "be": "A history teacher will show everyone around.",
      "x": [
       "由 历史 老师 开车 送 大家 过去 。",
       "我 给 大家 介绍 一下 这 位 老师 。"
      ],
-     "q": "Who will show them round?",
+     "q": "Who will show them around?",
      "o": [
       "A history teacher",
       "A history student",
@@ -88,7 +88,7 @@
      "a": "这个 杯子 真 的 是 用 黄金 做 的 吗 ？",
      "ae": "Is this cup really made of gold?",
      "b": "不 是 ， 只是 颜色 像 黄金 。",
-     "be": "No, it's just the same colour as gold.",
+     "be": "No, it's just the same color as gold.",
      "x": [
       "是 的 ， 只是 颜色 像 黄金 。",
       "是 的 ， 所以 它 卖 得 特别 便宜 。"
@@ -104,16 +104,16 @@
      "a": "爷爷 为什么 把 这个 旧 盒子 当 宝 ？",
      "ae": "Why does Grandpa treasure this old box?",
      "b": "里面 有 奶奶 写 给 他 的 信 。",
-     "be": "It has the letters Granny wrote to him in it.",
+     "be": "It has the letters Grandma wrote to him in it.",
      "x": [
       "爷爷 把 这个 盒子 放 在 床 下面 。",
       "奶奶 把 爷爷 写 的 信 都 扔 了 。"
      ],
      "q": "What is in the box?",
      "o": [
-      "Letters from Granny",
-      "Photos of Granny",
-      "A watch from Granny"
+      "Letters from Grandma",
+      "Photos of Grandma",
+      "A watch from Grandma"
      ]
     },
     {
@@ -136,7 +136,7 @@
    "says": [
     {
      "t": "爸爸 要 把 奶奶 用 过 的 旧 桌子 扔 了 ， 可是 你 很 喜欢 它 ， 你 说 ：",
-     "e": "Dad wants to throw out the old table Granny used, but you love it. You say:",
+     "e": "Dad wants to throw out the old table Grandma used, but you love it. You say:",
      "o": [
       "别 扔 ， 保留 下来 吧 ， 放 在 我 屋 里 。",
       "太 好 了 ， 我 早 就 想 把 它 扔 了 。"
@@ -186,14 +186,14 @@
    "notes": [
     {
      "s": "随着 年龄 的 增长 ， 奶奶 常常 忘 事 。 可是 ， 当年 爷爷 在 胡同 口 跟 她 说 的 第一 句 话 ， 她 记得 特别 清楚 。",
-     "e": "As she has got older, Granny has become forgetful. But she remembers very clearly the first words Grandpa said to her back then at the entrance to the alley.",
+     "e": "As she has got older, Grandma has become forgetful. But she remembers very clearly the first words Grandpa said to her back then at the entrance to the alley.",
      "q": "奶奶 忘 了 爷爷 第一 次 跟 她 说 了 什么 。",
-     "qe": "Granny has forgotten what Grandpa first said to her.",
+     "qe": "Grandma has forgotten what Grandpa first said to her.",
      "a": false
     },
     {
      "s": "各位 客人 ， 这 座 建筑 已经 有 一百 年 的 历史 。 我们 保留 了 从前 的 楼梯 ， 所以 没有 电梯 。 需要 搬 行李 的话 ， 请 找 服务员 帮忙 。",
-     "e": "Dear guests, this building is a hundred years old. We have kept the staircase from the old days, so there is no lift. If you need luggage carried, please ask our staff for help.",
+     "e": "Dear guests, this building is a hundred years old. We have kept the staircase from the old days, so there is no elevator. If you need luggage carried, please ask our staff for help.",
      "q": "客人 上 楼 只能 走 楼梯 。",
      "qe": "Guests can only go upstairs by the stairs.",
      "a": true
@@ -219,14 +219,14 @@
    "chats": [
     {
      "a": "奶奶 每天 晚上 去 广场 干 什么 ？",
-     "ae": "What does Granny do at the square every evening?",
+     "ae": "What does Grandma do at the square every evening?",
      "b": "跟 邻居 们 一起 唱 歌 。",
-     "be": "She sings with the neighbours.",
+     "be": "She sings with the neighbors.",
      "x": [
       "她 是 跟 邻居 们 一起 去 的 。",
       "她 每天 晚上 七点 去 广场 。"
      ],
-     "q": "What does Granny do there?",
+     "q": "What does Grandma do there?",
      "o": [
       "Sings songs",
       "Walks dogs",
@@ -269,14 +269,14 @@
      "a": "你们 工厂 的 工人 怎么 这么 少 ？",
      "ae": "Why does your factory have so few workers?",
      "b": "因为 我们 工厂 已经 现代化 了 。",
-     "be": "Because our factory has been modernised.",
+     "be": "Because our factory has been modernized.",
      "x": [
       "因为 我们 工厂 的 工人 越来越 多 。",
       "这些 工人 都 在 工厂 干 了 十 年 。"
      ],
      "q": "Why are there so few workers?",
      "o": [
-      "It is modernised",
+      "It is modernized",
       "It is a public holiday",
       "It is closing down"
      ]
@@ -317,14 +317,14 @@
      "a": "这 条 街 后来 怎么 繁荣 起来 了 ？",
      "ae": "How did this street come to prosper?",
      "b": "因为 旁边 修建 了 火车站 。",
-     "be": "Because a railway station was built beside it.",
+     "be": "Because a train station was built beside it.",
      "x": [
       "因为 街 上 的 商店 都 关门 了 。",
       "这 条 街 是 十 年 前 才 有 的 。"
      ],
      "q": "What made the street prosper?",
      "o": [
-      "A new railway station",
+      "A new train station",
       "A new university",
       "A new hospital"
      ]
@@ -373,7 +373,7 @@
     },
     {
      "t": "奶奶 吃饭 从来 不 剩 一点儿 ， 孩子 问 你 这 是 为什么 ， 你 说 ：",
-     "e": "Granny never leaves a scrap of food, and your child asks you why. You say:",
+     "e": "Grandma never leaves a scrap of food, and your child asks you why. You say:",
      "o": [
       "她 经历 过 一 段 很 困难 的 时期 。",
       "她 从来 没 经历 过 困难 的 时期 。"
@@ -399,9 +399,9 @@
    "notes": [
     {
      "s": "各位 市民 ， 广场 前面 正在 修建 地铁 站 ， 明年 五月 才 能 完成 。 这 段 时间 ， 请 大家 走 北边 的 小 路 。 十分 抱歉 ！",
-     "e": "Dear residents, an underground station is being built in front of the square and won't be finished until next May. During this time please use the small road on the north side. We are very sorry!",
+     "e": "Dear residents, a subway station is being built in front of the square and won't be finished until next May. During this time please use the small road on the north side. We are very sorry!",
      "q": "地铁 站 现在 已经 可以 用 了 。",
-     "qe": "The underground station can already be used.",
+     "qe": "The subway station can already be used.",
      "a": false
     },
     {
@@ -413,14 +413,14 @@
     },
     {
      "s": "哥哥 十 岁 的 时候 吃 过 一 次 坏 了 的 鱼 ， 在 医院 住 了 三 天 。 此后 ， 他 只要 闻 到 鱼 的 味道 ， 就 马上 离开 。",
-     "e": "When my brother was ten he once ate some fish that had gone off, and spent three days in hospital. Ever since, the moment he smells fish he leaves at once.",
+     "e": "When my brother was ten he once ate some fish that had gone off, and spent three days in the hospital. Ever since, the moment he smells fish he leaves at once.",
      "q": "哥哥 现在 很 怕 闻 到 鱼 的 味道 。",
      "qe": "My brother can't bear the smell of fish now.",
      "a": true
     },
     {
      "s": "今天 我 第一 次 坐 船 。 此前 ， 我 一直 跟 朋友 说 自己 什么 都 不 怕 。 结果 船 还 没 动 ， 我 就 开始 喊 妈妈 了 。",
-     "e": "Today I took a boat for the first time. Before this I'd always told my friends I was afraid of nothing. As it turned out, the boat hadn't even moved when I started shouting for my mum.",
+     "e": "Today I took a boat for the first time. Before this I'd always told my friends I was afraid of nothing. As it turned out, the boat hadn't even moved when I started shouting for my mom.",
      "q": "我 坐 船 的 时候 一点儿 也 不 害怕 。",
      "qe": "I wasn't at all frightened on the boat.",
      "a": false
@@ -448,7 +448,7 @@
     },
     {
      "a": "妈 ， 我 的 压岁钱 都 去 哪儿 了 ？",
-     "ae": "Mum, where has all my New Year money gone?",
+     "ae": "Mom, where has all my New Year money gone?",
      "b": "我 帮 你 存 在 银行 里 了 。",
      "be": "I've put it in the bank for you.",
      "x": [
@@ -512,7 +512,7 @@
     },
     {
      "a": "你 怎么 累 得 像 跑 了 十 公里 似的 ？",
-     "ae": "Why do you look as tired as if you'd run ten kilometres?",
+     "ae": "Why do you look as tired as if you'd run ten kilometers?",
      "b": "我 陪 孩子 玩 了 一 个 上午 。",
      "be": "I spent the whole morning playing with the children.",
      "x": [
@@ -523,12 +523,12 @@
      "o": [
       "Playing with kids",
       "Running with friends",
-      "Moving to a new flat"
+      "Moving to a new apartment"
      ]
     },
     {
      "a": "这些 五颜六色 的 灯 是 在 哪儿 买 的 ？",
-     "ae": "Where did you buy these colourful lamps?",
+     "ae": "Where did you buy these colorful lamps?",
      "b": "不 是 买 的 ， 是 我 手工 做 的 。",
      "be": "I didn't buy them, I made them by hand.",
      "x": [
@@ -592,8 +592,8 @@
       "因为 鱼 象征 着 生活 越来越 差 。"
      ],
      "oe": [
-      "Because fish symbolises life getting better and better.",
-      "Because fish symbolises life getting worse and worse."
+      "Because fish symbolizes life getting better and better.",
+      "Because fish symbolizes life getting worse and worse."
      ]
     },
     {
@@ -709,7 +709,7 @@
     },
     {
      "a": "你们 县 都 有 什么 特产 ？",
-     "ae": "What are the specialities of your county?",
+     "ae": "What are the specialties of your county?",
      "b": "特产 以 水果 为主 ， 苹果 最 有名 。",
      "be": "They're mainly fruit, and the apples are the most famous.",
      "x": [
@@ -811,7 +811,7 @@
     },
     {
      "t": "你 从 故乡 给 同事 带 了 一些 特产 ， 他 说 你 太 客气 了 ， 你 说 ：",
-     "e": "You've brought a colleague some specialities from your hometown, and they say you're too kind. You say:",
+     "e": "You've brought a colleague some specialties from your hometown, and they say you're too kind. You say:",
      "o": [
       "不 是 什么 贵 的 东西 ， 你 尝 尝 。",
       "这些 东西 很 贵 ， 你 得 给 我 钱 。"
@@ -825,9 +825,9 @@
    "notes": [
     {
      "s": "商场 通知 ： 为了 庆祝 商场 十 周年 ， 我们 国庆 准备 了 丰富多彩 的 活动 。 每天 前 一百 位 顾客 可以 得到 一 份 小 礼物 。",
-     "e": "Shopping centre notice: To celebrate our tenth anniversary, we have prepared a rich and varied programme for National Day. The first hundred customers each day will receive a small gift.",
+     "e": "Shopping center notice: To celebrate our tenth anniversary, we have prepared a rich and varied program for National Day. The first hundred customers each day will receive a small gift.",
      "q": "每 位 来 商场 的 顾客 都 有 礼物 。",
-     "qe": "Every customer who comes to the shopping centre gets a gift.",
+     "qe": "Every customer who comes to the shopping center gets a gift.",
      "a": false
     },
     {
@@ -839,7 +839,7 @@
     },
     {
      "s": "旅行 通知 ： 明天 上午 我们 游览 省会 的 老 街 ， 下午 坐 车 去 县 里 参观 茶叶 工厂 。 晚上 住 在 乡村 ， 比较 冷 ， 请 带 上 厚 衣服 。",
-     "e": "Tour notice: Tomorrow morning we will visit the old streets of the provincial capital, and in the afternoon travel by coach to the county to see a tea factory. We will stay overnight in the countryside, where it is rather cold, so please bring warm clothes.",
+     "e": "Tour notice: Tomorrow morning we will visit the old streets of the provincial capital, and in the afternoon travel by bus to the county to see a tea factory. We will stay overnight in the countryside, where it is rather cold, so please bring warm clothes.",
      "q": "明天 晚上 大家 不 住 在 省会 。",
      "qe": "The group is not staying in the provincial capital tomorrow night.",
      "a": true
@@ -860,7 +860,7 @@
      "a": "这 句 话 真 美 ， 是 出自 哪儿 的 ？",
      "ae": "This line is lovely. Where does it come from?",
      "b": "出自 我 最 喜欢 的 一 首 诗 。",
-     "be": "It comes from my favourite poem.",
+     "be": "It comes from my favorite poem.",
      "x": [
       "是 我 上 中学 的 时候 学 的 。",
       "这 句 话 的 意思 我 不 太 懂 。"
@@ -954,7 +954,7 @@
     },
     {
      "a": "我 天天 练 书法 ， 怎么 还是 写 不 好 ？",
-     "ae": "I practise calligraphy every day. Why do I still write badly?",
+     "ae": "I practice calligraphy every day. Why do I still write badly?",
      "b": "你 拿 毛笔 的 方法 不 对 。",
      "be": "You're not holding the brush the right way.",
      "x": [
@@ -994,25 +994,25 @@
       "你 今天 什么 都 没 做 ， 怎么 会 累 ？"
      ],
      "oe": [
-      "Now you see how amazing Mum is?",
+      "Now you see how amazing Mom is?",
       "You did nothing today, how can you be tired?"
      ]
     },
     {
      "t": "奶奶 给 你们 讲 了 一 个 老 故事 ， 朋友 问 你 是 谁 写 的 ， 你 说 ：",
-     "e": "Granny tells you all an old story, and your friend asks you who wrote it. You say:",
+     "e": "Grandma tells you all an old story, and your friend asks you who wrote it. You say:",
      "o": [
       "不 知道 ， 它 在 我们 村 流传 了 几 百 年 。",
       "是 奶奶 上 个 星期 自己 写 的 。"
      ],
      "oe": [
       "I don't know, it's been passed down in our village for centuries.",
-      "Granny wrote it herself last week."
+      "Grandma wrote it herself last week."
      ]
     },
     {
      "t": "奶奶 喝 汤 一定 要 用 她 自己 的 小 碗 ， 客人 觉得 很 奇怪 ， 你 说 ：",
-     "e": "Granny insists on having soup from her own little bowl, and a guest finds it odd. You say:",
+     "e": "Grandma insists on having soup from her own little bowl, and a guest finds it odd. You say:",
      "o": [
       "没 什么 ， 她 吃饭 就是 这么 讲究 。",
       "没 什么 ， 她 吃饭 从来 不 讲究 。"
@@ -1137,14 +1137,14 @@
      "a": "这 首 老 歌 你 是 跟 谁 学 的 ？",
      "ae": "Who did you learn this old song from?",
      "b": "奶奶 教 的 ， 我们 家 每 代 人 都 会 。",
-     "be": "Granny taught me. Every generation of our family knows it.",
+     "be": "Grandma taught me. Every generation of our family knows it.",
      "x": [
       "我 教 奶奶 的 ， 她 学 得 特别 快 。",
       "是 我 上 小学 的 时候 学 的 。"
      ],
      "q": "Who taught the speaker the song?",
      "o": [
-      "Granny",
+      "Grandma",
       "A music teacher",
       "A friend"
      ]
@@ -1178,7 +1178,7 @@
      "o": [
       "They grew up together",
       "They work together",
-      "They are neighbours now"
+      "They are neighbors now"
      ]
     },
     {
@@ -1225,14 +1225,14 @@
     },
     {
      "t": "朋友 想 排 两 个 小时 的 队 去 买 一 杯 奶茶 ， 你 说 ：",
-     "e": "Your friend wants to queue two hours for a cup of milk tea. You say:",
+     "e": "Your friend wants to wait in line two hours for a cup of milk tea. You say:",
      "o": [
       "时间 这么 宝贵 ， 咱们 喝 别的 吧 。",
       "两 个 小时 太 短 了 ， 再 多 排 一会儿 。"
      ],
      "oe": [
       "Time is so precious, let's drink something else.",
-      "Two hours is too short, let's queue a bit longer."
+      "Two hours is too short, let's wait in line a bit longer."
      ]
     },
     {
@@ -1251,7 +1251,7 @@
    "notes": [
     {
      "s": "弟弟 说 ， 聪明 人 都 有 一 个 特征 ： 桌子 很 乱 。 妈妈 听 了 ， 笑 着 说 ： 那 你 一定 是 全 世界 最 聪明 的 人 。",
-     "e": "My little brother said clever people all have one characteristic: a messy desk. Mum heard this and said with a smile: then you must be the cleverest person in the whole world.",
+     "e": "My little brother said clever people all have one characteristic: a messy desk. Mom heard this and said with a smile: then you must be the cleverest person in the whole world.",
      "q": "弟弟 的 桌子 很 少 整理 。",
      "qe": "My brother's desk is rarely tidied.",
      "a": true

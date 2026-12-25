@@ -1,4 +1,4 @@
-// Discover, "Learn a film or series": choose subtitle files, see how much is understood now, choose how many words to learn, make the course.
+// Discover, "Learn a movie or series": choose subtitle files, see how much is understood now, choose how many words to learn, make the course.
 // The files are read on the phone and only the lines that teach a word are kept.
 import { $, $$, D, main, esc, say, toast, openSheet, closeSheet } from './core.js';
 import { icon } from './icons.js';
@@ -18,7 +18,7 @@ let st = null, name = '', n = 0, off = new Set(), mark = 0;
 
 export function filmPage() {
   stop(); st = null; off = new Set(); const mine = ++mark; loadLex().catch(() => {}); DICT.ready().catch(() => {});
-  main.innerHTML = `<div class="page disc dfpage">${top('', { back: '#discover' })}<div class="fhead"><i>${icon('film')}</i><h1>Learn a film or series</h1><p>Choose its Chinese subtitle files. Add the English ones for translations.</p></div>
+  main.innerHTML = `<div class="page disc dfpage">${top('', { back: '#discover' })}<div class="fhead"><i>${icon('film')}</i><h1>Learn a movie or series</h1><p>Choose its Chinese subtitle files. Add the English ones for translations.</p></div>
     <div class="facts"><label class="btn main wide fpick">${icon('plus')}Choose files<input type="file" multiple accept=".srt,.vtt,.ass,.ssa,.txt,text/plain,application/x-subrip,application/octet-stream" class="vh"></label>
     <button class="btn wide fpaste">${icon('copy')}Paste text</button><button class="btn wide ftry">${icon('play')}Try a short scene</button></div><p class="fmsg" role="status"></p></div>`;
   const msg = $('.fmsg'), say2 = t => { msg.textContent = t; };
@@ -40,7 +40,7 @@ export function filmPage() {
   $('.ftry').onclick = async () => { try { use([{ name: 'scene.srt', text: await (await fetch('data/scene.srt')).text() }], 'The missing letter'); } catch { say2('That did not open. Check your connection and try again.'); } };
   $('.fpaste').onclick = () => {
     const sh = openSheet(`<h1 class="mid">Paste text</h1><textarea class="fpt" rows="8" lang="zh-CN" spellcheck="false" aria-label="Subtitles or a script"></textarea><button class="btn main wide fpgo" disabled>Continue</button>`), t = $('.fpt', sh), b = $('.fpgo', sh);
-    t.oninput = () => { b.disabled = !/[\u3400-\u9fff]/.test(t.value); }; b.onclick = () => { const text = t.value; closeSheet(); use([{ name: 'pasted.txt', text }], 'My film'); }; t.focus();
+    t.oninput = () => { b.disabled = !/[\u3400-\u9fff]/.test(t.value); }; b.onclick = () => { const text = t.value; closeSheet(); use([{ name: 'pasted.txt', text }], 'My movie'); }; t.focus();
   };
 }
 
@@ -73,6 +73,6 @@ async function create() {
     let s = lines[k].find(l => l.e); if (!s) { const x = (await DICT.entry(w.w, w.p).catch(() => null))?.senses.flatMap(y => y.x).find(y => y.e && y.i >= 0 && y.t.length < 18); s = x ? { t: x.t, p: x.p, e: x.e, i: x.i } : lines[k][0]; }
     own[w.w] = { p: w.p, g: w.g, pos: w.pos, lv: w.lv, s };
   }));
-  const it = { id: newId(), kind: 'course', name: name.trim() || 'My film', about: '', by: 'You', flow: FLOW, pic: D.byWord['影片']?.u, film: { eps: st.eps, now, then, n: count }, lines, gl: c.gloss, lessons: c.lessons.map(l => ({ ...l, words: l.words.map(filmKey) })) };
+  const it = { id: newId(), kind: 'course', name: name.trim() || 'My movie', about: '', by: 'You', flow: FLOW, pic: D.byWord['影片']?.u, film: { eps: st.eps, now, then, n: count }, lines, gl: c.gloss, lessons: c.lessons.map(l => ({ ...l, words: l.words.map(filmKey) })) };
   return storeFilm(it, own);
 }

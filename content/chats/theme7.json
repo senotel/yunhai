@@ -219,14 +219,14 @@
    "chats": [
     {
      "a": "这 条 裤子 太 短 了 ， 怎么办 ？",
-     "ae": "These trousers are too short. What should I do?",
+     "ae": "These pants are too short. What should I do?",
      "b": "你 去 商店 把 它 退 了 吧 。",
      "be": "Take them back to the shop and get a refund.",
      "x": [
       "你 去 商店 再 买 一 条 短 的 吧 。",
       "裤子 太 长 了 ， 你 改 短 点儿 吧 。"
      ],
-     "q": "What should be done with the trousers?",
+     "q": "What should be done with the pants?",
      "o": [
       "Return them",
       "Lengthen them",
@@ -235,7 +235,7 @@
     },
     {
      "a": "附近 有 什么 好吃 的 饭馆 吗 ？",
-     "ae": "Is there anywhere good to eat round here?",
+     "ae": "Is there anywhere good to eat around here?",
      "b": "我 推荐 学校 后面 那 家 ， 菜 量 大 。",
      "be": "I recommend the one behind the school. The portions are big.",
      "x": [
@@ -261,7 +261,7 @@
      "q": "Where can they buy water?",
      "o": [
       "At the convenience store",
-      "At the petrol station",
+      "At the gas station",
       "At the hotel desk"
      ]
     },
@@ -361,7 +361,7 @@
     },
     {
      "t": "你 的 厨房 特别 小 ， 妈妈 却 要 给 你 买 一 台 大 冰箱 ， 你 说 ：",
-     "e": "Your kitchen is tiny, but Mum wants to buy you a big fridge. You say:",
+     "e": "Your kitchen is tiny, but Mom wants to buy you a big fridge. You say:",
      "o": [
       "买 台 小型 的 吧 ， 大 的 放 不 下 。",
       "买 台 大 的 吧 ， 小型 的 放 不 下 。"
@@ -373,7 +373,7 @@
     },
     {
      "t": "朋友 每天 练 四 个 小时 钢琴 ， 终于 得 了 第一 名 ， 你 说 ：",
-     "e": "Your friend practised the piano four hours a day and has finally won first prize. You say:",
+     "e": "Your friend practiced the piano four hours a day and has finally won first prize. You say:",
      "o": [
       "你 付出 了 那么 多 ， 真 为 你 高兴 ！",
       "你 什么 都 没 付出 ， 怎么 能 得 第一 ？"
@@ -385,21 +385,21 @@
     },
     {
      "t": "老师 问 ， 如果 把 妈妈 比喻 成 一 种 东西 ， 你 会 选 什么 ， 你 说 ：",
-     "e": "The teacher asks what you'd choose if you had to compare your mum to something. You say:",
+     "e": "The teacher asks what you'd choose if you had to compare your mom to something. You say:",
      "o": [
       "太阳 ， 因为 她 给 了 我 无限 的 爱 。",
       "我 妈妈 不 喜欢 太阳 ， 她 怕 热 。"
      ],
      "oe": [
       "The sun, because she's given me endless love.",
-      "My mum doesn't like the sun. She can't stand the heat."
+      "My mom doesn't like the sun. She can't stand the heat."
      ]
     }
    ],
    "notes": [
     {
      "s": "妈妈 一 听说 超市 打折 ， 便 跑 去 买 了 两 箱 纸巾 。 到 家 才 发现 ， 床 底下 还有 五 箱 没 用 呢 。",
-     "e": "As soon as Mum heard about the supermarket sale, off she went and bought two boxes of tissues. Back home she found another five unused boxes under the bed.",
+     "e": "As soon as Mom heard about the supermarket sale, off she went and bought two boxes of tissues. Back home she found another five unused boxes under the bed.",
      "q": "家里 的 纸巾 本来 就 够 用 。",
      "qe": "There were already enough tissues at home.",
      "a": true
@@ -450,14 +450,14 @@
      "a": "这 条 围巾 你 要 黑 的 还是 红 的 ？",
      "ae": "Do you want this scarf in black or red?",
      "b": "都 不 要 ， 我 喜欢 灰色 的 。",
-     "be": "Neither. I like the grey one.",
+     "be": "Neither. I like the gray one.",
      "x": [
       "我 要 一 条 牛仔裤 ， 黑 的 。",
       "这 条 围巾 是 我 妈妈 送 的 。"
      ],
-     "q": "Which colour does the second person like?",
+     "q": "Which color does the second person like?",
      "o": [
-      "Grey",
+      "Gray",
       "Black",
       "Purple"
      ]
@@ -466,7 +466,7 @@
      "a": "你 的 脸 怎么 这么 红 ？",
      "ae": "Why is your face so red?",
      "b": "我 刚 跑 了 五 公里 。",
-     "be": "I've just run five kilometres.",
+     "be": "I've just run five kilometers.",
      "x": [
       "我 明天 要 跑 五 公里 。",
       "他 的 脸 一直 都 很 白 。"
@@ -530,7 +530,7 @@
      "a": "现在 买 空调 有 折扣 吗 ？",
      "ae": "Is there a discount on air conditioners now?",
      "b": "有 ， 一起 买 两 台 打 八 折 。",
-     "be": "Yes, it's 20 per cent off if you buy two together.",
+     "be": "Yes, it's 20 percent off if you buy two together.",
      "x": [
       "空调 是 我 去年 买 的 。",
       "冰箱 一起 买 两 台 打 八 折 。"
@@ -586,7 +586,7 @@
     },
     {
      "t": "你 带 二十 个 同学 去 看 话剧 ， 想 让 剧院 便宜 一点儿 ， 你 说 ：",
-     "e": "You're taking twenty classmates to a play and want the theatre to give you a better price. You say:",
+     "e": "You're taking twenty classmates to a play and want the theater to give you a better price. You say:",
      "o": [
       "我们 团 有 二十 个 人 ， 能 优惠 一点儿 吗 ？",
       "我们 团 有 二十 个 人 ， 能 贵 一点儿 吗 ？"
@@ -612,14 +612,14 @@
    "notes": [
     {
      "s": "周末 我们 去 爬 山 ， 山 青 水 绿 ， 空气 也 好 。 只有 弟弟 不 高兴 ， 因为 山 上 不 能 上网 。",
-     "e": "We went hill-walking at the weekend. The hills were green, the water clear and the air fresh. Only my little brother was unhappy, because he couldn't get online up there.",
+     "e": "We went hill-walking on the weekend. The hills were green, the water clear and the air fresh. Only my little brother was unhappy, because he couldn't get online up there.",
      "q": "弟弟 那 天 玩儿 得 很 开心 。",
      "qe": "My little brother had a great time that day.",
      "a": false
     },
     {
      "s": "爸爸 平时 只 穿 牛仔裤 ， 昨天 第一 次 穿 西装 ， 领带 打 了 半 个 小时 也 没 打好 ， 最后 还是 妈妈 帮 的 忙 。",
-     "e": "Dad normally only wears jeans. Yesterday he wore a suit for the first time. After half an hour he still hadn't managed his tie, and Mum had to help.",
+     "e": "Dad normally only wears jeans. Yesterday he wore a suit for the first time. After half an hour he still hadn't managed his tie, and Mom had to help.",
      "q": "爸爸 不 太 会 打 领带 。",
      "qe": "Dad isn't very good at tying a tie.",
      "a": true
@@ -825,7 +825,7 @@
    "notes": [
     {
      "s": "孙女 把 院子 里 的 花 一 朵 一 朵 地 画 下来 ， 送给 爷爷 当 生日 礼物 。 爷爷 说 ， 这些 花 永远 都 会 开 着 。",
-     "e": "The little girl drew the flowers in the garden one by one and gave them to her grandad for his birthday. Grandad said these flowers would bloom for ever.",
+     "e": "The little girl drew the flowers in the garden one by one and gave them to her grandpa for his birthday. Grandpa said these flowers would bloom for ever.",
      "q": "孙女 送 的 生日 礼物 是 画 。",
      "qe": "The granddaughter's birthday present was drawings.",
      "a": true
@@ -970,14 +970,14 @@
     },
     {
      "a": "你 爷爷 以前 是 做 什么 的 ？",
-     "ae": "What did your grandad use to do?",
+     "ae": "What did your grandpa use to do?",
      "b": "他 是 卖 茶叶 的 商人 。",
      "be": "He was a tea merchant.",
      "x": [
       "他 以前 住 在 上海 。",
       "他 现在 每天 在 家 喝 茶 。"
      ],
-     "q": "What was Grandad's job?",
+     "q": "What was Grandpa's job?",
      "o": [
       "Selling tea",
       "Growing tea",
@@ -1052,16 +1052,16 @@
     },
     {
      "s": "据 新闻 介绍 ， 明年 我 家 对面 要 开 一 座 大型 商业 大楼 。 妈妈 听 了 很 高兴 ， 爸爸 却 开始 担心 自己 的 工资 。",
-     "e": "According to the news, a large commercial building will open opposite our home next year. Mum was delighted to hear it, but Dad began to worry about his salary.",
+     "e": "According to the news, a large commercial building will open opposite our home next year. Mom was delighted to hear it, but Dad began to worry about his salary.",
      "q": "爸爸 怕 家里 以后 会 花 更 多 钱 。",
      "qe": "Dad is afraid the family will spend more in future.",
      "a": true
     },
     {
      "s": "弟弟 玩儿 游戏 时 特别 投入 ， 妈妈 叫 他 吃饭 ， 叫 了 五 次 他 都 没 听见 。 可是 一 说 有 冰激凌 ， 他 马上 就 来 了 。",
-     "e": "My brother gets so absorbed in his games that Mum called him to dinner five times and he didn't hear. But at the word ice cream he came at once.",
+     "e": "My brother gets so absorbed in his games that Mom called him to dinner five times and he didn't hear. But at the word ice cream he came at once.",
      "q": "妈妈 只 叫 了 一 次 ， 弟弟 就 来 吃饭 了 。",
-     "qe": "Mum only called once and my brother came to eat.",
+     "qe": "Mom only called once and my brother came to eat.",
      "a": false
     }
    ]
@@ -1087,7 +1087,7 @@
     },
     {
      "a": "你 把 邻居 的 自行车 弄 坏 了 ？",
-     "ae": "You broke the neighbour's bike?",
+     "ae": "You broke the neighbor's bike?",
      "b": "对 ， 我 得 赔 他 一 辆 新 的 。",
      "be": "Yes, I'll have to buy him a new one.",
      "x": [
@@ -1103,14 +1103,14 @@
     },
     {
      "a": "请问 ， 这 套 房子 还 出售 吗 ？",
-     "ae": "Excuse me, is this flat still for sale?",
+     "ae": "Excuse me, is this apartment still for sale?",
      "b": "对不起 ， 已经 卖 给 别人 了 。",
      "be": "Sorry, it's already been sold to someone else.",
      "x": [
       "这 套 房子 是 十 年 前 买 的 。",
       "对不起 ， 我 已经 买 了 别 的 了 。"
      ],
-     "q": "Can the first person buy the flat?",
+     "q": "Can the first person buy the apartment?",
      "o": [
       "No, it's been sold",
       "No, it's only for rent",
@@ -1174,7 +1174,7 @@
       "我 上 个 周末 加 了 两 天 班 。",
       "周末 加班 的 工资 下 个 月 发 。"
      ],
-     "q": "What will the second person do at the weekend?",
+     "q": "What will the second person do on the weekend?",
      "o": [
       "Sleep at home",
       "Work from home",
@@ -1213,7 +1213,7 @@
     },
     {
      "t": "妈妈 问 你 这个 周末 打算 跟 谁 一起 去 爬 山 ， 你 说 ：",
-     "e": "Mum asks who you're going hill-walking with this weekend. You say:",
+     "e": "Mom asks who you're going hill-walking with this weekend. You say:",
      "o": [
       "我 同 几 个 老 同学 一起 去 。",
       "我 打算 星期六 早上 去 。"
@@ -1251,14 +1251,14 @@
    "notes": [
     {
      "s": "爸爸 同 女儿 达成 了 一 个 交易 ： 她 每 洗 一 次 碗 ， 他 就 少 喝 一 杯 酒 。 现在 妈妈 是 家里 最 高兴 的 人 。",
-     "e": "Dad has struck a deal with his daughter: every time she does the washing-up, he drinks one glass less. Mum is now the happiest person in the house.",
+     "e": "Dad has struck a deal with his daughter: every time she does the dishes, he drinks one glass less. Mom is now the happiest person in the house.",
      "q": "爸爸 答应 女儿 以后 少 喝 酒 。",
      "qe": "Dad has promised his daughter he'll drink less.",
      "a": true
     },
     {
      "s": "出售 旧 钢琴 一 台 ， 声音 很 好 ， 只要 三千 元 。 钢琴 没有 问题 ， 是 我 的 邻居 受不了 我 每天 练琴 了 。",
-     "e": "For sale: one old piano, lovely sound, only 3,000 yuan. There's nothing wrong with the piano. It's my neighbours who can't stand my daily practice.",
+     "e": "For sale: one old piano, lovely sound, only 3,000 yuan. There's nothing wrong with the piano. It's my neighbors who can't stand my daily practice.",
      "q": "钢琴 坏 了 ， 所以 他 要 卖 掉 。",
      "qe": "The piano is broken, so he's selling it.",
      "a": false

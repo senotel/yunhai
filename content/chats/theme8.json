@@ -6,7 +6,7 @@
    "chats": [
     {
      "a": "今年 暑假 你 有 什么 打算 ？",
-     "ae": "What are your plans for this summer holiday?",
+     "ae": "What are your plans for this summer vacation?",
      "b": "我 要 去 一 家 银行 实习 。",
      "be": "I'm going to do an internship at a bank.",
      "x": [
@@ -22,14 +22,14 @@
     },
     {
      "a": "你 的 简历 怎么 只有 三 句 话 ？",
-     "ae": "Why is your CV only three sentences long?",
+     "ae": "Why is your resume only three sentences long?",
      "b": "我 真 的 没有 工作 经验 。",
      "be": "I really don't have any work experience.",
      "x": [
       "我 有 十 年 的 工作 经验 。",
       "简历 是 我 昨天 晚上 写 的 。"
      ],
-     "q": "Why is the CV so short?",
+     "q": "Why is the resume so short?",
      "o": [
       "No experience to list",
       "No time to write more",
@@ -160,7 +160,7 @@
     },
     {
      "t": "足球 队 要 选 新 队长 ， 教练 问 你 有 什么 想法 ， 你 说 ：",
-     "e": "The football team is choosing a new captain and the coach asks what you think. You say:",
+     "e": "The soccer team is choosing a new captain and the coach asks what you think. You say:",
      "o": [
       "小 李 担任 队长 最 合适 。",
       "小 李 担任 教练 最 合适 。"
@@ -193,7 +193,7 @@
     },
     {
      "s": "通知 ： 我们 公司 需要 会 说 两 种 外语 的 人才 ， 有 没有 工作 经验 都 可以 ， 请 在 周五 以前 发 简历 。",
-     "e": "Notice: our company needs talented people who speak two foreign languages. Work experience is not required. Please send your CV before Friday.",
+     "e": "Notice: our company needs talented people who speak two foreign languages. Work experience is not required. Please send your resume before Friday.",
      "q": "没有 工作 经验 的 人 不 能 报名 。",
      "qe": "People without work experience cannot apply.",
      "a": false
@@ -235,14 +235,14 @@
     },
     {
      "a": "校长 会 来 参加 我们 的 晚会 吗 ？",
-     "ae": "Will the headmaster come to our party?",
+     "ae": "Will the principal come to our party?",
      "b": "会 ， 他 已经 答应 出席 了 。",
      "be": "Yes, he's already agreed to attend.",
      "x": [
       "他 昨天 出席 了 大会 。",
       "晚会 周末 晚上 七 点 开始 。"
      ],
-     "q": "Is the headmaster coming?",
+     "q": "Is the principal coming?",
      "o": [
       "Yes, he's agreed to",
       "Yes, if he's free",
@@ -399,7 +399,7 @@
    "notes": [
     {
      "s": "弟弟 当 上 学生会 主席 以后 ， 在 家里 也 要 开会 。 今天 讨论 的 问题 是 ： 为什么 每天 都 是 他 洗 碗 ？",
-     "e": "Since becoming president of the student union, my brother holds meetings at home too. Today's question for discussion: why is it always him who does the washing-up?",
+     "e": "Since becoming president of the student union, my brother holds meetings at home too. Today's question for discussion: why is it always him who does the dishes?",
      "q": "弟弟 不 想 每天 都 洗 碗 。",
      "qe": "My brother doesn't want to wash up every day.",
      "a": true
@@ -544,7 +544,7 @@
     },
     {
      "a": "儿子 帮 你 洗 碗 ， 你 奖励 他 什么 ？",
-     "ae": "Your son does the washing-up for you. What do you reward him with?",
+     "ae": "Your son does the dishes for you. What do you reward him with?",
      "b": "我 带 他 去 吃 冰激凌 。",
      "be": "I take him out for ice cream.",
      "x": [
@@ -574,7 +574,7 @@
     },
     {
      "t": "你 跟 朋友 约 好 三 点 见面 ， 可是 突然 要 开会 ， 你 给 他 打电话 说 ：",
-     "e": "You've arranged to meet a friend at three, but suddenly have a meeting. You ring him and say:",
+     "e": "You've arranged to meet a friend at three, but suddenly have a meeting. You call him and say:",
      "o": [
       "不好意思 ， 见面 的 时间 能 调整 一下 吗 ？",
       "不好意思 ， 开会 的 时间 能 调整 一下 吗 ？"
@@ -612,9 +612,9 @@
    "notes": [
     {
      "s": "妈妈 说 工作 压力 太 大 ， 她 承受 不 了 ， 要 在 家 休息 一 个 月 。 结果 陪 了 我 和 弟弟 三 天 ， 她 就 回去 上班 了 。",
-     "e": "Mum said work was too stressful to bear and she needed a month's rest at home. After three days with me and my brother, she went back to work.",
+     "e": "Mom said work was too stressful to bear and she needed a month's rest at home. After three days with me and my brother, she went back to work.",
      "q": "妈妈 在 家 休息 了 一 个 月 。",
-     "qe": "Mum rested at home for a month.",
+     "qe": "Mom rested at home for a month.",
      "a": false
     },
     {
@@ -672,7 +672,7 @@
      "o": [
       "By train",
       "By plane",
-      "By coach"
+      "By bus"
      ]
     },
     {
@@ -725,14 +725,14 @@
     },
     {
      "a": "前面 的 队伍 怎么 这么 长 ？",
-     "ae": "Why is the queue in front so long?",
+     "ae": "Why is the line in front so long?",
      "b": "大家 都 在 排队 买 月饼 。",
-     "be": "Everyone's queueing to buy mooncakes.",
+     "be": "Everyone's waiting in line to buy mooncakes.",
      "x": [
       "队伍 有 一 公里 那么 长 。",
       "我 已经 等 了 一 个 小时 了 。"
      ],
-     "q": "What are people queueing for?",
+     "q": "What are people waiting in line for?",
      "o": [
       "Mooncakes",
       "Dumplings",
@@ -799,14 +799,14 @@
     },
     {
      "t": "阿姨 问 你 弟弟 喜欢 不 喜欢 数学 ， 你 知道 他 最 怕 数学 ， 你 说 ：",
-     "e": "Your aunt asks if your brother likes maths. You know he dreads it. You say:",
+     "e": "Your aunt asks if your brother likes math. You know he dreads it. You say:",
      "o": [
       "一 提起 数学 ， 他 就 头疼 。",
       "一 提起 数学 ， 他 就 特别 开心 。"
      ],
      "oe": [
-      "The moment anyone mentions maths, he gets a headache.",
-      "The moment anyone mentions maths, he's delighted."
+      "The moment anyone mentions math, he gets a headache.",
+      "The moment anyone mentions math, he's delighted."
      ]
     },
     {
@@ -817,15 +817,15 @@
       "这 种 行为 很 好 ， 咱们 也 学 他 。"
      ],
      "oe": [
-      "That's bad behaviour. Let's not copy him.",
-      "That's good behaviour. Let's copy him."
+      "That's bad behavior. Let's not copy him.",
+      "That's good behavior. Let's copy him."
      ]
     }
    ],
    "notes": [
     {
      "s": "综合 大家 的 意见 以后 ， 我们 决定 周末 去 爬 山 。 只有 爸爸 反对 ， 可是 妈妈 已经 把 他 的 鞋 放 在 门口 了 。",
-     "e": "After considering everyone's opinions, we've decided to go hill-walking at the weekend. Only Dad objected, but Mum has already put his shoes by the door.",
+     "e": "After considering everyone's opinions, we've decided to go hill-walking on the weekend. Only Dad objected, but Mom has already put his shoes by the door.",
      "q": "爸爸 不 想 去 爬 山 。",
      "qe": "Dad doesn't want to go hill-walking.",
      "a": true
@@ -1038,9 +1038,9 @@
    "notes": [
     {
      "s": "爷爷 把 一生 都 给 了 教育 事业 。 现在 他 八十 岁 了 ， 在 公交车 上 看见 小学生 ， 还 会 问 ： “ 作业 写 完 了 吗 ？ ”",
-     "e": "Grandad gave his whole life to education. He's eighty now, but when he sees schoolchildren on the bus he still asks, \"Have you finished your homework?\"",
+     "e": "Grandpa gave his whole life to education. He's eighty now, but when he sees schoolchildren on the bus he still asks, \"Have you finished your homework?\"",
      "q": "爷爷 以前 很 可能 是 老师 。",
-     "qe": "Grandad was very probably a teacher.",
+     "qe": "Grandpa was very probably a teacher.",
      "a": true
     },
     {
@@ -1251,21 +1251,21 @@
    "notes": [
     {
      "s": "村 里 的 老 桥 具有 五百 年 的 历史 ， 每天 都 有 游客 来 拍照 。 可是 爷爷 说 ， 他 更 喜欢 旁边 的 新 桥 ， 因为 人 少 。",
-     "e": "The old bridge in our village has five hundred years of history, and tourists come to photograph it every day. But Grandad says he prefers the new bridge beside it, because it's less crowded.",
+     "e": "The old bridge in our village has five hundred years of history, and tourists come to photograph it every day. But Grandpa says he prefers the new bridge beside it, because it's less crowded.",
      "q": "爷爷 更 喜欢 那 座 老 桥 。",
-     "qe": "Grandad prefers the old bridge.",
+     "qe": "Grandpa prefers the old bridge.",
      "a": false
     },
     {
      "s": "图书馆 年初 开 了 一 个 面向 老年 人 的 手机 班 。 奶奶 学会 以后 ， 每天 早上 五 点 就 给 我 发 短信 。",
-     "e": "At the start of the year the library began a phone class for older people. Since Gran learned how, she's been texting me at five every morning.",
+     "e": "At the start of the year the library began a phone class for older people. Since Grandma learned how, she's been texting me at five every morning.",
      "q": "奶奶 现在 会 用 手机 发 短信 了 。",
-     "qe": "Gran can send texts from a phone now.",
+     "qe": "Grandma can send texts from a phone now.",
      "a": true
     },
     {
      "s": "为了 确保 自己 按时 起床 ， 我 请 三 个 朋友 早上 给 我 打电话 。 结果 我 忘 了 开机 ， 还是 迟到 了 。",
-     "e": "To make sure I got up on time, I asked three friends to ring me in the morning. But I forgot to turn my phone on and was late all the same.",
+     "e": "To make sure I got up on time, I asked three friends to call me in the morning. But I forgot to turn my phone on and was late all the same.",
      "q": "那 天 他 没有 迟到 。",
      "qe": "He wasn't late that day.",
      "a": false

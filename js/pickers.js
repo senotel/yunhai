@@ -11,9 +11,9 @@ const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [..
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
 const tick = (ms = 4) => { try { navigator.vibrate?.(ms); } catch { /* not allowed here */ } };
-const GB = (k, o) => new Date(k + 'T12:00').toLocaleDateString('en-GB', o);
+const GB = (k, o) => new Date(k + 'T12:00').toLocaleDateString('en-US', o);
 export const dateText = k => KEY.test(k || '') ? GB(k, { day: 'numeric', month: 'short', year: 'numeric' }) : '';
-const MONTHS = Array.from({ length: 12 }, (_, i) => new Date(Date.UTC(2024, i, 1)).toLocaleDateString('en-GB', { month: 'long', timeZone: 'UTC' }));
+const MONTHS = Array.from({ length: 12 }, (_, i) => new Date(Date.UTC(2024, i, 1)).toLocaleDateString('en-US', { month: 'long', timeZone: 'UTC' }));
 
 /* ---------- the sheet the pickers open in ---------- */
 let dlg, answer, settle;

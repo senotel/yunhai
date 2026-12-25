@@ -103,7 +103,7 @@
      "ex": [
       {
        "s": "坐 地铁 能 省 半 个 小时 。",
-       "e": "Taking the underground saves half an hour.",
+       "e": "Taking the subway saves half an hour.",
        "ok": true
       },
       {
@@ -177,7 +177,7 @@
      },
      {
       "s": "晓雨 打开 信 ， 脸色 马上 变 了 ： “ 房租 要 涨 百分之三十 ？ ”",
-      "e": "Xiaoyu opens the letter, and her face changes at once. “The rent is going up thirty per cent?”"
+      "e": "Xiaoyu opens the letter, and her face changes at once. “The rent is going up thirty percent?”"
      },
      {
       "s": "“ 物价 上涨 ， 我 也 没 办法 。 ” 房东 低 着 头 说 ， “ 从 下 个 月 开始 。 ”",
@@ -326,7 +326,7 @@
       "q": "Where does 便 (“then”) feel most at home?",
       "o": [
        "In a novel",
-       "On the phone to Mum",
+       "On the phone to Mom",
        "Shouting for a taxi"
       ],
       "a": 0
@@ -481,7 +481,7 @@
    "id": "2a",
    "en": "Shop for clothes in a sale",
    "zh": "打折的时候买衣服",
-   "goal": "Name clothes and colours, ask about a discount and say something was bought for nothing.",
+   "goal": "Name clothes and colors, ask about a discount and say something was bought for nothing.",
    "icon": "👔",
    "lead": {
     "en": "The big sale starts at midnight. You need one suit for Monday's meeting, and so do nine hundred other people.",
@@ -524,8 +524,8 @@
       "b": "street",
       "o": "👵 30 90 44; 💪 54 72 18; 🍉 72 94 26; 🍉 90 94 24; 🍉 80 66 24",
       "s": "奶奶 一个人 抢 到 了 二十 个 西瓜 。",
-      "e": "Granny managed to grab twenty watermelons all by herself.",
-      "hint": "Granny alone grabbed twenty!"
+      "e": "Grandma managed to grab twenty watermelons all by herself.",
+      "hint": "Grandma alone grabbed twenty!"
      },
      {
       "b": "shop",
@@ -540,8 +540,8 @@
     {
      "t": "很红 yes, 很红色 no",
      "b": [
-      "红 describes, so it can take 很: 脸很红. 红色 is a noun, the name of a colour, so 很红色 makes Chinese ears itch. The same goes for 黑 and 黑色, 灰 and 灰色.",
-      "One bonus: 红 also means popular. If a singer 很红, their face may be a perfectly normal colour."
+      "红 describes, so it can take 很: 脸很红. 红色 is a noun, the name of a color, so 很红色 makes Chinese ears itch. The same goes for 黑 and 黑色, 灰 and 灰色.",
+      "One bonus: 红 also means popular. If a singer 很红, their face may be a perfectly normal color."
      ],
      "ex": [
       {
@@ -589,7 +589,7 @@
       },
       {
        "s": "我 买 了 一 辆 青 汽车 。",
-       "e": "Nobody will know which colour to picture. Use 绿色 or 蓝色.",
+       "e": "Nobody will know which color to picture. Use 绿色 or 蓝色.",
        "ok": false
       }
      ],
@@ -604,7 +604,7 @@
      }
     },
     {
-     "t": "八折 is not eighty per cent off",
+     "t": "八折 is not eighty percent off",
      "b": [
       "The 折 number tells you what you pay, not what you save. 打八折: pay 80%. 打三折: pay 30%, so run. A smaller number means a happier you.",
       "That is why people say 折扣很大, “a big discount”, when the 折 number is small. And 买一送一? Two for the price of one."
@@ -990,7 +990,7 @@
       "o": "🐷 44 90 46; 🎩 44 42 28; 💰 78 92 30",
       "s": "据说 这 位 商人 特别 有 钱 。",
       "e": "They say this businessman is extremely rich.",
-      "hint": "Rumour has it: this businessman is loaded"
+      "hint": "Rumor has it: this businessman is loaded"
      },
      {
       "b": "street",
@@ -1033,7 +1033,7 @@
       }
      ],
      "q": {
-      "q": "Your neighbour Mr Li told you. Which is right?",
+      "q": "Your neighbor Mr Li told you. Which is right?",
       "o": [
        "李叔叔据说……",
        "据李叔叔说……",
@@ -1078,7 +1078,7 @@
     {
      "t": "There is no such thing as a 大型 apple",
      "b": [
-      "大型 means large-scale, so it suits things with organisation: 大型超市, 大型比赛, 大型公司. An apple, however enormous, is just 大.",
+      "大型 means large-scale, so it suits things with organization: 大型超市, 大型比赛, 大型公司. An apple, however enormous, is just 大.",
       "大型 goes straight before its noun and needs no 很. The same is true of its little brother, 小型. A 很大型 supermarket is simply 很大."
      ],
      "ex": [
@@ -1121,7 +1121,7 @@
      },
      {
       "s": "“ 据说 他 开 了 好几 家 大型 商场 。 ” 陈浩 小声 说 。 王大爷 听了 ， 马上 把 桌子 擦 了 三 遍 。",
-      "e": "“They say he owns several big shopping centres,” whispers Chen Hao. At this, Uncle Wang immediately wipes the table three times."
+      "e": "“They say he owns several big shopping centers,” whispers Chen Hao. At this, Uncle Wang immediately wipes the table three times."
      },
      {
       "s": "赵总 说话 很 客气 ： “ 林女士 ， 我 看过 一些 数据 。 茶叶 的 销量 很 好 ， 恭喜 你们 。 ”",
@@ -1214,8 +1214,8 @@
       "b": "mountain",
       "o": "🐯 32 88 46; 🩳 32 96 22; 🐑 78 90 38; 🕶️ 74 62 18; 💰 58 95 16",
       "s": "老虎 亏 得 只 剩 一 条 裤子 。",
-      "e": "The tiger lost so much that he only has a pair of trousers left.",
-      "hint": "Lost everything except one pair of trousers"
+      "e": "The tiger lost so much that he only has a pair of pants left.",
+      "hint": "Lost everything except one pair of pants"
      }
     ],
     [
@@ -1363,7 +1363,7 @@
      },
      {
       "s": "“ 这里 的 客人 ， 有 我 的 老 朋友 ， 也 有 邻居 的 孩子 。 他们 ， 你 也 能 买走 吗 ？ ”",
-      "e": "“Some of the customers here are my old friends, and some are the neighbours’ children. Can you buy them too?”"
+      "e": "“Some of the customers here are my old friends, and some are the neighbors’ children. Can you buy them too?”"
      },
      {
       "s": "“ 也 包括 我 ！ ” 王大爷 在 后面 喊 ， “ 我 很 贵 的 ！ ”",

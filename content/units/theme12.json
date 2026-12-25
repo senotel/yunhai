@@ -8,7 +8,7 @@
    "goal": "Plan a show: the name, the songs, the guests and who is good at what.",
    "icon": "🥁",
    "lead": {
-    "en": "You have promised the whole street a music night. So far you have a name, a drum and a neighbour who says he can sing. He can't.",
+    "en": "You have promised the whole street a music night. So far you have a name, a drum and a neighbor who says he can sing. He can't.",
     "b": "teahouse",
     "o": "🥁 26 92 36; 👴 62 88 40; 🎤 84 88 20 -20; 🙉 90 40 16"
    },
@@ -19,7 +19,7 @@
       "o": "🐮 22 78 28; 🐷 50 76 28; 🐸 78 78 28; 📋 50 96 24",
       "s": "动物 们 召开 会议 ， 要 搞 晚会 。",
       "e": "The animals held a meeting: they want to put on a show.",
-      "hint": "Animal meeting: they want to organise a show"
+      "hint": "Animal meeting: they want to organize a show"
      },
      {
       "b": "stage",
@@ -64,7 +64,7 @@
     {
      "t": "搞: the verb that does everything",
      "b": [
-      "搞 is the handyman of Chinese verbs: organise a party, fix a problem, work in IT. It is casual and energetic. 搞定 means \"sorted!\", 搞笑 means \"funny\", 搞清楚 means \"get it clear\".",
+      "搞 is the handyman of Chinese verbs: organize a party, fix a problem, work in IT. It is casual and energetic. 搞定 means \"sorted!\", 搞笑 means \"funny\", 搞清楚 means \"get it clear\".",
       "Its tone changes with the company it keeps. 你在搞什么？ is not a friendly question but \"What on earth are you up to?\" And in an invitation or a report, use 举办 or 召开."
      ],
      "ex": [
@@ -85,7 +85,7 @@
       }
      ],
      "q": {
-      "q": "Your mum looks at your room and says 你在搞什么？ She is…",
+      "q": "Your mom looks at your room and says 你在搞什么？ She is…",
       "o": [
        "asking about your hobby",
        "praising your work",
@@ -189,11 +189,11 @@
      },
      {
       "s": "大家 正 笑 着 ， 林晓雨 的 手机 突然 响 了 。 她 听 着 听 着 ， 脸 上 的 笑 不 见 了 。",
-      "e": "Everyone was laughing when Lin Xiaoyu's phone suddenly rang. As she listened, the smile disappeared from her face."
+      "e": "Everyone was laughing when Lin Xiaoyu's phone suddenly called. As she listened, the smile disappeared from her face."
      },
      {
       "s": "“ 请 来 的 歌手 生病 了 ， 不 能 来 了 。 ”",
-      "e": "\"The singer we invited is ill. They can't come.\""
+      "e": "\"The singer we invited is sick. They can't come.\""
      },
      {
       "s": "“ 只 剩 三 天 ， 去 哪儿 找 新 的 嘉宾 ？ ” 陈浩 急 得 走来走去 。",
@@ -243,7 +243,7 @@
    "id": "1b",
    "en": "Talk about clothes and an exhibition",
    "zh": "说服装，看展览",
-   "goal": "Describe outfits, styles and colours, and what is on show.",
+   "goal": "Describe outfits, styles and colors, and what is on show.",
    "icon": "👗",
    "lead": {
     "en": "The show is on Saturday and your costume has just arrived. It is three sizes too small, extremely shiny, and there is no plan B.",
@@ -263,8 +263,8 @@
       "b": "shop",
       "o": "👗 72 90 38; 🌈 72 46 30; 🐶 28 90 42",
       "s": "它 选 了 一 套 彩色 的 服装 。",
-      "e": "It chose a multicoloured outfit.",
-      "hint": "The multicoloured set it chose"
+      "e": "It chose a multicolored outfit.",
+      "hint": "The multicolored set it chose"
      },
      {
       "b": "park",
@@ -286,8 +286,8 @@
       "b": "room",
       "o": "🖼️ 50 62 46; 🍌 50 53 20; 🤩 16 94 28; 😍 50 96 28; 🥹 84 94 28",
       "s": "大家 都 说 它 的 色彩 很 独特 。",
-      "e": "Everyone says its colours are unique.",
-      "hint": "Everyone calls its colours unique"
+      "e": "Everyone says its colors are unique.",
+      "hint": "Everyone calls its colors unique"
      },
      {
       "b": "room",
@@ -303,7 +303,7 @@
      "t": "The word only the host can use",
      "b": [
       "欢迎光临！ rings out as you walk into shops and restaurants. 光临 raises the visitor up: your presence brings light to our door. No reply is needed; just smile or nod.",
-      "Because it honours the visitor, only the host can say it. If you announce that you will 光临 a friend's flat, you are bringing the light yourself. Use 去 or, more politely, 拜访."
+      "Because it honors the visitor, only the host can say it. If you announce that you will 光临 a friend's apartment, you are bringing the light yourself. Use 去 or, more politely, 拜访."
      ],
      "ex": [
       {
@@ -318,7 +318,7 @@
       },
       {
        "s": "明天 我 光临 你 家 ， 好 吗 ？",
-       "e": "Wrong: you can't honour people with your own presence. Say 我去你家.",
+       "e": "Wrong: you can't honor people with your own presence. Say 我去你家.",
        "ok": false
       }
      ],
@@ -366,25 +366,25 @@
      }
     },
     {
-     "t": "颜色, 彩色, 色彩: a colourful mess",
+     "t": "颜色, 彩色, 色彩: a colorful mess",
      "b": [
-      "颜色 is a colour, one you can name: red, blue. 彩色 means \"in colour\", the opposite of 黑白, black and white. It describes things: 彩色照片.",
-      "色彩 is the artist's word: the colours of a painting as a whole, or even the flavour of a story. So you ask what 颜色 a shirt is, and admire the 色彩 of a picture."
+      "颜色 is a color, one you can name: red, blue. 彩色 means \"in color\", the opposite of 黑白, black and white. It describes things: 彩色照片.",
+      "色彩 is the artist's word: the colors of a painting as a whole, or even the flavor of a story. So you ask what 颜色 a shirt is, and admire the 色彩 of a picture."
      ],
      "ex": [
       {
        "s": "这 张 画 的 色彩 很 美 。",
-       "e": "The colours of this painting are beautiful.",
+       "e": "The colors of this painting are beautiful.",
        "ok": true
       },
       {
        "s": "姥姥 有 一 台 彩色 电视 。",
-       "e": "Grandma has a colour TV.",
+       "e": "Grandma has a color TV.",
        "ok": true
       },
       {
        "s": "这 件 衬衫 有 三 种 彩色 。",
-       "e": "Wrong: colours you can count are 颜色. 彩色 only means \"in colour\".",
+       "e": "Wrong: colors you can count are 颜色. 彩色 only means \"in color\".",
        "ok": false
       }
      ],
@@ -407,7 +407,7 @@
     "p": [
      {
       "s": "人 都 到 齐 了 ， 可是 谁 也 没有 办法 。 墙 上 展出 的 图画 色彩 那么 热闹 ， 屋子 里 却 静静 的 。",
-      "e": "Everybody was there, but nobody had an answer. The pictures on display were full of bright, cheerful colour, but the room was silent."
+      "e": "Everybody was there, but nobody had an answer. The pictures on display were full of bright, cheerful color, but the room was silent."
      },
      {
       "s": "马克 从 书包 里 拿出 一 张 纸 ： “ 我 创作 了 一 首 歌曲 。 ”",
@@ -431,7 +431,7 @@
      },
      {
       "s": "“ 那 就 好好 打扮 一下 ， 让 他们 认 不 出 你 ！ ” 王大爷 拿来 了 自己 的 彩色 衬衫 。 衬衫 大 得 能 装 下 两 个 马克 。",
-      "e": "\"Then we'll dress you up so well that they won't recognise you!\" Mr Wang fetched his own multicoloured shirt. It was big enough for two Marks."
+      "e": "\"Then we'll dress you up so well that they won't recognize you!\" Mr Wang fetched his own multicolored shirt. It was big enough for two Marks."
      },
      {
       "s": "大家 都 笑 了 ， 马克 也 笑 了 。",
@@ -537,7 +537,7 @@
      "t": "Can you 摄影 me?",
      "b": [
       "For a quick photo or video, everybody says 拍: 拍照, 拍一张, 拍视频. 拍摄 is the professional's version, and you will see it on signs: 禁止拍摄, no filming.",
-      "摄影 is photography, the art or the hobby: 我喜欢摄影. It can't take a person or a photo as its object. So on holiday, ask a stranger for a 拍, not a 摄影."
+      "摄影 is photography, the art or the hobby: 我喜欢摄影. It can't take a person or a photo as its object. So on vacation, ask a stranger for a 拍, not a 摄影."
      ],
      "ex": [
       {
@@ -600,9 +600,9 @@
      }
     },
     {
-     "t": "One, two, three, aubergine!",
+     "t": "One, two, three, eggplant!",
      "b": [
-      "Taking a 合影 has rules. On formal occasions, the oldest or most important people get the middle of the front row. Then somebody shouts 一二三, and everybody says 茄子: \"aubergine\", because qiézi makes you smile like \"cheese\".",
+      "Taking a 合影 has rules. On formal occasions, the oldest or most important people get the middle of the front row. Then somebody shouts 一二三, and everybody says 茄子: \"eggplant\", because qiézi makes you smile like \"cheese\".",
       "The grammar has one rule too. 合影 can't take a person after it. Use 跟: 跟你合影. It also splits, as in 合个影."
      ],
      "ex": [
@@ -626,7 +626,7 @@
       "q": "Why do people say 茄子 in photos?",
       "o": [
        "The sound makes you smile",
-       "Aubergines bring luck",
+       "Eggplants bring luck",
        "Everyone is hungry"
       ],
       "a": 0
@@ -748,7 +748,7 @@
       "o": "👵 50 80 34; 🥋 50 97 34; ✨ 78 42 16",
       "s": "这 位 奶奶 已经 掌握 了 武术 。",
       "e": "This old lady has already mastered martial arts.",
-      "hint": "What this granny has already mastered"
+      "hint": "What this grandma has already mastered"
      },
      {
       "b": "park",
@@ -771,12 +771,12 @@
      "t": "Would you like to see a 影片?",
      "b": [
       "影片 and 电影 are the same thing in different clothes. 影片 is written and official: reviews, prizes, news. 电影 is what you actually go and see.",
-      "Invite somebody to a 影片 and you sound like a festival programme. 影视 is wider still, covering film and TV together, and it lives in words like 影视公司 and 影视明星."
+      "Invite somebody to a 影片 and you sound like a festival program. 影视 is wider still, covering film and TV together, and it lives in words like 影视公司 and 影视明星."
      ],
      "ex": [
       {
        "s": "周末 一起 去 看 电影 吧 。",
-       "e": "Let's go and see a film at the weekend.",
+       "e": "Let's go and see a film on the weekend.",
        "ok": true
       },
       {
@@ -814,7 +814,7 @@
       },
       {
        "s": "他 从小 就 练 武术 。",
-       "e": "He has practised martial arts since he was small.",
+       "e": "He has practiced martial arts since he was small.",
        "ok": true
       }
      ],
@@ -1196,8 +1196,8 @@
       "b": "stage",
       "o": "🏛️ 24 94 40 -25; 💥 46 60 20; 🐄 74 92 42",
       "s": "牛 跳 完 舞 ， 剧场 也 倒 了 。",
-      "e": "When the cow finished dancing, the theatre fell down too.",
-      "hint": "Dance finished, and the theatre fell too"
+      "e": "When the cow finished dancing, the theater fell down too.",
+      "hint": "Dance finished, and the theater fell too"
      }
     ],
     [
@@ -1248,7 +1248,7 @@
       "o": [
        "the holiday is on",
        "there is no chance",
-       "they are at the theatre"
+       "they are at the theater"
       ],
       "a": 1
      }
@@ -1332,7 +1332,7 @@
      },
      {
       "s": "客人 们 也 都 举起 了 手机 。 几十 个 小灯 像 星星 一样 ， 小 剧场 又 亮 了 。",
-      "e": "The guests all held up their phones too. Dozens of little lights shone like stars, and the little theatre was bright again."
+      "e": "The guests all held up their phones too. Dozens of little lights shone like stars, and the little theater was bright again."
      },
      {
       "s": "“ 比 我 花钱 买 的 灯光 还 好 ！ ” 陈浩 小声 对 林晓雨 说 。",

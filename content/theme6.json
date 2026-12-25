@@ -291,7 +291,7 @@
       {
        "w": "女儿",
        "s": "妈 ， 列车 来 了 ， 您 快 回去 吧 ！",
-       "e": "Mum, the train is here. You should head home!"
+       "e": "Mom, the train is here. You should head home!"
       },
       {
        "w": "妈妈",
@@ -451,7 +451,7 @@
        },
        {
         "s": "从 这儿 到 机场 大约 四十 公里 。",
-        "e": "It's about forty kilometres from here to the airport."
+        "e": "It's about forty kilometers from here to the airport."
        }
       ]
      },
@@ -459,7 +459,7 @@
       {
        "w": "小男孩儿",
        "s": "妈妈 ， 飞机 升 得 好 高 啊 ！",
-       "e": "Mum, the plane has gone up so high!"
+       "e": "Mom, the plane has gone up so high!"
       },
       {
        "w": "妈妈",
@@ -681,7 +681,7 @@
      },
      {
       "s": "“ 不 去 怎么 知道 ？ ” 晓雨 没有 找 旅行社 ， 自己 查 好 了 路线 。 马克 正好 放假 ， 要 陪 她 一起 前往 。",
-      "e": "\"How will I know if I don't go?\" Xiaoyu didn't use a travel agency; she worked out the route herself. Mark was on holiday and wanted to go with her."
+      "e": "\"How will I know if I don't go?\" Xiaoyu didn't use a travel agency; she worked out the route herself. Mark was on vacation and wanted to go with her."
      },
      {
       "s": "出发 那天 ， 王大爷 来 到 站台 ， 递 给 他们 一 大 包 吃 的 。 “ 姥姥 有 我 照顾 ， 你们 放心 。 一路顺风 ！ ”",
@@ -763,9 +763,9 @@
       },
       {
        "k": "驾照",
-       "g": "driving licence",
+       "g": "driver's license",
        "s": "我 刚 拿到 驾照 ， 还 不 敢 上 高速 公路 。",
-       "e": "I've only just got my driving licence and don't dare go on the motorway yet.",
+       "e": "I've only just got my driver's license and don't dare go on the highway yet.",
        "x": [
         "菜单",
         "门票"
@@ -795,9 +795,9 @@
       },
       {
        "k": "汽油",
-       "g": "petrol, gasoline",
+       "g": "gas, gasoline",
        "s": "汽油 越来越 贵 ， 他 决定 换 一 辆 电动车 。",
-       "e": "Petrol is getting more and more expensive, so he has decided to switch to an electric car.",
+       "e": "Gas is getting more and more expensive, so he has decided to switch to an electric car.",
        "x": [
         "果汁",
         "葡萄"
@@ -857,7 +857,7 @@
       {
        "w": "哥哥",
        "s": "放心 ， 我 有 十 年 驾照 了 ， 不 会 超速 。",
-       "e": "Relax. I've had my licence for ten years. I won't speed."
+       "e": "Relax. I've had my license for ten years. I won't speed."
       },
       {
        "w": "妹妹",
@@ -872,17 +872,17 @@
       {
        "w": "妹妹",
        "s": "哎 ， 汽油 是不是 快 没有 了 ？",
-       "e": "Hey, are we nearly out of petrol?"
+       "e": "Hey, are we nearly out of gas?"
       },
       {
        "w": "哥哥",
        "s": "糟 了 ， 我 忘了 加 ！ 附近 有 加油站 吗 ？",
-       "e": "Oh no, I forgot to fill up! Is there a petrol station nearby?"
+       "e": "Oh no, I forgot to fill up! Is there a gas station nearby?"
       },
       {
        "w": "妹妹",
        "s": "两 公里 外 有 一 个 。 下 次 我 来 驾驶 ！",
-       "e": "There's one two kilometres away. Next time I'm driving!"
+       "e": "There's one two kilometers away. Next time I'm driving!"
       }
      ],
      "qs": [
@@ -968,7 +968,7 @@
        "k": "线路",
        "g": "(bus, transport, electric) line, route",
        "s": "这 条 地铁 线路 是 新 开 的 。",
-       "e": "This underground line is new.",
+       "e": "This subway line is new.",
        "x": [
         "护照",
         "司机"
@@ -1033,7 +1033,7 @@
       {
        "w": "乘客",
        "s": "能 不 能 从 别的 路 绕 过去 ？",
-       "e": "Can we go round by another road?"
+       "e": "Can we go around by another road?"
       },
       {
        "w": "司机",
@@ -1095,7 +1095,7 @@
       },
       {
        "k": "朝",
-       "g": "towards, facing",
+       "g": "toward, facing",
        "s": "你 朝 北 走 五 分钟 ， 就 能 看见 地铁站 。",
        "e": "Walk north for five minutes and you'll see the metro station.",
        "x": [
@@ -1157,7 +1157,7 @@
        "k": "距",
        "g": "to be apart from, to be at a distance from",
        "s": "学校 距 地铁站 只有 五百 米 ， 走路 就 行 。",
-       "e": "The school is only five hundred metres from the metro station; you can just walk.",
+       "e": "The school is only five hundred meters from the metro station; you can just walk.",
        "x": [
         "替",
         "被"
@@ -1166,7 +1166,7 @@
      ],
      "grammar": {
       "p": "朝 / 向 / 往 + 方向",
-      "n": "All three can mean \"towards\" before a verb of movement. With people and body actions, use 朝 or 向 (朝我笑, 向他点头), not 往. With abstract verbs such as 学习, 道歉, 介绍, only 向 works. After a verb, use 向 or 往 (飞往, 走向), not 朝.",
+      "n": "All three can mean \"toward\" before a verb of movement. With people and body actions, use 朝 or 向 (朝我笑, 向他点头), not 往. With abstract verbs such as 学习, 道歉, 介绍, only 向 works. After a verb, use 向 or 往 (飞往, 走向), not 朝.",
       "ex": [
        {
         "s": "她 朝 我 笑 了 笑 ， 然后 走 了 。",
@@ -1182,7 +1182,7 @@
       {
        "w": "游客",
        "s": "你好 ， 我 迷路 了 ， 请问 火车站 怎么 走 ？",
-       "e": "Hello, I'm lost. How do I get to the railway station?"
+       "e": "Hello, I'm lost. How do I get to the train station?"
       },
       {
        "w": "路人",
@@ -1294,9 +1294,9 @@
       },
       {
        "k": "中心",
-       "g": "centre",
+       "g": "center",
        "s": "市 中心 的 房子 比 郊区 贵 得 多 。",
-       "e": "Homes in the city centre are much more expensive than in the suburbs.",
+       "e": "Homes in the city center are much more expensive than in the suburbs.",
        "x": [
         "方向",
         "内容"
@@ -1316,7 +1316,7 @@
        "k": "范围",
        "g": "scope, range",
        "s": "免费 送货 的 范围 是 三 公里 以内 。",
-       "e": "The free delivery area is within three kilometres.",
+       "e": "The free delivery area is within three kilometers.",
        "x": [
         "价格",
         "味道"
@@ -1339,7 +1339,7 @@
       "ex": [
        {
         "s": "这 家 酒店 位于 市 中心 ， 交通 很 方便 。",
-        "e": "This hotel is located in the city centre, with convenient transport."
+        "e": "This hotel is located in the city center, with convenient transport."
        },
        {
         "s": "公司 正 处于 发展 时期 ， 需要 很多 人才 。",
@@ -1361,7 +1361,7 @@
       {
        "w": "小吴",
        "s": "最好 在 市 中心 ， 出门 方便 。",
-       "e": "Preferably the city centre, so it's easy to get around."
+       "e": "Preferably the city center, so it's easy to get around."
       },
       {
        "w": "老板",
@@ -1445,7 +1445,7 @@
      },
      {
       "s": "听到 “ 清水街 ” ， 大姐 笑 了 ： “ 那 是 以前 的 名字 ， 现在 叫 中心 路 ， 就 在 老 城区 ， 距 这儿 六 公里 。 上车 吧 ！ ”",
-      "e": "When she heard \"Qingshui Street\", she laughed. \"That's the old name. It's called Central Road now, right in the old town, six kilometres from here. Get in!\""
+      "e": "When she heard \"Qingshui Street\", she laughed. \"That's the old name. It's called Central Road now, right in the old town, six kilometers from here. Get in!\""
      },
      {
       "s": "车 慢慢 向 山下 行驶 ， 远处 的 灯 一 个 一 个 亮 了 起来 。",
@@ -1763,7 +1763,7 @@
       "ex": [
        {
         "s": "住院 期间 ， 朋友 们 经常 来 看 他 。",
-        "e": "While he was in hospital, his friends often came to see him."
+        "e": "While he was in the hospital, his friends often came to see him."
        },
        {
         "s": "比赛 期间 ， 这 条 路 禁止 停车 。",
@@ -1775,7 +1775,7 @@
       {
        "w": "记者",
        "s": "您好 ， 昨晚 商场 着火 的 时候 ， 您 在场 吗 ？",
-       "e": "Hello. Were you there when the shopping centre caught fire last night?"
+       "e": "Hello. Were you there when the shopping center caught fire last night?"
       },
       {
        "w": "店员",
@@ -1939,7 +1939,7 @@
       "ex": [
        {
         "s": "光 看 书 没有 用 ， 得 多 练习 。",
-        "e": "Just reading is no use; you have to practise more."
+        "e": "Just reading is no use; you have to practice more."
        },
        {
         "s": "光 着急 没有 用 ， 得 想 办法 。",

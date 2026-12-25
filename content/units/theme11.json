@@ -187,7 +187,7 @@
      },
      {
       "s": "“ 订座 、 买 茶 、 看 活动 ， 都 做 好 了 ！ ” 陈浩 把 屏幕 转 向 林晓雨 ， 眼睛 红红 的 。",
-      "e": "\"Booking tables, buying tea, checking events: it's all done!\" Chen Hao turned the screen towards Lin Xiaoyu, his eyes quite red."
+      "e": "\"Booking tables, buying tea, checking events: it's all done!\" Chen Hao turned the screen toward Lin Xiaoyu, his eyes quite red."
      },
      {
       "s": "“ 太 好 了 ， 明天 就 让 客人 们 用 吧 ！ ” 林晓雨 高兴 地 说 。",
@@ -354,12 +354,12 @@
      "t": "更新 or 升级?",
      "b": [
       "更新 is bringing something up to date: an app, a list, a blog. 升级 is moving up a level: a better version, a higher rank in a game, a better room.",
-      "Fans use 更新 for people too. If your favourite writer or video maker has posted nothing for weeks, you complain: 怎么还不更新？"
+      "Fans use 更新 for people too. If your favorite writer or video maker has posted nothing for weeks, you complain: 怎么还不更新？"
      ],
      "ex": [
       {
        "s": "他 的 小说 每天 更新 。",
-       "e": "His novel gets a new instalment every day.",
+       "e": "His novel gets a new installment every day.",
        "ok": true
       },
       {
@@ -374,7 +374,7 @@
       }
      ],
      "q": {
-      "q": "Your favourite video maker has gone quiet. You write:",
+      "q": "Your favorite video maker has gone quiet. You write:",
       "o": [
        "快升级吧！",
        "快更新吧！",
@@ -465,7 +465,7 @@
    "goal": "Talk about live selling, customers, credit and getting connected.",
    "icon": "🎥",
    "lead": {
-    "en": "You are going live for the first time. The tea is hot, the camera is on, and four people are watching. One of them is your mum.",
+    "en": "You are going live for the first time. The tea is hot, the camera is on, and four people are watching. One of them is your mom.",
     "b": "teahouse",
     "o": "🎥 18 90 32; 🫖 48 92 24; 😰 78 88 38"
    },
@@ -862,7 +862,7 @@
      },
      {
       "s": "消息 传 得 很 快 。 用 手机 一 搜 茶馆 的 名字 ， 第一 条 就 是 它 。 一 个 上午 就 有 十 位 客户 取消 了 订单 。",
-      "e": "The news spread quickly. Search for the teahouse on your phone and it was the first thing to come up. In a single morning, ten customers cancelled their orders."
+      "e": "The news spread quickly. Search for the teahouse on your phone and it was the first thing to come up. In a single morning, ten customers canceled their orders."
      },
      {
       "s": "“ 我 时常 来 喝 ， 你们 看 我 像 生病 吗 ？ ” 王大爷 气 得 直 敲 桌子 ， “ 让 平台 把 它 删 了 ！ ”",
@@ -1099,7 +1099,7 @@
      },
      {
       "s": "记者 真 的 走进 了 厨房 ， 连 桌子 下面 都 看 了 。 那儿 只有 半 块 饼干 。 “ 是 我 的 ！ ” 王大爷 说 。",
-      "e": "The reporter really did walk into the kitchen, and even looked under the table. There was nothing there but half a biscuit. \"That's mine!\" said Mr Wang."
+      "e": "The reporter really did walk into the kitchen, and even looked under the table. There was nothing there but half a cookie. \"That's mine!\" said Mr Wang."
      },
      {
       "s": "姥姥 系 好 围裙 ， 在 镜头 前 泡 茶 ： “ 茶 和 人 一样 ， 应当 干干净净 。 ”",
@@ -1111,7 +1111,7 @@
      },
      {
       "s": "节目 播出 以后 ， 好几 家 媒体 也 报道 了 这 件 事 。 可是 ， 那 条 评论 到底 是 谁 写 的 呢 ？",
-      "e": "After the programme went out, several other media outlets reported the story too. But who on earth had written that review?"
+      "e": "After the program went out, several other media outlets reported the story too. But who on earth had written that review?"
      }
     ],
     "qs": [
@@ -1247,7 +1247,7 @@
      "ex": [
       {
        "s": "我 妈妈 是 七零后 。",
-       "e": "My mum was born in the seventies.",
+       "e": "My mom was born in the seventies.",
        "ok": true
       },
       {
@@ -1324,7 +1324,7 @@
      },
      {
       "s": "“ 最初 我 觉得 只是 几 句 话 ， ” 年轻人 的 头 更 低 了 ， “ 后来 我 才 知道 自己 错 了 。 ”",
-      "e": "\"At first I thought it was only a few words.\" The young man's head sank lower. \"Only later did I realise I was wrong.\""
+      "e": "\"At first I thought it was only a few words.\" The young man's head sank lower. \"Only later did I realize I was wrong.\""
      },
      {
       "s": "大家 都 看 着 林晓雨 。 她 看 了 他 一会儿 ， 送 上 一 杯 茶 ： “ 现在 你 来 过 了 ， 请 发表 一 条 真 的 吧 。 ”",

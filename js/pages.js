@@ -201,7 +201,7 @@ export function me() {
     const b = e.target.closest('[data-u]'); if (!b) return;
     const u = D.units[+b.dataset.u], [a, n] = prog[u.i], o = D.outline.find(x => x.n === u.th), when = a === n ? Math.max(...nodeIds(u).map(id => state.done[id]?.t || 0)) : 0;
     openSheet(`<div class="msheet">${coinXL(u, a, n)}<p class="mk">Chapter ${u.i + 1}</p><h1>${esc(u.en)}</h1><p class="mz" lang="zh-CN">${esc(u.zh)}</p>
-      <p class="ms">${a === n ? `Earned${when ? ' on ' + new Date(when).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) : ''}` : a ? `${a} of ${n} stops finished` : 'Not started'}</p>
+      <p class="ms">${a === n ? `Earned${when ? ' on ' + new Date(when).toLocaleDateString('en-US', { day: 'numeric', month: 'long', year: 'numeric' }) : ''}` : a ? `${a} of ${n} stops finished` : 'Not started'}</p>
       ${a === n ? '' : `<div class="bar"><i style="width:${100 * a / n}%"></i></div>`}<p class="fine">Unit ${o.n} · ${esc(o.en)}${a === n ? '' : '. Finish every stop of the chapter to earn it.'}</p></div>`, 'medalsheet');
   };
   // the figures count up once, so the numbers feel earned

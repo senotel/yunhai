@@ -11,9 +11,9 @@
      "words": [
       {
        "k": "简历",
-       "g": "résumé, CV",
+       "g": "résumé, resume",
        "s": "他 给 十 家 公司 发 了 简历 ， 只 收到 一 个 面试 通知 。",
-       "e": "He sent his CV to ten companies and got only one invitation to interview.",
+       "e": "He sent his resume to ten companies and got only one invitation to interview.",
        "x": [
         "职场",
         "人才"
@@ -117,7 +117,7 @@
       {
        "w": "陈浩",
        "s": "别 急 ， 先 把 简历 写 好 。",
-       "e": "Don't panic. Get your CV written first."
+       "e": "Don't panic. Get your resume written first."
       },
       {
        "w": "小杨",
@@ -142,7 +142,7 @@
       {
        "w": "小杨",
        "s": "明白 了 ， 今晚 我 就 改 简历 。",
-       "e": "Got it. I'll revise my CV tonight."
+       "e": "Got it. I'll revise my resume tonight."
       },
       {
        "w": "陈浩",
@@ -421,7 +421,7 @@
        "k": "成员",
        "g": "member",
        "s": "她 是 我们 足球队 最 年轻 的 成员 。",
-       "e": "She is the youngest member of our football team.",
+       "e": "She is the youngest member of our soccer team.",
        "x": [
         "主题",
         "合同"
@@ -952,7 +952,7 @@
        "k": "进步",
        "g": "to improve, make progress; progressive",
        "s": "只要 每 天 练习 ， 你 的 口语 就 会 有 进步 。",
-       "e": "As long as you practise every day, your spoken Chinese will improve.",
+       "e": "As long as you practice every day, your spoken Chinese will improve.",
        "x": [
         "到期",
         "离职"
@@ -1254,9 +1254,9 @@
       },
       {
        "k": "行为",
-       "g": "behaviour, conduct, act",
+       "g": "behavior, conduct, act",
        "s": "在 图书馆 里 大声 说话 是 不 礼貌 的 行为 。",
-       "e": "Talking loudly in a library is impolite behaviour.",
+       "e": "Talking loudly in a library is impolite behavior.",
        "x": [
         "队伍",
         "资格"
@@ -1299,7 +1299,7 @@
       "ex": [
        {
         "s": "一 提起 足球 ， 他 就 有 说 不 完 的 话 。",
-        "e": "Whenever football comes up, he can talk about it for ever."
+        "e": "Whenever soccer comes up, he can talk about it for ever."
        },
        {
         "s": "姥姥 一 提起 过去 ， 就 会 想起 老 朋友 。",
@@ -1331,7 +1331,7 @@
       {
        "w": "教练",
        "s": "从 今天 起 实行 新 的 练习 方法 ， 两 个 人 一 组 。",
-       "e": "From today we're bringing in a new way of practising: in pairs."
+       "e": "From today we're bringing in a new way of practicing: in pairs."
       },
       {
        "w": "队长",
@@ -1472,7 +1472,7 @@
        "k": "退休",
        "g": "to retire",
        "s": "爷爷 六十 岁 退休 ， 现在 每天 在 公园 跑步 。",
-       "e": "Grandad retired at sixty and now runs in the park every day.",
+       "e": "Grandpa retired at sixty and now runs in the park every day.",
        "x": [
         "到期",
         "成立"
@@ -1634,7 +1634,7 @@
        "k": "实践",
        "g": "to put into practice; practice",
        "s": "只 看 书 不 够 ， 还 要 多 实践 才 能 学 会 。",
-       "e": "Just reading isn't enough; you have to practise a lot in real life to learn.",
+       "e": "Just reading isn't enough; you have to practice a lot in real life to learn.",
        "x": [
         "到期",
         "退休"
@@ -1644,7 +1644,7 @@
        "k": "实用",
        "g": "practical, useful",
        "s": "这个 背包 又 轻 又 实用 ， 很 适合 旅行 。",
-       "e": "This backpack is light and practical, just right for travelling.",
+       "e": "This backpack is light and practical, just right for traveling.",
        "x": [
         "伤心",
         "害羞"

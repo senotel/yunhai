@@ -6,7 +6,7 @@
    "chats": [
     {
      "a": "你 上 高中 的 时候 最 喜欢 谁 的 课 ？",
-     "ae": "Whose class did you like best in secondary school?",
+     "ae": "Whose class did you like best in middle school?",
      "b": "我 最 喜欢 李 老师 的 地理 课 。",
      "be": "I liked Teacher Li's geography class best.",
      "x": [
@@ -40,21 +40,21 @@
      "a": "这 条 河流 的 宽度 大概 是 多少 ？",
      "ae": "Roughly how wide is this river?",
      "b": "最 宽 的 地方 差不多 有 两百 米 。",
-     "be": "It's about two hundred metres at its widest point.",
+     "be": "It's about two hundred meters at its widest point.",
      "x": [
       "最 深 的 地方 差不多 有 二十 米 。",
       "这 条 河 差不多 有 两百 公里 长 。"
      ],
      "q": "How wide is the river at its widest?",
      "o": [
-      "About 200 metres",
-      "About 20 metres",
-      "About 2 kilometres"
+      "About 200 meters",
+      "About 20 meters",
+      "About 2 kilometers"
      ]
     },
     {
      "a": "去 沙漠 里 旅行 ， 你 最 怕 什么 ？",
-     "ae": "What scares you most about travelling in the desert?",
+     "ae": "What scares you most about traveling in the desert?",
      "b": "我 最 怕 带 的 水 不够 喝 。",
      "be": "I'm most afraid of not bringing enough water to drink.",
      "x": [
@@ -118,16 +118,16 @@
     },
     {
      "a": "奶奶 ， 您 养 的 那 头 猪 去 哪儿 了 ？",
-     "ae": "Granny, where has that pig of yours gone?",
+     "ae": "Grandma, where has that pig of yours gone?",
      "b": "它 跑 到 邻居 家 吃 菜 去 了 。",
-     "be": "It's run off to the neighbour's to eat the vegetables.",
+     "be": "It's run off to the neighbor's to eat the vegetables.",
      "x": [
       "它 是 上 个 月 从 邻居 家 买 的 。",
       "邻居 家 的 猪 跑 到 我们 家 来 了 。"
      ],
      "q": "Where has the pig gone?",
      "o": [
-      "To the neighbour's",
+      "To the neighbor's",
       "To the river",
       "To the market"
      ]
@@ -193,7 +193,7 @@
     },
     {
      "s": "各位 游客 ， 今天 山 上 风 很 大 ， 高度 超过 一千 米 的 地方 暂时 不 能 去 ， 请 大家 在 山 下 游玩 。",
-     "e": "Dear visitors, it is very windy on the mountain today. Areas above 1,000 metres are temporarily off limits. Please enjoy the sights at the foot of the mountain.",
+     "e": "Dear visitors, it is very windy on the mountain today. Areas above 1,000 meters are temporarily off limits. Please enjoy the sights at the foot of the mountain.",
      "q": "因为 天气 ， 今天 游客 爬 不 到 山顶 。",
      "qe": "Because of the weather, visitors can't climb to the top today.",
      "a": true
@@ -221,12 +221,12 @@
      "a": "你 家 院子 里 怎么 有 这么 多 蝴蝶 ？",
      "ae": "Why are there so many butterflies in your garden?",
      "b": "因为 妈妈 种 了 许多 玫瑰 。",
-     "be": "Because Mum has planted lots of roses.",
+     "be": "Because Mom has planted lots of roses.",
      "x": [
       "因为 妈妈 把 玫瑰 都 送 人 了 。",
       "蝴蝶 是 上 个 星期 才 飞 来 的 。"
      ],
-     "q": "What did Mum plant?",
+     "q": "What did Mom plant?",
      "o": [
       "Roses",
       "Bamboo",
@@ -262,7 +262,7 @@
      "o": [
       "Boys going on dates",
       "Girls going to weddings",
-      "Men visiting their mums"
+      "Men visiting their moms"
      ]
     },
     {
@@ -385,7 +385,7 @@
     },
     {
      "t": "你 想 在 农村 租 一 块 土地 种 西瓜 ， 妈妈 担心 你 不 会 种 ， 你 说 ：",
-     "e": "You want to rent a plot of land in the countryside to grow watermelons, and Mum worries you don't know how. You say:",
+     "e": "You want to rent a plot of land in the countryside to grow watermelons, and Mom worries you don't know how. You say:",
      "o": [
       "没事 ， 我 可以 跟 村 里 的 人 学 。",
       "放心 吧 ， 我 从来 没 种 过 西瓜 。"
@@ -399,7 +399,7 @@
    "notes": [
     {
      "s": "儿子 最近 爱 上 了 昆虫 ， 昨天 带 了 五 只 回家 。 我 妻子 一 看见 ， 就 跑 到 邻居 家 去 了 。",
-     "e": "My son has recently fallen in love with insects, and yesterday he brought five home. The moment my wife saw them she ran off to the neighbour's.",
+     "e": "My son has recently fallen in love with insects, and yesterday he brought five home. The moment my wife saw them she ran off to the neighbor's.",
      "q": "妻子 也 很 喜欢 儿子 带 回来 的 昆虫 。",
      "qe": "My wife likes the insects our son brought home too.",
      "a": false
@@ -420,7 +420,7 @@
     },
     {
      "s": "随着 天气 变 暖和 ， 我 种 的 西红柿 生长 得 特别 快 。 可惜 昨天 我 忘 了 关 门 ， 邻居 家 的 鸡 进来 全 吃 了 。",
-     "e": "As the weather warmed up, the tomatoes I planted grew especially fast. Sadly I forgot to shut the gate yesterday, and the neighbour's chickens came in and ate the lot.",
+     "e": "As the weather warmed up, the tomatoes I planted grew especially fast. Sadly I forgot to shut the gate yesterday, and the neighbor's chickens came in and ate the lot.",
      "q": "我 的 西红柿 一 个 也 没 剩下 。",
      "qe": "I don't have a single tomato left.",
      "a": true
@@ -535,7 +535,7 @@
       "刚才 地震 了 ， 地铁 一 分钟 都 没 停 。",
       "地铁 是 工作 人员 昨天 检查 的 。"
      ],
-     "q": "Why did the underground stop?",
+     "q": "Why did the subway stop?",
      "o": [
       "An earthquake",
       "A power cut",
@@ -544,7 +544,7 @@
     },
     {
      "a": "地下 停车场 的 地面 怎么 全 是 水 ？",
-     "ae": "Why is the floor of the underground car park covered in water?",
+     "ae": "Why is the floor of the subway parking lot covered in water?",
      "b": "昨晚 的 雨 太 大 ， 水 流 进来 了 。",
      "be": "The rain was so heavy last night that water came in.",
      "x": [
@@ -554,7 +554,7 @@
      "q": "Where did the water come from?",
      "o": [
       "Last night's rain",
-      "A broken tap",
+      "A broken faucet",
       "Someone washing a car"
      ]
     }
@@ -619,7 +619,7 @@
     },
     {
      "s": "来 南方 以前 ， 我 以为 这里 的 冬天 很 温暖 。 没 想到 屋子 里 比 外面 还 冷 ， 我 每天 都 穿 着 毛衣 睡觉 。",
-     "e": "Before I came south, I thought winters here were warm. I never expected it to be even colder indoors than out; I sleep in a jumper every night.",
+     "e": "Before I came south, I thought winters here were warm. I never expected it to be even colder indoors than out; I sleep in a sweater every night.",
      "q": "我 的 房间 里 十分 暖和 。",
      "qe": "My room is very warm.",
      "a": false
@@ -839,7 +839,7 @@
     },
     {
      "s": "我 找到 了 一 块 很 平 的 草地 ， 准备 好好 睡 一会儿 。 可是 我 刚 躺 下 ， 一 只 大 狗 就 坐 到 了 我 身上 。",
-     "e": "I found a nice flat patch of grass and got ready for a good nap. But I'd only just lain down when a big dog came and sat on me.",
+     "e": "I found a nice apartment patch of grass and got ready for a good nap. But I'd only just lain down when a big dog came and sat on me.",
      "q": "一 只 狗 打扰 了 我 休息 。",
      "qe": "A dog disturbed my rest.",
      "a": true
@@ -1038,9 +1038,9 @@
    "notes": [
     {
      "s": "妈妈 说 巧克力 的 糖 含量 太 高 ， 不 让 我 吃 。 晚上 我 去 厨房 喝 水 ， 却 看见 她 一 个 人 在 那儿 吃 巧克力 。",
-     "e": "Mum says chocolate has too much sugar and won't let me eat it. In the evening I went to the kitchen for some water and found her there alone, eating chocolate.",
+     "e": "Mom says chocolate has too much sugar and won't let me eat it. In the evening I went to the kitchen for some water and found her there alone, eating chocolate.",
      "q": "妈妈 自己 也 喜欢 吃 甜 的 。",
-     "qe": "Mum likes sweet things herself.",
+     "qe": "Mom likes sweet things herself.",
      "a": true
     },
     {
@@ -1153,7 +1153,7 @@
      "a": "这 块 木头 的 厚度 是 多少 ？",
      "ae": "How thick is this piece of wood?",
      "b": "差不多 有 五 厘米 ， 能 做 椅子 。",
-     "be": "It's about five centimetres; it can be made into a chair.",
+     "be": "It's about five centimeters; it can be made into a chair.",
      "x": [
       "差不多 有 五 公斤 ， 我 拿 得 动 。",
       "差不多 有 两 米 长 ， 能 做 桌子 。"
@@ -1167,9 +1167,9 @@
     },
     {
      "a": "这个 周末 咱们 去 商场 逛 逛 吧 ？",
-     "ae": "Shall we go round the shops this weekend?",
+     "ae": "Shall we go around the shops this weekend?",
      "b": "与其 去 逛 商场 ， 不如 在 家 睡觉 。",
-     "be": "I'd rather sleep at home than go round the shops.",
+     "be": "I'd rather sleep at home than go around the shops.",
      "x": [
       "好 啊 ， 我 一 到 周末 就 不 想 出门 。",
       "不 去 了 ， 我 最 喜欢 逛 商场 了 。"
@@ -1193,7 +1193,7 @@
      "q": "What does the speaker never do?",
      "o": [
       "Take work home",
-      "Work at weekends",
+      "Work on weekends",
       "Work on the train"
      ]
     }

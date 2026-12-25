@@ -104,14 +104,14 @@
      "a": "你 家 客厅 里 怎么 放 着 两 架 钢琴 ？",
      "ae": "Why are there two pianos in your living room?",
      "b": "左边 那 架 是 邻居 家 的 。",
-     "be": "The one on the left is the neighbours'.",
+     "be": "The one on the left is the neighbors'.",
      "x": [
       "两 架 钢琴 都 放 在 客厅 里 。",
       "我 家 客厅 里 只有 一 架 钢琴 。"
      ],
      "q": "Whose is the piano on the left?",
      "o": [
-      "The neighbours'",
+      "The neighbors'",
       "The speaker's",
       "The piano teacher's"
      ]
@@ -136,7 +136,7 @@
    "says": [
     {
      "t": "你 的 小 饭馆 明天 开业 ， 你 想 请 邻居 来 吃饭 ， 你 说 ：",
-     "e": "Your little restaurant opens tomorrow and you want to invite your neighbour to eat there. You say:",
+     "e": "Your little restaurant opens tomorrow and you want to invite your neighbor to eat there. You say:",
      "o": [
       "我 的 饭馆 明天 开业 ， 欢迎 来 尝尝 ！",
       "你 的 饭馆 明天 开业 ， 我 一定 去 尝尝 ！"
@@ -178,7 +178,7 @@
       "没关系 ， 开幕式 明天 才 开始 呢 。"
      ],
      "oe": [
-      "Never mind, there's still the closing ceremony at the weekend.",
+      "Never mind, there's still the closing ceremony on the weekend.",
       "Never mind, the opening ceremony doesn't start until tomorrow."
      ]
     }
@@ -459,7 +459,7 @@
      "o": [
       "A TV drama",
       "A late film",
-      "A football match"
+      "A soccer match"
      ]
     },
     {
@@ -498,7 +498,7 @@
      "a": "这个 视频 真 好看 ， 是 谁 制作 的 ？",
      "ae": "This video is great. Who made it?",
      "b": "是 由 几 个 中学生 制作 的 。",
-     "be": "It was made by a few secondary school students.",
+     "be": "It was made by a few middle school students.",
      "x": [
       "是 用 一 部 旧 手机 制作 的 。",
       "是 上 个 星期 才 制作 完 的 。"
@@ -512,14 +512,14 @@
     },
     {
      "a": "你 做 的 饼干 是 什么 形状 的 ？",
-     "ae": "What shape are these biscuits you made?",
+     "ae": "What shape are these cookies you made?",
      "b": "本来 想 做 成 小 狗 的 形状 。",
      "be": "I was originally trying to make them in the shape of puppies.",
      "x": [
       "本来 想 做 成 巧克力 味道 的 。",
       "饼干 是 给 邻居 家 的 小 狗 做 的 。"
      ],
-     "q": "What were the biscuits meant to look like?",
+     "q": "What were the cookies meant to look like?",
      "o": [
       "Puppies",
       "Kittens",
@@ -619,7 +619,7 @@
     },
     {
      "s": "今天 收到 一 个 大 箱子 ， 寄自 陕西 ， 是 大学 同学 送 的 。 他 父母 是 农民 ， 里面 全 是 他们 自己 种 的 苹果 。",
-     "e": "A big box arrived today, posted from Shaanxi. It was a present from a university classmate. His parents are farmers, and it was full of apples they had grown themselves.",
+     "e": "A big box arrived today, mailed from Shaanxi. It was a present from a university classmate. His parents are farmers, and it was full of apples they had grown themselves.",
      "q": "大 箱子 里 装 的 是 水果 。",
      "qe": "There was fruit in the big box.",
      "a": true
@@ -799,7 +799,7 @@
     },
     {
      "t": "你 十 年 前 来过 这个 海边 小城 ， 现在 差点儿 认 不 出来 了 ， 你 说 ：",
-     "e": "You came to this little seaside town ten years ago and now you hardly recognise it. You say:",
+     "e": "You came to this little seaside town ten years ago and now you hardly recognize it. You say:",
      "o": [
       "变化 真 大 ， 如今 到处 都 是 酒店 。",
       "一点儿 变化 也 没有 ， 如今 还是 老 样子 。"
@@ -817,7 +817,7 @@
       "不用 担心 ， 这里 没有 地铁 也 没有 公交车 。"
      ],
      "oe": [
-      "Don't worry, the underground here is very well developed.",
+      "Don't worry, the subway here is very well developed.",
       "Don't worry, there's no underground here and no buses either."
      ]
     }
@@ -839,7 +839,7 @@
     },
     {
      "s": "为了 吸引 年轻 人 回来 ， 家乡 这 几 年 大力 建设 学校 和 医院 。 我 妈 天天 打电话 问 我 ： “ 你 什么 时候 回来 ？ ”",
-     "e": "To attract young people back, my home town has been putting great effort into building up its schools and hospitals these past few years. Mum rings me every day to ask, \"When are you coming back?\"",
+     "e": "To attract young people back, my home town has been putting great effort into building up its schools and hospitals these past few years. Mom rings me every day to ask, \"When are you coming back?\"",
      "q": "妈妈 希望 孩子 回 家乡 生活 。",
      "qe": "The mother hopes her child will come back to live in their home town.",
      "a": true
@@ -874,14 +874,14 @@
     },
     {
      "a": "这 次 爬 山 活动 是 谁 组织 的 ？",
-     "ae": "Who organised this hill walk?",
+     "ae": "Who organized this hill walk?",
      "b": "是 我 女朋友 的 公司 组织 的 。",
-     "be": "It was organised by my girlfriend's company.",
+     "be": "It was organized by my girlfriend's company.",
      "x": [
       "是 为 新 来 的 同事 组织 的 。",
       "是 上 个 星期六 上午 组织 的 。"
      ],
-     "q": "Who organised the walk?",
+     "q": "Who organized the walk?",
      "o": [
       "His girlfriend's company",
       "His girlfriend's old school",
@@ -922,7 +922,7 @@
     },
     {
      "a": "你们 家 决定 去 哪儿 度假 了 吗 ？",
-     "ae": "Has your family decided where to go on holiday?",
+     "ae": "Has your family decided where to go on vacation?",
      "b": "没有 ， 全家 人 的 想法 很 难 统一 。",
      "be": "No, it's hard to get the whole family to agree.",
      "x": [
@@ -988,7 +988,7 @@
    "says": [
     {
      "t": "商场 里 常 有 顾客 找 不 到 路 ， 经理 问 你 怎么办 ， 你 说 ：",
-     "e": "Customers often get lost in the shopping centre and the manager asks what to do. You say:",
+     "e": "Customers often get lost in the shopping center and the manager asks what to do. You say:",
      "o": [
       "可以 在 门口 设立 一 个 服务台 。",
       "可以 让 找 不 到 路 的 顾客 回家 。"
@@ -1038,9 +1038,9 @@
    "notes": [
     {
      "s": "妹妹 把 红 毛衣 和 绿 裙子 组合 在 一起 ， 还 戴 了 一 个 黄 帽子 。 爸爸 说 ， 她 看 起来 像 一 个 红绿灯 。",
-     "e": "My little sister put a red jumper together with a green skirt, and wore a yellow hat as well. Dad said she looked like a set of traffic lights.",
+     "e": "My little sister put a red sweater together with a green skirt, and wore a yellow hat as well. Dad said she looked like a set of traffic lights.",
      "q": "妹妹 全身 只 有 一 种 颜色 。",
-     "qe": "My sister was all in one colour.",
+     "qe": "My sister was all in one color.",
      "a": false
     },
     {
@@ -1135,7 +1135,7 @@
     },
     {
      "a": "你 跟 小学 同学 还 有 联系 吗 ？",
-     "ae": "Are you still in touch with your primary school classmates?",
+     "ae": "Are you still in touch with your elementary school classmates?",
      "b": "有 ， 我们 至今 每年 都 聚 一 次 。",
      "be": "Yes, to this day we still get together once a year.",
      "x": [
@@ -1151,7 +1151,7 @@
     },
     {
      "a": "学校 的 图书馆 暑假 开放 吗 ？",
-     "ae": "Is the school library open in the summer holidays?",
+     "ae": "Is the school library open in the summer vacation?",
      "b": "开放 ， 不过 只 开 到 下午 五点 。",
      "be": "It is, but only until five in the afternoon.",
      "x": [
@@ -1225,7 +1225,7 @@
     },
     {
      "t": "朋友 要 租 房子 ， 可是 不 知道 自己 的 名字 该 写 在 哪儿 ， 你 说 ：",
-     "e": "Your friend is renting a flat but doesn't know where to write their name. You say:",
+     "e": "Your friend is renting an apartment but doesn't know where to write their name. You say:",
      "o": [
       "房东 是 甲 方 ， 你 是 乙 方 ， 写 在 右边 。",
       "你 是 房东 ， 是 甲 方 ， 写 在 左边 。"
@@ -1251,16 +1251,16 @@
    "notes": [
     {
      "s": "小区 开展 了 “ 少 坐 电梯 ” 活动 ， 鼓励 大家 走 上 楼 ， 从而 节约 用 电 。 住 在 二十 层 的 李 叔叔 很 不 高兴 。",
-     "e": "Our estate has launched a \"Use the lift less\" campaign, encouraging everyone to walk upstairs and so save electricity. Uncle Li, who lives on the twentieth floor, is not at all happy.",
+     "e": "Our estate has launched a \"Use the elevator less\" campaign, encouraging everyone to walk upstairs and so save electricity. Uncle Li, who lives on the twentieth floor, is not at all happy.",
      "q": "李 叔叔 特别 喜欢 这个 活动 。",
      "qe": "Uncle Li really likes this campaign.",
      "a": false
     },
     {
      "s": "妈妈 在 网上 教 大家 做 四川 菜 ， 发挥 了 自己 的 优点 ， 从而 认识 了 很多 爱 吃 辣 的 新 朋友 。",
-     "e": "Mum teaches people to cook Sichuan food online. She has put her strengths to good use and so has met lots of new friends who love spicy food.",
+     "e": "Mom teaches people to cook Sichuan food online. She has put her strengths to good use and so has met lots of new friends who love spicy food.",
      "q": "妈妈 因为 教 做 菜 交 了 不少 朋友 。",
-     "qe": "Mum has made quite a few friends by teaching cooking.",
+     "qe": "Mom has made quite a few friends by teaching cooking.",
      "a": true
     },
     {

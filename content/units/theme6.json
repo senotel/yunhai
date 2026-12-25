@@ -41,8 +41,8 @@
       "b": "station",
       "o": "🚆 78 76 38; 👵 34 90 40; 🐔 60 94 18; 🐔 10 94 18; 🐔 78 95 16",
       "s": "奶奶 带 着 十 只 鸡 上 了 列车 。",
-      "e": "Granny got on the train with ten chickens.",
-      "hint": "Granny boards with ten feathered friends"
+      "e": "Grandma got on the train with ten chickens.",
+      "hint": "Grandma boards with ten feathered friends"
      },
      {
       "b": "room",
@@ -181,7 +181,7 @@
      },
      {
       "s": "马克 正好 放假 ， 要 陪 她 一起 前往 。 他 的 背包 里 全 是 方便面 。",
-      "e": "Mark happened to be on holiday and was going with her. His rucksack was full of instant noodles."
+      "e": "Mark happened to be on vacation and was going with her. His rucksack was full of instant noodles."
      },
      {
       "s": "出发 那 天 ， 王大爷 来到 站台 ， 交 给 他们 一 大 包 饼 。 “ 姥姥 有 我 照顾 ， 你们 放心 。 一路顺风 ！ ”",
@@ -299,7 +299,7 @@
      "t": "签名, 签字, 签订: who holds the pen?",
      "b": [
       "Fans want a 签名 from a star. A boss puts a 签字 on a document, and that means \"approved\". Same pen, different power.",
-      "签订 is for companies and countries: they 签订 contracts and agreements. A single person at the door with a parcel can't 签订 anything. In everyday speech, just use 签: 在这儿签一下."
+      "签订 is for companies and countries: they 签订 contracts and agreements. A single person at the door with a package can't 签订 anything. In everyday speech, just use 签: 在这儿签一下."
      ],
      "ex": [
       {
@@ -314,12 +314,12 @@
       },
       {
        "s": "您 的 快递 ， 请 在 这儿 签订 。",
-       "e": "It's a parcel, not a peace treaty. Say 请签个字.",
+       "e": "It's a package, not a peace treaty. Say 请签个字.",
        "ok": false
       }
      ],
      "q": {
-      "q": "You meet your favourite singer in a lift. What do you ask for?",
+      "q": "You meet your favorite singer in an elevator. What do you ask for?",
       "o": [
        "签订",
        "签名",
@@ -477,7 +477,7 @@
    "id": "2a",
    "en": "Drive and deal with traffic",
    "zh": "开车，说路上的情况",
-   "goal": "Talk about driving, licences, jams and accidents, and say which way round to go.",
+   "goal": "Talk about driving, licenses, jams and accidents, and say which way around to go.",
    "icon": "🚗",
    "lead": {
     "en": "Your friend passed the driving test yesterday. Today you are in the passenger seat, holding on to everything that can be held.",
@@ -490,22 +490,22 @@
       "b": "street",
       "o": "👵 40 90 46; 🪪 72 82 26 10; 🎉 88 50 20",
       "s": "奶奶 八十 岁 考 到 了 驾照 。",
-      "e": "Granny got her driving licence at the age of eighty.",
-      "hint": "Granny's big success at eighty"
+      "e": "Grandma got her driver's license at the age of eighty.",
+      "hint": "Grandma's big success at eighty"
      },
      {
       "b": "street",
       "o": "🚓 24 90 40; 👮 52 92 32; 👵 82 90 34",
       "s": "警察 说 奶奶 又 超速 了 。",
-      "e": "The police say Granny has been speeding again.",
+      "e": "The police say Grandma has been speeding again.",
       "hint": "what the police say, once again"
      },
      {
       "b": "room",
       "o": "🏎️ 24 72 38; 🏎️ 76 72 38; 🏎️ 20 92 38; 🏎️ 80 92 38; 👵 50 95 32",
       "s": "奶奶 的 车库 里 全 是 跑车 。",
-      "e": "Granny's garage is full of sports cars.",
-      "hint": "a look inside Granny's garage"
+      "e": "Grandma's garage is full of sports cars.",
+      "hint": "a look inside Grandma's garage"
      }
     ],
     [
@@ -536,8 +536,8 @@
     {
      "t": "Nobody 驾驶s to the supermarket",
      "b": [
-      "开车 is what people do. 驾驶 is what licences, laws and pilots do. You will see 安全驾驶 on road signs, and 疲劳驾驶, driving while tired, in police warnings.",
-      "驾驶 also covers planes and ships. And the driving licence, 驾照, borrows its first character from it. For your weekend plans, though, stay with 开车去."
+      "开车 is what people do. 驾驶 is what licenses, laws and pilots do. You will see 安全驾驶 on road signs, and 疲劳驾驶, driving while tired, in police warnings.",
+      "驾驶 also covers planes and ships. And the driver's license, 驾照, borrows its first character from it. For your weekend plans, though, stay with 开车去."
      ],
      "ex": [
       {
@@ -570,7 +570,7 @@
      "t": "堵: roads, noses and hearts",
      "b": [
       "堵车 is China's most useful excuse, because nobody can check it. A road can be 堵, a nose can be 堵, and when something upsets you and you can't let it out, 心里很堵.",
-      "堵车 is already a verb plus its object, so 很 doesn't fit in front of it. Say 路上很堵, or 堵车堵得很厉害. Then arrive and apologise anyway."
+      "堵车 is already a verb plus its object, so 很 doesn't fit in front of it. Say 路上很堵, or 堵车堵得很厉害. Then arrive and apologize anyway."
      ],
      "ex": [
       {
@@ -608,7 +608,7 @@
      "ex": [
       {
        "s": "车 快 没 油 了 ， 得 去 加油 。",
-       "e": "The car is almost out of petrol. We need to fill up.",
+       "e": "The car is almost out of gas. We need to fill up.",
        "ok": true
       },
       {
@@ -618,12 +618,12 @@
       },
       {
        "s": "汽油 ！ 汽油 ！ 你 是 最 棒 的 ！",
-       "e": "You are cheering \"Petrol! Petrol!\" The shout is 加油.",
+       "e": "You are cheering \"Gas! Gas!\" The shout is 加油.",
        "ok": false
       }
      ],
      "q": {
-      "q": "Your friend is on the last kilometre of a marathon. You shout:",
+      "q": "Your friend is on the last kilometer of a marathon. You shout:",
       "o": [
        "超速！",
        "汽油！",
@@ -641,11 +641,11 @@
     "p": [
      {
       "s": "长途 汽车 在 山路 上 行驶 了 三 个 小时 ， 绕 来 绕 去 ， 马克 的 脸 都 绿 了 。",
-      "e": "The coach travelled along mountain roads for three hours, winding this way and that, until Mark's face turned green."
+      "e": "The coach traveled along mountain roads for three hours, winding this way and that, until Mark's face turned green."
      },
      {
       "s": "“ 放心 ， ” 司机 说 ， “ 我 拿 驾照 二十 年 了 ， 从来 没 出 过 车祸 ！ ”",
-      "e": "\"Don't worry,\" said the driver. \"I've had my licence for twenty years and never had an accident!\""
+      "e": "\"Don't worry,\" said the driver. \"I've had my license for twenty years and never had an accident!\""
      },
      {
       "s": "小城 在 大山 里 ， 到处 都 是 茶园 。 城区 不 大 ， 街上 车辆 很 少 ， 空气 里 有 茶叶 的 香味 。",
@@ -714,7 +714,7 @@
    "goal": "Ask a passer-by the way, follow directions and say where a place lies in a town or region.",
    "icon": "🧭",
    "lead": {
-    "en": "Your phone has one per cent of its battery left, and the map says you are standing in the middle of a lake. You are fairly sure you are not.",
+    "en": "Your phone has one percent of its battery left, and the map says you are standing in the middle of a lake. You are fairly sure you are not.",
     "b": "street",
     "o": "😰 46 90 46; 🗺️ 18 92 28 -8; 🪫 80 88 22 10"
    },
@@ -738,7 +738,7 @@
       "b": "street",
       "o": "🐻 14 90 30; 🏃 48 92 36 f; 🏃‍♀️ 76 90 32 f; 🚇 90 62 18",
       "s": "路人 都 朝 地铁站 跑 去 。",
-      "e": "The passers-by all ran off towards the metro station.",
+      "e": "The passers-by all ran off toward the metro station.",
       "hint": "where all the passers-by ran"
      }
     ],
@@ -747,7 +747,7 @@
       "b": "room",
       "o": "💻 34 92 44; 🏨 34 72 18; 🤩 78 90 36",
       "s": "网上 说 酒店 位于 市 中心 。",
-      "e": "The website says the hotel is in the city centre.",
+      "e": "The website says the hotel is in the city center.",
       "hint": "the hotel's location, says the website"
      },
      {
@@ -768,9 +768,9 @@
    ],
    "talks": [
     {
-     "t": "Why everyone wants a flat 朝南",
+     "t": "Why everyone wants an apartment 朝南",
      "b": [
-      "朝 tells you which way something faces, and in Chinese flat adverts it is a magic word. A flat that is 朝南 faces south, with warm winter sun and dry washing. It often costs more, too.",
+      "朝 tells you which way something faces, and in Chinese flat adverts it is a magic word. An apartment that is 朝南 faces south, with warm winter sun and dry washing. It often costs more, too.",
       "往 needs movement, so people 往南走, but a window can't 往 anywhere. It stays where it is and 朝南. In Beijing, even directions to the toilet may come with a compass point."
      ],
      "ex": [
@@ -791,7 +791,7 @@
       }
      ],
      "q": {
-      "q": "An advert wants to show off the flat's sunny balcony. It says:",
+      "q": "An advert wants to show off the apartment's sunny balcony. It says:",
       "o": [
        "阳台往南",
        "阳台朝南",
@@ -804,7 +804,7 @@
      "t": "本地 or 当地: here or there?",
      "b": [
       "本地 is \"this place, right here\". 本地人 say it proudly about themselves: I'm from here, I know where the good noodles are.",
-      "当地 is \"that place we are talking about\". Travellers and reporters use it: 当地的小吃, 当地时间. Standing in your own home town and calling yourself 当地人 sounds as if you are narrating a documentary about yourself."
+      "当地 is \"that place we are talking about\". Travelers and reporters use it: 当地的小吃, 当地时间. Standing in your own home town and calling yourself 当地人 sounds as if you are narrating a documentary about yourself."
      ],
      "ex": [
       {
@@ -891,7 +891,7 @@
      },
      {
       "s": "他们 沿 着 小路 慢慢 往 回 走 。 忽然 ， 远处 有 灯光 朝 他们 照 过来 。",
-      "e": "They walked slowly back along the path. Suddenly, lights in the distance were shining towards them."
+      "e": "They walked slowly back along the path. Suddenly, lights in the distance were shining toward them."
      },
      {
       "s": "一 辆 小车 停 在 他们 旁边 。 车主 是 一 位 本地 大姐 ： “ 你们 要 去 哪儿 ？ ”",
@@ -899,11 +899,11 @@
      },
      {
       "s": "听到 “ 清水街 ” ， 大姐 笑 了 ： “ 那 是 以前 的 名字 ， 现在 叫 中心 路 ， 就 在 老 城区 ， 距 这儿 六 公里 。 上车 吧 ！ ”",
-      "e": "When she heard \"Qingshui Street\", she laughed. \"That's the old name. It's called Zhongxin Road now. It's in the old town, six kilometres from here. Hop in!\""
+      "e": "When she heard \"Qingshui Street\", she laughed. \"That's the old name. It's called Zhongxin Road now. It's in the old town, six kilometers from here. Hop in!\""
      },
      {
       "s": "“ 六 公里 ？ ” 晓雨 看 了 看 马克 ， “ 你 的 感觉 真 准 。 ”",
-      "e": "\"Six kilometres?\" Xiaoyu looked at Mark. \"Never wrong, those instincts of yours.\""
+      "e": "\"Six kilometers?\" Xiaoyu looked at Mark. \"Never wrong, those instincts of yours.\""
      },
      {
       "s": "车 慢慢 向 山下 行驶 ， 远处 的 灯 一个一个 亮 了 起来 。",
@@ -943,9 +943,9 @@
   },
   {
    "id": "3a",
-   "en": "Post a parcel and describe a scene",
+   "en": "Post a package and describe a scene",
    "zh": "寄东西，说现场情况",
-   "goal": "Send a parcel, ask about the cost and say who was present where something happened.",
+   "goal": "Send a package, ask about the cost and say who was present where something happened.",
    "icon": "📮",
    "lead": {
     "en": "You are posting a jar of chilli sauce to your brother in Canada. The clerk shakes it, smells it, and calls three colleagues over to look.",
@@ -1004,18 +1004,18 @@
     {
      "t": "Nobody 邮寄s lunch",
      "b": [
-      "邮寄 is the formal word, good for forms and notices. In real life you just 寄 a parcel, and most of the time you 寄快递. Picking one up is 取快递, a daily sport in many Chinese cities.",
+      "邮寄 is the formal word, good for forms and notices. In real life you just 寄 a package, and most of the time you 寄快递. Picking one up is 取快递, a daily sport in many Chinese cities.",
       "寄 can't take the person directly behind it, the way English \"post me a letter\" does. Bring in 给: 给我寄, or 寄给我."
      ],
      "ex": [
       {
        "s": "我 去 楼下 取 个 快递 。",
-       "e": "I'm popping downstairs to pick up a parcel.",
+       "e": "I'm popping downstairs to pick up a package.",
        "ok": true
       },
       {
        "s": "妈妈 给 我 寄 了 一 箱 苹果 。",
-       "e": "Mum sent me a box of apples.",
+       "e": "Mom sent me a box of apples.",
        "ok": true
       },
       {
@@ -1048,7 +1048,7 @@
       },
       {
        "s": "2026 年 5 月 1 日",
-       "e": "1 May 2026",
+       "e": "May 1, 2026",
        "ok": true
       },
       {
@@ -1091,7 +1091,7 @@
       }
      ],
      "q": {
-      "q": "The biscuits have vanished. You want to prove you are innocent. You say:",
+      "q": "The cookies have vanished. You want to prove you are innocent. You say:",
       "o": [
        "我在现场！",
        "我不在场！",
@@ -1113,7 +1113,7 @@
      },
      {
       "s": "邻居 们 纷纷 打开 窗户 ， 看 这 两 个 陌生 人 。 “ 早上 好 ！ ” 马克 一个一个 地 打招呼 。",
-      "e": "One after another the neighbours opened their windows to look at the two strangers. \"Good morning!\" Mark greeted every one of them."
+      "e": "One after another the neighbors opened their windows to look at the two strangers. \"Good morning!\" Mark greeted every one of them."
      },
      {
       "s": "他们 终于 站 在 了 12 号 门口 。 房子 外部 很 旧 ， 门上 的 锁 也 坏 了 。",
@@ -1199,8 +1199,8 @@
       "b": "mountain",
       "o": "🛋️ 48 92 56; 😴 42 76 28; 💤 66 44 16",
       "s": "他 每 前进 十 米 就 休息 一会儿 。",
-      "e": "Every ten metres he goes forward, he takes a little rest.",
-      "hint": "after every ten metres: a rest"
+      "e": "Every ten meters he goes forward, he takes a little rest.",
+      "hint": "after every ten meters: a rest"
      },
      {
       "b": "mountain",
@@ -1238,7 +1238,7 @@
     {
      "t": "处得来: the science of not fighting",
      "b": [
-      "处, said chǔ, is about living side by side: colleagues, flatmates, in-laws. If it goes well you 处得很好 or 处得来. If the washing-up has caused a war, you 处不来.",
+      "处, said chǔ, is about living side by side: colleagues, roommates, in-laws. If it goes well you 处得很好 or 处得来. If the dishes has caused a war, you 处不来.",
       "Easy-going people are 好相处. The other person always comes in with 跟 or 和, because it takes two. And with the other tone, chù, it is a place or a point, as in 好处."
      ],
      "ex": [
@@ -1271,7 +1271,7 @@
     {
      "t": "前途: your future, says your mother",
      "b": [
-      "将来 is simply the time that hasn't come yet. 前途 is what you might become in it: career, success, prospects. It is a favourite word of parents, teachers and relatives at New Year dinners.",
+      "将来 is simply the time that hasn't come yet. 前途 is what you might become in it: career, success, prospects. It is a favorite word of parents, teachers and relatives at New Year dinners.",
       "So people, jobs and industries 有前途 or 没有前途. You can't use it to say when. Next summer's holiday is in the 将来, but it has no 前途, however good the hotel."
      ],
      "ex": [

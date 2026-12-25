@@ -19,7 +19,7 @@ import { dates, daysTo, title, holiday, put } from './calendar.js';
 import { examOf, hskOf, isHsk } from './exams.js';
 import { kindOf, shape, suggest, finalDays, nearLevel, festOf, tipsFor, phrasesFor, mainland, dayGoals, doneIn } from './plan.js';
 
-const GB = (k, o = { day: 'numeric', month: 'long' }) => new Date(k + 'T12:00').toLocaleDateString('en-GB', o);
+const GB = (k, o = { day: 'numeric', month: 'long' }) => new Date(k + 'T12:00').toLocaleDateString('en-US', o);
 const plural = (n, w) => `${n.toLocaleString('en')} ${w}${n === 1 ? '' : 's'}`;
 const lvName = n => n === 7 ? 'HSK 7 to 9' : 'HSK ' + n;
 const TOOL = { listen: ['Listening', 'headphones'], read: ['Reading', 'book'], speak: ['Speaking', 'speaking'], write: ['Characters', 'pencil'], tones: ['Tones', 'sound'], grammar: ['Patterns', 'list'] };
@@ -45,7 +45,7 @@ function wordsUpTo(from, lv) {
   return out;
 }
 const fest = e => e.kind === 'holiday' ? festOf(T, e, Array.from({ length: Math.min(20, Math.max(1, dayNum(e.to || e.d) - dayNum(e.d) + 1)) }, (_, i) => holiday(numKey(dayNum(e.d) + i))?.[0]).filter(Boolean)) : '';
-const TRAVEL = [3, 6, 7];   // eating, transport, shopping: the course's units a traveller needs
+const TRAVEL = [3, 6, 7];   // eating, transport, shopping: the course's units a traveler needs
 function poolOf(e, plan) {
   if (kindOf(e) === 'exam') {
     const all = wordsUpTo(plan.from, plan.lv), days = daysTo(e.d, plan.t0 || today()), fits = shape({ kind: 'exam', days, left: all.length, pace: plan.pace }).all;
@@ -181,7 +181,7 @@ function newWords(e) {
   const g = e.plan.day?.goals.find(x => x.id === 'new'); if (!g) return dayPage(e);
   const all = g.ks.map(k => D.byKey[k]).filter(Boolean), left = g.ks.filter(k => !state.cards[k] && D.byKey[k]), go = (left.length ? left : g.ks.filter(k => D.byKey[k])).slice(0, 20), ws = go.map(k => D.byKey[k]);   // twenty at a time
   main.innerHTML = `<div class="page subp planpg pnew">${top(all.length > 20 ? `${all.length - left.length} of ${all.length}` : label(g)[0], { back: '#plan.' + e.id })}<ul class="plist">${ws.map(w => `<li${state.cards[w.k] ? ' class="ok"' : ''}><span><b lang="zh-CN">${esc(w.w)}</b><small>${esc(w.p)}</small><em>${esc(w.g)}</em></span>${say(w.w)}</li>`).join('')}</ul>
-    <footer class="pf glass one"><button class="btn main begin">Practise ${go.length}</button></footer></div>`;
+    <footer class="pf glass one"><button class="btn main begin">Practice ${go.length}</button></footer></div>`;
   $('.begin').onclick = () => startDeck(go);
 }
 

@@ -5,10 +5,10 @@
    "id": "1a",
    "en": "Apply for a job",
    "zh": "找工作，谈合同",
-   "goal": "Talk about your CV, an internship, the pay and the contract on offer.",
+   "goal": "Talk about your resume, an internship, the pay and the contract on offer.",
    "icon": "📄",
    "lead": {
-    "en": "Your CV says you speak “some Chinese”. The interviewer has just smiled, put your CV down and started speaking it.",
+    "en": "Your resume says you speak “some Chinese”. The interviewer has just smiled, put your resume down and started speaking it.",
     "b": "office",
     "o": "😰 26 92 42; 📄 53 92 20 -8; 👩‍💼 80 90 42"
    },
@@ -18,8 +18,8 @@
       "b": "room",
       "o": "👶 34 90 46; 💻 68 92 34; 🍼 90 94 18",
       "s": "宝宝 给 大 公司 发 了 一 份 简历 。",
-      "e": "The baby sent his CV to a big company.",
-      "hint": "Baby sends his CV to big company"
+      "e": "The baby sent his resume to a big company.",
+      "hint": "Baby sends his resume to big company"
      },
      {
       "b": "office",
@@ -173,7 +173,7 @@
      },
      {
       "s": "“ 又 是 卖 房子 的 吧 ？ ” 王大爷 说 ， “ 告诉 他 ， 我们 连 房租 都 快 付 不 起 了 ！ ”",
-      "e": "“Somebody selling flats again?” says Uncle Wang. “Tell them we can barely pay the rent!”"
+      "e": "“Somebody selling apartments again?” says Uncle Wang. “Tell them we can barely pay the rent!”"
      },
      {
       "s": "“ 林女士 ， 我 是 上海 一 家 设计 公司 的 主任 。 我们 看 了 您 设计 的 茶叶 包装 。 ”",
@@ -303,7 +303,7 @@
      "t": "Everybody is a 老板 in the market",
      "b": [
       "老板 is not only the person who signs your holiday form. The owner of any noodle stall is 老板 too, so 老板，来碗面！ is friendly and normal.",
-      "员工 and 职工 describe staff. 员工 suits companies; 职工 has a factory or state-institution flavour, as in 职工食堂. Neither is something you shout across a room."
+      "员工 and 职工 describe staff. 员工 suits companies; 职工 has a factory or state-institution flavor, as in 职工食堂. Neither is something you shout across a room."
      ],
      "ex": [
       {
@@ -606,7 +606,7 @@
     {
      "t": "培训 takes a week, 培养 takes years",
      "b": [
-      "培训 is a course: staff, timetable, perhaps free biscuits. 培养 is slow growing: talent, habits, interests. Half of its characters mean “raise”, as in 养花.",
+      "培训 is a course: staff, schedule, perhaps free cookies. 培养 is slow growing: talent, habits, interests. Half of its characters mean “raise”, as in 养花.",
       "Chinese parents talk a lot about 培养孩子. You may hear it while a six-year-old is carrying a very large cello."
      ],
      "ex": [
@@ -915,7 +915,7 @@
      },
      {
       "s": "她 回到 屋子 里 ， 灯 正好 亮 了 。 王大爷 的 手电筒 还 照 着 自己 的 脸 。",
-      "e": "As she comes back inside, the lights come on. Uncle Wang’s torch is still shining on his own face."
+      "e": "As she comes back inside, the lights come on. Uncle Wang’s flashlight is still shining on his own face."
      },
      {
       "s": "姥姥 没 提起 上海 ， 只是 轻轻 地 说 ： “ 傻 孩子 ， 茶 都 凉 了 。 ”",
@@ -1050,7 +1050,7 @@
      "t": "工作 pays the bills, 事业 fills the heart",
      "b": [
       "事业 is work with a dream inside: something you build over years. Uncle Wang’s kitchen? 事业. Your summer job handing out leaflets? 工作.",
-      "It is a favourite in good wishes, 祝你事业成功！ But you cannot be “at” your 事业 from nine to five."
+      "It is a favorite in good wishes, 祝你事业成功！ But you cannot be “at” your 事业 from nine to five."
      ],
      "ex": [
       {
@@ -1231,8 +1231,8 @@
       "b": "park",
       "o": "🐷 38 90 44; 💭 68 46 30; 🪽 68 38 17",
       "s": "小猪 想 实现 飞 上 天 的 梦想 。",
-      "e": "The pig wants to realise its dream of flying up into the sky.",
-      "hint": "Pig’s dream to fulfil: flying"
+      "e": "The pig wants to realize its dream of flying up into the sky.",
+      "hint": "Pig’s dream to fulfill: flying"
      },
      {
       "b": "park",
@@ -1252,20 +1252,20 @@
    ],
    "talks": [
     {
-     "t": "实现 is not “to realise your mistake”",
+     "t": "实现 is not “to realize your mistake”",
      "b": [
-      "English “realise” does two jobs. Dreams, goals and plans get 实现. But when you suddenly realise that your keys are inside and you are outside, that is 发现.",
+      "English “realize” does two jobs. Dreams, goals and plans get 实现. But when you suddenly realize that your keys are inside and you are outside, that is 发现.",
       "A handy swap: if “make it come true” fits, use 实现. Nobody dreams of forgetting their keys."
      ],
      "ex": [
       {
        "s": "他 实现 了 小时候 的 梦想 。",
-       "e": "He realised his childhood dream.",
+       "e": "He realized his childhood dream.",
        "ok": true
       },
       {
        "s": "我 发现 我 没 带 钥匙 。",
-       "e": "I realised I hadn’t got my keys.",
+       "e": "I realized I hadn’t got my keys.",
        "ok": true
       },
       {

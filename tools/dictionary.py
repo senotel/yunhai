@@ -76,18 +76,8 @@ sulfur:sulphur sulfuric:sulphuric sulfate:sulphate sulfide:sulphide colored:colo
 del UK['tire']   # to tire is the verb far more often; the wheel is handled below
 UK |= {k + 's': v + 's' for k, v in list(UK.items()) if not k.endswith('s') and k + 's' not in UK and v[-1] not in 'yes' or k in ('theater', 'meter', 'liter', 'kilometer', 'centimeter', 'millimeter', 'fiber', 'center')}
 KEEPZ = set('size prize seize capsize maize baize assize downsize outsize resize oversize supersize undersize breeze freeze'.split())
-def british(s):
-    def one(m):
-        w = m[0]; lo = w.lower()
-        n = UK.get(lo)
-        if lo in ('program', 'programs') and re.search(r'comput|softw|code|debug|script|install|\bapp\b|operating system|to program', s): n = None
-        if lo in ('meter', 'meters') and re.search(r'gauge|electric|gas|water|parking|taxi|instrument|measuring|power|flow|light meter|reader', s): n = None
-        if not n:
-            k = re.fullmatch(r'([a-z-]{3,})(iz)(e|es|ed|er|ers|ing|ation|ations|ational)', lo)
-            if k and (k[1] + 'ize') not in KEEPZ and k[1] not in ('s', 'pr', 'se', 'resi', 'downs', 'citi', 'deni', 'cit', 'den', 'bl', 'gl'): n = k[1] + 'is' + k[3]
-        if not n or w[:1].isupper() and k_name(s, m): return w
-        return n.capitalize() if w[:1].isupper() else n
-    return re.sub(r"(?<![\w'’])[A-Za-z][A-Za-z-]*[A-Za-z]", one, s).replace('car tire', 'car tyre').replace('tires (', 'tyres (')
+import american
+def british(s): return american.fix(s)   # the course is in American English (tools/american.py); the name is from when it was not
 def k_name(s, m):   # World Trade Center, Department of Labor: names keep their own spelling; the first word of a sentence does not
     return m.start() > 0 and s[m.start() - 2:m.start() - 1] not in '.!?“"'
 STOP = set('to a an the of in on at for and or by with as is be it its from used etc sth sb one s that this which who into out up'.split())

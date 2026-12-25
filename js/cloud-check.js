@@ -11,7 +11,7 @@ import { C, keep } from './cloud-store.js';
 import { post, left, ONCE, marked } from './cloud-server.js';
 
 const W = { text: '', res: null };
-const len = s => [...s].length, num = n => n.toLocaleString('en-GB');
+const len = s => [...s].length, num = n => n.toLocaleString('en-US');
 function result(r, lex) {
   if (!r.ok) return `<div class="csoon"><h2>${r.reason === 'limit' ? 'Done for today' : r.reason === 'offline' || r.reason === 'busy' ? 'No answer just now' : 'Not checked'}</h2><p>${esc(r.message)}</p></div>`;
   const T = lex ? analyze(r.better, lex, { max: 2400 }).sentences.flatMap(s => s.tokens) : [{ w: r.better, p: '' }], ws = T.map(t => t.w);

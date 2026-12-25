@@ -32,8 +32,8 @@
       "b": "office",
       "o": "🐵 48 90 46; 🎓 48 44 34; 🍌 80 92 20; 📜 18 90 22",
       "s": "没想到 它 变成 了 能干 的 校长 。",
-      "e": "Who would have thought it would become a capable headteacher!",
-      "hint": "Surprise! Now a capable headteacher"
+      "e": "Who would have thought it would become a capable principal!",
+      "hint": "Surprise! Now a capable principal"
      }
     ],
     [
@@ -126,7 +126,7 @@
      "ex": [
       {
        "s": "你 周末 有空 吗 ？ 一起 吃 饭 吧 。",
-       "e": "Are you free at the weekend? Let's have a meal.",
+       "e": "Are you free on the weekend? Let's have a meal.",
        "ok": true
       },
       {
@@ -256,7 +256,7 @@
       "b": "office",
       "o": "😡 78 60 26; ☎️ 82 92 24; 😼 30 76 42; 💻 34 97 34",
       "s": "老板 打 电话 催 猫 交 报告 。",
-      "e": "The boss rang to press the cat to hand in its report.",
+      "e": "The boss called to press the cat to hand in its report.",
       "hint": "Boss calls, chasing the cat's report"
      }
     ],
@@ -265,8 +265,8 @@
       "b": "street",
       "o": "🚗 50 92 54; 👵 48 62 22",
       "s": "奶奶 开车 一直 非常 谨慎 。",
-      "e": "Granny has always been a very cautious driver.",
-      "hint": "Granny's driving style, always"
+      "e": "Grandma has always been a very cautious driver.",
+      "hint": "Grandma's driving style, always"
      },
      {
       "b": "street",
@@ -279,8 +279,8 @@
       "b": "mountain",
       "o": "🛩️ 60 72 48; 👵 59 50 18; 🐓 18 94 26",
       "s": "奶奶 熟练 地 开 起 了 飞机 。",
-      "e": "Granny started flying a plane like an expert.",
-      "hint": "Granny's skilled answer: a plane"
+      "e": "Grandma started flying a plane like an expert.",
+      "hint": "Grandma's skilled answer: a plane"
      }
     ]
    ],
@@ -532,7 +532,7 @@
      "ex": [
       {
        "s": "妈 ， 我 想 你 了 。",
-       "e": "Mum, I miss you.",
+       "e": "Mom, I miss you.",
        "ok": true
       },
       {
@@ -826,7 +826,7 @@
     {
      "t": "了不起 can bow or bite",
      "b": [
-      "了不起 is big praise. You use it for people who did something truly hard: raised three children alone, learnt to walk again. For a nicely cooked egg, 厉害 or 真棒 is plenty.",
+      "了不起 is big praise. You use it for people who did something truly hard: raised three children alone, learned to walk again. For a nicely cooked egg, 厉害 or 真棒 is plenty.",
       "Add 有什么 and it bites. “有什么了不起！” means “What's so special about that?”. It often comes from somebody who has just lost at table tennis."
      ],
      "ex": [
@@ -947,8 +947,8 @@
       "b": "kitchen",
       "o": "🐶 30 88 42; 🍽️ 62 92 32; 🫧 50 58 18; 👩 88 90 26",
       "s": "小狗 主动 帮 妈妈 洗碗 。",
-      "e": "The puppy offered to help Mum with the washing-up.",
-      "hint": "Nobody asked, but puppy helps Mum"
+      "e": "The puppy offered to help Mom with the dishes.",
+      "hint": "Nobody asked, but puppy helps Mom"
      },
      {
       "b": "kitchen",
@@ -977,8 +977,8 @@
       "b": "stage",
       "o": "🐘 48 84 50 -14; 🩰 82 94 20; 💦 80 48 18; 🎶 16 42 18",
       "s": "它 下 决心 全力 练习 跳舞 。",
-      "e": "It resolved to practise dancing with all its might.",
-      "hint": "Determined, it goes all out practising"
+      "e": "It resolved to practice dancing with all its might.",
+      "hint": "Determined, it goes all out practicing"
      },
      {
       "b": "stage",
@@ -1126,7 +1126,7 @@
      },
      {
       "s": "她 终于 下 了 决心 ， 连忙 穿 上 外套 ， 一边 跑 一边 练习 ： “ 对不起 ， 对不起 ， 对不起 … … ”",
-      "e": "At last she made up her mind. She quickly put on her coat and practised as she ran: “I'm sorry, I'm sorry, I'm sorry…”"
+      "e": "At last she made up her mind. She quickly put on her coat and practiced as she ran: “I'm sorry, I'm sorry, I'm sorry…”"
      },
      {
       "s": "门 一 开 ， 她 却 停 下来 了 。 陈浩 就 站 在 外面 ， 手 里 拿 着 一 个 很 奇怪 的 东西 ， 好像 马上 就要 倒 了 。",
@@ -1171,7 +1171,7 @@
    "goal": "Say what you are mad about, what you look forward to and describe how someone looks.",
    "icon": "⚽",
    "lead": {
-    "en": "Your team is losing, you have painted your face in the other side's colours, and your friend is using half-time to draw your portrait.",
+    "en": "Your team is losing, you have painted your face in the other side's colors, and your friend is using half-time to draw your portrait.",
     "b": "park",
     "o": "😱 34 88 44; 🎨 66 92 26; ⚽ 86 92 20; 📣 12 94 18"
    },
@@ -1181,8 +1181,8 @@
       "b": "park",
       "o": "⚽ 80 84 24; 🐕 38 90 52; 💨 8 88 14",
       "s": "疯狂 的 小狗 追 着 足球 跑 。",
-      "e": "The crazy puppy ran after the football.",
-      "hint": "Crazy puppy chasing a football"
+      "e": "The crazy puppy ran after the soccer ball.",
+      "hint": "Crazy puppy chasing a soccer ball"
      },
      {
       "b": "park",

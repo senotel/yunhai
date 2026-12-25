@@ -136,13 +136,13 @@
    "says": [
     {
      "t": "邻居 想 把 坏 了 的 冰箱 扔 在 楼 下 ， 你 觉得 不 好 ， 你 说 ：",
-     "e": "Your neighbour wants to dump a broken fridge downstairs, and you don't think that's right. You say:",
+     "e": "Your neighbor wants to dump a broken fridge downstairs, and you don't think that's right. You say:",
      "o": [
       "别 扔 ， 可以 打电话 让 人 来 回收 。",
       "扔 吧 ， 楼 下 没有 人 回收 冰箱 。"
      ],
      "oe": [
-      "Don't dump it. You can ring someone to come and take it for recycling.",
+      "Don't dump it. You can call someone to come and take it for recycling.",
       "Go on, dump it. Nobody downstairs collects old fridges."
      ]
     },
@@ -200,16 +200,16 @@
     },
     {
      "s": "早期 的 手机 又 大 又 重 ， 只 能 打电话 。 爸爸 说 ， 那 时候 他 拿 着 手机 出门 ， 别人 还 以为 他 拿 的 是 一 个 水瓶 。",
-     "e": "Early mobile phones were big and heavy, and all you could do was make calls. Dad says that when he went out with his phone in those days, people thought he was carrying a water bottle.",
+     "e": "Early cell phones were big and heavy, and all you could do was make calls. Dad says that when he went out with his phone in those days, people thought he was carrying a water bottle.",
      "q": "早期 的 手机 不 能 上网 。",
-     "qe": "You couldn't go online with early mobile phones.",
+     "qe": "You couldn't go online with early cell phones.",
      "a": true
     },
     {
      "s": "听说 那个 实验室 有 全国 最 先进 的 技术 ， 我 高高兴兴 地 去 参观 ， 结果 没 进去 ： 他们 的 门 坏 了 ， 没 人 会 修 。",
      "e": "I'd heard that lab had the most advanced technology in the country, so I happily went along for a visit. In the end I didn't get in: their door was broken and no one knew how to fix it.",
      "q": "他 参观 了 最 先进 的 实验室 。",
-     "qe": "He looked round the most advanced lab.",
+     "qe": "He looked around the most advanced lab.",
      "a": false
     }
    ]
@@ -235,7 +235,7 @@
     },
     {
      "a": "我 打 了 五 次 ， 你 的 手机 怎么 不 响 ？",
-     "ae": "I rang five times. Why didn't your phone ring?",
+     "ae": "I called five times. Why didn't your phone ring?",
      "b": "因为 我 开 了 会议 模式 。",
      "be": "Because I'd turned on meeting mode.",
      "x": [
@@ -406,9 +406,9 @@
     },
     {
      "s": "我 做 的 天气 软件 只 有 三 个 用户 ： 我 爸 、 我 妈 和 我 自己 。 我 妈 为了 给 我 加油 ， 每天 要 打开 五十 次 。",
-     "e": "The weather app I made has just three users: my dad, my mum and me. To cheer me on, my mum opens it fifty times a day.",
+     "e": "The weather app I made has just three users: my dad, my mom and me. To cheer me on, my mom opens it fifty times a day.",
      "q": "妈妈 很 支持 他 做 软件 。",
-     "qe": "His mum is very supportive of his making apps.",
+     "qe": "His mom is very supportive of his making apps.",
      "a": true
     },
     {
@@ -442,7 +442,7 @@
      "q": "Where does the speaker teach cooking?",
      "o": [
       "On a video platform",
-      "On a radio programme",
+      "On a radio program",
       "At a cookery school"
      ]
     },
@@ -464,7 +464,7 @@
     },
     {
      "a": "请问 ， 去 火车站 怎么 走 ？",
-     "ae": "Excuse me, how do I get to the railway station?",
+     "ae": "Excuse me, how do I get to the train station?",
      "b": "从 这儿 直 走 ， 五 分钟 就 到 。",
      "be": "Go straight on from here and you'll be there in five minutes.",
      "x": [
@@ -562,7 +562,7 @@
    "says": [
     {
      "t": "你 在 网上 教 汉语 ， 学生 问 你 周末 能 不 能 回答 问题 ， 你 说 ：",
-     "e": "You teach Chinese on the internet and a student asks whether you can answer questions at the weekend. You say:",
+     "e": "You teach Chinese on the internet and a student asks whether you can answer questions on the weekend. You say:",
      "o": [
       "可以 ， 我 周六 上午 在线 。",
       "可以 ， 你 周六 上午 来 回答 我 的 问题 吧 。"
@@ -626,16 +626,16 @@
     },
     {
      "s": "同事 们 ， 今晚 除非 有 急 事 ， 否则 请 别 给 我 发 消息 。 我 的 手机 只 接收 一 种 消息 ： 足球 比赛 的 结果 。",
-     "e": "Dear colleagues, unless it's urgent, please don't message me tonight. My phone is only receiving one kind of message: the football results.",
+     "e": "Dear colleagues, unless it's urgent, please don't message me tonight. My phone is only receiving one kind of message: the soccer results.",
      "q": "他 今晚 很 关心 足球 比赛 。",
-     "qe": "He cares a lot about the football tonight.",
+     "qe": "He cares a lot about the soccer tonight.",
      "a": true
     },
     {
      "s": "我 和 妻子 约定 ， 谁 先 生气 谁 洗 碗 。 结果 现在 我们 俩 天天 笑 着 说话 ， 碗 已经 三 天 没 人 洗 了 。",
-     "e": "My wife and I agreed that whoever gets angry first does the washing-up. The upshot is that we now go round smiling at each other every day, and no one has washed the dishes for three days.",
+     "e": "My wife and I agreed that whoever gets angry first does the dishes. The upshot is that we now go around smiling at each other every day, and no one has washed the dishes for three days.",
      "q": "妻子 昨天 把 碗 洗 了 。",
-     "qe": "His wife did the washing-up yesterday.",
+     "qe": "His wife did the dishes yesterday.",
      "a": false
     }
    ]
@@ -679,14 +679,14 @@
      "a": "这 条 裙子 你 觉得 怎么样 ？",
      "ae": "What do you think of this skirt?",
      "b": "长度 合适 ， 就是 颜色 太 深 。",
-     "be": "The length is right, but the colour's too dark.",
+     "be": "The length is right, but the color's too dark.",
      "x": [
       "这 条 裤子 的 长度 正 合适 。",
       "这 条 裙子 是 我 妈妈 送 的 。"
      ],
      "q": "What doesn't the speaker like about the skirt?",
      "o": [
-      "The colour",
+      "The color",
       "The length",
       "The price"
      ]
@@ -725,7 +725,7 @@
     },
     {
      "a": "你 高中 毕业 已经 很 多 年 了 吧 ？",
-     "ae": "It must be years since you left secondary school?",
+     "ae": "It must be years since you left middle school?",
      "b": "是 啊 ， 可是 我 还 时常 梦见 考试 。",
      "be": "Yes, but I still often dream about exams.",
      "x": [
@@ -1018,8 +1018,8 @@
       "客人 应当 马上 向 你 道歉 。"
      ],
      "oe": [
-      "You ought to apologise to the guest at once.",
-      "The guest ought to apologise to you at once."
+      "You ought to apologize to the guest at once.",
+      "The guest ought to apologize to you at once."
      ]
     },
     {
@@ -1045,9 +1045,9 @@
     },
     {
      "s": "今天 的 报纸 报道 了 我们 足球队 。 我们 之所以 能 上 报纸 ， 是 因为 今年 踢 了 三十 场 比赛 ， 一 场 都 没 赢 。",
-     "e": "Today's paper had a report on our football team. The reason we made the paper is that we've played thirty matches this year and haven't won a single one.",
+     "e": "Today's paper had a report on our soccer team. The reason we made the paper is that we've played thirty matches this year and haven't won a single one.",
      "q": "这个 足球队 今年 的 成绩 很 差 。",
-     "qe": "This football team has done very badly this year.",
+     "qe": "This soccer team has done very badly this year.",
      "a": true
     },
     {
@@ -1265,7 +1265,7 @@
     },
     {
      "s": "从 短期 来看 ， 每天 早 起 跑步 真 的 很 累 。 可是 坚持 了 半 年 以后 ， 我 不但 收获 了 健康 ， 还 认识 了 附近 所有 的 狗 。",
-     "e": "In the short term, getting up early to run every day is really tiring. But after keeping it up for six months I've not only gained good health but also got to know every dog in the neighbourhood.",
+     "e": "In the short term, getting up early to run every day is really tiring. But after keeping it up for six months I've not only gained good health but also got to know every dog in the neighborhood.",
      "q": "跑步 让 他 的 身体 变 好 了 。",
      "qe": "Running has improved his health.",
      "a": true

@@ -6,26 +6,26 @@
    "zh": "新的住处",
    "lessons": [
     {
-     "en": "Renting a Flat",
+     "en": "Renting an Apartment",
      "zh": "租房子",
      "words": [
       {
        "k": "公寓",
-       "g": "flat, apartment",
+       "g": "apartment",
        "s": "我 住 在 城市 中 的 一 间 公寓 里 。",
-       "e": "I live in a flat in the city.",
+       "e": "I live in an apartment in the city.",
        "x": [
         "牛奶",
         "天气"
        ],
        "s2": "他 一 个 人 住 在 公寓 里 。",
-       "e2": "He lives alone in a flat."
+       "e2": "He lives alone in an apartment."
       },
       {
        "k": "中介",
        "g": "agent, agency (e.g. letting agent)",
        "s": "我 是 通过 中介 找到 这个 房子 的 ， 付 了 一些 服务费 。",
-       "e": "I found this flat through an agent and paid a service fee.",
+       "e": "I found this apartment through an agent and paid a service fee.",
        "x": [
         "季节",
         "牛奶"
@@ -165,7 +165,7 @@
       {
        "w": "中介",
        "s": "这 套 公寓 怎么样 ？ 离 地铁站 很 近 。",
-       "e": "How about this flat? It's close to the underground."
+       "e": "How about this apartment? It's close to the subway."
       },
       {
        "w": "小孙",
@@ -181,7 +181,7 @@
         },
         {
          "s": "不错 。 这 套 公寓 有 几 个 房间 ？",
-         "e": "Not bad. How many rooms does this flat have?",
+         "e": "Not bad. How many rooms does this apartment have?",
          "why": "This asks how many rooms there are, not what it costs."
         }
        ]
@@ -202,7 +202,7 @@
       {
        "w": "中介",
        "s": "会 ， 除非 您 弄 坏 了 房间 里 的 东西 。",
-       "e": "Yes, unless you damage something in the flat."
+       "e": "Yes, unless you damage something in the apartment."
       },
       {
        "w": "小孙",
@@ -214,12 +214,12 @@
         {
          "s": "不 太 贵 ， 我 明天 就 搬 进来 吧 。",
          "e": "It's not too expensive. I'll move in tomorrow.",
-         "why": "This accepts the flat. You want to say it costs too much."
+         "why": "This accepts the apartment. You want to say it costs too much."
         },
         {
          "s": "太 贵 了 ， 我 还是 先 住 朋友 的 公寓 吧 。",
-         "e": "It's too expensive. I'd better stay in a friend's flat for now.",
-         "why": "朋友的公寓 is a friend's flat. You want 公司的宿舍."
+         "e": "It's too expensive. I'd better stay in a friend's apartment for now.",
+         "why": "朋友的公寓 is a friend's apartment. You want 公司的宿舍."
         }
        ]
       }
@@ -278,7 +278,7 @@
        "k": "阳台",
        "g": "balcony",
        "s": "妈妈 把 洗 好 的 衣服 挂 在 阳台 上 。",
-       "e": "Mum hung the clean clothes on the balcony.",
+       "e": "Mom hung the clean clothes on the balcony.",
        "x": [
         "天气",
         "生日"
@@ -324,7 +324,7 @@
       },
       {
        "k": "舒适",
-       "g": "comfortable, cosy",
+       "g": "comfortable, cozy",
        "s": "这 家 酒店 的 房间 干净 舒适 ， 客人 都 很 满意 。",
        "e": "The rooms in this hotel are clean and comfortable, and the guests are all pleased.",
        "x": [
@@ -356,7 +356,7 @@
         "生日"
        ],
        "s2": "邻居 去 旅行 了 ， 我 替 她 照顾 窗台 上 的 花 。",
-       "e2": "My neighbour is away on a trip, so I look after the flowers on her windowsill for her."
+       "e2": "My neighbor is away on a trip, so I look after the flowers on her windowsill for her."
       },
       {
        "k": "台阶",
@@ -482,15 +482,15 @@
      "words": [
       {
        "k": "包裹",
-       "g": "parcel, package",
+       "g": "package",
        "s": "妈妈 给 我 寄 来 一 个 大 包裹 ， 里面 全 是 吃 的 。",
-       "e": "Mum sent me a big parcel, and it was full of food.",
+       "e": "Mom sent me a big package, and it was full of food.",
        "x": [
         "台阶",
         "年纪"
        ],
        "s2": "这 个 包裹 上 的 住址 写 错 了 。",
-       "e2": "The address on this parcel is wrong."
+       "e2": "The address on this package is wrong."
       },
       {
        "k": "拆",
@@ -713,7 +713,7 @@
        "k": "被子",
        "g": "quilt, duvet",
        "s": "晚上 很 冷 ， 妈妈 又 给 我 加 了 一 条 被子 。",
-       "e": "It was cold at night, so Mum gave me another quilt.",
+       "e": "It was cold at night, so Mom gave me another quilt.",
        "x": [
         "书架",
         "剪刀"
@@ -821,7 +821,7 @@
        "k": "铃",
        "g": "bell",
        "s": "上课 铃 响 了 ， 学生 们 赶快 跑 进 教室 。",
-       "e": "The bell for class rang, and the students quickly ran into the classroom.",
+       "e": "The bell for class called, and the students quickly ran into the classroom.",
        "x": [
         "口袋",
         "被子"
@@ -909,7 +909,7 @@
       {
        "w": "小何",
        "s": "周末 我 陪 你 去 买 床 厚 被子 吧 。",
-       "e": "I'll go with you at the weekend to buy a thick quilt."
+       "e": "I'll go with you on the weekend to buy a thick quilt."
       }
      ],
      "qs": [
@@ -940,7 +940,7 @@
     "p": [
      {
       "s": "晓雨 从 上海 寄 来 的 包裹 到 了 ， 在 茶馆 门口 堆 得 像 一 座 小山 。",
-      "e": "The parcels Xiaoyu had sent from Shanghai arrived, piled up like a little mountain at the teahouse door."
+      "e": "The packages Xiaoyu had sent from Shanghai arrived, piled up like a little mountain at the teahouse door."
      },
      {
       "s": "陈浩 来 帮忙 。 楼梯 又 窄 又 黑 ， 他 搬 着 箱子 ， 小心 地 走 上 一 个 个 台阶 。",
@@ -1061,7 +1061,7 @@
         "拆"
        ],
        "s2": "她 把 妈妈 的 住址 贴 在 包裹 上 。",
-       "e2": "She stuck her mum's address on the parcel."
+       "e2": "She stuck her mom's address on the package."
       },
       {
        "k": "斜",
@@ -1248,7 +1248,7 @@
        "k": "维修",
        "g": "to repair, to maintain",
        "s": "电梯 坏 了 ， 工人 正在 维修 ， 请 走 楼梯 。",
-       "e": "The lift is broken and being repaired. Please take the stairs.",
+       "e": "The elevator is broken and being repaired. Please take the stairs.",
        "x": [
         "熬夜",
         "剪"
@@ -1395,18 +1395,18 @@
       {
        "w": "李阿姨",
        "s": "三 号 楼 502 。 地 都 湿 了 ， 我 正 用 盆 接 水 呢 。",
-       "e": "Building 3, flat 502. The floor's all wet, and I'm catching the water in a basin.",
-       "cue": "Building 3, flat 502. Say the floor's all wet and you're catching the water in a basin.",
+       "e": "Building 3, apartment 502. The floor's all wet, and I'm catching the water in a basin.",
+       "cue": "Building 3, apartment 502. Say the floor's all wet and you're catching the water in a basin.",
        "how": "pick",
        "x": [
         {
          "s": "三 号 楼 502 。 墙 都 湿 了 ， 我 正 用 盆 接 水 呢 。",
-         "e": "Building 3, flat 502. The walls are all wet, and I'm catching the water in a basin.",
+         "e": "Building 3, apartment 502. The walls are all wet, and I'm catching the water in a basin.",
          "why": "墙 is the wall. The floor is 地."
         },
         {
          "s": "三 号 楼 502 。 地 都 湿 了 ， 我 正 用 盆 洗 衣服 呢 。",
-         "e": "Building 3, flat 502. The floor's all wet, and I'm washing clothes in a basin.",
+         "e": "Building 3, apartment 502. The floor's all wet, and I'm washing clothes in a basin.",
          "why": "洗衣服 is washing clothes. Catching water is 接水."
         }
        ]
@@ -1616,8 +1616,8 @@
       {
        "w": "妻子",
        "s": "好 啊 ， 周末 去 商场 看看 。",
-       "e": "All right, let's have a look round the shops at the weekend.",
-       "cue": "Agree, and suggest having a look round the shops at the weekend.",
+       "e": "All right, let's have a look around the shops on the weekend.",
+       "cue": "Agree, and suggest having a look around the shops on the weekend.",
        "how": "build",
        "x": []
       },
@@ -1723,7 +1723,7 @@
         "剪"
        ],
        "s2": "他 太 紧张 ， 接待 客人 的 时候 把 茶 洒 了 。",
-       "e2": "He was so nervous that he spilt the tea while receiving the guests."
+       "e2": "He was so nervous that he spilled the tea while receiving the guests."
       },
       {
        "k": "撞",
@@ -1795,7 +1795,7 @@
         "贴"
        ],
        "s2": "她 在 公寓 楼下 捡 到 一 只 小猫 。",
-       "e2": "She found a kitten outside her block of flats."
+       "e2": "She found a kitten outside her apartment building."
       }
      ],
      "grammar": {
@@ -1981,7 +1981,7 @@
        "k": "家务",
        "g": "housework",
        "s": "周末 夫妻 俩 一起 做 家务 ， 一 个 洗 衣服 ， 一 个 擦 地 。",
-       "e": "At weekends the couple do the housework together: one washes the clothes, the other mops the floor.",
+       "e": "On weekends the couple do the housework together: one washes the clothes, the other mops the floor.",
        "x": [
         "生日",
         "护照"
@@ -2035,7 +2035,7 @@
         "新闻"
        ],
        "s2": "搬 进 公寓 那天 ， 我们 先 去 买 了 锅 、 盆 和 拖鞋 这些 日用品 。",
-       "e2": "The day we moved into the flat, the first thing we did was buy everyday items: a pan, a basin and slippers."
+       "e2": "The day we moved into the apartment, the first thing we did was buy everyday items: a pan, a basin and slippers."
       },
       {
        "k": "一次性",
@@ -2053,7 +2053,7 @@
        "k": "用品",
        "g": "articles, supplies",
        "s": "开学 以前 ， 妈妈 给 他 买 了 新 的 学习 用品 。",
-       "e": "Before term began, his mum bought him new school supplies.",
+       "e": "Before term began, his mom bought him new school supplies.",
        "x": [
         "天气",
         "季节"
@@ -2325,7 +2325,7 @@
        },
        {
         "s": "孩子 怎么 也 不 愿意 去 医院 。",
-        "e": "Whatever we say, the child won't go to hospital."
+        "e": "Whatever we say, the child won't go to the hospital."
        },
        {
         "s": "雨 太 大 了 ， 雨伞 怎么 也 挡 不 住 。",
@@ -2447,7 +2447,7 @@
        "k": "休闲",
        "g": "to relax, to spend leisure time",
        "s": "周末 ， 很多 人 来 这个 公园 休闲 ， 散步 、 喝 茶 、 聊天儿 。",
-       "e": "At weekends many people come to this park to relax: they walk, drink tea and chat.",
+       "e": "On weekends many people come to this park to relax: they walk, drink tea and chat.",
        "x": [
         "感冒",
         "迟到"
@@ -2505,7 +2505,7 @@
       },
       {
        "k": "淡",
-       "g": "light, bland, weak (taste, colour)",
+       "g": "light, bland, weak (taste, color)",
        "s": "这 个 汤 太 淡 了 ， 再 放 一点儿 盐 吧 。",
        "e": "This soup is too bland. Add a little more salt.",
        "x": [
@@ -2518,7 +2518,7 @@
      ],
      "grammar": {
       "p": "趁（着）……",
-      "n": "\"While, taking advantage of (a chance or favourable time)\". Followed by a noun, adjective or clause: 趁热吃, 趁年轻. The favourable condition will not last, so the action should be done now.",
+      "n": "\"While, taking advantage of (a chance or favorable time)\". Followed by a noun, adjective or clause: 趁热吃, 趁年轻. The favorable condition will not last, so the action should be done now.",
       "ex": [
        {
         "s": "饺子 要 趁 热 吃 。",
@@ -2577,13 +2577,13 @@
        "x": [
         {
          "s": "谢谢 。 您 这 杯 茶 颜色 真 漂亮 。",
-         "e": "Thanks. Your cup of tea is a really lovely colour.",
-         "why": "漂亮 is beautiful. A pale colour is 淡."
+         "e": "Thanks. Your cup of tea is a really lovely color.",
+         "why": "漂亮 is beautiful. A pale color is 淡."
         },
         {
          "s": "谢谢 。 您 这 杯 茶 真 甜 。",
          "e": "Thanks. Your cup of tea is really sweet.",
-         "why": "甜 is how it tastes. You are talking about its colour, which is pale: 淡."
+         "why": "甜 is how it tastes. You are talking about its color, which is pale: 淡."
         }
        ]
       },
@@ -2667,7 +2667,7 @@
        "k": "日历",
        "g": "calendar",
        "s": "她 把 妈妈 的 生日 写 在 了 日历 上 。",
-       "e": "She wrote her mum's birthday on the calendar.",
+       "e": "She wrote her mom's birthday on the calendar.",
        "x": [
         "天气",
         "心情"
@@ -2679,7 +2679,7 @@
        "k": "夜间",
        "g": "at night, night-time",
        "s": "夜间 十二 点 以后 ， 地铁 就 停 了 ， 只能 打车 回家 。",
-       "e": "After midnight the underground stops running, and you can only take a taxi home.",
+       "e": "After midnight the subway stops running, and you can only take a taxi home.",
        "x": [
         "护照",
         "颜色"

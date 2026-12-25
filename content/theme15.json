@@ -53,13 +53,13 @@
         "答应"
        ],
        "s2": "我们 保留 了 以前 的 楼梯 ， 所以 没有 电梯 。",
-       "e2": "We kept the old staircase, so there is no lift."
+       "e2": "We kept the old staircase, so there is no elevator."
       },
       {
        "k": "从前",
        "g": "in the past, long ago",
        "s": "从前 这里 没有 楼房 ， 现在 到处 都 是 高楼 。",
-       "e": "There were no multi-storey buildings here in the past; now there are high-rises everywhere.",
+       "e": "There were no multi-story buildings here in the past; now there are high-rises everywhere.",
        "x": [
         "将来",
         "明年"
@@ -188,7 +188,7 @@
        "k": "古代",
        "g": "ancient times",
        "s": "古代 没有 飞机 和 火车 ， 人们 常常 骑 马 出行 。",
-       "e": "In ancient times there were no planes or trains, and people often travelled on horseback.",
+       "e": "In ancient times there were no planes or trains, and people often traveled on horseback.",
        "x": [
         "将来",
         "今天"
@@ -260,7 +260,7 @@
       }
      ],
      "grammar": {
-      "p": "由 + person/organisation + verb",
+      "p": "由 + person/organization + verb",
       "n": "Formal way to say who is responsible for doing something. The thing acted on usually comes first as the topic. Unlike 被, it carries no sense of something happening to a victim; it simply assigns the job.",
       "ex": [
        {
@@ -390,7 +390,7 @@
         "假期"
        ],
        "s2": "那个 时代 还 没有 手机 。",
-       "e2": "There were no mobile phones in that era."
+       "e2": "There were no cell phones in that era."
       },
       {
        "k": "广场",
@@ -580,7 +580,7 @@
        "k": "以来",
        "g": "since, ever since",
        "s": "今年 以来 ， 到 北京 旅游 的 人 越来越 多 。",
-       "e": "Since the start of this year, more and more people have been travelling to Beijing.",
+       "e": "Since the start of this year, more and more people have been traveling to Beijing.",
        "x": [
         "以外",
         "以上"
@@ -674,7 +674,7 @@
      },
      {
       "s": "赵总 没有 生气 ： “ 我 本来 想 在 这儿 修建 一 个 现代化 的 商场 ， 门口 还 要 有 广场 。 可是 那 天 看 了 你们 保存 的 老 照片 ， 我 才 知道 它们 多么 珍贵 。 ”",
-      "e": "Mr Zhao wasn't angry. \"I had meant to build a modern shopping centre here, with a square in front. But when I saw the old photos you've kept, I realised how precious they are.\""
+      "e": "Mr Zhao wasn't angry. \"I had meant to build a modern shopping center here, with a square in front. But when I saw the old photos you've kept, I realized how precious they are.\""
      },
      {
       "s": "正 说 着 ， 陈浩 拿 着 手机 跑 进来 ： “ 通知 出来 了 ！ ”",
@@ -694,7 +694,7 @@
      },
      {
       "s": "“ 祝贺 你们 ， ” 赵总 说 ， “ 商场 我 去 别 的 地方 建 。 今天 ， 我 只 想 喝 一 杯 茶 。 ”",
-      "e": "\"Congratulations,\" said Mr Zhao. \"I'll build my shopping centre somewhere else. Today I'd just like a cup of tea.\""
+      "e": "\"Congratulations,\" said Mr Zhao. \"I'll build my shopping center somewhere else. Today I'd just like a cup of tea.\""
      },
      {
       "s": "晓雨 给 他 倒 上 茶 ： “ 这 杯 我 请 。 ”",
@@ -961,9 +961,9 @@
       },
       {
        "k": "五颜六色",
-       "g": "colourful, of every colour",
+       "g": "colorful, of every color",
        "s": "街道 两边 挂 满 了 五颜六色 的 灯 ， 漂亮 极 了 。",
-       "e": "Both sides of the street were hung with colourful lights; it was gorgeous.",
+       "e": "Both sides of the street were hung with colorful lights; it was gorgeous.",
        "x": [
         "各行各业",
         "冷静"
@@ -998,7 +998,7 @@
       {
        "w": "女儿",
        "s": "妈妈 ， 这 个 五颜六色 的 灯 真 好看 ！",
-       "e": "Mum, this colourful lantern is so pretty!"
+       "e": "Mom, this colorful lantern is so pretty!"
       },
       {
        "w": "妈妈",
@@ -1058,7 +1058,7 @@
      "words": [
       {
        "k": "元旦",
-       "g": "New Year's Day (1 January)",
+       "g": "New Year's Day (January 1)",
        "s": "元旦 是 一月 一 号 ， 也 就是 新年 的 第一 天 。",
        "e": "New Year's Day is January 1st, that is, the first day of the new year.",
        "x": [
@@ -1068,9 +1068,9 @@
       },
       {
        "k": "国庆",
-       "g": "National Day (1 October)",
+       "g": "National Day (October 1)",
        "s": "国庆 从 十月 一 号 开始 放假 ， 很多 人 会 去 旅行 。",
-       "e": "The National Day holiday starts on October 1st, and many people go travelling.",
+       "e": "The National Day holiday starts on October 1st, and many people go traveling.",
        "x": [
         "元旦",
         "除夕"
@@ -1172,7 +1172,7 @@
       {
        "w": "小李",
        "s": "可以 办 一 个 丰富多彩 的 晚会 。",
-       "e": "We could hold an evening party with a varied programme."
+       "e": "We could hold an evening party with a varied program."
       },
       {
        "w": "小王",
@@ -1227,15 +1227,15 @@
      "words": [
       {
        "k": "特产",
-       "g": "local speciality",
+       "g": "local specialty",
        "s": "他 从 云南 带 回来 很多 特产 ， 有 茶叶 ， 也 有 咖啡 。",
-       "e": "He brought back lots of local specialities from Yunnan, including tea and coffee.",
+       "e": "He brought back lots of local specialties from Yunnan, including tea and coffee.",
        "x": [
         "风景",
         "天气"
        ],
        "s2": "这 是 北京 最 有名 的 特产 。",
-       "e2": "This is Beijing's most famous speciality."
+       "e2": "This is Beijing's most famous specialty."
       },
       {
        "k": "省份",
@@ -1275,7 +1275,7 @@
        "k": "乡",
        "g": "township; countryside",
        "s": "他 在 乡 里 的 小学 教 了 三十 年 书 。",
-       "e": "He taught at the township primary school for thirty years.",
+       "e": "He taught at the township elementary school for thirty years.",
        "x": [
         "嘴",
         "河"
@@ -1328,7 +1328,7 @@
       "ex": [
        {
         "s": "我们 那儿 的 特产 以 茶叶 和 水果 为主 。",
-        "e": "The specialities where I'm from are mainly tea and fruit."
+        "e": "The specialties where I'm from are mainly tea and fruit."
        },
        {
         "s": "来 这里 游览 的 客人 以 年轻人 为主 。",
@@ -1350,7 +1350,7 @@
       {
        "w": "陈浩",
        "s": "那儿 有 什么 特产 ？",
-       "e": "What are the local specialities?"
+       "e": "What are the local specialties?"
       },
       {
        "w": "周岚",
@@ -1410,7 +1410,7 @@
      },
      {
       "s": "王大爷 在 写 年夜饭 的 菜单 ， 马克 在 贴 “ 福 ” 字 ， 陈浩 在 挂 五颜六色 的 灯 。",
-      "e": "Uncle Wang was writing the menu for the New Year's Eve dinner, Mark was putting up \"fu\" characters, and Chen Hao was hanging colourful lights."
+      "e": "Uncle Wang was writing the menu for the New Year's Eve dinner, Mark was putting up \"fu\" characters, and Chen Hao was hanging colorful lights."
      },
      {
       "s": "“ 马克 ， 你 贴 倒 了 ！ ” 陈浩 喊 。 “ 没 错 ， ” 马克 得意 地 说 ， “ 这 是 传统 风俗 ， ‘ 福 倒 了 ’ 就是 ‘ 福 到 了 ’ ！ ”",
@@ -1422,7 +1422,7 @@
      },
      {
       "s": "这时 ， 周岚 打 来 电话 ： “ 晓雨 ， 我 寄 的 特产 收到 了 吗 ？ ”",
-      "e": "Just then Zhou Lan phoned: \"Xiaoyu, did you get the local specialities I sent?\""
+      "e": "Just then Zhou Lan phoned: \"Xiaoyu, did you get the local specialties I sent?\""
      },
      {
       "s": "“ 收到 了 ！ 周 爷爷 … … 能 来 吗 ？ ”",
@@ -1643,7 +1643,7 @@
        "k": "书法",
        "g": "calligraphy",
        "s": "爷爷 每天 早上 都 练 书法 ， 字 写 得 越来越 好 。",
-       "e": "Grandpa practises calligraphy every morning, and his writing keeps getting better.",
+       "e": "Grandpa practices calligraphy every morning, and his writing keeps getting better.",
        "x": [
         "排球",
         "钢琴"
@@ -1819,7 +1819,7 @@
        "k": "印刷",
        "g": "to print",
        "s": "这 本 书 印刷 得 很 清楚 ， 图片 的 颜色 也 很 漂亮 。",
-       "e": "This book is clearly printed, and the colours of the pictures are lovely too.",
+       "e": "This book is clearly printed, and the colors of the pictures are lovely too.",
        "x": [
         "游泳",
         "旅行"
@@ -1884,7 +1884,7 @@
       {
        "w": "小张",
        "s": "您 觉得 中华 文化 有 什么 特征 ？",
-       "e": "What do you think characterises Chinese culture?"
+       "e": "What do you think characterizes Chinese culture?"
       },
       {
        "w": "教授",
@@ -1997,7 +1997,7 @@
      ],
      "grammar": {
       "p": "一 + measure word + 又 + 一 + measure word",
-      "n": "Emphasises that something comes one after another, many times: 一代又一代, 一次又一次. Before a noun add 的; before a verb add 地.",
+      "n": "Emphasizes that something comes one after another, many times: 一代又一代, 一次又一次. Before a noun add 的; before a verb add 地.",
       "ex": [
        {
         "s": "这 个 故事 被 一 代 又 一 代 的 人 讲 了 下来 。",

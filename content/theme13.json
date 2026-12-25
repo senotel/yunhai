@@ -53,7 +53,7 @@
         "商场"
        ],
        "s2": "我们 绕 着 湖 走 了 一 周 。",
-       "e2": "We walked one lap round the lake."
+       "e2": "We walked one lap around the lake."
       },
       {
        "k": "陆地",
@@ -79,7 +79,7 @@
        "k": "面积",
        "g": "area (size of a surface)",
        "s": "这 套 房子 的 面积 有 多 大 ？",
-       "e": "How big is this flat?",
+       "e": "How big is this apartment?",
        "x": [
         "体重",
         "温度"
@@ -89,7 +89,7 @@
        "k": "宽度",
        "g": "width",
        "s": "这 条 路 的 宽度 只有 三 米 ， 大车 开 不 过去 。",
-       "e": "This road is only three metres wide, so large vehicles can't get through.",
+       "e": "This road is only three meters wide, so large vehicles can't get through.",
        "x": [
         "温度",
         "年龄"
@@ -99,7 +99,7 @@
        "k": "高度",
        "g": "height, altitude",
        "s": "飞机 已经 飞 到 了 一万 米 的 高度 。",
-       "e": "The plane has already reached an altitude of ten thousand metres.",
+       "e": "The plane has already reached an altitude of ten thousand meters.",
        "x": [
         "年龄",
         "温度"
@@ -109,7 +109,7 @@
        "k": "深度",
        "g": "depth",
        "s": "湖 里 最 深 的 地方 ， 深度 超过 了 一百 米 。",
-       "e": "At its deepest, the lake is more than a hundred metres deep.",
+       "e": "At its deepest, the lake is more than a hundred meters deep.",
        "x": [
         "温度",
         "体重"
@@ -159,7 +159,7 @@
       {
        "w": "林晓雨",
        "s": "是 ， 听说 深度 超过 一百 米 。",
-       "e": "Yes. I hear it's over a hundred metres deep."
+       "e": "Yes. I hear it's over a hundred meters deep."
       },
       {
        "w": "马克",
@@ -169,7 +169,7 @@
       {
        "w": "林晓雨",
        "s": "不 会 ， 那里 不 到 两千 米 。",
-       "e": "No, it's under two thousand metres."
+       "e": "No, it's under two thousand meters."
       }
      ],
      "qs": [
@@ -327,7 +327,7 @@
       {
        "w": "儿子",
        "s": "它 在 玻璃 后面 呢 。 妈妈 ， 大象 在 哪儿 ？",
-       "e": "It's behind glass. Mum, where are the elephants?"
+       "e": "It's behind glass. Mom, where are the elephants?"
       },
       {
        "w": "妈妈",
@@ -337,7 +337,7 @@
       {
        "w": "儿子",
        "s": "你 看 ， 那 只 小 猴子 拉 着 妈妈 的 尾巴 ！",
-       "e": "Look, that baby monkey is holding on to its mum's tail!"
+       "e": "Look, that baby monkey is holding on to its mom's tail!"
       },
       {
        "w": "妈妈",
@@ -446,7 +446,7 @@
       },
       {
        "k": "颗",
-       "g": "measure word for small round things (stars, teeth, beans, sweets)",
+       "g": "measure word for small round things (stars, teeth, beans, candy)",
        "s": "你 看 ， 月亮 旁边 那 颗 星星 真 亮 ！",
        "e": "Look how bright that star next to the moon is!",
        "x": [
@@ -659,9 +659,9 @@
       },
       {
        "k": "人力",
-       "g": "manpower, human labour",
+       "g": "manpower, human labor",
        "s": "用 机器 打扫 ， 可以 节约 不少 人力 。",
-       "e": "Cleaning with machines saves a lot of labour.",
+       "e": "Cleaning with machines saves a lot of labor.",
        "x": [
         "兴趣",
         "距离"
@@ -711,7 +711,7 @@
       {
        "w": "农民",
        "s": "机器 节约 人力 ， 可 容易 弄坏 叶子 。",
-       "e": "Machines save labour, but they easily damage the leaves."
+       "e": "Machines save labor, but they easily damage the leaves."
       },
       {
        "w": "记者",
@@ -760,7 +760,7 @@
      },
      {
       "s": "“ 这里 的 高度 已经 超过 一千五百 米 了 。 ” 周岚 一边 开车 一边 说 。",
-      "e": "\"We're already over fifteen hundred metres up,\" Zhou Lan said as she drove."
+      "e": "\"We're already over fifteen hundred meters up,\" Zhou Lan said as she drove."
      },
      {
       "s": "她们 停车 休息 时 ， 一 只 猴子 悄悄 靠近 ， 拿走 了 林晓雨 的 面包 。 两 个 人 都 笑 了 。",
@@ -1035,7 +1035,7 @@
        "k": "地下",
        "g": "underground",
        "s": "这 家 商场 的 停车场 在 地下 二 层 。",
-       "e": "This mall's car park is on basement level two.",
+       "e": "This mall's parking lot is on basement level two.",
        "x": [
         "空中",
         "户外"
@@ -1057,7 +1057,7 @@
        "k": "造成",
        "g": "to cause, to bring about (harm)",
        "s": "这 种 行为 可能 造成 意外 。",
-       "e": "Such behaviour can cause an accident.",
+       "e": "Such behavior can cause an accident.",
        "x": [
         "参加",
         "取得"
@@ -1137,12 +1137,12 @@
       {
        "w": "学生甲",
        "s": "迅速 坐 电梯 下楼 ！",
-       "e": "Quickly take the lift down!"
+       "e": "Quickly take the elevator down!"
       },
       {
        "w": "老师",
        "s": "不 对 ！ 电梯 可能 突然 停 下来 。",
-       "e": "Wrong! The lift might suddenly stop."
+       "e": "Wrong! The elevator might suddenly stop."
       },
       {
        "w": "学生乙",
@@ -1330,7 +1330,7 @@
       {
        "w": "大明",
        "s": "里面 光线 太 暗 了 ， 我 打开 手电筒 。",
-       "e": "The light's too dim in there. I'll switch on the torch."
+       "e": "The light's too dim in there. I'll switch on the flashlight."
       },
       {
        "w": "小丽",
@@ -1377,7 +1377,7 @@
        "k": "划",
        "g": "to row, to paddle",
        "s": "周末 我们 去 公园 划 船 ， 玩 得 很 开心 。",
-       "e": "At the weekend we went rowing in the park and had a great time.",
+       "e": "On the weekend we went rowing in the park and had a great time.",
        "x": [
         "骑",
         "弹"
@@ -1643,7 +1643,7 @@
        "k": "化学",
        "g": "chemistry",
        "s": "化学 老师 把 两 种 水 倒 在 一起 ， 颜色 马上 变 了 。",
-       "e": "The chemistry teacher poured two liquids together, and the colour changed at once.",
+       "e": "The chemistry teacher poured two liquids together, and the color changed at once.",
        "x": [
         "历史",
         "体育"
@@ -1685,7 +1685,7 @@
        "k": "含量",
        "g": "content, amount contained",
        "s": "这 种 蛋糕 糖 的 含量 太 高 ， 妈妈 不 让 我 多 吃 。",
-       "e": "The sugar content of this cake is too high, so Mum won't let me eat much.",
+       "e": "The sugar content of this cake is too high, so Mom won't let me eat much.",
        "x": [
         "年龄",
         "人口"
@@ -1849,7 +1849,7 @@
        "k": "化",
        "g": "-ize, -ization (suffix: to become or make ...)",
        "s": "人口 老龄 化 是 很多 国家 都 有 的 问题 。",
-       "e": "Population ageing is a problem many countries have.",
+       "e": "Population aging is a problem many countries have.",
        "x": [
         "者",
         "员"
@@ -1898,7 +1898,7 @@
      ],
      "grammar": {
       "p": "……化",
-      "n": "化 follows an adjective or noun and means \"to become / make ...\": 现代化 (modernize), 绿化 (make green), 老龄化 (ageing). Most of these words don't take an object, except a few such as 美化 and 绿化.",
+      "n": "化 follows an adjective or noun and means \"to become / make ...\": 现代化 (modernize), 绿化 (make green), 老龄化 (aging). Most of these words don't take an object, except a few such as 美化 and 绿化.",
       "ex": [
        {
         "s": "现代 化 的 农业 能 节约 很多 水 。",
@@ -1934,7 +1934,7 @@
       {
        "w": "主持人",
        "s": "垃圾 太 多 ， 对 环境 也 有害 。",
-       "e": "And too much rubbish is harmful to the environment as well."
+       "e": "And too much trash is harmful to the environment as well."
       },
       {
        "w": "教授",
@@ -2207,9 +2207,9 @@
       },
       {
        "k": "厘米",
-       "g": "centimetre",
+       "g": "centimeter",
        "s": "他 身高 一百九十 厘米 ， 是 全 队 最 高 的 。",
-       "e": "He's 190 centimetres tall, the tallest on the whole team.",
+       "e": "He's 190 centimeters tall, the tallest on the whole team.",
        "x": [
         "公里",
         "公斤"
@@ -2269,7 +2269,7 @@
       {
        "w": "设计师",
        "s": "您 试试 。 我 把 厚度 减 到 了 三 厘米 。",
-       "e": "Try it. I've reduced the thickness to three centimetres."
+       "e": "Try it. I've reduced the thickness to three centimeters."
       },
       {
        "w": "经理",

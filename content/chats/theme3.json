@@ -33,7 +33,7 @@
      "o": [
       "The doctor's",
       "The speaker's own",
-      "A neighbour's"
+      "A neighbor's"
      ]
     },
     {
@@ -56,14 +56,14 @@
      "a": "这些 饼 真 香 ， 是 你 做 的 吗 ？",
      "ae": "These flatbreads smell great. Did you make them?",
      "b": "是 跟 邻居 阿姨 学 着 做 的 。",
-     "be": "Yes, I learnt how from the lady next door.",
+     "be": "Yes, I learned how from the lady next door.",
      "x": [
       "这些 饼 是 用 玉米 做 的 。",
       "邻居 阿姨 最 爱 吃 炸 油条 。"
      ],
      "q": "Who taught the speaker to make them?",
      "o": [
-      "A neighbour",
+      "A neighbor",
       "An aunt",
       "A cook"
      ]
@@ -136,7 +136,7 @@
    "says": [
     {
      "t": "早上 你 去 买 早饭 ， 看见 师傅 正在 做 你 最 爱 吃 的 油条 ， 你 说 ：",
-     "e": "You're out buying breakfast and see the cook making your favourite fried dough sticks. You say:",
+     "e": "You're out buying breakfast and see the cook making your favorite fried dough sticks. You say:",
      "o": [
       "师傅 ， 我 要 两 根 刚 炸 好 的 。",
       "师傅 ， 我 不 吃 炸 的 东西 。"
@@ -193,14 +193,14 @@
     },
     {
      "s": "楼下 那 家 店 的 豆浆 都 是 早上 自己 做 的 ， 去 晚 了 就 没有 了 ， 我 今天 六点 就 去 排队 了 。",
-     "e": "The shop downstairs makes its own soy milk every morning, and if you go late there's none left. I was queueing by six today.",
+     "e": "The shop downstairs makes its own soy milk every morning, and if you go late there's none left. I was waiting in line by six today.",
      "q": "那 家 店 的 豆浆 很 受 欢迎 。",
      "qe": "That shop's soy milk is very popular.",
      "a": true
     },
     {
      "s": "今天 跟 爸爸 去 买 番茄 ， 他 挑 了 二十 分钟 ， 还 跟 老板 聊 起 了 足球 ， 最后 只 买 了 两 个 。",
-     "e": "Went to buy tomatoes with Dad today. He spent twenty minutes choosing, got chatting to the stallholder about football, and in the end bought just two.",
+     "e": "Went to buy tomatoes with Dad today. He spent twenty minutes choosing, got chatting to the stallholder about soccer, and in the end bought just two.",
      "q": "爸爸 买 番茄 花 了 不 少 时间 。",
      "qe": "Dad took quite a while to buy tomatoes.",
      "a": true
@@ -251,18 +251,18 @@
     },
     {
      "a": "我 这 件 蓝 衬衫 配 什么 裤子 好 ？",
-     "ae": "Which trousers go with this blue shirt of mine?",
+     "ae": "Which pants go with this blue shirt of mine?",
      "b": "配 那 条 黑色 的 就 很 好 。",
      "be": "It goes very well with that black pair.",
      "x": [
       "这 件 衬衫 的 颜色 很 好看 。",
       "配 那 件 黑色 的 衬衫 不错 。"
      ],
-     "q": "What colour are the trousers?",
+     "q": "What color are the pants?",
      "o": [
       "Black",
       "Blue",
-      "Grey"
+      "Gray"
      ]
     },
     {
@@ -309,7 +309,7 @@
      "q": "How will they get there?",
      "o": [
       "By train",
-      "By coach",
+      "By bus",
       "On foot"
      ]
     },
@@ -399,7 +399,7 @@
    "notes": [
     {
      "s": "爸爸 说 他 会 炒 十 种 菜 ， 妈妈 出差 以后 我们 才 知道 ， 每 一 种 里面 都 有 鸡蛋 。",
-     "e": "Dad says he can stir-fry ten different dishes. Only when Mum went away on business did we discover that every one of them has egg in it.",
+     "e": "Dad says he can stir-fry ten different dishes. Only when Mom went away on business did we discover that every one of them has egg in it.",
      "q": "爸爸 炒 菜 总是 放 鸡蛋 。",
      "qe": "Dad always puts egg in his stir-fries.",
      "a": true
@@ -420,9 +420,9 @@
     },
     {
      "s": "妈妈 ， 我 寄 了 一 箱 桃 给 你们 ， 今天 下午 到 。 桃 放 不 久 ， 快 点儿 吃 ， 别 又 全 送 给 邻居 ！",
-     "e": "Mum, I've sent you a box of peaches, arriving this afternoon. Peaches don't keep, so eat them soon, and don't give them all to the neighbours again!",
+     "e": "Mom, I've sent you a box of peaches, arriving this afternoon. Peaches don't keep, so eat them soon, and don't give them all to the neighbors again!",
      "q": "妈妈 以前 把 东西 送 给 过 邻居 。",
-     "qe": "Mum has given things to the neighbours before.",
+     "qe": "Mom has given things to the neighbors before.",
      "a": true
     }
    ]
@@ -480,7 +480,7 @@
     },
     {
      "a": "昨天 的 足球 比赛 有 多少 观众 ？",
-     "ae": "How many spectators were there at the football match yesterday?",
+     "ae": "How many spectators were there at the soccer match yesterday?",
      "b": "人 很 少 ， 不足 一百 个 。",
      "be": "Very few, fewer than a hundred.",
      "x": [
@@ -530,15 +530,15 @@
      "a": "你 出差 的 时候 ， 谁 喂 小猫 ？",
      "ae": "Who feeds the kitten when you're away on business?",
      "b": "楼上 的 邻居 会 来 帮忙 。",
-     "be": "The neighbour upstairs comes to help.",
+     "be": "The neighbor upstairs comes to help.",
      "x": [
       "我 出差 的 时候 住 宾馆 。",
       "小猫 一 天 要 喂 三 次 。"
      ],
      "q": "Who feeds the kitten?",
      "o": [
-      "The neighbour upstairs",
-      "The neighbour downstairs",
+      "The neighbor upstairs",
+      "The neighbor downstairs",
       "A colleague upstairs"
      ]
     },
@@ -598,7 +598,7 @@
     },
     {
      "t": "朋友 请 你 周末 参加 聚会 ， 可是 你 那天 可能 要 加班 ， 你 说 ：",
-     "e": "A friend invites you to a get-together at the weekend, but you may have to work that day. You say:",
+     "e": "A friend invites you to a get-together on the weekend, but you may have to work that day. You say:",
      "o": [
       "我 尽量 去 ， 去 不 了 就 告诉 你 。",
       "我 尽量 不 去 ， 去 了 再 告诉 你 。"
@@ -612,9 +612,9 @@
    "notes": [
     {
      "s": "妈妈 每天 给 我 发 一 篇 关于 营养 的 文章 ， 今天 我 也 给 她 发 了 一 篇 ： 《 怎样 少 看 手机 》 。",
-     "e": "Mum sends me an article about nutrition every day. Today I sent her one too: \"How to Look at Your Phone Less\".",
+     "e": "Mom sends me an article about nutrition every day. Today I sent her one too: \"How to Look at Your Phone Less\".",
      "q": "妈妈 很 关心 孩子 吃 得 健康 不 健康 。",
-     "qe": "Mum cares about whether her child eats healthily.",
+     "qe": "Mom cares about whether her child eats healthily.",
      "a": true
     },
     {
@@ -661,14 +661,14 @@
     },
     {
      "a": "冰箱 里 的 酸奶 还 能 喝 吗 ？",
-     "ae": "Is the yoghurt in the fridge still all right?",
+     "ae": "Is the yogurt in the fridge still all right?",
      "b": "不 能 ， 都 过期 一 个 星期 了 。",
      "be": "No, it's a whole week out of date.",
      "x": [
       "不 能 ， 还 有 一 个 星期 才 过期 。",
       "冰箱 里 的 牛奶 是 昨天 买 的 。"
      ],
-     "q": "What is wrong with the yoghurt?",
+     "q": "What is wrong with the yogurt?",
      "o": [
       "A week out of date",
       "A day out of date",
@@ -693,7 +693,7 @@
     },
     {
      "a": "这 种 饼干 的 保质期 有 多 长 ？",
-     "ae": "How long do these biscuits keep?",
+     "ae": "How long do these cookies keep?",
      "b": "打开 以前 可以 放 半 年 。",
      "be": "They keep for six months before opening.",
      "x": [
@@ -793,7 +793,7 @@
       "没 事 ， 再 多 吃 几 口 就 好 了 ！"
      ],
      "oe": [
-      "It might be an allergy. Let's get you to hospital, quick!",
+      "It might be an allergy. Let's get you to the hospital, quick!",
       "It's nothing. A few more bites and you'll be fine!"
      ]
     },
@@ -832,7 +832,7 @@
     },
     {
      "s": "说明书 上 说 ， 这 种 药 一旦 过期 就 不 能 再 吃 ， 爷爷 却 觉得 扔 了 可惜 ， 最后 妈妈 等 他 睡觉 以后 把 药 扔 了 。",
-     "e": "The leaflet says that once this medicine is out of date you can't take it. Grandpa thought it was a waste to throw it away, so in the end Mum waited until he'd gone to bed and threw it out.",
+     "e": "The leaflet says that once this medicine is out of date you can't take it. Grandpa thought it was a waste to throw it away, so in the end Mom waited until he'd gone to bed and threw it out.",
      "q": "过期 的 药 最后 还是 被 扔 了 。",
      "qe": "The out-of-date medicine was thrown away in the end.",
      "a": true
@@ -988,7 +988,7 @@
    "says": [
     {
      "t": "你 要 请 五 个 朋友 星期六 晚上 去 饭店 吃饭 ， 你 给 饭店 打电话 说 ：",
-     "e": "You're taking five friends out to a restaurant on Saturday evening. You ring the restaurant and say:",
+     "e": "You're taking five friends out to a restaurant on Saturday evening. You call the restaurant and say:",
      "o": [
       "我 想 预订 星期六 晚上 的 座位 。",
       "我 想 预订 星期六 中午 的 盒饭 。"
@@ -1045,14 +1045,14 @@
     },
     {
      "s": "今天 带 爷爷 奶奶 去 吃 西餐 ， 奶奶 很 快 就 学会 了 用 刀 ， 爷爷 却 从 包 里 拿出 了 一 双 筷子 。",
-     "e": "Took Grandma and Grandpa for Western food today. Grandma soon learnt to use a knife, but Grandpa took a pair of chopsticks out of his bag.",
+     "e": "Took Grandma and Grandpa for Western food today. Grandma soon learned to use a knife, but Grandpa took a pair of chopsticks out of his bag.",
      "q": "爷爷 自己 带 了 筷子 。",
      "qe": "Grandpa brought his own chopsticks.",
      "a": true
     },
     {
      "s": "哥哥 放弃 了 银行 的 工作 ， 去 做 餐饮 ， 开始 没 什么 客人 ， 现在 想 吃 他 做 的 面 得 排队 。",
-     "e": "My brother gave up his job at the bank to go into catering. At first he had hardly any customers. Now you have to queue to eat his noodles.",
+     "e": "My brother gave up his job at the bank to go into catering. At first he had hardly any customers. Now you have to wait in line to eat his noodles.",
      "q": "哥哥 的 生意 现在 很 不错 。",
      "qe": "The brother's business is doing well now.",
      "a": true
@@ -1183,7 +1183,7 @@
     },
     {
      "a": "这 种 茶 你 品 出 什么 味道 了 ？",
-     "ae": "What flavour do you notice when you sip this tea?",
+     "ae": "What flavor do you notice when you sip this tea?",
      "b": "有点儿 像 花 的 香味 。",
      "be": "It's a bit like the scent of flowers.",
      "x": [
@@ -1225,7 +1225,7 @@
     },
     {
      "t": "商场 里 有 一 种 新 牙刷 ， 服务员 说 可以 先 拿 回家 用 一 个 星期 ， 你 说 ：",
-     "e": "There's a new toothbrush at the shopping centre. The assistant says you can take one home and use it for a week first. You say:",
+     "e": "There's a new toothbrush at the shopping center. The assistant says you can take one home and use it for a week first. You say:",
      "o": [
       "太 好 了 ， 试用 要 付 钱 吗 ？",
       "太 好 了 ， 这 个 牙刷 我 用 了 一 年 。"
@@ -1251,7 +1251,7 @@
    "notes": [
     {
      "s": "搬家 以后 的 第一 个 晚上 ， 十几 个 朋友 来 吃 火锅 ， 小小 的 客厅 里 充满 了 笑声 ， 我 一点儿 也 不 想家 了 。",
-     "e": "On my first night after moving, a dozen or so friends came round for hotpot. The little living room was full of laughter, and I didn't feel homesick at all.",
+     "e": "On my first night after moving, a dozen or so friends came around for hotpot. The little living room was full of laughter, and I didn't feel homesick at all.",
      "q": "那天 晚上 家 里 只有 作者 一 个 人 。",
      "qe": "The writer was alone at home that evening.",
      "a": false
@@ -1272,9 +1272,9 @@
     },
     {
      "s": "妈妈 来 看 我 ， 我 带 她 吃 了 三 天 城 里 的 美味 ， 她 最后 说 ： “ 还是 回家 吃 我 做 的 面条儿 吧 。 ”",
-     "e": "Mum came to see me, and for three days I took her to eat all the delicious things in town. In the end she said, \"Let's just go home and have my noodles.\"",
+     "e": "Mom came to see me, and for three days I took her to eat all the delicious things in town. In the end she said, \"Let's just go home and have my noodles.\"",
      "q": "妈妈 更 喜欢 自己 做 的 面条儿 。",
-     "qe": "Mum prefers the noodles she makes herself.",
+     "qe": "Mom prefers the noodles she makes herself.",
      "a": true
     }
    ]

@@ -97,8 +97,8 @@ const SHELF = [
   ['family', 'Family and weddings', 'Who everyone is, and what to say to them.', B, '姥姥 姥爷 外公 外婆 亲人 新娘 新郎 婚礼 夫妇 老公 老婆 子女 周年 恋爱 离婚'],
   ['feel', 'How you really feel', 'Beyond happy and sad.', T, '情绪 痛苦 幸运 糟糕 敏感 真诚 善良 心态 乐趣 同情 不幸 热爱 傻 公平 丑'],
   ['weather', 'Weather and the outdoors', 'Rain, fog, mountains and wide skies.', B, '暴雨 雾 湿 温暖 天空 傍晚 户外 沙漠 湖 山区 树木 石头 昆虫 土地 雨水'],
-  ['home', 'Finding a flat', 'Rooms, furniture and the people who rent them to you.', S, '公寓 卧室 阳台 租金 中介 物业 面积 住房 柜子 书架 家电 台灯 床单 车库 家务'],
-  ['film', 'Films, music and shows', 'Say what you watched and what you thought.', S, '影片 纪录片 导演 歌曲 歌词 舞蹈 剧场 摄影 拍摄 直播 娱乐 媒体 画面 明星 经典'],
+  ['home', 'Finding an apartment', 'Rooms, furniture and the people who rent them to you.', S, '公寓 卧室 阳台 租金 中介 物业 面积 住房 柜子 书架 家电 台灯 床单 车库 家务'],
+  ['film', 'Movies, music and shows', 'Say what you watched and what you thought.', S, '影片 纪录片 导演 歌曲 歌词 舞蹈 剧场 摄影 拍摄 直播 娱乐 媒体 画面 明星 经典'],
   ['study', 'University life', 'Lectures, papers and one late thesis.', B, '宿舍 论文 讲座 学年 学科 教材 证书 试卷 学历 实验室 书房 学术 初级 文学 评价'],
   ['sport', 'Winning and losing', 'Teams, training and the final.', T, '对手 冠军 决赛 团队 体力 训练 肌肉 武术 选手 跑道 伤 用力 腰 跳远 减肥']
 ];

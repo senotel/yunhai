@@ -34,7 +34,7 @@ export const COURSES = [
     S('HSK 5', 'Live and work in Chinese', 3600, [], { live: true }),
     S('HSK 6', 'Argue, explain, persuade', 5400, ['A changing society', 'Money', 'Science', 'The arts', 'History', 'The mind', 'The planet', 'Law', 'Style', 'Make a case']),
     S('HSK 7–9', 'Study at the highest level', 11000, ['Academic reading', 'Formal writing', 'Policy', 'Literature', 'Classical echoes', 'Speeches', 'Research', 'Translation', 'Ideas', 'Mastery']),
-    S('Beyond', 'Read anything', 20000, ['Novels', 'Newspapers', 'Film', 'Specialist fields'], { extra: true })] },
+    S('Beyond', 'Read anything', 20000, ['Novels', 'Newspapers', 'Movies', 'Specialist fields'], { extra: true })] },
   { id: 'rush', name: 'Summit Intensive', for: 'Every HSK level, faster', from: 'Zero', to: 'HSK 9', words: '11,000', time: 'About 1 year', how: 'Test first. Learn only what you missed. Review twice a day.', shape: 'test', stages: [
     S('Base camp', 'HSK 1 to 3', 1000, ['Sounds in a week', 'The first 300', 'The first 1,000', 'Mock exam']),
     S('Camp one', 'HSK 4', 2000, ['Core words', 'Long listening', 'Fast reading', 'Mock exam']),
@@ -43,10 +43,10 @@ export const COURSES = [
     S('The top', 'HSK 7 to 9', 11000, ['Academic words', 'Translation', 'Speaking exam', 'Final mock exams'])] },
   { id: 'horizon', name: 'Horizon', for: 'Everyday fluency', from: 'Zero', to: 'Fluent', words: '20,000–30,000', time: 'Several years', how: 'Real conversations first. HSK words come along the way.', shape: 'talk', stages: [
     S('First words', 'Start a conversation', 500, ['Meet someone', 'Small talk', 'Food', 'Getting around', 'Plans', 'Messages']),
-    S('Daily life', 'Get by without English', 2000, ['Neighbours', 'Shops and services', 'Work talk', 'Health', 'Phone calls', 'Weekends']),
-    S('Real talk', 'Follow friends at full speed', 6000, ['Gossip', 'Feelings', 'Jokes', 'Disagreeing', 'Slang', 'Series and films']),
+    S('Daily life', 'Get by without English', 2000, ['Neighbors', 'Shops and services', 'Work talk', 'Health', 'Phone calls', 'Weekends']),
+    S('Real talk', 'Follow friends at full speed', 6000, ['Gossip', 'Feelings', 'Jokes', 'Disagreeing', 'Slang', 'Series and movies']),
     S('Your own voice', 'Say exactly what you mean', 12000, ['Stories', 'Opinions', 'Tact', 'Culture', 'Accents', 'Books']),
-    S('At home', 'Live in Chinese', 25000, ['Humour', 'Literature', 'History', 'Ideas', 'Your field', 'Anything'])] },
+    S('At home', 'Live in Chinese', 25000, ['Humor', 'Literature', 'History', 'Ideas', 'Your field', 'Anything'])] },
   { id: 'way', name: 'Wayfinder', for: 'Travel', from: 'Zero', to: 'Travel on your own', words: '4,000', time: '5–12 months', how: 'One place at a time. No grammar lectures.', shape: 'place', stages: [
     S('Before you go', 'Say the essentials', 300, ['Hello and thank you', 'Numbers', 'Yes, no, please', 'I don’t understand']),
     S('Arrive', 'Get to your room', 900, ['Airport', 'Taxi', 'Hotel', 'Phone and money']),

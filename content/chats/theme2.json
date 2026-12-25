@@ -6,7 +6,7 @@
    "chats": [
     {
      "a": "这 套 公寓 一 个 月 租金 多少 ？",
-     "ae": "How much is the monthly rent on this flat?",
+     "ae": "How much is the monthly rent on this apartment?",
      "b": "每 个 月 四千 ， 您 要是 租 一 年 ， 可以 便宜 点儿 。",
      "be": "Four thousand a month. If you take it for a year, it can be a bit cheaper.",
      "x": [
@@ -25,14 +25,14 @@
      "a": "窗台 上 那些 花 真 漂亮 ， 是 你 的 吗 ？",
      "ae": "Those flowers on the windowsill are lovely. Are they yours?",
      "b": "不 是 ， 是 邻居 的 ， 我 替 她 照顾 几 天 。",
-     "be": "No, they're my neighbour's. I'm looking after them for a few days.",
+     "be": "No, they're my neighbor's. I'm looking after them for a few days.",
      "x": [
       "是 啊 ， 花店 就 在 我 家 楼下 。",
       "我 最 喜欢 的 花 是 白色 的 。"
      ],
      "q": "Whose flowers are they?",
      "o": [
-      "A neighbour's",
+      "A neighbor's",
       "The speaker's",
       "The landlord's"
      ],
@@ -40,7 +40,7 @@
     },
     {
      "a": "我 怕 被 骗 ， 找 房子 一定 要 找 中介 吗 ？",
-     "ae": "I'm afraid of being cheated. Do you have to use an agent to find a flat?",
+     "ae": "I'm afraid of being cheated. Do you have to use an agent to find an apartment?",
      "b": "除非 有 朋友 帮忙 ， 否则 很 难 找到 。",
      "be": "Unless a friend helps you, it's hard to find one.",
      "x": [
@@ -227,7 +227,7 @@
      "s": "今天 看 的 这 套 公寓 又 安静 又 舒适 ， 离 公司 也 近 。 中介 劝 我 马上 租 ， 可是 租金 太 高 ， 我 得 再 想想 。",
      "e": "The flat I saw today is quiet and comfortable, and it's near work too. The agent urged me to take it straight away, but the rent is too high, so I need to think about it.",
      "q": "作者 已经 决定 租 这 套 公寓 了 。",
-     "qe": "The writer has already decided to rent this flat.",
+     "qe": "The writer has already decided to rent this apartment.",
      "a": false
     },
     {
@@ -246,15 +246,15 @@
      "a": "你 下楼 做 什么 ？",
      "ae": "What are you going downstairs for?",
      "b": "我 去 取 一 个 包裹 。",
-     "be": "I'm going to collect a parcel.",
+     "be": "I'm going to collect a package.",
      "x": [
       "包裹 里 全 是 吃 的 。",
       "我 昨天 给 妈妈 寄 了 包裹 。"
      ],
      "q": "Why is the speaker going downstairs?",
      "o": [
-      "To collect a parcel",
-      "To post a parcel",
+      "To collect a package",
+      "To post a package",
       "To buy some food"
      ],
      "h": 0
@@ -278,7 +278,7 @@
     },
     {
      "a": "你 的 包裹 怎么 还 没 拆 ？",
-     "ae": "Why haven't you opened your parcel yet?",
+     "ae": "Why haven't you opened your package yet?",
      "b": "我 找 不 到 剪刀 了 。",
      "be": "I can't find the scissors.",
      "x": [
@@ -399,16 +399,16 @@
      "a": "刚才 是 谁 按 铃 ？",
      "ae": "Who rang the bell just now?",
      "b": "是 邻居 ， 他 来 还 剪刀 。",
-     "be": "The neighbour. He came to return the scissors.",
+     "be": "The neighbor. He came to return the scissors.",
      "x": [
       "上课 铃 已经 响 了 。",
       "我 按 了 三 次 铃 。"
      ],
-     "q": "Why did the neighbour come?",
+     "q": "Why did the neighbor come?",
      "o": [
       "To return the scissors",
       "To borrow the scissors",
-      "To bring a parcel"
+      "To bring a package"
      ],
      "h": 1
     },
@@ -442,7 +442,7 @@
      "o": [
       "Visiting friends",
       "Visiting relatives",
-      "The speaker's flatmate"
+      "The speaker's roommate"
      ],
      "h": 1
     },
@@ -473,7 +473,7 @@
       "怎么 堆 得 到处 都 是 ？ 快 收拾 ！"
      ],
      "oe": [
-      "It's so tidy! Even better than when Mum does it!",
+      "It's so tidy! Even better than when Mom does it!",
       "Why is everything piled up all over the place? Tidy up, now!"
      ]
     },
@@ -517,9 +517,9 @@
    "notes": [
     {
      "s": "妈妈 的 柜子 里 挂 满 了 衣服 ， 可是 每 次 出门 以前 ， 她 都 说 自己 没有 衣服 穿 。",
-     "e": "Mum's wardrobe is full of clothes, yet every time before going out she says she has nothing to wear.",
+     "e": "Mom's wardrobe is full of clothes, yet every time before going out she says she has nothing to wear.",
      "q": "妈妈 的 衣服 其实 不 少 。",
-     "qe": "Mum actually has quite a lot of clothes.",
+     "qe": "Mom actually has quite a lot of clothes.",
      "a": true
     },
     {
@@ -538,7 +538,7 @@
     },
     {
      "s": "半夜 厨房 里 有 声音 ， 我 拿 着 拖鞋 走 过去 ， 打开 灯 一 看 ， 原来 是 爸爸 在 吃 饼干 。",
-     "e": "In the middle of the night there was a noise in the kitchen. I went over holding a slipper and turned on the light, and it was Dad eating biscuits.",
+     "e": "In the middle of the night there was a noise in the kitchen. I went over holding a slipper and turned on the light, and it was Dad eating cookies.",
      "q": "爸爸 晚上 起来 吃 东西 了 。",
      "qe": "Dad got up in the night to eat something.",
      "a": true
@@ -586,15 +586,15 @@
      "a": "楼上 怎么 天天 都 这么 响 ？",
      "ae": "Why is it so noisy upstairs every day?",
      "b": "他们 家 正在 装修 房子 。",
-     "be": "They're doing up their flat.",
+     "be": "They're doing up their apartment.",
      "x": [
       "他们 家 去年 就 装修 完 了 。",
       "楼上 的 房子 比 我们 家 大 。"
      ],
      "q": "What are the people upstairs doing?",
      "o": [
-      "Doing up their flat",
-      "Moving out of their flat",
+      "Doing up their apartment",
+      "Moving out of their apartment",
       "Holding parties"
      ],
      "h": 0
@@ -611,7 +611,7 @@
      "q": "Who will install the air conditioner?",
      "o": [
       "A workman",
-      "A neighbour",
+      "A neighbor",
       "The speaker"
      ],
      "h": 0
@@ -747,21 +747,21 @@
      "q": "Who will the speaker ring?",
      "o": [
       "Property management",
-      "The upstairs neighbour",
+      "The upstairs neighbor",
       "A repair shop"
      ],
      "h": 1
     },
     {
      "a": "他 今天 又 把 伞 忘 在 地铁 上 了 。",
-     "ae": "He left his umbrella on the underground again today.",
+     "ae": "He left his umbrella on the subway again today.",
      "b": "他 早晚 会 把 自己 也 丢 了 。",
      "be": "Sooner or later he'll lose himself as well.",
      "x": [
       "他 早晚 都 坐 地铁 上班 。",
       "他 从来 没 丢 过 东西 。"
      ],
-     "q": "What did he leave on the underground?",
+     "q": "What did he leave on the subway?",
      "o": [
       "His umbrella",
       "His phone",
@@ -802,7 +802,7 @@
     },
     {
      "t": "你 想 修 自行车 ， 可是 家 里 什么 都 没有 ， 你 去 问 邻居 ：",
-     "e": "You want to fix your bike but have nothing at home to do it with. You go and ask your neighbour:",
+     "e": "You want to fix your bike but have nothing at home to do it with. You go and ask your neighbor:",
      "o": [
       "您 能 借 我 一些 修 车 的 工具 吗 ？",
       "您 能 借 我 一 辆 自行车 吗 ？"
@@ -826,7 +826,7 @@
     },
     {
      "t": "你 家 的 洗衣机 坏 了 ， 你 给 商店 打电话 ， 对方 问 你 需要 什么 帮助 ， 你 说 ：",
-     "e": "Your washing machine has broken down. You ring the shop, and they ask how they can help. You say:",
+     "e": "Your washing machine has broken down. You call the shop, and they ask how they can help. You say:",
      "o": [
       "你们 可以 上门 维修 吗 ？",
       "你们 可以 上门 安装 吗 ？"
@@ -840,7 +840,7 @@
    "notes": [
     {
      "s": "儿子 在 墙 上 贴 满 了 球星 的 照片 ， 我 说 太 乱 了 ， 他 说 等 他 有名 了 ， 就 贴 自己 的 。",
-     "e": "My son has covered the wall with photos of football stars. I said it was a mess. He said that when he's famous he'll put up his own.",
+     "e": "My son has covered the wall with photos of soccer stars. I said it was a mess. He said that when he's famous he'll put up his own.",
      "q": "儿子 希望 自己 将来 有名 。",
      "qe": "The son hopes to be famous one day.",
      "a": true
@@ -854,9 +854,9 @@
     },
     {
      "s": "妈妈 出门 以前 总 要 检查 家 里 的 电器 ， 今天 她 检查 了 三 遍 ， 到 了 机场 才 发现 没 带 护照 。",
-     "e": "Mum always checks the electrical appliances before going out. Today she checked them three times, and only at the airport did she find she hadn't brought her passport.",
+     "e": "Mom always checks the electrical appliances before going out. Today she checked them three times, and only at the airport did she find she hadn't brought her passport.",
      "q": "妈妈 忘 了 带 重要 的 东西 。",
-     "qe": "Mum forgot to bring something important.",
+     "qe": "Mom forgot to bring something important.",
      "a": true
     },
     {
@@ -1113,7 +1113,7 @@
    "says": [
     {
      "t": "你 跟 朋友 到 了 电影院 门口 ， 突然 想 起来 票 没 带 ， 你 说 ：",
-     "e": "You and a friend have reached the cinema door when you suddenly remember you didn't bring the tickets. You say:",
+     "e": "You and a friend have reached the movie theater door when you suddenly remember you didn't bring the tickets. You say:",
      "o": [
       "糟糕 ， 票 还 在 我 桌子 上 呢 ！",
       "太 好 了 ， 票 就 在 我 包 里 ！"
@@ -1163,14 +1163,14 @@
    "notes": [
     {
      "s": "这 家 商场 的 家电 周末 打折 ， 我 本来 只 想 买 洗衣机 ， 最后 连 冰箱 和 电视 也 买 了 。",
-     "e": "This shopping centre had household appliances on sale at the weekend. I only meant to buy a washing machine, but ended up with a fridge and a television too.",
+     "e": "This shopping center had household appliances on sale on the weekend. I only meant to buy a washing machine, but ended up with a fridge and a television too.",
      "q": "作者 买 的 比 计划 的 多 。",
      "qe": "The writer bought more than planned.",
      "a": true
     },
     {
      "s": "爸爸 第一 次 做 鱼 ， 锅 里 的 鱼 都 烧 黑 了 ， 妈妈 还是 笑 着 吃 完 了 ， 就是 喝 了 五 杯 水 。",
-     "e": "Dad cooked fish for the first time and burnt it black in the pan. Mum still ate it all with a smile, though she did drink five glasses of water.",
+     "e": "Dad cooked fish for the first time and burnt it black in the pan. Mom still ate it all with a smile, though she did drink five glasses of water.",
      "q": "爸爸 做 的 鱼 很 成功 。",
      "qe": "Dad's fish was a success.",
      "a": false
@@ -1485,7 +1485,7 @@
     },
     {
      "a": "你 周末 一般 怎么 休闲 ？",
-     "ae": "How do you usually relax at weekends?",
+     "ae": "How do you usually relax on weekends?",
      "b": "在 家 躺 着 ， 连 日用品 都 在 网 上 买 。",
      "be": "I lie down at home. I even buy my everyday things online.",
      "x": [
@@ -1669,14 +1669,14 @@
     },
     {
      "t": "同事 问 你 周末 有 什么 休闲 活动 ， 你 最 喜欢 在 家 听 音乐 ， 你 说 ：",
-     "e": "A colleague asks what you do to relax at weekends. What you like best is listening to music at home. You say:",
+     "e": "A colleague asks what you do to relax on weekends. What you like best is listening to music at home. You say:",
      "o": [
       "我 一般 躺 在 沙发 上 听 歌 。",
       "我 周末 一般 都 在 公司 加班 。"
      ],
      "oe": [
       "I usually lie on the sofa and listen to songs.",
-      "I usually work overtime at the office at weekends."
+      "I usually work overtime at the office on weekends."
      ]
     },
     {
@@ -1693,7 +1693,7 @@
     },
     {
      "t": "你 要 去 外地 参加 会议 ， 不 知道 晚上 住 哪儿 ， 你 打电话 问 工作 人员 ：",
-     "e": "You're going to another city for a conference and don't know where you'll be staying. You ring the staff and ask:",
+     "e": "You're going to another city for a conference and don't know where you'll be staying. You call the staff and ask:",
      "o": [
       "请问 你们 安排 住宿 吗 ？",
       "请问 您 需要 我 安排 住宿 吗 ？"
@@ -1707,9 +1707,9 @@
    "notes": [
     {
      "s": "傍晚 楼下 最 热闹 ， 孩子 踢球 ， 大人 聊天儿 ， 爷爷 拿 着 扇子 坐 在 旁边 ， 说 是 看 球 ， 其实 睡 着 了 。",
-     "e": "Early evening is the liveliest time downstairs. Children play football, grown-ups chat, and Grandpa sits to one side with his fan. He says he's watching the game, but really he's asleep.",
+     "e": "Early evening is the liveliest time downstairs. Children play soccer, grown-ups chat, and Grandpa sits to one side with his fan. He says he's watching the game, but really he's asleep.",
      "q": "爷爷 一直 在 认真 看 孩子 踢球 。",
-     "qe": "Grandpa has been watching the children's football carefully.",
+     "qe": "Grandpa has been watching the children's soccer carefully.",
      "a": false
     },
     {

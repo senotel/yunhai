@@ -37,7 +37,7 @@
        "k": "涨",
        "g": "to rise, go up",
        "s": "油价 又 涨 了 ， 我 打算 坐 地铁 上班 。",
-       "e": "Petrol has gone up again, so I'm planning to take the metro to work.",
+       "e": "Gas has gone up again, so I'm planning to take the metro to work.",
        "x": [
         "跑",
         "胖"
@@ -97,7 +97,7 @@
        "k": "省2",
        "g": "to save, be economical with",
        "s": "自己 做饭 比 叫 外卖 省 钱 ， 也 更 健康 。",
-       "e": "Cooking for yourself saves money compared with ordering takeaway, and it's healthier too.",
+       "e": "Cooking for yourself saves money compared with ordering takeout, and it's healthier too.",
        "x": [
         "借",
         "涨"
@@ -492,7 +492,7 @@
       "ex": [
        {
         "s": "她 一 到 家 便 给 妈妈 打 了 电话 。",
-        "e": "She called her mum as soon as she got home."
+        "e": "She called her mom as soon as she got home."
        },
        {
         "s": "天 一 亮 ， 他们 便 出发 了 。",
@@ -872,7 +872,7 @@
        "k": "牛仔裤",
        "g": "jeans",
        "s": "周末 他 总是 穿 一 条 旧 牛仔裤 和 一 双 运动鞋 。",
-       "e": "At weekends he always wears a pair of old jeans and trainers.",
+       "e": "On weekends he always wears a pair of old jeans and trainers.",
        "x": [
         "帽子",
         "手表"
@@ -892,7 +892,7 @@
        "k": "灰色",
        "g": "gray",
        "s": "他 今天 穿 了 一 件 灰色 的 大衣 。",
-       "e": "He's wearing a grey coat today.",
+       "e": "He's wearing a gray coat today.",
        "x": [
         "晴天",
         "围巾"
@@ -930,7 +930,7 @@
         "咸"
        ],
        "s2": "我 想 买 一 条 黑 的 裤子 。",
-       "e2": "I want to buy a pair of black trousers."
+       "e2": "I want to buy a pair of black pants."
       },
       {
        "k": "红",
@@ -1082,7 +1082,7 @@
        "k": "团",
        "g": "group (organized for a purpose); lump, ball",
        "s": "我们 是 跟 团 去 旅行 的 。",
-       "e": "We went travelling with a tour group.",
+       "e": "We went traveling with a tour group.",
        "x": [
         "灯",
         "税"
@@ -1135,7 +1135,7 @@
      ],
      "grammar": {
       "p": "白 + verb",
-      "n": "As an adverb, 白 before a verb means either \"in vain, with no result\" (白等, 白跑一趟) or \"without paying\" (白吃, 白送). Context decides which. It has nothing to do with the colour white here.",
+      "n": "As an adverb, 白 before a verb means either \"in vain, with no result\" (白等, 白跑一趟) or \"without paying\" (白吃, 白送). Context decides which. It has nothing to do with the color white here.",
       "ex": [
        {
         "s": "你 怎么 不 早 说 ？ 我 白 等 了 两 个 小时 。",
@@ -1228,7 +1228,7 @@
        "k": "束",
        "g": "bunch, bouquet (measure word)",
        "s": "妈妈 生日 那天 ， 我 送 了 她 一 束 鲜花 。",
-       "e": "On Mum's birthday I gave her a bunch of fresh flowers.",
+       "e": "On Mom's birthday I gave her a bunch of fresh flowers.",
        "x": [
         "匹",
         "群"
@@ -1312,7 +1312,7 @@
        "k": "群",
        "g": "group, crowd, herd (measure word)",
        "s": "一 群 孩子 正在 公园 里 踢 足球 。",
-       "e": "A group of children are playing football in the park.",
+       "e": "A group of children are playing soccer in the park.",
        "x": [
         "匹",
         "束"
@@ -1409,7 +1409,7 @@
        "k": "品牌",
        "g": "brand",
        "s": "这个 运动鞋 品牌 在 年轻人 中间 很 流行 。",
-       "e": "This brand of trainers is very popular among young people.",
+       "e": "This brand of sneakers is very popular among young people.",
        "x": [
         "重量",
         "成本"
@@ -1473,7 +1473,7 @@
        "k": "差别",
        "g": "difference",
        "s": "这 两 件 衣服 除了 颜色 ， 没有 什么 差别 。",
-       "e": "Apart from the colour, there's no real difference between these two pieces of clothing.",
+       "e": "Apart from the color, there's no real difference between these two pieces of clothing.",
        "x": [
         "利润",
         "脾气"
@@ -1794,7 +1794,7 @@
        "k": "销售",
        "g": "to sell, market",
        "s": "这 家 公司 主要 销售 电脑 和 手机 。",
-       "e": "This company mainly sells computers and mobile phones.",
+       "e": "This company mainly sells computers and cell phones.",
        "x": [
         "计算",
         "邀请"
@@ -1896,13 +1896,13 @@
        "k": "大型",
        "g": "large-scale, large",
        "s": "城市 北边 新 开 了 一 家 大型 商场 ， 里面 什么 都 有 。",
-       "e": "A large shopping centre has opened in the north of the city; it has everything.",
+       "e": "A large shopping center has opened in the north of the city; it has everything.",
        "x": [
         "准时",
         "小心"
        ],
        "s2": "这 家 大型 商场 有 好 几 层 。",
-       "e2": "This large shopping centre has several floors."
+       "e2": "This large shopping center has several floors."
       },
       {
        "k": "商业",
@@ -2015,7 +2015,7 @@
       {
        "w": "王大爷",
        "s": "据说 他 的 公司 开 了 好 几 家 大型 商场 。",
-       "e": "I hear his company has opened several large shopping centres."
+       "e": "I hear his company has opened several large shopping centers."
       },
       {
        "w": "陈浩",
@@ -2133,7 +2133,7 @@
        "k": "赔",
        "g": "to compensate, pay for damage; to lose money",
        "s": "我 不 小心 打 破 了 邻居 的 花瓶 ， 得 赔 一 个 。",
-       "e": "I accidentally broke my neighbour's vase and have to replace it.",
+       "e": "I accidentally broke my neighbor's vase and have to replace it.",
        "x": [
         "猜",
         "涨"
@@ -2437,7 +2437,7 @@
      },
      {
       "s": "姥姥 给 他 倒 了 一 杯 茶 ： “ 这里 的 客人 ， 有 我 的 老 朋友 ， 也 有 邻居 的 孩子 。 他们 ， 你 也 能 买 走 吗 ？ ”",
-      "e": "Grandma poured him a cup of tea. \"Some of the customers here are my old friends, and some are the neighbours' children. Can you buy them too?\""
+      "e": "Grandma poured him a cup of tea. \"Some of the customers here are my old friends, and some are the neighbors' children. Can you buy them too?\""
      },
      {
       "s": "赵总 没 生气 ， 反而 笑 了 ： “ 这 才 是 你们 最 大 的 优势 。 买卖 不 成 ， 我们 还 可以 做 朋友 。 ”",

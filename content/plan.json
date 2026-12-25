@@ -10,7 +10,7 @@
   "chapters": 96,
   "stops_per_chapter": 18,
   "minutes": 5068,
-  "order": "by real situations; the official list is alphabetical and no official level 5 textbook was published by 17 December 2026 (docs/course-research.md, section 6). Each word carries its official number so the course can be compared with a textbook order later.",
+  "order": "by real situations; the official list is alphabetical and no official level 5 textbook was published by December 17, 2026 (docs/course-research.md, section 6). Each word carries its official number so the course can be compared with a textbook order later.",
   "head_start": {
    "known": 2000,
    "total": 3600,
@@ -261,7 +261,7 @@
    "Never offer a synonym of the answer as a spare tile.",
    "Pinyin fades word by word as now; it is never part of a question.",
    "No two items of one kind in a row; first answer within ten seconds.",
-   "Photographs only, free licence, source recorded; no faces as characters; no emoji.",
+   "Photographs only, free license, source recorded; no faces as characters; no emoji.",
    "Plain short English; no exclamation marks in the app's own voice."
   ]
  },
@@ -294,7 +294,7 @@
    "name": "New words",
    "minutes": 3,
    "items": "14 to 17",
-   "purpose": "Meet 4 or 5 words: shape, sound and the meaning they have in this situation. Recognise each one at once.",
+   "purpose": "Meet 4 or 5 words: shape, sound and the meaning they have in this situation. Recognize each one at once.",
    "mix": [
     {
      "item": "lead line that answers the last hook (first stop of the chapter only)",
@@ -402,7 +402,7 @@
    ],
    "handwriting": "4 characters",
    "hook": "Its four characters return by hand in the next chapter's first pit stop.",
-   "reference-app": "Yunhai's own; the owner's favourite. the reference app has a separate character course."
+   "reference-app": "Yunhai's own; the owner's favorite. the reference app has a separate character course."
   },
   "sentences": {
    "name": "Sentences",
@@ -769,7 +769,7 @@
    "age": 68,
    "sex": "m",
    "job": "retired bus driver, the hutong's 'living map', the teahouse's unpaid cook",
-   "manner": "Beijing colour (light erhua), teasing, loud, unhurried",
+   "manner": "Beijing color (light erhua), teasing, loud, unhurried",
    "role": "comic relief and local knowledge; most units"
   },
   {
@@ -836,7 +836,7 @@
    "en": "People close to you",
    "zh": "身边的人",
    "was": "Family and relationships",
-   "goal": "Talk about family, friends and partners: greeting, quarrelling, comforting and thanking.",
+   "goal": "Talk about family, friends and partners: greeting, quarreling, comforting and thanking.",
    "story": "Xiaoyu comes home to her grandmother's teahouse for a wedding, and does not take the train back.",
    "chapters": [
     "t1u1",
@@ -945,7 +945,7 @@
    "zh": "钱和买东西",
    "was": "Money and shopping",
    "goal": "Handle prices, sales, quality, figures and a deal.",
-   "story": "The rent goes up, a sale loses money, and a man in a grey suit wants to buy the teahouse.",
+   "story": "The rent goes up, a sale loses money, and a man in a gray suit wants to buy the teahouse.",
    "chapters": [
     "t7u1",
     "t7u2",
@@ -980,7 +980,7 @@
    "en": "Business and industry",
    "zh": "生意和产业",
    "was": "Industry and the economy",
-   "goal": "Follow business news and say how things are made, grown and organised.",
+   "goal": "Follow business news and say how things are made, grown and organized.",
    "story": "Looking for better tea, they meet a grower called Zhou Lan.",
    "chapters": [
     "t9u1",
@@ -1071,7 +1071,7 @@
    "zh": "社会和法律",
    "was": "Society and law",
    "goal": "Talk about rules, rights, policy and speaking up.",
-   "story": "The hutong may be redeveloped. The neighbours have to agree on what to say.",
+   "story": "The hutong may be redeveloped. The neighbors have to agree on what to say.",
    "chapters": [
     "t14u1",
     "t14u2",
@@ -1408,7 +1408,7 @@
    "story": {
     "title": "Back in the Hutong",
     "zh": "回到胡同",
-    "hook": "Someone shouts congratulations from the door. Xiaoyu turns round: it is him. Who?"
+    "hook": "Someone shouts congratulations from the door. Xiaoyu turns around: it is him. Who?"
    },
    "moved_words": 6,
    "brings_back": {
@@ -1435,7 +1435,7 @@
     "zh": "您贵姓？"
    },
    "goal": "Address older people and strangers politely, ask someone's name and ask around for information.",
-   "situation": "Meeting neighbours and wedding guests you do not know and working out what to call them.",
+   "situation": "Meeting neighbors and wedding guests you do not know and working out what to call them.",
    "new_words": 19,
    "grammar": [
     {
@@ -1709,7 +1709,7 @@
     }
    ],
    "story": {
-    "title": "What the Neighbour Said",
+    "title": "What the Neighbor Said",
     "zh": "邻居的话",
     "hook": "Grandma says: tonight I have something to tell you."
    },
@@ -1980,7 +1980,7 @@
       "photo": 8560383,
       "zh": "他们俩在桌子两边吵了起来。",
       "en": "The two of them have started arguing on either side of the table.",
-      "hint": "The two start quarrelling across the table"
+      "hint": "The two start quarreling across the table"
      },
      {
       "photo": 4920853,
@@ -2756,19 +2756,19 @@
    "id": "t1u6",
    "unit": 1,
    "n": 6,
-   "en": "Praise, trust and ask a favour",
+   "en": "Praise, trust and ask a favor",
    "zh": "称赞别人，请人帮忙",
    "was": {
     "en": "Partners and Surprises",
     "zh": "伙伴和惊喜"
    },
-   "goal": "Praise someone sincerely, say you trust them, ask a favour and say you did something in person.",
+   "goal": "Praise someone sincerely, say you trust them, ask a favor and say you did something in person.",
    "situation": "Thanking a partner who helped you, and asking for one more thing.",
    "new_words": 15,
    "grammar": [
     {
      "pattern": "以……为……",
-     "note": "\"To take ... as ...; with ... as ...\". A formal pattern, common in writing: 以 A 为 B means A is treated as the centre, goal, standard or basis."
+     "note": "\"To take ... as ...; with ... as ...\". A formal pattern, common in writing: 以 A 为 B means A is treated as the center, goal, standard or basis."
     },
     {
      "pattern": "替 + person + feeling / action",
@@ -3101,7 +3101,7 @@
     "zh": "找房子"
    },
    "goal": "Ask about rent, deposit and rooms, and say whether a place feels wide, narrow or comfortable.",
-   "situation": "Viewing a flat with an agent.",
+   "situation": "Viewing an apartment with an agent.",
    "new_words": 21,
    "grammar": [
     {
@@ -3362,7 +3362,7 @@
    ],
    "role_play": [
     {
-     "en": "Renting a Flat",
+     "en": "Renting an Apartment",
      "zh": "租房子",
      "speakers": [
       "中介",
@@ -3731,7 +3731,7 @@
     ]
    },
    "teacher_talks": [
-    "拆 a parcel, 拆 a house",
+    "拆 a package, 拆 a house",
     "Thin person, thin duvet: same word?",
     "Why do Chinese people “boil” the night?"
    ],
@@ -4236,7 +4236,7 @@
     "en": "Kitchen Disasters",
     "zh": "厨房里的麻烦"
    },
-   "goal": "Say what fell, broke, spilt or burnt, and warn someone before it happens again.",
+   "goal": "Say what fell, broke, spilled or burnt, and warn someone before it happens again.",
    "situation": "Something has just gone wrong in the kitchen and you have to explain.",
    "new_words": 18,
    "grammar": [
@@ -4614,7 +4614,7 @@
     "zh": "家务和宠物"
    },
    "goal": "Divide the housework, talk about everyday things you use up, and say where the cat is hiding.",
-   "situation": "Flatmates splitting chores; a pet that will not come out.",
+   "situation": "Roommates splitting chores; a pet that will not come out.",
    "new_words": 19,
    "grammar": [
     {
@@ -4995,7 +4995,7 @@
    "grammar": [
     {
      "pattern": "趁（着）……",
-     "note": "\"While, taking advantage of (a chance or favourable time)\". Followed by a noun, adjective or clause: 趁热吃, 趁年轻. The favourable condition will not last, so the action should be done now."
+     "note": "\"While, taking advantage of (a chance or favorable time)\". Followed by a noun, adjective or clause: 趁热吃, 趁年轻. The favorable condition will not last, so the action should be done now."
     },
     {
      "pattern": "毕竟",
@@ -5194,8 +5194,8 @@
      {
       "photo": 12987707,
       "zh": "这里摆满了各种颜色的扇子。",
-      "en": "The place is covered with fans of every colour.",
-      "hint": "Fans of every colour laid out everywhere"
+      "en": "The place is covered with fans of every color.",
+      "hint": "Fans of every color laid out everywhere"
      },
      {
       "photo": 4230629,
@@ -6378,7 +6378,7 @@
       "photo": 14775664,
       "zh": "这个盘子里的蔬菜营养很丰富。",
       "en": "The vegetables on this plate are full of nutrition.",
-      "hint": "A colourful, nutritious plate of vegetables"
+      "hint": "A colorful, nutritious plate of vegetables"
      },
      {
       "photo": 7938187,
@@ -6541,7 +6541,7 @@
     },
     {
      "pattern": "过于／过分／过度",
-     "note": "All mean \"too much\". 过于 is an adverb before an adjective or a feeling verb (过于复杂). 过分 mostly judges behaviour as unreasonable (太过分了). 过度 describes doing something beyond a healthy limit (过度减肥, 过度使用)."
+     "note": "All mean \"too much\". 过于 is an adverb before an adjective or a feeling verb (过于复杂). 过分 mostly judges behavior as unreasonable (太过分了). 过度 describes doing something beyond a healthy limit (过度减肥, 过度使用)."
     }
    ],
    "minutes": 52,
@@ -6895,7 +6895,7 @@
    "en": "Book a table and order delivery",
    "zh": "订座位，点外卖",
    "was": {
-    "en": "Tables and Takeaways",
+    "en": "Tables and Takeout",
     "zh": "订座和外卖"
    },
    "goal": "Book a table, ask how long the wait is, order delivery and ask to take food away.",
@@ -7132,7 +7132,7 @@
       "photo": 8165294,
       "zh": "打包的午饭和咖啡放在楼梯上。",
       "en": "A packed-up lunch and a coffee are sitting on the steps.",
-      "hint": "A takeaway bag and coffee on steps"
+      "hint": "takeout bag and coffee on steps"
      },
      {
       "photo": 9017416,
@@ -7168,7 +7168,7 @@
    "story": {
     "title": "A Full House, Part 1",
     "zh": "客满（上）",
-    "hook": "She opens the door at eleven and cannot speak: there is a queue down the lane."
+    "hook": "She opens the door at eleven and cannot speak: there is a line down the lane."
    },
    "moved_words": 3,
    "brings_back": {
@@ -7264,7 +7264,7 @@
     "en": "Night Market Nibbles",
     "zh": "夜市和甜品"
    },
-   "goal": "Order snacks and sweets, say something tastes wonderful and collect what you ordered.",
+   "goal": "Order snacks and candy, say something tastes wonderful and collect what you ordered.",
    "situation": "A night market with friends.",
    "new_words": 15,
    "grammar": [
@@ -8249,14 +8249,14 @@
      {
       "photo": 8004546,
       "zh": "哎呀，咖啡都掉在桌子上了！",
-      "en": "Oh no, the coffee has all spilt on the table!",
-      "hint": "Oh dear: coffee beans spilt on the table"
+      "en": "Oh no, the coffee has all spilled on the table!",
+      "hint": "Oh dear: coffee beans spilled on the table"
      },
      {
       "photo": 5907584,
       "zh": "做面条的人动作非常熟练。",
       "en": "Whoever is making these noodles is very skilled.",
-      "hint": "Practised hands making noodles"
+      "hint": "Practiced hands making noodles"
      },
      {
       "photo": 5383778,
@@ -9726,8 +9726,8 @@
      {
       "photo": 6275764,
       "zh": "这些穿黄色衣服的人都迷上了足球。",
-      "en": "These people in yellow are all mad about football.",
-      "hint": "Football-mad fans dressed in yellow"
+      "en": "These people in yellow are all mad about soccer.",
+      "hint": "Soccer-mad fans dressed in yellow"
      }
     ]
    },
@@ -10082,8 +10082,8 @@
      {
       "photo": 8279231,
       "zh": "他穿着运动鞋上台阶，脚步很轻。",
-      "en": "He goes up the steps in trainers, light on his feet.",
-      "hint": "Light footsteps in trainers going up steps"
+      "en": "He goes up the steps in sneakers, light on his feet.",
+      "hint": "Light footsteps in sneakers going up steps"
      }
     ]
    },
@@ -10860,7 +10860,7 @@
    ],
    "role_play": [
     {
-     "en": "Forms and Queues",
+     "en": "Forms and Lines",
      "zh": "挂号和手续",
      "speakers": [
       "工作人员",
@@ -10985,7 +10985,7 @@
     "zh": "有惊无险"
    },
    "goal": "Understand talk of surgery, injuries and what is needed urgently, and say how long something will last.",
-   "situation": "Waiting outside an operating theatre; an accident report.",
+   "situation": "Waiting outside an operating theater; an accident report.",
    "new_words": 16,
    "grammar": [
     {
@@ -11559,8 +11559,8 @@
      {
       "photo": 14481413,
       "zh": "他手里放着各种颜色的药物。",
-      "en": "He has medication of every colour in his palm.",
-      "hint": "A palm full of colourful medication"
+      "en": "He has medication of every color in his palm.",
+      "hint": "A palm full of colorful medication"
      },
      {
       "photo": 7593062,
@@ -12308,7 +12308,7 @@
      {
       "photo": 19128209,
       "zh": "一辆长途汽车停在没有人的路上。",
-      "en": "A long-distance coach has stopped on an empty road.",
+      "en": "A long-distance bus has stopped on an empty road.",
       "hint": "Long-distance coach on an empty road"
      }
     ]
@@ -12838,7 +12838,7 @@
     "en": "Are We There Yet?",
     "zh": "堵在路上"
    },
-   "goal": "Talk about driving, licences, jams and accidents, and say which way round to go.",
+   "goal": "Talk about driving, licenses, jams and accidents, and say which way around to go.",
    "situation": "A long road journey with a jam and a detour.",
    "new_words": 16,
    "grammar": [
@@ -13048,8 +13048,8 @@
      {
       "photo": 11116152,
       "zh": "他正在给白色的车加汽油。",
-      "en": "He is filling the white car with petrol.",
-      "hint": "Putting petrol in a white car"
+      "en": "He is filling the white car with gas.",
+      "hint": "Putting gas in a white car"
      },
      {
       "photo": 17793007,
@@ -13222,7 +13222,7 @@
    "grammar": [
     {
      "pattern": "朝 / 向 / 往 + 方向",
-     "note": "All three can mean \"towards\" before a verb of movement. With people and body actions, use 朝 or 向 (朝我笑, 向他点头), not 往. With abstract verbs such as 学习, 道歉, 介绍, only 向 works. After a verb, use 向 or 往 (飞往, 走向), not 朝."
+     "note": "All three can mean \"toward\" before a verb of movement. With people and body actions, use 朝 or 向 (朝我笑, 向他点头), not 往. With abstract verbs such as 学习, 道歉, 介绍, only 向 works. After a verb, use 向 or 往 (飞往, 走向), not 朝."
     },
     {
      "pattern": "位于 vs 处于",
@@ -13455,13 +13455,13 @@
      {
       "photo": 4441989,
       "zh": "晚上，城市中心的灯光五颜六色。",
-      "en": "At night the lights of the city centre are every colour.",
-      "hint": "Colourful lights in the city centre"
+      "en": "At night the lights of the city center are every color.",
+      "hint": "Colorful lights in the city center"
      }
     ]
    },
    "teacher_talks": [
-    "Why everyone wants a flat 朝南",
+    "Why everyone wants an apartment 朝南",
     "本地 or 当地: here or there?",
     "度: weather, glasses and strong drinks"
    ],
@@ -13573,13 +13573,13 @@
    "id": "t6u5",
    "unit": 6,
    "n": 35,
-   "en": "Post a parcel and describe a scene",
+   "en": "Post a package and describe a scene",
    "zh": "寄东西，说现场情况",
    "was": {
     "en": "Return to Sender",
     "zh": "信封里外"
    },
-   "goal": "Send a parcel, ask about the cost and say who was present where something happened.",
+   "goal": "Send a package, ask about the cost and say who was present where something happened.",
    "situation": "A post office counter; describing a crowded place afterwards.",
    "new_words": 18,
    "grammar": [
@@ -15096,7 +15096,7 @@
     "en": "Grab That Suit",
     "zh": "抢西装"
    },
-   "goal": "Name clothes and colours, ask about a discount and say something was bought for nothing.",
+   "goal": "Name clothes and colors, ask about a discount and say something was bought for nothing.",
    "situation": "A sale, and the scramble that goes with it.",
    "new_words": 20,
    "grammar": [
@@ -15106,7 +15106,7 @@
     },
     {
      "pattern": "白 + verb",
-     "note": "As an adverb, 白 before a verb means either \"in vain, with no result\" (白等, 白跑一趟) or \"without paying\" (白吃, 白送). Context decides which. It has nothing to do with the colour white here."
+     "note": "As an adverb, 白 before a verb means either \"in vain, with no result\" (白等, 白跑一趟) or \"without paying\" (白吃, 白送). Context decides which. It has nothing to do with the color white here."
     }
    ],
    "minutes": 54,
@@ -15349,7 +15349,7 @@
    "teacher_talks": [
     "很红 yes, 很红色 no",
     "青: green, blue or black?",
-    "八折 is not eighty per cent off"
+    "八折 is not eighty percent off"
    ],
    "role_play": [
     {
@@ -15768,7 +15768,7 @@
    "story": {
     "title": "Little Packets of Tea",
     "zh": "小包茶叶",
-    "hook": "A man in a grey suit by the window is counting the tables."
+    "hook": "A man in a gray suit by the window is counting the tables."
    },
    "moved_words": 3,
    "brings_back": {
@@ -16105,8 +16105,8 @@
      {
       "photo": 18880119,
       "zh": "这家大型商场有好几层。",
-      "en": "This large shopping centre has several floors.",
-      "hint": "A large shopping centre with several floors"
+      "en": "This large shopping center has several floors.",
+      "hint": "A large shopping center with several floors"
      },
      {
       "photo": 19879623,
@@ -16634,7 +16634,7 @@
     "en": "You’re Hired",
     "zh": "找到工作了"
    },
-   "goal": "Talk about your CV, an internship, the pay and the contract on offer.",
+   "goal": "Talk about your resume, an internship, the pay and the contract on offer.",
    "situation": "A job offer by phone and the contract that follows.",
    "new_words": 16,
    "grammar": [
@@ -16846,8 +16846,8 @@
      {
       "photo": 3760072,
       "zh": "有人把一份简历交给了对方。",
-      "en": "Someone hands a CV over to the other person.",
-      "hint": "A CV handed across to someone"
+      "en": "Someone hands a resume over to the other person.",
+      "hint": "A resume handed across to someone"
      },
      {
       "photo": 5668869,
@@ -16864,7 +16864,7 @@
      {
       "photo": 7653987,
       "zh": "团队的人围着电脑讨论工作。",
-      "en": "The team are gathered round a computer discussing work.",
+      "en": "The team are gathered around a computer discussing work.",
       "hint": "The team discussing work around a computer"
      },
      {
@@ -18029,8 +18029,8 @@
      {
       "photo": 17390395,
       "zh": "这支足球队伍站成两排照相。",
-      "en": "This football team is lined up in two rows for a photo.",
-      "hint": "A football team lined up for a photo"
+      "en": "This soccer team is lined up in two rows for a photo.",
+      "hint": "A soccer team lined up for a photo"
      },
      {
       "photo": 4245978,
@@ -18389,8 +18389,8 @@
      {
       "photo": 15874980,
       "zh": "一伙孩子在操场上抢着踢足球。",
-      "en": "A bunch of children are scrambling for the football in the playground.",
-      "hint": "A bunch of children chasing a football"
+      "en": "A bunch of children are scrambling for the soccer ball in the playground.",
+      "hint": "A bunch of children chasing a soccer ball"
      },
      {
       "photo": 7203781,
@@ -18699,8 +18699,8 @@
      {
       "photo": 5225447,
       "zh": "地铁上，他们都抓紧了扶手。",
-      "en": "On the underground, they are both holding on tight to the rail.",
-      "hint": "Both holding tight to the rail on the underground"
+      "en": "On the subway, they are both holding on tight to the rail.",
+      "hint": "Both holding tight to the rail on the subway"
      },
      {
       "photo": 5409696,
@@ -18717,13 +18717,13 @@
      {
       "photo": 12601007,
       "zh": "地上放着一双全新的运动鞋。",
-      "en": "A brand-new pair of trainers is sitting on the ground.",
-      "hint": "A brand-new pair of trainers on the ground"
+      "en": "A brand-new pair of sneakers is sitting on the ground.",
+      "hint": "A brand-new pair of sneakers on the ground"
      }
     ]
    },
    "teacher_talks": [
-    "实现 is not “to realise your mistake”",
+    "实现 is not “to realize your mistake”",
     "Was your company born or 成立?",
     "调: tiáo it, but don’t diào it"
    ],
@@ -19215,7 +19215,7 @@
     "zh": "越做越大"
    },
    "goal": "Describe a trend with numbers: how much, how fast, at what level.",
-   "situation": "Summarising how a market has changed.",
+   "situation": "Summarizing how a market has changed.",
    "new_words": 14,
    "grammar": [
     {
@@ -19224,7 +19224,7 @@
     },
     {
      "pattern": "以……为……",
-     "note": "\"To take … as …\". It is fairly formal and describes what something is based on or centred around, as in 以……为主 (mainly). 以 here is not the 以 of 以前 or 以后."
+     "note": "\"To take … as …\". It is fairly formal and describes what something is based on or centered around, as in 以……为主 (mainly). 以 here is not the 以 of 以前 or 以后."
     }
    ],
    "minutes": 52,
@@ -19806,7 +19806,7 @@
      {
       "photo": 9863601,
       "zh": "这些月饼的形状都是圆的。",
-      "en": "These mooncakes are all round in shape.",
+      "en": "These mooncakes are all around in shape.",
       "hint": "The mooncakes are round"
      }
     ]
@@ -20291,7 +20291,7 @@
    "id": "t9u5",
    "unit": 9,
    "n": 53,
-   "en": "Describe how an organisation is set up",
+   "en": "Describe how an organization is set up",
    "zh": "说组织和结构",
    "was": {
     "en": "A Team and a Box",
@@ -21212,8 +21212,8 @@
      {
       "photo": 16791328,
       "zh": "她在钢琴上反复练习这首歌。",
-      "en": "She practises this song on the piano again and again.",
-      "hint": "Practising one song over and over"
+      "en": "She practices this song on the piano again and again.",
+      "hint": "Practicing one song over and over"
      }
     ]
    },
@@ -21610,7 +21610,7 @@
    "teacher_talks": [
     "Who may give a 讲话?",
     "道理 is good, 大道理 is not",
-    "You don't 分享 a flat"
+    "You don't 分享 an apartment"
    ],
    "role_play": [
     {
@@ -21944,8 +21944,8 @@
      {
       "photo": 17869493,
       "zh": "这五个垃圾桶是用来分类的。",
-      "en": "These five bins are for sorting rubbish.",
-      "hint": "Five bins for sorting rubbish"
+      "en": "These five bins are for sorting trash.",
+      "hint": "Five bins for sorting trash"
      },
      {
       "photo": 7671475,
@@ -22110,7 +22110,7 @@
    "grammar": [
     {
      "pattern": "从……来看",
-     "note": "\"Judging from …, from the point of view of …\". It gives the basis for a judgement and is followed by a comma and the conclusion. It is about evidence; for a person's opinion use 在……看来."
+     "note": "\"Judging from …, from the point of view of …\". It gives the basis for a judgment and is followed by a comma and the conclusion. It is about evidence; for a person's opinion use 在……看来."
     },
     {
      "pattern": "动词 + 下来",
@@ -22306,8 +22306,8 @@
      {
       "photo": 6476590,
       "zh": "他正在分析图上的数字。",
-      "en": "He is analysing the figures on the chart.",
-      "hint": "Analysing figures on a chart"
+      "en": "He is analyzing the figures on the chart.",
+      "hint": "Analyzing figures on a chart"
      }
     ]
    },
@@ -22971,8 +22971,8 @@
      {
       "photo": 19922657,
       "zh": "咖啡豆洒了出来，真是个意外。",
-      "en": "The coffee beans have spilt out. What an accident.",
-      "hint": "Coffee beans spilt by accident"
+      "en": "The coffee beans have spilled out. What an accident.",
+      "hint": "Coffee beans spilled by accident"
      },
      {
       "photo": 18285370,
@@ -22984,7 +22984,7 @@
       "photo": 3098970,
       "zh": "他拿着灯，深入海底。",
       "en": "Torch in hand, he goes deep down to the seabed.",
-      "hint": "Diving deep with a torch"
+      "hint": "Diving deep with a flashlight"
      }
     ]
    },
@@ -23113,7 +23113,7 @@
    "grammar": [
     {
      "pattern": "动词 + 得 / 不 + 出来",
-     "note": "出来 after a verb can mean that something is produced or recognised, not only that it physically comes out. Put 得 or 不 in the middle to say whether you can do it. Any 了 goes at the end of the sentence, not after the verb."
+     "note": "出来 after a verb can mean that something is produced or recognized, not only that it physically comes out. Put 得 or 不 in the middle to say whether you can do it. Any 了 goes at the end of the sentence, not after the verb."
     },
     {
      "pattern": "在……方面",
@@ -24459,7 +24459,7 @@
      ]
     },
     {
-     "en": "A rumour spreads",
+     "en": "A rumor spreads",
      "zh": "消息传开了",
      "speakers": [
       "林晓雨",
@@ -24766,14 +24766,14 @@
      {
       "photo": 3825528,
       "zh": "她拿着几种颜色的水做实验。",
-      "en": "She is doing an experiment with liquids in several colours.",
-      "hint": "An experiment with liquids in several colours"
+      "en": "She is doing an experiment with liquids in several colors.",
+      "hint": "An experiment with liquids in several colors"
      },
      {
       "photo": 9750839,
       "zh": "电视台的人正在拍足球比赛。",
-      "en": "Someone from the TV station is filming a football match.",
-      "hint": "TV station cameraman filming a football match"
+      "en": "Someone from the TV station is filming a soccer match.",
+      "hint": "TV station cameraman filming a soccer match"
      },
      {
       "photo": 9304668,
@@ -25598,10 +25598,10 @@
    "en": "Talk about clothes and an exhibition",
    "zh": "说服装，看展览",
    "was": {
-    "en": "Colours and Costumes",
+    "en": "Colors and Costumes",
     "zh": "穿什么，画什么"
    },
-   "goal": "Describe outfits, styles and colours, and what is on show.",
+   "goal": "Describe outfits, styles and colors, and what is on show.",
    "situation": "Dressing for an event; visiting an exhibition.",
    "new_words": 16,
    "grammar": [
@@ -25817,27 +25817,27 @@
      {
       "photo": 1722405,
       "zh": "盒子里放着彩色的笔。",
-      "en": "There are coloured crayons in the box.",
-      "hint": "A box of coloured crayons"
+      "en": "There are colored crayons in the box.",
+      "hint": "A box of colored crayons"
      },
      {
       "photo": 3779198,
       "zh": "很少的人在看这个展览。",
-      "en": "Hardly anyone is looking round this exhibition.",
+      "en": "Hardly anyone is looking around this exhibition.",
       "hint": "Very few visitors at this exhibition"
      },
      {
       "photo": 8501612,
       "zh": "孩子正在给图画上颜色。",
-      "en": "The child is colouring in a picture.",
-      "hint": "A child colouring in a drawing"
+      "en": "The child is coloring in a picture.",
+      "hint": "A child coloring in a drawing"
      }
     ]
    },
    "teacher_talks": [
     "The word only the host can use",
     "打扮 is more than getting dressed",
-    "颜色, 彩色, 色彩: a colourful mess"
+    "颜色, 彩色, 色彩: a colorful mess"
    ],
    "role_play": [
     {
@@ -26203,7 +26203,7 @@
    "teacher_talks": [
     "Can you 摄影 me?",
     "Not everyone is a 人物",
-    "One, two, three, aubergine!"
+    "One, two, three, eggplant!"
    ],
    "role_play": [
     {
@@ -26331,7 +26331,7 @@
     "zh": "明星和武术"
    },
    "goal": "Say what you thought of a film, a role and a performance, and talk about training.",
-   "situation": "After the cinema; at a martial arts class.",
+   "situation": "After the movie theater; at a martial arts class.",
    "new_words": 18,
    "grammar": [
     {
@@ -26569,14 +26569,14 @@
      {
       "photo": 15874977,
       "zh": "男孩在学校的操场上训练踢球。",
-      "en": "The boy is at football training on the school playground.",
-      "hint": "A boy at football training on the playground"
+      "en": "The boy is at soccer training on the school playground.",
+      "hint": "A boy at soccer training on the playground"
      },
      {
       "photo": 7081182,
       "zh": "电影院里的人在等影片开始。",
-      "en": "The people in the cinema are waiting for the film to start.",
-      "hint": "A cinema audience waiting for the film"
+      "en": "The people in the movie theater are waiting for the film to start.",
+      "hint": "A movie theater audience waiting for the film"
      }
     ]
    },
@@ -26939,7 +26939,7 @@
      {
       "photo": 17092294,
       "zh": "两个人在草地上争一个足球。",
-      "en": "Two players are fighting for one football on the grass.",
+      "en": "Two players are fighting for one soccer on the grass.",
       "hint": "Two players fighting for the ball on grass"
      }
     ]
@@ -27278,8 +27278,8 @@
      {
       "photo": 7991404,
       "zh": "剧场里的红色座位都空着。",
-      "en": "The red seats in the theatre are all empty.",
-      "hint": "Every red seat in the theatre is empty"
+      "en": "The red seats in the theater are all empty.",
+      "hint": "Every red seat in the theater is empty"
      },
      {
       "photo": 1494666,
@@ -27651,8 +27651,8 @@
      {
       "photo": 20033030,
       "zh": "草地上有一只灰色的兔子。",
-      "en": "There's a grey rabbit on the grass.",
-      "hint": "A grey rabbit sitting in the grass"
+      "en": "There's a gray rabbit on the grass.",
+      "hint": "A gray rabbit sitting in the grass"
      },
      {
       "photo": 19066858,
@@ -28828,8 +28828,8 @@
      {
       "photo": 19454967,
       "zh": "这些石头大小不同，颜色也不同。",
-      "en": "These stones come in different sizes and different colours.",
-      "hint": "Stones of every size and colour"
+      "en": "These stones come in different sizes and different colors.",
+      "hint": "Stones of every size and color"
      },
      {
       "photo": 13856936,
@@ -28984,7 +28984,7 @@
     },
     {
      "pattern": "……化",
-     "note": "化 follows an adjective or noun and means \"to become / make ...\": 现代化 (modernize), 绿化 (make green), 老龄化 (ageing). Most of these words don't take an object, except a few such as 美化 and 绿化."
+     "note": "化 follows an adjective or noun and means \"to become / make ...\": 现代化 (modernize), 绿化 (make green), 老龄化 (aging). Most of these words don't take an object, except a few such as 美化 and 绿化."
     }
    ],
    "minutes": 54,
@@ -29528,8 +29528,8 @@
      {
       "photo": 5973895,
       "zh": "他在量这块木头有多少厘米。",
-      "en": "He's measuring how many centimetres long this piece of wood is.",
-      "hint": "Measuring the wood in centimetres"
+      "en": "He's measuring how many centimeters long this piece of wood is.",
+      "hint": "Measuring the wood in centimeters"
      },
      {
       "photo": 18698754,
@@ -29670,10 +29670,10 @@
    "id": "t14u1",
    "unit": 14,
    "n": 79,
-   "en": "Take part in your neighbourhood",
+   "en": "Take part in your neighborhood",
    "zh": "参加社区活动",
    "was": {
-    "en": "Meet the Neighbours",
+    "en": "Meet the Neighbors",
     "zh": "我们的社区"
    },
    "goal": "Talk about residents, security and volunteers, and say who contributes what.",
@@ -29904,8 +29904,8 @@
      {
       "photo": 20015836,
       "zh": "天还没有亮，他已经在为社区打扫街道了。",
-      "en": "It isn't light yet, and he's already sweeping the street for the neighbourhood.",
-      "hint": "Sweeping the neighbourhood's street before dawn"
+      "en": "It isn't light yet, and he's already sweeping the street for the neighborhood.",
+      "hint": "Sweeping the neighborhood's street before dawn"
      },
      {
       "photo": 3797402,
@@ -31053,8 +31053,8 @@
      {
       "photo": 761295,
       "zh": "大家一个跟着一个排队，维持着顺序。",
-      "en": "They queue one behind another, keeping in order.",
-      "hint": "Queuing one behind another, keeping order"
+      "en": "They line one behind another, keeping in order.",
+      "hint": "Waiting in line one behind another, keeping order"
      },
      {
       "photo": 14418888,
@@ -31065,7 +31065,7 @@
     ]
    },
    "teacher_talks": [
-    "The job your mum wants for you",
+    "The job your mom wants for you",
     "The man who sold a 矛 and a 盾",
     "Did you 损害 my cup?"
    ],
@@ -31388,7 +31388,7 @@
      {
       "photo": 7688660,
       "zh": "手机已经普及了，每个人手里都有一部。",
-      "en": "Mobile phones are everywhere now: everyone has one in their hand.",
+      "en": "Cell phones are everywhere now: everyone has one in their hand.",
       "hint": "Phones everywhere: one in every hand"
      }
     ]
@@ -31869,7 +31869,7 @@
      "note": "\"As/along with ...\": introduces a gradual change that brings about another change. 随着 is followed by a noun phrase, often noun + 的 + verb (城市的发展), and the second half usually describes the resulting change. Don't use it for a single sudden event."
     },
     {
-     "pattern": "由 + person/organisation + verb",
+     "pattern": "由 + person/organization + verb",
      "note": "Formal way to say who is responsible for doing something. The thing acted on usually comes first as the topic. Unlike 被, it carries no sense of something happening to a victim; it simply assigns the job."
     }
    ],
@@ -32430,12 +32430,12 @@
       "photo": 20113952,
       "zh": "广场上，妈妈带着孩子玩。",
       "en": "A mother is playing with her children in the square.",
-      "hint": "Mum and kids playing in the square"
+      "hint": "Mom and kids playing in the square"
      },
      {
       "photo": 17940375,
       "zh": "河对面是一座现代化的城市。",
-      "en": "Across the river stands a modernised city.",
+      "en": "Across the river stands a modernized city.",
       "hint": "A modern city across the river"
      },
      {
@@ -32841,8 +32841,8 @@
      {
       "photo": 20063687,
       "zh": "晚上，五颜六色的灯都亮了。",
-      "en": "At night the colourful lanterns are all lit.",
-      "hint": "Colourful lanterns lit up at night"
+      "en": "At night the colorful lanterns are all lit.",
+      "hint": "Colorful lanterns lit up at night"
      }
     ]
    },
@@ -32979,7 +32979,7 @@
     "en": "Home and Holidays",
     "zh": "故乡的味道"
    },
-   "goal": "Talk about national holidays and anniversaries, and describe your hometown and its specialities.",
+   "goal": "Talk about national holidays and anniversaries, and describe your hometown and its specialties.",
    "situation": "Phoning home before a holiday.",
    "new_words": 18,
    "grammar": [
@@ -33197,8 +33197,8 @@
      {
       "photo": 5848595,
       "zh": "烤鸭是北京最有名的特产。",
-      "en": "Roast duck is Beijing's most famous speciality.",
-      "hint": "Roast duck, Beijing's famous speciality"
+      "en": "Roast duck is Beijing's most famous specialty.",
+      "hint": "Roast duck, Beijing's famous specialty"
      }
     ]
    },
@@ -33572,8 +33572,8 @@
     ]
    },
    "teacher_talks": [
-    "Don't 赠 your mum an apple",
-    "Your grandad is not 古老",
+    "Don't 赠 your mom an apple",
+    "Your grandpa is not 古老",
     "Say 床前明月光 and wait"
    ],
    "role_play": [
@@ -33704,7 +33704,7 @@
     },
     {
      "pattern": "一 + measure word + 又 + 一 + measure word",
-     "note": "Emphasises that something comes one after another, many times: 一代又一代, 一次又一次. Before a noun add 的; before a verb add 地."
+     "note": "Emphasizes that something comes one after another, many times: 一代又一代, 一次又一次. Before a noun add 的; before a verb add 地."
     }
    ],
    "minutes": 52,
@@ -34051,7 +34051,7 @@
    "grammar": [
     {
      "pattern": "从……（的）角度（来）看",
-     "note": "\"From the point of view of ...\": put a person or a field between 从 and 角度, then give the judgement. 看 can be replaced by 说 or 考虑. Don't leave out 从."
+     "note": "\"From the point of view of ...\": put a person or a field between 从 and 角度, then give the judgment. 看 can be replaced by 说 or 考虑. Don't leave out 从."
     },
     {
      "pattern": "哪怕……，也/都……",
@@ -35053,7 +35053,7 @@
      {
       "photo": 7414211,
       "zh": "他依据图上的数字做判断。",
-      "en": "He is making a judgement based on the figures in the chart.",
+      "en": "He is making a judgment based on the figures in the chart.",
       "hint": "Judging by the figures on the chart"
      },
      {
@@ -36065,7 +36065,7 @@
      {
       "photo": 7148671,
       "zh": "朋友们围着火坐在一起聊天。",
-      "en": "The friends are sitting round the fire chatting.",
+      "en": "The friends are sitting around the fire chatting.",
       "hint": "Friends chatting round a fire"
      },
      {
@@ -36468,7 +36468,7 @@
    "w": "包裹",
    "pinyin": "bāoguǒ",
    "pos": "动、名",
-   "sense": "parcel, package",
+   "sense": "package",
    "official": 2015,
    "chapter": "t2u2",
    "stop": "t2u2.l1",
@@ -37505,7 +37505,7 @@
    "w": "不利",
    "pinyin": "búlì",
    "pos": "形",
-   "sense": "unfavourable, harmful",
+   "sense": "unfavorable, harmful",
    "official": 2076,
    "chapter": "t16u4",
    "stop": "t16u4.l4",
@@ -37709,7 +37709,7 @@
    "w": "彩色",
    "pinyin": "cǎisè",
    "pos": "名",
-   "sense": "colour, multicoloured",
+   "sense": "color, multicolored",
    "official": 2088,
    "chapter": "t12u2",
    "stop": "t12u2.l2",
@@ -38270,7 +38270,7 @@
    "w": "朝",
    "pinyin": "cháo",
    "pos": "动、介",
-   "sense": "towards, facing",
+   "sense": "toward, facing",
    "official": 2121,
    "chapter": "t6u4",
    "stop": "t6u4.l1",
@@ -40361,7 +40361,7 @@
    "w": "淡",
    "pinyin": "dàn",
    "pos": "形",
-   "sense": "light, bland, weak (taste, colour)",
+   "sense": "light, bland, weak (taste, color)",
    "official": 2244,
    "chapter": "t2u6",
    "stop": "t2u6.l2",
@@ -42231,7 +42231,7 @@
    "w": "分析",
    "pinyin": "fēnxī",
    "pos": "动",
-   "sense": "to analyse",
+   "sense": "to analyze",
    "official": 2354,
    "chapter": "t10u4",
    "stop": "t10u4.l2",
@@ -42877,7 +42877,7 @@
    "w": "搞",
    "pinyin": "gǎo",
    "pos": "动",
-   "sense": "to do, to organise, to be engaged in (informal)",
+   "sense": "to do, to organize, to be engaged in (informal)",
    "official": 2392,
    "chapter": "t12u1",
    "stop": "t12u1.l1",
@@ -43268,7 +43268,7 @@
    "w": "公寓",
    "pinyin": "gōngyù",
    "pos": "名",
-   "sense": "flat, apartment",
+   "sense": "apartment",
    "official": 2415,
    "chapter": "t2u1",
    "stop": "t2u1.l1",
@@ -43625,7 +43625,7 @@
    "w": "光临",
    "pinyin": "guānglín",
    "pos": "动",
-   "sense": "(polite) to honour with one's presence, welcome",
+   "sense": "(polite) to honor with one's presence, welcome",
    "official": 2436,
    "chapter": "t12u2",
    "stop": "t12u2.l4",
@@ -43761,7 +43761,7 @@
    "w": "规模",
    "pinyin": "guīmó",
    "pos": "名",
-   "sense": "scale, size (of an organisation or event)",
+   "sense": "scale, size (of an organization or event)",
    "official": 2444,
    "chapter": "t9u2",
    "stop": "t9u2.l1",
@@ -43880,7 +43880,7 @@
    "w": "国庆",
    "pinyin": "guóqìng",
    "pos": "名",
-   "sense": "National Day (1 October)",
+   "sense": "National Day (October 1)",
    "official": 2451,
    "chapter": "t15u4",
    "stop": "t15u4.l1",
@@ -43914,7 +43914,7 @@
    "w": "果实",
    "pinyin": "guǒshí",
    "pos": "名",
-   "sense": "fruit (of a plant); fruits (of labour)",
+   "sense": "fruit (of a plant); fruits (of labor)",
    "official": 2453,
    "chapter": "t3u2",
    "stop": "t3u2.l3",
@@ -45053,7 +45053,7 @@
    "w": "机构",
    "pinyin": "jīgòu",
    "pos": "名",
-   "sense": "institution, organisation",
+   "sense": "institution, organization",
    "official": 2520,
    "chapter": "t9u4",
    "stop": "t9u4.l1",
@@ -45767,7 +45767,7 @@
    "w": "驾照",
    "pinyin": "jiàzhào",
    "pos": "名",
-   "sense": "driving licence",
+   "sense": "driver's license",
    "official": 2562,
    "chapter": "t6u3",
    "stop": "t6u3.l2",
@@ -45903,7 +45903,7 @@
    "w": "简历",
    "pinyin": "jiǎnlì",
    "pos": "名",
-   "sense": "résumé, CV",
+   "sense": "résumé, resume",
    "official": 2570,
    "chapter": "t8u1",
    "stop": "t8u1.l1",
@@ -46821,7 +46821,7 @@
    "w": "精力",
    "pinyin": "jīnglì",
    "pos": "名",
-   "sense": "energy, vigour",
+   "sense": "energy, vigor",
    "official": 2624,
    "chapter": "t12u4",
    "stop": "t12u4.l4",
@@ -47093,7 +47093,7 @@
    "w": "剧场",
    "pinyin": "jùchǎng",
    "pos": "名",
-   "sense": "theatre",
+   "sense": "theater",
    "official": 2640,
    "chapter": "t12u6",
    "stop": "t12u6.l1",
@@ -47484,7 +47484,7 @@
    "w": "颗",
    "pinyin": "kē",
    "pos": "量",
-   "sense": "measure word for small round things (stars, teeth, beans, sweets)",
+   "sense": "measure word for small round things (stars, teeth, beans, candy)",
    "official": 2663,
    "chapter": "t13u2",
    "stop": "t13u2.l2",
@@ -47688,7 +47688,7 @@
    "w": "口味",
    "pinyin": "kǒuwèi",
    "pos": "名",
-   "sense": "taste, flavour preference",
+   "sense": "taste, flavor preference",
    "official": 2675,
    "chapter": "t3u2",
    "stop": "t3u2.l1",
@@ -47824,7 +47824,7 @@
    "w": "劳动",
    "pinyin": "láodòng",
    "pos": "名、动",
-   "sense": "to work, to labour; (physical) work",
+   "sense": "to work, to labor; (physical) work",
    "official": 2683,
    "chapter": "t14u3",
    "stop": "t14u3.l3",
@@ -47909,7 +47909,7 @@
    "w": "姥姥",
    "pinyin": "lǎolao",
    "pos": "名",
-   "sense": "mum's mum (in the north)",
+   "sense": "mom's mom (in the north)",
    "official": 2688,
    "chapter": "t1u1",
    "stop": "t1u1.l1",
@@ -47926,7 +47926,7 @@
    "w": "姥爷",
    "pinyin": "lǎoye",
    "pos": "名",
-   "sense": "mum's dad (in the north)",
+   "sense": "mom's dad (in the north)",
    "official": 2689,
    "chapter": "t1u1",
    "stop": "t1u1.l2",
@@ -48062,7 +48062,7 @@
    "w": "厘米",
    "pinyin": "límǐ",
    "pos": "量",
-   "sense": "centimetre",
+   "sense": "centimeter",
    "official": 2697,
    "chapter": "t13u6",
    "stop": "t13u6.l3",
@@ -49354,7 +49354,7 @@
    "w": "名称",
    "pinyin": "míngchēng",
    "pos": "名",
-   "sense": "name (of a thing, organisation)",
+   "sense": "name (of a thing, organization)",
    "official": 2773,
    "chapter": "t12u1",
    "stop": "t12u1.l1",
@@ -50357,7 +50357,7 @@
    "w": "品",
    "pinyin": "pǐn",
    "pos": "后缀、（动）",
-   "sense": "to savour, to taste carefully; (suffix) product, article",
+   "sense": "to savor, to taste carefully; (suffix) product, article",
    "official": 2832,
    "chapter": "t3u6",
    "stop": "t3u6.l4",
@@ -50799,7 +50799,7 @@
    "w": "汽油",
    "pinyin": "qìyóu",
    "pos": "名",
-   "sense": "petrol, gasoline",
+   "sense": "gas, gasoline",
    "official": 2858,
    "chapter": "t6u3",
    "stop": "t6u3.l1",
@@ -51887,7 +51887,7 @@
    "w": "人力",
    "pinyin": "rénlì",
    "pos": "名",
-   "sense": "manpower, human labour",
+   "sense": "manpower, human labor",
    "official": 2922,
    "chapter": "t13u2",
    "stop": "t13u2.l3",
@@ -52244,7 +52244,7 @@
    "w": "色彩",
    "pinyin": "sècǎi",
    "pos": "名",
-   "sense": "colour; colours (of a scene, picture)",
+   "sense": "color; colors (of a scene, picture)",
    "official": 2943,
    "chapter": "t12u2",
    "stop": "t12u2.l4",
@@ -52822,7 +52822,7 @@
    "w": "社区",
    "pinyin": "shèqū",
    "pos": "名",
-   "sense": "(residential) community, neighbourhood",
+   "sense": "(residential) community, neighborhood",
    "official": 2977,
    "chapter": "t14u1",
    "stop": "t14u1.l1",
@@ -54199,7 +54199,7 @@
    "w": "舒适",
    "pinyin": "shūshì",
    "pos": "形",
-   "sense": "comfortable, cosy",
+   "sense": "comfortable, cozy",
    "official": 3058,
    "chapter": "t2u1",
    "stop": "t2u1.l4",
@@ -54250,7 +54250,7 @@
    "w": "熟练",
    "pinyin": "shúliàn",
    "pos": "形",
-   "sense": "skilled, practised",
+   "sense": "skilled, practiced",
    "official": 3061,
    "chapter": "t4u2",
    "stop": "t4u2.l4",
@@ -55032,7 +55032,7 @@
    "w": "特产",
    "pinyin": "tèchǎn",
    "pos": "名",
-   "sense": "local speciality",
+   "sense": "local specialty",
    "official": 3107,
    "chapter": "t15u4",
    "stop": "t15u4.l3",
@@ -55627,7 +55627,7 @@
    "w": "同情",
    "pinyin": "tóngqíng",
    "pos": "动",
-   "sense": "to sympathise with",
+   "sense": "to sympathize with",
    "official": 3142,
    "chapter": "t1u4",
    "stop": "t1u4.l2",
@@ -56069,7 +56069,7 @@
    "w": "外公",
    "pinyin": "wàigōng",
    "pos": "名",
-   "sense": "mum's dad (in the south)",
+   "sense": "mom's dad (in the south)",
    "official": 3168,
    "chapter": "t1u1",
    "stop": "t1u1.l1",
@@ -56103,7 +56103,7 @@
    "w": "外婆",
    "pinyin": "wàipó",
    "pos": "名",
-   "sense": "mum's mum (in the south)",
+   "sense": "mom's mom (in the south)",
    "official": 3170,
    "chapter": "t1u1",
    "stop": "t1u1.l2",
@@ -56375,7 +56375,7 @@
    "w": "围",
    "pinyin": "wéi",
    "pos": "动",
-   "sense": "to surround, to gather round",
+   "sense": "to surround, to gather around",
    "official": 3186,
    "chapter": "t16u6",
    "stop": "t16u6.l1",
@@ -56409,7 +56409,7 @@
    "w": "围绕",
    "pinyin": "wéirào",
    "pos": "动",
-   "sense": "to centre on; to go around",
+   "sense": "to center on; to go around",
    "official": 3188,
    "chapter": "t16u1",
    "stop": "t16u1.l1",
@@ -56800,7 +56800,7 @@
    "w": "五颜六色",
    "pinyin": "wǔyán-liùsè",
    "pos": "",
-   "sense": "colourful, of every colour",
+   "sense": "colorful, of every color",
    "official": 3211,
    "chapter": "t15u3",
    "stop": "t15u3.l4",
@@ -57055,7 +57055,7 @@
    "w": "戏剧",
    "pinyin": "xìjù",
    "pos": "名",
-   "sense": "drama, theatre (as an art form)",
+   "sense": "drama, theater (as an art form)",
    "official": 3226,
    "chapter": "t12u6",
    "stop": "t12u6.l2",
@@ -58143,7 +58143,7 @@
    "w": "行为",
    "pinyin": "xíngwéi",
    "pos": "名",
-   "sense": "behaviour, conduct, act",
+   "sense": "behavior, conduct, act",
    "official": 3290,
    "chapter": "t8u4",
    "stop": "t8u4.l3",
@@ -59452,7 +59452,7 @@
    "w": "意识",
    "pinyin": "yìshí",
    "pos": "动、名",
-   "sense": "to realise, to be aware (意识到); awareness",
+   "sense": "to realize, to be aware (意识到); awareness",
    "official": 3367,
    "chapter": "t10u6",
    "stop": "t10u6.l4",
@@ -60200,7 +60200,7 @@
    "w": "有利",
    "pinyin": "yǒulì",
    "pos": "形",
-   "sense": "advantageous, favourable",
+   "sense": "advantageous, favorable",
    "official": 3411,
    "chapter": "t5u5",
    "stop": "t5u5.l3",
@@ -60489,7 +60489,7 @@
    "w": "元旦",
    "pinyin": "Yuándàn",
    "pos": "名",
-   "sense": "New Year's Day (1 January)",
+   "sense": "New Year's Day (January 1)",
    "official": 3428,
    "chapter": "t15u4",
    "stop": "t15u4.l1",
@@ -60812,7 +60812,7 @@
    "w": "赞成",
    "pinyin": "zànchéng",
    "pos": "动",
-   "sense": "to approve of, to be in favour",
+   "sense": "to approve of, to be in favor",
    "official": 3447,
    "chapter": "t16u2",
    "stop": "t16u2.l1",
@@ -62155,7 +62155,7 @@
    "w": "中心",
    "pinyin": "zhōngxīn",
    "pos": "名",
-   "sense": "centre",
+   "sense": "center",
    "official": 3526,
    "chapter": "t6u4",
    "stop": "t6u4.l4",
@@ -63294,7 +63294,7 @@
    "w": "组织",
    "pinyin": "zǔzhī",
    "pos": "动、名",
-   "sense": "to organise; organisation",
+   "sense": "to organize; organization",
    "official": 3593,
    "chapter": "t9u5",
    "stop": "t9u5.l4",
@@ -63427,7 +63427,7 @@
   }
  ],
  "calendar": {
-  "note": "Dates are defaults to show, marked \"check with your test centre\". Source of record: chinesetest.cn, which this session could not open. agreed=true means two independent sources gave the date.",
+  "note": "Dates are defaults to show, marked \"check with your test center\". Source of record: chinesetest.cn, which this session could not open. agreed=true means two independent sources gave the date.",
   "exam": {
    "name": "HSK 3.0, level 5",
    "first_sitting_of_hsk3": "2026-12-13",
@@ -63597,7 +63597,7 @@
   ]
  },
  "other_courses": {
-  "note": "Outlines. Words taught here that are outside the 1,600 are extra: they never count towards the main course and are marked \"festival word\" or \"travel word\".",
+  "note": "Outlines. Words taught here that are outside the 1,600 are extra: they never count toward the main course and are marked \"festival word\" or \"travel word\".",
   "exam_prep": {
    "en": "Exam prep",
    "zh": "考试准备",
@@ -63910,7 +63910,7 @@
      ],
      "good_to_know": [
       "Why many people say 安康 and not 快乐",
-      "Sweet or savoury 粽子: the north-south argument",
+      "Sweet or savory 粽子: the north-south argument",
       "The story of Qu Yuan in ten lines"
      ],
      "ties_to": "t15u3 (龙, 传说)",
@@ -63947,7 +63947,7 @@
      "good_to_know": [
       "The cowherd and the weaver girl in ten lines",
       "How to ask someone out, and how to say no kindly",
-      "Also 5 May 20 (520) and 14 February: three Valentine's days"
+      "Also 5 May 20 (520) and February 14: three Valentine's days"
      ],
      "ties_to": "t1u3 and t1u4",
      "theme": "night sky photographs",
@@ -64104,7 +64104,7 @@
    ]
   },
   "seasonal_themes": {
-   "rule": "A theme changes three things only, all photographs and light: the wall photograph behind the path, the photograph in the chapter header ring, and the greeting line on the home page. Glass stays colourless, crimson stays a small accent, nothing is drawn.",
+   "rule": "A theme changes three things only, all photographs and light: the wall photograph behind the path, the photograph in the chapter header ring, and the greeting line on the home page. Glass stays colorless, crimson stays a small accent, nothing is drawn.",
    "seasons": [
     {
      "id": "spring",
@@ -64124,7 +64124,7 @@
     {
      "id": "winter",
      "months": "December to February",
-     "wall": "snow on grey roof tiles"
+     "wall": "snow on gray roof tiles"
     }
    ],
    "festivals": "From the day a festival course opens until three days after the festival, its wall photograph replaces the season's. The learner can turn themes off."

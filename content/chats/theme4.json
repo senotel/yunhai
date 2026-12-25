@@ -118,7 +118,7 @@
     },
     {
      "a": "放假 了 ， 你 在 家 闲 得 住 吗 ？",
-     "ae": "Now you're on holiday, can you stand being idle at home?",
+     "ae": "Now you're on vacation, can you stand being idle at home?",
      "b": "闲 不 住 ， 我 找 了 份 工作 。",
      "be": "No, I can't. I've found myself a job.",
      "x": [
@@ -186,16 +186,16 @@
    "notes": [
     {
      "s": "儿子 很 调皮 ， 昨天 把 我 的 手机 放 进 了 冰箱 ， 我 找 了 一 晚上 ， 最后 在 酸奶 旁边 看见 了 它 。",
-     "e": "My son is a little terror. Yesterday he put my phone in the fridge. I looked for it all evening and finally spotted it next to the yoghurt.",
+     "e": "My son is a little terror. Yesterday he put my phone in the fridge. I looked for it all evening and finally spotted it next to the yogurt.",
      "q": "手机 是 作者 自己 放 错 地方 的 。",
      "qe": "The writer put the phone in the wrong place themselves.",
      "a": false
     },
     {
      "s": "我 和 妻子 有 一样 的 短处 ： 都 不 会 做饭 。 现在 附近 送 外卖 的 小伙子 都 认识 我们 俩 了 。",
-     "e": "My wife and I share the same weak point: neither of us can cook. By now all the takeaway delivery lads round here know the two of us.",
+     "e": "My wife and I share the same weak point: neither of us can cook. By now all the takeout delivery lads around here know the two of us.",
      "q": "他们 俩 常常 叫 外卖 。",
-     "qe": "The two of them often order takeaway.",
+     "qe": "The two of them often order takeout.",
      "a": true
     },
     {
@@ -315,7 +315,7 @@
     },
     {
      "a": "你 车 开 得 真 熟练 ， 开 了 几 年 了 ？",
-     "ae": "You drive so skilfully. How many years have you been driving?",
+     "ae": "You drive so skillfully. How many years have you been driving?",
      "b": "我 才 开 了 两 个 月 。",
      "be": "I've only been driving for two months.",
      "x": [
@@ -399,9 +399,9 @@
    "notes": [
     {
      "s": "爸爸 看 了 我 的 成绩 ， 沉默 了 一会儿 ， 然后 说 ： “ 你 的 体育 真 不错 。 ” 我 和 妈妈 都 笑 了 。",
-     "e": "Dad looked at my marks, said nothing for a while, and then said, \"Your PE is really good.\" Mum and I both laughed.",
+     "e": "Dad looked at my grades, said nothing for a while, and then said, \"Your PE is really good.\" Mom and I both laughed.",
      "q": "爸爸 看 完 成绩 就 批评 了 作者 。",
-     "qe": "Dad criticised the writer after seeing the marks.",
+     "qe": "Dad criticized the writer after seeing the marks.",
      "a": false
     },
     {
@@ -413,7 +413,7 @@
     },
     {
      "s": "听说 楼下 免费 送 鸡蛋 ， 奶奶 急忙 跑 下 楼 ， 排 了 半 个 小时 队 ， 结果 发现 是 明天 才 送 。",
-     "e": "Hearing that free eggs were being given away downstairs, Grandma rushed down and queued for half an hour, only to find that it wasn't until tomorrow.",
+     "e": "Hearing that free eggs were being given away downstairs, Grandma rushed down and waited in line for half an hour, only to find that it wasn't until tomorrow.",
      "q": "奶奶 今天 没 拿 到 免费 的 鸡蛋 。",
      "qe": "Grandma didn't get any free eggs today.",
      "a": true
@@ -586,7 +586,7 @@
     },
     {
      "t": "同事 刚 被 经理 批评 了 ， 非常 生气 ， 想 马上 去 找 经理 ， 你 说 ：",
-     "e": "Your colleague has just been criticised by the manager. He's furious and wants to go and see the manager at once. You say:",
+     "e": "Your colleague has just been criticized by the manager. He's furious and wants to go and see the manager at once. You say:",
      "o": [
       "等 心情 平静 了 再 去 吧 。",
       "对 ， 马上 去 ， 越 生气 越 好 ！"
@@ -598,14 +598,14 @@
     },
     {
      "t": "朋友 跑 完 十 公里 ， 腿 疼 得 走 不 了 路 ， 样子 很 痛苦 ， 你 说 ：",
-     "e": "A friend has just run ten kilometres. His legs hurt so much he can't walk, and he looks in agony. You say:",
+     "e": "A friend has just run ten kilometers. His legs hurt so much he can't walk, and he looks in agony. You say:",
      "o": [
       "快 坐 下 ， 我 去 给 你 拿 水 。",
       "别 坐 ， 再 跑 十 公里 就 不 疼 了 。"
      ],
      "oe": [
       "Sit down, quick. I'll get you some water.",
-      "Don't sit down. Run another ten kilometres and it won't hurt."
+      "Don't sit down. Run another ten kilometers and it won't hurt."
      ]
     }
    ],
@@ -626,9 +626,9 @@
     },
     {
      "s": "送 女儿 去 大学 那天 ， 妈妈 一直 笑 着 ， 可是 车 一 开 ， 她 的 泪水 就 停 不 下来 了 。",
-     "e": "The day we took my sister to university, Mum smiled the whole time. But as soon as the car pulled away, she couldn't stop her tears.",
+     "e": "The day we took my sister to university, Mom smiled the whole time. But as soon as the car pulled away, she couldn't stop her tears.",
      "q": "离开 女儿 以后 ， 妈妈 流 了 很 多 泪 。",
-     "qe": "Mum shed a lot of tears after leaving her daughter.",
+     "qe": "Mom shed a lot of tears after leaving her daughter.",
      "a": true
     },
     {
@@ -704,7 +704,7 @@
      "o": [
       "A friend had a spare one",
       "A friend sold theirs",
-      "They queued all night"
+      "They waited in line all night"
      ]
     },
     {
@@ -757,7 +757,7 @@
     },
     {
      "a": "昨天 的 足球 比赛 好看 吗 ？",
-     "ae": "Was yesterday's football match good?",
+     "ae": "Was yesterday's soccer match good?",
      "b": "非常 刺激 ， 最后 一 秒 才 赢 。",
      "be": "It was really exciting. We only won in the last second.",
      "x": [
@@ -832,9 +832,9 @@
     },
     {
      "s": "医生 说 ， 是 小狗 救 了 爷爷 的 命 。 它 一直 叫 ， 邻居 过来 看 了 一 眼 ， 才 发现 爷爷 病 倒 了 。",
-     "e": "The doctor said it was the little dog that saved Grandpa's life. It kept barking, so the neighbour came over to take a look and found that Grandpa had collapsed.",
+     "e": "The doctor said it was the little dog that saved Grandpa's life. It kept barking, so the neighbor came over to take a look and found that Grandpa had collapsed.",
      "q": "爷爷 是 自己 去 找 邻居 帮忙 的 。",
-     "qe": "Grandpa went to the neighbour for help himself.",
+     "qe": "Grandpa went to the neighbor for help himself.",
      "a": false
     },
     {
@@ -846,9 +846,9 @@
     },
     {
      "s": "妈妈 在 我们 面前 一直 很 坚强 ， 昨天 我 才 知道 ， 她 住院 的 那 几 天 ， 每天 晚上 都 怕 得 睡 不 着 。",
-     "e": "Mum was always strong in front of us. Only yesterday did I learn that when she was in hospital, she was too scared to sleep every night.",
+     "e": "Mom was always strong in front of us. Only yesterday did I learn that when she was in the hospital, she was too scared to sleep every night.",
      "q": "妈妈 住院 的 时候 其实 很 害怕 。",
-     "qe": "Mum was actually very frightened when she was in hospital.",
+     "qe": "Mom was actually very frightened when she was in the hospital.",
      "a": true
     }
    ]
@@ -858,16 +858,16 @@
    "chats": [
     {
      "a": "他 不 给 我 打电话 ， 我 要 主动 打 吗 ？",
-     "ae": "He doesn't ring me. Should I make the first move and ring him?",
+     "ae": "He doesn't call me. Should I make the first move and call him?",
      "b": "主动 打 吧 ， 何必 等 他 呢 ？",
-     "be": "Go ahead and ring him. Why wait for him?",
+     "be": "Go ahead and call him. Why wait for him?",
      "x": [
       "他 主动 给 你 打 了 三 次 电话 。",
       "我 一直 在 等 你 的 电话 呢 。"
      ],
      "q": "What does the speaker advise?",
      "o": [
-      "Ring him first",
+      "Call him first",
       "Wait for him to ring",
       "Send him a letter"
      ]
@@ -1130,7 +1130,7 @@
      "o": [
       "Too much work",
       "Too little money",
-      "Too small a flat"
+      "Too small an apartment"
      ]
     },
     {
@@ -1183,7 +1183,7 @@
     },
     {
      "a": "放假 了 ， 你 怎么 不 出去 玩 ？",
-     "ae": "You're on holiday. Why don't you go out and have fun?",
+     "ae": "You're on vacation. Why don't you go out and have fun?",
      "b": "一 个 人 在 家 才 是 享受 。",
      "be": "Being at home alone is what I call enjoyment.",
      "x": [
@@ -1272,9 +1272,9 @@
     },
     {
      "s": "妈妈 在 网上 买 了 一 条 裙子 ， 照片 上 美 得 无法 形容 ， 可是 爸爸 看见 以后 说 ： “ 这 条 毛巾 真 大 。 ”",
-     "e": "Mum bought a dress online. In the photo it was beautiful beyond words, but when Dad saw it he said, \"That's a big towel.\"",
+     "e": "Mom bought a dress online. In the photo it was beautiful beyond words, but when Dad saw it he said, \"That's a big towel.\"",
      "q": "爸爸 没 看 出来 那 是 裙子 。",
-     "qe": "Dad didn't realise it was a dress.",
+     "qe": "Dad didn't realize it was a dress.",
      "a": true
     }
    ]

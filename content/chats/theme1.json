@@ -6,7 +6,7 @@
    "chats": [
     {
      "a": "周末 你 去 哪儿 ？",
-     "ae": "Where are you going at the weekend?",
+     "ae": "Where are you going on the weekend?",
      "b": "我 去 看望 外公 。",
      "be": "I'm going to visit my grandpa.",
      "x": [
@@ -93,7 +93,7 @@
      "a": "你 觉得 我 外婆 怎么样 ？",
      "ae": "What do you think of my grandma?",
      "b": "她 对 客人 特别 亲切 。",
-     "be": "She's really warm towards guests.",
+     "be": "She's really warm toward guests.",
      "x": [
       "你 外公 对 客人 特别 亲切 。",
       "外婆 觉得 你 特别 亲切 。"
@@ -178,14 +178,14 @@
    "says": [
     {
      "t": "女儿 第一 天 上 小学 ， 在 学校 门口 哭 了 ， 你 对 她 说 ：",
-     "e": "It's your daughter's first day at primary school and she's crying at the gate. You say to her:",
+     "e": "It's your daughter's first day at elementary school and she's crying at the gate. You say to her:",
      "o": [
       "宝贝 别 怕 ， 妈妈 下午 就 来 接 你 。",
       "宝贝 别 怕 ， 妈妈 下 个 月 就 来 接 你 。"
      ],
      "oe": [
-      "Don't be scared, darling. Mummy will pick you up this afternoon.",
-      "Don't be scared, darling. Mummy will pick you up next month."
+      "Don't be scared, darling. Mommy will pick you up this afternoon.",
+      "Don't be scared, darling. Mommy will pick you up next month."
      ]
     },
     {
@@ -264,13 +264,13 @@
       "Grandpa, I've come to pick you up!",
       "Grandma, are you coming to see me?"
      ],
-     "so": "It’s 姥姥, her mum’s mum. She has been listening for that suitcase all day.",
+     "so": "It’s 姥姥, her mom’s mom. She has been listening for that suitcase all day.",
      "pic": [
       0,
       0
      ],
      "g": [
-      "A neighbour",
+      "A neighbor",
       "Her old teacher",
       "Her grandma"
      ],
@@ -473,14 +473,14 @@
    "says": [
     {
      "t": "你 找 不 到 地铁站 ， 看见 一 位 大妈 在 路边 休息 ， 你 问 她 ：",
-     "e": "You can't find the underground station and see an older lady resting by the road. You ask her:",
+     "e": "You can't find the subway station and see an older lady resting by the road. You ask her:",
      "o": [
       "大妈 ， 请问 地铁站 怎么 走 ？",
       "大妈 ， 请问 您 要 去 哪 个 地铁站 ？"
      ],
      "oe": [
-      "Excuse me, ma'am, how do I get to the underground station?",
-      "Excuse me, ma'am, which underground station are you going to?"
+      "Excuse me, ma'am, how do I get to the subway station?",
+      "Excuse me, ma'am, which subway station are you going to?"
      ]
     },
     {
@@ -537,16 +537,16 @@
     },
     {
      "s": "楼下 来 了 一 名 妇女 ， 打听 老王 住 哪儿 ， 热心 的 邻居 把 她 一直 送 到 了 老王 家 门口 。",
-     "e": "A woman came downstairs asking where Lao Wang lived. A helpful neighbour took her all the way to Lao Wang's door.",
+     "e": "A woman came downstairs asking where Lao Wang lived. A helpful neighbor took her all the way to Lao Wang's door.",
      "q": "邻居 不 知道 老王 住 在 哪儿 。",
-     "qe": "The neighbour didn't know where Lao Wang lived.",
+     "qe": "The neighbor didn't know where Lao Wang lived.",
      "a": false
     },
     {
      "s": "今天 去 新 邻居 家 做客 ， 主人 很 热情 ， 可是 他 家 的 狗 一直 对 着 我 叫 ， 我 没 坐 多久 就 走 了 。",
-     "e": "Visited the new neighbours today. The host was lovely, but the dog kept barking at me, so I didn't stay long.",
+     "e": "Visited the new neighbors today. The host was lovely, but the dog kept barking at me, so I didn't stay long.",
      "q": "作者 很 快 就 离开 了 邻居 家 。",
-     "qe": "The writer left the neighbours' home quite soon.",
+     "qe": "The writer left the neighbors' home quite soon.",
      "a": true
     }
    ]
@@ -686,7 +686,7 @@
      "o": [
       "While dancing",
       "While studying",
-      "Through a neighbour"
+      "Through a neighbor"
      ],
      "h": 1
     },
@@ -735,7 +735,7 @@
     },
     {
      "t": "朋友 头疼 好 几 天 了 ， 可是 一直 不 愿意 去 医院 ， 你 说 ：",
-     "e": "A friend has had a headache for days but still doesn't want to go to hospital. You say:",
+     "e": "A friend has had a headache for days but still doesn't want to go to the hospital. You say:",
      "o": [
       "别 忍 着 了 ， 我 陪 你 去 看 医生 。",
       "别 忍 着 了 ， 你 陪 我 去 看 医生 吧 。"
@@ -822,7 +822,7 @@
      "o": [
       "She failed an exam",
       "She lost her phone",
-      "She fell ill"
+      "She got sick"
      ],
      "h": 0
     },
@@ -838,14 +838,14 @@
      "q": "Where did the coat come from?",
      "o": [
       "A present from Grandma",
-      "A present from Mum",
+      "A present from Mom",
       "Bought with Grandma"
      ],
      "h": 0
     },
     {
      "a": "小王 失恋 了 ， 我们 打电话 劝劝 他 吧 ？",
-     "ae": "Xiao Wang's had his heart broken. Shall we ring him and talk him round?",
+     "ae": "Xiao Wang's had his heart broken. Shall we call him and talk him round?",
      "b": "与其 打电话 劝 ， 不如 去 看看 他 。",
      "be": "Rather than talking to him on the phone, we'd do better to go and see him.",
      "x": [
@@ -961,7 +961,7 @@
     },
     {
      "t": "有 人 打电话 告诉 你 朋友 ， 说 他 得 了 大奖 ， 但是 要 先 付 一千 块 ， 你 说 ：",
-     "e": "Someone rang your friend to say he'd won a big prize but had to pay a thousand yuan first. You say:",
+     "e": "Someone called your friend to say he'd won a big prize but had to pay a thousand yuan first. You say:",
      "o": [
       "千万 别 付 ， 他 是 骗 你 的 ！",
       "太 好 了 ， 快 把 钱 付 给 他 吧 ！"
@@ -1153,7 +1153,7 @@
      "a": "你们 为什么 都 尊敬 王 大爷 ？",
      "ae": "Why do you all respect Uncle Wang?",
      "b": "他 很 热心 ， 邻居 有 事 他 都 帮忙 。",
-     "be": "He's so warm-hearted. He helps whenever a neighbour needs something.",
+     "be": "He's so warm-hearted. He helps whenever a neighbor needs something.",
      "x": [
       "他 刚才 碰见 了 一 个 熟人 。",
       "邻居 有 事 ， 他 从不 帮忙 。"
@@ -1237,7 +1237,7 @@
    "notes": [
     {
      "s": "楼上 的 大爷 和 他 太太 年纪 大 了 ， 儿女 早就 成年 ， 不 在 身边 。 邻居 怕 他们 在 家 没意思 ， 其实 他们 天天 跳舞 、 旅行 ， 忙 得 很 。",
-     "e": "The old man upstairs and his wife are getting on, and their children grew up and left home long ago. The neighbours worry they're bored at home, but in fact they're out dancing and travelling every day, busy as anything.",
+     "e": "The old man upstairs and his wife are getting on, and their children grew up and left home long ago. The neighbors worry they're bored at home, but in fact they're out dancing and traveling every day, busy as anything.",
      "q": "大爷 和 他 太太 每天 在 家 觉得 很 无聊 。",
      "qe": "The old man and his wife are bored at home every day.",
      "a": false
@@ -1442,16 +1442,16 @@
      "a": "这 个 蛋糕 是 在 哪儿 买 的 ？",
      "ae": "Where did you buy this cake?",
      "b": "这 是 我 妈妈 亲自 做 的 。",
-     "be": "My mum made it herself.",
+     "be": "My mom made it herself.",
      "x": [
       "这 是 我 给 妈妈 买 的 。",
       "这 个 蛋糕 是 昨天 买 的 。"
      ],
      "q": "Where did the cake come from?",
      "o": [
-      "Mum made it",
-      "Mum bought it",
-      "Mum was given it"
+      "Mom made it",
+      "Mom bought it",
+      "Mom was given it"
      ],
      "h": 1
     }
@@ -1495,7 +1495,7 @@
     },
     {
      "t": "同事 的 孩子 生病 了 ， 可是 他 今天 晚上 得 加班 ， 你 说 ：",
-     "e": "Your colleague's child is ill, but he has to work late tonight. You say:",
+     "e": "Your colleague's child is sick, but he has to work late tonight. You say:",
      "o": [
       "你 快 回家 吧 ， 我 替 你 加班 。",
       "我 先 回家 了 ， 你 替 我 加班 吧 。"
@@ -1530,7 +1530,7 @@
     },
     {
      "s": "爸爸 说 今天 他 要 亲自 做 晚饭 ， 让 妈妈 休息 ， 结果 七点 半 来 了 一 个 送 外卖 的 小伙子 。",
-     "e": "Dad said he'd make dinner himself today so Mum could rest. Then at half past seven a young man turned up with a takeaway.",
+     "e": "Dad said he'd make dinner himself today so Mom could rest. Then at half past seven a young man turned up with takeout.",
      "q": "他们 今天 的 晚饭 是 爸爸 做 的 。",
      "qe": "Dad made their dinner today.",
      "a": false

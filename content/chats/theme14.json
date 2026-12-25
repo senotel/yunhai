@@ -6,23 +6,23 @@
    "chats": [
     {
      "a": "外卖 放 在 哪儿 了 ？ 我 怎么 没 看见 ？",
-     "ae": "Where did you put the takeaway? I can't see it.",
+     "ae": "Where did you put the takeout? I can't see it.",
      "b": "我 放 在 小区 保安 那儿 了 。",
      "be": "I left it with the security guard at the estate.",
      "x": [
       "外卖 是 十二点 半 送 到 的 。",
       "我 是 在 小区 门口 那 家 店 买 的 。"
      ],
-     "q": "Who has the takeaway?",
+     "q": "Who has the takeout?",
      "o": [
       "The security guard",
-      "A neighbour",
+      "A neighbor",
       "The delivery driver"
      ]
     },
     {
      "a": "我 到 楼下 了 ， 你 家 在 哪个 单元 ？",
-     "ae": "I'm downstairs. Which entrance is your flat in?",
+     "ae": "I'm downstairs. Which entrance is your apartment in?",
      "b": "三 单元 ， 门口 有 一 辆 红 车 。",
      "be": "Entrance three, there's a red car by the door.",
      "x": [
@@ -49,7 +49,7 @@
      "o": [
       "A brother",
       "A thief",
-      "A neighbour"
+      "A neighbor"
      ]
     },
     {
@@ -142,13 +142,13 @@
       "欢迎 你 回来 ， 路上 累 不 累 ？"
      ],
      "oe": [
-      "Have a safe trip, give me a ring when you arrive.",
+      "Have a safe trip, give me a call when you arrive.",
       "Welcome back! Was the journey tiring?"
      ]
     },
     {
      "t": "路上 有 个 找 不 到 妈妈 的 小孩儿 ， 他 一直 在 哭 ， 你 说 ：",
-     "e": "In the street there's a child who can't find his mum and won't stop crying. You say:",
+     "e": "In the street there's a child who can't find his mom and won't stop crying. You say:",
      "o": [
       "别 哭 ， 我 带 你 去 派出所 找 警察 叔叔 。",
       "再 哭 ， 我 就 叫 保安 把 你 带 走 。"
@@ -160,14 +160,14 @@
     },
     {
      "t": "妈妈 忙 着 做饭 ， 弟弟 却 说 洗 碗 不 是 他 的 事 ， 你 说 ：",
-     "e": "Mum is busy cooking, but your little brother says washing up is not his job. You say:",
+     "e": "Mom is busy cooking, but your little brother says washing up is not his job. You say:",
      "o": [
       "这 是 大家 的 家 ， 你 也 有 义务 帮忙 。",
       "你 说 得 对 ， 这 是 妈妈 一 个 人 的 义务 。"
      ],
      "oe": [
       "This home belongs to all of us. You have a duty to help too.",
-      "You're right, that's Mum's duty alone."
+      "You're right, that's Mom's duty alone."
      ]
     },
     {
@@ -193,16 +193,16 @@
     },
     {
      "s": "我们 楼 里 居住 着 一 位 九十 岁 的 奶奶 。 她 每天 自己 买 菜 、 做饭 ， 还 常常 帮 年轻 的 邻居 照顾 孩子 。",
-     "e": "A ninety-year-old granny lives in our building. She does her own shopping and cooking every day, and often helps the young neighbours look after their children.",
+     "e": "A ninety-year-old grandma lives in our building. She does her own shopping and cooking every day, and often helps the young neighbors look after their children.",
      "q": "这 位 奶奶 身体 不 好 ， 需要 邻居 照顾 。",
-     "qe": "This granny is in poor health and needs her neighbours to look after her.",
+     "qe": "This grandma is in poor health and needs her neighbors to look after her.",
      "a": false
     },
     {
      "s": "班级 通知 ： 周六 上午 我们 去 公园 打扫 卫生 。 这 是 集体 活动 ， 希望 每 位 同学 都 来 参与 。 如果 下雨 ， 就 改 到 周日 。",
      "e": "Class notice: On Saturday morning we are going to clean up the park. This is a group activity and we hope every student will take part. If it rains, it will be moved to Sunday.",
      "q": "周六 下雨 的话 ， 活动 就 取消 了 。",
-     "qe": "If it rains on Saturday, the activity will be cancelled.",
+     "qe": "If it rains on Saturday, the activity will be canceled.",
      "a": false
     },
     {
@@ -230,7 +230,7 @@
      "o": [
       "A car accident",
       "A road closure",
-      "A football match"
+      "A soccer match"
      ]
     },
     {
@@ -253,16 +253,16 @@
      "a": "你 怎么 在 猫 的 房间 里 安 了 一 台 电视 ？",
      "ae": "Why have you put a television in the cat's room?",
      "b": "它 喜欢 看 关于 鸟 的 节目 。",
-     "be": "It likes watching programmes about birds.",
+     "be": "It likes watching programs about birds.",
      "x": [
       "它 一 看 电视 就 害怕 得 跑 了 。",
       "电视 是 上 个 星期天 安 的 。"
      ],
      "q": "What does the cat like to watch?",
      "o": [
-      "Bird programmes",
-      "Fish programmes",
-      "Cookery programmes"
+      "Bird programs",
+      "Fish programs",
+      "Cookery programs"
      ]
     },
     {
@@ -276,7 +276,7 @@
      ],
      "q": "When does the coach allow people to be late?",
      "o": [
-      "When they are ill",
+      "When they are sick",
       "When it rains",
       "When there is traffic"
      ]
@@ -315,14 +315,14 @@
     },
     {
      "a": "周末 不 上班 ， 你 通常 几 点 起床 ？",
-     "ae": "When you're off at weekends, what time do you usually get up?",
+     "ae": "When you're off on weekends, what time do you usually get up?",
      "b": "我 一般 要 睡 到 中午 才 起来 。",
      "be": "I generally sleep until noon before getting up.",
      "x": [
       "我 一般 要 到 十二点 才 睡觉 。",
       "上班 的 时候 我 通常 六点 起床 。"
      ],
-     "q": "When does the speaker get up at weekends?",
+     "q": "When does the speaker get up on weekends?",
      "o": [
       "At noon",
       "At six",
@@ -373,7 +373,7 @@
     },
     {
      "t": "妹妹 的 新 裙子 上 倒 了 一点儿 咖啡 ， 她 急 得 快 哭 了 ， 你 说 ：",
-     "e": "Some coffee has been spilt on your little sister's new skirt and she's nearly in tears. You say:",
+     "e": "Some coffee has been spilled on your little sister's new skirt and she's nearly in tears. You say:",
      "o": [
       "这 不 是 什么 大事 ， 洗 洗 就 干净 了 。",
       "这 可是 大事 ， 这 条 裙子 不 能 再 穿 了 。"
@@ -385,7 +385,7 @@
     },
     {
      "t": "你 家 门口 的 路 上 常常 出 事故 ， 邻居 问 你 有 什么 建议 ， 你 说 ：",
-     "e": "There are often accidents on the road outside your home. A neighbour asks what you suggest. You say:",
+     "e": "There are often accidents on the road outside your home. A neighbor asks what you suggest. You say:",
      "o": [
       "应该 有 新 的 措施 ， 比如 限制 车速 。",
       "我 觉得 车 应该 开 得 再 快 一点儿 。"
@@ -399,14 +399,14 @@
    "notes": [
     {
      "s": "电梯 里 的 通知 ： 本 电梯 限制 人数 ， 一 次 最多 只能 坐 十 个 人 。 早上 人 多 ， 住 在 三 楼 以下 的 人 ， 请 走 楼梯 。",
-     "e": "Notice in the lift: Numbers are limited in this lift; at most ten people may ride at a time. It is busy in the mornings, so anyone living below the third floor, please use the stairs.",
+     "e": "Notice in the elevator: Numbers are limited in this elevator; at most ten people may ride at a time. It is busy in the mornings, so anyone living below the third floor, please use the stairs.",
      "q": "这个 电梯 可以 同时 坐 十五 个 人 。",
-     "qe": "This lift can take fifteen people at once.",
+     "qe": "This elevator can take fifteen people at once.",
      "a": false
     },
     {
      "s": "今天 ， 我们 公司 某 位 同事 违反 规定 ， 把 狗 带 到 了 办公室 。 没 想到 经理 没有 生气 ， 还 出去 给 狗 买 了 饼干 。",
-     "e": "Today a certain colleague at our company broke the rules and brought a dog to the office. To our surprise the manager wasn't angry, and even went out to buy the dog some biscuits.",
+     "e": "Today a certain colleague at our company broke the rules and brought a dog to the office. To our surprise the manager wasn't angry, and even went out to buy the dog some cookies.",
      "q": "经理 对 这 只 狗 很 友好 。",
      "qe": "The manager was very friendly to the dog.",
      "a": true
@@ -459,7 +459,7 @@
      "o": [
       "The company",
       "The manager",
-      "The travellers"
+      "The travelers"
      ]
     },
     {
@@ -546,7 +546,7 @@
      "a": "公司 这些 旧 电脑 应该 怎么 处理 ？",
      "ae": "What should we do with the company's old computers?",
      "b": "送 给 农村 的 小学 吧 。",
-     "be": "Let's give them to a primary school in the countryside.",
+     "be": "Let's give them to an elementary school in the countryside.",
      "x": [
       "这些 旧 电脑 是 八 年 前 买 的 。",
       "新 电脑 下 个 星期 才 能 送 到 。"
@@ -574,7 +574,7 @@
     },
     {
      "t": "你 不 小心 把 邻居 的 手机 掉 进 了 水 里 ， 手机 打 不 开 了 ， 你 说 ：",
-     "e": "You've accidentally dropped your neighbour's phone in water and it won't turn on. You say:",
+     "e": "You've accidentally dropped your neighbor's phone in water and it won't turn on. You say:",
      "o": [
       "真 对不起 ， 你 的 损失 由 我 负责 。",
       "没 关系 ， 你 的 损失 由 你 自己 承担 。"
@@ -586,19 +586,19 @@
     },
     {
      "t": "妈妈 给 了 哥哥 两 块 巧克力 ， 却 只 给 了 你 一 块 ， 你 说 ：",
-     "e": "Mum has given your brother two pieces of chocolate but only one to you. You say:",
+     "e": "Mom has given your brother two pieces of chocolate but only one to you. You say:",
      "o": [
       "这 不 公平 ， 我 也 要 两 块 ！",
       "谢谢 妈妈 ， 我 比 哥哥 多 一 块 。"
      ],
      "oe": [
       "That's not fair, I want two as well!",
-      "Thanks, Mum, I've got one more than my brother."
+      "Thanks, Mom, I've got one more than my brother."
      ]
     },
     {
      "t": "你 想 租 房子 ， 房东 让 你 马上 签 协议 ， 可是 你 还 没 看 内容 ， 你 说 ：",
-     "e": "You want to rent a flat. The landlord tells you to sign the agreement at once, but you haven't read it yet. You say:",
+     "e": "You want to rent an apartment. The landlord tells you to sign the agreement at once, but you haven't read it yet. You say:",
      "o": [
       "请 等 一下 ， 我 想 先 仔细 看 看 。",
       "这 份 协议 的 内容 我 已经 看 了 三 遍 。"
@@ -619,7 +619,7 @@
     },
     {
      "s": "有人 在 网上 说 楼下 的 饭馆 没有 证件 。 我 去 问 了 一下 ， 事实 不 是 这样 ， 他们 是 合法 的 ， 证件 就 挂 在 门口 。",
-     "e": "Someone said online that the restaurant downstairs had no licence. I went and asked, and that isn't the case: they're perfectly legal, and the licence is hanging by the door.",
+     "e": "Someone said online that the restaurant downstairs had no license. I went and asked, and that isn't the case: they're perfectly legal, and the license is hanging by the door.",
      "q": "网上 的 说法 是 错 的 。",
      "qe": "What was said online is wrong.",
      "a": true
@@ -727,16 +727,16 @@
      "a": "你 跟 妻子 有 矛盾 的 时候 怎么办 ？",
      "ae": "What do you do when you and your wife have a disagreement?",
      "b": "哪怕 我 没有 错 ， 也 先 道歉 。",
-     "be": "Even if I'm not wrong, I apologise first.",
+     "be": "Even if I'm not wrong, I apologize first.",
      "x": [
       "哪怕 天气 不 好 ， 我 也 去 跑步 。",
       "我 妻子 跟 同事 有 矛盾 。"
      ],
      "q": "What does the husband do?",
      "o": [
-      "He apologises first",
+      "He apologizes first",
       "He goes for a walk",
-      "He waits for her to apologise"
+      "He waits for her to apologize"
      ]
     },
     {
@@ -825,16 +825,16 @@
    "notes": [
     {
      "s": "学校 食堂 改革 以后 ， 菜 的 种类 多 了 ， 价格 却 没 变 。 以前 大家 都 爱 点 外卖 ， 现在 中午 去 食堂 要 排队 二十 分钟 。",
-     "e": "Since the school canteen was reformed there have been more kinds of dishes, yet prices haven't changed. Everyone used to order takeaway; now you have to queue for twenty minutes at lunchtime.",
+     "e": "Since the school canteen was reformed there have been more kinds of dishes, yet prices haven't changed. Everyone used to order takeout; now you have to wait in line for twenty minutes at lunchtime.",
      "q": "现在 去 食堂 吃饭 的 人 比 以前 多 。",
      "qe": "More people eat in the canteen now than before.",
      "a": true
     },
     {
      "s": "妈妈 给 全家 制定 了 一 个 新 规定 ： 吃饭 的 时候 ， 谁 都 不 能 看 手机 。 没 想到 ， 第一 个 违反 规定 的 就是 她 自己 。",
-     "e": "Mum laid down a new rule for the whole family: nobody may look at their phone during meals. Unexpectedly, the first person to break the rule was Mum herself.",
+     "e": "Mom laid down a new rule for the whole family: nobody may look at their phone during meals. Unexpectedly, the first person to break the rule was Mom herself.",
      "q": "妈妈 吃饭 的 时候 从来 不 看 手机 。",
-     "qe": "Mum never looks at her phone while eating.",
+     "qe": "Mom never looks at her phone while eating.",
      "a": false
     },
     {
@@ -885,7 +885,7 @@
      "o": [
       "The president",
       "A film star",
-      "A football coach"
+      "A soccer coach"
      ]
     },
     {
@@ -956,7 +956,7 @@
      "a": "手机 支付 在 你们 村 里 普及 了 吗 ？",
      "ae": "Has mobile payment become common in your village?",
      "b": "早 就 普及 了 ， 连 我 奶奶 都 会 用 。",
-     "be": "Ages ago. Even my gran knows how to use it.",
+     "be": "Ages ago. Even my grandma knows how to use it.",
      "x": [
       "早 就 普及 了 ， 可是 村 里 没 人 用 。",
       "还 没 普及 ， 连 我 奶奶 都 会 用 。"
@@ -1052,7 +1052,7 @@
     },
     {
      "s": "我 丈夫 是 体育 老师 。 在 他 的 推动 下 ， 学校 每天 多 了 一 个 小时 的 运动 时间 ， 生病 的 学生 也 比 以前 少 了 。",
-     "e": "My husband is a PE teacher. Thanks to his efforts, the school now has an extra hour of exercise every day, and fewer students fall ill than before.",
+     "e": "My husband is a PE teacher. Thanks to his efforts, the school now has an extra hour of exercise every day, and fewer students get sick than before.",
      "q": "学生 们 的 身体 比 以前 好 了 。",
      "qe": "The students are in better health than before.",
      "a": true
@@ -1073,14 +1073,14 @@
      "a": "你们 上班 族 中午 一般 吃 什么 ？",
      "ae": "What do you office workers usually eat at lunchtime?",
      "b": "我们 办公室 的 人 都 点 外卖 。",
-     "be": "Everyone in our office orders takeaway.",
+     "be": "Everyone in our office orders takeout.",
      "x": [
       "我们 办公室 的 人 中午 都 不 睡觉 。",
       "上班 族 一般 十二点 吃 午饭 。"
      ],
      "q": "What do they do for lunch?",
      "o": [
-      "Order takeaway",
+      "Order takeout",
       "Eat in the canteen",
       "Bring food from home"
      ]
@@ -1089,12 +1089,12 @@
      "a": "你 要 一 个 人 去 爬 雪山 ， 家人 没 阻止 你 吗 ？",
      "ae": "You're going to climb a snowy mountain alone? Didn't your family try to stop you?",
      "b": "没有 ， 妈妈 反而 给 我 买 了 新 鞋 。",
-     "be": "No, on the contrary, Mum bought me new shoes.",
+     "be": "No, on the contrary, Mom bought me new shoes.",
      "x": [
       "没有 ， 妈妈 不 让 我 出门 。",
       "我 家人 都 没有 爬 过 雪山 。"
      ],
-     "q": "What did Mum do?",
+     "q": "What did Mom do?",
      "o": [
       "Bought new shoes",
       "Hid the old shoes",
@@ -1167,7 +1167,7 @@
     },
     {
      "a": "你 刚才 怎么 没 认 出 我 来 ？",
-     "ae": "How come you didn't recognise me just now?",
+     "ae": "How come you didn't recognize me just now?",
      "b": "你 的 头发 变 短 了 ， 还 戴 了 眼镜 。",
      "be": "Your hair's got shorter and you're wearing glasses too.",
      "x": [
@@ -1251,7 +1251,7 @@
    "notes": [
     {
      "s": "今天 看 了 一 个 节目 ， 说 塑料 垃圾 正在 威胁 许多 海洋 动物 的 生命 。 我 决定 从 明天 起 ， 出门 自己 带 杯子 和 勺子 。",
-     "e": "Today I watched a programme that said plastic waste is threatening the lives of many sea creatures. I've decided that from tomorrow I'll take my own cup and spoon when I go out.",
+     "e": "Today I watched a program that said plastic waste is threatening the lives of many sea creatures. I've decided that from tomorrow I'll take my own cup and spoon when I go out.",
      "q": "我 想 少 用 塑料 做 的 东西 。",
      "qe": "I want to use fewer things made of plastic.",
      "a": true
@@ -1265,7 +1265,7 @@
     },
     {
      "s": "奶奶 常 说 ， 每 个 人 都 有 其 优点 。 哥哥 学习 特别 好 ， 我 不行 ， 不过 全家 人 都 说 ， 我 做 的 饺子 最 好吃 。",
-     "e": "Granny often says everyone has their strengths. My brother is very good at studying and I'm not, but the whole family says my dumplings are the tastiest.",
+     "e": "Grandma often says everyone has their strengths. My brother is very good at studying and I'm not, but the whole family says my dumplings are the tastiest.",
      "q": "全家 学习 最 好 的 是 我 。",
      "qe": "I'm the best in the family at studying.",
      "a": false

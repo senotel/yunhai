@@ -2,7 +2,7 @@
 // Every page: does each thing that can be pressed change when pressed, is it big enough, does it sound
 const { chromium } = require('playwright');
 let fail=0;
-const PAGES=(process.argv[2]||'learn,discover,cloud,progress,me,settings,settings.more,settings.licences,streak,review,cards,courses,courses.summit,cloud.dictionary,cloud.dictionary.lv5,cloud.dictionary.学习,cloud.explorer,cloud.translate,cloud.analyze,cloud.pronunciation,tools.tones,plan,words,t1u1,week').split(',');
+const PAGES=(process.argv[2]||'learn,discover,cloud,progress,me,settings,settings.more,settings.licenses,streak,review,cards,courses,courses.summit,cloud.dictionary,cloud.dictionary.lv5,cloud.dictionary.学习,cloud.explorer,cloud.translate,cloud.analyze,cloud.pronunciation,tools.tones,plan,words,t1u1,week').split(',');
 (async()=>{ const b=await chromium.launch(); const tot={}; const one=async pages=>{ const p=await b.newPage({viewport:{width:393,height:852},colorScheme:'light'}); 
 await p.addInitScript(()=>{ if(!localStorage['pomron.v1']){const t=Date.now(),done={},cards={}; for(const u of ['t1u1','t1u2'])'l1 l2 l3 l4 p1 p2 p3 p4 x1 r1 r2 t1 t2 d s k v'.split(' ').forEach(n=>done[u+'.'+n]={t:t-3*864e5,s:95}); ['姥姥','姥爷','外公','外婆','看望','亲人','亲切','宝贝'].forEach((k,i)=>cards[k]={s:3,d:5,t:t-9e8,due:t-1e8,n:2,l:0,g:2,gd:1}); localStorage['pomron.v1']=JSON.stringify({done,cards,stars:{},days:{},opt:{t,rd:1,sn:1,show:'new'}});} });
 for(const h of pages){ await p.goto('http://localhost:8130/'); await p.waitForSelector('#tabs a'); await p.waitForTimeout(300); await p.evaluate(h=>{location.hash=h},h); await p.waitForTimeout(1100);

@@ -41,9 +41,9 @@
       },
       {
        "k": "围绕",
-       "g": "to centre on; to go around",
+       "g": "to center on; to go around",
        "s": "今天 的 会议 主要 围绕 房租 问题 进行 讨论 。",
-       "e": "Today's meeting mainly centres on discussing the issue of rent.",
+       "e": "Today's meeting mainly centers on discussing the issue of rent.",
        "x": [
         "离开",
         "参加"
@@ -118,7 +118,7 @@
      ],
      "grammar": {
       "p": "从……（的）角度（来）看",
-      "n": "\"From the point of view of ...\": put a person or a field between 从 and 角度, then give the judgement. 看 can be replaced by 说 or 考虑. Don't leave out 从.",
+      "n": "\"From the point of view of ...\": put a person or a field between 从 and 角度, then give the judgment. 看 can be replaced by 说 or 考虑. Don't leave out 从.",
       "ex": [
        {
         "s": "从 健康 的 角度 来 看 ， 你 应该 早 点儿 睡 。",
@@ -149,7 +149,7 @@
       {
        "w": "小张",
        "s": "那 我 围绕 “ 学生 如何 安排 时间 ” 来 讲 ？",
-       "e": "Then what if I centre it on \"how students can organise their time\"?"
+       "e": "Then what if I center it on \"how students can organize their time\"?"
       },
       {
        "w": "李老师",
@@ -305,7 +305,7 @@
       "ex": [
        {
         "s": "哪怕 再 忙 ， 他 也 每天 给 妈妈 打 电话 。",
-        "e": "However busy he is, he phones his mum every day."
+        "e": "However busy he is, he phones his mom every day."
        },
        {
         "s": "哪怕 大家 都 反对 ， 我 也 要 试 一 试 。",
@@ -377,9 +377,9 @@
      "words": [
       {
        "k": "赞成",
-       "g": "to approve of, to be in favour",
+       "g": "to approve of, to be in favor",
        "s": "大部分 同学 都 赞成 周末 去 爬山 ， 只有 两 个 人 反对 。",
-       "e": "Most of the classmates are in favour of going hiking at the weekend; only two are against.",
+       "e": "Most of the classmates are in favor of going hiking on the weekend; only two are against.",
        "x": [
         "说服",
         "批评"
@@ -421,7 +421,7 @@
        "k": "承认",
        "g": "to admit, to acknowledge",
        "s": "他 终于 承认 是 自己 弄 坏 了 电脑 ， 还 道 了 歉 。",
-       "e": "He finally admitted that he was the one who broke the computer, and apologised.",
+       "e": "He finally admitted that he was the one who broke the computer, and apologized.",
        "x": [
         "赞成",
         "允许"
@@ -496,7 +496,7 @@
       {
        "w": "经理",
        "s": "我 想 周六 也 开门 ， 大家 赞成 吗 ？",
-       "e": "I'd like to open on Saturdays too. Are you all in favour?"
+       "e": "I'd like to open on Saturdays too. Are you all in favor?"
       },
       {
        "w": "小李",
@@ -570,7 +570,7 @@
        "k": "居然",
        "g": "unexpectedly, to one's surprise",
        "s": "这么 简单 的 字 ， 你 居然 不 认识 ？",
-       "e": "Such a simple character, and you don't recognise it?",
+       "e": "Such a simple character, and you don't recognize it?",
        "x": [
         "最好",
         "稍微"
@@ -1036,7 +1036,7 @@
        "k": "相对",
        "g": "relatively; relative; opposite",
        "s": "和 市区 相比 ， 郊区 的 房租 相对 便宜 一些 。",
-       "e": "Compared with the city centre, rents in the suburbs are relatively cheap.",
+       "e": "Compared with the city center, rents in the suburbs are relatively cheap.",
        "x": [
         "互相",
         "亲自"
@@ -1400,7 +1400,7 @@
        "k": "在于",
        "g": "to lie in, to depend on",
        "s": "学 语言 的 关键 在于 多 说 多 练 。",
-       "e": "The key to learning a language lies in speaking and practising a lot.",
+       "e": "The key to learning a language lies in speaking and practicing a lot.",
        "x": [
         "属于",
         "敢于"
@@ -1438,7 +1438,7 @@
       },
       {
        "k": "不利",
-       "g": "unfavourable, harmful",
+       "g": "unfavorable, harmful",
        "s": "天气 太 干 ， 对 茶树 的 成长 非常 不利 。",
        "e": "The weather is too dry, which is very bad for the growth of the tea plants.",
        "x": [
@@ -1551,7 +1551,7 @@
     "p": [
      {
       "s": "离 比赛 只有 十 天 了 ， 晓雨 第一 次 在 大家 面前 练习 。 她 的 结论 是 ： 老店 比 新店 好 。",
-      "e": "With only ten days until the competition, Xiaoyu practised in front of everyone for the first time. Her conclusion was: old shops are better than new ones."
+      "e": "With only ten days until the competition, Xiaoyu practiced in front of everyone for the first time. Her conclusion was: old shops are better than new ones."
      },
      {
       "s": "她 刚 讲 完 ， 陈浩 就 说 ： “ 太 主观 了 。 你 的 依据 是 什么 ？ ” “ 客人 都 这么 说 啊 ！ ”",
@@ -1761,7 +1761,7 @@
       {
        "w": "周岚",
        "s": "主要 依靠 邻居 的 帮助 ， 大家 一起 动手 修 路 。",
-       "e": "Mainly by relying on our neighbours' help. We all got to work and built a road together."
+       "e": "Mainly by relying on our neighbors' help. We all got to work and built a road together."
       },
       {
        "w": "记者",
@@ -2019,7 +2019,7 @@
       },
       {
        "k": "围",
-       "g": "to surround, to gather round",
+       "g": "to surround, to gather around",
        "s": "孩子 们 围 着 老师 坐 着 ， 听 她 讲 故事 。",
        "e": "The children are sitting around the teacher, listening to her tell a story.",
        "x": [
@@ -2121,7 +2121,7 @@
       {
        "w": "小张",
        "s": "结束 以后 ， 好多 人 围 着 我 提 问题 。",
-       "e": "Afterwards, lots of people gathered round me asking questions."
+       "e": "Afterwards, lots of people gathered around me asking questions."
       },
       {
        "w": "小李",
@@ -2258,22 +2258,22 @@
       {
        "w": "小王",
        "s": "城市 越 大 ， 越 需要 好 邻居 。",
-       "e": "The bigger the city, the more it needs good neighbours."
+       "e": "The bigger the city, the more it needs good neighbors."
       },
       {
        "w": "老师",
        "s": "为什么 要 强调 邻居 呢 ？",
-       "e": "Why stress neighbours?"
+       "e": "Why stress neighbors?"
       },
       {
        "w": "小王",
        "s": "邻居 关系 密切 ， 遇到 困难 就 有 人 帮 。",
-       "e": "When neighbours are close, there's someone to help when things get hard."
+       "e": "When neighbors are close, there's someone to help when things get hard."
       },
       {
        "w": "老师",
        "s": "在 年轻人 当中 ， 认识 邻居 的 人 多 吗 ？",
-       "e": "Among young people, do many know their neighbours?"
+       "e": "Among young people, do many know their neighbors?"
       },
       {
        "w": "小王",
@@ -2326,7 +2326,7 @@
      },
      {
       "s": "“ 我 姥姥 的 茶馆 曾经 就是 这样 。 那 段 日子 很 艰苦 ， 我们 依靠 的 是 邻居 和 朋友 。 正如 姥姥 说 的 ， 茶 凉 了 可以 再 倒 ， 人 走 了 就 难以 再 见 。 总之 ， 老店 能 活 下来 ， 是 因为 人 。 ”",
-      "e": "\"My grandmother's teahouse was once like that. Those were hard days, and what we relied on was neighbours and friends. As Grandma says, when tea goes cold you can pour another cup, but when people leave it's hard to meet again. In short, an old shop survives because of people.\""
+      "e": "\"My grandmother's teahouse was once like that. Those were hard days, and what we relied on was neighbors and friends. As Grandma says, when tea goes cold you can pour another cup, but when people leave it's hard to meet again. In short, an old shop survives because of people.\""
      },
      {
       "s": "大家 都 站 了 起来 。 随后 ， 一 个 女孩儿 跑 过来 问 ： “ 我 奶奶 也 有 一 家 小店 ， 我 该 从 哪儿 动手 呢 ？ ”",
@@ -2338,7 +2338,7 @@
      },
      {
       "s": "院子 里 ， 大家 围 着 桌子 看 姥姥 和 周明 下 棋 。 “ 四十 年 了 ， 你 还是 如此 粗心 ！ ” “ 我 绝对 没 看 错 ！ ”",
-      "e": "In the courtyard, everyone gathered round the table to watch Grandma and Zhou Ming play chess. \"Forty years, and you're still this careless!\" \"I absolutely did not misread it!\""
+      "e": "In the courtyard, everyone gathered around the table to watch Grandma and Zhou Ming play chess. \"Forty years, and you're still this careless!\" \"I absolutely did not misread it!\""
      },
      {
       "s": "晓雨 笑 着 给 他们 倒 茶 。 一 阵 清风 吹 过 ， 满 院子 都 是 茶 香 。",

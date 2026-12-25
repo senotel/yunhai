@@ -135,7 +135,7 @@
       {
        "w": "老师",
        "s": "上 星期 的 班级 晚会 ， 就是 他 独立 安排 的 。",
-       "e": "He organised last week's class party all on his own."
+       "e": "He organized last week's class party all on his own."
       },
       {
        "w": "妈妈",
@@ -247,7 +247,7 @@
        "k": "闲",
        "g": "idle, not busy",
        "s": "他 是 个 闲 不 住 的 人 ， 周末 也 要 找 点儿 事 做 。",
-       "e": "He can't bear to be idle and has to find something to do even at weekends.",
+       "e": "He can't bear to be idle and has to find something to do even on weekends.",
        "x": [
         "丑",
         "催"
@@ -424,7 +424,7 @@
       "ex": [
        {
         "s": "他 不但 没 道歉 ， 反而 说 我 太 敏感 。",
-        "e": "Not only did he not apologise; he said I was too sensitive."
+        "e": "Not only did he not apologize; he said I was too sensitive."
        },
        {
         "s": "休息 了 两 天 ， 他 的 病 不但 没 好 ， 反而 更 重 了 。",
@@ -441,7 +441,7 @@
       {
        "w": "丽丽",
        "s": "你 迟到 一 个 小时 ， 不但 不 道歉 ， 反而 催 我 点 菜 。",
-       "e": "You're an hour late, and instead of apologising you rush me to order."
+       "e": "You're an hour late, and instead of apologizing you rush me to order."
       },
       {
        "w": "大伟",
@@ -536,7 +536,7 @@
       },
       {
        "k": "熟练",
-       "g": "skilled, practised",
+       "g": "skilled, practiced",
        "s": "他 开 了 十 年 车 ， 动作 非常 熟练 。",
        "e": "He's been driving for ten years and handles the car with great skill.",
        "x": [
@@ -613,7 +613,7 @@
       {
        "w": "学生",
        "s": "您 开 得 这么 熟练 ， 开 了 多少 年 了 ？",
-       "e": "You drive so skilfully. How many years have you been driving?"
+       "e": "You drive so skillfully. How many years have you been driving?"
       },
       {
        "w": "教练",
@@ -813,7 +813,7 @@
        "k": "想象",
        "g": "to imagine",
        "s": "我 不 敢 想象 没有 手机 的 生活 会 怎么样 。",
-       "e": "I daren't imagine what life without a mobile phone would be like.",
+       "e": "I daren't imagine what life without a cell phone would be like.",
        "x": [
         "催",
         "失误"
@@ -940,7 +940,7 @@
        "k": "想念",
        "g": "to miss, to long for",
        "s": "在 国外 的 时候 ， 我 最 想念 妈妈 做 的 菜 。",
-       "e": "When I was abroad, what I missed most was my mum's cooking.",
+       "e": "When I was abroad, what I missed most was my mom's cooking.",
        "x": [
         "失眠",
         "催"
@@ -1020,7 +1020,7 @@
       {
        "w": "小红",
        "s": "已经 不 在 了 。 他 太 想念 她 ， 哪怕 生病 也 要 写 。",
-       "e": "She has passed away. He misses her so much that he writes even when he's ill."
+       "e": "She has passed away. He misses her so much that he writes even when he's sick."
       },
       {
        "w": "小丽",
@@ -1173,7 +1173,7 @@
       {
        "w": "记者",
        "s": "李 奶奶 ， 您 和 您 丈夫 是 怎么 认识 的 ？",
-       "e": "Granny Li, how did you and your husband meet?"
+       "e": "Grandma Li, how did you and your husband meet?"
       },
       {
        "w": "李奶奶",
@@ -1290,7 +1290,7 @@
        "k": "乐观",
        "g": "optimistic",
        "s": "虽然 病 得 很 重 ， 他 还是 很 乐观 ， 每天 都 笑 。",
-       "e": "Although he's seriously ill, he's still optimistic and smiles every day.",
+       "e": "Although he's seriously sick, he's still optimistic and smiles every day.",
        "x": [
         "消极",
         "陌生"
@@ -1952,7 +1952,7 @@
        "k": "享受",
        "g": "to enjoy",
        "s": "周末 他 喜欢 躺 在 草地 上 ， 享受 阳光 。",
-       "e": "At weekends he likes to lie on the grass and enjoy the sunshine.",
+       "e": "On weekends he likes to lie on the grass and enjoy the sunshine.",
        "x": [
         "催",
         "形容"

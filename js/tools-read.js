@@ -66,7 +66,7 @@ async function story(u) {
 let guide = null;
 const getGuide = () => guide ||= fetch('content/guide.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(e => { guide = null; throw e; });
 const sent = ([z, p, e, m]) => { const t = z.split(' '), py = p.split(' '); let j = 0; return { t, p: t.map(x => isPunct(x) ? '' : py[j++] || ''), e, m }; };
-const GBd = k => new Date(k + 'T12:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+const GBd = k => new Date(k + 'T12:00').toLocaleDateString('en-US', { day: 'numeric', month: 'long', year: 'numeric' });
 export async function chinaPage(id) {
   setRedraw(() => chinaPage(id));
   const box = page('tguide', 'Going to China', '', { back: id ? '#tools.china' : '#cloud', scope: false }), t = R.n; loading(box, 'Opening the guide');

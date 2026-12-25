@@ -75,7 +75,7 @@
        "k": "软",
        "g": "soft; weak, limp",
        "s": "跑 完 十 公里 ， 他 腿 都 软 了 ， 站 都 站 不 住 。",
-       "e": "After running ten kilometres his legs were like jelly and he couldn't even stand.",
+       "e": "After running ten kilometers his legs were like jelly and he couldn't even stand.",
        "x": [
         "甜",
         "咸"
@@ -85,7 +85,7 @@
        "k": "硬",
        "g": "hard, stiff",
        "s": "这 块 饼干 太 硬 了 ， 姥姥 咬 不 动 。",
-       "e": "This biscuit is too hard; Grandma can't bite through it.",
+       "e": "This cookie is too hard; Grandma can't bite through it.",
        "x": [
         "软",
         "薄"
@@ -242,7 +242,7 @@
        "k": "加速",
        "g": "to speed up, to accelerate",
        "s": "最后 一百 米 ， 他 突然 加速 ， 跑 到 了 第一 。",
-       "e": "In the last hundred metres he suddenly sped up and moved into first place.",
+       "e": "In the last hundred meters he suddenly sped up and moved into first place.",
        "x": [
         "休息",
         "摔倒"
@@ -279,12 +279,12 @@
       {
        "w": "王大爷",
        "s": "不 累 ， 我 每 天 步行 五 公里 。",
-       "e": "No. I walk five kilometres every day."
+       "e": "No. I walk five kilometers every day."
       },
       {
        "w": "马克",
        "s": "五 公里 ？ 您 看 ， 我 脸上 全 是 汗水 。",
-       "e": "Five kilometres? Look, my face is covered in sweat."
+       "e": "Five kilometers? Look, my face is covered in sweat."
       },
       {
        "w": "王大爷",
@@ -294,7 +294,7 @@
       {
        "w": "马克",
        "s": "那 我 明天 也 来 ， 不过 只 走 两 公里 。",
-       "e": "Then I'll come tomorrow too, but only for two kilometres."
+       "e": "Then I'll come tomorrow too, but only for two kilometers."
       },
       {
        "w": "王大爷",
@@ -676,7 +676,7 @@
      },
      {
       "s": "车 加速 向 医院 开 去 。 这时 ， 姥姥 慢慢 睁开 眼睛 ， 小声 说 ： “ 茶馆 的 灯 ， 别 关 。 ”",
-      "e": "The ambulance sped towards the hospital. Just then Grandma slowly opened her eyes and whispered, \"The teahouse lights. Don't turn them off.\""
+      "e": "The ambulance sped toward the hospital. Just then Grandma slowly opened her eyes and whispered, \"The teahouse lights. Don't turn them off.\""
      }
     ],
     "qs": [
@@ -715,7 +715,7 @@
    "zh": "在医院里",
    "lessons": [
     {
-     "en": "Forms and Queues",
+     "en": "Forms and Lines",
      "zh": "挂号和手续",
      "words": [
       {
@@ -940,7 +940,7 @@
        "k": "立即",
        "g": "immediately (formal)",
        "s": "医生 说 他 必须 立即 住院 ， 一 天 也 不 能 等 。",
-       "e": "The doctor said he must be hospitalised immediately; it couldn't wait even one day.",
+       "e": "The doctor said he must be hospitalized immediately; it couldn't wait even one day.",
        "x": [
         "从来",
         "互相"
@@ -970,7 +970,7 @@
       {
        "w": "大夫",
        "s": "我们 的 诊断 是 肺炎 ， 他 必须 立即 住院 。",
-       "e": "Our diagnosis is pneumonia. He must be hospitalised at once."
+       "e": "Our diagnosis is pneumonia. He must be hospitalized at once."
       },
       {
        "w": "儿子",
@@ -990,7 +990,7 @@
       {
        "w": "大夫",
        "s": "能 。 住院 十 天 左右 ， 应该 就 可以 回家 。",
-       "e": "Yes. After about ten days in hospital he should be able to go home."
+       "e": "Yes. After about ten days in the hospital he should be able to go home."
       },
       {
        "w": "儿子",
@@ -1625,7 +1625,7 @@
       },
       {
        "k": "有利",
-       "g": "advantageous, favourable",
+       "g": "advantageous, favorable",
        "s": "安静 的 环境 对 病人 休息 有利 。",
        "e": "A quiet environment is good for patients' rest.",
        "x": [
@@ -1799,7 +1799,7 @@
        "k": "缩短",
        "g": "to shorten, to cut (time, distance)",
        "s": "网上 挂号 大大 缩短 了 病人 排队 的 时间 。",
-       "e": "Online registration has greatly shortened the time patients spend queueing.",
+       "e": "Online registration has greatly shortened the time patients spend waiting in line.",
        "x": [
         "参观",
         "打扫"
@@ -1933,7 +1933,7 @@
        "k": "体验",
        "g": "to experience, to try first-hand",
        "s": "周末 ， 学生 们 去 医院 体验 了 一 天 护士 的 工作 。",
-       "e": "At the weekend the students went to the hospital to experience a nurse's work for a day.",
+       "e": "On the weekend the students went to the hospital to experience a nurse's work for a day.",
        "x": [
         "通知",
         "禁止"
@@ -1963,7 +1963,7 @@
        "k": "加深",
        "g": "to deepen",
        "s": "住院 的 这 段 时间 加深 了 她们 母女 之间 的 感情 。",
-       "e": "This time in hospital has deepened the affection between mother and daughter.",
+       "e": "This time in the hospital has deepened the affection between mother and daughter.",
        "x": [
         "加班",
         "加油"
@@ -1988,7 +1988,7 @@
       {
        "w": "小雪",
        "s": "听说 你 周末 去 养老院 体验 生活 了 ？",
-       "e": "I hear you went to see what life is like in a care home at the weekend?"
+       "e": "I hear you went to see what life is like in a care home on the weekend?"
       },
       {
        "w": "小东",

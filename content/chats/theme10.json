@@ -54,14 +54,14 @@
     },
     {
      "a": "你 的 发音 真 好 ， 是 怎么 练 的 ？",
-     "ae": "Your pronunciation is really good. How did you practise?",
+     "ae": "Your pronunciation is really good. How did you practice?",
      "b": "每天 跟 着 广播 念 半 个 小时 。",
      "be": "I read along with the radio for half an hour every day.",
      "x": [
       "我 是 三 年 前 开始 练 发音 的 。",
       "是 在 学校 旁边 的 公园 里 练 的 。"
      ],
-     "q": "How does the speaker practise?",
+     "q": "How does the speaker practice?",
      "o": [
       "Reading along with the radio",
       "Singing along with the radio",
@@ -86,30 +86,30 @@
     },
     {
      "a": "你 是 怎么 记住 这么 多 词汇 的 ？",
-     "ae": "How did you memorise so much vocabulary?",
+     "ae": "How did you memorize so much vocabulary?",
      "b": "没有 别的 办法 ， 就是 反复 练习 。",
-     "be": "There's no other way. It's just practising over and over.",
+     "be": "There's no other way. It's just practicing over and over.",
      "x": [
       "没有 办法 ， 我 一 个 词 也 记 不 住 。",
       "我 是 从 去年 开始 学习 词汇 的 。"
      ],
      "q": "How did the speaker learn so many words?",
      "o": [
-      "By practising again and again",
+      "By practicing again and again",
       "By reading again and again",
       "By writing each word once"
      ]
     },
     {
      "a": "妈妈 刚才 为什么 生气 了 ？",
-     "ae": "Why did Mum get angry just now?",
+     "ae": "Why did Mom get angry just now?",
      "b": "因为 一 句 话 她 重复 了 五 遍 。",
      "be": "Because she had to repeat one sentence five times.",
      "x": [
       "妈妈 是 五 分钟 以前 生气 的 。",
       "因为 你 的 话 让 她 特别 高兴 。"
      ],
-     "q": "Why was Mum annoyed?",
+     "q": "Why was Mom annoyed?",
      "o": [
       "She had to repeat herself",
       "She was asked five questions",
@@ -202,12 +202,12 @@
      "s": "老师 说 ， 学 词汇 不 能 只 重复 地 写 ， 还 要 多 说 。 于是 我 每天 打车 ， 跟 司机 聊天 。 现在 我 会 说 的 词 多 了 ， 钱 少 了 。",
      "e": "My teacher says you can't learn vocabulary just by writing it out repeatedly; you have to speak a lot too. So I take a taxi every day and chat to the driver. Now I know more words and have less money.",
      "q": "为了 练 口语 ， 他 花 了 不少 打车 的 钱 。",
-     "qe": "He has spent quite a bit on taxis to practise speaking.",
+     "qe": "He has spent quite a bit on taxis to practice speaking.",
      "a": true
     },
     {
      "s": "朋友 发 来 一 条 语音 ， 我 反复 听 了 十 遍 也 没 听 懂 。 打电话 一 问 ， 原来 是 他 家 的 猫 不 小心 发 的 。",
-     "e": "A friend sent me a voice message. I listened to it over and over, ten times, and still couldn't understand it. When I rang to ask, it turned out his cat had sent it by accident.",
+     "e": "A friend sent me a voice message. I listened to it over and over, ten times, and still couldn't understand it. When I called to ask, it turned out his cat had sent it by accident.",
      "q": "语音 里 是 朋友 在 说话 。",
      "qe": "It was the friend speaking in the voice message.",
      "a": false
@@ -251,7 +251,7 @@
     },
     {
      "a": "你 女儿 上 小学 了 吧 ？",
-     "ae": "Your daughter's at primary school now, isn't she?",
+     "ae": "Your daughter's at elementary school now, isn't she?",
      "b": "还 没有 ， 她 刚 上 幼儿园 。",
      "be": "Not yet. She's just started nursery school.",
      "x": [
@@ -261,13 +261,13 @@
      "q": "Where is the daughter now?",
      "o": [
       "At nursery school",
-      "At primary school",
-      "At secondary school"
+      "At elementary school",
+      "At middle school"
      ]
     },
     {
      "a": "你 弟弟 最 喜欢 上 什么 课 ？",
-     "ae": "What's your little brother's favourite lesson?",
+     "ae": "What's your little brother's favorite lesson?",
      "b": "他 最 喜欢 语文 ， 特别 爱 写 作文 。",
      "be": "He likes Chinese best. He especially loves writing essays.",
      "x": [
@@ -385,7 +385,7 @@
     },
     {
      "t": "妈妈 让 你 吃饭 的 时候 别 看 手机 ， 你 觉得 她 说 得 对 ， 你 说 ：",
-     "e": "Mum tells you not to look at your phone while eating, and you think she's right. You say:",
+     "e": "Mom tells you not to look at your phone while eating, and you think she's right. You say:",
      "o": [
       "您 说 得 有 道理 ， 我 不 看 了 。",
       "您 说 得 有 道理 ， 可是 我 还 要 看 。"
@@ -448,7 +448,7 @@
     },
     {
      "a": "你 这 次 数学 考 得 怎么样 ？",
-     "ae": "How did you do in maths this time?",
+     "ae": "How did you do in math this time?",
      "b": "不错 ， 比 及格 多 了 一 分 。",
      "be": "Not bad. I got one mark more than a pass.",
      "x": [
@@ -459,7 +459,7 @@
      "o": [
       "Just over a pass",
       "Just under a pass",
-      "Nearly full marks"
+      "Nearly full grades"
      ]
     },
     {
@@ -586,7 +586,7 @@
     },
     {
      "t": "你们 点 了 外卖 ， 同学 问 还 要 等 多久 ， 你 看 了 看 手机 ， 说 ：",
-     "e": "You've ordered a takeaway and your classmate asks how much longer it'll be. You look at your phone and say:",
+     "e": "You've ordered takeout and your classmate asks how much longer it'll be. You look at your phone and say:",
      "o": [
       "手机 上 显示 还 有 十 分钟 就 到 。",
       "手机 上 显示 现在 是 十二点 十 分 。"
@@ -605,7 +605,7 @@
      ],
      "oe": [
       "He came to ask about weekend room prices.",
-      "I asked him about the price of rooms at the weekend."
+      "I asked him about the price of rooms on the weekend."
      ]
     }
    ],
@@ -619,7 +619,7 @@
     },
     {
      "s": "姐姐 什么 学科 都 好 ， 只有 体育 不行 。 上 次 跑 八百 米 ， 老师 等 她 的 时候 ， 去 喝 了 一 杯 咖啡 。",
-     "e": "My sister is good at every subject except PE. Last time she ran the eight hundred metres, the teacher went off for a coffee while waiting for her.",
+     "e": "My sister is good at every subject except PE. Last time she ran the eight hundred meters, the teacher went off for a coffee while waiting for her.",
      "q": "姐姐 跑步 跑 得 特别 快 。",
      "qe": "My sister is a very fast runner.",
      "a": false
@@ -688,7 +688,7 @@
      "o": [
       "A mountain",
       "A village",
-      "A neighbour's house"
+      "A neighbor's house"
      ]
     },
     {
@@ -832,7 +832,7 @@
     },
     {
      "s": "教授 说 我 的 论文 题目 太 大 ， 让 我 改 小 一点儿 。 我 把 “ 中国 的 猫 ” 改 成 了 “ 我 家 楼 下 的 猫 ” ， 教授 笑 了 。",
-     "e": "The professor said my essay topic was too broad and told me to narrow it down. I changed \"The cats of China\" to \"The cats downstairs from my flat\", and the professor laughed.",
+     "e": "The professor said my essay topic was too broad and told me to narrow it down. I changed \"The cats of China\" to \"The cats downstairs from my apartment\", and the professor laughed.",
      "q": "教授 觉得 原来 的 题目 不 合适 。",
      "qe": "The professor thought the original topic wasn't suitable.",
      "a": true
@@ -924,7 +924,7 @@
      "a": "请问 ， 儿童 图书 在 几 楼 ？",
      "ae": "Excuse me, which floor are the children's books on?",
      "b": "在 五 楼 ， 电梯 在 您 的 右边 。",
-     "be": "On the fifth floor. The lift is on your right.",
+     "be": "On the fifth floor. The elevator is on your right.",
      "x": [
       "儿童 图书 今天 全部 打折 。",
       "这 本 图书 适合 五 岁 的 儿童 。"
@@ -933,7 +933,7 @@
      "o": [
       "On the fifth floor",
       "On the first floor",
-      "On the right of the lift"
+      "On the right of the elevator"
      ]
     },
     {
@@ -956,16 +956,16 @@
      "a": "今天 大家 怎么 都 看 着 我 笑 ？",
      "ae": "Why is everyone looking at me and laughing today?",
      "b": "因为 你 的 毛衣 穿 反 了 。",
-     "be": "Because your jumper is on the wrong way round.",
+     "be": "Because your sweater is on the wrong way round.",
      "x": [
       "因为 大家 今天 都 不 高兴 。",
       "因为 我 的 毛衣 穿 反 了 。"
      ],
      "q": "Why are people laughing?",
      "o": [
-      "The jumper is on the wrong way round",
-      "The jumper is far too small for them",
-      "The jumper has a hole in it"
+      "The sweater is on the wrong way round",
+      "The sweater is far too small for them",
+      "The sweater has a hole in it"
      ]
     },
     {
@@ -1040,7 +1040,7 @@
      "s": "昨天 的 试卷 难 到 什么 程度 呢 ？ 老师 自己 做 了 一 遍 ， 也 只 得 了 七十 分 。 最后 他 决定 给 每 个 人 都 加 二十 分 。",
      "e": "How hard was yesterday's paper? The teacher did it himself and only got seventy. In the end he decided to add twenty marks to everyone's score.",
      "q": "老师 自己 做 这 张 试卷 得 了 满分 。",
-     "qe": "The teacher got full marks on the paper himself.",
+     "qe": "The teacher got full grades on the paper himself.",
      "a": false
     },
     {
@@ -1225,14 +1225,14 @@
     },
     {
      "t": "你 马上 要 去 国外 上学 了 ， 妈妈 在 机场 哭 了 ， 你 说 ：",
-     "e": "You're about to go and study abroad, and Mum is crying at the airport. You say:",
+     "e": "You're about to go and study abroad, and Mom is crying at the airport. You say:",
      "o": [
       "妈 ， 分离 只是 暂时 的 ， 我 会 常 打电话 。",
       "妈 ， 分离 是 永远 的 ， 你 别 给 我 打电话 。"
      ],
      "oe": [
-      "We're only apart for a while, Mum. I'll ring you often.",
-      "Mum, this parting is for ever. Don't ring me."
+      "We're only apart for a while, Mom. I'll call you often.",
+      "Mom, this parting is for ever. Don't call me."
      ]
     },
     {
@@ -1251,30 +1251,30 @@
    "notes": [
     {
      "s": "老师 让 我们 描述 自己 的 妈妈 。 我 写 ： “ 妈妈 一 生气 ， 连 家 里 的 狗 都 不 敢 动 。 ” 老师 说 我 写 得 最 好 。",
-     "e": "The teacher had us describe our mums. I wrote, \"When Mum gets angry, not even the dog dares to move.\" The teacher said mine was the best.",
+     "e": "The teacher had us describe our moms. I wrote, \"When Mom gets angry, not even the dog dares to move.\" The teacher said mine was the best.",
      "q": "老师 对 他 写 的 内容 不 满意 。",
      "qe": "The teacher wasn't happy with what he wrote.",
      "a": false
     },
     {
      "s": "老师 说 ： “ 与其 天天 担心 明天 ， 不如 过 好 今天 。 ” 这 句 话 给 我 的 印象 太 深刻 了 ， 所以 我 没 写 作业 就 去 踢球 了 。",
-     "e": "The teacher said, \"Rather than worry about tomorrow every day, you'd do better to live today well.\" This made such a deep impression on me that I went off to play football without doing my homework.",
+     "e": "The teacher said, \"Rather than worry about tomorrow every day, you'd do better to live today well.\" This made such a deep impression on me that I went off to play soccer without doing my homework.",
      "q": "他 玩 之前 没 做 作业 。",
      "qe": "He hadn't done his homework before going to play.",
      "a": true
     },
     {
      "s": "我 跟 邻居 在 电梯 里 聊 了 十 分钟 ， 才 意识 到 电梯 一直 没 动 。 原来 我们 俩 都 以为 对方 已经 按 了 。",
-     "e": "My neighbour and I had been chatting in the lift for ten minutes before we realised it hadn't moved. It turned out each of us thought the other had pressed the button.",
+     "e": "My neighbor and I had been chatting in the elevator for ten minutes before we realized it hadn't moved. It turned out each of us thought the other had pressed the button.",
      "q": "电梯 坏 了 ， 所以 一直 没 动 。",
-     "qe": "The lift was broken, so it didn't move.",
+     "qe": "The elevator was broken, so it didn't move.",
      "a": false
     },
     {
      "s": "我 跟 小学 同学 分别 二十 年 ， 今天 在 火车 上 意外 地 遇见 了 。 我们 俩 都 没 认 出 对方 ， 是 我们 的 妈妈 先 打 的 招呼 。",
-     "e": "Twenty years after we parted, I unexpectedly ran into a primary school classmate on a train today. Neither of us recognised the other; it was our mums who said hello first.",
+     "e": "Twenty years after we parted, I unexpectedly ran into an elementary school classmate on a train today. Neither of us recognized the other; it was our moms who said hello first.",
      "q": "他们 的 妈妈 认识 对方 。",
-     "qe": "Their mums know each other.",
+     "qe": "Their moms know each other.",
      "a": true
     }
    ]

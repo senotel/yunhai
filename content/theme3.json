@@ -89,7 +89,7 @@
        "k": "大米",
        "g": "(uncooked) rice",
        "s": "妈妈 买 了 十 斤 大米 。",
-       "e": "Mum bought five kilos of rice.",
+       "e": "Mom bought five kilos of rice.",
        "x": [
         "黄瓜",
         "豆浆"
@@ -106,7 +106,7 @@
        },
        {
         "s": "他 工作 太 忙 ， 常常 拿 饼干 当 午饭 。",
-        "e": "He's so busy at work that he often has biscuits for lunch."
+        "e": "He's so busy at work that he often has cookies for lunch."
        }
       ]
      },
@@ -255,7 +255,7 @@
        "k": "吨",
        "g": "ton (1,000 kg)",
        "s": "这 辆 大 车 一 次 能 拉 二十 吨 蔬菜 。",
-       "e": "This big lorry can carry twenty tonnes of vegetables at a time.",
+       "e": "This big truck can carry twenty tonnes of vegetables at a time.",
        "x": [
         "副",
         "句"
@@ -377,9 +377,9 @@
       },
       {
        "k": "口味",
-       "g": "taste, flavour preference",
+       "g": "taste, flavor preference",
        "s": "我 爸爸 的 口味 比较 重 ， 喜欢 吃 辣 的 。",
-       "e": "My dad likes strong flavours; he loves spicy food.",
+       "e": "My dad likes strong flavors; he loves spicy food.",
        "x": [
         "个子",
         "天气"
@@ -401,7 +401,7 @@
        "k": "配",
        "g": "to go with, to match",
        "s": "她 裙子 和 鞋子 的 颜色 很 配 。",
-       "e": "The colour of her dress and that of her shoes go well together.",
+       "e": "The color of her dress and that of her shoes go well together.",
        "x": [
         "切",
         "欠"
@@ -461,7 +461,7 @@
       {
        "w": "王大爷",
        "s": "适当 加 一点儿 。 口味 重 的 人 ， 可以 配 点儿 辣椒 。",
-       "e": "Just a suitable amount. People who like strong flavours can have some chilli with it."
+       "e": "Just a suitable amount. People who like strong flavors can have some chilli with it."
       },
       {
        "w": "林晓雨",
@@ -501,7 +501,7 @@
      "words": [
       {
        "k": "果实",
-       "g": "fruit (of a plant); fruits (of labour)",
+       "g": "fruit (of a plant); fruits (of labor)",
        "s": "秋天 ， 树 上 挂 满 了 红红 的 果实 。",
        "e": "In autumn the trees are hung all over with red fruit.",
        "x": [
@@ -525,7 +525,7 @@
        "k": "梨",
        "g": "pear",
        "s": "我 咳嗽 的 时候 ， 妈妈 常 用 梨 煮 水 给 我 喝 。",
-       "e": "When I have a cough, Mum often boils pears in water for me to drink.",
+       "e": "When I have a cough, Mom often boils pears in water for me to drink.",
        "x": [
         "饼",
         "油条"
@@ -617,7 +617,7 @@
       {
        "w": "大叔",
        "s": "秋天 有 梨 ， 冬天 有 橘子 ， 不过 以 桃 为主 。",
-       "e": "Pears in autumn and tangerines in winter, but it's mainly peaches."
+       "e": "Pears in the fall and tangerines in winter, but it's mainly peaches."
       },
       {
        "w": "游客",
@@ -934,7 +934,7 @@
        "k": "牙齿",
        "g": "tooth, teeth",
        "s": "睡觉 前 吃 糖 又 不 刷牙 ， 牙齿 会 坏 的 。",
-       "e": "If you eat sweets before bed and don't brush, your teeth will go bad.",
+       "e": "If you eat candy before bed and don't brush, your teeth will go bad.",
        "x": [
         "皮肤",
         "胳膊"
@@ -1003,12 +1003,12 @@
       {
        "w": "医生",
        "s": "这 颗 牙 坏 了 。 他 平时 常 吃 糖 吧 ？",
-       "e": "This tooth has gone bad. He eats sweets a lot, doesn't he?"
+       "e": "This tooth has gone bad. He eats candy a lot, doesn't he?"
       },
       {
        "w": "妈妈",
        "s": "是 ， 他 宁可 不 吃 饭 ， 也 要 吃 糖 。",
-       "e": "Yes. He'd rather skip meals than go without sweets."
+       "e": "Yes. He'd rather skip meals than go without candy."
       },
       {
        "w": "医生",
@@ -1141,7 +1141,7 @@
        },
        {
         "s": "一旦 发现 自己 过敏 ， 你 就 应该 马上 去 医院 。",
-        "e": "As soon as you find you're having an allergic reaction, you should go to hospital at once."
+        "e": "As soon as you find you're having an allergic reaction, you should go to the hospital at once."
        }
       ]
      },
@@ -1233,7 +1233,7 @@
        "k": "相当",
        "g": "quite, considerably; to be equal to",
        "s": "这 家 饭馆 相当 有名 ， 周末 得 排队 。",
-       "e": "This restaurant is quite famous; you have to queue at weekends.",
+       "e": "This restaurant is quite famous; you have to wait in line on weekends.",
        "x": [
         "尽量",
         "互相"
@@ -1282,7 +1282,7 @@
      ],
      "grammar": {
       "p": "过于／过分／过度",
-      "n": "All mean \"too much\". 过于 is an adverb before an adjective or a feeling verb (过于复杂). 过分 mostly judges behaviour as unreasonable (太过分了). 过度 describes doing something beyond a healthy limit (过度减肥, 过度使用).",
+      "n": "All mean \"too much\". 过于 is an adverb before an adjective or a feeling verb (过于复杂). 过分 mostly judges behavior as unreasonable (太过分了). 过度 describes doing something beyond a healthy limit (过度减肥, 过度使用).",
       "ex": [
        {
         "s": "这 个 题目 过于 简单 ， 大家 都 会 做 。",
@@ -1379,7 +1379,7 @@
      },
      {
       "s": "晓雨 吓 坏 了 。 菜单 上 写 了 热量 ， 却 忘 了 写 成分 。 她 赶紧 陪 姑娘 去 医院 。",
-      "e": "Xiaoyu was terrified. The menu gave the calories, but she had forgotten to list the ingredients. She rushed the young woman to hospital."
+      "e": "Xiaoyu was terrified. The menu gave the calories, but she had forgotten to list the ingredients. She rushed the young woman to the hospital."
      },
      {
       "s": "还好 ， 医生 说 不 严重 。 姑娘 对 她 说 ： “ 没关系 ， 以后 尽量 写 清楚 。 ”",
@@ -1679,7 +1679,7 @@
       {
        "w": "陈浩",
        "s": "晓雨 ， 现在 做 餐饮 ， 没有 外卖 可 不行 。",
-       "e": "Xiaoyu, you can't be in the food business these days without takeaway."
+       "e": "Xiaoyu, you can't be in the food business these days without takeout."
       },
       {
        "w": "林晓雨",
@@ -1709,7 +1709,7 @@
       {
        "w": "陈浩",
        "s": "三 公里 内 免费 ， 适用 于 五十 块 以上 的 订单 。",
-       "e": "It's free within three kilometres, for orders over fifty yuan."
+       "e": "It's free within three kilometers, for orders over fifty yuan."
       },
       {
        "w": "林晓雨",
@@ -1957,9 +1957,9 @@
       },
       {
        "k": "品",
-       "g": "to savour, to taste carefully; (suffix) product, article",
+       "g": "to savor, to taste carefully; (suffix) product, article",
        "s": "好 茶 要 慢慢 品 ， 不 能 一 口 喝 完 。",
-       "e": "Good tea should be savoured slowly, not drunk in one gulp.",
+       "e": "Good tea should be savored slowly, not drunk in one gulp.",
        "x": [
         "切",
         "咬"
@@ -1969,7 +1969,7 @@
        "k": "领",
        "g": "to collect, to receive; to lead; collar",
        "s": "开学 第一 天 ， 学生 们 排队 去 领 新 课本 。",
-       "e": "On the first day of term the students queue up to collect their new textbooks.",
+       "e": "On the first day of term the students line up to collect their new textbooks.",
        "x": [
         "炸",
         "咬"
@@ -2072,15 +2072,15 @@
      },
      {
       "s": "话 没 说 完 ， 电话 就 响 了 。 有人 要 预订 座位 ， 有人 问 能 不 能 打包 。",
-      "e": "Before he had finished, the phone rang. Some people wanted to book tables; others asked about takeaway."
+      "e": "Before he had finished, the phone rang. Some people wanted to book tables; others asked about takeout."
      },
      {
       "s": "十一 点 ， 门口 排 起 了 长 队 。 晓雨 让 大家 先 领 号 ， 坐 在 院子 里 等待 。",
-      "e": "By eleven there was a long queue at the door. Xiaoyu had everyone take a number and wait in the courtyard."
+      "e": "By eleven there was a long line at the door. Xiaoyu had everyone take a number and wait in the courtyard."
      },
      {
       "s": "椅子 不够 ， 邻居 们 就 从 家 里 搬 来 。 陈浩 端 茶 ， 马克 洗 碗 ， 谁 都 没 时间 说话 。",
-      "e": "There weren't enough chairs, so the neighbours brought some from home. Chen Hao served tea, Mark washed dishes, and no one had time to talk."
+      "e": "There weren't enough chairs, so the neighbors brought some from home. Chen Hao served tea, Mark washed dishes, and no one had time to talk."
      },
      {
       "s": "忽然 ， 王大爷 在 厨房 里 喊 ： “ 坏 了 ， 没有 面 了 ！ ”",

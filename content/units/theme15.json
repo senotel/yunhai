@@ -8,7 +8,7 @@
    "goal": "Describe old buildings and museum pieces, and say what has been kept and since when.",
    "icon": "🏺",
    "lead": {
-    "en": "Grandpa Wang is showing you round his hutong. His front door is older than your grandmother's grandmother, and he would like you to stop leaning on it.",
+    "en": "Grandpa Wang is showing you around his hutong. His front door is older than your grandmother's grandmother, and he would like you to stop leaning on it.",
     "b": "street",
     "o": "🚪 30 82 44; 👴 62 90 32; 😨 88 92 24 12"
    },
@@ -176,11 +176,11 @@
      },
      {
       "s": "赵总 没有 生气 。 他 看 着 墙 上 的 老 照片 说 ： “ 我 本来 想 在 这儿 建 一 个 很 大 的 商场 。 ”",
-      "e": "Mr Zhao wasn't angry. Looking at the old photos on the wall, he said, “I had meant to build a very big shopping centre here.”"
+      "e": "Mr Zhao wasn't angry. Looking at the old photos on the wall, he said, “I had meant to build a very big shopping center here.”"
      },
      {
       "s": "“ 可是 那 天 ， 我 看 了 你们 保存 的 照片 。 从前 的 胡同 ， 当年 的 年轻人 …… 我 才 知道 它们 多么 珍贵 。 ”",
-      "e": "“But that day I saw the photos you've kept. The hutong as it used to be, the young people of those years… Only then did I realise how precious they are.”"
+      "e": "“But that day I saw the photos you've kept. The hutong as it used to be, the young people of those years… Only then did I realize how precious they are.”"
      },
      {
       "s": "“ 比 黄金 还 珍贵 ！ ” 王大爷 说 。 赵总 点 了 点 头 ： “ 对 。 这么 有 特色 的 建筑 ， 有 钱 也 买 不 到 。 ”",
@@ -237,7 +237,7 @@
    "goal": "Compare eras, say what was built when and what came before and after.",
    "icon": "🏗️",
    "lead": {
-    "en": "The city is building a big new square right outside your flat. The drilling starts at six. The grannies downstairs have already chosen where they will dance.",
+    "en": "The city is building a big new square right outside your apartment. The drilling starts at six. The grannies downstairs have already chosen where they will dance.",
     "b": "street",
     "o": "🏗️ 26 78 46; 👵 60 90 28; 💃 84 92 28; 😫 50 34 18"
    },
@@ -255,14 +255,14 @@
       "o": "⛲ 50 74 34; 👵 20 92 30 -8; 👵🏽 50 95 30; 👵🏻 80 92 30 8; 🎶 78 30 16",
       "s": "三 位 奶奶 代表 小区 来 跳舞 。",
       "e": "Three grannies came to dance on behalf of their estate.",
-      "hint": "Three dancers representing their neighbourhood"
+      "hint": "Three dancers representing their neighborhood"
      },
      {
       "b": "park",
       "o": "⛲ 50 72 28; 👵 16 90 26; 🤖 52 94 40 10; 💃 86 90 28; 🎶 76 28 16",
       "s": "连 最 现代化 的 机器人 也 学会 了 。",
-      "e": "Even the most modern robot has learnt how.",
-      "hint": "Even the high-tech one learnt it"
+      "e": "Even the most modern robot has learned how.",
+      "hint": "Even the high-tech one learned it"
      }
     ],
     [
@@ -299,7 +299,7 @@
      "ex": [
       {
        "s": "明年 这儿 要 修建 一 条 地铁 。",
-       "e": "They're going to build an underground line here next year.",
+       "e": "They're going to build a subway line here next year.",
        "ok": true
       },
       {
@@ -314,7 +314,7 @@
       }
      ],
      "q": {
-      "q": "Your grandad built a house in his village. What would he say, chatting over tea?",
+      "q": "Your grandpa built a house in his village. What would he say, chatting over tea?",
       "o": [
        "我修建了一座建筑。",
        "我建造了一家。",
@@ -417,7 +417,7 @@
      },
      {
       "s": "“ 祝贺 你们 ， ” 赵总 说 ， “ 那 个 现代化 的 商场 ， 我 去 别的 地方 修建 ， 广场 也 一起 带走 。 ”",
-      "e": "“Congratulations,” said Mr Zhao. “I'll build that modern shopping centre somewhere else, and take its square with me.”"
+      "e": "“Congratulations,” said Mr Zhao. “I'll build that modern shopping center somewhere else, and take its square with me.”"
      },
      {
       "s": "此前 ， 王大爷 一 看见 他 就 生气 。 现在 ， 王大爷 给 他 搬 来 了 一 把 椅子 。",
@@ -494,7 +494,7 @@
       "b": "shop",
       "o": "🐷 28 90 38; 👖 70 86 46; 🧧 48 95 16 -12",
       "s": "它 用 压岁钱 买 了 一 条 大 裤子 。",
-      "e": "It used its New Year money to buy a big pair of trousers.",
+      "e": "It used its New Year money to buy a big pair of pants.",
       "hint": "How it spent its red envelope"
      }
     ],
@@ -510,8 +510,8 @@
       "b": "room",
       "o": "🧵 20 90 20; 👘 68 80 44; 😼 36 90 34; 🪡 48 60 14",
       "s": "它 手工 做 了 一 件 五颜六色 的 衣服 。",
-      "e": "It made a colourful costume by hand.",
-      "hint": "The cat's handmade, very colourful solution"
+      "e": "It made a colorful costume by hand.",
+      "hint": "The cat's handmade, very colorful solution"
      },
      {
       "b": "street",
@@ -554,7 +554,7 @@
     {
      "t": "Is he your brother, or your 亲 brother?",
      "b": [
-      "In Chinese, anyone can be a 哥哥: a cousin, a neighbour, the boy who fixes your computer. So when it really is your own brother, people add 亲: 亲哥哥, 亲妈.",
+      "In Chinese, anyone can be a 哥哥: a cousin, a neighbor, the boy who fixes your computer. So when it really is your own brother, people add 亲: 亲哥哥, 亲妈.",
       "亲 is about blood, or as good as blood: 你就像我的亲孙子 is a very warm thing to hear. A close friend, though, is a 好朋友. And 亲 as a verb means to kiss, so mind your word order."
      ],
      "ex": [
@@ -634,7 +634,7 @@
      },
      {
       "s": "陈浩 站 在 桌子 上 挂 五颜六色 的 灯 ， 挂 完 才 发现 ， 王大爷 把 椅子 搬走 了 ， 他 下 不 来 了 。",
-      "e": "Chen Hao was up on a table hanging colourful lights. Only when he finished did he find that Grandpa Wang had taken the chair away and he couldn't get down."
+      "e": "Chen Hao was up on a table hanging colorful lights. Only when he finished did he find that Grandpa Wang had taken the chair away and he couldn't get down."
      },
      {
       "s": "“ 马克 ， 帮帮 我 …… 等等 ， 你 那 个 ‘ 福 ’ 字 贴 倒 了 ！ ” 他 喊 。",
@@ -696,7 +696,7 @@
    "id": "2b",
    "en": "Talk about holidays and your hometown",
    "zh": "说节日和故乡",
-   "goal": "Talk about national holidays and anniversaries, and describe your hometown and its specialities.",
+   "goal": "Talk about national holidays and anniversaries, and describe your hometown and its specialties.",
    "icon": "🎆",
    "lead": {
     "en": "Your company turns ten on New Year's Day. Everyone has been asked to bring something from their home town. Your colleague has brought a goose, and it is sitting in your chair.",
@@ -732,7 +732,7 @@
       "b": "mountain",
       "o": "🌾 14 92 24; 🐷 36 90 38; 🐱 72 90 32; 📷 88 94 14",
       "s": "小猪 带 朋友 游览 自己 的 故乡 。",
-      "e": "The piglet is showing a friend round its hometown.",
+      "e": "The piglet is showing a friend around its hometown.",
       "hint": "The piglet gives a hometown tour"
      },
      {
@@ -816,7 +816,7 @@
     {
      "t": "Where do you live? Big to small, please",
      "b": [
-      "Chinese places go from large to small: 省, then 县, then 乡. Reverse the English order, or your parcel will take the scenic route. The street and the house number come last.",
+      "Chinese places go from large to small: 省, then 县, then 乡. Reverse the English order, or your package will take the scenic route. The street and the house number come last.",
       "A 县 is not very like an English county, either. It usually sits under a city, so a big Chinese city can have several 县 around it."
      ],
      "ex": [
@@ -862,7 +862,7 @@
      },
      {
       "s": "周岚 笑 了 ： “ 那 是 留 着 除夕 喝 的 ！ ” “ 放心 ， 今年 的 除夕 一定 丰富多彩 。 ”",
-      "e": "Zhou Lan laughed. “That was meant for New Year's Eve!” “Don't worry, this New Year's Eve will be full of colour.”"
+      "e": "Zhou Lan laughed. “That was meant for New Year's Eve!” “Don't worry, this New Year's Eve will be full of color.”"
      },
      {
       "s": "晓雨 停 了 一下 ， 声音 变 小 了 ： “ 周 爷爷 …… 能 来 吗 ？ ”",
@@ -960,8 +960,8 @@
       "b": "school",
       "o": "📜 58 92 44; 🐱 28 88 40; 🖌️ 54 68 24",
       "s": "小猫 用 毛笔 练习 书法 。",
-      "e": "The kitten practises calligraphy with a writing brush.",
-      "hint": "Which tool, and what is it practising?"
+      "e": "The kitten practices calligraphy with a writing brush.",
+      "hint": "Which tool, and what is it practicing?"
      },
      {
       "b": "school",
@@ -981,9 +981,9 @@
    ],
    "talks": [
     {
-     "t": "Don't 赠 your mum an apple",
+     "t": "Don't 赠 your mom an apple",
      "b": [
-      "送 is the word for real life: flowers, birthday presents, a lift to the station. 赠送 is what shops, schools and museums do. 赠 alone is for a line written inside a book, or a sign that says 买一赠一, buy one get one free.",
+      "送 is the word for real life: flowers, birthday presents, an elevator to the station. 赠送 is what shops, schools and museums do. 赠 alone is for a line written inside a book, or a sign that says 买一赠一, buy one get one free.",
       "Use 赠送 at the kitchen table and you'll sound like a company handing out free pens."
      ],
      "ex": [
@@ -1014,7 +1014,7 @@
      }
     },
     {
-     "t": "Your grandad is not 古老",
+     "t": "Your grandpa is not 古老",
      "b": [
       "Three words, three jobs. 古代 is a time: 古代的人. 古老 is an adjective for things with centuries behind them: streets, trees, legends. 古 sticks to short nouns: 古诗, 古书, 古城.",
       "People are simply 老, and even that needs care. To an elderly person's face, 您年纪大了 is kinder. 古老 belongs in a museum, with a small label next to it."
@@ -1022,7 +1022,7 @@
      "ex": [
       {
        "s": "我 小时候 背 过 很 多 古诗 。",
-       "e": "I learnt a lot of old poems by heart as a child.",
+       "e": "I learned a lot of old poems by heart as a child.",
        "ok": true
       },
       {
@@ -1160,7 +1160,7 @@
    "goal": "Explain how old a tradition is, what marks it and why it still matters.",
    "icon": "🫖",
    "lead": {
-    "en": "Your professor wants a short essay on Chinese culture. All of it. Two pages, by Friday. You have five thousand years of history, and one biscuit.",
+    "en": "Your professor wants a short essay on Chinese culture. All of it. Two pages, by Friday. You have five thousand years of history, and one cookie.",
     "b": "school",
     "o": "📚 26 88 40; 📚 28 56 32 6; 😰 66 88 36; 🍪 90 94 16"
    },
@@ -1194,7 +1194,7 @@
       "o": "🐀 88 93 18; 🐈‍⬛ 22 70 32; 🐈 54 72 36; 🐱 24 94 26; 🐱 56 94 22",
       "s": "它 家 四 代 都 会 抓 老鼠 。",
       "e": "Four generations of its family have been mouse-catchers.",
-      "hint": "Great-grandad to kitten: the family skill"
+      "hint": "Great-grandpa to kitten: the family skill"
      },
      {
       "b": "street",
@@ -1216,7 +1216,7 @@
     {
      "t": "You can't fly to 中华",
      "b": [
-      "中国 is the country: you visit it, live in it, come from it. 中华 is the civilisation, and it wears formal clothes. You meet it in fixed company: 中华文化, 中华民族, 中华美食.",
+      "中国 is the country: you visit it, live in it, come from it. 中华 is the civilization, and it wears formal clothes. You meet it in fixed company: 中华文化, 中华民族, 中华美食.",
       "It appears in the full name 中华人民共和国, and on many restaurant signs. But nobody has ever bought a plane ticket to 中华."
      ],
      "ex": [
@@ -1272,7 +1272,7 @@
     {
      "t": "Careful: 你太现实了 isn't praise",
      "b": [
-      "In English, being realistic is sensible. In Chinese, 他很现实 often means that he looks at your salary before he looks at you. It's a favourite complaint about dates, and about friends who disappear when the money does.",
+      "In English, being realistic is sensible. In Chinese, 他很现实 often means that he looks at your salary before he looks at you. It's a favorite complaint about dates, and about friends who disappear when the money does.",
       "For sensible plans, 现实 is fine: 这个计划不太现实 means it won't work. And a picture that looks real isn't 现实. It's 很像真的."
      ],
      "ex": [

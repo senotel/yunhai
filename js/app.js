@@ -69,7 +69,7 @@ function onBack() {
   if (page === 'tools') return key.split('.').length > 2 ? key.split('.').slice(0, -1).join('.') : 'cloud';
   if (key.startsWith('cloud.analyzer.')) return 'cloud.check';   // a checked sentence taken apart
   if ((page === 'cloud' || page === 'progress') && key !== page) return key.split('.').slice(0, -1).join('.');   // cloud.explorer.<word>, cloud.explorer, cloud
-  if (page === 'settings' && key !== 'settings') return ['settings.licences', 'settings.reports'].includes(key) ? 'settings.more' : 'settings';
+  if (page === 'settings' && key !== 'settings') return ['settings.licenses', 'settings.reports'].includes(key) ? 'settings.more' : 'settings';
   return UP[page] || (page === 'streak' || page === 'xp' ? (tab === 'learn' ? 'learn' : tab) : 'learn');
 }
 const layered = () => $('#sheet').open || !$('#pop').hidden || !!$('.cobegin') || document.body.classList.contains('playing');
