@@ -134,3 +134,5 @@ textarea{display:block;width:100%;border:0;border-radius:var(--r-md);padding:14p
 .mm-wait .bar{margin:0}
 
 @media(min-width:900px){.page.me .mtop~*{margin-top:0}.page.me .mtop{margin-bottom:20px}}
+/* the first line of every tab stands at the same height */
+.page.chub,.page.disc:has(>.ztop){padding-top:calc(max(10px,env(safe-area-inset-top)) + 14px)}

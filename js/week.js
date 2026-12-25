@@ -29,12 +29,12 @@ const lessonOk = d => !!state.done[`z-${idOf(d)}.z1`], safe = d => !!d.cards && 
 // on Learn, Progress and Me, every day from the first word learned
 export function weekCard(main1 = '') {
   const d = D.words.length ? slips() : null; if (!d) return ''; const ok = safe(d), ws = zh(d);
-  return `<a class="card planc slipc${ok ? ' ok' : ''}" href="#week"><span class="pc"><small>${ok ? 'Safe for today' : 'You may be forgetting'}</small><b lang="zh-CN">${ws.slice(0, 3).map(esc).join('<i></i>')}${ws.length > 3 ? `<em class="num">+${ws.length - 3}</em>` : ''}</b></span>${ok ? `<i class="sq">${icon('check')}</i>` : `<span class="btn small${main1}">Save them</span>`}</a>`;
+  return `<a class="card planc slipc${ok ? ' ok' : ''}" href="#week"><span class="pc"><small>${ok ? 'Safe for today' : 'You may be forgetting'}</small><b lang="zh-CN">${ws.slice(0, 3).map(esc).join('<i></i>')}${ws.length > 3 ? `<em class="num">+${ws.length - 3}</em>` : ''}</b></span>${ok ? `<i class="sq">${icon('check')}</i>` : `<span class="btn small${main1}">Review</span>`}</a>`;
 }
 // the same thing as one line, always on screen on Learn until the day's words are safe
 export function daySlip() {
   const d = D.words.length ? slips() : null; if (!d || safe(d)) return ''; const ws = zh(d);
-  return `<a class="dayslip" href="#week" aria-label="You may be forgetting ${plural(ws.length, 'word')}"><span>You may forget</span><b lang="zh-CN">${esc(ws[0])}${ws.length > 1 ? `<em class="num">+${ws.length - 1}</em>` : ''}</b><i class="btn small">Save</i></a>`;
+  return `<a class="dayslip" href="#week" aria-label="You may be forgetting ${plural(ws.length, 'word')}"><span>You may forget</span><b lang="zh-CN">${esc(ws[0])}${ws.length > 1 ? `<em class="num">+${ws.length - 1}</em>` : ''}</b><i class="btn small">Review</i></a>`;
 }
 const row = w => `<li><span class="wz">${token(w.w, w.p)}</span><span>${esc(w.g.replace(/\s*\([^)]*\)/g, '') || w.g)}</span>${say(w.w)}</li>`;
 export function weekPage() {

@@ -32,7 +32,7 @@ function home() {
       res.innerHTML = `<div class="ctry xtry"><span>Try</span><div class="ctryrow">${['高兴', '经验', '突然', '帮助', '简单'].map(w => `<a href="${href(w)}" lang="zh-CN">${w}</a>`).join('')}</div></div>
         
         <h2 class="xh2">Often confused</h2>
-        ${groupsByLevel(d).map(([n, gs]) => `<h3>${levelName(n)}</h3><ul class="nodes xsets">${gs.map(g => `<li><a href="${href(g.w[0].w)}"><span lang="zh-CN">${g.w.map(x => `<b>${esc(x.w)}</b>`).join('')}</span><em>${esc(g.w.map(x => x.g.split(/[,;(]/)[0].trim()).join(' · '))}</em>${icon('right')}</a></li>`).join('')}</ul>`).join('')}`;
+        ${groupsByLevel(d).map(([n, gs]) => `<h3>${levelName(n)}</h3><ul class="nodes xsets">${gs.map(g => `<li><a href="${href(g.w[0].w)}"><span lang="zh-CN">${g.w.map(x => `<b>${esc(x.w)}</b>`).join('')}</span><em>${esc(apart(g.w).join(' · '))}</em>${icon('right')}</a></li>`).join('')}</ul>`).join('')}`;
       return;
     }
     const hits = find(q, d);
@@ -43,6 +43,9 @@ function home() {
   $('.clr').onclick = () => { input.value = ''; paint(); input.focus(); };
   paint();
 }
+
+// each word in a few words; where two would read the same (or, or), the part that tells them apart is shown (or (in a question), or (in a statement))
+const apart = ws => { const part = ws.map(x => x.g.split(/[,;](?![^(]*\))/).map(y => y.trim())), one = part.map(p => p[0].replace(/\s*\(.*/, '')); return one.map((o, i) => one.indexOf(o) === one.lastIndexOf(o) ? o : part[i][0] !== o ? part[i][0] : part[i][1] || o); };
 
 function word(w) {
   stop(); hidePop();
