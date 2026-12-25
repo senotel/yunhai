@@ -6,14 +6,16 @@
 const WHAT = 'button,a[href],summary,[role=button],[role=switch],[role=tab],[role=radio],label.press', WAIT = 45, SEEN = 95;
 const ROW = 'li>a,li>button,li>div>a,.cocard,.stop,summary', OWN = '.tile,.stop,.cohold,.spd,.word';   // ROW: long lists under a scrolling thumb. OWN: moved by code of their own.
 const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
-let el = null, at = 0, timer = 0, last = null, lastAt = 0;
+let el = null, at = 0, timer = 0, last = null, lastAt = 0, drawn = false;
+// a busy phone may skip pictures: the press counts as seen only once one was drawn with the button well down
+const watch = t0 => { drawn = false; const f = () => { if (t0 !== lastAt) return; if (performance.now() - t0 > 40) requestAnimationFrame(() => { if (t0 === lastAt) drawn = true; }); else requestAnimationFrame(f); }; requestAnimationFrame(f); };
 const moving = new WeakMap();
 // the shrink is about the same number of points on any button, so a small one and a wide one feel equally deep
 const depth = x => { const w = Math.max(x.offsetWidth || 44, 44); return Math.min(.96, Math.max(.9, 1 - 17 / w)); };
 function down(x) {
-  x.classList.add('dn'); at = lastAt = performance.now(); last = x; if (x.matches(OWN) || calm() || !x.animate) return;
+  x.classList.add('dn'); at = lastAt = performance.now(); last = x; watch(at); if (x.matches(OWN) || calm() || !x.animate) return;
   const from = moving.get(x) ? getComputedStyle(x).scale : '1'; moving.get(x)?.cancel();
-  moving.set(x, x.animate({ scale: [from === 'none' ? '1' : from, String(depth(x))] }, { duration: 55, easing: 'cubic-bezier(.2,.8,.4,1)', fill: 'forwards' }));
+  const a = x.animate({ scale: [from === 'none' ? '1' : from, String(depth(x))] }, { duration: 55, easing: 'cubic-bezier(.2,.8,.4,1)', fill: 'forwards' }); a.startTime = performance.now(); moving.set(x, a);   // its clock starts at the touch, not at the next picture
 }
 function up(x) {
   x.classList.remove('dn'); const a = moving.get(x); if (!a) return; moving.delete(x); const s = getComputedStyle(x).scale; a.cancel(); if (!x.isConnected || s === 'none') return;
@@ -25,14 +27,15 @@ addEventListener('pointerdown', e => {
   // in a list a finger may be starting to scroll: wait a moment there so that rows do not blink under it. Everything else answers at once.
   el = x; at = 0; if (e.pointerType === 'touch' && x.matches(ROW) && !x.matches('.btn')) timer = setTimeout(() => el === x && down(x), WAIT); else down(x);
 }, { capture: true, passive: true });
-addEventListener('pointerup', () => { if (!el) return; clearTimeout(timer); const x = el; el = null; if (!at) down(x); setTimeout(up, Math.max(0, SEEN + 15 - (performance.now() - at)), x); }, { capture: true, passive: true });
+addEventListener('pointerup', () => { if (!el) return; clearTimeout(timer); const x = el; el = null; if (!at) down(x); const t0 = at, free = () => { if (t0 === lastAt && !drawn && performance.now() - t0 < 350) return void setTimeout(free, 12); up(x); }; setTimeout(free, Math.max(0, SEEN + 15 - (performance.now() - at))); }, { capture: true, passive: true });
 addEventListener('pointercancel', drop, { capture: true, passive: true });
 addEventListener('pointermove', e => { if (el && e.isPrimary && !el.matches('.tile,.stop')) { const r = el.getBoundingClientRect(); if (e.clientX < r.left - 12 || e.clientX > r.right + 12 || e.clientY < r.top - 12 || e.clientY > r.bottom + 12) drop(); } }, { capture: true, passive: true });
 // what a tap takes away or leads away from: links inside the app, and everything in a sheet
 const LEAVES = 'a[href^="#"],.sheet button,.sheet a[href],[role=dialog] button,[role=dialog] a[href],.foot .btn';
 addEventListener('click', e => {
   if (!e.isTrusted || !last || e.detail === 0 || e.ctrlKey || e.metaKey || e.shiftKey) return; const x = e.target.closest?.(WHAT); if (x !== last || !x.matches(LEAVES) || x.matches(OWN) || x.closest('#tabs')) return;
-  const wait = SEEN - (performance.now() - lastAt); if (wait < 8) return;
+  const gone = () => performance.now() - lastAt; if (gone() > SEEN - 8 && drawn) return;
   e.preventDefault(); e.stopImmediatePropagation(); const t = e.target;
-  setTimeout(() => { if (!t.isConnected) return; const c = new MouseEvent('click', { bubbles: true, cancelable: true, detail: 1, clientX: e.clientX, clientY: e.clientY }); c.seen = true; t.dispatchEvent(c); }, wait);
+  const t0 = lastAt, go = () => { if (!t.isConnected) return; if (t0 === lastAt && (gone() < SEEN || !drawn && gone() < 350)) return void setTimeout(go, 12); const c = new MouseEvent('click', { bubbles: true, cancelable: true, detail: 1, clientX: e.clientX, clientY: e.clientY }); c.seen = true; t.dispatchEvent(c); };
+  setTimeout(go, Math.max(0, SEEN - gone()));
 }, { capture: true });

@@ -7,7 +7,7 @@ AUDITION holds m/ (the models), ref/dNN.wav (each designed voice saying text.jso
 that one reference, so it stays the same person. Every take is listened to; one with a missing, added or wrong syllable is said again.
 Each line is recorded once and played from the file, so it never sounds different the second time. The slow copy is the same take, stretched.
 """
-import json, os, subprocess, sys, time
+import json, os, re, subprocess, sys, time
 import numpy as np, soundfile as sf, torch
 torch.set_num_threads(int(os.environ.get('TH', '3')))
 out, au, kind, units = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4:]
@@ -33,9 +33,15 @@ for _, u, k, t, _ in voice.lines():
     if os.path.exists(f'{out}/{f}') and had.get(f, [0, 0, v])[2] == v: continue
     jobs.append((units.index(u), v, t, f))
 jobs = list(dict.fromkeys(jobs)); print(len(jobs), 'lines to record', flush=True)
+# characters with two readings, where the voices take the usual one: they are given another character that only has the sound that is meant (看孩子 is kān)
+SAME, READ = {('看', 'kān'): '刊', ('当', 'dàng'): '荡', ('居', 'jū'): '拘'}, voice.readings()
+def said(t):
+    han = ''.join(voice.HAN.findall(t)); p = READ.get(han); x = voice.spoken(t)
+    if not p or len(p) != len(han) or ''.join(voice.HAN.findall(x)) != han: return x
+    it = iter(range(len(han))); return re.sub(voice.HAN.pattern, lambda m: ''.join(SAME.get((han[i], p[i]), han[i]) for i in (next(it) for _ in m[0])), x)
 prompts, t0, secs, done = {}, time.time(), 0, 0
 def say(v, ts, seed):
-    torch.manual_seed(seed); kw = dict(text=[voice.spoken(t) for t in ts], language=['Chinese'] * len(ts), max_new_tokens=int(max(map(len, ts)) * 7 + 40))
+    torch.manual_seed(seed); kw = dict(text=[said(t) for t in ts], language=['Chinese'] * len(ts), max_new_tokens=int(max(map(len, ts)) * 7 + 40))
     if kind == 'custom': w, sr = m.generate_custom_voice(speaker=[v] * len(ts), **kw)
     else:
         p = prompts.setdefault(v, None) or prompts.update({v: m.create_voice_clone_prompt(ref_audio=f'{au}/ref/{v}.wav', ref_text=refs)}) or prompts[v]

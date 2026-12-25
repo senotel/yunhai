@@ -27,7 +27,7 @@ test('a line the learner types is read the same way', () => {
 });
 
 test('everything a learner can touch or answer in the first seven themes says itself', t => {
-  const r = spawnSync('python3', [new URL('../tools/voice.py', import.meta.url).pathname, 'lacking', '7'], { encoding: 'utf8' });
+  const r = spawnSync('python3', [new URL('../tools/voice.py', import.meta.url).pathname, 'lacking', '9'], { encoding: 'utf8' });
   if (r.error) return t.skip('no python here');
   assert.match(r.stdout, /^0 lines/, r.stdout + r.stderr);
 });
