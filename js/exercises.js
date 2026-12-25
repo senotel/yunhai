@@ -171,6 +171,22 @@ const arrange = (q, prev) => { const out = settle(q, prev), all = q.filter(Boole
 // ctx: { pool: theme words, audio, strokes: Set of characters with stroke data, rnd,
 //        more: { key: a second sentence for the word }, due: keys of older words the memory schedule wants back,
 //        known: key => the word has been recalled on two separate days }
+// Nothing is asked before it was taught. A word the learner has never got right (or has most likely lost) gets its card back, a little
+// before the first step that asks for it, so that the answer is remembered and not copied. needs: key => true when it has to be shown.
+export function teachFirst(q, needs) {
+  const out = [], shown = new Set();
+  for (const s of q) {
+    const k = s.k;
+    if (s.type === 'word') { shown.add(k); out.push(s); continue; }
+    if (k != null && !shown.has(k) && needs(k)) {
+      shown.add(k); let at = Math.max(out.findLastIndex(x => x.back && x.type === 'word') + 1, out.length - 2); if (out[0] && ['lead', 'hook'].includes(out[0].type)) at = Math.max(1, at);
+      while (at < out.length && out[at - 1]?.k === k) at++;
+      out.splice(at, 0, { type: 'word', k, back: 1 });
+    }
+    out.push(s);
+  }
+  return out;
+}
 export function stepsFor(node, unit, byKey, ctx = {}) {
   // the same word never comes twice running, unless it has just been shown or is being said again
   // ctx.owed: words of this chapter that moved into a New words stop the learner had already finished, so they were

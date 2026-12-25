@@ -67,7 +67,7 @@ export function dateSheet(from = {}, after) {
     <div class="two">${dateField('d', 'Date', e.d)}${dateField('to', 'Until', e.to || '', { empty: 'No date' })}</div>
     ${sug.length ? `<div class="dsug" data-f="sug"><small>Reported dates. Check with your test centre.</small>${sug.map(k => `<button type="button" data-k="${k}" aria-pressed="${k === e.d}">${GB(k, { day: 'numeric', month: 'short' })}</button>`).join('')}</div>` : ''}
     <p class="fine derr" role="alert" hidden></p>
-    <button class="btn main wide">${old ? 'Save' : 'Add to calendar'}</button>${old && old.kind !== 'own' && daysTo(old.d) > 0 ? `<button type="button" class="btn soft wide dplan">${old.plan?.on ? 'Open the study plan' : 'Make a study plan'}</button>` : ''}${old ? '<button type="button" class="btn soft wide ddel">Delete</button>' : ''}</form>`);
+    <button class="btn main wide">${old ? 'Save' : 'Add to calendar'}</button>${old && old.kind !== 'own' && daysTo(old.d) > 0 ? `<button type="button" class="btn wide dplan">${icon('calendar')}${old.plan?.on ? 'Open the study plan' : 'Make a study plan'}</button>` : ''}${old ? `<button type="button" class="btn del wide ddel">${icon('trash')}Delete</button>` : ''}</form>`);
   const form = $('.dform', sh), pressed = o => $(`[data-o=${o}] [aria-pressed=true]`, form).dataset.v, kind = () => pressed('dkind');
   const show = () => { const k = kind(), on = { exam: k === 'exam', mode: k === 'exam' && hasMode(ex), name: k !== 'trip' && (k !== 'exam' || ex === OWN), to: k === 'trip' || k === 'holiday', place: true, sug: k === 'exam' && isHsk(ex) };
     for (const l of $$('[data-f]', form)) if (l.dataset.f in on) l.hidden = !on[l.dataset.f];

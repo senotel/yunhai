@@ -76,7 +76,7 @@ function item(id, it = find(id)) {
     ${it.kind === 'course' ? `<h3>Lessons</h3><ul class="nodes">${it.lessons.map((l, i) => `<li><a href="#play.${it.id}.${i}"><i class="sq num">${i + 1}</i><span><b lang="zh-CN">${l.words.slice(0, 4).map(k => esc(D.byKey[k]?.w || '')).join(' ')}</b><small>${plural(l.words.length, 'word')} · ${minutes(l.words.length, it.flow)} min</small></span>${lessonDone(it, i) ? `<em>${icon('yes')}</em>` : icon('right')}</a></li>`).join('')}</ul>` : ''}
     <h3>How it teaches</h3><ol class="dflow">${it.flow.map(b => `<li>${icon(BLOCK[b][3])}${BLOCK[b][1]}</li>`).join('')}</ol>
     <h3>Words</h3><ul class="zlist card">${ws.map(wordRow).join('')}</ul>
-    ${own ? `<div class="dedit"><button class="btn soft2 ded">${icon('pencil')}Change</button><button class="btn soft2 ddel">${icon('trash')}Delete</button></div>` : `<button class="btn wide dcopy">Make my own version</button>`}</div>`;
+    ${own ? `<div class="dedit"><button class="btn soft2 ded">${icon('pencil')}Change</button><button class="btn del ddel">${icon('trash')}Delete</button></div>` : `<button class="btn wide dcopy">Make my own version</button>`}</div>`;
   if (u) loadTheme(u.th).catch(() => {});
   $('.ditem').addEventListener('click', e => { const w = e.target.closest('[data-word]'); if (w) openWord(w.dataset.word, '', ws); });
   $('.dshare').onclick = () => share(it);

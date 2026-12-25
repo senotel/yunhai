@@ -37,7 +37,7 @@
 /* ---------- The bottom bar: Check is always in the same place ---------- */
 .foot{position:fixed;left:50%;translate:-50% 0;bottom:0;z-index:9;width:min(600px,100vw);padding:16px var(--gutter) max(20px,env(safe-area-inset-bottom));display:flex;gap:10px;align-items:center}
 .foot:not(.result)::before{content:"";position:absolute;inset:-22px 0 0;z-index:-1;background:linear-gradient(#0000,light-dark(#e6e6e8,#0b0b0c) 52%);-webkit-mask:linear-gradient(90deg,#0000,#000 20px,#000 calc(100% - 20px),#0000);mask:linear-gradient(90deg,#0000,#000 20px,#000 calc(100% - 20px),#0000)}
-.foot>.btn{flex:1}.foot>.btn.soft:not(:only-child){flex:none;padding:0 16px}.foot .round{width:52px;height:52px;font-size:22px}
+.foot>.btn{flex:1}.foot>.btn.soft:not(:only-child){flex:none;padding:0 20px}.foot .round{width:52px;height:52px;font-size:22px}
 .foot .go:enabled{animation:s-arm .24s var(--spring-soft)}@keyframes s-arm{from{transform:scale(.95);opacity:.45}}
 
 /* ---------- The answer sheet: an opaque wash that rises with some weight. The answer is the biggest thing on it ---------- */
@@ -67,7 +67,7 @@
 @media(min-width:700px){.foot.result{bottom:20px;border-radius:var(--r-xl)}.foot.result::after{content:none}.rf{padding-bottom:20px}@keyframes s-rise{from{transform:translateY(calc(100% + 30px))}}@keyframes s-sink{to{transform:translateY(calc(100% + 30px))}}}
 
 /* ---------- Shared type of a step ---------- */
-.ask{font-size:var(--t-xl);line-height:1.2;letter-spacing:-.025em;font-weight:500;color:var(--ink);text-align:left}.ask mark{background:none;color:var(--tint)}
+.ask{font-size:var(--t-xl);line-height:1.2;letter-spacing:-.025em;font-weight:500;color:var(--ink);text-align:left}.ask mark{background:var(--mk);color:inherit;border-radius:.22em;box-shadow:0 0 0 .08em var(--mk)}
 .kick{font-size:15px;font-weight:500;color:var(--muted)}.intro{display:grid;gap:6px}.pane .intro .sub{margin:0;font-size:var(--t-md)}
 .lead{font-size:18px;line-height:1.55;color:var(--ink2);text-wrap:pretty}.body{font-size:var(--t-md);line-height:1.6;color:var(--ink2);max-width:34em}.small{font-size:var(--t-sm);color:var(--muted)}
 .say.bigsay{width:52px;height:52px;font-size:22px;background:var(--fill2)}.ears .slow,.meet .slow{width:52px;height:52px;font-size:14px}
@@ -85,7 +85,7 @@
 .egl{display:flex;gap:12px;align-items:flex-start}.egl>div{flex:1}.egl .en{margin-top:8px;color:var(--ink2);line-height:1.45}.egl .lit{margin:2px 0 -8px}.egl>.say{margin-right:-4px}
 
 /* ---------- Reading pages: Teacher Talk, grammar, dialogue, story, speaking ---------- */
-.pane h1.ttl{font-size:var(--t-2xl)}.pane h1.pat{font:500 calc(34px*var(--z))/1.25 var(--zh);letter-spacing:0;color:var(--tint);margin:0}
+.pane h1.ttl{font-size:var(--t-2xl)}.pane h1.pat{font:500 calc(34px*var(--z))/1.25 var(--zh);letter-spacing:0;color:var(--ink);margin:0}
 .is-talk .step,.is-grammar .step,.is-lead .step{gap:20px}.is-talk .kick,.is-grammar .kick{margin-bottom:-12px}
 /* examples: one quiet group, a hairline between, the verdict as an icon that also differs in shape */
 .xs.card{padding:2px 18px}.xs li{display:flex;gap:12px;align-items:flex-start;padding:18px 0}.xs li+li{box-shadow:inset 0 .5px 0 var(--line)}
@@ -173,3 +173,11 @@
 .nexth{position:relative;display:block;width:100%;margin:20px 0 4px;padding:0;overflow:hidden;border-radius:var(--r-lg);text-align:left;color:#fff;transition:transform var(--d-base) var(--spring-soft)}.nexth:active{transform:scale(.98)}
 .nexth .photo{display:block;width:100%;aspect-ratio:16/9;border-radius:0;box-shadow:none}.nexth::after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(#0000,#000c)}.nexth b{position:absolute;z-index:1;inset:auto 20px 18px;font-size:var(--t-lg);font-weight:500;line-height:1.25;letter-spacing:-.02em;text-wrap:balance}
 .hookc{margin:0 0 -6px}
+
+/* a new word: one centred card that fits the screen; the picture gives way first */
+.is-word .step{padding-bottom:104px;gap:12px}.is-word .meet{justify-items:center;text-align:center;padding:0}.is-word .meet h2{margin:0 0 8px;font-size:min(calc(68px*var(--z)),calc((100vw - 2*var(--gutter) - 8px)/var(--c,2)))}.is-word .meet h2 button{transform-origin:50% 85%}
+.is-word .meet .gl{margin-top:12px}.is-word .meet .pos{margin-top:2px}.is-word .meet .says :is(.say,.slow,.star){width:44px;height:44px}
+.is-word .eg{flex:1 1 auto;border:0;padding:0;display:flex;flex-direction:column;justify-content:center;gap:12px;min-height:0}.is-word .eg .hero-pic{flex:1 1 0;min-height:108px;max-height:250px;width:100%;margin:0 auto}.is-word .eg .hero-pic .photo{height:100%;aspect-ratio:auto}
+.is-word .egl{text-align:left}
+.is-hook .step,.is-lead .step,.is-char .step{justify-content:center}.is-char .step>.ask{margin-bottom:auto}.is-char .step>:last-child{margin-bottom:auto}
+.rp,.ln{scroll-margin:72px 0 132px}

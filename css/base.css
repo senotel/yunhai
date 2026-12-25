@@ -7,7 +7,8 @@
 --paper:light-dark(#ececed,#0d0d0e);--ink:light-dark(#111112,#f4f4f5);--ink2:light-dark(#38383b,#cfcfd2);--muted:light-dark(#5c5c60,#a3a3a8);--faint:light-dark(#1112143d,#ffffff42);
 --card:light-dark(#fcfcfc,#1a1a1c);--solid:light-dark(#ffffff,#252527);--fill:light-dark(#1112140f,#ffffff14);--fill2:light-dark(#1112141c,#ffffff24);--line:light-dark(#11121417,#ffffff1a);
 /* accent and meaning */
---crimson:#ba163f;--tint:light-dark(#ba163f,#ff6b8b);--gold:light-dark(#c98a00,#ffc247);
+--crimson:#ba163f;--tint:light-dark(#ba163f,#ff6b8b);--gold:light-dark(#c98a00,#ffc247);--mk:light-dark(#ffe9a8,#5b4a17);   /* --mk: the marker pen, for words to look at; red is only ever a mistake */
+
 --good:light-dark(#0f6e41,#49d990);--goodbg:light-dark(#e4f5eb,#10251b);--good-fill:light-dark(#12804b,#42d68b);--on-good:light-dark(#fff,#04240f);
 --bad:light-dark(#b93a14,#ff8a66);--badbg:light-dark(#fdebe4,#2a1612);--bad-fill:light-dark(#c9421d,#ff8562);--on-bad:light-dark(#fff,#2b0c03);
 /* glass: a clear veil, a lit rim, a shaded foot */
@@ -73,11 +74,11 @@ body{--z:1}body[data-size=s]{--z:.88}body[data-size=l]{--z:1.18}
 .show-py .tok small,.show-py .face small{font-size:.84em;letter-spacing:0;color:var(--ink);margin:0}.show-py .tok small+em+b,.show-py .face small+em+b{display:none}
 /* answers, word lists and card backs always show both */
 .full .tok small,.recap .tok small,.joined .tok small,.wl .face small{display:block!important;font-size:max(.56em,10.5px)!important;letter-spacing:.01em!important;margin:0 -.14em .1em!important;color:var(--muted)!important}.full .tok b,.recap .tok b,.joined .tok b,.wl .face b{display:block!important}.full .tok em,.recap .tok em,.joined .tok em,.wl .face em{display:none!important}
-.tok.mark b,.full .tok.mark small{color:var(--tint)!important}.tok.mark b{font-weight:500}
+.tok.mark b,.full .tok.mark small{color:var(--ink)!important}.tok.mark b{font-weight:600;background:var(--mk);border-radius:.22em;box-shadow:0 0 0 .1em var(--mk)}
 /* full-width punctuation carries half an em of air: trim the empty side so it sits tight to its word (.o opens, .m is centred) */
 .pu{font-family:var(--zh);line-height:1.22;margin:0 -.3em 0 -.1em}.pu.o{margin:0 -.1em 0 -.3em}.pu.m{margin:0 -.06em 0 -.14em}.pu+.pu{margin-left:-.36em}.pu:first-child{margin-left:0}.nb{display:inline-flex;align-items:flex-end}
-.gap{display:inline-flex;align-items:center;justify-content:center;min-width:3em;height:1.6em;margin:0 5px;border-bottom:2px solid var(--ink);transition:color var(--d-fast),border-color var(--d-fast)}.gap.live{border-color:var(--tint);color:var(--ink)}.gap.good{color:var(--good);border-color:var(--good)}.gap.bad{color:var(--bad);border-color:var(--bad)}.solo{font:500 calc(44px*var(--z))/1.4 var(--zh);min-width:3.2em;height:auto;min-height:1.5em}
-.caret{width:2px;height:1.1em;margin-left:2px;border-radius:2px;background:var(--tint);animation:blink 1.1s steps(2) infinite}@keyframes blink{50%{opacity:0}}
+.gap{display:inline-flex;align-items:center;justify-content:center;min-width:3em;height:1.6em;margin:0 5px;border-bottom:2px solid var(--ink);transition:color var(--d-fast),border-color var(--d-fast)}.gap.live{border-color:var(--ink);color:var(--ink)}.gap.good{color:var(--good);border-color:var(--good)}.gap.bad{color:var(--bad);border-color:var(--bad)}.solo{font:500 calc(44px*var(--z))/1.4 var(--zh);min-width:3.2em;height:auto;min-height:1.5em}
+.caret{width:2px;height:1.1em;margin-left:2px;border-radius:2px;background:var(--ink);animation:blink 1.1s steps(2) infinite}@keyframes blink{50%{opacity:0}}
 .hit{font-style:normal;color:var(--good)}.miss{font-style:normal;color:var(--bad)}
 .lit{display:inline-flex;align-items:center;gap:7px;min-height:44px;font-size:15px;color:var(--muted)}.lit .ic:last-child:not(:first-child){width:11px}.lit .ic{width:19px;height:19px}
 
@@ -98,7 +99,9 @@ body{--z:1}body[data-size=s]{--z:.88}body[data-size=l]{--z:1.18}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:0 26px;border-radius:var(--r-full);font-weight:500;font-size:var(--t-md);letter-spacing:-.012em;position:relative;color:var(--ink);background:var(--solid);box-shadow:var(--sh-2);transition:transform var(--d-base) var(--spring-soft),opacity var(--d-fast),background var(--d-fast),color var(--d-fast),filter var(--d-fast);user-select:none;-webkit-user-select:none}
 .btn:active,.tile:active,.opts button:active,.round:active{transform:scale(.96);transition-duration:var(--d-press)}
 .btn:disabled{opacity:.4}.btn.wide{display:flex;width:100%}
-.btn.soft{color:var(--muted);background:none;box-shadow:none}.btn.soft:active{color:var(--ink)}
+.btn.soft{background:var(--fill);box-shadow:none}
+/* what can't be taken back never looks like the rest */
+.btn.del{color:var(--bad);background:color-mix(in srgb,var(--bad) 11%,#0000);box-shadow:none}.btn .ic{flex:none}
 .btn.main,.btn.good,.btn.bad{box-shadow:inset 0 1px 0 #ffffff3d,inset 0 -1px 0 #0000001f,0 1px 2px light-dark(#10111433,#0006),0 12px 24px -14px var(--shade)}
 .btn.main{background:linear-gradient(light-dark(#2e2e31,#ffffff),light-dark(#101011,#e2e2e5));color:light-dark(#fff,#111112)}
 .btn.good{background:var(--good-fill);color:var(--on-good)}.btn.bad{background:var(--bad-fill);color:var(--on-bad)}

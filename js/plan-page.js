@@ -14,7 +14,7 @@ import { ownCards } from './sets.js';
 import { loadLex, lexNow } from './cloud-lex.js';
 import { dates, daysTo, title, holiday, put } from './calendar.js';
 import { examOf, hskOf, isHsk } from './exams.js';
-import { PACES, kindOf, shape, suggest, finalDays, nearLevel, festOf, tipsFor, phrasesFor, mainland, dayGoals, doneIn } from './plan.js';
+import { kindOf, shape, suggest, finalDays, nearLevel, festOf, tipsFor, phrasesFor, mainland, dayGoals, doneIn } from './plan.js';
 
 const GB = (k, o = { day: 'numeric', month: 'long' }) => new Date(k + 'T12:00').toLocaleDateString('en-GB', o);
 const plural = (n, w) => `${n.toLocaleString('en')} ${w}${n === 1 ? '' : 's'}`;
@@ -132,7 +132,7 @@ export function planPage(rest = '') {
 }
 function dayPage(e) {
   const n = daysTo(e.d), p = progress(e), plan = e.plan, now = today(), won = p && keepDay(e, p), h = state.dates[e.id].plan.hist || {}, t0 = dayNum(plan.t0), nth = dayNum(now) - t0 + 1, whole = dayNum(e.d) - t0;
-  const exam = kindOf(e) === 'exam', fin = finalDays(whole), last = numKey(dayNum(e.d) - fin), inFinal = now >= last, pool = poolOf(e, plan), m = met(pool), aim = exam ? Math.min(pool.length, Math.max(m, shape({ kind: 'exam', days: Math.max(1, n), left: pool.length - m, pace: plan.pace }).covers + m)) : 0;
+  const exam = kindOf(e) === 'exam', fin = finalDays(whole), last = numKey(dayNum(e.d) - fin), inFinal = now >= last, pool = poolOf(e, plan), m = met(pool), aim = exam ? Math.min(pool.length, Math.max(m, shape({ kind: 'exam', days: Math.max(1, n), left: pool.length - m, met: m, pace: plan.pace }).covers + m)) : 0;
   const from = Math.max(t0, dayNum(now) - 3), week = Array.from({ length: 7 }, (_, i) => numKey(from + i)).filter(k => k <= e.d);
   main.innerHTML = `<div class="page subp planpg${won ? ' won' : ''}">${top(title(e), { back: '#learn', right: `<button class="ib pedit" aria-label="Change the plan">${icon('gear')}</button>` })}
     <section class="phero">${ring(p?.part || (n <= 0 ? 1 : 0), n > 0 ? `<b class="num">${n}</b><small>${n === 1 ? 'day to go' : 'days to go'}</small>` : `<b class="ptd">Today</b>`)}
@@ -165,8 +165,8 @@ function open(e, g) {
 // the day's new words: read and hear them first, then find out which stayed
 function newWords(e) {
   const g = e.plan.day?.goals.find(x => x.id === 'new'); if (!g) return dayPage(e);
-  const ws = g.ks.map(k => D.byKey[k]).filter(Boolean), left = g.ks.filter(k => !state.cards[k] && D.byKey[k]), go = left.length ? left : g.ks.filter(k => D.byKey[k]);
-  main.innerHTML = `<div class="page subp planpg pnew">${top(label(g)[0], { back: '#plan.' + e.id })}<ul class="plist">${ws.map(w => `<li${state.cards[w.k] ? ' class="ok"' : ''}><span><b lang="zh-CN">${esc(w.w)}</b><small>${esc(w.p)}</small><em>${esc(w.g)}</em></span>${say(w.w)}</li>`).join('')}</ul>
+  const all = g.ks.map(k => D.byKey[k]).filter(Boolean), left = g.ks.filter(k => !state.cards[k] && D.byKey[k]), go = (left.length ? left : g.ks.filter(k => D.byKey[k])).slice(0, 20), ws = go.map(k => D.byKey[k]);   // twenty at a time
+  main.innerHTML = `<div class="page subp planpg pnew">${top(all.length > 20 ? `${all.length - left.length} of ${all.length}` : label(g)[0], { back: '#plan.' + e.id })}<ul class="plist">${ws.map(w => `<li${state.cards[w.k] ? ' class="ok"' : ''}><span><b lang="zh-CN">${esc(w.w)}</b><small>${esc(w.p)}</small><em>${esc(w.g)}</em></span>${say(w.w)}</li>`).join('')}</ul>
     <footer class="pf glass one"><button class="btn main begin">Practise ${go.length}</button></footer></div>`;
   $('.begin').onclick = () => startDeck(go);
 }
@@ -186,27 +186,27 @@ export async function offerPlan(e, after) {
   const ex = kind === 'exam' ? examOf(e) : '', ownLv = kind === 'exam' && !isHsk(ex), known = [1, 2, 3, 4, 5, 6].filter(l => K.lv[l] > 0).pop() || 0;
   const pl = { lv: kind === 'exam' ? old?.lv || hskOf(ex) || nearLevel(ex) : 0, t0: today(), ...(old ? { t0: old.t0 } : {}) }; pl.from = old?.from ?? (known || (kind === 'exam' ? pl.lv - 1 : 4)); if (kind === 'exam') pl.from = Math.min(pl.from, pl.lv - 1);
   const count = () => poolOf(e, { ...pl, pace: 'full' }).filter(x => !state.cards[x.k]).length;
-  let left = count(); pl.pace = old?.pace || suggest(kind, days, left); let touched = !!old;
+  let left = count(); pl.pace = old?.pace || suggest(kind);
   const chips = (name, list, now) => `<div class="pchips" role="group" data-c="${name}">${list.map(([v, t]) => `<button type="button" data-v="${v}" aria-pressed="${v === now}">${t}</button>`).join('')}</div>`;
   const s = openSheet(`<div class="poffer">${head}
     <h3>Your level now</h3>${kind === 'exam' ? '<div class="pfrom"></div>' : chips('from', [[0, 'New'], [2, 'HSK 1 or 2'], [4, 'HSK 3 or 4'], [5, 'HSK 5 or above']], pl.from >= 5 ? 5 : pl.from >= 3 ? 4 : pl.from >= 1 ? 2 : 0)}
     ${ownLv ? `<h3>Words up to</h3>${chips('lv', [1, 2, 3, 4, 5, 6].map(l => [l, 'HSK ' + l]), pl.lv)}` : ''}
-    <h3>Pace</h3>${seg('Pace', 'ppace', [['light', 'Light'], ['steady', 'Steady'], ['full', 'Full']], pl.pace)}
-    <ul class="pday"></ul><button class="btn main wide pgo">${old ? 'Save' : 'Start the plan'}</button><button class="btn soft wide pno">${old ? 'Stop the plan' : 'Not now'}</button></div>`, 'plansheet');
+    <h3>${kind === 'exam' ? 'Words' : 'Pace'}</h3>${seg('Pace', 'ppace', kind === 'exam' ? [['light', 'Core'], ['steady', 'Most'], ['full', 'All']] : [['light', 'Light'], ['steady', 'Steady'], ['full', 'Full']], pl.pace)}
+    <ul class="pday"></ul><button class="btn main wide pgo">${old ? 'Save' : 'Start the plan'}</button><button class="btn ${old ? 'del' : 'soft'} wide pno">${old ? 'Stop the plan' : 'Not now'}</button></div>`, 'plansheet');
   const draw = () => {
-    const q = shape({ kind, days, left, pace: pl.pace }), end = numKey(dayNum(e.d) - q.final), li = (ic, t, r = '') => `<li>${icon(ic)}<span>${t}</span>${r ? `<em class="num">${r}</em>` : ''}</li>`;
+    const q = shape({ kind, days, left, pace: pl.pace }) , li = (ic, t, r = '') => `<li>${icon(ic)}<span>${t}</span>${r ? `<em class="num">${r}</em>` : ''}</li>`;
     if ($('.pfrom', s)) $('.pfrom', s).innerHTML = chips('from', [[0, 'New'], ...[1, 2, 3, 4, 5, 6].filter(l => l < pl.lv).map(l => [l, 'HSK ' + l])], pl.from);
     $$('[data-o=ppace] button', s).forEach((b, i) => { const on = b.dataset.v === pl.pace; b.setAttribute('aria-pressed', on); if (on) b.parentNode.style.setProperty('--i', i); });
     $('.pday', s).innerHTML = (kind === 'exam' ? [
-      q.perDay ? li('plus', `${plural(q.perDay, 'new word')} a day`, q.all ? `all ${left.toLocaleString('en')}` : `${q.covers.toLocaleString('en')} of ${left.toLocaleString('en')}`) : '', q.reviews ? li('cards', 'Reviews', `about ${q.reviews}`) : '', li('headphones', pl.lv === 5 ? 'A lesson and one skill' : 'One skill, in turn')]
+      q.perDay ? li('plus', `${plural(q.perDay, 'new word')} a day`, q.all ? `all ${left.toLocaleString('en')}` : `${q.covers.toLocaleString('en')} of ${left.toLocaleString('en')}`) : '']
       : [li('plus', kind === 'trip' ? `${q.perDay} phrases a day, vital ones first` : `${q.perDay} phrases a day`), li('flag', kind === 'trip' && e.place ? `One custom of ${esc(e.place)} a day` : 'One custom a day'), kind === 'trip' && mainland(e) ? li('check', 'One thing to get ready') : '', li('cards', 'Reviews', q.reviews ? `about ${Math.min(40, q.reviews)}` : '')])
-      .join('') + (q.final ? li('redo', `Review only from ${GB(end, { day: 'numeric', month: 'long' })}`) : '') + li('clock', `About ${q.minutes} minutes a day`);
+      .join('') + li('clock', `About ${q.minutes < 90 ? `${q.minutes} minutes` : `${Math.round(q.minutes / 30) / 2} hours`} a day`);
   };
   s.querySelector('.poffer').onclick = ev => {
     const b = ev.target.closest('button'); if (!b) return;
     const c = b.closest('[data-c]')?.dataset.c;
-    if (c) { pl[c] = +b.dataset.v; if (c === 'lv') pl.from = Math.min(pl.from, pl.lv - 1); $$(`[data-c=${c}] button`, s).forEach(x => x.setAttribute('aria-pressed', x === b)); left = count(); if (!touched) pl.pace = suggest(kind, days, left); chime('tap'); return draw(); }
-    if (b.closest('[data-o=ppace]')) { touched = true; pl.pace = b.dataset.v; return draw(); }
+    if (c) { pl[c] = +b.dataset.v; if (c === 'lv') pl.from = Math.min(pl.from, pl.lv - 1); $$(`[data-c=${c}] button`, s).forEach(x => x.setAttribute('aria-pressed', x === b)); left = count(); chime('tap'); return draw(); }
+    if (b.closest('[data-o=ppace]')) { pl.pace = b.dataset.v; return draw(); }
     const now = state.dates[e.id];
     if (b.matches('.pgo')) { const p = { hist: {}, tips: [], todo: [], ...(now.plan || {}), ...pl, on: 1 }; if (!old || old.pace !== pl.pace || old.from !== pl.from || old.lv !== pl.lv) p.day = null; if (!old) { p.t0 = today(); p.hist = {}; } put({ ...now, plan: p }); closeSheet(); after?.(); if (!old) { chime('done'); location.hash = 'plan.' + e.id; } }
     if (b.matches('.pno')) { put({ ...now, plan: { ...(now.plan || {}), on: 0 } }); closeSheet(); after?.(); if (old) location.hash = 'me'; }

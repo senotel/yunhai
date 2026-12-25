@@ -100,7 +100,7 @@ function overview() {
     <h3>HSK levels</h3>
     <section class="card pg-hsk">${H ? `<ul>${V.per.map(p => `<li class="${p.lv === V.at[0] ? 'at' : ''}"><span>${p.name}</span><i class="bar" role="img" aria-label="${p.n} of ${p.of} words"><i style="width:${(100 * p.pct).toFixed(1)}%"></i></i><b class="num">${p.n.toLocaleString()}<small> of ${p.of.toLocaleString()}</small></b></li>`).join('')}</ul>
       <p class="fine">Each bar is the words you know out of the official HSK 3.0 list for that level (${H.rows.length.toLocaleString()} different words in all; a word on two levels counts at the lower one). A word counts when you have recalled it here, or added it yourself.</p>` : `<p class="none">Opening the word list…</p>`}</section>
-    <ul class="nodes pg-links"><li><a href="#streak"><i class="sq">${icon('flame')}</i><span><b>Streak</b><small>${S.n ? plural(S.n, 'day') + ' running' : 'Start with one step today'}</small></span>${icon('right')}</a></li><li><a href="#xp"><i class="sq">${icon('bolt')}</i><span><b>XP</b><small>${xp().toLocaleString()} so far</small></span>${icon('right')}</a></li></ul>
+    <ul class="nodes pg-links"><li><a href="#streak"><i class="sq">${icon('flame')}</i><span><b>Streak</b><small>${S.n ? plural(S.n, 'day') + ' running' : 'Do one exercise today'}</small></span>${icon('right')}</a></li><li><a href="#xp"><i class="sq">${icon('bolt')}</i><span><b>XP</b><small>${xp().toLocaleString()} so far</small></span>${icon('right')}</a></li></ul>
     </div></div></div>`;
   $('.pg-replay').onclick = playReplay;
   import('./replay.js').catch(() => {}); // warm, so the tap that opens the film is also the tap that starts its sound

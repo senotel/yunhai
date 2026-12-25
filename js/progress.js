@@ -32,11 +32,11 @@ export function calendar(host) {
     const st = by[sel] || [], n = Math.max(state.days[sel] || 0, st.length), cards = Math.max(0, n - st.length), rest = S.rest[sel];
     const ev = datesOn(sel), h = holiday(sel), away = daysTo(sel, now);
     const what = n ? [st.length ? plural(st.length, 'stop') + ' finished' : '', cards ? plural(cards, 'card review') : ''].filter(Boolean).join(' · ') : rest ? 'Rest day. The streak carried on.' : sel > now ? (ev.length || h ? '' : `In ${plural(away, 'day')}`) : '';
-    $('.cal-d', host).innerHTML = `<div class="cal-dh"><b>${sel === now ? 'Today' : GB(sel, { weekday: 'long', day: 'numeric', month: 'long', ...(sel.slice(0, 4) === now.slice(0, 4) ? {} : { year: 'numeric' }) })}</b><span class="num">${n ? plural(n, 'step') : ''}</span></div>
+    $('.cal-d', host).innerHTML = `<div class="cal-dh"><b>${sel === now ? 'Today' : GB(sel, { weekday: 'long', day: 'numeric', month: 'long', ...(sel.slice(0, 4) === now.slice(0, 4) ? {} : { year: 'numeric' }) })}</b><span class="num">${n ? plural(n, 'exercise') : ''}</span></div>
       ${sel === first ? `<p class="cal-1">Day 1. You started here.</p>` : ''}${what ? `<p>${what}</p>` : ''}
       ${ev.map(e => `<button class="cal-e" data-date="${e.id}"><i class="sq">${icon(e.kind === 'exam' ? 'target' : e.kind === 'trip' ? 'flag' : 'calendar')}</i><span><b>${esc(title(e))}</b><small>${[e.to && e.to > e.d ? `${GB(e.d, { day: 'numeric', month: 'short' })} to ${GB(e.to, { day: 'numeric', month: 'short' })}` : '', e.kind !== 'trip' ? e.place : '', e.d > now ? `in ${plural(daysTo(e.d, now), 'day')}` : ''].filter(Boolean).map(esc).join(' · ') || 'Your date'}</small></span>${icon('pencil')}</button>`).join('')}
       ${h ? `<p class="cal-hol"><span lang="zh-CN">${h[1]}</span>${h[0]}. A public holiday in mainland China.</p>` : ''}
-      ${sel >= now ? `<button class="btn soft small cal-add">${icon('plus')}Add a date</button>` : ''}
+      ${sel >= now ? `<button class="btn soft small wide cal-add">${icon('plus')}Add a date</button>` : ''}
       ${st.length ? `<ul>${st.slice(0, 6).map(s => { const [t, u] = stopName(s.id); return `<li><span>${esc(t)}</span><small>${esc(u.en)}</small></li>`; }).join('')}${st.length > 6 ? `<li><small>and ${st.length - 6} more</small></li>` : ''}</ul>` : ''}`;
   };
   const grid = () => {
@@ -48,7 +48,7 @@ export function calendar(host) {
     return '<i></i>'.repeat(lead) + [...Array(len)].map((_, i) => {
       const k = `${ym}-${String(i + 1).padStart(2, '0')}`, n = state.days[k] || 0;
       const ev = datesOn(k), h = holiday(k);
-      return `<button class="cd l${level(n)}${k === now ? ' now' : ''}${S.rest[k] ? ' rd' : ''}${k > now ? ' later' : ''}${k < first ? ' pre' : ''}${k === first ? ' d1' : ''}${ev.length ? ' ev' : ''}${h ? ' hol' : ''}" data-d="${k}" aria-pressed="${k === sel}" aria-label="${GB(k, { day: 'numeric', month: 'long' })}, ${[k === first ? 'day 1' : '', ...ev.map(title), h ? h[0] : '', n ? plural(n, 'step') : S.rest[k] ? 'rest day' : k > now ? '' : 'nothing'].filter(Boolean).map(esc).join(', ')}"><span class="num">${i + 1}</span>${k === first ? '<em>Day 1</em>' : ''}</button>`;
+      return `<button class="cd l${level(n)}${k === now ? ' now' : ''}${S.rest[k] ? ' rd' : ''}${k > now ? ' later' : ''}${k < first ? ' pre' : ''}${k === first ? ' d1' : ''}${ev.length ? ' ev' : ''}${h ? ' hol' : ''}" data-d="${k}" aria-pressed="${k === sel}" aria-label="${GB(k, { day: 'numeric', month: 'long' })}, ${[k === first ? 'day 1' : '', ...ev.map(title), h ? h[0] : '', n ? plural(n, 'exercise') : S.rest[k] ? 'rest day' : k > now ? '' : 'nothing'].filter(Boolean).map(esc).join(', ')}"><span class="num">${i + 1}</span>${k === first ? '<em>Day 1</em>' : ''}</button>`;
     }).join('');
   };
   host.innerHTML = `<div class="cal-h"><div><b class="cal-m"></b><span class="cal-n num"></span></div><button class="btn soft small cal-now" hidden>Today</button><button class="ib cal-prev" aria-label="Previous month">${icon('left')}</button><button class="ib cal-next" aria-label="Next month">${icon('right')}</button></div>
@@ -81,8 +81,8 @@ export function calendar(host) {
 /* ---------- streak ---------- */
 export function streakPage() {
   const S = streaks(state.days), now = dayKey(), t = dayNum(now), did = state.days[now] || 0, g = goal(), mon = monday(t), yest = numKey(t - 1);
-  const head = !S.n && !S.active ? 'Start with one step today' : !S.n ? 'A new streak starts with one step' : S.today ? 'Today is done' : S.rest[yest] ? 'Yesterday was a rest day' : 'One step today keeps it going';
-  const sub = !S.n && !S.active ? 'Finish a stop or review a card. That is day one.' : !S.n ? `Your longest so far is ${plural(S.best, 'day')}. It is still yours.` : S.today ? (did >= g ? `${plural(did, 'step')} today. Daily goal reached.` : `${plural(did, 'step')} today. ${g - did} more reach your daily goal.`) : S.rest[yest] ? 'Your streak carried on. Do one step today to keep it.' : `Any stop or card review before midnight makes it ${plural(S.n + 1, 'day')}.`;
+  const head = !S.n && !S.active ? 'Do one exercise today' : !S.n ? 'A new streak starts with one step' : S.today ? 'Today is done' : S.rest[yest] ? 'Yesterday was a rest day' : 'One step today keeps it going';
+  const sub = !S.n && !S.active ? 'Finish a stop or review a card. That is day one.' : !S.n ? `Your longest so far is ${plural(S.best, 'day')}. It is still yours.` : S.today ? (did >= g ? `${plural(did, 'exercise')} today. Daily goal reached.` : `${plural(did, 'step')} today. ${g - did} more reach your daily goal.`) : S.rest[yest] ? 'Your streak carried on. Do one exercise today to keep it.' : `Any stop or card review before midnight makes it ${plural(S.n + 1, 'day')}.`;
   const week = [...Array(7)].map((_, i) => { const k = numKey(mon + i), n = state.days[k] || 0; return `<li class="${n ? 'on' : S.rest[k] ? 'rd' : ''}${k === now ? ' now' : ''}${k > now ? ' later' : ''}"><span>${'MTWTFSS'[i]}</span><i>${n ? icon('check') : ''}</i></li>`; }).join('');
   const restLine = !S.n ? 'One missed day in a run is forgiven. Two in a row start a new streak.' : S.free ? 'You have a rest day free. Miss one day and the streak carries on.' : `Your rest day is used. Another is free after ${plural(S.toFree || 1, 'more active day')}.`;
   main.innerHTML = `<div class="page subp streak">${top('Streak', { back: '#learn', cls: 'bare' })}
@@ -94,9 +94,9 @@ export function streakPage() {
     <a class="btn main wide sk-go" href="${S.today ? '#cards' : '#learn'}">${S.today ? 'Review cards' : 'Continue learning'}</a></div><div class="col">
     <section class="card cal" aria-label="Calendar"></section>
     <h3>What keeps it going</h3>
-    <ul class="nodes facts"><li><div><i class="sq">${icon('check')}</i><span><b>One step a day</b><small>A finished stop or a single card review counts.</small></span></div></li>
+    <ul class="nodes facts"><li><div><i class="sq">${icon('check')}</i><span><b>One exercise a day</b><small>A finished stop or a single card review counts.</small></span></div></li>
       <li><div><i class="sq">${icon('heart')}</i><span><b>A rest day</b><small>${restLine}</small></span></div></li>
-      <li><div><i class="sq">${icon('target')}</i><span><b>Daily goal: ${g} steps</b></span><a class="btn small soft" href="#settings">Change</a></div></li></ul></div></div></div>`;
+      <li><div><i class="sq">${icon('target')}</i><span><b>${g} exercises a day</b></span><a class="btn small soft" href="#settings">Change</a></div></li></ul></div></div></div>`;
   calendar($('.cal'));
 }
 

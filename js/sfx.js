@@ -18,12 +18,12 @@ const AT = { right1: [0.1, 0.2877], tap1: [0.4877, 0.0116], tap2: [0.5993, 0.014
 // The levels are in the recordings: touches sit 16 dB under the voice and nothing is louder than speech. While a voice speaks everything
 // but the touches steps back a further 14 dB.
 const EVENTS = {
-  tap:        { takes: ['tap1', 'tap2', 'tap3'], touch: true },                            // a tile picked up, a key, a choice
-  drop:       { takes: ['tap1', 'tap2'], touch: true },                                    // a tile put down or sent back
+  tap:        { takes: ['tap2'], touch: true },                            // every press in the app: a button, a tile, a key, a choice
+  drop:       { takes: ['tap2'], touch: true },                                    // a tile put down or sent back: the same press
   tick:       { takes: ['tap1'], touch: true },                                            // the last seconds of a timer
   turn:       { takes: ['match1'], buzz: 6 },                                              // your turn to speak in a role-play
   reveal:     { takes: [] },
-  right:      { steps: [['right1'], ['right1'], ['combo1'], ['right1'], ['right1'], ['combo1']], buzz: 8 },   // every third in a row lifts
+  right:      { takes: ['right1'], buzz: 8 },   // always the same
   wrong:      { takes: ['wrong1'], buzz: [12, 60, 12] },
   match:      { steps: [['match1']], buzz: 6 },
   allmatched: { takes: ['combo1'], buzz: [8, 50, 14] },
@@ -35,8 +35,8 @@ const EVENTS = {
   unit:       { takes: ['streak1'], buzz: [0, 800, 16, 70, 26] },
   streak:     { takes: ['streak1'], buzz: [10, 120, 10] }
 };
-// Deliberately silent, so there is no entry for them: pressing Check (the answer's own sound follows at once), page and tab
-// changes, scrolling, opening a sheet, typing, and any tile that speaks its word when touched (the voice is the feedback).
+// Every button, link and tab gives the one press sound, from one listener at the end of this file. Two exceptions: a press that has a
+// sound of its own (right, wrong, a pair) gives only that, and a tile that speaks its word is answered by the voice.
 export const SOUNDS = Object.keys(EVENTS);
 const OLD = { yes: 'right', no: 'wrong', tap: 'tap', done: 'done' };
 
@@ -112,9 +112,8 @@ function start(name, ev) {
   const at = AT[name]; if (!at || !buf || !ctx) return false;
   const src = ctx.createBufferSource(), g = ctx.createGain(), now = ctx.currentTime, quick = ev.touch && now - (last[ev.id] || -9) < .13;
   src.buffer = buf;
-  // a little life in the touch sounds only (a few percent of speed, a decibel or two); the tuned ones are left exactly in tune
-  if (ev.touch) src.playbackRate.value = .97 + Math.random() * .06;
-  g.gain.value = level() * (ev.touch ? (.84 + Math.random() * .32) * (quick ? .7 : 1) : .94 + Math.random() * .12);
+  // the same thing always sounds exactly the same: no change of speed or level from one time to the next
+  g.gain.value = level() * (quick ? .7 : 1);
   src.connect(g); g.connect(ev.touch ? out : under);
   src.start(0, Math.max(0, at[0] + shift - .001), at[1] + .002);
   src.onended = () => { try { src.disconnect(); g.disconnect(); } catch { /* gone */ } };
@@ -123,9 +122,10 @@ function start(name, ev) {
 }
 const took = {}, take = (list, key) => { if (list.length < 2) return list[0]; let n; do n = list[Math.random() * list.length | 0]; while (n === took[key]); return took[key] = n; };
 
+let lastAt = -99;
 export function sfx(kind, { step, quiet } = {}) {
   try {
-    kind = OLD[kind] || kind;
+    kind = OLD[kind] || kind; lastAt = performance.now();
     const ev = EVENTS[kind]; if (!ev) return false;
     ev.id = kind;
     // the ladders: right answers in a row climb five steps and stay at the top; a wrong one starts again. Matched pairs climb the
@@ -151,3 +151,10 @@ export function sfx(kind, { step, quiet } = {}) {
 }
 export const sfxReset = (which = 'match') => { ladder[which] = 0; };   // a new board of pairs, or a new lesson ('right')
 export const chime = kind => { sfx(kind); };                           // drop-in for the old chime(kind) from audio.js
+
+// The one place where a press gets its sound. It runs after the button's own work, so a sound that work made stands in for it.
+W.document?.addEventListener('click', e => {
+  const b = e.target.closest?.('button,a[href],summary,[role=button],[role=tab]');
+  if (!b || b.disabled || !e.isTrusted || performance.now() - lastAt < 60 || speaking.size && b.closest('.opts,.tiles,.pairs') || b.closest('[data-say],[data-slow],[data-voice],.say,.slow,.stage .tile')) return;
+  sfx('tap');
+});

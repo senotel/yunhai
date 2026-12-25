@@ -6,22 +6,26 @@
 // is really left, so a missed day spreads itself over the rest; during the day the list stays as it is.
 import { dayNum } from './streak.js';
 
-export const PACES = { exam: { light: 8, steady: 15, full: 22 }, trip: { light: 5, steady: 10, full: 15 }, fest: { light: 3, steady: 5, full: 8 } };
+// an exam plan is a share of the words, the most used first; what a day asks for follows from the days that are left
+export const SHARE = { light: .4, steady: .7, full: 1 }, MOST = 150;   // MOST: new words in one day
+export const PACES = { trip: { light: 8, steady: 14, full: 20 }, fest: { light: 3, steady: 5, full: 8 } };
 export const STEPS = [1, 4, 11, 27, 62];   // days after which a new word comes back when it is remembered each time (js/srs.js)
 export const kindOf = e => e.kind === 'exam' ? 'exam' : e.kind === 'trip' ? 'trip' : e.kind === 'holiday' ? 'fest' : '';
 
 /* ---------- the stretch before the day ---------- */
-export const finalDays = days => days >= 60 ? 14 : days >= 21 ? 7 : days >= 8 ? 3 : days >= 3 ? 1 : 0;
+export const finalDays = days => days >= 60 ? 14 : days >= 21 ? 7 : days >= 8 ? 2 : days >= 3 ? 1 : 0;
+const checksIn = (kind, whole, learn) => kind === 'exam' && whole >= 28 ? Math.floor(learn / 7) : 0;   // a short plan has no day to spare for a check
+export const goalOf = (total, pace) => Math.ceil(total * (SHARE[pace] || 1));
 // new words only: every seventh day of an exam plan is a check of the week instead
-export function shape({ kind, days, left, pace = 'steady' }) {
-  const final = finalDays(days), learn = Math.max(0, days - final), checks = kind === 'exam' ? Math.floor(learn / 7) : 0, work = Math.max(0, learn - checks);
-  const cap = PACES[kind][pace], perDay = kind === 'exam' ? Math.min(cap, work ? Math.ceil(left / work) : 0) : Math.min(cap, left), covers = Math.min(left, perDay * work);
+export function shape({ kind, days, left, met = 0, pace = 'steady' }) {
+  const final = finalDays(days), learn = Math.max(0, days - final), checks = checksIn(kind, days, learn), work = Math.max(0, learn - checks);
+  const want = kind === 'exam' ? Math.max(0, goalOf(left + met, pace) - met) : left, perDay = kind === 'exam' ? Math.min(MOST, work ? Math.ceil(want / work) : 0) : Math.min(PACES[kind][pace], left), covers = Math.min(want, perDay * work);
   let rv = 0; for (let i = 0; i < work && perDay; i++) rv += Math.max(0, Math.min(perDay, covers - perDay * i)) * STEPS.filter(s => s <= days - 1 - i).length;
   const reviews = days > 0 ? Math.round((rv + covers) / days) : 0;
   return { days, final, learn, work, perDay, covers, left, all: covers >= left, reviews, minutes: Math.max(5, 5 * Math.round((perDay * .5 + reviews * .15 + (kind === 'exam' ? 10 : 3)) / 5)) };
 }
-// the pace to suggest: the calmest one that still covers everything, or the middle one when none does
-export const suggest = (kind, days, left) => kind === 'exam' ? ['light', 'steady', 'full'].find(p => shape({ kind, days, left, pace: p }).all) || 'full' : 'steady';
+// the pace to suggest: for an exam always all of the words
+export const suggest = kind => kind === 'exam' ? 'full' : 'steady';
 
 /* ---------- exams ---------- */
 // The HSK level whose words come closest to an exam that is not an HSK level. The learner sees it and can change it.
@@ -59,16 +63,16 @@ const oldest = (cards, ks) => ks.sort((a, b) => cards[a].t - cards[b].t);
 export function dayGoals({ e, plan, now, pool, cards, due = [], tips = [], todo = [], canType = () => true, dayStart = 0 }) {
   const kind = kindOf(e), days = dayNum(e.d) - dayNum(now), out = []; if (days <= 0) return out;
   const start = Math.max(0, dayNum(now) - dayNum(plan.t0)), met = pool.filter(k => cards[k]), left = pool.filter(k => !cards[k]), whole = dayNum(e.d) - dayNum(plan.t0), final = days <= finalDays(whole);
-  const stretch = finalDays(whole), work = Math.max(1, days - stretch - (kind === 'exam' ? Math.floor((days - stretch) / 7) : 0));
-  const check = kind === 'exam' && !final && start % 7 === 6, week = met.filter(k => cards[k].t >= dayStart - 7 * DAY && canType(k));
+  const stretch = finalDays(whole), work = Math.max(1, days - stretch - checksIn(kind, whole, days - stretch));
+  const check = kind === 'exam' && whole >= 28 && !final && start % 7 === 6, week = met.filter(k => cards[k].t >= dayStart - 7 * DAY && canType(k));
   // crucial first for a trip, nothing new at the end
-  if (!final && left.length && !(check && week.length >= 8)) { const n = Math.min(PACES[kind][plan.pace], kind === 'exam' ? Math.ceil(left.length / work) : left.length); out.push({ id: 'new', ks: left.slice(0, n), n, what: kind === 'exam' ? 'words' : 'phrases' }); }
+  if (!final && left.length && !(check && week.length >= 8)) { const n = kind === 'exam' ? Math.min(MOST, left.length, Math.ceil(Math.max(0, goalOf(pool.length, plan.pace) - met.length) / work)) : Math.min(PACES[kind][plan.pace], left.length); if (n) out.push({ id: 'new', ks: left.slice(0, n), n, what: kind === 'exam' ? 'words' : 'phrases' }); }
   if (check && week.length >= 8) out.push({ id: 'check', ks: oldest(cards, [...week]).slice(0, 20), n: 1 });
   // reviews: what is due, and in the last stretch a share of everything learned, so that each word is seen once more before the day
-  let rv = due.slice(0, kind === 'exam' ? 80 : 40);
+  let rv = due.slice(0, kind === 'exam' ? 300 : 40);
   if (final && met.length) {
     const from = dayStart - (stretch - days) * DAY, rest = oldest(cards, met.filter(k => cards[k].t < from && !rv.includes(k)));
-    rv = [...rv, ...rest.slice(0, Math.max(days === 1 ? 20 : 0, Math.ceil(rest.length / days)))].slice(0, 150);
+    rv = [...rv, ...rest.slice(0, Math.max(days === 1 ? 20 : 0, Math.ceil(rest.length / days)))].slice(0, 300);
     if (!rv.length) rv = oldest(cards, [...met]).slice(0, 20);
   }
   if (rv.length) out.push({ id: 'review', ks: rv, n: rv.length });

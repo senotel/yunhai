@@ -2,7 +2,8 @@ import { hook, open as openQ } from './hooks.js';
 import { state, save, countReview, setOption, stopDone } from './store.js';
 import { speak, stop, canListen, listen, warm } from './audio.js';
 import { chime, sfx, sfxReset } from './sfx.js';
-import { stepsFor, again, isPunct, shuffle, EAR, TIER, WRITING, strangers, sents, taughtBefore } from './exercises.js';
+import { recall } from './srs.js';
+import { stepsFor, teachFirst, again, isPunct, shuffle, EAR, TIER, WRITING, strangers, sents, taughtBefore } from './exercises.js';
 import { go } from './back.js';
 import { dueFor, warmFor, known, mark, commit, restNow, stash, stashed, unstash, lastLeft, hasPlace, stamp, paintFade } from './learn-memory.js';
 import { noteAnswer } from './activity.js';
@@ -17,6 +18,9 @@ import { unitDeck, closeDeck } from './deck.js';
 let run = null, live = 0, quietUntil = 0, pct = 0;
 const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
 // PLAN: bump when the shape of steps changes. A place saved under an older plan, or before the chapter's content changed, is dropped.
+// a word needs its card again when it was never got right, or when the chance that it is still there has fallen under two in three
+const lost = k => { const c = state.cards[k]; return !!D.byKey[k] && (!c || !c.g || recall(c, Date.now()) < .67); };
+const ready = (node, q) => ['test', 'gate', 'char', 'chars'].includes(node.type) || node.n === 'z' ? q : teachFirst(q, lost);
 const PLAN = 5, forget = id => unstash(id);
 export const resumeId = lastLeft;
 const home = () => run?.made ? 'discover.item.' + run.made.id : 'learn';   // where leaving a lesson leads
@@ -44,7 +48,7 @@ export async function openMade(item, n) {
   } catch (e) { console.error(e); if (mine === live) fail(); }
 }
 function finishMade(r, score, taught) {
-  const key = `z-${r.made.id}.z${r.no + 1}`, met = [...new Set((r.q || []).filter(s => s.type === 'word').map(s => s.k))], more = r.made.lessons[r.no + 1];
+  const key = `z-${r.made.id}.z${r.no + 1}`, met = [...new Set((r.q || []).filter(s => s.type === 'word' && !s.back).map(s => s.k))], more = r.made.lessons[r.no + 1];
   stopDone(key, score); countReview(); save();
   const ks = met.length ? met : r.missed || [];
   main.innerHTML = `<div class="play end"><p class="kick">${esc(r.made.name)}</p>${r.asked ? `<p class="fig num"><span>${score}</span><small>%</small></p>` : ''}<h1>${more ? `${esc(r.node.t)} complete` : r.made.lessons.length > 1 ? 'Course complete' : 'Lesson complete'}</h1>
@@ -63,7 +67,7 @@ export async function openNode(id) {
     const [theme, ink, more] = await Promise.all([loadTheme(u.th), loadStrokes(u.th), loadMore(u.th).catch(() => ({ s: {} }))]);
     if (mine !== live) return;
     const unit = theme.units.find(x => x.id === u.id), sig = stamp(unit, PLAN), old = stashed(id, sig);
-    const fresh = () => ({ id, i: 0, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0, q: stepsFor(node.n, unit, D.byKey, { pool: D.words.filter(w => w.th === u.th), audio: !quiet(), strokes: new Set(Object.keys(ink)), hard: HARD, easy: EASY.c, owed: owedIn(unit), more: more.s, due: dueFor(u.id, D.byKey), warm: warmFor(u.id, D.byKey), known }) });
+    const fresh = () => ({ id, i: 0, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0, q: ready(node, stepsFor(node.n, unit, D.byKey, { pool: D.words.filter(w => w.th === u.th), audio: !quiet(), strokes: new Set(Object.keys(ink)), hard: HARD, easy: EASY.c, owed: owedIn(unit), more: more.s, due: dueFor(u.id, D.byKey), warm: warmFor(u.id, D.byKey), known })) });
     const begin = r => { if (mine !== live) return; run = r; run.n ||= run.q.length; run.tally ||= {}; run.sp ||= [0, 0]; Object.assign(run, { unit, u, node, ink, sig }); pct = 100 * run.i / run.n; shell(); draw(); };
     if (!old) return begin(fresh());
     // a place was kept: carry on from it, or start the stop again
@@ -192,7 +196,7 @@ function builtMine(given, s, off) {
 }
 // rest: the other options, each with its meaning, kept under one tap ("All answers")
 function judge(ok, foot, body, { retry = true, override = false, title, voice, mine, why, rest, ctx, own } = {}) {
-  const st = run.q[run.i]; let back = null;
+  const st = run.q[run.i]; let back = null; if (run.shown) { title ||= 'Here it is'; run.shown = false; }
   const was = st.k == null ? null : run.tally[st.k] && { ...run.tally[st.k] }, made = TIER[st.type] > 1 && !run.hint;
   if (!st.again) { run.asked++; run.ms += Math.min(Date.now() - run.at, 12e4); mark(run.tally, st.k, ok, made, st.type); noteAnswer(st.type, ok, run.node?.type); }
   if (ok && !st.again) run.right++;
@@ -234,12 +238,15 @@ function slideSheet(foot) {
   };
   grab.onclick = () => { if (!moved) settle(!open); };
   foot.addEventListener('click', e => { if (moved) { e.stopPropagation(); e.preventDefault(); moved = false; } }, true);
+  // from the top of a long answer a pull down moves the sheet, anything else scrolls the answer
+  let ty = 0; foot.addEventListener('touchstart', e => { ty = e.touches[0].clientY; }, { passive: true });
+  foot.addEventListener('touchmove', e => { if (moved || (res.scrollTop <= 0 && e.touches[0].clientY > ty)) e.cancelable && e.preventDefault(); }, { passive: false });
   foot.onpointerdown = e => {
-    moved = false; if (e.button || e.target.closest('.rf') || !(fits || !open || e.target.closest('.grab,.rh'))) return;
+    moved = false; if (e.button) return; const free = fits || !open || !!e.target.closest('.grab,.rh,.rf');
     const held = !!sp; halt(); const y0 = e.clientY, h0 = res.offsetHeight, tr = tracker(); tr.add(y0);
     const move = m => {
       if (m.pointerId !== e.pointerId) return;
-      if (!moved && Math.abs(m.clientY - y0) < 6) return;
+      if (!moved && (Math.abs(m.clientY - y0) < 6 || (!free && (res.scrollTop > 0 || m.clientY < y0)))) return;
       if (!moved) { moved = true; try { foot.setPointerCapture(e.pointerId); } catch {} foot.classList.add('drag'); }
       tr.add(m.clientY); const h = h0 - (m.clientY - y0); res.style.height = (h > full ? full + rubber(h - full, 160) : h < low ? low - rubber(low - h, 160) : h) + 'px';
     };
@@ -386,7 +393,8 @@ const same = (a, b) => { const n = s => bare(s).replace(/[它她您]/g, c => kin
 
 // Characters typed one key at a time into a blank
 function keypad(st, w, el, foot, blank, done) {
-  const got = [], pad = document.createElement('div'), go = checkBtn(foot); pad.className = 'keys';
+  const got = [], pad = document.createElement('div'), go = checkBtn(foot); go.insertAdjacentHTML('beforebegin', '<button class="btn soft giveup">Show me</button>');
+  $('.giveup', foot).onclick = () => { pad.onclick = null; run.shown = true; done(false, [...w.w].map((_, i) => i)); }; pad.className = 'keys';
   pad.innerHTML = st.keys.map((k, i) => `<button class="key" data-i="${i}" lang="zh-CN">${esc(k)}</button>`).join('') + `<button class="key del" aria-label="Delete">${icon('back')}</button>`;
   el.append(pad);
   const paint = () => { blank.innerHTML = got.map(i => `<span class="ch">${esc(st.keys[i])}</span>`).join('') + '<i class="caret"></i>'; go.disabled = !got.length; $$('.key', pad).forEach((k, i) => { if (k.matches('.del')) k.disabled = !got.length; else { k.classList.toggle('used', got.includes(i)); k.setAttribute('aria-pressed', got.includes(i)); } }); };
@@ -422,7 +430,7 @@ const STEPS = {
   // Meeting a word: the character first, its sound, what it means, then the word at work (with a picture when the unit has one for it)
   word(st, w, el, foot) {
     const p = run.unit.pics.flat().find(x => x.s.t.includes(w.w)), s = run.said?.[w.k] || (p ? { ...p.s, i: p.s.t.indexOf(w.w) } : w.s);
-    el.innerHTML = `${ask('New word')}<div class="meet"><p class="pin">${esc(w.p)}</p><h2 lang="zh-CN" style="--c:${Math.max(2, [...w.w].length)}"><button data-say="${esc(w.w)}">${esc(w.w)}</button></h2><div class="says">${say(w.w, 'Play audio', 'bigsay')}${slow(w.w)}${starBtn(w.k)}</div>
+    el.innerHTML = `${ask(st.back ? 'Look again' : 'New word')}<div class="meet"><p class="pin">${esc(w.p)}</p><h2 lang="zh-CN" style="--c:${Math.max(2, [...w.w].length)}"><button data-say="${esc(w.w)}">${esc(w.w)}</button></h2><div class="says">${say(w.w, 'Play audio', 'bigsay')}${slow(w.w)}${starBtn(w.k)}</div>
       <p class="gl">${esc(w.g)}</p><p class="pos">${esc(pos(w.pos))}</p>${st.late ? '<p class="latew">New for you: this word has moved here</p>' : ''}</div>
       <div class="eg">${p ? `<div class="hero-pic">${photo(p.pic, p.hint, 'two')}</div>` : ''}<div class="egl"><div>${line(s)}<p class="en">${esc(s.e)}</p>${literalBtn(s)}</div>${say(plain(s))}</div></div>`;
     cont(foot); speak(w.w);
@@ -481,7 +489,7 @@ const STEPS = {
       const ks = [...new Set(all.flatMap(s => s.ks))];
       if (!st.again) { run.asked++; if (slips < 2) run.right++; ks.forEach(k => mark(run.tally, k, !slipped.has(k), false, 'pairs')); noteAnswer(all.some(s => s.mode !== 'wm') && !quiet() ? 'listening' : 'reading', slips < 2, run.node?.type); } bar(true);
       setTimeout(() => { if (!el.isConnected) return; done.remove();
-        grid.outerHTML = `<ul class="joined">${ks.map((k, i) => `<li style="--d:${i * 60}ms"${slipped.has(k) ? ' class="slip"' : ''}>${say(W(k).w)}<span>${token(W(k).w, W(k).p)}</span><span>${esc(W(k).g)}${slipped.has(k) ? `<em>${icon('no')}Mixed up once</em>` : ''}</span></li>`).join('')}</ul>`;
+        $('.ask', el).textContent = 'Look them over'; grid.outerHTML = `<ul class="joined">${ks.map((k, i) => `<li style="--d:${i * 60}ms"${slipped.has(k) ? ' class="slip"' : ''}>${say(W(k).w)}<span>${token(W(k).w, W(k).p)}</span><span>${esc(W(k).g)}${slipped.has(k) ? `<em>${icon('no')}Mixed up once</em>` : ''}</span></li>`).join('')}</ul>`;
         $('.go', foot).disabled = false; $('.go', foot).onclick = next; }, calm() ? 50 : 760);
     };
     grid.onclick = e => {
@@ -685,7 +693,7 @@ const STEPS = {
       div.className = 'ln' + ((d.me ? x.w === d.me : x.w !== first) ? ' me' : '');   // in a role-play the learner's side is the learner's
       div.innerHTML = `<div class="spk">${monogram(x.w)}<span lang="zh-CN">${esc(x.w)}</span>${say(plain(x.s))}<button class="tr" aria-label="Show English" aria-pressed="false">${icon('literal')}</button></div><div class="bb">${line(x.s, { mark: -1 })}<p class="en">${esc(x.s.e)}</p></div>`;
       chat.append(div); $('.tr', div).onclick = e => e.currentTarget.setAttribute('aria-pressed', div.classList.toggle('open'));
-      if (talk) { speak(plain(x.s)); if (n > 1) div.scrollIntoView({ block: 'center', behavior: calm() ? 'auto' : 'smooth' }); }
+      if (talk) { speak(plain(x.s)); if (n > 1) div.scrollIntoView({ block: 'nearest', behavior: calm() ? 'auto' : 'smooth' }); }
       if (n === d.l.length) { go.textContent = 'Answer questions'; go.onclick = next; $('.all', foot)?.remove(); }
     };
     // Role-play (dialogues[n].me): the learner takes that person's cued lines. The partner's line plays, then the cue is
@@ -709,7 +717,7 @@ const STEPS = {
         box.innerHTML = `<p class="cue">${esc(x.cue)}</p><p class="rpn" role="status"></p><div class="rpo">${opts.map((s, j) => `<button class="rpb" data-j="${j}">${line(s, { mark: -1 })}</button>`).join('')}</div>`;
         box.onclick = e => { const b = e.target.closest('.rpb'); if (!b || b.disabled) return; if (opts[+b.dataset.j] === x.s) return done(true); b.disabled = true; b.classList.add('no'); slip(opts[+b.dataset.j]); if (tries > 1) box.onclick = null; };
       }
-      chat.append(box); box.scrollIntoView({ block: 'center', behavior: calm() ? 'auto' : 'smooth' });
+      chat.append(box); box.scrollIntoView({ block: 'nearest', behavior: calm() ? 'auto' : 'smooth' });
     };
     go.onclick = () => { add(true); if (cued()) turn(); };
     if (d.me) $('.all', foot).remove(); else $('.all', foot).onclick = () => { while (n < d.l.length) add(false); };

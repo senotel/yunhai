@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { shape, suggest, finalDays, dayGoals, doneIn, placeOf, mainland, festOf, tipsFor, phrasesFor, nearLevel, PACES } from '../js/plan.js';
+import { shape, suggest, finalDays, dayGoals, doneIn, placeOf, mainland, festOf, tipsFor, phrasesFor, nearLevel, MOST } from '../js/plan.js';
 import { dayNum, numKey } from '../js/streak.js';
 import { review } from '../js/srs.js';
 import { EXAMS } from '../js/exams.js';
@@ -31,9 +31,9 @@ test('three months to HSK 5 from level 4: a steady number of words, a check each
   assert.equal(suggest('exam', 90, 1600), 'full');
   const s = shape({ kind: 'exam', days: 90, left: 1600, pace: 'full' }), r = live({ kind: 'exam', days: 90, size: 1600, plan: { pace: 'full' }, e: { exam: 'hsk5' } });
   assert.equal(Object.keys(r.cards).length, s.covers);
-  assert.ok(s.covers > 1400 && s.minutes <= 45);
+  assert.ok(s.covers === 1600 && s.minutes <= 60);
   for (const d of r.log) {
-    assert.ok(d.fresh <= PACES.exam.full);
+    assert.ok(d.fresh <= MOST);
     if (d.i >= 90 - finalDays(90)) assert.equal(d.fresh, 0, 'nothing new at the end');
     assert.ok(d.goals.length >= 2 && d.goals.length <= 5, `day ${d.i}: ${d.goals.map(g => g.id)}`);
   }
@@ -44,15 +44,16 @@ test('three months to HSK 5 from level 4: a steady number of words, a check each
 });
 test('days that are missed spread over the rest, never past what the pace allows', () => {
   const all = live({ kind: 'exam', days: 60, size: 300 }), gap = live({ kind: 'exam', days: 60, size: 300, skip: i => i > 5 && i < 16 });
-  assert.equal(Object.keys(all.cards).length, 300);
-  assert.equal(Object.keys(gap.cards).length, 300);
+  assert.equal(Object.keys(all.cards).length, 210, 'most of the words: seven in ten');
+  assert.equal(Object.keys(gap.cards).length, 210);
   assert.ok(gap.log[16].fresh > gap.log[5].fresh);
-  assert.ok(gap.log.every(d => d.fresh <= PACES.exam.steady));
+  const near = shape({ kind: 'exam', days: 15, left: 1580, pace: suggest('exam') });   // two weeks to go: the plan still aims for all of them
+  assert.ok(near.all && near.perDay > 100 && near.perDay <= MOST, `${near.perDay} a day`);
 });
 test('a trip is phrases, customs and preparation, not word counts', () => {
   const r = live({ kind: 'trip', days: 25, size: 300, e: { place: 'Beijing' } }), first = r.log[0].goals;
   assert.deepEqual(first.map(g => g.id.split('.')[0]), ['new', 'tip', 'do']);
-  assert.equal(first[0].n, 10);
+  assert.equal(first[0].n, 14);
   assert.equal(T.tips.find(t => t.id === r.P.tips[0]).at, 'beijing');
   assert.equal(new Set(r.P.tips).size, 25);
   assert.equal(r.P.todo.length, T.todo.length, 'everything is ready before the day');

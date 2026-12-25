@@ -45,7 +45,7 @@ export function setPage(id) {
       ${edit ? '' : `<div class="sgo"><button class="btn main study" ${n ? '' : 'disabled'}>${d && d < n ? `Review ${d} due` : 'Study'}</button><div>${d && d < n ? `<button class="btn small studyall">Study all ${n}</button>` : ''}<button class="drop smode" aria-label="Mode"><em>${mode}</em>${icon('down')}</button></div></div>`}
       ${n ? `<ul class="nodes wl slist">${s.items.map(row).join('')}</ul>` : `<div class="blank">${icon('cards')}<h2>No cards yet</h2></div>`}
       <button class="btn wide sadd">${icon('plus')}Add cards</button>
-      ${edit ? `<button class="btn soft wide sdel">Delete set</button>` : ''}</div>`;
+      ${edit ? `<button class="btn del wide sdel">Delete set</button>` : ''}</div>`;
     bind();
   };
   const rename = () => { const el = $('#sname'); if (!el) return; const v = el.value.trim(); if (v && v !== s.name) { s.name = v; touch(s); } };
@@ -105,7 +105,7 @@ function ownSheet(id, it, after) {
     <label><span>Front</span><input name="f" lang="zh-CN" maxlength="60" autocomplete="off" spellcheck="false" placeholder="The word or phrase" value="${esc(it?.f || '')}"></label>
     <label><span>Pinyin</span><input name="p" maxlength="80" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Optional" value="${esc(it?.p || '')}"></label>
     <label><span>Meaning</span><input name="m" maxlength="140" autocomplete="off" placeholder="What it means" value="${esc(it?.m || '')}"></label>
-    <button class="btn main wide" disabled>${isNew ? 'Add card' : 'Save'}</button>${isNew ? '' : '<button type="button" class="btn soft wide odel">Delete card</button>'}</form>`, 'ownsheet');
+    <button class="btn main wide" disabled>${isNew ? 'Add card' : 'Save'}</button>${isNew ? '' : '<button type="button" class="btn del wide odel">Delete card</button>'}</form>`, 'ownsheet');
   const f = $('form', sh), ok = () => { $('.btn.main', f).disabled = !(f.f.value.trim() && f.m.value.trim()); }; ok(); f.oninput = ok;
   f.onsubmit = e => {
     e.preventDefault(); if ($('.btn.main', f).disabled) return;
