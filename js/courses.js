@@ -4,7 +4,7 @@
 import { state, setOption } from './store.js';
 import { icon } from './icons.js';
 import { sfx } from './sfx.js';
-import { COURSES, courseOf, current, chosen, choose, made, fast, shapeOf, picture } from './paths.js';
+import { COURSES, courseOf, current, chosen, choose, made, fast, shapeOf, picture, paceOf, chaptersOf } from './paths.js';
 import { $, $$, D, main, esc, thumb, seg, nodeIds, done, medal, streak, xp } from './core.js';
 import { toUnit } from './path.js';
 
@@ -25,6 +25,20 @@ function all() {
     <div class="colist">${[...COURSES].sort((a, b) => active(b) - active(a)).map(c => `<a class="cocard" href="#courses.${c.id}">${pic(c)}${active(c) ? `<i class="coyou">${icon('check')}Your course</i>` : ''}<span><b>${esc(c.name)}</b><i>${esc(c.for)}</i><em class="num">${c.words} words<u></u>${esc(c.time)}</em></span></a>`).join('')}</div></div>`;
 }
 
+/* ---------- the pace of levels 1 to 3: what it changes is counted in front of you ---------- */
+const WAY = ['Time for every sound. Each chapter ends in one real conversation.', 'More words, more reading. The same pace as HSK 4 and up.'];
+const figures = c => { const p = paceOf(c); return [['each', p.each, 'new words<br>a chapter'], ['chapters', p.chapters, 'chapters'], ['months', p.months, 'months at<br>one a day']]; };
+function pace(c) {
+  const roll = (el, to, after = '') => {
+    const from = parseInt(el.textContent, 10), t0 = performance.now(), T = calm() ? 1 : 420; el.dataset.to = to;
+    const step = () => { if (+el.dataset.to !== to) return; const k = Math.min(1, (performance.now() - t0) / T); el.textContent = Math.round(from + (to - from) * (1 - (1 - k) ** 3)) + after; if (k < 1) requestAnimationFrame(step); };
+    step();
+  };
+  for (const [k, v] of figures(c)) roll($(`.cofig [data-f=${k}]`), v);
+  for (const x of $$('.costages [data-c]')) roll(x, chaptersOf(c, +x.dataset.c), ' chapters');
+  const p = $('.copace p'); p.textContent = WAY[+fast()]; if (!calm()) p.animate({ opacity: [0, 1] }, { duration: 260 });
+}
+
 /* ---------- one course ---------- */
 function one(c) {
   const on = active(c), live = made(c), slow = c.stages.some(s => s.shape === 'steps');
@@ -33,10 +47,10 @@ function one(c) {
     <p class="coway"><b>${esc(c.from)}</b>${icon('right')}<b>${esc(c.to)}</b></p>
     <p class="cohow">${esc(c.how)}</p>
     <div class="cogo">${on ? '<a class="btn main wide" href="#learn">Continue</a>' : `<button class="btn main wide">Choose ${esc(c.name)}</button>`}${live ? '' : '<p class="cosoon">Lessons are being made</p>'}</div>
-    ${slow ? `<div class="cofast"><b>HSK 1 to 3</b>${seg('Pace of HSK 1 to 3', 'fast', [['0', 'Steady'], ['1', 'Fast']], fast() ? '1' : '0')}</div>` : ''}
-    <ol class="costages">${c.stages.map((s, i) => { const got = s.live && D.units.filter(u => nodeIds(u).every(done)).length; return `<li${s.live ? ' class="live"' : ''}><a href="#courses.${c.id}.${i + 1}"><i class="codot"></i><span><b>${esc(s.name)}</b><small>${esc(s.can)}</small></span><em class="num">${s.live && got ? `${got} of ${D.units.length}` : `${s.extra ? 'up to ' : ''}${n1(s.words)}<small>words</small>`}</em>${icon('right')}</a></li>`; }).join('')}</ol>
+    ${slow ? `<section class="copace"><h2>Your pace, HSK 1 to 3</h2>${seg('Pace of HSK 1 to 3', 'fast', [['0', 'Steady'], ['1', 'Fast']], fast() ? '1' : '0')}<div class="cofig">${figures(c).map(([k, v, t]) => `<div><b class="num" data-f="${k}">${v}</b><span>${t}</span></div>`).join('')}</div><p>${WAY[+fast()]}</p></section>` : ''}
+    <ol class="costages">${c.stages.map((s, i) => { const got = s.live && D.units.filter(u => nodeIds(u).every(done)).length; return `<li${s.live ? ' class="live"' : ''}><a href="#courses.${c.id}.${i + 1}"><i class="codot"></i><span><b>${esc(s.name)}</b><small>${esc(s.can)}</small></span><em class="num">${s.live && got ? `${got} of ${D.units.length}` : `${s.extra ? 'up to ' : ''}${n1(s.words)} words${s.shape === 'steps' ? `<small data-c="${i}">${chaptersOf(c, i)} chapters</small>` : ''}`}</em>${icon('right')}</a></li>`; }).join('')}</ol>
 </div>`;
-  const f = $('.cofast .seg'); if (f) f.onclick = e => { const b = e.target.closest('[data-v]'); if (!b) return; setOption('fast', +b.dataset.v); $$('button', f).forEach((x, i) => { const y = x === b; x.setAttribute('aria-pressed', y); if (y) f.style.setProperty('--i', i); }); };
+  const f = $('.copace .seg'); if (f) f.onclick = e => { const b = e.target.closest('[data-v]'); if (!b) return; setOption('fast', +b.dataset.v); $$('button', f).forEach((x, i) => { const y = x === b; x.setAttribute('aria-pressed', y); if (y) f.style.setProperty('--i', i); }); pace(c); };
   const go = $('.cogo button'); if (go) go.onclick = () => begin(c);
 }
 

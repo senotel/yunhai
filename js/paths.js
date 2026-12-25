@@ -47,19 +47,19 @@ export const COURSES = [
     S('Real talk', 'Follow friends at full speed', 6000, ['Gossip', 'Feelings', 'Jokes', 'Disagreeing', 'Slang', 'Series and films']),
     S('Your own voice', 'Say exactly what you mean', 12000, ['Stories', 'Opinions', 'Tact', 'Culture', 'Accents', 'Books']),
     S('At home', 'Live in Chinese', 25000, ['Humour', 'Literature', 'History', 'Ideas', 'Your field', 'Anything'])] },
-  { id: 'way', name: 'Wayfinder', for: 'Travel', from: 'Zero', to: 'Travel on your own', words: '4,000', time: '4–7 months', how: 'One place at a time. No grammar lectures.', shape: 'place', stages: [
+  { id: 'way', name: 'Wayfinder', for: 'Travel', from: 'Zero', to: 'Travel on your own', words: '4,000', time: '5–12 months', how: 'One place at a time. No grammar lectures.', shape: 'place', stages: [
     S('Before you go', 'Say the essentials', 300, ['Hello and thank you', 'Numbers', 'Yes, no, please', 'I don’t understand']),
     S('Arrive', 'Get to your room', 900, ['Airport', 'Taxi', 'Hotel', 'Phone and money']),
     S('Eat and shop', 'Order and pay', 1800, ['Restaurant', 'Street food', 'What you can’t eat', 'Market', 'Prices']),
     S('Get around', 'Go anywhere', 2900, ['Metro', 'Train', 'Directions', 'Sights', 'Meeting people']),
     S('When things go wrong', 'Get help', 4000, ['Lost', 'Ill', 'Stolen', 'Late', 'Making it right'])] },
-  { id: 'winds', name: 'Trade Winds', for: 'Business', from: 'Everyday Chinese', to: 'Professional', words: '10,000+', time: '6 months–2 years', how: 'Every chapter is a piece of real work.', shape: 'work', stages: [
+  { id: 'winds', name: 'Trade Winds', for: 'Business', from: 'Everyday Chinese', to: 'Professional', words: '10,000+', time: '1–2 years', how: 'Every chapter is a piece of real work.', shape: 'work', stages: [
     S('The office', 'Work with colleagues', 3000, ['Introductions', 'Your role', 'Schedules', 'Chat and email', 'Asking for help']),
     S('Meetings', 'Speak up', 4500, ['Open and close', 'Report progress', 'Disagree politely', 'Present', 'Minutes']),
     S('Clients', 'Win trust', 6000, ['First contact', 'Hosting', 'Calls', 'Complaints', 'Follow up']),
     S('Deals', 'Negotiate', 8000, ['Offers', 'Price', 'Contracts', 'Delivery', 'Sign']),
     S('Money and markets', 'Read the numbers', 10000, ['Accounts', 'Banking', 'Trade', 'The economy', 'Strategy'])] },
-  { id: 'gale', name: 'Trade Winds Intensive', for: 'Business, faster', from: 'Everyday Chinese', to: 'Professional', words: '10,000+', time: 'To be decided', how: 'Do the meeting first. Learn what was missing. Do it again.', shape: 'again', stages: [
+  { id: 'gale', name: 'Trade Winds Intensive', for: 'Business, faster', from: 'Everyday Chinese', to: 'Professional', words: '10,000+', time: '8–12 months', how: 'Do the meeting first. Learn what was missing. Do it again.', shape: 'again', stages: [
     S('Week one', 'Survive your first meeting', 3000, ['Join in', 'Buy time', 'Report', 'Ask']),
     S('The project', 'Run it', 5000, ['Kick-off', 'Deadlines', 'Problems', 'Hand over']),
     S('The client', 'Keep them', 7000, ['Pitch', 'Host', 'Complaint', 'Renew']),
@@ -73,4 +73,8 @@ export const made = c => c.stages.some(s => s.live);
 // levels 1 to 3 of Summit go at a slower pace of their own, or, on the fast track, like level 5
 export const fast = () => state.opt.fast === 1;
 export const shapeOf = (c, s) => SHAPES[s.shape === 'steps' && fast() ? 'core' : s.shape || c.shape];
+// what the pace changes, in numbers. EACH: new words a chapter (levels 4 and 5 teach about 17); a month is thirty chapters, one a day
+const EACH = [7, 17];
+export const chaptersOf = (c, i, f = fast()) => Math.ceil((c.stages[i].words - (c.stages[i - 1]?.words || 0)) / EACH[+f]);
+export function paceOf(c, f = fast()) { const n = c.stages.reduce((a, s, i) => a + (s.shape === 'steps' ? chaptersOf(c, i, f) : 0), 0); return { each: EACH[+f], chapters: n, months: Math.round(n / 30) }; }
 export const picture = c => `img/courses/${c.id}.webp`;

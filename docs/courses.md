@@ -9,9 +9,9 @@ Words are what a learner knows at the end of a stage, counted from the start. Ti
 | Horizon | Everyday fluency | Zero → fluent | 20,000–30,000 | Several years | no |
 | Summit | Every HSK level | Zero → HSK 9 | about 11,000, open to 20,000 | 1–2 years | HSK 5 |
 | Summit Intensive | The same, faster | Zero → HSK 9 | about 11,000 | About 1 year | no |
-| Wayfinder | Travel | Zero → travel on your own | about 4,000 | 4–7 months | no |
-| Trade Winds | Business | Everyday Chinese → professional | 10,000+ | 6 months–2 years | no |
-| Trade Winds Intensive | The same, faster | the same | 10,000+ | not decided | no |
+| Wayfinder | Travel | Zero → travel on your own | about 4,000 | 5–12 months | no |
+| Trade Winds | Business | Everyday Chinese → professional | 10,000+ | 1–2 years | no |
+| Trade Winds Intensive | The same, faster | the same | 10,000+ | 8–12 months | no |
 
 ## The shape of a chapter
 

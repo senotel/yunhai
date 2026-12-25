@@ -155,6 +155,6 @@ export const chime = kind => { sfx(kind); };                           // drop-i
 // The one place where a press gets its sound. It runs after the button's own work, so a sound that work made stands in for it.
 W.document?.addEventListener('click', e => {
   const b = e.target.closest?.('button,a[href],summary,[role=button],[role=tab]');
-  if (!b || b.disabled || !e.isTrusted || performance.now() - lastAt < 60 || speaking.size && b.closest('.opts,.tiles,.pairs') || b.closest('[data-say],[data-slow],[data-voice],.say,.slow,.stage .tile')) return;
+  if (!b || b.disabled || !e.isTrusted && !e.seen || performance.now() - lastAt < 60 || speaking.size && b.closest('.opts,.tiles,.pairs') || b.closest('[data-say],[data-slow],[data-voice],.say,.slow,.stage .tile')) return;
   sfx('tap');
 });

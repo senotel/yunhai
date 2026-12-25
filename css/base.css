@@ -24,7 +24,7 @@
 /* Latin type scale */
 --t-xs:13px;--t-sm:14px;--t-base:16px;--t-md:17px;--t-lg:20px;--t-xl:24px;--t-2xl:32px;--t-3xl:44px;
 /* motion: press is quick in and sprung out, things that travel glide, things that arrive settle */
---d-press:.08s;--d-fast:.12s;--d-base:.2s;--d-slow:.45s;--d-glide:.4s;
+--d-press:.05s;--d-fast:.12s;--d-base:.2s;--d-slow:.45s;--d-glide:.4s;
 --ease:cubic-bezier(.22,1,.36,1);--ease-in:cubic-bezier(.5,0,.75,0);--ease-io:cubic-bezier(.65,0,.35,1);--spring:cubic-bezier(.3,1.28,.5,1);--spring-soft:cubic-bezier(.34,1.14,.64,1);
 --settle:linear(0,.026 3%,.118 7%,.246 11%,.386 15%,.522 19%,.645 23%,.75 27%,.835 31%,.901 35%,.959 40%,.996 45%,1.017 50%,1.027 56%,1.028 62%,1.022 70%,1.012 80%,1.005 90%,1);
 --zh:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
@@ -105,7 +105,7 @@ body{--z:1}body[data-size=s]{--z:.88}body[data-size=l]{--z:1.18}
 .btn.main,.btn.good,.btn.bad{box-shadow:inset 0 1px 0 #ffffff3d,inset 0 -1px 0 #0000001f,0 1px 2px light-dark(#10111433,#0006),0 12px 24px -14px var(--shade)}
 .btn.main{background:linear-gradient(light-dark(#2e2e31,#ffffff),light-dark(#101011,#e2e2e5));color:light-dark(#fff,#111112)}
 .btn.good{background:var(--good-fill);color:var(--on-good)}.btn.bad{background:var(--bad-fill);color:var(--on-bad)}
-.btn.main:is(:active,.dn),.btn.good:is(:active,.dn),.btn.bad:is(:active,.dn){filter:brightness(.92)}
+.btn.main:is(:active,.dn),.btn.good:is(:active,.dn),.btn.bad:is(:active,.dn){filter:brightness(.86)}
 .btn.small{min-height:44px;padding:0 18px;font-size:var(--t-base)}
 .ib{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-size:18px;flex:none;transition:background var(--d-fast),transform var(--d-base) var(--spring-soft)}.ib:is(:active,.dn){background:var(--fill);transform:scale(.92)}
 .round{position:relative;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;flex:none;font-size:17px;transition:transform var(--d-base) var(--spring-soft)}
@@ -190,6 +190,7 @@ nav#tabs .ic{width:24px;height:24px;transition:transform var(--d-slow) var(--spr
 .btn.main{--lip:light-dark(#77777c,#8b8b90)}.btn.good{--lip:color-mix(in srgb,var(--good-fill) 62%,#000)}.btn.bad{--lip:color-mix(in srgb,var(--bad-fill) 62%,#000)}
 .btn.small{--h:2.5px}
 .btn:not(:disabled):is(:active,.dn){transform:translateY(calc(var(--h) - 1px));box-shadow:var(--ring),0 1px 0 1px var(--lip);transition-duration:var(--d-press)}
+.btn:not(.main,.good,.bad,:disabled):is(:active,.dn){background:color-mix(in srgb,var(--solid) 87%,var(--ink))}
 .btn.main:not(:disabled):is(:active,.dn),.btn.good:is(:active,.dn),.btn.bad:is(:active,.dn){box-shadow:inset 0 1px 0 #ffffff3d,0 1px 0 var(--lip)}
 .say:not(.snd):not(.ear),.star,.chips button,.step3 button,.tslow,.tspd{background:var(--solid);box-shadow:var(--ring),0 2px 0 1px var(--lip1);color:var(--ink)}
 .star:not([aria-pressed=true]){color:var(--muted)}
