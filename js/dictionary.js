@@ -7,7 +7,9 @@
 // core()                     -> Promise. HSK 1 to 6 only: small, loaded with the course itself. core(true) goes on to the 12,288 commonest words.
 // ahead()                    -> Promise. Everything else, brought over once in the background and kept by the service worker.
 // quick(q, limit = 40)       -> Hit[] | null, at once: the best of those words for q. null until core() is there. search() has the full answer.
-// search(q, { level, limit = 30 })
+//                            quick(q, limit, kind) keeps to one part: 'pinyin' or 'en'. kinds(q) -> { pinyin, en }: 2 a word is exactly that, 1 words begin or
+//                            go with it, 0 nothing; and guess: the likelier part. Characters are always looked up as characters.
+// search(q, { level, limit = 30, kind })
 //                            -> Promise<{ q, kind, hits: Hit[], more, near: Hit[] }>
 //                            q: characters (simplified or traditional), pinyin (nihao, ni3hao3, nǐ hǎo, ni hao) or English.
 //                            kind: 'zh' | 'pinyin' | 'en' | '' (empty query). A Latin query that is both (e.g. "can") answers with
@@ -208,19 +210,19 @@ async function byEnglish(q) {
 // what a mistake is mended with comes just after the commonest words, so it is there before anything is typed
 export const mender = () => FIX.loaded() ? Promise.resolve() : get('fix.json').then(d => { if (!FIX.loaded()) FIX.load(d); if (Q && !FIX.heard()) FIX.sounds(Q.py); });
 // At once: what was probably meant, and the words it finds. null while everything typed is known, or nothing is near.
-export function mend(q, limit = 40) {
+export function mend(q, limit = 40, kind) {
   const s = String(q ?? '').normalize('NFC').trim(); if (!Q || !FIX.loaded() || /[\u3400-\u9fff]/.test(s) || !/[a-z]{2}/i.test(s.normalize('NFD').replace(MARK, ''))) return null;
-  const list = FIX.fixes(s), of = f => f.kind === 'words' ? f.q.split(' ').map(w => quick(w, 1)?.[0]).filter(Boolean) : quick(f.q, limit) || [];
+  const list = (kind ? FIX.fixes(s, 8).filter(f => f.kind === kind || f.kind === 'words').slice(0, 3) : FIX.fixes(s)), of = f => f.kind === 'words' ? f.q.split(' ').map(w => quick(w, 1)?.[0]).filter(Boolean) : quick(f.q, limit, kind) || [];
   const good = list.map(f => ({ ...f, hits: of(f) })).filter(f => f.hits.length); if (!good.length) return list.length ? { fixes: list, hits: [] } : null;
   return { fixes: good.map(({ q, kind }) => ({ q, kind })), hits: good[0].hits };
 }
 export const spelt = q => !FIX.loaded() || FIX.known(String(q ?? ''));
 // Characters: another word that sounds the same, looks almost the same, has them the other way round, or one too many or too few
-async function nearest(q, limit) {
+async function nearest(q, limit, kind) {
   if (!/[\u3400-\u9fff]/.test(q)) {
-    const m = mend(q, limit); if (!m) return [];
+    const m = mend(q, limit, kind); if (!m) return [];
     if (m.hits.length) return m.hits.map(h => h.id);
-    for (const f of m.fixes) { const r = await byEnglish(f.q); if (r.list.length) return r.list.slice(0, limit); } return [];
+    if (kind !== 'pinyin') for (const f of m.fixes) { const r = await byEnglish(f.q); if (r.list.length) return r.list.slice(0, limit); } return [];
   }
   const s = simplify(q.replace(/[^\u3400-\u9fff]/g, '')), n = s.length, { bi, B, from } = phon(), cs = [...I.chars], syl = I.syls.split(' '), sound = c => { const k = cs.indexOf(c); return k < 0 ? 0 : bi.get(syl[I.usual[k]].slice(0, -1)) + 1; };
   const key = [...s].map(sound), m = new Map(), end = Math.min(I.n, 45000), put = (i, d) => { const v = d + .45 * Math.log10(i + 30); if (!(m.get(i) <= v)) m.set(i, v); };
@@ -254,24 +256,37 @@ export async function ahead(kept = 'yunhai.dict') {
   for (const f of fs) { while (document.hidden) await new Promise(r => setTimeout(r, 4000)); const r = await fetch(new URL(`${f}?v=${VERSION}`, BASE), { priority: 'low' }); if (!r.ok) return; await r.arrayBuffer(); }
   localStorage.setItem(kept, VERSION);
 }
-export function quick(q, limit = 40) {
-  if (!Q) return null; const s = String(q ?? '').normalize('NFC').trim().toLowerCase(), { d, w, py, en } = Q, n = w.length, by = [[], [], [], [], []]; if (!s) return [];
+export function kinds(q) {
+  const s = String(q ?? '').normalize('NFC').trim().toLowerCase(); if (/[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]|[a-z][1-5]/.test(s)) return { pinyin: 1, en: 0, guess: 'pinyin' }; if (!Q || !s) return null;
+  const [P, E] = latin(s), of = L => L[0].length ? 2 : L.some(x => x.length) ? 1 : 0, r = { pinyin: of(P), en: of(E) }, a = P[0][0] ?? 1e9, b = E[0][0] ?? 1e9;
+  r.guess = r.pinyin + r.en ? a === 1e9 && b === 1e9 ? E[1].length || E[2].length || !r.pinyin ? 'en' : 'pinyin' : a < b ? 'pinyin' : 'en' : / /.test(s) && s.split(/ +/).every(w => latin(w)[1].some(x => x.length)) ? 'en' : FIX.loaded() ? FIX.fixes(s, 1)[0]?.kind === 'en' ? 'en' : 'pinyin' : 'pinyin';
+  return r;
+}
+let had = ['', null];
+function latin(s) {   // the common words it may be: as pinyin, as English; each exact first
+  if (had[0] === s && had[2] === Q.w.length) return had[1]; const { d, py, en } = Q, n = Q.w.length;
+  const p = flat(s), tone = /[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/.test(s) && s.replace(/[\s'’-]/g, ''), e = tone ? '' : s.replace(/^(to|a|an|the) (?=.)/, ''), P = [[], [], [], [], []], E = [[], [], [], [], []];
+  for (let i = 0; i < n; i++) {
+    if (p && py[i].startsWith(p) && (!tone || d.p[i].toLowerCase().replace(/[\s'’-]/g, '').startsWith(tone))) P[py[i] === p ? 0 : 1].push(i);
+    if (e.length > 1) { const g = en[i], k = g.indexOf(' ' + e); if (k >= 0) { const parts = g.split(/[;,]/), full = parts.findIndex(x => x.trim().replace(/^(to|a|an|the) /, '') === e); E[full === 0 ? 0 : full > 0 ? 1 : /[a-z]/.test(g[k + e.length + 1] || '') ? 3 : 2].push(i); } }
+  }
+  had = [s, [P, E], n]; return had[1];
+}
+export function quick(q, limit = 40, kind) {
+  if (!Q) return null; const s = String(q ?? '').normalize('NFC').trim().toLowerCase(), { d, w } = Q, n = w.length, by = [[], [], [], [], []]; if (!s) return [];
   if (/[\u3400-\u9fff]/.test(s)) { const z = s.replace(/\s+/g, ''); for (let i = 0; i < n; i++) { const x = w[i], t = d.t[i] || '', k = x.indexOf(z), j = k < 0 && t ? t.indexOf(z) : k; if (j >= 0) by[x === z || t === z ? 0 : j ? 2 : 1].push(i); } }
   else {
     if (/\d/.test(s)) return null;
-    const p = flat(s), tone = /[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/.test(s) && s.replace(/[\s'’-]/g, ''), e = tone ? '' : s.replace(/^(to|a|an|the) (?=.)/, ''), P = [[], [], [], [], []], E = [[], [], [], [], []];
-    for (let i = 0; i < n; i++) {
-      if (p && py[i].startsWith(p) && (!tone || d.p[i].toLowerCase().replace(/[\s'’-]/g, '').startsWith(tone))) P[py[i] === p ? 0 : 1].push(i);
-      if (e.length > 1) { const g = en[i], k = g.indexOf(' ' + e); if (k >= 0) { const parts = g.split(/[;,]/), full = parts.findIndex(x => x.trim().replace(/^(to|a|an|the) /, '') === e); E[full === 0 ? 0 : full > 0 ? 1 : /[a-z]/.test(g[k + e.length + 1] || '') ? 3 : 2].push(i); } }
-    }
+    const [P, E] = latin(s);
+    if (kind) by.splice(0, 5, (kind === 'en' ? E : P).flat()); else {
     const a = P[0][0] ?? 1e9, b = E[0][0] ?? 1e9, first = a === 1e9 && b === 1e9 ? E[1].length || E[2].length ? E : P : a < b ? P : E, then = first === P ? E : P;
-    by.splice(0, 5, first.flat(), then.flat());
+    by.splice(0, 5, first.flat(), then.flat()); }
   }
   return [...new Set(by.flat())].slice(0, limit).map(i => ({ id: i, w: w[i], t: d.t[i] || '', p: d.p[i], level: 1 + d.starts.findIndex((x, l) => i < d.starts[l + 1]), g: d.g[i] }));
 }
 
 // ---------- the functions pages use ----------
-export async function search(q, { level, limit = 30 } = {}) {
+export async function search(q, { level, limit = 30, kind: part } = {}) {
   await ready();
   const s = String(q ?? '').normalize('NFC').trim(), want = level == null || level === '' ? null : new Set([level].flat().map(Number));
   if (!s) return { q, kind: '', hits: [], more: 0, near: [] };
@@ -279,15 +294,16 @@ export async function search(q, { level, limit = 30 } = {}) {
   if (/[\u3400-\u9fff〇\u{20000}-\u{3ffff}]/u.test(s)) { kind = 'zh'; ids = byChars(s); }
   else {
     const latin = s.toLowerCase(), py = letters(latin) ? byPinyin(latin) : { list: [], exact: [], whole: 0 };
-    const spelt = /[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü1-5]/.test(latin), en = spelt && py.list.length ? { list: [], exact: [] } : await byEnglish(latin);
+    const spelt = /[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü1-5]/.test(latin), en = part === 'pinyin' || part !== 'en' && spelt && py.list.length ? { list: [], exact: [] } : await byEnglish(latin);
     const a = py.exact[0] ?? 1e9, b = en.exact[0] ?? 1e9, first = !en.list.length ? 'pinyin' : !py.list.length ? 'en' : a === 1e9 && b === 1e9 ? (py.whole || py.short ? 'pinyin' : 'en') : py.whole > 1 && a < 60000 || a < b ? 'pinyin' : 'en';
     const word_ = /[0-9]|^[a-z]{1,4}$/.test(latin) ? byLatin(s) : [];
-    kind = first; ids = [...new Set([...word_, ...(first === 'en' ? [...en.list, ...py.list] : [...py.list, ...en.list])])];
+    if (part) { kind = part; ids = part === 'en' ? en.list : py.list; }
+    else { kind = first; ids = [...new Set([...word_, ...(first === 'en' ? [...en.list, ...py.list] : [...py.list, ...en.list])])]; }
   }
   if (want) ids = ids.filter(i => want.has(lv(i)));
   const hits = await Promise.all(ids.slice(0, limit).map(hit));
-  const near = ids.length ? [] : await Promise.all((await nearest(s, 60)).filter(i => !want || want.has(lv(i))).slice(0, 8).map(hit));
-  return { q, kind, hits, more: Math.max(0, ids.length - limit), near, fixes: ids.length ? [] : FIX.fixes(s) };
+  const near = ids.length ? [] : await Promise.all((await nearest(s, 60, part)).filter(i => !want || want.has(lv(i))).slice(0, 8).map(hit));
+  return { q, kind, hits, more: Math.max(0, ids.length - limit), near, fixes: ids.length ? [] : FIX.fixes(s, 8).filter(f => !part || f.kind === part || f.kind === 'words').slice(0, 3) };
 }
 function byLatin(q) { const out = [], s = q.toUpperCase(); for (let k = -1; (k = I.text.indexOf('\n' + s, k + 1)) >= 0 && out.length < 8;) out.push(idAt(k + 1)); return out; }
 

@@ -3,10 +3,12 @@
 // Anything without a clip falls back to the device's own Mandarin voice, then to the page's voice service.
 import { state } from './store.js';
 const clips = {}, indexes = {}, packs = new Map(), urls = new Map(), normal = {};
-const json = u => indexes[u] ||= fetch(u).then(r => r.ok ? r.json() : {}, () => ({})).then(ix => {
+const json = u => indexes[u] ||= fetch(u).then(r => { if (!r.ok) throw 0; return r.json(); }).catch(() => { delete indexes[u]; return {}; }).then(ix => {
   for (const [pack, rows] of Object.entries(ix)) { let at = 0; for (const [text, len, person] of rows) { clips[text] ||= [pack, at, len, person]; at += len; if (text[0] !== '~') normal[pack] = at; } }
 });
 export const loadVoice = n => json(`data/voice${n}.json`);
+// where every recording of the course is: small, brought over once the app is open, so that a word of any chapter can be said on any page
+export const everyVoice = () => Promise.all(Array.from({ length: 17 }, (_, n) => loadVoice(n)));
 // Read bytes from..to of a file as they arrive, handing each piece to `put(offset, piece)`. Asks for just that range; a server that
 // sends the whole file anyway is read from the start and stopped once `to` has gone by. Resolves to whether ranges worked.
 async function read(url, from, to, put, head) {
@@ -75,19 +77,27 @@ self.claude?.use?.('tts').then(t => { claudeVoice = t; }).catch(() => {});
 
 export const canSpeak = () => true;
 export function stop() { turn++; player.pause(); settle?.(); settle = null; try { synth?.cancel(); claudeVoice?.stop(); } catch { /* nothing playing */ } }
+// Several lines, joined by line breaks, are said one after the other; anything said in between ends it.
 export async function speak(text, slow = false) {
+  if (!text.includes('\n')) return one(text, slow);
+  for (const t of text.split('\n')) { const p = one(t, slow), mine = turn; await p; if (mine !== turn) return; }
+}
+async function one(text, slow) {
   text = text.replace(/\s/g, ''); stop();
-  const real = slow && clips['~' + text];   // spoken slowly by the same voice, not stretched
-  const mine = turn, rate = (+state.opt.speed || 1) * (slow && !real && !clips[text]?.[3] ? 0.75 : 1), ended = new Promise(r => { settle = r; });
+  const mine = turn, ended = new Promise(r => { settle = r; }); let rate = +state.opt.speed || 1;
   try {
+    if (!clips[text]) { await everyVoice(); if (mine !== turn) return; }      // a word of another chapter: in a review, a set of cards, the dictionary
+    const real = slow && clips['~' + text];   // spoken slowly by the same voice, not stretched
+    if (slow && !real && !clips[text]?.[3]) rate *= .75;
     const u = await clip(real ? '~' + text : text);
     if (mine !== turn) return;
     if (u) {
-      player.src = u; player.playbackRate = player.defaultPlaybackRate = Math.max(0.5, Math.min(2, rate));
+      told(text, 'clip'); player.src = u; player.playbackRate = player.defaultPlaybackRate = Math.max(0.5, Math.min(2, rate));
       player.onended = player.onerror = () => { if (mine === turn) settle?.(); };
       await player.play(); return ended;
     }
   } catch (e) { if (mine !== turn || e?.name === 'NotAllowedError') return; }
+  told(text, voice || claudeVoice ? 'device' : 'none');
   if (voice) {
     const u = new SpeechSynthesisUtterance(text);
     u.voice = voice; u.lang = voice.lang; u.rate = rate * 0.95; u.onend = u.onerror = () => { if (mine === turn) settle?.(); };
@@ -96,6 +106,8 @@ export async function speak(text, slow = false) {
   if (claudeVoice) return claudeVoice.speak(text, { rate: Math.max(0.7, rate) }).catch(() => {});
 }
 
+// What is being said and by whom, for the tests: 'clip' a recording, 'device' the phone's own voice, 'none' nothing could say it
+const told = (text, by) => dispatchEvent(new CustomEvent('yh:say', { detail: { text, by } }));
 const Rec = self.SpeechRecognition || self.webkitSpeechRecognition;
 export const canListen = () => !!Rec;
 export function listen() {

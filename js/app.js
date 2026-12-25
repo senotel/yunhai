@@ -1,4 +1,5 @@
 import { connect } from './store.js';
+import './press.js';
 import { stop } from './audio.js';
 import { icon } from './icons.js';
 import { glass } from './glass.js';

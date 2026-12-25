@@ -10,7 +10,7 @@ import { icon } from './icons.js';
 import { top } from './ui.js';
 import { waitLabel } from './srs.js';
 import { liveSets, newSet, ownCards } from './sets.js';
-import { $, $$, D, main, esc, say, slow, pos, toast, openSheet } from './core.js';
+import { $, $$, D, main, esc, say, slow, pos, toast, openSheet, glide } from './core.js';
 import { C, flag, setFlag, looked } from './cloud-store.js';
 import { loadLex, levelName } from './cloud-lex.js';
 import { make } from './cloud-dictfb.js';
@@ -37,10 +37,14 @@ const MINE = {
 };
 
 /* ---------- home: search, your words, levels ---------- */
-const ui = { q: '' };
+// Three parts: characters, pinyin, English, each named in what is typed there. Left alone, the lens goes to the part that fits what is being
+// typed; a tap keeps to one part (a second tap lets go of it again). Characters are always looked up as characters.
+const ui = { q: '', part: '' }, PARTS = [['zh', '<span lang="zh-CN">汉字</span>', '你好'], ['pinyin', 'pīnyīn', 'nihao'], ['en', 'English', 'hello']];
+const ZH = /[\u3400-\u9fff]/, ANY = PARTS.map(p => p[2]).join(' · ');
 function home() {
   main.innerHTML = `<div class="page subp cl tin cdict">${top('Dictionary', { back: '#cloud' })}
-    <label class="search">${icon('search')}<input id="dfind" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Character, pinyin or English" aria-label="Search the dictionary" value="${esc(ui.q)}"><button class="clr ib" type="button" aria-label="Clear search" hidden>${icon('x')}</button></label>
+    <label class="search">${icon('search')}<input id="dfind" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="${ANY}" aria-label="Search the dictionary" value="${esc(ui.q)}"><button class="clr ib" type="button" aria-label="Clear search" hidden>${icon('x')}</button></label>
+    <div class="seg dparts" role="group" aria-label="Search in" style="--n:3;--i:0" data-none>${PARTS.map(([v, t]) => `<button data-part="${v}" aria-pressed="false">${t}</button>`).join('')}</div>
     <div class="dres" aria-live="polite"></div></div>`;
   const find = $('#dfind'), res = $('.dres'), fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
   const idle = d => {
@@ -52,34 +56,41 @@ function home() {
     const cr = $('.dcred', res); if (cr) cr.onclick = () => openSheet(`<h1 class="mid">Sources</h1>${d.credits.map(c => `<p class="fine dcredl">${esc(c)}</p>`).join('')}`, 'csheet');
   };
   let turn = 0;
+  const box = $('.dparts'), light = p => { const i = PARTS.findIndex(x => x[0] === p); box.toggleAttribute('data-none', i < 0); if (i >= 0) glide(box, i); [...box.children].forEach((b, k) => b.setAttribute('aria-pressed', k === i)); };
+  const partOf = q => !q ? ui.part : ZH.test(q) ? 'zh' : ui.part && ui.part !== 'zh' ? ui.part : DICT.kinds?.(q)?.guess || '';
+  // the same letters may be a word in the other part too: one tap away
+  const other = (q, p, none) => { const o = { pinyin: 'en', en: 'pinyin' }[p], k = o && DICT.kinds?.(q)?.[o]; return k === 2 || none && k ? `<button class="btn small dalt" data-part="${o}">“${esc(q)}” in ${o === 'en' ? 'English' : 'pinyin'}</button>` : ''; };
   const paint = async () => {
-    const q = find.value.trim(); ui.q = find.value; $('.clr').hidden = !q; const t = ++turn;
+    const q = find.value.trim(); ui.q = find.value; $('.clr').hidden = !q; const t = ++turn, part = partOf(q), kind = part === 'zh' ? undefined : part || undefined; light(part); find.placeholder = PARTS.find(p => p[0] === ui.part)?.[2] || ANY; const alt = other(q, part), lost = kind && DICT.kinds?.(q)?.[kind === 'en' ? 'pinyin' : 'en'] === 2;   // a word of the other part, not a mistake
     // the commonest words answer at once; the whole dictionary replaces them when it takes longer than a blink
     if (!q) { DICT.core().then(() => { if (t === turn && res.isConnected) idle(DICT); }).catch(() => {}); return void api().then(d => { if (d !== DICT && t === turn && res.isConnected) idle(d); }, () => { if (t === turn && res.isConnected) fail(paint); }); }
     // while someone types, only the quick answer; the full one once the typing rests
-    const full = new Promise(r => setTimeout(r, DICT.quick(q)?.length ? 120 : 0)).then(() => t === turn ? api().then(d => d.search(q, { limit: 40 })) : new Promise(() => {})); let done = false, up = []; full.then(() => { done = true; }, () => {});
-    const soon = () => { if (done || t !== turn || !res.isConnected) return; const h = DICT.quick(q) || exact(q).slice(0, 40).map(w => ({ w: w.w, p: w.p, g: w.g, level: 5 })); if (!h?.length) return;
+    const full = new Promise(r => setTimeout(r, DICT.quick(q, 40, kind)?.length ? 120 : 0)).then(() => t === turn ? api().then(d => d.search(q, { limit: 40, kind })) : new Promise(() => {})); let done = false, up = []; full.then(() => { done = true; }, () => {});
+    const soon = () => { if (done || t !== turn || !res.isConnected) return; const h = DICT.quick(q, 40, kind) || exact(q).slice(0, 40).map(w => ({ w: w.w, p: w.p, g: w.g, level: 5 })); if (!h?.length) return;
       // what fits on the screen now, the rest a moment later
-      up = h.slice(0, 12); res.innerHTML = `<p class="tot num">&nbsp;</p><ul class="nodes wl">${up.map(row).join('')}</ul>`;
+      up = h.slice(0, 12); res.innerHTML = `<p class="tot num"><span>&nbsp;</span>${alt}</p><ul class="nodes wl">${up.map(row).join('')}</ul>`;
       if (h.length > 12) setTimeout(() => { if (t !== turn || done || !res.isConnected) return; up = h; $('.wl', res)?.insertAdjacentHTML('beforeend', h.slice(12).map(row).join('')); }, 60);
     };
-    soon(); if (!DICT.quick(q)) DICT.core().then(soon, () => {});
+    soon(); if (!DICT.quick(q, 1, kind)) DICT.core().then(soon, () => {});
     // nothing begins like this: what was probably meant is there just as fast, with the words it finds
-    const mended = m => { res.innerHTML = `${meant(m.fixes)}${m.hits.length ? `<ul class="nodes wl">${m.hits.slice(0, 40).map(row).join('')}</ul>` : ''}`; };
-    if (!up.length && !DICT.spelt(q)) { const m = DICT.mend(q); if (m) mended(m); }
+    const mended = m => { res.innerHTML = `${meant(m.fixes)}${other(q, part, true)}${m.hits.length ? `<ul class="nodes wl">${m.hits.slice(0, 40).map(row).join('')}</ul>` : ''}`; };
+    if (!up.length && !lost && !DICT.spelt(q)) { const m = DICT.mend(q, 40, kind); if (m) mended(m); }
     let r; try { r = await full; } catch { if (t === turn && res.isConnected && !$('.wl', res)) fail(paint); return; }
     if (t !== turn || !res.isConnected) return;
     // what is already on the screen stays where it is, the rest joins below; only the very word that was typed may still go first
     if (up.length && r.hits.length) {
       const id = h => h.w + h.p, have = new Set(up.map(id)), more = r.hits.filter(h => !have.has(id(h))), first = more.filter(h => h.w === q || h.t === q), n = r.hits.length + r.more, ul = $('.wl', res);
       ul.insertAdjacentHTML('afterbegin', first.map(row).join('')); ul.insertAdjacentHTML('beforeend', more.filter(h => !first.includes(h)).map(row).join(''));
-      $('.tot', res).textContent = `${Math.max(n, up.length).toLocaleString()} ${n === 1 ? 'match' : 'matches'}`; return;
+      $('.tot span', res).textContent = `${Math.max(n, up.length).toLocaleString()} ${n === 1 ? 'match' : 'matches'}`; return;
     }
-    if (r.hits.length) res.innerHTML = `${r.kind === 'en' && !DICT.spelt(q) ? meant(DICT.mend(q)?.fixes) : ''}<p class="tot num">${(r.hits.length + r.more).toLocaleString()} ${r.hits.length + r.more === 1 ? 'match' : 'matches'}</p><ul class="nodes wl">${r.hits.map(row).join('')}</ul>${r.more ? `<p class="fine dmore">Showing the best ${r.hits.length}. Type more to narrow it down.</p>` : ''}`;
-    else if (r.near?.length) mended({ fixes: r.fixes || [], hits: r.near });
-    else res.innerHTML = `<div class="blank"><h2>No match for “${esc(q)}”</h2><a class="btn small" href="#cloud.translate">Translate it</a></div>`;
+    if (r.hits.length) res.innerHTML = `${r.kind === 'en' && !DICT.spelt(q) ? meant(DICT.mend(q, 40, kind)?.fixes) : ''}<p class="tot num"><span>${(r.hits.length + r.more).toLocaleString()} ${r.hits.length + r.more === 1 ? 'match' : 'matches'}</span>${alt}</p><ul class="nodes wl">${r.hits.map(row).join('')}</ul>${r.more ? `<p class="fine dmore">Showing the best ${r.hits.length}. Type more to narrow it down.</p>` : ''}`;
+    else if (r.near?.length && !lost) mended({ fixes: r.fixes || [], hits: r.near });
+    else res.innerHTML = `<div class="blank"><h2>No match for “${esc(q)}”</h2>${other(q, part, true)}<a class="btn small" href="#cloud.translate">Translate it</a></div>`;
   };
-  res.onclick = e => { const b = e.target.closest('[data-fix]'); if (b) { find.value = b.dataset.fix; paint(); scrollTo(0, 0); } };
+  // a part chosen by hand stays chosen; the lit one, tapped again, goes back to finding out by itself
+  const keep = p => { ui.part = p; paint(); scrollTo(0, 0); };
+  box.onclick = e => { const b = e.target.closest('[data-part]'); if (b) { keep(ui.part === b.dataset.part ? '' : b.dataset.part); if (!e.isTrusted || fine || !find.value) find.focus({ preventScroll: true }); } };
+  res.onclick = e => { const b = e.target.closest('[data-fix]'), a = e.target.closest('[data-part]'); if (a) keep(a.dataset.part); if (b) { find.value = b.dataset.fix; paint(); scrollTo(0, 0); } };
   find.oninput = paint;
   find.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); const a = $('.wl .go', res); if (a) a.click(); } else if (e.key === 'Escape' && find.value) { find.value = ''; paint(); } };
   $('.clr').onclick = () => { find.value = ''; paint(); find.focus(); };

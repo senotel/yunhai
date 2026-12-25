@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { gzipSync } from 'node:zlib';
 import { createHash } from 'node:crypto';
-import { LEVELS, credits, ready, quick, search, entry, browse, segment, levelOf, useReader } from '../js/dictionary.js';
+import { LEVELS, credits, ready, quick, kinds, core, search, entry, browse, segment, levelOf, useReader } from '../js/dictionary.js';
 const ROOT = new URL('../', import.meta.url), DIR = new URL('data/dict/', ROOT);
 const text = f => readFileSync(new URL(f, DIR), 'utf8');
 useReader(async f => JSON.parse(text(f)));
@@ -114,4 +114,13 @@ test('the commonest words answer at once, and agree with the whole dictionary', 
 test('the version in the address is the one of the data', () => {
   const h = createHash('sha1'); for (const f of readdirSync(DIR, { recursive: true }).map(String).filter(f => f.endsWith('.json')).sort((a, b) => a < b ? -1 : 1)) { h.update(f); h.update(readFileSync(new URL(f, DIR))); }
   assert.ok(readFileSync(new URL('js/dictionary.js', ROOT), 'utf8').includes(`VERSION = '${h.digest('hex').slice(0, 8)}'`), 'run tools/dict_fast.py');
+});
+
+test('three parts: characters, pinyin and English keep to themselves, and the likelier one is guessed', async () => {
+  await core(true); const top = (q, k) => quick(q, 5, k).map(h => h.w);
+  assert.equal(top('women', 'pinyin')[0], '我们'); assert.ok(!top('women', 'en').includes('我们'));
+  for (const [q, k] of [['water', 'en'], ['happy', 'en'], ['learn chinese', 'en'], ['nihao', 'pinyin'], ['women', 'pinyin'], ['hǎo', 'pinyin'], ['hao3', 'pinyin'], ['shi', 'pinyin']]) assert.equal(kinds(q).guess, k, q);
+  assert.equal(kinds('can').pinyin, 2); assert.equal(kinds('can').en, 2);
+  const p = await search('can', { kind: 'pinyin' }), e = await search('can', { kind: 'en' });
+  assert.ok(p.hits.every(h => /^c[aāáǎà]n/i.test(h.p) || /c[aāáǎà]n/i.test(h.p))); assert.ok(e.hits.slice(0, 5).some(h => h.w === '能')); assert.ok(!(await search('water', { kind: 'pinyin' })).hits.length);
 });

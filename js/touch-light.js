@@ -22,7 +22,9 @@ const cost = { measure: 0, measures: 0, frame: 0, frames: 0 };   // what the lig
 function measure() {
   const t0 = performance.now(), W = innerWidth, H = innerHeight; G = [];
   const modal = !!document.querySelector('dialog[open]');   // a sheet is above the light: nothing is lit while one is open
-  if (!modal) for (const el of document.querySelectorAll(SEL)) {
+  // a page of its own above everything (choosing a course): the glass behind it must not shine through
+  const over = document.querySelector('[aria-modal=true]:not(dialog)');
+  if (!modal) for (const el of (over || document).querySelectorAll(SEL)) {
     const r = el.getBoundingClientRect(); if (!r.width || r.bottom < 0 || r.top > H || r.right < 0 || r.left > W) continue;
     let f = facts.get(el); if (!f) { const cs = getComputedStyle(el); f = { rad: cs.borderTopLeftRadius, lean: cs.translate === 'none' && cs.position !== 'fixed' && r.height < 200 }; facts.set(el, f); }
     const s = live.get(el); G.push({ el, l: r.left - (s?.x || 0), t: r.top - (s?.y || 0), w: r.width, h: r.height, f });   // where it rests, not where a lean has it

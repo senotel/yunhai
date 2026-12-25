@@ -16,7 +16,7 @@ import { diff, spot, press, chars as marked, words as wordDiff } from './learn-d
 import { icon } from './icons.js';
 import { glass } from './glass.js';
 import { $, $$, D, libOf, main, esc, pos, photo, monogram, medal as medalOf, plain, say, slow, starBtn, token, line, senseIn, glue, sentence, literalBtn, loadTheme, loadStrokes, loadMore, dueCards, nodeOf, nodeTitle, after, done, nodeIds, openSheet, closeSheet, hidePop, streak } from './core.js';
-import { displayPanel, readMark, askReading } from './display.js';
+import { displayPanel, askReading } from './display.js';
 import { openReport } from './report.js';
 import { moment, span } from './film-time.js';
 import { unitDeck, closeDeck } from './deck.js';
@@ -118,7 +118,7 @@ function keep() { const { id, q, i, n, right, asked, missed, tally, sp, ms, sig 
 function shell() {
   main.innerHTML = `<div class="play"><header class="ptop"><button class="ib quit" aria-label="Leave">${icon('x')}</button>
     <div class="track" role="progressbar" aria-label="Progress" aria-valuemin="0" aria-valuemax="100" style="--v:${pct / 100}"><b><span></span></b><i class="tip"><i class="burst"></i></i></div>
-    <button class="ib noear" aria-label="I can’t listen now" hidden>${icon('noear')}</button><button class="ib rep" aria-label="Report a problem">${icon('flag')}</button><button class="ib disp" aria-label="How you read, and lesson options">${readMark()}</button></header><div class="stage"></div></div>`;
+    <button class="ib noear" aria-label="I can’t listen now" hidden>${icon('noear')}</button><button class="ib rep" aria-label="Report a problem">${icon('flag')}</button><button class="ib disp" aria-label="Lesson options">${icon('dots')}</button></header><div class="stage"></div></div>`;
   $('.quit').onclick = quit; $('.disp').onclick = menu; $('.rep').onclick = () => openReport(run); $('.noear').onclick = cantListen;
 }
 // Back inside a lesson: ask once there is something to lose; otherwise (not started, or the finish page) just go to Learn
@@ -195,7 +195,8 @@ function builtMine(given, s, off) {
   return { mine: { lab: 'You built', html: `<div class="fl"><div><span class="zh built" lang="zh-CN">${given.map((t, i) => `<span class="tok${off.includes(i) ? ' off' : ''}"><b>${esc(t)}</b></span>`).join('')}</span></div></div>` }, why };
 }
 // rest: the other options, each with its meaning, kept under one tap ("All answers")
-function judge(ok, foot, body, { retry = true, override = false, title, voice, mine, why, rest, ctx, own } = {}) {
+// aloud: the Chinese of the right answer. Every answer has one: it is said at once, and again from the button beside the verdict. Several lines are joined by a line break.
+function judge(ok, foot, body, { retry = true, override = false, title, voice: aloud, mine, why, rest, ctx, own } = {}) {
   const st = run.q[run.i], pw = run.pick && !ok && st.k ? D.byWord[run.pick]?.k || D.words.find(x => x.g === run.pick)?.k : null, how = { sec: (awake() - run.aw) / 1000, flags: (run.hint ? FLAG.hint : 0) | (run.plays > 2 ? FLAG.replayed : 0) | (run.swap ? FLAG.changed : 0) | (run.shown ? FLAG.gaveUp : 0), pick: pw && pw !== st.k ? pw : undefined }; let back = null; run.pick = null; if (run.shown) { title ||= 'Here it is'; run.shown = false; }
   const was = st.k == null ? null : run.tally[st.k] && { ...run.tally[st.k] }, made = TIER[st.type] > 1 && !run.hint;
   if (!st.again) { run.asked++; run.ms += Math.min(awake() - run.aw, 12e4); mark(run.tally, st.k, ok, made, st.type, how); noteAnswer(st.type, ok, run.node?.type); } else if (ok) regain(run.tally, st.k);
@@ -207,9 +208,9 @@ function judge(ok, foot, body, { retry = true, override = false, title, voice, m
   run.combo = ok ? (run.combo || 0) + 1 : 0;
   chime(ok ? 'yes' : 'no'); if (ok) bar(true);
   foot.className = 'foot result ' + (ok ? 'yes' : 'no');
-  foot.innerHTML = `<button class="grab" aria-label="Hide the answer" aria-expanded="true"><i></i></button><div class="res" role="status"><div class="rh">${MARK(ok)}<strong>${title || (!ok ? 'Not quite' : [3, 5, 8, 12].includes(run.combo) ? `${run.combo} in a row` : PRAISE[run.i % PRAISE.length])}</strong>${voice ? say(voice) : ''}</div>
+  foot.innerHTML = `<button class="grab" aria-label="Hide the answer" aria-expanded="true"><i></i></button><div class="res" role="status"><div class="rh">${MARK(ok)}<strong>${title || (!ok ? 'Not quite' : [3, 5, 8, 12].includes(run.combo) ? `${run.combo} in a row` : PRAISE[run.i % PRAISE.length])}</strong>${aloud ? say(aloud) : ''}</div>
     <div class="full">${!ok && mine ? `<p class="lab yours">${icon('no')}${mine.lab}</p><div class="mineb">${mine.html}</div>${why && own ? `<p class="why">${esc(why)}</p>` : ''}` : ''}${!ok && body && (!title || mine) ? `<p class="lab right1">${icon('yes')}Correct answer</p>` : ''}${Array.isArray(body) ? full(body) : body || ''}${!ok && why && !(own && mine) ? `<p class="why">${esc(why)}</p>` : ''}${ctx || ''}${rest?.length ? `<button class="lit alla" aria-expanded="false">${icon('down')}All answers</button><div class="allb" hidden>${rest.map(h => `<div class="alli">${h}</div>`).join('')}</div>` : ''}</div></div>
-    <div class="rf">${!ok && override ? '<button class="btn soft ovr">I was right</button>' : ''}<button class="btn ${ok ? 'good' : 'main'} go">Continue</button></div>`;
+    <div class="rf"><button class="dnmore" aria-label="Scroll down" tabindex="-1">${icon('down')}</button>${!ok && override ? '<button class="btn soft ovr">I was right</button>' : ''}<button class="btn ${ok ? 'good' : 'main'} go">Continue</button></div>`;
   $('.go', foot).onclick = next; $('.go', foot).focus({ preventScroll: true });
   const aa = $('.alla', foot), lits = $$('.full .lit:not(.alla)', foot).filter(l => !l.closest('.allb'));
   if (aa && lits.length === 1) { const row = document.createElement('div'); row.className = 'lits'; lits[0].replaceWith(row); row.append(lits[0], aa); }   // side by side: the answer stays short
@@ -220,8 +221,9 @@ function judge(ok, foot, body, { retry = true, override = false, title, voice, m
   const step = $('.step', foot.parentNode); if (step) { const h = step.offsetHeight, was = parseFloat(getComputedStyle(step).paddingBottom), room = foot.offsetHeight + 24; if (room > was) { step.style.minHeight = h + room - was + 'px'; step.style.paddingBottom = room + 'px'; } }
   slideSheet(foot);
   const res = $('.res', foot), more = () => foot.classList.toggle('more', res.scrollHeight - res.scrollTop - res.clientHeight > 14);
+  $('.dnmore', foot).onclick = () => res.scrollBy({ top: res.clientHeight * .8, behavior: calm() ? 'auto' : 'smooth' });
   res.addEventListener('scroll', more, { passive: true }); new ResizeObserver(more).observe($('.full', res)); setTimeout(more, 420);
-  if (voice) speak(voice);
+  if (aloud) voice(foot, aloud, '.rh .say');
 }
 // Pull the sheet down to look at your own answer, up to read the right one again. Continue stays in reach either way.
 function slideSheet(foot) {
@@ -305,6 +307,8 @@ const voice = (el, text, sel = '.snd,.wave .say') => { const b = $(sel, el); b?.
 const checkBtn = foot => { foot.innerHTML = '<button class="btn main go" disabled>Check</button>'; return $('.go', foot); };
 const kick = t => `<p class="kick">${t}</p>`;
 
+// The Chinese an answer rests on: the right choice, or, when the choices are in English, the Chinese the question or the reason quotes
+export const zhOf = x => { const zh = s => (String(s || '').match(/[\u4e00-\u9fff][\u4e00-\u9fff，。？！、]*/g) || []).sort((a, b) => b.length - a.length)[0]; return /[\u4e00-\u9fff]/.test(x.o[x.a]) ? x.o[x.a] : zh(x.q) || zh(x.why) || ''; };
 // Pick one, change your mind, then check. The light questions (which meaning, which word) are answered by the tap itself.
 const QUICK = new Set(['meaning', 'listen', 'picword']);
 function choices(el, foot, opts, answer, cb, show = esc, cls = '') {
@@ -318,7 +322,8 @@ function choices(el, foot, opts, answer, cb, show = esc, cls = '') {
     if (at >= 0 && at !== +b.dataset.i) run.swap = true;
     at = +b.dataset.i; go.disabled = false; $$('[data-i]', box).forEach((x, i) => x.setAttribute('aria-checked', i === at));
     if (quick) return go.onclick();
-    if (b.dataset.voice) speak(b.dataset.voice); else chime('tap');
+    // Chinese says itself when it is touched, here as everywhere; English makes the sound of a press
+    const zh = b.dataset.voice || $$('.tok b,.pu', b).map(x => x.textContent).join('') || $('.ozh', b)?.textContent; if (zh) speak(zh); else chime('tap');
   };
   go.onclick = () => {
     go.onclick = null; const ok = opts[at] === answer; run.pick = ok ? null : opts[at];
@@ -330,7 +335,8 @@ function choices(el, foot, opts, answer, cb, show = esc, cls = '') {
 
 // Word tiles are objects: tap one and it flies to the answer line, leaving a well of its size; tap it there and it goes
 // home; drag it along the line and the others make room. `grow` is a bubble whose backdrop follows its new size.
-function board(st, host, tiles, { onChange, limit = 99, grow }) {
+// onRest: the same words once nothing is held, for an exercise that checks itself.
+function board(st, host, tiles, { onChange, onRest = () => {}, limit = 99, grow }) {
   const picked = []; let drag = null, locked = false;
   [host, tiles].forEach(x => x.classList.toggle('dense', st.tiles.length > 14));
   tiles.innerHTML = st.tiles.map((t, i) => `<span class="spot"><button class="tile" data-i="${i}">${wordFace(t)}</button></span>`).join('');
@@ -349,7 +355,7 @@ function board(st, host, tiles, { onChange, limit = 99, grow }) {
       const g1 = grow?.getBoundingClientRect();
       if (g0 && (Math.abs(g0.width - g1.width) > 1 || Math.abs(g0.height - g1.height) > 1)) grow.animate([{ transform: `scale(${g0.width / g1.width},${g0.height / g1.height})` }, { transform: 'none' }], { pseudoElement: '::before', duration: 300, easing: 'cubic-bezier(.3,1.2,.5,1)' });
     }
-    onChange(picked.map(i => st.tiles[i]));
+    onChange(picked.map(i => st.tiles[i])); if (!drag?.on) onRest(picked.map(i => st.tiles[i]));
   };
   // Only when the bank would run under the Check bar: rows of it that are completely used fold away
   const refold = () => {
@@ -365,28 +371,35 @@ function board(st, host, tiles, { onChange, limit = 99, grow }) {
     const i = +b.dataset.i;
     if (picked.includes(i)) { sfx('drop'); fly(() => back(i), i); } else if (picked.length < limit) { speak(st.tiles[i]); fly(() => put(i), i); }
   };
-  // Reorder by dragging inside the answer line. Positions come from layout (offset*), so tiles still gliding don't confuse it.
-  const follow = e => { const b = drag.b, h = host.getBoundingClientRect(); b.style.transform = `translate(${e.clientX - h.left - drag.ox - b.offsetLeft}px,${e.clientY - h.top - drag.oy - b.offsetTop}px) scale(1.06)`; };
-  host.onpointerdown = e => { const b = e.target.closest('.tile'); if (b && !locked && !e.button) drag = { b, x: e.clientX, y: e.clientY, id: e.pointerId, on: false }; };
-  host.onpointermove = e => {
+  // Hold a tile anywhere, in the bank or in the answer, and move it: over the answer the others make room for it where it is, let go
+  // anywhere else it goes home. The finger holds the point it took; the resting place is measured without the lift.
+  const follow = e => { const b = drag.b; b.style.transform = 'none'; const r = b.getBoundingClientRect(); b.style.transform = `translate(${e.clientX - r.left - drag.ox}px,${e.clientY - r.top - drag.oy}px) scale(1.06)`; };
+  const order = () => picked.splice(0, picked.length, ...[...host.children].map(o => +o.dataset.i));
+  const down = e => { const b = e.target.closest('.tile'); if (b && !locked && !e.button && e.isPrimary) drag = { b, x: e.clientX, y: e.clientY, id: e.pointerId, on: false }; };
+  const move = e => {
     if (!drag || e.pointerId !== drag.id) return;
-    const b = drag.b, h = host.getBoundingClientRect(), x = e.clientX - h.left, y = e.clientY - h.top;
+    const b = drag.b, i = +b.dataset.i;
     if (!drag.on) {
       if (Math.hypot(e.clientX - drag.x, e.clientY - drag.y) < 8) return;
-      drag.on = true; drag.ox = drag.x - h.left - b.offsetLeft; drag.oy = drag.y - h.top - b.offsetTop; b.classList.add('held'); try { host.setPointerCapture(e.pointerId); } catch { /* fine */ }
+      const r = b.getBoundingClientRect(); drag.on = true; drag.ox = drag.x - r.left; drag.oy = drag.y - r.top; b.classList.add('held'); try { e.currentTarget.setPointerCapture(e.pointerId); } catch { /* fine */ }
+      if (!picked.includes(i)) speak(st.tiles[i]);
     }
-    const next = [...host.children].find(o => o !== b && (y < o.offsetTop - 4 || (y <= o.offsetTop + o.offsetHeight + 4 && x < o.offsetLeft + o.offsetWidth / 2))) || null;
-    if (next !== b.nextElementSibling) fly(() => { host.insertBefore(b, next); picked.splice(0, picked.length, ...[...host.children].map(o => +o.dataset.i)); });
+    const h = host.getBoundingClientRect(), x = e.clientX - h.left, y = e.clientY - h.top, mine = picked.includes(i), over = y > -40 && y < h.height + (mine ? 36 : 12);
+    if (!over && mine) fly(() => back(i));
+    else if (over && (mine || picked.length < limit)) {
+      const next = [...host.children].find(o => o !== b && (y < o.offsetTop - 4 || (y <= o.offsetTop + o.offsetHeight + 4 && x < o.offsetLeft + o.offsetWidth / 2))) || null;
+      if (!mine) fly(() => { put(i); host.insertBefore(b, next); order(); }); else if (next !== b.nextElementSibling) fly(() => { host.insertBefore(b, next); order(); });
+    }
     follow(e);
   };
-  host.onpointerup = host.onpointercancel = e => {
+  const lift = e => {
     if (!drag || e.pointerId !== drag.id) return;
-    const { b, on } = drag, t = b.style.transform, away = on && e.type === 'pointerup' && e.clientY - host.getBoundingClientRect().bottom > 36;
-    if (!on) { drag = null; return; }
-    b.style.transform = ''; b.classList.remove('held'); setTimeout(() => { drag = null; }, 0); // the click that follows a drag is not a tap
-    if (away) { drag = null; return fly(() => back(+b.dataset.i), +b.dataset.i); }
+    const { b, on } = drag; if (!on) { drag = null; return; }
+    const t = b.style.transform; b.style.transform = ''; b.classList.remove('held'); setTimeout(() => { drag = null; }, 0); // the click that follows a drag is not a tap
+    if (e.type === 'pointerup') sfx('drop'); onRest(picked.map(i => st.tiles[i]));
     if (!calm()) { b.classList.add('air'); b.animate([{ transform: t }, { transform: 'none' }], { duration: 320, easing: 'cubic-bezier(.3,1.3,.5,1)' }).onfinish = () => b.classList.remove('air'); }
   };
+  for (const x of [host, tiles]) { x.onpointerdown = down; x.onpointermove = move; x.onpointerup = x.onpointercancel = lift; }
   onChange([]);
   return { lock() { locked = true; btn.forEach(b => { b.disabled = true; }); }, mark(off) { [...host.children].forEach((b, i) => b.classList.toggle('off', off.includes(i))); } };
 }
@@ -542,7 +555,7 @@ const STEPS = {
     el.innerHTML = `${ask('Complete the chat using <mark>all the words</mark>')}<div class="talk">${turn(c.a, 'l')}<div class="turn r"><div class="bub ans"><div class="tray"></div></div>${hintBtns(plain(c.b))}</div></div><div class="tiles"></div>`;
     const go = checkBtn(foot); let now = [];
     const b = board(st, $('.ans .tray', el), $('.tiles', el), { grow: $('.ans', el), onChange: ws => { now = ws; go.disabled = ws.length !== st.tiles.length; $('.ans', el).classList.toggle('has', !!ws.length); } });
-    go.onclick = () => { b.lock(); const ok = same(now.join(''), plain(c.b)), d = ok ? null : sentDiff(now, c.b); if (d) b.mark(d.off); $('.ans', el).classList.add(ok ? 'good' : 'bad'); judge(ok, foot, ok ? [{ s: c.a, who: 'A' }, { s: c.b, who: 'B' }] : [{ s: c.b, who: 'B', fix: d.fix }, { s: c.a, who: 'A' }], { override: true, ...(d ? builtMine(now, c.b, d.off) : {}) }); speak(plain(c.b)); };
+    go.onclick = () => { b.lock(); const ok = same(now.join(''), plain(c.b)), d = ok ? null : sentDiff(now, c.b); if (d) b.mark(d.off); $('.ans', el).classList.add(ok ? 'good' : 'bad'); judge(ok, foot, ok ? [{ s: c.a, who: 'A' }, { s: c.b, who: 'B' }] : [{ s: c.b, who: 'B', fix: d.fix }, { s: c.a, who: 'A' }], { override: true, voice: plain(c.b), ...(d ? builtMine(now, c.b, d.off) : {}) }); };
     voice(el, plain(c.a), '.turn .say');
   },
   reply(st, _, el, foot) {
@@ -552,7 +565,7 @@ const STEPS = {
       // wrong: the reply chosen stays in the bubble with its wrong words marked
       const d = ok ? null : contrast(box, st.opts, 0, i => all[i]);
       $('.slot', el).outerHTML = d ? line(d.a, { mark: -1, off: d.off }) : line(c.b, { mark: -1 }); $('.ans', el).classList.add(ok ? 'good' : 'bad');
-      judge(ok, foot, ok ? [{ s: c.a, who: 'A' }, { s: c.b, who: 'B' }] : [{ s: c.b, who: 'B', fix: d.fix }], { ...(d ? { mine: { lab: 'You chose', html: sentMine(all[pick], d.off) }, why: all[pick].why, own: 1, ctx: `<p class="lab said">It answers</p>${full([{ s: c.a, who: 'A' }])}` } : {}), rest: others(st.opts, pick, 0, i => sentMine(all[i]) + (all[i].why ? `<p class="why">${esc(all[i].why)}</p>` : '')) });   // wrong: the right reply first, the line it answers under it speak(plain(c.b));
+      judge(ok, foot, ok ? [{ s: c.a, who: 'A' }, { s: c.b, who: 'B' }] : [{ s: c.b, who: 'B', fix: d.fix }], { voice: plain(c.b), ...(d ? { mine: { lab: 'You chose', html: sentMine(all[pick], d.off) }, why: all[pick].why, own: 1, ctx: `<p class="lab said">It answers</p>${full([{ s: c.a, who: 'A' }])}` } : {}), rest: others(st.opts, pick, 0, i => sentMine(all[i]) + (all[i].why ? `<p class="why">${esc(all[i].why)}</p>` : '')) });   // wrong: the right reply first, the line it answers under it
     }, i => line(all[i], { mark: -1 }), 'long');
     box.addEventListener('click', e => { const b = e.target.closest('[data-i]'), s = $('.slot', el); if (b && s) { s.innerHTML = line(all[st.opts[b.dataset.i]], { mark: -1 }); $('.ans', el).classList.add('has'); } });
     if (!quiet()) voice(el, text);
@@ -563,7 +576,7 @@ const STEPS = {
     const snd = $('.snd', el), live = () => el.isConnected && !foot.matches('.result') && !el.closest('.out');
     const both = async slowly => { snd.classList.add('on'); await speak(plain(c.a), slowly); if (live()) await speak(plain(c.b), slowly); snd.classList.remove('on'); };
     snd.onclick = () => both(false); $('.slow', el).onclick = () => both(true);
-    choices(el, foot, st.opts, 0, (ok, pick) => { judge(ok, foot, textMine(c.o[0]), { mine: { lab: 'You chose', html: textMine(c.o[pick]) }, why: c.why, ctx: `<p class="lab said">What was said</p>${full([{ s: c.a, who: 'A' }, { s: c.b, who: 'B' }])}` }); }, i => esc(c.o[i]), 'long'); both(false);
+    choices(el, foot, st.opts, 0, (ok, pick) => { judge(ok, foot, textMine(c.o[0]), { voice: `${plain(c.a)}\n${plain(c.b)}`, mine: { lab: 'You chose', html: textMine(c.o[pick]) }, why: c.why, ctx: `<p class="lab said">What was said</p>${full([{ s: c.a, who: 'A' }, { s: c.b, who: 'B' }])}` }); }, i => esc(c.o[i]), 'long'); both(false);
   },
   say(st, _, el, foot) {
     const c = run.unit.says[st.n]; st.k ||= c.w[0];
@@ -575,7 +588,7 @@ const STEPS = {
     const c = run.unit.notes[st.n], text = plain(c.s); st.k ||= c.w[0];
     el.innerHTML = `${ask('Read and choose True or False')}<div class="stim"><div class="ticket">${say(text)}<div>${line(c.s, { mark: -1 })}</div></div><div class="claim"><p class="tfq">True or false?</p>${line(c.q, { mark: -1 })}</div></div>`;
     foot.innerHTML = `<div class="tf"><button class="btn" data-a="1">${icon('yes')}True</button><button class="btn" data-a="">${icon('no')}False</button></div>`;
-    $('.tf', foot).onclick = e => { const b = e.target.closest('button'); if (!b) return; $('.ticket>div', el).insertAdjacentHTML('beforeend', `<p class="en">${esc(c.s.e)}</p>`); { const ok = !!b.dataset.a === c.a; judge(ok, foot, textMine(c.a ? 'True' : 'False') + (ok ? full([{ s: c.q }]) : ''), { mine: { lab: 'You chose', html: textMine(b.dataset.a ? 'True' : 'False') }, why: c.why, ctx: full([{ s: c.q }]) }); } };
+    $('.tf', foot).onclick = e => { const b = e.target.closest('button'); if (!b) return; $('.ticket>div', el).insertAdjacentHTML('beforeend', `<p class="en">${esc(c.s.e)}</p>`); { const ok = !!b.dataset.a === c.a; judge(ok, foot, textMine(c.a ? 'True' : 'False') + (ok ? full([{ s: c.q }]) : ''), { voice: plain(c.a ? c.q : c.s), mine: { lab: 'You chose', html: textMine(b.dataset.a ? 'True' : 'False') }, why: c.why, ctx: full([{ s: c.q }]) }); } };
   },
   type(st, w, el, foot) {
     const s = st.s || w.s, i = s.i, aloud = run.node?.type === 'listening' && !quiet();   // anywhere else the sound would give the answer away: it comes after
@@ -593,8 +606,8 @@ const STEPS = {
     choices(el, foot, st.opts, w.g, ok => {
       chime(ok ? 'yes' : 'tap'); if (ok) bar(true);
       foot.className = 'foot result ' + (ok ? 'yes' : 'hm');
-      foot.innerHTML = `<div class="res" role="status"><div class="rh">${ok ? MARK(true) : ''}<strong>${ok ? 'Good guess' : 'Now you know'}</strong></div><div class="full">${gloss(w)}</div></div><div class="rf"><button class="btn ${ok ? 'good' : 'main'} go">Meet the word</button></div>`;
-      $('.go', foot).onclick = next; $('.go', foot).focus({ preventScroll: true }); $('.step', foot.parentNode).style.paddingBottom = foot.offsetHeight + 24 + 'px';
+      foot.innerHTML = `<div class="res" role="status"><div class="rh">${ok ? MARK(true) : ''}<strong>${ok ? 'Good guess' : 'Now you know'}</strong>${say(w.w)}</div><div class="full">${gloss(w)}</div></div><div class="rf"><button class="btn ${ok ? 'good' : 'main'} go">Meet the word</button></div>`;
+      voice(foot, w.w, '.rh .say'); $('.go', foot).onclick = next; $('.go', foot).focus({ preventScroll: true }); $('.step', foot.parentNode).style.paddingBottom = foot.offsetHeight + 24 + 'px';
     });
   },
   // read a whole sentence closely: the other choices are the lesson's own sentences
@@ -639,7 +652,7 @@ const STEPS = {
         // tracing and writing over the fading outline are practice: nothing is marked, the next step follows
         if (sg === 'trace' || sg === 'fade') return setTimeout(() => { if (box.isConnected && live === run.i) next(); }, 700);
         if (blind) $('.wordhead h2', el).textContent = w.w;   // written: now it can be seen
-        judge(slips < 5 * cs.length, foot, gloss(w), { retry: false });
+        judge(slips < 5 * cs.length, foot, gloss(w), { retry: false, voice: w.w });
       }, onCorrectStroke: d => { if (sg === 'fade' && d.strokesRemaining <= Math.ceil((d.strokeNum + 1 + d.strokesRemaining) / 2)) hw.hideOutline(); } });
       const live = run.i;
       const make = () => { box.innerHTML = ''; hw = HW.create(box, cs[at], { width: px, height: px, padding: px * .06, charDataLoader: (c, ok) => ok(run.ink[c]), showCharacter: false, strokeAnimationSpeed: 1.8, delayBetweenStrokes: 220, showOutline: sg !== 'memory' && sg !== 'word', strokeColor: dark, outlineColor: 'rgba(136,136,136,.3)', drawingColor: dark, drawingWidth: 22, highlightColor: '#ba163f', showHintAfterMisses: sg === 'trace' ? 1 : sg === 'memory' || sg === 'word' ? 3 : 2, leniency: sg === 'trace' ? 1.6 : 1.35 }); if (sg === 'trace') demo(); else quiz(); };
@@ -662,7 +675,7 @@ const STEPS = {
   part(st, _, el, foot) {
     const c = run.unit.chars[st.n];
     el.innerHTML = `${ask('Which part hints at the meaning?')}<div class="stim mid"><p class="pin">${esc(c.p)}</p><h2 class="hz" lang="zh-CN">${esc(c.c)}</h2><p class="cap">as in <span lang="zh-CN">${esc(c.w)}</span>, ${esc(D.byKey[c.k].g)}</p></div>`;
-    choices(el, foot, st.opts, c.a, (ok, pick) => judge(ok, foot, `<p><b lang="zh-CN">${esc(c.a)}</b> is ${esc(c.ag)}. ${c.bg ? `<b lang="zh-CN">${esc(c.b)}</b> is ${esc(c.bg)}; it does not give the sound.` : `<b lang="zh-CN">${esc(c.b)}</b> (${esc(c.bp)}) gives the sound.`}</p>`, { mine: { lab: 'You chose', html: `<p><b lang="zh-CN">${esc(pick)}</b>${pick === c.b ? c.bg ? `: ${esc(c.bg)}` : `: the sound part (${esc(c.bp)})` : ''}</p>` } }), o => `<b lang="zh-CN">${esc(o)}</b>`, 'zhs');
+    choices(el, foot, st.opts, c.a, (ok, pick) => judge(ok, foot, `<p><b lang="zh-CN">${esc(c.a)}</b> is ${esc(c.ag)}. ${c.bg ? `<b lang="zh-CN">${esc(c.b)}</b> is ${esc(c.bg)}; it does not give the sound.` : `<b lang="zh-CN">${esc(c.b)}</b> (${esc(c.bp)}) gives the sound.`}</p>`, { voice: c.c, mine: { lab: 'You chose', html: `<p><b lang="zh-CN">${esc(pick)}</b>${pick === c.b ? c.bg ? `: ${esc(c.bg)}` : `: the sound part (${esc(c.bp)})` : ''}</p>` } }), o => `<b lang="zh-CN">${esc(o)}</b>`, 'zhs');
   },
   join(st, _, el, foot) {
     const c = run.unit.chars[st.n], got = [];
@@ -670,13 +683,13 @@ const STEPS = {
     foot.innerHTML = '<button class="btn main go" disabled>Check</button>';
     const box = $('.opts', el), paint = () => { $$('.pickd b', el).forEach((b, i) => { b.textContent = got[i] == null ? '' : st.tiles[got[i]]; }); $$('button', box).forEach((b, i) => b.classList.toggle('sel', got.includes(i))); $('.go', foot).disabled = got.length !== 2; };
     box.onclick = e => { const b = e.target.closest('button'); if (!b) return; const i = +b.dataset.i, at = got.indexOf(i); if (at >= 0) got.splice(at, 1); else if (got.length < 2) got.push(i); else return; chime('tap'); paint(); };
-    $('.go', foot).onclick = () => { box.onclick = null; const s = got.map(i => st.tiles[i]); judge(s.includes(c.a) && s.includes(c.b), foot, `<p class="eq" lang="zh-CN">${esc(c.a)} + ${esc(c.b)} = ${esc(c.c)}</p><p class="en">${esc(c.ag)} + ${esc(c.bg || `the sound ${c.bp}`)}: ${esc(c.c)} ${esc(c.p)}, as in ${esc(c.w)}, ${esc(D.byKey[c.k].g)}</p>`, { mine: { lab: 'You built', html: `<p class="eq" lang="zh-CN">${s.map(esc).join(' + ')}</p>` } }); speak(c.c); };
+    $('.go', foot).onclick = () => { box.onclick = null; const s = got.map(i => st.tiles[i]); judge(s.includes(c.a) && s.includes(c.b), foot, `<p class="eq" lang="zh-CN">${esc(c.a)} + ${esc(c.b)} = ${esc(c.c)}</p><p class="en">${esc(c.ag)} + ${esc(c.bg || `the sound ${c.bp}`)}: ${esc(c.c)} ${esc(c.p)}, as in ${esc(c.w)}, ${esc(D.byKey[c.k].g)}</p>`, { voice: c.c, mine: { lab: 'You built', html: `<p class="eq" lang="zh-CN">${s.map(esc).join(' + ')}</p>` } }); };
     speak(c.c);
   },
   kin(st, _, el, foot) {
     const c = run.unit.chars[st.n], k = c.kin.find(x => x.c === st.a);
     el.innerHTML = `${ask('Spot the pattern')}<div class="stim mid"><p class="pin">${esc(c.p)}</p><h2 class="hz" lang="zh-CN">${esc(c.c)}</h2><p class="cap">Which character shares its sound part?</p></div>`;
-    choices(el, foot, st.opts, st.a, (ok, pick) => { judge(ok, foot, `<p>Both use <b lang="zh-CN">${esc(c.b)}</b>: <span lang="zh-CN">${esc(c.c)}</span> ${esc(c.p)}, <span lang="zh-CN">${esc(k.c)}</span> ${esc(k.p)}, as in <span lang="zh-CN">${esc(k.w)}</span>.</p>`, { mine: { lab: 'You chose', html: `<p><b lang="zh-CN">${esc(pick)}</b>: no ${esc(c.b)} in it.</p>` } }); speak(k.c); }, o => `<b lang="zh-CN">${esc(o)}</b>`, 'zhs');
+    choices(el, foot, st.opts, st.a, (ok, pick) => { judge(ok, foot, `<p>Both use <b lang="zh-CN">${esc(c.b)}</b>: <span lang="zh-CN">${esc(c.c)}</span> ${esc(c.p)}, <span lang="zh-CN">${esc(k.c)}</span> ${esc(k.p)}, as in <span lang="zh-CN">${esc(k.w)}</span>.</p>`, { voice: k.c, mine: { lab: 'You chose', html: `<p><b lang="zh-CN">${esc(pick)}</b>: no ${esc(c.b)} in it.</p>` } }); }, o => `<b lang="zh-CN">${esc(o)}</b>`, 'zhs');
   },
   grammar(st, _, el, foot) {
     const g = run.unit.lessons[st.n].grammar;
@@ -708,20 +721,21 @@ const STEPS = {
     const cued = () => d.me && d.l[n] && d.l[n].w === d.me && d.l[n].cue;
     const turn = () => {
       const x = d.l[n], want = x.s.t.filter(t => !isPunct(t)), box = document.createElement('div'); let tries = 0;
-      box.className = 'rp'; go.disabled = true; go.textContent = 'Your turn';
-      const done = ok => { box.remove(); go.disabled = false; go.textContent = 'Next line'; add(true); chat.lastElementChild.classList.add('mine', ok ? 'got' : 'given'); if (cued()) turn(); };
+      box.className = 'rp'; foot.classList.add('wait');   // nothing to press down there until the line is said
+      const done = ok => { box.remove(); foot.classList.remove('wait'); go.textContent = 'Next line'; add(true); chat.lastElementChild.classList.add('mine', ok ? 'got' : 'given'); if (cued()) turn(); };
       // a wrong line: what it means, why it is wrong where that is known, then one more try
       const slip = said => { const n = $('.rpn', box), last = ++tries > 1; n.innerHTML = `<b>Not quite.</b>${said?.e ? ` You said: “${esc(said.e)}”` : ''}${said?.why ? ` ${esc(said.why)}` : ''}`; box.scrollIntoView({ block: 'nearest', behavior: calm() ? 'auto' : 'smooth' }); if (last) setTimeout(() => done(false), said?.e ? 2600 : 500); };
       if (x.how === 'build') {
-        const tiles = shuffle(want.map((t, i) => ({ t, i }))), got = [];
-        box.innerHTML = `<p class="cue">${esc(x.cue)}</p><div class="rptray" lang="zh-CN"></div><div class="rptiles" lang="zh-CN">${tiles.map((o, j) => `<button class="tile" data-j="${j}">${esc(o.t)}</button>`).join('')}</div><p class="rpn" role="status"></p>`;
-        const tray = $('.rptray', box), paint = () => { tray.innerHTML = got.map(j => `<button class="tile" data-j="${j}">${esc(tiles[j].t)}</button>`).join(''); $$('.rptiles .tile', box).forEach(b => { b.disabled = got.includes(+b.dataset.j); }); };
-        box.onclick = e => { const b = e.target.closest('.tile'); if (!b) return; const j = +b.dataset.j, at = got.indexOf(j); if (at >= 0) got.splice(at, 1); else got.push(j); paint();
-          if (got.length === tiles.length) { if (got.map(j => tiles[j].t).join('') === want.join('')) done(true); else { slip(); if (tries < 2) { got.length = 0; setTimeout(paint, 500); } } } };
+        learnPinyin(x.s); box.innerHTML = `${kick('Your turn')}<p class="cue">${esc(x.cue)}</p><div class="tray"></div><div class="tiles"></div><p class="rpn" role="status"></p>`;
+        const deal = () => { const b = board({ tiles: shuffle(want) }, $('.tray', box), $('.tiles', box), { onChange: () => {}, onRest: ws => {
+          if (ws.length < want.length) return; if (ws.join('') === want.join('')) return done(true);
+          b.lock(); b.mark(sentDiff(ws, x.s).off); chime('no'); slip(); if (tries < 2) setTimeout(() => { $('.tray', box).textContent = ''; deal(); }, 1100);
+        } }); };
+        deal();
       } else {
         const opts = shuffle([x.s, ...(x.x || [])]);
-        box.innerHTML = `<p class="cue">${esc(x.cue)}</p><div class="rpo">${opts.map((s, j) => `<button class="rpb" data-j="${j}">${line(s, { mark: -1 })}</button>`).join('')}</div><p class="rpn" role="status"></p>`;
-        box.onclick = e => { const b = e.target.closest('.rpb'); if (!b || b.disabled) return; if (opts[+b.dataset.j] === x.s) return done(true); b.disabled = true; b.classList.add('no'); slip(opts[+b.dataset.j]); if (tries > 1) box.onclick = null; };
+        box.innerHTML = `${kick('Your turn')}<p class="cue">${esc(x.cue)}</p><div class="rpo">${opts.map((s, j) => `<button class="rpb" data-j="${j}">${line(s, { mark: -1 })}</button>`).join('')}</div><p class="rpn" role="status"></p>`;
+        box.onclick = e => { const b = e.target.closest('.rpb'); if (!b || b.disabled) return; if (opts[+b.dataset.j] === x.s) return done(true); b.disabled = true; b.classList.add('no'); speak(plain(opts[+b.dataset.j])); slip(opts[+b.dataset.j]); if (tries > 1) box.onclick = null; };
       }
       chat.append(box); box.scrollIntoView({ block: 'nearest', behavior: calm() ? 'auto' : 'smooth' });
     };
@@ -754,7 +768,7 @@ const STEPS = {
     const back = st.from === 'story' ? src.p : st.from === 'dialogue' ? src.l.map(l => l.s) : null;
     el.innerHTML = `${ask(st.from === 'talk' ? 'Quick check' : 'Answer the question')}<div class="stim"><p class="qq big">${esc(x.q)}</p>${back ? `<button class="lit look">${icon('story')}Look back at the ${st.from}</button>` : ''}</div>`;
     const oe = i => x.oe?.[i] && /[\u4e00-\u9fff]/.test(x.o[i]) ? esc(x.oe[i]) : '';
-    choices(el, foot, x.o, x.o[x.a], (ok, pick) => { if (x.qe) $('.qq', el).insertAdjacentHTML('afterend', `<p class="en qe">${esc(x.qe)}</p>`); judge(ok, foot, textMine(x.o[x.a], oe(x.a)) + (ok && x.why ? `<p class="why">${esc(x.why)}</p>` : ''), { mine: { lab: 'You chose', html: textMine(pick, oe(x.o.indexOf(pick))) }, why: x.why, rest: x.oe ? others(x.o, pick, x.o[x.a], o => textMine(o, oe(x.o.indexOf(o)))).filter((h, i, a) => a.some(y => y.includes('class="en"'))) : [] }); }, o => /[\u4e00-\u9fff]/.test(o) ? `<span class="ozh" lang="zh-CN">${esc(o)}</span>` : esc(o), 'long');
+    choices(el, foot, x.o, x.o[x.a], (ok, pick) => { if (x.qe) $('.qq', el).insertAdjacentHTML('afterend', `<p class="en qe">${esc(x.qe)}</p>`); judge(ok, foot, textMine(x.o[x.a], oe(x.a)) + (ok && x.why ? `<p class="why">${esc(x.why)}</p>` : ''), { voice: zhOf(x), mine: { lab: 'You chose', html: textMine(pick, oe(x.o.indexOf(pick))) }, why: x.why, rest: x.oe ? others(x.o, pick, x.o[x.a], o => textMine(o, oe(x.o.indexOf(o)))).filter((h, i, a) => a.some(y => y.includes('class="en"'))) : [] }); }, o => /[\u4e00-\u9fff]/.test(o) ? `<span class="ozh" lang="zh-CN">${esc(o)}</span>` : esc(o), 'long');
     if (back) $('.look', el).onclick = () => openSheet(`<div class="tale">${back.map(s => `<div class="para">${line(s, { mark: -1 })}</div>`).join('')}</div>`);
   },
   // Say it from the meaning, then hear the model. The second time round there is only the meaning to go on.

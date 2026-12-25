@@ -17,7 +17,7 @@ nav#tabs[data-hold] .tl i::before{opacity:0}nav#tabs[data-hold] .tl i::after{opa
 nav#tabs a{z-index:1;-webkit-user-drag:none;user-select:none;-webkit-user-select:none}
 nav#tabs a .ic,nav#tabs a span{transform:translateY(calc(var(--m,0)*-1.5px)) scale(calc(1 + var(--m,0)*.2));transform-origin:50% 60%}
 nav#tabs a span{transition:transform var(--d-slow) var(--spring)}
-nav#tabs a:active .ic{transform:translateY(calc(var(--m,0)*-1.5px)) scale(calc(1 + var(--m,0)*.2))}
+nav#tabs a:is(:active,.dn) .ic{transform:translateY(calc(var(--m,0)*-1.5px)) scale(calc(1 + var(--m,0)*.2))}
 nav#tabs[data-hold] a .ic,nav#tabs[data-hold] a span{transition:none}
 nav#tabs[data-hold] a{color:var(--ink2)}nav#tabs[data-hold] a[data-over]{color:var(--tint)}
 nav#tabs a:focus-visible{outline-offset:-2px}

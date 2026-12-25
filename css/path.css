@@ -5,10 +5,10 @@
 .learn{max-width:560px;margin:auto;padding:0 var(--gutter) 130px}
 .hud{position:sticky;top:0;z-index:8;display:flex;align-items:center;gap:6px;padding:max(12px,env(safe-area-inset-top)) 0 10px}.sp{flex:1}
 .hud>*{position:relative}.hud::before{content:"";position:absolute;inset:0 calc(var(--gutter)*-1) -30px;pointer-events:none;background:linear-gradient(var(--paper) calc(100% - 44px),color-mix(in srgb,var(--paper) 70%,#0000) calc(100% - 22px),#0000)}.badge,.chip{display:flex;align-items:center;height:44px;border-radius:var(--r-full);font-weight:500}
-.badge{gap:5px;padding:0 11px 0 14px;font-size:15px;letter-spacing:-.02em;flex:0 1 auto;min-width:0;transition:transform var(--d-base) var(--spring-soft)}.badge:active{transform:scale(.96);transition-duration:var(--d-press)}
+.badge{gap:5px;padding:0 11px 0 14px;font-size:15px;letter-spacing:-.02em;flex:0 1 auto;min-width:0;transition:transform var(--d-base) var(--spring-soft)}.badge:is(:active,.dn){transform:scale(.96);transition-duration:var(--d-press)}
 .badge span{overflow:hidden;white-space:nowrap}.badge i{font-style:normal}.badge b{font-weight:500;display:none}.badge.short i{display:none}.badge.short b{display:inline}.badge .ic{width:12px;height:12px;color:var(--muted)}
 .chip{flex:none;gap:2px;justify-content:center;min-width:52px;padding:0 12px 0 8px;line-height:1;font-variant-numeric:tabular-nums}.chip .ic{width:20px;height:20px}.chip.c-fl .ic{color:var(--tint)}.chip.cold .ic{color:var(--faint)}.chip.c-xp .ic{color:var(--gold)}
-.chip{transition:transform var(--d-base) var(--spring-soft)}.chip:active{transform:scale(.95);transition-duration:var(--d-press)}
+.chip{transition:transform var(--d-base) var(--spring-soft)}.chip:is(:active,.dn){transform:scale(.95);transition-duration:var(--d-press)}
 .chip.up .ic{animation:p-bump .7s var(--spring) 1.2s backwards}@keyframes p-bump{from{transform:scale(.3) rotate(-30deg)}}
 
 /* road: a top face and a side wall, so it has thickness. Walked stretches are ink */
@@ -26,7 +26,7 @@
 .done,.here{--side:light-dark(#5d5d63,color-mix(in oklab,var(--ink) 50%,var(--paper)))}.done .sc,.here .sc{color:light-dark(#fff,#111112)}.done .sc::before,.here .sc::before{opacity:1}
 @media(hover:hover){.stop:hover .sc{translate:0 -2px}}
 /* pressed: coin, wall and ring go down as one piece, at once */
-.stop{transition:transform .22s var(--spring-soft)}.stop.dn,.stop:active{transform:translateY(3px) scale(.93);transition:transform .05s linear}
+.stop{transition:transform .22s var(--spring-soft)}.stop:is(:active,.dn){transform:translateY(3px) scale(.93);transition:transform .05s linear}
 .stop.land{animation:p-land .55s var(--spring)}@keyframes p-land{40%{scale:1.1}}
 /* the ring round a coin: a clear track that fills as the stop is done. Silver when finished, gold when passed again on a later day */
 /* it goes round the whole coin, face and wall, so it is centred between the two (tools/look.cjs measures it) */
@@ -102,6 +102,6 @@ a.tohere{position:fixed;left:50%;margin-left:-120px;width:240px;bottom:calc(max(
 
 /* today's slipping words: one line under the pills that stays while the road moves, until they are safe */
 .dayslip{background:light-dark(#fff,#2a2a2e);box-shadow:var(--sh-2),inset 0 0 0 .5px var(--line);position:sticky;top:calc(max(14px,env(safe-area-inset-top)) + 58px);z-index:7;display:flex;align-items:center;gap:8px;height:52px;margin:0 0 14px;padding:0 6px 0 18px;border-radius:26px;font-size:15px;white-space:nowrap;transition:transform var(--d-base) var(--spring-soft)}
-.dayslip:active{transform:scale(.98);transition-duration:var(--d-press)}.dayslip .btn{margin-left:4px}.dayslip>span{color:var(--ink2);overflow:hidden;text-overflow:ellipsis;min-width:0}.dayslip b{flex:1 0 auto;font:500 18px var(--zh)}.dayslip em{margin-left:6px;font:500 14px Geist,sans-serif;color:var(--muted)}.dayslip .btn{flex:none;font-style:normal;min-width:62px;padding:0 14px;min-height:42px}
+.dayslip:is(:active,.dn){transform:scale(.98);transition-duration:var(--d-press)}.dayslip .btn{margin-left:4px}.dayslip>span{color:var(--ink2);overflow:hidden;text-overflow:ellipsis;min-width:0}.dayslip b{flex:1 0 auto;font:500 18px var(--zh)}.dayslip em{margin-left:6px;font:500 14px Geist,sans-serif;color:var(--muted)}.dayslip .btn{flex:none;font-style:normal;min-width:62px;padding:0 14px;min-height:42px}
 @media(max-width:379px){.dayslip>span{font-size:14px}.dayslip{gap:6px;padding-left:14px}}
 @media(min-width:1200px){.dayslip{display:none}}

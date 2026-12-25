@@ -7,7 +7,7 @@ import { sfx, sfxReset } from './sfx.js';
 import { icon } from './icons.js';
 import { top } from './ui.js';
 import { noteAnswer } from './activity.js';
-import { SPEEDS, nearSpeed } from './display.js';
+import { speedNow, speedText } from './speed.js';
 import { $, D, main, esc, seg, line, say, plain, openSheet, closeSheet } from './core.js';
 import { LEVELS, levelNote, fromRow, levelMap, offered, pickLevel, verdict, xpFor } from './tools-level.js';
 
@@ -67,7 +67,8 @@ export async function audible(items, text = x => plain(x.s)) {
   out.recordedOnly = true; out.wide = items.wide; return out;
 }
 export const hear = async (text, th = 0, slow = false) => { const t = R.n; if (th) await loadVoice(th); if (t === R.n) return speak(text, slow); };
-export const speedBtn = () => `<button class="tspd num" aria-label="Speed, now ${nearSpeed()} times. Tap to change">${nearSpeed()}×</button>`;
+const SPEEDS = [.8, .9, 1, 1.15];
+export const speedBtn = () => `<button class="tspd num" aria-label="Speed, now ${speedNow()} times. Tap to change">${speedText(speedNow())}</button>`;
 
 /* ---------- the page frame ---------- */
 let redraw = () => {};
@@ -92,7 +93,7 @@ main.addEventListener('click', e => {
   if (b) { if (b.dataset.v !== T.lv) { T.lv = b.dataset.v; keep(); setTimeout(redraw, 160); } return; }   // the thumb glides first
   if (e.target.closest('.ttopic')) return pickTopic();
   const s = e.target.closest('.tspd');
-  if (s) { const i = SPEEDS.indexOf(nearSpeed()), v = SPEEDS[(i + 1) % SPEEDS.length]; setOption('speed', v); document.querySelectorAll('.tspd').forEach(x => { x.textContent = v + '×'; }); s.dispatchEvent(new CustomEvent('tspeed', { bubbles: true })); }
+  if (s) { const now = speedNow(), v = SPEEDS.find(x => x > now) || SPEEDS[0]; setOption('speed', v); document.querySelectorAll('.tspd').forEach(x => { x.textContent = speedText(v); }); s.dispatchEvent(new CustomEvent('tspeed', { bubbles: true })); }
 });
 export const notice = () => '';
 export const loading = (box, what = 'Opening') => { box.innerHTML = `<p class="none">${what}…</p>`; };

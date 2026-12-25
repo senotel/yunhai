@@ -23,6 +23,11 @@ HAN = re.compile('[\u3400-\u9fff]')
 word = lambda t: 'zf_002' if cast.h(t) % 2 else 'zm_012'
 SAMPLE = '这样听得清楚吗？'
 
+def aloud(x):
+    """the Chinese an answer rests on: zhOf() in js/player.js"""
+    zh = lambda s: max(re.findall('[\u4e00-\u9fff][\u4e00-\u9fff，。？！、]*', s or ''), key=len, default='')
+    return x['o'][x['a']] if re.search('[\u4e00-\u9fff]', x['o'][x['a']]) else zh(x['q']) or zh(x.get('why')) or ''
+
 def lines():
     """(theme, pack, kind, text, speaker) for everything that can be spoken; tiles come with kind 't'."""
     ws = json.load(open(R + 'data/words.json'))
@@ -44,6 +49,16 @@ def lines():
             for c in u.get('chars', []): tiles += [c['c']] + [k['c'] for k in c.get('kin', []) if isinstance(k, dict) and k.get('c')]
             for c in u['notes']: yield one(1, c['s'])
             for c in u['says']: yield one(1, c['o'][0])
+            # everything else a learner can touch or is shown as an answer: Chinese always says itself
+            for c in u['notes']: yield one(4, c['q'])
+            for c in u['says']:
+                yield one(4, c['t'])
+                for x in c['o'][1:]: yield one(4, x)
+            for c in u['chats']:
+                for x in c.get('x', []): yield one(4, x)
+            for x in [t['q'] for t in u['talks']] + u['story']['qs'] + [x for g in u['dialogues'] for x in g['qs']]:
+                for t in dict.fromkeys([x['q']] * (not re.search('[A-Za-z]', x['q'])) + x['o'] + [aloud(x)]):
+                    if t and HAN.search(t): yield n, u['id'], 4, clean(t), cast.voice(clean(t))
             for l in u['lessons']:
                 for x in (l['grammar'] or {}).get('ex', []): yield one(1, x)
             for g in u['dialogues']:
@@ -381,12 +396,15 @@ def slower(out, st=None):
     print(made, 'of them also have a gently slowed copy')
 
 FIRST = int(os.environ.get('FIRST', 1))   # units up to this one are recorded whole, at both speeds, before any later one
+STAND = 'STAND' in os.environ              # record the lines of the designed voices too, for now, in the nearest of the four voices here; normal speed only
+stand = lambda v: cast.F[0] if v in cast.WOMEN else cast.M[0]
 def todo(out, k=0, of=1):
     """What still has to be recorded, in order: (order, slow, speaker, text)."""
     jobs = []; only = set(open(os.environ['LINES']).read().split('\n')) if 'LINES' in os.environ else None      # a file of sentences: just these
     for t, (o, v) in plan().items():
         if cast.h(t) % of != k or only and t not in only: continue
-        for slow in (0, 1)[:1 if o[1] == 2 else 2]:               # tiles are only ever played at normal speed
+        if v not in PACE and STAND and not os.path.exists(f'{out}/q_{name(t)[:-3]}flac'): v = stand(v)   # until its own voice has said it, so that nothing is silent
+        for slow in (0, 1)[:1 if o[1] == 2 or STAND else 2]:               # tiles are only ever played at normal speed
             if v not in PACE: continue                                    # a designed voice says it: tools/voice_cast.py
             if not os.path.exists(f'{out}/{master(t, slow)}'): jobs.append(((0 if o[0] <= FIRST else 1 + slow, o[0], o[1] + slow / 2), slow, v, t))
     return sorted(jobs)                                           # headwords and unit 1 in both speeds, then every line at normal speed, then slowly

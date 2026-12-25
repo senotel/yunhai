@@ -1,7 +1,8 @@
 import { state, save, today, looked } from './store.js';
-import { speak, loadVoice, warm } from './audio.js';
+import { speak, loadVoice, everyVoice, warm } from './audio.js';
 import { isPunct, NODES, CHARS } from './exercises.js';
 import { icon } from './icons.js';
+import { sfx } from './sfx.js';
 import { streaks } from './streak.js';
 import { fades } from './learn-memory.js';
 import { sheetDrag } from './sheet-drag.js';
@@ -27,7 +28,7 @@ export async function loadCourse() {
   [D.outline, D.words, D.senses] = await Promise.all(['outline', 'words', 'dict'].map(f => getJSON(`data/${f}.json`)));
   for (const t in D.senses) D.dict[t] = sensesOf(t)[0][1];   // the usual meaning as plain text
   loadArt('core');
-  loadVoice(0).then(() => warm('common'));
+  loadVoice(0).then(() => { warm('common'); (self.requestIdleCallback || (f => setTimeout(f, 1500)))(everyVoice); });
   D.words.forEach(w => { D.byKey[w.k] = w; D.byWord[w.w] ||= w; });
   D.outline.forEach(t => t.units.forEach(u => { u.th = t.n; u.i = D.units.length; D.units.push(u); D.unit[u.id] = u; }));
 }
@@ -144,7 +145,7 @@ addEventListener('pointermove', e => {
   if (!drag.on && Math.abs(e.clientX - drag.x) < 10) return;
   drag.on = true; g.dataset.drag = '';
   const all = [...g.children], i = all.findIndex(c => e.clientX < c.getBoundingClientRect().right);
-  glide(g, i < 0 ? all.length - 1 : i); delete g.dataset.dir;
+  const k = i < 0 ? all.length - 1 : i; if (k !== at(g)) sfx('tick'); glide(g, k); delete g.dataset.dir;
 }, { passive: true });
 const drop = e => {
   if (!drag) return; const { g, on, from } = drag; drag = null; if (!on) return;
@@ -153,7 +154,7 @@ const drop = e => {
   // the browser may or may not send its own click after a drag: swallow it and send exactly one
   const kill = c => { if (c.isTrusted) { c.stopPropagation(); c.preventDefault(); } };
   addEventListener('click', kill, true); setTimeout(() => removeEventListener('click', kill, true), 80);
-  if (i !== from) el.click();
+  if (i !== from) { sfx('tap'); el.click(); }   // the press sound follows a real press only
 };
 addEventListener('pointerup', drop); addEventListener('pointercancel', drop);
 

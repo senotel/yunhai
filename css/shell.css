@@ -37,7 +37,7 @@
 /* ---------- The bottom bar: Check is always in the same place ---------- */
 .foot{position:fixed;left:50%;translate:-50% 0;bottom:0;z-index:9;width:min(600px,100vw);padding:16px var(--gutter) max(20px,env(safe-area-inset-bottom));display:flex;gap:10px;align-items:center}
 .foot:not(.result)::before{content:"";position:absolute;inset:-22px 0 0;z-index:-1;background:linear-gradient(#0000,light-dark(#e6e6e8,#0b0b0c) 52%);-webkit-mask:linear-gradient(90deg,#0000,#000 20px,#000 calc(100% - 20px),#0000);mask:linear-gradient(90deg,#0000,#000 20px,#000 calc(100% - 20px),#0000)}
-.foot>.btn{flex:1}.foot>.btn.soft:not(:only-child){flex:none;padding:0 20px}.foot .round{width:52px;height:52px;font-size:22px}
+.foot.wait{visibility:hidden}.foot>.btn{flex:1}.foot>.btn.soft:not(:only-child){flex:none;padding:0 20px}.foot .round{width:52px;height:52px;font-size:22px}
 .foot .go:enabled{animation:s-arm .24s var(--spring-soft)}@keyframes s-arm{from{transform:scale(.95);opacity:.45}}
 
 /* ---------- The answer sheet: an opaque wash that rises with some weight. The answer is the biggest thing on it ---------- */
@@ -46,7 +46,7 @@
 .foot.result::after{content:"";position:absolute;inset:100% 0 -48px;background:var(--wash)}
 @keyframes s-rise{from{transform:translateY(105%)}}
 .res{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:2px var(--gutter)}
-.grab{flex:none;display:grid;place-items:center;width:100%;height:24px;touch-action:none;cursor:grab}.grab i{width:38px;height:5px;border-radius:3px;background:color-mix(in srgb,var(--ink) 24%,#0000);transition:scale var(--d-base) var(--spring-soft)}.drag .grab i,.grab:active i{scale:1.3 1}.grab:disabled{opacity:0}
+.grab{flex:none;display:grid;place-items:center;width:100%;height:24px;touch-action:none;cursor:grab}.grab i{width:38px;height:5px;border-radius:3px;background:color-mix(in srgb,var(--ink) 24%,#0000);transition:scale var(--d-base) var(--spring-soft)}.drag .grab i,.grab:is(:active,.dn) i{scale:1.3 1}.grab:disabled{opacity:0}
 .foot.result .res{flex:none;max-height:min(calc(68dvh - 116px),484px);transition:height .42s cubic-bezier(.2,1.1,.36,1)}.foot.drag .res{transition:none}.foot.result .rh,.foot.fits .res,.foot.low .res{touch-action:none}.foot.fits .res,.foot.low .res,.foot.drag .res{overflow:hidden}.foot.drag{user-select:none;-webkit-user-select:none}
 .foot.result .full{transition:opacity .25s}.foot.low .full{opacity:0;visibility:hidden;transition:opacity .2s,visibility 0s .2s}
 .rh{display:flex;align-items:center;gap:10px;min-height:44px;color:var(--tone)}
@@ -77,7 +77,7 @@
 .meet{display:grid;justify-items:start;padding-top:6px}
 .meet .pin{font-size:20px;font-weight:400;letter-spacing:.01em;color:var(--muted)}
 .meet h2{font:400 min(calc(80px*var(--z)),calc((100vw - 2*var(--gutter) - 8px)/var(--c,2)))/1.14 var(--zh);letter-spacing:.02em;margin:0 0 14px -.03em}
-.meet h2 button{font:inherit;letter-spacing:inherit;border-radius:var(--r-sm);transform-origin:0 85%;animation:s-meet .75s var(--spring-soft) .2s backwards;transition:opacity var(--d-fast)}.meet h2 button:active,.meet h2 .on{opacity:.6}
+.meet h2 button{font:inherit;letter-spacing:inherit;border-radius:var(--r-sm);transform-origin:0 85%;animation:s-meet .75s var(--spring-soft) .2s backwards;transition:opacity var(--d-fast)}.meet h2 button:is(:active,.dn),.meet h2 .on{opacity:.6}
 @keyframes s-meet{from{transform:scale(.82);opacity:0}}
 .meet .says{gap:10px}.meet .star{width:52px;height:52px;font-size:22px}
 .meet .gl{margin-top:22px;font-size:var(--t-xl);line-height:1.25;font-weight:500;letter-spacing:-.022em;text-wrap:balance}.meet .pos{margin-top:4px;font-size:15px}.meet .pos:empty{display:none}
@@ -97,7 +97,7 @@
 @keyframes s-sayin{from{transform:scale(.9) translateY(12px);opacity:0}}
 .spk{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:500;color:var(--muted)}.me .spk{flex-direction:row-reverse}.spk>span{padding:0 4px 0 2px}
 .spk .say,.spk .tr{width:44px;height:44px;margin:0 -6px;border-radius:50%;display:grid;place-items:center;background:none;color:var(--ink2);font-size:18px;transition:background var(--d-fast),color var(--d-fast),transform var(--d-base) var(--spring-soft)}
-.spk .tr:active{transform:scale(.9)}.spk .tr[aria-pressed=true]{color:var(--ink);background:var(--fill)}
+.spk .tr:is(:active,.dn){transform:scale(.9)}.spk .tr[aria-pressed=true]{color:var(--ink);background:var(--fill)}
 .bb{padding:14px 16px 15px;border-radius:6px var(--r-md) var(--r-md);background:var(--card);box-shadow:var(--sh-1)}.me .bb{border-radius:var(--r-md) 6px var(--r-md) var(--r-md);background:var(--solid)}
 .bb .en{display:none;margin-top:9px;padding-top:9px;border-top:.5px solid var(--line);color:var(--ink2);line-height:1.4}
 /* story: a page to read. The paragraph being read aloud is lifted, the rest steps back */
@@ -170,7 +170,7 @@
 .pane .hookk{margin:0 0 -6px}.sohk{margin:14px 0 0;padding-top:14px;border-top:.5px solid var(--line);font-size:var(--t-md);line-height:1.4;color:var(--ink)}
 @media(max-height:780px){.hookp .photo{aspect-ratio:2/1}.hookh{font-size:28px}}
 /* the finish page: the next stop's own picture and question */
-.nexth{position:relative;display:block;width:100%;margin:20px 0 4px;padding:0;overflow:hidden;border-radius:var(--r-lg);text-align:left;color:#fff;transition:transform var(--d-base) var(--spring-soft)}.nexth:active{transform:scale(.98)}
+.nexth{position:relative;display:block;width:100%;margin:20px 0 4px;padding:0;overflow:hidden;border-radius:var(--r-lg);text-align:left;color:#fff;transition:transform var(--d-base) var(--spring-soft)}.nexth:is(:active,.dn){transform:scale(.98)}
 .nexth .photo{display:block;width:100%;aspect-ratio:16/9;border-radius:0;box-shadow:none}.nexth::after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(#0000,#000c)}.nexth b{position:absolute;z-index:1;inset:auto 20px 18px;font-size:var(--t-lg);font-weight:500;line-height:1.25;letter-spacing:-.02em;text-wrap:balance}
 .hookc{margin:0 0 -6px}
 
