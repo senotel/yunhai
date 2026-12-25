@@ -1,4 +1,4 @@
-import { state, save, today } from './store.js';
+import { state, save, today, looked } from './store.js';
 import { speak, loadVoice, warm } from './audio.js';
 import { isPunct, NODES, CHARS } from './exercises.js';
 import { icon } from './icons.js';
@@ -215,7 +215,7 @@ document.addEventListener('click', e => {
   }
   const li = e.target.closest('[data-lit]'); if (li) return literal(stash[li.dataset.lit]);
   const tok = e.target.closest('.tok');
-  if (tok && !tok.closest('button')) return showPop(tok);
+  if (tok && !tok.closest('button')) { if (tok.closest('.zh,.zhq,.qline,.sent,.line')?.querySelectorAll('.tok').length > 1) { const w = senseOf(tok.dataset.t, tok.dataset.p, null).w; if (w) looked(w.k); } return showPop(tok); }
   if (!e.target.closest('#pop')) hidePop();
 });
 addEventListener('scroll', hidePop, { passive: true, capture: true });

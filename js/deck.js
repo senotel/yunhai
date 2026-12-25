@@ -4,6 +4,8 @@ import { review, recall, waitLabel, stage } from './srs.js';
 import { speak, stop, warm } from './audio.js';
 import { chime } from './sfx.js';
 import { icon } from './icons.js';
+import { laboured, paceOf } from './forget.js';
+import { awake } from './awake.js';
 import { shuffle } from './exercises.js';
 import { before } from './learn-memory.js';
 import { $, $$, D, main, esc, pos, thumb, plain, say, starBtn, starred, token, line, literalBtn, loadMore, dueCards, openSheet, closeSheet, hidePop } from './core.js';
@@ -14,7 +16,7 @@ let deck = null;
 export const closeDeck = () => { deck = null; };
 // Automatic asks by how firmly each word is held (srs stage): see it, then hear it, then type it from its meaning.
 export const MODES = [['auto', 'Automatic', 'Harder as each word gets stronger'], ['read', 'Flashcards', 'See the word, recall the meaning'], ['ear', 'Listening', 'Hear the word, recall the meaning'], ['recall', 'English to Chinese', 'See the meaning, say the word'], ['type', 'Typing', 'See the meaning, type the word']];
-const HAN = /\p{Script=Han}/u, SLOW = 8000, STUCK = 4;
+const HAN = /\p{Script=Han}/u, STUCK = 4;
 const canType = w => [...w.w].length <= 6 && [...w.w].every(c => HAN.test(c));
 function modeFor(w) {
   let m = deck.mode || state.opt.mode; if (!FRONT[m]) m = ['read', 'ear', 'type'][stage(state.cards[w.k])];
@@ -82,7 +84,7 @@ function card(first) {
   const el = document.createElement('article'); el.className = 'fc ' + (first ? 'deal' : 'rise'); el.dataset.mode = mode; el.setAttribute('aria-label', `Card ${deck.i + 1} of ${n}`);
   el.innerHTML = `<div class="scroll"><div class="fhero">${f.q ? `<div class="q">${f.q}</div>` : ''}<div class="a"><p class="fpin">${esc(w.p)}</p><h2 class="fz ${han && len <= 6 ? 'n' + len : len > 14 ? 'own long' : 'own'}" lang="zh-CN">${esc(w.w)}</h2><div class="acts3">${say(w.w)}${starBtn(w.k)}</div></div></div></div>
     <p class="fq">${f.ask}</p><i class="stamp yes">${icon('check')}Remember</i><i class="stamp no">${icon('x')}Forgot</i>`;
-  el.w = w; el.t0 = Date.now(); el.more = w.own ? Promise.resolve({ s: {}, c: {} }) : loadMore(w.th).catch(() => ({ s: {}, c: {} }));
+  el.w = w; el.t0 = awake(); el.more = w.own ? Promise.resolve({ s: {}, c: {} }) : loadMore(w.th).catch(() => ({ s: {}, c: {} }));
   el.addEventListener('animationend', e => { if (e.target === el) el.classList.remove('deal', 'rise'); });
   el.addEventListener('click', e => { if (!el.classList.contains('open') && !e.target.closest('button')) turn(); });
   if (f.keys) typing(el, f.keys);
@@ -94,7 +96,7 @@ function typing(el, keys) {
   const got = [], pad = document.createElement('div'), box = $('.tyb', el), n = [...el.w.w].length; pad.className = 'keys tkeys';
   pad.innerHTML = keys.map((k, i) => `<button class="key" data-i="${i}" lang="zh-CN">${esc(k)}</button>`).join('') + `<button class="key del" aria-label="Delete">${icon('back')}</button>`;
   const paint = () => { box.innerHTML = got.map(i => `<span class="ch">${esc(keys[i])}</span>`).join('') + '<i class="caret"></i>'; $$('.key', pad).forEach((k, i) => { if (k.matches('.del')) k.disabled = !got.length; else { k.classList.toggle('used', got.includes(i)); k.setAttribute('aria-pressed', got.includes(i)); } }); $('.show span').textContent = got.length ? 'Check' : 'Show answer'; el.typed = got.map(i => keys[i]).join(''); };
-  pad.onclick = e => { const b = e.target.closest('.key'); if (!b || el.matches('.open')) return; const i = +b.dataset.i; el.t1 ??= Date.now(); if (b.matches('.del')) got.pop(); else if (got.includes(i)) got.splice(got.indexOf(i), 1); else if (got.length >= Math.max(n, 6)) return; else got.push(i); chime('tap'); paint(); };
+  pad.onclick = e => { const b = e.target.closest('.key'); if (!b || el.matches('.open')) return; const i = +b.dataset.i; el.t1 ??= awake(); if (b.matches('.del')) got.pop(); else if (got.includes(i)) got.splice(got.indexOf(i), 1); else if (got.length >= Math.max(n, 6)) return; else got.push(i); chime('tap'); paint(); };
   el.append(pad); paint();
 }
 // A character and what it is built from, as an outline: clear at any width, however long the meanings are
@@ -106,8 +108,8 @@ export const alone = s => { const e = (s.e || '').trim(); return !REPLY.test(e) 
 const treeOf = (c, t) => t ? `<ul class="tree">${leaf(c, t.p, t.m, 'root')}${(t.b || []).map(x => leaf(...x)).join('')}</ul>` : '';
 async function turn() {
   const el = $('.fc:not(.gone):not(.open)'); if (!deck || !el || el.busy) return; el.busy = true;
-  const w = el.w; el.t1 ??= Date.now(); const more = await el.more; if (!deck || !el.isConnected) return; stop();
-  const slow = el.t1 - el.t0 > SLOW, typed = el.dataset.mode === 'type', c = state.cards[w.k], stuck = (c?.l || 0) >= STUCK, hint = state.hints[w.k]?.h || '', tw = stuck ? twinOf(w) : null;
+  const w = el.w; el.t1 ??= awake(); const more = await el.more; if (!deck || !el.isConnected) return; stop();
+  const typed = el.dataset.mode === 'type', slow = laboured(paceOf(state.log), w.k, deck.form || (typed ? 'type' : 'card'), (el.t1 - el.t0) / 1000), c = state.cards[w.k], stuck = (c?.l || 0) >= STUCK, hint = state.hints[w.k]?.h || '', tw = stuck ? twinOf(w) : null;
   // a typed answer marks itself; a right answer that took long counts as hard, and is never shown as anything but right
   el.slow = slow; if (typed) { el.fixed = el.typed === w.w ? (slow ? 2 : 3) : 1; $('.a', el).insertAdjacentHTML('afterbegin', el.fixed > 1 ? `<p class="verdict ok">${icon('check')}Correct</p>` : `<p class="verdict no">${el.typed ? `${icon('x')}You typed <b lang="zh-CN">${esc(el.typed)}</b>` : 'It comes round again in a moment'}</p>`); }
   const ss = [w.s, more.s[w.k]].filter(Boolean).filter((s, i) => !i && s === w.s || alone(s)), chars = [...new Set(w.w)].map(c => treeOf(c, more.c[w.k + c] || more.c[c])).filter(Boolean);
@@ -124,7 +126,7 @@ function grade(g, x = 0, v = 0) {
   const el = $('.fc.open:not(.gone)'); if (!deck || !el) return; const w = el.w;
   g = el.fixed || (g === 3 && el.slow ? 2 : g); if (!g) return;
   // a card forgotten earlier in this sitting is only relearned, not graded up
-  const old = state.cards[w.k]; logReview({ k: w.k, g, gap: old ? (Date.now() - old.t) / 864e5 : 0, form: deck.form || (el.fixed ? 'type' : 'card'), sec: ((el.t1 || Date.now()) - (el.t0 || Date.now())) / 1000, risk: before(w.k) });
+  const old = state.cards[w.k]; logReview({ k: w.k, g, gap: old ? (Date.now() - old.t) / 864e5 : 0, form: deck.form || (el.fixed ? 'type' : 'card'), sec: ((el.t1 ?? awake()) - (el.t0 ?? awake())) / 1000, risk: before(w.k) });
   state.cards[w.k] = review(old, g); deck.n++; deck.seen.add(w.k);
   // a forgotten card goes round again; a stubborn one only once, then it waits for tomorrow
   if (g === 1) { const stuck = state.cards[w.k].l >= STUCK, back = deck.back[w.k] = (deck.back[w.k] || 0) + 1; deck.forgot.add(w.k); if (!stuck || back < 2) deck.q.push(w.k); else state.cards[w.k].due = Date.now() + 864e5; }

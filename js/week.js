@@ -21,7 +21,7 @@ export const held = k => holds(state.cards[k] || { s: .01, t: 0 }, state.log.fil
 const idOf = d => 'w' + d.day.replaceAll('-', '');
 export function slips() {
   const day = today(), old = get(DAY); if (old.day === day && old.ks?.length) return old;
-  const d = { day, ...dayOf({ cards: state.cards, log: state.log, has }) }; if (!d.ks.length) return null;
+  const d = { day, ...dayOf({ cards: state.cards, log: state.log, looks: state.looks, has }) }; if (!d.ks.length) return null;
   put(DAY, d); store({ id: idOf(d), auto: 'week', kind: 'lesson', name: 'Don’t lose these', flow: ['again'], lessons: [{ words: d.ks }] });
   return d;
 }

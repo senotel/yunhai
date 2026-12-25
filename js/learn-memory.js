@@ -23,7 +23,7 @@ export function mark(tally, k, ok, made, form, how = {}) {
 // a right answer when the word came back after a miss
 export const regain = (tally, k) => { const t = k != null && tally[k]; if (t?.miss) t.after = Math.min(3, (t.after || 0) + 1); };
 // how likely the word was to be missed just before it was asked, in percent, kept with the answer so that the guess can be checked
-export const before = (k, now = Date.now()) => { const c = state.cards[k]; return c?.s > 0 ? Math.round(100 * risk(c, now, facts(state.log.filter(r => r[0] === k)))) : null; };
+export const before = (k, now = Date.now()) => { const c = state.cards[k]; return c?.s > 0 ? Math.round(100 * risk(c, now, facts(state.log.filter(r => r[0] === k), null, state.looks[k]?.t))) : null; };
 // When a stop ends: one report per word it tested. Words just taught get their card here even if nothing else was asked.
 export function commit(tally, taught = [], secs = 0) {
   const now = Date.now(), out = [];

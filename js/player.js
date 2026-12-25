@@ -7,7 +7,8 @@ import { recall } from './srs.js';
 import { stepsFor, teachFirst, again, isPunct, shuffle, EAR, TIER, WRITING, strangers, sents, taughtBefore } from './exercises.js';
 import { go } from './back.js';
 import { held } from './week.js';
-import { built } from './forget.js';
+import { built, FLAG } from './forget.js';
+import { awake } from './awake.js';
 import { regain, dueFor, warmFor, known, mark, commit, restNow, stash, stashed, unstash, lastLeft, hasPlace, stamp, paintFade } from './learn-memory.js';
 import { noteAnswer } from './activity.js';
 import { spring, tracker, project, rubber } from './sheet-drag.js';
@@ -150,7 +151,7 @@ const xrow = (s, mark = '') => `<li>${mark}<div>${line(s)}<p class="en">${esc(s.
 function draw() {
   while (quiet() && run.i < run.q.length && EAR.has(run.q[run.i].type)) run.i++;
   if (run.i >= run.q.length) return finish(run);
-  keep(); stop(); hidePop(); run.hint = false; run.at = Date.now();
+  keep(); stop(); hidePop(); run.hint = run.swap = false; run.plays = 0; run.at = Date.now(); run.aw = awake();
   const st = run.q[run.i], w = D.byKey[st.k], stage = $('.stage'), old = $('.pane:not(.out)', stage), pane = document.createElement('div');
   bar();
   $('.track').classList.remove('won'); $('.noear').hidden = quiet() || !(EAR.has(st.type) || ['pairs', 'reply'].includes(st.type));
@@ -195,9 +196,9 @@ function builtMine(given, s, off) {
 }
 // rest: the other options, each with its meaning, kept under one tap ("All answers")
 function judge(ok, foot, body, { retry = true, override = false, title, voice, mine, why, rest, ctx, own } = {}) {
-  const st = run.q[run.i], pw = run.pick && !ok && st.k ? D.byWord[run.pick]?.k || D.words.find(x => x.g === run.pick)?.k : null, how = { sec: (Date.now() - run.at) / 1000, flags: (run.hint ? 1 : 0) | (run.shown ? 16 : 0), pick: pw && pw !== st.k ? pw : undefined }; let back = null; run.pick = null; if (run.shown) { title ||= 'Here it is'; run.shown = false; }
+  const st = run.q[run.i], pw = run.pick && !ok && st.k ? D.byWord[run.pick]?.k || D.words.find(x => x.g === run.pick)?.k : null, how = { sec: (awake() - run.aw) / 1000, flags: (run.hint ? FLAG.hint : 0) | (run.plays > 2 ? FLAG.replayed : 0) | (run.swap ? FLAG.changed : 0) | (run.shown ? FLAG.gaveUp : 0), pick: pw && pw !== st.k ? pw : undefined }; let back = null; run.pick = null; if (run.shown) { title ||= 'Here it is'; run.shown = false; }
   const was = st.k == null ? null : run.tally[st.k] && { ...run.tally[st.k] }, made = TIER[st.type] > 1 && !run.hint;
-  if (!st.again) { run.asked++; run.ms += Math.min(Date.now() - run.at, 12e4); mark(run.tally, st.k, ok, made, st.type, how); noteAnswer(st.type, ok, run.node?.type); } else if (ok) regain(run.tally, st.k);
+  if (!st.again) { run.asked++; run.ms += Math.min(awake() - run.aw, 12e4); mark(run.tally, st.k, ok, made, st.type, how); noteAnswer(st.type, ok, run.node?.type); } else if (ok) regain(run.tally, st.k);
   if (ok && !st.again) run.right++;
   if (!ok) {
     if (st.k && !run.missed.includes(st.k)) run.missed.push(st.k);
@@ -286,7 +287,7 @@ function contrastWord(box, given, want) {
 // The second speaker's line can be heard before it is built or chosen: a hint. It costs nothing on screen; the word is then
 // counted as recognised, not produced.
 const hintBtns = text => quiet() ? '' : `<span class="says2">${say(text, 'Hear the answer', 'hint')}<button class="say slow hint" data-say="${esc(text)}" data-slow="1" aria-label="Hear the answer slowly">Slow</button></span>`;
-main.addEventListener('click', e => { if (run && e.target.closest('.hint')) run.hint = true; });
+main.addEventListener('click', e => { if (!run) return; if (e.target.closest('.hint')) run.hint = true; if (e.target.closest('[data-say],.snd')) run.plays++; });
 
 /* ---------- parts shared by the exercises ---------- */
 const pyOf = {};
@@ -312,6 +313,7 @@ function choices(el, foot, opts, answer, cb, show = esc, cls = '') {
   el.append(box);
   box.onclick = e => {
     const b = e.target.closest('[data-i]'); if (!b || go.onclick == null) return;
+    if (at >= 0 && at !== +b.dataset.i) run.swap = true;
     at = +b.dataset.i; go.disabled = false; $$('[data-i]', box).forEach((x, i) => x.setAttribute('aria-checked', i === at));
     if (quick) return go.onclick();
     if (b.dataset.voice) speak(b.dataset.voice); else chime('tap');

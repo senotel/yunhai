@@ -1,6 +1,6 @@
 // Which words are slipping (js/forget.js): the worked cases of docs/forgetting.md, and what the week and the month choose.
 import test from 'node:test'; import assert from 'node:assert/strict';
-import { facts, risk, learnerShift, dayOf, holds, SLIP } from '../js/forget.js'; import { interests, sizeFor } from '../js/interest.js';
+import { facts, risk, learnerShift, dayOf, holds, laboured, paceOf, SLIP } from '../js/forget.js'; import { interests, sizeFor } from '../js/interest.js';
 const DAY = 864e5, now = 1.77e12, ago = d => now - d * DAY, R = (d, g, form, sec = 4, fl = 0, pick) => ['w', ago(d), g, 1, form, sec, 10, fl, pick];
 const near = (x, y, m) => assert.ok(Math.abs(x - y) < .001, `${m}: ${x.toFixed(3)} against ${y}`), at = (card, rows, pace, sh) => risk(card, now, rows ? facts(rows, pace) : null, sh);
 test('the worked cases', () => {
@@ -28,3 +28,14 @@ test('the Replay course follows what the learner did: a trip first, then what th
   assert.equal(interests({ next: ['A'], days: 65 })[0].why, '2 months in: a step ahead'); assert.ok(sizeFor(20) < sizeFor(900));
 });
 test('a word holds when its last sitting had no miss', () => { assert.ok(holds({ s: 5, t: ago(1) }, [R(1, 3, 'type')], now)); assert.ok(!holds({ s: 5, t: ago(1) }, [R(1, 1, 'type')], now)); assert.ok(SLIP > .1); });
+test('a word looked up since it was last asked is likelier to be gone, until it is asked again', () => {
+  const rows = [R(9, 3, 'type'), R(4, 3, 'type')], c = { s: 8, t: ago(4) }, p = look => risk(c, now, facts(rows, null, look));
+  assert.ok(p(ago(1)) > p(0) * 1.3); assert.equal(p(ago(5)), p(0));
+  const cs = { a: { s: 5, t: ago(4) }, b: { s: 5, t: ago(4) } }, l = ['a', 'b'].map(k => [k, ago(4), 3, 1, 'type', 3]);
+  assert.equal(dayOf({ cards: cs, log: l, looks: { b: { t: ago(1), n: 1 } }, now, has: () => true }).ks[0], 'b'); assert.equal(dayOf({ cards: cs, log: l, looks: { b: { t: ago(1), n: 1 } }, now, has: () => true }).slipped.length, 0, 'never called forgotten without a miss');
+});
+test('slow is measured against the learner, by kind of question, and written words by their length', () => {
+  const l = Array.from({ length: 30 }, (_, i) => ['姥姥', i, 3, 1, 'type', 5 + i % 3]), p = paceOf(l);
+  assert.ok(Math.abs(Math.exp(p.type.m) - 3) < .1, 'seconds for one character'); assert.ok(!laboured(p, '姥姥', 'type', 9)); assert.ok(laboured(p, '姥姥', 'type', 24)); assert.ok(!laboured(p, '亲戚朋友', 'type', 14));
+  assert.ok(!laboured(p, '姥姥', 'card', 12), 'nothing known yet'); assert.ok(laboured(p, '姥姥', 'card', 40));
+});

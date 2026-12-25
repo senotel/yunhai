@@ -12,6 +12,25 @@ Limits of [M]: not Chinese, words sit inside sentences (time is per sentence), 3
 4. **Answer time adds almost nothing once history is known.** AUC +0.001 to +0.002 [M]. In the 10,000-learner Anki benchmark a network given answer time ties with one without it (log loss 0.3332 and 0.3328; different networks, so not a clean test) [[P]](https://github.com/open-spaced-repetition/srs-benchmark). Lab work does support it, so: collect it, weigh it lightly.
 5. **Right answers after a miss matter, up to about three.** Miss rate next time after 0, 1, 2, 3, 4, 5+ later right answers in the same sitting: 37, 27, 24, 18, 16, 13% [M]. Not a trial: more practice may also mark keener learners.
 
+## New signals tried, December 2026 [M]
+
+Same data and meetings, script `signals2.py`. Base: gap, last miss, sittings with a miss, never produced, times seen, right answers after the miss, form now. Added one at a time, tested on unseen learners (AUC, and AUC within one learner, which is what choosing words needs).
+
+| Signal | AUC | Within a learner | Missed next, low third to high third | Decision |
+|---|---|---|---|---|
+| Slow against own pace, same form | +0.0006 | +0.0011 | 11.0% to 12.7% | used, light (0.1) |
+| the same, typed answers only | +0.0004 | +0.0008 | 10.1% to 12.5% | same weight |
+| Slower than own earlier time on that word | 0 | 0 | 9.2% to 9.2% | not used |
+| Uneven times on that word | 0 | 0 | 9.6% to 9.2% | not used |
+| Long break from the app | +0.0001 | -0.0001 | 11.9% to 11.9% | not used; elapsed time has it |
+| Many new words since | 0 | +0.0001 | 10.0% to 13.5% | not used |
+| Last met in a sitting with many misses | +0.0058 | -0.0039 | 9.4% to 15.6% | tells learners apart, not words; the learner's shift has it |
+| Last met late in a long sitting | 0 | -0.0003 | 11.1% to 12.4% | not used |
+
+Looked up: a word already learned, tapped in a sentence for its meaning. No data set here has it. Look-ups are treated as a sign of an unknown word in reading research (CoNLL 2025, [2](https://preview.aclanthology.org/acl25-workshop-ingestion/2025.conll-1.32.pdf)); weight 0.4 is a **judgement**. It counts until the word is asked again, moves a word up the list, and never makes the app say a word was forgotten.
+Recorded without weight, to be measured once there are real answers: replayed three times or more (flag 4), answer changed before checking (flag 8).
+Times stand still while the app is hidden (`js/awake.js`). Written answers are timed for one character. The deck's fixed 8 s "hard" rule is gone: hard now means 2.5 times this learner's usual time and two standard deviations, after 20 answers; before that, 25 s.
+
 ## 1. Signals
 
 | Signal | Evidence | Strength | Recorded now? | How to record |
@@ -177,6 +196,6 @@ Pool: words with a miss in two or more sittings that month, or still slipped on 
 
 - The weights come from Spanish speakers' first month of English in sentences. Order of importance should carry over; exact values may not. Check after a few hundred real rows: do words over 0.4 get missed at least twice as often as those under 0.1?
 - FSRS-5 handles same-day repeats badly: with them its log loss is 0.457, worse than always guessing the average (0.382) [[P]](https://github.com/open-spaced-repetition/srs-benchmark). Lessons are protected by the 12-hour rule; the **deck** is not: `review()` multiplies strength by about 1.4 for each same-day "Remember". Worth a separate look.
-- The deck turns a right answer over 8 s into "hard", which cuts the growth of its interval to 23%. That is a far stronger penalty than the data supports.
+- (Changed, see the top.) The deck turned a right answer over 8 s into "hard", which cuts the growth of its interval to 23%. That is a far stronger penalty than the data supports.
 - No study tests recall after a refresher built like this, on Chinese, with these sizes.
 - Not reachable, so unread: PMC, Frontiers, eScholarship, ACL Anthology, arXiv, UCL. The Anki review logs require accepting terms, so I did not use them.
