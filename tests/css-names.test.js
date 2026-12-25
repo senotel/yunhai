@@ -1,0 +1,24 @@
+// One class name, one meaning: when two style sheets lay out the same bare name, one page quietly breaks the other
+// (a card named "wait" once grew to the height of the screen).
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync, readdirSync } from 'node:fs';
+test('no class is laid out by two style sheets', () => {
+  const at = {};
+  for (const f of readdirSync('css').filter(f => f.endsWith('.css'))) {
+    const s = readFileSync('css/' + f, 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/@(?:media|supports|keyframes)[^{]*\{(?:[^{}]*\{[^{}]*\})*[^{}]*\}/g, '');
+    for (const [, sel, body] of s.matchAll(/([^{}]+)\{([^{}]*)\}/g)) if (/(^|;)\s*(display|grid|width|height|min-height|position|padding|flex|justify|place|align)/.test(body))
+      for (const x of sel.split(',')) { const m = /^\s*\.([\w-]+)\s*$/.exec(x); if (m) (at[m[1]] ||= new Set()).add(f); }
+  }
+  assert.deepEqual(Object.entries(at).filter(([, v]) => v.size > 1).map(([k, v]) => k + ': ' + [...v].join(', ')), []);
+});
+test('a state name that a full-screen style uses is never given to a card', () => {
+  for (const f of readdirSync('js').filter(f => f.endsWith('.js'))) assert.ok(!/class="(?!wait")[^"]*\bwait\b/.test(readFileSync('js/' + f, 'utf8').replace(/\$\{[^}]*\}/g, '')), f);
+});
+test('no media query sits inside another by a bracket in the wrong place, and every sheet closes', () => {
+  for (const f of readdirSync('css').filter(f => f.endsWith('.css'))) {
+    const s = readFileSync('css/' + f, 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/"[^"]*"/g, ''); let d = 0;
+    for (const m of s.matchAll(/@media\([a-z-]+|[{}]/g)) { if (m[0] === '{') d++; else if (m[0] === '}') d--; else assert.equal(d, 0, `${f} near ${s.slice(m.index, m.index + 60)}`); }
+    assert.equal(d, 0, f);
+  }
+});

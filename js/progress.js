@@ -29,9 +29,9 @@ export function calendar(host) {
   let ym = now.slice(0, 7), sel = now;
   const shift = (m, d) => { const [y, mo] = m.split('-').map(Number), t = new Date(Date.UTC(y, mo - 1 + d, 1)); return t.toISOString().slice(0, 7); };
   const detail = () => {
-    const st = by[sel] || [], n = Math.max(state.days[sel] || 0, st.length), cards = Math.max(0, n - st.length), rest = S.rest[sel];
+    const st = by[sel] || [], n = Math.max(state.days[sel] || 0, st.length), rest = S.rest[sel];
     const ev = datesOn(sel), h = holiday(sel), away = daysTo(sel, now);
-    const what = n ? [st.length ? plural(st.length, 'stop') + ' finished' : '', cards ? plural(cards, 'card review') : ''].filter(Boolean).join(' · ') : rest ? 'Rest day. The streak carried on.' : sel > now ? (ev.length || h ? '' : `In ${plural(away, 'day')}`) : '';
+    const what = n ? '' : rest ? 'Rest day. The streak carried on.' : sel > now ? (ev.length || h ? '' : `In ${plural(away, 'day')}`) : '';
     $('.cal-d', host).innerHTML = `<div class="cal-dh"><b>${sel === now ? 'Today' : GB(sel, { weekday: 'long', day: 'numeric', month: 'long', ...(sel.slice(0, 4) === now.slice(0, 4) ? {} : { year: 'numeric' }) })}</b><span class="num">${n ? plural(n, 'exercise') : ''}</span></div>
       ${sel === first ? `<p class="cal-1">Day 1. You started here.</p>` : ''}${what ? `<p>${what}</p>` : ''}
       ${ev.map(e => `<button class="cal-e" data-date="${e.id}"><i class="sq">${icon(e.kind === 'exam' ? 'target' : e.kind === 'trip' ? 'flag' : 'calendar')}</i><span><b>${esc(title(e))}</b><small>${[e.to && e.to > e.d ? `${GB(e.d, { day: 'numeric', month: 'short' })} to ${GB(e.to, { day: 'numeric', month: 'short' })}` : '', e.kind !== 'trip' ? e.place : '', e.d > now ? `in ${plural(daysTo(e.d, now), 'day')}` : ''].filter(Boolean).map(esc).join(' · ') || 'Your date'}</small></span>${icon('pencil')}</button>`).join('')}
@@ -53,7 +53,7 @@ export function calendar(host) {
   };
   host.innerHTML = `<div class="cal-h"><div><b class="cal-m"></b><span class="cal-n num"></span></div><button class="btn soft small cal-now" hidden>Today</button><button class="ib cal-prev" aria-label="Previous month">${icon('left')}</button><button class="ib cal-next" aria-label="Next month">${icon('right')}</button></div>
     <div class="cal-w" aria-hidden="true">${[...'MTWTFSS'].map(d => `<span>${d}</span>`).join('')}</div><div class="cal-g"></div>
-    <div class="cal-k" aria-hidden="true"><b><i class="kd"></i>Your dates</b><b><i class="kh"></i>Holiday in China</b><em></em><u><span>Less</span><i class="l0"></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i><span>More</span></u></div><div class="cal-d" aria-live="polite"></div>`;
+    <div class="cal-k" aria-hidden="true"><b><i class="kd"></i>Your dates</b><b><i class="kh"></i>Holiday in China</b></div><div class="cal-d" aria-live="polite"></div>`;
   const g = $('.cal-g', host);
   const turn = d => {
     const to = shift(ym, d); if ((d < 0 && $('.cal-prev', host).disabled) || (d > 0 && $('.cal-next', host).disabled)) return;

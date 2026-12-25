@@ -14,7 +14,7 @@ import { ready, exact, chapters, themeWords, fits } from './find.js';
 import { BLOCKS, BLOCK, TEMPLATES, split, minutes, wordsOf, lessonDone, cover, mine, likes, isLiked, like, store, remove, noteSearch, newId, draft, saveDraft, dropDraft, find, link, open, shelf } from './made.js';
 
 const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
-const size = it => it.kind === 'course' ? `${plural(it.lessons.length, 'lesson')} · ${plural(wordsOf(it).length, 'word')}` : `${plural(wordsOf(it).length, 'word')} · ${minutes(wordsOf(it).length, it.flow)} min`;
+const size = it => it.kind === 'course' ? plural(wordsOf(it).length, 'word') : `${plural(wordsOf(it).length, 'word')} · ${minutes(wordsOf(it).length, it.flow)} min`;
 const heart = it => `<button class="dheart" data-like="${it.id}" aria-pressed="${isLiked(it.id)}" aria-label="Like ${esc(it.name)}">${icon('heart')}</button>`;
 const card = it => `<li class="zcard"><a href="#discover.item.${it.id}">${thumb(cover(it))}<span><b>${esc(it.name)}</b><small>${size(it)}</small>${it.by && it.by !== 'Yunhai' ? `<em>${esc(it.by)}</em>` : ''}</span></a>${heart(it)}</li>`;
 const list = its => `<ul class="zlist card">${its.map(card).join('')}</ul>`;
@@ -159,7 +159,7 @@ const guessName = () => W.from === 'theme' && W.theme ? W.theme.trim().replace(/
 function step5() {
   const cards = W.words.slice(0, 9).map((k, i) => `<b lang="zh-CN" style="--i:${i}">${esc(D.byKey[k].w)}</b>`).join('');
   main.innerHTML = `<div class="page disc dwiz dname"><header class="tbar"><button class="ib dback" aria-label="Back">${icon('left')}</button><span></span><span></span></header>
-    <div class="dborn${W.made ? ' still' : ''}" aria-hidden="true">${cards}</div><h1>${W.id ? 'Save your changes' : `Your ${W.kind} is ready`}</h1><p class="zsub">${plural(W.words.length, 'word')}${W.kind === 'course' ? `, ${plural(split(W.words, 'course').length, 'lesson')}` : ''}. Every word and sentence has a voice.</p>
+    <div class="dborn${W.made ? ' still' : ''}" aria-hidden="true">${cards}</div><h1>${W.id ? 'Save your changes' : `Your ${W.kind} is ready`}</h1><p class="zsub">${plural(W.words.length, 'word')}${W.kind === 'course' ? `, ${plural(split(W.words, 'course').length, 'lesson')}` : ''}</p>
     <label class="dfield"><span>Name</span><input id="dn" maxlength="60" autocomplete="off" value="${esc(W.name || guessName())}"></label>
     <label class="dfield"><span>Description</span><textarea id="dd" rows="2" maxlength="200" placeholder="What is it good for?">${esc(W.about)}</textarea></label></div>
     <footer class="zfoot two"><button class="btn main wide dsave">Save for me</button><button class="btn wide dsend">Save and share a link</button></footer>`;

@@ -7,6 +7,7 @@ import { hasPlace } from './player.js';
 import { stashed } from './learn-memory.js';
 import { sfx } from './sfx.js';
 import { planCard } from './plan-page.js';
+import { daySlip } from './week.js';
 import { slideList } from './pickers.js';
 import { $, $$, D, main, esc, photo, thumb, medal, loadTheme, nodeOf, nodeIds, nodeTitle, done, nextId, xp, streak } from './core.js';
 
@@ -74,8 +75,8 @@ export function learn() {
   const ids = seen && !reduce() ? Object.keys(cur).filter(id => seen[id]) : [], fid = ids.find(id => cur[id].p === 1 && seen[id].p < 1) || ids.find(id => cur[id].g && !seen[id].g);
   const fx = fid ? { id: fid, gold: seen[fid].p === 1, p0: seen[fid].p === 1 ? 0 : seen[fid].p } : null; seen = { ...seen, ...cur };
   main.innerHTML = `<div class="learn"><div class="yh" aria-hidden="true"><i class="ymk"></i><b>Yunhai</b></div><header class="hud"><button class="hm" tabindex="-1" aria-label="Yunhai. Back to the top"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="5.75" stroke-linecap="round" stroke-linejoin="round" d="M22.5 12H41.5M6 26H58M31 26L16.9 46.9Q13.5 52 18.5 52H47.3A8.2 8.2 0 1 0 43.77 36.4A12.5 12.5 0 0 0 41.1 26"/></svg></button><button class="badge glass" aria-haspopup="dialog" aria-expanded="false" aria-label="Unit ${t.n}, ${esc(t.en)}. Open the course"><span class="num"><i>${esc(t.en)}</i><b>Unit ${t.n}</b></span>${icon('down')}</button><span class="sp"></span>
-    <a href="#streak" class="chip glass c-fl${st ? '' : ' cold'}" aria-label="Streak: ${st} day${st === 1 ? '' : 's'} in a row">${icon('flame')}${st}</a><a href="#xp" class="chip glass c-xp${up ? ' up' : ''}" aria-label="${pts} experience points">${icon('bolt')}${pts.toLocaleString()}</a></header>
-    <div class="roads">${D.outline.map((o, i) => `<section class="usec" data-n="${o.n}"><div class="utitle"><small class="num">Unit ${o.n} of ${D.outline.length}</small><h1>${esc(o.en)}</h1><p lang="zh-CN">${esc(o.zh)}</p></div>${o === mine ? `<div class="planp">${planCard()}</div>` : ''}<div class="path" style="width:${G.W}px;height:${tall(o)}px${fx && (o === t || o === mine) ? ';--rdd:1.5s' : ''}">${o === t || o === mine ? road(o, now, from, fx) : ''}</div>${finish(o, D.outline[i + 1])}</section>`).join('')}</div>${aside(t, now, u)}
+    <a href="#streak" class="chip glass c-fl${st ? '' : ' cold'}" aria-label="Streak: ${st} day${st === 1 ? '' : 's'} in a row">${icon('flame')}${st}</a><a href="#xp" class="chip glass c-xp${up ? ' up' : ''}" aria-label="${pts} experience points">${icon('bolt')}${pts.toLocaleString()}</a></header>${daySlip()}
+    <div class="roads">${D.outline.map((o, i) => `<section class="usec" data-n="${o.n}"><div class="utitle"><small class="num">Unit ${o.n} of ${D.outline.length}</small><h1>${esc(o.en)}</h1><p lang="zh-CN">${esc(o.zh)}</p></div>${o === mine ? `<div class="planp">${planCard(false)}</div>` : ''}<div class="path" style="width:${G.W}px;height:${tall(o)}px${fx && (o === t || o === mine) ? ';--rdd:1.5s' : ''}">${o === t || o === mine ? road(o, now, from, fx) : ''}</div>${finish(o, D.outline[i + 1])}</section>`).join('')}</div>${aside(t, now, u)}
     ${u ? `<a class="btn main tohere off" href="#${now}">${hasPlace(now) ? 'Carry on' : 'Start lesson'}</a>` : ''}</div>`;
   const roads = $('.roads'), sec = n => $(`.usec[data-n="${n}"]`, roads), topOf = el => el.getBoundingClientRect().top + scrollY;
   // a unit's chapters are drawn when it comes near and put away when it is far; the unit you are in always stays

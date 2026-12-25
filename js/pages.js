@@ -160,7 +160,7 @@ function wordLib(box, w, all, pick) {
 }
 
 /* ---------- me ---------- */
-const MILE = [10, 25, 50, 100, 200, 400, 800, 1200, 1600];
+
 // A chapter's medal: its photograph set in a struck ring. Earned is gold and in colour; until then the ring fills as stops are finished.
 const coin = (u, a, n) => `<span class="coin${a === n ? ' on' : ''}" style="--p:${a / n}">${thumb(u.pic)}</span>`;
 const coinXL = (u, a, n) => `<div class="coin xl${a === n ? ' on' : ''}" style="--p:${a / n}">${thumb(u.pic)}<svg viewBox="0 0 200 200" aria-hidden="true"><path id="mring" fill="none" d="M100 100m-85.5 0a85.5 85.5 0 1 1 171 0a85.5 85.5 0 1 1-171 0"/><text><textPath href="#mring" textLength="530" lengthAdjust="spacing">YUNHAI · HSK 3.0 LEVEL 5 · CHAPTER ${u.i + 1} OF 96 · ${esc(D.outline.find(o => o.n === u.th).en.toUpperCase())} ·</textPath></text></svg></div>`;
@@ -168,17 +168,16 @@ let medalsOpen = false;
 export function me() {
   const met = Object.keys(state.cards).filter(k => D.byKey[k] && !D.byKey[k].own).length, total = D.words.length, S = streaks(state.days), pts = xp(), did = state.days[today()] || 0, name = (state.opt.name || '').trim(), news = unread();
   const prog = D.units.map(u => { const ids = nodeIds(u); return [ids.filter(done).length, ids.length]; }), got = prog.filter(([a, n]) => a === n).length, last = prog.findLastIndex(p => p[0]), cur = D.units[Math.max(0, last)];
-  const fresh = !met && !pts, next = MILE.find(x => x > met);
-  const note = fresh ? 'Your first lesson takes about five minutes.' : S.n && !did ? `One exercise keeps your streak.` : next ? `${(next - met).toLocaleString()} more to reach ${next.toLocaleString()} words.` : 'You have met every word in the course.';
+  const fresh = !met && !pts;
   const stat = (n, label, ic, href, cls = '') => `<a class="${cls}" href="${href}"><b class="num" data-n="${n}">${n.toLocaleString()}</b><span>${icon(ic)}${label}</span>${icon('right')}</a>`;
   // medals: one row for each unit, six chapters across; units not reached yet wait behind "Show all"
   const shown = Math.min(D.outline.length, Math.max(2, cur.th + 1));
   main.innerHTML = `<div class="page me"><header class="mtop"><a class="round bell" href="#inbox" aria-label="Notifications${news ? `, ${news} new` : ''}">${icon('bell')}${news ? '<i class="dotn"></i>' : ''}</a><a class="round" href="#settings" aria-label="Settings">${icon('gear')}</a></header>
     <div class="cols"><div class="col">
-    <div class="mwho">${avatar('big')}<h1>${name ? esc(name) : 'Me'}</h1><p>HSK 3.0 level 5 · ${fresh ? 'Not started yet' : `Chapter ${cur.i + 1} of ${D.units.length}`}</p></div>
+    <div class="mwho">${avatar('big')}<h1>${name ? esc(name) : 'Me'}</h1><p>Chapter ${cur.i + 1} of ${D.units.length}</p></div>
     <section class="card mhero" aria-label="Progress"><div class="stats">${stat(S.n, 'day streak', 'flame', '#streak', did && S.n ? 'alive' : '')}${stat(pts, 'XP', 'bolt', '#xp', pts ? 'gilt2' : '')}${stat(met, `of ${total.toLocaleString()} words`, 'words', '#words')}${stat(got, `of ${D.units.length} medals`, 'medal', '#me-medals')}</div>
-      <div class="bar" role="img" aria-label="${met} of ${total} words met"><i style="width:${met ? Math.max(1.5, 100 * met / total) : 0}%"></i></div><p class="note">${note}</p>${fresh ? '<a class="btn main wide" href="#learn">Start learning</a>' : ''}</section>
-    <div class="plan-slot">${planCard()}</div>
+      <div class="bar" role="img" aria-label="${met} of ${total} words met"><i style="width:${met ? Math.max(1.5, 100 * met / total) : 0}%"></i></div>${fresh ? '<a class="btn main wide" href="#learn">Start learning</a>' : ''}</section>
+    <div class="plan-slot">${planCard(false)}</div>
     ${fresh ? '' : memoryBlock()}</div><div class="col">
     <div class="hrow"><h3>Consistency</h3><a class="more" href="#streak">Streak${icon('right')}</a></div>
     <section class="card cal" aria-label="Calendar"></section>
@@ -189,7 +188,7 @@ export function me() {
       ${shown < D.outline.length ? `<button class="btn soft small wide mall" aria-expanded="${medalsOpen}"><span class="t1">Show all ${D.units.length}</span><span class="t2">Show less</span></button><div class="mless"><button class="glass">${icon('up')}Show less</button></div>` : ''}</section></div></div></div>`;
   calendar($('.cal')); bindMemory();
   // a date added or changed in the calendar shows at once in the plan and in the list of what is ahead
-  $('.cal').addEventListener('dates', () => { $('.plan-slot').innerHTML = planCard(); $('.ahead-slot').innerHTML = ahead(); });
+  $('.cal').addEventListener('dates', () => { $('.plan-slot').innerHTML = planCard(false); $('.ahead-slot').innerHTML = ahead(); });
   $('.ahead-slot').onclick = e => { const b = e.target.closest('[data-date]'); if (b) $('.cal').openDate(b.dataset.date); };
   const wrap = $('.mwrap'), hd = $('#medals');
   $('.stats [href="#me-medals"]').onclick = e => { e.preventDefault(); hd.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth', block: 'start' }); };

@@ -57,7 +57,7 @@ export function settings(sub) {
       <div class="tones" role="radiogroup" aria-label="Colour">${TONES.map((c, i) => `<button role="radio" aria-checked="${(+o.tone || 0) === i}" data-tone="${i}" style="--tone:${c}" aria-label="Colour ${i + 1}"></button>`).join('')}</div>
       <p class="pf-sync"><b>${SAVED[sync.mode][0]}.</b> ${SAVED[sync.mode][1]}</p></section>
     <h3>Learning</h3>
-    <ul class="nodes"><li><div><span><b>Daily goal</b><small>Exercises a day</small></span>${stepper('goal', goal(), 'Lower goal', 'Higher goal')}</div></li>
+    <ul class="nodes"><li><div><span><b>Daily exercises</b></span>${stepper('goal', goal(), 'Lower goal', 'Higher goal')}</div></li>
       <li><div><span><b>Cards in a review</b></span>${stepper('count', +o.count || 20, 'Fewer cards', 'More cards')}</div></li>
       <li><button class="smode"><span><b>Card mode</b></span><em class="n">${modeName()}</em>${icon('right')}</button></li>
       ${sw('quiet', o.quiet !== true, 'Say each card aloud', '')}

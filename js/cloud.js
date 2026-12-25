@@ -112,8 +112,8 @@ function translator() {
     const text = input.value.trim(), turn = ++T.busy; hidePop();
     if (!text) { T.res = null; T.cmp = ''; return paint(); }
     const isNew = !T.res?.ok || T.res.text !== text; if (T.res && T.res.text !== text) { T.sense = ''; T.cmp = ''; }
-    const wait = setTimeout(() => out.classList.add('wait'), 160), r = await get(C.mode); clearTimeout(wait);
-    if (turn !== T.busy || !out.isConnected) return; out.classList.remove('wait');
+    const wait = setTimeout(() => out.classList.add('busy'), 160), r = await get(C.mode); clearTimeout(wait);
+    if (turn !== T.busy || !out.isConnected) return; out.classList.remove('busy');
     T.res = { ...r, text, mode: C.mode }; T.text = text;
     if (T.cmp && r.ok && T.cmp !== C.mode) { const o = await get(T.cmp); T.other = o.ok ? o : null; if (turn !== T.busy) return; } else T.cmp = '';
     if (r.ok && save) remember(T.res);

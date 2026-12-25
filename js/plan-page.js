@@ -106,7 +106,7 @@ const label = g => {
 const findTip = id => T && (T.tips.find(t => t.id === id) || Object.values(T.fest).flatMap(f => f.tips).find(t => t.id === id));
 
 /* ---------- the card on Learn and Me ---------- */
-export const planCard = () => D.words.length ? weekCard() + plans().slice(0, 3).map(oneCard).join('') + unplanned().map(askCard).join('') : '';
+export const planCard = (day = true) => D.words.length ? (day ? weekCard() : '') + plans().slice(0, 3).map(oneCard).join('') + unplanned().map(askCard).join('') : '';
 // a date ahead that was never asked about gets a card of its own, until it is answered either way
 const unplanned = () => Object.values(state.dates).filter(e => e && e.d && !e.x && kindOf(e) && !e.plan && daysTo(e.d) > 0).sort((a, b) => a.d < b.d ? -1 : 1).slice(0, 1);
 const askCard = e => { const n = daysTo(e.d); return `<button class="card planc pask" data-ask="${e.id}"><i class="sq">${icon(kindOf(e) === 'exam' ? 'target' : kindOf(e) === 'trip' ? 'flag' : 'calendar')}</i><span class="pc"><b>${esc(title(e))}</b><small>Make a study plan</small></span><span class="pd"><b class="num">${n}</b><small>${n === 1 ? 'day' : 'days'}</small></span></button>`; };
@@ -136,7 +136,7 @@ function dayPage(e) {
   const exam = kindOf(e) === 'exam', fin = finalDays(whole), last = numKey(dayNum(e.d) - fin), inFinal = now >= last, pool = poolOf(e, plan), m = met(pool), aim = exam ? Math.min(pool.length, Math.max(m, shape({ kind: 'exam', days: Math.max(1, n), left: pool.length - m, met: m, pace: plan.pace }).covers + m)) : 0;
   const from = Math.max(t0, dayNum(now) - 3), week = Array.from({ length: 7 }, (_, i) => numKey(from + i)).filter(k => k <= e.d);
   main.innerHTML = `<div class="page subp planpg${won ? ' won' : ''}">${top(title(e), { back: '#learn', right: `<button class="ib pedit" aria-label="Change the plan">${icon('gear')}</button>` })}
-    <section class="phero">${ring(p?.part || (n <= 0 ? 1 : 0), n > 0 ? `<b class="num">${n}</b><small>${n === 1 ? 'day to go' : 'days to go'}</small>` : `<b class="ptd">Today</b>`)}
+    <section class="plhero">${ring(p?.part || (n <= 0 ? 1 : 0), n > 0 ? `<b class="num">${n}</b><small>${n === 1 ? 'day to go' : 'days to go'}</small>` : `<b class="ptd">Today</b>`)}
       <div class="pway" role="img" aria-label="Day ${nth} of ${whole}. New ${exam ? 'words' : 'phrases'} until ${GB(last)}, then review only"><i style="--w:${whole - fin};--p:${Math.min(1, (nth - 1) / Math.max(1, whole - fin))}"></i>${fin ? `<i style="--w:${fin};--p:${inFinal ? Math.min(1, (dayNum(now) - dayNum(last) + 1) / fin) : 0}"></i>` : ''}</div>
       <div class="pwayl" style="--a:${whole - fin};--b:${fin || 0}"><span${inFinal ? '' : ' class="on"'}>${exam ? 'Learn' : 'Get ready'}</span>${fin ? `<span${inFinal ? ' class="on"' : ''}>${inFinal ? 'Final review' : 'Review from ' + GB(last, { day: 'numeric', month: 'short' })}</span>` : ''}</div></section>
     <div class="pweek">${week.map(k => { const r = h[k], f = r && r[0] >= r[1] && r[1]; return `<span class="${k === now ? 'now' : k > now ? 'later' : ''}${f ? ' full' : ''}" role="img" aria-label="${GB(k)}${r ? `, ${r[0]} of ${r[1]} goals` : ''}"><small>${GB(k, { weekday: 'narrow' })}</small><i style="--p:${r ? 100 * r[0] / r[1] : 0}">${f ? icon('check') : `<b class="num">${+k.slice(8)}</b>`}</i></span>`; }).join('')}</div>

@@ -114,3 +114,9 @@ a.tohere{position:fixed;left:50%;margin-left:-120px;width:240px;bottom:calc(max(
 @media(prefers-reduced-motion:reduce){.learn .hm,.learn .hm svg,.learn .yh b,.learn .badge,.learn .hud::before{animation:none!important}.yh .ymk{visibility:visible}}
 @media(min-width:900px){.hm{display:none}.learn .badge,.learn .hud::before{animation:none}}
 .learn:has(.bub1:not(.bye)) .tohere{opacity:0;pointer-events:none}
+
+/* today's slipping words: one line under the pills that stays while the road moves, until they are safe */
+.dayslip{background:light-dark(#fff,#2a2a2e);box-shadow:var(--sh-2),inset 0 0 0 .5px var(--line);position:sticky;top:calc(max(14px,env(safe-area-inset-top)) + 58px);z-index:7;display:flex;align-items:center;gap:8px;height:52px;margin:0 0 14px;padding:0 6px 0 18px;border-radius:26px;font-size:15px;white-space:nowrap;transition:transform var(--d-base) var(--spring-soft)}
+.dayslip:active{transform:scale(.98);transition-duration:var(--d-press)}.dayslip>span{color:var(--ink2);overflow:hidden;text-overflow:ellipsis;min-width:0}.dayslip b{flex:1;font:500 18px var(--zh)}.dayslip em{margin-left:6px;font:500 14px Geist,sans-serif;color:var(--muted)}.dayslip .btn{flex:none;font-style:normal;min-width:72px;min-height:42px}
+@media(max-width:379px){.dayslip>span{font-size:14px}.dayslip{gap:6px;padding-left:14px}}
+@media(min-width:1200px){.dayslip{display:none}}

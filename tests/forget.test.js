@@ -20,7 +20,7 @@ test('a day has words that were really missed first, never more than eight, and 
   const d = dayOf({ cards, log, now, has: () => true }); assert.equal(d.ks.length, 8); assert.ok(d.ks.every(k => +k.slice(1) < 20));
   const good = Object.fromEntries(Object.entries(cards).slice(20)), g = dayOf({ cards: good, log, now, has: () => true }); assert.equal(g.ks.length, 6); assert.equal(g.slipped.length, 0);
   assert.deepEqual(dayOf({ cards: {}, log: [], now, has: () => true }).ks, []);
-  assert.deepEqual(dayOf({ cards: { a: { s: 1, t: now - 36e5, n: 1 } }, log: [['a', now - 36e5, 2, 0, 'meaning', 3]], now, has: () => true }).ks, [], 'met an hour ago');
+  assert.deepEqual(dayOf({ cards: { a: { s: 1, t: now - 36e5, n: 1 } }, log: [['a', now - 36e5, 2, 0, 'meaning', 3]], now, has: () => true }).ks, ['a'], 'met an hour ago: still something to come back to');
 });
 test('the Replay course follows what the learner did: a trip first, then what they finished, liked and searched for, then the road', () => {
   const l = interests({ dates: [{ kind: 'trip', place: 'Chengdu' }], liked: [{ name: 'Food' }], done: [{ name: 'Weddings' }], searched: ['food', 'music'], next: ['Greet family'], days: 3 });

@@ -113,7 +113,7 @@ body{--z:1}body[data-size=s]{--z:.88}body[data-size=l]{--z:1.18}
 .say,.star{font-size:17px;width:44px;height:44px;border-radius:50%;display:inline-grid;place-items:center;color:var(--ink);background:var(--fill);flex:none;transition:transform var(--d-base) var(--spring-soft),color var(--d-fast)}
 .say:active,.star:active{transform:scale(.9);transition-duration:var(--d-press)}
 .say.on{transform:scale(1.1)}.say.slow{font-size:13px;font-weight:500;letter-spacing:-.01em}.star{color:var(--faint)}.star[aria-pressed=true]{color:var(--gold)}.star[aria-pressed=true] .ic{animation:pop var(--d-slow) var(--spring)}.says{display:flex;gap:8px;align-items:center}
-.wait{min-height:100dvh;display:grid;place-content:center;justify-items:center;gap:14px;padding:24px 24px 120px;text-align:center;color:var(--muted);font-size:var(--t-sm)}
+p.wait,div.wait:has(>.mark){min-height:100dvh;display:grid;place-content:center;justify-items:center;gap:14px;padding:24px 24px 120px;text-align:center;color:var(--muted);font-size:var(--t-sm)}
 .wait .mark{color:var(--ink)}.wait p{margin:0}
 @keyframes breathe{50%{opacity:.35}}
 @media(prefers-reduced-motion:reduce){.wait .mark{animation:none}}[data-calm] .wait .mark{animation:none}

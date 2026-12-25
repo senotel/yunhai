@@ -1,6 +1,7 @@
 // What a Replay says: the numbers of one calendar month, worked out from the activity record and the saved state. No drawing here.
 // A new Replay opens on the 1st about the month before, and waits (the Progress tab shines) until it is watched or the 7th has passed.
-export const PERIOD_ON = false;   // true: every day counts as inside the opening week
+// true: every day counts as inside the opening week. The address with ?replay does that for whoever is trying the app out
+export const PERIOD_ON = typeof location !== 'undefined' && /[?&]replay\b/.test(location.search);
 const pad = n => String(n).padStart(2, '0'), MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 export const lastMonth = (d = new Date()) => { const m = new Date(d.getFullYear(), d.getMonth() - 1, 1); return m.getFullYear() + '-' + pad(m.getMonth() + 1); };
 export function monthOf(ym) { const [y, m] = ym.split('-').map(Number), len = new Date(y, m, 0).getDate(); return { ym, len, name: MONTHS[m - 1], year: y, first: `${ym}-01`, last: `${ym}-${pad(len)}` }; }

@@ -41,10 +41,11 @@ export function slipping(cards, log, now = Date.now(), has = () => true) {
 export const holds = (card, rows, now = Date.now()) => { const f = facts(rows || []); return !!f && !f.M && recall(card, now) >= .67; };
 
 /* ---------- today ---------- */
-// up to eight words: first those that were really missed and are slipping, then the likeliest to go next, so there are always some.
-// A word met or answered in the last twelve hours is left alone unless it was missed.
+// up to eight words: first those that were really missed and are slipping, then the likeliest to go next. Words met or answered in the
+// last twelve hours come last, so that from the first lesson on there is something every single day.
 export function dayOf({ cards, log, now = Date.now(), has, most = 8, least = 6 }) {
   const all = slipping(cards, log, now, has), bad = all.filter(x => x.slipped), next = all.filter(x => !x.slipped && now - cards[x.k].t > HALF);
-  const ks = [...bad.slice(0, most), ...next.slice(0, Math.max(0, least - bad.length))].map(x => x.k);
+  const want = Math.max(0, least - bad.length), late = all.filter(x => !x.slipped && !next.includes(x));
+  const ks = [...bad.slice(0, most), ...[...next, ...late].slice(0, want)].map(x => x.k);
   return { ks, slipped: bad.slice(0, most).map(x => x.k) };
 }

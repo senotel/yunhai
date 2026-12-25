@@ -31,7 +31,12 @@ export function weekCard(main1 = '') {
   const d = D.words.length ? slips() : null; if (!d) return ''; const ok = safe(d), ws = zh(d);
   return `<a class="card planc slipc${ok ? ' ok' : ''}" href="#week"><span class="pc"><small>${ok ? 'Safe for today' : 'You may be forgetting'}</small><b lang="zh-CN">${ws.slice(0, 3).map(esc).join('<i></i>')}${ws.length > 3 ? `<em class="num">+${ws.length - 3}</em>` : ''}</b></span>${ok ? `<i class="sq">${icon('check')}</i>` : `<span class="btn small${main1}">Save them</span>`}</a>`;
 }
-const row = w => `<li><span class="wz">${token(w.w, w.p)}</span><span>${esc(w.g)}</span>${say(w.w)}</li>`;
+// the same thing as one line, always on screen on Learn until the day's words are safe
+export function daySlip() {
+  const d = D.words.length ? slips() : null; if (!d || safe(d)) return ''; const ws = zh(d);
+  return `<a class="dayslip" href="#week" aria-label="You may be forgetting ${plural(ws.length, 'word')}"><span>You may be forgetting</span><b lang="zh-CN">${esc(ws[0])}${ws.length > 1 ? `<em class="num">+${ws.length - 1}</em>` : ''}</b><i class="btn small">Save</i></a>`;
+}
+const row = w => `<li><span class="wz">${token(w.w, w.p)}</span><span>${esc(w.g.replace(/\s*\([^)]*\)/g, '') || w.g)}</span>${say(w.w)}</li>`;
 export function weekPage() {
   const d = slips(), ws = d ? d.ks.map(k => D.byKey[k]).filter(Boolean) : [], n = dayNum(today()), wd = i => 'SMTWTFS'[new Date((n - 6 + i) * 864e5).getUTCDay()], on = i => !!state.days[numKey(n - 6 + i)], cut = Date.now() - 7 * 864e5;
   const tries = state.log.filter(r => r[1] >= cut && r[3] >= 1 && r[4] !== 'lesson'), right = tries.filter(r => r[2] > 1).length, next = !d ? '' : !d.cards ? 'cards' : !lessonOk(d) ? 'lesson' : '';
@@ -76,7 +81,7 @@ export function monthPage(rest = '') {
   const box = $('.mpicks');
   monthPicks().then(ps => { if (!box.isConnected || !ps.length) return; const [a, ...more] = ps, at = Math.max(0, a.it.lessons.findIndex((_, i) => !lessonDone(a.it, i)));
     box.innerHTML = `<div class="hrow"><h3>Made for you</h3>${left >= 0 ? `<span class="num">${left ? plural(left + 1, 'day') + ' left' : 'Last day'}</span>` : ''}</div>
-      <section class="card mhero">${thumb(cover(a.it))}<small>${esc(a.why)}</small><h2>${esc(a.it.name)}</h2><p lang="zh-CN">${wordsOf(a.it).slice(0, 6).map(w => esc(w.w)).join(' · ')}</p><a class="btn main wide" href="#play.${a.it.id}.${at}">Start</a></section>
+      <section class="card rhero">${thumb(cover(a.it))}<small>${esc(a.why)}</small><h2>${esc(a.it.name)}</h2><p lang="zh-CN">${wordsOf(a.it).slice(0, 6).map(w => esc(w.w)).join(' · ')}</p><a class="btn main wide" href="#play.${a.it.id}.${at}">Start</a></section>
       ${more.length ? `<ul class="nodes">${more.map(p => `<li><a href="#play.${p.it.id}.${Math.max(0, p.it.lessons.findIndex((_, i) => !lessonDone(p.it, i)))}">${thumb(cover(p.it))}<span><b>${esc(p.it.name)}</b><small>${esc(p.why)}</small></span>${icon('right')}</a></li>`).join('')}</ul>` : ''}`;
   }, () => {});
 }

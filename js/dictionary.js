@@ -295,3 +295,6 @@ export async function segment(text) {
   const out = []; for (let e = n; e > 0;) { const [i, id] = back[e]; out.unshift({ w: cs.slice(i, e).join(''), id, level: id < 0 ? 0 : lv(id) }); e = i; }
   return out.reduce((r, x) => { const p = r.at(-1); if (x.id < 0 && p?.id < 0 && /^[a-z0-9]$/i.test(x.w) && /[a-z0-9]$/i.test(p.w)) p.w += x.w; else r.push(x); return r; }, []);
 }
+// after ready(): is this a word, and its simplified form
+export const isWord = w => table().has(w);
+export const plain = w => simplify(w);
