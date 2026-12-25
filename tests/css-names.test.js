@@ -22,3 +22,15 @@ test('no media query sits inside another by a bracket in the wrong place, and ev
     assert.equal(d, 0, f);
   }
 });
+// The meaning on every flashcard was once shrunk by a film page whose label had the same name
+test('no two style sheets set the same property of the same bare class', () => {
+  const at = {}, bad = [];
+  for (const f of readdirSync('css').filter(f => f.endsWith('.css'))) {
+    const s = readFileSync('css/' + f, 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/@(?:media|supports|keyframes)[^{]*\{(?:[^{}]*\{[^{}]*\})*[^{}]*\}/g, '');
+    for (const [, sel, body] of s.matchAll(/([^{}]+)\{([^{}]*)\}/g)) for (const x of sel.split(',')) {
+      const m = /^\s*\.([\w-]+)\s*$/.exec(x); if (!m) continue;
+      for (const p of body.split(';')) { const k = m[1] + ' ' + p.split(':')[0].trim(); if (!p.includes(':')) continue; if (at[k] && at[k] !== f) bad.push(`${k}: ${at[k]}, ${f}`); at[k] ||= f; }
+    }
+  }
+  assert.deepEqual(bad.filter(b => !b.startsWith('sheet ')), []);   // the sheet itself is dressed in two places on purpose
+});

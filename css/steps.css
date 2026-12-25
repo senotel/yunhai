@@ -205,4 +205,4 @@ html,body{overscroll-behavior:none}
 .full>.mineb+p.why{margin-top:8px}
 .foot.result.more:not(.low):not(.drag) .res{-webkit-mask-image:linear-gradient(#000 calc(100% - 46px),transparent);mask-image:linear-gradient(#000 calc(100% - 46px),transparent)}
 /* the opening question stands in the middle, like the word it leads to */
-.hookc,.hookh{text-align:center;text-wrap:balance}
+.hookc,.hookh{text-align:center}

@@ -9,5 +9,5 @@ export function filmWord(it, k) {
     ${ls.map(l => `<h3>${esc(moment(it.film, l.ep, l.at) || it.name)}</h3><div class="wsents">${sentence(l, { slow: true })}</div>`).join('')}
     ${w.s?.e && !ls.some(l => l.t.join('') === w.s.t.join('')) ? `<h3>Another sentence</h3><div class="wsents">${sentence(w.s, { slow: true })}</div>` : ''}</article>`, 'wordsheet');
 }
-export const gauge = (now, then) => `<div class="fgauge" role="img" aria-label="Words understood: ${now} percent now, ${then} percent after the course" style="--a:${now};--b:${then}"><i></i><b></b></div><div class="fgl"><span><b class="num">${now}%</b>now</span><span><b class="num">${then}%</b>after</span></div>`;
+export const gauge = (now, then) => `<div class="fgauge" role="img" aria-label="Words understood: ${now} percent now, ${then} percent after the course" style="--a:${now};--b:${then}"><i></i><b></b></div><div class="flgl"><span><b class="num">${now}%</b>now</span><span><b class="num">${then}%</b>after</span></div>`;
 export const filmStrip = it => `<section class="card fcov"><h3>Words you understand</h3>${gauge(it.film.now, it.film.then)}</section>`;
