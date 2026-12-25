@@ -38,11 +38,12 @@ export const cover = it => { if (it.pic && D.unit[it.pic]) return D.unit[it.pic]
 /* ---------- kept on this device ---------- */
 const KEY = 'yunhai.made', DRAFT = 'yunhai.make', get = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) || d; } catch { return d; } }, put = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* storage may be full or blocked */ } };
 const M = Object.assign({ items: {}, liked: {} }, get(KEY, {})), keep = () => put(KEY, M);
-export const mine = () => Object.values(M.items).sort((a, b) => b.t - a.t);
+export const mine = () => Object.values(M.items).filter(x => !x.auto).sort((a, b) => b.t - a.t);
 export const likes = () => Object.values(M.liked).sort((a, b) => b.lt - a.lt);
 export const isLiked = id => !!M.liked[id];
 export function like(it) { if (M.liked[it.id]) delete M.liked[it.id]; else M.liked[it.id] = { ...it, lt: Date.now() }; keep(); return isLiked(it.id); }
-export function store(it) { M.items[it.id] = { ...it, t: it.t || Date.now() }; keep(); return it.id; }
+// auto: made by the app for one week or one month (js/week.js), never listed with the learner's own; old ones are cleared away
+export function store(it) { M.items[it.id] = { ...it, t: it.t || Date.now() }; for (const x of Object.values(M.items)) if (x.auto && Date.now() - x.t > 45 * 864e5) delete M.items[x.id]; keep(); return it.id; }
 export function remove(id) { const it = M.items[id]; delete M.items[id]; keep(); return () => { M.items[id] = it; keep(); }; }
 export const newId = () => Math.random().toString(36).slice(2, 9);
 export const draft = () => get(DRAFT, null);

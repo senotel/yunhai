@@ -5,7 +5,8 @@ import { chime, sfx, sfxReset } from './sfx.js';
 import { recall } from './srs.js';
 import { stepsFor, teachFirst, again, isPunct, shuffle, EAR, TIER, WRITING, strangers, sents, taughtBefore } from './exercises.js';
 import { go } from './back.js';
-import { dueFor, warmFor, known, mark, commit, restNow, stash, stashed, unstash, lastLeft, hasPlace, stamp, paintFade } from './learn-memory.js';
+import { held } from './week.js';
+import { regain, dueFor, warmFor, known, mark, commit, restNow, stash, stashed, unstash, lastLeft, hasPlace, stamp, paintFade } from './learn-memory.js';
 import { noteAnswer } from './activity.js';
 import { spring, tracker, project, rubber } from './sheet-drag.js';
 import { diff, spot, press, chars as marked, words as wordDiff } from './learn-diff.js';
@@ -20,10 +21,11 @@ const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
 // PLAN: bump when the shape of steps changes. A place saved under an older plan, or before the chapter's content changed, is dropped.
 // a word needs its card again when it was never got right, or when the chance that it is still there has fallen under two in three
 const lost = k => { const c = state.cards[k]; return !!D.byKey[k] && (!c || !c.g || recall(c, Date.now()) < .67); };
-const ready = (node, q) => ['test', 'gate', 'char', 'chars'].includes(node.type) || node.n === 'z' ? q : teachFirst(q, lost);
+const ready = (node, q) => ['test', 'characters'].includes(node.type) ? q : teachFirst(q, lost);
 const PLAN = 5, forget = id => unstash(id);
 export const resumeId = lastLeft;
-const home = () => run?.made ? 'discover.item.' + run.made.id : 'learn';   // where leaving a lesson leads
+const homeOf = it => it.auto || 'discover.item.' + it.id;
+const home = () => run?.made ? homeOf(run.made) : 'learn';   // where leaving a lesson leads
 export { hasPlace };
 export const leave = () => { live++; stop(); closeDeck(); run = null; document.body.classList.remove('playing'); };
 const fail = () => { main.innerHTML = '<div class="play end"><h1>This lesson didn’t load</h1><p>Check your connection, then try again.</p><div class="acts"><button class="btn" onclick="location.reload()">Try again</button></div></div>'; };
@@ -42,7 +44,7 @@ export async function openMade(item, n) {
     const homes = new Set(ws.map(w => w.u)), pics = themes.flatMap(t => t.units).filter(x => homes.has(x.id)).flatMap(x => x.pics.flat()).filter(p => ws.some(w => p.s.t.includes(w.w)));
     const none = { chats: [], says: [], notes: [], chars: [], talks: [], dialogues: [] }, unit = { ...none, id: u.id, lessons: [{ words: ws.map(w => w.k) }], pics: [pics] }, ink = Object.assign({}, ...inks);
     const near = D.words.filter(w => !w.own && homes.has(w.u) && !ws.includes(w)), pool = [...near, ...shuffle(D.words.filter(w => !w.own && !homes.has(w.u))).slice(0, 60)];
-    const old = stashed(id, sig), q = old?.q || stepsFor('z', unit, D.byKey, { flow: item.flow, pool, audio: !quiet(), strokes: new Set(Object.keys(ink)), hard: HARD, easy: EASY.c, due: [], known });
+    const old = stashed(id, sig), q = old?.q || stepsFor('z', unit, D.byKey, { flow: item.flow, pool, audio: !quiet(), strokes: new Set(Object.keys(ink)), hard: HARD, easy: EASY.c, due: [], known, held });
     run = { id, i: 0, n: q.length, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0, ...old, q, unit, u, node: { n: 'z', t: item.lessons.length > 1 ? `Lesson ${n + 1}` : item.name, type: 'made' }, ink, sig, made: item, said, at: 0, no: n };   // a lesson left half way carries on where it was
     pct = 100 * run.i / run.n; shell(); draw();
   } catch (e) { console.error(e); if (mine === live) fail(); }
@@ -54,7 +56,7 @@ function finishMade(r, score, taught) {
   main.innerHTML = `<div class="play end"><p class="kick">${esc(r.made.name)}</p>${r.asked ? `<p class="fig num"><span>${score}</span><small>%</small></p>` : ''}<h1>${more ? `${esc(r.node.t)} complete` : r.made.lessons.length > 1 ? 'Course complete' : 'Lesson complete'}</h1>
     <div class="score">${met.length ? `<div><b class="num">${met.length}</b><span>New word${met.length === 1 ? '' : 's'}</span></div>` : ''}<div><b class="num">${streak()}</b><span>Day streak</span></div><div><b class="num">+10</b><span>XP</span></div></div>
     ${ks.length ? `<h3>${met.length ? 'Words you met' : 'Worth another look'}</h3><ul class="recap card">${ks.map(k => D.byKey[k]).filter(Boolean).map(recapRow).join('')}</ul>` : ''}</div>
-    <footer class="foot endf">${more ? `<a class="btn main go" href="#play.${r.made.id}.${r.no + 1}">Next${icon('right')}</a><a class="btn soft" href="#discover.item.${r.made.id}">Done</a>` : `<a class="btn main go" href="#discover.item.${r.made.id}">Done</a>`}</footer>`;
+    <footer class="foot endf">${more ? `<a class="btn main go" href="#play.${r.made.id}.${r.no + 1}">Next${icon('right')}</a><a class="btn soft" href="#${homeOf(r.made)}">Done</a>` : `<a class="btn main go" href="#${homeOf(r.made)}">Done</a>`}</footer>`;
   run = null; scrollTo(0, 0); sfxReset('right'); sfx(r.asked && score === 100 ? 'perfect' : 'done');
 }
 
@@ -196,9 +198,9 @@ function builtMine(given, s, off) {
 }
 // rest: the other options, each with its meaning, kept under one tap ("All answers")
 function judge(ok, foot, body, { retry = true, override = false, title, voice, mine, why, rest, ctx, own } = {}) {
-  const st = run.q[run.i]; let back = null; if (run.shown) { title ||= 'Here it is'; run.shown = false; }
+  const st = run.q[run.i], pw = run.pick && !ok && st.k ? D.byWord[run.pick]?.k || D.words.find(x => x.g === run.pick)?.k : null, how = { sec: (Date.now() - run.at) / 1000, flags: (run.hint ? 1 : 0) | (run.shown ? 16 : 0), pick: pw && pw !== st.k ? pw : undefined }; let back = null; run.pick = null; if (run.shown) { title ||= 'Here it is'; run.shown = false; }
   const was = st.k == null ? null : run.tally[st.k] && { ...run.tally[st.k] }, made = TIER[st.type] > 1 && !run.hint;
-  if (!st.again) { run.asked++; run.ms += Math.min(Date.now() - run.at, 12e4); mark(run.tally, st.k, ok, made, st.type); noteAnswer(st.type, ok, run.node?.type); }
+  if (!st.again) { run.asked++; run.ms += Math.min(Date.now() - run.at, 12e4); mark(run.tally, st.k, ok, made, st.type, how); noteAnswer(st.type, ok, run.node?.type); } else if (ok) regain(run.tally, st.k);
   if (ok && !st.again) run.right++;
   if (!ok) {
     if (st.k && !run.missed.includes(st.k)) run.missed.push(st.k);
@@ -318,7 +320,7 @@ function choices(el, foot, opts, answer, cb, show = esc, cls = '') {
     if (b.dataset.voice) speak(b.dataset.voice); else chime('tap');
   };
   go.onclick = () => {
-    go.onclick = null; const ok = opts[at] === answer;
+    go.onclick = null; const ok = opts[at] === answer; run.pick = ok ? null : opts[at];
     $$('[data-i]', box).forEach((x, i) => { x.disabled = true; const m = opts[i] === answer ? 'good' : i === at ? 'bad' : ''; if (m) { x.classList.add(m); x.insertAdjacentHTML('beforeend', `<i class="mark">${icon(m === 'good' ? 'yes' : 'no')}</i>`); } });
     cb(ok, opts[at]);
   };

@@ -5,6 +5,7 @@ import { speak, stop, warm } from './audio.js';
 import { chime } from './sfx.js';
 import { icon } from './icons.js';
 import { shuffle } from './exercises.js';
+import { before } from './learn-memory.js';
 import { $, $$, D, main, esc, pos, thumb, plain, say, starBtn, starred, token, line, literalBtn, loadMore, dueCards, openSheet, closeSheet, hidePop } from './core.js';
 import { openDisplay } from './display.js';
 import { go, here } from './back.js';
@@ -123,7 +124,7 @@ function grade(g, x = 0, v = 0) {
   const el = $('.fc.open:not(.gone)'); if (!deck || !el) return; const w = el.w;
   g = el.fixed || (g === 3 && el.slow ? 2 : g); if (!g) return;
   // a card forgotten earlier in this sitting is only relearned, not graded up
-  const old = state.cards[w.k]; logReview({ k: w.k, g, gap: old ? (Date.now() - old.t) / 864e5 : 0, form: deck.form || (el.fixed ? 'type' : 'card'), sec: ((el.t1 || Date.now()) - (el.t0 || Date.now())) / 1000 });
+  const old = state.cards[w.k]; logReview({ k: w.k, g, gap: old ? (Date.now() - old.t) / 864e5 : 0, form: deck.form || (el.fixed ? 'type' : 'card'), sec: ((el.t1 || Date.now()) - (el.t0 || Date.now())) / 1000, risk: before(w.k) });
   state.cards[w.k] = review(old, g); deck.n++; deck.seen.add(w.k);
   // a forgotten card goes round again; a stubborn one only once, then it waits for tomorrow
   if (g === 1) { const stuck = state.cards[w.k].l >= STUCK, back = deck.back[w.k] = (deck.back[w.k] || 0) + 1; deck.forgot.add(w.k); if (!stuck || back < 2) deck.q.push(w.k); else state.cards[w.k].due = Date.now() + 864e5; }

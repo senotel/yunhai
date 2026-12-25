@@ -10,9 +10,9 @@ const KEY = 'pomron.v1';
 // epoch: when progress was last erased; anything written before it is ignored, so an erase holds on every device
 const blank = () => ({ cards: {}, done: {}, stars: {}, days: {}, sets: {}, hints: {}, dates: {}, day1: '', log: [], epoch: 0, opt: { show: 'both', sound: 'on', speed: 1, size: 'm', count: 20, mode: 'auto', m2: 1, t: 0 } });
 export const state = blank();
-// Every review, newest last, as [word, time, grade, days since the last review, form, seconds]: what the memory figures are worked out from.
+// Every review, newest last, as [word, time, grade, days since the last review, form, seconds, predicted risk %, flags, the word picked by mistake]: what the memory figures are worked out from.
 const LOG = 20000;
-export function logReview({ k, t = Date.now(), g, gap = 0, form = '', sec = 0 }) { state.log.push([k, t, g, +(+gap).toFixed(1), form, Math.round(sec)]); if (state.log.length > LOG) state.log.splice(0, state.log.length - LOG); }
+export function logReview({ k, t = Date.now(), g, gap = 0, form = '', sec = 0, risk, flags, pick }) { const r = [k, t, g, +(+gap).toFixed(1), form, +(+sec).toFixed(1)]; if (risk != null) r.push(risk, flags | 0); if (pick) r.push(pick); state.log.push(r); if (state.log.length > LOG) state.log.splice(0, state.log.length - LOG); }
 let remote = null, timer = 0;
 const DAYKEY = /^\d{4}-\d\d-\d\d$/;
 const sent = {};
@@ -144,7 +144,7 @@ export function eraseAll() {
   state.log = [];
   state.epoch = Date.now();
   eraseExtra(state.epoch);
-  try { localStorage.removeItem('pomron.recent'); } catch { /* storage may be blocked */ }
+  try { ['pomron.recent', 'yunhai.week', 'yunhai.month'].forEach(k => localStorage.removeItem(k)); } catch { /* storage may be blocked */ }
   save();
 }
 

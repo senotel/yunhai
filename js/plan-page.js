@@ -10,6 +10,7 @@ import { chime } from './sfx.js';
 import { top } from './ui.js';
 import { $, $$, D, main, esc, seg, say, token, openSheet, closeSheet, dueCards, nextId, done } from './core.js';
 import { startDeck } from './deck.js';
+import { weekCard } from './week.js';
 import { ownCards } from './sets.js';
 import { loadLex, lexNow } from './cloud-lex.js';
 import { dates, daysTo, title, holiday, put } from './calendar.js';
@@ -105,7 +106,7 @@ const label = g => {
 const findTip = id => T && (T.tips.find(t => t.id === id) || Object.values(T.fest).flatMap(f => f.tips).find(t => t.id === id));
 
 /* ---------- the card on Learn and Me ---------- */
-export const planCard = () => D.words.length ? plans().slice(0, 3).map(oneCard).join('') + unplanned().map(askCard).join('') : '';
+export const planCard = () => D.words.length ? weekCard() + plans().slice(0, 3).map(oneCard).join('') + unplanned().map(askCard).join('') : '';
 // a date ahead that was never asked about gets a card of its own, until it is answered either way
 const unplanned = () => Object.values(state.dates).filter(e => e && e.d && !e.x && kindOf(e) && !e.plan && daysTo(e.d) > 0).sort((a, b) => a.d < b.d ? -1 : 1).slice(0, 1);
 const askCard = e => { const n = daysTo(e.d); return `<button class="card planc pask" data-ask="${e.id}"><i class="sq">${icon(kindOf(e) === 'exam' ? 'target' : kindOf(e) === 'trip' ? 'flag' : 'calendar')}</i><span class="pc"><b>${esc(title(e))}</b><small>Make a study plan</small></span><span class="pd"><b class="num">${n}</b><small>${n === 1 ? 'day' : 'days'}</small></span></button>`; };

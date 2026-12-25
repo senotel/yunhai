@@ -2,6 +2,7 @@
 // No imports from core.js: core.js reads `fades` from here.
 import * as store from './store.js';
 import { report, dueList, settled } from './srs.js';
+import { facts, risk } from './forget.js';
 const { state } = store;
 
 /* ---------- one schedule for lessons and cards ---------- */
@@ -12,18 +13,24 @@ export const warmFor = (unitId, byKey) => Object.entries(state.cards).filter(([k
 // recalled on two separate days
 export const known = k => settled(state.cards[k]);
 // One first try at a word. made: it was built, typed, written or said (not picked from choices), with no hint.
-export function mark(tally, k, ok, made, form) {
+// how: { sec, flags, pick } of that try. The form kept is that of the first miss, else of the last answer.
+export function mark(tally, k, ok, made, form, how = {}) {
   if (k == null) return;
   const t = tally[k] ||= { miss: false, made: false, n: 0 };
-  t.n++; if (!ok) t.miss = true; else if (made) t.made = true; t.form = form;
+  t.n++; const first = !ok && !t.miss; if (!ok) t.miss = true; else if (made) t.made = true;
+  if (first || !t.miss) { t.form = form; t.sec = how.sec; } t.flags = (t.flags || 0) | (how.flags || 0); if (first && how.pick) t.pick = how.pick;
 }
+// a right answer when the word came back after a miss
+export const regain = (tally, k) => { const t = k != null && tally[k]; if (t?.miss) t.after = Math.min(3, (t.after || 0) + 1); };
+// how likely the word was to be missed just before it was asked, in percent, kept with the answer so that the guess can be checked
+export const before = (k, now = Date.now()) => { const c = state.cards[k]; return c?.s > 0 ? Math.round(100 * risk(c, now, facts(state.log.filter(r => r[0] === k)))) : null; };
 // When a stop ends: one report per word it tested. Words just taught get their card here even if nothing else was asked.
 export function commit(tally, taught = [], secs = 0) {
   const now = Date.now(), out = [];
   for (const k of new Set([...taught, ...Object.keys(tally)])) {
-    const res = tally[k] || { miss: false, made: false }, old = state.cards[k], r = report(old, res, now);
+    const res = tally[k] || { miss: false, made: false }, old = state.cards[k], p = before(k, now), r = report(old, res, now);
     state.cards[k] = r.card; out.push({ k, ...r, fresh: !old });
-    store.logReview?.({ k, t: now, g: r.grade, gap: old ? Math.round((now - old.t) / 864e5 * 10) / 10 : 0, form: res.form || 'lesson', sec: secs });
+    store.logReview?.({ k, t: now, g: r.grade, gap: old ? Math.round((now - old.t) / 864e5 * 10) / 10 : 0, form: res.form || 'lesson', sec: res.sec ?? secs, risk: p, flags: (res.flags || 0) | (res.after || 0) << 6, pick: res.pick });
   }
   return out;
 }

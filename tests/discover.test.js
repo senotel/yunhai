@@ -35,3 +35,10 @@ test('every kind of teaching gives steps that can be answered, for small and lar
     }
   }
 });
+
+test('the lesson of slipping words teaches a lost word before it asks, ends every word from memory, and never asks the same word twice running', () => {
+  const units = Array.from({ length: 200 }, (_, i) => { const ks = words.slice(i * 8, i * 8 + 8).map(w => w.k); return { words: ks, pool: words.slice(0, 1600).filter(w => !ks.includes(w.k)).slice(0, 80), unit: { id: 'z-' + i, lessons: [{ words: ks }], pics: [[]], chats: [], says: [], notes: [], chars: [], talks: [], dialogues: [] } }; });
+  for (const u of units) { const ws = u.words, bad = new Set(ws.filter((_, i) => i % 2)), q = stepsFor('z', u.unit, byKey, { flow: ['again'], pool: u.pool, strokes: new Set(), due: [], known: () => false, held: k => !bad.has(k) });
+    for (const k of ws) { const mine = q.filter(s => s.k === k); assert.ok(mine.some(s => s.type === 'spell' || s.type === 'type'), k); assert.equal(mine[0].type === 'word', bad.has(k), k); }
+    for (let i = 1; i < q.length; i++) assert.ok(q[i].k !== q[i - 1].k || q[i - 1].type === 'word', `${u.unit.id} ${i} ${q[i].k}`); }
+});

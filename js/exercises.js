@@ -504,6 +504,18 @@ function plan(node, unit, byKey, ctx) {
     const ws = groups[0], some = (f, n = ws.length) => mix(ws).slice(0, n).map(f).filter(Boolean), chunks = a => { const o = []; for (let i = 0; i < a.length; i += 5) o.push(a.slice(i, i + 5)); if (o.length > 1 && o.at(-1).length < 3) o.at(-2).push(...o.pop()); return o; };
     const BLOCK = {
       words: () => ws.flatMap((w, i) => { unseen = ws.slice(i + 1); const r = [{ type: 'word', k: w.k }, meaning(w), !ctx.flow.includes('fill') && ws[i - 1] && cloze(ws[i - 1])]; unseen = []; return r; }),
+      // words that are slipping: the ones missed are shown again, a word apart, then met in a sentence, then written from memory; one that
+      // held is only asked for once. ctx.held: key => the word was right the last time
+      again: () => {
+        const ok = mix(ws.filter(w => ctx.held?.(w.k))), bad = mix(ws.filter(w => !ok.includes(w))), out = [], sent = w => second(w) || w.s, ends = [], mid = [];
+        bad.forEach((w, i) => { unseen = bad.slice(i + 1); out.push({ type: 'word', k: w.k, back: 1 }); const p = i ? bad[i - 1] : bad.length === 1 ? w : null; if (p) out.push(meaning(p)); unseen = []; }); if (bad.length > 1) out.push(meaning(bad.at(-1)));
+        bad.forEach((w, i) => { mid.push(i % 2 && ear ? listen(w) : cloze(w, sent(w)) || meaning(w));  });
+        ok.forEach((w, i) => mid.push(i % 2 && ear ? listen(w) : cloze(w, sent(w)) || meaning(w)));
+        [...ok, ...bad].forEach(w => ends.push(ctx.recall(w)));
+        const all = [...out, ...mix(mid), ...mix(ends)].filter(Boolean), clash = (i, k) => all[i]?.k === k;   // never the same word twice running
+        for (let i = out.length; i < all.length; i++) if (clash(i - 1, all[i].k)) { const j = all.findIndex((s, j) => j > i && !clash(i - 1, s.k)); if (j > 0) [all[i], all[j]] = [all[j], all[i]]; }
+        const last = [...ws].sort((a, b) => size(a.s) - size(b.s)).map(w => build(w, 2)).find(s => s && s.k !== all.at(-1)?.k); return last ? [...all, last] : all;
+      },
       pairs: () => { const r = chunks(mix(ws)).map(g => sets(pairs(g, 5, true), ...(ear ? ['sm'] : []))).filter(Boolean); return r.length ? r : some(meaning); },   // (words too alike to be told apart are asked one by one)
       listen: () => some(listen), fill: () => some(w => cloze(w)), read: () => some((w, i) => gist(w, i % 2 ? 'zh' : 'en', ws)),
       build: () => [...ws].sort((a, b) => size(a.s) - size(b.s)).map(w => build(w, 2)), type: () => some(w => type(w)), check: () => some(meaning),
