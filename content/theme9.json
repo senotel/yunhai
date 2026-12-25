@@ -12,8 +12,8 @@
       {
        "k": "企业",
        "g": "company, enterprise",
-       "s": "这 家 企业 有 两千 多 名 员工 ， 主要 生产 家具 。",
-       "e": "This company has over two thousand employees and mainly produces furniture.",
+       "s": "这 家 企业 很 大 ， 有 两千 多 名 员工 。",
+       "e": "This company is big, with over two thousand employees.",
        "x": [
         "职业",
         "技术"
@@ -44,8 +44,8 @@
       {
        "k": "开业",
        "g": "(of a business) to open for the first time",
-       "s": "新 商场 下 周六 开业 ， 头 三 天 全部 商品 打 八 折 。",
-       "e": "The new mall opens next Saturday, with 20% off everything for the first three days.",
+       "s": "新 商场 下 周六 开业 ， 头 三 天 所有 商品 都 打折 。",
+       "e": "The new mall opens next Saturday, with discounts on everything for the first three days.",
        "x": [
         "开花",
         "放学"
@@ -61,7 +61,9 @@
        "x": [
         "童年",
         "去年"
-       ]
+       ],
+       "s2": "这 家 店 近期 只 在 上午 营业 。",
+       "e2": "For the time being, this shop is only open in the mornings."
       },
       {
        "k": "近日",
@@ -259,7 +261,7 @@
       {
        "k": "至",
        "g": "to, until (formal)",
-       "s": "图书馆 周一 至 周五 开放 ， 周末 不 开门 。",
+       "s": "图书馆 周一 至 周五 开门 ， 周末 休息 。",
        "e": "The library is open Monday to Friday and closed at weekends.",
        "x": [
         "离",
@@ -794,12 +796,14 @@
       {
        "k": "原有",
        "g": "original, already existing",
-       "s": "新 图书馆 保留 了 原有 的 大门 ， 只 改 了 里面 。",
-       "e": "The new library kept the original front gate and only changed the inside.",
+       "s": "图书馆 里面 全 改 了 ， 只有 原有 的 大门 没 变 。",
+       "e": "The inside of the library was completely changed; only the original front gate stayed the same.",
        "x": [
         "未来",
         "免费"
-       ]
+       ],
+       "s2": "村子 里 修 了 新 路 ， 原有 的 老 树 都 留 了 下来 。",
+       "e2": "A new road was built in the village, but the old trees that were already there were all kept."
       },
       {
        "k": "高大",
@@ -1060,7 +1064,9 @@
        "x": [
         "导游",
         "理发"
-       ]
+       ],
+       "s2": "他 一直 在 国外 做 科研 工作 。",
+       "e2": "He has always worked in scientific research abroad."
       },
       {
        "k": "研发",
@@ -1115,8 +1121,8 @@
       {
        "k": "引进",
        "g": "to bring in, to introduce from outside",
-       "s": "医院 最近 引进 了 一 批 国外 的 先进 机器 。",
-       "e": "The hospital recently brought in a batch of advanced machines from abroad.",
+       "s": "医院 最近 从 国外 引进 了 一 批 新 机器 。",
+       "e": "The hospital recently brought in a batch of new machines from abroad.",
        "x": [
         "录取",
         "出席"
@@ -1701,7 +1707,9 @@
        "x": [
         "放松",
         "参加"
-       ]
+       ],
+       "s2": "我们 应该 把 问题 集中 起来 ， 一起 解决 。",
+       "e2": "We should bring the problems together and solve them in one go."
       }
      ],
      "grammar": {
@@ -1952,7 +1960,9 @@
        "x": [
         "开",
         "走"
-       ]
+       ],
+       "s2": "报名 到 本 周五 止 。",
+       "e2": "Registration closes this Friday."
       },
       {
        "k": "至今",
@@ -1987,20 +1997,20 @@
       {
        "k": "甲",
        "g": "first (of the series 甲乙丙丁); A",
-       "s": "甲 队 和 乙 队 都 进 了 两 个 球 ， 没有 分出 输赢 。",
-       "e": "Team A and Team B both scored two goals, so neither side won.",
+       "s": "甲 队 进 了 两 个 球 ， 赢 了 这 场 比赛 。",
+       "e": "Team A scored two goals and won the match.",
        "x": [
         "每",
         "谁"
        ],
-       "s2": "甲 班 的 学生 比 乙 班 多 。",
-       "e2": "Class A has more students than Class B."
+       "s2": "甲 班 的 学生 比 别的 班 多 。",
+       "e2": "Class A has more students than the other classes."
       },
       {
        "k": "乙",
        "g": "second (of the series 甲乙丙丁); B",
-       "s": "甲 方 付 钱 以后 ， 乙 方 应该 在 三 天 内 送 货 。",
-       "e": "After Party A pays, Party B should deliver the goods within three days.",
+       "s": "甲 付 钱 以后 ， 乙 应该 在 三 天 内 送 货 。",
+       "e": "After A pays, B should deliver the goods within three days.",
        "x": [
         "谁",
         "多"

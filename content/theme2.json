@@ -24,7 +24,7 @@
       {
        "k": "中介",
        "g": "agent, agency (e.g. letting agent)",
-       "s": "我 是 通过 中介 找到 这 套 房子 的 ， 付 了 一些 服务费 。",
+       "s": "我 是 通过 中介 找到 这个 房子 的 ， 付 了 一些 服务费 。",
        "e": "I found this flat through an agent and paid a service fee.",
        "x": [
         "季节",
@@ -361,8 +361,8 @@
       {
        "k": "台阶",
        "g": "step (of stairs)",
-       "s": "爷爷 扶 着 墙 ， 一 步 一 步 地 走 下 台阶 。",
-       "e": "Holding on to the wall, Grandpa came down the steps one at a time.",
+       "s": "爷爷 走 得 很 慢 ， 一 步 一 步 地 走 下 台阶 。",
+       "e": "Grandpa walked slowly, coming down the steps one at a time.",
        "x": [
         "天气",
         "牛奶"
@@ -501,8 +501,8 @@
         "劝",
         "猜"
        ],
-       "s2": "房东 打算 把 这 面 墙 拆 了 ， 让 空间 更 大 。",
-       "e2": "The landlord plans to knock down this wall to make more space."
+       "s2": "这个 旧 房子 太 危险 ， 下 个 月 就要 拆 了 。",
+       "e2": "This old house is too dangerous. It will be pulled down next month."
       },
       {
        "k": "柜子",
@@ -712,8 +712,8 @@
       {
        "k": "被子",
        "g": "quilt, duvet",
-       "s": "晚上 很 冷 ， 睡觉 的 时候 要 盖 好 被子 。",
-       "e": "It's cold at night, so cover yourself well with the quilt when you sleep.",
+       "s": "晚上 很 冷 ， 妈妈 又 给 我 加 了 一 条 被子 。",
+       "e": "It was cold at night, so Mum gave me another quilt.",
        "x": [
         "书架",
         "剪刀"
@@ -748,8 +748,8 @@
       {
        "k": "冻",
        "g": "to freeze, to feel very cold",
-       "s": "外面 零下 二十 度 ， 我 的 手 都 冻 红 了 。",
-       "e": "It's twenty below outside, and my hands have gone red with cold.",
+       "s": "外面 太 冷 了 ， 我 的 手 都 冻 疼 了 。",
+       "e": "It's too cold outside; my hands are so frozen they hurt.",
        "x": [
         "堆",
         "租"
@@ -1692,8 +1692,8 @@
       {
        "k": "碎",
        "g": "broken into pieces; to shatter",
-       "s": "杯子 掉 在 地上 ， 碎 成 了 好 几 块 。",
-       "e": "The cup fell on the floor and broke into several pieces.",
+       "s": "杯子 掉 在 地上 ， 全 碎 了 。",
+       "e": "The cup fell on the floor and broke to pieces.",
        "x": [
         "薄",
         "窄"
@@ -1728,8 +1728,8 @@
       {
        "k": "撞",
        "g": "to bump into, to collide with",
-       "s": "他 低头 看 手机 ， 撞 到 了 树 上 。",
-       "e": "He was looking down at his phone and walked into a tree.",
+       "s": "他 走路 的 时候 看 手机 ， 撞 到 了 树 上 。",
+       "e": "He was looking at his phone while walking and bumped into a tree.",
        "x": [
         "剪",
         "漏"
@@ -2094,8 +2094,8 @@
         "哭",
         "懂"
        ],
-       "s2": "手机 快 没 电 了 ， 他 赶快 插 上 充电 线 。",
-       "e2": "His phone was almost dead, so he quickly plugged in the charging cable."
+       "s2": "请 帮 我 把 这 张 卡 插 进 电脑 里 。",
+       "e2": "Please insert this card into the computer for me."
       }
      ],
      "grammar": {

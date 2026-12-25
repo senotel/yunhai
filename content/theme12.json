@@ -1806,8 +1806,8 @@
       {
        "k": "戏剧",
        "g": "drama, theatre (as an art form)",
-       "s": "他 在 大学 里 研究 中国 传统 戏剧 ， 自己 也 常 演出 。",
-       "e": "He studies traditional Chinese drama at university and often performs himself.",
+       "s": "他 在 大学 里 研究 中国 戏剧 ， 自己 也 常 演出 。",
+       "e": "He studies Chinese drama at university and often performs himself.",
        "x": [
         "气温",
         "脾气"
@@ -1858,8 +1858,8 @@
       {
        "k": "魅力",
        "g": "charm, appeal",
-       "s": "北京 的 胡同 很 有 魅力 ， 吸引 了 许多 外国 游客 。",
-       "e": "Beijing's hutongs have great charm and attract many foreign tourists.",
+       "s": "这 座 城市 很 有 魅力 ， 吸引 了 许多 外国 游客 。",
+       "e": "This city has great charm and attracts many foreign tourists.",
        "x": [
         "体温",
         "脾气"

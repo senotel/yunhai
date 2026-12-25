@@ -51,7 +51,9 @@
        "x": [
         "参加",
         "答应"
-       ]
+       ],
+       "s2": "我们 保留 了 以前 的 楼梯 ， 所以 没有 电梯 。",
+       "e2": "We kept the old staircase, so there is no lift."
       },
       {
        "k": "从前",
@@ -386,7 +388,9 @@
        "x": [
         "季节",
         "假期"
-       ]
+       ],
+       "s2": "那个 时代 还 没有 手机 。",
+       "e2": "There were no mobile phones in that era."
       },
       {
        "k": "广场",
@@ -1260,8 +1264,8 @@
       {
        "k": "县",
        "g": "county",
-       "s": "这 个 县 不 大 ， 只有 八 个 乡 ， 大部分 人 种 茶 。",
-       "e": "This county isn't big: it has only eight townships, and most people grow tea.",
+       "s": "这 个 县 不 大 ， 大部分 人 种 茶 。",
+       "e": "This county isn't big, and most people grow tea.",
        "x": [
         "教室",
         "房间"
@@ -1787,7 +1791,9 @@
        "x": [
         "互联网",
         "动物园"
-       ]
+       ],
+       "s2": "中华民族 有 很 长 的 历史 。",
+       "e2": "The Chinese nation has a long history."
       },
       {
        "k": "悠久",

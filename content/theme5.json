@@ -377,7 +377,9 @@
        "x": [
         "出差",
         "打折"
-       ]
+       ],
+       "s2": "这里 的 空气 真 好 ， 多 呼吸 几 口 吧 。",
+       "e2": "The air here is so good. Take a few more breaths."
       },
       {
        "k": "弱",
@@ -759,8 +761,8 @@
       {
        "k": "临时",
        "g": "at the last moment, unexpectedly; temporary",
-       "s": "李 大夫 临时 有 个 手术 ， 今天 不 能 看病 了 。",
-       "e": "An operation has come up at the last minute for Dr Li, so he can't see patients today.",
+       "s": "李 大夫 临时 有 事 ， 今天 不 能 看病 了 。",
+       "e": "Something has come up at the last minute for Dr Li, so he can't see patients today.",
        "x": [
         "互相",
         "十分"
@@ -898,7 +900,9 @@
        "x": [
         "客人",
         "礼物"
-       ]
+       ],
+       "s2": "睡 得 太 少 ， 容易 得 各种 疾病 。",
+       "e2": "If you sleep too little, it's easy to get all kinds of illnesses."
       },
       {
        "k": "医学",
@@ -1057,7 +1061,9 @@
        "x": [
         "偷",
         "欠"
-       ]
+       ],
+       "s2": "我 想 把 这些 旧 衣服 捐 出去 。",
+       "e2": "I'd like to donate these old clothes."
       },
       {
        "k": "始终",
@@ -1184,7 +1190,9 @@
        "x": [
         "帽子",
         "手表"
-       ]
+       ],
+       "s2": "后面 的 安全带 坏 了 ， 你 坐 前面 吧 。",
+       "e2": "The seat belt in the back is broken, so sit in the front."
       },
       {
        "k": "伤",

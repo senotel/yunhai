@@ -136,7 +136,7 @@ export function todays(again) {
 /* ---------- the plan's own page ---------- */
 export function planPage(rest = '') {
   const [id, sub] = rest.split('.'), e = id ? state.dates[id] : plans()[0];
-  if (!e || !live(e)) { main.innerHTML = `<div class="page subp">${top('Study plan', { back: '#me' })}<div class="blank">${icon('calendar')}<h2>No plan here</h2><a class="btn small" href="#me">Open the calendar</a></div></div>`; return; }
+  if (!e || !live(e)) { main.innerHTML = `<div class="page subp">${top('Study plan', { back: '#me' })}<div class="blank">${icon('calendar')}<h2>No plan here</h2><a class="btn main small" href="#me">Open the calendar</a></div></div>`; return; }
   const was = location.hash, still = () => location.hash === was;
   if (e.plan.day?.k !== today() && daysTo(e.d) > 0 || !T) {
     main.innerHTML = `<div class="page subp planpg">${top(title(e), { back: '#learn' })}</div>`;

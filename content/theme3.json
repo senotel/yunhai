@@ -202,8 +202,8 @@
       {
        "k": "黄瓜",
        "g": "cucumber",
-       "s": "把 黄瓜 切 成 片 ， 加 点儿 盐 ， 就是 一 道 凉菜 。",
-       "e": "Slice the cucumber, add a little salt, and you have a cold dish.",
+       "s": "天气 热 的 时候 ， 我 喜欢 吃 黄瓜 做 的 凉菜 。",
+       "e": "When it's hot, I like cold dishes made with cucumber.",
        "x": [
         "大米",
         "豆浆"
@@ -356,8 +356,8 @@
       {
        "k": "切",
        "g": "to cut, to slice",
-       "s": "请 把 这 个 西瓜 切 成 八 块 ， 每 人 一 块 。",
-       "e": "Please cut this watermelon into eight pieces, one for each person.",
+       "s": "请 帮 我 切 一下 西瓜 ， 大家 都 想 吃 。",
+       "e": "Please cut the watermelon for me. Everyone wants some.",
        "x": [
         "煮",
         "喂"
@@ -1634,7 +1634,9 @@
        "x": [
         "消化",
         "等候"
-       ]
+       ],
+       "s2": "这 张 票 只 对 学生 适用 。",
+       "e2": "This ticket is only valid for students."
       },
       {
        "k": "点赞",

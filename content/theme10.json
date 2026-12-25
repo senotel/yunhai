@@ -317,8 +317,8 @@
       {
        "k": "册",
        "g": "measure word for books; volume",
-       "s": "这 套 儿童 故事书 一共 有 十二 册 ， 女儿 全 看 完 了 。",
-       "e": "This set of children's storybooks has twelve volumes, and my daughter has read them all.",
+       "s": "这些 儿童 故事书 一共 有 十二 册 ， 女儿 全 看 完 了 。",
+       "e": "There are twelve volumes of these children's storybooks, and my daughter has read them all.",
        "x": [
         "棵",
         "岁"
@@ -327,8 +327,8 @@
       {
        "k": "补充",
        "g": "to supplement, to add, to replenish",
-       "s": "出 了 很多 汗 以后 ， 要 及时 补充 水分 。",
-       "e": "After sweating a lot, you should promptly replace the lost fluids.",
+       "s": "冰箱 里 的 牛奶 和 水果 都 没 了 ， 得 去 超市 补充 一些 。",
+       "e": "The milk and fruit in the fridge are all gone, so we need to go to the supermarket and restock.",
        "x": [
         "通知",
         "打扫"
@@ -1044,8 +1044,8 @@
       {
        "k": "分析",
        "g": "to analyse",
-       "s": "专家 仔细 分析 了 这次 事故 的 原因 。",
-       "e": "The experts carefully analysed the causes of the accident.",
+       "s": "医生 仔细 分析 了 他 生病 的 原因 。",
+       "e": "The doctor carefully analysed the causes of his illness.",
        "x": [
         "庆祝",
         "邀请"
@@ -1206,8 +1206,8 @@
       {
        "k": "键",
        "g": "key, button",
-       "s": "电脑 上 的 这个 键 坏 了 ， 怎么 按 都 没 反应 。",
-       "e": "This key on the computer is broken; however you press it, nothing happens.",
+       "s": "电脑 上 的 这个 键 坏 了 ， 怎么 按 都 没 用 。",
+       "e": "This key on the computer is broken; however you press it, it doesn't work.",
        "x": [
         "碗",
         "床"
@@ -1672,8 +1672,8 @@
       {
        "k": "深入",
        "g": "to go deep into; thorough, in-depth",
-       "s": "记者 深入 农村 ， 了解 农民 的 真实 生活 。",
-       "e": "The journalist went deep into the countryside to learn about farmers' real lives.",
+       "s": "记者 深入 农村 ， 了解 农民 的 生活 。",
+       "e": "The journalist went deep into the countryside to learn about farmers' lives.",
        "x": [
         "毕业",
         "出版"
@@ -1707,7 +1707,9 @@
        "x": [
         "左右",
         "颜色"
-       ]
+       ],
+       "s2": "他 说话 不 知 轻重 ， 常常 让 人 生气 。",
+       "e2": "He doesn't know when he's going too far, and often makes people angry."
       }
      ],
      "grammar": {

@@ -210,7 +210,9 @@
        "x": [
         "证书",
         "事故"
-       ]
+       ],
+       "s2": "爷爷 每天 早上 义务 打扫 小区 的 路 。",
+       "e2": "Grandpa sweeps the paths of our estate every morning, unpaid."
       },
       {
        "k": "宣传",

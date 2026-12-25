@@ -563,7 +563,7 @@ const STEPS = {
     const snd = $('.snd', el), live = () => el.isConnected && !foot.matches('.result') && !el.closest('.out');
     const both = async slowly => { snd.classList.add('on'); await speak(plain(c.a), slowly); if (live()) await speak(plain(c.b), slowly); snd.classList.remove('on'); };
     snd.onclick = () => both(false); $('.slow', el).onclick = () => both(true);
-    choices(el, foot, st.opts, 0, (ok, pick) => { judge(ok, foot, textMine(c.o[0]) + (ok ? full([{ s: c.a, who: 'A' }, { s: c.b, who: 'B' }]) : ''), { mine: { lab: 'You chose', html: textMine(c.o[pick]) }, why: c.why, ctx: `<p class="lab said">What was said</p>${full([{ s: c.a, who: 'A' }, { s: c.b, who: 'B' }])}` }); }, i => esc(c.o[i]), 'long'); both(false);
+    choices(el, foot, st.opts, 0, (ok, pick) => { judge(ok, foot, textMine(c.o[0]), { mine: { lab: 'You chose', html: textMine(c.o[pick]) }, why: c.why, ctx: `<p class="lab said">What was said</p>${full([{ s: c.a, who: 'A' }, { s: c.b, who: 'B' }])}` }); }, i => esc(c.o[i]), 'long'); both(false);
   },
   say(st, _, el, foot) {
     const c = run.unit.says[st.n]; st.k ||= c.w[0];
@@ -835,7 +835,7 @@ export function finish(r) {
   const still = r.deck || low || !r.node || !r.u ? '' : openQ(r.u.id, medal ? 'chapter' : 'stop', nx && !same ? nx.split('.')[0] : '', !!state.done[r.u.id + '.s'] || r.node.type === 'story');
   const nh = same && !low && nn.type === 'lesson' && r.unit?.open?.[+nn.n[1] - 1];
   main.innerHTML = `<div class="play end">${medal ? `<div class="won">${medalOf(r.u, 'xl')}</div>` : `<p class="kick">${esc(nodeTitle(r.u, r.node))} · ${esc(r.u.en)}</p>${big}`}
-    <h1${big || medal ? '' : ' class="solo"'}>${medal ? 'Chapter complete' : low ? lost ? `${lost} word${lost === 1 ? '' : 's'} to look at again` : 'Worth one more go' : r.deck ? `Card${n === 1 ? '' : 's'} reviewed` : score >= 90 ? 'Sharp work' : `${esc(r.node.t)} complete`}</h1>${medal ? `<p class="lead">You earned the ${esc(r.u.en)} medal.</p>` : low ? `<p class="lead lowl"><small class="num">${r.right} of ${r.asked} right first time</small></p>` : ''}
+    <h1${big || medal ? '' : ' class="solo"'}>${medal ? 'Chapter complete' : low ? lost ? `${lost} word${lost === 1 ? '' : 's'} to look at again` : 'Worth one more go' : r.deck ? `Card${n === 1 ? '' : 's'} reviewed` : score >= 90 ? 'Sharp work' : `${esc(r.node.t)} complete`}</h1>${medal ? `<p class="lead">${esc(r.u.en)}</p>` : low ? `<p class="lead lowl"><small class="num">${r.right} of ${r.asked} right first time</small></p>` : ''}
     <div class="score">${stats.join('')}</div>${nh ? `<a class="card nexth" href="#${nx}">${photo(r.unit.pics[nh.pic[0]][nh.pic[1]].pic)}<b>${esc(nh.q)}</b></a>` : ''}${still && (medal || r.node.type === 'story') ? `<div class="hookb"><small>${medal ? 'Next chapter' : 'Still open'}</small><p>${esc(still)}</p></div>` : ''}${quicker >= 5 ? `<p class="pace num">${icon('bolt')}Second time through: ${quicker}% quicker</p>` : ''}
     ${rest ? `<div class="rest"><i class="sq">${icon('clock')}</i><div><b>A good place to stop for today</b><p>Words settle while you sleep, so four stops a day is plenty. The next one stays open whenever you want it.</p>${due ? `<a class="lit" href="#cards">Review ${due} due card${due === 1 ? '' : 's'} instead${icon('right')}</a>` : ''}</div></div>` : ''}
     ${ks.length ? `<h3>${taught.length ? 'Words you met' : 'Worth another look'}</h3><ul class="recap card">${ks.map(k => D.byKey[k]).filter(Boolean).map(recapRow).join('')}</ul>` : ''}</div>

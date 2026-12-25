@@ -72,7 +72,7 @@ export function words() {
     let html = '';
     if (!raw && !f) { const r = recent(); html += `<div class="starts"><span>${r.length ? 'Recent' : 'Try'}</span>${r.length ? r.map(k => `<button data-k="${esc(k)}" lang="zh-CN">${esc(D.byKey[k].w)}</button>`).join('') : TRY.map(t => `<button data-q="${esc(t)}">${esc(t)}</button>`).join('')}</div>`; }
     if (shown.length) html += `<p class="tot num">${raw ? `${n} match${one ? '' : 'es'}` : `${n} ${{ met: 'met', new: 'to meet', star: 'starred' }[f] || (one ? 'word' : 'words')}`}</p><ul class="nodes wl">${shown.slice(0, lim).map(x => row(x, raw, q)).join('')}</ul>`;
-    else if (!raw) { const [e, t, p] = BLANK[f]; html += `<div class="blank">${icon(e)}<h2>${t}</h2><p>${p}</p>${f === 'met' ? '<a class="btn small" href="#learn">Go to lessons</a>' : ''}</div>`; }
+    else if (!raw) { const [e, t, p] = BLANK[f]; html += `<div class="blank">${icon(e)}<h2>${t}</h2><p>${p}</p>${f === 'met' ? '<a class="btn main small" href="#learn">Go to lessons</a>' : ''}</div>`; }
     else {
       const close = all.length ? [] : near(raw, q);
       html += `<div class="blank"><h2>No ${f ? FILTERS.find(x => x[0] === f)[1].toLowerCase() + ' ' : ''}match for “${esc(find.value.trim())}”</h2><p>${all.length ? '' : 'Search by character, by pinyin without tones, or by an English meaning.'}</p>${all.length ? `<button class="btn small wider">Show ${all.length.toLocaleString()} in all words</button>` : ''}</div>`;

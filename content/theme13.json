@@ -98,8 +98,8 @@
       {
        "k": "高度",
        "g": "height, altitude",
-       "s": "飞机 已经 上升 到 了 一万 米 的 高度 。",
-       "e": "The plane has already climbed to an altitude of ten thousand metres.",
+       "s": "飞机 已经 飞 到 了 一万 米 的 高度 。",
+       "e": "The plane has already reached an altitude of ten thousand metres.",
        "x": [
         "年龄",
         "温度"
@@ -393,8 +393,8 @@
       {
        "k": "虫子",
        "g": "bug, worm",
-       "s": "这个 苹果 被 虫子 咬 了 一 个 小 洞 。",
-       "e": "A bug has eaten a little hole in this apple.",
+       "s": "这个 苹果 里 有 虫子 ， 别 吃 了 。",
+       "e": "There's a worm in this apple. Don't eat it.",
        "x": [
         "老虎",
         "筷子"
@@ -834,7 +834,9 @@
        "x": [
         "教育",
         "比赛"
-       ]
+       ],
+       "s2": "预报 说 明天 下午 有 大雨 。",
+       "e2": "The forecast says there'll be heavy rain tomorrow afternoon."
       },
       {
        "k": "降水",
@@ -1047,7 +1049,9 @@
        "x": [
         "防止",
         "欣赏"
-       ]
+       ],
+       "s2": "昨晚 停电 ， 导致 冰箱 停 了 几 个 小时 。",
+       "e2": "A power cut last night left the fridge off for several hours."
       },
       {
        "k": "造成",
@@ -2194,8 +2198,8 @@
       {
        "k": "厚度",
        "g": "thickness",
-       "s": "这 本 词典 的 厚度 有 八 厘米 ， 放 不 进 书包 。",
-       "e": "This dictionary is eight centimetres thick and won't fit in my schoolbag.",
+       "s": "这 本 词典 的 厚度 太 大 ， 放 不 进 书包 。",
+       "e": "This dictionary is too thick to fit in the schoolbag.",
        "x": [
         "温度",
         "速度"

@@ -426,8 +426,8 @@
       {
        "k": "数",
        "g": "to count",
-       "s": "老板 把 盒子 里 的 钱 数 了 两 遍 。",
-       "e": "The owner counted the money in the box twice.",
+       "s": "他 把 盒子 里 的 钱 数 了 两 遍 。",
+       "e": "He counted the money in the box twice.",
        "x": [
         "听",
         "哭"
@@ -644,8 +644,8 @@
       {
        "k": "如同",
        "g": "to be like, be as if",
-       "s": "她 对 我 特别 好 ， 如同 我 的 亲 姐姐 。",
-       "e": "She is so good to me; she is like my own elder sister.",
+       "s": "她 对 我 特别 好 ， 如同 我 的 姐姐 。",
+       "e": "She is so good to me; she is like an elder sister.",
        "x": [
         "关于",
         "来自"
@@ -654,7 +654,7 @@
       {
        "k": "无限",
        "g": "infinite, limitless",
-       "s": "年轻人 的 未来 有 无限 的 可能 。",
+       "s": "年轻人 的 将来 有 无限 的 可能 。",
        "e": "Young people's futures hold limitless possibilities.",
        "x": [
         "准时",
@@ -928,7 +928,9 @@
        "x": [
         "饱",
         "咸"
-       ]
+       ],
+       "s2": "我 想 买 一 条 黑 的 裤子 。",
+       "e2": "I want to buy a pair of black trousers."
       },
       {
        "k": "红",
@@ -1084,7 +1086,9 @@
        "x": [
         "灯",
         "税"
-       ]
+       ],
+       "s2": "我们 团 一共 有 二十 个 人 。",
+       "e2": "There are twenty people in our group altogether."
       },
       {
        "k": "商家",

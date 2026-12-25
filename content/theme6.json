@@ -754,7 +754,7 @@
       {
        "k": "驾驶",
        "g": "to drive, to operate (a vehicle)",
-       "s": "喝 了 酒 ， 绝对 不 能 驾驶 汽车 。",
+       "s": "喝 了 酒 以后 ， 千万 不 能 驾驶 汽车 。",
        "e": "You must never drive a car after drinking.",
        "x": [
         "演唱",
@@ -1568,8 +1568,8 @@
       {
        "k": "超出",
        "g": "to exceed, to go beyond",
-       "s": "箱子 的 重量 超出 了 规定 ， 得 多 付 钱 。",
-       "e": "The weight of the case exceeds the limit, so you have to pay extra.",
+       "s": "你 的 箱子 太 重 ， 超出 了 规定 ， 得 多 付 钱 。",
+       "e": "Your case is too heavy and exceeds the limit, so you have to pay extra.",
        "x": [
         "符合",
         "尊重"

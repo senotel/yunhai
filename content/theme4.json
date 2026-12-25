@@ -1071,12 +1071,14 @@
       {
        "k": "命1",
        "g": "life",
-       "s": "医生 及时 赶 到 ， 才 救 了 他 一 命 。",
-       "e": "The doctor got there in time and saved his life.",
+       "s": "是 那 位 医生 给 了 他 第二 条 命 。",
+       "e": "It was that doctor who gave him a second life.",
        "x": [
         "泪",
         "眼"
-       ]
+       ],
+       "s2": "小狗 的 命 也 是 命 ， 不 能 不 管 它 。",
+       "e2": "A dog's life is a life too. We can't just ignore it."
       },
       {
        "k": "偶然",

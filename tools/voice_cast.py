@@ -1,6 +1,7 @@
 """Record the course's sentences in the twelve chosen voices (tools/cast.py says who speaks what).
 
   python3 tools/voice_cast.py CLIPS AUDITION clone|custom UNIT...      e.g. t1u1 t1u2. Safe to stop and restart.
+  LINES=file python3 tools/voice_cast.py ... UNIT...                   only the sentences in the file, one a line
 
 AUDITION holds m/ (the models), ref/dNN.wav (each designed voice saying text.json's reftext) and text.json. A voice is always made from
 that one reference, so it stays the same person. Every take is listened to; one with a missing, added or wrong syllable is said again.
@@ -24,8 +25,9 @@ log = f'{out}/cast.jsonl'; had = {}
 if os.path.exists(log):
     for l in open(log): r = json.loads(l); had[r[0]] = r
 plan, jobs = voice.plan(), []
+only = set(open(os.environ['LINES']).read().split('\n')) if 'LINES' in os.environ else None          # a file of sentences: just these
 for _, u, k, t, _ in voice.lines():
-    if k in (0, 't') or u.split('_')[0] not in units or not voice.HAN.search(t) or t not in plan: continue
+    if k in (0, 't') or u.split('_')[0] not in units or not voice.HAN.search(t) or t not in plan or only and t not in only: continue
     v = plan[t][1]; f = 'q_' + voice.name(t)[:-3] + 'flac'
     if v in voice.PACE or (v[0] == 'd') != (kind == 'clone'): continue
     if os.path.exists(f'{out}/{f}') and had.get(f, [0, 0, v])[2] == v: continue
