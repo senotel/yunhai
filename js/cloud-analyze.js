@@ -54,6 +54,18 @@ function reading(ts, i) {
     default: return t.p;
   }
 }
+// 一 and 不 are written the way they are said beside the next word: yí and bú before a fourth tone, yì before the others.
+// 一 keeps yī in numbers, dates and at the end; between two of the same (看一看, 去不去) both are light. tools/spoken.py does the same to the course.
+const TONE = { '\u0304': 1, '\u0301': 2, '\u030c': 3, '\u0300': 4 };
+const toneAt = p => { const m = /^[a-zü\u0308]*?([\u0300\u0301\u0304\u030c])?(?=[^aeiouü\u0308\u0300\u0301\u0304\u030c]|$)/i.exec(String(p).normalize('NFD').toLowerCase().replace(/^[bpmfdtnlgkhjqxzcsryw]*/, '')); return m?.[1] ? TONE[m[1]] : 5; };
+function said(ts) {
+  for (let i = ts.length - 1; i >= 0; i--) {
+    const w = ts[i].w; if (w !== '一' && w !== '不') continue;
+    const a = ts[i - 1]?.w || '', b = ts[i + 1], next = b && HAN.test(b.w) && b.p ? toneAt(b.p) : 0, twin = a.length === 1 && b && b.w[0] === a && HAN.test(a);
+    if (w === '不') ts[i].p = twin ? 'bu' : next === 4 && b.w !== '不' ? 'bú' : 'bù';
+    else ts[i].p = !next || /[第零〇一二三四五六七八九十]$/.test(a) || b.kind === 'num' || /^([月号楼零〇一二三四五六七八九十]|等奖|流)/.test(b.w) ? 'yī' : twin ? 'yi' : next === 4 || next === 5 ? 'yí' : 'yì';
+  }
+}
 export function segment(text, lex) {
   const out = [];
   for (const part of String(text || '').match(/[\u3400-\u9fff〇]+|[A-Za-z0-9][A-Za-z0-9.%-]*|\s+|[^\s]/g) || []) {
@@ -68,6 +80,7 @@ export function segment(text, lex) {
   // 一个人 is 一 + 个 + 人: after a number, 个人 is a measure word and a noun
   for (let i = out.length - 1; i > 0; i--) if (out[i].w === '个人' && (NUM.test(out[i - 1].w) || out[i - 1].kind === 'num' || /^[这那哪每]$/.test(out[i - 1].w))) out.splice(i, 1, tok('个', lex), tok('人', lex));
   out.forEach((t, i) => { if (t.kind === 'word' && t.w.length === 1) t.p = reading(out, i); });
+  said(out);
   return out;
 }
 

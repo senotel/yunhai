@@ -1,0 +1,27 @@
+// The pinyin above a sentence says what is heard: one spelling per word, 一 and 不 as spoken, light 过, the right reading of 脏, 教, 切…
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { spawnSync } from 'node:child_process';
+import { parseLex } from '../js/cloud-lex.js';
+import { segment } from '../js/cloud-analyze.js';
+const read = f => readFileSync(new URL('../' + f, import.meta.url), 'utf8');
+
+test('the finishing step has nothing left to change in the published data', t => {
+  const r = spawnSync('python3', [new URL('../tools/spoken.py', import.meta.url).pathname, 'check'], { encoding: 'utf8' });
+  if (r.error) return t.skip('no python here');
+  assert.match(r.stdout, /^0 readings changed/, r.stdout.slice(0, 600));
+});
+test('readings that were once wrong stay right', () => {
+  const all = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16].flatMap(n => ['data/theme', 'data/more', 'data/lib/'].map(d => JSON.parse(read(`${d}${n}.json`)))), seen = {};
+  const walk = n => { if (Array.isArray(n)) { if (Array.isArray(n[0]) && Array.isArray(n[1]) && n[0].length === n[1].length) note(n[0], n[1]); n.forEach(walk); } else if (n && typeof n === 'object') { if (Array.isArray(n.t) && Array.isArray(n.p)) note(n.t, n.p); Object.values(n).forEach(walk); } };
+  const note = (t, p) => t.forEach((w, i) => { if (typeof w === 'string' && typeof p[i] === 'string' && p[i]) (seen[w] ||= new Set()).add(p[i].toLowerCase()); });
+  all.forEach(walk);
+  assert.deepEqual([...seen['谁']], ['shéi']); assert.deepEqual([...seen['脏']], ['zāng']); assert.deepEqual([...seen['熊猫']], ['xióngmāo']);
+  assert.ok(!seen['都'].has('dū')); assert.ok(!seen['不会'].has('bùhuì')); assert.ok(!seen['一下'].has('yīxià'));
+});
+test('a line the learner types is read the same way', () => {
+  const lex = parseLex(read('data/cloud-lex.txt')), p = s => segment(s, lex).map(t => t.p).filter(Boolean).join(' ');
+  for (const [s, want] of [['不对', 'búduì'], ['他不去', 'tā bú qù'], ['我不吃', 'wǒ bù chī'], ['一张票', 'yì zhāng piào'], ['一次', 'yí cì'], ['一个', 'yíge'], ['九月一号', 'jiǔyuè yīhào'], ['看一看', 'kàn yi kàn']])
+    assert.equal(p(s).replace(/ /g, '').replace('yígè', 'yíge'), want.replace(/ /g, ''), s);
+});

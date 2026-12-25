@@ -212,3 +212,8 @@ nav#tabs .ic{width:24px;height:24px;transition:transform var(--d-slow) var(--spr
 .btn.main:disabled{background:light-dark(#ffffff80,#ffffff0d);color:var(--muted);box-shadow:inset 0 0 0 1.5px light-dark(#11121433,#ffffff33);opacity:1}
 .btn.main,.btn.good,.btn.bad{transition:transform var(--d-fast) var(--ease),box-shadow var(--d-base) var(--ease),background var(--d-base),color var(--d-base)}
 .btn:not(.main,.good,.bad){background:light-dark(#fff,#34343a);--ring:0 0 0 1px light-dark(#1112142e,#ffffff3d)}.btn:not(.main,.good,.bad,.del,:disabled){color:var(--ink)}
+
+/* Whatever can be pressed and has no press of its own above gives a little and springs back. Checked for every page by tests of the page itself. */
+.dheart,.hm,.dcred,.chead,.tcards,.starts a,.seg button,.costages a,.dayslip,nav#tabs a .ic{transition:scale var(--d-base) var(--spring-soft),color var(--d-base)}
+:is(.dheart,.hm,.starts a,.seg button):is(:active,.dn){scale:.92;transition-duration:var(--d-press)}:is(.dcred,.chead,.tcards,.dayslip,.costages a):is(:active,.dn){scale:.975;transition-duration:var(--d-press)}
+nav#tabs a:is(:active,.dn) .ic{scale:.86;transition-duration:var(--d-press)}

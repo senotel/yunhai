@@ -401,7 +401,7 @@
 时	shí	2	名、量	when, at the time of	62
 星期一	xīngqīyī	2	名	Monday	95
 星期三	xīngqīsān	2	名	Wednesday	95
-星期二	xīngqīèr	2	名	Tuesday	95
+星期二	xīngqī’èr	2	名	Tuesday	95
 星期五	xīngqīwǔ	2	名	Friday	95
 星期六	xīngqīliù	2	名	Saturday	95
 星期四	xīngqīsì	2	名	Thursday	95
@@ -5349,7 +5349,7 @@
 齐全	qíquán	6	形	complete; comprehensive	105
 一丝不苟	yìsībùgǒu	7		not one thread loose ; strictly according to the rules	131
 一举	yìjǔ	7	名、副	a move; an action; in one move	110
-一举一动	yìjǔyídòng	7		every movement; each and every move	125
+一举一动	yījǔyīdòng	7		every movement; each and every move	125
 一举两得	yìjǔliǎngdé	7		lit. one action, two gains; fig. two birds with one stone	136
 一事无成	yíshìwúchéng	7		to have achieved nothing; to be a total failure; to get nowhere	137
 一体	yìtǐ	7	名	an integral whole; all concerned; everybody	104
@@ -6462,7 +6462,7 @@
 叫板	jiàobǎn	7	动	to signal the musicians (in Chinese opera, by prolonging a spoke	137
 召集	zhàojí	7	动	to convene; to call together	95
 叮嘱	dīngzhǔ	7	动	to warn repeatedly; to urge; to exhort again and again	117
-可不是	kěbúshi	7	副	exactly!; indeed; that's for sure	106
+可不是	kěbushi	7	副	exactly!; indeed; that's for sure	106
 可乘之机	kěchéngzhījī	7		an opportunity that someone (usually a villain or adversary) can	129
 可恶	kěwù	7	形	repulsive; vile; hateful	121
 可悲	kěbēi	7	形	lamentable	128
@@ -8118,7 +8118,7 @@
 敬而远之	jìng’éryuǎnzhī	7		to show respect from a distance	139
 敬请	jìngqǐng	7	动	please (do sth) (deferential form)	129
 敬重	jìngzhòng	7	动	to respect deeply; to revere; to esteem	116
-数一数二	shǔyīshǔ’èr	7		reckoned to be best or second best; one of the very best	134
+数一数二	shǔyī-shǔ’èr	7		reckoned to be best or second best; one of the very best	134
 数据库	shùjùkù	7	名	(computing) database	113
 数码	shùmǎ	7	形	number; numerals; figures	111
 数额	shù’é	7	名	amount; sum of money; fixed number	110
@@ -10993,7 +10993,7 @@
 䶮	yǎn	8		high and bright	167
 一下子	yíxiàzi	8		all at once	100
 一世	yíshì	8		generation; period of 30 years; one's whole lifetime	111
-一个	yīge	8		a; an; one; the whole (afternoon, summer vacation etc)	59
+一个	yíge	8		a; an; one; the whole (afternoon, summer vacation etc)	59
 一个个	yígègè	8		a number of; each and every one; one by one; one after another	101
 一二	yī’èr	8		one or two; a few; a little; just a bit	109
 一会	yíhuì	8		a moment; a while; in a moment	97
@@ -11134,7 +11134,7 @@
 上阵	shàngzhèn	8		to go into battle	122
 上风	shàngfēng	8		on the up; currently winning; rising (in popularity etc)	120
 上马	shàngmǎ	8		to get on a horse; to mount	108
-下一代	xiàyīdài	8		the next generation	117
+下一代	xiàyídài	8		the next generation	117
 下丘脑	xiàqiūnǎo	8		hypothalamus (anatomy)	123
 下乡	xiàxiāng	8		to go to the countryside	117
 下人	xiàrén	8		servant; children; grandchildren	126
@@ -11173,91 +11173,91 @@
 不为过	bùwéiguò	8		not an exaggeration; not excessive; not wide of the mark	123
 不久前	bùjiǔqián	8		not long ago	114
 不了	bùle	8		no thanks (used to politely but informally decline)	92
-不二	bù’èr	8		the only (choice, way etc); undivided (loyalty)	124
+不二	bú’èr	8		the only (choice, way etc); undivided (loyalty)	124
 不仅仅	bùjǐnjǐn	8		not only; not just	107
 不仅如此	bùjǐnrúcǐ	8		not only that, but ...	112
 不休	bùxiū	8		endlessly; ceaselessly	119
-不会	bùhuì	8		will not	79
-不住	bùzhù	8		(verb complement) unable to firmly or securely (grasp, recall et	102
+不会	búhuì	8		will not	79
+不住	búzhù	8		(verb complement) unable to firmly or securely (grasp, recall et	102
 不俗	bùsú	8		impressive; out of the ordinary	124
-不做声	bùzuòshēng	8		keep silent; not say a word	125
+不做声	búzuòshēng	8		keep silent; not say a word	125
 不停	bùtíng	8		without stopping	102
 不公	bùgōng	8		unjust; unfair	124
-不再	bùzài	8		no more; no longer	90
+不再	búzài	8		no more; no longer	90
 不凡	bùfán	8		extraordinary; remarkable; exceptional	119
-不到	bùdào	8		not to arrive; not reaching; insufficient	85
-不动声色	bùdòngshēngsè	8		not a word or movement ; remaining calm and collected	117
+不到	búdào	8		not to arrive; not reaching; insufficient	85
+不动声色	búdòngshēngsè	8		not a word or movement ; remaining calm and collected	117
 不单	bùdān	8		not the only; not merely; not simply	124
-不变	bùbiàn	8		constant; unvarying; (math.) invariant	101
-不变资本	bùbiànzīběn	8		constant capital	111
+不变	búbiàn	8		constant; unvarying; (math.) invariant	101
+不变资本	búbiànzīběn	8		constant capital	111
 不可	bùkě	8		must, simply have to (非 … 不可)	86
-不可一世	bùkěyīshì	8		to consider oneself unexcelled in the world	121
+不可一世	bùkěyíshì	8		to consider oneself unexcelled in the world	121
 不可避免	bùkěbìmiǎn	8		inevitable; unavoidable	113
 不合	bùhé	8		to not conform to; to be unsuited to; to be out of keeping with	115
 不合理	bùhélǐ	8		unreasonable	116
-不善	bùshàn	8		bad; ill; not good at	118
-不在	bùzài	8		not to be present; to be out; (euphemism) to pass away	96
-不在乎	bùzàihu	8		not to care	116
-不在话下	bùzàihuàxià	8		to be nothing difficult; to be a cinch	120
+不善	búshàn	8		bad; ill; not good at	118
+不在	búzài	8		not to be present; to be out; (euphemism) to pass away	96
+不在乎	búzàihu	8		not to care	116
+不在话下	búzàihuàxià	8		to be nothing difficult; to be a cinch	120
 不均	bùjūn	8		uneven; distributed unevenly	122
 不堪设想	bùkānshèxiǎng	8		too horrible to contemplate; unthinkable; inconceivable	126
-不大	bùdà	8		not big	111
+不大	búdà	8		not big	111
 不失	bùshī	8		still possesses	119
 不失为	bùshīwéi	8		can be regarded as; qualifies as (something positive)	122
 不好	bùhǎo	8		not good, bad	93
 不妥	bùtuǒ	8		not proper; inappropriate	116
-不孝	bùxiào	8		unfilial	125
-不对	bùduì	8		incorrect; wrong; amiss	112
+不孝	búxiào	8		unfilial	125
+不对	búduì	8		incorrect; wrong; amiss	112
 不少	bùshǎo	8		quite a lot, many	87
-不尽	bùjìn	8		not completely; endlessly	109
+不尽	bújìn	8		not completely; endlessly	109
 不屈	bùqū	8		unyielding; unbending	114
-不必要	bùbìyào	8		needless; unnecessary	116
+不必要	búbìyào	8		needless; unnecessary	116
 不忍	bùrěn	8		cannot bear to	113
-不快	bùkuài	8		unhappy; in low spirits; (of a knife) not sharp	116
+不快	búkuài	8		unhappy; in low spirits; (of a knife) not sharp	116
 不怎么	bùzěnme	8		not very; not particularly	122
-不怕	bùpà	8		fearless; not worried (by setbacks or difficulties); even if	104
+不怕	búpà	8		fearless; not worried (by setbacks or difficulties); even if	104
 不息	bùxī	8		continually; without a break; ceaselessly	125
-不悦	bùyuè	8		displeased; annoyed	125
+不悦	búyuè	8		displeased; annoyed	125
 不想	bùxiǎng	8		unexpectedly; to one's surprise	94
-不意	bùyì	8		unexpectedly; unawareness; unpreparedness	125
+不意	búyì	8		unexpectedly; unawareness; unpreparedness	125
 不慌不忙	bùhuāngbùmáng	8		calm; unhurried; composed	125
 不无	bùwú	8		not without	122
 不明	bùmíng	8		not clear; unknown; to fail to understand	111
-不易	bùyì	8		not easy to do sth; difficult; unchanging	104
-不是	bùshì	8		not to be, is not	70
+不易	búyì	8		not easy to do sth; difficult; unchanging	104
+不是	búshì	8		not to be, is not	70
 不期	bùqī	8		unexpectedly; to one's surprise	117
 不朽	bùxiǔ	8		to last forever; eternal; enduring	120
-不济	bùjì	8		no good; of no use	123
+不济	bújì	8		no good; of no use	123
 不消	bùxiāo	8		to not need; needless (to say)	125
 不灵	bùlíng	8		not work; be ineffective	125
 不理	bùlǐ	8		to refuse to acknowledge; to pay no attention to	112
 不甘	bùgān	8		unreconciled to; not resigned to; unwilling	118
 不由	bùyóu	8		can't help (doing sth)	112
-不畏	bùwèi	8		unafraid; to defy	120
+不畏	búwèi	8		unafraid; to defy	120
 不相干	bùxiānggān	8		to be irrelevant; to have nothing to do with	123
 不知	bùzhī	8		not to know; unaware; unknowingly	82
 不知去向	bùzhīqùxiàng	8		whereabouts unknown; gone missing	121
 不祥	bùxiáng	8		ominous; inauspicious	121
 不等	bùděng	8		unequal; varied	108
 不管怎样	bùguǎnzěnyàng	8		in any case; no matter what	121
-不育	bùyù	8		to be infertile; to have no offspring	126
-不胜	bùshèng	8		cannot bear or stand; be unequal to; very	116
+不育	búyù	8		to be infertile; to have no offspring	126
+不胜	búshèng	8		cannot bear or stand; be unequal to; very	116
 不能	bùnéng	8		cannot	73
 不能不	bùnéngbù	8		have to; cannot but	105
-不致	bùzhì	8		not in such a way as to; not likely to	110
-不要脸	bùyàoliǎn	8		to have no sense of shame; shameless	123
+不致	búzhì	8		not in such a way as to; not likely to	110
+不要脸	búyàoliǎn	8		to have no sense of shame; shameless	123
 不规则	bùguīzé	8		irregular	119
 不觉	bùjué	8		unconsciously	106
-不计	bùjì	8		to disregard; to take no account of	122
-不计其数	bùjìqíshù	8		lit. their number cannot be counted ; fig. countless	121
+不计	bújì	8		to disregard; to take no account of	122
+不计其数	bújìqíshù	8		lit. their number cannot be counted ; fig. countless	121
 不该	bùgāi	8		should not; to owe nothing	102
 不详	bùxiáng	8		not in detail; not quite clear	121
 不语	bùyǔ	8		not to speak	110
-不负	bùfù	8		to live up to	117
+不负	búfù	8		to live up to	117
 不通	bùtōng	8		to be obstructed; to be blocked up; to be impassable	115
-不问	bùwèn	8		to pay no attention to; to disregard; to ignore	121
-不顺	bùshùn	8		unfavorable; adverse	124
-不顾一切	bùgùyīqiè	8		to disregard all negative considerations	123
+不问	búwèn	8		to pay no attention to; to disregard; to ignore	121
+不顺	búshùn	8		unfavorable; adverse	124
+不顾一切	búgùyíqiè	8		to disregard all negative considerations	123
 与会	yùhuì	8		to participate in a meeting	109
 与此同时	yǔcǐtóngshí	8		at the same time; meanwhile	100
 丏	miǎn	8		hidden from view; barrier to ward off arrows	167
@@ -12705,7 +12705,7 @@
 出使	chūshǐ	8		to go abroad as ambassador; to be sent on a diplomatic mission	118
 出入境	chūrùjìng	8		to leave or enter a country	123
 出兵	chūbīng	8		to send troops	111
-出其不意	chūqíbùyì	8		to do sth when least expected ; to catch sb off guard	120
+出其不意	chūqíbúyì	8		to do sth when least expected ; to catch sb off guard	120
 出击	chūjī	8		to sally; to attack	112
 出品	chūpǐn	8		to produce an item; output; items that are produced	121
 出外	chūwài	8		to go out; to leave for another place	122
@@ -12883,7 +12883,7 @@
 剅	lóu	8		an opening at the bottom of a dike for letting water in or out	102
 剋	kēi	8		to scold; to beat	155
 剌	là	8		perverse; unreasonable; absurd	109
-前一天	qiányītiān	8		the day before (an event)	114
+前一天	qiányìtiān	8		the day before (an event)	114
 前不久	qiánbùjiǔ	8		not long ago; not long before	118
 前人	qiánrén	8		predecessor; forebears; the person facing you	115
 前仆后继	qiánpūhòujì	8		one falls, the next follows	126
@@ -13482,7 +13482,7 @@
 古罗马	gǔLuómǎ	8		ancient Rome	121
 古诗	gǔshī	8		classical poem	121
 古都	gǔdū	8		ancient capital	113
-另一方面	lìngyīfāngmiàn	8		on the other hand	97
+另一方面	lìngyìfāngmiàn	8		on the other hand	97
 另行	lìngxíng	8		(to do sth) separately; as a separate action	117
 叨	dāo	8		garrulous	124
 叩	kòu	8		to knock; to kowtow	107
@@ -16368,7 +16368,7 @@
 徒手	túshǒu	8		with bare hands; unarmed; fighting hand-to-hand	125
 従	cóng	8		old variant of 从	171
 徕	lái	8		used in 招徕	151
-得不到	débùdào	8		cannot get; cannot obtain	118
+得不到	débudào	8		cannot get; cannot obtain	118
 得出	déchū	8		to reach (a conclusion)	106
 得名	démíng	8		to get one's name; named (after sth)	98
 得来	délái	8		to come by; to obtain through some means	115
@@ -17203,7 +17203,7 @@
 指路	zhǐlù	8		to give directions	121
 指针	zhǐzhēn	8		pointer on a gauge; clock hand; cursor	123
 挈	qiè	8		to raise; to lift; to take along (e.g. one's family)	138
-按捺不住	ànnàbuzhù	8		to be unable to hold back	122
+按捺不住	ànnàbúzhù	8		to be unable to hold back	122
 挌	gé	8		fight	154
 挍	jiào	8		compare; criticize	167
 挐	ná	8		to apprehend; to take	167
@@ -17328,7 +17328,7 @@
 接管	jiēguǎn	8		to take over; to assume control	115
 接踵而来	jiēzhǒng’érlái	8		to come one after the other	124
 接过	jiēguò	8		to take (sth proffered)	103
-接连不断	jiēliánbùduàn	8		in unbroken succession; continuous	119
+接连不断	jiēliánbúduàn	8		in unbroken succession; continuous	119
 接通	jiētōng	8		to connect; to put through	124
 控	kòng	8		to control; to accuse; to charge	108
 控股	kònggǔ	8		to own a controlling number of shares in a company	111
@@ -17917,7 +17917,7 @@
 旱	hàn	8		drought	112
 旴	xū	8		dawn	167
 旵	chǎn	8		(of sunlight) to beam down; to illuminate	167
-时不时	shíbùshí	8		from time to time	122
+时不时	shíbushí	8		from time to time	122
 时任	shírèn	8		then (as in "the then chairman")	117
 时分	shífēn	8		time; period during the day	106
 时政	shízhèng	8		current politics; political situation of the time	125
@@ -19080,7 +19080,7 @@
 毒蛇	dúshé	8		viper	114
 毒辣	dúlà	8		cruel; sinister; vicious	124
 毓	yù	8		to produce; to foster; to nurture	128
-比不上	bǐbùshàng	8		can't compare with	115
+比不上	bǐbushàng	8		can't compare with	115
 比作	bǐzuò	8		to liken to; to compare to	114
 比划	bǐhua	8		to gesture; to gesticulate	122
 比如说	bǐrúshuō	8		for example	110
@@ -20462,7 +20462,7 @@
 独尊	dúzūn	8		to revere as sole orthodoxy	126
 独居石	dújūshí	8		monazite	115
 独有	dúyǒu	8		to own exclusively; unique to; specific; there is only	117
-独树一帜	dúshùyīzhì	8		lit. to fly one's banner on a solitary tree	119
+独树一帜	dúshùyízhì	8		lit. to fly one's banner on a solitary tree	119
 独立自主	dúlìzìzhǔ	8		independent and autonomous ; self-determination	114
 独裁	dúcái	8		dictatorship	114
 独裁者	dúcáizhě	8		dictator; autocrat	124
@@ -21415,7 +21415,7 @@
 瞠	chēng	8		stare at sth beyond reach	144
 瞢	méng	8		eyesight obscured; to feel ashamed	167
 瞥	piē	8		to shoot a glance; glance; to appear in a flash	115
-瞧不起	qiáobùqǐ	8		to look down upon; to hold in contempt	118
+瞧不起	qiáobuqǐ	8		to look down upon; to hold in contempt	118
 瞧见	qiáojiàn	8		to see	115
 瞩	zhǔ	8		to gaze at; to stare at	143
 瞩目	zhǔmù	8		to focus attention upon	111
@@ -22061,7 +22061,7 @@
 第三者	dìsānzhě	8		sb who is romantically involved with sb already in a committed r	125
 第二	dì’èr	8		second	87
 第二产业	dì’èrchǎnyè	8		secondary industry	115
-第二天	dì’èrtiān	8		the next day	99
+第二天	dì’èr tiān	8		the next day	99
 第二次	dì’èrcì	8		the second time; second; number two	98
 第二轮	dì’èrlún	8		second round (of match, or election)	123
 第五	dìwǔ	8		fifth	105
@@ -22087,7 +22087,7 @@
 等价	děngjià	8		equal; equal in value; equivalent	121
 等同	děngtóng	8		to equate; equal to	125
 等离子体	děnglízǐtǐ	8		plasma (physics)	116
-等等	děngděng	8		and so on	91
+等等	děngdeng	8		and so on	91
 等额选举	děng’éxuǎnjǔ	8		non-competitive election (i.e. with as many candidates as there	122
 筊	jiǎo	8		bamboo rope	171
 筋斗	jīndǒu	8		tumble; somersault	117
@@ -22829,7 +22829,7 @@
 翿	dào	8		feather banner or fan	167
 耀	yào	8		brilliant; glorious	118
 耀武扬威	yàowǔyángwēi	8		to show off one's military strength ; to strut around; to bluff	119
-老一辈	lǎoyībèi	8		older generation	123
+老一辈	lǎoyíbèi	8		older generation	123
 老二	lǎo’èr	8		second-eldest child in a family; (euphemism) penis	122
 老伯	lǎobó	8		uncle (polite form of address for older male)	120
 老伴	lǎobàn	8		(of an elderly couple) husband or wife	120
@@ -24165,7 +24165,7 @@
 螅	xī	8		used in 水螅	119
 螈	yuán	8		salamander; newt	137
 螋	sōu	8		used in 蠼螋	158
-融为一体	róngwéiyītǐ	8		to fuse together; hypostatic union (religion)	122
+融为一体	róngwéiyìtǐ	8		to fuse together; hypostatic union (religion)	122
 螒	hàn	8		Aulacophora femoralis	138
 螓	qín	8		small cicada with a square head	167
 螗	táng	8		variety of small cicada with a green back and a clear song (in a	158
@@ -24513,7 +24513,7 @@
 觅食	mìshí	8		to forage; to hunt for food; to scavenge	122
 视	shì	8		(literary, or bound form) to look at	98
 视作	shìzuò	8		to regard as; to treat as	126
-视而不见	shì’érbùjiàn	8		to turn a blind eye to; to ignore	126
+视而不见	shì’érbújiàn	8		to turn a blind eye to; to ignore	126
 觇	chān	8		to observe; to spy on; Taiwan pr.	146
 览	lǎn	8		to look at; to view; to read	120
 觉	jué	8		sleep	90
@@ -24815,7 +24815,7 @@
 谈何容易	tánhéróngyì	8		easier said than done	123
 谈到	tándào	8		to talk about, to mention	106
 谈恋爱	tánliàn’ài	8		to be in a romantic relationship; to go steady; to be dating	126
-谈谈	tántán	8		to talk about	112
+谈谈	tántan	8		to talk about	112
 谈起	tánqǐ	8		to mention; to speak of; to talk about	118
 谉	shěn	8		to investigate; to try (in court)	167
 谊	yì	8		friendship; also pr.	126
@@ -25487,7 +25487,7 @@
 这天	zhètiān	8		this day	105
 这就是说	zhèjiùshìshuō	8		in other words; that is to say	122
 这时	zhèshí	8		at this moment, then	84
-这样一来	zhèyàngyīlái	8		thus; if this happens then	115
+这样一来	zhèyàngyìlái	8		thus; if this happens then	115
 这种	zhèzhǒng	8		this kind of	72
 这般	zhèbān	8		like this; this way	98
 进京	jìnJīng	8		to enter the capital; to go to Beijing	112
@@ -27632,7 +27632,7 @@
 黕	zhěn	8		red	167
 黗	tūn	8		yellowish-black	167
 默	mò	8		silent; to write from memory	114
-默不作声	mòbùzuòshēng	8		to keep silent	125
+默不作声	mòbúzuòshēng	8		to keep silent	125
 默然	mòrán	8		silent; speechless	118
 默认	mòrèn	8		to agree tacitly; tacit approval; default (setting)	124
 黙	mò	8		Japanese variant of 默	167

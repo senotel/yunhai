@@ -3,6 +3,7 @@
 import { state, save } from './store.js';
 import { speak } from './audio.js';
 import { icon } from './icons.js';
+import { sfx } from './sfx.js';
 import { $, $$, D, esc, token, glue, say, hidePop, toast, senseOf } from './core.js';
 import { flag, setFlag } from './cloud-store.js';
 import { lexNow, levelName } from './cloud-lex.js';
@@ -93,7 +94,7 @@ export function dial(root, { onInput = () => {}, onChange = () => {} } = {}) {
   const at = s => { let best = 0, d = 1e9; cs.forEach(([l, w], k) => { const x = Math.abs(s - l - w / 2) - w / 2; if (x < d) { d = x; best = k; } }); return best; };
   const slide = o => { cur = o; root.classList.toggle('mid', o > 2); root.classList.toggle('endd', o >= Math.max(0, S - W) - 2); strip.style.transform = `translate3d(${(-o).toFixed(1)}px,0,0)`; };
   const mark = k => { if (!cs[k]) return; thumb.style.transform = `translate3d(${cs[k][0]}px,0,0)`; thumb.style.width = cs[k][1] + 'px'; btns.forEach((b, j) => { b.setAttribute('aria-checked', j === k); b.tabIndex = j === k ? 0 : -1; }); };
-  const set = (k, live) => { if (k === i) return; i = k; mark(k); if (live) { try { navigator.vibrate?.(4); } catch { /* not allowed here */ } } onInput(btns[k].dataset.v, live); };
+  const set = (k, live) => { if (k === i) return; i = k; mark(k); sfx(live ? 'tick' : 'tap'); if (live) { try { navigator.vibrate?.(4); } catch { /* not allowed here */ } } onInput(btns[k].dataset.v, live); };
   const rest = () => { measure(); mark(i); slide(seen(i)); };
   let raf = 0;
   const follow = () => {

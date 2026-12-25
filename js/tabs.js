@@ -1,5 +1,6 @@
 // The tab bar's lens. A tap glides it to the tab; press and hold lifts it out of the bar, it follows the finger,
 // stretching with speed, the icons under it grow, and letting go chooses. Only transform and opacity ever change.
+import { sfx } from './sfx.js';
 import { $, $$ } from './core.js';
 const nav = $('#tabs'), links = $$('#tabs a'), N = links.length;
 nav.insertAdjacentHTML('afterbegin', '<i class="tl" aria-hidden="true"><i></i></i>');
@@ -35,7 +36,7 @@ const cellOf = cx => Math.max(0, Math.min(N - 1, Math.floor((cx - left) / cell))
 function aim(cx) {
   const max = (N - 1) * cell, raw = cx - left - cell / 2;
   tx = raw < 0 ? raw * .28 : raw > max ? max + (raw - max) * .28 : raw; // past either end it resists
-  const i = cellOf(cx); if (i !== over) { if (over >= 0) navigator.vibrate?.(5); over = i; links.forEach((a, j) => a.toggleAttribute('data-over', j === i)); }
+  const i = cellOf(cx); if (i !== over) { if (over >= 0) { sfx('tick'); navigator.vibrate?.(5); } over = i; links.forEach((a, j) => a.toggleAttribute('data-over', j === i)); }
   if (calm()) { x = i * cell; put(x); }
 }
 function lift(e) {

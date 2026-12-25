@@ -85,7 +85,7 @@ a.tohere{position:fixed;left:50%;margin-left:-120px;width:240px;bottom:calc(max(
    The large mark and the row of pills are one thing in two states. Over the first --H pixels of the page the mark shrinks into its place,
    the name fades where it stands, the pill makes room and the row gains its ground, all driven by the scroll itself, so nothing pops,
    lags behind the finger or changes its text. --H, --hx, --hy: measured in js/path.js. */
-.hm{flex:none;width:34px;height:44px;margin-right:4px;padding:0;display:grid;place-items:center;color:var(--ink);z-index:1}
+.hm{flex:none;width:44px;height:44px;margin:0 -1px 0 -5px;padding:0;display:grid;place-items:center;color:var(--ink);z-index:1}
 .hm svg{width:48px;height:48px;margin:0 -9px 0 -5px;scale:.7}
 /* the ground reaches up past the top of the page, so its edge is never seen on the way */
 .learn .hud::before{top:calc(-1*var(--H,0px))}
