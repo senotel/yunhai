@@ -1,6 +1,6 @@
 // Which words are slipping (js/forget.js): the worked cases of docs/forgetting.md, and what the week and the month choose.
 import test from 'node:test'; import assert from 'node:assert/strict';
-import { facts, risk, learnerShift, weekOf, monthOfWords, holds, SLIP } from '../js/forget.js';
+import { facts, risk, learnerShift, dayOf, holds, SLIP } from '../js/forget.js'; import { interests, sizeFor } from '../js/interest.js';
 const DAY = 864e5, now = 1.77e12, ago = d => now - d * DAY, R = (d, g, form, sec = 4, fl = 0, pick) => ['w', ago(d), g, 1, form, sec, 10, fl, pick];
 const near = (x, y, m) => assert.ok(Math.abs(x - y) < .001, `${m}: ${x.toFixed(3)} against ${y}`), at = (card, rows, pace, sh) => risk(card, now, rows ? facts(rows, pace) : null, sh);
 test('the worked cases', () => {
@@ -16,15 +16,15 @@ test('the worked cases', () => {
   near(learnerShift(Array.from({ length: 40 }, (_, i) => ['k' + i, i, i < 12 ? 1 : 3, 2, 'type', 4, 15])), .435, 'this learner');
 });
 const cards = {}, log = []; for (let i = 0; i < 40; i++) { const k = 'k' + String(i).padStart(2, '0'); cards[k] = { s: 1.5, t: ago(5), n: 2 }; log.push([k, ago(9), 2, 1, 'meaning', 3], [k, ago(5), i < 20 ? 1 : 3, 4, 'type', 3]); }
-test('a week names only words that were really missed, and never more than two lessons of them', () => {
-  const w = weekOf({ cards, log, from: ago(7), to: ago(0), now, has: () => true });
-  assert.equal(w.of, 40); assert.equal(w.right, 20); assert.equal(w.sets.length, 2); assert.ok(w.sets.every(s => s.length === 8));
-  assert.ok(w.slipped.every(k => +k.slice(1) < 20)); assert.equal(new Set(w.sets.flat()).size, 16);
-  assert.deepEqual(weekOf({ cards: {}, log: [], from: 0, to: now, now, has: () => true }).sets, []);
+test('a day has words that were really missed first, never more than eight, and always some once words are known', () => {
+  const d = dayOf({ cards, log, now, has: () => true }); assert.equal(d.ks.length, 8); assert.ok(d.ks.every(k => +k.slice(1) < 20));
+  const good = Object.fromEntries(Object.entries(cards).slice(20)), g = dayOf({ cards: good, log, now, has: () => true }); assert.equal(g.ks.length, 6); assert.equal(g.slipped.length, 0);
+  assert.deepEqual(dayOf({ cards: {}, log: [], now, has: () => true }).ks, []);
+  assert.deepEqual(dayOf({ cards: { a: { s: 1, t: now - 36e5, n: 1 } }, log: [['a', now - 36e5, 2, 0, 'meaning', 3]], now, has: () => true }).ks, [], 'met an hour ago');
 });
-test('the month course meets every word on three days', () => {
-  const ls = monthOfWords({ cards, log, from: ago(30), to: now, now, has: () => true }), n = {}; for (const l of ls) for (const k of l) n[k] = (n[k] || 0) + 1;
-  assert.equal(ls.length, 7); assert.equal(Object.keys(n).length, 20); assert.ok(Object.values(n).every(x => x >= 3)); assert.ok(ls.every(l => new Set(l).size === l.length));
-  assert.deepEqual(monthOfWords({ cards, log: log.slice(0, 4), from: ago(30), to: now, now, has: () => true }), []);
+test('the Replay course follows what the learner did: a trip first, then what they finished, liked and searched for, then the road', () => {
+  const l = interests({ dates: [{ kind: 'trip', place: 'Chengdu' }], liked: [{ name: 'Food' }], done: [{ name: 'Weddings' }], searched: ['food', 'music'], next: ['Greet family'], days: 3 });
+  assert.deepEqual(l.map(x => x.name), ['Ready for Chengdu', 'More: Weddings', 'More: Food', 'Music', 'Greet family']);
+  assert.equal(interests({ next: ['A'], days: 65 })[0].why, '2 months in: a step ahead'); assert.ok(sizeFor(20) < sizeFor(900));
 });
 test('a word holds when its last sitting had no miss', () => { assert.ok(holds({ s: 5, t: ago(1) }, [R(1, 3, 'type')], now)); assert.ok(!holds({ s: 5, t: ago(1) }, [R(1, 1, 'type')], now)); assert.ok(SLIP > .1); });

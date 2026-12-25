@@ -16,12 +16,12 @@ const GB = t => new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month:
 export function memoryBlock() {
   const m = remembered(), c = state.opt.chk, ready = checkWords().length, open = ready >= 10 && (!c || Date.now() - c.t > 28 * 864e5), shown = m.bands.filter(b => b.pct != null);
   if (m.pct == null && !open && !c) return '';
-  const head = m.pct != null ? `<div class="mm-fig"><b class="num">${m.pct}<small>%</small></b><span>remembered at review<small>${m.n.toLocaleString()} reviews that came a day or more after the last</small></span></div>`
+  const head = m.pct != null ? `<div class="mm-fig"><b class="num">${m.pct}<small>%</small></b><span>remembered at review</span></div>`
     : '';
-  const bands = shown.length > 1 ? `<ul class="mm-bands" aria-label="Remembered, by how long since the last review">${shown.map(b => `<li><span>${b.label}</span><i class="bar"><i style="width:${b.pct}%"></i></i><b class="num">${b.pct}%</b></li>`).join('')}</ul><p class="fine mm-aim">Around 85 to 92% is the aim.</p>` : '';
+  const bands = shown.length > 1 ? `<ul class="mm-bands" aria-label="Remembered, by how long since the last review">${shown.map(b => `<li><span>${b.label}</span><i class="bar"><i style="width:${b.pct}%"></i></i><b class="num">${b.pct}%</b></li>`).join('')}</ul>` : '';
   const last = c ? `Last check: ${c.ok} of ${c.n} on ${GB(c.t)}.` : '';
-  const check = open ? `<div class="mm-chk"><span><b>Monthly check</b><small>Ten words you have not seen for a month, typed from memory. Optional. ${last}</small></span><button class="btn small mm-go">Start</button></div>`
-    : `<div class="mm-chk idle"><span><b>Monthly check</b><small>${c && ready >= 10 ? `${last} The next opens ${GB(c.t + 28 * 864e5)}.` : `${last} ${c ? 'The next opens' : 'Opens'} when ten words have gone a month unseen. ${ready ? `${ready} so far.` : 'None have yet.'}`}</small></span>${icon('clock')}</div>`;
+  const check = open ? `<div class="mm-chk"><span><b>Monthly check</b><small>Ten words, a month unseen. ${last}</small></span><button class="btn small mm-go">Start</button></div>`
+    : c ? `<div class="mm-chk idle"><span><b>Monthly check</b><small>${last}</small></span>${icon('clock')}</div>` : '';
   return `<h3>Memory</h3><section class="card mm">${head}${bands}${check}</section>`;
 }
 export const bindMemory = () => { const b = $('.mm-go'); if (b) b.onclick = startCheck; };

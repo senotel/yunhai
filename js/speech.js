@@ -14,26 +14,24 @@
 import { target, compare, readings, write } from './speech-text.js';
 import * as own from './speech-own.js';
 
-const Rec = globalThis.SpeechRecognition || globalThis.webkitSpeechRecognition;
 const canMic = () => !!(globalThis.navigator?.mediaDevices?.getUserMedia && (globalThis.AudioContext || globalThis.webkitAudioContext));
-let recDead = false;          // the browser offers recognition but it turned out not to work here
 
 const TELL = {
   denied: 'The microphone is off for this site. Allow it in the browser’s site settings, then try again.',
   nomic: 'No microphone was found. Check that nothing else is using it, then try again.',
-  unsupported: 'This browser cannot check speech. You can still record yourself and compare.',
+  unsupported: 'The microphone can’t be used here.',
   silent: 'Nothing was heard. Hold the phone a little closer and try again.',
   unclear: 'That was not clear enough to check. Say it once more, a little slower.',
-  offline: 'This check needs a connection. Download the listening model to use it anywhere.',
+  offline: 'No connection.',
   stopped: 'Stopped.'
 };
 const oops = (code, why = code) => Object.assign(new Error(TELL[why]), { code });
 
 export function ready() {
-  const mic = canMic(), model = own.can(), browser = !!Rec && !recDead;
+  const mic = canMic(), model = own.can();
   return {
-    mic, own: mic && own.loaded(), browser, record: mic,
-    how: mic && own.loaded() ? 'own' : browser ? 'browser' : mic ? 'record' : null,   // what listen() will use now
+    mic, own: mic && own.loaded(), record: mic,
+    how: mic && own.loaded() ? 'own' : mic ? 'record' : null,   // what listen() will use now
     model: mic && model,                                                             // prepare() can bring the model here
     saved: own.saved(),                                                              // it is already on this device
     mb: own.MB
@@ -46,6 +44,7 @@ export async function prepare(onProgress = () => {}) {
   return ready();
 }
 export const forget = () => own.forget();
+export const ahead = () => canMic() ? own.ahead() : Promise.resolve();
 
 /* ---------- the microphone ---------- */
 // The worklet hands over the raw sound in small pieces; it is written here as text so that nothing extra has to be fetched.
@@ -127,41 +126,6 @@ export function wav(x, rate = 16000) {
   return new Blob([v.buffer], { type: 'audio/wav' });
 }
 
-/* ---------- the browser's recogniser ---------- */
-function ask({ size, onState, signal }) {
-  return new Promise((ok, no) => {
-    const r = new Rec(); let got = null, over = false, timer = 0;
-    const end = (f, x) => { if (over) return; over = true; clearTimeout(timer); signal?.removeEventListener('abort', stop); try { r.abort(); } catch { /* it had ended */ } f(x); };
-    const stop = () => end(no, oops('stopped'));
-    const within = (s, f) => { clearTimeout(timer); timer = setTimeout(f, s * 1000); };
-    const dead = () => { recDead = true; end(no, oops('unsupported')); };
-    if (signal?.aborted) return stop();
-    signal?.addEventListener('abort', stop);
-    r.lang = 'zh-CN'; r.maxAlternatives = 5; r.interimResults = true;   // Android sometimes ends with only a first guess: keep that too
-    r.onstart = r.onaudiostart = () => { begun = true; onState?.('listening'); within(9, () => got ? end(ok, got) : end(no, oops('silent'))); };
-    r.onspeechstart = () => within(8 + size * .7, () => got ? end(ok, got) : end(no, oops('silent')));
-    r.onspeechend = () => { onState?.('thinking'); within(5, () => got ? end(ok, got) : end(no, oops('silent'))); };
-    r.onresult = e => {
-      const last = [...e.results], final = last.some(x => x.isFinal);
-      const one = i => last.map(x => (x[i] || x[0]).transcript).join('');
-      got = [...new Set([0, 1, 2, 3, 4].map(one))].filter(Boolean);
-      if (!got.length) got = null; else if (final) end(ok, got);
-    };
-    r.onerror = e => {
-      if (e.error === 'not-allowed') return end(no, oops('denied'));
-      if (e.error === 'service-not-allowed' || e.error === 'language-not-supported') return dead();
-      if (e.error === 'network') return end(no, oops('offline'));
-      if (e.error === 'audio-capture') return end(no, oops('unsupported', 'nomic'));
-      if (e.error === 'no-speech' && !got) end(no, oops('silent'));
-    };
-    r.onend = () => got ? end(ok, got) : end(no, oops('silent'));
-    onState?.('asking');
-    // some browsers offer recognition and never answer; the wait is long only while a permission question may be open
-    let begun = false; within(25, dead);
-    globalThis.navigator?.permissions?.query({ name: 'microphone' }).then(p => { if (p.state === 'granted' && !begun && !over) within(6, dead); }, () => {});
-    try { r.start(); } catch { dead(); }
-  });
-}
 let table = null;
 const chars = () => table ||= fetch(new URL('../speech/readings.txt', import.meta.url)).then(r => { if (!r.ok) throw r; return r.text(); }).then(readings).catch(() => { table = null; throw oops('offline'); });
 
@@ -179,15 +143,10 @@ export async function listen({ text, pinyin, onLevel, onState, signal, how } = {
   if (busy) { busy.abort(); await new Promise(r => setTimeout(r, 60)); }   // a second tap ends the first try
   const me = busy = new AbortController(), pass = () => me.abort(); signal?.addEventListener('abort', pass); if (signal?.aborted) me.abort();
   try {
-    const want = target(text, pinyin), size = want?.length || 4, r = ready(), opt = { size, onLevel, onState, signal: me.signal };
+    const want = target(text, pinyin), size = want?.length || 4, opt = { size, onLevel, onState, signal: me.signal }; let r = ready();
+    if (!how && want && r.model && !r.own) { onState?.('thinking'); await Promise.race([prepare().catch(() => {}), new Promise(f => setTimeout(f, 15e3))]); if (me.signal.aborted) throw oops('stopped'); r = ready(); }   // still on its way: a moment's wait, then a recording to compare by ear
     how ||= want ? r.how : r.mic ? 'record' : null;                       // a line whose pinyin does not fit cannot be checked fairly
     if (!how) throw oops('unsupported');
-    if (how === 'browser') {
-      if (globalThis.navigator?.onLine === false) throw oops('offline');
-      const R = chars(); R.catch(() => {});
-      const got = await ask(opt); onState?.('thinking');
-      return { ...judgeText(want, got, await R), url: null, how };
-    }
     const { x, heard } = await record(how === 'own' ? { ...opt, along: own } : opt), url = URL.createObjectURL(wav(x));
     if (how === 'record') return { heard: '', pinyin: '', score: null, chars: (want || []).map(({ c, p }) => ({ c, p, ok: null, tone: null, sound: null })), url, how };
     const res = await own.judge(heard ? null : x, want);

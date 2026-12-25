@@ -1,78 +1,82 @@
-// The week in review (#week) and the month's words (#month): what is slipping, and what to do about it. The choice of words is made in
-// js/forget.js. A week's list is fixed when it is first looked at and stays until the next Monday, so finishing it means something.
+// Words that may be slipping, every day (#week), and the course that comes with the Replay (#month). The choice of words is made in
+// js/forget.js. A day's list is fixed when it is first looked at, so finishing it means something; tomorrow there is another.
 import { state, today } from './store.js';
-import { $, D, main, esc, say, token } from './core.js';
+import { $, D, main, esc, say, token, thumb } from './core.js';
 import { icon } from './icons.js';
 import { top } from './ui.js';
 import { dayNum, numKey } from './streak.js';
 import { startDeck } from './deck.js';
-import { weekOf, monthOfWords, holds, rowsBy } from './forget.js';
-import { store, wordsOf, shelf, minutes, cover, lessonDone, find } from './made.js';
-import { dates, daysTo, title } from './calendar.js';
-import { lastMonth, monthOf } from './replay-data.js';
-import { thumb } from './core.js';
+import { dayOf, holds } from './forget.js';
+import { interests, sizeFor } from './interest.js';
+import { store, wordsOf, shelf, cover, lessonDone, find, likes, mine, split, searches } from './made.js';
+import { dates, daysTo } from './calendar.js';
+import { lastMonth, monthOf, monthOpen } from './replay-data.js';
+export { monthOpen };
 
-const WK = 'yunhai.week', MO = 'yunhai.month', get = k => { try { return JSON.parse(localStorage.getItem(k)) || {}; } catch { return {}; } }, put = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* storage may be blocked */ } };
-const at = k => new Date(k + 'T00:00').getTime(), monday = n => n - ((new Date(n * 864e5).getUTCDay() + 6) % 7), plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
-const has = k => D.byKey[k] && !D.byKey[k].own;
+const DAY = 'yunhai.week', MO = 'yunhai.month', get = k => { try { return JSON.parse(localStorage.getItem(k)) || {}; } catch { return {}; } }, put = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* storage may be blocked */ } };
+const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`, has = k => D.byKey[k] && !D.byKey[k].own;
 export const held = k => holds(state.cards[k] || { s: .01, t: 0 }, state.log.filter(r => r[0] === k));
 
-/* ---------- the week ---------- */
-export function week() {
-  const mon = monday(dayNum(today())), wk = numKey(mon), old = get(WK); if (old.wk === wk) return old;
-  const days = [...Array(7)].map((_, i) => +!!state.days[numKey(mon - 7 + i)]); if (!days.some(Boolean)) return null;
-  const w = { wk, days, ...weekOf({ cards: state.cards, log: state.log, from: at(numKey(mon - 7)), to: at(wk), has }) };
-  put(WK, w); if (w.sets.length) store({ id: 'w' + wk.replaceAll('-', ''), auto: 'week', kind: w.sets.length > 1 ? 'course' : 'lesson', name: 'Your week', flow: ['again'], lessons: w.sets.map(words => ({ words })) });
-  return w;
+/* ---------- today ---------- */
+const idOf = d => 'w' + d.day.replaceAll('-', '');
+export function slips() {
+  const day = today(), old = get(DAY); if (old.day === day && old.ks?.length) return old;
+  const d = { day, ...dayOf({ cards: state.cards, log: state.log, has }) }; if (!d.ks.length) return null;
+  put(DAY, d); store({ id: idOf(d), auto: 'week', kind: 'lesson', name: 'Don’t lose these', flow: ['again'], lessons: [{ words: d.ks }] });
+  return d;
 }
-const idOf = w => 'w' + w.wk.replaceAll('-', ''), wordsIn = w => w.sets.flat();
-const todo = w => [...(wordsIn(w).length ? [{ id: 'cards', t: 'Flash cards', n: wordsIn(w).length, m: Math.max(1, Math.round(wordsIn(w).length / 6)), ic: 'cards', ok: !!w.cards }] : []),
-  ...w.sets.map((s, i) => ({ id: 'l' + i, t: w.sets.length > 1 ? `Lesson ${i + 1}` : 'Lesson', n: s.length, m: Math.max(2, s.length), ic: 'learn', ok: !!state.done[`z-${idOf(w)}.z${i + 1}`] }))];
-// on Learn and Me, until everything in it is done
-export function weekCard() {
-  const w = D.words.length ? week() : null, l = w && todo(w), left = l?.filter(x => !x.ok).length; if (!left) return '';
-  return `<a class="card planc" href="#week"><i class="sq">${icon('redo')}</i><span class="pc"><b>Your week</b><small>${plural(wordsIn(w).length, 'word')} to bring back</small></span><span class="pd"><b class="num">${l.length - left}/${l.length}</b></span></a>`;
+const lessonOk = d => !!state.done[`z-${idOf(d)}.z1`], safe = d => !!d.cards && lessonOk(d), zh = d => d.ks.map(k => D.byKey[k]?.w).filter(Boolean);
+// on Learn, Progress and Me, every day from the first word learned
+export function weekCard(main1 = '') {
+  const d = D.words.length ? slips() : null; if (!d) return ''; const ok = safe(d), ws = zh(d);
+  return `<a class="card planc slipc${ok ? ' ok' : ''}" href="#week"><span class="pc"><small>${ok ? 'Safe for today' : 'You may be forgetting'}</small><b lang="zh-CN">${ws.slice(0, 3).map(esc).join('<i></i>')}${ws.length > 3 ? `<em class="num">+${ws.length - 3}</em>` : ''}</b></span>${ok ? `<i class="sq">${icon('check')}</i>` : `<span class="btn small${main1}">Save them</span>`}</a>`;
 }
 const row = w => `<li><span class="wz">${token(w.w, w.p)}</span><span>${esc(w.g)}</span>${say(w.w)}</li>`;
-const steps = l => `<ul class="nodes wsteps">${l.map(x => `<li><button data-s="${x.id}"><i class="sq">${icon(x.ok ? 'check' : x.ic)}</i><span><b>${x.t}</b><small>${plural(x.n, 'word')}</small></span><em class="n num">${x.m} min</em></button></li>`).join('')}</ul>`;
 export function weekPage() {
-  const w = week(), l = w ? todo(w) : [], next = l.find(x => !x.ok), ks = w ? wordsIn(w).filter(k => D.byKey[k]) : [], names = w ? (w.slipped.length ? w.slipped : ks).slice(0, 5).map(k => D.byKey[k]).filter(Boolean) : [];
-  main.innerHTML = `<div class="page subp weekpg">${top('Your week', { back: '#progress' })}
-    ${w ? `<section class="card wsum"><div class="wdots" role="img" aria-label="${plural(w.days.reduce((a, x) => a + x, 0), 'day')} studied">${w.days.map((d, i) => `<i class="${d ? 'on' : ''}">${'MTWTFSS'[i]}</i>`).join('')}</div>${w.of >= 20 ? `<p><b class="num">${w.right}</b><span class="num">of ${w.of} remembered</span></p>` : ''}</section>` : ''}
-    ${ks.length ? `<h3>Slipping</h3><ul class="recap card">${names.map(row).join('')}</ul><h3>Bring them back</h3>${steps(l)}
-      <div class="wways" role="group" aria-label="Other ways">${[['ear', 'headphones', 'Listen'], ['type', 'keys', 'Type'], ['recall', 'speaking', 'Say']].map(([m, ic, t]) => `<button class="btn soft small" data-m="${m}">${icon(ic)}${t}</button>`).join('')}</div>
-      ${next ? `<footer class="pf glass one"><button class="btn main go" data-s="${next.id}">Start</button></footer>` : ''}`
-      : `<div class="blank">${icon('check')}<h2>${w ? 'All holding' : 'Nothing yet'}</h2><a class="btn main" href="#learn">Learn</a></div>`}</div>`;
+  const d = slips(), ws = d ? d.ks.map(k => D.byKey[k]).filter(Boolean) : [], n = dayNum(today()), wd = i => 'SMTWTFS'[new Date((n - 6 + i) * 864e5).getUTCDay()], on = i => !!state.days[numKey(n - 6 + i)], cut = Date.now() - 7 * 864e5;
+  const tries = state.log.filter(r => r[1] >= cut && r[3] >= 1 && r[4] !== 'lesson'), right = tries.filter(r => r[2] > 1).length, next = !d ? '' : !d.cards ? 'cards' : !lessonOk(d) ? 'lesson' : '';
+  const step = (id, ic, t, ok) => `<li><button data-s="${id}"><i class="sq">${icon(ok ? 'check' : ic)}</i><span><b>${t}</b></span><em class="n num">${id === 'cards' ? 1 : Math.max(2, ws.length)} min</em></button></li>`;
+  main.innerHTML = `<div class="page subp weekpg">${top('Don’t lose these', { back: '#progress' })}
+    ${ws.length ? `<ul class="recap card">${ws.map(row).join('')}</ul>
+      <ul class="nodes wsteps">${step('cards', 'cards', 'Flash cards', d.cards)}${step('lesson', 'learn', 'Lesson', lessonOk(d))}</ul>
+      <div class="wways" role="group" aria-label="Other ways">${[['ear', 'headphones', 'Listen'], ['type', 'keys', 'Type'], ['recall', 'speaking', 'Say']].map(([m, ic, t]) => `<button class="btn small" data-m="${m}">${icon(ic)}${t}</button>`).join('')}</div>
+      <h3>Last 7 days</h3><section class="card wsum"><div class="wdots" role="img" aria-label="${plural([...Array(7)].filter((_, i) => on(i)).length, 'day')} studied">${[...Array(7)].map((_, i) => `<i class="${on(i) ? 'on' : ''}">${wd(i)}</i>`).join('')}</div>${tries.length >= 10 ? `<p><b class="num">${right}</b><span class="num">of ${tries.length} remembered</span></p>` : ''}</section>
+      ${next ? `<footer class="pf glass one"><button class="btn main go" data-s="${next}">${next === 'cards' ? `Save ${plural(ws.length, 'word')}` : 'Start the lesson'}</button></footer>` : ''}`
+      : `<div class="blank">${icon('learn')}<h2>Learn a few words first</h2><a class="btn main" href="#learn">Start</a></div>`}</div>`;
   $('.weekpg').onclick = e => {
     const b = e.target.closest('[data-s],[data-m]'); if (!b) return;
-    if (b.dataset.m) return startDeck(ks, { mode: b.dataset.m });
-    if (b.dataset.s === 'cards') return startDeck(ks, { mode: 'read', after: () => put(WK, { ...get(WK), cards: 1 }) });
-    location.hash = `play.${idOf(w)}.${b.dataset.s.slice(1)}`;
+    if (b.dataset.m) return startDeck(d.ks, { mode: b.dataset.m });
+    if (b.dataset.s === 'cards') return startDeck(d.ks, { mode: 'read', after: () => put(DAY, { ...get(DAY), cards: 1 }) });
+    location.hash = `play.${idOf(d)}.0`;
   };
 }
 
-/* ---------- the month: open for the first seven days of the next one ---------- */
-export const monthOpen = (d = new Date()) => d.getDate() <= 7;
-export function monthItem() {
-  const ym = lastMonth(), id = 'm' + ym.replace('-', ''), old = get(MO); if (old.ym === ym) return old.n ? find(id) : null;
-  const M = monthOf(ym), ls = monthOfWords({ cards: state.cards, log: state.log, from: at(M.first), to: at(M.last) + 864e5, has }); put(MO, { ym, n: ls.length });
-  if (!ls.length) return null;
-  const it = { id, auto: 'month', kind: 'course', name: `${M.name}, for good`, flow: ['again'], lessons: ls.map(words => ({ words })) }; store(it); return it;
-}
-// courses that fit a date in the calendar: for an exam the ones with most words still to learn
-function forGoal(e) {
-  if (e.kind === 'exam') return shelf().map(it => [it, wordsOf(it).filter(w => !state.cards[w.k]).length]).sort((a, b) => b[1] - a[1]).slice(0, 2).map(x => x[0]);
-  const ids = e.kind === 'trip' ? ['ytrip', 'ykitchen'] : ['yfamily', 'ykitchen']; return shelf().filter(it => ids.includes(it.id));
+/* ---------- the course that comes with the Replay: here for the first days of a month, then gone ---------- */
+const known = () => Object.keys(state.cards).filter(has).length;
+export async function monthPicks() {
+  const ym = lastMonth(), old = get(MO); if (old.ym === ym && old.picks) return old.picks.map(p => ({ ...p, it: find(p.id) })).filter(p => p.it);
+  const ahead = dates().filter(e => daysTo(e.d) > 0 && daysTo(e.d) <= 200).sort((a, b) => a.d < b.d ? -1 : 1), begun = shelf().filter(it => it.lessons.some((_, i) => lessonDone(it, i)));
+  const first = Object.keys(state.days).sort()[0], road = D.units.filter(u => !state.done[u.id + '.l1']).slice(0, 2).map(u => u.en);
+  const list = interests({ dates: ahead, liked: likes(), own: mine(), done: begun, searched: searches(), days: first ? dayNum(today()) - dayNum(first) : 0, next: road });
+  const { themeWords } = await import('./find.js'), used = new Set(), picks = [], n = sizeFor(known());
+  for (const x of list) {
+    if (picks.length === 3) break;
+    const r = await themeWords(x.q, 90), ks = r.words.map(w => w.k).filter(k => !state.cards[k] && !used.has(k)).slice(0, n); if (!r.sure || ks.length < 6) continue;
+    ks.forEach(k => used.add(k)); const id = `m${ym.replace('-', '')}${picks.length}`;
+    store({ id, auto: 'month', kind: 'course', name: x.name.slice(0, 40), flow: shelf()[0].flow, lessons: split(ks, 'course') }); picks.push({ id, why: x.why });
+  }
+  if (known()) put(MO, { ym, picks }); return picks.map(p => ({ ...p, it: find(p.id) }));
 }
 export function monthPage(rest = '') {
   if (!monthOpen() && rest !== 'preview') return void (location.hash = 'progress');
-  const M = monthOf(lastMonth()), it = monthItem(), goals = dates().filter(e => e.kind !== 'own' && daysTo(e.d) > 0 && daysTo(e.d) <= 200).sort((a, b) => a.d < b.d ? -1 : 1).slice(0, 1), at0 = it ? it.lessons.findIndex((_, i) => !lessonDone(it, i)) : -1, left = 7 - new Date().getDate();
-  main.innerHTML = `<div class="page subp weekpg">${top(M.name, { back: '#progress' })}
-    <button class="pg-replay glass wfilm"><span><small>Yunhai Replay</small><b>${M.name}, as a film</b></span><i class="pg-play">${icon('play')}</i></button>
-    ${it ? `<h3>Words worth keeping</h3><p class="wlist" lang="zh-CN">${[...new Set(it.lessons.flatMap(l => l.words))].map(k => `<span>${esc(D.byKey[k]?.w || '')}</span>`).join('')}</p>
-      <ul class="nodes wsteps">${it.lessons.map((l, i) => `<li><a href="#play.${it.id}.${i}"><i class="sq num">${lessonDone(it, i) ? icon('check') : i + 1}</i><span><b>${i === it.lessons.length - 1 ? 'All of them' : `Lesson ${i + 1}`}</b><small>${plural(l.words.length, 'word')}</small></span></a></li>`).join('')}</ul>` : ''}
-    ${goals.map(e => `<div class="hrow"><h3>For ${esc(title(e))}</h3><span class="num">${plural(daysTo(e.d), 'day')}</span></div><ul class="nodes">${forGoal(e).map(c => `<li><a href="#discover.item.${c.id}">${thumb(cover(c))}<span><b>${esc(c.name)}</b><small>${plural(wordsOf(c).length, 'word')}</small></span></a></li>`).join('')}</ul>`).join('')}
-    ${left >= 0 && left < 7 ? `<p class="fine wleft">${left ? `Open for ${plural(left, 'more day')}` : 'Last day'}</p>` : ''}
-    ${at0 >= 0 ? `<footer class="pf glass one"><a class="btn main go" href="#play.${it.id}.${at0}">Start</a></footer>` : ''}</div>`;
+  const M = monthOf(lastMonth()), left = 5 - new Date().getDate();
+  main.innerHTML = `<div class="page subp weekpg monthpg">${top(M.name, { back: '#progress' })}
+    <button class="pg-replay glass wfilm"><span><small>Yunhai Replay</small><b>${M.name}</b></span><i class="pg-play">${icon('play')}</i></button><div class="mpicks"></div></div>`;
   $('.wfilm').onclick = () => import('./progress-tab.js').then(m => m.playReplay());
+  const box = $('.mpicks');
+  monthPicks().then(ps => { if (!box.isConnected || !ps.length) return; const [a, ...more] = ps, at = Math.max(0, a.it.lessons.findIndex((_, i) => !lessonDone(a.it, i)));
+    box.innerHTML = `<div class="hrow"><h3>Made for you</h3>${left >= 0 ? `<span class="num">${left ? plural(left + 1, 'day') + ' left' : 'Last day'}</span>` : ''}</div>
+      <section class="card mhero">${thumb(cover(a.it))}<small>${esc(a.why)}</small><h2>${esc(a.it.name)}</h2><p lang="zh-CN">${wordsOf(a.it).slice(0, 6).map(w => esc(w.w)).join(' · ')}</p><a class="btn main wide" href="#play.${a.it.id}.${at}">Start</a></section>
+      ${more.length ? `<ul class="nodes">${more.map(p => `<li><a href="#play.${p.it.id}.${Math.max(0, p.it.lessons.findIndex((_, i) => !lessonDone(p.it, i)))}">${thumb(cover(p.it))}<span><b>${esc(p.it.name)}</b><small>${esc(p.why)}</small></span>${icon('right')}</a></li>`).join('')}</ul>` : ''}`;
+  }, () => {});
 }

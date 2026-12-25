@@ -18,7 +18,7 @@ import { open as online } from './cloud-server.js';
 import { pronunciationPage } from './cloud-pron.js';
 
 const SUB = { dictionary: dictionaryPage, analyzer: analyzerPage, explorer: explorerPage, pronunciation: pronunciationPage, check: checkPage };   // the other tools
-const mline = id => MODES.find(m => m[0] === id)?.[2] || '';
+const mline = () => '';
 const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
 // swap what a box shows so that the new content rises into place
 function swap(el, html, cls = 'cin') { el.innerHTML = html; if (calm()) return; el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls); }
@@ -153,7 +153,7 @@ function history(use) {
   const paint = () => {
     const list = C[tab];
     openSheet(`<h1 class="mid">Translations</h1><div class="seg" role="group" aria-label="Show" style="--n:2;--i:${tab === 'hist' ? 0 : 1}"><button data-v="hist" aria-pressed="${tab === 'hist'}">Recent</button><button data-v="saved" aria-pressed="${tab === 'saved'}">Saved</button></div>
-      ${list.length ? `<ul class="nodes chl">${list.map(row).join('')}</ul>${tab === 'hist' ? '<button class="btn soft wide cwipe">Clear recent</button>' : ''}` : `<div class="blank">${icon(tab === 'hist' ? 'clock' : 'star')}<h2>${tab === 'hist' ? 'Nothing translated yet' : 'Nothing saved yet'}</h2><p>${tab === 'hist' ? 'Each line you translate is kept here, on this device.' : 'Tap the star under a translation to keep it here.'}</p></div>`}`, 'csheet chsheet');
+      ${list.length ? `<ul class="nodes chl">${list.map(row).join('')}</ul>${tab === 'hist' ? '<button class="btn soft wide cwipe">Clear recent</button>' : ''}` : `<div class="blank">${icon(tab === 'hist' ? 'clock' : 'star')}<h2>${tab === 'hist' ? 'Nothing translated yet' : 'Nothing saved yet'}</h2><p>${tab === 'hist' ? '' : 'Tap the star under a translation to keep it here.'}</p></div>`}`, 'csheet chsheet');
     const sh = $('#sheet');
     $('.seg', sh).onclick = e => { const b = e.target.closest('button'); if (b && b.dataset.v !== tab) { tab = b.dataset.v; setTimeout(paint, 160); } };
     $$('.chl button', sh).forEach(b => { b.onclick = () => { const it = C[tab][+b.dataset.i]; closeSheet(); use(it); }; });

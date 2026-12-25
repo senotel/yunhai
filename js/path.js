@@ -25,7 +25,7 @@ const heights = {};
 const curve = (a, b) => { const m = (a.y + b.y) / 2; return `M${a.x} ${a.y}C${a.x} ${m} ${b.x} ${m} ${b.x} ${b.y}`; };
 const lane = (cls, d, attr = '') => d ? `<g class="${cls}"><path class="w" d="${d}"${attr}/><path d="${d}"${attr}/></g>` : '';
 const count = u => nodeIds(u).filter(done).length;
-const headOf = u => { const { W } = G; return W / 2 + 178 + 30 * (Math.ceil(u.en.length * 12.6 / W) - 1) + 22 * Math.ceil(u.goal.length * 7.4 / (W - 8)); };
+const headOf = u => { const { W } = G; return W / 2 + 178 + 30 * (Math.ceil(u.en.length * 12.6 / W) - 1); };
 const tall = t => heights[G.W + '.' + t.n] ||= t.units.reduce((y, u) => y + headOf(u) + NODES.length * STEP, 20);
 function road(t, now, from, fx) {
   const { W, A } = G, C = W / 2, stops = [], heads = [], cu = now ? D.unit[now.split('.')[0]].i : 1e9; let y = 0;
@@ -40,7 +40,7 @@ function road(t, now, from, fx) {
   // fx: the stop whose ring is about to fill. It keeps its old look until the ring closes.
   const cls = id => { const d = state.done[id]; return fx?.id === id ? (fx.gold ? ' done strong' : '') + ' fresh' : d ? ' done' + (d.g ? ' strong' : '') : ''; }, rg = id => fx?.id === id ? ring(fx.gold ? 1 : fx.p0, true) : ring(share(id));
   return `<svg class="road" viewBox="0 0 ${W} ${y + 20}" aria-hidden="true">${lane('rd-a', pairs.map(p => curve(...p)).join('') + twigs.map(s => `M${s.x} ${s.y}h${side(s) * 78}`).join(''))}${lane('rd-g', pairs.filter(p => walked(p) && !isNew(p)).map(p => curve(...p)).join(''))}${lane('rd-g rd-n', pairs.filter(isNew).map(p => curve(...p)).join(''), ' pathLength="1"')}</svg>
-    ${heads.map(h => { const n = count(h.u), all = n === NODES.length; return `<div class="uh${h.u.i > cu ? ' far' : ''}" style="top:${h.y}px" data-u="${h.u.id}">${photo(h.u.pic, '', 'two')}<h2><small class="num${all ? ' gilt' : ''}">${all ? icon('medal') : ''}Chapter ${h.u.i + 1}${all ? ' · Complete' : ` · ${h.u.n} new words`}</small>${esc(h.u.en)}<span lang="zh-CN">${esc(h.u.zh)}</span></h2><p class="goal">${esc(h.u.goal)}</p></div>`; }).join('')}
+    ${heads.map(h => { const n = count(h.u), all = n === NODES.length; return `<div class="uh${h.u.i > cu ? ' far' : ''}" style="top:${h.y}px" data-u="${h.u.id}">${photo(h.u.pic, '', 'two')}<h2><small class="num${all ? ' gilt' : ''}">${all ? icon('medal') : ''}Chapter ${h.u.i + 1}${all ? ' · Complete' : ` · ${h.u.n} new words`}</small>${esc(h.u.en)}<span lang="zh-CN">${esc(h.u.zh)}</span></h2></div>`; }).join('')}
     ${here ? `<i class="ymark" style="top:${here.y}px;left:${here.x}px"></i>` : ''}
     ${stops.map(r => `<button class="stop${cls(r.id)}${r.id === now ? was ? ' soon' : ' here' : ''}" style="top:${r.y}px;left:${r.x}px" data-id="${r.id}" aria-label="${esc(nodeTitle(r.u, r.n))}${done(r.id) ? ', done' : r.id === now ? ', your next stop' : ''}"><i class="sw"></i><span class="sc">${icon(r.n.ic || r.n.type)}</span>${rg(r.id)}</button>`).join('')}
     ${twigs.map(r => `<button class="stop twig${cls(r.u.id + '.c')}" style="top:${r.y}px;left:${r.x + side(r) * 78}px" data-id="${r.u.id}.c" aria-label="Chinese characters: ${esc(r.u.c)}${done(r.u.id + '.c') ? ', done' : ''}"><i class="sw"></i><span class="sc" lang="zh-CN">${esc(r.u.c[0])}</span>${rg(r.u.id + '.c')}</button>`).join('')}
@@ -76,7 +76,7 @@ export function learn() {
   main.innerHTML = `<div class="learn"><div class="yh" aria-hidden="true"><i class="ymk"></i><b>Yunhai</b></div><header class="hud"><button class="hm" tabindex="-1" aria-label="Yunhai. Back to the top"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="5.75" stroke-linecap="round" stroke-linejoin="round" d="M22.5 12H41.5M6 26H58M31 26L16.9 46.9Q13.5 52 18.5 52H47.3A8.2 8.2 0 1 0 43.77 36.4A12.5 12.5 0 0 0 41.1 26"/></svg></button><button class="badge glass" aria-haspopup="dialog" aria-expanded="false" aria-label="Unit ${t.n}, ${esc(t.en)}. Open the course"><span class="num"><i>${esc(t.en)}</i><b>Unit ${t.n}</b></span>${icon('down')}</button><span class="sp"></span>
     <a href="#streak" class="chip glass c-fl${st ? '' : ' cold'}" aria-label="Streak: ${st} day${st === 1 ? '' : 's'} in a row">${icon('flame')}${st}</a><a href="#xp" class="chip glass c-xp${up ? ' up' : ''}" aria-label="${pts} experience points">${icon('bolt')}${pts.toLocaleString()}</a></header>
     <div class="roads">${D.outline.map((o, i) => `<section class="usec" data-n="${o.n}"><div class="utitle"><small class="num">Unit ${o.n} of ${D.outline.length}</small><h1>${esc(o.en)}</h1><p lang="zh-CN">${esc(o.zh)}</p></div>${o === mine ? `<div class="planp">${planCard()}</div>` : ''}<div class="path" style="width:${G.W}px;height:${tall(o)}px${fx && (o === t || o === mine) ? ';--rdd:1.5s' : ''}">${o === t || o === mine ? road(o, now, from, fx) : ''}</div>${finish(o, D.outline[i + 1])}</section>`).join('')}</div>${aside(t, now, u)}
-    ${u ? `<button class="round tohere off" aria-label="Go to your place">${icon('down')}</button>` : ''}</div>`;
+    ${u ? `<a class="btn main tohere off" href="#${now}">${hasPlace(now) ? 'Carry on' : 'Start lesson'}</a>` : ''}</div>`;
   const roads = $('.roads'), sec = n => $(`.usec[data-n="${n}"]`, roads), topOf = el => el.getBoundingClientRect().top + scrollY;
   // a unit's chapters are drawn when it comes near and put away when it is far; the unit you are in always stays
   const fill = n => { const p = $('.path', sec(n)); if (p.firstChild) return; p.innerHTML = road(D.outline.find(x => x.n === n), now, null, null); loadTheme(n).then(th => { TH[n] = th; }).catch(() => {}); };
@@ -147,10 +147,9 @@ export function learn() {
     setTimeout(() => { if (here.isConnected) here.className = 'stop here land'; }, 1300 + wait);
   }
   if (jump) {
-    jump.onclick = () => { const y = mid(), far = innerHeight * 1.5; if (Math.abs(y - scrollY) > far && !reduce()) scrollTo(0, y + Math.sign(scrollY - y) * far); requestAnimationFrame(() => scrollTo({ top: mid(), behavior: 'smooth' })); };
     // whether the place you are at is on screen: an observer says so when it changes, nothing is measured while the page scrolls
-    if (here && self.IntersectionObserver) { const io = new IntersectionObserver(es => { if (!jump.isConnected) return io.disconnect(); const e = es.at(-1); jump.classList.toggle('off', e.isIntersecting); jump.classList.toggle('up', !e.isIntersecting && e.boundingClientRect.top < 0); }, { rootMargin: '40px 0px -60px 0px' }); io.observe(here); }
-    else { jump.classList.toggle('off', false); jump.classList.toggle('up', !here && u.th < section); }
+    if (here && self.IntersectionObserver) { const io = new IntersectionObserver(es => { if (!jump.isConnected) return io.disconnect(); const e = es.at(-1); jump.classList.toggle('off', e.isIntersecting); }, { rootMargin: '40px 0px -60px 0px' }); io.observe(here); }
+    else { jump.classList.toggle('off', false); }
   }
   // the section's photographs arrive on their own and develop over the small ones already hanging
   loadTheme(t.n).then(th => { TH[t.n] = th; }).catch(() => {});
@@ -195,9 +194,9 @@ function bubble(el) {
   const ws = n.type === 'lesson' && TH[u.th]?.units.find(v => v.id === u.id)?.lessons[+n.n[1] - 1]?.words;
   const title = n.type === 'talk' || n.type === 'story' ? esc(nodeTitle(u, n)) : n.type === 'characters' ? `<span lang="zh-CN">${esc([...u.c].join(' '))}</span>` : ws ? `<span class="ws" lang="zh-CN">${ws.map(k => esc(D.byKey[k]?.w || k)).join(' ')}</span>` : esc(u.en);
   // three levels: the stop's name, what is in it (its words or title; otherwise what it is for), then one line: its purpose or how it went
-  const own = n.type === 'talk' || n.type === 'story' || n.type === 'characters' || ws, state1 = d ? (d.g ? `Strong. Passed twice, best ${d.s ?? 100}%` : `Done, best ${d.s ?? 100}%. ${repeatCounts(id) ? 'A second pass today makes it strong' : 'A second pass counts from tomorrow'}`) : el.matches('.here,.soon') ? 'Your next stop' : 'Not started';
+  const own = n.type === 'talk' || n.type === 'story' || n.type === 'characters' || ws, state1 = d ? (d.g ? `Strong · ${d.s ?? 100}%` : `Done · ${d.s ?? 100}%`) : el.matches('.here,.soon') ? 'Your next stop' : 'Not started';
   b.className = 'bub1'; b.dataset.for = id; b.style.top = parseFloat(el.style.top) + (el.matches('.twig') ? 40 : 62) + 'px'; b.style.left = bx + 'px'; b.style.setProperty('--x', x - bx + 'px');
-  b.innerHTML = `<small>${icon(n.ic || n.type)}${esc(n.t)}</small><b>${own ? title : esc(n.job)}</b><span class="num">${own && !d ? esc(n.job) : state1}</span><a class="btn" href="#${id}">${hasPlace(id) ? 'Carry on' : d ? `Again${d.g ? '' : '<em class="num">1 of 2</em>'}` : 'Start'}</a>`;
+  b.innerHTML = `<small>${icon(n.ic || n.type)}${esc(n.t)}</small><b>${own ? title : esc(n.job)}</b><span class="num">${own && !d ? esc(n.job) : state1}</span><a class="btn main" href="#${id}">${hasPlace(id) ? 'Carry on' : d ? `Again${d.g ? '' : '<em class="num">1 of 2</em>'}` : 'Start'}</a>`;
   $('.bubble-host', el.closest('.path')).replaceChildren(b); el.classList.add('sel');
   // (its full size, not the size it has while it grows in)
   // the whole bubble, button included, always ends clear of the tab bar (the bar is hidden on wide screens' side layout only if absent)

@@ -8,7 +8,9 @@ export const nextOpens = (d = new Date()) => { const n = new Date(d.getFullYear(
 const RKEY = 'pomron.replay';
 export const seenReplays = () => { try { return JSON.parse(localStorage.getItem(RKEY) || '{}').seen || {}; } catch { return {}; } };
 export const markSeen = ym => { try { localStorage.setItem(RKEY, JSON.stringify({ v: 1, seen: { ...seenReplays(), [ym]: Date.now() } })); } catch { /* storage may be blocked */ } };
-export function replayWaiting(d = new Date(), { seen = seenReplays(), always = PERIOD_ON } = {}) { return always || (d.getDate() <= 7 && !seen[lastMonth(d)]); }
+// the first five days of a month; after that it is gone until the next first
+export const OPEN_DAYS = 5, monthOpen = (d = new Date()) => PERIOD_ON || d.getDate() <= OPEN_DAYS;
+export function replayWaiting(d = new Date(), { seen = seenReplays(), always = PERIOD_ON } = {}) { return always || (d.getDate() <= OPEN_DAYS && !seen[lastMonth(d)]); }
 
 const run = (keys) => { let best = 0, n = 0, last = -9; for (const k of keys) { const d = +k.slice(8); n = d - last === 1 ? n + 1 : 1; last = d; best = Math.max(best, n); } return best; };
 const pct = (rows, k) => { const r = rows.reduce((a, d) => a + (d.sk?.[k]?.[0] || 0), 0), w = rows.reduce((a, d) => a + (d.sk?.[k]?.[1] || 0), 0); return r + w >= 10 ? Math.round(100 * r / (r + w)) : null; };

@@ -24,7 +24,7 @@ function result(r, lex) {
 }
 function recent(use) {
   const L = C.checks || [];
-  openSheet(`<h1 class="mid">Checked before</h1>${L.length ? `<ul class="nodes chl">${L.map((r, i) => `<li><button data-i="${i}"><span><b lang="zh-CN" class="zhs">${esc(r.better)}</b><small>${esc(r.en)}</small></span></button></li>`).join('')}</ul><button class="btn soft wide cwipe">Clear</button>` : `<div class="blank">${icon('clock')}<h2>Nothing checked yet</h2><p>What you check stays on this device.</p></div>`}`, 'csheet chsheet');
+  openSheet(`<h1 class="mid">Checked before</h1>${L.length ? `<ul class="nodes chl">${L.map((r, i) => `<li><button data-i="${i}"><span><b lang="zh-CN" class="zhs">${esc(r.better)}</b><small>${esc(r.en)}</small></span></button></li>`).join('')}</ul><button class="btn soft wide cwipe">Clear</button>` : `<div class="blank">${icon('clock')}<h2>Nothing checked yet</h2><p></p></div>`}`, 'csheet chsheet');
   const sh = $('#sheet'); $$('.chl button', sh).forEach(b => { b.onclick = () => { closeSheet(); use(L[+b.dataset.i]); }; });
   if ($('.cwipe', sh)) $('.cwipe', sh).onclick = () => { C.checks = []; keep(); closeSheet(); };
 }

@@ -163,13 +163,13 @@ function wordLib(box, w, all, pick) {
 const MILE = [10, 25, 50, 100, 200, 400, 800, 1200, 1600];
 // A chapter's medal: its photograph set in a struck ring. Earned is gold and in colour; until then the ring fills as stops are finished.
 const coin = (u, a, n) => `<span class="coin${a === n ? ' on' : ''}" style="--p:${a / n}">${thumb(u.pic)}</span>`;
-const coinXL = (u, a, n) => `<div class="coin xl${a === n ? ' on' : ''}" style="--p:${a / n}">${thumb(u.pic)}<svg viewBox="0 0 200 200" aria-hidden="true"><path id="mring" fill="none" d="M100 100m-85.5 0a85.5 85.5 0 1 1 171 0a85.5 85.5 0 1 1-171 0"/><text><textPath href="#mring" textLength="530" lengthAdjust="spacing">POMRON · HSK 3.0 LEVEL 5 · CHAPTER ${u.i + 1} OF 96 · ${esc(D.outline.find(o => o.n === u.th).en.toUpperCase())} ·</textPath></text></svg></div>`;
+const coinXL = (u, a, n) => `<div class="coin xl${a === n ? ' on' : ''}" style="--p:${a / n}">${thumb(u.pic)}<svg viewBox="0 0 200 200" aria-hidden="true"><path id="mring" fill="none" d="M100 100m-85.5 0a85.5 85.5 0 1 1 171 0a85.5 85.5 0 1 1-171 0"/><text><textPath href="#mring" textLength="530" lengthAdjust="spacing">YUNHAI · HSK 3.0 LEVEL 5 · CHAPTER ${u.i + 1} OF 96 · ${esc(D.outline.find(o => o.n === u.th).en.toUpperCase())} ·</textPath></text></svg></div>`;
 let medalsOpen = false;
 export function me() {
   const met = Object.keys(state.cards).filter(k => D.byKey[k] && !D.byKey[k].own).length, total = D.words.length, S = streaks(state.days), pts = xp(), did = state.days[today()] || 0, name = (state.opt.name || '').trim(), news = unread();
   const prog = D.units.map(u => { const ids = nodeIds(u); return [ids.filter(done).length, ids.length]; }), got = prog.filter(([a, n]) => a === n).length, last = prog.findLastIndex(p => p[0]), cur = D.units[Math.max(0, last)];
   const fresh = !met && !pts, next = MILE.find(x => x > met);
-  const note = fresh ? 'Your first lesson takes about five minutes.' : S.n && !did ? `One step today keeps your ${S.n}-day streak.` : next ? `${(next - met).toLocaleString()} more to reach ${next.toLocaleString()} words.` : 'You have met every word in the course.';
+  const note = fresh ? 'Your first lesson takes about five minutes.' : S.n && !did ? `One exercise keeps your streak.` : next ? `${(next - met).toLocaleString()} more to reach ${next.toLocaleString()} words.` : 'You have met every word in the course.';
   const stat = (n, label, ic, href, cls = '') => `<a class="${cls}" href="${href}"><b class="num" data-n="${n}">${n.toLocaleString()}</b><span>${icon(ic)}${label}</span>${icon('right')}</a>`;
   // medals: one row for each unit, six chapters across; units not reached yet wait behind "Show all"
   const shown = Math.min(D.outline.length, Math.max(2, cur.th + 1));

@@ -2,7 +2,7 @@
 // the saved state, the activity record (js/activity.js) and the official word list (content/hsk2026.tsv). Charts are drawn here, by us.
 import { state } from './store.js';
 import { A, K, days, sum, skill, span, dayKey, isKnown, setKnown, setLevel, keepKnown, startActivity } from './activity.js';
-import { week, monthOpen, monthItem } from './week.js';
+import { weekCard, monthOpen, monthPicks } from './week.js';
 import { replayWaiting, replayStats, lastMonth, monthOf, nextOpens } from './replay-data.js';
 import { streaks, dayNum, numKey } from './streak.js';
 import { remembered } from './memory.js';
@@ -77,19 +77,17 @@ function overview() {
   const rows = days(A, state), now = dayKey(), t = dayNum(now), mon = monday(t), S = streaks(state.days), V = vocab(), C = course(), M = remembered();
   const byDay = Object.fromEntries(rows.map(r => [r.day, r])), wk = [...Array(7)].map((_, i) => { const k = numKey(mon + i), r = byDay[k]; return { k, v: Math.round((r?.s || 0) / 60), now: k === now, later: k > now }; });
   const wkSec = sum(rows.filter(r => r.day >= numKey(mon)), r => r.s), allSec = sum(rows, r => r.s), recent = rows.filter(r => dayNum(r.day) > t - 30);
-  const sl = skill(recent, 'l'), sr = skill(recent, 'r'), fresh = !rows.length && !V.total, wait = replayWaiting(), ym = lastMonth(), W = week();
+  const sl = skill(recent, 'l'), sr = skill(recent, 'r'), fresh = !rows.length && !V.total, wait = replayWaiting(), ym = lastMonth();
   const kept = trend(weekly(state.log.filter(r => r[3] >= 1).map(r => ({ day: dayKey(r[1]), ok: r[2] > 1 })), r => [r.ok ? 1 : 0, 1]), 'Remembered at review, each week');
   main.innerHTML = `<div class="page pgp"><h1 class="big">Progress</h1>
     ${monthOpen() ? `<a class="pg-replay glass${wait ? '' : ' seen'}" href="#month"><i class="pg-sky" aria-hidden="true"></i><span><small>Yunhai Replay</small><b>${monthOf(ym).name}</b></span><i class="pg-play">${icon('play')}</i></a>` : ''}
-    ${W ? `<a class="card planc pg-wk" href="#week"><i class="sq">${icon('redo')}</i><span class="pc"><b>Your week</b><small>${W.sets.length ? `${plural(W.sets.flat().length, 'word')} to bring back` : 'All holding'}</small></span>${icon('right')}</a>` : ''}
+    ${weekCard(' main')}
     <div class="cols"><div class="col">
     <section class="pg-hero" aria-label="${V.total} words known"><b class="num">${V.total.toLocaleString()}</b><span>${V.total === 1 ? 'word' : 'words'} you know</span>
-      <p>${fresh ? '' : `${V.here.toLocaleString()} learned here${V.added ? `, ${V.added.toLocaleString()} added by you` : ''}.`}</p>
       <a class="btn small pg-add" href="#progress.known">${icon('plus')}Words I already know</a></section>
     <div class="trio pg-trio"><a href="#streak"><b class="num">${S.n.toLocaleString()}</b><span>${icon('flame')}Day streak</span></a><div><b class="num">${wkSec ? span(wkSec) : '0 min'}</b><span>${icon('clock')}This week</span></div><a href="#xp"><b class="num">${xp().toLocaleString()}</b><span>${icon('bolt')}XP</span></a></div>
-    <h3>Study time</h3>
-    ${allSec ? `    <section class="card pg-time"><div class="pg-h"><b class="num">${span(wkSec)}</b><span>this week</span><em class="num">${span(allSec)} in total</em></div>${weekBars(wk, 'minutes')}
-      </section>` : `<section class="card pg-mini"><a class="btn small" href="#learn">Start a lesson</a></section>`}
+    ${allSec ? `<h3>Study time</h3>    <section class="card pg-time"><div class="pg-h"><b class="num">${span(wkSec)}</b><span>this week</span><em class="num">${span(allSec)} in total</em></div>${weekBars(wk, 'minutes')}
+      </section>` : ''}
     <h3>Course</h3>
     <section class="card pg-course">${ring(100 * C.got / C.n, `${C.got} of ${C.n} stops finished`)}<div><b class="num">${Math.floor(100 * C.got / C.n)}<small>%</small></b><span>${C.got.toLocaleString()} of ${C.n.toLocaleString()} stops</span><span>${C.ch} of ${C.chs} chapters whole</span></div>
       <div class="pg-units" role="img" aria-label="The sixteen units, how far each is done">${C.units.map(p => `<i style="--p:${p.toFixed(3)}"></i>`).join('')}</div></section>
@@ -97,12 +95,12 @@ function overview() {
     <h3>Listening and reading</h3>
     ${sl.n >= 20 || sr.n >= 20 ? `    <section class="card pg-skills">${skillCard('Listening', 'headphones', sl, rows, 'l')}${skillCard('Reading', 'book', sr, rows, 'r')}</section>` : `<section class="card pg-mini"><p class="num">${Math.max(sl.n, sr.n)} of 20 answers</p><a class="btn small" href="#tools.listen">Practise listening</a></section>`}
     <h3>Flashcard memory</h3>
-    <section class="card ${M.pct != null ? 'pg-keep' : 'pg-mini'}">${M.pct != null ? '' : `<p class="num">${M.n} of 30 reviews</p><a class="btn small" href="#cards">Review cards</a>`}${M.pct != null ? `<div class="pg-h"><b class="num">${M.pct}<small>%</small></b><span>remembered at review</span></div>${kept}<p class="fine">From ${plural(M.n, 'review')}. Aim for 85 to 92%.</p>`
+    <section class="card ${M.pct != null ? 'pg-keep' : 'pg-mini'}">${M.pct != null ? '' : `<p class="num">${M.n} of 30 reviews</p><a class="btn small" href="#cards">Review cards</a>`}${M.pct != null ? `<div class="pg-h"><b class="num">${M.pct}<small>%</small></b><span>remembered at review</span></div>${kept}`
       : ''}</section>
     <h3>HSK levels</h3>
     <section class="card pg-hsk">${H ? `<ul>${V.per.map(p => `<li class="${p.lv === V.at[0] ? 'at' : ''}"><span>${p.name}</span><i class="bar" role="img" aria-label="${p.n} of ${p.of} words"><i style="width:${(100 * p.pct).toFixed(1)}%"></i></i><b class="num">${p.n.toLocaleString()}<small> of ${p.of.toLocaleString()}</small></b></li>`).join('')}</ul>
-      <p class="fine">Each bar is the words you know out of the official HSK 3.0 list for that level (${H.rows.length.toLocaleString()} different words in all; a word on two levels counts at the lower one). A word counts when you have recalled it here, or added it yourself.</p>` : `<p class="none">Opening the word list…</p>`}</section>
-    <ul class="nodes pg-links"><li><a href="#streak"><i class="sq">${icon('flame')}</i><span><b>Streak</b><small>${S.n ? plural(S.n, 'day') + ' running' : 'Do one exercise today'}</small></span>${icon('right')}</a></li><li><a href="#xp"><i class="sq">${icon('bolt')}</i><span><b>XP</b><small>${xp().toLocaleString()} so far</small></span>${icon('right')}</a></li></ul>
+` : `<p class="none">Opening the word list…</p>`}</section>
+    ${monthOpen() ? '' : `<p class="pg-next">${icon('play')}Replay opens ${nextOpens()}</p>`}
     </div></div></div>`;
   import('./replay.js').catch(() => {}); // warm, so the tap that opens the film is also the tap that starts its sound
 }
@@ -111,7 +109,7 @@ export async function playReplay() {
   await hsk().catch(() => {});
   const rows = days(A, state), met = new Set(rows.filter(r => r.day >= M.first && r.day <= M.last).flatMap(r => r.w || []).map(k => D.byKey[k]?.w).filter(Boolean));
   const stats = replayStats({ rows, ym, cards: state.cards, words: D.words, log: state.log, hsk: H ? { before: vocab(met, new Date(M.first + 'T00:00').getTime()).at, after: vocab().at } : null });
-  const { openReplay } = await import('./replay.js'); openReplay({ ...stats, keep: monthOpen() && !stats.sample && !!monthItem() });
+  const { openReplay } = await import('./replay.js'); openReplay({ ...stats, keep: monthOpen() && !stats.sample && !!(await monthPicks().catch(() => [])).length });
 }
 
 /* ---------- words I already know ---------- */
@@ -192,16 +190,7 @@ function drawIcon(a, lit) {
     <circle cx="128" cy="128" r="106" fill="none" stroke="${lit ? 'url(#pgAu)' : 'currentColor'}" stroke-width="22" opacity="${lit ? .5 : .32}"/><circle cx="128" cy="128" r="106" fill="none" stroke="${ink}" stroke-width="22" stroke-linecap="round" pathLength="1" stroke-dasharray="${part} 1" transform="rotate(-90 128 128)"/>
     <g fill="${ink}">${hs.map((h, i) => `<rect x="${66 + i * 46}" y="${(174 - h).toFixed(1)}" width="32" height="${h.toFixed(1)}" rx="12"/>`).join('')}</g></svg>`;
 }
-export function paintShine() { const a = $('#tabs a[data-i=progress]'), r = reason(), lit = !!r && r !== last(); if (!a) return; a.toggleAttribute('data-replay', lit); drawIcon(a, lit); if (lit) setTimeout(() => tease(a, r), 1400); }
-// Once a visit, a small note rises from the tab and says exactly what is new. It is a way in, it goes by itself, and it never covers a lesson.
-const tease = (a, r) => {
-  if ($('.pgtip') || r === last() || document.body.classList.contains('making') || $('.play,.deck,.pf,.goals,dialog[open]') || a.hasAttribute('aria-current') || !a.offsetWidth) return;
-  try { if (sessionStorage.getItem(GLINT)) return; sessionStorage.setItem(GLINT, 1); } catch { return; }
-  const m = +(/^met (\d+)/.exec(r)?.[1] || 0), was = +(/^met (\d+)/.exec(last())?.[1] || 0), text = r[0] === 'r' ? `Your ${GB(lastMonth() + '-15', { month: 'long' })} is ready to watch` : m > was ? `${m} words. See how far you’ve come` : 'See how last week went';
-  const tip = document.createElement('a'); tip.className = 'pgtip'; tip.href = '#progress'; tip.textContent = text; document.body.append(tip);
-  const nav = $('#tabs').getBoundingClientRect(), t = a.getBoundingClientRect(), mid = t.left + t.width / 2, w = tip.offsetWidth, x = Math.min(innerWidth - w - 12, Math.max(12, mid - w / 2)); tip.style.left = x + 'px'; tip.style.bottom = innerHeight - nav.top + 12 + 'px'; tip.style.setProperty('--at', mid - x + 'px');
-  const go = () => { tip.classList.add('out'); setTimeout(() => tip.remove(), 260); removeEventListener('yh:nav', go); }; addEventListener('yh:nav', go); addEventListener('hashchange', go, { once: true }); setTimeout(go, 6500);
-};
+export function paintShine() { const a = $('#tabs a[data-i=progress]'), r = reason(), lit = !!r && r !== last(); if (!a) return; a.toggleAttribute('data-replay', lit); drawIcon(a, lit); }
 const seenShine = () => { const r = reason(); if (r) try { localStorage.setItem(GLINT, r); } catch { /* storage may be blocked */ } paintShine(); };
 paintShine(); addEventListener('yh:nav', paintShine); addEventListener('yh:replay', paintShine);
 

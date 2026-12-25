@@ -73,6 +73,7 @@ loadCourse().then(() => {
   let live = false; try { live = !!sessionStorage.getItem('pomron.live'); sessionStorage.setItem('pomron.live', '1'); } catch { /* storage may be blocked */ }
   const [uid, n] = decodeURIComponent(location.hash.slice(1)).split('.');
   if (!live && location.hash && uid !== 'get' && !(D.unit[uid] && nodeOf(uid + '.' + n))) history.replaceState(null, '', location.pathname + location.search);
+  setTimeout(() => import('./speech.js').then(m => m.ahead()).catch(() => {}), 2500);   // what checks speech comes over by itself while the learner does something else
   ownCards(); start(location.hash, route, onBack, layered); route();
   connect(() => { applyPrefs(); paintDisplay(); ownCards(); redraw(); });
 }).catch(e => { console.error(e); main.innerHTML = '<div class="page"><h1>The course didn’t load</h1><p>Check your connection, then reload the page.</p></div>'; });

@@ -11,7 +11,7 @@ import { goal } from './progress.js';
 import { ownCards } from './sets.js';
 import { $, $$, D, main, esc, seg, openSheet, closeSheet, toast, dueCards, nextId, nodeIds, done } from './core.js';
 
-const SAVED = { account: ['Saved to your Claude account', 'Progress follows you to any device where you open Yunhai signed in.'], browser: ['Saved in this browser only', 'Clearing the browser’s data would erase it. Keep a backup.'], none: ['Not saved', 'This browser is blocking storage. Progress lasts until the page closes.'] };
+const SAVED = { account: ['Saved to your Claude account', 'Progress follows you to any device where you open Yunhai signed in.'], browser: ['Saved in this browser only', 'Keep a backup.'], none: ['Not saved', 'This browser is blocking storage. Progress lasts until the page closes.'] };
 export const TONES = ['#48484a', '#8e8e93', '#a8916d', '#6f8f7a', '#64809f', '#ba163f'];
 export const avatar = (cls = '') => { const n = (state.opt.name || '').trim(); return `<i class="avatar ${cls}" style="--tone:${TONES[+state.opt.tone || 0]}" aria-hidden="true">${n ? esc([...n][0].toUpperCase()) : icon('user')}</i>`; };
 // Light, dark, or as the device says; and "reduce motion", which store.js also reports to scripts that ask the system.
@@ -61,10 +61,10 @@ export function settings(sub) {
       <li><div><span><b>Cards in a review</b></span>${stepper('count', +o.count || 20, 'Fewer cards', 'More cards')}</div></li>
       <li><button class="smode"><span><b>Card mode</b></span><em class="n">${modeName()}</em>${icon('right')}</button></li>
       ${sw('quiet', o.quiet !== true, 'Say each card aloud', '')}
-      ${sw('fade', o.fade !== 'off', 'Hide pinyin on words you know', 'Tap a word to see it.')}</ul>
+      ${sw('fade', o.fade !== 'off', 'Hide pinyin on words you know', '')}</ul>
     <h3 class="grp">Display and sound</h3>${displayPanel()}
     </div><div class="col"><h3>Appearance</h3>${seg('Appearance', 'theme', [['auto', 'Automatic'], ['light', 'Light'], ['dark', 'Dark']], o.theme || 'auto')}
-    <ul class="nodes below">${sw('calm', !!o.calm, 'Reduce motion', 'Things appear in place instead of gliding and springing.')}${sw('fest', o.fest !== false, 'Seasonal look', self.Yunhai?.name() ? `Now: ${self.Yunhai.name()}. A few accents and the light change with festivals and seasons.` : 'A few accents and the light change with festivals and seasons.')}</ul>
+    <ul class="nodes below">${sw('calm', !!o.calm, 'Reduce motion', '')}${sw('fest', o.fest !== false, 'Seasonal look', self.Yunhai?.name() || '')}</ul>
     <ul class="nodes inst"${offer ? '' : ' hidden'}><li><button class="doinst"><i class="ymk"></i><span><b>Install Yunhai</b></span></button></li></ul>
     <ul class="nodes"><li><a href="#settings.more"><i class="sq">${icon('info')}</i><span><b>More</b></span>${icon('right')}</a></li></ul>
     <div class="about"><i class="ymk"></i><span><b>Yunhai <span lang="zh-Hans">云海</span></b><small><img src="img/senotel.svg" alt="">by Senotel</small></span></div></div></div></div>`;
@@ -124,7 +124,7 @@ export function notices() {
     if (S.rest[yest] && S.n) out.push({ id: 'rest:' + yest, ic: 'heart', t: 'Yesterday was a rest day', s: `Your streak carried on at ${S.n} day${S.n === 1 ? '' : 's'}.`, href: '#streak', when: 'Today' });
     if (did >= goal()) out.push({ id: 'goal:' + now, ic: 'target', t: 'Daily goal reached', s: `${did} exercises today.`, href: '#streak', when: 'Today' });
   }
-  if (want('ntDue') && due) out.push({ id: 'due:' + now, ic: 'cards', t: `${due} word${due === 1 ? ' is' : 's are'} due for review`, s: 'Reviewing on the day keeps them from slipping.', href: '#cards', when: 'Today' });
+  if (want('ntDue') && due) out.push({ id: 'due:' + now, ic: 'cards', t: `${due} word${due === 1 ? ' is' : 's are'} due for review`, s: '', href: '#cards', when: 'Today' });
   if (want('ntCourse')) {
     const nx = nextId(), u = nx && D.unit[nx.split('.')[0]];
     if (u && nx.endsWith('.l1') && u.i > 0) out.push({ id: 'ready:' + u.id, ic: 'learn', t: `Chapter ${u.i + 1} is ready`, s: u.en, href: '#learn', when: '' });
@@ -139,13 +139,13 @@ export const unread = () => { if (!D.units.length) return 0; const r = readIds()
 export function inbox() {
   const ns = notices(), r = readIds(), o = state.opt;
   main.innerHTML = `<div class="page subp inbox">${top('Notifications')}
-    ${ns.length ? `<ul class="nodes notes">${ns.map(n => `<li class="${r.includes(n.id) ? '' : 'new'}"><a href="${n.href}"><i class="sq">${icon(n.ic)}</i><span><b>${esc(n.t)}</b><small>${esc(n.s)}</small></span><em class="n">${n.when}</em></a></li>`).join('')}</ul>`
-      : `<div class="blank">${icon('bell')}<h2>Nothing new</h2><p>Words due, your streak, new chapters and medals show up here.</p></div>`}
+    ${ns.length ? `<ul class="nodes notes">${ns.map(n => `<li class="${r.includes(n.id) ? '' : 'new'}"><a href="${n.href}"><i class="sq">${icon(n.ic)}</i><span><b>${esc(n.t)}</b>${n.s ? `<small>${esc(n.s)}</small>` : ''}</span><em class="n">${n.when}</em></a></li>`).join('')}</ul>`
+      : `<div class="blank">${icon('bell')}<h2>Nothing new</h2></div>`}
     <h3>Remind me about</h3>
-    <ul class="nodes">${sw('ntDue', want('ntDue'), 'Words due', 'When cards are ready to review.')}${sw('ntStreak', want('ntStreak'), 'Streak and daily goal', 'If nothing is done yet by the time below.')}
+    <ul class="nodes">${sw('ntDue', want('ntDue'), 'Words due', '')}${sw('ntStreak', want('ntStreak'), 'Streak and daily goal', '')}
       <li class="nt-from"><div><span><b>Streak reminder from</b></span><div class="step3" data-step="ntFrom"><button data-c="-1" aria-label="Earlier">${icon('minus')}</button><output class="num" aria-live="polite"></output><button data-c="1" aria-label="Later">${icon('plus')}</button></div></div></li>
-      ${sw('ntCourse', want('ntCourse'), 'Chapters and medals', 'A new chapter is ready, or a medal is earned.')}</ul>
-    <p class="fine note2">Shown here while Yunhai is open.</p></div>`;
+      ${sw('ntCourse', want('ntCourse'), 'Chapters and medals', '')}</ul>
+    </div>`;
   const paint = () => { const h = hourFrom(), el = $('[data-step=ntFrom]'); $('output', el).textContent = String(h).padStart(2, '0') + ':00'; $('[data-c="-1"]', el).disabled = h <= 6; $('[data-c="1"]', el).disabled = h >= 23; $('.nt-from').classList.toggle('dim', !want('ntStreak')); }; paint();
   $('.inbox').onclick = e => {
     const s = e.target.closest('[data-sw]'), st = e.target.closest('[data-step] button');

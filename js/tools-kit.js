@@ -94,7 +94,7 @@ main.addEventListener('click', e => {
   const s = e.target.closest('.tspd');
   if (s) { const i = SPEEDS.indexOf(nearSpeed()), v = SPEEDS[(i + 1) % SPEEDS.length]; setOption('speed', v); document.querySelectorAll('.tspd').forEach(x => { x.textContent = v + '×'; }); s.dispatchEvent(new CustomEvent('tspeed', { bubbles: true })); }
 });
-export const notice = list => list.wide ? `<p class="tnote">${icon('info')}Few sentences on this topic at this level, so all topics are used.</p>` : list.recordedOnly ? `<p class="tnote">${icon('info')}This device has no Chinese voice, so only recorded lines are used.</p>` : '';
+export const notice = () => '';
 export const loading = (box, what = 'Opening') => { box.innerHTML = `<p class="none">${what}…</p>`; };
 export const failed = (box, again) => { box.innerHTML = `<div class="card tfail"><p>This did not load. Check your connection.</p><button class="btn main small">Try again</button></div>`; $('button', box).onclick = again; };
 // what was asked, shown after the answer: the sentence, its English, and a button to hear it

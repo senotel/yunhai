@@ -47,7 +47,7 @@
 
 /* Word tiles. A tile is an object: it lifts, flies to the answer line, the others make room, and it leaves a well of
    its exact size behind. --th is one tile height; the ruled lines of the answer area follow from it. */
-.tray,.tiles{--th:max(44px,calc(46px*var(--z)));--rg:14px;font-size:calc(21px*var(--z))}.show-both :is(.tray,.tiles){--th:calc(58px*var(--z))}.show-tone :is(.tray,.tiles){--th:calc(54px*var(--z))}
+.tray,.tiles{--th:max(44px,calc(46px*var(--z)));--rg:14px;font-size:calc(21px*var(--z))}:is(.show-both,.show-new) :is(.tray,.tiles){--th:calc(58px*var(--z))}.show-tone :is(.tray,.tiles){--th:calc(54px*var(--z))}
 .tray{position:relative;--row:calc(var(--th) + var(--rg));min-height:calc(var(--row)*2);padding:calc(var(--rg)/2) 0;display:flex;flex-wrap:wrap;gap:var(--rg) 6px;align-content:flex-start;background:repeating-linear-gradient(#0000 0 calc(var(--row) - 1px),var(--line) 0 var(--row))}
 .tray.good{background-image:repeating-linear-gradient(#0000 0 calc(var(--row) - 1.5px),var(--good) 0 var(--row))}.tray.bad{background-image:repeating-linear-gradient(#0000 0 calc(var(--row) - 1.5px),var(--bad) 0 var(--row))}
 .tiles{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-block:auto}

@@ -1,6 +1,7 @@
 import { hook, open as openQ } from './hooks.js';
 import { state, save, countReview, setOption, stopDone } from './store.js';
-import { speak, stop, canListen, listen, warm } from './audio.js';
+import { speak, stop, warm } from './audio.js';
+import * as speech from './speech.js';
 import { chime, sfx, sfxReset } from './sfx.js';
 import { recall } from './srs.js';
 import { stepsFor, teachFirst, again, isPunct, shuffle, EAR, TIER, WRITING, strangers, sents, taughtBefore } from './exercises.js';
@@ -14,7 +15,7 @@ import { diff, spot, press, chars as marked, words as wordDiff } from './learn-d
 import { icon } from './icons.js';
 import { glass } from './glass.js';
 import { $, $$, D, libOf, main, esc, pos, photo, monogram, medal as medalOf, plain, say, slow, starBtn, token, line, senseIn, glue, sentence, literalBtn, loadTheme, loadStrokes, loadMore, seg, dueCards, nodeOf, nodeTitle, after, done, nodeIds, openSheet, closeSheet, hidePop, streak } from './core.js';
-import { openDisplay } from './display.js';
+import { openDisplay, readMark, askReading } from './display.js';
 import { unitDeck, closeDeck } from './deck.js';
 
 let run = null, live = 0, quietUntil = 0, pct = 0;
@@ -37,7 +38,7 @@ const quiet = () => Date.now() < quietUntil;
 // A lesson made in Discover: the same player over a small chapter of its own, put together from the words' home chapters (js/made.js)
 export async function openMade(item, n) {
   const mine = ++live, les = item.lessons[n], ws = les.words.map(k => D.byKey[k]).filter(Boolean), id = `z-${item.id}.z${n + 1}`, sig = 'z' + ws.map(w => w.k).join('') + item.flow.join(), u = { id: 'z-' + item.id, en: item.name, th: ws[0]?.th };
-  document.body.classList.add('playing'); paintFade(); main.innerHTML = '<p class="wait">Opening…</p>';
+  document.body.classList.add('playing'); paintFade(); main.innerHTML = '<p class="wait">Opening…</p>'; await askReading(); if (mine !== live) return;
   try {
     const ths = [...new Set(ws.map(w => w.th))], [themes, inks] = await Promise.all([Promise.all(ths.map(loadTheme)), Promise.all(ths.map(loadStrokes))]);
     if (mine !== live) return;
@@ -65,7 +66,7 @@ function finishMade(r, score, taught) {
 
 export async function openNode(id) {
   const u = D.unit[id.split('.')[0]], node = nodeOf(id), mine = ++live;
-  document.body.classList.add('playing'); paintFade();
+  document.body.classList.add('playing'); paintFade(); await askReading(); if (mine !== live) return;
   if (node.type === 'cards') return unitDeck(u, id, res => finish({ id, u, node, deck: true, ...res }));
   main.innerHTML = '<p class="wait">Opening…</p>'; warm(u.id, 'w' + u.th);
   try {
@@ -76,9 +77,8 @@ export async function openNode(id) {
     const begin = r => { if (mine !== live) return; run = r; run.n ||= run.q.length; run.tally ||= {}; run.sp ||= [0, 0]; Object.assign(run, { unit, u, node, ink, sig }); pct = 100 * run.i / run.n; shell(); draw(); };
     if (!old) return begin(fresh());
     // a place was kept: carry on from it, or start the stop again
-    const n = old.q.length, miss = old.missed?.length || 0; let chosen = false; main.innerHTML = '';
-    const sheet = openSheet(`<div class="ask2 back2"><p class="kick">${esc(node.t)}</p><h1>Carry on where you left off?</h1><div class="prog wide" role="img" aria-label="${old.i} of ${n} done"><i style="width:${100 * old.i / n}%"></i></div>
-      <p class="num">${old.i} of ${n} done${miss ? `, ${miss} to look at again` : ''}. Your answers so far are kept.</p><button class="btn wide main on">Carry on${icon('right')}</button><button class="btn soft wide re">Start again</button></div>`, 'dialog');
+    const n = old.q.length; let chosen = false; main.innerHTML = '';
+    const sheet = openSheet(`<div class="ask2 back2"><p class="kick">${esc(node.t)}</p><h1>Carry on where you left off?</h1><div class="prog wide" role="img" aria-label="${old.i} of ${n} done"><i style="width:${100 * old.i / n}%"></i></div><button class="btn wide main on">Carry on${icon('right')}</button><button class="btn soft wide re">Start again</button></div>`, 'dialog');
     const pick = again => { chosen = true; closeSheet(); if (again) forget(id); begin(again ? fresh() : { ...carry(old), id }); };
     $('.on', sheet).onclick = () => pick(false); $('.re', sheet).onclick = () => pick(true); $('.on', sheet).focus({ preventScroll: true });
     // closed any other way (the cross, a swipe, Escape): nothing is thrown away
@@ -122,7 +122,7 @@ function keep() { const { id, q, i, n, right, asked, missed, tally, sp, ms, sig 
 function shell() {
   main.innerHTML = `<div class="play"><header class="ptop"><button class="ib quit" aria-label="Leave">${icon('x')}</button>
     <div class="track" role="progressbar" aria-label="Progress" aria-valuemin="0" aria-valuemax="100" style="--v:${pct / 100}"><b><span></span></b><i class="tip"><i class="burst"></i></i></div>
-    <button class="ib noear" aria-label="I can’t listen now" hidden>${icon('noear')}</button><button class="ib disp" aria-label="Display">${icon('display')}</button><button class="ib more" aria-label="More">${icon('more')}</button></header><div class="stage"></div></div>`;
+    <button class="ib noear" aria-label="I can’t listen now" hidden>${icon('noear')}</button><button class="ib disp" aria-label="How you read: pinyin, characters or both">${readMark()}</button><button class="ib more" aria-label="More">${icon('more')}</button></header><div class="stage"></div></div>`;
   $('.quit').onclick = quit; $('.disp').onclick = openDisplay; $('.more').onclick = menu; $('.noear').onclick = cantListen;
 }
 // Back inside a lesson: ask once there is something to lose; otherwise (not started, or the finish page) just go to Learn
@@ -130,7 +130,7 @@ export const backOut = () => { if (run && run.i > 0 && run.i < run.q.length) { q
 function quit() {
   if (!run.i || run.i >= run.q.length) { go(home()); return; }
   const left = run.q.length - run.i;
-  openSheet(`<div class="ask2"><div class="prog" role="img" aria-label="${run.i} of ${run.q.length} done"><i style="width:${100 * run.i / run.q.length}%"></i></div><h1>Leaving already?</h1><p>${left < 5 ? `Only ${left} more to go.` : run.i * 2 > run.q.length ? 'You’re over halfway there.' : 'You’re doing well.'} Your place is saved either way.</p><button class="btn wide main stay">Keep going</button><a class="btn soft wide" href="#${home()}">Leave for now</a></div>`, 'dialog');
+  openSheet(`<div class="ask2"><div class="prog" role="img" aria-label="${run.i} of ${run.q.length} done"><i style="width:${100 * run.i / run.q.length}%"></i></div><h1>${left} to go</h1><p>Your place is saved.</p><button class="btn wide main stay">Keep going</button><a class="btn soft wide" href="#${home()}">Leave for now</a></div>`, 'dialog');
   $('.stay').onclick = closeSheet;
 }
 // Speaking speed lives in state.opt.speed, the same setting as in Settings; a change is heard at once.
@@ -435,7 +435,7 @@ const STEPS = {
   // Meeting a word: the character first, its sound, what it means, then the word at work (with a picture when the unit has one for it)
   word(st, w, el, foot) {
     const p = run.unit.pics.flat().find(x => x.s.t.includes(w.w)), s = run.said?.[w.k] || (p ? { ...p.s, i: p.s.t.indexOf(w.w) } : w.s);
-    el.innerHTML = `${ask(st.back ? 'Look again' : 'New word')}<div class="meet"><p class="pin">${esc(w.p)}</p><h2 lang="zh-CN" style="--c:${Math.max(2, [...w.w].length)}"><button data-say="${esc(w.w)}">${esc(w.w)}</button></h2><div class="says">${say(w.w, 'Play audio', 'bigsay')}${slow(w.w)}${starBtn(w.k)}</div>
+    el.innerHTML = `${ask(st.back ? 'Look again' : 'New word')}<div class="meet"><p class="pin" data-peek>${esc(w.p)}</p><h2 lang="zh-CN" style="--c:${Math.max(2, [...w.w].length)}"><button data-say="${esc(w.w)}">${esc(w.w)}</button></h2><div class="says">${say(w.w, 'Play audio', 'bigsay')}${slow(w.w)}${starBtn(w.k)}</div>
       <p class="gl">${esc(w.g)}</p><p class="pos">${esc(pos(w.pos))}</p>${st.late ? '<p class="latew">New for you: this word has moved here</p>' : ''}</div>
       <div class="eg">${p ? `<div class="hero-pic">${photo(p.pic, p.hint, 'two')}</div>` : ''}<div class="egl"><div>${line(s)}<p class="en">${esc(s.e)}</p>${literalBtn(s)}</div>${say(plain(s))}</div></div>`;
     cont(foot); speak(w.w);
@@ -588,7 +588,7 @@ const STEPS = {
   },
   // Before a word made of characters already met is taught: what might it mean? Never counted, never wrong on the record.
   guess(st, w, el, foot) {
-    el.innerHTML = `${ask('Take a guess')}<div class="stim mid"><div class="hero" lang="zh-CN">${wordFace(w.w)}</div><p class="cap">You know these characters. What might the word mean?</p></div>`;
+    el.innerHTML = `${ask('Take a guess')}<div class="stim mid"><div class="hero" lang="zh-CN">${wordFace(w.w)}</div></div>`;
     choices(el, foot, st.opts, w.g, ok => {
       chime(ok ? 'yes' : 'tap'); if (ok) bar(true);
       foot.className = 'foot result ' + (ok ? 'yes' : 'hm');
@@ -758,9 +758,9 @@ const STEPS = {
   },
   // Say it from the meaning, then hear the model. The second time round there is only the meaning to go on.
   speak(st, w, el, foot) {
-    const s = st.s || w.s, text = plain(s), mic = canListen(); let shown = false;
+    const s = st.s || w.s, text = plain(s), mic = speech.ready().mic; let shown = false; if (mic && !speech.ready().own) speech.prepare().catch(() => {});
     el.innerHTML = `${ask(st.pass === 2 ? 'Once more, from memory' : 'Say this in Chinese')}<div class="sayit"><p class="qq big">${esc(s.e)}</p><div class="veil" id="cl" hidden>${line(s, { mark: -1 })}<div class="says">${say(text)}${slow(text)}</div></div></div>
-      <div class="micz">${mic ? `<button class="orbplay mic" aria-label="Record">${icon('speaking')}</button>` : ''}<p class="heard" role="status">${mic ? 'Tap and say it. The answer comes after.' : 'Say it aloud, then check yourself.'}</p></div>`;
+      <div class="micz">${mic ? `<button class="orbplay mic" aria-label="Record">${icon('speaking')}</button>` : ''}<p class="heard" role="status">${mic ? 'Tap and say it' : 'Say it aloud'}</p></div>`;
     const out = $('.heard', el), b = $('.mic', el);
     const tell = (ok, made) => { mark(run.tally, st.k, ok, made, 'speak'); if (!ok && !run.missed.includes(st.k)) run.missed.push(st.k); };
     // the model is shown and played only after the try; how long the try took is kept, never shown as a clock
@@ -772,22 +772,25 @@ const STEPS = {
     };
     foot.innerHTML = `<button class="btn ${mic ? 'soft' : 'main'} go">${mic ? 'I can’t speak now' : 'Show the answer'}</button>`; $('.go', foot).onclick = () => self();
     if (!mic) return;
+    let ctl = null, mine = '';
     b.onclick = async () => {
-      stop(); b.disabled = true; b.classList.add('on'); out.textContent = 'Listening…';
+      if (ctl) return ctl.abort();
+      stop(); ctl = new AbortController(); b.classList.add('on');
       try {
-        const want = [...text].filter(c => !isPunct(c)), best = (await listen()).map(h => hits(want, [...h].filter(c => !isPunct(c)))).sort((a, z) => z.size - a.size)[0];
+        const r = await speech.listen({ text: s.t, pinyin: s.p, signal: ctl.signal, onState: x => { out.textContent = x === 'listening' ? 'Listening' : x === 'asking' ? 'Allow the microphone' : 'One moment'; } });
         if (!el.isConnected) return;
-        const first = !shown; reveal();
-        let n = 0; $$('#cl .tok', el).forEach(t => { const cs = [...t.dataset.t]; $('b', t).innerHTML = cs.map(c => `<i class="${best.has(n++) ? 'hit' : 'miss'}">${esc(c)}</i>`).join(''); });
-        const pct = Math.round(100 * best.size / want.length), ok = pct >= 80; chime(ok ? 'yes' : 'no'); if (first) tell(ok, true);
-        out.textContent = ok ? `${pct}% recognised. Clear.` : `${pct}% recognised. Listen, then try the marked parts again.`;
+        if (mine) URL.revokeObjectURL(mine); mine = r.url || '';
+        if (r.score == null) { b.classList.remove('on'); return self(); }   // recorded, with nothing to check it: the learner compares
+        const first = !shown; reveal(); let n = 0;
+        $$('#cl .tok', el).forEach(t => { if (isPunct(t.dataset.t)) return; $('b', t).innerHTML = [...t.dataset.t].map(c => `<i class="${r.chars[n++]?.ok ? 'hit' : 'miss'}">${esc(c)}</i>`).join(''); });
+        const off = r.chars.filter(c => !c.ok || c.tone?.ok === false), ok = r.score >= 70; chime(ok ? 'yes' : 'no'); if (first) tell(ok, true);
+        out.innerHTML = !off.length ? 'Clear' : `Work on <b lang="zh-CN">${esc([...new Set(off.map(c => c.c))].slice(0, 4).join(' '))}</b>`;
         cont(foot); speak(text);
       } catch (e) {
-        const blocked = /not-allowed|service/.test(String(e));
-        out.textContent = blocked ? 'The microphone isn’t available here.' : 'Nothing was heard. Try again a little louder.';
-        if (blocked) return self('The microphone isn’t available here. ');
-      }
-      b.disabled = false; b.classList.remove('on');
+        if (!el.isConnected) return;
+        if (e.code === 'denied' || e.code === 'unsupported') return self(e.message + ' ');
+        out.textContent = e.code === 'stopped' ? 'Tap and say it' : e.message || 'Try again';
+      } finally { ctl = null; b.classList.remove('on'); }
     };
   }
 };

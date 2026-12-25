@@ -59,7 +59,7 @@
 
 /* end of the section */
 .fin{display:grid;justify-items:center;gap:4px;padding:34px 0 8px;text-align:center}.fin .print{width:112px;margin-bottom:14px;border-radius:var(--r-lg);box-shadow:var(--sh-2)}.won6{display:flex;gap:6px;margin-bottom:16px}.won6 .medal{width:44px}.fin small{font-size:var(--t-sm);color:var(--muted)}.fin .btn{margin-top:18px}
-.tohere{position:fixed;right:max(20px,50vw - 260px);bottom:calc(max(14px,env(safe-area-inset-bottom)) + 82px);z-index:7;transition:transform var(--d-base) var(--spring-soft),scale var(--d-base) var(--spring-soft),opacity var(--d-fast)}.tohere.up .ic{rotate:180deg}
+a.tohere{position:fixed;left:50%;margin-left:-120px;width:240px;bottom:calc(max(14px,env(safe-area-inset-bottom)) + 82px);z-index:7;transition:transform var(--d-fast),box-shadow var(--d-fast),scale var(--d-base) var(--spring-soft),opacity var(--d-fast)}
 .tohere.off{opacity:0;scale:.5;pointer-events:none;visibility:hidden;transition:scale var(--d-fast) var(--ease-in),opacity var(--d-fast),visibility 0s var(--d-fast)}
 
 /* wide: a bigger road with more room for its places, and at desktop width the next step and the units beside it */
@@ -69,7 +69,7 @@
 @media(min-width:1200px){.learn{max-width:968px;display:grid;grid-template-columns:560px 320px;column-gap:48px;align-items:start}.hud,.path,.fin{grid-column:1}.fin{width:100%}
 .side{display:block;grid-column:2;grid-row:1/span 3;position:sticky;top:0;padding-top:max(12px,env(safe-area-inset-top))}
 .upnext .photo{margin:-4px -4px 18px;border-radius:var(--r-md)}.upnext h3{margin:0 0 6px}.upnext .sub{margin:6px 0 20px}.ulist .next b{color:var(--tint)}
-.tohere{right:calc(50vw - 96px)}}
+}
 
 /* the course list grows down out of its pill */
 .course{position:fixed;inset:0;z-index:7;touch-action:none;background:light-dark(#1111121f,#00000061);animation:c-veil var(--d-base) backwards}

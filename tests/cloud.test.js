@@ -285,5 +285,5 @@ test('a verdict says only what the engine said', () => {
   const u = verdictLine({ sound: true, tone: null }); assert.equal(u.kind, 'unsure'); assert.match(u.text, /could not be told/);
   assert.equal(verdictLine({ sound: true, tone: { said: 3, want: 3, ok: true } }).kind, 'ok');
   assert.match(verdictLine({ sound: true, tone: { said: 4, want: 2, ok: false } }).text, /came out as fourth; it should be second/);
-  const src = R('js/cloud-pron.js'); assert.match(src, /how: speech\.ready\(\)\.own \? 'own' : 'record'/, 'never the browser’s recogniser'); assert.doesNotMatch(src, /'browser'/);
+  const src = R('js/cloud-pron.js'); assert.doesNotMatch(R('js/speech.js'), /SpeechRecognition/, 'never the browser’s recogniser'); assert.doesNotMatch(src, /'browser'/);
 });

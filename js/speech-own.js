@@ -1,4 +1,4 @@
-// The listening model on this device: fetched once when the learner asks for it, kept in a cache of its own, run in a worker.
+// The listening model on this device: fetched once, by itself, soon after the app opens (ahead), kept in a cache of its own, run in a worker.
 const FILES = { code: ['ort.mjs', 76975], wasm: ['ort.wasm.gz', 3799557], model: ['ear.onnx.gz', 3442115] }, CACHE = 'yunhai-speech-1', FLAG = 'yunhai.speech';
 export const MB = 7;
 let worker = null, live = false, loading = null, id = 0; const wait = new Map();
@@ -29,6 +29,8 @@ async function bring(onProgress) {
   }
   return out;
 }
+// brings the files over quietly, without starting anything; what is already here is left alone
+export async function ahead() { if (!can() || saved() || globalThis.navigator?.connection?.saveData) return; await bring(() => {}); try { localStorage.setItem(FLAG, CACHE); } catch { /* private window */ } }
 export function load(onProgress = () => {}) {
   if (live) { onProgress(1); return Promise.resolve(); }
   return loading ||= (async () => {

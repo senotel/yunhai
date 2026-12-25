@@ -40,17 +40,11 @@ export function slipping(cards, log, now = Date.now(), has = () => true) {
 // the last answers held: the word needs no second lesson, one answer from memory is enough
 export const holds = (card, rows, now = Date.now()) => { const f = facts(rows || []); return !!f && !f.M && recall(card, now) >= .67; };
 
-/* ---------- a week and a month ---------- */
-const EACH = 8;   // words in one lesson: each one missed is shown again and answered three times, about eight minutes in all
-export function weekOf({ cards, log, from, to, now = Date.now(), has }) {
-  const tries = log.filter(r => r[1] >= from && r[1] < to && r[3] >= 1 && !shown(r)), all = slipping(cards, log, now, has), bad = all.filter(x => x.slipped), next = all.filter(x => !x.slipped && x.p >= SLIP && x.f);
-  const ks = (bad.length < 4 ? [...bad, ...next.slice(0, 4 - bad.length)] : bad.slice(0, 2 * EACH)).map(x => x.k), half = ks.length > 10 ? Math.ceil(ks.length / 2) : ks.length;
-  return { right: tries.filter(r => r[2] > 1).length, of: tries.length, slipped: bad.map(x => x.k).filter(k => ks.includes(k)), sets: ks.length ? [ks.slice(0, half), ks.slice(half)].filter(s => s.length) : [] };
-}
-// the words of a month that were missed on two days or are still slipping, in groups; each group is met on three days
-export function monthOfWords({ cards, log, from, to, now = Date.now(), has }) {
-  const by = rowsBy(log.filter(r => r[1] >= from && r[1] < to)), ks = slipping(cards, log, now, has).filter(x => { const rows = by[x.k] || [], f = facts(rows); if (!f) return false; const lastMiss = rows.findLastIndex(r => r[2] === 1); return lastMiss >= 0 && (x.slipped || f.F > 1) && new Set(rows.slice(lastMiss + 1).filter(r => r[2] > 1).map(r => Math.floor(r[1] / DAY))).size < 2; }).slice(0, 3 * EACH).map(x => x.k);
-  if (ks.length < 4) return [];
-  const n = Math.max(1, Math.round(ks.length / EACH)), g = Array.from({ length: n }, (_, i) => ks.filter((_, j) => j % n === i)), [A, B, C] = g;
-  return n === 1 ? [A, A, A] : n === 2 ? [A, [...B, ...A], [...A, ...B], B, ks] : [A, [...B, ...A], [...C, ...B], [...A, ...C], B, C, ks];
+/* ---------- today ---------- */
+// up to eight words: first those that were really missed and are slipping, then the likeliest to go next, so there are always some.
+// A word met or answered in the last twelve hours is left alone unless it was missed.
+export function dayOf({ cards, log, now = Date.now(), has, most = 8, least = 6 }) {
+  const all = slipping(cards, log, now, has), bad = all.filter(x => x.slipped), next = all.filter(x => !x.slipped && now - cards[x.k].t > HALF);
+  const ks = [...bad.slice(0, most), ...next.slice(0, Math.max(0, least - bad.length))].map(x => x.k);
+  return { ks, slipped: bad.slice(0, most).map(x => x.k) };
 }

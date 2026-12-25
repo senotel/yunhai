@@ -39,6 +39,10 @@ export const cover = it => { if (it.pic && D.unit[it.pic]) return D.unit[it.pic]
 const KEY = 'yunhai.made', DRAFT = 'yunhai.make', get = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) || d; } catch { return d; } }, put = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* storage may be full or blocked */ } };
 const M = Object.assign({ items: {}, liked: {} }, get(KEY, {})), keep = () => put(KEY, M);
 export const mine = () => Object.values(M.items).filter(x => !x.auto).sort((a, b) => b.t - a.t);
+// themes looked up in Discover, latest first, kept on this phone (js/interest.js)
+const ASKED = 'yunhai.asked';
+export const searches = () => get(ASKED, []);
+export const noteSearch = q => { const t = q.trim(); if (t.length > 2 && t.length < 31) put(ASKED, [t, ...searches().filter(x => x.toLowerCase() !== t.toLowerCase())].slice(0, 12)); };
 export const likes = () => Object.values(M.liked).sort((a, b) => b.lt - a.lt);
 export const isLiked = id => !!M.liked[id];
 export function like(it) { if (M.liked[it.id]) delete M.liked[it.id]; else M.liked[it.id] = { ...it, lt: Date.now() }; keep(); return isLiked(it.id); }

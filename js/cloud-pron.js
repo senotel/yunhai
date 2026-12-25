@@ -73,35 +73,28 @@ async function show(text, out) {
   out.innerHTML = `<div class="cin">
     <section class="phero"><div class="psyls" data-n="${Math.min(n, 9)}">${syl.filter(s => !s.r || true).map(s => s.r ? `<div class="psyl r"><i class="ptone"></i><b class="pyy">r</b><span class="pc" lang="zh-CN">${esc(s.c)}</span><small>&nbsp;</small></div>` : col(s)).join('')}</div>
       <div class="pplay">${say(line, 'Listen')}${slow(line)}<span class="pvoice"></span></div></section>
+    <h3>Your turn</h3><section class="prec">
+      <div class="tmicw small"><button class="tmic" aria-label="Start recording"><i></i>${icon('speaking')}</button><p class="tstate" aria-live="polite">Tap and say it</p></div>
+      <div class="pres"></div></section>
     ${whys.length ? `<h3>Tones as they are said</h3><ul class="pwhy">${whys.map(s => `<li><span class="pk" lang="zh-CN">${esc(s.cs.join(' '))}</span><p>${s.cs.length === 1 ? `<b>${esc(s.r ? 'r' : s.saidP)}</b>${s.differs && s.saidP !== s.p ? ` <i>written ${esc(s.p)}</i>` : ''}<br>` : ''}${esc(s.why)}</p></li>`).join('')}</ul>` : ''}
     ${tips.length ? `<h3>Sounds to take care with</h3><ul class="ptips">${tips.map(t => `<li><h4>${esc(t.title)}</h4><p>${esc(t.how)}</p>${t.slip ? `<p class="pslip">${esc(t.slip)}</p>` : ''}</li>`).join('')}</ul>` : ''}
     ${near.length ? `<h3>Compare by ear</h3><div class="pnear">${near.slice(0, 5).map(({ s, ns }) => `<div class="pnrow"><button class="pn on" data-say="${esc(s.c)}"><b>${esc(s.saidP)}</b><span lang="zh-CN">${esc(s.c)}</span></button>${ns.map(x => `<button class="pn" data-say="${esc(x.ch.w)}" aria-label="${esc(x.p)}, ${esc(x.why)}"><b>${esc(x.p)}</b><span lang="zh-CN">${esc(x.ch.w)}</span></button>`).join('')}<p>${esc([...new Set(ns.map(x => x.why))].join(' · '))}</p></div>`).join('')}</div>` : ''}
-    <h3>Your turn</h3><section class="prec">
-      <div class="tmicw small"><button class="tmic" aria-label="Start recording"><i></i>${icon('speaking')}</button><p class="tstate" aria-live="polite">Tap and say it</p></div>
-      <div class="pres"></div><p class="fine phow"></p><div class="pmodel"></div></section>
     ${words.length ? `<ul class="nodes dlinks">${words.length === 1 ? `<li><a href="#cloud.dictionary.${encodeURIComponent(words[0].w)}"><span><b>Open ${esc(words[0].w)} in the Dictionary</b></span>${icon('right')}</a></li><li><a href="#cloud.explorer.${encodeURIComponent(words[0].w)}"><span><b>What words are related to it?</b></span>${icon('right')}</a></li>` : `<li><a href="#cloud.analyzer" data-an="1"><span><b>How is this sentence built?</b></span>${icon('right')}</a></li>`}</ul>` : ''}</div>`;
   recorded(line).then(ok => { const el = $('.pvoice', out); if (el) el.textContent = ok ? 'Recorded voice' : 'Your phone’s own voice'; });
   recorder(out, { T, PY, syl, line });
 }
 
 function recorder(out, { T, PY, syl, line }) {
-  const mic = $('.tmic', out), state = $('.tstate', out), res = $('.pres', out), howEl = $('.phow', out), modelEl = $('.pmodel', out);
+  const mic = $('.tmic', out), state = $('.tstate', out), res = $('.pres', out);
   let ctl = null, mine = '';
-  const foot = () => {
-    const r = speech.ready();
-    howEl.textContent = !r.mic ? '' : r.own ? 'Sounds and tones are checked on this phone. Your recording stays here.' : 'You are recorded on this phone to compare by ear and by tone line. Your recording stays here.';
-    modelEl.innerHTML = r.mic && r.model && !r.own ? `<button class="btn small">Check sounds and tones: ${r.mb} MB</button>` : '';
-    const b = $('button', modelEl); if (b) b.onclick = async () => { b.disabled = true; b.style.width = b.offsetWidth + 'px'; try { await speech.prepare(p => { b.textContent = `Downloading ${Math.round(p * 100)}%`; }); } catch (e) { b.disabled = false; b.textContent = e.code === 'offline' ? 'No connection. Try again' : 'This phone cannot run it. Recording still works'; return; } foot(); };
-  };
-  if (!speech.ready().mic) { $('.tmicw', out).hidden = true; res.innerHTML = '<p class="pnote">This browser gives the page no microphone. Say it aloud after the model and compare by ear.</p>'; return; }
-  foot();
-  if (speech.ready().model && !speech.ready().own && speech.ready().saved) speech.prepare().then(foot, () => {});
+  if (!speech.ready().mic) { $('.tmicw', out).hidden = true; res.innerHTML = '<p class="pnote">No microphone here. Listen, then say it aloud.</p>'; return; }
+  if (speech.ready().model && !speech.ready().own) speech.prepare().catch(() => {});
   const idle = t => { ctl = null; mic.classList.remove('live', 'think'); mic.setAttribute('aria-label', 'Start recording'); mic.firstElementChild.style.scale = ''; state.textContent = t; };
   mic.onclick = async () => {
     if (ctl) { ctl.abort(); return; }
     stop(); ctl = new AbortController(); mic.classList.add('live'); mic.setAttribute('aria-label', 'Stop'); const lvl = mic.firstElementChild;
     try {
-      const r = await speech.listen({ text: T, pinyin: PY, how: speech.ready().own ? 'own' : 'record', signal: ctl.signal,   // never the browser's recogniser: that one sends sound away
+      const r = await speech.listen({ text: T, pinyin: PY, signal: ctl.signal,
         onState: s => { state.textContent = s === 'asking' ? 'Allow the microphone' : s === 'listening' ? 'Listening. Tap to stop' : 'One moment'; mic.classList.toggle('think', s === 'thinking'); },
         onLevel: l => { lvl.style.scale = 1 + Math.min(1, l) * .55; } });
       if (!out.isConnected) return;
@@ -118,7 +111,7 @@ function recorder(out, { T, PY, syl, line }) {
         ${checked && (bad.length || unsure.length) ? `<ul class="pver">${said.map((s, i) => vs[i].kind === 'ok' ? '' : `<li class="${vs[i].kind}"><span lang="zh-CN">${esc(s.c)}</span><p><b>${esc(s.saidP)}</b> ${esc(vs[i].text)}</p></li>`).join('')}</ul>` : ''}
         <div class="pagain">${say(line, 'The model')}<span>Model</span>${mine ? `<button class="say pme" aria-label="Your recording">${icon('play')}</button><span>You</span>` : ''}</div>`;
       const me = $('.pme', res); if (me) me.onclick = () => { stop(); const a = new Audio(mine); a.play().catch(() => {}); };
-      idle('Tap to try again'); foot();
+      idle('Tap to try again');
     } catch (e) {
       if (!out.isConnected) return;
       idle(e.code === 'stopped' ? 'Tap and say it' : 'Tap to try again');

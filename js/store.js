@@ -144,7 +144,7 @@ export function eraseAll() {
   state.log = [];
   state.epoch = Date.now();
   eraseExtra(state.epoch);
-  try { ['pomron.recent', 'yunhai.week', 'yunhai.month'].forEach(k => localStorage.removeItem(k)); } catch { /* storage may be blocked */ }
+  try { ['pomron.recent', 'yunhai.week', 'yunhai.month', 'yunhai.asked'].forEach(k => localStorage.removeItem(k)); } catch { /* storage may be blocked */ }
   save();
 }
 
