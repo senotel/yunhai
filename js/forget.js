@@ -7,7 +7,7 @@ const DAY = 864e5, HALF = DAY / 2, cl = (x, a, b) => Math.min(b, Math.max(a, x))
 const W = { base: -2.2, keep: .5, miss: .8, fails: .2, never: .45, after: .5, slow: .1, help: .2, mixed: .2 };
 export const FLAG = { hint: 1, look: 2, gaveUp: 16 }, SLIP = .2;
 const shown = r => r[4] === 'lesson';                                                              // shown, never asked
-const built = r => (r[2] === 3 && r[4] !== 'card') || (/^(type|check)$/.test(r[4]) && r[2] > 1);   // made by the learner, not picked or rated by themselves
+export const built = r => (r[2] === 3 && r[4] !== 'card') || (/^(type|check)$/.test(r[4]) && r[2] > 1);   // made by the learner, not picked or rated by themselves
 // what the formula needs, from the rows of one word, oldest first. A sitting ends after 12 hours without the word.
 export function facts(rows, pace = null) {
   const sit = []; for (const r of rows) if (!shown(r)) { const s = sit.at(-1); s && r[1] - s.at(-1)[1] < HALF ? s.push(r) : sit.push([r]); }

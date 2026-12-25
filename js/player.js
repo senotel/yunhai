@@ -6,6 +6,7 @@ import { recall } from './srs.js';
 import { stepsFor, teachFirst, again, isPunct, shuffle, EAR, TIER, WRITING, strangers, sents, taughtBefore } from './exercises.js';
 import { go } from './back.js';
 import { held } from './week.js';
+import { built } from './forget.js';
 import { regain, dueFor, warmFor, known, mark, commit, restNow, stash, stashed, unstash, lastLeft, hasPlace, stamp, paintFade } from './learn-memory.js';
 import { noteAnswer } from './activity.js';
 import { spring, tracker, project, rubber } from './sheet-drag.js';
@@ -21,7 +22,9 @@ const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
 // PLAN: bump when the shape of steps changes. A place saved under an older plan, or before the chapter's content changed, is dropped.
 // a word needs its card again when it was never got right, or when the chance that it is still there has fallen under two in three
 const lost = k => { const c = state.cards[k]; return !!D.byKey[k] && (!c || !c.g || recall(c, Date.now()) < .67); };
-const ready = (node, q) => ['test', 'characters'].includes(node.type) ? q : teachFirst(q, lost);
+const ready = (q, seen) => { const made = new Set(state.log.filter(built).map(r => r[0])); return teachFirst(q, lost, k => !!D.byKey[k] && !made.has(k), seen).map(s => s.back && !state.cards[s.k] ? { type: 'word', k: s.k, first: 1 } : s); };
+// a place kept from before: what is left of it is looked over again, since words may have slipped, or never been taught, since then
+const carry = r => { const done = r.q.slice(0, r.i), rest = ready(r.q.slice(r.i), done), more = rest.length - (r.q.length - r.i); return { ...r, q: [...done, ...rest], n: (r.n || r.q.length) + more }; };
 const PLAN = 5, forget = id => unstash(id);
 export const resumeId = lastLeft;
 const homeOf = it => it.auto || 'discover.item.' + it.id;
@@ -44,7 +47,7 @@ export async function openMade(item, n) {
     const homes = new Set(ws.map(w => w.u)), pics = themes.flatMap(t => t.units).filter(x => homes.has(x.id)).flatMap(x => x.pics.flat()).filter(p => ws.some(w => p.s.t.includes(w.w)));
     const none = { chats: [], says: [], notes: [], chars: [], talks: [], dialogues: [] }, unit = { ...none, id: u.id, lessons: [{ words: ws.map(w => w.k) }], pics: [pics] }, ink = Object.assign({}, ...inks);
     const near = D.words.filter(w => !w.own && homes.has(w.u) && !ws.includes(w)), pool = [...near, ...shuffle(D.words.filter(w => !w.own && !homes.has(w.u))).slice(0, 60)];
-    const old = stashed(id, sig), q = old?.q || stepsFor('z', unit, D.byKey, { flow: item.flow, pool, audio: !quiet(), strokes: new Set(Object.keys(ink)), hard: HARD, easy: EASY.c, due: [], known, held });
+    const kept = stashed(id, sig), old = kept && carry(kept), q = old?.q || ready(stepsFor('z', unit, D.byKey, { flow: item.flow, pool, audio: !quiet(), strokes: new Set(Object.keys(ink)), hard: HARD, easy: EASY.c, due: [], known, held }));
     run = { id, i: 0, n: q.length, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0, ...old, q, unit, u, node: { n: 'z', t: item.lessons.length > 1 ? `Lesson ${n + 1}` : item.name, type: 'made' }, ink, sig, made: item, said, at: 0, no: n };   // a lesson left half way carries on where it was
     pct = 100 * run.i / run.n; shell(); draw();
   } catch (e) { console.error(e); if (mine === live) fail(); }
@@ -69,17 +72,17 @@ export async function openNode(id) {
     const [theme, ink, more] = await Promise.all([loadTheme(u.th), loadStrokes(u.th), loadMore(u.th).catch(() => ({ s: {} }))]);
     if (mine !== live) return;
     const unit = theme.units.find(x => x.id === u.id), sig = stamp(unit, PLAN), old = stashed(id, sig);
-    const fresh = () => ({ id, i: 0, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0, q: ready(node, stepsFor(node.n, unit, D.byKey, { pool: D.words.filter(w => w.th === u.th), audio: !quiet(), strokes: new Set(Object.keys(ink)), hard: HARD, easy: EASY.c, owed: owedIn(unit), more: more.s, due: dueFor(u.id, D.byKey), warm: warmFor(u.id, D.byKey), known })) });
+    const fresh = () => ({ id, i: 0, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0, q: ready(stepsFor(node.n, unit, D.byKey, { pool: D.words.filter(w => w.th === u.th), audio: !quiet(), strokes: new Set(Object.keys(ink)), hard: HARD, easy: EASY.c, owed: owedIn(unit), more: more.s, due: dueFor(u.id, D.byKey), warm: warmFor(u.id, D.byKey), known })) });
     const begin = r => { if (mine !== live) return; run = r; run.n ||= run.q.length; run.tally ||= {}; run.sp ||= [0, 0]; Object.assign(run, { unit, u, node, ink, sig }); pct = 100 * run.i / run.n; shell(); draw(); };
     if (!old) return begin(fresh());
     // a place was kept: carry on from it, or start the stop again
     const n = old.q.length, miss = old.missed?.length || 0; let chosen = false; main.innerHTML = '';
     const sheet = openSheet(`<div class="ask2 back2"><p class="kick">${esc(node.t)}</p><h1>Carry on where you left off?</h1><div class="prog wide" role="img" aria-label="${old.i} of ${n} done"><i style="width:${100 * old.i / n}%"></i></div>
       <p class="num">${old.i} of ${n} done${miss ? `, ${miss} to look at again` : ''}. Your answers so far are kept.</p><button class="btn wide main on">Carry on${icon('right')}</button><button class="btn soft wide re">Start again</button></div>`, 'dialog');
-    const pick = again => { chosen = true; closeSheet(); if (again) forget(id); begin(again ? fresh() : { ...old, id }); };
+    const pick = again => { chosen = true; closeSheet(); if (again) forget(id); begin(again ? fresh() : { ...carry(old), id }); };
     $('.on', sheet).onclick = () => pick(false); $('.re', sheet).onclick = () => pick(true); $('.on', sheet).focus({ preventScroll: true });
     // closed any other way (the cross, a swipe, Escape): nothing is thrown away
-    sheet.addEventListener('close', () => { if (!chosen) begin({ ...old, id }); }, { once: true });
+    sheet.addEventListener('close', () => { if (!chosen) begin({ ...carry(old), id }); }, { once: true });
   } catch (e) { console.error(e); if (mine === live) fail(); }
 }
 /* ---------- new words stand out; a word that has not been taught is explained ---------- */
@@ -812,7 +815,7 @@ export function finish(r) {
   stop(); forget(r.id); hidePop();
   const score = r.asked ? Math.round(100 * r.right / r.asked) : 100, id = r.id;
   // a late word (one that moved into a stop already finished) gets its card here too, though it was only shown and checked
-  const taught = [...(r.node.type === 'lesson' ? r.unit.lessons[+r.node.n[1] - 1].words : []), ...(r.q || []).filter(s => (s.late || r.made) && s.type === 'word').map(s => s.k)];
+  const taught = [...(r.node.type === 'lesson' ? r.unit.lessons[+r.node.n[1] - 1].words : []), ...(r.q || []).filter(s => (s.late || s.first || r.made) && s.type === 'word').map(s => s.k)];
   // one report per word this stop tested goes to the memory schedule the flash cards use
   if (!r.deck) commit(r.tally || {}, taught, r.asked ? Math.round((r.ms || 0) / r.asked / 1000) : 0);
   const [t1, t2] = r.sp || [0, 0], quicker = t1 && t2 && t2 < t1 ? Math.round(100 * (1 - t2 / t1)) : 0;

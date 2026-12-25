@@ -9,3 +9,11 @@ test('a word that needs it has its card before the first step that asks for it, 
   assert.deepEqual(out.filter(s => !s.back), q, 'nothing else moves');
 });
 test('a word that is safe is asked for straight away', () => assert.deepEqual(teachFirst(q, () => false), q));
+test('a word only ever picked from choices has its card before it is spelt; one that was written before does not', () => {
+  const out = teachFirst(q, () => false, k => k === 'a'), at = out.findIndex(s => s.k === 'a');
+  assert.equal(out[at].type, 'word'); assert.equal(out.filter(s => s.back).length, 1, 'b was written before');
+});
+test('a lesson carried on: a card already seen counts, one never seen is added', () => {
+  const rest = [{ type: 'spell', k: 'a' }, { type: 'spell', k: 'b' }], out = teachFirst(rest, () => true, () => true, [{ type: 'word', k: 'a' }]);
+  assert.deepEqual(out.filter(s => s.type === 'word').map(s => s.k), ['b']); assert.ok(out.findIndex(s => s.type === 'word') < out.findIndex(s => s.type === 'spell' && s.k === 'b'));
+});
