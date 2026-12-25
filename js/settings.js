@@ -12,7 +12,7 @@ import { ownCards } from './sets.js';
 import { reportsPage } from './report.js';
 import { $, $$, D, main, esc, seg, openSheet, closeSheet, toast, dueCards, nextId, nodeIds, done } from './core.js';
 
-const SAVED = { account: ['Saved to your Claude account', 'Progress follows you to any device where you open Yunhai signed in.'], browser: ['Saved in this browser only', 'Keep a backup.'], none: ['Not saved', 'This browser is blocking storage. Progress lasts until the page closes.'] };
+const SAVED = { account: ['Saved to your Claude account', 'Progress follows you to any device where you open Yunhai signed in.'], browser: null, none: ['Not saved', 'This browser is blocking storage. Progress lasts until the page closes.'] };
 export const TONES = ['#48484a', '#8e8e93', '#a8916d', '#6f8f7a', '#64809f', '#ba163f'];
 export const avatar = (cls = '') => { const n = (state.opt.name || '').trim(); return `<i class="avatar ${cls}" style="--tone:${TONES[+state.opt.tone || 0]}" aria-hidden="true">${n ? esc([...n][0].toUpperCase()) : icon('user')}</i>`; };
 // Light, dark, or as the device says; and "reduce motion", which store.js also reports to scripts that ask the system.
@@ -56,7 +56,7 @@ export function settings(sub) {
     <div class="cols"><div class="col">
     <section class="card prof"><div class="pf-top">${avatar('big')}<label><span>Name</span><input id="pname" type="text" maxlength="24" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="done" placeholder="Your name" value="${esc(o.name || '')}"></label></div>
       <div class="tones" role="radiogroup" aria-label="Colour">${TONES.map((c, i) => `<button role="radio" aria-checked="${(+o.tone || 0) === i}" data-tone="${i}" style="--tone:${c}" aria-label="Colour ${i + 1}"></button>`).join('')}</div>
-      <p class="pf-sync"><b>${SAVED[sync.mode][0]}.</b> ${SAVED[sync.mode][1]}</p></section>
+      ${SAVED[sync.mode] ? `<p class="pf-sync"><b>${SAVED[sync.mode][0]}.</b> ${SAVED[sync.mode][1]}</p>` : ''}</section>
     <h3>Learning</h3>
     <ul class="nodes"><li><div><span><b>Daily exercises</b></span>${stepper('goal', goal(), 'Lower goal', 'Higher goal')}</div></li>
       <li><div><span><b>Cards in a review</b></span>${stepper('count', +o.count || 20, 'Fewer cards', 'More cards')}</div></li>

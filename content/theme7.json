@@ -17,7 +17,9 @@
        "x": [
         "爱好",
         "年龄"
-       ]
+       ],
+       "s2": "最近 物价 已经 下降 。",
+       "e2": "Prices have dropped recently."
       },
       {
        "k": "上涨",
@@ -27,7 +29,9 @@
        "x": [
         "促销",
         "上网"
-       ]
+       ],
+       "s2": "房租 很 可能 会 上涨 。",
+       "e2": "Rents are likely to go up."
       },
       {
        "k": "涨",
@@ -199,7 +203,9 @@
        "x": [
         "作业",
         "汇率"
-       ]
+       ],
+       "s2": "我 想 用 存款 买 一 辆 车 。",
+       "e2": "I want to use my savings to buy a car."
       },
       {
        "k": "账户",
@@ -214,8 +220,8 @@
       {
        "k": "账号",
        "g": "account number; (online) account",
-       "s": "他 忘 了 密码 ， 没 办法 登录 自己 的 游戏 账号 。",
-       "e": "He forgot his password and can't log in to his gaming account.",
+       "s": "请 告诉 我 你 的 银行 账号 。",
+       "e": "Please tell me your bank account number.",
        "x": [
         "成本",
         "橡皮"
@@ -229,7 +235,9 @@
        "x": [
         "退休",
         "降落"
-       ]
+       ],
+       "s2": "在 手机 上 就 可以 充值 。",
+       "e2": "You can top up on your phone."
       },
       {
        "k": "话费",
@@ -391,7 +399,9 @@
        "x": [
         "幽默",
         "新鲜"
-       ]
+       ],
+       "s2": "楼下 就 有 一家 便利 店 。",
+       "e2": "There's a convenience store right downstairs."
       },
       {
        "k": "便",
@@ -441,7 +451,9 @@
        "x": [
         "位",
         "只"
-       ]
+       ],
+       "s2": "他 把 他 的 书 分为 五 类 。",
+       "e2": "He divided his books into five categories."
       },
       {
        "k": "量",
@@ -563,7 +575,9 @@
        "x": [
         "富",
         "红"
-       ]
+       ],
+       "s2": "她 很 穷 ， 但是 她 很 快乐 。",
+       "e2": "She is poor, but she is happy."
       },
       {
        "k": "富",
@@ -618,14 +632,14 @@
       {
        "k": "比喻",
        "g": "to compare figuratively, liken; metaphor",
-       "s": "人们 常 把 孩子 比喻 成 春天 的 花 。",
-       "e": "People often liken children to spring flowers.",
+       "s": "人们 常用 花 来 比喻 孩子 。",
+       "e": "People often compare children to flowers.",
        "x": [
         "推荐",
         "翻译"
        ],
-       "s2": "他 把 朋友 比喻 成 一 本 好 书 。",
-       "e2": "He compared a friend to a good book."
+       "s2": "这个 比喻 很 有意思 。",
+       "e2": "This metaphor is interesting."
       },
       {
        "k": "如同",
@@ -823,12 +837,14 @@
       {
        "k": "西装",
        "g": "suit, Western-style suit",
-       "s": "明天 要 去 面试 ， 他 专门 买 了 一 套 西装 。",
-       "e": "He has an interview tomorrow, so he bought a suit just for it.",
+       "s": "我 所有 的 西装 都 是 订做 的 。",
+       "e": "I have all suits made to order.",
        "x": [
         "手表",
         "橡皮"
-       ]
+       ],
+       "s2": "这 西装 好像 真的 很 贵 。",
+       "e2": "This suit seems really expensive."
       },
       {
        "k": "领带",
@@ -843,12 +859,14 @@
       {
        "k": "围巾",
        "g": "scarf",
-       "s": "外面 风 很 大 ， 你 把 围巾 围 上 再 出 门 。",
-       "e": "It's very windy outside; put your scarf on before you go out.",
+       "s": "你 咳嗽 了 ， 最好 带 一 条 围巾 。",
+       "e": "You're coughing, better bring a scarf.",
        "x": [
         "牛仔裤",
         "袜子"
-       ]
+       ],
+       "s2": "你 为什么 戴 那 条 围巾 ？",
+       "e2": "Why are you wearing that scarf?"
       },
       {
        "k": "牛仔裤",
@@ -873,8 +891,8 @@
       {
        "k": "灰色",
        "g": "gray",
-       "s": "天空 变成 了 灰色 ， 好像 要 下雨 了 。",
-       "e": "The sky has turned gray; it looks like rain.",
+       "s": "他 今天 穿 了 一 件 灰色 的 大衣 。",
+       "e": "He's wearing a grey coat today.",
        "x": [
         "晴天",
         "围巾"
@@ -888,7 +906,9 @@
        "x": [
         "旧",
         "咸"
-       ]
+       ],
+       "s2": "这 片 花 紫 得 像 一 幅 画 。",
+       "e2": "These flowers are so purple they look like a painting."
       },
       {
        "k": "青",
@@ -1005,12 +1025,14 @@
       {
        "k": "促销",
        "g": "to promote sales; to run a sales promotion",
-       "s": "为了 吸引 顾客 ， 超市 每 个 周末 都 搞 促销 活动 。",
-       "e": "To attract customers, the supermarket runs promotions every weekend.",
+       "s": "超市 这个 星期 有 促销 活动 。",
+       "e": "The supermarket has a sale this week.",
        "x": [
         "降落",
         "占线"
-       ]
+       ],
+       "s2": "超市 正在 做 促销 。",
+       "e2": "The supermarket is having a promotion."
       },
       {
        "k": "折扣",
@@ -1030,7 +1052,9 @@
        "x": [
         "害羞",
         "幽默"
-       ]
+       ],
+       "s2": "这个 价格 已经 很 优惠 了 。",
+       "e2": "This price is already very good."
       },
       {
        "k": "抢",
@@ -1055,8 +1079,8 @@
       {
        "k": "团",
        "g": "group (organized for a purpose); lump, ball",
-       "s": "十 个 人 组成 一 个 团 ， 门票 可以 便宜 一半 。",
-       "e": "If ten people form a group, tickets are half price.",
+       "s": "我们 是 跟 团 去 旅行 的 。",
+       "e": "We went travelling with a tour group.",
        "x": [
         "灯",
         "税"
@@ -1070,7 +1094,9 @@
        "x": [
         "折扣",
         "重量"
-       ]
+       ],
+       "s2": "这 家 商家 的 服务 很 好 。",
+       "e2": "This seller's service is very good."
       },
       {
        "k": "售价",
@@ -1232,7 +1258,9 @@
        "x": [
         "朵",
         "支"
-       ]
+       ],
+       "s2": "这 匹 马 的 毛 是 黄色 的 。",
+       "e2": "This horse has a yellowish coat."
       },
       {
        "k": "重量",
@@ -1272,7 +1300,9 @@
        "x": [
         "总部",
         "身高"
-       ]
+       ],
+       "s2": "请 告诉 我 客人 的 总数 。",
+       "e2": "Please tell me the total number of guests."
       },
       {
        "k": "群",
@@ -1379,7 +1409,9 @@
        "x": [
         "重量",
         "成本"
-       ]
+       ],
+       "s2": "这个 品牌 的 鞋 很 舒服 。",
+       "e2": "This brand's shoes are comfortable."
       },
       {
        "k": "品质",
@@ -1404,12 +1436,14 @@
       {
        "k": "优良",
        "g": "fine, good (tradition, character, results)",
-       "s": "尊重 老人 是 我们 的 优良 传统 。",
-       "e": "Respecting the elderly is a fine tradition of ours.",
+       "s": "他 的 学习 成绩 一直 很 优良 。",
+       "e": "His marks have always been good.",
        "x": [
         "优惠",
         "准时"
-       ]
+       ],
+       "s2": "他 的 成绩 一直 很 优良 。",
+       "e2": "His marks have always been very good."
       },
       {
        "k": "高档",
@@ -1444,12 +1478,14 @@
       {
        "k": "消费者",
        "g": "consumer",
-       "s": "如果 产品 质量 有 问题 ， 消费者 可以 要求 退 钱 。",
-       "e": "If there is a problem with a product's quality, consumers can ask for a refund.",
+       "s": "消费者 对 这 种 手机 很 满意 。",
+       "e": "Consumers are very happy with this phone.",
        "x": [
         "售价",
         "包装"
-       ]
+       ],
+       "s2": "我们 要 听 听 消费者 的 意见 。",
+       "e2": "We should listen to what customers think."
       },
       {
        "k": "消费",
@@ -1650,7 +1686,9 @@
        "x": [
         "橡皮",
         "围巾"
-       ]
+       ],
+       "s2": "这个 数据 一点 也 不 准确 。",
+       "e2": "This data isn't accurate at all."
       },
       {
        "k": "比例",
@@ -1660,7 +1698,9 @@
        "x": [
         "重量",
         "售价"
-       ]
+       ],
+       "s2": "这 张 画 的 比例 不 对 。",
+       "e2": "The proportions of this picture are wrong."
       },
       {
        "k": "占",
@@ -1675,12 +1715,14 @@
       {
        "k": "大于",
        "g": "to be greater than",
-       "s": "这个 房间 的 面积 大于 那 间 ， 所以 房租 更 贵 。",
-       "e": "This room is larger in area than that one, so the rent is higher.",
+       "s": "他 对 工作 的 热情 大于 兴趣 。",
+       "e": "His enthusiasm for the job is greater than his interest in it.",
        "x": [
         "对于",
         "由于"
-       ]
+       ],
+       "s2": "五 大于 三 。",
+       "e2": "Five is greater than three."
       },
       {
        "k": "小于",
@@ -1715,18 +1757,20 @@
       {
        "k": "利润",
        "g": "profit",
-       "s": "这 种 面包 卖 十 块 ， 成本 八 块 ， 利润 只有 两 块 。",
-       "e": "This bread sells for ten yuan and costs eight to make, so the profit is only two.",
+       "s": "今年 公司 的 利润 增加 了 。",
+       "e": "The company's profits went up this year.",
        "x": [
         "重量",
         "话费"
-       ]
+       ],
+       "s2": "卖 水果 的 利润 不 高 。",
+       "e2": "There isn't much profit in selling fruit."
       },
       {
        "k": "成本",
        "g": "cost (of producing or running something)",
-       "s": "用 进口 材料 会 提高 产品 的 成本 ， 价格 也 得 涨 。",
-       "e": "Using imported materials raises the cost of the product, so the price has to go up too.",
+       "s": "他们 正 努力 降低 成本 。",
+       "e": "They are trying to keep costs down.",
        "x": [
         "年龄",
         "气温"
@@ -1852,7 +1896,9 @@
        "x": [
         "准时",
         "小心"
-       ]
+       ],
+       "s2": "这 家 大型 商场 有 好 几 层 。",
+       "e2": "This large shopping centre has several floors."
       },
       {
        "k": "商业",
@@ -1862,7 +1908,9 @@
        "x": [
         "橡皮",
         "脾气"
-       ]
+       ],
+       "s2": "英语 在 商业 中 很 有用 。",
+       "e2": "English is useful in commerce."
       },
       {
        "k": "商务",
@@ -2019,7 +2067,9 @@
        "x": [
         "脾气",
         "重量"
-       ]
+       ],
+       "s2": "这 是 一 笔 不错 的 交易 。",
+       "e2": "It's a good deal."
       },
       {
        "k": "买卖",
@@ -2034,12 +2084,14 @@
       {
        "k": "出售",
        "g": "to sell, offer for sale",
-       "s": "这 套 房子 正在 出售 ， 有 兴趣 的 人 可以 打电话 。",
-       "e": "This flat is for sale; anyone interested can call.",
+       "s": "他 登广告 出售 他 的 房子 。",
+       "e": "He advertised his house for sale.",
        "x": [
         "降落",
         "毕业"
-       ]
+       ],
+       "s2": "这 房子 不 出售 。",
+       "e2": "This house is not for sale."
       },
       {
        "k": "达成",
@@ -2049,7 +2101,9 @@
        "x": [
         "上涨",
         "等于"
-       ]
+       ],
+       "s2": "那个 目标 是 无法 达成 的 。",
+       "e2": "That aim is impossible to attain."
       },
       {
        "k": "利益",
@@ -2221,7 +2275,9 @@
        "x": [
         "等于",
         "退出"
-       ]
+       ],
+       "s2": "她 凭借 这 部 电影 出 了 名 。",
+       "e2": "She became famous thanks to this film."
       },
       {
        "k": "存在",
@@ -2266,8 +2322,8 @@
       {
        "k": "无数",
        "g": "countless",
-       "s": "夜 里 抬头 看 ， 天上 有 无数 颗 星星 。",
-       "e": "Look up at night and there are countless stars in the sky.",
+       "s": "他 有 过 无数 次 机会 。",
+       "e": "He has had countless chances.",
        "x": [
         "优良",
         "高档"

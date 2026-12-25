@@ -42,12 +42,14 @@
       {
        "k": "硬件",
        "g": "hardware",
-       "s": "这 台 电脑 的 硬件 没 问题 ， 是 软件 需要 更新 。",
-       "e": "There's nothing wrong with this computer's hardware; it's the software that needs updating.",
+       "s": "这 台 电脑 的 硬件 有点儿 旧 了 。",
+       "e": "This computer's hardware is a bit old.",
        "x": [
         "亲戚",
         "气候"
-       ]
+       ],
+       "s2": "这 台 电脑 的 硬件 很 好 。",
+       "e2": "This computer's hardware is good."
       },
       {
        "k": "更换",
@@ -174,8 +176,8 @@
       {
        "k": "程序",
        "g": "program (computer); procedure",
-       "s": "他 写 的 程序 能 帮 老师 自动 检查 作业 。",
-       "e": "The program he wrote can check homework automatically for teachers.",
+       "s": "先 退出 程序 ， 再 重新 打开 。",
+       "e": "Close the programme first, then open it again.",
        "x": [
         "日记",
         "地址"
@@ -229,7 +231,9 @@
        "x": [
         "发烧",
         "毕业"
-       ]
+       ],
+       "s2": "别 让 皮肤 接触 到 这 种 水 。",
+       "e2": "Don't let this water touch your skin."
       },
       {
        "k": "先进",
@@ -406,8 +410,8 @@
       {
        "k": "模式",
        "g": "mode; model, pattern",
-       "s": "飞机 起飞 前 ， 请 把 手机 调 成 飞行 模式 。",
-       "e": "Before take-off, please switch your phone to flight mode.",
+       "s": "这 家 公司 的 经营 模式 很 特别 。",
+       "e": "This company's business model is unusual.",
        "x": [
         "态度",
         "风景"
@@ -493,8 +497,8 @@
       {
        "k": "下载",
        "g": "to download",
-       "s": "网 太 慢 了 ， 下载 一 部 电影 要 两 个 小时 。",
-       "e": "The internet is so slow that downloading a film takes two hours.",
+       "s": "这个 游戏 可以 免费 下载 。",
+       "e": "This game can be downloaded for free.",
        "x": [
         "降落",
         "邀请"
@@ -747,7 +751,9 @@
        "x": [
         "从来",
         "互相"
-       ]
+       ],
+       "s2": "这 是 他 首次 参加 比赛 。",
+       "e2": "This is his first time in a competition."
       },
       {
        "k": "互动",
@@ -757,7 +763,9 @@
        "x": [
         "下载",
         "降落"
-       ]
+       ],
+       "s2": "老师 喜欢 和 学生 互动 。",
+       "e2": "The teacher likes to interact with the students."
       },
       {
        "k": "在线",
@@ -787,7 +795,9 @@
        "x": [
         "皮肤",
         "理想"
-       ]
+       ],
+       "s2": "这里 没有 移动 网络 。",
+       "e2": "There's no mobile network here."
       },
       {
        "k": "连接",
@@ -896,7 +906,9 @@
        "x": [
         "脾气",
         "皮肤"
-       ]
+       ],
+       "s2": "电商 让 买 东西 更 方便 了 。",
+       "e2": "Online shopping sites have made buying things easier."
       },
       {
        "k": "客服",
@@ -1102,7 +1114,9 @@
        "x": [
         "参观",
         "讨论"
-       ]
+       ],
+       "s2": "请 把 照片 上传 到 这里 。",
+       "e2": "Please upload the photo here."
       },
       {
        "k": "长度",
@@ -1433,7 +1447,9 @@
        "x": [
         "操作",
         "下载"
-       ]
+       ],
+       "s2": "记者 正在 采访 一 位 女士 。",
+       "e2": "A reporter is interviewing a lady."
       },
       {
        "k": "电视台",
@@ -1453,7 +1469,9 @@
        "x": [
         "温度",
         "家具"
-       ]
+       ],
+       "s2": "他 不 喜欢 跟 媒体 说话 。",
+       "e2": "He doesn't like talking to the media."
       },
       {
        "k": "报道",
@@ -1749,7 +1767,9 @@
        "x": [
         "鼓掌",
         "羡慕"
-       ]
+       ],
+       "s2": "我 手机 上 的 应用 太 多 了 。",
+       "e2": "There are too many apps on my phone."
       },
       {
        "k": "一代",

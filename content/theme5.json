@@ -52,8 +52,8 @@
       {
        "k": "肌肉",
        "g": "muscle",
-       "s": "他 天天 去 健身房 ， 胳膊 上 的 肌肉 越来越 明显 。",
-       "e": "He goes to the gym every day, and his arm muscles are more and more visible.",
+       "s": "运动 以后 ， 我 的 肌肉 很 疼 。",
+       "e": "My muscles ached after exercise.",
        "x": [
         "脾气",
         "声音"
@@ -67,7 +67,9 @@
        "x": [
         "头发",
         "眼镜"
-       ]
+       ],
+       "s2": "她 的 手指 放 在 钢琴 上 。",
+       "e2": "Her fingers are resting on the piano."
       },
       {
        "k": "软",
@@ -360,8 +362,8 @@
       {
        "k": "手套",
        "g": "gloves",
-       "s": "你 的 手 都 冻 红 了 ， 快 戴 上 手套 。",
-       "e": "Your hands are red with cold. Quick, put your gloves on.",
+       "s": "她 把 她 的 手套 留 在 车 上 了 。",
+       "e": "She left her gloves in the car.",
        "x": [
         "耳机",
         "眼镜"
@@ -502,7 +504,9 @@
        "x": [
         "轻松",
         "幽默"
-       ]
+       ],
+       "s2": "情况 很 紧急 ， 快 打电话 ！",
+       "e2": "It's an emergency. Call, quick!"
       },
       {
        "k": "立刻",
@@ -765,12 +769,14 @@
       {
        "k": "保险",
        "g": "insurance",
-       "s": "有 了 医疗 保险 ， 看病 能 省 不少 钱 。",
-       "e": "With medical insurance you can save a lot on seeing the doctor.",
+       "s": "把 钱 放 在 银行 里 最 保险 。",
+       "e": "The safest place for your money is the bank.",
        "x": [
         "护士",
         "风景"
-       ]
+       ],
+       "s2": "还是 早点儿 出发 保险 。",
+       "e2": "It would be safer to set off early."
       },
       {
        "k": "抽",
@@ -912,7 +918,9 @@
        "x": [
         "消息",
         "方向"
-       ]
+       ],
+       "s2": "他 最近 的 身体 状况 不太好 。",
+       "e2": "His health hasn't been too good lately."
       },
       {
        "k": "后果",
@@ -1044,8 +1052,8 @@
       {
        "k": "捐",
        "g": "to donate",
-       "s": "学生 们 给 山区 的 医院 捐 了 五万 块 钱 。",
-       "e": "The students donated fifty thousand yuan to a hospital in the mountains.",
+       "s": "你 每年 捐 多少 钱 ？",
+       "e": "How much money do you donate every year?",
        "x": [
         "偷",
         "欠"
@@ -1171,8 +1179,8 @@
       {
        "k": "安全带",
        "g": "seat belt",
-       "s": "开车 以前 ， 请 先 系 好 安全带 。",
-       "e": "Please fasten your seat belt before driving.",
+       "s": "谁 能 帮 我 解开 安全带 ？",
+       "e": "Can someone help me to undo my seat belt?",
        "x": [
         "帽子",
         "手表"
@@ -1221,12 +1229,14 @@
       {
        "k": "打破",
        "g": "to break (a record, a silence etc.)",
-       "s": "一 阵 笑声 打破 了 病房 里 的 安静 。",
-       "e": "A burst of laughter broke the quiet of the ward.",
+       "s": "他 就是 昨天 打破 窗户 的 人 。",
+       "e": "He was the man that broke the window yesterday.",
        "x": [
         "打扫",
         "打扮"
-       ]
+       ],
+       "s2": "她 也 把 杯子 打破 了 。",
+       "e2": "She broke the cup, too."
       },
       {
        "k": "连续",
@@ -1246,7 +1256,9 @@
        "x": [
         "流利",
         "便宜"
-       ]
+       ],
+       "s2": "她 的 声音 很 有力 。",
+       "e2": "Her voice is powerful."
       }
      ],
      "grammar": {
@@ -1430,7 +1442,9 @@
        "x": [
         "护士",
         "运气"
-       ]
+       ],
+       "s2": "你 对 哪 种 药物 过敏 吗 ？",
+       "e2": "Are you allergic to any medications?"
       },
       {
        "k": "药品",
@@ -1450,7 +1464,9 @@
        "x": [
         "果汁",
         "米饭"
-       ]
+       ],
+       "s2": "这 种 中药 很 苦 。",
+       "e2": "This Chinese medicine is very bitter."
       },
       {
        "k": "中医",
@@ -1475,8 +1491,8 @@
       {
        "k": "好转",
        "g": "to take a turn for the better, to improve",
-       "s": "吃 了 几 天 药 ， 她 的 病情 明显 好转 了 。",
-       "e": "After a few days on medicine, her condition clearly improved.",
+       "s": "情况 正在 一 天 天 好转 。",
+       "e": "Things are getting better day by day.",
        "x": [
         "出差",
         "迟到"
@@ -1784,8 +1800,8 @@
       {
        "k": "缩小",
        "g": "to reduce, to narrow (size, gap)",
-       "s": "农村 和 城市 之间 的 差距 正在 慢慢 缩小 。",
-       "e": "The gap between the countryside and the cities is slowly narrowing.",
+       "s": "请 把 图片 缩小 一点儿 。",
+       "e": "Please make the picture a bit smaller.",
        "x": [
         "离开",
         "起飞"

@@ -17,7 +17,9 @@
        "x": [
         "职业",
         "技术"
-       ]
+       ],
+       "s2": "这 是 一家 很 大 的 企业 。",
+       "e2": "This is a very large company."
       },
       {
        "k": "行业",
@@ -47,7 +49,9 @@
        "x": [
         "开花",
         "放学"
-       ]
+       ],
+       "s2": "开业 那天 ， 很多 老 朋友 前来 祝贺 。",
+       "e2": "On opening day, many old friends came to offer congratulations."
       },
       {
        "k": "近期",
@@ -174,7 +178,9 @@
        "x": [
         "起飞",
         "出生"
-       ]
+       ],
+       "s2": "开幕 那天 来 了 很多 人 。",
+       "e2": "Lots of people came on the opening day."
       },
       {
        "k": "开幕式",
@@ -184,7 +190,9 @@
        "x": [
         "成绩",
         "票价"
-       ]
+       ],
+       "s2": "开幕式 上 有 很多 节目 。",
+       "e2": "There are lots of acts at the opening ceremony."
       },
       {
        "k": "闭幕式",
@@ -224,7 +232,9 @@
        "x": [
         "童年",
         "世纪"
-       ]
+       ],
+       "s2": "今日 的 新闻 你 看 了 吗 ？",
+       "e2": "Have you seen today's news?"
       },
       {
        "k": "集合",
@@ -341,7 +351,9 @@
        "x": [
         "鼓励",
         "打扫"
-       ]
+       ],
+       "s2": "他 在 大学 里 教 统计 。",
+       "e2": "He teaches statistics at university."
       },
       {
        "k": "亿",
@@ -351,7 +363,9 @@
        "x": [
         "届",
         "岁"
-       ]
+       ],
+       "s2": "这个 城市 有 一 亿 人 吗 ？",
+       "e2": "Does this city have a hundred million people?"
       },
       {
        "k": "趋势",
@@ -545,7 +559,9 @@
        "x": [
         "温度",
         "地址"
-       ]
+       ],
+       "s2": "他 严格 按照 原则 办事 。",
+       "e2": "He is a stickler for principles."
       },
       {
        "k": "广",
@@ -714,8 +730,8 @@
       {
        "k": "农业",
        "g": "agriculture, farming",
-       "s": "这个 省 的 农业 很 发达 ， 每年 生产 大量 大米 。",
-       "e": "Farming in this province is highly developed, and it produces large amounts of rice every year.",
+       "s": "这个 国家 的 农业 很 重要 。",
+       "e": "Agriculture is important to this country.",
        "x": [
         "京剧",
         "签证"
@@ -766,8 +782,8 @@
       {
        "k": "加工",
        "g": "to process (materials)",
-       "s": "这些 木头 加工 以后 ， 就 能 做 成 漂亮 的 桌椅 。",
-       "e": "Once this wood is processed, it can be made into beautiful tables and chairs.",
+       "s": "这 种 肉 已经 加工 过 了 。",
+       "e": "This meat has already been processed.",
        "x": [
         "及格",
         "毕业"
@@ -880,8 +896,8 @@
       {
        "k": "工业",
        "g": "industry (manufacturing)",
-       "s": "这 座 城市 以 工业 为主 ， 有 很多 汽车 工厂 。",
-       "e": "This city is mainly industrial and has many car factories.",
+       "s": "这个 城市 的 工业 发展 得 很 快 。",
+       "e": "Industry is growing fast in this city.",
        "x": [
         "感情",
         "童年"
@@ -930,12 +946,14 @@
       {
        "k": "形状",
        "g": "shape",
-       "s": "这 块 石头 的 形状 很 奇怪 ， 看 起来 像 一 只 鸟 。",
-       "e": "This stone has a strange shape; it looks like a bird.",
+       "s": "所有 饼干 都 是 星星 的 形状 。",
+       "e": "The biscuits are all star-shaped.",
        "x": [
         "价格",
         "脾气"
-       ]
+       ],
+       "s2": "那 片 云 是 鱼 的 形状 。",
+       "e2": "That cloud is in the shape of a fish."
       },
       {
        "k": "制作",
@@ -1037,8 +1055,8 @@
       {
        "k": "科研",
        "g": "scientific research",
-       "s": "他 在 大学 里 做 科研 工作 ， 经常 在 实验室 待 到 半夜 。",
-       "e": "He does scientific research at a university and often stays in the lab until midnight.",
+       "s": "他 在 大学 做 科研 工作 。",
+       "e": "He does research at a university.",
        "x": [
         "导游",
         "理发"
@@ -1199,23 +1217,27 @@
        "x": [
         "寄",
         "猜"
-       ]
+       ],
+       "s2": "他们 决定 建 一 座 桥 。",
+       "e2": "They decided to build a bridge."
       },
       {
        "k": "建设",
        "g": "to build, to develop (a place, a country)",
-       "s": "政府 花 了 十 年 时间 建设 这个 新 城区 。",
-       "e": "The government spent ten years building this new urban district.",
+       "s": "我们 一起 建设 自己 的 城市 。",
+       "e": "We're building our city together.",
        "x": [
         "录取",
         "呼吸"
-       ]
+       ],
+       "s2": "这 座 大 桥 还 在 建设 中 。",
+       "e2": "This big bridge is still under construction."
       },
       {
        "k": "开发",
        "g": "to develop, to open up (land, resources, software)",
-       "s": "这 个 海边 的 地方 被 开发 成 了 旅游 景区 。",
-       "e": "This spot by the sea has been developed into a tourist area.",
+       "s": "公司 正在 开发 这个 地方 。",
+       "e": "The company is developing this place.",
        "x": [
         "翻译",
         "录取"
@@ -1274,8 +1296,8 @@
       {
        "k": "初",
        "g": "beginning, early part (of a period)",
-       "s": "上 世纪 九十 年代 初 ， 这个 村子 还 没有 通电 。",
-       "e": "In the early 1990s, this village still had no electricity.",
+       "s": "他们 初 次 见面 就 聊 得 很 开心 。",
+       "e": "They got on well from the first time they met.",
        "x": [
         "边",
         "旁"
@@ -1473,12 +1495,14 @@
       {
        "k": "组合",
        "g": "to combine, to put together; combination",
-       "s": "这 套 家具 可以 自由 组合 ， 放 在 小 房间 里 也 很 合适 。",
-       "e": "This furniture set can be combined however you like, and it fits well in a small room too.",
+       "s": "这 两 种 颜色 的 组合 很 好看 。",
+       "e": "These two colours look good together.",
        "x": [
         "营业",
         "后悔"
-       ]
+       ],
+       "s2": "这 是 一 个 新 的 组合 。",
+       "e2": "This is a new combination."
       },
       {
        "k": "构成",
@@ -1503,8 +1527,8 @@
       {
        "k": "设立",
        "g": "to set up, to establish (an office, a prize, a fund)",
-       "s": "这 所 大学 为 成绩 优秀 的 学生 设立 了 奖学金 。",
-       "e": "This university set up a scholarship for students with excellent grades.",
+       "s": "公司 在 上海 设立 了 办公室 。",
+       "e": "The company set up an office in Shanghai.",
        "x": [
         "打扫",
         "怀念"
@@ -1523,12 +1547,14 @@
       {
        "k": "建立",
        "g": "to establish, to build up (relations, a system)",
-       "s": "两 家 公司 合作 多年 ， 建立 了 良好 的 关系 。",
-       "e": "The two companies have worked together for years and built up a good relationship.",
+       "s": "他们 建立 了 很 好 的 关系 。",
+       "e": "They've built a good relationship.",
        "x": [
         "安装",
         "打印"
-       ]
+       ],
+       "s2": "他 想 建立 自己 的 公司 。",
+       "e2": "He wants to set up his own company."
       }
      ],
      "grammar": {
@@ -1772,7 +1798,9 @@
        "x": [
         "打扫",
         "违反"
-       ]
+       ],
+       "s2": "这 项 工作 开展 得 很 顺利 。",
+       "e2": "This work is going very smoothly."
       },
       {
        "k": "发起",
@@ -1939,8 +1967,8 @@
       {
        "k": "开放",
        "g": "to open to the public; open",
-       "s": "这个 公园 全年 免费 开放 ， 市民 随时 可以 进去 。",
-       "e": "This park is open free of charge all year, and people can go in at any time.",
+       "s": "这个 市场 还 没有 对外 开放 。",
+       "e": "This market isn't open to the public yet.",
        "x": [
         "毕业",
         "降落"

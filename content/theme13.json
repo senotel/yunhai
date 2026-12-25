@@ -27,7 +27,9 @@
        "x": [
         "海洋",
         "客厅"
-       ]
+       ],
+       "s2": "我 想 捐 给 山区 的 孩子 。",
+       "e2": "I'd like to donate them to children in the mountains."
       },
       {
        "k": "河流",
@@ -37,7 +39,9 @@
        "x": [
         "公路",
         "沙漠"
-       ]
+       ],
+       "s2": "那 条 河流 很 长 。",
+       "e2": "That river is long."
       },
       {
        "k": "湖",
@@ -47,7 +51,9 @@
        "x": [
         "楼",
         "商场"
-       ]
+       ],
+       "s2": "我们 绕 着 湖 走 了 一 周 。",
+       "e2": "We walked one lap round the lake."
       },
       {
        "k": "陆地",
@@ -62,8 +68,8 @@
       {
        "k": "沙漠",
        "g": "desert",
-       "s": "沙漠 里 很 少 下雨 ， 到处 都 是 沙子 。",
-       "e": "It rarely rains in the desert, and there is sand everywhere.",
+       "s": "地球 表面 的 三分之一 是 沙漠 。",
+       "e": "One third of the earth's surface is desert.",
        "x": [
         "海洋",
         "森林"
@@ -72,8 +78,8 @@
       {
        "k": "面积",
        "g": "area (size of a surface)",
-       "s": "这 套 房子 的 面积 不 大 ， 只有 五十 平方米 。",
-       "e": "This flat isn't big, only fifty square metres.",
+       "s": "这 套 房子 的 面积 有 多 大 ？",
+       "e": "How big is this flat?",
        "x": [
         "体重",
         "温度"
@@ -219,7 +225,9 @@
        "x": [
         "羊",
         "马"
-       ]
+       ],
+       "s2": "他 告诉 我 他 不怕 蛇 。",
+       "e2": "He told me that he wasn't scared of snakes."
       },
       {
        "k": "兔子",
@@ -229,13 +237,15 @@
        "x": [
         "鸭子",
         "蛇"
-       ]
+       ],
+       "s2": "她 像 兔子 一样 胆小 。",
+       "e2": "She is timid like a rabbit."
       },
       {
        "k": "鸭子",
        "g": "duck",
-       "s": "几 只 鸭子 在 河 里 游来游去 ， 翅膀 上 都 是 水 。",
-       "e": "A few ducks were swimming around in the river, their wings covered in water.",
+       "s": "它 看起来 像 一 只 鸭子 。",
+       "e": "It looks like a duck.",
        "x": [
         "兔子",
         "猴子"
@@ -254,8 +264,8 @@
       {
        "k": "尾巴",
        "g": "tail",
-       "s": "小狗 一 看见 主人 回来 ， 就 高兴 地 摇 尾巴 。",
-       "e": "As soon as the puppy sees its owner come home, it happily wags its tail.",
+       "s": "火车 的 尾巴 已经 看不见 了 。",
+       "e": "The tail of the train is already out of sight.",
        "x": [
         "翅膀",
         "眼睛"
@@ -279,7 +289,9 @@
        "x": [
         "速度",
         "门票"
-       ]
+       ],
+       "s2": "这里 花 的 种类 很多 。",
+       "e2": "There are many kinds of flowers here."
       },
       {
        "k": "靠近",
@@ -549,7 +561,9 @@
        "x": [
         "打扫",
         "宣传"
-       ]
+       ],
+       "s2": "他们 在 这里 种植 苹果 。",
+       "e2": "They grow apples here."
       },
       {
        "k": "种子",
@@ -579,7 +593,9 @@
        "x": [
         "人口",
         "脾气"
-       ]
+       ],
+       "s2": "今年 苹果 的 产量 很 高 。",
+       "e2": "The apple harvest is big this year."
       },
       {
        "k": "粮食",
@@ -828,7 +844,9 @@
        "x": [
         "开花",
         "着火"
-       ]
+       ],
+       "s2": "明天 有 降水 ， 记得 带 伞 。",
+       "e2": "There'll be rain tomorrow. Remember your umbrella."
       },
       {
        "k": "暴雨",
@@ -858,7 +876,9 @@
        "x": [
         "下雪",
         "着火"
-       ]
+       ],
+       "s2": "两 个 人 的 感情 很 快 升温 了 。",
+       "e2": "The feelings between the two of them soon grew stronger."
       },
       {
        "k": "温暖",
@@ -1005,7 +1025,9 @@
        "x": [
         "天空",
         "衣服"
-       ]
+       ],
+       "s2": "地面 不 动 了 ， 我们 再 出去 ， 对 吗 ？",
+       "e2": "And once the ground stops moving, we go outside, right?"
       },
       {
        "k": "地下",
@@ -1030,8 +1052,8 @@
       {
        "k": "造成",
        "g": "to cause, to bring about (harm)",
-       "s": "这 场 大火 给 工厂 造成 了 很 大 的 损失 。",
-       "e": "The fire caused heavy losses to the factory.",
+       "s": "这 种 行为 可能 造成 意外 。",
+       "e": "Such behaviour can cause an accident.",
        "x": [
         "参加",
         "取得"
@@ -1241,12 +1263,14 @@
       {
        "k": "空中",
        "g": "in the air, in the sky",
-       "s": "小鸟 在 空中 飞来飞去 ， 自由 极 了 。",
-       "e": "The birds are flying about in the air, completely free.",
+       "s": "他 把 帽子 扔 到 了 空中 。",
+       "e": "He threw his hat into the air.",
        "x": [
         "地下",
         "水底"
-       ]
+       ],
+       "s2": "鸟 在 空中 飞来飞去 。",
+       "e2": "Birds are flying about in the sky."
       },
       {
        "k": "沉",
@@ -1423,7 +1447,9 @@
        "x": [
         "从来",
         "互相"
-       ]
+       ],
+       "s2": "我 渐渐 习惯 了 这里 的 生活 。",
+       "e2": "I gradually got used to life here."
       },
       {
        "k": "消失",
@@ -1627,7 +1653,9 @@
        "x": [
         "习惯",
         "心情"
-       ]
+       ],
+       "s2": "整个 世界 都 是 由 物质 组成 的 。",
+       "e2": "The entire world is made up of matter."
       },
       {
        "k": "含",
@@ -1769,7 +1797,9 @@
        "x": [
         "桌子",
         "沙漠"
-       ]
+       ],
+       "s2": "音乐 是 人类 共同 的 语言 。",
+       "e2": "Music is a language all people share."
       },
       {
        "k": "人口",
@@ -2021,7 +2051,9 @@
        "x": [
         "从来",
         "曾经"
-       ]
+       ],
+       "s2": "这个 问题 会 逐步 解决 。",
+       "e2": "This problem will be solved step by step."
       },
       {
        "k": "形成",
@@ -2118,8 +2150,8 @@
       {
        "k": "外观",
        "g": "outward appearance",
-       "s": "这 座 楼 的 外观 很 旧 ， 里面 却 非常 现代 。",
-       "e": "The building looks old from the outside, but it's very modern inside.",
+       "s": "这 座 楼 的 外观 像 一 条 船 。",
+       "e": "From the outside, this building looks like a ship.",
        "x": [
         "性格",
         "声音"
@@ -2133,7 +2165,9 @@
        "x": [
         "味道",
         "价格"
-       ]
+       ],
+       "s2": "这个 杯子 的 外形 很 特别 。",
+       "e2": "This cup has an unusual shape."
       },
       {
        "k": "鼠标",
@@ -2153,7 +2187,9 @@
        "x": [
         "石头",
         "玻璃"
-       ]
+       ],
+       "s2": "木头 在 石头 中间 燃烧 。",
+       "e2": "Wood is burning in a ring of stones."
       },
       {
        "k": "厚度",
@@ -2178,8 +2214,8 @@
       {
        "k": "平衡",
        "g": "balance; balanced",
-       "s": "骑 自行车 要 保持 平衡 ， 要不 会 摔 。",
-       "e": "You have to keep your balance on a bike or you'll fall.",
+       "s": "我 认为 要 保持 平衡 。",
+       "e": "I think we need to keep a balance.",
        "x": [
         "礼貌",
         "温度"

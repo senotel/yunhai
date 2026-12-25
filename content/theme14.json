@@ -198,7 +198,9 @@
        "x": [
         "违反",
         "居住"
-       ]
+       ],
+       "s2": "欢迎 大家 参与 讨论 。",
+       "e2": "Everyone is welcome to join in the discussion."
       },
       {
        "k": "义务",
@@ -218,7 +220,9 @@
        "x": [
         "忘记",
         "罚款"
-       ]
+       ],
+       "s2": "你 不用 担心 宣传 的 事 。",
+       "e2": "You don't have to worry about publicity."
       },
       {
        "k": "提倡",
@@ -258,7 +262,9 @@
        "x": [
         "自己",
         "互相"
-       ]
+       ],
+       "s2": "我 吃 了 其余 的 食物 。",
+       "e2": "I ate the rest of the food."
       },
       {
        "k": "个别",
@@ -360,7 +366,9 @@
        "x": [
         "身份",
         "产量"
-       ]
+       ],
+       "s2": "你 对 足球 规则 熟悉 吗 ？",
+       "e2": "Are you familiar with the rules of football?"
       },
       {
        "k": "遵守",
@@ -370,7 +378,9 @@
        "x": [
         "违反",
         "参观"
-       ]
+       ],
+       "s2": "你 应该 遵守 交通规则 。",
+       "e2": "You should obey the traffic rules."
       },
       {
        "k": "违反",
@@ -380,7 +390,9 @@
        "x": [
         "遵守",
         "庆祝"
-       ]
+       ],
+       "s2": "他 违反 了 学校 的 规定 。",
+       "e2": "He broke the school rules."
       },
       {
        "k": "罚款",
@@ -557,17 +569,21 @@
        "x": [
         "损害",
         "遵守"
-       ]
+       ],
+       "s2": "太 好 了 ， 这 才 叫 改善 生活 ！",
+       "e2": "Wonderful. Now that's what I call improving life!"
       },
       {
        "k": "措施",
        "g": "measure, step (taken)",
-       "s": "最近 感冒 的 人 很 多 ， 学校 采取 了 一些 措施 。",
-       "e": "A lot of people have had colds lately, so the school has taken some measures.",
+       "s": "我们 使用 了 强大 的 措施 来 预防 。",
+       "e": "We took strong measures to prevent it.",
        "x": [
         "证书",
         "矛盾"
-       ]
+       ],
+       "s2": "我们 要 用 什么 措施 ？",
+       "e2": "What measures should we take?"
       },
       {
        "k": "通常",
@@ -791,7 +807,9 @@
        "x": [
         "义务",
         "制度"
-       ]
+       ],
+       "s2": "请 你 把 事实 再 说 一 遍 。",
+       "e2": "Please tell me the facts again."
       },
       {
        "k": "真实",
@@ -978,7 +996,9 @@
        "x": [
         "严肃",
         "温暖"
-       ]
+       ],
+       "s2": "法律 并 不 总是 公平 的 。",
+       "e2": "The law is not always fair."
       },
       {
        "k": "单独",
@@ -1105,7 +1125,9 @@
        "x": [
         "事故",
         "心情"
-       ]
+       ],
+       "s2": "我们 需要 完善 管理 制度 。",
+       "e2": "We need to improve our management system."
       },
       {
        "k": "制定",
@@ -1125,7 +1147,9 @@
        "x": [
         "违反",
         "罚款"
-       ]
+       ],
+       "s2": "他 看 着 墙 上 的 纸 ， 正在 制订 计划 。",
+       "e2": "Looking at the notes on the wall, he's drawing up a plan."
       },
       {
        "k": "推进",
@@ -1277,7 +1301,9 @@
        "x": [
         "违法",
         "寒冷"
-       ]
+       ],
+       "s2": "他 很 会 处理 人际 关系 。",
+       "e2": "He's very good at handling relationships with people."
       },
       {
        "k": "群体",
@@ -1297,7 +1323,9 @@
        "x": [
         "阻止",
         "宣布"
-       ]
+       ],
+       "s2": "我们 要 维持 好 的 关系 。",
+       "e2": "We need to maintain a good relationship."
       },
       {
        "k": "稳定",
@@ -1511,7 +1539,9 @@
        "x": [
         "司机",
         "昆虫"
-       ]
+       ],
+       "s2": "他 给 总统 写 了 一 封 信 。",
+       "e2": "He wrote a letter to the president."
       },
       {
        "k": "政治",
@@ -1531,7 +1561,9 @@
        "x": [
         "遵守",
         "阻止"
-       ]
+       ],
+       "s2": "大会 主席 宣布 会议 开始 。",
+       "e2": "The chair declared the meeting open."
       },
       {
        "k": "地位",
@@ -1541,7 +1573,9 @@
        "x": [
         "事故",
         "证据"
-       ]
+       ],
+       "s2": "他 在 公司 的 地位 很 高 。",
+       "e2": "He has a high position in the company."
       },
       {
        "k": "敌人",
@@ -1561,7 +1595,9 @@
        "x": [
         "敌人",
         "事故"
-       ]
+       ],
+       "s2": "历史 是 由 人民 创造 的 。",
+       "e2": "History is made by the people."
       },
       {
        "k": "自由",

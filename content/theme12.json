@@ -17,7 +17,9 @@
        "x": [
         "打扮",
         "羡慕"
-       ]
+       ],
+       "s2": "学校 明天 召开 家长 会 。",
+       "e2": "The school is holding a parents' meeting tomorrow."
       },
       {
        "k": "搞",
@@ -47,7 +49,9 @@
        "x": [
         "椅子",
         "温度"
-       ]
+       ],
+       "s2": "他们 非常 喜欢 那 首 歌曲 。",
+       "e2": "They love that song."
       },
       {
        "k": "嘉宾",
@@ -67,7 +71,9 @@
        "x": [
         "害羞",
         "着急"
-       ]
+       ],
+       "s2": "众多 歌迷 在 外面 等 她 。",
+       "e2": "A crowd of fans is waiting outside for her."
       },
       {
        "k": "争取",
@@ -174,7 +180,9 @@
        "x": [
         "降落",
         "打扰"
-       ]
+       ],
+       "s2": "他 正在 创作 一 本 小说 。",
+       "e2": "He's writing a novel."
       },
       {
        "k": "歌词",
@@ -351,7 +359,9 @@
        "x": [
         "脾气",
         "听力"
-       ]
+       ],
+       "s2": "这 件 衣服 的 样式 很 新 。",
+       "e2": "The style of this dress is very new."
       },
       {
        "k": "套",
@@ -371,7 +381,9 @@
        "x": [
         "夜晚",
         "声音"
-       ]
+       ],
+       "s2": "盒子 里 放 着 彩色 的 笔 。",
+       "e2": "There are coloured pens in the box."
       },
       {
        "k": "式",
@@ -503,8 +515,8 @@
       {
        "k": "展出",
        "g": "to put on display, to exhibit",
-       "s": "图书馆 正在 展出 一百 多 件 古代 的 衣服 。",
-       "e": "The library is displaying more than a hundred pieces of ancient clothing.",
+       "s": "这 辆 老 汽车 是 第一次 展出 。",
+       "e": "This old car is being exhibited for the first time.",
        "x": [
         "见面",
         "害怕"
@@ -528,7 +540,9 @@
        "x": [
         "国籍",
         "价格"
-       ]
+       ],
+       "s2": "这 张 画 的 色彩 很 丰富 。",
+       "e2": "This picture is full of colour."
       },
       {
        "k": "独特",
@@ -1023,7 +1037,9 @@
        "x": [
         "空调",
         "饮料"
-       ]
+       ],
+       "s2": "他 在 网上 上传 了 一 段 影片 。",
+       "e2": "He uploaded a video online."
       },
       {
        "k": "影视",
@@ -1063,7 +1079,9 @@
        "x": [
         "材料",
         "座位"
-       ]
+       ],
+       "s2": "谁 是 你 最 喜爱 的 电视 明星 ？",
+       "e2": "Who is your favourite TV star?"
       },
       {
        "k": "评价",
@@ -1481,7 +1499,9 @@
        "x": [
         "厨房",
         "冬天"
-       ]
+       ],
+       "s2": "他们 终于 进入 了 决赛 。",
+       "e2": "They finally made it to the final."
       },
       {
        "k": "守",
@@ -1620,7 +1640,9 @@
        "x": [
         "感冒",
         "迟到"
-       ]
+       ],
+       "s2": "他 跳高 得 了 第 一 名 。",
+       "e2": "He came first in the high jump."
       },
       {
        "k": "跳远",
@@ -1928,7 +1950,9 @@
        "x": [
         "出生",
         "降落"
-       ]
+       ],
+       "s2": "他 的 演讲 让 我 很 无聊 。",
+       "e2": "I was bored with his speech."
       },
       {
        "k": "鼓掌",
@@ -1948,7 +1972,9 @@
        "x": [
         "味道",
         "颜色"
-       ]
+       ],
+       "s2": "表演 结束 后 ， 掌声 很 大 。",
+       "e2": "There was loud applause after the performance."
       },
       {
        "k": "阵",
@@ -1973,12 +1999,14 @@
       {
        "k": "展现",
        "g": "to show, to unfold before one's eyes",
-       "s": "这 部 电影 真实 地 展现 了 农村 生活 的 变化 。",
-       "e": "This film gives a true picture of how rural life has changed.",
+       "s": "比赛 让 他 展现 了 自己 的 能力 。",
+       "e": "The match let him show what he could do.",
        "x": [
         "鼓掌",
         "降落"
-       ]
+       ],
+       "s2": "这 部 电影 展现 了 农村 的 生活 。",
+       "e2": "This film shows life in the countryside."
       },
       {
        "k": "完美",

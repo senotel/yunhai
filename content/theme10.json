@@ -339,8 +339,8 @@
       {
        "k": "参考",
        "g": "to consult, to refer to",
-       "s": "写 报告 时 ， 我 参考 了 很多 国外 的 资料 。",
-       "e": "When writing the report, I consulted a lot of material from abroad.",
+       "s": "这些 资料 你 可以 参考 一下 。",
+       "e": "You can use these materials for reference.",
        "x": [
         "邀请",
         "违反"
@@ -503,7 +503,9 @@
        "x": [
         "庆祝",
         "达到"
-       ]
+       ],
+       "s2": "两 个 朋友 分享 一 碗 面条 。",
+       "e2": "Two friends are sharing a bowl of noodles."
       },
       {
        "k": "道理",
@@ -523,7 +525,9 @@
        "x": [
         "顾客",
         "婴儿"
-       ]
+       ],
+       "s2": "这些 学者 以前 在 哪 ？",
+       "e2": "Where were these scholars at before this?"
       },
       {
        "k": "知名",
@@ -724,13 +728,15 @@
        "x": [
         "顾客",
         "座位"
-       ]
+       ],
+       "s2": "新 学年 从 九月 开始 。",
+       "e2": "The new school year begins in September."
       },
       {
        "k": "录取",
        "g": "to admit, to accept (a student or candidate)",
-       "s": "他 被 北京 的 一 所 大学 录取 了 ， 全家人 都 很 高兴 。",
-       "e": "He has been accepted by a university in Beijing, and the whole family is delighted.",
+       "s": "他 被 北京大学 录取 了 。",
+       "e": "He's been accepted by Peking University.",
        "x": [
         "出版",
         "复印"
@@ -876,8 +882,8 @@
       {
        "k": "反映",
        "g": "to reflect, to mirror",
-       "s": "这 部 小说 真实 地 反映 了 当时 农村 的 生活 。",
-       "e": "This novel truthfully reflects rural life at that time.",
+       "s": "有 问题 可以 向 经理 反映 。",
+       "e": "If there's a problem, you can report it to the manager.",
        "x": [
         "通知",
         "庆祝"
@@ -886,8 +892,8 @@
       {
        "k": "分布",
        "g": "to be distributed, to be spread over",
-       "s": "这 种 植物 主要 分布 在 南方 的 山区 。",
-       "e": "This plant is found mainly in the mountain areas of the south.",
+       "s": "这 种 树 主要 分布 在 南方 。",
+       "e": "This tree is mainly found in the south.",
        "x": [
         "发言",
         "毕业"
@@ -1048,8 +1054,8 @@
       {
        "k": "写作",
        "g": "to write (as a craft); writing",
-       "s": "她 从小 喜欢 写作 ， 二十 岁 就 出版 了 第一 本 小说 。",
-       "e": "She has loved writing since childhood and published her first novel at twenty.",
+       "s": "我 每天 早上 在 公园 写作 。",
+       "e": "I write in the park every morning.",
        "x": [
         "游泳",
         "做饭"
@@ -1068,8 +1074,8 @@
       {
        "k": "学术",
        "g": "academic, scholarly; learning",
-       "s": "这 本 杂志 专门 发表 学术 文章 ， 普通 读者 很 难 看 懂 。",
-       "e": "This journal only publishes academic articles, which ordinary readers find hard to understand.",
+       "s": "他们 经常 参加 学术 活动 。",
+       "e": "They often take part in academic events.",
        "x": [
         "新鲜",
         "干燥"
@@ -1190,8 +1196,8 @@
       {
        "k": "细节",
        "g": "detail",
-       "s": "这 部 电影 的 细节 很 真实 ， 连 桌上 的 旧 报纸 都 是 当时 的 。",
-       "e": "The details in this film are very true to life; even the old newspapers on the table are from the period.",
+       "s": "我 不必 知道 所有 的 细节 。",
+       "e": "I don't have to know all the details.",
        "x": [
         "票价",
         "顾客"
@@ -1205,7 +1211,9 @@
        "x": [
         "碗",
         "床"
-       ]
+       ],
+       "s2": "没关系 ， 按 一下 这个 键 就 开始 了 。",
+       "e2": "It's fine. Press this key and it starts."
       },
       {
        "k": "复制",
@@ -1371,13 +1379,15 @@
        "x": [
         "教室",
         "季节"
-       ]
+       ],
+       "s2": "不 难 ， 试卷 上 只有 六 个 字 。",
+       "e2": "It isn't hard. There are only six characters on the paper."
       },
       {
        "k": "测试",
        "g": "to test",
-       "s": "新 软件 要 先 测试 几 次 ， 没有 问题 才 能 使用 。",
-       "e": "New software must be tested a few times first and can only be used if there are no problems.",
+       "s": "我 觉得 这个 测试 很 难 。",
+       "e": "I found the test difficult.",
        "x": [
         "庆祝",
         "后悔"
@@ -1386,8 +1396,8 @@
       {
        "k": "程度",
        "g": "level, degree, extent",
-       "s": "他 的 汉语 已经 达到 了 能 和 中国人 自由 交流 的 程度 。",
-       "e": "His Chinese has reached the level where he can talk freely with Chinese people.",
+       "s": "可以 相信 他 到 什么 程度 ？",
+       "e": "To what extent can he be trusted?",
        "x": [
         "温度",
         "距离"
@@ -1640,12 +1650,14 @@
       {
        "k": "思想",
        "g": "thought, ideas, thinking",
-       "s": "这 本 书 介绍 了 中国 古人 的 思想 ， 读 起来 很 有意思 。",
-       "e": "This book introduces the ideas of the ancient Chinese and is really interesting to read.",
+       "s": "他 父母 的 思想 很 开放 。",
+       "e": "His parents are very open-minded.",
        "x": [
         "身高",
         "皮肤"
-       ]
+       ],
+       "s2": "在 拿 笔 之前 ， 我 要 集中 一下 思想 。",
+       "e2": "I must put my ideas together before I take up a pen."
       },
       {
        "k": "深刻",
@@ -1792,7 +1804,9 @@
        "x": [
         "毕业",
         "开业"
-       ]
+       ],
+       "s2": "他 和 妻子 分离 了 很 久 。",
+       "e2": "He and his wife were apart for a long time."
       },
       {
        "k": "意外",

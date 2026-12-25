@@ -54,9 +54,9 @@ body:has(.deck,.dend) #snack,.playing #snack{bottom:max(20px,env(safe-area-inset
 
 /* ---------- XP ---------- */
 .xp-hero{padding:14px 4px 0;animation:late var(--d-slow) var(--ease)}
-.xp-hero span{display:flex;align-items:center;gap:5px;font-size:var(--t-md);font-weight:500;color:var(--ink2)}.xp-hero .ic{width:20px;height:20px;color:var(--gold)}
-.xp-hero b{display:block;font-size:clamp(72px,23vw,104px);line-height:1;font-weight:500;letter-spacing:-.06em;margin-left:-.04em}.xp-hero.cold b,.xp-hero.cold .ic{color:var(--faint)}
-.xp .trio{margin:22px 0 22px}.xp .trio div{text-align:left;padding:0 0 0 16px}.xp .trio div:first-child{padding-left:4px}
+.xp-hero{text-align:center}.xp-hero span{display:flex;justify-content:center;align-items:center;gap:5px;font-size:var(--t-md);font-weight:500;color:var(--ink2)}.xp-hero .ic{width:20px;height:20px;color:var(--gold)}
+.xp-hero b{display:block;font-size:clamp(72px,23vw,104px);line-height:1;font-weight:500;letter-spacing:-.06em}.xp-hero.cold b,.xp-hero.cold .ic{color:var(--faint)}
+.xp .trio{margin:22px 0 22px}
 .xp-week{padding:14px 14px 14px}
 .xw-bars{display:grid;grid-template-columns:repeat(7,1fr);height:176px;margin-top:4px}.xw-bars.f{animation:resf var(--d-base) var(--ease)}.xw-bars.b{animation:resb var(--d-base) var(--ease)}
 .xw-bars button{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px;height:100%;font-size:var(--t-xs);color:var(--muted)}

@@ -52,8 +52,8 @@
       {
        "k": "往返",
        "g": "to go there and back, to travel to and fro",
-       "s": "他 每 个 月 都 要 往返 于 北京 和 上海 之间 。",
-       "e": "Every month he has to travel back and forth between Beijing and Shanghai.",
+       "s": "从 这里 到 机场 往返 要 两 个 小时 。",
+       "e": "It takes two hours to the airport and back.",
        "x": [
         "出生",
         "毕业"
@@ -79,7 +79,9 @@
        "x": [
         "非洲",
         "亚洲"
-       ]
+       ],
+       "s2": "我 希望 我 能 住 在 欧洲 。",
+       "e2": "I'd like to live in Europe."
       },
       {
        "k": "非洲",
@@ -181,8 +183,8 @@
       {
        "k": "站台",
        "g": "(railway) platform",
-       "s": "列车 马上 进站 ， 请 站 在 站台 的 黄线 后面 。",
-       "e": "The train is about to arrive. Please stand behind the yellow line on the platform.",
+       "s": "他 的 火车 从 十 号 站台 发 车 。",
+       "e": "His train is departing from platform 10.",
        "x": [
         "厨房",
         "沙发"
@@ -196,7 +198,9 @@
        "x": [
         "飞机",
         "轮船"
-       ]
+       ],
+       "s2": "列车 从 我们 身边 经过 。",
+       "e2": "The train passed by us."
       },
       {
        "k": "车厢",
@@ -348,7 +352,9 @@
        "x": [
         "考试",
         "讨论"
-       ]
+       ],
+       "s2": "我们 正在 云层 上 飞行 。",
+       "e2": "We are flying above the clouds."
       },
       {
        "k": "飞行员",
@@ -534,8 +540,8 @@
       {
        "k": "签1",
        "g": "to sign",
-       "s": "看 清楚 合同 的 内容 再 签 ， 别 着急 。",
-       "e": "Read the contract carefully before you sign. Don't rush.",
+       "s": "你 在 这里 签 个 名 就 行 了 。",
+       "e": "All you have to do is sign your name here.",
        "x": [
         "尝",
         "敲"
@@ -564,8 +570,8 @@
       {
        "k": "签订",
        "g": "to conclude and sign (a contract, agreement)",
-       "s": "两 家 公司 昨天 签订 了 合作 合同 。",
-       "e": "The two companies signed a cooperation contract yesterday.",
+       "s": "他们 打算 下 个 月 签订 。",
+       "e": "They plan to sign it next month.",
        "x": [
         "预习",
         "打扫"
@@ -584,8 +590,8 @@
       {
        "k": "前来",
        "g": "to come (formal)",
-       "s": "开业 那天 ， 很多 老 朋友 前来 祝贺 。",
-       "e": "On opening day, many old friends came to offer congratulations.",
+       "s": "你 最好 等到 警察 前来 。",
+       "e": "You had better wait until the police come.",
        "x": [
         "后悔",
         "躺下"
@@ -773,7 +779,9 @@
        "x": [
         "读者",
         "画家"
-       ]
+       ],
+       "s2": "车主 把 车 停 在 了 门口 。",
+       "e2": "The owner parked the car at the entrance."
       },
       {
        "k": "车库",
@@ -798,8 +806,8 @@
       {
        "k": "行驶",
        "g": "(of vehicles) to travel, to run",
-       "s": "雨天 路 滑 ， 车辆 请 慢速 行驶 。",
-       "e": "The road is slippery in the rain; vehicles should drive slowly.",
+       "s": "在 美国 ， 汽车 靠 右 行驶 。",
+       "e": "In the United States, cars drive on the right-hand side of the road.",
        "x": [
         "付款",
         "呼吸"
@@ -808,8 +816,8 @@
       {
        "k": "超速",
        "g": "to exceed the speed limit",
-       "s": "他 开 得 太 快 ， 因为 超速 被 罚 了 两百 块 钱 。",
-       "e": "He was driving too fast and was fined two hundred yuan for speeding.",
+       "s": "这 辆 车 超速 了 。",
+       "e": "This car is speeding.",
        "x": [
         "毕业",
         "排队"
@@ -920,7 +928,9 @@
        "x": [
         "飞机",
         "顾客"
-       ]
+       ],
+       "s2": "这 条 路 不 让 车辆 进入 。",
+       "e2": "Vehicles aren't allowed on this road."
       },
       {
        "k": "行人",
@@ -930,7 +940,9 @@
        "x": [
         "地铁",
         "飞机"
-       ]
+       ],
+       "s2": "开车 要 让 行人 先 走 。",
+       "e2": "Drivers must let pedestrians go first."
       },
       {
        "k": "通行",
@@ -955,8 +967,8 @@
       {
        "k": "线路",
        "g": "(bus, transport, electric) line, route",
-       "s": "这 条 公交 线路 经过 三 所 大学 。",
-       "e": "This bus route passes three universities.",
+       "s": "这 条 地铁 线路 是 新 开 的 。",
+       "e": "This underground line is new.",
        "x": [
         "护照",
         "司机"
@@ -1062,12 +1074,14 @@
       {
        "k": "迷路",
        "g": "to lose one's way, to get lost",
-       "s": "胡同 太 多 ， 第一 次 来 的 人 很 容易 迷路 。",
-       "e": "There are so many hutongs that first-time visitors easily get lost.",
+       "s": "我 迷路 的 时候 ， 我 就 在 河边 。",
+       "e": "When I got lost, I was right by the river.",
        "x": [
         "毕业",
         "降价"
-       ]
+       ],
+       "s2": "不论 去 哪 ， 我 都 会 迷路 。",
+       "e2": "Wherever I may go, I will get lost."
       },
       {
        "k": "路人",
@@ -1092,8 +1106,8 @@
       {
        "k": "沿",
        "g": "along",
-       "s": "沿 着 河边 走 十 分钟 ， 就 到 邮局 了 。",
-       "e": "Walk along the river for ten minutes and you'll be at the post office.",
+       "s": "沿 这 条 路 一直 走 就 到 了 。",
+       "e": "Go straight along this road and you're there.",
        "x": [
         "比",
         "被"
@@ -1234,7 +1248,9 @@
        "x": [
         "往返",
         "来自"
-       ]
+       ],
+       "s2": "这 座 城市 位于 山 脚 下 。",
+       "e2": "This city lies at the base of a mountain."
       },
       {
        "k": "当地",
@@ -1493,17 +1509,21 @@
        "x": [
         "厨房",
         "教室"
-       ]
+       ],
+       "s2": "我 每天 都 从 邮局 经过 。",
+       "e2": "I go past the post-office every day."
       },
       {
        "k": "邮票",
        "g": "postage stamp",
-       "s": "寄信 以前 ， 别 忘了 在 信封 上 贴 邮票 。",
-       "e": "Before you post a letter, don't forget to put a stamp on the envelope.",
+       "s": "别 忘 了 在 你 的 信 上 贴 张 邮票 。",
+       "e": "Don't forget to put a stamp on your letter.",
        "x": [
         "机票",
         "糖"
-       ]
+       ],
+       "s2": "他 有 很多 外国 邮票 。",
+       "e2": "He has a lot of foreign stamps."
       },
       {
        "k": "信封",
@@ -1553,13 +1573,15 @@
        "x": [
         "符合",
         "尊重"
-       ]
+       ],
+       "s2": "那 超出 了 我 的 理解 。",
+       "e2": "That was beyond my comprehension."
       },
       {
        "k": "传递",
        "g": "to pass on, to transmit",
-       "s": "他们 站 成 一 排 ， 一 个 接 一 个 地 传递 箱子 。",
-       "e": "They stood in a line and passed the boxes along one after another.",
+       "s": "一 个 笑 脸 可以 传递 快乐 。",
+       "e": "A smile can pass on happiness.",
        "x": [
         "批评",
         "邀请"
@@ -1650,7 +1672,9 @@
        "x": [
         "毕业",
         "出生"
-       ]
+       ],
+       "s2": "我 访问 不 了 那个 网站 。",
+       "e2": "I can't get onto that website."
       },
       {
        "k": "场所",
@@ -1847,12 +1871,14 @@
       {
        "k": "处于",
        "g": "to be in (a state, a situation)",
-       "s": "事情 还 处于 准备 阶段 ， 明年 才 能 开始 。",
-       "e": "Things are still at the preparation stage and can't start until next year.",
+       "s": "他 现在 处于 很 好 的 状态 。",
+       "e": "He's in very good condition now.",
        "x": [
         "来自",
         "低于"
-       ]
+       ],
+       "s2": "那 将 会 使 你 处于 危险 。",
+       "e2": "That will put you in danger."
       },
       {
        "k": "前进",
@@ -1862,13 +1888,15 @@
        "x": [
         "毕业",
         "结婚"
-       ]
+       ],
+       "s2": "我 准备 再 前进 一点 。",
+       "e2": "I've decided to go a little further."
       },
       {
        "k": "向上",
        "g": "upward; to go up",
-       "s": "沿着 这 条 小路 向上 走 ， 就 能 看见 那 座 桥 。",
-       "e": "Follow this path upwards and you'll see the bridge.",
+       "s": "他 是 个 积极 向上 的 年轻人 。",
+       "e": "He's a positive young person who is keen to do well.",
        "x": [
         "互相",
         "从前"
@@ -1989,7 +2017,9 @@
        "x": [
         "行李",
         "座位"
-       ]
+       ],
+       "s2": "小猫 在 跟 妈妈 学 本领 。",
+       "e2": "The kitten is learning skills from its mother."
       },
       {
        "k": "前途",
@@ -1999,7 +2029,9 @@
        "x": [
         "错误",
         "垃圾"
-       ]
+       ],
+       "s2": "他 是 个 很 有 前途 的 年轻人 。",
+       "e2": "He's a young man with a bright future."
       },
       {
        "k": "运用",
@@ -2009,7 +2041,9 @@
        "x": [
         "邀请",
         "打扰"
-       ]
+       ],
+       "s2": "学 了 新 方法 ， 要 会 运用 才 行 。",
+       "e2": "Once you've learned a new method, you have to be able to apply it."
       },
       {
        "k": "环节",
@@ -2059,7 +2093,9 @@
        "x": [
         "详细",
         "及时"
-       ]
+       ],
+       "s2": "这里 的 面 超级 好吃 ！",
+       "e2": "The noodles here are super tasty!"
       },
       {
        "k": "超",

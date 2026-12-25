@@ -188,8 +188,8 @@
       {
        "k": "工程师",
        "g": "engineer",
-       "s": "她 是 一 名 软件 工程师 ， 每 天 都 在 电脑 前 工作 。",
-       "e": "She is a software engineer and works at a computer every day.",
+       "s": "需要 我 替 您 联系 工程师 吗 ？",
+       "e": "Do you need me to contact an engineer for you?",
        "x": [
         "工程",
         "团队"
@@ -203,7 +203,9 @@
        "x": [
         "名片",
         "待遇"
-       ]
+       ],
+       "s2": "他 被 选 为 团队 的 队长 。",
+       "e2": "He was elected captain of the team."
       },
       {
        "k": "项目",
@@ -223,7 +225,9 @@
        "x": [
         "团队",
         "效率"
-       ]
+       ],
+       "s2": "两 家 公司 签订 了 合同 。",
+       "e2": "The two companies signed a contract."
       },
       {
        "k": "到期",
@@ -243,7 +247,9 @@
        "x": [
         "成立",
         "具备"
-       ]
+       ],
+       "s2": "我 叔叔 让 我 担任 翻译 。",
+       "e2": "My uncle made me serve as interpreter."
       },
       {
        "k": "主任",
@@ -345,7 +351,9 @@
        "x": [
         "名片",
         "行为"
-       ]
+       ],
+       "s2": "明天 的 大会 你 也 去 参加 吗 ？",
+       "e2": "Are you going to tomorrow's conference too?"
       },
       {
        "k": "出席",
@@ -375,7 +383,9 @@
        "x": [
         "成员",
         "效率"
-       ]
+       ],
+       "s2": "今天 会议 的 主题 是 什么 ？",
+       "e2": "What's the theme of today's meeting?"
       },
       {
        "k": "主席",
@@ -931,8 +941,8 @@
       {
        "k": "指导",
        "g": "to guide, supervise, coach",
-       "s": "在 教授 的 指导 下 ， 他 顺利 写 完 了 毕业 论文 。",
-       "e": "Under the professor's guidance, he finished his graduation thesis without trouble.",
+       "s": "谢谢 老师 的 指导 。",
+       "e": "Thank you for your guidance, teacher.",
        "x": [
         "提问",
         "就业"
@@ -1613,8 +1623,8 @@
       {
        "k": "采用",
        "g": "to adopt, use (a method, technology)",
-       "s": "这 家 工厂 采用 新 技术 以后 ， 生产 速度 提高 了 一 倍 。",
-       "e": "After this factory adopted the new technology, its production speed doubled.",
+       "s": "我 认为 采用 他 的 计划 对 我们 比较 好 。",
+       "e": "I think it's better for us to adopt his plan.",
        "x": [
         "出席",
         "提问"
@@ -1755,7 +1765,9 @@
        "x": [
         "退休",
         "培养"
-       ]
+       ],
+       "s2": "您 的 公司 是 什么 时候 成立 的 ？",
+       "e2": "When was your company founded?"
       },
       {
        "k": "年初",
@@ -1805,7 +1817,9 @@
        "x": [
         "害羞",
         "实力"
-       ]
+       ],
+       "s2": "这 是 一 个 全新 的 开始 。",
+       "e2": "This is a completely new start."
       },
       {
        "k": "具有",

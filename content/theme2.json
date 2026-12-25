@@ -12,14 +12,14 @@
       {
        "k": "公寓",
        "g": "flat, apartment",
-       "s": "她 在 公司 附近 租 了 一 套 公寓 ， 有 两 个 房间 。",
-       "e": "She rented a flat with two rooms near her office.",
+       "s": "我 住 在 城市 中 的 一 间 公寓 里 。",
+       "e": "I live in a flat in the city.",
        "x": [
         "牛奶",
         "天气"
        ],
-       "s2": "她 和 两 个 伙伴 一起 租 了 一 套 公寓 。",
-       "e2": "She rents a flat together with two companions."
+       "s2": "他 一 个 人 住 在 公寓 里 。",
+       "e2": "He lives alone in a flat."
       },
       {
        "k": "中介",
@@ -48,8 +48,8 @@
       {
        "k": "租金",
        "g": "rent",
-       "s": "这 套 房子 的 租金 每 个 月 五千 块 ， 太 贵 了 。",
-       "e": "The rent on this flat is five thousand yuan a month. It's too expensive.",
+       "s": "他 的 大部分 收入 付 了 租金 。",
+       "e": "The majority of his income goes to pay his rent.",
        "x": [
         "天气",
         "护照"
@@ -120,8 +120,8 @@
       {
        "k": "宿舍",
        "g": "dormitory",
-       "s": "大学 四 年 ， 我 和 三 个 同学 住 在 同 一 间 宿舍 。",
-       "e": "For four years at university I shared a dorm room with three classmates.",
+       "s": "大学 有 教室 ， 也 有 宿舍 。",
+       "e": "Universities have classrooms and dormitories.",
        "x": [
         "天气",
         "颜色"
@@ -319,8 +319,8 @@
         "饿",
         "咸"
        ],
-       "s2": "这 条 胡同 很 窄 ， 汽车 开 不 进去 。",
-       "e2": "This alley is so narrow that cars can't get in."
+       "s2": "这 条 路 太 窄 ， 过 不 了 车 。",
+       "e2": "This road is too narrow for cars to pass."
       },
       {
        "k": "舒适",
@@ -343,8 +343,8 @@
         "参加",
         "感冒"
        ],
-       "s2": "她 在 包 上 别 了 一 朵 小 花 做 装饰 。",
-       "e2": "She pinned a little flower to her bag as decoration."
+       "s2": "他们 把 房子 装饰 了 一下 。",
+       "e2": "They decorated the house."
       },
       {
        "k": "窗台",
@@ -561,8 +561,8 @@
         "善良",
         "真诚"
        ],
-       "s2": "成年 以后 ， 他 才 学会 把 衣服 放 整齐 。",
-       "e2": "Only as an adult did he learn to put his clothes away neatly."
+       "s2": "他 的 房间 总是 很 整齐 。",
+       "e2": "His room is always tidy."
       },
       {
        "k": "剪刀",
@@ -573,8 +573,8 @@
         "窗台",
         "租金"
        ],
-       "s2": "你 把 剪刀 当成 玩具 了 ？ 快 放下 ！",
-       "e2": "Do you think scissors are a toy? Put them down!"
+       "s2": "是 她 自己 用 剪刀 剪 的 。",
+       "e2": "She cut it herself with scissors."
       },
       {
        "k": "剪",
@@ -736,14 +736,14 @@
       {
        "k": "薄",
        "g": "thin (of flat things or clothes)",
-       "s": "你 穿 得 太 薄 了 ， 外面 只有 五 度 ， 小心 感冒 。",
-       "e": "You're too thinly dressed. It's only five degrees out; be careful not to catch cold.",
+       "s": "这个 笔记本电脑 又 薄 又 轻 。",
+       "e": "This laptop is thin and light.",
        "x": [
         "亲切",
         "善良"
        ],
-       "s2": "这 个 公寓 的 墙 太 薄 ， 邻居 说话 都 听 得 见 。",
-       "e2": "The walls of this flat are so thin that you can hear the neighbours talking."
+       "s2": "穿 那么 薄 会 感冒 的 。",
+       "e2": "You'll catch cold in such thin clothing."
       },
       {
        "k": "冻",
@@ -1114,8 +1114,8 @@
       {
        "k": "用力",
        "g": "to use force, to put one's strength into it",
-       "s": "这 扇 门 很 紧 ， 你 得 用力 推 才 能 打开 。",
-       "e": "This door is stiff; you have to push hard to open it.",
+       "s": "门 很 重 ， 你 要 用力 推 。",
+       "e": "The door is heavy; you have to push hard.",
        "x": [
         "各自",
         "熬夜"
@@ -1680,14 +1680,14 @@
       {
        "k": "玻璃",
        "g": "glass (material)",
-       "s": "小心 ， 地上 有 碎 玻璃 ， 别 伤 了 脚 。",
-       "e": "Careful, there's broken glass on the floor. Don't hurt your feet.",
+       "s": "她 拿 了 其中 一 个 玻璃 花瓶 。",
+       "e": "She picked up one of the glass vases.",
        "x": [
         "被子",
         "租金"
        ],
-       "s2": "书房 的 门 是 玻璃 的 ， 空间 显得 更 大 。",
-       "e2": "The study door is made of glass, which makes the space look bigger."
+       "s2": "她 把 鼻子 贴 在 玻璃 上 。",
+       "e2": "She pressed her nose against the glass."
       },
       {
        "k": "碎",
@@ -2070,8 +2070,8 @@
         "天气",
         "护照"
        ],
-       "s2": "旧 报纸 的 用途 真 多 ： 擦 窗户 、 包 东西 ， 还 能 挡 太阳 。",
-       "e2": "Old newspapers have so many uses: cleaning windows, wrapping things, even keeping the sun off."
+       "s2": "这个 盒子 有 很多 用途 。",
+       "e2": "This box has many uses."
       },
       {
        "k": "摘",
@@ -2275,8 +2275,8 @@
         "牛奶",
         "天气"
        ],
-       "s2": "爸爸 抱 着 十 个 气球 回来 ， 连 脸 都 挡 住 了 。",
-       "e2": "Dad came home with ten balloons in his arms. You couldn't even see his face."
+       "s2": "气球 一 碰 就 破 了 。",
+       "e2": "The balloon burst at a touch."
       },
       {
        "k": "丢失",
@@ -2287,8 +2287,8 @@
         "感冒",
         "毕业"
        ],
-       "s2": "抱歉 ， 您 的 包裹 丢失 了 ， 我们 正在 寻找 。",
-       "e2": "Sorry, your parcel has been lost. We're looking for it now."
+       "s2": "他 的 护照 丢失 了 。",
+       "e2": "His passport has been lost."
       },
       {
        "k": "寻找",
@@ -2672,8 +2672,8 @@
         "天气",
         "心情"
        ],
-       "s2": "墙 上 的 日历 挡 住 了 一 个 洞 。",
-       "e2": "The calendar on the wall is covering up a hole."
+       "s2": "她 把 日历 挂 在 墙 上 了 。",
+       "e2": "She hung the calendar on the wall."
       },
       {
        "k": "夜间",

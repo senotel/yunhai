@@ -47,7 +47,9 @@
        "x": [
         "离开",
         "参加"
-       ]
+       ],
+       "s2": "地球 围绕 着 太阳 转 。",
+       "e2": "The earth goes round the sun."
       },
       {
        "k": "明确",
@@ -57,7 +59,9 @@
        "x": [
         "热情",
         "新鲜"
-       ]
+       ],
+       "s2": "我们 的 目标 很 明确 。",
+       "e2": "Our goal is very clear."
       },
       {
        "k": "如何",
@@ -77,7 +81,9 @@
        "x": [
         "毕业",
         "出生"
-       ]
+       ],
+       "s2": "我 喜欢 你 思考 的 方法 。",
+       "e2": "I like your way of thinking."
       },
       {
        "k": "意义",
@@ -194,7 +200,9 @@
        "x": [
         "风景",
         "天气"
-       ]
+       ],
+       "s2": "医生 说 手术 会 有 风险 。",
+       "e2": "The doctor said the operation carries risks."
       },
       {
        "k": "把握",
@@ -254,7 +262,9 @@
        "x": [
         "甚至",
         "否则"
-       ]
+       ],
+       "s2": "反正 有 时间 ， 我们 走 着 去 吧 。",
+       "e2": "We've got time anyway, so let's walk."
       },
       {
        "k": "说不定",
@@ -264,7 +274,9 @@
        "x": [
         "千万",
         "从来"
-       ]
+       ],
+       "s2": "说不定 他 已经 到 家 了 。",
+       "e2": "He may be home already."
       },
       {
        "k": "要不",
@@ -391,7 +403,9 @@
        "x": [
         "角度",
         "爱好"
-       ]
+       ],
+       "s2": "你 有 很 好 的 理由 这样 说 。",
+       "e2": "You have every reason to say so."
       },
       {
        "k": "否认",
@@ -548,7 +562,9 @@
        "x": [
         "千万",
         "最好"
-       ]
+       ],
+       "s2": "你 说 会 下雨 ， 果然 下 了 。",
+       "e2": "You said it would rain, and sure enough it did."
       },
       {
        "k": "居然",
@@ -846,7 +862,9 @@
        "x": [
         "否则",
         "虽然"
-       ]
+       ],
+       "s2": "他 一 句 话 也 没 说 ， 可见 很 生气 。",
+       "e2": "He didn't say a word, so he must be very angry."
       },
       {
        "k": "由此",
@@ -866,7 +884,9 @@
        "x": [
         "害羞",
         "免费"
-       ]
+       ],
+       "s2": "客观 的 历史 存在 吗 ？",
+       "e2": "Does objective history exist?"
       },
       {
        "k": "主观",
@@ -998,7 +1018,9 @@
        "x": [
         "害羞",
         "年轻"
-       ]
+       ],
+       "s2": "我 的 观点 和 你 的 类似 。",
+       "e2": "My opinion is similar to yours."
       },
       {
        "k": "相似",
@@ -1177,7 +1199,9 @@
        "x": [
         "说服",
         "概括"
-       ]
+       ],
+       "s2": "我们 把 老师 看作 朋友 。",
+       "e2": "We think of our teacher as a friend."
       },
       {
        "k": "视为",
@@ -1187,7 +1211,9 @@
        "x": [
         "围绕",
         "赞成"
-       ]
+       ],
+       "s2": "他 把 学生 视为 自己 的 孩子 。",
+       "e2": "He regards his students as his own children."
       },
       {
        "k": "当",
@@ -1344,7 +1370,9 @@
        "x": [
         "否则",
         "虽然"
-       ]
+       ],
+       "s2": "他 改变 了 方法 ， 从而 解决 了 问题 。",
+       "e2": "He changed his approach and so solved the problem."
       },
       {
        "k": "因而",
@@ -1354,7 +1382,9 @@
        "x": [
         "虽然",
         "哪怕"
-       ]
+       ],
+       "s2": "他 很 努力 ， 因而 进步 很 快 。",
+       "e2": "He works hard, and so he's improving fast."
       },
       {
        "k": "使得",
@@ -1609,7 +1639,9 @@
        "x": [
         "热情",
         "聪明"
-       ]
+       ],
+       "s2": "他们 不怕 艰苦 的 工作 。",
+       "e2": "They're not afraid of hard work."
       },
       {
        "k": "依靠",
@@ -1619,7 +1651,9 @@
        "x": [
         "围绕",
         "否认"
-       ]
+       ],
+       "s2": "我 没什么 可 依靠 的 了 。",
+       "e2": "I have nothing to fall back on."
       },
       {
        "k": "才2",
@@ -1679,7 +1713,9 @@
        "x": [
         "严重",
         "害羞"
-       ]
+       ],
+       "s2": "我 今天 早晨 感觉 良好 。",
+       "e2": "I'm feeling good this morning."
       },
       {
        "k": "自从",
@@ -1791,7 +1827,9 @@
        "x": [
         "从此",
         "左右"
-       ]
+       ],
+       "s2": "往返 各地 的 收费 如下 。",
+       "e2": "Round-trip fares to each destination are as follows."
       },
       {
        "k": "以及",
@@ -1953,7 +1991,9 @@
        "x": [
         "从前",
         "将来"
-       ]
+       ],
+       "s2": "此时 ， 台 下 坐 满 了 观众 。",
+       "e2": "At this moment the seats below the stage are full."
       },
       {
        "k": "随后",
@@ -1963,7 +2003,9 @@
        "x": [
         "从来",
         "曾经"
-       ]
+       ],
+       "s2": "你们 先 走 ， 我 随后 就 到 。",
+       "e2": "You go first. I'll be right behind you."
       },
       {
        "k": "随",

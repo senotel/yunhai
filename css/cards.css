@@ -71,7 +71,7 @@ body:has(.deck,.dend) :is(#tabs,.brand){display:none!important}
 /* Cards tab */
 .pt{display:flex;align-items:center;justify-content:space-between;gap:10px}.pt .big{margin:0}.pt.mid2 h1{font-size:var(--t-lg);letter-spacing:-.02em}
 .step3{display:flex;align-items:center;gap:4px;margin-right:-6px}.step3 output{min-width:42px;text-align:center;font-size:var(--t-lg);font-weight:500}
-.step3 button{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--fill);transition:transform var(--d-base) var(--spring-soft),opacity var(--d-fast)}.step3 button:active{transform:scale(.9);transition-duration:var(--d-press)}.nodes .step3 .ic{width:15px;height:15px;color:var(--ink)}.nodes .step3 button:disabled{opacity:.35}
+.step3 button{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;transition:transform var(--d-base) var(--spring-soft),opacity var(--d-fast)}.step3 button:active{transform:scale(.9);transition-duration:var(--d-press)}.nodes .step3 .ic{width:15px;height:15px;color:var(--ink)}.nodes .step3 button:disabled{opacity:.35}
 .drop{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 18px;border-radius:var(--r-full);background:var(--solid);box-shadow:var(--ring),0 2px 0 1px var(--lip1);font-weight:500;transition:transform var(--d-base) var(--spring-soft)}.drop:active{transform:scale(.97);transition-duration:var(--d-press)}.drop .ic{width:12px;height:12px;color:var(--muted)}.drop em{font-style:normal}
 
 /* Review: choose, then start */

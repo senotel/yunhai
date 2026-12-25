@@ -27,7 +27,9 @@
        "x": [
         "年轻",
         "新鲜"
-       ]
+       ],
+       "s2": "这 是 多 古老 的 书 本 呀 ！",
+       "e2": "What an old book this is!"
       },
       {
        "k": "建筑",
@@ -37,7 +39,9 @@
        "x": [
         "衣服",
         "电影"
-       ]
+       ],
+       "s2": "请 在 建筑 的 入口 处 等 我 。",
+       "e2": "Please wait for me at the entrance of the building."
       },
       {
        "k": "保留",
@@ -67,7 +71,9 @@
        "x": [
         "将来",
         "后天"
-       ]
+       ],
+       "s2": "他 还 记得 当年 的 事 。",
+       "e2": "He still remembers what happened back then."
       },
       {
        "k": "特色",
@@ -169,8 +175,8 @@
       {
        "k": "博物馆",
        "g": "museum",
-       "s": "周末 我们 去 博物馆 看 了 很多 古代 的 艺术品 。",
-       "e": "At the weekend we went to the museum and saw many ancient works of art.",
+       "s": "博物馆 资金 不足 ， 只好 关门 。",
+       "e": "The museum had to close due to lack of finances.",
        "x": [
         "加油站",
         "停车场"
@@ -184,7 +190,9 @@
        "x": [
         "将来",
         "今天"
-       ]
+       ],
+       "s2": "她 打扮 得 像 古代 的 人 。",
+       "e2": "She is dressed up like someone from ancient times."
       },
       {
        "k": "珍贵",
@@ -214,7 +222,9 @@
        "x": [
         "心情",
         "味道"
-       ]
+       ],
+       "s2": "这 种 杯子 的 工艺 很 复杂 。",
+       "e2": "Making this kind of cup is a complicated craft."
       },
       {
        "k": "保存",
@@ -548,7 +558,9 @@
        "x": [
         "季节",
         "日期"
-       ]
+       ],
+       "s2": "那 是 他 最 困难 的 时期 。",
+       "e2": "That was his hardest time."
       },
       {
        "k": "繁荣",
@@ -792,7 +804,9 @@
        "x": [
         "甜",
         "瘦"
-       ]
+       ],
+       "s2": "谁 都 知道 地球 是 圆 的 。",
+       "e2": "Everyone knows the earth is round."
       },
       {
        "k": "亲",
@@ -1086,7 +1100,9 @@
        "x": [
         "公里",
         "小时"
-       ]
+       ],
+       "s2": "今天 是 我们 结婚 一 周年 。",
+       "e2": "Today is our first wedding anniversary."
       },
       {
        "k": "各行各业",
@@ -1213,7 +1229,9 @@
        "x": [
         "风景",
         "天气"
-       ]
+       ],
+       "s2": "这 是 北京 最 有名 的 特产 。",
+       "e2": "This is Beijing's most famous speciality."
       },
       {
        "k": "省份",
@@ -1223,7 +1241,9 @@
        "x": [
         "周末",
         "季节"
-       ]
+       ],
+       "s2": "你 去 过 中国 的 哪些 省份 ？",
+       "e2": "Which provinces of China have you been to?"
       },
       {
        "k": "省会",
@@ -1233,7 +1253,9 @@
        "x": [
         "省份",
         "国籍"
-       ]
+       ],
+       "s2": "他 在 省会 城市 工作 。",
+       "e2": "He works in the provincial capital."
       },
       {
        "k": "县",
@@ -1462,7 +1484,9 @@
        "x": [
         "小说",
         "电影"
-       ]
+       ],
+       "s2": "你 觉得 这些 诗 怎么样 ？",
+       "e2": "What do you think of these poems?"
       },
       {
        "k": "诗人",
@@ -1751,7 +1775,9 @@
        "x": [
         "天气",
         "兴趣"
-       ]
+       ],
+       "s2": "他 对 中华 文化 很 感兴趣 。",
+       "e2": "He's very interested in Chinese culture."
       },
       {
        "k": "中华民族",
@@ -1796,8 +1822,8 @@
       {
        "k": "哲学",
        "g": "philosophy",
-       "s": "他 学 的 是 哲学 ， 常常 思考 “ 人 为什么 活 着 ” 这样 的 问题 。",
-       "e": "He studies philosophy, and often thinks about questions like \"why do people live?\"",
+       "s": "我 在 大学 主修 哲学 。",
+       "e": "I majored in philosophy at my university.",
        "x": [
         "篮球",
         "交通"
@@ -1958,7 +1984,9 @@
        "x": [
         "年轻",
         "害羞"
-       ]
+       ],
+       "s2": "那 是 一 次 宝贵 的 经验 。",
+       "e2": "That was a valuable experience."
       }
      ],
      "grammar": {

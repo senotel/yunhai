@@ -27,17 +27,21 @@
        "x": [
         "切",
         "咬"
-       ]
+       ],
+       "s2": "师傅 正在 油 里 炸 饼 。",
+       "e2": "The cook is deep-frying flatbreads in oil."
       },
       {
        "k": "油条",
        "g": "fried dough stick",
-       "s": "早上 来 一 根 刚 炸 好 的 油条 ， 再 喝 一 碗 豆浆 ， 真 舒服 。",
-       "e": "A freshly fried dough stick in the morning with a bowl of soy milk is just perfect.",
+       "s": "刚 炸 好 的 油条 很 香 。",
+       "e": "Fried dough sticks smell wonderful fresh from the pan.",
        "x": [
         "大米",
         "牛奶"
-       ]
+       ],
+       "s2": "这 家 的 油条 很 好吃 。",
+       "e2": "The fried dough sticks here are delicious."
       },
       {
        "k": "豆浆",
@@ -67,7 +71,9 @@
        "x": [
         "豆浆",
         "油条"
-       ]
+       ],
+       "s2": "这 块 地 种 的 是 玉米 。",
+       "e2": "This field is planted with maize."
       },
       {
        "k": "主食",
@@ -82,8 +88,8 @@
       {
        "k": "大米",
        "g": "(uncooked) rice",
-       "s": "用 东北 产 的 大米 做 出来 的 饭 特别 香 。",
-       "e": "Rice from the Northeast smells especially good when it's cooked.",
+       "s": "妈妈 买 了 十 斤 大米 。",
+       "e": "Mum bought five kilos of rice.",
        "x": [
         "黄瓜",
         "豆浆"
@@ -184,12 +190,14 @@
       {
        "k": "番茄",
        "g": "tomato",
-       "s": "番茄 还 没 红 ， 现在 吃 会 有点儿 酸 。",
-       "e": "The tomatoes aren't red yet; they'd be a bit sour now.",
+       "s": "番茄 是 蔬菜 而 不是 水果 。",
+       "e": "The tomato is a vegetable, not a fruit.",
        "x": [
         "黄瓜",
         "豆腐"
-       ]
+       ],
+       "s2": "他 在 他 的 花园 种 番茄 。",
+       "e2": "He grows tomatoes in his garden."
       },
       {
        "k": "黄瓜",
@@ -209,13 +217,15 @@
        "x": [
         "番茄",
         "豆腐"
-       ]
+       ],
+       "s2": "让 我们 来 煮 土豆 吧 ！",
+       "e2": "Let's boil potatoes."
       },
       {
        "k": "豆腐",
        "g": "tofu, bean curd",
-       "s": "豆腐 很 软 ， 牙 不好 的 老人 也 能 吃 。",
-       "e": "Tofu is soft, so even older people with bad teeth can eat it.",
+       "s": "好 ， 那 我 就 要 一 碗 豆腐 面 。",
+       "e": "Good, then I'll have a bowl of the tofu noodles.",
        "x": [
         "黄瓜",
         "玉米"
@@ -351,7 +361,9 @@
        "x": [
         "煮",
         "喂"
-       ]
+       ],
+       "s2": "这 个 西瓜 要 怎么 切 才 好 ？",
+       "e2": "What's the best way to cut this watermelon?"
       },
       {
        "k": "炒",
@@ -388,8 +400,8 @@
       {
        "k": "配",
        "g": "to go with, to match",
-       "s": "这 条 裙子 配 那 双 白 鞋 ， 特别 好看 。",
-       "e": "This skirt looks especially good with those white shoes.",
+       "s": "她 裙子 和 鞋子 的 颜色 很 配 。",
+       "e": "The colour of her dress and that of her shoes go well together.",
        "x": [
         "切",
         "欠"
@@ -505,7 +517,9 @@
        "x": [
         "香蕉",
         "橘子"
-       ]
+       ],
+       "s2": "除了 桃 ， 还 有 别的 水果 吗 ？",
+       "e2": "Do you have any fruit besides peaches?"
       },
       {
        "k": "梨",
@@ -515,7 +529,9 @@
        "x": [
         "饼",
         "油条"
-       ]
+       ],
+       "s2": "这 个 绿色 的 梨 上 还 有 水 。",
+       "e2": "There is still water on this green pear."
       },
       {
        "k": "橘子",
@@ -758,7 +774,9 @@
        "x": [
         "气候",
         "速度"
-       ]
+       ],
+       "s2": "一 杯 奶茶 的 热量 不 低 。",
+       "e2": "A cup of milk tea has quite a few calories."
       },
       {
        "k": "减肥",
@@ -920,7 +938,9 @@
        "x": [
         "皮肤",
         "胳膊"
-       ]
+       ],
+       "s2": "他 的 牙齿 是 黄色 的 。",
+       "e2": "His teeth are yellow."
       },
       {
        "k": "咬",
@@ -950,7 +970,9 @@
        "x": [
         "竟然",
         "几乎"
-       ]
+       ],
+       "s2": "我 尽量 留 着 胃 吃 甜点 。",
+       "e2": "I'm trying to save room for dessert."
       }
      ],
      "grammar": {
@@ -1064,7 +1086,9 @@
        "x": [
         "减肥",
         "过期"
-       ]
+       ],
+       "s2": "我 对 牛奶 过敏 。",
+       "e2": "I have an allergy to milk."
       },
       {
        "k": "海鲜",
@@ -1426,8 +1450,8 @@
       {
        "k": "预约",
        "g": "to make an appointment",
-       "s": "看 这 位 专家 ， 必须 提前 一 个 星期 预约 。",
-       "e": "To see this specialist you must make an appointment a week ahead.",
+       "s": "我 明天 去 预约 洗 牙 。",
+       "e": "I'm going to book a teeth cleaning tomorrow.",
        "x": [
         "过期",
         "充满"
@@ -1563,8 +1587,8 @@
       {
        "k": "餐饮",
        "g": "catering, food and drink (industry)",
-       "s": "他 在 餐饮 行业 干 了 二十 年 ， 开 过 三 家 饭店 。",
-       "e": "He has worked in the food and drink business for twenty years and has opened three restaurants.",
+       "s": "这 条 街上 的 餐饮 店 越来越 多 。",
+       "e": "There are more and more places to eat on this street.",
        "x": [
         "海洋",
         "天气"
@@ -1578,7 +1602,9 @@
        "x": [
         "消化",
         "减肥"
-       ]
+       ],
+       "s2": "下 雨 天 配送 会 慢 一些 。",
+       "e2": "Deliveries are slower when it rains."
       },
       {
        "k": "盒饭",
@@ -1603,8 +1629,8 @@
       {
        "k": "适用",
        "g": "to be applicable, to be valid",
-       "s": "这 张 打折卡 只 适用 于 周一 到 周五 。",
-       "e": "This discount card is only valid Monday to Friday.",
+       "s": "这个 方法 对 他 不 适用 。",
+       "e": "This method doesn't work for him.",
        "x": [
         "消化",
         "等候"
@@ -1628,7 +1654,9 @@
        "x": [
         "筷子",
         "牙刷"
-       ]
+       ],
+       "s2": "这 种 纸 吸管 很 容易 坏 。",
+       "e2": "These paper straws fall apart easily."
       }
      ],
      "grammar": {
@@ -1886,8 +1914,8 @@
       {
        "k": "雪糕",
        "g": "ice cream bar",
-       "s": "天 太 热 了 ， 快 吃 ， 雪糕 要 化 了 ！",
-       "e": "It's so hot. Eat up quickly, your ice cream is melting!",
+       "s": "天 太 热 了 ， 我们 去 买 雪糕 吧 。",
+       "e": "It's so hot. Let's go and get ice creams.",
        "x": [
         "黄瓜",
         "饼"
@@ -1906,8 +1934,8 @@
       {
        "k": "试用",
        "g": "to try out, to use on trial",
-       "s": "这 种 洗衣机 可以 免费 试用 七 天 ， 不 满意 可以 退 。",
-       "e": "You can try this washing machine free for seven days and return it if you're not satisfied.",
+       "s": "公司 先 让 我 试用 三 个 月 。",
+       "e": "The company is giving me a three-month trial first.",
        "x": [
         "食用",
         "消化"

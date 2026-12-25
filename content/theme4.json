@@ -27,7 +27,9 @@
        "x": [
         "短处",
         "愿望"
-       ]
+       ],
+       "s2": "每 个 人 都 各 有 各 的 长处 。",
+       "e2": "Everyone has their own strengths."
       },
       {
        "k": "短处",
@@ -204,8 +206,8 @@
       {
        "k": "脸色",
        "g": "complexion, look (on one's face)",
-       "s": "你 脸色 这么 白 ， 是不是 不 舒服 ？",
-       "e": "You look so pale. Aren't you feeling well?",
+       "s": "你 的 脸色 这么 差 ， 还是 赶快 去 睡觉 吧 。",
+       "e": "You look so pale. Go and get some sleep.",
        "x": [
         "性格",
         "命运"
@@ -391,7 +393,9 @@
        "x": [
         "乐观",
         "熟练"
-       ]
+       ],
+       "s2": "猫 的 眼睛 对 光 很 敏感 。",
+       "e2": "Cats' eyes are very sensitive to light."
       },
       {
        "k": "犹豫",
@@ -1102,7 +1106,9 @@
        "x": [
         "命运",
         "身材"
-       ]
+       ],
+       "s2": "背后 感受 到 她 的 目光 。",
+       "e2": "I felt her gaze from behind."
       },
       {
        "k": "眼",
@@ -1702,7 +1708,9 @@
        "x": [
         "虚心",
         "坚强"
-       ]
+       ],
+       "s2": "他 的 手 很 灵活 ， 会 弹 钢琴 。",
+       "e2": "His fingers are nimble; he plays the piano."
       }
      ],
      "grammar": {
