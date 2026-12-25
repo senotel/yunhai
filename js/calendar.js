@@ -54,7 +54,7 @@ export function ahead(max = 3) {
 // HSK sittings in 2027 on which two independent guides agree (docs/course-research.md). Offered as suggestions only: the test centre decides.
 const HSK = ['2027-01-09', '2027-03-14', '2027-04-10', '2027-05-16', '2027-06-26', '2027-09-12', '2027-10-16', '2027-11-07', '2027-12-11'];
 export function dateSheet(from = {}, after) {
-  const old = from.id ? state.dates[from.id] : null, e = { kind: 'exam', d: from.d || numKey(dayNum(today()) + 30), level: 5, ...old };
+  const old = from.id ? state.dates[from.id] : null, e = { kind: 'exam', d: from.d > today() ? from.d : '', level: 5, ...old };   // today is never taken for granted: a date is chosen
   let ex = examOf(e);
   const sug = HSK.filter(k => k >= today()).slice(0, 4), exText = id => id === OWN ? 'Another exam' : examName(id);
   const f = (name, label, attrs, val = '') => `<label data-f="${name}"><span>${label}</span><input name="${name}" value="${esc(val)}" ${attrs}></label>`;

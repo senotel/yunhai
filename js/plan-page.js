@@ -105,7 +105,11 @@ const label = g => {
 const findTip = id => T && (T.tips.find(t => t.id === id) || Object.values(T.fest).flatMap(f => f.tips).find(t => t.id === id));
 
 /* ---------- the card on Learn and Me ---------- */
-export const planCard = () => D.words.length ? plans().slice(0, 3).map(oneCard).join('') : '';
+export const planCard = () => D.words.length ? plans().slice(0, 3).map(oneCard).join('') + unplanned().map(askCard).join('') : '';
+// a date ahead that was never asked about gets a card of its own, until it is answered either way
+const unplanned = () => Object.values(state.dates).filter(e => e && e.d && !e.x && kindOf(e) && !e.plan && daysTo(e.d) > 0).sort((a, b) => a.d < b.d ? -1 : 1).slice(0, 1);
+const askCard = e => { const n = daysTo(e.d); return `<button class="card planc pask" data-ask="${e.id}"><i class="sq">${icon(kindOf(e) === 'exam' ? 'target' : kindOf(e) === 'trip' ? 'flag' : 'calendar')}</i><span class="pc"><b>${esc(title(e))}</b><small>Make a study plan</small></span><span class="pd"><b class="num">${n}</b><small>${n === 1 ? 'day' : 'days'}</small></span></button>`; };
+document.addEventListener('click', ev => { const b = ev.target.closest?.('[data-ask]'), e = b && state.dates[b.dataset.ask]; if (e) offerPlan(e, () => { if (state.dates[e.id]?.plan) $$(`[data-ask="${e.id}"]`).forEach(x => x.remove()); }); });
 function oneCard(e) {
   const mine = () => $$(`.planc[href="#plan.${e.id}"]`);
   const p = progress(e), n = daysTo(e.d);
@@ -169,15 +173,22 @@ function newWords(e) {
 
 /* ---------- the offer ---------- */
 // Asked once for every new date; opened again from the plan's page or the date's own sheet, where it also stops the plan.
+let lexed = false;
 export async function offerPlan(e, after) {
   const kind = kindOf(e), days = daysTo(e.d), old = e.plan?.on ? e.plan : null; if (!kind || days <= 0) return;
-  try { await ready(); } catch { return; }
+  const head = `<p class="pbig"><b class="num">${days}</b><span>${days === 1 ? 'day' : 'days'} to<br><strong>${esc(title(e))}</strong></span></p>`;
+  // the offer is there at once; the word lists it counts with may take a moment on a slow line, and can be asked for again
+  if (!T || !lexed) {
+    const w = openSheet(`<div class="poffer pwait">${head}</div>`, 'plansheet'), here = () => w.open && $('.pwait', w);
+    try { await ready(); lexed = true; } catch { if (here()) { here().insertAdjacentHTML('beforeend', '<div class="card tfail"><p>The plan did not load. Check your connection.</p><button class="btn small">Try again</button></div>'); $('.tfail .btn', w).onclick = () => offerPlan(e, after); } return; }
+    if (!here()) return;
+  }
   const ex = kind === 'exam' ? examOf(e) : '', ownLv = kind === 'exam' && !isHsk(ex), known = [1, 2, 3, 4, 5, 6].filter(l => K.lv[l] > 0).pop() || 0;
   const pl = { lv: kind === 'exam' ? old?.lv || hskOf(ex) || nearLevel(ex) : 0, t0: today(), ...(old ? { t0: old.t0 } : {}) }; pl.from = old?.from ?? (known || (kind === 'exam' ? pl.lv - 1 : 4)); if (kind === 'exam') pl.from = Math.min(pl.from, pl.lv - 1);
   const count = () => poolOf(e, { ...pl, pace: 'full' }).filter(x => !state.cards[x.k]).length;
   let left = count(); pl.pace = old?.pace || suggest(kind, days, left); let touched = !!old;
   const chips = (name, list, now) => `<div class="pchips" role="group" data-c="${name}">${list.map(([v, t]) => `<button type="button" data-v="${v}" aria-pressed="${v === now}">${t}</button>`).join('')}</div>`;
-  const s = openSheet(`<div class="poffer"><p class="pbig"><b class="num">${days}</b><span>${days === 1 ? 'day' : 'days'} to<br><strong>${esc(title(e))}</strong></span></p>
+  const s = openSheet(`<div class="poffer">${head}
     <h3>Your level now</h3>${kind === 'exam' ? '<div class="pfrom"></div>' : chips('from', [[0, 'New'], [2, 'HSK 1 or 2'], [4, 'HSK 3 or 4'], [5, 'HSK 5 or above']], pl.from >= 5 ? 5 : pl.from >= 3 ? 4 : pl.from >= 1 ? 2 : 0)}
     ${ownLv ? `<h3>Words up to</h3>${chips('lv', [1, 2, 3, 4, 5, 6].map(l => [l, 'HSK ' + l]), pl.lv)}` : ''}
     <h3>Pace</h3>${seg('Pace', 'ppace', [['light', 'Light'], ['steady', 'Steady'], ['full', 'Full']], pl.pace)}

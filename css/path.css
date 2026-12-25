@@ -111,3 +111,4 @@
 @supports not (animation-timeline:scroll()){.learn .hm,.learn .hm svg,.learn .yh b,.learn .badge,.learn .hud::before{animation-duration:1s;animation-play-state:paused;animation-delay:calc(var(--p,0)*-1s)}}
 @media(prefers-reduced-motion:reduce){.learn .hm,.learn .hm svg,.learn .yh b,.learn .badge,.learn .hud::before{animation:none!important}.yh .ymk{visibility:visible}}
 @media(min-width:900px){.hm{display:none}.learn .badge,.learn .hud::before{animation:none}}
+.learn:has(.bub1:not(.bye)) .tohere{opacity:0;pointer-events:none}
