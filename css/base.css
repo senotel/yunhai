@@ -198,7 +198,8 @@ nav#tabs .ic{width:24px;height:24px;transition:transform var(--d-slow) var(--spr
 .lit{padding:0 13px;min-height:38px;border-radius:var(--r-full);background:var(--solid);box-shadow:var(--ring),0 2px 0 1px var(--lip1);color:var(--ink2)}.lit:active{transform:translateY(2px);box-shadow:var(--ring)}
 .seg button{color:var(--ink2)}
 /* reading: pinyin only where a word is new; a tap shows a word's pinyin when only characters are on */
-.show-new .tok:not(.nw,.unk)>small,.show-new .tile:not(.nw,.unk) .face small{visibility:hidden}.show-new .full .tok small,.show-new .recap .tok small,.show-new .joined .tok small{visibility:visible!important}
+/* a hidden reading takes no width, so words stand evenly; a line or tile with none showing keeps no room above it either */
+.show-new .tok:not(.nw,.unk)>small{visibility:hidden;width:0}.show-new .zh:not(:has(.nw,.unk)) .tok>small,.show-new .tile:not(.nw,.unk) .face small{display:none}.show-new .full .tok small,.show-new .recap .tok small,.show-new .joined .tok small{visibility:visible!important;width:auto}
 .show-zh .meet [data-peek]:not(.on){color:#0000;background:var(--fill2);border-radius:var(--r-full);padding:0 10px;cursor:pointer}
 .rmk{display:grid;place-items:center;min-width:42px;height:40px;padding:0 7px;border-radius:13px;background:var(--solid);box-shadow:var(--ring),0 2px 0 1px var(--lip1);font-style:normal;color:var(--ink)}.rmk .tk{display:grid;justify-items:center;font-size:17px;line-height:1.1}.rmk small{font-size:10px;line-height:1.05;color:var(--tint)}.tk u{text-decoration-style:dotted;text-underline-offset:1px}
 /* the microphone is the one thing to press on its page; pinyin only: the sound leads, the character is small beside it */

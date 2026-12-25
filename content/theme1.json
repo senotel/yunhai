@@ -11,7 +11,7 @@
      "words": [
       {
        "k": "姥姥",
-       "g": "maternal grandmother (northern usage)",
+       "g": "mum's mum (in the north)",
        "s": "姥姥 是 妈妈 的 妈妈 ， 今年 七十八 岁 了 。",
        "e": "Grandma is my mother's mother; she is seventy-eight this year.",
        "x": [
@@ -23,7 +23,7 @@
       },
       {
        "k": "姥爷",
-       "g": "maternal grandfather (northern usage)",
+       "g": "mum's dad (in the north)",
        "s": "姥爷 和 姥姥 结婚 五十 年 了 ， 感情 一直 很 好 。",
        "e": "Grandpa and Grandma have been married for fifty years and have always been close.",
        "x": [
@@ -35,7 +35,7 @@
       },
       {
        "k": "外公",
-       "g": "maternal grandfather (common in the south)",
+       "g": "mum's dad (in the south)",
        "s": "外公 是 妈妈 的 父亲 ， 小时候 他 教 我 打 乒乓球 。",
        "e": "My grandpa is my mother's father; he taught me table tennis when I was little.",
        "x": [
@@ -47,7 +47,7 @@
       },
       {
        "k": "外婆",
-       "g": "maternal grandmother (common in the south)",
+       "g": "mum's mum (in the south)",
        "s": "很多 南方 人 把 妈妈 的 母亲 叫作 外婆 。",
        "e": "Many southerners call their mother's mother \"waipo\".",
        "x": [
@@ -312,7 +312,7 @@
       },
       {
        "k": "热烈",
-       "g": "enthusiastic, lively (of applause, discussion, welcome)",
+       "g": "enthusiastic, lively",
        "s": "同学 们 热烈 地 欢迎 新 来 的 老师 。",
        "e": "The students gave the new teacher an enthusiastic welcome.",
        "x": [

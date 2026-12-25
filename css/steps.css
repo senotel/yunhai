@@ -168,15 +168,15 @@ html,body{overscroll-behavior:none}
 .hidc{display:inline-block;width:.86em;height:.86em;margin:0 .04em;vertical-align:-.08em;border-radius:.16em;background:color-mix(in srgb,var(--ink) 12%,transparent)}
 .wsent{margin:0 0 10px}.wsent .en{margin:4px 0 0}
 .ws .wsent{font-size:.82em;margin-bottom:4px}.ws .wsent .tok b{font-size:.82em}.ws .wordhead{margin:0}.ws .wordhead h2{font-size:26px}.ws>.gl{display:none}.ws .wn{margin:0 0 4px}.ws .pad{width:min(250px,66vw,30vh)}
-.latew{margin:8px 0 0;font-size:14px;color:var(--muted)}
+
 
 /* ---------- role-play inside a dialogue ---------- */
 .rp{margin:14px 0 8px;padding:14px;border-radius:var(--r-lg);background:var(--card);box-shadow:var(--sh-1)}
-.rp .cue{margin:0 0 4px;font-size:16px;line-height:1.35;font-weight:500}.rpn{min-height:18px;margin:0 0 8px;font-size:13px;color:var(--muted)}
-.rpo{display:grid;gap:8px}.rpb{display:block;width:100%;text-align:left;padding:10px 12px;border-radius:var(--r-md);background:var(--bg);box-shadow:0 0 0 1px var(--line)}.rpb.no{opacity:.4;text-decoration:line-through}
+.rp .cue{margin:0 0 14px;font-size:16px;line-height:1.35;font-weight:500}.rpn{margin:14px 0 0;font-size:14px;color:var(--ink2)}.rpn:empty{display:none}
+.rpo{display:grid;gap:11px}.rpb{display:block;width:100%;text-align:left;padding:10px 12px;border-radius:var(--r-md);background:var(--solid);box-shadow:var(--ring),0 2px 0 1px var(--lip1)}.rpb:active{transform:translateY(2px);box-shadow:var(--ring)}.rpb.no{opacity:.4;text-decoration:line-through}
 .rptray{min-height:48px;display:flex;flex-wrap:wrap;gap:6px;padding:6px 0 10px;border-bottom:1.5px solid var(--line);margin-bottom:10px}.rptiles{display:flex;flex-wrap:wrap;gap:6px}.rptiles .tile:disabled{opacity:.25}
-.ln.mine .bb{box-shadow:inset 3px 0 0 var(--ink)}.ln.mine.given .bb{box-shadow:inset 3px 0 0 var(--muted)}
-.rp .tile{min-height:44px;padding:8px 14px;font-size:20px;font-family:var(--zh);border-radius:var(--r-sm);background:var(--solid);box-shadow:0 0 0 1px var(--line)}.rptiles,.rptray{gap:8px}
+
+.rp .tile{min-height:44px;padding:8px 14px;font-size:20px;font-family:var(--zh);border-radius:var(--r-sm);background:var(--solid);box-shadow:var(--ring),0 2px 0 1px var(--lip1)}.rptiles,.rptray{gap:10px 8px}
 .lastl{margin:10px 0 0;font-size:15px;line-height:1.4;color:var(--muted)}
 
 /* ---------- the answer sheet: what you gave, the right answer, and why ---------- */
@@ -193,13 +193,13 @@ html,body{overscroll-behavior:none}
 /* tall enough to show both answers and the reason: the learner's own choice is repeated at the top of the sheet */
 .foot.result{max-height:min(68dvh,640px)}.foot.result .res{max-height:min(calc(68dvh - 116px),524px)}
 .rpn{line-height:1.4}.rpn b{color:var(--bad);font-weight:600}
-.alla{margin:10px 0 2px;display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--ink2,inherit);opacity:.8}.alla svg{width:14px;height:14px;transition:transform .2s}.alla[aria-expanded=true] svg{transform:rotate(180deg)}.allb{border-top:1px solid color-mix(in srgb,currentColor 12%,transparent);margin-top:6px}.alli{padding:8px 0;border-bottom:1px solid color-mix(in srgb,currentColor 8%,transparent)}.alli:last-child{border-bottom:0}.alli .why{margin-top:2px}
+.lits{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}.lits .lit{margin:0}.alla{margin:10px 0 2px;display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--ink2,inherit);opacity:.8}.alla svg{width:14px;height:14px;transition:transform .2s}.alla[aria-expanded=true] svg{transform:rotate(180deg)}.allb{border-top:1px solid color-mix(in srgb,currentColor 12%,transparent);margin-top:6px}.alli{padding:8px 0;border-bottom:1px solid color-mix(in srgb,currentColor 8%,transparent)}.alli:last-child{border-bottom:0}.alli .why{margin-top:2px}
 .pdone{display:flex;flex-wrap:wrap;gap:6px;min-height:0;margin:2px 0 0}.pdone:empty{display:none}.pdone li{display:inline-flex;align-items:baseline;gap:6px;padding:5px 10px;border-radius:999px;background:var(--fill);font-size:var(--t-xs);line-height:1.2;color:var(--ink2);max-width:100%}.pdone li b{font:400 16px/1.2 var(--zh);color:var(--ink)}.pdone li span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:9em}
 .pairs.grow button{animation:deal .3s cubic-bezier(.3,1.2,.5,1) var(--d,0ms) backwards}@keyframes deal{from{opacity:0;transform:translateY(-14px) scale(.9)}}
 @media (prefers-reduced-motion:reduce){.pairs.grow button{animation:none}}
 .pdone li{align-items:center}.pdone li .ic{width:12px;height:12px;color:var(--good)}
 .lab.said{margin:12px 0 4px;font-size:13px;font-weight:600;color:var(--muted);text-transform:none;letter-spacing:.02em}
-.foot.result .rf{position:relative}.foot.result .rf::before{content:"More below";position:absolute;left:50%;top:-34px;transform:translate(-50%,6px);padding:5px 13px;border-radius:999px;background:var(--ink);color:var(--solid);font-size:12px;font-weight:600;line-height:1.2;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .2s,transform .2s;box-shadow:var(--sh-2)}
+.foot.result .rf{position:relative}.foot.result .rf::before{content:"\2193";position:absolute;left:50%;top:-38px;transform:translate(-50%,6px);width:32px;height:32px;border-radius:50%;background:var(--ink);color:var(--solid);font:600 17px/32px Geist,sans-serif;text-align:center;pointer-events:none;opacity:0;transition:opacity .2s,transform .2s;box-shadow:var(--sh-2)}
 .foot.result.more:not(.low):not(.drag) .rf::before{opacity:1;transform:translate(-50%,0)}
 @media (max-height:780px){.foot.result .lab.right1{margin-top:8px;padding-top:8px}.foot.result .lab.yours,.foot.result .lab.right1{margin-bottom:3px}.foot.result .full>p.why{margin-top:8px;padding:8px 11px;font-size:14.5px;line-height:1.35}.foot.result .rh{margin-bottom:8px}.lab.said{margin-top:9px}}
 .full>.mineb+p.why{margin-top:8px}

@@ -209,9 +209,11 @@ function judge(ok, foot, body, { retry = true, override = false, title, voice, m
   foot.className = 'foot result ' + (ok ? 'yes' : 'no');
   foot.innerHTML = `<button class="grab" aria-label="Hide the answer" aria-expanded="true"><i></i></button><div class="res" role="status"><div class="rh">${MARK(ok)}<strong>${title || (!ok ? 'Not quite' : [3, 5, 8, 12].includes(run.combo) ? `${run.combo} in a row` : PRAISE[run.i % PRAISE.length])}</strong>${voice ? say(voice) : ''}</div>
     <div class="full">${!ok && mine ? `<p class="lab yours">${icon('no')}${mine.lab}</p><div class="mineb">${mine.html}</div>${why && own ? `<p class="why">${esc(why)}</p>` : ''}` : ''}${!ok && body && (!title || mine) ? `<p class="lab right1">${icon('yes')}Correct answer</p>` : ''}${Array.isArray(body) ? full(body) : body || ''}${!ok && why && !(own && mine) ? `<p class="why">${esc(why)}</p>` : ''}${ctx || ''}${rest?.length ? `<button class="lit alla" aria-expanded="false">${icon('down')}All answers</button><div class="allb" hidden>${rest.map(h => `<div class="alli">${h}</div>`).join('')}</div>` : ''}</div></div>
-    <div class="rf">${!ok && override ? '<button class="btn soft ovr">Accept my answer</button>' : ''}<button class="btn ${ok ? 'good' : 'main'} go">Continue</button></div>`;
+    <div class="rf">${!ok && override ? '<button class="btn soft ovr">I was right</button>' : ''}<button class="btn ${ok ? 'good' : 'main'} go">Continue</button></div>`;
   $('.go', foot).onclick = next; $('.go', foot).focus({ preventScroll: true });
-  const aa = $('.alla', foot); if (aa) aa.onclick = () => { const b = $('.allb', foot), open = b.hidden; b.hidden = !open; aa.setAttribute('aria-expanded', open); if (open) b.scrollIntoView({ block: 'nearest', behavior: calm() ? 'auto' : 'smooth' }); };
+  const aa = $('.alla', foot), lits = $$('.full .lit:not(.alla)', foot).filter(l => !l.closest('.allb'));
+  if (aa && lits.length === 1) { const row = document.createElement('div'); row.className = 'lits'; lits[0].replaceWith(row); row.append(lits[0], aa); }   // side by side: the answer stays short
+  if (aa) aa.onclick = () => { const b = $('.allb', foot), open = b.hidden; b.hidden = !open; aa.setAttribute('aria-expanded', open); if (open) b.scrollIntoView({ block: 'nearest', behavior: calm() ? 'auto' : 'smooth' }); };
   const o = $('.ovr', foot);
   if (o) o.onclick = () => { if (!st.again) { run.right++; if (st.k != null) { if (was) run.tally[st.k] = was; else delete run.tally[st.k]; mark(run.tally, st.k, true, made, st.type); } } if (back) run.q.splice(run.q.indexOf(back), 1); run.missed = run.missed.filter(k => k !== st.k); next(); };
   // the page stays exactly where it is; the sheet is what moves. The room under the page lets the learner scroll if they want to
@@ -435,7 +437,7 @@ const STEPS = {
     const plainly = p && p.s.t.every(x => { const v = D.byWord[x]; return x === w.w || (v ? D.words.indexOf(v) < at || OLD.has(x) || x.length < 2 : !HARD.has(x)); });
     const s = run.said?.[w.k] || (plainly ? { ...p.s, i: p.s.t.indexOf(w.w) } : w.s);
     el.innerHTML = `${ask(st.back ? 'Look again' : 'New word')}<div class="meet"><p class="pin" data-peek>${esc(w.p)}</p><h2 lang="zh-CN" style="--c:${Math.max(2, [...w.w].length)}"><button data-say="${esc(w.w)}">${esc(w.w)}</button></h2><div class="says">${say(w.w, 'Play audio', 'bigsay')}${slow(w.w)}${starBtn(w.k)}</div>
-      <p class="gl">${esc(w.g)}</p><p class="pos">${esc(pos(w.pos))}</p>${st.late ? '<p class="latew">New for you: this word has moved here</p>' : ''}</div>
+      <p class="gl">${esc(w.g)}</p><p class="pos">${esc(pos(w.pos))}</p></div>
       <div class="eg">${p ? `<div class="hero-pic">${photo(p.pic, p.hint, 'two')}</div>` : ''}<div class="egl"><div>${line(s)}<p class="en">${esc(s.e)}</p>${literalBtn(s)}</div>${say(plain(s))}</div>${fromFilm(w, s)}</div>`;
     cont(foot); speak(w.w);
   },
@@ -709,16 +711,16 @@ const STEPS = {
       box.className = 'rp'; go.disabled = true; go.textContent = 'Your turn';
       const done = ok => { box.remove(); go.disabled = false; go.textContent = 'Next line'; add(true); chat.lastElementChild.classList.add('mine', ok ? 'got' : 'given'); if (cued()) turn(); };
       // a wrong line: what it means, why it is wrong where that is known, then one more try
-      const slip = said => { const n = $('.rpn', box), last = ++tries > 1; n.innerHTML = `<b>Not quite.</b>${said?.e ? ` You said: “${esc(said.e)}”` : ''}${said?.why ? ` ${esc(said.why)}` : ''}${last ? '' : ' One more try.'}`; if (last) setTimeout(() => done(false), said?.e ? 2600 : 500); };
+      const slip = said => { const n = $('.rpn', box), last = ++tries > 1; n.innerHTML = `<b>Not quite.</b>${said?.e ? ` You said: “${esc(said.e)}”` : ''}${said?.why ? ` ${esc(said.why)}` : ''}`; box.scrollIntoView({ block: 'nearest', behavior: calm() ? 'auto' : 'smooth' }); if (last) setTimeout(() => done(false), said?.e ? 2600 : 500); };
       if (x.how === 'build') {
         const tiles = shuffle(want.map((t, i) => ({ t, i }))), got = [];
-        box.innerHTML = `<p class="cue">${esc(x.cue)}</p><p class="rpn" role="status"></p><div class="rptray" lang="zh-CN"></div><div class="rptiles" lang="zh-CN">${tiles.map((o, j) => `<button class="tile" data-j="${j}">${esc(o.t)}</button>`).join('')}</div>`;
+        box.innerHTML = `<p class="cue">${esc(x.cue)}</p><div class="rptray" lang="zh-CN"></div><div class="rptiles" lang="zh-CN">${tiles.map((o, j) => `<button class="tile" data-j="${j}">${esc(o.t)}</button>`).join('')}</div><p class="rpn" role="status"></p>`;
         const tray = $('.rptray', box), paint = () => { tray.innerHTML = got.map(j => `<button class="tile" data-j="${j}">${esc(tiles[j].t)}</button>`).join(''); $$('.rptiles .tile', box).forEach(b => { b.disabled = got.includes(+b.dataset.j); }); };
         box.onclick = e => { const b = e.target.closest('.tile'); if (!b) return; const j = +b.dataset.j, at = got.indexOf(j); if (at >= 0) got.splice(at, 1); else got.push(j); paint();
           if (got.length === tiles.length) { if (got.map(j => tiles[j].t).join('') === want.join('')) done(true); else { slip(); if (tries < 2) { got.length = 0; setTimeout(paint, 500); } } } };
       } else {
         const opts = shuffle([x.s, ...(x.x || [])]);
-        box.innerHTML = `<p class="cue">${esc(x.cue)}</p><p class="rpn" role="status"></p><div class="rpo">${opts.map((s, j) => `<button class="rpb" data-j="${j}">${line(s, { mark: -1 })}</button>`).join('')}</div>`;
+        box.innerHTML = `<p class="cue">${esc(x.cue)}</p><div class="rpo">${opts.map((s, j) => `<button class="rpb" data-j="${j}">${line(s, { mark: -1 })}</button>`).join('')}</div><p class="rpn" role="status"></p>`;
         box.onclick = e => { const b = e.target.closest('.rpb'); if (!b || b.disabled) return; if (opts[+b.dataset.j] === x.s) return done(true); b.disabled = true; b.classList.add('no'); slip(opts[+b.dataset.j]); if (tries > 1) box.onclick = null; };
       }
       chat.append(box); box.scrollIntoView({ block: 'nearest', behavior: calm() ? 'auto' : 'smooth' });
@@ -833,10 +835,10 @@ export function finish(r) {
   const still = r.deck || low || !r.node || !r.u ? '' : openQ(r.u.id, medal ? 'chapter' : 'stop', nx && !same ? nx.split('.')[0] : '', !!state.done[r.u.id + '.s'] || r.node.type === 'story');
   const nh = same && !low && nn.type === 'lesson' && r.unit?.open?.[+nn.n[1] - 1];
   main.innerHTML = `<div class="play end">${medal ? `<div class="won">${medalOf(r.u, 'xl')}</div>` : `<p class="kick">${esc(nodeTitle(r.u, r.node))} · ${esc(r.u.en)}</p>${big}`}
-    <h1${big || medal ? '' : ' class="solo"'}>${medal ? 'Chapter complete' : low ? lost ? `${lost} word${lost === 1 ? '' : 's'} to look at again` : 'Worth one more go' : r.deck ? `Card${n === 1 ? '' : 's'} reviewed` : score >= 90 ? 'Sharp work' : `${esc(r.node.t)} complete`}</h1>${medal ? `<p class="lead">You earned the ${esc(r.u.en)} medal.</p>` : low ? `<p class="lead lowl">${lost ? 'They come back in your next stops and in your cards, sooner than the rest.' : 'Going through this stop once more will help it stay.'}<small class="num">${r.right} of ${r.asked} right first time</small></p>` : ''}
+    <h1${big || medal ? '' : ' class="solo"'}>${medal ? 'Chapter complete' : low ? lost ? `${lost} word${lost === 1 ? '' : 's'} to look at again` : 'Worth one more go' : r.deck ? `Card${n === 1 ? '' : 's'} reviewed` : score >= 90 ? 'Sharp work' : `${esc(r.node.t)} complete`}</h1>${medal ? `<p class="lead">You earned the ${esc(r.u.en)} medal.</p>` : low ? `<p class="lead lowl"><small class="num">${r.right} of ${r.asked} right first time</small></p>` : ''}
     <div class="score">${stats.join('')}</div>${nh ? `<a class="card nexth" href="#${nx}">${photo(r.unit.pics[nh.pic[0]][nh.pic[1]].pic)}<b>${esc(nh.q)}</b></a>` : ''}${still && (medal || r.node.type === 'story') ? `<div class="hookb"><small>${medal ? 'Next chapter' : 'Still open'}</small><p>${esc(still)}</p></div>` : ''}${quicker >= 5 ? `<p class="pace num">${icon('bolt')}Second time through: ${quicker}% quicker</p>` : ''}
     ${rest ? `<div class="rest"><i class="sq">${icon('clock')}</i><div><b>A good place to stop for today</b><p>Words settle while you sleep, so four stops a day is plenty. The next one stays open whenever you want it.</p>${due ? `<a class="lit" href="#cards">Review ${due} due card${due === 1 ? '' : 's'} instead${icon('right')}</a>` : ''}</div></div>` : ''}
-    ${ks.length ? `<h3>${taught.length ? 'Words you met' : 'Worth another look'}</h3><ul class="recap card">${ks.map(k => D.byKey[k]).filter(Boolean).map(recapRow).join('')}</ul>${taught.length ? '<p class="stopl">They are in your flash cards now.</p>' : ''}` : ''}</div>
+    ${ks.length ? `<h3>${taught.length ? 'Words you met' : 'Worth another look'}</h3><ul class="recap card">${ks.map(k => D.byKey[k]).filter(Boolean).map(recapRow).join('')}</ul>` : ''}</div>
     <footer class="foot endf">${nx && !low && !rest ? `<a class="btn main go" href="#${nx}" aria-label="${same ? `Next: ${esc(nn.t)}` : 'Start the next chapter'}">Next${icon('right')}</a><a class="btn soft" href="#learn">Done</a>` : `<a class="btn main go" href="#learn">Done</a>`}${nx && !low && !rest ? '' : low ? `<button class="btn soft re1">Go again${icon('redo')}</button>` : nx ? `<a class="btn soft" href="#${nx}" aria-label="${same ? `Next: ${esc(nn.t)}` : 'Start the next chapter'}">Next${icon('right')}</a>` : ''}</footer>`;
   if (!calm()) $$('[data-to]', main).forEach(el => {
     const to = +el.dataset.to, t0 = performance.now() + 380, tick = t => { const k = Math.min(1, Math.max(0, (t - t0) / 700)); el.textContent = Math.round(to * (1 - (1 - k) ** 3)); if (k < 1 && el.isConnected) requestAnimationFrame(tick); };

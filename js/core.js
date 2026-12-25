@@ -121,7 +121,7 @@ export const sentence = (s, o = {}) => `<div class="sent">${o.quiet ? '' : `<div
 
 /* ---------- word for word ---------- */
 const stash = [];
-export const literalBtn = s => { stash.push(s); if (stash.length > 60) stash[stash.length - 61] = null; return `<button class="lit" data-lit="${stash.length - 1}">${icon('literal')}View literal translation${icon('right')}</button>`; };
+export const literalBtn = s => { stash.push(s); if (stash.length > 60) stash[stash.length - 61] = null; return `<button class="lit" data-lit="${stash.length - 1}">${icon('literal')}Word by word</button>`; };
 const short = (s, i) => senseIn(s, i).g.split('; ').slice(0, 2).join('; ');
 export function literal(s) {
   // two columns: the word as it is written, and what it means in this sentence; tap a row to hear the word

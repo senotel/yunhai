@@ -63,7 +63,7 @@
 .gw{display:flex;flex-wrap:wrap;align-items:flex-end;gap:4px 16px}.gw .zh{font-size:calc(32px*var(--z))}.gw p{flex:1 1 9em;font-size:var(--t-md);line-height:1.35;padding-bottom:.3em}.gw+.fl .zh{font-size:calc(20px*var(--z))}
 .full>p:not(.lab){font-size:var(--t-md);line-height:1.5}.full>p b{font-weight:500}p.ans1{font-size:var(--t-lg);line-height:1.35;font-weight:500;letter-spacing:-.015em}p.eq{font:400 calc(30px*var(--z))/1.3 var(--zh)}
 .rf{display:flex;align-items:center;gap:4px;padding:12px var(--gutter) max(20px,env(safe-area-inset-bottom));animation:s-lift .24s var(--ease) .06s backwards}
-.rf .go{flex:1;animation:none}.rf .ovr{flex:none;min-height:44px;padding:0 14px;margin-left:-14px;font-size:15px;color:var(--ink2)}
+.rf .go{flex:1;animation:none}.rf .ovr{flex:none;min-height:44px;padding:0 16px;margin-right:4px;font-size:15px;color:var(--ink2)}
 @media(min-width:700px){.foot.result{bottom:20px;border-radius:var(--r-xl)}.foot.result::after{content:none}.rf{padding-bottom:20px}@keyframes s-rise{from{transform:translateY(calc(100% + 30px))}}@keyframes s-sink{to{transform:translateY(calc(100% + 30px))}}}
 
 /* ---------- Shared type of a step ---------- */
