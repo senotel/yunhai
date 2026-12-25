@@ -6,7 +6,7 @@
 .hud{position:sticky;top:0;z-index:8;display:flex;align-items:center;gap:6px;padding:max(12px,env(safe-area-inset-top)) 0 10px}.sp{flex:1}
 .hud>*{position:relative}.hud::before{content:"";position:absolute;inset:0 calc(var(--gutter)*-1) -30px;pointer-events:none;background:linear-gradient(var(--paper) calc(100% - 44px),color-mix(in srgb,var(--paper) 70%,#0000) calc(100% - 22px),#0000)}.badge,.chip{display:flex;align-items:center;height:44px;border-radius:var(--r-full);font-weight:500}
 .badge{gap:5px;padding:0 11px 0 14px;font-size:15px;letter-spacing:-.02em;flex:0 1 auto;min-width:0;transition:transform var(--d-base) var(--spring-soft)}.badge:active{transform:scale(.96);transition-duration:var(--d-press)}
-.badge span{overflow:hidden;white-space:nowrap}.badge i{font-style:normal}.badge b{font-weight:500;display:none}.badge.short i{display:none}.badge.short b{display:inline}.badge .ic{width:12px;height:12px;color:var(--muted);transition:rotate var(--d-base) var(--ease)}.badge[aria-expanded=true] .ic{rotate:180deg}
+.badge span{overflow:hidden;white-space:nowrap}.badge i{font-style:normal}.badge b{font-weight:500;display:none}.badge.short i{display:none}.badge.short b{display:inline}.badge .ic{width:12px;height:12px;color:var(--muted)}
 .chip{flex:none;gap:2px;justify-content:center;min-width:52px;padding:0 12px 0 8px;line-height:1;font-variant-numeric:tabular-nums}.chip .ic{width:20px;height:20px}.chip.c-fl .ic{color:var(--tint)}.chip.cold .ic{color:var(--faint)}.chip.c-xp .ic{color:var(--gold)}
 .chip{transition:transform var(--d-base) var(--spring-soft)}.chip:active{transform:scale(.95);transition-duration:var(--d-press)}
 .chip.up .ic{animation:p-bump .7s var(--spring) 1.2s backwards}@keyframes p-bump{from{transform:scale(.3) rotate(-30deg)}}
@@ -72,24 +72,9 @@ a.tohere{position:fixed;left:50%;margin-left:-120px;width:240px;bottom:calc(max(
 .upnext .photo{margin:-4px -4px 18px;border-radius:var(--r-md)}.upnext h3{margin:0 0 6px}.upnext .sub{margin:6px 0 20px}.ulist .next b{color:var(--tint)}
 }
 
-/* the course list grows down out of its pill */
-.course{position:fixed;inset:0;z-index:7;touch-action:none;background:light-dark(#1111121f,#00000061);animation:c-veil var(--d-base) backwards}
-/* the veil fades by colour, never by opacity: an opacity on the parent switches the panel's blur off */
-@keyframes c-veil{from{background:#0000}}
-/* clear glass like the tab bar: a faint neutral veil so the names stay readable over the road, a lit rim, no colour. The list scrolls inside it */
-.cpanel{position:absolute;display:flex;flex-direction:column;width:min(400px,100vw - 24px);overflow:hidden;border-radius:var(--r-lg);transform-origin:0 0;will-change:transform;-webkit-backdrop-filter:blur(26px) saturate(1.3);backdrop-filter:blur(26px) saturate(1.3);background:linear-gradient(155deg,var(--g1),var(--g2) 46%,var(--g2) 64%,var(--g1)),light-dark(#f4f4f5d1,#161618d1)}
-.cscroll{position:relative;min-height:0;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;padding:18px 6px 10px;scrollbar-width:none}.cscroll::-webkit-scrollbar{display:none}
-.course.bye{background:#0000;transition:background .2s;pointer-events:none}
-@media(prefers-reduced-transparency:reduce){.cpanel{background:var(--solid);-webkit-backdrop-filter:none;backdrop-filter:none}}
-.cpanel header{padding:0 14px 12px}.cpanel h2{font-size:var(--t-xl)}.cpanel header p{margin-top:2px;color:var(--muted)}
-.lvl{display:flex;align-items:center;gap:12px;width:100%;min-height:60px;padding:8px 14px;border-radius:var(--r-md);text-align:left;box-shadow:inset 0 .5px 0 var(--line);transition:background var(--d-fast)}.lvl:active{background:var(--fill)}
-.lvl span{flex:1}.lvl b{font-weight:500;font-size:var(--t-md)}.lvl small{display:block;font-size:var(--t-sm);color:var(--muted)}.lvl .ic{width:13px;height:13px;color:var(--muted);transition:rotate var(--d-base) var(--ease)}.lvl[aria-expanded=true] .ic{rotate:180deg}
-.clist{background:none;box-shadow:none;border-radius:0}.clist li>:first-child{padding-inline:14px;border-radius:var(--r-md)}.clist li+li{box-shadow:none}.clist li>button{position:relative;z-index:1;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;transition:transform var(--d-base) var(--spring-soft)}.cscroll[data-hold] .clist [data-over]{transform:scale(1.02)}.clist button:active{background:none}.clist .next b{color:var(--ink)}.clist em.at{color:var(--ink)}.clist em.at .ic{width:16px;height:16px}
-.cpanel .fine{padding:12px 14px 8px;font-size:var(--t-sm);color:var(--muted)}
 .bub1 .ws{word-spacing:.3em;line-height:1.35}
 .utitle{position:relative;padding:14px 0 2px;text-align:center}.utitle small{font-size:var(--t-sm);color:var(--muted)}.utitle h1{margin-top:4px;font-size:var(--t-2xl);text-wrap:balance}.utitle p{margin-top:6px;font-size:var(--t-lg);letter-spacing:.04em;color:var(--ink2)}
 @media(min-width:1200px){.utitle{grid-column:1}.side{grid-row:1/span 4}}
-.clist .gilt .ic{color:var(--gold)}
 .bub1 .btn em{margin-left:8px;padding:2px 8px;border-radius:var(--r-full);font-style:normal;font-size:var(--t-xs);font-weight:500;background:color-mix(in srgb,currentColor 12%,#0000)}
 
 /* the plan for an exam or a trip, when there is one: under the unit title on phones, at the head of the side column on wide screens */

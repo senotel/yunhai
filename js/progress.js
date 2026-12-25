@@ -5,10 +5,11 @@ import { holiday, datesOn, dateSheet, title, daysTo } from './calendar.js';
 import { streaks, dayKey, dayNum, numKey } from './streak.js';
 import { icon } from './icons.js';
 import { top } from './ui.js';
+import { todays } from './plan-page.js';
 import { $, $$, D, main, esc, nodeOf, nodeTitle, nodeIds, done } from './core.js';
 
 const GB = (k, o) => new Date(k + 'T12:00').toLocaleDateString('en-GB', o), plural = (n, w) => `${n.toLocaleString()} ${w}${n === 1 ? '' : 's'}`;
-export const goal = () => Math.max(5, +state.opt.goal || 20);
+const FULL = 20;   // exercises in a day that colour it fully in the calendar
 const xpOf = d => 10 + (d.g ? 5 : 0);
 // finished stops by the day they were last finished
 // rv: also the days when every due card was cleared, which is worth a stop (state.done['rv.' + day])
@@ -23,7 +24,7 @@ const stopName = id => { if (id.startsWith('rv.')) return ['Due cards cleared', 
 const monday = n => n - ((new Date(n * 864e5).getUTCDay() + 6) % 7); // day number of the Monday of that week
 
 /* ---------- month calendar: how much was done each day ---------- */
-const level = n => !n ? 0 : n >= goal() ? 4 : n >= goal() * .6 ? 3 : n >= goal() * .25 ? 2 : 1;
+const level = n => !n ? 0 : n >= FULL ? 4 : n >= FULL * .6 ? 3 : n >= FULL * .25 ? 2 : 1;
 export function calendar(host) {
   const S = streaks(state.days), by = stopsByDay(), now = dayKey(), first = firstDay() || now, last = `${+now.slice(0, 4) + 3}-12`; // from the first day ever to three years ahead
   let ym = now.slice(0, 7), sel = now;
@@ -80,20 +81,15 @@ export function calendar(host) {
 
 /* ---------- streak ---------- */
 export function streakPage() {
-  const S = streaks(state.days), now = dayKey(), t = dayNum(now), did = state.days[now] || 0, g = goal(), mon = monday(t), yest = numKey(t - 1);
-  const head = !S.n && !S.active ? 'Do one exercise today' : !S.n ? 'A new streak starts with one step' : S.today ? 'Today is done' : S.rest[yest] ? 'Yesterday was a rest day' : 'One step today keeps it going';
-  const sub = !S.n && !S.active ? 'Finish a stop or review a card. That is day one.' : !S.n ? `Your longest so far is ${plural(S.best, 'day')}. It is still yours.` : S.today ? (did >= g ? `${plural(did, 'exercise')} today. Daily goal reached.` : `${plural(did, 'step')} today. ${g - did} more reach your daily goal.`) : S.rest[yest] ? 'Your streak carried on. Do one exercise today to keep it.' : `Any stop or card review before midnight makes it ${plural(S.n + 1, 'day')}.`;
+  const S = streaks(state.days), now = dayKey(), t = dayNum(now), mon = monday(t);
   const week = [...Array(7)].map((_, i) => { const k = numKey(mon + i), n = state.days[k] || 0; return `<li class="${n ? 'on' : S.rest[k] ? 'rd' : ''}${k === now ? ' now' : ''}${k > now ? ' later' : ''}"><span>${'MTWTFSS'[i]}</span><i>${n ? icon('check') : ''}</i></li>`; }).join('');
   main.innerHTML = `<div class="page subp streak">${top('Streak', { back: '#learn', cls: 'bare' })}
     <div class="cols"><div class="col">
     <section class="sk-hero${S.n ? '' : ' cold'}${S.today ? ' glow' : ''}" aria-label="${plural(S.n, 'day')} streak"><b class="num">${S.n.toLocaleString()}</b><span>${icon('flame')}day streak</span></section>
-    <h2 class="sk-say">${head}</h2>
     <ol class="sk-week" aria-label="This week">${week}</ol>
-    <div class="trio"><div><b class="num">${S.n.toLocaleString()}</b><span>Current</span></div><div><b class="num">${S.best.toLocaleString()}</b><span>Longest</span></div><div><b class="num">${S.active.toLocaleString()}</b><span>Days active</span></div></div>
-    <a class="btn main wide sk-go" href="${S.today ? '#cards' : '#learn'}">${S.today ? 'Review cards' : 'Continue learning'}</a></div><div class="col">
-    <section class="card cal" aria-label="Calendar"></section>
-    <ul class="nodes facts"><li><div><i class="sq">${icon('heart')}</i><span><b>Rest day</b></span><em class="n">${S.free || !S.n ? 'Ready' : `in ${plural(S.toFree || 1, 'day')}`}</em></div></li>
-      <li><div><i class="sq">${icon('target')}</i><span><b>${g} exercises a day</b></span><a class="btn small" href="#settings">Change</a></div></li></ul></div></div></div>`;
+    <ul class="nodes todo" aria-label="Today"></ul></div><div class="col">
+    <section class="card cal" aria-label="Calendar"></section></div></div></div>`;
+  const list = () => { const ul = $('.todo'); if (ul) ul.innerHTML = todays(list).map(a => { const ok = a.at >= a.n; return `<li class="${ok ? 'ok' : ''}"><a href="${a.href}"><i class="tdot">${ok ? icon('check') : ''}</i><span><b>${esc(a.t)}</b></span>${!ok && a.at ? `<em class="n num">${a.at} of ${a.n}</em>` : ''}${ok ? '' : icon('right')}</a></li>`; }).join(''); }; list();
   calendar($('.cal'));
 }
 

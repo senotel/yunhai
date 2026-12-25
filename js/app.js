@@ -8,7 +8,9 @@ import { toolsPage } from './tools.js';
 import { deckBack } from './deck.js';
 import { reviewPage } from './review.js';
 import { planPage } from './plan-page.js';
-import { learn, home } from './path.js';
+import { learn as summit, home } from './path.js';
+import { coursesPage, skeleton, closeBegin } from './courses.js';
+import { current, made } from './paths.js';
 import { weekPage, monthPage } from './week.js';
 import { me } from './pages.js';
 import { streakPage, xpPage } from './progress.js';
@@ -27,9 +29,10 @@ DICT.core().catch(() => {});   // the common words come over with the course: a 
 const later = (load, name) => { let m = null; const get = () => load().then(x => m = x).catch(() => null); (self.requestIdleCallback || (f => setTimeout(f, 1200)))(get);
   return rest => { if (m) return m[name](rest); const k = key; main.innerHTML = ''; get().then(() => { if (key !== k) return; if (m) { m[name](rest); glass(); } else main.innerHTML = '<div class="page"><h1>This page didn’t load</h1><p>Check your connection, then try again.</p></div>'; }); }; };
 const cloud = later(() => import('./cloud.js'), 'cloudPage'), progress = later(() => import('./progress-tab.js'), 'progressTab'), disc = () => import('./discover.js'), discover = later(disc, 'discoverPage'), getShared = later(disc, 'getPage');
-const PAGES = { learn, cards: () => reviewPage(), allwords: () => reviewPage('chapters'), words: () => cloud('dictionary'), me, plan: planPage, week: weekPage, month: monthPage, streak: streakPage, xp: xpPage, settings, inbox, set: setPage, tools: rest => rest ? toolsPage(rest) : go('cloud'), cloud, progress, discover, get: getShared };
+const learn = () => made(current()) ? summit() : skeleton();
+const PAGES = { learn, courses: coursesPage, cards: () => reviewPage(), allwords: () => reviewPage('chapters'), words: () => cloud('dictionary'), me, plan: planPage, week: weekPage, month: monthPage, streak: streakPage, xp: xpPage, settings, inbox, set: setPage, tools: rest => rest ? toolsPage(rest) : go('cloud'), cloud, progress, discover, get: getShared };
 // pages that belong to a tab; the streak and XP pages keep whichever tab they were opened from
-const TAB = { learn: 'learn', cards: 'cloud', allwords: 'cloud', set: 'cloud', words: 'cloud', tools: 'cloud', cloud: 'cloud', discover: 'discover', get: 'discover', progress: 'progress', week: 'progress', month: 'progress', me: 'me', settings: 'me', inbox: 'me' };
+const TAB = { learn: 'learn', courses: 'learn', cards: 'cloud', allwords: 'cloud', set: 'cloud', words: 'cloud', tools: 'cloud', cloud: 'cloud', discover: 'discover', get: 'discover', progress: 'progress', week: 'progress', month: 'progress', me: 'me', settings: 'me', inbox: 'me' };
 let page = '', key = '', tab = 'learn', scrolls = {};
 function badge() {
   const n = dueCards().length, b = $('#due'); b.hidden = !n; b.textContent = n > 99 ? '99+' : n;
@@ -57,9 +60,10 @@ function onBack() {
   if (!$('#pop').hidden) { hidePop(); return 'stay'; }
   if ($('#sheet').open) { closeSheet(); return 'stay'; }
   const film = $('.yr .yr-x'); if (film) { film.click(); return 'stay'; }
-  const c = $('.course:not(.bye)'); if (c) { c.click(); return 'stay'; }
+  if (closeBegin()) return 'stay';
   if (document.body.classList.contains('playing')) return deckBack() || backOut();
   const at = /^discover\.make\.(\d)$/.exec(key); if (at) return +at[1] > 1 ? 'discover.make.' + (at[1] - 1) : 'discover';   // designing: one step back, nothing lost
+  if (page === 'courses' && key !== page) return key.split('.').slice(0, -1).join('.');
   if (page === 'discover' && key !== page) return 'discover';
   if (page === 'tools') return key.split('.').length > 2 ? key.split('.').slice(0, -1).join('.') : 'cloud';
   if (key.startsWith('cloud.analyzer.')) return 'cloud.check';   // a checked sentence taken apart
@@ -67,7 +71,7 @@ function onBack() {
   if (page === 'settings' && key !== 'settings') return ['settings.licences', 'settings.reports'].includes(key) ? 'settings.more' : 'settings';
   return UP[page] || (page === 'streak' || page === 'xp' ? (tab === 'learn' ? 'learn' : tab) : 'learn');
 }
-const layered = () => $('#sheet').open || !$('#pop').hidden || !!$('.course:not(.bye)') || document.body.classList.contains('playing');
+const layered = () => $('#sheet').open || !$('#pop').hidden || !!$('.cobegin') || document.body.classList.contains('playing');
 try { history.scrollRestoration = 'manual'; } catch { /* not supported */ }
 $$('#tabs a').forEach(a => a.insertAdjacentHTML('afterbegin', icon(a.dataset.i)));
 applyPrefs(); paintDisplay();

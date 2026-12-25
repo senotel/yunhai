@@ -8,8 +8,7 @@ import { stashed } from './learn-memory.js';
 import { sfx } from './sfx.js';
 import { planCard } from './plan-page.js';
 import { daySlip } from './week.js';
-import { slideList } from './pickers.js';
-import { $, $$, D, main, esc, photo, thumb, medal, loadTheme, nodeOf, nodeIds, nodeTitle, done, nextId, xp, streak } from './core.js';
+import { $, $$, D, main, esc, photo, medal, loadTheme, nodeOf, nodeIds, nodeTitle, done, nextId, xp, streak } from './core.js';
 
 const STEP = 112, wideQ = matchMedia('(min-width:700px)');
 let section = 0, last = null, lastXp = null, G, TH = {}, seen = null;
@@ -18,7 +17,9 @@ let section = 0, last = null, lastXp = null, G, TH = {}, seen = null;
 const share = id => { if (done(id)) return 1; const r = stashed(id); return r ? Math.max(.06, Math.min(.94, r.i / r.q.length)) : 0; };
 const ring = (p, tip) => p || tip ? `<svg class="rg" viewBox="0 0 100 100" aria-hidden="true"><circle class="tk" cx="50" cy="50" r="46"/><circle class="fl" cx="50" cy="50" r="46" pathLength="1" style="stroke-dashoffset:${(1 - p).toFixed(3)}"/>${tip ? '<circle class="tp" cx="50" cy="50" r="46" pathLength="1"/>' : ''}</svg>` : '';
 const reduce = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
-export const home = () => { section = 0; };
+let want = 0;
+export const toUnit = n => { want = n; };   // the course page: open Learn at this unit
+export const home = () => { section = want; want = 0; };
 wideQ.addEventListener('change', () => { if ($('.learn')) learn(); });
 
 /* ---------- the road ---------- */
@@ -74,7 +75,7 @@ export function learn() {
   const cur = {}; for (const v of new Set([...t.units, ...mine.units])) for (const id of nodeIds(v)) cur[id] = { p: share(id), g: state.done[id]?.g ? 1 : 0 };
   const ids = seen && !reduce() ? Object.keys(cur).filter(id => seen[id]) : [], fid = ids.find(id => cur[id].p === 1 && seen[id].p < 1) || ids.find(id => cur[id].g && !seen[id].g);
   const fx = fid ? { id: fid, gold: seen[fid].p === 1, p0: seen[fid].p === 1 ? 0 : seen[fid].p } : null; seen = { ...seen, ...cur };
-  main.innerHTML = `<div class="learn"><div class="yh" aria-hidden="true"><i class="ymk"></i><b>Yunhai</b></div><header class="hud"><button class="hm" tabindex="-1" aria-label="Yunhai. Back to the top"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="5.75" stroke-linecap="round" stroke-linejoin="round" d="M22.5 12H41.5M6 26H58M31 26L16.9 46.9Q13.5 52 18.5 52H47.3A8.2 8.2 0 1 0 43.77 36.4A12.5 12.5 0 0 0 41.1 26"/></svg></button><button class="badge glass" aria-haspopup="dialog" aria-expanded="false" aria-label="Unit ${t.n}, ${esc(t.en)}. Open the course"><span class="num"><i>${esc(t.en)}</i><b>Unit ${t.n}</b></span>${icon('down')}</button><span class="sp"></span>
+  main.innerHTML = `<div class="learn"><div class="yh" aria-hidden="true"><i class="ymk"></i><b>Yunhai</b></div><header class="hud"><button class="hm" tabindex="-1" aria-label="Yunhai. Back to the top"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="5.75" stroke-linecap="round" stroke-linejoin="round" d="M22.5 12H41.5M6 26H58M31 26L16.9 46.9Q13.5 52 18.5 52H47.3A8.2 8.2 0 1 0 43.77 36.4A12.5 12.5 0 0 0 41.1 26"/></svg></button><button class="badge glass" aria-label="Unit ${t.n}, ${esc(t.en)}. Open the course"><span class="num"><i>${esc(t.en)}</i><b>Unit ${t.n}</b></span>${icon('right')}</button><span class="sp"></span>
     <a href="#streak" class="chip glass c-fl${st ? '' : ' cold'}" aria-label="Streak: ${st} day${st === 1 ? '' : 's'} in a row">${icon('flame')}${st}</a><a href="#xp" class="chip glass c-xp${up ? ' up' : ''}" aria-label="${pts} experience points">${icon('bolt')}${pts.toLocaleString()}</a></header>${daySlip()}
     <div class="roads">${D.outline.map((o, i) => `<section class="usec" data-n="${o.n}"><div class="utitle"><small class="num">Unit ${o.n} of ${D.outline.length}</small><h1>${esc(o.en)}</h1><p lang="zh-CN">${esc(o.zh)}</p></div>${o === mine ? `<div class="planp">${planCard(false)}</div>` : ''}<div class="path" style="width:${G.W}px;height:${tall(o)}px${fx && (o === t || o === mine) ? ';--rdd:1.5s' : ''}">${o === t || o === mine ? road(o, now, from, fx) : ''}</div>${finish(o, D.outline[i + 1])}</section>`).join('')}</div>${aside(t, now, u)}
     ${u ? `<a class="btn main tohere off" href="#${now}">${hasPlace(now) ? 'Carry on' : 'Start lesson'}</a>` : ''}</div>`;
@@ -88,8 +89,7 @@ export function learn() {
   function nowIn(n) { if (n === section) return; section = n; const o = D.outline.find(x => x.n === n); NAME(o); $('.uside').innerHTML = units(o, u); }
   // go to a unit, or to one of its chapters: a long way is cut short, then the page glides in, so the direction is always felt
   const glideTo = (n, el) => { fill(n); const y = Math.max(0, topOf(el()) - 92), d = y - scrollY, far = innerHeight * 1.5; if (reduce()) return scrollTo(0, y); if (Math.abs(d) > far) scrollTo(0, y - Math.sign(d) * far); requestAnimationFrame(() => scrollTo({ top: Math.max(0, topOf(el()) - 92), behavior: 'smooth' })); };
-  const go = n => glideTo(n, () => n === 1 ? $('.yh') : $('.utitle', sec(n)));
-  $('.badge').onclick = () => course(go);
+  $('.badge').onclick = () => { location.hash = 'courses.summit'; };
   const NAME = o => { const b = $('.badge'); $('i', b).textContent = o.en; $('b', b).textContent = 'Unit ' + o.n; b.setAttribute('aria-label', `Unit ${o.n}, ${o.en}. Open the course`); fit(); };
   // the pill never cuts a name short: it carries the unit's name where the whole name fits beside the mark, and "Unit N" where it does
   // not. The place of the mark is always kept free, so the answer is the same at the top of the page and further down.
@@ -154,38 +154,6 @@ export function learn() {
   }
   // the section's photographs arrive on their own and develop over the small ones already hanging
   loadTheme(t.n).then(th => { TH[t.n] = th; }).catch(() => {});
-}
-/* ---------- the course: opens downwards out of the pill it belongs to ---------- */
-function course(go) {
-  if ($('.course')) return shutCourse();
-  const badge = $('.badge'), r = badge.getBoundingClientRect(), el = document.createElement('div'), full = v => count(v) === NODES.length, got = D.outline.filter(s => s.units.every(full)).length;
-  const w = Math.min(400, innerWidth - 24), left = Math.max(12, Math.min(r.left, innerWidth - 12 - w));
-  el.className = 'course';
-  // clear glass, like the tab bar: the panel is the glass, the list scrolls inside it
-  el.innerHTML = `<div class="cpanel glass lens" data-blur="16" role="dialog" aria-label="Course" style="top:${r.bottom + 8}px;left:${left}px;max-height:${innerHeight - r.bottom - 116}px"><div class="cscroll"><header><h2>Course</h2><p>HSK 3.0, the new syllabus</p></header>
-    <button class="lvl" aria-expanded="true"><span><b>HSK level 5</b><small class="num">${got} of ${D.outline.length} units complete · ${D.words.length.toLocaleString()} new words</small></span>${icon('down')}</button>
-    <ul class="nodes clist">${D.outline.map(s => { const n = s.units.filter(full).length, all = n === s.units.length; return `<li${s.n === section ? ' class="next"' : ''}><button data-t="${s.n}"${s.n === section ? ' aria-current="true"' : ''}>${thumb(s.pic)}<span><b>${esc(s.en)}</b><small class="num">Unit ${s.n} · ${all ? 'complete' : `${n} of ${s.units.length} chapters`}</small></span>${all ? `<em class="gilt">${icon('medal')}</em>` : s.n === section ? `<em class="at">${icon('check')}</em>` : ''}</button></li>`; }).join('')}</ul>
-    </div></div>`;
-  $('.learn').append(el); badge.setAttribute('aria-expanded', true);
-  const panel = $('.cpanel', el), box = $('.cscroll', el), cur = $('[aria-current]', el);
-  // press and hold a unit: the highlight lifts out as a lens and follows the finger from unit to unit; letting go opens that unit
-  const sl = slideList(box, { rows: '[data-t]' });
-  el.onclick = e => { const b = e.target.closest('[data-t]'), l = e.target.closest('.lvl'); if (l) { const o = l.getAttribute('aria-expanded') !== 'true'; l.setAttribute('aria-expanded', o); $('.clist', el).hidden = !o; sl.place(o ? cur : null); } else if (b) { el.remove(); badge.setAttribute('aria-expanded', false); go(+b.dataset.t); } else if (!e.target.closest('.cpanel')) shutCourse(); };
-  el.onkeydown = e => { if (e.key === 'Escape') { e.stopPropagation(); shutCourse(); badge.focus(); } };
-  cur?.scrollIntoView({ block: 'center' }); sl.place(cur); (cur || $('.lvl', el)).focus({ preventScroll: true });
-  // it grows out of the pill it belongs to: from the pill's own place and size to its own, and goes back the same way
-  const pr = panel.getBoundingClientRect(), from = `translate(${r.left - pr.left}px,${r.top - pr.top}px) scale(${(r.width / pr.width).toFixed(4)},${(r.height / pr.height).toFixed(4)})`;
-  el.grow = from;
-  if (!reduce()) {
-    panel.animate([{ transform: from, opacity: 0, borderRadius: '22px / 180px' }, { opacity: 1, offset: .18 }, { transform: 'none', opacity: 1 }], { duration: 360, easing: 'linear(0,.009,.035 2.1%,.141 4.4%,.723 12.9%,.938 16.7%,1.017,1.049,1.066,1.074 24.3%,1.076,1.074,1.07,1.062 29.9%,1.047 32.8%,1.02 39.6%,1.008 43.1%,.999,.995 51%,.994 53.8%,.995 57.1%,.999 69.8%,1.001 76.9%,1.001 83.8%,1)' });
-    box.animate([{ opacity: 0 }, { opacity: 0, offset: .2 }, { opacity: 1 }], { duration: 320, easing: 'ease-out' });
-  }
-}
-function shutCourse() {
-  const el = $('.course'); if (!el || el.matches('.bye')) return; el.classList.add('bye'); $('.badge')?.setAttribute('aria-expanded', false);
-  if (reduce()) return el.remove();
-  $('.cscroll', el).animate({ opacity: [1, 0] }, { duration: 110, fill: 'forwards' });
-  $('.cpanel', el).animate([{ transform: 'none', opacity: 1 }, { opacity: 1, offset: .6 }, { transform: el.grow, opacity: 0 }], { duration: 240, easing: 'cubic-bezier(.5,0,.75,.35)', fill: 'forwards' }).finished.then(() => el.remove(), () => el.remove());
 }
 const shut = () => { const b = $('.bub1:not(.bye)'); if (b) { b.classList.add('bye'); setTimeout(() => b.remove(), 160); } $$('.stop.sel').forEach(x => x.classList.remove('sel')); };
 function bubble(el) {

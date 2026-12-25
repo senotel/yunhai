@@ -89,5 +89,6 @@ for (const t of ['pointerdown', 'pointermove', 'pointerup', 'pointercancel']) ad
 // and once the page really scrolls under a finger, the light lets go: nothing of it runs during a scroll
 addEventListener('scroll', () => { stale = true; if (drift) { drift = false; seen = false; kick(); } }, { passive: true, capture: true });
 addEventListener('resize', () => { stale = true; }, { passive: true });
+addEventListener('hashchange', () => { G = []; stale = true; seen = false; kick(); });   // a new page: what was lit is gone
 document.documentElement.addEventListener('pointerleave', () => { if (drift) return; seen = false; down = false; kick(); });
 export const lightStats = () => ({ pieces: G.length, lit: wins.filter(w => w.el).length, leaning: live.size, ...cost });

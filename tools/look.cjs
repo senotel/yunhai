@@ -2,7 +2,7 @@
 // a coin outside its ring, two controls or two pieces of text on top of each other, words cut off or off the screen. Exits 1 when it finds any.
 const { chromium } = require('playwright');
 const at = process.argv[2] || 'http://localhost:8130/', only = process.argv[3];
-const PAGES = ['learn', 'discover', 'discover.film', 'discover.item.ytech', 'plan', 'week', 'month.preview', 'cloud', 'cloud.translate', 'cloud.dictionary', 'cloud.pronunciation.你好', 'cloud.explorer', 'cloud.analyzer', 'cards', 'progress', 'progress.known', 'me', 'settings', 'streak', 'xp', 'tools', 'tools.listen', 'tools.speak', 'tools.read', 'tools.match', 'word.姥姥'];
+const PAGES = ['learn', 'discover', 'discover.film', 'discover.item.ytech', 'plan', 'week', 'month.preview', 'cloud', 'cloud.translate', 'cloud.dictionary', 'cloud.pronunciation.你好', 'cloud.explorer', 'cloud.analyzer', 'cards', 'progress', 'progress.known', 'me', 'settings', 'courses', 'courses.summit', 'courses.summit.1', 'courses.summit.5', 'courses.way', 'streak', 'xp', 'tools', 'tools.listen', 'tools.speak', 'tools.read', 'tools.match', 'word.姥姥'];
 const look = () => {
   const out = [], W = innerWidth, H = innerHeight, name = e => (e.className?.baseVal ?? e.className ?? '').toString().split(' ').slice(0, 2).join('.') + '“' + (e.innerText || e.getAttribute('aria-label') || '').trim().replace(/\s+/g, ' ').slice(0, 22) + '”';
   const seen = e => { if (!e.checkVisibility({ opacityProperty: true, visibilityProperty: true })) return false; const r = e.getBoundingClientRect(); return r.width > 1 && r.height > 1; };

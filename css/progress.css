@@ -43,14 +43,15 @@ body:has(.deck,.dend) #snack,.playing #snack{bottom:max(20px,env(safe-area-inset
 .sk-hero b{font-size:clamp(104px,34vw,148px);line-height:.9;font-weight:500;letter-spacing:-.065em;margin-right:.04em}
 .sk-hero span{display:flex;align-items:center;gap:6px;margin-top:10px;font-size:var(--t-lg);font-weight:500;letter-spacing:-.02em}.sk-hero .ic{width:22px;height:22px;color:var(--tint)}
 .sk-hero.cold b{color:var(--faint)}.sk-hero.cold .ic{color:var(--faint)}.sk-hero:not(.glow):not(.cold) .ic{color:var(--muted)}
-.sk-say{margin-top:22px;text-align:center;font-size:var(--t-lg);letter-spacing:-.02em}.sk-sub{margin:4px auto 0;max-width:34ch;text-align:center;color:var(--muted);text-wrap:balance}
+
 .sk-week{display:grid;grid-template-columns:repeat(7,1fr);justify-items:center;max-width:400px;margin:26px auto 0;padding:0;list-style:none}
 .sk-week li{display:grid;justify-items:center;gap:7px;font-size:var(--t-xs);color:var(--muted)}
 .sk-week i{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;box-shadow:inset 0 0 0 1.5px var(--fill2);font-size:13px}
 .sk-week .on i{background:var(--ink);color:var(--paper);box-shadow:none;animation:pop var(--d-slow) var(--spring) backwards}.sk-week .on:nth-child(n+3) i{animation-delay:.06s}.sk-week .on:nth-child(n+5) i{animation-delay:.12s}
 .sk-week .rd i{box-shadow:inset 0 0 0 1.5px var(--faint)}.sk-week .rd i::after{content:"";width:10px;height:2px;border-radius:2px;background:var(--faint)}
 .sk-week .now span{color:var(--tint);font-weight:500}.sk-week .now:not(.on) i{box-shadow:inset 0 0 0 2px var(--tint)}.sk-week .later i{box-shadow:inset 0 0 0 1.5px var(--fill)}
-.streak .trio{margin-top:28px}.sk-go{margin:26px 0 22px}
+.todo{margin:30px 0 22px}.todo a{min-height:64px}.todo b{font-size:var(--t-md)}.todo .ok b{color:var(--muted)}
+.tdot{width:26px;height:26px;flex:none;display:grid;place-items:center;border-radius:50%;box-shadow:inset 0 0 0 2px var(--faint);font-size:11px}.ok .tdot{background:var(--ink);color:var(--paper);box-shadow:none}.tdot .ic{width:13px!important;height:13px!important;color:inherit!important}
 
 /* ---------- XP ---------- */
 .xp-hero{padding:14px 4px 0;animation:late var(--d-slow) var(--ease)}

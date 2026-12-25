@@ -7,7 +7,6 @@ import { displayPanel, paintDisplay } from './display.js';
 import { modeSheet, modeName } from './deck.js';
 import { paintFade } from './learn-memory.js';
 import { top, ask, snack, hideSnack } from './ui.js';
-import { goal } from './progress.js';
 import { ownCards } from './sets.js';
 import { reportsPage } from './report.js';
 import { $, $$, D, main, esc, seg, openSheet, closeSheet, toast, dueCards, nextId, nodeIds, done } from './core.js';
@@ -46,7 +45,7 @@ if (alone && navigator.serviceWorker && (location.protocol === 'https:' || /^(lo
 /* ---------- settings ---------- */
 const sw = (key, on, title, sub = '') => `<li><button data-sw="${key}" role="switch" aria-checked="${on}"><span><b>${title}</b>${sub ? `<small>${sub}</small>` : ''}</span><i class="switch"></i></button></li>`;
 const stepper = (key, v, less, more) => `<div class="step3" data-step="${key}"><button data-c="-5" aria-label="${less}">${icon('minus')}</button><output class="num" aria-live="polite">${v}</output><button data-c="5" aria-label="${more}">${icon('plus')}</button></div>`;
-const LIMIT = { goal: [5, 100], count: [5, 50] };
+const LIMIT = { count: [5, 50] };
 const CREDITS = [['Voices', 'Single words read by Yue Tan, from Audio-CMN (Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez, 2015), CC BY-SA 4.0, trimmed and levelled. Sentences by Qwen3-TTS and Kokoro-82M v1.1-zh, Apache 2.0.'], ['Photographs', 'Photographers on Pexels, under the Pexels licence.'], ['Sound effects', 'Kenney Interface Sounds, CC0.'], ['Icons', 'Phosphor, MIT.'], ['Characters', 'Strokes and parts from Make Me a Hanzi (Arphic and LGPL licences), drawn with Hanzi Writer, MIT.'], ['Dictionary', 'CC-CEDICT and Wiktionary, CC BY-SA 4.0, adapted. Example sentences from Tatoeba, CC BY 2.0, and Wiktionary, CC BY-SA 4.0.'], ['Word list', 'HSK 3.0 level 5, from harukicoder/hsk30, MIT.'], ['Review timing', 'FSRS-5, with its published weights.'], ['Type', 'Geist, OFL.']];
 export function settings(sub) {
   if (sub === 'more') return more();
@@ -58,8 +57,7 @@ export function settings(sub) {
       <div class="tones" role="radiogroup" aria-label="Colour">${TONES.map((c, i) => `<button role="radio" aria-checked="${(+o.tone || 0) === i}" data-tone="${i}" style="--tone:${c}" aria-label="Colour ${i + 1}"></button>`).join('')}</div>
       ${SAVED[sync.mode] ? `<p class="pf-sync"><b>${SAVED[sync.mode][0]}.</b> ${SAVED[sync.mode][1]}</p>` : ''}</section>
     <h3>Learning</h3>
-    <ul class="nodes"><li><div><span><b>Daily exercises</b></span>${stepper('goal', goal(), 'Lower goal', 'Higher goal')}</div></li>
-      <li><div><span><b>Cards in a review</b></span>${stepper('count', +o.count || 20, 'Fewer cards', 'More cards')}</div></li>
+    <ul class="nodes"><li><div><span><b>Cards in a review</b></span>${stepper('count', +o.count || 20, 'Fewer cards', 'More cards')}</div></li>
       <li><button class="smode"><span><b>Card mode</b></span><em class="n">${modeName()}</em>${icon('right')}</button></li>
       ${sw('quiet', o.quiet !== true, 'Say each card aloud', '')}
       ${sw('fade', o.fade !== 'off', 'Hide pinyin on words you know', '')}</ul>
@@ -76,11 +74,11 @@ export function settings(sub) {
   $('.tones').onclick = e => { const b = e.target.closest('[data-tone]'); if (!b) return; setOption('tone', +b.dataset.tone); $$('[data-tone]').forEach(x => x.setAttribute('aria-checked', x === b)); $('.prof .avatar').style.setProperty('--tone', TONES[+b.dataset.tone]); };
   page.addEventListener('click', e => {
     const st = e.target.closest('[data-step] button'), s = e.target.closest('[data-sw]'), th = e.target.closest('[data-o=theme] button');
-    if (st) { const k = st.parentNode.dataset.step, [lo, hi] = LIMIT[k], v = Math.max(lo, Math.min(hi, (k === 'goal' ? goal() : +state.opt.count || 20) + +st.dataset.c)); setOption(k, v); steps(); }
+    if (st) { const k = st.parentNode.dataset.step, [lo, hi] = LIMIT[k], v = Math.max(lo, Math.min(hi, (+state.opt.count || 20) + +st.dataset.c)); setOption(k, v); steps(); }
     if (s) { const k = s.dataset.sw, on = s.getAttribute('aria-checked') !== 'true'; s.setAttribute('aria-checked', on); setOption(k, k === 'quiet' ? !on : k === 'fade' ? (on ? 'on' : 'off') : on); if (k === 'fade') paintFade(); applyPrefs(); }
     if (th) { setOption('theme', th.dataset.v === 'auto' ? '' : th.dataset.v); applyPrefs(); }
   });
-  const steps = () => $$('[data-step]').forEach(el => { const k = el.dataset.step, v = k === 'goal' ? goal() : +state.opt.count || 20; $('output', el).textContent = v; $('[data-c="-5"]', el).disabled = v <= LIMIT[k][0]; $('[data-c="5"]', el).disabled = v >= LIMIT[k][1]; }); steps();
+  const steps = () => $$('[data-step]').forEach(el => { const k = el.dataset.step, v = +state.opt.count || 20; $('output', el).textContent = v; $('[data-c="-5"]', el).disabled = v <= LIMIT[k][0]; $('[data-c="5"]', el).disabled = v >= LIMIT[k][1]; }); steps();
   $('.smode').onclick = () => {
     modeSheet(() => { $('.smode em').textContent = modeName(); });
   };
@@ -119,11 +117,10 @@ function backupSheet(code = '') {
    Notices are worked out from what is true now: nothing is queued and nothing is sent. A web page in this frame cannot notify a phone. */
 const want = k => state.opt[k] !== false, hourFrom = () => Math.max(6, Math.min(23, +state.opt.ntFrom || 18));
 export function notices() {
-  const out = [], now = dayKey(), S = streaks(state.days), due = dueCards().length, did = state.days[now] || 0, yest = numKey(dayNum(now) - 1);
+  const out = [], now = dayKey(), S = streaks(state.days), due = dueCards().length, yest = numKey(dayNum(now) - 1);
   if (want('ntStreak')) {
     if (S.n && !S.today && new Date().getHours() >= hourFrom()) out.push({ id: 'streak:' + now, ic: 'flame', t: `Your ${S.n}-day streak is waiting`, s: 'One finished stop or one card before midnight keeps it.', href: '#learn', when: 'Today' });
     if (S.rest[yest] && S.n) out.push({ id: 'rest:' + yest, ic: 'heart', t: 'Yesterday was a rest day', s: `Your streak carried on at ${S.n} day${S.n === 1 ? '' : 's'}.`, href: '#streak', when: 'Today' });
-    if (did >= goal()) out.push({ id: 'goal:' + now, ic: 'target', t: 'Daily goal reached', s: `${did} exercises today.`, href: '#streak', when: 'Today' });
   }
   if (want('ntDue') && due) out.push({ id: 'due:' + now, ic: 'cards', t: `${due} word${due === 1 ? ' is' : 's are'} due for review`, s: '', href: '#cards', when: 'Today' });
   if (want('ntCourse')) {
@@ -143,7 +140,7 @@ export function inbox() {
     ${ns.length ? `<ul class="nodes notes">${ns.map(n => `<li class="${r.includes(n.id) ? '' : 'new'}"><a href="${n.href}"><i class="sq">${icon(n.ic)}</i><span><b>${esc(n.t)}</b>${n.s ? `<small>${esc(n.s)}</small>` : ''}</span><em class="n">${n.when}</em></a></li>`).join('')}</ul>`
       : `<div class="blank">${icon('bell')}<h2>Nothing new</h2></div>`}
     <h3>Remind me about</h3>
-    <ul class="nodes">${sw('ntDue', want('ntDue'), 'Words due', '')}${sw('ntStreak', want('ntStreak'), 'Streak and daily goal', '')}
+    <ul class="nodes">${sw('ntDue', want('ntDue'), 'Words due', '')}${sw('ntStreak', want('ntStreak'), 'Streak', '')}
       <li class="nt-from"><div><span><b>Streak reminder from</b></span><div class="step3" data-step="ntFrom"><button data-c="-1" aria-label="Earlier">${icon('minus')}</button><output class="num" aria-live="polite"></output><button data-c="1" aria-label="Later">${icon('plus')}</button></div></div></li>
       ${sw('ntCourse', want('ntCourse'), 'Chapters and medals', '')}</ul>
     </div>`;

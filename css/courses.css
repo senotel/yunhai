@@ -1,0 +1,38 @@
+/* The six courses: photographs first, then few words. White text always stands on the photograph's own shade */
+.page.copg{padding-top:0;padding-bottom:130px;max-width:560px}.copg>h1{margin:4px 0 18px;font-size:var(--t-2xl);text-align:center;text-wrap:balance}
+.cobar{position:sticky;top:0;z-index:6;display:flex;align-items:center;justify-content:space-between;padding:max(12px,env(safe-area-inset-top)) 0 10px}.cobar .ib{background:var(--solid);box-shadow:var(--ring),0 2px 0 1px var(--lip1)}
+.colist{display:grid;gap:16px}
+.cocard{position:relative;display:block;height:min(300px,46svh);border-radius:var(--r-xl);overflow:hidden;color:#fff;isolation:isolate;background:#39424d;box-shadow:var(--sh-2);transition:transform var(--d-base) var(--spring-soft)}.cocard:active{transform:scale(.975);transition-duration:var(--d-press)}
+.cocard img,.cohero img,.cobegin>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1;user-select:none;-webkit-user-select:none}
+.cocard::after,.cohero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#0000 34%,#000000b8)}
+.cocard>span{position:absolute;inset:auto 22px 20px;display:grid;gap:2px}.cocard b{font-size:34px;line-height:1.1;font-weight:500;letter-spacing:-.04em}.cocard span i{font-style:normal;font-size:var(--t-md)}
+.cocard em{display:flex;align-items:center;gap:9px;margin-top:9px;font-style:normal;font-size:var(--t-sm);color:#ffffffe0}.cocard u{width:4px;height:4px;border-radius:50%;background:currentColor}
+.coyou{position:absolute;top:16px;left:16px;display:flex;align-items:center;gap:7px;height:34px;padding:0 14px 0 11px;border-radius:var(--r-full);background:#fff;color:#111112;font-style:normal;font-size:var(--t-sm);font-weight:500}.coyou .ic{width:13px;height:13px}
+
+.cohero{position:absolute;inset:0 0 auto;height:min(480px,52svh);color:#fff;isolation:isolate;overflow:hidden;background:#39424d}.cohero div{position:absolute;inset:auto 20px 26px;text-align:center}.cohero h1{font-size:clamp(40px,12.5vw,60px);line-height:1;letter-spacing:-.05em}.cohero p{margin-top:10px;font-size:var(--t-lg)}
+.coone{position:relative}.coone .cobar{position:relative}.coone .cobar{margin-bottom:calc(min(480px,52svh) - 66px - max(0px,env(safe-area-inset-top)))}
+.cofacts{display:grid;grid-template-columns:1fr 1fr;padding:26px 0 6px;text-align:center}.cofacts div+div{box-shadow:-.5px 0 0 var(--line)}.cofacts b{display:block;font-size:var(--t-xl);font-weight:500;letter-spacing:-.035em;line-height:1.25}.cofacts span{font-size:var(--t-sm);color:var(--muted)}
+.coway{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:20px;font-size:var(--t-md)}.coway b{font-weight:500}.coway .ic{width:14px;height:14px;color:var(--muted)}
+.cohow{max-width:30ch;margin:12px auto 0;text-align:center;color:var(--ink2);text-wrap:balance}
+.cofast{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:26px}.cofast>b{font-weight:500}.cofast .seg{flex:0 0 200px}
+.costages{margin:26px 0 0;padding:6px 0;list-style:none;background:var(--card);border-radius:var(--r-lg);box-shadow:var(--sh-1)}.costages a{position:relative;display:flex;align-items:center;gap:14px;min-height:72px;padding:10px 18px}
+.costages span{flex:1;min-width:0;display:grid}.costages b{font-weight:500;font-size:var(--t-md)}.costages small{font-size:var(--t-sm);color:var(--muted)}.costages em{font-style:normal;font-size:var(--t-sm);color:var(--ink2);white-space:nowrap;text-align:right;line-height:1.25}.costages em small{display:block;font-size:var(--t-xs)}.costages .ic{width:12px;height:12px;color:var(--faint)}
+.codot{position:relative;width:16px;height:16px;flex:none;border-radius:50%;box-shadow:inset 0 0 0 2.5px var(--faint)}.live .codot{background:var(--ink);box-shadow:none}.costages li+li .codot::before{content:"";position:absolute;left:7px;bottom:20px;width:2px;height:48px;border-radius:1px;background:var(--line)}
+.cosoon{margin:22px 0 0;text-align:center;color:var(--muted);font-size:var(--t-sm)}
+.cogo{margin-top:24px}.cogo .cosoon{margin-top:14px}
+
+/* the choice */
+.cobegin{position:fixed;inset:0;z-index:60;color:#fff;isolation:isolate;overflow:hidden;background:#111;display:grid;align-items:end;animation:co-in .45s var(--ease)}@keyframes co-in{from{opacity:0}}
+.cobegin::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#0000002e,#0000 30%,#000000c7)}.cobegin>img{animation:co-far 9s var(--ease) both}@keyframes co-far{from{scale:1.14}}
+.cobegin>div{display:grid;justify-items:center;padding:0 24px max(44px,calc(env(safe-area-inset-bottom) + 24px));text-align:center}.cobegin h1{font-size:clamp(44px,14vw,68px);line-height:1;letter-spacing:-.055em}.cobegin p{margin-top:12px;color:#ffffffe0}
+.cox{position:absolute;top:max(14px,env(safe-area-inset-top));right:14px;background:#fff;color:#111112}
+.cohold{position:relative;display:grid;place-items:center;width:116px;height:116px;margin-top:38px;border-radius:50%;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;transition:transform .3s var(--spring-soft)}.cohold::before{content:"";position:absolute;inset:11px;border-radius:50%;background:#fff;box-shadow:0 10px 30px -8px #0009;transition:inset .3s var(--ease)}
+.cohold .ymk{position:relative;width:50px;height:50px;background:#111112}.cohold.on{transform:scale(1.08)}.cohold svg{position:absolute;inset:0;rotate:-90deg}.cohold circle{fill:none;stroke:#ffffff4d;stroke-width:4}.cohold .v{stroke:#fff;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1}
+.cobegin.go>div>:not(h1),.cobegin.go .cox{opacity:0;transition:opacity .3s}.cobegin.go>img{animation:none;scale:1.22;transition:scale 1.8s cubic-bezier(.5,0,.2,1)}.cobegin.go h1{translate:0 -34svh;transition:translate 1s cubic-bezier(.6,0,.2,1)}.cobegin.bye{opacity:0;transition:opacity .65s}
+@media(prefers-reduced-motion:reduce){.cobegin,.cobegin>img{animation:none}}
+
+/* a stage, and a course whose lessons are still to come */
+.cost>h1{margin-bottom:4px}.cocan{text-align:center;color:var(--muted)}.counits{margin-top:22px}.coroads section{padding-top:34px}.coroads .utitle{margin-bottom:22px}.conext{margin-top:44px;gap:8px}.conext .ic{width:13px;height:13px}
+.costage{padding-top:34px}.costage>h2{text-align:center;font-size:var(--t-3xl);letter-spacing:-.045em}.coskel .cosoon{margin-top:12px}
+@media(min-width:900px){.page.copg{max-width:720px}.colist{grid-template-columns:1fr 1fr}.cohero{border-radius:0 0 var(--r-xl) var(--r-xl)}}
+.learn.coskel .badge,.learn.coskel .hud::before{animation:none}

@@ -11,6 +11,8 @@ import { top } from './ui.js';
 import { $, $$, D, main, esc, seg, say, token, openSheet, closeSheet, dueCards, nextId, done } from './core.js';
 import { startDeck } from './deck.js';
 import { weekCard } from './week.js';
+import { actions, DO } from './today.js';
+import { current, made } from './paths.js';
 import { ownCards } from './sets.js';
 import { loadLex, lexNow } from './cloud-lex.js';
 import { dates, daysTo, title, holiday, put } from './calendar.js';
@@ -118,6 +120,17 @@ function oneCard(e) {
   const next = p?.rows.find(g => g.at < g.n);
   if (next && (next.tip || next.todo) && !T) loadTrip().then(() => mine().forEach(c => { c.querySelector('small').textContent = label(next)[0]; })).catch(() => {});
   return `<a class="card planc" href="#plan.${e.id}">${ring(p?.part || 0, p ? p.x === p.n && p.n ? icon('check') : `<b class="num">${p.x}/${p.n}</b>` : '', 's')}<span class="pc"><b>${esc(title(e))}</b><small>${n <= 0 ? 'Today' : p && !next ? 'Today is done' : next ? esc(label(next)[0]) : ' '}</small></span><span class="pd"><b class="num">${n > 0 ? n : ''}</b>${n > 0 ? `<small>${n === 1 ? 'day' : 'days'}</small>` : ''}</span></a>`;
+}
+
+// today's three actions (js/today.js), from the course and the nearest date. again() is called when the date's own list has had to be made first
+export function todays(again) {
+  const e = plans().find(x => daysTo(x.d) > 0), p = e && progress(e), now = today(), c = current(), t = dayTotal(A, now) || {}, late = () => again && again();
+  if (e && !p) openDay(e).then(late).catch(() => {}); else if (p?.rows.some(g => g.tip || g.todo) && !T) loadTrip().then(late).catch(() => {});
+  const start = midnight(now), due = dueCards().length;
+  const rows = p ? p.rows.map((g, i) => { const [name, ic] = g.tool && DO[g.tool] || label(g); return { t: name, ic, n: g.n, at: g.at, i, href: '#plan.' + e.id }; }).filter(g => g.t && g.n) : [];
+  const stops = Object.entries(state.done).filter(([id, v]) => id.includes('.') && !id.startsWith('rv.') && v?.t >= start).length, nx = nextId();
+  const got = actions({ course: c.id, live: made(c), plan: rows.sort((a, b) => (a.at >= a.n) - (b.at >= b.n)), due, reviewed: (t.rv || []).reduce((a, b) => a + b, 0), stops, tools: t.tl || {}, day: dayNum(now) });
+  return got.map(a => a.id === 'stop' ? { ...a, href: nx ? '#' + nx : '#learn' } : a);
 }
 
 /* ---------- the plan's own page ---------- */
