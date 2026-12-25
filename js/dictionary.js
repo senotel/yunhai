@@ -13,7 +13,9 @@
 //                            kind: 'zh' | 'pinyin' | 'en' | '' (empty query). A Latin query that is both (e.g. "can") answers with
 //                            whichever fits better first and the other after it. more: how many further hits exist beyond limit.
 //                            hits are best first: exact, then starts with, then contains; within each, HSK 1 upwards, then by use.
-//                            near: nearest matches for a typing mistake, only filled when hits is empty (show as "Did you mean").
+//                            near: nearest matches for a typing mistake, only filled when hits is empty; fixes: what was probably meant, as text.
+// mender()                   -> Promise. What mend() needs. mend(q) -> { fixes: [{ q, kind }], hits } | null, at once: corrections and what the first one finds.
+// spelt(q)                   whether what is typed is (the start of) something the dictionary knows
 //                            level: a number or an array of numbers, to keep only those levels.
 //                            Calls may overlap while someone types: compare result.q with the field before drawing.
 // entry(word, pinyin)        -> Promise<Entry | null>. pinyin is optional (with tone marks); without it, the commonest reading.
@@ -36,10 +38,11 @@
 // levelOf(word)              -> Promise<number | 0>: 1 to 8, 0 when it is not in the dictionary
 // credits: string[]          the lines a "Sources" page should show (the licences ask for it)
 
+import * as FIX from './dict-fix.js';
 // VERSION is the fingerprint of data/dict (tools/dict_fast.py writes it): with it in the address a phone keeps a file until the data changes
-const BASE = new URL('../data/dict/', import.meta.url), VERSION = 'fa82edc5';
+const BASE = new URL('../data/dict/', import.meta.url), VERSION = '8c7ee7d5';
 let read = async f => { const r = await fetch(new URL(`${f}?v=${VERSION}`, BASE)); if (!r.ok) throw new Error(`${f} ${r.status}`); return r.json(); };
-export const useReader = fn => { read = fn; store.clear(); I = P = W = Q = null; };   // for tests: fn(file) -> parsed JSON
+export const useReader = fn => { read = fn; store.clear(); I = P = W = Q = null; FIX.reset(); };   // for tests: fn(file) -> parsed JSON
 const store = new Map();
 const get = f => { if (!store.has(f)) store.set(f, read(f).catch(e => { store.delete(f); throw e; })); return store.get(f); };
 
@@ -47,7 +50,7 @@ export const LEVELS = [1, 2, 3, 4, 5, 6, 7, 8].map(n => ({ n, name: n < 7 ? `HSK
 export const credits = [
   'Meanings: CC-CEDICT, by its contributors, published by MDBG (CC BY-SA 4.0), and English Wiktionary, by its contributors (CC BY-SA 4.0).',
   'Sentences: the Yunhai course, Tatoeba.org, by its contributors (CC BY 2.0 FR), and English Wiktionary (CC BY-SA 4.0).',
-  'Word frequency: Langle word data (CC BY-SA 4.0), from FrequencyWords by Hermit Dave and the Leipzig Corpora Collection.',
+  'Word frequency: Langle word data (CC BY-SA 4.0), from FrequencyWords by Hermit Dave and the Leipzig Corpora Collection; wordfreq by Robyn Speer (CC BY-SA 4.0).',
   'The dictionary data was selected, ordered and edited for Yunhai, and is shared under CC BY-SA 4.0.'];
 const KIND = ['', 'surname', 'name', 'variant', 'measure', 'old', 'note'], SRC = ['course', 'tatoeba', 'wiktionary', 'own'];
 
@@ -57,7 +60,7 @@ const undelta = s => { if (!s) return []; let a = 0; return s.split(',').map(x =
 const pairs = s => new Map(s.split(' ').map(x => x.split(':')));
 export async function ready() {
   if (I) return;
-  await core(true); const d = await get('index.json');
+  await core(true); mender().catch(() => {}); const d = await get('index.json');
   if (I) return;
   const at = new Int32Array(d.n + 1), text = '\n' + d.words + '\n';   // word i is text.slice(at[i], at[i + 1] - 1)
   for (let i = 0, k = 1; i < d.n; i++) { at[i] = k; k = text.indexOf('\n', k) + 1; at[i + 1] = k; }
@@ -201,51 +204,40 @@ async function byEnglish(q) {
   return { list: rank(found), exact };
 }
 
-// ---------- typing mistakes ----------
-const edits = s => {   // every string one slip away
-  const out = new Set(), abc = 'abcdefghijklmnopqrstuvwxyz';
-  for (let i = 0; i <= s.length; i++) {
-    if (i < s.length) out.add(s.slice(0, i) + s.slice(i + 1));
-    if (i < s.length - 1) out.add(s.slice(0, i) + s[i + 1] + s[i] + s.slice(i + 2));
-    for (const c of abc) { out.add(s.slice(0, i) + c + s.slice(i)); if (i < s.length) out.add(s.slice(0, i) + c + s.slice(i + 1)); }
-  }
-  out.delete(s); return out;
-};
-const far = (a, b, max) => {   // how many slips apart, giving up beyond max
-  if (Math.abs(a.length - b.length) > max) return max + 1;
-  let p = [...Array(b.length + 1).keys()], pp;
-  for (let i = 1; i <= a.length; i++) {
-    const c = [i]; let lo = i;
-    for (let j = 1; j <= b.length; j++) { c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] !== b[j - 1])); if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) c[j] = Math.min(c[j], pp[j - 2] + 1); lo = Math.min(lo, c[j]); }
-    if (lo > max) return max + 1; pp = p; p = c;
-  }
-  return p[b.length];
-};
-const FUZZY = [[/zh/g, 'z'], [/ch/g, 'c'], [/sh/g, 's'], [/z(?!h)/g, 'zh'], [/c(?!h)/g, 'ch'], [/s(?!h)/g, 'sh'], [/ng/g, 'n'], [/n(?![aeiouvg])/g, 'ng'], [/l/g, 'n'], [/n(?=[aeiouv])/g, 'l'], [/f/g, 'h'], [/h/g, 'f'], [/r/g, 'l']];
-function sameSound(keys, limit) {   // words whose toneless syllables are one of these
-  const { B, from } = phon(), found = new Map();
-  for (let i = 0; i < I.n && i < 90000; i++) { let k = ''; for (let a = from[i]; a < from[i + 1]; a++) k += (k && ' ') + B[a]; if (keys.has(k)) found.set(i, keys.get(k)); }
-  return rank(found).slice(0, limit);
+// ---------- typing mistakes (js/dict-fix.js) ----------
+// what a mistake is mended with comes just after the commonest words, so it is there before anything is typed
+export const mender = () => FIX.loaded() ? Promise.resolve() : get('fix.json').then(d => { if (!FIX.loaded()) FIX.load(d); if (Q && !FIX.heard()) FIX.sounds(Q.py); });
+// At once: what was probably meant, and the words it finds. null while everything typed is known, or nothing is near.
+export function mend(q, limit = 40) {
+  const s = String(q ?? '').normalize('NFC').trim(); if (!Q || !FIX.loaded() || /[\u3400-\u9fff]/.test(s) || !/[a-z]{2}/i.test(s.normalize('NFD').replace(MARK, ''))) return null;
+  const list = FIX.fixes(s), of = f => f.kind === 'words' ? f.q.split(' ').map(w => quick(w, 1)?.[0]).filter(Boolean) : quick(f.q, limit) || [];
+  const good = list.map(f => ({ ...f, hits: of(f) })).filter(f => f.hits.length); if (!good.length) return list.length ? { fixes: list, hits: [] } : null;
+  return { fixes: good.map(({ q, kind }) => ({ q, kind })), hits: good[0].hits };
 }
+export const spelt = q => !FIX.loaded() || FIX.known(String(q ?? ''));
+// Characters: another word that sounds the same, looks almost the same, has them the other way round, or one too many or too few
 async function nearest(q, limit) {
-  if (/[\u3400-\u9fff]/.test(q)) {
-    const s = simplify(q.replace(/[^\u3400-\u9fff]/g, '')), n = s.length;
-    if (n > 4) return [...new Set((await segment(s)).filter(x => x.id >= 0 && (x.w.length > 1 || n < 7)).map(x => x.id))].slice(0, limit);
-    const { bi, names } = phon(), cs = [...I.chars], syl = I.syls.split(' '), sound = c => { const k = cs.indexOf(c); return k < 0 ? 0 : bi.get(syl[I.usual[k]].slice(0, -1)) + 1; };
-    const key = [...s].map(sound), same = key.includes(0) ? [] : sameSound(new Map([[key.join(' '), 0]]), limit), m = new Map();
-    same.forEach(i => m.set(i, 0));
-    if (n > 1) for (let i = 0; i < I.n && i < 90000; i++) if (I.at[i + 1] - 1 - I.at[i] === n) { let d = 0; for (let k = 0; k < n && d < 2; k++) if (I.text[I.at[i] + k] !== s[k]) d++; if (d < 2 && n > 1) { if (!m.has(i)) m.set(i, 1); } }
-    return rank(m).slice(0, limit);
+  if (!/[\u3400-\u9fff]/.test(q)) {
+    const m = mend(q, limit); if (!m) return [];
+    if (m.hits.length) return m.hits.map(h => h.id);
+    for (const f of m.fixes) { const r = await byEnglish(f.q); if (r.list.length) return r.list.slice(0, limit); } return [];
   }
-  const s = q.toLowerCase().replace(/[^a-zü']/g, '').replace(/ü/g, 'v'); if (s.length < 3) return [];
-  const keys = new Map(), put = (t, r) => parses(t, false).forEach(p => { const k = p.map(x => x.b).join(' '); if (!(keys.get(k) <= r)) keys.set(k, r); });
-  if (s.length < 25) { for (const [a, b] of FUZZY) { const t = s.replace(a, b); if (t !== s) put(t, 0); } for (const t of edits(s)) put(t, 1); }
-  const py = new Map(sameSound(keys, limit).map((i, k) => [i, k]));
-  const all = await get('en/list.json'), sh = new Set([s.slice(0, 2), s[1] + s[0], s[0] + s[2]].filter(x => all.includes(x))), en = new Map(), max = s.length > 6 ? 2 : 1, st = stem(stem(uk(s)));
-  for (const f of sh) { const d = await get(`en/${f}.json`); for (const k in d) if (!k.includes(' ')) { const e = Math.min(far(st, k, max), far(s, k, max)); if (e <= max) undelta(d[k].split(';')[0]).slice(0, 4).forEach((i, j) => { if (i < 60000 && !(en.get(i) <= e * 4 + j)) en.set(i, e * 4 + j); }); } }
-  const a = [...py.keys()], b = rank(en), out = [];
-  for (let i = 0; i < Math.max(a.length, b.length); i++) { if (i < b.length) out.push(b[i]); if (i < a.length) out.push(a[i]); }
-  return [...new Set(out)].slice(0, limit);
+  const s = simplify(q.replace(/[^\u3400-\u9fff]/g, '')), n = s.length, { bi, B, from } = phon(), cs = [...I.chars], syl = I.syls.split(' '), sound = c => { const k = cs.indexOf(c); return k < 0 ? 0 : bi.get(syl[I.usual[k]].slice(0, -1)) + 1; };
+  const key = [...s].map(sound), m = new Map(), end = Math.min(I.n, 45000), put = (i, d) => { const v = d + .45 * Math.log10(i + 30); if (!(m.get(i) <= v)) m.set(i, v); };
+  const like = [...s].map(c => { const seen = new Map(); return x => { let v = seen.get(x); if (v === undefined) seen.set(x, v = FIX.shapeCost(x, c)); return v; }; }), codes = [...s].map(c => c.charCodeAt(0)), total = codes.reduce((a, b) => a + b, 0), text = I.text;
+  if (n > 1 && n < 7) for (let i = 0; i < end; i++) {
+    const a = I.at[i], len = I.at[i + 1] - 1 - a; if (len < 2 || len < n - 1 || len > n + 1) continue;
+    if (len === n) {
+      let d = 0, off = 0, last = -1;
+      let sum = 0; for (let k = 0; k < n; k++) sum += text.charCodeAt(a + k); const turned = n < 5 && sum === total;
+      for (let k = 0; k < n && (d < 1.4 || turned); k++) { if (text.charCodeAt(a + k) === codes[k]) continue; const c = text[a + k]; off++; last = k; const same = key[k] && B[from[i] + k] === key[k], look = like[k](c); d += Math.min(same ? .4 : 1.3, look) - (same && look < 1 ? .15 : 0); }
+      if (off < n && (off === 1 || d < 1.2) || off === n && d < .45 * n) put(i, d);
+      else if (turned && last > 0 && I.text.slice(a, a + n).split('').sort().join() === s.split('').sort().join()) put(i, .7);
+    } else if (n > 2 || len > n) { const [x, y] = len > n ? [I.text.slice(a, a + len), s] : [s, I.text.slice(a, a + len)]; let k = 0; while (k < y.length && x[k] === y[k]) k++; if (x.slice(k + 1) === y.slice(k)) put(i, len > n ? 1.5 : 1.1); }
+  }
+  if (n === 1) { const ids = []; for (let i = 0; i < end && ids.length < limit; i++) if (I.at[i + 1] - 1 - I.at[i] === 1 && B[from[i]] === key[0] && key[0]) ids.push(i); return ids; }
+  const list = rank(m), cut = n > 3 ? await segment(s) : [], parts = cut.filter(x => x.id >= 0 && (x.w.length > 1 || n > 4 && cut.length > 2)).map(x => x.id);   // a phrase: the words in it
+  return [...new Set(parts.length > 1 || n > 4 && parts.length ? [...parts, ...list] : [...list, ...parts])].slice(0, limit);
 }
 
 // ---------- the commonest words, at once ----------
@@ -253,7 +245,8 @@ const MARK = /[\u0300-\u036f]/g, flat = s => s.toLowerCase().replace(/ü/g, 'v')
 const add = (d, n = Q.w.length) => { Q.w.push(...d.w.split('\n')); Q.d.p.push(...d.p); Q.d.g.push(...d.g); for (const k in d.t) Q.d.t[+k + n] = d.t[k]; Q.py.push(...d.p.map(flat)); Q.en.push(...d.g.map(g => ' ' + g.toLowerCase().replace(/\([^)]*\)/g, ''))); };
 export async function core(more = false) {
   if (!Q) { const d = await get('c0.json'); if (!Q) { LEVELS.forEach((l, i) => { l.count = d.starts[i + 1] - d.starts[i]; }); Q = { d: { starts: d.starts, p: [], g: [], t: {} }, w: [], py: [], en: [], all: false }; add(d); } }
-  if (more && !Q.all) { const d = await get('c1.json'); if (!Q.all) { Q.all = true; add(d); } }
+  if (more) await mender().catch(() => {});
+  if (more && !Q.all) { const d = await get('c1.json'); if (!Q.all) { Q.all = true; add(d); if (FIX.loaded()) FIX.sounds(Q.py); } }
 }
 export async function ahead(kept = 'yunhai.dict') {
   const n = globalThis.navigator?.connection; if (n?.saveData || (n && n.effectiveType !== '4g') || !navigator.serviceWorker?.controller || localStorage.getItem(kept) === VERSION) return;
@@ -294,7 +287,7 @@ export async function search(q, { level, limit = 30 } = {}) {
   if (want) ids = ids.filter(i => want.has(lv(i)));
   const hits = await Promise.all(ids.slice(0, limit).map(hit));
   const near = ids.length ? [] : await Promise.all((await nearest(s, 60)).filter(i => !want || want.has(lv(i))).slice(0, 8).map(hit));
-  return { q, kind, hits, more: Math.max(0, ids.length - limit), near };
+  return { q, kind, hits, more: Math.max(0, ids.length - limit), near, fixes: ids.length ? [] : FIX.fixes(s) };
 }
 function byLatin(q) { const out = [], s = q.toUpperCase(); for (let k = -1; (k = I.text.indexOf('\n' + s, k + 1)) >= 0 && out.length < 8;) out.push(idAt(k + 1)); return out; }
 

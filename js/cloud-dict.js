@@ -26,6 +26,9 @@ const row = h => `<li><a class="go" href="${href(h.w)}"><span class="wz"><span c
 const asHit = w => { const x = lookup(w); return { w, p: x.p, g: x.g, level: x.lv }; };
 const fail = again => { const b = $('.dres') || $('.dbody'); if (!b) return; b.innerHTML = '<div class="card tfail"><p>The dictionary did not load. Check your connection.</p><button class="btn main small">Try again</button></div>'; $('button', b).onclick = again; };
 
+// corrections: a tap puts one in the search field
+const meant = fixes => `<p class="dfix"><span>Did you mean</span>${(fixes || []).filter(f => f.kind !== 'words').map(f => `<button class="btn small" data-fix="${esc(f.q)}">${esc(f.q)}</button>`).join('')}</p>`;
+
 /* ---------- your words ---------- */
 const MINE = {
   starred: ['Starred', 'star', 'No starred words yet', 'Tap the star beside any word to keep it here.', () => [...D.words.filter(w => state.stars[w.k]?.on).map(w => w.w), ...Object.keys(C.stars)]],
@@ -61,6 +64,9 @@ function home() {
       if (h.length > 12) setTimeout(() => { if (t !== turn || done || !res.isConnected) return; up = h; $('.wl', res)?.insertAdjacentHTML('beforeend', h.slice(12).map(row).join('')); }, 60);
     };
     soon(); if (!DICT.quick(q)) DICT.core().then(soon, () => {});
+    // nothing begins like this: what was probably meant is there just as fast, with the words it finds
+    const mended = m => { res.innerHTML = `${meant(m.fixes)}${m.hits.length ? `<ul class="nodes wl">${m.hits.slice(0, 40).map(row).join('')}</ul>` : ''}`; };
+    if (!up.length && !DICT.spelt(q)) { const m = DICT.mend(q); if (m) mended(m); }
     let r; try { r = await full; } catch { if (t === turn && res.isConnected && !$('.wl', res)) fail(paint); return; }
     if (t !== turn || !res.isConnected) return;
     // what is already on the screen stays where it is, the rest joins below; only the very word that was typed may still go first
@@ -69,9 +75,11 @@ function home() {
       ul.insertAdjacentHTML('afterbegin', first.map(row).join('')); ul.insertAdjacentHTML('beforeend', more.filter(h => !first.includes(h)).map(row).join(''));
       $('.tot', res).textContent = `${Math.max(n, up.length).toLocaleString()} ${n === 1 ? 'match' : 'matches'}`; return;
     }
-    if (r.hits.length) res.innerHTML = `<p class="tot num">${(r.hits.length + r.more).toLocaleString()} ${r.hits.length + r.more === 1 ? 'match' : 'matches'}</p><ul class="nodes wl">${r.hits.map(row).join('')}</ul>${r.more ? `<p class="fine dmore">Showing the best ${r.hits.length}. Type more to narrow it down.</p>` : ''}`;
-    else res.innerHTML = `<div class="blank"><h2>No match for “${esc(q)}”</h2><p>Search by character, by pinyin with or without tones, or by an English meaning.</p></div>${r.near?.length ? `<h3>Did you mean</h3><ul class="nodes wl">${r.near.map(row).join('')}</ul>` : ''}`;
+    if (r.hits.length) res.innerHTML = `${r.kind === 'en' && !DICT.spelt(q) ? meant(DICT.mend(q)?.fixes) : ''}<p class="tot num">${(r.hits.length + r.more).toLocaleString()} ${r.hits.length + r.more === 1 ? 'match' : 'matches'}</p><ul class="nodes wl">${r.hits.map(row).join('')}</ul>${r.more ? `<p class="fine dmore">Showing the best ${r.hits.length}. Type more to narrow it down.</p>` : ''}`;
+    else if (r.near?.length) mended({ fixes: r.fixes || [], hits: r.near });
+    else res.innerHTML = `<div class="blank"><h2>No match for “${esc(q)}”</h2><a class="btn small" href="#cloud.translate">Translate it</a></div>`;
   };
+  res.onclick = e => { const b = e.target.closest('[data-fix]'); if (b) { find.value = b.dataset.fix; paint(); scrollTo(0, 0); } };
   find.oninput = paint;
   find.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); const a = $('.wl .go', res); if (a) a.click(); } else if (e.key === 'Escape' && find.value) { find.value = ''; paint(); } };
   $('.clr').onclick = () => { find.value = ''; paint(); find.focus(); };

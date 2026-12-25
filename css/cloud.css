@@ -192,3 +192,5 @@ button.dcred{display:block;width:100%;min-height:44px;padding:10px 4px;text-alig
 .kwhy{list-style:none;margin:18px 0 0;padding:0}.kwhy li{padding:16px 0;border-top:.5px solid var(--line);font-size:15px;line-height:1.5;color:var(--ink2)}
 .kc{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;margin-bottom:6px;font:400 20px/1.4 var(--zh);color:var(--ink)}.kc s{color:var(--muted);text-decoration-color:var(--crimson);text-decoration-thickness:1.5px}.kc b{font-weight:500}.kc em{font:500 15px/1.4 var(--sans,inherit);color:var(--muted)}.kc .ic{width:14px;height:14px;color:var(--faint)}
 .kres .dlinks{margin-top:0;background:none;box-shadow:none}.zhs{font-family:var(--zh)}
+
+.dfix{display:flex;flex-wrap:wrap;align-items:center;gap:10px;min-height:44px;margin:16px 0 14px}.dfix span{width:100%;font-size:var(--t-sm);color:var(--muted)}

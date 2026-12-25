@@ -81,3 +81,10 @@ Rules: the sentence uses exactly that meaning, sounds like something a person wo
 - HSK 5 to 9: Tatoeba sentences for single characters were read once. For longer words only a sample of 120 was read, and a few of those were wrong or odd. Wiktionary's were not read.
 - Beyond HSK: nothing was read.
 - A native speaker has not read the sentences in `content/dict-own.json`.
+
+## Typing mistakes
+`js/dict-fix.js` mends what was typed, `data/dict/fix.json` (`tools/dict_fix.py`) holds what it needs: 50,463 English words the dictionary can find with how common each is, and the parts of characters.
+A word is chosen by two things together: how likely the slip is (keys side by side, double letters, letters swapped, sounds alike, zh for z, ng for n) and how common the word is.
+Measured on 2,000 real English misspellings (codespell's list, used for the test only): the right word is first 90 times in 100, and among the first three 97 times.
+Pinyin, on 700 made-up slips (no list of real ones was found): first 77, among three 92. Characters are mended by sound, by shape, by order, and by one too many or too few.
+Word frequency: wordfreq by Robyn Speer (CC BY-SA 4.0). Order of work: `dictionary.py`, `dict_fix.py`, `dict_fast.py`.

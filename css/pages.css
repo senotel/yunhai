@@ -23,7 +23,7 @@
 .wl .go{min-height:64px;gap:12px;padding-right:4px}
 .wl .wz{min-width:3.7em}.wl .face{align-items:flex-start;padding:0}.wl .face small{margin-inline:0!important}
 .wl .g{color:var(--ink2);font-size:15px;line-height:1.3;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
-.wl li>.star{width:44px;background:none;margin:0 2px 0 -8px}.wl .star .ic{width:20px;height:20px;color:inherit}
+.wl li>.star{width:40px;height:40px;min-height:40px;margin:0 12px 0 6px}.wl .star .ic{width:20px;height:20px;color:inherit}
 .wl mark{background:none;color:var(--ink);font-weight:500;text-decoration:underline 2px var(--tint);text-underline-offset:3px;text-decoration-skip-ink:none}.wl b mark{color:var(--tint);font-weight:400;text-decoration:none}
 .blank{display:grid;justify-items:center;gap:6px;padding:36px 8px 12px;text-align:center}.blank>.ic{width:44px;height:44px;margin-bottom:10px;color:var(--faint)}.blank h2{font-size:var(--t-lg);overflow-wrap:anywhere}.blank p{color:var(--muted);max-width:32ch;text-wrap:balance}.blank p:empty{display:none}.blank .btn{margin-top:12px}
 .tail{display:block;height:1px}
