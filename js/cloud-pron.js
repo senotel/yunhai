@@ -10,20 +10,21 @@ import { top } from './ui.js';
 import { $, $$, main, esc, say, slow, hidePop } from './core.js';
 import { loadLex } from './cloud-lex.js';
 import { segment, isPunct } from './cloud-analyze.js';
-import { sounds, tipsFor, neighbours, charTable, wavSamples, overlay, verdictLine, toneName } from './cloud-sound.js';
+import { sounds, tipsFor, neighbours, charTable, DROPPED, wavSamples, overlay, verdictLine, toneName } from './cloud-sound.js';
 import { courseWord } from './cloud-ui.js';
 
 const TRY = ['你好', '不要', '一下', '知道', '女儿', '我想喝水'], MAX = 24;
 const P = { text: '' };
 const href = t => '#cloud.pronunciation.' + encodeURIComponent(t);
+const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
 let table = null;
 
 // the tone as a small drawing: the right line in ink, the learner's line (when there is one) in the accent
 const Y = l => (52 - (l - 1) * 11).toFixed(1), X = x => (6 + x * 52).toFixed(1);
 const path = pts => pts.map((p, i) => `${i ? 'L' : 'M'}${X(p[0])} ${Y(p[1])}`).join('');
-function plot(shape, mine) {
+function plot(shape, mine, half) {
   const dot = shape.length === 2 && shape[0][1] === shape[1][1] && shape[1][0] - shape[0][0] < .5;
-  return `<svg class="ptone" viewBox="0 0 64 60" aria-hidden="true"><path class="pg" d="M4 8H60M4 52H60"/>${shape.length ? `<path class="pm${dot ? ' dot' : ''}" d="${path(shape)}"/>` : ''}${mine ? `<path class="pu" d="${path(mine.map((v, i) => [i / (mine.length - 1), v]))}"/>` : ''}</svg>`;
+  return `<svg class="ptone" viewBox="0 0 64 60" aria-hidden="true"><path class="pg" d="M4 8H60M4 52H60"/>${shape.length ? `<path class="pm${dot ? ' dot' : ''}" d="${path(shape)}"/>` : ''}${half ? `<path class="ph" d="${path(DROPPED)}"/>` : ''}${mine ? `<path class="pu" d="${path(mine.map((v, i) => [i / (mine.length - 1), v]))}"/>` : ''}</svg>`;
 }
 function whole(syl, runs) {
   const said = syl.filter(s => s.shape.length), n = said.length;
@@ -31,7 +32,7 @@ function whole(syl, runs) {
   const you = runs.map(r => `<path class="pu" d="${r.map((p, j) => `${j ? 'L' : 'M'}${(6 + p[0] * (64 * n - 12)).toFixed(1)} ${Y(p[1])}`).join('')}"/>`).join('');
   return `<svg class="ptone wide" viewBox="0 0 ${64 * n} 60" preserveAspectRatio="none" aria-hidden="true"><path class="pg" d="M4 8H${64 * n - 4}M4 52H${64 * n - 4}"/>${model}${you}</svg>`;
 }
-const col = (s, mine, v) => `<div class="psyl${s.differs ? ' ch' : ''}${v ? ' ' + v.kind : ''}">${plot(s.shape, mine)}<b class="pyy">${esc(s.saidP)}</b><span class="pc" lang="zh-CN">${esc(s.c)}</span>${s.differs && s.saidP !== s.p ? `<small>written ${esc(s.p)}</small>` : s.half ? '<small>stays low</small>' : '<small>&nbsp;</small>'}</div>`;
+const col = (s, mine, v) => `<div class="psyl${v ? ' ' + v.kind : ''}">${plot(s.shape, mine, s.half)}<b class="pyy">${esc(s.saidP)}</b><span class="pc" lang="zh-CN">${esc(s.c)}</span>${s.differs && s.saidP !== s.p ? `<small>written ${esc(s.p)}</small>` : s.half ? '<small>low, no rise</small>' : '<small>&nbsp;</small>'}</div>`;
 
 // is there a recording of exactly this text? (the index of each chapter's voice pack lists what was recorded)
 const packs = new Map();
@@ -86,16 +87,16 @@ async function show(text, out) {
 
 function recorder(out, { T, PY, syl, line }) {
   const mic = $('.tmic', out), state = $('.tstate', out), res = $('.pres', out);
-  let ctl = null, mine = '';
+  let ctl = null, fin = null, mine = '';
   if (!speech.ready().mic) { $('.tmicw', out).hidden = true; res.innerHTML = '<p class="pnote">No microphone here. Listen, then say it aloud.</p>'; return; }
   if (speech.ready().model && !speech.ready().own) speech.prepare().catch(() => {});
   const idle = t => { ctl = null; mic.classList.remove('live', 'think'); mic.setAttribute('aria-label', 'Start recording'); mic.firstElementChild.style.scale = ''; state.textContent = t; };
   mic.onclick = async () => {
-    if (ctl) { ctl.abort(); return; }
-    stop(); ctl = new AbortController(); mic.classList.add('live'); mic.setAttribute('aria-label', 'Stop'); const lvl = mic.firstElementChild;
+    if (ctl) { if (mic.classList.contains('think')) return; fin.abort(); state.textContent = 'One moment'; mic.classList.add('think'); return; }   // tapped again: that was it, check it
+    stop(); res.innerHTML = ''; ctl = new AbortController(); fin = new AbortController(); mic.classList.add('live'); mic.setAttribute('aria-label', 'Stop'); const lvl = mic.firstElementChild;
     try {
-      const r = await speech.listen({ text: T, pinyin: PY, signal: ctl.signal,
-        onState: s => { state.textContent = s === 'asking' ? 'Allow the microphone' : s === 'listening' ? 'Listening. Tap to stop' : 'One moment'; mic.classList.toggle('think', s === 'thinking'); },
+      const r = await speech.listen({ text: T, pinyin: PY, signal: ctl.signal, done: fin.signal,
+        onState: s => { state.textContent = s === 'asking' ? 'Allow the microphone' : s === 'listening' ? 'Say it, then tap to check' : 'One moment'; mic.classList.toggle('think', s === 'thinking'); },
         onLevel: l => { lvl.style.scale = 1 + Math.min(1, l) * .55; } });
       if (!out.isConnected) return;
       if (mine) URL.revokeObjectURL(mine); mine = r.url || '';
@@ -112,6 +113,7 @@ function recorder(out, { T, PY, syl, line }) {
         <div class="pagain">${say(line, 'The model')}<span>Model</span>${mine ? `<button class="say pme" aria-label="Your recording">${icon('play')}</button><span>You</span>` : ''}</div>`;
       const me = $('.pme', res); if (me) me.onclick = () => { stop(); const a = new Audio(mine); a.play().catch(() => {}); };
       idle('Tap to try again');
+      res.scrollIntoView({ block: 'nearest', behavior: calm() ? 'auto' : 'smooth' });
     } catch (e) {
       if (!out.isConnected) return;
       idle(e.code === 'stopped' ? 'Tap and say it' : 'Tap to try again');

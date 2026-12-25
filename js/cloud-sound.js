@@ -13,10 +13,12 @@ import { target, parts, write, SYLLABLES } from './speech-text.js';
 const TONE = ['', 'first', 'second', 'third', 'fourth', 'neutral'];
 export const toneName = t => TONE[t] || '';
 // 1 high and level, 2 rising, 3 low (with a rise only when nothing follows), 4 falling, 5 short and light
+// the rise a third tone drops when another syllable follows: drawn dotted, so that it still looks like the third tone it is
+export const DROPPED = [[.6, 1], [1, 4]];
 export function shapeOf(tone, half = false, prev = 0) {
   if (tone === 1) return [[0, 5], [1, 5]];
   if (tone === 2) return [[0, 3], [1, 5]];
-  if (tone === 3) return half ? [[0, 2], [1, 1]] : [[0, 2], [.45, 1], [1, 4]];
+  if (tone === 3) return half ? [[0, 2.4], [.45, 1], [.6, 1]] : [[0, 2.4], [.45, 1], [1, 4]];
   if (tone === 4) return [[0, 5], [1, 1]];
   const y = { 1: 2, 2: 3, 3: 4, 4: 1 }[prev] || 2.5; return [[.35, y], [.65, y]];
 }

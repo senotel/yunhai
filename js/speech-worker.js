@@ -43,7 +43,8 @@ const jobs = {
   load, reset, push: async x => { push(x); await run(false); },
   async judge({ x, want }) {              // x: the whole sound, when it was not sent along the way
     if (x) { reset(); push(x); }
-    push(new Float32Array(x ? POST : 1600));                                // listening along, the pause after the last word is already in await run(true);
+    push(new Float32Array(x ? POST : 1600));                                // listening along, the pause after the last word is already in
+    await run(true);
     const logp = new Float32Array(out.reduce((s, o) => s + o.length, 0)); let n = 0; for (const o of out) { logp.set(o, n); n += o.length; }
     const v = verdict({ logp, T: n / V, f0: pitch(buf.subarray(0, len)).f0 }, want, match); reset(); return v;
   }

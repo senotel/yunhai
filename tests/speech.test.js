@@ -70,3 +70,9 @@ test('the model files are the ones the page expects', () => {
   const own = fs.readFileSync(new URL('../js/speech-own.js', import.meta.url), 'utf8');
   for (const [, f, n] of own.matchAll(/\['([\w.]+)', (\d+)\]/g)) assert.equal(fs.statSync(new URL('../speech/' + f, import.meta.url)).size, +n, f);
 });
+test('a recording is always listened to the end, and a second tap means finished', () => {
+  const src = f => fs.readFileSync(new URL('../js/' + f, import.meta.url), 'utf8');
+  // the last stretch of a recording is only heard when this runs; it once stood behind // and short words were never judged
+  assert.match(src('speech-worker.js'), /^\s*await run\(true\);/m);
+  for (const f of ['cloud-pron.js', 'tools-say.js', 'player.js']) assert.match(src(f), /done: fin\.signal|fin\.abort\(\)/, f + ': the second tap finishes instead of throwing the recording away');
+});

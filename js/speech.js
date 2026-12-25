@@ -2,7 +2,7 @@
 //
 //   ready()                 what this device can do right now (at once, nothing is asked or loaded)
 //   await prepare(onProgress)   fetch the listening model once (about 7 MB, kept on the device); onProgress(0..1)
-//   await listen({ text, pinyin, onLevel, onState, signal })
+//   await listen({ text, pinyin, onLevel, onState, signal, done })      done: a signal that says "that was it": what was said so far is checked
 //        -> { heard, pinyin, score, chars: [{ c, p, ok, tone: { said, want, ok } | null, sound }], url, how }
 //           heard is in characters when every sound was right (a wrong tone still shows in pinyin), otherwise what was said, in pinyin
 //        or throws an Error with .code 'denied' | 'unsupported' | 'silent' | 'offline' | 'stopped' and a .message fit to show
@@ -20,7 +20,7 @@ const TELL = {
   denied: 'The microphone is off for this site. Allow it in the browser’s site settings, then try again.',
   nomic: 'No microphone was found. Check that nothing else is using it, then try again.',
   unsupported: 'The microphone can’t be used here.',
-  silent: 'Nothing was heard. Hold the phone a little closer and try again.',
+  silent: 'Nothing was heard. Hold the phone closer and say it again.',
   unclear: 'That was not clear enough to check. Say it once more, a little slower.',
   offline: 'No connection.',
   stopped: 'Stopped.'
@@ -53,7 +53,7 @@ let tapUrl = '';
 
 // Records until the speaker has finished. Answers the sound at 16 kHz, cut to the speech with a little room round it.
 // `along` ({ begin, hear }) is given the speech while it is still going on.
-export async function record({ size = 4, onLevel, onState, signal, along } = {}) {
+export async function record({ size = 4, onLevel, onState, signal, done: enough, along } = {}) {
   if (!canMic()) throw oops('unsupported');
   if (signal?.aborted) throw oops('stopped');
   onState?.('asking');
@@ -75,6 +75,7 @@ export async function record({ size = 4, onLevel, onState, signal, along } = {})
     onState?.('listening');
     const why = await new Promise(done => {
       signal?.addEventListener('abort', () => done('stopped'), { once: true });
+      if (enough?.aborted) done('end'); enough?.addEventListener('abort', () => done(ear.said() || ear.max0 > -58 ? 'end' : 'silent'), { once: true });   // tapped to finish: a quiet voice counts too
       stream.getAudioTracks()[0].addEventListener('ended', () => done('nomic'), { once: true });
       let last = Date.now(); const dog = setInterval(() => { if (Date.now() - last > 3000) { clearInterval(dog); done('nomic'); } }, 500);   // the microphone gives nothing at all
       tap.port.onmessage = e => {
@@ -89,20 +90,20 @@ export async function record({ size = 4, onLevel, onState, signal, along } = {})
     if (why === 'silent') throw oops('silent');
     onState?.('thinking'); onLevel?.(0);
     const all = join(0);
-    const [a, b] = ear.span(); const cut = all.slice(Math.max(0, a - .3 * rate | 0), Math.min(all.length, b + .3 * rate | 0));
+    const [a, b] = ear.said() ? ear.span() : [0, all.length]; const cut = all.slice(Math.max(0, a - .3 * rate | 0), Math.min(all.length, b + .3 * rate | 0));
     return { x: rate === 16000 ? cut : await to16k(cut, rate), heard: fed >= 0 };
   } finally { off(); }
 }
 // Hears when speech starts and stops: the level, 50 times a second, against the room's own noise.
 export class Ear {
-  constructor(rate, size = 4) { this.rate = rate; this.t = 0; this.floor = -52; this.on = 0; this.gap = 0; this.a = -1; this.b = 0; this.level = 0; this.peak = -90; this.max = 5 + size * .7; this.wait = .75 + Math.min(.45, size * .035); }
+  constructor(rate, size = 4) { this.rate = rate; this.t = 0; this.floor = -52; this.on = 0; this.gap = 0; this.a = -1; this.b = 0; this.level = 0; this.peak = -90; this.max0 = -90; this.max = 5 + size * .7; this.wait = .75 + Math.min(.45, size * .035); }
   push(x) {
     let s = 0; for (const v of x) s += v * v;
     const db = 10 * Math.log10(s / x.length + 1e-10); this.t += this.dt = x.length / this.rate;
     this.level = Math.max(0, Math.min(1, (db + 58) / 46));
     // the room: the quietest it has been lately, creeping up slowly so that a fan that starts is taken in
     this.floor = db < this.floor ? Math.max(-75, this.floor + (db - this.floor) * .5) : this.floor + (this.a < 0 || db < this.floor + 8 ? .25 : .04) * Math.min(1, db - this.floor);
-    this.peak = Math.max(this.peak - .05, db);
+    this.peak = Math.max(this.peak - .05, db); if (this.t > .15) this.max0 = Math.max(this.max0, db);
     const loud = db > Math.max(this.floor + 9, -50) && (this.a < 0 || db > this.peak - 28);
     if (loud) { this.on += this.dt; this.gap = 0; if (this.on >= .07 && this.a < 0) this.a = this.t - this.on; if (this.a >= 0) this.b = this.t; }
     else { this.gap += this.dt; if (this.gap > .12) this.on = 0; }
@@ -110,6 +111,7 @@ export class Ear {
     if (this.gap >= this.wait) { if (this.b - this.a > .16) return 'end'; this.a = -1; }   // a click or a knock is not speech
     return this.t - this.a > this.max ? 'end' : '';
   }
+  said() { return this.a >= 0 && this.b > this.a; }
   span() { return [Math.round(this.a * this.rate), Math.round(this.b * this.rate)]; }
 }
 async function to16k(x, rate) {
@@ -139,15 +141,16 @@ export function judgeText(want, guesses, R) {
 
 /* ---------- one try ---------- */
 let busy = null;
-export async function listen({ text, pinyin, onLevel, onState, signal, how } = {}) {
+export async function listen({ text, pinyin, onLevel, onState, signal, done, how } = {}) {
   if (busy) { busy.abort(); await new Promise(r => setTimeout(r, 60)); }   // a second tap ends the first try
   const me = busy = new AbortController(), pass = () => me.abort(); signal?.addEventListener('abort', pass); if (signal?.aborted) me.abort();
   try {
-    const want = target(text, pinyin), size = want?.length || 4, opt = { size, onLevel, onState, signal: me.signal }; let r = ready();
-    if (!how && want && r.model && !r.own) { onState?.('thinking'); await Promise.race([prepare().catch(() => {}), new Promise(f => setTimeout(f, 15e3))]); if (me.signal.aborted) throw oops('stopped'); r = ready(); }   // still on its way: a moment's wait, then a recording to compare by ear
+    const want = target(text, pinyin), size = want?.length || 4, opt = { size, onLevel, onState, done, signal: me.signal }, r = ready();
+    const auto = !how, coming = auto && want && r.model && !r.own ? prepare().catch(() => {}) : null;   // still on its way: it comes while the learner speaks
     how ||= want ? r.how : r.mic ? 'record' : null;                       // a line whose pinyin does not fit cannot be checked fairly
     if (!how) throw oops('unsupported');
     const { x, heard } = await record(how === 'own' ? { ...opt, along: own } : opt), url = URL.createObjectURL(wav(x));
+    if (coming) { await Promise.race([coming, new Promise(f => setTimeout(f, 2e4))]); if (me.signal.aborted) throw oops('stopped'); if (ready().own) how = 'own'; }
     if (how === 'record') return { heard: '', pinyin: '', score: null, chars: (want || []).map(({ c, p }) => ({ c, p, ok: null, tone: null, sound: null })), url, how };
     const res = await own.judge(heard ? null : x, want);
     if (me.signal.aborted) throw oops('stopped');

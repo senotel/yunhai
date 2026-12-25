@@ -59,7 +59,7 @@ function one(mode, x, el, answer, scores) {
   if ($('.tpeek', el)) $('.tpeek', el).onclick = () => $('.tcard', el).classList.remove('veil');
   if (mode === 'shadow') play(false); else if (x.q) hear(plain(x.q), x.th);
   const mic = $('.tmic', el), state = $('.tstate', el), res = $('.tres', el), t = R.n;
-  let ctl = null, mine = '', marked = false;
+  let ctl = null, fin = null, mine = '', marked = false;
   const bye = () => { if (mine) URL.revokeObjectURL(mine); mine = ''; };
   addEventListener('yh:nav', function off() { removeEventListener('yh:nav', off); ctl?.abort(); bye(); });
   const mark = (ok, html) => { if (marked) { const d = $('.tdetail'); if (d) d.outerHTML = html; return; } marked = true; $('.tcard', el).classList.remove('veil'); $('.tmicw', el).classList.add('small'); answer(ok, html); };
@@ -69,12 +69,12 @@ function one(mode, x, el, answer, scores) {
   };
   if (!speech.ready().how) { $('.tmicw', el).hidden = true; judge('How close were you to the model?'); return; }
   mic.onclick = async () => {
-    if (ctl) { ctl.abort(); return; }
+    if (ctl) { if (mic.classList.contains('think')) return; fin.abort(); state.textContent = 'One moment'; mic.classList.add('think'); return; }
     if (x.q) $('.tcard', el).classList.remove('veil');   // an answer is said with its words in view
-    stop(); res.innerHTML = ''; ctl = new AbortController(); mic.classList.add('live'); mic.setAttribute('aria-label', 'Stop'); const lvl = mic.firstElementChild;
+    stop(); res.innerHTML = ''; ctl = new AbortController(); fin = new AbortController(); mic.classList.add('live'); mic.setAttribute('aria-label', 'Stop'); const lvl = mic.firstElementChild;
     try {
-      const r = await speech.listen({ text: x.s.t, pinyin: x.s.p, signal: ctl.signal,
-        onState: s => { state.textContent = s === 'asking' ? 'Allow the microphone' : s === 'listening' ? 'Listening. Tap to stop' : 'One moment'; mic.classList.toggle('think', s === 'thinking'); },
+      const r = await speech.listen({ text: x.s.t, pinyin: x.s.p, signal: ctl.signal, done: fin.signal,
+        onState: s => { state.textContent = s === 'asking' ? 'Allow the microphone' : s === 'listening' ? 'Say it, then tap to check' : 'One moment'; mic.classList.toggle('think', s === 'thinking'); },
         onLevel: l => { lvl.style.scale = 1 + Math.min(1, l) * .55; } });
       if (t !== R.n || !el.isConnected) return;
       bye(); mine = r.url || '';

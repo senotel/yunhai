@@ -790,12 +790,12 @@ const STEPS = {
     };
     foot.innerHTML = `<button class="btn ${mic ? 'soft' : 'main'} go">${mic ? 'I can’t speak now' : 'Show the answer'}</button>`; $('.go', foot).onclick = () => self();
     if (!mic) return;
-    let ctl = null, mine = '';
+    let ctl = null, fin = null, mine = '';
     b.onclick = async () => {
-      if (ctl) return ctl.abort();
-      stop(); ctl = new AbortController(); b.classList.add('on');
+      if (ctl) return fin.abort();   // tapped again: that was it, check it
+      stop(); ctl = new AbortController(); fin = new AbortController(); b.classList.add('on');
       try {
-        const r = await speech.listen({ text: s.t, pinyin: s.p, signal: ctl.signal, onState: x => { out.textContent = x === 'listening' ? 'Listening' : x === 'asking' ? 'Allow the microphone' : 'One moment'; } });
+        const r = await speech.listen({ text: s.t, pinyin: s.p, signal: ctl.signal, done: fin.signal, onState: x => { out.textContent = x === 'listening' ? 'Say it, then tap to check' : x === 'asking' ? 'Allow the microphone' : 'One moment'; } });
         if (!el.isConnected) return;
         if (mine) URL.revokeObjectURL(mine); mine = r.url || '';
         if (r.score == null) { b.classList.remove('on'); return self(); }   // recorded, with nothing to check it: the learner compares
