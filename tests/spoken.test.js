@@ -1,7 +1,7 @@
 // The pinyin above a sentence says what is heard: one spelling per word, 一 and 不 as spoken, light 过, the right reading of 脏, 教, 切…
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readFileSync, statSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { parseLex } from '../js/cloud-lex.js';
 import { segment } from '../js/cloud-analyze.js';
@@ -35,4 +35,11 @@ test('everything a learner can touch or answer in the first four themes says its
 test('a character read in two ways has a recording of each reading', () => {
   const two = new Set(JSON.parse(read('data/voice0.json')).two.map(r => r[0]));
   for (const k of ['长|zhǎng', '长|cháng', '还|huán', '还|hái', '得|děi', '得|dé', '教|jiào', '倒|dǎo', '倒|dào', '种|zhòng', '行|háng', '只|zhī', '重|chóng', '脏|zāng']) assert.ok(two.has(k), k);
+});
+
+test('no recording is empty, and every pack is as long as its index says', () => {
+  for (let n = 0; n < 17; n++) for (const [pack, rows] of Object.entries(JSON.parse(read(`data/voice${n}.json`)))) {
+    assert.deepEqual(rows.filter(r => r[1] < 500).map(r => r[0]), [], pack);
+    assert.equal(statSync(new URL(`../voice/${pack}.mp3`, import.meta.url)).size, rows.reduce((a, r) => a + r[1], 0), pack);
+  }
 });

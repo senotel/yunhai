@@ -229,7 +229,7 @@ function judge(ok, foot, body, { retry = true, override = false, title, voice: a
 function slideSheet(foot) {
   const res = $('.res', foot), grab = $('.grab', foot), low = $('.rh', res).offsetHeight + 8; let full = res.offsetHeight, open = true, moved = false;
   if (full - low < 24) { grab.disabled = true; return; }
-  let fits; const size = () => { const h = res.style.height; res.style.transition = 'none'; res.style.height = 'auto'; full = res.offsetHeight; fits = res.scrollHeight <= res.clientHeight + 1; res.style.height = h || full + 'px'; void res.offsetHeight; res.style.transition = ''; foot.classList.toggle('fits', fits); if (open) res.style.height = full + 'px'; };
+  let fits; const size = () => { const h = res.style.height; res.style.transition = 'none'; res.style.height = 'auto'; foot.classList.add('fits'); foot.classList.toggle('snug', false); if (res.scrollHeight - res.clientHeight < 40) foot.classList.add('snug'); fits = res.scrollHeight <= res.clientHeight + 1; foot.classList.toggle('fits', fits); full = res.offsetHeight; res.style.height = h || full + 'px'; void res.offsetHeight; res.style.transition = ''; if (open) res.style.height = full + 'px'; };
   size(); new ResizeObserver(() => { if (open && !moved) size(); }).observe($('.full', res)); // the literal translation opens inside it
   // The sheet keeps the speed it is let go with and springs to rest in that one motion; a touch at any moment takes hold of it again.
   let sp = null; const halt = () => { sp?.stop(); sp = null; };
@@ -646,6 +646,8 @@ const STEPS = {
     $('.go', foot).onclick = next;   // Skip costs nothing: no mark, no score
     import('./hanzi-writer.js').then(({ default: HW }) => {
       const box = $('#ink', el); if (!box) return;
+      // the whole square stands above the buttons, however short the screen
+      const sq = box.parentNode, room = foot.getBoundingClientRect().top - sq.getBoundingClientRect().top - 8; if (room < sq.offsetWidth) sq.style.width = Math.max(150, room) + 'px';
       const dark = getComputedStyle(document.body).color, px = box.clientWidth;
       const quiz = () => hw.quiz({ onComplete: d => {
         slips += d.totalMistakes;

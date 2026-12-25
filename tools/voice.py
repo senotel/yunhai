@@ -492,9 +492,9 @@ def published():
     """What the published course (the last commit) speaks, and its clips: (texts, {theme: {pack: [(text, bytes), ...]}}). Lessons that are
     live keep their sound while the shared data is being rewritten: pack never drops a clip the published data still speaks."""
     import tempfile
-    show = lambda f: subprocess.run(['git', '-C', R, 'show', 'HEAD:' + f], capture_output=True)
     global R
     here, texts, clips = R, set(), {}
+    show = lambda f: subprocess.run(['git', '-C', here, 'show', 'HEAD:' + f], capture_output=True, check=True)   # not R: it points at the copy below
     try:
         with tempfile.TemporaryDirectory() as d:
             subprocess.run(f'git -C "{R}" archive HEAD data | tar -x -C "{d}"', shell=True, check=True); R = d + '/'
@@ -503,7 +503,7 @@ def published():
                 for name, rows in json.load(open(f'{d}/data/voice{n}.json')).items():
                     raw, at = show(f'voice/{name}.mp3').stdout, 0
                     for r in rows:
-                        if r[0] in texts: clips.setdefault(n, {}).setdefault(name, []).append((r, raw[at:at + r[1]]))
+                        if r[0] in texts and len(raw[at:at + r[1]]) == r[1] > 0: clips.setdefault(n, {}).setdefault(name, []).append((r, raw[at:at + r[1]]))
                         at += r[1]
     except Exception as e: print('no published course to compare with:', e)
     finally: R = here
@@ -553,6 +553,8 @@ def pack(out, old=''):
     if os.path.exists(f := f'{out}/two.json'):                                       # characters with two readings: tools/voice_two.py
         two = [(k, mp3(out, g)) for k, g in sorted(json.load(open(f)).items())]
         write(f'{R}voice/two.mp3', b''.join(b for _, b in two)); index[0]['two'] = [[k, len(b), 1] for k, b in two]
+    empty = [(p, r[0]) for x in index.values() for p, rs in x.items() for r in rs if r[1] < 500]
+    if empty: raise SystemExit(f'{len(empty)} clips with nothing in them, nothing published: {empty[:9]}')
     for n in range(17): write(f'{R}data/voice{n}.json', json.dumps(index[n], ensure_ascii=False, separators=(',', ':')).encode())
     print(kept, 'clips kept for lines only the published course still speaks')
     big = max(os.path.getsize(f'{R}voice/{p}.mp3') for _, p in rows)
@@ -562,7 +564,7 @@ def pack(out, old=''):
 
 def lacking(upto='16'):
     """what the published index has no recording for, theme by theme, up to one"""
-    have = {r[0] for n in range(17) for v in json.load(open(f'{R}data/voice{n}.json')).values() for r in v}; none = [t for t, (o, _) in plan().items() if o[0] <= int(upto) and t not in have]
+    have = {r[0] for n in range(17) for v in json.load(open(f'{R}data/voice{n}.json')).values() for r in v if r[1] > 500}; none = [t for t, (o, _) in plan().items() if o[0] <= int(upto) and t not in have]
     print(len(none), 'lines without a voice', none[:5])
 
 if __name__ == '__main__': {'lacking': lacking, 'make': make, 'check': check, 'pack': pack, 'human': human, 'slower': slower}[sys.argv[1]](*sys.argv[2:])
