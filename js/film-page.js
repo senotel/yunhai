@@ -4,7 +4,7 @@ import { $, $$, D, main, esc, say, toast, openSheet, closeSheet } from './core.j
 import { icon } from './icons.js';
 import { go } from './back.js';
 import { top } from './ui.js';
-import { stop } from './audio.js';
+import { stop, read1 } from './audio.js';
 import { state } from './store.js';
 import { K, isKnown } from './activity.js';
 import { loadLex } from './cloud-lex.js';
@@ -54,7 +54,7 @@ function result() {
     ${sizes.length > 1 ? `<h3>How many to learn</h3><div class="seg fsize" role="group" aria-label="How many words" style="--n:${sizes.length};--i:${sizes.indexOf(n)}">${sizes.map(x => `<button data-v="${x}" aria-pressed="${x === n}">${x}</button>`).join('')}</div>` : ''}
     <h3>Words</h3><ul class="zlist card fwords"></ul></div><footer class="zfoot"><button class="btn main wide dnext">Create course</button></footer>`;
   const ul = $('.fwords'); let shown = PAGE;
-  const row = w => `<li class="dword${off.has(w.w) ? ' out' : ''}"><button data-w="${esc(w.w)}" aria-pressed="${!off.has(w.w)}"><b lang="zh-CN">${esc(w.w)}</b><span><small>${esc(w.p)}${w.n > 1 ? ` · ${w.n} times` : ''}</small>${esc(w.g.split(';')[0])}</span><i class="dot"></i></button>${say(w.w)}</li>`;
+  const row = w => `<li class="dword${off.has(w.w) ? ' out' : ''}"><button data-w="${esc(w.w)}" aria-pressed="${!off.has(w.w)}"><b lang="zh-CN">${esc(w.w)}</b><span><small>${esc(w.p)}${w.n > 1 ? ` · ${w.n} times` : ''}</small>${esc(w.g.split(';')[0])}</span><i class="dot"></i></button>${say(read1(w.w, w.p))}</li>`;
   const sum = () => { const ws = chosen(); $('.fg').innerHTML = gauge(...cover(st, ws)); $('.dnext').disabled = ws.length < 3; };
   const list = () => { ul.innerHTML = st.words.slice(0, Math.min(n, shown)).map(row).join('') + (n > shown ? `<li><button class="btn wide fmore">Show all ${n}</button></li>` : ''); };
   list(); sum();

@@ -5,6 +5,7 @@
 import { state, save, today } from './store.js';
 import { A, K, dayTotal, isKnown } from './activity.js';
 import { dayNum, numKey } from './streak.js';
+import { read1 } from './audio.js';
 import { icon } from './icons.js';
 import { chime } from './sfx.js';
 import { top } from './ui.js';
@@ -180,7 +181,7 @@ function open(e, g) {
 function newWords(e) {
   const g = e.plan.day?.goals.find(x => x.id === 'new'); if (!g) return dayPage(e);
   const all = g.ks.map(k => D.byKey[k]).filter(Boolean), left = g.ks.filter(k => !state.cards[k] && D.byKey[k]), go = (left.length ? left : g.ks.filter(k => D.byKey[k])).slice(0, 20), ws = go.map(k => D.byKey[k]);   // twenty at a time
-  main.innerHTML = `<div class="page subp planpg pnew">${top(all.length > 20 ? `${all.length - left.length} of ${all.length}` : label(g)[0], { back: '#plan.' + e.id })}<ul class="plist">${ws.map(w => `<li${state.cards[w.k] ? ' class="ok"' : ''}><span><b lang="zh-CN">${esc(w.w)}</b><small>${esc(w.p)}</small><em>${esc(w.g)}</em></span>${say(w.w)}</li>`).join('')}</ul>
+  main.innerHTML = `<div class="page subp planpg pnew">${top(all.length > 20 ? `${all.length - left.length} of ${all.length}` : label(g)[0], { back: '#plan.' + e.id })}<ul class="plist">${ws.map(w => `<li${state.cards[w.k] ? ' class="ok"' : ''}><span><b lang="zh-CN">${esc(w.w)}</b><small>${esc(w.p)}</small><em>${esc(w.g)}</em></span>${say(read1(w.w, w.p))}</li>`).join('')}</ul>
     <footer class="pf glass one"><button class="btn main begin">Practice ${go.length}</button></footer></div>`;
   $('.begin').onclick = () => startDeck(go);
 }

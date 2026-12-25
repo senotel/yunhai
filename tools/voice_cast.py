@@ -2,6 +2,7 @@
 
   python3 tools/voice_cast.py CLIPS AUDITION clone|custom UNIT...      e.g. t1u1 t1u2. Safe to stop and restart.
   LINES=file python3 tools/voice_cast.py ... UNIT...                   only the sentences in the file, one a line
+  VOICE=d10 LINES=file ...                                             said by this voice, whatever the plan says (stand-in lines that came out wrong)
 
 AUDITION holds m/ (the models), ref/dNN.wav (each designed voice saying text.json's reftext) and text.json. A voice is always made from
 that one reference, so it stays the same person. Every take is listened to; one with a missing, added or wrong syllable is said again.
@@ -28,13 +29,13 @@ plan, jobs = voice.plan(), []
 only = set(open(os.environ['LINES']).read().split('\n')) if 'LINES' in os.environ else None          # a file of sentences: just these
 for _, u, k, t, _ in voice.lines():
     if k in (0, 't') or u.split('_')[0] not in units or not voice.HAN.search(t) or t not in plan or only and t not in only: continue
-    v = plan[t][1]; f = 'q_' + voice.name(t)[:-3] + 'flac'
+    v = os.environ.get('VOICE') or plan[t][1]; f = 'q_' + voice.name(t)[:-3] + 'flac'
     if v in voice.PACE or (v[0] == 'd') != (kind == 'clone'): continue
     if os.path.exists(f'{out}/{f}') and had.get(f, [0, 0, v])[2] == v: continue
     jobs.append((units.index(u), v, t, f))
 jobs = list(dict.fromkeys(jobs)); print(len(jobs), 'lines to record', flush=True)
 # characters with two readings, where the voices take the usual one: they are given another character that only has the sound that is meant (看孩子 is kān)
-SAME, READ = {('看', 'kān'): '刊', ('当', 'dàng'): '荡', ('居', 'jū'): '拘'}, voice.readings()
+SAME, READ = {('看', 'kān'): '刊', ('当', 'dàng'): '荡', ('居', 'jū'): '拘', ('炸', 'zhá'): '闸', ('空', 'kòng'): '控', ('干', 'gān'): '甘', ('尽', 'jǐn'): '紧', ('糟', 'zāo'): '遭', ('吨', 'dūn'): '蹲'}, voice.readings()
 def said(t):
     han = ''.join(voice.HAN.findall(t)); p = READ.get(han); x = voice.spoken(t)
     if not p or len(p) != len(han) or ''.join(voice.HAN.findall(x)) != han: return x

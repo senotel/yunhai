@@ -1,6 +1,6 @@
 // Cloud's Explorer: for a word, the words beside it. How near-synonyms differ in use (hand-written, with an example each),
 // words close in meaning, opposites, and words built with the same character. What is not recorded is not shown.
-import { stop } from './audio.js';
+import { stop, read1 } from './audio.js';
 import { icon } from './icons.js';
 import { top } from './ui.js';
 import { $, main, esc, say, hidePop } from './core.js';
@@ -60,7 +60,7 @@ function word(w) {
         <p class="xu">${esc(x.u)}</p><div class="dsent"><div>${zline(x.x.t, x.x.p, { cls: 'm', mark: x.x.i >= 0 ? [x.x.i] : [] })}<p class="en">${esc(x.x.e)}</p></div>${say(x.x.t.join(''), 'Listen')}</div></article>`).join('')}</section>`;
     const nothing = !r.groups.length && !r.syn.length && !r.ant.length;
     const mates = [...new Map(r.groups.flatMap(g => g.w).filter(x => x.w !== r.w).map(x => [x.w, { w: x.w, p: x.p, g: x.g, lv: d.lex?.get(x.w)?.lv || 0 }])).values()], same = [...mates, ...r.syn];
-    res.innerHTML = `<div class="cin"><header class="dhead xhead"><p class="py">${esc(r.p)}</p><h1 lang="zh-CN">${esc(r.w)}</h1><p class="xmean">${esc(r.g)}</p><div class="dmeta">${lv(r.lv)}${say(r.w, 'Listen')}</div></header>
+    res.innerHTML = `<div class="cin"><header class="dhead xhead"><p class="py">${esc(r.p)}</p><h1 lang="zh-CN">${esc(r.w)}</h1><p class="xmean">${esc(r.g)}</p><div class="dmeta">${lv(r.lv)}${say(read1(r.w, r.p), 'Listen')}</div></header>
       ${sec('The same idea', same.length && r.groups.length ? 'How they differ is set out below.' : r.syn.length ? 'Close, and each with its own use. Open one to see what is recorded for it.' : '', same)}
       ${sec('The opposite', '', r.ant)}
       ${sec('Built with the same character', '', r.family)}
