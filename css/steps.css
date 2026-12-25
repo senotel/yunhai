@@ -164,7 +164,7 @@ html,body{overscroll-behavior:none}
 .tile.aim .face b,.tile.aim>b{background:var(--mk);border-radius:.22em;box-shadow:0 0 0 .1em var(--mk)}
 
 /* ---------- the Writing stop: one character through its stages ---------- */
-.cparts{display:flex;gap:10px;justify-content:center;align-items:baseline;flex-wrap:wrap;margin:2px 0 8px;font-size:15px;color:var(--muted)}.cparts b{font-family:var(--zh);font-size:20px;font-weight:400;color:var(--ink);margin-right:2px}.cparts i{font-style:normal;color:var(--faint)}
+.cparts{display:flex;gap:10px;justify-content:center;align-items:baseline;flex-wrap:wrap;margin:2px 0 8px;font-size:15px;color:var(--muted)}.cparts b{font-family:var(--zh);font-size:20px;font-weight:400;color:var(--ink);margin-right:2px}.cparts i{font-style:normal;color:var(--muted)}
 .hidc{display:inline-block;width:.86em;height:.86em;margin:0 .04em;vertical-align:-.08em;border-radius:.16em;background:color-mix(in srgb,var(--ink) 12%,transparent)}
 .wsent{margin:0 0 10px}.wsent .en{margin:4px 0 0}
 .ws .wsent{font-size:.82em;margin-bottom:4px}.ws .wsent .tok b{font-size:.82em}.ws .wordhead{margin:0}.ws .wordhead h2{font-size:26px}.ws>.gl{display:none}.ws .wn{margin:0 0 4px}.ws .pad{width:min(250px,66vw,30vh)}

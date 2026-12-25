@@ -1,7 +1,7 @@
 // Flash cards: one card on a deck. Turn it, then throw it left (forgot) or right (remember); a forgotten card goes back in.
 import { state, save, setOption, countReview, logReview, today } from './store.js';
 import { review, recall, waitLabel, stage } from './srs.js';
-import { speak, stop, warm } from './audio.js';
+import { speak, stop, warm, read1 } from './audio.js';
 import { chime } from './sfx.js';
 import { icon } from './icons.js';
 import { laboured, paceOf } from './forget.js';
@@ -70,7 +70,7 @@ function quit() {
 const FRONT = {
   read: () => ({ ask: 'What does this word mean?', talk: true }),
   recall: w => ({ ask: 'How do you say this in Chinese?', q: `<h2 class="eng">${esc(w.g)}</h2><p class="fpos">${esc(pos(w.pos))}</p>` }),
-  ear: w => ({ ask: 'What word do you hear?', q: say(w.w, 'Play audio', 'ear'), talk: true }),
+  ear: w => ({ ask: 'What word do you hear?', q: say(read1(w.w, w.p), 'Play audio', 'ear'), talk: true }),
   type: w => ({ ask: '', q: `<p class="tyk">Type it in Chinese</p><h2 class="eng">${esc(w.g)}</h2><p class="fpos">${esc(pos(w.pos))}</p><div class="tyb" lang="zh-CN" aria-live="polite"></div>`, keys: keysFor(w) })
 };
 function card(first) {
@@ -82,14 +82,14 @@ function card(first) {
   const w = D.byKey[deck.q[deck.i]], mode = modeFor(w), f = FRONT[mode](w), han = HAN.test(w.w), len = [...w.w].length; if (!w.own) warm('w' + w.th, w.u);
   $('.count').textContent = `${deck.i + 1}/${n}`;
   const el = document.createElement('article'); el.className = 'fc ' + (first ? 'deal' : 'rise'); el.dataset.mode = mode; el.setAttribute('aria-label', `Card ${deck.i + 1} of ${n}`);
-  el.innerHTML = `<div class="scroll"><div class="fhero">${f.q ? `<div class="q">${f.q}</div>` : ''}<div class="a"><p class="fpin">${esc(w.p)}</p><h2 class="fz ${han && len <= 6 ? 'n' + len : len > 14 ? 'own long' : 'own'}" lang="zh-CN">${esc(w.w)}</h2><div class="acts3">${say(w.w)}${starBtn(w.k)}</div></div></div></div>
+  el.innerHTML = `<div class="scroll"><div class="fhero">${f.q ? `<div class="q">${f.q}</div>` : ''}<div class="a"><p class="fpin">${esc(w.p)}</p><h2 class="fz ${han && len <= 6 ? 'n' + len : len > 14 ? 'own long' : 'own'}" lang="zh-CN">${esc(w.w)}</h2><div class="acts3">${say(read1(w.w, w.p))}${starBtn(w.k)}</div></div></div></div>
     <p class="fq">${f.ask}</p><i class="stamp yes">${icon('check')}Remember</i><i class="stamp no">${icon('x')}Forgot</i>`;
   el.w = w; el.t0 = awake(); el.more = w.own ? Promise.resolve({ s: {}, c: {} }) : loadMore(w.th).catch(() => ({ s: {}, c: {} }));
   el.addEventListener('animationend', e => { if (e.target === el) el.classList.remove('deal', 'rise'); });
   el.addEventListener('click', e => { if (!el.classList.contains('open') && !e.target.closest('button')) turn(); });
   if (f.keys) typing(el, f.keys);
   swipe(el); $('.table').append(el);
-  if (f.talk && han && (!state.opt.quiet || mode === 'ear')) el.more.then(() => { if (deck && el.isConnected && !el.matches('.gone,.open')) speak(w.w); });
+  if (f.talk && han && (!state.opt.quiet || mode === 'ear')) el.more.then(() => { if (deck && el.isConnected && !el.matches('.gone,.open')) speak(read1(w.w, w.p)); });
 }
 // Typing the word on a small keypad: a used key gives its character back when tapped again
 function typing(el, keys) {
@@ -120,7 +120,7 @@ async function turn() {
     ${chars.length ? `<h3>Characters</h3><div class="trees">${chars.join('')}</div>` : ''}</div>`);
   const hi = $('.hint input', el); if (hi) { hi.onchange = () => { state.hints[w.k] = { h: hi.value.trim(), t: Date.now() }; save(); }; hi.onkeydown = e => { if (e.key === 'Enter') hi.blur(); }; }
   el.classList.remove('deal', 'rise'); el.classList.add('open'); $('.deck').classList.add('open'); $('.deck').classList.toggle('judged', !!el.fixed);
-  if (el.dataset.mode !== 'read' && /\p{Script=Han}/u.test(w.w)) speak(w.w);
+  if (el.dataset.mode !== 'read' && /\p{Script=Han}/u.test(w.w)) speak(read1(w.w, w.p));
 }
 function grade(g, x = 0, v = 0) {
   const el = $('.fc.open:not(.gone)'); if (!deck || !el) return; const w = el.w;

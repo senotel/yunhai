@@ -5,7 +5,7 @@ import { $, $$, D, main, esc, thumb, photo, loadTheme, say, openSheet, closeShee
 import { icon } from './icons.js';
 import { go } from './back.js';
 import { top, ask, snack } from './ui.js';
-import { stop } from './audio.js';
+import { stop, read1 } from './audio.js';
 import { chime, sfx } from './sfx.js';
 import { glass } from './glass.js';
 import { openWord } from './pages.js';
@@ -21,7 +21,7 @@ const heart = it => `<button class="dheart" data-like="${it.id}" aria-pressed="$
 const card = it => `<li class="zcard"><a href="#discover.item.${it.id}">${thumb(cover(it))}<span><b>${esc(it.name)}</b><small>${size(it)}</small>${it.by && it.by !== 'Yunhai' && !it.film ? `<em>${esc(it.by)}</em>` : ''}</span></a>${heart(it)}</li>`;
 const list = its => `<ul class="zlist card">${its.map(card).join('')}</ul>`;
 const unitRow = (u, ws = []) => `<li class="zcard"><a href="#learn.${u.id}" data-unit="${u.id}">${thumb(u.pic)}<span><b>${esc(u.en)}</b><small>Chapter ${u.i + 1}${ws.length ? ` · <i lang="zh-CN">${ws.map(w => esc(w.w)).join(' ')}</i>` : ''}</small></span>${icon('right')}</a></li>`;
-const wordRow = w => `<li class="dword"><button data-word="${esc(w.k)}"><b lang="zh-CN">${esc(w.w)}</b><span><small>${esc(w.p)}</small>${esc(w.g)}</span></button>${say(w.w)}</li>`;
+const wordRow = w => `<li class="dword"><button data-word="${esc(w.k)}"><b lang="zh-CN">${esc(w.w)}</b><span><small>${esc(w.p)}</small>${esc(w.g)}</span></button>${say(read1(w.w, w.p))}</li>`;
 main.addEventListener('click', e => {
   const h = e.target.closest('[data-like]'); if (!h) return; const it = find(h.dataset.like); if (!it) return;
   e.preventDefault(); const on = like(it); $$(`[data-like="${it.id}"]`).forEach(b => b.setAttribute('aria-pressed', on)); chime('tap');

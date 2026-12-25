@@ -1,7 +1,7 @@
 // Pieces every Cloud page shares: Chinese set with pinyin, the bubble for a tapped word, the level mark, stars and "known"
 // for any word, and the mode dial (press, hold and slide along the glass).
 import { state, save } from './store.js';
-import { speak } from './audio.js';
+import { speak, read1 } from './audio.js';
 import { icon } from './icons.js';
 import { sfx } from './sfx.js';
 import { $, $$, D, esc, token, glue, say, hidePop, toast, senseOf } from './core.js';
@@ -41,9 +41,9 @@ document.addEventListener('click', e => {
 const pop = $('#pop');
 export function wordPop(el) {
   const t = el.dataset.t, x = lookup(t, el.dataset.p), host = el.closest('dialog') || document.body;
-  $$('.tok.sel').forEach(n => n.classList.remove('sel')); el.classList.add('sel'); speak(t);
+  $$('.tok.sel').forEach(n => n.classList.remove('sel')); el.classList.add('sel'); speak(read1(t, x.p));
   if (pop.parentNode !== host) host.append(pop);
-  pop.innerHTML = `<div class="ph"><span class="pw"><small>${esc(x.p)}</small><b lang="zh-CN">${esc(t)}</b></span>${say(t)}${starFor(t)}</div><p>${esc(x.g || 'Meaning on its way')}</p><a class="cpopgo" href="#cloud.dictionary.${encodeURIComponent(t)}">${lv(x.lv)}<span>Open in Dictionary</span>${icon('right')}</a>`;
+  pop.innerHTML = `<div class="ph"><span class="pw"><small>${esc(x.p)}</small><b lang="zh-CN">${esc(t)}</b></span>${say(read1(t, x.p))}${starFor(t)}</div><p>${esc(x.g || 'Meaning on its way')}</p><a class="cpopgo" href="#cloud.dictionary.${encodeURIComponent(t)}">${lv(x.lv)}<span>Open in Dictionary</span>${icon('right')}</a>`;
   pop.hidden = false; pop.style.left = pop.style.top = '0'; pop.style.animation = 'none';
   const o = pop.getBoundingClientRect(), r = el.getBoundingClientRect(), mid = r.left + r.width / 2;
   const box = host.matches('dialog') ? host.getBoundingClientRect() : { left: 0, right: document.documentElement.clientWidth, top: 0, bottom: innerHeight };

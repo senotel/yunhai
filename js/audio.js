@@ -82,10 +82,13 @@ export async function speak(text, slow = false) {
   if (!text.includes('\n')) return one(text, slow);
   for (const t of text.split('\n')) { const p = one(t, slow), mine = turn; await p; if (mine !== turn) return; }
 }
+// A character that is read in two ways carries its reading (长|zhǎng) and plays the clip of that reading, where it has one of its own.
+export const read1 = (t, p) => p && [...t].length === 1 && !/\s/.test(p) ? `${t}|${p.toLowerCase()}` : t;
 async function one(text, slow) {
   text = text.replace(/\s/g, ''); stop();
   const mine = turn, ended = new Promise(r => { settle = r; }); let rate = +state.opt.speed || 1;
   try {
+    if (text.includes('|')) { await loadVoice(0); if (mine !== turn) return; if (!clips[text]) text = text.split('|')[0]; }
     if (!clips[text]) { await everyVoice(); if (mine !== turn) return; }      // a word of another chapter: in a review, a set of cards, the dictionary
     const real = slow && clips['~' + text];   // spoken slowly by the same voice, not stretched
     if (slow && !real && !clips[text]?.[3]) rate *= .75;
@@ -97,7 +100,7 @@ async function one(text, slow) {
       await player.play(); return ended;
     }
   } catch (e) { if (mine !== turn || e?.name === 'NotAllowedError') return; }
-  told(text, voice || claudeVoice ? 'device' : 'none');
+  text = text.split('|')[0]; told(text, voice || claudeVoice ? 'device' : 'none');
   if (voice) {
     const u = new SpeechSynthesisUtterance(text);
     u.voice = voice; u.lang = voice.lang; u.rate = rate * 0.95; u.onend = u.onerror = () => { if (mine === turn) settle?.(); };
@@ -107,7 +110,7 @@ async function one(text, slow) {
 }
 
 // What is being said and by whom, for the tests: 'clip' a recording, 'device' the phone's own voice, 'none' nothing could say it
-const told = (text, by) => dispatchEvent(new CustomEvent('yh:say', { detail: { text, by } }));
+const told = (text, by) => dispatchEvent(new CustomEvent('yh:say', { detail: { text: text.split('|')[0], read: text.split('|')[1], by } }));
 const Rec = self.SpeechRecognition || self.webkitSpeechRecognition;
 export const canListen = () => !!Rec;
 export function listen() {

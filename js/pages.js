@@ -2,7 +2,7 @@
 import { ahead } from './calendar.js';
 import { planCard } from './plan-page.js';
 import { state, today } from './store.js';
-import { loadVoice } from './audio.js';
+import { loadVoice, read1 } from './audio.js';
 import { waitLabel } from './srs.js';
 import { icon } from './icons.js';
 import { streaks } from './streak.js';
@@ -123,7 +123,7 @@ export function openWord(k, dir = '', list, pick) {
   const when = !c ? 'Not met yet' : c.due <= Date.now() ? 'Due for review' : 'Next review in ' + waitLabel(c.due - Date.now());
   const side = (d, o) => `<button class="${d < 0 ? 'prev' : 'next'}" ${o ? `data-k="${esc(o.k)}"` : 'disabled'} aria-label="${d < 0 ? 'Previous' : 'Next'} word${o ? ', ' + esc(o.w) : ''}">${d < 0 ? icon('left') : ''}<span lang="zh-CN">${esc(o?.w || '')}</span>${d > 0 ? icon('right') : ''}</button>`;
   const sh = openSheet(`<article class="word ${dir}" data-k="${esc(k)}">
-    <header class="whead"><p class="pin">${esc(w.p)}</p><h2 lang="zh-CN">${esc(w.w)}</h2><div class="says">${say(w.w)}${slow(w.w)}${starBtn(w.k)}</div></header>
+    <header class="whead"><p class="pin">${esc(w.p)}</p><h2 lang="zh-CN">${esc(w.w)}</h2><div class="says">${say(read1(w.w, w.p))}${slow(read1(w.w, w.p))}${starBtn(w.k)}</div></header>
     <p class="gl">${esc(w.g)}</p><p class="fine">${[pos(w.pos), when].filter(Boolean).map(esc).join(' · ')}</p>${addToSetBtn(k)}
     <h3>In a sentence</h3><div class="wsents">${sentence(w.s, { slow: true })}</div><div class="wlib"></div><div class="wchars"></div>
     <p class="fine from">Chapter ${u.i + 1} · ${esc(u.en)}</p></article>

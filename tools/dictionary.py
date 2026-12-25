@@ -5,6 +5,7 @@
 Our own sentences live in content/dict-own.json, our own corrections to meanings in content/dict-senses.json; both are read by build.
 The output is the same every time for the same sources."""
 import json, re, sys, os, csv, gzip, collections, functools, unicodedata, shutil
+import spoken
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 import readings as RD
@@ -491,7 +492,7 @@ def sentences(I, D):
     en = collections.defaultdict(list); src = {}
     for i, z, e in json.load(open(D + '/tatoeba/pairs.json', encoding='utf-8')):
         z = ptext(I['t2s'](z.strip())) if len(z) < 40 else ''
-        if not 5 <= len(z) <= 26 or z[-1] not in ENDS or sum(z.count(c) for c in ENDS) > 1 or not all(CJK.match(c) or c in '，。！？、' for c in z) or BAD_ZH.search(z) or OTHER.search(z) or BAD_EN.search(e) or len(e) > 130: continue
+        if not 5 <= len(z) <= 26 or z[-1] not in ENDS or sum(z.count(c) for c in ENDS) > 1 or not all(CJK.match(c) or c in '，。！？、' for c in z) or BAD_ZH.search(z) or OTHER.search(z) or spoken.DROP.search(z) or BAD_EN.search(e) or len(e) > 130: continue
         if e not in en[z]: en[z].append(e)
     for z in sorted(en):
         if z in texts: continue
@@ -572,7 +573,7 @@ def match(I):
                 c = cand.get(id(q), [])
                 for zh, ro, en in q['x']:
                     z = I['ptext'](zh)
-                    if not 5 <= len(z) <= 26 or z[-1] not in ENDS or not all(CJK.match(a) or a in '，。！？、' for a in z) or BAD_ZH.search(z) or OTHER.search(z) or BAD_EN.search(en) or w + ' ' + z in I['bad']: continue
+                    if not 5 <= len(z) <= 26 or z[-1] not in ENDS or not all(CJK.match(a) or a in '，。！？、' for a in z) or BAD_ZH.search(z) or OTHER.search(z) or spoken.DROP.search(z) or BAD_EN.search(en) or w + ' ' + z in I['bad']: continue
                     en = re.sub(r'\s*(?:\((?!s\))[^()]*\)|\[[^\]]*\])', '', en).strip()   # an editor's remark, not part of the translation
                     if not en or re.search(r'\w[.!?]? ?/ ?\w', en): continue
                     if en[-1:].isalpha(): en += '.'

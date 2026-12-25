@@ -1,6 +1,6 @@
 import { hook, open as openQ } from './hooks.js';
 import { state, save, countReview, setOption, stopDone } from './store.js';
-import { speak, stop, warm } from './audio.js';
+import { speak, stop, warm, read1 } from './audio.js';
 import * as speech from './speech.js';
 import { chime, sfx, sfxReset } from './sfx.js';
 import { recall } from './srs.js';
@@ -144,7 +144,7 @@ function cantListen() {
 }
 // a word of a film course: when it is said, and the line itself unless it is already the sentence above
 const fromFilm = (w, s) => { const l = run.made?.lines?.[w.k]?.[0]; return !l ? '' : `<div class="fline">${icon('film')}<b class="num">${esc(moment(run.made.film, l.ep, l.at) || run.made.name)}</b>${l === s ? '' : `<div>${line(l)}</div>${say(plain(l))}`}</div>`; };
-const recapRow = w => `<li><span class="wz">${token(w.w, w.p)}</span><span>${esc(w.g)}</span>${say(w.w)}</li>`;
+const recapRow = w => `<li><span class="wz">${token(w.w, w.p)}</span><span>${esc(w.g)}</span>${say(read1(w.w, w.p))}</li>`;
 // one example in a list of examples: an optional mark, the sentence, its audio
 const xrow = (s, mark = '') => `<li>${mark}<div>${line(s)}<p class="en">${esc(s.e)}</p></div>${say(plain(s))}</li>`;
 
@@ -296,6 +296,7 @@ main.addEventListener('click', e => { if (!run) return; if (e.target.closest('.h
 /* ---------- parts shared by the exercises ---------- */
 const pyOf = {};
 const wordFace = t => token(t, pyOf[t] || D.byWord[t]?.p || '', 'face');
+const aloud = t => read1(t, pyOf[t] || D.byWord[t]?.p);
 const learnPinyin = s => s.t.forEach((t, i) => { if (s.p[i]) pyOf[t] = s.p[i]; });
 const ask = t => `<h1 class="ask">${t}</h1>`;
 // The sound as the centre of the screen: a disc flanked by a waveform that moves only while it plays
@@ -323,7 +324,7 @@ function choices(el, foot, opts, answer, cb, show = esc, cls = '') {
     at = +b.dataset.i; go.disabled = false; $$('[data-i]', box).forEach((x, i) => x.setAttribute('aria-checked', i === at));
     if (quick) return go.onclick();
     // Chinese says itself when it is touched, here as everywhere; English makes the sound of a press
-    const zh = b.dataset.voice || $$('.tok b,.pu', b).map(x => x.textContent).join('') || $('.ozh', b)?.textContent; if (zh) speak(zh); else chime('tap');
+    const zh = b.dataset.voice || $$('.tok b,.pu', b).map(x => x.textContent).join('') || $('.ozh', b)?.textContent; if (zh) speak(aloud(zh)); else chime('tap');
   };
   go.onclick = () => {
     go.onclick = null; const ok = opts[at] === answer; run.pick = ok ? null : opts[at];
@@ -369,7 +370,7 @@ function board(st, host, tiles, { onChange, onRest = () => {}, limit = 99, grow 
   host.onclick = tiles.onclick = e => {
     const b = e.target.closest('.tile'); if (!b || locked || drag) return;
     const i = +b.dataset.i;
-    if (picked.includes(i)) { sfx('drop'); fly(() => back(i), i); } else if (picked.length < limit) { speak(st.tiles[i]); fly(() => put(i), i); }
+    if (picked.includes(i)) { sfx('drop'); fly(() => back(i), i); } else if (picked.length < limit) { speak(aloud(st.tiles[i])); fly(() => put(i), i); }
   };
   // Hold a tile anywhere, in the bank or in the answer, and move it: over the answer the others make room for it where it is, let go
   // anywhere else it goes home. The finger holds the point it took; the resting place is measured without the lift.
@@ -382,7 +383,7 @@ function board(st, host, tiles, { onChange, onRest = () => {}, limit = 99, grow 
     if (!drag.on) {
       if (Math.hypot(e.clientX - drag.x, e.clientY - drag.y) < 8) return;
       const r = b.getBoundingClientRect(); drag.on = true; drag.ox = drag.x - r.left; drag.oy = drag.y - r.top; b.classList.add('held'); try { e.currentTarget.setPointerCapture(e.pointerId); } catch { /* fine */ }
-      if (!picked.includes(i)) speak(st.tiles[i]);
+      if (!picked.includes(i)) speak(aloud(st.tiles[i]));
     }
     const h = host.getBoundingClientRect(), x = e.clientX - h.left, y = e.clientY - h.top, mine = picked.includes(i), over = y > -40 && y < h.height + (mine ? 36 : 12);
     if (!over && mine) fly(() => back(i));
@@ -449,13 +450,13 @@ const STEPS = {
     // the picture's own sentence only when the word is the one thing new in it
     const plainly = p && p.s.t.every(x => { const v = D.byWord[x]; return x === w.w || (v ? D.words.indexOf(v) < at || OLD.has(x) || x.length < 2 : !HARD.has(x)); });
     const s = run.said?.[w.k] || (plainly ? { ...p.s, i: p.s.t.indexOf(w.w) } : w.s);
-    el.innerHTML = `${ask(st.back ? 'Look again' : 'New word')}<div class="meet"><p class="pin" data-peek>${esc(w.p)}</p><h2 lang="zh-CN" style="--c:${Math.max(2, [...w.w].length)}"><button data-say="${esc(w.w)}">${esc(w.w)}</button></h2><div class="says">${say(w.w, 'Play audio', 'bigsay')}${slow(w.w)}${starBtn(w.k)}</div>
+    el.innerHTML = `${ask(st.back ? 'Look again' : 'New word')}<div class="meet"><p class="pin" data-peek>${esc(w.p)}</p><h2 lang="zh-CN" style="--c:${Math.max(2, [...w.w].length)}"><button data-say="${esc(read1(w.w, w.p))}">${esc(w.w)}</button></h2><div class="says">${say(read1(w.w, w.p), 'Play audio', 'bigsay')}${slow(read1(w.w, w.p))}${starBtn(w.k)}</div>
       <p class="gl">${esc(w.g)}</p><p class="pos">${esc(pos(w.pos))}</p></div>
       <div class="eg">${p ? `<div class="hero-pic">${photo(p.pic, p.hint, 'two')}</div>` : ''}<div class="egl"><div>${line(s)}<p class="en">${esc(s.e)}</p>${literalBtn(s)}</div>${say(plain(s))}</div>${fromFilm(w, s)}</div>`;
-    cont(foot); speak(w.w);
+    cont(foot); speak(read1(w.w, w.p));
   },
   meaning(st, w, el, foot) {
-    el.innerHTML = `${ask('Select the correct meaning')}<div class="stim mid"><div class="hero" lang="zh-CN">${wordFace(w.w)}</div>${say(w.w, 'Play audio', 'snd')}</div>`;
+    el.innerHTML = `${ask('Select the correct meaning')}<div class="stim mid"><div class="hero" lang="zh-CN">${wordFace(w.w)}</div>${say(read1(w.w, w.p), 'Play audio', 'snd')}</div>`;
     choices(el, foot, st.opts, w.g, (ok, pick) => { const v = D.words.find(x => x.g === pick && x.w !== w.w); judge(ok, foot, gloss(w) + full([{ s: w.s }]), { voice: w.w, mine: { lab: 'You chose', html: v ? `<div class="gw"><span class="zh" lang="zh-CN">${token(v.w, v.p)}</span><p>${esc(pick)}</p></div>` : textMine(pick) }, rest: others(st.opts, pick, w.g, g => { const o = D.words.find(x => x.g === g); return o ? `<div class="gw"><span class="zh" lang="zh-CN">${token(o.w, o.p)}</span><p>${esc(g)}</p></div>` : textMine(g); }) }); }); voice(el, w.w);
   },
   listen(st, w, el, foot) {
@@ -508,12 +509,12 @@ const STEPS = {
       const ks = [...new Set(all.flatMap(s => s.ks))];
       if (!st.again) { run.asked++; if (slips < 2) run.right++; ks.forEach(k => mark(run.tally, k, !slipped.has(k), false, 'pairs')); noteAnswer(all.some(s => s.mode !== 'wm') && !quiet() ? 'listening' : 'reading', slips < 2, run.node?.type); } bar(true);
       setTimeout(() => { if (!el.isConnected) return; done.remove();
-        $('.ask', el).textContent = 'Look them over'; grid.outerHTML = `<ul class="joined">${ks.map((k, i) => `<li style="--d:${i * 60}ms"${slipped.has(k) ? ' class="slip"' : ''}>${say(W(k).w)}<span>${token(W(k).w, W(k).p)}</span><span>${esc(W(k).g)}${slipped.has(k) ? `<em>${icon('no')}Mixed up once</em>` : ''}</span></li>`).join('')}</ul>`;
+        $('.ask', el).textContent = 'Look them over'; grid.outerHTML = `<ul class="joined">${ks.map((k, i) => `<li style="--d:${i * 60}ms"${slipped.has(k) ? ' class="slip"' : ''}>${say(read1(W(k).w, W(k).p))}<span>${token(W(k).w, W(k).p)}</span><span>${esc(W(k).g)}${slipped.has(k) ? `<em>${icon('no')}Mixed up once</em>` : ''}</span></li>`).join('')}</ul>`;
         $('.go', foot).disabled = false; $('.go', foot).onclick = next; }, calm() ? 50 : 760);
     };
     grid.onclick = e => {
       const b = e.target.closest('button'); if (!b || b.disabled) return;
-      if (b.dataset.s === 'l' || mode === 'sw') speak(W(b.dataset.k).w); else chime('tap');
+      if (b.dataset.s === 'l' || mode === 'sw') speak(read1(W(b.dataset.k).w, W(b.dataset.k).p)); else chime('tap');
       if (!sel || sel.dataset.s === b.dataset.s) { sel?.classList.remove('sel'); sel = sel === b ? null : b; sel?.classList.add('sel'); return; }
       const a = sel; sel = null; a.classList.remove('sel');
       if (a.dataset.k !== b.dataset.k) {
@@ -606,7 +607,7 @@ const STEPS = {
     choices(el, foot, st.opts, w.g, ok => {
       chime(ok ? 'yes' : 'tap'); if (ok) bar(true);
       foot.className = 'foot result ' + (ok ? 'yes' : 'hm');
-      foot.innerHTML = `<div class="res" role="status"><div class="rh">${ok ? MARK(true) : ''}<strong>${ok ? 'Good guess' : 'Now you know'}</strong>${say(w.w)}</div><div class="full">${gloss(w)}</div></div><div class="rf"><button class="btn ${ok ? 'good' : 'main'} go">Meet the word</button></div>`;
+      foot.innerHTML = `<div class="res" role="status"><div class="rh">${ok ? MARK(true) : ''}<strong>${ok ? 'Good guess' : 'Now you know'}</strong>${say(read1(w.w, w.p))}</div><div class="full">${gloss(w)}</div></div><div class="rf"><button class="btn ${ok ? 'good' : 'main'} go">Meet the word</button></div>`;
       voice(foot, w.w, '.rh .say'); $('.go', foot).onclick = next; $('.go', foot).focus({ preventScroll: true }); $('.step', foot.parentNode).style.paddingBottom = foot.offsetHeight + 24 + 'px';
     });
   },
@@ -638,7 +639,7 @@ const STEPS = {
     // The Writing stop takes one character through stages (exercises.js, WRITING): watch, trace, fade, memory; then the word in its sentence.
     const sg = st.stage, sn = WRITING.stages.indexOf(sg), part = sg && sg !== 'word' && run.unit.chars.find(x => x.c === st.c), sent = sg === 'word' && w.s.i >= 0 ? w.s : null;
     const title = { trace: 'Trace the character', fade: 'Write it as the outline fades', memory: 'Write it from memory', word: 'Write the word from memory' }[sg];
-    el.innerHTML = `${ask(title || (cs.length > 1 ? 'Write the word' : 'Write the character'))}${sent ? `<div class="wsent"><div>${line(sent, { hide: sent.i })}</div><p class="en">${esc(sent.e)}</p></div>` : ''}<div class="wordhead"><p class="pin" data-w="${esc(w.w)}">${esc(w.p)}</p><h2 lang="zh-CN"></h2>${say(w.w)}</div><p class="gl center">${esc(w.g)}</p>${part ? `<p class="cparts"><span><b lang="zh-CN">${esc(part.a)}</b> ${esc(part.ag)}</span><i>+</i><span><b lang="zh-CN">${esc(part.b)}</b> ${part.bg ? esc(part.bg) : `sounds like ${esc(part.bp)}`}</span></p>` : ''}${cs.length > 1 ? '<p class="wn num" role="status"></p>' : sn >= 0 ? `<p class="wn num">Step ${sn + 1} of ${WRITING.stages.length}</p>` : ''}
+    el.innerHTML = `${ask(title || (cs.length > 1 ? 'Write the word' : 'Write the character'))}${sent ? `<div class="wsent"><div>${line(sent, { hide: sent.i })}</div><p class="en">${esc(sent.e)}</p></div>` : ''}<div class="wordhead"><p class="pin" data-w="${esc(w.w)}">${esc(w.p)}</p><h2 lang="zh-CN"></h2>${say(read1(w.w, w.p))}</div><p class="gl center">${esc(w.g)}</p>${part ? `<p class="cparts"><span><b lang="zh-CN">${esc(part.a)}</b> ${esc(part.ag)}</span><i>+</i><span><b lang="zh-CN">${esc(part.b)}</b> ${part.bg ? esc(part.bg) : `sounds like ${esc(part.bp)}`}</span></p>` : ''}${cs.length > 1 ? '<p class="wn num" role="status"></p>' : sn >= 0 ? `<p class="wn num">Step ${sn + 1} of ${WRITING.stages.length}</p>` : ''}
       <div class="pad"><svg class="grid" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0v100M0 50h100M0 0l100 100M100 0 0 100"/></svg><div id="ink"></div></div>`;
     head(); el.classList.toggle('ws', !!sent);
     foot.innerHTML = `<button class="round eye" aria-label="Show me the strokes">${icon('eye')}</button><button class="round again" aria-label="Start again">${icon('redo')}</button><button class="btn soft go">Skip</button>`;
@@ -662,7 +663,7 @@ const STEPS = {
       function demo() { const h = hw; let on = true; h.cancelQuiz(); const write = () => { if (!on) return; on = false; box.removeEventListener('pointerdown', write, true); if (box.isConnected && h === hw && !foot.classList.contains('result')) { h.hideCharacter({ duration: 0 }); quiz(); } }; box.addEventListener('pointerdown', write, true); h.animateCharacter({ onComplete: () => setTimeout(write, 250) }); }
       $('.again', foot).onclick = () => { hw.cancelQuiz(); hw.hideCharacter({ duration: 0 }); quiz(); };
     }).catch(next);
-    speak(w.w);
+    speak(read1(w.w, w.p));
   },
   // Learn characters: the part that carries the meaning, the part that carries the sound
   char(st, _, el, foot) {
@@ -670,7 +671,7 @@ const STEPS = {
     el.innerHTML = `${ask('Learn characters')}<div class="card wordcard"><p class="pin">${esc(c.p)}</p><h2 class="hz" lang="zh-CN">${esc(c.c)}</h2><p class="gl">as in <span lang="zh-CN">${esc(c.w)}</span>, ${esc(D.byKey[c.k].g)}</p><div class="says">${say(c.c)}</div></div>
       <div class="halves"><div class="card"><small>Meaning part</small><b lang="zh-CN">${esc(c.a)}</b><span>${esc(c.ag)}</span></div><i>+</i><div class="card"><small>${c.bg ? 'Other part' : 'Sound part'}</small><b lang="zh-CN">${esc(c.b)}</b><span>${esc(c.bg || c.bp)}</span></div></div>
       ${c.kin.length ? `<p class="body"><span lang="zh-CN">${esc(c.b)}</span> also gives the sound in ${c.kin.map(x => `<span class="kin">${token(x.c, x.p)}</span>`).join('')}</p>` : ''}`;
-    cont(foot); speak(c.c);
+    cont(foot); speak(read1(c.c, c.p));
   },
   part(st, _, el, foot) {
     const c = run.unit.chars[st.n];
@@ -684,7 +685,7 @@ const STEPS = {
     const box = $('.opts', el), paint = () => { $$('.pickd b', el).forEach((b, i) => { b.textContent = got[i] == null ? '' : st.tiles[got[i]]; }); $$('button', box).forEach((b, i) => b.classList.toggle('sel', got.includes(i))); $('.go', foot).disabled = got.length !== 2; };
     box.onclick = e => { const b = e.target.closest('button'); if (!b) return; const i = +b.dataset.i, at = got.indexOf(i); if (at >= 0) got.splice(at, 1); else if (got.length < 2) got.push(i); else return; chime('tap'); paint(); };
     $('.go', foot).onclick = () => { box.onclick = null; const s = got.map(i => st.tiles[i]); judge(s.includes(c.a) && s.includes(c.b), foot, `<p class="eq" lang="zh-CN">${esc(c.a)} + ${esc(c.b)} = ${esc(c.c)}</p><p class="en">${esc(c.ag)} + ${esc(c.bg || `the sound ${c.bp}`)}: ${esc(c.c)} ${esc(c.p)}, as in ${esc(c.w)}, ${esc(D.byKey[c.k].g)}</p>`, { voice: c.c, mine: { lab: 'You built', html: `<p class="eq" lang="zh-CN">${s.map(esc).join(' + ')}</p>` } }); };
-    speak(c.c);
+    speak(read1(c.c, c.p));
   },
   kin(st, _, el, foot) {
     const c = run.unit.chars[st.n], k = c.kin.find(x => x.c === st.a);

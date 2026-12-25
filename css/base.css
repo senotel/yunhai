@@ -67,13 +67,13 @@ body{--z:1}body[data-size=s]{--z:.88}body[data-size=l]{--z:1.18}
 .zh{font-family:Geist,var(--zh);font-size:calc(22px*var(--z));line-height:1.22;display:inline-flex;flex-wrap:wrap;align-items:flex-end;row-gap:.5em;font-kerning:normal}
 .zh.s{font-size:calc(18px*var(--z))}.zh.l{font-size:calc(28px*var(--z))}.zh.xl{font-size:calc(40px*var(--z))}
 .tok,.face{display:inline-flex;flex-direction:column;align-items:center;padding:0 .13em;border-radius:.3em}.tok{cursor:pointer;transition:background var(--d-fast)}.tok:is(:active,.dn){background:var(--fill)}
-.tok small,.face small{font:400 max(.56em,10.5px)/1.25 Geist,sans-serif;letter-spacing:.01em;color:var(--muted);white-space:nowrap;margin:0 -.14em .1em}
+.tok small,.face small{font:400 max(.56em,11px)/1.25 Geist,sans-serif;letter-spacing:.01em;color:var(--muted);white-space:nowrap;margin:0 -.14em .1em}
 .tok b,.face b{font-weight:400;font-family:var(--zh);white-space:nowrap;line-height:1.22}
 .tok em,.face em{display:none;align-self:stretch;justify-content:space-around;font:500 .8em/.7 Geist,sans-serif;color:var(--muted)}.tok em i,.face em i{font-style:normal}
 .show-zh .tok small,.show-zh .face small,.show-tone .tok small,.show-tone .face small{display:none}.show-tone .tok em,.show-tone .face em{display:flex}
 .show-py .tok small,.show-py .face small{font-size:.84em;letter-spacing:0;color:var(--ink);margin:0}.show-py .tok small+em+b,.show-py .face small+em+b{display:none}
 /* answers, word lists and card backs always show both */
-.full .tok small,.recap .tok small,.joined .tok small,.wl .face small{display:block!important;font-size:max(.56em,10.5px)!important;letter-spacing:.01em!important;margin:0 -.14em .1em!important;color:var(--muted)!important}.full .tok b,.recap .tok b,.joined .tok b,.wl .face b{display:block!important}.full .tok em,.recap .tok em,.joined .tok em,.wl .face em{display:none!important}
+.full .tok small,.recap .tok small,.joined .tok small,.wl .face small{display:block!important;font-size:max(.56em,11px)!important;letter-spacing:.01em!important;margin:0 -.14em .1em!important;color:var(--muted)!important}.full .tok b,.recap .tok b,.joined .tok b,.wl .face b{display:block!important}.full .tok em,.recap .tok em,.joined .tok em,.wl .face em{display:none!important}
 .tok.mark b,.full .tok.mark small{color:var(--ink)!important}.tok.mark b{font-weight:600;background:var(--mk);border-radius:.22em;box-shadow:0 0 0 .1em var(--mk)}
 /* full-width punctuation carries half an em of air: trim the empty side so it sits tight to its word (.o opens, .m is centred) */
 .pu{font-family:var(--zh);line-height:1.22;margin:0 -.3em 0 -.1em}.pu.o{margin:0 -.1em 0 -.3em}.pu.m{margin:0 -.06em 0 -.14em}.pu+.pu{margin-left:-.36em}.pu:first-child{margin-left:0}.nb{display:inline-flex;align-items:flex-end}
@@ -214,6 +214,6 @@ nav#tabs .ic{width:24px;height:24px;transition:transform var(--d-slow) var(--spr
 .btn:not(.main,.good,.bad){background:light-dark(#fff,#34343a);--ring:0 0 0 1px light-dark(#1112142e,#ffffff3d)}.btn:not(.main,.good,.bad,.del,:disabled){color:var(--ink)}
 
 /* Whatever can be pressed and has no press of its own above gives a little and springs back. Checked for every page by tests of the page itself. */
-.dheart,.hm,.dcred,.chead,.tcards,.starts a,.seg button,.costages a,.dayslip,nav#tabs a .ic{transition:scale var(--d-base) var(--spring-soft),color var(--d-base)}
-:is(.dheart,.hm,.starts a,.seg button):is(:active,.dn){scale:.92;transition-duration:var(--d-press)}:is(.dcred,.chead,.tcards,.dayslip,.costages a):is(:active,.dn){scale:.975;transition-duration:var(--d-press)}
+:is(.dheart,.hm,.dcred,.chead,.tcards,.starts a,.seg button,.costages a,nav#tabs a .ic){transition:scale var(--d-base) var(--spring-soft),color var(--d-base)}
+:is(.dheart,.hm,.starts a,.seg button):is(:active,.dn){scale:.92;transition-duration:var(--d-press)}:is(.dcred,.chead,.tcards,.costages a):is(:active,.dn){scale:.975;transition-duration:var(--d-press)}
 nav#tabs a:is(:active,.dn) .ic{scale:.86;transition-duration:var(--d-press)}

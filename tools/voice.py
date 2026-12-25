@@ -4,6 +4,7 @@ Kokoro-82M v1.1-zh (Apache 2.0, runs on an ordinary computer).
   python3 tools/voice.py make  CLIPS [K/N]   record what's missing, at normal speed and spoken slowly. Safe to stop and restart;
                                              run N of them side by side as 0/N, 1/N, ... (one processor core each)
   python3 tools/voice.py check CLIPS         what the listener did not hear word for word, and short words with an unsteady pitch
+  python3 tools/voice.py lacking [N]         what is still silent in themes 1 to N
   python3 tools/voice.py human SRC CLIPS     take single words from real recordings (a checkout of github.com/hugolpz/audio-cmn, CC BY-SA 4.0):
                                              each is checked by two recognisers and its pitch, trimmed and set to the common loudness
   python3 tools/voice.py pack  CLIPS [OLD]   join the clips into voice/*.mp3 and write data/voice*.json; a person's word comes before a computer's
@@ -549,6 +550,9 @@ def pack(out, old=''):
     for n, ps in live.items():                                                        # a whole file the shared data no longer has
         for p, rs in ps.items():
             rs.sort(key=lambda z: z[0][0][0] == '~'); write(f'{R}voice/{p}.mp3', b''.join(x for _, x in rs)); index[n][p] = [r for r, _ in rs]; kept += len(rs)
+    if os.path.exists(f := f'{out}/two.json'):                                       # characters with two readings: tools/voice_two.py
+        two = [(k, mp3(out, g)) for k, g in sorted(json.load(open(f)).items())]
+        write(f'{R}voice/two.mp3', b''.join(b for _, b in two)); index[0]['two'] = [[k, len(b), 1] for k, b in two]
     for n in range(17): write(f'{R}data/voice{n}.json', json.dumps(index[n], ensure_ascii=False, separators=(',', ':')).encode())
     print(kept, 'clips kept for lines only the published course still speaks')
     big = max(os.path.getsize(f'{R}voice/{p}.mp3') for _, p in rows)
@@ -556,4 +560,9 @@ def pack(out, old=''):
     print(f'{sum(len(r) for x in index.values() for r in x.values())} clips ({slow} of them slow, {people} words read by a person) in {len(rows)} files, {size / 1e6:.0f} MB, largest {big / 1e6:.1f} MB; '
           f'{len(borrowed)} sentences and tiles still in the old voice; {len(lacking)} lines have no clip yet')
 
-if __name__ == '__main__': {'make': make, 'check': check, 'pack': pack, 'human': human, 'slower': slower}[sys.argv[1]](*sys.argv[2:])
+def lacking(upto='16'):
+    """what the published index has no recording for, theme by theme, up to one"""
+    have = {r[0] for n in range(17) for v in json.load(open(f'{R}data/voice{n}.json')).values() for r in v}; none = [t for t, (o, _) in plan().items() if o[0] <= int(upto) and t not in have]
+    print(len(none), 'lines without a voice', none[:5])
+
+if __name__ == '__main__': {'lacking': lacking, 'make': make, 'check': check, 'pack': pack, 'human': human, 'slower': slower}[sys.argv[1]](*sys.argv[2:])

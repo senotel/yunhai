@@ -25,3 +25,14 @@ test('a line the learner types is read the same way', () => {
   for (const [s, want] of [['不对', 'búduì'], ['他不去', 'tā bú qù'], ['我不吃', 'wǒ bù chī'], ['一张票', 'yì zhāng piào'], ['一次', 'yí cì'], ['一个', 'yíge'], ['九月一号', 'jiǔyuè yīhào'], ['看一看', 'kàn yi kàn']])
     assert.equal(p(s).replace(/ /g, '').replace('yígè', 'yíge'), want.replace(/ /g, ''), s);
 });
+
+test('everything a learner can touch or answer in the first four themes says itself', t => {
+  const r = spawnSync('python3', [new URL('../tools/voice.py', import.meta.url).pathname, 'lacking', '4'], { encoding: 'utf8' });
+  if (r.error) return t.skip('no python here');
+  assert.match(r.stdout, /^0 lines/, r.stdout + r.stderr);
+});
+
+test('a character read in two ways has a recording of each reading', () => {
+  const two = new Set(JSON.parse(read('data/voice0.json')).two.map(r => r[0]));
+  for (const k of ['长|zhǎng', '长|cháng', '还|huán', '还|hái', '得|děi', '得|dé', '教|jiào', '倒|dǎo', '倒|dào', '种|zhòng', '行|háng', '只|zhī', '重|chóng', '脏|zāng']) assert.ok(two.has(k), k);
+});

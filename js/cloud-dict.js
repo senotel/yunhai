@@ -5,7 +5,7 @@
 import * as DICT from './dictionary.js';
 import { exact } from './find.js';
 import { state, save } from './store.js';
-import { stop } from './audio.js';
+import { stop, read1 } from './audio.js';
 import { icon } from './icons.js';
 import { top } from './ui.js';
 import { waitLabel } from './srs.js';
@@ -143,7 +143,7 @@ async function word(w) {
   const sent = s => `<div class="dsent">${say(s.t.join(''), 'Play the sentence')}<div>${zline(s.t, s.p, { cls: 's', mark: s.i >= 0 ? [s.i] : [] })}<p class="en">${esc(s.e)}</p></div></div>`;
   body.innerHTML = `<header class="dhead"><p class="dpin">${esc(e.p)}</p><h2 lang="zh-CN" class="${[...e.w].length > 4 ? 'long' : ''}">${esc(e.w)}</h2>
       <div class="dmeta">${lv(e.level)}${e.pos && pos(e.pos) ? `<span>${esc(pos(e.pos))}</span>` : ''}${e.t ? `<span>Traditional <b lang="zh-Hant">${esc(e.t)}</b></span>` : ''}</div>
-      <div class="says">${say(e.w)}${slow(e.w)}</div></header>
+      <div class="says">${say(read1(e.w, e.p))}${slow(read1(e.w, e.p))}</div></header>
     <h3>${senses.length === 1 ? 'Meaning' : 'Meanings'}</h3>
     <ol class="dsenses${senses.length === 1 ? ' one' : ''}">${senses.map(s => `<li><p class="dg">${esc(s.g)}${s.kind && KIND[s.kind] ? ` <i>${KIND[s.kind]}</i>` : ''}${s.t && s.t !== e.t ? ` <i lang="zh-Hant">${esc(s.t)}</i>` : ''}</p>${(s.x || []).slice(0, 2).map(sent).join('')}</li>`).join('') || '<li><p class="dg">Meaning on its way</p></li>'}</ol>
     ${e.also?.length ? `<p class="fine dalso">Comes back with a further use at ${e.also.map(levelName).join(', ')}.</p>` : ''}

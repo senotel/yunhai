@@ -42,7 +42,7 @@ body:has(.deck,.dend) #snack,.playing #snack{bottom:max(20px,env(safe-area-inset
 .sk-hero{display:grid;justify-items:center;padding:6px 0 0;animation:late var(--d-slow) var(--ease)}
 .sk-hero b{font-size:clamp(104px,34vw,148px);line-height:.9;font-weight:500;letter-spacing:-.065em;margin-right:.04em}
 .sk-hero span{display:flex;align-items:center;gap:6px;margin-top:10px;font-size:var(--t-lg);font-weight:500;letter-spacing:-.02em}.sk-hero .ic{width:22px;height:22px;color:var(--tint)}
-.sk-hero.cold b{color:var(--faint)}.sk-hero.cold .ic{color:var(--faint)}.sk-hero:not(.glow):not(.cold) .ic{color:var(--muted)}
+.sk-hero.cold b{color:var(--muted)}.sk-hero.cold .ic{color:var(--faint)}.sk-hero:not(.glow):not(.cold) .ic{color:var(--muted)}
 
 .sk-week{display:grid;grid-template-columns:repeat(7,1fr);justify-items:center;max-width:400px;margin:26px auto 0;padding:0;list-style:none}
 .sk-week li{display:grid;justify-items:center;gap:7px;font-size:var(--t-xs);color:var(--muted)}
@@ -81,7 +81,7 @@ body:has(.deck,.dend) #snack,.playing #snack{bottom:max(20px,env(safe-area-inset
 .cd.later{color:var(--ink2)}.cd.pre{color:var(--faint)}
 .cd.ev::after,.cd.hol::before{content:"";position:absolute;bottom:1px;left:50%;width:5px;height:5px;margin-left:-2.5px;border-radius:50%}
 .cd.ev::after{background:var(--ink)}.cd.hol::before{box-shadow:inset 0 0 0 1.2px var(--muted)}.cd.ev.hol::before{margin-left:-7px}.cd.ev.hol::after{margin-left:2px}
-.cd em{position:absolute;bottom:-3px;left:50%;translate:-50% 0;padding:0 4px;border-radius:var(--r-full);background:var(--card);font-style:normal;font-size:9.5px;font-weight:600;letter-spacing:.02em;line-height:12px;white-space:nowrap;color:var(--ink2);z-index:1}
+.cd em{position:absolute;bottom:-3px;left:50%;translate:-50% 0;padding:0 4px;border-radius:var(--r-full);background:var(--card);font-style:normal;font-size:11px;font-weight:600;letter-spacing:.02em;line-height:12px;white-space:nowrap;color:var(--ink2);z-index:1}
 .cal-now{margin-right:4px;height:32px;min-height:32px;padding:0 12px}
 .cal-k{flex-wrap:wrap;justify-content:flex-start;row-gap:6px}.cal-k b{display:flex;align-items:center;gap:5px;margin-right:10px;font-weight:400}.cal-k em{flex:1 1 20px}.cal-k b i{width:6px;height:6px;border-radius:50%}.cal-k .kd{background:var(--ink)}.cal-k .kh{box-shadow:inset 0 0 0 1.2px var(--muted)}
 .cal-d .cal-1{color:var(--ink);font-weight:500}.cal-hol{display:flex;align-items:baseline;gap:8px;margin-top:8px}.cal-hol span{color:var(--ink);font-size:var(--t-md)}

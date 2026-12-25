@@ -1,6 +1,6 @@
 // Characters: write any character that has stroke data, five at a time or one you searched for.
 // Match: pair words with meanings against the clock. Patterns: build a sentence around a grammar pattern.
-import { stop, speak } from './audio.js';
+import { stop, speak, read1 } from './audio.js';
 import { sfx, sfxReset } from './sfx.js';
 import { icon } from './icons.js';
 import { isPunct } from './exercises.js';
@@ -65,19 +65,19 @@ export async function writePage(id) {
           });
           $('.tshowme', el).onclick = () => ctl?.show(); $('.tredo', el).onclick = () => ctl?.again();
         };
-        draw1(); if (!i) speak(x.c);
+        draw1(); if (!i) speak(read1(x.c, x.p));
       } });
   };
   start();
 }
 function oneChar(box, c) {
   const [n, l, p, w, wp] = IX.ch[c], x = { c, n, l, p, w, wp }; let stage = T.mode.write || 'trace', ctl = null;
-  box.innerHTML = `<div class="tchead"><b class="tchar" lang="zh-CN">${esc(c)}</b><div>${about(x)}<p class="tchw">${l <= 6 ? `HSK ${l}` : 'HSK 7 to 9'}</p></div>${say(c)}</div>${seg('How to practise', 'tstg', STAGES, stage)}${padHtml}
+  box.innerHTML = `<div class="tchead"><b class="tchar" lang="zh-CN">${esc(c)}</b><div>${about(x)}<p class="tchw">${l <= 6 ? `HSK ${l}` : 'HSK 7 to 9'}</p></div>${say(read1(c, p))}</div>${seg('How to practise', 'tstg', STAGES, stage)}${padHtml}
     <div class="tpadrow"><button class="btn small tshowme">${icon('eye')}Show me</button><button class="btn small tredo">${icon('redo')}Again</button></div><p class="tres" aria-live="polite"></p>`;
   const go = async () => { $('.tres', box).textContent = ''; ctl = await pad(box, x, stage, slips => { sfx(slips < 4 ? 'right' : 'match'); $('.tres', box).textContent = slips ? `Written, with ${plural(slips, 'slip')}. Again makes it cleaner.` : 'Written without a slip.'; }); };
   $('[data-o=tstg]', box).onclick = e => { const b = e.target.closest('[data-v]'); if (!b || b.dataset.v === stage) return; stage = T.mode.write = b.dataset.v; keep(); go(); };
   $('.tshowme', box).onclick = () => ctl?.show(); $('.tredo', box).onclick = () => { $('.tres', box).textContent = ''; ctl?.again(); };
-  go(); speak(c);
+  go(); speak(read1(c, p));
 }
 
 /* ---------- match ---------- */

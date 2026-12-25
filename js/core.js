@@ -1,5 +1,5 @@
 import { state, save, today, looked } from './store.js';
-import { speak, loadVoice, everyVoice, warm } from './audio.js';
+import { speak, loadVoice, everyVoice, warm, read1 } from './audio.js';
 import { isPunct, NODES, CHARS } from './exercises.js';
 import { icon } from './icons.js';
 import { sfx } from './sfx.js';
@@ -126,7 +126,7 @@ export const literalBtn = s => { stash.push(s); if (stash.length > 60) stash[sta
 const short = (s, i) => senseIn(s, i).g.split('; ').slice(0, 2).join('; ');
 export function literal(s) {
   // two columns: the word as it is written, and what it means in this sentence; tap a row to hear the word
-  openSheet(`<h1 class="mid">Literal translation</h1><div class="lt">${s.t.map((t, i) => isPunct(t) ? '' : `<button data-say="${esc(t)}"><span class="zh s full" lang="zh-CN">${token(t, s.p[i], i === s.i ? 'tok mark' : 'tok')}</span><span>${esc(short(s, i)) || '…'}</span></button>`).join('')}</div><h3>Natural translation</h3><p class="lnat">${esc(s.e)}</p>`, 'litsheet');
+  openSheet(`<h1 class="mid">Literal translation</h1><div class="lt">${s.t.map((t, i) => isPunct(t) ? '' : `<button data-say="${esc(read1(t, s.p[i]))}"><span class="zh s full" lang="zh-CN">${token(t, s.p[i], i === s.i ? 'tok mark' : 'tok')}</span><span>${esc(short(s, i)) || '…'}</span></button>`).join('')}</div><h3>Natural translation</h3><p class="lnat">${esc(s.e)}</p>`, 'litsheet');
 }
 
 /* ---------- a row of choices whose highlight glides to the one you pick ---------- */
@@ -191,9 +191,9 @@ export function hidePop() { if (pop.hidden) return; pop.hidden = true; $$('.tok.
 function showPop(el) {
   const t = el.dataset.t, { w, g, main: taught, more } = senseOf(t, el.dataset.p, el.dataset.m == null ? null : +el.dataset.m), host = el.closest('dialog') || document.body;
   // exactly this word is outlined while its bubble is open, and it is said at once
-  $$('.tok.sel').forEach(x => x.classList.remove('sel')); el.classList.add('sel'); speak(t);
+  $$('.tok.sel').forEach(x => x.classList.remove('sel')); el.classList.add('sel'); speak(read1(t, el.dataset.p));
   if (pop.parentNode !== host) host.append(pop);
-  pop.innerHTML = `<div class="ph"><span class="pw"><small>${esc(el.dataset.p)}</small><b lang="zh-CN">${esc(t)}</b></span>${levelOf(t) ? `<em class="plv num">HSK ${levelOf(t)}</em>` : ''}${say(t)}${w ? starBtn(w.k) : ''}</div><p>${w && taught && pos(w.pos) ? `<i>${esc(pos(w.pos))}</i> ` : ''}${esc(g || 'No entry')}</p>${more.length ? `<div class="also"><b>It can also mean</b>${more.slice(0, 4).map(([r, m]) => `<span>${r ? `<i>${esc(r)}</i> ` : ''}${esc(m)}</span>`).join('')}</div>` : ''}`;
+  pop.innerHTML = `<div class="ph"><span class="pw"><small>${esc(el.dataset.p)}</small><b lang="zh-CN">${esc(t)}</b></span>${levelOf(t) ? `<em class="plv num">HSK ${levelOf(t)}</em>` : ''}${say(read1(t, el.dataset.p))}${w ? starBtn(w.k) : ''}</div><p>${w && taught && pos(w.pos) ? `<i>${esc(pos(w.pos))}</i> ` : ''}${esc(g || 'No entry')}</p>${more.length ? `<div class="also"><b>It can also mean</b>${more.slice(0, 4).map(([r, m]) => `<span>${r ? `<i>${esc(r)}</i> ` : ''}${esc(m)}</span>`).join('')}</div>` : ''}`;
   pop.hidden = false; pop.style.left = pop.style.top = '0'; pop.style.animation = 'none';
   // inside a sheet "fixed" is measured from the sheet, so find where 0,0 really is; the bubble then grows out of the word
   const o = pop.getBoundingClientRect(), r = el.getBoundingClientRect(), mid = r.left + r.width / 2;
