@@ -43,10 +43,10 @@ export function unitDeck(u, id, onDone) {
   const mine = D.words.filter(w => w.u === u.id).map(w => w.k), due = dueCards().filter(k => !mine.includes(k));
   startDeck([...new Set([...mine, ...due])].slice(0, Math.max(mine.length, 20)), { onDone });
 }
-export function startDeck(ks, { onDone = null, again = null, mode = null, form = null, after = null } = {}) {
+export function startDeck(ks, { onDone = null, again = null, mode = null, form = null, after = null, next = null } = {}) {
   if (!ks.length) return;
   document.body.classList.add('playing'); hidePop();
-  deck = { q: [...ks], i: 0, n: 0, total: ks.length, forgot: new Set(), seen: new Set(), back: {}, onDone, again, mode, form, after, due0: dueCards().length };
+  deck = { q: [...ks], i: 0, n: 0, total: ks.length, forgot: new Set(), seen: new Set(), back: {}, onDone, again, mode, form, after, next, due0: dueCards().length };
   main.innerHTML = `<div class="deck"><header class="dtop"><button class="ib quit" aria-label="Leave">${icon('x')}</button><div class="dbar" role="progressbar" aria-label="Cards done" aria-valuemin="0"><i></i></div><b class="count num"></b><button class="ib disp" aria-label="Display">${icon('display')}</button></header>
     <div class="table"><i class="under u2"></i><i class="under u1"></i></div>
     <footer class="dfoot"><button class="btn main show"><span>Show answer</span><kbd>space</kbd></button><button class="btn main next">Continue<kbd>space</kbd></button><div class="fr glass"><button data-g="1">${icon('x')}<span>Forgot</span><kbd>←</kbd></button><button data-g="3">${icon('check')}<span>Remember</span><kbd>→</kbd></button></div></footer></div>`;
@@ -182,8 +182,8 @@ function done() {
     ${d.bonus ? `<p class="bonus">${icon('bolt')}<b class="num">+10 XP</b> Everything due today is cleared</p>` : ''}
     
     <h3>When they come back</h3><ul class="recap card when">${rows.map(w => `<li${d.forgot.has(w.k) ? ' class="lost"' : ''}><span class="wz">${token(w.w, w.p)}</span><span>${esc(w.g)}</span><em class="num">${waitLabel(state.cards[w.k].due - now < 36e5 ? Math.max(6e4, state.cards[w.k].due - now) : Math.ceil((state.cards[w.k].due - now) / 36e5) * 36e5)}</em></li>`).join('')}</ul></div>
-    <footer class="dfoot dendf"><button class="btn bk1">Back</button>${chk ? '' : `<button class="btn main more1">${d.again ? 'Study again' : 'Review more'}</button>`}</footer>`;
-  $('.bk1').onclick = exit; if (!chk) $('.more1').onclick = d.again || (() => startDeck(neediest(+state.opt.count || 20))); deck = null; scrollTo(0, 0);
+    <footer class="dfoot dendf"><button class="btn bk1">Back</button>${d.next ? `<a class="btn main" href="#${d.next[1]}">${d.next[0]}</a>` : chk ? '' : `<button class="btn main more1">${d.again ? 'Study again' : 'Review more'}</button>`}</footer>`;
+  $('.bk1').onclick = exit; if (!chk && !d.next) $('.more1').onclick = d.again || (() => startDeck(neediest(+state.opt.count || 20))); deck = null; scrollTo(0, 0);
 }
 addEventListener('keydown', e => {
   if (!deck || $('dialog[open]') || e.metaKey || e.ctrlKey || e.altKey || e.target.closest('input,textarea')) return;

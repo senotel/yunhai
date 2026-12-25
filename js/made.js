@@ -33,11 +33,21 @@ export const minutes = (n, flow) => Math.max(1, Math.round(flow.reduce((a, b) =>
 export const wordsOf = it => it.lessons.flatMap(l => l.words).map(k => D.byKey[k]).filter(Boolean);
 export const lessonDone = (it, n) => !!state.done[`z-${it.id}.z${n + 1}`];
 // the picture of a lesson: the opening photo of the chapter most of its words come from
-export const cover = it => { if (it.pic && D.unit[it.pic]) return D.unit[it.pic].pic; const c = {}; for (const w of wordsOf(it)) c[w.u] = (c[w.u] || 0) + 1; const u = Object.entries(c).sort((a, b) => b[1] - a[1])[0]?.[0]; return D.unit[u]?.pic ?? D.units[0].pic; };
+export const cover = it => { if (it.pic && D.unit[it.pic]) return D.unit[it.pic].pic; const c = {}; for (const w of wordsOf(it)) if (w.u) c[w.u] = (c[w.u] || 0) + 1; const u = Object.entries(c).sort((a, b) => b[1] - a[1])[0]?.[0]; return D.unit[u]?.pic ?? D.units[0].pic; };
 
 /* ---------- kept on this device ---------- */
 const KEY = 'yunhai.made', DRAFT = 'yunhai.make', get = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) || d; } catch { return d; } }, put = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* storage may be full or blocked */ } };
-const M = Object.assign({ items: {}, liked: {} }, get(KEY, {})), keep = () => put(KEY, M);
+const M = Object.assign({ items: {}, liked: {}, film: {} }, get(KEY, {})), keep = () => put(KEY, M);
+if (self.addEventListener) addEventListener('yh:made', () => { const m = get(KEY, {}); for (const k of ['items', 'liked', 'film']) Object.assign(M[k], m[k]); filmWords(); });   // a backup was restored
+/* ---------- courses from films (js/film-page.js) ----------
+   A film uses words this course does not teach. They are kept beside the courses and stand among the course's words under a key of
+   their own ('≈' and the word), so a lesson and the flashcards treat them alike. M.film[word]: { p, g, pos, lv, s: its sentence } */
+export const filmKey = w => D.byWord[w] && !D.byWord[w].own ? D.byWord[w].k : '≈' + w;
+export function filmWords() {
+  for (const [w, x] of Object.entries(M.film)) D.byKey['≈' + w] ||= { k: '≈' + w, w, x: [], xp: [], th: 0, u: '', own: true, film: true, ...x };
+  for (const it of Object.values(M.items)) for (const [t, g] of Object.entries(it.gl || {})) if (D.senses[t] == null) { D.senses[t] = g; D.dict[t] = g; }
+}
+export function storeFilm(it, words) { for (const [w, x] of Object.entries(words)) M.film[w] = x; const id = store(it); filmWords(); return id; }
 export const mine = () => Object.values(M.items).filter(x => !x.auto).sort((a, b) => b.t - a.t);
 // themes looked up in Discover, latest first, kept on this phone (js/interest.js)
 const ASKED = 'yunhai.asked';
@@ -48,7 +58,12 @@ export const isLiked = id => !!M.liked[id];
 export function like(it) { if (M.liked[it.id]) delete M.liked[it.id]; else M.liked[it.id] = { ...it, lt: Date.now() }; keep(); return isLiked(it.id); }
 // auto: made by the app for one week or one month (js/week.js), never listed with the learner's own; old ones are cleared away
 export function store(it) { M.items[it.id] = { ...it, t: it.t || Date.now() }; for (const x of Object.values(M.items)) if (x.auto && Date.now() - x.t > 45 * 864e5) delete M.items[x.id]; keep(); return it.id; }
-export function remove(id) { const it = M.items[id]; delete M.items[id]; keep(); return () => { M.items[id] = it; keep(); }; }
+// a film's words that were met stay as flashcards; the others go with it
+export function remove(id) {
+  const it = M.items[id], gone = {}; delete M.items[id];
+  if (it?.film) { const used = new Set(Object.values(M.items).flatMap(x => x.lessons.flatMap(l => l.words))); for (const k of it.lessons.flatMap(l => l.words)) if (k[0] === '≈' && !state.cards[k] && !used.has(k)) { gone[k.slice(1)] = M.film[k.slice(1)]; delete M.film[k.slice(1)]; delete D.byKey[k]; } }
+  keep(); return () => { M.items[id] = it; Object.assign(M.film, gone); keep(); filmWords(); };
+}
 export const newId = () => Math.random().toString(36).slice(2, 9);
 export const draft = () => get(DRAFT, null);
 export const saveDraft = d => put(DRAFT, d);

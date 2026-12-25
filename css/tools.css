@@ -30,7 +30,7 @@
 .tcstack b{font:400 40px/1.1 var(--zh);color:var(--ink)}.tcstack b.n3{font-size:31px}.tcstack b.n4{font-size:24px}.tcstack b.n5{font-size:19px;padding:0 8px;text-align:center;line-height:1.25}
 .tcinfo{display:grid;justify-items:start;min-width:0}.tcinfo small{font-size:var(--t-xs);color:var(--muted);letter-spacing:.01em}
 .tcdue{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 8px;margin:2px 0 4px;line-height:1.05}.tcdue b{font-size:52px;font-weight:500;letter-spacing:-.055em}.tcdue span{font-size:var(--t-xl);font-weight:500;letter-spacing:-.03em;line-height:1.2}
-.tcsay{margin:0 0 14px;font-size:var(--t-sm);line-height:1.35;color:var(--ink2);text-wrap:pretty}.tcgo{min-width:132px}
+.tcsay{margin:0 0 14px;font-size:var(--t-sm);line-height:1.35;color:var(--ink2);text-wrap:pretty}.tcgo{width:100%}
 .tools h3.tsec{margin:26px 4px 12px}
 .tcards{padding-bottom:22px}.tct{font-size:var(--t-xl);font-weight:500;letter-spacing:-.03em}.tcinfo .tcgo{margin-top:14px}.tcstack{display:block}
 @media(max-width:379px){.tcards{column-gap:14px;padding:20px 16px 20px}.tcstack{width:96px;height:124px;margin-left:6px}.tcstack b{font-size:35px}.tcstack b.n3{font-size:27px}.tcstack b.n4{font-size:21px}.tcstack b.n5{font-size:17px}.tcdue b{font-size:46px}}

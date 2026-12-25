@@ -30,8 +30,7 @@ body:has(.deck,.dend) :is(#tabs,.brand){display:none!important}
 .fhero{padding-top:max(34px,calc((100dvh - 230px)*.235))}.fhero .a,.fhero .q{display:grid;justify-items:center;text-align:center}
 .fc .fpin{min-height:26px;font-size:20px;line-height:1.3;color:var(--muted);opacity:0;transition:opacity var(--d-base)}.fc.open .fpin,.show-py .fc .fpin{opacity:1}
 .fz{font:400 calc(64px*var(--z))/1.2 var(--zh);letter-spacing:.03em;margin-right:-.03em;white-space:nowrap}.fz.n4{font-size:calc(56px*var(--z))}.fz.n5{font-size:calc(46px*var(--z))}.fz.n6{font-size:calc(38px*var(--z))}
-.acts3{display:grid;grid-template-columns:44px 52px 44px;gap:10px;align-items:center;margin-top:18px}.acts3 .say{grid-column:2;width:52px;height:52px;font-size:22px}
-.acts3 .star{visibility:hidden}.open .acts3 .star{visibility:visible;animation:pop var(--d-slow) var(--spring) .1s backwards}
+.acts3{display:flex;justify-content:center;gap:12px;align-items:center;margin-top:18px}.acts3 .say{width:52px;height:52px;font-size:22px}
 .fq{position:absolute;inset:auto 24px 28px;text-align:center;color:var(--muted);transition:opacity var(--d-fast)}.open .fq{opacity:0}
 /* English or sound first: the answer turns into the same place */
 .fhero .q~.a,.fc.open .q{display:none}.fc.open .q~.a{display:grid;animation:turn .5s var(--ease)}@keyframes turn{from{transform:perspective(700px) rotateX(-75deg);opacity:0}}
@@ -67,13 +66,13 @@ body:has(.deck,.dend) :is(#tabs,.brand){display:none!important}
 /* the end: what you kept, and when each word comes back */
 .dend{max-width:600px;margin:auto;padding:max(36px,7vh) 20px 130px}.dend .fig{text-align:center;margin:0 0 6px;animation:s-fig .8s var(--settle) backwards}.dend .fig small{letter-spacing:-.03em}.dend h1,.dend .sub{text-align:center}.dend .sub{margin-top:8px;color:var(--muted);text-wrap:balance}
 .when{padding:6px 18px}.when li:first-child{border:0}.when li>:nth-child(2){color:var(--ink2);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.when em{font-style:normal;font-size:var(--t-sm);color:var(--muted);white-space:nowrap}.when .lost em{color:var(--bad)}
-.dendf{position:fixed;z-index:9;left:50%;translate:-50% 0;bottom:0;width:min(600px,100vw);display:flex;gap:10px;min-height:0;padding:14px 20px max(20px,env(safe-area-inset-bottom))}.dendf::before{content:"";position:absolute;inset:-20px 0 0;z-index:-1;background:linear-gradient(#0000,var(--paper) 45%)}.dendf>.btn{flex:1}
+.dendf{position:fixed;z-index:9;left:50%;translate:-50% 0;bottom:0;width:min(600px,100vw);display:flex;gap:10px;min-height:0;padding:14px 20px max(20px,env(safe-area-inset-bottom))}.dendf::before{content:"";position:absolute;inset:-20px 0 0;z-index:-1;background:linear-gradient(#0000,var(--paper) 45%)}.dendf>.btn{flex:1 1 auto;padding:0 20px;white-space:nowrap}
 
 /* Cards tab */
 .pt{display:flex;align-items:center;justify-content:space-between;gap:10px}.pt .big{margin:0}.pt.mid2 h1{font-size:var(--t-lg);letter-spacing:-.02em}
 .step3{display:flex;align-items:center;gap:4px;margin-right:-6px}.step3 output{min-width:42px;text-align:center;font-size:var(--t-lg);font-weight:500}
 .step3 button{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--fill);transition:transform var(--d-base) var(--spring-soft),opacity var(--d-fast)}.step3 button:active{transform:scale(.9);transition-duration:var(--d-press)}.nodes .step3 .ic{width:15px;height:15px;color:var(--ink)}.nodes .step3 button:disabled{opacity:.35}
-.drop{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 18px;border-radius:var(--r-full);background:var(--fill);font-weight:500;transition:transform var(--d-base) var(--spring-soft)}.drop:active{transform:scale(.97);transition-duration:var(--d-press)}.drop .ic{width:12px;height:12px;color:var(--muted)}.drop em{font-style:normal}
+.drop{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 18px;border-radius:var(--r-full);background:var(--solid);box-shadow:var(--ring),0 2px 0 1px var(--lip1);font-weight:500;transition:transform var(--d-base) var(--spring-soft)}.drop:active{transform:scale(.97);transition-duration:var(--d-press)}.drop .ic{width:12px;height:12px;color:var(--muted)}.drop em{font-style:normal}
 
 /* Review: choose, then start */
 .rvp .big{margin-bottom:16px}.rvp .rvb{margin-top:16px}.rvp .srow{margin:0 0 14px}.un em{font-style:normal;color:var(--muted);font-size:15px}.un .sq{flex:none}.rvp .newset{margin-top:12px}.rvp .newset.first{margin-top:0}
@@ -88,7 +87,7 @@ body:has(.deck,.dend) :is(#tabs,.brand){display:none!important}
 .ck i{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:11px;color:#0000;box-shadow:inset 0 0 0 2px var(--faint);transition:background var(--d-fast),box-shadow var(--d-fast),transform var(--d-base) var(--spring)}.ck:active i{transform:scale(.86)}.ck[aria-checked=true] i{background:var(--ink);color:var(--paper);box-shadow:none}
 .fold{display:grid;grid-template-rows:0fr;transition:grid-template-rows var(--d-slow) var(--ease)}.fold>*{overflow:hidden;min-height:0}.open .fold{grid-template-rows:1fr}.fold .recap{padding:0 8px 0 16px}.fold .recap li:last-child{margin-bottom:8px}.fold .recap li>:nth-child(2){color:var(--ink2)}.recap .star,.recap .say{background:none}
 li:not(.open)>.fold{visibility:hidden;transition:grid-template-rows var(--d-slow) var(--ease),visibility 0s var(--d-slow)}
-.pf{position:fixed;z-index:19;left:50%;translate:-50% 0;bottom:calc(max(14px,env(safe-area-inset-bottom)) + 74px);width:min(380px,100vw - 32px);display:flex;gap:4px;padding:6px;border-radius:var(--r-full)}.pf .drop{flex:1;background:none;padding:0 10px}.pf .btn{flex:1;min-height:48px;padding:0 18px}
+.pf{position:fixed;z-index:19;left:50%;translate:-50% 0;bottom:calc(max(14px,env(safe-area-inset-bottom)) + 74px);width:min(380px,100vw - 32px);display:flex;gap:4px;padding:6px;border-radius:var(--r-full)}.pf .drop{flex:1;background:none;box-shadow:none;padding:0 10px}.pf .btn{flex:1;min-height:48px;padding:0 18px}
 /* typed cards: the answer marks itself, so one button follows */
 .dfoot .next{opacity:0;visibility:hidden;transform:translateY(12px) scale(.96)}.deck.judged .next{opacity:1;visibility:visible;transform:none;transition:opacity var(--d-fast),transform var(--d-slow) var(--spring-soft)}.deck.judged .fr{display:none}
 .tyk{margin-bottom:12px;font-size:var(--t-sm);color:var(--muted)}

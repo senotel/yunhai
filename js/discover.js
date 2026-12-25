@@ -10,13 +10,15 @@ import { chime, sfx } from './sfx.js';
 import { glass } from './glass.js';
 import { openWord } from './pages.js';
 import { openMade } from './player.js';
+import { span } from './film-time.js';
+import { filmWord, filmStrip } from './film-word.js';
 import { ready, exact, chapters, themeWords, fits } from './find.js';
 import { BLOCKS, BLOCK, TEMPLATES, split, minutes, wordsOf, lessonDone, cover, mine, likes, isLiked, like, store, remove, noteSearch, newId, draft, saveDraft, dropDraft, find, link, open, shelf } from './made.js';
 
 const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
 const size = it => it.kind === 'course' ? plural(wordsOf(it).length, 'word') : `${plural(wordsOf(it).length, 'word')} · ${minutes(wordsOf(it).length, it.flow)} min`;
 const heart = it => `<button class="dheart" data-like="${it.id}" aria-pressed="${isLiked(it.id)}" aria-label="Like ${esc(it.name)}">${icon('heart')}</button>`;
-const card = it => `<li class="zcard"><a href="#discover.item.${it.id}">${thumb(cover(it))}<span><b>${esc(it.name)}</b><small>${size(it)}</small>${it.by && it.by !== 'Yunhai' ? `<em>${esc(it.by)}</em>` : ''}</span></a>${heart(it)}</li>`;
+const card = it => `<li class="zcard"><a href="#discover.item.${it.id}">${thumb(cover(it))}<span><b>${esc(it.name)}</b><small>${size(it)}</small>${it.by && it.by !== 'Yunhai' && !it.film ? `<em>${esc(it.by)}</em>` : ''}</span></a>${heart(it)}</li>`;
 const list = its => `<ul class="zlist card">${its.map(card).join('')}</ul>`;
 const unitRow = (u, ws = []) => `<li class="zcard"><a href="#learn.${u.id}" data-unit="${u.id}">${thumb(u.pic)}<span><b>${esc(u.en)}</b><small>Chapter ${u.i + 1}${ws.length ? ` · <i lang="zh-CN">${ws.map(w => esc(w.w)).join(' ')}</i>` : ''}</small></span>${icon('right')}</a></li>`;
 const wordRow = w => `<li class="dword"><button data-word="${esc(w.k)}"><b lang="zh-CN">${esc(w.w)}</b><span><small>${esc(w.p)}</small>${esc(w.g)}</span></button>${say(w.w)}</li>`;
@@ -37,6 +39,7 @@ function home() {
     <div class="zres" aria-live="polite"></div>
     <div class="dhome"><section class="dmake glass"><div class="dblocks" aria-hidden="true">${['words', 'listen', 'build', 'speak'].map(b => `<i>${icon(BLOCK[b][3])}</i>`).join('')}</div><h2>Design your own</h2>
       <a class="btn main wide" href="#discover.make.${d ? d.step || 1 : 1}">${d ? 'Carry on designing' : 'Create'}</a></section>
+    <section class="dfilm glass"><i>${icon('film')}</i><h2>Learn a film or series</h2><a class="btn wide" href="#discover.film">Add subtitles</a></section>
     ${own.length ? `<h3>Yours</h3>${list(own)}` : ''}<h3>Courses</h3>${list(shelf())}</div></div>`;
   const inp = $('#dq'); let t = 0;
   let note = 0; inp.oninput = () => { q = inp.value; clearTimeout(t); t = setTimeout(results, 140); clearTimeout(note); note = setTimeout(() => noteSearch(q), 1500); };
@@ -71,15 +74,15 @@ function liked() {
 function item(id, it = find(id)) {
   stop(); if (!it) { main.innerHTML = `<div class="page disc">${top('', { back: '#discover' })}<div class="dempty"><h2>This one is gone</h2><p>It may have been deleted on this device.</p><a class="btn main" href="#discover">Back to Discover</a></div></div>`; return; }
   const ws = wordsOf(it), own = mine().some(x => x.id === it.id), at = Math.max(0, it.lessons.findIndex((_, i) => !lessonDone(it, i))), begun = it.lessons.some((_, i) => lessonDone(it, i)), pic = cover(it), u = D.units.find(x => x.pic === pic);
-  main.innerHTML = `<div class="page disc ditem">${top('', { back: '#discover', cls: 'bare', right: heart(it) })}<div class="dcover">${photo(pic)}</div><h1>${esc(it.name)}</h1><p class="dby">${esc(it.by || 'You')} · ${size(it)}</p>${it.about ? `<p class="dabout">${esc(it.about)}</p>` : ''}
-    <div class="zacts"><a class="btn main go" href="#play.${it.id}.${at}">${icon('play')}${begun && it.kind === 'course' ? `Lesson ${at + 1}` : 'Start'}</a><button class="btn soft2 dshare">Share</button></div>
-    ${it.kind === 'course' ? `<h3>Lessons</h3><ul class="nodes">${it.lessons.map((l, i) => `<li><a href="#play.${it.id}.${i}"><i class="sq num">${i + 1}</i><span><b lang="zh-CN">${l.words.slice(0, 4).map(k => esc(D.byKey[k]?.w || '')).join(' ')}</b><small>${plural(l.words.length, 'word')} · ${minutes(l.words.length, it.flow)} min</small></span>${lessonDone(it, i) ? `<em>${icon('yes')}</em>` : icon('right')}</a></li>`).join('')}</ul>` : ''}
+  main.innerHTML = `<div class="page disc ditem">${top('', { back: '#discover', cls: 'bare', right: it.film ? '' : heart(it) })}<div class="dcover">${photo(pic)}</div><h1>${esc(it.name)}</h1><p class="dby">${esc(it.by || 'You')} · ${size(it)}</p>${it.about ? `<p class="dabout">${esc(it.about)}</p>` : ''}
+    <div class="zacts"><a class="btn main go" href="#play.${it.id}.${at}">${icon('play')}${begun && it.kind === 'course' ? `Lesson ${at + 1}` : 'Start'}</a>${it.film ? '' : '<button class="btn soft2 dshare">Share</button>'}</div>${it.film ? filmStrip(it) : ''}
+    ${it.kind === 'course' ? `<h3>Lessons</h3><ul class="nodes">${it.lessons.map((l, i) => `<li><a href="#play.${it.id}.${i}"><i class="sq num">${i + 1}</i><span><b lang="zh-CN">${l.words.slice(0, 4).map(k => esc(D.byKey[k]?.w || '')).join(' ')}</b><small>${plural(l.words.length, 'word')} · ${it.film ? span(it.film, l) : minutes(l.words.length, it.flow) + ' min'}</small></span>${lessonDone(it, i) ? `<em>${icon('yes')}</em>` : icon('right')}</a></li>`).join('')}</ul>` : ''}
     <ol class="dflow">${it.flow.filter(b => BLOCK[b]).map(b => `<li>${icon(BLOCK[b][3])}${BLOCK[b][1]}</li>`).join('')}</ol>
     <h3>Words</h3><ul class="zlist card">${ws.map(wordRow).join('')}</ul>
-    ${own ? `<div class="dedit"><button class="btn soft2 ded">${icon('pencil')}Change</button><button class="btn del ddel">${icon('trash')}Delete</button></div>` : `<button class="btn wide dcopy">Make my own version</button>`}</div>`;
+    ${own ? `<div class="dedit">${it.film ? '' : `<button class="btn soft2 ded">${icon('pencil')}Change</button>`}<button class="btn del ddel">${icon('trash')}Delete</button></div>` : `<button class="btn wide dcopy">Make my own version</button>`}</div>`;
   if (u) loadTheme(u.th).catch(() => {});
-  $('.ditem').addEventListener('click', e => { const w = e.target.closest('[data-word]'); if (w) openWord(w.dataset.word, '', ws); });
-  $('.dshare').onclick = () => share(it);
+  $('.ditem').addEventListener('click', e => { const w = e.target.closest('[data-word]'); if (w) it.film ? filmWord(it, w.dataset.word) : openWord(w.dataset.word, '', ws); });
+  $('.dshare')?.addEventListener('click', () => share(it));
   const edit = own => { saveDraft({ step: 3, kind: it.kind, from: 'words', theme: '', words: ws.map(w => w.k), n: ws.length, say: { ...it.say }, flow: [...it.flow], tpl: '', name: own ? it.name : '', about: own ? it.about : '', ...(own ? { id: it.id, t: it.t } : {}) }); go('discover.make.3'); };
   $('.ded')?.addEventListener('click', () => edit(true)); $('.dcopy')?.addEventListener('click', () => edit(false));
   $('.ddel')?.addEventListener('click', async () => { if (!await ask({ title: `Delete “${it.name}”?`, text: 'What you learned from it stays.', yes: 'Delete', danger: true })) return; const undo = remove(it.id); go('discover'); snack('Deleted', () => { undo(); go('discover'); }); });
@@ -179,7 +182,7 @@ function make(n) {
 
 export function discoverPage(rest = '') {
   const [a, b] = rest.split('.'); document.body.classList.toggle('making', a === 'make');
-  if (a === 'liked') return liked(); if (a === 'item') return item(b); if (a === 'make') return make(+b || 1); home();
+  if (a === 'liked') return liked(); if (a === 'item') return item(b); if (a === 'make') return make(+b || 1); if (a === 'film') return import('./film-page.js').then(m => m.filmPage()); home();
 }
 export function getPage(code) { document.body.classList.remove('making'); const it = open(code); if (it) item(it.id, it); else item('', null); }
 export function playPage(rest) { const [id, n] = rest.split('.'), it = find(id); if (it?.lessons[+n]) openMade(it, +n); else item(id); }

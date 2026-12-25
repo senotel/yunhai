@@ -2,7 +2,7 @@
 // a coin outside its ring, two controls or two pieces of text on top of each other, words cut off or off the screen. Exits 1 when it finds any.
 const { chromium } = require('playwright');
 const at = process.argv[2] || 'http://localhost:8130/', only = process.argv[3];
-const PAGES = ['learn', 'discover', 'week', 'month.preview', 'cloud', 'cloud.translate', 'cloud.dictionary', 'cloud.pronunciation.你好', 'cloud.explorer', 'cloud.analyzer', 'cards', 'progress', 'progress.known', 'me', 'settings', 'streak', 'xp', 'tools', 'tools.listen', 'tools.speak', 'tools.read', 'tools.match', 'word.姥姥'];
+const PAGES = ['learn', 'discover', 'discover.film', 'discover.item.ytech', 'plan', 'week', 'month.preview', 'cloud', 'cloud.translate', 'cloud.dictionary', 'cloud.pronunciation.你好', 'cloud.explorer', 'cloud.analyzer', 'cards', 'progress', 'progress.known', 'me', 'settings', 'streak', 'xp', 'tools', 'tools.listen', 'tools.speak', 'tools.read', 'tools.match', 'word.姥姥'];
 const look = () => {
   const out = [], W = innerWidth, H = innerHeight, name = e => (e.className?.baseVal ?? e.className ?? '').toString().split(' ').slice(0, 2).join('.') + '“' + (e.innerText || e.getAttribute('aria-label') || '').trim().replace(/\s+/g, ' ').slice(0, 22) + '”';
   const seen = e => { if (!e.checkVisibility({ opacityProperty: true, visibilityProperty: true })) return false; const r = e.getBoundingClientRect(); return r.width > 1 && r.height > 1; };
@@ -21,6 +21,13 @@ const look = () => {
   const box = cs.map(e => [e, shown(e), floats(e)]).filter(x => x[1].w > 4 && x[1].h > 4);
   const hit = (a, b) => Math.min(Math.min(a.r, b.r) - Math.max(a.l, b.l), Math.min(a.b, b.b) - Math.max(a.t, b.t));
   for (let i = 0; i < box.length; i++) for (let j = i + 1; j < box.length; j++) { const [a, ra, fa] = box[i], [b, rb, fb] = box[j]; if (fa !== fb || a.contains(b) || b.contains(a) || a.closest('.stop') || b.closest('.stop') || a.matches('input,textarea') || b.matches('input,textarea')) continue; const d = hit(ra, rb); if (d > 2) out.push(`${name(a)} and ${name(b)} overlap by ${Math.round(d)}px`); }
+  // a button's label sits in its middle, and a button with nothing beside it sits in the middle of what holds it
+  for (const e of document.querySelectorAll('.btn')) {
+    if (!seen(e) || e.closest('[aria-hidden=true]')) continue; const r = e.getBoundingClientRect(); let l = 1e9, q = -1e9, t = 1e9, b = -1e9; const add = x => { if (x.width > 1) { l = Math.min(l, x.left); q = Math.max(q, x.right); t = Math.min(t, x.top); b = Math.max(b, x.bottom); } };
+    const w = document.createTreeWalker(e, NodeFilter.SHOW_TEXT); while (w.nextNode()) if (w.currentNode.data.trim()) { const g = document.createRange(); g.selectNodeContents(w.currentNode); [...g.getClientRects()].forEach(add); } e.querySelectorAll('svg').forEach(x => add(x.getBoundingClientRect()));
+    if (q > 0 && (Math.abs((l + q - r.left - r.right) / 2) > 2 || Math.abs((t + b - r.top - r.bottom) / 2) > 3)) out.push(`the label of ${name(e)} is off its middle by ${((l + q - r.left - r.right) / 2).toFixed(1)}, ${((t + b - r.top - r.bottom) / 2).toFixed(1)}px`);
+    const p = e.parentElement.getBoundingClientRect(), row = [...e.parentElement.children].some(x => { if (x === e || !seen(x)) return false; const y = x.getBoundingClientRect(); return y.top < r.bottom - 4 && y.bottom > r.top + 4; }); if (!row && Math.abs(r.left + r.right - p.left - p.right) / 2 > 4) out.push(`${name(e)} stands ${Math.round((r.left + r.right - p.left - p.right) / 2)}px off the middle`);
+  }
   // 3. text on text, cut or off the screen
   const T = []; const it = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
   while (it.nextNode()) { const n = it.currentNode, e = n.parentElement; if (!/[\p{L}\p{N}]/u.test(n.data) || !seen(e) || e.closest('svg,[aria-hidden=true],script,style,noscript,.stop')) continue; const g = document.createRange(); g.selectNodeContents(n); const c = shown(e); for (const r of g.getClientRects()) { if (r.width < 2) continue; const x = { l: Math.max(r.left, c.l), r: Math.min(r.right, c.r), t: r.top + r.height * .2, b: r.bottom - r.height * .2 }; if (x.r - x.l > 2 && x.t < c.b) T.push([e, x, floats(e)]); if (r.right > W + 2 && c.r > W + 2 || r.left < -2 && c.l < -2) out.push(`${name(e)} runs off the screen`); } }

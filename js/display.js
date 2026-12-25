@@ -6,7 +6,7 @@ import { speak } from './audio.js';
 // How the learner reads: chosen before the first lesson, and at any time from the mark at the top of a lesson.
 const T = (zh, py) => `<span class="tk">${py ? `<small>${py}</small>` : ''}${zh ? `<span lang="zh-CN">${zh}</span>` : ''}</span>`;
 const SHOW = [['both', 'Pinyin and characters', T('文', 'wén')], ['new', 'Pinyin on new words only', T('文', '<u>wén</u>')], ['zh', 'Characters only', T('文')], ['py', 'Pinyin only', '<span class="tk">wén</span>'], ['tone', 'Characters and tone marks', T('文', 'ˊ')]];
-const nowShow = () => SHOW.find(([v]) => v === state.opt.show) || SHOW[0];
+const nowShow = () => SHOW.find(([v]) => v === state.opt.show) || SHOW[1];   // new words only, unless another way was chosen
 export const readMark = () => `<i class="rmk">${nowShow()[2]}</i>`;
 const showList = () => `<ul class="nodes pick">${SHOW.map(([v, t, i]) => `<li><button data-show="${v}" aria-pressed="${nowShow()[0] === v}"><i class="sq">${i}</i><span><b>${t}</b></span><i class="dot"></i></button></li>`).join('')}</ul>`;
 // asked once, before the first lesson

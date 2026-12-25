@@ -8,7 +8,7 @@ const KEY = 'pomron.v1';
 //   Dates are plain calendar days, never moments: an exam on 9 January is on 9 January in every time zone. They are plans, not progress, so an erase keeps them.
 // day1: the first day this learner ever used the app, 'YYYY-MM-DD', written once and only ever moved earlier
 // epoch: when progress was last erased; anything written before it is ignored, so an erase holds on every device
-const blank = () => ({ cards: {}, done: {}, stars: {}, days: {}, sets: {}, hints: {}, dates: {}, day1: '', log: [], epoch: 0, opt: { show: 'both', sound: 'on', speed: 1, size: 'm', count: 20, mode: 'auto', m2: 1, t: 0 } });
+const blank = () => ({ cards: {}, done: {}, stars: {}, days: {}, sets: {}, hints: {}, dates: {}, day1: '', log: [], epoch: 0, opt: { show: 'new', sound: 'on', speed: 1, size: 'm', count: 20, mode: 'auto', m2: 1, t: 0 } });
 export const state = blank();
 // Every review, newest last, as [word, time, grade, days since the last review, form, seconds, predicted risk %, flags, the word picked by mistake]: what the memory figures are worked out from.
 const LOG = 20000;
@@ -56,6 +56,8 @@ export function save() {
 
 // Cards ask by how well each word is held unless the learner has chosen a mode since that became the default
 if (!state.opt.m2) { state.opt.mode = 'auto'; state.opt.m2 = 1; }
+// pinyin on new words only became the way everyone starts: whoever still had the old starting point moves over, once
+if (!state.opt.sn) { if (state.opt.show === 'both') state.opt.show = 'new'; state.opt.sn = 1; }
 // settings saved by the first version
 if (state.opt.pinyin) { if (state.opt.pinyin === 'off') state.opt.show = 'zh'; ['pinyin', 'rate', 'dir', 'fresh'].forEach(k => delete state.opt[k]); }
 
@@ -130,12 +132,15 @@ export function firstDay() {
 export function countReview() { state.days[today()] = (state.days[today()] || 0) + 1; if (!state.day1) state.day1 = today(); }
 export function setOption(k, v) { state.opt[k] = v; state.opt.t = Date.now(); save(); }
 
-export const exportCode = () => JSON.stringify({ ...state, ...extra() });
+// lessons and courses made in Discover live in a place of their own (js/made.js); a backup carries them too
+const MADE = 'yunhai.made', made = () => { try { return JSON.parse(localStorage.getItem(MADE)) || {}; } catch { return {}; } };
+export const exportCode = () => JSON.stringify({ ...state, ...extra(), made: made() });
 export function importCode(text) {
   const data = JSON.parse(text);
   if (!data || typeof data.cards !== 'object' || typeof data.done !== 'object') throw new Error('not a Yunhai backup');
   // a backup made before an erase is still wanted when it is restored by hand
   merge(state, { ...data, epoch: state.epoch }); takeExtra(data, true);
+  if (data.made && typeof data.made === 'object') { const m = made(); for (const k of ['items', 'liked', 'film']) m[k] = { ...data.made[k], ...m[k] }; try { localStorage.setItem(MADE, JSON.stringify(m)); dispatchEvent(new Event('yh:made')); } catch { /* storage may be blocked */ } }
   save();
 }
 // Erase progress here and, through the epoch, everywhere this account is signed in. Settings stay.

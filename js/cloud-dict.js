@@ -3,6 +3,7 @@
 // It reads js/dictionary.js; while that is not answering, js/cloud-dictfb.js gives the same answers from Cloud's own word list.
 // Everything the old Words tab did lives here: search, stars, met and new words, your recent look-ups, a word's sentences and characters.
 import * as DICT from './dictionary.js';
+import { exact } from './find.js';
 import { state, save } from './store.js';
 import { stop } from './audio.js';
 import { icon } from './icons.js';
@@ -50,7 +51,10 @@ function home() {
   let turn = 0;
   const paint = async () => {
     const q = find.value.trim(); ui.q = find.value; $('.clr').hidden = !q; const t = ++turn;
-    let d; try { d = await api(); } catch { return fail(paint); }
+    // the course's words answer at once, the whole dictionary a moment later the first time
+    let up = false; const p = api().then(d => { up = true; return d; }); p.catch(() => {}); await Promise.resolve(); await Promise.resolve(); await Promise.resolve();
+    if (q && !up && t === turn) { const now = exact(q).slice(0, 40); if (now.length) res.innerHTML = `<ul class="nodes wl">${now.map(w => row({ w: w.w, p: w.p, g: w.g, level: 5 })).join('')}</ul>`; }
+    let d; try { d = await p; } catch { return fail(paint); }
     if (t !== turn || !res.isConnected) return;
     if (!q) return idle(d);
     const r = await d.search(q, { limit: 40 }); if (t !== turn || !res.isConnected) return;

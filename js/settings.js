@@ -9,6 +9,7 @@ import { paintFade } from './learn-memory.js';
 import { top, ask, snack, hideSnack } from './ui.js';
 import { goal } from './progress.js';
 import { ownCards } from './sets.js';
+import { reportsPage } from './report.js';
 import { $, $$, D, main, esc, seg, openSheet, closeSheet, toast, dueCards, nextId, nodeIds, done } from './core.js';
 
 const SAVED = { account: ['Saved to your Claude account', 'Progress follows you to any device where you open Yunhai signed in.'], browser: ['Saved in this browser only', 'Keep a backup.'], none: ['Not saved', 'This browser is blocking storage. Progress lasts until the page closes.'] };
@@ -49,7 +50,7 @@ const LIMIT = { goal: [5, 100], count: [5, 50] };
 const CREDITS = [['Voices', 'Single words read by Yue Tan, from Audio-CMN (Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez, 2015), CC BY-SA 4.0, trimmed and levelled. Sentences by Qwen3-TTS and Kokoro-82M v1.1-zh, Apache 2.0.'], ['Photographs', 'Photographers on Pexels, under the Pexels licence.'], ['Sound effects', 'Kenney Interface Sounds, CC0.'], ['Icons', 'Phosphor, MIT.'], ['Characters', 'Strokes and parts from Make Me a Hanzi (Arphic and LGPL licences), drawn with Hanzi Writer, MIT.'], ['Dictionary', 'CC-CEDICT and Wiktionary, CC BY-SA 4.0, adapted. Example sentences from Tatoeba, CC BY 2.0, and Wiktionary, CC BY-SA 4.0.'], ['Word list', 'HSK 3.0 level 5, from harukicoder/hsk30, MIT.'], ['Review timing', 'FSRS-5, with its published weights.'], ['Type', 'Geist, OFL.']];
 export function settings(sub) {
   if (sub === 'more') return more();
-  if (sub === 'licences') return licences();
+  if (sub === 'licences') return licences(); if (sub === 'reports') return reportsPage();
   const o = state.opt;
   main.innerHTML = `<div class="page subp set">${top('Settings')}
     <div class="cols"><div class="col">
@@ -91,7 +92,7 @@ function more() {
     <ul class="nodes"><li><button class="dexp"><i class="sq">${icon('lock')}</i><span><b>Copy a backup</b></span></button></li>
       <li><button class="dimp"><i class="sq">${icon('redo')}</i><span><b>Restore a backup</b><small>Adds to what is here. Nothing is erased.</small></span>${icon('right')}</button></li>
       <li><button class="dera"><i class="sq">${icon('trash')}</i><span><b class="danger">Erase all progress</b><small>Lessons, cards, streak and your sets. Settings stay.</small></span></button></li></ul>
-    <ul class="nodes"><li><a href="#settings.licences"><span><b>Licences</b></span>${icon('right')}</a></li></ul></div>`;
+    <ul class="nodes"><li><a href="#settings.reports"><span><b>Your reports</b></span>${icon('right')}</a></li><li><a href="#settings.licences"><span><b>Licences</b></span>${icon('right')}</a></li></ul></div>`;
   $('.dexp').onclick = async () => { const code = exportCode(); try { await navigator.clipboard.writeText(code); toast('Backup copied'); } catch { backupSheet(code); } };
   $('.dimp').onclick = () => backupSheet();
   $('.dera').onclick = async () => {

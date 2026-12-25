@@ -19,7 +19,7 @@
 
 .dcover .photo{aspect-ratio:16/10;border-radius:var(--r-xl)}.ditem h1:not(.tbar h1){margin:18px 4px 4px}.dby{margin:0 4px;color:var(--muted)}.dabout{margin:12px 4px 0;font-size:var(--t-md);text-wrap:pretty}
 .nodes i.sq.num{font-style:normal}
-.zacts{display:flex;gap:10px;margin:18px 0 0}.zacts .go{flex:1}.soft2{background:var(--card);box-shadow:var(--sh-1)}.zacts .soft2{padding:0 24px}.dedit{display:flex;gap:10px;margin-top:22px}.dedit .btn{flex:1}.dedit .ic,.zacts .ic{width:17px;height:17px}.dcopy{margin-top:22px}
+.zacts{display:flex;gap:10px;margin:18px 0 0}.zacts .go{flex:1}.zacts .soft2{padding:0 24px}.dedit{display:flex;gap:10px;margin-top:22px}.dedit .btn{flex:1}.dedit .ic,.zacts .ic{width:17px;height:17px}.dcopy{margin-top:22px}
 .dflow{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}.dflow li{display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border-radius:var(--r-full);background:var(--fill);font-size:var(--t-sm)}.dflow .ic{width:16px;height:16px;color:var(--muted)}
 .dlink{width:100%;margin-top:10px;padding:14px;border:0;border-radius:var(--r-md);background:var(--fill);color:var(--ink);font:inherit;overflow-wrap:anywhere}
 
@@ -40,3 +40,17 @@ body.making #tabs{display:none}.dwiz{padding-bottom:calc(120px + env(safe-area-i
 .dborn.still b{animation:none}@media(prefers-reduced-motion:reduce){.dborn b,.zfresh{animation:none}}[data-calm] .dborn b,[data-calm] .zfresh{animation:none}
 @media(max-width:379px){.zcard .photo.th{width:64px;height:64px}.dword b{min-width:50px;font-size:20px}}
 @media(min-width:1100px){.page.disc{max-width:720px}}
+/* films and series (js/film-page.js) */
+.dfilm{display:grid;justify-items:center;text-align:center;margin-top:14px;padding:22px 20px 20px;border-radius:var(--r-xl)}.dfilm i,.fhead i{display:grid;place-items:center;width:60px;height:60px;border-radius:19px;background:var(--solid);box-shadow:0 0 0 .5px var(--line),var(--sh-2)}.dfilm i .ic,.fhead i .ic{width:29px;height:29px}.dfilm h2{margin:14px 0 16px;font-size:var(--t-xl);font-weight:500;letter-spacing:-.03em}
+.fhead{display:grid;justify-items:center;text-align:center;padding:26px 0 24px}.fhead h1{margin:18px 0 8px;text-wrap:balance}.fhead p{margin:0;max-width:34ch;color:var(--muted);text-wrap:balance}.facts{display:grid;gap:14px}.facts .btn .ic{width:19px;height:19px}.fpick{cursor:pointer}.fpick:focus-within{outline:2px solid var(--ink);outline-offset:4px}.fmsg{min-height:24px;margin:20px 0 0;text-align:center;color:var(--ink2)}
+.fsum{margin:14px 4px 0;text-align:center;color:var(--muted);font-size:var(--t-sm)}.fcov{margin-top:16px;padding:18px 20px 16px}.disc .fcov h3{margin:0 0 14px;text-align:center}
+.fgauge{position:relative;height:14px;border-radius:9px;background:var(--fill2);overflow:hidden}.fgauge i,.fgauge b{position:absolute;inset:0 auto 0 0;border-radius:9px}.fgauge i{width:calc(var(--b)*1%);background:color-mix(in srgb,var(--good-fill) 45%,transparent);transition:width var(--d-slow) var(--ease)}.fgauge b{width:calc(var(--a)*1%);background:var(--ink)}
+.fgl{display:flex;justify-content:space-between;margin-top:12px;color:var(--muted);font-size:var(--t-sm)}.fgl span{display:grid}.fgl span+span{text-align:right}.fgl b{font-size:var(--t-xl);font-weight:500;line-height:1.1;color:var(--ink)}.fgl span+span b{color:var(--good)}
+.fwords .dot{margin-right:4px}.fwords [aria-pressed=true] .dot{box-shadow:inset 0 0 0 8px var(--ink)}.fwords .out b,.fwords .out span{opacity:.42}.fmore{margin:12px}.fwords li:has(.fmore){padding:0 24px 8px 0}.fpt{font-size:18px}
+.fline{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:8px 10px;margin-top:14px;padding-top:14px;border-top:.5px solid var(--line)}.fline>.ic{width:18px;height:18px;color:var(--muted)}.fline>b{grid-column:2/-1;font-weight:500;font-size:var(--t-sm);color:var(--ink2)}.fline>div{grid-column:1/3}
+.fwatch{display:flex;align-items:center;justify-content:center;gap:10px;margin:20px 0 0;padding:16px;border-radius:var(--r-lg);background:var(--card);box-shadow:var(--sh-1)}.fwatch .ic{width:21px;height:21px}.fwatch b{font-weight:500}
+/* reports (js/report.js) */
+.rpat{margin:0 0 16px;text-align:center;font-size:20px;line-height:1.4}.rpwhy [aria-pressed=true] .dot{box-shadow:inset 0 0 0 8px var(--ink)}.rpnote{margin-top:14px}.rpsend{margin-top:18px}.rplist+.btn{margin-top:22px}.rplist~.btn.del{margin-top:14px}
+/* what stands alone stands in the middle */
+.dmake{display:grid;justify-items:center;text-align:center}.dmake .dblocks{margin-right:8px}.dmake .btn{margin-top:14px}
+.ditem>h1,.ditem>.dby,.ditem>.dabout{text-align:center;margin-inline:auto;text-wrap:balance}.fpick.btn{color:light-dark(#fff,#111112)}

@@ -40,10 +40,9 @@ function page(rest = '') {
   main.innerHTML = `<div class="page subp cl tin can">${top('Sentence Analyzer', { back: rest ? '#cloud.check' : '#cloud' })}
     <div class="cin0"><label class="cfield"><span class="vh">Chinese to analyze</span><textarea id="ain" rows="2" maxlength="400" lang="zh-CN" placeholder="Paste a Chinese sentence" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go">${esc(A.text)}</textarea></label><button class="ib cclr" aria-label="Clear" hidden>${icon('x')}</button></div>
     <div class="ctry"><span>Try</span><div class="ctryrow">${TRY.map((t, i) => `<button data-try="${i}" lang="zh-CN">${esc(t.slice(0, 9))}…</button>`).join('')}</div></div>
-    <div class="aout" aria-live="polite"></div>
-    <div class="cbar"><button class="btn main wide ado" disabled>Analyze</button></div></div>`;
-  const input = $('#ain'), out = $('.aout'), go = $('.ado'), clr = $('.cclr'); let shown = '';
-  const grow = () => { input.style.height = 'auto'; input.style.height = Math.min(220, input.scrollHeight) + 'px'; clr.hidden = !input.value; const v = input.value.trim(); go.disabled = !v || v === shown; go.classList.toggle('rest', !!v && v === shown); };
+    <div class="aout" aria-live="polite"></div></div>`;
+  const input = $('#ain'), out = $('.aout'), clr = $('.cclr'); let shown = '';
+  const grow = () => { input.style.height = 'auto'; input.style.height = Math.min(220, input.scrollHeight) + 'px'; clr.hidden = !input.value; };
   const run = async () => {
     const text = input.value.trim(); hidePop(); if (!text) return;
     let lex; try { lex = await loadLex(); } catch { out.innerHTML = '<div class="card tfail"><p>The word list did not load. Check your connection.</p><button class="btn main small">Try again</button></div>'; $('button', out).onclick = run; return; }
@@ -59,10 +58,10 @@ function page(rest = '') {
     const missing = [...new Set(r.sentences.flatMap(s => s.tokens).filter(t => !t.g && !isPunct(t.w) && t.kind !== 'other' && t.kind !== 'num').map(t => t.w))].slice(0, 12);
     if (missing.length) dictApi().then(async d => { for (const w of missing) { const e = await d.entry(w).catch(() => null), g = e?.senses?.[0]?.g; if (g) out.querySelectorAll(`.g[data-w="${CSS.escape(w)}"]`).forEach(el => { el.textContent = g; }); } }, () => {});
   };
-  input.addEventListener('input', () => { A.text = input.value; grow(); });
+  // it answers while the learner types or pastes
+  let due = 0; input.addEventListener('input', () => { A.text = input.value; grow(); clearTimeout(due); due = setTimeout(() => { const v = input.value.trim(); if (/[\u3400-\u9fff]/.test(v)) { if (v !== shown) run(); } else { shown = ''; out.innerHTML = ''; } }, 260); });
   input.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); input.blur(); run(); } });
   clr.onclick = () => { input.value = ''; A.text = ''; shown = ''; out.innerHTML = ''; grow(); input.focus(); };
-  go.onclick = run;
   $('.ctryrow').onclick = e => { const b = e.target.closest('[data-try]'); if (b) { input.value = TRY[+b.dataset.try]; grow(); run(); } };
   loadLex().catch(() => {});
   grow(); if (A.text) run();

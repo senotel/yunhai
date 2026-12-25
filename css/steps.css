@@ -135,7 +135,7 @@ i.off,i.fix{font-style:normal}
 .back2 .kick{font-size:15px;font-weight:500;color:var(--muted)}.back2 h1{text-wrap:balance}
 .prog.wide{width:min(100%,240px);margin:14px auto 6px}
 .back2 .btn .ic{width:13px;height:13px;margin-left:6px;opacity:.7}
-#sheet .seg[data-o=lspeed]{margin-bottom:20px}.lmenu .switch{margin-left:8px}
+.panel+.lmenu{margin-top:14px}.lmenu button>.ic{color:var(--ink)}.lmenu .switch{margin-left:8px}
 .foot.result.hm{--wash:var(--card);--tone:var(--ink)}
 
 /* ---------- speaking from memory ---------- */
@@ -204,3 +204,5 @@ html,body{overscroll-behavior:none}
 @media (max-height:780px){.foot.result .lab.right1{margin-top:8px;padding-top:8px}.foot.result .lab.yours,.foot.result .lab.right1{margin-bottom:3px}.foot.result .full>p.why{margin-top:8px;padding:8px 11px;font-size:14.5px;line-height:1.35}.foot.result .rh{margin-bottom:8px}.lab.said{margin-top:9px}}
 .full>.mineb+p.why{margin-top:8px}
 .foot.result.more:not(.low):not(.drag) .res{-webkit-mask-image:linear-gradient(#000 calc(100% - 46px),transparent);mask-image:linear-gradient(#000 calc(100% - 46px),transparent)}
+/* the opening question stands in the middle, like the word it leads to */
+.hookc,.hookh{text-align:center;text-wrap:balance}

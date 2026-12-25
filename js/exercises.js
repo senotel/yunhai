@@ -504,8 +504,10 @@ function plan(node, unit, byKey, ctx) {
   // A lesson someone designed in Discover (js/made.js): the kinds of teaching they chose, in their order (ctx.flow)
   if (node === 'z') {
     const ws = groups[0], some = (f, n = ws.length) => mix(ws).slice(0, n).map(f).filter(Boolean), chunks = a => { const o = []; for (let i = 0; i < a.length; i += 5) o.push(a.slice(i, i + 5)); if (o.length > 1 && o.at(-1).length < 3) o.at(-2).push(...o.pop()); return o; };
+    // a film's line may come with no translation: then the word is not asked for inside it
+    const told = ws.filter(w => w.s.e), some2 = f => mix(told).map(f).filter(Boolean);
     const BLOCK = {
-      words: () => ws.flatMap((w, i) => { unseen = ws.slice(i + 1); const r = [{ type: 'word', k: w.k }, meaning(w), !ctx.flow.includes('fill') && ws[i - 1] && cloze(ws[i - 1])]; unseen = []; return r; }),
+      words: () => ws.flatMap((w, i) => { unseen = ws.slice(i + 1); const r = [{ type: 'word', k: w.k }, meaning(w), !ctx.flow.includes('fill') && ws[i - 1]?.s.e && cloze(ws[i - 1])]; unseen = []; return r; }),
       // words that are slipping: the ones missed are shown again, a word apart, then met in a sentence, then written from memory; one that
       // held is only asked for once. ctx.held: key => the word was right the last time
       again: () => {
@@ -519,10 +521,10 @@ function plan(node, unit, byKey, ctx) {
         const last = [...ws].sort((a, b) => size(a.s) - size(b.s)).map(w => build(w, 2)).find(s => s && s.k !== all.at(-1)?.k); return last ? [...all, last] : all;
       },
       pairs: () => { const r = chunks(mix(ws)).map(g => sets(pairs(g, 5, true), ...(ear ? ['sm'] : []))).filter(Boolean); return r.length ? r : some(meaning); },   // (words too alike to be told apart are asked one by one)
-      listen: () => some(listen), fill: () => some(w => cloze(w)), read: () => some((w, i) => gist(w, i % 2 ? 'zh' : 'en', ws)),
-      build: () => [...ws].sort((a, b) => size(a.s) - size(b.s)).map(w => build(w, 2)), type: () => some(w => type(w)), check: () => some(meaning),
+      listen: () => some(listen), fill: () => some2(w => cloze(w)), read: () => some2((w, i) => gist(w, i % 2 ? 'zh' : 'en', told)),
+      build: () => [...told].sort((a, b) => size(a.s) - size(b.s)).map(w => build(w, 2)), type: () => some(w => w.s.e ? type(w) : spell(w)), check: () => some(meaning),
       write: () => some(w => { const c = [...w.w].find(c => ink.has(c)); return c && { type: 'write', k: w.k, c }; }, 5),
-      speak: () => [...ws].filter(w => w.s.t.length <= 18).sort((a, b) => size(a.s) - size(b.s)).slice(0, 5).map(w => ({ type: 'speak', k: w.k, pass: 1 })), pic: () => some(w => picword(w, ws))
+      speak: () => [...told].filter(w => w.s.t.length <= 18).sort((a, b) => size(a.s) - size(b.s)).slice(0, 5).map(w => ({ type: 'speak', k: w.k, pass: 1 })), pic: () => some(w => picword(w, ws))
     };
     return (ctx.flow || []).flatMap(b => BLOCK[b]?.() || []).filter(Boolean);
   }

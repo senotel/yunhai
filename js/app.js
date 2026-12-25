@@ -14,6 +14,7 @@ import { me } from './pages.js';
 import { streakPage, xpPage } from './progress.js';
 import { settings, inbox, applyPrefs, unread } from './settings.js';
 import { setPage, ownCards } from './sets.js';
+import { filmWords } from './made.js';
 import { tabAt } from './tabs.js';
 import { paintDisplay } from './display.js';
 import { $, $$, D, main, loadCourse, nodeOf, dueCards, closeSheet, hidePop } from './core.js';
@@ -61,7 +62,7 @@ function onBack() {
   if (page === 'tools') return key.split('.').length > 2 ? key.split('.').slice(0, -1).join('.') : 'cloud';
   if (key.startsWith('cloud.analyzer.')) return 'cloud.check';   // a checked sentence taken apart
   if ((page === 'cloud' || page === 'progress') && key !== page) return key.split('.').slice(0, -1).join('.');   // cloud.explorer.<word>, cloud.explorer, cloud
-  if (page === 'settings' && key !== 'settings') return key === 'settings.licences' ? 'settings.more' : 'settings';
+  if (page === 'settings' && key !== 'settings') return ['settings.licences', 'settings.reports'].includes(key) ? 'settings.more' : 'settings';
   return UP[page] || (page === 'streak' || page === 'xp' ? (tab === 'learn' ? 'learn' : tab) : 'learn');
 }
 const layered = () => $('#sheet').open || !$('#pop').hidden || !!$('.course:not(.bye)') || document.body.classList.contains('playing');
@@ -74,6 +75,8 @@ loadCourse().then(() => {
   const [uid, n] = decodeURIComponent(location.hash.slice(1)).split('.');
   if (!live && location.hash && uid !== 'get' && !(D.unit[uid] && nodeOf(uid + '.' + n))) history.replaceState(null, '', location.pathname + location.search);
   setTimeout(() => import('./speech.js').then(m => m.ahead()).catch(() => {}), 2500);   // what checks speech comes over by itself while the learner does something else
-  ownCards(); start(location.hash, route, onBack, layered); route();
+  // the dictionary too, so that the first search answers at the first letter
+  if (!navigator.connection?.saveData) setTimeout(() => (self.requestIdleCallback || setTimeout)(() => { import('./dictionary.js').then(m => m.ready()).catch(() => {}); import('./cloud-lex.js').then(m => m.loadLex()).catch(() => {}); }), 4500);
+  ownCards(); filmWords(); start(location.hash, route, onBack, layered); route();
   connect(() => { applyPrefs(); paintDisplay(); ownCards(); redraw(); });
 }).catch(e => { console.error(e); main.innerHTML = '<div class="page"><h1>The course didn’t load</h1><p>Check your connection, then reload the page.</p></div>'; });
