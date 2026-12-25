@@ -20,7 +20,7 @@ const plain = s => s.t.join(''), need = s => s.t.filter(t => !isPunct(t)), sorte
 const perm = (a, n, where) => assert.deepEqual(sorted(a), Array.from({ length: n }, (_, i) => i), where);
 const holds = (tiles, want, where) => { const have = [...tiles]; for (const t of want) { const j = have.indexOf(t); assert.ok(j >= 0, `${where}: no tile for ${t}`); have.splice(j, 1); } return have; };
 const stopsOf = u => [...NODES.filter(n => n.type !== 'cards').map(n => n.n), ...(u.chars.length ? [CHARS.n] : [])];
-const RANGE = { l: [10, 26], p1: [8, 18], p2: [8, 18], p3: [8, 24], p4: [8, 21], r: [14, 27], x: [10, 10], d: [6, 10], s: [5, 8], k: [8, 12], c: [3, 21] };
+const RANGE = { l: [10, 29], p1: [8, 18], p2: [8, 20], p3: [8, 24], p4: [8, 21], r: [14, 27], x: [10, 10], d: [6, 10], s: [5, 8], k: [8, 14], c: [3, 21] };
 const sort = w => w.pos.replace(/[（）()]/g, '').split('、')[0];
 const twin = (a, b) => a !== b && (alike(a.g, b.g) || (sort(a) === sort(b) && [...a.w].some(c => b.w.includes(c))));
 const EASYC = JSON.parse(fs.readFileSync(new URL('../data/above.json', import.meta.url))).easy;
@@ -151,12 +151,13 @@ function checkStop(q, id, u, audio) {
   assert.ok(twice.length <= 1, where);
   if (kind === 'l') {
     const ks = G[n - 1], g = u.lessons[n - 1].grammar;
-    assert.equal(q[0].type === 'lead', n === 1, where); assert.equal(q.some(s => s.type === 'grammar'), !!g, where);
+    assert.equal(q[0].type, u.open?.[n - 1] ? 'hook' : n === 1 ? 'lead' : 'word', where); assert.equal(q.some(s => s.type === 'grammar'), !!g, where);
     assert.ok(!q.some(s => s.type === 'guess'), `${where}: a word is asked about before it is shown`);
     for (const k of ks) {
       const first = q.findIndex(s => (s.k === k || s.ks?.includes(k)) && s.type !== 'guess');
       assert.equal(q[first].type, 'word', `${where}: ${k} is asked before it is shown`);
-      assert.ok(q[first + 1].type === 'meaning' && q[first + 1].k === k, `${where}: ${k} isn't recognised right after it is shown`);
+      // the first check comes after another word has been met (the last word has none after it), and soon
+      const ck = q.findIndex(s => s.type === 'meaning' && s.k === k && !s.due); assert.ok(ck > first && ck <= first + 4 && (k === ks.at(-1) || q.slice(first + 1, ck).some(s => s.type === 'word')), `${where}: ${k} is first checked ${ck - first} steps after it is shown`);
       assert.ok(has(k, 'cloze') || q.some(s => s.type === 'gist' && s.of === k), `${where}: ${k} is never used in a sentence`);
     }
     // interleaved: the second word is shown before the first comes back in a sentence
@@ -173,28 +174,30 @@ function checkStop(q, id, u, audio) {
     assert.ok(q.filter(s => s.k != null && !s.due).every(s => ks.includes(s.k)), `${where} asks for another lesson's word`);
     assert.equal(q.filter(s => s.type === 'order' && s.k).length, 1, `${where}: one sentence is built`);
     // nothing is typed or spoken in the stop where a word is first met
-    assert.ok(!q.some(s => ['type', 'spell', 'speak', 'chat'].includes(s.type) && !s.due), `${where}: ${types}`);
+    assert.ok(!q.some(s => ['type', 'speak', 'chat'].includes(s.type) && !s.due), `${where}: ${types}`);
+    // two of its words at most are recalled from their meaning, well after they were shown
+    const sp = q.filter(s => s.type === 'spell'); assert.ok(sp.length <= 2, where); for (const s of sp) assert.ok(q.indexOf(s) - q.findIndex(x => x.type === 'word' && x.k === s.k) > 4, `${where}: ${s.k} is recalled too soon`);
   }
   const only = (...ts) => assert.ok(q.every(s => s.due || ts.includes(s.type)), `${where}: ${types}`);
   if (id === 'p1') { only('pairs', 'listen', 'hear', 'type'); for (const k of G[0]) assert.ok((!audio || has(k, 'listen') || q.some(s => s.type === 'pairs' && s.ks.includes(k))) && has(k, 'type'), `${where}: ${k} is not heard and typed`); }
-  if (id === 'p2') { only('order', 'chat', 'reply', 'meaning'); for (const k of [...G[0], ...G[1]]) assert.ok(q.some(s => s.type === 'order' && s.k === k) || stepsFor('l' + (G[0].includes(k) ? 1 : 2), u, byKey, ctxOf(units.indexOf(u), seeded(1))).some(s => s.type === 'order' && s.k === k), `${where}: ${k} is never built`); }
+  if (id === 'p2') { only('order', 'chat', 'reply', 'meaning', 'spell'); for (const k of [...G[0], ...G[1]]) assert.ok(q.some(s => ['order', 'spell'].includes(s.type) && s.k === k) || stepsFor('l' + (G[0].includes(k) ? 1 : 2), u, byKey, ctxOf(units.indexOf(u), seeded(1))).some(s => s.type === 'order' && s.k === k), `${where}: ${k} is never built`); }
   if (id === 'p3') {
     // real handwriting: each chosen character goes through every stage in order, then whole words into a sentence
     const typed = q.filter(s => s.type !== 'write'); q = q.filter(s => s.type === 'write');
     const each = q.filter(s => !s.all), whole = q.filter(s => s.all), n = each.length / WRITING.stages.length;
     assert.ok(n <= WRITING.chars && Number.isInteger(n), `${where}: ${n} characters by hand`);
     // typing only stands in where there is too little stroke data, and that is rare
-    if (n >= 2) assert.equal(typed.length, 0, where); else { p3typed++; assert.ok(typed.every(s => ['spell', 'type'].includes(s.type)), where); }
+    if (n >= 2) assert.ok(typed.length <= 2 && typed.every(s => s.type === 'spell' && G[2].includes(s.k)), where); else { p3typed++; assert.ok(typed.every(s => ['spell', 'type'].includes(s.type)), where); }
     if (!n) return;
     for (let i = 0; i < n; i++) { const mine = each.slice(i * WRITING.stages.length, (i + 1) * WRITING.stages.length); assert.deepEqual(mine.map(s => s.stage), WRITING.stages, where); assert.equal(new Set(mine.map(s => s.c)).size, 1, where); assert.ok(G.slice(0, 3).flat().includes(mine[0].k), where); }
     assert.equal(new Set(each.map(s => s.c)).size, n, `${where}: a character twice`);
     assert.ok(whole.length >= (u.lessons.some(l => l.hand) ? 0 : 1) && whole.length <= WRITING.words && whole.every(s => s.stage === 'word' && each.some(e => e.k === s.k)) && (!whole.length || q.indexOf(whole[0]) === each.length), `${where}: the words come last`);
   }
-  if (id === 'p4') { only('reply', 'hear', 'say', 'chat', 'cloze', 'meaning', 'type'); assert.ok(q.filter(s => s.type === 'reply').length >= 2 && q.filter(s => s.type === 'chat').length >= 2, `${where}: ${types}`); }
+  if (id === 'p4') { only('reply', 'hear', 'say', 'chat', 'cloze', 'meaning', 'type', 'spell'); assert.ok(q.filter(s => s.type === 'reply').length >= 2 && q.filter(s => s.type === 'chat').length >= 2, `${where}: ${types}`); }
   if (kind === 'r') {
     const [a, b] = [G[n * 2 - 2], G[n * 2 - 1]];
     for (const k of [...a, ...b]) assert.ok(q.some(s => s.k === k && s.type !== 'pairs'), `${where}: ${k} is left out`);
-    for (const k of b) assert.ok(n === 1 ? has(k, 'listen', 'type', 'meaning') : has(k, 'spell', 'type'), `${where}: ${k}`);
+    for (const k of b) assert.ok(n === 1 ? has(k, 'listen', 'type', 'meaning', 'cloze') : has(k, 'spell', 'type'), `${where}: ${k}`);
     if (n === 2) for (const k of a) assert.ok(has(k, 'order', 'cloze'), `${where}: ${k}`);
     assert.ok(new Set(q.map(s => s.type)).size >= (audio ? 8 : 7), `${where}: ${types}`);
     // three short matching rounds, spread out: two by ear, then one by eye; never more than a quarter of the stop
@@ -208,7 +211,7 @@ function checkStop(q, id, u, audio) {
   if (kind === 'x') assert.match(types, /^(caption order ){4}order order$/, where);
   if (kind === 'd') assert.match(types, /^dialogue question( order)? question( cloze| meaning){0,2} dialogue question( order)? question$/, where);
   if (kind === 's') assert.match(types, /^story question( cloze)?( meaning| cloze)? question( order)?( meaning| cloze)? question$/, where);
-  if (kind === 'k') { const p1 = q.filter(s => s.pass === 1), p2 = q.filter(s => s.pass === 2); only('speak'); assert.ok(p1.length >= 4 && q.indexOf(p2[0]) === p1.length, where); assert.deepEqual(sorted(p1.map(s => s.k)), sorted(p2.map(s => s.k)), where); }
+  if (kind === 'k') { const p1 = q.filter(s => s.pass === 1), p2 = q.filter(s => s.pass === 2); only('speak', 'picword'); assert.ok(p1.length >= 4 && q.indexOf(p2[0]) > q.indexOf(p1.at(-1)) && q.length - p1.length * 2 <= 2, where); assert.deepEqual(sorted(p1.map(s => s.k)), sorted(p2.map(s => s.k)), where); }
   if (kind === 'c') u.chars.forEach((c, i) => { const mine = q.filter(s => s.n === i && s.type !== 'write').map(s => s.type); assert.deepEqual(mine.slice(0, 3), ['char', 'part', 'join'], `${where}: ${c.c}`); });
 }
 const taughtAt = (u, id) => { const kind = id[0], n = +id.slice(1); return new Set(u.lessons.slice(0, kind === 'l' || kind === 'p' ? n : kind === 'r' || kind === 't' ? n * 2 : 4).flatMap(l => l.words)); };
@@ -252,11 +255,32 @@ light('every word is met, then recalled across the chapter as the plan says', ()
       assert.ok(at.length >= (g < 3 ? 3 : 2), `${where} is recalled in only ${at.join(' ')}`);
       assert.ok(at.includes(g < 2 ? 'r1' : 'r2'), `${where} misses its pit stop`);
       assert.ok(made.length, `${where} is only ever chosen, never built or typed`);
-      assert.ok(at.flatMap(inStop).some(s => ['listen', 'type', 'hear'].includes(s.type) || (s.type === 'pairs' && !s.see)) || g > 1, `${where} is never recalled by ear`);
+      assert.ok(at.flatMap(inStop).some(s => ['listen', 'hear'].includes(s.type) || (s.type === 'pairs' && !s.see)) || g > 1, `${where} is never recalled by ear`);
       // the word turns up in exercises of at least three kinds
       assert.ok(new Set(at.flatMap(inStop).map(s => s.type)).size >= 3, `${where}: ${at.flatMap(inStop).map(s => s.type).join(' ')}`);
     }));
   });
+});
+light('a word is practised in two sentences, and recalled from its meaning', () => {
+  let two = 0, had = 0; units.forEach((u, i) => {
+    const rnd = seeded(41 + i), use = {}, bare = new Set(), often = {}, mine = u.lessons.flatMap(l => l.words);
+    for (const n of NODES.filter(n => n.type !== 'cards')) for (const s of stepsFor(n.n, u, byKey, ctxOf(i, rnd))) {
+      if (s.due || SHOWN.has(s.type)) continue; if (s.type === 'spell') bare.add(s.k);
+      for (const x of sents(s, u, byKey)) for (const k of mine) if (x.t.includes(byKey[k].w)) (use[k] ||= new Set()).add(plain(x));
+      if (['cloze', 'type', 'order', 'speak'].includes(s.type) && s.pass !== 2) { const t = plain(s.s || byKey[s.k].s); often[t] = (often[t] || 0) + 1; }
+    }
+    const ws = u.lessons.flatMap(l => l.words), more = mores[Math.floor(i / 6)].s;
+    for (const k of ws) if (more[k]) { had++; if (use[k]?.size > 1) two++; }
+    assert.ok(bare.size >= Math.min(6, ws.length / 3), `${u.id}: only ${bare.size} words are recalled from their meaning`);
+    for (const [t, c] of Object.entries(often)) assert.ok(c <= 5, `${u.id}: “${t}” is worked on ${c} times`);
+  });
+  assert.ok(two / had > .95, `${two} of ${had} words are practised in both of their sentences`);
+});
+light('a night later, the words of the chapter come first', () => {
+  const u = units[0], ks = u.lessons[0].words, q = stepsFor('l2', u, byKey, ctxOf(0, seeded(3), { warm: [...ks, 'x'] }));
+  assert.deepEqual(q.slice(0, 4).map(s => s.warm ? s.k : s.type), ['hook', ...ks.slice(0, 3)]); assert.ok(q.slice(1, 4).every(s => ['spell', 'type'].includes(s.type)));
+  const plainQ = stepsFor('l2', u, byKey, ctxOf(0, seeded(3))); assert.equal(q.length, plainQ.length + 3);
+  for (const id of ['r1', 't1', 'v']) assert.ok(!stepsFor(id, u, byKey, ctxOf(0, seeded(3), { warm: ks })).some(s => s.warm), id);
 });
 light('review places are filled from the memory schedule, and twins wait until both are known', () => {
   const i = 20, u = units[i], older = words.slice(0, 200).filter((_, j) => j % 23 === 0).map(w => w.k);

@@ -7,6 +7,8 @@ const { state } = store;
 /* ---------- one schedule for lessons and cards ---------- */
 // Older words a stop should bring back, most urgent first. A chapter's own words are left to the chapter.
 export const dueFor = (unitId, byKey, n = 8) => dueList(state.cards, Date.now(), { n, skip: k => !byKey[k] || byKey[k].u === unitId });
+// This chapter's own words that a night has passed over and that are not safe yet, longest ago first
+export const warmFor = (unitId, byKey) => Object.entries(state.cards).filter(([k, c]) => byKey[k]?.u === unitId && c.t && store.today(c.t) < store.today() && !settled(c)).sort((a, b) => a[1].t - b[1].t).map(([k]) => k);
 // recalled on two separate days
 export const known = k => settled(state.cards[k]);
 // One first try at a word. made: it was built, typed, written or said (not picked from choices), with no hint.
