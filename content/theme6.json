@@ -12,8 +12,8 @@
       {
        "k": "旅行社",
        "g": "travel agency",
-       "s": "我 在 旅行社 报 了 一 个 去 云南 的 旅行团 。",
-       "e": "I signed up for a tour to Yunnan at a travel agency.",
+       "s": "我 在 旅行社 买 了 两 张 去 云南 的 机票 。",
+       "e": "I bought two plane tickets to Yunnan at the travel agency.",
        "x": [
         "加油站",
         "洗手间"
@@ -67,13 +67,15 @@
        "x": [
         "国内",
         "路口"
-       ]
+       ],
+       "s2": "我 哥哥 在 海外 工作 ， 一 年 回来 一 次 。",
+       "e2": "My older brother works overseas and comes back once a year."
       },
       {
        "k": "欧洲",
        "g": "Europe",
-       "s": "他们 打算 去 欧洲 旅行 ， 第一 站 是 法国 巴黎 。",
-       "e": "They plan to travel to Europe; the first stop is Paris, France.",
+       "s": "他们 打算 去 欧洲 旅行 ， 第一 站 是 法国 。",
+       "e": "They're planning a trip to Europe; the first stop is France.",
        "x": [
         "非洲",
         "亚洲"
@@ -82,8 +84,8 @@
       {
        "k": "非洲",
        "g": "Africa",
-       "s": "她 在 非洲 的 肯尼亚 当 过 两 年 汉语 老师 。",
-       "e": "She spent two years as a Chinese teacher in Kenya, in Africa.",
+       "s": "她 在 非洲 当 过 两 年 汉语 老师 。",
+       "e": "She taught Chinese in Africa for two years.",
        "x": [
         "欧洲",
         "亚洲"
@@ -92,8 +94,8 @@
       {
        "k": "前往",
        "g": "to go to, to leave for (formal)",
-       "s": "代表们 明天 一早 坐 飞机 前往 广州 开会 。",
-       "e": "The delegates will fly to Guangzhou for a meeting early tomorrow.",
+       "s": "经理 明天 一早 坐 飞机 前往 广州 开会 。",
+       "e": "The manager is flying to Guangzhou first thing tomorrow for a meeting.",
        "x": [
         "来自",
         "属于"
@@ -361,8 +363,8 @@
       {
        "k": "时差",
        "g": "time difference; jet lag",
-       "s": "纽约 和 北京 有 十几 个 小时 的 时差 ， 打 电话 不 方便 。",
-       "e": "There's a time difference of over ten hours between New York and Beijing, so phoning is awkward.",
+       "s": "美国 和 中国 有 十 几 个 小时 的 时差 ， 打 电话 不 方便 。",
+       "e": "America and China are more than ten hours apart, so phoning isn't easy.",
        "x": [
         "护照",
         "体重"
@@ -381,8 +383,8 @@
       {
        "k": "登",
        "g": "to climb, to mount; to board",
-       "s": "他们 花 了 三 个 小时 才 登 上 山顶 。",
-       "e": "It took them three hours to reach the top of the mountain.",
+       "s": "他们 花 了 三 个 小时 才 登 上 那 座 山 。",
+       "e": "It took them three hours to climb that mountain.",
        "x": [
         "敲",
         "关"
@@ -396,7 +398,9 @@
        "x": [
         "降",
         "睡"
-       ]
+       ],
+       "s2": "早上 五 点 多 ， 太阳 从 海 上 升 起来 了 。",
+       "e2": "Just after five in the morning, the sun rose from the sea."
       },
       {
        "k": "将近",
@@ -416,7 +420,9 @@
        "x": [
         "毕业",
         "出生"
-       ]
+       ],
+       "s2": "我们 在 上海 停留 了 三 天 。",
+       "e2": "We stopped in Shanghai for three days."
       },
       {
        "k": "里头",
@@ -909,8 +915,8 @@
       {
        "k": "车辆",
        "g": "vehicles",
-       "s": "前方 修路 ， 来往 的 车辆 请 走 右边 。",
-       "e": "Roadworks ahead. Passing vehicles, please keep right.",
+       "s": "前方 修路 ， 请 车辆 走 右边 。",
+       "e": "Roadworks ahead. Vehicles, please keep right.",
        "x": [
         "飞机",
         "顾客"
@@ -1831,8 +1837,8 @@
       {
        "k": "移动",
        "g": "to move (change position)",
-       "s": "台风 正在 慢慢 向 北 移动 ， 明天 这里 会 下 大雨 。",
-       "e": "The typhoon is slowly moving north; there'll be heavy rain here tomorrow.",
+       "s": "大雨 正在 慢慢 向 北 移动 ， 明天 这里 会 下雨 。",
+       "e": "The heavy rain is moving slowly north; it will rain here tomorrow.",
        "x": [
         "学习",
         "成功"
@@ -1861,8 +1867,8 @@
       {
        "k": "向上",
        "g": "upward; to go up",
-       "s": "沿 着 这 条 小路 向上 走 ， 就 能 到 山顶 。",
-       "e": "Walk up along this path and you'll reach the top.",
+       "s": "沿着 这 条 小路 向上 走 ， 就 能 看见 那 座 桥 。",
+       "e": "Follow this path upwards and you'll see the bridge.",
        "x": [
         "互相",
         "从前"

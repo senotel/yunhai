@@ -183,13 +183,16 @@ sheet.addEventListener('click', e => { if (e.target === sheet || e.target.closes
 // every sheet is dragged the same way (js/sheet-drag.js): it follows the finger and leaves, or springs back, in one motion
 sheetDrag(sheet, { close: closeSheet });
 
+// the HSK level of a word, for its bubble; the list comes over while nothing else is going on
+const LVL = new Map(); setTimeout(() => fetch('data/hsk.json').then(r => r.json()).then(d => { for (const [lv, ws] of Object.entries(d)) for (const w of ws.split(' ')) if (!LVL.has(w)) LVL.set(w, lv.replace('-', '–')); }).catch(() => {}), 900);
+const levelOf = t => D.byWord[t] ? '5' : LVL.get(t);
 export function hidePop() { if (pop.hidden) return; pop.hidden = true; $$('.tok.sel').forEach(x => x.classList.remove('sel')); }
 function showPop(el) {
   const t = el.dataset.t, { w, g, main: taught, more } = senseOf(t, el.dataset.p, el.dataset.m == null ? null : +el.dataset.m), host = el.closest('dialog') || document.body;
   // exactly this word is outlined while its bubble is open, and it is said at once
   $$('.tok.sel').forEach(x => x.classList.remove('sel')); el.classList.add('sel'); speak(t);
   if (pop.parentNode !== host) host.append(pop);
-  pop.innerHTML = `<div class="ph"><span class="pw"><small>${esc(el.dataset.p)}</small><b lang="zh-CN">${esc(t)}</b></span>${say(t)}${w ? starBtn(w.k) : ''}</div><p>${w && taught && pos(w.pos) ? `<i>${esc(pos(w.pos))}</i> ` : ''}${esc(g || 'No entry')}</p>${more.length ? `<div class="also"><b>It can also mean</b>${more.slice(0, 4).map(([r, m]) => `<span>${r ? `<i>${esc(r)}</i> ` : ''}${esc(m)}</span>`).join('')}</div>` : ''}`;
+  pop.innerHTML = `<div class="ph"><span class="pw"><small>${esc(el.dataset.p)}</small><b lang="zh-CN">${esc(t)}</b></span>${levelOf(t) ? `<em class="plv num">HSK ${levelOf(t)}</em>` : ''}${say(t)}${w ? starBtn(w.k) : ''}</div><p>${w && taught && pos(w.pos) ? `<i>${esc(pos(w.pos))}</i> ` : ''}${esc(g || 'No entry')}</p>${more.length ? `<div class="also"><b>It can also mean</b>${more.slice(0, 4).map(([r, m]) => `<span>${r ? `<i>${esc(r)}</i> ` : ''}${esc(m)}</span>`).join('')}</div>` : ''}`;
   pop.hidden = false; pop.style.left = pop.style.top = '0'; pop.style.animation = 'none';
   // inside a sheet "fixed" is measured from the sheet, so find where 0,0 really is; the bubble then grows out of the word
   const o = pop.getBoundingClientRect(), r = el.getBoundingClientRect(), mid = r.left + r.width / 2;

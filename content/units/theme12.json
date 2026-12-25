@@ -4,7 +4,8 @@
   {
    "id": "1a",
    "en": "Plan an event",
-   "zh": "准备一场晚会", "goal": "Plan a show: the name, the songs, the guests and who is good at what.",
+   "zh": "准备一场晚会",
+   "goal": "Plan a show: the name, the songs, the guests and who is good at what.",
    "icon": "🥁",
    "lead": {
     "en": "You have promised the whole street a music night. So far you have a name, a drum and a neighbour who says he can sing. He can't.",
@@ -241,7 +242,8 @@
   {
    "id": "1b",
    "en": "Talk about clothes and an exhibition",
-   "zh": "说服装，看展览", "goal": "Describe outfits, styles and colours, and what is on show.",
+   "zh": "说服装，看展览",
+   "goal": "Describe outfits, styles and colours, and what is on show.",
    "icon": "👗",
    "lead": {
     "en": "The show is on Saturday and your costume has just arrived. It is three sizes too small, extremely shiny, and there is no plan B.",
@@ -474,7 +476,8 @@
   {
    "id": "2a",
    "en": "Talk about filming and photographs",
-   "zh": "说拍摄和照片", "goal": "Talk about a director, a shoot, a scene and the people in an old photograph.",
+   "zh": "说拍摄和照片",
+   "goal": "Talk about a director, a shoot, a scene and the people in an old photograph.",
    "icon": "🎬",
    "lead": {
     "en": "A film crew has been following you since breakfast. You have poured the same cup of tea eleven times, and you have not looked natural once.",
@@ -707,7 +710,8 @@
   {
    "id": "2b",
    "en": "Review a film or a performer",
-   "zh": "评价电影和演员", "goal": "Say what you thought of a film, a role and a performance, and talk about training.",
+   "zh": "评价电影和演员",
+   "goal": "Say what you thought of a film, a role and a performance, and talk about training.",
    "icon": "🥋",
    "lead": {
     "en": "You saw a kung fu film on Friday, left feeling unbeatable, and signed up for lessons. It is now Monday, and you cannot get down the stairs.",
@@ -935,7 +939,8 @@
   {
    "id": "3a",
    "en": "Follow a sports match",
-   "zh": "看比赛，说比分", "goal": "Follow a match: the score, the referee, who is ahead and who won.",
+   "zh": "看比赛，说比分",
+   "goal": "Follow a match: the score, the referee, who is ahead and who won.",
    "icon": "🏆",
    "lead": {
     "en": "It is the final. Half the street is in your living room, the score is nil-nil, and with one minute to go your television has frozen.",
@@ -1163,7 +1168,8 @@
   {
    "id": "3b",
    "en": "Describe a show and its audience",
-   "zh": "说演出和观众", "goal": "Describe a stage, the lights, a speech and the applause.",
+   "zh": "说演出和观众",
+   "goal": "Describe a stage, the lights, a speech and the applause.",
    "icon": "🎭",
    "lead": {
     "en": "Five minutes until the show begins. Your stage is the size of a double bed, and six dancers are waiting to stand on it. One of them has brought a ribbon.",

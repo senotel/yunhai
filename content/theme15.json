@@ -341,8 +341,8 @@
       {
        "k": "建造",
        "g": "to build, to make (buildings, ships)",
-       "s": "工人们 用 了 五 年 时间 才 建造 完 这 艘 大 船 。",
-       "e": "It took the workers five years to finish building this big ship.",
+       "s": "工人 们 用 了 五 年 时间 才 建造 完 这 座 大桥 。",
+       "e": "It took the workers five years to finish building this bridge.",
        "x": [
         "邀请",
         "解释"
@@ -904,8 +904,8 @@
       {
        "k": "传说",
        "g": "it is said, legend has it; legend",
-       "s": "传说 很 久 以前 ， 这 座 山 上 住 着 一 位 神仙 。",
-       "e": "Legend has it that long ago an immortal lived on this mountain.",
+       "s": "传说 很久 以前 ， 这 座 山 上 住 着 一 位 老人 。",
+       "e": "Legend has it that long ago an old man lived on this mountain.",
        "x": [
         "邀请",
         "建议"

@@ -27,7 +27,9 @@
        "x": [
         "昆虫",
         "乘客"
-       ]
+       ],
+       "s2": "这儿 的 居民 都 认识 他 。",
+       "e2": "The residents here all know him."
       },
       {
        "k": "居住",
@@ -52,8 +54,8 @@
       {
        "k": "派出所",
        "g": "local police station",
-       "s": "他 捡到 一 个 钱包 ， 马上 交 给 了 附近 的 派出所 。",
-       "e": "He found a wallet and handed it in at the nearby police station at once.",
+       "s": "他 在 路 上 发现 一 个 钱包 ， 马上 交 给 了 附近 的 派出所 。",
+       "e": "He found a wallet in the street and handed it straight to the local police station.",
        "x": [
         "厨房",
         "沙漠"
@@ -82,8 +84,8 @@
       {
        "k": "报警",
        "g": "to call the police, to report to the police",
-       "s": "他 发现 家里 进 了 小偷 ， 赶紧 打 电话 报警 。",
-       "e": "Discovering that a thief had been in the house, he quickly called the police.",
+       "s": "他 发现 家里 进 了 坏人 ， 赶紧 打 电话 报警 。",
+       "e": "He found that someone had broken into his home and quickly called the police.",
        "x": [
         "请客",
         "点菜"
@@ -97,7 +99,9 @@
        "x": [
         "味道",
         "心情"
-       ]
+       ],
+       "s2": "请 先 说明 你 的 身份 。",
+       "e2": "Please say who you are first."
       }
      ],
      "grammar": {
@@ -772,8 +776,8 @@
       {
        "k": "证据",
        "g": "evidence, proof",
-       "s": "没有 证据 ， 你 不 能 随便 说 他 偷 了 东西 。",
-       "e": "Without evidence, you can't just say he stole something.",
+       "s": "没有 证据 ， 你 不能 随便 说 他 拿 了 东西 。",
+       "e": "Without evidence you can't just say he took something.",
        "x": [
         "工资",
         "地位"
@@ -1552,8 +1556,8 @@
       {
        "k": "人民",
        "g": "the people",
-       "s": "这 位 总理 一生 都 在 为 人民 服务 。",
-       "e": "This premier served the people all their life.",
+       "s": "这 位 医生 一生 都 在 为 人民 服务 。",
+       "e": "This doctor has served the people all his life.",
        "x": [
         "敌人",
         "事故"
@@ -1739,7 +1743,9 @@
        "x": [
         "个别",
         "唯一"
-       ]
+       ],
+       "s2": "感谢 广大 顾客 的 支持 。",
+       "e2": "Thank you to all our customers for your support."
       },
       {
        "k": "改进",
@@ -1836,8 +1842,8 @@
       {
        "k": "破坏",
        "g": "to destroy, to damage",
-       "s": "如果 把 树 都 砍掉 ， 会 破坏 自然 环境 。",
-       "e": "Cutting down all the trees would damage the natural environment.",
+       "s": "如果 随便 扔 垃圾 ， 会 破坏 自然 环境 。",
+       "e": "Dropping litter carelessly harms the natural environment.",
        "x": [
         "改善",
         "遵守"

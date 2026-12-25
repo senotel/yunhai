@@ -42,8 +42,8 @@
       {
        "k": "豆浆",
        "g": "soy milk",
-       "s": "这 杯 豆浆 是 用 黄豆 做 的 ， 没有 加 糖 。",
-       "e": "This cup of soy milk is made from soybeans, with no added sugar.",
+       "s": "这 杯 豆浆 是 早上 刚 做 的 ， 没有 加 糖 。",
+       "e": "This soya milk was made fresh this morning, with no sugar.",
        "x": [
         "绿茶",
         "果汁"
@@ -214,8 +214,8 @@
       {
        "k": "豆腐",
        "g": "tofu, bean curd",
-       "s": "豆腐 是 用 黄豆 做 的 ， 牙 不 好 的 老人 也 能 吃 。",
-       "e": "Tofu is made from soybeans; even old people with bad teeth can eat it.",
+       "s": "豆腐 很 软 ， 牙 不好 的 老人 也 能 吃 。",
+       "e": "Tofu is soft, so even older people with bad teeth can eat it.",
        "x": [
         "黄瓜",
         "玉米"
@@ -244,8 +244,8 @@
       {
        "k": "吨",
        "g": "ton (1,000 kg)",
-       "s": "这 辆 大 货车 一 次 能 运 二十 吨 蔬菜 。",
-       "e": "This big truck can carry twenty tons of vegetables in one trip.",
+       "s": "这 辆 大 车 一 次 能 拉 二十 吨 蔬菜 。",
+       "e": "This big lorry can carry twenty tonnes of vegetables at a time.",
        "x": [
         "副",
         "句"
@@ -366,8 +366,8 @@
       {
        "k": "口味",
        "g": "taste, flavour preference",
-       "s": "四川人 的 口味 比较 重 ， 喜欢 吃 辣 的 。",
-       "e": "People from Sichuan have a taste for strong flavours and like spicy food.",
+       "s": "我 爸爸 的 口味 比较 重 ， 喜欢 吃 辣 的 。",
+       "e": "My dad likes strong flavours; he loves spicy food.",
        "x": [
         "个子",
         "天气"
@@ -381,7 +381,9 @@
        "x": [
         "过度",
         "互相"
-       ]
+       ],
+       "s2": "他 感冒 了 ， 应该 适当 休息 几 天 。",
+       "e2": "He's got a cold; he should take a few days' proper rest."
       },
       {
        "k": "配",
@@ -498,8 +500,8 @@
       {
        "k": "桃",
        "g": "peach",
-       "s": "夏天 的 桃 又 大 又 甜 ， 皮 上 有 一 层 细 毛 。",
-       "e": "Summer peaches are big and sweet, with a layer of fine fuzz on the skin.",
+       "s": "夏天 的 桃 又 大 又 甜 ， 我 一 天 能 吃 三 个 。",
+       "e": "Summer peaches are big and sweet; I can eat three a day.",
        "x": [
         "香蕉",
         "橘子"
@@ -518,8 +520,8 @@
       {
        "k": "橘子",
        "g": "mandarin orange, tangerine",
-       "s": "冬天 南方 的 橘子 熟 了 ， 皮 黄黄 的 ， 味道 酸酸甜甜 的 。",
-       "e": "In winter the southern tangerines ripen, with orange-yellow skin and a sweet-and-sour taste.",
+       "s": "冬天 南方 的 橘子 熟 了 ， 味道 酸酸甜甜 的 。",
+       "e": "In winter the southern tangerines are ripe, sweet and a little sour.",
        "x": [
         "豆腐",
         "玉米"
@@ -1040,7 +1042,9 @@
        "x": [
         "顺序",
         "性格"
-       ]
+       ],
+       "s2": "这 种 面包 的 主要 成分 是 什么 ？",
+       "e2": "What are the main ingredients of this bread?"
       },
       {
        "k": "包含",
@@ -1055,8 +1059,8 @@
       {
        "k": "过敏",
        "g": "to be allergic",
-       "s": "我 一 吃 花生 就 过敏 ， 全身 又 红 又 痒 。",
-       "e": "As soon as I eat peanuts I have an allergic reaction and go red and itchy all over.",
+       "s": "我 一 吃 鸡蛋 就 过敏 ， 全身 都 很 难受 。",
+       "e": "I'm allergic to eggs: my whole body feels awful the moment I eat one.",
        "x": [
         "减肥",
         "过期"
@@ -1187,7 +1191,9 @@
        "x": [
         "互相",
         "尽快"
-       ]
+       ],
+       "s2": "这 个 蛋糕 过于 甜 了 ， 我 吃 不 下 。",
+       "e2": "This cake is far too sweet; I can't eat it."
       },
       {
        "k": "过分",
@@ -1450,8 +1456,8 @@
       {
        "k": "西餐",
        "g": "Western food",
-       "s": "吃 西餐 一般 用 刀 和 叉 ， 不用 筷子 。",
-       "e": "Western food is generally eaten with a knife and fork, not chopsticks.",
+       "s": "吃 西餐 一般 用 刀子 ， 不用 筷子 。",
+       "e": "You usually eat Western food with a knife, not chopsticks.",
        "x": [
         "火锅",
         "饺子"
@@ -1598,7 +1604,7 @@
        "k": "适用",
        "g": "to be applicable, to be valid",
        "s": "这 张 打折卡 只 适用 于 周一 到 周五 。",
-       "e": "This discount card is only valid from Monday to Friday.",
+       "e": "This discount card is only valid Monday to Friday.",
        "x": [
         "消化",
         "等候"
@@ -1714,7 +1720,9 @@
        "x": [
         "早餐",
         "银行"
-       ]
+       ],
+       "s2": "晚上 我们 去 夜市 吃 点儿 东西 吧 。",
+       "e2": "Let's go to the night market tonight and eat something."
       },
       {
        "k": "火锅",
@@ -1744,7 +1752,9 @@
        "x": [
         "药店",
         "机场"
-       ]
+       ],
+       "s2": "下班 以后 ， 他们 常常 去 酒吧 聊天 。",
+       "e2": "They often go to a bar to chat after work."
       },
       {
        "k": "醉",
@@ -1866,8 +1876,8 @@
       {
        "k": "点心",
        "g": "light snack, pastry",
-       "s": "奶奶 端 出 一 盘 刚 做 好 的 点心 ， 请 客人 吃 。",
-       "e": "Grandma brought out a plate of freshly made pastries for the guests.",
+       "s": "奶奶 拿出 刚 做 好 的 点心 ， 请 客人 吃 。",
+       "e": "Grandma brought out some freshly made snacks for the guests.",
        "x": [
         "豆浆",
         "吸管"
@@ -1906,12 +1916,14 @@
       {
        "k": "领取",
        "g": "to collect, to claim (formal)",
-       "s": "请 带 上 身份证 ， 到 二 楼 领取 奖品 。",
-       "e": "Please bring your ID card and collect your prize on the second floor.",
+       "s": "请 带 上 身份证 ， 到 二 楼 领取 礼物 。",
+       "e": "Please bring your ID card to the second floor to collect your gift.",
        "x": [
         "食用",
         "减肥"
-       ]
+       ],
+       "s2": "参加 比赛 的 人 都 可以 领取 一 份 小 礼物 。",
+       "e2": "Everyone who enters the competition can collect a small gift."
       },
       {
        "k": "品",

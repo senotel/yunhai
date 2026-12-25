@@ -83,8 +83,8 @@
     {
      "p": 12993251,
      "f": "45 40",
-     "s": "篮球 刚好 停 在 了 篮筐 上 。",
-     "e": "The basketball has stopped right on the rim.",
+     "s": "球 刚好 停 在 了 上面 。",
+     "e": "The ball came to rest right on top.",
      "hint": "Basketball resting right on the rim"
     },
     {
@@ -237,8 +237,8 @@
     {
      "p": 15922937,
      "f": "50 55",
-     "s": "老人 们 下 棋 ， 练习 自己 的 思维 。",
-     "e": "The old men play chess to exercise their minds.",
+     "s": "这 种 活动 可以 练习 老人 的 思维 。",
+     "e": "This activity exercises older people's minds.",
      "hint": "Old men training their minds at chess"
     }
    ]
@@ -296,8 +296,8 @@
     {
      "p": 18950735,
      "f": "40 35",
-     "s": "老人 走路 要 依靠 手 里 的 拐杖 。",
-     "e": "The old man relies on the stick in his hand to walk.",
+     "s": "老人 走路 要 依靠 别人 的 帮助 。",
+     "e": "The old man relies on other people's help to walk.",
      "hint": "Old man relying on his walking stick"
     },
     {

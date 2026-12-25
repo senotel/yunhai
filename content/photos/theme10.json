@@ -168,8 +168,8 @@
     {
      "p": 18619491,
      "f": "50 50",
-     "s": "很多 小 岛 分布 在 蓝色 的 海 上 。",
-     "e": "Lots of small islands are scattered across the blue sea.",
+     "s": "很多 绿色 的 小山 分布 在 海 上 。",
+     "e": "Lots of small green hills are scattered over the sea.",
      "hint": "Small islands scattered over the sea"
     },
     {
@@ -269,8 +269,8 @@
     {
      "p": 18620006,
      "f": "50 55",
-     "s": "这 面 墙 上 摆 满 了 图书 。",
-     "e": "This wall is lined with books from top to bottom.",
+     "s": "这里 放 满 了 图书 。",
+     "e": "This place is full of books.",
      "hint": "A whole wall full of books"
     },
     {
@@ -347,15 +347,15 @@
     {
      "p": 19922657,
      "f": "50 50",
-     "s": "咖啡豆 洒 了 出来 ， 真 是 个 意外 。",
-     "e": "The coffee beans have spilt out. What an accident.",
+     "s": "咖啡 洒 了 出来 ， 真 是 个 意外 。",
+     "e": "The coffee spilled. What an accident!",
      "hint": "Coffee beans spilt by accident"
     },
     {
      "p": 18285370,
      "f": "45 45",
-     "s": "鲸鱼 跳 出 水面 ， 力量 真 强大 。",
-     "e": "The whale leaps out of the water. What power!",
+     "s": "它 从 水 里 跳 出来 ， 真 强大 。",
+     "e": "It leaps out of the water. How powerful!",
      "hint": "Powerful whale leaping from the sea"
     },
     {

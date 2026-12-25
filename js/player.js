@@ -90,7 +90,7 @@ export async function openNode(id) {
 const HARD = new Set(), OLD = new Set(), EASY = { c: '' }; fetch('data/above.json').then(r => r.json()).then(a => { for (const t of a.hard) HARD.add(t); for (const t of a.old) OLD.add(t); EASY.c = a.easy || ''; }).catch(() => {});
 const brief = g => (g || '').split(/[;(]/)[0].trim() || g;
 function dress(pane, st) {
-  const node = run.id.split('.')[1], kind = node[0], n = +node.slice(1), told = run.told ||= [];
+  const node = run.id.split('.')[1], kind = node[0], n = +node.slice(1);
   const fresh = new Set(kind === 'l' || kind === 'p' ? run.unit.lessons[n - 1]?.words : kind === 's' || kind === 'z' ? run.unit.lessons.flatMap(l => l.words) : []);   // in the story, all the chapter's words
   const met = new Set(kind === 'z' ? [...run.unit.lessons[0].words, ...Object.keys(state.cards)] : run.q.slice(0, run.i + 1).filter(s => s.type === 'word').map(s => s.k));
   // the meaning printed is the one the word has in this sentence (core.js senseIn). A later course word used in an
@@ -98,18 +98,9 @@ function dress(pane, st) {
   const here = {}; for (const s of sents(st, run.unit, D.byKey)) s.t.forEach((t, i) => { here[t] ||= senseIn(s, i); });
   const odd = strangers(st, run.unit, D.byKey, { limit: taughtBefore(node, run.unit, D.byKey), hard: HARD, old: OLD, met, one: true })
     .filter(t => !D.byWord[t] || (here[t] ? here[t].main : !OLD.has(t) && t.length > 1));
-  // this lesson's words: colour and a soft marker, every time. Untaught words: a dotted line. Both answer a tap with the meaning.
-  // The meaning is printed the first time the word is actually on the page (a sentence heard but not shown, or shown only
-  // after the answer, explains nothing before then): under its sentence, or above the choices or tiles it sits in.
-  const tell = (t, x) => {
-    if (told.includes(x)) return; told.push(x);
-    const w = D.byWord[x], row = `<div><dt lang="zh-CN">${esc(x)}</dt><dd>${esc(brief(here[x]?.g || w?.g || D.dict[x]))}</dd></div>`;
-    const inChoice = t.closest('button,.tiles,.tray') && !t.closest('.foot'), host = inChoice ? $('.step', pane) : t.closest('.zh')?.parentElement || $('.step', pane);
-    let dl = [...host.children].find(c => c.matches('dl.newh'));
-    if (!dl) { dl = document.createElement('dl'); dl.className = 'newh'; dl.setAttribute('aria-label', 'Words you have not met'); const before = inChoice && $('.step>.opts,.step>.tiles', pane); if (before) before.before(dl); else host.append(dl); }
-    dl.insertAdjacentHTML('beforeend', row);
-  };
-  const paint = () => { for (const t of $$('.tok:not(.dr),.tile:not(.dr)', pane)) { t.classList.add('dr'); const x = t.dataset.t ?? ($('b', t) || t).textContent; if (fresh.has(x)) t.classList.add('nw'); else if (odd.includes(x)) { t.classList.add('unk'); tell(t, x); } } };
+  // one thing is marked: the word this step asks for, or the lesson's words where the step is about no single one. Anything else answers a tap.
+  const aim = st.k && D.byKey[st.k] ? new Set([D.byKey[st.k].w]) : fresh;
+  const paint = () => { for (const t of $$('.tok:not(.dr),.tile:not(.dr)', pane)) { t.classList.add('dr'); const x = t.dataset.t ?? ($('b', t) || t).textContent; if (aim.has(x)) t.classList.add('aim'); if (fresh.has(x)) t.classList.add('nw'); else if (odd.includes(x)) t.classList.add('unk'); } };
   paint(); new MutationObserver(paint).observe(pane, { childList: true, subtree: true });
 }
 
@@ -434,7 +425,10 @@ const STEPS = {
   },
   // Meeting a word: the character first, its sound, what it means, then the word at work (with a picture when the unit has one for it)
   word(st, w, el, foot) {
-    const p = run.unit.pics.flat().find(x => x.s.t.includes(w.w)), s = run.said?.[w.k] || (p ? { ...p.s, i: p.s.t.indexOf(w.w) } : w.s);
+    const p = run.unit.pics.flat().find(x => x.s.t.includes(w.w)), at = D.words.indexOf(w);
+    // the picture's own sentence only when the word is the one thing new in it
+    const plainly = p && p.s.t.every(x => { const v = D.byWord[x]; return x === w.w || (v ? D.words.indexOf(v) < at || OLD.has(x) || x.length < 2 : !HARD.has(x)); });
+    const s = run.said?.[w.k] || (plainly ? { ...p.s, i: p.s.t.indexOf(w.w) } : w.s);
     el.innerHTML = `${ask(st.back ? 'Look again' : 'New word')}<div class="meet"><p class="pin" data-peek>${esc(w.p)}</p><h2 lang="zh-CN" style="--c:${Math.max(2, [...w.w].length)}"><button data-say="${esc(w.w)}">${esc(w.w)}</button></h2><div class="says">${say(w.w, 'Play audio', 'bigsay')}${slow(w.w)}${starBtn(w.k)}</div>
       <p class="gl">${esc(w.g)}</p><p class="pos">${esc(pos(w.pos))}</p>${st.late ? '<p class="latew">New for you: this word has moved here</p>' : ''}</div>
       <div class="eg">${p ? `<div class="hero-pic">${photo(p.pic, p.hint, 'two')}</div>` : ''}<div class="egl"><div>${line(s)}<p class="en">${esc(s.e)}</p>${literalBtn(s)}</div>${say(plain(s))}</div></div>`;

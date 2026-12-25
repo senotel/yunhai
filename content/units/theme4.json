@@ -4,7 +4,8 @@
   {
    "id": "1a",
    "en": "Describe someone's character and mood",
-   "zh": "说性格，说心情", "goal": "Describe a person's strengths, weaknesses and mood, and say you slept badly.",
+   "zh": "说性格，说心情",
+   "goal": "Describe a person's strengths, weaknesses and mood, and say you slept badly.",
    "icon": "🛏️",
    "lead": {
     "en": "Your son's teacher wants to see you tomorrow. You have been awake since two, rehearsing a speech called “He Is Never Like This at Home”.",
@@ -227,7 +228,8 @@
   {
    "id": "1b",
    "en": "Talk through a disagreement",
-   "zh": "有不同意见的时候", "goal": "Say what bothers you, what you care about and where someone went wrong, without making it worse.",
+   "zh": "有不同意见的时候",
+   "goal": "Say what bothers you, what you care about and where someone went wrong, without making it worse.",
    "icon": "🚗",
    "lead": {
     "en": "You are one hour late for dinner, your excuse is terrible, and tomorrow the person you kept waiting is teaching you to drive.",
@@ -464,7 +466,8 @@
   {
    "id": "2a",
    "en": "Say what frightens or saddens you",
-   "zh": "说害怕，说难过", "goal": "Say what scares you, what you miss and what you regret, and describe a memory that has gone vague.",
+   "zh": "说害怕，说难过",
+   "goal": "Say what scares you, what you miss and what you regret, and describe a memory that has gone vague.",
    "icon": "📦",
    "lead": {
     "en": "You only went up to Grandpa's old room to find an umbrella. Three hours later you are sitting on a dusty box, crying over a novel.",
@@ -697,7 +700,8 @@
   {
    "id": "2b",
    "en": "Tell a story of luck and courage",
-   "zh": "讲运气和勇气的故事", "goal": "Tell how a chance meeting or a piece of luck changed something, and praise someone's courage.",
+   "zh": "讲运气和勇气的故事",
+   "goal": "Tell how a chance meeting or a piece of luck changed something, and praise someone's courage.",
    "icon": "🍀",
    "lead": {
     "en": "You slipped on a banana skin and broke your leg, but a charming stranger caught you. Good luck or bad luck? The nurses are taking bets.",
@@ -929,7 +933,8 @@
   {
    "id": "3a",
    "en": "Take the first step and commit",
-   "zh": "主动一点儿，下决心", "goal": "Say you will take the first step, describe a determined effort and name what you hope for.",
+   "zh": "主动一点儿，下决心",
+   "goal": "Say you will take the first step, describe a determined effort and name what you hope for.",
    "icon": "📞",
    "lead": {
     "en": "You and your best friend haven't spoken for ten days. Neither of you can remember why, but you are both completely sure you were right.",
@@ -1162,7 +1167,8 @@
   {
    "id": "3b",
    "en": "Say what you love and look forward to",
-   "zh": "说爱好，说期待", "goal": "Say what you are mad about, what you look forward to and describe how someone looks.",
+   "zh": "说爱好，说期待",
+   "goal": "Say what you are mad about, what you look forward to and describe how someone looks.",
    "icon": "⚽",
    "lead": {
     "en": "Your team is losing, you have painted your face in the other side's colours, and your friend is using half-time to draw your portrait.",

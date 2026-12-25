@@ -44,8 +44,8 @@
     {
      "p": 6615281,
      "f": "60 50",
-     "s": "这 位 工程师 的 桌 上 有 一 个 房子 模型 。",
-     "e": "This engineer has a model of a house on his desk.",
+     "s": "这 位 工程师 的 桌子 上 有 一 个 小 房子 。",
+     "e": "There's a little house on this engineer's desk.",
      "hint": "An engineer with a model house on his desk"
     },
     {
@@ -72,8 +72,8 @@
     {
      "p": 4331578,
      "f": "55 45",
-     "s": "话筒 准备 好 了 ， 主持 大会 的 人 还 没 来 。",
-     "e": "The microphone is ready, but whoever is chairing the conference hasn't arrived.",
+     "s": "主持 大会 的 人 还 没 来 。",
+     "e": "The person hosting the conference hasn't come yet.",
      "hint": "Microphone ready; the conference host hasn't come"
     },
     {
@@ -134,8 +134,8 @@
     {
      "p": 19579279,
      "f": "35 40",
-     "s": "他 的 肩 上 承受 着 很 重 的 东西 。",
-     "e": "His shoulders are bearing something very heavy.",
+     "s": "他 的 身上 承受 着 很 重 的 东西 。",
+     "e": "He's bearing a very heavy load.",
      "hint": "Shoulders bearing a very heavy load"
     },
     {
@@ -148,8 +148,8 @@
     {
      "p": 19471300,
      "f": "50 50",
-     "s": "这些 奖牌 是 对 她 努力 的 奖励 。",
-     "e": "These medals are the reward for her hard work.",
+     "s": "这些 都 是 对 她 努力 的 奖励 。",
+     "e": "These are all rewards for her hard work.",
      "hint": "Medals: the reward for her hard work"
     }
    ],
@@ -254,8 +254,8 @@
     {
      "p": 9112914,
      "f": "50 50",
-     "s": "两 位 退休 的 老人 在 公园 里 下棋 。",
-     "e": "Two retired old men are playing chess in the park.",
+     "s": "两 位 退休 的 老人 在 公园 里 玩儿 。",
+     "e": "Two retired men are enjoying themselves in the park.",
      "hint": "Two retired men playing chess in the park"
     },
     {
@@ -316,8 +316,8 @@
     {
      "p": 4708867,
      "f": "55 58",
-     "s": "他 正在 调 吉他 ， 准备 演出 。",
-     "e": "He is tuning his guitar, getting ready to perform.",
+     "s": "他 正在 调音 ， 准备 演出 。",
+     "e": "He's tuning up, getting ready to perform.",
      "hint": "Tuning a guitar before the performance"
     },
     {
@@ -330,8 +330,8 @@
     {
      "p": 5225447,
      "f": "50 45",
-     "s": "地铁 上 ， 他们 都 抓紧 了 扶手 。",
-     "e": "On the underground, they are both holding on tight to the rail.",
+     "s": "地铁 上 ， 他们 都 抓紧 了 ， 怕 摔 倒 。",
+     "e": "On the underground they're all holding tight, afraid of falling.",
      "hint": "Both holding tight to the rail on the underground"
     }
    ],

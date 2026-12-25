@@ -53,7 +53,24 @@ def choose(xs):
                 out.append((x, g)); sets.append(a); ens.add(x[2].lower()); break
             if len(out) >= MOST: break
     return sorted(out, key=lambda z: z[1])
+def ease():
+    """hard(words, the word taught): what else in the sentence the learner may not know: [words above level 5], [level 5 words the course has not reached yet]."""
+    H, W, lv = R('data/hsk.json'), R('data/words.json'), {}
+    for l in ('1', '2', '3', '4', '5', '6', '7-9'):
+        for x in H[l].split(): lv.setdefault(x, int(l[0]))
+    at = {}; [at.setdefault(w['w'], i) for i, w in enumerate(W)]
+    seen = {c for w, l in lv.items() if l <= 4 for c in w}; known = lambda x: lv.get(x, 99) <= 4
+    names = set(R('content/extra.json')['pinyin']) | set('于 成 铁 服 抽烟 挥手 着手 英文 北京 上海 广州 昆明 西安 成都 南京 杭州 苏州 重庆 天津 深圳 云南 四川 长城 王 李 张 刘 陈 春节 英语 法国 德国 日本 美国 英国 韩国 泰国'.split())
+    def hard(t, w):
+        up, new, i = [], [], at[w]
+        for x in t:
+            if x == w or not D.CJK.search(x) or known(x) or x in names or x in at and at[x] < i: continue
+            if x in at: new.append(x)
+            elif x in lv or not (all(c in seen for c in x) or any(known(x[:j]) and known(x[j:]) for j in range(1, len(x)))): up.append(x)
+        return up, new
+    return hard
 def build(d):
+    hard = ease()
     cand, mine = pickle.load(open(d + '/library.pkl', 'rb')); W = R('data/words.json'); os.makedirs(ROOT + '/data/lib', exist_ok=True); n = {}
     bad = set(R('content/library-out.json')) if os.path.exists(ROOT + '/content/library-out.json') else set()
     for th in range(1, 17):
@@ -61,7 +78,12 @@ def build(d):
         for w in W:
             if w['th'] != th: continue
             K[w['k']] = r = []
-            for (t, p, e, src, _, _), g in choose([x for x in mine.get(w['k'], []) + cand[w['k']] if ''.join(x[0]) not in bad]):
+            # the word taught is the one thing new in its sentences; where fewer than eight are so easy, one more word of this level is let in
+            xs = [(x, hard(x[0], w['w'])) for x in mine.get(w['k'], []) + cand[w['k']] if ''.join(x[0]) not in bad]
+            got = choose([x for x, h in xs if not h[0] and not h[1]])
+            if len(got) < 8:
+                ens = {x[2].lower() for x, _ in got}; got = sorted(got + [y for y in choose([x for x, h in xs if not h[0] and len(h[1]) == 1]) if y[0][2].lower() not in ens][:8 - len(got)], key=lambda z: z[1])
+            for (t, p, e, src, _, _), g in got:
                 z = ''.join(t)
                 if z not in at: at[z] = len(S); S.append([t, p, e, SRC[src]])
                 r.append([at[z], g])

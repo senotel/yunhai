@@ -210,8 +210,8 @@
     {
      "p": 4196877,
      "f": "55 50",
-     "s": "两 个 人 戴 着 口罩 ， 沿 着 水 边 散步 。",
-     "e": "Two people in masks are strolling along the water's edge.",
+     "s": "两 个 人 沿 着 水 边 散步 。",
+     "e": "Two people are walking along the water's edge.",
      "hint": "Two masked people walking along the water"
     }
    ],
@@ -219,8 +219,8 @@
     {
      "p": 16264511,
      "f": "50 50",
-     "s": "小 亭子 在 山 上 ， 四周 都 是 茶 树 。",
-     "e": "The little pavilion stands on the hill with tea bushes all around.",
+     "s": "小 房子 在 山 上 ， 四周 都 是 茶树 。",
+     "e": "The little house is on a hill, with tea bushes all around.",
      "hint": "Hilltop pavilion with tea bushes all around"
     },
     {
@@ -258,8 +258,8 @@
     {
      "p": 18690578,
      "f": "50 50",
-     "s": "这些 旧 信封 被 绳子 系 在 一起 。",
-     "e": "These old envelopes are tied together with string.",
+     "s": "这些 旧 信封 是 奶奶 留下 的 。",
+     "e": "Grandma left these old envelopes.",
      "hint": "Old envelopes tied up with string"
     },
     {
@@ -357,8 +357,8 @@
     {
      "p": 10614535,
      "f": "50 50",
-     "s": "雾 太 大 了 ， 三 个 人 看 不 清 前面 的 情景 。",
-     "e": "The fog is so thick that the three of them can't make out what lies ahead.",
+     "s": "天气 不好 ， 三 个 人 看 不 清楚 前面 的 情景 。",
+     "e": "The weather is bad and the three of them can't see what's ahead.",
      "hint": "Three people, thick fog, nothing visible ahead"
     }
    ]

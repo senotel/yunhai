@@ -42,8 +42,8 @@
         "长城",
         "机场"
        ],
-       "s2": "我 周末 去 看望 外公 。",
-       "e2": "I'm going to visit Grandpa at the weekend."
+       "s2": "外公 小时候 住 在 农村 。",
+       "e2": "Grandpa lived in the countryside when he was little."
       },
       {
        "k": "外婆",
@@ -66,8 +66,8 @@
         "参加",
         "打扫"
        ],
-       "s2": "我 要 去 医院 看望 姥爷 。",
-       "e2": "I'm going to the hospital to visit my grandpa."
+       "s2": "明天 我 要 去 医院 看望 老师 。",
+       "e2": "I'm going to the hospital tomorrow to visit my teacher."
       },
       {
        "k": "亲人",
@@ -120,8 +120,8 @@
       {
        "k": "迎接",
        "g": "to welcome, to greet (an arrival)",
-       "s": "为了 迎接 远方 的 客人 ， 他们 把 屋子 打扫 得 干干净净 。",
-       "e": "They cleaned the house spotless to welcome guests from far away.",
+       "s": "为了 迎接 客人 ， 他们 把 房间 打扫 得 干干净净 。",
+       "e": "To welcome the guests, they cleaned the rooms until they were spotless.",
        "x": [
         "练习",
         "打开"
@@ -271,8 +271,8 @@
         "天气",
         "问题"
        ],
-       "s2": "你 怎么 没 跟 新娘 的 爸爸 握手 ？",
-       "e2": "Why didn't you shake hands with the bride's father?"
+       "s2": "新娘 的 爸爸 高兴 得 哭 了 。",
+       "e2": "The bride's father was so happy he cried."
       },
       {
        "k": "新人",
@@ -459,8 +459,8 @@
       {
        "k": "大妈",
        "g": "aunty (polite address for an older woman)",
-       "s": "楼下 的 大妈 每天 晚上 都 去 广场 跳舞 。",
-       "e": "The older lady downstairs goes dancing in the square every evening.",
+       "s": "楼下 的 大妈 每天 晚上 都 去 公园 跳舞 。",
+       "e": "The older ladies downstairs go dancing in the park every evening.",
        "x": [
         "婚礼",
         "手机"
@@ -593,7 +593,18 @@
        "e": "It's Ma. I'm here to pick up a parcel for an elderly gentleman.",
        "cue": "You are Mark. Say your surname is Ma and you're here to collect a parcel for an elderly gentleman.",
        "how": "pick",
-       "x": [{"s": "我 姓 马 。 我 来 帮 一 位 大爷 寄 包裹 。", "e": "My surname is Ma. I'm here to help an elderly gentleman send a parcel.", "why": "寄 is to send. To collect a parcel is 取."}, {"s": "我 姓 马 。 这 位 大爷 来 替 我 取 包裹 。", "e": "My surname is Ma. This gentleman is here to pick up a parcel for me.", "why": "This swaps the two of you: you are collecting it for him."}]
+       "x": [
+        {
+         "s": "我 姓 马 。 我 来 帮 一 位 大爷 寄 包裹 。",
+         "e": "My surname is Ma. I'm here to help an elderly gentleman send a parcel.",
+         "why": "寄 is to send. To collect a parcel is 取."
+        },
+        {
+         "s": "我 姓 马 。 这 位 大爷 来 替 我 取 包裹 。",
+         "e": "My surname is Ma. This gentleman is here to pick up a parcel for me.",
+         "why": "This swaps the two of you: you are collecting it for him."
+        }
+       ]
       },
       {
        "w": "工作人员",
@@ -606,7 +617,18 @@
        "e": "But his wife is ill and he can't get away.",
        "cue": "Explain that his wife is ill and he can't get away.",
        "how": "pick",
-       "x": [{"s": "可是 他 病 了 ， 他 太太 走 不 开 。", "e": "But he is ill, and his wife can't get away.", "why": "This swaps them: his wife is ill, and he is the one tied up."}, {"s": "可是 他 太太 不 在 家 ， 他 走 不 开 。", "e": "But his wife isn't at home, and he can't get away.", "why": "不在家 is not at home, but his wife is ill."}]
+       "x": [
+        {
+         "s": "可是 他 病 了 ， 他 太太 走 不 开 。",
+         "e": "But he is ill, and his wife can't get away.",
+         "why": "This swaps them: his wife is ill, and he is the one tied up."
+        },
+        {
+         "s": "可是 他 太太 不 在 家 ， 他 走 不 开 。",
+         "e": "But his wife isn't at home, and he can't get away.",
+         "why": "不在家 is not at home, but his wife is ill."
+        }
+       ]
       },
       {
        "w": "工作人员",
@@ -689,14 +711,14 @@
         "天气",
         "护照"
        ],
-       "s2": "我 碰见 熟人 ， 多 聊 了 一会儿 。",
-       "e2": "I ran into someone I know and chatted for a while longer."
+       "s2": "他 是 熟人 ， 不用 客气 。",
+       "e2": "He's someone we know well; no need to be formal."
       },
       {
        "k": "碰见",
        "g": "to run into, to meet by chance",
-       "s": "昨天 我 在 超市 碰见 了 小学 同学 ， 差点儿 没 认 出来 。",
-       "e": "Yesterday I ran into a primary school classmate at the supermarket and almost didn't recognise them.",
+       "s": "昨天 我 在 超市 碰见 了 小学 同学 ， 我们 聊 了 很 久 。",
+       "e": "Yesterday I ran into a primary school classmate at the supermarket and we chatted for ages.",
        "x": [
         "参加",
         "毕业"
@@ -741,8 +763,8 @@
       {
        "k": "妇女",
        "g": "woman, women (formal or collective)",
-       "s": "三月 八日 是 国际 妇女 节 ， 妈妈 收到 了 一 束 花 。",
-       "e": "March 8th is International Women's Day, and Mum received a bunch of flowers.",
+       "s": "三 月 八 日 是 国际 妇女 节 ， 妈妈 收到 了 很多 花 。",
+       "e": "The eighth of March is International Women's Day; Mum got lots of flowers.",
        "x": [
         "机场",
         "生日"
@@ -784,7 +806,18 @@
        "e": "Excuse me, sir, could you tell me where the Qingfeng Teahouse is?",
        "cue": "You are Mark. Ask the old man politely where the Qingfeng Teahouse is.",
        "how": "pick",
-       "x": [{"s": "大爷 ， 跟 您 打听 一下 ， 清风 茶馆 几 点 开门 ？", "e": "Excuse me, sir, could you tell me what time the Qingfeng Teahouse opens?", "why": "几点 asks what time it opens, not where it is."}, {"s": "大爷 ， 您 认识 清风 茶馆 的 主人 吗 ？", "e": "Sir, do you know the owner of the Qingfeng Teahouse?", "why": "This asks about the owner, not where the teahouse is."}]
+       "x": [
+        {
+         "s": "大爷 ， 跟 您 打听 一下 ， 清风 茶馆 几 点 开门 ？",
+         "e": "Excuse me, sir, could you tell me what time the Qingfeng Teahouse opens?",
+         "why": "几点 asks what time it opens, not where it is."
+        },
+        {
+         "s": "大爷 ， 您 认识 清风 茶馆 的 主人 吗 ？",
+         "e": "Sir, do you know the owner of the Qingfeng Teahouse?",
+         "why": "This asks about the owner, not where the teahouse is."
+        }
+       ]
       },
       {
        "w": "王大爷",
@@ -810,7 +843,18 @@
        "e": "Take it slowly. Let me give you my arm.",
        "cue": "The ground is uneven. Tell him to take it slowly and offer him your arm.",
        "how": "pick",
-       "x": [{"s": "您 慢点儿 ， 我 先 走 了 。", "e": "Take it slowly. I'll be off now.", "why": "我先走了 means you are leaving, not helping him."}, {"s": "您 快点儿 ， 我 在 前面 等 您 。", "e": "Hurry up. I'll wait for you ahead.", "why": "快点儿 hurries him, but he should take it slowly."}]
+       "x": [
+        {
+         "s": "您 慢点儿 ， 我 先 走 了 。",
+         "e": "Take it slowly. I'll be off now.",
+         "why": "我先走了 means you are leaving, not helping him."
+        },
+        {
+         "s": "您 快点儿 ， 我 在 前面 等 您 。",
+         "e": "Hurry up. I'll wait for you ahead.",
+         "why": "快点儿 hurries him, but he should take it slowly."
+        }
+       ]
       },
       {
        "w": "王大爷",
@@ -924,8 +968,8 @@
       {
        "k": "恋爱",
        "g": "to be in love; romantic love",
-       "s": "他们 从 大学 就 开始 恋爱 ， 毕业 后 马上 结 了 婚 。",
-       "e": "They started dating at university and married right after graduating.",
+       "s": "他们 从 大学 就 开始 恋爱 ， 毕业 后 马上 结婚 了 。",
+       "e": "They fell in love at university and married as soon as they graduated.",
        "x": [
         "护照",
         "冰箱"
@@ -960,8 +1004,8 @@
       {
        "k": "老婆",
        "g": "wife (informal)",
-       "s": "他 和 老婆 是 大学 同学 ， 毕业 后 就 结 了 婚 。",
-       "e": "He and his wife were university classmates and got married after graduating.",
+       "s": "他 和 老婆 是 大学 同学 ， 毕业 后 就 结婚 了 。",
+       "e": "He and his wife were at university together and married after graduating.",
        "x": [
         "机场",
         "季节"
@@ -996,8 +1040,8 @@
       {
        "k": "彼此",
        "g": "each other, one another",
-       "s": "好 朋友 之间 应该 彼此 信任 ， 互相 帮助 。",
-       "e": "Good friends should trust one another and help each other.",
+       "s": "好 朋友 之间 应该 彼此 相信 ， 互相 帮助 。",
+       "e": "Good friends should trust each other and help each other.",
        "x": [
         "刚才",
         "或者"
@@ -1141,8 +1185,8 @@
       {
        "k": "吵",
        "g": "noisy; to quarrel",
-       "s": "外面 太 吵 了 ， 我 根本 没 办法 睡觉 。",
-       "e": "It's too noisy outside. I simply can't sleep.",
+       "s": "外面 太 吵 了 ， 我 没 办法 睡觉 。",
+       "e": "It's too noisy outside; I can't sleep.",
        "x": [
         "短",
         "甜"
@@ -1153,8 +1197,8 @@
       {
        "k": "骂",
        "g": "to scold, to swear at",
-       "s": "他 把 妈妈 最 喜欢 的 杯子 打破 了 ， 被 骂 了 一 顿 。",
-       "e": "He broke his mum's favourite cup and got a scolding.",
+       "s": "他 把 妈妈 最 喜欢 的 杯子 弄 坏 了 ， 被 骂 了 一 顿 。",
+       "e": "He broke his mum's favourite cup and got a telling-off.",
        "x": [
         "飞",
         "读"
@@ -1225,8 +1269,8 @@
       {
        "k": "离婚",
        "g": "to divorce",
-       "s": "他们 俩 因为 性格 不 合 ， 去年 离婚 了 。",
-       "e": "The two of them divorced last year because they weren't compatible.",
+       "s": "他们 俩 因为 性格 不 合适 ， 去年 离婚 了 。",
+       "e": "Their personalities didn't suit, and they divorced last year.",
        "x": [
         "下雨",
         "新鲜"
@@ -1359,8 +1403,8 @@
       {
        "k": "失恋",
        "g": "to be broken-hearted, to be jilted",
-       "s": "女朋友 离开 他 以后 ， 他 才 知道 失恋 有 多 痛苦 。",
-       "e": "Only after his girlfriend left him did he learn how painful heartbreak is.",
+       "s": "女朋友 离开 他 以后 ， 他 才 知道 失恋 有 多 难受 。",
+       "e": "Only after his girlfriend left did he learn how much a broken heart hurts.",
        "x": [
         "握手",
         "恭喜"
@@ -1405,8 +1449,8 @@
       {
        "k": "傻",
        "g": "silly, foolish",
-       "s": "你 真 傻 ， 这么 明显 的 假 话 也 相信 ！",
-       "e": "You're so silly, believing such an obvious lie!",
+       "s": "你 真 傻 ， 这样 的 假话 也 相信 ！",
+       "e": "You're so silly, believing a lie like that!",
        "x": [
         "新",
         "甜"
@@ -1472,7 +1516,18 @@
        "e": "What's wrong? Your eyes are so red.",
        "cue": "You are Xiao Zhou. Xiao Liu's eyes are red. Ask what's wrong.",
        "how": "pick",
-       "x": [{"s": "你 怎么 来 了 ？ 外面 这么 冷 。", "e": "What brings you here? It's so cold out.", "why": "This asks why she came, not what is wrong."}, {"s": "你 的 眼镜 呢 ？ 怎么 没 戴 ？", "e": "Where are your glasses? Why aren't you wearing them?", "why": "眼镜 is glasses. You want 眼睛, eyes."}]
+       "x": [
+        {
+         "s": "你 怎么 来 了 ？ 外面 这么 冷 。",
+         "e": "What brings you here? It's so cold out.",
+         "why": "This asks why she came, not what is wrong."
+        },
+        {
+         "s": "你 的 眼镜 呢 ？ 怎么 没 戴 ？",
+         "e": "Where are your glasses? Why aren't you wearing them?",
+         "why": "眼镜 is glasses. You want 眼睛, eyes."
+        }
+       ]
       },
       {
        "w": "小刘",
@@ -1495,7 +1550,18 @@
        "e": "He's the fool. Do you still have feelings for him?",
        "cue": "Say he's the fool, then ask if she still finds it hard to let him go.",
        "how": "pick",
-       "x": [{"s": "傻 的 是 你 。 你 还 相信 他 吗 ？", "e": "You're the fool. Do you still believe him?", "why": "你 blames her, and 相信 asks about trust, not about letting go."}, {"s": "傻 的 是 他 。 他 还 舍不得 你 吗 ？", "e": "He's the fool. Does he still find it hard to let you go?", "why": "The second half asks about his feelings, not hers."}]
+       "x": [
+        {
+         "s": "傻 的 是 你 。 你 还 相信 他 吗 ？",
+         "e": "You're the fool. Do you still believe him?",
+         "why": "你 blames her, and 相信 asks about trust, not about letting go."
+        },
+        {
+         "s": "傻 的 是 他 。 他 还 舍不得 你 吗 ？",
+         "e": "He's the fool. Does he still find it hard to let you go?",
+         "why": "The second half asks about his feelings, not hers."
+        }
+       ]
       },
       {
        "w": "小刘",
@@ -1672,7 +1738,18 @@
        "e": "Nothing much, just some private matters.",
        "cue": "You are Xiao Gao. Say it's nothing, just some private matters.",
        "how": "pick",
-       "x": [{"s": "没 什么 ， 一些 公司 的 事情 。", "e": "Nothing much, just some company matters.", "why": "公司的事情 is company business, not something private."}, {"s": "没 关系 ， 你 的 私人 事情 我 不 问 。", "e": "It's all right, I won't ask about your private matters.", "why": "This is about the other person's private matters, not yours."}]
+       "x": [
+        {
+         "s": "没 什么 ， 一些 公司 的 事情 。",
+         "e": "Nothing much, just some company matters.",
+         "why": "公司的事情 is company business, not something private."
+        },
+        {
+         "s": "没 关系 ， 你 的 私人 事情 我 不 问 。",
+         "e": "It's all right, I won't ask about your private matters.",
+         "why": "This is about the other person's private matters, not yours."
+        }
+       ]
       },
       {
        "w": "小陈",
@@ -1708,7 +1785,18 @@
        "e": "No need. Once you open your mouth, the whole company will know!",
        "cue": "Say no need: once Xiao Chen opens his mouth, the whole company will know.",
        "how": "pick",
-       "x": [{"s": "好 啊 ， 你 快 去 转告 全 公司 吧 ！", "e": "Great, hurry up and tell the whole company!", "why": "This accepts the offer, but you want to turn it down."}, {"s": "不用 ， 全 公司 早 就 都 知道 了 。", "e": "No need, the whole company has known for ages.", "why": "This says they already know, so it would no longer be a secret."}]
+       "x": [
+        {
+         "s": "好 啊 ， 你 快 去 转告 全 公司 吧 ！",
+         "e": "Great, hurry up and tell the whole company!",
+         "why": "This accepts the offer, but you want to turn it down."
+        },
+        {
+         "s": "不用 ， 全 公司 早 就 都 知道 了 。",
+         "e": "No need, the whole company has known for ages.",
+         "why": "This says they already know, so it would no longer be a secret."
+        }
+       ]
       }
      ],
      "qs": [
@@ -2263,8 +2351,8 @@
       {
        "k": "伙伴",
        "g": "partner, companion",
-       "s": "他们 是 多年 的 合作 伙伴 ， 一起 开 了 三 家 店 。",
-       "e": "They've been business partners for years and have opened three shops together.",
+       "s": "他们 是 多年 的 好 伙伴 ， 一起 开 了 三 家 店 。",
+       "e": "They've been good partners for years and have opened three shops together.",
        "x": [
         "年纪",
         "婚礼"
@@ -2287,8 +2375,8 @@
       {
        "k": "联合",
        "g": "to unite; joint, jointly",
-       "s": "这 次 活动 是 由 两 所 大学 联合 举办 的 。",
-       "e": "This event was jointly organised by two universities.",
+       "s": "这 次 活动 是 由 两 个 大学 联合 举办 的 。",
+       "e": "This event was held jointly by two universities.",
        "x": [
         "离婚",
         "毕业"
@@ -2333,8 +2421,8 @@
       {
        "k": "请求",
        "g": "to request, to beg; request",
-       "s": "他 几 次 请求 老板 再 给 他 一 次 机会 ， 老板 终于 同意 了 。",
-       "e": "He asked his boss several times for one more chance, and the boss finally agreed.",
+       "s": "他 几 次 请求 经理 再 给 他 一 次 机会 ， 经理 终于 同意 了 。",
+       "e": "He begged the manager several times for another chance, and in the end the manager agreed.",
        "x": [
         "恋爱",
         "参观"
@@ -2393,7 +2481,18 @@
        "e": "We both love baking bread, so we joined forces and opened this shop.",
        "cue": "You are one of the owners. Say you both love baking bread, so you joined forces and opened this shop.",
        "how": "pick",
-       "x": [{"s": "我们 都 热爱 吃 面包 ， 就 天天 来 这 家 店 。", "e": "We both love eating bread, so we come to this shop every day.", "why": "吃面包 is eating bread. This sounds like a customer, not an owner."}, {"s": "我们 都 热爱 做 面包 ， 就 各自 开 了 一 家 店 。", "e": "We both love baking bread, so we each opened a shop.", "why": "各自 means each opened a separate shop. Doing it together is 联合."}]
+       "x": [
+        {
+         "s": "我们 都 热爱 吃 面包 ， 就 天天 来 这 家 店 。",
+         "e": "We both love eating bread, so we come to this shop every day.",
+         "why": "吃面包 is eating bread. This sounds like a customer, not an owner."
+        },
+        {
+         "s": "我们 都 热爱 做 面包 ， 就 各自 开 了 一 家 店 。",
+         "e": "We both love baking bread, so we each opened a shop.",
+         "why": "各自 means each opened a separate shop. Doing it together is 联合."
+        }
+       ]
       },
       {
        "w": "记者",
@@ -2429,7 +2528,18 @@
        "e": "Yes. We're not only partners, we're best friends too.",
        "cue": "Agree, and say you're not only partners, you're best friends too.",
        "how": "pick",
-       "x": [{"s": "对 ， 我们 不 是 伙伴 ， 只 是 普通 朋友 。", "e": "Yes. We aren't partners, just ordinary friends.", "why": "不是 denies it. Not only is 不但是."}, {"s": "对 ， 他们 不但 是 伙伴 ， 也 是 最 好 的 朋友 。", "e": "Yes. They're not only partners, they're best friends too.", "why": "他们 is they. You mean the two of you, so say 我们."}]
+       "x": [
+        {
+         "s": "对 ， 我们 不 是 伙伴 ， 只 是 普通 朋友 。",
+         "e": "Yes. We aren't partners, just ordinary friends.",
+         "why": "不是 denies it. Not only is 不但是."
+        },
+        {
+         "s": "对 ， 他们 不但 是 伙伴 ， 也 是 最 好 的 朋友 。",
+         "e": "Yes. They're not only partners, they're best friends too.",
+         "why": "他们 is they. You mean the two of you, so say 我们."
+        }
+       ]
       }
      ],
      "qs": [
@@ -2519,8 +2629,8 @@
       {
        "k": "别2",
        "g": "to pin, to fasten with a pin or clip",
-       "s": "她 把 一 朵 小花 别 在 衣服 上 ， 非常 好看 。",
-       "e": "She pinned a little flower to her clothes, and it looked lovely.",
+       "s": "她 把 小花 别 在 衣服 上 ， 非常 好看 。",
+       "e": "She pinned a little flower to her clothes; it looks lovely.",
        "x": [
         "骂",
         "劝"
@@ -2548,7 +2658,18 @@
        "e": "Quick, turn the lights off. Our teacher will be here any minute!",
        "cue": "You are Xiaomei. Get Xiaodong to turn the lights off quickly. The teacher is almost here.",
        "how": "pick",
-       "x": [{"s": "快 把 灯 打开 ， 老师 马上 就 到 ！", "e": "Quick, turn the lights on. Our teacher will be here any minute!", "why": "打开 turns a light on. To turn it off, use 关."}, {"s": "快 把 灯 关 了 ， 老师 刚 走 ！", "e": "Quick, turn the lights off. Our teacher has just left!", "why": "刚走 means she has just left, but she is about to arrive."}]
+       "x": [
+        {
+         "s": "快 把 灯 打开 ， 老师 马上 就 到 ！",
+         "e": "Quick, turn the lights on. Our teacher will be here any minute!",
+         "why": "打开 turns a light on. To turn it off, use 关."
+        },
+        {
+         "s": "快 把 灯 关 了 ， 老师 刚 走 ！",
+         "e": "Quick, turn the lights off. Our teacher has just left!",
+         "why": "刚走 means she has just left, but she is about to arrive."
+        }
+       ]
       },
       {
        "w": "小东",
@@ -2561,7 +2682,18 @@
        "e": "No, I made it myself.",
        "cue": "Say no, you made it yourself.",
        "how": "pick",
-       "x": [{"s": "不 是 ， 是 我 亲自 去 买 的 。", "e": "No, I went and bought it myself.", "why": "买 is to buy, but you made the cake: 做."}, {"s": "不 是 ， 是 妈妈 替 我 做 的 。", "e": "No, Mum made it for me.", "why": "This says Mum made it in your place, but you made it."}]
+       "x": [
+        {
+         "s": "不 是 ， 是 我 亲自 去 买 的 。",
+         "e": "No, I went and bought it myself.",
+         "why": "买 is to buy, but you made the cake: 做."
+        },
+        {
+         "s": "不 是 ， 是 妈妈 替 我 做 的 。",
+         "e": "No, Mum made it for me.",
+         "why": "This says Mum made it in your place, but you made it."
+        }
+       ]
       },
       {
        "w": "小东",
@@ -2574,7 +2706,18 @@
        "e": "In a moment you'll pin it on her clothes on behalf of us all.",
        "cue": "Ask him to pin the flower on her clothes in a moment, on behalf of everyone.",
        "how": "pick",
-       "x": [{"s": "等 一下 我 替 你 把 花 别 在 她 衣服 上 。", "e": "In a moment I'll pin the flower on her clothes for you.", "why": "This swaps the roles: he should do it, on behalf of everyone."}, {"s": "等 一下 你 替 大家 把 花 放 在 桌子 上 。", "e": "In a moment, put the flower on the table for us all.", "why": "放在桌子上 puts it on the table. To pin it on is 别."}]
+       "x": [
+        {
+         "s": "等 一下 我 替 你 把 花 别 在 她 衣服 上 。",
+         "e": "In a moment I'll pin the flower on her clothes for you.",
+         "why": "This swaps the roles: he should do it, on behalf of everyone."
+        },
+        {
+         "s": "等 一下 你 替 大家 把 花 放 在 桌子 上 。",
+         "e": "In a moment, put the flower on the table for us all.",
+         "why": "放在桌子上 puts it on the table. To pin it on is 别."
+        }
+       ]
       },
       {
        "w": "小东",

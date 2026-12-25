@@ -32,8 +32,8 @@
     {
      "p": 1486577,
      "f": "50 55",
-     "s": "故宫 前面 有 众多 游客 。",
-     "e": "There are great numbers of tourists in front of the Forbidden City.",
+     "s": "这里 每天 都 有 众多 游客 。",
+     "e": "There are crowds of tourists here every day.",
      "hint": "Crowds of tourists at the Forbidden City"
     }
    ],
@@ -55,8 +55,8 @@
     {
      "p": 3934058,
      "f": "50 45",
-     "s": "她 闭 着 眼睛 欣赏 耳机 里 的 歌曲 。",
-     "e": "Eyes closed, she is enjoying the song in her headphones.",
+     "s": "她 正在 欣赏 自己 喜欢 的 歌曲 。",
+     "e": "She's enjoying a song she loves.",
      "hint": "Eyes closed, enjoying a song on headphones"
     }
    ]
@@ -76,8 +76,8 @@
     {
      "p": 5418892,
      "f": "55 50",
-     "s": "架子 上 挂 着 很 多 服装 。",
-     "e": "Lots of clothes are hanging on the rail.",
+     "s": "这 家 店 里 有 很多 服装 。",
+     "e": "There are lots of clothes in this shop.",
      "hint": "Lots of clothes hanging on a rail"
     },
     {
@@ -196,8 +196,8 @@
     {
      "p": 19046666,
      "f": "45 50",
-     "s": "小 猫 张 着 嘴 ， 伸 了 个 懒腰 。",
-     "e": "The kitten has its mouth wide open and is having a good stretch.",
+     "s": "小猫 伸 了 伸 腿 。",
+     "e": "The kitten stretched its legs.",
      "hint": "A kitten yawning and stretching"
     },
     {
@@ -316,8 +316,8 @@
     {
      "p": 10577316,
      "f": "70 45",
-     "s": "她 化 好 了 妆 ， 准备 上 台 唱 戏 。",
-     "e": "Her make-up is done and she is ready to go on and sing opera.",
+     "s": "她 准备 上 台 唱 戏 。",
+     "e": "She's getting ready to go on stage and sing opera.",
      "hint": "Made up and ready to sing opera"
     },
     {
@@ -339,8 +339,8 @@
     {
      "p": 16126272,
      "f": "50 45",
-     "s": "她们 穿 着 紫色 的 裙子 表演 舞蹈 。",
-     "e": "They are performing a dance in purple dresses.",
+     "s": "她们 穿 着 裙子 表演 舞蹈 。",
+     "e": "They're dancing in dresses.",
      "hint": "Dancers performing in purple dresses"
     },
     {

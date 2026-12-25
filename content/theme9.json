@@ -179,8 +179,8 @@
       {
        "k": "开幕式",
        "g": "opening ceremony",
-       "s": "在 运动会 的 开幕式 上 ， 运动员 们 举 着 国旗 走进 会场 。",
-       "e": "At the opening ceremony of the games, the athletes walked into the venue holding their national flags.",
+       "s": "在 运动会 的 开幕式 上 ， 运动员 们 笑 着 走进 会场 。",
+       "e": "At the opening ceremony of the sports meet, the athletes walked in smiling.",
        "x": [
         "成绩",
         "票价"
@@ -209,8 +209,8 @@
       {
        "k": "中外",
        "g": "Chinese and foreign",
-       "s": "这 座 古城 每年 都 吸引 着 大量 中外 游客 。",
-       "e": "Every year this ancient city attracts large numbers of Chinese and foreign tourists.",
+       "s": "这 座 城市 每年 都 吸引 着 大量 中外 游客 。",
+       "e": "Every year this city attracts large numbers of Chinese and foreign tourists.",
        "x": [
         "左右",
         "上下"
@@ -346,8 +346,8 @@
       {
        "k": "亿",
        "g": "hundred million",
-       "s": "这 部 电影 上映 一 周 ， 票房 就 超过 了 五 亿 元 。",
-       "e": "Within a week of its release, the film had taken over 500 million yuan at the box office.",
+       "s": "这 部 电影 只 用 了 一 周 ， 票房 就 超过 了 五 亿 元 。",
+       "e": "This film took over five hundred million yuan at the box office in just one week.",
        "x": [
         "届",
         "岁"
@@ -391,7 +391,9 @@
        "x": [
         "出生",
         "入学"
-       ]
+       ],
+       "s2": "这 种 水果 是 从 国外 进口 的 。",
+       "e2": "This fruit is imported from abroad."
       },
       {
        "k": "近年来",
@@ -757,7 +759,9 @@
        "x": [
         "斤",
         "岁"
-       ]
+       ],
+       "s2": "我 昨天 晚上 看 了 三 集 电视剧 。",
+       "e2": "I watched three episodes of a TV drama last night."
       },
       {
        "k": "加工",
@@ -767,7 +771,9 @@
        "x": [
         "及格",
         "毕业"
-       ]
+       ],
+       "s2": "这些 水果 在 哪儿 加工 ？",
+       "e2": "Where is this fruit processed?"
       },
       {
        "k": "原有",
@@ -914,8 +920,8 @@
       {
        "k": "造",
        "g": "to build, to make",
-       "s": "这 座 桥 是 一百 年 前 造 的 ， 现在 还 很 结实 。",
-       "e": "This bridge was built a hundred years ago and is still very solid.",
+       "s": "这 座 桥 是 一百 年 前 造 的 ， 现在 还 能 用 。",
+       "e": "This bridge was built a hundred years ago and is still in use.",
        "x": [
         "寄",
         "猜"
@@ -1101,8 +1107,8 @@
       {
        "k": "创新",
        "g": "to innovate; innovation",
-       "s": "年轻 的 设计师 喜欢 创新 ， 不 愿意 总是 用 老 办法 。",
-       "e": "Young designers like to innovate and don't want to keep using the same old methods.",
+       "s": "年轻 的 工程师 喜欢 创新 ， 不 愿意 总是 用 老 办法 。",
+       "e": "The young engineer likes to innovate and doesn't want to keep using the old ways.",
        "x": [
         "迟到",
         "重复"
@@ -1208,8 +1214,8 @@
       {
        "k": "开发",
        "g": "to develop, to open up (land, resources, software)",
-       "s": "这个 海边 小镇 被 开发 成 了 旅游 景区 。",
-       "e": "This small seaside town has been developed into a tourist area.",
+       "s": "这 个 海边 的 地方 被 开发 成 了 旅游 景区 。",
+       "e": "This spot by the sea has been developed into a tourist area.",
        "x": [
         "翻译",
         "录取"
@@ -1228,8 +1234,8 @@
       {
        "k": "开通",
        "g": "to open (a route, line or service)",
-       "s": "两 座 城市 之间 开通 了 高铁 ， 来往 只 要 四十 分钟 。",
-       "e": "A high-speed rail line has opened between the two cities, and the trip takes just forty minutes.",
+       "s": "两 座 城市 之间 开通 了 高铁 ， 坐 车 只要 四十 分钟 。",
+       "e": "A high-speed line has opened between the two cities; the ride takes just forty minutes.",
        "x": [
         "参加",
         "复印"
@@ -1811,8 +1817,8 @@
       {
        "k": "产业",
        "g": "industry, sector of the economy",
-       "s": "旅游 是 这个 海岛 最 重要 的 产业 ， 一半 人 靠 它 生活 。",
-       "e": "Tourism is this island's most important industry; half the people live off it.",
+       "s": "旅游 是 这里 最 重要 的 产业 ， 一半 人 靠 它 生活 。",
+       "e": "Tourism is the most important industry here; half the people live off it.",
        "x": [
         "味道",
         "国籍"
@@ -1903,8 +1909,8 @@
       {
        "k": "结",
        "g": "to form (ice, fruit); to settle (a bill)",
-       "s": "天气 太 冷 ， 湖面 上 结 了 一 层 厚厚 的 冰 。",
-       "e": "It was so cold that a thick layer of ice formed on the lake.",
+       "s": "天气 太 冷 ， 水 上面 结 了 一 层 厚厚 的 冰 。",
+       "e": "It's so cold that a thick layer of ice has formed on the water.",
        "x": [
         "寄",
         "借"
@@ -1958,7 +1964,9 @@
        "x": [
         "每",
         "谁"
-       ]
+       ],
+       "s2": "甲 班 的 学生 比 乙 班 多 。",
+       "e2": "Class A has more students than Class B."
       },
       {
        "k": "乙",
@@ -1968,7 +1976,9 @@
        "x": [
         "谁",
         "多"
-       ]
+       ],
+       "s2": "今天 的 比赛 ， 乙 队 赢 了 。",
+       "e2": "Team B won today's match."
       },
       {
        "k": "方",

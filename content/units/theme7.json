@@ -4,7 +4,8 @@
   {
    "id": "1a",
    "en": "Talk about prices and your bank account",
-   "zh": "说物价，管好钱", "goal": "Say prices went up and by how much, add up a bill, top up a phone and ask about an exchange rate.",
+   "zh": "说物价，管好钱",
+   "goal": "Say prices went up and by how much, add up a bill, top up a phone and ask about an exchange rate.",
    "icon": "🧾",
    "lead": {
     "en": "Last month a hundred yuan bought your whole weekly shop. Today it bought four eggs and a look of pity from the cashier.",
@@ -241,7 +242,8 @@
   {
    "id": "1b",
    "en": "Compare rich and poor, cheap and convenient",
-   "zh": "说贫富，比价值", "goal": "Recommend a shop, return goods, and say what something is worth beyond its price.",
+   "zh": "说贫富，比价值",
+   "goal": "Recommend a shop, return goods, and say what something is worth beyond its price.",
    "icon": "🏪",
    "lead": {
     "en": "It is midnight, payday is on Friday and you have nine yuan left. The convenience store downstairs smells of hot buns.",
@@ -478,7 +480,8 @@
   {
    "id": "2a",
    "en": "Shop for clothes in a sale",
-   "zh": "打折的时候买衣服", "goal": "Name clothes and colours, ask about a discount and say something was bought for nothing.",
+   "zh": "打折的时候买衣服",
+   "goal": "Name clothes and colours, ask about a discount and say something was bought for nothing.",
    "icon": "👔",
    "lead": {
     "en": "The big sale starts at midnight. You need one suit for Monday's meeting, and so do nine hundred other people.",
@@ -715,7 +718,8 @@
   {
    "id": "2b",
    "en": "Compare products and their quality",
-   "zh": "比较产品和质量", "goal": "Count things with the right measure word and compare brand, quality and type.",
+   "zh": "比较产品和质量",
+   "goal": "Count things with the right measure word and compare brand, quality and type.",
    "icon": "💐",
    "lead": {
     "en": "It is your grandmother's birthday and you have twenty yuan. The florist is wrapping one single rose in four layers of gold paper.",
@@ -948,7 +952,8 @@
   {
    "id": "3a",
    "en": "Read sales figures",
-   "zh": "看懂销售数字", "goal": "Say what share something makes up, compare figures and quote a source.",
+   "zh": "看懂销售数字",
+   "goal": "Say what share something makes up, compare figures and quote a source.",
    "icon": "📊",
    "lead": {
     "en": "Your lemonade stand has sold eleven cups, nine of them to your mother. A man from a very large company would now like to see your data.",
@@ -1181,7 +1186,8 @@
   {
    "id": "3b",
    "en": "Negotiate, and say no",
-   "zh": "谈生意，说不", "goal": "Discuss a deal, say what each side gains or loses, and turn an offer down.",
+   "zh": "谈生意，说不",
+   "goal": "Discuss a deal, say what each side gains or loses, and turn an offer down.",
    "icon": "💼",
    "lead": {
     "en": "A stranger wants to buy your grandmother's sofa for two million yuan. Your grandmother is still sitting on it.",

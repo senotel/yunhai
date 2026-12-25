@@ -623,7 +623,9 @@
        "x": [
         "推荐",
         "翻译"
-       ]
+       ],
+       "s2": "他 把 朋友 比喻 成 一 本 好 书 。",
+       "e2": "He compared a friend to a good book."
       },
       {
        "k": "如同",
@@ -821,8 +823,8 @@
       {
        "k": "西装",
        "g": "suit, Western-style suit",
-       "s": "明天 要 去 面试 ， 他 特意 买 了 一 套 西装 。",
-       "e": "He has an interview tomorrow, so he bought a suit specially.",
+       "s": "明天 要 去 面试 ， 他 专门 买 了 一 套 西装 。",
+       "e": "He has an interview tomorrow, so he bought a suit just for it.",
        "x": [
         "手表",
         "橡皮"
@@ -881,8 +883,8 @@
       {
        "k": "紫",
        "g": "purple",
-       "s": "他 冷 得 嘴唇 都 紫 了 ， 快 给 他 一 件 大衣 。",
-       "e": "He's so cold his lips have turned purple. Quick, give him a coat.",
+       "s": "他 冷 得 手 都 紫 了 ， 快 给 他 一 件 大衣 。",
+       "e": "He's so cold his hands are purple. Quick, give him a coat.",
        "x": [
         "旧",
         "咸"
@@ -1073,7 +1075,7 @@
       {
        "k": "售价",
        "g": "selling price",
-       "s": "这 款 手机 的 售价 是 三千 元 ， 比 去年 低 了 不少 。",
+       "s": "这 种 手机 的 售价 是 三千 元 ， 比 去年 低 了 不少 。",
        "e": "This phone sells for three thousand yuan, quite a bit less than last year.",
        "x": [
         "重量",
@@ -1185,8 +1187,8 @@
       {
        "k": "朵",
        "g": "(measure word for flowers, clouds)",
-       "s": "蓝天 上 飘 着 几 朵 白云 ， 好看 极 了 。",
-       "e": "A few white clouds are drifting in the blue sky; it's lovely.",
+       "s": "蓝天 上 有 几 朵 白云 ， 好看 极了 。",
+       "e": "There are a few white clouds in the blue sky. It's beautiful.",
        "x": [
         "匹",
         "张"
@@ -1477,7 +1479,9 @@
        "x": [
         "总数",
         "物价"
-       ]
+       ],
+       "s2": "这 种 产品 质量 好 ， 价格 也 不 贵 。",
+       "e2": "This product is good quality and not expensive either."
       }
      ],
      "grammar": {

@@ -22,8 +22,8 @@
       {
        "k": "实习",
        "g": "to do an internship, do practical training",
-       "s": "大三 的 暑假 ， 她 在 一 家 报社 实习 了 两 个 月 。",
-       "e": "In the summer after her third year, she interned at a newspaper for two months.",
+       "s": "大三 的 暑假 ， 她 在 一 家 公司 实习 了 两 个 月 。",
+       "e": "In the summer of her third year, she did a two-month internship at a company.",
        "x": [
         "成立",
         "到期"
@@ -37,7 +37,9 @@
        "x": [
         "到期",
         "确认"
-       ]
+       ],
+       "s2": "我 明年 毕业 ， 就业 压力 好 大 。",
+       "e2": "I graduate next year, and I feel so much pressure about finding a job."
       },
       {
        "k": "职场",
@@ -47,7 +49,9 @@
        "x": [
         "简历",
         "名片"
-       ]
+       ],
+       "s2": "刚 进入 职场 的 时候 ， 她 每天 都 很 紧张 。",
+       "e2": "When she first started work, she was nervous every day."
       },
       {
        "k": "人才",
@@ -411,7 +415,9 @@
        "x": [
         "主题",
         "合同"
-       ]
+       ],
+       "s2": "我们 家 有 五 个 成员 。",
+       "e2": "There are five members in our family."
       }
      ],
      "grammar": {
@@ -558,8 +564,8 @@
       {
        "k": "处b",
        "g": "office, department; place",
-       "s": "他 在 学校 的 人事 处 工作 ， 负责 招聘 老师 。",
-       "e": "He works in the school's personnel office and is responsible for recruiting teachers.",
+       "s": "他 在 学校 的 学生 处 工作 ， 负责 学生 的 生活 。",
+       "e": "He works in the school's student office and looks after student life.",
        "x": [
         "表",
         "费"
@@ -766,7 +772,9 @@
        "x": [
         "具备",
         "成立"
-       ]
+       ],
+       "s2": "只要 努力 ， 什么 困难 都 能 克服 。",
+       "e2": "If you work hard, you can overcome any difficulty."
       },
       {
        "k": "合理",
@@ -1446,13 +1454,15 @@
        "x": [
         "分配",
         "成立"
-       ]
+       ],
+       "s2": "他 上 个 月 离职 了 ， 现在 在家 休息 。",
+       "e2": "He left his job last month and is resting at home now."
       },
       {
        "k": "退休",
        "g": "to retire",
-       "s": "爷爷 六十 岁 退休 ， 现在 每 天 在 公园 打 太极拳 。",
-       "e": "Grandpa retired at sixty and now does tai chi in the park every day.",
+       "s": "爷爷 六十 岁 退休 ， 现在 每天 在 公园 跑步 。",
+       "e": "Grandad retired at sixty and now runs in the park every day.",
        "x": [
         "到期",
         "成立"

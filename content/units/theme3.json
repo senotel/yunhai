@@ -4,7 +4,8 @@
   {
    "id": "1a",
    "en": "Buy food at the market",
-   "zh": "在菜市场买菜", "goal": "Name everyday vegetables and staples, say how something is cooked and pick the best of a pile.",
+   "zh": "在菜市场买菜",
+   "goal": "Name everyday vegetables and staples, say how something is cooked and pick the best of a pile.",
    "icon": "🌽",
    "lead": {
     "en": "You have skipped breakfast for ten years. Uncle Wang has just found out, and he is coming towards you with a frying pan.",
@@ -237,7 +238,8 @@
   {
    "id": "1b",
    "en": "Follow and give cooking steps",
-   "zh": "学做菜，说做法", "goal": "Ask a cook for advice, give the steps of a dish and say what goes with what.",
+   "zh": "学做菜，说做法",
+   "goal": "Ask a cook for advice, give the steps of a dish and say what goes with what.",
    "icon": "🍑",
    "lead": {
     "en": "You told eight friends that you are a wonderful cook. They arrive at six, and you have just asked Uncle Wang which end of the knife to hold.",
@@ -465,7 +467,8 @@
   {
    "id": "2a",
    "en": "Talk about diet and eating well",
-   "zh": "谈饮食和营养", "goal": "Talk about nutrition, eating too much or too little, and a stomach or tooth that hurts.",
+   "zh": "谈饮食和营养",
+   "goal": "Talk about nutrition, eating too much or too little, and a stomach or tooth that hurts.",
    "icon": "🦷",
    "lead": {
     "en": "Your diet began at nine o'clock this morning. It is now ten past nine, your tooth hurts, and a cake is staring at you.",
@@ -698,7 +701,8 @@
   {
    "id": "2b",
    "en": "Read a food label and say what you can't eat",
-   "zh": "看食品说明，说过敏", "goal": "Read ingredients and dates on a packet and tell a restaurant what you are allergic to.",
+   "zh": "看食品说明，说过敏",
+   "goal": "Read ingredients and dates on a packet and tell a restaurant what you are allergic to.",
    "icon": "🦐",
    "lead": {
     "en": "You are allergic to seafood. The waiter swears there is none in the soup, but something in there is waving at you.",
@@ -931,7 +935,8 @@
   {
    "id": "3a",
    "en": "Book a table and order delivery",
-   "zh": "订座位，点外卖", "goal": "Book a table, ask how long the wait is, order delivery and ask to take food away.",
+   "zh": "订座位，点外卖",
+   "goal": "Book a table, ask how long the wait is, order delivery and ask to take food away.",
    "icon": "🥡",
    "lead": {
     "en": "You promised Grandma dinner at seven. You forgot to book a table, and Grandma has already put on her lipstick.",
@@ -1164,7 +1169,8 @@
   {
    "id": "3b",
    "en": "Eat out at a night market",
-   "zh": "逛夜市，吃小吃", "goal": "Order snacks and sweets, say something tastes wonderful and collect what you ordered.",
+   "zh": "逛夜市，吃小吃",
+   "goal": "Order snacks and sweets, say something tastes wonderful and collect what you ordered.",
    "icon": "🍢",
    "lead": {
     "en": "You only popped into the night market for a quick look. That was six skewers, one hotpot and two ice creams ago.",

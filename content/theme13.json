@@ -42,8 +42,8 @@
       {
        "k": "湖",
        "g": "lake",
-       "s": "我们 沿着 湖 走 了 一 圈 ， 看见 水 里 有 很多 小鱼 。",
-       "e": "We walked all the way around the lake and saw lots of little fish in the water.",
+       "s": "我们 在 湖 边 走 了 很 久 ， 看见 水 里 有 很多 小鱼 。",
+       "e": "We walked by the lake for a long time and saw lots of little fish in the water.",
        "x": [
         "楼",
         "商场"
@@ -73,7 +73,7 @@
        "k": "面积",
        "g": "area (size of a surface)",
        "s": "这 套 房子 的 面积 不 大 ， 只有 五十 平方米 。",
-       "e": "This flat isn't large; its area is only fifty square metres.",
+       "e": "This flat isn't big, only fifty square metres.",
        "x": [
         "体重",
         "温度"
@@ -102,8 +102,8 @@
       {
        "k": "深度",
        "g": "depth",
-       "s": "湖水 最 深 的 地方 ， 深度 超过 了 一百 米 。",
-       "e": "At its deepest point, the lake is more than a hundred metres deep.",
+       "s": "湖 里 最 深 的 地方 ， 深度 超过 了 一百 米 。",
+       "e": "At its deepest, the lake is more than a hundred metres deep.",
        "x": [
         "温度",
         "体重"
@@ -194,8 +194,8 @@
       {
        "k": "大象",
        "g": "elephant",
-       "s": "大象 用 长长 的 鼻子 喝水 ， 孩子 们 都 看 呆 了 。",
-       "e": "The elephant used its long trunk to drink, and the children stared in amazement.",
+       "s": "大象 用 长长 的 鼻子 喝水 ， 孩子 们 都 看 得 很 高兴 。",
+       "e": "The elephant drank with its long trunk, and the children loved watching.",
        "x": [
         "兔子",
         "蝴蝶"
@@ -224,8 +224,8 @@
       {
        "k": "兔子",
        "g": "rabbit",
-       "s": "那 只 白 兔子 竖起 长长 的 耳朵 ， 听见 声音 就 跑 了 。",
-       "e": "The white rabbit pricked up its long ears and ran off when it heard a noise.",
+       "s": "那 只 白 兔子 的 耳朵 很 长 ， 听见 声音 就 跑 了 。",
+       "e": "That white rabbit has long ears; it ran off as soon as it heard a noise.",
        "x": [
         "鸭子",
         "蛇"
@@ -371,8 +371,8 @@
       {
        "k": "昆虫",
        "g": "insect",
-       "s": "昆虫 有 六 条 腿 ， 蜜蜂 就 是 其中 的 一 种 。",
-       "e": "Insects have six legs, and bees are one example.",
+       "s": "昆虫 有 六 条 腿 ， 有 的 会 飞 ， 有 的 不 会 。",
+       "e": "Insects have six legs; some can fly and some can't.",
        "x": [
         "大象",
         "植物"
@@ -386,7 +386,9 @@
        "x": [
         "老虎",
         "筷子"
-       ]
+       ],
+       "s2": "服务员 ， 这 个 菜 里 有 一 条 虫子 ！",
+       "e2": "Waiter, there's a worm in this dish!"
       },
       {
        "k": "蝴蝶",
@@ -426,7 +428,9 @@
        "x": [
         "石头",
         "动物"
-       ]
+       ],
+       "s2": "这 座 山 上 的 树木 很多 。",
+       "e2": "There are a lot of trees on this mountain."
       },
       {
        "k": "颗",
@@ -436,7 +440,9 @@
        "x": [
         "条",
         "张"
-       ]
+       ],
+       "s2": "天 上 有 一 颗 很 亮 的 星星 。",
+       "e2": "There's a very bright star in the sky."
       },
       {
        "k": "爱护",
@@ -578,8 +584,8 @@
       {
        "k": "粮食",
        "g": "grain, staple food",
-       "s": "大米 和 小麦 都 是 重要 的 粮食 ， 不 能 浪费 。",
-       "e": "Rice and wheat are both important staple foods and shouldn't be wasted.",
+       "s": "大米 是 很 重要 的 粮食 ， 不能 浪费 。",
+       "e": "Rice is an important food crop; we mustn't waste it.",
        "x": [
         "水果",
         "饮料"
@@ -598,8 +604,8 @@
       {
        "k": "人工",
        "g": "man-made, artificial; by hand",
-       "s": "这个 湖 不 是 自然 的 ， 是 人工 挖 的 。",
-       "e": "This lake isn't natural; it was dug by people.",
+       "s": "这 个 湖 不 是 自然 的 ， 是 人工 的 。",
+       "e": "This lake isn't natural; it's man-made.",
        "x": [
         "亲切",
         "新鲜"
@@ -638,8 +644,8 @@
       {
        "k": "人力",
        "g": "manpower, human labour",
-       "s": "用 机器 采茶 ， 可以 节约 不少 人力 。",
-       "e": "Picking tea by machine can save a lot of labour.",
+       "s": "用 机器 打扫 ， 可以 节约 不少 人力 。",
+       "e": "Cleaning with machines saves a lot of labour.",
        "x": [
         "兴趣",
         "距离"
@@ -887,8 +893,8 @@
       {
        "k": "天空",
        "g": "sky",
-       "s": "雨 停 了 ， 天空 中 出现 了 美丽 的 彩虹 。",
-       "e": "The rain stopped and a beautiful rainbow appeared in the sky.",
+       "s": "雨 停 了 ， 天空 中 一 朵 云 也 没有 。",
+       "e": "The rain has stopped and there isn't a cloud in the sky.",
        "x": [
         "地下",
         "教室"
@@ -1074,8 +1080,8 @@
       {
        "k": "响声",
        "g": "sound, noise",
-       "s": "半夜 ， 厨房 里 传来 很 大 的 响声 ， 把 我 吵醒 了 。",
-       "e": "In the middle of the night a loud noise from the kitchen woke me up.",
+       "s": "半夜 ， 厨房 里 有 很 大 的 响声 ， 我 马上 起来 去 看 。",
+       "e": "In the middle of the night there was a loud noise in the kitchen, and I got up at once to look.",
        "x": [
         "味道",
         "光线"
@@ -1161,7 +1167,7 @@
       {
        "k": "滑",
        "g": "slippery; to slip, to slide",
-       "s": "下雪 以后 路 很 滑 ， 他 差点儿 摔倒 。",
+       "s": "下雪 以后 路 很 滑 ， 他 差点儿 摔 了 。",
        "e": "The road was slippery after the snow and he nearly fell.",
        "x": [
         "甜",
@@ -1176,7 +1182,9 @@
        "x": [
         "写",
         "喊"
-       ]
+       ],
+       "s2": "球 滚 到 桌子 下面 去 了 。",
+       "e2": "The ball rolled under the table."
       },
       {
        "k": "石头",
@@ -1216,7 +1224,9 @@
        "x": [
         "味道",
         "交通"
-       ]
+       ],
+       "s2": "这 个 房间 的 光线 太 暗 了 。",
+       "e2": "The light in this room is too dim."
       },
       {
        "k": "户外",
@@ -1358,8 +1368,8 @@
       {
        "k": "浅",
        "g": "shallow",
-       "s": "这边 的 水 很 浅 ， 只 到 膝盖 ， 孩子 可以 玩 。",
-       "e": "The water here is shallow, only knee-deep, so children can play in it.",
+       "s": "这边 的 水 很 浅 ， 孩子 可以 玩 。",
+       "e": "The water's shallow here, so children can play.",
        "x": [
         "深",
         "贵"
@@ -2168,8 +2178,8 @@
       {
        "k": "平衡",
        "g": "balance; balanced",
-       "s": "骑 自行车 要 保持 平衡 ， 不然 会 摔倒 。",
-       "e": "You need to keep your balance when riding a bike, or you'll fall.",
+       "s": "骑 自行车 要 保持 平衡 ， 要不 会 摔 。",
+       "e": "You have to keep your balance on a bike or you'll fall.",
        "x": [
         "礼貌",
         "温度"

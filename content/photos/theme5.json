@@ -145,8 +145,8 @@
     {
      "p": 5206953,
      "f": "60 45",
-     "s": "护士 刚 抽 完 血 ， 手 里 拿 着 针 。",
-     "e": "The nurse has just drawn blood and is holding the syringe.",
+     "s": "护士 刚 抽 完 血 ， 要 去 检查 。",
+     "e": "The nurse has just drawn some blood and is off to test it.",
      "hint": "Nurse holding a syringe of blood"
     },
     {
@@ -262,8 +262,8 @@
     {
      "p": 8313243,
      "f": "50 55",
-     "s": "中医 正在 用 针 治疗 她 的 手 。",
-     "e": "The Chinese-medicine doctor is treating her hand with needles.",
+     "s": "中医 正在 治疗 她 的 手 。",
+     "e": "A doctor of Chinese medicine is treating her hand.",
      "hint": "Treating a hand with needles"
     },
     {
@@ -292,8 +292,8 @@
     {
      "p": 17103669,
      "f": "55 50",
-     "s": "架子 上 放 满 了 一 瓶 一 瓶 的 药品 。",
-     "e": "The shelves are full of bottle after bottle of medicines.",
+     "s": "这里 放 满 了 一 瓶 一 瓶 的 药品 。",
+     "e": "This place is full of bottles of medicine.",
      "hint": "Shelves full of medicine bottles"
     },
     {
@@ -328,8 +328,8 @@
     {
      "p": 11111068,
      "f": "55 55",
-     "s": "下 棋 加深 了 几 位 老人 的 友谊 。",
-     "e": "Playing chess has deepened these old men's friendship.",
+     "s": "一起 玩儿 加深 了 几 位 老人 的 友谊 。",
+     "e": "Playing together has deepened the old men's friendship.",
      "hint": "Chess deepens the old men's friendship"
     },
     {

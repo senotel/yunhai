@@ -742,7 +742,9 @@
        "x": [
         "毕业",
         "迟到"
-       ]
+       ],
+       "s2": "我们 去 山 里 拍摄 大熊猫 ， 等 了 五 天 ， 一 只 也 没 看到 。",
+       "e2": "We went to the mountains to film pandas and waited five days without seeing a single one."
       },
       {
        "k": "画面",
@@ -1447,7 +1449,9 @@
        "x": [
         "空调",
         "门票"
-       ]
+       ],
+       "s2": "这 场 比赛 的 裁判 是 我 的 朋友 。",
+       "e2": "The referee of this match is a friend of mine."
       },
       {
        "k": "对手",
@@ -1497,7 +1501,9 @@
        "x": [
         "躺",
         "睡"
-       ]
+       ],
+       "s2": "他 突然 冲 了 出去 。",
+       "e2": "He suddenly rushed out."
       },
       {
        "k": "胜",
@@ -1761,7 +1767,9 @@
        "x": [
         "冰箱",
         "箱子"
-       ]
+       ],
+       "s2": "剧场 晚上 七 点 半 开门 。",
+       "e2": "The theatre opens at half past seven in the evening."
       },
       {
        "k": "戏",
@@ -1821,7 +1829,9 @@
        "x": [
         "味道",
         "年龄"
-       ]
+       ],
+       "s2": "她 从小 就 学习 舞蹈 。",
+       "e2": "She has studied dance since she was little."
       },
       {
        "k": "魅力",

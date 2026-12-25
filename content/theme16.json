@@ -568,7 +568,9 @@
        "x": [
         "千万",
         "稍微"
-       ]
+       ],
+       "s2": "昨晚 的 音乐会 简直 太 好 了 ！",
+       "e2": "Last night's concert was just wonderful!"
       },
       {
        "k": "不得了",
@@ -588,7 +590,9 @@
        "x": [
         "千万",
         "至少"
-       ]
+       ],
+       "s2": "他 唱 得 太 好 了 ， 我 仿佛 飞 到 了 天上 。",
+       "e2": "He sang so well I felt as if I were flying."
       },
       {
        "k": "似乎",
@@ -1034,7 +1038,9 @@
        "x": [
         "热情",
         "准时"
-       ]
+       ],
+       "s2": "她 今天 明显 不 高兴 。",
+       "e2": "She's clearly unhappy today."
       },
       {
        "k": "本质",
@@ -1972,8 +1978,8 @@
       {
        "k": "围",
        "g": "to surround, to gather round",
-       "s": "孩子们 围 着 老师 坐 成 一 圈 ， 听 她 讲 故事 。",
-       "e": "The children sat in a circle around the teacher, listening to her tell a story.",
+       "s": "孩子 们 围 着 老师 坐 着 ， 听 她 讲 故事 。",
+       "e": "The children are sitting around the teacher, listening to her tell a story.",
        "x": [
         "摇",
         "借"

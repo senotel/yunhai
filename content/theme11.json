@@ -533,8 +533,8 @@
       {
        "k": "二维码",
        "g": "QR code",
-       "s": "付款 的 时候 ， 扫 一下 桌子 上 的 二维码 就 行 。",
-       "e": "To pay, just scan the QR code on the table.",
+       "s": "买 东西 的 时候 ， 扫 一下 桌子 上 的 二维码 就 行 。",
+       "e": "When you buy something, just scan the QR code on the table.",
        "x": [
         "葡萄",
         "日记"
@@ -807,7 +807,9 @@
        "x": [
         "酸",
         "饱"
-       ]
+       ],
+       "s2": "坐 直 一点儿 ， 别 总 低 着 头 。",
+       "e2": "Sit up straight; don't keep your head down."
       }
      ],
      "grammar": {
@@ -944,7 +946,9 @@
        "x": [
         "打扰",
         "毕业"
-       ]
+       ],
+       "s2": "我 的 手机 坏 了 ， 不能 接收 信息 。",
+       "e2": "My phone's broken and can't receive messages."
       },
       {
        "k": "约定",
@@ -1086,7 +1090,9 @@
        "x": [
         "道歉",
         "出生"
-       ]
+       ],
+       "s2": "睡觉 前 ， 我 喜欢 浏览 新闻 。",
+       "e2": "I like to browse the news before bed."
       },
       {
        "k": "上传",
@@ -1711,7 +1717,9 @@
        "x": [
         "空调",
         "窗户"
-       ]
+       ],
+       "s2": "这 个 机器人 会 打扫 房间 。",
+       "e2": "This robot can clean rooms."
       },
       {
        "k": "发明",

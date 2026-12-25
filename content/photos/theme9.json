@@ -90,8 +90,8 @@
     {
      "p": 7876373,
      "f": "50 50",
-     "s": "图 上 的 线 有 上升 的 趋势 。",
-     "e": "The line on the chart shows an upward trend.",
+     "s": "这 几 年 ， 人数 有 增加 的 趋势 。",
+     "e": "Numbers have tended to rise over the last few years.",
      "hint": "Chart line is trending upwards"
     }
    ],
@@ -106,8 +106,8 @@
     {
      "p": 16659262,
      "f": "50 55",
-     "s": "这 片 太阳能 板 的 规模 真 大 。",
-     "e": "The scale of this field of solar panels is huge.",
+     "s": "这 个 地方 的 规模 真 大 。",
+     "e": "This place is on a huge scale.",
      "hint": "Solar panels on a huge scale"
     },
     {
@@ -149,8 +149,8 @@
     {
      "p": 17536089,
      "f": "50 55",
-     "s": "这 杯 茶 泡 得 很 浓 ， 颜色 很 深 。",
-     "e": "This tea has been brewed strong; it's very dark.",
+     "s": "这 杯 茶 很 浓 ， 颜色 很 深 。",
+     "e": "This tea is strong and very dark.",
      "hint": "Strong, dark glass of tea"
     },
     {
@@ -292,8 +292,8 @@
     {
      "p": 9153308,
      "f": "45 55",
-     "s": "下 象棋 的 时候 要 集中 精神 。",
-     "e": "When you play Chinese chess you have to concentrate.",
+     "s": "这 个 时候 要 集中 精神 。",
+     "e": "This is the moment to focus your mind.",
      "hint": "Chess needs your full attention"
     },
     {
@@ -331,8 +331,8 @@
     {
      "p": 19193698,
      "f": "50 60",
-     "s": "这 座 古老 的 塔 至今 还 在 。",
-     "e": "This ancient tower is still standing today.",
+     "s": "这 座 老 房子 至今 还 在 。",
+     "e": "This old building is still standing today.",
      "hint": "Ancient tower still standing"
     },
     {

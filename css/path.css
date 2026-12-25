@@ -29,7 +29,8 @@
 .stop{transition:transform .22s var(--spring-soft)}.stop.dn,.stop:active{transform:translateY(3px) scale(.93);transition:transform .05s linear}
 .stop.land{animation:p-land .55s var(--spring)}@keyframes p-land{40%{scale:1.1}}
 /* the ring round a coin: a clear track that fills as the stop is done. Silver when finished, gold when passed again on a later day */
-.rg{position:absolute;inset:-9px;width:calc(100% + 18px);height:calc(100% + 18px);rotate:-90deg;pointer-events:none;overflow:visible}.rg circle{fill:none;stroke-width:4.4}.twig .rg circle{stroke-width:5.6}
+/* it goes round the whole coin, face and wall, so it is centred between the two (tools/look.cjs measures it) */
+.rg{position:absolute;inset:-14px;width:calc(100% + 28px);height:calc(100% + 28px);translate:0 4px;rotate:-90deg;pointer-events:none;overflow:visible}.rg circle{fill:none;stroke-width:4}.twig .rg{inset:-12px;width:calc(100% + 24px);height:calc(100% + 24px);translate:0 3px}.twig .rg circle{stroke-width:5.6}
 .rg .tk{stroke:light-dark(#10111417,#ffffff1f)}.rg .fl{stroke:light-dark(#2a2a2d,#e4e4e9);stroke-linecap:round;stroke-dasharray:1}.strong .rg .fl{stroke:var(--gold)}
 .rg .tp{stroke:var(--tint);stroke-linecap:round;stroke-dasharray:.0001 2;opacity:0}
 .stop.pop{animation:p-pop .56s var(--spring-soft)}@keyframes p-pop{0%{scale:1}28%{scale:.93}62%{scale:1.07}}

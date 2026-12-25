@@ -44,15 +44,15 @@
     {
      "p": 4016631,
      "f": "50 50",
-     "s": "转 这些 按钮 可以 改变 音量 。",
-     "e": "Turning these knobs changes the volume.",
+     "s": "用 这个 可以 改变 音量 。",
+     "e": "You can change the volume with this.",
      "hint": "Turn these knobs to change the volume"
     },
     {
      "p": 17269117,
      "f": "35 45",
-     "s": "木 桌 上 放 着 一 台 早期 的 计算机 。",
-     "e": "An early computer sits on the wooden desk.",
+     "s": "桌子 上 放 着 一 台 早期 的 计算机 。",
+     "e": "There's an early computer on the desk.",
      "hint": "An early computer on a wooden desk"
     }
    ]
@@ -113,8 +113,8 @@
     {
      "p": 7088835,
      "f": "50 55",
-     "s": "她 一 只 手 操作 着 很 多 按钮 。",
-     "e": "She is working a lot of buttons with one hand.",
+     "s": "她 正在 操作 这 台 机器 。",
+     "e": "She's operating this machine.",
      "hint": "One hand operating lots of buttons"
     }
    ]
@@ -226,8 +226,8 @@
     {
      "p": 7884973,
      "f": "55 50",
-     "s": "粉色 的 键盘 上 有 一 个 删除 键 。",
-     "e": "There is a delete key on the pink keyboard.",
+     "s": "键盘 上 有 一 个 删除 键 。",
+     "e": "There's a delete key on the keyboard.",
      "hint": "A delete key on a pink keyboard"
     },
     {
@@ -327,8 +327,8 @@
     {
      "p": 14987238,
      "f": "45 45",
-     "s": "农民 把 收获 的 水稻 顶 在 头 上 。",
-     "e": "The farmer is carrying the harvested rice overhead.",
+     "s": "这 是 农民 今年 的 收获 。",
+     "e": "This is the farmer's harvest for the year.",
      "hint": "A farmer carrying harvested rice overhead"
     },
     {

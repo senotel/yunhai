@@ -218,8 +218,8 @@
     {
      "p": 9956493,
      "f": "70 60",
-     "s": "这 座 塔 是 斜 的 ， 好像 快要 倒 了 。",
-     "e": "This tower is leaning, as if it were about to fall over.",
+     "s": "这 个 楼 是 斜 的 ， 好像 快要 倒 了 。",
+     "e": "This tower leans; it looks as if it's about to fall.",
      "hint": "A leaning tower that looks ready to fall",
      "no": [
       "弯"
@@ -326,8 +326,8 @@
     {
      "p": 4195332,
      "f": "50 55",
-     "s": "手机 旁边 放 着 一 根 充电 线 。",
-     "e": "A charging cable is lying next to the phone.",
+     "s": "手机 旁边 放 着 充电 用 的 东西 。",
+     "e": "The things for charging it are lying next to the phone.",
      "hint": "A charging cable lying beside the phone",
      "no": [
       "充电",
@@ -339,8 +339,8 @@
     {
      "p": 17516407,
      "f": "50 55",
-     "s": "咖啡 豆 从 杯子 里 洒 了 出来 。",
-     "e": "The coffee beans have spilled out of the cup.",
+     "s": "咖啡 从 杯子 里 洒 了 出来 。",
+     "e": "The coffee spilled out of the cup.",
      "hint": "Coffee beans spilled out of the cup",
      "no": [
       "洒",
@@ -369,8 +369,8 @@
     {
      "p": 12419265,
      "f": "50 50",
-     "s": "黑色 的 壶 里 ， 开水 已经 烧 好 了 。",
-     "e": "In the black kettle, the water has already boiled.",
+     "s": "开水 已经 烧 好 了 。",
+     "e": "The boiled water is ready.",
      "hint": "The water in the black kettle has boiled",
      "no": [
       "烧",
@@ -384,8 +384,8 @@
     {
      "p": 20214508,
      "f": "45 45",
-     "s": "锅 里 的 绿色 粽子 正在 加热 。",
-     "e": "The green rice dumplings in the pot are being heated.",
+     "s": "锅 里 的 东西 正在 加热 。",
+     "e": "The food in the pot is heating up.",
      "hint": "Green rice dumplings heating in the pot",
      "no": [
       "锅",
@@ -417,8 +417,8 @@
     {
      "p": 18728888,
      "f": "50 58",
-     "s": "她 拿 着 红色 的 水壶 给 花 浇 水 。",
-     "e": "She is watering the plants with a red watering can.",
+     "s": "她 正在 给 花 浇 水 。",
+     "e": "She's watering the flowers.",
      "hint": "Watering the plants with a red can",
      "no": [
       "家务",
@@ -513,8 +513,8 @@
     {
      "p": 12987707,
      "f": "50 50",
-     "s": "这里 摆 满 了 各 种 颜色 的 扇子 。",
-     "e": "The place is covered with fans of every colour.",
+     "s": "这里 放 满 了 各种 颜色 的 扇子 。",
+     "e": "This place is full of fans in every colour.",
      "hint": "Fans of every colour laid out everywhere",
      "no": [
       "扇"

@@ -4,7 +4,8 @@
   {
    "id": "1a",
    "en": "Describe an old street and its treasures",
-   "zh": "介绍老街和文物", "goal": "Describe old buildings and museum pieces, and say what has been kept and since when.",
+   "zh": "介绍老街和文物",
+   "goal": "Describe old buildings and museum pieces, and say what has been kept and since when.",
    "icon": "🏺",
    "lead": {
     "en": "Grandpa Wang is showing you round his hutong. His front door is older than your grandmother's grandmother, and he would like you to stop leaning on it.",
@@ -232,7 +233,8 @@
   {
    "id": "1b",
    "en": "Compare then and now",
-   "zh": "比较过去和现在", "goal": "Compare eras, say what was built when and what came before and after.",
+   "zh": "比较过去和现在",
+   "goal": "Compare eras, say what was built when and what came before and after.",
    "icon": "🏗️",
    "lead": {
     "en": "The city is building a big new square right outside your flat. The drilling starts at six. The grannies downstairs have already chosen where they will dance.",
@@ -464,7 +466,8 @@
   {
    "id": "2a",
    "en": "Celebrate the Spring Festival",
-   "zh": "过春节", "goal": "Talk about New Year's Eve dinner, red envelopes, zodiac animals and what customs stand for.",
+   "zh": "过春节",
+   "goal": "Talk about New Year's Eve dinner, red envelopes, zodiac animals and what customs stand for.",
    "icon": "🧧",
    "lead": {
     "en": "It is New Year's Eve. You have eaten thirty dumplings and can hardly breathe. Now Grandma says that dinner is about to start.",
@@ -692,7 +695,8 @@
   {
    "id": "2b",
    "en": "Talk about holidays and your hometown",
-   "zh": "说节日和故乡", "goal": "Talk about national holidays and anniversaries, and describe your hometown and its specialities.",
+   "zh": "说节日和故乡",
+   "goal": "Talk about national holidays and anniversaries, and describe your hometown and its specialities.",
    "icon": "🎆",
    "lead": {
     "en": "Your company turns ten on New Year's Day. Everyone has been asked to bring something from their home town. Your colleague has brought a goose, and it is sitting in your chair.",
@@ -919,7 +923,8 @@
   {
    "id": "3a",
    "en": "Talk about poetry and calligraphy",
-   "zh": "谈诗和书法", "goal": "Talk about a poem and where a line comes from, and about brush, ink and giving a piece as a gift.",
+   "zh": "谈诗和书法",
+   "goal": "Talk about a poem and where a line comes from, and about brush, ink and giving a piece as a gift.",
    "icon": "🖌️",
    "lead": {
     "en": "Your calligraphy teacher says that handwriting shows a person's true character. Yours looks like a spider that has had a very hard week.",
@@ -1151,7 +1156,8 @@
   {
    "id": "3b",
    "en": "Explain what a tradition means",
-   "zh": "说传统的意义", "goal": "Explain how old a tradition is, what marks it and why it still matters.",
+   "zh": "说传统的意义",
+   "goal": "Explain how old a tradition is, what marks it and why it still matters.",
    "icon": "🫖",
    "lead": {
     "en": "Your professor wants a short essay on Chinese culture. All of it. Two pages, by Friday. You have five thousand years of history, and one biscuit.",

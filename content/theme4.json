@@ -741,7 +741,9 @@
        "x": [
         "熟练",
         "无奈"
-       ]
+       ],
+       "s2": "孩子 对 什么 都 很 好奇 。",
+       "e2": "Children are curious about everything."
       },
       {
        "k": "轻易",
@@ -953,8 +955,8 @@
       {
        "k": "平静",
        "g": "calm, peaceful",
-       "s": "风 停 了 ， 海面 又 变 得 很 平静 。",
-       "e": "The wind dropped, and the surface of the sea grew calm again.",
+       "s": "风 停 了 ， 大海 又 变 得 很 平静 。",
+       "e": "The wind dropped and the sea grew calm again.",
        "x": [
         "忙碌",
         "勤奋"
@@ -1110,7 +1112,9 @@
        "x": [
         "口",
         "命"
-       ]
+       ],
+       "s2": "她 看 了 我 一 眼 ， 什么 都 没 说 。",
+       "e2": "She glanced at me and said nothing."
       },
       {
        "k": "幸运",

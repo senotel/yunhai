@@ -132,3 +132,5 @@ textarea{display:block;width:100%;border:0;border-radius:var(--r-md);padding:14p
 .mm-bands .bar{display:block;height:6px;margin:0;border-radius:3px;background:var(--fill2);overflow:hidden}.mm-bands .bar i{display:block;height:100%;border-radius:3px;background:var(--ink)}.mm .mm-aim{margin:-4px 0 0;text-align:left}
 .mm-chk{display:flex;align-items:center;gap:12px;padding-top:16px;border-top:.5px solid var(--line)}.mm-chk span{flex:1;display:grid;gap:1px}.mm-chk b{font-weight:500}.mm-chk small{font-size:var(--t-sm);color:var(--muted);text-wrap:pretty}.mm-chk>.ic{flex:none;width:20px;height:20px;color:var(--faint)}.mm-chk .btn{flex:none}
 .mm-wait .bar{margin:0}
+
+@media(min-width:900px){.page.me .mtop~*{margin-top:0}.page.me .mtop{margin-bottom:20px}}

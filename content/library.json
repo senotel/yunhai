@@ -1,451 +1,6878 @@
 {
-"热烈": [["大家用热烈的掌声欢迎他。", "Everyone welcomed him with warm applause."]],
-"迎": [["他笑着迎了上来。", "He came up to meet us with a smile."], ["我们去门口迎客人吧。", "Let's go to the door to meet the guests."], ["春天到了，花儿迎风开放。", "Spring is here, and flowers are opening in the breeze."]],
-"贵姓": [["您好，请问您贵姓？", "Hello, may I ask your surname?"], ["先生贵姓？我帮您登记一下。", "What's your surname, sir? I'll sign you in."]],
-"本人": [["护照要本人来取。", "You have to collect your passport in person."]],
-"同情": [["我很同情他，但是帮不上忙。", "I feel sorry for him, but I can't help."], ["他不需要同情，只需要一个机会。", "He doesn't need sympathy, just a chance."]],
-"亲情": [["这部电影讲的是亲情。", "This film is about family love."]],
-"情感": [["音乐可以表达情感。", "Music can express feelings."]],
-"舍得": [["这么贵的包，你舍得买吗？", "Can you bring yourself to buy such an expensive bag?"], ["妈妈舍不得花钱，但是舍得给我花。", "Mum hates spending money, but never minds spending it on me."]],
-"中介": [["我是通过中介找到这套房子的。", "I found this flat through an agent."]],
-"住房": [["大城市的住房很贵。", "Housing is expensive in big cities."], ["公司给新员工提供住房。", "The company provides housing for new staff."]],
-"退还": [["不满意可以退还。", "You can return it if you're not happy with it."], ["酒店已经把钱退还给我了。", "The hotel has already refunded me."]],
-"押金": [["租房要先交一个月的押金。", "You have to pay a month's deposit before renting."]],
-"二手": [["这辆二手车还很新。", "This second-hand car is still nearly new."]],
-"用力": [["用力推，门就开了。", "Push hard and the door will open."]],
-"固定": [["他每天固定七点起床。", "He always gets up at seven."]],
-"设施": [["小区里的运动设施很多。", "There are plenty of sports facilities in our estate."]],
-"家电": [["这家店只卖家电。", "This shop only sells home appliances."]],
-"一次性": [["这家餐厅不用一次性筷子。", "This restaurant doesn't use disposable chopsticks."]],
-"用品": [["办公用品在二楼。", "Office supplies are on the second floor."], ["我想买一些旅行用品。", "I want to buy some things for travelling."], ["这里的儿童用品很便宜。", "Children's things are cheap here."]],
-"用途": [["这个包的用途很多。", "This bag has many uses."]],
-"日历": [["他在日历上写下了考试的日子。", "He wrote the exam date on the calendar."]],
-"早已": [["我到的时候，他早已走了。", "He was long gone when I arrived."]],
-"炸": [["炸鸡少吃一点儿。", "Don't eat so much fried chicken."]],
-"油条": [["我早上喜欢吃油条喝豆浆。", "In the morning I like fried dough sticks with soya milk."], ["来两根油条，谢谢。", "Two fried dough sticks, please."]],
-"品种": [["这种苹果是新品种。", "This is a new variety of apple."], ["超市里水果的品种很多。", "The supermarket has many kinds of fruit."], ["你的狗是什么品种的？", "What breed is your dog?"]],
-"吨": [["这辆车重两吨。", "This vehicle weighs two tonnes."]],
-"适当": [["感冒了要适当休息。", "When you have a cold you need proper rest."], ["这个词用在这里不太适当。", "This word isn't quite right here."]],
-"挑选": [["她花了一个小时挑选礼物。", "She spent an hour choosing a present."], ["请从这五张照片里挑选一张。", "Please choose one of these five photos."], ["这些水果都是我自己挑选的。", "I picked out all this fruit myself."]],
-"赏": [["中秋节晚上，我们一起赏月。", "On the night of the Mid-Autumn Festival we enjoy the moon together."]],
-"充足": [["房间里阳光很充足。", "The room gets plenty of sun."]],
-"热量": [["一杯奶茶的热量不低。", "A cup of milk tea has quite a few calories."], ["运动可以消耗热量。", "Exercise burns calories."]],
-"过度": [["不要过度紧张，慢慢来。", "Don't be too nervous. Take your time."], ["过度运动对身体不好。", "Too much exercise is bad for you."], ["他是因为过度疲劳才生病的。", "He fell ill from overwork."]],
-"消化": [["饭后走一走，帮助消化。", "A walk after a meal helps digestion."]],
-"成分": [["这种药有什么成分？", "What's in this medicine?"], ["买面包以前，我会看看成分。", "I check the ingredients before I buy bread."]],
-"保质期": [["这盒牛奶的保质期只有七天。", "This milk only keeps for seven days."]],
-"食用": [["请在三天内食用。", "Please eat within three days."]],
-"酸甜苦辣": [["生活中的酸甜苦辣，他都经历过。", "He has been through all the ups and downs of life."], ["这本书写出了父母的酸甜苦辣。", "This book shows the joys and sorrows of being a parent."], ["做了十年生意，酸甜苦辣只有自己知道。", "After ten years in business, only I know the highs and lows."], ["老人给我们讲了他一生的酸甜苦辣。", "The old man told us about the joys and sorrows of his life."]],
-"西餐": [["今天吃中餐还是西餐？", "Chinese or Western food today?"], ["他会做几道简单的西餐。", "He can cook a few simple Western dishes."]],
-"餐饮": [["她在一家餐饮公司上班。", "She works for a catering company."], ["这条街上的餐饮店越来越多。", "There are more and more places to eat on this street."]],
-"配送": [["超市可以免费配送。", "The supermarket can deliver free of charge."], ["下雨天配送会慢一些。", "Deliveries are slower when it rains."]],
-"点赞": [["我给你的照片点赞了。", "I liked your photo."]],
-"吸管": [["请给我一根吸管。", "Could I have a straw, please?"], ["这种纸吸管很容易坏。", "These paper straws fall apart easily."]],
-"醉": [["他喝了两杯就醉了。", "He was drunk after two glasses."], ["你醉了，别开车。", "You've had too much to drink. Don't drive."]],
-"格外": [["今天的月亮格外亮。", "The moon is especially bright today."], ["下雨天开车要格外小心。", "Be extra careful driving in the rain."], ["见到老朋友，他格外高兴。", "He was especially happy to see his old friend."]],
-"甜品": [["饭后来一份甜品吧。", "Let's have a dessert after the meal."]],
-"雪糕": [["天太热了，我们去买雪糕吧。", "It's so hot. Let's go and get ice creams."], ["孩子手里拿着一根雪糕。", "The child is holding an ice cream."], ["雪糕吃多了会肚子疼。", "Too many ice creams will give you a stomach ache."]],
-"领取": [["请到二楼领取礼物。", "Please collect your gift on the second floor."], ["他每个月十号领取工资。", "He gets his wages on the tenth of each month."], ["门票可以在网上领取。", "You can get the tickets online."]],
-"长处": [["每个人都有自己的长处。", "Everyone has their own strengths."], ["他的长处是有耐心。", "His strong point is patience."]],
-"短处": [["我的短处是太着急。", "My weak point is being too impatient."], ["别总说别人的短处。", "Don't always talk about other people's faults."], ["他知道自己的短处在哪儿。", "He knows where his weaknesses lie."]],
-"能干": [["新来的同事很能干。", "The new colleague is very capable."], ["她又能干又热情，大家都喜欢她。", "She's capable and warm, and everyone likes her."], ["你一个人做完了？真能干！", "You finished it all by yourself? How clever of you!"]],
-"虚心": [["他虚心地向老师请教。", "He humbly asked the teacher for advice."], ["学习要虚心，不懂就问。", "Be modest when you learn: if you don't understand, ask."], ["经理虚心接受了大家的意见。", "The manager took everyone's comments with an open mind."]],
-"调皮": [["这个孩子又聪明又调皮。", "This child is clever and mischievous."], ["弟弟小时候特别调皮。", "My little brother was very naughty when he was small."]],
-"失眠": [["我昨晚失眠了，三点才睡着。", "I couldn't sleep last night. I only dropped off at three."], ["睡前喝咖啡容易失眠。", "Coffee before bed can keep you awake."]],
-"消极": [["别这么消极，事情会好起来的。", "Don't be so negative. Things will get better."], ["他对工作的态度有点儿消极。", "His attitude to work is a bit negative."]],
-"心理": [["她在大学学心理学。", "She studies psychology at university."], ["考试以前要做好心理准备。", "Prepare yourself mentally before an exam."]],
-"催": [["别催我，马上就好！", "Don't rush me, I'm almost done!"], ["房东又来催房租了。", "The landlord is chasing the rent again."]],
-"忽视": [["不要忽视自己的健康。", "Don't neglect your health."]],
-"不要紧": [["迟到几分钟不要紧。", "It doesn't matter if you're a few minutes late."]],
-"熟练": [["他熟练地打开了机器。", "He started the machine with practised ease."]],
-"谨慎": [["他说话一向很谨慎。", "He is always careful about what he says."]],
-"呀": [["这是谁的手机呀？", "Whose phone is this?"], ["快来呀，菜都要凉了！", "Come on, the food's getting cold!"], ["原来是你呀！", "Oh, it's you!"]],
-"模糊": [["这张照片有点儿模糊。", "This photo is a bit blurry."], ["不戴眼镜，我看什么都很模糊。", "Without my glasses everything looks blurry."]],
-"完整": [["请把句子写完整。", "Please write the sentence out in full."]],
-"泪水": [["她眼里都是泪水。", "Her eyes were full of tears."]],
-"泪": [["她流着泪读完了信。", "She read the letter with tears running down her face."], ["他笑得泪都出来了。", "He laughed until he cried."], ["孩子的脸上还有泪。", "There are still tears on the child's face."]],
-"坚强": [["她比我们想的更坚强。", "She's stronger than we thought."]],
-"了不起": [["一个人开三家店，真了不起！", "Running three shops alone, that's amazing!"], ["他觉得自己很了不起。", "He thinks he's really something."]],
-"不良": [["这种药没有不良反应。", "This medicine has no side effects."], ["晚睡是一种不良习惯。", "Staying up late is a bad habit."]],
-"连忙": [["看见老人上车，他连忙站起来。", "When he saw the old man get on, he quickly stood up."], ["他发现走错了，连忙往回走。", "He realised he'd gone the wrong way and hurried back."], ["电话响了，她连忙去接。", "The phone rang and she hurried to answer it."]],
-"无奈": [["他无奈地笑了笑。", "He smiled helplessly."]],
-"哎": [["哎，你听说了吗？", "Hey, have you heard?"], ["哎，等等我！", "Hey, wait for me!"]],
-"表情": [["她脸上的表情很奇怪。", "She had a strange look on her face."]],
-"心态": [["心态好，身体也会好。", "A good frame of mind is good for your health."], ["比赛的时候，心态最重要。", "In a match, your state of mind matters most."], ["他的心态一直很年轻。", "He has always stayed young at heart."]],
-"全力": [["我们会全力帮助你。", "We'll do everything we can to help you."]],
-"完善": [["这个计划还需要完善。", "This plan still needs improving."]],
-"单一": [["他每天吃的东西太单一了。", "He eats the same few things every day."], ["这家店的颜色很单一，只有黑色。", "This shop has just one colour: black."]],
-"灵活": [["他的手很灵活，会弹钢琴。", "His fingers are nimble; he plays the piano."], ["我们公司上班时间很灵活。", "Our company has flexible hours."]],
-"哈": [["哈，我就知道你会来！", "Ha, I knew you'd come!"], ["哈哈，这个笑话太有意思了。", "Haha, that joke is so funny."]],
-"身材": [["她每天跑步，身材很好。", "She runs every day and has a good figure."], ["他身材很高，穿什么都好看。", "He's tall and looks good in anything."]],
-"丑": [["这双鞋太丑了，我不要。", "These shoes are too ugly. I don't want them."], ["他觉得自己丑，其实一点儿也不。", "He thinks he's ugly, but he isn't at all."]],
-"肌肉": [["运动以后，我的肌肉很疼。", "My muscles ached after exercise."]],
-"汗水": [["他的衣服被汗水湿透了。", "His clothes were soaked with sweat."], ["成功的后面都是汗水。", "Behind every success is hard work."]],
-"增强": [["多运动可以增强体力。", "More exercise builds up your strength."], ["这次比赛增强了他的信心。", "This match boosted his confidence."], ["我们要增强安全意识。", "We need to be more aware of safety."]],
-"加速": [["汽车突然加速了。", "The car suddenly sped up."], ["最后一百米，他开始加速。", "He began to speed up for the last hundred metres."], ["公司正在加速发展。", "The company is growing faster and faster."], ["下雪了，请不要加速。", "It's snowing, please don't speed up."]],
-"防": [["这件衣服可以防水。", "This jacket is waterproof."]],
-"弱": [["他小时候身体很弱。", "He was weak as a child."], ["这里的信号太弱了。", "The signal is too weak here."]],
-"急诊": [["他半夜去看了急诊。", "He went to A&E in the middle of the night."], ["急诊在一楼，往右走。", "The emergency department is on the ground floor, to the right."], ["发烧到四十度，快去急诊吧。", "You've got a temperature of forty. Go to A&E, quickly."]],
-"门诊": [["门诊几点开始？", "What time does the clinic open?"], ["周末没有门诊，只有急诊。", "There's no outpatient clinic at weekends, only A&E."]],
-"诊断": [["医生诊断他得了感冒。", "The doctor said he had a cold."]],
-"抢救": [["医生正在抢救病人。", "The doctors are trying to save the patient."], ["因为抢救及时，他没有生命危险。", "Thanks to quick emergency treatment, his life isn't in danger."]],
-"急需": [["他们急需一名翻译。", "They urgently need an interpreter."], ["我急需用钱，能借我一点儿吗？", "I need money urgently. Could you lend me some?"]],
-"捐": [["他把旧衣服都捐了。", "He gave away all his old clothes."]],
-"即将": [["飞机即将起飞。", "The plane is about to take off."], ["考试即将开始，请关手机。", "The exam is about to begin. Please turn off your phones."], ["我们即将搬到新家。", "We'll soon be moving to our new home."]],
-"药品": [["药品要放在孩子拿不到的地方。", "Keep medicines where children can't reach them."]],
-"注重": [["他很注重自己的健康。", "He pays a lot of attention to his health."], ["这家饭馆注重服务。", "This restaurant cares about service."], ["老师更注重我们说话的能力。", "The teacher pays more attention to our speaking."]],
-"有利": [["早睡早起有利健康。", "Going to bed early and getting up early is good for you."], ["天气对我们有利。", "The weather is on our side."]],
-"体会": [["当了妈妈，我才体会到她的辛苦。", "Only when I became a mother did I understand how hard it was for her."], ["你能谈谈自己的体会吗？", "Could you talk about your own experience?"]],
-"现状": [["他对现状很满意。", "He's happy with the way things are."], ["我们要先了解公司的现状。", "First we need to understand where the company stands now."], ["她想改变自己的现状。", "She wants to change her situation."]],
-"有限": [["时间有限，我们先说重点。", "Time is limited, so let's start with the main points."]],
-"缩短": [["新地铁缩短了上班的时间。", "The new underground line has cut commuting time."], ["会议缩短到了半个小时。", "The meeting was cut to half an hour."]],
-"缩小": [["请把图片缩小一点儿。", "Please make the picture a bit smaller."], ["两个队的差距缩小了。", "The gap between the two teams has narrowed."], ["把范围缩小，就容易找了。", "Narrow it down and it'll be easier to find."]],
-"增": [["今年学生人数增了一倍。", "The number of students doubled this year."], ["他的体重只增不减。", "His weight only goes up, never down."]],
-"体现": [["这件小事体现了他的性格。", "This small thing shows what he's like."], ["这幅画体现了中国文化。", "This painting reflects Chinese culture."], ["他的画体现了他对生活的热爱。", "His paintings show his love of life."]],
-"增进": [["一起旅行可以增进感情。", "Travelling together brings people closer."]],
-"加深": [["那次谈话加深了我们的了解。", "That talk helped us understand each other better."]],
-"路线": [["这条路线最近，但是会堵车。", "This route is the shortest, but there'll be traffic."], ["你看一下地图，选一条路线吧。", "Look at the map and pick a route."]],
-"海外": [["他在海外工作了十年。", "He worked overseas for ten years."]],
-"前往": [["他坐火车前往上海。", "He travelled to Shanghai by train."], ["请前往三号口登机。", "Please go to gate three to board."]],
-"乘务员": [["乘务员给我拿来了一杯水。", "The flight attendant brought me a glass of water."], ["她是一名火车乘务员。", "She's a train attendant."], ["有问题可以问乘务员。", "You can ask the attendant if you have a problem."]],
-"铁路": [["这条铁路经过三个城市。", "This railway passes through three cities."]],
-"一路顺风": [["祝你一路顺风！", "Have a good trip!"], ["明天就要走了？一路顺风！", "You're off tomorrow? Have a safe journey!"], ["他在机场对我说一路顺风。", "At the airport he wished me a good journey."], ["一路顺风，到了给我打电话。", "Have a safe trip, and call me when you get there."]],
-"海关": [["过海关的时候要看护照。", "They check your passport when you go through customs."], ["这种水果不能带过海关。", "You can't take this fruit through customs."]],
-"里头": [["箱子里头是什么？", "What's in the suitcase?"], ["外头冷，里头坐吧。", "It's cold outside, come in and sit down."]],
-"报到": [["新同学明天去学校报到。", "The new students register at the school tomorrow."]],
-"签订": [["双方已经签订了合同。", "Both sides have signed the contract."], ["签订合同以前要仔细看。", "Read a contract carefully before you sign it."]],
-"车主": [["车主把车停在了门口。", "The owner parked the car at the entrance."], ["我们正在联系这辆车的车主。", "We're trying to contact the owner of this car."]],
-"汽油": [["汽油又贵了。", "Petrol has gone up again."]],
-"车辆": [["这条路不让车辆进入。", "Vehicles aren't allowed on this road."]],
-"行人": [["开车要让行人先走。", "Drivers must let pedestrians go first."], ["晚上路上没有什么行人。", "There's hardly anyone on foot at night."], ["行人请走右边。", "Pedestrians, please keep to the right."]],
-"通行": [["前面修路，车辆不能通行。", "There are roadworks ahead and no vehicles can get through."]],
-"线路": [["这条地铁线路是新开的。", "This underground line is new."], ["几号线路到火车站？", "Which line goes to the railway station?"]],
-"陆续": [["客人陆续到了。", "The guests arrived one after another."]],
-"城区": [["城区的房子比郊区贵。", "Homes in the city cost more than in the suburbs."]],
-"路人": [["他向路人问路。", "He asked a passer-by the way."], ["一位路人帮我叫了出租车。", "A passer-by called me a taxi."], ["路人都停下来听她唱歌。", "People passing by all stopped to hear her sing."]],
-"四周": [["他看了看四周，一个人也没有。", "He looked around. There was no one."]],
-"距": [["学校距我家只有两公里。", "The school is only two kilometres from my home."], ["距考试还有一个月。", "There's a month to go before the exam."]],
-"本地": [["他是本地人，对这儿很熟。", "He's local and knows the area well."], ["本地的水果又便宜又新鲜。", "The local fruit is cheap and fresh."]],
-"范围": [["考试的范围是前五课。", "The exam covers the first five lessons."], ["这个问题超出了我的工作范围。", "That question is outside my job."]],
-"邮寄": [["我想把这个箱子邮寄到英国。", "I'd like to post this box to the UK."], ["证书会邮寄到您家。", "The certificate will be posted to your home."]],
-"运费": [["买两件就不用付运费。", "Buy two and there's no delivery charge."]],
-"传递": [["请把这封信传递给他。", "Please pass this letter on to him."], ["一个笑脸可以传递快乐。", "A smile can pass on happiness."]],
-"场所": [["公共场所不能抽烟。", "You can't smoke in public places."], ["这里是工作场所，请安静。", "This is a workplace. Please be quiet."], ["图书馆是学习的好场所。", "A library is a good place to study."], ["这条街上有很多娱乐场所。", "There are lots of places to have fun on this street."]],
-"内部": [["手机内部进水了。", "Water has got inside the phone."], ["这是公司内部的事。", "This is an internal company matter."]],
-"外部": [["这座楼的外部是红色的。", "The outside of this building is red."], ["不能只看外部条件。", "You can't look only at outside conditions."], ["车的外部有点儿脏。", "The outside of the car is a bit dirty."], ["他们需要外部的帮助。", "They need help from outside."]],
-"期间": [["春节期间，火车票很难买。", "Train tickets are hard to get during the Spring Festival."]],
-"情景": [["我还记得第一次见面的情景。", "I still remember the scene when we first met."]],
-"本领": [["他有一个特别的本领：过目不忘。", "He has a special gift: he never forgets what he's read."], ["小猫在跟妈妈学本领。", "The kitten is learning skills from its mother."], ["没有真本领，做不了这个工作。", "You can't do this job without real skill."], ["他靠自己的本领找到了工作。", "He got the job through his own ability."]],
-"运用": [["他能很好地运用学过的知识。", "He's good at using what he's learned."], ["这个词怎么运用？", "How is this word used?"]],
-"环节": [["每一个环节都不能出错。", "Nothing can go wrong at any stage."], ["下面是提问环节。", "Next is the question session."], ["这是最重要的一个环节。", "This is the most important step."], ["晚会有一个游戏环节。", "There's a games section at the party."]],
-"名牌": [["她不喜欢买名牌。", "She doesn't like buying designer brands."]],
-"超级": [["这里的面超级好吃！", "The noodles here are super tasty!"], ["他是一位超级明星。", "He's a superstar."], ["今天超级热。", "It's super hot today."]],
-"超": [["他开车超速了。", "He was driving over the speed limit."]],
-"充值": [["我的卡没钱了，要充值。", "My card has run out. I need to top it up."], ["在手机上就可以充值。", "You can top up on your phone."]],
-"话费": [["我这个月的话费不多。", "My phone bill isn't high this month."]],
-"占线": [["他的电话一直占线。", "His phone is always engaged."], ["占线了，过一会儿再打吧。", "It's engaged. Try again in a while."]],
-"人民币": [["我想换一千块人民币。", "I'd like to change some money into one thousand yuan."]],
-"汇率": [["今天的汇率是多少？", "What's the exchange rate today?"], ["汇率每天都在变。", "The exchange rate changes every day."], ["现在汇率高，先别换钱。", "The rate is high now, so don't change money yet."]],
-"便利": [["这里的交通很便利。", "Transport is very convenient here."], ["网上购物给我们带来了便利。", "Online shopping has made life easier for us."], ["楼下就有一家便利店。", "There's a convenience store right downstairs."]],
-"物品": [["请带好自己的物品。", "Please take all your belongings."], ["贵重物品请自己保管。", "Please look after your own valuables."]],
-"类": [["这类书卖得很好。", "This kind of book sells very well."]],
-"小型": [["他开了一家小型公司。", "He started a small company."], ["我们想买一台小型冰箱。", "We want to buy a small fridge."], ["周末有一场小型音乐会。", "There's a small concert this weekend."]],
-"富": [["他很富，但是生活很简单。", "He's rich but lives simply."], ["这几年，村里人都富起来了。", "The villagers have all grown better off in recent years."]],
-"无限": [["这里的风景让人无限喜欢。", "You can't help loving the scenery here."]],
-"差距": [["我和他的水平还有差距。", "There's still a gap between his level and mine."]],
-"灰色": [["他今天穿了一件灰色的大衣。", "He's wearing a grey coat today."]],
-"青": [["山青水绿，真美啊！", "Green hills and clear water. How beautiful!"]],
-"促销": [["超市正在做促销。", "The supermarket is having a promotion."]],
-"优惠": [["学生有优惠吗？", "Is there a student discount?"], ["现在买票很优惠。", "Tickets are a good price right now."]],
-"商家": [["这家商家的服务很好。", "This seller's service is very good."], ["东西坏了，可以找商家换。", "If it's broken, you can ask the seller to replace it."], ["很多商家在双十一打折。", "Many shops have sales on 11 November."]],
-"大批": [["大批游客来到这里。", "Tourists come here in large numbers."], ["商店进了一大批新货。", "The shop has got in a large batch of new stock."], ["大批学生报名参加了比赛。", "Lots of students signed up for the competition."]],
-"橡皮": [["借我用一下你的橡皮，好吗？", "Can I borrow your rubber?"], ["我的橡皮找不到了。", "I can't find my rubber."]],
-"总数": [["学生总数超过了一千。", "There are over a thousand students in total."], ["请告诉我客人的总数。", "Please tell me the total number of guests."], ["总数不对，再算一遍吧。", "The total is wrong. Add it up again."]],
-"优质": [["这家酒店提供优质服务。", "This hotel offers excellent service."], ["优质的茶叶不便宜。", "Good-quality tea isn't cheap."]],
-"优良": [["他的成绩一直很优良。", "His marks have always been very good."], ["这种米的质量优良。", "This rice is of excellent quality."]],
-"高档": [["这是一家高档餐厅。", "This is an upmarket restaurant."], ["他送了我一支高档的笔。", "He gave me an expensive pen."]],
-"新型": [["这是一种新型手机。", "This is a new type of phone."]],
-"消费者": [["消费者可以在七天内退货。", "Customers can return goods within seven days."], ["我们要听听消费者的意见。", "We should listen to what customers think."]],
-"消费": [["这个城市的消费很高。", "This city is expensive to live in."], ["年轻人喜欢在网上消费。", "Young people like to spend money online."], ["我们不能只消费，不存钱。", "We can't just spend and never save."]],
-"类型": [["你喜欢什么类型的音乐？", "What type of music do you like?"], ["他不是我喜欢的类型。", "He's not my type."], ["你最喜欢哪种类型的音乐？", "What type of music do you like best?"], ["这种类型的房子很受年轻人欢迎。", "This type of flat is very popular with young people."]],
-"大于": [["五大于三。", "Five is greater than three."], ["这次旅行的意义大于花的钱。", "This trip meant more than the money it cost."], ["这里的风险大于机会。", "The risk here is greater than the opportunity."], ["他对工作的热情大于兴趣。", "His enthusiasm for the job is greater than his interest in it."]],
-"小于": [["零小于一。", "Zero is less than one."], ["这个数字小于十。", "This number is less than ten."], ["房间不能小于二十平方米。", "The room can't be smaller than twenty square metres."]],
-"总体": [["总体来说，我很满意。", "On the whole, I'm very happy with it."], ["这次考试的总体成绩不错。", "Overall, the exam results were good."]],
-"销量": [["这本书的销量很高。", "This book sells very well."]],
-"利润": [["这种生意利润不大。", "There isn't much profit in this kind of business."], ["今年公司的利润增加了。", "The company's profits went up this year."]],
-"销售": [["他负责销售工作。", "He is in charge of sales."], ["这种手机已经停止销售了。", "This phone is no longer sold."], ["她做销售做了五年。", "She has worked in sales for five years."]],
-"总部": [["公司总部在北京。", "The company's head office is in Beijing."]],
-"商务": [["他去上海是为了商务。", "He's going to Shanghai on business."], ["我需要一套商务西装。", "I need a business suit."]],
-"买卖": [["他做水果买卖。", "He's in the fruit trade."]],
-"库": [["书已经没有了，库里也没有。", "The book's sold out. There are none in the storeroom either."], ["车停在地下车库。", "The car is in the underground car park."], ["我去库里找找还有没有货。", "I'll check the storeroom to see if there's any left."]],
-"凭借": [["他凭借努力考上了大学。", "He got into university through hard work."], ["她凭借这部电影出了名。", "She became famous thanks to this film."]],
-"职场": [["职场和学校很不一样。", "The workplace is very different from school."], ["他是职场新人，有很多要学的。", "He's new to working life and has a lot to learn."]],
-"具备": [["他具备当老师的条件。", "He has what it takes to be a teacher."], ["这套房子具备做饭的条件。", "This flat has what you need for cooking."]],
-"聘请": [["公司聘请了一位法律顾问。", "The company hired a legal adviser."], ["学校想聘请两名外语老师。", "The school wants to hire two foreign-language teachers."], ["他们聘请我当翻译。", "They hired me as an interpreter."]],
-"主任": [["王主任正在开会。", "Director Wang is in a meeting."]],
-"主持": [["今天的晚会由她主持。", "She's hosting the party today."]],
-"职工": [["公司有五百名职工。", "The company has five hundred employees."], ["职工食堂在一楼。", "The staff canteen is on the ground floor."], ["这里的职工每年都能体检。", "Staff here get a health check every year."]],
-"分配": [["老师给我们分配了任务。", "The teacher gave each of us a task."], ["时间要分配好。", "You need to divide your time well."]],
-"效率": [["这样做效率更高。", "It's more efficient this way."]],
-"高效": [["他找到了一种高效的学习方法。", "He's found an efficient way to study."], ["我们需要更高效地工作。", "We need to work more efficiently."]],
-"当前": [["当前最重要的是休息。", "The most important thing right now is to rest."]],
-"综合": [["这是一道综合题。", "This question tests several things at once."], ["综合大家的意见，我们决定不去了。", "Taking everyone's views together, we've decided not to go."]],
-"整体": [["从整体上看，这篇文章不错。", "Looked at as a whole, this is a good article."]],
-"离职": [["她上个月离职了。", "She left her job last month."], ["离职以前要办好手续。", "You have to finish the paperwork before you leave a job."], ["他离职的原因是工资太低。", "He left because the pay was too low."]],
-"创业": [["他二十五岁就开始创业了。", "He started his own business at twenty-five."], ["创业很难，但是很有意思。", "Starting a business is hard but exciting."]],
-"调研": [["我们去市场上做了调研。", "We went and did some market research."], ["调研的结果让人吃惊。", "The findings were surprising."]],
-"年初": [["年初的时候，我定了一个计划。", "I made a plan at the start of the year."]],
-"推广": [["公司在推广一种新产品。", "The company is promoting a new product."], ["这种方法值得推广。", "This method deserves to be used more widely."], ["他负责推广工作。", "He's in charge of promotion."]],
-"全新": [["这是一个全新的开始。", "This is a completely new start."], ["这辆自行车是全新的，没人骑过。", "This bicycle is brand new. No one has ridden it."]],
-"实力": [["这个球队很有实力。", "This is a very strong team."]],
-"近日": [["近日天气变化很大。", "The weather has been very changeable lately."], ["这家店近日就要开门了。", "This shop will open in the next few days."], ["近日，他出版了一本新书。", "He has recently published a new book."]],
-"开幕": [["运动会明天开幕。", "The games open tomorrow."], ["展览已经开幕三天了。", "The exhibition has been open for three days."], ["开幕那天来了很多人。", "Lots of people came on the opening day."]],
-"闭幕式": [["闭幕式几点开始？", "What time does the closing ceremony start?"], ["他们在闭幕式上唱了一首歌。", "They sang a song at the closing ceremony."]],
-"届": [["这届比赛在广州举行。", "This year's competition is in Guangzhou."], ["她是我们学校第一届学生。", "She was in the first year group at our school."]],
-"中外": [["中外学生一起过春节。", "Chinese and foreign students celebrate the Spring Festival together."]],
-"今日": [["今日的新闻你看了吗？", "Have you seen today's news?"]],
-"亿": [["这个城市有一亿人吗？", "Does this city have a hundred million people?"], ["这家公司去年赚了两亿。", "This company made two hundred million last year."], ["全国有几亿人在看这场比赛。", "Hundreds of millions of people across the country are watching this match."]],
-"趋势": [["网上购物是一种趋势。", "Shopping online is a growing trend."], ["房价有上升的趋势。", "House prices are tending to rise."]],
-"近年来": [["近年来，学中文的人越来越多。", "In recent years more and more people have been learning Chinese."], ["近年来，这里的变化很大。", "This place has changed a lot in recent years."], ["近年来，冬天越来越暖和了。", "In recent years, winters have been getting warmer."]],
-"高级": [["他在上高级中文课。", "He's taking an advanced Chinese class."]],
-"广": [["他的兴趣很广。", "He has a wide range of interests."], ["这本书的读者很广。", "This book is widely read."], ["她认识的人很广。", "She knows all sorts of people."]],
-"加工": [["这些水果要加工成果汁。", "This fruit will be made into juice."], ["这是一家食品加工厂。", "This is a food processing factory."]],
-"原有": [["原有的计划要改了。", "The original plan has to change."], ["他们在原有的房子旁边又盖了一座。", "They built another house next to the original one."], ["原有的问题还没解决。", "The old problems still haven't been solved."]],
-"智能": [["我家用的是智能门锁。", "We have a smart lock on our door."], ["智能手表可以记录睡眠。", "A smart watch can record your sleep."], ["人工智能发展得很快。", "Artificial intelligence is developing fast."], ["这种智能灯可以用手机关。", "You can turn this smart light off with your phone."]],
-"科研": [["他在大学做科研工作。", "He does research at a university."]],
-"研发": [["这种新药研发了八年。", "This new medicine took eight years to develop."]],
-"研制": [["他们研制出了一种新材料。", "They have developed a new material."]],
-"高科技": [["这是一家高科技公司。", "This is a high-tech company."], ["高科技改变了我们的生活。", "High technology has changed our lives."], ["手术用上了高科技设备。", "High-tech equipment was used in the operation."], ["高科技产品一般都比较贵。", "High-tech products are usually rather expensive."]],
-"机构": [["她在一家教育机构工作。", "She works for an educational organisation."], ["这个机构帮助老人。", "This organisation helps the elderly."]],
-"创新": [["做设计需要创新。", "Design needs new ideas."], ["这家公司鼓励员工创新。", "This company encourages its staff to innovate."], ["他的想法很有创新。", "His ideas are very original."]],
-"发达": [["这里的交通很发达。", "The transport here is highly developed."]],
-"开通": [["去云南的新铁路开通了。", "The new railway to Yunnan has opened."]],
-"大力": [["学校大力支持我们的活动。", "The school strongly supports our activities."], ["政府大力发展公共交通。", "The government is putting great effort into public transport."], ["这件事需要大家大力帮助。", "We need everyone's full support with this."]],
-"初期": [["学习初期要多练发音。", "Practise your pronunciation a lot in the early stages."], ["公司成立初期只有三个人。", "In its early days, the company had only three people."]],
-"组合": [["这两种颜色的组合很好看。", "These two colours look good together."], ["他们是一个很有名的音乐组合。", "They're a famous music group."]],
-"构成": [["这本书由五个部分构成。", "This book is made up of five parts."], ["水是由什么构成的？", "What is water made of?"]],
-"设立": [["公司在上海设立了办公室。", "The company set up an office in Shanghai."], ["学校设立了一个新专业。", "The university has set up a new course."]],
-"建立": [["他们建立了很好的关系。", "They've built a good relationship."]],
-"创造": [["他创造了新的世界纪录。", "He set a new world record."]],
-"结合": [["学习要和休息结合起来。", "You should combine study with rest."], ["这座楼结合了中西方的特点。", "This building combines Chinese and Western features."]],
-"中期": [["这是二十世纪中期的照片。", "This is a photo from the mid-twentieth century."], ["中期考试在下个月。", "The mid-term exam is next month."]],
-"开展": [["学校开展了很多课外活动。", "The school runs lots of after-school activities."], ["这项工作开展得很顺利。", "This work is going very smoothly."], ["我们正在开展一项调查。", "We are carrying out a survey."]],
-"广泛": [["这个话题引起了广泛的讨论。", "This topic has been widely discussed."]],
-"止": [["血止住了，别担心。", "The bleeding has stopped, don't worry."], ["他止不住眼泪。", "He couldn't hold back his tears."]],
-"至今": [["那件事我至今还记得。", "I still remember it to this day."]],
-"读音": [["这个字有两个读音。", "This character has two readings."], ["他的读音很标准。", "His pronunciation is very accurate."], ["请查一下这个字的读音。", "Please look up how this character is pronounced."]],
-"用法": [["这两个词的用法不一样。", "These two words are used differently."], ["老师给我们讲了“了”的用法。", "The teacher explained how to use 了."]],
-"语气": [["他说话的语气很客气。", "His tone was very polite."], ["请注意你的语气。", "Please watch your tone."]],
-"常识": [["这是生活常识。", "This is common knowledge."]],
-"教材": [["这本教材适合自学。", "This textbook is good for studying on your own."], ["我们下学期换新教材。", "We're changing textbooks next term."]],
-"参考": [["这些资料你可以参考一下。", "You can use these materials for reference."], ["我的意见只是给你做个参考。", "My opinion is just something for you to consider."], ["他参考了很多书才写完论文。", "He consulted many books to finish his paper."]],
-"语文": [["他的语文成绩特别好。", "He does especially well in Chinese."], ["她是小学语文老师。", "She teaches Chinese at a primary school."]],
-"学分": [["这门课有三个学分。", "This course is worth three credits."]],
-"学年": [["新学年从九月开始。", "The new school year begins in September."]],
-"录取": [["他被北京大学录取了。", "He's been accepted by Peking University."]],
-"测": [["护士给我测了体温。", "The nurse took my temperature."], ["来，测一测你的听力。", "Come on, let's test your listening."]],
-"分布": [["这种植物分布在南方。", "This plant is found in the south."]],
-"标题": [["这篇文章的标题很长。", "The title of this article is very long."]],
-"背景": [["照片的背景是大海。", "The sea is in the background of the photo."]],
-"录音": [["我可以录音吗？", "May I record this?"], ["他把录音听了三遍。", "He listened to the recording three times."]],
-"复制": [["请把这个文件复制一份。", "Please make a copy of this file."], ["别复制别人的作业。", "Don't copy other people's homework."]],
-"试卷": [["老师正在发试卷。", "The teacher is handing out the exam papers."]],
-"强度": [["这种训练的强度很大。", "This training is very intense."]],
-"性质": [["这两个问题的性质不同。", "These two problems are different in nature."], ["你知道这份工作的性质吗？", "Do you know what kind of job this is?"], ["这是一次学习性质的旅行。", "This was a study trip."]],
-"疑问": [["如果有疑问，请举手。", "If you have any questions, please put your hand up."], ["他能来，这没有疑问。", "He'll come, there's no doubt about it."]],
-"深入": [["他对这个问题做了深入的研究。", "He has studied this question in depth."]],
-"轻重": [["他说话不知道轻重。", "He doesn't think about how his words will land."]],
-"分离": [["他和家人分离了十年。", "He was apart from his family for ten years."], ["把鸡蛋的蛋黄和蛋白分离开。", "Separate the egg yolks from the whites."], ["母子分离，心里都不好受。", "It was hard on both mother and son to be parted."]],
-"硬件": [["这台电脑的硬件有点儿旧了。", "This computer's hardware is a bit old."]],
-"音量": [["请把音量调小一点儿。", "Please turn the volume down a bit."]],
-"早期": [["这是他早期的作品。", "This is one of his early works."], ["这种病早期很难发现。", "This illness is hard to spot in the early stages."]],
-"用户": [["这个软件有很多用户。", "This app has a lot of users."]],
-"二维码": [["请扫一下这个二维码。", "Please scan this QR code."]],
-"升级": [["手机系统该升级了。", "It's time to update the phone's system."]],
-"首次": [["这是他首次来中国。", "This is his first time in China."], ["她首次参加比赛就得了奖。", "She won a prize the first time she competed."]],
-"互动": [["老师和学生的互动很多。", "The teacher and students interact a lot."], ["演员走下来和观众互动。", "The actors came down to interact with the audience."], ["孩子喜欢有互动的游戏。", "Children like interactive games."]],
-"在线": [["这门课可以在线学习。", "You can study this course online."], ["她现在不在线。", "She's not online right now."]],
-"连接": [["手机连接不上网络。", "My phone won't connect to the internet."]],
-"电商": [["他在一家电商公司工作。", "He works for an online retailer."], ["电商让买东西更方便了。", "Online shopping sites have made buying things easier."], ["双十一是电商最忙的时候。", "The November sales are the busiest time for online shops."]],
-"接收": [["我的手机接收不到信号。", "My phone isn't getting a signal."], ["文件已经接收完了。", "The file has finished downloading."]],
-"电子版": [["请把电子版发给我。", "Please send me the electronic version."], ["这本书有电子版吗？", "Is there an e-book of this?"]],
-"搜": [["你在网上搜一下吧。", "Look it up online."], ["我搜了半天也没找到。", "I searched for ages but couldn't find it."], ["搜一搜附近有什么好吃的。", "Search for something good to eat nearby."]],
-"搜索": [["我在搜索便宜的机票。", "I'm searching for cheap flights."]],
-"共享": [["我们可以共享这些资料。", "We can share these materials."]],
-"时常": [["他时常想起小时候的事。", "He often thinks of his childhood."]],
-"媒体": [["他在媒体工作。", "He works in the media."]],
-"试验": [["这种新药还在试验。", "This new medicine is still being tested."], ["他们试验了一百多次才成功。", "They succeeded only after more than a hundred tries."]],
-"长远": [["做决定要看长远一些。", "Take the long view when you make decisions."]],
-"短期": [["他在上短期中文班。", "He's taking a short Chinese course."]],
-"自身": [["每个人都要注意自身安全。", "Everyone should look after their own safety."], ["这是他自身的问题。", "That's his own problem."]],
-"名称": [["请写下公司的名称。", "Please write down the company's name."], ["这种花的名称很好听。", "This flower has a lovely name."]],
-"嘉宾": [["今天的嘉宾是一位作家。", "Today's guest is a writer."], ["嘉宾请坐第一排。", "Guests, please sit in the front row."]],
-"众多": [["这个城市有众多博物馆。", "This city has a great many museums."], ["众多歌迷在外面等她。", "A crowd of fans is waiting outside for her."], ["在众多作品里，我最喜欢这幅画。", "Of all these works, I like this painting best."]],
-"娱乐": [["他最喜欢看娱乐新闻。", "He loves reading entertainment news."]],
-"歌词": [["这首歌的歌词写得真好。", "The words of this song are really well written."], ["我忘了歌词。", "I've forgotten the words."]],
-"动人": [["她的歌声很动人。", "Her singing is very moving."], ["这是一个动人的爱情故事。", "This is a touching love story."], ["她笑起来特别动人。", "She's lovely when she smiles."]],
-"优美": [["这里的风景很优美。", "The scenery here is beautiful."], ["她跳舞的动作很优美。", "She dances gracefully."]],
-"样式": [["这件衣服的样式很新。", "The style of this dress is very new."], ["这种包有五种样式。", "This bag comes in five styles."]],
-"彩色": [["彩色照片比黑白的贵。", "Colour photos cost more than black-and-white ones."]],
-"式": [["他们办了一场中式婚礼。", "They had a Chinese-style wedding."], ["这种老式电话现在很少见了。", "You rarely see old-style phones like this now."]],
-"大胆": [["他的想法很大胆。", "His idea is a bold one."], ["别怕说错，大胆地说吧。", "Don't worry about mistakes, just speak up."]],
-"美术": [["他从小学习美术。", "He has studied art since he was little."], ["今天下午有美术课。", "We have an art class this afternoon."], ["这个周末我们去美术馆吧。", "Let's go to the art gallery this weekend."]],
-"展出": [["他的画正在上海展出。", "His paintings are on show in Shanghai."], ["这次一共展出了八十件作品。", "Eighty works are on display in all."], ["这辆老汽车是第一次展出。", "This old car is being exhibited for the first time."]],
-"色彩": [["这幅画色彩很丰富。", "This painting is full of colour."]],
-"光临": [["欢迎光临！", "Welcome!"]],
-"合影": [["我们一起合影吧。", "Let's have a photo taken together."]],
-"成就": [["他在科学上取得了很大的成就。", "He has achieved a great deal in science."], ["孩子们的进步让老师很有成就感。", "The children's progress gives the teacher a real sense of achievement."]],
-"传播": [["消息很快就传播开了。", "The news spread quickly."], ["这种病会通过空气传播。", "This illness spreads through the air."]],
-"影视": [["他是一位影视演员。", "He's a film and television actor."], ["这家影视公司很有名。", "This film and TV company is well known."]],
-"明星": [["她想当电影明星。", "She wants to be a film star."], ["机场里有很多人在等那位明星。", "There were lots of people at the airport waiting for the star."]],
-"收看": [["欢迎收看今天的节目。", "Welcome to today's programme."], ["全家人一起收看春节晚会。", "The whole family watches the Spring Festival gala together."], ["这个节目在手机上也能收看。", "You can also watch this programme on your phone."]],
-"武术": [["他从六岁开始学武术。", "He began learning martial arts at six."], ["很多外国人喜欢中国武术。", "Many foreigners like Chinese martial arts."]],
-"姿势": [["你跑步的姿势不对。", "You're not running with the right posture."], ["坐的姿势不好会腰疼。", "Sitting badly will give you a sore back."]],
-"伸": [["他伸手拿了一本书。", "He reached out and took a book."]],
-"裁判": [["裁判说这个球不算。", "The referee said the goal didn't count."], ["他当了二十年足球裁判。", "He was a football referee for twenty years."], ["大家都不同意裁判的决定。", "Nobody agreed with the referee's decision."]],
-"激烈": [["比赛进行得很激烈。", "It was a hard-fought match."], ["他们激烈地讨论了一个小时。", "They argued heatedly for an hour."]],
-"决赛": [["他们终于进入了决赛。", "They finally made it to the final."]],
-"跳高": [["他跳高得了第一名。", "He came first in the high jump."], ["我们学校有人跳高能跳两米。", "Someone at our school can clear two metres in the high jump."]],
-"跳远": [["她在练习跳远。", "She's practising the long jump."], ["跳远比赛上午十点开始。", "The long jump starts at ten in the morning."]],
-"赛场": [["赛场里坐满了观众。", "The arena was full of spectators."], ["他在赛场上从来不紧张。", "He's never nervous when he's competing."], ["离开赛场，他们是好朋友。", "Off the field, they're good friends."]],
-"掌声": [["他的话引起了一阵掌声。", "His words drew a round of applause."], ["请大家给她一些掌声！", "Please give her a round of applause!"]],
-"展现": [["这部电影展现了老北京的生活。", "This film shows life in old Beijing."], ["比赛让他展现了自己的能力。", "The match let him show what he could do."], ["她在舞台上展现出最好的一面。", "She shows her best side on stage."]],
-"陆地": [["船离陆地还很远。", "The ship is still far from land."]],
-"面积": [["这套房子的面积有多大？", "How big is this flat?"]],
-"宽度": [["桌子的宽度是八十厘米。", "The table is eighty centimetres wide."], ["先量一下门的宽度。", "First measure the width of the door."], ["这条路的宽度不够，车过不去。", "The road isn't wide enough for the car to get through."]],
-"高度": [["这座山的高度超过三千米。", "This mountain is over three thousand metres high."], ["椅子的高度可以调。", "You can adjust the height of the chair."]],
-"深度": [["这条河的深度是五米。", "This river is five metres deep."], ["这篇文章很有深度。", "This article has real depth."]],
-"种类": [["这里花的种类很多。", "There are many kinds of flowers here."], ["你能说出这些鸟的种类吗？", "Can you name these types of birds?"]],
-"树木": [["公园里的树木很高大。", "The trees in the park are tall."]],
-"爱护": [["请爱护公园里的花草。", "Please take care of the plants in the park."]],
-"种子": [["把种子放进土里，再浇点儿水。", "Put the seeds in the soil, then water them."]],
-"产量": [["今年苹果的产量很高。", "The apple harvest is big this year."]],
-"吸收": [["植物可以吸收阳光。", "Plants absorb sunlight."], ["这种药吃饭以后吸收得更好。", "This medicine is absorbed better after a meal."]],
-"人力": [["这个工作需要很多人力。", "This job needs a lot of people."]],
-"降水": [["这个地方一年的降水很少。", "This place gets very little rain all year."], ["明天有降水，记得带伞。", "There'll be rain tomorrow. Remember your umbrella."]],
-"升温": [["明天开始升温，不用穿大衣了。", "It warms up from tomorrow, so no more need for a coat."]],
-"地下": [["停车场在地下二层。", "The car park is on basement level two."]],
-"防止": [["戴帽子可以防止晒伤。", "Wearing a hat helps prevent sunburn."]],
-"迅速": [["他迅速穿好衣服，跑了出去。", "He quickly got dressed and ran out."], ["警察迅速赶到了现场。", "The police got to the scene quickly."], ["这个城市发展得很迅速。", "This city is developing rapidly."]],
-"响声": [["外面传来一阵响声。", "There was a noise from outside."], ["门关上的响声把我吵醒了。", "The sound of the door closing woke me up."], ["洗衣机发出奇怪的响声。", "The washing machine is making a strange noise."]],
-"空中": [["鸟在空中飞来飞去。", "Birds are flying about in the sky."], ["他把帽子扔到了空中。", "He threw his hat into the air."], ["空中有几朵白云。", "There are a few white clouds in the sky."]],
-"缓慢": [["老人缓慢地走上楼。", "The old man walked slowly up the stairs."], ["这里的生活节奏很缓慢。", "The pace of life is slow here."]],
-"池": [["池里有很多鱼。", "There are lots of fish in the pond."], ["孩子们在池边玩儿。", "The children are playing by the pool."]],
-"渐渐": [["天渐渐黑了。", "It gradually got dark."]],
-"含": [["这种饮料不含糖。", "This drink contains no sugar."]],
-"含量": [["这种水果的水分含量很高。", "This fruit has a high water content."]],
-"燃烧": [["干木头很容易燃烧。", "Dry wood burns easily."], ["蜡烛还在桌子上燃烧着。", "The candle is still burning on the table."]],
-"危害": [["抽烟危害健康。", "Smoking damages your health."], ["这种虫子对树木有危害。", "These insects are harmful to trees."]],
-"有害": [["晒太阳太久对皮肤有害。", "Too much sun is bad for your skin."]],
-"变动": [["时间有变动，我会通知你。", "I'll let you know if the time changes."], ["价格随时可能变动。", "Prices may change at any time."]],
-"预测": [["谁也不能预测未来。", "No one can predict the future."]],
-"光明": [["他相信自己有光明的未来。", "He believes he has a bright future."], ["灯一亮，房间里一片光明。", "The lamp came on and the room was filled with light."]],
-"逐步": [["他的身体在逐步恢复。", "He's recovering step by step."], ["这个问题会逐步解决。", "This problem will be solved step by step."]],
-"外观": [["这辆车的外观很漂亮。", "This car looks beautiful from the outside."], ["我不在乎外观，好用就行。", "I don't care what it looks like as long as it works."], ["这座楼的外观像一条船。", "From the outside, this building looks like a ship."]],
-"外形": [["这个杯子的外形很特别。", "This cup has an unusual shape."]],
-"厚度": [["这本书的厚度有五厘米。", "This book is five centimetres thick."]],
-"生动": [["老师讲得很生动。", "The teacher made it come alive."], ["这本书把动物写得很生动。", "This book brings the animals to life."]],
-"派出所": [["我的钱包丢了，派出所在哪儿？", "I've lost my wallet. Where's the police station?"], ["他把手机交到了派出所。", "He handed the phone in at the police station."]],
-"平安": [["平安到家了，给我发个短信。", "Text me when you've got home safely."], ["祝你们全家平安！", "I wish your whole family peace and safety!"]],
-"宣传": [["他们在宣传一部新电影。", "They're promoting a new film."]],
-"提倡": [["我们提倡少用塑料袋。", "We encourage people to use fewer plastic bags."], ["学校提倡走路上学。", "The school encourages walking to school."]],
-"集体": [["这是集体的决定。", "This was a group decision."]],
-"违反": [["他违反了学校的规定。", "He broke the school rules."], ["违反交通规则很危险。", "Breaking traffic rules is dangerous."]],
-"罚款": [["在这里抽烟要罚款。", "You'll be fined for smoking here."], ["他因为停错车被罚款了。", "He was fined for parking in the wrong place."]],
-"罚": [["他迟到了，罚他唱一首歌。", "He's late, so his forfeit is to sing a song."]],
-"某": [["某天早上，他突然离开了。", "One morning he suddenly left."], ["某位同事告诉了我这件事。", "A certain colleague told me about it."], ["他好像在某个地方见过她。", "He felt he'd seen her somewhere before."]],
-"老百姓": [["老百姓最关心的是房价。", "What ordinary people care about most is house prices."], ["他常常帮老百姓解决困难。", "He often helps ordinary people with their problems."]],
-"大事": [["结婚是一件大事。", "Getting married is a big thing."], ["出大事了，快来！", "Something serious has happened, come quickly!"]],
-"合法": [["这样做合法吗？", "Is it legal to do this?"], ["他有合法的工作签证。", "He has a legal work visa."], ["我们要保护大家的合法权利。", "We must protect everyone's legal rights."]],
-"制定": [["我们先制定一个学习计划。", "Let's make a study plan first."]],
-"制订": [["两家公司一起制订了合作计划。", "The two companies drew up a plan to work together."]],
-"推进": [["工作正在顺利推进。", "The work is moving forward smoothly."]],
-"实施": [["新规定从下个月开始实施。", "The new rules come into effect next month."]],
-"公务员": [["他哥哥是一名公务员。", "His older brother is a civil servant."], ["很多年轻人想考公务员。", "Many young people want to sit the civil service exam."]],
-"人际": [["她很会处理人际关系。", "She's good at getting on with people."], ["职场上，人际关系很重要。", "Relationships matter at work."]],
-"群体": [["老年人是一个需要关心的群体。", "Older people are a group who need care."], ["这本书是写给年轻群体的。", "This book is written for young people."], ["不同的群体有不同的需要。", "Different groups have different needs."]],
-"维持": [["他靠教课维持生活。", "He makes a living by teaching."]],
-"大众": [["这是一部适合大众的电影。", "This is a film for everyone."], ["大众的意见很重要。", "What the public thinks matters."], ["这家店的价格很大众。", "This shop's prices suit ordinary people."]],
-"应对": [["他能冷静地应对困难。", "He can deal with difficulties calmly."], ["我们要想办法应对变化。", "We need to find ways to cope with change."], ["她不知道怎么应对这种情况。", "She doesn't know how to handle this situation."]],
-"损害": [["熬夜会损害健康。", "Staying up late damages your health."], ["这件事损害了公司的名声。", "This damaged the company's reputation."], ["强光会损害眼睛。", "Strong light can harm your eyes."]],
-"重大": [["这是一个重大的决定。", "This is a major decision."], ["他对公司有重大贡献。", "He has made a major contribution to the company."], ["这次考试对我意义重大。", "This exam means a great deal to me."]],
-"带动": [["旅游带动了这里的经济。", "Tourism has boosted the economy here."], ["他的热情带动了大家。", "His enthusiasm got everyone going."], ["姐姐带动全家一起运动。", "My older sister has got the whole family exercising."]],
-"推动": [["他推动了这项工作的发展。", "He helped move this work forward."], ["科学推动社会进步。", "Science drives society forward."], ["是什么推动你学中文的？", "What drove you to learn Chinese?"]],
-"广大": [["感谢广大观众的支持。", "Thank you to all our viewers for your support."], ["广大农村地区也有了高铁。", "Large areas of the countryside have high-speed rail now too."]],
-"族": [["他是上班族，每天坐地铁。", "He's an office worker and takes the underground every day."]],
-"全体": [["全体学生都参加了比赛。", "All the students took part in the competition."], ["请全体起立。", "Would everyone please stand up."]],
-"权": [["你没有权打开我的信。", "You have no right to open my letters."]],
-"证书": [["他拿到了教师证书。", "He got his teaching certificate."], ["毕业证书丢了怎么办？", "What should I do if I've lost my degree certificate?"], ["通过考试就能得到证书。", "You get a certificate if you pass the exam."]],
-"当年": [["当年我们都很年轻。", "We were all young back then."], ["当年这里还是一片农田。", "In those days this was all farmland."]],
-"特色": [["这是我们店的特色菜。", "This is our speciality."], ["每个城市都有自己的特色。", "Every city has its own character."]],
-"工艺": [["这种杯子的工艺很复杂。", "Making this kind of cup is a complicated craft."], ["他从小学习传统工艺。", "He learned traditional crafts from an early age."]],
-"宝": [["熊猫是中国的国宝。", "The panda is China's national treasure."]],
-"近代": [["他研究中国近代历史。", "He studies modern Chinese history."], ["这座楼是近代的建筑。", "This building dates from modern times."]],
-"此前": [["此前，他从来没出过国。", "Before this, he had never been abroad."], ["他此前在银行工作。", "He worked in a bank before this."], ["此前的几次比赛，他都赢了。", "He won all the previous matches."]],
-"此后": [["此后，我们再也没见过面。", "After that, we never met again."], ["他三年前离开了，此后没有回来过。", "He left three years ago and hasn't been back since."]],
-"时期": [["那是他最困难的时期。", "That was his hardest time."], ["这座桥是唐朝时期建的。", "This bridge was built in the Tang dynasty."]],
-"繁荣": [["这座城市的经济很繁荣。", "This city's economy is thriving."], ["祝你们的国家更加繁荣。", "May your country prosper even more."]],
-"除夕": [["除夕晚上，全家一起包饺子。", "On New Year's Eve the whole family makes dumplings together."]],
-"年夜饭": [["今年的年夜饭是爸爸做的。", "Dad cooked this year's New Year's Eve dinner."]],
-"压岁钱": [["奶奶给了我两百块压岁钱。", "Grandma gave me two hundred yuan as New Year money."], ["孩子们最喜欢春节收压岁钱。", "What children like best is getting New Year money at the Spring Festival."]],
-"风俗": [["每个地方的风俗都不一样。", "Every place has its own customs."], ["过年贴福字是中国的风俗。", "Putting up the character 福 at New Year is a Chinese custom."], ["到了国外，要尊重当地的风俗。", "When you go abroad, respect the local customs."]],
-"福": [["门上贴着一个大大的福字。", "There's a big character 福, \"good fortune\", on the door."], ["能认识你，是我的福。", "I'm lucky to know you."]],
-"生肖": [["你的生肖是什么？", "What's your Chinese zodiac animal?"]],
-"传说": [["传说这座山上住着一位老人。", "Legend has it that an old man lives on this mountain."], ["这只是一个古老的传说。", "It's only an ancient legend."]],
-"象征": [["红色象征着快乐和好运。", "Red stands for happiness and good luck."]],
-"国庆": [["国庆放七天假。", "There's a seven-day holiday for National Day."]],
-"纪念日": [["今天是我们的结婚纪念日。", "Today is our wedding anniversary."], ["他忘了纪念日，妻子很生气。", "He forgot their anniversary and his wife was cross."], ["每个纪念日，他都送她花。", "He gives her flowers every anniversary."]],
-"纪念": [["我们拍张照片做个纪念吧。", "Let's take a photo as a souvenir."]],
-"周年": [["今年是学校成立五十周年。", "This year is the school's fiftieth anniversary."]],
-"各行各业": [["各行各业的人都来参加了。", "People from all walks of life came."], ["各行各业都需要年轻人。", "Every line of work needs young people."]],
-"丰富多彩": [["大学生活丰富多彩。", "University life is rich and varied."], ["晚会的节目丰富多彩。", "The show had all sorts of acts."]],
-"纪录": [["他打破了学校的纪录。", "He broke the school record."]],
-"省份": [["这个省份在中国的南方。", "This province is in the south of China."], ["你去过中国的哪些省份？", "Which provinces of China have you been to?"], ["每个省份都有自己的名菜。", "Every province has its own famous dishes."]],
-"省会": [["四川的省会是成都。", "The capital of Sichuan is Chengdu."], ["他在省会城市工作。", "He works in the provincial capital."]],
-"故乡": [["他常常想念故乡。", "He often misses his home town."]],
-"特有": [["熊猫是中国特有的动物。", "Pandas are found only in China."], ["这是春天特有的味道。", "This is a smell you only get in spring."]],
-"出自": [["这句话出自一本老书。", "This line comes from an old book."]],
-"流传": [["这个故事流传了一千年。", "This story has been passed down for a thousand years."], ["这首歌在民间流传很广。", "This song is widely known among ordinary people."], ["这种说法是从古代流传下来的。", "This saying has come down from ancient times."]],
-"经典": [["这是一部经典电影。", "This is a classic film."], ["他喜欢读经典小说。", "He likes reading classic novels."]],
-"赠": [["买一赠一，很便宜。", "Buy one, get one free. It's a bargain."], ["这本书是作者赠给我的。", "The author gave me this book."], ["他把画赠给了博物馆。", "He gave the painting to the museum."]],
-"赠送": [["买电脑赠送鼠标。", "You get a free mouse when you buy a computer."], ["他向学校赠送了一批图书。", "He donated some books to the school."]],
-"中华": [["他对中华文化很感兴趣。", "He's very interested in Chinese culture."], ["这里可以吃到各种中华美食。", "You can eat all kinds of Chinese food here."]],
-"中华民族": [["中华民族有很长的历史。", "The Chinese nation has a long history."], ["春节是中华民族的传统节日。", "The Spring Festival is a traditional festival of the Chinese people."], ["中华民族由五十六个民族组成。", "The Chinese nation is made up of fifty-six ethnic groups."], ["端午节是中华民族的重要节日。", "The Dragon Boat Festival is an important festival of the Chinese people."]],
-"深远": [["这本书的影响很深远。", "This book has had a far-reaching influence."], ["这个决定的意义深远。", "This decision has deep significance."]],
-"特征": [["请说一下他的特征。", "Please describe what he looks like."], ["这种鸟的特征是尾巴很长。", "The mark of this bird is its long tail."]],
-"久远": [["这座桥的历史很久远。", "This bridge goes back a very long way."], ["那是一个久远的故事。", "That's a story from long ago."], ["年代太久远了，看不清楚了。", "It's so old that you can't make it out any more."]],
-"针对": [["这门课是针对外国学生的。", "This course is aimed at foreign students."]],
-"敢于": [["他敢于说出自己的想法。", "He dares to say what he thinks."], ["年轻人要敢于尝试。", "Young people should dare to try things."]],
-"反正": [["别等他了，反正他也不会来。", "Don't wait for him, he won't come anyway."], ["反正有时间，我们走着去吧。", "We've got time anyway, so let's walk."]],
-"说不定": [["带把伞吧，说不定会下雨。", "Take an umbrella, it might rain."], ["说不定他已经到家了。", "He may be home already."]],
-"的确": [["这家的菜的确很好吃。", "The food here really is good."], ["我的确不知道这件事。", "I really didn't know about it."]],
-"显然": [["他显然没听懂。", "He clearly didn't understand."]],
-"充分": [["你的理由不够充分。", "Your reason isn't good enough."]],
-"果然": [["你说会下雨，果然下了。", "You said it would rain, and sure enough it did."], ["这家饭馆果然不错。", "This restaurant is as good as they say."], ["他果然又迟到了。", "Sure enough, he was late again."]],
-"简直": [["今天简直热死了！", "It's just boiling today!"], ["这幅画简直像照片一样。", "This painting is almost like a photograph."], ["我简直不敢相信。", "I simply can't believe it."]],
-"不得了": [["听到这个消息，她高兴得不得了。", "She was over the moon when she heard the news."]],
-"仿佛": [["他仿佛什么都知道。", "It's as if he knows everything."], ["时间仿佛停止了。", "Time seemed to stand still."]],
-"可见": [["他一句话也没说，可见很生气。", "He didn't say a word, so he must be very angry."]],
-"由此": [["他病了，由此开始注意健康。", "He fell ill, and from then on he looked after his health."], ["由此往前走，就是火车站。", "Go straight on from here and you'll come to the station."], ["由此可以看出，他很努力。", "You can tell from this that he works hard."]],
-"主观": [["这只是你的主观想法。", "That's just your own subjective view."]],
-"不符": [["他说的和事实不符。", "What he says doesn't match the facts."], ["名字和护照不符，不能登机。", "The name doesn't match the passport, so you can't board."]],
-"概括": [["请用一句话概括这个故事。", "Please sum up this story in one sentence."], ["他概括了会议的内容。", "He summed up what was said at the meeting."]],
-"较": [["今天的天气较冷。", "It's rather cold today."]],
-"概念": [["他没有时间概念，总是迟到。", "He has no concept of time; he's always late."]],
-"看作": [["我把他看作自己的弟弟。", "I think of him as my little brother."]],
-"从而": [["他改变了方法，从而解决了问题。", "He changed his approach and so solved the problem."]],
-"因而": [["他很努力，因而进步很快。", "He works hard, and so he's improving fast."], ["昨天下大雪，因而航班取消了。", "It snowed heavily yesterday, so the flight was cancelled."], ["她性格开朗，因而朋友很多。", "She's cheerful, and so has many friends."]],
-"使得": [["这场雨使得天气凉快多了。", "The rain has made it much cooler."], ["他的话使得大家都笑了。", "What he said made everyone laugh."]],
-"必然": [["这样下去，失败是必然的。", "If we go on like this, we're bound to fail."], ["努力了，必然会有收获。", "If you work hard, it's bound to pay off."]],
-"必": [["他每天必喝一杯咖啡。", "He never goes a day without a cup of coffee."], ["这是来北京必去的地方。", "This is a must-see in Beijing."]],
-"不利": [["天气对比赛很不利。", "The weather is bad for the match."], ["这样做对你不利。", "Doing this won't help you."], ["一直坐着不利于健康。", "Sitting all day isn't good for your health."]],
-"在内": [["包括我在内，一共五个人。", "There are five of us, including me."]],
-"或是": [["周六或是周日，我都可以。", "Saturday or Sunday, either is fine with me."]],
-"此时": [["此时，外面下起了大雨。", "Just then it began to pour outside."], ["此时此刻，我最想家。", "Right now, more than ever, I miss home."]],
-"随后": [["你们先走，我随后就到。", "You go first. I'll be right behind you."], ["他吃了饭，随后就去上班了。", "He ate and then went to work."], ["随后，经理介绍了新的计划。", "The manager then introduced the new plan."]],
-"极其": [["这件事极其重要。", "This is extremely important."], ["他对工作极其认真。", "He is extremely serious about his work."], ["那里的冬天极其寒冷。", "Winters there are extremely cold."]],
-"总之": [["总之，我不同意。", "In short, I don't agree."]],
-"紧密": [["两家公司合作很紧密。", "The two companies work closely together."], ["学习和生活是紧密联系的。", "Study and life are closely linked."], ["他们排得很紧密，中间没有空儿。", "They stood packed together with no gaps."]],
-"居然": [["他居然忘了自己的生日。", "He actually forgot his own birthday."], ["才学了半年，你居然说得这么好！", "Only six months, and you speak this well!"]],
-"记载": [["书里没有记载这件事。", "The book has no record of this."], ["这些事历史上都有记载。", "All of this is recorded in history."]]
+ "热烈": [
+  [
+   "大家用热烈的掌声欢迎他。",
+   "Everyone welcomed him with warm applause."
+  ]
+ ],
+ "迎": [
+  [
+   "他笑着迎了上来。",
+   "He came up to meet us with a smile."
+  ],
+  [
+   "我们去门口迎客人吧。",
+   "Let's go to the door to meet the guests."
+  ],
+  [
+   "春天到了，花儿迎风开放。",
+   "Spring is here, and flowers are opening in the breeze."
+  ]
+ ],
+ "贵姓": [
+  [
+   "您好，请问您贵姓？",
+   "Hello, may I ask your surname?"
+  ],
+  [
+   "先生贵姓？我帮您登记一下。",
+   "What's your surname, sir? I'll sign you in."
+  ]
+ ],
+ "本人": [
+  [
+   "护照要本人来取。",
+   "You have to collect your passport in person."
+  ]
+ ],
+ "同情": [
+  [
+   "我很同情他，但是帮不上忙。",
+   "I feel sorry for him, but I can't help."
+  ],
+  [
+   "他不需要同情，只需要一个机会。",
+   "He doesn't need sympathy, just a chance."
+  ]
+ ],
+ "亲情": [
+  [
+   "这部电影讲的是亲情。",
+   "This film is about family love."
+  ]
+ ],
+ "情感": [
+  [
+   "音乐可以表达情感。",
+   "Music can express feelings."
+  ],
+  [
+   "他不会表达自己的情感。",
+   "He can't express his feelings."
+  ],
+  [
+   "这本书里有很深的情感。",
+   "There is deep feeling in this book."
+  ]
+ ],
+ "舍得": [
+  [
+   "这么贵的包，你舍得买吗？",
+   "Can you bring yourself to buy such an expensive bag?"
+  ],
+  [
+   "妈妈舍不得花钱，但是舍得给我花。",
+   "Mum hates spending money, but never minds spending it on me."
+  ]
+ ],
+ "中介": [
+  [
+   "我是通过中介找到这套房子的。",
+   "I found this flat through an agent."
+  ]
+ ],
+ "住房": [
+  [
+   "大城市的住房很贵。",
+   "Housing is expensive in big cities."
+  ],
+  [
+   "公司给新员工提供住房。",
+   "The company provides housing for new staff."
+  ],
+  [
+   "这个城市的住房很贵。",
+   "Housing is expensive in this city."
+  ]
+ ],
+ "退还": [
+  [
+   "不满意可以退还。",
+   "You can return it if you're not happy with it."
+  ],
+  [
+   "酒店已经把钱退还给我了。",
+   "The hotel has already refunded me."
+  ]
+ ],
+ "押金": [
+  [
+   "租房要先交一个月的押金。",
+   "You have to pay a month's deposit before renting."
+  ]
+ ],
+ "二手": [
+  [
+   "这辆二手车还很新。",
+   "This second-hand car is still nearly new."
+  ]
+ ],
+ "用力": [
+  [
+   "用力推，门就开了。",
+   "Push hard and the door will open."
+  ],
+  [
+   "门很重，你要用力推。",
+   "The door is heavy; you have to push hard."
+  ]
+ ],
+ "固定": [
+  [
+   "他每天固定七点起床。",
+   "He always gets up at seven."
+  ],
+  [
+   "他每天在固定的时间起床。",
+   "He gets up at a fixed time every day."
+  ]
+ ],
+ "设施": [
+  [
+   "小区里的运动设施很多。",
+   "There are plenty of sports facilities in our estate."
+  ],
+  [
+   "学校的运动设施很新。",
+   "The school's sports facilities are very new."
+  ]
+ ],
+ "家电": [
+  [
+   "这家店只卖家电。",
+   "This shop only sells home appliances."
+  ]
+ ],
+ "一次性": [
+  [
+   "这家餐厅不用一次性筷子。",
+   "This restaurant doesn't use disposable chopsticks."
+  ]
+ ],
+ "用品": [
+  [
+   "办公用品在二楼。",
+   "Office supplies are on the second floor."
+  ],
+  [
+   "我想买一些旅行用品。",
+   "I want to buy some things for travelling."
+  ],
+  [
+   "这里的儿童用品很便宜。",
+   "Children's things are cheap here."
+  ]
+ ],
+ "用途": [
+  [
+   "这个包的用途很多。",
+   "This bag has many uses."
+  ],
+  [
+   "这个盒子有很多用途。",
+   "This box has many uses."
+  ]
+ ],
+ "日历": [
+  [
+   "他在日历上写下了考试的日子。",
+   "He wrote the exam date on the calendar."
+  ],
+  [
+   "桌子上有一本日历。",
+   "There's a calendar on the desk."
+  ]
+ ],
+ "早已": [
+  [
+   "我到的时候，他早已走了。",
+   "He was long gone when I arrived."
+  ],
+  [
+   "我早已忘了他的名字。",
+   "I forgot his name long ago."
+  ]
+ ],
+ "炸": [
+  [
+   "炸鸡少吃一点儿。",
+   "Don't eat so much fried chicken."
+  ],
+  [
+   "这些鸡肉是刚炸的。",
+   "This chicken has just been fried."
+  ]
+ ],
+ "油条": [
+  [
+   "我早上喜欢吃油条喝豆浆。",
+   "In the morning I like fried dough sticks with soya milk."
+  ],
+  [
+   "来两根油条，谢谢。",
+   "Two fried dough sticks, please."
+  ],
+  [
+   "我早饭吃了两根油条。",
+   "I had two fried dough sticks for breakfast."
+  ],
+  [
+   "这家的油条很好吃。",
+   "The fried dough sticks here are delicious."
+  ]
+ ],
+ "品种": [
+  [
+   "这种苹果是新品种。",
+   "This is a new variety of apple."
+  ],
+  [
+   "超市里水果的品种很多。",
+   "The supermarket has many kinds of fruit."
+  ],
+  [
+   "你的狗是什么品种的？",
+   "What breed is your dog?"
+  ]
+ ],
+ "吨": [
+  [
+   "这辆车重两吨。",
+   "This vehicle weighs two tonnes."
+  ],
+  [
+   "这辆车重两吨。",
+   "This car weighs two tonnes."
+  ],
+  [
+   "他们每天要用一吨水。",
+   "They use a tonne of water every day."
+  ]
+ ],
+ "适当": [
+  [
+   "感冒了要适当休息。",
+   "When you have a cold you need proper rest."
+  ],
+  [
+   "这个词用在这里不太适当。",
+   "This word isn't quite right here."
+  ]
+ ],
+ "挑选": [
+  [
+   "她花了一个小时挑选礼物。",
+   "She spent an hour choosing a present."
+  ],
+  [
+   "请从这五张照片里挑选一张。",
+   "Please choose one of these five photos."
+  ],
+  [
+   "这些水果都是我自己挑选的。",
+   "I picked out all this fruit myself."
+  ]
+ ],
+ "赏": [
+  [
+   "中秋节晚上，我们一起赏月。",
+   "On the night of the Mid-Autumn Festival we enjoy the moon together."
+  ]
+ ],
+ "充足": [
+  [
+   "房间里阳光很充足。",
+   "The room gets plenty of sun."
+  ],
+  [
+   "今天的时间很充足。",
+   "We have plenty of time today."
+  ]
+ ],
+ "热量": [
+  [
+   "一杯奶茶的热量不低。",
+   "A cup of milk tea has quite a few calories."
+  ],
+  [
+   "运动可以消耗热量。",
+   "Exercise burns calories."
+  ],
+  [
+   "蛋糕的热量很高。",
+   "Cake is high in calories."
+  ]
+ ],
+ "过度": [
+  [
+   "不要过度紧张，慢慢来。",
+   "Don't be too nervous. Take your time."
+  ],
+  [
+   "过度运动对身体不好。",
+   "Too much exercise is bad for you."
+  ],
+  [
+   "他是因为过度疲劳才生病的。",
+   "He fell ill from overwork."
+  ],
+  [
+   "不要过度担心。",
+   "Don't worry too much."
+  ]
+ ],
+ "消化": [
+  [
+   "饭后走一走，帮助消化。",
+   "A walk after a meal helps digestion."
+  ],
+  [
+   "吃得太快不容易消化。",
+   "Eating too fast makes it hard to digest."
+  ]
+ ],
+ "成分": [
+  [
+   "这种药有什么成分？",
+   "What's in this medicine?"
+  ],
+  [
+   "买面包以前，我会看看成分。",
+   "I check the ingredients before I buy bread."
+  ]
+ ],
+ "保质期": [
+  [
+   "这盒牛奶的保质期只有七天。",
+   "This milk only keeps for seven days."
+  ]
+ ],
+ "食用": [
+  [
+   "请在三天内食用。",
+   "Please eat within three days."
+  ],
+  [
+   "这种水果洗干净以后可以食用。",
+   "This fruit can be eaten once it's washed."
+  ]
+ ],
+ "酸甜苦辣": [
+  [
+   "生活中的酸甜苦辣，他都经历过。",
+   "He has been through all the ups and downs of life."
+  ],
+  [
+   "这本书写出了父母的酸甜苦辣。",
+   "This book shows the joys and sorrows of being a parent."
+  ],
+  [
+   "做了十年生意，酸甜苦辣只有自己知道。",
+   "After ten years in business, only I know the highs and lows."
+  ],
+  [
+   "老人给我们讲了他一生的酸甜苦辣。",
+   "The old man told us about the joys and sorrows of his life."
+  ]
+ ],
+ "西餐": [
+  [
+   "今天吃中餐还是西餐？",
+   "Chinese or Western food today?"
+  ],
+  [
+   "他会做几道简单的西餐。",
+   "He can cook a few simple Western dishes."
+  ],
+  [
+   "今天晚上我们去吃西餐吧。",
+   "Let's go for Western food tonight."
+  ]
+ ],
+ "餐饮": [
+  [
+   "她在一家餐饮公司上班。",
+   "She works for a catering company."
+  ],
+  [
+   "这条街上的餐饮店越来越多。",
+   "There are more and more places to eat on this street."
+  ]
+ ],
+ "配送": [
+  [
+   "超市可以免费配送。",
+   "The supermarket can deliver free of charge."
+  ],
+  [
+   "下雨天配送会慢一些。",
+   "Deliveries are slower when it rains."
+  ]
+ ],
+ "点赞": [
+  [
+   "我给你的照片点赞了。",
+   "I liked your photo."
+  ]
+ ],
+ "吸管": [
+  [
+   "请给我一根吸管。",
+   "Could I have a straw, please?"
+  ],
+  [
+   "这种纸吸管很容易坏。",
+   "These paper straws fall apart easily."
+  ]
+ ],
+ "醉": [
+  [
+   "他喝了两杯就醉了。",
+   "He was drunk after two glasses."
+  ],
+  [
+   "你醉了，别开车。",
+   "You've had too much to drink. Don't drive."
+  ]
+ ],
+ "格外": [
+  [
+   "今天的月亮格外亮。",
+   "The moon is especially bright today."
+  ],
+  [
+   "下雨天开车要格外小心。",
+   "Be extra careful driving in the rain."
+  ],
+  [
+   "见到老朋友，他格外高兴。",
+   "He was especially happy to see his old friend."
+  ]
+ ],
+ "甜品": [
+  [
+   "饭后来一份甜品吧。",
+   "Let's have a dessert after the meal."
+  ]
+ ],
+ "雪糕": [
+  [
+   "天太热了，我们去买雪糕吧。",
+   "It's so hot. Let's go and get ice creams."
+  ],
+  [
+   "孩子手里拿着一根雪糕。",
+   "The child is holding an ice cream."
+  ],
+  [
+   "雪糕吃多了会肚子疼。",
+   "Too many ice creams will give you a stomach ache."
+  ]
+ ],
+ "领取": [
+  [
+   "请到二楼领取礼物。",
+   "Please collect your gift on the second floor."
+  ],
+  [
+   "他每个月十号领取工资。",
+   "He gets his wages on the tenth of each month."
+  ],
+  [
+   "门票可以在网上领取。",
+   "You can get the tickets online."
+  ],
+  [
+   "你可以在这里领取护照。",
+   "You can collect your passport here."
+  ]
+ ],
+ "长处": [
+  [
+   "每个人都有自己的长处。",
+   "Everyone has their own strengths."
+  ],
+  [
+   "他的长处是有耐心。",
+   "His strong point is patience."
+  ]
+ ],
+ "短处": [
+  [
+   "我的短处是太着急。",
+   "My weak point is being too impatient."
+  ],
+  [
+   "别总说别人的短处。",
+   "Don't always talk about other people's faults."
+  ],
+  [
+   "他知道自己的短处在哪儿。",
+   "He knows where his weaknesses lie."
+  ]
+ ],
+ "能干": [
+  [
+   "新来的同事很能干。",
+   "The new colleague is very capable."
+  ],
+  [
+   "她又能干又热情，大家都喜欢她。",
+   "She's capable and warm, and everyone likes her."
+  ],
+  [
+   "你一个人做完了？真能干！",
+   "You finished it all by yourself? How clever of you!"
+  ]
+ ],
+ "虚心": [
+  [
+   "他虚心地向老师请教。",
+   "He humbly asked the teacher for advice."
+  ],
+  [
+   "学习要虚心，不懂就问。",
+   "Be modest when you learn: if you don't understand, ask."
+  ],
+  [
+   "经理虚心接受了大家的意见。",
+   "The manager took everyone's comments with an open mind."
+  ]
+ ],
+ "调皮": [
+  [
+   "这个孩子又聪明又调皮。",
+   "This child is clever and mischievous."
+  ],
+  [
+   "弟弟小时候特别调皮。",
+   "My little brother was very naughty when he was small."
+  ],
+  [
+   "我弟弟小时候很调皮。",
+   "My younger brother was very naughty when he was little."
+  ]
+ ],
+ "失眠": [
+  [
+   "我昨晚失眠了，三点才睡着。",
+   "I couldn't sleep last night. I only dropped off at three."
+  ],
+  [
+   "睡前喝咖啡容易失眠。",
+   "Coffee before bed can keep you awake."
+  ]
+ ],
+ "消极": [
+  [
+   "别这么消极，事情会好起来的。",
+   "Don't be so negative. Things will get better."
+  ],
+  [
+   "他对工作的态度有点儿消极。",
+   "His attitude to work is a bit negative."
+  ]
+ ],
+ "心理": [
+  [
+   "她在大学学心理学。",
+   "She studies psychology at university."
+  ],
+  [
+   "考试以前要做好心理准备。",
+   "Prepare yourself mentally before an exam."
+  ]
+ ],
+ "催": [
+  [
+   "别催我，马上就好！",
+   "Don't rush me, I'm almost done!"
+  ],
+  [
+   "房东又来催房租了。",
+   "The landlord is chasing the rent again."
+  ]
+ ],
+ "忽视": [
+  [
+   "不要忽视自己的健康。",
+   "Don't neglect your health."
+  ]
+ ],
+ "不要紧": [
+  [
+   "迟到几分钟不要紧。",
+   "It doesn't matter if you're a few minutes late."
+  ],
+  [
+   "不要紧，下次注意就行。",
+   "It doesn't matter; just be careful next time."
+  ]
+ ],
+ "熟练": [
+  [
+   "他熟练地打开了机器。",
+   "He started the machine with practised ease."
+  ],
+  [
+   "她开车很熟练。",
+   "She's a skilled driver."
+  ]
+ ],
+ "谨慎": [
+  [
+   "他说话一向很谨慎。",
+   "He is always careful about what he says."
+  ],
+  [
+   "花钱要谨慎一点儿。",
+   "You should be a bit careful when spending money."
+  ]
+ ],
+ "呀": [
+  [
+   "这是谁的手机呀？",
+   "Whose phone is this?"
+  ],
+  [
+   "快来呀，菜都要凉了！",
+   "Come on, the food's getting cold!"
+  ],
+  [
+   "原来是你呀！",
+   "Oh, it's you!"
+  ]
+ ],
+ "模糊": [
+  [
+   "这张照片有点儿模糊。",
+   "This photo is a bit blurry."
+  ],
+  [
+   "不戴眼镜，我看什么都很模糊。",
+   "Without my glasses everything looks blurry."
+  ]
+ ],
+ "完整": [
+  [
+   "请把句子写完整。",
+   "Please write the sentence out in full."
+  ]
+ ],
+ "泪水": [
+  [
+   "她眼里都是泪水。",
+   "Her eyes were full of tears."
+  ],
+  [
+   "她的眼睛里都是泪水。",
+   "Her eyes were full of tears."
+  ],
+  [
+   "他用手擦掉了泪水。",
+   "He wiped away his tears with his hand."
+  ],
+  [
+   "泪水从她的脸上流下来。",
+   "Tears ran down her face."
+  ]
+ ],
+ "泪": [
+  [
+   "她流着泪读完了信。",
+   "She read the letter with tears running down her face."
+  ],
+  [
+   "他笑得泪都出来了。",
+   "He laughed until he cried."
+  ],
+  [
+   "孩子的脸上还有泪。",
+   "There are still tears on the child's face."
+  ],
+  [
+   "他笑得泪都出来了。",
+   "He laughed so hard he cried."
+  ],
+  [
+   "她眼里有泪。",
+   "There were tears in her eyes."
+  ]
+ ],
+ "坚强": [
+  [
+   "她比我们想的更坚强。",
+   "She's stronger than we thought."
+  ],
+  [
+   "她是一个坚强的人。",
+   "She is a strong person."
+  ],
+  [
+   "你要坚强，不要哭。",
+   "Be strong, don't cry."
+  ]
+ ],
+ "了不起": [
+  [
+   "一个人开三家店，真了不起！",
+   "Running three shops alone, that's amazing!"
+  ],
+  [
+   "他觉得自己很了不起。",
+   "He thinks he's really something."
+  ]
+ ],
+ "不良": [
+  [
+   "这种药没有不良反应。",
+   "This medicine has no side effects."
+  ],
+  [
+   "晚睡是一种不良习惯。",
+   "Staying up late is a bad habit."
+  ]
+ ],
+ "连忙": [
+  [
+   "看见老人上车，他连忙站起来。",
+   "When he saw the old man get on, he quickly stood up."
+  ],
+  [
+   "他发现走错了，连忙往回走。",
+   "He realised he'd gone the wrong way and hurried back."
+  ],
+  [
+   "电话响了，她连忙去接。",
+   "The phone rang and she hurried to answer it."
+  ]
+ ],
+ "无奈": [
+  [
+   "他无奈地笑了笑。",
+   "He smiled helplessly."
+  ],
+  [
+   "他无奈地笑了笑。",
+   "He gave a helpless smile."
+  ],
+  [
+   "这也是无奈的选择。",
+   "There was no other choice."
+  ]
+ ],
+ "哎": [
+  [
+   "哎，你听说了吗？",
+   "Hey, have you heard?"
+  ],
+  [
+   "哎，等等我！",
+   "Hey, wait for me!"
+  ]
+ ],
+ "表情": [
+  [
+   "她脸上的表情很奇怪。",
+   "She had a strange look on her face."
+  ]
+ ],
+ "心态": [
+  [
+   "心态好，身体也会好。",
+   "A good frame of mind is good for your health."
+  ],
+  [
+   "比赛的时候，心态最重要。",
+   "In a match, your state of mind matters most."
+  ],
+  [
+   "他的心态一直很年轻。",
+   "He has always stayed young at heart."
+  ]
+ ],
+ "全力": [
+  [
+   "我们会全力帮助你。",
+   "We'll do everything we can to help you."
+  ]
+ ],
+ "完善": [
+  [
+   "这个计划还需要完善。",
+   "This plan still needs improving."
+  ]
+ ],
+ "单一": [
+  [
+   "他每天吃的东西太单一了。",
+   "He eats the same few things every day."
+  ],
+  [
+   "这家店的颜色很单一，只有黑色。",
+   "This shop has just one colour: black."
+  ],
+  [
+   "这家饭店的菜太单一了。",
+   "This restaurant's dishes have too little variety."
+  ]
+ ],
+ "灵活": [
+  [
+   "他的手很灵活，会弹钢琴。",
+   "His fingers are nimble; he plays the piano."
+  ],
+  [
+   "我们公司上班时间很灵活。",
+   "Our company has flexible hours."
+  ]
+ ],
+ "哈": [
+  [
+   "哈，我就知道你会来！",
+   "Ha, I knew you'd come!"
+  ],
+  [
+   "哈哈，这个笑话太有意思了。",
+   "Haha, that joke is so funny."
+  ]
+ ],
+ "身材": [
+  [
+   "她每天跑步，身材很好。",
+   "She runs every day and has a good figure."
+  ],
+  [
+   "他身材很高，穿什么都好看。",
+   "He's tall and looks good in anything."
+  ]
+ ],
+ "丑": [
+  [
+   "这双鞋太丑了，我不要。",
+   "These shoes are too ugly. I don't want them."
+  ],
+  [
+   "他觉得自己丑，其实一点儿也不。",
+   "He thinks he's ugly, but he isn't at all."
+  ]
+ ],
+ "肌肉": [
+  [
+   "运动以后，我的肌肉很疼。",
+   "My muscles ached after exercise."
+  ]
+ ],
+ "汗水": [
+  [
+   "他的衣服被汗水湿透了。",
+   "His clothes were soaked with sweat."
+  ],
+  [
+   "成功的后面都是汗水。",
+   "Behind every success is hard work."
+  ],
+  [
+   "他的脸上都是汗水。",
+   "His face was covered in sweat."
+  ]
+ ],
+ "增强": [
+  [
+   "多运动可以增强体力。",
+   "More exercise builds up your strength."
+  ],
+  [
+   "这次比赛增强了他的信心。",
+   "This match boosted his confidence."
+  ],
+  [
+   "我们要增强安全意识。",
+   "We need to be more aware of safety."
+  ]
+ ],
+ "加速": [
+  [
+   "汽车突然加速了。",
+   "The car suddenly sped up."
+  ],
+  [
+   "最后一百米，他开始加速。",
+   "He began to speed up for the last hundred metres."
+  ],
+  [
+   "公司正在加速发展。",
+   "The company is growing faster and faster."
+  ],
+  [
+   "下雪了，请不要加速。",
+   "It's snowing, please don't speed up."
+  ]
+ ],
+ "防": [
+  [
+   "这件衣服可以防水。",
+   "This jacket is waterproof."
+  ],
+  [
+   "这种帽子可以防太阳。",
+   "This kind of hat keeps off the sun."
+  ],
+  [
+   "这件衣服防水。",
+   "This piece of clothing is waterproof."
+  ],
+  [
+   "门窗要关好，防小动物进来。",
+   "Close the doors and windows to keep small animals out."
+  ]
+ ],
+ "弱": [
+  [
+   "他小时候身体很弱。",
+   "He was weak as a child."
+  ],
+  [
+   "这里的信号太弱了。",
+   "The signal is too weak here."
+  ]
+ ],
+ "急诊": [
+  [
+   "他半夜去看了急诊。",
+   "He went to A&E in the middle of the night."
+  ],
+  [
+   "急诊在一楼，往右走。",
+   "The emergency department is on the ground floor, to the right."
+  ],
+  [
+   "发烧到四十度，快去急诊吧。",
+   "You've got a temperature of forty. Go to A&E, quickly."
+  ]
+ ],
+ "门诊": [
+  [
+   "门诊几点开始？",
+   "What time does the clinic open?"
+  ],
+  [
+   "周末没有门诊，只有急诊。",
+   "There's no outpatient clinic at weekends, only A&E."
+  ]
+ ],
+ "诊断": [
+  [
+   "医生诊断他得了感冒。",
+   "The doctor said he had a cold."
+  ],
+  [
+   "医生的诊断是感冒。",
+   "The doctor's diagnosis was a cold."
+  ],
+  [
+   "医生还没有作出诊断。",
+   "The doctor hasn't made a diagnosis yet."
+  ],
+  [
+   "他拿着医生的诊断去买药。",
+   "He took the doctor's diagnosis and went to buy medicine."
+  ]
+ ],
+ "抢救": [
+  [
+   "医生正在抢救病人。",
+   "The doctors are trying to save the patient."
+  ],
+  [
+   "因为抢救及时，他没有生命危险。",
+   "Thanks to quick emergency treatment, his life isn't in danger."
+  ]
+ ],
+ "急需": [
+  [
+   "他们急需一名翻译。",
+   "They urgently need an interpreter."
+  ],
+  [
+   "我急需用钱，能借我一点儿吗？",
+   "I need money urgently. Could you lend me some?"
+  ]
+ ],
+ "捐": [
+  [
+   "他把旧衣服都捐了。",
+   "He gave away all his old clothes."
+  ],
+  [
+   "他把旧衣服都捐了。",
+   "He donated all his old clothes."
+  ]
+ ],
+ "即将": [
+  [
+   "飞机即将起飞。",
+   "The plane is about to take off."
+  ],
+  [
+   "考试即将开始，请关手机。",
+   "The exam is about to begin. Please turn off your phones."
+  ],
+  [
+   "我们即将搬到新家。",
+   "We'll soon be moving to our new home."
+  ]
+ ],
+ "药品": [
+  [
+   "药品要放在孩子拿不到的地方。",
+   "Keep medicines where children can't reach them."
+  ],
+  [
+   "这些药品要放在冰箱里。",
+   "These medicines need to be kept in the fridge."
+  ],
+  [
+   "药品不能随便吃。",
+   "You shouldn't take medicines casually."
+  ]
+ ],
+ "注重": [
+  [
+   "他很注重自己的健康。",
+   "He pays a lot of attention to his health."
+  ],
+  [
+   "这家饭馆注重服务。",
+   "This restaurant cares about service."
+  ],
+  [
+   "老师更注重我们说话的能力。",
+   "The teacher pays more attention to our speaking."
+  ]
+ ],
+ "有利": [
+  [
+   "早睡早起有利健康。",
+   "Going to bed early and getting up early is good for you."
+  ],
+  [
+   "天气对我们有利。",
+   "The weather is on our side."
+  ]
+ ],
+ "体会": [
+  [
+   "当了妈妈，我才体会到她的辛苦。",
+   "Only when I became a mother did I understand how hard it was for her."
+  ],
+  [
+   "你能谈谈自己的体会吗？",
+   "Could you talk about your own experience?"
+  ]
+ ],
+ "现状": [
+  [
+   "他对现状很满意。",
+   "He's happy with the way things are."
+  ],
+  [
+   "我们要先了解公司的现状。",
+   "First we need to understand where the company stands now."
+  ],
+  [
+   "她想改变自己的现状。",
+   "She wants to change her situation."
+  ]
+ ],
+ "有限": [
+  [
+   "时间有限，我们先说重点。",
+   "Time is limited, so let's start with the main points."
+  ]
+ ],
+ "缩短": [
+  [
+   "新地铁缩短了上班的时间。",
+   "The new underground line has cut commuting time."
+  ],
+  [
+   "会议缩短到了半个小时。",
+   "The meeting was cut to half an hour."
+  ]
+ ],
+ "缩小": [
+  [
+   "请把图片缩小一点儿。",
+   "Please make the picture a bit smaller."
+  ],
+  [
+   "两个队的差距缩小了。",
+   "The gap between the two teams has narrowed."
+  ],
+  [
+   "把范围缩小，就容易找了。",
+   "Narrow it down and it'll be easier to find."
+  ]
+ ],
+ "增": [
+  [
+   "今年学生人数增了一倍。",
+   "The number of students doubled this year."
+  ],
+  [
+   "他的体重只增不减。",
+   "His weight only goes up, never down."
+  ]
+ ],
+ "体现": [
+  [
+   "这件小事体现了他的性格。",
+   "This small thing shows what he's like."
+  ],
+  [
+   "这幅画体现了中国文化。",
+   "This painting reflects Chinese culture."
+  ],
+  [
+   "他的画体现了他对生活的热爱。",
+   "His paintings show his love of life."
+  ]
+ ],
+ "增进": [
+  [
+   "一起旅行可以增进感情。",
+   "Travelling together brings people closer."
+  ]
+ ],
+ "加深": [
+  [
+   "那次谈话加深了我们的了解。",
+   "That talk helped us understand each other better."
+  ],
+  [
+   "这次旅行加深了我们的感情。",
+   "This trip brought us closer."
+  ]
+ ],
+ "路线": [
+  [
+   "这条路线最近，但是会堵车。",
+   "This route is the shortest, but there'll be traffic."
+  ],
+  [
+   "你看一下地图，选一条路线吧。",
+   "Look at the map and pick a route."
+  ]
+ ],
+ "海外": [
+  [
+   "他在海外工作了十年。",
+   "He worked overseas for ten years."
+  ],
+  [
+   "很多海外学生来这里学习。",
+   "Many overseas students come here to study."
+  ]
+ ],
+ "前往": [
+  [
+   "他坐火车前往上海。",
+   "He travelled to Shanghai by train."
+  ],
+  [
+   "请前往三号口登机。",
+   "Please go to gate three to board."
+  ],
+  [
+   "他们明天前往北京。",
+   "They leave for Beijing tomorrow."
+  ]
+ ],
+ "乘务员": [
+  [
+   "乘务员给我拿来了一杯水。",
+   "The flight attendant brought me a glass of water."
+  ],
+  [
+   "她是一名火车乘务员。",
+   "She's a train attendant."
+  ],
+  [
+   "有问题可以问乘务员。",
+   "You can ask the attendant if you have a problem."
+  ]
+ ],
+ "铁路": [
+  [
+   "这条铁路经过三个城市。",
+   "This railway passes through three cities."
+  ]
+ ],
+ "一路顺风": [
+  [
+   "祝你一路顺风！",
+   "Have a good trip!"
+  ],
+  [
+   "明天就要走了？一路顺风！",
+   "You're off tomorrow? Have a safe journey!"
+  ],
+  [
+   "他在机场对我说一路顺风。",
+   "At the airport he wished me a good journey."
+  ],
+  [
+   "一路顺风，到了给我打电话。",
+   "Have a safe trip, and call me when you get there."
+  ]
+ ],
+ "海关": [
+  [
+   "过海关的时候要看护照。",
+   "They check your passport when you go through customs."
+  ],
+  [
+   "这种水果不能带过海关。",
+   "You can't take this fruit through customs."
+  ],
+  [
+   "过海关的时候要拿出护照。",
+   "Take out your passport when you go through customs."
+  ],
+  [
+   "海关的人看了看我的箱子。",
+   "The customs officer looked at my suitcase."
+  ]
+ ],
+ "里头": [
+  [
+   "箱子里头是什么？",
+   "What's in the suitcase?"
+  ],
+  [
+   "外头冷，里头坐吧。",
+   "It's cold outside, come in and sit down."
+  ]
+ ],
+ "报到": [
+  [
+   "新同学明天去学校报到。",
+   "The new students register at the school tomorrow."
+  ],
+  [
+   "新学生九月一日报到。",
+   "New students register on the first of September."
+  ],
+  [
+   "你明天去公司报到吧。",
+   "Report to the company tomorrow."
+  ]
+ ],
+ "签订": [
+  [
+   "双方已经签订了合同。",
+   "Both sides have signed the contract."
+  ],
+  [
+   "签订合同以前要仔细看。",
+   "Read a contract carefully before you sign it."
+  ],
+  [
+   "两家公司已经签订了合同。",
+   "The two companies have signed a contract."
+  ],
+  [
+   "他们打算下个月签订。",
+   "They plan to sign it next month."
+  ]
+ ],
+ "车主": [
+  [
+   "车主把车停在了门口。",
+   "The owner parked the car at the entrance."
+  ],
+  [
+   "我们正在联系这辆车的车主。",
+   "We're trying to contact the owner of this car."
+  ],
+  [
+   "车主把车停在这儿了。",
+   "The car's owner parked it here."
+  ]
+ ],
+ "汽油": [
+  [
+   "汽油又贵了。",
+   "Petrol has gone up again."
+  ]
+ ],
+ "车辆": [
+  [
+   "这条路不让车辆进入。",
+   "Vehicles aren't allowed on this road."
+  ],
+  [
+   "这里不能停车辆。",
+   "Vehicles can't be parked here."
+  ]
+ ],
+ "行人": [
+  [
+   "开车要让行人先走。",
+   "Drivers must let pedestrians go first."
+  ],
+  [
+   "晚上路上没有什么行人。",
+   "There's hardly anyone on foot at night."
+  ],
+  [
+   "行人请走右边。",
+   "Pedestrians, please keep to the right."
+  ]
+ ],
+ "通行": [
+  [
+   "前面修路，车辆不能通行。",
+   "There are roadworks ahead and no vehicles can get through."
+  ],
+  [
+   "这条路今天不能通行。",
+   "This road is closed today."
+  ]
+ ],
+ "线路": [
+  [
+   "这条地铁线路是新开的。",
+   "This underground line is new."
+  ],
+  [
+   "几号线路到火车站？",
+   "Which line goes to the railway station?"
+  ],
+  [
+   "这条公交线路经过学校。",
+   "This bus route passes the school."
+  ]
+ ],
+ "陆续": [
+  [
+   "客人陆续到了。",
+   "The guests arrived one after another."
+  ],
+  [
+   "天黑以后，人们陆续回家了。",
+   "After dark, people went home one by one."
+  ]
+ ],
+ "城区": [
+  [
+   "城区的房子比郊区贵。",
+   "Homes in the city cost more than in the suburbs."
+  ],
+  [
+   "老城区有很多小店。",
+   "There are lots of little shops in the old town."
+  ]
+ ],
+ "路人": [
+  [
+   "他向路人问路。",
+   "He asked a passer-by the way."
+  ],
+  [
+   "一位路人帮我叫了出租车。",
+   "A passer-by called me a taxi."
+  ],
+  [
+   "路人都停下来听她唱歌。",
+   "People passing by all stopped to hear her sing."
+  ]
+ ],
+ "四周": [
+  [
+   "他看了看四周，一个人也没有。",
+   "He looked around. There was no one."
+  ],
+  [
+   "学校四周都是树。",
+   "There are trees all around the school."
+  ],
+  [
+   "他看了看四周，没有人。",
+   "He looked all around; there was nobody."
+  ]
+ ],
+ "距": [
+  [
+   "学校距我家只有两公里。",
+   "The school is only two kilometres from my home."
+  ],
+  [
+   "距考试还有一个月。",
+   "There's a month to go before the exam."
+  ]
+ ],
+ "本地": [
+  [
+   "他是本地人，对这儿很熟。",
+   "He's local and knows the area well."
+  ],
+  [
+   "本地的水果又便宜又新鲜。",
+   "The local fruit is cheap and fresh."
+  ],
+  [
+   "他是本地人。",
+   "He's a local."
+  ]
+ ],
+ "范围": [
+  [
+   "考试的范围是前五课。",
+   "The exam covers the first five lessons."
+  ],
+  [
+   "这个问题超出了我的工作范围。",
+   "That question is outside my job."
+  ]
+ ],
+ "邮寄": [
+  [
+   "我想把这个箱子邮寄到英国。",
+   "I'd like to post this box to the UK."
+  ],
+  [
+   "证书会邮寄到您家。",
+   "The certificate will be posted to your home."
+  ]
+ ],
+ "运费": [
+  [
+   "买两件就不用付运费。",
+   "Buy two and there's no delivery charge."
+  ],
+  [
+   "买两件就不用付运费。",
+   "If you buy two, you don't pay delivery."
+  ],
+  [
+   "运费一共是三十元。",
+   "Delivery comes to thirty yuan."
+  ]
+ ],
+ "传递": [
+  [
+   "请把这封信传递给他。",
+   "Please pass this letter on to him."
+  ],
+  [
+   "一个笑脸可以传递快乐。",
+   "A smile can pass on happiness."
+  ],
+  [
+   "请帮我传递这个消息。",
+   "Please help me pass on this message."
+  ],
+  [
+   "他们用眼睛传递信息。",
+   "They passed messages with their eyes."
+  ]
+ ],
+ "场所": [
+  [
+   "公共场所不能抽烟。",
+   "You can't smoke in public places."
+  ],
+  [
+   "这里是工作场所，请安静。",
+   "This is a workplace. Please be quiet."
+  ],
+  [
+   "图书馆是学习的好场所。",
+   "A library is a good place to study."
+  ],
+  [
+   "这条街上有很多娱乐场所。",
+   "There are lots of places to have fun on this street."
+  ],
+  [
+   "这里是学习的场所。",
+   "This is a place for study."
+  ]
+ ],
+ "内部": [
+  [
+   "手机内部进水了。",
+   "Water has got inside the phone."
+  ],
+  [
+   "这是公司内部的事。",
+   "This is an internal company matter."
+  ]
+ ],
+ "外部": [
+  [
+   "这座楼的外部是红色的。",
+   "The outside of this building is red."
+  ],
+  [
+   "不能只看外部条件。",
+   "You can't look only at outside conditions."
+  ],
+  [
+   "车的外部有点儿脏。",
+   "The outside of the car is a bit dirty."
+  ],
+  [
+   "他们需要外部的帮助。",
+   "They need help from outside."
+  ]
+ ],
+ "期间": [
+  [
+   "春节期间，火车票很难买。",
+   "Train tickets are hard to get during the Spring Festival."
+  ]
+ ],
+ "情景": [
+  [
+   "我还记得第一次见面的情景。",
+   "I still remember the scene when we first met."
+  ],
+  [
+   "看到这个情景，大家都笑了。",
+   "Seeing this, everyone laughed."
+  ]
+ ],
+ "本领": [
+  [
+   "他有一个特别的本领：过目不忘。",
+   "He has a special gift: he never forgets what he's read."
+  ],
+  [
+   "小猫在跟妈妈学本领。",
+   "The kitten is learning skills from its mother."
+  ],
+  [
+   "没有真本领，做不了这个工作。",
+   "You can't do this job without real skill."
+  ],
+  [
+   "他靠自己的本领找到了工作。",
+   "He got the job through his own ability."
+  ]
+ ],
+ "运用": [
+  [
+   "他能很好地运用学过的知识。",
+   "He's good at using what he's learned."
+  ],
+  [
+   "这个词怎么运用？",
+   "How is this word used?"
+  ]
+ ],
+ "环节": [
+  [
+   "每一个环节都不能出错。",
+   "Nothing can go wrong at any stage."
+  ],
+  [
+   "下面是提问环节。",
+   "Next is the question session."
+  ],
+  [
+   "这是最重要的一个环节。",
+   "This is the most important step."
+  ],
+  [
+   "晚会有一个游戏环节。",
+   "There's a games section at the party."
+  ]
+ ],
+ "名牌": [
+  [
+   "她不喜欢买名牌。",
+   "She doesn't like buying designer brands."
+  ]
+ ],
+ "超级": [
+  [
+   "这里的面超级好吃！",
+   "The noodles here are super tasty!"
+  ],
+  [
+   "他是一位超级明星。",
+   "He's a superstar."
+  ],
+  [
+   "今天超级热。",
+   "It's super hot today."
+  ]
+ ],
+ "超": [
+  [
+   "他开车超速了。",
+   "He was driving over the speed limit."
+  ]
+ ],
+ "充值": [
+  [
+   "我的卡没钱了，要充值。",
+   "My card has run out. I need to top it up."
+  ],
+  [
+   "在手机上就可以充值。",
+   "You can top up on your phone."
+  ]
+ ],
+ "话费": [
+  [
+   "我这个月的话费不多。",
+   "My phone bill isn't high this month."
+  ]
+ ],
+ "占线": [
+  [
+   "他的电话一直占线。",
+   "His phone is always engaged."
+  ],
+  [
+   "占线了，过一会儿再打吧。",
+   "It's engaged. Try again in a while."
+  ]
+ ],
+ "人民币": [
+  [
+   "我想换一千块人民币。",
+   "I'd like to change some money into one thousand yuan."
+  ],
+  [
+   "我想换一千元人民币。",
+   "I'd like to change a thousand yuan."
+  ]
+ ],
+ "汇率": [
+  [
+   "今天的汇率是多少？",
+   "What's the exchange rate today?"
+  ],
+  [
+   "汇率每天都在变。",
+   "The exchange rate changes every day."
+  ],
+  [
+   "现在汇率高，先别换钱。",
+   "The rate is high now, so don't change money yet."
+  ]
+ ],
+ "便利": [
+  [
+   "这里的交通很便利。",
+   "Transport is very convenient here."
+  ],
+  [
+   "网上购物给我们带来了便利。",
+   "Online shopping has made life easier for us."
+  ],
+  [
+   "楼下就有一家便利店。",
+   "There's a convenience store right downstairs."
+  ],
+  [
+   "网上买东西给我们带来很多便利。",
+   "Shopping online brings us a lot of convenience."
+  ]
+ ],
+ "物品": [
+  [
+   "请带好自己的物品。",
+   "Please take all your belongings."
+  ],
+  [
+   "贵重物品请自己保管。",
+   "Please look after your own valuables."
+  ],
+  [
+   "请带好您的物品。",
+   "Please take your belongings with you."
+  ],
+  [
+   "这些物品都是谁的？",
+   "Whose things are these?"
+  ],
+  [
+   "车上有一些小物品。",
+   "There are some small items in the car."
+  ],
+  [
+   "不要把重要的物品放在这儿。",
+   "Don't leave important items here."
+  ]
+ ],
+ "类": [
+  [
+   "这类书卖得很好。",
+   "This kind of book sells very well."
+  ]
+ ],
+ "小型": [
+  [
+   "他开了一家小型公司。",
+   "He started a small company."
+  ],
+  [
+   "我们想买一台小型冰箱。",
+   "We want to buy a small fridge."
+  ],
+  [
+   "周末有一场小型音乐会。",
+   "There's a small concert this weekend."
+  ]
+ ],
+ "富": [
+  [
+   "他很富，但是生活很简单。",
+   "He's rich but lives simply."
+  ],
+  [
+   "这几年，村里人都富起来了。",
+   "The villagers have all grown better off in recent years."
+  ],
+  [
+   "他很富，但是不快乐。",
+   "He's rich but not happy."
+  ]
+ ],
+ "无限": [
+  [
+   "这里的风景让人无限喜欢。",
+   "You can't help loving the scenery here."
+  ],
+  [
+   "孩子们有无限的可能。",
+   "Children have limitless possibilities."
+  ],
+  [
+   "他对未来有无限的希望。",
+   "He has boundless hope for the future."
+  ],
+  [
+   "大海给人无限的快乐。",
+   "The sea gives people endless joy."
+  ]
+ ],
+ "差距": [
+  [
+   "我和他的水平还有差距。",
+   "There's still a gap between his level and mine."
+  ]
+ ],
+ "灰色": [
+  [
+   "他今天穿了一件灰色的大衣。",
+   "He's wearing a grey coat today."
+  ]
+ ],
+ "青": [
+  [
+   "山青水绿，真美啊！",
+   "Green hills and clear water. How beautiful!"
+  ]
+ ],
+ "促销": [
+  [
+   "超市正在做促销。",
+   "The supermarket is having a promotion."
+  ],
+  [
+   "超市这个星期有促销活动。",
+   "The supermarket has a sale this week."
+  ]
+ ],
+ "优惠": [
+  [
+   "学生有优惠吗？",
+   "Is there a student discount?"
+  ],
+  [
+   "现在买票很优惠。",
+   "Tickets are a good price right now."
+  ],
+  [
+   "学生买票有优惠。",
+   "Students get a discount on tickets."
+  ],
+  [
+   "这个价格已经很优惠了。",
+   "This price is already very good."
+  ]
+ ],
+ "商家": [
+  [
+   "这家商家的服务很好。",
+   "This seller's service is very good."
+  ],
+  [
+   "东西坏了，可以找商家换。",
+   "If it's broken, you can ask the seller to replace it."
+  ],
+  [
+   "很多商家在双十一打折。",
+   "Many shops have sales on 11 November."
+  ]
+ ],
+ "大批": [
+  [
+   "大批游客来到这里。",
+   "Tourists come here in large numbers."
+  ],
+  [
+   "商店进了一大批新货。",
+   "The shop has got in a large batch of new stock."
+  ],
+  [
+   "大批学生报名参加了比赛。",
+   "Lots of students signed up for the competition."
+  ]
+ ],
+ "橡皮": [
+  [
+   "借我用一下你的橡皮，好吗？",
+   "Can I borrow your rubber?"
+  ],
+  [
+   "我的橡皮找不到了。",
+   "I can't find my rubber."
+  ]
+ ],
+ "总数": [
+  [
+   "学生总数超过了一千。",
+   "There are over a thousand students in total."
+  ],
+  [
+   "请告诉我客人的总数。",
+   "Please tell me the total number of guests."
+  ],
+  [
+   "总数不对，再算一遍吧。",
+   "The total is wrong. Add it up again."
+  ]
+ ],
+ "优质": [
+  [
+   "这家酒店提供优质服务。",
+   "This hotel offers excellent service."
+  ],
+  [
+   "优质的茶叶不便宜。",
+   "Good-quality tea isn't cheap."
+  ],
+  [
+   "这家店提供优质的服务。",
+   "This shop offers high-quality service."
+  ]
+ ],
+ "优良": [
+  [
+   "他的成绩一直很优良。",
+   "His marks have always been very good."
+  ],
+  [
+   "这种米的质量优良。",
+   "This rice is of excellent quality."
+  ]
+ ],
+ "高档": [
+  [
+   "这是一家高档餐厅。",
+   "This is an upmarket restaurant."
+  ],
+  [
+   "他送了我一支高档的笔。",
+   "He gave me an expensive pen."
+  ],
+  [
+   "他们住在一家高档饭店。",
+   "They're staying at a high-end hotel."
+  ]
+ ],
+ "新型": [
+  [
+   "这是一种新型手机。",
+   "This is a new type of phone."
+  ]
+ ],
+ "消费者": [
+  [
+   "消费者可以在七天内退货。",
+   "Customers can return goods within seven days."
+  ],
+  [
+   "我们要听听消费者的意见。",
+   "We should listen to what customers think."
+  ],
+  [
+   "消费者对这种手机很满意。",
+   "Consumers are very happy with this phone."
+  ],
+  [
+   "消费者最关心价格和质量。",
+   "Consumers care most about price and quality."
+  ]
+ ],
+ "消费": [
+  [
+   "这个城市的消费很高。",
+   "This city is expensive to live in."
+  ],
+  [
+   "年轻人喜欢在网上消费。",
+   "Young people like to spend money online."
+  ],
+  [
+   "我们不能只消费，不存钱。",
+   "We can't just spend and never save."
+  ]
+ ],
+ "类型": [
+  [
+   "你喜欢什么类型的音乐？",
+   "What type of music do you like?"
+  ],
+  [
+   "他不是我喜欢的类型。",
+   "He's not my type."
+  ],
+  [
+   "你最喜欢哪种类型的音乐？",
+   "What type of music do you like best?"
+  ],
+  [
+   "这种类型的房子很受年轻人欢迎。",
+   "This type of flat is very popular with young people."
+  ]
+ ],
+ "大于": [
+  [
+   "五大于三。",
+   "Five is greater than three."
+  ],
+  [
+   "这次旅行的意义大于花的钱。",
+   "This trip meant more than the money it cost."
+  ],
+  [
+   "这里的风险大于机会。",
+   "The risk here is greater than the opportunity."
+  ],
+  [
+   "他对工作的热情大于兴趣。",
+   "His enthusiasm for the job is greater than his interest in it."
+  ]
+ ],
+ "小于": [
+  [
+   "零小于一。",
+   "Zero is less than one."
+  ],
+  [
+   "这个数字小于十。",
+   "This number is less than ten."
+  ],
+  [
+   "房间不能小于二十平方米。",
+   "The room can't be smaller than twenty square metres."
+  ],
+  [
+   "三小于五。",
+   "Three is less than five."
+  ]
+ ],
+ "总体": [
+  [
+   "总体来说，我很满意。",
+   "On the whole, I'm very happy with it."
+  ],
+  [
+   "这次考试的总体成绩不错。",
+   "Overall, the exam results were good."
+  ]
+ ],
+ "销量": [
+  [
+   "这本书的销量很高。",
+   "This book sells very well."
+  ],
+  [
+   "这本书的销量很好。",
+   "This book is selling well."
+  ]
+ ],
+ "利润": [
+  [
+   "这种生意利润不大。",
+   "There isn't much profit in this kind of business."
+  ],
+  [
+   "今年公司的利润增加了。",
+   "The company's profits went up this year."
+  ],
+  [
+   "卖水果的利润不高。",
+   "There isn't much profit in selling fruit."
+  ]
+ ],
+ "销售": [
+  [
+   "他负责销售工作。",
+   "He is in charge of sales."
+  ],
+  [
+   "这种手机已经停止销售了。",
+   "This phone is no longer sold."
+  ],
+  [
+   "她做销售做了五年。",
+   "She has worked in sales for five years."
+  ],
+  [
+   "他在公司负责销售。",
+   "He's in charge of sales at the company."
+  ]
+ ],
+ "总部": [
+  [
+   "公司总部在北京。",
+   "The company's head office is in Beijing."
+  ],
+  [
+   "公司的总部在上海。",
+   "The company's headquarters are in Shanghai."
+  ]
+ ],
+ "商务": [
+  [
+   "他去上海是为了商务。",
+   "He's going to Shanghai on business."
+  ],
+  [
+   "我需要一套商务西装。",
+   "I need a business suit."
+  ]
+ ],
+ "买卖": [
+  [
+   "他做水果买卖。",
+   "He's in the fruit trade."
+  ]
+ ],
+ "库": [
+  [
+   "书已经没有了，库里也没有。",
+   "The book's sold out. There are none in the storeroom either."
+  ],
+  [
+   "车停在地下车库。",
+   "The car is in the underground car park."
+  ],
+  [
+   "我去库里找找还有没有货。",
+   "I'll check the storeroom to see if there's any left."
+  ]
+ ],
+ "凭借": [
+  [
+   "他凭借努力考上了大学。",
+   "He got into university through hard work."
+  ],
+  [
+   "她凭借这部电影出了名。",
+   "She became famous thanks to this film."
+  ],
+  [
+   "他凭借自己的努力成功了。",
+   "He succeeded through his own hard work."
+  ]
+ ],
+ "职场": [
+  [
+   "职场和学校很不一样。",
+   "The workplace is very different from school."
+  ],
+  [
+   "他是职场新人，有很多要学的。",
+   "He's new to working life and has a lot to learn."
+  ]
+ ],
+ "具备": [
+  [
+   "他具备当老师的条件。",
+   "He has what it takes to be a teacher."
+  ],
+  [
+   "这套房子具备做饭的条件。",
+   "This flat has what you need for cooking."
+  ],
+  [
+   "他已经具备了这个能力。",
+   "He already has this ability."
+  ]
+ ],
+ "聘请": [
+  [
+   "公司聘请了一位法律顾问。",
+   "The company hired a legal adviser."
+  ],
+  [
+   "学校想聘请两名外语老师。",
+   "The school wants to hire two foreign-language teachers."
+  ],
+  [
+   "他们聘请我当翻译。",
+   "They hired me as an interpreter."
+  ],
+  [
+   "学校聘请了一位新老师。",
+   "The school has hired a new teacher."
+  ]
+ ],
+ "主任": [
+  [
+   "王主任正在开会。",
+   "Director Wang is in a meeting."
+  ]
+ ],
+ "主持": [
+  [
+   "今天的晚会由她主持。",
+   "She's hosting the party today."
+  ],
+  [
+   "今天的会由经理主持。",
+   "Today's meeting is chaired by the manager."
+  ]
+ ],
+ "职工": [
+  [
+   "公司有五百名职工。",
+   "The company has five hundred employees."
+  ],
+  [
+   "职工食堂在一楼。",
+   "The staff canteen is on the ground floor."
+  ],
+  [
+   "这里的职工每年都能体检。",
+   "Staff here get a health check every year."
+  ]
+ ],
+ "分配": [
+  [
+   "老师给我们分配了任务。",
+   "The teacher gave each of us a task."
+  ],
+  [
+   "时间要分配好。",
+   "You need to divide your time well."
+  ]
+ ],
+ "效率": [
+  [
+   "这样做效率更高。",
+   "It's more efficient this way."
+  ],
+  [
+   "早上工作效率比较高。",
+   "I work more efficiently in the morning."
+  ]
+ ],
+ "高效": [
+  [
+   "他找到了一种高效的学习方法。",
+   "He's found an efficient way to study."
+  ],
+  [
+   "我们需要更高效地工作。",
+   "We need to work more efficiently."
+  ]
+ ],
+ "当前": [
+  [
+   "当前最重要的是休息。",
+   "The most important thing right now is to rest."
+  ],
+  [
+   "当前最重要的是安全。",
+   "The most important thing right now is safety."
+  ],
+  [
+   "这是我们当前的工作。",
+   "This is our current work."
+  ]
+ ],
+ "综合": [
+  [
+   "这是一道综合题。",
+   "This question tests several things at once."
+  ],
+  [
+   "综合大家的意见，我们决定不去了。",
+   "Taking everyone's views together, we've decided not to go."
+  ],
+  [
+   "这是一家综合医院。",
+   "This is a general hospital."
+  ]
+ ],
+ "整体": [
+  [
+   "从整体上看，这篇文章不错。",
+   "Looked at as a whole, this is a good article."
+  ]
+ ],
+ "离职": [
+  [
+   "她上个月离职了。",
+   "She left her job last month."
+  ],
+  [
+   "离职以前要办好手续。",
+   "You have to finish the paperwork before you leave a job."
+  ],
+  [
+   "他离职的原因是工资太低。",
+   "He left because the pay was too low."
+  ],
+  [
+   "他为什么突然离职了？",
+   "Why did he suddenly leave his job?"
+  ]
+ ],
+ "创业": [
+  [
+   "他二十五岁就开始创业了。",
+   "He started his own business at twenty-five."
+  ],
+  [
+   "创业很难，但是很有意思。",
+   "Starting a business is hard but exciting."
+  ]
+ ],
+ "调研": [
+  [
+   "我们去市场上做了调研。",
+   "We went and did some market research."
+  ],
+  [
+   "调研的结果让人吃惊。",
+   "The findings were surprising."
+  ]
+ ],
+ "年初": [
+  [
+   "年初的时候，我定了一个计划。",
+   "I made a plan at the start of the year."
+  ]
+ ],
+ "推广": [
+  [
+   "公司在推广一种新产品。",
+   "The company is promoting a new product."
+  ],
+  [
+   "这种方法值得推广。",
+   "This method deserves to be used more widely."
+  ],
+  [
+   "他负责推广工作。",
+   "He's in charge of promotion."
+  ]
+ ],
+ "全新": [
+  [
+   "这是一个全新的开始。",
+   "This is a completely new start."
+  ],
+  [
+   "这辆自行车是全新的，没人骑过。",
+   "This bicycle is brand new. No one has ridden it."
+  ]
+ ],
+ "实力": [
+  [
+   "这个球队很有实力。",
+   "This is a very strong team."
+  ],
+  [
+   "这个队很有实力。",
+   "This team is strong."
+  ]
+ ],
+ "近日": [
+  [
+   "近日天气变化很大。",
+   "The weather has been very changeable lately."
+  ],
+  [
+   "这家店近日就要开门了。",
+   "This shop will open in the next few days."
+  ],
+  [
+   "近日，他出版了一本新书。",
+   "He has recently published a new book."
+  ]
+ ],
+ "开幕": [
+  [
+   "运动会明天开幕。",
+   "The games open tomorrow."
+  ],
+  [
+   "展览已经开幕三天了。",
+   "The exhibition has been open for three days."
+  ],
+  [
+   "开幕那天来了很多人。",
+   "Lots of people came on the opening day."
+  ],
+  [
+   "运动会明天开幕。",
+   "The sports meet opens tomorrow."
+  ],
+  [
+   "奥运会开幕了！",
+   "The Olympics have opened!"
+  ],
+  [
+   "电影节今天晚上开幕。",
+   "The film festival opens tonight."
+  ],
+  [
+   "商店开幕那天来了很多人。",
+   "Lots of people came the day the shop opened."
+  ]
+ ],
+ "闭幕式": [
+  [
+   "闭幕式几点开始？",
+   "What time does the closing ceremony start?"
+  ],
+  [
+   "他们在闭幕式上唱了一首歌。",
+   "They sang a song at the closing ceremony."
+  ]
+ ],
+ "届": [
+  [
+   "这届比赛在广州举行。",
+   "This year's competition is in Guangzhou."
+  ],
+  [
+   "她是我们学校第一届学生。",
+   "She was in the first year group at our school."
+  ]
+ ],
+ "中外": [
+  [
+   "中外学生一起过春节。",
+   "Chinese and foreign students celebrate the Spring Festival together."
+  ],
+  [
+   "中外学生一起表演节目。",
+   "Chinese and foreign students performed together."
+  ]
+ ],
+ "今日": [
+  [
+   "今日的新闻你看了吗？",
+   "Have you seen today's news?"
+  ],
+  [
+   "今日有雨，请带伞。",
+   "Rain today. Please take an umbrella."
+  ],
+  [
+   "这是今日的新闻。",
+   "This is today's news."
+  ]
+ ],
+ "亿": [
+  [
+   "这个城市有一亿人吗？",
+   "Does this city have a hundred million people?"
+  ],
+  [
+   "这家公司去年赚了两亿。",
+   "This company made two hundred million last year."
+  ],
+  [
+   "全国有几亿人在看这场比赛。",
+   "Hundreds of millions of people across the country are watching this match."
+  ],
+  [
+   "中国有十四亿人。",
+   "China has 1.4 billion people."
+  ]
+ ],
+ "趋势": [
+  [
+   "网上购物是一种趋势。",
+   "Shopping online is a growing trend."
+  ],
+  [
+   "房价有上升的趋势。",
+   "House prices are tending to rise."
+  ],
+  [
+   "这是一种新的趋势。",
+   "This is a new trend."
+  ],
+  [
+   "价格有下降的趋势。",
+   "Prices are tending to fall."
+  ]
+ ],
+ "近年来": [
+  [
+   "近年来，学中文的人越来越多。",
+   "In recent years more and more people have been learning Chinese."
+  ],
+  [
+   "近年来，这里的变化很大。",
+   "This place has changed a lot in recent years."
+  ],
+  [
+   "近年来，冬天越来越暖和了。",
+   "In recent years, winters have been getting warmer."
+  ]
+ ],
+ "高级": [
+  [
+   "他在上高级中文课。",
+   "He's taking an advanced Chinese class."
+  ]
+ ],
+ "广": [
+  [
+   "他的兴趣很广。",
+   "He has a wide range of interests."
+  ],
+  [
+   "这本书的读者很广。",
+   "This book is widely read."
+  ],
+  [
+   "她认识的人很广。",
+   "She knows all sorts of people."
+  ]
+ ],
+ "加工": [
+  [
+   "这些水果要加工成果汁。",
+   "This fruit will be made into juice."
+  ],
+  [
+   "这是一家食品加工厂。",
+   "This is a food processing factory."
+  ],
+  [
+   "这家工厂加工水果。",
+   "This factory processes fruit."
+  ],
+  [
+   "这种肉已经加工过了。",
+   "This meat has already been processed."
+  ],
+  [
+   "茶叶要经过加工才能喝。",
+   "Tea leaves have to be processed before you can drink them."
+  ]
+ ],
+ "原有": [
+  [
+   "原有的计划要改了。",
+   "The original plan has to change."
+  ],
+  [
+   "他们在原有的房子旁边又盖了一座。",
+   "They built another house next to the original one."
+  ],
+  [
+   "原有的问题还没解决。",
+   "The old problems still haven't been solved."
+  ]
+ ],
+ "智能": [
+  [
+   "我家用的是智能门锁。",
+   "We have a smart lock on our door."
+  ],
+  [
+   "智能手表可以记录睡眠。",
+   "A smart watch can record your sleep."
+  ],
+  [
+   "人工智能发展得很快。",
+   "Artificial intelligence is developing fast."
+  ],
+  [
+   "这种智能灯可以用手机关。",
+   "You can turn this smart light off with your phone."
+  ],
+  [
+   "我买了一块智能手表。",
+   "I bought a smart watch."
+  ],
+  [
+   "现在的空调都很智能。",
+   "Air conditioners are all smart nowadays."
+  ]
+ ],
+ "科研": [
+  [
+   "他在大学做科研工作。",
+   "He does research at a university."
+  ]
+ ],
+ "研发": [
+  [
+   "这种新药研发了八年。",
+   "This new medicine took eight years to develop."
+  ]
+ ],
+ "研制": [
+  [
+   "他们研制出了一种新材料。",
+   "They have developed a new material."
+  ],
+  [
+   "他们正在研制一种新药。",
+   "They're developing a new medicine."
+  ]
+ ],
+ "高科技": [
+  [
+   "这是一家高科技公司。",
+   "This is a high-tech company."
+  ],
+  [
+   "高科技改变了我们的生活。",
+   "High technology has changed our lives."
+  ],
+  [
+   "手术用上了高科技设备。",
+   "High-tech equipment was used in the operation."
+  ],
+  [
+   "高科技产品一般都比较贵。",
+   "High-tech products are usually rather expensive."
+  ]
+ ],
+ "机构": [
+  [
+   "她在一家教育机构工作。",
+   "She works for an educational organisation."
+  ],
+  [
+   "这个机构帮助老人。",
+   "This organisation helps the elderly."
+  ]
+ ],
+ "创新": [
+  [
+   "做设计需要创新。",
+   "Design needs new ideas."
+  ],
+  [
+   "这家公司鼓励员工创新。",
+   "This company encourages its staff to innovate."
+  ],
+  [
+   "他的想法很有创新。",
+   "His ideas are very original."
+  ],
+  [
+   "这个想法很有创新。",
+   "This idea is very innovative."
+  ]
+ ],
+ "发达": [
+  [
+   "这里的交通很发达。",
+   "The transport here is highly developed."
+  ],
+  [
+   "这座城市的交通很发达。",
+   "This city has a highly developed transport system."
+  ]
+ ],
+ "开通": [
+  [
+   "去云南的新铁路开通了。",
+   "The new railway to Yunnan has opened."
+  ],
+  [
+   "这条地铁下个月开通。",
+   "This underground line opens next month."
+  ]
+ ],
+ "大力": [
+  [
+   "学校大力支持我们的活动。",
+   "The school strongly supports our activities."
+  ],
+  [
+   "政府大力发展公共交通。",
+   "The government is putting great effort into public transport."
+  ],
+  [
+   "这件事需要大家大力帮助。",
+   "We need everyone's full support with this."
+  ]
+ ],
+ "初期": [
+  [
+   "学习初期要多练发音。",
+   "Practise your pronunciation a lot in the early stages."
+  ],
+  [
+   "公司成立初期只有三个人。",
+   "In its early days, the company had only three people."
+  ]
+ ],
+ "组合": [
+  [
+   "这两种颜色的组合很好看。",
+   "These two colours look good together."
+  ],
+  [
+   "他们是一个很有名的音乐组合。",
+   "They're a famous music group."
+  ],
+  [
+   "这两种颜色组合起来很好看。",
+   "These two colours look good together."
+  ],
+  [
+   "这是一个新的组合。",
+   "This is a new combination."
+  ]
+ ],
+ "构成": [
+  [
+   "这本书由五个部分构成。",
+   "This book is made up of five parts."
+  ],
+  [
+   "水是由什么构成的？",
+   "What is water made of?"
+  ],
+  [
+   "水果和酸奶构成了我的早饭。",
+   "Fruit and yoghurt make up my breakfast."
+  ]
+ ],
+ "设立": [
+  [
+   "公司在上海设立了办公室。",
+   "The company set up an office in Shanghai."
+  ],
+  [
+   "学校设立了一个新专业。",
+   "The university has set up a new course."
+  ],
+  [
+   "公司在北京设立了办公室。",
+   "The company set up an office in Beijing."
+  ]
+ ],
+ "建立": [
+  [
+   "他们建立了很好的关系。",
+   "They've built a good relationship."
+  ],
+  [
+   "他们建立了很好的关系。",
+   "They built up a good relationship."
+  ],
+  [
+   "这所学校是一九五〇年建立的。",
+   "This school was established in 1950."
+  ],
+  [
+   "他想建立自己的公司。",
+   "He wants to set up his own company."
+  ]
+ ],
+ "创造": [
+  [
+   "他创造了新的世界纪录。",
+   "He set a new world record."
+  ],
+  [
+   "我们要自己创造机会。",
+   "We have to create our own chances."
+  ],
+  [
+   "他创造了一个新的方法。",
+   "He created a new method."
+  ]
+ ],
+ "结合": [
+  [
+   "学习要和休息结合起来。",
+   "You should combine study with rest."
+  ],
+  [
+   "这座楼结合了中西方的特点。",
+   "This building combines Chinese and Western features."
+  ],
+  [
+   "工作要和休息结合起来。",
+   "Work should be combined with rest."
+  ]
+ ],
+ "中期": [
+  [
+   "这是二十世纪中期的照片。",
+   "This is a photo from the mid-twentieth century."
+  ],
+  [
+   "中期考试在下个月。",
+   "The mid-term exam is next month."
+  ],
+  [
+   "现在是项目的中期。",
+   "The project is at its midpoint now."
+  ]
+ ],
+ "开展": [
+  [
+   "学校开展了很多课外活动。",
+   "The school runs lots of after-school activities."
+  ],
+  [
+   "这项工作开展得很顺利。",
+   "This work is going very smoothly."
+  ],
+  [
+   "我们正在开展一项调查。",
+   "We are carrying out a survey."
+  ]
+ ],
+ "广泛": [
+  [
+   "这个话题引起了广泛的讨论。",
+   "This topic has been widely discussed."
+  ]
+ ],
+ "止": [
+  [
+   "血止住了，别担心。",
+   "The bleeding has stopped, don't worry."
+  ],
+  [
+   "他止不住眼泪。",
+   "He couldn't hold back his tears."
+  ]
+ ],
+ "至今": [
+  [
+   "那件事我至今还记得。",
+   "I still remember it to this day."
+  ],
+  [
+   "我至今没见过大海。",
+   "To this day I've never seen the sea."
+  ],
+  [
+   "他至今还住在那里。",
+   "He still lives there to this day."
+  ]
+ ],
+ "读音": [
+  [
+   "这个字有两个读音。",
+   "This character has two readings."
+  ],
+  [
+   "他的读音很标准。",
+   "His pronunciation is very accurate."
+  ],
+  [
+   "请查一下这个字的读音。",
+   "Please look up how this character is pronounced."
+  ]
+ ],
+ "用法": [
+  [
+   "这两个词的用法不一样。",
+   "These two words are used differently."
+  ],
+  [
+   "老师给我们讲了“了”的用法。",
+   "The teacher explained how to use 了."
+  ],
+  [
+   "老师，这个词的用法是什么？",
+   "Teacher, how is this word used?"
+  ],
+  [
+   "你知道这种药的用法吗？",
+   "Do you know how to take this medicine?"
+  ]
+ ],
+ "语气": [
+  [
+   "他说话的语气很客气。",
+   "His tone was very polite."
+  ],
+  [
+   "请注意你的语气。",
+   "Please watch your tone."
+  ]
+ ],
+ "常识": [
+  [
+   "这是生活常识。",
+   "This is common knowledge."
+  ]
+ ],
+ "教材": [
+  [
+   "这本教材适合自学。",
+   "This textbook is good for studying on your own."
+  ],
+  [
+   "我们下学期换新教材。",
+   "We're changing textbooks next term."
+  ],
+  [
+   "这本教材很容易懂。",
+   "This textbook is easy to understand."
+  ]
+ ],
+ "参考": [
+  [
+   "这些资料你可以参考一下。",
+   "You can use these materials for reference."
+  ],
+  [
+   "我的意见只是给你做个参考。",
+   "My opinion is just something for you to consider."
+  ],
+  [
+   "他参考了很多书才写完论文。",
+   "He consulted many books to finish his paper."
+  ]
+ ],
+ "语文": [
+  [
+   "他的语文成绩特别好。",
+   "He does especially well in Chinese."
+  ],
+  [
+   "她是小学语文老师。",
+   "She teaches Chinese at a primary school."
+  ]
+ ],
+ "学分": [
+  [
+   "这门课有三个学分。",
+   "This course is worth three credits."
+  ],
+  [
+   "你还差几个学分？",
+   "How many credits are you short of?"
+  ]
+ ],
+ "学年": [
+  [
+   "新学年从九月开始。",
+   "The new school year begins in September."
+  ],
+  [
+   "新的学年九月开始。",
+   "The new school year starts in September."
+  ]
+ ],
+ "录取": [
+  [
+   "他被北京大学录取了。",
+   "He's been accepted by Peking University."
+  ],
+  [
+   "她被北京大学录取了。",
+   "She was admitted to Peking University."
+  ]
+ ],
+ "测": [
+  [
+   "护士给我测了体温。",
+   "The nurse took my temperature."
+  ],
+  [
+   "来，测一测你的听力。",
+   "Come on, let's test your listening."
+  ],
+  [
+   "医生要给你测一下血压。",
+   "The doctor needs to take your blood pressure."
+  ],
+  [
+   "我想测一下自己的汉语水平。",
+   "I want to test my Chinese level."
+  ]
+ ],
+ "分布": [
+  [
+   "这种植物分布在南方。",
+   "This plant is found in the south."
+  ],
+  [
+   "这种树主要分布在南方。",
+   "This tree is mainly found in the south."
+  ]
+ ],
+ "标题": [
+  [
+   "这篇文章的标题很长。",
+   "The title of this article is very long."
+  ],
+  [
+   "这篇文章的标题很长。",
+   "This article has a long title."
+  ],
+  [
+   "我一看标题就想读这本书。",
+   "As soon as I saw the title I wanted to read the book."
+  ]
+ ],
+ "背景": [
+  [
+   "照片的背景是大海。",
+   "The sea is in the background of the photo."
+  ],
+  [
+   "照片的背景是一座山。",
+   "There's a mountain in the background of the photo."
+  ]
+ ],
+ "录音": [
+  [
+   "我可以录音吗？",
+   "May I record this?"
+  ],
+  [
+   "他把录音听了三遍。",
+   "He listened to the recording three times."
+  ]
+ ],
+ "复制": [
+  [
+   "请把这个文件复制一份。",
+   "Please make a copy of this file."
+  ],
+  [
+   "别复制别人的作业。",
+   "Don't copy other people's homework."
+  ]
+ ],
+ "试卷": [
+  [
+   "老师正在发试卷。",
+   "The teacher is handing out the exam papers."
+  ]
+ ],
+ "强度": [
+  [
+   "这种训练的强度很大。",
+   "This training is very intense."
+  ],
+  [
+   "今天运动的强度太大了。",
+   "Today's exercise was too intense."
+  ]
+ ],
+ "性质": [
+  [
+   "这两个问题的性质不同。",
+   "These two problems are different in nature."
+  ],
+  [
+   "你知道这份工作的性质吗？",
+   "Do you know what kind of job this is?"
+  ],
+  [
+   "这是一次学习性质的旅行。",
+   "This was a study trip."
+  ],
+  [
+   "这两件事的性质不一样。",
+   "These two matters are different in nature."
+  ]
+ ],
+ "疑问": [
+  [
+   "如果有疑问，请举手。",
+   "If you have any questions, please put your hand up."
+  ],
+  [
+   "他能来，这没有疑问。",
+   "He'll come, there's no doubt about it."
+  ],
+  [
+   "你还有什么疑问吗？",
+   "Do you have any other questions?"
+  ],
+  [
+   "他对这个结果有疑问。",
+   "He has doubts about this result."
+  ]
+ ],
+ "深入": [
+  [
+   "他对这个问题做了深入的研究。",
+   "He has studied this question in depth."
+  ]
+ ],
+ "轻重": [
+  [
+   "他说话不知道轻重。",
+   "He doesn't think about how his words will land."
+  ]
+ ],
+ "分离": [
+  [
+   "他和家人分离了十年。",
+   "He was apart from his family for ten years."
+  ],
+  [
+   "把鸡蛋的蛋黄和蛋白分离开。",
+   "Separate the egg yolks from the whites."
+  ],
+  [
+   "母子分离，心里都不好受。",
+   "It was hard on both mother and son to be parted."
+  ],
+  [
+   "他和妻子分离了很久。",
+   "He and his wife were apart for a long time."
+  ]
+ ],
+ "硬件": [
+  [
+   "这台电脑的硬件有点儿旧了。",
+   "This computer's hardware is a bit old."
+  ],
+  [
+   "这台电脑的硬件很好。",
+   "This computer's hardware is good."
+  ]
+ ],
+ "音量": [
+  [
+   "请把音量调小一点儿。",
+   "Please turn the volume down a bit."
+  ],
+  [
+   "请把音量关小一点儿。",
+   "Please turn the volume down a little."
+  ],
+  [
+   "电视的音量太大了。",
+   "The TV is too loud."
+  ]
+ ],
+ "早期": [
+  [
+   "这是他早期的作品。",
+   "This is one of his early works."
+  ],
+  [
+   "这种病早期很难发现。",
+   "This illness is hard to spot in the early stages."
+  ],
+  [
+   "这是他早期的照片。",
+   "This is an early photo of his."
+  ]
+ ],
+ "用户": [
+  [
+   "这个软件有很多用户。",
+   "This app has a lot of users."
+  ],
+  [
+   "这个手机有很多用户。",
+   "This phone has many users."
+  ]
+ ],
+ "二维码": [
+  [
+   "请扫一下这个二维码。",
+   "Please scan this QR code."
+  ],
+  [
+   "扫一下二维码就可以付钱。",
+   "Just scan the QR code to pay."
+  ]
+ ],
+ "升级": [
+  [
+   "手机系统该升级了。",
+   "It's time to update the phone's system."
+  ],
+  [
+   "我的手机需要升级了。",
+   "My phone needs an upgrade."
+  ]
+ ],
+ "首次": [
+  [
+   "这是他首次来中国。",
+   "This is his first time in China."
+  ],
+  [
+   "她首次参加比赛就得了奖。",
+   "She won a prize the first time she competed."
+  ],
+  [
+   "这是他首次参加比赛。",
+   "This is his first time in a competition."
+  ]
+ ],
+ "互动": [
+  [
+   "老师和学生的互动很多。",
+   "The teacher and students interact a lot."
+  ],
+  [
+   "演员走下来和观众互动。",
+   "The actors came down to interact with the audience."
+  ],
+  [
+   "孩子喜欢有互动的游戏。",
+   "Children like interactive games."
+  ],
+  [
+   "老师喜欢和学生互动。",
+   "The teacher likes to interact with the students."
+  ]
+ ],
+ "在线": [
+  [
+   "这门课可以在线学习。",
+   "You can study this course online."
+  ],
+  [
+   "她现在不在线。",
+   "She's not online right now."
+  ]
+ ],
+ "连接": [
+  [
+   "手机连接不上网络。",
+   "My phone won't connect to the internet."
+  ],
+  [
+   "这座桥连接两个城市。",
+   "This bridge connects two cities."
+  ]
+ ],
+ "电商": [
+  [
+   "他在一家电商公司工作。",
+   "He works for an online retailer."
+  ],
+  [
+   "电商让买东西更方便了。",
+   "Online shopping sites have made buying things easier."
+  ],
+  [
+   "双十一是电商最忙的时候。",
+   "The November sales are the busiest time for online shops."
+  ]
+ ],
+ "接收": [
+  [
+   "我的手机接收不到信号。",
+   "My phone isn't getting a signal."
+  ],
+  [
+   "文件已经接收完了。",
+   "The file has finished downloading."
+  ],
+  [
+   "我没有接收到你的邮件。",
+   "I haven't received your email."
+  ]
+ ],
+ "电子版": [
+  [
+   "请把电子版发给我。",
+   "Please send me the electronic version."
+  ],
+  [
+   "这本书有电子版吗？",
+   "Is there an e-book of this?"
+  ]
+ ],
+ "搜": [
+  [
+   "你在网上搜一下吧。",
+   "Look it up online."
+  ],
+  [
+   "我搜了半天也没找到。",
+   "I searched for ages but couldn't find it."
+  ],
+  [
+   "搜一搜附近有什么好吃的。",
+   "Search for something good to eat nearby."
+  ]
+ ],
+ "搜索": [
+  [
+   "我在搜索便宜的机票。",
+   "I'm searching for cheap flights."
+  ],
+  [
+   "你可以在网上搜索一下。",
+   "You can search for it online."
+  ],
+  [
+   "他在搜索便宜的机票。",
+   "He's searching for cheap flights."
+  ]
+ ],
+ "共享": [
+  [
+   "我们可以共享这些资料。",
+   "We can share these materials."
+  ],
+  [
+   "我们共享一个办公室。",
+   "We share an office."
+  ]
+ ],
+ "时常": [
+  [
+   "他时常想起小时候的事。",
+   "He often thinks of his childhood."
+  ]
+ ],
+ "媒体": [
+  [
+   "他在媒体工作。",
+   "He works in the media."
+  ],
+  [
+   "很多媒体都来了。",
+   "Lots of media came."
+  ],
+  [
+   "他不喜欢跟媒体说话。",
+   "He doesn't like talking to the media."
+  ]
+ ],
+ "试验": [
+  [
+   "这种新药还在试验。",
+   "This new medicine is still being tested."
+  ],
+  [
+   "他们试验了一百多次才成功。",
+   "They succeeded only after more than a hundred tries."
+  ]
+ ],
+ "长远": [
+  [
+   "做决定要看长远一些。",
+   "Take the long view when you make decisions."
+  ]
+ ],
+ "短期": [
+  [
+   "他在上短期中文班。",
+   "He's taking a short Chinese course."
+  ]
+ ],
+ "自身": [
+  [
+   "每个人都要注意自身安全。",
+   "Everyone should look after their own safety."
+  ],
+  [
+   "这是他自身的问题。",
+   "That's his own problem."
+  ],
+  [
+   "这是他自身的问题。",
+   "This is his own problem."
+  ],
+  [
+   "每个人都要了解自身的优点和缺点。",
+   "Everyone should know their own strengths and weaknesses."
+  ]
+ ],
+ "名称": [
+  [
+   "请写下公司的名称。",
+   "Please write down the company's name."
+  ],
+  [
+   "这种花的名称很好听。",
+   "This flower has a lovely name."
+  ]
+ ],
+ "嘉宾": [
+  [
+   "今天的嘉宾是一位作家。",
+   "Today's guest is a writer."
+  ],
+  [
+   "嘉宾请坐第一排。",
+   "Guests, please sit in the front row."
+  ]
+ ],
+ "众多": [
+  [
+   "这个城市有众多博物馆。",
+   "This city has a great many museums."
+  ],
+  [
+   "众多歌迷在外面等她。",
+   "A crowd of fans is waiting outside for her."
+  ],
+  [
+   "在众多作品里，我最喜欢这幅画。",
+   "Of all these works, I like this painting best."
+  ],
+  [
+   "这里的饭店众多。",
+   "There are many restaurants here."
+  ]
+ ],
+ "娱乐": [
+  [
+   "他最喜欢看娱乐新闻。",
+   "He loves reading entertainment news."
+  ],
+  [
+   "看电影是我最喜欢的娱乐。",
+   "Going to the cinema is my favourite entertainment."
+  ]
+ ],
+ "歌词": [
+  [
+   "这首歌的歌词写得真好。",
+   "The words of this song are really well written."
+  ],
+  [
+   "我忘了歌词。",
+   "I've forgotten the words."
+  ]
+ ],
+ "动人": [
+  [
+   "她的歌声很动人。",
+   "Her singing is very moving."
+  ],
+  [
+   "这是一个动人的爱情故事。",
+   "This is a touching love story."
+  ],
+  [
+   "她笑起来特别动人。",
+   "She's lovely when she smiles."
+  ]
+ ],
+ "优美": [
+  [
+   "这里的风景很优美。",
+   "The scenery here is beautiful."
+  ],
+  [
+   "她跳舞的动作很优美。",
+   "She dances gracefully."
+  ],
+  [
+   "这首歌很优美。",
+   "This song is beautiful."
+  ]
+ ],
+ "样式": [
+  [
+   "这件衣服的样式很新。",
+   "The style of this dress is very new."
+  ],
+  [
+   "这种包有五种样式。",
+   "This bag comes in five styles."
+  ],
+  [
+   "这条裙子的样式很流行。",
+   "This skirt's style is popular."
+  ]
+ ],
+ "彩色": [
+  [
+   "彩色照片比黑白的贵。",
+   "Colour photos cost more than black-and-white ones."
+  ],
+  [
+   "孩子们喜欢彩色的铅笔。",
+   "Children like coloured pencils."
+  ]
+ ],
+ "式": [
+  [
+   "他们办了一场中式婚礼。",
+   "They had a Chinese-style wedding."
+  ],
+  [
+   "这种老式电话现在很少见了。",
+   "You rarely see old-style phones like this now."
+  ]
+ ],
+ "大胆": [
+  [
+   "他的想法很大胆。",
+   "His idea is a bold one."
+  ],
+  [
+   "别怕说错，大胆地说吧。",
+   "Don't worry about mistakes, just speak up."
+  ]
+ ],
+ "美术": [
+  [
+   "他从小学习美术。",
+   "He has studied art since he was little."
+  ],
+  [
+   "今天下午有美术课。",
+   "We have an art class this afternoon."
+  ],
+  [
+   "这个周末我们去美术馆吧。",
+   "Let's go to the art gallery this weekend."
+  ]
+ ],
+ "展出": [
+  [
+   "他的画正在上海展出。",
+   "His paintings are on show in Shanghai."
+  ],
+  [
+   "这次一共展出了八十件作品。",
+   "Eighty works are on display in all."
+  ],
+  [
+   "这辆老汽车是第一次展出。",
+   "This old car is being exhibited for the first time."
+  ]
+ ],
+ "色彩": [
+  [
+   "这幅画色彩很丰富。",
+   "This painting is full of colour."
+  ],
+  [
+   "这张画的色彩很丰富。",
+   "This picture is full of colour."
+  ],
+  [
+   "我喜欢秋天的色彩。",
+   "I love the colours of autumn."
+  ]
+ ],
+ "光临": [
+  [
+   "欢迎光临！",
+   "Welcome!"
+  ]
+ ],
+ "合影": [
+  [
+   "我们一起合影吧。",
+   "Let's have a photo taken together."
+  ]
+ ],
+ "成就": [
+  [
+   "他在科学上取得了很大的成就。",
+   "He has achieved a great deal in science."
+  ],
+  [
+   "孩子们的进步让老师很有成就感。",
+   "The children's progress gives the teacher a real sense of achievement."
+  ]
+ ],
+ "传播": [
+  [
+   "消息很快就传播开了。",
+   "The news spread quickly."
+  ],
+  [
+   "这种病会通过空气传播。",
+   "This illness spreads through the air."
+  ],
+  [
+   "这个消息传播得很快。",
+   "This news spread quickly."
+  ]
+ ],
+ "影视": [
+  [
+   "他是一位影视演员。",
+   "He's a film and television actor."
+  ],
+  [
+   "这家影视公司很有名。",
+   "This film and TV company is well known."
+  ],
+  [
+   "她在一家影视公司工作。",
+   "She works for a film and TV company."
+  ]
+ ],
+ "明星": [
+  [
+   "她想当电影明星。",
+   "She wants to be a film star."
+  ],
+  [
+   "机场里有很多人在等那位明星。",
+   "There were lots of people at the airport waiting for the star."
+  ]
+ ],
+ "收看": [
+  [
+   "欢迎收看今天的节目。",
+   "Welcome to today's programme."
+  ],
+  [
+   "全家人一起收看春节晚会。",
+   "The whole family watches the Spring Festival gala together."
+  ],
+  [
+   "这个节目在手机上也能收看。",
+   "You can also watch this programme on your phone."
+  ],
+  [
+   "昨晚很多人收看了这场比赛。",
+   "Lots of people watched this match last night."
+  ]
+ ],
+ "武术": [
+  [
+   "他从六岁开始学武术。",
+   "He began learning martial arts at six."
+  ],
+  [
+   "很多外国人喜欢中国武术。",
+   "Many foreigners like Chinese martial arts."
+  ]
+ ],
+ "姿势": [
+  [
+   "你跑步的姿势不对。",
+   "You're not running with the right posture."
+  ],
+  [
+   "坐的姿势不好会腰疼。",
+   "Sitting badly will give you a sore back."
+  ]
+ ],
+ "伸": [
+  [
+   "他伸手拿了一本书。",
+   "He reached out and took a book."
+  ],
+  [
+   "请把手伸出来。",
+   "Please hold out your hand."
+  ],
+  [
+   "小狗伸着头往外看。",
+   "The puppy stuck its head out to look."
+  ]
+ ],
+ "裁判": [
+  [
+   "裁判说这个球不算。",
+   "The referee said the goal didn't count."
+  ],
+  [
+   "他当了二十年足球裁判。",
+   "He was a football referee for twenty years."
+  ],
+  [
+   "大家都不同意裁判的决定。",
+   "Nobody agreed with the referee's decision."
+  ],
+  [
+   "裁判说球出去了。",
+   "The referee said the ball was out."
+  ]
+ ],
+ "激烈": [
+  [
+   "比赛进行得很激烈。",
+   "It was a hard-fought match."
+  ],
+  [
+   "他们激烈地讨论了一个小时。",
+   "They argued heatedly for an hour."
+  ]
+ ],
+ "决赛": [
+  [
+   "他们终于进入了决赛。",
+   "They finally made it to the final."
+  ],
+  [
+   "决赛在星期六下午。",
+   "The final is on Saturday afternoon."
+  ]
+ ],
+ "跳高": [
+  [
+   "他跳高得了第一名。",
+   "He came first in the high jump."
+  ],
+  [
+   "我们学校有人跳高能跳两米。",
+   "Someone at our school can clear two metres in the high jump."
+  ]
+ ],
+ "跳远": [
+  [
+   "她在练习跳远。",
+   "She's practising the long jump."
+  ],
+  [
+   "跳远比赛上午十点开始。",
+   "The long jump starts at ten in the morning."
+  ]
+ ],
+ "赛场": [
+  [
+   "赛场里坐满了观众。",
+   "The arena was full of spectators."
+  ],
+  [
+   "他在赛场上从来不紧张。",
+   "He's never nervous when he's competing."
+  ],
+  [
+   "离开赛场，他们是好朋友。",
+   "Off the field, they're good friends."
+  ]
+ ],
+ "掌声": [
+  [
+   "他的话引起了一阵掌声。",
+   "His words drew a round of applause."
+  ],
+  [
+   "请大家给她一些掌声！",
+   "Please give her a round of applause!"
+  ],
+  [
+   "表演结束后，掌声很大。",
+   "There was loud applause after the performance."
+  ]
+ ],
+ "展现": [
+  [
+   "这部电影展现了老北京的生活。",
+   "This film shows life in old Beijing."
+  ],
+  [
+   "比赛让他展现了自己的能力。",
+   "The match let him show what he could do."
+  ],
+  [
+   "她在舞台上展现出最好的一面。",
+   "She shows her best side on stage."
+  ],
+  [
+   "这部电影展现了农村的生活。",
+   "This film shows life in the countryside."
+  ]
+ ],
+ "陆地": [
+  [
+   "船离陆地还很远。",
+   "The ship is still far from land."
+  ],
+  [
+   "从船上可以看见陆地。",
+   "You can see land from the ship."
+  ]
+ ],
+ "面积": [
+  [
+   "这套房子的面积有多大？",
+   "How big is this flat?"
+  ],
+  [
+   "这个公园的面积很大。",
+   "This park covers a large area."
+  ],
+  [
+   "你家的面积有多大？",
+   "How big is your home?"
+  ]
+ ],
+ "宽度": [
+  [
+   "桌子的宽度是八十厘米。",
+   "The table is eighty centimetres wide."
+  ],
+  [
+   "先量一下门的宽度。",
+   "First measure the width of the door."
+  ],
+  [
+   "这条路的宽度不够，车过不去。",
+   "The road isn't wide enough for the car to get through."
+  ],
+  [
+   "这张桌子的宽度是一米。",
+   "This table is one metre wide."
+  ]
+ ],
+ "高度": [
+  [
+   "这座山的高度超过三千米。",
+   "This mountain is over three thousand metres high."
+  ],
+  [
+   "椅子的高度可以调。",
+   "You can adjust the height of the chair."
+  ]
+ ],
+ "深度": [
+  [
+   "这条河的深度是五米。",
+   "This river is five metres deep."
+  ],
+  [
+   "这篇文章很有深度。",
+   "This article has real depth."
+  ],
+  [
+   "这条河的深度是多少？",
+   "How deep is this river?"
+  ],
+  [
+   "他的文章很有深度。",
+   "His writing has real depth."
+  ]
+ ],
+ "种类": [
+  [
+   "这里花的种类很多。",
+   "There are many kinds of flowers here."
+  ],
+  [
+   "你能说出这些鸟的种类吗？",
+   "Can you name these types of birds?"
+  ]
+ ],
+ "树木": [
+  [
+   "公园里的树木很高大。",
+   "The trees in the park are tall."
+  ],
+  [
+   "公园里有很多树木。",
+   "There are many trees in the park."
+  ]
+ ],
+ "爱护": [
+  [
+   "请爱护公园里的花草。",
+   "Please take care of the plants in the park."
+  ]
+ ],
+ "种子": [
+  [
+   "把种子放进土里，再浇点儿水。",
+   "Put the seeds in the soil, then water them."
+  ],
+  [
+   "春天，他把种子放进土里。",
+   "In spring he put the seeds in the soil."
+  ]
+ ],
+ "产量": [
+  [
+   "今年苹果的产量很高。",
+   "The apple harvest is big this year."
+  ]
+ ],
+ "吸收": [
+  [
+   "植物可以吸收阳光。",
+   "Plants absorb sunlight."
+  ],
+  [
+   "这种药吃饭以后吸收得更好。",
+   "This medicine is absorbed better after a meal."
+  ],
+  [
+   "植物通过叶子吸收阳光。",
+   "Plants absorb sunlight through their leaves."
+  ],
+  [
+   "孩子吸收新知识很快。",
+   "Children take in new knowledge quickly."
+  ]
+ ],
+ "人力": [
+  [
+   "这个工作需要很多人力。",
+   "This job needs a lot of people."
+  ],
+  [
+   "这个工作需要很多人力。",
+   "This job needs a lot of manpower."
+  ],
+  [
+   "机器可以减少人力。",
+   "Machines can reduce the labour needed."
+  ]
+ ],
+ "降水": [
+  [
+   "这个地方一年的降水很少。",
+   "This place gets very little rain all year."
+  ],
+  [
+   "明天有降水，记得带伞。",
+   "There'll be rain tomorrow. Remember your umbrella."
+  ]
+ ],
+ "升温": [
+  [
+   "明天开始升温，不用穿大衣了。",
+   "It warms up from tomorrow, so no more need for a coat."
+  ]
+ ],
+ "地下": [
+  [
+   "停车场在地下二层。",
+   "The car park is on basement level two."
+  ],
+  [
+   "停车场在地下二层。",
+   "The car park is on the second basement floor."
+  ],
+  [
+   "这座城市的地下有一条河。",
+   "There's a river under this city."
+  ]
+ ],
+ "防止": [
+  [
+   "戴帽子可以防止晒伤。",
+   "Wearing a hat helps prevent sunburn."
+  ],
+  [
+   "小心点儿，防止感冒。",
+   "Be careful so you don't catch a cold."
+  ]
+ ],
+ "迅速": [
+  [
+   "他迅速穿好衣服，跑了出去。",
+   "He quickly got dressed and ran out."
+  ],
+  [
+   "警察迅速赶到了现场。",
+   "The police got to the scene quickly."
+  ],
+  [
+   "这个城市发展得很迅速。",
+   "This city is developing rapidly."
+  ]
+ ],
+ "响声": [
+  [
+   "外面传来一阵响声。",
+   "There was a noise from outside."
+  ],
+  [
+   "门关上的响声把我吵醒了。",
+   "The sound of the door closing woke me up."
+  ],
+  [
+   "洗衣机发出奇怪的响声。",
+   "The washing machine is making a strange noise."
+  ],
+  [
+   "外面突然有很大的响声。",
+   "There was a sudden loud noise outside."
+  ],
+  [
+   "你听见什么响声了吗？",
+   "Did you hear a noise?"
+  ],
+  [
+   "门开的时候有响声。",
+   "The door makes a noise when it opens."
+  ]
+ ],
+ "空中": [
+  [
+   "鸟在空中飞来飞去。",
+   "Birds are flying about in the sky."
+  ],
+  [
+   "他把帽子扔到了空中。",
+   "He threw his hat into the air."
+  ],
+  [
+   "空中有几朵白云。",
+   "There are a few white clouds in the sky."
+  ],
+  [
+   "小鸟在空中飞。",
+   "Little birds are flying in the air."
+  ]
+ ],
+ "缓慢": [
+  [
+   "老人缓慢地走上楼。",
+   "The old man walked slowly up the stairs."
+  ],
+  [
+   "这里的生活节奏很缓慢。",
+   "The pace of life is slow here."
+  ],
+  [
+   "老人缓慢地走着。",
+   "The old man walked slowly."
+  ],
+  [
+   "车的速度很缓慢。",
+   "The car is moving very slowly."
+  ]
+ ],
+ "池": [
+  [
+   "池里有很多鱼。",
+   "There are lots of fish in the pond."
+  ],
+  [
+   "孩子们在池边玩儿。",
+   "The children are playing by the pool."
+  ]
+ ],
+ "渐渐": [
+  [
+   "天渐渐黑了。",
+   "It gradually got dark."
+  ],
+  [
+   "天气渐渐冷了。",
+   "The weather is gradually getting colder."
+  ],
+  [
+   "我渐渐习惯了这里的生活。",
+   "I gradually got used to life here."
+  ],
+  [
+   "外面渐渐安静了。",
+   "It gradually went quiet outside."
+  ]
+ ],
+ "含": [
+  [
+   "这种饮料不含糖。",
+   "This drink contains no sugar."
+  ]
+ ],
+ "含量": [
+  [
+   "这种水果的水分含量很高。",
+   "This fruit has a high water content."
+  ],
+  [
+   "这种饮料糖的含量很高。",
+   "This drink has a high sugar content."
+  ]
+ ],
+ "燃烧": [
+  [
+   "干木头很容易燃烧。",
+   "Dry wood burns easily."
+  ],
+  [
+   "蜡烛还在桌子上燃烧着。",
+   "The candle is still burning on the table."
+  ],
+  [
+   "火还在燃烧。",
+   "The fire is still burning."
+  ]
+ ],
+ "危害": [
+  [
+   "抽烟危害健康。",
+   "Smoking damages your health."
+  ],
+  [
+   "这种虫子对树木有危害。",
+   "These insects are harmful to trees."
+  ],
+  [
+   "抽烟危害健康。",
+   "Smoking harms your health."
+  ]
+ ],
+ "有害": [
+  [
+   "晒太阳太久对皮肤有害。",
+   "Too much sun is bad for your skin."
+  ],
+  [
+   "这种药对孩子有害。",
+   "This medicine is harmful to children."
+  ],
+  [
+   "吃太多糖是有害的。",
+   "Eating too much sugar is harmful."
+  ]
+ ],
+ "变动": [
+  [
+   "时间有变动，我会通知你。",
+   "I'll let you know if the time changes."
+  ],
+  [
+   "价格随时可能变动。",
+   "Prices may change at any time."
+  ],
+  [
+   "会议时间有变动。",
+   "The meeting time has changed."
+  ]
+ ],
+ "预测": [
+  [
+   "谁也不能预测未来。",
+   "No one can predict the future."
+  ]
+ ],
+ "光明": [
+  [
+   "他相信自己有光明的未来。",
+   "He believes he has a bright future."
+  ],
+  [
+   "灯一亮，房间里一片光明。",
+   "The lamp came on and the room was filled with light."
+  ],
+  [
+   "前面是一片光明。",
+   "There is light ahead."
+  ]
+ ],
+ "逐步": [
+  [
+   "他的身体在逐步恢复。",
+   "He's recovering step by step."
+  ],
+  [
+   "这个问题会逐步解决。",
+   "This problem will be solved step by step."
+  ]
+ ],
+ "外观": [
+  [
+   "这辆车的外观很漂亮。",
+   "This car looks beautiful from the outside."
+  ],
+  [
+   "我不在乎外观，好用就行。",
+   "I don't care what it looks like as long as it works."
+  ],
+  [
+   "这座楼的外观像一条船。",
+   "From the outside, this building looks like a ship."
+  ]
+ ],
+ "外形": [
+  [
+   "这个杯子的外形很特别。",
+   "This cup has an unusual shape."
+  ]
+ ],
+ "厚度": [
+  [
+   "这本书的厚度有五厘米。",
+   "This book is five centimetres thick."
+  ]
+ ],
+ "生动": [
+  [
+   "老师讲得很生动。",
+   "The teacher made it come alive."
+  ],
+  [
+   "这本书把动物写得很生动。",
+   "This book brings the animals to life."
+  ]
+ ],
+ "派出所": [
+  [
+   "我的钱包丢了，派出所在哪儿？",
+   "I've lost my wallet. Where's the police station?"
+  ],
+  [
+   "他把手机交到了派出所。",
+   "He handed the phone in at the police station."
+  ],
+  [
+   "派出所就在前面。",
+   "The police station is just ahead."
+  ]
+ ],
+ "平安": [
+  [
+   "平安到家了，给我发个短信。",
+   "Text me when you've got home safely."
+  ],
+  [
+   "祝你们全家平安！",
+   "I wish your whole family peace and safety!"
+  ],
+  [
+   "祝你一路平安！",
+   "Have a safe journey!"
+  ]
+ ],
+ "宣传": [
+  [
+   "他们在宣传一部新电影。",
+   "They're promoting a new film."
+  ]
+ ],
+ "提倡": [
+  [
+   "我们提倡少用塑料袋。",
+   "We encourage people to use fewer plastic bags."
+  ],
+  [
+   "学校提倡走路上学。",
+   "The school encourages walking to school."
+  ]
+ ],
+ "集体": [
+  [
+   "这是集体的决定。",
+   "This was a group decision."
+  ]
+ ],
+ "违反": [
+  [
+   "他违反了学校的规定。",
+   "He broke the school rules."
+  ],
+  [
+   "违反交通规则很危险。",
+   "Breaking traffic rules is dangerous."
+  ],
+  [
+   "开车打电话违反规定。",
+   "Phoning while driving is against the rules."
+  ]
+ ],
+ "罚款": [
+  [
+   "在这里抽烟要罚款。",
+   "You'll be fined for smoking here."
+  ],
+  [
+   "他因为停错车被罚款了。",
+   "He was fined for parking in the wrong place."
+  ],
+  [
+   "在这里停车要罚款。",
+   "You'll be fined for parking here."
+  ],
+  [
+   "他交了两百元罚款。",
+   "He paid a fine of two hundred yuan."
+  ]
+ ],
+ "罚": [
+  [
+   "他迟到了，罚他唱一首歌。",
+   "He's late, so his forfeit is to sing a song."
+  ]
+ ],
+ "某": [
+  [
+   "某天早上，他突然离开了。",
+   "One morning he suddenly left."
+  ],
+  [
+   "某位同事告诉了我这件事。",
+   "A certain colleague told me about it."
+  ],
+  [
+   "他好像在某个地方见过她。",
+   "He felt he'd seen her somewhere before."
+  ]
+ ],
+ "老百姓": [
+  [
+   "老百姓最关心的是房价。",
+   "What ordinary people care about most is house prices."
+  ],
+  [
+   "他常常帮老百姓解决困难。",
+   "He often helps ordinary people with their problems."
+  ],
+  [
+   "老百姓都很关心这件事。",
+   "Ordinary people all care about this."
+  ],
+  [
+   "这里的老百姓很热情。",
+   "The people here are very warm."
+  ]
+ ],
+ "大事": [
+  [
+   "结婚是一件大事。",
+   "Getting married is a big thing."
+  ],
+  [
+   "出大事了，快来！",
+   "Something serious has happened, come quickly!"
+  ],
+  [
+   "家里的大事都由妈妈决定。",
+   "Mum decides all the big things at home."
+  ]
+ ],
+ "合法": [
+  [
+   "这样做合法吗？",
+   "Is it legal to do this?"
+  ],
+  [
+   "他有合法的工作签证。",
+   "He has a legal work visa."
+  ],
+  [
+   "我们要保护大家的合法权利。",
+   "We must protect everyone's legal rights."
+  ]
+ ],
+ "制定": [
+  [
+   "我们先制定一个学习计划。",
+   "Let's make a study plan first."
+  ],
+  [
+   "我们要制定一个计划。",
+   "We need to draw up a plan."
+  ]
+ ],
+ "制订": [
+  [
+   "两家公司一起制订了合作计划。",
+   "The two companies drew up a plan to work together."
+  ]
+ ],
+ "推进": [
+  [
+   "工作正在顺利推进。",
+   "The work is moving forward smoothly."
+  ],
+  [
+   "他们正在推进这个项目。",
+   "They're pushing this project forward."
+  ],
+  [
+   "工作推进得很顺利。",
+   "The work is moving forward smoothly."
+  ],
+  [
+   "双方都希望推进合作。",
+   "Both sides hope to move the partnership forward."
+  ],
+  [
+   "我们要推进这个计划。",
+   "We need to push this plan forward."
+  ]
+ ],
+ "实施": [
+  [
+   "新规定从下个月开始实施。",
+   "The new rules come into effect next month."
+  ],
+  [
+   "这个计划下个月开始实施。",
+   "This plan goes into effect next month."
+  ]
+ ],
+ "公务员": [
+  [
+   "他哥哥是一名公务员。",
+   "His older brother is a civil servant."
+  ],
+  [
+   "很多年轻人想考公务员。",
+   "Many young people want to sit the civil service exam."
+  ],
+  [
+   "他的理想是当公务员。",
+   "His ambition is to be a civil servant."
+  ]
+ ],
+ "人际": [
+  [
+   "她很会处理人际关系。",
+   "She's good at getting on with people."
+  ],
+  [
+   "职场上，人际关系很重要。",
+   "Relationships matter at work."
+  ]
+ ],
+ "群体": [
+  [
+   "老年人是一个需要关心的群体。",
+   "Older people are a group who need care."
+  ],
+  [
+   "这本书是写给年轻群体的。",
+   "This book is written for young people."
+  ],
+  [
+   "不同的群体有不同的需要。",
+   "Different groups have different needs."
+  ]
+ ],
+ "维持": [
+  [
+   "他靠教课维持生活。",
+   "He makes a living by teaching."
+  ],
+  [
+   "他靠教书维持生活。",
+   "He makes a living by teaching."
+  ],
+  [
+   "我们要维持好的关系。",
+   "We need to maintain a good relationship."
+  ],
+  [
+   "警察在维持交通安全。",
+   "The police are keeping the traffic safe."
+  ]
+ ],
+ "大众": [
+  [
+   "这是一部适合大众的电影。",
+   "This is a film for everyone."
+  ],
+  [
+   "大众的意见很重要。",
+   "What the public thinks matters."
+  ],
+  [
+   "这家店的价格很大众。",
+   "This shop's prices suit ordinary people."
+  ]
+ ],
+ "应对": [
+  [
+   "他能冷静地应对困难。",
+   "He can deal with difficulties calmly."
+  ],
+  [
+   "我们要想办法应对变化。",
+   "We need to find ways to cope with change."
+  ],
+  [
+   "她不知道怎么应对这种情况。",
+   "She doesn't know how to handle this situation."
+  ]
+ ],
+ "损害": [
+  [
+   "熬夜会损害健康。",
+   "Staying up late damages your health."
+  ],
+  [
+   "这件事损害了公司的名声。",
+   "This damaged the company's reputation."
+  ],
+  [
+   "强光会损害眼睛。",
+   "Strong light can harm your eyes."
+  ],
+  [
+   "抽烟会损害身体。",
+   "Smoking damages your health."
+  ],
+  [
+   "这样做会损害你的眼睛。",
+   "Doing this will damage your eyes."
+  ],
+  [
+   "这样做会损害公司的利益。",
+   "This would harm the company's interests."
+  ]
+ ],
+ "重大": [
+  [
+   "这是一个重大的决定。",
+   "This is a major decision."
+  ],
+  [
+   "他对公司有重大贡献。",
+   "He has made a major contribution to the company."
+  ],
+  [
+   "这次考试对我意义重大。",
+   "This exam means a great deal to me."
+  ],
+  [
+   "他的研究有重大的发现。",
+   "His research made a major discovery."
+  ]
+ ],
+ "带动": [
+  [
+   "旅游带动了这里的经济。",
+   "Tourism has boosted the economy here."
+  ],
+  [
+   "他的热情带动了大家。",
+   "His enthusiasm got everyone going."
+  ],
+  [
+   "姐姐带动全家一起运动。",
+   "My older sister has got the whole family exercising."
+  ]
+ ],
+ "推动": [
+  [
+   "他推动了这项工作的发展。",
+   "He helped move this work forward."
+  ],
+  [
+   "科学推动社会进步。",
+   "Science drives society forward."
+  ],
+  [
+   "是什么推动你学中文的？",
+   "What drove you to learn Chinese?"
+  ]
+ ],
+ "广大": [
+  [
+   "感谢广大观众的支持。",
+   "Thank you to all our viewers for your support."
+  ],
+  [
+   "广大农村地区也有了高铁。",
+   "Large areas of the countryside have high-speed rail now too."
+  ]
+ ],
+ "族": [
+  [
+   "他是上班族，每天坐地铁。",
+   "He's an office worker and takes the underground every day."
+  ],
+  [
+   "中国有五十六个民族，汉族人最多。",
+   "China has fifty-six ethnic groups; the Han are the largest."
+  ],
+  [
+   "他是回族人。",
+   "He is from the Hui ethnic group."
+  ],
+  [
+   "这里住着很多傣族人。",
+   "Many Dai people live here."
+  ],
+  [
+   "这个村子里住着三个民族的人，回族人最多。",
+   "People of three ethnic groups live in this village, most of them Hui."
+  ]
+ ],
+ "全体": [
+  [
+   "全体学生都参加了比赛。",
+   "All the students took part in the competition."
+  ],
+  [
+   "请全体起立。",
+   "Would everyone please stand up."
+  ],
+  [
+   "全体学生都参加了考试。",
+   "All the students took the exam."
+  ],
+  [
+   "请全体起立。",
+   "Everyone, please stand."
+  ],
+  [
+   "他代表全体同学说谢谢。",
+   "He said thank you on behalf of all the students."
+  ]
+ ],
+ "权": [
+  [
+   "你没有权打开我的信。",
+   "You have no right to open my letters."
+  ]
+ ],
+ "证书": [
+  [
+   "他拿到了教师证书。",
+   "He got his teaching certificate."
+  ],
+  [
+   "毕业证书丢了怎么办？",
+   "What should I do if I've lost my degree certificate?"
+  ],
+  [
+   "通过考试就能得到证书。",
+   "You get a certificate if you pass the exam."
+  ]
+ ],
+ "当年": [
+  [
+   "当年我们都很年轻。",
+   "We were all young back then."
+  ],
+  [
+   "当年这里还是一片农田。",
+   "In those days this was all farmland."
+  ],
+  [
+   "他还记得当年的事。",
+   "He still remembers what happened back then."
+  ]
+ ],
+ "特色": [
+  [
+   "这是我们店的特色菜。",
+   "This is our speciality."
+  ],
+  [
+   "每个城市都有自己的特色。",
+   "Every city has its own character."
+  ]
+ ],
+ "工艺": [
+  [
+   "这种杯子的工艺很复杂。",
+   "Making this kind of cup is a complicated craft."
+  ],
+  [
+   "他从小学习传统工艺。",
+   "He learned traditional crafts from an early age."
+  ]
+ ],
+ "宝": [
+  [
+   "熊猫是中国的国宝。",
+   "The panda is China's national treasure."
+  ]
+ ],
+ "近代": [
+  [
+   "他研究中国近代历史。",
+   "He studies modern Chinese history."
+  ],
+  [
+   "这座楼是近代的建筑。",
+   "This building dates from modern times."
+  ],
+  [
+   "他在研究中国近代历史。",
+   "He studies modern Chinese history."
+  ],
+  [
+   "这是一座近代建筑。",
+   "This is a building from the early modern period."
+  ],
+  [
+   "近代的历史很复杂。",
+   "The history of the early modern period is complicated."
+  ]
+ ],
+ "此前": [
+  [
+   "此前，他从来没出过国。",
+   "Before this, he had never been abroad."
+  ],
+  [
+   "他此前在银行工作。",
+   "He worked in a bank before this."
+  ],
+  [
+   "此前的几次比赛，他都赢了。",
+   "He won all the previous matches."
+  ]
+ ],
+ "此后": [
+  [
+   "此后，我们再也没见过面。",
+   "After that, we never met again."
+  ],
+  [
+   "他三年前离开了，此后没有回来过。",
+   "He left three years ago and hasn't been back since."
+  ]
+ ],
+ "时期": [
+  [
+   "那是他最困难的时期。",
+   "That was his hardest time."
+  ],
+  [
+   "这座桥是唐朝时期建的。",
+   "This bridge was built in the Tang dynasty."
+  ],
+  [
+   "那个时期的生活很困难。",
+   "Life was hard in that period."
+  ]
+ ],
+ "繁荣": [
+  [
+   "这座城市的经济很繁荣。",
+   "This city's economy is thriving."
+  ],
+  [
+   "祝你们的国家更加繁荣。",
+   "May your country prosper even more."
+  ]
+ ],
+ "除夕": [
+  [
+   "除夕晚上，全家一起包饺子。",
+   "On New Year's Eve the whole family makes dumplings together."
+  ]
+ ],
+ "年夜饭": [
+  [
+   "今年的年夜饭是爸爸做的。",
+   "Dad cooked this year's New Year's Eve dinner."
+  ],
+  [
+   "年夜饭有很多菜。",
+   "There are many dishes at New Year's Eve dinner."
+  ]
+ ],
+ "压岁钱": [
+  [
+   "奶奶给了我两百块压岁钱。",
+   "Grandma gave me two hundred yuan as New Year money."
+  ],
+  [
+   "孩子们最喜欢春节收压岁钱。",
+   "What children like best is getting New Year money at the Spring Festival."
+  ]
+ ],
+ "风俗": [
+  [
+   "每个地方的风俗都不一样。",
+   "Every place has its own customs."
+  ],
+  [
+   "过年贴福字是中国的风俗。",
+   "Putting up the character 福 at New Year is a Chinese custom."
+  ],
+  [
+   "到了国外，要尊重当地的风俗。",
+   "When you go abroad, respect the local customs."
+  ]
+ ],
+ "福": [
+  [
+   "门上贴着一个大大的福字。",
+   "There's a big character 福, \"good fortune\", on the door."
+  ],
+  [
+   "能认识你，是我的福。",
+   "I'm lucky to know you."
+  ],
+  [
+   "能有你这个朋友，是我的福。",
+   "I'm blessed to have a friend like you."
+  ]
+ ],
+ "生肖": [
+  [
+   "你的生肖是什么？",
+   "What's your Chinese zodiac animal?"
+  ]
+ ],
+ "传说": [
+  [
+   "传说这座山上住着一位老人。",
+   "Legend has it that an old man lives on this mountain."
+  ],
+  [
+   "这只是一个古老的传说。",
+   "It's only an ancient legend."
+  ],
+  [
+   "这是一个关于月亮的传说。",
+   "This is a legend about the moon."
+  ],
+  [
+   "传说这里有一条龙。",
+   "Legend has it there's a dragon here."
+  ]
+ ],
+ "象征": [
+  [
+   "红色象征着快乐和好运。",
+   "Red stands for happiness and good luck."
+  ],
+  [
+   "这种花象征爱情。",
+   "This flower symbolises love."
+  ],
+  [
+   "红色是幸福的象征。",
+   "Red is a symbol of happiness."
+  ]
+ ],
+ "国庆": [
+  [
+   "国庆放七天假。",
+   "There's a seven-day holiday for National Day."
+  ]
+ ],
+ "纪念日": [
+  [
+   "今天是我们的结婚纪念日。",
+   "Today is our wedding anniversary."
+  ],
+  [
+   "他忘了纪念日，妻子很生气。",
+   "He forgot their anniversary and his wife was cross."
+  ],
+  [
+   "每个纪念日，他都送她花。",
+   "He gives her flowers every anniversary."
+  ]
+ ],
+ "纪念": [
+  [
+   "我们拍张照片做个纪念吧。",
+   "Let's take a photo as a souvenir."
+  ]
+ ],
+ "周年": [
+  [
+   "今年是学校成立五十周年。",
+   "This year is the school's fiftieth anniversary."
+  ],
+  [
+   "今天是我们结婚一周年。",
+   "Today is our first wedding anniversary."
+  ]
+ ],
+ "各行各业": [
+  [
+   "各行各业的人都来参加了。",
+   "People from all walks of life came."
+  ],
+  [
+   "各行各业都需要年轻人。",
+   "Every line of work needs young people."
+  ]
+ ],
+ "丰富多彩": [
+  [
+   "大学生活丰富多彩。",
+   "University life is rich and varied."
+  ],
+  [
+   "晚会的节目丰富多彩。",
+   "The show had all sorts of acts."
+  ]
+ ],
+ "纪录": [
+  [
+   "他打破了学校的纪录。",
+   "He broke the school record."
+  ]
+ ],
+ "省份": [
+  [
+   "这个省份在中国的南方。",
+   "This province is in the south of China."
+  ],
+  [
+   "你去过中国的哪些省份？",
+   "Which provinces of China have you been to?"
+  ],
+  [
+   "每个省份都有自己的名菜。",
+   "Every province has its own famous dishes."
+  ]
+ ],
+ "省会": [
+  [
+   "四川的省会是成都。",
+   "The capital of Sichuan is Chengdu."
+  ],
+  [
+   "他在省会城市工作。",
+   "He works in the provincial capital."
+  ]
+ ],
+ "故乡": [
+  [
+   "他常常想念故乡。",
+   "He often misses his home town."
+  ]
+ ],
+ "特有": [
+  [
+   "熊猫是中国特有的动物。",
+   "Pandas are found only in China."
+  ],
+  [
+   "这是春天特有的味道。",
+   "This is a smell you only get in spring."
+  ]
+ ],
+ "出自": [
+  [
+   "这句话出自一本老书。",
+   "This line comes from an old book."
+  ],
+  [
+   "这句话出自一本小说。",
+   "This line comes from a novel."
+  ]
+ ],
+ "流传": [
+  [
+   "这个故事流传了一千年。",
+   "This story has been passed down for a thousand years."
+  ],
+  [
+   "这首歌在民间流传很广。",
+   "This song is widely known among ordinary people."
+  ],
+  [
+   "这种说法是从古代流传下来的。",
+   "This saying has come down from ancient times."
+  ],
+  [
+   "这个故事流传了几百年。",
+   "This story has been passed down for hundreds of years."
+  ]
+ ],
+ "经典": [
+  [
+   "这是一部经典电影。",
+   "This is a classic film."
+  ],
+  [
+   "他喜欢读经典小说。",
+   "He likes reading classic novels."
+  ],
+  [
+   "这首歌已经成为经典了。",
+   "This song has become a classic."
+  ]
+ ],
+ "赠": [
+  [
+   "买一赠一，很便宜。",
+   "Buy one, get one free. It's a bargain."
+  ],
+  [
+   "这本书是作者赠给我的。",
+   "The author gave me this book."
+  ],
+  [
+   "他把画赠给了博物馆。",
+   "He gave the painting to the museum."
+  ]
+ ],
+ "赠送": [
+  [
+   "买电脑赠送鼠标。",
+   "You get a free mouse when you buy a computer."
+  ],
+  [
+   "他向学校赠送了一批图书。",
+   "He donated some books to the school."
+  ]
+ ],
+ "中华": [
+  [
+   "他对中华文化很感兴趣。",
+   "He's very interested in Chinese culture."
+  ],
+  [
+   "这里可以吃到各种中华美食。",
+   "You can eat all kinds of Chinese food here."
+  ]
+ ],
+ "中华民族": [
+  [
+   "中华民族有很长的历史。",
+   "The Chinese nation has a long history."
+  ],
+  [
+   "春节是中华民族的传统节日。",
+   "The Spring Festival is a traditional festival of the Chinese people."
+  ],
+  [
+   "中华民族由五十六个民族组成。",
+   "The Chinese nation is made up of fifty-six ethnic groups."
+  ],
+  [
+   "端午节是中华民族的重要节日。",
+   "The Dragon Boat Festival is an important festival of the Chinese people."
+  ]
+ ],
+ "深远": [
+  [
+   "这本书的影响很深远。",
+   "This book has had a far-reaching influence."
+  ],
+  [
+   "这个决定的意义深远。",
+   "This decision has deep significance."
+  ]
+ ],
+ "特征": [
+  [
+   "请说一下他的特征。",
+   "Please describe what he looks like."
+  ],
+  [
+   "这种鸟的特征是尾巴很长。",
+   "The mark of this bird is its long tail."
+  ]
+ ],
+ "久远": [
+  [
+   "这座桥的历史很久远。",
+   "This bridge goes back a very long way."
+  ],
+  [
+   "那是一个久远的故事。",
+   "That's a story from long ago."
+  ],
+  [
+   "年代太久远了，看不清楚了。",
+   "It's so old that you can't make it out any more."
+  ],
+  [
+   "那是很久远的事了。",
+   "That was a very long time ago."
+  ]
+ ],
+ "针对": [
+  [
+   "这门课是针对外国学生的。",
+   "This course is aimed at foreign students."
+  ]
+ ],
+ "敢于": [
+  [
+   "他敢于说出自己的想法。",
+   "He dares to say what he thinks."
+  ],
+  [
+   "年轻人要敢于尝试。",
+   "Young people should dare to try things."
+  ],
+  [
+   "他敢于说真话。",
+   "He dares to tell the truth."
+  ]
+ ],
+ "反正": [
+  [
+   "别等他了，反正他也不会来。",
+   "Don't wait for him, he won't come anyway."
+  ],
+  [
+   "反正有时间，我们走着去吧。",
+   "We've got time anyway, so let's walk."
+  ]
+ ],
+ "说不定": [
+  [
+   "带把伞吧，说不定会下雨。",
+   "Take an umbrella, it might rain."
+  ],
+  [
+   "说不定他已经到家了。",
+   "He may be home already."
+  ]
+ ],
+ "的确": [
+  [
+   "这家的菜的确很好吃。",
+   "The food here really is good."
+  ],
+  [
+   "我的确不知道这件事。",
+   "I really didn't know about it."
+  ],
+  [
+   "这里的风景的确很美。",
+   "The scenery here really is beautiful."
+  ]
+ ],
+ "显然": [
+  [
+   "他显然没听懂。",
+   "He clearly didn't understand."
+  ],
+  [
+   "他很高兴，显然考得不错。",
+   "He's happy; he obviously did well in the exam."
+  ]
+ ],
+ "充分": [
+  [
+   "你的理由不够充分。",
+   "Your reason isn't good enough."
+  ],
+  [
+   "他们准备得很充分。",
+   "They were fully prepared."
+  ]
+ ],
+ "果然": [
+  [
+   "你说会下雨，果然下了。",
+   "You said it would rain, and sure enough it did."
+  ],
+  [
+   "这家饭馆果然不错。",
+   "This restaurant is as good as they say."
+  ],
+  [
+   "他果然又迟到了。",
+   "Sure enough, he was late again."
+  ]
+ ],
+ "简直": [
+  [
+   "今天简直热死了！",
+   "It's just boiling today!"
+  ],
+  [
+   "这幅画简直像照片一样。",
+   "This painting is almost like a photograph."
+  ],
+  [
+   "我简直不敢相信。",
+   "I simply can't believe it."
+  ]
+ ],
+ "不得了": [
+  [
+   "听到这个消息，她高兴得不得了。",
+   "She was over the moon when she heard the news."
+  ]
+ ],
+ "仿佛": [
+  [
+   "他仿佛什么都知道。",
+   "It's as if he knows everything."
+  ],
+  [
+   "时间仿佛停止了。",
+   "Time seemed to stand still."
+  ]
+ ],
+ "可见": [
+  [
+   "他一句话也没说，可见很生气。",
+   "He didn't say a word, so he must be very angry."
+  ]
+ ],
+ "由此": [
+  [
+   "他病了，由此开始注意健康。",
+   "He fell ill, and from then on he looked after his health."
+  ],
+  [
+   "由此往前走，就是火车站。",
+   "Go straight on from here and you'll come to the station."
+  ],
+  [
+   "由此可以看出，他很努力。",
+   "You can tell from this that he works hard."
+  ]
+ ],
+ "主观": [
+  [
+   "这只是你的主观想法。",
+   "That's just your own subjective view."
+  ]
+ ],
+ "不符": [
+  [
+   "他说的和事实不符。",
+   "What he says doesn't match the facts."
+  ],
+  [
+   "名字和护照不符，不能登机。",
+   "The name doesn't match the passport, so you can't board."
+  ]
+ ],
+ "概括": [
+  [
+   "请用一句话概括这个故事。",
+   "Please sum up this story in one sentence."
+  ],
+  [
+   "他概括了会议的内容。",
+   "He summed up what was said at the meeting."
+  ]
+ ],
+ "较": [
+  [
+   "今天的天气较冷。",
+   "It's rather cold today."
+  ]
+ ],
+ "概念": [
+  [
+   "他没有时间概念，总是迟到。",
+   "He has no concept of time; he's always late."
+  ],
+  [
+   "他没有时间概念。",
+   "He has no concept of time."
+  ]
+ ],
+ "看作": [
+  [
+   "我把他看作自己的弟弟。",
+   "I think of him as my little brother."
+  ],
+  [
+   "我把他看作自己的弟弟。",
+   "I think of him as my own younger brother."
+  ],
+  [
+   "我们把老师看作朋友。",
+   "We think of our teacher as a friend."
+  ]
+ ],
+ "从而": [
+  [
+   "他改变了方法，从而解决了问题。",
+   "He changed his approach and so solved the problem."
+  ]
+ ],
+ "因而": [
+  [
+   "他很努力，因而进步很快。",
+   "He works hard, and so he's improving fast."
+  ],
+  [
+   "昨天下大雪，因而航班取消了。",
+   "It snowed heavily yesterday, so the flight was cancelled."
+  ],
+  [
+   "她性格开朗，因而朋友很多。",
+   "She's cheerful, and so has many friends."
+  ],
+  [
+   "他生病了，因而没来上课。",
+   "He was ill and so didn't come to class."
+  ]
+ ],
+ "使得": [
+  [
+   "这场雨使得天气凉快多了。",
+   "The rain has made it much cooler."
+  ],
+  [
+   "他的话使得大家都笑了。",
+   "What he said made everyone laugh."
+  ]
+ ],
+ "必然": [
+  [
+   "这样下去，失败是必然的。",
+   "If we go on like this, we're bound to fail."
+  ],
+  [
+   "努力了，必然会有收获。",
+   "If you work hard, it's bound to pay off."
+  ],
+  [
+   "这是必然的结果。",
+   "This is the inevitable result."
+  ]
+ ],
+ "必": [
+  [
+   "他每天必喝一杯咖啡。",
+   "He never goes a day without a cup of coffee."
+  ],
+  [
+   "这是来北京必去的地方。",
+   "This is a must-see in Beijing."
+  ]
+ ],
+ "不利": [
+  [
+   "天气对比赛很不利。",
+   "The weather is bad for the match."
+  ],
+  [
+   "这样做对你不利。",
+   "Doing this won't help you."
+  ],
+  [
+   "一直坐着不利于健康。",
+   "Sitting all day isn't good for your health."
+  ],
+  [
+   "这个消息对我们不利。",
+   "This news is bad for us."
+  ]
+ ],
+ "在内": [
+  [
+   "包括我在内，一共五个人。",
+   "There are five of us, including me."
+  ]
+ ],
+ "或是": [
+  [
+   "周六或是周日，我都可以。",
+   "Saturday or Sunday, either is fine with me."
+  ]
+ ],
+ "此时": [
+  [
+   "此时，外面下起了大雨。",
+   "Just then it began to pour outside."
+  ],
+  [
+   "此时此刻，我最想家。",
+   "Right now, more than ever, I miss home."
+  ],
+  [
+   "此时，外面下起了雨。",
+   "At that moment it began to rain outside."
+  ],
+  [
+   "此时他已经到家了。",
+   "By now he's already home."
+  ]
+ ],
+ "随后": [
+  [
+   "你们先走，我随后就到。",
+   "You go first. I'll be right behind you."
+  ],
+  [
+   "他吃了饭，随后就去上班了。",
+   "He ate and then went to work."
+  ],
+  [
+   "随后，经理介绍了新的计划。",
+   "The manager then introduced the new plan."
+  ]
+ ],
+ "极其": [
+  [
+   "这件事极其重要。",
+   "This is extremely important."
+  ],
+  [
+   "他对工作极其认真。",
+   "He is extremely serious about his work."
+  ],
+  [
+   "那里的冬天极其寒冷。",
+   "Winters there are extremely cold."
+  ]
+ ],
+ "总之": [
+  [
+   "总之，我不同意。",
+   "In short, I don't agree."
+  ],
+  [
+   "总之，你要小心一点儿。",
+   "In short, you should be careful."
+  ]
+ ],
+ "紧密": [
+  [
+   "两家公司合作很紧密。",
+   "The two companies work closely together."
+  ],
+  [
+   "学习和生活是紧密联系的。",
+   "Study and life are closely linked."
+  ],
+  [
+   "他们排得很紧密，中间没有空儿。",
+   "They stood packed together with no gaps."
+  ]
+ ],
+ "居然": [
+  [
+   "他居然忘了自己的生日。",
+   "He actually forgot his own birthday."
+  ],
+  [
+   "才学了半年，你居然说得这么好！",
+   "Only six months, and you speak this well!"
+  ],
+  [
+   "他居然忘了我的生日！",
+   "He actually forgot my birthday!"
+  ]
+ ],
+ "记载": [
+  [
+   "书里没有记载这件事。",
+   "The book has no record of this."
+  ],
+  [
+   "这些事历史上都有记载。",
+   "All of this is recorded in history."
+  ]
+ ],
+ "新人": [
+  [
+   "我们办公室来了两个新人。",
+   "Two new people have joined our office."
+  ]
+ ],
+ "称为": [
+  [
+   "人们把他称为英雄。",
+   "People call him a hero."
+  ],
+  [
+   "人们把这里称为老城。",
+   "People call this place the old town."
+  ],
+  [
+   "很多人把狗称为人的好朋友。",
+   "Many people call dogs man's good friend."
+  ],
+  [
+   "这种茶称为红茶。",
+   "This kind of tea is called black tea."
+  ]
+ ],
+ "女子": [
+  [
+   "这位女子是谁？",
+   "Who is this woman?"
+  ],
+  [
+   "女子篮球比赛今天下午开始。",
+   "The women's basketball match starts this afternoon."
+  ]
+ ],
+ "妇女": [
+  [
+   "这位妇女带着两个孩子。",
+   "This woman has two children with her."
+  ]
+ ],
+ "成长": [
+  [
+   "父母看着孩子一天天成长。",
+   "Parents watch their children grow day by day."
+  ]
+ ],
+ "真诚": [
+  [
+   "谢谢你真诚的帮助。",
+   "Thank you for your sincere help."
+  ]
+ ],
+ "房屋": [
+  [
+   "这些房屋都很旧。",
+   "These houses are all very old."
+  ],
+  [
+   "村里的房屋不多。",
+   "There aren't many houses in the village."
+  ],
+  [
+   "这里的房屋都是新的。",
+   "The buildings here are all new."
+  ],
+  [
+   "他们在找便宜的房屋。",
+   "They are looking for a cheap place."
+  ]
+ ],
+ "存放": [
+  [
+   "自行车可以存放在这里。",
+   "You can leave your bicycle here."
+  ]
+ ],
+ "斜": [
+  [
+   "你的帽子戴斜了。",
+   "Your hat is on crooked."
+  ]
+ ],
+ "维修": [
+  [
+   "电梯正在维修，请走楼梯。",
+   "The lift is being repaired; please use the stairs."
+  ]
+ ],
+ "物业": [
+  [
+   "电梯坏了，快给物业打电话。",
+   "The lift is broken; call the property management, quick."
+  ]
+ ],
+ "漏": [
+  [
+   "这个杯子漏水。",
+   "This cup leaks."
+  ]
+ ],
+ "电器": [
+  [
+   "买电器的时候，要看看质量。",
+   "When you buy electrical appliances, check the quality."
+  ]
+ ],
+ "日用品": [
+  [
+   "这家超市的日用品很便宜。",
+   "Daily necessities are cheap at this supermarket."
+  ]
+ ],
+ "丢失": [
+  [
+   "他的护照丢失了。",
+   "His passport has been lost."
+  ]
+ ],
+ "住宿": [
+  [
+   "学校可以提供住宿。",
+   "The school can provide accommodation."
+  ]
+ ],
+ "夜间": [
+  [
+   "这路公共汽车夜间没有。",
+   "This bus doesn't run at night."
+  ]
+ ],
+ "豆浆": [
+  [
+   "早上喝一杯豆浆很舒服。",
+   "A cup of soya milk feels good in the morning."
+  ]
+ ],
+ "主食": [
+  [
+   "面条是我们家的主食。",
+   "Noodles are our family's staple food."
+  ]
+ ],
+ "大米": [
+  [
+   "妈妈买了十斤大米。",
+   "Mum bought five kilos of rice."
+  ],
+  [
+   "这种大米很香。",
+   "This rice smells wonderful."
+  ]
+ ],
+ "果实": [
+  [
+   "树上有很多红色的果实。",
+   "There are lots of red fruits on the tree."
+  ]
+ ],
+ "桃": [
+  [
+   "这些桃多少钱一斤？",
+   "How much is half a kilo of these peaches?"
+  ]
+ ],
+ "过于": [
+  [
+   "他对自己的要求过于高了。",
+   "He asks far too much of himself."
+  ]
+ ],
+ "适用": [
+  [
+   "这个办法适用于所有人。",
+   "This method works for everyone."
+  ],
+  [
+   "这种药不适用于孩子。",
+   "This medicine isn't suitable for children."
+  ],
+  [
+   "这条规定适用于学生。",
+   "This rule applies to students."
+  ],
+  [
+   "这个价格只适用于今天。",
+   "This price is only valid today."
+  ],
+  [
+   "这个方法对他不适用。",
+   "This method doesn't work for him."
+  ]
+ ],
+ "夜市": [
+  [
+   "这个夜市很热闹。",
+   "This night market is lively."
+  ],
+  [
+   "夜市里有很多好吃的。",
+   "There's lots of good food at the night market."
+  ],
+  [
+   "我在夜市买了一件衣服。",
+   "I bought some clothes at the night market."
+  ]
+ ],
+ "火锅": [
+  [
+   "天冷的时候最适合吃火锅。",
+   "Cold weather is best for hotpot."
+  ]
+ ],
+ "烧烤": [
+  [
+   "周末我们在公园烧烤。",
+   "We're having a barbecue in the park at the weekend."
+  ]
+ ],
+ "情绪": [
+  [
+   "他今天的情绪不太好。",
+   "He's not in a good mood today."
+  ]
+ ],
+ "失误": [
+  [
+   "这次失误是我的错。",
+   "This slip was my fault."
+  ]
+ ],
+ "专心": [
+  [
+   "上课要专心听老师讲。",
+   "Listen carefully to the teacher in class."
+  ]
+ ],
+ "好奇": [
+  [
+   "我很好奇他为什么没来。",
+   "I'm curious why he didn't come."
+  ],
+  [
+   "小猫好奇地看着我。",
+   "The kitten looked at me curiously."
+  ]
+ ],
+ "陌生": [
+  [
+   "这个地方对我来说很陌生。",
+   "This place is unfamiliar to me."
+  ]
+ ],
+ "勇气": [
+  [
+   "我没有勇气告诉他。",
+   "I don't have the courage to tell him."
+  ]
+ ],
+ "主动": [
+  [
+   "他主动帮我拿行李。",
+   "He offered to carry my luggage."
+  ],
+  [
+   "你应该主动跟她说话。",
+   "You should speak to her first."
+  ]
+ ],
+ "形容": [
+  [
+   "我不知道怎么形容这种味道。",
+   "I don't know how to describe this taste."
+  ]
+ ],
+ "大脑": [
+  [
+   "睡觉可以让大脑休息。",
+   "Sleep lets the brain rest."
+  ],
+  [
+   "大脑也需要锻炼。",
+   "The brain needs exercise too."
+  ]
+ ],
+ "行走": [
+  [
+   "他的腿不好，行走很困难。",
+   "His legs are bad, so walking is hard."
+  ],
+  [
+   "很多人在雨中行走。",
+   "Many people are walking in the rain."
+  ]
+ ],
+ "紧急": [
+  [
+   "我有一件紧急的事要告诉你。",
+   "I have something urgent to tell you."
+  ],
+  [
+   "情况很紧急，快打电话！",
+   "It's an emergency. Call, quick!"
+  ]
+ ],
+ "医学": [
+  [
+   "他在大学学医学。",
+   "He studies medicine at university."
+  ],
+  [
+   "这是一本医学书。",
+   "This is a medical book."
+  ]
+ ],
+ "状况": [
+  [
+   "他最近的身体状况不太好。",
+   "His health hasn't been too good lately."
+  ]
+ ],
+ "后果": [
+  [
+   "你想过后果吗？",
+   "Have you thought about the consequences?"
+  ]
+ ],
+ "立即": [
+  [
+   "请你立即离开这里。",
+   "Please leave here immediately."
+  ],
+  [
+   "他听完电话立即出门了。",
+   "He went out as soon as he finished the call."
+  ],
+  [
+   "有问题要立即告诉我。",
+   "Tell me immediately if there's a problem."
+  ]
+ ],
+ "有力": [
+  [
+   "他的手很有力。",
+   "His hands are strong."
+  ],
+  [
+   "她的声音很有力。",
+   "Her voice is powerful."
+  ]
+ ],
+ "药物": [
+  [
+   "这种药物不能和酒一起吃。",
+   "You can't take this medication with alcohol."
+  ]
+ ],
+ "中药": [
+  [
+   "这种中药很苦。",
+   "This Chinese medicine is very bitter."
+  ]
+ ],
+ "中医": [
+  [
+   "他是一位有名的中医。",
+   "He's a well-known doctor of Chinese medicine."
+  ]
+ ],
+ "状态": [
+  [
+   "他今天的状态很好。",
+   "He's in good form today."
+  ],
+  [
+   "运动员都在准备状态。",
+   "The athletes are all in a state of readiness."
+  ],
+  [
+   "睡得好，学习状态才好。",
+   "You only study well when you've slept well."
+  ]
+ ],
+ "必需": [
+  [
+   "水是生活必需的东西。",
+   "Water is essential for life."
+  ],
+  [
+   "这些都是旅行必需的东西。",
+   "These are all things you need for travelling."
+  ]
+ ],
+ "医疗": [
+  [
+   "这里的医疗条件很好。",
+   "Medical care is good here."
+  ]
+ ],
+ "需": [
+  [
+   "办签证需多长时间？",
+   "How long does it take to get a visa?"
+  ]
+ ],
+ "体验": [
+  [
+   "我想体验一下农村的生活。",
+   "I'd like to experience country life."
+  ],
+  [
+   "这是一次很好的体验。",
+   "It was a great experience."
+  ],
+  [
+   "学生们体验了一天当老师的生活。",
+   "The students got to live a day as a teacher."
+  ]
+ ],
+ "旅行社": [
+  [
+   "这家旅行社的票很便宜。",
+   "This travel agency's tickets are cheap."
+  ],
+  [
+   "她在一家旅行社工作。",
+   "She works at a travel agency."
+  ]
+ ],
+ "往返": [
+  [
+   "往返机票要多少钱？",
+   "How much is a return ticket?"
+  ],
+  [
+   "他每天坐地铁往返。",
+   "He goes back and forth by underground every day."
+  ],
+  [
+   "从这里到机场往返要两个小时。",
+   "It takes two hours to the airport and back."
+  ]
+ ],
+ "时差": [
+  [
+   "两个城市的时差是八个小时。",
+   "The time difference between the two cities is eight hours."
+  ]
+ ],
+ "将近": [
+  [
+   "我等了他将近两个小时。",
+   "I waited for him for nearly two hours."
+  ]
+ ],
+ "行驶": [
+  [
+   "车正在路上行驶。",
+   "The car is travelling along the road."
+  ]
+ ],
+ "超速": [
+  [
+   "开车不能超速。",
+   "You mustn't speed when driving."
+  ]
+ ],
+ "沿": [
+  [
+   "沿这条路一直走就到了。",
+   "Go straight along this road and you're there."
+  ]
+ ],
+ "区域": [
+  [
+   "这个区域不能抽烟。",
+   "You can't smoke in this area."
+  ]
+ ],
+ "大厦": [
+  [
+   "我们公司在这座大厦里。",
+   "Our company is in this building."
+  ]
+ ],
+ "运输": [
+  [
+   "用火车运输比较便宜。",
+   "It's cheaper to transport by train."
+  ]
+ ],
+ "纷纷": [
+  [
+   "朋友们纷纷来帮忙。",
+   "Friends came one after another to help."
+  ]
+ ],
+ "返回": [
+  [
+   "他下周返回上海。",
+   "He's returning to Shanghai next week."
+  ]
+ ],
+ "处于": [
+  [
+   "公司正处于困难时期。",
+   "The company is going through a hard time."
+  ],
+  [
+   "他现在处于很好的状态。",
+   "He's in very good condition now."
+  ]
+ ],
+ "向上": [
+  [
+   "他抬起头向上看。",
+   "He raised his head and looked up."
+  ],
+  [
+   "电梯正在向上走。",
+   "The lift is going up."
+  ]
+ ],
+ "前途": [
+  [
+   "他是个很有前途的年轻人。",
+   "He's a young man with a bright future."
+  ]
+ ],
+ "涨价": [
+  [
+   "最近菜又涨价了。",
+   "Vegetables have gone up again lately."
+  ]
+ ],
+ "存款": [
+  [
+   "他的存款不多。",
+   "He doesn't have much in savings."
+  ],
+  [
+   "我想用存款买一辆车。",
+   "I want to use my savings to buy a car."
+  ],
+  [
+   "她每个月都存款。",
+   "She puts money in the bank every month."
+  ]
+ ],
+ "账号": [
+  [
+   "请告诉我你的银行账号。",
+   "Please tell me your bank account number."
+  ]
+ ],
+ "比喻": [
+  [
+   "这个比喻很有意思。",
+   "This metaphor is interesting."
+  ],
+  [
+   "人们常用花来比喻孩子。",
+   "People often compare children to flowers."
+  ],
+  [
+   "他把生活比喻成一条河。",
+   "He compares life to a river."
+  ],
+  [
+   "这句话是一个比喻。",
+   "This sentence is a metaphor."
+  ]
+ ],
+ "如同": [
+  [
+   "他对我如同父亲一样。",
+   "He's like a father to me."
+  ]
+ ],
+ "紫": [
+  [
+   "她穿着一条紫裙子。",
+   "She's wearing a purple skirt."
+  ],
+  [
+   "我喜欢这双紫鞋。",
+   "I like these purple shoes."
+  ],
+  [
+   "天空变紫了。",
+   "The sky turned purple."
+  ],
+  [
+   "这种紫花很香。",
+   "These purple flowers smell lovely."
+  ]
+ ],
+ "售价": [
+  [
+   "这本书的售价是二十元。",
+   "This book sells for twenty yuan."
+  ],
+  [
+   "这辆车的售价太高了。",
+   "This car's price is too high."
+  ],
+  [
+   "水果的售价比昨天低。",
+   "Fruit is selling for less than yesterday."
+  ],
+  [
+   "请问，这台电脑的售价是多少？",
+   "Excuse me, what's the price of this computer?"
+  ]
+ ],
+ "品牌": [
+  [
+   "这个品牌的鞋很舒服。",
+   "This brand's shoes are comfortable."
+  ],
+  [
+   "你喜欢什么品牌的手机？",
+   "What brand of phone do you like?"
+  ]
+ ],
+ "比例": [
+  [
+   "这张画的比例不对。",
+   "The proportions of this picture are wrong."
+  ]
+ ],
+ "商业": [
+  [
+   "这里是城市的商业中心。",
+   "This is the city's business centre."
+  ]
+ ],
+ "商人": [
+  [
+   "他爸爸是个商人。",
+   "His father is a businessman."
+  ],
+  [
+   "这个商人卖过很多东西。",
+   "This merchant has sold many things."
+  ]
+ ],
+ "资金": [
+  [
+   "我们没有足够的资金。",
+   "We don't have enough funds."
+  ],
+  [
+   "公司需要更多的资金。",
+   "The company needs more capital."
+  ]
+ ],
+ "利益": [
+  [
+   "他只想着自己的利益。",
+   "He only thinks of his own interests."
+  ]
+ ],
+ "无数": [
+  [
+   "天上有无数的星星。",
+   "There are countless stars in the sky."
+  ],
+  [
+   "他有过无数次机会。",
+   "He has had countless chances."
+  ]
+ ],
+ "实习": [
+  [
+   "她正在医院实习。",
+   "She's doing an internship at a hospital."
+  ]
+ ],
+ "就业": [
+  [
+   "毕业生的就业是个大问题。",
+   "Finding work is a big problem for graduates."
+  ],
+  [
+   "他毕业以后很快就就业了。",
+   "He found work soon after graduating."
+  ]
+ ],
+ "人才": [
+  [
+   "我们公司需要你这样的人才。",
+   "Our company needs talented people like you."
+  ]
+ ],
+ "主席": [
+  [
+   "他是学生会主席。",
+   "He's the president of the student union."
+  ],
+  [
+   "主席讲话的时候，大家都很安静。",
+   "Everyone was quiet while the chairperson spoke."
+  ]
+ ],
+ "业务": [
+  [
+   "他对公司的业务很了解。",
+   "He knows the company's business well."
+  ],
+  [
+   "我们的业务越来越多。",
+   "We have more and more business."
+  ]
+ ],
+ "培养": [
+  [
+   "父母要培养孩子的好习惯。",
+   "Parents should help children form good habits."
+  ],
+  [
+   "学校培养了很多好学生。",
+   "The school has produced many good students."
+  ],
+  [
+   "我想培养他看书的兴趣。",
+   "I want to develop his interest in reading."
+  ]
+ ],
+ "指导": [
+  [
+   "谢谢老师的指导。",
+   "Thank you for your guidance, teacher."
+  ]
+ ],
+ "奖励": [
+  [
+   "这是给你的奖励。",
+   "This is your reward."
+  ]
+ ],
+ "作出": [
+  [
+   "你应该自己作出决定。",
+   "You should make the decision yourself."
+  ],
+  [
+   "他作出了正确的选择。",
+   "He made the right choice."
+  ],
+  [
+   "经理还没有作出回答。",
+   "The manager hasn't given an answer yet."
+  ]
+ ],
+ "实行": [
+  [
+   "这个办法已经实行两年了。",
+   "This approach has been in place for two years."
+  ]
+ ],
+ "全面": [
+  [
+   "他对中国的了解很全面。",
+   "He has an all-round knowledge of China."
+  ]
+ ],
+ "事业": [
+  [
+   "他的事业很成功。",
+   "His career is very successful."
+  ]
+ ],
+ "领域": [
+  [
+   "他在这个领域很有名。",
+   "He's well known in this field."
+  ]
+ ],
+ "成果": [
+  [
+   "这是大家努力的成果。",
+   "This is the result of everyone's hard work."
+  ]
+ ],
+ "具有": [
+  [
+   "这座楼具有自己的特点。",
+   "This building has its own character."
+  ]
+ ],
+ "领先": [
+  [
+   "我们队现在领先三分。",
+   "Our team is three points ahead now."
+  ]
+ ],
+ "企业": [
+  [
+   "这是一家很大的企业。",
+   "This is a very large company."
+  ]
+ ],
+ "季度": [
+  [
+   "这个季度的收入比上个季度高。",
+   "This quarter's income is higher than the last."
+  ]
+ ],
+ "开幕式": [
+  [
+   "开幕式八点开始。",
+   "The opening ceremony starts at eight."
+  ],
+  [
+   "开幕式上有很多节目。",
+   "There are lots of acts at the opening ceremony."
+  ]
+ ],
+ "规模": [
+  [
+   "这家公司的规模不大。",
+   "This company isn't large."
+  ],
+  [
+   "学校的规模比以前大了。",
+   "The school is bigger than before."
+  ],
+  [
+   "这次活动的规模很大。",
+   "This event is on a large scale."
+  ]
+ ],
+ "扩大": [
+  [
+   "公司想扩大市场。",
+   "The company wants to expand its market."
+  ]
+ ],
+ "形势": [
+  [
+   "现在的经济形势很好。",
+   "The economic situation is good now."
+  ],
+  [
+   "我们要了解市场的形势。",
+   "We need to understand the state of the market."
+  ]
+ ],
+ "初级": [
+  [
+   "我在上初级汉语课。",
+   "I'm taking an elementary Chinese class."
+  ]
+ ],
+ "中级": [
+  [
+   "他的汉语是中级水平。",
+   "His Chinese is at intermediate level."
+  ]
+ ],
+ "农业": [
+  [
+   "这里的农业很发达。",
+   "Farming is highly developed here."
+  ],
+  [
+   "农业需要水。",
+   "Farming needs water."
+  ],
+  [
+   "他在大学学习农业。",
+   "He studies agriculture at university."
+  ],
+  [
+   "这个国家的农业很重要。",
+   "Agriculture is important to this country."
+  ]
+ ],
+ "工业": [
+  [
+   "这是一座工业城市。",
+   "This is an industrial city."
+  ],
+  [
+   "这里的工业发展得很快。",
+   "Industry is growing fast here."
+  ],
+  [
+   "工业给这里带来了很多工作。",
+   "Industry has brought many jobs here."
+  ]
+ ],
+ "建设": [
+  [
+   "我们一起建设自己的城市。",
+   "We're building our city together."
+  ]
+ ],
+ "开发": [
+  [
+   "他们开发了一种新产品。",
+   "They developed a new product."
+  ],
+  [
+   "公司正在开发这个地方。",
+   "The company is developing this place."
+  ]
+ ],
+ "如今": [
+  [
+   "如今，手机可以做很多事。",
+   "Nowadays phones can do many things."
+  ],
+  [
+   "他如今已经是经理了。",
+   "He's a manager now."
+  ],
+  [
+   "如今人们的生活越来越好。",
+   "People's lives are getting better and better these days."
+  ]
+ ],
+ "结构": [
+  [
+   "这个句子的结构很简单。",
+   "The structure of this sentence is simple."
+  ]
+ ],
+ "智慧": [
+  [
+   "老人很有智慧。",
+   "Old people have a lot of wisdom."
+  ],
+  [
+   "这是大家的智慧。",
+   "This is everyone's wisdom."
+  ],
+  [
+   "我们可以从书里学到智慧。",
+   "We can learn wisdom from books."
+  ]
+ ],
+ "发挥": [
+  [
+   "比赛的时候，他发挥得很好。",
+   "He performed very well in the match."
+  ]
+ ],
+ "产业": [
+  [
+   "旅游产业发展得很快。",
+   "The tourism industry is growing fast."
+  ],
+  [
+   "这个城市的主要产业是什么？",
+   "What is this city's main industry?"
+  ]
+ ],
+ "乙": [
+  [
+   "选甲还是选乙？",
+   "Do you pick A or B?"
+  ],
+  [
+   "乙班的学生都到了。",
+   "The students in Class B are all here."
+  ]
+ ],
+ "字母": [
+  [
+   "英文有二十六个字母。",
+   "English has twenty-six letters."
+  ],
+  [
+   "请写出这个词的第一个字母。",
+   "Please write the first letter of this word."
+  ]
+ ],
+ "询问": [
+  [
+   "他向警察询问去车站的路。",
+   "He asked a police officer the way to the station."
+  ]
+ ],
+ "表明": [
+  [
+   "他的话表明他不想去。",
+   "His words show that he doesn't want to go."
+  ]
+ ],
+ "修改": [
+  [
+   "这篇文章还要修改一下。",
+   "This article still needs revising."
+  ],
+  [
+   "他修改了自己的计划。",
+   "He revised his plan."
+  ]
+ ],
+ "学术": [
+  [
+   "他写了很多学术文章。",
+   "He has written many academic articles."
+  ],
+  [
+   "他们经常参加学术活动。",
+   "They often take part in academic events."
+  ]
+ ],
+ "强大": [
+  [
+   "这个国家很强大。",
+   "This country is powerful."
+  ],
+  [
+   "他有一颗强大的心。",
+   "He has a strong heart."
+  ],
+  [
+   "我们队越来越强大了。",
+   "Our team is getting stronger and stronger."
+  ]
+ ],
+ "先进": [
+  [
+   "这家医院的技术很先进。",
+   "This hospital's technology is very advanced."
+  ]
+ ],
+ "模式": [
+  [
+   "这种学习模式很适合我。",
+   "This way of learning suits me."
+  ]
+ ],
+ "下载": [
+  [
+   "我想下载这首歌。",
+   "I want to download this song."
+  ],
+  [
+   "这个游戏可以免费下载。",
+   "This game can be downloaded for free."
+  ]
+ ],
+ "平台": [
+  [
+   "这是一个学习汉语的平台。",
+   "This is a platform for learning Chinese."
+  ],
+  [
+   "很多人在网上平台买东西。",
+   "Many people shop on online platforms."
+  ]
+ ],
+ "上传": [
+  [
+   "请把照片上传到这里。",
+   "Please upload the photo here."
+  ]
+ ],
+ "发布": [
+  [
+   "公司今天发布了新手机。",
+   "The company released a new phone today."
+  ],
+  [
+   "学校发布了考试时间。",
+   "The school announced the exam times."
+  ],
+  [
+   "这个消息是昨天发布的。",
+   "This news was released yesterday."
+  ],
+  [
+   "老师在网上发布了作业。",
+   "The teacher posted the homework online."
+  ]
+ ],
+ "报道": [
+  [
+   "电视上报道了这个新闻。",
+   "This news was reported on TV."
+  ]
+ ],
+ "事先": [
+  [
+   "你为什么不事先告诉我？",
+   "Why didn't you tell me beforehand?"
+  ]
+ ],
+ "一代": [
+  [
+   "我们这一代人很幸福。",
+   "Our generation is very lucky."
+  ],
+  [
+   "年轻一代喜欢用手机付钱。",
+   "The younger generation likes paying by phone."
+  ]
+ ],
+ "创作": [
+  [
+   "这首歌是他自己创作的。",
+   "He wrote this song himself."
+  ],
+  [
+   "他正在创作一本小说。",
+   "He's writing a novel."
+  ],
+  [
+   "她喜欢在晚上创作。",
+   "She likes to create at night."
+  ]
+ ],
+ "欣赏": [
+  [
+   "我很欣赏你的做法。",
+   "I really appreciate the way you did it."
+  ],
+  [
+   "我们坐在海边欣赏日出。",
+   "We sat by the sea enjoying the sunrise."
+  ]
+ ],
+ "独特": [
+  [
+   "这道菜的味道很独特。",
+   "This dish has a unique taste."
+  ],
+  [
+   "他有自己独特的想法。",
+   "He has his own unique ideas."
+  ],
+  [
+   "这座楼的样子很独特。",
+   "This building looks unique."
+  ]
+ ],
+ "导演": [
+  [
+   "这部电影的导演是谁？",
+   "Who directed this film?"
+  ]
+ ],
+ "纪录片": [
+  [
+   "我喜欢看关于动物的纪录片。",
+   "I like watching documentaries about animals."
+  ]
+ ],
+ "拍摄": [
+  [
+   "这部电影是在上海拍摄的。",
+   "This film was shot in Shanghai."
+  ]
+ ],
+ "画面": [
+  [
+   "这个画面很美。",
+   "This picture is beautiful."
+  ]
+ ],
+ "形象": [
+  [
+   "他很注意自己的形象。",
+   "He cares a lot about his image."
+  ]
+ ],
+ "角色": [
+  [
+   "他在电影里的角色是一个医生。",
+   "His role in the film is a doctor."
+  ],
+  [
+   "他喜欢这个角色。",
+   "He likes this role."
+  ]
+ ],
+ "出色": [
+  [
+   "她的工作很出色。",
+   "Her work is outstanding."
+  ]
+ ],
+ "挥": [
+  [
+   "他向我挥了挥手。",
+   "He waved at me."
+  ],
+  [
+   "她挥着手说再见。",
+   "She waved goodbye."
+  ]
+ ],
+ "比分": [
+  [
+   "现在的比分是二比一。",
+   "The score is now two to one."
+  ]
+ ],
+ "冠军": [
+  [
+   "他得了第一名，是今年的冠军。",
+   "He came first and is this year's champion."
+  ]
+ ],
+ "剧场": [
+  [
+   "剧场里坐满了人。",
+   "The theatre was full."
+  ]
+ ],
+ "戏剧": [
+  [
+   "他对戏剧很感兴趣。",
+   "He's very interested in drama."
+  ]
+ ],
+ "地理": [
+  [
+   "我的地理成绩不太好。",
+   "My geography marks aren't very good."
+  ]
+ ],
+ "虫子": [
+  [
+   "她很怕虫子。",
+   "She's very afraid of insects."
+  ]
+ ],
+ "种植": [
+  [
+   "他们在这里种植苹果。",
+   "They grow apples here."
+  ]
+ ],
+ "土地": [
+  [
+   "农民爱自己的土地。",
+   "Farmers love their land."
+  ]
+ ],
+ "粮食": [
+  [
+   "今年的粮食比去年多。",
+   "There's more grain this year than last."
+  ]
+ ],
+ "人工": [
+  [
+   "这条河是人工的。",
+   "This river is man-made."
+  ]
+ ],
+ "消失": [
+  [
+   "他的笑消失了。",
+   "His smile disappeared."
+  ]
+ ],
+ "含有": [
+  [
+   "水果里含有很多水。",
+   "Fruit contains a lot of water."
+  ]
+ ],
+ "来源": [
+  [
+   "这条消息的来源是什么？",
+   "What's the source of this news?"
+  ],
+  [
+   "他的主要收入来源是工作。",
+   "His main source of income is his job."
+  ]
+ ],
+ "人类": [
+  [
+   "人类离不开水。",
+   "Humans can't do without water."
+  ],
+  [
+   "狗是人类的朋友。",
+   "Dogs are friends to humans."
+  ]
+ ],
+ "逐渐": [
+  [
+   "他的身体逐渐好了。",
+   "He gradually got better."
+  ]
+ ],
+ "预防": [
+  [
+   "运动可以预防很多病。",
+   "Exercise can prevent many illnesses."
+  ]
+ ],
+ "形成": [
+  [
+   "他从小就形成了早起的习惯。",
+   "He has been in the habit of getting up early since childhood."
+  ],
+  [
+   "这个湖是怎么形成的？",
+   "How was this lake formed?"
+  ]
+ ],
+ "鼠标": [
+  [
+   "我的鼠标坏了。",
+   "My mouse is broken."
+  ]
+ ],
+ "身份": [
+  [
+   "他的身份是学生。",
+   "He is a student."
+  ],
+  [
+   "没有人知道她的身份。",
+   "No one knows who she is."
+  ]
+ ],
+ "措施": [
+  [
+   "我们要用什么措施？",
+   "What measures should we take?"
+  ]
+ ],
+ "地位": [
+  [
+   "他在公司的地位很高。",
+   "He has a high position in the company."
+  ],
+  [
+   "我不关心地位，只关心工作。",
+   "I don't care about status, only about the work."
+  ],
+  [
+   "她的地位很重要。",
+   "Her position is important."
+  ]
+ ],
+ "促进": [
+  [
+   "运动能促进睡眠。",
+   "Exercise helps you sleep."
+  ],
+  [
+   "这次活动促进了学生之间的交流。",
+   "This event encouraged students to get to know each other."
+  ]
+ ],
+ "破坏": [
+  [
+   "大雨破坏了这条路。",
+   "The heavy rain destroyed this road."
+  ]
+ ],
+ "其": [
+  [
+   "每个人都有其优点。",
+   "Everyone has their strengths."
+  ]
+ ],
+ "神话": [
+  [
+   "我喜欢看神话故事。",
+   "I like reading myths."
+  ],
+  [
+   "这是中国有名的神话。",
+   "This is a famous Chinese myth."
+  ]
+ ],
+ "手工": [
+  [
+   "这双鞋是手工做的。",
+   "These shoes are handmade."
+  ]
+ ],
+ "展开": [
+  [
+   "他展开了地图。",
+   "He unfolded the map."
+  ]
+ ],
+ "悠久": [
+  [
+   "中国有悠久的历史。",
+   "China has a long history."
+  ]
+ ],
+ "哲学": [
+  [
+   "他在大学学哲学。",
+   "He studies philosophy at university."
+  ]
+ ],
+ "深厚": [
+  [
+   "他们的感情很深厚。",
+   "Their affection runs deep."
+  ],
+  [
+   "我和老师的友谊很深厚。",
+   "My teacher and I have a deep friendship."
+  ]
+ ],
+ "现实": [
+  [
+   "你的想法不太现实。",
+   "Your idea isn't very realistic."
+  ]
+ ],
+ "现象": [
+  [
+   "这是一种很普遍的现象。",
+   "This is a very common phenomenon."
+  ]
+ ],
+ "毕竟": [
+  [
+   "别生气，他毕竟是孩子。",
+   "Don't be angry; he's only a child, after all."
+  ]
+ ],
+ "依据": [
+  [
+   "你这样说有什么依据？",
+   "What grounds do you have for saying that?"
+  ],
+  [
+   "这是我们作决定的依据。",
+   "This is the basis for our decision."
+  ]
+ ],
+ "类似": [
+  [
+   "我也有类似的经历。",
+   "I've had a similar experience."
+  ]
+ ],
+ "思维": [
+  [
+   "他的思维很快。",
+   "He thinks quickly."
+  ]
+ ],
+ "否定": [
+  [
+   "经理否定了我的计划。",
+   "The manager rejected my plan."
+  ],
+  [
+   "不要总是否定自己。",
+   "Don't always put yourself down."
+  ]
+ ],
+ "相关": [
+  [
+   "请看相关的信息。",
+   "Please see the related information."
+  ],
+  [
+   "这件事和你相关。",
+   "This matter concerns you."
+  ]
+ ],
+ "以及": [
+  [
+   "我喜欢苹果、香蕉以及西瓜。",
+   "I like apples, bananas and watermelon."
+  ],
+  [
+   "请写下你的姓名以及电话。",
+   "Please write down your name and phone number."
+  ]
+ ],
+ "正如": [
+  [
+   "正如你说的，今天很冷。",
+   "Just as you said, it's cold today."
+  ]
+ ],
+ "密切": [
+  [
+   "这两家公司的关系很密切。",
+   "These two companies have close ties."
+  ]
+ ]
 }

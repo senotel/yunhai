@@ -17,7 +17,9 @@
        "x": [
         "温度",
         "味道"
-       ]
+       ],
+       "s2": "爷爷 不 会 拼音 ， 所以 他 不 用 手机 打字 。",
+       "e2": "Grandad doesn't know pinyin, so he doesn't type on his phone."
       },
       {
        "k": "字母",
@@ -37,7 +39,9 @@
        "x": [
         "搬",
         "骗"
-       ]
+       ],
+       "s2": "这 个 字 的 拼音 你 拼 错 了 。",
+       "e2": "You've spelled the pinyin of this character wrong."
       },
       {
        "k": "读音",
@@ -174,7 +178,9 @@
        "x": [
         "年龄",
         "味道"
-       ]
+       ],
+       "s2": "这 个 词 有 两 种 用法 。",
+       "e2": "This word has two uses."
       },
       {
        "k": "语气",
@@ -189,8 +195,8 @@
       {
        "k": "重复",
        "g": "to repeat",
-       "s": "对不起 ， 我 没 听 清 ， 请 您 再 重复 一 遍 。",
-       "e": "Sorry, I didn't catch that. Please repeat it once more.",
+       "s": "对不起 ， 我 没 听 清楚 ， 请 您 再 重复 一 遍 。",
+       "e": "Sorry, I didn't catch that. Could you say it again?",
        "x": [
         "庆祝",
         "毕业"
@@ -326,7 +332,9 @@
        "x": [
         "通知",
         "打扫"
-       ]
+       ],
+       "s2": "我 想 补充 一 点 。",
+       "e2": "I'd like to add one point."
       },
       {
        "k": "参考",
@@ -346,7 +354,9 @@
        "x": [
         "季节",
         "地址"
-       ]
+       ],
+       "s2": "爸爸 说 ， 学习 的 每 个 阶段 都 很 重要 。",
+       "e2": "Dad says every stage of learning matters."
       },
       {
        "k": "语文",
@@ -856,8 +866,8 @@
       {
        "k": "表明",
        "g": "to show, to indicate, to make clear",
-       "s": "研究 表明 ， 每天 走路 对 心脏 有 好处 。",
-       "e": "Research shows that walking every day is good for the heart.",
+       "s": "研究 表明 ， 每天 走路 对 身体 有 好处 。",
+       "e": "Research shows that walking every day is good for your health.",
        "x": [
         "邀请",
         "拒绝"
@@ -1630,8 +1640,8 @@
       {
        "k": "思想",
        "g": "thought, ideas, thinking",
-       "s": "这 本 书 介绍 了 孔子 的 思想 ， 读 起来 很 有意思 。",
-       "e": "This book introduces the ideas of Confucius and is an interesting read.",
+       "s": "这 本 书 介绍 了 中国 古人 的 思想 ， 读 起来 很 有意思 。",
+       "e": "This book introduces the ideas of the ancient Chinese and is really interesting to read.",
        "x": [
         "身高",
         "皮肤"
@@ -1777,8 +1787,8 @@
       {
        "k": "分离",
        "g": "to separate, to be apart",
-       "s": "战争 让 这 对 兄弟 分离 了 三十 年 。",
-       "e": "The war kept the two brothers apart for thirty years.",
+       "s": "他 去 国外 工作 ， 和 家人 分离 了 三 年 。",
+       "e": "He went abroad to work and was apart from his family for three years.",
        "x": [
         "毕业",
         "开业"

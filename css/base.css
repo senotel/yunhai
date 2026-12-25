@@ -204,3 +204,4 @@ nav#tabs .ic{width:24px;height:24px;transition:transform var(--d-slow) var(--spr
 /* the microphone is the one thing to press on its page; pinyin only: the sound leads, the character is small beside it */
 .orbplay.mic{background:linear-gradient(light-dark(#2e2e31,#fff),light-dark(#101011,#e2e2e5));color:light-dark(#fff,#111112);box-shadow:inset 0 1px 0 #ffffff3d,0 4px 0 light-dark(#77777c,#8b8b90),0 12px 20px -10px var(--shade)}.orbplay.mic::after{content:none}
 .show-py .is-word .meet .pin{font-size:min(calc(48px*var(--z)),12vw);line-height:1.2;color:var(--ink)}.show-py .is-word .meet h2{font-size:20px;color:var(--muted)}
+#pop .plv{align-self:center;margin-left:auto;padding:3px 9px;border-radius:var(--r-full);background:var(--fill);font:500 13px Geist,sans-serif;color:var(--ink2);white-space:nowrap}

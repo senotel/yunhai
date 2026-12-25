@@ -14,22 +14,22 @@
     {
      "p": 5346046,
      "f": "45 30",
-     "s": "柠檬 八 块 一 斤 ， 又 涨价 了 。",
-     "e": "Lemons are eight yuan a jin: the price has gone up again.",
+     "s": "水果 八 块 一 斤 ， 又 涨价 了 。",
+     "e": "The fruit is eight yuan for half a kilo; the price has gone up again.",
      "hint": "Lemons at eight yuan: dearer again"
     },
     {
      "p": 7054395,
      "f": "60 50",
-     "s": "我 用 计算器 计算 这个 月 的 花费 。",
-     "e": "I'm working out this month's spending on a calculator.",
+     "s": "我 正在 计算 这 个 月 的 花费 。",
+     "e": "I'm working out this month's spending.",
      "hint": "Working out the month's spending by calculator"
     },
     {
      "p": 11933549,
      "f": "50 50",
-     "s": "这 只 粉红色 的 小 猪 里 是 我 的 存款 。",
-     "e": "My savings are inside this little pink pig.",
+     "s": "我 的 存款 都 在 这 只 小 猪 里 。",
+     "e": "All my savings are in this little pig.",
      "hint": "My savings live in a pink pig"
     }
    ],
@@ -106,8 +106,8 @@
     {
      "p": 7927411,
      "f": "45 45",
-     "s": "他 很 穷 ， 手 里 只 有 几 个 硬币 。",
-     "e": "He is very poor: there are only a few coins in his hand.",
+     "s": "他 很 穷 ， 手 里 只有 几 块 钱 。",
+     "e": "He's very poor, with only a few coins in his hand.",
      "hint": "Poor: just a few coins in hand"
     },
     {
@@ -179,8 +179,8 @@
     {
      "p": 19130461,
      "f": "55 50",
-     "s": "一 只 黑 猫 安静 地 坐 在 屋顶 上 。",
-     "e": "A black cat is sitting quietly on the roof.",
+     "s": "一 只 黑 猫 安静 地 坐 在 房子 上面 。",
+     "e": "A black cat is sitting quietly on top of the house.",
      "hint": "A black cat sitting quietly on a roof"
     }
    ]
@@ -355,14 +355,14 @@
      "p": 18426654,
      "f": "50 50",
      "s": "这些 东西 包括 一 个 茶壶 和 很 多 杯子 。",
-     "e": "This tea set includes one teapot and lots of cups.",
+     "e": "These things include a teapot and lots of cups.",
      "hint": "A tea set: one pot, lots of cups"
     },
     {
      "p": 33493,
      "f": "55 50",
-     "s": "我们 利用 风 来 发电 。",
-     "e": "We use the wind to generate electricity.",
+     "s": "我们 可以 利用 风 来 发电 。",
+     "e": "We can use the wind to make electricity.",
      "hint": "Using the wind to make electricity"
     }
    ]

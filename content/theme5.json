@@ -32,8 +32,8 @@
       {
        "k": "低头",
        "g": "to lower one's head, to look down",
-       "s": "别 总 低头 看 手机 ， 对 脖子 不 好 。",
-       "e": "Don't keep looking down at your phone; it's bad for your neck.",
+       "s": "别 总 低头 看 手机 ， 对 眼睛 不好 。",
+       "e": "Don't keep your head down over your phone; it's bad for your eyes.",
        "x": [
         "点头",
         "请客"
@@ -244,7 +244,9 @@
        "x": [
         "休息",
         "摔倒"
-       ]
+       ],
+       "s2": "前面 没有 车 ， 可以 加速 了 。",
+       "e2": "There are no cars ahead; you can speed up."
       }
      ],
      "grammar": {
@@ -346,12 +348,14 @@
       {
        "k": "防",
        "g": "to guard against, to prevent",
-       "s": "出门 戴 上 口罩 ， 可以 防 流感 。",
-       "e": "Wearing a mask when you go out can protect against flu.",
+       "s": "出门 以前 多 穿 点儿 ， 可以 防 感冒 。",
+       "e": "Wrap up before you go out; it helps keep colds away.",
        "x": [
         "得",
         "忘"
-       ]
+       ],
+       "s2": "我们 要 多 洗 手 ， 防 流感 。",
+       "e2": "We need to wash our hands often to guard against flu."
       },
       {
        "k": "手套",
@@ -483,8 +487,8 @@
       {
        "k": "救护车",
        "g": "ambulance",
-       "s": "有人 晕倒 了 ， 快 打 120 叫 救护车 ！",
-       "e": "Someone has fainted. Quick, call 120 for an ambulance!",
+       "s": "有 人 突然 倒 了 ， 快 打 120 叫 救护车 ！",
+       "e": "Someone's suddenly collapsed. Call 120 for an ambulance, quick!",
        "x": [
         "自行车",
         "公交车"
@@ -893,8 +897,8 @@
       {
        "k": "医学",
        "g": "medicine (as a field of study)",
-       "s": "她 学 了 八 年 医学 ， 现在 是 一 名 外科 医生 。",
-       "e": "She studied medicine for eight years and is now a surgeon.",
+       "s": "她 学 了 八 年 医学 ， 现在 是 一 名 儿童 医生 。",
+       "e": "She studied medicine for eight years and is now a children's doctor.",
        "x": [
         "法律",
         "音乐"
@@ -1187,8 +1191,8 @@
       {
        "k": "伤害",
        "g": "to harm, to hurt",
-       "s": "抽烟 不但 伤害 自己 ， 还 会 影响 家人 。",
-       "e": "Smoking not only harms you, it also affects your family.",
+       "s": "这样 说话 不但 伤害 自己 ， 还 会 影响 家人 。",
+       "e": "Talking like that doesn't just hurt you, it affects your family too.",
        "x": [
         "表扬",
         "介绍"
@@ -1197,8 +1201,8 @@
       {
        "k": "断",
        "g": "to break, to snap",
-       "s": "她 摔 了 一 跤 ， 右手 的 一 根 手指 断 了 。",
-       "e": "She had a fall and broke a finger on her right hand.",
+       "s": "他 摔 了 一下 ， 右手 的 手指 断 了 。",
+       "e": "He had a fall and broke a finger on his right hand.",
        "x": [
         "饱",
         "熟"
@@ -1897,7 +1901,9 @@
        "x": [
         "参加",
         "拒绝"
-       ]
+       ],
+       "s2": "朋友 之间 的 关心 ， 常常 体现 在 小事 上 。",
+       "e2": "Care between friends often shows in small things."
       },
       {
        "k": "体验",
@@ -1922,8 +1928,8 @@
       {
        "k": "及",
        "g": "and, as well as (formal)",
-       "s": "老人 、 孩子 及 刚 出院 的 病人 要 特别 注意 保暖 。",
-       "e": "The elderly, children and patients just out of hospital should take special care to keep warm.",
+       "s": "老人 、 孩子 及 刚 出院 的 病人 要 特别 注意 身体 。",
+       "e": "Older people, children and patients just out of hospital need to take special care of their health.",
        "x": [
         "但",
         "因为"

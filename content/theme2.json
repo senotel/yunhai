@@ -72,8 +72,8 @@
       {
        "k": "房屋",
        "g": "house, building (formal)",
-       "s": "大风 过后 ， 村子 里 许多 房屋 都 倒 了 ， 人们 没有 地方 住 。",
-       "e": "After the gale, many houses in the village had collapsed, and people had nowhere to live.",
+       "s": "大风 以后 ， 村子 里 许多 房屋 都 倒 了 ， 人们 没有 地方 住 。",
+       "e": "After the storm many houses in the village had fallen, and people had nowhere to live.",
        "x": [
         "饼干",
         "季节"
@@ -253,8 +253,8 @@
       {
        "k": "卧室",
        "g": "bedroom",
-       "s": "她 的 卧室 里 只 有 一 张 床 和 一 个 衣柜 。",
-       "e": "There's only a bed and a wardrobe in her bedroom.",
+       "s": "她 的 卧室 里 只有 一 张 床 和 一 张 桌子 。",
+       "e": "There's only a bed and a table in her bedroom.",
        "x": [
         "杯子",
         "护照"
@@ -1078,8 +1078,8 @@
       {
        "k": "弯",
        "g": "bent, curved; to bend",
-       "s": "树 上 的 苹果 太 多 ， 把 树枝 都 压 弯 了 。",
-       "e": "There are so many apples on the tree that the branches are bent under the weight.",
+       "s": "树 上 的 苹果 太 多 ， 把 树 都 压 弯 了 。",
+       "e": "There are so many apples that the tree is bent under them.",
        "x": [
         "薄",
         "整齐"
@@ -1271,14 +1271,14 @@
       {
        "k": "漏",
        "g": "to leak",
-       "s": "房顶 坏 了 ， 一 下雨 就 漏 水 。",
-       "e": "The roof is damaged and leaks whenever it rains.",
+       "s": "房子 坏 了 ， 一 下雨 就 漏 水 。",
+       "e": "The house is in bad shape; it leaks whenever it rains.",
        "x": [
         "拆",
         "剪"
        ],
-       "s2": "房顶 漏 雨 ， 我们 半夜 起来 搬 床 。",
-       "e2": "The roof leaked, and we got up in the middle of the night to move the bed."
+       "s2": "厨房 漏 水 了 ， 快 来 帮 我 。",
+       "e2": "The kitchen's leaking. Come and help me, quick."
       },
       {
        "k": "电器",
@@ -1517,8 +1517,8 @@
         "整齐",
         "真诚"
        ],
-       "s2": "一 名 男子 在 楼道 里 给 电动 自行车 充电 ， 物业 让 他 搬 出去 。",
-       "e2": "A man was charging his electric bike in the corridor, and the property management made him move it outside."
+       "s2": "电动 自行车 不能 放 在 楼 里 充电 。",
+       "e2": "You can't charge electric bikes inside the building."
       },
       {
        "k": "加热",
@@ -1541,8 +1541,8 @@
         "整齐",
         "舒适"
        ],
-       "s2": "房顶 漏 水 ， 墙 也 湿 了 ， 情况 很 糟糕 。",
-       "e2": "The roof is leaking and the walls are wet too. Things look terrible."
+       "s2": "外面 下 着 大雨 ， 我 又 没 带 伞 ， 真 糟糕 ！",
+       "e2": "It's pouring and I haven't got an umbrella. What a mess!"
       },
       {
        "k": "锅",
@@ -1559,8 +1559,8 @@
       {
        "k": "烧",
        "g": "to boil, to heat; to burn; to run a fever",
-       "s": "水 烧 开 了 ， 我 给 你 泡 杯 茶 吧 。",
-       "e": "The water has boiled. Let me make you a cup of tea.",
+       "s": "水 烧 开 了 ， 我 给 你 倒 杯 茶 吧 。",
+       "e": "The water's boiled. Let me pour you a cup of tea.",
        "x": [
         "冻",
         "贴"
@@ -2636,8 +2636,8 @@
         "感冒",
         "下雪"
        ],
-       "s2": "网 上 说 ， 在 那儿 住宿 很 便宜 ， 还 能 带 宠物 。",
-       "e2": "It says online that staying there is cheap, and you can even bring your pet."
+       "s2": "在 那儿 住宿 很 便宜 ， 还 能 带 小狗 。",
+       "e2": "Staying there is cheap, and you can bring your dog."
       },
       {
        "k": "填",

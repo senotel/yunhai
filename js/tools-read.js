@@ -27,14 +27,11 @@ async function story(u) {
   let th; try { [th] = await Promise.all([loadTheme(u.th), index()]); } catch { if (t === R.n) failed(box, () => story(u)); return; }
   if (t !== R.n) return;
   const st = th.units.find(x => x.id === u.id)?.story; if (!st?.p) { box.innerHTML = '<p class="none">This story is not available.</p>'; return; }
-  const lv = level(), top = lv === 'me' ? 4 : +lv, isNew = w => lv === 'me' ? (IX.map[w] ?? 0) >= 5 && !state.cards[D.byWord[w]?.k] : (IX.map[w] ?? 0) > top;
   const n = st.p.reduce((a, p) => a + p.t.filter(w => !isPunct(w)).length, 0);
   box.innerHTML = `${st.pic ? photo(st.pic, '', 'tpic') : ''}<h2 class="ttitle">${esc(st.en)}<span lang="zh-CN">${esc(st.zh || '')}</span></h2><p class="tby">Chapter ${u.i + 1} · ${esc(u.en)} · ${n} words, about ${Math.max(1, Math.round(n / 110))} min</p>
     <div class="trow tall"><button class="btn small tplayall">${icon('play')}<span>Listen along</span></button><button class="btn small ten" aria-pressed="false">English</button></div>
     <div class="tbody">${st.p.map((p, i) => `<div class="tp" data-i="${i}"><div>${line(p, { mark: -1 })}<p class="en" hidden>${esc(p.e)}</p></div>${say(plain(p))}</div>`).join('')}</div>
-    <p class="fine tfoot"><i class="tnewkey"></i>Underlined: ${lv === 'me' ? 'course words you have not met yet' : `words above ${UPTO[lv] || 'your level'}`}. Tap any word for its meaning.</p>
     ${st.qs?.length ? `<h3>Did you follow it?</h3><div class="card tqs"><div class="tround"></div></div>` : ''}`;
-  $$('.tbody .tok', box).forEach(el => { if (isNew(el.dataset.t)) el.classList.add('tnew'); });
   $('.ten', box).onclick = e => { const on = e.currentTarget.getAttribute('aria-pressed') !== 'true'; e.currentTarget.setAttribute('aria-pressed', on); $$('.tbody .en', box).forEach(x => { x.hidden = !on; }); };
   let going = 0;
   const idle = b => { going = 0; $('span', b).textContent = 'Listen along'; b.firstElementChild.outerHTML = icon('play'); $$('.tp.on', box).forEach(x => x.classList.remove('on')); };

@@ -48,8 +48,8 @@
     {
      "p": 14644618,
      "f": "50 70",
-     "s": "这 座 古老 的 建筑 有 金色 的 屋顶 。",
-     "e": "This ancient building has a golden roof.",
+     "s": "这 座 古老 的 建筑 是 金色 的 。",
+     "e": "This ancient building is golden.",
      "hint": "Ancient building with a golden roof"
     },
     {
@@ -214,8 +214,8 @@
     {
      "p": 18886724,
      "f": "35 50",
-     "s": "六 周年 的 蛋糕 上 点 着 蜡烛 。",
-     "e": "The candle is lit on the sixth-anniversary cake.",
+     "s": "这 个 蛋糕 是 为了 六 周年 准备 的 。",
+     "e": "This cake is for the sixth anniversary.",
      "hint": "Candle lit on a sixth-anniversary cake"
     }
    ],
@@ -237,8 +237,8 @@
     {
      "p": 5848595,
      "f": "45 55",
-     "s": "烤鸭 是 北京 最 有名 的 特产 。",
-     "e": "Roast duck is Beijing's most famous speciality.",
+     "s": "这 是 北京 最 有名 的 特产 。",
+     "e": "This is Beijing's most famous speciality.",
      "hint": "Roast duck, Beijing's famous speciality"
     }
    ]
@@ -262,8 +262,8 @@
     {
      "p": 13816958,
      "f": "50 40",
-     "s": "白 胡子 老人 正在 写 书法 。",
-     "e": "The old man with a white beard is doing calligraphy.",
+     "s": "这 位 老人 正在 写 书法 。",
+     "e": "This old man is doing calligraphy.",
      "hint": "White-bearded man doing calligraphy"
     },
     {
@@ -320,15 +320,15 @@
     {
      "p": 6712954,
      "f": "55 55",
-     "s": "爷爷 教 孙子 做 鸟笼 ， 一 代 教 一 代 。",
-     "e": "Grandpa teaches his grandson to make birdcages, one generation teaching the next.",
+     "s": "爷爷 教 孙子 做 东西 ， 一 代 教 一 代 。",
+     "e": "Grandad is teaching his grandson to make things, one generation teaching the next.",
      "hint": "Grandpa passing birdcage-making to grandson"
     },
     {
      "p": 19397216,
      "f": "50 35",
-     "s": "这 座 塔 的 历史 非常 悠久 。",
-     "e": "This pagoda has a very long history.",
+     "s": "这里 的 历史 非常 悠久 。",
+     "e": "This place has a very long history.",
      "hint": "A pagoda with a very long history"
     },
     {
@@ -350,8 +350,8 @@
     {
      "p": 17642882,
      "f": "45 40",
-     "s": "这 个 年代 久远 的 军人 是 用 土 做 的 。",
-     "e": "This soldier from a far-off age is made of clay.",
+     "s": "这 个 年代 久远 的 人 是 用 土 做 的 。",
+     "e": "This figure from long ago is made of clay.",
      "hint": "A clay soldier from long ago"
     },
     {
