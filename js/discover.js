@@ -12,7 +12,7 @@ import { openWord } from './pages.js';
 import { openMade } from './player.js';
 import { span } from './film-time.js';
 import { filmWord, filmStrip } from './film-word.js';
-import { ready, exact, chapters, themeWords, fits } from './find.js';
+import { ready, exact, chapters, themeWords, fits, plainly } from './find.js';
 import { BLOCKS, BLOCK, TEMPLATES, split, minutes, wordsOf, lessonDone, cover, mine, likes, isLiked, like, store, remove, noteSearch, newId, draft, saveDraft, dropDraft, find, link, open, shelf } from './made.js';
 
 const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
@@ -42,7 +42,7 @@ function home() {
     <section class="dfilm glass"><i>${icon('film')}</i><h2>Learn a film or series</h2><a class="btn wide" href="#discover.film">Add subtitles</a></section>
     ${own.length ? `<h3>Yours</h3>${list(own)}` : ''}<h3>Courses</h3>${list(shelf())}</div></div>`;
   const inp = $('#dq'); let t = 0;
-  let note = 0; inp.oninput = () => { q = inp.value; clearTimeout(t); t = setTimeout(results, 140); clearTimeout(note); note = setTimeout(() => noteSearch(q), 1500); };
+  let note = 0; inp.oninput = () => { q = inp.value; clearTimeout(t); t = setTimeout(results, 30); clearTimeout(note); note = setTimeout(() => noteSearch(q), 1500); };
   inp.onkeydown = e => { if (e.key === 'Enter') { inp.blur(); results(); } };
   $('.dideas').onclick = e => { const b = e.target.closest('[data-idea]'); if (!b) return; q = q === b.dataset.idea ? '' : b.dataset.idea; inp.value = q; if (q) noteSearch(q); chime('tap'); results(); };
   $('.disc').addEventListener('click', e => { const w = e.target.closest('[data-word]'), u = e.target.closest('[data-unit]'), m = e.target.closest('[data-makeof]'); if (w) openWord(w.dataset.word); if (u) { e.preventDefault(); toUnit(u.dataset.unit); } if (m) startWith(m.dataset.makeof); });
@@ -54,6 +54,7 @@ async function results() {
   const box = $('.zres'), home = $('.dhome'), mark = ++turn, t = q.trim(); if (!box) return;
   $$('[data-idea]').forEach(b => b.setAttribute('aria-pressed', b.dataset.idea === t));
   if (!t) { box.innerHTML = ''; home.hidden = false; return; }
+  const now = plainly(t); if (now && (now.units.length || now.ws.length)) { home.hidden = true; box.innerHTML = `${now.units.length ? `<h3>Chapters</h3><ul class="zlist card">${now.units.map(u => unitRow(u, now.hits(u))).join('')}</ul>` : ''}${now.ws.length ? `<h3>Words</h3><ul class="zlist card">${now.ws.map(wordRow).join('')}</ul>` : ''}`; }
   let r, made; try { [r, made] = await Promise.all([chapters(t, 4), fits(t, [...mine(), ...likes().filter(x => x.by !== 'Yunhai' && x.by), ...shelf()])]); } catch { box.innerHTML = '<p class="none">Search did not load. Check your connection.</p>'; home.hidden = true; return; }
   if (mark !== turn || !box.isConnected) return;
   const ws = exact(t).slice(0, 3), near = (await themeWords(t, 8)).words.filter(w => !ws.includes(w)).slice(0, 6 - ws.length); if (mark !== turn) return;

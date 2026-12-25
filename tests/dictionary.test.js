@@ -99,7 +99,7 @@ test('our own sentences and meanings are used, and hold no template or empty tex
 });
 test('the first load stays small, and the shards too', () => {
   const kb = f => gzipSync(text(f)).length / 1024;
-  assert.ok(kb('core.json') < 420, 'core: ' + kb('core.json')); assert.ok(kb('index.json') < 1300, 'index: ' + kb('index.json'));
+  assert.ok(kb('c0.json') < 170, 'c0: ' + kb('c0.json')); assert.ok(kb('index.json') < 1300, 'index: ' + kb('index.json'));
   let all = 0; for (const f of readdirSync(DIR, { recursive: true })) { const s = statSync(new URL(f, DIR)); if (s.isFile()) { all += s.size; assert.ok(s.size < 3e6, f); } }
   assert.ok(all < 40e6, 'all ' + all);
 });

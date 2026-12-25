@@ -36,11 +36,11 @@ export function knownPage({ LV, hsk, vocab }) {
     const mine = ++turn, s = q.trim(); if (!s) { hits = []; return paintRes(); }
     // several words typed or pasted here belong in the list view
     // the course's words answer at once, the whole dictionary a moment later the first time
-    if (!dict) { hits = quick(s, 40) || exact(s).slice(0, 40).map(w => ({ w: w.w, p: w.p, g: w.g })); if (hits.length) paintRes(); }
+    const up = quick(s, 30) || exact(s).slice(0, 30).map(w => ({ w: w.w, p: w.p, g: w.g })); if (up.length) { hits = up; paintRes(); res.scrollTop = 0; }
     const r = await search(s, { limit: 40 }).catch(() => null); if (mine !== turn || !res.isConnected) return;
-    const seen = new Set(); hits = (r?.hits.length ? r.hits : r?.near || []).filter(h => !seen.has(h.w) && seen.add(h.w));
+    const seen = new Set(); hits = [...up, ...(r?.hits.length ? r.hits : up.length ? [] : r?.near || [])].filter(h => !seen.has(h.w) && seen.add(h.w));
     if (/^[\u3400-\u9fff]{1,8}$/.test(s) && !hits.some(h => h.w === plain(s))) hits.unshift({ w: s, p: '', g: '' });
-    paintRes(); res.scrollTop = 0;
+    paintRes(); if (!up.length) res.scrollTop = 0;
   };
   inp.oninput = () => { q = inp.value; find(); };
   res.onclick = e => {
@@ -61,7 +61,7 @@ export function knownPage({ LV, hsk, vocab }) {
       + (r.lost.length ? `<h3>Not read</h3><p class="pk-lost">${r.lost.slice(0, 60).map(esc).join('  ')}${r.lost.length > 60 ? ' …' : ''}</p>` : '') + (had.length ? `<h3>Already known<small class="num">${had.length.toLocaleString()}</small></h3>` : '');
     paintBar();
   };
-  let due = 0; ta.oninput = () => { clearTimeout(due); due = setTimeout(sort, 160); };
+  let due = 0; ta.oninput = () => { clearTimeout(due); due = setTimeout(sort, 40); };
   out.onclick = e => { const b = e.target.closest('[data-t]'); if (!b) return; const w = b.dataset.t; off.has(w) ? off.delete(w) : off.add(w); b.setAttribute('aria-pressed', !off.has(w)); paintBar(); };
   /* both */
   const save = () => { keepKnown(); sum(); levels(); };

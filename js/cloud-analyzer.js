@@ -59,7 +59,7 @@ function page(rest = '') {
     if (missing.length) dictApi().then(async d => { for (const w of missing) { const e = await d.entry(w).catch(() => null), g = e?.senses?.[0]?.g; if (g) out.querySelectorAll(`.g[data-w="${CSS.escape(w)}"]`).forEach(el => { el.textContent = g; }); } }, () => {});
   };
   // it answers while the learner types or pastes
-  let due = 0; input.addEventListener('input', () => { A.text = input.value; grow(); clearTimeout(due); due = setTimeout(() => { const v = input.value.trim(); if (/[\u3400-\u9fff]/.test(v)) { if (v !== shown) run(); } else { shown = ''; out.innerHTML = ''; } }, 260); });
+  let due = 0; input.addEventListener('input', () => { A.text = input.value; grow(); clearTimeout(due); due = setTimeout(() => { const v = input.value.trim(); if (/[\u3400-\u9fff]/.test(v)) { if (v !== shown) run(); } else { shown = ''; out.innerHTML = ''; } }, 40); });
   input.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); input.blur(); run(); } });
   clr.onclick = () => { input.value = ''; A.text = ''; shown = ''; out.innerHTML = ''; grow(); input.focus(); };
   $('.ctryrow').onclick = e => { const b = e.target.closest('[data-try]'); if (b) { input.value = TRY[+b.dataset.try]; grow(); run(); } };

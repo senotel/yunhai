@@ -52,7 +52,7 @@ function page(text) {
   const go = () => { const v = input.value.trim(); if (v && v !== text) location.hash = href(v); };
   input.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); input.blur(); go(); } });
   // it answers while the learner types; the address follows, so Back and a shared link still work
-  let due = 0; input.addEventListener('input', () => { $('.cclr').hidden = !input.value; clearTimeout(due); due = setTimeout(() => { const v = input.value.trim(); if (v === text || !out.isConnected) return; if (!/[\u3400-\u9fff]/.test(v)) { if (!v) { text = P.text = ''; out.innerHTML = ''; } return; } text = P.text = v; history.replaceState(history.state, '', href(v)); show(v, out); }, 320); });
+  let due = 0; input.addEventListener('input', () => { $('.cclr').hidden = !input.value; clearTimeout(due); due = setTimeout(() => { const v = input.value.trim(); if (v === text || !out.isConnected) return; if (!/[\u3400-\u9fff]/.test(v)) { if (!v) { text = P.text = ''; out.innerHTML = ''; } return; } text = P.text = v; history.replaceState(history.state, '', href(v)); show(v, out); }, 40); });
   $('.cclr').onclick = () => { input.value = ''; text = P.text = ''; out.innerHTML = ''; $('.cclr').hidden = true; input.focus(); };
   if (!text) { out.innerHTML = ``; return; }
   show(text, out);

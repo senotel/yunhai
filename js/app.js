@@ -19,6 +19,8 @@ import { tabAt } from './tabs.js';
 import { paintDisplay } from './display.js';
 import { $, $$, D, main, loadCourse, nodeOf, dueCards, closeSheet, hidePop } from './core.js';
 import { arrive } from './motion.js';
+import * as DICT from './dictionary.js';
+DICT.core().catch(() => {});   // the common words come over with the course: a first search never waits
 
 /* ---------- routing ---------- */
 // Cloud and Progress are fetched just after the start, so that Learn opens at once; when one is asked for sooner, it is drawn as it lands.
@@ -74,9 +76,10 @@ loadCourse().then(() => {
   let live = false; try { live = !!sessionStorage.getItem('pomron.live'); sessionStorage.setItem('pomron.live', '1'); } catch { /* storage may be blocked */ }
   const [uid, n] = decodeURIComponent(location.hash.slice(1)).split('.');
   if (!live && location.hash && uid !== 'get' && !(D.unit[uid] && nodeOf(uid + '.' + n))) history.replaceState(null, '', location.pathname + location.search);
-  setTimeout(() => import('./speech.js').then(m => m.ahead()).catch(() => {}), 2500);   // what checks speech comes over by itself while the learner does something else
-  // the dictionary too, so that the first search answers at the first letter
-  if (!navigator.connection?.saveData) setTimeout(() => import('./dictionary.js').then(m => m.core()).catch(() => {}), 900), setTimeout(() => (self.requestIdleCallback || setTimeout)(() => { import('./dictionary.js').then(m => m.ready()).catch(() => {}); import('./cloud-lex.js').then(m => m.loadLex()).catch(() => {}); }), 4500);
+  // one after the other, so that nothing fights for the connection: what the other searches read, the whole dictionary, what checks speech, the rare words
+  const idle = self.requestIdleCallback || setTimeout, light = navigator.connection?.saveData;
+  const speech = () => import('./speech.js').then(m => m.ahead()), rest = [() => import('./cloud-lex.js').then(m => m.loadLex()), () => import('./find.js').then(m => m.ready()), () => DICT.core(true), () => import('./cloud-explorer.js').then(m => m.load()), DICT.ready];
+  setTimeout(async () => { for (const f of light ? [] : rest) try { await f(); } catch { /* the page that needs it asks again */ } idle(async () => { try { await speech(); if (!light) await DICT.ahead(); } catch { /* next time */ } }); }, 0);
   ownCards(); filmWords(); start(location.hash, route, onBack, layered); route();
   connect(() => { applyPrefs(); paintDisplay(); ownCards(); redraw(); });
 }).catch(e => { console.error(e); main.innerHTML = '<div class="page"><h1>The course didn’t load</h1><p>Check your connection, then reload the page.</p></div>'; });

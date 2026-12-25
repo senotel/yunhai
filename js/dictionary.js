@@ -4,7 +4,8 @@
 // LEVELS                     [{ n: 1, name: 'HSK 1' }, … { n: 6, name: 'HSK 6' }, { n: 7, name: 'HSK 7 to 9' }, { n: 8, name: 'Beyond HSK' }],
 //                            each with `count` once ready() has resolved. Everywhere below `level` is the number n.
 // ready()                    -> Promise. Loads the search index. Optional: call it when the page opens so the first search is instant.
-// core()                     -> Promise. The 12,288 commonest words only: small, and there long before the whole index.
+// core()                     -> Promise. HSK 1 to 6 only: small, loaded with the course itself. core(true) goes on to the 12,288 commonest words.
+// ahead()                    -> Promise. Everything else, brought over once in the background and kept by the service worker.
 // quick(q, limit = 40)       -> Hit[] | null, at once: the best of those words for q. null until core() is there. search() has the full answer.
 // search(q, { level, limit = 30 })
 //                            -> Promise<{ q, kind, hits: Hit[], more, near: Hit[] }>
@@ -36,7 +37,7 @@
 // credits: string[]          the lines a "Sources" page should show (the licences ask for it)
 
 // VERSION is the fingerprint of data/dict (tools/dict_fast.py writes it): with it in the address a phone keeps a file until the data changes
-const BASE = new URL('../data/dict/', import.meta.url), VERSION = '6211a9bf';
+const BASE = new URL('../data/dict/', import.meta.url), VERSION = '31d0cdc7';
 let read = async f => { const r = await fetch(new URL(`${f}?v=${VERSION}`, BASE)); if (!r.ok) throw new Error(`${f} ${r.status}`); return r.json(); };
 export const useReader = fn => { read = fn; store.clear(); I = P = W = Q = null; };   // for tests: fn(file) -> parsed JSON
 const store = new Map();
@@ -56,7 +57,7 @@ const undelta = s => { if (!s) return []; let a = 0; return s.split(',').map(x =
 const pairs = s => new Map(s.split(' ').map(x => x.split(':')));
 export async function ready() {
   if (I) return;
-  await core(); const d = await get('index.json');
+  await core(true); const d = await get('index.json');
   if (I) return;
   const at = new Int32Array(d.n + 1), text = '\n' + d.words + '\n';   // word i is text.slice(at[i], at[i + 1] - 1)
   for (let i = 0, k = 1; i < d.n; i++) { at[i] = k; k = text.indexOf('\n', k) + 1; at[i + 1] = k; }
@@ -71,7 +72,7 @@ const idAt = pos => { let a = 0, b = I.n; while (a < b - 1) { const m = a + b >>
 const simplify = s => [...s].map(c => I.t2s.get(c) || c).join('');
 const idsOf = w => { const out = []; if (!w || w.includes('\n')) return out; for (let k = -1; (k = I.text.indexOf(`\n${w}\n`, k + 1)) >= 0;) out.push(idAt(k + 1)); return out; };
 async function hit(i) {
-  const [C, cut] = I.cut, near = i < C, g = near ? await get('core.json') : await get(`h/${Math.floor((i - C) / cut)}.json`), k = near ? i : (i - C) % cut;
+  const [C, cut] = I.cut, near = i < C, g = near ? Q.d : await get(`h/${Math.floor((i - C) / cut)}.json`), k = near ? i : (i - C) % cut;
   return { id: i, w: word(i), t: g.t[k] || '', p: g.p[k], level: lv(i), g: g.g[k] };
 }
 
@@ -249,10 +250,16 @@ async function nearest(q, limit) {
 
 // ---------- the commonest words, at once ----------
 const MARK = /[\u0300-\u036f]/g, flat = s => s.toLowerCase().replace(/ü/g, 'v').normalize('NFD').replace(MARK, '').replace(/[^a-z]/g, '');
-export async function core() {
-  if (Q) return; const d = await get('core.json'); if (Q) return;
-  const w = d.w.split('\n'); LEVELS.forEach((l, i) => { l.count = d.starts[i + 1] - d.starts[i]; });
-  Q = { d, w, py: d.p.map(flat), en: d.g.map(g => ' ' + g.toLowerCase().replace(/\([^)]*\)/g, '')) };
+const add = (d, n = Q.w.length) => { Q.w.push(...d.w.split('\n')); Q.d.p.push(...d.p); Q.d.g.push(...d.g); for (const k in d.t) Q.d.t[+k + n] = d.t[k]; Q.py.push(...d.p.map(flat)); Q.en.push(...d.g.map(g => ' ' + g.toLowerCase().replace(/\([^)]*\)/g, ''))); };
+export async function core(more = false) {
+  if (!Q) { const d = await get('c0.json'); if (!Q) { LEVELS.forEach((l, i) => { l.count = d.starts[i + 1] - d.starts[i]; }); Q = { d: { starts: d.starts, p: [], g: [], t: {} }, w: [], py: [], en: [], all: false }; add(d); } }
+  if (more && !Q.all) { const d = await get('c1.json'); if (!Q.all) { Q.all = true; add(d); } }
+}
+export async function ahead(kept = 'yunhai.dict') {
+  const n = globalThis.navigator?.connection; if (n?.saveData || (n && n.effectiveType !== '4g') || !navigator.serviceWorker?.controller || localStorage.getItem(kept) === VERSION) return;
+  await ready(); const [C, cut] = I.cut, fs = [...Array(Math.ceil((I.n - C) / cut)).keys()].map(k => `h/${k}.json`).concat((await get('en/list.json')).map(s => `en/${s}.json`));
+  for (const f of fs) { while (document.hidden) await new Promise(r => setTimeout(r, 4000)); const r = await fetch(new URL(`${f}?v=${VERSION}`, BASE), { priority: 'low' }); if (!r.ok) return; await r.arrayBuffer(); }
+  localStorage.setItem(kept, VERSION);
 }
 export function quick(q, limit = 40) {
   if (!Q) return null; const s = String(q ?? '').normalize('NFC').trim().toLowerCase(), { d, w, py, en } = Q, n = w.length, by = [[], [], [], [], []]; if (!s) return [];

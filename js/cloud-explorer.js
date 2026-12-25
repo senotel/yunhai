@@ -4,13 +4,14 @@ import { stop } from './audio.js';
 import { icon } from './icons.js';
 import { top } from './ui.js';
 import { $, main, esc, say, hidePop } from './core.js';
+import { quick } from './dictionary.js';
 import { loadLex, levelName } from './cloud-lex.js';
 import { explore, find, groupsByLevel } from './cloud-explore.js';
 import { zline, lv } from './cloud-ui.js';
 
 let DATA = null, P = null;
 const get = u => fetch(u).then(r => { if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); });
-const load = () => DATA ? Promise.resolve(DATA) : P || (P = Promise.all([get('data/cloud-explorer.json'), get('data/cloud-rel.json').catch(() => ({ syn: {}, ant: {} })), loadLex().catch(() => null)])
+export const load = () => DATA ? Promise.resolve(DATA) : P || (P = Promise.all([get('data/cloud-explorer.json'), get('data/cloud-rel.json').catch(() => ({ syn: {}, ant: {} })), loadLex().catch(() => null)])
   .then(([ex, rel, lex]) => DATA = { ex, rel, lex }, e => { P = null; throw e; }));
 const href = w => '#cloud.explorer.' + encodeURIComponent(w);
 const ui = { q: '' };
@@ -24,6 +25,7 @@ function home() {
   const input = $('#xfind'), res = $('.xres'); let turn = 0;
   const paint = async () => {
     const q = input.value.trim(), t = ++turn; ui.q = input.value; $('.clr').hidden = !q;
+    if (q && !DATA) { const h = quick(q, 20); if (h?.length) res.innerHTML = `<ul class="nodes wl dhits">${h.map(x => row({ ...x, lv: x.level })).join('')}</ul>`; }   // the first seconds after a first visit
     let d; try { d = await load(); } catch { return fail(paint); }
     if (t !== turn || !res.isConnected) return;
     if (!q) {

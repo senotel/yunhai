@@ -52,6 +52,11 @@ export async function themeWords(q, n = 40) {
   return { sure, words: own().map(w => [near(vs, X.word.get(w.k) || vs[0]) + (first.get(w.k) || 0) - (LINK.test(w.g) ? .35 : 0), w]).sort((a, b) => b[0] - a[0]).slice(0, n).map(x => x[1]) };
 }
 // chapters for a word or a theme, best first. Never empty: when nothing was understood, sure is false and the course's own order answers.
+// before the vectors are here (the first seconds of a first visit): the words typed, their chapters, and chapters whose name has it
+export function plainly(q, n = 3) {
+  if (X) return null; const t = q.trim().toLowerCase().replace(/s$/, ''), ws = exact(q), us = [...new Set([...D.units.filter(u => (t.length > 2 && u.en.toLowerCase().includes(t)) || (HAN.test(t) && u.zh.includes(t))), ...ws.map(w => D.unit[w.u])])].filter(Boolean).slice(0, n);
+  return { ws: ws.slice(0, 3), units: us, hits: u => ws.filter(w => w.u === u.id).slice(0, 4) };
+}
 export async function chapters(q, n = 4) {
   await ready(); const { vs, sure } = aim(q), ex = exact(q).slice(0, 6), t = q.trim().toLowerCase().replace(/s$/, '');
   const top = vs.length ? (await themeWords(q, 24)).words : ex, pts = {}; top.forEach((w, i) => { pts[w.u] = (pts[w.u] || 0) + .09 * (1 - i / 30); }); ex.forEach((w, i) => { pts[w.u] = (pts[w.u] || 0) + (i ? .06 : .2); });

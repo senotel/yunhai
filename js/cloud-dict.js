@@ -53,9 +53,14 @@ function home() {
     const q = find.value.trim(); ui.q = find.value; $('.clr').hidden = !q; const t = ++turn;
     // the commonest words answer at once; the whole dictionary replaces them when it takes longer than a blink
     if (!q) { DICT.core().then(() => { if (t === turn && res.isConnected) idle(DICT); }).catch(() => {}); return void api().then(d => { if (d !== DICT && t === turn && res.isConnected) idle(d); }, () => { if (t === turn && res.isConnected) fail(paint); }); }
-    const full = api().then(d => d.search(q, { limit: 40 })); let done = false, up = []; full.then(() => { done = true; }, () => {});
-    const soon = () => { if (done || t !== turn || !res.isConnected) return; const h = DICT.quick(q) || exact(q).slice(0, 40).map(w => ({ w: w.w, p: w.p, g: w.g, level: 5 })); if (h?.length) { up = h; res.innerHTML = `<p class="tot num">&nbsp;</p><ul class="nodes wl">${h.map(row).join('')}</ul>`; } };
-    setTimeout(() => { soon(); if (!DICT.quick(q)) DICT.core().then(soon, () => {}); }, 30);
+    // while someone types, only the quick answer; the full one once the typing rests
+    const full = new Promise(r => setTimeout(r, DICT.quick(q)?.length ? 120 : 0)).then(() => t === turn ? api().then(d => d.search(q, { limit: 40 })) : new Promise(() => {})); let done = false, up = []; full.then(() => { done = true; }, () => {});
+    const soon = () => { if (done || t !== turn || !res.isConnected) return; const h = DICT.quick(q) || exact(q).slice(0, 40).map(w => ({ w: w.w, p: w.p, g: w.g, level: 5 })); if (!h?.length) return;
+      // what fits on the screen now, the rest a moment later
+      up = h.slice(0, 12); res.innerHTML = `<p class="tot num">&nbsp;</p><ul class="nodes wl">${up.map(row).join('')}</ul>`;
+      if (h.length > 12) setTimeout(() => { if (t !== turn || done || !res.isConnected) return; up = h; $('.wl', res)?.insertAdjacentHTML('beforeend', h.slice(12).map(row).join('')); }, 60);
+    };
+    soon(); if (!DICT.quick(q)) DICT.core().then(soon, () => {});
     let r; try { r = await full; } catch { if (t === turn && res.isConnected && !$('.wl', res)) fail(paint); return; }
     if (t !== turn || !res.isConnected) return;
     // what is already on the screen stays where it is, the rest joins below; only the very word that was typed may still go first
@@ -67,8 +72,7 @@ function home() {
     if (r.hits.length) res.innerHTML = `<p class="tot num">${(r.hits.length + r.more).toLocaleString()} ${r.hits.length + r.more === 1 ? 'match' : 'matches'}</p><ul class="nodes wl">${r.hits.map(row).join('')}</ul>${r.more ? `<p class="fine dmore">Showing the best ${r.hits.length}. Type more to narrow it down.</p>` : ''}`;
     else res.innerHTML = `<div class="blank"><h2>No match for “${esc(q)}”</h2><p>Search by character, by pinyin with or without tones, or by an English meaning.</p></div>${r.near?.length ? `<h3>Did you mean</h3><ul class="nodes wl">${r.near.map(row).join('')}</ul>` : ''}`;
   };
-  let timer = 0;
-  find.oninput = () => { clearTimeout(timer); timer = setTimeout(paint, 25); };
+  find.oninput = paint;
   find.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); const a = $('.wl .go', res); if (a) a.click(); } else if (e.key === 'Escape' && find.value) { find.value = ''; paint(); } };
   $('.clr').onclick = () => { find.value = ''; paint(); find.focus(); };
   paint(); if (fine) find.focus({ preventScroll: true });
