@@ -37,7 +37,7 @@
 // credits: string[]          the lines a "Sources" page should show (the licences ask for it)
 
 // VERSION is the fingerprint of data/dict (tools/dict_fast.py writes it): with it in the address a phone keeps a file until the data changes
-const BASE = new URL('../data/dict/', import.meta.url), VERSION = '31d0cdc7';
+const BASE = new URL('../data/dict/', import.meta.url), VERSION = 'fa82edc5';
 let read = async f => { const r = await fetch(new URL(`${f}?v=${VERSION}`, BASE)); if (!r.ok) throw new Error(`${f} ${r.status}`); return r.json(); };
 export const useReader = fn => { read = fn; store.clear(); I = P = W = Q = null; };   // for tests: fn(file) -> parsed JSON
 const store = new Map();
