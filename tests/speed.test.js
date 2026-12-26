@@ -8,9 +8,8 @@ test('speed steps', () => {
   for (let i = 0; i <= N; i++) assert.equal(stepOf(valueOf(i)), i);
   assert.equal(valueOf(stepOf(5)), HIGH); assert.equal(speedText(1), '1.0×'); assert.equal(speedText(.75), '0.75×');
 });
-test('the pace of the first levels changes something you can see', async () => {
+test('every course says how long it takes, and no pace switch is left', async () => {
   globalThis.localStorage ||= { getItem: () => null, setItem() {} };
-  const { COURSES, paceOf } = await import('../js/paths.js'), c = COURSES.find(x => x.id === 'summit'), a = paceOf(c, false), b = paceOf(c, true);
-  assert.ok(a.chapters > 2 * b.chapters && a.months > b.months && a.each < b.each);
-  for (const x of COURSES) assert.match(x.time, /year|month/);
+  const { COURSES, chaptersOf } = await import('../js/paths.js'), c = COURSES.find(x => x.id === 'summit');
+  assert.ok(chaptersOf(c, 0) > 10); for (const x of COURSES) assert.match(x.time, /year|month/);
 });

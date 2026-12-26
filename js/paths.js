@@ -10,7 +10,7 @@ export const SHAPES = {
   // Summit levels 1 to 3. One real purpose a chapter, six to eight words, more time on sounds; the last stop but one is the purpose itself
   steps: [['The goal', 'target', 'See the moment you will be able to handle'], ['New words', 'learn', 'Three or four words, heard first'], ['Sounds', 'sound', 'Say them right from the start'], ['Listening', 'headphones', 'Know them by ear'],
     ['New words', 'learn', 'Three or four more'], ['Sentences', 'practice', 'One pattern, built piece by piece'], ['Writing', 'pencil', 'Two characters by hand'], ['Speaking', 'speaking', 'Say the whole thing'], ['The moment', 'flag', 'Do what the chapter promised'], ['Recall check', 'cards', 'Keep it']],
-  // Summit levels 4 to 9, and levels 1 to 3 on the fast track: the finished blueprint of level 5
+  // Summit levels 4 to 9: the finished blueprint of level 5
   core: [['New words', 'learn', 'Meet four to six words'], ['Listening', 'headphones', 'Know them by ear alone'], ['New words', 'learn', 'Meet the next ones'], ['Sentences', 'practice', 'Build whole sentences'], ['Teacher talk', 'talk', 'Tell apart what gets confused'], ['Writing', 'pencil', 'Characters by hand'],
     ['Replies', 'tip', 'Choose what to say back'], ['Pictures', 'pictures', 'Say what you see'], ['Dialogue', 'dialogue', 'Follow two people talking'], ['Speaking', 'speaking', 'Say it from memory'], ['Story', 'story', 'Read on your own'], ['Recall check', 'cards', 'Keep it']],
   // Summit Intensive: the test comes first, and only what it finds missing is taught
@@ -70,11 +70,8 @@ export const current = () => courseOf(state.opt.course) || COURSES[0];
 export const chosen = () => !!courseOf(state.opt.course);
 export const choose = id => setOption('course', id);
 export const made = c => c.stages.some(s => s.live);
-// levels 1 to 3 of Summit go at a slower pace of their own, or, on the fast track, like level 5
-export const fast = () => state.opt.fast === 1;
-export const shapeOf = (c, s) => SHAPES[s.shape === 'steps' && fast() ? 'core' : s.shape || c.shape];
-// what the pace changes, in numbers. EACH: new words a chapter (levels 4 and 5 teach about 17); a month is thirty chapters, one a day
-const EACH = [7, 17];
-export const chaptersOf = (c, i, f = fast()) => Math.ceil((c.stages[i].words - (c.stages[i - 1]?.words || 0)) / EACH[+f]);
-export function paceOf(c, f = fast()) { const n = c.stages.reduce((a, s, i) => a + (s.shape === 'steps' ? chaptersOf(c, i, f) : 0), 0); return { each: EACH[+f], chapters: n, months: Math.round(n / 30) }; }
+// levels 1 to 3 of Summit go at a slower pace of their own (whoever wants it quicker takes Summit Intensive)
+export const shapeOf = (c, s) => SHAPES[s.shape || c.shape];
+const EACH = 7;   // new words a chapter there; levels 4 and 5 teach about 17
+export const chaptersOf = (c, i) => Math.ceil((c.stages[i].words - (c.stages[i - 1]?.words || 0)) / EACH);
 export const picture = c => `img/courses/${c.id}.webp`;

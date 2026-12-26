@@ -218,3 +218,5 @@ nav#tabs .ic{width:24px;height:24px;transition:transform var(--d-slow) var(--spr
 :is(.dheart,.hm,.dcred,.chead,.tcards,.starts a,.seg button,.costages a,nav#tabs a .ic){transition:scale var(--d-base) var(--spring-soft),color var(--d-base)}
 :is(.dheart,.hm,.starts a,.seg button):is(:active,.dn){scale:.92;transition-duration:var(--d-press)}:is(.dcred,.chead,.tcards,.costages a):is(:active,.dn){scale:.975;transition-duration:var(--d-press)}
 nav#tabs a:is(:active,.dn) .ic{scale:.86;transition-duration:var(--d-press)}
+/* a row pressed: the whole line goes down, its star or tick with it (js/press.js) */
+.dnr{background:var(--fill)!important;border-radius:var(--r-md);box-shadow:none!important}.dnr>.dn:not(#z){background:none!important}.nodes li>:is(a,button).dn{border-radius:var(--r-md)}

@@ -12,14 +12,24 @@ const watch = t0 => { drawn = false; const f = () => { if (t0 !== lastAt) return
 const moving = new WeakMap();
 // the shrink is about the same number of points on any button, so a small one and a wide one feel equally deep
 const depth = x => { const w = Math.max(x.offsetWidth || 44, 44); return Math.min(.96, Math.max(.9, 1 - 17 / w)); };
-function down(x) {
-  x.classList.add('dn'); at = lastAt = performance.now(); last = x; watch(at); if (x.matches(OWN) || calm() || !x.animate) return;
+// A row with something of its own beside it (a star, a tick) is two controls on one line. Press the row and the whole line goes down, never
+// just the part that is the link. A control that is drawn as a button of its own moves alone.
+const bare = x => { const s = getComputedStyle(x); return s.boxShadow === 'none' && s.backgroundImage === 'none' && /^(transparent|rgba\(.*, 0\))$/.test(s.backgroundColor); };
+export function face(x) {
+  const p = x.parentElement; if (!p || p.matches('body,main,.page,.seg,p,header,nav') || !p.childElementCount || x.matches('.btn')) return x;
+  const a = x.getBoundingClientRect(), b = p.getBoundingClientRect();
+  return a.width > b.width * .45 && a.width < b.width - 8 && b.height < a.height * 1.5 && b.height < 200 && bare(x) ? p : x;
+}
+const faces = new WeakMap();
+function down(b) {
+  const x = faces.get(b)?.contains(b) && faces.get(b) !== b ? faces.get(b) : face(b); faces.set(b, x); if (x !== b) x.classList.add('dnr');
+  b.classList.add('dn'); at = lastAt = performance.now(); last = b; watch(at); if (b.matches(OWN) || calm() || !x.animate) return;
   const from = moving.get(x) ? getComputedStyle(x).scale : '1'; moving.get(x)?.cancel();
   const a = x.animate({ scale: [from === 'none' ? '1' : from, String(depth(x))] }, { duration: 55, easing: 'cubic-bezier(.2,.8,.4,1)', fill: 'forwards' }); a.startTime = performance.now(); moving.set(x, a);   // its clock starts at the touch, not at the next picture
 }
-function up(x) {
-  x.classList.remove('dn'); const a = moving.get(x); if (!a) return; moving.delete(x); const s = getComputedStyle(x).scale; a.cancel(); if (!x.isConnected || s === 'none') return;
-  const b = x.animate({ scale: [s, '1.022', '.996', '1'], offset: [0, .42, .74, 1] }, { duration: 340, easing: 'cubic-bezier(.3,.7,.4,1)' }); moving.set(x, b); b.onfinish = () => { if (moving.get(x) === b) moving.delete(x); };
+function up(b) {
+  const x = faces.get(b) || b; b.classList.remove('dn'); x.classList.remove('dnr'); const a = moving.get(x); if (!a) return; moving.delete(x); const s = getComputedStyle(x).scale; a.cancel(); if (!x.isConnected || s === 'none') return;
+  const c = x.animate({ scale: [s, x === b ? '1.022' : '1.006', '.996', '1'], offset: [0, .42, .74, 1] }, { duration: 340, easing: 'cubic-bezier(.3,.7,.4,1)' }); moving.set(x, c); c.onfinish = () => { if (moving.get(x) === c) moving.delete(x); };
 }
 function drop() { clearTimeout(timer); if (el) up(el); el = last = null; }
 addEventListener('pointerdown', e => {
