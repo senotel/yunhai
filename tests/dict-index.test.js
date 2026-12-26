@@ -13,3 +13,7 @@ test('everyday words are there at once, and slips are mended to American spellin
   const ix = read('index.json'), first = new Set(ix.words.split('\n').slice(0, ix.cut[0])), w = new Set(read('fix.json').w.split(' '));
   assert.deepEqual([...'一二三四五六日'].map(d => '星期' + d).filter(d => !first.has(d)), []); assert.deepEqual(['criticize', 'realize', 'recognize', 'color', 'travel', 'clean'].filter(x => !w.has(x)), []); assert.equal(read('fix.json').z.length, w.size);
 });
+test('a meaning put into American words is found by those words', () => {
+  const ws = read('index.json').words.split('\n');
+  for (const [k, w] of [['elementary school pupil', '小学生'], ['flashlight', '手电筒'], ['sick', '生病'], ['elementary school', '小学']]) assert.ok(open(read(`en/${k.slice(0, 2)}.json`)[k] || '').flat().includes(ws.indexOf(w)), k);
+});
