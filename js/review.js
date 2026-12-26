@@ -1,5 +1,6 @@
 // Flashcards: what to review is chosen first. Any mix of the learner's own words (due, weakest, starred, new), chapters of the course
 // and card sets of their own; the choice is kept for next time. Route: #cards (#allwords opens it on Chapters).
+import { bdg } from './tab-badge.js';
 import { state, setOption } from './store.js';
 import { icon } from './icons.js';
 import { chime } from './sfx.js';
@@ -44,7 +45,7 @@ export function reviewPage(route) {
   main.innerHTML = `<div class="page picker rvp"><h1 class="big">Review</h1>${seg('What to review', 'rvt', [['you', 'For you'], ['chap', 'Chapters'], ['sets', 'Your sets']], tab)}<div class="rvb"></div>
     <footer class="pf glass"><button class="drop rmode" aria-label="Mode"><em></em>${icon('down')}</button><button class="drop rcount" aria-label="Number of cards"><em class="num"></em>${icon('down')}</button><button class="btn main begin"></button></footer></div>`;
   const body = $('.rvb'), outline = () => D.outline.find(x => x.n === unit);
-  const row = (id, pic, name, n, more = '') => `<li data-id="${esc(id)}"><div class="ur"><button class="un">${pic}<span><b>${esc(name)}</b></span><em class="num">${n.toLocaleString('en')}</em></button>${more}${box(id)}</div></li>`;
+  const row = (id, pic, name, n, more = '') => `<li data-id="${esc(id)}"><div class="ur"><button class="un">${pic}<span><b>${esc(name)}</b></span>${id === 'due' ? bdg(n) : `<em class="num">${n.toLocaleString('en')}</em>`}</button>${more}${box(id)}</div></li>`;
   const draw = () => {
     if (tab === 'you') body.innerHTML = `<ul class="units">${YOU.map(([id, t, ic]) => [id, t, ic, wordsOf(id).length]).filter(x => x[3]).map(([id, t, ic, n]) => row(id, `<i class="sq">${icon(ic)}</i>`, t, n)).join('')}</ul>`;
     else if (tab === 'chap') body.innerHTML = `<div class="srow"><button class="drop sect"><span>${esc(outline().en)}</span>${icon('down')}</button><button class="btn soft small all"></button></div>

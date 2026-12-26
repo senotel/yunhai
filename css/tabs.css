@@ -22,7 +22,10 @@ nav#tabs[data-hold] a .ic,nav#tabs[data-hold] a span{transition:none}
 nav#tabs[data-hold] a{color:var(--ink2)}nav#tabs[data-hold] a[data-over]{color:var(--tint)}
 nav#tabs a:focus-visible{outline-offset:-2px}
 /* something new in the inbox */
-#tabs a[data-new]::after{content:"";position:absolute;top:7px;left:calc(50% + 9px);width:8px;height:8px;border-radius:50%;background:var(--crimson)}
 /* Text that scrolls under the bar must not fight the labels: a deeper blur and a faint neutral veil. Still colourless glass. */
 nav#tabs{-webkit-backdrop-filter:blur(26px) saturate(1.3);backdrop-filter:blur(26px) saturate(1.3);background:linear-gradient(155deg,var(--g1),var(--g2) 46%,var(--g2) 64%,var(--g1)),light-dark(#f4f4f5b8,#141416b8)}
 @media(prefers-reduced-transparency:reduce){nav#tabs{background:var(--solid);-webkit-backdrop-filter:none;backdrop-filter:none}}
+/* the number on a tab, and the same number on the control that clears it (js/tab-badge.js) */
+.bdg{position:absolute;top:-4px;right:-4px;min-width:20px;padding:0 6px;border-radius:10px;background:var(--crimson);color:#fff;font:500 12px/20px Geist,sans-serif;letter-spacing:0;text-align:center;pointer-events:none}
+#tabs .bdg{top:3px;right:auto;left:calc(50% + 7px);min-width:18px;padding:0 5px;border-radius:9px;font-size:11px;line-height:18px}
+.tcinfo .tcgo,.round.bell{position:relative}.units em.bdg{position:static;color:#fff}

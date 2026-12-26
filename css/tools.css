@@ -20,7 +20,7 @@
 .ttool{position:relative;display:flex;border-radius:var(--r-lg);transition:transform var(--d-base) var(--spring-soft)}
 .ttool.dn{transform:scale(.975);transition-duration:var(--d-press)}
 /* flashcards lead: the card that needs you most lies on a small pile, the count beside it, one button */
-.tcards{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:18px;align-items:center;padding:22px 20px 0;border-radius:var(--r-xl);margin-bottom:4px}
+.tcards{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:18px;align-items:center;padding:22px 20px 0;border-radius:var(--r-xl)}
 .tcstack{position:relative;width:112px;height:144px;margin:6px 6px 6px 8px;flex:none}
 .tcstack i,.tcstack span{position:absolute;inset:0;border-radius:20px;background:var(--solid)}
 .tcstack i:nth-child(1){rotate:-10deg;translate:-7px 3px;background:color-mix(in srgb,var(--solid),var(--paper) 46%);box-shadow:var(--sh-1)}
@@ -32,7 +32,7 @@
 .tcdue{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 8px;margin:2px 0 4px;line-height:1.05}.tcdue b{font-size:52px;font-weight:500;letter-spacing:-.055em}.tcdue span{font-size:var(--t-xl);font-weight:500;letter-spacing:-.03em;line-height:1.2}
 .tcsay{margin:0 0 14px;font-size:var(--t-sm);line-height:1.35;color:var(--ink2);text-wrap:pretty}.tcgo{width:100%}
 .tools h3.tsec{margin:26px 4px 12px}
-.tcards{padding-bottom:22px}.tct{font-size:var(--t-xl);font-weight:500;letter-spacing:-.03em}.tcinfo .tcgo{margin-top:14px}.tcstack{display:block}
+.tcards{padding-bottom:22px;margin-bottom:18px}.tct{font-size:var(--t-xl);font-weight:500;letter-spacing:-.03em}.tcinfo .tcgo{margin-top:14px}.tcstack{display:block}
 @media(max-width:379px){.tcards{column-gap:14px;padding:20px 16px 20px}.tcstack{width:96px;height:124px;margin-left:6px}.tcstack b{font-size:35px}.tcstack b.n3{font-size:27px}.tcstack b.n4{font-size:21px}.tcstack b.n5{font-size:17px}.tcdue b{font-size:46px}}
 @media(min-width:900px){.tcards{column-gap:34px;padding:30px 34px}.tcstack{width:150px;height:192px;margin:10px 14px 10px 18px}.tcstack b{font-size:54px}.tcstack b.n3{font-size:42px}.tcstack b.n4{font-size:32px}.tcstack b.n5{font-size:25px}.tcdue b{font-size:76px}}
 .tgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
@@ -138,4 +138,6 @@
 @media(prefers-reduced-motion:reduce){.tin :not(.tqs)>.tfb{animation:none}}
 
 /* under Cloud's own tools */
-.tpart{margin-top:44px}.tpart .tsec2{margin:0 4px 14px;font-size:var(--t-2xl);font-weight:500;letter-spacing:-.035em;line-height:1.1}.tlev{margin-top:22px}
+.tpart{margin-top:44px}.tpart .tsec2{margin:0 4px;font-size:var(--t-2xl);font-weight:500;letter-spacing:-.035em;line-height:1.1}.tlev{margin-top:14px}
+.rvp .begin{white-space:nowrap}
+@media(max-width:340px){.rvp .begin{padding-inline:15px;font-size:15px}}

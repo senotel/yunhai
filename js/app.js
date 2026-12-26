@@ -20,6 +20,7 @@ import { settings, inbox, applyPrefs, unread } from './settings.js';
 import { setPage, ownCards } from './sets.js';
 import { filmWords } from './made.js';
 import { tabAt } from './tabs.js';
+import { show } from './tab-badge.js';
 import { paintDisplay } from './display.js';
 import { $, $$, D, main, loadCourse, nodeOf, dueCards, closeSheet, hidePop } from './core.js';
 import { arrive } from './motion.js';
@@ -37,8 +38,7 @@ const PAGES = { learn, courses: coursesPage, cards: () => reviewPage(), allwords
 const TAB = { learn: 'learn', courses: 'learn', cards: 'cloud', allwords: 'cloud', set: 'cloud', words: 'cloud', tools: 'cloud', cloud: 'cloud', discover: 'discover', get: 'discover', progress: 'progress', week: 'progress', month: 'progress', navigator: 'learn', me: 'me', settings: 'me', inbox: 'me' };
 let navi = null; let page = '', key = '', tab = 'learn', scrolls = {};
 function badge() {
-  const n = dueCards().length, b = $('#due'); b.hidden = !n; b.textContent = n > 99 ? '99+' : n;
-  $('#tabs a[data-i=me]').toggleAttribute('data-new', unread() > 0);
+  const n = dueCards().length, m = unread(); show('cloud', n); show('me', m);
 }
 function route({ back = false } = {}) {
   const h = here() || 'learn', [uid, ...more] = h.split('.'), rest = more.join('.');

@@ -1,4 +1,5 @@
 // The Words tab and the Me tab.
+import { bdg } from './tab-badge.js';
 import { ahead } from './calendar.js';
 import { planCard } from './plan-page.js';
 import { state, today } from './store.js';
@@ -173,7 +174,7 @@ export function me() {
   const stat = (n, label, ic, href, cls = '') => `<a class="${cls}" href="${href}"><b class="num" data-n="${n}">${n.toLocaleString()}</b><span>${icon(ic)}${label}</span>${icon('right')}</a>`;
   // medals: one row for each unit, six chapters across; units not reached yet wait behind "Show all"
   const shown = Math.min(D.outline.length, Math.max(2, cur.th + 1));
-  main.innerHTML = `<div class="page me"><header class="mtop"><a class="round bell" href="#inbox" aria-label="Notifications${news ? `, ${news} new` : ''}">${icon('bell')}${news ? '<i class="dotn"></i>' : ''}</a><a class="round" href="#settings" aria-label="Settings">${icon('gear')}</a></header>
+  main.innerHTML = `<div class="page me"><header class="mtop"><a class="round bell" href="#inbox" aria-label="Notifications${news ? `, ${news} new` : ''}">${icon('bell')}${bdg(news)}</a><a class="round" href="#settings" aria-label="Settings">${icon('gear')}</a></header>
     <div class="cols"><div class="col">
     <div class="mwho">${avatar('big')}<h1>${name ? esc(name) : 'Me'}</h1><p>Chapter ${cur.i + 1} of ${D.units.length}</p></div>
     <section class="card mhero" aria-label="Progress"><div class="stats">${stat(S.n, 'day streak', 'flame', '#streak', did && S.n ? 'alive' : '')}${stat(pts, 'XP', 'bolt', '#xp', pts ? 'gilt2' : '')}${stat(met, `of ${total.toLocaleString()} words`, 'words', '#words')}${stat(got, `of ${D.units.length} medals`, 'medal', '#me-medals')}</div>

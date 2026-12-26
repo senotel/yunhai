@@ -1,5 +1,6 @@
 // Settings (profile, learning, display and sound, appearance, data, about) and the inbox with its reminder choices.
 // Display, text size, voice speed and sound effects are the same panel a lesson opens (display.js): one place holds them.
+import { show } from './tab-badge.js';
 import { state, sync, setOption, save, exportCode, importCode, eraseAll } from './store.js';
 import { streaks, dayKey, numKey, dayNum } from './streak.js';
 import { icon } from './icons.js';
@@ -151,6 +152,6 @@ export function inbox() {
     if (st) { setOption('ntFrom', hourFrom() + +st.dataset.c); paint(); mark(); }
   };
   // what has been seen stops being new: the dot on the tab clears, the rows keep their mark until the page is left
-  const mark = () => { const ids = notices().map(n => n.id); if (ids.some(id => !readIds().includes(id)) || readIds().some(id => !ids.includes(id))) { state.opt.read = ids; state.opt.t = Date.now(); save(); } $('#tabs a[data-i=me]').toggleAttribute('data-new', unread() > 0); };
+  const mark = () => { const ids = notices().map(n => n.id); if (ids.some(id => !readIds().includes(id)) || readIds().some(id => !ids.includes(id))) { state.opt.read = ids; state.opt.t = Date.now(); save(); } show('me', unread()); };
   mark();
 }

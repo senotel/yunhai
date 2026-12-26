@@ -1,11 +1,11 @@
 // Cloud: the language intelligence hub. The Cloud Translator leads; Dictionary, Explorer and Sentence Analyzer stand beside it.
 // Routes: #cloud, #cloud.translate, #cloud.dictionary(.word), #cloud.explorer(.word), #cloud.analyzer(.text), #cloud.check
 // The translator's model is one function in js/cloud-model.js. What is remembered lives under pomron.cloud (js/cloud-store.js).
-import { toolsPart } from './tools.js';
+import { toolsPart, cardsHero } from './tools.js';
 import { stop } from './audio.js';
 import { icon } from './icons.js';
 import { top, ask } from './ui.js';
-import { $, $$, main, esc, say, openSheet, closeSheet, hidePop } from './core.js';
+import { $, $$, main, esc, say, openSheet, closeSheet, hidePop, dueCards } from './core.js';
 import { MODES, LANGS, modeName, translate, loadExamples, examplesNow } from './cloud-model.js';
 import { C, keep, remember, isSaved, toggleSaved, clearHistory } from './cloud-store.js';
 import { loadLex } from './cloud-lex.js';
@@ -36,12 +36,12 @@ const TOOLS = [
 const SHOW = 'eat';   // the line the hub plays with
 function hub() {
   stop(); const part = toolsPart();
-  main.innerHTML = `<div class="page cl chub"><h1 class="big">Cloud</h1>
+  main.innerHTML = `<div class="page cl chub"><h1 class="big">Cloud</h1>${cardsHero()}
     <section class="chero glass" aria-label="Cloud Translator">
       <a class="chead" href="#cloud.translate"><i class="ymk" aria-hidden="true"></i><span><b>Cloud Translator</b></span>${icon('right')}</a>
       <div class="cdemo" aria-live="polite"><p class="cden"></p><div class="cdzh"></div></div>
       ${dialHTML(MODES, C.mode)}
-      <a class="btn main wide cgo" href="#cloud.translate">Translate something</a>
+      <a class="btn${dueCards().length ? '' : ' main'} wide cgo" href="#cloud.translate">Translate something</a>
     </section>
     <div class="ctiles">${TOOLS.filter(t => SUB[t[0]] && (t[0] !== 'check' || online())).map(([r, g, name]) => `<a class="ctile glass" href="#${SUB[r] ? 'cloud.' + r : r === 'dictionary' ? 'words' : 'cloud.' + r}"><b class="cg" lang="zh-CN" aria-hidden="true">${g}</b><span><b>${name}</b></span></a>`).join('')}</div>${part.html}</div>`; part.bind();
   const zh = $('.cdzh'), en = $('.cden');
