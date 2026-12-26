@@ -1,0 +1,13 @@
+name: farm
+on: { push: { branches: [farm/go] } }
+permissions: { contents: write }
+jobs:
+  part:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy: { fail-fast: false, max-parallel: 20, matrix: { i: [0, 1, 2, 3, 4, 5, 6, 7] } }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - run: bash run.sh l5 ${{ matrix.i }}
+        env: { TOKEN: "${{ github.token }}" }
