@@ -4,7 +4,7 @@
 import { state } from './store.js';
 const clips = {}, indexes = {}, packs = new Map(), urls = new Map(), normal = {};
 const json = u => indexes[u] ||= fetch(u).then(r => { if (!r.ok) throw 0; return r.json(); }).catch(() => { delete indexes[u]; return {}; }).then(ix => {
-  for (const [pack, rows] of Object.entries(ix)) { let at = 0; for (const [text, len, person] of rows) { if (len) clips[text] ||= [pack, at, len, person]; at += len; if (text[0] !== '~') normal[pack] = at; } }
+  for (const [pack, rows] of Object.entries(ix)) { let at = 0; for (const [text, len, person] of rows) { if (len && (!clips[text] || pack === 'camp')) clips[text] = [pack, at, len, person]; at += len; if (text[0] !== '~') normal[pack] = at; } }
 });
 export const loadVoice = n => json(`data/voice${n}.json`);
 // where every recording of the course is: small, brought over once the app is open, so that a word of any chapter can be said on any page

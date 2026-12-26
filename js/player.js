@@ -851,7 +851,7 @@ const STEPS = {
     };
   }
 };
-Object.assign(STEPS, campSteps({ run: () => run, ask, kick, choices, judge, cont, voice, ears, full }));
+Object.assign(STEPS, campSteps({ run: () => run, ask, kick, choices, judge, cont, voice, ears, full, next }));
 // Which expected characters were heard, in order (longest common subsequence)
 export function hits(a, b) {
   const T = Array.from({ length: a.length + 1 }, () => Array(b.length + 1).fill(0));

@@ -63,7 +63,7 @@ function onBack() {
   if (!$('#pop').hidden) { hidePop(); return 'stay'; }
   if ($('#pick')?.open) { $('#pick').close(); return 'stay'; }
   if ($('#sheet').open) { closeSheet(); return 'stay'; }
-  const film = $('.yr .yr-x'); if (film) { film.click(); return 'stay'; }
+  const film = $('.yr .yr-x, .opn .op-x'); if (film) { film.click(); return 'stay'; }
   if (closeBegin()) return 'stay';
   if (document.body.classList.contains('playing')) return deckBack() || backOut();
   if (page === 'navigator') return navi?.navBack() ? 'stay' : 'learn';

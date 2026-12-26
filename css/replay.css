@@ -83,3 +83,22 @@ html.yr-open{overflow:hidden}
 /* the level: under the horizon, so the sunrise has the sky to itself */
 .yr-level{align-content:end;padding-bottom:max(96px,13vh)}
 .yr-end .yr-mark.sm{width:104px;height:104px}
+
+/* The opening of Base Camp (js/opening.js): a film drawn in code. Only its words and its three controls are here. */
+.opn{position:fixed;inset:0;z-index:400;overflow:hidden;background:#04060c;color:#fff;--fg:#fff;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;outline:0;animation:yr-open .5s cubic-bezier(.22,1,.36,1) backwards}
+.opn.light{--fg:#17181c}.opn.bye{opacity:0;transform:scale(1.03);transition:opacity .4s,transform .4s cubic-bezier(.5,0,.75,0)}
+.opn canvas{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+.op-say{position:absolute;left:0;right:0;bottom:calc(env(safe-area-inset-bottom) + 88px);height:0;z-index:1;pointer-events:none}
+.op-say p{position:absolute;left:50%;bottom:0;translate:-50% 0;width:min(88vw,620px);margin:0;text-align:center;text-wrap:balance;font:500 clamp(26px,7.6vw,42px)/1.18 Geist,-apple-system,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.022em;color:var(--fg);transition:color .8s}
+.op-say p.hanzi{font:500 clamp(64px,19vw,112px)/1.1 var(--zh);letter-spacing:.04em}.op-say p.big{font-size:clamp(40px,12vw,76px)}
+.op-say::before{content:'';position:absolute;left:0;right:0;bottom:-120px;height:46vh;background:linear-gradient(#0000,rgb(4 6 14/.55) 62%);transition:opacity .8s}.opn.light .op-say::before{opacity:0}.op-say small{display:block;margin-bottom:10px;font:500 .74em/1.2 var(--zh);letter-spacing:.06em;opacity:.86;animation:op-fade .8s backwards}.op-say .bye small{opacity:0;transition:opacity .4s}
+.op-say span{display:inline-block;animation:op-in .9s cubic-bezier(.16,1,.3,1) calc(var(--i)*65ms) backwards;text-shadow:0 1px 24px rgb(0 0 0/.35)}.opn.light .op-say span{text-shadow:0 0 22px rgb(255 255 255/.75)}
+.op-say .bye span{animation:none;opacity:0;filter:blur(8px);transform:translateY(-14px);transition:opacity .45s,filter .45s,transform .45s}
+@keyframes op-in{from{opacity:0;filter:blur(12px);transform:translateY(22px)}}
+.op-x,.op-next,.op-go.btn{z-index:2}.op-x,.op-next{position:absolute;display:grid;place-items:center;width:46px;height:46px;border:0;border-radius:50%;padding:0;color:var(--fg);background:rgb(140 146 170/.2);box-shadow:inset 0 1px 0 rgb(255 255 255/.36),inset 0 0 0 1px rgb(255 255 255/.14);-webkit-backdrop-filter:blur(14px) saturate(1.5);backdrop-filter:blur(14px) saturate(1.5)}
+.op-x{top:calc(env(safe-area-inset-top) + 14px);left:16px}.op-next{right:16px;bottom:calc(env(safe-area-inset-bottom) + 20px)}
+.op-x svg,.op-next svg{width:22px;height:22px}
+.op-go.btn{position:absolute;left:50%;bottom:calc(env(safe-area-inset-bottom) + 26px);translate:-50% 0;width:min(86vw,420px);opacity:0;pointer-events:none;transition:opacity .7s .3s}
+.opn.fin .op-go{opacity:1;pointer-events:auto}.opn.fin .op-next{opacity:0;pointer-events:none;transition:opacity .3s}
+@keyframes op-fade{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){.op-say span{animation-name:op-fade}}

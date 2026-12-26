@@ -15,7 +15,7 @@ MARK = {'a': 'āáǎà', 'e': 'ēéěè', 'i': 'īíǐì', 'o': 'ōóǒò', 'u':
 def marked(s, n):
     """ma, 3 -> mǎ"""
     v = next((c for c in 'ae' if c in s), 'o' if 'ou' in s else [c for c in s if c in 'aeiou'][-1]); return s.replace(v, MARK[v][n - 1], 1)
-tones = lambda c: sorted({(a, int(n)) for t in c['stops'] for q in t[3] if q[:5] == 'tone ' for a, n in [(q.split()[1][:-1], q.split()[1][-1])]} | {('ma', n) for n in range(1, 5)})
+tones = lambda c: sorted({(a, int(n)) for t in c['stops'] for q in t[3] if q[:5] in ('tone ', 'tune ') for a, n in [(q.split()[1][:-1], q.split()[1][-1])]} | {('ma', n) for n in range(1, 5)})
 made = [c for c in C['chapters'] if 'stops' in c]
 listed = [w for c in C['chapters'] for w in c['words']]
 assert sorted(listed) == sorted(ROWS), 'every HSK 1 word stands in exactly one chapter'
@@ -49,16 +49,18 @@ def chapter(c, n):
         if a == 'gist': return {'type': a, 'of': key(r[0]), 'k': key(r[0]), 'dir': 'en', 'opts': [key(x) for x in r]}
         if a == 'tone': return {'type': a, 's': marked(r[0][:-1], int(r[0][-1])), 'n': int(r[0][-1]), 'of': [int(x) for x in (r[1] if len(r) > 1 else '1234')], 'all': [marked(r[0][:-1], i) for i in range(1, 5)]}
         if a in ('show', 'scene'): assert r[0] in c[a + 's'], q; return {'type': a, 'n': r[0]}
-        if a == 'goal': return {'type': a}
+        if a in ('goal', 'film'): return {'type': a}
+        if a == 'arrive': assert r[0] in c['places'], q; return {'type': a, 'n': r[0]}
+        if a == 'tune': return {'type': a, 's': marked(r[0][:-1], int(r[0][-1])), 'n': int(r[0][-1])}
         raise SystemExit('no such step: ' + q)
     stops = []
     for j, (t, ic, job, qs) in enumerate(c['stops']):
         q = [y for x in qs for y in (lambda s: s if isinstance(s, list) else [s])(step(x))]; stops.append({'n': f'z{j + 1}', 'type': 'camp', 't': t, 'ic': ic, 'job': job, 'q': q})
-    scenes = {k: {'q': v['q'], 'pic': pic(v['pic']), 'a': L[v['a']] if 'a' in v else None, 'o': [L[x] if isinstance(x, str) else {**L[x[0]], 'why': x[1]} for x in v['o']]} for k, v in c['scenes'].items()}
+    scenes = {k: {'q': v['q'], 'art': v['art'], 'a': L[v['a']] if 'a' in v else None, 'o': [L[x] if isinstance(x, str) else {**L[x[0]], 'why': x[1]} for x in v['o']]} for k, v in c['scenes'].items()}
     ink = {}
     for x in {s['c'] for t in stops for s in t['q'] if s['type'] == 'write'} | {x for t in stops for s in t['q'] if s['type'] == 'write' and s.get('all') for x in s['k'][2:]}:
         d = json.load(open(f"{os.environ.get('POMRON_PACKS', 'packs')}/hz/package/{x}.json", encoding='utf-8')); ink[x] = {'strokes': d['strokes'], 'medians': d['medians']}
-    return {'zh': c['zh'], 'pic': pic(c['pic']), 'words': words, 'pics': [pics], 'shows': c['shows'], 'scenes': scenes, 'stops': stops, 'ink': ink, 'lines': L}
+    return {'zh': c['zh'], 'pic': pic(c['pic']), 'words': words, 'pics': [pics], 'shows': c['shows'], 'places': c['places'], 'scenes': scenes, 'stops': stops, 'ink': ink, 'lines': L}
 
 def spoken():
     """Every sentence that is said, in the course's order."""
@@ -75,7 +77,7 @@ def spoken():
 def build():
     ch = [{'en': c['en'], 'u': c['u'], 'n': len(c['words']), 'w': c['words'], **(chapter(c, i) if 'stops' in c else {})} for i, c in enumerate(C['chapters'])]
     json.dump({'units': C['units'], 'chapters': ch}, open(R + 'data/camp.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-    want, art = {str(C['pics'][k][0]) for c in made for k in [c['pic'], *[s[3] for s in c['s'].values() if len(s) > 3], *[v['pic'] for v in c['scenes'].values()]]}, {}
+    want, art = {str(C['pics'][k][0]) for c in made for k in [c['pic'], *[s[3] for s in c['s'].values() if len(s) > 3], ]}, {}
     for n in range(1, 17):                                                  # the photographs the rest of the course already carries
         for k, b in json.load(open(R + f'art/{n}.json')).items():
             if k in want and k not in art: art[k] = b
@@ -87,20 +89,25 @@ def build():
     json.dump(art, open(R + 'art/camp.json', 'w'), separators=(',', ':'))
     print(len(ch), 'chapters,', len(made), 'made;', os.path.getsize(R + 'data/camp.json') // 1024, 'KB; pictures', os.path.getsize(R + 'art/camp.json') // 1024, 'KB')
 
-def voice(clips, syl):
-    """One pack: the sentences in the chosen voices, then the tone syllables, all read by one person (Chen Wang, audio-cmn, CC BY-SA 4.0)."""
-    sys.path.insert(0, R + 'tools'); import voice as V, tempfile, soundfile, numpy as np, librosa
-    rows, slow = [], []
-    for t in spoken():
-        f = 'q_' + V.name(t)[:-3] + 'flac'; assert os.path.exists(f'{clips}/{f}'), f'not recorded: {t}'
-        rows.append((t, V.mp3(clips, f))); slow.append(('~' + t, V.mp3(clips, f.replace('q_', 'qs_', 1), True)))
-    with tempfile.TemporaryDirectory() as d:
-        for a, n in sorted({x for c in made for x in tones(c)}):
-            x = librosa.load(f'{syl}/cmn-{a}{n}.mp3', sr=V.HZ)[0]; x = V.apart(x); loud = np.sqrt(np.mean(x[np.abs(x) > .02 * np.abs(x).max()] ** 2)); x = x * min(.125 / loud, .85 / np.abs(x).max()); x[:200] *= np.linspace(0, 1, 200); x[-1200:] *= np.linspace(1, 0, 1200)
-            got = V.tone(*V.contour(x)); print(marked(a, n), 'heard as tone', got, '' if got == n else '<-- look')
-            os.makedirs(f'{d}/mp3-n32', exist_ok=True); soundfile.write(f'{d}/t_{a}{n}.flac', x, V.HZ, format='FLAC', subtype='PCM_16'); rows.append((marked(a, n), V.mp3(d, f't_{a}{n}.flac'), 1))
-    allr = rows + slow; open(R + 'voice/camp.mp3', 'wb').write(b''.join(r[1] for r in allr))
-    json.dump({'camp': [[r[0], len(r[1]), *r[2:]] for r in allr]}, open(R + 'data/voice17.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+def words_said():
+    """Every word, character and lone tone that a step can say on its own, in the course's order."""
+    out = {}
+    for n, c in enumerate(C['chapters']):
+        if 'stops' not in c: continue
+        d = chapter(c, n)
+        for w in d['words']: out.setdefault(w['w'])
+        for v in d['shows'].values():
+            for z, p, *_ in v['i']: out.setdefault(p if v.get('as') == 'tones' else z + '！' if z.endswith('好') and z != '好' else z)
+        for x in sorted(tones(c)): out.setdefault(marked(*x))
+    return list(out)
+
+def voice(clips):
+    """One pack, one person: CLIPS/rows.json lists [text, file, ...]; '~' + text is the slow copy. Everything a step can say must be there."""
+    sys.path.insert(0, R + 'tools'); import voice as V
+    rows = {r[0]: r[1] for r in json.load(open(f'{clips}/rows.json', encoding='utf-8'))}; gone = [t for t in [*spoken(), *words_said()] if t not in rows]; assert not gone, f'not recorded: {gone}'
+    allr = [(t, V.mp3(clips, f)) for t, f in sorted(rows.items(), key=lambda r: r[0][0] == '~')]
+    open(R + 'voice/camp.mp3', 'wb').write(b''.join(r[1] for r in allr))
+    json.dump({'camp': [[t, len(b)] for t, b in allr]}, open(R + 'data/voice17.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print(len(allr), 'clips', os.path.getsize(R + 'voice/camp.mp3') // 1024, 'KB')
 
 if __name__ == '__main__': {'build': build, 'lines': lambda: print('\n'.join(spoken())), 'voice': voice}[sys.argv[1] if len(sys.argv) > 1 else 'build'](*sys.argv[2:])

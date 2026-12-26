@@ -9,7 +9,7 @@ import { sfx } from './sfx.js';
 import { planCard } from './plan-page.js';
 import { daySlip } from './week.js';
 import { $, $$, D, main, esc, photo, medal, loadTheme, nodeOf, nodeIds, nodeTitle, done, nextOn, xp, streak } from './core.js';
-import { inCamp, ledge } from './camp.js';
+import { inCamp, ledge, placeAt, drawRoad } from './camp.js';
 
 const STEP = 112, wideQ = matchMedia('(min-width:700px)');
 let section = 0, last = null, lastXp = null, G, TH = {}, seen = null;
@@ -52,7 +52,7 @@ function road(t, now, from, fx) {
   // fx: the stop whose ring is about to fill. It keeps its old look until the ring closes.
   const cls = id => { const d = state.done[id]; return fx?.id === id ? (fx.gold ? ' done strong' : '') + ' fresh' : d ? ' done' + (d.g ? ' strong' : '') : ''; }, rg = id => fx?.id === id ? ring(fx.gold ? 1 : fx.p0, true) : ring(share(id));
   return `<svg class="road" viewBox="0 0 ${W} ${y + 20}" aria-hidden="true">${lane('rd-a', pairs.map(p => curve(...p)).join('') + twigs.map(s => `M${s.x} ${s.y}h${side(s) * 78}`).join(''))}${lane('rd-g', pairs.filter(p => walked(p) && !isNew(p)).map(p => curve(...p)).join(''))}${lane('rd-g rd-n', pairs.filter(isNew).map(p => curve(...p)).join(''), ' pathLength="1"')}</svg>
-    ${heads.map(h => { const n = count(h.u), all = n === nodesOf(h.u).length; return `<div class="uh${h.u.i > cu ? ' far' : ''}" style="top:${h.y}px" data-u="${h.u.id}">${photo(h.u.pic, '', 'two')}<h2><small class="num${all ? ' gilt' : ''}">${all ? icon('medal') : ''}Chapter ${h.u.i + 1}${all ? ' · Complete' : ` · ${h.u.n} new words`}</small>${esc(h.u.en)}<span lang="zh-CN">${esc(h.u.zh)}</span></h2></div>`; }).join('')}
+    ${heads.map(h => { const n = count(h.u), all = n === nodesOf(h.u).length; return `<div class="uh${h.u.i > cu ? ' far' : ''}" style="top:${h.y}px" data-u="${h.u.id}">${h.u.camp ? placeAt(h.u) : photo(h.u.pic, '', 'two')}<h2><small class="num${all ? ' gilt' : ''}">${all ? icon('medal') : ''}Chapter ${h.u.i + 1}${all ? ' · Complete' : ` · ${h.u.n} new words`}</small>${esc(h.u.en)}<span lang="zh-CN">${esc(h.u.zh)}</span></h2></div>`; }).join('')}
     ${here ? `<i class="ymark" style="top:${here.y}px;left:${here.x}px"></i>` : ''}
     ${stops.map(r => `<button class="stop${cls(r.id)}${r.id === now ? was ? ' soon' : ' here' : ''}" style="top:${r.y}px;left:${r.x}px" data-id="${r.id}" aria-label="${esc(nodeTitle(r.u, r.n))}${done(r.id) ? ', done' : r.id === now ? ', your next stop' : ''}"><i class="sw"></i><span class="sc">${icon(r.n.ic || r.n.type)}</span>${rg(r.id)}</button>`).join('')}
     ${twigs.map(r => `<button class="stop twig${cls(r.u.id + '.c')}" style="top:${r.y}px;left:${r.x + side(r) * 78}px" data-id="${r.u.id}.c" aria-label="Chinese characters: ${esc(r.u.c)}${done(r.u.id + '.c') ? ', done' : ''}"><i class="sw"></i><span class="sc" lang="zh-CN">${glyph(r.u.c[0])}</span>${rg(r.u.id + '.c')}</button>`).join('')}
@@ -91,7 +91,8 @@ export function learn() {
     ${u ? `<a class="btn main tohere off" href="#${now}">${hasPlace(now) ? 'Carry on' : 'Start lesson'}</a>` : ''}</div>`;
   const roads = $('.roads'), sec = n => $(`.usec[data-n="${n}"]`, roads), topOf = el => el.getBoundingClientRect().top + scrollY;
   // a unit's chapters are drawn when it comes near and put away when it is far; the unit you are in always stays
-  const fill = n => { const p = $('.path', sec(n)); if (p.firstChild) return; p.innerHTML = road(R.outline.find(x => x.n === n), now, null, null); loadTheme(n).then(th => { TH[n] = th; }).catch(() => {}); };
+  if (camp) drawRoad($('.roads'));
+  const fill = n => { const p = $('.path', sec(n)); if (p.firstChild) return; p.innerHTML = road(R.outline.find(x => x.n === n), now, null, null); if (camp) drawRoad(p); loadTheme(n).then(th => { TH[n] = th; }).catch(() => {}); };
   const near = new IntersectionObserver(es => es.forEach(e => { const n = +e.target.dataset.n; if (!e.target.isConnected) return near.disconnect(); if (e.isIntersecting) fill(n); else if (n !== t.n && n !== mine.n && !$('.bub1', e.target)) $('.path', e.target).replaceChildren(); }), { rootMargin: '1600px 0px' });
   const seenAt = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting && e.target.isConnected) nowIn(+e.target.dataset.n); }), { rootMargin: '-30% 0px -69% 0px' });
   $$('.usec', roads).forEach(s => { near.observe(s); seenAt.observe(s); });

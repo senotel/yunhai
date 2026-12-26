@@ -23,10 +23,19 @@ test('no word is asked before it is taught, on its own or in a sentence', () => 
 test('every sentence, word and tone has its recording, usual and slow', () => {
   const packs = Array.from({ length: 18 }, (_, i) => Object.values(read(`data/voice${i}.json`))), has = t => packs.some(p => p.some(rows => rows.some(r => r[0] === t)));
   const rows = new Map(packs[17].flat().map(r => [r[0], r])), lack = [];
-  for (const c of made) { for (const l of [...Object.values(c.lines), ...c.words.map(w => w.s), ...Object.values(c.scenes).flatMap(s => s.o)]) if (!rows.has(say(l))) lack.push(say(l)); for (const s of c.stops) for (const q of s.q) if (q.type === 'tone' && !rows.has(q.s)) lack.push(q.s); for (const w of c.words) if (!has(w.w)) lack.push(w.w); }
+  for (const c of made) { for (const l of [...Object.values(c.lines), ...c.words.map(w => w.s), ...Object.values(c.scenes).flatMap(s => s.o)]) if (!rows.has(say(l))) lack.push(say(l)); for (const s of c.stops) for (const q of s.q) if (['tone', 'tune'].includes(q.type) && !rows.has(q.s)) lack.push(q.s); for (const w of c.words) if (!has(w.w)) lack.push(w.w); }
   assert.deepEqual([...new Set(lack)], []);
 });
 test('chapters keep to the shape, and a scene has one right answer first', () => {
   for (const c of made) { assert.equal(c.stops.length, 10); for (const s of Object.values(c.scenes)) { assert.equal(s.o.length, 3); assert.ok(!s.o[0].why); assert.ok(s.o.slice(1).every(o => o.why)); } }
 });
 test('the course page says how many chapters there really are', () => { assert.equal(+txt('js/paths.js').match(/S\('Base Camp'.*chapters: (\d+)/)[1], D.chapters.length); });
+test('one voice says everything in Base Camp, down to the parts of a word', () => {
+  const rows = new Set(read('data/voice17.json').camp.map(r => r[0])), lack = [];
+  for (const c of made) { for (const w of c.words) if (!rows.has(w.w)) lack.push(w.w); for (const v of Object.values(c.shows)) for (const [z, p] of v.i) { const t = v.as === 'tones' ? p : z.endsWith('好') && z !== '好' ? z + '！' : z; if (!rows.has(t)) lack.push(t); } }
+  assert.deepEqual([...new Set(lack)], []);
+});
+test('every stop of the journey opens on a place that is drawn, and so does every scene', async () => {
+  const { PLACES } = await import('../js/journey-art.js');
+  for (const c of made) { for (const s of c.stops) { const a = s.q.find(q => q.type === 'arrive'); assert.ok(a && s.q.indexOf(a) < 2, s.t); const x = c.places[a.n]; assert.ok(PLACES[x.art], x.art); assert.ok(x.go.length <= 22, x.go); } for (const s of Object.values(c.scenes)) assert.ok(PLACES[s.art], s.art); }
+});
