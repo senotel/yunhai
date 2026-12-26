@@ -13,6 +13,10 @@ import { $, $$, D, main, esc, thumb, seg, openSheet, closeSheet, starred, dueCar
 const COUNTS = [10, 20, 30, 50, 0];
 let tab = 'you', unit = 1;
 const met = () => Object.keys(state.cards).filter(k => D.byKey[k]);
+// remembered (or gone over in a lesson) today: not asked again before tomorrow
+const restful = k => { const c = state.cards[k], now = Date.now(); return !!c && c.due > now && c.t >= new Date().setHours(0, 0, 0, 0); };
+// the words of one source that are still to be asked today; a chapter or a set that is all done can be chosen again whole
+const left = id => { const all = wordsOf(id), rest = all.filter(k => !restful(k)); return rest.length || id[1] !== ':' ? rest : all; };
 // the words of one source, in the order they are most useful
 export function wordsOf(id) {
   const now = Date.now(), course = D.words.filter(w => !w.own);
@@ -26,16 +30,20 @@ export function wordsOf(id) {
 const YOU = [['due', 'Due today', 'clock'], ['weak', 'Weakest', 'redo'], ['star', 'Starred', 'star'], ['new', 'New words', 'plus']];
 // what is chosen, less anything that is empty by now
 function chosen() {
-  const on = new Set((Array.isArray(state.opt.src) ? state.opt.src : []).filter(id => wordsOf(id).length));
-  if (!on.size && !Array.isArray(state.opt.src)) on.add(wordsOf('due').length ? 'due' : met().length ? 'weak' : 'new');
+  const on = new Set((Array.isArray(state.opt.src) ? state.opt.src : []).filter(id => left(id).length));
+  if (wordsOf('due').length) return new Set(['due']);   // what is due is a set of its own: 11 due is 11 cards, never mixed with an earlier choice
+  if (!on.size && !Array.isArray(state.opt.src)) on.add( met().length ? 'weak' : 'new');
   return on;
 }
 // Due words first, then words never met, then the ones closest to slipping. Words from chapters are mixed, so their order gives nothing away.
+// Due words, starred words and the learner's own sets are always asked in full; the number chosen limits only the big sources.
+const whole = id => id === 'due' || id === 'star' || id.startsWith('s:');
 export function session(on, n) {
-  const all = [...new Set([...on].flatMap(id => id[1] === ':' || id === 'star' ? shuffle(wordsOf(id)) : wordsOf(id)))], now = Date.now();
+  const all = [...new Set([...on].flatMap(id => id[1] === ':' || id === 'star' ? shuffle(left(id)) : left(id)))], now = Date.now();
   const rank = k => { const c = state.cards[k]; return !c ? 1 : c.due <= now ? 0 : 2; }, at = new Map(all.map((k, i) => [k, i]));
   const out = all.sort((a, b) => rank(a) - rank(b) || (rank(a) === 2 ? recall(state.cards[a], now) - recall(state.cards[b], now) : at.get(a) - at.get(b)));
-  return n ? out.slice(0, n) : out;
+  if (!n) return out; const must = new Set([...on].filter(whole).flatMap(left)); let room = Math.max(0, n - must.size);
+  return out.filter(k => must.has(k) || room-- > 0);
 }
 export const count = () => { const n = +state.opt.count; return COUNTS.includes(n) ? n : 20; };
 
@@ -47,20 +55,20 @@ export function reviewPage(route) {
   const body = $('.rvb'), outline = () => D.outline.find(x => x.n === unit);
   const row = (id, pic, name, n, more = '') => `<li data-id="${esc(id)}"><div class="ur"><button class="un">${pic}<span><b>${esc(name)}</b></span>${id === 'due' ? bdg(n) : `<em class="num">${n.toLocaleString('en')}</em>`}</button>${more}${box(id)}</div></li>`;
   const draw = () => {
-    if (tab === 'you') body.innerHTML = `<ul class="units">${YOU.map(([id, t, ic]) => [id, t, ic, wordsOf(id).length]).filter(x => x[3]).map(([id, t, ic, n]) => row(id, `<i class="sq">${icon(ic)}</i>`, t, n)).join('')}</ul>`;
+    if (tab === 'you') body.innerHTML = `<ul class="units">${YOU.map(([id, t, ic]) => [id, t, ic, left(id).length]).filter(x => x[3]).map(([id, t, ic, n]) => row(id, `<i class="sq">${icon(ic)}</i>`, t, n)).join('')}</ul>`;
     else if (tab === 'chap') body.innerHTML = `<div class="srow"><button class="drop sect"><span>${esc(outline().en)}</span>${icon('down')}</button><button class="btn soft small all"></button></div>
-      <ul class="units">${outline().units.map(u => row('u:' + u.id, thumb(u.pic), u.en, wordsOf('u:' + u.id).length, `<button class="ex" aria-expanded="false" aria-label="Show words">${icon('down')}</button>`).replace('</li>', '<div class="fold"><div></div></div></li>')).join('')}</ul>`;
-    else { const ss = liveSets(); body.innerHTML = `${ss.length ? `<ul class="units">${ss.map(s => { const ks = wordsOf('s:' + s.id); return row('s:' + s.id, `<i class="sq zhsq" lang="zh-CN">${esc([...(D.byKey[ks[0]]?.w || s.name)][0] || '')}</i>`, s.name, ks.length, `<a class="ex" href="#set.${s.id}" aria-label="Open ${esc(s.name)}">${icon('right')}</a>`); }).join('')}</ul>` : ''}${newSetBtn(ss.length)}`; }
+      <ul class="units">${outline().units.map(u => row('u:' + u.id, thumb(u.pic), u.en, left('u:' + u.id).length, `<button class="ex" aria-expanded="false" aria-label="Show words">${icon('down')}</button>`).replace('</li>', '<div class="fold"><div></div></div></li>')).join('')}</ul>`;
+    else { const ss = liveSets(); body.innerHTML = `${ss.length ? `<ul class="units">${ss.map(s => { const ks = wordsOf('s:' + s.id); return row('s:' + s.id, `<i class="sq zhsq" lang="zh-CN">${esc([...(D.byKey[ks[0]]?.w || s.name)][0] || '')}</i>`, s.name, left('s:' + s.id).length, `<a class="ex" href="#set.${s.id}" aria-label="Open ${esc(s.name)}">${icon('right')}</a>`); }).join('')}</ul>` : ''}${newSetBtn(ss.length)}`; }
     paint();
   };
   const every = () => outline().units.every(u => on.has('u:' + u.id));
   const paint = () => {
     const n = session(on, count()).length, b = $('.begin'); b.textContent = n ? `Review ${n}` : 'Review'; b.disabled = !n;
-    $('.rmode em').textContent = modeName(); $('.rcount em').textContent = count() || 'All'; if ($('.all')) $('.all').textContent = every() ? 'Clear' : 'Select all';
+    $('.rmode em').textContent = modeName(); $('.rcount em').textContent = count() || 'All'; $('.rcount').hidden = [...on].every(whole); if ($('.all')) $('.all').textContent = every() ? 'Clear' : 'Select all';
     $$('.ck').forEach(c => c.setAttribute('aria-checked', on.has(c.dataset.id)));
   };
   const keep = () => { chime('tap'); setOption('src', [...on]); paint(); };
-  const play = () => startDeck(session(on, count()), { again: play });
+  const play = () => startDeck(session(on, count()));
   $('.page .seg').onclick = e => { const b = e.target.closest('button'); if (b && b.dataset.v !== tab) { tab = b.dataset.v; draw(); } };
   body.onclick = e => {
     if (e.target.closest('.all')) { const go = !every(); outline().units.forEach(u => on[go ? 'add' : 'delete']('u:' + u.id)); return keep(); }

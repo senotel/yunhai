@@ -4,7 +4,7 @@ import './press.js';
 import { stop } from './audio.js';
 import { icon } from './icons.js';
 import { glass } from './glass.js';
-import { openNode, leave, backOut } from './player.js';
+import { openNode, leave, backOut, midway } from './player.js';
 import { start, here, go } from './back.js';
 import { toolsPage } from './tools.js';
 import { deckBack } from './deck.js';
@@ -25,6 +25,7 @@ import { show } from './tab-badge.js';
 import { paintDisplay } from './display.js';
 import { $, $$, D, main, loadCourse, nodeOf, dueCards, closeSheet, hidePop } from './core.js';
 import { arrive } from './motion.js';
+import { start as offline } from './offline.js';
 import * as DICT from './dictionary.js';
 DICT.core().then(() => setTimeout(() => (self.requestIdleCallback || setTimeout)(() => DICT.mender().catch(() => {})), 1500)).catch(() => {});   // the common words come over with the course: a first search never waits
 
@@ -43,7 +44,7 @@ function badge() {
 }
 function route({ back = false } = {}) {
   const h = here() || 'learn', [uid, ...more] = h.split('.'), rest = more.join('.');
-  if (key) scrolls[key] = scrollY;
+  if (key && !$('.deck,.dend')) { scrolls[key] = scrollY; typed[key] = $$('input[type=search],input[type=text],textarea', main).map(x => x.value); }
   closeSheet(); hidePop(); settled();
   if (D.unit[uid] && nodeOf(uid + '.' + rest)) { page = key = ''; leave(); openNode(uid + '.' + rest); return; }
   if (uid === 'play' && rest) { page = key = ''; leave(); tab = 'discover'; main.innerHTML = ''; disc().then(m => { if (here() === h) m.playPage(rest); }).catch(() => go('discover')); return; }   // a lesson from Discover
@@ -54,10 +55,23 @@ function route({ back = false } = {}) {
   if (page === 'learn') home();
   scrollTo(0, 0); PAGES[page](rest); badge(); glass(); arrive(main);
   // going back returns to where you were on that page
-  if (back && scrolls[key] && page !== 'learn') scrollTo(0, scrolls[key]);
+  if (back) asLeft(key);
+}
+// A page returned to looks the way it was left: what was typed is typed again, and the place on it is found again as soon as the page is
+// long enough (a list may take a moment to be drawn). A touch means the learner has moved on, and it stops.
+const typed = {};
+function asLeft(k) {
+  const y = scrolls[k] || 0, t = typed[k] || [], t0 = performance.now(); let own = false, filled = !t.some(Boolean); const mine = () => { own = true; };
+  addEventListener('pointerdown', mine, { once: true, capture: true }); addEventListener('wheel', mine, { once: true, passive: true });
+  const step = () => {
+    if (own || key !== k) return;
+    if (!filled) { const xs = $$('input[type=search],input[type=text],textarea', main); if (xs.length) { filled = true; xs.forEach((x, i) => { if (t[i] && x.value !== t[i]) { x.value = t[i]; x.dispatchEvent(new Event('input', { bubbles: true })); } }); } }
+    if (Math.abs(scrollY - y) > 1) scrollTo(0, y);
+    if ((!filled || Math.abs(scrollY - y) > 1 || performance.now() - t0 < 250) && performance.now() - t0 < 2500) requestAnimationFrame(step);
+  }; step();
 }
 export const redraw = () => { if (page && !document.body.classList.contains('playing')) { const y = scrollY; PAGES[page](key.split('.').slice(1).join('.')); badge(); scrollTo(0, y); } };
-// What Back does, from the top layer down (js/back.js calls this): 'stay', 'learn', or the page to show instead
+// What Back does, from the top layer down (js/back.js calls this): 'stay', '=page' for the page a deck lies on, or the page above this one, used only when the learner came straight here
 const UP = { settings: 'me', inbox: 'me', allwords: 'cloud', set: 'cards', plan: 'learn', cards: 'cloud', words: 'cloud', get: 'discover' };
 function onBack() {
   if (!$('#pop').hidden) { hidePop(); return 'stay'; }
@@ -76,6 +90,8 @@ function onBack() {
   if (page === 'settings' && key !== 'settings') return ['settings.licenses', 'settings.reports'].includes(key) ? 'settings.more' : 'settings';
   return UP[page] || (page === 'streak' || page === 'xp' ? (tab === 'learn' ? 'learn' : tab) : 'learn');
 }
+// a finished lesson, or one not begun, is not a page to come back to; one that is under way is
+const passing = h => { const [u, ...n] = h.split('.'); return (u === 'play' || !!(D.unit[u] && nodeOf(u + '.' + n.join('.')))) && !midway(); };
 const layered = () => $('#sheet').open || $('#pick')?.open || !$('#pop').hidden || !!$('.cobegin') || document.body.classList.contains('playing');
 try { history.scrollRestoration = 'manual'; } catch { /* not supported */ }
 $$('#tabs a').forEach(a => a.insertAdjacentHTML('afterbegin', icon(a.dataset.i)));
@@ -83,12 +99,13 @@ applyPrefs(); paintDisplay();
 loadCourse().then(() => needed() ? camp().catch(() => {}) : 0).then(() => {
   // Landing on the app is always landing on Learn: a launch, a reload, or coming back after a while. Only a shared link keeps its place
   // (and the test scripts, which open one page after another).
-  if (location.hash && !location.hash.startsWith('#get.') && !navigator.webdriver) history.replaceState(null, '', location.pathname + location.search);
+  let keep = false; try { keep = !!sessionStorage.getItem('yh.keep'); sessionStorage.removeItem('yh.keep'); } catch { /* storage may be blocked */ }   // a new version was put in: same page
+  if (location.hash && !keep && !location.hash.startsWith('#get.') && !navigator.webdriver) history.replaceState(null, '', location.pathname + location.search);
   let away = 0; document.addEventListener('visibilitychange', () => { if (document.hidden) away = Date.now(); else if (away && Date.now() - away > 18e5 && !document.body.classList.contains('playing') && page !== 'learn') { closeSheet(); location.hash = 'learn'; } });
   // one after the other, so that nothing fights for the connection: what the other searches read, the whole dictionary, what checks speech, the rare words
   const idle = self.requestIdleCallback || setTimeout, light = navigator.connection?.saveData;
-  const speech = () => import('./speech.js').then(m => m.ahead()), rest = [() => import('./cloud-lex.js').then(m => m.loadLex()), () => import('./find.js').then(m => m.ready()), () => DICT.core(true), () => import('./cloud-explorer.js').then(m => m.load()), camp, DICT.ready];
+  const speech = () => import('./speech.js').then(m => m.ahead()), rest = [async () => offline(), () => import('./cloud-lex.js').then(m => m.loadLex()), () => import('./find.js').then(m => m.ready()), () => DICT.core(true), () => import('./cloud-explorer.js').then(m => m.load()), camp, DICT.ready];
   setTimeout(async () => { for (const f of light ? [] : rest) try { await f(); } catch { /* the page that needs it asks again */ } idle(async () => { try { await speech(); if (!light) await DICT.ahead(); } catch { /* next time */ } }); }, 0);
-  ownCards(); filmWords(); start(location.hash, route, onBack, layered); route();
+  ownCards(); filmWords(); start(location.hash, route, onBack, layered, passing); route();
   connect(() => { applyPrefs(); paintDisplay(); ownCards(); redraw(); });
 }).catch(e => { console.error(e); main.innerHTML = '<div class="page"><h1>The course didn’t load</h1><p>Check your connection, then reload the page.</p></div>'; });

@@ -2,7 +2,7 @@
 import { icon } from './icons.js';
 import { $, esc, openSheet, closeSheet } from './core.js';
 
-// Back in the top row goes to the page this one belongs under (js/back.js keeps the place on that page).
+// Back in the top row does what Back does everywhere: the page you were on before, as you left it (js/back.js).
 addEventListener('yh:nav', () => { if (Date.now() - snackAt > 600) hideSnack(); }); // an Undo belongs to the page it was offered on
 export const top = (title, { back = '#me', right = '', cls = '' } = {}) => `<header class="tbar ${cls}"><a class="ib" data-back href="${back}" aria-label="Back">${icon('left')}</a><h1>${esc(title)}</h1><span class="tbar-r">${right}</span></header>`;
 

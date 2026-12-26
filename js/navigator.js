@@ -2,6 +2,7 @@
 // Three short questions set the needle roughly; the test then narrows it, question by question (js/navigator-mind.js), and the band on the
 // dial closes in as it does. Then the way: a course, a goal, the time a day, and the day you arrive, all moving together under the finger.
 // The answers of a running test are kept in memory only; what comes out is kept as state.opt.nav.
+import { go, goBack } from './back.js';
 import { toStage, load as camp } from './camp.js';
 import { state, setOption, today } from './store.js';
 import { icon } from './icons.js';
@@ -44,7 +45,7 @@ function idle() { const id = ++run; if (calm()) return set(3.5, .8); const t0 = 
 /* ---------- the frame every screen stands in ---------- */
 function screen(name, html, { back = true } = {}) {
   const was = $('.nvg'), first = !was; V.at = name; stop();
-  const draw = () => { main.innerHTML = `<div class="nvg n-${name.split('.')[0]}"><header class="nbar">${back ? `<button class="ib nback" aria-label="Back">${icon('left')}</button>` : '<span></span>'}<button class="ib nx" aria-label="Close">${icon('x')}</button></header>${html}</div>`; scrollTo(0, 0); $('.nx').onclick = () => { location.hash = 'learn'; }; const b = $('.nback'); if (b) b.onclick = navBack; };
+  const draw = () => { main.innerHTML = `<div class="nvg n-${name.split('.')[0]}"><header class="nbar">${back ? `<button class="ib nback" aria-label="Back">${icon('left')}</button>` : '<span></span>'}<button class="ib nx" aria-label="Close">${icon('x')}</button></header>${html}</div>`; scrollTo(0, 0); $('.nx').onclick = () => goBack('learn'); const b = $('.nback'); if (b) b.onclick = navBack; };
   draw(); settled(); if (!first) $('.nvg').classList.add('nin');
 }
 export function navigatorPage() {
@@ -122,7 +123,7 @@ function begin() {
   const list = S.camp ? CAMPD?.chapters.map((x, k) => ({ ...x, id: 'b' + (k + 1) })) : S.live ? D.units.map(u => ({ id: u.id, en: u.en, stops: true })) : null;
   return { c, S, need, want, ...M.chapterIn(c, s.words, chaptersOf(c, i), list) };
 }
-function depart(b) { choose(b.c.id); if (b.c.id === 'summit') toStage(b.S.camp || !b.S.live && b.stage < 3 ? 1 : 5); setOption('from', b.live ? b.id : ''); keep({ on: Date.now() }); sfx('unit'); location.hash = 'learn'; }
+function depart(b) { choose(b.c.id); if (b.c.id === 'summit') toStage(b.S.camp || !b.S.live && b.stage < 3 ? 1 : 5); setOption('from', b.live ? b.id : ''); keep({ on: Date.now() }); sfx('unit'); go('learn', { fresh: true }); }
 const beginCard = (b, act) => `<${act ? 'button' : 'div'} class="ncourse nbeg"><img src="${picture(b.c)}" alt=""><span><small>Start here</small><b>${esc(b.c.name)} · ${esc(b.S.name)}</b><i>Chapter ${b.n}${b.name ? ` · ${esc(b.name)}` : ''}</i></span></${act ? 'button' : 'div'}>`;
 
 /* ---------- where you stand ---------- */

@@ -36,7 +36,7 @@ test('every question has one right answer and three different wrong ones', () =>
 test('the level test starts with no connection: its first questions are inside the app, and nothing in it waits for a file', async () => {
   const { FIRST } = await import('../js/navigator-first.js'); const { readFileSync: read } = await import('node:fs');
   for (let lv = 1; lv <= 7; lv++) { assert.ok(FIRST[lv].length >= 12, 'level ' + lv); for (const x of FIRST[lv]) { assert.equal(x.length, 6); assert.equal(new Set(x.slice(2)).size, 4); } }
-  assert.doesNotMatch(read('js/navigator.js', 'utf8'), /await (loadBank|bank|asked)/); assert.match(read('sw.js', 'utf8'), /'data\/navigator\.json'/);
+  assert.doesNotMatch(read('js/navigator.js', 'utf8'), /await (loadBank|bank|asked)/); assert.ok(JSON.parse(read('data/files.json', 'utf8')).core['data/navigator.json']);
 });
 test('the very chapter to begin with: the first for a beginner, further on for those who know more, and never outside the stage', () => {
   const c = COURSES.find(x => x.id === 'summit'), list = Array.from({ length: 96 }, (_, i) => ({ id: 'u' + (i + 1), en: 'C' + (i + 1), stops: true }));

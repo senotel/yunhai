@@ -6,7 +6,7 @@ import { chime, sfx, sfxReset } from './sfx.js';
 import { recall } from './srs.js';
 import { stepsFor, teachFirst, again, isPunct, shuffle, EAR, TIER, WRITING, strangers, sents, taughtBefore } from './exercises.js';
 import { G, loadGrammar, stopSteps, back as backPoints, mixIn, learned } from './grammar.js';
-import { go } from './back.js';
+import { go, goBack } from './back.js';
 import { held } from './week.js';
 import { built, FLAG } from './forget.js';
 import { awake } from './awake.js';
@@ -69,7 +69,7 @@ function finishMade(r, score, taught) {
     <div class="score">${met.length ? `<div><b class="num">${met.length}</b><span>New word${met.length === 1 ? '' : 's'}</span></div>` : ''}<div><b class="num">${streak()}</b><span>Day streak</span></div><div><b class="num">+10</b><span>XP</span></div></div>
     ${r.made.film ? `<p class="fwatch">${icon('film')}Now watch <b class="num">${esc(span(r.made.film, r.made.lessons[r.no]))}</b></p>` : ''}
     ${ks.length ? `<h3>${met.length ? 'Words you met' : 'Worth another look'}</h3><ul class="recap card">${ks.map(k => D.byKey[k]).filter(Boolean).map(recapRow).join('')}</ul>` : ''}</div>
-    <footer class="foot endf">${more ? `<a class="btn main go" href="#play.${r.made.id}.${r.no + 1}">Next${icon('right')}</a><a class="btn soft" href="#${homeOf(r.made)}">Done</a>` : `<a class="btn main go" href="#${homeOf(r.made)}">Done</a>`}</footer>`;
+    <footer class="foot endf">${more ? `<a class="btn main go" href="#play.${r.made.id}.${r.no + 1}">Next${icon('right')}</a><a class="btn soft" data-back href="#${homeOf(r.made)}">Done</a>` : `<a class="btn main go" data-back href="#${homeOf(r.made)}">Done</a>`}</footer>`;
   run = null; settled(); scrollTo(0, 0); sfxReset('right'); sfx(r.asked && score === 100 ? 'perfect' : 'done');
 }
 
@@ -134,11 +134,12 @@ function shell() {
   $('.quit').onclick = quit; $('.disp').onclick = menu; $('.rep').onclick = () => openReport(run); $('.noear').onclick = cantListen;
 }
 // Back inside a lesson: ask once there is something to lose; otherwise (not started, or the finish page) just go to Learn
+export const midway = () => !!run && run.i > 0 && run.i < run.q.length;
 export const backOut = () => { if (run && run.i > 0 && run.i < run.q.length) { quit(); return 'stay'; } return home(); };
 function quit() {
-  if (!run.i || run.i >= run.q.length) { go(home()); return; }
+  if (!run.i || run.i >= run.q.length) { goBack(home()); return; }
   const left = run.q.length - run.i;
-  openSheet(`<div class="ask2"><div class="prog" role="img" aria-label="${run.i} of ${run.q.length} done"><i style="width:${100 * run.i / run.q.length}%"></i></div><h1>${left} to go</h1><p>Your place is saved.</p><button class="btn wide main stay">Keep going</button><a class="btn soft wide" href="#${home()}">Leave for now</a></div>`, 'dialog');
+  openSheet(`<div class="ask2"><div class="prog" role="img" aria-label="${run.i} of ${run.q.length} done"><i style="width:${100 * run.i / run.q.length}%"></i></div><h1>${left} to go</h1><p>Your place is saved.</p><button class="btn wide main stay">Keep going</button><a class="btn soft wide" data-back href="#${home()}">Leave for now</a></div>`, 'dialog');
   $('.stay').onclick = closeSheet;
 }
 // one place for all of it: how you read, text size, voice speed and sounds (js/display.js), then what can be done in this lesson
@@ -902,7 +903,7 @@ export function finish(r) {
     <div class="score">${stats.join('')}</div>${nh ? `<a class="card nexth" href="#${nx}">${photo(r.unit.pics[nh.pic[0]][nh.pic[1]].pic)}<b>${esc(nh.q)}</b></a>` : ''}${still && (medal || r.node.type === 'story') ? `<div class="hookb"><small>${medal ? 'Next chapter' : 'Still open'}</small><p>${esc(still)}</p></div>` : ''}${quicker >= 5 ? `<p class="pace num">${icon('bolt')}Second time through: ${quicker}% quicker</p>` : ''}
     ${rest ? `<div class="rest"><i class="sq">${icon('clock')}</i><div><b>A good place to stop for today</b><p>Words settle while you sleep, so four stops a day is plenty. The next one stays open whenever you want it.</p>${due ? `<a class="lit" href="#cards">Review ${due} due card${due === 1 ? '' : 's'} instead${icon('right')}</a>` : ''}</div></div>` : ''}
     ${ks.length ? `<h3>${taught.length ? 'Words you met' : 'Worth another look'}</h3><ul class="recap card">${ks.map(k => D.byKey[k]).filter(Boolean).map(recapRow).join('')}</ul>` : ''}</div>
-    <footer class="foot endf">${nx && !low && !rest ? `<a class="btn main go" href="#${nx}" aria-label="${same ? `Next: ${esc(nn.t)}` : 'Start the next chapter'}">Next${icon('right')}</a><a class="btn soft" href="#learn">Done</a>` : `<a class="btn main go" href="#learn">Done</a>`}${nx && !low && !rest ? '' : low ? `<button class="btn soft re1">Go again${icon('redo')}</button>` : nx ? `<a class="btn soft" href="#${nx}" aria-label="${same ? `Next: ${esc(nn.t)}` : 'Start the next chapter'}">Next${icon('right')}</a>` : ''}</footer>`;
+    <footer class="foot endf">${nx && !low && !rest ? `<a class="btn main go" href="#${nx}" aria-label="${same ? `Next: ${esc(nn.t)}` : 'Start the next chapter'}">Next${icon('right')}</a><a class="btn soft" data-back href="#learn">Done</a>` : `<a class="btn main go" data-back href="#learn">Done</a>`}${nx && !low && !rest ? '' : low ? `<button class="btn soft re1">Go again${icon('redo')}</button>` : nx ? `<a class="btn soft" href="#${nx}" aria-label="${same ? `Next: ${esc(nn.t)}` : 'Start the next chapter'}">Next${icon('right')}</a>` : ''}</footer>`;
   if (!calm()) $$('[data-to]', main).forEach(el => {
     const to = +el.dataset.to, t0 = performance.now() + 380, tick = t => { const k = Math.min(1, Math.max(0, (t - t0) / 700)); el.textContent = Math.round(to * (1 - (1 - k) ** 3)); if (k < 1 && el.isConnected) requestAnimationFrame(tick); };
     el.textContent = 0; requestAnimationFrame(tick);

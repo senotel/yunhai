@@ -1,4 +1,5 @@
-// Flash cards: one card on a deck. Turn it, then throw it left (forgot) or right (remember); a forgotten card goes back in.
+// Flash cards: one card on a deck. Turn it, then throw it left (forgot) or right (remembered). A deck holds exactly the
+// cards it was said to hold. A remembered card is done for the day; a forgotten one keeps coming round until it is remembered.
 import { state, save, setOption, countReview, logReview, today } from './store.js';
 import { review, recall, waitLabel, stage } from './srs.js';
 import { speak, stop, warm, read1 } from './audio.js';
@@ -10,7 +11,7 @@ import { shuffle } from './exercises.js';
 import { before } from './learn-memory.js';
 import { $, $$, D, main, esc, pos, thumb, plain, say, starBtn, starred, token, line, literalBtn, loadMore, dueCards, openSheet, closeSheet, hidePop } from './core.js';
 import { openDisplay } from './display.js';
-import { go, here } from './back.js';
+import { go, goBack, here } from './back.js';
 
 let deck = null;
 export const closeDeck = () => { deck = null; };
@@ -42,28 +43,28 @@ const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
 const SETTLE = (s => CSS.supports('transition-timing-function', s) ? s : 'cubic-bezier(.22,1,.36,1)')(getComputedStyle(document.documentElement).getPropertyValue('--settle').trim() || 'ease');
 
 export function unitDeck(u, id, onDone) {
-  const mine = D.words.filter(w => w.u === u.id).map(w => w.k), due = dueCards().filter(k => !mine.includes(k));
-  startDeck([...new Set([...mine, ...due])].slice(0, Math.max(mine.length, 20)), { onDone });
+  startDeck(D.words.filter(w => w.u === u.id).map(w => w.k), { onDone });
 }
-export function startDeck(ks, { onDone = null, again = null, mode = null, form = null, after = null, next = null } = {}) {
-  if (!ks.length) return;
+export function startDeck(ks, { onDone = null, mode = null, form = null, after = null, next = null } = {}) {
+  ks = [...new Set(ks)]; if (!ks.length) return;
   document.body.classList.add('playing'); hidePop();
-  deck = { q: [...ks], i: 0, n: 0, total: ks.length, forgot: new Set(), seen: new Set(), back: {}, onDone, again, mode, form, after, next, due0: dueCards().length };
+  deck = { q: [...ks], i: 0, n: 0, total: ks.length, forgot: new Set(), seen: new Set(), onDone, mode, form, after, next, due0: dueCards().length };
   main.innerHTML = `<div class="deck"><header class="dtop"><button class="ib quit" aria-label="Leave">${icon('x')}</button><div class="dbar" role="progressbar" aria-label="Cards done" aria-valuemin="0"><i></i></div><b class="count num"></b><button class="ib disp" aria-label="Display">${icon('display')}</button></header>
     <div class="table"><i class="under u2"></i><i class="under u1"></i></div>
-    <footer class="dfoot"><button class="btn main show"><span>Show answer</span><kbd>space</kbd></button><button class="btn main next">Continue<kbd>space</kbd></button><div class="fr glass"><button data-g="1">${icon('x')}<span>Forgot</span><kbd>←</kbd></button><button data-g="3">${icon('check')}<span>Remember</span><kbd>→</kbd></button></div></footer></div>`;
+    <footer class="dfoot"><button class="btn main show"><span>Show answer</span><kbd>space</kbd></button><button class="btn main next">Continue<kbd>space</kbd></button><div class="fr glass"><button data-g="1">${icon('x')}<span>Forgot</span><kbd>←</kbd></button><button data-g="3">${icon('check')}<span>Remembered</span><kbd>→</kbd></button></div></footer></div>`;
   $('.quit').onclick = quit; $('.disp').onclick = openDisplay; $('.show').onclick = turn; $('.next').onclick = () => grade();
   $('.fr').onclick = e => { const g = +e.target.closest('button')?.dataset.g; if (g) grade(g); };
   scrollTo(0, 0); card(true);
 }
-const home = () => /^(cloud$|discover|cards|allwords|set\.|plan|me$)/.test(here()) ? here().replace(/\.new$/, '') : deck?.onDone ? 'learn' : 'cards';
-const exit = () => { closeSheet(); go(home()); };
+// A deck lies on top of the page it was opened from; only the one inside a lesson is a place of its own.
+const home = () => here().replace(/\.new$/, '');
+const exit = () => { closeSheet(); deck?.onDone ? goBack('learn') : go(home(), { back: true }); };
 // Back inside a deck: ask once a card has been answered, otherwise return to the page the deck was opened from
-export const deckBack = () => { if (!deck) return $('.deck') ? home() : null; if (deck.n) { quit(); return 'stay'; } return home(); };
+export const deckBack = () => { if (!deck) return $('.deck,.dend') ? '=' + home() : null; if (deck.n) { quit(); return 'stay'; } return deck.onDone ? 'learn' : '=' + home(); };
 function quit() {
   if (!deck.n) return exit();
   const left = deck.q.length - deck.i;
-  openSheet(`<div class="ask2"><div class="prog" role="img" aria-label="${deck.i} of ${deck.q.length} done"><i style="width:${100 * deck.i / deck.q.length}%"></i></div><h1>Leaving already?</h1><p>${left} card${left === 1 ? '' : 's'} to go. The ones you’ve done are saved.</p><button class="btn wide main stay">Keep going</button><button class="btn soft wide out2">Quit</button></div>`, 'dialog');
+  openSheet(`<div class="ask2"><div class="prog" role="img" aria-label="${deck.total - left} of ${deck.total} done"><i style="width:${100 * (deck.total - left) / deck.total}%"></i></div><h1>Leaving already?</h1><p>${left} card${left === 1 ? '' : 's'} to go. The ones you’ve done are saved.</p><button class="btn wide main stay">Keep going</button><button class="btn soft wide out2">Quit</button></div>`, 'dialog');
   $('.stay').onclick = closeSheet; $('.out2').onclick = exit;
 }
 // What the face of the card asks. With no q the word itself is the question and stays where it is when the card turns.
@@ -76,14 +77,14 @@ const FRONT = {
 function card(first) {
   stop(); hidePop();
   const root = $('.deck'), n = deck.q.length, bar = $('.dbar');
-  bar.style.setProperty('--p', deck.i / n); bar.setAttribute('aria-valuemax', n); bar.setAttribute('aria-valuenow', deck.i);
+  const kept = deck.total - (n - deck.i); bar.style.setProperty('--p', kept / deck.total); bar.setAttribute('aria-valuemax', deck.total); bar.setAttribute('aria-valuenow', kept);
   root.classList.remove('open', 'judged'); $('.show span').textContent = 'Show answer'; root.dataset.left = Math.max(0, Math.min(n - deck.i - 1, 2));
   if (deck.i >= n) return void setTimeout(() => deck && done(), calm() ? 0 : 300); // let the last card leave first
   const w = D.byKey[deck.q[deck.i]], mode = modeFor(w), f = FRONT[mode](w), han = HAN.test(w.w), len = [...w.w].length; if (!w.own) warm('w' + w.th, w.u);
-  $('.count').textContent = `${deck.i + 1}/${n}`;
-  const el = document.createElement('article'); el.className = 'fc ' + (first ? 'deal' : 'rise'); el.dataset.mode = mode; el.setAttribute('aria-label', `Card ${deck.i + 1} of ${n}`);
+  $('.count').textContent = `${kept + 1}/${deck.total}`;
+  const el = document.createElement('article'); el.className = 'fc ' + (first ? 'deal' : 'rise'); el.dataset.mode = mode; el.setAttribute('aria-label', `Card ${kept + 1} of ${deck.total}`);
   el.innerHTML = `<div class="scroll"><div class="fhero">${f.q ? `<div class="q">${f.q}</div>` : ''}<div class="a"><p class="fpin">${esc(w.p)}</p><h2 class="fz ${han && len <= 6 ? 'n' + len : len > 14 ? 'own long' : 'own'}" lang="zh-CN">${esc(w.w)}</h2><div class="acts3">${say(read1(w.w, w.p))}${starBtn(w.k)}</div></div></div></div>
-    <p class="fq">${f.ask}</p><i class="stamp yes">${icon('check')}Remember</i><i class="stamp no">${icon('x')}Forgot</i>`;
+    <p class="fq">${f.ask}</p><i class="stamp yes">${icon('check')}Remembered</i><i class="stamp no">${icon('x')}Forgot</i>`;
   el.w = w; el.t0 = awake(); el.more = w.own ? Promise.resolve({ s: {}, c: {} }) : loadMore(w.th).catch(() => ({ s: {}, c: {} }));
   el.addEventListener('animationend', e => { if (e.target === el) el.classList.remove('deal', 'rise'); });
   el.addEventListener('click', e => { if (!el.classList.contains('open') && !e.target.closest('button')) turn(); });
@@ -128,8 +129,8 @@ function grade(g, x = 0, v = 0) {
   // a card forgotten earlier in this sitting is only relearned, not graded up
   const old = state.cards[w.k]; logReview({ k: w.k, g, gap: old ? (Date.now() - old.t) / 864e5 : 0, form: deck.form || (el.fixed ? 'type' : 'card'), sec: ((el.t1 ?? awake()) - (el.t0 ?? awake())) / 1000, risk: before(w.k) });
   state.cards[w.k] = review(old, g); deck.n++; deck.seen.add(w.k);
-  // a forgotten card goes round again; a stubborn one only once, then it waits for tomorrow
-  if (g === 1) { const stuck = state.cards[w.k].l >= STUCK, back = deck.back[w.k] = (deck.back[w.k] || 0) + 1; deck.forgot.add(w.k); if (!stuck || back < 2) deck.q.push(w.k); else state.cards[w.k].due = Date.now() + 864e5; }
+  // a forgotten card goes round again until it is remembered; a remembered one is not asked again before tomorrow
+  if (g === 1) { deck.forgot.add(w.k); deck.q.push(w.k); } else state.cards[w.k].due = Math.max(state.cards[w.k].due, new Date().setHours(24, 0, 0, 0));
   chime(g === 1 ? 'tap' : 'yes'); countReview();
   // clearing everything that was due is worth a stop, once a day
   if (deck.due0 && !state.done['rv.' + today()] && !dueCards().length) { state.done['rv.' + today()] = { t: Date.now() }; deck.bonus = true; }
@@ -180,12 +181,12 @@ function done() {
   if (chk) { state.opt.chk = { t: now, n: d.total, ok: kept }; state.opt.t = now; save(); }
   const rows = [...d.seen].map(k => D.byKey[k]).sort((a, b) => d.forgot.has(b.k) - d.forgot.has(a.k) || state.cards[a.k].due - state.cards[b.k].due);
   main.innerHTML = `<div class="dend"><p class="fig num">${kept}<small> of ${d.total}</small></p> <h1>${chk ? 'Monthly check done' : lost ? 'Review done' : 'You remembered them all'}</h1>
-    <p class="sub">${chk ? `${kept} of ${d.total} typed from memory after a month or more away.` : lost ? `${lost} slipped. You’ll see ${lost === 1 ? 'it' : 'them'} again first.` : ''}</p>
+    <p class="sub">${chk ? `${kept} of ${d.total} typed from memory after a month or more away.` : lost ? `${lost} slipped. You’ll see ${lost === 1 ? 'it' : 'them'} again tomorrow.` : ''}</p>
     ${d.bonus ? `<p class="bonus">${icon('bolt')}<b class="num">+10 XP</b> Everything due today is cleared</p>` : ''}
     
     <h3>When they come back</h3><ul class="recap card when">${rows.map(w => `<li${d.forgot.has(w.k) ? ' class="lost"' : ''}><span class="wz">${token(w.w, w.p)}</span><span>${esc(w.g)}</span><em class="num">${waitLabel(state.cards[w.k].due - now < 36e5 ? Math.max(6e4, state.cards[w.k].due - now) : Math.ceil((state.cards[w.k].due - now) / 36e5) * 36e5)}</em></li>`).join('')}</ul></div>
-    <footer class="dfoot dendf"><button class="btn bk1">Back</button>${d.next ? `<a class="btn main" href="#${d.next[1]}">${d.next[0]}</a>` : chk ? '' : `<button class="btn main more1">${d.again ? 'Study again' : 'Review more'}</button>`}</footer>`;
-  $('.bk1').onclick = exit; if (!chk && !d.next) $('.more1').onclick = d.again || (() => startDeck(neediest(+state.opt.count || 20))); deck = null; scrollTo(0, 0);
+    <footer class="dfoot dendf"><button class="btn${d.next || lost && !chk ? '' : ' main'} bk1">Done</button>${d.next ? `<a class="btn main" href="#${d.next[1]}">${d.next[0]}</a>` : chk || !lost ? '' : `<button class="btn main more1">${lost === 1 ? 'Repeat the one' : `Repeat the ${lost}`} you forgot</button>`}</footer>`;
+  $('.bk1').onclick = exit; if ($('.more1')) $('.more1').onclick = () => startDeck([...d.forgot], { mode: d.mode }); deck = null; scrollTo(0, 0);
 }
 addEventListener('keydown', e => {
   if (!deck || $('dialog[open]') || e.metaKey || e.ctrlKey || e.altKey || e.target.closest('input,textarea')) return;

@@ -86,7 +86,7 @@ function item(id, it = find(id)) {
   $('.dshare')?.addEventListener('click', () => share(it));
   const edit = own => { saveDraft({ step: 3, kind: it.kind, from: 'words', theme: '', words: ws.map(w => w.k), n: ws.length, say: { ...it.say }, flow: [...it.flow], tpl: '', name: own ? it.name : '', about: own ? it.about : '', ...(own ? { id: it.id, t: it.t } : {}) }); go('discover.make.3'); };
   $('.ded')?.addEventListener('click', () => edit(true)); $('.dcopy')?.addEventListener('click', () => edit(false));
-  $('.ddel')?.addEventListener('click', async () => { if (!await ask({ title: `Delete “${it.name}”?`, text: 'What you learned from it stays.', yes: 'Delete', danger: true })) return; const undo = remove(it.id); go('discover'); snack('Deleted', () => { undo(); go('discover'); }); });
+  $('.ddel')?.addEventListener('click', async () => { if (!await ask({ title: `Delete “${it.name}”?`, text: 'What you learned from it stays.', yes: 'Delete', danger: true })) return; const undo = remove(it.id); go('discover', { back: true }); snack('Deleted', () => { undo(); go('discover'); }); });
 }
 async function share(it) {
   const url = link(it);

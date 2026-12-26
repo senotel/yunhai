@@ -27,18 +27,22 @@ export function applyPrefs() {
 
 /* ---------- the app on its own address: installing, starting without a connection, staying up to date ----------
    None of this runs inside another page's frame (where service workers are not allowed) or on plain http. */
-let offer = null, fresh = false;
+let offer = null, fresh = false, used = false;
 const alone = (() => { try { return self.top === self; } catch { return false; } })();
 const busy = () => !!document.querySelector('.play,.deck,.dend,dialog[open]');   // a lesson, a deck, their summaries, or an open sheet
 let going = false;
-const renew = () => { if (fresh && !going && !busy()) { going = true; location.reload(); } };
+// A new version is put in when nobody is looking: before the first touch, when the app goes to the background, or on arriving at Learn.
+// The page comes back as it was (js/app.js reads yh.keep), so it never moves under a finger and never loses its place.
+const renew = () => { if (!fresh || going || busy() || !(document.hidden || !used || !location.hash)) return; going = true; try { sessionStorage.setItem('yh.keep', '1'); } catch { /* storage may be blocked */ } location.reload(); };
+addEventListener('pointerdown', () => { used = true; }, { capture: true, passive: true });
 if (alone && navigator.serviceWorker && (location.protocol === 'https:' || /^(localhost|127\.0\.0\.1)$/.test(location.hostname))) {
   let last = 0;
   const ask = () => { if (Date.now() - last < 60000) return; last = Date.now(); navigator.serviceWorker.ready.then(r => { r.update().catch(() => {}); r.active?.postMessage('check'); }).catch(() => {}); };
   navigator.serviceWorker.register('sw.js').then(ask).catch(() => {});
   navigator.serviceWorker.addEventListener('message', e => { if (e.data === 'fresh') { fresh = true; renew(); } });
   addEventListener('hashchange', () => { ask(); setTimeout(renew, 400); }); setInterval(() => { if (!document.hidden) ask(); }, 180000);
-  document.addEventListener('visibilitychange', () => { if (!document.hidden) { ask(); renew(); } });
+  addEventListener('yh:nav', () => setTimeout(renew, 400));
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) ask(); renew(); });
   addEventListener('beforeinstallprompt', e => { e.preventDefault(); offer = e; const b = document.querySelector('.inst'); if (b) b.hidden = false; });
   addEventListener('appinstalled', () => { offer = null; const b = document.querySelector('.inst'); if (b) b.hidden = true; });
 }

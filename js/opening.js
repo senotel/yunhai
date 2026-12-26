@@ -2,7 +2,7 @@
 // about people, a table, a road, and one day thinking in another language. The places are drawn by js/journey-art.js; the score, with the
 // voices in it, is one file (sfx/opening.mp3, made by tools/opening_score.py). The thread can be plucked at any time, and it sings in tune.
 import * as A from './journey-art.js';
-import { sky, flatSky } from './replay.js';
+import { sky } from './replay.js';
 import { icon } from './icons.js';
 import { state } from './store.js';
 const { clamp, mix, ease } = A, esc = s => s.replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[c]);
@@ -49,14 +49,20 @@ export const openingOpen = () => !!open;
 export function opening({ done } = {}) {
   if (open) return; const calm = matchMedia('(prefers-reduced-motion:reduce)').matches, root = document.createElement('div'); root.className = 'opn'; root.tabIndex = -1; root.setAttribute('role', 'dialog'); root.setAttribute('aria-modal', 'true'); root.setAttribute('aria-label', 'An introduction to Chinese');
   root.innerHTML = `<canvas class="op-sky"></canvas><canvas class="op-cv"></canvas><div class="op-say" aria-live="polite"></div><button class="op-x" aria-label="Close">${icon('x')}</button><button class="op-next" aria-label="Next scene">${icon('right')}</button><button class="btn main op-go">Begin</button>`;
-  document.body.append(root); document.documentElement.classList.add('yr-open'); const $ = q => root.querySelector(q), cv = $('.op-cv'), skc = $('.op-sky'), box = $('.op-say'), g = cv.getContext('2d', { alpha: true });
-  let k, lay, T = 0, last = 0, raf = 0, said = -1, hand = null, spin = 0, vs = 0, lastX = 0, moved = 0, over = false, heavy = 0, cap = Math.min(devicePixelRatio || 1, 2), string = A.silk(), at = null, grabbed = false, skyGl = null, sung = -1, ended = false;
+  document.body.append(root); document.documentElement.classList.add('yr-open'); let skc = root.querySelector('.op-sky'); const $ = q => root.querySelector(q), cv = $('.op-cv'), box = $('.op-say'), g = cv.getContext('2d', { alpha: true });
+  let k, lay, T = 0, last = 0, raf = 0, said = -1, hand = null, spin = 0, vs = 0, lastX = 0, moved = 0, over = false, heavy = 0, cap = Math.min(devicePixelRatio || 1, 2), string = A.silk(), at = null, grabbed = false, skyGl = null, broke = false, sung = -1, ended = false;
   const size = () => { const W = innerWidth, H = innerHeight; cv.width = Math.round(W * cap); cv.height = Math.round(H * cap); const q = Math.min(1, 900 / H) * Math.min(cap, 1.25); skc.width = Math.round(W * q * .72); skc.height = Math.round(H * q * .72); k = A.studio(W, H, cap); lay = LAY(k); };
-  size(); try { skyGl = sky(skc) || flatSky(skc); } catch { skyGl = flatSky(skc); }
+  // The sky is drawn by the graphics chip. Some phones refuse it, lose it, or hand back black: then it is painted here instead, on a canvas of
+  // its own (one that has met the chip can never be painted on), so the opening is never a black screen.
+  const paintSky = () => { const x = document.createElement('canvas'); x.className = 'op-sky'; skc.replaceWith(x); skc = x; size(); const q = x.getContext('2d'); skyGl = { painted: true, draw(c) { q.setTransform(x.width / k.W, 0, 0, x.height / k.H, 0, 0); if (c.light < .3) A.nightSky(q, k, T); else { const m = q.createLinearGradient(0, 0, 0, k.H); m.addColorStop(0, '#6d86ad'); m.addColorStop(.6, '#f2dccf'); m.addColorStop(1, '#cfd6e2'); q.fillStyle = m; q.fillRect(0, 0, k.W, k.H); } } }; };
+  const eye = document.createElement('canvas'); eye.width = eye.height = 8; const look = eye.getContext('2d', { willReadFrequently: true });
+  const dark = () => { look.drawImage(skc, 0, 0, 8, 8); const d = look.getImageData(0, 0, 8, 8).data; let n = 0; for (let i = 0; i < 256; i += 4) n += d[i] + d[i + 1] + d[i + 2]; return n / 192 < 5; };
+  size(); try { skyGl = sky(skc); } catch { skyGl = null; } if (!skyGl) paintSky(); else skc.addEventListener('webglcontextlost', () => { if (!over) paintSky(); });
+  let seen = 0; const drawSky = c => { try { skyGl.draw(c); if (!skyGl.painted && seen < 3 && T > .4) { seen++; if (dark()) paintSky(), skyGl.draw(c); } } catch { paintSky(); skyGl.draw(c); } };
   let au = null; try { au = sound(); au?.c.resume().catch(() => {}); } catch { au = null; }
   // the picture starts when the score is ready, or without it after a moment
   let started = false; const begin = () => { if (started || over) return; started = true; au?.play(T); last = performance.now(); raf = requestAnimationFrame(frame); };
-  if (au) { au.got.then(begin); setTimeout(begin, 1500); } else begin();
+  if (au) { au.got.then(begin); setTimeout(begin, 600); au.got.then(() => { if (started && !over && au.now() == null) au.play(T); }); } else begin();
   const part = t => KEYS.findLastIndex(n => AT[n] <= t);
   const word = () => {
     const i = SAY.findIndex(s => T >= s[0] && T < s[1]); if (i === said) return; said = i; box.querySelectorAll('p:not(.bye)').forEach(p => { p.classList.add('bye'); setTimeout(() => p.remove(), 700); }); if (i < 0) return;
@@ -73,7 +79,7 @@ export function opening({ done } = {}) {
     const shown = (a, b, c2, d) => ease(a, b, T) * (1 - ease(c2, d, T));
     // the sky shader is under everything: seen at the very start, and again when the clouds are broken through
     const deep = 1 - ease(8.2, 10.4, T), up = ease(66.6, 69, T); skc.style.visibility = deep > 0 || up > 0 ? '' : 'hidden';
-    if (deep > 0 || up > 0) { const q = up > 0 ? T - 66.6 : T; skyGl.draw(up > 0 ? { x: Math.sin(T * .1), y: mix(3.3, 4.75, ease(0, 5.2, q)), z: T * .55, pitch: mix(.3, -.03, ease(0, 5, q)), fov: 1.05, roll: 0, wisp: .5 * (1 - ease(1, 5, q)), light: mix(.1, 1, ease(.6, 5.6, q)), sun: mix(-.12, .105, ease(1.4, 8, q)), top: 3, n: 3, warm: 1, time: T } : { x: 0, y: .52 + T * .004, z: T * .24, pitch: .12, fov: 1.2, roll: 0, wisp: .16, light: .1, sun: -.4, top: 6, n: 3, warm: 1, time: T }); }
+    if (deep > 0 || up > 0) { const q = up > 0 ? T - 66.6 : T; drawSky(up > 0 ? { x: Math.sin(T * .1), y: mix(3.3, 4.75, ease(0, 5.2, q)), z: T * .55, pitch: mix(.3, -.03, ease(0, 5, q)), fov: 1.05, roll: 0, wisp: .5 * (1 - ease(1, 5, q)), light: mix(.1, 1, ease(.6, 5.6, q)), sun: mix(-.12, .105, ease(1.4, 8, q)), top: 3, n: 3, warm: 1, time: T } : { x: 0, y: .52 + T * .004, z: T * .24, pitch: .12, fov: 1.2, roll: 0, wisp: .16, light: .22, sun: -.4, top: 6, n: 3, warm: 1, time: T }); }
     if (T > 8 && T < 22.2) {   // the city; at its end the camera falls into the moon
       const a = ease(8.4, 10.4, T), z = ease(18.6, 21.4, T), zoom = 1 + z * z * 5; g.save(); g.globalAlpha = a; if (z > 0) { g.translate(o.x, o.y); g.scale(zoom, zoom); g.translate(-.7 * W, -.24 * H); }
       A.drawCity(g, k, T, { up: ease(8.6, 12.4, T), lights: ease(10.6, 17.5, T), hand: h, pan: 10 * Math.sin(T * .12), behind: () => z > 0 ? 0 : A.moon(g, o.x, o.y, o.r, ease(9.6, 12, T), T) }); g.restore();
@@ -105,7 +111,7 @@ export function opening({ done } = {}) {
     spin += .0016 + vs; vs *= .965; word();
     for (const [i, [t]] of VOICES.entries()) if (T >= t && T < t + .3 && sung !== i) { sung = i; string.shake(.5, 5); }
     if (T < 4 && T > 1.6) string.shake(.35 + .3 * Math.random(), 1.6 * Math.exp(-(T - 1.6) * 1.6));
-    pic(calm ? 0 : dt);
+    try { pic(calm ? 0 : dt); } catch (e) { if (!broke) console.warn(e); broke = true; }   // one scene that cannot be drawn never stops the film
     // a phone that cannot keep up gets fewer pixels, never fewer pictures
     heavy = mix(heavy, performance.now() - now, .05); if (heavy > 20 && cap > 1) { cap = Math.max(1, cap - .5); heavy = 0; size(); }
     root.classList.toggle('light', T > 45.4 && T < 57.2); if (!ended && T >= 73.6) { ended = true; root.classList.add('fin'); }

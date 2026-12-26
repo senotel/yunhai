@@ -1,5 +1,6 @@
 // The learner's own card sets: words collected from the course and cards they write themselves.
 // A set lives in state.sets (saved and synced with everything else); its cards use the same memory schedule as any other card.
+import { go } from './back.js';
 import { state, save } from './store.js';
 import { icon } from './icons.js';
 import { top, ask, snack } from './ui.js';
@@ -58,7 +59,7 @@ export function setPage(id) {
     $('.sadd').onclick = () => addSheet(id, paint);
     if ($('.sdel')) $('.sdel').onclick = async () => {
       if (!await ask({ title: `Delete “${s.name}”?`, text: 'The set goes. What you remember of its words stays.', yes: 'Delete', danger: true })) return;
-      s.gone = true; touch(s); location.hash = 'cards';
+      s.gone = true; touch(s); go('cards', { back: true });
       snack('Set deleted', () => { s.gone = false; touch(s); location.hash = 'set.' + id; });
     };
     const list = $('.slist'); if (!list) return;
@@ -93,7 +94,7 @@ export function setPage(id) {
       g.addEventListener('pointermove', move); g.addEventListener('pointerup', up); g.addEventListener('pointercancel', up);
     };
   };
-  const play = ks => startDeck(ks, { again: () => play(order(s)) });
+  const play = ks => startDeck(ks);
   paint();
   if (edit) { const el = $('#sname'); el.focus(); el.select(); }
 }

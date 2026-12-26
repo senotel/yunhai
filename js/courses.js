@@ -1,6 +1,7 @@
 // The six courses on the page. #courses: all of them; #courses.<id>: one course, its stages and its one button; #courses.<id>.<n>: one stage,
 // walked as a road. Choosing one is a moment of its own: the photograph fills the screen and the button is held until the ring closes.
 // What a course is lives in js/paths.js. Units that are made (Summit, HSK 5) lead to Learn; the others show their shape and say so.
+import { go } from './back.js';
 import { state } from './store.js';
 import { icon } from './icons.js';
 import { sfx } from './sfx.js';
@@ -50,8 +51,8 @@ function begin(c) {
   const close = () => { el.remove(); removeEventListener('hashchange', close); }; addEventListener('hashchange', close);
   const finish = () => {
     if (over) return; over = true; choose(c.id); if (c.id === 'summit' && !Object.keys(state.done).some(k => /^t\d/.test(k))) CAMP.toStage(1); sfx('unit'); navigator.vibrate?.([14, 70, 22]);
-    if (calm()) { close(); location.hash = 'learn'; return; }
-    el.classList.add('go'); setTimeout(() => { removeEventListener('hashchange', close); location.hash = 'learn'; el.classList.add('bye'); setTimeout(() => el.remove(), 700); }, 1100);
+    if (calm()) { close(); go('learn', { fresh: true }); return; }
+    el.classList.add('go'); setTimeout(() => { removeEventListener('hashchange', close); go('learn', { fresh: true }); el.classList.add('bye'); setTimeout(() => el.remove(), 700); }, 1100);
   };
   const press = () => { if (over || t) return; b.classList.add('on'); a = v.animate({ strokeDashoffset: [1, 0] }, { duration: HOLD, fill: 'forwards' }); t = setTimeout(finish, HOLD); navigator.vibrate?.(8); };
   const lift = () => { if (over || !t) return; clearTimeout(t); t = 0; b.classList.remove('on'); const p = +getComputedStyle(v).strokeDashoffset.replace('px', '') || 0; a?.cancel(); v.animate({ strokeDashoffset: [p, 1] }, { duration: 260, easing: 'ease-out' }); };
@@ -66,7 +67,7 @@ export const closeBegin = () => { const x = $('.cobegin:not(.go) .cox'); x?.clic
 function campPage(c, s) {
   const on = CAMP.inCamp() && active(c);
   main.innerHTML = `<div class="page copg cost">${bar('#courses.' + c.id)}<h1>${esc(s.name)}</h1><p class="cocan">${s.level} · ${esc(s.can)}</p><div class="cogo"><button class="btn main wide">${on ? 'Continue' : 'Start Base Camp'}</button></div><div class="campl"></div></div>`;
-  $('.cogo button').onclick = () => { if (!active(c)) choose(c.id); CAMP.toStage(1); location.hash = 'learn'; };
+  $('.cogo button').onclick = () => { if (!active(c)) choose(c.id); CAMP.toStage(1); go('learn', { fresh: true }); };
   CAMP.load().then(() => { const box = $('.campl'); if (box) box.innerHTML = `<ul class="nodes counits">${D.camp.units.map(u => `<li><button data-c>${thumb(u.pic.p)}<span><b>${esc(u.en)}</b><small class="num">Chapter ${u.i + 1} · ${u.n} new words</small></span>${nodeIds(u).every(done) ? `<em class="gilt">${icon('medal')}</em>` : icon('right')}</button></li>`).join('')}</ul>${CAMP.ledge()}`; box?.addEventListener('click', e => { if (e.target.closest('[data-c]')) $('.cogo button').click(); }); }).catch(() => {});
 }
 
@@ -75,7 +76,7 @@ function units(c, s) {
   const full = u => nodeIds(u).every(done);
   main.innerHTML = `<div class="page copg cost">${bar('#courses.' + c.id)}<h1>${esc(s.name)}</h1><p class="cocan">${esc(s.can)}</p>
     <ul class="nodes counits">${D.outline.map(t => { const n = t.units.filter(full).length, all = n === t.units.length; return `<li><button data-t="${t.n}">${thumb(t.pic)}<span><b>${esc(t.en)}</b><small class="num">Unit ${t.n}${n && !all ? ` · ${n} of ${t.units.length}` : ''}</small></span>${all ? `<em class="gilt">${icon('medal')}</em>` : icon('right')}</button></li>`; }).join('')}</ul></div>`;
-  $('.counits').onclick = e => { const b = e.target.closest('[data-t]'); if (b) { CAMP.toStage(5); toUnit(+b.dataset.t); location.hash = 'learn'; } };
+  $('.counits').onclick = e => { const b = e.target.closest('[data-t]'); if (b) { CAMP.toStage(5); toUnit(+b.dataset.t); go('learn', { fresh: true }); } };
 }
 
 /* ---------- a stage as a road: the shape of its chapters, without lessons ---------- */

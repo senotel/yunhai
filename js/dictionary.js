@@ -258,7 +258,7 @@ export async function core(more = false) {
   if (more && !Q.all) { const d = await get('c1.json'); if (!Q.all) { Q.all = true; add(d); if (FIX.loaded()) FIX.sounds(Q.py); } }
 }
 export async function ahead(kept = 'yunhai.dict') {
-  const n = globalThis.navigator?.connection; if (n?.saveData || (n && n.effectiveType !== '4g') || !navigator.serviceWorker?.controller || localStorage.getItem(kept) === VERSION) return;
+  const n = globalThis.navigator?.connection; if (n?.saveData || !navigator.serviceWorker?.controller || localStorage.getItem(kept) === VERSION) return;
   await ready(); const [C, cut] = I.cut, fs = [...Array(Math.ceil((I.n - C) / cut)).keys()].map(k => `h/${k}.json`).concat((await get('en/list.json')).map(s => `en/${s}.json`));
   for (const f of fs) { while (document.hidden) await new Promise(r => setTimeout(r, 4000)); const r = await fetch(new URL(`${f}?v=${VERSION}`, BASE), { priority: 'low' }); if (!r.ok) return; await r.arrayBuffer(); }
   localStorage.setItem(kept, VERSION);
