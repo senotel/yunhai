@@ -4,7 +4,7 @@
 .pr>span{display:grid;justify-items:center;text-align:center}.pr b{font-size:68px;line-height:1;font-weight:500;letter-spacing:-.055em}.pr small{margin-top:4px;color:var(--muted);font-size:var(--t-sm)}.pr .ptd{font-size:32px;letter-spacing:-.035em}
 .pr.full .v{stroke:light-dark(#b98a1f,#ecc463)}
 .pr.s{width:52px;height:52px}.pr.s circle{stroke-width:11}.pr.s b{font-size:15px;letter-spacing:-.02em}.pr.s .ic{width:18px;height:18px;color:light-dark(#a4780f,#ecc463)}
-.planc{display:flex;align-items:center;gap:14px;padding:14px 18px 14px 14px;margin-top:14px;transition:transform var(--d-base) var(--spring-soft)}.planc:is(:active,.dn){transform:scale(.98);transition-duration:var(--d-press)}
+.planc{display:flex;align-items:center;gap:14px;padding:14px 18px 14px 14px;margin-top:14px;transition:transform var(--d-base) var(--spring-soft)}.planc.dn{transform:scale(.98);transition-duration:var(--d-press)}
 .planp .planc{margin-top:0}.planp .planc+.planc,.plan-slot .planc+.planc{margin-top:10px}.side>.planc{margin:0 0 16px}
 .planc .pc{flex:1;min-width:0;display:grid;gap:1px}.planc .pc b{font-weight:500;letter-spacing:-.015em}.planc .pc small{font-size:var(--t-sm);color:var(--muted);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 .planc .pd{display:grid;justify-items:center}.planc .pd b{font-size:26px;line-height:1.05;font-weight:500;letter-spacing:-.04em}.planc .pd small{font-size:var(--t-xs);color:var(--muted)}

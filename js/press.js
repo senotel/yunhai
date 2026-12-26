@@ -16,6 +16,7 @@ const depth = x => { const w = Math.max(x.offsetWidth || 44, 44); return Math.mi
 // just the part that is the link. A control that is drawn as a button of its own moves alone.
 const bare = x => { const s = getComputedStyle(x); return s.boxShadow === 'none' && s.backgroundImage === 'none' && /^(transparent|rgba\(.*, 0\))$/.test(s.backgroundColor); };
 export function face(x) {
+  const li = x.closest('.nodes>li,.costages>li,.zlist>li'); if (li && !x.matches('.star,.ck,.ib,.rm,.grip,.dheart,.step3 button') && x.offsetWidth > li.offsetWidth * .45) return li;   // a row is one button: all of it goes down
   const p = x.parentElement; if (!p || p.matches('body,main,.page,.seg,p,header,nav') || !p.childElementCount || x.matches('.btn')) return x;
   const a = x.getBoundingClientRect(), b = p.getBoundingClientRect();
   return a.width > b.width * .45 && a.width < b.width - 8 && b.height < a.height * 1.5 && b.height < 200 && bare(x) ? p : x;

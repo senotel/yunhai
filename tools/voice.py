@@ -22,7 +22,7 @@ clean = lambda t: t.replace(' ', '')
 text = lambda s: clean(''.join(s['t']))
 HAN = re.compile('[\u3400-\u9fff]')
 word = lambda t: 'zf_002' if cast.h(t) % 2 else 'zm_012'
-SAMPLE = '这样听得清楚吗？'
+SAMPLE = '慢慢来，不着急。'
 
 def aloud(x):
     """the Chinese an answer rests on: zhOf() in js/player.js"""
@@ -32,7 +32,7 @@ def aloud(x):
 def lines():
     """(theme, pack, kind, text, speaker) for everything that can be spoken; tiles come with kind 't'."""
     ws, GR = json.load(open(R + 'data/words.json')), json.load(open(R + 'data/grammar.json'))['points'] if os.path.exists(R + 'data/grammar.json') else []
-    yield 0, 'common', 0, SAMPLE, 'zf_002'
+    yield 0, 'common', 0, SAMPLE, 'zm_012'
     for w in ws: yield w['th'], f'w{w["th"]}', 0, clean(w['w']), word(clean(w['w']))
     for n in range(1, 17):
         more = json.load(open(f)).get('s', {}) if os.path.exists(f := f'{R}data/more{n}.json') else {}

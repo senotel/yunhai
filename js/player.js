@@ -132,7 +132,7 @@ function quit() {
 }
 // one place for all of it: how you read, text size, voice speed and sounds (js/display.js), then what can be done in this lesson
 function menu() {
-  openSheet(`<h1 class="mid">${esc(run.node.t)}</h1>${displayPanel()}
+  openSheet(`<h1 class="mid">Settings</h1>${displayPanel()}
     <ul class="nodes lmenu"><li><button class="m4" role="switch" aria-checked="${state.opt.fade !== 'off'}">${icon('display')}<span><b>Hide pinyin on words you know</b></span><i class="switch"></i></button></li>
     <li><button class="m1">${icon('list')}<span><b>Words in this chapter</b></span>${icon('right')}</button></li><li><button class="m2">${icon('next')}<span><b>Skip this exercise</b></span></button></li><li><button class="m3">${icon('redo')}<span><b>Start this stop again</b></span></button></li></ul>`);
   $('.m4').onclick = e => { const on = state.opt.fade === 'off'; setOption('fade', on ? 'on' : 'off'); e.currentTarget.setAttribute('aria-checked', on); paintFade(); };

@@ -25,7 +25,7 @@
 .addb .search{margin-bottom:12px}.ahint{margin:14px 6px;text-align:center}.addb .lead2{margin:8px 4px 0}
 .tog{padding-right:12px!important}
 .ckm{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;flex:none;font-size:11px;color:#0000;box-shadow:inset 0 0 0 2px var(--faint);transition:background var(--d-fast),box-shadow var(--d-fast),transform var(--d-base) var(--spring)}
-.nodes .ckm .ic{width:12px;height:12px;color:inherit}[aria-pressed=true]>.ckm{background:var(--ink);color:var(--paper);box-shadow:none}button:is(:active,.dn)>.ckm{transform:scale(.86)}
+.nodes .ckm .ic{width:12px;height:12px;color:inherit}[aria-pressed=true]>.ckm{background:var(--ink);color:var(--paper);box-shadow:none}button.dn>.ckm{transform:scale(.86)}
 .chaps button{min-height:64px}
 /* a card of your own on the deck: any text, so it may be long */
 .fz.own{font-size:calc(40px*var(--z));white-space:normal;overflow-wrap:anywhere;letter-spacing:0;margin-right:0;text-wrap:balance}.fz.own.long{font-size:calc(26px*var(--z));line-height:1.3}

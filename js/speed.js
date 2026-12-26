@@ -10,8 +10,8 @@ export const speedNow = () => valueOf(stepOf(state.opt.speed)), speedText = v =>
 export const speedHTML = () => { const v = speedNow(); requestAnimationFrame(wake); return `<div class="spd" role="slider" tabindex="0" aria-label="Voice speed" aria-valuemin="${LOW}" aria-valuemax="${HIGH}" aria-valuenow="${v}" aria-valuetext="${v} times" style="--i:${stepOf(v)}"><b class="num">${speedText(v)}</b><div class="spt" aria-hidden="true"><canvas></canvas><i class="spl"></i></div><i class="spn" aria-hidden="true"></i></div>`; };
 
 /* ---------- the wave ---------- */
-// 这样听得清楚吗: seven syllables, each a swell of its own loudness and length, then a breath
-const SAID = [[.2, .8], [.24, 1], [.26, .82], [.13, .5], [.22, .92], [.24, .84], [.2, .55], [.1, 0]], WHOLE = SAID.reduce((a, x) => a + x[0], 0);
+// 慢慢来，不着急 (Take your time, no rush): six syllables, each a swell of its own loudness and length, with a breath after the first three
+const SAID = [[.27, .85], [.25, .88], [.3, .66], [.16, 0], [.14, .95], [.2, .9], [.3, .42], [.12, 0]], WHOLE = SAID.reduce((a, x) => a + x[0], 0);
 const loud = t => { t = ((t % WHOLE) + WHOLE) % WHOLE; for (const [d, h] of SAID) { if (t < d) { const u = t / d; return h * Math.sin(Math.PI * u ** .72) ** .8; } t -= d; } return 0; };
 const GAP = 6, waves = new WeakMap();
 const wave = el => { let w = waves.get(el); if (!w) waves.set(el, w = { f: stepOf(state.opt.speed), at: .62, live: 0, tall: 0 }); return w; };

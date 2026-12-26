@@ -27,7 +27,7 @@
 /* Options: solid rows. Chosen = an ink ring; checked = wash, ring and a mark, the rest step back */
 .opts{display:grid;gap:10px;margin-top:auto}
 .opts button{position:relative;min-height:60px;padding:14px 18px;border-radius:var(--r-md);background:var(--solid);box-shadow:var(--sh-2);font-size:var(--t-md);line-height:1.35;text-align:left;transition:transform var(--d-base) var(--spring-soft),box-shadow var(--d-fast),background var(--d-fast),color var(--d-fast),opacity var(--d-base)}
-.opts button:is(:active,.dn){transform:scale(.97);transition-duration:var(--d-press)}
+.opts button.dn{transform:scale(.97);transition-duration:var(--d-press)}
 .opts [aria-checked=true],.opts .sel,.pairs .sel{box-shadow:0 0 0 2px var(--ink),var(--sh-2)}.opts [aria-checked=true]{animation:pick var(--d-base) var(--spring-soft)}@keyframes pick{from{transform:scale(.97)}}
 .opts .good,.pairs .good{background:var(--goodbg);color:var(--good);box-shadow:0 0 0 2px var(--good)}.opts .bad,.pairs .bad{background:light-dark(var(--badbg),var(--card));color:var(--bad);box-shadow:0 0 0 2px var(--bad)}.opts .good small,.opts .bad small,.opts .good em,.opts .bad em{color:inherit}
 .opts:has(.good) button:not(.good,.bad){opacity:.45}.opts .mark{position:absolute;right:14px;top:50%;margin-top:-11px;font-size:22px;font-style:normal;animation:pop var(--d-slow) var(--spring)}.opts:not(.zhs)>button{padding-right:48px}
@@ -38,7 +38,7 @@
 /* Matching pairs: the grid takes the height it is given; a match washes green, then settles back together */
 .pairs{flex:1;display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:minmax(60px,1fr);gap:10px 12px;max-height:calc(var(--n,5)*104px);margin-block:auto}
 .pairs button{position:relative;padding:8px 12px;border-radius:var(--r-md);background:var(--solid);box-shadow:var(--sh-2);font-size:var(--t-base);line-height:1.25;display:grid;place-items:center;text-align:center;transition:transform var(--d-base) var(--spring-soft),box-shadow var(--d-fast),background var(--d-base),opacity var(--d-base),color var(--d-base)}
-.pairs button:is(:active,.dn){transform:scale(.96);transition-duration:var(--d-press)}.pairs b{font:400 calc(24px*var(--z))/1.2 var(--zh)}
+.pairs button.dn{transform:scale(.96);transition-duration:var(--d-press)}.pairs b{font:400 calc(24px*var(--z))/1.2 var(--zh)}
 .pp{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--fill);font-size:20px;transition:background var(--d-fast),color var(--d-fast)}.sel .pp{background:var(--ink);color:var(--paper)}
 .pairs .good{animation:match .3s var(--spring)}@keyframes match{40%{transform:scale(1.05)}}.pairs .bad{animation:nudge .3s var(--ease-io)}@keyframes nudge{30%{transform:translateX(-6px)}70%{transform:translateX(5px)}}
 .pairs .gone{background:var(--fill);box-shadow:none;color:var(--muted)}
@@ -76,7 +76,7 @@
 /* Character keys: a full block, delete as its tall side key. A used key stays as a well; tap it to take the character back */
 .keys{display:grid;grid-template-columns:repeat(4,1fr) .8fr;gap:8px;margin-top:auto}
 .key{min-height:62px;border-radius:var(--r-md);font:400 calc(26px*var(--z))/1 var(--zh);background:var(--solid);box-shadow:var(--sh-2),inset 0 -1.5px 0 light-dark(#11121412,#00000059);display:grid;place-items:center;transition:transform var(--d-base) var(--spring-soft),background var(--d-fast),color var(--d-fast),box-shadow var(--d-fast)}
-.key:is(:active,.dn){transform:scale(.94);transition-duration:var(--d-press)}.key.used{background:var(--fill);box-shadow:none;color:var(--faint)}
+.key.dn{transform:scale(.94);transition-duration:var(--d-press)}.key.used{background:var(--fill);box-shadow:none;color:var(--faint)}
 .key.del{grid-column:5;grid-row:1;background:var(--fill);box-shadow:none;color:var(--ink2);font-size:24px}.keys:has(>:nth-child(6)) .del{grid-row:1/span 2}.key.del:disabled{color:var(--faint)}
 .gap .ch:last-of-type{animation:pop var(--d-base) var(--spring-soft)}
 
@@ -94,7 +94,7 @@
 .wordcard{text-align:center;display:grid;justify-items:center;gap:4px;padding:28px 20px 22px}.wordcard .says{margin-top:14px}
 .sent{display:flex;gap:12px;align-items:flex-start}.sent .says{flex-direction:column;flex:none}.sent .en{margin-top:5px}
 .card.big{padding:26px 22px}.card.big .en{margin-top:12px}.card.big .says{margin-top:14px}
-.orbplay{position:relative;width:92px;height:92px;border-radius:50%;display:grid;place-items:center;font-size:34px;color:var(--ink);transition:transform .35s var(--spring)}.orbplay:is(:active,.dn),.orbplay.on{transform:scale(1.08)}.is-speak .ears{justify-content:center}.heard{text-align:center;font-size:18px}
+.orbplay{position:relative;width:92px;height:92px;border-radius:50%;display:grid;place-items:center;font-size:34px;color:var(--ink);transition:transform .35s var(--spring)}.orbplay.dn,.orbplay.on{transform:scale(1.08)}.is-speak .ears{justify-content:center}.heard{text-align:center;font-size:18px}
 .tale{display:grid;gap:8px}.para{padding:12px 14px;margin:0 -14px;border-radius:22px;transition:background .3s}.para.on{background:var(--fill)}.para .en{display:none;margin-top:6px}.tale .zh{row-gap:10px}.play .tr.btn{align-self:flex-start;min-height:44px;font-size:15px;padding:0 18px}
 .deckbar{display:flex;gap:6px}.deckbar .pl{width:54px;height:54px;margin:-4px 0;font-size:22px}
 
@@ -173,7 +173,7 @@ html,body{overscroll-behavior:none}
 /* ---------- role-play inside a dialogue ---------- */
 .rp{margin:14px 0 8px;padding:14px;border-radius:var(--r-lg);background:var(--card);box-shadow:var(--sh-1)}
 .rp .cue{margin:0 0 14px;font-size:16px;line-height:1.35;font-weight:500}.rpn{margin:14px 0 0;font-size:14px;color:var(--ink2)}.rpn:empty{display:none}
-.rpo{display:grid;gap:11px}.rpb{display:block;width:100%;text-align:left;padding:10px 12px;border-radius:var(--r-md);background:var(--solid);box-shadow:var(--ring),0 2px 0 1px var(--lip1)}.rpb:is(:active,.dn){transform:translateY(2px);box-shadow:var(--ring)}.rpb.no{opacity:.4;text-decoration:line-through}
+.rpo{display:grid;gap:11px}.rpb{display:block;width:100%;text-align:left;padding:10px 12px;border-radius:var(--r-md);background:var(--solid);box-shadow:var(--ring),0 2px 0 1px var(--lip1)}.rpb.dn{transform:translateY(2px);box-shadow:var(--ring)}.rpb.no{opacity:.4;text-decoration:line-through}
 
 
 .rp .tray{margin:4px 0 16px}
@@ -199,8 +199,8 @@ html,body{overscroll-behavior:none}
 @media (prefers-reduced-motion:reduce){.pairs.grow button{animation:none}}
 .pdone li{align-items:center}.pdone li .ic{width:12px;height:12px;color:var(--good)}
 .lab.said{margin:12px 0 4px;font-size:13px;font-weight:600;color:var(--muted);text-transform:none;letter-spacing:.02em}
-.foot.result .rf{position:relative}.dnmore{position:absolute;left:calc(50% - 22px);top:-46px;width:44px;height:44px;display:grid;place-items:center;color:var(--solid);font-size:15px;opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .2s,transform .2s,visibility .2s}.dnmore::before{content:"";position:absolute;inset:5px;z-index:-1;border-radius:50%;background:var(--ink);box-shadow:var(--sh-2)}
-.foot.result.more:not(.low):not(.drag) .dnmore{opacity:1;visibility:visible;transform:none}.foot.result.more .dnmore:is(:active,.dn){transform:translateY(3px) scale(.92)}
+.foot.result .rf{position:relative}.dnmore{position:absolute;right:-8px;top:-46px;width:44px;height:44px;display:grid;place-items:center;color:var(--solid);font-size:15px;opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .2s,transform .2s,visibility .2s}.dnmore::before{content:"";position:absolute;inset:5px;z-index:-1;border-radius:50%;background:var(--ink);box-shadow:var(--sh-2)}
+.foot.result.more:not(.low):not(.drag) .dnmore{opacity:1;visibility:visible;transform:none}.foot.result.more .dnmore.dn{transform:translateY(3px) scale(.92)}
 @media (max-height:780px){.foot.result .lab.right1{margin-top:8px;padding-top:8px}.foot.result .lab.yours,.foot.result .lab.right1{margin-bottom:3px}.foot.result .full>p.why{margin-top:8px;padding:8px 11px;font-size:14.5px;line-height:1.35}.foot.result .rh{margin-bottom:8px}.lab.said{margin-top:9px}}
 .full>.mineb+p.why{margin-top:8px}
 .foot.result.more:not(.low):not(.drag) .res{-webkit-mask-image:linear-gradient(#000 calc(100% - 28px),transparent);mask-image:linear-gradient(#000 calc(100% - 28px),transparent)}
