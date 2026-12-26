@@ -530,9 +530,9 @@
     },
     {
      "s": "我们 公司 的 王 师傅 什么 都 会 修 ， 大家 都 称 他 “ 王 博士 ” ， 其实 他 连 高中 都 没 上 过 。",
-     "e": "Mr Wang, the handyman at our company, can fix anything. Everyone calls him \"Doctor Wang\", though in fact he never even went to high school.",
+     "e": "Mr. Wang, the handyman at our company, can fix anything. Everyone calls him \"Doctor Wang\", though in fact he never even went to high school.",
      "q": "王 师傅 不 是 真 的 博士 。",
-     "qe": "Mr Wang doesn't really have a doctorate.",
+     "qe": "Mr. Wang doesn't really have a doctorate.",
      "a": true
     },
     {
@@ -879,14 +879,14 @@
     },
     {
      "a": "王 老师 不 在 ， 您 有 什么 事 吗 ？",
-     "ae": "Ms Wang isn't in. Is there something I can help with?",
+     "ae": "Ms. Wang isn't in. Is there something I can help with?",
      "b": "请 转告 她 明天 不 上课 。",
      "be": "Please tell her there's no class tomorrow.",
      "x": [
       "她 明天 不 在 ， 您 后天 再 来 吧 。",
       "没 什么 事 ， 我 就 是 王 老师 。"
      ],
-     "q": "What is the message for Ms Wang?",
+     "q": "What is the message for Ms. Wang?",
      "o": [
       "No class tomorrow",
       "Class starts early tomorrow",
@@ -1523,9 +1523,9 @@
     },
     {
      "s": "楼下 的 李 阿姨 很 善良 ， 冬天 常 给 打扫 街道 的 工人 送 热 茶 ， 工人们 都 叫 她 “ 李 妈妈 ” 。",
-     "e": "Mrs Li downstairs is very kind. In winter she often takes hot tea to the street cleaners, and they all call her \"Mother Li\".",
+     "e": "Mrs. Li downstairs is very kind. In winter she often takes hot tea to the street cleaners, and they all call her \"Mother Li\".",
      "q": "李 阿姨 常常 关心 打扫 街道 的 人 。",
-     "qe": "Mrs Li often shows care for the people who clean the streets.",
+     "qe": "Mrs. Li often shows care for the people who clean the streets.",
      "a": true
     },
     {

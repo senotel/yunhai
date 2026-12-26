@@ -163,7 +163,7 @@
      },
      {
       "s": "王大爷 在 楼下 抬起 头 ： “ 楼上 是 在 敲 键盘 ， 还是 在 下雨 ？ 能 不 能 把 音量 调 小 一点儿 ？ ”",
-      "e": "Downstairs, Mr Wang looked up. \"Is that typing up there, or is it raining? Can somebody turn the volume down?\""
+      "e": "Downstairs, Mr. Wang looked up. \"Is that typing up there, or is it raining? Can somebody turn the volume down?\""
      },
      {
       "s": "林晓雨 端 着 茶 上楼 ， 差点儿 没 找到 他 。 他 坐 在 两 台 计算机 后面 ， 桌子 上 全 是 空 茶杯 。",
@@ -392,7 +392,7 @@
     "p": [
      {
       "s": "第二 天 早上 ， 茶馆 门口 贴 上 了 二维码 。 “ 这 是 谁 画 的 ？ 我 看 不 懂 。 ” 王大爷 说 。",
-      "e": "The next morning, a QR code went up at the teahouse door. \"Who drew this? I can't make head or tail of it,\" said Mr Wang."
+      "e": "The next morning, a QR code went up at the teahouse door. \"Who drew this? I can't make head or tail of it,\" said Mr. Wang."
      },
      {
       "s": "“ 您 扫 一下 ， 就 能 下载 我们 的 软件 。 ” 他 第一 个 下载 ， 慢慢 输入 手机 号码 ， 成 了 第一 个 注册 用户 。",
@@ -408,7 +408,7 @@
      },
      {
       "s": "“ 我 是 第一 个 用户 ！ ” 王大爷 抱 着 桌子 不 放 。",
-      "e": "\"I'm the first user!\" Mr Wang hugged the table and would not let go."
+      "e": "\"I'm the first user!\" Mr. Wang hugged the table and would not let go."
      },
      {
       "s": "“ 糟糕 ， 程序 出错 了 ！ ” 陈浩 的 脸 一下子 红 了 ， 赶紧 往 楼上 跑 。",
@@ -420,7 +420,7 @@
      },
      {
       "s": "陈浩 更新 了 系统 。 一 个 小时 后 ， 订座 功能 终于 正常 了 ， 王大爷 也 终于 放开 了 桌子 。",
-      "e": "Chen Hao updated the system. An hour later the booking function was finally working properly, and Mr Wang finally let go of the table."
+      "e": "Chen Hao updated the system. An hour later the booking function was finally working properly, and Mr. Wang finally let go of the table."
      },
      {
       "s": "晚上 ， 林晓雨 读 着 客人 的 意见 ， 笑 了 ： “ 有人 说 ， 软件 需要 升级 ， 姥姥 的 茶 不用 。 ”",
@@ -637,7 +637,7 @@
      },
      {
       "s": "王大爷 坐 不 住 了 。 他 走 到 镜头 前 ， 突然 唱 起 了 京剧 ， 声音 大 得 茶杯 都 在 动 。",
-      "e": "Mr Wang could sit still no longer. He walked up to the camera and suddenly burst into Peking opera, so loudly that the teacups shook."
+      "e": "Mr. Wang could sit still no longer. He walked up to the camera and suddenly burst into Peking opera, so loudly that the teacups shook."
      },
      {
       "s": "人数 很快 变成 了 三千 。 大家 都 来 跟 他 互动 ： “ 大爷 ， 再 来 一 个 ！ ”",
@@ -866,7 +866,7 @@
      },
      {
       "s": "“ 我 时常 来 喝 ， 你们 看 我 像 生病 吗 ？ ” 王大爷 气 得 直 敲 桌子 ， “ 让 平台 把 它 删 了 ！ ”",
-      "e": "\"I'm always drinking here. Do I look ill to you?\" Mr Wang was so angry that he kept banging the table. \"Get the platform to delete it!\""
+      "e": "\"I'm always drinking here. Do I look ill to you?\" Mr. Wang was so angry that he kept banging the table. \"Get the platform to delete it!\""
      },
      {
       "s": "“ 我 可以 上传 一 个 您 喝 茶 的 视频 ！ ” 马克 说 。 “ 长度 呢 ？ ” “ 三 个 小时 。 ”",
@@ -878,7 +878,7 @@
      },
      {
       "s": "屋子 里 很 安静 ， 连 王大爷 也 不 敲 桌子 了 。 大家 都 看 着 姥姥 。",
-      "e": "The room was very quiet. Even Mr Wang had stopped banging the table. Everyone looked at Grandma."
+      "e": "The room was very quiet. Even Mr. Wang had stopped banging the table. Everyone looked at Grandma."
      },
      {
       "s": "姥姥 放下 杯子 ， 慢慢 地 说 ： “ 茶 好 不 好 ， 让 大家 自己 来 看 。 ”",
@@ -1079,11 +1079,11 @@
     "p": [
      {
       "s": "北京 电视台 的 记者 来 采访 那 天 ， 茶馆 里 只有 三 个 客人 ， 其中 一 个 还 是 王大爷 。",
-      "e": "On the day the reporter from Beijing's TV station came to interview them, there were only three customers in the teahouse, and one of those was Mr Wang."
+      "e": "On the day the reporter from Beijing's TV station came to interview them, there were only three customers in the teahouse, and one of those was Mr. Wang."
      },
      {
       "s": "王大爷 一早 就 系 好 了 领带 ： “ 我 时刻 准备 着 ！ ” 可惜 没 人 要 采访 他 。",
-      "e": "Mr Wang had been wearing his tie since early morning. \"I'm ready at any moment!\" Sadly, nobody wanted to interview him."
+      "e": "Mr. Wang had been wearing his tie since early morning. \"I'm ready at any moment!\" Sadly, nobody wanted to interview him."
      },
      {
       "s": "“ 网上 说 你们 的 茶 不 干净 ， 您 怎么 看 ？ ” 记者 问 林晓雨 。",
@@ -1099,7 +1099,7 @@
      },
      {
       "s": "记者 真 的 走进 了 厨房 ， 连 桌子 下面 都 看 了 。 那儿 只有 半 块 饼干 。 “ 是 我 的 ！ ” 王大爷 说 。",
-      "e": "The reporter really did walk into the kitchen, and even looked under the table. There was nothing there but half a cookie. \"That's mine!\" said Mr Wang."
+      "e": "The reporter really did walk into the kitchen, and even looked under the table. There was nothing there but half a cookie. \"That's mine!\" said Mr. Wang."
      },
      {
       "s": "姥姥 系 好 围裙 ， 在 镜头 前 泡 茶 ： “ 茶 和 人 一样 ， 应当 干干净净 。 ”",
@@ -1320,7 +1320,7 @@
      },
      {
       "s": "王大爷 一下子 站 了 起来 ： “ 我 还 以为 是 机器人 写 的 呢 ！ 你们 年轻 一代 啊 ！ ”",
-      "e": "Mr Wang shot to his feet. \"And there I was thinking a robot had written it! You young generation!\""
+      "e": "Mr. Wang shot to his feet. \"And there I was thinking a robot had written it! You young generation!\""
      },
      {
       "s": "“ 最初 我 觉得 只是 几 句 话 ， ” 年轻人 的 头 更 低 了 ， “ 后来 我 才 知道 自己 错 了 。 ”",
@@ -1332,7 +1332,7 @@
      },
      {
       "s": "那 天 晚上 ， 座位 又 满 了 ， 王大爷 只好 站 着 喝 茶 。",
-      "e": "That evening every seat was full again, and Mr Wang had to drink his tea standing up."
+      "e": "That evening every seat was full again, and Mr. Wang had to drink his tea standing up."
      },
      {
       "s": "“ 未来 我 要 发明 一 个 机器人 ， 专门 找 假 评论 ！ ” 陈浩 说 。 “ 先 去 洗 杯子 吧 。 ” 姥姥 说 。",

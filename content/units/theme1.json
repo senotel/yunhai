@@ -122,7 +122,7 @@
      "ex": [
       {
        "s": "周末 我们 去 医院 看望 王 老师 。",
-       "e": "On the weekend we're going to visit Mr Wang in the hospital.",
+       "e": "On the weekend we're going to visit Mr. Wang in the hospital.",
        "ok": true
       },
       {
@@ -287,7 +287,7 @@
    "icon": "🪪",
    "lead": {
     "last": "Last time: the voice at the door was Uncle Wang, the hutong's living map.",
-    "en": "You're collecting a package for your neighbor, and the line is full of people to be polite to. Is she a Miss, a Mrs or an aunty? Choose carefully: she's holding your package.",
+    "en": "You're collecting a package for your neighbor, and the line is full of people to be polite to. Is she a Miss, a Mrs. or an auntie? Choose carefully: she's holding your package.",
     "b": "office",
     "o": "👩‍💼 32 86 42; 📦 62 84 30; ❓ 60 36 16 12; 😅 86 92 24"
    },
@@ -589,7 +589,7 @@
       },
       {
        "s": "张 经理 ， 您 太太 也 来 吗 ？",
-       "e": "Mr Zhang, is your wife coming too?",
+       "e": "Mr. Zhang, is your wife coming too?",
        "ok": true
       },
       {
@@ -1165,7 +1165,7 @@
     {
      "t": "Careful who you call 亲爱的",
      "b": [
-      "English “Dear Mr Wang” is only a politeness. 亲爱的王经理 is not: 亲爱的 has real affection in it. It belongs with family, partners, children and close female friends.",
+      "English “Dear Mr. Wang” is only a politeness. 亲爱的王经理 is not: 亲爱的 has real affection in it. It belongs with family, partners, children and close female friends.",
       "For letters to bosses, clients and teachers, use 尊敬的: 尊敬的王经理. Or just write 王经理，您好！, which suits most emails."
      ],
      "ex": [

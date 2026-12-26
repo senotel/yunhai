@@ -670,11 +670,11 @@
      },
      {
       "s": "这 天 早上 ， 赵总 忽然 走 进 了 茶馆 。 王大爷 马上 站 起来 ： “ 你 来 干 什么 ？ ”",
-      "e": "That morning, Mr Zhao suddenly walked into the teahouse. Uncle Wang stood up at once: \"What are you doing here?\""
+      "e": "That morning, Mr. Zhao suddenly walked into the teahouse. Uncle Wang stood up at once: \"What are you doing here?\""
      },
      {
       "s": "赵总 没有 生气 ： “ 我 本来 想 在 这儿 修建 一 个 现代化 的 商场 ， 门口 还 要 有 广场 。 可是 那 天 看 了 你们 保存 的 老 照片 ， 我 才 知道 它们 多么 珍贵 。 ”",
-      "e": "Mr Zhao wasn't angry. \"I had meant to build a modern shopping center here, with a square in front. But when I saw the old photos you've kept, I realized how precious they are.\""
+      "e": "Mr. Zhao wasn't angry. \"I had meant to build a modern shopping center here, with a square in front. But when I saw the old photos you've kept, I realized how precious they are.\""
      },
      {
       "s": "正 说 着 ， 陈浩 拿 着 手机 跑 进来 ： “ 通知 出来 了 ！ ”",
@@ -694,7 +694,7 @@
      },
      {
       "s": "“ 祝贺 你们 ， ” 赵总 说 ， “ 商场 我 去 别 的 地方 建 。 今天 ， 我 只 想 喝 一 杯 茶 。 ”",
-      "e": "\"Congratulations,\" said Mr Zhao. \"I'll build my shopping center somewhere else. Today I'd just like a cup of tea.\""
+      "e": "\"Congratulations,\" said Mr. Zhao. \"I'll build my shopping center somewhere else. Today I'd just like a cup of tea.\""
      },
      {
       "s": "晓雨 给 他 倒 上 茶 ： “ 这 杯 我 请 。 ”",
@@ -2013,7 +2013,7 @@
       {
        "w": "记者",
        "s": "张 师傅 ， 您 家 做 茶壶 做 了 几 代 了 ？",
-       "e": "Mr Zhang, how many generations of your family have made teapots?"
+       "e": "Mr. Zhang, how many generations of your family have made teapots?"
       },
       {
        "w": "张师傅",

@@ -839,9 +839,9 @@
     },
     {
      "s": "张 师傅 开 了 三十 年 出租车 ， 他 说 每 位 乘客 都 有 自己 的 酸甜苦辣 ， 他 只要 听 着 就 行 。",
-     "e": "Mr Zhang has driven a taxi for thirty years. He says every passenger has their own ups and downs, and all he has to do is listen.",
+     "e": "Mr. Zhang has driven a taxi for thirty years. He says every passenger has their own ups and downs, and all he has to do is listen.",
      "q": "乘客 常常 跟 张 师傅 聊 自己 的 生活 。",
-     "qe": "Passengers often chat to Mr Zhang about their lives.",
+     "qe": "Passengers often chat to Mr. Zhang about their lives.",
      "a": true
     },
     {
@@ -858,7 +858,7 @@
    "chats": [
     {
      "a": "您好 ， 我 想 找 王 大夫 看病 。",
-     "ae": "Hello, I'd like to see Dr Wang.",
+     "ae": "Hello, I'd like to see Dr. Wang.",
      "b": "请问 您 提前 预约 了 吗 ？",
      "be": "Did you make an appointment in advance?",
      "x": [

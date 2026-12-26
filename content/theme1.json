@@ -458,7 +458,7 @@
      "words": [
       {
        "k": "大妈",
-       "g": "aunty (polite address for an older woman)",
+       "g": "auntie (polite address for an older woman)",
        "s": "楼下 的 大妈 每天 晚上 都 去 公园 跳舞 。",
        "e": "The older ladies downstairs go dancing in the park every evening.",
        "x": [
@@ -502,9 +502,9 @@
       },
       {
        "k": "太太",
-       "g": "wife; Mrs",
+       "g": "wife; Mrs.",
        "s": "张 先生 和 他 太太 结婚 三十 年 了 ， 感情 非常 好 。",
-       "e": "Mr Zhang and his wife have been married for thirty years and are devoted to each other.",
+       "e": "Mr. Zhang and his wife have been married for thirty years and are devoted to each other.",
        "x": [
         "婚礼",
         "生日"
@@ -2208,7 +2208,7 @@
        "k": "尊敬",
        "g": "to respect; respected",
        "s": "王 老师 对 学生 很 负责 ， 大家 都 非常 尊敬 他 。",
-       "e": "Mr Wang is very responsible toward his students, and everyone respects him greatly.",
+       "e": "Mr. Wang is very responsible toward his students, and everyone respects him greatly.",
        "x": [
         "下雪",
         "迟到"

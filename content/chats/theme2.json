@@ -1449,9 +1449,9 @@
     },
     {
      "s": "寻找 小猫 ： 白色 ， 一 岁 ， 昨晚 在 花园 附近 丢失 ， 看到 的 朋友 请 打电话 给 王 女士 ， 非常 感谢 ！",
-     "e": "Looking for a kitten: white, one year old, lost near the garden last night. If you see it, please ring Ms Wang. Many thanks!",
+     "e": "Looking for a kitten: white, one year old, lost near the garden last night. If you see it, please ring Ms. Wang. Many thanks!",
      "q": "王 女士 的 猫 不见 了 。",
-     "qe": "Ms Wang's cat has gone missing.",
+     "qe": "Ms. Wang's cat has gone missing.",
      "a": true
     },
     {

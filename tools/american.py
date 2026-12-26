@@ -35,6 +35,7 @@ PLAIN = {
 }
 NOUN = r'(?:a|an|the|this|that|your|my|his|her|our|their|new|old|small|tiny|rented|whole|each|every|no|any|which|empty|bigger|nice|friend\'s|own|two-bedroom|another|one|shared|spacious|cheap)'
 WORDS = [
+ (r'\b(Mrs?|Ms|Dr)\b(?=[ ",;:)?!]|$)', r'\1.'), (r'\baunty\b', 'auntie'), (r'\bAunty\b', 'Auntie'),
  (r"\bMummy\b(?! \()", 'Mommy'), (r"\b(your|my|his|her|their|hey|Hey|Look|look),? mummy\b", lambda m: m[0][:-5] + 'mommy'),
  (r'\b(a|his|her|my|your|the|this|that|our) takeaway\b(?= (?:box|food|menu|order|driver|rider|coffee|shop|meal|place|app|bag|container))', r'\1 takeout'), (r'\b(a|A) takeaway\b', 'takeout'), (r'\b([Tt])akeaways?\b', r'\1akeout'),
  (r'\b(many|these|those|some|few|more|two|three|four|five|all the|\d+) sweets\b', r'\1 candies'), (r'\bsweets (are|were|look|taste|have)\b', r'candies \1'), (r'\bsweets\b', 'candy'), (r'\bSweets\b', 'Candy'),

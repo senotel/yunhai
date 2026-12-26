@@ -210,3 +210,5 @@ html,body{overscroll-behavior:none}
 .foot.result:not(.fits):not(.low) .res{max-height:min(calc(68dvh - 152px),488px);margin-bottom:36px}
 /* the opening question stands in the middle, like the word it leads to */
 .hookc,.hookh{text-align:center}
+/* English with Chinese in it: a Chinese word never breaks across two lines */
+.why,.body,.kwhy p,.pwhy p{word-break:keep-all;overflow-wrap:anywhere}

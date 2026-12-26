@@ -151,7 +151,7 @@
       }
      ],
      "q": {
-      "q": "Ms Yang is an engineer. Colleagues may call her:",
+      "q": "Ms. Yang is an engineer. Colleagues may call her:",
       "o": [
        "杨工",
        "工杨",
@@ -177,7 +177,7 @@
      },
      {
       "s": "“ 林女士 ， 我 是 上海 一 家 设计 公司 的 主任 。 我们 看 了 您 设计 的 茶叶 包装 。 ”",
-      "e": "“Ms Lin, I’m the director of a design company in Shanghai. We’ve seen the tea packaging you designed.”"
+      "e": "“Ms. Lin, I’m the director of a design company in Shanghai. We’ve seen the tea packaging you designed.”"
      },
      {
       "s": "“ 包装 …… 有 问题 吗 ？ ” 晓雨 紧张 地 问 。",

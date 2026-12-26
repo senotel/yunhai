@@ -619,9 +619,9 @@
     },
     {
      "s": "李 师傅 驾驶 公交车 三十 年 ， 从来 没 出 过 事 。 可是 昨天 骑 孙子 的 小 自行车 ， 他 倒 了 三 次 。",
-     "e": "Mr Li has driven a bus for thirty years without a single accident. But riding his grandson's little bicycle yesterday, he fell over three times.",
+     "e": "Mr. Li has driven a bus for thirty years without a single accident. But riding his grandson's little bicycle yesterday, he fell over three times.",
      "q": "李 师傅 开 公交车 经常 出 事 。",
-     "qe": "Mr Li often has accidents driving the bus.",
+     "qe": "Mr. Li often has accidents driving the bus.",
      "a": false
     },
     {

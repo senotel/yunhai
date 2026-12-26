@@ -2203,7 +2203,7 @@
       {
        "w": "林晓雨",
        "s": "赵总 ， 我们 没 打算 卖 。",
-       "e": "Mr Zhao, we weren't planning to sell."
+       "e": "Mr. Zhao, we weren't planning to sell."
       },
       {
        "w": "赵总",
@@ -2413,11 +2413,11 @@
     "p": [
      {
       "s": "穿 灰色 西装 的 客人 又 来 了 。 他 姓 赵 ， 是 一 位 商人 ， 大家 都 叫 他 赵总 ， 说话 很 客气 。",
-      "e": "The customer in the gray suit came again. His name was Zhao, a businessman whom everyone called Mr Zhao, and he spoke very politely."
+      "e": "The customer in the gray suit came again. His name was Zhao, a businessman whom everyone called Mr. Zhao, and he spoke very politely."
      },
      {
       "s": "“ 林 女士 ， 我 看 过 一些 数据 。 你们 的 房租 占 了 成本 的 将近 一半 ， 利润 却 很 小 ， 这样 下去 会 亏 的 。 ”",
-      "e": "\"Ms Lin, I've looked at some figures. Rent takes up almost half your costs, yet your profit is tiny. If this goes on, you'll lose money.\""
+      "e": "\"Ms. Lin, I've looked at some figures. Rent takes up almost half your costs, yet your profit is tiny. If this goes on, you'll lose money.\""
      },
      {
       "s": "晓雨 心里 一 紧 ： “ 您 到底 想 说 什么 ？ ”",
@@ -2433,7 +2433,7 @@
      },
      {
       "s": "“ 我们 公司 有 资金 ， 可以 把 它 变成 大型 茶馆 。 ” 赵总 接着 说 ， “ 这 笔 交易 对 大家 都 好 。 ”",
-      "e": "\"Our company has the funds to turn it into a large teahouse,\" Mr Zhao went on. \"This deal is good for everyone.\""
+      "e": "\"Our company has the funds to turn it into a large teahouse,\" Mr. Zhao went on. \"This deal is good for everyone.\""
      },
      {
       "s": "姥姥 给 他 倒 了 一 杯 茶 ： “ 这里 的 客人 ， 有 我 的 老 朋友 ， 也 有 邻居 的 孩子 。 他们 ， 你 也 能 买 走 吗 ？ ”",
@@ -2441,7 +2441,7 @@
      },
      {
       "s": "赵总 没 生气 ， 反而 笑 了 ： “ 这 才 是 你们 最 大 的 优势 。 买卖 不 成 ， 我们 还 可以 做 朋友 。 ”",
-      "e": "Mr Zhao wasn't angry; he even smiled. \"That is your greatest strength. Even if there's no deal, we can still be friends.\""
+      "e": "Mr. Zhao wasn't angry; he even smiled. \"That is your greatest strength. Even if there's no deal, we can still be friends.\""
      },
      {
       "s": "他 走 后 ， 晓雨 发现 杯子 下面 有 一 张 名片 ， 后面 写 着 ： “ 价格 还 可以 谈 。 ”",

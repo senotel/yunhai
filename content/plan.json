@@ -1680,8 +1680,8 @@
      {
       "photo": 20148445,
       "zh": "大妈穿着蓝色的裙子，笑得很亲切。",
-      "en": "The aunty is in a blue dress, smiling warmly.",
-      "hint": "Aunty in a blue dress with a warm smile"
+      "en": "The auntie is in a blue dress, smiling warmly.",
+      "hint": "Auntie in a blue dress with a warm smile"
      }
     ]
    },
@@ -16149,7 +16149,7 @@
    "story": {
     "title": "The Man in the Gray Suit",
     "zh": "穿灰色西装的客人",
-    "hook": "Mr Zhao makes an offer. Uncle Wang's spoon hits the floor."
+    "hook": "Mr. Zhao makes an offer. Uncle Wang's spoon hits the floor."
    },
    "moved_words": 6,
    "brings_back": {
@@ -39987,7 +39987,7 @@
    "w": "大妈",
    "pinyin": "dàmā",
    "pos": "名",
-   "sense": "aunty (polite address for an older woman)",
+   "sense": "auntie (polite address for an older woman)",
    "official": 2222,
    "chapter": "t1u2",
    "stop": "t1u2.l2",
@@ -54964,7 +54964,7 @@
    "w": "太太",
    "pinyin": "tàitai",
    "pos": "名",
-   "sense": "wife; Mrs",
+   "sense": "wife; Mrs.",
    "official": 3103,
    "chapter": "t1u2",
    "stop": "t1u2.l1",

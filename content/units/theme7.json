@@ -1033,7 +1033,7 @@
       }
      ],
      "q": {
-      "q": "Your neighbor Mr Li told you. Which is right?",
+      "q": "Your neighbor Mr. Li told you. Which is right?",
       "o": [
        "李叔叔据说……",
        "据李叔叔说……",
@@ -1051,7 +1051,7 @@
      "ex": [
       {
        "s": "赵总 ， 您好 ！",
-       "e": "Hello, Mr Zhao! (To a boss.)",
+       "e": "Hello, Mr. Zhao! (To a boss.)",
        "ok": true
       },
       {
@@ -1066,7 +1066,7 @@
       }
      ],
      "q": {
-      "q": "Your client Ms Li runs a company. You call her:",
+      "q": "Your client Ms. Li runs a company. You call her:",
       "o": [
        "李总",
        "李商人",
@@ -1125,7 +1125,7 @@
      },
      {
       "s": "赵总 说话 很 客气 ： “ 林女士 ， 我 看过 一些 数据 。 茶叶 的 销量 很 好 ， 恭喜 你们 。 ”",
-      "e": "Mr Zhao is very polite. “Ms Lin, I’ve seen some figures. Your tea is selling very well. Congratulations.”"
+      "e": "Mr. Zhao is very polite. “Ms. Lin, I’ve seen some figures. Your tea is selling very well. Congratulations.”"
      },
      {
       "s": "晓雨 刚 想 笑 ， 他 又 说 ： “ 可是 总体 来说 ， 情况 不 太 好 。 ”",
@@ -1141,7 +1141,7 @@
      },
      {
       "s": "赵总 放下 茶杯 ， 看 了 看 墙 上 的 老 照片 ， 又 看 了 看 那些 旧 椅子 。",
-      "e": "Mr Zhao puts down his cup. He looks at the old photos on the wall, then at the old chairs."
+      "e": "Mr. Zhao puts down his cup. He looks at the old photos on the wall, then at the old chairs."
      },
      {
       "s": "“ 我 想 买下 茶馆 ， 名字 和 老 家具 也 都 要 。 两百万 ， 您 看 怎么样 ？ ”",
@@ -1279,7 +1279,7 @@
     {
      "t": "买卖 is a shop, 交易 is a handshake",
      "b": [
-      "买卖 is homely: 做小买卖 is running a little stall or shop. 交易 is one deal, and it sounds like contracts and lawyers. Mr Zhao says 交易. Uncle Wang would say 买卖.",
+      "买卖 is homely: 做小买卖 is running a little stall or shop. 交易 is one deal, and it sounds like contracts and lawyers. Mr. Zhao says 交易. Uncle Wang would say 买卖.",
       "交易 can also sound cold. Tell someone 爱情不是交易 when they start listing their salary on a first date."
      ],
      "ex": [
@@ -1312,7 +1312,7 @@
     {
      "t": "Lost the deal? Keep the friend",
      "b": [
-      "Mr Zhao’s line comes from a famous saying: 买卖不成仁义在, “the deal may fail, but goodwill remains”. After a no, both sides can still drink their tea.",
+      "Mr. Zhao’s line comes from a famous saying: 买卖不成仁义在, “the deal may fail, but goodwill remains”. After a no, both sides can still drink their tea.",
       "And a soft no often sounds like 我们再考虑考虑. It leaves the door open and everyone keeps face. Do not wait too long by the phone."
      ],
      "ex": [
@@ -1355,7 +1355,7 @@
      },
      {
       "s": "“ 我们 公司 有 资金 ， 可以 把 这里 变成 大型 茶馆 。 ” 赵总 接着 说 ， “ 这 笔 交易 对 大家 都 好 。 ”",
-      "e": "“Our company has the funds. We could turn this into a large teahouse,” Mr Zhao goes on. “This deal is good for everyone.”"
+      "e": "“Our company has the funds. We could turn this into a large teahouse,” Mr. Zhao goes on. “This deal is good for everyone.”"
      },
      {
       "s": "姥姥 不 着急 ， 先 给 他 倒 了 一 杯 茶 。 茶馆 亏 过 钱 ， 也 存在 不少 问题 ， 可 她 从来 没 想过 出售 。",
@@ -1371,7 +1371,7 @@
      },
      {
       "s": "赵总 没 生气 ， 反而 笑 了 ： “ 这 才 是 你们 最 大 的 优势 。 ”",
-      "e": "Far from being angry, Mr Zhao laughs. “Now that is your greatest strength.”"
+      "e": "Far from being angry, Mr. Zhao laughs. “Now that is your greatest strength.”"
      },
      {
       "s": "他 喝完 茶 ， 站 起来 说 ： “ 买卖 不 成 ， 我们 还 可以 做 朋友 。 ”",

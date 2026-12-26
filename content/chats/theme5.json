@@ -420,9 +420,9 @@
     },
     {
      "s": "张 大夫 的 手机 从来 不 关 ， 因为 医院 随时 可能 找 他 。 昨天 他 看 电影 ， 被 打断 了 四 次 。",
-     "e": "Dr Zhang never turns off their phone, because the hospital might need them at any time. Yesterday they were interrupted four times during a film.",
+     "e": "Dr. Zhang never turns off their phone, because the hospital might need them at any time. Yesterday they were interrupted four times during a film.",
      "q": "张 大夫 昨天 没 能 安静 地 看 完 电影 。",
-     "qe": "Dr Zhang didn't get to watch the film in peace yesterday.",
+     "qe": "Dr. Zhang didn't get to watch the film in peace yesterday.",
      "a": true
     }
    ]
@@ -677,14 +677,14 @@
     },
     {
      "a": "张 大夫 怎么 还 没 下班 ？",
-     "ae": "Why hasn't Dr Zhang gone home yet?",
+     "ae": "Why hasn't Dr. Zhang gone home yet?",
      "b": "他 正在 抢救 一 个 病人 。",
      "be": "He's giving a patient emergency treatment.",
      "x": [
       "他 昨天 抢救 过 一 个 病人 。",
       "他 是 坐 地铁 来 的 。"
      ],
-     "q": "What is Dr Zhang doing?",
+     "q": "What is Dr. Zhang doing?",
      "o": [
       "Saving a patient",
       "Waiting for a patient",
@@ -839,9 +839,9 @@
     },
     {
      "s": "运动会 上 ， 六十 岁 的 王 老师 打破 了 学校 的 跑步 纪录 。 他 笑 着 说 ， 自己 的 腿 还 很 有力 。",
-     "e": "At sports day, 60-year-old Mr Wang broke the school running record. He said with a smile that his legs were still strong.",
+     "e": "At sports day, 60-year-old Mr. Wang broke the school running record. He said with a smile that his legs were still strong.",
      "q": "王 老师 年龄 不 小 ， 可是 跑 得 很 快 。",
-     "qe": "Mr Wang isn't young, but he runs fast.",
+     "qe": "Mr. Wang isn't young, but he runs fast.",
      "a": true
     },
     {
@@ -1038,7 +1038,7 @@
    "notes": [
     {
      "s": "在 王 大夫 的 治疗 下 ， 爷爷 的 腿 好 多 了 。 昨天 他 没 告诉 我们 ， 自己 去 公园 跳 了 两 个 小时 舞 。",
-     "e": "Under Dr Wang's treatment, Grandpa's leg is much better. Yesterday, without telling us, he went to the park and danced for two hours.",
+     "e": "Under Dr. Wang's treatment, Grandpa's leg is much better. Yesterday, without telling us, he went to the park and danced for two hours.",
      "q": "爷爷 现在 已经 可以 跳舞 了 。",
      "qe": "Grandpa is able to dance now.",
      "a": true

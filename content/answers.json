@@ -617,8 +617,8 @@
     "why": "You are the visitor here, but this is what the office would say."
    },
    "没什么事，我就是王老师。": {
-    "e": "It's nothing much. I am Ms Wang.",
-    "why": "You were just told Ms Wang is out, so you cannot be her."
+    "e": "It's nothing much. I am Ms. Wang.",
+    "why": "You were just told Ms. Wang is out, so you cannot be her."
    },
    "他们俩的事是我告诉你的。": {
     "e": "I was the one who told you about those two.",
@@ -3206,11 +3206,11 @@
  "t3u5": {
   "x": {
    "请问您是王大夫吗？": {
-    "e": "Excuse me, are you Dr Wang?",
-    "why": "They are looking for Dr Wang, so they cannot be him."
+    "e": "Excuse me, are you Dr. Wang?",
+    "why": "They are looking for Dr. Wang, so they cannot be him."
    },
    "王大夫，我想预约明天上午。": {
-    "e": "Dr Wang, I'd like an appointment for tomorrow morning.",
+    "e": "Dr. Wang, I'd like an appointment for tomorrow morning.",
     "why": "This is a patient speaking to the doctor, not a reply to a patient."
    },
    "我生日那天是星期六。": {
@@ -7700,7 +7700,7 @@
     }
    },
    "赵总是做什么的？｜医生｜房东｜商人": {
-    "qe": "What does Mr Zhao do?",
+    "qe": "What does Mr. Zhao do?",
     "why": "The story says 他姓赵，是一位商人.",
     "o": {
      "医生": "He's a doctor",
@@ -7710,7 +7710,7 @@
    },
    "茶馆的问题是什么？｜房租太高｜茶不好喝｜椅子太少": {
     "qe": "What is the teahouse's problem?",
-    "why": "Mr Zhao says rent is nearly half the costs and profit is very small.",
+    "why": "Mr. Zhao says rent is nearly half the costs and profit is very small.",
     "o": {
      "房租太高": "The rent is too high",
      "茶不好喝": "The tea isn't nice",
@@ -7718,7 +7718,7 @@
     }
    },
    "赵总想做什么？｜在这儿工作｜买下茶馆｜买几张照片": {
-    "qe": "What does Mr Zhao want to do?",
+    "qe": "What does Mr. Zhao want to do?",
     "why": "He says 我想买下茶馆 and offers two million yuan.",
     "o": {
      "在这儿工作": "Work here",
@@ -7728,7 +7728,7 @@
    }
   },
   "t": {
-   "Your neighbor Mr Li told you. Which is right?｜李叔叔据说……｜据李叔叔说……｜我据说……": {
+   "Your neighbor Mr. Li told you. Which is right?｜李叔叔据说……｜据李叔叔说……｜我据说……": {
     "qe": "",
     "why": "The source goes inside the phrase: 据 someone 说. 据说 alone means \"it is said\".",
     "o": {
@@ -7737,7 +7737,7 @@
      "我据说……": "(wrong: you cannot 据说 yourself)"
     }
    },
-   "Your client Ms Li runs a company. You call her:｜李总｜李商人｜商人李": {
+   "Your client Ms. Li runs a company. You call her:｜李总｜李商人｜商人李": {
     "qe": "",
     "why": "Someone who runs a company is addressed as surname plus 总. 商人 is a description, never a title.",
     "o": {
@@ -7848,7 +7848,7 @@
   },
   "q": {
    "赵总愿意付多少钱？｜两万｜二十万｜两百万": {
-    "qe": "How much is Mr Zhao willing to pay?",
+    "qe": "How much is Mr. Zhao willing to pay?",
     "why": "He says 我可以付两百万, and 两百万 is two million.",
     "o": {
      "两万": "Twenty thousand yuan",
@@ -7862,7 +7862,7 @@
     "o": {
      "马上同意": "She agrees at once",
      "考虑一下": "She'll think it over",
-     "请赵总离开": "She asks Mr Zhao to leave"
+     "请赵总离开": "She asks Mr. Zhao to leave"
     }
    },
    "马克认为茶馆的优势是什么？｜便宜的价格｜很大的房子｜几十年的历史": {
@@ -7884,7 +7884,7 @@
     }
    },
    "姥姥给赵总倒了什么？｜一碗汤｜一杯茶｜一杯酒": {
-    "qe": "What does Grandma pour for Mr Zhao?",
+    "qe": "What does Grandma pour for Mr. Zhao?",
     "why": "Before answering him, she 先给他倒了一杯茶.",
     "o": {
      "一碗汤": "A bowl of soup",
@@ -7893,7 +7893,7 @@
     }
    },
    "赵总觉得茶馆最大的优势是什么？｜老家具｜便宜的房租｜这里的人": {
-    "qe": "What does Mr Zhao think is the teahouse's biggest advantage?",
+    "qe": "What does Mr. Zhao think is the teahouse's biggest advantage?",
     "why": "Grandma talks of old friends and neighbors' children, and he says 这才是你们最大的优势.",
     "o": {
      "老家具": "The old furniture",
@@ -8098,7 +8098,7 @@
     "why": "待遇 is the polite word for the whole package: pay and benefits.",
     "o": {}
    },
-   "Ms Yang is an engineer. Colleagues may call her:｜杨工｜工杨｜工程师杨": {
+   "Ms. Yang is an engineer. Colleagues may call her:｜杨工｜工杨｜工程师杨": {
     "qe": "",
     "why": "A job title is shortened and placed after the surname: 杨 plus 工 for 工程师.",
     "o": {
@@ -8878,7 +8878,7 @@
     "why": "This makes us customers of the shop, not its owners."
    },
    "这个班是王老师教的。": {
-    "e": "Mr Wang teaches this class.",
+    "e": "Mr. Wang teaches this class.",
     "why": "This says who teaches it, not who it is for."
    },
    "这个班每个星期上两次课。": {
@@ -8929,7 +8929,7 @@
   "q": {
    "公司成立多久了？｜三个月｜八个月｜八年": {
     "qe": "How long ago was the company founded?",
-    "why": "Ms Wang says 到现在才八个月. Three to eight is the children's age.",
+    "why": "Ms. Wang says 到现在才八个月. Three to eight is the children's age.",
     "o": {
      "三个月": "Three months",
      "八个月": "Eight months",
@@ -8937,7 +8937,7 @@
     }
    },
    "王女士怎么推广图画书？｜去公园讲故事｜在电视上做广告｜送玩具": {
-    "qe": "How does Ms Wang promote the picture books?",
+    "qe": "How does Ms. Wang promote the picture books?",
     "why": "Every weekend she goes to the park and 给孩子们讲故事.",
     "o": {
      "去公园讲故事": "Telling stories in the park",
@@ -12182,7 +12182,7 @@
     }
    },
    "赵总觉得什么比广告重要？｜价格｜信任｜环境": {
-    "qe": "What does Mr Zhao think is more important than advertising?",
+    "qe": "What does Mr. Zhao think is more important than advertising?",
     "why": "He says that in the long run 信任比广告重要.",
     "o": {
      "价格": "Price",
@@ -15260,7 +15260,7 @@
     }
    },
    "赵总觉得改造有什么好处？｜能带动经济，促进旅游｜能让老人学电脑｜能让大家免费喝茶": {
-    "qe": "What benefits does Mr Zhao think redevelopment will bring?",
+    "qe": "What benefits does Mr. Zhao think redevelopment will bring?",
     "why": "He says it can 带动经济，促进旅游, drive the economy and boost tourism.",
     "o": {
      "能带动经济，促进旅游": "It can drive the economy and boost tourism",
@@ -15269,7 +15269,7 @@
     }
    },
    "王大爷听了赵总的话，差点儿怎么样？｜睡着了｜走出去了｜鼓掌了": {
-    "qe": "What did Grandpa Wang nearly do after hearing Mr Zhao?",
+    "qe": "What did Grandpa Wang nearly do after hearing Mr. Zhao?",
     "why": "The story says 差点儿鼓掌, and Chen Hao grabbed his hand.",
     "o": {
      "睡着了": "Fall asleep",
@@ -15408,7 +15408,7 @@
   },
   "q": {
    "赵总觉得这里的房子怎么样？｜太贵了｜太旧了｜太小了": {
-    "qe": "What does Mr Zhao think of the houses here?",
+    "qe": "What does Mr. Zhao think of the houses here?",
     "why": "He says 这里的房子太旧了, the houses here are too old.",
     "o": {
      "太贵了": "They are too expensive",
@@ -15440,7 +15440,7 @@
     "o": {
      "王大爷": "Grandpa Wang",
      "林晓雨": "Lin Xiaoyu",
-     "赵总": "Mr Zhao"
+     "赵总": "Mr. Zhao"
     }
    },
    "有人喊了以后，林晓雨决定怎么做？｜不说了，回家｜只讲她听到的｜请赵总先说": {
@@ -15449,11 +15449,11 @@
     "o": {
      "不说了，回家": "Stop speaking and go home",
      "只讲她听到的": "Only talk about what she has heard",
-     "请赵总先说": "Ask Mr Zhao to speak first"
+     "请赵总先说": "Ask Mr. Zhao to speak first"
     }
    },
    "林晓雨说完，赵总有什么反应？｜点了点头｜大声反对｜走出了会议室": {
-    "qe": "How does Mr Zhao react when Lin Xiaoyu finishes?",
+    "qe": "How does Mr. Zhao react when Lin Xiaoyu finishes?",
     "why": "He doesn't object; instead he 点了点头, nodded.",
     "o": {
      "点了点头": "He nods",
@@ -15624,7 +15624,7 @@
     }
    },
    "赵总本来想在这儿建什么？｜一家茶馆｜一个大商场｜一家博物馆": {
-    "qe": "What did Mr Zhao originally want to build here?",
+    "qe": "What did Mr. Zhao originally want to build here?",
     "why": "He says he wanted to build 一个很大的商场, a very big shopping center.",
     "o": {
      "一家茶馆": "A teahouse",
@@ -15633,7 +15633,7 @@
     }
    },
    "赵总为什么改变了想法？｜他没有钱了｜他找到了更便宜的地方｜他看了老照片": {
-    "qe": "Why did Mr Zhao change his mind?",
+    "qe": "Why did Mr. Zhao change his mind?",
     "why": "He says the old photos showed him how precious the hutong was.",
     "o": {
      "他没有钱了": "He ran out of money",
@@ -15809,9 +15809,9 @@
    },
    "王大爷高兴的时候抱住了谁？｜赵总｜陈浩｜晓雨": {
     "qe": "Who did Grandpa Wang hug when he was happy?",
-    "why": "Only after the hug did he realize the person was Mr Zhao.",
+    "why": "Only after the hug did he realize the person was Mr. Zhao.",
     "o": {
-     "赵总": "Mr Zhao",
+     "赵总": "Mr. Zhao",
      "陈浩": "Chen Hao",
      "晓雨": "Xiaoyu"
     }
@@ -15826,7 +15826,7 @@
     }
    },
    "赵总的商场要建在哪儿？｜茶馆旁边｜别的地方｜老街里": {
-    "qe": "Where will Mr Zhao's shopping center be built?",
+    "qe": "Where will Mr. Zhao's shopping center be built?",
     "why": "He says 我去别的地方修建, he will build it somewhere else.",
     "o": {
      "茶馆旁边": "Next to the teahouse",
@@ -17256,7 +17256,7 @@
     }
    },
    "赵总以前怎么看老房子？｜觉得很麻烦｜觉得很珍贵｜觉得很漂亮": {
-    "qe": "How did Mr Zhao see old houses before?",
+    "qe": "How did Mr. Zhao see old houses before?",
     "why": "He says he used to 把老房子看作麻烦, see old houses as trouble.",
     "o": {
      "觉得很麻烦": "As a nuisance",
@@ -17277,7 +17277,7 @@
     "qe": "What did Xiaoyu do in the middle of the night?",
     "why": "At midnight she 发了一条短信, sent Chen Hao a text saying he was right.",
     "o": {
-     "给赵总倒茶": "Poured tea for Mr Zhao",
+     "给赵总倒茶": "Poured tea for Mr. Zhao",
      "给陈浩发短信": "Sent Chen Hao a text message",
      "教马克做饭": "Taught Mark to cook"
     }
