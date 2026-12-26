@@ -29,3 +29,4 @@ test('every sentence, word and tone has its recording, usual and slow', () => {
 test('chapters keep to the shape, and a scene has one right answer first', () => {
   for (const c of made) { assert.equal(c.stops.length, 10); for (const s of Object.values(c.scenes)) { assert.equal(s.o.length, 3); assert.ok(!s.o[0].why); assert.ok(s.o.slice(1).every(o => o.why)); } }
 });
+test('the course page says how many chapters there really are', () => { assert.equal(+txt('js/paths.js').match(/S\('Base Camp'.*chapters: (\d+)/)[1], D.chapters.length); });

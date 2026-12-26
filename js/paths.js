@@ -27,7 +27,7 @@ export const SHAPES = {
 const S = (name, can, words, units, more = {}) => ({ name, can, words, units, ...more });
 export const COURSES = [
   { id: 'summit', name: 'Summit', for: 'Every HSK level', from: 'Zero', to: 'HSK 9', words: '11,000', time: '1–2 years', how: 'Words, grammar and all exam skills, level by level.', shape: 'core', stages: [
-    S('Base Camp', 'An introduction to Chinese', 300, ['First words', 'Numbers and time', 'Family', 'Food', 'Shopping', 'Getting around', 'School and days', 'Plans'], { shape: 'steps', live: true, camp: true, level: 'HSK 1' }),
+    S('Base Camp', 'An introduction to Chinese', 300, ['First words', 'Numbers and time', 'Family', 'Food', 'Shopping', 'Getting around', 'School and days', 'Plans'], { shape: 'steps', live: true, camp: true, chapters: 40, level: 'HSK 1' }),
     S('HSK 2', 'Get through a normal day', 500, ['Your day', 'Weather and clothes', 'Feeling unwell', 'What happened', 'Compare things', 'Invite a friend'], { shape: 'steps' }),
     S('HSK 3', 'Tell people about your life', 1000, ['At home', 'School and work', 'Free time', 'A train trip', 'Shopping', 'Tell a story', 'Feelings', 'Give a reason'], { shape: 'steps' }),
     S('HSK 4', 'Talk with strangers', 2000, ['Friends', 'City life', 'Health', 'Study', 'A first job', 'News and media', 'Nature', 'Customs', 'Opinions', 'The future']),
@@ -73,5 +73,5 @@ export const made = c => c.stages.some(s => s.live);
 // levels 1 to 3 of Summit go at a slower pace of their own (whoever wants it quicker takes Summit Intensive)
 export const shapeOf = (c, s) => SHAPES[s.shape || c.shape];
 const EACH = 7;   // new words a chapter there; levels 4 and 5 teach about 17
-export const chaptersOf = (c, i) => Math.ceil((c.stages[i].words - (c.stages[i - 1]?.words || 0)) / EACH);
+export const chaptersOf = (c, i) => c.stages[i].chapters || Math.ceil((c.stages[i].words - (c.stages[i - 1]?.words || 0)) / EACH);
 export const picture = c => `img/courses/${c.id}.webp`;
