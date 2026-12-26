@@ -7,6 +7,7 @@ import { sfx } from './sfx.js';
 import { COURSES, courseOf, current, chosen, choose, made, shapeOf, picture, chaptersOf } from './paths.js';
 import { $, $$, D, main, esc, thumb, nodeIds, done, medal, streak, xp } from './core.js';
 import { toUnit } from './path.js';
+import { navCard } from './navigator.js';
 
 const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
 const pic = c => `<img src="${picture(c)}" alt="" draggable="false" decoding="async">`;
@@ -21,7 +22,7 @@ export function coursesPage(rest = '') {
 
 /* ---------- all six ---------- */
 function all() {
-  main.innerHTML = `<div class="page copg">${bar('#learn')}<h1>Choose your course</h1>
+  main.innerHTML = `<div class="page copg">${bar('#learn')}<h1>Choose your course</h1>${navCard()}
     <div class="colist">${[...COURSES].sort((a, b) => active(b) - active(a)).map(c => `<a class="cocard" href="#courses.${c.id}">${pic(c)}${active(c) ? `<i class="coyou">${icon('check')}Your course</i>` : ''}<span><b>${esc(c.name)}</b><i>${esc(c.for)}</i><em class="num">${c.words} words<u></u>${esc(c.time)}</em></span></a>`).join('')}</div></div>`;
 }
 

@@ -88,7 +88,7 @@
 .tmicw.small .tmic{width:56px;height:56px;font-size:22px}
 .tres{display:grid;gap:12px;justify-items:center;text-align:center;font-size:15px;color:var(--ink2)}.tres:empty{display:none}
 .tself{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}.tself .btn{min-height:48px;padding:0 18px;font-size:var(--t-base)}
-.tdetail{display:grid;gap:10px}.tscore{font-size:44px;line-height:1;font-weight:500;letter-spacing:-.04em}.tscore small{margin-left:6px;font-size:var(--t-sm);font-weight:400;letter-spacing:0;color:var(--muted)}
+.tdetail{display:grid;gap:10px}
 .theard{font:400 var(--t-xl)/1.3 var(--zh);letter-spacing:.04em}.theard i{font-style:normal}.theard .miss{color:var(--bad);text-decoration:underline dotted;text-underline-offset:6px}
 .tdetail .tself{justify-content:flex-start}.tmodel:empty{display:none}.tmodel{margin-top:16px}
 

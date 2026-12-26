@@ -12,6 +12,7 @@ import { loadLex } from './cloud-lex.js';
 import { segment, isPunct } from './cloud-analyze.js';
 import { sounds, tipsFor, neighbours, charTable, DROPPED, wavSamples, overlay, verdictLine, toneName } from './cloud-sound.js';
 import { courseWord } from './cloud-ui.js';
+import { scoreCard } from './word-score.js';
 
 const TRY = ['你好', '不要', '一下', '知道', '女儿', '我想喝水'], MAX = 24;
 const P = { text: '' };
@@ -105,7 +106,7 @@ function recorder(out, { T, PY, syl, line }) {
       const said = syl.filter(s => !s.r), vs = said.map((s, i) => verdictLine(r.chars[syl.indexOf(s)] || r.chars[i])), checked = r.score != null;
       const bad = vs.filter(v => v.kind === 'miss' || v.kind === 'tone'), unsure = vs.filter(v => v.kind === 'unsure');
       const head = !checked ? 'Recorded. Listen to the model, then to yourself.' : !bad.length && !unsure.length ? 'That came through clearly, sounds and tones.' : !bad.length ? 'The sounds came through. Some tones could not be told for sure: try once more, a little slower.' : `${bad.length} of ${said.length} to work on.`;
-      res.innerHTML = `<p class="phead">${esc(head)}</p>
+      res.innerHTML = `${scoreCard(T, r)}<p class="phead">${esc(head)}</p>
         ${ov?.by === 'syllable' ? `<div class="psyls mine" data-n="${Math.min(said.length, 9)}">${said.map((s, i) => col(s, ov.lines[i], checked ? vs[i] : null)).join('')}</div>` : ov?.by === 'whole' ? whole(syl, ov.runs) : ''}
         <p class="pkey"><i class="km"></i>the tone <i class="ku"></i>you</p>
         ${ov ? `<p class="fine">${ov.by === 'syllable' ? 'Your line is set at the same average height as the model, so compare the shape.' : 'The syllables ran together in this recording, so your line is shown whole. Compare its shape with the tones below it.'}</p>` : '<p class="fine">There was too little clear voice to draw your tone line. Try again a little closer to the phone.</p>'}

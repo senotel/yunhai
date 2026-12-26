@@ -11,6 +11,7 @@ import { avatar, unread } from './settings.js';
 import { addToSetBtn } from './sets.js';
 import { memoryBlock, bindMemory } from './memory.js';
 import { libOf, plain, $, $$, D, main, esc, photo, thumb, sentence, pos, say, slow, starBtn, starred, seg, loadTheme, loadMore, nodeIds, done, openSheet, xp } from './core.js';
+import { navCard } from './navigator.js';
 
 /* ---------- words: search ---------- */
 // Pinyin is matched without tones or spaces; ü may be typed as v or u.
@@ -177,7 +178,7 @@ export function me() {
     <div class="mwho">${avatar('big')}<h1>${name ? esc(name) : 'Me'}</h1><p>Chapter ${cur.i + 1} of ${D.units.length}</p></div>
     <section class="card mhero" aria-label="Progress"><div class="stats">${stat(S.n, 'day streak', 'flame', '#streak', did && S.n ? 'alive' : '')}${stat(pts, 'XP', 'bolt', '#xp', pts ? 'gilt2' : '')}${stat(met, `of ${total.toLocaleString()} words`, 'words', '#words')}${stat(got, `of ${D.units.length} medals`, 'medal', '#me-medals')}</div>
       <div class="bar" role="img" aria-label="${met} of ${total} words met"><i style="width:${met ? Math.max(1.5, 100 * met / total) : 0}%"></i></div>${fresh ? '<a class="btn main wide" href="#learn">Start learning</a>' : ''}</section>
-    <div class="plan-slot">${planCard(false)}</div>
+    ${navCard()}<div class="plan-slot">${planCard(false)}</div>
     ${fresh ? '' : memoryBlock()}</div><div class="col">
     <div class="hrow"><h3>Consistency</h3><a class="more" href="#streak">Streak${icon('right')}</a></div>
     <section class="card cal" aria-label="Calendar"></section>

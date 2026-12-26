@@ -84,6 +84,6 @@ export function verdict(net, want, match, L = LINE) {
   return {
     heard: right ? want.map(w => w.c).join('') : words.join(' '), pinyin: right ? want.map((w, i) => w.r ? w.p : write(w.base, chars[i].tone && !chars[i].tone.ok ? chars[i].tone.said : w.tone)).join(' ') : words.join(' '),
     score: Math.round(100 * mean * (1 - over)),
-    chars: want.map((w, i) => ({ c: w.c, p: w.p, ok: chars[i].sound && chars[i].tone?.ok !== false, tone: chars[i].tone, sound: chars[i].sound }))
+    chars: want.map((w, i) => ({ c: w.c, p: w.p, ok: chars[i].sound && chars[i].tone?.ok !== false, tone: chars[i].tone, sound: chars[i].sound, val: chars[i].val }))
   };
 }

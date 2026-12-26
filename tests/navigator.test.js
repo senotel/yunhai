@@ -1,0 +1,35 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import * as M from '../js/navigator-mind.js';
+globalThis.addEventListener ||= () => {};
+const { COURSES, courseOf } = await import('../js/paths.js');
+const bank = JSON.parse(readFileSync(new URL('../data/navigator.json', import.meta.url)));
+function rng(a) { return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+// a learner who really stands at v, guesses now and then, slips now and then, and may have judged themselves wrongly at the start
+function take(v, r, off = 0) {
+  let s = M.begin(Math.max(0, Math.min(7, v + off)));
+  while (!M.enough(s)) { const lv = M.nextLevel(s), knows = r() < 1 / (1 + Math.exp(-2.6 * (v - lv + .5))); s = M.answer(s, lv, knows ? r() < .95 ? 'yes' : 'no' : r() < .5 ? 'skip' : r() < .25 ? 'yes' : 'no'); }
+  return s;
+}
+test('a thousand made-up learners are placed close to where they really are', () => {
+  const r = rng(7); let near = 0, sum = 0, q = 0; const K = 1000;
+  for (let i = 0; i < K; i++) { const v = r() * 7, s = take(v, r, (r() - .5) * 3), e = Math.abs(M.mean(s) - v); sum += e; q += s.n; if (e < .75) near++; }
+  console.log('placed within three quarters of a level:', near, 'of', K, '| off by', (sum / K).toFixed(2), 'levels | questions', (q / K).toFixed(1));
+  assert.ok(near > 890, `${near}`); assert.ok(sum / K < .4); assert.ok(q / K < 26);
+});
+test('it narrows, and never asks forever', () => { const r = rng(3), s = take(3.4, r); assert.ok(s.n <= M.MOST); assert.ok(M.spread(s) < M.spread(M.begin())); });
+test('a beginner is not dragged through it', () => { let s = M.begin(.6, .8); while (!M.enough(s)) s = M.answer(s, M.nextLevel(s), 'skip'); assert.ok(s.n <= 10); assert.equal(M.passed(M.mean(s)), 0); });
+test('more time a day is never slower, and a date asks for the time that reaches it', () => {
+  for (const c of COURSES) for (const from of [0, 1200, 3600]) { const g = M.goals(c, from).at(-1); if (!g) continue; let last = Infinity;
+    for (const m of M.EFFORT) { const d = M.daysFor(c.id, from, g.words, m); assert.ok(d <= last); last = d; }
+    const m = M.minutesFor(c.id, from, g.words, 900); if (m) assert.ok(M.daysFor(c.id, from, g.words, m) <= 900); }
+});
+test('what is offered as sooner really is', () => { for (const m of M.EFFORT) for (const o of M.sooner('summit', 500, 5400, m)) { assert.ok(o.days >= 7 && o.min > m || o.course === 'rush'); assert.equal(M.daysFor('summit', 500, 5400, m) - M.daysFor(o.course, 500, 5400, o.min), o.days); } });
+test('the start lies inside the course', () => { for (const c of COURSES) for (let w = 0; w <= 11000; w += 250) { const s = M.startIn(c, w), g = c.stages[s.stage]; assert.ok(g); if (!g.live) assert.ok(g.units[s.unit]); } assert.equal(courseOf('summit').stages[M.startIn(courseOf('summit'), 2500).stage].name, 'HSK 5'); });
+test('spans read well', () => { assert.equal(M.span(1), '1 day'); assert.equal(M.span(365), '1 year'); assert.equal(M.span(400), '1 year 1 month'); assert.equal(M.span(910), '2½ years'); assert.equal(M.span(1095), '3 years'); });
+test('every question has one right answer and three different wrong ones', () => {
+  for (const lv of [1, 2, 3, 4, 5, 6, 7]) { assert.ok(bank.w[lv].length >= 60); assert.ok(bank.g[lv].length + bank.s[lv].length >= 15);
+    for (const x of bank.w[lv]) assert.equal(new Set(x.slice(2)).size, 4, x[0]); for (const x of bank.s[lv]) assert.equal(new Set(x.slice(2)).size, 4, x[0]);
+    for (const x of bank.g[lv]) assert.equal(new Set([x[0].split('|')[x[3]], ...x.slice(4)]).size, 4, x[0]); }
+});

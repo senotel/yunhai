@@ -29,12 +29,12 @@ DICT.core().catch(() => {});   // the common words come over with the course: a 
 // Cloud and Progress are fetched just after the start, so that Learn opens at once; when one is asked for sooner, it is drawn as it lands.
 const later = (load, name) => { let m = null; const get = () => load().then(x => m = x).catch(() => null); (self.requestIdleCallback || (f => setTimeout(f, 1200)))(get);
   return rest => { if (m) return m[name](rest); const k = key; main.innerHTML = ''; get().then(() => { if (key !== k) return; if (m) { m[name](rest); glass(); } else main.innerHTML = '<div class="page"><h1>This page didn’t load</h1><p>Check your connection, then try again.</p></div>'; }); }; };
-const cloud = later(() => import('./cloud.js'), 'cloudPage'), progress = later(() => import('./progress-tab.js'), 'progressTab'), disc = () => import('./discover.js'), discover = later(disc, 'discoverPage'), getShared = later(disc, 'getPage');
+const cloud = later(() => import('./cloud.js'), 'cloudPage'), progress = later(() => import('./progress-tab.js'), 'progressTab'), disc = () => import('./discover.js'), discover = later(disc, 'discoverPage'), getShared = later(disc, 'getPage'), nav = later(() => import('./navigator.js').then(m => navi = m), 'navigatorPage');
 const learn = () => made(current()) ? summit() : skeleton();
-const PAGES = { learn, courses: coursesPage, cards: () => reviewPage(), allwords: () => reviewPage('chapters'), words: () => cloud('dictionary'), me, plan: planPage, week: weekPage, month: monthPage, streak: streakPage, xp: xpPage, settings, inbox, set: setPage, tools: rest => rest ? toolsPage(rest) : go('cloud'), cloud, progress, discover, get: getShared };
+const PAGES = { learn, courses: coursesPage, cards: () => reviewPage(), allwords: () => reviewPage('chapters'), words: () => cloud('dictionary'), me, plan: planPage, week: weekPage, month: monthPage, streak: streakPage, xp: xpPage, settings, inbox, set: setPage, tools: rest => rest ? toolsPage(rest) : go('cloud'), cloud, progress, discover, get: getShared, navigator: nav };
 // pages that belong to a tab; the streak and XP pages keep whichever tab they were opened from
-const TAB = { learn: 'learn', courses: 'learn', cards: 'cloud', allwords: 'cloud', set: 'cloud', words: 'cloud', tools: 'cloud', cloud: 'cloud', discover: 'discover', get: 'discover', progress: 'progress', week: 'progress', month: 'progress', me: 'me', settings: 'me', inbox: 'me' };
-let page = '', key = '', tab = 'learn', scrolls = {};
+const TAB = { learn: 'learn', courses: 'learn', cards: 'cloud', allwords: 'cloud', set: 'cloud', words: 'cloud', tools: 'cloud', cloud: 'cloud', discover: 'discover', get: 'discover', progress: 'progress', week: 'progress', month: 'progress', navigator: 'learn', me: 'me', settings: 'me', inbox: 'me' };
+let navi = null; let page = '', key = '', tab = 'learn', scrolls = {};
 function badge() {
   const n = dueCards().length, b = $('#due'); b.hidden = !n; b.textContent = n > 99 ? '99+' : n;
   $('#tabs a[data-i=me]').toggleAttribute('data-new', unread() > 0);
@@ -59,10 +59,12 @@ export const redraw = () => { if (page && !document.body.classList.contains('pla
 const UP = { settings: 'me', inbox: 'me', allwords: 'cloud', set: 'cards', plan: 'learn', cards: 'cloud', words: 'cloud', get: 'discover' };
 function onBack() {
   if (!$('#pop').hidden) { hidePop(); return 'stay'; }
+  if ($('#pick')?.open) { $('#pick').close(); return 'stay'; }
   if ($('#sheet').open) { closeSheet(); return 'stay'; }
   const film = $('.yr .yr-x'); if (film) { film.click(); return 'stay'; }
   if (closeBegin()) return 'stay';
   if (document.body.classList.contains('playing')) return deckBack() || backOut();
+  if (page === 'navigator') return navi?.navBack() ? 'stay' : 'learn';
   const at = /^discover\.make\.(\d)$/.exec(key); if (at) return +at[1] > 1 ? 'discover.make.' + (at[1] - 1) : 'discover';   // designing: one step back, nothing lost
   if (page === 'courses' && key !== page) return key.split('.').slice(0, -1).join('.');
   if (page === 'discover' && key !== page) return 'discover';
@@ -72,7 +74,7 @@ function onBack() {
   if (page === 'settings' && key !== 'settings') return ['settings.licenses', 'settings.reports'].includes(key) ? 'settings.more' : 'settings';
   return UP[page] || (page === 'streak' || page === 'xp' ? (tab === 'learn' ? 'learn' : tab) : 'learn');
 }
-const layered = () => $('#sheet').open || !$('#pop').hidden || !!$('.cobegin') || document.body.classList.contains('playing');
+const layered = () => $('#sheet').open || $('#pick')?.open || !$('#pop').hidden || !!$('.cobegin') || document.body.classList.contains('playing');
 try { history.scrollRestoration = 'manual'; } catch { /* not supported */ }
 $$('#tabs a').forEach(a => a.insertAdjacentHTML('afterbegin', icon(a.dataset.i)));
 applyPrefs(); paintDisplay();

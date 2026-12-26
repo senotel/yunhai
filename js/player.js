@@ -21,6 +21,7 @@ import { displayPanel, askReading } from './display.js';
 import { openReport } from './report.js';
 import { moment, span } from './film-time.js';
 import { unitDeck, closeDeck } from './deck.js';
+import { scoreCard } from './word-score.js';
 
 let run = null, live = 0, quietUntil = 0, pct = 0;
 const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -821,7 +822,7 @@ const STEPS = {
     let ctl = null, fin = null, mine = '';
     b.onclick = async () => {
       if (ctl) return fin.abort();   // tapped again: that was it, check it
-      stop(); ctl = new AbortController(); fin = new AbortController(); b.classList.add('on');
+      stop(); $('.micz .wsc', el)?.remove(); ctl = new AbortController(); fin = new AbortController(); b.classList.add('on');
       try {
         const r = await speech.listen({ text: s.t, pinyin: s.p, signal: ctl.signal, done: fin.signal, onState: x => { out.textContent = x === 'listening' ? 'Say it, then tap to check' : x === 'asking' ? 'Allow the microphone' : 'One moment'; } });
         if (!el.isConnected) return;
@@ -830,7 +831,7 @@ const STEPS = {
         const first = !shown; reveal(); let n = 0;
         $$('#cl .tok', el).forEach(t => { if (isPunct(t.dataset.t)) return; $('b', t).innerHTML = [...t.dataset.t].map(c => `<i class="${r.chars[n++]?.ok ? 'hit' : 'miss'}">${esc(c)}</i>`).join(''); });
         const off = r.chars.filter(c => !c.ok || c.tone?.ok === false), ok = r.score >= 70; chime(ok ? 'yes' : 'no'); if (first) tell(ok, true);
-        out.innerHTML = !off.length ? 'Clear' : `Work on <b lang="zh-CN">${esc([...new Set(off.map(c => c.c))].slice(0, 4).join(' '))}</b>`;
+        out.insertAdjacentHTML('beforebegin', scoreCard(s.t, r)); out.innerHTML = !off.length ? 'Clear' : `Work on <b lang="zh-CN">${esc([...new Set(off.map(c => c.c))].slice(0, 4).join(' '))}</b>`;
         cont(foot); speak(text);
       } catch (e) {
         if (!el.isConnected) return;

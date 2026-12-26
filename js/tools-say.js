@@ -6,6 +6,7 @@ import { sfx } from './sfx.js';
 import { icon } from './icons.js';
 import { isPunct } from './exercises.js';
 import * as speech from './speech.js';
+import { scoreCard } from './word-score.js';
 import { $, esc, seg, line, plain, tones } from './core.js';
 import { T, keep, R, page, setRedraw, sentences, level, hear, speedBtn, notice, loading, failed, round, index, IX } from './tools-kit.js';
 import { draw, toneKey } from './tools-level.js';
@@ -87,7 +88,7 @@ function one(mode, x, el, answer, scores) {
       }
       scores.push(r.score); state.textContent = 'Tap to say it again';
       const bad = r.chars.filter(c => c.sound !== false && c.tone && c.tone.ok === false), miss = r.chars.filter(c => !c.ok).length;
-      mark(r.score >= PASS, `<div class="tdetail"><p class="tscore num">${r.score}<small>of 100</small></p><p class="theard" lang="zh-CN">${r.chars.map(c => `<i class="${c.ok ? 'ok' : 'miss'}">${esc(c.c)}</i>`).join('')}</p>
+      mark(r.score >= PASS, `<div class="tdetail">${scoreCard(x.s.t, r)}<p class="theard" lang="zh-CN">${r.chars.map(c => `<i class="${c.ok ? 'ok' : 'miss'}">${esc(c.c)}</i>`).join('')}</p>
         <p class="en">${miss ? `${r.heard && r.heard !== text ? `I heard <span lang="zh-CN">${esc(r.heard)}</span>. ` : ''}${miss} of ${r.chars.length} ${miss === 1 ? 'character was' : 'characters were'} not clear.` : 'Every character came through.'}${bad.length ? ` Tones to mind: ${bad.slice(0, 4).map(c => `<span lang="zh-CN">${esc(c.c)}</span> is ${ORD[c.tone.want]}, heard ${ORD[c.tone.said] || 'unclear'}`).join('; ')}.` : ''}</p>
         <div class="tself">${mine ? `<button class="btn small tmine">${icon('play')}Hear yourself</button>` : ''}<button class="btn small" data-say="${esc(text)}">${icon('sound')}Model</button></div></div>`);
       const m = $('.tmine'); if (m) m.onclick = () => { stop(); new Audio(mine).play().catch(() => {}); };
