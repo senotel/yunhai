@@ -117,7 +117,7 @@ function dress(pane, st) {
     .filter(t => !D.byWord[t] || (here[t] ? here[t].main : !OLD.has(t) && t.length > 1));
   // one thing is marked: the word this step asks for, or the lesson's words where the step is about no single one. Anything else answers a tap.
   const aim = st.type === 'scene' ? new Set() : st.type === 'gram' ? new Set(G.by[st.gid]?.keys) : st.gid ? new Set() : st.k && D.byKey[st.k] ? new Set([D.byKey[st.k].w]) : fresh;
-  const paint = () => { for (const t of $$('.tok:not(.dr),.tile:not(.dr)', pane)) { t.classList.add('dr'); const x = t.dataset.t ?? ($('b', t) || t).textContent; if (aim.has(x)) t.classList.add('aim'); if (fresh.has(x)) t.classList.add('nw'); else if (odd.includes(x)) t.classList.add('unk'); } };
+  const paint = () => { for (const t of $$('.tok:not(.dr),.tile:not(.dr)', pane)) { t.classList.add('dr'); const x = t.dataset.t ?? ($('b', t) || t).textContent; if (aim.has(x) && !(run.u.camp && t.matches('.tile'))) t.classList.add('aim'); if (fresh.has(x)) t.classList.add('nw'); else if (odd.includes(x)) t.classList.add('unk'); } };
   paint(); new MutationObserver(paint).observe(pane, { childList: true, subtree: true });
 }
 

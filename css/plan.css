@@ -38,3 +38,5 @@
 .pg-next{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:26px;color:var(--muted);font-size:var(--t-sm)}.pg-next .ic{width:14px;height:14px}
 
 .weekpg .recap li{min-height:62px}.weekpg .recap .wz{min-width:84px!important}
+/* what is new, on the page of its tab (js/tab-badge.js) */
+.whyc .pc b{font-size:var(--t-md);text-wrap:balance}.whyc .pc small{white-space:normal}.whyc .btn{position:relative;flex:none}.pgp .whyc{margin:0 0 12px}.whyc+.mhero{margin-top:14px}

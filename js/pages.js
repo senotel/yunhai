@@ -1,5 +1,5 @@
 // The Words tab and the Me tab.
-import { bdg } from './tab-badge.js';
+import { bdg, cause } from './tab-badge.js';
 import { ahead } from './calendar.js';
 import { planCard } from './plan-page.js';
 import { state, today } from './store.js';
@@ -8,7 +8,7 @@ import { waitLabel } from './srs.js';
 import { icon } from './icons.js';
 import { streaks } from './streak.js';
 import { calendar } from './progress.js';
-import { avatar, unread } from './settings.js';
+import { avatar, news, markRead } from './settings.js';
 import { addToSetBtn } from './sets.js';
 import { memoryBlock, bindMemory } from './memory.js';
 import { libOf, plain, $, $$, D, main, esc, photo, thumb, sentence, pos, say, slow, starBtn, starred, seg, loadTheme, loadMore, nodeIds, done, openSheet, xp } from './core.js';
@@ -168,15 +168,16 @@ const coin = (u, a, n) => `<span class="coin${a === n ? ' on' : ''}" style="--p:
 const coinXL = (u, a, n) => `<div class="coin xl${a === n ? ' on' : ''}" style="--p:${a / n}">${thumb(u.pic)}<svg viewBox="0 0 200 200" aria-hidden="true"><path id="mring" fill="none" d="M100 100m-85.5 0a85.5 85.5 0 1 1 171 0a85.5 85.5 0 1 1-171 0"/><text><textPath href="#mring" textLength="530" lengthAdjust="spacing">YUNHAI · HSK 3.0 LEVEL 5 · CHAPTER ${u.i + 1} OF 96 · ${esc(D.outline.find(o => o.n === u.th).en.toUpperCase())} ·</textPath></text></svg></div>`;
 let medalsOpen = false;
 export function me() {
-  const met = Object.keys(state.cards).filter(k => D.byKey[k] && !D.byKey[k].own).length, total = D.words.length, S = streaks(state.days), pts = xp(), did = state.days[today()] || 0, name = (state.opt.name || '').trim(), news = unread();
+  const met = Object.keys(state.cards).filter(k => D.byKey[k] && !D.byKey[k].own).length, total = D.words.length, S = streaks(state.days), pts = xp(), did = state.days[today()] || 0, name = (state.opt.name || '').trim(), waits = news(), tops = waits.slice(0, 2), rest = waits.length - tops.length;
   const prog = D.units.map(u => { const ids = nodeIds(u); return [ids.filter(done).length, ids.length]; }), got = prog.filter(([a, n]) => a === n).length, last = prog.findLastIndex(p => p[0]), cur = D.units[Math.max(0, last)];
   const fresh = !met && !pts;
   const stat = (n, label, ic, href, cls = '') => `<a class="${cls}" href="${href}"><b class="num" data-n="${n}">${n.toLocaleString()}</b><span>${icon(ic)}${label}</span>${icon('right')}</a>`;
   // medals: one row for each unit, six chapters across; units not reached yet wait behind "Show all"
   const shown = Math.min(D.outline.length, Math.max(2, cur.th + 1));
-  main.innerHTML = `<div class="page me"><header class="mtop"><a class="round bell" href="#inbox" aria-label="Notifications${news ? `, ${news} new` : ''}">${icon('bell')}${bdg(news)}</a><a class="round" href="#settings" aria-label="Settings">${icon('gear')}</a></header>
+  main.innerHTML = `<div class="page me"><header class="mtop"><a class="round bell" href="#inbox" aria-label="Notifications${rest ? `, ${rest} new` : ''}">${icon('bell')}${bdg(rest)}</a><a class="round" href="#settings" aria-label="Settings">${icon('gear')}</a></header>
     <div class="cols"><div class="col">
     <div class="mwho">${avatar('big')}<h1>${name ? esc(name) : 'Me'}</h1><p>Chapter ${cur.i + 1} of ${D.units.length}</p></div>
+    ${tops.map(n => cause({ id: n.id, ic: n.ic, small: n.s, t: n.t, go: n.href === '#learn' ? 'Start' : 'See', href: n.href })).join('')}
     <section class="card mhero" aria-label="Progress"><div class="stats">${stat(S.n, 'day streak', 'flame', '#streak', did && S.n ? 'alive' : '')}${stat(pts, 'XP', 'bolt', '#xp', pts ? 'gilt2' : '')}${stat(met, `of ${total.toLocaleString()} words`, 'words', '#words')}${stat(got, `of ${D.units.length} medals`, 'medal', '#me-medals')}</div>
       <div class="bar" role="img" aria-label="${met} of ${total} words met"><i style="width:${met ? Math.max(1.5, 100 * met / total) : 0}%"></i></div>${fresh ? '<a class="btn main wide" href="#learn">Start learning</a>' : ''}</section>
     ${navCard()}<div class="plan-slot">${planCard(false)}</div>
@@ -194,6 +195,8 @@ export function me() {
   $('.ahead-slot').onclick = e => { const b = e.target.closest('[data-date]'); if (b) $('.cal').openDate(b.dataset.date); };
   const wrap = $('.mwrap'), hd = $('#medals');
   $('.stats [href="#me-medals"]').onclick = e => { e.preventDefault(); hd.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth', block: 'start' }); };
+  // tapping the card clears its number; a medal is further down this very page
+  $$('.whyc').forEach(a => { a.onclick = e => { markRead(a.dataset.why); if (a.getAttribute('href') !== '#me') return; e.preventDefault(); me(); $('.stats [href="#me-medals"]').click(); }; });
   // Show less is always within reach while the long list is open, and closing never throws you somewhere else:
   // if the top of the medals has scrolled away, the page comes back to it.
   const toggle = open => { medalsOpen = open; wrap.classList.toggle('all', open); $('.mall').setAttribute('aria-expanded', open); if (!open && hd.getBoundingClientRect().top < 0) scrollTo(0, scrollY + hd.getBoundingClientRect().top - 84); };

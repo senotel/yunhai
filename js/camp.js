@@ -11,7 +11,9 @@ import { speak, loadVoice } from './audio.js';
 
 export const PACK = 17;                                   // its recordings: data/voice17.json
 let got = null, data = null;
-export const inCamp = () => state.opt.stage === 1 && current().id === 'summit';
+// someone who has chosen nothing and learned nothing yet begins here
+const blank = () => state.opt.stage == null && !Object.keys(state.done).some(k => /^t\d/.test(k)) && Object.keys(state.cards).every(k => k.startsWith('b:'));
+export const inCamp = () => current().id === 'summit' && (state.opt.stage === 1 || blank());
 export const toStage = n => setOption('stage', n);
 export const plan = () => data;
 // asked for before the first page when the learner is here or has its words among the cards; otherwise when a page needs it

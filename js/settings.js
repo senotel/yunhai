@@ -129,16 +129,19 @@ export function notices() {
     if (u && nx.endsWith('.l1') && u.i > 0) out.push({ id: 'ready:' + u.id, ic: 'learn', t: `Chapter ${u.i + 1} is ready`, s: u.en, href: '#learn', when: '' });
     const week = Date.now() - 14 * 864e5;
     D.units.map(c => [c, nodeIds(c)]).filter(([, ids]) => ids.every(done)).map(([c, ids]) => [c, Math.max(...ids.map(id => state.done[id].t || 0))]).filter(([, t]) => t > week).sort((a, b) => b[1] - a[1]).slice(0, 5)
-      .forEach(([c, t]) => out.push({ id: 'medal:' + c.id, ic: 'medal', t: `Medal earned: Chapter ${c.i + 1}`, s: c.en, href: '#me', when: dayKey(t) === now ? 'Today' : new Date(t).toLocaleDateString('en-US', { day: 'numeric', month: 'short' }) }));
+      .forEach(([c, t]) => out.push({ id: 'medal:' + c.id, ic: 'medal', t: `Chapter ${c.i + 1} medal`, s: c.en, href: '#me', when: dayKey(t) === now ? 'Today' : new Date(t).toLocaleDateString('en-US', { day: 'numeric', month: 'short' }) }));
   }
   return out;
 }
 const readIds = () => state.opt.read || [];
-export const unread = () => { if (!D.units.length) return 0; const r = readIds(); return notices().filter(n => !r.includes(n.id)).length; };
+// words due are counted on Cloud, where they are reviewed: one cause, one mark
+export const news = () => { if (!D.units.length) return []; const r = readIds(); return notices().filter(n => !r.includes(n.id) && !n.id.startsWith('due:')); };
+export const unread = () => news().length;
+export const markRead = id => { if (readIds().includes(id)) return; state.opt.read = [...readIds(), id]; state.opt.t = Date.now(); save(); show('me', unread()); };
 export function inbox() {
   const ns = notices(), r = readIds(), o = state.opt;
   main.innerHTML = `<div class="page subp inbox">${top('Notifications')}
-    ${ns.length ? `<ul class="nodes notes">${ns.map(n => `<li class="${r.includes(n.id) ? '' : 'new'}"><a href="${n.href}"><i class="sq">${icon(n.ic)}</i><span><b>${esc(n.t)}</b>${n.s ? `<small>${esc(n.s)}</small>` : ''}</span><em class="n">${n.when}</em></a></li>`).join('')}</ul>`
+    ${ns.length ? `<ul class="nodes notes">${ns.map(n => `<li class="${r.includes(n.id) || n.id.startsWith('due:') ? '' : 'new'}"><a href="${n.href}"><i class="sq">${icon(n.ic)}</i><span><b>${esc(n.t)}</b>${n.s ? `<small>${esc(n.s)}</small>` : ''}</span><em class="n">${n.when}</em></a></li>`).join('')}</ul>`
       : `<div class="blank">${icon('bell')}<h2>Nothing new</h2></div>`}
     <h3>Remind me about</h3>
     <ul class="nodes">${sw('ntDue', want('ntDue'), 'Words due', '')}${sw('ntStreak', want('ntStreak'), 'Streak', '')}

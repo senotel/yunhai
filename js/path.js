@@ -16,6 +16,13 @@ let section = 0, last = null, lastXp = null, G, TH = {}, seen = null;
 // The ring round a coin says how much of the stop is done: part way while a place is saved, full once finished,
 // gold once it was passed again on a later day. p0 is where a ring that is about to fill starts from.
 const share = id => { if (done(id)) return 1; const r = stashed(id); return r ? Math.max(.06, Math.min(.94, r.i / r.q.length)) : 0; };
+// One character in the middle of a coin. Every phone has its own Chinese font, so the ink itself is measured and put in the middle.
+let inkOf = null;
+const glyph = c => {
+  inkOf ||= Object.assign(document.createElement('canvas').getContext('2d'), { font: '500 100px ' + getComputedStyle(document.documentElement).getPropertyValue('--zh') });
+  const m = inkOf.measureText(c), x = 50 + (m.actualBoundingBoxLeft - m.actualBoundingBoxRight) / 2, y = 50 + (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 2;
+  return `<svg class="ic gly" viewBox="0 0 100 100"><text x="${x.toFixed(1)}" y="${y.toFixed(1)}">${esc(c)}</text></svg>`;
+};
 const ring = (p, tip) => p || tip ? `<svg class="rg" viewBox="0 0 100 100" aria-hidden="true"><circle class="tk" cx="50" cy="50" r="46"/><circle class="fl" cx="50" cy="50" r="46" pathLength="1" style="stroke-dashoffset:${(1 - p).toFixed(3)}"/>${tip ? '<circle class="tp" cx="50" cy="50" r="46" pathLength="1"/>' : ''}</svg>` : '';
 const reduce = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
 let want = 0, camp = false;
@@ -48,7 +55,7 @@ function road(t, now, from, fx) {
     ${heads.map(h => { const n = count(h.u), all = n === nodesOf(h.u).length; return `<div class="uh${h.u.i > cu ? ' far' : ''}" style="top:${h.y}px" data-u="${h.u.id}">${photo(h.u.pic, '', 'two')}<h2><small class="num${all ? ' gilt' : ''}">${all ? icon('medal') : ''}Chapter ${h.u.i + 1}${all ? ' · Complete' : ` · ${h.u.n} new words`}</small>${esc(h.u.en)}<span lang="zh-CN">${esc(h.u.zh)}</span></h2></div>`; }).join('')}
     ${here ? `<i class="ymark" style="top:${here.y}px;left:${here.x}px"></i>` : ''}
     ${stops.map(r => `<button class="stop${cls(r.id)}${r.id === now ? was ? ' soon' : ' here' : ''}" style="top:${r.y}px;left:${r.x}px" data-id="${r.id}" aria-label="${esc(nodeTitle(r.u, r.n))}${done(r.id) ? ', done' : r.id === now ? ', your next stop' : ''}"><i class="sw"></i><span class="sc">${icon(r.n.ic || r.n.type)}</span>${rg(r.id)}</button>`).join('')}
-    ${twigs.map(r => `<button class="stop twig${cls(r.u.id + '.c')}" style="top:${r.y}px;left:${r.x + side(r) * 78}px" data-id="${r.u.id}.c" aria-label="Chinese characters: ${esc(r.u.c)}${done(r.u.id + '.c') ? ', done' : ''}"><i class="sw"></i><span class="sc" lang="zh-CN">${esc(r.u.c[0])}</span>${rg(r.u.id + '.c')}</button>`).join('')}
+    ${twigs.map(r => `<button class="stop twig${cls(r.u.id + '.c')}" style="top:${r.y}px;left:${r.x + side(r) * 78}px" data-id="${r.u.id}.c" aria-label="Chinese characters: ${esc(r.u.c)}${done(r.u.id + '.c') ? ', done' : ''}"><i class="sw"></i><span class="sc" lang="zh-CN">${glyph(r.u.c[0])}</span>${rg(r.u.id + '.c')}</button>`).join('')}
     <div class="bubble-host"></div>`;
 }
 // under a finished unit: its six medals (16 units, six chapters in each; in the code a unit is a theme, a chapter a unit)

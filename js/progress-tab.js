@@ -7,6 +7,7 @@ import { replayWaiting, replayStats, lastMonth, monthOf, nextOpens } from './rep
 import { streaks, dayNum, numKey } from './streak.js';
 import { remembered } from './memory.js';
 import { icon } from './icons.js';
+import { show, bdg, cause } from './tab-badge.js';
 import { top, snack } from './ui.js';
 import { $, $$, D, main, esc, nodeIds, done, xp } from './core.js';
 
@@ -73,14 +74,19 @@ const skillCard = (name, ic, s, rows, k) => {
     : `<div class="pg-skill few"><span>${icon(ic)}${name}</span><b class="num">${s.n}<small> of 20 answers</small></b><i class="bar"><i style="width:${5 * s.n}%"></i></i></div>`;
 };
 function overview() {
+  drawOverview(); const why = $('[data-why=mile]');
+  if (why) why.onclick = () => { try { localStorage.setItem(MILE, newMile()); } catch { /* storage may be blocked */ } paintShine(); };
+}
+function drawOverview() {
   const rows = days(A, state), now = dayKey(), t = dayNum(now), mon = monday(t), S = streaks(state.days), V = vocab(), C = course(), M = remembered();
   const byDay = Object.fromEntries(rows.map(r => [r.day, r])), wk = [...Array(7)].map((_, i) => { const k = numKey(mon + i), r = byDay[k]; return { k, v: Math.round((r?.s || 0) / 60), now: k === now, later: k > now }; });
   const wkSec = sum(rows.filter(r => r.day >= numKey(mon)), r => r.s), allSec = sum(rows, r => r.s), recent = rows.filter(r => dayNum(r.day) > t - 30);
   const sl = skill(recent, 'l'), sr = skill(recent, 'r'), fresh = !rows.length && !V.total, wait = replayWaiting(), ym = lastMonth();
   const kept = trend(weekly(state.log.filter(r => r[3] >= 1).map(r => ({ day: dayKey(r[1]), ok: r[2] > 1 })), r => [r.ok ? 1 : 0, 1]), 'Remembered at review, each week');
   main.innerHTML = `<div class="page pgp"><h1 class="big">Progress</h1>
-    ${monthOpen() ? `<a class="pg-replay glass${wait ? '' : ' seen'}" href="#month"><i class="pg-sky" aria-hidden="true"></i><span><small>Yunhai Replay</small><b>${monthOf(ym).name}</b></span><i class="pg-play">${icon('play')}</i></a>` : ''}
-    ${weekCard(' main')}
+    ${newMile() ? cause({ id: 'mile', ic: 'medal', small: 'New milestone', t: `${newMile()} words learned`, go: 'See them', href: '#allwords' }) : ''}
+    ${monthOpen() ? `<a class="pg-replay glass${wait ? '' : ' seen'}" href="#month"><i class="pg-sky" aria-hidden="true"></i><span><small>Yunhai Replay</small><b>${monthOf(ym).name}</b></span><i class="pg-play">${icon('play')}${bdg(wait ? 1 : 0)}</i></a>` : ''}
+    ${weekCard(newMile() ? '' : ' main')}
     ${monthOpen() ? '' : `<div class="pg-replay glass shut"><span><small>Yunhai Replay</small><b>Opens ${nextOpens()}</b></span><b class="num pg-days">${toReplay()}<small>${toReplay() === 1 ? 'day' : 'days'}</small></b></div>`}
     <div class="cols"><div class="col">
     <section class="pg-hero" aria-label="${V.total} words known"><b class="num">${V.total.toLocaleString()}</b><span>${V.total === 1 ? 'word' : 'words'} you know</span>
@@ -109,15 +115,12 @@ export async function playReplay() {
 }
 
 /* ---------- the tab glints when there is something new behind it ---------- */
-// A mark that is always there stops being seen, so the glint has a reason (a Replay to watch, a milestone passed, last week to
-// look back on), goes the moment the page is opened, and comes back only with the next reason.
-const GLINT = 'yunhai.glint', STEPS = [10, 25, 50, 100, 200, 400, 800, 1200, 1600];
-const reason = () => {
-  if (replayWaiting()) return 'replay ' + lastMonth();
-  const met = metWords(), m = STEPS.findLast(x => met >= x); if (m) { const seen = +(/^met (\d+)/.exec(last())?.[1] || 0); if (m > seen) return `met ${m} week ${monday(dayNum(dayKey()))}`; }
-  const mon = monday(dayNum(dayKey())); return Object.keys(state.days || {}).some(k => dayNum(k) >= mon - 7 && dayNum(k) < mon) ? `met ${m || 0} week ${mon}` : '';
-};
-const last = () => { try { return localStorage.getItem(GLINT) || ''; } catch { return ''; } };
+// A mark that is always there stops being seen, so the gold has a reason, and the reason is a card at the top of the page with the
+// same number on its button: a milestone passed, or a Replay to watch. It goes when that card is tapped.
+const GLINT = 'yunhai.glint', MILE = 'yunhai.mile', STEPS = [10, 25, 50, 100, 200, 400, 800, 1200, 1600];
+const kept = k => { try { return localStorage.getItem(k) || ''; } catch { return ''; } };
+// the largest milestone not yet looked at
+const newMile = () => { const n = metWords(), m = STEPS.findLast(x => n >= x) || 0; return m > (+kept(MILE) || +(/^met (\d+)/.exec(kept(GLINT))?.[1] || 0)) ? m : 0; };
 const metWords = () => Object.keys(state.cards || {}).filter(k => D.byKey[k]).length;
 // The icon is alive: a ring that closes on the next word milestone (never quite finished, so it asks to be), and three bars
 // for the last three days. With something new behind the tab both turn to gold and light runs across them.
@@ -132,12 +135,13 @@ function drawIcon(a, lit) {
     <circle cx="128" cy="128" r="106" fill="none" stroke="${lit ? 'url(#pgAu)' : 'currentColor'}" stroke-width="22" opacity="${lit ? .5 : .32}"/><circle cx="128" cy="128" r="106" fill="none" stroke="${ink}" stroke-width="22" stroke-linecap="round" pathLength="1" stroke-dasharray="${part} 1" transform="rotate(-90 128 128)"/>
     <g fill="${ink}">${hs.map((h, i) => `<rect x="${66 + i * 46}" y="${(174 - h).toFixed(1)}" width="32" height="${h.toFixed(1)}" rx="12"/>`).join('')}</g></svg>`;
 }
-export function paintShine() { const a = $('#tabs a[data-i=progress]'), r = reason(), lit = !!r && r !== last(); if (!a) return; a.toggleAttribute('data-replay', lit); drawIcon(a, lit); }
-const seenShine = () => { const r = reason(); if (r) try { localStorage.setItem(GLINT, r); } catch { /* storage may be blocked */ } paintShine(); };
+export function paintShine() {
+  const a = $('#tabs a[data-i=progress]'), n = (newMile() ? 1 : 0) + (replayWaiting() ? 1 : 0); if (!a) return;
+  a.toggleAttribute('data-replay', n > 0); drawIcon(a, n > 0); show('progress', n);
+}
 paintShine(); addEventListener('yh:nav', paintShine); addEventListener('yh:replay', paintShine);
 
 export function progressTab(rest = '') {
-  seenShine();
   if (rest === 'known') return void import('./known-page.js').then(m => { if (location.hash === '#progress.known') m.knownPage({ LV, hsk, vocab }); });
   overview();
   if (rest === 'replay') playReplay();
