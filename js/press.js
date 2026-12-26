@@ -40,6 +40,9 @@ addEventListener('pointerdown', e => {
 addEventListener('pointerup', () => { if (!el) return; clearTimeout(timer); const x = el; el = null; if (!at) down(x); const t0 = at, free = () => { if (t0 === lastAt && !drawn && performance.now() - t0 < 350) return void setTimeout(free, 12); up(x); }; setTimeout(free, Math.max(0, SEEN + 15 - (performance.now() - at))); }, { capture: true, passive: true });
 addEventListener('pointercancel', drop, { capture: true, passive: true });
 addEventListener('pointermove', e => { if (el && e.isPrimary && !el.matches('.tile,.stop')) { const r = el.getBoundingClientRect(); if (e.clientX < r.left - 12 || e.clientX > r.right + 12 || e.clientY < r.top - 12 || e.clientY > r.bottom + 12) drop(); } }, { capture: true, passive: true });
+// a held finger keeps the button down: the browser's own menu for links and pictures would cancel the press (a mouse keeps its menu)
+let touch = false; addEventListener('pointerdown', e => { touch = e.pointerType === 'touch'; }, { capture: true, passive: true });
+addEventListener('contextmenu', e => { if (touch && e.target.closest?.(WHAT)) e.preventDefault(); }, { capture: true });
 // what a tap takes away or leads away from: links inside the app, and everything in a sheet
 const LEAVES = 'a[href^="#"],.sheet button,.sheet a[href],[role=dialog] button,[role=dialog] a[href],.foot .btn';
 addEventListener('click', e => {

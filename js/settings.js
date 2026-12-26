@@ -36,7 +36,7 @@ if (alone && navigator.serviceWorker && (location.protocol === 'https:' || /^(lo
   const ask = () => { if (Date.now() - last < 60000) return; last = Date.now(); navigator.serviceWorker.ready.then(r => { r.update().catch(() => {}); r.active?.postMessage('check'); }).catch(() => {}); };
   navigator.serviceWorker.register('sw.js').then(ask).catch(() => {});
   navigator.serviceWorker.addEventListener('message', e => { if (e.data === 'fresh') { fresh = true; renew(); } });
-  addEventListener('hashchange', () => setTimeout(renew, 400));
+  addEventListener('hashchange', () => { ask(); setTimeout(renew, 400); }); setInterval(() => { if (!document.hidden) ask(); }, 180000);
   document.addEventListener('visibilitychange', () => { if (!document.hidden) { ask(); renew(); } });
   addEventListener('beforeinstallprompt', e => { e.preventDefault(); offer = e; const b = document.querySelector('.inst'); if (b) b.hidden = false; });
   addEventListener('appinstalled', () => { offer = null; const b = document.querySelector('.inst'); if (b) b.hidden = true; });
