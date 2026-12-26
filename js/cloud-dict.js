@@ -74,7 +74,7 @@ function home() {
     soon(); if (!DICT.quick(q, 1, kind)) DICT.core().then(soon, () => {});
     // nothing begins like this: what was probably meant is there just as fast, with the words it finds
     const mended = m => { res.innerHTML = `${meant(m.fixes)}${other(q, part, true)}${m.hits.length ? `<ul class="nodes wl">${m.hits.slice(0, 40).map(row).join('')}</ul>` : ''}`; };
-    if (!up.length && !lost && !DICT.spelt(q)) { const m = DICT.mend(q, 40, kind); if (m) mended(m); }
+    if (!up.length && !lost && !DICT.spelt(q)) { const m = DICT.mend(q, 40, ui.part ? kind : undefined); if (m) mended(m); }
     let r; try { r = await full; } catch { if (t === turn && res.isConnected && !$('.wl', res)) fail(paint); return; }
     if (t !== turn || !res.isConnected) return;
     // what is already on the screen stays where it is, the rest joins below; only the very word that was typed may still go first
@@ -83,8 +83,8 @@ function home() {
       ul.insertAdjacentHTML('afterbegin', first.map(row).join('')); ul.insertAdjacentHTML('beforeend', more.filter(h => !first.includes(h)).map(row).join(''));
       $('.tot span', res).textContent = `${Math.max(n, up.length).toLocaleString()} ${n === 1 ? 'match' : 'matches'}`; return;
     }
-    if (r.hits.length) res.innerHTML = `${r.kind === 'en' && !DICT.spelt(q) ? meant(DICT.mend(q, 40, kind)?.fixes) : ''}<p class="tot num"><span>${(r.hits.length + r.more).toLocaleString()} ${r.hits.length + r.more === 1 ? 'match' : 'matches'}</span>${alt}</p><ul class="nodes wl">${r.hits.map(row).join('')}</ul>${r.more ? `<p class="fine dmore">Showing the best ${r.hits.length}. Type more to narrow it down.</p>` : ''}`;
-    else if (r.near?.length && !lost) mended({ fixes: r.fixes || [], hits: r.near });
+    if (r.hits.length) res.innerHTML = `${r.kind === 'en' && !DICT.spelt(q) ? meant(DICT.mend(q, 40, ui.part ? kind : undefined)?.fixes) : ''}<p class="tot num"><span>${(r.hits.length + r.more).toLocaleString()} ${r.hits.length + r.more === 1 ? 'match' : 'matches'}</span>${alt}</p><ul class="nodes wl">${r.hits.map(row).join('')}</ul>${r.more ? `<p class="fine dmore">Showing the best ${r.hits.length}. Type more to narrow it down.</p>` : ''}`;
+    else if (r.near?.length && !lost) mended(DICT.mend(q, 40, ui.part ? kind : undefined) || { fixes: r.fixes || [], hits: r.near });
     else res.innerHTML = `<div class="blank"><h2>No match for “${esc(q)}”</h2>${other(q, part, true)}<a class="btn small" href="#cloud.translate">Translate it</a></div>`;
   };
   // a part chosen by hand stays chosen; the lit one, tapped again, goes back to finding out by itself

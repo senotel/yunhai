@@ -21,6 +21,7 @@ import { displayPanel, askReading } from './display.js';
 import { openReport } from './report.js';
 import { moment, span } from './film-time.js';
 import { unitDeck, closeDeck } from './deck.js';
+import { settled } from './settle.js';
 import { scoreCard } from './word-score.js';
 
 let run = null, live = 0, quietUntil = 0, pct = 0;
@@ -68,7 +69,7 @@ function finishMade(r, score, taught) {
     ${r.made.film ? `<p class="fwatch">${icon('film')}Now watch <b class="num">${esc(span(r.made.film, r.made.lessons[r.no]))}</b></p>` : ''}
     ${ks.length ? `<h3>${met.length ? 'Words you met' : 'Worth another look'}</h3><ul class="recap card">${ks.map(k => D.byKey[k]).filter(Boolean).map(recapRow).join('')}</ul>` : ''}</div>
     <footer class="foot endf">${more ? `<a class="btn main go" href="#play.${r.made.id}.${r.no + 1}">Next${icon('right')}</a><a class="btn soft" href="#${homeOf(r.made)}">Done</a>` : `<a class="btn main go" href="#${homeOf(r.made)}">Done</a>`}</footer>`;
-  run = null; scrollTo(0, 0); sfxReset('right'); sfx(r.asked && score === 100 ? 'perfect' : 'done');
+  run = null; settled(); scrollTo(0, 0); sfxReset('right'); sfx(r.asked && score === 100 ? 'perfect' : 'done');
 }
 
 export async function openNode(id) {
@@ -158,7 +159,7 @@ function draw() {
   bar();
   $('.track').classList.remove('won'); $('.noear').hidden = quiet() || !(EAR.has(st.type) || ['pairs', 'reply'].includes(st.type));
   pane.className = 'pane is-' + st.type; pane.innerHTML = '<div class="step"></div><footer class="foot"></footer>';
-  stage.append(pane); scrollTo(0, 0);
+  stage.append(pane); scrollTo(0, 0); settled();
   STEPS[st.type](st, w, $('.step', pane), $('.foot', pane)); glass(pane); if (run.unit && run.id) dress(pane, st);
   if (st.again) $('.step', pane).insertAdjacentHTML('afterbegin', `<p class="was">${icon('redo')}Previous mistake</p>`);
   if (old) {
@@ -210,7 +211,7 @@ function judge(ok, foot, body, { retry = true, override = false, title, voice: a
   }
   run.combo = ok ? (run.combo || 0) + 1 : 0;
   chime(ok ? 'yes' : 'no'); if (ok) bar(true);
-  foot.className = 'foot result ' + (ok ? 'yes' : 'no');
+  foot.className = 'foot result ' + (ok ? 'yes' : 'no'); settled();
   foot.innerHTML = `<button class="grab" aria-label="Hide the answer" aria-expanded="true"><i></i></button><div class="res" role="status"><div class="rh">${MARK(ok)}<strong>${title || (!ok ? 'Not quite' : [3, 5, 8, 12].includes(run.combo) ? `${run.combo} in a row` : PRAISE[run.i % PRAISE.length])}</strong>${aloud ? say(aloud) : ''}</div>
     <div class="full">${!ok && mine ? `<p class="lab yours">${icon('no')}${mine.lab}</p><div class="mineb">${mine.html}</div>${why && own ? `<p class="why">${esc(why)}</p>` : ''}` : ''}${!ok && body && (!title || mine) ? `<p class="lab right1">${icon('yes')}Correct answer</p>` : ''}${Array.isArray(body) ? full(body) : body || ''}${!ok && why && !(own && mine) ? `<p class="why">${esc(why)}</p>` : ''}${ctx || ''}${G.by[st.gid] ? `<button class="lit gx" data-g="${st.gid}">${icon('tip')}Explain ${esc(G.by[st.gid].t)}</button>` : ''}${rest?.length ? `<button class="lit alla" aria-expanded="false">${icon('down')}All answers</button><div class="allb" hidden>${rest.map(h => `<div class="alli">${h}</div>`).join('')}</div>` : ''}</div></div>
     <div class="rf"><button class="dnmore" aria-label="Scroll down" tabindex="-1">${icon('down')}</button>${!ok && override ? '<button class="btn soft ovr">I was right</button>' : ''}<button class="btn ${ok ? 'good' : 'main'} go">Continue</button></div>`;
@@ -609,7 +610,7 @@ const STEPS = {
     el.innerHTML = `${ask('Take a guess')}<div class="stim mid"><div class="hero" lang="zh-CN">${wordFace(w.w)}</div></div>`;
     choices(el, foot, st.opts, w.g, ok => {
       chime(ok ? 'yes' : 'tap'); if (ok) bar(true);
-      foot.className = 'foot result ' + (ok ? 'yes' : 'hm');
+      settled(); foot.className = 'foot result ' + (ok ? 'yes' : 'hm');
       foot.innerHTML = `<div class="res" role="status"><div class="rh">${ok ? MARK(true) : ''}<strong>${ok ? 'Good guess' : 'Now you know'}</strong>${say(read1(w.w, w.p))}</div><div class="full">${gloss(w)}</div></div><div class="rf"><button class="btn ${ok ? 'good' : 'main'} go">Meet the word</button></div>`;
       voice(foot, w.w, '.rh .say'); $('.go', foot).onclick = next; $('.go', foot).focus({ preventScroll: true }); $('.step', foot.parentNode).style.paddingBottom = foot.offsetHeight + 24 + 'px';
     });
@@ -897,7 +898,7 @@ export function finish(r) {
     el.textContent = 0; requestAnimationFrame(tick);
   });
   $('.re1', main)?.addEventListener('click', () => openNode(id));
-  run = null; scrollTo(0, 0); sfxReset('right'); sfx(medal ? 'medal' : r.asked && score === 100 ? 'perfect' : 'done');
+  run = null; settled(); scrollTo(0, 0); sfxReset('right'); sfx(medal ? 'medal' : r.asked && score === 100 ? 'perfect' : 'done');
 }
 addEventListener('keydown', e => {
   if (!document.body.classList.contains('playing') || e.metaKey || e.ctrlKey || $('dialog[open]') || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
@@ -905,5 +906,5 @@ addEventListener('keydown', e => {
   if (/^[1-9]$/.test(e.key)) $$('.opts [data-i],.keys .key,.tf button', p)[e.key - 1]?.click();
   if (e.key === 'Backspace') $('.del', p)?.click();
   if (e.key === 'Enter' && !e.target.closest('button,a')) $('.go:not(:disabled)', p)?.click();
-  if (e.key === 'Escape' && run && $('#pop').hidden) quit();
+  if (e.key === 'Escape' && !e.defaultPrevented && run && $('#pop').hidden && !$('dialog[open]')) quit();
 });

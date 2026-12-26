@@ -9,6 +9,7 @@ import { speak, stop, everyVoice } from './audio.js';
 import { $, $$, main, esc, starBtn, D } from './core.js';
 import { pickDate, pickChoice, dateText } from './pickers.js';
 import { COURSES, courseOf, choose, picture } from './paths.js';
+import { settled } from './settle.js';
 import * as M from './navigator-mind.js';
 
 const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches || document.documentElement.hasAttribute('data-calm');
@@ -39,7 +40,7 @@ function idle() { const id = ++run; if (calm()) return set(3.5, .8); const t0 = 
 function screen(name, html, { back = true } = {}) {
   const was = $('.nvg'), first = !was; V.at = name; stop();
   const draw = () => { main.innerHTML = `<div class="nvg n-${name.split('.')[0]}"><header class="nbar">${back ? `<button class="ib nback" aria-label="Back">${icon('left')}</button>` : '<span></span>'}<button class="ib nx" aria-label="Close">${icon('x')}</button></header>${html}</div>`; scrollTo(0, 0); $('.nx').onclick = () => { location.hash = 'learn'; }; const b = $('.nback'); if (b) b.onclick = navBack; };
-  draw(); if (!first) $('.nvg').classList.add('nin');
+  draw(); settled(); if (!first) $('.nvg').classList.add('nin');
 }
 export function navigatorPage() {
   if (V.at === 'test' && V.s) return question(true);
@@ -96,7 +97,7 @@ async function question(again) {
   const text = q.t.join(''), el = $('.nq'); $('.nstep').textContent = V.n + 1;
   el.innerHTML = `<div class="nqi"><h1>${HEAD[q.kind]}</h1><div class="nstim">${q.kind === 'hear' ? `<button class="say snd nsnd" data-say="${esc(text)}" aria-label="Play again">${icon('sound')}</button>` : zh(q)}${q.kind === 'gap' ? `<p class="nen">${esc(q.e)}</p>` : ''}</div>
     <div class="nopts nans${q.o.every(x => x.length < 16) ? ' two' : ''}">${q.o.map((o, j) => `<button class="nopt" data-j="${j}"${han.test(o) ? ' lang="zh-CN"' : ''}><b>${esc(o)}</b></button>`).join('')}</div><button class="btn nskip">I don’t know</button></div>`;
-  const at = V.n; if (q.kind === 'hear') setTimeout(() => { if (V.n === at && V.at === 'test' && $('.nsnd')) speak(text); }, show ? 500 : 260);
+  settled(); const at = V.n; if (q.kind === 'hear') setTimeout(() => { if (V.n === at && V.at === 'test' && $('.nsnd')) speak(text); }, show ? 500 : 260);
   let over = false;
   const done = async (how, b) => {
     if (over) return; over = true; b?.classList.add('go'); const side = q.kind === 'hear' ? 'Listening' : q.kind === 'gap' ? 'Grammar and use' : 'Reading', T = V.tally[side] ||= [0, 0]; T[1]++; if (how === 'yes') T[0]++; else V.miss.push({ t: q.t, p: q.p, e: q.kind === 'gap' ? q.e : q.right, w: q.kind === 'gap' ? q.right : '' });

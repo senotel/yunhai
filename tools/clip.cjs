@@ -7,14 +7,14 @@ const LOOK = () => {
   const ringOf = s => { let m = 0; if (s.boxShadow !== 'none') for (const x of s.boxShadow.split(/,(?![^(]*\))/)) { if (/inset/.test(x)) continue; const n = x.match(/-?[\d.]+px/g)?.map(parseFloat) || []; if (n.length === 4 && n[2] === 0) m = Math.max(m, n[3]); } return m; };
   const test = (e, state) => {
     const s = getComputedStyle(e), r = e.getBoundingClientRect(); if (!r.width || s.visibility === 'hidden' || +s.opacity === 0) return; const k = ringOf(s), box = { l: r.left - k, r: r.right + k, t: r.top - k, b: r.bottom + k };
-    let run = false; for (let p = e.parentElement, pos = s.position; p && p !== document.body; p = p.parentElement) {
+    let run = false, runY = false; for (let p = e.parentElement, pos = s.position; p && p !== document.body; p = p.parentElement) {
       const c = getComputedStyle(p); if (pos === 'fixed') break; if (pos === 'absolute' && c.position === 'static' && c.transform === 'none') continue; pos = c.position;
       const cx = c.overflowX !== 'visible', cy = c.overflowY !== 'visible'; if (!cx && !cy) continue; const q = p.getBoundingClientRect(); if (q.width < 2 || q.height < 2) break;
       const T = q.top + p.clientTop, B = T + p.clientHeight, L = q.left + p.clientLeft, R = L + p.clientWidth;
       const rolls = /auto|scroll/.test(c.overflowY) && p.scrollHeight > p.clientHeight + 1, rollx = /auto|scroll/.test(c.overflowX) && p.scrollWidth > p.clientWidth + 1;
-      if (cy && ((!rolls || p.scrollTop < 1) && box.t < T - .6 && box.b > T || !rolls && box.b > B + .6 && box.t < B)) out.add(`${state} CUT ${box.t < T ? 'top ' + (T - box.t).toFixed(1) : 'bottom ' + (box.b - B).toFixed(1)}: ${nm(e)} by ${nm(p)}`);
+      if (cy && !runY && ((!rolls || p.scrollTop < 1) && box.t < T - .6 && box.b > T || !rolls && box.b > B + .6 && box.t < B)) out.add(`${state} CUT ${box.t < T ? 'top ' + (T - box.t).toFixed(1) : 'bottom ' + (box.b - B).toFixed(1)}: ${nm(e)} by ${nm(p)}`);
       if (cx && !run && !p.matches('.cdial') && ((!rollx || p.scrollLeft < 1) && box.l < L - .6 && box.r > L || !rollx && box.r > R + .6 && box.l < R)) out.add(`${state} CUT ${box.l < L ? 'left ' + (L - box.l).toFixed(1) : 'right ' + (box.r - R).toFixed(1)}: ${nm(e)} by ${nm(p)}`);
-      if (rollx || p.matches('.cdial')) run = true;   // a row that rolls sideways runs off the screen on purpose
+      if (rolls) runY = true; if (rollx || p.matches('.cdial')) run = true;   // a row that rolls sideways runs off the screen on purpose
     }
   };
   const all = [...document.querySelectorAll('button,a[href],summary,[role=button],.sq,.tick,.photo')].filter(e => !e.closest('svg'));

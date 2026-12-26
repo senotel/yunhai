@@ -1,4 +1,5 @@
 import { connect } from './store.js';
+import { settled } from './settle.js';   // before the press: a tap that comes too soon never reaches it
 import './press.js';
 import { stop } from './audio.js';
 import { icon } from './icons.js';
@@ -23,7 +24,7 @@ import { paintDisplay } from './display.js';
 import { $, $$, D, main, loadCourse, nodeOf, dueCards, closeSheet, hidePop } from './core.js';
 import { arrive } from './motion.js';
 import * as DICT from './dictionary.js';
-DICT.core().catch(() => {});   // the common words come over with the course: a first search never waits
+DICT.core().then(() => setTimeout(() => (self.requestIdleCallback || setTimeout)(() => DICT.mender().catch(() => {})), 1500)).catch(() => {});   // the common words come over with the course: a first search never waits
 
 /* ---------- routing ---------- */
 // Cloud and Progress are fetched just after the start, so that Learn opens at once; when one is asked for sooner, it is drawn as it lands.
@@ -42,7 +43,7 @@ function badge() {
 function route({ back = false } = {}) {
   const h = here() || 'learn', [uid, ...more] = h.split('.'), rest = more.join('.');
   if (key) scrolls[key] = scrollY;
-  closeSheet(); hidePop();
+  closeSheet(); hidePop(); settled();
   if (D.unit[uid] && nodeOf(uid + '.' + rest)) { page = key = ''; leave(); openNode(uid + '.' + rest); return; }
   if (uid === 'play' && rest) { page = key = ''; leave(); tab = 'discover'; main.innerHTML = ''; disc().then(m => { if (here() === h) m.playPage(rest); }).catch(() => go('discover')); return; }   // a lesson from Discover
   leave(); stop();

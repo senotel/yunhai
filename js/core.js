@@ -220,7 +220,7 @@ document.addEventListener('click', e => {
   if (!e.target.closest('#pop')) hidePop();
 });
 addEventListener('scroll', hidePop, { passive: true, capture: true });
-addEventListener('keydown', e => { if (e.key === 'Escape') hidePop(); });
+addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#pop').hidden) { e.preventDefault(); hidePop(); } });
 
 // A unit's medal: its opening photo set in a ring. Earned: colour and gold. Not yet: silver, with the stretch done so far drawn in ink.
 export function medal(u, cls = '') {

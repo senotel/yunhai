@@ -210,9 +210,11 @@ async function byEnglish(q) {
 // what a mistake is mended with comes just after the commonest words, so it is there before anything is typed
 export const mender = () => FIX.loaded() ? Promise.resolve() : get('fix.json').then(d => { if (!FIX.loaded()) FIX.load(d); if (Q && !FIX.heard()) FIX.sounds(Q.py); });
 // At once: what was probably meant, and the words it finds. null while everything typed is known, or nothing is near.
+// three suggestions, and never all of one kind while the other has a likely one: "sunv" may be sun, and may be sūnnǚ
+const both = l => { const a = l.slice(0, 3), o = a.length === 3 && new Set(a.map(f => f.kind)).size === 1 && l.slice(3).find(f => f.kind !== a[0].kind); return o ? [...a, o] : a; };
 export function mend(q, limit = 40, kind) {
   const s = String(q ?? '').normalize('NFC').trim(); if (!Q || !FIX.loaded() || /[\u3400-\u9fff]/.test(s) || !/[a-z]{2}/i.test(s.normalize('NFD').replace(MARK, ''))) return null;
-  const list = (kind ? FIX.fixes(s, 8).filter(f => f.kind === kind || f.kind === 'words').slice(0, 3) : FIX.fixes(s)), of = f => f.kind === 'words' ? f.q.split(' ').map(w => quick(w, 1)?.[0]).filter(Boolean) : quick(f.q, limit, kind) || [];
+  const list = (kind ? FIX.fixes(s, 8).filter(f => f.kind === kind || f.kind === 'words').slice(0, 3)  : both(FIX.fixes(s, 8))), of = f => f.kind === 'words' ? f.q.split(' ').map(w => quick(w, 1)?.[0]).filter(Boolean) : quick(f.q, limit, kind) || [];
   const good = list.map(f => ({ ...f, hits: of(f) })).filter(f => f.hits.length); if (!good.length) return list.length ? { fixes: list, hits: [] } : null;
   return { fixes: good.map(({ q, kind }) => ({ q, kind })), hits: good[0].hits };
 }
