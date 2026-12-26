@@ -72,7 +72,7 @@
 @media(max-height:600px){.is-meaning .opts,.is-gist .opts{gap:6px!important}.is-meaning .opts button,.is-gist .opts button{min-height:46px!important}}
 @media(max-height:700px){.is-meaning .stim.mid{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:18px;min-height:0;padding-block:6px}.is-meaning .stim.mid .snd{width:54px;height:54px;margin:0}.is-meaning .opts,.is-listen .opts,.is-gist .opts{gap:8px}.is-meaning .opts button,.is-gist .opts button{min-height:52px;padding-block:8px}}
 /* a second quick tap on the last button of a stop must not press what has just come up in its place */
-.endf{animation:s-hold .4s linear}@keyframes s-hold{from,to{pointer-events:none}}
+.endf{animation:s-hold .7s linear}@keyframes s-hold{from,to{pointer-events:none}}
 .uh .alv{aspect-ratio:2;overflow:hidden}.alv canvas{width:100%;height:100%;object-fit:cover;object-position:50% 46%;display:block}
 body:not(.playing) nav#tabs{animation:s-hold .4s linear}
 /* the scene gives up its picture before it hides an answer */

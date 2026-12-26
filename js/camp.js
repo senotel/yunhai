@@ -76,10 +76,10 @@ export const steps = k => ({
     const n = st.n, P = SHAPE[n]; el.innerHTML = `${k.ask(['', 'Hold one high note', 'Slide up, like “Huh?”', 'Go down low', 'Drop, like “Stop!”'][n])}<div class="stim tun"><button class="tup" data-say="${esc(st.s)}"><b>${esc(st.s)}</b></button><svg class="tcv" viewBox="-2 0 44 32" role="img" aria-label="${NAME[n]}. Follow the line with your finger."><path class="tr" d="${P}"/><path class="tg" d="${P}" pathLength="1"/><circle class="th" r="2.1"/></svg></div>`;
     k.cont(foot); const sv = $('.tcv', el), tr = $('.tr', sv), tg = $('.tg', sv), th = $('.th', sv), L = tr.getTotalLength(); let p = 0, on = false, hum = null, full = false;
     const put = v => { p = v; const c = tr.getPointAtLength(v * L); th.setAttribute('cx', c.x); th.setAttribute('cy', c.y); tg.style.strokeDashoffset = 1 - v; hum?.to(150 + (28 - c.y) * 6.4); }; put(0);
-    const near = e => { const m = sv.getScreenCTM().inverse(), q = new DOMPoint(e.clientX, e.clientY).matrixTransform(m); let best = [1e9, p]; for (let i = 0; i <= 26; i++) { const v = Math.min(1, p + i * .012), c = tr.getPointAtLength(v * L), d = Math.hypot(c.x - q.x, c.y - q.y); if (d < best[0]) best = [d, v]; } return best; };
+    const near = e => { const m = sv.getScreenCTM().inverse(), q = new DOMPoint(e.clientX, e.clientY).matrixTransform(m); let best = [1e9, p]; for (let i = 0; i <= 42; i++) { const v = Math.min(1, p + i * .012), c = tr.getPointAtLength(v * L), d = Math.hypot(c.x - q.x, c.y - q.y); if (d < best[0]) best = [d, v]; } return best; };
     const end = () => { on = false; hum?.stop(); hum = null; };
     sv.addEventListener('pointerdown', e => { if (full) { full = false; sv.classList.remove('sung'); put(0); } const [d] = near(e); if (d > 9) return; on = true; sv.setPointerCapture(e.pointerId); hum = singer(); put(p); });
-    sv.addEventListener('pointermove', e => { if (!on) return; const [d, v] = near(e); if (d < 9 && v > p) put(v); if (p > .985) { end(); full = true; put(1); sv.classList.add('sung'); sfx('right'); speak(st.s); } });
+    sv.addEventListener('pointermove', e => { if (!on) return; for (const x of e.getCoalescedEvents?.().concat(e) || [e]) { const [d, v] = near(x); if (d < 9 && v > p) put(v); } if (p > .93) { end(); full = true; put(1); sv.classList.add('sung'); sfx('right'); speak(st.s); } });
     for (const x of ['pointerup', 'pointercancel']) sv.addEventListener(x, end);
     speak(st.s).then(() => { if (el.isConnected && !p) sv.classList.add('hint'); });
   },
