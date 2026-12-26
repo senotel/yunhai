@@ -1,5 +1,5 @@
 // Base Camp (HSK 1): the plan holds every word of the level once, nothing is asked before it is shown, and everything can be heard
-import test from 'node:test'; import assert from 'node:assert/strict'; import { readFileSync } from 'node:fs';
+import test from 'node:test'; import assert from 'node:assert/strict'; import fs, { readFileSync } from 'node:fs';
 const txt = f => readFileSync(new URL('../' + f, import.meta.url), 'utf8'), read = f => JSON.parse(txt(f)), D = read('data/camp.json'), made = D.chapters.filter(c => c.stops);
 const say = s => s.t.join(''), han = s => s.replace(/[^\u4e00-\u9fff]/g, '');
 test('the 300 words of HSK 1 are each in one chapter', () => {
@@ -41,4 +41,11 @@ test('every stop of the journey opens on a place that is drawn, and so does ever
 });
 test('every word can be written with the keys that are there, a doubled character too', () => {
   for (const c of made) for (const s of c.stops) for (const q of s.q) if (q.type === 'spell') { const left = [...q.keys]; for (const ch of q.k.slice(2)) { const i = left.indexOf(ch); assert.ok(i >= 0, q.k); left.splice(i, 1); } }
+});
+test('the plan of HSK 1: every chapter is there under its name, and its line uses only words already met', () => {
+  const md = fs.readFileSync(new URL('../docs/hsk1-plan.md', import.meta.url), 'utf8'), met = new Set();
+  read('content/camp.json').chapters.forEach((c, i) => {
+    c.words.forEach(w => met.add(w)); const row = md.split('\n').find(l => l.startsWith(`| ${i + 1} |`))?.split('|').map(x => x.trim()); assert.equal(row?.[2], c.en); assert.ok(row[3] && row[4]);
+    for (const t of row[5].replace(/\*.*?\*/g, '').split(' ')) assert.ok(!/[\u4e00-\u9fff]/.test(t) || met.has(t), `${i + 1}: ${t}`);
+  });
 });

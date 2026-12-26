@@ -11,7 +11,7 @@ const INITIALS = 'b p m f d t n l g k h j q x r zh ch sh z c s y w'.split(' ').m
 const FINALS = [...new Set([...SYLLABLES].map(b => cutBase(b)[1]))];
 export const finalIds = f => [1, 2, 3, 4, 5].map(t => ID.get(write(f, t))).map(x => x ?? -1);
 const ALLF = FINALS.map(f => [f, finalIds(f)]), FIDS = [...new Set(ALLF.flatMap(x => x[1]).filter(x => x > 0))];
-const PITCH = .8;
+const PITCH = 1.2;   // on recordings with one tone known to be wrong: 83 to 88 in 100 are found, 4 in 100 right ones doubted; at .8 it was 75 to 87
 const lse = a => { const m = Math.max(...a); return m < -1e8 ? m : m + Math.log(a.reduce((s, x) => s + Math.exp(x - m), 0)); };
 
 // Evidence for every character: log odds-free chances (0 = certain) of the wanted initial and final, and the chance of each tone.
@@ -46,6 +46,11 @@ export function evidence(net, want) {
 // Natural logarithms of chances. Being told "wrong" when right is the worse mistake, so the lines are far to that side.
 export const LINE = { ini: -4.2, fin: -4.2, toneBad: -2.2, toneSure: -.55, toneGood: -1.1, neutral: -4 };
 
+// How near a syllable is, from the same evidence: 1 for what native speakers do nine times in ten, less and less towards the line where it
+// counts as another sound or another tone. Someone who is nearly there sees it in the number before being told anything is wrong.
+const curve = pts => v => { if (v >= pts[0][0]) return pts[0][1]; for (let i = 1; i < pts.length; i++) if (v >= pts[i][0]) { const [a, p] = pts[i - 1], [b, q] = pts[i]; return q + (p - q) * (v - b) / (a - b); } return pts.at(-1)[1]; };
+export const nearSound = curve([[-.7, 1], [-1.5, .94], [-2.5, .8], [-4.2, .62], [-7, .5]]), nearTone = curve([[-.35, 1], [-1.1, .92], [-1.6, .8], [-2.2, .68], [-4, .58]]);
+
 // what was said, as syllables: [{ base, tone, t }]
 export function syllables(out) {
   const res = []; let ini = null;
@@ -66,15 +71,15 @@ export function verdict(net, want, match, L = LINE) {
     const e = by.get(i); if (!e) return null;
     const got = seen[i].at >= 0 ? said[seen[i].at] : null, exact = seen[i].off === 0;
     const sound = exact || e.ini > L.ini && e.fin > L.fin;
-    let tone = null;
+    let tone = null, clear = 1;
     if (sound) {
       // the model was taught written tones, so it calls the rising tone of 你 in 你好 a third tone: there both are taken
-      const say = w.tone === 3 && !w.say.includes(3) ? [...w.say, 3] : w.say, p = lse(say.map(t => e.tones[t - 1])), top = e.tones.indexOf(Math.max(...e.tones)) + 1, sure = e.tones[top - 1];
+      const say = w.tone === 3 && !w.say.includes(3) ? [...w.say, 3] : w.say, p = lse(say.map(t => e.tones[t - 1])), top = e.tones.indexOf(Math.max(...e.tones)) + 1, sure = e.tones[top - 1]; clear = nearTone(p);
       if (p > L.toneGood) tone = { said: w.say.includes(top) ? top : w.say[0], want: w.say.includes(top) ? top : w.say[0], ok: true };
       else if (p < (w.say[0] === 5 || top === 5 ? L.neutral : L.toneBad) && sure > L.toneSure) tone = { said: top, want: w.say[0], ok: false };
     }
-    const part = sound ? .88 + .12 * Math.exp(Math.max(e.ini, e.fin < e.ini ? e.fin : e.ini) / 3) : got ? .5 * (1 - seen[i].off) : 0;
-    return { sound, tone, got, val: part * (tone && !tone.ok ? .55 : 1) };
+    const part = sound ? nearSound(exact ? Math.max(-4.2, Math.min(e.ini, e.fin)) : Math.min(e.ini, e.fin)) : got ? .5 * (1 - seen[i].off) : 0;
+    return { sound, tone, got, val: part * (tone && !tone.ok ? .42 : clear) };
   });
   want.forEach((w, i) => { if (w.r) chars[i] = { ...(chars[i - 1] || { sound: true, val: 1 }), tone: null }; });       // the r of 这儿 belongs to the syllable before it
   const used = new Set(seen.filter(Boolean).map(s => s.at)), extra = said.length - said.filter((_, j) => used.has(j)).length;
