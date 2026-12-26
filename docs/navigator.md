@@ -1,4 +1,6 @@
-# Navigator
+# HSK Navigator
+
+The test starts at once from the questions in `js/navigator-first.js`, with or without a connection; `data/navigator.json` joins in when it has arrived.
 
 What it is for: where a learner stands, where to start, which course fits, and the day they arrive.
 

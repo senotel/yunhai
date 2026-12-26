@@ -20,7 +20,7 @@ const LOOK = () => {
   const all = [...document.querySelectorAll('button,a[href],summary,[role=button],.sq,.tick,.photo')].filter(e => !e.closest('svg'));
   for (const e of all) { test(e, 'rest'); if (e.matches('.say')) { const had = e.classList.contains('on'); e.classList.add('on'); test(e, 'playing'); const i = e.querySelector('svg'); if (i) test(i, 'playing'); if (!had) e.classList.remove('on'); } e.classList.add('dn'); test(e, 'pressed'); e.classList.remove('dn'); }
   // an icon drawn past its own frame
-  for (const v of document.querySelectorAll('svg.ic')) { const r = v.getBoundingClientRect(); if (!r.width) continue; for (const x of v.children) { const q = x.getBoundingClientRect(); if (q.left < r.left - 1 || q.right > r.right + 1 || q.top < r.top - 1 || q.bottom > r.bottom + 1) out.add('ICON OUT OF ITS FRAME ' + nm(v)); } }
+  for (const v of document.querySelectorAll('svg.ic')) { const r = v.getBoundingClientRect(); if (!r.width) continue; for (const x of v.children) { const q = x.getBoundingClientRect(); if (q.width && (q.left < r.left - 1 || q.right > r.right + 1 || q.top < r.top - 1 || q.bottom > r.bottom + 1)) out.add('ICON OUT OF ITS FRAME ' + nm(v)); } }
   st.remove(); return [...out];
 };
 module.exports = { LOOK };

@@ -87,5 +87,8 @@ for lv in range(1, 8):
     print(lv, 'words', len(got), 'sentences', len(S), 'gaps', len(G), 'heard', sum(x[0] in recorded for x in got), sum(''.join(x[0].split('|')) in recorded for x in S))
 out['a'] = sorted({x[0] for lv in out['w'] for x in out['w'][lv] if x[0] in recorded} | {''.join(x[0].split('|')) for lv in out['s'] for x in out['s'][lv] if ''.join(x[0].split('|')) in recorded})
 json.dump(out, open('data/navigator.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+first = {k: R.sample([x for x in v if len(','.join(x)) < 95], min(14, len(v))) for k, v in out['w'].items()}
+head = '// The first questions of the level test, inside the app, so that it starts at once with no connection at all. The rest is data/navigator.json.\n// Made from it by tools/navigator.py: for each level, [word, pinyin, meaning, three wrong ones].\n'
+open('js/navigator-first.js', 'w', encoding='utf-8').write(head + 'export const FIRST = ' + json.dumps(first, ensure_ascii=False, separators=(',', ':')) + ';\n')
 for lv in range(1, 8):
     print(lv, out['w'][lv][:4]); print('  ', out['s'][lv][:2]); print('  ', out['g'][lv][:3])

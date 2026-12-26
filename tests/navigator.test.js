@@ -33,3 +33,8 @@ test('every question has one right answer and three different wrong ones', () =>
     for (const x of bank.w[lv]) assert.equal(new Set(x.slice(2)).size, 4, x[0]); for (const x of bank.s[lv]) assert.equal(new Set(x.slice(2)).size, 4, x[0]);
     for (const x of bank.g[lv]) assert.equal(new Set([x[0].split('|')[x[3]], ...x.slice(4)]).size, 4, x[0]); }
 });
+test('the level test starts with no connection: its first questions are inside the app, and nothing in it waits for a file', async () => {
+  const { FIRST } = await import('../js/navigator-first.js'); const { readFileSync: read } = await import('node:fs');
+  for (let lv = 1; lv <= 7; lv++) { assert.ok(FIRST[lv].length >= 12, 'level ' + lv); for (const x of FIRST[lv]) { assert.equal(x.length, 6); assert.equal(new Set(x.slice(2)).size, 4); } }
+  assert.doesNotMatch(read('js/navigator.js', 'utf8'), /await (loadBank|bank|asked)/); assert.match(read('sw.js', 'utf8'), /'data\/navigator\.json'/);
+});

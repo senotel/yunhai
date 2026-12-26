@@ -11,10 +11,14 @@ import { pickDate, pickChoice, dateText } from './pickers.js';
 import { COURSES, courseOf, choose, picture } from './paths.js';
 import { settled } from './settle.js';
 import * as M from './navigator-mind.js';
+import { FIRST } from './navigator-first.js';
 
 const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches || document.documentElement.hasAttribute('data-calm');
 const DAY = 864e5, wait = ms => new Promise(f => setTimeout(f, ms));
-let bank = null; const loadBank = () => bank ||= fetch('data/navigator.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(e => { bank = null; throw e; });
+// The test never waits: it begins with the questions inside the app and takes the rest as soon as they are here. A slow connection is
+// given up after a while and asked again with the next question.
+let bank = { w: FIRST, s: {}, g: {}, a: [] }, asked = null;
+const loadBank = () => asked ||= fetch('data/navigator.json', { signal: AbortSignal.timeout?.(20000) }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(b => { bank = b; V.heard = new Set(b.a); }).catch(() => { asked = null; });
 const V = { at: '', ask: {}, s: null, used: new Set(), miss: [], tally: {}, q: null, n: 0 };
 const saved = () => state.opt.nav || null, keep = x => setOption('nav', { ...(saved() || {}), ...x });
 
@@ -54,8 +58,8 @@ export function navBack() {   // true: handled here
   return false;
 }
 function intro() {
-  screen('intro', `${dial()}<h1>Navigator</h1><p>Your level, your way, and the day you arrive.</p><button class="btn main wide nbegin">Find my level</button>`, { back: false });
-  idle(); loadBank().catch(() => {}); $('.nbegin').onclick = () => { V.ask = {}; ask(0); };
+  screen('intro', `${dial()}<h1>HSK Navigator</h1><p>Your level, your way, and the day you arrive.</p><button class="btn main wide nbegin">Find my level</button>`, { back: false });
+  idle(); loadBank(); $('.nbegin').onclick = () => { V.ask = {}; ask(0); };
 }
 
 /* ---------- three questions ---------- */
@@ -74,16 +78,17 @@ function ask(i) {
 }
 
 /* ---------- the test ---------- */
-async function start() {
-  try { bank = Promise.resolve(await loadBank()); } catch { screen('fail', '<div class="nask"><h1>The test did not load</h1><p>Check your connection.</p><button class="btn main wide nagain">Try again</button></div>'); $('.nagain').onclick = start; return; }
-  everyVoice().catch(() => {}); V.s = M.begin(V.ask.now, 1.25); V.used = new Set(); V.miss = []; V.tally = {}; V.n = 0; now.v = V.ask.now; now.w = 2.4; await question();
+function start() {
+  loadBank();
+  everyVoice().catch(() => {}); V.s = M.begin(V.ask.now, 1.25); V.used = new Set(); V.miss = []; V.tally = {}; V.n = 0; now.v = V.ask.now; now.w = 2.4; question();
 }
 const mix = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-async function pick() {
-  const B = await bank, lv = M.nextLevel(V.s), heard = V.heard ||= new Set(B.a); let kind = M.KINDS[V.n % M.KINDS.length];
-  const from = k => k === 'gap' ? B.g[lv] : k === 'line' ? B.s[lv] : k === 'hear' ? [...B.w[lv], ...B.s[lv]].filter(x => heard.has(x[0].replaceAll('|', ''))) : B.w[lv];
+function pick() {
+  loadBank(); const B = bank, lv = M.nextLevel(V.s), heard = V.heard ||= new Set(B.a); let kind = M.KINDS[V.n % M.KINDS.length];
+  const from = k => k === 'gap' ? B.g[lv] || [] : k === 'line' ? B.s[lv] || [] : k === 'hear' ? [...B.w[lv], ...(B.s[lv] || [])].filter(x => heard.has(x[0].replaceAll('|', ''))) : B.w[lv];
   let pool = from(kind).filter(x => !V.used.has(x[0])); if (pool.length < 4) { kind = 'word'; pool = from(kind).filter(x => !V.used.has(x[0])); }
-  const x = pool[Math.floor(Math.random() * pool.length)]; V.used.add(x[0]); const t = x[0].split('|'), p = x[1].split('|');
+  for (let d = 1; !pool.length && d < 8; d++) pool = [...(B.w[lv - d] || []), ...(B.w[lv + d] || [])].filter(x => !V.used.has(x[0]));   // all of a level used: the nearest one
+  if (!pool.length) pool = B.w[lv]; const x = pool[Math.floor(Math.random() * pool.length)]; V.used.add(x[0]); const t = x[0].split('|'), p = x[1].split('|');
   return kind === 'gap' ? { kind, lv, t, p, e: x[2], at: x[3], right: t[x[3]], o: mix([t[x[3]], ...x.slice(4)]) } : { kind, lv, t, p, right: x[2], o: mix(x.slice(2)) };
 }
 const HEAD = { word: 'What does it mean?', line: 'What does it say?', hear: 'What do you hear?', gap: 'Which word is missing?' };
@@ -91,8 +96,8 @@ const HEAD = { word: 'What does it mean?', line: 'What does it say?', hear: 'Wha
 const glue = t => t.reduce((a, w, i) => { if (a.length && /^[，。！？、；：”’）…—,.!?]+$/.test(w)) a.at(-1)[2] += w; else a.push([i, w, '']); return a; }, []);
 const han = /[\u4e00-\u9fff]/;
 function zh(q) { const py = V.ask.read !== 'yes'; return `<p class="nzh${q.t.length > 1 ? ' long' : ''}" lang="zh-CN">${glue(q.t).map(([i, w, tail]) => `<span${i === q.at ? ' class="ngap"' : ''}>${py && q.p[i] && i !== q.at ? `<small>${esc(q.p[i])}</small>` : ''}<b>${i === q.at ? '<i>&nbsp;</i>' : esc(w)}${esc(tail)}</b></span>`).join('')}</p>`; }
-async function question(again) {
-  const q = again && V.q || await pick(); V.q = q; const show = !$('.n-test');
+function question(again) {
+  const q = again && V.q || pick(); V.q = q; const show = !$('.n-test');
   if (show) { screen('test', `${dial('<b class="nstep num"></b>')}<div class="nq"></div>`); set(now.v, now.w); }
   const text = q.t.join(''), el = $('.nq'); $('.nstep').textContent = V.n + 1;
   el.innerHTML = `<div class="nqi"><h1>${HEAD[q.kind]}</h1><div class="nstim">${q.kind === 'hear' ? `<button class="say snd nsnd" data-say="${esc(text)}" aria-label="Play again">${icon('sound')}</button>` : zh(q)}${q.kind === 'gap' ? `<p class="nen">${esc(q.e)}</p>` : ''}</div>
@@ -169,7 +174,7 @@ function slide(el) {
 }
 // the one line other pages show: start here, or where the way stands
 export function navCard() {
-  const s = saved(); if (!s?.c || s.lv == null) return `<a class="navc" href="#navigator">${mark()}<span><b>Navigator</b><small>Find your level and your way</small></span>${icon('right')}</a>`;
+  const s = saved(); if (!s?.c || s.lv == null) return `<a class="navc" href="#navigator">${mark()}<span><b>HSK Navigator</b><small>Find your level and your way</small></span>${icon('right')}</a>`;
   const { c, g } = R(); if (!g) return ''; return `<a class="navc" href="#navigator">${mark()}<span><b>${esc(g.name)}, ${when(M.daysFor(c.id, s.words, g.words, s.min))}</b><small>${esc(c.name)} · ${M.timeText(s.min)} a day</small></span>${icon('right')}</a>`;
 }
 const mark = () => `<svg class="navm" viewBox="0 0 48 48" aria-hidden="true"><path d="M8.5 35.5A20 20 0 1 1 39.5 35.5"/><path class="p" d="M24 24L31.5 11.5"/><circle cx="24" cy="24" r="3"/></svg>`;

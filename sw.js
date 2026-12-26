@@ -6,7 +6,7 @@
 // a new copy is taken and the page is told, and it reloads itself between lessons. Saved progress is not touched here.
 // Lessons, pictures and sound are fetched when they are needed and kept up to a limit, newest first.
 const BASE = new URL('./', self.location).href;
-const SEEDS = ['./', 'manifest.webmanifest', 'data/outline.json', 'data/words.json', 'data/dict.json', 'data/voice0.json', 'content/guide.json', 'data/above.json', 'data/trip.json', 'sfx/yunhai.mp3',
+const SEEDS = ['./', 'manifest.webmanifest', 'data/outline.json', 'data/words.json', 'data/dict.json', 'data/voice0.json', 'content/guide.json', 'data/above.json', 'data/trip.json', 'data/navigator.json', 'sfx/yunhai.mp3',
   'img/mark.svg', 'img/senotel.svg', 'img/icon-48.png', 'img/icon-180.png', 'img/icon-192.png', 'img/icon-512.png', 'img/icon-192-maskable.png', 'img/icon-512-maskable.png'];
 const META = 'yunhai-meta', PACKS = 'yunhai-packs', SOUND = 'yunhai-sound', DICT = 'yunhai-dict';
 const KEEP = { [PACKS]: 60, [SOUND]: 40, [DICT]: 700 };   // files: lesson and picture packs (about 45 MB at most), sound (about 25 MB)
@@ -98,10 +98,11 @@ async function keep(name, url, res) {
 
 // Lesson and picture packs: the server's copy when there is a connection, the kept one when there isn't.
 async function pack(req, name = PACKS) {
+  const net = fetch(req, { signal: AbortSignal.timeout?.(30000) }).then(r => { if (r.ok && r.status === 200) keep(name, req.url, r.clone()).catch(() => {}); return r; });
   try {
-    const r = await fetch(req);
-    if (r.ok && r.status === 200) keep(name, req.url, r.clone()).catch(() => {});
-    return r;
+    // a connection that hangs never leaves a page waiting: after three seconds the kept copy is used, and with none the page is told
+    const slow = new Promise(f => setTimeout(f, 3000)).then(async () => await (await caches.open(name)).match(req.url) || net);
+    return await Promise.race([net, slow]);
   } catch (e) {
     const hit = await (await caches.open(name)).match(req.url);
     if (hit) return hit;
