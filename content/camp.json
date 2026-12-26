@@ -354,6 +354,32 @@
      ],
      "as": "sum",
      "b": "It really says: see you again."
+    },
+    "mel": {
+     "h": "One sound, four melodies",
+     "as": "tones",
+     "i": [
+      [
+       "妈",
+       "mā",
+       "mom"
+      ],
+      [
+       "麻",
+       "má",
+       "hemp"
+      ],
+      [
+       "马",
+       "mǎ",
+       "horse"
+      ],
+      [
+       "骂",
+       "mà",
+       "to scold"
+      ]
+     ]
     }
    },
    "scenes": {
@@ -458,11 +484,29 @@
    },
    "stops": [
     [
+     "An introduction to Chinese",
+     "play",
+     "A world you can step into",
+     [
+      "film",
+      "turn shan",
+      "turn huo",
+      "two volcano",
+      "turn ren",
+      "turn mu",
+      "fuse rest",
+      "fuse forest",
+      "turn yue",
+      "show mel",
+      "same be",
+      "sky first"
+     ]
+    ],
+    [
      "The arrival",
      "train",
      "Your first word",
      [
-      "film",
       "arrive platform",
       "word 你好",
       "show two",
@@ -681,6 +725,188 @@
      "h": "Under the same moon",
      "l": "Eight words, and they’re yours now.",
      "go": "Look back"
+    }
+   },
+   "wonders": {
+    "shan": {
+     "c": "山",
+     "p": "shān",
+     "e": "mountain",
+     "h": "Turn the mountain"
+    },
+    "huo": {
+     "c": "火",
+     "p": "huǒ",
+     "e": "fire",
+     "h": "Turn the fire"
+    },
+    "ren": {
+     "c": "人",
+     "p": "rén",
+     "e": "person",
+     "h": "Turn the person"
+    },
+    "mu": {
+     "c": "木",
+     "p": "mù",
+     "e": "tree, wood",
+     "h": "Turn the tree"
+    },
+    "yue": {
+     "c": "月",
+     "p": "yuè",
+     "e": "moon",
+     "h": "Turn the moon"
+    },
+    "volcano": {
+     "c": "火山",
+     "p": "huǒshān",
+     "of": [
+      [
+       "火",
+       "fire"
+      ],
+      [
+       "山",
+       "mountain"
+      ]
+     ],
+     "o": [
+      "Volcano",
+      "Campfire",
+      "Sunset"
+     ],
+     "h": "Fire. Mountain. Together?"
+    },
+    "rest": {
+     "h": "Lean the person on the tree",
+     "at": [
+      "木",
+      "mù",
+      "tree"
+     ],
+     "add": [
+      [
+       "人",
+       "person",
+       "休",
+       "xiū",
+       "to rest"
+      ]
+     ]
+    },
+    "forest": {
+     "h": "Plant more trees",
+     "at": [
+      "木",
+      "mù",
+      "tree"
+     ],
+     "add": [
+      [
+       "木",
+       "tree",
+       "林",
+       "lín",
+       "woods"
+      ],
+      [
+       "木",
+       "tree",
+       "森",
+       "sēn",
+       "forest"
+      ]
+     ]
+    },
+    "be": {
+     "h": "One 是 for everyone",
+     "v": [
+      "是",
+      "shì"
+     ],
+     "i": [
+      [
+       "我",
+       "wǒ",
+       "I",
+       "am"
+      ],
+      [
+       "你",
+       "nǐ",
+       "You",
+       "are"
+      ],
+      [
+       "她",
+       "tā",
+       "She",
+       "is"
+      ],
+      [
+       "我们",
+       "wǒmen",
+       "We",
+       "are"
+      ],
+      [
+       "他们",
+       "tāmen",
+       "They",
+       "are"
+      ]
+     ]
+    },
+    "first": {
+     "h": "You can read all of these",
+     "i": [
+      [
+       "山",
+       "shān",
+       "mountain"
+      ],
+      [
+       "月",
+       "yuè",
+       "moon"
+      ],
+      [
+       "人",
+       "rén",
+       "person"
+      ],
+      [
+       "火",
+       "huǒ",
+       "fire"
+      ],
+      [
+       "休",
+       "xiū",
+       "to rest"
+      ],
+      [
+       "木",
+       "mù",
+       "tree"
+      ],
+      [
+       "林",
+       "lín",
+       "woods"
+      ],
+      [
+       "火山",
+       "huǒshān",
+       "volcano"
+      ],
+      [
+       "森",
+       "sēn",
+       "forest"
+      ]
+     ]
     }
    }
   },

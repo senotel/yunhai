@@ -72,7 +72,7 @@ function translator() {
   const input = $('#cin'), out = $('.cout'), go = $('.cdo'), clr = $('.cclr');
   const grow = () => { input.style.height = 'auto'; input.style.height = Math.min(220, input.scrollHeight) + 'px'; clr.hidden = !input.value; };
   const fresh = () => !!T.res && T.res.text === input.value.trim() && T.res.mode === C.mode;
-  const button = () => { const f = fresh(); go.disabled = f || !input.value.trim(); go.classList.toggle('rest', f); };   // it keeps its place; only its ink goes
+  const button = () => { const f = fresh(); go.disabled = f || !input.value.trim(); go.classList.toggle('at-ease', f); };   // it keeps its place; only its ink goes
   const tries = () => { const ex = examplesNow() || []; $('.ctryrow').innerHTML = ex.map(e => `<button data-ex="${e.id}">${esc(e.label)}</button>`).join(''); };
   const get = async mode => {
     const k = [C.from, C.to, mode, T.sense, input.value.trim()].join('|'); if (HAD.has(k)) return HAD.get(k);

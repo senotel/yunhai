@@ -238,9 +238,9 @@ export function pickDate({ value = '', min = '2020-01-01', max = '2099-12-31', t
 
 /* ---------- a field that opens the date picker ----------
    A button that shows the date as text, and a hidden input of the same name that holds it as 'YYYY-MM-DD', so a form reads it as before. */
-export const dateField = (name, label, value = '', { empty = 'Choose a date' } = {}) => `<div class="pkf" data-f="${name}"><span id="pf-${name}">${esc(label)}</span><button type="button" class="pkb" data-pick="${name}" aria-haspopup="dialog" aria-labelledby="pf-${name} pfv-${name}"><b id="pfv-${name}"${value ? '' : ' class="none"'}>${esc(dateText(value) || empty)}</b></button><input type="hidden" name="${name}" value="${esc(value)}"></div>`;
+export const dateField = (name, label, value = '', { empty = 'Choose a date' } = {}) => `<div class="pkf" data-f="${name}"><span id="pf-${name}">${esc(label)}</span><button type="button" class="pkb" data-pick="${name}" aria-haspopup="dialog" aria-labelledby="pf-${name} pfv-${name}"><b id="pfv-${name}"${value ? '' : ' class="unset"'}>${esc(dateText(value) || empty)}</b></button><input type="hidden" name="${name}" value="${esc(value)}"></div>`;
 export const choiceField = (name, label, value, text) => `<div class="pkf" data-f="${name}"><span id="pf-${name}">${esc(label)}</span><button type="button" class="pkb" data-pick="${name}" aria-haspopup="dialog" aria-labelledby="pf-${name} pfv-${name}"><b id="pfv-${name}">${esc(text)}</b>${icon('down')}</button><input type="hidden" name="${name}" value="${esc(value)}"></div>`;
 export function setField(form, name, value, text) {
-  const f = $(`.pkf[data-f="${name}"]`, form); if (!f) return; $('input', f).value = value; const b = $('.pkb b', f); b.textContent = text; b.classList.toggle('none', !value);
+  const f = $(`.pkf[data-f="${name}"]`, form); if (!f) return; $('input', f).value = value; const b = $('.pkb b', f); b.textContent = text; b.classList.toggle('unset', !value);
   $('input', f).dispatchEvent(new Event('input', { bubbles: true }));
 }

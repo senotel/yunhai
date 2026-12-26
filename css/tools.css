@@ -80,7 +80,7 @@
 /* speaking */
 .tcard{position:relative;display:grid;justify-items:center;gap:12px;padding:22px 16px 18px;border-radius:var(--r-lg);background:var(--card);box-shadow:var(--sh-1);text-align:center}
 .tcard .tline{font-size:var(--t-xl)}.tcard .zh{justify-content:center}.tcard .en{color:var(--ink2);max-width:36ch;text-wrap:balance}.tcard .tshape{color:var(--ink)}
-.tcard.veil{min-height:84px}.tcard.veil .tline,.tcard.veil .tshape,.tcard.veil .en{display:none}.tcard .tpeek{position:absolute;inset:0;margin:auto;height:44px;width:max-content}.tcard:not(.veil) .tpeek{display:none}
+.tcard.covered{min-height:84px}.tcard.covered .tline,.tcard.covered .tshape,.tcard.covered .en{display:none}.tcard .tpeek{position:absolute;inset:0;margin:auto;height:44px;width:max-content}.tcard:not(.veil) .tpeek{display:none}
 .tqa{display:flex;gap:12px;align-items:flex-start;padding:2px 2px 0}.tqa .zh{font-size:calc(20px*var(--z))}.tq>.tcue{font-size:var(--t-sm);color:var(--muted);margin:-6px 2px -6px}.tqa>div{flex:1}.tqa .en{margin-top:6px;color:var(--ink2);font-size:15px}
 .tmicw{display:grid;justify-items:center;gap:10px;padding:10px 0 2px}.tstate{font-size:var(--t-sm);color:var(--muted)}
 .tmic{position:relative;width:84px;height:84px;border-radius:50%;display:grid;place-items:center;font-size:32px;background:linear-gradient(light-dark(#2e2e31,#ffffff),light-dark(#101011,#e2e2e5));color:light-dark(#fff,#111112);box-shadow:0 14px 28px -14px var(--shade);transition:transform var(--d-base) var(--spring-soft)}

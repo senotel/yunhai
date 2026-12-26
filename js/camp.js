@@ -1,17 +1,19 @@
 // Base Camp: HSK 1 of Summit, for someone who has never read a character. content/camp.json -> tools/camp.py -> data/camp.json.
 // Its chapters are units like any other (id b1, b2 …) with stops of their own, so the road, the player, the medal and the cards treat them
 // alike; they never count as chapters of level 5. Here: which road Learn shows, bringing the data over, and the steps only beginners need:
-//   film   the opening: why anyone would want this (js/opening.js)
+//   film   the opening: why anyone would want this (js/overture.js)
 //   arrive a living place, drawn in code, and what is happening there: every stop is one moment of a journey (js/journey-art.js)
 //   tune   a tone, followed with a finger while it is sung
 //   show   one idea on a screen, with its sound: nothing is asked before it was shown
 //   tone   one syllable, said by a person: which way does it move?
+//   (js/wonders.js has the introduction’s own: turn, two, fuse, same, sky)
 //   scene  a moment in English, and what to say in it
 import { D, $, $$, esc, photo, say, line, plain, loadArt } from './core.js';
 import { state, setOption } from './store.js';
 import { current } from './paths.js';
 import { speak, loadVoice } from './audio.js';
 import { sfx } from './sfx.js';
+import { wonders } from './wonders.js';
 
 export const PACK = 17;                                   // its recordings: data/voice17.json
 let got = null, data = null;
@@ -65,8 +67,9 @@ function singer() {
 /* ---------- the steps ---------- */
 // k: what every step in the player is made of (js/player.js)
 export const steps = k => ({
+  ...wonders(k),
   film(st, _, el, foot) {
-    el.innerHTML = ''; import('./opening.js').then(m => { if (el.isConnected) m.opening({ done: () => { if (el.isConnected) k.next(); } }); }, () => k.next());
+    el.innerHTML = ''; import('./overture.js').then(m => { if (el.isConnected) m.opening({ done: () => { if (el.isConnected) k.next(); } }); }, () => k.next());
   },
   arrive(st, _, el, foot) {
     const x = k.run().u.places[st.n]; el.innerHTML = `<div class="arv"><canvas aria-hidden="true"></canvas><div class="arw"><h1>${esc(x.h)}</h1><p>${esc(x.l)}</p></div></div>`; k.cont(foot, x.go || 'Go in');

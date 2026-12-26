@@ -49,18 +49,19 @@ def chapter(c, n):
         if a == 'gist': return {'type': a, 'of': key(r[0]), 'k': key(r[0]), 'dir': 'en', 'opts': [key(x) for x in r]}
         if a == 'tone': return {'type': a, 's': marked(r[0][:-1], int(r[0][-1])), 'n': int(r[0][-1]), 'of': [int(x) for x in (r[1] if len(r) > 1 else '1234')], 'all': [marked(r[0][:-1], i) for i in range(1, 5)]}
         if a in ('show', 'scene'): assert r[0] in c[a + 's'], q; return {'type': a, 'n': r[0]}
+        if a in ('turn', 'two', 'fuse', 'same', 'sky'): assert r[0] in c['wonders'], q; return {'type': a, 'n': r[0], **({'opts': c['wonders'][r[0]]['o']} if a == 'two' else {})}
         if a in ('goal', 'film'): return {'type': a}
         if a == 'arrive': assert r[0] in c['places'], q; return {'type': a, 'n': r[0]}
         if a == 'tune': return {'type': a, 's': marked(r[0][:-1], int(r[0][-1])), 'n': int(r[0][-1])}
         raise SystemExit('no such step: ' + q)
     stops = []
     for j, (t, ic, job, qs) in enumerate(c['stops']):
-        q = [y for x in qs for y in (lambda s: s if isinstance(s, list) else [s])(step(x))]; stops.append({'n': f'z{j + 1}', 'type': 'camp', 't': t, 'ic': ic, 'job': job, 'q': q})
+        q = [y for x in qs for y in (lambda s: s if isinstance(s, list) else [s])(step(x))]; stops.append({'n': f'z{j}', 'type': 'camp', 't': t, 'ic': ic, 'job': job, 'q': q})
     scenes = {k: {'q': v['q'], 'art': v['art'], 'a': L[v['a']] if 'a' in v else None, 'o': [L[x] if isinstance(x, str) else {**L[x[0]], 'why': x[1]} for x in v['o']]} for k, v in c['scenes'].items()}
     ink = {}
     for x in {s['c'] for t in stops for s in t['q'] if s['type'] == 'write'} | {x for t in stops for s in t['q'] if s['type'] == 'write' and s.get('all') for x in s['k'][2:]}:
         d = json.load(open(f"{os.environ.get('POMRON_PACKS', 'packs')}/hz/package/{x}.json", encoding='utf-8')); ink[x] = {'strokes': d['strokes'], 'medians': d['medians']}
-    return {'zh': c['zh'], 'pic': pic(c['pic']), 'words': words, 'pics': [pics], 'shows': c['shows'], 'places': c['places'], 'scenes': scenes, 'stops': stops, 'ink': ink, 'lines': L}
+    return {'zh': c['zh'], 'pic': pic(c['pic']), 'words': words, 'pics': [pics], 'shows': c['shows'], 'wonders': c['wonders'], 'places': c['places'], 'scenes': scenes, 'stops': stops, 'ink': ink, 'lines': L}
 
 def spoken():
     """Every sentence that is said, in the course's order."""
@@ -89,6 +90,13 @@ def build():
     json.dump(art, open(R + 'art/camp.json', 'w'), separators=(',', ':'))
     print(len(ch), 'chapters,', len(made), 'made;', os.path.getsize(R + 'data/camp.json') // 1024, 'KB; pictures', os.path.getsize(R + 'art/camp.json') // 1024, 'KB')
 
+def heard(c):
+    """What the introduction says: its characters, what they join into, and one verb with everyone."""
+    for v in c['wonders'].values():
+        if 'c' in v: yield v['c']
+        for x in v.get('add', []): yield x[2]
+        if 'v' in v: yield from (i[0] + v['v'][0] for i in v['i'])
+
 def words_said():
     """Every word, character and lone tone that a step can say on its own, in the course's order."""
     out = {}
@@ -96,6 +104,7 @@ def words_said():
         if 'stops' not in c: continue
         d = chapter(c, n)
         for w in d['words']: out.setdefault(w['w'])
+        for x in heard(c): out.setdefault(x)
         for v in d['shows'].values():
             for z, p, *_ in v['i']: out.setdefault(p if v.get('as') == 'tones' else z + '！' if z.endswith('好') and z != '好' else z)
         for x in sorted(tones(c)): out.setdefault(marked(*x))

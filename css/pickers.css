@@ -14,7 +14,7 @@
 .pkf{display:grid;gap:6px;min-width:0}.pkf>span{margin-left:4px;font-size:15px;font-weight:500;color:var(--muted)}
 .pkb{display:flex;align-items:center;gap:8px;width:100%;height:52px;padding:0 16px;border-radius:var(--r-md);background:var(--fill);font-size:var(--t-md);text-align:left;transition:background var(--d-fast),transform var(--d-base) var(--spring-soft)}
 .pkb.dn{background:var(--fill2);transform:scale(.985);transition-duration:var(--d-press)}.pkb:focus-visible{outline:0;box-shadow:0 0 0 2px var(--ink)}
-.pkb b{flex:1;font-weight:400;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-variant-numeric:tabular-nums}.pkb b.none{color:var(--muted)}
+.pkb b{flex:1;font-weight:400;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-variant-numeric:tabular-nums}.pkb b.unset{color:var(--muted)}
 .pkb .ic{width:12px;height:12px;color:var(--muted)}
 
 /* ---------- the highlight that follows a held finger (slideList) ---------- */

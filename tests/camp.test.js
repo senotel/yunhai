@@ -27,7 +27,7 @@ test('every sentence, word and tone has its recording, usual and slow', () => {
   assert.deepEqual([...new Set(lack)], []);
 });
 test('chapters keep to the shape, and a scene has one right answer first', () => {
-  for (const c of made) { assert.equal(c.stops.length, 10); for (const s of Object.values(c.scenes)) { assert.equal(s.o.length, 3); assert.ok(!s.o[0].why); assert.ok(s.o.slice(1).every(o => o.why)); } }
+  for (const c of made) { assert.equal(c.stops.filter(s => s.n !== 'z0').length, 10); for (const s of Object.values(c.scenes)) { assert.equal(s.o.length, 3); assert.ok(!s.o[0].why); assert.ok(s.o.slice(1).every(o => o.why)); } }
 });
 test('the course page says how many chapters there really are', () => { assert.equal(+txt('js/paths.js').match(/S\('Base Camp'.*chapters: (\d+)/)[1], D.chapters.length); });
 test('one voice says everything in Base Camp, down to the parts of a word', () => {
@@ -37,7 +37,7 @@ test('one voice says everything in Base Camp, down to the parts of a word', () =
 });
 test('every stop of the journey opens on a place that is drawn, and so does every scene', async () => {
   const { PLACES } = await import('../js/journey-art.js');
-  for (const c of made) { for (const s of c.stops) { const a = s.q.find(q => q.type === 'arrive'); assert.ok(a && s.q.indexOf(a) < 2, s.t); const x = c.places[a.n]; assert.ok(PLACES[x.art], x.art); assert.ok(x.go.length <= 22, x.go); } for (const s of Object.values(c.scenes)) assert.ok(PLACES[s.art], s.art); }
+  for (const c of made) { for (const s of c.stops.filter(s => s.n !== 'z0')) { const a = s.q.find(q => q.type === 'arrive'); assert.ok(a && s.q.indexOf(a) < 2, s.t); const x = c.places[a.n]; assert.ok(PLACES[x.art], x.art); assert.ok(x.go.length <= 22, x.go); } for (const s of Object.values(c.scenes)) assert.ok(PLACES[s.art], s.art); }
 });
 test('every word can be written with the keys that are there, a doubled character too', () => {
   for (const c of made) for (const s of c.stops) for (const q of s.q) if (q.type === 'spell') { const left = [...q.keys]; for (const ch of q.k.slice(2)) { const i = left.indexOf(ch); assert.ok(i >= 0, q.k); left.splice(i, 1); } }
@@ -48,4 +48,15 @@ test('the plan of HSK 1: every chapter is there under its name, and its line use
     c.words.forEach(w => met.add(w)); const row = md.split('\n').find(l => l.startsWith(`| ${i + 1} |`))?.split('|').map(x => x.trim()); assert.equal(row?.[2], c.en); assert.ok(row[3] && row[4]);
     for (const t of row[5].replace(/\*.*?\*/g, '').split(' ')) assert.ok(!/[\u4e00-\u9fff]/.test(t) || met.has(t), `${i + 1}: ${t}`);
   });
+});
+test('the introduction: nothing in it was not shown first, everything has its recording and its picture, and nothing is marked', () => {
+  const c = D.chapters[0], s = c.stops[0], W = c.wonders, rows = new Set(read('data/voice17.json').camp.map(r => r[0])), seen = new Set(); assert.equal(s.n, 'z0'); assert.equal(s.q[0].type, 'film');
+  for (const q of s.q) {
+    const x = W[q.n]; if (['film', 'show'].includes(q.type)) continue; assert.ok(x, q.n);
+    if (q.type === 'turn') { seen.add(x.c); assert.ok(rows.has(x.c)); assert.ok(fs.statSync(new URL(`../art/turn/${q.n}.webp`, import.meta.url)).size < 9e5); }
+    if (q.type === 'two') { for (const [z] of x.of) assert.ok(seen.has(z), z); assert.deepEqual([...x.c], x.of.map(o => o[0])); assert.ok(rows.has(x.c)); seen.add(x.c); }
+    if (q.type === 'fuse') { assert.ok(seen.has(x.at[0])); for (const a of x.add) { assert.ok(seen.has(a[0])); assert.ok(rows.has(a[2])); seen.add(a[2]); } }
+    if (q.type === 'same') for (const i of x.i) assert.ok(rows.has(i[0] + x.v[0]));
+    if (q.type === 'sky') { assert.equal(x.i.length, 9); for (const i of x.i) assert.ok(seen.has(i[0]), i[0]); }
+  }
 });

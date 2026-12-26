@@ -1,4 +1,4 @@
-// The places of Base Camp, drawn by hand in code: nothing here is a picture file. The opening film (js/opening.js) moves through them in one
+// The places of Base Camp, drawn by hand in code: nothing here is a picture file. They move in one
 // unbroken shot, and every stop of the chapter opens on one of them (js/camp.js). Each place is a function of time, so it is always alive.
 // Two things run through all of it: a red thread (in an old Chinese story it ties together the people who are meant to meet) and a circle
 // (the moon, a table, the sun, a character). Crimson belongs to the thread alone.
