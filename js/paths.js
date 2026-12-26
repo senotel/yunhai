@@ -1,5 +1,5 @@
 // The six courses: what each is for, how far it goes, its stages and units, and the shape of its chapters. Skeletons: names and
-// structure only, no lesson content. Only Summit's level 5 is made (stage.live); everything else is drawn from here and says so.
+// structure only, no lesson content. Summit's level 5 and Base Camp, its HSK 1 (js/camp.js), are made or being made (stage.live); everything else is drawn from here and says so.
 // docs/courses.md explains why each is built the way it is. The chosen course is state.opt.course; none chosen means summit.
 //   course: { id, name, for: who it is for, from, to, words, time, how: one line on the method, shape, stages }
 //   stage:  { name, can: what you can do at its end, words: words known by its end, units: [names], shape? , live? }
@@ -27,7 +27,7 @@ export const SHAPES = {
 const S = (name, can, words, units, more = {}) => ({ name, can, words, units, ...more });
 export const COURSES = [
   { id: 'summit', name: 'Summit', for: 'Every HSK level', from: 'Zero', to: 'HSK 9', words: '11,000', time: '1–2 years', how: 'Words, grammar and all exam skills, level by level.', shape: 'core', stages: [
-    S('HSK 1', 'Handle a first meeting', 300, ['Say hello', 'Say who you are', 'Numbers and time', 'Family', 'Order food', 'Buy something', 'Find your way', 'Make a plan'], { shape: 'steps' }),
+    S('Base Camp', 'An introduction to Chinese', 300, ['First words', 'Numbers and time', 'Family', 'Food', 'Shopping', 'Getting around', 'School and days', 'Plans'], { shape: 'steps', live: true, camp: true, level: 'HSK 1' }),
     S('HSK 2', 'Get through a normal day', 500, ['Your day', 'Weather and clothes', 'Feeling unwell', 'What happened', 'Compare things', 'Invite a friend'], { shape: 'steps' }),
     S('HSK 3', 'Tell people about your life', 1000, ['At home', 'School and work', 'Free time', 'A train trip', 'Shopping', 'Tell a story', 'Feelings', 'Give a reason'], { shape: 'steps' }),
     S('HSK 4', 'Talk with strangers', 2000, ['Friends', 'City life', 'Health', 'Study', 'A first job', 'News and media', 'Nature', 'Customs', 'Opinions', 'The future']),
@@ -36,7 +36,7 @@ export const COURSES = [
     S('HSK 7–9', 'Study at the highest level', 11000, ['Academic reading', 'Formal writing', 'Policy', 'Literature', 'Classical echoes', 'Speeches', 'Research', 'Translation', 'Ideas', 'Mastery']),
     S('Beyond', 'Read anything', 20000, ['Novels', 'Newspapers', 'Movies', 'Specialist fields'], { extra: true })] },
   { id: 'rush', name: 'Summit Intensive', for: 'Every HSK level, faster', from: 'Zero', to: 'HSK 9', words: '11,000', time: 'About 1 year', how: 'Test first. Learn only what you missed. Review twice a day.', shape: 'test', stages: [
-    S('Base camp', 'HSK 1 to 3', 1000, ['Sounds in a week', 'The first 300', 'The first 1,000', 'Mock exam']),
+    S('Trailhead', 'HSK 1 to 3', 1000, ['Sounds in a week', 'The first 300', 'The first 1,000', 'Mock exam']),
     S('Camp one', 'HSK 4', 2000, ['Core words', 'Long listening', 'Fast reading', 'Mock exam']),
     S('Camp two', 'HSK 5', 3600, ['Core words', 'Look-alikes', 'Timed writing', 'Mock exam']),
     S('Camp three', 'HSK 6', 5400, ['Core words', 'Arguments', 'Summaries', 'Mock exam']),

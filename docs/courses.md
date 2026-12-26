@@ -1,13 +1,13 @@
 # The six courses
 
 Data: `js/paths.js`. Pages: `js/courses.js` (`#courses`, `#courses.<id>`, `#courses.<id>.<stage>`). Photographs: `tools/course_art.py`.
-These are skeletons: names, stages, units and the shape of a chapter. No lesson content. Only Summit, HSK 5 is made, and it is the priority until it is finished.
+These are skeletons: names, stages, units and the shape of a chapter. Two stages of Summit have lessons: HSK 5 (`content/`), and HSK 1, called **Base Camp, an introduction to Chinese** (see below).
 Words are what a learner knows at the end of a stage, counted from the start. Times are estimates, never promises.
 
 | Course | For | From → to | Words | Time | Made |
 |---|---|---|---|---|---|
 | Horizon | Everyday fluency | Zero → fluent | 20,000–30,000 | Several years | no |
-| Summit | Every HSK level | Zero → HSK 9 | about 11,000, open to 20,000 | 1–2 years | HSK 5 |
+| Summit | Every HSK level | Zero → HSK 9 | about 11,000, open to 20,000 | 1–2 years | Base Camp: chapter 1 of 40; HSK 5 |
 | Summit Intensive | The same, faster | Zero → HSK 9 | about 11,000 | About 1 year | no |
 | Wayfinder | Travel | Zero → travel on your own | about 4,000 | 5–12 months | no |
 | Trade Winds | Business | Everyday Chinese → professional | 10,000+ | 1–2 years | no |
@@ -24,6 +24,19 @@ The chapter is the unit of work in every course, but its stops differ, because t
 - **Wayfinder (`place`)**: one place, one need. Phrases before grammar, then what the other person will answer, the signs, and what to do when it goes wrong.
 - **Trade Winds (`work`)**: every chapter is one matter at work: brief, terms, document, call, meeting, email, decision. It starts from everyday Chinese.
 - **Trade Winds Intensive (`again`)**: the meeting comes first, unprepared; the learner then learns exactly the words that were missing and has the meeting again, harder.
+
+## Base Camp (Summit, HSK 1)
+
+`content/camp.json` holds the plan: 8 units, 40 chapters, each of the 300 words of HSK 1 in exactly one. `tools/camp.py` turns the chapters that are written into `data/camp.json` and `art/camp.json`, and `tools/camp.py voice CLIPS SYLLABLES` packs the voice (`voice/camp.mp3`, `data/voice17.json`). `js/camp.js` puts it on the road.
+
+A chapter has ten stops: the goal, tones, new words, listening, new words, sentences, writing, speaking, the moment (what do you say?), recall check. What makes it different from HSK 5:
+
+- It takes nothing as known. The first chapter shows what a character is, that characters join into words, what pinyin is and what a tone is, before the first word.
+- A new idea is one picture and at most one short line. Sentences only use words already shown (`tests/camp.test.js`).
+- Tone questions are recordings of one real person (audio-cmn, CC BY-SA), checked by their pitch.
+- It ends by using the words in a situation, not by filling a gap.
+
+To write the next chapter: give its entry in `content/camp.json` its lines, shows, scenes and stops, run the two commands, run the tests.
 
 ## What holds for all six
 

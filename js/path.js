@@ -8,7 +8,8 @@ import { stashed } from './learn-memory.js';
 import { sfx } from './sfx.js';
 import { planCard } from './plan-page.js';
 import { daySlip } from './week.js';
-import { $, $$, D, main, esc, photo, medal, loadTheme, nodeOf, nodeIds, nodeTitle, done, nextId, xp, streak } from './core.js';
+import { $, $$, D, main, esc, photo, medal, loadTheme, nodeOf, nodeIds, nodeTitle, done, nextOn, xp, streak } from './core.js';
+import { inCamp, ledge } from './camp.js';
 
 const STEP = 112, wideQ = matchMedia('(min-width:700px)');
 let section = 0, last = null, lastXp = null, G, TH = {}, seen = null;
@@ -17,9 +18,11 @@ let section = 0, last = null, lastXp = null, G, TH = {}, seen = null;
 const share = id => { if (done(id)) return 1; const r = stashed(id); return r ? Math.max(.06, Math.min(.94, r.i / r.q.length)) : 0; };
 const ring = (p, tip) => p || tip ? `<svg class="rg" viewBox="0 0 100 100" aria-hidden="true"><circle class="tk" cx="50" cy="50" r="46"/><circle class="fl" cx="50" cy="50" r="46" pathLength="1" style="stroke-dashoffset:${(1 - p).toFixed(3)}"/>${tip ? '<circle class="tp" cx="50" cy="50" r="46" pathLength="1"/>' : ''}</svg>` : '';
 const reduce = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
-let want = 0;
+let want = 0, camp = false;
+const roadNow = () => camp ? D.camp : D;   // the road on the page: level 5, or Base Camp
+const HK = t => (t.camp ? 'b' : '') + G.W + '.' + t.n;
 export const toUnit = n => { want = n; };   // the course page: open Learn at this unit
-export const home = () => { section = want; want = 0; };
+export const home = () => { if (camp !== (inCamp() && !!D.camp)) { seen = last = null; } section = want; want = 0; };
 wideQ.addEventListener('change', () => { if ($('.learn')) learn(); });
 
 /* ---------- the road ---------- */
@@ -28,7 +31,7 @@ const curve = (a, b) => { const m = (a.y + b.y) / 2; return `M${a.x} ${a.y}C${a.
 const lane = (cls, d, attr = '') => d ? `<g class="${cls}"><path class="w" d="${d}"${attr}/><path d="${d}"${attr}/></g>` : '';
 const count = u => nodeIds(u).filter(done).length;
 const headOf = u => { const { W } = G; return W / 2 + 178 + 30 * (Math.ceil(u.en.length * 12.6 / W) - 1); };
-const tall = t => heights[G.W + '.' + t.n] ||= t.units.reduce((y, u) => y + headOf(u) + nodesOf(u).length * STEP, 20);
+const tall = t => heights[HK(t)] ||= t.units.reduce((y, u) => y + headOf(u) + nodesOf(u).length * STEP, 20);
 function road(t, now, from, fx) {
   const { W, A } = G, C = W / 2, stops = [], heads = [], cu = now ? D.unit[now.split('.')[0]].i : 1e9; let y = 0;
   t.units.forEach((u, k) => {
@@ -52,7 +55,7 @@ function road(t, now, from, fx) {
 function finish(t, nx) {
   const all = t.units.every(u => count(u) === nodesOf(u).length);
   if (!all) return '';
-  return `<div class="fin won">${row(t)}<h2>${nx ? `Unit ${t.n} complete` : 'Course complete'}</h2>${nx ? '' : '<a class="btn main" href="#cards">Review</a>'}</div>`;
+  return `<div class="fin won">${row(t)}<h2>${nx ? `Unit ${t.n} complete` : t.camp ? 'Chapter 1 complete' : 'Course complete'}</h2>${nx ? '' : '<a class="btn main" href="#cards">Review</a>'}</div>`;
 }
 const row = t => `<div class="won6">${t.units.map(u => medal(u)).join('')}</div>`;
 // wide screens: the next step and the section's units stay in view beside the road
@@ -65,9 +68,9 @@ function aside(t, now, u) {
 const units = (t, u) => `<h3>Unit ${t.n} · ${esc(t.en)}</h3><ul class="nodes ulist">${t.units.map(v => { const c = count(v), all = c === nodesOf(v).length; return `<li${v === u ? ' class="next"' : ''}><button data-u="${v.id}">${medal(v, 's')}<span><b>${esc(v.en)}</b><small class="num">Chapter ${v.i + 1}${all ? ' · complete' : c ? ' · started' : ''}</small></span></button></li>`; }).join('')}</ul>`;
 export function learn() {
   G = wideQ.matches ? { W: 440, A: 112 } : { W: 320, A: 78 };
-  const now = nextId(), u = now && D.unit[now.split('.')[0]], st = streak(), pts = xp(); section ||= u ? u.th : D.outline.at(-1).n;
+  camp = inCamp() && !!D.camp; const R = roadNow(), now = nextOn(R.units), u = now && D.unit[now.split('.')[0]], st = streak(), pts = xp(); section ||= u ? u.th : R.outline.at(-1).n;
   // t: the unit on screen. mine: the unit of the next stop. Usually the same
-  const t = D.outline.find(x => x.n === section), mine = u ? D.outline.find(x => x.n === u.th) : t;
+  const t = R.outline.find(x => x.n === section), mine = u ? R.outline.find(x => x.n === u.th) : t;
   // coming back with a stop newly finished: the road and the marker move on once
   const from = last && last !== now && done(last) && u?.th === section && D.unit[last.split('.')[0]].th === section && !reduce() ? last : null, up = lastXp !== null && pts > lastXp;
   last = now; lastXp = pts;
@@ -77,16 +80,16 @@ export function learn() {
   const fx = fid ? { id: fid, gold: seen[fid].p === 1, p0: seen[fid].p === 1 ? 0 : seen[fid].p } : null; seen = { ...seen, ...cur };
   main.innerHTML = `<div class="learn"><div class="yh" aria-hidden="true"><i class="ymk"></i><b>Yunhai</b></div><header class="hud"><button class="hm" tabindex="-1" aria-label="Yunhai. Back to the top"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="5.75" stroke-linecap="round" stroke-linejoin="round" d="M22.5 12H41.5M6 26H58M31 26L16.9 46.9Q13.5 52 18.5 52H47.3A8.2 8.2 0 1 0 43.77 36.4A12.5 12.5 0 0 0 41.1 26"/></svg></button><button class="badge glass" aria-label="Unit ${t.n}, ${esc(t.en)}. Open the course"><span class="num"><i>${esc(t.en)}</i><b>Unit ${t.n}</b></span>${icon('right')}</button><span class="sp"></span>
     <a href="#streak" class="chip glass c-fl${st ? '' : ' cold'}" aria-label="Streak: ${st} day${st === 1 ? '' : 's'} in a row">${icon('flame')}${st}</a><a href="#xp" class="chip glass c-xp${up ? ' up' : ''}" aria-label="${pts} experience points">${icon('bolt')}${pts.toLocaleString()}</a></header>${daySlip()}
-    <div class="roads">${D.outline.map((o, i) => `<section class="usec" data-n="${o.n}"><div class="utitle"><small class="num">Unit ${o.n} of ${D.outline.length}</small><h1>${esc(o.en)}</h1><p lang="zh-CN">${esc(o.zh)}</p></div>${o === mine ? `<div class="planp">${planCard(false)}</div>` : ''}<div class="path" style="width:${G.W}px;height:${tall(o)}px${fx && (o === t || o === mine) ? ';--rdd:1.5s' : ''}">${o === t || o === mine ? road(o, now, from, fx) : ''}</div>${finish(o, D.outline[i + 1])}</section>`).join('')}</div>${aside(t, now, u)}
+    <div class="roads">${R.outline.map((o, i) => `<section class="usec" data-n="${o.n}"><div class="utitle"><small class="num">${camp ? 'Base Camp · ' : ''}Unit ${o.n} of ${o.of || R.outline.length}</small><h1>${esc(o.en)}</h1><p lang="zh-CN">${esc(o.zh)}</p></div>${o === mine ? `<div class="planp">${planCard(false)}</div>` : ''}<div class="path" style="width:${G.W}px;height:${tall(o)}px${fx && (o === t || o === mine) ? ';--rdd:1.5s' : ''}">${o === t || o === mine ? road(o, now, from, fx) : ''}</div>${finish(o, R.outline[i + 1])}</section>`).join('')}${camp ? ledge() : ''}</div>${aside(t, now, u)}
     ${u ? `<a class="btn main tohere off" href="#${now}">${hasPlace(now) ? 'Carry on' : 'Start lesson'}</a>` : ''}</div>`;
   const roads = $('.roads'), sec = n => $(`.usec[data-n="${n}"]`, roads), topOf = el => el.getBoundingClientRect().top + scrollY;
   // a unit's chapters are drawn when it comes near and put away when it is far; the unit you are in always stays
-  const fill = n => { const p = $('.path', sec(n)); if (p.firstChild) return; p.innerHTML = road(D.outline.find(x => x.n === n), now, null, null); loadTheme(n).then(th => { TH[n] = th; }).catch(() => {}); };
+  const fill = n => { const p = $('.path', sec(n)); if (p.firstChild) return; p.innerHTML = road(R.outline.find(x => x.n === n), now, null, null); loadTheme(n).then(th => { TH[n] = th; }).catch(() => {}); };
   const near = new IntersectionObserver(es => es.forEach(e => { const n = +e.target.dataset.n; if (!e.target.isConnected) return near.disconnect(); if (e.isIntersecting) fill(n); else if (n !== t.n && n !== mine.n && !$('.bub1', e.target)) $('.path', e.target).replaceChildren(); }), { rootMargin: '1600px 0px' });
   const seenAt = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting && e.target.isConnected) nowIn(+e.target.dataset.n); }), { rootMargin: '-30% 0px -69% 0px' });
   $$('.usec', roads).forEach(s => { near.observe(s); seenAt.observe(s); });
   // the pill and the side list name the unit on screen
-  function nowIn(n) { if (n === section) return; section = n; const o = D.outline.find(x => x.n === n); NAME(o); $('.uside').innerHTML = units(o, u); }
+  function nowIn(n) { if (n === section) return; section = n; const o = R.outline.find(x => x.n === n); NAME(o); $('.uside').innerHTML = units(o, u); }
   // go to a unit, or to one of its chapters: a long way is cut short, then the page glides in, so the direction is always felt
   const glideTo = (n, el) => { fill(n); const y = Math.max(0, topOf(el()) - 92), d = y - scrollY, far = innerHeight * 1.5; if (reduce()) return scrollTo(0, y); if (Math.abs(d) > far) scrollTo(0, y - Math.sign(d) * far); requestAnimationFrame(() => scrollTo({ top: Math.max(0, topOf(el()) - 92), behavior: 'smooth' })); };
   $('.badge').onclick = () => { location.hash = 'courses.summit'; };

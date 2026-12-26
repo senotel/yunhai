@@ -110,11 +110,18 @@ def index():
     one = lambda w: DD.stem(DD.stem(w)); P = {one(b): one(a) for b, a in json.load(open('tools/british.json')).items()}; P = {b: a for b, a in P.items() if a != b}; Q = {a: b for b, a in P.items()}
     D = {os.path.basename(f)[:-5]: json.load(open(f, encoding='utf-8')) for f in glob.glob('data/dict/en/*.json')}; shards = D.pop('list'); n = 0
     home = lambda k: (k + '_')[:2]
-    row = lambda v: [[i for i in p.split(',') if i] for p in (v or '').split(';')]
+    def row(v):   # each list is kept as steps from one number to the next, so it is opened before two are joined
+        out = []
+        for p in (v or '').split(';'):
+            at, q = 0, []
+            for i in p.split(','):
+                if i: at += int(i, 36); q.append(at)
+            out.append(q)
+        return out
     def join(x, y):
         t = row(x), row(y); had, out = set(), []
         for j in range(max(map(len, t))):
-            r = [i for i in dict.fromkeys(i for q in t for i in (q[j] if j < len(q) else [])) if i not in had]; had |= set(r); out.append(','.join(r))
+            r = sorted({i for q in t for i in (q[j] if j < len(q) else [])} - had); had |= set(r); out.append(DD.deltas(r))
         return ';'.join(out).rstrip(';')
     for M in (P, Q):
         for h in list(D):

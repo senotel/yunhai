@@ -23,6 +23,7 @@ import { moment, span } from './film-time.js';
 import { unitDeck, closeDeck } from './deck.js';
 import { settled } from './settle.js';
 import { scoreCard } from './word-score.js';
+import { steps as campSteps, queue as campQueue } from './camp.js';
 
 let run = null, live = 0, quietUntil = 0, pct = 0;
 const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -74,7 +75,8 @@ function finishMade(r, score, taught) {
 
 export async function openNode(id) {
   const u = D.unit[id.split('.')[0]], node = nodeOf(id), mine = ++live;
-  document.body.classList.add('playing'); paintFade(); await askReading(); if (mine !== live) return;
+  document.body.classList.add('playing'); paintFade(); if (!u.camp) await askReading(); if (mine !== live) return;   // (someone new to characters is not asked how to read them)
+  if (u.camp) return openStop(u, node, id);
   if (node.type === 'cards') return unitDeck(u, id, res => finish({ id, u, node, deck: true, ...res }));
   main.innerHTML = '<p class="wait">Opening…</p>'; warm(u.id, 'w' + u.th);
   try {
@@ -93,13 +95,20 @@ export async function openNode(id) {
     sheet.addEventListener('close', () => { if (!chosen) begin({ ...carry(old), id }); }, { once: true });
   } catch (e) { console.error(e); if (mine === live) fail(); }
 }
+// A stop of Base Camp: its steps are written out in the course data, so nothing is chosen here but the order of the choices
+async function openStop(u, node, id) {
+  const sig = 'b' + node.q.map(s => s.type + (s.k || s.n || s.s || '')).join(), old = stashed(id, sig), q = old?.q || campQueue(node, shuffle); warm('camp');
+  const none = { chats: [], says: [], notes: [], chars: [], talks: [], dialogues: [] }, unit = { ...none, id: u.id, lessons: [{ words: u.words.map(w => w.k) }], pics: u.pics };
+  u.words.forEach(w => { pyOf[w.w] ||= w.p; });
+  run = { id, i: 0, n: q.length, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0, ...old, q, unit, u, node, ink: u.ink, sig, at: 0 }; pct = 100 * run.i / run.n; shell(); draw();
+}
 /* ---------- new words stand out; a word that has not been taught is explained ---------- */
 // data/above.json: the words above HSK 4 in the course's sentences that the course does not teach (tools/above.py)
 const HARD = new Set(), OLD = new Set(), EASY = { c: '' }; fetch('data/above.json').then(r => r.json()).then(a => { for (const t of a.hard) HARD.add(t); for (const t of a.old) OLD.add(t); EASY.c = a.easy || ''; }).catch(() => {});
 const brief = g => (g || '').split(/[;(]/)[0].trim() || g;
 function dress(pane, st) {
   const node = run.id.split('.')[1], kind = node[0], n = +node.slice(1);
-  const fresh = new Set(kind === 'l' || kind === 'p' ? run.unit.lessons[n - 1]?.words : kind === 's' || kind === 'z' ? run.unit.lessons.flatMap(l => l.words) : []);   // in the story, all the chapter's words
+  const fresh = new Set(run.u.camp ? run.u.words.map(w => w.w) : kind === 'l' || kind === 'p' ? run.unit.lessons[n - 1]?.words : kind === 's' || kind === 'z' ? run.unit.lessons.flatMap(l => l.words) : []);   // in the story, all the chapter's words
   const met = new Set(kind === 'z' ? [...run.unit.lessons[0].words, ...Object.keys(state.cards)] : run.q.slice(0, run.i + 1).filter(s => s.type === 'word').map(s => s.k));
   // the meaning printed is the one the word has in this sentence (core.js senseIn). A later course word used in an
   // everyday sense (白 as white, 才 as only then) is no stranger; used in the sense the course will teach, it is.
@@ -107,7 +116,7 @@ function dress(pane, st) {
   const odd = strangers(st, run.unit, D.byKey, { limit: taughtBefore(node, run.unit, D.byKey), hard: HARD, old: OLD, met, one: true })
     .filter(t => !D.byWord[t] || (here[t] ? here[t].main : !OLD.has(t) && t.length > 1));
   // one thing is marked: the word this step asks for, or the lesson's words where the step is about no single one. Anything else answers a tap.
-  const aim = st.type === 'gram' ? new Set(G.by[st.gid]?.keys) : st.gid ? new Set() : st.k && D.byKey[st.k] ? new Set([D.byKey[st.k].w]) : fresh;
+  const aim = st.type === 'scene' ? new Set() : st.type === 'gram' ? new Set(G.by[st.gid]?.keys) : st.gid ? new Set() : st.k && D.byKey[st.k] ? new Set([D.byKey[st.k].w]) : fresh;
   const paint = () => { for (const t of $$('.tok:not(.dr),.tile:not(.dr)', pane)) { t.classList.add('dr'); const x = t.dataset.t ?? ($('b', t) || t).textContent; if (aim.has(x)) t.classList.add('aim'); if (fresh.has(x)) t.classList.add('nw'); else if (odd.includes(x)) t.classList.add('unk'); } };
   paint(); new MutationObserver(paint).observe(pane, { childList: true, subtree: true });
 }
@@ -138,7 +147,7 @@ function menu() {
     <ul class="nodes lmenu"><li><button class="m4" role="switch" aria-checked="${state.opt.fade !== 'off'}">${icon('display')}<span><b>Hide pinyin on words you know</b></span><i class="switch"></i></button></li>
     <li><button class="m1">${icon('list')}<span><b>Words in this chapter</b></span>${icon('right')}</button></li><li><button class="m2">${icon('next')}<span><b>Skip this exercise</b></span></button></li><li><button class="m3">${icon('redo')}<span><b>Start this stop again</b></span></button></li></ul>`);
   $('.m4').onclick = e => { const on = state.opt.fade === 'off'; setOption('fade', on ? 'on' : 'off'); e.currentTarget.setAttribute('aria-checked', on); paintFade(); };
-  $('.m1').onclick = () => openSheet(`<h1 class="mid">Words in this chapter</h1><ul class="recap">${(run.made ? run.unit.lessons[0].words.map(k => D.byKey[k]) : D.words.filter(w => w.u === run.u.id)).map(recapRow).join('')}</ul>`);
+  $('.m1').onclick = () => openSheet(`<h1 class="mid">Words in this chapter</h1><ul class="recap">${(run.made || run.u.camp ? run.unit.lessons[0].words.map(k => D.byKey[k]) : D.words.filter(w => w.u === run.u.id)).map(recapRow).join('')}</ul>`);
   $('.m2').onclick = next; $('.m3').onclick = () => { const id = run.id; closeSheet(); forget(id); openNode(id); };
 }
 function cantListen() {
@@ -315,7 +324,7 @@ const kick = t => `<p class="kick">${t}</p>`;
 // The Chinese an answer rests on: the right choice, or, when the choices are in English, the Chinese the question or the reason quotes
 export const zhOf = x => { const zh = s => (String(s || '').match(/[\u4e00-\u9fff][\u4e00-\u9fff，。？！、]*/g) || []).sort((a, b) => b.length - a.length)[0]; return /[\u4e00-\u9fff]/.test(x.o[x.a]) ? x.o[x.a] : zh(x.q) || zh(x.why) || ''; };
 // Pick one, change your mind, then check. The light questions (which meaning, which word) are answered by the tap itself.
-const QUICK = new Set(['meaning', 'listen', 'picword']);
+const QUICK = new Set(['tone', 'meaning', 'listen', 'picword']);
 function choices(el, foot, opts, answer, cb, show = esc, cls = '') {
   const box = document.createElement('div'), quick = QUICK.has(run.q?.[run.i]?.type), go = checkBtn(foot); let at = -1; if (quick) go.style.visibility = 'hidden';
   box.className = 'opts ' + cls; box.setAttribute('role', 'radiogroup');
@@ -456,7 +465,7 @@ const STEPS = {
     const s = run.said?.[w.k] || (plainly ? { ...p.s, i: p.s.t.indexOf(w.w) } : w.s);
     el.innerHTML = `${ask(st.back ? 'Look again' : 'New word')}<div class="meet"><p class="pin" data-peek>${esc(w.p)}</p><h2 lang="zh-CN" style="--c:${Math.max(2, [...w.w].length)}"><button data-say="${esc(read1(w.w, w.p))}">${esc(w.w)}</button></h2><div class="says">${say(read1(w.w, w.p), 'Play audio', 'bigsay')}${slow(read1(w.w, w.p))}${starBtn(w.k)}</div>
       <p class="gl">${esc(w.g)}</p><p class="pos">${esc(pos(w.pos))}</p></div>
-      <div class="eg">${p ? `<div class="hero-pic">${photo(p.pic, p.hint, 'two')}</div>` : ''}<div class="egl"><div>${line(s)}<p class="en">${esc(s.e)}</p>${literalBtn(s)}</div>${say(plain(s))}</div>${fromFilm(w, s)}</div>`;
+      ${st.bare ? '' : `<div class="eg">${p ? `<div class="hero-pic">${photo(p.pic, p.hint, 'two')}</div>` : ''}<div class="egl"><div>${line(s)}<p class="en">${esc(s.e)}</p>${literalBtn(s)}</div>${say(plain(s))}</div>${fromFilm(w, s)}</div>`}`;
     cont(foot); speak(read1(w.w, w.p));
   },
   meaning(st, w, el, foot) {
@@ -755,7 +764,7 @@ const STEPS = {
     const turn = () => {
       const x = d.l[n], want = x.s.t.filter(t => !isPunct(t)), box = document.createElement('div'); let tries = 0;
       box.className = 'rp'; foot.classList.add('wait');   // nothing to press down there until the line is said
-      const done = ok => { box.remove(); foot.classList.remove('wait'); go.textContent = 'Next line'; add(true); chat.lastElementChild.classList.add('mine', ok ? 'got' : 'given'); if (cued()) turn(); };
+      const done = ok => { if (!box.isConnected) return; box.remove(); foot.classList.remove('wait'); go.textContent = 'Next line'; add(true); chat.lastElementChild.classList.add('mine', ok ? 'got' : 'given'); if (cued()) turn(); };
       // a wrong line: what it means, why it is wrong where that is known, then one more try
       const slip = said => { const n = $('.rpn', box), last = ++tries > 1; n.innerHTML = `<b>Not quite.</b>${said?.e ? ` You said: “${esc(said.e)}”` : ''}${said?.why ? ` ${esc(said.why)}` : ''}`; box.scrollIntoView({ block: 'nearest', behavior: calm() ? 'auto' : 'smooth' }); if (last) setTimeout(() => done(false), said?.e ? 2600 : 500); };
       if (x.how === 'build') {
@@ -768,7 +777,7 @@ const STEPS = {
       } else {
         const opts = shuffle([x.s, ...(x.x || [])]);
         box.innerHTML = `${kick('Your turn')}<p class="cue">${esc(x.cue)}</p><div class="rpo">${opts.map((s, j) => `<button class="rpb" data-j="${j}">${line(s, { mark: -1 })}</button>`).join('')}</div><p class="rpn" role="status"></p>`;
-        box.onclick = e => { const b = e.target.closest('.rpb'); if (!b || b.disabled) return; if (opts[+b.dataset.j] === x.s) return done(true); b.disabled = true; b.classList.add('no'); speak(plain(opts[+b.dataset.j])); slip(opts[+b.dataset.j]); if (tries > 1) box.onclick = null; };
+        box.onclick = e => { const b = e.target.closest('.rpb'); if (!b || b.disabled) return; if (opts[+b.dataset.j] === x.s) return done(true); b.disabled = true; b.classList.add('no'); speak(plain(opts[+b.dataset.j])); slip(opts[+b.dataset.j]); if (tries > 1) box.onclick = e => { if (e.target.closest('.rpb:not([disabled])')) done(false); }; };
       }
       chat.append(box); box.scrollIntoView({ block: 'nearest', behavior: calm() ? 'auto' : 'smooth' });
     };
@@ -842,6 +851,7 @@ const STEPS = {
     };
   }
 };
+Object.assign(STEPS, campSteps({ run: () => run, ask, kick, choices, judge, cont, voice, ears, full }));
 // Which expected characters were heard, in order (longest common subsequence)
 export function hits(a, b) {
   const T = Array.from({ length: a.length + 1 }, () => Array(b.length + 1).fill(0));

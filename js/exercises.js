@@ -32,7 +32,7 @@ export const NODES = [
 // A side branch from the third unit on: how characters are built. The road doesn't wait for it.
 export const CHARS = { n: 'c', type: 'characters', t: 'Characters', job: 'See how the characters are built', ic: 'characters' };
 // steps that can't be done with the sound off
-export const EAR = new Set(['listen', 'hear']);
+export const EAR = new Set(['tone', 'listen', 'hear']);
 // how hard a step is: 1 choose, 2 build, 3 type, write or say. Only 2 and 3 show the word was produced, not picked.
 // The Writing stop: how much handwriting. Change the numbers here and the stop follows (tests read them too).
 // chars: how many characters are learned by hand; stages: what is done with each, in order (trace over the outline after
@@ -41,7 +41,7 @@ export const WRITING = { chars: 3, stages: ['trace', 'fade', 'memory'], words: 2
 export const TIER = { pairs: 1, gist: 1, picword: 1, meaning: 1, listen: 1, cloze: 1, hear: 1, reply: 1, say: 1, note: 1, caption: 1, payoff: 1, gq: 1, order: 2, chat: 2, type: 3, spell: 3, write: 3, speak: 3 };
 // A chapter's Grammar stops stand on the road where its outline says (u.g: n, the stop each follows)
 export const GRAM = { type: 'grammar', t: 'Grammar', job: 'Say it with a new structure', ic: 'puzzle' };
-export const nodesOf = u => !u.g ? NODES : NODES.flatMap(n => [n, ...u.g.filter(g => g.at === n.n).map(g => ({ ...GRAM, n: g.n }))]);
+export const nodesOf = u => u.nodes || (!u.g ? NODES : NODES.flatMap(n => [n, ...u.g.filter(g => g.at === n.n).map(g => ({ ...GRAM, n: g.n }))]));
 // Steps that only show something: nothing is asked. guess asks, but before the word is taught, so it never counts.
 export const SHOWN = new Set(['lead', 'hook', 'word', 'grammar', 'talk', 'dialogue', 'story', 'char', 'guess', 'gram']);
 const text = s => s.t.join('');

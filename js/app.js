@@ -13,6 +13,7 @@ import { planPage } from './plan-page.js';
 import { learn as summit, home } from './path.js';
 import { coursesPage, skeleton, closeBegin } from './courses.js';
 import { current, made } from './paths.js';
+import { needed, inCamp, load as camp } from './camp.js';
 import { weekPage, monthPage } from './week.js';
 import { me } from './pages.js';
 import { streakPage, xpPage } from './progress.js';
@@ -32,7 +33,7 @@ DICT.core().then(() => setTimeout(() => (self.requestIdleCallback || setTimeout)
 const later = (load, name) => { let m = null; const get = () => load().then(x => m = x).catch(() => null); (self.requestIdleCallback || (f => setTimeout(f, 1200)))(get);
   return rest => { if (m) return m[name](rest); const k = key; main.innerHTML = ''; get().then(() => { if (key !== k) return; if (m) { m[name](rest); glass(); } else main.innerHTML = '<div class="page"><h1>This page didn’t load</h1><p>Check your connection, then try again.</p></div>'; }); }; };
 const cloud = later(() => import('./cloud.js'), 'cloudPage'), progress = later(() => import('./progress-tab.js'), 'progressTab'), disc = () => import('./discover.js'), discover = later(disc, 'discoverPage'), getShared = later(disc, 'getPage'), nav = later(() => import('./navigator.js').then(m => navi = m), 'navigatorPage');
-const learn = () => made(current()) ? summit() : skeleton();
+const learn = () => made(current()) ? inCamp() && !D.camp ? camp().then(() => { if (page === 'learn') route(); }, () => summit()) : summit() : skeleton();
 const PAGES = { learn, courses: coursesPage, cards: () => reviewPage(), allwords: () => reviewPage('chapters'), words: () => cloud('dictionary'), me, plan: planPage, week: weekPage, month: monthPage, streak: streakPage, xp: xpPage, settings, inbox, set: setPage, tools: rest => rest ? toolsPage(rest) : go('cloud'), cloud, progress, discover, get: getShared, navigator: nav };
 // pages that belong to a tab; the streak and XP pages keep whichever tab they were opened from
 const TAB = { learn: 'learn', courses: 'learn', cards: 'cloud', allwords: 'cloud', set: 'cloud', words: 'cloud', tools: 'cloud', cloud: 'cloud', discover: 'discover', get: 'discover', progress: 'progress', week: 'progress', month: 'progress', navigator: 'learn', me: 'me', settings: 'me', inbox: 'me' };
@@ -79,14 +80,14 @@ const layered = () => $('#sheet').open || $('#pick')?.open || !$('#pop').hidden 
 try { history.scrollRestoration = 'manual'; } catch { /* not supported */ }
 $$('#tabs a').forEach(a => a.insertAdjacentHTML('afterbegin', icon(a.dataset.i)));
 applyPrefs(); paintDisplay();
-loadCourse().then(() => {
+loadCourse().then(() => needed() ? camp().catch(() => {}) : 0).then(() => {
   // A fresh launch always opens on Learn. Inside a session (a reload, a link) the address is respected, and a link to a lesson always is.
   let live = false; try { live = !!sessionStorage.getItem('pomron.live'); sessionStorage.setItem('pomron.live', '1'); } catch { /* storage may be blocked */ }
   const [uid, n] = decodeURIComponent(location.hash.slice(1)).split('.');
   if (!live && location.hash && uid !== 'get' && !(D.unit[uid] && nodeOf(uid + '.' + n))) history.replaceState(null, '', location.pathname + location.search);
   // one after the other, so that nothing fights for the connection: what the other searches read, the whole dictionary, what checks speech, the rare words
   const idle = self.requestIdleCallback || setTimeout, light = navigator.connection?.saveData;
-  const speech = () => import('./speech.js').then(m => m.ahead()), rest = [() => import('./cloud-lex.js').then(m => m.loadLex()), () => import('./find.js').then(m => m.ready()), () => DICT.core(true), () => import('./cloud-explorer.js').then(m => m.load()), DICT.ready];
+  const speech = () => import('./speech.js').then(m => m.ahead()), rest = [() => import('./cloud-lex.js').then(m => m.loadLex()), () => import('./find.js').then(m => m.ready()), () => DICT.core(true), () => import('./cloud-explorer.js').then(m => m.load()), camp, DICT.ready];
   setTimeout(async () => { for (const f of light ? [] : rest) try { await f(); } catch { /* the page that needs it asks again */ } idle(async () => { try { await speech(); if (!light) await DICT.ahead(); } catch { /* next time */ } }); }, 0);
   ownCards(); filmWords(); start(location.hash, route, onBack, layered); route();
   connect(() => { applyPrefs(); paintDisplay(); ownCards(); redraw(); });

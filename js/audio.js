@@ -8,7 +8,7 @@ const json = u => indexes[u] ||= fetch(u).then(r => { if (!r.ok) throw 0; return
 });
 export const loadVoice = n => json(`data/voice${n}.json`);
 // where every recording of the course is: small, brought over once the app is open, so that a word of any chapter can be said on any page
-export const everyVoice = () => Promise.all(Array.from({ length: 17 }, (_, n) => loadVoice(n)));
+export const everyVoice = () => Promise.all(Array.from({ length: 18 }, (_, n) => loadVoice(n)));
 // Read bytes from..to of a file as they arrive, handing each piece to `put(offset, piece)`. Asks for just that range; a server that
 // sends the whole file anyway is read from the start and stopped once `to` has gone by. Resolves to whether ranges worked.
 async function read(url, from, to, put, head) {

@@ -38,7 +38,7 @@ test('a character read in two ways has a recording of each reading', () => {
 });
 
 test('no recording is empty, and every pack is as long as its index says', () => {
-  for (let n = 0; n < 17; n++) for (const [pack, rows] of Object.entries(JSON.parse(read(`data/voice${n}.json`)))) {
+  for (let n = 0; n < 18; n++) for (const [pack, rows] of Object.entries(JSON.parse(read(`data/voice${n}.json`)))) {
     assert.deepEqual(rows.filter(r => r[1] < 500).map(r => r[0]), [], pack);
     assert.equal(statSync(new URL(`../voice/${pack}.mp3`, import.meta.url)).size, rows.reduce((a, r) => a + r[1], 0), pack);
   }

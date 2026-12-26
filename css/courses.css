@@ -35,3 +35,23 @@
 .costage{padding-top:34px}.costage>h2{text-align:center;font-size:var(--t-3xl);letter-spacing:-.045em}.coskel .cosoon{margin-top:12px}
 @media(min-width:900px){.page.copg{max-width:720px}.colist{grid-template-columns:1fr 1fr}.cohero{border-radius:0 0 var(--r-xl) var(--r-xl)}}
 .learn.coskel .badge,.learn.coskel .hud::before{animation:none}
+
+/* Base Camp: one idea on a screen, the shapes of the tones, a moment to answer (js/camp.js) */
+.shw{display:flex;gap:10px;align-items:stretch;justify-content:center;width:100%}
+.shi{flex:1 1 0;min-width:0;display:grid;justify-items:center;align-content:center;gap:10px;padding:20px 10px;border-radius:var(--r-lg);background:var(--solid);box-shadow:var(--sh-2);transition:scale var(--d-base) var(--spring-soft),box-shadow var(--d-fast)}
+.shi.dn{scale:.96;transition-duration:var(--d-press)}.shi.on{box-shadow:0 0 0 2px var(--ink),var(--sh-2)}
+.shz{display:grid;justify-items:center;gap:2px}.shz small{font-size:var(--t-md);line-height:1.3;color:var(--ink2);white-space:nowrap}.shz b{font:400 44px/1.2 var(--zh);white-space:nowrap}.shi em{font-style:normal;font-size:var(--t-base);line-height:1.3;color:var(--ink2);text-align:center;text-wrap:balance}
+.shs{align-self:center;font-style:normal;font-size:24px;color:var(--muted)}
+.as-one .shi,.as-pin .shi{flex:0 1 260px;padding-block:32px}.as-one .shz b,.as-pin .shz b{font-size:104px}.as-one .shz small,.as-pin .shz small{font-size:28px}.as-pin .shz small{font-size:44px;color:var(--ink)}.shp mark{background:none;color:var(--accent)}
+.as-sum .shi{padding-inline:4px}.as-sum .shi:last-child{flex-grow:1.5}
+.as-tones{display:grid;grid-template-columns:1fr 1fr}.as-list{flex-direction:column}.as-list .shi{grid-template-columns:auto 1fr;justify-items:start;text-align:left;gap:16px;padding:12px 18px;flex:none}.as-list .shz{justify-items:start}.as-list .shz b{font-size:30px}.as-list em{text-align:right;justify-self:end;align-self:center}
+.shb{justify-self:center;max-width:26em;text-align:center;font-size:var(--t-md);line-height:1.45;color:var(--ink2);text-wrap:balance}
+.tcurve{width:56px;height:42px;overflow:visible}.tcurve path{fill:none;stroke:currentColor;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+.shi.on .tcurve path{stroke-dasharray:1;animation:tdraw .5s ease-out both}@keyframes tdraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.opts.tns{grid-template-columns:1fr 1fr}.opts.tns button{min-height:104px}.tno{display:grid;justify-items:center;gap:6px}.tno b{font-size:24px;font-weight:500}.tns .mark{right:10px;top:10px;margin:0}
+.tnr{display:flex;align-items:center;gap:14px}.tnr b{font-size:26px;font-weight:500}.tnr span{color:var(--ink2)}
+.cgoal{padding:6px 12px;margin-top:auto}.cgoal li{display:flex;align-items:center;gap:10px;min-height:60px;font-size:var(--t-md)}.cgoal li+li{box-shadow:inset 0 .5px 0 var(--line)}.cgoal b{font-weight:500}
+.scp{max-height:26vh}.scp .photo{max-height:26vh}.is-scene .talk{margin-block:4px auto}.is-scene .turn{display:flex;align-items:center;gap:8px}.is-scene .qq{text-align:center}
+.ledge{max-width:440px;margin:56px auto 0;padding:0 8px;text-align:left}.ledge h2{font-size:var(--t-2xl);font-weight:500;letter-spacing:-.03em;margin-bottom:20px}.ledge section{margin-bottom:22px}.ledge h3{display:flex;justify-content:space-between;gap:12px;font-size:var(--t-base);font-weight:500;margin-bottom:4px}.ledge h3 span{color:var(--muted);font-weight:400}.ledge li{display:flex;gap:12px;min-height:40px;align-items:center;color:var(--ink2);box-shadow:inset 0 .5px 0 var(--line)}.ledge li i{font-style:normal;color:var(--muted);min-width:1.6em}.campl .ledge{margin-top:36px;max-width:none;padding:0}
+.opts.tns[role]>button{padding:16px 10px;display:grid;place-items:center;text-align:center}
+.is-word .meet:last-child{margin-block:auto}.is-word .meet:last-child h2{--c:1.4}

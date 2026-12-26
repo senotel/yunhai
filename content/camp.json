@@ -1,0 +1,478 @@
+{
+ "name": "Base Camp",
+ "units": [
+  {
+   "en": "First words",
+   "zh": "第一步"
+  },
+  {
+   "en": "Numbers and time",
+   "zh": "数字和时间"
+  },
+  {
+   "en": "Family",
+   "zh": "家人"
+  },
+  {
+   "en": "Food",
+   "zh": "吃饭"
+  },
+  {
+   "en": "Shopping",
+   "zh": "买东西"
+  },
+  {
+   "en": "Getting around",
+   "zh": "去哪儿"
+  },
+  {
+   "en": "School and days",
+   "zh": "学习和生活"
+  },
+  {
+   "en": "Plans",
+   "zh": "打算"
+  }
+ ],
+ "pics": {
+  "hello": [5368942, "#878b8b"],
+  "polite": [5668859, "#7f7c7b"],
+  "teacher": [7983586, "#a19996"],
+  "thanks": [4473406, "#73624d"],
+  "bye": [17100283, "#82615b"]
+ },
+ "chapters": [
+  {
+   "en": "Say hello",
+   "words": ["你好", "你", "好", "谢谢", "您", "老师", "再见", "不客气"],
+   "u": 0,
+   "zh": "你好",
+   "pic": "hello",
+   "g": {
+    "你": "you",
+    "好": "good",
+    "你好": "hello",
+    "谢谢": "thank you",
+    "您": "you (polite)",
+    "老师": "teacher",
+    "再见": "goodbye",
+    "不客气": "you’re welcome"
+   },
+   "s": {
+    "你": ["你 好 ！", "Hello!", 0],
+    "好": ["你 好 ！", "Hello!", 1],
+    "你好": ["你好 ！", "Hello!", 0, "hello"],
+    "谢谢": ["谢谢 你 ！", "Thank you!", 0, "thanks"],
+    "您": ["您 好 ！", "Hello! (polite)", 0, "polite"],
+    "老师": ["老师 好 ！", "Hello, teacher!", 0, "teacher"],
+    "再见": ["老师 再见 ！", "Goodbye, teacher!", 1, "bye"],
+    "不客气": ["不客气 ！", "You’re welcome!", 0]
+   },
+   "lines": {
+    "hi": ["你好 ！", "Hello!"],
+    "ty": ["谢谢 老师 ！", "Thank you, teacher!"],
+    "tyy": ["谢谢 你 ！", "Thank you!"],
+    "tyn": ["谢谢 您 ！", "Thank you! (polite)"],
+    "th": ["老师 好 ！", "Hello, teacher!"],
+    "nh": ["您 好 ！", "Hello! (polite)"],
+    "tb": ["老师 再见 ！", "Goodbye, teacher!"],
+    "bye": ["再见 ！", "Goodbye!"],
+    "wel": ["不客气 ！", "You’re welcome!"],
+    "ht": ["您 好 ， 老师 ！", "Hello, teacher! (polite)"],
+    "hi2": ["你 好 ！", "Hello!"]
+   },
+   "shows": {
+    "one": {
+     "h": "One character, one sound",
+     "i": [
+      ["好", "hǎo", "good"]
+     ],
+     "b": "Every character is one syllable, and it has a meaning."
+    },
+    "two": {
+     "h": "Characters join into words",
+     "i": [
+      ["你", "nǐ", "you"],
+      ["好", "hǎo", "good"],
+      ["你好", "nǐ hǎo", "hello"]
+     ],
+     "as": "sum"
+    },
+    "pin": {
+     "h": "Pinyin shows the sound",
+     "i": [
+      ["好", "hǎo", "good"]
+     ],
+     "as": "pin",
+     "b": "The letters are the sound. The mark on top is the tone."
+    },
+    "ton": {
+     "h": "The tone changes the word",
+     "i": [
+      ["妈", "mā", "mom"],
+      ["麻", "má", "hemp"],
+      ["马", "mǎ", "horse"],
+      ["骂", "mà", "to scold"]
+     ],
+     "as": "tones",
+     "b": "Same letters, four melodies."
+    },
+    "four": {
+     "h": "The four tones",
+     "i": [
+      ["", "mā", "High and level"],
+      ["", "má", "Rises, as in “Huh?”"],
+      ["", "mǎ", "Low, with a dip"],
+      ["", "mà", "Falls, as in “Stop!”"]
+     ],
+     "as": "tones"
+    },
+    "low": {
+     "h": "Two low tones in a row",
+     "i": [
+      ["你", "nǐ", "rises"],
+      ["好", "hǎo", "stays low"],
+      ["你好", "nǐ hǎo", "hello"]
+     ],
+     "as": "sum",
+     "b": "The first one rises: it’s written nǐ hǎo and said ní hǎo."
+    },
+    "per": {
+     "h": "Person + 好",
+     "i": [
+      ["你好", "nǐ hǎo", "to anyone"],
+      ["您好", "nín hǎo", "to show respect"],
+      ["老师好", "lǎoshī hǎo", "to a teacher"]
+     ],
+     "as": "list",
+     "b": "Put 好 after the person you greet."
+    },
+    "hao": {
+     "h": "Look inside 好",
+     "i": [
+      ["女", "nǚ", "woman"],
+      ["子", "zǐ", "child"],
+      ["好", "hǎo", "good"]
+     ],
+     "as": "sum"
+    }
+   },
+   "scenes": {
+    "meet": {
+     "q": "You meet a new classmate.",
+     "pic": "hello",
+     "a": "hi",
+     "o": [
+      "hi",
+      ["bye", "That is for leaving."],
+      ["wel", "That answers a thank-you."]
+     ]
+    },
+    "walk": {
+     "q": "Your teacher walks in.",
+     "pic": "teacher",
+     "o": [
+      "th",
+      ["tb", "That is for leaving."],
+      ["ty", "That thanks the teacher."]
+     ]
+    },
+    "help": {
+     "q": "Your teacher helps you.",
+     "pic": "teacher",
+     "o": [
+      "ty",
+      ["wel", "That answers a thank-you."],
+      ["th", "That says hello."]
+     ]
+    },
+    "door": {
+     "q": "You hold the door for someone.",
+     "pic": "polite",
+     "a": "tyy",
+     "o": [
+      "wel",
+      ["tyy", "That thanks them back."],
+      ["hi", "That says hello."]
+     ]
+    },
+    "old": {
+     "q": "You greet an older person.",
+     "pic": "polite",
+     "o": [
+      "nh",
+      ["tyn", "That thanks them."],
+      ["bye", "That is for leaving."]
+     ]
+    },
+    "leave": {
+     "q": "Class is over.",
+     "pic": "bye",
+     "a": "bye",
+     "o": [
+      "tb",
+      ["th", "That says hello."],
+      ["wel", "That answers a thank-you."]
+     ]
+    }
+   },
+   "stops": [
+    [
+     "The goal",
+     "target",
+     "Say hello, thank you and goodbye",
+     ["goal", "show one", "show two", "show pin", "show ton", "tone ma1 14", "tone ma4 14"]
+    ],
+    [
+     "Four tones",
+     "sound",
+     "Hear the difference",
+     ["show four", "tone ma4 14", "tone ma1 14", "tone hao1 14", "tone xie4 14", "tone ma3 23", "tone ma2 23", "tone hao3 23", "tone shi2 23", "tone ni3", "tone xie4", "tone lao3", "tone shi1"]
+    ],
+    [
+     "New words",
+     "learn",
+     "Four words, heard first",
+     ["word 你", "word 好", "listen 好 你", "word 你好", "show low", "listen 你好 你 好", "word 谢谢", "meaning 你好", "listen 谢谢 你好 你", "meaning 谢谢", "pairs 你 好 你好 谢谢", "order hi2", "speak 你好 hi"]
+    ],
+    [
+     "Listening",
+     "headphones",
+     "Know them by ear",
+     ["pairs 你好 谢谢 你 好", "tone xie4 14", "listen 谢谢 你好 好", "listen 你 好 你好", "tone hao3 23", "meaning 谢谢", "listen 你好 谢谢 你", "gist 谢谢 你好"]
+    ],
+    [
+     "New words",
+     "learn",
+     "Four more words",
+     ["word 您", "word 老师", "listen 您 你 老师", "word 再见", "meaning 老师", "listen 再见 老师 谢谢", "word 不客气", "meaning 您", "listen 不客气 再见 谢谢", "meaning 再见", "meaning 不客气", "pairs 您 老师 再见 不客气", "speak 再见 bye"]
+    ],
+    [
+     "Sentences",
+     "puzzle",
+     "Greet anyone with one pattern",
+     ["show per", "order th", "order nh", "scene old", "order tb", "gist 老师 再见 谢谢", "order ty", "scene walk"]
+    ],
+    [
+     "Writing",
+     "pencil",
+     "你 and 好 by hand",
+     ["show hao", "write 好 好", "write 你 你", "write 你好 all"]
+    ],
+    [
+     "Speaking",
+     "speaking",
+     "Say it out loud",
+     ["speak 你好 hi", "speak 谢谢 ty", "speak 不客气 wel", "speak 老师 th", "speak 再见 tb", "speak2 谢谢 ty", "speak2 老师 th"]
+    ],
+    [
+     "The moment",
+     "flag",
+     "Your first meeting",
+     ["scene meet", "scene help", "scene door", "scene old", "scene leave"]
+    ],
+    [
+     "Recall check",
+     "cards",
+     "Keep all eight",
+     ["meaning 不客气", "spell 你好", "listen 您 你 老师", "spell 谢谢", "meaning 老师", "spell 再见", "pairs 你好 您 老师 谢谢 再见 不客气", "spell 老师", "spell 不客气", "order ht"]
+    ]
+   ]
+  },
+  {
+   "en": "Say your name",
+   "words": ["我", "叫", "什么", "名字", "是", "请问", "认识", "高兴"],
+   "u": 0
+  },
+  {
+   "en": "Say where you’re from",
+   "words": ["人", "国", "中国", "哪", "不", "吗", "也"],
+   "u": 0
+  },
+  {
+   "en": "Talk about someone",
+   "words": ["他", "她", "谁", "朋友", "同学", "学生", "的"],
+   "u": 0
+  },
+  {
+   "en": "Be polite",
+   "words": ["对不起", "没关系", "没事", "请", "先生", "女士", "你们", "我们"],
+   "u": 0
+  },
+  {
+   "en": "Count to ten",
+   "words": ["一", "二", "三", "四", "五", "六", "七", "八", "九", "十"],
+   "u": 1
+  },
+  {
+   "en": "Say your age",
+   "words": ["几", "岁", "多", "多少", "零", "两", "百", "千"],
+   "u": 1
+  },
+  {
+   "en": "Say the date",
+   "words": ["今天", "明天", "昨天", "年", "月", "日", "号", "星期"],
+   "u": 1
+  },
+  {
+   "en": "Tell the time",
+   "words": ["现在", "点", "分", "半", "早上", "上午", "中午", "下午"],
+   "u": 1
+  },
+  {
+   "en": "Set a time",
+   "words": ["晚上", "星期日", "星期天", "时候", "时间", "小时", "分钟", "白天"],
+   "u": 1
+  },
+  {
+   "en": "Introduce your family",
+   "words": ["家", "爸爸", "妈妈", "有", "没有", "个", "和", "口"],
+   "u": 2
+  },
+  {
+   "en": "Talk about brothers and sisters",
+   "words": ["哥哥", "姐姐", "弟弟", "妹妹", "家人", "儿子", "女儿", "孩子"],
+   "u": 2
+  },
+  {
+   "en": "Describe someone",
+   "words": ["大", "小", "很", "漂亮", "男", "女", "男朋友", "女朋友"],
+   "u": 2
+  },
+  {
+   "en": "Talk about pets",
+   "words": ["狗", "猫", "它", "它们", "只", "喜欢", "爱", "们"],
+   "u": 2
+  },
+  {
+   "en": "Say what you do",
+   "words": ["工作", "医生", "公司", "医院", "上班", "下班", "在", "忙"],
+   "u": 2
+  },
+  {
+   "en": "Say you’re hungry",
+   "words": ["吃", "饭", "米饭", "面条儿", "饺子", "包子", "想"],
+   "u": 3
+  },
+  {
+   "en": "Ask for a drink",
+   "words": ["喝", "水", "茶", "牛奶", "杯子", "要", "不要", "给"],
+   "u": 3
+  },
+  {
+   "en": "Eat three meals",
+   "words": ["早饭", "午饭", "晚饭", "鸡蛋", "面包", "水果", "苹果"],
+   "u": 3
+  },
+  {
+   "en": "Praise the cook",
+   "words": ["好吃", "菜", "真", "太", "了", "做", "做饭", "非常"],
+   "u": 3
+  },
+  {
+   "en": "Order in a restaurant",
+   "words": ["饭店", "店", "些", "一些", "一点儿", "再", "还", "吧"],
+   "u": 3
+  },
+  {
+   "en": "Point at things",
+   "words": ["这", "那", "这个", "那个", "哪个", "东西", "件", "本"],
+   "u": 4
+  },
+  {
+   "en": "Ask the price",
+   "words": ["钱", "块", "元", "买", "卖", "贵", "便宜"],
+   "u": 4
+  },
+  {
+   "en": "Go to the shops",
+   "words": ["商店", "超市", "书店", "里", "衣服", "穿", "新"],
+   "u": 4
+  },
+  {
+   "en": "Name what’s around you",
+   "words": ["书", "手机", "电脑", "电视", "桌子", "椅子", "这些", "那些"],
+   "u": 4
+  },
+  {
+   "en": "Choose something",
+   "words": ["好看", "可以", "觉得", "怎么样", "一下", "少", "一半", "哪些"],
+   "u": 4
+  },
+  {
+   "en": "Ask where it is",
+   "words": ["哪儿", "哪里", "这儿", "那儿", "这里", "那里", "去"],
+   "u": 5
+  },
+  {
+   "en": "Get a ride",
+   "words": ["车", "出租车", "火车", "飞机", "坐", "开", "开车", "怎么"],
+   "u": 5
+  },
+  {
+   "en": "Find the right side",
+   "words": ["上", "下", "前", "后", "外", "外边", "边", "这边", "那边"],
+   "u": 5
+  },
+  {
+   "en": "Come and go",
+   "words": ["房间", "住", "到", "来", "回", "找"],
+   "u": 5
+  },
+  {
+   "en": "Make a phone call",
+   "words": ["喂", "电话", "打电话", "知道", "问", "问题", "说", "说话"],
+   "u": 5
+  },
+  {
+   "en": "Talk about Chinese",
+   "words": ["汉语", "中文", "汉字", "字", "写", "读", "会", "能"],
+   "u": 6
+  },
+  {
+   "en": "Talk about school",
+   "words": ["学校", "大学", "大学生", "中学", "中学生", "小学", "小学生", "学"],
+   "u": 6
+  },
+  {
+   "en": "Go to class",
+   "words": ["上课", "下课", "上学", "课", "学习", "听", "读书"],
+   "u": 6
+  },
+  {
+   "en": "Tell your day",
+   "words": ["起床", "睡觉", "睡", "休息", "早", "晚", "正在"],
+   "u": 6
+  },
+  {
+   "en": "Talk about the weather",
+   "words": ["天气", "热", "冷", "雨", "下雨", "雪", "天"],
+   "u": 6
+  },
+  {
+   "en": "Enjoy your free time",
+   "words": ["看", "电影", "电影院", "玩", "好玩儿", "歌", "唱", "好听"],
+   "u": 7
+  },
+  {
+   "en": "Say you’re unwell",
+   "words": ["病", "生病", "看病", "有点儿", "看见", "听见"],
+   "u": 7
+  },
+  {
+   "en": "Talk about the years",
+   "words": ["去年", "今年", "明年", "事", "都", "第"],
+   "u": 7
+  },
+  {
+   "en": "Talk about a group",
+   "words": ["他们", "她们", "大家", "小朋友", "有的", "有些"],
+   "u": 7
+  },
+  {
+   "en": "Make a plan",
+   "words": ["见", "对", "呢"],
+   "u": 7
+  }
+ ]
+}

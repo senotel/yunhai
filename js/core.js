@@ -35,8 +35,10 @@ export async function loadCourse() {
 // every step of the course, in order: "t1u1.l1"
 export const nodeIds = u => nodesOf(u).map(n => u.id + '.' + n.n);
 export const done = id => !!state.done[id];
-export const nodeOf = id => { const n = id.split('.')[1]; return n[0] === 'g' ? { ...GRAM, n } : [...NODES, CHARS].find(x => x.n === n); };
-export const after = id => { if (id.endsWith('.c')) return nextId(); const u = D.unit[id.split('.')[0]], ids = nodeIds(u), i = ids.indexOf(id); return ids[i + 1] || (D.units[u.i + 1] ? D.units[u.i + 1].id + '.l1' : null); };
+export const nodeOf = id => { const [uid, n] = id.split('.'), own = D.unit[uid]?.nodes; return own ? own.find(x => x.n === n) : n[0] === 'g' ? { ...GRAM, n } : [...NODES, CHARS].find(x => x.n === n); };
+export const after = id => { if (id.endsWith('.c')) return nextId(); const u = D.unit[id.split('.')[0]], ids = nodeIds(u), i = ids.indexOf(id); return ids[i + 1] || (u.camp ? D.camp.units[u.i + 1] ? D.camp.units[u.i + 1].id + '.z1' : null : D.units[u.i + 1] ? D.units[u.i + 1].id + '.l1' : null); };
+// the next stop of a road: level 5, or Base Camp's own (js/camp.js)
+export const nextOn = units => { for (const u of units) for (const id of nodeIds(u)) if (!done(id)) return id; return null; };
 export const nextId = () => { for (const u of D.units) for (const id of nodeIds(u)) if (!done(id)) return id; return null; };
 export const nodeTitle = (u, n) => n.type === 'talk' ? u.talks[+n.n[1] - 1] : n.type === 'story' ? u.story : n.type === 'grammar' ? u.g.find(g => g.n === n.n)?.t || n.t : n.t;
 // due now, leaving out words a lesson already went over today (card.r)
@@ -46,7 +48,7 @@ export const dueCards = () => { const now = Date.now(), day = today(now); return
 /* ---------- photographs ----------
    Text never waits for pictures. art/core.json holds a small square of every unit's opening photo, art/N.json the lesson photos of section N.
    A frame shows the photo's own colour (and the small square, softened, when there is one) until its pack lands, then the photo fades over it. */
-const PACK = { core: {} }, uri = b => 'data:image/webp;base64,' + b, small = id => PACK.core[id], large = id => { for (const n in PACK) if (n !== 'core' && PACK[n][id]) return PACK[n][id]; };
+const PACK = { core: {} }, uri = b => 'data:image/webp;base64,' + b, small = id => PACK.core[id] || PACK.camp?.['s' + id], large = id => { for (const n in PACK) if (n !== 'core' && PACK[n][id]) return PACK[n][id]; };
 const tag = (b, cls = '') => `<img${cls} src="${uri(b)}" alt="" draggable="false" decoding="async">`;
 function develop() {
   $$('.photo[data-p]').forEach(el => {
@@ -56,7 +58,7 @@ function develop() {
   });
 }
 // a pack that fails is asked for again a few times; until then the colour stays, and nothing is said
-function loadArt(n, tries = 0) { return once(`art/${n}.json`).then(o => { PACK[n] = o; develop(); }, () => { if (tries < 3) setTimeout(() => loadArt(n, tries + 1), 2500 * 3 ** tries); }); }
+export function loadArt(n, tries = 0) { return once(`art/${n}.json`).then(o => { PACK[n] = o; develop(); }, () => { if (tries < 3) setTimeout(() => loadArt(n, tries + 1), 2500 * 3 ** tries); }); }
 // pic: { p: id, c: average colour } or a bare id
 export function photo(pic, alt = '', cls = '') {
   const id = pic?.p ?? pic, hi = large(id), lo = !hi && small(id);

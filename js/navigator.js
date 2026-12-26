@@ -2,6 +2,7 @@
 // Three short questions set the needle roughly; the test then narrows it, question by question (js/navigator-mind.js), and the band on the
 // dial closes in as it does. Then the way: a course, a goal, the time a day, and the day you arrive, all moving together under the finger.
 // The answers of a running test are kept in memory only; what comes out is kept as state.opt.nav.
+import { toStage } from './camp.js';
 import { state, setOption, today } from './store.js';
 import { icon } from './icons.js';
 import { sfx } from './sfx.js';
@@ -143,12 +144,12 @@ function way() {
     <a class="ncourse" href="#courses.${c.id}"><img src="${picture(c)}" alt=""><span><small>Your course</small><b>${esc(c.name)}</b><i>${esc(c.how)}</i></span></a>
     <button class="btn wide nother">Another course</button>
     <ol class="nroute"></ol>
-    <div class="ngo"><button class="btn main wide nstart">${need ? 'Start with Summit' : `Start at ${S.live ? 'Chapter 1' : esc(S.name)}`}</button>${need || !S.live ? `<p class="cosoon">${need ? `${esc(c.name)} begins once you know about 1,000 words. ` : ''}${need ? '' : 'Lessons for this part are being made'}</p>` : ''}<button class="btn wide nredo">Take the test again</button></div>`, { back: false });
+    <div class="ngo"><button class="btn main wide nstart">${need ? 'Start with Summit' : `Start at ${S.live && !S.camp ? 'Chapter 1' : esc(S.name)}`}</button>${need || !S.live ? `<p class="cosoon">${need ? `${esc(c.name)} begins once you know about 1,000 words. ` : ''}${need ? '' : 'Lessons for this part are being made'}</p>` : ''}<button class="btn wide nredo">Take the test again</button></div>`, { back: false });
   paint(); slide($('.neff'));
   $('.ngoal').onclick = async () => { const v = await pickChoice({ title: 'Goal', groups: [{ items: gs.map(x => ({ v: String(x.i), t: x.name, sub: x.can })) }], value: String(g.i) }); if (v != null) { keep({ g: +v }); refit(); way(); } };
   $('.nby').onclick = async () => { const v = await pickDate({ title: 'Arrive by', value: s.by || '', min: today(Date.now() + 7 * DAY), max: today(Date.now() + 3650 * DAY), clear: !!s.by }); if (v == null) return; keep({ by: v }); refit(); way(); };
   $('.nother').onclick = async () => { const v = await pickChoice({ title: 'Course', groups: [{ items: COURSES.filter(x => M.goals(x, s.words).length).map(x => ({ v: x.id, t: x.name, sub: x.for })) }], value: c.id }); if (v != null && v !== c.id) { const a = M.goals(courseOf(v), s.words); keep({ c: v, g: a[Math.min(a.length - 1, 1)].i }); refit(); way(); } };
-  $('.nstart').onclick = () => { choose(need ? 'summit' : c.id); keep({ on: Date.now() }); sfx('unit'); location.hash = 'learn'; };
+  $('.nstart').onclick = () => { choose(need ? 'summit' : c.id); if (need || c.id === 'summit') toStage(need ? 1 : S.camp ? 1 : 5); keep({ on: Date.now() }); sfx('unit'); location.hash = 'learn'; };
   $('.nredo').onclick = () => { V.ask = {}; ask(0); };
   $('.nsoon').onclick = e => { const f = e.target.closest('[data-g]'); if (f) { keep({ g: +f.dataset.g }); refit(); return way(); } const b = e.target.closest('[data-m]'); if (!b) return; const re = b.dataset.c !== c.id, a = courseOf(b.dataset.c); keep({ min: +b.dataset.m, ...(re ? { c: b.dataset.c, g: a.stages.findIndex(x => x.words >= g.words) } : {}) }); if (re) way(); else { const el = $('.neff'); el.style.setProperty('--i', M.EFFORT.indexOf(+b.dataset.m)); paint(); } };
 }
