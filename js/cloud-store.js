@@ -2,10 +2,11 @@
 // lines; stars and "I know this word" for dictionary words that are not course words; recent look-ups.
 // Course words keep their stars with the course (state.stars), so nothing a learner starred before is lost.
 const KEY = 'pomron.cloud';
-const BLANK = { v: 1, mode: 'natural', py: true, from: 'en', to: 'zh', hist: [], saved: [], stars: {}, known: {}, recent: [], seen: [] };
+const BLANK = { v: 2, mode: 'casual', py: true, from: 'en', to: 'zh', hist: [], saved: [], stars: {}, known: {}, recent: [], seen: [] };
 const mem = typeof localStorage === 'undefined' ? null : localStorage;
 const read = () => { try { const o = JSON.parse(mem?.getItem(KEY) || '{}'); return o && typeof o === 'object' ? o : {}; } catch { return {}; } };
 export const C = { ...BLANK, ...read() };
+if (C.v < 2) { C.v = 2; C.mode = 'casual'; }   // the way people talk to each other is the first choice, for those who were here before too
 for (const k of ['hist', 'saved', 'recent', 'seen']) if (!Array.isArray(C[k])) C[k] = [];
 for (const k of ['stars', 'known']) if (!C[k] || typeof C[k] !== 'object') C[k] = {};
 export const keep = () => { try { mem?.setItem(KEY, JSON.stringify(C)); } catch { /* storage may be blocked: it lasts until the page closes */ } };

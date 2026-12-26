@@ -98,7 +98,10 @@ a.tohere{position:fixed;left:50%;margin-left:-120px;width:240px;bottom:calc(max(
 @supports not (animation-timeline:scroll()){.learn .hm,.learn .hm svg,.learn .yh b,.learn .badge,.learn .hud::before{animation-duration:1s;animation-play-state:paused;animation-delay:calc(var(--p,0)*-1s)}}
 @media(prefers-reduced-motion:reduce){.learn .hm,.learn .hm svg,.learn .yh b,.learn .badge,.learn .hud::before{animation:none!important}.yh .ymk{visibility:visible}}
 @media(min-width:900px){.hm{display:none}.learn .badge,.learn .hud::before{animation:none}}
-.learn:has(.bub1:not(.bye)) .tohere{opacity:0;pointer-events:none}
+.learn:has(.bub1:not(.bye)) .tohere{opacity:0;scale:.9;pointer-events:none}
+/* the road sinks into the page before it reaches the pill, so nothing is ever half behind it */
+.learn:has(.tohere)::after{content:"";position:fixed;z-index:6;left:0;right:0;bottom:0;height:calc(max(14px,env(safe-area-inset-bottom)) + 190px);pointer-events:none;background:linear-gradient(#0000,var(--paper) 46%);transition:opacity var(--d-fast)}.learn:has(.bub1:not(.bye))::after{opacity:0}
+@media(min-width:900px){a.tohere,.learn:has(.tohere)::after{display:none}}
 
 /* today's slipping words: one line under the pills that stays while the road moves, until they are safe */
 .dayslip{background:light-dark(#fff,#2a2a2e);box-shadow:var(--sh-2),inset 0 0 0 .5px var(--line);position:sticky;top:calc(max(14px,env(safe-area-inset-top)) + 58px);z-index:7;display:flex;align-items:center;gap:8px;height:52px;margin:0 0 14px;padding:0 6px 0 18px;border-radius:26px;font-size:15px;white-space:nowrap;transition:scale var(--d-base) var(--spring-soft)}

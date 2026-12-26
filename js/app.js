@@ -81,10 +81,10 @@ try { history.scrollRestoration = 'manual'; } catch { /* not supported */ }
 $$('#tabs a').forEach(a => a.insertAdjacentHTML('afterbegin', icon(a.dataset.i)));
 applyPrefs(); paintDisplay();
 loadCourse().then(() => needed() ? camp().catch(() => {}) : 0).then(() => {
-  // A fresh launch always opens on Learn. Inside a session (a reload, a link) the address is respected, and a link to a lesson always is.
-  let live = false; try { live = !!sessionStorage.getItem('pomron.live'); sessionStorage.setItem('pomron.live', '1'); } catch { /* storage may be blocked */ }
-  const [uid, n] = decodeURIComponent(location.hash.slice(1)).split('.');
-  if (!live && location.hash && uid !== 'get' && !(D.unit[uid] && nodeOf(uid + '.' + n))) history.replaceState(null, '', location.pathname + location.search);
+  // Landing on the app is always landing on Learn: a launch, a reload, or coming back after a while. Only a shared link keeps its place
+  // (and the test scripts, which open one page after another).
+  if (location.hash && !location.hash.startsWith('#get.') && !navigator.webdriver) history.replaceState(null, '', location.pathname + location.search);
+  let away = 0; document.addEventListener('visibilitychange', () => { if (document.hidden) away = Date.now(); else if (away && Date.now() - away > 18e5 && !document.body.classList.contains('playing') && page !== 'learn') { closeSheet(); location.hash = 'learn'; } });
   // one after the other, so that nothing fights for the connection: what the other searches read, the whole dictionary, what checks speech, the rare words
   const idle = self.requestIdleCallback || setTimeout, light = navigator.connection?.saveData;
   const speech = () => import('./speech.js').then(m => m.ahead()), rest = [() => import('./cloud-lex.js').then(m => m.loadLex()), () => import('./find.js').then(m => m.ready()), () => DICT.core(true), () => import('./cloud-explorer.js').then(m => m.load()), camp, DICT.ready];

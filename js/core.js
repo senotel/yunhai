@@ -38,8 +38,10 @@ export const done = id => !!state.done[id];
 export const nodeOf = id => { const [uid, n] = id.split('.'), own = D.unit[uid]?.nodes; return own ? own.find(x => x.n === n) : n[0] === 'g' ? { ...GRAM, n } : [...NODES, CHARS].find(x => x.n === n); };
 export const after = id => { if (id.endsWith('.c')) return nextId(); const u = D.unit[id.split('.')[0]], ids = nodeIds(u), i = ids.indexOf(id); return ids[i + 1] || (u.camp ? D.camp.units[u.i + 1] ? D.camp.units[u.i + 1].id + '.z1' : null : D.units[u.i + 1] ? D.units[u.i + 1].id + '.l1' : null); };
 // the next stop of a road: level 5, or Base Camp's own (js/camp.js)
-export const nextOn = units => { for (const u of units) for (const id of nodeIds(u)) if (!done(id)) return id; return null; };
-export const nextId = () => { for (const u of D.units) for (const id of nodeIds(u)) if (!done(id)) return id; return null; };
+// a learner who already knows more begins at the chapter HSK Navigator found (state.opt.from); what lies before it comes last
+const fromHere = us => { const i = us.findIndex(u => u.id === state.opt.from); return i > 0 ? [...us.slice(i), ...us.slice(0, i)] : us; };
+export const nextOn = units => { for (const u of fromHere(units)) for (const id of nodeIds(u)) if (!done(id)) return id; return null; };
+export const nextId = () => { for (const u of fromHere(D.units)) for (const id of nodeIds(u)) if (!done(id)) return id; return null; };
 export const nodeTitle = (u, n) => n.type === 'talk' ? u.talks[+n.n[1] - 1] : n.type === 'story' ? u.story : n.type === 'grammar' ? u.g.find(g => g.n === n.n)?.t || n.t : n.t;
 // due now, leaving out words a lesson already went over today (card.r)
 export const dueCards = () => { const now = Date.now(), day = today(now); return Object.entries(state.cards).filter(([k, c]) => D.byKey[k] && c.due <= now && !(c.r && today(c.r) === day)).sort((a, b) => a[1].due - b[1].due).map(([k]) => k); };

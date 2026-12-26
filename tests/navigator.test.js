@@ -38,3 +38,9 @@ test('the level test starts with no connection: its first questions are inside t
   for (let lv = 1; lv <= 7; lv++) { assert.ok(FIRST[lv].length >= 12, 'level ' + lv); for (const x of FIRST[lv]) { assert.equal(x.length, 6); assert.equal(new Set(x.slice(2)).size, 4); } }
   assert.doesNotMatch(read('js/navigator.js', 'utf8'), /await (loadBank|bank|asked)/); assert.match(read('sw.js', 'utf8'), /'data\/navigator\.json'/);
 });
+test('the very chapter to begin with: the first for a beginner, further on for those who know more, and never outside the stage', () => {
+  const c = COURSES.find(x => x.id === 'summit'), list = Array.from({ length: 96 }, (_, i) => ({ id: 'u' + (i + 1), en: 'C' + (i + 1), stops: true }));
+  assert.equal(M.chapterIn(c, 0, 40, [{ id: 'b1', en: 'Say hello', stops: [1] }, ...Array(39).fill({ en: 'x' })]).id, 'b1'); assert.equal(M.chapterIn(c, 2000, 96, list).id, 'u1');
+  const mid = M.chapterIn(c, 2800, 96, list); assert.equal(mid.id, 'u49'); assert.ok(mid.live); assert.equal(M.chapterIn(c, 3599, 96, list).id, 'u96'); let was = 0;
+  for (let w = 2000; w < 3600; w += 50) { const k = M.chapterIn(c, w, 96, list).k; assert.ok(k >= was); was = k; } const three = M.chapterIn(c, 700, 30); assert.ok(!three.live && three.n > 1 && three.n <= 30 && three.name);
+});

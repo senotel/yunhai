@@ -57,6 +57,11 @@ export function startIn(course, words) {
   const s = course.stages, i = Math.max(0, s.findIndex(x => x.words > words)), a = i ? s[i - 1].words : 0, f = Math.min(.999, Math.max(0, (words - a) / (s[i].words - a)));
   return { stage: i, unit: s[i].live ? 0 : Math.floor(f * s[i].units.length) };
 }
+// the very chapter to begin with. list: the chapters of that stage where they are known, [{ id, en, stops }]; elsewhere the unit's name stands in
+export function chapterIn(course, words, count, list) {
+  const st = startIn(course, words), i = st.stage, a = i ? course.stages[i - 1].words : 0, S = course.stages[i], n = list?.length || count, f = Math.min(.999, Math.max(0, (words - a) / (S.words - a)));
+  const k = Math.floor(f * n), c = list?.[k]; return { stage: i, k, n: k + 1, of: n, id: c?.id || '', live: !!S.live && !!c?.stops, name: c?.en || S.units[Math.min(S.units.length - 1, Math.floor(f * S.units.length))] || '' };
+}
 export const goals = (course, words) => course.stages.map((s, i) => ({ i, name: s.name, can: s.can, words: s.words })).filter((g, _, all) => g.words > words * 1.02 && !(course.stages[g.i].extra && all.length > 1));
 // ways to be there sooner: more time a day, the intensive course, or exactly what a date asks for
 export function sooner(course, from, to, min) {

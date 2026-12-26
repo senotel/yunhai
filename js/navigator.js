@@ -2,14 +2,14 @@
 // Three short questions set the needle roughly; the test then narrows it, question by question (js/navigator-mind.js), and the band on the
 // dial closes in as it does. Then the way: a course, a goal, the time a day, and the day you arrive, all moving together under the finger.
 // The answers of a running test are kept in memory only; what comes out is kept as state.opt.nav.
-import { toStage } from './camp.js';
+import { toStage, load as camp } from './camp.js';
 import { state, setOption, today } from './store.js';
 import { icon } from './icons.js';
 import { sfx } from './sfx.js';
 import { speak, stop, everyVoice } from './audio.js';
 import { $, $$, main, esc, starBtn, D } from './core.js';
 import { pickDate, pickChoice, dateText } from './pickers.js';
-import { COURSES, courseOf, choose, picture } from './paths.js';
+import { COURSES, courseOf, choose, picture, chaptersOf } from './paths.js';
 import { settled } from './settle.js';
 import * as M from './navigator-mind.js';
 import { FIRST } from './navigator-first.js';
@@ -114,13 +114,27 @@ function question(again) {
   $('.nans').onclick = e => { const b = e.target.closest('.nopt'); if (b) done(q.o[+b.dataset.j] === q.right ? 'yes' : 'no', b); }; $('.nskip').onclick = e => done('skip', e.currentTarget);
 }
 
+/* ---------- where to begin ---------- */
+// The course, and the very chapter of it. A course that needs everyday Chinese first begins with Summit.
+let CAMPD = null; const chapters = () => camp().then(d => { CAMPD = d; }, () => {});
+function begin() {
+  const s = saved(), want = courseOf(s.c || M.fits(s.why, s.min || 30)), need = M.NEEDS[want.id] > s.words, c = need ? courseOf('summit') : want, i = M.startIn(c, s.words).stage, S = c.stages[i];
+  const list = S.camp ? CAMPD?.chapters.map((x, k) => ({ ...x, id: 'b' + (k + 1) })) : S.live ? D.units.map(u => ({ id: u.id, en: u.en, stops: true })) : null;
+  return { c, S, need, want, ...M.chapterIn(c, s.words, chaptersOf(c, i), list) };
+}
+function depart(b) { choose(b.c.id); if (b.c.id === 'summit') toStage(b.S.camp || !b.S.live && b.stage < 3 ? 1 : 5); setOption('from', b.live ? b.id : ''); keep({ on: Date.now() }); sfx('unit'); location.hash = 'learn'; }
+const beginCard = (b, act) => `<${act ? 'button' : 'div'} class="ncourse nbeg"><img src="${picture(b.c)}" alt=""><span><small>Start here</small><b>${esc(b.c.name)} · ${esc(b.S.name)}</b><i>Chapter ${b.n}${b.name ? ` · ${esc(b.name)}` : ''}</i></span></${act ? 'button' : 'div'}>`;
+
 /* ---------- where you stand ---------- */
 async function result() {
+  const come = chapters();
   const lv = V.lv, words = M.wordsAt(lv), n = M.passed(lv), from = { ...now }; const T = Object.entries(V.tally);
   keep({ lv: +lv.toFixed(2), words, t0: Date.now(), why: V.ask.why, c: null, ts: T });
   screen('result', `${dial('<small>You are at</small><b class="nlvl"></b><span class="nwords num"></span>')}
-    <div class="nres">${T.length ? `<ul class="nskill">${T.map(([k, [a, b]]) => `<li><span>${k}</span><i style="--p:${a / b}"></i><em class="num">${a} of ${b}</em></li>`).join('')}</ul>` : ''}<button class="btn main wide nnext">Choose where to go</button>${V.miss.length ? `<button class="btn wide nmiss">Words to look at<em class="num">${V.miss.length}</em></button>` : ''}</div>`, { back: false });
-  $('.nnext').onclick = () => { first(); way(); }; const m = $('.nmiss'); if (m) m.onclick = missed;
+    <div class="nres"><div class="nrec"></div>${T.length ? `<ul class="nskill">${T.map(([k, [a, b]]) => `<li><span>${k}</span><i style="--p:${a / b}"></i><em class="num">${a} of ${b}</em></li>`).join('')}</ul>` : ''}${V.miss.length ? `<button class="btn wide nmiss">Words to look at<em class="num">${V.miss.length}</em></button>` : ''}</div>`, { back: false });
+  first(); await come; if (V.at !== 'result') return; const b = begin();
+  $('.nrec').innerHTML = `${beginCard(b)}${b.live ? '' : '<p class="cosoon">This chapter is being made</p>'}<button class="btn main wide ngo1">${b.live ? 'Start lesson' : 'Goal and date'}</button>${b.live ? '<button class="btn wide nnext">Goal and date</button>' : ''}`;
+  $('.ngo1').onclick = () => b.live ? depart(b) : way(); const nx = $('.nnext'); if (nx) nx.onclick = way; const m = $('.nmiss'); if (m) m.onclick = missed;
   Object.assign(now, from); set(now.v, now.w); const L = $('.nlvl'), W = $('.nwords'); L.textContent = M.levelText(n);
   await move(lv, .02, 1500, e => { W.textContent = words ? `about ${Math.round(words * e / 10) * 10 || 0} words` : 'The best place to start'; });
   $('.n-result')?.classList.add('set'); if (words) W.textContent = `about ${words.toLocaleString('en')} words`; sfx('unit'); try { navigator.vibrate?.([10, 50, 18]); } catch { /* not allowed here */ }
@@ -136,7 +150,7 @@ function first() { const s = saved(), id = M.fits(s.why, s.min || 30), c = cours
 const when = d => { const t = new Date(Date.now() + d * DAY); return d > 330 ? t.toLocaleDateString('en-US', { month: 'long', year: 'numeric' }) : t.toLocaleDateString('en-US', { month: 'long', day: 'numeric' }); };
 function way() {
   const { s, c, gs, g } = R(); if (!g) { keep({ c: 'horizon', g: null }); if (c.id !== 'horizon') return way(); }
-  const st = M.startIn(c, s.words), S = c.stages[st.stage], need = M.NEEDS[c.id] > s.words, i = M.EFFORT.indexOf(s.min);
+  const b = begin(), S = b.S, need = b.need, i = M.EFFORT.indexOf(s.min); if (!CAMPD) chapters().then(() => { if (CAMPD && V.at === 'way') way(); });
   screen('way', `<h1 class="nwt">Your way</h1><p class="narr"><small>You arrive</small><b></b><span></span></p>
     <div class="neff" role="slider" tabindex="0" aria-label="Time a day" aria-valuemin="0" aria-valuemax="${M.EFFORT.length - 1}" style="--i:${Math.max(0, i)};--m:${M.EFFORT.length - 1}"><b class="num"></b><div class="nef"><i class="nel"></i>${M.EFFORT.map((_, k) => `<u style="--k:${k}"></u>`).join('')}</div></div>
     <div class="nset"><button class="btn ngoal"><small>Goal</small><b>${esc(g.name)}</b>${icon('down')}</button><button class="btn nby"><small>Arrive by</small><b>${s.by ? dateText(s.by) : 'Any day'}</b>${icon('calendar')}</button></div>
@@ -144,26 +158,26 @@ function way() {
     <a class="ncourse" href="#courses.${c.id}"><img src="${picture(c)}" alt=""><span><small>Your course</small><b>${esc(c.name)}</b><i>${esc(c.how)}</i></span></a>
     <button class="btn wide nother">Another course</button>
     <ol class="nroute"></ol>
-    <div class="ngo"><button class="btn main wide nstart">${need ? 'Start with Summit' : `Start at ${S.live && !S.camp ? 'Chapter 1' : esc(S.name)}`}</button>${need || !S.live ? `<p class="cosoon">${need ? `${esc(c.name)} begins once you know about 1,000 words. ` : ''}${need ? '' : 'Lessons for this part are being made'}</p>` : ''}<button class="btn wide nredo">Take the test again</button></div>`, { back: false });
+    <div class="ngo"><button class="btn main wide nstart">${b.live ? `Start at ${esc(S.name)}, Chapter ${b.n}` : `Go to ${esc(b.c.name)}`}</button>${need || !b.live ? `<p class="cosoon">${need ? `${esc(c.name)} begins once you know about 1,000 words. ` : ''}${b.live ? '' : `${esc(S.name)}, Chapter ${b.n} is being made`}</p>` : ''}<button class="btn wide nredo">Take the test again</button></div>`, { back: false });
   paint(); slide($('.neff'));
   $('.ngoal').onclick = async () => { const v = await pickChoice({ title: 'Goal', groups: [{ items: gs.map(x => ({ v: String(x.i), t: x.name, sub: x.can })) }], value: String(g.i) }); if (v != null) { keep({ g: +v }); refit(); way(); } };
   $('.nby').onclick = async () => { const v = await pickDate({ title: 'Arrive by', value: s.by || '', min: today(Date.now() + 7 * DAY), max: today(Date.now() + 3650 * DAY), clear: !!s.by }); if (v == null) return; keep({ by: v }); refit(); way(); };
   $('.nother').onclick = async () => { const v = await pickChoice({ title: 'Course', groups: [{ items: COURSES.filter(x => M.goals(x, s.words).length).map(x => ({ v: x.id, t: x.name, sub: x.for })) }], value: c.id }); if (v != null && v !== c.id) { const a = M.goals(courseOf(v), s.words); keep({ c: v, g: a[Math.min(a.length - 1, 1)].i }); refit(); way(); } };
-  $('.nstart').onclick = () => { choose(need ? 'summit' : c.id); if (need || c.id === 'summit') toStage(need ? 1 : S.camp ? 1 : 5); keep({ on: Date.now() }); sfx('unit'); location.hash = 'learn'; };
+  $('.nstart').onclick = () => depart(b);
   $('.nredo').onclick = () => { V.ask = {}; ask(0); };
   $('.nsoon').onclick = e => { const f = e.target.closest('[data-g]'); if (f) { keep({ g: +f.dataset.g }); refit(); return way(); } const b = e.target.closest('[data-m]'); if (!b) return; const re = b.dataset.c !== c.id, a = courseOf(b.dataset.c); keep({ min: +b.dataset.m, ...(re ? { c: b.dataset.c, g: a.stages.findIndex(x => x.words >= g.words) } : {}) }); if (re) way(); else { const el = $('.neff'); el.style.setProperty('--i', M.EFFORT.indexOf(+b.dataset.m)); paint(); } };
 }
 // a date asks for so much a day: the effort follows it, to the next step that is enough
 function refit() { const { s, c, g } = R(); if (!s.by || !g) return; const m = M.minutesFor(c.id, s.words, g.words, Math.round((Date.parse(s.by) - Date.now()) / DAY)); keep({ min: m ? M.EFFORT.find(x => x >= m) : M.EFFORT.at(-1) }); }
 function paint() {
-  const { s, c, g } = R(), d = M.daysFor(c.id, s.words, g.words, s.min), box = $('.n-way'); if (!box) return;
+  const { s, c, g } = R(), b = begin(), d = M.daysFor(c.id, s.words, g.words, s.min), box = $('.n-way'); if (!box) return;
   $('.narr b', box).textContent = when(d); const late = s.by && Date.now() + d * DAY > Date.parse(s.by) + 3 * DAY, early = s.by ? Math.round((Date.parse(s.by) - Date.now()) / DAY) - d : 0;
   $('.narr span', box).textContent = !s.by ? `about ${M.span(d)} from now` : late ? `${M.span(-early)} after ${dateText(s.by)}` : early > 6 ? `${M.span(early)} early` : 'on time'; $('.narr', box).classList.toggle('late', !!late);
   const el = $('.neff', box), t = M.timeText(s.min); $('b', el).textContent = `${t} a day`; el.setAttribute('aria-valuenow', M.EFFORT.indexOf(s.min)); el.setAttribute('aria-valuetext', t + ' a day');
   const more = M.sooner(c.id, s.words, g.words, s.min), fit = late ? M.goals(c, s.words).filter(x => x.i < g.i && Date.now() + M.daysFor(c.id, s.words, x.words, s.min) * DAY <= Date.parse(s.by)).at(-1) : null;
   $('.nsoon', box).innerHTML = (fit ? `<button class="nopt" data-g="${fit.i}"><span><b>${esc(fit.name)} by ${dateText(s.by)}</b><small>${M.timeText(s.min)} a day</small></span>${icon('flag')}</button>` : '') + more.map(o => `<button class="nopt" data-m="${o.min}" data-c="${o.course}"><span><b>${M.span(o.days)} sooner</b><small>${o.course !== c.id ? esc(courseOf(o.course).name) + ', ' : ''}${M.timeText(o.min)} a day</small></span>${icon('bolt')}</button>`).join('');
   const st = M.startIn(c, s.words), S = c.stages[st.stage], stops = c.stages.slice(st.stage, g.i + 1);
-  $('.nroute', box).innerHTML = `<li class="here"><i></i><span><b>Today</b><small>${M.levelText(M.passed(s.lv))}${s.words ? ` · about ${s.words.toLocaleString('en')} words` : ''}</small></span></li>` + stops.map((x, k) => `<li class="${st.stage + k === g.i ? 'nlast' : ''}"><i></i><span><b>${esc(x.name)}</b><small>${esc(x.can)}</small></span><em>${when(M.daysFor(c.id, s.words, x.words, s.min))}</em></li>`).join('');
+  $('.nroute', box).innerHTML = `<li class="here"><i></i><span><b>Today</b><small>${M.levelText(M.passed(s.lv))}${s.words ? ` · about ${s.words.toLocaleString('en')} words` : ''}</small></span></li><li class="nstn"><i></i><span><b>${esc(b.S.name)}, Chapter ${b.n}</b><small>${esc(b.name)}</small></span></li>` + stops.map((x, k) => `<li class="${st.stage + k === g.i ? 'nlast' : ''}"><i></i><span><b>${esc(x.name)}</b><small>${esc(x.can)}</small></span><em>${when(M.daysFor(c.id, s.words, x.words, s.min))}</em></li>`).join('');
 }
 function slide(el) {
   const N = M.EFFORT.length - 1; let g = null;

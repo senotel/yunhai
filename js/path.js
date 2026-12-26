@@ -88,7 +88,7 @@ export function learn() {
   main.innerHTML = `<div class="learn"><div class="yh" aria-hidden="true"><i class="ymk"></i><b>Yunhai</b></div><header class="hud"><button class="hm" tabindex="-1" aria-label="Yunhai. Back to the top"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="5.75" stroke-linecap="round" stroke-linejoin="round" d="M22.5 12H41.5M6 26H58M31 26L16.9 46.9Q13.5 52 18.5 52H47.3A8.2 8.2 0 1 0 43.77 36.4A12.5 12.5 0 0 0 41.1 26"/></svg></button><button class="badge glass" aria-label="Unit ${t.n}, ${esc(t.en)}. Open the course"><span class="num"><i>${esc(t.en)}</i><b>Unit ${t.n}</b></span>${icon('right')}</button><span class="sp"></span>
     <a href="#streak" class="chip glass c-fl${st ? '' : ' cold'}" aria-label="Streak: ${st} day${st === 1 ? '' : 's'} in a row">${icon('flame')}${st}</a><a href="#xp" class="chip glass c-xp${up ? ' up' : ''}" aria-label="${pts} experience points">${icon('bolt')}${pts.toLocaleString()}</a></header>${daySlip()}
     <div class="roads">${R.outline.map((o, i) => `<section class="usec" data-n="${o.n}"><div class="utitle"><small class="num">${camp ? 'Base Camp · ' : ''}Unit ${o.n} of ${o.of || R.outline.length}</small><h1>${esc(o.en)}</h1><p lang="zh-CN">${esc(o.zh)}</p></div>${o === mine ? `<div class="planp">${planCard(false)}</div>` : ''}<div class="path" style="width:${G.W}px;height:${tall(o)}px${fx && (o === t || o === mine) ? ';--rdd:1.5s' : ''}">${o === t || o === mine ? road(o, now, from, fx) : ''}</div>${finish(o, R.outline[i + 1])}</section>`).join('')}${camp ? ledge() : ''}</div>${aside(t, now, u)}
-    ${u ? `<a class="btn main tohere off" href="#${now}">${hasPlace(now) ? 'Carry on' : 'Start lesson'}</a>` : ''}</div>`;
+    ${u ? `<a class="btn main tohere" href="#${now}">${hasPlace(now) || nodeIds(u).some(done) ? 'Continue lesson' : 'Start lesson'}</a>` : ''}</div>`;
   const roads = $('.roads'), sec = n => $(`.usec[data-n="${n}"]`, roads), topOf = el => el.getBoundingClientRect().top + scrollY;
   // a unit's chapters are drawn when it comes near and put away when it is far; the unit you are in always stays
   if (camp) drawRoad($('.roads'));
@@ -128,7 +128,7 @@ export function learn() {
   path.onpointerdown = e => { const b = e.target.closest('.stop'); if (!b || e.button) return; b.classList.add('dn'); const up = () => { b.classList.remove('dn'); ['pointerup', 'pointercancel'].forEach(x => removeEventListener(x, up)); }; ['pointerup', 'pointercancel'].forEach(x => addEventListener(x, up)); };
   path.onclick = e => { const b = e.target.closest('[data-id]'); if (b) bubble(b); else if (!e.target.closest('.bub1')) shut(); };
   path.onkeydown = e => { const b = e.key === 'Escape' && $('.bub1:not(.bye)'); if (b) { shut(); $(`.stop[data-id="${b.dataset.for}"]`)?.focus(); } };
-  const here = $('.stop.here,.stop.soon'), mid = () => here.getBoundingClientRect().top + scrollY - innerHeight * .5, jump = $('.tohere');
+  const here = $('.stop.here,.stop.soon'), mid = () => here.getBoundingClientRect().top + scrollY - innerHeight * .5;
   // Open at the very top while the next stop is on the first screen, so the unit's title is read first. Further down, centre the stop,
   // then make sure no title is left half under the pills: it sits clear below them.
   if (t !== mine) scrollTo(0, Math.max(0, t.n === 1 ? 0 : topOf($('.utitle', sec(t.n))) - 92));   // back to the unit you were looking at
@@ -158,11 +158,7 @@ export function learn() {
     if (p) $('.ymark').animate(Array.from({ length: 25 }, (_, i) => { const q = p.getPointAtLength(n * i / 24); return { translate: `${q.x - end.x}px ${q.y - end.y}px` }; }), { duration: 700, delay: 750 + wait, easing: 'cubic-bezier(.6,0,.3,1)', fill: 'backwards' });
     setTimeout(() => { if (here.isConnected) here.className = 'stop here land'; }, 1300 + wait);
   }
-  if (jump) {
-    // whether the place you are at is on screen: an observer says so when it changes, nothing is measured while the page scrolls
-    if (here && self.IntersectionObserver) { const io = new IntersectionObserver(es => { if (!jump.isConnected) return io.disconnect(); const e = es.at(-1); jump.classList.toggle('off', e.isIntersecting); }, { rootMargin: '40px 0px -60px 0px' }); io.observe(here); }
-    else { jump.classList.toggle('off', false); }
-  }
+  // one button at a time: once a stop is pressed its own button takes over, and the pill comes back when that is put away (css/path.css)
   // the section's photographs arrive on their own and develop over the small ones already hanging
   loadTheme(t.n).then(th => { TH[t.n] = th; }).catch(() => {});
 }

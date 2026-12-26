@@ -14,6 +14,7 @@ import { $, $$, D, main, esc, say, slow, pos, toast, openSheet, glide } from './
 import { C, flag, setFlag, looked } from './cloud-store.js';
 import { loadLex, levelName } from './cloud-lex.js';
 import { make } from './cloud-dictfb.js';
+import { number, pieces } from './numbers.js';
 import { zline, lv, lookup, starFor, isStar, isKnown, courseWord } from './cloud-ui.js';
 
 let P = null;
@@ -28,6 +29,12 @@ const fail = again => { const b = $('.dres') || $('.dbody'); if (!b) return; b.i
 
 // corrections: a tap puts one in the search field
 const meant = fixes => `<p class="dfix"><span>Did you mean</span>${(fixes || []).filter(f => f.kind !== 'words').map(f => `<button class="btn small" data-fix="${esc(f.q)}">${esc(f.q)}</button>`).join('')}</p>`;
+
+// a number, a price, a time: how it is said, above whatever else is found. Nothing to choose, it is simply recognized
+const count = q => {
+  const r = number(q); if (!r) return ''; const line = (zh, cls = '') => `<span class="nmz${cls}" lang="zh-CN">${pieces(zh).map(([t, p]) => `<span><small>${esc(p)}</small><b>${esc(t)}</b></span>`).join('')}</span>`;
+  return `<section class="nmc" data-long="${[...r.zh].length > 60 ? 2 : [...r.zh].length > 11 ? 1 : 0}"><p class="nmn num">${esc(r.n)}</p>${line(r.zh)}${r.cut ? `<p class="nmk num">${r.cut.map(([d, u]) => `<span>${d}<b lang="zh-CN">${u}</b></span>`).join('')}</p>` : ''}<div class="says">${say('#' + r.zh)}${slow('#' + r.zh)}</div>${r.also.map(([t, z]) => `<div class="nma"><small>${esc(t)}</small>${line(z, ' s')}${say('#' + z)}</div>`).join('')}</section>`;
+};
 
 /* ---------- your words ---------- */
 const MINE = {
@@ -45,7 +52,7 @@ function home() {
   main.innerHTML = `<div class="page subp cl tin cdict">${top('Dictionary', { back: '#cloud' })}
     <label class="search">${icon('search')}<input id="dfind" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="${ANY}" aria-label="Search the dictionary" value="${esc(ui.q)}"><button class="clr ib" type="button" aria-label="Clear search" hidden>${icon('x')}</button></label>
     <div class="seg dparts" role="group" aria-label="Search in" style="--n:3;--i:0" data-none>${PARTS.map(([v, t]) => `<button data-part="${v}" aria-pressed="false">${t}</button>`).join('')}</div>
-    <div class="dres" aria-live="polite"></div></div>`;
+    <div class="dnum" aria-live="polite"></div><div class="dres" aria-live="polite"></div></div>`;
   const find = $('#dfind'), res = $('.dres'), fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
   const idle = d => {
     const rec = C.recent.slice(0, 8), n = k => MINE[k][4]().length;
@@ -64,6 +71,7 @@ function home() {
     const q = find.value.trim(); ui.q = find.value; $('.clr').hidden = !q; const t = ++turn, part = partOf(q), kind = part === 'zh' ? undefined : part || undefined; light(part); find.placeholder = PARTS.find(p => p[0] === ui.part)?.[2] || ANY; const alt = other(q, part), lost = kind && DICT.kinds?.(q)?.[kind === 'en' ? 'pinyin' : 'en'] === 2;   // a word of the other part, not a mistake
     // the commonest words answer at once; the whole dictionary replaces them when it takes longer than a blink
     if (!q) { DICT.core().then(() => { if (t === turn && res.isConnected) idle(DICT); }).catch(() => {}); return void api().then(d => { if (d !== DICT && t === turn && res.isConnected) idle(d); }, () => { if (t === turn && res.isConnected) fail(paint); }); }
+    const nm = count(q), nb = $('.dnum'); if (nb.innerHTML || nm) nb.innerHTML = nm; if (nm && !ZH.test(q)) { res.innerHTML = ''; light(''); return; }
     // while someone types, only the quick answer; the full one once the typing rests
     const full = new Promise(r => setTimeout(r, DICT.quick(q, 40, kind)?.length ? 120 : 0)).then(() => t === turn ? api().then(d => d.search(q, { limit: 40, kind })) : new Promise(() => {})); let done = false, up = []; full.then(() => { done = true; }, () => {});
     const soon = () => { if (done || t !== turn || !res.isConnected) return; const h = DICT.quick(q, 40, kind) || exact(q).slice(0, 40).map(w => ({ w: w.w, p: w.p, g: w.g, level: 5 })); if (!h?.length) return;
@@ -73,7 +81,7 @@ function home() {
     };
     soon(); if (!DICT.quick(q, 1, kind)) DICT.core().then(soon, () => {});
     // nothing begins like this: what was probably meant is there just as fast, with the words it finds
-    const mended = m => { res.innerHTML = `${meant(m.fixes)}${other(q, part, true)}${m.hits.length ? `<ul class="nodes wl">${m.hits.slice(0, 40).map(row).join('')}</ul>` : ''}`; };
+    const mended = m => { res.innerHTML = `${nm ? '' : meant(m.fixes)}${other(q, part, true)}${m.hits.length ? `<ul class="nodes wl">${m.hits.slice(0, 40).map(row).join('')}</ul>` : ''}`; };
     if (!up.length && !lost && !DICT.spelt(q)) { const m = DICT.mend(q, 40, ui.part ? kind : undefined); if (m) mended(m); }
     let r; try { r = await full; } catch { if (t === turn && res.isConnected && !$('.wl', res)) fail(paint); return; }
     if (t !== turn || !res.isConnected) return;
@@ -87,6 +95,7 @@ function home() {
     }
     if (r.hits.length) { res.innerHTML = `${r.kind === 'en' && !DICT.spelt(q) ? meant(DICT.mend(q, 40, ui.part ? kind : undefined)?.fixes) : ''}<p class="tot num"><span>${(r.hits.length + r.more).toLocaleString()} ${r.hits.length + r.more === 1 ? 'match' : 'matches'}</span>${alt}</p><ul class="nodes wl">${r.hits.map(row).join('')}</ul>${r.more ? `<p class="fine dmore">Showing the best ${r.hits.length}. Type more to narrow it down.</p>` : ''}`; more2(); }
     else if (r.near?.length && !lost) mended(DICT.mend(q, 40, ui.part ? kind : undefined) || { fixes: r.fixes || [], hits: r.near });
+    else if (nm) res.innerHTML = '';
     else res.innerHTML = `<div class="blank"><h2>No match for “${esc(q)}”</h2>${other(q, part, true)}<a class="btn small" href="#cloud.translate">Translate it</a></div>`;
   };
   // a part chosen by hand stays chosen; the lit one, tapped again, goes back to finding out by itself

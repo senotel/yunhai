@@ -60,6 +60,19 @@ async function clip(text) {
   if (urls.size > 80) { const [k, old] = urls.entries().next().value; urls.delete(k); URL.revokeObjectURL(old); }
   return u;
 }
+// A number has no recording of its own: it is put together from recorded pieces (四百, 五十六, 万 …), each cut close, the last one with
+// the fall that ends a phrase (its key ends in a full stop). voice/num.mp3, data/voice18.json; made by tools/numbers.py.
+let ctx = null; const pcm = new Map();
+async function joined(zh, gap = 0) {
+  if (urls.has(zh + gap)) return urls.get(zh + gap); await loadVoice(18); const { sounds } = await import('./numbers.js'), ps = sounds(zh.slice(1)); ctx ||= new OfflineAudioContext(1, 1, 24000);
+  const parts = await Promise.all(ps.map(async (p, i) => { const k = '#' + p + (i === ps.length - 1 ? '.' : ''), c = clips[k] || clips['#' + p]; if (!c) throw new Error(k); if (!pcm.has(k)) { const b = await ctx.decodeAudioData((await bytes(pack(c[0]), c[1], c[2])).buffer), x = b.getChannelData(0); let a = 0, z = x.length - 1; while (a < z && Math.abs(x[a]) < .006) a++; while (z > a && Math.abs(x[z]) < .006) z--; pcm.set(k, x.slice(Math.max(0, a - 120), z + 240)); } return pcm.get(k); }));
+  const G = i => Math.round(24000 * (gap + (/[万亿点负]/.test(ps[i]) ? .07 : -.012))), out = new Float32Array(parts.reduce((n, x, i) => n + x.length + Math.max(0, G(i)), 2400)); let at = 480;
+  parts.forEach((x, i) => { const f = 240; for (let k = 0; k < x.length; k++) out[at + k] += x[k] * Math.min(1, k / f, (x.length - k) / f); at += x.length + G(i); });
+  const n = Math.min(out.length, at + 1200), v = new DataView(new ArrayBuffer(44 + n * 2)), t = (o, s) => [...s].forEach((c, i) => v.setUint8(o + i, c.charCodeAt(0)));
+  t(0, 'RIFF'); v.setUint32(4, 36 + n * 2, true); t(8, 'WAVEfmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true); v.setUint32(24, 24000, true); v.setUint32(28, 48000, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); t(36, 'data'); v.setUint32(40, n * 2, true);
+  for (let i = 0; i < n; i++) v.setInt16(44 + i * 2, Math.max(-1, Math.min(1, out[i])) * 32767, true);
+  const u = URL.createObjectURL(new Blob([v.buffer], { type: 'audio/wav' })); urls.set(zh + gap, u); return u;
+}
 // One player for everything: phones only let a sound start by itself once a tap has started this same player.
 const player = new Audio(); player.preservesPitch = player.webkitPreservesPitch = true;
 const SILENCE = 'data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==';
@@ -88,6 +101,10 @@ async function one(text, slow) {
   text = text.replace(/\s/g, ''); stop();
   const mine = turn, ended = new Promise(r => { settle = r; }); let rate = +state.opt.speed || 1;
   try {
+    if (text[0] === '#') {
+      const u = await joined(text, slow ? .16 : 0); if (mine !== turn) return; told(text.slice(1), 'clip'); player.src = u; player.playbackRate = player.defaultPlaybackRate = Math.max(.5, Math.min(2, rate * (slow ? .88 : 1)));
+      player.onended = player.onerror = () => { if (mine === turn) settle?.(); }; await player.play(); return ended;
+    }
     if (text.includes('|')) { await loadVoice(0); if (mine !== turn) return; if (!clips[text]) text = text.split('|')[0]; }
     if (!clips[text]) { await everyVoice(); if (mine !== turn) return; }      // a word of another chapter: in a review, a set of cards, the dictionary
     const real = slow && clips['~' + text];   // spoken slowly by the same voice, not stretched
@@ -101,7 +118,7 @@ async function one(text, slow) {
       await player.play(); return ended;
     }
   } catch (e) { if (mine !== turn || e?.name === 'NotAllowedError') return; }
-  text = text.split('|')[0]; told(text, voice || claudeVoice ? 'device' : 'none');
+  text = text.split('|')[0].replace('#', ''); told(text, voice || claudeVoice ? 'device' : 'none');
   if (voice) {
     const u = new SpeechSynthesisUtterance(text);
     u.voice = voice; u.lang = voice.lang; u.rate = rate * 0.95; u.onend = u.onerror = () => { if (mine === turn) settle?.(); };

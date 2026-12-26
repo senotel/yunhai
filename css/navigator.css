@@ -55,3 +55,4 @@ body:has(.nvg) nav#tabs,body:has(.nvg) .brand{display:none}
 .navm{width:46px;height:46px;flex:none;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round}.navm .p{stroke:var(--tint)}.navm circle{fill:currentColor;stroke:none}
 @media(max-height:700px){.n-test .ndial{width:min(170px,46vw)}.nstim{min-height:92px;padding-bottom:8px}.nzh{font-size:40px}.nopts{gap:9px}.nopt{min-height:54px}.nans .nopt{min-height:52px}.nskip{margin-top:12px}.nstep{font-size:34px}.nask{gap:20px}.nsnd{width:84px;height:84px}}
 @media(prefers-reduced-motion:reduce){.nvg *{animation:none!important;transition:none!important}}
+.nrec{display:grid;gap:12px;margin-bottom:10px}.nbeg{margin:0;cursor:default}.nrec .cosoon{margin:0;text-align:center}
