@@ -45,7 +45,7 @@ def chapter(c, n):
         if a == 'order': s = L[r[0]]; t = [x for x in s['t'] if HAN.search(x)]; return {'type': a, 'k': has(r[0]), 's': s, 'tiles': t + [x for x in seen or c['words'] if x not in t and not any(x in y or y in x for y in t)][-2:]}
         if a in ('speak', 'speak2'): return {'type': 'speak', 'k': key(r[0]), 's': L[r[1]], 'pass': 2 if a == 'speak2' else 1}
         if a == 'write': return {'type': a, 'k': key(r[0]), 'c': r[0][0], 'all': 1, 'stage': 'word'} if r[1] == 'all' else [{'type': a, 'k': key(r[0]), 'c': r[1], 'stage': s} for s in ('trace', 'fade', 'memory')]
-        if a == 'spell': ks = list(dict.fromkeys(r[0])); more = [x for w in c['words'] for x in w if x not in ks]; return {'type': a, 'k': key(r[0]), 'keys': ks + list(dict.fromkeys(more))[:7 - len(ks)]}
+        if a == 'spell': ks = list(r[0]); more = [x for w in c['words'] for x in w if x not in ks]; return {'type': a, 'k': key(r[0]), 'keys': ks + list(dict.fromkeys(more))[:7 - len(ks)]}
         if a == 'gist': return {'type': a, 'of': key(r[0]), 'k': key(r[0]), 'dir': 'en', 'opts': [key(x) for x in r]}
         if a == 'tone': return {'type': a, 's': marked(r[0][:-1], int(r[0][-1])), 'n': int(r[0][-1]), 'of': [int(x) for x in (r[1] if len(r) > 1 else '1234')], 'all': [marked(r[0][:-1], i) for i in range(1, 5)]}
         if a in ('show', 'scene'): assert r[0] in c[a + 's'], q; return {'type': a, 'n': r[0]}

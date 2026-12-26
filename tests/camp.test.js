@@ -39,3 +39,6 @@ test('every stop of the journey opens on a place that is drawn, and so does ever
   const { PLACES } = await import('../js/journey-art.js');
   for (const c of made) { for (const s of c.stops) { const a = s.q.find(q => q.type === 'arrive'); assert.ok(a && s.q.indexOf(a) < 2, s.t); const x = c.places[a.n]; assert.ok(PLACES[x.art], x.art); assert.ok(x.go.length <= 22, x.go); } for (const s of Object.values(c.scenes)) assert.ok(PLACES[s.art], s.art); }
 });
+test('every word can be written with the keys that are there, a doubled character too', () => {
+  for (const c of made) for (const s of c.stops) for (const q of s.q) if (q.type === 'spell') { const left = [...q.keys]; for (const ch of q.k.slice(2)) { const i = left.indexOf(ch); assert.ok(i >= 0, q.k); left.splice(i, 1); } }
+});

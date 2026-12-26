@@ -74,3 +74,10 @@
 /* a second quick tap on the last button of a stop must not press what has just come up in its place */
 .endf{animation:s-hold .4s linear}@keyframes s-hold{from,to{pointer-events:none}}
 .uh .alv{aspect-ratio:2;overflow:hidden}.alv canvas{width:100%;height:100%;object-fit:cover;object-position:50% 46%;display:block}
+body:not(.playing) nav#tabs{animation:s-hold .4s linear}
+/* the scene gives up its picture before it hides an answer */
+@media(max-height:760px){.is-scene:not(:has(.talk)) .hero-pic.scp{height:clamp(54px,100dvh - 580px,230px)}.is-scene:has(.talk) .hero-pic.scp{height:clamp(54px,100dvh - 664px,230px)}.is-scene .qq.big{margin-block:8px}}
+@media(max-height:660px){.is-scene:has(.talk) .hero-pic.scp{display:none}}
+@media(max-height:600px){.is-pairs .pairs{gap:8px}.is-pairs .pairs button{min-height:48px!important;padding-block:4px}.is-tone .opts{gap:6px}.is-tone .stim{min-height:0;padding-block:2px}.is-tone .opts.tns button{min-height:80px;padding-block:8px}.is-pairs .pairs{grid-auto-rows:minmax(46px,1fr)}.is-pairs .pairs b{font-size:21px}.is-scene .opts button{min-height:50px!important}.is-scene .opts{gap:6px}}
+html:has(body.playing){scroll-padding:70px 0 116px}
+@media(max-width:345px){.pane .ask{font-size:20px}.shw.snug .shz b,.as-tones .shz b{font-size:26px}.as-tones .shi{padding-block:8px}}

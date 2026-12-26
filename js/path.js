@@ -169,7 +169,7 @@ export function learn() {
 const shut = () => { const b = $('.bub1:not(.bye)'); if (b) { b.classList.add('bye'); setTimeout(() => b.remove(), 160); } $$('.stop.sel').forEach(x => x.classList.remove('sel')); };
 function bubble(el) {
   const id = el.dataset.id, was = $('.bub1:not(.bye)'), again = was?.dataset.for === id; shut(); if (again) return;
-  const u = D.unit[id.split('.')[0]], n = nodeOf(id), x = parseFloat(el.style.left), d = state.done[id], b = document.createElement('div'), bx = Math.max(-6, Math.min(G.W - 326, x - 166));
+  const u = D.unit[id.split('.')[0]], n = nodeOf(id), x = parseFloat(el.style.left), d = state.done[id], b = document.createElement('div'), wide = Math.min(332, innerWidth - 24), lo = Math.min(-6, (G.W - wide) / 2), bx = Math.max(lo, Math.min(G.W - wide - lo, x - wide / 2));
   // every stop has a name of its own: a lesson and its practice are named by the words they teach
   const ws = n.type === 'lesson' && TH[u.th]?.units.find(v => v.id === u.id)?.lessons[+n.n[1] - 1]?.words;
   const title = n.type === 'grammar' ? `<span lang=\"zh-CN\">${esc(nodeTitle(u, n))}</span><em class=\"gen\">${esc(u.g.find(g => g.n === n.n)?.en || '')}</em>` : n.type === 'talk' || n.type === 'story' ? esc(nodeTitle(u, n)) : n.type === 'characters' ? `<span lang="zh-CN">${esc([...u.c].join(' '))}</span>` : ws ? `<span class="ws" lang="zh-CN">${ws.map(k => esc(D.byKey[k]?.w || k)).join(' ')}</span>` : esc(u.en);

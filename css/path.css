@@ -50,7 +50,7 @@
 .uh.far .photo img{animation:none;translate:none}}}
 
 /* the stop's bubble grows out of the stop: kind, title, where you stand, one button */
-.bub1{position:absolute;z-index:6;width:332px;padding:16px 18px 18px;border-radius:var(--r-lg);background:light-dark(#1b1b1d,#f6f6f7);color:light-dark(#fff,#111112);box-shadow:inset 0 1px 0 #ffffff2e,0 24px 44px -18px var(--shade),0 2px 6px light-dark(#10111426,#0006);transform-origin:var(--x) -12px;animation:p-grow .4s var(--spring-soft)}
+.bub1{position:absolute;z-index:6;width:min(332px,100vw - 24px);padding:16px 18px 18px;border-radius:var(--r-lg);background:light-dark(#1b1b1d,#f6f6f7);color:light-dark(#fff,#111112);box-shadow:inset 0 1px 0 #ffffff2e,0 24px 44px -18px var(--shade),0 2px 6px light-dark(#10111426,#0006);transform-origin:var(--x) -12px;animation:p-grow .4s var(--spring-soft)}
 @keyframes p-grow{from{transform:scale(.5);opacity:0}}.bub1.bye{opacity:0;transform:scale(.86);transition:transform .16s var(--ease-in),opacity .16s}
 .bub1::before{content:"";position:absolute;top:-8px;left:var(--x);width:20px;height:20px;margin-left:-10px;border-radius:4px;background:inherit;rotate:45deg;clip-path:polygon(0 0,100% 0,0 100%)}
 .bub1 small,.bub1>span{display:flex;align-items:center;gap:7px;font-size:var(--t-sm);opacity:.72}.bub1 small .ic{width:18px;height:18px}

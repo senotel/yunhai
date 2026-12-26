@@ -45,7 +45,7 @@ export function drawRoad(host) {
 }
 export function alive(el, cv, art, strip) {
   import('./journey-art.js').then(A => {
-    const box = cv.parentNode; if (!box?.isConnected) return; const W = box.clientWidth, H = strip ? W * 1.45 : box.clientHeight, q = Math.min(devicePixelRatio || 1, 2); cv.width = W * q; cv.height = H * q; const g = cv.getContext('2d'), kit = A.studio(W, H, q), s = A.silk(), own = {}, calm = matchMedia('(prefers-reduced-motion:reduce)').matches; let t0 = performance.now(), last = t0, hand = null, x0 = 0, at;
+    const box = cv.parentNode; if (!box?.isConnected || !box.clientWidth || !box.clientHeight) return; const W = box.clientWidth, H = strip ? W * 1.45 : box.clientHeight, q = Math.min(devicePixelRatio || 1, 2); cv.width = W * q; cv.height = H * q; const g = cv.getContext('2d'), kit = A.studio(W, H, q), s = A.silk(), own = {}, calm = matchMedia('(prefers-reduced-motion:reduce)').matches; let t0 = performance.now(), last = t0, hand = null, x0 = 0, at;
     const go = now => { if (!cv.isConnected || el.closest('.out')) return; const dt = Math.min(.05, Math.max(0, now - last) / 1000); last = now; own.vx = (own.vx || 0) * .96; s.step(dt); g.setTransform(q, 0, 0, q, 0, 0); at = A.PLACES[art](g, kit, calm || strip ? 6 + (now - t0) / 1000 * !calm : (now - t0) / 1000, hand, s, own); if (!calm && !cv.still) requestAnimationFrame(go); }; requestAnimationFrame(go); if (strip) return;
     const spot = e => { const r = cv.getBoundingClientRect(); return { x: (e.clientX - r.left) * W / r.width, y: (e.clientY - r.top) * H / r.height }; };
     box.addEventListener('pointerdown', e => { hand = spot(e); x0 = hand.x; }); box.addEventListener('pointerup', () => { hand = null; }); box.addEventListener('pointercancel', () => { hand = null; });
