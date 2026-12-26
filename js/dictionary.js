@@ -4,7 +4,7 @@
 // LEVELS                     [{ n: 1, name: 'HSK 1' }, … { n: 6, name: 'HSK 6' }, { n: 7, name: 'HSK 7 to 9' }, { n: 8, name: 'Beyond HSK' }],
 //                            each with `count` once ready() has resolved. Everywhere below `level` is the number n.
 // ready()                    -> Promise. Loads the search index. Optional: call it when the page opens so the first search is instant.
-// core()                     -> Promise. HSK 1 to 6 only: small, loaded with the course itself. core(true) goes on to the 12,288 commonest words.
+// core()                     -> Promise. HSK 1 to 6 only: small, loaded with the course itself. core(true) goes on to the 16,384 commonest words.
 // ahead()                    -> Promise. Everything else, brought over once in the background and kept by the service worker.
 // quick(q, limit = 40)       -> Hit[] | null, at once: the best of those words for q. null until core() is there. search() has the full answer.
 //                            quick(q, limit, kind) keeps to one part: 'pinyin' or 'en'. kinds(q) -> { pinyin, en }: 2 a word is exactly that, 1 words begin or
@@ -17,6 +17,7 @@
 //                            hits are best first: exact, then starts with, then contains; within each, HSK 1 upwards, then by use.
 //                            near: nearest matches for a typing mistake, only filled when hits is empty; fixes: what was probably meant, as text.
 // mender()                   -> Promise. What mend() needs. mend(q) -> { fixes: [{ q, kind }], hits } | null, at once: corrections and what the first one finds.
+// whole(q)                   whether every word typed is complete (clen is only the start of clench: clean may have been meant)
 // spelt(q)                   whether what is typed is (the start of) something the dictionary knows
 //                            level: a number or an array of numbers, to keep only those levels.
 //                            Calls may overlap while someone types: compare result.q with the field before drawing.
@@ -42,7 +43,7 @@
 
 import * as FIX from './dict-fix.js';
 // VERSION is the fingerprint of data/dict (tools/dict_fast.py writes it): with it in the address a phone keeps a file until the data changes
-const BASE = new URL('../data/dict/', import.meta.url), VERSION = '1e076436';
+const BASE = new URL('../data/dict/', import.meta.url), VERSION = '6944face';
 let read = async f => { const r = await fetch(new URL(`${f}?v=${VERSION}`, BASE)); if (!r.ok) throw new Error(`${f} ${r.status}`); return r.json(); };
 export const useReader = fn => { read = fn; store.clear(); I = P = W = Q = null; FIX.reset(); };   // for tests: fn(file) -> parsed JSON
 const store = new Map();
@@ -218,6 +219,7 @@ export function mend(q, limit = 40, kind) {
   const good = list.map(f => ({ ...f, hits: of(f) })).filter(f => f.hits.length); if (!good.length) return list.length ? { fixes: list, hits: [] } : null;
   return { fixes: good.map(({ q, kind }) => ({ q, kind })), hits: good[0].hits };
 }
+export const whole = q => !FIX.loaded() || FIX.whole(String(q ?? ''));
 export const spelt = q => !FIX.loaded() || FIX.known(String(q ?? ''));
 // Characters: another word that sounds the same, looks almost the same, has them the other way round, or one too many or too few
 async function nearest(q, limit, kind) {

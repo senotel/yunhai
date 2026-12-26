@@ -136,6 +136,8 @@ def index():
     f = 'data/dict/fix.json'; F = json.load(open(f, encoding='utf-8')); at = {w: i for i, w in enumerate(F['w'].split(' '))}; z = list(F['z'])
     for b, a in json.load(open('tools/british.json')).items():
         if b in at and a in at: x, y = sorted((z[at[b]], z[at[a]])); z[at[b]], z[at[a]] = x, y
+    new = {a: z[at[b]] for b, a in json.load(open('tools/british.json')).items() if a not in at and b in at and a.isascii() and a.isalpha()}   # realize, where the list only had realise
+    if new: ws = sorted([*zip(at, z), *new.items()]); F['w'] = ' '.join(w for w, _ in ws); z = [c for _, c in ws]
     F['z'] = ''.join(z); open(f, 'w', encoding='utf-8').write(json.dumps(F, ensure_ascii=False, separators=(',', ':')))
     print(n, 'entries found under both spellings')
 def main(check=False, files=None):

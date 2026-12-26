@@ -67,7 +67,7 @@ function aside(t, now, u) {
 }
 const units = (t, u) => `<h3>Unit ${t.n} · ${esc(t.en)}</h3><ul class="nodes ulist">${t.units.map(v => { const c = count(v), all = c === nodesOf(v).length; return `<li${v === u ? ' class="next"' : ''}><button data-u="${v.id}">${medal(v, 's')}<span><b>${esc(v.en)}</b><small class="num">Chapter ${v.i + 1}${all ? ' · complete' : c ? ' · started' : ''}</small></span></button></li>`; }).join('')}</ul>`;
 export function learn() {
-  G = wideQ.matches ? { W: 440, A: 112 } : { W: 320, A: 78 };
+  G = wideQ.matches ? { W: 440, A: 112 } : { W: Math.min(320, innerWidth - 40), A: innerWidth < 360 ? 64 : 78 };   // the narrowest phones have less room than the road is wide
   camp = inCamp() && !!D.camp; const R = roadNow(), now = nextOn(R.units), u = now && D.unit[now.split('.')[0]], st = streak(), pts = xp(); section ||= u ? u.th : R.outline.at(-1).n;
   // t: the unit on screen. mine: the unit of the next stop. Usually the same
   const t = R.outline.find(x => x.n === section), mine = u ? R.outline.find(x => x.n === u.th) : t;

@@ -9,3 +9,7 @@ test('every word list points at real entries', () => {
 test('either spelling finds the same words', () => {
   for (const [a, b] of [['color', 'colour'], ['mom', 'mum'], ['travel', 'travell'], ['neighbor', 'neighbour'], ['theater', 'theatr']]) assert.equal(read(`en/${a.slice(0, 2)}.json`)[a], read(`en/${b.slice(0, 2)}.json`)[b], a);
 });
+test('everyday words are there at once, and slips are mended to American spellings too', () => {
+  const ix = read('index.json'), first = new Set(ix.words.split('\n').slice(0, ix.cut[0])), w = new Set(read('fix.json').w.split(' '));
+  assert.deepEqual([...'一二三四五六日'].map(d => '星期' + d).filter(d => !first.has(d)), []); assert.deepEqual(['criticize', 'realize', 'recognize', 'color', 'travel', 'clean'].filter(x => !w.has(x)), []); assert.equal(read('fix.json').z.length, w.size);
+});

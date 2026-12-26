@@ -77,13 +77,15 @@ function home() {
     if (!up.length && !lost && !DICT.spelt(q)) { const m = DICT.mend(q, 40, ui.part ? kind : undefined); if (m) mended(m); }
     let r; try { r = await full; } catch { if (t === turn && res.isConnected && !$('.wl', res)) fail(paint); return; }
     if (t !== turn || !res.isConnected) return;
+    // a handful of words that only begin like this: under them, where nothing moves, what else may have been meant
+    const more2 = () => { if (lost || r.hits.length > 12 || !DICT.spelt(q) || DICT.whole(q) || $('.dfix', res)) return; const f = DICT.mend(q, 1, ui.part ? kind : undefined)?.fixes; if (f?.length) res.insertAdjacentHTML('beforeend', meant(f)); };
     // what is already on the screen stays where it is, the rest joins below; only the very word that was typed may still go first
     if (up.length && r.hits.length) {
       const id = h => h.w + h.p, have = new Set(up.map(id)), more = r.hits.filter(h => !have.has(id(h))), first = more.filter(h => h.w === q || h.t === q), n = r.hits.length + r.more, ul = $('.wl', res);
       ul.insertAdjacentHTML('afterbegin', first.map(row).join('')); ul.insertAdjacentHTML('beforeend', more.filter(h => !first.includes(h)).map(row).join(''));
-      $('.tot span', res).textContent = `${Math.max(n, up.length).toLocaleString()} ${n === 1 ? 'match' : 'matches'}`; return;
+      $('.tot span', res).textContent = `${Math.max(n, up.length).toLocaleString()} ${n === 1 ? 'match' : 'matches'}`; more2(); return;
     }
-    if (r.hits.length) res.innerHTML = `${r.kind === 'en' && !DICT.spelt(q) ? meant(DICT.mend(q, 40, ui.part ? kind : undefined)?.fixes) : ''}<p class="tot num"><span>${(r.hits.length + r.more).toLocaleString()} ${r.hits.length + r.more === 1 ? 'match' : 'matches'}</span>${alt}</p><ul class="nodes wl">${r.hits.map(row).join('')}</ul>${r.more ? `<p class="fine dmore">Showing the best ${r.hits.length}. Type more to narrow it down.</p>` : ''}`;
+    if (r.hits.length) { res.innerHTML = `${r.kind === 'en' && !DICT.spelt(q) ? meant(DICT.mend(q, 40, ui.part ? kind : undefined)?.fixes) : ''}<p class="tot num"><span>${(r.hits.length + r.more).toLocaleString()} ${r.hits.length + r.more === 1 ? 'match' : 'matches'}</span>${alt}</p><ul class="nodes wl">${r.hits.map(row).join('')}</ul>${r.more ? `<p class="fine dmore">Showing the best ${r.hits.length}. Type more to narrow it down.</p>` : ''}`; more2(); }
     else if (r.near?.length && !lost) mended(DICT.mend(q, 40, ui.part ? kind : undefined) || { fixes: r.fixes || [], hits: r.near });
     else res.innerHTML = `<div class="blank"><h2>No match for “${esc(q)}”</h2>${other(q, part, true)}<a class="btn small" href="#cloud.translate">Translate it</a></div>`;
   };

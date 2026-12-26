@@ -86,6 +86,7 @@ const starts = (L, s) => { if (!L) return false; if (L.w !== E.w) return L.w.som
 const flat = s => s.toLowerCase().replace(/ü/g, 'v').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z]/g, '');
 const LINK = new Set('a an the to of in on at for and or by with as is be it from i my me you your he she we they'.split(' '));
 const wordsOf = q => q.toLowerCase().replace(/['’]s?\b/g, '').match(/[a-z]+/g) || [];
+export const whole = q => { const ws = wordsOf(q); return ws.length > 0 && ws.every(w => LINK.has(w) || has(E, w)) || has(Y, flat(q)); };   // every word typed is a word by itself, not only the start of one
 export const known = q => { const ws = wordsOf(q), p = flat(q); return ws.length > 0 && ws.every((w, i) => LINK.has(w) || has(E, w) || i === ws.length - 1 && starts(E, w)) || starts(Y, p); };
 // two words written as one
 function split(s) { let best = null; for (let i = 2; i < s.length - 1; i++) { const a = E.at.get(s.slice(0, i)), b = E.at.get(s.slice(i)); if (a === undefined || b === undefined || i < 3 && !LINK.has(s.slice(0, i)) || s.length - i < 3 && !LINK.has(s.slice(i)) || Math.min(E.z[a], E.z[b]) < 3.6) continue; const v = Math.min(E.z[a], E.z[b]) - 1.6; if (!best || v > best.v) best = { w: s.slice(0, i) + ' ' + s.slice(i), v, d: 1 }; } return best; }
