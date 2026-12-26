@@ -56,7 +56,8 @@ export function navigatorPage() {
 export function navBack() {   // true: handled here
   const a = V.at; if (!$('.nvg')) return false;
   if (a.startsWith('ask.')) { const i = +a.slice(4); i ? ask(i - 1) : intro(); return true; }
-  if (a === 'test') { V.s = null; ask(QS.length - 1); return true; }
+  if (a === 'ready') { ask(QS.length - 1); return true; }
+  if (a === 'test') { V.s = null; ready(); return true; }
   return false;
 }
 function intro() {
@@ -75,11 +76,15 @@ function ask(i) {
   $('.nopts').onclick = async e => {
     const b = e.target.closest('.nopt'); if (!b || b.classList.contains('go')) return; b.classList.add('go'); V.ask[q.k] = q.o[+b.dataset.j][0]; await wait(calm() ? 0 : 200); if (V.at !== 'ask.' + i) return;
     if (q.k === 'now' && V.ask.now === 0) { V.lv = 0; V.miss = []; V.tally = {}; return result(); }
-    i + 1 < QS.length ? ask(i + 1) : start();
+    i + 1 < QS.length ? ask(i + 1) : ready();
   };
 }
 
 /* ---------- the test ---------- */
+function ready() {   // said once, right before the first question
+  screen('ready', `${dial()}<h1>Answer only what you know</h1><p>For the most accurate result, avoid guessing. If you’re unsure, choose <b>I don’t know</b>.</p><button class="btn main wide nstart">Start the test</button>`);
+  idle(); loadBank(); $('.nstart').onclick = start;
+}
 function start() {
   loadBank();
   everyVoice().catch(() => {}); V.s = M.begin(V.ask.now, 1.25); V.used = new Set(); V.miss = []; V.tally = {}; V.n = 0; now.v = V.ask.now; now.w = 2.4; question();
