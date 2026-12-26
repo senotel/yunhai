@@ -589,7 +589,7 @@ const STEPS = {
     const c = run.unit.notes[st.n], text = plain(c.s); st.k ||= c.w[0];
     el.innerHTML = `${ask('Read and choose True or False')}<div class="stim"><div class="ticket">${say(text)}<div>${line(c.s, { mark: -1 })}</div></div><div class="claim"><p class="tfq">True or false?</p>${line(c.q, { mark: -1 })}</div></div>`;
     foot.innerHTML = `<div class="tf"><button class="btn" data-a="1">${icon('yes')}True</button><button class="btn" data-a="">${icon('no')}False</button></div>`;
-    $('.tf', foot).onclick = e => { const b = e.target.closest('button'); if (!b) return; $('.ticket>div', el).insertAdjacentHTML('beforeend', `<p class="en">${esc(c.s.e)}</p>`); { const ok = !!b.dataset.a === c.a; judge(ok, foot, textMine(c.a ? 'True' : 'False') + (ok ? full([{ s: c.q }]) : ''), { voice: plain(c.a ? c.q : c.s), mine: { lab: 'You chose', html: textMine(b.dataset.a ? 'True' : 'False') }, why: c.why, ctx: full([{ s: c.q }]) }); } };
+    $('.tf', foot).onclick = e => { const b = e.target.closest('button'); if (!b) return; $('.ticket>div', el).insertAdjacentHTML('beforeend', `<p class="en">${esc(c.s.e)}</p>`); { const ok = !!b.dataset.a === c.a; judge(ok, foot, textMine(c.a ? 'True' : 'False'), { voice: plain(c.a ? c.q : c.s), mine: { lab: 'You chose', html: textMine(b.dataset.a ? 'True' : 'False') }, why: c.why, ctx: full([{ s: c.q }]) }); } };
   },
   type(st, w, el, foot) {
     const s = st.s || w.s, i = s.i, aloud = run.node?.type === 'listening' && !quiet();   // anywhere else the sound would give the answer away: it comes after

@@ -126,8 +126,8 @@ i.off,i.fix{font-style:normal}
 .joined .slip em{display:flex;align-items:center;gap:5px;margin-top:3px;font-style:normal;font-size:var(--t-xs);color:var(--bad)}.joined .slip em .ic{width:13px;height:13px}
 
 /* ---------- both speakers of a chat can be heard, at speed and slowly ---------- */
-.says2{display:grid;gap:2px;flex:none;margin-top:-2px}.says2 .say{width:44px;height:44px}
-.turn.r .says2{margin-right:-6px}.turn.l .says2{margin-left:-6px}
+.says2{display:grid;gap:8px;flex:none;margin-top:-2px}.says2 .say{width:44px;height:44px}
+.turn.r .says2{margin-right:0}.turn.l .says2{margin-left:0}
 .turn .bub{max-width:min(100% - 58px,30em)}
 .bub.ans.bad::before{box-shadow:var(--sh-1),inset 0 -2px 0 var(--bad)}.bub.ans.good::before{box-shadow:var(--sh-1),inset 0 -2px 0 var(--good)}
 
@@ -211,4 +211,4 @@ html,body{overscroll-behavior:none}
 /* the opening question stands in the middle, like the word it leads to */
 .hookc,.hookh{text-align:center}
 /* English with Chinese in it: a Chinese word never breaks across two lines */
-.why,.body,.kwhy p,.pwhy p{word-break:keep-all;overflow-wrap:anywhere}
+.why,.body,.kwhy p,.pwhy p,.qq,.xs .en{word-break:keep-all;overflow-wrap:anywhere}
