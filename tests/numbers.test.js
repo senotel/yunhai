@@ -20,3 +20,9 @@ test('sounds: 一 changes, every character has its pinyin, every piece can be pl
   for (const q of ['4568890', '$3.21', '¥8.88', '€9', '£1', '7:15am', '11:20pm', '1/3', '90%', '12 cm', '-3°C']) { const z = zh(q); assert.ok(pinyin(z).every(Boolean), z); assert.equal(sounds(z).join(''), z); assert.equal(pieces(z).map(x => x[0]).join(''), z); }
   assert.deepEqual(cutOf('4568890'), [['456', '万'], ['8890', '']]);
 });
+test('every piece a number is put together from was recorded', async () => {
+  const { readFileSync } = await import('node:fs'), { number, sounds } = await import('../js/numbers.js'), have = new Set(JSON.parse(readFileSync(new URL('../data/voice18.json', import.meta.url))).num.map(r => r[0]));
+  let a = 7; const r = () => (a = a * 16807 % 2147483647) / 2147483647, lack = new Set();
+  for (const q of ['4,568,890', '13800138000', '8:30', '$25.50', '-5°C', '1/3', '95%', '50 kg', '£12', ...Array.from({ length: 900 }, () => String(Math.floor(10 ** (1 + r() * 14) * r())))]) for (const p of sounds(number(q).zh)) if (!have.has('#' + p) && !have.has(`#${p}.`)) lack.add(p);
+  assert.deepEqual([...lack], []);
+});
