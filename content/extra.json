@@ -33,7 +33,22 @@
   "地里": "dìli",
   "楼里": "lóuli",
   "大夫": "dàifu",
-  "觉得": "juéde"
+  "觉得": "juéde",
+  "看上去": "kàn shàngqù",
+  "听上去": "tīng shàngqù",
+  "听起来": "tīng qǐlái",
+  "吃起来": "chī qǐlái",
+  "哭起来": "kū qǐlái",
+  "笑起来": "xiào qǐlái",
+  "走上去": "zǒu shàngqù",
+  "跑上去": "pǎo shàngqù",
+  "爬上去": "pá shàngqù",
+  "吃上去": "chī shàngqù",
+  "很不容易": "hěn bù róngyì",
+  "不太容易": "bú tài róngyì",
+  "见到": "jiàndào",
+  "等到": "děngdào",
+  "考上": "kǎoshàng"
  },
  "gloss": {
   "林晓雨": "Lin Xiaoyu (name)",
@@ -114,7 +129,22 @@
   "古人": "people of ancient times",
   "大桥": "big bridge",
   "刀子": "knife",
-  "调音": "to tune (an instrument)"
+  "调音": "to tune (an instrument)",
+  "看上去": "to look (a certain way), to seem",
+  "听上去": "to sound (a certain way), to seem",
+  "听起来": "to sound (a certain way), to seem",
+  "吃起来": "to taste (a certain way)",
+  "哭起来": "to start crying",
+  "笑起来": "to start laughing",
+  "走上去": "to walk up",
+  "跑上去": "to run up",
+  "爬上去": "to climb up",
+  "吃上去": "not said: for taste use 吃起来",
+  "很不容易": "very hard, not easy at all",
+  "不太容易": "not very easy",
+  "见到": "to see, to meet",
+  "等到": "to wait until something comes",
+  "考上": "to pass the exam for, to get into (a school)"
  },
  "context": {
   "可是 墙 倒 了 。": {

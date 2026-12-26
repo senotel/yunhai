@@ -159,7 +159,7 @@ def main(mode=''):
     def note(t, p, q):
         for i, (a, b, c) in enumerate(zip(t, p, q)):
             if b != c: changed.setdefault((a, b, c), []).append(''.join(t[:i]) + '[' + a + ']' + ''.join(t[i + 1:]))
-    for f in sorted(glob.glob(R + 'theme*.json') + glob.glob(R + 'more*.json') + [R + x + '.json' for x in ('words', 'cloud-examples', 'cloud-explorer')] + glob.glob(R + 'lib/*.json') + glob.glob(R + 'dict/[ef][0-9]*.json')):
+    for f in sorted(glob.glob(R + 'theme*.json') + glob.glob(R + 'more*.json') + [R + x + '.json' for x in ('words', 'grammar', 'cloud-examples', 'cloud-explorer')] + glob.glob(R + 'lib/*.json') + glob.glob(R + 'dict/[ef][0-9]*.json')):
         raw = open(f, encoding='utf-8').read(); d = json.loads(raw); gone = drop(d) if '/dict/' in f else 0; walk(d, note); new = json.dumps(d, ensure_ascii=False, separators=(',', ':'))
         if mode != 'check' and json.loads(raw) != d: open(f, 'w', encoding='utf-8').write(new)
         if gone: changed.setdefault(('sentences', '', 'taken out'), []).extend([os.path.basename(f)] * gone)

@@ -1,7 +1,7 @@
 // The Learn tab: one long road through all sixteen units, one stop per step. Every unit's place and height are there from the start; its
 // chapters are drawn as they come near, so choosing a unit moves you down (or up) to it and nothing above is ever cut away. Each unit opens with its photograph, hung like a print above the road; nothing else stands beside it.
 import { state, repeatCounts } from './store.js';
-import { NODES } from './exercises.js';
+import { nodesOf } from './exercises.js';
 import { icon } from './icons.js';
 import { hasPlace } from './player.js';
 import { stashed } from './learn-memory.js';
@@ -28,13 +28,13 @@ const curve = (a, b) => { const m = (a.y + b.y) / 2; return `M${a.x} ${a.y}C${a.
 const lane = (cls, d, attr = '') => d ? `<g class="${cls}"><path class="w" d="${d}"${attr}/><path d="${d}"${attr}/></g>` : '';
 const count = u => nodeIds(u).filter(done).length;
 const headOf = u => { const { W } = G; return W / 2 + 178 + 30 * (Math.ceil(u.en.length * 12.6 / W) - 1); };
-const tall = t => heights[G.W + '.' + t.n] ||= t.units.reduce((y, u) => y + headOf(u) + NODES.length * STEP, 20);
+const tall = t => heights[G.W + '.' + t.n] ||= t.units.reduce((y, u) => y + headOf(u) + nodesOf(u).length * STEP, 20);
 function road(t, now, from, fx) {
   const { W, A } = G, C = W / 2, stops = [], heads = [], cu = now ? D.unit[now.split('.')[0]].i : 1e9; let y = 0;
   t.units.forEach((u, k) => {
     heads.push({ u, y }); y += headOf(u);
     const sx = i => Math.sin(i * Math.PI / 2.5 + (k % 2 ? Math.PI : 0));
-    NODES.forEach((n, i) => { stops.push({ u, n, i, id: u.id + '.' + n.n, x: Math.round(C + sx(i) * A), y: y + STEP / 2 }); y += STEP; });
+    nodesOf(u).forEach((n, i) => { stops.push({ u, n, i, id: u.id + '.' + n.n, x: Math.round(C + sx(i) * A), y: y + STEP / 2 }); y += STEP; });
   });
   const pairs = stops.slice(1).map((s, i) => [stops[i], s]).filter(p => p[0].u === p[1].u), at = id => stops.find(s => s.id === id), here = at(now), was = from && at(from);
   const isNew = p => was && p[0] === was && p[1] === here, walked = p => done(p[0].id) && (done(p[1].id) || p[1].id === now);
@@ -42,7 +42,7 @@ function road(t, now, from, fx) {
   // fx: the stop whose ring is about to fill. It keeps its old look until the ring closes.
   const cls = id => { const d = state.done[id]; return fx?.id === id ? (fx.gold ? ' done strong' : '') + ' fresh' : d ? ' done' + (d.g ? ' strong' : '') : ''; }, rg = id => fx?.id === id ? ring(fx.gold ? 1 : fx.p0, true) : ring(share(id));
   return `<svg class="road" viewBox="0 0 ${W} ${y + 20}" aria-hidden="true">${lane('rd-a', pairs.map(p => curve(...p)).join('') + twigs.map(s => `M${s.x} ${s.y}h${side(s) * 78}`).join(''))}${lane('rd-g', pairs.filter(p => walked(p) && !isNew(p)).map(p => curve(...p)).join(''))}${lane('rd-g rd-n', pairs.filter(isNew).map(p => curve(...p)).join(''), ' pathLength="1"')}</svg>
-    ${heads.map(h => { const n = count(h.u), all = n === NODES.length; return `<div class="uh${h.u.i > cu ? ' far' : ''}" style="top:${h.y}px" data-u="${h.u.id}">${photo(h.u.pic, '', 'two')}<h2><small class="num${all ? ' gilt' : ''}">${all ? icon('medal') : ''}Chapter ${h.u.i + 1}${all ? ' · Complete' : ` · ${h.u.n} new words`}</small>${esc(h.u.en)}<span lang="zh-CN">${esc(h.u.zh)}</span></h2></div>`; }).join('')}
+    ${heads.map(h => { const n = count(h.u), all = n === nodesOf(h.u).length; return `<div class="uh${h.u.i > cu ? ' far' : ''}" style="top:${h.y}px" data-u="${h.u.id}">${photo(h.u.pic, '', 'two')}<h2><small class="num${all ? ' gilt' : ''}">${all ? icon('medal') : ''}Chapter ${h.u.i + 1}${all ? ' · Complete' : ` · ${h.u.n} new words`}</small>${esc(h.u.en)}<span lang="zh-CN">${esc(h.u.zh)}</span></h2></div>`; }).join('')}
     ${here ? `<i class="ymark" style="top:${here.y}px;left:${here.x}px"></i>` : ''}
     ${stops.map(r => `<button class="stop${cls(r.id)}${r.id === now ? was ? ' soon' : ' here' : ''}" style="top:${r.y}px;left:${r.x}px" data-id="${r.id}" aria-label="${esc(nodeTitle(r.u, r.n))}${done(r.id) ? ', done' : r.id === now ? ', your next stop' : ''}"><i class="sw"></i><span class="sc">${icon(r.n.ic || r.n.type)}</span>${rg(r.id)}</button>`).join('')}
     ${twigs.map(r => `<button class="stop twig${cls(r.u.id + '.c')}" style="top:${r.y}px;left:${r.x + side(r) * 78}px" data-id="${r.u.id}.c" aria-label="Chinese characters: ${esc(r.u.c)}${done(r.u.id + '.c') ? ', done' : ''}"><i class="sw"></i><span class="sc" lang="zh-CN">${esc(r.u.c[0])}</span>${rg(r.u.id + '.c')}</button>`).join('')}
@@ -50,7 +50,7 @@ function road(t, now, from, fx) {
 }
 // under a finished unit: its six medals (16 units, six chapters in each; in the code a unit is a theme, a chapter a unit)
 function finish(t, nx) {
-  const all = t.units.every(u => count(u) === NODES.length);
+  const all = t.units.every(u => count(u) === nodesOf(u).length);
   if (!all) return '';
   return `<div class="fin won">${row(t)}<h2>${nx ? `Unit ${t.n} complete` : 'Course complete'}</h2>${nx ? '' : '<a class="btn main" href="#cards">Review</a>'}</div>`;
 }
@@ -62,7 +62,7 @@ function aside(t, now, u) {
     : `<h3>All done</h3><h2>Course complete</h2><p class="sub">Every stop is finished. Your cards keep the words fresh.</p><a class="btn main wide" href="#cards">Review cards</a>`}</div>
     <div class="uside">${units(t, u)}</div></aside>`;
 }
-const units = (t, u) => `<h3>Unit ${t.n} · ${esc(t.en)}</h3><ul class="nodes ulist">${t.units.map(v => { const c = count(v), all = c === NODES.length; return `<li${v === u ? ' class="next"' : ''}><button data-u="${v.id}">${medal(v, 's')}<span><b>${esc(v.en)}</b><small class="num">Chapter ${v.i + 1}${all ? ' · complete' : c ? ' · started' : ''}</small></span></button></li>`; }).join('')}</ul>`;
+const units = (t, u) => `<h3>Unit ${t.n} · ${esc(t.en)}</h3><ul class="nodes ulist">${t.units.map(v => { const c = count(v), all = c === nodesOf(v).length; return `<li${v === u ? ' class="next"' : ''}><button data-u="${v.id}">${medal(v, 's')}<span><b>${esc(v.en)}</b><small class="num">Chapter ${v.i + 1}${all ? ' · complete' : c ? ' · started' : ''}</small></span></button></li>`; }).join('')}</ul>`;
 export function learn() {
   G = wideQ.matches ? { W: 440, A: 112 } : { W: 320, A: 78 };
   const now = nextId(), u = now && D.unit[now.split('.')[0]], st = streak(), pts = xp(); section ||= u ? u.th : D.outline.at(-1).n;
@@ -161,11 +161,11 @@ function bubble(el) {
   const u = D.unit[id.split('.')[0]], n = nodeOf(id), x = parseFloat(el.style.left), d = state.done[id], b = document.createElement('div'), bx = Math.max(-6, Math.min(G.W - 326, x - 166));
   // every stop has a name of its own: a lesson and its practice are named by the words they teach
   const ws = n.type === 'lesson' && TH[u.th]?.units.find(v => v.id === u.id)?.lessons[+n.n[1] - 1]?.words;
-  const title = n.type === 'talk' || n.type === 'story' ? esc(nodeTitle(u, n)) : n.type === 'characters' ? `<span lang="zh-CN">${esc([...u.c].join(' '))}</span>` : ws ? `<span class="ws" lang="zh-CN">${ws.map(k => esc(D.byKey[k]?.w || k)).join(' ')}</span>` : esc(u.en);
+  const title = n.type === 'grammar' ? `<span lang=\"zh-CN\">${esc(nodeTitle(u, n))}</span><em class=\"gen\">${esc(u.g.find(g => g.n === n.n)?.en || '')}</em>` : n.type === 'talk' || n.type === 'story' ? esc(nodeTitle(u, n)) : n.type === 'characters' ? `<span lang="zh-CN">${esc([...u.c].join(' '))}</span>` : ws ? `<span class="ws" lang="zh-CN">${ws.map(k => esc(D.byKey[k]?.w || k)).join(' ')}</span>` : esc(u.en);
   // three levels: the stop's name, what is in it (its words or title; otherwise what it is for), then one line: its purpose or how it went
-  const own = n.type === 'talk' || n.type === 'story' || n.type === 'characters' || ws, state1 = d ? (d.g ? `Strong · ${d.s ?? 100}%` : `Done · ${d.s ?? 100}%`) : el.matches('.here,.soon') ? 'Your next stop' : 'Not started';
+  const own = n.type === 'grammar' || n.type === 'talk' || n.type === 'story' || n.type === 'characters' || ws, state1 = d ? (d.g ? `Strong · ${d.s ?? 100}%` : `Done · ${d.s ?? 100}%`) : el.matches('.here,.soon') ? 'Your next stop' : 'Not started';
   b.className = 'bub1'; b.dataset.for = id; b.style.top = parseFloat(el.style.top) + (el.matches('.twig') ? 40 : 62) + 'px'; b.style.left = bx + 'px'; b.style.setProperty('--x', x - bx + 'px');
-  b.innerHTML = `<small>${icon(n.ic || n.type)}${esc(n.t)}</small><b>${own ? title : esc(n.job)}</b><span class="num">${own && !d ? esc(n.job) : state1}</span><a class="btn main" href="#${id}">${hasPlace(id) ? 'Carry on' : d ? `Again${d.g ? '' : '<em class="num">1 of 2</em>'}` : 'Start'}</a>`;
+  b.innerHTML = `<small>${icon(n.ic || n.type)}${esc(n.t)}</small><b>${own ? title : esc(n.job)}</b><span class="num">${own && !d && n.type !== 'grammar' ? esc(n.job) : state1}</span><a class="btn main" href="#${id}">${hasPlace(id) ? 'Carry on' : d ? `Again${d.g ? '' : '<em class="num">1 of 2</em>'}` : 'Start'}</a>`;
   $('.bubble-host', el.closest('.path')).replaceChildren(b); el.classList.add('sel');
   // (its full size, not the size it has while it grows in)
   // the whole bubble, button included, always ends clear of the tab bar (the bar is hidden on wide screens' side layout only if absent)

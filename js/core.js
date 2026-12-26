@@ -1,6 +1,6 @@
 import { state, save, today, looked } from './store.js';
 import { speak, loadVoice, everyVoice, warm, read1 } from './audio.js';
-import { isPunct, NODES, CHARS } from './exercises.js';
+import { isPunct, NODES, CHARS, GRAM, nodesOf } from './exercises.js';
 import { icon } from './icons.js';
 import { sfx } from './sfx.js';
 import { streaks } from './streak.js';
@@ -33,12 +33,12 @@ export async function loadCourse() {
   D.outline.forEach(t => t.units.forEach(u => { u.th = t.n; u.i = D.units.length; D.units.push(u); D.unit[u.id] = u; }));
 }
 // every step of the course, in order: "t1u1.l1"
-export const nodeIds = u => NODES.map(n => u.id + '.' + n.n);
+export const nodeIds = u => nodesOf(u).map(n => u.id + '.' + n.n);
 export const done = id => !!state.done[id];
-export const nodeOf = id => { const n = id.split('.')[1]; return [...NODES, CHARS].find(x => x.n === n); };
+export const nodeOf = id => { const n = id.split('.')[1]; return n[0] === 'g' ? { ...GRAM, n } : [...NODES, CHARS].find(x => x.n === n); };
 export const after = id => { if (id.endsWith('.c')) return nextId(); const u = D.unit[id.split('.')[0]], ids = nodeIds(u), i = ids.indexOf(id); return ids[i + 1] || (D.units[u.i + 1] ? D.units[u.i + 1].id + '.l1' : null); };
 export const nextId = () => { for (const u of D.units) for (const id of nodeIds(u)) if (!done(id)) return id; return null; };
-export const nodeTitle = (u, n) => n.type === 'talk' ? u.talks[+n.n[1] - 1] : n.type === 'story' ? u.story : n.t;
+export const nodeTitle = (u, n) => n.type === 'talk' ? u.talks[+n.n[1] - 1] : n.type === 'story' ? u.story : n.type === 'grammar' ? u.g.find(g => g.n === n.n)?.t || n.t : n.t;
 // due now, leaving out words a lesson already went over today (card.r)
 export const dueCards = () => { const now = Date.now(), day = today(now); return Object.entries(state.cards).filter(([k, c]) => D.byKey[k] && c.due <= now && !(c.r && today(c.r) === day)).sort((a, b) => a[1].due - b[1].due).map(([k]) => k); };
 

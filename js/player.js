@@ -5,6 +5,7 @@ import * as speech from './speech.js';
 import { chime, sfx, sfxReset } from './sfx.js';
 import { recall } from './srs.js';
 import { stepsFor, teachFirst, again, isPunct, shuffle, EAR, TIER, WRITING, strangers, sents, taughtBefore } from './exercises.js';
+import { G, loadGrammar, stopSteps, back as backPoints, mixIn, learned } from './grammar.js';
 import { go } from './back.js';
 import { held } from './week.js';
 import { built, FLAG } from './forget.js';
@@ -75,10 +76,10 @@ export async function openNode(id) {
   if (node.type === 'cards') return unitDeck(u, id, res => finish({ id, u, node, deck: true, ...res }));
   main.innerHTML = '<p class="wait">Opening…</p>'; warm(u.id, 'w' + u.th);
   try {
-    const [theme, ink, more] = await Promise.all([loadTheme(u.th), loadStrokes(u.th), loadMore(u.th).catch(() => ({ s: {} }))]);
+    const [theme, ink, more] = await Promise.all([loadTheme(u.th), loadStrokes(u.th), loadMore(u.th).catch(() => ({ s: {} })), loadGrammar()]);
     if (mine !== live) return;
-    const unit = theme.units.find(x => x.id === u.id), sig = stamp(unit, PLAN), old = stashed(id, sig);
-    const fresh = () => ({ id, i: 0, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0, q: ready(stepsFor(node.n, unit, D.byKey, { pool: D.words.filter(w => w.th === u.th), audio: !quiet(), strokes: new Set(Object.keys(ink)), hard: HARD, easy: EASY.c, owed: owedIn(unit), more: more.s, due: dueFor(u.id, D.byKey), warm: warmFor(u.id, D.byKey), known })) });
+    const point = G.list.find(p => p.u === u.id && p.n === node.n), unit = theme.units.find(x => x.id === u.id), sig = stamp(point || unit, PLAN), old = stashed(id, sig);
+    const fresh = () => ({ id, i: 0, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0, q: point ? stopSteps(point) : mixIn(ready(stepsFor(node.n, unit, D.byKey, { pool: D.words.filter(w => w.th === u.th), audio: !quiet(), strokes: new Set(Object.keys(ink)), hard: HARD, easy: EASY.c, owed: owedIn(unit), more: more.s, due: dueFor(u.id, D.byKey), warm: warmFor(u.id, D.byKey), known })), backPoints(node.n)) });
     const begin = r => { if (mine !== live) return; run = r; run.n ||= run.q.length; run.tally ||= {}; run.sp ||= [0, 0]; Object.assign(run, { unit, u, node, ink, sig }); pct = 100 * run.i / run.n; shell(); draw(); };
     if (!old) return begin(fresh());
     // a place was kept: carry on from it, or start the stop again
@@ -104,7 +105,7 @@ function dress(pane, st) {
   const odd = strangers(st, run.unit, D.byKey, { limit: taughtBefore(node, run.unit, D.byKey), hard: HARD, old: OLD, met, one: true })
     .filter(t => !D.byWord[t] || (here[t] ? here[t].main : !OLD.has(t) && t.length > 1));
   // one thing is marked: the word this step asks for, or the lesson's words where the step is about no single one. Anything else answers a tap.
-  const aim = st.k && D.byKey[st.k] ? new Set([D.byKey[st.k].w]) : fresh;
+  const aim = st.type === 'gram' ? new Set(G.by[st.gid]?.keys) : st.gid ? new Set() : st.k && D.byKey[st.k] ? new Set([D.byKey[st.k].w]) : fresh;
   const paint = () => { for (const t of $$('.tok:not(.dr),.tile:not(.dr)', pane)) { t.classList.add('dr'); const x = t.dataset.t ?? ($('b', t) || t).textContent; if (aim.has(x)) t.classList.add('aim'); if (fresh.has(x)) t.classList.add('nw'); else if (odd.includes(x)) t.classList.add('unk'); } };
   paint(); new MutationObserver(paint).observe(pane, { childList: true, subtree: true });
 }
@@ -202,6 +203,7 @@ function judge(ok, foot, body, { retry = true, override = false, title, voice: a
   if (!st.again) { run.asked++; run.ms += Math.min(awake() - run.aw, 12e4); mark(run.tally, st.k, ok, made, st.type, how); noteAnswer(st.type, ok, run.node?.type); } else if (ok) regain(run.tally, st.k);
   if (ok && !st.again) run.right++;
   if (!ok) {
+    if (st.gid) st.miss = 1;
     if (st.k && !run.missed.includes(st.k)) run.missed.push(st.k);
     if (retry && (st.again || 0) < 2) { const end = run.q.length - 1; back = again(st); let at = run.i >= end ? end + 1 : Math.min(run.i + 5, end); const by = j => run.q[j]?.k != null && run.q[j].k === back.k; while (at < end && (by(at) || by(at - 1))) at++; run.q.splice(at, 0, back); }   // (not beside the same word)
   }
@@ -209,7 +211,7 @@ function judge(ok, foot, body, { retry = true, override = false, title, voice: a
   chime(ok ? 'yes' : 'no'); if (ok) bar(true);
   foot.className = 'foot result ' + (ok ? 'yes' : 'no');
   foot.innerHTML = `<button class="grab" aria-label="Hide the answer" aria-expanded="true"><i></i></button><div class="res" role="status"><div class="rh">${MARK(ok)}<strong>${title || (!ok ? 'Not quite' : [3, 5, 8, 12].includes(run.combo) ? `${run.combo} in a row` : PRAISE[run.i % PRAISE.length])}</strong>${aloud ? say(aloud) : ''}</div>
-    <div class="full">${!ok && mine ? `<p class="lab yours">${icon('no')}${mine.lab}</p><div class="mineb">${mine.html}</div>${why && own ? `<p class="why">${esc(why)}</p>` : ''}` : ''}${!ok && body && (!title || mine) ? `<p class="lab right1">${icon('yes')}Correct answer</p>` : ''}${Array.isArray(body) ? full(body) : body || ''}${!ok && why && !(own && mine) ? `<p class="why">${esc(why)}</p>` : ''}${ctx || ''}${rest?.length ? `<button class="lit alla" aria-expanded="false">${icon('down')}All answers</button><div class="allb" hidden>${rest.map(h => `<div class="alli">${h}</div>`).join('')}</div>` : ''}</div></div>
+    <div class="full">${!ok && mine ? `<p class="lab yours">${icon('no')}${mine.lab}</p><div class="mineb">${mine.html}</div>${why && own ? `<p class="why">${esc(why)}</p>` : ''}` : ''}${!ok && body && (!title || mine) ? `<p class="lab right1">${icon('yes')}Correct answer</p>` : ''}${Array.isArray(body) ? full(body) : body || ''}${!ok && why && !(own && mine) ? `<p class="why">${esc(why)}</p>` : ''}${ctx || ''}${G.by[st.gid] ? `<button class="lit gx" data-g="${st.gid}">${icon('tip')}Explain ${esc(G.by[st.gid].t)}</button>` : ''}${rest?.length ? `<button class="lit alla" aria-expanded="false">${icon('down')}All answers</button><div class="allb" hidden>${rest.map(h => `<div class="alli">${h}</div>`).join('')}</div>` : ''}</div></div>
     <div class="rf"><button class="dnmore" aria-label="Scroll down" tabindex="-1">${icon('down')}</button>${!ok && override ? '<button class="btn soft ovr">I was right</button>' : ''}<button class="btn ${ok ? 'good' : 'main'} go">Continue</button></div>`;
   $('.go', foot).onclick = next; $('.go', foot).focus({ preventScroll: true });
   const aa = $('.alla', foot), lits = $$('.full .lit:not(.alla)', foot).filter(l => !l.closest('.allb'));
@@ -699,6 +701,32 @@ const STEPS = {
     el.innerHTML = `${kick('Grammar')}<h1 class="pat" lang="zh-CN">${esc(g.p)}</h1><p class="body">${esc(g.n)}</p><ul class="xs card">${g.ex.map(s => xrow(s)).join('')}</ul>`;
     cont(foot);
   },
+  // A structure of its own stop: its shape, what it says, two lines that use it. The full explanation opens only when asked for.
+  // A new use of a word already known stands beside the old one, with the sign that tells the two apart.
+  gram(st, _, el, foot) {
+    const p = G.by[st.gid], d = p.d, side = (o, cls, lab) => `<div class="card guse ${cls}"><small>${lab}</small><p class="gh" lang="zh-CN">${esc(o.h).replace(/[\u4e00-\u9fff]+/g, z => `<b>${z}</b>`)}</p><h2>${esc(o.m)}</h2><div class="egl"><div>${line(o.s)}<p class="en">${esc(o.s.e)}</p></div>${say(plain(o.s))}</div></div>`;
+    el.innerHTML = `<div class="gtop">${kick(d ? 'A new use' : 'Grammar')}<button class="lit gx" data-g="${p.id}">${icon('tip')}Explain</button></div>${d ? `<h1 class="pat" lang="zh-CN">${esc(p.t)}</h1><p class="body">${esc(d.rule)}</p>${side(d.old, 'us0', 'You know')}${side(d.new, 'us1', 'New')}`
+      : `<div class="shape" role="img" aria-label="${esc(p.f.map(x => x[0]).join(' + '))}">${p.f.map(([t, k]) => `<span class="${['open', 'key', 'may'][k]}"${k ? ' lang="zh-CN"' : ''}>${esc(t)}</span>`).join('')}</div><h1 class="ttl">${esc(p.en)}</h1><ul class="xs card">${p.ex.map(s => xrow(s)).join('')}</ul>`}`;
+    cont(foot);
+  },
+  // One question about a structure: fill the gap, say what the line means, say which use it is, or find the line that is right
+  gq(st, _, el, foot) {
+    const s = st.s, p = G.by[st.gid], heard = `<div class="stim"><div class="qline">${say(plain(s), 'Play the sentence')}<p class="zhq">${line(s, { mark: -1 })}</p></div></div>`, done = (ok, mine, rest, lead = '') => judge(ok, foot, lead ? lead + full([{ s }]) : [{ s }], { voice: plain(s), mine: { lab: 'You chose', html: mine }, why: st.why, rest });
+    if (st.q === 'fill') {
+      st.o.forEach((o, i) => { pyOf[o] ||= st.op[i]; }); const face = i => `<div class="gw"><span class="zh" lang="zh-CN">${token(st.o[i], st.op[i])}</span><p>${esc(st.oe[i])}</p></div>`;
+      el.innerHTML = `${ask('Complete the sentence')}<div class="stim"><div class="passage" id="cl">${line(s, { hide: s.i })}<p class="en">${esc(s.e)}</p></div></div>`;
+      const gap = $('.gap', el), box = choices(el, foot, st.opts, st.a, (ok, i) => { if (ok) $('#cl', el).innerHTML = `${line(s)}<p class="en">${esc(s.e)}</p>`; else gap.classList.add('bad'); done(ok, face(i), others(st.opts, i, st.a, face)); }, i => wordFace(st.o[i]), 'zhs');
+      $$('[data-i]', box).forEach((b, i) => { b.dataset.voice = st.o[st.opts[i]]; });
+      box.addEventListener('click', e => { const b = e.target.closest('[data-i]'); if (b && !b.disabled) { gap.classList.add('live'); gap.textContent = st.o[st.opts[b.dataset.i]]; } });
+    } else if (st.q === 'fix') {
+      el.innerHTML = ask('Which one is right?');
+      choices(el, foot, st.opts, 0, ok => done(ok, sentMine(st.bad)), i => line(i ? st.bad : s, { mark: -1 }), 'long');
+    } else {
+      const o = st.q === 'job' ? [p.d.old.m, p.d.new.m] : st.o, show = i => `<p class="ans1">${esc(o[i])}</p>`;
+      el.innerHTML = `${ask(st.q === 'job' ? `What does <span lang="zh-CN">${esc(p.t)}</span> mean here?` : esc(st.ask))}${heard}`;
+      choices(el, foot, st.opts, st.a, (ok, i) => done(ok, show(i), others(st.opts, i, st.a, show), show(st.a)), i => esc(o[i]), 'long'); speak(plain(s));
+    }
+  },
   talk(st, _, el, foot) {
     const t = run.unit.talks[st.n];
     el.innerHTML = `${kick('Teacher Talk')}<h1 class="ttl">${esc(t.t)}</h1><p class="body">${esc(t.b[0])}</p>
@@ -826,6 +854,12 @@ main.addEventListener('click', e => { const b = e.target.closest('.tr2'); if (b)
 // two people talking, as in a messages app: no faces, the side says who; the first line carries its own play button
 const turn = (s, side) => `<div class="turn ${side}"><span class="says2">${say(plain(s))}${slow(plain(s))}</span><div class="bub">${line(s, { mark: -1 })}</div></div>`;
 
+// The explanation of a structure, for whoever wants it: when to use it, its order, what it gets mixed up with
+main.addEventListener('click', e => {
+  const b = e.target.closest('.gx'), p = b && G.by[b.dataset.g]; if (!p) return;
+  openSheet(`<div class="gexp"><h1 class="pat" lang="zh-CN">${esc(p.t)}</h1><p class="lead">${esc(p.en)}</p>${p.x.map(x => `<section><h3>${esc(x.h)}</h3><p class="body">${esc(x.b)}</p>${x.ex ? `<ul class="xs card">${x.ex.map(s => `<li><i class="vd ${s.ok ? 'y' : 'n'}" role="img" aria-label="${s.ok ? 'Right' : 'Wrong'}">${icon(s.ok ? 'yes' : 'no')}</i><div>${line(s)}<p class="en">${esc(s.e)}</p></div>${s.ok ? say(plain(s)) : ''}</li>`).join('')}</ul>` : ''}</section>`).join('')}</div>`);
+});
+
 function complete(id, score) {
   const u = D.unit[id.split('.')[0]], had = nodeIds(u).every(done), old = state.done[id];
   stopDone(id, score); // keeps the best score; a pass on a later day counts as the second, strong one
@@ -833,7 +867,7 @@ function complete(id, score) {
   return !had && nodeIds(u).every(done);
 }
 export function finish(r) {
-  stop(); forget(r.id); hidePop();
+  stop(); forget(r.id); hidePop(); learned(r.q || []);
   const score = r.asked ? Math.round(100 * r.right / r.asked) : 100, id = r.id;
   // a late word (one that moved into a stop already finished) gets its card here too, though it was only shown and checked
   const taught = [...(r.node.type === 'lesson' ? r.unit.lessons[+r.node.n[1] - 1].words : []), ...(r.q || []).filter(s => (s.late || s.first || r.made) && s.type === 'word').map(s => s.k)];

@@ -38,9 +38,12 @@ export const EAR = new Set(['listen', 'hear']);
 // chars: how many characters are learned by hand; stages: what is done with each, in order (trace over the outline after
 // watching it once, write while the outline fades, write from memory); words: how many whole words are then written into a sentence.
 export const WRITING = { chars: 3, stages: ['trace', 'fade', 'memory'], words: 2 };
-export const TIER = { pairs: 1, gist: 1, picword: 1, meaning: 1, listen: 1, cloze: 1, hear: 1, reply: 1, say: 1, note: 1, caption: 1, payoff: 1, order: 2, chat: 2, type: 3, spell: 3, write: 3, speak: 3 };
+export const TIER = { pairs: 1, gist: 1, picword: 1, meaning: 1, listen: 1, cloze: 1, hear: 1, reply: 1, say: 1, note: 1, caption: 1, payoff: 1, gq: 1, order: 2, chat: 2, type: 3, spell: 3, write: 3, speak: 3 };
+// A chapter's Grammar stops stand on the road where its outline says (u.g: n, the stop each follows)
+export const GRAM = { type: 'grammar', t: 'Grammar', job: 'Say it with a new structure', ic: 'puzzle' };
+export const nodesOf = u => !u.g ? NODES : NODES.flatMap(n => [n, ...u.g.filter(g => g.at === n.n).map(g => ({ ...GRAM, n: g.n }))]);
 // Steps that only show something: nothing is asked. guess asks, but before the word is taught, so it never counts.
-export const SHOWN = new Set(['lead', 'hook', 'word', 'grammar', 'talk', 'dialogue', 'story', 'char', 'guess']);
+export const SHOWN = new Set(['lead', 'hook', 'word', 'grammar', 'talk', 'dialogue', 'story', 'char', 'guess', 'gram']);
 const text = s => s.t.join('');
 // steps that are about one word (the others are about a chat, a picture or a text, and only carry the word they exercise)
 export const WORDY = new Set(['meaning', 'listen', 'cloze', 'type', 'spell', 'write', 'order', 'picword']);
@@ -80,7 +83,7 @@ export function sents(s, unit, byKey, whole = false) {
     : t === 'hear' ? [c.a, c.b]
     : t === 'chat' ? (whole ? [c.b] : [c.a, c.b])
     : t === 'caption' ? unit.pics[s.set].map(x => x.s)
-    : t === 'order' ? [s.s]
+    : t === 'order' || t === 'gq' ? [s.s]
     : whole ? []
     : t === 'say' ? [unit.says[s.n].t, ...unit.says[s.n].o]
     : t === 'note' ? [unit.notes[s.n].s, unit.notes[s.n].q]
@@ -89,7 +92,7 @@ export function sents(s, unit, byKey, whole = false) {
 }
 // How many of the course's words have been taught when a stop opens (a New words stop teaches its own as it goes)
 export function taughtBefore(node, unit, byKey) {
-  const { at } = course(byKey), kind = node[0], n = +node.slice(1) || 0, upto = kind === 'l' ? n - 1 : kind === 'p' ? n : kind === 'r' || kind === 't' ? n * 2 : 4;
+  const { at } = course(byKey), kind = node[0], n = +node.slice(1) || 0, upto = kind === 'l' ? n - 1 : kind === 'p' ? n : kind === 'r' || kind === 't' ? n * 2 : kind === 'g' ? n + 1 : 4;
   return (at[unit.id]?.[0] ?? 0) + unit.lessons.slice(0, upto).reduce((a, l) => a + l.words.length, 0);
 }
 // The words in a step's sentences that the learner has not been taught: a course word that comes later (or, in its own

@@ -70,6 +70,6 @@ elif __name__ == '__main__':
             for v in o.values(): walk(v)
         elif isinstance(o, list):
             for v in o: walk(v)
-    for f in glob.glob('data/theme*.json') + glob.glob('data/more*.json') + ['data/words.json']: walk(json.load(open(f, encoding='utf-8')))
+    for f in glob.glob('data/theme*.json') + glob.glob('data/more*.json') + ['data/words.json', 'data/grammar.json']: walk(json.load(open(f, encoding='utf-8')))
     for k, v in guessed.items(): print(json.dumps(k, ensure_ascii=False) + ': ' + json.dumps(v, ensure_ascii=False) + ',')
     print(len(guessed), 'sentences to read', file=sys.stderr)

@@ -39,3 +39,13 @@ The last page of a stop shows the chapter's question again while it is still ope
 ## Before a chapter counts as done
 Every line recorded, every picture shows what its caption says, every wrong answer explained, all tests green,
 every stop walked right and wrong at 360 px in light and dark, and the open question really is answered in the story.
+
+## Grammar stops
+
+A chapter teaches two or three structures, each in a stop of its own on the road (`content/grammar.json`, `js/grammar.js`), not as a card inside a New words stop.
+
+- **Show:** the shape of the structure, what it says, two lines that use it. The full explanation (when to use it, word order, what it is mixed up with) opens only when it is asked for, there and on every answer.
+- **A new use of a known word** (上去: go up, then 看上去 looks) stands beside the use the learner knows, with the sign that tells the two apart. The first questions only ask which use a line has.
+- **Use:** six to nine questions of several kinds: what the line means, fill the gap against look-alikes, build it, find the line that is right. Every answer says why.
+- **Come back:** the next pit stops and the review bring each point back, then other stops after 1, 3, 7, 16, 35 and 90 days, each time in a sentence not seen before. A miss brings it back sooner.
+- Each point has at least four questions kept for later. Sentences only use words already taught or below the level.

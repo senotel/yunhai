@@ -29,7 +29,7 @@ def level(t, p=''):
 J = lambda f: json.load(open(f, encoding='utf-8'))
 dic = J('data/dict.json')
 for w in J('data/words.json'): lv.setdefault(w['w'], 5)   # a word the course teaches is never easier than the course
-PAT = ' '.join(le['grammar']['p'] for n in range(1, 17) for u in J(f'data/theme{n}.json')['units'] for le in u['lessons'] if le.get('grammar'))
+PAT = ' '.join(f[0] for g in J('data/grammar.json')['points'] for f in g['f'] if f[1]) + ' ' + ' '.join(le['grammar']['p'] for n in range(1, 17) for u in J(f'data/theme{n}.json')['units'] for le in u['lessons'] if le.get('grammar'))
 sents, seen = {}, {}
 def walk(o, th):
     if isinstance(o, dict):

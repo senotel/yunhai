@@ -17,7 +17,7 @@ def walk(o):
         for v in o.values(): walk(v)
     elif isinstance(o, list):
         for v in o: walk(v)
-for f in sorted(glob.glob('data/theme*.json') + glob.glob('data/more*.json')) + ['data/words.json']: walk(json.load(open(f, encoding='utf-8')))
+for f in sorted(glob.glob('data/theme*.json') + glob.glob('data/more*.json')) + ['data/words.json', 'data/grammar.json']: walk(json.load(open(f, encoding='utf-8')))
 hard = sorted(t for t in seen if t not in course and lv.get(t) in ('5', '6', '7-9'))
 # course words that the list also has at a lower level in another sense (才, 等): in a sentence they are not strangers
 old = sorted(t for t in course if t in low)

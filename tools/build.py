@@ -225,6 +225,16 @@ for w in dict.fromkeys(byk.values()):
     for ch in w:
         s = split_char(ch)
         if s and ch not in [x['c'] for x in kin[s['b']]]: kin[s['b']].append({'c': ch, 'w': w, 'p': ' '.join(x[0] for x in pinyin(ch, style=Style.TONE))})
+# Grammar stops (content/grammar.json): the points of a chapter leave its New words stops and get stops of their own
+POINTS = json.load(open('content/grammar.json', encoding='utf-8'))['points']
+gramin = lambda uid: [p for p in POINTS if p['u'] == uid]
+def gq(x):
+    s = seg(x); return {**{k: v for k, v in x.items() if k not in ('s', 'e', 'i', 'bad')}, 's': {**s, 'i': s['t'].index(x['i'])} if x.get('i') else s, **({'op': [sentence(o, '', lone=True)['p'][0] for o in x['o']]} if x['q'] == 'fill' else {}), **({'bad': sentence(x['bad'], '')} if x.get('bad') else {})}
+def gpoint(p):
+    exs = lambda l: [{**seg(x), **({'ok': x['ok']} if 'ok' in x else {})} for x in l]
+    d = p.get('d'); side = lambda o: {**{k: v for k, v in o.items() if k not in ('s', 'e')}, 's': seg(o)}
+    return {**p, **({'ex': exs(p['ex'])} if p.get('ex') else {}), **({'d': {'rule': d['rule'], 'old': side(d['old']), 'new': side(d['new'])}} if d else {}),
+            'x': [{**x, **({'ex': exs(x['ex'])} if x.get('ex') else {})} for x in p['x']], 'steps': [gq(x) for x in p['steps']], 'more': [gq(x) for x in p['more']]}
 for n in range(1, 17):
     src = json.load(open(f'content/theme{n}.json', encoding='utf-8'))['units']
     more = json.load(open(f'content/units/theme{n}.json', encoding='utf-8'))['units']
@@ -252,7 +262,7 @@ for n in range(1, 17):
                             seen.add(ch); d = json.load(open(f, encoding='utf-8')); ink[ch] = {'strokes': d['strokes'], 'medians': d['medians']}
                     if w.get('s2'): second2[w['k']] = sentence(w['s2'], w['e2'], m['word'], m['pinyin'].replace(' ', ''))
                 g = l['grammar']
-                ls.append({'words': [w['k'] for w in part], 'grammar': {'p': g['p'], 'n': g['n'], 'ex': [seg(x) for x in g['ex']]} if half else None, **({'hand': h} if (h := hands[len(ls)]) else {})})
+                ls.append({'words': [w['k'] for w in part], 'grammar': {'p': g['p'], 'n': g['n'], 'ex': [seg(x) for x in g['ex']]} if half and not gramin(uid) else None, **({'hand': h} if (h := hands[len(ls)]) else {})})
             who = list(dict.fromkeys(x['w'] for x in l['dialogue']))
             # a role-play: `me` is the learner's part, and each of their turns has a cue in English and either two wrong lines (pick) or tiles (build)
             turn = lambda x: {'cue': x['cue'], 'how': x['how'], **({'x': [{**seg(y), **({'why': y['why']} if y.get('why') else {})} for y in x['x']]} if x['x'] else {})} if x.get('cue') else {}
@@ -268,10 +278,10 @@ for n in range(1, 17):
                       'talks': [{'t': t['t'], 'b': t['b'], 'ex': [{'s': seg(x), 'ok': x['ok']} for x in t['ex']], 'q': asked(uid, [t['q']], 't')[0]} for t in u['talks']],
                       'dialogues': dl, **pr, 'chars': chars, 'story': {'en': st['en'], 'zh': st['zh'], 'pic': shot(ph['story']), 'p': [seg(x) for x in st['p']], 'qs': asked(uid, st['qs'])}})
         out.append({'id': uid, 'en': u['en'], 'zh': u['zh'], 'goal': u['goal'], 'pic': cover['p'], 'n': sum(len(l['words']) for l in ls),
-                    'story': st['en'], 'c': ''.join(x['c'] for x in chars), 'talks': [t['t'] for t in u['talks']]})
+                    'story': st['en'], 'c': ''.join(x['c'] for x in chars), 'talks': [t['t'] for t in u['talks']], **({'g': [{'n': p['n'], 'at': p['at'], 't': p['t'], 'en': p['en']} for p in gramin(uid)]} if gramin(uid) else {})})
     dump({'units': units}, f'data/theme{n}.json')
     # the back of each flash card: a second sentence and how its characters are built
-    lines = [s for u in units for s in [x[y] for x in u['chats'] for y in 'ba'] + [x['s'] for x in u['notes']] + [x['s'] for d in u['dialogues'] for x in d['l']] + [s for l in u['lessons'] if l['grammar'] for s in l['grammar']['ex']] + u['story']['p']]
+    lines = [s for u in units for s in [x[y] for x in u['chats'] for y in 'ba'] + [x['s'] for x in u['notes']] + [x['s'] for d in u['dialogues'] for x in d['l']] + [s for l in u['lessons'] if l['grammar'] for s in l['grammar']['ex']] + [seg(e) for u in units for p in gramin(u['id']) for e in p.get('ex', [])] + u['story']['p']]
     second = {}
     for w in words:
         if w['th'] != n: continue
@@ -295,6 +305,7 @@ for w in words:
         if p != bare(p) and not (c in '一不' and p not in ('yī', 'bù')): heard[c][p] += 1
 for n, second in backs.items():
     dump({'s': second, 'c': {k: t for w in words if w['th'] == n for k, t in inword(w).items()} | {c: t for c in dict.fromkeys(''.join(w['w'] for w in words if w['th'] == n)) if (t := tree(c))}}, f'data/more{n}.json')
+dump({'points': [gpoint(p) for p in POINTS]}, 'data/grammar.json')
 dump(words, 'data/words.json')
 dump(outline, 'data/outline.json')
 print(len(art), 'pictures;', len(seen), 'characters with strokes')

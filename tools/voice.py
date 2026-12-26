@@ -31,7 +31,7 @@ def aloud(x):
 
 def lines():
     """(theme, pack, kind, text, speaker) for everything that can be spoken; tiles come with kind 't'."""
-    ws = json.load(open(R + 'data/words.json'))
+    ws, GR = json.load(open(R + 'data/words.json')), json.load(open(R + 'data/grammar.json'))['points'] if os.path.exists(R + 'data/grammar.json') else []
     yield 0, 'common', 0, SAMPLE, 'zf_002'
     for w in ws: yield w['th'], f'w{w["th"]}', 0, clean(w['w']), word(clean(w['w']))
     for n in range(1, 17):
@@ -60,6 +60,10 @@ def lines():
             for x in [t['q'] for t in u['talks']] + u['story']['qs'] + [x for g in u['dialogues'] for x in g['qs']]:
                 for t in dict.fromkeys([x['q']] * (not re.search('[A-Za-z]', x['q'])) + x['o'] + [aloud(x)]):
                     if t and HAN.search(t): yield n, u['id'], 4, clean(t), cast.voice(clean(t))
+            for g in GR:
+                if g['u'] == u['id']:
+                    for x in g.get('ex', []) + [g['d'][k]['s'] for k in ('old', 'new') if g.get('d')] + [x for b in g['x'] for x in b.get('ex', []) if x.get('ok')] + [x['s'] for x in g['steps'] + g['more']]: yield one(1, x)
+                    for x in g['steps'] + g['more']: tiles += [*(x.get('bad') or {}).get('t', []), *([o for o in x['o'] if HAN.search(o)] if x.get('o') else [])]
             for l in u['lessons']:
                 for x in (l['grammar'] or {}).get('ex', []): yield one(1, x)
             for g in u['dialogues']:
@@ -125,6 +129,7 @@ def readings(count=None):
             for v in node.values(): learn(v)
         elif isinstance(node, list):
             for v in node: learn(v)
+    learn(json.load(open(f'{R}data/grammar.json')))
     for n in range(1, 17): learn(json.load(open(f'{R}data/theme{n}.json')))
     for w in json.load(open(R + 'data/words.json')):
         learn(w)
