@@ -11,3 +11,8 @@ test('what is spelt right is left alone, and so is a word half typed', () => { f
 test('characters mixed up by sound, by eye or in order', async () => {
   for (const [q, w] of Object.entries({ 己经: '已经', 在见: '再见', 银航: '银行', 电恼: '电脑', 友朋: '朋友', 图馆书: '图书馆', 新年快了: '新年快乐', 办公是: '办公室' })) assert.equal((await D.search(q)).near[0]?.w, w, q);
 });
+test('a phrase of real words that means nothing is held against what the dictionary has', () => {
+  for (const [q, w, z] of [['gree tea', 'green tea', '绿茶'], ['want ot', 'want to', '想'], ['go up too meet', 'go up to meet', '迎'], ['wach tv', 'watch tv', '收视']]) { const m = D.mend(q); assert.equal(m?.fixes[0].q, w, q); assert.equal(m.hits[0].w, z, q); }
+  assert.ok(D.mend('schoolbga').fixes.some(f => f.q === 'schoolbag'));
+});
+test('ü may be typed as ü, v or a plain u', () => { for (const [q, w] of [['honglüdeng', '红绿灯'], ['nver', '女儿'], ['nuer', '女儿'], ['lǜsè', '绿色'], ['lvse', '绿色'], ['luse', '绿色']]) { assert.equal(D.quick(q)[0]?.w, w, q); assert.equal(D.spelt(q), true, q); } });

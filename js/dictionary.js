@@ -43,7 +43,7 @@
 
 import * as FIX from './dict-fix.js';
 // VERSION is the fingerprint of data/dict (tools/dict_fast.py writes it): with it in the address a phone keeps a file until the data changes
-const BASE = new URL('../data/dict/', import.meta.url), VERSION = '2209bf0d';
+const BASE = new URL('../data/dict/', import.meta.url), VERSION = '5a7dc653';
 let read = async f => { const r = await fetch(new URL(`${f}?v=${VERSION}`, BASE)); if (!r.ok) throw new Error(`${f} ${r.status}`); return r.json(); };
 export const useReader = fn => { read = fn; store.clear(); I = P = W = Q = null; FIX.reset(); };   // for tests: fn(file) -> parsed JSON
 const store = new Map();
@@ -213,9 +213,12 @@ export const mender = () => FIX.loaded() ? Promise.resolve() : get('fix.json').t
 // At once: what was probably meant, and the words it finds. null while everything typed is known, or nothing is near.
 // three suggestions, and never all of one kind while the other has a likely one: "sunv" may be sun, and may be sūnnǚ
 const both = l => { const a = l.slice(0, 3), o = a.length === 3 && new Set(a.map(f => f.kind)).size === 1 && l.slice(3).find(f => f.kind !== a[0].kind); return o ? [...a, o] : a; };
+// every meaning of the common words, by itself: what a mistyped phrase is held against
+const said = () => { if (Q.said?.n === Q.en.length) return Q.said; const seen = new Set(), l = []; for (const g of Q.en) for (const x of g.split(/[;,]/)) { const t = x.trim().replace(/^(to|a|an|the) (?=.)/, ''); if (t.length > 4 && t.length < 40 && t.includes(' ') && /^[a-z' -]+$/.test(t) && !seen.has(t)) { seen.add(t); l.push(FIX.heading(t)); } } l.n = Q.en.length; return Q.said = l; };
 export function mend(q, limit = 40, kind) {
   const s = String(q ?? '').normalize('NFC').trim(); if (!Q || !FIX.loaded() || /[\u3400-\u9fff]/.test(s) || !/[a-z]{2}/i.test(s.normalize('NFD').replace(MARK, ''))) return null;
   const list = (kind ? FIX.fixes(s, 8).filter(f => f.kind === kind || f.kind === 'words').slice(0, 3)  : both(FIX.fixes(s, 8))), of = f => f.kind === 'words' ? f.q.split(' ').map(w => quick(w, 1)?.[0]).filter(Boolean) : quick(f.q, limit, kind) || [];
+  if (/[a-z] +[a-z]/i.test(s) && kind !== 'pinyin' && list[0]?.kind !== 'pinyin') { const ph = FIX.phrase(s, said()).map(q => ({ q, kind: 'en' })); list.unshift(...ph); for (let i = list.length - 1; i >= ph.length; i--) if (ph.some(f => f.q === list[i].q) || i > 3) list.splice(i, 1); }
   const good = list.map(f => ({ ...f, hits: of(f) })).filter(f => f.hits.length); if (!good.length) return list.length ? { fixes: list, hits: [] } : null;
   return { fixes: good.map(({ q, kind }) => ({ q, kind })), hits: good[0].hits };
 }
@@ -247,8 +250,8 @@ async function nearest(q, limit, kind) {
 }
 
 // ---------- the commonest words, at once ----------
-const MARK = /[\u0300-\u036f]/g, flat = s => s.toLowerCase().replace(/ü/g, 'v').normalize('NFD').replace(MARK, '').replace(/[^a-z]/g, '');
-const add = (d, n = Q.w.length) => { Q.w.push(...d.w.split('\n')); Q.d.p.push(...d.p); Q.d.g.push(...d.g); for (const k in d.t) Q.d.t[+k + n] = d.t[k]; Q.py.push(...d.p.map(flat)); Q.en.push(...d.g.map(g => ' ' + g.toLowerCase().replace(/\([^)]*\)/g, ''))); };
+const MARK = /[\u0300-\u036f]/g, flat = s => s.toLowerCase().normalize('NFD').replace(/u\u0308/g, 'v').replace(MARK, '').replace(/[^a-z]/g, '');
+const add = (d, n = Q.w.length) => { Q.w.push(...d.w.split('\n')); Q.d.p.push(...d.p); Q.d.g.push(...d.g); for (const k in d.t) Q.d.t[+k + n] = d.t[k]; Q.py.push(...d.p.map(flat)); Q.pu = Q.py.map(p => p.includes('v') ? p.replace(/v/g, 'u') : p); had = ['', null]; Q.said = null; Q.en.push(...d.g.map(g => ' ' + g.toLowerCase().replace(/\([^)]*\)/g, ''))); };
 export async function core(more = false) {
   if (!Q) { const d = await get('c0.json'); if (!Q) { LEVELS.forEach((l, i) => { l.count = d.starts[i + 1] - d.starts[i]; }); Q = { d: { starts: d.starts, p: [], g: [], t: {} }, w: [], py: [], en: [], all: false }; add(d); } }
   if (more) await mender().catch(() => {});
@@ -268,10 +271,10 @@ export function kinds(q) {
 }
 let had = ['', null];
 function latin(s) {   // the common words it may be: as pinyin, as English; each exact first
-  if (had[0] === s && had[2] === Q.w.length) return had[1]; const { d, py, en } = Q, n = Q.w.length;
+  if (had[0] === s && had[2] === Q.w.length) return had[1]; const { d, py, pu, en } = Q, n = Q.w.length;
   const p = flat(s), tone = /[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/.test(s) && s.replace(/[\s'’-]/g, ''), e = tone ? '' : s.replace(/^(to|a|an|the) (?=.)/, ''), P = [[], [], [], [], []], E = [[], [], [], [], []];
   for (let i = 0; i < n; i++) {
-    if (p && py[i].startsWith(p) && (!tone || d.p[i].toLowerCase().replace(/[\s'’-]/g, '').startsWith(tone))) P[py[i] === p ? 0 : 1].push(i);
+    if (p && (py[i].startsWith(p) || pu[i].startsWith(p)) && (!tone || d.p[i].toLowerCase().replace(/[\s'’-]/g, '').startsWith(tone))) P[py[i] === p || pu[i] === p ? 0 : 1].push(i);
     if (e.length > 1) { const g = en[i], k = g.indexOf(' ' + e); if (k >= 0) { const parts = g.split(/[;,]/), full = parts.findIndex(x => x.trim().replace(/^(to|a|an|the) /, '') === e); E[full === 0 ? 0 : full > 0 ? 1 : /[a-z]/.test(g[k + e.length + 1] || '') ? 3 : 2].push(i); } }
   }
   had = [s, [P, E], n]; return had[1];

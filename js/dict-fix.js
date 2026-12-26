@@ -16,7 +16,7 @@ export function load(d) {
 }
 export function sounds(list) {
   const at = new Map(); list.forEach((p, i) => { if (p && !at.has(p)) at.set(p, i); });
-  Y = make([...at.keys()], Float32Array.from(at.values(), i => 7.4 - 1.15 * Math.log10(i + 12)));
+  Y = make([...at.keys()], Float32Array.from(at.values(), i => 7.4 - 1.15 * Math.log10(i + 12))); Y.also = new Set([...at.keys()].filter(p => p.includes('v')).map(p => p.replace(/v/g, 'u')));   // many people type a plain u for ü
 }
 export const reset = () => { E = Y = S = null; };
 export const loaded = () => !!E, heard = () => !!Y;
@@ -81,9 +81,9 @@ export function word(s, L = E, pin = false, n = 6) {
   }
   return out;
 }
-const has = (L, w) => !!L && L.at.has(w);
-const starts = (L, s) => { if (!L) return false; if (L.w !== E.w) return L.w.some(w => w.startsWith(s)); let a = 0, b = L.w.length; while (a < b) { const m = a + b >> 1; if (L.w[m] < s) a = m + 1; else b = m; } return !!L.w[a]?.startsWith(s); };
-const flat = s => s.toLowerCase().replace(/ü/g, 'v').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z]/g, '');
+const has = (L, w) => !!L && (L.at.has(w) || !!L.also?.has(w));
+const starts = (L, s) => { if (!L) return false; if (L.w !== E.w) return L.w.some(w => w.startsWith(s)) || [...L.also].some(w => w.startsWith(s)); let a = 0, b = L.w.length; while (a < b) { const m = a + b >> 1; if (L.w[m] < s) a = m + 1; else b = m; } return !!L.w[a]?.startsWith(s); };
+const flat = s => s.toLowerCase().normalize('NFD').replace(/u\u0308/g, 'v').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z]/g, '');
 const LINK = new Set('a an the to of in on at for and or by with as is be it from i my me you your he she we they'.split(' '));
 const wordsOf = q => q.toLowerCase().replace(/['’]s?\b/g, '').match(/[a-z]+/g) || [];
 export const whole = q => { const ws = wordsOf(q); return ws.length > 0 && ws.every(w => LINK.has(w) || has(E, w)) || has(Y, flat(q)); };   // every word typed is a word by itself, not only the start of one
@@ -96,6 +96,15 @@ const words = p => { if (!Y || p.length < 5) return null; const n = p.length, be
   for (let i = 0; i < n; i++) for (let k = 2; k < 13 && i + k <= n; k++) { const j = Y.at.get(p.slice(i, i + k)); if (j === undefined || k === 1) continue; const c = best[i] + 9 - Y.z[j]; if (c < best[i + k]) { best[i + k] = c; back[i + k] = i; } }
   if (best[n] > 1e8) return null; const out = []; for (let e = n; e; e = back[e]) out.unshift(p.slice(back[e], e)); return out.length > 1 && out.length < 9 ? out : null; };
 const SYL = /^(?:(?:[zcs]h?|[bpmfdtnlgkhjqxryw])?(?:iang|iong|uang|ueng|ang|eng|ing|ong|ian|iao|uai|uan|ai|an|ao|ei|en|er|ia|ie|in|iu|ou|ua|ue|ui|un|uo|ve|a|e|i|o|u|v))+$/, syllables = p => SYL.test(p);
+
+// Several words, each perhaps a word by itself (gree tea, want ot): the whole is compared with the meanings the dictionary really has.
+//   list: [{ t: 'green tea', j: 'greentea', m: mask }], commonest first
+export const heading = t => ({ t, j: t.replace(/[^a-z]/g, ''), m: mask(t.replace(/[^a-z]/g, '')) });
+export function phrase(q, list) {
+  const s = wordsOf(q.replace(/^\s*(to|a|an|the) (?=\S+ \S)/i, '')).join(''); if (s.length < 5 || s.length > 38) return []; const m = mask(s), max = s.length < 7 ? 1.3 : s.length < 11 ? 1.9 : 2.4, out = [], seen = new Set();
+  for (let i = 0; i < list.length; i++) { const x = list[i]; if (Math.abs(x.j.length - s.length) > 2 || bits(x.m ^ m) > 3 || seen.has(x.t)) continue; const d = apart(s, x.j, max); if (d > max) continue; seen.add(x.t); out.push({ t: x.t, v: d + .22 * Math.log10(i + 10) }); }
+  return out.sort((a, b) => a.v - b.v).slice(0, 3).map(x => x.t);
+}
 
 /* ---------- what was typed ---------- */
 export function fixes(q, n = 3) {
@@ -115,6 +124,6 @@ export function fixes(q, n = 3) {
   if (!out.length || out.every(x => x.v < 0)) { const w = words(p); if (w) out.unshift({ q: w.join(' '), kind: 'words', v: 8 }); }
   const top = out.sort((a, b) => b.v - a.v)[0]?.v ?? 0, seen = new Set();
   const forms = q => [q, q + 's', q.replace(/s$/, '')];   // a word and its plural are one suggestion
-  return out.filter(x => x.v > top - 4 && !forms(x.q).some(f => seen.has(f)) && seen.add(x.q)).slice(0, n).map(({ q, kind }) => ({ q, kind }));
+  return out.filter(x => x.v > top - 4 && !forms(x.q).some(f => seen.has(f)) && seen.add(x.q)).slice(0, n).map(({ q, kind }) => ({ q: kind === 'pinyin' ? q.replace(/v/g, 'ü') : q, kind }));
 }
 export function shapeCost(a, b) { if (!S) return 1; if (S.alike.some(g => g.includes(a) && g.includes(b))) return .5; const x = S.parts.get(a) || [], y = S.parts.get(b) || [], n = x.filter(c => y.includes(c) || c === b).length + (y.includes(a) ? 1 : 0); return n ? .75 : 1.3; }
