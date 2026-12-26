@@ -61,7 +61,7 @@ async function clip(text) {
   return u;
 }
 // A number has no recording of its own: it is put together from recorded pieces (四百, 五十六, 万 …), each cut close, the last one with
-// the fall that ends a phrase (its key ends in a full stop). voice/num.mp3, data/voice18.json; made by tools/numbers.py.
+// the fall that ends a phrase (its key ends in a full stop). voice/num.mp3, data/voice18.json; made by tools/number_voice.py.
 let ctx = null; const pcm = new Map();
 async function joined(zh, gap = 0) {
   if (urls.has(zh + gap)) return urls.get(zh + gap); await loadVoice(18); const { sounds } = await import('./numbers.js'), ps = sounds(zh.slice(1)); ctx ||= new OfflineAudioContext(1, 1, 24000);

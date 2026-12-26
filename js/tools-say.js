@@ -51,19 +51,19 @@ function one(mode, x, el, answer, scores) {
   const text = plain(x.s), hidden = mode !== 'read';
   el.innerHTML = `<h2 class="task">${TASK[mode]}</h2>
     ${x.q ? `<div class="tqa"><div>${line(x.q, { mark: -1 })}<p class="en">${esc(x.q.e)}</p></div><button class="say" data-say="${esc(plain(x.q))}" aria-label="Hear the question">${icon('sound')}</button></div><p class="tcue">Think of your answer, then see one you can use and say it.</p>` : ''}
-    <div class="tcard${hidden ? ' veil' : ''}"><div class="tline">${line(x.s, { mark: -1 })}</div>${x.q ? '' : shapes(x.s)}<p class="en">${esc(x.s.e)}</p>${hidden ? `<button class="tpeek">${icon('eye')}${x.q ? 'Show an answer' : 'Show the words'}</button>` : ''}</div>
+    <div class="tcard${hidden ? ' covered' : ''}"><div class="tline">${line(x.s, { mark: -1 })}</div>${x.q ? '' : shapes(x.s)}<p class="en">${esc(x.s.e)}</p>${hidden ? `<button class="tpeek">${icon('eye')}${x.q ? 'Show an answer' : 'Show the words'}</button>` : ''}</div>
     <div class="thear flat"><button class="round tplay" aria-label="Hear the model">${icon('sound')}</button><button class="tslow">Slow</button>${speedBtn()}</div>
     <div class="tmicw"><button class="tmic" aria-label="Start speaking"><i></i>${icon('speaking')}</button><p class="tstate" aria-live="polite">Tap and say it</p></div>
     <div class="tres" aria-live="polite"></div>`;
   const play = slow => hear(text, x.th, slow);
   $('.tplay', el).onclick = () => play(false); $('.tslow', el).onclick = () => play(true);
-  if ($('.tpeek', el)) $('.tpeek', el).onclick = () => $('.tcard', el).classList.remove('veil');
+  if ($('.tpeek', el)) $('.tpeek', el).onclick = () => $('.tcard', el).classList.remove('covered');
   if (mode === 'shadow') play(false); else if (x.q) hear(plain(x.q), x.th);
   const mic = $('.tmic', el), state = $('.tstate', el), res = $('.tres', el), t = R.n;
   let ctl = null, fin = null, mine = '', marked = false;
   const bye = () => { if (mine) URL.revokeObjectURL(mine); mine = ''; };
   addEventListener('yh:nav', function off() { removeEventListener('yh:nav', off); ctl?.abort(); bye(); });
-  const mark = (ok, html) => { if (marked) { const d = $('.tdetail'); if (d) d.outerHTML = html; return; } marked = true; $('.tcard', el).classList.remove('veil'); $('.tmicw', el).classList.add('small'); answer(ok, html); };
+  const mark = (ok, html) => { if (marked) { const d = $('.tdetail'); if (d) d.outerHTML = html; return; } marked = true; $('.tcard', el).classList.remove('covered'); $('.tmicw', el).classList.add('small'); answer(ok, html); };
   const judge = why => {   // no checker: the learner is the judge
     res.innerHTML = `<p>${why}</p><div class="tself"><button class="btn" data-ok="1">${icon('yes')}Close enough</button><button class="btn" data-ok="">${icon('redo')}Not yet</button></div>`;
     $('.tself', res).onclick = e => { const b = e.target.closest('button'); if (!b) return; res.innerHTML = ''; mark(!!b.dataset.ok, '<div class="tdetail"></div>'); };
@@ -71,7 +71,7 @@ function one(mode, x, el, answer, scores) {
   if (!speech.ready().how) { $('.tmicw', el).hidden = true; judge('How close were you to the model?'); return; }
   mic.onclick = async () => {
     if (ctl) { if (mic.classList.contains('think')) return; fin.abort(); state.textContent = 'One moment'; mic.classList.add('think'); return; }
-    if (x.q) $('.tcard', el).classList.remove('veil');   // an answer is said with its words in view
+    if (x.q) $('.tcard', el).classList.remove('covered');   // an answer is said with its words in view
     stop(); res.innerHTML = ''; ctl = new AbortController(); fin = new AbortController(); mic.classList.add('live'); mic.setAttribute('aria-label', 'Stop'); const lvl = mic.firstElementChild;
     try {
       const r = await speech.listen({ text: x.s.t, pinyin: x.s.p, signal: ctl.signal, done: fin.signal,

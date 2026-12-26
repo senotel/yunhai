@@ -1,7 +1,8 @@
-// The places of Base Camp, drawn by hand in code: nothing here is a picture file. The opening film (js/opening.js) moves through them in one
+// The places of Base Camp, drawn by hand in code: nothing here is a picture file. They move in one
 // unbroken shot, and every stop of the chapter opens on one of them (js/camp.js). Each place is a function of time, so it is always alive.
 // Two things run through all of it: a red thread (in an old Chinese story it ties together the people who are meant to meet) and a circle
 // (the moon, a table, the sun, a character). Crimson belongs to the thread alone.
+import { RIDE } from './ride-art.js';
 export const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), mix = (a, b, t) => a + (b - a) * t;
 export const ease = (a, b, x) => { const t = clamp((x - a) / (b - a)); return t * t * t * (t * (6 * t - 15) + 10); };
 const TAU = Math.PI * 2, rng = s => () => { s |= 0; s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
@@ -236,6 +237,7 @@ export const festoon = k => f => [mix(-20, k.W + 20, f), k.H * (.07 + .055 * Mat
 /* ---------- a place, on its own, for the start of a stop ---------- */
 const line = (k, y, amp = .012, f2 = 2) => f => [mix(-10, k.W + 10, f), k.H * (y + amp * Math.sin(f * P * f2))];
 export const PLACES = {
+  ...RIDE,
   station: (g, k, t, h, s) => { drawRiver(g, k, t, { mood: 'dawn', up: ease(0, 1.8, t), pan: h ? (h.x - k.W / 2) * .06 : 0, hand: h, sunAt: { x: k.W * .68, y: k.H * mix(.4, .24, ease(0, 5, t)), r: k.S * .075 }, train: { p: ease(.3, 7, t) * .62 } }); s.draw(g, line(k, .565, 0), { w: 1.8, to: ease(.1, 1.6, t) }); return line(k, .565, 0); },
   tea: (g, k, t, h, s, o) => { room(g, k); table(g, k, k.W / 2, k.H * .45, k.S * .47 * mix(.9, 1, ease(0, 1.4, t)), o.spin = (o.spin ?? 0) + .0022 + (o.vx || 0), 1, t); return null; },
   valley: (g, k, t, h, s) => { drawRiver(g, k, t, { mood: 'day', up: ease(0, 1.8, t), pan: h ? (h.x - k.W / 2) * .06 : 0, hand: h, sunAt: { x: k.W * .3, y: k.H * .2, r: k.S * .06 } }); const at = f => [mix(-10, k.W + 10, f), k.H * (.36 + .05 * Math.sin(f * P))]; s.draw(g, at, { w: 1.8, to: ease(.4, 2, t), bright: .2 }); return at; },

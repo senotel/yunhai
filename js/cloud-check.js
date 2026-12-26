@@ -41,7 +41,7 @@ export function checkPage() {
     input.style.height = 'auto'; input.style.height = Math.min(260, input.scrollHeight) + 'px'; clr.hidden = !input.value;
     const n = len(tidy()), l = left('check'), done = !!W.res?.ok && W.res.text === tidy();
     $('.kn').textContent = `${num(n)} of ${ONCE.check} characters`; $('.kn').classList.toggle('over', n > ONCE.check); $('.kl').textContent = l === undefined ? '' : `${num(l)} left today`;
-    go.disabled = busy || !n || n > ONCE.check || done; go.classList.toggle('rest', done);
+    go.disabled = busy || !n || n > ONCE.check || done; go.classList.toggle('at-ease', done);
   };
   const paint = async () => { const r = W.res; if (!r) { out.innerHTML = hint; return grow(); } const lex = await loadLex().catch(() => null); if (!out.isConnected || W.res !== r) return; out.innerHTML = `<div class="cin">${result(r, lex)}</div>`; grow(); };
   const run = async () => {

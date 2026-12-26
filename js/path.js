@@ -62,7 +62,7 @@ function road(t, now, from, fx) {
 function finish(t, nx) {
   const all = t.units.every(u => count(u) === nodesOf(u).length);
   if (!all) return '';
-  return `<div class="fin won">${row(t)}<h2>${nx ? `Unit ${t.n} complete` : t.camp ? 'Chapter 1 complete' : 'Course complete'}</h2>${nx ? '' : '<a class="btn main" href="#cards">Review</a>'}</div>`;
+  return `<div class="fin won">${row(t)}<h2>${nx ? `Unit ${t.n} complete` : t.camp ? 'Chapters complete' : 'Course complete'}</h2>${nx ? '' : '<a class="btn main" href="#cards">Review</a>'}</div>`;
 }
 const row = t => `<div class="won6">${t.units.map(u => medal(u)).join('')}</div>`;
 // wide screens: the next step and the section's units stay in view beside the road

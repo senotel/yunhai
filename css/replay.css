@@ -84,7 +84,7 @@ html.yr-open{overflow:hidden}
 .yr-level{align-content:end;padding-bottom:max(96px,13vh)}
 .yr-end .yr-mark.sm{width:104px;height:104px}
 
-/* The opening of Base Camp (js/opening.js): a film drawn in code. Only its words and its three controls are here. */
+/* The opening of Base Camp (js/overture.js): a rendered film. Only its words and its three controls are here. */
 .opn{position:fixed;inset:0;z-index:400;overflow:hidden;background:#04060c;color:#fff;--fg:#fff;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;outline:0;animation:yr-open .5s cubic-bezier(.22,1,.36,1) backwards}
 .opn.light{--fg:#17181c}.opn.bye{opacity:0;transform:scale(1.03);transition:opacity .4s,transform .4s cubic-bezier(.5,0,.75,0)}
 .opn canvas{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
@@ -102,3 +102,8 @@ html.yr-open{overflow:hidden}
 .opn.fin .op-go{opacity:1;pointer-events:auto}.opn.fin .op-next{opacity:0;pointer-events:none;transition:opacity .3s}
 @keyframes op-fade{from{opacity:0}}
 @media (prefers-reduced-motion:reduce){.op-say span{animation-name:op-fade}}
+/* the rendered film: the whole screen on a phone, a tall frame on anything wider */
+.op-pic{position:absolute;inset:0;margin:auto;overflow:hidden;cursor:pointer}.op-pic video,.op-pic img{width:100%;height:100%;object-fit:cover;display:block}
+.op-play{position:absolute;inset:0;z-index:2;margin:auto;width:84px;height:84px;border:0;border-radius:50%;display:grid;place-items:center;padding:0;color:#fff;background:rgb(140 146 170/.24);box-shadow:inset 0 1px 0 rgb(255 255 255/.4),inset 0 0 0 1px rgb(255 255 255/.16);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);opacity:0;pointer-events:none;transition:opacity .25s}.op-play svg{width:34px;height:34px}.opn.wait .op-play{opacity:1;pointer-events:auto}
+.op-load{position:absolute;inset:0;z-index:1;margin:auto;width:44px;height:44px;border-radius:50%;border:2px solid rgb(255 255 255/.2);border-top-color:#fff;opacity:0;pointer-events:none;transition:opacity .3s}.opn.busy:not(.wait) .op-load{opacity:1;animation:op-spin .9s linear infinite}@keyframes op-spin{to{rotate:1turn}}
+@media(min-aspect-ratio:3/4){.op-pic{width:min(100vw,56.25vh);width:min(100vw,56.25dvh)}}

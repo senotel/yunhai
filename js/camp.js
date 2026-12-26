@@ -1,17 +1,20 @@
 // Base Camp: HSK 1 of Summit, for someone who has never read a character. content/camp.json -> tools/camp.py -> data/camp.json.
 // Its chapters are units like any other (id b1, b2 …) with stops of their own, so the road, the player, the medal and the cards treat them
 // alike; they never count as chapters of level 5. Here: which road Learn shows, bringing the data over, and the steps only beginners need:
-//   film   the opening: why anyone would want this (js/opening.js)
+//   film   the opening: why anyone would want this (js/overture.js)
 //   arrive a living place, drawn in code, and what is happening there: every stop is one moment of a journey (js/journey-art.js)
 //   tune   a tone, followed with a finger while it is sung
 //   show   one idea on a screen, with its sound: nothing is asked before it was shown
 //   tone   one syllable, said by a person: which way does it move?
+//   (js/wonders.js has the introduction’s own: turn, two, fuse, same, sky)
 //   scene  a moment in English, and what to say in it
 import { D, $, $$, esc, photo, say, line, plain, loadArt } from './core.js';
 import { state, setOption } from './store.js';
 import { current } from './paths.js';
 import { speak, loadVoice } from './audio.js';
 import { sfx } from './sfx.js';
+import { wonders } from './wonders.js';
+import { meet, you } from './meet.js';
 
 export const PACK = 17;                                   // its recordings: data/voice17.json
 let got = null, data = null;
@@ -25,9 +28,11 @@ export const needed = () => inCamp() || Object.keys(state.cards).some(k => k.sta
 export const load = () => got ||= Promise.all([fetch('data/camp.json').then(r => { if (!r.ok) throw 0; return r.json(); })]).then(([d]) => {
   data = d; const units = d.chapters.map((c, i) => ({ ...c, id: 'b' + (i + 1), i, th: 1, camp: true })).filter(c => c.stops);
   for (const u of units) { u.nodes = u.stops; D.unit[u.id] = u; for (const w of u.words) { D.byKey[w.k] = w; D.byWord[w.w] ||= w; } }
+  for (const n in d.names) { D.senses[n] ||= `${plainly(d.names[n])}, a name`; D.dict[n] ||= D.senses[n]; }
   D.camp = { units, outline: [{ n: 1, camp: true, en: d.units[0].en, zh: d.units[0].zh, of: d.units.length, units }] };
   loadArt('camp'); loadVoice(PACK); return d;
 }).catch(e => { got = null; throw e; });
+const plainly = p => p.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 export const left = (d = data) => d.units.map((u, i) => ({ ...u, i, ch: d.chapters.map((c, n) => ({ ...c, n })).filter(c => c.u === i) }));
 
 /* ---------- the shapes of the tones ---------- */
@@ -37,7 +42,7 @@ const toneOf = p => { const s = p.normalize('NFD'); return ['\u0304', '\u0301', 
 
 // a place that moves, and answers a finger. strip: only a window onto it, above a question
 // the places along the road, each drawn once as it comes near
-const ROAD = ['station', 'tea', 'valley', 'market', 'gate', 'ink', 'dusk', 'moon'];
+const ROAD = ['station', 'morning', 'valley', 'market', 'gate', 'ink', 'dusk', 'moon'];
 export const placeAt = u => `<div class="photo alv in" data-place="${ROAD[(parseInt(u.id.slice(1)) - 1) % 8]}"><canvas aria-hidden="true"></canvas></div>`;
 export function drawRoad(host) {
   const near = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; near.unobserve(e.target); const cv = e.target.firstChild; cv.still = true; alive(host, cv, e.target.dataset.place, 1); }), { rootMargin: '500px 0px' });
@@ -65,8 +70,10 @@ function singer() {
 /* ---------- the steps ---------- */
 // k: what every step in the player is made of (js/player.js)
 export const steps = k => ({
+  ...wonders(k),
+  ...meet(k, alive),
   film(st, _, el, foot) {
-    el.innerHTML = ''; import('./opening.js').then(m => { if (el.isConnected) m.opening({ done: () => { if (el.isConnected) k.next(); } }); }, () => k.next());
+    el.innerHTML = ''; import('./overture.js').then(m => { if (el.isConnected) m.opening({ done: () => { if (el.isConnected) k.next(); } }); }, () => k.next());
   },
   arrive(st, _, el, foot) {
     const x = k.run().u.places[st.n]; el.innerHTML = `<div class="arv"><canvas aria-hidden="true"></canvas><div class="arw"><h1>${esc(x.h)}</h1><p>${esc(x.l)}</p></div></div>`; k.cont(foot, x.go || 'Go in');

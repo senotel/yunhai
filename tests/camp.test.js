@@ -8,16 +8,21 @@ test('the 300 words of HSK 1 are each in one chapter', () => {
 });
 test('no word is asked before it is taught, on its own or in a sentence', () => {
   for (const c of made) {
-    const known = new Set(), bad = [], word = new Map(c.words.map(w => [w.k, w]));
+    const own = new Set(c.words.map(w => w.w)), before = made.slice(0, made.indexOf(c)).flatMap(x => x.words), bad = [], word = new Map([...before, ...c.words].map(w => [w.k, w]));
+    const known = new Set([...before.map(w => w.w), ...(before.length ? ['林月', '林森'] : [])]);   // the two people of the course: every character of their names is in the introduction
     const need = (s, at) => { for (const w of s.t.filter(han)) if (![...w].every(x => [...known].join('').includes(x))) bad.push(at + ' ' + w); };
     for (const s of c.stops) for (const q of s.q) {
       const at = s.n + ' ' + q.type;
       if (q.type === 'word') { known.add(word.get(q.k).w); if (!q.bare) need(word.get(q.k).s, at); continue; }
       for (const k of [q.k, ...(q.ks || [])]) if (k) need({ t: [word.get(k).w] }, at);
       if (q.s?.t) need(q.s, at);
-      if (q.type === 'scene') c.scenes[q.n].o.forEach(o => need(o, at));
+      if (q.type === 'scene') { c.scenes[q.n].o.forEach(o => need(o, at)); if (c.scenes[q.n].a) need(c.scenes[q.n].a, at); }
+      if (q.type === 'slot' || q.type === 'name') need({ t: [...(q.type === 'slot' ? c.slots[q.n].q : []), ...c.slots[q.n].a].map(r => r[0]) }, at);
+      if (q.type === 'do') need({ t: [c.acts[q.n].c] }, at);
     }
-    assert.deepEqual(bad, [], c.en); assert.equal(known.size, c.words.length);
+    assert.deepEqual(bad, [], c.en); assert.ok([...own].every(w => known.has(w)));
+    const seen = new Set(); for (const s of c.stops) for (const q of s.q) for (const k of [q.k, ...(q.ks || [])]) if (k && q.type !== 'word') seen.add(k.slice(2)); assert.deepEqual([...own].filter(w => !seen.has(w)), [], 'each new word is asked for');
+    assert.deepEqual(before.map(w => w.w).filter(w => !JSON.stringify(c.stops).includes(w)), [], 'every word of the chapters before comes back');
   }
 });
 test('every sentence, word and tone has its recording, usual and slow', () => {
@@ -27,17 +32,18 @@ test('every sentence, word and tone has its recording, usual and slow', () => {
   assert.deepEqual([...new Set(lack)], []);
 });
 test('chapters keep to the shape, and a scene has one right answer first', () => {
-  for (const c of made) { assert.equal(c.stops.length, 10); for (const s of Object.values(c.scenes)) { assert.equal(s.o.length, 3); assert.ok(!s.o[0].why); assert.ok(s.o.slice(1).every(o => o.why)); } }
+  for (const c of made) { assert.equal(c.stops.filter(s => s.n !== 'z0').length, 10); for (const s of Object.values(c.scenes)) { assert.equal(s.o.length, 3); assert.ok(!s.o[0].why); assert.ok(s.o.slice(1).every(o => o.why)); } }
 });
 test('the course page says how many chapters there really are', () => { assert.equal(+txt('js/paths.js').match(/S\('Base Camp'.*chapters: (\d+)/)[1], D.chapters.length); });
 test('one voice says everything in Base Camp, down to the parts of a word', () => {
   const rows = new Set(read('data/voice17.json').camp.map(r => r[0])), lack = [];
   for (const c of made) { for (const w of c.words) if (!rows.has(w.w)) lack.push(w.w); for (const v of Object.values(c.shows)) for (const [z, p] of v.i) { const t = v.as === 'tones' ? p : z.endsWith('好') && z !== '好' ? z + '！' : z; if (!rows.has(t)) lack.push(t); } }
+  for (const c of made) for (const s of Object.values(c.slots || {})) for (const t of [s.qs, ...s.o.map(o => o[3]), s.a.slice(0, s.a.findIndex(r => !r[0])).map(r => r[0]).join('')]) if (!rows.has(t)) lack.push(t);
   assert.deepEqual([...new Set(lack)], []);
 });
 test('every stop of the journey opens on a place that is drawn, and so does every scene', async () => {
   const { PLACES } = await import('../js/journey-art.js');
-  for (const c of made) { for (const s of c.stops) { const a = s.q.find(q => q.type === 'arrive'); assert.ok(a && s.q.indexOf(a) < 2, s.t); const x = c.places[a.n]; assert.ok(PLACES[x.art], x.art); assert.ok(x.go.length <= 22, x.go); } for (const s of Object.values(c.scenes)) assert.ok(PLACES[s.art], s.art); }
+  for (const c of made) { for (const s of c.stops.filter(s => s.n !== 'z0')) { const a = s.q.find(q => q.type === 'arrive'); assert.ok(a && s.q.indexOf(a) < 2, s.t); const x = c.places[a.n]; assert.ok(PLACES[x.art], x.art); assert.ok(x.go.length <= 22, x.go); } for (const s of Object.values(c.scenes)) assert.ok(PLACES[s.art], s.art); }
 });
 test('every word can be written with the keys that are there, a doubled character too', () => {
   for (const c of made) for (const s of c.stops) for (const q of s.q) if (q.type === 'spell') { const left = [...q.keys]; for (const ch of q.k.slice(2)) { const i = left.indexOf(ch); assert.ok(i >= 0, q.k); left.splice(i, 1); } }
@@ -48,4 +54,15 @@ test('the plan of HSK 1: every chapter is there under its name, and its line use
     c.words.forEach(w => met.add(w)); const row = md.split('\n').find(l => l.startsWith(`| ${i + 1} |`))?.split('|').map(x => x.trim()); assert.equal(row?.[2], c.en); assert.ok(row[3] && row[4]);
     for (const t of row[5].replace(/\*.*?\*/g, '').split(' ')) assert.ok(!/[\u4e00-\u9fff]/.test(t) || met.has(t), `${i + 1}: ${t}`);
   });
+});
+test('the introduction: nothing in it was not shown first, everything has its recording and its picture, and nothing is marked', () => {
+  const c = D.chapters[0], s = c.stops[0], W = c.wonders, rows = new Set(read('data/voice17.json').camp.map(r => r[0])), seen = new Set(); assert.equal(s.n, 'z0'); 
+  for (const q of s.q) {
+    const x = W[q.n]; if (['film', 'show', 'arrive'].includes(q.type)) continue; assert.ok(x, q.n);
+    if (q.type === 'turn') { seen.add(x.c); assert.ok(rows.has(x.c)); assert.ok(fs.statSync(new URL(`../art/turn/${q.n}.webp`, import.meta.url)).size < 9e5); }
+    if (q.type === 'two') { for (const [z] of x.of) assert.ok(seen.has(z), z); assert.deepEqual([...x.c], x.of.map(o => o[0])); assert.ok(rows.has(x.c)); seen.add(x.c); }
+    if (q.type === 'fuse') { assert.ok(seen.has(x.at[0])); for (const a of x.add) { assert.ok(seen.has(a[0])); assert.ok(rows.has(a[2])); seen.add(a[2]); } }
+    if (q.type === 'same') for (const i of x.i) assert.ok(rows.has(i[0] + x.v[0]));
+    if (q.type === 'sky') { assert.equal(x.i.length, 9); for (const i of x.i) assert.ok(seen.has(i[0]), i[0]); }
+  }
 });

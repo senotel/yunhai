@@ -1,6 +1,6 @@
 """The pieces numbers are said with -> voice/num.mp3 and data/voice18.json. js/audio.js joins them, so any amount is said by one person.
 
-  python3 tools/numbers.py CLIPS    CLIPS/rows.json lists [key, file]: '#五十六' was spoken in the middle of a phrase, '#五十六.' at the end of one
+  python3 tools/number_voice.py CLIPS    CLIPS/rows.json lists [key, file]: '#五十六' was spoken in the middle of a phrase, '#五十六.' at the end of one
 """
 import json, os, sys
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'

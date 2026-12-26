@@ -34,3 +34,10 @@ test('no two style sheets set the same property of the same bare class', () => {
   }
   assert.deepEqual(bad.filter(b => !b.startsWith('sheet ')), []);   // the sheet itself is dressed in two places on purpose
 });
+// A star in the first lesson once wore the outline of a filter button, because its state was called what that button is called
+test('a state given while the app runs is never the name of a ready-made piece', () => {
+  const css = readdirSync('css').filter(f => f.endsWith('.css')).map(f => readFileSync('css/' + f, 'utf8').replace(/\/\*[\s\S]*?\*\//g, '')).join('\n'), piece = new Set(), bad = new Set();
+  for (const [, sel, body] of css.matchAll(/([^{}]+)\{([^{}]*)\}/g)) if (/(^|;)\s*(box-shadow|padding|border-radius)/.test(body)) for (const x of sel.split(',')) { const m = /^\s*\.([\w-]+)\s*$/.exec(x); if (m) piece.add(m[1]); }
+  for (const f of readdirSync('js').filter(f => f.endsWith('.js'))) for (const [, a] of readFileSync('js/' + f, 'utf8').matchAll(/classList\.(?:add|toggle|remove)\('([\w-]+)'/g)) if (piece.has(a)) bad.add(f + ': ' + a);
+  assert.deepEqual([...bad], []);
+});

@@ -40,7 +40,7 @@ thing to say without seeing it. After Unit 8: a full HSK 1 practice test in the 
 |---|---|---|---|---|
 | | **1 · First words: the arrival** | | | |
 | 1 | Say hello | The platform, the teahouse, the round gate | Person + 好 | 老师 好 ！ |
-| 2 | Say your name | The seat beside yours on the train | 叫 什么 名字 · 是 | 请问 ， 您 叫 什么 名字 ？ |
+| 2 | Say your name | One train ride, from first light to the city at night | 叫 什么 名字 · 是 | 请问 ， 您 叫 什么 名字 ？ |
 | 3 | Say where you’re from | A map on the hostel wall | 吗 · 不 | 我 是 中国 人 ， 你 也 是 吗 ？ |
 | 4 | Talk about someone | A photo passed around | 的 | 他 是 我 朋友 的 老师 。 |
 | 5 | Be polite | A crowded doorway | 请 · plural 们 | 对不起 ， 先生 。 *Moment: introduce two people to each other* |
