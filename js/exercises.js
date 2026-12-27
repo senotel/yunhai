@@ -442,6 +442,11 @@ function plan(node, unit, byKey, ctx) {
       // a word of the second group that the Sentences stop could not build (its sentence was built in its lesson, or
       // is too short or long for tiles) is typed here: its third sure recall
       for (const w of groups[1]) if (w === easy(groups[1]) || size(w.s) < 3 || size(w.s) > 22) q.push(type(w, second(w)));
+      // the first two groups were last asked for at the first pit stop: those not seen since are recalled here (four, the least produced first), a
+      // third time spread over the chapter, so no word of the chapter ends with one afternoon of practice
+      const { made, late } = asked([], []), has = k => q.some(s => s?.k === k);
+      const thin = mix([...groups[0], ...groups[1]].filter(w => !has(w.k))).sort((x, y) => late.has(x.k) - late.has(y.k) || (made[x.k] || 0) - (made[y.k] || 0)).slice(0, Math.max(0, Math.min(4, 20 - q.filter(Boolean).length - Math.min(4, dues.length))));   // (the stop stays inside its quarter of an hour)
+      for (const w of thin) q.push(spell(w) || type(w, second(w)));
       q.push(reply(c[0]), say(ready('says', 1)[0]), note(ready('notes', 0)[0]));
     }
     const wr = written(groups[n * 2 - 2]) || written(groups[n * 2 - 1]);
@@ -490,9 +495,9 @@ function plan(node, unit, byKey, ctx) {
     return [...q, ...settle(end, q.at(-1))];
   }
   // how often the chapter's working stops have made the learner build or produce each word by here
-  function asked(more = []) {
-    const made = {}, pics = new Set(), spelled = new Set(); for (const s of ['l1', 'p1', 'l2', 'p2', 'r1', 'l3', 'p3', 'l4', 'p4', 'r2', ...more].flatMap(id => plan(id, unit, byKey, { ...ctx, due: [] }))) { if (s.type === 'picword') pics.add(s.k); if (s.type === 'spell') spelled.add(s.k); if (s.k && TIER[s.type] > 1) made[s.k] = (made[s.k] || 0) + (s.type === 'write' ? .34 : 1); }
-    return { made, pics, spelled };
+  function asked(more = [], upto = ['r2']) {
+    const made = {}, pics = new Set(), spelled = new Set(), late = new Set(); for (const [id, s] of ['l1', 'p1', 'l2', 'p2', 'r1', 'l3', 'p3', 'l4', 'p4', ...upto, ...more].flatMap(id => plan(id, unit, byKey, { ...ctx, due: [] }).map(s => [id, s]))) { if (s.k && !['l1', 'p1', 'l2', 'p2', 'r1'].includes(id)) late.add(s.k); if (s.type === 'picword') pics.add(s.k); if (s.type === 'spell') spelled.add(s.k); if (s.k && TIER[s.type] > 1) made[s.k] = (made[s.k] || 0) + (s.type === 'write' ? .34 : 1); }
+    return { made, pics, spelled, late };
   }
   if (node === 'd') {
     // Dialogue: follow it, answer, rebuild one line, answer again. Two older words come back between the two conversations.
@@ -507,7 +512,7 @@ function plan(node, unit, byKey, ctx) {
     // Story: read it, answer, fill a new sentence with a word from the story, rebuild one line. Two older words in between.
     const inIt = new Set(unit.story.p.flatMap(p => p.t)), told = mix(all.filter(w => inIt.has(w.w) && alt(w) && !groups[1].includes(w))), p = spareLine(unit.story.p)[0], qs = unit.story.qs, d2 = due('meaning', 'cloze');
     // The two words asked for least are written from memory between the questions: the last chance before the recall check.
-    const { made, spelled } = asked(['k']), weak = mix(all.filter(w => w.k !== told[0]?.k && !spelled.has(w.k))).sort((a, b) => (made[a.k] || 0) - (made[b.k] || 0)).map(spell).filter(Boolean).slice(0, 2);
+    const { made, spelled } = asked(['k']), weak = mix(all.filter(w => w.k !== told[0]?.k)).sort((a, b) => spelled.has(a.k) - spelled.has(b.k) || (made[a.k] || 0) - (made[b.k] || 0)).map(spell).filter(Boolean).slice(0, 2);
     const mid = [[told[0] && cloze(told[0], alt(told[0])), d2[0], weak[0]], [p && order(p, wordIn(p), 2), d2[1], weak[1]]];
     return [{ type: 'story' }, ...qs.flatMap((_, j) => [ask('story', j), ...(mid[j] || [])])].filter(Boolean);
   }

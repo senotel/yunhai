@@ -166,3 +166,6 @@ html:has(body.playing){scroll-padding:70px 0 116px}
 .t4 .ask{font-size:19px}.t4 .was{position:absolute;right:var(--gutter);margin:0;font-size:0}.t4 .opts button,.t4 .stim,.t4 .zhq{line-height:1.22}.t4 .stim .zh,.t4 .opts .zh{font-size:calc(17px*var(--z))}.t4 .stim :is(.zhq,.qline){font-size:17px}
 .is-word .step.t1{padding-bottom:100px;gap:8px}.is-word .t1 .eg{padding-top:8px;gap:8px}.is-word .t2 .meet h2{font-size:calc(52px*var(--z));margin-bottom:4px}.is-word .t2 .meet .gl{margin-top:6px}.is-word .t3 .eg .zh{font-size:calc(19px*var(--z))}.is-word .t3 .eg .en{font-size:15px;line-height:1.35}
 .qzh{margin:0;font-size:calc(24px*var(--z));line-height:1.35}
+
+/* the learner's own name, however long: one line, small enough for the phone, on a row of its own when it needs one */
+.is-slot .wadd{flex-wrap:wrap}.is-slot .wti{max-width:100%}.is-slot .wti b[lang=en],.mtk.hole b[lang=en]{white-space:nowrap}.is-slot .wti b[lang=en]{font-size:min(28px,calc((100vw - 90px)/var(--n)*1.7))}.mrw{max-width:100%}.mtk.hole b[lang=en]{font-size:min(1em,calc((100vw - 90px)/var(--n,8)*1.7))}

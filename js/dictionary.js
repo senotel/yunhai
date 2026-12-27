@@ -164,8 +164,9 @@ const rank = m => [...m].sort((a, b) => a[1] - b[1] || a[0] - b[0]).map(x => x[0
 
 // ---------- characters ----------
 function byChars(q) {
-  const s = simplify(q.replace(/\s+/g, '')).replace(/[a-z]+/g, x => x), found = new Map(), low = I.text;
-  for (let k = -1; (k = low.indexOf(s, k + 1)) >= 0;) {
+  // As typed first, then as simplified: a few characters (么, 著, 宁) are simplified ones and also the traditional form of another
+  const raw = q.replace(/\s+/g, ''), found = new Map(), low = I.text;
+  for (const s of new Set([raw, simplify(raw)])) for (let k = -1; (k = low.indexOf(s, k + 1)) >= 0;) {
     const i = idAt(k), a = I.at[i], b = I.at[i + 1] - 1, r = k === a ? k + s.length === b ? 0 : 1 : 2;
     if (!(found.get(i) <= r)) found.set(i, r);
   }
@@ -193,6 +194,7 @@ const shardFile = async k => { const s = shardOf(k); return (await get('en/list.
 async function byEnglish(q) {
   let raw = (q.toLowerCase().match(/[a-z]+(?:['’][a-z]+)?/g) || []).map(uk);
   while (raw.length > 1 && /^(to|a|an|the|be|very)$/.test(raw[0])) raw = raw.slice(1);
+  { const x = raw.filter(w => !/^(someone|somebody|something|sb|sth)('s)?$/.test(w)); if (x.length) raw = x; }   // the index leaves these out of a meaning too (tools/dictionary.py)
   if (!raw.length) return { list: [], exact: [] };
   const ks = raw.map(w => stem(stem(w))), found = new Map(), key = ks.join(' ');
   const put = (ids, r) => ids.forEach(i => { if (r < 1 && i > 60000) r = 1; if (!(found.get(i) <= r)) found.set(i, r); });
@@ -214,6 +216,7 @@ async function byEnglish(q) {
 export const mender = () => FIX.loaded() ? Promise.resolve() : get('fix.json').then(d => { if (!FIX.loaded()) FIX.load(d); if (Q && !FIX.heard()) FIX.sounds(Q.py); });
 // At once: what was probably meant, and the words it finds. null while everything typed is known, or nothing is near.
 // three suggestions, and never all of one kind while the other has a likely one: "sunv" may be sun, and may be sūnnǚ
+const blend = (a, b, own) => { const x = b.filter(i => own.has(i)).slice(0, 4), h = new Set(x); return [...a.filter(i => !h.has(i)).slice(0, 4), ...x, ...a, ...b]; };   // "he", "like", "fan": pinyin and English at once. The likelier reading first, the other one's own words right behind it
 const both = l => { const a = l.slice(0, 3), o = a.length === 3 && new Set(a.map(f => f.kind)).size === 1 && l.slice(3).find(f => f.kind !== a[0].kind); return o ? [...a, o] : a; };
 // every meaning of the common words, by itself: what a mistyped phrase is held against
 const said = () => { if (Q.said?.n === Q.en.length) return Q.said; const seen = new Set(), l = []; for (const g of Q.en) for (const x of g.split(/[;,]/)) { const t = x.trim().replace(/^(to|a|an|the) (?=.)/, ''); if (t.length > 4 && t.length < 40 && t.includes(' ') && /^[a-z' -]+$/.test(t) && !seen.has(t)) { seen.add(t); l.push(FIX.heading(t)); } } l.n = Q.en.length; return Q.said = l; };
@@ -289,7 +292,7 @@ export function quick(q, limit = 40, kind) {
     const [P, E] = latin(s);
     if (kind) by.splice(0, 5, (kind === 'en' ? E : P).flat()); else {
     const a = P[0][0] ?? 1e9, b = E[0][0] ?? 1e9, first = a === 1e9 && b === 1e9 ? E[1].length || E[2].length ? E : P : a < b ? P : E, then = first === P ? E : P;
-    by.splice(0, 5, first.flat(), then.flat()); }
+    by.splice(0, 5, blend(first.flat(), then.flat(), new Set([...then[0], ...then[1]]))); }
   }
   return [...new Set(by.flat())].slice(0, limit).map(i => ({ id: i, w: w[i], t: d.t[i] || '', p: d.p[i], level: 1 + d.starts.findIndex((x, l) => i < d.starts[l + 1]), g: d.g[i] }));
 }
@@ -304,10 +307,10 @@ export async function search(q, { level, limit = 30, kind: part } = {}) {
   else {
     const latin = s.toLowerCase(), py = letters(latin) ? byPinyin(latin) : { list: [], exact: [], whole: 0 };
     const spelt = /[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü1-5]/.test(latin), en = part === 'pinyin' || part !== 'en' && spelt && py.list.length ? { list: [], exact: [] } : await byEnglish(latin);
-    const a = py.exact[0] ?? 1e9, b = en.exact[0] ?? 1e9, first = !en.list.length ? 'pinyin' : !py.list.length ? 'en' : a === 1e9 && b === 1e9 ? (py.whole || py.short ? 'pinyin' : 'en') : py.whole > 1 && a < 60000 || a < b ? 'pinyin' : 'en';
+    const a = py.exact[0] ?? 1e9, b = en.exact[0] ?? 1e9, first = !en.list.length ? 'pinyin' : !py.list.length ? 'en' : a === 1e9 && b === 1e9 ? (py.whole || py.short ? 'pinyin' : 'en') : a < (py.whole > 1 ? b * 3 + 2000 : b) ? 'pinyin' : 'en';
     const word_ = /[0-9]|^[a-z]{1,4}$/.test(latin) ? byLatin(s) : [];
     if (part) { kind = part; ids = part === 'en' ? en.list : py.list; }
-    else { kind = first; ids = [...new Set([...word_, ...(first === 'en' ? [...en.list, ...py.list] : [...py.list, ...en.list])])]; }
+    else { kind = first; ids = [...new Set([...word_, ...(first === 'en' ? blend(en.list, py.list, new Set(py.exact)) : blend(py.list, en.list, new Set(en.exact)))])]; }
   }
   if (want) ids = ids.filter(i => want.has(lv(i)));
   const hits = await Promise.all(ids.slice(0, limit).map(hit));

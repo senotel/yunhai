@@ -17,6 +17,15 @@ test('levels carry a count and add up to a whole dictionary', () => {
   assert.ok(LEVELS.every(l => l.count > 0));
   assert.ok(LEVELS.reduce((n, l) => n + l.count, 0) > 170000);
 });
+test('a word that is both pinyin and English shows both at the top', async () => {
+  for (const [q, w] of [['he', '喝'], ['he', '他'], ['like', '喜欢'], ['man', '慢'], ['man', '男人'], ['fan', '饭'], ['fan', '扇子'], ['gun', '枪']]) { assert.ok((await words(q)).slice(0, 8).includes(w), `${q}: ${w}`); }
+  assert.equal(await top('like'), '喜欢'); assert.equal(await top('women'), '我们'); assert.ok((await words('keep someone company')).includes('陪伴'));
+});
+test('every HSK word typed in characters is the first result', async () => {
+  const ws = [...new Set(readFileSync(new URL('content/hsk2026.tsv', ROOT), 'utf8').trim().split('\n').map(l => l.split('\t')).filter(r => /^\d/.test(r[0])).map(r => r[3].replace(/\d/g, '')))].filter(w => /^\p{Script=Han}+$/u.test(w)), miss = [];
+  for (const w of ws) if (await top(w) !== w) miss.push(w);
+  assert.deepEqual(miss, []);
+});
 test('every word of the official HSK list is in the dictionary at its level', async () => {
   const rows = readFileSync(new URL('content/hsk2026.tsv', ROOT), 'utf8').trim().split('\n').map(l => l.split('\t')).filter(r => /^\d/.test(r[0]));
   assert.ok(rows.length > 10900, 'rows ' + rows.length);

@@ -38,6 +38,7 @@ async function talkIn(from) {   // the switch: every meaning on the page turns i
   const v = await pickLanguage(from, { value: TALK.c, first: [ENGLISH], recent: C.langs }); if (v === null) return false;
   ui.via = undefined; C.mean = v; if (v) used(v); keep(); if (v) await tongue().catch(() => toast('That language did not load. Check your connection.')); return true;
 }
+const MARKED = /[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/;   // written with its tones: pinyin, when a word is said like that
 const used = c => { C.langs = [c, ...(C.langs || []).filter(x => x !== c)].slice(0, 6); keep(); };
 const row = h => `<li><a class="go" href="${href(h.w)}"><span class="wz"><span class="face" lang="zh-CN"><small>${esc(h.p)}</small><b>${esc(h.w)}</b></span></span><span class="g">${esc(said(h))}</span>${lv(h.level < 8 ? h.level : 0)}</a>${starFor(h.w)}</li>`;
 const asHit = w => { const x = lookup(w); return { id: DICT.numberOf?.(w) ?? -1, w, p: x.p, g: x.g, level: x.lv }; };
@@ -93,7 +94,8 @@ function home() {
     await LANG.list(); const g = await LANG.guess(q, C.langs || []), en = g.find(x => x.c === 'en')?.z || 0, b = g.find(x => x.c !== 'en'); if (!b) return '';
     const two = c => { const o = g.find(x => x.c !== 'en' && x.c !== c); also = o && o.v > b.v - 1.6 ? o.c : ''; return c; };   // spelled the same in another language: one tap away
     if (!latin) return two(b.c);
-    const n = [...q].length, own = k.en === 0 && k.pinyin === 0 ? b.v > en - .5 : k.pinyin === 2 ? false : / /.test(q) && k.en < 2 ? !en : k.en === 2 ? n > 3 && b.v >= en + 1.5 : n > 3 && b.z >= 3.3 && b.v >= en + .7;
+    // "hapy" is happy with a slip, not a rare Finnish word: a word seldom used in its own language gives way to a likely correction
+    const n = [...q].length, tones = MARKED.test(q.normalize('NFC')) && !!DICT.quick(q, 1, 'pinyin')?.length, own = tones ? false : k.en === 0 && k.pinyin === 0 ? b.v > en - .5 && (b.v >= 4.2 || !DICT.mend(q, 1)?.hits?.length) : k.pinyin === 2 ? false : / /.test(q) && k.en < 2 ? !en : k.en === 2 ? n > 3 && b.v >= en + 1.5 : n > 3 && b.z >= 3.3 && b.v >= en + .7;
     if (!own && n > 2 && b.z >= (k.pinyin === 2 ? 4.6 : 4) && b.z > en + (k.en ? .2 : -9)) also = b.c; return own ? two(b.c) : '';
   };
   const inTongue = async (q, t, c) => {
@@ -134,8 +136,8 @@ function home() {
     if (!up.length && !lost && !DICT.spelt(q)) { const m = DICT.mend(q, 40, ui.part ? kind : undefined); if (m) mended(m); }
     let r; try { r = await full; } catch { if (t === turn && res.isConnected && !$('.wl', res)) fail(paint); return; }
     if (t !== turn || !res.isConnected) return;
-    // a handful of words that only begin like this: under them, where nothing moves, what else may have been meant
-    const more2 = () => { if (lost || r.hits.length > 12 || !DICT.spelt(q) || DICT.whole(q) || $('.dfix', res)) return; const f = DICT.mend(q, 1, ui.part ? kind : undefined)?.fixes; if (f?.length) res.insertAdjacentHTML('beforeend', meant(f)); };
+    // a handful of words that only begin like this, or none a learner would look for: under them, where nothing moves, what else may have been meant
+    const more2 = () => { const rare = !r.hits.some(h => h.level < 8); if (lost || r.hits.length > 12 || !rare && (!DICT.spelt(q) || DICT.whole(q)) || ZH.test(q) || $('.dfix', res)) return; const f = DICT.mend(q, 1, ui.part ? kind : undefined)?.fixes; if (f?.length) res.insertAdjacentHTML('beforeend', meant(f)); };
     // what is already on the screen stays where it is, the rest joins below; only the very word that was typed may still go first
     if (up.length && r.hits.length) {
       const id = h => h.w + h.p, have = new Set(up.map(id)), more = r.hits.filter(h => !have.has(id(h))), first = up.some(h => h.w === q || h.t === q) ? [] : more.filter(h => h.w === q || h.t === q), n = r.hits.length + r.more, ul = $('.wl', res);
