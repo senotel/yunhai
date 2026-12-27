@@ -5,6 +5,7 @@ const KEY = 'pomron.cloud';
 const BLANK = { v: 3, mode: 'casual', py: true, from: 'en', to: 'zh', hist: [], saved: [], stars: {}, known: {}, recent: [], seen: [] };
 const mem = typeof localStorage === 'undefined' ? null : localStorage;
 const read = () => { try { const o = JSON.parse(mem?.getItem(KEY) || '{}'); return o && typeof o === 'object' ? o : {}; } catch { return {}; } };
+import { K, setKnown, keepKnown } from './activity.js';
 export const C = { ...BLANK, ...read() };
 if (mem?.getItem(KEY) && !(read().v >= 3)) { C.v = 3; C.mode = 'casual'; }   // the way people talk to each other is the first choice, for those who were here before too
 for (const k of ['hist', 'saved', 'recent', 'seen']) if (!Array.isArray(C[k])) C[k] = [];
@@ -27,8 +28,10 @@ export function toggleSaved(item, now = Date.now()) {
 export const clearHistory = () => { C.hist = []; keep(); };
 
 /* ---------- words outside the course ---------- */
-export const flag = (set, w) => !!C[set][w];
-export function setFlag(set, w, on, now = Date.now()) { if (on) C[set][w] = now; else delete C[set][w]; keep(); return on; }
+// "I know this word" lives in the learner's own list of known words (js/activity.js), so Progress and the Dictionary always agree
+for (const w in C.known) if (!K.w[w]) { setKnown(K, w, true, C.known[w]); keepKnown(); }
+export const flag = (set, w) => set === 'known' ? (K.w[w] || 0) > 0 : !!C[set][w];
+export function setFlag(set, w, on, now = Date.now()) { if (set === 'known') { setKnown(K, w, on, now); keepKnown(); } if (on) C[set][w] = now; else delete C[set][w]; keep(); return on; }
 // the words a learner has marked as known here, newest first: the Progress tab may count them
-export const knownWords = () => Object.entries(C.known).sort((a, b) => b[1] - a[1]).map(([w]) => w);
+export const knownWords = () => Object.entries(K.w).filter(([, t]) => t > 0).sort((a, b) => b[1] - a[1]).map(([w]) => w);
 export function looked(w) { C.recent = [w, ...C.recent.filter(x => x !== w)].slice(0, 12); keep(); }

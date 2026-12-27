@@ -1,6 +1,7 @@
 // The six courses on the page. #courses: all of them; #courses.<id>: one course, its stages and its one button; #courses.<id>.<n>: one stage,
 // walked as a road. Choosing one is a moment of its own: the photograph fills the screen and the button is held until the ring closes.
 // What a course is lives in js/paths.js. Units that are made (Summit, HSK 5) lead to Learn; the others show their shape and say so.
+import { top } from './ui.js';
 import { go } from './back.js';
 import { state } from './store.js';
 import { icon } from './icons.js';
@@ -24,7 +25,7 @@ export function coursesPage(rest = '') {
 
 /* ---------- all six ---------- */
 function all() {
-  main.innerHTML = `<div class="page copg">${bar('#learn')}<h1>Choose your course</h1>${navCard()}
+  main.innerHTML = `<div class="page copg">${top('Choose your course', { back: '#learn' })}${navCard()}
     <div class="colist">${[...COURSES].sort((a, b) => active(b) - active(a)).map(c => `<a class="cocard" href="#courses.${c.id}">${pic(c)}${active(c) ? `<i class="coyou">${icon('check')}Your course</i>` : ''}<span><b>${esc(c.name)}</b><i>${esc(c.for)}</i><em class="num">${c.words} words<u></u>${esc(c.time)}</em></span></a>`).join('')}</div></div>`;
 }
 

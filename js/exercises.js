@@ -489,6 +489,11 @@ function plan(node, unit, byKey, ctx) {
     });
     return [...q, ...settle(end, q.at(-1))];
   }
+  // how often the chapter's working stops have made the learner build or produce each word by here
+  function asked(more = []) {
+    const made = {}, pics = new Set(), spelled = new Set(); for (const s of ['l1', 'p1', 'l2', 'p2', 'r1', 'l3', 'p3', 'l4', 'p4', 'r2', ...more].flatMap(id => plan(id, unit, byKey, { ...ctx, due: [] }))) { if (s.type === 'picword') pics.add(s.k); if (s.type === 'spell') spelled.add(s.k); if (s.k && TIER[s.type] > 1) made[s.k] = (made[s.k] || 0) + (s.type === 'write' ? .34 : 1); }
+    return { made, pics, spelled };
+  }
   if (node === 'd') {
     // Dialogue: follow it, answer, rebuild one line, answer again. Two older words come back between the two conversations.
     const used = [], d2 = due('cloze', 'meaning');
@@ -501,7 +506,9 @@ function plan(node, unit, byKey, ctx) {
   if (node === 's') {
     // Story: read it, answer, fill a new sentence with a word from the story, rebuild one line. Two older words in between.
     const inIt = new Set(unit.story.p.flatMap(p => p.t)), told = mix(all.filter(w => inIt.has(w.w) && alt(w) && !groups[1].includes(w))), p = spareLine(unit.story.p)[0], qs = unit.story.qs, d2 = due('meaning', 'cloze');
-    const mid = [[told[0] && cloze(told[0], alt(told[0])), d2[0]], [p && order(p, wordIn(p), 2), d2[1]]];
+    // The two words asked for least are written from memory between the questions: the last chance before the recall check.
+    const { made, spelled } = asked(['k']), weak = mix(all.filter(w => w.k !== told[0]?.k && !spelled.has(w.k))).sort((a, b) => (made[a.k] || 0) - (made[b.k] || 0)).map(spell).filter(Boolean).slice(0, 2);
+    const mid = [[told[0] && cloze(told[0], alt(told[0])), d2[0], weak[0]], [p && order(p, wordIn(p), 2), d2[1], weak[1]]];
     return [{ type: 'story' }, ...qs.flatMap((_, j) => [ask('story', j), ...(mid[j] || [])])].filter(Boolean);
   }
   // A lesson someone designed in Discover (js/made.js): the kinds of teaching they chose, in their order (ctx.flow)
@@ -534,7 +541,7 @@ function plan(node, unit, byKey, ctx) {
   // Speaking: see the meaning, say it from memory, then hear the model. Short sentences first; then all of them once more.
   if (node === 'k') {
     // The six words the chapter has asked for least so far, each in its second sentence. Two pictures break the run.
-    const made = {}, pics = new Set(); for (const s of ['l1', 'p1', 'l2', 'p2', 'r1', 'l3', 'p3', 'l4', 'p4', 'r2'].flatMap(id => plan(id, unit, byKey, { ...ctx, due: [] }))) { if (s.type === 'picword') pics.add(s.k); if (s.k && TIER[s.type] > 1) made[s.k] = (made[s.k] || 0) + (s.type === 'write' ? .34 : 1); }
+    const { made, pics } = asked();
     const say2 = w => second(w).t.length <= 16 ? second(w) : w.s, ws = mix(all.filter(w => say2(w).t.length <= 16)).sort((a, b) => (made[a.k] || 0) - (made[b.k] || 0)).slice(0, 6).sort((a, b) => size(say2(a)) - size(say2(b)));
     const sp = (w, pass) => ({ type: 'speak', k: w.k, pass, ...other(w, say2(w)) }), pw = mix(all.filter(w => !pics.has(w.k) && !ws.includes(w))).map(w => picword(w, all)).filter(Boolean).slice(0, 2);
     const one = ws.map(w => sp(w, 1)); if (pw[1]) one.splice(3, 0, pw[1]);

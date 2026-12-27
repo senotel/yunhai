@@ -31,7 +31,7 @@ export function setStar(w, on) {
 }
 export const starFor = w => `<button class="star" data-cstar="${esc(w)}" aria-pressed="${isStar(w)}" aria-label="Star this word">${icon('star')}</button>`;
 // a course word counts as known once it has a card; any word can be marked known by hand
-export const isKnown = w => flag('known', w) || !!(courseWord(w) && state.cards[courseWord(w).k]);
+export const isKnown = w => flag('known', w) || (state.cards[courseWord(w)?.k]?.g || 0) >= 1;
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-cstar]'); if (!b) return;
   const on = !isStar(b.dataset.cstar); setStar(b.dataset.cstar, on); toast(on ? 'Added to starred words' : 'Removed from starred words');

@@ -24,6 +24,7 @@
 .sc::before{content:"";position:absolute;inset:0;border-radius:50%;background:linear-gradient(light-dark(#343437,#fff),light-dark(#101011,#dedee1));box-shadow:inset 0 1px 0 light-dark(#ffffff47,#fff),inset 0 -9px 12px -9px light-dark(#000,#0000004d);opacity:0;transition:opacity .35s}.sc .ic{position:relative}
 .done,.here{--side:light-dark(#5d5d63,color-mix(in oklab,var(--ink) 50%,var(--paper)))}.done .sc,.here .sc{color:light-dark(#fff,#111112)}.done .sc::before,.here .sc::before{opacity:1}
 @media(hover:hover){.stop:hover .sc{translate:0 -2px}}
+.sc .stpic{position:absolute;inset:4px;width:calc(100% - 8px);height:calc(100% - 8px);border-radius:50%;object-fit:cover;box-shadow:0 0 0 .5px light-dark(#0000002e,#ffffff2e)}
 /* pressed: coin, wall and ring go down as one piece, at once */
 .stop{transition:transform .22s var(--spring-soft)}.stop.dn{transform:translateY(3px) scale(.93);transition:transform .05s linear}
 .stop.land{animation:p-land .55s var(--spring)}@keyframes p-land{40%{scale:1.1}}
@@ -41,6 +42,7 @@
 /* a unit opens with its photograph, hung like a print, and its name under it. Units not reached yet wait in silver */
 .uh{position:absolute;left:-8px;right:-8px;z-index:4;padding-top:28px;text-align:center;scroll-margin-top:84px}
 .uh .photo{margin:0 8px;box-shadow:var(--sh-2);transition:filter .6s,opacity .6s}.uh.far .photo{filter:grayscale(1);opacity:.5}
+[data-short] .uh .photo.two{aspect-ratio:auto;height:128px}[data-short] .uh h2{margin-top:14px}
 .uh h2{margin-top:18px;font-size:var(--t-xl);text-wrap:balance}.uh.far h2{color:var(--ink2)}
 .uh small{display:flex;align-items:center;justify-content:center;gap:5px;margin-bottom:4px;font-size:var(--t-sm);font-weight:400;letter-spacing:0;color:var(--muted)}.uh .ic{width:16px;height:16px}.gilt .ic{color:var(--gold)}
 .uh .goal{margin:10px auto 0;max-width:36em;font-size:15px;line-height:22px;color:var(--ink2);text-wrap:balance}

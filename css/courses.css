@@ -156,3 +156,13 @@ html:has(body.playing){scroll-padding:70px 0 116px}
 .star[aria-pressed=false] .ic path,.dheart[aria-pressed=false] .ic path{fill:none;stroke:currentColor;stroke-width:17;stroke-linejoin:round}
 .pict.is-hook .step{justify-content:flex-end;gap:14px}.pict.is-hook .hookc{margin:0 0 auto}.pict.is-hook .hookh{font-size:var(--t-xl);text-shadow:0 2px 30px #0009}.is-hook .hookg button{-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}.is-hook .hookl{padding:13px 14px}
 .pict.is-hook .hookc{color:#fffffff0;text-shadow:0 1px 12px #000c}
+
+/* tight: a step taller than the screen, drawn closer a notch at a time (js/player.js, fitStep) */
+.step.t1{gap:12px;padding-bottom:100px}.t1 .opts{gap:8px}.t1 .stim{gap:12px}.t1 .was{margin-bottom:-6px}
+.t1 .sound{grid-template-columns:auto auto auto auto;justify-content:center;gap:12px}.t1 .sound .slow{grid-column:auto}.t1 .sound .say.snd{width:64px;height:64px;font-size:26px}.t1 .sound .bars{height:36px}
+.t1 .says2{flex-direction:row}.t1 .passage{gap:8px}
+.t2 .opts button{min-height:50px;padding-block:9px}.t2 .ask{font-size:21px}.t2 .key{min-height:54px}.t2 :is(.tray,.tiles),.t2:is(.tray,.tiles){--rg:9px}.t2 .tray{min-height:var(--row)}.t2 .hintline{margin-block:-4px}
+.step.t3{gap:8px;padding-top:2px}.t3 .opts{gap:6px}.t3 .opts .zh{font-size:calc(18px*var(--z))}.t3 .stim .zh{font-size:calc(19px*var(--z))}.t3 .opts button{min-height:46px;padding-block:6px;font-size:15px;line-height:1.3}.t3 .key{min-height:48px}.t3 .tiles{gap:6px 5px}.t3 :is(.tray,.tiles){font-size:calc(19px*var(--z));--th:calc(46px*var(--z))}
+.t4 .ask{font-size:19px}.t4 .was{position:absolute;right:var(--gutter);margin:0;font-size:0}.t4 .opts button,.t4 .stim,.t4 .zhq{line-height:1.22}.t4 .stim .zh,.t4 .opts .zh{font-size:calc(17px*var(--z))}.t4 .stim :is(.zhq,.qline){font-size:17px}
+.is-word .step.t1{padding-bottom:100px;gap:8px}.is-word .t1 .eg{padding-top:8px;gap:8px}.is-word .t2 .meet h2{font-size:calc(52px*var(--z));margin-bottom:4px}.is-word .t2 .meet .gl{margin-top:6px}.is-word .t3 .eg .zh{font-size:calc(19px*var(--z))}.is-word .t3 .eg .en{font-size:15px;line-height:1.35}
+.qzh{margin:0;font-size:calc(24px*var(--z));line-height:1.35}

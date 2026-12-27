@@ -182,12 +182,28 @@ function draw() {
   stage.append(pane); scrollTo(0, 0); settled(); look(st.type === 'arrive' || st.type === 'hook', st.type === 'word');
   STEPS[st.type](st, w, $('.step', pane), $('.foot', pane)); glass(pane); if (run.unit && run.id) dress(pane, st);
   if (st.again) $('.step', pane).insertAdjacentHTML('afterbegin', `<p class="was">${icon('redo')}Previous mistake</p>`);
+  fitStep(pane, st.type);
   if (old) {
     const a = $('.step>.ask:first-child', old), b = $('.step>.ask:first-child', pane), same = a && b && a.textContent === b.textContent;
     old.classList.add('out'); old.inert = true; pane.classList.add('in'); [old, pane].forEach(x => x.classList.toggle('keep', !!same));
     setTimeout(() => old.remove(), calm() ? 0 : 180);
   }
 }
+// Everything a question needs stands above its button, on every screen: a step that is too tall is drawn tighter, one notch at a time
+// (css/courses.css, "tight"), before it is seen, so nothing moves afterwards. Texts that are read by scrolling are left alone.
+const LONG = new Set(['story', 'dialogue', 'talk', 'grammar', 'gram', 'lead', 'arrive', 'hook']);
+function fitStep(pane, type) {
+  const step = $('.step', pane), foot = $('.foot', pane); if (LONG.has(type) || !foot || foot.classList.contains('result')) return;
+  const head = $('.stage').getBoundingClientRect().top + scrollY, over = () => Math.max(0, ...[...step.children].map(e => getComputedStyle(e).position === 'absolute' ? 0 : e.getBoundingClientRect().bottom)) - step.getBoundingClientRect().top + head + 8 - (innerHeight - foot.offsetHeight);
+  // the picture gives way first, then the gaps and sizes, and it always keeps all the room that is left
+  const pic = $('.hero-pic .photo,.bleed', step), LOW = [.8, 130, 110, 90, 64]; step.classList.remove('t1', 't2', 't3', 't4');
+  for (let n = 0; n < 5; n++) {
+    if (n) step.classList.add('t' + n); if (pic) pic.style.height = '';
+    const o = over(), h = pic?.offsetHeight; if (o <= 0) return;
+    if (pic) { const to = Math.max(n ? LOW[n] : h * LOW[0], h - o); pic.style.height = to + 'px'; pic.style.aspectRatio = 'auto'; if (over() <= 0) return; if (n < 4) pic.style.aspectRatio = ''; }
+  }
+}
+let fitW = innerWidth; addEventListener('resize', () => { const p = $('.play .pane:not(.out)'); if (p && innerWidth !== fitW) fitStep(p, (p.className.match(/is-(\w+)/) || [])[1]); fitW = innerWidth; });
 function bar(spark) {
   pct = Math.max(pct, 100 * run.i / Math.max(run.n, run.q.length)); if (spark) pct = Math.max(pct, 100 * (run.i + 1) / Math.max(run.n, run.q.length));
   const t = $('.track'); t.setAttribute('aria-valuenow', Math.round(pct)); t.style.setProperty('--v', pct / 100);   // the bar is slid by transform (css/shell.css), never resized
@@ -840,9 +856,10 @@ const STEPS = {
   question(st, _, el, foot) {
     const src = st.from === 'talk' ? run.unit.talks[st.n] : st.from === 'story' ? run.unit.story : run.unit.dialogues[st.d], x = st.from === 'talk' ? src.q : src.qs[st.n];
     const back = st.from === 'story' ? src.p : st.from === 'dialogue' ? src.l.map(l => l.s) : null;
-    el.innerHTML = `${ask(st.from === 'talk' ? 'Quick check' : 'Answer the question')}<div class="stim"><p class="qq big">${esc(x.q)}</p>${back ? `<button class="lit look">${icon('story')}Look back at the ${st.from}</button>` : ''}</div>`;
+    el.innerHTML = `${ask(st.from === 'talk' ? 'Quick check' : 'Answer the question')}<div class="stim">${x.qt ? `<div class="qline">${say(x.q)}<p class="qzh">${line(x.qt, { mark: -1 })}</p></div>` : `<p class="qq big">${esc(x.q)}</p>`}${back ? `<button class="lit look">${icon('story')}Look back at the ${st.from}</button>` : ''}</div>`;
     const oe = i => x.oe?.[i] && /[\u4e00-\u9fff]/.test(x.o[i]) ? esc(x.oe[i]) : '';
-    choices(el, foot, x.o, x.o[x.a], (ok, pick) => { if (x.qe) $('.qq', el).insertAdjacentHTML('afterend', `<p class="en qe">${esc(x.qe)}</p>`); judge(ok, foot, textMine(x.o[x.a], oe(x.a)) + (ok && x.why ? `<p class="why">${esc(x.why)}</p>` : ''), { voice: zhOf(x), mine: { lab: 'You chose', html: textMine(pick, oe(x.o.indexOf(pick))) }, why: x.why, rest: x.oe ? others(x.o, pick, x.o[x.a], o => textMine(o, oe(x.o.indexOf(o)))).filter((h, i, a) => a.some(y => y.includes('class="en"'))) : [] }); }, o => /[\u4e00-\u9fff]/.test(o) ? `<span class="ozh" lang="zh-CN">${esc(o)}</span>` : esc(o), 'long');
+    const said = o => { const i = x.o.indexOf(o); return x.ot ? `<div class="fl"><div>${line(x.ot[i], { mark: -1 })}<p class="en">${oe(i)}</p></div></div>` : textMine(o, oe(i)); };
+    choices(el, foot, x.o, x.o[x.a], (ok, pick) => { if (x.qe) ($('.qline', el) || $('.qq', el)).insertAdjacentHTML('afterend', `<p class="en qe">${esc(x.qe)}</p>`); judge(ok, foot, said(x.o[x.a]) + (ok && x.why ? `<p class="why">${esc(x.why)}</p>` : ''), { voice: zhOf(x), mine: { lab: 'You chose', html: said(pick) }, why: x.why, rest: x.oe ? others(x.o, pick, x.o[x.a], said).filter((h, i, a) => a.some(y => y.includes('class="en"'))) : [] }); }, o => x.ot ? line(x.ot[x.o.indexOf(o)], { mark: -1 }) : /[\u4e00-\u9fff]/.test(o) ? `<span class="ozh" lang="zh-CN">${esc(o)}</span>` : esc(o), 'long');
     if (back) $('.look', el).onclick = () => openSheet(`<div class="tale">${back.map(s => `<div class="para">${line(s, { mark: -1 })}</div>`).join('')}</div>`);
   },
   // Say it from the meaning, then hear the model. The second time round there is only the meaning to go on.

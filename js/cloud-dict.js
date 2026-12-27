@@ -14,7 +14,7 @@ import { top } from './ui.js';
 import { waitLabel } from './srs.js';
 import { liveSets, newSet, ownCards } from './sets.js';
 import { $, $$, D, main, esc, say, slow, pos, toast, openSheet, glide } from './core.js';
-import { C, flag, setFlag, looked, keep } from './cloud-store.js';
+import { C, flag, knownWords, setFlag, looked, keep } from './cloud-store.js';
 import { loadLex, levelName } from './cloud-lex.js';
 import { make } from './cloud-dictfb.js';
 import { number, pieces } from './numbers.js';
@@ -55,7 +55,7 @@ const count = q => {
 /* ---------- your words ---------- */
 const MINE = {
   starred: ['Starred', 'star', 'No starred words yet', 'Tap the star beside any word to keep it here.', () => [...D.words.filter(w => state.stars[w.k]?.on).map(w => w.w), ...Object.keys(C.stars)]],
-  known: ['Words you know', 'yes', 'No known words yet', 'Words join this list as you meet them in lessons, or when you mark one as known.', () => [...new Set([...Object.keys(C.known), ...D.words.filter(w => !w.own && state.cards[w.k]).map(w => w.w)])]],
+  known: ['Words you know', 'yes', 'No known words yet', 'Words join this list once you remember them, or when you mark one as known.', () => [...new Set([...knownWords(), ...D.words.filter(w => !w.own && (state.cards[w.k]?.g || 0) >= 1).map(w => w.w)])]],
   new: ['Course words to meet', 'learn', 'Every course word met', 'Cards will keep them fresh.', () => D.words.filter(w => !w.own && !state.cards[w.k]).map(w => w.w)]
 };
 

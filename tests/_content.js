@@ -20,7 +20,7 @@ const plain = s => s.t.join(''), need = s => s.t.filter(t => !isPunct(t)), sorte
 const perm = (a, n, where) => assert.deepEqual(sorted(a), Array.from({ length: n }, (_, i) => i), where);
 const holds = (tiles, want, where) => { const have = [...tiles]; for (const t of want) { const j = have.indexOf(t); assert.ok(j >= 0, `${where}: no tile for ${t}`); have.splice(j, 1); } return have; };
 const stopsOf = u => [...NODES.filter(n => n.type !== 'cards').map(n => n.n), ...(u.chars.length ? [CHARS.n] : [])];
-const RANGE = { l: [10, 29], p1: [8, 18], p2: [8, 20], p3: [8, 24], p4: [8, 21], r: [14, 27], x: [10, 10], d: [6, 10], s: [5, 8], k: [8, 14], c: [3, 21] };
+const RANGE = { l: [10, 29], p1: [8, 18], p2: [8, 20], p3: [8, 24], p4: [8, 21], r: [14, 27], x: [10, 10], d: [6, 10], s: [6, 10], k: [8, 14], c: [3, 21] };
 const sort = w => w.pos.replace(/[（）()]/g, '').split('、')[0];
 const twin = (a, b) => a !== b && (alike(a.g, b.g) || (sort(a) === sort(b) && [...a.w].some(c => b.w.includes(c))));
 const EASYC = JSON.parse(fs.readFileSync(new URL('../data/above.json', import.meta.url))).easy;
@@ -210,7 +210,7 @@ function checkStop(q, id, u, audio) {
   if (kind === 't') assert.match(types, n === 1 ? /^talk question( order)?( say| note)+$/ : /^(talk question( order)?( note)? ?){2}$/, where);
   if (kind === 'x') assert.match(types, /^(caption order ){4}order order$/, where);
   if (kind === 'd') assert.match(types, /^dialogue question( order)? question( cloze| meaning){0,2} dialogue question( order)? question$/, where);
-  if (kind === 's') assert.match(types, /^story question( cloze)?( meaning| cloze)? question( order)?( meaning| cloze)? question$/, where);
+  if (kind === 's') assert.match(types, /^story question( cloze)?( meaning| cloze)? spell question( order)?( meaning| cloze)? spell question$/, where);
   if (kind === 'k') { const p1 = q.filter(s => s.pass === 1), p2 = q.filter(s => s.pass === 2); only('speak', 'picword'); assert.ok(p1.length >= 4 && q.indexOf(p2[0]) > q.indexOf(p1.at(-1)) && q.length - p1.length * 2 <= 2, where); assert.deepEqual(sorted(p1.map(s => s.k)), sorted(p2.map(s => s.k)), where); }
   if (kind === 'c') u.chars.forEach((c, i) => { const mine = q.filter(s => s.n === i && s.type !== 'write').map(s => s.type); assert.deepEqual(mine.slice(0, 3), ['char', 'part', 'join'], `${where}: ${c.c}`); });
 }
@@ -236,7 +236,8 @@ light('no exercise comes twice in a chapter, except in its review stops', () => 
     for (const n of [...NODES.filter(n => n.type !== 'cards'), ...(u.chars.length ? [CHARS] : [])]) {
       const q = stepsFor(n.n, u, byKey, ctxOf(i, rnd)), mine = new Set();
       for (const s of q) for (const a of asks(s, u, byKey)) {
-        if (!n.review) assert.ok(!seen.has(a), `${u.id}.${n.n} repeats “${a}” from ${seen.get(a)}`);
+        // (the story writes the chapter's two weakest words from memory once more: recall after a pause, as in the review stops)
+        if (!n.review && !(n.n === 's' && s.type === 'spell')) assert.ok(!seen.has(a), `${u.id}.${n.n} repeats “${a}” from ${seen.get(a)}`);
         if (s.type !== 'speak') assert.ok(!mine.has(a) || n.review, `${u.id}.${n.n} asks “${a}” twice`);
         mine.add(a);
       }

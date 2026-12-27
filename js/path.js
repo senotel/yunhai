@@ -10,7 +10,12 @@ import { planCard } from './plan-page.js';
 import { daySlip } from './week.js';
 import { $, $$, D, main, esc, photo, medal, loadTheme, nodeOf, nodeIds, nodeTitle, done, nextOn, xp, streak } from './core.js';
 import { inCamp, ledge, placeAt, drawRoad } from './camp.js';
+import { FACE } from './depth.js';
+// a story lesson carries the face it opens with (art/open/<photo>-s.webp); every other stop keeps its sign
+const faceOf = id => FACE[id] ? `<img class="stpic" src="art/open/${FACE[id]}-s.webp" alt="" width="160" height="160" decoding="async">` : '';
 
+// a short screen is told once, when the app opens: a browser bar that comes and goes never moves the road
+const SHORT = innerHeight < 780; if (SHORT) document.documentElement.dataset.short = '';
 const STEP = 112, wideQ = matchMedia('(min-width:700px)');
 let section = 0, last = null, lastXp = null, G, TH = {}, seen = null;
 // The ring round a coin says how much of the stop is done: part way while a place is saved, full once finished,
@@ -37,7 +42,7 @@ const heights = {};
 const curve = (a, b) => { const m = (a.y + b.y) / 2; return `M${a.x} ${a.y}C${a.x} ${m} ${b.x} ${m} ${b.x} ${b.y}`; };
 const lane = (cls, d, attr = '') => d ? `<g class="${cls}"><path class="w" d="${d}"${attr}/><path d="${d}"${attr}/></g>` : '';
 const count = u => nodeIds(u).filter(done).length;
-const headOf = u => { const { W } = G; return W / 2 + 178 + 30 * (Math.ceil(u.en.length * 12.6 / W) - 1); };
+const headOf = u => { const { W } = G; return Math.min(W / 2, SHORT ? 128 : W) + 178 + 30 * (Math.ceil(u.en.length * 12.6 / W) - 1); };
 const tall = t => heights[HK(t)] ||= t.units.reduce((y, u) => y + headOf(u) + nodesOf(u).length * STEP, 20);
 function road(t, now, from, fx) {
   const { W, A } = G, C = W / 2, stops = [], heads = [], cu = now ? D.unit[now.split('.')[0]].i : 1e9; let y = 0;
@@ -54,7 +59,7 @@ function road(t, now, from, fx) {
   return `<svg class="road" viewBox="0 0 ${W} ${y + 20}" aria-hidden="true">${lane('rd-a', pairs.map(p => curve(...p)).join('') + twigs.map(s => `M${s.x} ${s.y}h${side(s) * 78}`).join(''))}${lane('rd-g', pairs.filter(p => walked(p) && !isNew(p)).map(p => curve(...p)).join(''))}${lane('rd-g rd-n', pairs.filter(isNew).map(p => curve(...p)).join(''), ' pathLength="1"')}</svg>
     ${heads.map(h => { const n = count(h.u), all = n === nodesOf(h.u).length; return `<div class="uh${h.u.i > cu ? ' far' : ''}" style="top:${h.y}px" data-u="${h.u.id}">${h.u.camp ? placeAt(h.u) : photo(h.u.pic, '', 'two')}<h2><small class="num${all ? ' gilt' : ''}">${all ? icon('medal') : ''}Chapter ${h.u.i + 1}${all ? ' · Complete' : ` · ${h.u.n} new words`}</small>${esc(h.u.en)}<span lang="zh-CN">${esc(h.u.zh)}</span></h2></div>`; }).join('')}
     ${here ? `<i class="ymark" style="top:${here.y}px;left:${here.x}px"></i>` : ''}
-    ${stops.map(r => `<button class="stop${cls(r.id)}${r.id === now ? was ? ' soon' : ' here' : ''}" style="top:${r.y}px;left:${r.x}px" data-id="${r.id}" aria-label="${esc(nodeTitle(r.u, r.n))}${done(r.id) ? ', done' : r.id === now ? ', your next stop' : ''}"><i class="sw"></i><span class="sc">${icon(r.n.ic || r.n.type)}</span>${rg(r.id)}</button>`).join('')}
+    ${stops.map(r => `<button class="stop${cls(r.id)}${r.id === now ? was ? ' soon' : ' here' : ''}" style="top:${r.y}px;left:${r.x}px" data-id="${r.id}" aria-label="${esc(nodeTitle(r.u, r.n))}${done(r.id) ? ', done' : r.id === now ? ', your next stop' : ''}"><i class="sw"></i><span class="sc">${faceOf(r.id) || icon(r.n.ic || r.n.type)}</span>${rg(r.id)}</button>`).join('')}
     ${twigs.map(r => `<button class="stop twig${cls(r.u.id + '.c')}" style="top:${r.y}px;left:${r.x + side(r) * 78}px" data-id="${r.u.id}.c" aria-label="Chinese characters: ${esc(r.u.c)}${done(r.u.id + '.c') ? ', done' : ''}"><i class="sw"></i><span class="sc" lang="zh-CN">${glyph(r.u.c[0])}</span>${rg(r.u.id + '.c')}</button>`).join('')}
     <div class="bubble-host"></div>`;
 }
@@ -109,7 +114,8 @@ export function learn() {
   // One mark: large beside the name of the app at the top, and it shrinks into the row of pills as the page moves. Every part follows the
   // finger (css/path.css, "the head of Learn"); here only the distances are measured, and older browsers are told how far along it is.
   const hm = $('.hm'), hud = $('.hud'), yh = $('.yh'), root = $('.learn');
-  const gauge = () => { if (!hm.isConnected) return removeEventListener('resize', gauge); const big = $('.ymk', yh), H = yh.offsetHeight ? hud.offsetTop - yh.offsetTop : 0;
+  // (while the page glides in, the head is its own frame of reference: the mark is measured from the page either way)
+  const gauge = () => { if (!hm.isConnected) return removeEventListener('resize', gauge); const ym = $('.ymk', yh), inside = ym.offsetParent === yh, big = { offsetLeft: ym.offsetLeft + (inside ? yh.offsetLeft : 0), offsetTop: ym.offsetTop + (inside ? yh.offsetTop : 0), offsetWidth: ym.offsetWidth, offsetHeight: ym.offsetHeight }, H = yh.offsetHeight ? hud.offsetTop - yh.offsetTop : 0;
     root.style.setProperty('--H', H + 'px'); root.style.setProperty('--hx', big.offsetLeft + big.offsetWidth / 2 - hm.offsetLeft - hm.offsetWidth / 2 - hud.offsetLeft + 'px');
     root.style.setProperty('--hy', big.offsetTop + big.offsetHeight / 2 - hud.offsetTop - hm.offsetTop - hm.offsetHeight / 2 + 'px'); };
   gauge(); addEventListener('resize', gauge); document.fonts?.ready.then(gauge);
