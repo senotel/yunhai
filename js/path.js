@@ -11,8 +11,10 @@ import { daySlip } from './week.js';
 import { $, $$, D, main, esc, photo, medal, loadTheme, nodeOf, nodeIds, nodeTitle, done, nextOn, xp, streak } from './core.js';
 import { inCamp, ledge, placeAt, drawRoad } from './camp.js';
 import { FACE } from './depth.js';
-// a story lesson carries the face it opens with (art/open/<photo>-s.webp); every other stop keeps its sign
-const faceOf = id => FACE[id] ? `<img class="stpic" src="art/open/${FACE[id]}-s.webp" alt="" width="160" height="160" decoding="async">` : '';
+import { PICS } from './place.js';
+// a story lesson carries the face it opens with (art/open/<photo>-s.webp), a Base Camp stop the place it goes to; every other stop keeps its sign
+const thumb = src => `<img class="stpic" src="${src}-s.webp" alt="" width="160" height="160" decoding="async">`;
+const faceOf = r => { const at = r.u.places && r.n.ic !== 'play' && r.n.q?.find(q => q.type === 'arrive'), art = at && r.u.places[at.n]?.art; return FACE[r.id] ? thumb('art/open/' + FACE[r.id]) : PICS[art] ? thumb('art/place/' + art) : ''; };
 
 // a short screen is told once, when the app opens: a browser bar that comes and goes never moves the road
 const SHORT = innerHeight < 780; if (SHORT) document.documentElement.dataset.short = '';
@@ -59,7 +61,7 @@ function road(t, now, from, fx) {
   return `<svg class="road" viewBox="0 0 ${W} ${y + 20}" aria-hidden="true">${lane('rd-a', pairs.map(p => curve(...p)).join('') + twigs.map(s => `M${s.x} ${s.y}h${side(s) * 78}`).join(''))}${lane('rd-g', pairs.filter(p => walked(p) && !isNew(p)).map(p => curve(...p)).join(''))}${lane('rd-g rd-n', pairs.filter(isNew).map(p => curve(...p)).join(''), ' pathLength="1"')}</svg>
     ${heads.map(h => { const n = count(h.u), all = n === nodesOf(h.u).length; return `<div class="uh${h.u.i > cu ? ' far' : ''}" style="top:${h.y}px" data-u="${h.u.id}">${h.u.camp ? placeAt(h.u) : photo(h.u.pic, '', 'two')}<h2><small class="num${all ? ' gilt' : ''}">${all ? icon('medal') : ''}Chapter ${h.u.i + 1}${all ? ' · Complete' : ` · ${h.u.n} new words`}</small>${esc(h.u.en)}<span lang="zh-CN">${esc(h.u.zh)}</span></h2></div>`; }).join('')}
     ${here ? `<i class="ymark" style="top:${here.y}px;left:${here.x}px"></i>` : ''}
-    ${stops.map(r => `<button class="stop${cls(r.id)}${r.id === now ? was ? ' soon' : ' here' : ''}" style="top:${r.y}px;left:${r.x}px" data-id="${r.id}" aria-label="${esc(nodeTitle(r.u, r.n))}${done(r.id) ? ', done' : r.id === now ? ', your next stop' : ''}"><i class="sw"></i><span class="sc">${faceOf(r.id) || icon(r.n.ic || r.n.type)}</span>${rg(r.id)}</button>`).join('')}
+    ${stops.map(r => `<button class="stop${cls(r.id)}${r.id === now ? was ? ' soon' : ' here' : ''}" style="top:${r.y}px;left:${r.x}px" data-id="${r.id}" aria-label="${esc(nodeTitle(r.u, r.n))}${done(r.id) ? ', done' : r.id === now ? ', your next stop' : ''}"><i class="sw"></i><span class="sc">${faceOf(r) || icon(r.n.ic || r.n.type)}</span>${rg(r.id)}</button>`).join('')}
     ${twigs.map(r => `<button class="stop twig${cls(r.u.id + '.c')}" style="top:${r.y}px;left:${r.x + side(r) * 78}px" data-id="${r.u.id}.c" aria-label="Chinese characters: ${esc(r.u.c)}${done(r.u.id + '.c') ? ', done' : ''}"><i class="sw"></i><span class="sc" lang="zh-CN">${glyph(r.u.c[0])}</span>${rg(r.u.id + '.c')}</button>`).join('')}
     <div class="bubble-host"></div>`;
 }
@@ -91,9 +93,9 @@ export function learn() {
   const ids = seen && !reduce() ? Object.keys(cur).filter(id => seen[id]) : [], fid = ids.find(id => cur[id].p === 1 && seen[id].p < 1) || ids.find(id => cur[id].g && !seen[id].g);
   const fx = fid ? { id: fid, gold: seen[fid].p === 1, p0: seen[fid].p === 1 ? 0 : seen[fid].p } : null; seen = { ...seen, ...cur };
   main.innerHTML = `<div class="learn"><div class="yh" aria-hidden="true"><i class="ymk"></i><b>Yunhai</b></div><header class="hud"><button class="hm" tabindex="-1" aria-label="Yunhai. Back to the top"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="5.75" stroke-linecap="round" stroke-linejoin="round" d="M22.5 12H41.5M6 26H58M31 26L16.9 46.9Q13.5 52 18.5 52H47.3A8.2 8.2 0 1 0 43.77 36.4A12.5 12.5 0 0 0 41.1 26"/></svg></button><button class="badge glass" aria-label="Unit ${t.n}, ${esc(t.en)}. Open the course"><span class="num"><i>${esc(t.en)}</i><b>Unit ${t.n}</b></span>${icon('right')}</button><span class="sp"></span>
-    <a href="#streak" class="chip glass c-fl${st ? '' : ' cold'}" aria-label="Streak: ${st} day${st === 1 ? '' : 's'} in a row">${icon('flame')}${st}</a><a href="#xp" class="chip glass c-xp${up ? ' up' : ''}" aria-label="${pts} experience points">${icon('bolt')}${pts.toLocaleString()}</a></header>${daySlip()}
+    <a href="#streak" class="chip glass c-fl${st ? '' : ' cold'}" aria-label="Streak: ${st} day${st === 1 ? '' : 's'} in a row">${icon('flame')}${st}</a><a href="#xp" class="chip glass c-xp${up ? ' up' : ''}" aria-label="${pts} experience points">${icon('bolt')}${pts.toLocaleString()}</a></header>
     <div class="roads">${R.outline.map((o, i) => `<section class="usec" data-n="${o.n}"><div class="utitle"><small class="num">${camp ? 'Base Camp · ' : ''}Unit ${o.n} of ${o.of || R.outline.length}</small><h1>${esc(o.en)}</h1><p lang="zh-CN">${esc(o.zh)}</p></div>${o === mine ? `<div class="planp">${planCard(false)}</div>` : ''}<div class="path" style="width:${G.W}px;height:${tall(o)}px${fx && (o === t || o === mine) ? ';--rdd:1.5s' : ''}">${o === t || o === mine ? road(o, now, from, fx) : ''}</div>${finish(o, R.outline[i + 1])}</section>`).join('')}${camp ? ledge() : ''}</div>${aside(t, now, u)}
-    ${u ? `<a class="btn main tohere" href="#${now}">${hasPlace(now) || nodeIds(u).some(done) ? 'Continue lesson' : 'Start lesson'}</a>` : ''}</div>`;
+    ${u ? `<a class="btn main tohere" href="#${now}">${hasPlace(now) || nodeIds(u).some(done) ? 'Continue lesson' : 'Start lesson'}</a>${daySlip()}` : ''}</div>`;
   const roads = $('.roads'), sec = n => $(`.usec[data-n="${n}"]`, roads), topOf = el => el.getBoundingClientRect().top + scrollY;
   // a unit's chapters are drawn when it comes near and put away when it is far; the unit you are in always stays
   if (camp) drawRoad($('.roads'));

@@ -22,6 +22,8 @@ export const LV = [['1', 'HSK 1'], ['2', 'HSK 2'], ['3', 'HSK 3'], ['4', 'HSK 4'
 let H = null, hP = null;
 const bare = p => p.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z]/gi, '').toLowerCase();
 // data/hsk.json (tools/hsk_pack.py): { level: "word word" }, each word once at its lowest level. Pinyin (data/hskp.json) comes only for the search.
+// entries a level has in the dictionary (js/dictionary.js): a word with two readings is two entries, and both pages say the same number
+export const ENTRIES = { 1: 300, 2: 198, 3: 497, 4: 997, 5: 1591, 6: 1792, '7-9': 5584 };
 export function parseHsk(words, pins = null) {
   const level = new Map(), rows = [], by = {};
   for (const [lv] of LV) { const ws = (words[lv] || '').split(' ').filter(Boolean), ps = pins?.[lv]?.split('|') || []; by[lv] = ws; ws.forEach((w, i) => { level.set(w, lv); rows.push({ w, lv, p: ps[i] || '', b: bare(ps[i] || '') }); }); }
@@ -40,7 +42,7 @@ export function vocab(skip = null, before = Infinity) {
   const all = new Set(mine); let added = 0;
   if (H) for (const r of H.rows) { if (isKnown(k, r.w, r.lv) && !all.has(r.w)) { all.add(r.w); added++; } }
   for (const [w, t] of Object.entries(k.w)) if (t > 0 && !all.has(w)) { all.add(w); added++; }
-  const per = LV.map(([lv, name]) => { const ws = H?.by[lv] || [], n = ws.filter(w => all.has(w)).length; return { lv, name, n, of: ws.length, pct: ws.length ? n / ws.length : 0 }; });
+  const per = LV.map(([lv, name]) => { const ws = H?.by[lv] || [], m = ws.filter(w => all.has(w)).length, of = ENTRIES[lv] || ws.length, n = m === ws.length ? of : m; return { lv, name, n, of, pct: ws.length ? n / ws.length : 0 }; });
   // the level being worked on: the first one not yet nine tenths known
   const at = per.find(p => p.pct < .9) || per[per.length - 1];
   return { total: all.size, here: mine.size, added, per, at: [at.lv, Math.round(100 * at.pct)] };

@@ -1,6 +1,6 @@
 # The chapter blueprint
 
-Chapter 1 (`t1u1`) is the model. Every other chapter is brought to this shape before a new one is started.
+Two chapters are the models: HSK 5 Chapter 1 (`t1u1`) for HSK 4 to 9, and Base Camp Chapter 1 (`b1`) for HSK 1 to 3. The rules under "Both courses" hold for every chapter; every other chapter is brought to them before a new one is started.
 
 ## The promise
 A chapter teaches 12 to 22 words in the official HSK 5 order and one real thing to do ("Greet family at a wedding").
@@ -49,3 +49,50 @@ A chapter teaches two or three structures, each in a stop of its own on the road
 - **Use:** six to nine questions of several kinds: what the line means, fill the gap against look-alikes, build it, find the line that is right. Every answer says why.
 - **Come back:** the next pit stops and the review bring each point back, then other stops after 1, 3, 7, 16, 35 and 90 days, each time in a sentence not seen before. A miss brings it back sooner.
 - Each point has at least four questions kept for later. Sentences only use words already taught or below the level.
+
+## Both courses
+
+**Attention**
+- A stop opens on one full-screen picture that is alive (depth, light or movement) and one sentence. A tap starts it: nothing to read first.
+- One thing to look at per screen. When a word is on it, the picture behind goes out of focus.
+- Never the same kind of step twice in a row, and something new at least every second step.
+- A stop takes 2 to 5 minutes. Nobody is ever told to stop.
+
+**Teaching**
+- Taught before asked, always: the word with its sound, its picture and one sentence at or below the level.
+- Three choices where a wrong choice can be explained; each wrong choice is a mistake somebody really makes.
+- Every answer shows the Chinese, its sound, its meaning and why. Every sensible word order counts as right.
+- Only the words the learner should use are marked.
+
+**Keeping the words**
+| When | What happens |
+|---|---|
+| In the stop | met, picked out by sight, picked out by ear, then produced (built, typed, written or said) |
+| Two stops later | a pit stop asks again, in another form |
+| End of the chapter | the second pit stop recalls up to four words not seen since the first; the story asks for the weakest |
+| Next chapters and reviews | due words come back when the learner is about to lose them, in a sentence not seen before |
+
+- A word gets 9 to 21 recalls spread over at least three stops, at least three of them produced and not only recognized.
+- Tones fade first, so they are asked by themselves (`tones`): the word is heard, the letters are the same in every choice, only the tone marks differ. Two choices that sound the same in real speech (a third tone before a third) are never offered together.
+- One count of known words everywhere, and a word only counts after it has been recalled.
+
+**Fit**
+- Everything a question needs stands above its button from 320 x 568 up (`fitStep` in `js/player.js` draws it tighter, notch by notch, before it is seen).
+- Nothing on the page moves unless it was touched; at reduced motion the result is shown at once.
+- The same without a connection as with one.
+
+## HSK 1 to 3 on top of that
+- The chapter is a journey: one place per stop, in order, from the arrival to the goodbye. The place is the reason for the words ("Someone pours your tea": thank you).
+- At most three new words before something is done with them; pinyin on new words, characters always there.
+- A thing turns into its character under the finger (`turn`); characters are put together from characters already known (`fuse`).
+- Tones are traced, sung along with and told apart before any grammar.
+- Grammar is a thing you do (a slot to fill, a line to turn into a question), never a table.
+
+## HSK 4 to 9 on top of that
+- One open question for the whole chapter, answered in the story.
+- Grammar stops and teacher talks between the word stops, look-alikes set against each other, characters written by hand.
+
+## The last check of a chapter
+1. All tests green. 2. Every stop played right and wrong at 320 x 568, 360 x 640 and 393 x 852, light and dark: nothing under a button, nothing cut.
+3. At least 100 simulated learners over the chapter (careful, hasty, clumsy, forgetful) without a complaint that is real.
+4. Every recording heard back by the listening check. 5. Every word's recalls counted (9 to 21, three stops).

@@ -224,3 +224,4 @@ html,body{overscroll-behavior:none}
 .bub1 .gen{display:block;font-style:normal;font-size:16px;font-weight:400;margin-top:2px}
 /* on a short screen the answer sheet may stand taller, so the reason is read without scrolling */
 @media(max-height:700px){.foot.result,.foot.result.snug{max-height:78dvh}.foot.result .res,.foot.result.snug.fits .res{max-height:calc(78dvh - 96px)}.foot.result:not(.fits):not(.low) .res{max-height:calc(78dvh - 132px)}}
+.tps{gap:10px}.opts.tps[role]>button{min-height:64px;padding-inline:44px;text-align:center;display:grid;place-items:center}.tpy{font-size:calc(23px*var(--z));letter-spacing:.01em}

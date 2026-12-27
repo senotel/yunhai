@@ -540,7 +540,7 @@
      ]
     ],
     [
-     "The round gate",
+     "The old gate",
      "learn",
      "Greet with respect",
      ["arrive gate", "word 老师", "meaning 老师", "word 您", "show heart", "listen 您 你 老师", "slot hi", "order th", "scene walk", "order nh", "slot ty", "order ty", "scene old", "speak 老师 th"]
@@ -596,8 +596,8 @@
     "platform": {
      "art": "station",
      "h": "You step off the train",
-     "l": "Someone is waving at you. Learn to say hello back.",
-     "go": "Wave back"
+     "l": "Someone on the platform turns to you. Learn to say hello.",
+     "go": "Say hello"
     },
     "tea": {
      "art": "tea",
@@ -636,13 +636,13 @@
      "go": "Go to the shore"
     },
     "bridge": {
-     "art": "station",
+     "art": "back",
      "h": "The train back",
      "l": "This time you speak, and the others listen.",
      "go": "Get on"
     },
     "friends": {
-     "art": "tea",
+     "art": "dinner",
      "h": "Dinner with everyone",
      "l": "No lesson tonight, only people. Use what you know.",
      "go": "Join them"

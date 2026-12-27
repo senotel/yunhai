@@ -41,9 +41,9 @@ test('one voice says everything in Base Camp, down to the parts of a word', () =
   for (const c of made) for (const s of Object.values(c.slots || {})) for (const t of [s.qs, ...s.o.map(o => o[3]), ...(s.me ? [s.a.slice(0, s.a.findIndex(r => !r[0])).map(r => r[0]).join('')] : [])]) if (!rows.has(t)) lack.push(t);
   assert.deepEqual([...new Set(lack)], []);
 });
-test('every stop of the journey opens on a place that is drawn, and so does every scene', async () => {
-  const { PLACES } = await import('../js/journey-art.js');
-  for (const c of made) { for (const s of c.stops.filter(s => s.n !== 'z0')) { const a = s.q.find(q => q.type === 'arrive'); assert.ok(a && s.q.indexOf(a) < 2, s.t); const x = c.places[a.n]; assert.ok(PLACES[x.art], x.art); assert.ok(x.go.length <= 22, x.go); } for (const s of Object.values(c.scenes)) assert.ok(PLACES[s.art], s.art); }
+test('every stop of the journey opens on a place of its own with a photograph, its depth and its small face, and so does every scene', async () => {
+  const { PICS } = await import('../js/place.js'), ok = a => PICS[a] && ['', '.z', '-s'].every(k => fs.existsSync(new URL(`../art/place/${a}${k}.webp`, import.meta.url)));
+  for (const c of made) { for (const s of c.stops.filter(s => s.n !== 'z0')) { const a = s.q.find(q => q.type === 'arrive'); assert.ok(a && s.q.indexOf(a) < 2, s.t); const x = c.places[a.n]; assert.ok(ok(x.art), x.art); assert.ok(x.go.length <= 22, x.go); } for (const s of Object.values(c.scenes)) assert.ok(ok(s.art), s.art); }
 });
 test('every word can be written with the keys that are there, a doubled character too', () => {
   for (const c of made) for (const s of c.stops) for (const q of s.q) if (q.type === 'spell') { const left = [...q.keys]; for (const ch of q.k.slice(2)) { const i = left.indexOf(ch); assert.ok(i >= 0, q.k); left.splice(i, 1); } }
@@ -65,4 +65,8 @@ test('the introduction: nothing in it was not shown first, everything has its re
     if (q.type === 'same') for (const i of x.i) assert.ok(rows.has(i[0] + x.v[0]));
     if (q.type === 'sky') { assert.equal(x.i.length, 9); for (const i of x.i) assert.ok(seen.has(i[0]), i[0]); }
   }
+});
+test('Progress and the dictionary give the same number of words for every HSK level', async () => {
+  const src = fs.readFileSync(new URL('../js/progress-tab.js', import.meta.url), 'utf8').match(/ENTRIES = \{([^}]*)\}/)[1], E = Object.fromEntries(src.split(',').map(x => x.split(':').map(y => y.trim().replace(/'/g, '')))), s = JSON.parse(fs.readFileSync(new URL('../data/dict/c0.json', import.meta.url))).starts;
+  ['1', '2', '3', '4', '5', '6', '7-9'].forEach((k, i) => assert.equal(+E[k], s[i + 1] - s[i], k));
 });

@@ -51,7 +51,7 @@ function checkStep(s, u, th, where, taught) {
   assert.ok(s.type in TIER || SHOWN.has(s.type) || ['question', 'part', 'join', 'kin'].includes(s.type), `${where}: unknown step`);
   const sen = s.s || w?.s, wrongs = o => o.filter(t => t !== w?.w).map(t => byWord[t]).filter(v => v && w && twin(w, v));
   assert.deepEqual(JSON.parse(JSON.stringify(s)), s, `${where} can't be saved`);
-  if (['word', 'guess', 'meaning', 'listen', 'cloze', 'type', 'spell', 'write', 'speak'].includes(s.type)) assert.ok(w, `${where}: no word`);
+  if (['word', 'guess', 'meaning', 'listen', 'tones', 'cloze', 'type', 'spell', 'write', 'speak'].includes(s.type)) assert.ok(w, `${where}: no word`);
   if (['cloze', 'type'].includes(s.type)) { okSentence(sen); assert.equal(sen.t[sen.i], w.w, `${where}: the sentence has no place for ${w.w}`); }
   if (s.type === 'meaning' || s.type === 'guess') {
     assert.equal(s.opts.length, 4, where); uniq(s.opts, where); assert.ok(s.opts.includes(w.g), where);
@@ -64,6 +64,10 @@ function checkStep(s, u, th, where, taught) {
     for (const o of s.opts) if (o !== w.w) assert.ok(!words.some(v => v.w === o && flat(v.p) === flat(w.p)), `${where}: ${o} sounds like ${w.w}`);
     assert.ok(s.opts.every(o => [...o].length === [...w.w].length), `${where}: the length gives ${w.w} away`);
     assert.equal(wrongs(s.opts).length, 0, `${where}: a twin of ${w.w} is a wrong answer`);
+  }
+  if (s.type === 'tones') {
+    const bare = p => p.normalize('NFD').replace(/[\u0300\u0301\u0304\u030c]/g, '');
+    assert.equal(s.opts.length, 3, where); uniq(s.opts, where); assert.ok(s.opts.includes(w.p.normalize('NFC')), where); assert.equal(new Set(s.opts.map(bare)).size, 1, `${where}: only the tones may differ`); assert.ok(!/[一不]/.test(w.w), where);
   }
   if (s.type === 'cloze') {
     assert.equal(s.opts.length, 3, where); uniq(s.opts, where); assert.ok(s.opts.includes(w.w), where);

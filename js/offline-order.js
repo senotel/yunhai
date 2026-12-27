@@ -5,7 +5,7 @@ export function order(packs, { units, at = 0, camp = false, far = 2 }) {
   const all = Object.keys(packs), out = [], add = p => { if (packs[p] && !out.includes(p)) out.push(p); };
   const small = all.filter(p => !CHAPTER.test(p) && !/^film\//.test(p)).sort((a, b) => packs[a][1] - packs[b][1]);
   small.filter(p => packs[p][1] < 6e5).forEach(add);
-  if (camp) { all.filter(p => /^film\/|^art\/turn\//.test(p)).forEach(add); ['art/camp.json', 'voice/camp.mp3', 'voice/common.mp3'].forEach(add); }
+  if (camp) { all.filter(p => /^film\/|^art\/(turn|place)\//.test(p)).forEach(add); ['art/camp.json', 'voice/camp.mp3', 'voice/common.mp3'].forEach(add); }
   const chapter = u => { for (const p of [`data/theme${u.th}.json`, `data/more${u.th}.json`, `data/strokes${u.th}.json`, `art/${u.th}.json`, `voice/${u.id}.mp3`, `data/lib/${u.th}.json`]) add(p); };
   if (!camp) units.slice(at, at + 1 + far).forEach(chapter);
   small.forEach(add);

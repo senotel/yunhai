@@ -32,13 +32,23 @@ export const NODES = [
 // A side branch from the third unit on: how characters are built. The road doesn't wait for it.
 export const CHARS = { n: 'c', type: 'characters', t: 'Characters', job: 'See how the characters are built', ic: 'characters' };
 // steps that can't be done with the sound off
-export const EAR = new Set(['tone', 'listen', 'hear']);
+export const EAR = new Set(['tone', 'tones', 'listen', 'hear']);
 // how hard a step is: 1 choose, 2 build, 3 type, write or say. Only 2 and 3 show the word was produced, not picked.
 // The Writing stop: how much handwriting. Change the numbers here and the stop follows (tests read them too).
 // chars: how many characters are learned by hand; stages: what is done with each, in order (trace over the outline after
 // watching it once, write while the outline fades, write from memory); words: how many whole words are then written into a sentence.
 export const WRITING = { chars: 3, stages: ['trace', 'fade', 'memory'], words: 2 };
-export const TIER = { pairs: 1, gist: 1, picword: 1, meaning: 1, listen: 1, cloze: 1, hear: 1, reply: 1, say: 1, note: 1, caption: 1, payoff: 1, gq: 1, order: 2, chat: 2, type: 3, spell: 3, write: 3, speak: 3 };
+// Up to two ways a word could be mistaken for by its tones: one changes its first syllable, one its last. What sounds the same as the word
+// (a third tone before a third is said as a second) is never offered, and 一 and 不, whose tone moves, are left alone.
+const VOW = 'āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ', NEAR = [[1, 3, 2], [2, 0, 3], [1, 3, 0], [0, 1, 2]];
+const said3 = t => t.map((x, i) => x === 2 && t[i + 1] === 2 ? 1 : x).join('');
+export function toneTwins(w) {
+  if (/[一不]/.test(w.w)) return []; const p = w.p.normalize('NFC'), at = [...p].map((c, i) => VOW.includes(c.toLowerCase()) ? i : -1).filter(i => i >= 0); if (!at.length) return [];
+  const T = at.map(i => VOW.indexOf(p[i].toLowerCase()) % 4), out = [], seen = new Set([said3(T)]);
+  const turn = j => { for (const n of NEAR[T[j]]) { const t = T.map((x, i) => i === j ? n : x); if (seen.has(said3(t))) continue; seen.add(said3(t)); const c = p[at[j]], v = VOW[VOW.indexOf(c.toLowerCase()) - T[j] + n]; out.push(p.slice(0, at[j]) + (c === c.toLowerCase() ? v : v.toUpperCase()) + p.slice(at[j] + 1)); return; } };
+  turn(0); turn(at.length - 1); return out;
+}
+export const TIER = { pairs: 1, gist: 1, picword: 1, meaning: 1, listen: 1, tones: 1, cloze: 1, hear: 1, reply: 1, say: 1, note: 1, caption: 1, payoff: 1, gq: 1, order: 2, chat: 2, type: 3, spell: 3, write: 3, speak: 3 };
 // A chapter's Grammar stops stand on the road where its outline says (u.g: n, the stop each follows)
 export const GRAM = { type: 'grammar', t: 'Grammar', job: 'Say it with a new structure', ic: 'puzzle' };
 export const nodesOf = u => u.nodes || (!u.g ? NODES : NODES.flatMap(n => [n, ...u.g.filter(g => g.at === n.n).map(g => ({ ...GRAM, n: g.n }))]));
@@ -46,7 +56,7 @@ export const nodesOf = u => u.nodes || (!u.g ? NODES : NODES.flatMap(n => [n, ..
 export const SHOWN = new Set(['lead', 'hook', 'word', 'grammar', 'talk', 'dialogue', 'story', 'char', 'guess', 'gram']);
 const text = s => s.t.join('');
 // steps that are about one word (the others are about a chat, a picture or a text, and only carry the word they exercise)
-export const WORDY = new Set(['meaning', 'listen', 'cloze', 'type', 'spell', 'write', 'order', 'picword']);
+export const WORDY = new Set(['meaning', 'listen', 'tones', 'cloze', 'type', 'spell', 'write', 'order', 'picword']);
 // What a step asks, as "form:item" (several for matching pairs). No such pair may come twice in a chapter outside its review stops.
 export function asks(s, unit, byKey) {
   const w = byKey[s.k], t = s.type;
@@ -60,7 +70,7 @@ export function asks(s, unit, byKey) {
   if (t === 'write') return ['write:' + (s.all ? s.k : s.c) + (s.stage ? ':' + s.stage : '')];
   if (t === 'caption') return [`caption:${s.set}.${s.n}`];
   if (t === 'question') return [`question:${s.from}.${s.d ?? ''}.${s.n}`];
-  return [t + ':' + (['meaning', 'listen', 'spell'].includes(t) ? s.k : s.n)];
+  return [t + ':' + (['meaning', 'listen', 'tones', 'spell'].includes(t) ? s.k : s.n)];
 }
 
 // The picture a word is met with: the chapter photograph whose caption has the word in it
@@ -88,7 +98,7 @@ export function sents(s, unit, byKey, whole = false) {
     : t === 'say' ? [unit.says[s.n].t, ...unit.says[s.n].o]
     : t === 'note' ? [unit.notes[s.n].s, unit.notes[s.n].q]
     : t === 'picword' ? [unit.pics[s.pic[0]][s.pic[1]].s]
-    : ['meaning', 'listen', 'spell', 'write'].includes(t) && w && !(s.stage && s.stage !== 'word') ? [w.s] : [];
+    : ['meaning', 'listen', 'tones', 'spell', 'write'].includes(t) && w && !(s.stage && s.stage !== 'word') ? [w.s] : [];
 }
 // How many of the course's words have been taught when a stop opens (a New words stop teaches its own as it goes)
 export function taughtBefore(node, unit, byKey) {
@@ -252,6 +262,8 @@ function plan(node, unit, byKey, ctx) {
     const o = take(c, 3, v => ([...v.w].some(x => w.w.includes(x)) ? -1.5 : 0) + (v.u === w.u ? 0 : .8) + rnd() * 1.5, (v, got) => got.every(x => x.w !== v.w && flat(x.p) !== flat(v.p)));
     return o.length < 3 ? meaning(w) : { type: 'listen', k: w.k, opts: mix([w.w, ...o.map(v => v.w)]) };
   };
+  // the letters are the same in every choice, only the tones differ: tones are what fades first
+  const tones = w => { const o = ear ? toneTwins(w) : []; return o.length < 2 ? listen(w) : { type: 'tones', k: w.k, opts: mix([w.p, ...o]) }; };
   // s: the sentence, when it is not the word's own. A wrong choice that is a twin gives way to a word of another kind.
   const other = (w, s) => s && s !== w.s ? { s } : {};
   const cloze = (w, s = w.s) => {
@@ -319,7 +331,7 @@ function plan(node, unit, byKey, ctx) {
   const note = i => i == null ? null : { type: 'note', n: i, ...about(unit.notes[i]) };
   const ask = (from, i, d) => ({ type: 'question', from, n: i, ...(d == null ? {} : { d }) });
   // a review place: an older word, in the form that suits the stop
-  const DUE = { meaning, listen, cloze: w => cloze(w, alt(w)), order: w => build(w, 2, alt(w)) || meaning(w), type: w => type(w, alt(w)), spell: w => spell(w) || type(w) };
+  const DUE = { meaning, listen, tones, cloze: w => cloze(w, alt(w)), order: w => build(w, 2, alt(w)) || meaning(w), type: w => type(w, alt(w)), spell: w => spell(w) || type(w) };
   // An older word is built into the new sentence its gap-fill has just shown (the same word takes both places); with no
   // gap-fill before it, into its own sentence, which was read when the word was met.
   const due = (...forms) => { let i = 0, read = null; return forms.map(f => {
@@ -432,13 +444,13 @@ function plan(node, unit, byKey, ctx) {
       // the second group has not been heard or typed yet; the first group comes back in the forms it knows
       const asked = bare2();
       b.forEach((w, i) => { if (asked.includes(w)) q.push(build(w, 2)); q.push(i % 2 && !keeps(w) ? type(w, second(w)) : second(w) === w.s ? listen(w) : cloze(w, second(w))); });
-      a.forEach((w, i) => q.push([cloze, w => build(w, 3), meaning][i % 3](w)));
+      a.forEach((w, i) => q.push([cloze, w => build(w, 3), tones][i % 3](w)));
       q.push(hear(c[2] ?? c[0]), reply(c[0]), reply(c[1]), chat(talked().cs.at(-1)));
     } else {
       // the last group is typed for the first time here; the third is built into its sentences
       b.forEach((w, i) => q.push((second(w) === w.s && i % 2 ? spell(w) : null) || type(w, second(w))));
       a.forEach(w => q.push(build(w, 3) || cloze(w)));
-      [a[0], b[0], a[1]].filter(Boolean).forEach(w => q.push(listen(w)));
+      [a[0], b[0], a[1]].filter(Boolean).forEach((w, i) => q.push(i === 1 ? listen(w) : tones(w)));
       // a word of the second group that the Sentences stop could not build (its sentence was built in its lesson, or
       // is too short or long for tiles) is typed here: its third sure recall
       for (const w of groups[1]) if (w === easy(groups[1]) || size(w.s) < 3 || size(w.s) > 22) q.push(type(w, second(w)));

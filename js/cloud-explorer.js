@@ -61,10 +61,10 @@ function word(w) {
     const nothing = !r.groups.length && !r.syn.length && !r.ant.length;
     const mates = [...new Map(r.groups.flatMap(g => g.w).filter(x => x.w !== r.w).map(x => [x.w, { w: x.w, p: x.p, g: x.g, lv: d.lex?.get(x.w)?.lv || 0 }])).values()], same = [...mates, ...r.syn];
     res.innerHTML = `<div class="cin"><header class="dhead xhead"><p class="py">${esc(r.p)}</p><h1 lang="zh-CN">${esc(r.w)}</h1><p class="xmean">${esc(r.g)}</p><div class="dmeta">${lv(r.lv)}${say(read1(r.w, r.p), 'Listen')}</div></header>
-      ${sec('The same idea', same.length && r.groups.length ? 'How they differ is set out below.' : r.syn.length ? 'Close, and each with its own use. Open one to see what is recorded for it.' : '', same)}
+      ${sec('The same idea', same.length && r.groups.length ? 'How they differ is set out below.' : '', same)}
       ${sec('The opposite', '', r.ant)}
       ${sec('Built with the same character', '', r.family)}
-      ${nothing ? `<p class="xnone">${r.family.length ? 'No word of the same idea and no opposite is recorded for this word yet.' : 'Nothing is recorded for this word yet.'}</p>` : ''}
+      ${nothing && !r.family.length ? '<p class="xnone">Nothing is recorded for this word yet.</p>' : ''}
       ${r.groups.map(group).join('')}
       <ul class="nodes dlinks"><li><a href="#cloud.pronunciation.${encodeURIComponent(r.w)}"><span><b>How do I say it correctly?</b></span>${icon('right')}</a></li></ul>
       <a class="btn wide xdict" href="#cloud.dictionary.${encodeURIComponent(r.w)}">Open ${esc(r.w)} in the Dictionary</a>

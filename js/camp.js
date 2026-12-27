@@ -2,7 +2,7 @@
 // Its chapters are units like any other (id b1, b2 …) with stops of their own, so the road, the player, the medal and the cards treat them
 // alike; they never count as chapters of level 5. Here: which road Learn shows, bringing the data over, and the steps only beginners need:
 //   film   the opening: why anyone would want this (js/overture.js)
-//   arrive a living place, drawn in code, and what is happening there: every stop is one moment of a journey (js/journey-art.js)
+//   arrive a living place, and what is happening there: every stop is one moment of a journey (js/place.js)
 //   tune   a tone, followed with a finger while it is sung
 //   show   one idea on a screen, with its sound: nothing is asked before it was shown
 //   tone   one syllable, said by a person: which way does it move?
@@ -50,18 +50,11 @@ export function drawRoad(host) {
   const near = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; near.unobserve(e.target); const cv = e.target.firstChild; cv.still = true; alive(host, cv, e.target.dataset.place, 1); }), { rootMargin: '500px 0px' });
   host.querySelectorAll('.alv').forEach(x => { if (!x.seen) { x.seen = 1; near.observe(x); } });
 }
-// Gives { wake, rest, off }: at rest it stands still. A place with a picture of its own (js/place.js) is that picture; the train is drawn.
+// Gives { wake, rest, off }: at rest it stands still. The picture and its depth are in js/place.js.
 export async function alive(el, cv, art, strip) {
   const P = await import('./place.js').catch(() => ({ PICS: {} })), box = cv.parentNode; if (!box?.isConnected) return null;
   if (P.PICS[art]) { if (strip) { cv.outerHTML = P.strip(art); return null; } return P.place(cv, art, { touch: el.id === 'bd' ? document.body : box }).catch(() => null); }
-  return import('./journey-art.js').then(A => {
-    if (!box.isConnected || !box.clientWidth || !box.clientHeight) return null; const W = box.clientWidth, H = strip ? W * 1.45 : box.clientHeight, q = Math.min(devicePixelRatio || 1, 2); cv.width = W * q; cv.height = H * q; const g = cv.getContext('2d'), kit = A.studio(W, H, q), s = A.silk(), own = {}, calm = matchMedia('(prefers-reduced-motion:reduce)').matches; let t = calm || strip ? 6 : 0, last = performance.now(), hand = null, x0 = 0, at, on = true;
-    const go = now => { if (!on || !cv.isConnected || el.closest('.out')) return; const dt = Math.min(.05, Math.max(0, now - last) / 1000); last = now; if (!calm) t += dt; own.vx = (own.vx || 0) * .96; s.step(dt); g.setTransform(q, 0, 0, q, 0, 0); at = A.PLACES[art](g, kit, t, hand, s, own); if (!calm && !cv.still) requestAnimationFrame(go); }; requestAnimationFrame(go); if (strip) return null;
-    const pad = el.id === 'bd' ? document.body : box, busy = e => !on || el.id === 'bd' && !el.classList.contains('open') || e.target.closest?.('button,a,dialog'), spot = e => { const r = cv.getBoundingClientRect(); return { x: (e.clientX - r.left) * W / r.width, y: (e.clientY - r.top) * H / r.height }; };
-    const down = e => { if (busy(e)) return; hand = spot(e); x0 = hand.x; }, up = () => { hand = null; }, move = e => { if (busy(e)) return; const p = spot(e); if (hand) { own.vx = (p.x - x0) * .002 * (p.y > H * .45 ? -1 : 1); x0 = p.x; } if (at) { const f = A.clamp(p.x / W, .03, .97), y = at(f)[1]; if (Math.abs(p.y - y) < 14) s.shake(f, (e.movementY || 1) * .5); } if (hand) hand = p; };
-    const ears = [['pointerdown', down], ['pointerup', up], ['pointercancel', up], ['pointermove', move]]; ears.forEach(([n, f]) => pad.addEventListener(n, f));
-    return { wake() { if (on) return; on = true; last = performance.now(); requestAnimationFrame(go); }, rest() { on = false; hand = null; }, off() { on = false; ears.forEach(([n, f]) => pad.removeEventListener(n, f)); } };
-  }, () => null);
+  return null;
 }
 // a soft voice that follows the finger up and down while a tone is traced
 function singer() {

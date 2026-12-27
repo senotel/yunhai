@@ -370,7 +370,7 @@ const kick = t => `<p class="kick">${t}</p>`;
 // The Chinese an answer rests on: the right choice, or, when the choices are in English, the Chinese the question or the reason quotes
 export const zhOf = x => { const zh = s => (String(s || '').match(/[\u4e00-\u9fff][\u4e00-\u9fff，。？！、]*/g) || []).sort((a, b) => b.length - a.length)[0]; return /[\u4e00-\u9fff]/.test(x.o[x.a]) ? x.o[x.a] : zh(x.q) || zh(x.why) || ''; };
 // Pick one, change your mind, then check. The light questions (which meaning, which word) are answered by the tap itself.
-const QUICK = new Set(['tone', 'meaning', 'listen', 'picword']);
+const QUICK = new Set(['tone', 'tones', 'meaning', 'listen', 'picword']);
 function choices(el, foot, opts, answer, cb, show = esc, cls = '') {
   const box = document.createElement('div'), quick = QUICK.has(run.q?.[run.i]?.type), go = checkBtn(foot); let at = -1; if (quick) go.style.visibility = 'hidden';
   box.className = 'opts ' + cls; box.setAttribute('role', 'radiogroup');
@@ -523,6 +523,10 @@ const STEPS = {
   listen(st, w, el, foot) {
     el.innerHTML = `${ask('Select what you hear')}<div class="stim">${ears(w.w)}</div>`;
     const box = choices(el, foot, st.opts, w.w, (ok, pick) => { const d = ok ? null : contrastWord(box, pick, w.w); judge(ok, foot, gloss(w, d?.d.fix) + full([{ s: w.s }]), { voice: w.w, mine: { lab: 'You chose', html: wordMine(pick) }, rest: others(st.opts, pick, w.w, wordMine) }); }, o => `<b lang="zh-CN">${esc(o)}</b>`, 'zhs'); voice(el, w.w);
+  },
+  tones(st, w, el, foot) {
+    el.innerHTML = `${ask('Which tones do you hear?')}<div class="stim">${ears(w.w)}</div>`; const mine = o => `<div class="gw"><span class="tpy">${esc(o)}</span></div>`;
+    choices(el, foot, st.opts, w.p, (ok, pick) => judge(ok, foot, gloss(w) + full([{ s: w.s }]), { voice: w.w, mine: { lab: 'You chose', html: mine(pick) }, rest: others(st.opts, pick, w.p, mine) }), o => `<span class="tpy">${esc(o)}</span>`, 'tps'); voice(el, w.w);
   },
   cloze(st, w, el, foot) {
     const s = st.s || w.s; w.x.forEach((x, i) => { pyOf[x] ||= w.xp[i]; });
@@ -943,14 +947,16 @@ export function finish(r) {
   // a low score is never set large: the page leads with what to do about it, and the count is small print
   const low = !medal && r.asked > 0 && score < 60, lost = (r.missed || []).filter(k => D.byKey[k]).length;
   const read = r.node.n === 'z0' && !medal ? r.u.wonders.first.i.length : 0;   // the introduction ends with what can now be read
-  const n = r.deck ? r.n ?? D.words.filter(w => w.u === r.u.id).length : 0, big = read ? `<p class="fig num"><span data-to="${read}">${read}</span></p>` : low || medal || !r.asked && !r.deck ? '' : `<p class="fig num"><span data-to="${r.deck ? n : score}">${r.deck ? n : score}</span>${r.deck ? '' : '<small>%</small>'}</p>`;
-  const stats = [r.asked && medal ? stat(score, 'Accuracy', '%') : '', taught.length ? stat(taught.length, taught.length === 1 ? 'New word' : 'New words') : '', stat(days, 'Day streak'), '<div><b class="num">+10</b><span>XP</span></div>'].filter(Boolean);
+  const n = r.deck ? r.n ?? D.words.filter(w => w.u === r.u.id).length : 0, gain = !medal && !read && !r.deck && taught.length, big = gain ? '' : read ? `<p class="fig num"><span data-to="${read}">${read}</span></p>` : low || medal || !r.asked && !r.deck ? '' : `<p class="fig num"><span data-to="${r.deck ? n : score}">${r.deck ? n : score}</span>${r.deck ? '' : '<small>%</small>'}</p>`;
+  const stats = [r.asked && medal ? stat(score, 'Accuracy', '%') : '', taught.length && !gain ? stat(taught.length, taught.length === 1 ? 'New word' : 'New words') : '', stat(days, 'Day streak'), '<div><b class="num">+10</b><span>XP</span></div>'].filter(Boolean);
   const still = r.deck || low || !r.node || !r.u ? '' : openQ(r.u.id, medal ? 'chapter' : 'stop', nx && !same ? nx.split('.')[0] : '', !!state.done[r.u.id + '.s'] || r.node.type === 'story');
   const nh = same && !low && nn.type === 'lesson' && r.unit?.open?.[+nn.n[1] - 1];
+  // a stop that taught words ends with them, large, before any number: what the learner takes home
+  const met = ks.length ? `${gain ? '' : `<h3>${taught.length ? 'Words you met' : 'Worth another look'}</h3>`}<ul class="recap card${gain ? ' gain' : ''}">${ks.map(k => D.byKey[k]).filter(Boolean).map(recapRow).join('')}</ul>` : '';
   look(false, false, true); main.innerHTML = `<div class="play end">${medal ? `<div class="won">${medalOf(r.u, 'xl')}</div>` : `<p class="kick">${esc(nodeTitle(r.u, r.node))} · ${esc(r.u.en)}</p>${big}`}
-    <h1${big || medal ? '' : ' class="solo"'}>${medal ? 'Chapter complete' : low ? lost ? `${lost} word${lost === 1 ? '' : 's'} to look at again` : 'Worth one more go' : read ? 'Words you can read' : r.deck ? `Card${n === 1 ? '' : 's'} reviewed` : score >= 90 ? 'Sharp work' : `${esc(r.node.t)} complete`}</h1>${medal ? `<p class="lead">${esc(r.u.en)}</p>` : low ? `<p class="lead lowl"><small class="num">${r.right} of ${r.asked} right first time</small></p>` : ''}
-    <div class="score">${stats.join('')}</div>${nh ? `<a class="card nexth" href="#${nx}">${photo(r.unit.pics[nh.pic[0]][nh.pic[1]].pic)}<b>${esc(nh.q)}</b></a>` : ''}${still && (medal || r.node.type === 'story') ? `<div class="hookb"><small>${medal ? 'Next chapter' : 'Still open'}</small><p>${esc(still)}</p></div>` : ''}${quicker >= 5 ? `<p class="pace num">${icon('bolt')}Second time through: ${quicker}% quicker</p>` : ''}
-    ${ks.length ? `<h3>${taught.length ? 'Words you met' : 'Worth another look'}</h3><ul class="recap card">${ks.map(k => D.byKey[k]).filter(Boolean).map(recapRow).join('')}</ul>` : ''}${again && again !== nx && !low && r.node.n !== 'z0' ? `<a class="btn soft again" href="#${again}">${icon('redo')}Another round</a>` : ''}</div>
+    <h1${big || medal ? '' : ' class="solo"'}>${medal ? 'Chapter complete' : gain ? `${gain} new word${gain === 1 ? '' : 's'}` : low ? lost ? `${lost} word${lost === 1 ? '' : 's'} to look at again` : 'Worth one more go' : read ? 'Words you can read' : r.deck ? `Card${n === 1 ? '' : 's'} reviewed` : score >= 90 ? 'Sharp work' : `${esc(r.node.t)} complete`}</h1>${medal ? `<p class="lead">${esc(r.u.en)}</p>` : gain && !low ? r.asked ? `<p class="lead lowl"><small class="num">${score}% right first time</small></p>` : '' : low ? `<p class="lead lowl"><small class="num">${gain ? lost ? `${lost} to look at again` : 'Worth one more go' : `${r.right} of ${r.asked} right first time`}</small></p>` : ''}
+    ${gain ? met : ''}<div class="score">${stats.join('')}</div>${nh ? `<a class="card nexth" href="#${nx}">${photo(r.unit.pics[nh.pic[0]][nh.pic[1]].pic)}<b>${esc(nh.q)}</b></a>` : ''}${still && (medal || r.node.type === 'story') ? `<div class="hookb"><small>${medal ? 'Next chapter' : 'Still open'}</small><p>${esc(still)}</p></div>` : ''}${quicker >= 5 ? `<p class="pace num">${icon('bolt')}Second time through: ${quicker}% quicker</p>` : ''}
+    ${gain ? '' : met}${again && again !== nx && !low && r.node.n !== 'z0' ? `<a class="btn soft again" href="#${again}">${icon('redo')}Another round</a>` : ''}</div>
     <footer class="foot endf">${nx && !low ? `<a class="btn main go" href="#${nx}" aria-label="${same ? `Next: ${esc(nn.t)}` : 'Start the next chapter'}">${nx === again ? 'Another round' : 'Next'}${icon('right')}</a><a class="btn soft" data-back href="#learn">Done</a>` : low ? `<button class="btn main re1">Go again${icon('redo')}</button><a class="btn soft go" data-back href="#learn">Done</a>` : `<a class="btn main go" data-back href="#learn">Done</a>`}${nx && !low || low ? '' : nx ? `<a class="btn soft" href="#${nx}" aria-label="${same ? `Next: ${esc(nn.t)}` : 'Start the next chapter'}">Next${icon('right')}</a>` : ''}</footer>`;
   if (!calm()) $$('[data-to]', main).forEach(el => {
     const to = +el.dataset.to, t0 = performance.now() + 380, tick = t => { const k = Math.min(1, Math.max(0, (t - t0) / 700)); el.textContent = Math.round(to * (1 - (1 - k) ** 3)); if (k < 1 && el.isConnected) requestAnimationFrame(tick); };

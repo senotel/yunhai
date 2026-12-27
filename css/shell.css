@@ -182,3 +182,4 @@
 .is-word .egl{text-align:left}
 .is-hook .step,.is-lead .step,.is-char .step{justify-content:center}.is-char .step>.ask{margin-bottom:auto}.is-char .step>:last-child{margin-bottom:auto}
 .rp,.ln{scroll-margin:72px 0 132px}
+.end .recap.gain{margin-top:22px;animation:s-lift .5s var(--ease) .12s backwards}.end .gain .wz{font-size:28px;min-width:3.5em}.end .gain li{min-height:76px}.end .gain+.score{margin-top:22px}

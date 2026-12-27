@@ -106,7 +106,7 @@ a.tohere{position:fixed;left:50%;margin-left:-120px;width:240px;bottom:calc(max(
 @media(min-width:900px){a.tohere,.learn:has(.tohere)::after{display:none}}
 
 /* today's slipping words: one line under the pills that stays while the road moves, until they are safe */
-.dayslip{background:light-dark(#fff,#2a2a2e);box-shadow:var(--sh-2),inset 0 0 0 .5px var(--line);position:sticky;top:calc(max(14px,env(safe-area-inset-top)) + 58px);z-index:7;display:flex;align-items:center;gap:8px;height:52px;margin:0 0 14px;padding:0 6px 0 18px;border-radius:26px;font-size:15px;white-space:nowrap;transition:scale var(--d-base) var(--spring-soft)}
-.dayslip.dn{scale:.975;transition-duration:var(--d-press)}.dayslip .btn{margin-left:4px}.dayslip>span{color:var(--ink2);overflow:hidden;text-overflow:ellipsis;min-width:0}.dayslip b{flex:1 0 auto;font:500 18px var(--zh)}.dayslip em{margin-left:6px;font:500 14px Geist,sans-serif;color:var(--muted)}.dayslip .btn{flex:none;font-style:normal;min-width:62px;padding:0 14px;min-height:42px}
-@media(max-width:379px){.dayslip>span{font-size:14px}.dayslip{gap:6px;padding-left:14px}}
-@media(min-width:1200px){.dayslip{display:none}}
+a.dayslip{position:fixed;z-index:7;left:50%;margin-left:-160px;width:112px;padding:0;bottom:calc(max(14px,env(safe-area-inset-bottom)) + 82px);white-space:nowrap}
+a.tohere:has(~.dayslip){margin-left:-38px;width:198px;padding:0}.tohere.off~.dayslip,.learn:has(.bub1:not(.bye)) .dayslip{opacity:0;pointer-events:none;visibility:hidden}
+@media(max-width:339px){a.dayslip{margin-left:-148px;width:104px}a.tohere:has(~.dayslip){margin-left:-34px;width:182px;font-size:16px}}
+@media(min-width:900px){a.dayslip{display:none}}
