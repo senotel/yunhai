@@ -9,7 +9,7 @@ import { $, $$, esc } from './core.js';
 import { speak } from './audio.js';
 import { sfx } from './sfx.js';
 
-const COLS = 6, FRAMES = 40, still = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
+const COLS = 6, FRAMES = 36, still = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
 const sheet = {}, load = n => sheet[n] ||= new Promise((ok, no) => { const i = new Image(); i.onload = () => (i.decode ? i.decode().catch(() => {}) : Promise.resolve()).then(() => ok(i)); i.onerror = () => { delete sheet[n]; no(); }; i.src = `art/turn/${n}.webp`; });
 // a character standing in space: the same solid as in the film where there is one, plain type elsewhere
 const SOLID = { 山: 'shan', 火: 'huo', 木: 'mu', 休: 'xiu', 林: 'lin', 森: 'sen' }, solid = (c, cls = '') => SOLID[c] ? `<b lang="zh-CN" class="wg solid ${cls}"><img src="art/turn/c-${SOLID[c]}.webp" alt="${esc(c)}" draggable="false"></b>` : glyph(c, cls);
@@ -24,8 +24,8 @@ export const wonders = k => ({
     const box = $('.wnd', el), cv = $('canvas', box), g = cv.getContext('2d'); let img = null, p = 0, to = 0, drawn = -1, raf = 0, held = null, told = false;
     const free = lead(k, foot, () => glide());
     const paint = () => {
-      const f = Math.round(p * (FRAMES - 1)); box.style.setProperty('--p', p); if (!img || f === drawn) return; drawn = f; const w = img.naturalWidth / COLS, h = img.naturalHeight / Math.ceil(FRAMES / COLS), s = Math.min(cv.width / w * 1.12, cv.height / h);   // the whole object, on the same black as the stage
-      g.imageSmoothingQuality = 'high'; g.drawImage(img, (f % COLS) * w + 1, Math.floor(f / COLS) * h + 1, w - 2, h - 2, (cv.width - w * s) / 2, (cv.height - h * s) * .36, w * s, h * s);
+      const f = Math.round(p * (FRAMES - 1)); box.style.setProperty('--p', p); if (!img || f === drawn) return; drawn = f; const w = img.naturalWidth / COLS, h = img.naturalHeight / Math.ceil(FRAMES / COLS), s = Math.max(cv.width / w, cv.height / h);   // the picture fills the stage; what is cut off is floor or air
+      g.imageSmoothingQuality = 'high'; g.drawImage(img, (f % COLS) * w + 1, Math.floor(f / COLS) * h + 1, w - 2, h - 2, (cv.width - w * s) * (st.n === 'yue' ? .9 - .4 * p : .5), (cv.height - h * s) * .2, w * s, h * s);
     };
     const step = () => { raf = 0; if (!box.isConnected) return; p += (to - p) * .28; if (Math.abs(to - p) < .002) p = to; paint(); full(p > .985); if (p !== to) raf = requestAnimationFrame(step); };
     const go = v => { to = Math.max(0, Math.min(1, v)); box.setAttribute('aria-valuenow', Math.round(to * 100)); raf ||= requestAnimationFrame(step); };

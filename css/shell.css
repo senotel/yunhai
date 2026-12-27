@@ -183,3 +183,5 @@
 .is-hook .step,.is-lead .step,.is-char .step{justify-content:center}.is-char .step>.ask{margin-bottom:auto}.is-char .step>:last-child{margin-bottom:auto}
 .rp,.ln{scroll-margin:72px 0 132px}
 .end .recap.gain{margin-top:22px;animation:s-lift .5s var(--ease) .12s backwards}.end .gain .wz{font-size:28px;min-width:3.5em}.end .gain li{min-height:76px}.end .gain+.score{margin-top:22px}
+.rdnow>svg{transition:rotate var(--d-base) var(--spring-soft)}.rdnow[aria-expanded=true]>svg{rotate:180deg}
+.rdall{display:grid;grid-template-rows:0fr;transition:grid-template-rows var(--d-base) cubic-bezier(.22,1,.36,1)}.rdall>div{overflow:hidden;min-height:0;margin:0 -8px;padding:0 8px}.rdnow[aria-expanded=true]{margin-bottom:0}.panel:has(.rdnow[aria-expanded=true]) .rdall{grid-template-rows:1fr}.rdall .pick{padding:10px 0 6px}
