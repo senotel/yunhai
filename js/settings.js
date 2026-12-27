@@ -66,7 +66,7 @@ export function settings(sub) {
       <li><button class="smode"><span><b>Card mode</b></span><em class="n">${modeName()}</em>${icon('right')}</button></li>
       ${sw('quiet', o.quiet !== true, 'Say each card aloud', '')}
       ${sw('fade', o.fade !== 'off', 'Hide pinyin on words you know', '')}</ul>
-    <h3 class="grp">Display and sound</h3>${displayPanel()}
+    ${displayPanel()}
     </div><div class="col"><h3>Appearance</h3>${seg('Appearance', 'theme', [['auto', 'Automatic'], ['light', 'Light'], ['dark', 'Dark']], o.theme || 'auto')}
     <ul class="nodes below">${sw('calm', !!o.calm, 'Reduce motion', '')}${sw('fest', o.fest !== false, 'Seasonal look', self.Yunhai?.name() || '')}</ul>
     <ul class="nodes inst"${offer ? '' : ' hidden'}><li><button class="doinst"><i class="ymk"></i><span><b>Install Yunhai</b></span></button></li></ul>

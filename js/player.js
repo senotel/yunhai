@@ -196,11 +196,11 @@ function fitStep(pane, type) {
   const step = $('.step', pane), foot = $('.foot', pane); if (LONG.has(type) || !foot || foot.classList.contains('result')) return;
   const head = $('.stage').getBoundingClientRect().top + scrollY, over = () => Math.max(0, ...[...step.children].map(e => getComputedStyle(e).position === 'absolute' ? 0 : e.getBoundingClientRect().bottom)) - step.getBoundingClientRect().top + head + 8 - (innerHeight - foot.offsetHeight);
   // the picture gives way first, then the gaps and sizes, and it always keeps all the room that is left
-  const pic = $('.hero-pic .photo,.bleed', step), LOW = [.8, 130, 110, 90, 64]; step.classList.remove('t1', 't2', 't3', 't4');
-  for (let n = 0; n < 5; n++) {
+  const pic = $('.hero-pic .photo,.bleed', step), LOW = [.8, 130, 110, 90, 64, 0]; step.classList.remove('t1', 't2', 't3', 't4', 't5');
+  for (let n = 0; n < 6; n++) {
     if (n) step.classList.add('t' + n); if (pic) pic.style.height = '';
     const o = over(), h = pic?.offsetHeight; if (o <= 0) return;
-    if (pic) { const to = Math.max(n ? LOW[n] : h * LOW[0], h - o); pic.style.height = to + 'px'; pic.style.aspectRatio = 'auto'; if (over() <= 0) return; if (n < 4) pic.style.aspectRatio = ''; }
+    if (pic) { const to = Math.max(n ? LOW[n] : h * LOW[0], h - o); pic.style.height = to + 'px'; pic.style.aspectRatio = 'auto'; if (over() <= 0) return; if (n < 5) pic.style.aspectRatio = ''; }
   }
 }
 let fitW = innerWidth; addEventListener('resize', () => { const p = $('.play .pane:not(.out)'); if (p && innerWidth !== fitW) fitStep(p, (p.className.match(/is-(\w+)/) || [])[1]); fitW = innerWidth; });
