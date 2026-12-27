@@ -749,7 +749,7 @@ const STEPS = {
   gq(st, _, el, foot) {
     const s = st.s, p = G.by[st.gid], heard = `<div class="stim"><div class="qline">${say(plain(s), 'Play the sentence')}<p class="zhq">${line(s, { mark: -1 })}</p></div></div>`, done = (ok, mine, rest, lead = '') => judge(ok, foot, lead ? lead + full([{ s }]) : [{ s }], { voice: plain(s), mine: { lab: 'You chose', html: mine }, why: st.why, rest });
     if (st.q === 'fill') {
-      st.o.forEach((o, i) => { pyOf[o] ||= st.op[i]; }); const face = i => `<div class="gw"><span class="zh" lang="zh-CN">${token(st.o[i], st.op[i])}</span><p>${esc(st.oe[i])}</p></div>`;
+      st.o.forEach((o, i) => { pyOf[o] = st.op[i]; }); const face = i => `<div class="gw"><span class="zh" lang="zh-CN">${token(st.o[i], st.op[i])}</span><p>${esc(st.oe[i])}</p></div>`;
       el.innerHTML = `${ask('Complete the sentence')}<div class="stim"><div class="passage" id="cl">${line(s, { hide: s.i })}<p class="en">${esc(s.e)}</p></div></div>`;
       const gap = $('.gap', el), box = choices(el, foot, st.opts, st.a, (ok, i) => { if (ok) $('#cl', el).innerHTML = `${line(s)}<p class="en">${esc(s.e)}</p>`; else gap.classList.add('bad'); done(ok, face(i), others(st.opts, i, st.a, face)); }, i => wordFace(st.o[i]), 'zhs');
       $$('[data-i]', box).forEach((b, i) => { b.dataset.voice = st.o[st.opts[i]]; });

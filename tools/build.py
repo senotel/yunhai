@@ -229,7 +229,7 @@ for w in dict.fromkeys(byk.values()):
 POINTS = json.load(open('content/grammar.json', encoding='utf-8'))['points']
 gramin = lambda uid: [p for p in POINTS if p['u'] == uid]
 def gq(x):
-    s = seg(x); return {**{k: v for k, v in x.items() if k not in ('s', 'e', 'i', 'bad')}, 's': {**s, 'i': s['t'].index(x['i'])} if x.get('i') else s, **({'op': [sentence(o, '', lone=True)['p'][0] for o in x['o']]} if x['q'] == 'fill' else {}), **({'bad': sentence(x['bad'], '')} if x.get('bad') else {})}
+    s = seg(x); return {**{k: v for k, v in x.items() if k not in ('s', 'e', 'i', 'bad')}, 's': {**s, 'i': s['t'].index(x['i'])} if x.get('i') else s, **({'op': ['de' if set(x['o']) == set('的得地') else sentence(o, '', lone=True)['p'][0] for o in x['o']]} if x['q'] == 'fill' else {}), **({'bad': sentence(x['bad'], '')} if x.get('bad') else {})}
 def gpoint(p):
     exs = lambda l: [{**seg(x), **({'ok': x['ok']} if 'ok' in x else {})} for x in l]
     d = p.get('d'); side = lambda o: {**{k: v for k, v in o.items() if k not in ('s', 'e')}, 's': seg(o)}

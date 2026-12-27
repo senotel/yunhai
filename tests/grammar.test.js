@@ -28,7 +28,7 @@ test('every question has one right answer, a reason and its translations', () =>
       const w = `${p.id}: ${text(x.s)}`; assert.ok(x.s.e, w); assert.ok(!/[\u4e00-\u9fff]/.test(x.s.e), w); assert.ok(x.s.p.every((y, i) => y || isPunct(x.s.t[i])), w);
       if (x.q === 'build') { assert.ok(x.s.t.filter(t => !isPunct(t)).length >= 4, w); continue; }
       assert.ok(x.why?.length > 15, w);
-      if (x.q === 'fill') { assert.equal(x.o.filter(o => o === x.s.t[x.s.i]).length, 1, w); assert.equal(new Set(x.o).size, 3, w); assert.equal(x.oe.length, 3, w); assert.ok(x.op.every(Boolean), w); }
+      if (x.q === 'fill') { assert.equal(x.o.filter(o => o === x.s.t[x.s.i]).length, 1, w); assert.equal(new Set(x.o).size, 3, w); assert.equal(x.oe.length, 3, w); assert.ok(x.op.every(Boolean), w); assert.equal(x.op[x.o.indexOf(x.s.t[x.s.i])], x.s.p[x.s.i], w + ': the right word is read as in its sentence'); }
       if (x.q === 'mean') { assert.ok(x.ask && x.o[x.a] && new Set(x.o).size === 3, w); }
       if (x.q === 'job') assert.ok(p.d && [0, 1].includes(x.a), w);
       if (x.q === 'fix') { assert.notEqual(text(x.bad), text(x.s), w); }
