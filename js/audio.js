@@ -1,10 +1,11 @@
 // Every line has a recorded voice: MP3 clips packed one file per chapter (normal speed first, then spoken slowly as '~' + text), found through a small index.
 // A row marked 1 is a word read by a person: Slow plays its gently slowed copy ('~' + text) or, without one, the same clip again.
+// A row marked -1 is a voice the owner has turned down: it is never played.
 // Anything without a clip falls back to the device's own Mandarin voice, then to the page's voice service.
 import { state } from './store.js';
 const clips = {}, indexes = {}, packs = new Map(), urls = new Map(), normal = {};
 const json = u => indexes[u] ||= fetch(u).then(r => { if (!r.ok) throw 0; return r.json(); }).catch(() => { delete indexes[u]; return {}; }).then(ix => {
-  for (const [pack, rows] of Object.entries(ix)) { let at = 0; for (const [text, len, person] of rows) { if (len && (!clips[text] || pack === 'camp')) clips[text] = [pack, at, len, person]; at += len; if (text[0] !== '~') normal[pack] = at; } }
+  for (const [pack, rows] of Object.entries(ix)) { let at = 0; for (const [text, len, person] of rows) { if (len && person !== -1 && (!clips[text] || pack === 'camp')) clips[text] = [pack, at, len, person]; at += len; if (text[0] !== '~') normal[pack] = at; } }
 });
 export const loadVoice = n => json(`data/voice${n}.json`);
 // where every recording of the course is: small, brought over once the app is open, so that a word of any chapter can be said on any page

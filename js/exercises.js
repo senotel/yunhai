@@ -74,7 +74,10 @@ export function asks(s, unit, byKey) {
 }
 
 // The picture a word is met with: the chapter photograph whose caption has the word in it
-export const picOf = (unit, w) => { for (let a = 0; a < unit.pics.length; a++) { const i = unit.pics[a].findIndex(x => x.s.t.includes(w.w)); if (i >= 0) return [a, i]; } return null; };
+// One photograph stands for one word, never two: each names its word (w, set in content/photos), whatever else its sentence says
+export const picOf = (unit, w) => { for (let a = 0; a < unit.pics.length; a++) { const i = unit.pics[a].findIndex(x => x.w === w.w); if (i >= 0) return [a, i]; } return null; };
+// the photograph a New words stop opens with: a picture sentence's, or a word's own
+export const openPic = (unit, o) => o && (typeof o.pic === 'string' ? unit.words?.[o.pic] : unit.pics[o.pic[0]]?.[o.pic[1]])?.pic;
 // The whole sentences a step puts in front of the learner, to read or to hear, by the time it is answered.
 // A sentence is only asked for as a build once it has been in one of these (tests/_content.js).
 export const reads = (s, unit, byKey) => sents(s, unit, byKey, true).map(text);

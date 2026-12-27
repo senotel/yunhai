@@ -202,7 +202,7 @@ nav#tabs .ic{width:24px;height:24px;transition:transform var(--d-slow) var(--spr
 .seg button{color:var(--ink2)}
 /* reading: pinyin only where a word is new; a tap shows a word's pinyin when only characters are on */
 /* a hidden reading takes no width, so words stand evenly; a line or tile with none showing keeps no room above it either */
-.show-new .tok:not(.nw,.unk)>small{visibility:hidden;width:0}.show-new .zh:not(:has(.nw,.unk)) .tok>small,.show-new .tile:not(.nw,.unk) .face small{display:none}.show-new .full .tok small,.show-new .recap .tok small,.show-new .joined .tok small{visibility:visible!important;width:auto}
+.show-new .tok:not(.nw)>small{visibility:hidden;width:0}.show-new .zh:not(:has(.nw)) .tok>small,.show-new .pane:not(.is-word,.is-show,.is-char) .step :is(.face,.tile .face) small{display:none}.show-new .full:not(.foot .full) .tok small,.show-new .foot .gw .tok small,.show-new .recap .tok small,.show-new .joined .tok small{visibility:visible!important;width:auto}
 .show-zh .meet [data-peek]:not(.on){color:#0000;background:var(--fill2);border-radius:var(--r-full);padding:0 10px;cursor:pointer}
 /* the microphone is the one thing to press on its page; pinyin only: the sound leads, the character is small beside it */
 .orbplay.mic{background:linear-gradient(light-dark(#2e2e31,#fff),light-dark(#101011,#e2e2e5));color:light-dark(#fff,#111112);box-shadow:inset 0 1px 0 #ffffff3d,0 4px 0 light-dark(#77777c,#8b8b90),0 12px 20px -10px var(--shade)}.orbplay.mic::after{content:none}

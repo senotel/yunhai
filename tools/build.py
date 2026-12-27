@@ -274,7 +274,7 @@ for n in range(1, 17):
         chars = chosen([{**c, 'kin': [], **u.get('chars', {}).get(c['c'], {})} for c in plan[uid]['characters']], ink) if uid in plan else characters([k for h in halves for k in h], ink) if n > 1 or i > 1 else []
         ph = shots[uid]; cover = ph.get('cover', ph['lead']); shot(cover); leads.append(cover)   # the cover on Learn matches the chapter's title, the lead its opening line
         units.append({'id': uid, **({'moved': moved[uid]} if uid in plan else {}), 'lead': {'en': u['lead']['en'], **({'last': u['lead']['last']} if u['lead'].get('last') else {}), 'pic': shot(ph['lead'])}, 'lessons': ls,
-                      'pics': [[{'pic': shot(p), 's': seg(p), 'hint': p['hint'], **({'no': p['no']} if p.get('no') else {})} for p in row] for row in ph['pics']],
+                      'pics': [[{'pic': shot(p), 's': seg(p), 'hint': p['hint'], 'w': p['w'], **({'no': p['no']} if p.get('no') else {})} for p in row] for row in ph['pics']],
                       **({'words': {k: {'pic': shot(p), 'hint': p['hint']} for k, p in ph['words'].items()}} if ph.get('words') else {}),   # a photograph for a word that no picture sentence holds
                       'talks': [{'t': t['t'], 'b': t['b'], 'ex': [{'s': seg(x), 'ok': x['ok']} for x in t['ex']], 'q': asked(uid, [t['q']], 't')[0]} for t in u['talks']],
                       'dialogues': dl, **pr, 'chars': chars, 'story': {'en': st['en'], 'zh': st['zh'], 'pic': shot(ph['story']), 'p': [seg(x) for x in st['p']], 'qs': asked(uid, st['qs'])}})

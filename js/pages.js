@@ -141,7 +141,7 @@ export function openWord(k, dir = '', list, pick) {
     const cs = [...new Set(w.w)].map(ch => tree(ch, m.c[k + ch] || m.c[ch])).join(''); late('.wchars', cs ? `<div class="late"><h3>Characters</h3>${cs}</div>` : '');
   }).catch(() => {});
   loadTheme(w.th).then(t => {
-    const u = t.units.find(x => x.id === w.u), p = u && (u.pics.flat().find(p => p.s.t.includes(w.w)) || u.words?.[w.k]);
+    const u = t.units.find(x => x.id === w.u), p = u && (u.pics.flat().find(p => p.w === w.w) || u.words?.[w.k]);
     late('.wsents', p ? `<figure class="wpic late">${photo(p.pic, p.hint)}${p.s ? `<figcaption>${sentence({ ...p.s, i: p.s.t.indexOf(w.w) }, { slow: true })}</figcaption>` : ''}</figure>` : '');
   }).catch(() => {});
 }

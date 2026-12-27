@@ -1,7 +1,7 @@
 // Words that may be slipping, every day (#week), and the course that comes with the Replay (#month). The choice of words is made in
 // js/forget.js. A day's list is fixed when it is first looked at, so finishing it means something; tomorrow there is another.
 import { state, today } from './store.js';
-import { $, D, main, esc, say, token, thumb } from './core.js';
+import { $, D, main, esc, say, token, thumb, dueCards, openSheet, closeSheet } from './core.js';
 import { read1 } from './audio.js';
 import { icon } from './icons.js';
 import { top } from './ui.js';
@@ -32,10 +32,20 @@ export function weekCard(main1 = '') {
   const d = D.words.length ? slips() : null; if (!d) return ''; const ok = safe(d), ws = zh(d);
   return `<a class="card planc slipc${ok ? ' ok' : ''}" href="#week"><span class="pc"><small>${ok ? 'Safe for today' : 'You may be forgetting'}</small><b lang="zh-CN">${ws.slice(0, 3).map(esc).join('<i></i>')}${ws.length > 3 ? `<em class="num">+${ws.length - 3}</em>` : ''}</b></span>${ok ? `<i class="sq">${icon('check')}</i>` : `<span class="btn small${main1}">Review</span>`}</a>`;
 }
-// the same thing as a button beside the lesson button on Learn, there until the day's words are safe
-export function daySlip() {
-  const d = D.words.length ? slips() : null; if (!d || safe(d)) return ''; const n = zh(d).length;
-  return `<a class="btn dayslip" href="#week" aria-label="Review ${plural(n, 'word')} you may be forgetting">Review <span class="num">${n}</span></a>`;
+// Beside the lesson button on Learn: the words due now, the very number on the Cloud tab. Reviewed words are gone from it at once,
+// and with none left the button is gone too. How to review them is the learner's choice.
+const owed = () => dueCards().filter(has), MOST = 10;
+export function dueBtn() { const n = D.words.length ? owed().length : 0; return n ? `<button class="btn dayslip" aria-label="Review ${plural(n, 'word')}">Review <span class="num">${n}</span></button>` : ''; }
+export function reviewWays() {
+  const ks = owed(), few = ks.slice(0, MOST); if (!ks.length) return;
+  const s = openSheet(`<h1 class="mid">Review</h1><ul class="nodes rways"><li><button data-w="cards"><i class="sq">${icon('cards')}</i><span><b>Flashcards</b><small class="num">${plural(ks.length, 'word')}</small></span>${icon('right')}</button></li>
+    <li><button data-w="lesson"><i class="sq">${icon('learn')}</i><span><b>Memory lesson</b><small class="num">${plural(few.length, 'word')}</small></span>${icon('right')}</button></li></ul>`);
+  $('.rways', s).onclick = e => {
+    const w = e.target.closest('[data-w]')?.dataset.w; if (!w) return; closeSheet();
+    if (w === 'cards') return startDeck(ks);
+    const id = 'due' + [...few.join() + today()].reduce((h, c) => (h * 31 + c.codePointAt(0)) >>> 0, 7).toString(36);   // the same words on the same day are the same lesson, so one left half way goes on
+    store({ id, auto: 'learn', kind: 'lesson', name: 'Memory lesson', flow: ['again'], lessons: [{ words: few }] }); location.hash = `play.${id}.0`;
+  };
 }
 const row = w => `<li><span class="wz">${token(w.w, w.p)}</span><span>${esc(w.g.replace(/\s*\([^)]*\)/g, '') || w.g)}</span>${say(read1(w.w, w.p))}</li>`;
 export function weekPage() {

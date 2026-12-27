@@ -106,7 +106,7 @@ a.tohere{position:fixed;left:50%;margin-left:-120px;width:240px;bottom:calc(max(
 @media(min-width:900px){a.tohere,.learn:has(.tohere)::after{display:none}}
 
 /* today's slipping words: one line under the pills that stays while the road moves, until they are safe */
-a.dayslip{position:fixed;z-index:7;left:50%;margin-left:-160px;width:112px;padding:0;bottom:calc(max(14px,env(safe-area-inset-bottom)) + 82px);white-space:nowrap}
+.btn.dayslip{position:fixed;z-index:7;left:50%;margin-left:-160px;width:112px;padding:0;bottom:calc(max(14px,env(safe-area-inset-bottom)) + 82px);white-space:nowrap}
 a.tohere:has(~.dayslip){margin-left:-38px;width:198px;padding:0}.tohere.off~.dayslip,.learn:has(.bub1:not(.bye)) .dayslip{opacity:0;pointer-events:none;visibility:hidden}
-@media(max-width:339px){a.dayslip{margin-left:-148px;width:104px}a.tohere:has(~.dayslip){margin-left:-34px;width:182px;font-size:16px}}
-@media(min-width:900px){a.dayslip{display:none}}
+@media(max-width:339px){.btn.dayslip{margin-left:-148px;width:104px}a.tohere:has(~.dayslip){margin-left:-34px;width:182px;font-size:16px}}
+@media(min-width:900px){.btn.dayslip{display:none}}

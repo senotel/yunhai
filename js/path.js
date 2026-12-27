@@ -7,7 +7,7 @@ import { hasPlace } from './player.js';
 import { stashed } from './learn-memory.js';
 import { sfx } from './sfx.js';
 import { planCard } from './plan-page.js';
-import { daySlip } from './week.js';
+import { dueBtn, reviewWays } from './week.js';
 import { $, $$, D, main, esc, photo, medal, loadTheme, nodeOf, nodeIds, nodeTitle, done, nextOn, xp, streak } from './core.js';
 import { inCamp, ledge, placeAt, drawRoad } from './camp.js';
 import { FACE } from './depth.js';
@@ -95,7 +95,7 @@ export function learn() {
   main.innerHTML = `<div class="learn"><div class="yh" aria-hidden="true"><i class="ymk"></i><b>Yunhai</b></div><header class="hud"><button class="hm" tabindex="-1" aria-label="Yunhai. Back to the top"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="5.75" stroke-linecap="round" stroke-linejoin="round" d="M22.5 12H41.5M6 26H58M31 26L16.9 46.9Q13.5 52 18.5 52H47.3A8.2 8.2 0 1 0 43.77 36.4A12.5 12.5 0 0 0 41.1 26"/></svg></button><button class="badge glass" aria-label="Unit ${t.n}, ${esc(t.en)}. Open the course"><span class="num"><i>${esc(t.en)}</i><b>Unit ${t.n}</b></span>${icon('right')}</button><span class="sp"></span>
     <a href="#streak" class="chip glass c-fl${st ? '' : ' cold'}" aria-label="Streak: ${st} day${st === 1 ? '' : 's'} in a row">${icon('flame')}${st}</a><a href="#xp" class="chip glass c-xp${up ? ' up' : ''}" aria-label="${pts} experience points">${icon('bolt')}${pts.toLocaleString()}</a></header>
     <div class="roads">${R.outline.map((o, i) => `<section class="usec" data-n="${o.n}"><div class="utitle"><small class="num">${camp ? 'Base Camp · ' : ''}Unit ${o.n} of ${o.of || R.outline.length}</small><h1>${esc(o.en)}</h1><p lang="zh-CN">${esc(o.zh)}</p></div>${o === mine ? `<div class="planp">${planCard(false)}</div>` : ''}<div class="path" style="width:${G.W}px;height:${tall(o)}px${fx && (o === t || o === mine) ? ';--rdd:1.5s' : ''}">${o === t || o === mine ? road(o, now, from, fx) : ''}</div>${finish(o, R.outline[i + 1])}</section>`).join('')}${camp ? ledge() : ''}</div>${aside(t, now, u)}
-    ${u ? `<a class="btn main tohere" href="#${now}">${hasPlace(now) || nodeIds(u).some(done) ? 'Continue lesson' : 'Start lesson'}</a>${daySlip()}` : ''}</div>`;
+    ${u ? `<a class="btn main tohere" href="#${now}">${hasPlace(now) || nodeIds(u).some(done) ? 'Continue lesson' : 'Start lesson'}</a>${dueBtn()}` : ''}</div>`;
   const roads = $('.roads'), sec = n => $(`.usec[data-n="${n}"]`, roads), topOf = el => el.getBoundingClientRect().top + scrollY;
   // a unit's chapters are drawn when it comes near and put away when it is far; the unit you are in always stays
   if (camp) drawRoad($('.roads'));
@@ -107,7 +107,7 @@ export function learn() {
   function nowIn(n) { if (n === section) return; section = n; const o = R.outline.find(x => x.n === n); NAME(o); $('.uside').innerHTML = units(o, u); }
   // go to a unit, or to one of its chapters: a long way is cut short, then the page glides in, so the direction is always felt
   const glideTo = (n, el) => { fill(n); const y = Math.max(0, topOf(el()) - 92), d = y - scrollY, far = innerHeight * 1.5; if (reduce()) return scrollTo(0, y); if (Math.abs(d) > far) scrollTo(0, y - Math.sign(d) * far); requestAnimationFrame(() => scrollTo({ top: Math.max(0, topOf(el()) - 92), behavior: 'smooth' })); };
-  $('.badge').onclick = () => { location.hash = 'courses.summit'; };
+  $('.badge').onclick = () => { location.hash = 'courses.summit'; }; if ($('.dayslip')) $('.dayslip').onclick = reviewWays;
   const NAME = o => { const b = $('.badge'); $('i', b).textContent = o.en; $('b', b).textContent = 'Unit ' + o.n; b.setAttribute('aria-label', `Unit ${o.n}, ${o.en}. Open the course`); fit(); };
   // the pill never cuts a name short: it carries the unit's name where the whole name fits beside the mark, and "Unit N" where it does
   // not. The place of the mark is always kept free, so the answer is the same at the top of the page and further down.

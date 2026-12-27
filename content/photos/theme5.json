@@ -16,21 +16,24 @@
      "f": "50 25",
      "s": "她 走 在 路 上 ， 一直 低头 看 手机 。",
      "e": "She walks along with her head down, looking at her phone.",
-     "hint": "Head down over her phone outdoors"
+     "hint": "Head down over her phone outdoors",
+     "w": "低头"
     },
     {
      "p": 8638040,
      "f": "50 30",
      "s": "她 把 手 放 在 腰 上 ， 好像 很 疼 。",
      "e": "She puts her hand on her lower back; it seems to hurt.",
-     "hint": "Hand on her aching lower back"
+     "hint": "Hand on her aching lower back",
+     "w": "腰"
     },
     {
      "p": 6551056,
      "f": "35 45",
      "s": "他 胳膊 上 的 肌肉 又 大 又 硬 。",
      "e": "The muscles in his arm are big and hard.",
-     "hint": "His arm muscles are big and hard"
+     "hint": "His arm muscles are big and hard",
+     "w": "肌肉"
     }
    ],
    [
@@ -39,21 +42,24 @@
      "f": "40 50",
      "s": "她 的 手指 放 在 钢琴 上 。",
      "e": "Her fingers rest lightly on the piano.",
-     "hint": "Fingers resting lightly on piano keys"
+     "hint": "Fingers resting lightly on piano keys",
+     "w": "手指"
     },
     {
      "p": 16385312,
      "f": "50 50",
      "s": "小 猫 在 又 软 又 暖和 的 被子 上 睡觉 。",
      "e": "The kitten is sleeping on a soft, warm quilt.",
-     "hint": "Kitten asleep on something soft and warm"
+     "hint": "Kitten asleep on something soft and warm",
+     "w": "软"
     },
     {
      "p": 8279231,
      "f": "50 50",
      "s": "他 穿 着 运动鞋 上 台阶 ， 脚步 很 轻 。",
      "e": "He goes up the steps in trainers, light on his feet.",
-     "hint": "Light footsteps in trainers going up steps"
+     "hint": "Light footsteps in trainers going up steps",
+     "w": "脚步"
     }
    ]
   ],
@@ -78,21 +84,24 @@
      "f": "65 55",
      "s": "她 戴 着 厚 厚 的 手套 ， 手 里 有 一 个 雪球 。",
      "e": "She is wearing thick gloves and holding a snowball.",
-     "hint": "Thick gloves and a snowball"
+     "hint": "Thick gloves and a snowball",
+     "w": "手套"
     },
     {
      "p": 6382998,
      "f": "35 40",
      "s": "天 太 冷 了 ， 呼吸 都 变成 了 白 气 。",
      "e": "It's so cold that breath turns into white mist.",
-     "hint": "So cold you can see breath"
+     "hint": "So cold you can see breath",
+     "w": "呼吸"
     },
     {
      "p": 4160395,
      "f": "55 60",
      "s": "雨 持续 下 着 ， 街 上 的 人 打 着 伞 。",
      "e": "The rain keeps falling, and people in the street have their umbrellas up.",
-     "hint": "Rain keeps falling on umbrellas"
+     "hint": "Rain keeps falling on umbrellas",
+     "w": "持续"
     }
    ],
    [
@@ -101,21 +110,24 @@
      "f": "55 50",
      "s": "她 可能 着凉 了 ， 正在 量 体温 。",
      "e": "She may have caught a chill and is taking her temperature.",
-     "hint": "Maybe a chill: checking her temperature"
+     "hint": "Maybe a chill: checking her temperature",
+     "w": "着凉"
     },
     {
      "p": 5965786,
      "f": "40 40",
      "s": "她 戴 着 口罩 防 流感 ， 低 着 头 看 手机 。",
      "e": "She wears a mask against the flu and looks down at her phone.",
-     "hint": "Masked against flu, looking at her phone"
+     "hint": "Masked against flu, looking at her phone",
+     "w": "流感"
     },
     {
      "p": 7479869,
      "f": "50 45",
      "s": "她们 抱 得 很 紧 ， 什么 也 没 说 。",
      "e": "They hug each other tight and say nothing.",
-     "hint": "A tight hug without a word"
+     "hint": "A tight hug without a word",
+     "w": "紧"
     }
    ]
   ],
@@ -140,21 +152,24 @@
      "f": "45 45",
      "s": "医生 拿 着 手 的 片子 ， 正在 做 诊断 。",
      "e": "The doctor is holding an X-ray of a hand and making a diagnosis.",
-     "hint": "Doctor diagnosing from a hand X-ray"
+     "hint": "Doctor diagnosing from a hand X-ray",
+     "w": "诊断"
     },
     {
      "p": 5206953,
      "f": "60 45",
      "s": "护士 刚 抽 完 血 ， 要 去 检查 。",
      "e": "The nurse has just drawn some blood and is off to test it.",
-     "hint": "Nurse holding a syringe of blood"
+     "hint": "Nurse holding a syringe of blood",
+     "w": "抽"
     },
     {
      "p": 18623554,
      "f": "50 60",
      "s": "门诊 还 没 开门 ， 一 排 椅子 都 空 着 。",
      "e": "The outpatient clinic isn't open yet; the whole row of chairs is empty.",
-     "hint": "Clinic not open, chairs all empty"
+     "hint": "Clinic not open, chairs all empty",
+     "w": "门诊"
     }
    ],
    [
@@ -163,21 +178,24 @@
      "f": "45 50",
      "s": "他 拿 着 笔 写 名字 ， 正在 办 手续 。",
      "e": "Pen in hand, he is signing to complete the formalities.",
-     "hint": "Signing papers to finish the formalities"
+     "hint": "Signing papers to finish the formalities",
+     "w": "手续"
     },
     {
      "p": 6129238,
      "f": "55 50",
      "s": "她 躺 在 病房 的 床 上 ， 想 叫 护士 。",
      "e": "Lying in bed on the ward, she wants to call the nurse.",
-     "hint": "In a ward bed, calling the nurse"
+     "hint": "In a ward bed, calling the nurse",
+     "w": "病房"
     },
     {
      "p": 8471784,
      "f": "50 45",
      "s": "医学 课 上 用 的 假 人 ， 肚子 是 打开 的 。",
      "e": "A dummy used in medical classes, with its belly open.",
-     "hint": "Medical teaching dummy with open belly"
+     "hint": "Medical teaching dummy with open belly",
+     "w": "医学"
     }
    ]
   ],
@@ -202,21 +220,24 @@
      "f": "50 45",
      "s": "两 位 医生 站 在 灯 下 做 手术 。",
      "e": "Two doctors stand under the lamp, operating.",
-     "hint": "Two doctors operating under the lamp"
+     "hint": "Two doctors operating under the lamp",
+     "w": "手术"
     },
     {
      "p": 16770914,
      "f": "50 50",
      "s": "一 只 手 拿 着 安全带 ， 还 没 系 上 。",
      "e": "A hand is holding the seat belt, not yet fastened.",
-     "hint": "Seat belt in hand, not fastened"
+     "hint": "Seat belt in hand, not fastened",
+     "w": "安全带"
     },
     {
      "p": 12193103,
      "f": "55 50",
      "s": "医院 急需 血 ， 他 来 帮忙 了 。",
      "e": "The hospital urgently needs blood, so he holds out his arm to help.",
-     "hint": "Giving blood because the hospital needs it"
+     "hint": "Giving blood because the hospital needs it",
+     "w": "急需"
     }
    ],
    [
@@ -225,21 +246,24 @@
      "f": "50 50",
      "s": "漂亮 的 盘子 被 打破 了 ， 变成 好 几 块 。",
      "e": "The pretty plate has been broken into several pieces.",
-     "hint": "A pretty plate broken in pieces"
+     "hint": "A pretty plate broken in pieces",
+     "w": "打破"
     },
     {
      "p": 7322488,
      "f": "50 50",
      "s": "两 个 人 比 力气 ， 胳膊 都 很 有力 。",
      "e": "Two men test their strength; both have powerful arms.",
-     "hint": "Arm wrestling with two strong arms"
+     "hint": "Arm wrestling with two strong arms",
+     "w": "有力"
     },
     {
      "p": 9486084,
      "f": "50 50",
      "s": "他 的 手指 受 了 伤 ， 手 里 还 拿 着 药 。",
      "e": "His fingers are injured, and he is holding a pill too.",
-     "hint": "Hurt fingers and a pill in hand"
+     "hint": "Hurt fingers and a pill in hand",
+     "w": "伤"
     }
    ]
   ],
@@ -264,21 +288,24 @@
      "f": "50 55",
      "s": "中医 正在 治疗 她 的 手 。",
      "e": "A doctor of Chinese medicine is treating her hand.",
-     "hint": "Treating a hand with needles"
+     "hint": "Treating a hand with needles",
+     "w": "治疗"
     },
     {
      "p": 14481413,
      "f": "50 50",
      "s": "他 手 里 放 着 各种 颜色 的 药物 。",
      "e": "He has medication of every colour in his palm.",
-     "hint": "A palm full of colourful medication"
+     "hint": "A palm full of colourful medication",
+     "w": "药物"
     },
     {
      "p": 7593062,
      "f": "55 45",
      "s": "她 抬 起 一 条 腿 ， 努力 保持 这个 动作 。",
      "e": "She lifts one leg and tries hard to hold the pose.",
-     "hint": "Leg raised, holding the pose"
+     "hint": "Leg raised, holding the pose",
+     "w": "保持"
     }
    ],
    [
@@ -287,21 +314,24 @@
      "f": "50 50",
      "s": "用 木头 工具 按 一 按 ， 可以 缓解 背 疼 。",
      "e": "Pressing with a wooden tool can ease back pain.",
-     "hint": "A wooden tool to ease back pain"
+     "hint": "A wooden tool to ease back pain",
+     "w": "缓解"
     },
     {
      "p": 17103669,
      "f": "55 50",
      "s": "这里 放 满 了 一 瓶 一 瓶 的 药品 。",
      "e": "This place is full of bottles of medicine.",
-     "hint": "Shelves full of medicine bottles"
+     "hint": "Shelves full of medicine bottles",
+     "w": "药品"
     },
     {
      "p": 8329292,
      "f": "50 50",
      "s": "喝 一 点 热 茶 有助于 休息 。",
      "e": "A little hot tea helps you rest.",
-     "hint": "Hot tea is good for resting"
+     "hint": "Hot tea is good for resting",
+     "w": "有助于"
     }
    ]
   ],
@@ -330,21 +360,24 @@
      "f": "55 55",
      "s": "一起 玩儿 加深 了 几 位 老人 的 友谊 。",
      "e": "Playing together has deepened the old men's friendship.",
-     "hint": "Chess deepens the old men's friendship"
+     "hint": "Chess deepens the old men's friendship",
+     "w": "加深"
     },
     {
      "p": 8776834,
      "f": "50 50",
      "s": "村子 周围 都 是 山 ， 能 用 的 土地 很 有限 。",
      "e": "The village is ringed by mountains, so usable land is limited.",
-     "hint": "Village among mountains with little land"
+     "hint": "Village among mountains with little land",
+     "w": "有限"
     },
     {
      "p": 8576304,
      "f": "50 45",
      "s": "爸爸 带 女儿 在 海边 玩 ， 增进 了 感情 。",
      "e": "Dad plays with his daughter by the sea, bringing them closer.",
-     "hint": "Dad and daughter bonding by the sea"
+     "hint": "Dad and daughter bonding by the sea",
+     "w": "增进"
     }
    ],
    [
@@ -353,21 +386,24 @@
      "f": "60 55",
      "s": "她 在 体验 往 红 灯笼 上 写 字 。",
      "e": "She is trying her hand at writing on a red lantern.",
-     "hint": "Trying out writing on a red lantern"
+     "hint": "Trying out writing on a red lantern",
+     "w": "体验"
     },
     {
      "p": 8942080,
      "f": "50 60",
      "s": "他 打开 医疗 包 ， 准备 工作 。",
      "e": "He opens the medical bag and gets ready to work.",
-     "hint": "Opening a red medical bag"
+     "hint": "Opening a red medical bag",
+     "w": "医疗"
     },
     {
      "p": 16246680,
      "f": "50 45",
      "s": "有 人 用 两 只 手 按 着 他 的 背 。",
      "e": "Someone is gently pressing his back with both hands.",
-     "hint": "Two hands gently pressing a back"
+     "hint": "Two hands gently pressing a back",
+     "w": "背"
     }
    ]
   ]

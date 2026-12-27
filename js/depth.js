@@ -2,9 +2,9 @@
 // The near moves a little more than the far as the picture drifts, as a finger passes, or as the phone tilts, so you look into it, not at it.
 const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
 // photographs that open a New words stop, tall and sharp (art/open), and the section whose maps hold them; and the sections that have maps
-export const OPEN = { 19533659: 1, 5693383: 1, 15959571: 1, 5368942: 1 }, SETS = new Set(['1']);
+export const OPEN = { 19533659: 1, 1557182: 1, 5194874: 1, 5368942: 1 }, SETS = new Set(['1']);
 // the face each story lesson shows on the road, known before its chapter is loaded
-export const FACE = { 't1u1.l1': 19533659, 't1u1.l2': 5693383, 't1u1.l3': 15959571, 't1u1.l4': 5368942 };
+export const FACE = { 't1u1.l1': 19533659, 't1u1.l2': 1557182, 't1u1.l3': 5194874, 't1u1.l4': 5368942 };
 const MAP = {}, uri = b => 'data:image/webp;base64,' + b; let asked = null;
 export const maps = n => asked ||= fetch(`art/deep${n}.json`).then(r => r.ok ? r.json() : {}).then(o => Object.assign(MAP, o), () => { asked = null; });
 export const has = id => !!MAP[id];

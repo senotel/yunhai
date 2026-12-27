@@ -19,6 +19,8 @@ export function askReading() {
   if (state.opt.rd) return; setOption('rd', 1);
   return new Promise(ok => { const d = openSheet(`<h1 class="mid">How do you want to read?</h1><div data-panel>${showList()}</div><button class="btn main wide rdgo">Start</button>`); $('.rdgo', d).onclick = closeSheet; d.addEventListener('close', () => ok(), { once: true }); });
 }
+// a complete beginner starts with pinyin over everything, until they choose a way themselves
+export function readBoth() { if (state.opt.rd || state.opt.show !== 'new') return; setOption('show', 'both'); paintDisplay(); }
 export function paintDisplay() {
   const b = document.body; SHOW.forEach(([k]) => b.classList.toggle('show-' + k, k === nowShow()[0]));
   b.dataset.size = state.opt.size || 'm';
@@ -34,7 +36,7 @@ document.addEventListener('click', e => {
   const pk = e.target.closest('.show-zh [data-peek]'); if (pk) pk.classList.toggle('on');
   const p = e.target.closest('[data-panel]'), b = p && e.target.closest('button'); if (!b) return;
   const u = b.closest('.rdl'); if (u && !u.classList.contains('open')) return unfold(u, true);
-  if (b.dataset.show) { setOption('show', b.dataset.show); $$('[data-show]', p).forEach(x => x.setAttribute('aria-pressed', x === b)); paintDisplay(); setTimeout(unfold, 260, u, false); }
+  if (b.dataset.show) { setOption('show', b.dataset.show); setOption('rd', 1); $$('[data-show]', p).forEach(x => x.setAttribute('aria-pressed', x === b)); paintDisplay(); setTimeout(unfold, 260, u, false); }
   if (b.dataset.v && b.closest('[data-o=size]')) { setOption('size', b.dataset.v); paintDisplay(); }
   if ('fx' in b.dataset) { const on = state.opt.sound === 'off'; if (!on) sfx('tap'); setOption('sound', on ? 'on' : 'off'); b.setAttribute('aria-checked', on); }
 });

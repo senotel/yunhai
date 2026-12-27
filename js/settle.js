@@ -8,5 +8,5 @@ export const settled = () => { at = performance.now(); };
 export const tooSoon = (t, d, s, n = true) => t - d < 1000 && t > s && d < s + (n ? BLINK : 0) && t - s < 1300;
 if (typeof window !== 'undefined' && window.addEventListener) {
   window.addEventListener('pointerdown', e => { near = Math.hypot(e.clientX - x, e.clientY - y) < SPOT; x = e.clientX; y = e.clientY; down = performance.now(); }, true);
-  window.addEventListener('click', e => { if ((e.isTrusted || e.seen) && tooSoon(performance.now(), down, at, near)) { e.stopImmediatePropagation(); e.preventDefault(); } }, true);
+  window.addEventListener('click', e => { if ((e.isTrusted || e.seen) && !e.target.closest?.('.hop') && tooSoon(performance.now(), down, at, near)) { e.stopImmediatePropagation(); e.preventDefault(); } }, true);
 }
