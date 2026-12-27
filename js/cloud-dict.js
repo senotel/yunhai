@@ -57,7 +57,7 @@ const count = q => {
 const MINE = {
   starred: ['Starred', 'star', 'No starred words yet', 'Tap the star beside any word to keep it here.', () => [...D.words.filter(w => state.stars[w.k]?.on).map(w => w.w), ...Object.keys(C.stars)]],
   known: ['Words you know', 'yes', 'No known words yet', 'Words join this list once you remember them, or when you mark one as known.', () => [...new Set([...knownWords(), ...D.words.filter(w => !w.own && (state.cards[w.k]?.g || 0) >= 1).map(w => w.w)])]],
-  new: ['Course words to meet', 'learn', 'Every course word met', 'Cards will keep them fresh.', () => D.words.filter(w => !w.own && !state.cards[w.k]).map(w => w.w)]
+  new: ['New words', 'learn', 'Every course word met', 'Cards will keep them fresh.', () => D.words.filter(w => !w.own && !state.cards[w.k]).map(w => w.w)]
 };
 
 /* ---------- home: search, your words, levels ---------- */

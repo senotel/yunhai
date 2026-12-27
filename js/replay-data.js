@@ -5,7 +5,7 @@ export const PERIOD_ON = typeof location !== 'undefined' && /[?&]replay\b/.test(
 const pad = n => String(n).padStart(2, '0'), MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 export const lastMonth = (d = new Date()) => { const m = new Date(d.getFullYear(), d.getMonth() - 1, 1); return m.getFullYear() + '-' + pad(m.getMonth() + 1); };
 export function monthOf(ym) { const [y, m] = ym.split('-').map(Number), len = new Date(y, m, 0).getDate(); return { ym, len, name: MONTHS[m - 1], year: y, first: `${ym}-01`, last: `${ym}-${pad(len)}` }; }
-export const nextOpens = (d = new Date()) => { const n = new Date(d.getFullYear(), d.getMonth() + 1, 1); return `1 ${MONTHS[n.getMonth()]}`; };
+export const nextOpens = (d = new Date()) => { const n = new Date(d.getFullYear(), d.getMonth() + 1, 1); return `${MONTHS[n.getMonth()]} 1`; };
 const RKEY = 'pomron.replay';
 export const seenReplays = () => { try { return JSON.parse(localStorage.getItem(RKEY) || '{}').seen || {}; } catch { return {}; } };
 export const markSeen = ym => { try { localStorage.setItem(RKEY, JSON.stringify({ v: 1, seen: { ...seenReplays(), [ym]: Date.now() } })); } catch { /* storage may be blocked */ } };

@@ -225,3 +225,5 @@ html,body{overscroll-behavior:none}
 /* on a short screen the answer sheet may stand taller, so the reason is read without scrolling */
 @media(max-height:700px){.foot.result,.foot.result.snug{max-height:78dvh}.foot.result .res,.foot.result.snug.fits .res{max-height:calc(78dvh - 96px)}.foot.result:not(.fits):not(.low) .res{max-height:calc(78dvh - 132px)}}
 .tps{gap:10px}.opts.tps[role]>button{min-height:64px;padding-inline:44px;text-align:center;display:grid;place-items:center}.tpy{font-size:calc(23px*var(--z));letter-spacing:.01em}
+/* a switch that can do nothing in the way of reading that is chosen is not there */
+body:is(.show-new,.show-zh,.show-py) li:has(>[data-sw=fade],>.m4){display:none}

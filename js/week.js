@@ -29,8 +29,8 @@ export function slips() {
 const lessonOk = d => !!state.done[`z-${idOf(d)}.z1`], safe = d => !!d.cards && lessonOk(d), zh = d => d.ks.map(k => D.byKey[k]?.w).filter(Boolean);
 // on Learn, Progress and Me, every day from the first word learned
 export function weekCard(main1 = '') {
-  const d = D.words.length ? slips() : null; if (!d) return ''; const ok = safe(d), ws = zh(d);
-  return `<a class="card planc slipc${ok ? ' ok' : ''}" href="#week"><span class="pc"><small>${ok ? 'Safe for today' : 'You may be forgetting'}</small><b lang="zh-CN">${ws.slice(0, 3).map(esc).join('<i></i>')}${ws.length > 3 ? `<em class="num">+${ws.length - 3}</em>` : ''}</b></span>${ok ? `<i class="sq">${icon('check')}</i>` : `<span class="btn small${main1}">Review</span>`}</a>`;
+  const d = D.words.length ? slips() : null; if (!d) return ''; const ok = safe(d), ws = zh(d); let seen = 0, c = 0; while (seen < ws.length && (c += ws[seen].length) <= (ws.length > 3 ? 5 : 6)) seen++; seen ||= 1;   // only as many as fit whole, with the count of the rest
+  return `<a class="card planc slipc${ok ? ' ok' : ''}" href="#week"><span class="pc"><small>${ok ? 'Safe for today' : 'You may be forgetting'}</small><b lang="zh-CN">${ws.slice(0, seen).map(esc).join('<i></i>')}${ws.length > seen ? `<em class="num">+${ws.length - seen}</em>` : ''}</b></span>${ok ? `<i class="sq">${icon('check')}</i>` : `<span class="btn small${main1}">Review</span>`}</a>`;
 }
 // Beside the lesson button on Learn: the words due now, the very number on the Cloud tab. Reviewed words are gone from it at once,
 // and with none left the button is gone too. How to review them is the learner's choice.
