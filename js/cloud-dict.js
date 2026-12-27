@@ -4,7 +4,7 @@
 // Everything the old Words tab did lives here: search, stars, met and new words, your recent look-ups, a word's sentences and characters.
 import * as DICT from './dictionary.js';
 import * as LANG from './langs.js';
-import { pickLanguage, closePick } from './lang-pick.js';
+import { pickLanguage, closePick, fitName, wholeName } from './lang-pick.js';
 import { words } from './dict-words.js';
 import { exact } from './find.js';
 import { state, save } from './store.js';
@@ -32,7 +32,7 @@ const tongue = async () => { const c = TALK.c; if (!c) return null; await LANG.l
 const T = k => words(TALK.c, k);
 // the meaning beside a word in a list, in that language; English where that language has none for it
 const said = h => { const l = TALK.t?.says(h.id); if (!l?.length) return h.x || h.g; const own = [...new Set([...(h.x ? [h.x] : []), ...l.filter(x => x.s >= l[0].s * .5).map(x => x.x)])]; return own.slice(0, 3).join(', '); };
-const langBtn = () => `<button class="btn small lgb" data-lang aria-haspopup="listbox" aria-expanded="false" aria-label="Language of the meanings">${TALK.c ? esc(LANG.nameNow(TALK.c)?.s || TALK.c) : 'eng'}${icon('down')}</button>`;
+const langBtn = () => `<button class="btn small lgb" data-lang aria-haspopup="listbox" aria-expanded="false" aria-label="Language of the meanings">${TALK.c ? esc(LANG.nameNow(TALK.c) ? wholeName(LANG.nameNow(TALK.c)) : TALK.c) : 'English'}${icon('down')}</button>`;
 const ENGLISH = { c: '', n: '', e: 'English' };
 async function talkIn(from) {   // the switch: every meaning on the page turns into the language chosen
   const v = await pickLanguage(from, { value: TALK.c, first: [ENGLISH], recent: C.langs }); if (v === null) return false;
@@ -80,8 +80,8 @@ function home() {
     const cr = $('.dcred', res); if (cr) cr.onclick = () => openSheet(`<h1 class="mid">Sources</h1>${d.credits.map(c => `<p class="fine dcredl">${esc(c)}</p>`).join('')}`, 'csheet');
   };
   let turn = 0;
-  const box = $('.dparts'), name = $('.xxn', box), call = c => { const t = c && LANG.nameNow(c)?.s || 'others'; if (name.textContent !== t) { name.textContent = t; if (c) name.lang = c; else name.removeAttribute('lang'); } },
-    light = (p, c = own()) => { call(c); const i = PARTS.findIndex(x => x[0] === p); box.toggleAttribute('data-none', i < 0); if (i >= 0) glide(box, i); [...box.children].forEach((b, k) => b.setAttribute('aria-pressed', k === i)); };
+  const box = $('.dparts'), name = $('.xxn', box), call = c => { const l = c && LANG.nameNow(c); if (name.dataset.c === (l ? c : '')) return; name.dataset.c = l ? c : ''; if (l) fitName(name, l, name.parentElement.clientWidth - 25); else { name.removeAttribute('lang'); name.style.fontSize = ''; name.textContent = 'others'; } },
+    light = (p, c = own()) => { call(c); const i = PARTS.findIndex(x => x[0] === p); box.toggleAttribute('data-none', i < 0); if (i >= 0) box.toggleAttribute('data-wide', i === 3); if (i >= 0) glide(box, i); [...box.children].forEach((b, k) => b.setAttribute('aria-pressed', k === i)); };
   const own = () => ui.part === 'xx' ? ui.lang : '', han = () => LANG.nameNow(own())?.sc === 'Hani';
   const partOf = q => !q ? ui.part : own() && (!ZH.test(q) || han()) ? 'xx' : ZH.test(q) && !/[ぁ-ヿ]/.test(q) ? 'zh' : ui.part && ui.part !== 'zh' ? ui.part : DICT.kinds?.(q)?.guess || '';
   // the same letters may be a word in the other part too: one tap away

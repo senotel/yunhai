@@ -6,6 +6,16 @@ import { icon } from './icons.js';
 import { sfx } from './sfx.js';
 import { esc, $, $$ } from './core.js';
 
+// A language's name, always whole: the longest of its names that has room, a little smaller before a shorter one, and never cut
+const bare = s => (s || '').replace(/\s*[(（].*$/, '').trim(), pen = globalThis.document?.createElement('canvas').getContext('2d');
+export const wholeName = l => bare(l.n || l.e) || l.e;
+export function fitName(el, l, room) {
+  const f = getComputedStyle(el), wide = (t, z) => { el.style.fontSize = z + 'px'; el.textContent = t; return el.scrollWidth <= room && (!pen || (pen.font = `${f.fontWeight} ${z}px ${f.fontFamily}`, pen.measureText(t).width <= room)); };
+  const n = bare(l.n), names = [n, n.split(' ').at(-1).length > 3 && /^bahasa /i.test(n) ? n.split(' ').at(-1) : '', bare(l.e), n.split(' ')[0], bare(l.e).split(' ')[0], l.s, l.c].filter(Boolean);
+  el.lang = l.c; for (const t of names) for (const z of [15, 14, 13]) if (wide(t, z)) return t;
+  wide(l.c, 13); return l.c;
+}
+
 let open = null;
 export const closePick = v => open?.(v);
 // first: [{ c, n, e }] rows above the languages (Any language, English). recent: codes used lately. Resolves to a code, or null
