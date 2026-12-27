@@ -216,7 +216,7 @@ export function stepsFor(node, unit, byKey, ctx = {}) {
     }
   }
   // an older word is read in its new sentence before it is built into it
-  q.forEach((s, i) => { if (s.due && s.type === 'order') { const j = q.findIndex((x, j) => j > i && x.due && x.type === 'cloze' && x.k === s.k); if (j > 0) [q[i], q[j]] = [q[j], q[i]]; } });
+  q.forEach((s, i) => { if (s.due && (s.type === 'order' || s.type === 'meaning')) { const j = q.findIndex((x, j) => j > i && x.due && x.type === 'cloze' && x.k === s.k); if (j > 0) [q[i], q[j]] = [q[j], q[i]]; } });
   return q;
 }
 function plan(node, unit, byKey, ctx) {
@@ -265,7 +265,7 @@ function plan(node, unit, byKey, ctx) {
     if (ws.length < 3) return null;
     const mineT = new Set(w.s.t.filter(t => !isPunct(t)));
     const o = take(ws.filter(v => v !== w), 3, v => -v.s.t.filter(t => mineT.has(t)).length + rnd() * .5, (v, got) => [w, ...got].every(x => text(x.s) !== text(v.s) && x.s.e !== v.s.e));
-    return o.length < 2 ? null : { type: 'gist', of: w.k, dir, opts: mix([w.k, ...o.map(v => v.k)]) };
+    return o.length < 2 ? null : { type: 'gist', of: w.k, dir, opts: mix([w.k, ...o.slice(0, 2).map(v => v.k)]) };
   };
   // The photograph the word was met with, now alone: which word is it? No English anywhere.
   const picword = (w, ws) => {

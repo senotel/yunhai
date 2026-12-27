@@ -117,10 +117,10 @@ html:has(body.playing){scroll-padding:70px 0 116px}
 /* what a lesson stands in (js/backdrop.js) */
 :root[data-cine]{color-scheme:dark}
 #bd{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:#08080a;animation:s-fade .5s both}
-#bd.wash{background:none}.wash .photo{position:absolute;width:54px;height:54px;opacity:0}.wash .bds{opacity:0}.wash.on .bds{opacity:.32}
+#bd.wash{background:none}.wash .photo{position:absolute;width:54px;height:54px;opacity:0}.wash .bds{opacity:0}.wash.on .bds{opacity:.2}
 .bdp,.bdp canvas,.bdp .flat{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover}.bdp{opacity:0;transition:opacity .9s}.on .bdp{opacity:1}
 .bds{position:absolute;inset:0;width:100%;height:100%;filter:none;transition:opacity .7s var(--ease)}.bdv{position:absolute;inset:0;background:linear-gradient(#0a0a0cb8,#0a0a0cd9);transition:opacity .7s var(--ease)}.open :is(.bdv,.bds),.near .bds{opacity:0}
-.bdn{position:absolute;inset:0;background:linear-gradient(#08080acc,#08080a66 30%,#08080a8c 55%,#08080af2 82%);opacity:0;transition:opacity .7s var(--ease)}.near .bdv{opacity:0}.near .bdn{opacity:1}
+.bdn{position:absolute;inset:0;background:linear-gradient(#08080acc,#08080aa6 26%,#08080aa6 58%,#08080af2 82%);opacity:0;transition:opacity .7s var(--ease)}.near .bdv{opacity:0}.near .bdn{opacity:1}
 [data-cine] .is-word .step{justify-content:space-between}[data-cine] .is-word .meet{margin-block:auto}[data-cine] .is-word .meet h2{font-size:min(calc(112px*var(--z)),calc((100vw - 2*var(--gutter) - 8px)/var(--c,2)));text-shadow:0 4px 40px #000a}
 .bdf{position:absolute;inset:0;background:linear-gradient(#08080a99,#08080a00 130px,#08080a00 40%,#08080ad9 77%,#08080a);opacity:0;transition:opacity .7s}.open .bdf{opacity:1}
 [data-cine] .play{--card:#ffffff17;--solid:#ffffff24;--fill:#ffffff14}
@@ -131,10 +131,10 @@ html:has(body.playing){scroll-padding:70px 0 116px}
 [data-cine] .is-word{--muted:#ffffffc7}[data-cine] .is-word .egl{padding:14px 16px;border-radius:22px;background:#1212149c;-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);box-shadow:inset 0 .5px 0 #ffffff24}
 [data-cine] .stim.tun{background:none;box-shadow:none}[data-cine] .wnd:not(.turn):not(.mact){background:#ffffff0d;box-shadow:inset 0 .5px 0 #ffffff1f}
 /* a photograph from edge to edge: a new word, and the question a stop opens with */
-.bleed{position:relative;align-self:stretch;height:clamp(170px,40dvh,380px);margin:calc(-64px - env(safe-area-inset-top)) calc(-1*var(--gutter)) 0;-webkit-mask:linear-gradient(#000 62%,#0000);mask:linear-gradient(#000 62%,#0000)}
+.bleed{position:relative;align-self:stretch;height:clamp(120px,calc(100dvh - 500px),380px);margin:calc(-64px - env(safe-area-inset-top)) calc(-1*var(--gutter)) 0;-webkit-mask:linear-gradient(#000 62%,#0000);mask:linear-gradient(#000 62%,#0000)}
 .bleed .photo{height:100%;aspect-ratio:auto;border-radius:0}.bleed .photo::after{box-shadow:none;background:linear-gradient(light-dark(#f1f1f2d9,#0d0d0ecc),#0000 104px)}.bleed .photo img{object-position:50% 30%}
 .pict.is-word .step{gap:0}.pict.is-word .ask{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.pict.is-word .meet{margin-top:-14px;position:relative}.pict.is-word .eg{margin-top:auto;padding-top:16px}
-.pict.is-hook .step{justify-content:flex-start}.pict.is-hook .bleed{height:clamp(180px,46dvh,440px);margin-bottom:-22px}.pict.is-hook .step>*{position:relative}
+
 .pane.in .step>.bleed{animation-name:s-fade}.bleed .photo.in img{animation:drift 9s var(--ease) both}@keyframes drift{from{scale:1.07}}
 @media(min-width:640px){.bleed{border-radius:var(--r-lg)}}@media(prefers-reduced-motion:reduce){.bleed .photo.in img{animation:none}}
 .play.end .again{align-self:center;margin:22px auto 0}
@@ -147,3 +147,12 @@ html:has(body.playing){scroll-padding:70px 0 116px}
 .gp{display:grid;grid-template-columns:76px minmax(0,1fr);gap:14px;align-items:center;margin-bottom:10px}.gp .photo{width:76px;height:76px;border-radius:16px;overflow:hidden;margin:0}.gp .gw{margin:0}
 /* How it works: the rule behind a pattern, only for those who ask */
 .how{justify-self:center;align-self:center;margin:14px auto 0;display:inline-flex;align-items:center;gap:6px}.how svg{width:15px;height:15px}.howb{margin:10px auto 0;max-width:34ch;text-align:center;color:var(--ink2);font-size:var(--t-sm);line-height:1.5}.howb p+p{margin-top:4px}
+
+/* photographs with depth (js/depth.js), and the one a New words stop opens with: from edge to edge */
+.deep{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .5s}.deep.in{opacity:1}
+.wash.open .bds{opacity:0}.wash .bdp{opacity:0;transition:opacity .6s var(--ease)}.wash.open .bdp{opacity:1}.wash:not(.open):not(.ended) .bdv{opacity:0}.wash .bdp .photo{position:absolute;inset:0;width:100%;height:100%;opacity:1;border-radius:0;aspect-ratio:auto}.wash .bdp .hd{object-position:50% 30%;animation:s-fade .4s both}
+.wash.open .bdf{background:linear-gradient(#08080a8c,#08080a00 120px,#08080a00 26%,#08080ab8 58%,#08080af0 82%,#08080a)}
+.ended .bds{opacity:1!important}.ended .bdv{opacity:.62!important}.wash.ended .bdv{opacity:.66!important}
+.star[aria-pressed=false] .ic path,.dheart[aria-pressed=false] .ic path{fill:none;stroke:currentColor;stroke-width:17;stroke-linejoin:round}
+.pict.is-hook .step{justify-content:flex-end;gap:14px}.pict.is-hook .hookc{margin:0 0 auto}.pict.is-hook .hookh{font-size:var(--t-xl);text-shadow:0 2px 30px #0009}.is-hook .hookg button{-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}.is-hook .hookl{padding:13px 14px}
+.pict.is-hook .hookc{color:#fffffff0;text-shadow:0 1px 12px #000c}
