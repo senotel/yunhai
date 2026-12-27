@@ -95,7 +95,54 @@
      ]
     }
    ]
-  ]
+  ],
+  "words": {
+   "外公": {
+    "p": 5637737,
+    "f": "50 45",
+    "hint": "Grandpa with his two granddaughters"
+   },
+   "看望": {
+    "p": 6129689,
+    "f": "35 45",
+    "hint": "Holding a patient’s hand in the hospital"
+   },
+   "亲切": {
+    "p": 18506736,
+    "f": "45 40",
+    "hint": "A teacher talking with the class"
+   },
+   "新人": {
+    "p": 5729053,
+    "f": "50 28",
+    "hint": "A newlywed couple"
+   },
+   "亲人": {
+    "p": 8055473,
+    "f": "45 35",
+    "hint": "A family close together at home"
+   },
+   "拥抱": {
+    "p": 4474043,
+    "f": "50 42",
+    "hint": "A mother hugging her two children"
+   },
+   "恭喜": {
+    "p": 38395603,
+    "f": "52 45",
+    "hint": "Two friends beside a graduate with flowers"
+   },
+   "热烈": {
+    "p": 18238117,
+    "f": "50 55",
+    "hint": "A full hall applauding"
+   },
+   "迎": {
+    "p": 4350094,
+    "f": "60 40",
+    "hint": "A waitress coming up to a guest with a smile"
+   }
+  }
  },
  "t1u2": {
   "lead": {

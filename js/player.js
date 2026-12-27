@@ -287,7 +287,10 @@ function slideSheet(foot) {
   };
 }
 // fix: the characters of the word the learner did not get
-const gloss = (w, fix) => `<div class="gw"><span class="zh" lang="zh-CN">${fix?.length ? token(w.w, w.p).replace(`<b>${esc(w.w)}</b>`, `<b>${marked(w.w, fix, 'fix')}</b>`) : token(w.w, w.p)}</span><p>${esc(w.g)}</p></div>`;
+// the photograph a word was met with: of a picture sentence, or its own. It stands beside the word again in the answer
+const shotOf = w => run.unit.pics?.flat().find(x => x.s.t.includes(w.w)) || run.unit.words?.[w.k];
+const gloss = (w, fix) => { const p = !run.u.camp && shotOf(w); return (p ? `<div class="gp">${photo(p.pic)}` : '') + word1(w, fix) + (p ? '</div>' : ''); };
+const word1 = (w, fix) => `<div class="gw"><span class="zh" lang="zh-CN">${fix?.length ? token(w.w, w.p).replace(`<b>${esc(w.w)}</b>`, `<b>${marked(w.w, fix, 'fix')}</b>`) : token(w.w, w.p)}</span><p>${esc(w.g)}</p></div>`;
 
 /* ---------- showing exactly what was wrong ---------- */
 const toks = s => s.t.map((t, i) => isPunct(t) ? -1 : i).filter(i => i >= 0);
@@ -468,9 +471,9 @@ const STEPS = {
   },
   // Meeting a word: the character first, its sound, what it means, then the word at work (with a picture when the unit has one for it)
   word(st, w, el, foot) {
-    const p = run.unit.pics.flat().find(x => x.s.t.includes(w.w)), at = D.words.indexOf(w);
+    const p = shotOf(w), at = D.words.indexOf(w);
     // the picture's own sentence only when the word is the one thing new in it
-    const plainly = p && p.s.t.every(x => { const v = D.byWord[x]; return x === w.w || (v ? D.words.indexOf(v) < at || OLD.has(x) || x.length < 2 : !HARD.has(x)); });
+    const plainly = p?.s && p.s.t.every(x => { const v = D.byWord[x]; return x === w.w || (v ? D.words.indexOf(v) < at || OLD.has(x) || x.length < 2 : !HARD.has(x)); });
     const s = run.said?.[w.k] || (plainly ? { ...p.s, i: p.s.t.indexOf(w.w) } : w.s);
     const hero = p && !run.u.camp && !st.bare; el.parentNode.classList.toggle('pict', !!hero);
     el.innerHTML = `${hero ? `<div class="bleed">${photo(p.pic, p.hint)}</div>` : ''}${ask(st.back ? 'Look again' : 'New word')}<div class="meet"><p class="pin" data-peek>${esc(w.p)}</p><h2 lang="zh-CN" style="--c:${Math.max(2, [...w.w].length)}"><button data-say="${esc(read1(w.w, w.p))}">${esc(w.w)}</button></h2><div class="says">${say(read1(w.w, w.p), 'Play audio', 'bigsay')}${slow(read1(w.w, w.p))}${starBtn(w.k)}</div>
