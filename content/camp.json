@@ -382,6 +382,10 @@
      ]
     }
    },
+   "slots": {
+    "hi": {"h": "Put anyone in front of 好", "w": ["Say who first, then 好. English does it the other way: “hello, teacher”.", "To a teacher, 老师好 is warmer than 你好."], "q": "你 好 ！", "at": [0], "a": "_ 好 ！", "o": ["nh 您", "th 老师"]},
+    "ty": {"h": "Say who you thank after 谢谢", "w": ["谢谢 comes first, then the person, just like “thank you”.", "On its own, 谢谢 is right too."], "q": "谢谢 你 ！", "at": [1], "a": "谢谢 _ ！", "o": ["tyn 您", "ty 老师"]}
+   },
    "scenes": {
     "meet": {
      "q": "Someone on the platform waves.",
@@ -539,7 +543,7 @@
      "The round gate",
      "learn",
      "Greet with respect",
-     ["arrive gate", "word 老师", "meaning 老师", "word 您", "show heart", "listen 您 你 老师", "order th", "show per", "order nh", "scene walk", "order ty", "scene old", "speak 老师 th"]
+     ["arrive gate", "word 老师", "meaning 老师", "word 您", "show heart", "listen 您 你 老师", "slot hi", "order th", "scene walk", "order nh", "slot ty", "order ty", "scene old", "speak 老师 th"]
     ],
     [
      "Ink",
@@ -1120,8 +1124,7 @@
     }
    },
    "slots": {
-    "name": {
-     "h": "Put the name where 什么名字 was",
+    "name": {"w": ["A Chinese question keeps the order of its answer.", "什么名字 stands where the answer goes. Take it out and put the name in."], "h": "Put the name where 什么名字 was",
      "q": "你 叫 什么 名字 ？",
      "at": [
       2,

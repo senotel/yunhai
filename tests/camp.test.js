@@ -38,7 +38,7 @@ test('the course page says how many chapters there really are', () => { assert.e
 test('one voice says everything in Base Camp, down to the parts of a word', () => {
   const rows = new Set(read('data/voice17.json').camp.map(r => r[0])), lack = [];
   for (const c of made) { for (const w of c.words) if (!rows.has(w.w)) lack.push(w.w); for (const v of Object.values(c.shows)) for (const [z, p] of v.i) { const t = v.as === 'tones' ? p : z.endsWith('好') && z !== '好' ? z + '！' : z; if (!rows.has(t)) lack.push(t); } }
-  for (const c of made) for (const s of Object.values(c.slots || {})) for (const t of [s.qs, ...s.o.map(o => o[3]), s.a.slice(0, s.a.findIndex(r => !r[0])).map(r => r[0]).join('')]) if (!rows.has(t)) lack.push(t);
+  for (const c of made) for (const s of Object.values(c.slots || {})) for (const t of [s.qs, ...s.o.map(o => o[3]), ...(s.me ? [s.a.slice(0, s.a.findIndex(r => !r[0])).map(r => r[0]).join('')] : [])]) if (!rows.has(t)) lack.push(t);
   assert.deepEqual([...new Set(lack)], []);
 });
 test('every stop of the journey opens on a place that is drawn, and so does every scene', async () => {

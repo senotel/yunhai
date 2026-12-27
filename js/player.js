@@ -26,6 +26,7 @@ import { moment, span } from './film-time.js';
 import { unitDeck, closeDeck } from './deck.js';
 import { settled } from './settle.js';
 import { scoreCard } from './word-score.js';
+import { rightOrder } from './orders.js';
 import { alive, steps as campSteps, queue as campQueue } from './camp.js';
 
 let run = null, live = 0, quietUntil = 0, pct = 0;
@@ -215,6 +216,8 @@ function builtMine(given, s, off) {
     : extra.length ? `${extra.map(t => `${t}${meansOf(t) ? ` (${meansOf(t)})` : ''}`).join(', ')} ${extra.length > 1 ? 'do' : 'does'} not belong in this sentence.` : '';
   return { mine: { lab: 'You built', html: `<div class="fl"><div><span class="zh built" lang="zh-CN">${given.map((t, i) => `<span class="tok${off.includes(i) ? ' off' : ''}"><b>${esc(t)}</b></span>`).join('')}</span></div></div>` }, why };
 }
+// Another right way to put it: the learner's own line stays on top, the one the course teaches under it.
+const alsoRight = x => ({ mine: { also: 1, lab: 'Yours is right', html: `<p class="zh built" lang="zh-CN">${esc(bare(x))}</p>` } });
 // rest: the other options, each with its meaning, kept under one tap ("All answers")
 // aloud: the Chinese of the right answer. Every answer has one: it is said at once, and again from the button beside the verdict. Several lines are joined by a line break.
 function judge(ok, foot, body, { retry = true, override = false, title, voice: aloud, mine, why, rest, ctx, own } = {}) {
@@ -231,7 +234,7 @@ function judge(ok, foot, body, { retry = true, override = false, title, voice: a
   chime(ok ? 'yes' : 'no'); if (ok) bar(true);
   foot.className = 'foot result ' + (ok ? 'yes' : 'no'); settled();
   foot.innerHTML = `<button class="grab" aria-label="Hide the answer" aria-expanded="true"><i></i></button><div class="res" role="status"><div class="rh">${MARK(ok)}<strong>${title || (!ok ? 'Not quite' : [3, 5, 8, 12].includes(run.combo) ? `${run.combo} in a row` : PRAISE[run.i % PRAISE.length])}</strong>${aloud ? say(aloud) : ''}</div>
-    <div class="full">${!ok && mine ? `<p class="lab yours">${icon('no')}${mine.lab}</p><div class="mineb">${mine.html}</div>${why && own ? `<p class="why">${esc(why)}</p>` : ''}` : ''}${!ok && body && (!title || mine) ? `<p class="lab right1">${icon('yes')}Correct answer</p>` : ''}${Array.isArray(body) ? full(body) : body || ''}${!ok && why && !(own && mine) ? `<p class="why">${esc(why)}</p>` : ''}${ctx || ''}${G.by[st.gid] ? `<button class="lit gx" data-g="${st.gid}">${icon('tip')}Explain ${esc(G.by[st.gid].t)}</button>` : ''}${rest?.length ? `<button class="lit alla" aria-expanded="false">${icon('down')}All answers</button><div class="allb" hidden>${rest.map(h => `<div class="alli">${h}</div>`).join('')}</div>` : ''}</div></div>
+    <div class="full">${!ok && mine ? `<p class="lab yours">${icon('no')}${mine.lab}</p><div class="mineb">${mine.html}</div>${why && own ? `<p class="why">${esc(why)}</p>` : ''}` : ''}${ok && mine?.also ? `<p class="lab right1">${icon('yes')}${mine.lab}</p><div class="mineb">${mine.html}</div><p class="lab">Another way to say it</p>` : ''}${!ok && body && (!title || mine) ? `<p class="lab right1">${icon('yes')}Correct answer</p>` : ''}${Array.isArray(body) ? full(body) : body || ''}${!ok && why && !(own && mine) ? `<p class="why">${esc(why)}</p>` : ''}${ctx || ''}${G.by[st.gid] ? `<button class="lit gx" data-g="${st.gid}">${icon('tip')}Explain ${esc(G.by[st.gid].t)}</button>` : ''}${rest?.length ? `<button class="lit alla" aria-expanded="false">${icon('down')}All answers</button><div class="allb" hidden>${rest.map(h => `<div class="alli">${h}</div>`).join('')}</div>` : ''}</div></div>
     <div class="rf"><button class="dnmore" aria-label="Scroll down" tabindex="-1">${icon('down')}</button>${!ok && override ? '<button class="btn soft ovr">I was right</button>' : ''}<button class="btn ${ok ? 'good' : 'main'} go">Continue</button></div>`;
   $('.go', foot).onclick = next; $('.go', foot).focus({ preventScroll: true });
   const aa = $('.alla', foot), lits = $$('.full .lit:not(.alla)', foot).filter(l => !l.closest('.allb'));
@@ -241,11 +244,18 @@ function judge(ok, foot, body, { retry = true, override = false, title, voice: a
   if (o) o.onclick = () => { if (!st.again) { run.right++; if (st.k != null) { if (was) run.tally[st.k] = was; else delete run.tally[st.k]; mark(run.tally, st.k, true, made, st.type); } } if (back) run.q.splice(run.q.indexOf(back), 1); run.missed = run.missed.filter(k => k !== st.k); next(); };
   // the page stays exactly where it is; the sheet is what moves. The room under the page lets the learner scroll if they want to
   const step = $('.step', foot.parentNode); if (step) { const h = step.offsetHeight, was = parseFloat(getComputedStyle(step).paddingBottom), room = foot.offsetHeight + 24; if (room > was) { step.style.minHeight = h + room - was + 'px'; step.style.paddingBottom = room + 'px'; } }
-  slideSheet(foot);
+  slideSheet(foot); if (step) tuck(step, foot);
   const res = $('.res', foot), more = () => foot.classList.toggle('more', res.scrollHeight - res.scrollTop - res.clientHeight > 14);
   $('.dnmore', foot).onclick = () => res.scrollBy({ top: res.clientHeight * .8, behavior: calm() ? 'auto' : 'smooth' });
   res.addEventListener('scroll', more, { passive: true }); new ResizeObserver(more).observe($('.full', res)); setTimeout(more, 420);
   if (aloud) voice(foot, aloud, '.rh .say');
+}
+// Nothing behind the sheet is ever sliced by its edge: what it would cut in two steps out of sight, and is back as soon as there is room. (A picture may go under.)
+function tuck(step, foot) {
+  const all = $$('button,p,h1,h2,h3,small,li,svg,.bub,.zh,.pin,.face,.tok,.tag,.gap', step), of = all.filter(e => !all.some(o => o !== e && o.contains(e) && o.offsetHeight < 200));
+  const look = () => { if (!foot.isConnected || step.closest('.out')) return; const top = foot.getBoundingClientRect().top; for (const [e, r] of of.map(e => [e, e.getBoundingClientRect()])) e.classList.toggle('tucked', r.height > 0 && r.top < top - 1 && r.bottom > top + 1); };
+  new ResizeObserver(look).observe(foot); foot.addEventListener('animationend', look, { once: true });
+  addEventListener('scroll', function on() { if (foot.isConnected) look(); else removeEventListener('scroll', on); }, { passive: true });
 }
 // Pull the sheet down to look at your own answer, up to read the right one again. Continue stays in reach either way.
 function slideSheet(foot) {
@@ -570,7 +580,7 @@ const STEPS = {
       t.onkeydown = e => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); if (!go.disabled) go.click(); } };
     };
     go.onclick = () => {
-      b.lock(); const t = $('.typed', el), ok = same(now, want); let fix = null, mw = {};
+      b.lock(); const t = $('.typed', el), how = rightOrder(bare(now), bare(want), same, !!t), ok = !!how; let fix = null, mw = how === 'other' ? alsoRight(now) : {};
       // wrong: the tiles (or typed characters) that are not right are marked where they stand; the answer shows what was needed
       if (t && !ok) { const d = typedDiff(now, s); fix = d.fix; mw = { mine: { lab: 'You wrote', html: `<div class="fl"><div><span class="zh built" lang="zh-CN">${d.html}</span></div></div>` } }; t.outerHTML = `<div class="typed shown" lang="zh-CN">${d.html}</div>`; } else if (t) t.disabled = true;
       else if (!ok) { const d = sentDiff(got, s); b.mark(d.off); fix = d.fix; mw = builtMine(got, s, d.off); }
@@ -582,7 +592,7 @@ const STEPS = {
     el.innerHTML = `${ask('Complete the chat using <mark>all the words</mark>')}<div class="talk">${turn(c.a, 'l')}<div class="turn r"><div class="bub ans"><div class="tray"></div></div>${hintBtns(plain(c.b))}</div></div><div class="tiles"></div>`;
     const go = checkBtn(foot); let now = [];
     const b = board(st, $('.ans .tray', el), $('.tiles', el), { grow: $('.ans', el), onChange: ws => { now = ws; go.disabled = ws.length !== st.tiles.length; $('.ans', el).classList.toggle('has', !!ws.length); } });
-    go.onclick = () => { b.lock(); const ok = same(now.join(''), plain(c.b)), d = ok ? null : sentDiff(now, c.b); if (d) b.mark(d.off); $('.ans', el).classList.add(ok ? 'good' : 'bad'); judge(ok, foot, ok ? [{ s: c.a, who: 'A' }, { s: c.b, who: 'B' }] : [{ s: c.b, who: 'B', fix: d.fix }, { s: c.a, who: 'A' }], { override: true, voice: plain(c.b), ...(d ? builtMine(now, c.b, d.off) : {}) }); };
+    go.onclick = () => { b.lock(); const how = rightOrder(bare(now.join('')), bare(plain(c.b)), same), ok = !!how, d = ok ? null : sentDiff(now, c.b); if (d) b.mark(d.off); $('.ans', el).classList.add(ok ? 'good' : 'bad'); judge(ok, foot, ok ? [{ s: c.a, who: 'A' }, { s: c.b, who: 'B' }] : [{ s: c.b, who: 'B', fix: d.fix }, { s: c.a, who: 'A' }], { override: true, voice: plain(c.b), ...(d ? builtMine(now, c.b, d.off) : how === 'other' ? alsoRight(now.join('')) : {}) }); };
     voice(el, plain(c.a), '.turn .say');
   },
   reply(st, _, el, foot) {

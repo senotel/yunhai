@@ -106,7 +106,8 @@ def heard(c):
         if 'c' in v: yield v['c']
         for x in v.get('add', []): yield x[2]
         if 'v' in v: yield from (i[0] + v['v'][0] for i in v['i'])
-    for v in c.get('slots', {}).values(): yield v['a'].split('_')[0].replace(' ', '')
+    for v in c.get('slots', {}).values():
+        if v.get('me'): yield v['a'].split('_')[0].replace(' ', '')
 
 def words_said():
     """Every word, character and lone tone that a step can say on its own, in the course's order."""
