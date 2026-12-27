@@ -1,0 +1,2607 @@
+adc	en30 tr12
+adchectivo	an4
+adchetivo	an4
+adchudicacion	an3
+adci	sga3
+adcobra	sga4
+adcola	la35
+adcomla	sga4
+adcota	sga4
+adcumaing	sga4
+ahɔhofie	ak4
+ahɔn	fon4
+b'veux	nrf4
+bun	ro56 en36 sq35 yo35 so35 ga35 vi30 hu30 ms28 id28 ja26 tl23 ku22 gd4
+bun ag	hil3
+bun argid	gv3
+bun argidagh	gv3
+bun argidys	gv3
+bun billagh	gv4
+bun billey	gv4
+bun bo hue	vi3
+bun charrick	gv3
+bun cheeal	gv3
+bun cheyll	gv3
+bun chooish	gv3
+bun chredjuagh	gv3
+bun chredjue	gv3
+bun chummallagh	gv3
+bun cua	vi3
+bun cummaltagh	gv3
+bun cumpleani	it12
+bun dai	dlm4
+bun dealain	gd3
+bun di	rm4
+bun ding	wyi3
+bun dooghyssagh	gv3
+bun earroo	gv3
+bun earrooagh	gv3
+bun eashagh	gv3
+bun ede	srn3
+bun exportat	ro12
+bun fraue	gv3
+bun ga lo	vi3
+bun ga ri	vi3
+bun i	msb3
+bun la inima	ro3
+bun lay	vi3
+bun linney	gv3
+bun lioar	gv3
+bun me	vi3
+bun na cluaise	ga35
+bun ocklaght	gv3
+bun og	ceb3
+bun os cionn	gd3
+bun pac	tyz3
+bun reachd	gd3
+bun ronsaghey	gv3
+bun ronsee	gv3
+bun ronseyder	gv3
+bun ry skyn	gv4
+bun sgoil	gd3
+bun simt	ro3
+bun smooinaght	gv3
+bun soi nho	vi3
+bun steidh	gd3
+bun sthock	gv3
+bun toitin	ga22
+bun venit	ro12
+bun vrat	gv3
+bun xin	vi3
+bun ynnyd	gv3
+bun1	yue35 hak35
+bun2	yue35
+bun3	yue35 hak35
+bun5	yue35 hak35
+bun6	yue35
+buna	tr46 ro43 sr37 hr37 bs37 zu35 lt32 is12 aa4 bni4 dlm4 ln4 lol4 om4
+buna baxmayaraq	az35
+buna bhuachaille	gd3
+buna credinta	ro3
+buna dimineata	ro3
+buna dzua	rup3
+buna gorə	az35
+buna gorə də, beləliklə	az35
+buna ilaveten	tr12
+buna karsin	tr3
+buna la inima	ro3
+buna notg	rm4
+buna nuot	dlm4
+buna ragmen	tr3
+buna saira	rm4
+buna sansa	ro3
+buna seara	ro3
+buna vestire	ro12
+buna ziua	ro3
+bunabhar	ga22
+bunabim	vo3
+bunace	sq22
+bunachar sonrai	ga22
+bunad	no26 is16 nn4
+bunadarfrodi	fo3
+bunadarfrodingur	fo3
+bunaden	no23
+bunadi	is14
+bunadr	non3
+bunadur	is26
+bunagrez	dlm4
+bunaigh	ga35
+bunaiocht	ga22
+bunaitheoir	ga35
+bunak	tr32 ceb4 szy4
+bunaken	id22
+bunal	mba4
+bunalana	dlm4
+bunalim	tr23
+bunalimli	tr3
+bunalmak	tr12
+bunalti	tr3
+bunaltici	tr20
+bunamak	tr12
+bunang	hil4
+bunant	lt17
+bunaoara	ro11
+bunaosta	ga35
+bunar	sr38 hr38 bs38 is16
+bunara	tpi4 tcs4
+bunastare	ro20
+bunastarea	ro13
+bunastarii	ro11
+bunatate	ro25
+bunatatea	ro15
+bunatati	rup3
+bunavoie	ro13
+bunavointa	ro21
+bunay	bcl4 duo4 war4
+bunay bunay	bcl3
+bunayag makig atubang	hil3
+bunaz	ssf4
+bunbak	hu3
+bunbanat	hu18
+bunbun	bnn4 kld4
+bunc	ga35
+bunca	tr36 az35
+buncar	ro18
+buncharraig	ga35
+bunchu	ia4
+buncis	id34 ms21 ban4
+buncit	id38 ms35
+buncono	ss4
+buncselekmeny	hu29
+buncselekmenyek	hu15
+buncselekmenyt	hu14
+bunczuczny	pl13
+bund	de46 da44 en28 id24 ms21 ro12
+bunda	id47 pt44 cs38 sk37 uz35 tr34 hu34 ms28 sr12 hr12 bs12 ln4
+bunda maria	id12
+bunda s kapuci	cs3
+bundaban	wyi4
+bundak	ceb4 ch3
+bundale	wyi3
+bundalvorlig	da12
+bundan	tr44 vo4
+bundan basqa	az22
+bundan boyle	tr3
+bundan dolayi	tr3
+bundan korkarak	tr12
+bundan qabaq	az35
+bundan sonra	az35 tr12
+bundan əlavə	az35
+bundan əvvəl	az35
+bundanik	vo4
+bundao	pt21
+bundar	id37 ms30 pt12
+bundaran	id37 ms12
+bundas	pt22 hu18
+bundas virsli	hu3
+bundat	tl12
+bunday	msb4
+bundchen	de14
+bunde	da34 de23
+bundel	nl41 id31 de21 dsb4
+bundelen	nl26
+bundeln	de21
+bundels	nl25
+bunden	da36 sv27 nn4
+bunder	nl26 da24 sq22 cpi4 jv4 su4
+bunderi	fi12
+bundes	de33
+bundesagentur	de24
+bundesamt	de30
+bundesamtes	de23
+bundesanstalt	de24
+bundesbank	de25
+bundesburger	de10
+bundesebene	de26
+bundesgebiet	de24
+bundesgenosse	de26
+bundesgenossin	de12
+bundesgerichtshof	de25
+bundeskanzler	de39
+bundeskanzlerin	de39
+bundeslade	de26
+bundesland	de41 gsw4
+bundeslander	de17
+bundeslandern	de18
+bundesliga	de38 en32 da30 hu28 id27 no26 nl25 sv25 vi25 fr24 ms22
+bundesligisten	de24
+bundesliigan	fi25
+bundesminister	de25
+bundesministerium	de28
+bundesministeriums	de23
+bundesnetzagentur	de24
+bundespolizei	de27
+bundesprasident	de15
+bundesprasidenten	de14
+bundesrat	de30
+bundesrates	de23
+bundesregierung	de46
+bundesrepublik	de45
+bundesrepublik daitschland	lb3
+bundesrepublik deutschland	de12
+bundesstaat	de39
+bundesstaaten	de25
+bundesstaatlich	de26
+bundesstrasse	de29
+bundestag	de35 en25
+bundestages	de27
+bundestags	de24
+bundestagsabgeordnete	de24
+bundestagsfraktion	de24
+bundestagsprasident	de15
+bundestagsprasidentin	de13
+bundestagswahl	de30
+bundestrainer	de24
+bundesverband	de27
+bundesverfassungsgericht	de28
+bundesverfassungsgerichts	de23
+bundeswehr	de35
+bundesweit	de41
+bundesweite	de25
+bundesweiten	de25
+bundeszentralregisterauszug	de12
+bundet	da34 no32 sv21
+bundeva	sr32 hr32 bs32
+bundfald	da12
+bundga	lzz3
+bundgaard	da22
+bundi	sw35 fo4
+bundid	is20
+bundig	de18
+bundin	is32 fo4
+bundin snuningshreyfing	is3
+bundinn	is32
+bundist	is23
+bundji	srm4
+bundjil	wth4
+bundkort	da12
+bundle	en39 tl25
+bundler	de13
+bundlinjen	da25
+bundlos	da3
+bundna	sv26
+bundnar	is29
+bundne	da22
+bundnerromanisch	de3
+bundnir	is27
+bundnis	de29
+bundnu	is24
+bundo	sn4
+bundok	tl50
+bundok everest	tl12
+bundol	ceb4
+bunds	da27
+bundsforvant	sv14
+bundsrepubliek duutschland	gsw3
+bundsrepublik duutschland	gsw3
+bundstabchen	de13
+bundstykke	da12
+bundt	da32
+bundu	cs30 sk29 is25 sn4 klw4
+bundu'	mak3
+bunduchasach	ga22
+bundugə	knc4
+bunduk	pam4
+bunduk baekdu	pam4
+bunduki	sw35 asa4 kis4 kde4
+bundun leice	ga22
+bunduri	lzz4
+bundy	en32 cs28 sk26
+bundza	lv3
+bundzinieks	lv34
+bundzu	lv12
+bune	ro45 hu12 kr3 gmh3
+bunecna stena	cs3
+bunei	ro27
+buneit	hu11
+bunek	cs20
+bunela	rup3
+bunelan	qu4
+bunele	ro25
+bunele moravuri	ro12
+bunelkoveto	hu3
+bunep	vo3
+bunerif	lld4
+bunfhreamh	ga22
+bung	id47 vi38 ms32 en26 sne4 pau4 rm4 tpi4 zyp4 tyz3
+bung aw	ceb3
+bung bia	vi3
+bung binh	vi3 tyz3
+bung bur rulk	wyi3
+bung but	tyz3
+bung cap	vi3
+bung da	vi3
+bung fa	tyz3
+bung ga lo	vi3
+bung ga ri	vi12
+bung no	vi3
+bung no ky cambri	vi3
+bung phe	vi3
+bung tong na	tyz3
+bung1	hak35
+bung2	yue35
+bung3	yue35 hak35
+bung6	yue35
+bunga	ms53 id53 tl49 en24 akl4 ban4 kxd4 ceb4 dtp4 duo4 gor4 mba4 ilo4 kmk4
+bunga a vegi	fo3
+bunga anggrek	id12
+bunga anyelir	id12
+bunga api	id12 ms12
+bunga bahasa	ms12
+bunga berbunga	id12
+bunga bissu	mak4
+bunga bunga	mak3
+bunga bunga bicara	mak3
+bunga cengkih	ms12
+bunga karang	id12 ms12
+bunga lawang	id12 ms12
+bunga madat	ms12
+bunga magnolia	ms12
+bunga majemuk	id12
+bunga matahari	id12 ms12
+bunga mawar	id12
+bunga rampai	id12 ms12
+bunga randa tapak	id12
+bunga raya	id12 ms12
+bunga sa katulog	ceb4
+bunga sakura	ms12
+bunga sepatu	id12
+bunga teluki	id12 ms12
+bunga teratai	id12
+bunga tulip	id12
+bunga untai	id12
+bungad	tl29 ceb4
+bungadau	dtp4
+bungadsabi	tl12
+bungag	bcl4
+bungag singot	ceb4
+bungah	su4
+bungahoy	ceb4
+bungai	iba4
+bungal	yog4
+bungala	sw35
+bungalo	ku35 ga22 es13 hu3
+bungalon	hil4
+bungalou	ca26 ro12
+bungalov	cs26 tr12 sl12
+bungalow	en33 nl33 de31 it30 fr29 es26 fi26 ro12 da12
+bungalowi	iu4 kl4
+bungambrawatha	wrh4
+bungang	tl28
+bungang aldaw	bcl3
+bungang araw	tl3
+bungang init	tl3
+bungang isip	tl3
+bungang kiwi	tl12
+bungang saldang	bcl3
+bunganga	tl42
+bunganga ng bulkan	tl12
+bungansiso	hil4
+bunganya	id29 ms27
+bungaro	eo35 it26 es3
+bungas	lv40
+bungasa'	mak3
+bungat	ceb4
+bungatod	ceb4
+bungaw	ceb4 bcl4 duo4
+bungayon	pns4
+bungbong han berlin	war4
+bungbung	yog4
+bungbuyung	plw4
+bungcunu	ss4
+bunge	sw35
+bunge la ulaya	sw35
+bungee	en28 pl28 es26
+bungee jump	pt12 da12
+bungee jumping	pt12 it12 es3 de3
+bungeejumping	de26
+bungeespringen	de26
+bungereza	lg4 xog4
+bunget	ro12
+bunggah	xbr4
+bunggalo	tl12
+bunggan gulum	wyi3
+bunggo	ceb4 hil4
+bunggu	kky4
+bunghay	hil4
+bungi	tl31 kxd4 ceb4 bcl4 kg4 mdh4 msb4
+bungil	hil4
+bungim	tpi4
+bunging	mdr4
+bungisa	ln4
+bungisngis	tl12 msb4
+bungjachaldi	xpm4
+bungka	klw4
+bungkag	ceb4
+bungkag lampinig	ceb4
+bungkag tinapok	ceb4
+bungkagin	tl12
+bungkahe	sxn4
+bungkal	ceb4
+bungkam	id25
+bungkil	id12
+bungko	mak4 cnk3
+bungkog	msb4
+bungkos	tl33
+bungkuk	id32
+bungkul	id12
+bungkus	id42 ms41
+bungkus gelembung	id12
+bungkusan	ms40 id33
+bunglon	id33
+bungo	tl38 pt26 id23 bno4 bcl4 min4 war4
+bungoe	akl4
+bungog	bcl4 cts4 bln4
+bungol	ceb4 mba4 hil4 msb4
+bungong	ace4
+bungot	tl12 ceb4 hil4
+bungples	tpi4
+bungs	swi4
+bungsu	id29 ms24
+bungto	war4
+bungto nga binayaan	war4
+bungtod	ceb4
+bungu	lv27
+bunguing dagandam	tl12
+bungul	hil4 msk4
+bungungau	pau4
+bungur	id12 ms12 jv4
+bungut	ckv4
+bungx	ium4
+bungy	es12
+bungy jumping	es12
+bungyereza	cgg4 nyn4
+bungyhopp	sv12
+bungyhoppa	sv12
+bungyjump	sv26
+bungyjumpa	sv12
+bungys	ltg4
+bunha	wyi4
+buni	ro40 sw35 id22 swb4 fo3 kr3
+bunian	ms27
+bunic	ro34
+bunica	ro33
+bunici	ro24
+bunicii	ro32
+bunicina	cs13 sk3
+bunicul	ro33
+bunicului	ro28
+bunicut	ro3
+buniek	sk37
+bunifu	sw35
+bunigol	vec4
+bunigolo	vec4
+bunigu	cab3
+bunihyn	bdy4
+bunika	sr12 hr12 bs12
+bunilizi	sw35
+buning	is16
+buning sirtida	ug35
+buninga	is15
+buningar	is12
+buningi	is14
+buningol	kxi4
+buningsklefi	is3
+buningum	is14
+buningur	is11
+buningurinn	is10
+buninu	fax4
+bunio	es12
+bunion	id12
+bunir	is25
+bunit	hil4
+bunita	pap4 ro3
+buniti	sr12 hr12 bs12
+bunito	mzs4
+bunitu	kea4 gho3
+bunjaabi	so35
+bunjamin	sq35
+bunjel	hu3
+bunji	ia4
+bunjil	wyi4
+bunju	sw35
+bunk'e	oyd4
+bunka	sk37 cs22
+bunkach	sk15
+bunkami	sk27
+bunkawa	szl3
+bunke	da38 no31 sk25 nn4 stq4
+bunkelj	sl12
+bunken	da24
+bunker	da38 sl38 de37 nl37 en37 it36 sr36 hr36 bs36 hu34 fr34 sk33 no33 sv31
+bunkeren	da23
+bunkeri	lt13
+bunkerknacker	de12
+bunkers	en31 nl22
+bunkeryje	lt26
+bunkface	ms26
+bunki	fo4
+bunkier	pl32
+bunkijas	lt12
+bunkkeri	fi30
+bunko	hu28
+bunkopu	srn4 srm3
+bunkosbot	hu3
+bunkova kultura	sk3
+bunkova stena	sk3
+bunkove delenie	sk3
+bunkove membrany	sk3
+bunkove steny	sk3
+bunkovej	sk27
+bunkr	cs34
+bunkro	eo35
+bunku	sk25
+bunkun	wyi4
+bunky	sk37 cs20
+bunkyo	pl3
+bunkyu	ia4 sv3
+bunlag	tl12
+bunlalakaw	pag4
+bunlar	tr56 az35
+bunlara	tr38
+bunlarda	tr29
+bunlardan	tr40
+bunlari	tr30
+bunlarin	tr30
+bunlarla	tr34
+bunlhaz	ssf4
+bunline	ga22
+bunlu	tr12
+bunmaa	gag4
+bunmarcha	rm3
+bunmarcho	rm4
+bunmartga	rm3
+bunmartgea	rm4
+bunmartgieu	rm3
+bunn	no43 en24 lb4 ksh3
+bunnag	gv4
+bunnal	xda4
+bunnan	ia4 uun4
+bunne	enm4
+bunnen	no34
+bunner	no21
+bunnes republik deitschland	pdc3
+bunneydagh	gv4
+bunnik	nl23
+bunnlos	no13
+bunns	no23
+bunnsrepubliek duutschland	gsw3
+bunnsrepublik duutschland	gsw3
+bunnu	cuk4
+bunny	en39 de32 tr27 ms26 ro26 id26 da25 tl24 nl23 is23 es23 pt22 vi22 no20
+bunny girl	fr12
+buno	tl12 bcl4 sn4 amf3
+buno'	akl4
+bunogbunog	ceb4
+bunok	hu13
+bunong	duo4
+bunong braso	tl3
+bunoo	mnk3
+bunos	hu29
+bunos aires	de3
+bunoscionn	ga35
+bunosnek	hu15
+bunosok	hu13
+bunosseg	hu3
+bunot	tl23 ceb4 kmk4
+bunovina	sr12 hr12 bs12
+bunovrə	az35
+bunozes	hu25
+bunozo	hu27
+bunozok	hu15
+bunphointe	ga35
+bunpo	ia4
+bunqa	irk4
+bunquer	ca20
+bunquŋe	snk4
+bunraght	gv4
+bunraku	id12
+bunrang	mak4
+bunreacht	ga35
+bunreachtulacht	ga22
+bunreszes	hu3
+bunreszesseg	hu3
+bunri	ga22
+bunsalagan	bkd4
+bunschoten	nl22
+bunscoil	ga35
+bunse	gsw4
+bunsen burner	vi12
+bunsen ego	hu3
+bunsen erregailu	eu35
+bunsenbraender	da3
+bunsenbrander	nl26
+bunsenbrannare	sv13
+bunsenbrennari	is12
+bunsenbrenner	de26 no26
+bunsenlamppu	fi12
+bunsenpoltin	fi12
+bunsenuv kahan	cs3
+bunsho	ia4
+bunso	tl43
+bunsod	tl30
+bunsol	tl12
+bunsong	tl29
+bunsor	bno4
+bunsraith	ga35
+bunsu	pam4
+bunsul	pam4
+bunsuran	tl12
+bunsuru	ha35
+bunt	de41 pl39 sv36 az35 en28 no28 hu14 sr12 hr12 bs12 nn4 pdt4 wo4 is3
+bunt c packe	sv12
+bunt kovet el	hu3
+bunta	eo35 sv27 cim4
+bunta ihop	sv12
+buntabay	tl12
+buntag	ceb4 sgd4
+buntaiste	ga22
+buntak	kxd4
+buntal	ms30 id12
+buntala	tl12
+buntan	cim4
+buntar	ms27
+buntargy	hu3
+buntars	hu3
+buntata	gd3
+buntata pronn	gd3
+buntband	sv26
+bunte	de31 fro3
+bunteip	ga22
+bunten	de30 sv24
+bunteni	bm4 dyu4
+bunteny	hu19
+bunter	de26 kaw3
+buntes	de25
+buntet	hu3
+buntetendo	hu21
+buntetes	hu30
+buntetes vegrehajtas	hu3
+buntetese	hu12
+bunteteset	hu13
+buntetest	hu19
+buntetlenseg	hu3
+buntetni	hu11
+bunteto	hu26
+bunteto torvenykonyv	hu3
+buntetojog	hu19
+buntetojogi	hu12
+buntetorugas	hu3
+buntett	hu23
+buntfalke	de12
+buntfu	ss4
+buntfwana	ss4
+buntgefleckt	de12
+buntgemustert	de12
+buntgescheckt	de12
+buntheit	de26
+bunting	ms33 en30 bew4 mak4
+buntis	tl46
+buntit	klg4
+buntmarder	de12
+buntmeise	de12
+buntmetall	de26
+bunto	tl12
+bunto ng hangin	tl12
+buntog	ceb4
+buntol	bcl4
+bunton	tl26
+buntong	tl25
+buntong hininga	tl3
+buntot	tl41
+buntovnica	sr12 hr12 bs12
+buntovnik	sr31 hr31 bs31
+buntowac sie	pl3
+buntowniczka	pl26
+buntowniczy	pl26
+buntownik	pl29
+buntoʔ	mad4
+buntspecht	de26
+buntstift	de26
+buntta	izh4
+buntu	id41 pl28 ms28 fwe3
+buntudat	hu22
+buntug	hil4
+buntuk	pam4
+buntul atay	tsg4
+buntuli	mak4
+buntuliang	mak4
+buntulu'	mak3
+buntung	bkd4
+buntuning alapaap	tl12
+buntus	ga22
+buntut	id35 ms33 ban4 bjn4 bew4 jv4 su4 yog4
+buntut sapi	jv4
+buntutan	tl12
+bunu	tr49 lt15 is12 tsg4 wyi4 srm3
+bunu'	tsg4
+bunuah	min4
+bunuescu	rup4
+bunugyi	hu29
+bunugyi nyilvantartas	hu3
+bunugyi regeny	hu3
+bunuh	ms50 id49
+bunuh diri	id12 ms12
+bunuimhir	ga35
+bunuimhreacht	ga35
+bunuk	bnn4 szy4
+bunul	ro32
+bunuldozes	hu3
+bunului	ro24
+bunun	tr48 bnn4
+bunun icin	tr3
+bununla	tr42
+bununla belə	az35
+bununla birlikte	tr12
+bununla yanasi	az22
+bunuri	ro34
+bunuri mobile	ro12
+bunurile	ro31
+bunurilor	ro30
+bunurivo	ist4
+bunus	ga22
+bunusach	ga22
+bunutan	ceb4
+bunwag	ceb4
+bunya	dua3
+bunyag	ceb4 bcl4 hil4
+bunyamin	tr21 ms12
+bunyane	yol4
+bunyasi	luy4
+bunye	tr18
+bunyesinde	tr23
+bunyesindeki	tr15
+bunyesine	tr15
+bunyi	ms53 id45 tl12 kxd4 pam4 kr3
+bunyi bunyian	ms3
+bunyi hidup	ms12
+bunyi mati	ms12
+bunyi rangkap	id12
+bunyinya	ms28 id25
+bunyo	sib4 hu3
+bunyol	ca34
+bunyols	ca22
+bunzhu	sce4
+bunzi	sw35
+bunzing	nl26
+bunˈe du	xpm4
+bunˈnu	se4
+di 'eleyhe ... da	ku22
+di 'n capu	scn4
+di ... de	ku35
+di ... re	ku35
+di ... ve	ku35
+di adharc	ga22
+di adhlacadh	ga22
+di adhlaic	ga22
+di ainm	ga22
+di aki	srm3
+di ako	ak4
+di akɔneaba	ak4
+di ala	srm3
+di andata	it12
+di antara	id12 ms12
+di ardaoin	gd3
+di armaich	gd3
+di atas	ms12
+di awch	cy22
+di baid	cy22
+di balik jeruji besi	id12
+di ball	cy22
+di ban muoi	vi3
+di bao	vi3
+di base	it12
+di basso rango	it12
+di bau	vi3
+di bawah	id12
+di bawah tanah	id12
+di belakang	id12 ms12
+di ben	cy22
+di bo	vi3 kap3
+di bo duong dai	vi3
+di bocca in bocca	it12
+di botto	it12
+di boune eure	wa4
+di brutto	it12
+di bu ti	vi3
+di buon grado	it12
+di buone intenzioni e lastricata la via per l'inferno	it3
+di buone intenzioni e lastricato l'inferno	it3
+di buongrado	it12
+di can	vi3
+di caze di	wa3
+di chan	vi3
+di cheann	gd3
+di cheannadh	gd3
+di chi	vi3
+di chieu	vi3
+di chnamhadh	gd3
+di chuc	vi3
+di chung	vi3
+di classe mondiale	it12
+di coccio	it12
+di colore	it12
+di colpo	it12
+di cong tac	vi3
+di conseguenza	it12
+di continuo	it12
+di cu	vi3
+di cuore	it12
+di da bo dutsi	gur3
+di da naschientscha	rm4
+di dal	cy22
+di dalam	id12 ms12
+di dan	vi3
+di dao	vi3
+di dda banna	scn3
+di ddal	cy22
+di ddeuaidd	cy22
+di de	srm3
+di depan	id12 ms12
+di di	vi3
+di di mau	vi3
+di dietro	it12
+di dieu	su4
+di dinya	su4
+di dinya keneh	su3
+di dit	vi3
+di ditu	su4
+di ditu di dieu	su4
+di doc tri doc	vi3
+di doi	vi3
+di doi nha ma	vi3
+di domhnaich	gd3
+di dong	vi3
+di dong xa hoi	vi3
+di dor	cy22
+di dos guera mundial	pap4
+di drais	cy22
+di drefn	cy22
+di eaglaisigh	ga22
+di en	cy22
+di facci a	scn4
+di fatto	it12
+di fattu	co4
+di fefl	cy22
+di feth	cy22
+di ffael	cy22
+di ffurf	cy22
+di fiat	fur3
+di fiducia	it12
+di fila	it12
+di flew	cy22
+di flino	cy22
+di fondo	it12
+di frequente	it12
+di fri	cy22
+di fronte	it12
+di fronte a	it12
+di fudd	cy22
+di giao	vi3
+di gioi	vi3
+di glem	cy22
+di haoine	gd3
+di hid	cy22
+di hoen	cy22
+di hundure ... de	ku22
+di il	fia3
+di ildio	cy22
+di internet	id12
+di kapani paniwala	tl3
+di kon	pap4
+di lac	vi3
+di lac bo tat	vi3
+di lais	cy22
+di lam	vi3
+di laraich	gd3
+di latu	scn4
+di legno	it12
+di les	cy22
+di leum	gd3
+di li	vi3
+di li a poco	it3
+di liex ggie	ii4
+di lol	cy22
+di luain	gd3
+di luar ruangan	id12
+di luar rumah	id12
+di luchdaich	gd3
+di lun	cy22
+di lusso	it12
+di maaari	tl3
+di mabilang bilang	tl3
+di mag amoy beha	tl3
+di mahulugang karayom	tl3
+di mairt	gd3
+di makatarungan	tl3
+di malavoglia	it12
+di mana	id12 ms12
+di mana ada kemahuan, di situ ada jalan	ms12
+di mana bumi dipijak, di situ langit dijunjung	id12 ms12
+di mana jua	ms12
+di mana mana	id3 su3
+di mana sahaja	ms12
+di marea	it12
+di maten	ht4
+di media grandezza	it12
+di mezzo	it12
+di misura	it12
+di mua hang	vi3
+di nagakilala sa tunay nga dios	hil4
+di nam	cy22
+di nascosto	it12
+di navbera ... de	ku35
+di ncauj	mww4
+di negeri orang buta, seorang bermata satu adalah raja	id12
+di ngu	vi3
+di nhien	vi3
+di nho	vi3
+di niente	it12
+di nkoguo	ak4
+di nkɔmmɔ	ak4
+di nod	cy22
+di nome	it12
+di norma	it12
+di notte	it12
+di novu	scn4
+di nulla	it12
+di nuovo	it12
+di ot	vi3
+di pagkakaintindihan	tl3
+di pagkakaunawaan	tl3
+di pangkaraniwan	tl3
+di pantay	tl3
+di pari passo	it12
+di passaggio	it12
+di patas	tl3
+di per se	it12
+di persona	it12
+di pesce	it12
+di piu	it3
+di poco	it12
+di pomeriggio	it12
+di preferenza	it12
+di prima categoria	it12
+di prima mano	it12
+di prima necessita	it3
+di prima qualita	it3
+di prima scelta	it12
+di primo ordine	it12
+di primo pelo	it12
+di proposito	it12
+di propria iniziativa	it12
+di punto in bianco	it12
+di qua	vi3
+di quando in quando	it12
+di ra nuoc ngoai	vi3
+di rado	it12
+di raid	cy22
+di recente	it12
+di regola	it12
+di renjie	de12
+di riccardo	it12
+di rif	cy22
+di riffa o di raffa	it12
+di rimando	it12
+di routine	it12
+di rwystr	cy22
+di s	rut3
+di saa	tli3
+di salto	id12
+di samping	id12 ms12
+di san	vi3
+di san van hoa phi vat the	vi3
+di sana	id12 ms12
+di sana pianta	it12
+di sawr	cy22
+di scorta	it12
+di seconda mano	it12
+di seguito	it12
+di ser ... re	ku35
+di ser de girtin	ku35
+di set	lou3 wa3
+di sey	zza3
+di sfuggita	it12
+di sghembo	it12
+di sghimbescio	it12
+di siang bolong	id12
+di siap	cy22
+di sigl	cy22
+di sini	id12 ms12
+di sinku	pap4
+di sisi lain	id12
+di situ	id12 ms12
+di so	ak4
+di solito	it12
+di soppiatto	it12
+di sopra	it12
+di sorta	it12
+di sottecchi	it12
+di sotto	it12
+di straforo	it12
+di strata	scn4
+di stucco	it12
+di successo	it12
+di tan	vi3
+di tanah orang buta, seorang bermata satu adalah raja	id12
+di tanto in tanto	it12
+di tempat terbuka	id12
+di tendenza	it12
+di tengah	id12
+di tham	vi3
+di the gioi	vi3
+di theo	vi3
+di thien nguyen	vi3
+di thuong	vi3
+di thuyen	vi3
+di tich	vi3
+di tinh nguyen	vi3
+di tiyak	tl3
+di tiyak na pantukoy	tl3
+di to	vi3 war3
+di tommaso	it12
+di truyen	vi3
+di truyen hoc	vi3
+di truyen phan tu	vi3
+di tu	vi3
+di tuan	vi3
+di tuan tra	vi3
+di tutti i giorni	it12
+di tutto cuore	it12
+di ultima generazione	it12
+di umhal	ga22
+di ung	vi3
+di vang	vi3
+di vao	vi3
+di vecchia data	it12
+di vedetta	it12
+di vendres	frp3
+di volta in volta	it12
+di waith	cy22
+di wallt	cy22
+di xew bun	ku22
+di xew cun	ku22
+di xnay	vi3
+di yi	de12
+eja	ms36 yo35 lv33 id32 sr12 hr12 bs12 gun4 sc4 es3
+eja alaran an	yo22
+eja apatamaja	yo22
+eja aro	yo22
+eja le'leng le'leng	mak3
+eja monkere	yo22
+eja onida	yo22
+eja sawa	yo22
+eja'doto	mch3
+eja'ka	mch4
+ejaameen	dyo4
+ejaan	ms45 id36
+ejaculacao	pt17
+ejaculacao precoce	pt3
+ejaculacio	ca16
+ejacular	ca26
+ejaculare	ro12
+ejaculat	fr13 ro12
+ejaculatie	nl26 ro3
+ejaculation	en29 fr17
+ejaculation precoce	fr3
+ejaculation prematuree	fr3
+ejaculation retrograde	fr3
+ejaculer	fr13
+ejaculeren	nl26
+ejakulaatio	fi26
+ejakulaatti	fi12
+ejakulace	cs29
+ejakulacia	sk3
+ejakulacija	sr12 hr12 bs12 sl12 lv3
+ejakulacio	hu3
+ejakulacion	sq35
+ejakulacja	pl26
+ejakulajo	eo22
+ejakulasi	id36
+ejakulasi pramatang	ms12
+ejakulasi prematur	id12
+ejakulasjon	no26 nn4
+ejakulasyon	tr3
+ejakulat	de26 cs13 id12 sr12 hr12 bs12 sk3
+ejakulation	de27 sv26 da12
+ejakulatioun	lb4
+ejakulatsioon	et35
+ejakuleieren	lb3
+ejakulere	no26 da12 nn4
+ejakulering	sv26
+ejakulet	lv3
+ejakuli	eo35
+ejakuliacija	lt32
+ejakuliatas	lt12
+ejakulieren	de26
+ejakuliuoti	lt12
+ejakulo	eo35
+ejakuloida	fi26
+ejakulointi	fi26
+ejakuloj	sq35
+ejakulovat	cs26
+ejalinjaley	dyo3
+ejam	lv49 lld4
+ejamii	luy4
+ejanbarang	dyo4
+ejangon	dyo4
+ejas	lv25
+ejat	lv31
+ejau	lt17
+ejay	tl21
+giɬillo	kap4
+ihza	nci4
+lɯk⁴³	zyg4
+lɯk⁴⁵ki³³	zyg4
+məzar	az35
+məzarliq	az35
+məzdəizm	az35
+məzhəb	az35
+məzhəkə	az35
+məzmun	az35
+məzmun yaradicisi	az35
+məzmur	az35
+məzuniyyət	az35
+məzə	az35
+məzəli	az35
+məzənnə	az35
+omʃo inəŋgi	juc4
+oqwatn	mic4
+swu	ko12 txg4
+swuk	ko12
+swul	ko12
+swulk	nds4
+swume	frr4
+swumi	frr4
+swumme	frr4
+swun	ko12
+swung	en35 ko12
+swurd	fy4
+swutelung	ang4
+sʰou₃	bwx4
+sʰo₃	bwx4
+tii	sw35 yo35 ro27 fi26 ak4 blc4 cic4 iu4 ik4 kl4 crg4 sn4 vep4 vro4
+tii r	naq3
+tii ta	naq3
+tiia	fi36
+tiiauspaikka	fi12
+tiib	et35 nmz4
+tiibalaay	bej4
+tiibe' dine'e bizaad	nv3
+tiibet	et35 fi26
+tiibeti	et35
+tiibeti mastif	et35
+tiibetilainen	fi13
+tiibetilainen kirjaimisto	fi3
+tiibetilainen stupa	fi3
+tiibetilais burmalainen	fi3
+tiibetin autonominen alue	fi12
+tiibetin ylanko	fi3
+tiibetinantilooppi	fi12
+tiibetinhanhi	fi12
+tiibetinlokki	fi12
+tiibetinmastiffi	fi26
+tiibmu	se4
+tiibrakett	et35
+tiibvili	et35
+tiicha	jam4
+tiid	fy4 nv3
+tiidga	mos3
+tiidma	vro3
+tiidmisteooria	vro4
+tiidrik	et35
+tiidsone	fy3
+tiidssone	fy3
+tiidus	vro3
+tiidwurd	fy4
+tiidwurdlik	fy4
+tiif	jam4 frr4
+tiifu	sw35
+tiigel	et35
+tiiger	et35
+tiigeri	kl4
+tiihema	mi4
+tiijmeh	smn4
+tiik	et35 kek4
+tiika	akz3
+tiikas	bej3
+tiiken	frr4
+tiikeri	fi37
+tiikeriahven	fi12
+tiikeribassi	fi12
+tiikerihai	fi26
+tiikerihyttynen	fi12
+tiikerikissa	fi12
+tiikerililja	fi26
+tiikerinpentu	fi12
+tiikerinsilma	fi13
+tiikerit	fi27
+tiikink	kek4
+tiikki	fi26
+tiikom	yaq4
+tiikoni	fi12
+tiikpuu	et35
+tiil	ceb4 war4 aht3
+tiili	fi32
+tiilikainen	fi27
+tiilikatto	fi26
+tiililaatta	fi12
+tiilimuuraus	fi12
+tiilinen	fi26
+tiiliruukki	fi12
+tiiliseina	fi13
+tiiliskivi	fi26
+tiilitee	fi12
+tiilungucuhlai	sxr4
+tiiluup	nuk3
+tiim	tl12
+tiimalasi	fi26
+tiimbr	kek4
+tiimi	fi43
+tiimihengen luominen	fi12
+tiimin	fi30
+tiimissa	fi13
+tiimiyttaminen	fi3
+tiimo	ff4
+tiimoilta	fi40
+tiimu	lg4
+tiin	so35 aot4 hif4 mh4 frr4 xta3 jmx3
+tiina	fi34 ttj4
+tiinaare	ff4
+tiinasi	kl4
+tiincuk	phl3
+tiindagol	ff4
+tiine	et35 fi26 izh4
+tiinehtia	fi3
+tiinehtya	fi3
+tiineys	fi26
+tiineysaika	fi26
+tiingavoq	kl4
+tiinhuk	frr4
+tiini	awg4 vot4
+tiinkur	phl3
+tiipari	xnb4
+tiipii	fi26
+tiippa	izh4
+tiiq	sea4 vro4
+tiiq'	kek3
+tiir	dik4 wo4
+tiira	fi26
+tiirailla	fi26
+tiiralokki	fi12
+tiiri	fi26 mos4 ki3
+tiirikka	fi26
+tiis	tl26 hif4 su4 fy4 klj3
+tiisa	paw4
+tiisdei	fy4
+tiisin	tl29
+tiisiqaq	esu4 ems4
+tiisra	hif4
+tiissitsaaq	esu4
+tiissitsaaq miilicaaq	esu4
+tiistai	fi43 fkv4 fit4
+tiistain	fi28
+tiistaina	fi46
+tiistaisin	fi26
+tiistax	ale3
+tiisto	gwd3
+tiit	et35 jam4 wo4 dik3
+tiita	es26
+tiitaa	izh3
+tiitaja	izh3
+tiitamatoin	izh3
+tiitii	pjt4
+tiito	izh4
+tiitoin	izh4
+tiitoisest	izh4
+tiitomees	izh4
+tiitorfik	kl4
+tiitus	et35 fi26
+tiiu	et35
+tiivhii	sn4
+tiiviiq	esu4
+tiiviisi	ngh4
+tiiviissa	fi13
+tiiviisti	fi41
+tiivis	fi39
+tiiviskurssi	fi12
+tiivista	fi14
+tiivistaa	fi28
+tiiviste	fi33
+tiivistelma	fi24
+tiivistya	fi13
+tiivistyminen	fi26
+tiivistymisjuova	fi12
+tiivistymisvana	fi12
+tiivistysaine	fi12
+tiivistyy	fi28
+tiiviys	fi26
+tiivustatus	et35
+tiiwamtor	mrc4
+tiiwe	yaq4
+tiiwo	dgr4
+tiix	kek4
+tiiya	maw4
+tiiɗugol	ff4
+tɔk	fpe4 jup4
+tɔk tibd'ak	jup4
+tɔkcud	jup4
+tɔken	cwg4
+tɔki	vai4
+tɔk⁴⁴	zyg4
+tɔk⁵⁵	zyg4
+uk'	kek4 cak3 quc3 yua3
+uk'a'	kek4
+uk'ak	kek4
+uk'al	kek3
+uk'e koley	aht3
+uk'e kunay'nelyaesi	aht3
+uk'e ludalbasi	aht3
+uk'e luy'dadluusi	aht3
+uk'e nay'c'uuts'i	aht3
+uk'e'sdelts'iiyi	aht3
+uk'ec'etsedi	aht3
+uk'edi	aht3
+uk'ekodyuuts'i	aht3
+uk'ena'sghideli	aht3
+uk'ey'nedzoni	aht3
+uk'ik	yua3
+uk'leb' ha'	kek4
+uk'uk'	blc4
+uk'um	yua3
+uzta	eu35
+uztai	eu35
+uztail	eu35
+uztaisa	lv25 lt12
+uztaisas	lt13
+uztaisi	lv28
+uztaisija	lv17
+uztaisiju	lv17
+uztaisisu	lv13
+uztaisit	lv21
+uztaisitu	lv12
+uztarri	eu35
+uztarti	lt3
+uztat	lt21
+uzteko	lt17
+uzteks	lt20
+uztekti	lt22
+uztektinai	lt14
+uztektu	lt18
+uztemimas	lt22
+uztenka	lt24
+uzterstas	lt14
+uzterstumo	lt13
+uztic	lv26
+uzticami	lv28
+uzticamiba	lv3
+uzticams	lv40
+uzticamu	lv26
+uzticas	lv30
+uzticeja	lv15
+uzticejas	lv14
+uzticesanas	lv15
+uzticet	lv28
+uzticeta	lv12
+uzticeties	lv33
+uzticets	lv13
+uzticiba	lv29
+uzticibas	lv18
+uzticibu	lv22
+uzticies	lv32
+uzticigi	lv15
+uzticigs	lv24
+uztikrina	lt20
+uztikrinant	lt13
+uztikrinimas	lt13
+uztikrinimo	lt13
+uztikrino	lt16
+uztikrinta	lt13
+uztikrintai	lt15
+uztikrintas	lt15
+uztikrinti	lt33
+uztrauc	lv31
+uztraucas	lv30
+uztraucos	lv30
+uztraukties	lv39
+uztrauktukas	lt20
+uztraukums	lv25
+uztruko	lt18
+uztruks	lt16
+uztrukti	lt17
+uztrunka	lt15
+uztur	lv32
+uztura	lv32
+uzturas	lv31
+uztureja	lv13
+uzturejas	lv12
+uzturesana	lv14
+uzturesanai	lv17
+uzturesanas	lv21
+uzturesanu	lv14
+uzturet	lv20
+uztureties	lv16
+uzturetu	lv16
+uzturs	lv39
+uzturu	lv28
+uztvanka	lt20
+uztvankos	lt13
+uztver	lv34
+uztvera	lv14
+uztvere	lv36
+uztverejs	lv13
+uztvereju	lv12
+uztveres	lv27
+uztveri	lv26
+uztversanas	lv12
+uztvert	lv43
+uztverts	lv24
+uztveru	lv27
+vlha	cs26 sk12
+vlhke	sk15 cs14
+vlhko	cs34
+vlhkost	cs42 sk26
+vlhkosti	sk28 cs27
+vlhky	sk21 cs20
+vlhkych	sk13
+waː	alu4 peb4 kyo4 mgb4 tma4 xam4
+waː d	poo4 kju4
+waː dˈe	pej4
+waː gən	xam4
+waː k'i	ynn4
+waːi	xam4
+waːi²¹	zyg4
+waːi²¹³we²¹³	zyg4
+waːi³²	zyg4
+waːi³³	zyg4
+waːi³¹	zyg4
+waːi³⁴nɔm¹³	zyg4
+waːi⁴⁴	zyg4
+waːi⁵³	zyg4
+waːi⁵⁵	zyg4
+waːn	kca4
+waːnnaː	kca4
+waːnnə˘	kca4
+waːnt	kca4
+waːn²⁴	zyg4
+waːn³⁵	zyg4
+waːn⁴⁵	zyg4
+waːn⁵²	zyg4
+waːn⁵³	zyg4
+waːpaʔ	sht4
+waːq	tli4
+waːr	tma4
+waːrr i	aiw4
+waːsi nni	xtc4
+waːsy	kca4
+waːt	kca4
+waːty	kca4
+waːt³³	zyg4
+waːtʸi	mns4
+waːy	kgo4
+waːy ir	fia4
+waːyə˘ɣ	kca4
+waːŋ³³	zyg4
+waːɣ	mns4
+waːɣɨ	mns4
+waːɲty	kca4
+waːɳ	kca4
+waːɳɳə˘	kca4
+wɨug	eka4
+xoga	gl35
+xoga shuchchaa	wal4
+xogabilidade	gl35
+xogable	gl35
+xogador	gl35
+xogador de videoxogos	gl35
+xogadora	gl35
+xogar	gl35 vec4
+xogara	gl22
+xoghi olinpeghi	vec3
+xoghoyuli	taa4
+xogli	arn4
+xogo	gl35
+xogo de cartas	gl35
+xogo de ordenador	gl35
+xogo de pelota	gl35
+xogo electronico	gl22
+xogo'	zad3
+xogos olimpicos	gl22
+xogos olimpicos de inverno	gl22
+xogral	gl35
+xograr	gl35
+xoguete	gl35
+xogum	pt26
+xogun	slr3
+xogunato	pt26
+xogvarts	uz35
+xogħof	mt35
+xogħol	mt35
+xogħol għad dar	mt35
+xogħol tal qasab	mt35
+əbləh	az35
+ɽiy	mha4
+ανδαγο	xbc4
+ανδαλουσια	el12
+ανδανω	grc4
+ανδεις	el12
+ανδεσιτης	el12
+ανδηρον	grc4
+ανδορα	el12
+ανδορα λα βελια	el12
+ανδορρα	el12 pnt4
+ανδορρα ανδορα	el12
+ανδρα	el34
+ανδραγαθω	el12
+ανδραποδιζω	grc4
+ανδραποδισμος	grc4
+ανδραποδιστης	grc4
+ανδραποδον	grc4
+ανδρας	el12
+ανδρασ	el36
+ανδραχνη	grc4
+ανδρεα	el35
+ανδρεαδης	el12
+ανδρεας	el12 grc4
+ανδρεασ	el36
+ανδρεια	el35 grc4
+ανδρεικελο	el12
+ανδρεικελον	grc4
+ανδρειος	el12 grc4
+ανδρειωμενος	el12
+ανδρεοπουλος	el12
+ανδρεου	el36
+ανδρες	grc4
+ανδρεσ	el40
+ανδριας	grc4
+ανδρικα	el26
+ανδρικη	el28
+ανδρικο	el30
+ανδρικος	el12
+ανδρικος σωβινισμος	el12
+ανδρικου	el24
+ανδρισμος	el12
+ανδρο	el25
+ανδρογονο	el12
+ανδρογυνος	el12 grc4
+ανδροειδης	grc4
+ανδρομεδα	el35 grc4
+ανδρονικος	el12 grc4
+ανδροπαυση	el12
+ανδροπρεπεια	el12
+ανδροπρεπης	el12
+ανδρου	el24
+ανδρωδης	grc4
+ανδρων	el35 grc4
+βε	el32
+εσβησε	el28
+ηφαηστος	xbc4
+ηφαιστειακη βομβα	el12
+ηφαιστειακος χειμωνας	el12
+ηφαιστειο	el39
+ηφαιστειολογια	el12
+ηφαιστειολογος	el12
+ηφαιστος	el12 grc4
+ξιναρι	el12
+ξινιλα	el12
+ξινισμενος	el12
+ξινο	el30
+ξινογαλο	el12
+ξινολαχανο	el12
+ξινος	el12
+грыб	be35
+грыбок	be35
+грыва	be35
+грыгарыянскі каляндар	be35
+грыжа	ru29
+грызлі	be35
+грызня	ru26
+грызти	orv4
+грызть	ru31
+грызун	be35 ru26
+грызці	be35
+грыль	be35
+грым	be35
+грымза	ru26
+грымоты	be35
+грып	be35
+грыуна	be35
+грыуня	be35
+грыф	be35
+грыфон	be35
+жеографие	ro12
+жеода	ru12
+жеоложие	ro12
+жеоржетаун	ro12
+жеоржия	ro12
+иин	bdk4 dng4 kdr4 nog4 sah4
+иингәр	dng4
+иинду	dng4
+иине	ky35 krc4 alt4
+иинек	krc4 alt4
+иинелик	ky35 nog4 alt4
+ииниш	rut4
+иинлен	dng4
+иинчуан	dng4
+ииншанлаху	dng4
+иинщун	dng4
+мол	ru44 bg40 mk40 uk35 kk35 tg35 sr12 kum4 alt4 yai4
+молiбден	uk12
+мола	kk35 tg35 bg28 dng4
+моладзан	os4
+моладзь	be35
+молам	mk52
+моламьяин	ru12
+молан	mhr4 chm4
+молар	sr12
+молат	be35 mk30 kjh4 cjs4
+молатка	mdf4
+молба	bg44 mk40 sr12
+молбата	bg32
+молби	bg25
+молбите	bg23
+молва	ru31
+молга	rue4 rsk4
+молда	kk35
+молдав	mn35
+молдав улс	mn35
+молдаван	kk35 ky35 tg35
+молдаванец	bg12
+молдаванин	ru26 uk26
+молдаванка	ru26 uk26 bg12
+молдавац	sr12
+молдавец	mk12 rsk4
+молдави	ce4 cv4 os4
+молдавии	ru32
+молдавия	ru36 kk35 ky35 tg35 rsk4 tt4 udm4
+молдавија	mk39 sr12
+молдавка	sr12 mk12 rsk4
+молдавски	rsk4
+молдавскии	ru32
+молдавскои	ru26
+молдавія	uk26
+молдив	tg35
+молдо	ky35
+молдова	uk41 bg38 ru37 kk35 uz35 ky35 tg35 ro12 sr12 ab4 ba4 cu4 kpv4 mdf4
+молдованец	bg12
+молдованин	uk26
+молдованка	uk12 bg12
+молдови	uk33
+молдовськии	uk25
+молдовы	ru27
+молдові	uk29
+молдэи	ykg4
+молебен	ru34 bg12
+молекул	mn35 ru27 uk25 sr12
+молекулae	os4
+молекула	kk35 ky35 tg35 bg34 ru31 mk31 uk30 sr12 rue4 tt4
+молекула генетикасы	ky35
+молекулааралық	kk35
+молекулалық генетика	kk35
+молекули	bg28 uk26 mk26
+молекулите	bg24 mk23
+молекулы	ru28
+молекулярна біологія	uk12
+молекулярна генетика	uk12 bg12
+молекулярная биология	ru12
+молекулярная генетика	ru12
+молекулярная формула	ru12
+молекулярне сито	uk12
+молекулярнои	ru25
+молекулярныи	ru30
+молекулӕ	os4
+молельня	ru26
+молема	mdf4
+молемань	mdf4
+молемс	mdf4
+молер	mk27
+молерка	mk12
+молете	mk23
+молец	mk28 bg12
+молејки	mk23
+молзач	mk12
+молзачка	mk12
+молзе	mk26
+молзна крава	mk12
+моли	mk46 bg36 mdf4 ykg4
+моли се	mk12
+молибден	kk35 uz35 tg35 mn35 ru26 mk26 sr12 bg12 cv4 kpv4 mok4 os4
+молибден ᠮᠣᠯᠢᠪᠳᠡᠨ	mn35
+молибдено	lfn4
+молибденовыи	ru26
+молив	bg36 mk34
+молив за вежди	bg12
+моливник	bg12
+молився	uk25
+молидан	tg35
+молидьаа	ykg4
+молиет	tg35
+молиетдиҳанда	tg35
+молизе	ru26 bg12
+молик	tg35
+моликияти хусуси	tg35
+моликияти шахси	tg35
+молил	ykg4
+молим	bg28 sr12
+молиме	mk36
+молимэк	ykg4
+молин	yux4
+молитва	bg42 mk42 uk40 ru38 sr12 cu4 mhr4 kjh4 chm4 orv4 rue4 rsk4 udm4
+молитвата	bg27 mk25
+молитвени	rsk4
+молитвеник	mk26 sr12 bg12
+молитвенник	ru26
+молитвенное колесо	ru12
+молитвенныи коврик	ru12
+молитвенныи флаг	ru12
+молитвенік	rsk4
+молитви	mk40 uk31 bg28
+молитвите	mk27 bg25
+молитвови	rsk4
+молитвою	uk24
+молитву	uk26 ru26
+молитвы	ru30
+молитві	uk25
+молити	uk26 sr12 cu4
+молити се	sr12
+молити сѧ	cu4 orv4
+молитися	uk38
+молитовник	uk26
+молить	ru30
+молиться	ru39
+молихулие	tg35
+молихь	ttt4
+молиш	tg35 bg30 mk26
+молия	tg35
+молк	mk29
+молка	yrk4
+молл	ru30
+молла	bg12 ce4 kum4 nog4
+молльэ	ykg4
+моллюск	ky35 tg35 ru27
+моллюсков	ru25
+молниеносная воина	ru12
+молнии	ru28
+молния	ru39 ky35
+молод	ru28 uk26
+молода	uk45
+молода людина	uk12
+молодаика	ru12
+молодая	ru44
+молодая женщина	ru12
+молоде	uk27
+молодежи	ru35
+молодежнои	ru26
+молодежныи	ru25
+молодежь	ru34
+молодеть	ru26
+молодец	ru46
+молодець	uk37
+молодецькии	uk26
+молодии	uk46
+молодик	uk31
+молодим	uk30
+молодими	uk26
+молодих	uk36
+молодица	ru26
+молодиця	uk26
+молодка	ru26
+молодого	ru35 uk33
+молодожены	ru26
+молодои	ru48
+молодои салат	ru12
+молодои человек	ru12
+молодому	ru28 uk26
+молодости	ru32
+молодость	ru39
+молодості	uk27
+молодою	uk25
+молодоі	uk29
+молоду	uk27
+молодуха	ru26
+молодую	ru27
+молодцы	ru29
+молодці	uk33
+молодчик	ru26
+молодчина	ru28
+молодша	uk28
+молодшии	uk42
+молодшим	uk26
+молодших	uk28
+молодшого	uk33
+молодші	uk26
+молодъ	orv4
+молодые	ru36
+молодыи	rue4
+молодым	ru33
+молодыми	ru28
+молодых	ru37
+молодь	uk45 ru29
+молодята	uk33
+молодящаяся	ru26
+молоді	uk50
+молодіж	uk26
+молодіжна	uk28
+молодіжнии	uk29
+молодіжних	uk27
+молодіжного	uk28
+молодіжноі	uk28
+молодість	uk39
+моложавыи	ru26
+моложе	ru30
+молозиво	ru26 uk26 orv4
+молока	ru33 uk33
+молоки	ru26
+молоко	ru44 uk43 gld4 orv4 rue4
+молоко корови	uk12
+молоко на губах не обсохло	ru12
+молокозавод	ru26
+молоком	uk29 ru29
+молокосос	ru26
+молокососка	ru12
+молот	uk38 ru36 kpv4 chm4
+молотарка	uk26
+молоти	uk30
+молотилка	uz35 ru26
+молотити	uk26
+молотить	ru26
+молотка	myv4
+молотов	ru33
+молотова	ru27 uk27
+молотовну коктеили	krc4
+молотовын коктеиль	mn35
+молотоголовая акула	ru12
+молоток	ru34 uk34
+молоточек	ru26
+молоть	ru27
+молофья	ru12
+молочаи	ru26
+молочарня	uk26
+молочка	ru29 uk26
+молочна дорога	rue4
+молочна залоза	uk12
+молочна кислота	uk12
+молочная	ru34
+молочная железа	ru12
+молочная кислота	ru12
+молочная корова	ru12
+молочная ферма	ru12
+молочнии	uk35
+молочнии зуб	uk12
+молочнии коктеиль	uk12
+молочнии шлях	uk12
+молочница	ru26
+молочнои	ru29
+молочноі	uk24
+молочные	ru26
+молочные продукты	ru12
+молочныи	ru35
+молочныи зуб	ru12
+молочныи коктеиль	ru12
+молочныи поросенок	ru12
+молочныи продукт	ru12
+молочныи шоколад	ru12
+молочных	ru27
+молочні	uk27
+молочні вироби	uk12
+молочні продукти	uk12
+молскавица	mk26
+молсупоранда	tg35
+молтогчин	mn35
+молуккские острова	ru12
+молуккскии ибис	ru12
+молум	ykg4
+молушверг	ce4
+молха	ce4
+молча	ru40
+молчал	ru27
+молчалив	mk26
+молчаливое согласие	ru12
+молчаливыи	ru31
+молчам	mk23
+молчание	ru42
+молчания	ru28
+молчат	mk29 ru25
+молчать	ru41
+молчење	mk38
+молчењето	mk26
+молчењето е злато	mk12
+молчи	mk42 ru26
+молчит	ru28
+молчиш	mk27
+молшылық	kk35
+молшылық мүиізі	kk35
+молъа	gin4
+молъу	ddo4 gin4
+молынан	kk35
+моль	be35 ru34 uk34 rsk4
+мольба	ru26 cu4
+мольберт	kk35 ru26 uk26
+мольф	mdf4
+мольҕадамун	ykg4
+молюск	uk26
+моля	bg53
+моля се	bg12
+моля, седнете	bg12
+моля, седни	bg12
+моляр	ru26 uk26
+молярная масса	ru12
+молят	bg28
+молібден	uk26
+молібденовии	uk12
+молјо	alt4
+молња	mk37
+молҕул	ykg4
+няцнота	be35
+няцотны	be35
+няцотны лік	be35
+няцяжкі	be35
+оска	mk39
+оска на злото	mk12
+оскаженіти	uk12
+оскал	ru27
+оскалиться	ru12
+оскар	bg47 ru45 mk45 uk43 be35 sr12
+оскара	ru29 uk27
+оскарження	uk31
+оскаржити	uk34
+оскаржувати	uk26
+оскари	mk27
+оскарите	mk28
+оската	mk25
+осквернение	ru29
+осквернить	ru26
+осквернявам	bg12
+оскверняване	bg12
+осквернять	ru26
+оскврьнити	cu4
+оске	atv4
+оскис	atv4
+осклаблѥниѥ	cu4
+оско	alt4
+осколки	ru38
+осколок	ru34 uk26
+оскон	udm4
+оскон јер	alt4
+оскорбительныи	ru26
+оскорбить	ru34
+оскорбление	ru38
+оскорбление величества	ru12
+оскорбление деиствием	ru12
+оскорбления	ru26
+оскорблять	ru35
+оскорор	alt4
+оскрнави	mk12
+оскръбити	cu4
+оскудан	sr12
+оскуден	mk26
+оскудност	mk26
+оскуола	sah4
+оскус	alt4
+оскъден	bg12
+оскъдност	bg12
+оскърбление	bg12
+оскърбя	bg12
+оскърбявам	bg12
+оскыны	udm4
+оскі	kjh4
+оскільки	uk54
+р н	uk12
+сөяк	tt4
+сөял	tt4
+сөяргә	tt4
+тя но ю	ru12
+ху	ru39 ce4 dng4 eve4 gin4 ket4 yrk4 tab4
+шаҡаи	ba4
+шаҡмаҡ	ba4
+шаҡылдатыу	ba4
+эрт	mn35 sah4
+эртдембла	krc4
+эртден	krc4
+эрте	ky35 atv4 alt4 tyv4
+эртеки	ky35
+эртем	ky35 tyv4
+эртемден	tyv4
+эртен	kum4 atv4 alt4 tyv4
+эртен турадагы ажаныш	alt4
+эртенги	kum4 alt4 tyv4
+эртенги хаяа	tyv4
+эртенги чем	tyv4
+эртең	ky35
+эртең менен	ky35
+эртең мененки тамак	ky35
+эртеңги хая	tyv4
+эртеӊ	ky35
+эртин	atv4
+эртине	tyv4
+эртиш	nog4 alt4
+эрткен тем	cjs4
+эрткен үе	tyv4
+эртнии	mn35
+эртнии грек	mn35
+эртнии египет	mn35
+эртнии мисир	mn35
+эртнии ром	mn35
+эртнии эдлэл	mn35
+эрту	dng4
+эртык	mhr4
+эртэ	eve4
+іов	uk27
+қитъа	tg35
+ԝааст	yai4
+աստ	xcl4
+աստանա	hy35
+աստանօր	xcl4
+աստատ	hy35
+աստեղաբան	xcl4
+աստեղաբանութիւն	xcl4
+աստեղագիտութիւն	xcl4
+աստերոիդ	hy35
+աստէն	xcl4
+աստի	xcl4
+աստիգմատիզմ	hy35
+աստիճան	hy35
+աստիճանաբար	hy35
+աստիճանավոր	hy35
+աստիճաններ	hy35
+աստղ	hy35 xcl4
+աստղաբաշխ	hy35
+աստղաբաշխություն	hy35
+աստղագետ	hy35
+աստղագիտություն	hy35
+աստղագնաց	hy35
+աստղագուշակություն	hy35
+աստղադիտակ	hy35
+աստղադիտարան	hy35
+աստղակերպ	hy35
+աստղային համակարգ	hy35
+աստղային պատերազմներ	hy35
+աստղանիշ	hy35
+աստղաֆիզիկա	hy35
+աստղիկ	xcl4
+աստուած	xcl4
+աստուածաբան	xcl4
+աստուածաբանութիւն	xcl4
+աստուածաշունչ	xcl4
+աստուածեան	xcl4
+աստուածեղէն	xcl4
+աստուածուհի	xcl4
+աստուրերեն	hy35
+աստուրիա	hy35
+աստվա՛ծ իմ	hy35
+աստվա՜ծ իմ	hy35
+աստված	hy35
+աստված օգնական	hy35
+աստվածաբան	hy35
+աստվածաբանական	hy35
+աստվածաբանություն	hy35
+աստվածամերժություն	hy35
+աստվածաշունչ	hy35
+աստվածացնել	hy35
+աստվածեղեն	hy35
+աստվածյան	hy35
+աստվածուհի	hy35
+աստրախան	hy35 ota4
+աստրոլաբ	hy35
+աստօղ	xcl4
+կճատ	hy35
+շշուկ	hy35
+պլիմուտ	hy35
+պլինիոս	hy35
+אפמשלען	yi4
+דיבא	arc4 tmr4
+דיבב	he26
+דיבג	he12
+דיבה	he38
+דיבוב	he33
+דיבוק	yi4
+דיבור	he44
+דיבורים	he31
+דיבורים כמו חול ואין מה לאכול	he12
+דיבידנד	he29
+דיבל	he26
+דיבר	he47
+דיבר \ דבר	he12
+דיברה	he31
+דיברו	he33
+דיברנו	he33
+דיברת	he28
+דיברתי	he36
+התל	he42
+התלבש	he29
+התלהבות	he37 yi4
+התלונה	he27
+התלונות	he26
+התלונן	he36
+התלוננו	he26
+התלוצץ	he26
+התלות	he27
+התלמוד	he34
+התלמיד	he32
+התלמידים	he37
+התלקח	he26
+התלת	he26
+ולא	he62
+ולאו	he27
+ולאור	he28
+ולאורך	he27
+ולאחר	he40
+ולאחריה	he27
+ולאחריו	he26
+ולאכול	he28
+ולאן	he28
+ולאפשר	he28
+לע הארי	he12
+עטיאפיע	yi4
+עטימאלאגיע	yi4
+עטין	he26
+עטיפה	he34
+עטיפת	he27
+עטיק	yi4
+עטיקעט	yi4
+עטיקעטל	yi4
+עטיקעטקע	yi4
+צמח	he45
+צמח מים	he12
+צמחה	he28
+צמחו	he26
+צמחונות	he27
+צמחוני	he38
+צמחי	he30
+צמחים	he33
+תפוז	he38
+תפוזים	he29
+תפוח	he42
+תפוח אדמה	he12
+תפוח אדמה לוהט	he12
+תפוח הפילים	he12
+תפוח זהב	he12
+תפוח עץ	he12
+תפוחא	arc4
+תפוחי	he32
+תפוחים	he31
+תפוס	he39
+תפוצ׳יפס	he12
+תפוקה	he34
+ادخال	ar44
+ادخر	ar26
+ادخل	ar42
+ادخلت	ar28
+ادخلوا	ar26
+جنط	acw4
+جنطه	ar26
+جي.ان.ار.اچ	fa12
+دسم	ar30
+دسم الحليب	ar12
+دسمال	ps35
+دسمبر	ur49 ps35 ar26 fa12 pst4 ks4 fa-AF4 pnb4
+سەسكينيپ قالماق	ug35
+شۇاڭ	ug35
+شۇاڭخۇاڭ	ug35
+شۇاڭخۇاڭ يورۇنليماق	ug35
+شۇاڭيا تېغي	ug35
+صلا	ar26 ur22 arz4
+صلابت	fa23 ota4
+صلابه	ar35
+صلات	ps35 ar26 fa12 ur12
+صلاته	az35 ar28 ota4
+صلاح	ar47 ur45 fa33 ush4
+صلاح كار	ur12
+صلاحيات	ar30
+صلاحيت	ur48 fa44
+صلاحيتوں	ur35
+صلاحيتيں	ur28
+صلاحيه	ar39
+صلاحيه الطايرات	ar12
+صلاحڪار	sd35
+صلاطه	ota4
+صلاه	ar49 apc4 acx4 ajp4
+صلاه الظهر	ar12
+صلاه العشاء	ar12
+صلاه العصر	ar12
+صلاه الفجر	ar12
+صلاه المغرب	ar12
+صلايه	ary4
+صلاۃ	ur24
+كھيت	ur40 pa35
+كھيتوں	ur31
+كھيتي	ur30
+كھيد	ur12
+كھير	ur27
+كھيرا	pa35 ur31 phr4
+كھيسا	ur12
+كھيل	ur53
+كھيل كا ميدان	ur12
+كھيلا	ur44
+كھيلتا	ur27
+كھيلتي	ur26
+كھيلتے	ur33
+كھيلنا	ur41
+كھيلنے	ur36
+كھيلوں	ur35
+كھيلي	ur30
+كھيليں	ur30
+كھيلے	ur34
+كھين	ush4
+كھينچ	ur34
+كھينچا	ur27
+كھينچتا	ur24
+كھينچتي	ur20
+كھينچتے	ur22
+كھينچنا	ur31
+كھينچنے	ur26
+كھينچي	ur26
+كھينچے	ur25
+كھيوڑہ	ur21
+كھيپ	ur34
+كھيڈ	pa35
+كھيۆن	ks4
+لكد	ota4
+لڑا	ur30
+لڑاكا	ur30
+لڑاكا طيارہ	ur12
+لڑانے	ur24
+لڑاي	ur22
+لڑايي	ur49 pa35
+لڑايي كا ميدان	ur12
+لڑايياں	ur29
+لڑاييوں	ur27
+مجہول	ur35
+مېږ	ps35
+مېږي	ps35
+مېږۍ	ps35 pst4
+ورپسې	ps35
+وفود	ur30 ar26
+وفور	fa28
+وفوق	ar31
+يله	fa12 ota4
+گڕكان	ckb4
+گڕكە	ckb4
+ܠܥܠ ܡܢ	aii4
+ܠܥܠܡ	aii4
+ܠܥܠܡ ܠܥܡܝܢ	aii4
+ܥܝܒܐ	arc4 aii4 syc4
+ޖައިނިޒަމް	dv4
+ޖައްމޫ ކަޝްމީރު	dv4
+आख़न	hi12
+आख़री	hi24
+आख़िर	hi43
+आख़िरकार	hi23
+आख़िरी	hi38
+आख़ुंद	hi12
+क़ी	hi25
+क़ीमत	hi39
+क़ीमती	hi12
+गठन	hi47
+गठन करना	hi12
+पथमापी	hi12
+सलूक	hi12
+होल	hi30
+होल छिद्रक	hi12
+होला	ne35 hi22
+होलिका	hi27
+होली	hi39
+होली फ़्राइडे	hi12
+होली सी	hi12
+होलोग्राम	hi12
+होल्ड	hi22
+होल्डर	hi22
+होल्डिंग	hi24
+জিম	bn33
+জিমি	bn41
+জিমে	bn25
+জিমেইল	bn24
+জিম্বাবুয়ে	bn44 bpy4
+জিম্বাবুয়ের	bn33
+জিম্বাবোয়ে	bn26
+জিম্মাদারী	bn12
+জিম্মায়	bn23
+জিম্মি	bn34
+জিম্মিদের	bn23
+জেওৰা	as4
+তোপ	bn34 as4
+তোপের	bn25
+শিথিল	bn30
+সূত	as4
+সূতা	as4
+সূতাৰ	as4
+সূত্র	bn50
+সূত্রগুলো	bn24
+সূত্রধর	bn28
+সূত্রপাত	bn34
+সূত্রমতে	bn26
+সূত্রে	bn33
+সূত্রের	bn31
+সূত্ৰাৱলী	as4
+ਚਕੋਤਰਾ	pa35
+ਚਕੋਰ	pa35
+ਬਰੂਦ	pa35
+ਬਰੂਨਾਈ	pa35
+ਬਰੂਨੇਈ	pa35
+ਲਹਿਣਾ	pa35
+ਲੁਤਫ਼	pa35
+આઓ	gu35
+આમળું	gu35
+આમળો	gu35
+ડિવોર્સ	gu35
+ଆମୋଷ ଭବିଷ୍ୟଦ୍ବକ୍ତାଙ୍କ ପୁସ୍ତକ	or4
+ଡେଲଫିନ୍	or4
+ଥ୍ରେଡ଼ସ୍	or4
+ଦେଉ	or4
+அள	ta35
+தகு	ta36
+தகுதி	ta51
+தகுதிகள்	ta29
+தகுதிக்கு	ta27
+தகுதிச்சுற்று	ta12
+தகுதியான	ta31
+தகுதியானவர்கள்	ta27
+தகுதியும்	ta32
+தகுதியை	ta31
+தகுந்த	ta35
+வெனிசு	ta12
+வெனிசுலா	ta34
+வெனிசுவேலா	ta31
+வெனீசூலா	ta12
+வென்ற	ta39
+வென்றது	ta35
+வென்றனர்	ta26
+வென்றவர்	ta31
+வென்றார்	ta34
+வென்றால்	ta29
+வென்று	ta38
+வென்றுள்ளது	ta29
+வென்றுள்ளார்	ta29
+చవికాని	te35
+చవితి	te35
+దేహదారుడ్యం	te35
+దేహము	te35
+రింగ్టోన్	te35
+ఱంకుటాలు	te35
+ఱంకుబోతు	te35
+ಕ್ಯಾಂಕನ್	kn35
+ಕ್ಯಾಂಬ್ರಿಜ್	kn35
+ಕ್ಯಾನರಿ ದ್ವೀಪಗಳು	kn35
+ಕ್ಯಾನ್ಬೆರ್ರಾ	kn35
+ಕ್ಯಾನ್ಸರ್	kn35
+ಕ್ಯಾಮರೂನ್	kn35
+ಕ್ಯಾಮರೋನ್	kn35
+ಕ್ಯಾಮೆರಾ	kn35
+ಕ್ಯಾಮೆಲ್	kn35
+ಕ್ಯಾಮ್ಬ್ರಿಜ್	kn35
+ಕ್ಯಾರೆಟ್‌ಗಳು	kn35
+ಕ್ಯಾರೇಟು	kn35
+ಕ್ಯಾಲಿಫೊರ್ನಿಯ	kn35
+ಕ್ಯಾಲೆಂಡರ್	kn35
+ಕ್ಯಾಲೋರಿಗಳು	kn35
+ಕ್ಯಾಲ್ಸಿಯಮ್	kn35
+ಕ್ಯಾಸಾಬ್ಲಾಂಕಾ	kn35
+ಕ್ಯಾಸ್ಪಿಯನ್ ಸಮುದ್ರ	kn35
+ಕ್ಯಾಸ್ಪಿಯನ್‌ ಸಮುದ್ರ	kn35
+ಕ್ಯೂಬಾ	kn35
+ಕ್ಯೂಬಿಕ್ ಸೆಂಟಿಮೀಟರ್‌ಗಳು	kn35
+ಗಡ್ಡ	kn35
+ಗಡ್ಡೆ	kn35
+ಪಾಂಡಾ ಮುಖ	kn35
+എളി	ml35
+കശകശ	ml35
+പാചകം	ml35
+പാചകപുസ്തകം	ml35
+പാചകവിധി	ml35
+സജ്ജം	ml35
+സജ്ജീകരണം	ml35
+സോമാലിയ	ml35
+ඉස්කෝප්පය	si35
+ඉස්කෝලය	si35
+ඉස්ටේසම	si35
+ඉස්තුති	si35
+ඉස්ලාම්	si35
+ඉස්ලාමාබාද්	si35
+ඉස්ලාමීය දින දර්ශනය	si35
+ඉස්සර	si35
+ඉස්සා	si35
+ඉස්හොරි	si35
+ඉස්‍කෝලය	si35
+සුක්රෝස්	si35
+วาลคิรี	th35
+วาลลิสและฟุตูนา	th35
+วาลีน	th35
+วาล์ว	th35
+ฮลัก	urk4
+ฮลัด	lwl4
+ກະຖັງ	lo35
+ກະຖັງດອກໄມ້	lo35
+ກະຖາ	lo35
+ກະຖຸນ	lo35
+ສວະສູຣະ	lo35
+སཱའི་པྲས	dz4
+སཱའུཐ་ སུ་ཌཱན	dz4
+སཱའུཐ་ ཨཕ་རི་ཀ	dz4
+སཱའེ་ཕཱན	dz4
+ခမာ	my35
+ခမာနီ	my35
+ခမာဘာသာ	my35
+ဘျၢၣ်	ksw4
+ဘျၢၣ်လိာ်အသး	ksw4
+မၤလိ	ksw4
+ယုန်	my35
+ၼႃး	shn4
+დოვლათი	ka35
+დოვლათიანი	ka35
+თუდე	lzz4
+თუდოლე	xmf4
+ლასირომს	lzz4
+ლასტი	xmf4
+ሓርማዝ	ti4
+መሬት	am35 ti4
+መሬት ሰቅ	am35
+ሲን	tig4
+ትከሻ	am35
+አርበኛ	am35
+አርበዕ	tig4
+አርበዕቱ	gez4
+ኣንፍ	tig4
+እልኣስ	gez4
+ድንቅ	am35
+ᐁᓴ	cr4
+ឈាន	km35
+និគម	km35
+លុយ	km35
+លុយគ្រីបតូ	km35
+លុយជាទឹកតែ	km35
+លុយតេចូម	km35
+លុយអាប់	km35
+អាដាប់ធ័រ	km35
+ᠨᡞᠶᠠᠯᠮᠠ	sjo4
+ᡧᠠᡨᠠᠨ	mnc4
+ᦵᦍᦌᦴ	khb4
+ᱜᱟᱡᱟ ᱴᱚᱴᱷᱟ	sat4
+ⲣⲁ	cop4
+ⵢⴰⵎⴰⵏ	zgh4 shi4
+かんてん	ja12
+しまつ	ja12
+しまつとり	ojp4
+ずいぶん	ja41
+たいきょく	ja12
+なつこ	ja26
+ひとなみ	ja12
+ふきん	ja26
+まこと	ja34
+まことしやかな	ja12
+クニ	ja29
+ケイㇾ	ain4
+コスチューム	ja38
+コバンザメ	ja26
+コムソモリスク	ja12
+コムソモリスク・ナ・アムーレ	ja12
+コムソモール	ja12
+ジョー	ja42
+ジョーカー	ja38
+ジョーク	ja40
+ジョージ	ja43
+ジョージア	ja36
+ジョージア語	ja12
+ジョージタウン	ja27
+セレス	ja28
+タイタニック	ja31
+タイタン	ja12
+タガイタイ	ja12
+ト゚ナカィ	ain4
+ヒョンデ	ja12
+リヤル	ja26
+レㇰラマ	ain4
+䄉	yue35
+东亚	wuu35
+伊豆	ja36
+何はともあれ	ja12
+何日	ja12
+倫理	ja41 yue35
+先鋭化	ja12
+労苦	ja26
+化粧しっくい	ja12
+南歐	yue35 vi12
+双子	ja42
+収穫月	ja12
+台風	ja46
+司法の	ja12
+吸塵機	yue35
+咖喱角	yue35
+哺	yue35 hak35 ja26 ko12 vi12
+商業の	ja12
+商標名	ja12
+城壁	ja35
+嫌東嫌西	wuu35
+宇宙物理学	ja12
+安源	yue35
+寒天	hak35 ja31
+対決する	ja12
+峴	yue35 hak35 ja12 ko12
+惱	yue35 hak35
+掌上	ja12
+描写する	ja12
+教訓的	ja12
+斑岩	ja12
+景気後退	ja12
+松果	wuu35
+棫	yue35 ja12
+正三角形	ja26
+歪み	ja37
+永住権	ja12
+江陵	yue35
+注	ja41 yue35 hak35
+海の怪物	ja12
+無産全世界, 聯協徠	vi12
+瓢	yue35 hak35
+直説法	ja12
+磟	yue35 ja12
+租借地	ja12
+立ち勝る	ja12
+糜	yue35 hak35 ja12 ko12
+胙	yue35 hak35
+蒋经国	wuu35
+蓖	yue35 hak35
+護法善神	ja12
+貴人	ja26
+足の悪い	ja12
+跳ね橋	ja26
+運の良い	ja12
+量子縺れ	ja12
+铊	yue35
+青龍	yue35 ja31
+馬仔	yue35
+魏陳思王	lzh4
+鳄	yue35
+ꂷꄿ	ii4
+ꄏꐓ	ii4
+ꈀꆽꀕ	ii4
+ꌤꀞꅉ	ii4
+ꕇꕪꕟꖶꕎ	vai4
+ꠀꠑ	syl4
+ꡈ ꡙ ꡗꡞ	xng4
+ꦧꦥꦏ꧀ꦏꦸꦮꦭꦺꦴꦤ꧀	jv4
+ꦩꦁꦒ	jv4
+ꦩꦁꦒꦶꦱ꧀	jv4
+ꦱꦤ꧀ꦝꦔꦤ꧀	jv4
+ꦱꦤ꧀ꦝꦸꦂ	jv4
+ꦱꦤ꧀ꦠꦼꦤ꧀	jv4
+ꦱꦤ꧀ꦠꦿꦶ	jv4
+ꭰꮒꭴꮑꭶ	chr4
+가위바위보	ko31
+간쑤	ko12
+강간자	ko12
+검은 고양이	ko12
+겸	ko49
+광우병	ko33
+구나함모니불	ko12
+꾸물대다	ko12
+네트볼	ko12
+닐흔	okm4
+담낭염	ko12
+동등하다	ko12
+따지다	ko12
+또 뵙겠읍니다	ko12
+모로니	ko12
+밀크셰이크	ko12
+반포	ko38
+상세하다	ko12
+생드니	ko12
+쌓다	ko12
+액화석유가스	ko12
+어보니	ko12
+왕십리	ko23
+위령비	ko12
+유모	ko36
+이따위	ko22
+전제 정치	ko12
+전제 조건	ko12
+창원	ko44
+철	ko46
+최고령	ko22
+팔백	ko12
+혹위	ko12
+𐌈𐌀𐌓	ett4
+𐎌𐎎𐎎	uga4
+𐎐𐎔𐎌	uga4
+𐎙𐎊𐎗	uga4
+𒄷𒅅𒍣	hit4
+𗀥	txg4

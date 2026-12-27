@@ -1,0 +1,2791 @@
+atn	fr26 ket4
+atna	de13 tt4 vo4
+atnac	lv19
+atnaca	lv22
+atnacam	lv15
+atnacis	lv20
+atnacu	lv22
+atnak	lv20
+atnakerte	aer4
+atnaks	lv18
+atnaksana	lv17
+atnakt	lv20
+atnakt atpakal	lv3
+atnaku	lv12
+atnakusi	lv15
+atnaujinimas	lt28
+atnaujinimo	lt29
+atnaujino	lt28
+atnaujinta	lt34
+atnaujintas	lt33
+atnaujinti	lt33
+atnaujintos	lt28
+atnem	lv17
+atnema	lv20
+atnemot	lv13
+atnemsana	lv22
+atnemsanas	lv12
+atnemsanu	lv13
+atnemt	lv20
+atnemta	lv14
+atnemtas	lv12
+atnemts	lv12
+atnemtu	lv12
+atnerte	aer4
+atnerte atnerte	aer3
+atnes	lv32 lt18
+atnesa	lv32 lt18
+atnese	lt20
+atnesiet	lv26
+atnest	lv38
+atnesti	lt29
+atnestu	lt13
+atnethakerte	aer4
+atnevez	hu3
+atnevezes	hu3
+atnez	hu3
+atngal	ceb4
+atngeh	tao4
+atnjuta	sv17
+atnjutande	sv13
+atnunthe	aer4
+atnut	se3
+atnwaltye	aer4
+atnyatye	aer4
+atnyujt	hu3
+aɢˤ ˈ	tab4
+cwm	cy35
+cwmbwrla	cy35
+cwmin	cy35
+cwmis	cy35
+cwmni	cy35
+cwmpas	cy35
+cwmpasog	cy35
+cwmpawd	cy35
+cwmwl	cy35 kw4
+cwmwlgrafwr	cy35
+dia	id66 ms66 pt62 ca61 es51 vi47 nl36 hu36 mg35 ga35 la35 de34 it34 en33
+dia a dia	pt12 es3
+dia aicheadh	gd3
+dia aitheas	gd3
+dia aithis	ga22
+dia antes de ontem	pt12
+dia apos dia	pt3
+dia ban dan	vi3
+dia bay	vi3
+dia be	vi3
+dia bheum	gd3
+dia bien	vi3
+dia bisiesto	es3
+dia bixest	ca12
+dia cap thi	vi3
+dia cau	vi3
+dia cd	vi3
+dia chan	vi3
+dia chan hoc	vi3
+dia chat hoc	vi3
+dia chi	vi3
+dia chi thu dien tu	vi3
+dia chinh tri	vi3
+dia chu	vi3
+dia complementari	ca12
+dia cung	vi3
+dia da independencia	gl22 pt3
+dia da mentira	pt12
+dia da nai	gl22
+dia da terra	gl22 pt12
+dia da vitoria	gl22 pt3
+dia dang	vi3
+dia danh	vi3
+dia danh hoc	vi3
+dia dar reiteach	ga22
+dia das bruxas	pt12
+dia das maes	pt3
+dia de acao de gracas	pt3
+dia de accion de gracias	es3
+dia de accion de grazas	gl22
+dia de anos	pt12
+dia de asueto	es3
+dia de defuntos	gl22
+dia de diario	es3
+dia de entre semana	es3
+dia de entresemana	es3
+dia de ferias	pt3
+dia de festa	ca12
+dia de fiesta	es3
+dia de finados	pt12
+dia de la independencia	es3
+dia de la madre	es3
+dia de la mare	ca12
+dia de la tierra	es3
+dia de la victoria	es3
+dia de les animes	ca3
+dia de libranza	es3
+dia de los caidos	es3
+dia de los difuntos	es3
+dia de los enamorados	es3
+dia de los inocentes de abril	es3
+dia de muertos	es3
+dia de pagamento	pt12
+dia de pago	es3
+dia de reis	ca12
+dia de san estevo	gl22
+dia de san valentin	gl22 es3
+dia de sant valenti	ca3
+dia de sao valentim	pt3
+dia de semana	pt12
+dia de todolos santos	gl22
+dia de todos los santos	es3
+dia de todos os santos	pt12
+dia de tolos santos	ast3
+dia de trabalho	pt12
+dia de vigilia de tots sants	ca3
+dia dejunat	ca12
+dia del juicio final	es3
+dia del padre	es3
+dia del pare	ca12
+dia del perdon	es3
+dia del santo	es3
+dia del senor	es3
+dia dels difunts	ca12
+dia dels morts	ca12
+dia depois de amanha	pt3
+dia dhaoibh	ga35
+dia dhuit	ga35
+dia diem	vi3
+dia diem hap dan	vi3
+dia diem quan tam	vi3
+dia disponivel	pt3
+dia do	vi3
+dia do juizo final	pt3
+dia do pai	gl22
+dia do senhor	pt12
+dia do trabalhador	pt12
+dia do traballo	gl22
+dia don	vi3
+dia dos fieis defuntos	pt3
+dia dos mortos	pt12
+dia dos namorados	gl22 pt12
+dia dos pais	pt12
+dia du	vi3
+dia e noite	pt12
+dia feiner	ca12
+dia feriado	es3
+dia feriat	ca12
+dia festivo	gl22 es3
+dia habil	es3
+dia hao	vi3
+dia hat	vi3
+dia hinh	vi3
+dia hinh hoc	vi3
+dia hoa hoc	vi3
+dia intercalar	es3
+dia internacional da muller	gl22
+dia internacional de la mujer	es3
+dia khai hoa	vi3
+dia khong gian	vi3
+dia khu	vi3
+dia laborable	gl22 es12 ca12
+dia laboral	es3
+dia leat	gd4
+dia li hoc	vi3
+dia li khong gian	vi3
+dia libre	es3
+dia linn	ga35
+dia lliure	ca12
+dia luain	sga3
+dia luna	pap4
+dia ly hoc	vi3
+dia ly khong gian	vi3
+dia ly sinh hoc	vi3
+dia mao	vi3
+dia mao hoc	vi3
+dia mem	vi3
+dia mhaslachadh	gd3
+dia nacional	gl22 es3
+dia nem	vi3
+dia nem the thao	vi3
+dia nguc	vi3
+dia nhac	vi3
+dia nhiet	vi3
+dia oc	vi3
+dia oc vien	vi3
+dia onomastic	ca3
+dia onomastico	pt3
+dia phuong	vi3
+dia phuong chi	vi3
+dia quang	vi3
+dia quyen	vi3
+dia rason	pap4
+dia recuperatorio	es3
+dia santo	gl22
+dia si, dia tambien	es3
+dia solar	gl22 es3
+dia solto	gl22
+dia tang	vi3
+dia than	vi3
+dia the	vi3
+dia tras dia	es3
+dia trau	vi3
+dia trung hai	vi3
+dia tsy manina	mg35
+dia util	es3 pt3
+dia vi	vi3
+dia y	vi3
+dia y noche	es3
+dia's muire dhaoibh	ga35
+dia's muire dhuit	ga35
+dia1	hak35
+diaari	fi26
+diaavulu	kl4
+diab	vo4
+diabaasi	fi12
+diabadikan	id26 ms23
+diabaikan	id32 ms31
+diabalan	vo3
+diabarzh	br4
+diabarzhiad	br4
+diabasa	es26
+diabase	fr26
+diabaso	io4
+diabaz	pl12 ro12
+diabbeti	scn4
+diabe	kea4
+diabel	pl26
+diabel morski	pl3
+diabel tasmanski	pl3
+diabelek	pl13
+diabelski	pl29
+diabelski mlyn	pl3
+diabelstwo	pl26
+diabet	ro37 sq35 vo4
+diabet zaharat	ro12
+diabeta	lv12 oc3
+diabete	it38 eu35 gl35 pt26 fr24 ia4 tet4 nrf3
+diabete insipide	fr3
+diabete insipido	it12
+diabete mellito	it12
+diabete sucre	fr3
+diabeteksen	fi27
+diabetes	id43 en42 de39 da39 sv39 no39 fi39 es38 pt37 nl37 sk37 cs33 hu30 tl29
+diabetes insipida	es3
+diabetes insipidus	id12
+diabetes materna	es3
+diabetes melito	pt12
+diabetes melitus	id12
+diabetes mellitus	la35 es12 de12 sv12 fi12 ast4 pam4
+diabetes parental	es3
+diabetes paterna	es3
+diabetes tipe 1	id12
+diabetes tipe 2	id12
+diabetesz	hu3
+diabeti	oc3
+diabetiker	sv23
+diabetis	ca38 es26
+diabetis mellitus	ca12
+diabeto	eo35
+diabetologico	es3
+diabetului	ro24
+diabhal	ga35
+diabhal tasmanach	ga22 gd4
+diabhlai	ga22
+diabhlaiocht	ga22
+diabierna	pap4
+diabildsprojektor	sv12
+diabinho	pt26
+diabla	sk27 pl17
+diablatko	pl3
+diable	fr43 ca39 frm4 oc4 pro4 pl3
+diable de mer	fr12
+diable de tasmania	ca3
+diable de tasmanie	fr12
+diables	ca41 fr25
+diablet	ca12
+diableto	eo35 io4
+diabli wiedza	pl3
+diablica	pl26
+diablillo	es26
+diablito	es26
+diablo	es44 eo35 en33 tl28 pl25 sv23 ms22 id22 da21 vi21 no21 ca13 io4
+diablo de tasmania	es12
+diablos	es38
+diablotin	fr26
+diablu	ast4 pam4
+diablura	es26
+diabluras	es26
+diabo	pt43 gl35
+diabo da tasmania	pt3
+diabol	sk39
+diabol tasmansky	sk3
+diabolico	it33
+diaboliczny	pl26
+diabolique	fr34
+diabolisation	fr26
+diaboliser	fr26
+diabolizar	es12
+diabolizowac	pl3
+diabolka	cs26
+diabolo	fr26 it26 pl26 nl26 fi26 es13 ca13 tr12 ro12 ia4 pt3
+diabolo de tasmania	ia4
+diabolullus	la35
+diabolus	la35
+diabos	pt37
+diabrete	pt26
+diabu	kea4
+diabulu	sc3
+diaca	ca26
+diacetil	pt12 hu12
+diacetile	it26
+diacetilo	es26
+diacetyl	de26 sk12
+diacetyle	fr13
+diacetylmorphine	fr3
+diachos	cy35
+diachronicka jazykoveda	sk3
+diachroniczny	pl12
+diachroniese taalkunde	af35
+diachronique	fr26
+diachronisch	de12
+diachronni	cs13
+diachronni lingvistika	cs3
+diachroon	nl12
+diacon	ro36 ang4
+diaconescu	ro28
+diaconesse	fr26
+diaconie	nl26
+diacono	it34 pt17 es16 ia4
+diaconu	ro29
+diaconul	ro24
+diaconus	la35
+diacre	fr32 nrf4
+diacritic	ca13 ro12
+diacritico	es13
+diacritique	fr26
+diacronic	ca13 ro12
+diacronico	it26 es13 pt13 an4
+diada	ca45 pl26 bar4
+diadakan	id37 ms33
+diadakannya	id25
+diadal	hu32
+diadalenek	hu3
+diadaliv	hu3
+diadalmas	hu30
+diadalmenet	hu12
+diadaptasi	id26
+diade	it26 pt13
+diadeemi	fi26
+diadeemisifaka	fi12
+diadem	sv26
+diadema	es30 pt22
+diademine sifaka	lt3
+diademo	eo35
+diademsifaka	de12 sv12
+diademszifaka	hu3
+diades	ca22
+diadhachd	gd4
+diadili	id28 ms27
+diado	olo3
+diadomingu	pap4
+diadopsi	id29 ms21
+diadoru	sdn3
+diadu	id23
+diaduk	id25
+diaelodi	cy35
+diaeresis	la35
+diaes	br4
+diaet	da21
+diaeta	la35
+diaf	bar4
+diafana	eo35
+diafano	it26 es13 pt13
+diafisi	it26
+diafisis	es13
+diafiza	ro3
+diafn	bar4
+diafol	cy35
+diafragma	et35 uz35 ug35 lt35 id33 pt32 es31 ca31 nl26 sv26 ms12 hu12 sk12 lv12
+diafragme	sq22
+diafragmo	eo35
+diaframma	it33
+diafraqma	az35
+diafyysi	fi12
+diafyza	cs3
+diaga	zai4
+diagaire	ga35
+diaganta	ga35
+diagasuil	ga22
+diagihkan	ms22
+diagnois	ga22
+diagnoos	et35
+diagnoosi	fi38
+diagnoosin	fi28
+diagnos	sv41
+diagnosa	id26 kw4
+diagnosans	kw4
+diagnose	de42 nl40 no40 da39 gl35 en34 fr26 pt26 tl24 nn4 ia4
+diagnosen	no28 da27 sv26
+diagnoser	no27 sv27
+diagnosi	it42 ca32
+diagnosi differenziale	it12
+diagnosis	en42 id39 ms36 tl27 es27 ia4
+diagnosis banding	id12
+diagnosis diferensial	id12
+diagnosis kerja	id12
+diagnosis pembanding	id12
+diagnosoida	fi30
+diagnosointi	fi28
+diagnostic	fr42 ro41 en38 ca28 tl25
+diagnostic differentiel	fr3
+diagnostica	it24 ro12
+diagnosticada	pt23
+diagnosticado	pt26
+diagnosticar	ca36 gl35 es32 pt30 ast4 ia4
+diagnosticare	it30
+diagnosticarea	ro24
+diagnosticat	ro26 ca21
+diagnosticata	ro11
+diagnosticato	it24
+diagnosticats	ca21
+diagnosticera	sv26
+diagnosticere	da12
+diagnosticeren	nl26
+diagnosticeret	da25
+diagnosticering	da12
+diagnosticet	lv3
+diagnosticke	sk12
+diagnostico	la35 es29 pt29 it23
+diagnostico diferencial	es3 pt3
+diagnosticos	es10 pt10
+diagnostics	en32 fr22 ca10
+diagnosticul	ro29
+diagnostiek	nl21
+diagnostiikka	fi29
+diagnostik	de37 sv29 ms26 id23
+diagnostika	lt30 sk29 lv24
+diagnostikas	lv28
+diagnostike	sk25
+diagnostikk	no20
+diagnostikos	lt29
+diagnostikovat	cs29
+diagnostiku	sk26
+diagnostique	fr23
+diagnostiquer	fr31
+diagnostiques	fr27
+diagnostisera	sv27
+diagnostisere	no28
+diagnostisert	no23
+diagnostizeieren	lb3
+diagnostizieren	de30
+diagnostiziert	de25
+diagnostyka	pl33
+diagnostyka roznicowa	pl3
+diagnosztika	hu31
+diagnosztikai	hu25
+diagnosztizal	hu3
+diagnosztizaltak	hu11
+diagnoz	uz35 tk35
+diagnoz koymaa	gag4
+diagnoza	sl37 pl36 sk25 cs23 ro3
+diagnozar	io4
+diagnoze	lv38 sl27 lt23 sq22 pl12
+diagnozi	eo35 lv25
+diagnozis	hu24
+diagnozo	eo35 sl28 io4
+diagnozowac	pl13
+diagnozu	sk15 cs12
+diagnozy	pl25 sk15
+diagon	ms21
+diagonaal	et35 nl32
+diagonaal lezen	nl12
+diagonaali	fi26
+diagonaalinen	fi26
+diagonal	ca40 es35 gl35 en34 pt33 de30 sv26 id24 ro12 da12 crh4
+diagonala	eo35 ro21 cs13 pl12 sl12
+diagonale	fr34 it33 de31
+diagonali	lv12
+diagonalis	la35
+diagonalni	cs14
+diagonalny	pl12 sk3
+diagonalo	eo35
+diagonios	la35
+diagram	en38 id38 sv36 sq35 af35 da35 sk34 sl34 hu33 pl33 no32 nl31 cs31 tl26
+diagram batang	id12
+diagram hertzsprung russell	id3
+diagram hertzsprunga russella	pl3
+diagram kolowy	pl3
+diagram kotak garis	id12
+diagram lingkar	id12
+diagram pencar	id12
+diagram sebar	id12
+diagram tebar	id12
+diagram venna	pl12
+diagrama	pt36 es36 eu35 gl35 lt35 ca31 ro22
+diagrama barrada	es12
+diagrama columnaria	es12
+diagrama de barras	es12
+diagrama de barres	ca12
+diagrama de blocs	ca12
+diagrama de dispersion	es3
+diagrama de faza	ro3
+diagrama de flujo	es12
+diagrama de flux	ca12
+diagrama de fluxo	pt12
+diagrama de hertzsprung russell	gl22 es3 pt3 ca3
+diagrama de punts i linies	ca3
+diagrama de sectors	ca12
+diagrama de tarta	es12
+diagrama de venn	es12 pt12
+diagramm	de35 et35
+diagramma	uz35 tk35 lv35 it34
+diagramma a torta	it12
+diagramma circolare	it12
+diagramma di eulero venn	it3
+diagramma di flusso	it12
+diagramma hertzsprung russell	la22 it3
+diagrammas	lv25
+diagrammatore	it12
+diagramme	fr34
+diagramme circulaire	fr12
+diagramme de hertzsprung russell	fr3
+diagramme de phase	fr12
+diagramme de venn	fr12
+diagrammer	da22
+diagrammet	sv24 da22 no20
+diagrammi	fi26
+diagramo de hertzsprung russell	eo22
+diah	id26 ms22
+diaheubs	pap4
+diahuebs	pap4
+diail	ga35
+diailigh	ga35
+diaiteiteach	ga22
+diajak	id35 ms28
+diajang	id22
+diajar	ms32 id23
+diajari	id26
+diajarkan	id32 ms26
+diajo	eo22
+diajukan	id32 ms23
+diak	hu32 cs3 din3 dik3
+diak ammo	ilo4
+diakala	gul4
+diakatra	mrw4
+diakbal	hu3
+diake	li4
+diaken	af35 nl32 id12
+diakep	hu3
+diakhir	id27 ms21
+diakhiri	id32 ms24
+diakhitel	hu3
+diaki	kg4
+diakibatkan	id30
+diakja	hu12
+diakjai	hu14
+diakok	hu23
+diakokat	hu12
+diakoknak	hu16
+diakon	de32 no30 sv29 pl26 cs13 id12 da12 sk12 nn4
+diakona	mg35
+diakoni	fi28
+diakonie	de24
+diakonin	de26
+diakono	eo35 tl21
+diakonus	hu3
+diakot	hu12
+diakotthon	hu3
+diakriitiline mark	et22
+diakriittinen merkki	fi12
+diakrit	sv12
+diakrita signo	eo35
+diakriticka znacka	sk3
+diakriticke znamenko	cs3
+diakriticke znamienko	sk3
+diakriticky znak	cs3
+diakriticni znak	sl3
+diakriticno znamenje	sl3
+diakritiko	io4
+diakritikon	de12
+diakritikum	de12
+diakritikus jel	hu12
+diakritilo	eo35
+diakritinis zenklas	lt3
+diakritisch teken	nl12
+diakritisches zeichen	de12
+diakritisk tegn	no12 da12
+diakritiska zime	lv3
+diakritiskt tecken	sv12
+diakron	sv12 da12 hu3
+diakronik	sq35
+diakroninen	fi12
+diakronisk	sv12 da12
+diaks	pl12
+diakses	id36 ms25
+diakszallo	hu3
+diakszerelem	hu3
+diaksztrajk	hu3
+diaktifkan	ms31 id30
+diakui	id36 ms25
+diakuisisi	id22
+dial	en39 cy35 es32 tl28 id26 ms24 kw4 frr4 vec4
+dial am	cy35
+diala	kw4
+dialachtaiocht	ga22
+dialaggd	swg3
+dialah	ms34 id34
+dialakt	gsw3
+dialami	id35 ms32
+dialaminya	ms25 id24
+dialann	ga35
+dialcool	fr12
+diale	io4 wa4
+dialect	nl38 en35 ro31 tl22
+dialectal	gl35 ca34 es26 fr26 ro12 oc4
+dialectcontinuum	nl13
+dialecte	ca34 fr34 frm4 oc3
+dialecten	nl24
+dialectes	ca23 fr23
+dialectic	en27 ca13 ro12
+dialectica	la35 es20 ca19 ro17
+dialectico	gl22 es15
+dialecticus	la35
+dialectiek	nl26
+dialectique	fr33
+dialectisch	nl26
+dialectisch materialisme	nl12
+dialectische gedragstherapie	nl12
+dialecto	es37 gl35 pt26
+dialecto visual	es12
+dialectolog	ro12
+dialectologia	ca26 es13
+dialectologie	fr26 nl26 ro12
+dialectologo	es3
+dialectologue	fr26
+dialectoloxia	gl22
+dialectos	la35 es25
+dialectos jeju	la35
+dialectu	ast4
+dialectus	la35
+dialedd	cy35
+dialeg	ca34 vo4
+dialegs	ca14
+dialek	ms37 id36 af35
+dialekt	no40 de39 sv39 sq35 az35 uz35 tk35 da34 pl29 cs29 sk12 nn4
+dialekt amerykanski jezyka angielskiego	pl3
+dialekt australijski jezyka angielskiego	pl3
+dialekt brytyjski jezyka angielskiego	pl3
+dialekt flamandzki	pl12
+dialekt kulturalny	pl12
+dialekt nankinski	pl3
+dialekt syczuanski	pl3
+dialekt wysokoniemiecki	pl12
+dialekta	eo35 izh4
+dialektal	de26 sv26
+dialektalni	cs3
+dialektalny	pl12
+dialektas	lt12
+dialekte	de24
+dialekten	no29 sv24
+dialektene	no23
+dialekter	no28 sv27
+dialektforschung	de26
+dialektforsking	no12 nn4
+dialektforskning	sv12 no12 da12
+dialekticky	cs13 sk3
+dialekticni materializem	sl3
+dialektiikka	fi26
+dialektik	de34 sv26 id12 ms12 da12
+dialektika	cs26 id12 lv12
+dialektika materiismo	eo35
+dialektiko	eo35
+dialektikus materializmus	hu12
+dialektikus viselkedesterapia	hu3
+dialektinen	fi26
+dialektinen kayttaytymisterapia	fi3
+dialektinen materialismi	fi12
+dialektis	id12
+dialektisch	de26
+dialektisch behaviorale therapie	de3
+dialektische verhaltenstherapie	de12
+dialektischer materialismus	de12
+dialektisk beteendeterapi	sv12
+dialektkontinuum	de26 fy4
+dialektni	cs3
+dialekto	eu35 eo35 io4 lad4
+dialekto continuum	eu22
+dialektolog	pl12 cs12
+dialektologi	no12 da12 fi12 nn4
+dialektologia	pl26 fi12 hu3 sk3
+dialektologie	af35 de26 cs12
+dialektologija	lt12 sl12 dsb4 hsb4 lv3
+dialektologiya	az35 uz35
+dialektoloogia	et35
+dialektowy	pl12
+dialekts	lv12
+dialektus	hu12
+dialektuskontinuum	hu12
+dialektyczny	pl26
+dialektyka	pl26
+dialet	lmo3 rgn3
+dialetal	pt26
+dialetica	pt20 rgn3
+dialetico	pt13
+dialeto	pt35 mwl4 vec3
+dialeto visual	pt12
+dialetolog	rgn3
+dialetologeja	rgn3
+dialetologi	rgn3
+dialetologia	pt26
+dialetologista	pt12
+dialetologo	pt3
+dialetos	pt23
+dialett	lmo4
+dialettale	it34
+dialetti	it28
+dialettica	it36
+dialettico	it30
+dialetto	it43
+dialetto di jeju	it12
+dialettologia	it26
+dialettologo	it26
+dialettu	scn4
+dialeutal	ast4
+dialeutica	ast3
+dialeutu	ast4 ext4
+dialgar	cy35
+dialhwedha	kw4
+dialiektik	is3
+dialihkan	id29 ms27
+dialiri	id22
+dialirkan	id23
+dialisato	es12
+dialise	pt15
+dialisi	it32 ca13 rgn3
+dialisis	es17 id12 ms12
+dialisis peritoneal	id12 es3
+dializa	pl26 ro19
+dializa otrzewnowa	pl12
+dializar	es12
+dializer	rgn3
+dializis	hu3
+dialkove	sk16
+dialkove ovladanie	sk3
+dialkove snimanie	sk3
+dialkovo	sk13
+dialkovy	sk23
+dialkovy ovladac	sk3
+dialku	sk16
+dialky	sk17
+diall	enm4 pau4
+dialla	kw4
+diallaid	gd4
+diallait	ga35
+diallas	ga35
+diallo	en24 fr23
+diallos	kw4
+dialnic	sk14
+dialnica	sk24
+dialnice	sk19
+dialnici	sk17
+dialnicu	sk15
+dialo	sk30
+dialog	da46 ms44 id43 ro43 no43 de43 sv42 pl41 sl40 cs39 sq35 uz35 tk35 en35
+dialoga	lv28 sl26 se4 lij3
+dialogar	es36 pt25 ca24
+dialogare	it25
+dialogas	lt37
+dialogbox	de26
+dialoge	de27
+dialogen	no24 sv23 da23 nl22
+dialogfeld	de26
+dialogfenster	de26
+dialoghi	it30
+dialogi	fi37 pl27
+dialogia	fi26
+dialogo	it45 es32 pt31 lt26 gl22
+dialogos	pt16 es15
+dialogrobot	sv12
+dialogruta	sv26
+dialogs	lv38
+dialogu	pl31 cs27 lv25 sl25 sk15
+dialogue	fr44 en43 tl26 frm4
+dialoguer	fr24
+dialogues	en32 fr28
+dialogueur	fr12
+dialogul	ro28
+dialogului	ro25
+dialoguri	ro27
+dialogurile	ro24
+dialogus	la35
+dialogy	cs25 sk14
+dialokasikan	id26
+dialon	cy35
+dialoog	nl41 et35
+dialoq	az35
+dialu	ms27
+dialugher	rgn3
+dialysat	fr26
+dialyse	de30 fr29 nl28 no26 nn4
+dialysegerat	de13
+dialyser	fr12
+dialysis	la35 en33
+dialyysi	fi26
+dialyysilaite	fi12
+dialyza	cs13 sk3
+diam	ms57 id54
+diam diam ubi berisi, diam diam besi berkarat	ms3
+diam itu emas	id12
+diam panjava	mg22
+diam1	hak35
+diam3	hak35
+diam5	hak35
+diamaint	ga35
+diamalkan	ms35 id23
+diaman	ln4
+diamanahkan	ms25
+diamankan	id31
+diamant	fr40 nl39 ro39 da38 sl38 sk37 cs36 ca36 de35 sv35 sq35 af35 ga35 no35
+diamant brut	ro12
+diamant de conflit	fr12
+diamanta	rom4
+diamante	pt40 es38 it38 eu35 gl35 ro28 tl23 ast4 ia4 vec4
+diamante bruto	es12
+diamante de conflicto	es12
+diamante de conflito	pt12
+diamante de guerra	pt12
+diamante de sangre	es12
+diamante de sangue	pt12
+diamante en bruto	es12
+diamante quente	pt12
+diamanten	nl27 de27
+diamanter	da27 no25 sv24
+diamantes	es38 gl35 pt30
+diamantfasan	de12
+diamanti	eo35 it29 sl27 scn4
+diamantina	pt23
+diamantino	es26
+diamanto	eo35
+diamantov	sl25
+diamantovy	cs18
+diamantring	de26 sv26 no26 da12 nn4
+diamants	ca36 fr28
+diamantul	ro24
+diamantur	fo4
+diamanty	sk27 cs27
+diamargareton	fro4
+diamati	id29
+diamba	kmb4 kg4 ln4
+diambil	id41 ms40
+diambilnya	id22
+diamcan	cy35
+diamedr	cy35
+diameeter	et35
+diament	pl34
+diamentowe gody	pl12
+diamentowy	pl27
+diamenty	pl27
+diametar	rgn3
+diameter	en41 da40 id40 nl39 sv38 no36 ms32 de26 tl23 nn4 li4
+diameti	srn4
+diametr	az35
+diametra	lv27
+diametraal tegengesteld	nl12
+diametral motsats	sv12 no12
+diametral motsetning	no12
+diametrale	it26
+diametralement opposes	fr3
+diametralnie	pl24
+diametras	lt36
+diametre	fr29 ca25 nrf3
+diametro	it42 eu35 eo35 es27 pt26 lt26 gl22 io4 ia4
+diametros	la35
+diametrs	lv41
+diametru	ro40 lv26 ast3
+diametrul	ro30
+diameuga	gd4
+diamhasla	ga35
+diamhaslaigh	ga35
+diamine	it37
+diamkan	ms27 id25
+diamlah	ms35 id22
+diamo	it33
+diamod	cy35
+diamodol	cy35
+diamond	en44 sv38 ms30 tl29 fi28 id28 vi28 sk27 hu27 el27 nl27 ro26 tr26 da26
+diamondra	mg35
+diamonds	en40 ms23
+diamorphine	fr12
+diampuni	id25 ms23
+diampunkan	ms23
+diamwys	cy35
+diamzeret	br4
+dian	id42 ga35 ms32 en26 gd4 dtp4 mel4 sga3
+dian a frances spencer	pms3
+dian amhairc	gd3
+dian amharc	gd3
+dian bhriathrach	gd3
+dian ruith	gd3
+dian shiji	sjo4
+dian thograch	gd3
+diana	pt42 es41 it41 nl41 ca40 da40 en40 de39 pl39 cs38 fr38 sv38 no37 et35
+dianad	hil4
+dianalisis	id25 ms22
+dianas	lv12
+dianc	cy35
+diancam	ms28 id27
+dianche	es12
+diandaikan	ms22
+diandalkan	id30
+diandong bang	mjg4
+diane	fr40 en38 is30 ro29 sl28 tr28 ms27 tl27 hu27 sk26 id26 vi26 pt26 pl25
+diangen	cy35
+dianggap	id42 ms38
+dianggapnya	id24
+dianggarkan	ms25
+dianghenraid	cy35
+dianghlasail	ga22
+diangkat	id36 ms30
+diangkut	id27 ms25
+diangz	pcc4
+diani	sk12
+diania	sk30
+dianiaya	id25 ms23
+dianie	sk30
+dianjurkan	ms29 id29
+diank	kw4
+dianke	mjg4
+dianli	mjg4
+dianne	en30 tl24
+diannedh	kw4
+dianno	wuh4
+diannod	cy35
+diano	it28 gl22
+diano de tasmania	gl22
+dianowi	kw4
+dianq	pcc4
+dianqhuaq	pcc4
+dianqnaoj	pcc4
+dianqyinj	pcc4
+dianshe	wuh4
+diant	dlm4 sga4 vo4
+diantar	id28
+diantara	id38 ms36
+diantaranya	id38 ms23
+diantarkan	id22
+diante	pt39
+diante de	pt12
+dianteira	gl35 pt35
+dianteiro	gl35
+diantel	kw4
+dianthus	th35 es26 fr26 de26 it26 pl26 pt12 hu12 sk12
+dianthus caryophyllus	th35 es12 fr12 pt12 de12 it12 pl12 hu12 sk12
+dianti	kea4
+dianto	eo35
+diantre	es26
+dianu	ast3
+dianu de tasmania	ast3
+dianugerahi	ms25 id25
+dianugerahkan	ms27 id22
+dianut	id26
+dianya	id22
+dianzi	it26
+diao	lij4
+diaol	vec4
+diaolo	vec4
+diaorang	ms23
+diaoul tasmania	br4
+diaoyu inseln	de3
+diaoyutai inseln	de3
+diaozili	mjg4
+diap7	hak35
+diaparo	st4
+diapasao	pt14
+diapaso	ca13
+diapason	fr31 it27 es13 zza4 rgn3
+diapazon	sq35 pl12 ro12
+diapazona	lv25
+diapazono	eo35 io4
+diapazons	lv26
+diaper	en35 tl24
+diaphane	fr26
+diaphonie	fr26
+diaphragma	de26
+diaphragme	fr30
+diaphragme pelvien	fr12
+diaphyse	fr26
+diapit	id23 ms22
+diaplikasikan	id26 ms25
+diapo	fr26
+diapositiivi	fi12
+diapositiva	gl35 es27 it27 ca26
+diapositive	fr26
+diapositivo	pt26
+diapozitiv	ro12 sl12
+diapozytyw	pl12
+diapresiasi	id24
+diaproiector	ro12
+diaproiettore	it12
+diaprojector	nl26
+diaprojektor	de26 sv12
+diaprojektori	fi26
+diapusitiva	rgn3
+diaqnoz	az35
+diaqram	az35
+diar	cs21
+diara	ceb4
+diaraesis	srn4
+diarah	ms28
+diarahkan	ms33 id31
+diarak	id22
+diarason	pap4
+diarc'hen	br4
+diardaoin	gd4
+diardaoin a' bhrochain mhoir	gd3
+diare	id38 sq35 no20 da12 pdt4
+diarea	ms12 cs12 lad4 rm4
+diaree	ro36
+diarek	mkj4
+diareo	eo35 io4
+diarese	de13
+diaresis	id12 de3
+diarfogi	cy35
+diargeles	kw4
+diarghen	kw4
+diarhebion	cy35
+diari	ca51 ms40 it26 id12 dtp4
+diari oficial	ca12
+diaria	es42 pt29 ca19
+diariament	ca26
+diariamente	pt44 es40 gl35 pap4
+diarias	es30 pt17
+diaries	en36 pt26 ms25 tl24 ca15
+diario	es50 it43 pt35 gl35 ca26 en26 io4 ia4 pap4 mzh4
+diario de viagem	pt3
+diario del pueblo	es12
+diario in rete	it12
+diario intimo	it12
+diario oficial	es12 pt3
+diario online	it12
+diario personal	es12
+diarios	es34 pt18
+diaris	ca37
+diariu	ast4
+diarium	la35
+diariusz	pl26
+diarn	cim4 mhn4
+diarndle	cim4
+diaro	bbn4
+diaroglau	cy35
+diaroglydd	cy35
+diarre	da31 sv21
+diarrea	es37 it36 gl35 ca35 rm4 oc3
+diarrea del viajero	es12
+diarree	nl36 af35
+diarreia	pt34
+diarreya	az35
+diarrhee	fr21 nrf3
+diarrho	de13
+diarrhoe	de26
+diarria	sga3 scn3
+diarrie	frm4
+diartikan	id32
+diartrosi	it12
+diarv	kw4
+diary	en41 tl29 id29 ms26 nl23 it23 ko22
+dias	pt58 es44 ga35 da32 sl30 en29 ca25 gl22 id22 sga4
+dias disponibles	es3
+diasabra	pap4
+diasah	id22 ms21
+diasak	ms20
+diasami	id12
+diasaskan	ms22
+diascoop	nl12
+diascopio	it12
+diasetyyli	fi26
+diasingkan	ms29 id26
+diaskellek	kw4
+diasorkna	kw4
+diasper	lmo4
+diaspora	eu35 fr35 en34 id33 tr32 it32 de32 nl31 ro29 pl27 cs26 sv26 no26 fi26
+diasporaa	et35
+diaspore	sq22
+diasporo	eo35
+diaspro	it26 es12
+diastasi	it26
+diastaza	pl12
+diastola	ro3
+diastole	la35 de26 it26 es13 pt13 no12 nn4
+diastolinen verenpaine	fi12
+diastro	dlm4
+diastrofismo	it12
+diasuh	id24 ms22
+diasumsikan	id25
+diaswonvos	kw4
+diaszpora	hu3
+diat	de26 sk18 ksd4
+diatas	id40 ms36
+diatasi	id28 ms28
+diatasnya	id26 ms21
+diatek nulik	vo4
+diatek vonik	vo3
+diaten	de11
+diatesi	it26
+diatesi attiva	it12
+diatesi passiva	it12
+diatesis	es13
+diatetik	de13
+diateza activa	ro3
+diateza pasiva	ro3
+diateze pesore	sq22
+diateze veprore	sq22
+diathad	gd4
+diatim	la35
+diatomacea	pt13
+diatome	de12
+diatomea	gl35 es26 it26 ca12 oc4
+diatomea tero	eo35
+diatomee	fr13 nl12 ro12
+diatomeenerde	de12
+diatomit	de12 pl12 hu12 sk12
+diatomita	es26 ca12
+diatomite	fr26 pt12 it12
+diatomito	eo35 pt26
+diatremun	dlm4
+diatriba	it31 es27
+diatribe	fr28 pt26 en26
+diatsepaami	fi26
+diatur	id36 ms32
+diaturkan	ms25
+diau	iba4
+diau1	hak35
+diau2	hak35
+diau3	hak35
+diau5	hak35
+diau6	hak35
+diaul	dlm4 fur4
+diaulo	vec3
+diaulu	sc3
+diav	mww4
+diav rawg	mww4
+diavel	rm4
+diavol	ro38
+diavol tasmanian	ro12
+diavoleria	it26
+diavoletto	it26
+diavoletto di maxwell	it12
+diavoli	it24
+diavolo	it44 es3 vec3
+diavolo della tasmania	it12
+diavolo nero	it12
+diavolo orsino	it12
+diavolul	ro42
+diavolului	ro30
+diavule	co4
+diavulu	sc3 scn3
+diaw	kha4
+diawal	id28
+diawali	id34
+diawasi	id29 ms27
+diawetkan	id23
+diay	ilo4
+diaz	en36 tl31 is30 es28 ms28 it28 pt27 ro27 ca26 id26 sl25 da25 vi24 fr24
+diazad	br4
+diazepam	en26 es26 pt26 de26 pl26 nl26 fr13 tr12 ro12 hu3
+diazepamas	lt12
+diazepine	fr3
+diazezadur	br4
+diazina	es12
+diazot monoksit	tr12
+dŋdiŋ	tbc4
+dɔchi	vai4
+gə la za ra	abq4
+gɨmɨlʸ	tkr4
+jjy	ii4
+jjy gux	ii4
+jjy jix	ii4
+jjy qox	ii4
+jjy rex	ii4
+jjy sux	ii4
+jjy yyx	ii4
+jjyp	ii4
+jjyp lup	ii4
+jjyp mu	ii4
+jjyt	ii4
+jjyt hxop	ii4
+jjyx	ii4
+jjyx ba	ii4
+jjyx dur	ii4
+jjyx ga	ii4
+jjyx gur	ii4
+jjyx hlo	ii4
+jjyx hmy	ii4
+jjyx jji	ii4
+jjyx ly	ii4
+jjyx nyi jjy yix	ii4
+jjyx qo	ii4
+jjyx zzi	ii4
+kʰʊm²⁴	zyg4
+l'echapper belle	fr3
+l'eclon	xno3 nrf3
+l'ecuador	ast4
+l'eedi	tli3
+l'eiw	tli3
+l'eix	tli3
+l'elephant dans la piece	fr3
+l'elisir di lunga vita	it3
+l'emporter	fr12
+l'endema	ca3
+l'endeman	oc4
+l'enfer est pave de bonnes intentions	fr3
+l'ennemi de mon ennemi est mon ami	fr3
+l'erba del vicino e sempre piu verde	it3
+l'erreur est humaine	fr12
+l'erythree	fr3
+l'espace d'un instant	fr12
+l'esprit est prompt, mais la chair est faible	fr12
+l'etranger	fr3
+l'evidence meme	fr3
+mo6	yue35 hak35
+npwp	id22
+obkash	uz35
+obklad	cs33 sk25
+obkladac	cs13
+obkladacka	cs3
+obkliceni	cs23
+obklicit	cs15
+obklicovat	cs13
+obklopen	cs27
+obklopena	sk13
+obklopene	sk13
+obklopeny	sk15
+obklopit	cs27
+obklopuje	sk28 cs26
+obklopuju	sk13
+obklucenie	sk3
+obkolili	sl25
+obkroza	sl13
+obkrozajo	sl14
+obkrozen	sl14
+obkɬnitːub	aqc4
+psv	nl32 ms29 en28 hu27 id25
+qej	mww4
+shi	sq35 ha35 ug35 en35 ms32 id31 ja30 tr27 ro27 vi25 da24 es23 ca23 it23
+shi kəskabe	knc4
+shi motabe	knc3
+shi tao	de12
+shi tsw	cy35
+shi tzu	pt12
+shi yoeuh	acn4
+shi'a'ayl	ssf4
+shi'aad	nv3
+shi'athon	guw4
+shi'eryue	fr3
+shi'eta	beq4
+shi'iilnii'	nv3
+shi'mana	mch4
+shi1	hak35
+shi2	hak35
+shi3	hak35
+shi5	hak35
+shi6	hak35
+shi7el ba	tzo4
+shia	en35 sv33 tl25 da12 njh4 zdj4
+shiaght	gv4
+shiaght peccaghyn baasoiley	gv4
+shiaghtin	gv4
+shiaghtinane	gv4
+shiaghtoo	gv4
+shiaraɓu	zdj4
+shiartanse	gv4
+shiatsu	es26 fr26 de26 it26 fi26
+shiauill	gv4
+shiaull	gv4
+shiaulley	gv4
+shiaulteyr	gv4
+shib	rmy4
+shiba	sw35 fr26 de26 ja26 sv26 en26
+shibai	hwc4
+shibaraku	ja12
+shibaru	ja12
+shibashiba	ja12
+shibata	ms22
+shibber	gv4
+shibe	ja12
+shibia	luy4
+shibireru	ja12
+shibiri	sw35
+shibirtqi	kaa3
+shibisha	sw22
+shibnelal	tzo4
+shibomu	ja12
+shibori	ja12
+shiboriki	ja12
+shiboru	ja12
+shibu	ja26
+shibui	ja12
+shibun	kha4
+shiburu	ja12
+shibuya	en27 it26 pl26 ms22
+shibwns	cy35
+shibwnsyn	cy35
+shicanyachina	qvi4
+shichahai	sv12
+shichi	ja12
+shichimi	de12
+shickyr	gv4
+shickyree	gv4
+shicra	es12
+shid	so35 apw4
+shid reˮ	lsi4
+shid'	mhx4
+shida	sw35 ha35
+shidaa	gaa4
+shiddat	uz35
+shiddatli	uz35
+shiddetlik	ug35
+shiddetlik dolqundek etilmaq	ug22
+shidiekuni	mjg4
+shidine'e	nv3
+shido	es26
+shidun	sce4
+shie	kix3
+shiek	jam4
+shiekauh khuvie	kix3
+shiekauhkheu	kix3
+shiela	tl24
+shield	en43 ms29 tl28 id28 vi27 lv27 ro25 de25 nl24 da24 pt24 it23 fr23 es22
+shifarantsa	swb4
+shifer	sq22
+shifo	uz35
+shifokor	uz35
+shifoxona	uz35
+shift	en46 id38 uz35 nl34 de33 pt32 da30 fi30 fr30 tl29 ms27 hu25 ko23 fa23
+shift nappain	fi3
+shift tusu	tr3
+shifta	ha35
+shifti	sw35
+shifttast	da12
+shifttaste	de12
+shifu	fr26 de26
+shiga	pl26
+shigaa	kac4
+shigarami	ja12
+shigatse	pl12
+shigelloosi	fi26
+shigellose	fr12 nl12
+shigellosi	it12
+shigelosis	es26
+shigeru	ja26 en24
+shigeshi	ja12
+shigi	ja12
+shigjetar	sq35
+shigjetari	sq35
+shigjete	sq22
+shigra	es12 qvi4
+shigunguli sha nolifoki	sbp4
+shih	en30 acn4 tfn4 yim4 ncb3 dgr3 nmy3 sjs3
+shih shih	acn4
+shih tzu	fr12 vi12 pl12 fi12 pt3 cs3
+shihab	id26 ms22
+shihemi me vone	sq22
+shihemi neser	sq22
+shihezi	de12
+shihkanch	unm3
+shihui	es12
+shii	ja26 ha22 nv3 apw3
+shii ... shiizhii	apj3
+shiia	fi26
+shiialainen	fi26
+shiialaisuus	fi12
+shiichu ewuttu	mch3
+shiigo sha ninadaah	nv3
+shiima	sid4
+shiina	ja26
+shiinaha	so35
+shiing shen chern	de3
+shiipa	cro3
+shiipaachi	cro3
+shiiru	ja12
+shiisuru	ja12
+shiit	da12
+shiita	es26
+shiitake	es26 fr26 pt26 de26 it26 pl26 nl26 sv26 fi26 jv4
+shiitisk	sv26 da12
+shiix	ssy4
+shiiy	uz35
+shij	sq35
+shije	sq35
+shijh	wa4
+shijhinme	wa4
+shiji	de12
+shijiazhuang	de26 pl26 fi26
+shijim	dta4
+shijoj	sq35
+shijpa	ccc4
+shijshem	sq22
+shijshi	qvi4
+shik	ms28 id23
+shik'	tzo3
+shik' satil	tzo3
+shik'ei doo shidine'e, atahaasiiloo	nv3
+shika	sw35 ja26
+shika hatamu	sw35
+shikaa'goo	nv3
+shikaago	so35
+shikabane	ja12
+shikak	moe3
+shikal	ppl3
+shikama	sw35
+shikamaru	ms28
+shikameru	ja12
+shikaredomo	ja12
+shikari	ja12
+shikaru	ja12
+shikashite	ja12
+shikast	uz35
+shikatdei	kha4
+shikaɓwe	wlc4
+shikechomalo	ccc3
+shikechpalo	ccc4
+shikee	om4
+shiki	ja26 en24
+shiki hech	unm3
+shikii	ja12
+shikilia	sw35
+shikimi	ja12
+shikimisaure	de3
+shikimisyra	sv12
+shikiri	ja12
+shikirini	ja12
+shikiru	ja12
+shikiwara	ja12
+shikoi	swb4
+shikoj	sq35
+shikoku	fr26 de26 fi26 tr12
+shikome	ja12
+shikor	uz35
+shikoro	ja12
+shikoushite	ja12
+shikoyat	uz35
+shikra	it12
+shiksh	chn4
+shiksha	hi24
+shiktal	ppl4
+shiku	ja12
+shikuan	moe4
+shikues	sq35
+shikuteu	moe4
+shikwsu	unm4
+shil	ms21 rmy4
+shil gonltee naniyage	apw3
+shila	ms27 cic4 cho4 ibl4 tfn4 tzo4 knc3
+shilaah	nv3
+shilah	nv4
+shilajit	fi12
+shilaklak	cho4
+shilan	bsk4
+shilan baktə	knc4
+shilares	sq22
+shilarth	sq35
+shild	enm4
+shildir shildir	ug22
+shildo	io4
+shildy	enm4
+shile	sbp4
+shileti	ccc4
+shilfa	sco4
+shilfie	sco4
+shili	mg35 lu4 mfe4 rn4
+shilii	sg3
+shilili	cic4
+shilin	so35 de26
+shilingi	sw35
+shilji	rup4
+shilla	knc3
+shilla shitibe	knc3
+shillagon	gv4
+shilleen	yol4
+shillie	sco4
+shillin	sco4
+shilling	en32 no29 nl28 fr26 sv26 nn4
+shilliq	uz35
+shilliq qurt	uz35
+shilliqqurt	uz35
+shillish	gv4
+shilmii	om4
+shilowa	zun4
+shilowu	knc3
+shilta	uz35
+shiltoki	ccc4
+shilukwa	cho4
+shilvi	uz35
+shim	uz35 en27 ms27 id24 kr4 zza4 knc3
+shim shibe	knc3
+shim1	hak35
+shim3	hak35
+shim5	hak35
+shim6	hak35
+shima	rw35 ja26 ms23
+shimada	ms21 mch4
+shimalo	knc3
+shimane	pl12
+shimano	en26 nl22
+shimaru	ja12
+shimbir	so35
+shimbir badeed	so35
+shimbiro	om4
+shimbwangan	laa4
+shimca	ssy4
+shimenshi	unm3
+shimeri	ja12
+shimeru	ja12
+shimeshi	ja12
+shimesu	ja12
+shimi	ja12 qvi4 qu4
+shimiru	ja12
+shimiwataru	ja12
+shimizi	sw35
+shimla	pt26 de26
+shimmeadragh	gv4
+shimmer	en30 yol4
+shimmereen	yol4
+shimo	sw35 ja26
+shimo jeusi	sw35
+shimobe	ja12
+shimol	uz35 bhh4
+shimoliy afrika	uz35
+shimoliy amerika	uz35
+shimoliy amerika – aqsh va kanada	uz35
+shimoliy atlantika shartnomasining tashkiloti	uz35
+shimoliy dengiz	uz35
+shimoliy irlandiya	uz35
+shimoliy kipr	uz35
+shimoliy koreya	uz35
+shimoliy makedoniya	uz35
+shimoliy mariana orollari	uz35
+shimoliy muz okeani	uz35
+shimoliy yevropa	uz35
+shimon peres	scn4
+shimoto	ja12
+shimshir	sq35 rup4
+shimu	ja12 mpi4
+shin	en37 ms36 ha35 id34 ja31 tr29 vi27 it26 tl26 es25 ro25 pl25 pt23 ca23
+shin durisliq	kaa3
+shin thu	gd4
+shin'g'is xan	kaa3
+shin1	hak35
+shin2	hak35
+shin3	hak35
+shin5	hak35
+shin6	hak35
+shina	sw35 uz35 ja26 sbp4 sg3
+shinagawa	de26 pl26
+shinaldzidi	nv3
+shinara	ce4
+shinare	tl22
+shinayaka	ja12
+shinc	gv4
+shinchi	qvi4
+shinda	sw35
+shindano	sw35
+shinder	sq22
+shindi	sn4
+shindra	swb4
+shine	en42 tl34 da25 ms25 nl24 id24 ko23 vi23 nmg4 lu4
+shinear	fr12
+shinee	tl28 id27 ms21
+shing	ug35 en27 duu4 rmy4 yim4
+shing mun fluss	de3
+shing tung yau	de3
+shing'reu	duu4
+shinga	rw35
+shingari	ja12
+shinge	ha35
+shingi	ja12
+shingken	dta4
+shingking u	kix3
+shingnga	kix3
+shingo	sw35 zdj4
+shingo ya kizazi	sw35
+shingon shu	de3
+shingshi	duu4
+shingshingan	ibl4
+shinhwa	id22
+shini	sce4
+shini'	nv3
+shinich	tzo4
+shinichi	ms30 id26 en24 vi24
+shinigami	ms30
+shinii	om4
+shinikiza	sw35
+shinikizo	sw35
+shinikizo la damu	sw35
+shinikizo la juu la damu	sw35
+shining	en40 it31 de29 fr28 ko22 ms22 vi22 aig4
+shinishero	pap4
+shinishi	pap4
+shinitachomalo	ccc3
+shinjitai	fr12 pl12
+shinjong	uz35
+shinjuku	pl27 en26 ms22
+shinkaba	bol4
+shinkae	unm4
+shinkafa	ha35
+shinkala	unm4
+shinkalit	unm4
+shinkaltewakan	unm3
+shinkansen	es26 fr26 de26 sv26 fi26 vi12 lad4 war4
+shinkaokhwikan	unm3
+shinkaokhwike	unm4
+shinke	unm4
+shinkek	unm3
+shinki	unm4
+shinkuxwe	unm4
+shinmi	wa3
+shinmyi	wa3
+shinni	so35
+shinnyou	ja12
+shino	ja26 zdj4
+shinobi	ms26 ja26 id26 en25 jv4
+shinobu	ja26
+shinogi	ja12
+shinogu	ja12
+shinshal	ibl4
+shinshinaa	ha22
+shinshiya	ja12
+shinsilyu	laa4
+shinta	id28 ms20
+shinto	en26 es26 fr26 sv26 de13 id12 jv4
+shintoism	sv26
+shintoisme	fr13 nl13
+shintoismo	it26
+shintoismus	de26
+shintuismu	scn4
+shintullo	cho4
+shinu	ja12
+shinuaa	sg3
+shinuk	cic4 cho4
+shinwa	jgo3
+shinyn	gv4
+shinzo abe	scn4
+shinɗana	zdj4
+shinɗo	zdj4
+shinɛ	lu4
+shinʋshbi	cho4
+shio	ja26 id26
+shiochi	ja12
+shiokara	ja12
+shiokarai	ja12
+shioke	ja12
+shioki	ja12
+shior	uz35
+shiori	ja26
+shiotsuki	ja12
+shiozuke	ja12
+ship	en49 sq35 pt34 es29 tl27 vi26 ms26 id24 sv23 nl23 fr22 ko21 neu4 sco4
+ship7	hak35
+ship8	hak35
+shipaliq qol	ug35
+shipata	fi12
+shipbreche	enm4
+shipcheokan	unm3
+shipe	nov4
+shipele	lu4
+shipen	unm3
+shipeo	es12
+shiphew	kha4
+shiplemek	tr12
+shipotoshka'sho'lochi	ccc3
+shipowac	pl3
+shippak	uz35
+shippar	pt26
+shippaus	fi12
+shippear	es12
+shippel	hu12
+shippeo	es26
+shipping	en45 no27 da26 tl24 id23
+shippuden	id22
+ships	en46 da26 tl23
+shipu	moe4
+shiqa	bsk3
+shiqwa	byn4
+shir	ug35
+shira	sw35 uz35 kaa3
+shiraberu	ja12
+shirageyone	ja12
+shirakage	ja12
+shirami	ja12
+shirasagi	ja12
+shirase	ja12
+shirasiqqich	uz35
+shirataki	es12
+shiraus	ssf4
+shiray	kaa3
+shiraz	sv29 en28 es26 pt26 fi26 fa24 ro12 da12
+shirconium	gv4
+shire	en35 ms29 id25 nl23 vi22 sce4 yey4
+shirg	gv4
+shirgaghey	gv4
+shirgane	gv4
+shirguruch	uz35
+shiri	ja26 mjg4
+shiri lanka	sq35
+shirigai	ja12
+shirika	sw35
+shirika la afya duniani	sw35
+shirika la fedha duniani	sw35
+shirika la fedha la kimataifa	sw35
+shirika la kimataifa la fedha	sw35
+shirika lisilo la kiserikali	sw35
+shiriki	sw35
+shirikisho	sw35
+shirikisho la jamhuri ya kisovyiet ya kijamii ya kirusi	sw35
+shirikisho la jamhuri ya ujerumani	sw35
+shirikisho la mataifa	sw35
+shirikisho la mpira duniani	sw35
+shirikisho la soka duniani	sw35
+shirim	ha35
+shirin	uz35
+shirin kartoshka	uz35
+shiringe	sq22
+shirinlik	uz35
+shirinmiya	uz35
+shirit	sq35
+shirit magnetik	sq35
+shirizokeru	ja12
+shirizoku	ja12
+shirka	ha35
+shirkad	so35
+shirkat	uz35
+shirkonium	gv4
+shirley	en37 sl28 ro27 is27 tr26 sk26 pt26 hu26 tl25 nl25 id25 ms24 da24 it24
+shiro	en29 ms27 ja26 id22 vi21
+shirogane	ja12
+shiroginu	ja12
+shiroi	ja26
+shiromizu	ja12
+shirotsuchi	ja12
+shiroz	uz35
+shirr	gv4
+shirragh	gv4
+shirragh faasaagagh	gv4
+shirragh ny giark	gv4
+shirragh y ree	gv4
+shirreve	enm4
+shirrit	gv4
+shirt	en46 nl46 tl35 de33 fr32 da32 sv31 id30 ms28 it28 el26 tr26 pl24 pt24
+shirten	enm4
+shirtje	nl22
+shirts	en42 nl31 de30 da29 fr27 tl25 sv24
+shiru	ha35 ja12
+shirushi	ja12
+shirusu	ja12
+shiruu	ha22
+shis	unm4
+shisa	zu35
+shisekelayo	zu35
+shiselem	laa4
+shish	uz35 bhh4
+shish kebab	fi12
+shisha	sw35 uz35 de32 es26 en24 nl22 vi12 njh4
+shishapangma	de26 nds4
+shishe	sq35 rup3
+shishgguna	tfn4
+shishi	es26 ja12
+shishina	xh35
+shishio	zdj4
+shiship	moe4
+shiship pishimᵘ	moe4
+shishipe	unm4
+shishipek	unm3
+shishipiss	moe4
+shishmoj	sq35
+shishmoq	uz35
+shishpola	es3
+shishqebap	sq35
+shishtan	bhh4
+shisj	mdf4
+shit	en55 nl36 ms35 sv34 tl34 no33 da32 de30 id28 pl27 fi27 fr26 lv26 es22
+shit7	hak35
+shit8	hak35
+shita	ja26 unm4
+shitagau	ja12
+shitake	es26 pt26 fr12 id12
+shitako	unm3
+shitakuus	irk4
+shitan	ibl4
+shitana	qvi4
+shitar	es12
+shitashii	ja12
+shitataka	ja12
+shitatari	ja12
+shitataru	ja12
+shitau	ja12
+shitblerje	sq35
+shiten	cy35
+shites	sq22
+shitese	sq22
+shitikari	guu4
+shitje	sq35
+shitone	ja12
+shitore	sq35
+shitoyaka	ja12
+shitstorm	de24
+shitsu	ja12
+shitsuraeru	ja12
+shitt	coc4
+shitəratə	knc4
+shiu	ja12 gv4 kix3
+shiu acid	sq35
+shiu u	kix3
+shiu1	hak35
+shiu2	hak35
+shiu3	hak35
+shiu5	hak35
+shiu6	hak35
+shiuish	gv4
+shiuko	kix3
+shiumbe	swb4
+shiumei	kix3
+shiunga	zdj4
+shiv	en31 hi23 ms21
+shiva	ro35 en33 pt33 nl32 es31 da30 ms30 de30 fr29 no29 sv28 fi27 hi24 id22
+shivario	sn4
+shiverio	sn4
+shivirlamoq	uz35
+shiwe	zun4
+shiwi	zun4
+shiwit	ppl4
+shiwo	knc3
+shixikwe	unm4
+shiya	zu35
+shiyagalombili	zu35
+shiyan	de12
+shiyay	ibl4
+shiye	kaa4
+shiyish	nv4
+shiyiyue	fr3
+shiyojua	arl4
+shiyonu	arl4
+shiyshembi	kaa4
+shiyu	ja12
+shiyue	fr3
+shiz	ssf4
+shizaya	wni4
+shizha	sn4
+shizofrenija	sr12 hr12 bs12 sl12
+shizofreniya	uz35
+shizoidna osebnostna motnja	sl12
+shizu	ja26
+shizuishan	de12
+shizuka	ja26 ms26 id23 vi23
+shizuku	ja26
+shizumaru	ja12
+shizumeru	ja12
+shizumu	ja12
+shizuoka	pl26
+shizuumeru	ja12
+shizuumu	ja12
+shiŋkafa	gjn4
+shiɓa	zdj4
+shiɗo	swb4
+shiˮ	lsi4
+tyt	ms23 nds4
+tyta	pl12 nn4 szl4 is3
+tytan	pl32 ang4
+tytaniczny	pl26
+tytanowy	pl26
+tytanyum	kw4
+tytar	fi34 izh3 krl3
+tytarlentama	izh3
+tytarpuoli	fi13
+tytarsolu	fi3
+tytarta	fi16
+tytartaan	fi13
+tytaryhtio	fi24
+tyte	no26 sq22 nn4
+tytebaer	nn3
+tyto	cs54
+tyto alba	la35
+tytoilla	fi14
+tytoille	fi18
+tytoista	fi17
+tytolla	fi12
+tytolle	fi16
+tyton	fi24 pl19
+tytosta	fi13
+tytot	fi26
+tytsy	fi26
+tyttaren	fi21
+tyttareni	fi17
+tyttarenpoika	fi13
+tyttarenpojanpoika	fi3
+tyttarensa	fi20
+tyttarentytar	fi13
+tyttarentyttarenpoika	fi3
+tyttaret	fi14
+tyttebaer	no14 da3
+tyttebaerlyng	no3
+tytto	fi40 izh3 krl3 olo3
+tyttoa	fi20
+tyttobandi	fi13
+tyttoine	krl3
+tyttoja	fi22
+tyttojen	fi24
+tyttokaveri	fi13
+tyttolaps	izh3
+tyttomainen	fi14
+tyttonen	fi16
+tyttonimi	fi13
+tyttopaa	izh3
+tyttoystava	fi29
+tyttoystavan	fi15
+tyttoystavani	fi14
+tyttoystavansa	fi15
+tytuber	is3
+tytul	pl37
+tytul wspolpracownika	pl3
+tytulami	pl12
+tytularny	pl26
+tytule	pl31
+tytulem	pl22
+tytulow	pl19
+tytulu	pl24
+tytuly	pl19
+tytun	szl3
+tytus	pl30
+tytuvenu	lt15
+tytyilija	fi3
+ukha'	one3
+ukhabe	zu35
+ukhadinale	zu35
+ukhakayi	xh35
+ukhakhayi	zu35
+ukhakhayi class 11	zu35
+ukhali	zu35
+ukhanyikhanyi class 1a	zu35
+ukhenketho	xh35
+ukherothi	zu35
+ukherothi class 1a	zu35
+ukhetho	zu35
+ukhetshe	xh35
+ukheue	ace4
+ukhezo	zu35
+ukhieh	kix3
+ukhii	phl3
+ukhisimusi	zu35
+ukhisimusi omuhle	zu35
+ukhisimuzi	zu35
+ukhitalifiana	zdj4
+ukhiukhiuq	ik4
+ukhiye	zu35
+ukhohlokhohlo	xh35
+ukhokho	zu35 xh35
+ukholifulawa	zu35
+ukholo	zu35 xh35
+ukholwase	zu35
+ukholwase class 1a	zu35
+ukhongolose	zu35
+ukhongolose class 1a	zu35
+ukhonkolo	zu35
+ukhophe	zu35 xh35
+ukhophe class 11	zu35
+ukhozana	xh35
+ukhozi	zu35 xh35 nd4
+ukhozi class 11	zu35
+ukhozo	xh35
+ukhu	qu4
+ukhu pacha	qu4
+ukhuko	xh35
+ukhulu	zu35 nd4
+ukhumari	ay4
+ukhuni	zu35
+ukhuni class 11	zu35
+ukhuphiswano	xh35
+ukhuwah	id22
+ukhwa	hts4 mgh4
+ukhwalimanzi	xh35
+ukhwathu	zu35
+ukhwathu class 11	zu35
+ukhweshe	zu35
+ukhweshe class 11	zu35
+ukhzoon	plk3
+w odniesieniu do	pl12
+w odroznieniu od	pl3
+w ogniu	pl12
+w ogole	pl3
+w ogolnosci	pl3
+w okamgnieniu	pl12
+w oparciu o	pl12
+w ostatecznym rozrachunku	pl12
+w ostatniej chwili	pl12
+wngdang	za4
+wngqgip	za4
+wngqyungh	za4
+wəi	mns4
+wəitsə	cng4
+wəiwəi	cng4
+ya₄₄	bfc4
+ɑrɑ	kdu4
+βογκαω	el12
+ιβουπροφαινη	el12
+λεξεις	grc4
+λεξεισ	el39
+λεξεων	el31
+λεξη	el52
+λεξη κλειδι	el12
+λεξη προς λεξη	el12
+λεξημα	el12
+λεξησ	el30
+λεξικο	el41
+λεξικογραφηση	el12
+λεξικογραφια	el12
+λεξικογραφος	el12
+λεξικον	grc4
+λεξιλογιο	el38
+λεξις	grc4
+ολμε	el25
+ολμιο	el12
+ολμισκος	grc4
+ψαχνει	el36
+ψαχνεισ	el35
+ψαχνετε	el33
+ψαχνοντασ	el30
+ψαχνουμε	el33
+ψαχνουν	el35
+ψαχνω	el46
+амь	mn35
+амьд бодисын судлал	mn35
+амьдрал	mn35
+амьдрах	mn35
+амьен	ru26
+амьсгалах	mn35
+амьтан	mn35
+амьтны арьс	mn35
+амьтны хоол	mn35
+амьтны хүрээлэн	mn35
+вчас	rsk4
+вчасни	rsk4
+вчаснии	uk26
+вчасно	uk45
+вчать	uk29
+вчаться	uk27
+вчащати	uk12
+дꙑмъ	cu4 orv4
+едо	mk26 uk26 bg12
+едои	ru30
+едом	kk35 ru26
+едома	ru26
+едомъ	cu4
+ишшос	gin4
+иꙗковъ	cu4
+к'ызд	niv4
+к'ыск	niv4
+к'ыск нонӄ	niv4
+к'ыскнонӄ	niv4
+к'ыстилығыдь	niv4
+кыч	mrj4
+кыча	ky35
+кычан	kpv4
+кычкыл	ky35 alt4
+кычкыл нерсе	ky35
+кычкылдуулук	ky35
+кычкылдык	ky35
+кычкылтек	ky35
+кычкырырга	tt4
+кычыктаар	alt4
+кычырар	alt4
+кычыткан	tt4
+плєсньцє	cu4
+плєсц	rsk4
+плєтка	rsk4
+плєткар	rsk4
+плєцени	rsk4
+плєцо	rsk4
+плєцова косц	rsk4
+сцигнуц	rsk4
+сциговац	rsk4
+сциентизм	ru26
+сцимитар	ru12
+сцинк	kk35 ru26 uk12 bg12 mrj4
+сцијентологија	sr12
+тача	bg12
+тачаал	mn35
+тачан	sr12
+таче	mhr4
+тачи	mk30
+тачка	ky35 be35 ru33 uk26 sr12 av4 ba4 krc4 kum4 tt4 udm4
+тачка гледишта	sr12
+тачка димљења	sr12
+тачка са зепетом	sr12
+тачке	sr12
+тачно	sr12
+тачност	sr12
+тачпад	ru26 mk12
+тачскрин	ru26
+тачър	bg23
+тачыць	be35
+тачэн	ru12
+тачэҥ	sah4
+цеӈӈкэ	sjd4
+яде	bg37
+ядем	bg33
+ядене	bg43
+яденето	bg29
+ядер	ru26
+ядерка	uk12
+ядерна	uk27
+ядерна бомба	uk12
+ядерна віина	uk12
+ядерна зброя	uk12
+ядерна реакція	uk12
+ядерна фізика	uk12
+ядерная	ru26
+ядерная бомба	ru12
+ядерная воина	ru12
+ядерная держава	ru12
+ядерная зима	ru12
+ядерная реакция	ru12
+ядерная реакция синтеза	ru12
+ядерная физика	ru12
+ядерная химия	ru12
+ядерная электростанция	ru12
+ядерная энергия	ru12
+ядерне паливо	uk12
+ядернии	uk36
+ядернии реактор	uk12
+ядерних	uk28
+ядерного	ru31 uk28
+ядерное	ru26
+ядерное деление	ru12
+ядерное оружие	ru12
+ядерное равновесие	ru12
+ядерное разоружение	ru12
+ядерное топливо	ru12
+ядернои	ru32
+ядерноі	uk31
+ядерну	uk27
+ядерные	ru27
+ядерныи	ru37
+ядерныи взрыв	ru12
+ядерныи магнитныи резонанс	ru12
+ядерныи паритет	ru12
+ядерныи реактор	ru12
+ядерныи синтез	ru12
+ядерных	ru30
+ядерні	uk26
+ядерщик	ru26
+ядете	bg27
+ядеш	bg34
+өрээл	tyv4
+խրխնջալ	hy35
+շ	ota4
+օսեթիա	hy35
+אוג'ו	lad4
+אוגאנדע	yi4
+אוגד	he26
+אוגוסט	he46
+אוגוסט \ אוגוסט	he12
+אוגנדה	he36
+אוגערקע	yi4
+אוגר	he33
+אוגריתית	he26
+אוג׳ינטה	lad4
+גטבורג	he26
+הכא	he26 arc4
+הכאב	he36
+הכאבים	he26
+הכאה	he30
+הכאה דרך הילוכו	he12
+הכאיב	he27
+טיש	yi4
+טישו	he30
+טישטעך	yi4
+טישלער	yi4
+כס החרצית	he12
+מעצב	he40
+מעצב שיער	he12
+מעצבים	he29
+מעצבן	he41
+מעצבת	he28
+מעצד	he26
+מעצם	he31
+מעצמה	he39
+מעצמו	he31
+מעצמות	he27
+מעצמי	he27
+מעצמך	he27
+מעצמם	he28
+מעצר	he44
+מעצר בית	he12
+מעצרו	he29
+מעצרים	he27
+סחיטה	he28
+סחיטת	he28
+ערפאת	he32
+ערפד	he33
+ערפיח	he26
+ערפילית	he26
+ערפילית פלנטרית	he12
+ערפל	he38
+ערפלא	arc4
+ערפלית	he12
+קנזס	he35
+קנזס סיטי	he12
+برحسب	fa28
+برحق	ur30 fa23
+برحله	ar28
+تجهيز	ar40 fa29
+تجهيزات	fa48 ar35 ota4
+تجهيزات ابشخوري	fa12
+تجهيزاتي	fa23
+تشجع	ar30
+تشجير	ar26
+تشجيع	ar43
+حوض	ar45 fa39 ur38 pa35 ps35 sd35 arz4 afb4 acw4 ota4 fa-AF4
+حوض الرور	ar12
+حوض السمك	ar12
+حوض تربيه الاسماك	ar12
+حوض جاف	ar12
+حوض سمك	ar12
+حوضلانمق	ota4
+حوضه	fa26
+حوضچه	fa25
+حوضچه تعميد	fa12
+خزم	ckb4
+خزمتھ	ks4
+خزمەت	ckb4
+خزمەت كردن	ckb4
+دٲر	ks4
+شكا	ar31
+شكار	ur51 fa47 pa35 fa-AF4
+شكار باز	ur12
+شكار كردن	fa12
+شكار كرنا	ur12
+شكار نهنگ	fa12
+شكار گاہ	ur12
+شكاري	ur39 fa28 pnb4
+شكاري كتے	pnb4
+شكاريوں	ur22
+شكارپور	ur28
+شكارچي	fa41
+شكارچيان	fa27
+شكاف	fa43
+شكافت	fa22
+شكافتن	fa12
+شكافته	fa24
+شكافي	fa24
+شكاقو	acw4
+شكاك	fa23
+شكال	ary4
+شكالا	ug35
+شكالا ساني	ug35
+شكالا مۇقيملاشتۇرغۇچ	ug35
+شكاله	fa12
+شكالو	ush4
+شكالي	ush4
+شكاليسيز سيزغۇچ	ug35
+شكاليليق بوتۇلكا	ug35
+شكاليليق تاياق	ug35
+شكاليليق رېيكا	ug35
+شكاليليق پولات تاختيچە	ug35
+شكاليليق گەز	ug35
+شكالېر	ug35
+شكالە	ug35
+شكاندن	ckb4
+شكاوي	ar28
+شكايات	ur32 fa25
+شكايت	ur48 fa46 ps35 ota4
+شكايت كردن	fa12
+شكايتجي	ota4
+شكايتنامه	ota4
+شكايتوں	ur22
+شكايتي	fa24
+شكايتيں	ur25
+شكايه	ar26 arz4
+شكاگو	ur38 ks4
+لف	ar37 arz4 ajp4
+ممخوض	ar12
+ژېړ	ps35 pst4
+ڤاچاينا	arz4
+ܝܡܡܝܐ	aii4
+ܢܸܪܓܲܠ	aii4
+ܣܢܹܐܓ݂ܪܵܐ	aii4
+ܣܢܹܐܓ݂ܲܪܬܵܐ	aii4
+ܪܝܪܐ	aii4 syc4
+ގުޖުރާތު	dv4
+अक़बा	hi12
+अक़्टोबे	brx4
+अक़्ल	hi12
+अक़्ल दाढ़	hi12
+आइरिश	ne35
+आइरीन	hi12
+आदेन	mr35
+आदेव्स	kok4
+आदेश	hi51 mr35
+आदेश देना	hi12
+आदेशानुसार	hi24
+आदेशों	hi28
+ओलची	hi12
+झुक	hi32
+झुककर	hi22
+झुकणे	mr35
+झुकते	hi20
+झुकना	hi24
+झुकने	hi24
+झुका	hi30
+झुकाकर	hi22
+झुकाना	hi12
+झुकाव	hi37
+झुकी	hi25
+झुके	hi26
+झुकेगा	hi21
+डिमांड	hi27
+डिमिटर	mr35
+डिमीटर	hi12
+डिम्पल	hi24
+डिम्ब	hi12 sa4
+डिम्ब वाहिनी	hi12
+डिम्बक्षरण	hi12
+डिम्बग्रंथि	hi12
+डिम्बवाहिनी	hi12
+डिम्भ	sa4
+डिम्मा	mai4
+बैंक	hi54 ne35
+बैंक का काम	hi12
+बैंक के नोट	hi12
+बैंक खाता	hi12
+बैंकक	ne35
+बैंकर	hi34
+बैंकर्स	hi21
+बैंकाक	hi25
+बैंकिंग	hi33
+बैंकॉक	hi36
+बैंको	hi27
+बैंकों	hi34
+बैंग	hi26
+बैंगकॉक	brx4
+बैंगन	hi36
+बैंगनी	hi35 ne35
+बैंगलोर	hi31
+बैंजो	hi12
+बैंड	hi41
+मृज्	sa4
+मृज्यातु	hi12
+राशन	hi33
+राशनकार्ड	hi25
+राशि	hi48 sa4
+राशिचक्र	hi12 sa4
+राशिद	hi28
+राशिफल	hi36
+राशियों	hi28
+राशी	mr35 hi25
+लुवीसोल	hi12
+लुवें	mr35
+शेळी	mr35
+ইউআরএল	bn24
+বঙহ	as4
+বৈচিত্র	bn29
+বৈচিত্রময়	bn23
+বৈচিত্র্য	bn30
+বৈচিত্র্যপূর্ণ	bn23
+বৈচিত্র্যময়	bn29
+বৈচিত্র্যের	bn25
+মোঙ্গো	bn12
+শক	bn39
+ਦਿਵਾਨਾ	pa35
+ਦਿਵਾਲ਼ਾ	pa35
+ਦਿਵਾਲੀ	pa35
+ਨੱਕ	pa35
+ਬੈਲ	pa35
+ਬੈਲਜੀਅਮ	pa35
+ਬੈਲਫਾਸਟ	pa35
+ਮਤਵਾਲਾ	pa35
+ઇન્જેક્શન	gu35
+ઇન્ડિયાનાપોલિસ	gu35
+ઇન્ડોનેશિયન	gu35
+ઇન્ડોનેશિયન રૂપિયા	gu35
+ઇન્ડોનેશિયા	gu35
+ઇન્દ્ર	gu35
+ઇન્શાઅલ્લાહ	gu35
+ઇન્સાનિયત	gu35
+એકલક	gu35
+એકલું	gu35
+એકલો	vgr4
+કૅફે	gu35
+ગંગટોક	gu35
+ગંગા	gu35
+પ્રકરણ	gu35
+પ્રકાર	gu35
+પ્રકાશ	gu35
+પ્રકાશ વર્ષ	gu35
+પ્રકાશક	gu35
+પ્રકાશવર્ષ	gu35
+પ્રકાશવિજ્ઞાન	gu35
+પ્રકાશશાસ્ત્ર	gu35
+પ્રકાશસંશ્લેષણ	gu35
+પ્રકાશાણુ	gu35
+પ્રકાશિત	gu35
+પ્રકૃતિ	gu35
+પ્રગતિ	gu35
+પ્રજનન	gu35
+પ્રજાતંત્ર	gu35
+પ્રજાપતિ	gu35
+પ્રજીવક	gu35
+પ્રણામ	gu35
+પ્રતિકૃતિ	gu35
+પ્રતિચક્રવાત	gu35
+પ્રતિદ્રવ્ય	gu35
+પ્રતિનિધિમંડળ	gu35
+પ્રતિપિંડ	gu35
+પ્રતિમા	gu35
+પ્રતિરક્ષા	gu35
+પ્રતિવેશ	gu35
+પ્રત્યે	gu35
+પ્રત્યેક	gu35
+પ્રથમ	gu35
+પ્રથમા	gu35
+પ્રથમા વિભક્તિ	gu35
+પ્રદૂષણ	gu35
+પ્રધાન	gu35
+પ્રધાન અક્ષ	gu35
+પ્રનાલિકા	gu35
+પ્રભાવ	gu35
+પ્રભુ ભોજન	gu35
+પ્રભુહીન	gu35
+પ્રમાણ	gu35
+પ્રમાણપત્ર	gu35
+પ્રમેય	gu35
+પ્રયોગશાળા	gu35
+પ્રવચન	gu35
+પ્રવાસ	gu35
+પ્રવાસખર્ચ	gu35
+પ્રવાહ	gu35
+પ્રવાહી	gu35
+પ્રવેશ	gu35
+પ્રવેશવું	gu35
+પ્રશંસક	gu35
+પ્રશાંત મહાસાગર	gu35
+પ્રશીતક	gu35
+પ્રશ્ન	gu35
+પ્રસંગ	gu35
+પ્રસિદ્ધ	gu35
+પ્રસ્તાવના	gu35
+પ્રસ્વેદ ગ્રંથિ	gu35
+પ્રાંગાર	gu35
+પ્રાંત	gu35
+પ્રાચી	gu35
+પ્રાચીન	gu35
+પ્રાણવાયુ	gu35
+પ્રાણી	gu35
+પ્રાણીશાસ્ત્ર	gu35
+પ્રાણુ	gu35
+પ્રાતરાશ	gu35
+પ્રાથમિક કેળવણી	gu35
+પ્રાથમિક શિક્ષણ	gu35
+પ્રાર્થના	gu35
+પ્રિયા	gu35
+પ્રીછવું	gu35
+પ્રીતમ	gu35
+પ્રેમ	gu35
+પ્રેમ કરવો	gu35
+પ્રેમપત્ર	gu35
+પ્રેમિકા	gu35
+પ્રેમી	gu35
+પ્રેરિતોનાં ક્રત્યો	gu35
+પ્રોગ્રામ	gu35
+મત્સ્યવિજ્ઞાન	gu35
+વટાણો	gu35
+ଖିଜିବା	or4
+அவை	ta56
+அவைகளின்	ta29
+அவைகளில்	ta28
+அவைகளுக்கு	ta26
+அவைகளை	ta30
+அவைகள்	ta35
+அவைத்தலைவர்	ta27
+அவையின்	ta27
+அவையில்	ta32
+அவையும்	ta27
+கா	ta50
+மகர	ta29
+மகரந்தம்	ta30
+மகரிஷி	ta30
+జడ్జెస్	te35
+యాంగ్జీ నది	te35
+యాంటిలిస్	te35
+యాంత్రిక అనువాదం	te35
+యాంత్రికశక్తి	te35
+యాంత్రికశాస్త్రము	te35
+విచారం	te35
+విచారణ	te35
+విచారము	te35
+విచారించు	te35
+విచికిత్స	te35
+విచిత్రము	te35
+విచిత్రమైన	te35
+విచ్ఛిన్నక్రియ	te35
+ತನ	kn35
+ದೀಪಾವಳಿ	kn35 tcy4
+ಪೆನ್	kn35
+ಪೆನ್ಸಿಲ್	kn35
+ಪೆನ್ಸಿಲ್ ಸಾಣೆ	kn35
+ವಿಲಿಯಂ	kn35
+ವಿಲ್ನಿಯಸ್	kn35
+ವಿಲ್ಲದ	kn35
+ವಿಲ್ಸನ್	kn35
+ವೇಗದ ದೋಣಿ	kn35
+ವೇಗಮಾಪಕ	kn35
+അദൃഷ്ടം	ml35
+കടത്തുക	ml35
+കടത്തുചീട്ട്	ml35
+കടത്തേട്	ml35
+കടത്ത്	ml35
+คลาดเคลื่อน	th35
+คลาน	th35
+คลาย	th35
+คลาริเน็ต	th35
+คลาส	th35
+จำต้อง	th35
+ถนอม	th35
+หมา	th35
+หมาก	th35
+หมากฝรั่ง	th35
+หมากฝรั่งอาหรับ	th35
+หมากมี่	tts4
+หมากรุก	th35
+หมากล้อม	th35
+หมากสีดา	tts4
+หมากหุ่ง	tts4
+หมากอึ	tts4
+หมากฮอส	th35
+หมากเขียบ	tts4
+หมากแตง	tts4
+หมากไม้	tts4
+หมาง	th35
+หมาจิ้งจอก	th35
+หมาจิ้งจอกทอง	th35
+หมาด	th35
+หมาบ้าน	th35
+หมาป่า	th35
+หมาป่าในอเมริกา	th35
+หมาย	th35
+หมายขัง	th35
+หมายความ	th35
+หมายค้น	th35
+หมายจับ	th35
+หมายถึง	th35
+หมายเรียก	th35
+หมายเลข	th35
+หมายเลขโทรศัพท์	th35
+หมายเหตุ	th35
+หมาหวงก้าง	th35
+หมาเห่าไม่กัด	th35
+หมาใน	th35
+หมาไม้	th35
+อ๋อง	ugo4
+ສໍ	lo35
+ຫັດ	lo35
+བར་གནས་རྡུལ་ཕྲན	bo35
+བར་གཙབ	bo35
+བར་དོ	bo35
+བར་ཕྱོགས་ཨ་མི་རི་ཀ	dz4
+བར་བ་ཌོ་སི	bo35
+བར་མཚམས	bo35
+བར་མི	bo35
+བར་མི་མཚམས་རྡོ	bo35
+བར་མིས་ཁ	dz4
+བར་མུ་ཌ	dz4
+བར་མུ་ཌ།	bo35
+བར་སྟོང	bo35
+བར་སྟོང་འཐེབ	bo35
+བར་སྣང	bo35
+འདི	bo35
+འདི་ལྟ་སྟེ	bo35
+འདིང	bo35
+འདིར	bo35
+ဆဲ	my35
+မီနူး	my35
+မဵၼ်း	shn4
+မဵၼ်ႈ	shn4
+ဝၤ	ksw4
+მგრძნობიარე	ka35
+სმოლენსკი	ka35
+መርሳት	am35
+መርሳኒ	gez4
+መስመር	ti4
+ማንጠልጠያ የሌለው የሻይ ስኒ	am35
+ሸብለል ያለ ወረቀት	am35
+ቁጣ	am35
+ብሔረተኝነት	am35
+ታንኳ	am35
+ኮሪያኛ	am35 byn4 gez4 tig4 ti4
+ᑐᐱᖅ	iu4
+ᓯᑎᒻᐳᕆ	iu4
+តេតាណូស	km35
+បរ	km35
+ពូក	km35
+ពូកែ	km35
+វណិជ្ជា	km35
+អំផូង	km35
+ᠡᠵᠢ	mn35
+ᠡᠵᠢᠨ ᠬᠣᠷᠣᠭ᠎ᠠ	mn35
+ᥟᥣᥒᥱ	tdd4
+ᦵᦕᦲ	khb4
+ᱡᱟᱹᱯᱩᱫ	sat4
+ᱡᱟᱹᱯᱩᱫ ᱨᱤᱛᱩ	sat4
+ᱡᱟᱹᱱᱟᱹᱯᱤᱫ	sat4
+ⰾⱘⰳⱏ	cu4
+ⲓⲱϩⲁⲛⲛⲏⲥ	cop4 onw4
+ⲓⲱϩⲁⲛⲛⲏⲥ ⲡⲃⲁⲡⲧⲓⲥⲧⲏⲥ	cop4
+ⵙ	tzm4 shi4
+《 and 》	ja12
+ぐんま	ja26
+さんさなー	ryu4
+ぢゆー	xug4
+どっこい	ja29
+どっこいしょ	ja26
+どっこいどっこい	ja26
+に付いて	ja12
+はえ座	ja12
+ウレペッ	ain4
+エイ	ja40
+オリンギト	ja12
+オリンピア	ja26
+オリンピック	ja47
+オリンピック競技大会	ja12
+オリンポス山	ja12
+サルモネラ	ja26
+サンディエゴ	ja33
+サンディカリスム	ja12
+サンデュー	ja12
+サンデー	ja37
+タブ	ja39
+ブタノール	ja26
+ベニン	ja26
+マイノリティー	ja26
+ムクゲ	ja26
+ヤンマイエン島	ja12
+ランサムウェア	ja26
+㥐	yue35 hak35
+亡命政府	ja12
+仏軍	ja12
+儀式的	ja12
+充実	ja44
+劣性遺伝子	ja12
+十二指腸	ja28
+十二指腸潰瘍	ja12
+原陽	yue35
+収容する	ja12
+吸気	ja31
+四角形	ja29
+外側直筋	ja12
+夸	yue35 hak35 ja12 ko12 vi12
+子音	ja29
+安全第一	ja12
+定着する	ja12
+實在	yue35
+寧陵	yue35
+従順	ja35
+御列席の皆様	ja12
+恒春	ja12
+情け容赦	ja12
+感想	ja47
+押し立つ	ja12
+支	yue35 hak35 ja34 ko12 vi12
+最適	ja43
+東亜	ja35
+武庫	ja26
+洩	yue35 hak35 ja26 ko12 vi12
+消火器	ja12
+液体窒素	ja12
+激する	ja12
+烏口	ja26
+焦	yue35 wuu35 hak35 ja30 ko12
+珍糞漢だ	ja12
+理屈っぽい	ja26
+産	ja46 yue35
+睏覺	yue35 wuu35 gan4 hsn4
+砥石	ja28
+称呼	wuu35
+稚嫩	ja12
+約翰	yue35 hak35 cdo4
+紝	yue35 hak35
+縮める	ja30
+羨ましい	ja41
+肝移植	ja12
+胃口	yue35 wuu35
+脚	ja47 yue35 wuu35 hak35 ko12
+茶の木	ja12
+荅魯合	xng4
+落とす	ja42
+蔗	yue35 hak35 ja12 ko12
+褔	yue35
+見掛け	ja32
+見掛け倒し	ja26
+見掛け倒しの	ja12
+贑	yue35
+越南芫茜	yue35
+透明	ja42 wuu35
+鄎	yue35 hak35
+鉛筆盒	yue35
+鏞 /镛	yue35
+锋	yue35
+関係を絶つ	ja12
+限る	ja38
+食通	ja26
+餈	yue35
+ꀱꉅ	ii4
+ꄂ	ii4
+ꇴꍕꆹꑕ	ii4
+ꕉꕞꕒ	vai4
+ꠀꠡꠣꠝ	syl4
+ꦏꦸꦢꦸ	jv4
+ꦠꦺꦩ꧀ꦧꦺꦴꦏ꧀ꦫꦱꦼꦏ꧀ꦱꦕꦶꦤ	jv4
+ꮡꮇ	chr4
+가슴	ko50
+고 있다	ko12
+구레나루제비갈매기	ko12
+구레나룻	ko12
+구레나룻제비갈매기	ko12
+납면	ko12
+노령	ko32
+눈살을 찌푸리다	ko12
+도쿠시마	ko12
+등산하다	ko12
+룰	ko44
+말미	ko32
+모집하다	ko12
+바툼	jje4
+부이	ko33
+불만을 말하다	ko12
+비치발리볼	ko12
+빌뉴스	ko12
+빙정	ko12
+사울	ko35
+셜롯	ko12
+소라게	ko12
+아무	ko53
+앙투안	ko22
+오픈북	ko12
+이르다	ko12
+이민호	ko23
+전자장치	ko12
+진미	ko12
+췌장암	ko32
+칠십대	ko12
+케르치	ko12
+케르치 해협	ko12
+탑햇	ko12
+터크스 케이커스 제도	ko12
+핵물리학	ko12
+휴지통	ko32
+𐬎𐬔𐬭𐬀	ae4
+𐽿𐽰𐽻𐾀𐽾	oui4
+𑀚𑀁𑀕𑀫	pra4
+𒄑𒆪	sux4
+𗁦	txg4
+𗑣	txg4
+𗡠	txg4
+𗱝	txg4
+𘑗	txg4
+𘙌𗅆	txg4

@@ -206,3 +206,22 @@ button.dcred{display:block;width:100%;min-height:44px;padding:10px 4px;text-alig
 .wsc ul{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 14px}.wsc li{display:grid;justify-items:center;gap:5px;min-width:44px}.wsc li b{font:400 23px/1.2 var(--zh)}.wsc li i{width:100%;height:4px;border-radius:2px;background:linear-gradient(currentColor 0 0) 0/calc(100%*var(--p)) 100% no-repeat var(--fill2)}.wsc li em{font-style:normal;font-size:var(--t-sm);font-weight:500}
 .wsc .good{color:var(--good)}.wsc .poor{color:var(--bad)}.wsc li.near{color:light-dark(#8a5d00,#ffc247)}.wsc li b{color:var(--ink)}
 .micz:has(.wsc) .heard{display:none}@media(max-height:700px){.micz:has(.wsc) .mic{width:58px;height:58px;font-size:24px}.micz .wsn b{font-size:44px}.micz .wsc{gap:9px;margin:0}}
+
+/* ---------- the dictionary's languages: the glass drop-down (js/lang-pick.js) ---------- */
+.dparts button{padding:0 4px;min-width:0}.dparts [data-part=xx]{display:flex;align-items:center;justify-content:center;gap:3px}.dparts .xxn{overflow:hidden;text-overflow:clip;white-space:nowrap}.dparts [data-part=xx] .ic{flex:none;width:12px;height:12px;opacity:.6;transition:rotate var(--d-base) var(--settle)}.dparts [aria-expanded=true] .ic,.lgb[aria-expanded=true] .ic{rotate:180deg}
+.dparts::before{background:linear-gradient(115deg,light-dark(#fff,#ffffff3b) 0,light-dark(#ffffffb3,#ffffff17) 34%,light-dark(#ffffff99,#ffffff12) 62%,light-dark(#fff,#ffffff2b) 100%);box-shadow:inset 0 0 0 1px light-dark(#ffffffe6,#ffffff57),inset 0 1.5px 1px light-dark(#fff,#ffffffa6),inset 5px 0 7px -6px light-dark(#10111426,#ffffff59),inset -5px 0 7px -6px light-dark(#10111426,#ffffff59),0 0 0 .5px light-dark(#1011142e,#000000b3),0 6px 14px -7px light-dark(#1011144d,#000000d9)}
+.lgp{position:absolute;z-index:30;padding:8px;border-radius:26px;animation:lgin .34s var(--settle) both;
+  background:light-dark(#fbfbfcc7,#26262ac9);backdrop-filter:blur(26px) saturate(1.7);-webkit-backdrop-filter:blur(26px) saturate(1.7);
+  box-shadow:inset 0 0 0 1px light-dark(#ffffffd9,#ffffff24),inset 0 1.5px 1px light-dark(#fff,#ffffff4d),0 0 0 .5px light-dark(#10111429,#000c),0 24px 60px -18px light-dark(#10111466,#000000e6)}
+.lgp.bye{animation:lgout .17s ease-in both;pointer-events:none}
+@keyframes lgin{from{opacity:0;scale:.86;translate:0 -8px}}@keyframes lgout{to{opacity:0;scale:.94;translate:0 -4px}}
+.lgp .lgs{height:46px;margin:0 0 6px}.lgp .lgs input{min-width:0}
+.lgl{height:270px;overflow-y:auto;overscroll-behavior:contain;border-radius:18px;scrollbar-width:none;-webkit-mask:linear-gradient(#0000,#000 10px,#000 calc(100% - 26px),#0000);mask:linear-gradient(#0000,#000 10px,#000 calc(100% - 26px),#0000)}.lgl::-webkit-scrollbar{display:none}
+.lgr{position:relative;padding:4px 4px 18px}
+.lgi{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;height:50px;padding:0 16px;border-radius:25px;text-align:start;touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;transition:transform var(--d-base) var(--spring-soft)}
+.lgi b{font-weight:500;font-size:var(--t-md);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.lgi small{flex:none;max-width:55%;font-size:var(--t-sm);color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lgr:not([data-hold]) .lgi.dn{transform:scale(.97)}.lgr[data-hold] .lgi[data-over]{transform:scale(1.03)}.lgi:focus-visible{outline-offset:-3px}
+.lgr .sl i{border-radius:25px}.lgn{margin:0;padding:40px 16px;text-align:center;color:var(--muted)}
+.dmh{display:flex;align-items:center;justify-content:space-between;gap:12px}.lgb{flex:none;gap:5px}.lgb .ic{width:12px;height:12px;transition:rotate var(--d-base) var(--settle)}
+@media(prefers-reduced-motion:reduce){.lgp,.lgp.bye{animation:none}}
+@media (max-width: 350px) { .dparts [data-part=xx] { font-size: 13px; gap: 1px; padding-inline: 0; } }

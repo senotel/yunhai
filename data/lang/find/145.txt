@@ -1,0 +1,5452 @@
+5w1h	ja12
+azpi	eu35
+azpian	eu35
+azpiegitura	eu35
+azpiespezie	eu35
+azpigenero	eu35
+azpimarratu	eu35
+azpiproduktu	eu35
+azpitik	eu35
+azpititulu	eu35
+bldg	en26 tl22
+doc	en44 vi43 ro40 lt35 it33 ms33 tl33 nl32 sk32 fr32 de31 pt30 cs30 sl30
+doc ac	vi3
+doc ban	vi3
+doc chat hoc	vi3
+doc chiem	vi3
+doc dac	vi3
+doc dao	vi3
+doc ghi	vi3
+doc gia	vi3
+doc hai	vi3
+doc hanh	vi3
+doc lap	vi3
+doc luc	vi3
+doc luot qua	vi3
+doc ngu	vi3
+doc nhat	vi3
+doc nhat vo nhi	vi3
+doc plutitor	ro12
+doc quyen	vi3
+doc tau	vi3
+doc than	vi3
+doc tinh	vi3
+doc to	vi3
+doc uscat	ro12
+doc xuong	vi3
+doca	gl35 pt32 rgn3
+doca seca	pt12
+docaireachd	gd4
+docaithi	sga4
+docakal	sl14
+docar	io4
+docara	rup3
+docarati	hr17
+docaria	pt13
+docas	pt22
+docasna	sk12
+docasna nahrada	cs3
+docasne	sk30 cs29
+docasne pasienky	sk3
+docasne pobyvat	cs3
+docasne prebyvat	cs3
+docasneho	sk15
+docasnej	sk16
+docasnik	sr3 hr3 bs3
+docasny	sk24 cs22
+docay	so35
+docca	mt22 egl3
+docce	it24
+docceere	ff4
+docceri	rmc3
+doccia	it45
+doccia fredda	it12
+docciarsi	it12
+doccione	it26
+doce	pt48 es45 gl35 an4 ast4 cbk4 mwl4 nap4
+doce de alcacuz	pt3
+doce de fruta	pt12
+doceil	sga4
+docek	sr21 hr21 bs21
+docek nove godine	sr3 hr3 bs3
+docekati	hr25
+docekivati	hr3
+docela	cs52 sk26
+docelowo	pl24
+docena	es40 cbk4
+docenas	es28
+docencia	es37 ca16
+docenia	pl27
+doceniac	pl23
+doceniam	pl31
+docenic	pl25
+docenit	cs26
+docens	hu37 la35
+docent	nl44 ca42 sv37 pl26 sl25 tr16 da12
+docentas	lt29
+docente	es43 it42 pt39 nl32 lt14
+docenten	nl33
+docentes	es42 pt24
+docenti	it33
+docents	ca33
+docenza	it30
+doceo	la35
+docere	la35
+doceria	pt26
+doces	pt43
+doces ou travessuras	pt12
+docetl	cs12
+docga	ang4
+doch	de62 nl39 bar4 csb4 pdt4 mtq3 mhn3
+dochadza	sk26
+dochadzalo	sk16
+dochadzat	sk14
+dochadzec	hsb3
+dochar	ga35
+dochar direach	ga22
+dochas	ga22 gd3
+dochas a bheith agat as	ga22
+dochasach	gd3
+dochazelo	cs16
+dochazet	cs27
+dochazi	cs25
+dochazka	cs16
+dochder	pdc4
+docheansaitheacht	ga35
+docher	ro12
+dochloite	ga22
+dochma	ga35
+dochod	pl28 csb3
+dochod narodowy	pl3
+dochod netto	pl3
+dochodcov	sk14
+dochodku	sk21
+dochodky	sk13
+dochodok	sk26
+dochodow	pl19
+dochodowego	pl24
+dochodowy	pl34
+dochodu	pl31
+dochody	pl42
+dochody brutto	pl12
+dochodza	pl15
+dochodzenia	pl28
+dochodzenie	pl41
+dochodzi	pl36
+dochodzic	pl23
+dochodzic do	pl3
+dochodzic do glosu	pl3
+dochodzic do porozumienia	pl3
+dochodzic do skutku	pl3
+dochodzic do wladzy	pl3
+dochodzilo	pl13
+dochovaly	cs13
+dochovany	cs15
+dochrach	ga35
+dochracht	ga35
+dochraide	ga35
+dochreidte	ga35
+dochrud	sga4
+docht	ga35 de26
+dochta	bar4 pdt4
+dochter	nl52 hrx4 li4 nds4 dum4 ofs4 stq4 sco4 fy4
+dochterbedrijf	nl26
+dochteronderneming	nl30
+dochters	nl34
+dochtertje	nl27
+dochtor	szl3
+dochtuir	ga22
+dochtuir breige	ga22
+dochtuir teaghlaigh	ga22
+dochucovadlo	cs26
+dochuimsithe	ga35
+dochulaithe	ga22
+dochut	cs13
+dochvilny	cs13
+doci	sr12 hr12 bs12 jup3 mzs3
+doci na vidjelo	sr12 hr12 bs12
+dociec	pl26
+dociekac	pl13
+dociekliwy	pl26
+dociera	pl31
+docierac	pl17
+docierac do sedna	pl3
+docieraja	pl13
+docil	gl22 pt18 ca14 ro12
+docile	fr32 it31 en29
+docilement	fr26
+docilit	cs22
+docim	hr3 bs3
+docincel	ang4
+docing	sga4
+docinho	pt36
+docior	frp4
+docir	rm4
+dociskac	pl13
+docisnac	pl13
+docist	cs22
+dock	sv57 en40 vi22 id22
+docka	sv36
+dockal	cs20 sk15
+dockala	cs17 sk13
+dockali	cs15
+dockame	cs12
+dockan	sv24
+dockat	cs20 sk19
+docke	de26
+docker	en30 fr28
+dockhus	sv26
+dockinderi	lzz3
+docking	en33 de26
+dockingstation	de26
+dockor	sv26
+docks	en36 fr22 li3
+dockskap	sv13
+dockta	pdt4
+doclaid	sga4
+docman	zza3
+docnije	sr36 hr36 bs36
+docoissin	sga4
+docor	frp3 oc3
+docosan	de12
+docosane	fr12
+docosano	it12
+docs	en35 ca21
+docseolaiocht	ga22
+doct	ro12
+docte	fr26 ia4
+docter	rm4
+doctete	cs15
+docteu	nrf4
+docteur	fr47 fro4 wa4
+docteur en philosophie	fr12
+docteure	fr26
+docteurs	fr28
+docteuse	fr12
+docto	es26
+doctolero	pag4
+doctor	es49 en49 ro49 ca46 nl40 tl35 la35 ms31 hu29 sk29 id29 de28 da28 pt27
+doctor descult	ro3
+doctor en filosofia	es3
+doctor in filozofie	ro3
+doctor veterinar	ro12
+doctora	es39 ca30
+doctora veterinara	ro3
+doctoraat	nl29
+doctorado	es40
+doctoral	en36 ca26 es25
+doctorale	ro24
+doctorando	es26
+doctorat	ro44 ca40 fr39
+doctoratul	ro26
+doctoratus	la35
+doctoreasa	ro3
+doctores	es31
+doctoresse	fr26
+doctori	ro29
+doctorie	ro12
+doctorii	ro29
+doctorita	ro3
+doctors	en46 ca29 tl26
+doctorsgraad	nl26
+doctorul	ro33
+doctorului	ro31
+doctour	enm4
+doctrina	es41 ca38 la35 ro30 tl21 pro4
+doctrinaire	fr26
+doctrinalis	la35
+doctrinar	es12
+doctrinari	ca26
+doctrinario	es26
+doctrinas	es24
+doctrine	fr40 en40 nl33 ro26
+doctrinei	ro25
+doctriner	fro4
+doctrines	en33 fr22
+doctrinn'nie	nrf4
+doctrinne	nrf4
+doctrix	la35
+doctur	fro4
+doctus	la35
+docu	fr31 nl29 en25 tl23 tly3
+docuirethar	sga4
+docul	ga22
+doculacht	ga22
+document	ro46 ca46 fr45 en45 nl42 no25 tl25 ms22 id22 vi21 hi20 fur4 lmo4 oc4
+document camera	de12
+document de identitate	ro12
+document m hypertexte	fr12
+document object model	th35 es12 fr12 de12 it12 nl12 he12 no12
+documenta	ro32 ca26 it24 es23 fur3 lmo3
+documentacao	pt29
+documentacio	ca32
+documentacion	es30 gl22 oc4 an3 ast3
+documentada	ca28 es23 pt23
+documentado	es27 pt24
+documentados	es22
+documentaire	nl44 fr43
+documentairefilm	nl27
+documentaires	fr27 nl26
+documental	ca48 es44 gl35 pt25
+documentales	es29
+documentals	ca30
+documentar	ro44 ca37 pt34 es33
+documentara	ro15
+documentare	it34 ro33
+documentari	it28 oc4
+documentarie	sco4
+documentarie film	sco4
+documentario	it43 pt32
+documentarios	pt16
+documentariu	co4
+documentarse de	es12
+documentarse en	es12
+documentarul	ro27
+documentary	en43 tl28 bn24
+documentasion	vec4
+documentat	ca30 ro26
+documentata	it26
+documentate	ro25 it22
+documentati	it24
+documentatia	ro12
+documentatie	nl38 ro20
+documentation	fr40 en40
+documentato	it28
+documentats	ca21
+documentazione	it43
+documentazzione	nap4
+documentcamera	nl12
+documente	ro38 fr10
+documentele	ro34
+documentelor	ro30
+documenten	nl35
+documenter	fr22
+documenteur	fr26
+documenti	it40
+documento	it48 es47 pt47 gl35 vec3
+documento adjunto	es12
+documento d'identita	it3
+documento de identidade	pt12
+documento identitario	es12
+documentologie	fr12
+documentos	pt38 es38
+documents	en46 ca38 fr37 ta26 tl25 hi21 no20
+documentu	ast4
+documentul	ro31
+documentului	ro26
+documentum	la35
+documlai	sga4
+docura	pt22
+docuras ou travessuras	pt3
+docureality	es26
+docut	dlm4
+doczekac	pl22
+doczekal	pl13
+doczepic	pl13
+doczyscic	pl13
+doczyszczac	pl3
+frb	ja29
+h'iem	ace3
+h'ih'i	tsu4
+hua	vi37 sw35 sq35 en32 id28 ms27 tl24 sv23 da23 hi21 mi4 ak4 haw4 lus4
+hua 'ai	haw3
+hua 'ala	haw3
+hua 'olelo	haw3
+hua guofeng	de12
+hua helu	haw4
+hua himoe	mi3
+hua hoku	haw3
+hua karihi	mi4
+hua moa	haw4
+hua mulan	de12
+hua nganga	mi4
+hua palapala	haw4
+hua pao waho	mi3
+hua paraoa	mi3
+hua poraka	mi4
+hua pumau	mi3
+hua tuo	de12
+hua waina	haw4
+hua xia bank	de12
+hua'i	haw3
+hua'olelo	haw3
+huaabeꞌe	crn4
+huaale	haw4
+huaamr	dta4
+huaan	et22
+huab	mww4
+huab cua	mww4
+huab kib	mww4
+huab tais	hmc4
+huabalo	olo4
+huabei	de12
+huabiao	fi12
+huablab	mww4
+huabxeeb	mww4
+huaca	cod4 iqu4
+huacal	es26
+huacala	es3
+huacalxochitl	nci4
+huacamole	es12
+huacax	nhe4 top3
+huaccaixtlahuatl	nci4 nah3
+huaccho	es12
+huacha	es26
+huachafo	es26
+huachano	es12
+huachberiemt	pdt4
+huachdietsch	pdt4
+huachiman	es3
+huachjelieet	pdt4
+huachlaunt	pdt4
+huachmoot	pdt4
+huachmootich	pdt4
+huachn	bar4
+huachnasich	pdt3
+huacho	es26
+huachschool	pdt4
+huachwajch	pdt4
+huachwota	pdt4
+huaco	es26
+huactlatlaxixtli	nhe4
+huadhenes	sq22
+huadian	fr12 de12 nl12
+huadong	de12
+huaf	bar4
+huafrika iya hukusini	bez4
+huafuganistani	bez4
+huag	tl21
+huag totoka	rtm4
+huagapriesta	pdt4
+huahae	mi4
+huahca	nhe4
+huahi	kix3
+huahua	mi4
+huahua'i	haw3
+huahuaki	mi4
+huahuatau	mi4
+huai	jra4
+huai'an	de3
+huaibei	de12
+huaico	es26
+huaihua	de12
+huainan	de12
+huaiqa	wuh4
+huairavo	es12
+huaislandi	bez4
+huaj	sq35
+huajan	hu12
+huajendina	bez4
+huajiang	mjg4
+huajnan	hu12
+huak	cjm4
+huak guok	cdo3
+huak ngu	cdo3
+huaka	haw4
+huaka'i	haw3
+huakai	mi4
+huakau	mi4
+huaketo	mi4
+huaketo korona	mi4
+huaketo puku	mi4
+huakhukhing	kix3
+huaki	mi4
+huakita	mi4
+huakiwi	mi4
+huako	haw3
+huakore	mi4
+hual	cy35
+huala	nhn4 nci4 ruo3
+hualbania	bez4
+hualien	es26 fr26 de26 no12
+hualjelia	bez4
+huall	sq35
+hualla	nhn4 nci4
+huallca	es12
+hualtemo	nci4
+hualuba	bez4
+huamanu	mi4
+huamarres	sq22
+huamat	cim4
+huamata	mi4
+huamenia	bez4
+huamnyu	kix3
+huamnyuputshitshou	kix3
+huamo	mi4
+huamoa	mi4
+huamoni kore	mi4
+huamoni pumau	mi3
+huamoni whakaputu	mi4
+huamutu	mi4
+huan	vi37 nhn4 ext4 frr4
+huan chuong	vi3
+huan dan chinh am	vi3
+huan luyen vien	vi3
+huanaib	sga3
+huanak	vo4
+huanako	de12
+huandola	bez4
+huang	en34 id29 ms26 is23 tl22 ca22 vi21
+huang he	et35 eu35 es12 fr12 pt12 pl12 no12 ca12 jv4 lb4
+huang ho	sr12 hr12 bs12
+huang ho m hoanguo	sr12 hr12 bs12
+huang ju	de12
+huang pao tso	cpi3
+huang zhong	de12
+huanga	mi4
+huanga kai	mi4
+huanggang	de12 pl12
+huangguoshu wasserfall	de3
+huanghe	lad4
+huangjiu	pl12
+huanglaji	mjg4
+huangnan	de12
+huango	mi3
+huangola	bez4
+huangpu	es26 fr26 no26
+huangpu fluss	de3
+huangsaa	mjg4
+huangshan	de26
+huangshi	de12
+huanguila	bez4
+huangyan	mjg4
+huangzhou	pl12
+huanho	ro12
+huanhuanzi	mjg4
+huanhuer	mjg4
+huanta	es26
+huantigua na hubarubuda	bez4
+huanuhnuh	kix3
+huanui	mi4
+huanzi	mjg4
+huaoki	mi3
+huaone	mi4
+huaora	mi4
+huapae	mi4
+huapahua	nci4
+huapalli	nhe4
+huapalpatolli	nah4
+huapata	mi4
+huapoha	mi3
+huaputa	mi4
+huaqiao	fr12 de12
+huaquero	es12
+huaraa	alu4
+huarache	es26
+huarahi	mi4
+huarakau	mi3
+huaranga	mi4
+huarangatanga	mi4
+huarangatanga toto	mi4
+huarangi	mi4
+huarapa	mi4
+huararie	pdt4
+huarawa	mi4
+huarawa mangohe	mi3
+huarawa pumau	mi3
+huarawa taurangi	mi4
+huard	fr27
+huare	mi3
+huarea	mi4
+huarenhus	pdt4
+huarere	mi4
+huarewa	mi4
+huarique	es12
+huarite	mi4
+huarn	pdt4
+huaroa	mi4
+huart a collier	fr3
+huarua	mi4
+huasca	es26
+huasen	vo3
+huasho	es12
+huaso	es26
+huastlia	bez4
+huat	ms22 bar4 cim4
+huata	es26 mi4
+huatahi	mi4
+huatai	tkl3
+huataki	mi4
+huatare	mi4
+huatau	mi4
+huataue	mi4
+huathingtsiuh	kix3
+huatika	mi4
+huatiptip	kix3
+huatoka	mi4
+huatsint	et22
+huatzap	ncj4
+huauhtli	nci4 nah4
+huaurino	es12
+huaustlalia	bez4
+huawaere	mi4
+huawai	mi4
+huawdl	cy35
+huawei	hu37 de35 en33 cs29 id28 bg28 it28 tr27 no26 pl26 ms26 pt26 fi26 es24
+huawhenua	mi4
+huaxacac	nci3
+huaxi	de12
+huaxyacac	nah3
+huayalandi	bez4
+huayan	fr12 de12
+huayco	es26
+huaz	bnn4
+huazabajani	bez4
+huazoj	sq35
+hua⁴⁵	zyg4
+hua₁	cqd4
+kbo	ko32
+kbol	tbc4
+kɨʔt	ket4 yug4
+liƛ	khv4
+liƛ'a	khv4
+lszy	pl3
+men	sv68 no68 da67 en55 nl55 vi47 is44 lt42 ja39 ms37 id36 uz35 tk35 ug35
+men adasi	az22
+men bedh	kw4
+men bot	tyz3
+men da ber kica	tt3
+men da ber kisa	ba3
+men de le ep	vi3
+men e	mjt3
+men halla	sv3
+men kowas	kw4
+men mag een gegeven paard niet in de bek zien	nl12
+men naː	kru4
+men ngoc bich	vi3
+men oroli	uz35
+men paper gwelsigow	kw4
+men se vich	vi3
+men seni sevaman	uz35
+men seni sevem	crh4
+men seni soyyarin	tk22
+men seni yaxshi ko'raman	uz22
+men siarl	cy35
+men siarlmaen	cy35
+men siarlys	cy35
+men sizni sevaman	uz35
+men tieu hoa	vi3
+men yeu	vi3
+men's studies	pl12
+men1	hak35
+men2	hak35 sux4
+men3	hak35
+men4	yha4
+men5	hak35
+men6	hak35
+mena	ca51 sk47 sv41 es36 mg35 en30 lt29 id25 it25 cs25 fr23 ms22 pt22 no20
+mena tanda wena	zu35
+menaati	id25
+menabelkan	id12
+menabrak	id42 ms20
+menabung	id40 ms24
+menabur	ms35 id33
+menaca	fur3 oc3
+menacait	fr11
+menacant	fr24
+menacar	oc3
+menace	fr46 en35
+menace de mort	fr12
+menacee	fr15
+menacees	fr12
+menacent	fr26
+menacer	fr38
+menaces	fr33
+menaciar	ia4
+menacier	fro4
+menad	sv24 vo4
+menadah	ms21
+menade	sv39
+menadzer	sr30 hr30 bs30 pl22
+menadzerka	pl13
+menadzment	sr26 hr26 bs26
+menaes	mez3
+menafikan	ms34
+menafikannya	ms23
+menafsirkan	id28
+menafun	vo4
+menage	fr31 enm4
+menage a trois	pt3
+menage de printemps	fr3
+menager	fr22
+menagere	fr19
+menageres	fr12
+menageri	sv26
+menagerie	en28 pt26 de26 fr15
+menagers	fr10
+menages	fr18
+menagi	nrf3
+menagieren	de12
+menagih	id25 ms24
+menahan	ms50 id49
+menahan diri	id12
+menahannya	id27 ms21
+menahbiskan	id12
+menahun	id22
+menai	lt27
+menaik	ms24
+menaikan	id25 ms21
+menaiki	ms47 id32
+menaikkan	ms34 id32
+menaint	jiv4
+menaip	ms36
+menait	fr25
+menaj	ro12
+menaja	ms26
+menaje	es26
+menajer	tr36 ro12
+menajera	ro21
+menajeri	tr27
+menajerie	ro12
+menajerio	io4
+menajisto	io4
+menajo	io4
+menak	kaw4 ban3 su3 txb3
+menaka	mg35
+menakal	ms12
+menakano	huu3
+menakjubkan	id35 ms31
+menakluk	ms29
+menaklukan	id28
+menakluki	ms29
+menaklukkan	id41 ms34
+menakol	id12 ms12
+menakut	id25 ms24
+menakuti	id22
+menakutkan	id44 ms41
+menalupan	vo4
+menama	lt12
+menamai	id36
+menamainya	id25
+menamakan	ms41 id36
+menamakannya	ms25 id23
+menamatkan	ms45 id33
+menambah	id47 ms47
+menambahkan	id47 ms40
+menambahkannya	id23
+menambang	id22
+menambat	ms23
+menami	sk30
+menampakkan	ms40 id38
+menampar	id34 ms22
+menampik	id31 ms12
+menampilkan	id49 ms27
+menampung	id43 ms43
+menanam	ms43 id42
+menanamkan	id28 ms22
+menanatal	vo3
+menancap	id22
+menancapkan	id24
+menanchi	unm3
+menanda	ms25
+menandai	id31 ms24
+menandakan	ms42 id34
+menandatangani	id44 ms44
+menandatanganinya	ms22
+menandingi	ms26 id25
+menang	id55 ms46 jv4 mrw4
+menangani	id38 ms36
+menanganinya	id25
+menanggalkan	ms28 id25
+menanggapi	id33 ms22
+menanggapinya	id25
+menangguh nangguhkan	id3 ms3
+menangguhkan	ms34 id33
+menangguk di air keruh	ms12
+menanggulangi	id23
+menanggung	id32 ms31
+menangi	ms39
+menangis	ms53 id51
+menangisi	id34 ms25
+menangislah	ms26 id23
+menangkal	id25
+menangkan	id30
+menangkap	id48 ms47
+menangkap ikan	ms12
+menangkapnya	ms28 id27
+menangkis	ms24 id23
+menango	yxg4
+menanjak	id36 ms12
+menant	fr28
+menantang	id43 ms25
+menanti	ms46 id43
+menantikan	id39 ms26
+menantimu	id23 ms22
+menantu	ms44 id39
+menantu laki laki	id3
+menantu perempuan	id12 ms12
+menantunya	id23 ms21
+menanya	id12 ms12
+menanyai	id32 ms12
+menanyakan	id46 ms37
+menanyakannya	id22
+menapaki	id22
+menapina	mg35
+menapis	ms21
+menar	sv46 ca27 oc4 vec4
+menara	ms50 id47 iba4 jv4 gn3
+menara air	id12 ms12
+menara api	id12
+menara condong pisa	ms12
+menara eiffel	id12
+menara gading	id12 ms12
+menara jam	id12
+menara kawalan	ms12
+menara miring pisa	id12
+menara pendingin	id12
+menara pengawas	id12
+menara pisa	id12 ms12
+menara suar	id12
+menarca	pt26 it26
+menarche	la35 de26 sv26 nl12 fr3
+menard	en25 fr21
+menare il can per l'aia	it12
+menare vanto	it12
+menargetkan	id28
+menari	ms45 id44
+menari kejang	id12
+menarik	id55 ms54
+menarik balik	ms12
+menarik diri	id12 ms12
+menariknya	id31 ms27
+menarilah	ms22
+menarke	fi12
+menarkia	eu35
+menarola	it12
+menarquia	es26
+menars	tr3
+menaruh	id44 ms31
+menaruhnya	id22
+menas	lt47 sv30
+menas sala	lv12
+menasa	pap3
+menasaroa	yaq4
+menase	cs13 crs4
+menasehati	id25
+menasihati	ms40 id34
+menasihatkan	ms32 id12
+menasionalisasikan	id12
+menasser	frm4
+menat	sv29
+menata	id39 ms12
+menatap	id36 ms24
+menatapku	id26
+menatapmu	id25
+menatapnya	id26
+menatay	unm3
+menatra	mg35
+menatʋ	abi4
+menau	mnx4
+menaul	iba4
+menaungi	id25
+menavazana	mg35
+menavka	cs13
+menawan	ms36 id33
+menawan hati	ms12
+menawar	id38 ms28
+menawari	id22
+menawarkan	id49 ms48
+menawarkannya	id23 ms23
+menaxher	sq35
+menaxhim	sq35
+menaxk	unm3
+menayangkan	id37 ms22
+menaz	cs13
+menaza	es12
+menazeria	pl13
+menbauh	za4
+menbre	fro4
+menca	lv12
+mencabar	ms35
+mencabul	ms22
+mencabuli	ms22
+mencabuntukan	id12
+mencabut	id42 ms27
+mencaci	id23 ms21
+mencadangkan	ms43 id12
+mencair	ms34 id26
+mencairkan	id35 ms28
+mencakup	id36
+mencalonkan	id28 ms22
+mencambuk	id12
+mencambuki	id12
+mencamkan	id12
+mencampakkan	ms33 id12
+mencampur	id27 ms24
+mencampuri	id23 ms22
+mencampurkan	id34 ms24
+mencanangkan	id22
+mencancang	ms12
+mencangkung	ms32
+mencantumkan	id29
+mencao	pt28
+mencapai	id54 ms50
+mencapainya	id28 ms22
+mencaplok	id12 ms12
+mencari	id57 ms54
+mencari cari	id3
+mencari dan menyelamat	ms12
+mencarikan	id27 ms21
+mencariku	id22
+mencarimu	id26 ms23
+mencarinya	id32 ms31
+mencarut	ms26
+mencat	id12
+mencatat	id45 ms39
+mencatatkan	id29 ms25
+mencebik	ms12
+menceburi	ms23
+mencecah	ms31
+mencederai	id31
+mencederakan	ms33
+mencegah	id48 ms46
+mencegah lebih baik daripada mengubati	ms12
+mencegahnya	id28
+mencegat	id23
+mencek	su4
+mencekam	id34
+mencekik	id33 ms20
+mencela	id36 ms24
+mencelah	ms27
+mencelakakan	id31
+mencelup	id12
+mencemar	ms22
+mencemari	id24 ms21
+mencemarkan	ms26
+mencemaskan	id36 ms12
+mencemooh	id22
+mencemuk	id12 ms12
+mencengangkan	id23
+mencengkam	ms21
+mencengkeram	id32 ms12
+menceniq	ku22
+mencepatkan	id12 ms12
+mencer	gl35
+mencerahkan	id29
+mencerai	id12
+mencerai beraikan	id3 ms3
+menceraikan	ms34 id33
+menceramahkan	id12
+mencerdaskan	id25
+menceret	id12
+menceriakan	ms23 id12
+menceritakan	id49 ms46
+menceritakannya	id22
+mencerlang	id12 ms12
+mencerminkan	id32 ms29
+mencerna	id34 ms12
+mencernakan	id12 ms12
+menceroboh	ms30
+mencerobohi	ms21
+mencester	sk3
+mencetak	id38 ms29
+mencetak rompak	ms12
+mencetus	ms21
+mencetuskan	ms30 id22
+mench	lb3
+menchevik	fr26
+menchevique	es26 pt26
+menci	ca26
+mencicipi	id38
+mencii	eo35
+menciinda	eo35
+menciindi	eo35
+mencina	gl22
+mencineira	gl22
+mencineiro	gl22
+mencinger	sl25
+mencintai	id51 ms40
+mencintaiku	id32 ms29
+mencintaimu	id41 ms36
+mencintainya	id34 ms28
+mencio	eo35 ca29 es26
+mencion	es30 gl22
+menciona	es33 pt29 ca28
+mencionaba	es23
+mencionada	es30 pt27
+mencionadas	es28 pt26
+mencionado	es44 pt32
+mencionados	es30 pt28
+mencionam	pt23
+mencionan	es29
+mencionando	es23 pt23
+mencionar	es44 pt41 ca38 io4
+mencionaron	es24
+mencionas	es22
+mencionat	ca28
+mencione	es23
+mencionei	pt25
+mencionen	ca21
+menciones	es27
+mencioninda	io4
+menciono	es23 io4
+mencionou	pt30
+mencions	ca24
+mencioun	enm4
+mencipta	ms50 id34
+menciptakan	id51 ms35
+menciptakannya	id23
+mencit	id12 ms12
+mencium	id43 ms38
+mencium bau	id12
+menciumnya	id23
+mencius	la35 fr26
+menciut	id12
+mencoba	id55 ms30
+mencobanya	id32
+mencocokkan	id34
+mencoes	pt13
+mencolok	id41
+mencolok mata	ms12
+mencontoh	id32 ms12
+mencontohi	ms26
+mencontreng	id12
+mencopot	id22
+mencoret	id23
+mencorong	id12 ms12
+mencret	id12
+mencsiko	hu3
+mencu aknu ella	lv3
+mencuat	id25
+mencuba	ms36 id24
+mencubit	id32
+mencuci	id44 ms39
+mencuci otak	id12
+mencucinya	id23
+mencucuk	ms22
+mencuit	ms20
+mencukupi	ms45 id39
+mencukur	ms36 id27
+menculik	id38 ms30
+mencungkil	ms24
+mencuplik	id12
+mencurah	ms23
+mencurah minyak ke api	ms12
+mencurahkan	id26 ms25
+mencurangi	id12 ms12
+mencuri	id46 ms44 sq22
+mencuri curi	id3
+mencurigai	id27 ms22
+mencurigakan	id39 ms35
+mend	sq35 en33 sga4 yol4
+menda	sl36 eu35 la35 pl30 es26 rmq4 gn4 jv3 pi3
+menda savol bor	uz35
+mendabik dada	ms12
+mendabuccah	pim4
+mendacio	ia4
+mendacita	it13
+mendaciter	la35
+mendacium	la35
+mendadak	id45 ms43
+mendado kaj ofertado	eo35
+mendafin	eu35
+mendafsh	sq22
+mendaftar	ms43 id43
+mendaftarkan	id40 ms34
+mendag	gmh3
+mendagangkan	id12
+mendagri	id26
+mendahului	ms42 id38
+mendahulukan	id24 ms21
+mendai	enq4
+mendaki	ms43 id42
+mendakwa	ms43 id32
+mendalam	ms34 id34
+mendalami	id29 ms23
+mendamaikan	id24 ms23
+mendambakan	id25 ms23
+mendampingi	id30 ms22
+mendan	mga3
+mendanai	id27
+mendapat	ms58 id55
+mendapati	ms39 id31
+mendapatkan	id58 ms53
+mendapatkannya	id35 ms26
+mendarat	ms47 id45
+mendaratkan	id25 ms25
+mendasar	id29
+mendasari	id26
+mendasarkan	id23
+mendatang	id44 ms27
+mendatangi	id43 ms25
+mendatangimu	id23
+mendatanginya	id24
+mendatangkan	id43 ms32
+mendatar	id34 ms34
+mendate	eu35
+mendaun	id12
+mendax	la35
+mendayung	ms25 id23
+mendaz	es26
+mende	sw35 eu35
+mende sorag bar	tk35
+mendebal	eu35
+mendebal txori mokolodi	eu22
+mendebaldeko europa	eu35
+mendebaldeko platano	eu35
+mendebaldeko sahara	eu35
+mendebaldeko virginia	eu35
+mendebarkan	ms25 id23
+mendebik	id12 ms12
+mendedahkan	ms35
+mendedahkannya	ms21
+mendedikasikan	id27 ms25
+mendefinisikan	id29 ms22
+mendeham	id12
+mendekam	id22
+mendekap	id12
+mendekat	id42 ms39
+mendekati	id37 ms34
+mendekatiku	id22
+mendekatimu	id24
+mendekatinya	id26 ms22
+mendekatkan	id29 ms26
+mendeklarasikan	id26
+mendekorasi	id22
+mendekoste	eu35
+mendeku	eu35
+mendelebio	an4
+mendelebioa	eu35
+mendeleeviu	ro12
+mendeleevium	et35 vro4
+mendelefiwm	cy35
+mendelejev	cs13
+mendelejevi tabel	et35
+mendelejevijs	lv3
+mendelelevium	la35
+mendelevi	ca26 fur4 vi3 lmo3
+mendeleviamo	st4
+mendelevij	sr12 hr12 bs12 sl12
+mendelevijs	lv12
+mendelevimi	sm4
+mendelevin	vo4 is3
+mendelevio	gl35 eo35 pt13 es12 it12 nci4
+mendeleviom	br4
+mendelevis	lt12 sgs4
+mendeleviu	ro12 ast4 co4
+mendelevium	sq35 af35 la35 nl26 no26 de12 id12 ms12 cs12 sv12 da12 fi12 sk12 fo4
+mendeleviumu	rup4
+mendeleviy	uz35
+mendelevju	mt35
+mendelevjum	mt35
+mendelevyum	tr12 kw4
+mendelew	pl12 ks3 csb3
+mendelewyu	qu4
+mendelikai	ms12
+mendeljevij	sr12 hr12 bs12
+mendeljevijum	sr12 hr12 bs12
+mendelssohn	de35 en27
+mendelu	ln4
+mendemonda	hu12
+menden	enm4 odt4 zza4
+mendengar	id52 ms38
+mendengarkan	id48 ms36
+mendengarkanmu	id25
+mendengarkannya	id23
+mendengarnya	id30 ms24
+mendengkur	id36 ms32
+mendengung	id12 ms12
+mendengus	ms12
+mendenyut	id12 ms12
+mender	sq22 lld4 rm4 mjg4
+mender e bute	sq22
+mendera	ms23
+menderes	tr34
+menderhaka	ms23
+menderita	id49 ms36
+menderma	ms27
+mendermakan	ms26
+mendes	pt36 en32 ms26 pl25 es24 id24 it23 nl22 fr22 ca21
+mendesah	id37
+mendesain	id28
+mendesak	id44 ms32
+mendeshe	sq22
+mendesi	sq22
+mendesis	id31 ms12
+mendeskripsikan	id26
+mendetail	id23
+mendeteksi	id33
+mendez	en29 tl24 ms21 es15 ca11
+mendhula	sc3
+mendi	eu35 eo35
+mendi erregetxo	eu22
+mendi harritsuak	eu35
+mendiami	id34 ms26
+mendiamkan	ms23 id22
+mendiang	ms39 id37
+mendiant	fr31
+mendiante	fr26
+mendiants	fr22
+mendicant	ca26
+mendicante	gl35 it32 es26
+mendicanti	it23
+mendicar	gl35 ca12 ia4 oc4
+mendicare	it28
+mendicino	it26
+mendico	la35 it26
+mendicor	la35
+mendicus	la35
+mendidih	ms29 id28
+mendidihkan	ms12
+mendidik	ms42 id42
+mendier	fr30
+mendiga	gl35 pt28 es26
+mendigar	es31 pt27
+mendigo	pt36 gl35 es33
+mendigos	pt23 es23
+mendigu	ast3
+mendigune	eu35
+mendikai	ms12
+mendikar	io4
+mendikate	eu35
+mendikbud	id27
+mendikero	io4
+mendil	tr39
+mendilerro	eu35
+mendim	sq35
+mendinding	id12 ms12
+mending	en29 id28 iba4
+mendingan	id25
+mendinginkan	id24
+mendinho	pt12
+mendiola	tl29
+mendirek	tr12
+mendirikan	id45 ms40
+mendis	sq35 zza3
+mendiskriminasikan	ms12
+mendiskusikan	id40
+mendistribusikan	id27
+menditsu	eu35
+mendiversifikasi	id12
+mendixka	eu35
+mendizale	eu35
+mendje	sq35
+mendjemadh	sq35
+mendjemadhesi	sq22
+mendjendritur	sq35
+mendo	gl35 eo35
+mendoa	id12
+mendoakan	id30 ms27
+mendoan	id22
+mendobrak	id24
+mendocino	es29 en26
+mendoj	sq35
+mendoj, pra jam	sq35
+mendokumentasikan	id25
+mendominasi	id32 ms24
+mendonca	pt17
+mendongkrak	id34
+mendonorkan	id22
+mendorong	id48 ms43
+mendorongnya	id27 ms22
+mendosa	tk35 lt12 lv12
+mendosus	la35
+mendoweszka	pl12
+mendownload	id22
+mendoza	ca36 tl35 eu35 nl34 it34 es34 pt33 ro32 en32 pl32 tr31 fr30 no29 de28
+mendoza nutomegaƒoƒome	ee4
+mendranza	lld4
+mendroa	gl35
+mendu	apt3
+mendua	sc3
+menduba	tpn4
+menduduki	id33 ms29
+menduga	id33 ms25
+mendukung	id52 ms40
+mendukungku	id22
+mendukungmu	id25
+mendukungnya	id27
+mendula	sc3
+mendulang	id22
+mendum	la35
+mendung	id36 ms35 kxd4
+mendunia	id37 ms12
+mendusin	bew4
+mendustai	id12
+mendy	tpn4 tpw4
+mene	no44 da44 fi41 cs39 sl39 sk38 lt29 fr22 bug4 chy4 ang4 mqs4 agq3 txb3
+mene je vice	cs3
+mene pallent	txb3
+mene pois	fi12
+menear	es26 lad4
+meneau	fr26
+menebahkan	id12
+menebak	id43
+menebang	ms25 id24
+menebar	id36 ms12
+menebarkan	id31 ms12
+menebus	ms38 id28
+menecenny	cs13
+menecer	az35
+menechiha	sac3
+menecke	rmc3
+menecment	az35
+mened	sv27 no26 da12
+menedek	hu23
+menedeket	hu17
+menedekhaz	hu20
+menedekhely	hu3
+menedekjog	hu3
+menedekkero	hu3
+menedzer	pl23 sl15 sr3 hr3 bs3
+menedzeri	lv14
+menedzeris	lv16
+menedzerka	pl13
+menedzment	sl22
+menedzmenta	lv12
+menedzser	hu41
+menedzsere	hu27
+menedzsment	hu41
+menee	fi47 fr19
+meneekin	fi25
+meneeko	fi17
+meneer	nl47 af35
+menees	fr17
+menef	vo4
+menefro	eo35
+menegah	ms34
+menegak	ms36 id12
+menegakkan	ms40 id39
+menegang	id12 ms12
+menegangkan	id38 ms32
+menegaskan	id35 ms29
+meneges	kw4
+menego maestro	vec3
+menegosiasikan	id22
+meneguhkan	id23
+menegur	id37 ms26
+meneh	jv3
+menehtya	fi13
+menehtyi	fi32
+menehune	haw4
+meneillaan	fi22
+menej	sk53
+meneja	sw35
+menejer	uz35
+menejimenti	sw35
+menek	kw4 ban3 cst3
+meneka	ms25
+menekan	id45 ms42
+menekankan	id33 ms29
+menekki	fi31
+menekse	tr24
+menekse gulu	tr3
+menekse rengi	tr3
+menekuk	id22
+menekul	hu27
+menekules	hu26
+menekulesi	hu11
+menekulnek	hu13
+menekulni	hu17
+menekulo	hu14
+menekulsz	hu13
+menekult	hu29
+menekultek	hu20
+menekulteket	hu12
+menekulttabor	hu3
+menekuni	id27
+menel	pl31
+menelaah	id32
+menelan	id42 ms42
+menelantarkan	id32
+menelefon	ms37
+menelen	lnd4
+menelepon	id41
+meneliti	id32 ms28
+menelpon	id28
+menelurkan	id23
+menelusuri	id38 ms31
+menem	es24 zza4
+menema	rap3
+menemaan	fi23
+menemana	mi4
+menemani	id34 ms32
+menemaniku	id27 ms22
+menemanimu	id28 ms24
+menemaninya	id26 ms23
+menembak	id44 ms37
+menembak jatuh	ms12
+menembaki	id26
+menembakkan	id29 ms23
+menembaknya	id22 ms21
+menembus	ms35 id35
+menembusi	ms43 id12
+menemen	tr29
+menemene	ty4
+menemme	fi29
+menempa	id34 ms34
+menempah	ms30
+menempati	id34 ms23
+menempatkan	id49 ms34
+menempatkannya	id28 ms22
+menempel	id42
+menempelkan	id25
+menempuh	id44 ms39
+menempuhi	ms22
+menempur	id12 ms12
+menemu	ms21
+menemui	ms50 id46
+menemuinya	id26 ms25
+menemukan	id56 ms44
+menemukan solusi	id12
+menemukanku	ms24
+menemukanmu	id26
+menemukannya	id31
+menemuyareɛ	ak4
+menen	nl40 fi35 dum4 enm4 odt4
+menenaflamat	vo4
+menenangkan	id44 ms39
+menendang	id38 ms26
+menendez	en26 es13
+menengah	id47 ms40
+menenggak	id30
+menenggelami	ms12
+menenggelamkan	id37 ms28
+menengok	id26 ms12
+menenjit	tr32
+menent	fr16
+menentang	ms51 id44
+menentangnya	ms26 id24
+menentu	ms30 id27
+menentukan	id49 ms47
+menentukannya	id22
+menenun	id32
+meneor	fro4
+menepati	ms31 id28
+menepekw	unm3
+menepi	id25
+menepis	id23
+menepuk	id24 ms21
+mener	no48 da46 fr45 lld4 xmm4 pap4
+mener en bateau	fr12
+mener la barque	fr12
+mener la danse	fr12
+mener le bal	fr12
+mener par le bout du nez	fr12
+menera	fr12
+menerajui	ms26
+menerakan	id12 ms12
+menerangi	id28 ms26
+menerangkan	ms42 id37
+menerapkan	id45 ms26
+menerapkannya	id22
+menerbangkan	ms28 id28
+menerbitkan	id41 ms26
+menerbitkannya	ms21
+meneriakkan	id24
+menerima	id55 ms54
+menerimamu	id25
+menerimanya	id31 ms29
+menerjang	id36 ms12
+menerjemahkan	id39 ms23
+menerka	id23
+menero	an4
+menerobos	id38 ms24
+meneroka	ms30
+menerokai	ms24
+meneror	id22
+menerpa	id24
+menertawakan	id28
+menerus	id35 ms30
+menerusi	ms31
+meneruskan	ms46 id43
+meneruskannya	ms22
+menes	da33 no30 ca22 hu17 fr15
+menesa	lv28 tpi4
+menesciri	sc3
+meneses	tl22
+menesi	lv34 lt30
+menesiai	lt30
+menesiais	lt23
+menesiams	lt18
+menesiem	lv26
+menesiena	lt3
+menesim	lv15
+menesines	lt14
+menesinis	lt15
+menesiniu ciklas	lt3
+menesio	lt26
+menesis	lv31 lt21
+menesiu	lt26
+menesiui	lt17
+menesius	lt28
+menesmen	tpi4
+menesos	lv19
+menesouta	sgs3
+menesreizes	lv13
+meness	lv36
+meness aptumsums	lv3
+meness gaisma	lv3
+meness gaisma f du	lv3
+menesszivs	lv3
+menester	ca31 es30 lad4
+menesteres	es28
+menesterozo	lad4
+menestra	es26 vec4
+menestral	es26 ca26
+menestrel	pt26 fr13 ro12 frm4 fro4 nrf3
+menestrello	it26
+menestrer	ca12
+menestrier	frm4
+menestros permeninks	sgs3
+menestrouthi	kw4
+menestya	fi27
+menestyi	fi25
+menestykseen	fi29
+menestyksekas	fi20
+menestyksekkaasti	fi14
+menestyksella	fi15
+menestyksellinen	fi26
+menestyksen	fi32
+menestyksesta	fi14
+menestykseton	fi3
+menestymaan	fi12
+menestymaton	fi3
+menestyneet	fi26
+menestynein	fi25
+menestynyt	fi40
+menestys	fi45
+menestyskirja	fi26
+menestysta	fi21
+menestystuote	fi26
+menestyva	fi23
+menestyvat	fi14
+menestyy	fi28
+menesu	lv24
+menesus	lv26
+menet	hu45 fi32 unm3
+meneta	fi15
+menetap	id44 ms43
+menetapkan	ms47 id46
+menetas	ms29 id28
+menetben	hu25
+menete	hu27
+menetek	id12
+menetel	hu12
+meneteles	hu3
+menetella	fi18
+menetelma	fi28
+menetelmaa	fi14
+menetelmalla	fi14
+menetelman	fi14
+menetelmaoppi	fi3
+menetelmat	fi13
+menetelmatiede	fi3
+menetelmia	fi16
+menetes	id28
+meneteskan	id36
+menetet	hu24
+menetetaan	fi12
+menetetty	fi30
+meneth	kw4 osx4
+menetia	mi4
+menetido	hu11
+menetin	fi26
+menetiranyito	hu3
+menetlus	et35
+menetmek	tr12
+menetralisir	id22
+menetralkan	id22
+menetrend	hu42
+menetrier	fr13
+menettaa	fi33
+menettaa ... taju	fi3
+menettaa arvoa	fi3
+menettaa henkensa	fi3
+menettaa hermonsa	fi3
+menettaa jarkensa	fi3
+menettaa kasvonsa	fi3
+menettaa malttinsa	fi3
+menettaa rahansa	fi3
+menettaa tajuntansa	fi3
+menettaa toivonsa	fi3
+menettaa yhteys	fi3
+menettaminen	fi13
+menettaneet	fi15
+menettanyt	fi21
+menettavat	fi15
+menettely	fi36
+menettelytapa	fi27
+menettelytavat	fi26
+menetterti jegy	hu3
+menetterv	hu12
+menetti	fi36
+menettivat	fi14
+menetyksen	fi26
+menetys	fi41
+meneur	fr35
+meneur de train	fr12
+meneurs	fr22
+meneutralkan	ms23
+meneva	fi14
+menevaa	fi12
+menevan	fi20
+menevat	fi25
+menewaskan	id39 ms33
+menewek	pot3
+menez	br4
+menez gwenn	br4
+menez tan	br3
+menezes	pt29
+menezuela	ast4
+meneʉjʉbo	cub4
+menfaat	tr28
+menfi	tr30 it26
+menfis	es26 ast4
+menfiy	crh4
+menfrici	scn3
+menfu	njh3
+menfur	tr32
+meng	id34 ms32 en31 de29 tl25 nl23 lb4 mkj4 zza4
+meng dec oi	vi3
+meng haoran	de12
+meng ma	tyz3
+meng nhung	tyz3
+meng oi	vi3
+meng'enya	sw35
+meng2	yue35
+meng4	yue35
+meng6	yue35
+menga	is32 ktu4 kg4 src4 lmo4 sc4 gul4 sg3
+mengabadi	id12
+mengabadikan	id26
+mengabaikan	id45 ms41
+mengabaikanku	id22
+mengabaikannya	id25
+mengabari	id22
+mengabarkan	id27
+mengabdi	id30 ms26
+mengabdikan	id27 ms25
+mengabolisi	id12
+mengabstrakkan	id12
+mengabui mata	ms12
+mengabulkan	id38 ms35
+mengaburi	ms23
+mengaburkan	ms23 id23
+mengacah	ms12
+mengacau	ms39 id12
+mengacaukan	id27
+mengacu	id33 ms24
+mengacungkan	id22
+mengada	ms28 id26
+mengadakan	id49 ms46
+mengadap	ms28
+mengadaptasi	id32
+mengadili	id34 ms34
+mengadopsi	id31 ms23
+mengadu	id39 ms32
+mengaduk	id23
+mengadukan	id23
+mengagak	ms23
+mengagetkan	id25
+mengagih	id12 ms12
+mengagihkan	ms22
+mengagumi	id31 ms29
+mengagumimu	id23
+mengagumkan	ms31 id31
+mengah	ms33
+mengahwini	ms33
+mengahwininya	ms23
+mengahwinkan	ms21
+mengaibkan	ms21
+mengairi	id12
+mengais	id22
+mengait	ms30
+mengaitkan	id37 ms27
+mengajak	id46 ms44
+mengajakku	id23
+mengajakmu	id22
+mengajaknya	id28 ms23
+mengajar	ms49 id48
+mengajari	id41 ms32
+mengajariku	id25 ms22
+mengajarinya	id24
+mengajarkan	id37 ms32
+mengajarkanku	id25 ms22
+mengajarkanmu	id25 ms21
+mengajarkannya	ms23 id23
+mengajarnya	ms26
+mengaji	ms27 id26
+mengajuk	id12 ms12
+mengajukan	id47 ms41
+mengajukan tantangan	id12
+mengakali	id32
+mengakhiri	id47 ms43
+mengakhirinya	id23
+mengakibatkan	id37 ms31
+mengakomodasi	id26
+mengakselerasikan	id12
+mengakses	id33 ms29
+mengaksesnya	id23
+mengaktifkan	id42 ms40
+mengaku	id50 ms49
+mengakui	id48 ms45
+mengakuinya	id26 ms21
+mengakuisisi	id23
+mengakulah	ms22
+mengalah	ms47 id39
+mengalahkan	id50 ms49
+mengalahkannya	id25 ms25
+mengalami	id54 ms51
+mengalaminya	id30 ms22
+mengalih	ms27
+mengalih suara	ms12
+mengalihbahasakan	id12
+mengalihkan	id32 ms32
+mengalir	ms48 id47
+mengalirkan	id36 ms28
+mengalokasikan	id23
+mengalu	ms27
+mengalu alukan	ms3
+mengamalkan	ms32 id26
+mengamanahkan	ms23
+mengamanatkan	id12 ms12
+mengamankan	id43 ms24
+mengamati	id43 ms35
+mengambang	id37 ms26
+mengambarkan	ms24
+mengambil	ms58 id55
+mengambilnya	id29 ms27
+mengamplopi	id12
+mengampuni	id37 ms30
+mengampunkan	ms22
+mengamuk	ms42 id37
+mengan	ang4
+menganalisa	id26 ms24
+menganalisis	id40 ms29
+mengancam	id45 ms45
+mengancingkan	id12 ms12
+mengandaikan	ms26
+mengandalkan	id33 ms24
+mengandi	is24
+mengandung	id50 ms46
+mengandungi	ms45 id12
+mengandungkan	ms25
+menganggap	id49 ms39
+menganggapku	id23
+menganggapmu	id27
+menganggapnya	id31 ms30
+menganggarkan	ms24
+menganggotai	ms12
+menganggu	ms30 id27
+mengangguk	id38 ms32
+menganggur	id35 ms26
+mengangkakan	id12 ms12
+mengangkat	id48 ms46
+mengangkatnya	id28 ms22
+mengangkut	id40 ms39
+mengangsurkan	id12
+menganiaya	ms35 id34
+menganjurkan	id38 ms35
+mengano	es26
+mengano y zutano	es12
+mengantar	id32
+mengantara	id12 ms12
+mengantarai	id12 ms12
+mengantarkan	id32 ms23
+mengantarkannya	id25
+mengantarnya	id24
+mengantepi	id12
+mengantikan	ms22
+mengantisipasi	id28
+mengantongi	id34
+mengantri	id25
+mengantuk	ms41 id40
+menganugerahkan	ms25
+menganut	id38 ms33
+menganyam	ms21 id12
+mengapa	id54 ms52
+mengapakah	ms24
+mengapakirut	pam4
+mengapit	id30 ms12
+mengaplikasikan	id25
+mengapresiasi	id26
+mengapung	id26 ms21
+mengar	nl12
+mengarah	id46 ms44
+mengarahkan	ms45 id43
+mengarahkannya	ms23
+mengarang	id38 ms38
+mengarik	id12 ms12
+mengarsipkan	id12
+mengartikan	id38
+mengarungi	id26
+mengarut	ms45
+mengaryakan	id12
+mengasah	id35 ms24
+mengasdan	pam4
+mengasihani	id23 ms22
+mengasihi	ms31 id30
+mengasingkan	ms38 id34
+mengasuh	id37 ms31
+mengasumsikan	id25
+mengasyikkan	id22
+mengata	ms27
+mengatai	ms12
+mengatakan	id57 ms52
+mengatakannya	id30
+mengatasi	id47 ms46
+mengatasinya	id33 ms22
+mengatasnamakan	id25
+mengatup	ms12
+mengatur	id49 ms44
+mengaturkan	ms25
+mengaturnya	id25
+mengaum	ms32 id12
+mengaut	ms25
+mengawai	id12 ms12
+mengawal	ms50 id40
+mengawali	id43 ms12
+mengawalnya	ms20
+mengawan	ms27
+mengawasi	id45 ms42
+mengawetkan	id30
+mengawinkan	id30
+mengawur	id12 ms12
+mengawuri	id12 ms12
+mengayomi	id23
+mengayuh	id23 ms21
+mengayunkan	id23
+mengd	nn4
+mengde	no45
+mengdelaere	no13
+mengden	no33
+mengdene	no21
+mengder	no36
+menge	de51 no27 sq22 mi4 kiu4 zza4
+mengebom	ms28 id22
+mengebor	id34
+mengebuk	id12
+mengebumikan	ms22
+mengecam	id36 ms26
+mengecap	id31 ms12
+mengecapi	ms23
+mengecas	ms24
+mengecat	id25 ms24
+mengecek	id31
+mengeceknya	id22
+mengecewakan	id35 ms31
+mengecewakanmu	id27 ms24
+mengecewakannya	id23
+mengecil	id36 ms25
+mengecilkan	id39 ms35
+mengecoh	id32
+mengecor	id12
+mengecup	id12
+mengecut	ms25
+mengedar	ms33 id12
+mengedarkan	ms23 id23
+mengedepankan	id26
+mengedipkan	id31
+mengedit	id24 ms12
+mengeja	ms34 id34
+mengejapkan	id12 ms12
+mengejar	id47 ms38
+mengejarmu	id22
+mengejarnya	id26 ms24
+mengejek	ms27 id27
+mengejekku	ms22
+mengejut	ms40
+mengejutkan	id45 ms33
+mengekalkan	ms43 id12
+mengekalkannya	ms22
+mengekang	ms24 id23
+mengeklik	id12
+mengekod	ms22
+mengekop	id12
+mengekori	ms28
+mengeksekusi	id28
+mengeksploitasi	ms25 id24
+mengeksplorasi	id27
+mengekspor	id34
+mengekspos	id24
+mengekspresikan	id29
+mengekstrak	ms22 id22
+mengelabui	id35 ms30
+mengelak	ms46 id36
+mengelakkan	ms47 id12
+mengelakkannya	ms21
+mengelamun	ms22
+mengelar	ms22
+mengelas	id12
+mengelaskan	id12 ms12
+mengeldrankie	af35
+mengele	sr12 hr12 bs12
+mengeleleu	pau4
+mengelend	nl12
+mengelilingi	ms44 id43
+mengelilinginya	id22 ms22
+mengeling	nl26
+mengelirukan	ms41
+mengelola	id35 ms25
+mengelompokkan	id33
+mengeluarkan	id50 ms49
+mengeluarkannya	id24 ms23
+mengeluh	ms46 id45
+mengeluhkan	id38
+mengelupas	id31
+mengelus	id22
+mengem	ca25 lb4
+mengemas	ms29 id25
+mengemasi	id12
+mengemaskini	ms22
+mengemaskinikan	ms12
+mengembalikan	id47 ms45
+mengembalikannya	id26 ms23
+mengemban	id28
+mengembang	ms28 id26
+mengembang biakkan	id3
+mengembangkan	id50 ms41
+mengembangkannya	id24 ms21
+mengembara	ms35 id26
+mengembun	id12 ms12
+mengemis	ms39 id37
+mengempang	id12 ms12
+mengemudi	id40 ms30
+mengemudikan	id35 ms12
+mengemukakan	id40 ms38
+mengen	nl38 de33 ca30 lb4
+mengena	ms34 id24
+mengenai	ms56 id55
+mengenainya	ms29 id22
+mengenakan	id48 ms34
+mengenakannya	id23
+mengenakkan	id22
+mengenal	id50 ms47
+mengenali	ms44 id34
+mengenalimu	ms26
+mengenalinya	ms25 id24
+mengenalkan	id28 ms25
+mengenalmu	id30 ms28
+mengenalnya	id30
+mengenalpasti	ms39
+mengenang	id42 ms40
+mengenangkan	ms32 id12
+mengenaskan	id25
+mengencangkan	id25
+mengendahkan	ms25
+mengendalakan	id12
+mengendalikan	id46 ms37
+mengendalikannya	id24 ms20
+mengendap	id36 ms32
+mengendarai	id32 ms23
+mengendiagramm	de12
+mengendus	id30
+mengene	tr12
+mengenepikan	ms21
+mengenlehre	de26
+mengentext	de12
+mengentheorie	de12
+mengentuti	id12
+mengenverhaltnis	de13
+mengenyam	id34 ms12
+mengeong	ms12
+mengepalai	ms32 id31
+mengepam	ms26
+mengepung	id38 ms30
+menger	lb4
+mengerah	ms22
+mengerahkan	id39 ms36
+mengeram	id12
+mengerang	id23
+mengeras	id25 ms25
+mengeraskan	id12 ms12
+mengeratkan	ms33 id12
+mengerikan	ms42 id34
+mengering	id26 ms23
+mengeringkan	id35 ms24
+mengerjakan	id36 ms32
+mengerjakannya	id28
+mengerti	id53 ms49
+mengertilah	id24
+mengerubungi	id12
+mengeruhkan	ms21
+menges	ca26 sq22 sl16
+mengesahkan	ms46 id35
+mengesahkannya	ms22
+mengesalkan	id12
+mengesampingkan	id26
+mengesan	ms37
+mengesan kerosakan	ms12
+mengesankan	id32 ms28
+mengeset	id12
+mengesima	id12
+mengesyaki	ms28
+mengesyorkan	ms38
+mengetahui	id52 ms50
+mengetahuinya	id32 ms27
+mengetap	id12 ms12
+mengetatkan	ms32 id12
+mengetepikan	ms26
+mengetes	id23
+mengetik	id38 ms12
+mengetinkan	ms12
+mengetuai	ms44 id12
+mengetuk	id39 ms36
+mengeu	ca21
+mengevakuasi	id25
+mengevaluasi	id27
+menggabung	id12
+menggabung padan	ms12
+menggabungkan	id44 ms38
+menggabungkannya	ms21
+menggaet	id22
+menggagalkan	id27 ms27
+menggagas	id22
+menggairahkan	id37
+menggalakkan	id31 ms29
+menggalang	id25
+menggalas	ms21
+menggali	id43 ms40
+menggali kubur sendiri	ms12
+menggambar	id33 ms23
+menggambarkan	id46 ms32
+menggambarkannya	id24 ms23
+mengganas	ms24
+menggandakan	id36 ms26
+menggandeng	id28
+mengganggap	ms21
+mengganggu	id49 ms47
+mengganggumu	id22
+mengganggunya	id22
+menggangu	id28 ms25
+mengganjal	id23
+mengganjar	id12
+mengganti	id47 ms38
+menggantikan	id46 ms45
+menggantikannya	ms28 id28
+menggantinya	id29 ms23
+menggantung	id39 ms31
+menggantungkan	id36 ms22
+menggapai	id29 ms23
+menggarap	id27
+menggariskan	ms23
+menggaru	ms12
+menggaruk	id27
+menggasak	id12 ms12
+menggatal	ms25
+menggebrak	id31
+menggebu	id23
+menggebuk	id12
+menggegarkan	ms23
+menggelabah	ms22
+menggelapkan	ms22
+menggelar	ms39 id34
+menggelarkan	ms24
+menggelarkannya	ms21
+menggelarnya	ms25
+menggeledah	ms20
+menggeleding	id12 ms12
+menggelegak	ms21
+menggelegar	id22
+menggeleng	id31 ms12
+menggeletar	ms27
+menggeliat	id23 ms12
+menggeliatkan	ms12
+menggeligis	id12 ms12
+menggelikan	ms24 id23
+menggelitik	id35
+menggelogok	ms12
+menggeluti	id33
+menggema	id23
+menggemak gemak	id3 ms3
+menggemari	id22 ms22
+menggemaskan	id29 ms22
+menggembirakan	ms32 id25
+menggemparkan	id23 ms21
+menggempur	ms24
+menggenang	id12
+menggencat	id12 ms12
+menggendong	id34
+menggenggam	id28 ms22
+menggenjot	id12
+menggerakan	id25 ms21
+menggerakkan	ms42 id41
+menggerek	ms12
+menggergaji	ms12
+menggerogoti	id23
+menggeropyok	id12 ms12
+menggertak	id26
+menggerunkan	ms25
+menggerutu	id22
+menggesa	ms27
+menggeser	id26
+menggetarkan	id24 ms22
+menggigil	ms29 id26
+menggigit	id39 ms28
+menggila	ms30 id28
+menggiring	id26
+menggiurkan	id34
+menggoda	id44 ms40
+menggodam	ms32
+menggodanya	id23
+menggodok	id12
+menggonggong	id34
+menggoreng	ms24 id24
+menggoreng jeluk	ms12
+menggosok	id38 ms33
+menggoyang	id24
+menggoyangkan	id22
+menggubah	id12 ms12
+menggugah	id24
+menggugat	id37 ms27
+menggugurkan	id32 ms30
+menggula	id12
+mengguling	id12
+menggulingkan	id36 ms27
+menggulir	id12
+menggulung	id24 ms22
+mengguna	ms24
+menggunakan	id58 ms56
+menggunakannya	id36 ms34
+mengguncang	id27
+menggunting	ms12
+menggusur	id31 ms12
+mengguyur	id23
+menghabisi	id27
+menghabiskan	id50 ms48
+menghabiskan biaya	id12
+menghablurkan	ms12
+menghadang	id27
+menghadap	ms45 id44
+menghadapi	id51 ms50
+menghadapinya	ms32 id29
+menghadiahkan	id31 ms27
+menghadiri	id45 ms33
+menghadirkan	id32 ms24
+menghadkan	ms22
+menghafal	id29 ms27
+menghafalkan	ms12
+menghairankan	ms24
+menghajar	id24
+menghakimi	ms40 id39
+menghakis	ms24
+menghala	ms31
+menghalakan	ms22
+menghalalkan	ms24
+menghalang	ms49 id33
+menghalang halangi	id3 ms3
+menghalangi	id43 ms39
+menghalanginya	id22
+menghalangnya	ms28
+menghalau	ms41 id35
+menghalusi	id12 ms12
+menghambat	id42 ms30
+menghamburkan	id30 ms12
+menghampakan	ms23
+menghampiri	id41 ms33
+menghampiriku	id22
+menghampirinya	id22
+menghancurkan	id48 ms45
+menghancurkannya	id24
+menghangatkan	id28 ms21
+menghanguskan	id31 ms12
+menghantam	id28
+menghantar	ms51 id32
+menghantarkan	ms34 id33
+menghantarnya	ms27
+menghantui	ms31 id26
+menghapal	id22
+menghapus	id47 ms29
+menghapuskan	ms36 id36
+menghapusnya	id25
+mengharamkan	ms32
+mengharap	id28 ms27
+mengharapkan	ms48 id47
+mengharapkanmu	id23
+mengharapkannya	id23
+menghargai	id48 ms37
+menghargaimu	id23
+menghargainya	id26 ms25
+mengharukan	id25 ms23
+mengharumkan	ms26 id24
+mengharungi	ms29
+mengharuskan	id31
+menghasilkan	id52 ms48
+menghasilkannya	ms23
+menghasut	ms29 id24
+menghayati	ms26 id24
+menghayun	ms22
+menghebohkan	id23
+menghela	id37
+menghelakan	id12 ms12
+menghemat	id40
+menghembus	ms21
+menghembuskan	id25 ms25
+menghendaki	id27 ms22
+menghentam	ms27
+menghentikan	id47 ms47
+menghentikanmu	id23
+menghentikannya	id26 ms23
+mengherankan	id27
+mengheret	ms34
+menghianati	id24
+menghias	ms23 id23
+menghiasi	id38 ms36
+menghibur	id34 ms28
+menghiburkan	ms30
+menghidangkan	ms23
+menghidap	ms32
+menghidapi	ms24
+menghidu	ms33 id12
+menghidupi	id26
+menghidupkan	ms43 id43
+menghidupkan ulang	id12
+menghilang	id47 ms45
+menghilangkan	id48 ms35
+menghilangkannya	id24
+menghimbau	id23
+menghimpun	id27
+menghina	ms44 id42 ro3
+menghinaku	ms23
+menghinanya	ms21
+menghindar	id31 ms26
+menghindari	id48 ms32
+menghindarinya	id26
+menghindarkan	id24
+menghipnotis	id24
+menghirap	id12 ms12
+menghiraukan	ms36 id34
+menghiris	ms31
+menghirup	id30 ms27
+menghisap	id29 ms29
+menghitam	id22
+menghitung	id46 ms30
+menghitungnya	id23
+menghormat	id12
+menghormati	ms38 id36
+menghormatimu	id23
+menghormatinya	id26 ms23
+menghubungi	id38 ms32
+menghubungiku	id23
+menghubunginya	id23 ms20
+menghubungkan	id45 ms31
+menghubungkannya	id24
+menghujat	id33
+menghukum	ms44 id41
+menghukummu	id22
+menghulu	id12
+menghulurkan	ms27
+menghuni	id25 ms23
+menghuraikan	ms23
+mengi	is37 sw35 id12 non4 su4
+mengianu	sro4
+mengibarkan	ms25 id23
+mengibuli	id12 ms12
+mengidam	ms21
+mengidap	id30 ms26
+mengidentifikasi	id44 ms20
+mengidentifikasikan	id22
+mengidolakan	id24
+mengier	frp4 fro4
+mengigau	ms25 id12
+mengigil	ms22
+mengijinkan	id26 ms22
+mengikat	id44 ms44
+mengikatkan	id22
+mengikis	id32 ms32
+mengiklankan	ms24 id22
+mengiktirad	id12
+mengiktiraf	ms37
+mengikut	ms51 id35
+mengikuti	id54 ms50
+mengikutinya	id30 ms26
+mengikutnya	ms22
+mengikutsertakan	id22
+mengiler	id12
+mengilhami	id23
+mengilhamkan	ms24
+mengimbak imbak	id3
+mengimbang balas	ms12
+mengimbangi	ms26 id26
+mengimbangkan	id12 ms12
+mengimbas	ms36
+mengimbau	id24 ms23
+mengimpal	ms12
+mengimpaskan	id12 ms12
+mengimpi	ms12
+mengimpikan	ms22
+mengimplementasikan	id25
+mengimpor	id35
+mengimport	ms21
+mengin	ca20
+menginang	id12 ms12
+menginap	id33 ms33
+mengincar	id29
+mengindahkan	id23
+mengindikasikan	id39
+menginfeksi	id28
+menginformasikan	id37
+mengingat	id51 ms44
+mengingati	ms42 id30
+mengingatkan	id47 ms37
+mengingatkanku	id24
+mengingatkanmu	id24
+mengingatkannya	id23 ms22
+mengingatmu	id26 ms22
+mengingatnya	id29
+menginginkan	id49 ms30
+menginginkanmu	id26
+menginginkannya	id28
+mengingkari	ms27 id26
+menginjak	id31 ms25
+menginjakkan	id25 ms22
+menginnuran	ibl4
+menginsafi	ms12
+menginspirasi	id31 ms24
+menginstal	id23
+menginstruksikan	id34 ms12
+mengintai	id27 ms26
+mengintegrasikan	id26
+mengintimidasi	id23
+mengintip	id30 ms27
+menginvasi	id32
+menginvestasikan	id25
+menginvestigasi	id22
+mengira	ms46 id44
+mengirim	id52 ms42
+mengirimkan	id48 ms39
+mengirimkannya	id26
+mengirimnya	id26
+mengiring	ms35 id12
+mengiringi	ms42 id37
+mengiris	id23
+mengirit	id12
+mengisahkan	ms33 id28
+mengisap	id25 ms23
+mengisarkan	id12
+mengisbolga	is3
+mengisi	id48 ms45
+mengisinya	id25
+mengisolasi	id25
+mengistiharkan	ms21
+mengistirahatkan	id23
+mengisyaratkan	id36 ms22
+mengisytiharkan	ms29
+mengitar	id12 ms12
+mengitari	id27
+mengiz	ug35
+mengizinkan	id43 ms39
+mengizinkannya	id24
+mengjafraedi	is3
+mengjes	sq22
+mengkagumkan	ms26
+mengkaji	id38 ms34
+mengkarung	id12
+mengkhabarkan	ms12
+mengkhawatirkan	id31 ms24
+mengkhianati	id40 ms38
+mengkhususkan	id27
+mengkilap	id27
+mengkira	ms12
+mengklaim	id35 ms23
+mengklarifikasi	id22
+mengklasifikasi	id12
+mengklasifikasikan	id32 ms12
+mengklik	id23 ms12
+mengkol	su3
+mengkombinasikan	id23
+mengkonfirmasi	id30 ms23
+mengkonfirmasikan	id22
+mengkonsumsi	id31
+mengkonversi	id23
+mengkoordinasikan	id23
+mengkristalkan	ms12
+mengkritik	id41 ms34
+mengkritisi	id23
+mengkudu	ms22
+mengleudh	kw4
+mengleuz	br4
+mengleuziou	br3
+mengo minane	zdj4
+mengobati	id33 ms22
+mengobatinya	id24
+mengobrol	id40
+mengoceh	id12
+mengoda	ms21
+mengode pakem	id12
+mengode tetap	id12
+mengolah	id29 ms12
+mengoleksi	id26
+mengoleng	id12 ms12
+mengoleskan	id23
+mengolok	id24
+mengomentari	id38
+mengonfigurasikan	id12
+mengonfirmasi	id24
+mengoni	src4 sc4
+mengonsekrasi	id12
+mengonsumsi	id30
+mengontrak	id22
+mengontrol	id44 ms22
+mengoper	id12 ms12
+mengoperasikan	id30
+mengoperkan	id12 ms12
+mengoprek	id12
+mengoptimalkan	id35
+mengorak	ms21
+mengorat	ms27 id12
+mengorbankan	ms35 id32
+mengorbit	id24 ms23
+mengorek	ms35 id32
+mengoreksi	id24
+mengorganisir	id23 ms12
+mengosongkan	id35 ms27
+mengosu	sc3
+mengotori	id24
+mengoyak	ms20
+mengoyakkan	ms21
+mengrania	nap3
+mengsel	nl38
+mengsu	sl12
+mengt	nl24
+mengu	ote4
+mengu dahnini	ote3
+mengua	cbk4
+menguai	sc4
+menguak	id34
+menguao	cbk4
+menguap	id39 ms24
+menguar	es26 id12 ms12 ast4
+menguare	sc4
+menguasai	id50 ms49
+menguasainya	id24 ms21
+menguat	id29
+menguatkan	id32 ms32
+menguatkuasakan	ms22
+mengubah	ms52 id52
+mengubahmu	id25
+mengubahnya	id30 ms26
+mengubahshai	ms12
+mengubahsuai	ms24
+mengubat	ms21
+mengubati	ms28
+mengubur	id35
+menguburkan	id32 ms12
+mengucap	id27 ms23
+mengucapkan	id47 ms38
+mengucapkannya	id26
+mengudara	id28 ms22
+mengue	es26
+mengufuk	ms12
+mengugut	ms28
+menguji	ms44 id43
+menguji kaji	ms12
+mengukir	id27 ms27
+mengukuhkan	ms36 id34
+mengukur	id33 ms28
+mengulang	id42 ms27
+mengulangi	id40 ms31
+mengulanginya	id25
+mengular	ms12
+mengulas	ms26 id25
+mengulur	id22
+mengulurkan	id34
+mengumbah	id12 ms12
+mengumbar	id24
+mengumpamai	id12
+mengumpamakan	id12
+mengumpan	ms24
+mengumpat	id26 ms24
+mengumpul	ms35
+mengumpulkan	id49 ms45
+mengumumkan	id46 ms44
+mengun	is43
+mengunakan	ms28 id25
+mengunar	is25
+mengunarmoda	is3
+mengunci	id29 ms28
+mengundang	id46 ms42
+mengundangnya	id22
+mengundi	ms42 id31
+mengunduh	id37
+mengundur	ms25
+mengundurkan	id44 ms37
+mengunggah	id28
+mengungguli	id25
+mengungkap	id31 ms25
+mengungkapkan	id48 ms39
+mengungkapkannya	id25
+mengungkit	id24 ms23
+mengungsi	id28
+mengunjungi	id48 ms32
+mengunjunginya	id27
+menguntit	id12 ms12
+menguntiti	id12 ms12
+menguntukkan	id12
+menguntungkan	id34 ms32
+mengunyah	id30 ms27
+mengupah	ms30
+mengupas	id35 ms24
+mengupayakan	id26
+mengupil	id12
+mengurai	id22
+menguraikan	id38
+mengurangi	id49 ms38
+mengurangkan	ms44 id12
+menguras	id38
+mengurat	ms25
+mengurniakan	ms37
+mengurung	ms26 id24
+mengurungkan	id31 ms12
+mengurus	id45 ms34
+mengurusi	id30 ms24
+menguruskan	ms36
+mengurusnya	id22
+mengurut	ms25
+mengusahakan	id37 ms35
+mengusap	id26
+mengusik	id25 ms25
+mengusir	id44 ms42
+mengusirnya	id23
+mengusulkan	id41 ms22
+mengusung	id30 ms21
+mengutamakan	id30 ms26
+mengutarakan	id35 ms32
+mengutip	id41 ms29
+mengutuk	id40 ms32
+mengutus	id29 ms25
+mengye	nay4
+mengyelejev	hu12
+mengz	pcc4 za4
+mengz ndil	pcc4
+mengzi	de26 fi12
+mengzu	tsu4
+menh	vi38 tcb4 za4
+menh de	vi3
+menh lenh	vi3
+menh lenh thuc	vi3
+menha	kmb4
+menhaden	pl12 fi12
+menhe	kw4
+menhely	hu12
+menhesen	kw4
+menhmenh	za4
+menhus	tr12
+meni	sl53 sr52 hr52 bs52 fi45 tr33 cs26 sk24 yo22 id12 rup4 ht4 ote4 tta4
+meni ba gan	wyi4
+menia	sk33
+meniadakan	id23
+menian	osx4
+meniar rezio	lad4
+meniarap	ms22
+menic	sga4
+menica	sr12 hr12 bs12
+menich	dum4
+menici	cs13
+menidakkan	ms22
+menie	nl26
+menievogel	nl12
+menig	no36 nl35 da35 sv26 prg4
+menige	af35 da24 no20
+menigeen	nl28
+meniger	mt22
+menighed	da36
+menigheden	da27
+menigheder	da21
+menighedsrad	da10
+menighet	no38
+menigheten	no29
+menighetene	no21
+menighetens	no21
+menigheter	no25
+menigmaal	nl26
+menigte	nl40
+menih	sl39 szy4
+menihi	sl27
+menija	apn3
+menijo	sl35
+menik	sl12
+menikah	id53 ms32
+menikahi	id45 ms29
+menikahinya	id26 ms21
+menikahkan	id35
+menikahlah	id25
+menikai	ms12
+menikam	id33 ms29
+menikin	fi27
+menikmati	id50 ms39
+menikmatinya	id31 ms23
+meniko	fi17
+meniks	prg3
+menil	sl30 sk28 cs14
+menila	sl27 sk26 cs13 pam4
+menilai	id48 ms34
+menilaimu	id22
+menilainya	id24 ms23
+menili	sk28 sl28
+menill	chl4
+menim	sl34
+menimba	id25 ms23
+menimbang	ms26 id24
+menimbulkan	id47 ms37
+menimbun	id22 ms22
+menimbunkan	id12
+menimce	crh4
+menimme	fi29
+menimo	sl29
+menimos	oc3
+menimpa	id31 ms30
+menimpali	id12
+menimpamu	id22
+menimpanya	id23
+menimsemek	crh4
+menin	fi37 tk22 ast3 ckt3
+menin adym	tk22
+menina	pt50 gl22
+menina do olho	pt12
+menina dos olhos	pt12
+menina macha	pt12
+menina mulher	pt3
+meninada	pt26
+meninas	pt38
+menindak	id33
+menindaklanjuti	id34
+menindas	ms36 id35
+menine	lt14
+menines	lt19
+mening	da52 no50 nl49 sv46 uz35 af35 ug22
+meningar	sv30
+meninge	es26 pt26 it26 fr13 ro12 ca12
+meningen	sv37 no34 da34 nl30
+meningene	no23
+meningeooma	fi26
+meninger	no36 da30
+meninggal	id54 ms54
+meninggal dunia	id12 ms12
+meninggalkan	ms54 id53
+meninggalkanku	id26
+meninggalkanmu	id34 ms30
+meninggalkannya	ms30 id30
+meninggalnya	id30 ms22
+meninggi	id34 ms33
+meninggikan	id35 ms34
+meninghitis	tl12
+meningiitti	fi26
+meningiom	ro12 cs12
+meningioma	es26
+meningit	sv26
+meningita	ro18
+meningitas	lt12
+meningite	it33 pt32 fr18
+meningitida	cs26 sk3
+meningitis	la35 hr32 en32 da31 es30 de28 ca27 nl27 id25
+meningitisz	hu12
+meningito	eo35
+meningits	lv3
+meningitt	no26 nn4
+meningkat	id49 ms48
+meningkatkan	id55 ms41
+meningkatnya	id31
+meningococco	it26
+meningococo	es26
+meningokok	pl12
+meningokokki	fi26
+meningsfull	sv33 no30
+meningsfullt	sv26 no22
+meningsfylt	no32
+meningslos	no24 sv23 da18
+meningslosa	sv14
+meningslose	no11 da10
+meningslost	no19 sv18 da14
+meningsmaling	da20 no17
+meningsmalingene	no9
+meningsmalinger	no10 da10
+meningsmalingerne	da8
+meningsmotstandare	sv10
+meningsmotstandere	no24
+meningsuiting	nl29
+meningsundersogelse	da3
+meningsutbyte	sv26
+meningsverschil	nl31
+meningsverschillen	nl23
+meningsyttring	sv12
+menini	lt13
+menininha	pt35
+menininkai	lt33
+menininkais	lt26
+menininkas	lt44
+menininke	lt13
+menininko	lt31
+menininku	lt23
+menininkus	lt26
+meninio	lt30
+meninis	lt28
+meniniu	lt15
+meninjau	id39 ms38
+menino	pt48 gl22
+meninos	pt36
+menins	prg4
+meninxite	gl35
+meniny	sk36
+menipis	id27
+menipiskan	id12 ms12
+menipu	ms52 id43
+menique	es17
+menique de la mano	es3
+menir	id12 kaw3
+menirea	ro25
+meniru	id42 ms33
+menirukan	id34
+menis	fi28
+menisc	ca26
+meniscek	sl3
+menisco	it26 es26 pt26
+menisi	fi35
+menisin	fi30
+menisivat	fi14
+menisk	pl26 sv26
+meniski	fi12
+menisks	lv12
+meniskus	de26 cs26 tr3
+menisque	fr13
+menistre	fro4
+menit	id56 cs32 sk30 ro28 fi27 ms26
+menit sa	sk3
+menit se	cs3
+menit smer	cs3
+menita	ro15
+menite	sl31 ro29
+meniti	id25 sl12
+menitik	ms22
+menitikberatkan	id22
+menitip	id12
+menitipkan	id25
+menitis	ms25
+menitiskan	ms24
+meniu	lt42 ro39
+meniul	ro28
+meniunti	yxg3
+meniup	ms37 id36
+menivat	fi22
+meniwi pakliq	ug35
+menj	hu36 pdt4
+menj el	hu12
+menja	ca32 sl26
+menjabarkan	id34
+menjabat	id34 ms29
+menjac	sr3 hr3 bs3
+menjacnica	sr3 hr3 bs3
+menjada	ca26
+menjadi	id65 ms63
+menjadi es	id12
+menjadi jadi	id3 ms3
+menjadi taruhan	id12
+menjadikan	ms40 id40
+menjadikanku	id24
+menjadikanmu	id29 ms26
+menjadikannya	id34 ms33
+menjador	ca42
+menjadora	ca28
+menjadors	ca26
+menjadualkan	ms22
+menjadwalkan	id33
+menjafigues	ca12
+menjaga	id53 ms53
+menjagal	id12
+menjagamu	id29
+menjaganya	id29 ms27
+menjahanamkan	ms22
+menjahit	id37 ms28
+menjajah	ms25 id24
+menjajakan	id22
+menjajal	id23
+menjajo	sl25
+menjalani	ms48 id39
+menjalaninya	id28 ms22
+menjalankan	ms51 id50
+menjalankannya	id27 ms24
+menjalar	ms26 id25
+menjalara	ms21
+menjalin	id44 ms29
+menjalinkan	ms24
+menjalnik	sl26
+menjamel	ca12
+menjamin	id44 ms44
+menjamu	ms28 id28
+menjamur	id22
+menjana	ms29
+menjanakan	ms21
+menjanca	ca3
+menjane	sq22
+menjanes	sq22
+menjangan	id32 ms12
+menjangka	ms27
+menjangkakan	ms29
+menjangkau	id40 ms37
+menjangkaui	ms24
+menjangkit	id12 ms12
+menjangkiti	ms27
+menjanjikan	id43 ms32
+menjanoj	sq22
+menjant	ca28
+menjar	ca52 is12
+menjar escombraria	ca12
+menjar porqueria	ca12
+menjar rapid	ca3
+menjarah	id36 ms31
+menjarak	id12 ms12
+menjaring	id23
+menjaringkan	ms30
+menjars	ca27
+menjat	ca29
+menjati	sl35
+menjatuhkan	ms46 id44
+menjatuhkanmu	id22
+menjatuhkannya	ms21
+menjauh	id37 ms34
+menjauhi	id31 ms30
+menjauhkan	ms32 id31
+menjava	sl38 ca23
+menjave	sl29
+menjaven	ca21
+menjavi	sl27
+menjavo	sl28
+menjawab	id50 ms49
+menjawabnya	id29 ms28
+menjayakan	ms31
+menjden	za4
+menje	sq22
+menjebak	id26
+menjebol	id22
+menjegal	id12
+menjehere	sq22
+menjejak	ms30
+menjejaki	ms40 id12
+menjejakkan	ms24
+menjejaskan	ms31
+menjek	hu33
+menjelajah	ms31 id28
+menjelajahi	id30 ms25
+menjelang	id37 ms33
+menjelaskan	id51 ms48
+menjelaskannya	id25
+menjelma	ms28 id28
+menjelmakan	ms22
+menjembatani	id24
+menjemput	ms43 id31
+menjemputnya	id25 ms22
+menjen	hu35
+menjenek	hu27
+menjengah	ms12
+menjengkelkan	id38 ms25
+menjenguk	id26 ms22
+menjepit	id22
+menjerat	id34 ms24
+menjerit	id38 ms36
+menjerkah	ms12
+menjernihkan	id12 ms12
+menjetek	hu32
+menji	fwe3
+menjijikan	id25 ms22
+menjijikkan	id35 ms26
+menjilat	id38 ms28
+menjilati	id23
+menjimatkan	ms30
+menjinakkan	id32 ms22
+menjiwai	ms22
+menjo	ca24
+menjodohkan	id23
+menjsel	pdt4
+menjual	id50 ms50
+menjualnya	id30 ms27
+menjuarai	ms29 id29
+menjulang	id36 ms33
+menjumpai	ms34 id26
+menjunam	ms28
+menjunje	es26
+menjunjung	id27 ms24
+menjunjung kasih	ms12
+menjunk	hu22
+menjurje	es26
+menjurus	ms29 id22
+menjuruskan	id12 ms12
+menka	lt28
+menkaa	fi17
+menkai	lt31
+menkas	lt29
+menkat	fi32
+menke	lt17
+menke ala	mjg4
+menkes	id23 tk22
+menkeu	id22
+menki	jbo4 txb4
+menkiausio	lt26
+menkixsu	unm4
+menko	id26
+menkul	tr29
+menkul kiymetler borsasi	tr3
+menkun	arn3
+menlu	id23
+menm	ht4 crs4
+menma	mga4
+menmae	sga4
+menmeg	otw4
+menmen	sv23
+menn	is58 no46 mga4 ang4
+menn karv	br3
+menna	fi43
+menna alas	fi3
+menna asiaan	fi3
+menna asian ytimeen	fi3
+menna eteenpain	fi3
+menna horrostilaan	fi3
+menna hukkaan	fi3
+menna huonompaan suuntaan	fi3
+menna ja tulla	fi3
+menna jonnekin	fi3
+menna jonoon	fi3
+menna kaupaksi	fi3
+menna kiertotieta	fi3
+menna kihloihin	fi3
+menna kirkolle	fi3
+menna konkurssiin	fi3
+menna kotiin	fi3
+menna kuin kuumille kiville	fi3
+menna kylille	fi3
+menna lapi	fi3
+menna liian pitkalle	fi3
+menna lomalle	fi3
+menna maata	fi3
+menna makuulle	fi3
+menna manan majoille	fi3
+menna myttyyn	fi3
+menna naimisiin	fi3
+menna niin kuin stromsossa	fi3
+menna niin pitkalle, etta	fi3
+menna nukkumaan	fi3
+menna ohi	fi3
+menna omaan ansaansa	fi3
+menna pain helvettia	fi3
+menna perille	fi3
+menna pieleen	fi3
+menna poikki	fi3
+menna pois	fi3
+menna porssiin	fi3
+menna rikki	fi3
+menna sankyyn jnk kanssa	fi3
+menna sekaisin	fi3
+menna sielta mista aita on matalin	fi3
+menna sukset ristiin	fi3
+menna sukset ristiin jonkun kanssa	fi3
+menna takaisin	fi3
+menna takapuoli edella puuhun	fi3
+menna toihin	fi3
+menna ulkomaille	fi3
+menna ulos	fi3
+menna uudestaan naimisiin	fi3
+menna uusiin naimisiin	fi3
+menna vessaan	fi3
+menna virran mukana	fi3
+menna yhdesta korvasta sisaan ja toisesta ulos	fi3
+menna yli	fi3
+menna yli siita mista aita on matalin	fi3
+menna ylitse	fi3
+menna ylos	fi3
+mennaan	fi29
+mennaanko	fi12
+mennaj	ht4
+mennase	ht4
+mennavoonna	vot3
+menne	hu33 vot4
+menne voon	vot4
+menned	hu25
+menneef	wo3
+menneen	fi31
+menneet	fi35
+mennefer	sk12
+menneiden	fi26
+menneisyyden	fi29
+menneisyydessa	fi23
+menneisyydesta	fi15
+menneisyys	fi37
+menneisyyteen	fi27
+menneisyytta	fi13
+menneita	fi14
+mennek	hu38
+mennel	hu15
+mennem	hu36
+mennen	fi27
+mennene	no35
+mennenes	no21
+mennesc gecynd	ang4
+menneske	da49 no48 nn4
+menneskeabe	da12
+menneskeape	no26
+menneskeben	no26
+menneskeform	no26 nn4
+menneskehaj	da12
+menneskehandel	no36 da31 nn4
+menneskehed	da12
+menneskeheden	da30
+menneskehedens	da26
+menneskehet	no26
+menneskeheten	no32
+menneskehetens	no25
+menneskekropp	no26 nn4
+menneskekroppen	no21
+menneskelig	no44 da42
+menneskelig skjold	no12
+menneskelige	da35 no32
+menneskeliggore	da3
+menneskelighed	da22
+menneskeligt	da27
+menneskeliv	no37 da27 nn4
+menneskene	no37 da31
+menneskenes	no26 da24
+menneskeofring	no26 nn4
+mennesker	no55 da46
+menneskeret	da12
+menneskerett	no29 nn4
+menneskerettigheder	da30
+menneskerettighederne	da37
+menneskerettighet	no26
+menneskerettighetene	no28
+menneskerettigheter	no42
+menneskerne	da22
+menneskers	da33 no29
+menneskes	da26 no22
+menneskeskabt	da21
+menneskeskabte	da23
+menneskeskapt	no31 nn4
+menneskeskapte	no24
+menneskeskjold	da12
+menneskeslekt	no12
+menneskesmugling	da12
+menneskesonen	nn4
+menneskesonnen	da18 no13
+menneskesyn	no20
+mennesket	da35 no34
+menneskets	da33 no31
+menneskeverd	no23
+menneskje	nn4
+mennessa	fi29
+mennessaan	fi15
+mennet	ckv4
+menni	hu54 chk4
+mennica	pl26
+mennick	gv4
+mennie	hu35
+mennige	de26
+mennigvogel	de12
+mennina	is28
+menning	is44 non4
+menningar	is36
+menningararf	is24
+menningarheima	is23
+menningarheimum	is24
+menningarleg	is25
+menningarlega	is26
+menningarlegt	is24
+menningarlegu	is24
+menningarlegum	is24
+menningarlegur	is12
+menningarlifi	is11
+menningarmalaradherra	is12
+menningarmalaraduneytid	is10
+menningarmalum	is10
+menningarmidstod	is11
+menningarminjar	is23
+menningarnam	is3
+menningarnott	is12
+menningarsnaudur	is3
+menningarsogu	is11
+menningin	is25
+menningu	is38
+menningunni	is23
+menninkainen	fi15
+mennirnir	is32
+mennisc	ang4
+mennisclic	ang3
+mennisco	odt4 goh4
+menniskja	fo4
+mennlich	hrx4 pdc4
+menno	nl26
+mennofer	cs26 sk12
+menns	no27
+mennt	is39 non4
+mennta	is44
+menntadir	is12
+menntadur	is16
+menntakerfi	is25
+menntakerfinu	is23
+menntamal	is12
+menntamala	is12
+menntamalanefnd	is10
+menntamalaradherra	is19
+menntamalaraduneytid	is13
+menntamalaraduneytinu	is12
+menntamalaraduneytisins	is12
+menntamalum	is13
+menntaskola	is16
+menntaskolann	is14
+menntaskolans	is15
+menntaskolanum	is18
+menntaskoli	is3
+menntaskolinn	is14
+menntastofnanir	is25
+menntastofnun	is33
+menntavisindasvid	is14
+menntavisindasvidi	is11
+menntavisindasvids	is10
+menntud	is12
+menntun	is50
+menntunar	is32
+mennula	nap4 sc3 scn3
+mennungu	ms12
+mennwit	gcf4
+menny	hu35 fi30
+menny priestor	sk3
+mennybe	hu25
+mennyben	hu25
+mennybolt	hu12
+mennydorges	hu18
+mennydorgesmadar	hu3
+mennyei	hu41
+mennyek	hu24
+mennyezet	hu35
+mennyezeti ventilator	hu3
+mennyi	hu52
+mennyi az ido	hu3
+mennyi ideig	hu12
+mennyi ideje	hu12
+mennyibe	hu30
+mennyiben	hu33
+mennyiert	hu13
+mennyire	hu53
+mennyiseg	hu28
+mennyisegben	hu20
+mennyisege	hu17
+mennyiseget	hu13
+mennyisegi	hu21
+mennyisegi elemzes	hu3
+mennyisegi lazitas	hu3
+mennyisegu	hu22
+mennyit	hu37
+mennyivel	hu32
+mennyko	hu3
+mennyorszag	hu25
+mennyt	fi52
+mennytta	fi16
+meno	it57 sk55 fi46 lt45 sw35 hu32 vot4
+meno che meno	it12
+meno istorikas	lt12
+meno istorike	lt3
+meno male	it12
+meno paluulippu	fi3
+meno sala	lt12
+meno'ke	chy3
+menoa	fi36
+menobatkan	id30 ms12
+menodai	id33 ms22
+menoera	fi15
+menog	laa4
+menoihin	fi26
+menoista	fi26
+menoj	sl31 sq22
+menoja	fi31
+menojen	fi28
+menoko	ain4 arn4
+menokok	ms20
+menokotshwai	st4
+menolak	ms50 id50
+menolakmu	id23
+menolaknya	id29 ms27
+menoleh	ms28 id28
+menolippu	fi30
+menolla	st4
+menolong	id46 ms43
+menolongmu	id24
+menolongnya	id26 ms23
+menom	sk40
+menomale	it23
+menomare	it26
+menomato	it26
+menomesta	fi26
+menominee	fr26 to4
+menomini	tk35
+menomini nutomegaƒoƒome	ee4
+menonaktifkan	id26
+menongkrong	id12 ms12
+menonjol	id33 ms29
+menonjolkan	ms25 id25
+menonton	id48 ms44
+menontonnya	id25 ms22
+menoon	fi25
+menopaluulippu	fi26
+menopaluumatka	fi12
+menopang	id37 ms12
+menopaus	et35 sv26 ms12
+menopausa	pt31 it31 ca27
+menopause	en32 id31 de27 no26 tl23 fr17 su3
+menopausia	es30
+menopaussi	fi26
+menopauza	az35 uz35 pl26 cs26 sr12 hr12 bs12 sk12 ro3
+menopauze	nl28 sq22 lv12 lt3
+menopauzo	io4
+menopavza	sl12
+menopome	fr3
+menopoz	tr32
+menor	es51 pt50 ca47 gl35 tl32 cbk4 oc4 fro4
+menor bretaigne	fro4
+menor d'edat	ca12
+menor d'etat	ca12
+menor de edad	es12 tl12 ceb4
+menor de idade	gl35
+menor indicio	es12
+menor que	pt12
+menora	es26 de26 pl26 nl26 sv26 no26 fi26 pt13 ca13 tr12 tl12 sr12 hr12 bs12
+menoragie	ro12
+menorah	it26 en24 id12 ms12
+menorao	eo35
+menorca	ca34 es22
+menorehkan	id23
+menores	es38 pt36
+menoridade	gl35 pt26
+menoro	eo35
+menorqui	ca8
+menorquina	ca20
+menorquins	ca23
+menorragia	it26 fi12
+menorragie	fr3
+menorrea	es12 it12
+menorrhagie	de12
+menors	ca37
+menos	es58 pt58 gl35 ca22 ast4 lad4 osp4
+menos aun	es3
+menos da una piedra	es12
+menos e mais	pt3
+menos es mas	es3
+menos mal	gl35 es12 pt12
+menoscabar	es26
+menospreciable	es12
+menospreciar	es31
+menosprezar	gl35 pt30
+menossa	fi41
+menosta	fi26
+menot	fi42
+menotte	fr26
+menottes	fr32
+menovany	sk16
+menovat	sk22
+menovat sa	sk3
+menovatel	sk3
+menove	cs13
+menove riziko	cs3
+menovej	sk26
+menovell	ca26
+menovite	sk26
+menovy	cs21
+menovy kurz	cs3
+menovy trh	cs3
+menowe	enm4
+menowgh	kw4
+menoxenie	fr3
+menoz	br4
+menpar	id22
+menpeetlik	ug35
+menpihr	pon4
+menpiy qutup	ug35
+menpora	id25
+mens	no57 da56 nl52 af35 la35 en34 sv29 fr28 ms22 id22 tl21 nn4 lld4 crs4
+mens que	oc4
+mens rea	fr12
+mens'a	oyd4
+mensa	it40 de36 la35 es27 en27 lfn4 prg3
+mensa scriptoria	la35
+mensaap	nl26
+mensabotaj	ms21
+mensachtige	nl26
+mensafono	es3
+mensage	osp4
+mensageiro	pt37
+mensageiro do vento	pt12
+mensageiro instantaneo	pt3
+mensageiros	pt24
+mensagem	pt52
+mensagem de texto	pt12
+mensagem privada	pt12
+mensagens	pt38
+mensagero	osp4
+mensahe	tl46 ceb4 bcl4
+mensaheng	tl29
+mensahero	tl35
+mensais	pt27
+mensaje	es51 cbk4
+mensaje de interes publico	es3
+mensaje de texto	es12
+mensaje de voz	es12
+mensaje fundamental	es12
+mensaje instantaneo	es3
+mensaje privado	es12
+mensaje textual	es12
+mensaje vocal	es12
+mensajear	es26
+mensajen	tet4
+mensajeria	es13
+mensajeria instantanea	es3
+mensajero	es37 cbk4
+mensajeros	es22
+mensajes	es38
+mensal	pt41
+mensalao	pt14
+mensalidade	pt31
+mensalidades	pt24
+mensalmente	pt35
+mensan	duo4
+mensare	sc4
+mensarium	la35
+mensasarkan	ms29
+mensaxe	gl35 ast4
+mensaxeiro	gl35
+mensaxeria instantanea	gl22
+mensaxeru	ast4
+menscevica	it26
+menscevico	it26
+mensch	de52 en26 nl21 bar4 hrx4 nds4 pdt4 gsw4 lb3 mhn3
+mensch mit aussersinnlicher wahrnehmung	de3
+menschen	de59
+menschenaffe	de26
+menschenaffin	de3
+menschenauflauf	de26
+menschenfressend	de12
+menschenfresser	de26
+menschenfreund	de27
+menschenfrint	pdt4
+menschengedenken	de27
+menschengemacht	de26
+menschengeschlecht	de26
+menschenhai	de12
+menschenhandel	de33
+menschenhandler	de13
+menschenhandlerin	de3
+menschenjagd	de26
+menschenkette	de27
+menschenkunde	de26
+menschenleben	de27
+menschenleer	de27
+menschenlehre	de12
+menschenliebe	de26
+menschenmasse	de26
+menschenmenge	de34
+menschennatur	de26
+menschenopfer	de28
+menschenraub	de26
+menschenrecht	de33
+menschenrechte	de42
+menschenrechtsaktivist	de26
+menschenrechtsverletzungen	de23
+menschensan	pdt3
+menschenscheu	de26
+menschenschmuggel	de26
+menschenseele	de27
+menschenskind	de26
+menschensohn	de26
+menschenverachtend	de29
+menschenverstand	de24
+menschenwelt	de26
+menschenwurde	de11
+menscherechter	lb3
+menschewik	de12
+menschewikin	de12
+menschheit	de45
+menschheitsverbrechen	de26
+menschlechkeet	lb3
+menschlich	de39 hrx4
+menschliche	de33
+menschliche korper	de3
+menschliche ressourcen	de12
+menschlichen	de34
+menschlicher	de28
+menschlicher schutzschild	de12
+menschliches	de27
+menschliches wesen	de12
+menschlichkeit	de38
+mensdom	af35 nl26
+mense	af35 it23 sq22 ia4 zea4 tr3
+mense sana	eo35
+mensehandel	af35
+mensej	sk18
+menselijk	nl44
+menselijk kapitaal	nl12
+menselijk lichaam	nl12
+menselijk schild	nl12
+menselijke	nl36
+menselijkheid	nl26
+mensen	nl62 no26
+mensenaard	nl12
+mensenec	cs3
+mensengeslacht	nl26
+mensenhaai	nl26
+mensenhandel	nl36
+mensenkinderen	nl26
+mensenleven	nl33
+mensenlevens	nl26
+mensenmassa	nl27
+mensenrecht	nl30
+mensenrechten	nl41 vls4
+mensenrechtenactivist	nl30
+mensenrechtenschendingen	nl21
+mensensmokkel	nl27
+mensensmokkelaar	nl26
+mensenzoon	nl26
+menseregte	af35
+menses	de26
+menseseun	af35
+mensevic	ro3
+mensevik	cs3
+mensevikki	fi3
+menseviko	eo22
+mensfattigdom	sv12
+mensheid	nl43 af35
+menshevikki	fi12
+menshidar	oc4
+mensi	cs38 sk22 jbo4
+mensi odlehle ostrovy usa	cs3
+mensia	ms24 sk21 iba4
+mensich	sk23 cs21
+mensie	sk26
+mensie odlahle ostrovy usa	sk3
+mensieho	sk16
+mensiho	cs16
+mensile	it42
+mensili	it28
+mensilita	it18
+mensilmente	it32
+mensim	cs18 sk18
+mensimi	sk15 cs13
+mensimulasikan	ms12
+mensin	sk16 cs13
+mensina	cs23 sk22
+mensinove skupiny	sk3
+mensiny	sk18 cs17
+mensipi osmek	ug22
+mensis	la35
+mensis ianuarius	la35
+mensis october	la35
+mensitel	cs3
+mensitmeslik	ug35
+mensiu	sk19 ms12
+mensjevik	sv12 da12
+mensk	br4 enm4 frr4
+menske	jbo4
+menskful	enm4
+menskfully	enm4
+menskopp	sv26
+menskors	id12
+menslievendheid	nl26
+menslik skild	af35
+menso	eo35 es27
+mensogi	eo35
+mensogo	eo35
+mensogulino	eo35
+mensogulo	eo35
+mensola	it32 ro3
+mensom	sk15
+mensonega	oc3
+mensonge	fr43 frm4
+mensonge officieux	fr12
+mensongerement	fr13
+mensonges	fr31
+mensongi	nrf4
+mensonja	oc3
+mensou	sk15
+mensponsori	id23
+mensskydd	sv26
+menstabilkan	ms37 id36
+menstimulasi	id24
+menstrosa	sv12
+menstru	ca12
+menstrua	la35
+menstruaatio	fi26
+menstruacao	pt22
+menstruace	cs32
+menstruacia	sk3
+menstruacija	sr12 hr12 bs12 lt12 sl12 lv3
+menstruacijo	sl26
+menstruacio	ca15 hu3
+menstruacion	sq35 gl22 es19
+menstruacja	pl26
+menstruacni cyklus	cs3
+menstruacni vlozka	cs3
+menstrual	en32 pt22 tl21
+menstrualis	la35
+menstruar	gl35 es26 pt26 ca12 ie4
+menstruare	it12
+menstruasi	id37
+menstruasie	af35
+menstruasjon	no30
+menstruasjonssyklus	no26 nn4
+menstruatie	nl32 ro3
+menstruatiecyclus	nl26
+menstruatio	la35
+menstruation	da39 de30 en29 sv28 fr26
+menstruations	fr26
+menstruationsbeschwerden	de26
+menstruationscykel	sv26
+menstruationscyklus	da12
+menstruationszyklus	de26
+menstruatschoon	nds4
+menstruatsioon	et35
+menstruera	sv26 nn4
+menstruere	no12 da12 nn4
+menstrues	fr26 fro4
+menstruieren	de26
+menstruo	eo35 es26 io4
+menstruovat	cs26
+menstruum	la35
+mensu	nov4
+mensual	es42 ca40 gl35 ro12 ia4
+mensuales	es31
+mensualidad	es28
+mensualisation	fr26
+mensualite	fr14
+mensualizacion	es3
+mensualment	ca29
+mensualmente	gl35 es34 ia4
+mensuals	ca27
+mensubu	tr32
+mensud	tr3
+mensuel	fr40
+mensuelle	fr27
+mensuellement	fr29
+mensuelles	fr23
+mensuels	fr24
+mensula	la35 es13 ca13
+mensun	sce4
+mensup	tr31
+mensuplari	tr18
+mensuplarinin	tr14
+mensupport	id24
+mensur	tr12
+mensura	la35 pt26
+mensuracao	pt13
+mensurar	es26
+mensuration	fr26
+mensurations	fr28
+mensvark	sv17
+menswastakan	ms12
+mensyaratkan	id25
+mensyukuri	id26
+ment	hu53 ca45 no36 et35 fr32 en31 da31 fur4 oc4 nrf3 rgn3
+menta	it37 es36 hu36 gl35 la35 ca35 tl34 pt32 ro23 cim4
+menta crispa	it12
+menta de gato	es12
+menta gatuna	es12
+menta hampura	su3
+menta piperita	es12 it12
+menta romana	it12
+mentaal	nl27
+mentaalihygienia	fi12
+mentaati	ms22
+mentadak	ms31
+mentadbir	ms24
+mentaessa	fi13
+mentafsir	ms23
+mentafsirkan	ms23
+mentag	gmh3
+mentah	id43 ms34
+mentahbiskan	ms12
+mentais	pt30
+mental	en48 tl42 fr41 id37 es36 ms35 pt35 ca35 no30 sv30 da29 ro28 de27 tr26
+mentala	sv29 ro15
+mentale	it44 fr32 no30 da29 ro29 nl28 de25
+mentale concentratie	nl12
+mentale gezondheid	nl12
+mentale hygiene	nl3
+mentalement	fr27
+mentales	es30 fr25
+mentalhigiene	hu3
+mentali	it31
+mentalidad	es41
+mentalidad de cangrejo	es12
+mentalidade	pt38 gl35
+mentalis	la35 hu29
+mentalis zavar	hu3
+mentalisan	hu12
+mentalita	it29 cs28 sk12
+mentalitas	hu3
+mentalitas kepiting	id12
+mentalitat	ca40 de24
+mentalitate	eu35 lv3
+mentalite	fr26
+mentaliteetti	fi33
+mentaliteit	nl39
+mentalites	fr12
+mentalitet	no35 sr31 hr31 bs31 da31 sv25 nn4
+mentaliteten	no24 sv23
+mentaliti	ms31
+mentaliti ketam	ms12
+mentality	en38 tl23
+mentalment	ca25
+mentalmente	it28 es27 pt27
+mentalna anorexia	sk3
+mentalne	sk15 cs14
+mentalni	cs16
+mentalni anorexie	cs3
+mentalnie	pl27
+mentalno	sl26
+mentalnosc	pl26 csb4
+mentalnosc psa ogrodnika	pl3
+mentalnosci	pl16
+mentalny	pl31
+mentalnya	id24
+mentals	ca29
+mentalsjukdom	sv26
+mentalsjukehus	no12 nn4
+mentalsjukhus	sv31
+mentalsykehus	no27
+mentalt	sv31 da31 no30
+mentan	fo4
+mentana	it37
+mentang	id23
+mentar	es26
+mentari	id38 ms38
+mentari benam	id12
+mentari hidup	id12
+mentari masuk	id12
+mentari terbit	id12
+mentastro verde	it12
+mentaux	fr26
+mentava	fi16
+mentaver	oc3
+mentawai	id24
+mentawi	mat4
+mente	it52 pt50 es50 no41 da39 gl35 sc4 ast3 lij3 nap3
+mente maestra	es12
+mente rea	es12
+menteben	hu3
+mentecapto	es12
+mentecato	es26
+mentecattaggine	it12
+mentecatto	it27
+mentega	ms43 id40 jv3
+mentega kacang	ms12
+menteget	hu12
+menteix	ca26
+menteixen	ca24
+menteixes	ca22
+mentek	hu35
+mentel	hu16 ang4
+mentele	lt3
+mentelera	byn4
+mentell	br4
+mentelmi	hu26
+mentem	hu38 pt26
+menten	hu34
+mentenanta	ro12
+mentendo	it23
+menteng	id27
+menteni	hu31
+mentent	fr25
+menteor	fro4
+menter	lld3
+mentera	ms32
+menterbalikkan	ms23
+mentereng	id12
+mentergarwr	cy35
+menteri	ms54 id52 iba4
+menteri dalam negeri	id12
+menteri keuangan	id12
+menteri kewangan	ms12
+menteri luar negeri	id12
+menteri muda	id12
+menteri negara	id12
+menterie	fr26
+menterinya	id22
+menterjemah	ms22
+menterjemahkan	ms35 id22
+menternak	ms23
+menteryo	ceb4
+mentes	hu41 pt31 es30
+mentese	tr22
+mentesen	hu26
+menteshe	sq22
+mentesi	hu11
+mentesit	hu3
+mentesites	hu3
+mentesseg	hu17
+mentesules	hu3
+mentett	hu29
+mentette	hu28
+mentettem	hu25
+menteur	fr38 frm4
+menteurs	fr24
+menteuse	fr32
+menteusement	fr12
+menteux	nrf4
+mentevoir	fro4
+mentez	fr22
+mentha spicata	th35 es12 fr12 pt12 de12 it12 pl12 hu12 sk12
+menthe	fr36 nrf4
+menthe de gardin	nrf3
+menthe poivree	fr3
+menthe verte	fr12
+menthetetlen	hu12
+menthol	en28 de26 fr26 nl26
+menti	it32 hu32 fr29 pt23 sc4
+mentiar	io4
+mentida	ca45 oc4
+mentida inofensiva	ca12
+mentider	ca37
+mentidera	ca34
+mentiders	ca25
+mentides	ca34
+mentido	es23
+mentii	ro13
+mentiin	fi34
+mentikaulis	lt12
+mentimun	id35 ms12
+mentin	ro15
+mentina	it26 ro18
+mentinand	ro12
+mentindo	pt30
+mentine	ro31
+mentinem	ro13
+mentinen	rmc4
+mentinere	ro15
+mentinerea	ro20
+mentinerea pacii	ro3
+mentinerii	ro13
+mentineti	ro12
+mentint	ca27
+mentinut	ro18
+mentinuta	ro13
+mentinute	ro11
+mentio	la35 io4
+mention	en47 fr35 tl25 id24 ms22 fro4
+mention « j'aime »	fr12
+mentiona	ro26
+mentionam	ro14
+mentionand	ro14
+mentionar	ia4
+mentionarea	ro11
+mentionat	ro27
+mentionata	ro19
+mentionate	ro20
+mentionati	ro14
+mentioneaza	ro21
+mentionez	ro13
+mentionnant	fr23
+mentionne	fr32
+mentionnee	fr13
+mentionnees	fr12
+mentionnent	fr23
+mentionner	fr40
+mentionnes	fr14
+mentions	en41 fr29
+mentior	la35
+mentiq	ku35
+mentir	pt43 fr42 ca42 es42 gl35 ast4 fo4 ia4 oc4 pro4
+mentir comme un arracheur de dents	fr12
+mentir por la barba	es12
+mentira	es46 pt46 gl35 ast4 pap4
+mentira branca	pt12
+mentira piadosa	es12
+mentiran	gl22
+mentirana	gl35
+mentiras	es34 pt33
+mentire	it39
+mentireira	gl35
+mentireiro	gl35
+mentiri	la35 scn3
+mentiria	ca21
+mentirijilla	es26
+mentirilla	es12
+mentirinha	pt27
+mentirola	pt12
+mentirona	pt12
+mentiros	val4
+mentirosa	pt36 es35
+mentiroso	es39 pt38
+mentirosos	es26 pt25
+mentirosu	ast4
+mentis doctor	la35
+mentisan	es3
+mentit	ca26 oc4
+mentita	ia4
+mentito	it26
+mentitore	it26
+mentitrice	it26
+mentiu	pt28
+mentiune	ro16
+mentiunea	ro14
+mentiuni	ro14
+mentizid	de12
+mento	it37 eo35 pt26 hu25 ca13 io4 ia4 lij4 lfn4
+mento leporino	it12
+mentoauto	hu3
+mentocsonak	hu3
+mentok	id35 hu12
+mentol	ms36 es26 pt26 pl26 cs26 sv26 no26 ca26 ro12 hu12 da12 sk12 nn4
+mentol lampu	ms12
+mentolato	es12
+mentolatum	es3
+mentoli	fi26
+mentolina	es12
+mentolo	eo35 it26
+mentomelleny	hu3
+menton	fr38 es18 neu4 oc4 fro4 an3
+menton fendu	fr12
+menton fourchu	fr12
+menton partido	es3
+mentonbarbo	eo35
+mentone	nov4
+mentoniezh	br4
+mentono	eo35 it23 io4
+mentonobarbo	io4
+mentoov	hu3
+mentor	en39 da39 id38 nl38 pt38 sv38 fr36 cy35 es35 de35 pl32 sl32 ms31 ro26
+mentora	pt30 id12
+mentore	it34
+mentores	pt25
+mentori	fi33
+mentorica	sl25
+mentorja	sl27
+mentoro	eo35
+mentoroida	fi12
+mentorsky	cs13
+mentorstvom	sl29
+mentorul	ro26
+mentransfer	id28
+mentre	it58 ca56
+mentre que	ca12
+mentres	gl35 ca31
+mentrestant	ca45
+mentretant	oc4
+mentrexar	gl35
+mentri	id26 jv4
+mentrung	su4
+ments	ca29
+mentseg	hu17
+mentsi	txb4
+mentsis	mww4
+menttaa	wal4
+menttershshaa	wal4
+mentu	co4 jbo4 scn4
+mentua	ms32
+mentud	su4
+mentum	la35 ms12
+mentun	fo4
+mentunk	hu22
+menty	fi31 mir3
+mentzare	sc4
+menu	cs45 ms43 en43 fr42 pl40 nl40 it39 da37 pt37 fi37 id36 et35 af35 eu35
+menu cubugu	tr3
+menu de contexto	pt12
+menu de inicio	es3
+menu demarrer	fr3
+menu iniciar	pt12
+menu inicio	es3
+menu start	vi12
+menua	id37 ms22 iba4
+menua tasik	iba4
+menuai	id31 ms29
+menuang	ms31 id12
+menuangkan	id28 ms22
+menubalk	nl26
+menubuhkan	ms31
+menuda	es27 ca24
+menudear	es12
+menudencia	es26
+menudencias	es26
+menudensiya	tl12
+menudillos	es26
+menuding	ms22 id22
+menudo	es48 tl25 an4
+menudos	es31
+menudu	ast4
+menuduh	id41 ms32
+menuduhnya	id22
+menudung	id12 ms12
+menudungi	id12 ms12
+menue	fr26
+menuen	da29
+menuet	fr26 pl26 nl26 cs26 ro12 tr3
+menueto	eo35
+menuett	de26 sv26 no26 nn4 hu3 is3
+menuetti	fi26
+menugaskan	id37 ms36
+menui	lt29
+menuiserie	fr32 ro12
+menuisier	fr32
+menuisiera	oc3
+menuisiere	fr13
+menuju	id55 ms51
+menukaart	nl32
+menukar	ms48 id39
+menukarkan	ms38 id33
+menukarnya	ms27
+menukil	id12
+menuko	tkw4
+menukon	unm3
+menukortti	fi12
+menul	id12
+menular	id40 ms36
+menularkan	id22
+menuleiste	de13
+menuli	lt17
+menulikan	id12 ms12
+menulinje	da12
+menulio	lt22
+menulio eisena	lt3
+menulio uztemimas	lt3
+menulis	id54 ms51 lt29
+menuliskan	id33 ms26
+menuliskannya	id26
+menulisnya	id26 ms23
+menulyje	lt15
+menulzuve	lt3
+menum	akk3
+menumang	id12 ms12
+menumangkan	id12 ms12
+menumbangkan	id23 ms23
+menumbuhkan	id30 ms24
+menumbuk	ms26
+menumpahkan	id26 ms24
+menumpang	ms29 id28
+menumpas	id23
+menumpaskan	ms29
+menumpuk	id29
+menumpukan	ms40 id12
+menunaikan	id38 ms33
+menunda	id44 ms28
+menunda nunda	ms3
+menunduk	id27
+menundukkan	id37 ms37
+menungal	bdr4
+menungang gebi	plw4
+menungang mapun	plw4
+menungang meriklem	plw4
+menunggang	ms44 id25
+menunggangi	id34
+menunggu	id55 ms54
+menunggukan	id12
+menungguku	id26
+menunggumu	id33 ms23
+menunggunya	id28
+menunjang	id41
+menunjuk	id44 ms33
+menunjukan	id35 ms29
+menunjukkan	id55 ms54
+menunjukkannya	id24 ms20
+menuntaskan	id25
+menuntun	id29
+menuntunmu	id22
+menuntut	id47 ms38
+menuntutnya	ms22
+menunu	ms12
+menunya	id24
+menuo	eo35 lt31
+menur	dlm4 vo4
+menurun	id45 ms43
+menuruni	id27 ms27
+menurunkan	id47 ms43
+menurunkannya	id22
+menurunnya	id26
+menurut	id57 ms51
+menurut pendapat saya	id12
+menurut pesanan	id12
+menuruti	id40 ms36
+menurutku	id33
+menurutmu	id32 ms23
+menurutnya	id32 ms26
+menus	en34 fr27 lt26 ca14 jv4
+menuse	enm4
+menuser	oc3
+menusera	oc3
+menusier	oc3
+menusuk	id40 ms27
+menut	ca37 hu11 lld3
+menutes	unm3
+menuts	ca27
+menutt	ksh4
+menutte	ksh4
+menutup	ms50 id49
+menutupi	id46 ms41
+menutupinya	id26
+menutupnya	id23 ms22
+menuturkan	id29
+menuu	et22
+menuut	li4
+menxe	sq22
+menxengo	gl35
+menxevic	ca26
+meny	sk41 no40 sv36 sq35 cs17 hu12 nn4
+menya	sw35 kmb4 rof4 vun4
+menyaawap	dih4
+menyabet	id23
+menyadap	id23
+menyadari	id51 ms27
+menyadarinya	id29
+menyadarkan	id27
+menyadi	iba4
+menyahpepijat	ms12
+menyahut	ms23 id12
+menyaingi	id24 ms21
+menyajikan	id43 ms34
+menyakat	id12
+menyakinkan	ms26 id22
+menyakiti	id38 ms37
+menyakitiku	id27 ms24
+menyakitimu	id33 ms25
+menyakitinya	id29
+menyakitkan	id47 ms40
+menyakitkan hati	id12
+menyaksikan	ms47 id46
+menyaksikannya	id23 ms21
+menyakukan	id12 ms12
+menyala	id44 ms39
+menyalahgunakan	id35 ms24
+menyalahi	id33 ms30
+menyalahkan	id45 ms32
+menyalak	ms29
+menyalakan	id41 ms28
+menyalin	ms27 id27
+menyalip	id35
+menyalurkan	id28 ms27
+menyaluti	id12 ms12
+menyamai	id36 ms24
+menyamak	id12
+menyamakan	ms29 id27
+menyaman	ms24
+menyamar	ms33 id30
+menyamarkan	id34
+menyambangi	id22
+menyambar	id35 ms32
+menyambung	ms40 id36
+menyambungkan	ms27 id23
+menyambut	id45 ms35
+menyambutnya	ms26 id24
+menyampah	ms35
+menyampaikan	id46 ms45
+menyampaikannya	id25
+menyampuk	ms27
+menyandang	id28
+menyane	nso4 st4
+menyangga	id31 ms12
+menyangka	id32 ms31
+menyangkal	id40 ms28
+menyangkut	id41 ms22
+menyangkutkan	id12
+menyanjung	ms23 id22
+menyantap	id26
+menyanyi	ms48 id43
+menyanyikan	ms35 id33
+menyanyilah	ms22
+menyapa	id42 ms26
+menyapanya	id22
+menyapu	id39 ms37
+menyara	ms26
+menyarankan	id35 ms29
+menyaring	id35 ms30
+menyasar	id24
+menyasarkan	ms29
+menyasszony	hu39
+menyasszonya	hu27
+menyasszonyi ruha	hu12
+menyatakan	id52 ms46
+menyatakan bersalah	id12
+menyatu	id41 ms24
+menyatukan	ms44 id43
+menyawa	meo4
+menyayangi	ms34 id32
+menyayangiku	id25 ms24
+menyayangimu	id34 ms31
+menyayanginya	id28 ms21
+menyayangkan	id24
+menyayat	ms23 id23
+menydh	kw4
+menydh everest	kw4
+menydh rew	kw4
+menydh tan	kw4
+menyebabkan	id54 ms41
+menyebabkannya	ms24 id24
+menyebalkan	id33
+menyebar	id47 ms30
+menyebarkan	id44 ms42
+menyebarkannya	id22
+menyebarluaskan	id33
+menyebelah	ms21
+menyebelahi	ms28
+menyeberang	id29 ms28
+menyeberangi	ms34 id30
+menyebrang	id23
+menyebrangi	id22
+menyebut	id50 ms37
+menyebutkan	id38 ms30
+menyebutkannya	ms21
+menyebutnya	id35 ms29
+menyedari	ms37
+menyedarkan	ms27
+menyederhanakan	id24
+menyediakan	ms53 id49
+menyedihkan	id34 ms34
+menyedikitkan	id12 ms12
+menyedot	id26
+menyedut	ms25
+menyegarkan	id28 ms27
+menyegel	id23
+menyegerakan	id12 ms12
+menyehatkan	id27
+menyeimbangkan	id27 ms21
+menyejukkan	ms24 id23
+menyeka	id22
+menyekat	ms32
+menyeksa	ms26
+menyeksakan	ms22
+menyela	id30
+menyelah	mbf4
+menyelam	id40 ms31
+menyelamat	ms32
+menyelamati	id12
+menyelamatkan	id48 ms39
+menyelamatkanmu	id22
+menyelamatkannya	ms28 id27
+menyelami	id22 ms20
+menyelaras	ms25
+menyelaraskan	ms26 id23
+menyeleksi	id23
+menyelenggara	id12
+menyelenggarakan	id43 ms12
+menyelerakan	ms23
+menyelesaikan	id51 ms48
+menyelesaikannya	id29 ms23
+menyelia	ms26
+menyelidik	ms26
+menyelidiki	id42 ms25
+menyelimuti	id36 ms12
+menyelinap	id27 ms26
+menyelipkan	id23
+menyelit	ms21
+menyelubungi	ms36 id12
+menyeludup	ms25
+menyeluruh	id40 ms29
+menyemai	ms35 id12
+menyemaikan	id12 ms12
+menyemak	ms30
+menyemangati	id25
+menyemarakkan	ms22
+menyembah	ms30 id30
+menyembat	id12 ms12
+menyembelih	ms25 id24
+menyembuhkan	id45 ms29
+menyembuhkannya	id24
+menyembunyikan	id46 ms43
+menyembunyikannya	id24
+menyembur	ms33 id30
+menyemburkan	id23 ms20
+menyempatkan	id27
+menyempit	id22
+menyempitkan	id12 ms12
+menyemprotkan	id23
+menyempurnakan	ms41 id38
+menyen	no29
+menyenangkan	id53 ms34
+menyenaraikan	ms22
+menyendat	id12
+menyendiri	id28 ms24
+menyengat	id30 ms25
+menyenguk	id12 ms12
+menyensor	id12
+menyenta	ms12
+menyentuh	id47 ms44
+menyentuhnya	id24 ms20
+menyepaikan	ms12
+menyepak	id12
+menyepakati	id25
+menyepelekan	id24
+menyepi	ms25
+menyerah	id51 ms49
+menyerahkan	ms48 id47
+menyerahkannya	id24 ms24
+menyeramkan	id30 ms29
+menyerang	ms52 id51
+menyerangnya	id25 ms25
+menyerap	id44 ms41
+menyerat	id12
+menyerbu	ms30 id28
+menyeret	id37 ms30
+menyergap	id34 ms12
+menyerlah	ms25
+menyerlahkan	ms21
+menyeronokkan	ms36
+menyertai	ms49 id38
+menyertainya	ms24 id22
+menyertakan	id29 ms24
+menyeru	ms33
+menyerukan	id27
+menyerupai	ms44 id43
+menyesakkan	ms32 id32
+menyesal	ms50 id49
+menyesali	ms36 id30
+menyesalinya	id25
+menyesalkan	id23
+menyesatkan	id38 ms35
+menyesuaikan	ms43 id43
+menyet	hu18
+menyetel	id32 ms12
+menyeterika	id12
+menyetir	id26
+menyetrika	id12
+menyetujui	id44 ms38
+menyetujuinya	id25
+menyewa	id45 ms41
+menyewakan	id34 ms12
+menyia	id31 ms24
+menyiapkan	id36 ms34
+menyiapkannya	ms22
+menyiarkan	ms29 id28
+menyiasat	ms35
+menyibuk	ms28
+menyibukkan	id22
+menyie	sco4
+menyifatkan	ms26
+menyikapi	id30
+menyikapinya	id22
+menyikat	id35 ms21
+menyiksa	id32 ms27
+menyiksaku	id22
+menyilakan	id12 ms12
+menyilaukan	id22
+menyimak	id26
+menyimpan	id50 ms48
+menyimpang	id40 ms28
+menyimpannya	id28 ms24
+menyimpulkan	id43 ms27
+menyimulasikan	id12
+menyinar	ms21
+menyinari	ms27 id25
+menyindir	ms27 id26
+menyinggung	id40 ms27
+menyingkap	id32 ms30
+menyingkapkan	id12
+menyingkatkan	id12
+menyingkir	ms36 id33
+menyingkirkan	id43 ms42
+menyinkronkan	id12
+menyintai	ms28
+menyintas	id12
+menyiram	id24
+menyiratkan	id26
+menyiri	id12
+menyisakan	id29
+menyisihkan	id25
+menyisipkan	id24
+menyisir	id25
+menyita	id39 ms32
+menyn	cy35 sv29
+menyn pysgnau	cy35
+menynyawa	mdr4
+menyoal	ms38 id12
+menyogok	id12
+menyokong	ms47 id35
+menyokongnya	ms25
+menyombongkan	id24
+menyongsong	id23
+menyorok	ms26
+menyorokkan	ms21
+menyoroti	id38
+menyra deftore	sq22
+menyra deshirore	sq22
+menyra lidhore	sq22
+menyra urdherore	sq22
+menyre	sq22
+menyre e jetes	sq22
+menys	ca56
+menysprea	ca22
+menyspreable	ca32
+menysprear	ca36
+menyspreat	ca22
+menyspreu	ca41
+menyspreuar	ca12
+menystenir	ca32
+menystindre	ca12
+menyu	sw35 az35 uz35 tk22 tpi4
+menyuam	mww4
+menyuap	id33 ms22
+menyuara	ms12
+menyuarakan	id28 ms28
+menyuburkan	ms22
+menyucikan	ms33 id32
+menyudahi	id23
+menyudutkan	id23
+menyuguhkan	id24
+menyukai	id40 ms36
+menyukaimu	id32
+menyukainya	id31 ms25
+menyukarkan	ms26
+menyukseskan	id22
+menyulam	ms12
+menyulitkan	id27 ms25
+menyulut	id33
+menyumbang	id30 ms30
+menyumbangkan	id29 ms23
+menyumbat	id31 ms12
+menyumpah	ms23
+menyumpal	id12
+menyuntik	ms25
+menyuntikkan	id23
+menyunting	ms12
+menyuplai	id23
+menyurat	ms34 id22
+menyuruh	id44 ms42
+menyuruhku	id24
+menyuruhmu	id22
+menyuruhnya	id27 ms24
+menyusahkan	ms47 id29
+menyusu	ms23
+menyusui	id39 ms22
+menyusul	id44 ms42
+menyusun	id45 ms41
+menyusup	id37 ms28
+menyusur galur	ms12
+menyusuri	id40 ms37
+menyusut	id27 ms23
+menyusuti	id12 ms12
+menyusutkan	id12 ms12
+menyw	cy35
+menz	lb3
+menza	cs26 hu12 sr12 hr12 bs12 sl12
+menzannotti	scn3
+menzannuotti	scn3
+menzel	en26 de24
+menzere	ku35
+menzes	tk22
+menzi	slr3
+menziarahi	ms25
+menzies	en30 ms23
+menzil	tr27 zza4
+menzilli	tr26
+menziona	it27
+menzionare	it36
+menzionata	it26
+menzionate	it24
+menzionati	it26
+menzionato	it30
+menzione	it40
+menzioni	it23
+menzire	ug35
+menzirilik jay	ug35
+menzogna	it38
+menzogne	it28
+menzona	gl22
+menzonga	pro4
+menzosu	sc4
+menzu	scn4 sc3
+menzurka	pl12
+menʓ ir	fia4
+nvyu	chr4
+nɯŋ3	yha4
+ohm	sw35 ne35 lo35 am35 zu35 af35 eu35 gl35 ms34 id33 de32 tr31 hu31 da30
+ohm kanunu	tr12
+ohm yasasi	tr3
+ohma	aau4
+ohman	sv11
+ohmau	cy35
+ohmetro	it12 es3
+ohmi	fi26
+ohmi seadus	et35
+ohmimetro	es3
+ohmin laki	fi12
+ohmio	es26
+ohmiu	ast4
+ohmmetre	fr13
+ohmmetru	ro12
+ohmnios	ast4
+ohms	gl35 en26 pt26 tl12 he12
+ohms lag	sv12
+ohms lov	da12
+ohmsches gesetz	de12
+ohmuv zakon	cs3
+ohmy	hsb4
+pyx ci	ii4
+pyx zhyr	ii4
+pyxidicula	la35
+pyxis	la35 es26 pt26 de26 tr12 co4
+s s a aa17 w e29	egy3
+s s m t e6	egy3
+s s:d v12	egy3
+s s:p*t hn:z2ss	egy3
+s sa a a a2 a1	egy3
+s santa	egl3
+s sd:d i3 sba:z1	egy3
+s sk k s sk k:nds	egy3
+snkina	mjg4
+səm	cwg4 bbj4 mns4 tfn4
+səm'saθət	hur4
+səm1	mww4
+səma	az35 mzn4
+səma cismi	az35
+səman	clm4
+səmayə	az35
+səmbi	ttt4
+səmbəllə	az35
+səmimi	az35
+səmimilik	az35
+səmimiyyət	az35
+səmiz	az35
+səmizmək	az35
+səmm	rif4
+səmma	rif4
+səmo	knc4
+səmoram	knc4
+səmt	az35
+səmyaw	col4
+səməndər	az35
+səmərqənd	az35
+səmərə	az35
+səmərəli	az35
+səmərələsdirmək	az35
+səmərəsiz	az35
+səmʔ	aot4
+səmˈaʎ	dih4
+wti	bsa4
+zawa	knc3
+zawa sube	knc3
+zawab kɬordu	aqc4
+zawab kɬos	aqc4
+zawab niccas suk'o	kap3
+zawab niƛ	kap4
+zawada	pl28
+zawada steryczna	pl12
+zawadi	sw35 swb4 zdj4
+zawadia	sw35
+zawadiacki; zarozumialy; bunczuczny	pl3
+zawadzac	pl13
+zawadzic	pl13
+zawal	pl26 knc3
+zawal serca	pl3
+zawalac sie	pl3
+zawalenie sie	pl3
+zawalic sie	pl3
+zawalu	pl13
+zawang	tao4
+zawar	gub4
+zawarcia	pl28
+zawaridi	sw35
+zawarl	pl13
+zawarta	pl28
+zawarte	pl31
+zawartego	pl25
+zawartosc	pl29
+zawartosc cieplna	pl3
+zawartosc wody	pl3
+zawartosci	pl18
+zawartoscia	pl13
+zawarty	pl27
+zawartych	pl29
+zawas	bar3
+zawazawang	tao4
+zawczasu	pl33
+zawczoraj	pl12
+zawdase	dsb3
+zawdziecza	pl15
+zawdzieczac	pl13
+zawdzieczamy	pl12
+zawescenje	hsb3
+zawetowac	pl13
+zawezac	pl13
+zawezic	pl13
+zawi	xlu3
+zawiadamiac	pl13
+zawiadomic	pl18
+zawiadomienie	pl37
+zawiadywac	pl3
+zawias	pl26
+zawiasy	pl32
+zawiat	ms12
+zawiazac	pl17
+zawiazywac	pl13
+zawiedziona	pl24
+zawiedziony	pl36
+zawieja	pl26
+zawiera	pl39
+zawierac	pl27
+zawieraja	pl20
+zawierajaca	pl12
+zawierajace	pl17
+zawierajacego	pl12
+zawierajacy	pl17
+zawierajacych	pl16
+zawieral	pl14
+zawierala	pl13
+zawierania	pl25
+zawiesc	pl21
+zawiesic	pl21
+zawiesic sie	pl3
+zawiesil	pl13
+zawiesina	pl26
+zawieszac	pl13
+zawieszac sie	pl3
+zawieszenia	pl29
+zawieszenie	pl39
+zawieszenie broni	pl12
+zawieszeniu	pl27
+zawieszone	pl26
+zawieszony	pl27
+zawietrzna	pl12
+zawietrzny	pl26
+zawijac	pl13
+zawijak	hsb4
+zawilec	pl26
+zawilgly	pl3
+zawilosc	pl13
+zawily	pl13
+zawina	dsb4
+zawinac	pl14
+zawinac sie	pl3
+zawiniony	pl26
+zawiodl	pl14
+zawisac	pl3
+zawisak	pl26
+zawisc	pl18 dsb3
+zawisly	pl13
+zawisnac	pl13
+zawity	dsb4
+zawiyrac	szl3
+zawjesc	hsb3
+zawjezc	hsb3
+zawk	lus4 hsb4
+zawladnac	pl15
+zawleczka	pl26
+zawm	lus4
+zawn	lus4
+zawng	lus4 zom4
+zawng zawng	lus4
+zawnna	lus4
+zawod	tk35 pl30 dsb4
+zawodach	pl33
+zawodnicy	pl32
+zawodniczka	pl31
+zawodniczki	pl25
+zawodnik	pl42
+zawodnika	pl29
+zawodnikami	pl25
+zawodnikiem	pl27
+zawodnikow	pl21
+zawodow	pl21
+zawodowa	pl28
+zawodowe	pl33
+zawodowego	pl31
+zawodowej	pl32
+zawodowiec	pl30
+zawodowka	pl13
+zawodowo	pl30
+zawodowy	pl29
+zawodowych	pl34
+zawodowym	pl29
+zawodu	pl33
+zawody	pl44
+zawodzi	pl27
+zawodzic	pl13
+zawodzie	pl31
+zawoj	pl13
+zawolac	pl16
+zawor	pl19
+zawor bezpieczenstwa	pl3
+zawrocenie	pl13
+zawrot glowy	pl3
+zawrotna suma	pl12
+zawroty	pl25
+zawroty glowy	pl3
+zawrzec	pl24
+zawrzic	szl3
+zawstydzony	pl32
+zawsze	pl59 szl4
+zawt	lus3
+zawtorowac	pl3
+zawupytas	dsb3
+zawupytnus	dsb3
+zawusnik	dsb3
+zawuttin ishlinip chiqmaq	ug35
+zawyzac	pl13
+zawyzyc	pl13
+zawz	acy3
+zawzdy	pl13
+zawze	ku22
+zawzietosc	pl13
+zawziety	pl13
+ǁuŋ	xuu4
+ɓwana	zdj4
+ɨl	sah4
+ʃilgin	orh4
+ʃili	nmm4
+ʃilik	nmm4
+ʃilki	nmm4
+ʃilkiŋki	orh4
+ʃilə	orh4
+ʃiləkʃə	orh4
+ʃiləmkun	orh4
+ˈkak en	xpm4
+вэввэӈ	itl4
+вэвэчӽ	itl4
+дрѧзга	cu4
+дрѧселъ	cu4
+дрѧхльство	cu4
+екран	bg43 mk41 uk41 sr12
+екран со течни кристали	mk12
+екрана	bg31
+екранен протектор	bg12
+екрани	mk30 uk26 bg25
+екранизација	mk26
+екраните	mk24 bg23
+екраном	uk25
+екранот	mk32
+екрану	uk26
+екрані	uk29
+лун	koi4 kpv4
+лун вои	kpv4
+лун осетия	kpv4
+луна	ru43 bg43 uk36 be35 mk29 lfn4
+луна парк	be35 ru12 uk12
+лунапарк	mk26 bg12
+лунарна помрчина	sr12
+лунарни календар	sr12
+луната	bg36
+лунатизм	ru26
+лунаход	be35
+лунация	ru12
+лунаць	be35
+лунає	uk25
+лунвыв	kpv4
+лунвыв океан	kpv4
+лунгбэ	gld4
+лунгу	gld4
+лунд	cv4
+лунда	tg35
+лунди	lfn4
+луне	ru29
+лунен	bg24
+лунен календар	bg12
+луни	bg23
+луничка	bg12 mk12
+лунка	ru26
+лункии	uk12
+лунна	bg27
+лунна дъга	bg12
+лунна походка	bg12
+лунна светлина	bg12
+лунната	bg25
+лунная походка	ru12
+лунная радуга	ru12
+лунная фаза	ru12
+лунния	bg22
+лунно затъмнение	bg12
+лунное затмение	ru12
+лунное сияние	ru12
+лунныи	ru28
+лунныи диск	ru12
+лунныи календарь	ru12
+лунныи камень	ru12
+лунныи луч	ru12
+лунныи месяц	ru12
+лунныи пирог	ru12
+лунныи свет	ru12
+луноход	ru27 bg12
+лунттубакӏ	lbe4
+луну	ru29
+луны	ru32
+лунь	ru27 uk26 ro12
+лунь польовии	uk12
+мебахшед	tg35
+мебел	mk41 tg35 bg31 tt4
+мебели	bg46 ru29
+мебелира	mk12
+мебелите	bg26
+мебелот	mk23
+мебель	ru41 ky35 bua4 tt4
+мебельщик	ru26
+мебијусова трака	sr12
+меблировать	ru12
+меблювати	uk12
+меблі	uk42
+меблів	uk29
+оианарга	atv4
+оиарга	atv4
+псі	uk26
+псіхадэлічны	be35
+псіхалегія	be35
+псіхалогія	be35
+псіхалінгвістыка	be35
+псіхапаталогія	be35
+псіхатэрапія	be35
+псіхоз	be35
+псіхолаг	be35
+псіхіка	be35
+псіхічны разлад	be35
+псіхіятр	be35
+псіхіятрычная бальніца	be35
+псіхіятрыя	be35
+ськамонава	myv4
+ськамонатя	myv4
+ськамонкудо	myv4
+тәҡдим	ba4
+тәҡдир	ba4
+уҡ	ba4
+хѹдъ	cu4
+чең	tyv4
+чөтгөр	mn35
+чөткр	xal4
+эзилме опера	ky35
+эзим	tyv4
+эзин	alt4
+эзир	tyv4
+эзирик	alt4
+юрa	cv4
+јат јер	alt4
+јатаган	mk26
+јатка	mk26
+јаткесто овошје	mk12
+јато	mk33 sr12
+јаток	mk26
+јатрва	mk26
+ամյեն	hy35
+դափ	hy35
+դափնեկեռաս	hy35
+դափնեկիր	hy35
+դափնեպսակ	hy35
+դափնեվարդ	hy35
+դափնի	hy35 xcl4
+դափնիների վրա հանգչել	hy35
+փոփ երաժշտություն	hy35
+փոփոխական հոսանք	hy35
+փոփոխել	hy35
+փոփոխություն	hy35
+גמד	he34
+גמדות	he26
+הסגה	he26
+הסגולה	he26
+הסגיר	he33
+הסגירה	he26
+הסגל	he31
+הסגן	he28
+הסגנון	he32
+הסגר	he38
+הסגרה	he32
+מררתא	arc4
+קמ׳׳ל	arc4
+ראק	yi4
+ראקל	yi4
+ראקעט	yi4
+بدي	fa42 ur37 ps35 ar29 ush4
+بدي ځنگل	gwt4
+بديد	fa36
+بديدي	ush4
+بديس	ur12
+بديسي زبان	ur12
+بديع	ar40 ur34 fa26 ary4 ota4
+بديعي	fa23
+بديعيات	ota4
+بديل	ar45 fa24
+بديل اصطناعي	ar12
+بديل وراثي	ar12
+بديلا	ar30
+بديله	ar32
+بديم	fa38
+بدين	fa41 ar36 ur27
+بديه	fa26
+بديهه	ar26 ota4
+بديهي	ar31 fa30
+بديهيه	ar30
+دوەم	ckb4
+دھن	ur41 pa35
+دھند	ur43
+دھندا	ur23
+دھندلا	ur23
+دھندلي	ur23
+دھندھ	ur12
+دھندہ	ur26
+دھندے	ur27
+دھنش	ur12
+دھنك	ur34
+دھنوں	ur21
+دھني	ur31
+دھنيا	ur26
+دھنيں	ur21
+دھنيہ واد	ur12
+دھنيے	ur21
+زنت	fa28
+زنتو	fa22
+سپر	ur47 fa41 ps35 ks4 ota4
+سپر ماركيٹ	ur12
+سپرايت	fa12
+سپرخي	fa12
+سپرد	ur36 fa28
+سپرد كرنا	ur12
+سپردخاك	ur20
+سپردم	fa23
+سپردن	fa38
+سپردند	fa24
+سپرده	fa46
+سپردگي	ur21
+سپرز	fa12 ota4
+سپرنٹنڈنٹ	ur24
+سپرنگ	ur20
+سپره	ps35
+سپري	fa34
+سپري شدن	fa12
+سپريم	ur44
+سپرٹ	ur21
+سپرہٹ	ur21
+سپرے	ur27
+شفلح	ar12
+غيفو	ar12
+غٹ	brh4
+قدف	shu4
+كور	fa45 ur45 ar35 ps35 ku35 ug35 bal4 ckb4 pst4 glk4 ks4 ota4 aeb4
+كور بولۇپ قالماق	ug35
+كور تيرناق	ug35
+كور خونه	ps35
+كور كلاچ	mzn4
+كور موش	fa12
+كورا	pa35 ug35 fa24 ur20
+كوراب قويريغي	tt4
+كورابل	tt4
+كوراساو	ar26
+كوراسايو	fa12 mzn4
+كوراسيايفورمس	fa12
+كورال	ar34 arz4
+كوران	fa22
+كورب	aeb4
+كوربا	ajp4
+كوربه	ps35
+كوربي	mzn4
+كورت	fa29 ar27
+كورتادېرييە يوتي	ug35
+كورتاژ	fa12
+كورتكويدات معدنيه	ar12
+كورتني	ar26
+كورتيزول	ar26
+كورتيزون	ug35 ar26
+كورتيس	fa23
+كورتيكوستېرون	ug35
+كورتين	ug35
+كورتە چيرۆك	ckb4
+كورجستان	ota4
+كورد	fa25 ckb4 lki4 ota4 sdh4
+كوردجه	az35
+كوردستان	ku35 ckb4 ota4 sdh4
+كوردوبا	ug35
+كوردوس	ota4
+كوردي	ku35 fa24 ckb4 lki4 sdh4
+كورديريت	fa12
+كوردييېريت	ug35
+كوررنگ	fa12
+كوررنگي	fa12
+كورروزيييلينيش	ug35
+كوررېكتور	ug35
+كوررېكتور نۇسخيسي	ug35
+كوررېكتورلۇق	ug35
+كوررېكتورلۇق قيلماق	ug35
+كوررېكتۇرا	ug35
+كوررېكتۇرا باسماق	ug35
+كوررېكتۇرا نۇسخيسي	ug35
+كورس	ar35 ur34 fa26 afb4
+كورساج	acw4
+كورسز	ur28
+كورسك	ar26 ur12
+كورسكا	ur12
+كورسي	ckb4
+كورسيكا	ug35 ar26 fa12 ur12
+كورسيكا ياريلي	ug35
+كورسۍ	ps35
+كورش	fa31 ota4
+كورغان	ar26
+كورفز	ota4
+كورفو	ar26 fa12
+كورك	ar27 fa12 ur12 ota4
+كورك كميكي	ota4
+كوركاتماك	zkh4
+كوركان	chg4
+كوركان‌ساماك	chg4
+كوركجي	ota4
+كوركور	fa12
+كوركورانه	fa26
+كوركوروس كپسولاريس	fa12
+كوركوما اروماتيكا	fa12
+كوركوما انگوستيفوليا	fa12
+كوركوما زدواريا	fa12
+كورل	ur20
+كورلا	ug35
+كورلا شەھيري	ug35
+كورلدي	ota4
+كورم	fa22 ur21
+كورماز	mzn4
+كورمك	ota4
+كورن	fa25
+كورن بيف	ar12
+كورن داگ	fa12
+كورن فليكس	acw4
+كورنث	ar26
+كورندوغ	ar12
+كورنوال	ar27
+كورني نوم	ps35
+كورنيش	ar27
+كورنگي	ur29
+كورنۇس	ug35
+كورنۍ	ps35 pst4
+كورنۍ جګړه	ps35
+كورنېر	ug35
+كوره	fa42 ar40 arz4 acw4 ary4 ota4 ajp4
+كوره بلند	fa12
+كوره قدم	arz4 acw4 ajp4
+كورهها	fa12
+كورور	ug35
+كوروساوا	ar26
+كوروش	fa46
+كوروغرافيا	ar12
+كوروك	ota4
+كوروكلمك	ota4
+كورول	tt4
+كورونا	ur34 ar29
+كورونا وايرس	ur12
+كورونا ويرۊس	glk4
+كورونا ۋيرۇس	ug35
+كوروناويروس	fa12
+كوروناگراف	ug35
+كوروپكا	ug35
+كوروڤاسي	lrc4
+كوري	ar40 fa31 ur22 ary4
+كوري يي	lrc4
+كوريا	ur50 ar49 ps35 acw4 fa-AF4
+كوريا الجنوبيه	ar12
+كوريا الشماليه	ar12
+كورياندروم ساتيوم	fa12
+كورياي جنوبي	fa-AF4
+كورياي شمالي	fa-AF4
+كوريايي	ur37 ps35 fa12 fa-AF4
+كوريايي جنوبي	fa-AF4
+كوريايي جنگ	ur12
+كوريايي شمالي	fa-AF4
+كوريتيبا	ps35 ar30
+كوريج	ur31
+كوريفېنا خيپپورۇس بېليقي	ug35
+كوريق	apd4
+كوريقرافيا	acw4
+كوريك	arz4
+كوريكود	ar12
+كوريم	fa12
+كورين	ur26 fa23 ks4
+كورينې باكتېرييە	ug35
+كوريه	ar39
+كوريوم	ar26
+كورييوليس كۈچي	ug35
+كورييە	ug35
+كورييە جۇمھۇريييتي	ug35
+كورييەچە	ug35
+كوريڈور	ur24
+كورٹ	ur45
+كورٹس	ur27
+كورپاڼه	ps35
+كورپه	ota4
+كورپو	azb4
+كورپۇس	ug35
+كورپۇس كېمە كورپۇسي	ug35
+كورڑوبا	ks4
+كورگان	fa12
+كورۇنا	ug35
+كورېكتۇرا باسماق	ug35
+كورېيە	ug35
+كورېيە جۇمھۇريييتي	ug35
+كورېيەچە	ug35
+كورے	ur24
+مٲج	ks4
+هاس	fa28
+هاست	fa39
+هاسيم	fa12
+هاسيوم	ar12 fa12
+هاسپيټل	ps35
+هني	ar26 shu4 afb4 aeb4
+هنيشتن	mzn4
+هنييا	ar28
+ويࣿي	scl4
+يك	fa67 glk4 mzn4 ota4
+پسند	ur54 fa41 sd35 ks4
+پسند كا كام	ur12
+پسند ہونا	ur12
+پسندانہ	ur30
+پسندر	fa12
+پسندوں	ur36
+پسندي	ur36
+پسنديدن	fa12
+پسنديده	fa28
+پسنديدگي	ur25
+پسنديدہ	ur33
+پسني	ur22
+پسنېدل	ps35
+چاړه	ps35 pst4
+چهار	fa54
+چهاراسبه	fa12
+چهارباغ	fa22
+چهارتا	fa30
+چهاردانگه	fa23
+چهارده	fa42
+چهاردهم	fa30
+چهاردهمين	fa25
+چهارراه	fa30
+چهارسال	fa22
+چهارساله	fa22
+چهارشنبه	fa48 ps35 ota4 fa-AF4
+چهارصد	fa28
+چهارضلعي	fa12
+چهارم	fa51
+چهارم درست	fa12
+چهارمحال	fa32
+چهارمي	fa23
+چهارمين	fa35
+چهارنعل رفتن	fa12
+چهاروجهي	fa12
+چهاريك	fa12
+چهارپا	fa12
+چهارپهلو	fa12
+چهارچوب	fa29
+چهارگانه	fa26
+چهارگوش	fa30
+چهارگوشه	fa12
+چهاچه	ur12
+ۋەقە	ug35
+ۋەقە تۇغدۇرماق	ug35
+ۋەقە يۈز بەرمەك	ug35
+ۋەقە چيقارماق	ug35
+ۋەقەليك	ug35
+ۋەقەنيڭ جەرياني	ug35
+ۋەقەنيڭ پۈتكۈل جەرياني	ug35
+ܟܪܢܒܐ	syc4
+ܬܦܫܘܪܬܐ	syc4
+ނަރަކަ	dv4
+ނަރު	dv4
+ނަރުޓޯ	dv4
+उंथ	new4
+उड़	hi35
+उड़ता	hi27
+उड़ती	hi24
+उड़ते	hi28
+उड़द	hi23
+उड़न	hi32
+उड़न खटोला	hi12
+उड़न तश्तरी	hi12
+उड़ना	hi31
+उड़ने	hi29
+उड़ल	bh4
+उड़ा	hi35
+उड़ाई	hi23
+उड़ाकर	hi21
+उड़ाते	hi26
+उड़ान	hi45
+उड़ान परिचर	hi12
+उड़ानपट्टी	hi12
+उड़ाना	hi22
+उड़ाने	hi30
+उड़ानें	hi22
+उड़ानों	hi25
+उड़ाया	hi28
+उड़िया	hi27
+उड़ी	hi29
+उड़ीसा	hi40 sa4
+उड़े	hi22
+झिलम	hi12
+झिलमिल	hi12
+झिलमिलाना	hi12
+झिल्ली	hi34
+तला	hi24
+तलाक	hi46
+तलाक देना	hi12
+तलाकशुदा	hi31
+तलाक़	hi39
+तलाक़ देना	hi12
+तलात	hi12
+तलाव	mr35
+तलाश	hi48
+तलाशते	hi21
+तलाशने	hi23
+तलाशी	hi39
+थोमा	hi12
+नीड	sa4
+बगावत	hi30
+बटण	mr35
+भरम	hi24
+भरमार	hi28
+मुह	hi32
+मुहं	hi25
+मुहज्जब	hi12
+मुहतरम	hi12
+मुहताज होना	hi12
+मुहन्मद	hi12
+मुहब्बत	hi43
+मुहम्मद	hi45 mr35 ne35 sa4
+मुहम्मदी	hi12
+मुहर	hi39 bho4
+मुहर्रम	hi36 mr35
+मुहर्रिर	hi12
+मुहल्ला	hi24
+मुहल्ले	hi27
+मुहाजिर	hi12
+मुहाने	hi22
+मुहाफ़िज़	hi12
+मुहावरा	hi33
+मुहावरे	hi25
+मुहासबा	hi12
+मुहिम	hi41
+मुहीम	hi22
+मुहुर्	sa4
+मुहूर्त	hi28 sa4
+मुहैया	hi30
+मुहैया कराना	hi12
+मुह्यति	sa4
+श्वक	sa4
+श्वन्	sa4
+श्वपद्	sa4
+श्वशुर	sa4
+श्वश्रू	sa4
+श्वसन	mr35 hi34 sa4
+श्वसन तंत्र	hi12
+श्वसित	hi12 sa4
+श्वस्	sa4
+श्वा	hi12
+श्वान	hi12 sa4
+श्वान्त	sa4
+श्वार्ज़नेगर	hi12
+श्वार्ट्ज	hi12
+श्वार्त्सवाल्ड	mr35
+श्वाविध्	sa4
+श्वाशुर	sa4
+श्वास	hi39 mr35 kok4
+श्वास घेणे	mr35
+श्वास तान्नु	ne35
+श्वास नली	hi12
+श्वास नली का शोथ	hi12
+श्वास नली शोध	hi12
+श्वास लागणे	mr35
+श्वासनली	hi12
+श्वासरोग	mr35
+श्वासोच्छ्वास	mr35
+श्विति	hi12
+श्वित्र	hi12 sa4
+श्वेत	hi40 sa4
+श्वेत किशमिश	hi12
+श्वेत बौना तारा	hi12
+श्वेत महल	hi12
+श्वेत रक्त कणिका	hi12
+श्वेत रक्त कोशिका	hi12
+श्वेत वर्चस्ववाद	hi12
+श्वेत विवर	hi12
+श्वेत सागर	hi12
+श्वेत सेना	hi12
+श्वेत हूण	hi12
+श्वेतप्रदर	hi12
+श्वेतमाथा हाँस	ne35
+श्वेतला	hi12
+श्वेता	hi27
+श्वेताणु	hi12
+श्वेताणु रक्तता	hi12
+श्वेति	hi12
+श्वेन काग़ज़	hi12
+श्वेनएन	hi12
+श्वेनचेंग	hi12
+श्वेनवेइ	hi12
+श्वेनश्वे	hi12
+श्वेनहुआ	hi12
+श्वेरिन	hi12
+हून	mr35 kok4
+हूनान	hi12
+ঔপনিবেশিক	bn31
+ঔপনিৱেশিকতাবাদ	as4
+ঔপন্যাসিক	bn27
+গাল	bn39 as4
+গালফ	bn23
+গালা	bn24
+গালাগালি	bn23
+গালানগল	bn12
+গালি	bn43
+গালিগালাজ	bn26
+গালিচা	bn32
+গালিব	bn35
+গালে	bn29
+জমি	bn51
+জমিজমা	bn24
+জমিতে	bn35
+জমিদার	bn41
+জমিদারি	bn24
+জমিন	bn36
+জমিনে	bn23
+জমিয়ত	bn25
+জমিয়তে	bn23
+জমিয়তের	bn23
+জমিয়ে	bn27
+জমির	bn36
+জাউ	bn29
+নীহারিকা	bn26
+শমশের	bn33
+সহচর	bn38
+ਅਫਸੋਸ	pa35
+ਕੋਕਾ ਕੋਲਾ	pa35
+ਕੋਕੇਨ	pa35
+ਘਸਣਾ	pa35
+ਸੁਗਾਤ	pa35
+ਸੁਗੰਧ	pa35
+અળવી	gu35
+જાહેર પરિવહન	gu35
+જાહેરખબર	gu35
+જાહેરજીવન	gu35
+જાહેરનામું	gu35
+શારીરિકશાસ્ત્ર	gu35
+શાર્ક	gu35
+ଅଳ୍ପ	or4
+ଅଳ୍ପତାପ	or4
+ଯମ	or4
+ஆவண	ta29
+ஆவணங்களில்	ta28
+ஆவணங்களை	ta32
+ஆவணங்கள்	ta36
+ஆவணத்தில்	ta26
+ஆவணத்தை	ta26
+ஆவணப்	ta28
+ஆவணப்படம்	ta40
+ஆவணமாக்கம்	ta12
+ஆவணம்	ta42
+ஆவணி	ta31
+சோழ	ta36
+சோழனின்	ta27
+சோழன்	ta34
+சோழர்	ta32
+சோழர்களின்	ta26
+சோழர்கள்	ta28
+சோழவந்தான்	ta27
+சோழி	ta12
+అజోవ్ సముద్రం	te35
+ఉపమ	te35
+ఉపమానము	te35
+ధనాగ్రము	te35
+ధరణిదేవుడు	te35
+ചോർത്തുക	ml35
+ജിമ്മി	ml35
+പകർച്ച	ml35
+പകർച്ചവ്യാധി	ml35
+പകർത്തുക	ml35
+പകർപ്പവകാശം	ml35
+പകർപ്പ്	ml35
+സൂത്രം	ml35
+സൂത്രവാക്യം	ml35
+คำนวณ	th35
+คำนับ	th35
+คำนาม	th35
+คำนำ	th35
+คำนำหน้าชื่อ	th35
+คำนำหน้านาม	th35
+คำนินทา	th35
+คำนิยาม	th35
+คำนึง	th35
+ว่า	th35
+ว่าง	th35
+ว่างงาน	th35
+ว่าง่าย	th35
+ว่าด้วย	th35
+ว่าที่	th35
+ว่านหางจระเข้	th35
+ว่านอนสอนง่าย	th35
+ว่าย	th35
+ว่ายน้ำ	th35
+ว่าว	th35
+ว่าแต่เขาอิเหนาเป็นเอง	th35
+ว่าไง	th35
+สีเขียว	th35
+สีเทา	th35
+สีเทียน	th35
+สีเหลือง	th35
+หวิงชุน	th35
+แน่ชัด	th35
+แน่น	th35
+แน่นอน	th35
+แน่วแน่	th35
+ບອສຕັນ	lo35
+རན་གུང་	bo35
+རུ	bo35
+ကသီဒရယ်	my35
+ဆုတောင်း	my35
+ဆုတံဆိပ်	my35
+ဆုတံဆိပ်ရှင်	my35
+ဆုတ်	my35
+အထောက်အကူ	my35
+အထောတ်	mnw4
+აჟიოტაჟი	ka35
+ბჰუტანი	ka35
+მიტანა	ka35
+მიტაცება	ka35
+მიტევება	ka35
+მიტინგი	ka35
+მიტრა	ka35
+მიტროპოლიტი	ka35
+ომსკი	ka35
+ოჰ	ka35
+შეძახება	ka35
+შეძახილი	ka35
+შეძენა	ka35
+შეძვრა	ka35
+შეძლებს	ka35
+ხოშაკალი	lzz4
+ხოშკაკალი	ka35
+ምሳሌ	am35 ti4
+ሰዳ	am35
+ሹቕ	ti4
+ቀንአት	gez4
+ቭየንትዬን	am35
+ግላዝጎ	am35
+ጥንቸል	am35
+ᐅᓈᖅ	iu4
+ᖁᑭᐅᑦ	iu4
+រៀល	km35
+ហរិតបត្ត	km35
+ᠤᠨᠲᠠᠬᠤ	mn35
+ᠤᠨᠲᠠᠷᠠᠭᠠᠯᠭ᠎ᠠ	mn35
+ᠭᠦᠢ	mn35 cmg4
+ᠭᠦᠢᠵᠸᠦ	mn35
+ᦠᧁ	khb4
+ᩉ᩠ᨾᩢᨯ	nod4
+ᩉ᩠ᨾᩢ᩠ᨿ᩠ᩅ	nod4
+ᩉ᩠ᨾᩢ᩶ᩁ	nod4
+ᩉ᩠ᨾᩢ᩶ᩁᨧᩱ	nod4
+ᩉ᩠ᨾᩣ	nod4
+ᩉ᩠ᨾᩪ	nod4
+ᩉ᩠ᨾᩮᩥ᩠ᨿ	nod4
+ᩉ᩠ᨾᩮᩥ᩠ᨿᨹᩫ᩠ᨦ	nod4
+ᩉ᩠ᨾᩮᩨ᩠ᨿ	kkh4
+‘ou	sm4
+けち	ja30
+さかた	ja12
+だいどぅぶ	yoi4
+ね	ja66
+アフガニ	ja26
+アフガニスタン	ja38
+アフガニスタン人	ja12
+アフガニスタン語	ja12
+アフガニー	ja12
+アフガン	ja32
+アフガン・ハウンド	ja26
+アフガン人	ja12
+カニシカ	ja12
+シート	ja44
+シートイ	ain4
+シートベルト	ja32
+ハㇺペ	ain4
+ヒマラヤ	ja31
+ヒマラヤスギ	ja26
+ヒマラヤ山脈	ja26
+ヒマラヤ杉	ja26
+ルーザー	ja26
+䑞	yue35
+九十九	ja26
+二維碼	yue35
+偕	yue35 hak35 ja26 ko12
+南大西洋	ja12
+原液	ja29
+呒	yue35
+土工	ja26
+地形学	ja12
+塏	yue35 hak35 ko12
+天上	ja31
+学生服	ja12
+家庭内暴力	ja12
+尺蛾	yue35 ja12
+屈する	ja30
+屌	yue35 hak35 ja12
+嵐山	yue35
+急落	ja33
+恉	yue35 ja12
+悪魔払い	ja12
+情報提供者	ja12
+戦意	ja28
+抜け道	ja32
+招く	ja38
+摆	yue35
+料理する	ja12
+新約聖書	ja12
+新約聖經	yue35
+服飾品	ja12
+木材チップ	ja12
+桃	ja42 yue35 hak35 ko12 vi12 ryu4 cdo4
+正確に	ja12
+気象衛星	ja12
+汀	yue35 hak35 ja26
+河豚毒素	yue35
+淘汰	ja32
+清楚	ja38 yue35 wuu35
+猫糞	ja12
+琺	yue35 hak35
+相対の	ja12
+相応しい	ja37
+砷	yue35 hak35
+筆名	ja26
+箜篌	ja12
+紙頭	wuu35
+羊小屋	ja12
+耱	yue35
+自然現象	ja12
+自署	ja26
+舎利子	ja12
+舐ぶる	ja12
+萮	yue35 hak35
+虎人	ja12
+螃蟹	yue35
+裏切る	ja35
+読むん	ryu4
+谨	yue35
+身を知る雨	ja12
+逥	yue35 ja12 ko12
+遣り出す	ja12
+遮る	ja30
+離職	ja33
+頟	yue35
+高校	ja50
+鰜	yue35
+ꀙ	ii4
+ꀜꐡ	ii4
+ꂅꈿ	ii4
+ꃪꉩ	ii4
+ꇭꅽ	ii4
+ꠘꠤꠝꠣꠔꠞꠣ	syl4
+ꪁꪱꫀ	twh4
+ꭰꮁꮅ	chr4
+ꭰꮁꮅꮢꭶ	chr4
+ꮷꮆꭹꮈ	chr4
+갈쓰뚝	ko12
+감	ko51 jje4 okm4
+검정	ko42
+고전적	ko12
+구독 취소	ko12
+규약	ko35
+눈앞	ko41
+마육	ko12
+모세혈관	ko12
+모우자리	ko12
+무빙워크	ko12
+부랑아	ko12
+비스타	ko25
+비하인드	ko24
+소아과	ko34
+손목굴 증후군	ko12
+쇼군	ko30
+스노보드	ko31
+악마	ko46
+악취를 풍기다	ko12
+언니	ko50
+여객	ko37
+온종일	ko33
+이식	ko43
+전단사	ko12
+종말론	ko12
+줄기세포	ko37
+지네	ko38
+코르누코피아	ko12
+태음력	ko12
+판문점	ko33
+합선	ko12
+호흡계통	ko12
+𐌾𐌰𐌿	got4
+𐍄𐌹𐌼𐍂𐌾𐌰	got4
+𐍄𐌹𐌼𐍂𐌾𐌰𐌽	got4
+𐎖𐎌𐎚	uga4
+𐏎	peo4
+𐬯𐬍𐬲𐬀𐬐𐬀	ae4
+𗍺	txg4
+𗝷	txg4

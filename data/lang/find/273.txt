@@ -1,0 +1,1131 @@
+al a	inh3
+al acecho	es12
+al aere libere	ia4
+al aire	es12
+al aire libre	es12
+al albedrio	es3
+al algaw	kmk3
+al alimon	es3
+al amin	de3
+al azar	es12
+al azirda	crh3
+al borde de	es12
+al cabo	es12
+al cap i a la fi	ca12
+al capdavall	ca12
+al capdavant	ca12
+al catelea	ro3
+al chiuso	it12
+al cien	es12
+al cincilea	ro12
+al comienzo	es12
+al compas	es3
+al completo	es12
+al comptat	ca12
+al contrari	ca12
+al contrario	es12 it12
+al contrariu	ast4
+al copete do martchi	wa3
+al corrent	ca12
+al corrente	it12
+al corriente	es12
+al cospetto di	it12
+al costado	es12
+al costado de	es12
+al costat	ca12
+al costat de	ca12
+al d iy u	gin3
+al dente	es12 de12 id12 pl12 nl12
+al detall	ca12
+al dettaglio	it12
+al dextra	ia4
+al di sopra della mischia	it12
+al di sopra delle parti	it12
+al dia	ca12 es3
+al dia siguiente	es3
+al djazira	wa4
+al doble	es12
+al doilea	ro12
+al doilea razboi mondial	ro3
+al dschasira	de3 lb3
+al du k'a	gin3
+al dumneavoastra	ro3
+al dzazira	lt3
+al e	mjt3
+al empar	ast4
+al estado del arte	es12
+al estraniero	ia4
+al exterior	es12
+al extranjero	es12
+al falludza	pl3
+al fen	wa3
+al fen do conte	wa3
+al fin	es12 ia4
+al fin y al cabo	es12
+al final	es12
+al fine di	it12
+al forno	it12
+al freir de los huevos lo vera	es3
+al fresco	es12 pl12
+al fujayrah' emiraat	et22
+al garete	es12
+al gezien al gedaan	nl12
+al giorno d'oggi	it12
+al grano	es12
+al gusto	es12
+al hierro caliente batir de repente	es12
+al i	mns3
+al infinito	es12
+al inicio	es12
+al instante	es12
+al jazira	io3
+al kaida	eu22 eo22 sl12 fy4 de3 pl3 hu3 cs3 sr3 hr3 bs3 sk3 is3 io3
+al kanatli karatavuk	tr3
+al lado	es12
+al lado de	es12 lad4
+al lah	cy22
+al lavoro	it12
+al lhargo de	mwl4
+al limite	it12
+al llarg de	ca12
+al loro	es12
+al lote	es12
+al manama	ca3
+al manamah	et22 io4 id3
+al mand de	oc4
+al masih	id3 ms3
+al massimo	it12
+al mejor cazador se le va la liebre	es12
+al mejor cazador se le va la paloma	es12
+al mejor panadero se le quema el pan	es12
+al menos	es12
+al mes aviat possible	ca3
+al met al	nl12
+al meu entendre	ca12
+al minimo	it12
+al minus	ia4
+al mismo tiempo	es12
+al momento	it12
+al naturale	it12
+al nom de	oc4
+al noualea cer	ro3
+al oeste	es12
+al oposito de	es3
+al otro lado de	es12
+al pairo	es12
+al pais del cecs, el tort es el rei	ca3
+al parecer	es12
+al paso	es12
+al pedido	es12
+al pedo	es12
+al peggio non c'e mai fine	it3
+al pel	ca3
+al pie de la palabra	es12
+al pinto de pistolo	eo35
+al pis de dalt	ca12
+al piu presto	it3
+al por mayor	es12
+al por menor	es12
+al posto di	it12
+al presente	ia4
+al primer envite	es12
+al principi	ca12
+al principio	es12
+al punto	es12
+al qaeda	cy22 es12 ms12 pt3 id3 vi3 sr3 hr3 bs3 an3
+al qaida	gl35 es12 nl12 lad4 fr3 pt3 de3 it3 ro3 sv3 no3 da3 fi3 ca3
+al qirmizi	az22
+al quds	fr3 pl3
+al que le pique, que se rasque	es12
+al que le quepa el sayo	es12
+al que madruga, dios lu ayuda	ast4
+al que nun pide nun lu oye dios	ast4
+al qur'an	id12 jv3
+al quran	ms12
+al ras	es12
+al raso	es12
+al rato	es12
+al respecto	es12
+al reveire	oc4
+al reves	es3
+al rojo vivo	es12
+al rovescio	it12
+al salamalaikum	ro12
+al sangue	it12
+al sien escient	fro4
+al slavadohr	ksh3
+al slavadoor	ksh3
+al solito	it12
+al suave	es12
+al sur	es12
+al tanto	es12
+al tempo stesso	it12
+al timon	es3
+al tiro	es12
+al toque	es12
+al tothethur	enm3
+al traste	es12
+al traverso	it12
+al traves	es3
+al traves de	es3
+al travies	ast3
+al treilea razboi mondial	ro3
+al treilea reich	ro12
+al tuntun	es3
+al unisono	es3
+al vapor	es12
+al varade	wa4
+al verde	it12
+al vermos	lad4
+al vetriolo	it12
+al vol	ca12
+al voleo	es12
+al voltant de	ca12
+al zecelea	ro12
+al ˈant	mns4
+baʈ	bsk4
+bmadze	pot4
+cɩn	mur4 tex4
+cɩn ɔ	did4 koe4
+cɩn ʋ	loh4
+dɛba	emk4
+dɛbɛ	bm4 emk4
+eʓi	brk4
+hnyangx	ium4
+hnyav	mww4
+hnydja	non3
+hnykill	non4
+hnykkja	is12
+hnykklaeknir	is3
+hnykla brynnar	is3
+hnyouv	ium4
+hnysinn	is3
+hnyttinn	is12
+hnyuv	mww4
+hnyuv dawb	mww4
+hnyuv dub	mww4
+hnyuv ntxwm	mww4
+mfk	sk29 no22
+mfkꜣt	egy4
+oij	za4
+oijoi	fi29
+oijys	gv4
+o·bite	grt4
+qlil	sjs4
+qlisam	kla4
+qlita	ckv4
+soh	ms27 ace4 kha4 pdc4 pbv4 za4 gwd3
+soha	hu56 uz35 gaa4 zdj4 tft4
+soha soha	hu3
+sohaidier	fro4
+sohaista	fi26
+sohaisu	fi26
+sohait	fro4
+sohaiti	wa3
+sohaj	hu17
+sohajt	hu17
+sohajtas	hu3
+sohana	mcq4
+sohase	hu33
+sohasem	hu45
+sohbet	tr48 tk22
+sohbet etmek	tk22 tr12
+sohbet odasi	tr3
+sohbetdes	tk22
+sohbetdeslik	tk22
+sohbete	tr26
+sohbeti	tr31
+sohbetler	tr27
+sohbetleri	tr26
+sohbət	az35
+sohbət etmək	az35
+sohbətcil	az35
+sohbətgah	az35
+sohd aasije	ksh3
+sohd affrika	ksh3
+sohd amarrika	ksh3
+sohd europpa	ksh3
+sohd oss aasije	ksh3
+soher	hu3
+sohest	da3
+sohi	tft4
+sohib	uz35
+sohibkor	uz35
+sohiblik	uz35
+sohil	uz35
+sohilaps	et35
+sohimanga	mg35
+sohir	uz35 jdt3
+sohira	uz35
+sohjo	fi26
+sohjolumi	fi12
+sohkabealli	se4
+sohkanamma	se4
+sohkar	se4
+sohko	pon4
+sohle	de35 tk22
+sohlichi	akz4
+sohma	izh4
+sohn	de52 en24 da24 hrx4 lb4 pon4 nds3
+sohn gottes	de12
+sohne	de19
+sohnen	de13
+sohnes	de31
+soho	en34 tl26 sk26 ms22 vi21 tft4 ses3
+soholan	mba4
+sohom	gwd3
+sohon	mnc4
+sohoo'bi	shh3
+sohor	ms30 nag4
+sohor kini	ms12
+sohpat	se4
+sohpieng	kha4
+sohrat	tk22
+sohret	tr26
+sohrohr	mkj4
+sohrət	az35
+sohrətli	az35
+sohrətpərəst	az35
+sohsan	ayz4
+soht	xpq3
+sohu	vep3
+sohuamontli	nhg3
+sohuatl	nhg4
+sohum	tr12
+sohum ay	kdr4
+sohun	id12
+sohva	fi39 et35 izh4
+sohvalla	fi32
+sohvalle	fi28
+sohvan	fi29
+sohvapadi	et35
+sohvapoyta	fi13
+sohvasanky	fi3
+ssəfhəm	rif4
+ssəggum	rif4
+ssəkk	rif4
+ssəkwa	rif4
+ssəkwila	rif4
+ssəndəf	rif4
+ssənsrəŧ	rif4
+ssənti	rif4
+ssəqnunni	rif4
+ssəqsa	rif4
+ssərməd	rif4
+ssəħnunnəd'	rif4
+ssəƀrəq	rif4
+ssəƀsi	rif4
+urg	et35
+urg'ochi	uz22
+urg'u	uz22
+urga	eo22 fo4 liv3
+urgabonense	es12
+urgaegkond	et22
+urgamla	sv21
+urgammal	sv28
+urgammel	da12
+urgan	tk35 tr12
+urganch	uz35
+urgang	is14
+urgangi	is12
+urgangs	is12
+urgangur	is14
+urganisazioni mundiali di a saluta	co4
+urganisazioni mundiali di u cummerciu	co4
+urganiser	lld4
+urganizaziun di naziun unii	lmo3
+urganizazziun mundiala da la santaa	lmo4
+urgasimu	scn3
+urge	en41 es25 eo22 hu19
+urgeco	eo22
+urgel	zea4
+urgell	ca45
+urgemment	fr26
+urgen	id12
+urgenc	tk22 tr3
+urgence	fr47 cs26
+urgences	fr40
+urgencia	es41 pt28 ca28
+urgencias	es37 pt19
+urgencies	ca26
+urgensi	id12
+urgent	ca44 en42 ro41 fr41 nl35 pms4 val4
+urgenta	ro40
+urgentan	hr12 bs12
+urgente	pt44 es44 it42 ro27 fr24 ia4
+urgentemente	pt35 es34 it33
+urgentes	es27 pt27
+urgenti	it28 sro4
+urgentie	nl31
+urgentment	ca34
+urgentni	cs21
+urgentnost	sr12 hr12 bs12
+urgentny	sk3
+urgents	ca27
+urgentzia	eu35
+urgentziak	eu35
+urgenz	de12
+urgenza	it41
+urgenze	it27
+urgeoon	et22
+urger	fr12
+urgermanisch	de26
+urgermansk	da12
+urgermanska	sv26
+urgeschichte	de28
+urgeschichtlich	de12
+urgesellschaftlich	de12
+urghabh	ga35
+urghabhail	ga22
+urghachi	ug35
+urghair	ga35
+urghairdeach	ga35
+urghaire	ga35
+urgharda	ga35
+urghescu	rup4
+urghnach	ga22
+urghorm	ga22
+urghup chiqmaq	ug35
+urgi	eo22 om4
+urgie	ro12
+urgiiliq	ik3
+urgir	es26 ca26 pt12
+urgis	vep3
+urgisire	ro12
+urglas	sv12
+urgo	liv3
+urgodor	hu3
+urgrosseltern	de3
+urgrosselternteil	de3
+urgrossmutter	de28
+urgrossvater	de32
+urgu	gag4
+urgu asnu	ay4
+urguad	bar4
+urguilu	eu35
+urgulamaa	gag4
+urgveis	et22
+urgə	orh4
+we₄	mmr4
+wuf	frr4 wim4 wym4 yol4
+wufalansa	sbp4
+wuff	de28
+wufhaur	frr3
+wufini	sbp4
+wuft	nl12
+zbt	egy3
+ɣaukɛn	nhu4
+ʂxuyˈal	coc4
+ʒiqːa f	agx4
+ʒiqːe f	agx4
+ʒiqːˈi	tab4
+νομαδας	el12
+νομαρχησ	el25
+νομας	grc4
+νομενκλατουρα	el12
+νομευς	grc4
+νομιζα	el35
+νομιζαμε	el27
+νομιζαν	el27
+νομιζε	el29
+νομιζει	el35
+νομιζεισ	el37
+νομιζεσ	el27
+νομιζετε	el34
+νομιζοντασ	el26
+νομιζουμε	el30
+νομιζουν	el35
+νομιζω	el52 grc4
+νομικα	el34
+νομικεσ	el28
+νομικη	el34
+νομικησ	el31
+νομικο	el31
+νομικο προσωπο	el12
+νομικος	el12 grc4
+νομικος θετικισμος	el12
+νομικος συμβουλος	el12
+νομικοσ	el27
+νομικου	el29
+νομικων	el28
+νομιμα	el30
+νομιμεσ	el24
+νομιμη	el31
+νομιμο	el31
+νομιμοποιηση	el37
+νομιμος	el12
+νομιμοσ	el27
+νομιμοτητα	el28
+νομισμα	el44 grc4
+νομισματα	el30
+νομισματικη	el26
+νομισματικο	el26
+νομισματικος	el12
+νομισματολογια	el12
+νομισματοσ	el28
+νομισματων	el25
+νομο	el38
+νομοθεσια	el42 grc4
+νομοθεσιασ	el28
+νομοθετεω	grc4
+νομοθετημα	grc4
+νομοθετης	el12 grc4
+νομοθετικη	el29
+νομοθετικο	el27
+νομοθετικο σωμα	el12
+νομοθετικου	el28
+νομοθετις	el12
+νομοθετω	el12
+νομοι	el31
+νομολογια	el31
+νομομαθης	el12
+νομος	el12 grc4
+νομος αρκαδιας	el12
+νομος σκοδρας	el12
+νομοσ	el38
+νομοσχεδια	el24
+νομοσχεδιο	el42
+νομοσχεδιου	el24
+νομοταγης	el12
+νομου	el37
+νομουσ	el34
+νομπελ	el30
+νομπελιο	el12
+νομων	el31
+ρυκανη	grc4
+ауы	abq4
+ауыз	kk35
+ауыз жұтқыншақ	kk35
+ауыз су	kk35
+ауыз қуысы	kk35
+ауыз үи	kk35
+ауызша жыныстық қатынас	kk35
+ауыл	kk35 ba4
+ауыл адамы	kk35
+ауыл хужалығы	ba4
+ауыл шаруашылығы	kk35
+ауылдық	kk35
+ауындзын	os4
+ауыр	kk35 ba4
+ауыр аяҡлы	ba4
+ауыр су	kk35
+ауыр өнеркәсіп	kk35
+ауырлы	ba4
+ауырлыҡ	ba4
+ауыртпалық	kk35
+ауыртыу	ba4
+ауыртқызбаушылық	kk35
+ауырып китеү	ba4
+ауырып қалу	kk35
+ауырыу	ba4
+ауырға уҙған	ba4
+ауыстыру	kk35
+ауыстырып салу	kk35
+ауыстырып қондыру	kk35
+ауытқу	kk35
+ауытқушылық	kk35
+ауыу	ba4
+ауыҙ	ba4
+бепарво	tg35
+бепиг	ce4
+бепул	tg35
+бұқа	kk35
+бұқа нарығы	kk35
+бұқаралық ақпарат құралдары	kk35
+бұқарашыл	kk35
+бұқарашылдандыру	kk35
+воѥвати	cu4
+воѥвода	cu4
+воѥводьство	cu4
+гиокса	gld4
+гиол	gld4
+гион	gld4
+зом	niv4 udi4
+зомби	ru42 bg38 mk34
+зомбировать	ru26
+зомбита	bg23
+зомбулук	ky35
+зомбучул	ky35
+зомбылық	kk35
+зомбі	uk40
+зомлівати	uk12
+зомліти	uk12
+иаа	ykg4
+иаадиэ	ykg4
+иаангуниль	ykg4
+иааң	ykg4
+обшаривать	ru26
+обшарить	ru26
+обшивать	ru26
+обшивка	bg31 ru29 uk26
+обшиноси	tg35
+обширен	bg33
+обширна	bg26
+обширни	bg25
+обширнии	uk26
+обширно	bg23
+обширные	ru27
+обширныи	ru35
+обшить	ru26
+обшлаг	ru12 uk12
+обшор	tg35
+обшпарити	uk12
+обшпарювати	uk12
+обшук	uk40
+обшукати	uk28
+обшуки	uk31
+обшуку	uk30
+обшукувати	uk26
+обшуків	uk28
+обшуя	tg35
+орҕи	ykg4
+сэзон	be35
+шруба	be35
+эие	ba4 alt4
+գոձիլա	hy35
+զետեղել	hy35
+զետեղեմ	xcl4
+ցնցել	hy35
+ցնցող	hy35
+ցնցոտի	hy35 xcl4
+ցնցուղ	hy35 xcl4
+քիմիա	hy35 axm4
+քիմիաթերապիա	hy35
+քիմիական	hy35
+քիմիական զենք	hy35
+քիմիական կապ	hy35
+քիմիկոս	hy35
+քիմիոն	hy35
+քիմմաքրում	hy35
+քիմք	hy35 xcl4
+אלבאם	yi4
+אלבאני	yi4
+אלבאניה	lad4
+אלבאניע	yi4
+אלבאניש	yi4
+אלבה	he35
+אלבום	he45 yi4
+אלבום תמונות	he12
+אלבומים	he28
+אלביס	he26
+אלבירגארי	itk4
+אלבני	he28
+אלבניה	he33
+אלבנית	he26
+אלבקרקי	he26
+אלברט	he42
+אלברטה	he27
+יגלה	he31
+יגלו	he28
+כוכב	he48 hbo4 arc4
+כוכב הצפון	he12
+כוכב חמה	he12
+כוכב ים	he12
+כוכב כפול	he12
+כוכב לכת	he12
+כוכב נופל	he12
+כוכב נייטרונים	he12
+כוכב שביט	he12
+כוכב שבת	he12
+כוכבא	he30 arc4 tmr4
+כוכבי	he32
+כוכבי ים	he12
+כוכבים	he37
+כוכבית	he31
+כוכבת	he30
+סמטה	he30
+פײער	yi4
+פײעראיבעררײס	yi4
+פײעראפשטעל	yi4
+פײערווערק	yi4
+פײערלעשער	yi4
+פײערצונג	yi4
+פײערשטיינ	yi4
+קקופוניה	he26
+שתה	he41 hbo4
+שתהיה	he39
+שתהיו	he26
+שתהיי	he26
+انظار	ar27 fa23
+انظر	ar43
+انظر ايضا	ar12
+انظروا	ar29
+انظمه	ar36
+انظمه بيييه	ar12
+تسنن	ar26 fa26 ur12
+تسني	ary4
+تسنيد	ar12
+تسنيد النبات	ar12
+تسنيم	fa35 ur25
+خم كردن	fa12
+خوڑا	ush4
+خەشەك ياڭاق	ug35
+دۇب ديبيقي	ug35
+دۇب دەريخي	ug35
+دۇب ياڭيقي	ug35
+دۇب يۇرۇقي	ug35
+دۇب پيلە قۇرتي	ug35
+دۇبلين	ug35
+دۇبۇلغا	ug35
+دۇبۇلغا ساۋۇتليريني تاشلاپ قاچماق	ug35
+دۇبۇلغا ۋە ساۋۇت	ug35
+دۇبەي	ug35
+زها	ar26
+زهاء	ar34
+زهار	fa12
+زهايمر	afb4 acw4
+شقف	acw4
+شقفه	ar26 acw4 ajp4
+فند	ar26
+فندق	ar47 fa36 arz4 acw4 ota4 ajp4
+فندق الحب	ar12
+فندق قيران	ota4
+فندقجي	ota4
+فندقشكن	fa12
+فندقي	fa22
+فندق‌شكن	fa12
+فندك	fa37
+فندو	fa12
+فنديميير	ar12
+كوڱو	plk4
+ملو	ur25 fa22
+ملوان	fa30
+ملوانكه	ckb4
+ملوانكه‌	ckb4
+ملوانكە	ckb4
+ملوث	ur50 ar33
+ملوثات	ar27
+ملوثه	ar26
+ملوحه	ar30
+ملوخيه	ary4
+ملودي	fa40
+ملوس	fa12
+ملوك	pa35 ar32 ur21
+ملوكه	ps35
+ملوكيت	ur24
+ملول	ar30 ota4
+ملولو	arz4
+ملون	ar35
+ملونه	ar29
+ملوں	ur28
+ههه	ar32
+هههه	ar36 fa12
+ووڈ	ur38
+ووڈكا	ur12
+يېمال	ug35
+يېمال مادديسي	ug35
+يېمالليق قەۋەت	ug35
+يېمبارگو	ug35
+يېمبرييولوگييە	ug35
+يېمتيھان ماياريپي	ug35
+يېميتكۈچي ھايۋانلار	ug35
+يېميتمەك	ug35
+يېميتيش يۆي	ug35
+يېميرات	ug35
+يېميزگە	ug35
+يېميزگە بوتۇلكا	ug35
+يېميلييە يوتي	ug35
+يېمپاتييە	ug35
+يېمپراتا قومۇشي	ug35
+يېمۇلسيييليشيش	ug35
+يېمۇلسيييلەشتۈرگۈچي دوريلار	ug35
+يېمۇلسيييلەشتۈرۈش	ug35
+يېمۇلسييە	ug35
+يېمېي تېغي	ug35
+يېمەك	ug35
+يېمەك ييچمەك	ug35
+يېمەك ۋە ييچمەك	ug35
+يېمەكليك	ug35
+يېمەكليك بەرمەك	ug35
+يېمەكليك تېجيمەك	ug35
+يېمەكليك خۇرۇچليري	ug35
+يېمەكليك قاچيلايديغان يەسۋاب	ug35
+يېمەكليك قيلينيديغان	ug35
+يېمەكليك ماي	ug35
+يېمەكليك ياغ	ug35
+يېمەكليك يۈچۈن ييشلەنمەك	ug35
+يېمەكليككە ييشليتيديغان بوياق	ug35
+يېمەكليكلەر	ug35
+يېمەن	ug35
+يېمەن دەريخي	ug35
+ٻڍو	sd35
+پشك	fa12 fa-AF4
+پشكالي	ush4
+پشكش	ush4
+پشكو مانڈولي	gwt4
+پشكووتن	ckb4
+پشكياري	ush4
+پشكڵ	ckb4
+پشكۆ	ckb4
+پېسو	ug35
+پېسي	tt4
+پېسييك	gwt4
+پېسې	pst4
+پېسېتا	ug35
+پېسە	ug35
+گاڏو	sd35
+ܙܢܢܟܐ	tru4
+ܛܥܡܐ	aii4 syc4
+ܛܥܡܬܐ	syc4
+ܟܫܟܝܬܐ	syc4
+ܦܦܐ	arc4 aii4 syc4
+ईसप	hi12
+गिगन	mwr4
+गिगाबाइट	mr35 ne35
+गिगावाट	ne35
+गिगाहर्ज	ne35
+गिग्टक	xsr4
+चो़चा़स	klr4
+चो़मा़	klr4
+जयति	sa4
+जयते	hi27 sa4
+दाट	mr35
+पौंड	hi32
+बिष	bra4
+बिषय	bho4
+बिष्ट	hi28
+बेज	ne35 hi12
+बेजबाबदार	mr35
+बेज़ार	hi12
+बेजान	hi24
+बेजिंग	hi12
+बेजोड़	hi24
+मूश	hi12
+लंड	hi50 mr35
+लंडन	mr35
+लंडनकर	mr35
+আখবার	bn27
+উপশম	bn36
+উপশহর	bn24
+গিয়া	bn31
+গিয়াছে	bn23
+গিয়ানা	bn26
+গিয়ার	bn27
+গিয়াস	bn28
+গিয়ে	bn47
+গিয়েই	bn28
+গিয়েও	bn28
+গিয়েছি	bn32
+গিয়েছিল	bn41
+গিয়েছিলাম	bn36
+গিয়েছিলেন	bn37
+গিয়েছিলো	bn29
+গিয়েছে	bn41
+গিয়েছেন	bn34
+জয়	bn44
+জয়কে	bn28
+জয়চিহ্ন	bn12
+জয়তূন	bn12
+জয়তূনী	bn12
+জয়নাল	bn28
+জয়নুল	bn26
+জয়ন্ত	bn29
+জয়ন্তী	bn28
+জয়পুর	bn40 bpy4
+জয়পুরহাট	bn28
+জয়পুৰ	as4
+জয়লাভ	bn32
+জয়লাভের	bn25
+জয়ষ্টিক	as4
+জয়া	bn41
+জয়ী	bn38
+জয়ে	bn33
+জয়েন	bn29
+জয়েন্ট	bn27
+জয়ের	bn39
+জয়েস	bn24
+জয়োল্লাস	bn26
+বরং	bn53
+সপ্তভুজ	bn12
+সপ্তম	bn43
+সপ্তর্ষি	bn26 as4
+সপ্তর্ষি মণ্ডল	bn12
+সপ্তাহ	bn51 as4
+সপ্তাহখানেক	bn24
+সপ্তাহব্যাপী	bn26
+সপ্তাহান্তে	bn25
+সপ্তাহে	bn40
+সপ্তাহেই	bn28
+সপ্তাহের	bn39
+সপ্ন	bn23
+হতদরিদ্র	bn25
+અબ્દુલ્લા	gu35
+અબ્બાસ	gu35
+તોલા	gu35
+થવું	gu35
+વ્હેલ માછલી	gu35
+ଆ୕ଟ	kxv4
+ଜନଜାତି	or4
+ஏதென்ஸ்	ta33
+வாஜ்பாய்	ta31
+ఒంటరి	te35
+ఒంటారియో సరస్సు	te35
+ఒంటి	te35
+ఒంటిగంట	te35
+ఒంటె	te35
+ఒంటెకోడి	te35
+ఒంటెపులి	te35
+గీత	te35
+మోనాక్సైడు	te35
+మోనాలిసా	te35
+ಶರೀರ	kn35
+ಶರೀರಶಾಸ್ತ್ರ	kn35
+അവധി	ml35
+അവധിക്കാലം	ml35
+ഇരു	ml35
+ഇരുട്ട്	ml35
+ഇരുന്നൂറ്	ml35
+ഇരുപതാം	ml35
+ഇരുപത്	ml35
+ഇരുപത്തഞ്ച്	ml35
+ഇരുപത്താറ്	ml35
+ഇരുപത്തി ഒൻപത്	ml35
+ഇരുപത്തിനാല്	ml35
+ഇരുപത്തിമൂന്ന്	ml35
+ഇരുപത്തിയഞ്ച്	ml35
+ഇരുപത്തിയാറ്	ml35
+ഇരുപത്തിയെട്ട്	ml35
+ഇരുപത്തിയേഴ്	ml35
+ഇരുപത്തിയൊന്ന്	ml35
+ഇരുപത്തിയൊൻപത്	ml35
+ഇരുപത്തിരണ്ട്	ml35
+ഇരുപത്തെട്ട്	ml35
+ഇരുപത്തേഴ്	ml35
+ഇരുപത്തൊന്ന്	ml35
+ഇരുപത്തൊൻപത്	ml35
+ഇരുമ്പ്	ml35
+എണ്ണ	ml35
+എണ്ണം	ml35
+എണ്ണക്കുരു	ml35
+എണ്ണത്തിമിംഗലം	ml35
+എണ്ണമറ്റ	ml35
+എണ്ണിനി	ml35
+എണ്ണുക	ml35
+എണ്ണൂറ്	ml35
+എണ്ണൽ സംഖ്യ	ml35
+വട്ടം	ml35
+വട്ടച്ചൊറി	ml35
+വട്ടമേശ	ml35
+വട്ട്	ml35
+വട്ടൻ	ml35
+නැත යන අභිනය	si35
+නැත:නැ	si35
+ทแกล้วทหาญ	th35
+เนคตารีน	th35
+เนคไท	th35
+โดพามีน	th35
+ຂູດ	lo35
+ວາຕະປານະ	lo35
+ວາຕິກັງ	lo35
+ວາຕິກັນ	lo35
+ເມກ	lo35 shn4
+ເມກາບິດ	lo35
+ເມກາແມັດ	lo35
+ແຖ	lo35
+ལཱ	dz4
+ལུའི་ཟི་ཨཱན་ནཱ	bo35
+ལུའི་སུང	bo35
+ဍေ	kjp4
+ပုပ်	my35
+ပုပ်ရဟန်းမင်းကြီး	my35
+გუელი	oge4
+გუელის მბრძოლი	oge4
+ვატერლოო	ka35
+ვატერპოლო	ka35
+ვატი	ka35
+ვატიკანი	ka35
+უქმარშვილო	ka35
+უქმეები	ka35
+უქმრო	ka35
+ჩხიკვი	ka35
+ჩხირები	ka35
+ციყვი	ka35
+ციყვისებრნი	ka35
+ჯაკარტა	ka35
+መላጼ	gez4
+ማረከ	am35
+ክዳን	am35 gez4 ti4
+ደንቆሮ	am35
+ጓዳ	am35
+ጠበቕ	ti4
+រដ្ឋ	km35
+រដ្ឋក្រហម	km35
+រដ្ឋខៀវ	km35
+រដ្ឋគុយវ៉ែត	km35
+រដ្ឋទូត	km35
+រដ្ឋធម្មនុញ្ញ	km35
+រដ្ឋធានី	km35
+រដ្ឋបារ៉ែន	km35
+រដ្ឋបាល	km35
+រដ្ឋបុរស	km35
+រដ្ឋប្រហារ	km35
+រដ្ឋផ្លរីដា	km35
+រដ្ឋភុនចាប	km35
+រដ្ឋមន្ត្រី	km35
+រដ្ឋរបស់បូរីវ៉ាទីកង់	km35
+រដ្ឋរុស្ស៊ី	km35
+រដ្ឋលេខាធិការ	km35
+រដ្ឋសភា	km35
+រដ្ឋសួយ	km35
+រដ្ឋហ៊្គូយ៉ារ៉ាត	km35
+រដ្ឋអូហៃយ៉ូ	km35
+រដ្ឋអ៊ីស្រាអែល	km35
+រដ្ឋាភិបាល	km35
+រដ្នអ៊ីស្រាអែល	km35
+លយ	km35
+ᠣᡵᡩᠣᠰ	mnc4
+ᠯᠢᠹᠲ	mn35
+ᠯᠢᠹᠼᠢᠺ	mn35
+ᠸᠠᠩ	mn35 cmg4 mnc4
+ᠸᠠᠩ ᠤᠨ ᠰᠦᠮ᠎ᠡ	mn35
+ᠸᠠᠩ ᠮᠣ	mnc4
+ᠸᠠᠩ ᡤᡠᡵᡠᠨ	mnc4
+ᠸᠠᠩᠲᠤ ᠤᠯᠤᠰ	mn35
+ᠸᠠᠩᡤᠠ	mnc4
+ᡶᡝᡶᡝ	mnc4
+ᦠᦳᧃᦑᦱᧂ	khb4
+ᦠᦳᧃᦗᦻ	khb4
+ᨔᨒᨔ	bug4
+ᱪᱤᱨ	sat4
+ⲁⲫⲣⲟⲇⲓⲧⲏ	cop4
+ⲁⲫⲣⲩⲕⲓⲁ	cop4
+ⲙⲁⲟⲩⲥⲉ	cop4
+ⲥⲓⲙ	cop4
+ⲥⲓⲙⲉⲓ	cop4
+ⲥⲓⲙⲓ	cop4
+ⲥⲓⲙⲱⲛ	onw4
+ⴰⴳⴷⵓⴷ	tzm4
+いちょう	ja28
+いちょび	xug4
+おこげ	ja12
+しぶしぶ	ja28
+つかつか	ja26
+ふさぐ	ja28
+カルニチン	ja26
+ケーキ	ja46
+ケーキ屋	ja12
+サリー	ja36
+シクネスゲージ	ja12
+スイ ウヌカㇻアン ロ	ain4
+トノㇱキ	ain4
+ドヱダニ	ain4
+ハイムリック法	ja12
+ヘアバンド	ja12
+ライプツィヒ	ja26
+ルクセンブルク	ja28
+ルクセンブルク大公国	ja12
+ルクセンブルク語	ja12
+ルクセンブルグ	ja26
+ロ	ja46
+㣧	yue35
+䣛	yue35
+䳘	yue35
+三十九	yue35 ja12
+什乇	cdo4
+何首	gan4
+偏頭痛	ja31
+僕	ja56 yue35 hak35
+八分儀	ja12
+六大州	ja12
+冰屋	yue35
+凍結	ja40
+初頭	ja35 yue35
+南区	ja12
+原則	ja43 yue35
+吳 /吴	wuu35
+哒	yue35
+商洛	yue35
+喉仏	ja26
+少年愛	ja12
+少年愛嗜好	ja12
+山形	ja43
+帽子	ja43 wuu35 ko12 gan4 cjy4
+平原	yue35
+建設	ja46 yue35 ko12
+強力粉	ja26
+思想	ja45
+按甲休兵	ja12
+探究	ja32
+断言	ja39
+朧気	ja26
+棃	yue35 hak35
+毀損	ja34
+水葬	ja26
+消費税	ja12
+滑头	hak35
+演説	ja41
+炽	yue35
+無関係	ja12
+特定の	ja12
+璺	yue35
+痘痕	ja12
+痛み	ja46
+省略記号	ja12
+瞬膜	ja12
+神経ガス	ja12
+科学的	ja12
+科学的方法	ja12
+粉皮	wuu35
+総動員	ja31
+聖誕島	yue35 hak35 cdo4
+肱	yue35 hak35
+被	ja41 yue35 hak35 ko12 vi12
+西柚	yue35
+要因	ja42
+記入	ja38
+詞典	yue35 wuu35
+貨	yue35 hak35 ja27
+辛夷	ja26
+逼力	yue35
+钢	yue35
+難聴	ja34
+颟	yue35
+鲜	yue35
+ꖺꔻꖤꕎ	vai4
+ꭰꭺꮝꮣꭹꮝꮧ	chr4
+ꭸꮵꭺꮅᏸꮧꭲ	chr4
+ꮵꮣꮎꮇ	chr4
+가마우지	ko12
+갈레트	ko12
+고방오리	ko12
+그라인드코어	ko12
+나팔수	ko12
+남자의	ko12
+농주	ko12
+라페루즈 해협	ko12
+레코드	ko39
+레코드 레이블	ko12
+레코드 플레이어	ko12
+레코드플레이어	ko12
+막대인간	ko12
+바라봐	ko22
+분광	ko12
+성문 폐쇄음	ko12
+속다	ko12 jje4
+시트러스	ko12
+알카인	ko12
+얘펜	jje4
+어안	ko12
+영유아식	ko12
+영지	ko35
+오이디푸스	ko12
+온실 기체	ko12
+온실 효과	ko12
+옷차림	ko25
+왕태후	ko12
+우주의	ko12
+이대호	ko23
+전함	ko34
+제안하다	ko12
+진품의	ko12
+질권	ko12
+칼바도스	ko12
+캘가리	ko12
+쿼카	ko12
+타오위안	ko12
+팔강	ko12
+퍼스	ko36
+펜안헷인야	jje4
+해야지	ko38
+𑀳𑀽𑀓𑁆𑀓𑀸	pra4
+𗟷	txg4

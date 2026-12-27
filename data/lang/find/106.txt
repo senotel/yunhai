@@ -1,0 +1,1947 @@
+'iyaay	coc3
+'iyara	win3
+'iyu	coc3
+/uuru	irk4
+70	th35 ca12
+afʋmmi	cho4
+ard	az35 ku35 ga35 de34 en31 ro29 tr26 nl22 is13 sjg4 ckb4 gv4 ruq4 ttt4
+ard agglish	gv3
+ard aighne	ga22
+ard aignagh	gv3
+ard ainle	gv3
+ard anneyder	gv3
+ard art	gv3
+ard aspick	gv3
+ard athair	gd3
+ard ayr	gv3
+ard bhainrigh	gd3
+ard chaillagh	gv3
+ard chaillagh ghoo	gv3
+ard chaptan	gv3
+ard chaslys	gv3
+ard cheeill	gv3
+ard chiamble	gv3
+ard chiarail	gv3
+ard chiarailys	gv3
+ard chiarn	gv3
+ard chiaull	gv3
+ard chione	gv3
+ard chioneys	gv3
+ard chionfenee	gv3
+ard chlaare	gv3
+ard chlagh	gv3
+ard choagyrey	gv3
+ard choyrle	gv3
+ard chreck	gv3
+ard chreeagh	gv3
+ard chruinnaght	gv3
+ard chuishley	gv3
+ard chummaghtagh	gv3
+ard dilseacht	ga22
+ard diuc	ga22
+ard doras	gd3
+ard duic	gv3
+ard eaglais	gd3
+ard earroo	gv3
+ard earrooagh	gv3
+ard easbaig	gd3
+ard ennym	gv3
+ard ennymagh	gv3
+ard er	gv3
+ard er ynsee	gv3
+ard faghteyr	gv3
+ard fillym	gv3
+ard ghaaoil	gv3
+ard ghearmainis	ga22
+ard ghelleyder	gv3
+ard ghiuire	ga22
+ard ghoo	gv3
+ard ghooagh	gv3
+ard ghooinney	gv3
+ard ghuinn	gv3
+ard ghwoaieid	gv3
+ard haghyrt	gv3
+ard haghyrtys	gv3
+ard halloo	gv3
+ard hampleyr	gv3
+ard harjant	gv3
+ard hie	gv3
+ard hilleydagh	gv3
+ard hoieder	gv3
+ard hroggalys	gv3
+ard inchynagh	gv3
+ard jeean	gv3
+ard jeeanid	gv3
+ard laa	gv3
+ard leagharagh	gv3
+ard leaghoil	gv3
+ard lheimaghan	gv3
+ard loght	gv3
+ard losserey	gv3
+ard lossey	gv3
+ard machae	sga4
+ard maghey	gv4
+ard marragh	gv3
+ard marraght	gv3
+ard mhacha	ga35
+ard mhathair	gd3
+ard mhionoifigeach	ga22
+ard nhee	gv3
+ard nheeagh	gv3
+ard niartal	gv3
+ard niau	gv3
+ard note	gv3
+ard ny twoaie	gv4
+ard oaie	gv3
+ard obbree	gv3
+ard obbrinagh	gv3
+ard obbrinys	gv3
+ard obbyr	gv3
+ard ogher	gv3
+ard oik	gv3
+ard olkys	gv3
+ard ollamh	gd3
+ard olloo	gv3
+ard ommidjys	gv3
+ard ooashley	gv3
+ard ooashlid	gv3
+ard phersoon	gv3
+ard phianjagh	gv3
+ard phiob	gv3
+ard phooaralys	gv3
+ard physhoonagh	gv3
+ard raad	gv3
+ard reachtaire	ga22
+ard ree	gv3
+ard reeaghys	gv3
+ard reiltagh	gv3
+ard righ	gd3
+ard runai	ga22
+ard saggyrt	gv3
+ard scanshoil	gv3
+ard schoill	gv3
+ard seansalair nam morairean	gd3
+ard sgoil	gd3
+ard skeeal	gv3
+ard smaghtagh	gv3
+ard smaghteyder	gv3
+ard spyrrydagh	gv3
+ard stroailtagh	gv3
+ard sym	gv3
+ard taitnys	gv3
+ard thir	gd3
+ard thireach	gd3
+ard tranlaase	gv3
+ard urlar	gd3
+ard vainshtyr	gv3
+ard valjagh	gv3
+ard valley	gv3
+ard valley y logh sailjey	gv3
+ard valley yn phaab	gv3
+ard vargey	gv3
+ard veenid	gv3
+ard veereiltagh	gv3
+ard veinn	gv3
+ard ven reill	gv3
+ard ven ynsee	gv3
+ard venainshtyr	gv3
+ard venrein	gv3
+ard vinishter	gv3
+ard vlastal	gv3
+ard vollaght	gv3
+ard vooadagh	gv3
+ard vooaralagh	gv3
+ard voylley	gv3
+ard voynnagh	gv3
+ard vriw	gv3
+ard wannalagh	gv3
+ard wannalys	gv3
+ard whaiyl	gv3
+ard whaiylagh	gv3
+ard y jiass	gv4
+ard y twoaie	gv4
+ard yesheyder	gv3
+ard yindys	gv3
+ard yindyssagh	gv3
+ard ynseydagh	gv3
+ard ynseyder	gv3
+arda	tr35 eo35 en25 ro14 nys4 amf3 tbr3
+arda golan	ga35
+ardachadh	gd3
+ardae	sga4
+ardaf	tzm4
+ardaga	is11
+ardagol	ff4
+ardahan	tr31
+ardaich	gd3
+ardaichear	gd3
+ardaidhm	ga35
+ardaigeanta	ga35
+ardaigh	ga35
+ardaigh giar	ga35
+ardaili	mga3
+ardaingeal	ga35
+ardaitheoir	ga35
+ardajo	eo22
+ardak	kw4
+ardal	cy35
+ardal tsieineaidd	cy35
+ardal y llynnoedd	cy35
+ardameziou	br3
+ardamezouriezh	br4
+ardan	ga22 gv4 gd3
+ardan soie	gv4
+ardan taispeana	ga22
+ardanach	gd3
+ardandegi	eu35
+ardane etlan	gv4
+ardar	dlm4 vec3
+ardar butt	ce4
+ardat	ca12
+ardathair	ga35
+ardaunt	enm4
+ardaw	cts4
+ardaχ	sah4
+ardbewing	af35
+ardbholg	ga35
+ardbhru	ga22
+ardchaighdeain	ga22
+ardchathair	ga35
+ardchathaoir	ga35
+ardcheannach	ga35
+ardcheannas	ga35
+ardcheannasach	ga35
+ardcheannasai	ga22
+ardcheeayll	gv4
+ardcheeayllagh	gv4
+ardcheim	ga22
+ardcheimiocht	ga22
+ardcheimiuil	ga22
+ardchlar	ga22
+ardchlar na tibeide	ga22
+ardchrioch	ga22
+ardchuirt	ga22
+ardchultur	ga22
+ardchumhacht	ga35
+arddangos	cy35
+arddangosfa	cy35
+arddansoddiad	cy35
+arddansoddiaeth	cy35
+arddegyn	cy35
+ardderchogrwydd	cy35
+arddodi	cy35
+arddodiad	cy35
+arddu	cy35
+arddun	cy35
+arddwrn	cy35
+arde	ro42 es26 pt23 lfn4 fuc4 ruo3
+ardea	la35 ro25
+ardea cinerea	la35 it12
+ardeaglais	ga35
+ardeal	ro41
+ardealul	ro26
+ardealului	ro29
+ardeaspag	ga35
+ardecha	ca26 es12 oc4
+ardeche	fr23 nl15 pt13 de13 fi13 hu3
+ardegi	is3
+ardegis	is3
+ardei	ro35
+ardei de cayenne	ro12
+ardei gras	ro12
+ardei iute	ro12
+ardei rosu	ro3
+ardei verde	ro12
+ardeirim	ga22
+ardelean	ro29
+ardeleni	ro26
+ardelio	la35
+ardelw	wlm4
+ardemento	gl35
+ardemond	pox3
+arden	en31 es22 da21 zza4 vec3
+ardencioso	gl35
+ardendo	pt31
+ardeni	zza3
+ardenne	fr24
+ardennen	nl28
+ardennes	fr26 en24
+ardens	la35
+ardent	fr34 en33 ca32 ro12 fro4
+ardenta	ro3
+ardente	gl35 it35 pt35
+ardenti	scn4
+ardentia	gl22 ast3
+ardentilla	es12
+ardento	lld4
+ardeo	eo35 la35
+ardeola	la35
+arder	gl35 es34 pt34 ast4 ia4 rm4
+arder sin flama	es12
+ardere	ro39 la35 it31 sc4
+ardere interna	ro3
+arderea	ro29
+arderu	kea4
+ardesco	la35
+ardeser	zza3
+ardesia	it27
+ardeur	fr34
+ardezie	ro12
+ardezo	eo35
+ardfhlaitheas	ga35
+ardghinearal	ga22
+ardghleine	ga22
+ardghlorach	ga22
+ardh	kw4
+ardhanget	sq22
+ardhi	sw35 wmw4
+ardhme	sq35
+ardhshem	sq22
+ardhur	sq35
+ardhwi	zdj4
+ardhyghtya	kw4
+ardhynus	kw4
+ardhynya	kw4
+ardi	eu35 eo35 id25 tr19 aa4 fur4 kiu4 zag4 zza4 slr3
+ardi ardina	tr3
+ardi sira	tr3
+ardi var	az22
+ardia	it26
+ardibdai	sga3
+ardiben	sga3
+ardic	tr24 az22 crh3
+ardic kusu	tr3
+ardic meyvesi	tr3
+ardic recinesi	tr3
+ardic tohumu	tr3
+ardic zamki	tr3
+ardica	nap4
+ardicala	an4
+ardicil	az22
+ardicilliq	az22
+ardicioco	ist3
+ardicula	scn3
+ardid	es30
+ardido	es28
+ardidosu	ast4
+ardidura	ast4
+ardiel	fur4
+ardiendo	es34
+ardiente	es37
+ardievu	lv30
+ardiga	kea4
+ardigi bos	aqc4
+ardil	pt26 tl12 tr3
+ardile	eu35
+ardilla	es33 qvi4
+ardilla de corea	es12
+ardilla listada	es12
+ardilla listeada	es12
+ardilla voladora	es12
+ardilya	tl12
+ardimento	it26
+ardimentosamente	it12
+ardina	pt26 tr19
+ardinda	tr20
+ardindaki	tr14
+ardindan	tr43
+ardindan gelmek	tr3
+ardinta	amf3
+ardintinneach	ga35
+ardinung	nys4
+ardio	vec3
+ardir	cy35
+ardire	it27
+ardiri	sro4 scn4
+ardispene	wa3
+ardiszkriminacio	hu3
+ardit	ca28 oc4
+arditamente	it26
+ardite	es12 pms3
+arditezza	it26
+ardito	it30
+arditə	knc4
+ardjint	wa4
+ardjintene	wa3
+ardjyn frangagh	gv4
+ardleibheil	ga22
+ardlice	ang4
+ardmhaistir	ga22
+ardmhata	ga22
+ardmhatamaitic	ga35
+ardmhean lae	ga22
+ardmheas	ga35
+ardmhian	ga35
+ardmhiniciocht	ga22
+ardmholadh	ga35
+ardnieu	gv4
+ardnos	ga22
+ardnosach	ga22
+ardo	eu35 eo35 lt26 it3
+ardo beltz	eu35
+ardo gorri	eu35
+ardo zuri	eu35
+ardoare	ro31
+ardob	uz35
+ardoffel	rm3
+ardog	ga22
+ardoideachas	ga35
+ardoifig	ga35
+ardoise	fr34
+ardol	pox4
+ardomi	fo3
+ardon	odt4
+ardor	la35 es33 pt29 ca26 lad4 oc4
+ardor d'estomac	ca3
+ardor estomacal	es12
+ardore	it31
+ardoroso	es26
+ardosia	pt13
+ardouaise	nrf4
+ardour	enm4
+ardrawiad	cy35
+ardreillagh	gv4
+ardreillaght	gv4
+ardreim	ga22
+ardrunaiocht	ga22
+ardsagart	ga35
+ardsaothar	ga35
+ardscoil	ga35
+ardtalamh	ga35
+ardteicneolaiocht	ga22
+ardtiarnas	ga35
+ardtreas	ga22
+ardu	fr29 ca26 ga22 rup4 ruo3 ruq3
+ardu binse	ga22
+ardu ceime	ga22
+ardua	it33 es22 pt10
+arduallach	ga35
+ardubbulu	sc3
+arduidad	es12
+arduidade	pt12
+arduin	nl26
+arduino	en29 it23
+arduinsteen	nl12
+arduita	it3
+arduo	gl35 it35 es33 pt20
+ardur	is18 fro4
+ardura	eu35 ast4
+arduratu	eu35
+arduus	la35
+arduvaz	tr12
+ardvark	ms12
+ardveenid	gv4
+ardveenit	gv4
+ardyti	lt34
+ardɨgar	sah4
+c'k'ʷən	abq4
+c'kemi	sq22
+cuc	vi42 ca35 ro34 rup4 fur4 jac4 rm4 bsh3 klj3 hsb3
+cuc armenesc	ro3
+cuc cu	vi3
+cuc da	vi3
+cuc dai	vi3
+cuc dai doa	vi3
+cuc de la farina	ca12
+cuc de seda	ca12
+cuc de terra	ca12
+cuc diem	vi3
+cuc dieu tra lien bang	vi3
+cuc do	vi3
+cuc gom	vi3
+cuc huu	vi3
+cuc ik'ʷ	dar4
+cuc khoai	vi3
+cuc la arq'	dar3
+cuc mich	vi3
+cuc ngot	vi3
+cuc quang	vi3
+cuc ta	vi3
+cuc thinh	vi3
+cuc tim	vi3
+cuc tinh bao	vi3
+cuc vu	vi3
+cuc'c'	oyd3
+cuca	ca32 es29 pt26 ast4 oc4 mig3 vec3
+cuca de llum	ca12
+cucabarra	ga22
+cucabarra gairiteach	ga22
+cucaburra	es26 pt12 ca12 ast4
+cucaburra comun	es3 ast3
+cucada	es26
+cucair	gd4
+cucak	id12 jv4
+cucala	ca26 es3
+cucamar	ga22
+cucanj	sr3 hr3 bs3
+cucar	gl35 es12
+cucaracha	es34 ast4 cbk4
+cucaracha alemana	es12
+cucaracha rubia	es12
+cucarachas	es24
+cucarachero	es26
+cucaracho	an4
+cucarda	es26
+cucav	rup4
+cucavac	sr3 hr3 bs3
+cucayo	es26
+cucc	hu44 sjs4
+cucca	scn4 nap3
+cuccagna	it27
+cuccari	scn4
+cuccetta	it26
+cucche	cs13
+cucchi	it23
+cucchia	scn4
+cucchiai	it23
+cucchiaiata	it26
+cucchiaino	it34
+cucchiaino da te	it3
+cucchiaio	it37
+cucchiaio da minestra	it12
+cucchiaio da tavola	it12
+cucchiaio di legno	it12
+cucchiaione	it12
+cucchiara	scn4
+cucchiaru	scn4
+cucchietta	it12
+cuccia	it32
+cucciolata	it27
+cuccioli	it28
+cucciolo	it38
+cucciolo di orso	it12
+cucciteddu	scn3
+cucciucciu	sdc4
+cucco	it28
+cuccok	hu27
+cuccokat	hu28
+cuccot	hu32
+cuccu	it26 sc4 scn4
+cuccubaju	sc4
+cuccudrigghiu	scn4
+cuccudrillu	co4
+cuccufiu	src4 sc4
+cuccuma	it26
+cuccumeli	scn4
+cuccumeo	sc3
+cuccumeu	src4 sc4
+cuccumiau	src4 sc4
+cuccummiau	sc4
+cuccuviu	scn3
+cuce	tr28 sq22 vot3
+cuce gezegen	tr3
+cuce gokada	tr3
+cuce yildiz	tr3
+cucean	rup4
+cucek	zza4
+cuceler	tr13
+cucelestirmek	tr3
+cucelik	tr3
+cucelk	ku22
+cucell	sq22
+cucen	tr3
+cucena	nap3
+cucer	ro12
+cucereasca	ro14
+cuceresc	ro24
+cucereste	ro12
+cuceri	ro38
+cucerire	ro34
+cucerirea	ro28
+cucerit	ro33
+cucerita	ro11
+cucerite	ro24
+cuceritor	ro32
+cucerrim	sq22
+cucflek	cs26
+cuch	sk22 csb4 lld4
+cucha	es26
+cuchador	es12
+cuchanie	sk3
+cuchara	es37
+cuchara comun	es3
+cuchara de albanil	es3
+cuchara de madera	es12
+cuchara de sopa	es12
+cuchara sopera	es12
+cucharada	es33
+cucharada de te	es3
+cucharadas	es23
+cucharadita	es29
+cucharazo	es12
+cucharear	es26
+cucharilla	es26
+cucharita	es27
+cucharmadiy	zab4
+cucharon	es13
+cuchat	sk3
+cuchay	es12
+cuchchaa	wal4
+cuche	es26 lt3 fur3
+cuchella	ast4
+cuchellu	ast4
+cuchenie	lld3
+cuchera	ast4
+cucheru	ast4
+cuchet	pac4
+cuchi	es27 ppl4 arn3
+cuchicheo	es26
+cuchicuchi	es26
+cuchiello	osp4
+cuchiellu	ast4
+cuchilla	es34
+cuchillo	es41 cbk4
+cuchillo automatico	es3
+cuchillo cartonero	es12
+cuchillo de chef	es12
+cuchillo de cocina	es12
+cuchillo de monte	es12
+cuchillo de pelar	es12
+cuchillos	es37
+cuchiluj	tos3
+cuchina	sc4
+cuchinu	plo3
+cuchito	es26
+cuchitril	es26
+cuchjara	co4
+cuchjarella	co4
+cuchjarina	co4
+cuchjaru	co4
+cuchnac	pl13
+cuchnacy	pl13
+cuchnacy oddech	pl3
+cucho	gl35
+cuchova kost	sk3
+cuchru	arn4
+cuchu	ast4
+cuchucho	es12
+cuchufleta	es26
+cuchuleero	mfy3
+cuchumbo	es12
+cuci	id45 ms45 rmc3
+cuci kering	id12
+cuci mata	id12
+cuci otak	id12
+cuci tangan	id12 ms12
+cucia	lld4 vec4
+cuciak	sk12
+cucian	id27 ms22
+cuciaro	vec4
+cucik	ku22
+cucina	it49 co4 scn4 lv3
+cucinare	it42
+cucinaru	co4
+cucinato	it24
+cucine	it26
+cuciniere	it26
+cucino	it23
+cucio	vec4
+cucire	it33
+cucito	it32
+cucitrice	it26
+cucitura	it27
+cuciu	ast4
+cucje	fur3
+cuckold	de29 en28 pl26
+cuckoo	en31 ms24
+cucla	sr12 hr12 bs12
+cuclilla	es12
+cuclillas	es28
+cuclillo	es26
+cucnuti	sr3 hr3 bs3
+cuco	gl35 es32 pt31 an4 vec4 rmc3
+cuco comun	es3
+cuconietl	nhg4
+cucoriedka	sk3
+cucos	es26
+cucosel	ro3
+cucova	ro3
+cucowr	gv4
+cucqa	tt3
+cucre	fro3
+cucs	ca26
+cucu	ms46 id43 ro24 az22 it13 es13 ast4 kxd4 ia4 arn4 rm4 szy4 sc4 fur3
+cucu anak	ms12
+cucu lelaki	ms12
+cucu lelaki cucu	ms12
+cucu perempuan	ms12
+cucu perempuan anak	ms12
+cucu saudara	ms12
+cucu saudari	ms12
+cucua	ppl3
+cucuault	fro4
+cucuc	fur4
+cucucia	vec3
+cucudrell	egl3
+cucuevvai	sc4
+cucugu	dru4
+cucui	ro12 sc4
+cucuj	too4
+cucuk	ms40 id12 su4 slr3
+cucul	fr26 rup4
+cucula	es3
+cuculi	it26 es3
+cuculiformes	th35 es12 fr12 pt12 de12 it12 pl12 hu12 sk12
+cuculla	la35 ca26
+cucullele	sq22
+cucullus	la35
+cucullus non facit monachum	la35
+cuculo	it29
+cuculus	la35
+cucum	sq22 lmw3
+cucuma	la35 it12
+cucumarei	sc4
+cucumaru	co4
+cucumbre	ia4 ie4
+cucumea	sc4
+cucumega	ro3
+cucumeica	ro3
+cucumer	cy35 la35 enm4 rm4
+cucumera	rm4
+cucumere	ia4
+cucumero	vec3
+cucumis	la35
+cucumis melo	th35 es12 fr12 pt12 de12 it12 pl12 hu12 sk12
+cucumis sativus	th35 es12 fr12 pt12 de12 it12 pl12 hu12 sk12
+cucung	id12
+cucunguk	su4
+cucunya	id28 ms26
+cucunʉ	cub4
+cucuperra	sc4
+cucuperrai	sc4
+cucur	ms24
+cucurbita	sq35 la35 fr26 it26
+cucurbita moschata	th35 es12 fr12 pt12 de12 it12 pl12 hu12 sk12
+cucurbita pepo	th35 es12 fr12 pt12 de12 it12 pl12 hu12 sk12
+cucurbitacee	fr13
+cucurbitacina	es12
+cucurig	ro12
+cucurime	sq22
+cucurra	sc4
+cucurucho	es26
+cucurucu	pt12
+cucurull	ca26
+cucurutxo	ca26
+cucuruz	ro12
+cucurʉ	cub4
+cucut	ca28 su4
+cucut esparverenc gros	ca12
+cucut koel	ca12
+cucuta	es11 ro3 rup3
+cucuteno	es13
+cucuvaica	ro3
+cucuvea	ro12
+cucuwa	bot4
+cucuwe	gwd4
+cucuy	es26
+cucuzza	scn4
+cucuzzedda	scn4
+cucuzzedda 'i sonnu	scn3
+cucuzziello	nap4
+cucuzzuni	scn4
+cucyacva	zos4
+cucə	az35
+cucəbos	aqc4
+cucən	clm4
+cucəni payizda sayarlar	az35
+cucərmək	az35
+cucərti	az35
+duħħan	mt35
+elʉi	tsu4
+hep	tr57 tk35 vi34 en29 da22 br4 mzh4 tao4
+hep lhetekch'u	mzh3
+hep sijlhiley	mzh4
+hepa	haw4 hz4
+hepaattinen	fi26
+hepar	la35 id12 ms12
+hepara	mi4
+hepariini	fi26
+heparin	de26 en26 tr12 hu12 hr12 sk3
+heparina	es26 pt26 ca26 ro3
+heparine	fr13
+heparinico	es3
+heparyna	pl26
+hepata	eo35
+hepatajo	eo22
+hepate	ia4
+hepatic	ro33 en31 ca13
+hepatica	pt19 ca14 ro11
+hepatice	ro24
+hepatico	es16 pt13
+hepatiit	et35
+hepatiitin s vasta aine	fi3
+hepatiitti	fi33
+hepatiitti a	fi12
+hepatiitti b	fi12
+hepatiitti c	fi12
+hepatiitti d	fi12
+hepatiitti e	fi12
+hepatiko	eo35
+hepatique	fr19
+hepatisch	de12
+hepatisk	sv26
+hepatisme	fr3
+hepatit	tr36 sv33
+hepatit a	az35 sv12
+hepatit b	az35 sv12
+hepatit c	az35 sv12
+hepatit d	az35 sv12
+hepatit e	az35 sv12
+hepatita	ro18
+hepatita a	ro3
+hepatita b	ro3
+hepatita c	ro3
+hepatita d	ro3
+hepatita e	ro3
+hepatite	pt36 gl35 fr20
+hepatite a	pt12 fr3
+hepatite b	pt12 fr3
+hepatite c	pt12 fr3
+hepatite d	pt12 fr3
+hepatite e	pt12 fr3
+hepatitida	cs28 sk19
+hepatitis	ca35 en35 es34 hu34 nl34 de34 da33 sl33 tl31 id28 ms22
+hepatitis a	es12 de12 nl12 ca12
+hepatitis b	es12 de12 nl12
+hepatitis c	es12 de12 nl12
+hepatitis d	es12 de12 nl12
+hepatitis e	es12 de12 nl12
+hepatitisz	hu12
+hepatito	lt26
+hepatitt	no31 nn4
+hepato	eo35 io4
+hepatoblastom	cs12
+hepatocarcinoma	es26
+hepatoma	pt12
+hepatopatia	es13
+hepburn	en32 se4
+hepburn romanisering	fy3
+hepburn system	de3
+hepchush	ug22
+hepci	cs13
+hepcidina	es12
+hepcidine	fr12
+hepcik	cs13
+hepcil	tr3
+hepde	tk35
+hepe	tl32 ceb4 enm4 stq4 wa4
+hepehepe	alu4
+hepehupas	hu3
+hepela	haw4
+heperona	mi4
+hepesuuy	dih4
+hepeta	mi4
+hepetal	frp3
+hepetema	mi4
+hepetemamahuru	mi4
+hepetoma	ty4
+hepey	mzh4
+hepfa	bar4
+hepfn	bar4
+hepgor	cy35
+hephaistos	de26 fr13
+hephaisztosz	hu3
+hephq'ay	qu4
+hepi nuyia	tpi4
+hepia	mi3
+hepiend	hu12
+hepimiz	tr40
+hepimize	tr31
+hepimizi	tr31
+hepimizin	tr37
+hepiniz	tr37
+hepinizden	tr26
+hepinize	tr34
+hepinizi	tr33
+hepinizin	tr32
+hepjelske	hsb4
+hepkor	kw4
+heplhip lheley	mzh4
+hepo	fi26
+hepoisen rauta	izh4
+hepoisenriissat	izh4
+hepokala	izh4
+hepokatit	fi26
+hepokatti	fi26
+heponi	krl4
+heppa	fi31
+heppe	da33
+hepper	da24
+heppilegt	is26
+heppilegur	is30
+heppin	is33 fo4
+heppinn	is40
+heppnada	is11
+heppnadist	is12
+heppnast	is28
+heppni	is38
+heppnir	is27
+heppnud	is10
+heppoinen	fi27
+heppu	fi38
+heprea	fi26
+hepreakiela	smn3
+heprealainen	fi26
+heprean kieli	fi12
+hepreankielinen	fi26
+hepsi	tr44
+hepsinde	tr29
+hepsinden	tr31
+hepsine	tr33
+hepsini	tr39
+hepsinin	tr35
+hepta	ca3
+heptaan	nl12
+heptaani	fi26
+heptaanihappo	fi12
+heptacosan	de12
+heptacosane	fr12
+heptadecan	de12
+heptadecane	fr3
+heptadekan	pl12
+heptaeyres	uli4
+heptagon	ca13 de12 ms12 tl12 ro12
+heptagone	fr26
+heptagono	eo35 gl22 es13 io4 pt3
+heptagonu	ast3
+heptagoon	af35 nl12
+heptahydrat	de12
+heptakozan	pl12
+heptan	de26 pl26 cs26 no26 ro12 sv12
+heptana	id12 se3
+heptane	fr26
+heptano	eo35 es26 pt26
+heptanol	de12
+heptanoli	fi12
+heptathlon	fr26 it12
+heptatlo	pt26 ca13
+heptatlon	gl22 es13 tr12 ro12
+hepte	ug35 ca3
+hepteen	nl12
+hepteno	es12
+heptil	pt12
+heptile	ca3
+heptu	kw4
+heptyl	nl12
+heptyn	nl12
+heptyyni	fi12
+hepuokrats	sgs3
+hepux	tay4
+hepxkon	unm3
+hepy	gn4
+j	fr66 pl51 en50 fi50 ms49 es49 de49 id49 ro45 uz35 ha35 af35 so35 eu35
+ja꞉dahk	cay4
+ja꞉i⁶	byk4
+jho	cs26
+jho'jo	mch4
+jhon	id24
+jhona	kls3
+jhong	tl24
+jhoona	phl3
+jhoonaw	hop4
+koƛƛo	kap4
+koƛƛoɬi	kap4
+kyz	kdr4 wym3
+kyzyl	es26 fr26 nl26 cs26 it12 sv12 da12 fi12 sk12 kaa4 war4 pl3
+kyzylas	lt12
+kyzymys	krl4
+kyzyo	olo3
+kɬan	aqc4
+maɓallii	ha35
+maɓugol	ff4
+maɓɓe	ff4
+maɓɔkɔ	bxg4
+my	en66 cs57 pl56 sk56 da48 sv47 vi47 de46 af35 egy4 kw4 fo4 kgp4 dsb4
+n uplet	fr3
+nnmra	shi4
+nnmsa	shi4
+nnmər	rif4
+sꜥsꜣ	egy4
+sꜥsꜥ	egy4
+taβa	awg4
+taβayama	awg4
+twj kun	mww4
+twj ywm	mww4
+twji	vls4
+uay	tsg4 vi3
+uay khyem me	vi3
+uayalandi	mgh4
+uŋallaq	ik4
+uŋaria	gur4
+vziat	sk33
+vzig	sl12
+vzigalica	sl3
+vzigalna svecka	sl3
+vzigalnik	sl17
+vzin	pms4
+vzist	sk3
+vzit	cs36
+vzit do soudni uschovy	cs3
+vzit se	cs3
+vzit si	cs3
+vzit si na sebe	cs3
+vzit zpet	cs3
+vziw	nl12
+vziːŋ	pms4
+zi5	yue35 hak35
+ǀ'hoo	ngh4
+ȵoŋ³¹	zyg4
+ɬush	chn4
+βετελγοζης	el12
+βετερανος	el12
+βετερανοσ	el25
+βετο	el37
+акт	bg47 uk45 ru44 be35 mk34 rsk4
+акт за раждане	bg12
+акта	ru31 bg27 uk26
+акте	ru26
+актер	mk43 ru38 kk35 ky35 tg35 ba4
+актер озвучивания	ru12
+актера	ru30
+актери	mk32
+актерите	mk24
+актерка	mk43
+актерката	mk28
+актеров	ru30
+актером	ru25
+актерот	mk30
+актерска	mk23
+актерское искусство	ru12
+актерство	ru26
+актеры	ru30
+акти	uk32 mk29
+актив	ru38 bg35 uk34 mk26 sr12
+актив m or активы	ru12
+актива	ru26 bg23
+активами	uk26
+активан	sr12
+активатор	ru26
+активации	ru29
+активация	ru33
+активација	sr12
+активація	uk30
+активаціі	uk25
+активдештирүү	ky35
+активдүүлүк	ky35
+активен	bg45 mk45
+активен въглен	bg12
+активен залог	bg12
+активи	uk44 bg38
+активизам	mk37 sr12
+активизации	ru25
+активизация	ru31
+активизирам	bg12
+активизиране	bg12
+активизирати	sr12
+активизировать	ru32
+активизм	ru26
+активира	mk40 bg27
+активираат	mk26
+активирам	bg12
+активирана	mk23
+активиране	bg34
+активират	bg23
+активирати	sr12
+активирање	mk24
+активированныи уголь	ru12
+активировать	ru34
+активист	mk39 ru36 bg33 sr12
+активиста	sr12
+активисти	mk32 bg26
+активистите	mk29
+активистица	sr12
+активистка	mk33 ru31 bg12
+активисткиња	sr12
+активистов	ru29
+активисты	ru31
+активите	bg25
+активлар	tt4
+активлатырга	tt4
+активна	mk33 bg32 uk30
+активната	bg28 mk24
+активная	ru29
+активная зона	ru12
+активне	uk27
+активнее	ru27
+активни	mk35 bg34 rsk4
+активнии	uk41
+активнии стан	uk12
+активним	uk30
+активними	uk26
+активните	bg27 mk27
+активних	uk32
+активния	bg23
+активно	uk50 ru38 bg36 mk36
+активного	ru30 uk29
+активное	ru32
+активнои	ru31
+активном	ru26
+активност	mk48 bg44 sr12
+активноста	mk31
+активности	mk41 ru35
+активностите	mk35
+активността	bg26
+активность	ru44
+активностью	ru26
+активності	uk33
+активносц	rsk4
+активното	bg25 mk25
+активноі	uk29
+активну	uk34
+активную	ru30
+активные	ru30
+активныи	ru41
+активныи залог	ru12
+активным	ru30
+активными	ru27
+активных	ru33
+активні	uk33
+активність	uk43
+активов	ru29
+активоване вугілля	uk12
+активтендіру	kk35
+активувати	uk32
+активы	ru38
+активі	uk24
+активів	uk34
+активізм	uk27
+активізувати	uk32
+активіст	uk40
+активіста	uk28
+активістами	uk26
+активісти	uk36
+активістка	uk33
+активістів	uk36
+актин	kk35 ru26
+актинiи	uk12
+актини	mn35 cv4 mok4
+актинид	sr12
+актинидија	mk12
+актиниевыи	ru12
+актинии	kk35 uz35 ky35 tg35 ru26 bg12 kpv4 os4
+актиниум	mk26
+актиния	ru26 bg12
+актиниј	sr12
+актинијум	sr12
+актиноид	kk35
+актинолит	ru26
+актиніи	uk26
+актобе	ce4
+актов	ru32
+актове	bg33
+актовка	mk26 sr12
+актом	uk27 ru27
+актор	uk45
+актор озвучування	uk12
+актора	uk30
+актори	uk33
+акторка	uk36
+акторка озвучування	uk12
+актором	uk26
+акторів	uk31
+актот	mk28
+актриса	ru44 bg42 uk42 kk35 ky35 tg35 ba4
+актриса озвучивания	ru12
+актрисата	bg32
+актриси	uk25 bg24
+актрисои	ru28
+актрисы	ru29
+актрыса	be35
+акту	uk30
+актуалдуу	ky35
+актуален	bg28
+актуализация	bg35 ru27
+актуализирам	bg12
+актуализировать	ru26
+актуална	bg31
+актуални	bg33
+актуалните	bg29
+актуално	bg28
+актуальна	uk27
+актуальних	uk25
+актуально	uk28 ru26
+актуальнои	ru25
+актуальность	ru36
+актуальные	ru30
+актуальныи	ru31
+актуальным	ru26
+актуальных	ru27
+актуальні	uk32
+актуальність	uk25
+актуалізація	uk26
+актуалізувати	uk26
+актуар	mk26
+актуарии	ru26
+актуарная наука	ru12
+актуаріи	uk26
+актуелен	mk25
+актуелна	mk27
+актуелната	mk28
+актуелни	mk27
+актуелниот	mk28
+актуелните	mk29
+актуелно	mk27
+акты	ru31
+актываваць	be35
+актывіст	be35
+актывістка	be35
+актыніи	be35
+актыунасць	be35
+актыунасьць	be35
+актыуны	be35
+актыуны стан	be35
+актьор	bg43
+актьора	bg26
+актьори	bg32
+актьорите	bg32
+актьорско	bg24
+актьорът	bg27
+актябьр	sjd4
+актів	uk32
+актүбә	tt4
+актәи	ab4
+актәи адунеитә еибашьра	ab4
+внс	bg24
+гібель	be35
+гібернація	uk26
+гібкі	be35
+гібралтар	be35 uk26
+гібралтарскі праліу	be35
+гібралтарська протока	uk12
+гібральтарскі праліу	be35
+гібрид	uk32
+гібридна	uk27
+гібридна віина	uk12
+гібриднии	uk31
+гібридноі	uk25
+гібрис	uk12
+гібрыд	be35
+гібрыдная ваина	be35
+гібрыдны	be35
+жуп	ky35
+жупа	mk30 sr12
+жупел	ru26
+жупник	mk12
+зег	udm4
+зеганаи	udm4
+зегсн	xal4
+зегъэхьын	ady4
+зегьер	tab4
+зегьы	ab4
+ицо	bg24
+ноа	ru32 bg23 mk23
+ноаен	tg35
+ноалльтэ	sjd4
+ноаҏтэль	sjd4
+ноаҏҏт	sjd4
+ноаӈӈк	sjd4
+нәң	kca4
+очі	uk42
+очікував	uk31
+очікували	uk28
+очікувании	uk28
+очікування	uk42
+очікуванні	uk27
+очікувати	uk42
+очікую	uk26
+очікують	uk29
+очікує	uk30
+очікуємо	uk26
+очікується	uk32
+очільник	uk40
+очільника	uk27
+очільниця	uk31
+с висока талия	bg12
+с возникновения	ru12
+с воля всичко се постига	bg12
+с времена на време	sr12
+теҥ	alt4
+теҥге	mhr4
+теҥгече	mhr4
+теҥдеш	alt4
+теҥери	alt4
+теҥештирер	alt4
+теҥис	alt4
+теҥис суу	alt4
+теҥис јол	alt4
+теҥыз	mhr4 chm4
+упшуӽтыӄыӽтыӷа	ysr4
+упшыграӄиглыӷыӽ	ysr4
+ьникъ	cu4
+үнн	xal4
+ӈи	eve4 evn4
+ӈыраӄ	ckt4
+ӈыроӄ	ckt4
+ալթայ	hy35
+եղէգն	xcl4
+הבסיס	he36
+הבסיסי	he30
+הבסיסיות	he26
+הבסיסיים	he28
+הבסיסית	he30
+טחן	he27
+ירתא	arc4
+ירתותא	arc4
+ירתתא	arc4
+פשיזם	he30
+פשיטא	arc4
+פשיטה	he34
+פשיטת	he28
+פשיטת פה פרוידיאנית	he12
+פשיטת רגל	he12
+פשיטתא	arc4
+פשיטתרגל	he12
+פשיסט	he28
+פשיעה	he37
+פשירא	arc4
+פשירתא	arc4
+שיצא	he38
+שיצאה	he32
+שיצאו	he34
+שיצאתי	he27
+שיצן	yi4
+שיצר	he30
+שיצרה	he27
+שיצרו	he28
+اصي	ota4
+اصيب	ar36
+اصيب بالمرض	ar12
+اصيب ببرد	ar12
+اصيب بماس كهربايي	ar12
+اصيبت	ar30
+اصيبوا	ar27
+اصيص	ar26
+اصيص الزهور	ar12
+اصيل	ar36 fa33 gwt4
+اصيلانمق	ota4
+اصينمق	ota4
+تھو	ur24
+تھواٹي	plk4
+تھور	ur22 pnb4
+تھوسي ڈايڈز	ur12
+تھوك	ur43 ush4
+تھوك دان	ur12
+تھوكدان	ush4
+تھوكنا	ur12
+تھوم	pa35 phr4
+تھومي	ush4
+تھوييك	khw4 ush4
+تھوپ	ur21
+تھوڑا	ur48 pa35
+تھوڑا سا	ur12
+تھوڑي	ur39
+تھوڑے	ur33
+تھوݨ	plk4
+حنجره	fa36 ar29 arz4 acw4 ary4 apc4
+خپسه	ps35
+دفن	fa46 ur46 ar42 arz4 afb4 fa-AF4
+دفن الاحقاد	ar12
+دفن كردن	fa12
+دفن كرنا	ur12
+دفنا	ur23
+دفنانا	ur12
+دفنانے	ur22
+دفنايا	ur23
+دفنت	ar26
+دفنه	ar26 fa22
+سبح	ar31 acw4 ajp4
+سبحان	ur32 ar31 fa27
+سبحان الله	ar12
+سبحانه	ar35
+سبحاني	fa25 ur23
+سبحانہ	ur25
+سبحه	ar27 arz4
+سهل	ar48 fa39 arz4 afb4 ary4 ajp4
+سهل عشبي	ar12
+سهلا	ar36
+سهله	ar35
+شەبنەم	ug35
+شەبنەم تامچيسي	ug35
+شەبنەم قاپليغان	ug35
+شەبنەم نۇقتيسي	ug35
+شەبنەمليك	ug35
+شەبەق	ckb4
+شەبەقدان	ckb4
+غڈو	brh4
+فصفص	ar26
+فصفصه	ota4
+قاصح	ary4
+قاصد	ur36 ar29 fa22
+قاصدك	fa33
+قاصر	ar36 ur32
+قاصرغه	ota4
+قاصص	ar12
+قاصق	ota4
+قاصق اوتي	ota4
+قاصق بتي	ota4
+قاصمق	ota4
+قاصناق	ota4
+قاصني	ota4
+قط	ar44 arq4 egy4 arz4 afb4 aeb4
+لتشجيع	ar28
+لتشغيل	ar29
+لتشكيل	ar30
+لتشمل	ar30
+لتشويه	ar26
+لتشين	ar26
+لتشيه صينيه	ar12
+نحس	ar35 fa22
+يسر	ar40
+يسرح الشعر\الحشايش	ar12
+يسرق	ar31
+يسرنا	ar27
+يسرني	ar28
+يسروع	ar26
+يسري	ar34
+پۇت	ug35
+پۇت بارماقليري	ug35
+پۇت بارميقي	ug35
+پۇت بيلەن يەزمەك	ug35
+پۇت بيلەيزۈكي	ug35
+پۇت تاختيسي	ug35
+پۇت تاقيقي	ug35
+پۇت تورمۇزي	ug35
+پۇت تيرنيقي	ug35
+پۇت تيرەپ تۇرماق	ug35
+پۇت تيقماق	ug35
+پۇت تۈكي	ug35
+پۇت تېپيشمەك	ug35
+پۇت تەمرەتكيسي	ug35
+پۇت تەپمەك	ug35
+پۇت داۋالاش	ug35
+پۇت دۈمبيسي	ug35
+پۇت دەرمانسيزلانماق	ug35
+پۇت رېماتيزمي	ug35
+پۇت ساپقۇدەك يەر	ug35
+پۇت سيڭيري	ug35
+پۇت قايريليپ كەتمەك	ug35
+پۇت قول	ug35
+پۇت قوللار	ug35
+پۇت قولليريني يويناتماق	ug35
+پۇت قويغۇچ	ug35
+پۇت قويماق	ug35
+پۇت كېريش	ug35
+پۇت ميتكوي كەتمەك	ug35
+پۇت يورني	ug35
+پۇت ييزي	ug35
+پۇت يۇماق	ug35
+پۇت يۇچي	ug35
+پۇت يۈس	ug35
+پۇت پاليقي	ug35
+پۇت ۋە قول	ug35
+پۇتاق	ug35
+پۇتاق چيقارماق	ug35
+پۇتاپ تاشليماق	ug35
+پۇتاپ شالاڭلاتماق	ug35
+پۇتاپ شالاڭليتيش	ug35
+پۇتبول	ug35
+پۇتبول كومانديسي	ug35
+پۇتبول يوينيماق	ug35
+پۇتبولچيلار كومانديدين چېكينمەك	ug35
+پۇتسيز رۇمكا	ug35
+پۇتسيمان يەزا	ug35
+پۇتلاشماق	ug35
+پۇتليشيپ ييقيلماق	ug35
+پۇتليكاشاڭ	ug35
+پۇتليكاشاڭ بولماق	ug35
+پۇتليكاشاڭ قيلماق	ug35
+پۇتليكاشاڭ پەيدا قيلماق	ug35
+پۇتليماق	ug35
+پۇتني تاڭماق	ug35
+پۇتني سوزۇپ يولتۇرماق	ug35
+پۇتني سييريپ يۆتكيمەك	ug35
+پۇتني كۆتۈرمەك	ug35
+پۇتني كېسيۋېتيش جازاسي	ug35
+پۇتني يارتماق	ug35
+پۇتني يالماق	ug35
+پۇتني چېپيۋېتيش جازاسي	ug35
+پۇتنيڭ بارماقليري	ug35
+پۇتنيڭ باش بارميقي	ug35
+پۇتنيڭ كۈچي	ug35
+پۇتنيڭ ماغدۇري	ug35
+پۇتنيڭ يۇچي بيلەن	ug35
+پۇتنيڭ يۇچيدا دەسسيمەك	ug35
+پۇتنيڭ يۈزي	ug35
+پۇتو	ug35
+پۇتي كۆيگەن توخۇدەك	ug35
+پۇتي يوق قۇرت	ug35
+پۇتي يەرگە تەگمەسليك	ug35
+پۇتيماق	ug35
+پۇتين	ug35
+پۇتيني يالماپ يولتۇرماق	ug35
+پۇتيني چېپيۋېتيش جازاسي	ug35
+پۇتينيڭ يۇچيدا	ug35
+پۇتينيڭ يۇچيدا دەسسيمەك	ug35
+پۇتينيڭ يۇچيدا دەسيمەك	ug35
+پۇتيۋېتيلگەن بامبۇك	ug35
+پۇتيەن	ug35
+پۇتيەن شەھيري	ug35
+پۇتۇڭخۇا	ug35
+ژيودزي	fa12
+ژيوفيزيك	fa31
+ژيولوژي	fa12
+ژيومورفولوژي	fa12
+ژيوه	fa12
+ژيوپليتيك	fa12
+ژيوپليتيكي	fa12
+گن	ur47 pa35 bsk4
+ܡܥܕܢ	aii4
+ܡܥܕܪܢܐ	syc4
+ܡܥܕܪܢܝܬܐ	syc4
+ܦܕܢܐ	aii4 syc4
+ܨܘܡܐ ܕܐܪܒܥܝܢ	aii4
+ܨܘܡܐ ܪܒܐ	aii4
+ܨܘܡܐܠܝܠܢܕ	syc4
+ܨܘܡܟܐ	aii4
+ܨܘܡܠ	aii4
+ܪܛܠܐ	aii4
+ސޫދާން	dv4
+ࡊࡋࡀࡕࡀ	mid4
+उसे	hi50
+ठोर	hi12
+निॽचि	lrr4
+लिफ़ाफ़ा	hi12
+लिफ़्ट	hi12
+लिफाफा	mr35 hi33
+लिफाफे	hi22
+लिफ्ट	hi37 mr35 ne35
+संकट	hi49 mr35 bho4 sa4
+संकट में युवती	hi12
+संकटग्रस्त	hi20
+संकटमय	hi12
+संकटमोचन	hi22
+संकटों	hi24
+संकर	hi32
+संकरी	hi22
+संकर्षण	hi12
+संकलन	hi30
+संकलित	hi26
+संकल्प	hi47 sa4
+संकल्प करना	hi12
+संकल्पना	mr35 hi34
+संकल्पित	hi33
+संकाय	hi43
+संकायाध्यक्ष	hi12
+संकिपा	new4
+संकीर्ण	hi37
+संकीर्णता	hi20
+संकीर्तन	hi22
+संकुचन	ne35
+संकुचित	hi35
+संकुल	hi22
+संकेत	hi48 bho4 sa4
+संकेत करना	hi12
+संकेत प्रसंस्करण	hi12
+संकेतक	hi27
+संकेतप्रयोगविज्ञान	hi12
+संकेतविज्ञान	hi12
+संकेतस्थळ	mr35
+संकेतों	hi28
+संकोच	hi38
+संकोची	hi12
+संक्रमक ल्वे	new4
+संक्रमण	hi45 bho4
+संक्रमित	hi42 sa4
+संक्रांति	hi28
+संक्रामक	hi35
+संक्रामक रोग	hi12
+संक्रामक ल्वय्	new4
+संक्षय	hi12
+संक्षारण	hi12
+संक्षिप्त	hi40
+संक्षिप्तीकरण	hi12
+संक्षेप	hi27
+संक्षेप में	hi12
+संक्षेपतः	hi12
+सय	ne35 kru4
+सैन	hi26
+सैन फ़्रांसिस्को	hi12
+सैन मरीनो	brx4
+सैन मैरिनो	hi12
+सैन होज़े	hi12
+सैनशंद	hi12
+सैनिक	hi49 mr35 ne35 sa4
+सैनिक क़ानून	hi12
+सैनिको	hi25
+सैनिकों	hi37
+सैनी	hi29
+सैन्य	hi45 mr35
+सैन्य अकादमी	hi12
+सैन्य अभ्यास	hi12
+सैन्य द्धीप	hi12
+सैन्यवाद	hi12
+सैन्यीकरण	hi12
+हूँ	hi50
+এলএনজি	bn23
+ঘনচিৰিকা	as4
+ছোৱা	as4
+ছোৱালী	as4
+জ্যা	bn29
+জ্যাইন	bn12
+জ্যাক	bn46
+জ্যাক দা রিপার	bn12
+জ্যাকব	bn30
+জ্যাকসন	bn41
+জ্যাকসনের	bn24
+জ্যাকি	bn29
+জ্যাকুলিন	bn24
+জ্যাকেট	bn38
+জ্যাজ	bn27
+জ্যান	bn25
+জ্যানেট	bn24
+জ্যান্ত	bn24
+জ্যাম	bn42
+জ্যামাইকা	bn36
+জ্যামাইকান	bn23
+জ্যামাইকার	bn27
+জ্যামিতি	bn30 as4
+জ্যামিতিক	bn23
+জ্যামেকা	bn12
+জ্যামের	bn25
+জ্যেষ্ঠ	bn32
+জ্যেষ্ঠা	bn26
+জ্যৈষ্ঠ	bn23
+জ্যোতি	bn39
+জ্যোতিরিঙ্গ	bn12
+জ্যোতিরিঙ্গণ	bn12
+জ্যোতির্বিজ্ঞান	bn30
+জ্যোতির্বিদ্যা	bn30
+জ্যোতির্ময়	bn24
+জ্যোতিষী	bn32
+বাফুফে	bn24
+মচমচে	bn28
+লেন	bn33
+লেনদেন	bn36
+লেনদেনে	bn28
+লেনদেনের	bn28
+লেনা	bn28
+লেনা নদী	bn12
+লেনিন	bn39
+লেনিনগ্রাদ	bn27
+লেনিনবাদ	bn30
+লেনিনের	bn24
+লেনে	bn24
+লেনের	bn25
+লেন্স	bn39
+লেন্সের	bn24
+ਅੱਤਵਾਦ	pa35
+ਅੱਤਵਾਦੀ	pa35
+ਅੱਤਿਆਚਾਰ	pa35
+ਗਾਣਾ	pa35
+એલિશા	gu35
+એલિસબ્રિજ	gu35
+જમૈકા	gu35
+પોદળો	gu35
+ଜାପାନ	or4
+ଜାପାନୀଜ୍	or4
+ଜାପାନ୍	or4
+பழத்தின்	ta27
+பழத்தை	ta30
+ఐకమత్యం	te35
+మూటి	kfb4
+ಚತುರ್ಥ	kn35
+ಚಹ	kn35
+ಬಿಸಿ ಪಾನೀಯ	kn35
+ಬಿಸಿನೀರಿನ ಚಿಲುಮೆ	kn35
+ಬಿಸಿಲು	kn35
+ಬಿಸ್ಕೇಕೊಲ್ಲಿ	kn35
+ಬಿಸ್ಸಾವ್	kn35
+ಮೊಜಾಂಬಿಕ್	kn35
+ಹೃದಯ	kn35
+ಹೃದಯದ ಕಣ್ಣುಗಳಿಂದ ನಗುವಿನ ಮುಖ	kn35
+ಹೃದಯದೊಂದಿಗೆ ಜೋಡಿ	kn35
+ಹೃದಯಶಾಸ್ತ್ರ	kn35
+ಹೃದ್ರೋಗ	kn35
+ഗിരി	ml35
+മൊഴിമാറ്റം	ml35
+ഹോണോലുലു	ml35
+ഹോണ്ടുറാസ്	ml35
+จัซ	cbn4
+ญุ๊ง	skb4
+ตี	th35
+ฟิสิกส์	th35
+ฟิสิกส์ของอนุภาค	th35
+ฟิสิกส์ดาราศาสตร์	th35
+ลีโม	th35
+ลีโอนาร์โด	th35
+สีน้ำ	th35
+สีน้ำตาล	th35
+สีน้ำตาลอ่อน	th35
+สีน้ำเงิน	th35
+เวอร์จิเนีย	th35
+เวอร์ชัน	th35
+เวอร์มอนต์	th35
+เวอร์มิคูไลต์	th35
+เวอร์มุธ	th35
+แนม	lwl4 tts4
+แนมเบระ	lwl4
+แนมเบละ	lwl4
+ไถ	th35
+ທະຫານ	lo35
+ທະຫານຮັບຈ້າງ	lo35
+ແຂງ	lo35
+ແຂງແຮງ	lo35
+གག་དྲགས	sip4
+ཏོག་གི	sip4
+ཏོག་དབྱིབས་གཉན་རིམས་ ༡༩	bo35
+ཏོག་དབྱིབས་ན་ཚ	bo35
+ཏོག་དབྱིབས་ནད་དུག	bo35
+ཏོག་དབྱིབས་ནད་དུག་	bo35
+ཏོག་དབྱིབས་རིམས་ནད	bo35
+ཏོག་ཙམ	bo35
+ཏོག་ཙེ	bo35
+ཏོག་རྩེ	sip4
+རྨང	bo35
+རྨང་གཞི	bo35
+ཤོར	bo35
+ཤོར།	bo35
+ယွပ်း	shn4
+ဢယူႇ	shn4
+ေမးတဟ္	my35
+ၶရိတ်ႉ	shn4
+ၶရိတ်ႉယၢၼ်ႇ	shn4
+ევქარისტია	ka35
+იმუნიტეტი	ka35
+იმუნოგლობულინი	ka35
+იმუნოლოგია	ka35
+იმუნური სისტემა	ka35
+იმუხტება	ka35
+მაზაპუ	lzz4
+მაზეგ	ka35
+მაზერი	ka35
+მაზვა	xmf4
+მაზლი	ka35
+მაზოხიზმი	ka35
+მაზოხისტი	ka35
+მაზურია	ka35
+მაზურკა	ka35
+უეჭველად	ka35
+უეჭველი	ka35
+უეჭველობა	ka35
+უნგრეთი	ka35
+უნგრელი	ka35
+უნგრული	ka35
+უნგრული ენა	ka35
+ჰიმალაი	ka35
+ჰიმალაის მთები	ka35
+ჰიმნი	ka35
+ჰიმო	bbl4
+በንጋሊኛ	am35 ti4
+በንጋልኛ	am35
+አህመድ	am35
+ክረምቲ	ti4
+ክረምት	am35
+ድርዕ	gez4
+ᐊᒋᒄ	nsk4
+ᐸᑲᒫᑲᓂᐢ	cr4
+កខ្វក់	km35
+គង៑	okz4
+យសស័ក្តិ	km35
+រីត	km35
+សម្ងាត់	km35
+សម្ងួត	km35
+សម្ដេចចៅពញា	km35
+សម្ដេចចៅពញាណាខេត្ត	km35
+សម្ដេចប៉ាប	km35
+សម្ដេចព្រះវរមាតា	km35
+សម្ទាយ	km35
+សម្បត្តិ	km35
+សម្បថ	km35
+សម្បុក	km35
+សម្បុរ	km35
+សម្បូរ	km35
+សម្បើម	km35
+សម្បោរ	km35
+សម្ប័ទ	km35
+សម្ផស្ស	km35
+សម្ពច្ឆរច្ឆិន្ន	km35
+សម្ពន្ធ	km35
+សម្ពាធ	km35
+សម្ពាធឈាម	km35
+សម្ពាហកម្ម	km35
+សម្ពុទ្ធ	km35
+សម្ពោធ	km35
+សម្ភព	km35
+សម្ភារ	km35
+សម្ភារៈ	km35
+សម្ភារៈមុខ	km35
+សម្ភាស	km35
+សម្ភាសន៍	km35
+សម្មតិកម្ម	km35
+សម្មតិនាម	km35
+សម្មានការ	km35
+សម្មាភាគ	km35
+សម្មាមតិ	km35
+សម្រក	km35
+សម្រកទម្ងន់	km35
+សម្រង់	km35
+សម្រាជ	km35
+សម្រាប់	km35
+សម្រាប់លក់	km35
+សម្រាល	km35
+សម្រួល	km35
+សម្រើប	km35
+សម្រើបខ្លួន	km35
+សម្រេក	km35
+សម្រេច	km35
+សម្រេចចិត្ត	km35
+សម្លាក	km35
+សម្លាញ់	km35
+សម្លាញ់និយម	km35
+សម្លាប់	km35
+សម្លាប់ខ្លួនឯង	km35
+សម្លឹង	km35
+សម្លៀក	km35
+សម្លៀកបំពាក់	km35
+សម្លៀកបំពាក់ក្នុង	km35
+សម្លេង	km35
+ᠠᡨᠠᡢᡤᡳ	mnc4
+ᠵᠢᠭ᠍ᠠᠰᠤ	cmg4
+ᠵᠢᠭ᠍ᠠᠰᠤᠨ	xng4
+ᠵᠢᠭᠠᠬᠤ	mn35
+ᠵᠢᠭᠠᠬᠤ ᠲᠡᠶᠢᠨ ᠢᠯᠭᠠᠯ	mn35
+ᠵᠢᠭᠠᠬᠤ ᠲᠥᠯᠦᠭᠡᠨ ᠦ ᠦᠭᠡ	mn35
+ᠵᠢᠭᠠᠬᠤ ᠲᠥᠯᠦᠭᠡᠨ ᠦ ᠨᠡᠷ᠎ᠡ	mn35
+ᠵᠢᠭᠠᠬᠤ ᠶᠢᠨ ᠲᠡᠶᠢᠨ ᠢᠯᠭᠠᠯ	mn35
+ᠵᠢᠭᠠᠯ	mn35
+ᠵᠢᠭᠠᠰᠤ	mn35 cmg4
+ᠵᠢᠭᠠᠰᠤᠨ ᠤ ᠤᠷᠭ᠎ᠠ	mn35
+ᠵᠢᠭᠠᠷᠲᠤ ᠬᠠᠯᠢᠮᠤ	mn35
+ᡴᡡᠸᠠᠴᠠᡵᠠᠮᠪᡳ	mnc4
+ᤏᤠᤶᤎᤡᤱᤃᤥ	lif4
+ᦛᦲᧈ	khb4
+ᨷᩤᨷᩥᩃᩰᩫ᩠ᨶ	nod4
+ᮜᮥᮙ᮪ᮘᮜᮥᮙ᮪ᮘ	su4
+ᰑᰅᰫ	lep4
+᱕	sat4
+ᱠᱳᱠᱟ ᱠᱳᱞᱟ	sat4
+ⵉⵏⵣⴰⵔ	shi4
+う	ryu4
+くすねる	ja26
+てんげ	ja12
+なかじたぼいん	ja12
+ばにょうさん	ja12
+ゆうどく	ja12
+アレシヤンコロ	ain4
+オオセグロカモメ	ja26
+ガンネル	ja12
+テルミット	ja26
+テルミドール	ja12
+テルミン	ja26
+プテリジン	ja12
+プテリン	ja12
+ユージン	ja27
+㑃	yue35
+一体化	ja34
+不敬	ja30
+事情	ja46
+仏様	ja12
+倮	yue35 hak35
+冷え込む	ja26
+前月	ja30
+古制	ja12
+含	yue35 wuu35 hak35 ja31 ko12 vi12
+堨	yue35 hak35
+変種	ja27
+学友	ja27
+寛容	ja36
+尥	yue35 hak35
+屋台店	ja12
+帆立	ja12
+復讐する	ja12
+快刀	ja26
+方面軍	ja12
+旅客機	ja32
+旅行記	ja12
+早生児	ja12
+更新世	ja12
+氙	yue35 ja12
+氯化鈉	yue35
+特性	ja42
+現象	ja45
+瑪多	yue35
+私宅	ja26
+竹筍	yue35
+第三者	ja40
+簍	yue35 hak35
+紙飛行機	ja12
+義和団	ja12
+羽田	ja38
+耊	yue35
+胆礬	ja12
+腓尼基	yue35
+自学	ja26
+艾伯尼港	yue35
+菜箸	ja26
+萇	yue35 hak35 ja12 ko12
+谁	yue35
+貧民窟	ja26
+遲鈍	wuu35
+銀河系	yue35 ja32
+錠前屋	ja12
+鏻	yue35
+雪屐	yue35
+ꏯ	ii4
+ꕷꕃꕯ ꕘꖇ	vai4
+ꜣsr	egy4
+ꜥhꜣ	egy4
+ꜥhꜣw	egy4
+ꜥhꜣwtj	egy4
+ꠛꠉꠟ	syl4
+ꪹꪀ꪿ꪱ	blt4
+ꭰꮷꮧ	chr4
+ꮎꮞꮅꮧ	chr4
+ꮎꮞꮅꮧ ꭱꭿ	chr4
+강단	ko32
+강시	ko12
+관람차	ko12
+괜찮다	ko12
+구원	ko44
+글을 모르다	ko12
+낙양	ko12
+노퍽 섬	ko12
+논하다	ko12
+대장내시경	ko12
+두 번째	ko12
+들소	ko12
+릴랙스	ko12
+마컴	ko12
+만관	ko12
+배다	ko12
+사무원	ko12
+생각하다	ko12
+세균	ko40
+스코어	ko42
+스코어보드	ko12
+스피릿	ko26
+승부차기	ko21
+양립할 수 없는	ko12
+엄지공주	ko12
+연분수	ko12
+위키피디아	ko12
+은하	ko43
+이어졌	ko31
+조미료	ko32
+처음	ko56
+치러야	ko23
+파이	ko44
+팔십칠	ko12
+해수욕	ko12
+해수욕장	ko39
+헤비 메탈	ko12
+후이족	ko12
+훼손하다	ko12
+𐍃𐌿𐌼𐌰𐌽	got4
+𐍃𐌿𐌼𐍃	got4
+𐎓𐎄	uga4
+𐎖𐎄𐎎	uga4
+𑀡𑀸𑀪𑀺	pra4
+𑂛𑂷𑂪	bh4
+𒄾𒈪𒉭	sux4
+𒎏	sux4
+𗍓	txg4
+𗝐	txg4
+𗭍	txg4
+𗽊	txg4
+𘍇	txg4
+𘝄	txg4

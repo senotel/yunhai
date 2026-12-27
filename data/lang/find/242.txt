@@ -1,0 +1,3398 @@
+asi	cs60 sk58 es48 lv42 tr41 id40 sw35 et35 az35 de31 en28 ms23 gl22 is18
+asi asi	es3
+asi atbildet	lv3
+asi bate joc de	ro3
+asi como	gl22 es3
+asi de	es3
+asi es que	es3
+asi gres	kw4
+asi iseeneses	et35
+asi que	es3
+asi que nada	es3
+asi sea	es3
+asi soth	kw4
+asi tezko	cs3
+asi yapmak	tr3
+asia	fi57 id51 ms47 en46 es45 ro45 no45 it44 tl36 sw35 ha35 ig35 cy35 eu35
+asia bagian barat	id12
+asia bagian selatan	id12
+asia bagian timur	id12
+asia barat	id12 ms12
+asia buulika	gur3
+asia central	gl35 es12 ast4 pt3 ca3
+asia centrala	rm4 ro3 frp3
+asia centrale	it12
+asia cintrali	scn4
+asia da l'ost	rm3
+asia dal sid	rm4
+asia dal sidost	rm4
+asia dal vest	rm4
+asia de est	ro12
+asia de rasarit	ro3
+asia de sud	ro12
+asia de sud est	ro3
+asia de vest	ro12
+asia del este	es12
+asia del oeste	es12
+asia del sud	it12
+asia del sur	es12 ast4
+asia do sudoeste	pt3
+asia do sul	pt3
+asia do sur	gl35
+asia du sud est	scn3
+asia du sud levant	frp3
+asia e pacifico	it12 pt3
+asia ekialdea	eu35
+asia erdialdea	eu35
+asia erikseen	fi12
+asia hego ekialdea	eu22
+asia hegoaldea	eu35
+asia kangilliit	kl4
+asia kecil	id12 ms12
+asia kidul	jv4 su4
+asia kidul wetan	jv3
+asia killiit	kl4
+asia kujalleq	kl4
+asia livanti	scn4
+asia mashariki	sw-CD4
+asia mendebaldea	eu35
+asia menor	gl35 es12 pt3 ca3
+asia meridional	gl35 es12 pt3 ca3
+asia meridionala	ro3
+asia meridionale	it12
+asia mica	ro3
+asia minor	la35
+asia minore	it12
+asia nutome	ee4
+asia occidental	gl35 es12 ast4 ca3
+asia occidentala	ro3
+asia occidentale	it12
+asia ocidental	pt3
+asia oriental	gl35 es12 ast4 pt3 ca3
+asia orientala	ro3
+asia orientale	it12 co4
+asia pacifico	es3
+asia pasifik	id12 ms12
+asia qitiusumik	kl4
+asia selatan	id12 ms12
+asia seulatan	ace4
+asia sud oriental	ca3
+asia sudoccidental	es12
+asia sudoccidentale	it12
+asia sudoriental	es12
+asia sudorientale	it12
+asia tengah	id12 ms12
+asia tenggara	id12 ms12 bug4 su4
+asia teunggara	ace4
+asia timu	ace4
+asia timur	id12 ms12 bjn4
+asia urientale	co4
+asia y el pacifico	es3
+asia ya kati	sw35
+asia ya kusini	sw35
+asia ya kusini mashariki	sw35
+asia ya magharibi	sw35
+asia ya mashariki	sw35
+asia zentral	an4
+asiaa	fi45
+asiaan	fi40
+asiaankuulumaton	fi26
+asiaankuuluva	fi26
+asiaankuuluvuus	fi26
+asiaat	af35
+asiad	cy35 vi21
+asiaflekk	no12
+asiainhoitaja	fi26
+asiaintila	fi26
+asiakas	fi49
+asiakaskunta	fi34
+asiakasohjelma	fi26
+asiakaspalvelu	fi40
+asiakaspalvelua	fi25
+asiakaspalvelun	fi26
+asiakaspiiri	fi26
+asiakasta	fi32
+asiakastuki	fi26
+asiakirja	fi37
+asiakirjakokoelma	fi12
+asiakirjasalkku	fi12
+asiakirjat	fi38
+asiakirjoja	fi28
+asiakirjojen	fi27
+asiakkaalle	fi32
+asiakkaamme	fi28
+asiakkaan	fi36
+asiakkaana	fi28
+asiakkaat	fi37
+asiakkaiden	fi35
+asiakkaille	fi33
+asiakkailleen	fi27
+asiakkailta	fi26
+asiakkaista	fi29
+asiakkaita	fi36
+asiakkaitaan	fi26
+asialista	fi26
+asialla	fi34
+asialle	fi34
+asiallinen	fi30
+asiallisesti	fi39
+asiallista	fi28
+asiam	tao4 kix3
+asiamies	fi34
+asiamthaisam	kix3
+asian	en47 fi43 ms36 id35 tl35 vi28 ta27 ro26 nl26 da26 de25 no24 hi24 sv23
+asian football confederation	de12
+asian vieresta	fi3
+asiana	fi30 ms22
+asiana airlines	de12
+asianajaja	fi42
+asianajajan	fi26
+asianajajan oikeus kieltaa valamies	fi3
+asianajajien poyta	fi3
+asianajotoimisto	fi33
+asiane	ak4
+asianhaara	fi26
+asianlaita	fi26
+asianmukainen	fi32
+asianmukainen huolellisuus	fi12
+asianmukaisesti	fi38
+asianmukaista	fi26
+asianmukaisuus	fi12
+asiano	es12
+asianomainen	fi29
+asianomistaja	fi31
+asianomistajarikos	fi26
+asianosainen	fi27
+asiansa	fi31
+asiant	cy35
+asiantaeth	cy35
+asiantila	fi26
+asiantuntemusta	fi26
+asiantunteva	fi33
+asiantuntija	fi47
+asiantuntijaa	fi27
+asiantuntijajarjestelma	fi3
+asiantuntijan	fi30
+asiantuntijana	fi28
+asiantuntijasairaanhoitaja	fi12
+asiantuntijat	fi34
+asiantuntijatodistaja	fi26
+asiantuntijoiden	fi32
+asiantuntijoita	fi31
+asiapitoinen	fi26
+asiaq	ik4
+asiar hartz beltz	eu35
+asias	lt16
+asiasanasto	fi26
+asiasi	tao4
+asiasi no kayo	tao4
+asiasiin	tao4
+asiasisalto	fi13
+asiasisi	tao4
+asiassa	fi42
+asiasta	fi44
+asiasta kukkaruukkuun	fi12
+asiasta toiseen	fi12
+asiat	fi44 sv29 de26 no26 da12 nn4
+asiat pitaa vieda loppuun asti	fi3
+asiate	de28
+asiaten	de26
+asiatenfleck	de12
+asiater	sv24 da22 no21
+asiatic	ro39 en31 ca27 fur4 oc4
+asiatica	it37 ro24 pt24 es23 gl22 ca22
+asiatica occidental	es3
+asiatica oriental	es3
+asiaticas	es9
+asiatice	ro30
+asiatiche	it25
+asiatici	it29 ro25
+asiatico	it40 pt27 es27 gl22
+asiatico occidental	es3
+asiatico oriental	es3
+asiaticos	es14 pt14
+asiatics	ca15
+asiatin	de28
+asiatique	fr41
+asiatiques	fr30 ca9
+asiatisch	de32
+asiatisch pazifische wirtschaftliche zusammenarbeit	de3
+asiatische	de28
+asiatische entwicklungsbank	de12
+asiatische goldkatze	de12
+asiatische pfauen	de12
+asiatische riesenhornisse	de12
+asiatischen	de29
+asiatischer elefant	de12
+asiatischer kapokbaum	de12
+asiatischer kegelhut	de12
+asiatischer schwarzbar	de3
+asiatisk	no37 sv35 da28 nn4
+asiatisk floddelfin	sv12
+asiatiska	sv29
+asiatiske	no31 da30
+asiatiskt	sv23
+asiaton	fi33
+asiav	rom4
+asiayhteys	fi26
+asibar	hil4
+asibi	gur4
+asibii	tft4
+asibit	ha35
+asibiti	ha35 dje4
+asibitin	gur4
+asibitɩ daat	kus4
+asibka	az22
+asibti	ses4 twq4 dje4
+asic	en29 szl3
+asic sie	szl3
+asicar	es12
+asichuudo	mch3
+asid	ms41 cy35 ku22 ht4 crs4 shi4
+asid absgisic	cy35
+asid absisik	ms12
+asid afalau	cy35
+asid amine	ht4
+asid amino	cy35 ms12
+asid asetig	cy35
+asid asetik	ms12
+asid askorbik	ms12
+asid brasterog	cy35
+asid carbocsylig	cy35
+asid carbonig	cy35
+asid clorig	cy35
+asid deoksiribonukleik	ms12
+asid dezoksiribo nikleyik	ht4
+asid ethanoig	cy22
+asid ffolig	cy35
+asid fformig	cy35
+asid fo	ht3
+asid fosforik	ms12
+asid gastrig	cy35
+asid glyserig	cy35
+asid hidoklorik	ms12
+asid karboksilik	ms12
+asid karbonik	ms12
+asid lactig	cy35
+asid laktik	ms12
+asid llaeth	cy35
+asid malig	cy35
+asid methanoig	cy22
+asid nitrig	cy35
+asid nitrik	ms12
+asid nitrus	cy35
+asid nukleik	ms12
+asid ocsalig	cy35
+asid oleig	cy22
+asid palmitig	cy35
+asid ribonukleik	ms12
+asid sitrik	ms12
+asid stearig	cy35
+asid tartarik	ms12
+asid urik	ms12
+asid y stumog	cy35
+asida amini	ku22
+asida cewri	ku22
+asida deoksiribonukleyi	ku22
+asida nukleyi	ku22
+asida ribonukleyi	ku22
+asidah	uun4
+aside	en46 tl27 nov4
+asideiddio	cy35
+asidero	es26
+asidi	sw35
+asidi ya amino	sw35
+asidi ya foliki	sw35
+asidi ya pantotheni	sw35
+asidig	cy35
+asidiklik	tr12
+asido	tl36 sv12 war4 pap3 vec3
+asido asetiko	tl12
+asido desoksiribonukleiko	pap3
+asido idrokloriko	tl12
+asido muryatiko	tl12
+asido nitriko	tl12
+asido solforico	vec3
+asido uriko	tl12
+asidong	tl25
+asidoosi	fi26
+asidosis	cy35 id12 ms12 tl12
+asidosis respiratorik	id12
+asidoz	tr12
+asidu karboksiliku	kea3
+asidua	io4
+asiduamente	es27
+asidue	io4
+asiduo	es30
+asiduu	ro12
+asidyas	tzm3 shi3
+asie	fr45 cs42 af22 da12 fur4 frm4 pdc4 sg4 sco4 wae4 xno3 nrf3 mui3
+asie central	fur3
+asie centrale	fr12
+asie de l'est	fr12
+asie de l'ouest	fr12
+asie du mitan	xno3
+asie du sud	fr12
+asie du sud est	fr3
+asie du sud ouest	fr3
+asie et pacifique	fr12
+asie interieure	fr3
+asie meridional	fur3
+asie meridionale	fr3
+asie mineure	fr12
+asie occidentale	fr12
+asie ocidental	fur3
+asie oriental	fur3
+asie orientale	fr12
+asie pacifique	fr3
+asie sud oriental	fur3
+asie sud orientale	fr3
+asiei	ro27
+asiejar	io4
+asiejo	io4
+asiek	kw4
+asieke	ee4
+asiel	nl39
+asielsoeker	af35
+asielzoeker	nl30
+asielzoekers	nl30
+asielɩɛ	any4
+asiem	lv25
+asien	de42 sv42 da41 bar4 nds4 lb4 frr4 pdt4 stq4
+asiens	de23
+asienspiele	de26
+asienta	es23
+asiento	es44
+asiento de sanitario	es12
+asiento reservado	es12
+asiento trasero	es12
+asientos	es42
+asientu	ast4
+asier	af22
+asies	lt16
+asieva	kix3
+asif	en28 tzm4 kab4 sjs4 shi4 xvo4
+asif n nnil	jbn4
+asig	kgp3 tly3
+asiga	ch4
+asigalis	lt3
+asigbe	yo22
+asiggenza	nap4
+asighua	mjg4
+asighuasan	mjg4
+asigi	tr13
+asigim	tr17
+asiginaak	oj4
+asigna	es25 tzm4
+asignacion	es27
+asignacion fuera de la sede	es3
+asignaciones	es24
+asignada	es24
+asignadas	es22
+asignado	es39
+asignados	es26
+asignan	es22
+asignar	es35 gl35 io4
+asignar impuestos	es12
+asignas	umc4
+asignatura	tl36 es36
+asignatura pendiente	es12
+asignatura principal	es12
+asignaturas	es35
+asigno	es10
+asigu	dru4
+asigun	lad3
+asigur	ro30
+asigura	ro46
+asiguram	ro18
+asigurand	ro15
+asigurandu	ro12
+asigurare	ro44
+asigurare de viata	ro3
+asigurarea	ro34
+asigurari	ro29
+asigurari sociale	ro3
+asigurarii	ro13
+asigurarilor	ro12
+asigurat	ro44
+asigurata	ro19
+asigurate	ro26
+asigurati	ro24
+asiguratoare	ro3
+asigurator	ro3
+asigure	ro33
+asiguri	ro27
+asiguripsit	ro12
+asih	id28 su4
+asihazi	zdj4
+asii	cs32 guc4 qu3
+asiidi	yo22
+asiihkiwi	mia3
+asiis	hai3
+asiiskuw	umu4
+asijec	cs26
+asijka	cs12
+asijske	cs14
+asijsky	cs19
+asijskych	cs13
+asik	id31 tr30
+asik kemigi	tr3
+asik olmak	tr3
+asikalu	car4
+asikan	crk4
+asikar	tr24
+asikare	tr3
+asikaso	tl24
+asikasuhin	tl26
+asiklar	tr15
+asikloviiri	fi26
+asiklovir	id12 tr12
+asikmak	tr3
+asikne	ain4
+asikne ikasima wan	ain4
+asiknep	ain4
+asiko	car4
+asiksin	tr12
+asiksiw	sjs4
+asikt	sv34
+asiktavaan	kyh3
+asikten	sv12
+asikter	sv25
+asikterna	sv13
+asiktsyttring	sv3
+asil	tr44 ca40 iba4 lld4 oc4 pms4 yog4 ist3 xka3
+asil sayi	tr3
+asil sayilar	tr3
+asil tendonu	tr3
+asil topugu	tr3
+asil yerli	tr3
+asila	ceb4 shi4
+asilado	pt26
+asilama	tr19
+asilamak	tr3
+asilanma	tr3
+asilante	es12
+asilar	pt26
+asilas	lt41 xsv4
+asildi	tr12
+asile	fr42
+asile de fous	fr12
+asile politique	fr12
+asile psychiatrique	fr12
+asilee	hrx4
+asilhha	cic4
+asilhlha	cic4
+asili	it26 az22 tr17
+asili durmak	tr3
+asili olmak	tr3
+asili olmayaraq	az22
+asili parlamento	tr3
+asililiq	az22
+asilimia	sw35
+asilisha	sw35
+asilli	tr17
+asilmak	tr3
+asilmaq	az22
+asilmaz	az22
+asilo	it43 es40 pt39 gl35 an4 hil4
+asilo de ancianos	es12
+asilo p''e ccriature	nap3
+asilo politico	es3 pt3
+asilqan	az22
+asilsiz	tr24
+asilu	ast4 sc4
+asilum	id12
+asilus	la35
+asilvestrar	es12
+asilviki	hop4
+asilzade	tr12
+asim	tl35 en25 tr14 shi4
+asima	pon4 nrb3
+asiman	az35 ku22
+asimau	gl35
+asime	rup4
+asimetri	tr12
+asimetria	ca28 gl22 es16 ast3
+asimetric	ro31 ca13 oc4
+asimetrica	ca9
+asimetrican	sr3 hr3 bs3
+asimetricno ratovanje	sr3 hr3 bs3
+asimetrico	gl22 es14 it12
+asimetricu	ast3
+asimetrie	ro12
+asimetrija	sr12 hr12 bs12 sl3
+asimetrik	sq35 tr35
+asimetrik savas	tr3
+asimetris	id30
+asimi	rup4
+asimila	ro12
+asimilace	cs26
+asimilacia	sk3
+asimilacija	sr30 hr30 bs30
+asimilacion	gl22 es20
+asimilar	gl35 es35 an4 io4
+asimilare	ro34
+asimilarea	ro25
+asimilasi	id12 ms12
+asimilasyon	tr33
+asimilat	ro26
+asimilatie	ro3
+asimilazio	eu35
+asimili	eo35
+asimilim	sq35
+asimilirati	sr12 hr12 bs12
+asimiloj	sq35
+asimina	fr12 de12
+asimismo	es46
+asimmetria	it28
+asimmetrico	it28
+asimmetriese oorlogvoering	af35
+asimptomatic	ca13 ro12
+asimptot	tr12
+asimptota	ca13 sl12 ro3
+asimptoto	eo35 io4
+asimtomatik	id12
+asimtot	id12
+asimusit	rup4
+asimuut	et35
+asimwas	tzm4 shi4
+asin	tl46 id42 ms36 yo35 ku35 ro12 akl4 bno4 ceb4 bcl4 ckb4 ciw4 mba4 hil4
+asin iba pa	bcl4
+asina	tr25 ast4 qvi4 ve4
+asina como	ast4
+asinains	lv3
+asinan	id22 tl12
+asinante	gl35
+asinar	gl35
+asinarius	la35
+asinas	tzm4 shi4
+asinat	lv3 xto3
+asinchroninis	lt12
+asincron	ro12
+asincronico	es13
+asincrono	it26 es13
+asindet	sga4
+asindirici	tr18
+asindirmak	tr3
+asinei	tya4
+asinello	it27
+asing	ms52 id52 tl22 sne4 ilo4
+asing anyau em	kix3
+asing ie	kix3
+asingaib	sga4
+asingchamtshou	kix3
+asinger	ku35
+asingkan	ms28
+asingpau	kix3
+asingshajuhai	kix3
+asini	it23 sm4
+asinim	lv19
+asinin	fr12
+asinina	la35 it26
+asinino	pt26 it26
+asininum	la35
+asininus	la35
+asinis	lv45
+asiniwaciy	crk3
+asiniy	crk4
+asinmo	tao4
+asinne	zun4
+asino	it37 lv14 ilo4 ia4 lfn4
+asinoj	mzh4
+asinorya	tl12
+asinosana	lv21
+asinosanu	lv13
+asinot	lv20
+asinpan	car4
+asinpe	car4
+asins	lv46
+asins parliesana	lv3
+asins plazma	lv12
+asins vezis	lv3
+asinsdesa	lv12
+asinsgreks	lv3
+asinsgrupa	lv12
+asinsrite	lv33
+asinsrites	lv27
+asinsrites organu sistema	lv3
+asinsspiediens	lv36
+asinsvads	lv12
+asinsvadu	lv29
+asinsvadu skleroze	lv12
+asintado	tl12
+asintomatico	it26 es13
+asintomatiko	eu35
+asintota	eu35 es13
+asintoto	it26
+asinu	lv18 co4 scn3
+asinuma	ain4
+asinus	la35
+asinwin	yo35
+asio	cy35 la35 en24 tao4
+asio otus	la35 es12 it12
+asioida	fi36
+asioiden	fi37
+asioihin	fi36
+asioilla	fi29
+asioille	fi27
+asioissa	fi35
+asioista	fi41
+asioita	fi45
+asioitsija	fi26
+asiong	tl23
+asiosio	sm3
+asiovi	guw3
+asip	tr13 ain4
+asipayay	qu4
+asipi	car4
+asipirinina	mg35
+asipuet	pag4
+asiq	az22 crh3 klj3
+asiq olmaq	az22
+asiqa te me	ku22
+asiqe te me	ku22
+asiqmadan	crh3
+asiqmaq	crh3
+asique	es26
+asir	uz35 tr27 es26 tl12 knc3 kaa3
+asirac	sr12 hr12 bs12
+asirar	oc4
+asirbayjan	ay4
+asire	ht4
+asiret	tr24 de3
+asiri	tr38 ha35 yo22 ht4 nup4 qu4
+asiri elestirmek	tr3
+asiri milliyetcilik	tr3
+asiri sag	tr3
+asiri sicak	tr3
+asiri yuklemek	tr3
+asiria	sq35 eu35 gl35 tl28 es26 ro12 tpi4
+asiriano	io4
+asirija	sr12 hr12 bs12 lt12 sl12 lv3
+asirilik	tr3
+asirim	az22
+asirina	qvi4
+asirio	gl35 eo35 es26
+asiriya	tum4
+asiriya kacmak	tr3
+asirka	sr12 hr12 bs12
+asirlik	tr14
+asirma	az22
+asirmaq	az22
+asiro	ceb4 wbk3
+asirski	sr12 hr12 bs12
+asirti	tr3
+asiru	ay4 ddg4 qu4
+asirvat	txb3
+asirwayan	qu4
+asiryen	ht4
+asis	lt35 en24 ms22 es9 niq4
+asisa	rgn3
+asisa'ina	mcq3
+asisi	sw35 tr14 tao4
+asisie	ak4
+asisilak	kix3
+asisk	is10
+asiska	is10
+asiskur	is3
+asisoj	sq35
+asissuali	scn4
+asissuatu	scn4
+asist	tr31
+asista	ro35
+asistan	tr39 ku22
+asistani	tr16
+asistans	ht4
+asistanto	eo35
+asistar	io4
+asistat	ro30
+asistata	ro12
+asiste	es28 ro24
+asisten	id45 es26 ms24
+asisten kepala juru masak	id12
+asisten rumah tangga	id12
+asistence	cs40
+asistenci	cs26
+asistencia	es46 gl35
+asistencia sanitaria	es12
+asistencia social	es12
+asistencia tecnica	es3
+asistencias	es25
+asistencie	sk29
+asistencii	sk12
+asistennya	id25
+asistensa	vec4
+asistensiya	bcl4
+asistent	cs43 ro43 sk42 sr41 hr41 bs41 sq35 sl29
+asistent social	ro12
+asistenta	ro31 cs28 sk28 es26 sl25
+asistenta medicala	ro3
+asistenta sociala	ro3
+asistentas	lt38
+asistente	es42 sq35 gl35 lv35 ro26 lt24 ast4 vec4
+asistente social	es12
+asistentei	ro12
+asistentem	cs25
+asistentes	es31
+asistenti	lv26 cs25 ro12
+asistentka	cs38 sk37 sl26
+asistentom	sk26
+asistents	lv41
+asistentu	lv26
+asistentul	ro28
+asisti	eo35
+asistia	es10
+asistida	es22
+asistido	es27
+asistiendo	es24
+asistieron	es28
+asistio	tl21 es16
+asistir	es43 gl35 ast4
+asistol	id12
+asistolia	es26 it26 ca13
+asistolie	ro12
+asistovat	cs30
+asit	tr45 ku22 yog4 hu3
+asit borik	tr12
+asit yagmuru	tr3
+asita	pi4
+asitan	txb3
+asitas	hu3
+asites	id12
+asiti	xtm4 pi3
+asitozinen	rmc3
+asitsala	ee4
+asitstse	txb3
+asitta	sdn3
+asittan	ang4
+asitu	yog4
+asituna	qvi4
+asitunas	qu4
+asiu	is22 uun4 kix3
+asiuchamlai	kix3
+asiufill	is3
+asiuhtiekie	kix3
+asiuklis	lt12
+asiwa	tl12
+asiwan	rif4
+asiwat	azz4
+asiwek	pag4
+asiwr	cy35
+asiwu	qu4
+asix	zko3
+asiy	qu4
+asiya	az35 ha35 ay4 crh4 qu4 azb4 rmy4 txb3
+asiya camisi	az22
+asiya qizili pisiyi	az22
+asiyali	az22
+asiye	crh4
+asiyekufa	sw35
+asiymi	rif4
+asiyti	qvi4
+asize	crs4
+asizi	nv3
+asiŧ	brh4
+asiˈi	bsk4
+asiˈir	bsk4
+aƀər	rif4
+aƀəʕʕus	rif4
+bu'ai	bth4
+bu'bukang	mak3
+bu'gin	kaa3
+bu'i	shh3
+bu'in	sib4
+bu'ojda	jbo3
+bu'rge	kaa3
+bu'rkit	kaa3
+bu'rtik	kaa4
+bu'uu	om4
+bu'yrek	kaa3
+eyga	fo4
+eyga fyri eyga	fo4
+eyga fyri eyga, tonn fyri tonn	fo4
+eygfara	fo4
+eygilik	tk22
+eyglo	is15
+eygnabrugv	fo3
+eygnabrun	fo3
+eygnabruni	fo4
+eygnahar	fo3
+eygnaknottur	fo3
+eygnalaekni	fo3
+eygnalappi	fo4
+eygnalok	fo4
+eygnareydi	fo3
+eygnastar	fo4
+eygnasteinur	fo4
+eygun	fr26
+eʋe	ee4
+eʋeawo	ee4
+eʋegbe	ee4
+eʋegbetɔwo	ee4
+h b	egy3
+h b h b hb	egy3
+h b s i i t s28 b1	egy3
+h b s s28	egy3
+h b u13	egy3
+h b w4	egy3
+h b y g26	egy3
+h bomba	pt3
+h bombe	de3
+hfu	shi3
+jit	cs41 en26 acy4 kek4 frr4 ofs4 ii4 vo4 bdq3
+jit do duchodu	cs3
+jit ggup	ii4
+jit kolem	cs3
+jit lup	ii4
+jit na dracku	cs3
+jit na to	cs3
+jit na to rovnou	cs3
+jit po	cs3
+jit qyp	ii4
+jit shy vap la	ii4
+jit spat	cs3
+jit z kopce	cs3
+jit'ok	kek3
+jit2	yue35
+jit3	yue35
+jit6	yue35
+jit7	hak35
+jit8	hak35
+jita	lld4 yaq4
+jita nenenkame	yaq4
+jita nenenkiwa'apo	yaq3
+jitaledavan	vo4
+jitaleddu	scn3
+jitali	scn4
+jitan	ht3
+jitavan	vo3
+jitb'il	kek3
+jite	cs13
+jite'im	yaq3
+jitebii	yaq4
+jitedulan	vo3
+jiteladan	vo3
+jitensha	ms21
+jiter	vo4 es3
+jiti	scn4
+jitidab	vo3
+jitidan	vo4
+jitifan	vo4
+jitihada	sw35
+jitika	tog4 tum4
+jitimai	sw35
+jitipayini	wbp4
+jitirenan	vo4
+jitji	gue4
+jitji jarriny	gue4
+jitka	cs30
+jitlande	lv12
+jitnaqe'gnei	mic4
+jitni	mh4
+jito	sw35 huu4 tao4
+jitok	kek4
+jitokin	mh3
+jitomate	es27
+jitomir	fr26 pt12 tr3 crh3
+jitonel	kek4
+jitoran	vo3
+jitra	ms29
+jitradutan	vo4
+jitrenka	cs14
+jitro	cs30
+jitrocel	cs28
+jitrubadur	vo4
+jitruman	vo4
+jitsu	en29 ja26 pt23
+jitsuahing	kix3
+jitta	ksh4
+jittari	scn4
+jittari li manu	scn4
+jitte	nds4 fy4
+jittik	fy4
+jittoa	yaq4
+jitu	id42 ms37 sw35 scn4
+jitu buzzeri	scn4
+jitu minzanu	scn4
+jitun	arn4
+jituul	mh3
+jitɕian	cng4
+jitɨramo	huu4
+lls	fr22
+lo˧bɛ˧	nxq4
+lo˧lo˧	nxq4
+lo˧˥	nxq4
+nor	en48 ro39 sl36 eu35 nl35 cs34 ms33 sv33 da32 no32 ja26 tl24 id22 hi22
+nor che	arn4
+nor gatter	de3
+nor nordes	gl22
+nor nordeste	gl22
+nor noroeste	gl22 pt3
+nor wast	sco3
+nor'oos	irk4
+nora	sv41 ro40 pt38 lt37 sk37 lv37 de37 es37 nl36 da36 cs36 ca36 en35 gl35
+nora oder ein puppenheim	de12
+norabide	eu35
+norabona	ast4
+norad	en26 no25
+norada	lv26
+norade	lv14
+noradem	lv12
+norades	lv18
+noradi	lv14
+noradija	lv20
+noradijumi	lv15
+noradijumiem	lv14
+noradijumus	lv15
+noradit	lv17
+noradita	lv12
+noraditas	lv14
+noraditi	lv12
+noradits	lv19
+noraditu	lv13
+noradot	lv17
+noradrenaliini	fi26
+noradrenalin	cs26 sv26 hu12 sk3
+noradrenalina	gl35 es26 it26 pl26
+noradrenaline	fr13
+noradrenalino	eo35
+noraezean ibili	eu35
+norah	en28 ms21
+norai	gl35 lt30 ca26
+noraida	lv29
+noraidija	lv16
+noraidijums	lv18
+noraidisana	lv3
+noraidit	lv22
+noraidits	lv16
+norairo	gn3
+norairohara	gn3
+norak	id26
+noral ag	tr3
+noranta	ca41 sc4
+noranta cinc	ca3
+noranta dos	ca3
+noranta nou	ca3
+noranta quatre	ca3
+noranta set	ca3
+noranta sis	ca3
+noranta tres	ca3
+noranta u	ca3
+noranta un	ca3
+noranta vuit	ca3
+noras	lt45
+norausies	lv25
+norawa	sco4
+noray	es26
+norberg	sv27
+norbert	hu33 de31 en28 sk25 fr22 ms22
+norberto	es22
+norbi	hu26
+norbornano	es12
+norbulingka	de12
+norby	da9
+norc	hsb3
+norca	sl25
+norcia	it32
+norcina	sk3
+norcoreana	es26 ast4
+norcoreano	gl35 es31
+norcoreanu	ast4
+nord	ca55 fr53 no53 it53 ro52 da48 de46 sv42 en31 lt29 pl26 is26 sk26 pt25
+nord , mittel und suudameerika	gsw3
+nord africa	it12
+nord afrika	no3 nn3
+nord america	it12 ca3
+nord amerika	nov4 no3 nn3 io3
+nord ameriko	eo22
+nord astronomique	fr12
+nord atlantika traktat organizajo	eo22
+nord atlantika traktat organizo	eo22
+nord atlantikal uniono	io3
+nord brabanto	eo22
+nord corea	ca3
+nord corean	oc3
+nord coreean	ro3
+nord coreeana	ro3
+nord coreeanca	ro3
+nord coreen	fr3
+nord coreenne	fr3
+nord dakota	de3 no3 nn3
+nord est	fr3 ro3 ca3 ia3
+nord esto	io3
+nord et	nrf3
+nord europa	no3 nn3
+nord europo	eo22
+nord holando	eo22
+nord irland	no3 nn3
+nord irlanda	eo22
+nord irlandais	fr3
+nord irlando	eo22 io3
+nord karolina	de3
+nord korea	nov4 no3 nn3 io3 ie3
+nord koreio	eo22
+nord koreujo	eo22
+nord kypros	no3
+nord makedonia	no3 nn3
+nord makedonio	eo22
+nord makedonujo	eo22
+nord marianane	nn3
+nord marianene	no3
+nord marianoj	eo22
+nord nord est	fr3
+nord nord ouest	fr3
+nord nord west	ia3 ie3
+nord nordost	no3
+nord nordvest	no3 nn3
+nord occidental	fr3 ca3
+nord och sydamerika	sv3
+nord oest	ca3
+nord og ned	nn4
+nord oriental	fr3 ca3
+nord ouest	fr3
+nord ovest	it3
+nord sud	it3
+nord vest	ro3
+nord vestic	ro3
+nord vietnam	fr3 no3
+nord vrai	fr12
+nord west	ia3
+nord westo	io3
+norda	eo35 csb4
+norda brabanto	eo35
+norda brilo	eo35
+norda cervo	eo35
+norda dakoto	eo35
+norda duonglobo	eo35
+norda holando	eo35
+norda karolino	eo35
+norda kipro	eo35
+norda macedonia	io3
+norda maro	eo35 io4
+norda poluso	eo35
+norda stelo	eo35
+norda teritorio	eo35
+nordafrica	it28 co4 vec3
+nordafrika	de36 sv35 da34 lb4 gsw4 wae4
+nordahl	no23
+nordal	is29
+nordameerika	gsw4
+nordamerika	de38 sv37 da35 lb4 wae4
+nordamerikanische pfeifente	de12
+nordamerikanischen	de24
+nordamerikanischer bison	de12
+nordamerikansk gravling	sv3
+nordamerikanske	da22
+nordameriko	eo35
+nordan	is26
+nordanlands	is12
+nordano	eo35
+nordanverdu	is13
+nordanverdum	is14
+nordanvert	is10
+nordanvind	sv26
+nordar	sv13 is12
+nordaru mariuoyggjar	fo3
+nordasien	de26
+nordat	se4
+nordatlantico	it26
+nordatlantik	de27
+nordatlantikpakt organisation	de3
+nordatlantikvertrag organisation	de3
+nordatlantische vertragsorganisation	de12
+nordatlantiska fordragsorganisationen	sv3
+nordatlantiske traktatorganisation	da12
+nordaust	nn4
+nordaustan	is15
+nordaustleg	nn4
+nordaustur	is26
+nordausturlandi	is10
+nordavind	no26 nn4
+nordberg	no20
+nordbrabant	de26 sv12
+nordby	no27 nn4
+nordchinesische ebene	de12
+nordcoreana	it26
+nordcoreano	it28
+nordcypern	sv12 da12
+norddakota	de12
+norddeutsche	de24
+norddeutsche palme	de12
+norddeutschen	de27
+norddeutschland	de27
+norddjurs	da26
+norde	gl35 hrx4
+norde ueste	lfn3
+nordea	fi32 da29 lv28 sv28 no27
+nordean	fi30
+nordelik territorium	li4
+norden	de46 sv44 eo35 da34 no33 is23 lb4
+nordens	da30 no28 sv28 de24
+nordeosto	eo35
+norder	da13
+norderne irland	ang3
+norderney	de29
+nordes	gl22
+nordesche poufank	lb4
+nordest	it35 rgn3
+nordeste	pt46 gl35 es34 tl12 ast4
+nordestino	pt36
+nordestinos	pt24
+nordet	da10
+nordeuroopa	gsw4
+nordeuropa	da32 de30 sv28 lb4 wae4
+nordfirdi	is13
+nordfjord	is10
+nordfluss	de12
+nordfra	da21
+nordfront	sv22
+nordfyns	da24
+nordgaende	da9 no8
+nordh	yol4
+nordhalbkugel	de26
+nordhallefkugel	lb4
+nordhausen	de25
+nordhavn	da22
+nordhvalur	is3
+nordi	ln4
+nordiana	ms25
+nordic	en35 da32 fi31 no31 is31 sv28 ro27 lv25 de24 nl22 ms22 ca11
+nordic antic	ca3
+nordica	ro15 ca12
+nordice	ro27
+nordico	it32 gl22 pt15
+nordico antigo	gl22 pt3
+nordico antiguo	es3
+nordics	ca10
+nordimbraland	non3
+nordin	ms27 sv25
+nordinsel	de26
+nordinud	et22
+nordique	fr25
+nordiques	fr26
+nordirland	de33 sv33 da31
+nordische	de23
+nordische kombination	de12
+nordischen	de26
+nordishavet	no26 nn4
+nordisk	sv41 da36 no33 is26
+nordisk kombination	sv12
+nordiska	sv35
+nordiske	no34 da34
+nordiskt	sv26
+nordista	es26 it26 ca12
+nordiste	fr29
+nordisto	eo35
+nordjemen	de26
+nordjylland	da35
+nordjyllands	da25
+nordjysk	da24
+nordjyske	da31
+nordkap	de27 sv26 lb4
+nordkapas	lt12
+nordkapp	no26 cs26 fi26 ro12
+nordkapplataet	no3
+nordkapplateauet	da12
+nordkarolina	de12
+nordkorea	sv42 da39 de39 hrx4 lb4 wae4
+nordkorean	sv26 nn4
+nordkoreanar	nn4
+nordkoreaner	de27 no26 da12
+nordkoreanerin	de12
+nordkoreanisch	de12
+nordkoreansk	sv26 no26 nn4
+nordkoreanska	sv30
+nordkoreo	eo35
+nordkraft	da22
+nordkust	sv26
+nordkuste	de15
+nordkyst	no26 nn4
+nordland	no36
+nordlandano	eo35
+nordlander	de13
+nordlanderin	de3
+nordlege amerika	nn4
+nordlege krone	nn4
+nordli	no23
+nordlich	de28
+nordliche	de12
+nordliche krone	de3
+nordliche liang	de3
+nordliche marianen	de3
+nordliche militaristen	de3
+nordliche tigerkatze	de3
+nordliche yan	de3
+nordlichen	de18
+nordlicher polarkreis	de3
+nordlicher wendekreis	de3
+nordliches amerika	de3
+nordliches eismeer	de3
+nordlichi mariaane	gsw3
+nordlichs ameerika	gsw3
+nordlicht	de27
+nordlici mariane	wae3
+nordlics amerika	wae3
+nordlie	no22
+nordlig	no24
+nordlig ormhuvudsfisk	sv12
+nordlig varfagel	sv3
+nordliga	sv22
+nordligaste	sv22
+nordlige	da33 no28
+nordlige amerika	no12
+nordlige krone	da12
+nordlige polarcirkel	da12
+nordlige polarsirkel	no12
+nordligste	no23 da22
+nordljos	nn4
+nordlumo	eo35
+nordlys	no37 da31
+nordlyset	no22
+nordlysi	fo3
+nordmadur	is3 fo3
+nordmaend	da13
+nordmaendene	da8
+nordmakedonien	sv12 da12
+nordmand	da33
+nordmandi	is3 non3
+nordmandiid	fo3
+nordmann	no42 nn4
+nordmanna	is16
+nordmannen	no28
+nordmarianerna	sv26
+nordmarianerne	da12
+nordmarka	no25
+nordmazedonien	de26 lb4
+nordmenn	no40 is20
+nordmennene	no28
+nordmenns	no23
+nordmier	lb4
+nordmonnum	is12
+nordmore	no11
+nordnet	sv22
+nordnordost	sv26 da3
+nordnordostlig	sv12
+nordnordvast	sv13
+nordnordvastlig	sv3
+nordnordvest	da12
+nordnorsk	no26
+nordnorske	no24
+nordo	eo35 io4
+nordoccidentale	it26
+nordoccidente	es12
+nordoen	da3
+nordoeste	es12
+nordokcidenta	eo35
+nordokcidentaj teritorioj	eo35
+nordokcidento	eo35
+nordomradene	no8
+nordon	uz35 sv13
+nordorienta	eo35
+nordorientale	it27
+nordoriente	eo35 es12
+nordoriento	eo35
+nordost	sv36 de33 no26 da23 rm4 csb3
+nordostchina	de26
+nordostchinesische ebene	de12
+nordosten	de37
+nordostlich	de20
+nordostlig	sv26 no17
+nordostlige	da12
+nordostra	sv13
+nordover	no32 nn4
+nordovest	it31 rgn3
+nordowe morze	csb3
+nordowi ocean	csb3
+nordowo amerika	csb3
+nordowo gwiozda	csb3
+nordowo koreja	csb3
+nordoya	no13 nn3
+nordpa	da18 no9
+nordpfeil	de12
+nordplus	is23
+nordpol	de32 sv26 nn4
+nordpolarkreis	de12
+nordpolarmeer	de26
+nordpolen	no37 da35 sv33 nn4
+nordpolur	fo3
+nordr	non3
+nordre	no31 da24
+nordreisa	no21
+nordrhein	de34
+nordrhein westfalen	de3 bar3
+nordrhein westfalska	dsb3
+nordri	is18
+nordrsjor	non3
+nordsangare	sv3
+nordsee	de39 bar4 gsw4
+nordseite	de33
+nordside	no26 nn4
+nordsiden	no24 da24
+nordsiie	frr4
+nordsjaelland	da22
+nordsjaellands	da14
+nordsjoen	no28 nn3
+nordsjogvurin	fo3
+nordsjon	sv17
+nordsoen	da22
+nordstan	sv23
+nordstjernen	da12
+nordstrand	no25
+nordstrom	en30 sv13
+nordterritoriet	no26 nn4
+nordu	rup4 co4
+norduesto	eo35
+nordul	ro35
+nordulo	eo35
+nordului	ro28
+nordumbrien	de12
+nordur	is39 fo3
+nordur afrika	is3
+nordur amerika	is3
+nordur atlantshafsbandalagid	is3
+nordur dakota	is3
+nordur evropa	is3
+nordur irland	is3
+nordur ishaf	is3
+nordur karolina	is3
+nordur korea	is3
+nordur koreubui	is3
+nordur koreumadur	is3
+nordur kypur	is3
+nordur makedonia	is3
+nordur marianaeyjar	is3
+nordur svaedid	is3
+nordura	is11
+nordurafrika	fo3
+norduralfa	is3
+norduramerika	fo3
+norduratlantiska sattmalafelagsskapurin	fo3
+nordurdakota	fo3
+nordurevropa	fo3
+nordurey	is3
+nordurheimskaut	is3
+nordurheimskautid	is3
+nordurheimskautsbaugur	is3
+nordurheimskautssvaedid	is3
+nordurhluta	is15
+nordurhvel	is3
+nordurhveli	is12
+nordurirland	fo3
+nordurkorea	fo3
+nordurland	is15
+nordurlanda	is17
+nordurlandanna	is17
+nordurlandarads	is16
+nordurlandi	is21
+nordurlands	is19
+nordurljos	is20
+nordurlond	is13
+nordurlondin	is15
+nordurlondum	is21
+nordurlondunum	is21
+nordurmakedonia	fo3
+nordurpoll	is3
+nordurs	is17
+nordursins	is13
+nordursjo	is10
+nordursjor	is3
+nordurskaut	is3
+nordurskautssvaedid	is3
+nordursloda	is11
+nordurslodir	is21
+nordurslodum	is17
+nordursvaedid	is3
+nordurthing	is10
+nordutno irland	rmy4
+nordvast	sv24
+nordvastlig	sv15
+nordvastra	sv13
+nordvastterritorierna	sv3
+nordvest	da38 no37 nn4 rm4
+nordvestan	is12
+nordvestlig	no26
+nordvestlige	da25
+nordvestre	no27 nn4
+nordvestterritoria	nn4
+nordvestterritoriene	no12
+nordvestur	is24
+nordvesturkjordaemi	is12
+nordvich	frm4
+nordvietnam	de26 sv26 da12
+nordvik	non3
+nordwarts	de17
+nordwest	de35 csb4
+nordwest territorien	de12
+nordwesten	de36
+nordwestlich	de32
+nordwind	de27
+nordycki	pl26
+nordyjski	pl12
+nordymbraland	is3 non3
+nordzypern	de26
+nore	sl25 no21 hu12 nn4 fur4 hrx4 yol4
+norea	ro12
+norec	sl32
+noreciau	lt26
+noredama	lt17
+noredamas	lt22
+noredami	lt22
+noreg	is30 no21 nn4 fo4
+noregan	enm4
+noregi	is40
+noregr	non4
+noregs	is35
+noregshaf	is12
+noregsland	fo4
+noregur	is40 fo4
+noreika	lt27
+noreine	enm4
+norejau	lt25
+norejes	lt12
+norejo	lt26
+norejome	lt18
+norek	cs26
+norekinaties	lv15
+norekinu	lv14
+norem	cs28
+noren	sv11
+norena	eo35
+norena lingvo	eo35
+norenissce	enm4
+norepinefriini	fi12
+norepinefrin	hu12
+norepinefrina	es26 pt26 it26
+norepinefrino	eo35
+norepinephrin	de26
+norepirefrina	es12
+nores	lt20
+noresite	lt19
+noreste	es40
+noret	wa4
+noreta	lt15
+noreti	lt28
+noretu	lt25
+noretum	lt17
+noretume	lt20
+noretumete	lt20
+noretusi	lt14
+norfolk	en38 et35 nl30 pl28 cs27 ca26 is23 da22 id22 vi21 sk12 nds4
+norfolk adasi	tr3
+norfolk gungoo	khq4 ses4 twq4 dje4
+norfolk insel	de12
+norfolk insle	gsw3
+norfolk island	so35 mt35 tl12 da12 naq4 nd4 pam4 wo4
+norfolk ma laŋne	mua4
+norfolk oen	da3
+norfolk oroli	uz35
+norfolk sziget	hu3
+norfolk szigetek	hu3
+norfolk uhartea	eu35
+norfolk ƒudomekpo nutome	ee4
+norfolkas sala	lv12
+norfolkeilan	fy3
+norfolkeiland	af35 nl26
+norfolkeyja	is12
+norfolki saar	et35
+norfolkinsaari	fi26
+norfolkinsel	de26 lb4
+norfolkinsla	wae4
+norfolkinsulo	eo35
+norfolko sala	lt12
+norfolkon	sv13
+norfolkowa kupa	dsb4 hsb4
+norfolkoya	no13
+norfolkoyane	nn3
+norfolksoyggj	fo4
+norfolksualui	smn3
+norfolksullot	se4
+norfolski otok	sl3
+norfuk ailen	pih4
+norg	nl31 vo4
+norga	se4
+norgaard	da19
+norgagh	kw4
+norgaghek	kw4
+norgalas	se3
+norgan	vo3
+norganan	vo3
+norgananik	vo3
+norganapuk	vo3
+norganapukik	vo3
+norge	no62 sv50 da49 iu4 kl4 ts4
+norgege	fro4
+norgelei	de13
+norgeln	de15
+norges	no45 sv29 da24
+norgesgruppen	no24
+norgesmester	no22
+norgesmesterskapet	no20
+norgestama	et22
+norglerisch	de3
+norgumine	et22
+norheim	no20
+norhumberlande	fro4
+nori	lt46 gl35 id33 tl32 ro32 sl27 cs26 ja26 pl26 sv26 fi26 en26 ms25 mrw4
+nori i madh	sq35
+nori mat	sl12
+noria	es31
+noriai	lt26
+norice	enm4
+noricerie	enm4
+noridza	lv3
+noridzas	lt3
+noriega	en26 es23
+noriem	sk30
+norih	sl25
+norii	ro28
+noriljsk	sr12 hr12 bs12
+norilor	ro25
+norilsk	fr26 pt26
+norim	lt28
+norima	lt29
+norimberg	sk12
+norimberga	la35 it33
+norimberk	cs30
+norime	lt40
+norimono	ja12
+norin	ms21
+norinciu	lt14
+norinco	de12
+norint	lt38
+norintiems	lt26
+norintis	lt26
+norintys	lt27
+norio	es26
+norir	vec4
+noris	lv30
+norischaunt	enm4
+norischen	enm4
+norischer	enm4
+norise	lv27
+norisenis	lv12
+norises	lv33
+norisi	lt34 lv29
+norisinajas	lv25
+norisinas	lv23
+norisinasies	lv23
+norisshement	enm4
+norisshyng	enm4
+norit	lv32 lt29 cs13
+norita	ro3
+norite	lt44
+noriteja	lv18
+noriu	lt42
+noriveje	lu4
+norivezɛ	ln4
+norja	fi44 fkv4
+norjaa	fi26
+norjaan	fi29
+norjalainen	fi41 fkv4
+norjalaisen	fi28
+norjalaiset	fi30
+norjan	fi37
+norjan kieli	fi12
+norjanmeri	fi12
+norjassa	fi34
+norjasta	fi28
+nork	eu35 et22
+norka	uz35 cs29 pl26 sl12 csb4 sk3
+norkko	fi12
+norkoilla	fi26
+norkovy	cs13
+norkowy	pl12
+norky	sk12
+norlann	gv4
+norlanti	fi12
+norleste	gl35
+norlin airlan	sco4
+norlin airlann	sco4
+norling	sv23
+norlynn	gv4
+norm	de41 nl40 en39 sv37 da37 no35 et35 is31 pl30 lv30 tr28 sl27 ms22 nn4
+norma	it47 es45 lv44 ca44 id42 pt42 pl40 sk40 cs39 hu38 gl35 la35 tr34 en33
+norma diferenco	eo35
+normaal	nl51 et35
+normaal gesproken	nl12
+normaal gezien	nl12
+normaaleja	fi27
+normaalerwiis	gsw4
+normaali	fi46 fkv4
+normaali ilmakeha	fi3
+normaalia	fi37
+normaaliaika	fi26
+normaalihomo	fi12
+normaalihyodyke	fi3
+normaaliin	fi31
+normaalijakauma	fi26
+normaalikoulu	fi26
+normaaliksi	fi26
+normaalilla	fi25
+normaalin	fi32
+normaalina	fi26
+normaalissa	fi27
+normaalista	fi28
+normaalisti	fi47
+normaalistua	fi12
+normaalit	fi29
+normaalitila	fi26
+normaalius	fi26
+normaalivektori	fi26
+normaalivuosi	fi12
+normaaljaotus	et35
+normaalkaars	nl12
+normaalkracht	nl26
+normaalne	et35
+normaalschool	nl26
+normaalselt	et35
+normaalsus	et35
+normaalverdeling	nl12
+normah	ms24
+normai	lv26
+normainn	ga35
+normais	pt33
+normal	tr53 id50 ro50 pt50 en50 es50 tl50 ca50 fr49 de48 sv46 no46 da45 ms40
+normal bir sekilde	tr3
+normal newydd	cy35
+normal paylanma	az35
+normala	eo35 sv34 ro26 lv20 io4 se3
+normalac	sr12 hr12 bs12
+normalan	sr43 hr43 bs43
+normalas	lv15
+normalaus	lt29
+normalde	tr45
+normalden	tr27
+normaldir	tr27
+normaldreifing	is12
+normale	it50 nl46 fr45 de45 da35 eo35 no33 ro32 tr29 io4 lv3
+normale verdeling	nl12
+normaleco	eo35
+normalem	de23
+normalement	fr45
+normalen	de35 sl30 no24
+normaler	de31
+normalerweis	lb4
+normalerweise	de45
+normalerwijze	nl26
+normales	es33 de30 fr28
+normalfall	de25
+normalfordeling	no26 da12
+normalfordelning	sv13
+normali	lv35 mt35 it35 lt30 ro27
+normaliai	lt35
+normalidad	es40
+normalidade	pt36
+normaliem	lv12
+normaliga	eo35
+normalios	lt27
+normalis	hu36 la35
+normalis eloszlas	hu3
+normalis vagy	hu3
+normalisaatio	fi12
+normalisak	hu12
+normalisan	hu27
+normalisasi	id35
+normalisatie	nl28
+normalisation	fr35 nrf3
+normaliser	fr29 nrf4
+normalisera	sv24
+normalisere	no20
+normaliseren	nl26
+normalisering	sv31 da12
+normalisierung	de31
+normalisointi	fi28
+normalisoitua	fi26
+normalistas	es23
+normalita	it27 cs26
+normalitat	ca43 de23
+normalitate	ro31 lv3
+normalite	fr19
+normaliteit	nl26
+normaliter	la35 nl35
+normalitet	sv26 no26 da12
+normalito	es26
+normalitzacio	ca27
+normalitzada	ca21
+normalitzar	ca23
+normalitzat	ca22
+normalizacao	pt18
+normalizace	cs28
+normalizacie	sk13
+normalizacion	gl22 es22 oc4
+normalizacja	pl27
+normalizalas	hu3
+normalizar	es22
+normalizare	ro12
+normalizatim	sq35
+normalizere	sc4
+normalizerowas	dsb3
+normalizowac	pl13
+normalizzato	it26
+normalizzazione	it32
+normalkerze	de12
+normallik	tr12
+normalment	ca48 mt35
+normalmente	pt49 es46 it44 gl35 ast4
+normalmenter	lld4
+normalna	pl31 sl29 sk16
+normalne	pl36 cs33 sl28 sk25
+normalne rozdelenie	sk3
+normalnega	sl27
+normalnego	pl31
+normalneho	sk15
+normalnej	pl30 sk14
+normalni	cs37 sl30 pl28
+normalni rozchod	cs3
+normalni rozdeleni	cs3
+normalnich	cs16
+normalnie	pl48
+normalnih	sl28
+normalniho	cs15
+normalnim	cs15
+normalno	sr47 hr47 bs47 sl38
+normalnosc	pl20
+normalnosci	pl14
+normalnost	cs13 sr12 hr12 bs12 sl12 sk3
+normalnu	sk13
+normalny	pl43 sk20 csb4 szl4
+normalny clovek	sk3
+normalnya	id24
+normalnych	pl30 sk16
+normalnym	pl30 sk13
+normals	ca32 lv30 en26
+normalschule	de26
+normalspanning	sv3
+normalspor	no26 nn4
+normalsporet	no26
+normalspur	de26
+normalt	no49 sv48 da41 nn4
+normalta	ga22
+normaltacht	ga22
+normaltid	sv26 no26 da12 nn4
+normaltillstand	sv13
+normalu	lt33 lv20 sk13 cs12
+normalucho	es12
+normalumas	lt12
+normalums	lv3
+normalus	lt32
+normalusis skirstinys	lt12
+normalverteilung	de27
+normalzustand	de28
+normam	lv16
+norman	en41 ms33 sl33 vi32 ro32 is32 nl32 da32 id31 tr31 hu30 pt29 sv29 no29
+norman bethune	de12
+normanai	lt27
+normand	fr38 ca28 sv26 nrf4 enm4
+normand adalari	az22
+normande	fr24 fro4
+normander	sv26
+normandi	sq35 cy35 is24 br4
+normandia	ca35 et35 sq35 eu35 ro34 it32 id31 pt31 pl26 fi26 gl22 es18 hu12 sk12
+normandialainen	fi26
+normandie	fr43 de34 no33 sv32 cs31 af22 nl21 vi12 ms12 nn4 nds4 enm4 fro4
+normandiers	nl13
+normandiet	da33 sv26
+normandig	ang4
+normandija	sr12 hr12 bs12 lt12 lv12 sl3
+normandijas salas	lv12
+normandijos salos	lt12
+normandio	eo35
+normandisch	nl26
+normandisk	sv26
+normandiska	sv26
+normandiska oarna	sv3
+normandiya	az35 tr31
+normandiya orollari	uz35
+normandje	fy4
+normando	gl35 es26 pt26
+normandos	es27 pt26
+normands	fr35 ca25
+normandske ostrovy	sk3
+normandu	ast4
+normandy	en35 vi24 ms22 sco4
+normane	cs13
+normani	hr30 sl12
+normaniaid	cy35
+normanlar	tr12
+normann	no23 da21
+normanna	it30
+normannach	ga35
+normannaigh	ga35
+normanne	de26 ia4
+normannen	de29
+normanner	no26
+normannere	no26
+normannerne	da12
+normanni	mt35 la35 it34 fi26
+normannia	la35
+normannid	et35
+normannin	de12
+normannischen inseln	de12
+normannisk	no26 nn4
+normannit	fi26
+normanno	it30 ia4
+normannok	hu12
+normannus	la35
+normanoj	eo35
+normanowie	pl26
+normanske ostrovy	cs3 sk3
+normanski otoci	sr12 hr12 bs12
+normanstina	cs3
+normant	frm4 fro4
+normanzi	ro12
+normar	es26
+normas	es47 lv38 pt33 lt31
+normat	ro12
+normatach	ga35
+normatief	nl26
+normatif	fr28 id23 tr12 lld4
+normatiivinen	fi26
+normatiu	ca34
+normativ	ro34 de26 sv26 hu17 da12
+normativa	it43 ca42 es40
+normativas	es24
+normative	en31 it28 ro27
+normatives	ca26
+normativi	it23
+normativni	cs16
+normativo	it37 es34 pt28
+normatizacao	pt13
+normatore	it12
+normatyw	pl12
+normatywny	pl26
+normaund	nrf4
+normaundie	xno4 nrf4 fro4
+normaunds	xno4
+normaux	fr29
+normazif	lld4
+norme	it47 fr42 af35 eo35 sl29 ro28 pl13
+norme juridique temporaire	fr12
+normele	ro30
+normelor	ro28
+normen	de40 nl33 sv27 da25 no24
+normendie	frm4 fro4
+normer	sv30 da29 no28
+normert	no21
+normes	ca36 fr34
+normezim	sq22
+normh	ium4
+normh ziu	ium4
+normi	fi40 es26
+normico	es3
+normie	es26 fr26 pl25
+normien	fi26
+normieren	de26
+normigo	eo35
+normik	pl12
+normina	mrw4
+normit	fi34
+normitus	fi26
+normo	eo35 fi26 io4 oc4
+normoal	stq4
+normografo	it26
+normoru	kl4
+normos	lt33
+normowac	pl3
+normu	lv36 sk26 cs25 lt21 kl4
+normunds	lv30
+normwidrig	de12
+normy	sk43 pl33 cs31
+normye	txb3
+norn	is38 enm4 txg4
+nornega	gl22
+nornen	enm4
+nornica	pl26
+nornik	pl26 cs13
+nornik lakowy	pl3
+nornin	is24
+nornir	is24
+nornordeste	es26
+nornoreste	es12
+nornoroeste	es26
+nornorueste	es12
+noro	lt31 sl31 fi28 ja26 aji4 rmy4
+noroan	tao4
+norobilim	tr3
+noroc	ro48
+noroc chior	ro12
+noroccidental	es26
+noroccidente	es26
+norocoasa	ro13
+norocos	ro38
+norocosi	ro14
+norocul	ro33
+norod	csb3 szl3
+norodny	csb3
+norodowi	csb3
+norodowosc	szl3
+norodowy	szl3
+noroec	oc3
+noroeste	es40 pt40 gl35 ast4
+noroi	ro39 ja12
+norois	fr26
+norok	sk12 aot4
+norolog	tr3
+noroloji	tr22
+norolojik	tr25
+norolong	su4
+norom	ctg4 rhg4
+noron	tr19
+noronepikki	fi12
+noronha	pt25
+noroplastisite	tr3
+noropsikoloji	tr3
+nororiental	es26
+nororiente	es26
+noros	ro12
+noroshi	ja26
+norost	sl35
+norosti	sl25
+norou	ja12
+norouague	xno4 nrf4
+norovirus	fi30 es26 de26 nl26 ro12 tr3
+norowe	mi4
+norowirus	pl12
+noroz	zza4
+norozilik	uz35
+norpa	sv26
+norphelin	lou4
+norponiente	es26
+norqc	ium4
+norr	sv45
+norra	sv38 et35 fo4 vro4
+norra amerika	sv12
+norra cypern	sv12
+norra halvklotet	sv12
+norra ishavet	sv12
+norra keel	et35
+norra kronan	sv12
+norra meri	et35
+norra polcirkeln	sv12
+norrada	gl35
+norraen	is15
+norraena	is33
+norraenar	is11
+norraenir	is12
+norraenn	is19
+norraenna	is16
+norraenni	is14
+norraent	is15
+norraenu	is22
+norraenum	is17
+norrag	gd4
+norralane	et35
+norrbotten	sv32
+norrbottens	sv28
+norrby	sv23
+norre	da18
+norrebro	da21
+norrebrogade	da14
+norregaard	da11
+norregade	da10
+norreis	enm4
+norrene	enm4
+norreno	it26 pt12
+norreport	da10
+norresundby	da13
+norrgaende	sv14
+norrice	fro4
+norrie	en25 sco4
+norris	en36 is26 sl26 ro25 ms25 hu25 da24 pt23 de23 sv23 id23 fr22 no22 vi22
+norriture	fro4
+norrkoping	sv22
+norrkopings	sv15
+norrland	sv44
+norrlands	sv28
+norrlandsk	sv8
+norrlandska	sv13
+norrlanningar	sv9
+norrmalm	sv32
+norrmalmstorgssyndrom	sv12
+norrman	sv34
+norrmannen	sv11
+norrois	fr26 fro4
+norron	no20 sv13
+norrona	sv13 non3
+norrone	no11
+norront	no24 da3 nn3 fo3
+norront mal	non3
+norronur	fo3
+norrowegian leid	sco4
+norrowey	sco4
+norrsken	sv32
+norrtalje	sv16
+norrut	sv42
+norrveeje	ksh4
+norrweeje	ksh4
+norrwehjesch	ksh4
+nors	lt62 nl26 sv26 tr12
+nors ir	lt12
+norsce	lfn4
+norse	en32 ms23
+norseria	es3
+norshida	mrw4
+norsk	no60 da45 sv42 is30 nn4
+norska	sv46 is45 cs29 sk16
+norska havet	sv12
+norskahavid	fo3
+norskama	et35
+norske	no50 da33 sv22 cs13
+norske more	cs3 sk3
+norskehavet	no35 da12 nn4
+norskekysten	no23
+norsken	no23
+norskfodte	no10
+norski	is26
+norskir	is24
+norskisut	iu4 kl4
+norsko	cs40 sk25
+norskra	is26
+norskri	is23
+norskt	sv25 no23 is23 fo4
+norsku	is33 cs30 sk16
+norskum	is28
+norskur	is36 fo4
+norsky	cs24 sk22
+norsore	gur4
+norssi	fi26
+norstina	cs13
+norsu	fi32
+norsulintu	fi12
+norsunajaja	fi12
+norsunluinen	fi26
+norsunluu	fi26
+norsunluunvalkoinen	fi26
+norsunluurannikko	fi26
+norsunluurannikon tasavalta	fi12
+norsunluutorni	fi26
+norsunnahka	fi12
+norsutauti	fi12
+nort	aig4 fro4 pap4 sco4 gul4 csb3
+nortada	gl35 pt26
+nortasun	eu35
+nortasuna	eu35
+norte	pt54 es52 gl35 tl34 en28 nl25 ca24 an4 ast4 cbk4 war4 trc3
+norte americano	pt3
+norte coreana	pt3
+norte coreano	pt3
+norte da africa	pt3
+norte de africa	gl22 pt3
+norte xeografico	gl22
+norteamerica	es25 gl22 ast3
+norteamericana	es30 ast4
+norteamericanas	es25
+norteamericano	es41
+norteamericanos	es29
+norteamericanu	ast4
+nortello	gl35
+nortelrie	enm4
+nortena	es19
+nortenho	pt26
+norteno	es19
+nortesantandereano	es12
+north	en53 tl36 is32 ms32 nl31 sv30 no30 da30 id30 fi30 sk29 pt29 ko29 ta29
+north america	ig35 gaz4
+north americae	sco4
+north carolina	de12 tr12 nl12 da12 sco4
+north dakota	de12 tr12 da12
+north est	kw3
+north korea	lmo4 nd4 pam4 sco4
+north sea	sco4
+north west	kw3
+north york	fr12
+northampton	en35 no21
+northan teritrii	pih4
+northanhymbre	ang3
+northar	osx4
+northbridge	de26
+northdael	ang3
+northeast	en41 ang3
+northeim	de23
+northern	en48 tl30 is28 lv25 no22 sv22 fa22 id22 ko22 ca21 da21 vi20
+northern america	tl12
+northern mariana islands	so35 tl12 ak4 luo4 naq4 nd4 pam4
+northern territory	de12 id12 sv12 da12 pam4
+northeweard	ang3
+northhalva	odt4
+northhamtun	ang3
+northhealf	ang3
+northhumbre	enm4
+northmann	mga4
+northonblonde	fro4
+northren cyprus	sco4
+northren ireland	sco4
+northren irland	sco4
+northren mariana islands	sco4
+northsae	ang3
+northug	no28
+northumberland	en33 fr26 fi26
+northumberlond	enm4
+northumbrien	de26 da12
+northwast territories	sco4
+northwealas	ang3
+northweg	ang3
+northwest airlines	de12
+northwest territories	id12 vi12 tr12 nl12 sv12 da12 pam4
+northwestern	en38 is25
+norti di afrika	kea3
+norti di merka	kea4
+nortista	pt26
+norton	en38 ms29 sl26 ro26 hu26 vi25 id25 nl24 is24 pt24 no23 da23 sv23 es22
+nortriptyliini	fi26
+nortriptylin	cs12
+nortsee	dum4
+nortti	fi23
+nortumbria	pl26 pt13 es12
+nortura	no24
+norturen	enm4
+nortˈi	aiw4
+noru	lt32 ja12 nmg4 vai4
+noru war	txb3
+norua	fi12
+norue	rar3
+noruec	ca38
+noruecan	nci3
+noruechi	pap4
+noruecs	ca25
+noruega	ca43 es40 pt39 gl35 an4 ast4 nch4 nhn4 gn4 kea4 lld4 lad4 qu4 seh4
+noruegane'e	gn3
+noruego	es34
+noruegotlahtolli	nhn4
+noruegotlajtoli	nch4
+noruegu	ast4
+noruegues	gl22 pt22
+norueguesa	pt33
+norul	ro24
+norul lui oort	ro12
+norus	lt31
+noruveji	rn4
+noruwego	tl12
+norvasund	fo3 non3
+norvec	tr27 az22
+norvec denizi	tr3
+norvec dənizi	az35
+norvecce	tr3
+norvecistan	ku35
+norvecli	tr20
+norvedje	wa4
+norvedjin	wa4
+norveegii	krl4
+norveej	khq4 ses4 twq4 dje4
+norveg	hu32
+norveg tenger	hu3
+norvega	eo35 ia4
+norvega lingvo	eo35
+norvega maro	eo35
+norvegas	lt30
+norvege	fr28 lt3 frp3
+norvegeg	br4
+norvegese	it36
+norveggia	scn4
+norvegia	ro43 it40 eu35 la35 hu23 br4 co4 io4 izh4 ia4 ie4 src4 nov4 pms4
+norvegiaban	hu11
+norvegiai	hu3
+norvegiais	rm4
+norvegiako itsasoa	eu35
+norvegian	ro37 ia4
+norvegiana	ro22 ca12
+norvegianca	ro3
+norvegiano	ia4
+norvegiar	eu35
+norvegiei	ro27
+norvegien	fr23 xno3
+norvegience	ro12
+norvegiene	ro25
+norvegieni	ro31
+norvegienne	fr20
+norvegiens	fr9
+norvegiera	eu35
+norvegiete	lv3
+norvegii	vep4
+norvegij	liv3
+norvegija	lt41 lv25
+norvegijas	lv20
+norvegijoje	lt34
+norvegijos	lt36
+norvegijos jura	lt12
+norvegiju	lv16
+norvegino	eo35
+norvegio	eo35
+norvegis	lv3
+norvegiya	uz35 crh4 gag4
+norvegiya denizi	uz35
+norvegja	mt22
+norvegje	fur4
+norvegji	sq35
+norvegjia	sq35
+norveglingva	eo35
+norvegmo	liv3
+norvego	eo35
+norvegophone	fr3
+norvegu	lv29 lt19
+norvegu jura	lv3
+norvegu kalba	lt3
+norvegu valoda	lv3
+norvegujo	eo35
+norveg·e	frp4
+norvegǝ	mua4
+norveja	vec4
+norvejiya	rmy4
+norves	kw4
+norvescina	sl17
+norveska	sr27 hr27 bs27 sl26
+norveske	sl14
+norveskega	sl13
+norveskem	sl16
+norveski	sr23 hr23 bs23 sl15
+norvesko	sl14
+norvesko more	sr3 hr3 bs3
+norvesko morje	sl3
+norvexa	lij3
+norvez	mfe4
+norvezan	sl3
+norvezanin	sr3 hr3 bs3
+norvezanka	sr3 hr3 bs3 sl3
+norvezi	sg3
+norvezianina	mg35
+norvezy	mg35
+norviegii	olo4
+norvys	kw4
+norwa	ff4
+norwaeg	li3
+norwage	wae3
+norway	en42 no38 ms36 tl35 da25 sv22 ilo4 luo4 pam4 sn4
+norway nutome	ee4
+norwe	sw35 ha35 asa4 ebu4 guz4 kam4 ki4 lag4 luy4 jmc4 kde4 mas4 rof4 rwk4
+norwec	ku35 diq3
+norweci	ku22
+norweege	gsw4
+norweeger	lb4
+norweegerin	lb4
+norweegesch	lb4
+norweej	wo4
+norwees	ff4 fuc4 wo4
+norweg	pl26
+norweg denzi	tk22
+norwega	tl12 hil4
+norwegatlan	nhn4
+norwegen	de42 nds4 lb4 pdc4 gsw4
+norweger	de35
+norwegerin	de26
+norwegesch	bar3
+norwegia	pl39 id38 ms21 jv4
+norwegian	en40 no36 da27 fi26 is25 sv23 tl22
+norwegii	pl32
+norwegisch	de30
+norwegische	de24
+norwegischen	de25
+norwegischsprachig	de12
+norwegischsprachlich	de12
+norwegischsprechend	de12
+norwegiya	tk22
+norwegn	bar4
+norwego	tl12
+norwegsche spraak	nds4
+norwegscina	dsb3 hsb3
+norwegska	dsb4 hsb4
+norwei	sw35 na4
+norweie	fro4
+norweji	ckb3
+norwes	wa3
+norweski	pl35
+norwesko	csb3
+norweste	tl12
+norwey	so35 enm4
+norwezce	tk22
+norwezka	pl13
+norwi	mer4
+norwich	en37 no27 da26 ms23
+norwigai	prg3
+norwood	en32 ms21 tl21
+norwy	cy35
+norwyeg	cy35
+norwygijo	szl4
+norylsk	pl12
+norymberga	pl26
+norzh	br4
+norzh brabant	br4
+norzh dakota	br4
+norzhamerika	br4
+norzhkorea	br4
+oafgoot	pdt4
+oaft	pdt4
+oafte	stq4
+oafters	stq4
+rup	ro27 lv20 vi18 jra4 rom4 ii4 tpi4 rmy4 fy3
+rupa	ms50 id46 sr41 hr41 bs41 en25 ro15 ace4 ilo4 jv4 mak4 mdr4 kaw3
+rupa boleh berubah, tabiat dibawa mati	id12
+rupa boleh diubah, tabiat dibawa mati	ms12
+rupabaga	ban4
+rupachina	qvi4
+rupacʉ	xnb4
+rupahu	mi3
+rupai	mak3 phl3
+rupak	ilo4
+rupaku	mi3
+rupalo	rom4 rmy4
+rupama	mak4
+rupan antu	arn3
+rupan antv	arn4
+rupana	qvi4
+rupanya	id48 ms40
+rupapa	mi3
+rupas	ckv4
+rupatella	fi29
+rupattelu	fi26
+rupawan	id34 ms30
+rupawidya	ban4
+rupcic	hr3
+rupe	ro42 it32 lv3 nrf3
+rupe logodna	ro12
+rupe re india	sn4
+rupea	fi27 ro24
+rupeaa	fi28
+rupee	ms34 id32 en30 fi26 vi23
+rupee an do	vi3
+rupee india	id12 ms12
+rupehu	ty3
+rupejas	lv22
+rupejo	lt17
+rupeke	mi3
+rupel	sl26 ku22 de14
+rupelhaft	de13
+rupelli	nay4
+rupem	lv17
+ruperaal	et22
+rupere	ro25 bnp4
+ruperea	ro28
+rupert	en36 ro27 sl26 is26 de26 nl25 hu25 tl24 it24 fr23 vi23 pt23 ms23 es22
+rupertus	la35
+rupes	la35 lv21
+rupes alba	la35
+rupesciai	lt14
+rupesciu	lt21
+rupescius	lt13
+rupesi	fi28
+rupesin	fi28
+rupesti	lt16
+rupestis	lt19
+rupestre	it26
+rupestres	ca23
+rupeti	lt12
+rupeties	lv19
+rupex	la35
+rupf	gsw4
+rupfen	de26
+rupha	qu4
+ruphariy	qu4
+ruphay	qu4
+ruphay killa	qu4
+ruphay mit'a	qu4
+ruphaymit'a	qu4
+rupi	no29 fi26 lt23 tr12 nn4 izh4 gun4 mi3
+rupi india	bas3
+rupi ti orileede indina	yo22
+rupi ti orilɛede indina	yo35
+rupi uhindi	tzm3
+rupi wa inde	lu4
+rupi ya indɛ	ln4
+rupi ya ɛndia	ewo4
+rupi yase indiya	nd4
+rupia	sw35 gl35 es26 pt26 it26 pl26 fi26 ca26 sk12 ast4 hu3 is3
+rupia indiana	pt12 it12 seh3
+rupia indianu	kea4
+rupia indica	rm4
+rupia indonaisa	rm4
+rupia indoneziu	kea4
+rupia indyjska	pl12
+rupia ya india	asa4 ebu4 guz4 kam4 luo4 luy4 jmc4 kde4 mer4 rwk4 dav4 vun4 lag3
+rupiah	id37 ms23
+rupiah indonesia	cy35 id12 vi12 ms12
+rupiah indonesiane	fur4
+rupiah indonesianis	fur4
+rupiba	lv3
+rupicapra	it26
+rupicapra rupicapra	la35 es12 it12 an4 oc4
+rupie	de26 cs26 ro12 io4
+rupie indiane	fur4
+rupigi	lv30
+rupigs	lv19
+rupigums	lv3
+rupii enndo	ff4
+rupii ti ennde	sg3
+rupii yati end	dyo4
+rupiis indianis	fur4
+rupija	sr12 hr12 bs12 lt12 sl12
+rupik	kek4
+rupikonna	fi26
+rupinames	lt13
+rupinasi	lt22
+rupinosi	lt20
+rupinsis	lt14
+rupintis	lt25
+rupintojas	lt12
+rupio	eo35
+rupisammakko	fi26
+rupiya ey'ebuyindi	lg3
+rupiya ya buyindi	xog4
+rupiya ya india	cgg4 nyn4
+rupja	lv24
+rupji	lv30
+rupjiba	lv3
+rupjmaize	lv12
+rupjs	lv21
+rupju	lv12
+rupjums	lv12
+rupla	fi34 is31
+rupnica	lv29
+rupnicas	lv22
+rupnicu	lv17
+rupnieciba	lv26
+rupniecibas	lv22
+rupnieciska	lv12
+rupnieciska revolucija	lv3
+rupnieciskas	lv13
+rupnieciski	lv13
+rupniecisko	lv13
+rupnieks	lv3
+rupnout	cs26
+rupok	bcl4
+rupor	uz35 crh4
+ruporas	lt12
+rupos	ku22
+ruppai	mak3
+ruppe	it23
+ruppere	yol4
+ruppig	de26
+rupprecht	de28
+ruppu	scn4 vot3
+ruprecht	de25
+rups	nl34 lv12 ltg4
+rupsad	smn3 se3
+rupsband	nl26
+rupsen	nl22
+rupsu	fi26
+rupt	ro44 fr26
+rupta	ro15
+ruptar	io4
+rupte	ro28
+rupto furto	io3
+ruptofurtero	io4
+ruptofurtisto	io4
+ruptor	la35
+ruptur	sv26
+ruptura	es41 pt38 la35 ca31 ro25 ia4
+rupture	fr44 en33
+rupture de barrage	fr12
+rupture de contrat	fr12
+ruptures	en25 fr24
+ruptus	la35
+rupu	arn3
+rupucs	ltg4
+rupuku	chk4
+rupuna	klw4
+rupuni	rom4
+rupuno	rom4 rmy4
+rupusakki	fi26
+ruput	mel4
+rupuze	lt3
+rupwurupw	pon4
+rupya	tl12
+sgd	lt27
+sǝr amerika ma laŋne	mua4
+sǝr anglofoŋ	mua4
+sǝr arabiya	mua4
+sǝr arabiya ma taini	mua4
+sǝr dominik ma lii	mua4
+sǝr egypt	mua4
+sǝr eritre	mua4
+sǝr fiji	mua4
+sǝr finland	mua4
+sǝr gibraltar	mua4
+sǝr grek	mua4
+sǝr groenland	mua4
+sǝr guine	mua4
+sǝr guyana ma franssǝ	mua4
+sǝr gwadeloupǝ	mua4
+sǝr haiti	mua4
+sǝr helena	mua4
+sǝr honduras	mua4
+sǝr indǝ	mua4
+sǝr ireland	mua4
+sǝr island	mua4
+sǝr israel	mua4
+sǝr kenya	mua4
+sǝr kiribati	mua4
+sǝr kongo ma dii ne zair	mua4
+sǝr kore fah sǝŋ	mua4
+sǝr kore nekǝsǝŋ	mua4
+sǝr kowait	mua4
+sǝr kristof ne nievǝ	mua4
+sǝr lanka	mua4
+sǝr laos	mua4
+sǝr lesotho	mua4
+sǝr lucia	mua4
+sǝr luxemburg	mua4
+sǝr ma kasǝŋ	mua4
+sǝr malawi	mua4
+sǝr mali	mua4
+sǝr malouniya ma laŋne	mua4
+sǝr malta	mua4
+sǝr maria ma laŋne	mua4
+sǝr marino	mua4
+sǝr marshall ma laŋne	mua4
+sǝr mauricǝ	mua4
+sǝr montserrat	mua4
+sǝr myanmar	mua4
+sǝr nauru	mua4
+sǝr nepal	mua4
+sǝr niger	mua4
+sǝr palau	mua4
+sǝr palestiniya	mua4
+sǝr panama	mua4
+sǝr polynesiya ma franssǝ	mua4
+sǝr portugal	mua4
+sǝr reunion	mua4
+sǝr salomon ma laŋne	mua4
+sǝr salvador	mua4
+sǝr samoa	mua4
+sǝr sued	mua4
+sǝr surinam	mua4
+sǝr swaziland	mua4
+sǝr swiss	mua4
+sǝr syek	mua4
+sǝr togo	mua4
+sǝr tokelau	mua4
+sǝr tonga	mua4
+sǝr tuvalu	mua4
+sǝr vanuatu	mua4
+sǝr venezuela	mua4
+sǝr vietnam	mua4
+sǝr vinceŋ ne grenadiŋ	mua4
+txo	bbl4 ce4 inh4
+txob	mww4
+txobe	kea4
+txofer	eu35
+txog saw	mww4
+txoj	mww4
+txoj kev hlub	mww4
+txoj kev ntseeg	mww4
+txoj kev txhais lus	mww4
+txoj sia	mww4
+txoko	eu35
+txokolate	eu35
+txokolate esnea	eu35
+txokota	kea3
+txolarre	eu35
+txoloma	eu35
+txomada	kea4
+txomin	eu35
+txon	kea4
+txoob	mww4
+txoom	mww4
+txopa	eu35
+txopelar	pt12
+txora	kea4
+txore	kea4
+txori	eu35
+txori izugarri	eu22
+txorimalo	eu35
+txorrota	eu35
+txoru	kea4
+txotx	eu35
+tɛ⁴³	aou4
+tʊm²⁴	zyg4
+tʊm²⁴ɕa²⁴	zyg4
+tʊmʊn	orh4
+ujchi	poi4
+xo crat	vi3
+xo cung	vi3
+xo cung rai rac	vi3
+xo da	vi3
+xo dest finen	zza4
+xo dom	vi3
+xo gan	vi3
+xo kaste	et22
+xo kastike	fi3
+xo lo mon	vi3
+xo ma li	vi3
+xo na go ra	vi3
+xo nat	vi3
+xo pha	vi3
+xo phi a	vi3
+xo pho ni a	vi3
+xo so	vi3
+xo thom	vi3
+xo un	vi3
+xo viet	vi3
+xo viet toi cao	vi3
+xo virnayis	zza3
+xo vua dong mach	vi3
+ypa	gn4
+ypa'u	gn3
+ypac	lt43
+ypatinga	lt36
+ypatingai	lt46
+ypatingas	lt46
+ypatingasis	lt27
+ypatingi	lt31
+ypatingo	lt34
+ypatingos	lt31
+ypatingu	lt26
+ypatingus	lt27
+ypatumai	lt31
+ypatumu	lt14
+ypatumus	lt28
+ypatus	lt12
+ypatybe	lt13
+ypatybes	lt27
+ypatybiu	lt16
+ɔŋ¹	bwx4
+əqrabaliq	az35
+əqrəb	az35 azb4
+ɲɵːmə˘r	kca4
+ʒamutro	rom4
+διψα	el38 grc4
+διψακος	grc4
+διψασμενος	el12
+διψαω	el31 grc4
+διψηρος	grc4
+διψιος	grc4
+ιακωβ	el35 grc4
+ιακωβος	el12 grc4
+ιακωβοσ	el25
+ιακωβου	el24
+μυτεσ	el25
+μυτη	el46
+μυτη πενας	el12
+μυτησ	el24
+μυτιληνη	el41 grc4
+μυτιληνησ	el29
+μυτοτσιμπιδο	el12
+σπειρα	el35 grc4
+σπειραια	grc4
+σπειραμα	grc4
+σπειρειν	el12
+σπειρι του κακαο	el12
+σπειροειδες κλιμακοστασιο	el12
+σπειροειδης	el12
+σπειρον	grc4
+σπειρω	grc4
+σπειρωμα	el12
+σπεκουλατωρ	grc4
+σπελεθος	grc4
+σπενσερ	el27
+σπεος	grc4
+σπερμα	el38 grc4
+σπερματοζωαριο	el12
+σπερματοσ	el24
+σπερνω	el12
+σπερχω	grc4
+σπεσιαλ	el26
+σπετσεσ	el25
+σπευδε βραδεως	el12 grc4
+σπευδω	el12 grc4
+σπευστικος	grc4
+χoʂɑn	cng4
+алча	ky35
+алчен	mk27 bg12
+алчер	os4
+алчи	os4
+алчност	bg34 mk31
+алчноста	mk23
+алчността	bg23
+алчность	ru30
+алчныи	ru26
+алчуур	mn35
+алчӏвы	abq4
+воцариться	ru26
+воцат	be35
+воцци	ani4
+гак	uk32 ru28
+гаки	mk29 evn4 gld4
+гакикес	dar4
+гаките	mk27
+гакички	mk26
+гаккы	krc4
+гакон	mk12
+гаконик	mk12
+гакрәп	tt4
+гакта	gld4 oaa4
+гаківка	uk12
+ев	ru12 rmy4
+зжирати	uk12
+ичу	tab4
+ичунь	ru12
+кът	bg40
+кътам	bg12
+кътник	bg12
+къто	cu4 orv4
+кътче	bg23
+лѣвъ	cu4 orv4
+мэс засал	mn35
+мэс засалч	mn35
+мэскэу	ady4
+мэспиэн	dlg4
+мэсэкъатын	ady4
+урэ	evn4 gld4
+урэды	evn4
+урэкчэн	eve4
+урэкэн	evn4
+урэлды	evn4
+урэлдэн	eve4
+урэлдэри	eve4
+урэури	gld4
+урэх	mn35
+урэшце	be35
+ушв	tab4
+хлѧбь	cu4
+хуьиаьр	udi4
+хуьр	lez4
+хуьрс	ttt4
+хуьрсек	jdt4
+хуьруьн маиишат	lez4
+хуьруьн нуькi	lez4
+хуьшрекан	lez4
+хыбж псыутх	kbd4
+хыбзу	ady4
+цер	av4
+церiи	uk12
+цера	myv4 mdf4
+церада	mk26 sr12
+цераз	be35
+церам	be35
+церанть церазо	myv4
+церата	uk12
+церг	ce4 xal4
+цергаш иохка	ce4
+цергиин лор	ce4
+церд	xal4
+церебрална парализа	sr12 bg12 mk12
+церебральнии параліч	uk12
+церебральныи паралич	ru12
+цереброваскулярныи	ru12
+цереброспинальная жидкость	ru12
+церек	sr12
+церекати	sr12
+церемониален	bg12
+церемониалмаистор	bg12
+церемонии	ru33 mk24 bg24
+церемониимеистер	ru26
+церемониться	ru27
+церемонию	ru28
+церемония	bg43 ru42
+церемонията	bg32
+церемонија	mk41 sr12
+церемонијален	mk26
+церемонијална	mk23
+церемонијата	mk32
+церемонію	uk26
+церемонія	uk42
+церемоніі	uk32
+церер	ady4 xal4
+церера	kk35 ky35 tk35 ru26 uk26 sr12 bg12 abq4 ab4 av4 ba4 ce4 cv4 dar4
+церерэ	kbd4
+церерӕ	os4
+цереус	ru12 uk12
+цери	mn35 cv4 mok4
+церии	kk35 uz35 tg35 ru26 bg12 kpv4 os4
+цериум	mk26
+церијум	sr12
+церква	uk50 ru26 rsk4
+церква ісуса христа святих останніх днів	uk12
+церквах	uk25
+церквеи	ru29
+церкви	uk42 ru39
+церквою	uk29
+церкву	uk36
+церкві	uk36
+церков	uk34 rue4
+церковная латынь	ru12
+церковная служба	ru12
+церковни	rsk4
+церковнии	uk26
+церковник	ru26
+церковних	uk27
+церковного	uk27 ru26
+церковное государство	ru12
+церковнои	ru28
+церковнославянскии	ru26
+церковнославянскии язык	ru12
+церковнослов'янськии	uk26
+церковнослужитель	ru26
+церковноі	uk25
+церковные	ru26
+церковныи гимн	ru12
+церковных	ru27
+церковні	uk28
+церковь	ru48 bxr4
+церковь адвентистов седьмого дня	ru12
+церковь иисуса христа святых последних днеи	ru12
+церковью	ru28
+церкс і каикас	be35
+церкы	mrj4
+церматт	ru26
+церн	be35
+церовача	sr12
+церопегия	ru12
+церрик	sia4
+цертификат	sr12
+церувати	uk12
+церуза	rue4
+церцис европеискии	ru12
+церцис європеиськии	uk12
+церці	be35
+церыне	myv4
+церьков	rue4
+церя	bg12
+церіи	uk26
+шип	ru32 uk26 sr12 bg12
+шипа	kk35
+шипагер	kk35
+шипажаи	kk35
+шипак	sr12 rsk4
+шипамаи	kk35
+шипение	ru29
+шипер	mdf4
+шипеть	ru26
+шипинка	mk26
+шипка	bg42 mk33 sr12
+шипки	mk24
+шиповник	ru30
+шиппак	tg35
+шипперить	ru12
+шиптарски	sr12
+шипучии	ru26
+шипшина	uk32
+шипъкъ	cu4
+шипящ	bg12
+шипящии	ru26
+шипіти	uk26
+ягаан	bua4 tyv4
+ягаан жүржлэг	mn35
+ягаан өнгө	mn35
+ягада	be35
+ягадзіца	be35
+яганэсбург	be35
+іэил	be35
+ғубор	tg35
+ғуборкаш	tg35
+ջեր	xcl4
+ջերանիմ	xcl4
+ջերմ	hy35 xcl4
+ջերմագոլ	xcl4
+ջերմային էներգիա	hy35
+ջերմանալ	hy35
+ջերմաչափ	hy35
+ջերմաստիճան	hy35
+ջերմաքարշ	hy35
+ջերմն	xcl4
+ջերմնեակ	xcl4
+ջերմոլորտ	hy35
+ջերմոց	hy35
+ջերմոցային գազ	hy35
+ջերմութիւն	xcl4
+ջերմություն	hy35
+ջերսի	hy35
+տիվ	hy35
+տիվիթ	hy35
+փչակ	hy35
+փչանալ	hy35
+փչացած	hy35
+փչացնել	hy35
+փչացում	hy35
+למעבר	he30
+למעגל	he27
+למעורבות	he26
+למעט	he36
+למעין	he27
+למעלה	he54
+למעמד	he31
+למען	he53
+למען השם	he12
+למעןהשם	yi4
+למענה	he28
+למענו	he27
+למענך	he28
+למעצר	he30
+למערב	he30
+למערך	he26
+למערכה	he27
+למערכות	he29
+למערכת	he36
+למעשה	he54 yi4
+למעשי	he26
+למעשים	he27
+נפנה	he26
+נפנף	he26
+שעא	arc4
+ببك	ota4
+تثق	ar31
+تثقيف	ar34
+تساءل	ar35 apc4 ajp4
+تساءلت	ar25
+تسار	ar26 fa12 ur12
+تسارع	ar37
+تسارع نبضات القلب	ar12
+تساعد	ar38
+تساعدك	ar29
+تساعدنا	ar26
+تساعده	ar27
+تسافد	ar12
+تسافر	ar30
+تساقط	ar40
+تساقط ثلوج	ar12
+تسال	ar36 aeb4
+تسالني	ar28
+تسالونيك	fa12
+تساليا	ota4
+تسامح	ar35
+تسامي	ar26
+تساهم	ar32
+تساو	ar26
+تساو نووي	ar12
+تساوق	ar12
+تساولات	ar28
+تساوي	fa42 ar32
+تساں	skr4
+تۇز	ug35
+تۇز بوتۇلكيسي	ug35
+تۇز دۆۋيسي	ug35
+تۇز دۇغي	ug35
+تۇز رەۋەنديسي	ug35
+تۇز ساناييتي	ug35
+تۇز سۈيي	ug35
+تۇز قيراۋسي	ug35
+تۇز قۇدۇقي	ug35
+تۇز كاندۇكليري	ug35
+تۇز كيسلاتاسي	ug35
+تۇز كۆلي	ug35
+تۇز كۆۋرۈكي	ug35
+تۇز كېني	ug35
+تۇز ميقداري	ug35
+تۇز ييشلەپچيقيريش كارخانيسي	ug35
+تۇز يۇچاستكيسي	ug35
+تۇز چيقيديغان كۆل	ug35
+تۇزاق	ug35
+تۇزاق قۇرماق	ug35
+تۇزاققا دەسسەتمەك	ug35
+تۇزاققا چۈشمەك	ug35
+تۇزخانا	ug35
+تۇزدا قورۇلغان كاۋاۋيچين	ug35
+تۇزدين شەكيللەنگەن تۇپراق	ug35
+تۇزسيز	ug35
+تۇزسيز سۇ	ug35
+تۇزسيز ۋە تەمسيز	ug35
+تۇزسيزلاشتۇرۇش	ug35
+تۇزكور	ug35
+تۇزلانغان	ug35
+تۇزلانغان بېليق	ug35
+تۇزلانغان سەي	ug35
+تۇزلانغان كالا گۆشي	ug35
+تۇزلانغان، چيلانغان	ug35
+تۇزلاپ تەييارليماق	ug35
+تۇزلۇق	ug35
+تۇزلۇق سۇ	ug35
+تۇزلۇق سەي	ug35
+تۇزلۇق كۆل	ug35
+تۇزلۇق ھەم قېريق	ug35
+تۇزلۇقراق	ug35
+تۇزلۇقلۇق	ug35
+تۇزي كەم	ug35
+تۇزۇ ميلليتي	ug35
+تۇزۇماق	ug35
+دژبرويي	fa12
+رمي	ar36 ur24 fa22 arz4 acw4 ary4 ajp4
+رمي الجله	ar12
+رميز	ur24
+رميش	ur26
+رميكس	fa12
+رميم	ar26
+رميه	ar32
+رميه تماس	ar12
+رميه حره	ar12
+رميه ساحقه	ar12
+شگر	pa35 ur24
+شگرد	fa32
+شگرف	fa34
+شگرفي	fa23
+شێو	ckb4
+شێوە	ckb4
+شێوەزار	ckb4
+عتيج	afb4
+عتيق	ar36 ur30 fa26 arz4 ota4
+عتيقه	fa36
+عتيقہ	ur21
+كفت	ar26
+كفتا	apc4
+كفتار	fa36
+كفتاں	pa35
+كفتر	fa34 fa-AF4
+كفته	ar26 acw4 ary4
+كفتيره	apd4
+لٹر	ur21
+لٹريچر	ur28
+مو تراش	ur12
+مو مشكله	acw4
+هنګامه	ps35
+هنګري	ps35
+ورط	ar27
+ورطه	fa30
+ܛܝܝܐ	syc4
+ܡܦܚܠ	aii4
+ސެސެލް	dv4
+आआफ्नो	ne35
+इश्क	hi36
+इश्क़	hi45
+इश्तहार	hi12
+इश्तिक़ाक़	hi12
+इश्तिक़ाक़ियात	hi12
+इश्तिराक	hi12
+इश्माएल	hi12
+इश्मेयल	hi12
+इश्यू	hi23
+इश्वर	hi24
+इश्वा	hi12
+ओडोनाटा	hi12
+बिघडणे	mr35
+बिघडवणे	mr35
+मल्कियत	hi12
+मल्टी	hi27
+मल्टीप्लेक्स	hi21
+मल्टीमीडिया	hi32
+मल्ता	new4
+मल्दव	kru4
+मल्याळी	mr35
+मल्ल	sa4
+मल्ला	hi27
+मल्लाह	hi12
+मल्लिका	hi25
+मल्लिकार्जुन	hi22
+मल्हार	hi22
+मल्होत्रा	hi29
+मूग	mr35
+रखवा	hi21
+रखवाला	hi12
+रखवाली	hi25
+लसोथो	brx4
+लीर	hi12
+लीरा	hi12
+लीर्	cdm4
+शटल	hi12
+शटलकॉक	hi12
+আভিধানিক	bn23
+উচ্চ	bn54
+উচ্চ আলমানী	bn12
+উচ্চ গতির রেল	bn12
+উচ্চগতির রেল	bn12
+উচ্চতম	bn25
+উচ্চতর	bn32
+উচ্চতা	bn43 as4
+উচ্চতায়	bn30
+উচ্চতার	bn27
+উচ্চপদস্থ	bn29
+উচ্চবিত্ত	bn24
+উচ্চবিদ্যালয়	bn24
+উচ্চমাত্রার	bn25
+উচ্চমাধ্যমিক	bn26
+উচ্চমানের	bn27
+উচ্চশিক্ষা	bn31
+উচ্চশিক্ষার	bn28
+উচ্চশিক্ষিত	bn24
+উচ্চস্বরে	bn26
+উচ্চাভিলাষী	bn25
+উচ্চার	bn12
+উচ্চারণ	bn46
+উচ্চারণ করা	bn12
+উচ্চারণে	bn27
+উচ্চারণের	bn28
+উচ্চারন	bn25
+উচ্চারিত	bn30
+উচ্চাৰণ	as4
+উচ্চিংড়ে	bn26
+উচ্ছা	bn26
+উচ্ছৃঙ্খল	bn23
+উচ্ছে	bn26
+উচ্ছেদ	bn34
+উচ্ছেদের	bn29
+উচ্ছ্বসিত	bn24
+উচ্ছ্বাস	bn29
+উপগ্রহ	bn39
+উপগ্রহের	bn23
+ঐকান্তিক	bn23
+কবে	bn49
+বিরক্ত	bn47
+বিরক্তি	bn30
+বিরক্তিকর	bn34
+বিরক্তির	bn23
+বিরত	bn36
+বিরতি	bn34
+বিরতিতে	bn24
+বিরতির	bn30
+বিরদ্ধে	bn24
+বিরল	bn45
+বিরহ	bn23
+বিরাজ	bn34
+বিরাজমান	bn31
+বিরাট	bn38
+বিরানব্বই	bn26
+বিরাম	bn32
+বিরামঘড়ি	bn12
+বিরামপুর	bn26
+বিরামহীন	bn23
+বিরাশি	bn26
+বিরিয়ানি	bn29
+বিরিয়ানির	bn23
+বিরিয়ানী	bn29
+বিরুদ্ধ	bn26
+বিরুদ্ধে	bn59
+বিরুদ্ধেই	bn23
+বিরুদ্ধেও	bn26
+বিরূপ	bn32
+বিরোধ	bn33
+বিরোধিতা	bn47
+বিরোধিতায়	bn24
+বিরোধিতার	bn27
+বিরোধী	bn55
+বিরোধীতা	bn30
+বিরোধীদল	bn23
+বিরোধীদলীয়	bn30
+বিরোধীদলের	bn27
+বিরোধীদের	bn34
+বিরোধীরা	bn29
+বিরোধে	bn26
+বিরোধের	bn28
+বেক	bn28
+বেকন	bn33
+বেকসুর	bn26
+বেকামাইয়া	bn12
+বেকার	bn35
+বেকারত্ব	bn41
+বেকারত্বের	bn30
+বেকারদের	bn23
+বেকারি	bn34
+বেকারের	bn23
+বেকি	bn23
+বেকুব	bn27
+বেক্কল	bn31
+বেক্টেৰিয়া	as4
+সৰু	as4
+সৰু আই	as4
+সৰু জলহস্তী	as4
+সৰু টুকুৰা	as4
+সৰু বন্ধনী	as4
+ਅਬਖ਼ਾਜ਼ੀਆ	pa35
+ਗਿਨੀ	pa35
+ਗਿਨੀ ਦੀ ਖਾੜੀ	pa35
+ਗਿਨੀ ਬਿਸਾਉ	pa35
+ਦਾਰੂ	pa35
+ਧਰਤ	pa35
+ਧਰਤੀ	pa35
+ਧਰਤੀ ਵਿਗਿਆਨ	pa35
+ઉપેક્ષિત	gu35
+କୌଣସି	or4
+ବରଫ	or4
+பவனில்	ta26
+பவன்	ta32
+ఖగోళ శాస్త్రము	te35
+ఖగోళశాస్త్రజ్ఞుడు	te35
+బీథోవెన్	te35
+మృత సముద్రం	te35
+మృత సముద్రము	te35
+మృత్తిక	te35
+వాకట్టు	te35
+వాకిటిలెంక	te35
+వాకిలి	te35
+వాకిలితలుపు	te35
+వాక్పతి	te35
+వాక్యము	te35
+ನೂತನ	kn35
+ಮೋಡ	kn35
+ಮೋಡದ ಜೊತೆ ಮಳೆ	kn35
+ಮೋಡಿ	kn35
+ഗീവർഗീസ്	ml35
+ഫെർഗാന	ml35
+മോഹം	ml35
+മോഹിക്കുക	ml35
+വെപ്പാട്ടി	ml35
+വെപ്രാളം	ml35
+นิทรรศการ	th35
+นิทรา	th35
+นิทาน	th35
+นิทานชาวบ้าน	th35
+นิทานพื้นบ้าน	th35
+มุฮัมมัด	th35
+มุฮัร	th35
+มุฮัรรอม	th35
+ยาง	th35 cog4
+ยางพารา	th35
+ยางมะตอย	th35
+ยางรถ	th35
+ยางรถยนต์	th35
+ยางลบ	th35
+ยางล้อ	th35
+ยางัน	urk4
+ยางใน	th35
+ยางไม้	th35
+อคติ	th35
+เศาะ	th35
+ຊີວະ	lo35
+ຊີວະປະຫວັດ	lo35
+ຊີວະສາດ	lo35
+ຊີວັງ	lo35
+ຊີວັດ	lo35
+ຊີວາລັຍ	lo35
+ຊີວິດ	lo35
+ຕໍ່	lo35
+ຕໍ່ສູ້	lo35
+ຕໍ່ໄປ	lo35
+ຕໍ່ໆ	lo35
+ໄຮ່	lo35
+ངོམ་པོ	sip4
+ངོམས	sip4
+စံပယ်	my35
+ရခိုင်	my35 rki4
+ရခိုင်လူမျိုး	my35
+გმადლობ	ka35
+გმადლობთ	ka35
+გმადლობთ კარგად	ka35
+გმანავს	ka35
+ინშალლაჰ	ka35
+ሐጂስቤ	har4
+ሓምሊ	ti4
+ፓጎ ፓጎ	am35
+ᐊᑕᓃᑦ	iu4
+ល្ង	km35
+ល្ងង់	km35
+ល្ងង់ខ្លៅ	km35
+ល្ងាច	km35
+ល្ងីល្ងើ	km35
+ᦉᦠᦻ	khb4
+ᨸᩮᩢ᩠ᨯ	nod4
+かがわ	ja12
+はってんとじょうこく	ja12
+らいう	ja12
+ウルフ	ja37
+ウルフハウンド	ja12
+エタン	ja26
+カルガリー	ja26
+キマメ	ja12
+ゼロコロナ	ja12
+ダンケルク	ja26
+チープ	ja30
+ニウエ	ja26
+ハイチ	ja31
+ハイチェア	ja12
+ハイチ人	ja12
+ハイチ共和国	ja12
+ピック	ja35
+ピックアップ	ja39
+ピックアップトラック	ja12
+ピリカ	ain4
+ピリカ ワ	ain4
+マラボ	ja26
+マラボン	ja12
+㳅	yue35 hak35
+不特定多数	ja12
+中国本土	ja12
+中絶	ja35
+主題公園	yue35
+人生	ja52
+保母	ja28
+借金	ja43
+受信人	ja12
+呔夾	yue35
+咳	ja37 yue35 hak35
+唐河	yue35
+塵芥	ja26
+墰	yue35 hak35 ko12
+夜食	ja33
+実相	ja26
+岭	yue35 hak35
+工頭	wuu35
+帝王	ja35
+強調	ja42
+悪	ja48 vi12
+救贖	yue35
+敗残者	ja12
+断固とした	ja12
+新聞	ja49 yue35 nan35
+日に焼ける	ja12
+昇叙	ja26
+没	ja36 yue35 hak35
+泌乳	ja12
+灰の水曜日	ja12
+畳むこと	ja12
+硬化	ja35
+碘	yue35 hak35
+祈祷書	ja12
+神の王国	ja12
+算盤高い	ja12
+粕	yue35 hak35
+編年紀上	yue35
+編年紀下	yue35
+莎郎合思	xng4
+規律	ja35
+貉	yue35 hak35 ja26
+負債	ja38
+邆	yue35
+金鉱	ja28
+钃	yue35
+青瓦台	ja26
+鞋帶	yue35
+颀	yue35
+飛び立つ	ja29
+鱽	yue35
+ꀋꂓꀊꌱ	ii4
+ꅫꃀꌺ	ii4
+ꎐꁮꋠ	ii4
+ꑷ	ii4
+ꠜꠣꠔ	syl4
+ꦱꦏ	jv4
+ꭹꮆ	chr4
+걱	ko12
+노장	ko12
+대포밥	ko12
+래커	ko12
+매음굴	ko12
+모범	ko39
+발효 크림	ko12
+병상	ko35
+병에 걸리다	ko12
+본체	ko40
+샤를	ko12
+성취	ko40
+시지기움	ko12
+아인시타이늄	ko12
+워크래프트	ko22
+융자	ko33
+이바르	ko21
+전압	ko39
+정저우	ko12
+챙	ko34
+탄도	ko36
+판매대	ko12
+플래닛	ko26
+향참외	ko12
+ﺲﻳﺮﻴﺳ	ar12
+𐀃𐀞	gmy4
+𐀏𐀨𐀔𐀵	gmy4
+𐀲	gmy4
+𐌰𐌻𐌻𐌰𐌸𐍂𐍉	got4
+𐌰𐌻𐌻𐌰𐌽𐌰 𐌳𐌰𐌲	got4
+𐌰𐌻𐌻𐌰𐌽𐌳𐌾𐍉	got4
+𐌰𐌻𐌻𐌰𐍅𐌴𐍂𐌴𐌹	got4
+𐌰𐌻𐌻𐍃	got4
+𐌻𐌴𐍅	got4
+𐌻𐌴𐍅𐌾𐌰𐌽	got4
+𐡀𐡅𐡓𐡔𐡋𐡌	arc4
+𐨐𐨆𐨭𐨫	pgd4
+𐩨𐩧	xsa4
+𐭀𐭎𐭅𐭓𐭎𐭕𐭍	xpr4
+𐰖𐰀𐰽	otk4
+𐰘𐰃𐰼	otk4
+𒀚	sux4
+𗟘	txg4
+𘏏	txg4
+𘟌	txg4
+𣍋	vi12

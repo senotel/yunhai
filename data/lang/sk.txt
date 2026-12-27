@@ -1,0 +1,7719 @@
+1 ne-0h|nie1f|ne-b
+1 z-7|ten17
+1 správny0e|áno-d|no-c|hej-c|pár-7
+1 už1c|úplne08
+1 môcť1i|schopný-b|epocha-8|spolok-7
+1 a0k|s1j|i-5
+1 kráľovná2i|dáma2g|späť1e|nazad1e|zadný1c
+1 veľmi0e|byť-c
+1 dobre0r|dobrý0i|no2g|v poriadku1e|zdravý2d|servus89|súhlas16|áno-6|hej-6
+2 prísť0k|prichádzať0h
+2 rok0m|r-6
+1 to0n|no-h|tamten0h|ten0g|tá0e|ktorý0d|tamto0d|tamtá0d|ono-b
+1 ty0n|vy0g|ťa-e|ti-e|teba-e|tebe-e|tebou-e|tvoj-5
+1 ísť0p|chodiť0j
+1 človek0s|ľudia0r|osoba0m|ľudská bytosť-l|ľud0g
+1 hovoriť0p|povedať0o|rozprávať0d|hovorenie-7
+1 hore1f|na68
+1 byť0s|áno3e|no3c|hej3b|sú-5|si-4|sme-4|ste-4
+1 on0l|ona-8
+1 ona0f|jej0b
+1 ja0i|ma0h|mňa0h|môj-4
+1 myslieť1h|premýšľať1e|chýbať27|chcieť07
+1 mesiac0v|mes-5
+1 chcieť0d
+1 tiež0o|aj0o
+1 jeden0p|jednotka0c|jedno05|p-4|jedna-4
+1 byť-m|mať0m|je0h|vlastniť-d|tu0c|tam0c
+1 tento0m|toto0l|táto0f|to-c|ono-b
+1 byť-p|na0n|v0l|pri0j|vo0h|vnútri-c
+1 čo0m|čokoľvek1g
+1 oni0f|ony0e|ich0e|im08
+1 my0m|náš-4
+1 vedieť0j
+1 mnoho0t|veľa0r|mnohé0i|ako2f|mnohý0d|mnohá0d|mnohí0d|početný-9
+1 veľký0s
+1 prísť0l|dôjsť0k|prichádzať0e|do1e|k1c|ku1c|doraziť09
+1 číslo03
+2 dať1d|pre0c|dávať1b|darovať17
+1 ešte0q|aj1g|tiež1f|už0f|zatiaľ0f|doteraz0f|doposiaľ0f|stále08|nadalej08|ešte viac07|vracať-7|vrátiť-7
+1 čítať0k|pozerať0j|dívať sa0c|hľadať0b|podívať sa07|vidieť-5
+1 dva0k|dve0e|dvaja0e|obidva19|obidvaja19
+2 môcť0i|schopný0b|energia29
+1 deň0l|slnko1l|doba0e|japonský-e|d-5|slnce-5|n-4
+1 tri0p|traja0i|trojka0c
+1 to0c|ono0b
+1 dolu0i|nasledujúci3d|ďalší3a|vystúpiť29|budúci38
+1 robiť0o|urobiť0f|konať-7
+1 smieť0k|v poriadku-c|súhlas-6
+1 žiaden3k|žiadny3k|nie3d|bez-d
+1 vy0i
+1 teraz0k|dnes-i|súčasnosť-h|práve09
+1 toto0e
+1 Čína0f|čínsky-8
+1 prečo16
+1 bod3j|počítať6c
+2 kto0k|čokoľvek-h|ktokoľvek-h|niekto1h|dakto1c|voľakto1c
+1 vec03|záležitosť03
+1 príliš09|veľmi-8
+1 počuť0m|počúvať0l|poslúchnuť0e|čuť0e|slyšať09
+1 nový0p
+1 znova0j|znovu0j|opäť0i|zasa0f|ďalší0c|nanovo-8
+1 nemôcť-7|nedokázať-7|nebyť schopný-7|ne07
+1 tamten0j|ten0e|to0d|tá0d|ktorý0d|tamto0d|tamtá0d
+1 ďakujem0q|vďaka-g|ďakujeme0e
+1 pán0q|pane0k|manžel1d|muž1b
+1 tu0f
+1 volať0k|zavolať0h|volať sa0e|menovať sa09
+2 starý-h|bývalý2e|pred16
+1 prosím0l|žiadať2f|prosiť2e|zvať1c|pozvať1c|nech sa páči-5
+1 štyri0p|štyria0h|štvoro0h|š-4
+1 malý0r
+2 len-9
+1 hľadať0o
+1 dva0l|dve0e|dvaja0e|u-4
+1 vec0i|objekt-7|predmet-7
+2 čas07
+1 mať rád0h|mať rada0h|páčiť sa0h|ľúbiť sa0h
+1 trochu0n|niekoľko0n|zopár0e|málo-e
+2 títo0p|toto-c
+1 jesť0k|konzumovať-4
+1 vidieť0c|dívať sa-7|podívať sa-7
+1 vy0h|ty0g
+1 ktorý0j|aký0d
+1 peniaze0i
+1 deň0q|nebo3l|nebesia1i|obloha1g|doba0e|nebesá-e
+1 milovať0m|láska0l|mať rád0e|ľúbiť0d|chcieť-6
+1 práca0m|robota0j|pracovať0i|úloha0e|zamestnanie-9|fungovať-8
+1 dieťa0a
+1 čas0p|trvanie-7
+1 otázka0j|problém1b|vada-7|defekt-7|porucha-7
+1 číslo0j|č-f
+1 domov0k|rodina0g|dom-c
+1 pýtať sa0f
+1 päť0p|p-4
+1 univerzita0q|univerzity-4
+1 spoločnosť0h|podnik0f|spoloènosti-6
+1 dnes0k|dnešok0b
+1 nič0e|v poriadku-d|okej-9|za málo-8
+1 mama1q|mamička-j|matka-e|mamica-4
+1 priateľka0o|priateľ0k|kamarát0f|kamarátka0d
+2 štát-c
+2 mimo02
+1 tatko0m|tatík0i|otecko0i|otec-d|tato-d|foter-c|tatíčko-c|apko-9|apík-9|ocko-9|ocinko-9
+1 každý0m|všetci0l
+1 veľmi0a
+1 tam0q|ta0e|odkiaľ-7
+2 kde0o|odkiaľ0h|kam-f
+1 dobrý deň0r|ahoj0p|nazdar0n|servus0h|čau0g
+1 prepáčte0m|prepáč0j|ospravedlnte-9|bohužiaľ09
+1 auto0o|automobil0n|veža-f|vozík-7
+1 piť0g|vypiť0b
+1 otvorený0h|otvárať0e|otvoriť0e|zapnúť29|kvitnúť58
+1 haló1h|kŕmiť0f|prosím1f
+1 jüan0f|dolár-c
+1 žiť0k|bývať0k
+1 študent0n|žiak0g|študentka0c|žiačka-a
+1 tu0d
+1 ako je-c
+1 minúta2f|cent-f|deliť1d|rozdeliť1c|bod09
+1 šesť0r
+1 kúpiť0o|kupovať0e
+1 kniha0j
+1 hra0g|hrať09
+1 sedieť0o|sadnúť si0d|posadiť sa0d
+1 rád0j|šťastný0f|tešiť sa-9|radovať sa-9|rada07|radostný07
+1 meno0n|krstné meno0h|názov0a
+1 poznať1l|spoznať09|spoznávať09|poznávanie-9
+1 škola0s|školy-4
+2 niekoľko-9
+1 napísať0j|písať0i
+1 telefón-k|hovor09|telefon-5
+1 film-h|filmy-4
+1 oni0c|ony0c|im08|ich08
+1 lekár0k|doktor0j|lekárka-7|doktorka-7
+2 zbohom0k|do videnia0k|čau-6|baj-6
+1 starý0h|mať-c
+1 písmeno-d|znak0b
+1 koľko0o|množstvo-d
+1 zajtra0q
+1 kde0m|odkiaľ0h|kam-f
+1 syn0i
+1 osem0p
+1 obliecť0f|nosiť0e|obliekať0e
+1 sedem0p|sedmička0c
+1 voda0p
+1 minúta0k|min-5
+1 vidieť0c
+1 krásny0e|krása-d|pekný0a
+1 hovoriť0n|rozprávať0d|reč-c
+1 večer0m|več-4
+1 hodina0m|h-5
+1 deväť0p
+1 koľko0m
+1 tisíc0q
+1 spať08
+1 dcéra0l|dievča-c|deva-7|dievčatko-7
+1 volať0q|zavolať0q|telefonovať0q|zatelefonovať0q
+1 desať0p
+1 izba0n|miestnosť0j
+1 hentam0a|tamto07|tamhľa04
+1 pani0j|dáma0j|slečna-9
+2 pes0m|suka0i
+1 činný0g|rušný09|náhliť sa38|ponáhľať sa38
+1 tam0q|ta0e|odkiaľ-7
+1 šaty0l|oblečenie0j|oblek0i|odev-5
+1 jüan0f|kus1d|rez-c|dolár-c|kúsok1b|zhluk-6
+1 neskorý0h|neskoro0c
+1 učiť sa0k|-lógia-h|študovať0e
+1 ženský0h
+1 málo0q|zopár08|nemnohí08
+1 zavčasu0o|raný0h|včas0h|skoro0h|včasný0h|čoskoro0h|dobré ráno3e|skorý05
+1 ich0e|oni0c|ony0c|im08
+1 to nič-7|nevadí-7|srať na to-7|kašľať na to-7
+1 predať0f|predávať0f
+1 tuto07
+1 lietadlo1v|letún1c
+1 učiteľ0h|učiteľka0h|profesor-d
+1 televízia-n
+1 učiť sa0i|učenie0f|študovať0e|štúdium0d
+1 nemocnica0n|klinika-e
+1 sto0p
+1 spievať0l
+1 pieseň0k|pesnička0g
+1 spať0j|spánok0d
+1 čítať0q
+1 brat0d
+1 odpočívať0n|odpočinok0h|prestávka0c
+1 včera0q
+1 ráno0k
+1 rodina03
+1 čínština0g|čínsky09
+1 sestra0c
+1 šoférovať0d|riadiť0c
+1 stredná škola0e|lýceum-c
+1 polovina0g|polovica0g
+1 mobilný telefón0e|mobil07
+1 predajňa02
+1 nemoc0p|choroba0o|chorý-i|nemocný-h
+1 horúci0k|horúčka-9|zohriať19|zohrievať19
+1 sestra0c
+1 počuť09
+1 týždeň0m
+1 strana0b
+1 mužský0h
+1 brat0d
+1 popoludnie09|odpoludnie08|PM-6
+1 chladný0g|studený0e
+1 počítač0c|skrinka-c
+1 ktorý09
+1 mačka0i|kocúr0f|mačkovité09|mačka domáca-4
+1 chutný-j|výrazne ochutený-7
+1 jedlo0e|ryža1c
+1 ústa0k|sústo-9
+1 priateľka0j
+1 sneh0m
+1 vlak0j
+2 polovina0g|polovica0g
+1 pekný0e|krásny-9
+1 ospravedlnte07
+1 jedlo0h|pokrm0c|zelenina1b|potrava-6
+2 priateľ0j
+1 spolužiak0g|spolužiačka08
+1 čaj0r
+1 kandži-h
+1 toho roku04|tohto roku04
+1 nula0h
+1 počasie0k|nebo-e
+1 základná škola0c|prvý stupeň základnej školy0c
+1 vlani0o|minulý rok0j
+1 drahý0l
+2 stôl0j
+1 dážď0m
+1 ochorieť-8|zaľahnúť-8|onemocnieť-8
+1 večera0o
+1 lacný0e
+1 vstať0m|vstávať0h
+1 chlieb0s
+1 stolička0l
+1 čínština0f
+1 mlieko0c
+1 jablko0m|jablká-4|Malus pumila-4
+1 obchody-4
+2 obed0r
+1 pršať0j
+1 deň-m
+2 ráno0j|AM-6
+1 vajce0h
+1 taxi0d
+1 reštaurácia0i|reštika0d|hotel08
+1 čítanie-e
+1 poludnie09
+2 pohár0o|hrnček0n|šálka0l
+2 ktorý0g
+2 ovocie0m
+1 variť0c
+1 poslucháč03
+1 nedeľa0k
+1 supermarket0f
+2 raňajky0n
+1 kníhkupectvo0m
+1 mimo02
+1 kino-g
+1 nedeľa0k
+1 prestávka-c
+1 žemľa09
+4 knedľa0o|haluška0h|piroh-c
+1 ryža0c
+1 nejaký0e|niektorý0e
+1 nie je za čo0l|prosím0j|rado sa stalo0i|za málo0i
+2 rezance04
+1 trochu0c|trošku08
+1 no-h|hej-f|aha-a|áno-a|ach16
+1 avšak02|lenže02
+1 čakať0o|atď-i|a tak ďalej1e|očakávať-9
+1 a-c|akonáhle47
+1 od0q|z0j|zo07|pred07
+1 zem-o|pôda-d
+3 s0n
+1 dovoliť0i|povoliť0i|nechať0h
+1 kedy05|keď03
+2 ísť0i|chodiť0e|odísť0d|odchádzať08|ísť peši07|ísť krokom07|behať37|bežať37
+2 druhý1a|ne07
+1 rýchly0s|skoro1j|rýchlo0i|čoskoro1i|zanedlho1e
+1 naj-0k
+1 povedať0l|hovoriť0j
+1 začať0t|začiatok0q|začínať0o|počiatok0h|iniciatíva-6
+1 pretože0k|keďže0f|kvôli-9|lebo08
+1 už0c
+1 tak0i|takto0e
+1 seba0h|ty sám-h|ty sama-h|vy sami-h|vy same-h|sa-c|svoj0a
+1 prečo0h
+1 pomoc0k|gang1c|banda1c
+1 vyjsť1d|vychádzať1d
+1 vysoký0u
+1 meno1k|krstné meno19|názov18
+1 desaťtisíc0f|myriada-9|svastika-7
+1 ale0j|avšak08|však-8|jednako-6|napriek tomu-6
+1 možno0p|azda0o|pravdepodobný-h|snáď-c|vari0c|možný0c|môžbyť-9|pravdepodobne-7
+1 tak0e|takto0e|no-a
+1 preto0k|takže0j|teda09
+1 spolu0e|spoločne0c
+1 dlhý0n|dĺžka1e|rásť-d|šéf-7|náčelník-7|dlhá-4|dlhé-4
+1 hrať0g|tucet-e|udrieť-d|tĺcť28|zbiť-8
+1 brať0h|vziať0h|držať0d|dostať-9
+1 bit-8
+1 vrátiť sa0i|navrátiť sa0i|prísť späť0e|vracať sa-7
+1 ničmenej0h|či-h|aj tak0e|i napriek tomu0e|alebo1d|abo1b|jednako-a|napriek tomu-a|stále08|nadalej08|však-6
+1 ako0f|porovnať1d|porovnávať1d|k29|než09
+2 vstať3d|vstávať0c
+2 hoci0j|aj keď0e
+1 nádej0i|dúfať0d|priať-c|ašpirácia-c|priať si-8
+1 krát-7
+1 každý0r
+1 pruh1c
+1 dôjsť03
+1 význam0f|zmysel0e
+1 pripraviť0h|pripravovať0h|príprava1c|pripraviť sa0c|pripravovať sa0c
+1 skvelý-c|okej-9|v poriadku-9
+1 vyjsť08|vychádzať08
+1 poslať-b|posielať-b|darovať-9|dať07|dávať07
+1 spomenúť si0d|pamätať si08|pamätať06
+2 chyba0c|vina-c|omyl08|minúť-8
+1 medzi1a
+1 behať0d|bežať0d|beh0a|behanie-9
+1 ruka0p
+1 stanica1j|nádražie1h|stáť0g|zastávka1c
+1 minulosť0f|hentam24
+1 hnutie1o|pohyb1m|šport0j|cvičenie0c|cvičiť08|sport-4|mutácia-4
+1 vojsť0g|vstúpiť0e|vkročiť09
+1 cesta0p|dráha0i|ulica-d|trasa-7
+1 vrátiť sa-7|vracať sa-7|navrátiť sa-7
+2 kladný59|pozitívny59
+1 rozumieť0h|chápať-e|porozumieť06
+1 skončiť0h|ukončiť-c|koniec-8|dokončiť08
+2 kvet0r|kvetina09|honorár-8|poplatok-8
+1 vnútri0b
+1 hýbať sa0c
+1 hlava0g|šéf-7|náčelník-7
+1 zabudnúť0h|zabúdať0c
+1 vojsť04
+1 dvere0m|brána0e|vráta0c|kmeň-c
+1 smiať sa0f|smiech09|usmiať sa09|usmievať sa09
+2 ďaleký-k|vzdialený-d
+1 týždeň0m|týž-5
+1 zlý0l|pokaziť sa-c|vadný09
+1 manželka0i|žena0e
+1 slovo0i|lexéma-d
+1 blízky0p|vedľajší-c|okolo-8|naokolo-8
+1 oko0l|oči-4
+1 letieť0h|lietať0f|let-9
+1 ísť1h|k07|v ústrety07
+1 často0c
+1 mimo02
+1 manžel0i|muž0d
+1 učiť0i
+1 poschodie1g|podlažie-e
+1 pomôcť0f|pomáhať0e|láskavosť-8
+1 zapnúť1e|otvárať0e|otvoriť0e
+1 z03|od03
+1 telo0m|zdravie0i
+1 prepáč0f|prepáčte0f|ospravedlnte09|bohužiaľ09
+2 obraz1c|kresliť0c|nakresliť0c
+1 zadný-c|za08
+1 tvár1e|obličaj1e|rezance27
+1 letisko0t
+1 občas-f|niekedy0f
+1 radostný0j|šťastie-e|veselý-d|radosť-c|šťastný0c|rád07|rada07
+1 káva0p|kávovník-5
+1 trieda-d|zmena19
+1 vrece0k|balíček2i|bal-e|taška0e|balík2e|vrecko09|zväzok-8|viazanica-8
+1 guľa0n|lopta0m
+1 liek0i|lekársky-9
+2 myť0c|prať0c
+1 ľаvý0c|ľavý09
+1 pod06
+1 pomalý0m|pomaly-h
+1 ryba0o|rybí0g|rybacina0f|ryby0c|rybací-9
+2 unavený06
+1 tancovať0j|tanec0i
+1 pravý0n
+2 predstaviť0b|prezentácia-8
+1 zastávka0k|autobusová zastávka08
+1 pero0e
+1 vták0k
+2 babička-d|baba-8|stará matka-7
+2 vzísť02
+1 farba0i
+1 mäso0u
+1 bolieť0o|bolesť-i
+1 kopať08|kopnúť06
+1 krčma-i|hostinec-c|hotel09|bar-8
+1 narodeniny0m
+1 dedko0j|dedo-d|starý otec-d|ded-9
+2 cudzí09|cudzina07|cudzia krajina07
+1 vedľa0g|pri09|popri09|strana-9
+1 zaujímavý0e
+1 priezvisko0h
+1 cestovanie1i|turizmus0h|turistika0h|cestovať0h|jazdiť0f|výlet1e
+1 posteľ0g|lôžko0g
+1 vstupenka0k|lístok0h
+1 červená0j|červený0e
+1 stredná škola07
+1 biely0n
+1 futbal0t|fotbal0m
+1 plávanie0a
+1 skúška-m|test-c
+1 nohavice0h
+1 metro09
+2 čierny0i|čierna0e
+1 plávať0o|plávanie0a
+2 zeleň0f|zelený08
+1 brána-c|vráta-c|vchod0c
+3 na ľavé0h
+1 pešo-c|chôdza-9|chodenie-9|chodiť08|ísť peši07|ísť krokom07
+1 na pravé0h
+3 záchod0d
+3 nákupné centrum08|obchodné centrum08|nákupné stredisko08
+1 hodinky0j|náramkové hodinky-c
+1 basketbal0r|basket-4
+2 trieda0d|učebňa0c
+1 letenka0c|lístok0c
+1 ľúbiť-c|milovať-c|hobby08|koníček08|mať rád-8
+2 dievča0h|deva0b|dievčatko07|dievka07
+5 vrt03
+1 autobus0d
+1 lekáreň0d
+3 zošit0j|notes0e|zápisník0e
+3 chlapček09
+1 reštaurácia0f|reštika0d
+2 zelený čaj0j
+3 dieťa0a
+2 pre1d|ako-9
+2 držať2c|dostať-9
+1 ešte viac-d
+2 alebo-e|abo-d
+1 predpokladať-8|domnievať sa-8|myslieť06
+1 schopný-b
+2 s1k|použiť0c|použitie0c|používať0c
+1 znova0i|znovu0i|opäť0f|zasa0d|nanovo-8
+1 rozdielny-6
+1 štát0p|krajina0n|zem-h
+1 druhý0e
+1 ak0i|v prípade-9
+1 len05
+1 hlavný0j
+2 do0d|k07|v ústrety07
+1 rozviť sa0h|rozvíjať sa0h|vývoj09|vývin09|rozvoj09
+1 potrebovať0n|žiadať-8|požadovať-8|chcieť-7
+1 musieť-j
+1 niesť-k|nosiť-j|pás3c|remeň3c|pások3c|opasok3c|voziť-9|viezť-9
+1 samozrejme0j|určite-e|iste-b|isto-b
+1 a-c|potom-c
+1 svet0p
+1 kultúra0k|kultúrny-j
+1 totožný07|ten istý07
+1 vplyv0l|ovplyvniť0h|účinok-d|ovplyvňovať0c
+1 západ0j|chí-c
+1 strana0j|stránka0g
+1 list-g
+1 druh-j|semeno1c|semená1b|rasa-8|typ07
+1 musieť0m
+1 ak05|či03
+1 miesto0m|poloha-7|umiestnenie-7
+1 stať sa0l|udiať sa0f|nastať-c
+1 objav2h|zistiť0g|objaviť0d|hľadanie2c|objavovať08|zisťovať07
+2 história0r|dejiny0j
+1 odísť0j|opustiť0d|odlet-8|odchod-8|odjazd-8|výjazd-8|odchádzať-8|odcestovať-8
+1 veriť0l|viera-e|dôverovať-9
+1 všeobecný-j|priemerný-c
+1 rovno1f|priamo1f|vždy0e|odvždy09|odjakživa09|od začiatku09|po celý čas09
+1 určite0j|istý2d|iste0b|isto0b|musieť-9|samozrejme09
+1 dôležitý0p|hlavný-d|dôležitosť-c|značný-9|významný-9|signifikantný-9
+1 posledný0f|naposledy0e
+1 kmeň1j|suchý-c
+1 meter0m|ryža1e
+2 po prvé0i
+1 riadok-i|v poriadku0c|súhlas06|ísť peši26|ísť krokom26
+1 semeno-6|semená-6
+1 rozumieť0g|chápať-d|vedieť-8|porozumenie-8|porozumieť06
+1 aby0j|kvôli0j|pre0c
+1 položiť0e|dať0c
+1 juh0k|južný0e
+1 hora0q|vrch0m
+1 dostať09
+1 vzťah0c|konexia19
+1 podľa0h
+1 žena0j|ženy-4
+1 život0h|žiť0f
+1 myslieť05
+1 len0g|iba0g
+1 východný0n|východ0i
+1 karta0h|kalória28
+1 dostať04
+1 zákaz09|nemôcť-7|nedokázať-7|nebyť schopný-7
+2 mesto0p
+1 úzkosť-e|starosť-e|robiť si starosti09
+1 rozhodnutie0h
+1 ale0j|avšak08|však-8|jednako-6|napriek tomu-6
+1 muž0i
+1 dostať04
+1 žiadať-g|žiadosť-f|potreba0d|prosba-9|podmienka09|požiadavka-9|požadovať-8|nutnosť-7
+1 navyše0g|tiež0e|naviac0d
+1 paragraf0g|odsek-c|odstavec-c|oddiel0c
+1 kôň0o|jazdec-h|kone-4
+1 spôsob0j|riešenie-g|metóda0e|prístup-c|postup-9|metódy-4
+1 hra0p
+2 vyzerať0i|zdať sa07
+2 predtým0c|dozadu-9|kedysi-8
+1 jazyk0n|reč0g
+1 pokiaľ0h
+1 jak06
+1 sever0k|severný05
+1 len03
+1 starý0n|bývalý0g|starobylý-c|antický-7|staroveký-7
+2 okrem0i
+1 alebo0h|abo0d
+1 skončiť0i|ukončiť-d|dokončiť0c
+1 mesto0d
+1 všeobecný-c
+1 spôsob0e
+1 pomoc1r|pomôcť0f|pomáhať0e|uľahčiť-8
+1 obsluha0j|služba0i|slúžiť0c
+1 skončiť0h|koniec0e|ukončiť0c|dokončiť08
+1 príležitosť0q|šanca0n|náhoda-c
+1 porozumenie-i|pochopenie-e|chápať-c|rozumieť-c|porozumieť-6
+1 jasný-5
+1 výnimočný-7
+1 opatrný09|zaujímať-9
+1 vždy0h|stále0h
+1 bezpečný0u|bezpečnosť0n|bezpečie0k
+1 hovoriť0p|rozprávať-j|povedať0d|hovorenie-7|porozprávať-7
+1 porovnanie2h|porovnať1f|porovnávať1d
+1 dom0g
+1 o0f|s rešpektom voči-f
+1 obísť03|prejsť03
+1 pravdupovediac0h|vlastne-c
+1 hudba0p|muzika0h
+1 na03|nad03
+2 dlhý0f
+2 chcieť-7
+1 súvisiaci-e|patrí-c|súvisí-c|prislúcha-c|relevantný-9
+2 sčítať0c|doplniť0c|spriateliť sa-c|pridať08
+1 ťažký0d|obtiažny0d
+2 zmena0c|rozmanitosť-b|diverzita-9|prechod-8|meniť sa07|zmeniť sa07
+1 príbeh0o|bájka-d|rozprávka-d
+1 list0j
+1 zúčastniť sa0l|zúčastňovať sa0l|účasť-e|participácia-9
+1 hodlať-8|zamýšľať-8|plánovať-8|mať v úmysle-8
+2 životné prostredie0k|prostredie0i
+1 báť sa-f|vystrašený0e
+1 sobáš-g|manželstvo-f|ženiť sa-8|vydať sa-8
+1 tešiť sa-9|radovať sa-9
+2 voľba0t|výber0r|možnosť0g|vybrať0g|vyberať0e|selekcia-c|prednosť-9|preferencia-9
+1 potom0c
+1 pozornosť0i|dávať pozor0g|venovať pozornosť0g|všímať si-e|všimnúť si-e
+2 báť sa-f|vystrašený0e
+1 zmeniť03|premeniť03
+1 súťaž0s|zápas0h|preteky-9|konkurencia09
+2 zhromaždenie0n|schôdza0h|zjazd-c|porada0c|míting0c|meeting0c|zasadanie-c|konferencia-c|zhromažďovanie-9
+1 vitajte0e|vítať09|zdraviť-8
+1 do0i
+1 poslať06|posielať06
+1 zavrieť0l|vypnúť0e|zatvoriť0e|zatvárať0d|zatvorený-c
+1 tvár0f|obličaj0e
+1 skočiť0e|skákať0a
+1 zrejme-d|zdanlivo-d
+1 divný0l
+1 hlas0g|zvuk0g
+1 pod-02|pod02
+1 more0p
+1 vyzdvihnúť0c
+1 druhý0l|iný0e
+1 cítiť0e
+1 takmer0q|skoro0m
+1 fotka0r|fotografia-m|fotografovanie-5
+2 vymeniť17
+1 víno0l|alkohol0k
+1 rozhodnúť-h|rozhodovať-h|riešiť0c|vyriešiť0c|riešenie-c
+1 ľahký0l|jednoduchý0j|prostý-c|náchylný-8
+1 starať sa-9
+2 nedávny-j|nedávno09|v poslednej dobe09
+1 rieka0i
+2 dospelý0p|veľký-c|dospelá08
+1 jednoduchý0n|ľahký0j|prostý0c|obyčajný-8
+1 pracovitý-f|snaha1e|úsilie1e|pilný-e|usilovný-e|usilovne-c|snažiť sa-8|usilovať sa-8
+1 poschodie0f|podlažie-e|vrstva0c
+1 plakať0m|plač0h
+2 smer0m
+1 roztomilý03
+1 dostať0n|obdržať0e|dostávať-9
+1 súhlasiť0m|zhodnúť sa-c|zhodovať sa0c|súhlas-9|dohoda-7
+1 západ0j|západný08
+1 my07
+2 loď0n|čln0i|plavidlo-9
+1 pokúšať sa0j|pokúsiť sa0j
+1 odpoveď0o|odpovedať0h|reagovať09
+1 prehliadka-c|vyšetrenie-c|test-9|skúmať09|cenzúra-9|preskúmať09
+1 náhly1e|zrazu0c
+1 narodenie-i|pôrod-i|rodený0c|narodiť se09|rodenie-7
+1 okolo0i|približne0f|pravdepodobne0e|asi0c|naokolo-8|viac-menej-7
+1 zviera0r|živočích0r|zvieratá-4
+1 susedstvo-e|blízkosť-d|blízko05|nablízku05
+1 nakoniec0f|napokon09|konečne09
+1 starý0i
+1 zvuk0e|hlas0d|tón-8
+1 vybrať-8|vyberať-8|vybrať si-8|vyberať si-8
+1 chytrý0m|bystrý-k|umný-d|múdry-d|rozumný-d|inteligentný-9|hotový-7|spôsobilý-7|pripravený-7
+1 program0k|relácia0f|šou-c|vysielanie0c
+1 mladý0l
+1 zabudnúť0h|zabúdať0c
+1 kancelária0j|úrad09
+1 noha0n|packa-8|laba-6|chodidlo05
+1 pár07
+2 zlepšiť09|vylepšiť09|zlepšovať09|vylepšovať09|zlepšiť sa08|vylepšiť sa08|zlepšovať sa08|vylepšovať sa08
+2 pól1j
+2 ticho-i|tichý0i|čušať-h|zmĺknuť-h|stíchnuť-h|zamĺknuť-h|pokojný-b|mlčať-9
+1 strácať0e|stratiť0e
+1 svietiť0b
+1 predstavenie0e|šou18
+1 skoro0j|čoskoro0j|zanedlho0e
+1 stretnúť0e|naraziť-9|natrafiť-9
+2 noha0k
+1 severovýchod-h
+1 park0j|verejné parky-4
+1 stretnúť0i|stretať0e|stretávať0e
+1 darček0m|dar0k
+1 matematika1p|počty1p|matika09
+1 novinky0e
+1 materské znamienko-9
+1 hladný0k
+1 trvať0h
+1 ujo0c|strýko05
+1 banka0p|pobočka0c
+1 festival1d|uzol-9|sviatok18
+1 ulica0k
+1 ročné obdobie-e|Q-4
+2 všade0n|sem-tam-9
+1 zaujímať09
+1 pred09
+2 strom0k
+1 mnoho-j|veľa-i|mnohé-i|mnohý-d|mnohá-d|mnohí-d
+1 slnko0l
+1 takmer0o|skoro0j|podobný-8
+1 veľkosť0f|rozmer0e
+1 požičať0e|požičiavať1e|pozičať si07|požičiavať si07
+3 odchod-d|odísť-a|odlet-8|odjazd-8|výjazd-8|odcestovať-8
+3 krátky0h
+1 vietor0m
+2 záhrady-4
+1 vlas0n|srsť0l|vlasy0i|chlp0e
+2 miestnosť03
+1 preč02
+1 napríklad0j
+1 hosť0k|návštevník-e|návštevníčka-d|hostka08
+1 vodorovný-i|horizontálny-i|úroveň09
+1 ústa0k|zobák-i
+1 známka-e
+1 neskoro0c
+2 juh0h
+3 pivo0q|pivá-4
+1 auto0q|automobil0p
+1 záujem0e
+1 roh1r|uhol1e|rola-d|paroh-d|uhol pohľadu18|mys-7|rohy-4
+1 modrý0k|belasý-6
+1 zvyk0n|návyk0h|obyčaj-f|zvykať si09|zvyknúť si09|privykať si09|privyknúť si09
+2 pacient0d|väzeň-9|chovanec-9|chorý08|chorá08|pacientka08
+1 čistý0i
+1 číslo0q
+1 sever0i|severný05
+1 plaziť sa17
+2 website0c|websídlo0c|weblokalita0c|webové sídlo0c|webová lokalita0c
+1 knižnica0m|knižnice-4
+1 zdravý0o|zdravie0m
+2 sliepka0p|kura0o|kurča0j|kury-4
+1 chlp0e|srsť09
+2 koláč0h|torta0h|koláče-4
+1 príhodný0b|vhodný-7
+1 ľad0o
+1 vôl0m|dobytok-i|hovädzí dobytok-5
+1 častosť-h|frekvencia-h|často09
+1 pohodlný0c|pohodlie-9
+1 víkend0n|koniec týždňa0h|víkendový06
+2 elektrina0l
+1 noviny0m
+1 lampa0r|osvetlenie0e|lampáš-e|svetlomet-c|lucerna-9
+1 sladký0o
+1 miesto0h|poloha07|umiestnenie07
+1 východ0f|orientálny-c|Orient09|východný09
+1 telesná výchova1c
+2 element03
+2 užitočný0l
+1 stredný0m|prostredný0h|stred0c
+1 riaditeľ0e|riaditeľka09
+1 topánka-h|obuv0a
+1 sused-f|susedka-9
+1 severozápad-h
+1 cvičenie0k|cvičiť08
+2 juhozápad0j
+1 spokojný0d|uspokojenie-9
+1 školáčka-c
+2 šofér0q|vodič0p|vodička08|šoférka08
+1 cukor0o|cukrík1l
+1 juhovýchod0h
+1 kolega0j|kolegyňa0e
+1 špinavý0f
+1 miestnosť0j|izba0h|dom08
+3 debna-f|krabica09|škatuľa07|debnička07
+1 mapa0o|plán0c
+1 leto0l
+1 ucho0m|sluch0h|klas0a
+1 tlstý0e|tučný0c
+2 sprchovať sa0c|kúpeľ0b|kúpanie09
+1 teta-8
+1 stretnúť0m|stretnutie-j|stretať0e|stretávať0e|naraziť-9|natrafiť-9
+1 batožina0d
+1 svieži0g|čerstvý05
+1 krát-7
+1 turista0e|cestovateľ-9|turistka07|návštevník-7|návštevníčka-7|cestovateľka-7
+1 papier0k
+1 tráva0k
+2 riaditeľ0k|manažér0f|riaditeľka0d|režisér-9|šéf08|šéfka08|správkyňa08|manažérka08|režisérka-7
+1 záhrada0o|záhradka0h
+1 byť si vedomý-j
+1 lift0j|výťah0j
+1 milenec-e|milenka-e|žena0e|manželka0e|manžel0c
+1 chlapec0e
+1 sukňa0k
+1 sestra-c|súrodenec-c|sesterský-9
+1 schody0q|schodisko0q
+1 nápoj0k|nápoje-4
+1 entuziastický0i|entuziazmus0e|horlivosť-e|vášnivý-d|zápal-c|vrúcnosť-c|zapálenie-c|nadšenie09|vášeň-8|nadšený04
+1 pošta0q
+1 ovca0m|koza0h|cap0g|kozel0e
+1 ročník09|trieda07
+1 vzlet-c
+1 zub0n|kel-8
+1 starec08
+1 misa0c|miska0c
+2 sofa0j|diván0j|gauč0i|pohovka0f|gaučový04
+2 košeľa0m
+1 konverzácia-k|rozhovor-i|dialóg-e
+1 žltý0p|žltá-5|žlté-4
+1 mesiac0m
+1 mierový čas-c
+1 jar0i
+1 zima0k
+1 pas0o
+2 fotografovať-d|fotiť-c
+1 športovec0m|športovkyňa0i|hráč-7|hráčka-7
+1 fotoaparát0f|kamera05
+1 chudý3e|tenký08
+1 manželia-c|pár-7
+1 ľadnička-k|chladnička-5
+1 maliar0q|maliarka0e|umelec0e|umelkyňa08
+1 známy0k|sláva-c|slávny0b
+1 tešiť sa-8|baviť sa-8
+1 zametať0d|zamiesť0d
+2 robiť si starosti-9
+1 úloha-i|domáca úloha0c|úkol-8|robota-8
+1 čistiť0h|zametať0d|zamiesť0d
+1 kreditná karta0k
+1 fúkať0f|duť0e|vanúť0e|holiť1c|oholiť1c|fúknuť09|škrabať17
+1 kilogram0k|kilo-e
+1 nádcha0c|nachladnúť0a|prechladnúť0a
+1 sviatok0l|festival0e
+2 dovolenka0l|sviatok08|štátny sviatok06
+1 bicykel0k
+1 ročné obdobie0h|ročné obdobia-4
+1 sťahovať sa09|presťahovať sa09
+1 tanier0l|miska-e
+1 celebrita0e
+1 fľaša0j
+1 kefa0f|štetec0a|štetka0a|čistiť09|kefovať09|vyčistiť09|vykefovať09|kefka08
+1 skóre09
+1 škaredý0f|nepekný-d|nevkusný-c|nevzhľadný-c
+2 banán0q|banány-4|banánový-4
+1 nízky0i
+1 sýty0l
+1 slovník0m|lexikón0i
+2 smädný0m|smädiť04
+1 zoologická záhrada0j|zoo0h|zoologické záhrady-4
+4 hospitalizácia-9
+3 veta0g
+2 hotel0j|penzión-9|hostinec-9
+1 kabát0m|plášť1e
+1 cvičiť08
+1 horúčka0i
+1 hostiť0c|pohostiť0c
+1 telocvičňa1b|posilka19|posilňovňa19
+2 zošit0i|laptop1e|notes0e|zápisník0e|notbuk1d
+4 jeseň0n
+1 cesta0g|ulica0g|dráha0c
+1 Nový rok0j
+1 jedálny lístok0p
+2 pozajtra0m
+1 dáždnik0m|slnečník0e
+2 rast08
+1 kvitnúť0j
+1 cudzí jazyk0d
+1 tenis0k
+1 záchod08
+3 problém09|záhada-8
+1 bunda0e
+1 križovatka0g
+1 fotiť-7|fotografovať-7
+1 klimatizátor0e|klimatizácia0b
+2 šortky0h|nohavičky-e
+1 ceruza0p|ceruzka0p
+1 trávnik0h|lúka-g
+2 vodný melón0l|dyne červené-4|Citrullus lanatus-4
+1 zmrzlina0j
+1 vypnúť03|vypínať03
+2 poštová schránka-h
+3 slovník0m|lexikón0f
+1 zubná kefka0j
+1 slúchadlá0o
+1 predvčerom0f|predvčera09
+2 lyžica0c|varecha0b|lyžička08|vareška08
+1 svieži09|chladný09|mierne chladný09
+1 palička-9
+1 práčka0p
+2 sídlisko06
+1 učebnica0e
+1 revízia0c
+1 minerálka0i|minerálna voda0i|kvasnica04|minerálne vody-4
+1 pláštenka0i
+1 tabuľa0u
+1 hosť03
+1 bedminton-j
+2 robotný deň-c|pracovný deň-c|využiteľné dni-4
+2 semafor0h
+2 zem0i|pôda0d
+1 musieť03
+1 ešte-f|už-9|zatiaľ-9|doteraz-9|doposiaľ-9|ešte viac-7|vracať07|vrátiť07|stále-6|nadalej-6
+1 len0b
+1 dlhý-d|rásť0d|dĺžka-8|šéf27|náčelník27
+4 text0j
+1 nielen04
+3 rozprávať sa06
+2 tiež-b
+1 s0i|a0b
+1 to1c|ono17
+1 ale09
+2 od1k|z1g|zo17|pred17
+1 stať sa09|stávať sa09|stať07|meniť sa-7|zmeniť sa-7
+1 použitie0e|použiť0c|používať0c
+1 tento0f|táto0d|toto0d
+3 už0c
+2 tzn-7|čiže-7|teda-7
+1 vykonať0c|vykonávať0c
+1 od-f|z-e|kvôli0d|pretože0d|zo-7|pred-7
+1 takže0j|preto0i|teda09
+1 úrad-c|ministerstvo-c|bunka-9|oddelenie-7
+1 umrieť0f|skonať0e|zomrieť0e|umierať0d|hynúť-8|zhynúť-8|zahynúť-8|mŕtvy06
+1 vtedy-d
+1 medzi0e
+2 mnoho0o|veľa0e|mnohé0d|mnohý07|mnohá07|mnohí07
+1 keď1f|keďže0e|akonáhle0c|až19|považovať-8|zaobchádzať-8|ak-7
+1 každý0p
+1 gram0g|g-4
+1 okres0f|štvrť0a|zóna-7
+1 okolo1d
+1 od0q|z0j|zo07|pred07
+1 no-i|hej-b|aha-a|áno06
+1 ukázať sa0c|objaviť sa0c|emergencia-8
+1 všetok0i|všetci0f|vlastniť1d|mať18|úplne08
+1 skrz1e|podať0c|podávať0c
+1 výskum0p|bádať0i|rešerš0c|prebádať0c
+1 za03
+1 čin-e|skutok-e
+1 napriek tomu08|však-8|jednako07
+1 stále08|nadalej08
+1 bez0i|ne-1h|bez-1a
+1 časť0n|podiel-e|čiastočný-c|čiastkový-c|diel0a|kus-7|kúsok-7
+1 získať0h|dostať-f|získavať-e|dostávať-c|zarábať si-6|zarobiť si-6
+1 všetko0i
+1 medzi0o
+1 dharma-h
+1 ťahať0j|hrať1f|tiahnuť0c|potiahnuť0b|vliecť-a
+1 -ita0c|-osť08|sex24
+1 gesto-h|ukázať0c|ukazovať0c|vyjadriť0c|vyjadrovať0c|výraz-c|vyjadrenie-7
+1 prepáč0d|prepáčte0d|bohužiaľ09
+1 ale0i|však-8|jednako-6|napriek tomu-6|avšak05
+1 generovanie-8
+1 o-e|s rešpektom voči-9
+1 spôsob0o|metóda0e|životný štýl08|spôsob života08
+1 aktivita0h|kampaň-e|udalosť0e|ťaženie-e|ruch0c
+1 hospodárstvo0m|ekonomika0h|hospodársky1h
+1 ponúkať-9|ponúknuť-9|ponuka-8|poskytnúť-8|poskytovať-8
+1 možno0q|azda0o|snáď-c|vari0c|môžbyť-9|pravdepodobne-7
+2 cesta2i|dráha27
+2 navyše0i|tiež0g|naviac0d
+1 pocit0j|zmysel-f|cítiť0e
+1 situácia0j|okolnosť-9|poloha08
+1 vôbec-c|žiaden-c|žiadny-c|nejaký09
+1 spoločnosť0o
+1 storočie0p
+1 druhý02
+1 program-h|plán0e|plánovať0c|projekt-7
+1 pokračovať0g
+1 musieť-9|istý-8
+1 napríklad0k|napr.-c
+1 dnes-7|momentálne-7
+1 napriek tomu0c|jednako0c|ničmenej-a|však-6
+1 dozadu-9
+1 mesto0q
+1 číslo0l|počítať-c
+2 napokon03|len03
+1 otec0f|tato0c|tatko0c|foter0c|tatíčko0c
+1 aspekt-c|stránka-c
+1 medzinárodný0o|internacionálny0a|medzinárodná-4|medzinárodné-4
+1 technológia0n|technika0i|umenie-e|schopnosť0c
+2 oficiálny0j|formálny0i|úradný0c
+1 podpora0f
+1 palica1p|skvelý0c|pálka-c|žrď-c|bakuľa-c|tyč-9|kyjak-9|obušok-9|úžasný-9|prútik-8|palička-8|vynikajúci07
+3 celý0d
+3 proces0c
+1 vzdelanie0k|vzdelávanie0e|výchova-5
+1 vojsť0f|vstúpiť0e|vkročiť09
+1 polícia0k|policajt0f|policajtka0c|policajný05
+1 až09|aj09|dokonca09
+1 vymyslieť-9
+1 ak0e
+1 večnosť-h|večný-a
+1 padať1c|padnúť1c
+1 tím09|posádka-9
+2 dosť0i|stačiť-9
+1 eko--h|žiť6e|porodiť0c|rodiť08|množenie-8
+1 úspech0m
+1 výsledok0n|následok0h|záver0e|dôsledok-d|účinok-7|tvorba plodov-4
+1 navyše-7|naviac-7
+1 môcť0i
+1 plný1f|celý-e|vôbec-8
+1 posledný-e|naposledy-e
+1 vdýchnuť-9|zväčšiť08|zväčšovať08|zväčšiť sa08|zväčšovať sa08|zvýšiť06
+2 alej-b|ulička-b
+1 vojsť03
+2 hovoriť08|beseda03
+2 manažment0k|riadenie0i|réžia-9|správa-9
+1 obsah0k|náplň0d
+2 priamy-c|rovno08|priamo08
+1 až09|aj09|rota39|dokonca09
+1 zostať0d|nechať1c|nechávať1c
+1 krásny0i|americký-h|Amerika2a|Spojené štáty2a|Spojené štáty americké2a|pekný09|krása-8
+1 šija-c|zátylok-c
+1 napriek0c|navzdor-7
+3 kilometer-g|km-4
+1 dobre04
+1 prijať0h|prijímať0h
+1 brat1f|súrodenec-c
+1 akadémia-j|vysoká škola0i|ústav0d|vyššie odborné školy-4
+1 nízky0i
+1 graf-g|diagram-8
+1 dosiahnuť-i
+2 nepríjemnosť0e|ťažkosti0c|zlý-9|nepríjemný-9|problém-9
+1 hádať0d|predpokladať-8|domnievať sa-8
+1 liať0f|naopak27|dole hlavou27|hore nohami27
+1 svetlo0i
+1 skupina0e|banda-7
+1 zákon0k|právo0i
+1 meniť0e|zmeniť0e|meniť sa07|zmeniť sa07
+1 matka0g|materinský04
+2 ničmenej0h|aj tak0e|i napriek tomu0e|jednako-a|napriek tomu-a|stále06|nadalej06|však-6
+2 novinky0e
+1 príčina0f|dôvod0f
+1 známy0k|slávny0b
+1 pravý-e
+2 štandard0i|kritérium-c|normy-4
+1 chrániť-j|ochrana1e
+2 proti0n|namietať-h|opozícia-8
+1 pripájať sa09|pripojiť sa09
+1 základy0k|základ-c
+1 zostať-7
+1 získať-b|získavať-9
+2 kraj1d|oblasť1d|provincia18
+1 víťaziť0i|zvíťaziť0i|porážať-8|poraziť-8
+1 záruka0j|garancia0g|zástava-9|sľúbiť09|sľub-8|prísaha-8|sľubovať07
+1 znova0j|znovu0j|opäť0i|zasa0e|nanovo-8
+1 nikdy1d
+2 či0n|či tak či onak0c
+1 život0i
+1 stratiť0g|strácať0e
+1 nebezpečie0j|nebezpečný0h
+1 jednaký03
+1 vzhľad0c
+1 celý0p|úplný0e
+1 čin-9|účinok07
+1 dedina0i|ves0b
+2 žiť0g|živý07
+1 srdce07|srdiečkovať03
+1 vyjadriť-c|vyjadrovať-c
+1 neprestajne-8
+1 nariaďovať-c|predpisovať-c
+1 zásaditý03|základný03
+2 umenie0u
+3 obidva09|obidvaja09
+1 sezóna-c
+2 ťažký0f
+1 ďakovať0l|vďačný-i|poďakovať0d|byť vďačný za-c|ďakujeme07|byť vďačný-4
+1 hoci0j|napriek-c|aj keď08|navzdor-7
+1 veda0p|náuka0h
+1 národ0f|etnický0c|etnicita-9|ľud-8
+1 veľmi08
+3 list-e
+1 silný0e
+1 počítať1e|kalkulovať18
+1 oblak0p|mrak0j|oblaky-4
+1 jednotka0h
+1 dámy a páni-c
+1 objasnenie09|vysvetlenie09|vysvetliť08
+1 celý-f|úplný-e
+1 trh0m|trhovisko0f|tržnica09|trhy-4
+1 rýchlosť0m
+1 odporný-c|nechutný-7|nenávidieť07
+1 nosiť0e
+1 rozhodnúť05
+1 prestať0l|zastaviť sa0j
+3 cieľ0t|účel-9
+2 množstvo0h
+1 plodiť-c|vyvolať-c|splodiť-c|vyvolávať-c
+2 vyšetrovanie-h|skúmať-9|preskúmať-9|zistiť-7|zisťovať-7|prieskumy-4
+1 zem0m|zemeguľa0e
+1 zmenšiť05
+1 pokoj-c|triezvy-9
+1 porozumenie0i|rozumieť0f|pochopenie-e|chápať-9|porozumieť06
+1 advokát0s|právnik0j|právnička0f|advokátka0f|jurista0c|právník-c|juristka0c
+1 úloha0p|misia-e|práca-c|poslanie-9|úkol08|robota-8|rola-7
+1 personál0d
+1 zaujímavý0e
+1 certifikát08|osvedčenie08
+1 myšlienka0e|nápad0c|idea0a
+1 približne-8|viac-menej-7
+1 príroda0k|prírodný17
+1 údaje-f|dáta-f
+1 odvážiť sa0f
+1 množstvo-h
+1 budiť sa09|vzbudiť sa09|prebudiť sa09|budiť09|prebudiť09
+1 približne-c|okolo-8|naokolo-8|viac-menej-7
+1 rodič-9
+1 preklad-m|prekladanie-k|preložiť0g|prekladať0g|prekladateľ0b|prekladateľka08|tlmočník-7|tlmočníčka-7
+1 cieľ0n|účel0e
+1 žena0l|samica0c
+1 podmienka0n
+1 totožný07|ten istý07
+1 dobrú noc0q|dobrý večer0j
+1 žartovať0h
+1 rura3g|trubica3g|cieva-9
+3 vzdať sa0k|vzdávať sa-j|opustiť0c|postúpiť-c|vzdať se-8|kapitulovať-8
+1 spolu0c|spoločne0c
+1 svetový-k|globálny-9
+2 myšlienka0i|nápad0c|idea0a
+1 sen0o
+1 pôvodne09|za prvé-7|v prvom rade-7|už vôbec nie-7|vonkoncom nie-7|a predovšetkým-7|originál26
+1 doprava0h
+2 prestať0o|zastaviť sa0e|zastaviť-d|vzdať-c|upustiť-9|zdržať sa-9|zastavenie-9|moratórium-8
+1 román0i|novela0h|fikcia1e|beletria1e
+1 normálnosť-d
+1 ešte raz0e
+1 cena0a
+2 brať-g|vziať-e|priniesť-c|dostať-9
+1 krv0n
+1 odpovedať1f|reagovať19|sľúbiť09|dohoda-7|sľubovať07
+1 inak0c
+1 veľa šťastia-8
+1 napriek-c|navzdor-7
+1 vzdialenosť0g
+1 kontakt07|spojenie07
+1 hrozný1d
+1 odpustiť0f|odpúšťať0d|odpustenie-c|ospravedlniť-c|ospravedlňovať-c
+2 stĺpec2j
+1 doktor0n
+2 dievča0i|dcéra-c|deva0c|dievčatko08|dievka07
+1 rodina0i
+1 odmietnutie-h|odmietnuť0f|zakázať-9|odmietať09|zakazovať-9
+1 nervózny0h|napätie-9
+1 výraz-c|rčenie0c|príslovie0c|formulácia-7|vyjadrenie-7
+1 dínom-dánom03
+1 presný-k|správny0f
+1 hmotnosť1i|váha1c|akosť09|kvalita09
+2 poplatok0d|honorár08
+1 most0j
+1 návrh0n|rada-c|ponúkať-9|ponúknuť-9|navrhnúť09|navrhovať09|ponuka-8|odporúčanie-8
+1 kritizovať0m|hodnotiť0c|posudzovať0c|recenzovať0c|výčitka-9|vyčítať-8|vytýkať-8|kritika07
+1 často0c
+1 informácia0i|správa0e
+1 pôvodne19
+1 vlastne0c|pravdupovediac0c
+1 kus1d|kúsok1b
+3 krása1e|krásny0d|pekný09
+3 odborný0c|profesionálny0c
+2 visieť0h|vešať0c
+1 bolieť0p|bolesť0m|bôľ09
+2 celý0c
+1 chyba0q|omyl0f
+4 kľúč0g
+1 úhor03|najmä03
+2 hodiť0a|vrhnúť0a
+1 hlboký0l
+2 strava0j|jedlo0i|potravina0a
+1 písmeno-d|písmo0c|písanie0c
+1 dovoliť0i|povoliť0i|povolenie-8
+1 platiť0e|zaplatiť0c
+3 komplikovaný0k|zložitý09
+1 všade03
+1 profesor0f|učiť1d
+1 dátum0d|deň0a
+1 urážka-e
+1 po prvé0k|za prvé07|v prvom rade07|už vôbec nie07|vonkoncom nie07|a predovšetkým07
+1 šťastie0g|blaho-d|radosť0c|blaženosť-c|šťastný09|blahobyt-8|rád07|rada07|radostný07
+1 schôdzka0h|stretnutie0h|rande0f|chodiť0c|stretko09
+2 väčšina0h
+3 pochybovať0j|pochybnosť0f|podozrenie-9
+1 teplota0q
+1 zaslúžiť si-d
+2 musieť0c
+1 tabuľka1e|formulár19
+1 oheň0r|ohnisko0c
+2 sekunda0l
+1 žičiť02|želanie02
+2 ospravedlniť sa0c|ospravedlňovať sa0c|ospravedlnenie-9
+3 diskusia0g|debata-9|diskutovať09
+1 článok0j
+1 tiecť0l|tok3j|prúd3f
+1 prehrať0l|prehrávať0c|prohrávať0c
+2 materiál09|prísada-8
+2 viacej0j|viac0h|viacero0h
+3 hrať-9|šou-8|predstavenie-8
+1 podľa0h
+1 telo04
+1 cesta0k|dráha0d|cestička08|cesty-4
+1 skúsenosť0e
+2 zabiť-c|vyhodiť-c|zabíjať-c|vyhadzovať-c|likvidovať-c|zlikvidovať-c
+2 oznámenie0j|informovať-e|oznámiť0b|upovedomiť09
+1 dokument0i|súbor-f|dokumentácia-e
+1 Ázia0q
+1 rastlina0m|zelenina-i|rastliny-6
+1 rieka0i
+1 plyn0h
+1 oddelenie07|pobočka-6
+1 zdvorilý0l|slušný0j|zdvorilosť-9
+1 pop-9|obľúbený09|pop-music-9|pop hudba-9|populárny09|módny-8
+1 sen0n|snívať0c
+1 realita-9|skutočnosť-9
+1 fúkať0h|duť0e|vanúť0e|fúknuť09
+1 ľahký0h
+2 krach0c|nezdar0c|neúspech0c
+1 znalosť0j
+1 ležať0j|ľahnúť si08
+2 rýchlo0j
+1 kurz0h|osnovy-4
+3 cifra-i|číslica0i|číslovka0h|číslo0f|množstvo-e|digitálny1c
+1 pach1a|príchuť-9|chuť09
+1 kmotor03|kmotra03
+1 hnať1e
+1 zostať-7
+2 zarábať si06|zarobiť si06
+3 zákaz-i|zakázaný-g|zakázať0e|zakazovať0e
+1 činný0i|aktívny0e
+1 klíma0j|podnebie0h|počasie-8
+1 spisovateľ0l|autor0j|autorka0f|spisovateľka08
+1 časopis0o
+1 nôž0m|meč-h|dolár-7
+2 rozdeliť1c|rozmeniť1c
+2 riešenie0i|odpoveď0b
+1 rýchlo06
+1 didaktický-9|vzdelávanie-7
+1 len03
+1 slávny-7
+1 objasnenie09|vysvetlenie09|vysvetliť08
+1 pozvať0e|zvať0c
+1 zväčšiť08|zväčšovať08|zväčšiť sa08|zväčšovať sa08
+1 láska0j|ľúbiť08|milovať08|mať rád06
+2 náprotivok-g|odporca-c|protivník-c|odporkyňa-c|protivníčka-c
+1 rýchlo04
+1 prekvapivo-8|prekvapujúco-8
+2 príjemný0h|radosť-c|šťastie-c|veselý-c|radostný0c|šťastný09|potešenie-8|rád07
+2 zem0o|pôda0h
+1 nespokojný-a
+1 skúsenosť0l
+2 večera0s
+2 názor0j
+1 tlak0o|stres0c
+1 povinnosť-i|zodpovednosť0c|záväzok-9
+1 plný0g
+1 promovať0h
+1 diaľnica0k
+1 emócia-f
+1 potom0h
+2 príjem0j
+1 upraviť-8
+1 charakteristika07|charakteristický05
+1 účinok0c
+1 autor0k|autorka0j|spisovateľ0h|spisovateľka08
+2 nula-7
+1 navzájom-9|vzájomne-9|vzájomný-8
+1 cena0k|ceny-4
+1 cestovanie0k|cestovať0h|jazdiť0f|výlet0e|turizmus-9|turistika-9
+1 sklamaný0e|sklamanie-c
+1 menšina0h|nemnohí08
+2 herec0n|herečka0j
+1 tlačiť0j
+2 každý03
+1 všeobecný-j|obyčajný08
+2 spad-9
+1 kadidlo2c|chutný-7|výrazne ochutený-7
+1 zmeškať0e|minúť08|zmeškávať08
+2 bohužiaľ0i
+3 oceniť-e
+1 továreň0j|fabrika0d
+2 divák-e|diváčka-e
+1 reklama0p|inzerát0h|propagácia-c|podpora-7
+1 na zdravie0q
+1 verejný0h
+1 učiteľ0h|učiteľka0h|učitelia-4
+2 obtiažnosť0f|ťažký0c|obtiažny0c|zlý-9|nepríjemný-9|problém-9
+1 odpad0h|odpadky0h
+1 postoj0h
+1 nuda-8
+1 signál09|znamenie09
+1 nálada0j
+2 hrať0g
+2 komunikácia-f|striedavý prúd-e|dorozumenie-8|výmena07
+1 novinár0n|reportér0i|žurnalista0i|spravodajca0h|novinárka0f|žurnalistka0e|reportérka0c|dopisovateľ-9|korešpondent-9|dopisovateľka-9|korešpondentka-9
+1 muž0c
+2 pripomínať0c|pripomenúť0c|upomienka-9|pripomienka-9|varovať-8|vystríhať-8
+1 zamestnanie-l|profesia0k|povolanie0k|práca0j|kariéra-c
+1 okolie0e|susedstvo-7
+1 -krát0h|krát08
+1 medveď0k
+1 dym1k|cigareta0e
+2 chrbát0e
+1 neskoro0c
+1 pekný07|atraktívny07
+1 polievka0m|polievky-4
+1 východný03
+1 zámerný-j|úmyselný-j|zámerne-7|úmyselne-7|schválne-7
+1 oslava-c
+1 mládenec0j|mládež0j|mladík0h|chlapec-e
+1 zrušiť0k|rušiť09
+1 úcta0b|rešpekt09|mať úctu09|rešpektovať09
+1 poslať06|posielať06
+2 čuchať0d|cítiť08
+1 noc0l
+1 činnosť-c|aktivita-c|pohyb-9
+1 brbľať-9|povedať-9|vydávať-9|vysloviť-9|bľabotať-9
+1 vysielanie0k|vysielať0e
+1 teplota vzduchu-4
+3 cestujúci0r|pasažier0e|cestujúca09|pasažierka09
+1 záchod0c
+1 adresa0m|poštová adresa08
+2 prísny0h|strohý0c
+1 získať03
+1 náklad-9
+1 vyzuť02|zozuť02
+1 kuchyňa0q
+1 kľúčový03
+1 hrdý0i|hrdosť-e|pyšný-8|povýšený-8|arogantný18
+1 entuziastický-c
+2 jedáleň0u|kantína-l|reštaurácia0i|reštika0d
+1 spevák0i
+2 parkovať03
+1 vzájomný-d|navzájom-9|vzájomne-9
+1 dočasný-c
+1 starostlivý08
+1 kúpiť0i|nákup0h
+1 výhoda-c
+1 ulica0i
+1 les0m|hora0i|lesy-4
+1 odvážny0t|odvaha-h|statočný0h|statočnosť-h|chrabrý0e|smelý-e|trúfalý-e|opovážlivý-e|hrdý-9
+1 trieť-b|utrieť0b|utierať0b|škrabať-7
+1 karta1d|značka09|hracia karta17
+1 vzduch0p|povetrie-5
+3 hotel0k
+2 príklad-j
+1 klobúk0n|čiapka0c|čapica-9
+1 žiadosť09
+1 existujúci09
+2 hlúpy0k|pochabý-a|nemotorný-4
+1 dýchať0f|vdýchnuť-9|vdychovať-9
+1 brucho0l|žalúdok0j
+1 robotník0n|robotníčka0d|robotníci-4
+1 ľútosť0d|žialiť09|ľutovať09|pokánie-6|kajúcnosť-6
+1 oceán0l
+1 naopak08
+1 noc0l
+2 rad0l|čata4e|koláč-7|piroh-7
+1 východ0m|výjazd0h|vývoz2g|vyjsť1d|vychádzať1d|export29|vývozy-4
+2 zadarmo0h|bezplatný0h
+3 tréner0m|trénerka0e
+1 žúr0d
+1 ideál0g
+1 vek0l
+1 jedlo0h|strava0c|potravina0a|potraviny-4
+1 raňajky0n
+2 okno0j|oblok0i
+1 sotva0g|ledva0c
+1 heslo0s
+1 nešťastný-8
+1 hlavné mesto0e
+1 zdvihnúť-7|zodvihnúť-7
+1 padať0c|padnúť0c
+1 soľ0i
+1 súťažiť09|konkurencia09
+2 dojem0h|imidž-d
+1 vynikajúci07|slávny-7
+1 čokoláda0q|čokoládový0c
+2 volať-h|kričať-h
+1 zvoniť0e|znieť0e|zvuk0a
+2 nos0m|chobot-d
+1 sestra0l|zdravotná sestra0h|ošetrovateľ-4|ošetrovateľka-4
+1 tovar0n|výrobok0d
+1 továreň0j|fabrika09
+1 pamätať si-8|spomenúť si-8|spomienka-7
+1 chlapec0i|mládenec0e
+2 obed0p
+1 krok0h
+1 olej0j|oleje-4
+1 víťaziť08|porážať08|poraziť08|zvíťaziť08
+2 slnečné svetlo-d|slnečný svit0c
+1 dno-c|spodok07
+4 tlstý0h
+1 budúcnosť0g
+1 peniaze0j|hotovosť0c
+2 násobiť19|vynásobiť19
+1 pasažier-e|cestujúci-e|cestujúca-9|pasažierka-9
+1 okolo04|vôkol04
+1 vtip0k
+1 príchod0j|prílet0c|príjazd0c
+1 autostráda02
+1 ráno0c
+1 členstvo-e|člen09|členka09
+1 názor0h
+2 známy0h
+1 jasný0c|svetlý0c
+1 moc02
+1 video0f
+1 podrobný0c|detailný07
+1 viera1l|morálka-9
+1 v podstate-8|esenciálne-8
+2 klopať0h|hrať-f
+1 citra-g|piano06
+1 skriňa-9|skrinka-9|krabica09|škatuľa07|debnička07
+1 vidiek0k|dedina0i|ves06
+1 piecť0e|gril0b|grilovať0a
+1 príchuť-4
+1 čitateľ0j|čitateľka0c
+1 koža0i|pokožka0f
+1 horký0i
+1 pristátie-8
+2 náklad0d|výdavok-9
+2 prispôsobiť0j|priviknúť0c|adaptovať07
+2 platiť0e|zaplatiť0c
+1 povolenie-7
+1 prenajať si08|prenajímať si08
+2 pri-02
+1 kabát0m|plášť0c
+1 zrelý0e
+1 tenký0d
+3 osobnosť09
+1 okuliare0q
+1 postup-9
+1 zdvorilosť-9
+1 trpezlivý0e
+1 súdiť03
+1 chlapec-c|tínedžer-9
+1 seriál08
+3 snívať08
+1 poctivosť-c|poctivý08|úprimnosť-7
+1 dátum0m
+1 čítanie-e
+1 hviezda0b
+1 zaspievať03
+1 poriadok0h
+1 prechádzka0e|prechádzať sa-9
+1 momentálne-7
+1 blahoželať0j|gratulovať0e|gratulácia-c|blahoželanie-c
+1 upraviť-8
+1 presný0n|precízny06
+2 sem-tam-d|občas1b|občasný-9|zriedkavo19|príležitostný-9|príležitostne19
+1 sušienka0e|kreker-9|sušienky-4
+1 obyčajný0d|banálny-8
+2 vopred-7
+2 miesto0e|sedadlo08|sedadlá-4
+1 schudnúť-f
+1 vrece03
+1 klavír0p|piano07
+2 zrkadlo0k|zrkadielko0f
+1 slaný0p
+3 kyslý2q|kyselina2o|boľavý-c
+3 pod-03
+2 nedostatok-c
+1 ospalý0c|spánok-8|spať-7
+2 znečistenie0m|kontaminácia-h
+2 furt04|stále04
+2 zákazník0k|klient0g|klientka0e|zákazníčka0e
+3 ruka0f|rameno0d|paža09
+1 získať05
+1 vnuk0k|vnúča-c
+1 gramatika0l
+2 navštíviť09|navštevovať09
+1 plat0n|mzda0j
+1 riaditeľ03|režisérsky03
+1 okno0i|oblok0h|okná-4
+1 zdvihnúť07|zodvihnúť07
+2 denník0p
+1 oprava0g|opraviť0f
+1 ostrý0d|pikantný09
+1 plachý07|nesmelý07
+1 let09
+3 Internet0c|sieť08
+2 hygiena0j
+2 bežný03
+1 príbuzný0c|príbuzná0c
+1 chýbať08
+1 loby-8|foyer-8|predsieň-8
+2 kuchár0i|šéfkuchár0g|kuchárka0g
+1 správa08
+1 priateľstvo0h|družba0c|kamarátstvo-9
+1 bakalárstvo-9|bakalaureát-9
+1 pretekať02
+1 poslať06|posielať06
+1 vchod0c
+1 webová stránka0f|webstránka09
+1 šikovný04
+1 cena0g
+1 priateľský0i|láskavý0d|prívetivý0d
+4 odpoveď04
+1 krajina0e|scenéria09
+1 pohlavie0s|rod0j|sexualita-c
+2 pot0g
+1 parkovisko0l
+1 rodné mesto0d
+1 tiger0n
+1 sud-h|kaďa-e|barely-4
+1 divadlo0j
+1 chyba0f|slabina-9|nevýhoda-9|vada-7|defekt-7|porucha-7
+1 mandarínčina08
+1 hrubý03
+3 hľadať0b|pozerať0b|dívať sa07
+5 hlava rodiny-9|rodič07
+2 moc0c|sila0c
+1 rozhovor0g|pohovor0c|interview0c
+1 obraz0i|kresba-e
+3 prestávka0j|pauza09|moratórium-8
+1 lekár0i|doktor0h|lekárka-7|doktorka-7
+3 uterák0l|ručník0e
+1 občiansky preukaz-c|preukaz totožnosti-9
+4 občiansky preukaz0n|preukaz totožnosti09
+1 závisť0h|závidieť0c
+3 nákup-c|nakupovanie-7
+2 váha0g|telesná hmotnosť-4
+1 mesiac0m
+1 výhoda07
+2 zlomok1c
+1 ponožka-i
+2 cena08|príplatky-4
+2 detstvo0m
+2 obísť03|prejsť03
+2 nájom08|nájomné08
+1 predmestie-d|prímestské oblasti-4
+1 nábytok0k
+1 obývacia izba0f
+2 dvor0l|nádvorie0b
+1 zdraviť-8
+1 humor-f
+3 čerstvý05
+1 občianstvo0j|národnosť0e
+1 spev09
+2 mráz0f|zima0c|chlad0c
+1 bolesť hlavy0e
+2 čaj1j
+1 rozmanitý07
+1 nedostatok03
+1 urýchliť04
+3 víno0o|vína-4
+1 domáca úloha0c
+1 džús0e|šťava0d
+1 list0f|lístie-c
+1 čulý03
+5 povaha03|príroda03
+1 nepríjemnosť-8
+1 kašeľ0o|kašľať0l|kašlať09
+1 slovo0f
+2 zastavať03
+1 riedky02
+1 teplý0g
+1 hovorový-c|hovorenie07
+1 ruksak0k|batoh0e|plecniak08
+1 značka1e|znak09|vývesný štít-9|ochranná známka-8
+3 štipendium0h
+1 perlivá voda08
+2 drobné0e
+1 prenajať0c|prenajímať0c
+1 benzínka0q|benzínová pumpa0j|čerpacia stanica0i
+1 hrozno0m
+3 lenivý0k
+1 nezabudnuteľný0i
+1 plast0j|umelá hmota0e|plastické hmoty-4
+1 rodné mesto08
+3 krajina0e|výhľad0c|scenéria09|scéna-7
+3 sveter0n|pulóver-9
+3 prenajímateľ08
+1 vnučka0l|vnúča-c
+1 nastúpiť09|nastupovať09
+8 tabuľka0e|formulár09
+2 svačina08|občerstvenie08|predkrm-7|predjedlo-7
+1 dojemný0j|dojímavý0c
+3 vízum0k
+3 družba-c|priateľstvo-c|kamarátstvo-9
+1 telocvičňa0g|posilka09|posilňovňa09
+2 telesná teplota-4
+1 samoľúby-9
+5 jogurt0j
+1 kývať0c|prikývnuť0c
+2 súcit-f|ľútosť-9|sústrasť-9
+1 stupeň Celzia0c
+2 dovolenka0g|sviatok08|štátny sviatok06
+1 konzulát0f
+1 svačina-e|desiata-c|občerstvenie-8
+3 prestup0c|prestúpiť06|prestupovať06
+1 trieda0d|učebňa0c
+1 kilogram0m|kilo-e
+1 harmonogram0i|rozvrh0d|rozvrh hodín-9|časová os-4
+2 sprievodca0f|sprievodkyňa0f
+1 jedáleň0p|kantína0m
+5 hra0e
+4 chvála0b|chváliť08|pochváliť08|pochvala06
+1 križovatka0n|rázcestie0f
+1 staroba0i
+1 vyplniť0d|vypĺňať08
+2 sluch-c
+4 dopravná zápcha0a|zápcha08
+2 stolný tenis0f|pingpong07
+5 rajčina0l|paradajka0k|rajčiak0e
+1 ihrisko0d|detské ihrisko08
+1 pod nulou-c
+1 rýchlo občerstvenie0f|rýchle občerstvenie-4
+2 šetrný-9|sporivý-9|sporivosť-9
+1 zubná pasta0j
+1 xeroxovať-j|fotiť-c|kopírovať-c
+2 nábor-e|verbovať08|naverbovať08
+2 žemľa09
+4 volejbal0k
+2 plynulo-c
+1 vodka-e
+4 ledabolosť-7
+2 tlačiareň0h|tlač0e
+1 esej0e
+2 upokojiť03|upokojovať03
+1 obed03|obedový03
+1 stojisko03
+9 ako1b|pre-7
+1 no-b|hej-b|áno-6|ach06|aha-5
+2 druh-d|rasa-8|typ-7|semeno-6|semená-6
+1 kmeň-d|suchý0c
+1 elektromobil0f
+1 ťažký-8
+3 nula-7
+6 sprievodca-c|sprievodkyňa-c
+5 temer05
+1 pracovať09
+1 jeho05|jej04
+2 a0c
+2 do0d
+1 a0c|tiež-b
+1 vláda0o|vládny0k|správa-9|administratíva-9|vedenie-7|riadenie-7|smerovanie-7
+1 raz03
+1 ako0k|ak28
+1 ach-b
+1 to počítajúc-c
+1 oblasť0g|rajón0e|teritórium-d|krajina-d|územie-c|okres0c|zem-c|kraj0c|zóna-7
+3 volať sa-e|menovať sa-9
+1 sústava0h|systém0f
+1 okres0j
+1 dizajn0o|nadizajnovať0h
+1 obdobie0d|-stvo-9|načasovanie-4
+1 obvyklý0c
+1 politika0q|politický0g
+2 vážiť1c
+2 bytie1q|jestvovať0n|existencia1m|vznik-j|bytosť-h|existovať0h|byť-e|prítomnosť-9
+1 desaťročie0f|dekáda09|letopočet08
+1 populácia0i|obyvateľstvo0h
+1 generovanie-8
+1 mať0l|vlastniť0h
+1 organizácia1g|organizovať05
+1 založiť-9
+1 zástupca1j|zástupkyňa1e|námestník-e|delegát-9|delegátka-9|námestkyňa-9
+1 vlastniť07
+1 stred0q|centrum0o|jadro0c|stredobod0c
+1 zastavať02
+1 drahý0b
+1 jak06
+1 na02
+1 slečna0l|gospodična-5
+4 pí-k|klika-8|koláč27|piroh27|krídlo-7|frakcia-7|poslať06|posielať06
+2 tradícia0i|tradičný0b
+2 stavba0o|budova0j|architektúra0e|dom0e
+1 doba-c|termín-c|trvanie0c
+1 s1b|totožný07|ten istý07
+1 nezávislosť1n|nezávislý0h
+1 rozlíšenie-c
+1 riadiť09|ovládať09|kontrola08
+1 tak-9
+2 skladať sa-9
+2 pôvodný04|bývalý02
+2 miláčik0j|láska-c|srdiečko-9
+1 štruktúra0h|textúra-4
+1 teória0f
+1 istý0i|OK-c
+1 ľudstvo0r|človek-m|ľudia-m|ľudská bytosť-l
+1 národ0l|ľud0a|ľudový-9
+1 príhoda0p|prípad0n|udalosť0m|incident0f|výskyt-c
+2 adoptovať03
+1 vôbec08
+1 inžinierstvo1j|plán07|projekt07
+1 postava0e
+1 výroba-j|pôrod-g|vyrobiť0f|vyrábať0e|rodenie-d|produkcia-c|produkovať09
+1 tvar-9|forma09
+1 postupne09
+1 Európa0q
+1 oddelenie0d|fakulta-9
+1 škrabať1c
+2 použitie0e|použiť pákový efekt-c
+1 plocha0j|výmera09|oblasť08
+1 jediný0q|unikátny-d|jedinečný-8
+1 dnes-d
+3 čierny0s
+1 typ-8|sorta-8
+2 Anna-e
+2 účasť-e|participácia-9
+1 postavenie09|životná úroveň09
+1 stupeň0l|krát-7
+2 stavať04|budovať03
+1 člen0f|členka09
+1 oznámenie-e
+1 jedinec0d|jednotlivec08
+1 funkcia0l
+1 patriť0d|prináleží-9
+1 železnica0p|železničná trať0d|trať08|koľaj08
+2 správanie0m|čin0j|skutok0j|chovanie09|vystupovanie09
+1 sloboda0u|slobodný0j|svoboda-4
+1 dávny08
+1 epizóda0i|množina-e|časť0c|zbierka2b
+1 možno0s|azda0q|pravdepodobne0i|snáď0h|vari0e|môžbyť09
+1 stavať09|stavba-9|postaviť09|budovať08|vybudovať08|konštrukcia-4
+2 vývoj-9|vývin-9|rozvoj-9|využitie-9|vykorisťovanie-9
+1 oblasť0j|okres-e|kraj-a|rajón-9|štvrť-8|zóna07
+1 vek0k|perióda-i|epocha0e|obdobie0e|doba0c|éra0b|letopočet04
+1 ukázať0c|ukazovať0c|prezentácia-8
+1 čin0e|operácia-9|konať07
+1 sústava0h|systém0c|režim-8
+1 robiť08
+2 transakcia-e|zaobchádzanie-c
+1 miestny09
+1 rozsah-5
+1 priemysel0h|industria09
+1 organizácia0g|orgán-e|agentúra-c|kancelária-c|inštitúcia09|mechanizmus-8
+1 literatúra0o|písomníctvo0h|slovesnosť0c
+4 spoliehať02
+1 drak0p|šarkan0p|zmok0c
+2 absolútny17
+1 rola0d|postava-9
+1 meno0f|názov0a
+1 priemer0j|priemerný0c
+1 miesto0i|umiestnenie-c|pozícia0c|poloha-7
+3 prezident0j|prezidentka09
+1 rovný0e|plochý0e
+1 obsahovať07
+2 priestor0l|miesto0h
+1 myšlienka0o|nápad-c|idea-8
+1 pani0q|žena08|manželka08
+1 udať-8
+1 vetva-e|konár-9
+1 miera0h|stupeň0h
+1 kedysi08
+1 žáner-f|štýl07
+1 spolupracovať0j|spolupráca-e|družstvá-4
+1 podobnosť-9|podobný08|analógia-8|analogický-4
+1 opísať0h|popis-e|opisovať0d|popísať08|popisovať08
+1 raniť-e|zraniť-e|poraniť-e|zraňovať-e|rana-9
+1 použiť0e|používať0c|aplikácia1a
+1 doteraz0i|doposiaľ-9
+1 pre03|kvôli03
+1 tvorba0f|stvorenie0f|kreácia09|vytvorenie09
+1 tovar0l|výrobok0f|výrobky-4
+1 spätná väzba-e|reakcia09
+1 obsiahly02
+1 počítať0h|výpočet-f|prepočet-c|vypočítať-c|kalkulácia-c|kalkulovať08
+1 jednota-h|súdržnosť-h|zjednotenie-c|zjednocovanie-c
+1 obmedzenie0m|obmedziť0j|ohraničiť0e|obmedzovať0e|ohraničovať0e
+1 vykonať-9|vykonávať-9|prevedenie-9|uskutočniť-4
+1 generácia0j|pokolenie0c
+1 červený0h
+1 úroveň09|trieda07
+1 sila06
+1 pojem0j
+1 manželka0g|žena0c
+1 oblasť0c|ríša-9|rajón09
+1 tajomstvo0n
+1 vnútorný0c
+1 dáta0l|údaje0f
+1 stav0u|situácia-f|-stvo-9|okolnosť-9|poloha-8
+1 koreň1n|korene-4
+1 podľa03
+1 pluk-f|rád-c|zhluk-6
+1 trvať0g|pokračovať0e
+2 založiť-c
+3 zem0f|pôda09|pozemok-4
+1 takže03|preto03
+3 biely0j
+1 naopak-7|dole hlavou-7|hore nohami-7
+1 viniť18|obviňovať18
+2 správa0e|výkaz09|hlásenie09
+2 obnoviť0g|obnovovať0c|zotaviť sa07|vyzdravieť07
+1 podnik0t|spoločnosť0i|úloha-e|podujatie-e|firma-b|biznis-b
+1 fakt0t|skutočnosť0p|pravda-h
+2 obchod0k|biznis0c
+1 budúcnosť0g
+1 plán07|projekt07
+1 vyrábať0k|vyrobiť0e|produkovať-9
+1 šíry04|hrubý03
+1 oklamať-9|podviesť-9
+3 bláznivý0e|šialený0d
+1 možno-l|azda-i|snáď-c|vari-c|alebo0c|môžbyť-9|pravdepodobne-7|abo07
+1 šéf0e|šéfka0e|riaditeľ09|riaditeľka09|zamestnávateľ-9|zamestnávateľka-9
+1 vodca0c|vodcovstvo27
+1 médiá0c|tlač-8|médium08|masmédium08|masové médium08|masmédiá06
+1 zjavne-8|zrejme-8|očividne-8|evidentne-8
+2 stabilný09
+2 význam0l|zmysel0j
+1 dôkaz0n
+1 oponovať-9|odvrátiť-8
+2 stádo0p|roj-h|kŕdeľ-h|skupina0e|črieda0d|svorka-9|zhluk-6
+1 hlúpy0e|pochabý0c
+2 práve09
+1 čakať0i|očakávať09
+1 fáza0c|etapa0c|štádium0c
+1 obyvateľ0l|obyvateľka0g
+1 hrozný06
+1 sila0e
+1 obidva09|obidvaja09
+1 bolesť-f|bieda-8|nešťastie-8
+1 látka0j|hmota-c|materiál19
+1 zmiznúť0n|miznúť0c|zmiznutie-9
+1 potrebovať02
+1 iný03
+2 uznať1c|priznať0c|uznanie-c|uznávať1c|priznávať0c|pripustiť0c|vyznanie-6|priznanie-6
+1 analyzovať0i|analýza-h|rozbor-c|recenzia-9
+1 šampión0m|majster0m|preborník0h|majsterka0c
+1 reforma0h|revolúcia-9
+2 odísť03
+1 pokus0h|experiment0c
+1 zrejme0d|zdanlivo0d
+1 dokonalý0b
+1 veľkosť-c
+2 schovať0j|skrývať0e|skryť0d|schovávať0d
+2 veľký0a
+1 v každom prípade08
+1 výška0e
+1 záznam0f|zápis-9|protokol-9|zápisnica-9
+1 žáner-f|typ0f|sorta-8
+1 vzor17
+1 poľnohospodárstvo0n|agrikultura09|roľníctvo08
+1 identita0c|postavenie09|životná úroveň09|totožnosť08
+1 výnimočný-7
+1 údržba-d|obsluha-8
+1 sieť0l|Internet07
+1 prvý0e|počiatočný-9
+2 poézia0k|báseň0j|verš-h
+1 vládnuť1i|riadiť1a
+1 povrch0h
+1 teda03
+1 uhol pohľadu-e|hľadisko-e
+1 spojiť-c|zjednotiť-c
+1 zdôvodnenie-g|dôvod0f|príčina0b
+1 zdroj0c|prírodný zdroj09
+1 prenasledovať0d|hnať08|honiť08|hnať sa08|honiť sa08|prenasledovanie08
+1 nutný-9|potreba-7|nutnosť-7
+2 anime-f|animácia0f|kreslený film0c
+1 skladať sa-9
+1 myseľ-b|rozum-b|myslenie-b|duchovný-9|psychika-8|étos-7
+2 trasa0d|itinerár-8|dráha07
+1 zruinovať-e|sabotáž-c|pokaziť-9|zničenie-9|ruinovať-9|znefunkčniť-9|zničiť09|ničiť07|znehodnotiť07
+1 rys0k|črta0k|vlastnosť-h|charakteristický05
+1 šťastný0h
+1 užívateľ0n|užívateľka0e|spotrebiteľ09|spotrebiteľka09
+1 predbehnúť-9|predbiehať-9|veľmi-8
+4 nepriateľ0k|nepriateľka08|nepriateľkyňa08
+1 škála0d|rozmer08|veľkosť08
+1 starovek0j|antický07|starobylý07|staroveký07
+1 sústrediť0c|sústreďovať0c|koncentrovať0c|centralizácia-c
+1 spojiť-c|spájať-c|spojovať-c|spojenie-9
+2 povaha0h|príroda0h|vlastnosť-9
+1 početný09
+1 dynastia1e|k07|v ústrety07
+1 skryť sa08|schovať sa08|skrývať sa08|schovávať sa08
+4 hou02
+1 pieseň0k|pesnička0f|nápev-7
+1 priblíženie0c|približovanie0c|pri-9|blízko-9|blížiť sa07|priblížiť sa07|približovať sa07
+1 veľký-c|mamutí-9
+1 zomrieť-c|umrieť-c|skonať-c|umierať-7
+1 zariadenie-j|výstroj0h|vybavenie0e
+2 dôvera0c|dôverovať0b
+1 hľadať0p
+1 prezident0m|predseda0f|prezidentka0d|predsedníčka09
+3 len04
+1 veko0n|viečko0j
+1 jazero0n|jazerá-4
+1 nejaký09
+1 hodnota0c
+1 zväz-c|únia-c|koalícia-c|sväz-7|zomknúť04
+1 vlak0i
+1 rýchly0i
+1 prísada-8
+1 dosť0m|stačiť-9
+4 vyhnúť sa pf vyhýbať sa08
+1 priemysel0g|industria09
+1 stavať09|postaviť09
+1 transakcia0n|obchod0m|prevod0c
+1 zdôrazniť0b|zdôrazňovať09
+1 prevedenie-9
+1 rýdzi02
+1 určite04|bezpečne04
+1 žehnať-7|požehnať-7
+1 pristať03
+1 vyjadriť0c|vyjadrovať0c|výraz-c|expresia-9|komunikovať-7|vyjadrenie-7
+4 klasifikácia-j|kategória-8
+1 prekvapivo-8|prekvapujúco-8
+1 bývať0o|žiť0k
+1 hrozba-f|hroziť09|zastrašiť-9|zastrašovať-9|nútiť-8|donútiť-8|prinútiť-8
+2 široký0n|široká-4|široké-4
+1 ťať0g|rezať0g|c-9|cc-9|ccc-9
+1 horieť1h|popáliť1c|páliť19|spáliť19|zhorieť19|horúci-8|grilovať-8
+1 program0k
+2 svadba0m|sobáš0l|veselie0k|venčenie05
+1 riadenie-9|manažment-9
+2 tvor-n|stvorenie-l|bytosť-i|organizmus-f|biologický-c
+1 výcvik0j|tréning0h|cvičenie0e|školenie0e|drezúra04
+1 nehoda0g
+1 poklad02
+2 chýbať18
+1 strážiť0e|chrániť08
+2 tvoriť0f|tvorba-9|kreácia-9|vytvoriť09|stvorenie-9|vytvorenie-9
+1 predovšetkým07
+1 let-k|lietať0f|letieť0f|letectvo-9
+1 sledovať0h|pozorovať0c|pozorovanie-9
+1 krčma0o|hostinec0j|bar0e
+1 právo0c|mandát-8
+2 tešiť sa08|baviť sa08
+1 akademický03
+1 vedomie2h
+1 expanzia-8|rozšírenie-8
+1 hlučný0d
+2 pokus0j|pokúšať sa0j|pokúsiť sa0j
+1 priateľ0j|priateľka0g
+1 zhromaždenie-i|kongres-h|zjazd-c
+1 plán-d|projekt-d
+2 blahoželám0c|gratulujem0c
+1 dýchať0l|dýchanie-k|dych-c
+1 nastavenie-c
+1 očividne-d|zjavne-d|evidentne-d|zrejme-9
+1 predmet09
+1 akonáhle0e
+1 presídlenie-9|sťahovať sa09|premiestnenie-9|presťahovanie-9|presťahovať sa09|prenos-8|prevod-8
+1 žialiť09|ľútosť09|ľutovať09
+1 filozofia0o
+1 smrad-i|zápach-i
+1 bozk1d|rodič-d|bozkať19|pobozkať18
+2 zdroj0i|pôvod0b|referencia-9
+2 vztýčiť-d|zdvihnúť-d|povýšenie-7
+1 scéna07
+1 požiadavka0j|potreba-g|dopyt0e|podmienka-9|nutnosť-7
+2 téma0l|predmet0e|vlákno-c
+1 stúpať-c
+2 rekord0c|záznam09
+3 potrvdenie-h|potvrdiť0f|potvrdzovať09
+1 nedostatok0q|chýbať08
+1 víťazstvo0k|víťaziť0e|zvíťaziť0e
+1 liečba-j|liečiť0f|vyliečiť-c
+1 múzeum0p
+1 hrýzť0p|uhryznúť0h|kúsať0f|hlodať-c|odhryznúť0c|zahryznúť0c|štípať09|pichnúť09|uštipnúť09|hrýzať-4
+1 plný0e
+1 fotografovať-d|fotiť-c
+1 totožný07|ten istý07
+1 dokonavý-c|plný09
+1 imidž0a
+2 obsahovať07
+1 stena0o|múr0f|hradba0e|val09
+2 nedostatok-f
+1 prísť0l|dôjsť0k|prichádzať0e|prílet-c|príchod-c|príjazd-c|doraziť09
+1 príspevok0c
+1 nástroj0p
+1 opuchnúť-c|expanzia-8|rozšírenie-8
+1 kedykoľvek-9
+1 symbol0h|znak-g|odznak-e
+1 axióma-c|zásada09|princíp09
+1 stále08|nadalej08
+2 sviňa0q|prasa0g|ošípaná0e|brav-5|ošípané-4
+1 pravidlo0h|pravidlá-4
+1 byt0k
+1 stroj0e|mašina0e
+2 štatistika0h
+1 dohoda0i|zmluva-d|protokol-9|pakt-9
+1 modifikácia-c
+1 propaganda-g|podpora-7|propagácia-7
+1 tesný0c
+1 zámok0g|zamknúť0b|zamykať09
+2 test0f|testovať0c|otestovať0c
+2 zlepšiť09|vylepšiť09|zlepšovať09|vylepšovať09|zlepšenie-8|zlepšiť sa08|vylepšiť sa08|zlepšovať sa08|vylepšovať sa08
+1 pamäť0l|spomienka0h|zapamätať-d|naučiť sa naspamäť-d|pamätať si08|spomenúť si08
+3 mešťan-g|občan08
+1 podujatie0i|podnik0g|úloha-e|firma-b|biznis-b|spoločnosť-9
+1 vdýchnuť-9
+1 chémia0q
+1 manžel0h|muž0d
+1 osud0i|kismet-h
+3 vyčerpávajúci04
+1 zbytok0f|zvyšok0d
+1 operácia0f
+1 fyzika08
+2 hostiteľ03
+1 syntéza-c
+1 oko0j
+1 rovný0c|priamy0c|heterosexuálny0c|rovno18|priamo18
+1 logo-9|znamenie09
+2 cudzina-7|cudzia krajina-7
+1 dotyk0c|dotýkať sa17|dotknúť sa17
+1 zisk-8|prospech-8|výhoda-7
+2 strata0f|straty-4
+1 pomknúť04
+1 podobnosť-e|podobať sa-c|podobný08
+1 predaj-k|predavač-8|predavačka-8
+1 podľa0h
+1 prevaha-9|nadradenosť-9
+1 hostiteľ0m|pán-c|hostiteľka0c|majiteľ19|vlastník19|majiteľka19|vlastníčka19
+1 fajčiť18
+1 zvýšiť06
+1 nešťastie-j|bieda-8|smola-7
+2 vrátiť sa0i|navrátiť sa0i|prísť späť0e|vracať sa07
+1 spravodlivosť-d|spravodlivý09
+1 naliehavý08
+1 úprava-h|prispôsobenie-h
+2 doprava0i|preprava-g
+1 stav0i
+1 čínsky0e|Čína0b
+1 pauza03|pomlčka03
+2 konzervovanie-4
+1 dĺžka0l
+2 zemepis09|geografia09
+1 zavrieť0m|zatvárať0d|zatvoriť0d
+1 pri19|blízko19
+1 súkromný0b|jedinec-8|jednotlivec-8
+1 skutočnosť0b|realita09|realistický09
+1 entita-9
+1 od0e
+1 zeleň0e
+1 nemoc0p|choroba0p
+1 sedliak0m|roľník0k|poľnohospodár0j|mužik-h|sedliačka0g|farmár0e|dedinčan-c|vidiečan-c|dedinčanka-c|vidiečanka-c|roľníca-9|roľníčka08|farmárka08|poľnohospodárka08
+1 mocný0c
+2 tešiť sa06
+1 softvér0n
+1 formulovať04
+4 dnes0j|dnešok09
+2 rozvod0i|rozviesť0c|rozvádzať0c|rozviesť sa0b|rozvádzať sa0b
+1 spokojný1d|uspokojiť0c|uspokojovať0c|uspokojenie-9
+1 nasledujúci02
+1 film0j|video1b
+1 seba03|svoj03
+2 diera0f|jaskyňa0d
+3 čítať0d|premýšľať-9
+1 seba03
+2 odraz-8
+1 množina-g
+1 radosť-c|prekvapenie-9
+1 hodnotenie0e|ocenenie-d|zhodnotenie-d|oceňovanie-4
+1 žiadosť0i|žiadať-f|prosiť-e|prosba09|požiadavka09
+1 kameň0n|skala0h|kamene-4
+1 po02
+1 manipulácia-9
+1 typ0i|sorta-8
+2 hodiť1a|vrhnúť1a
+1 nosiť0j|niesť0j|voziť0e|viezť0e
+2 zavolajte políciu0c
+1 pozadie0h
+1 povesť0h|legenda0h
+1 jedinečný-9
+1 návšteva0i|navštíviť09|navštevovať09
+2 uľahčiť-8
+3 tak rýchlo, ako je to možné09
+1 súhlas-f|schválenie-d|schváliť09|schvaľovať09
+1 prežiť0j|prežívať0j|prežitie-j|zažiť-9
+3 počítač0q
+1 ročník0c|kniha-9
+3 opatrenie0c
+1 vynález0j|vynájsť0c
+1 liek-e
+1 odborník0e|odborníčka-c|špecialista09|špecialistka09|znalec08|expert08
+1 liter-h
+2 tmavý07|temný07
+3 námestie0q
+1 svoj03|každý03
+1 udať-8
+3 spolupracovať-c|spolupráca-8
+3 absorpcia-4
+3 tona0o
+1 golier2d
+2 kruh0l|okrúhly0i|dolár-c|jüan-9
+1 náklad08|náklady-5
+2 rozhovor0j|konverzácia0j|hovoriť0c|konverzovať-7
+2 chýbať07
+1 medicína0h|lekárstvo0g
+1 písmeno0l|abeceda-g
+2 prísada08
+1 nikdy08
+2 uhol0h|uhol pohľadu0d|pohľad09|hľadisko09
+1 ad hoc-j
+2 osobne0h
+1 myslieť0e|premýšľať0d
+1 inštalovať-4
+1 bohatý08
+1 sám0g|osamote09
+1 riaditeľ0k|riaditeľka0i|režisér0d|réžia-9|riadenie-9|režisérka07
+1 obsahovať07
+1 skoro02|čoskoro02
+2 rozporuplný-c|ambivalentný-c|antinómia-8
+1 žena09
+1 vec0i|objekt07|predmet07
+1 prst0r|prsteň-8|obrúčka-8
+1 písanie0c
+1 automatický0a|dobrovoľne19|automaticky08|samočinný05
+1 bohužiaľ-7
+1 cítiť07|dotýkať sa07|dotknúť sa07
+2 dôsledný04|dôkladný03
+3 dobro04
+3 rozviť0c|vyvíjať0c|vyvinúť0c|rozvíjať0c|zrelý-9
+1 sám0e|osamote09
+1 Afrika0q
+1 separácia-4
+1 tajomný0h|záhadný0h|záhada-c
+1 tvar09|forma-9
+1 šťastie0i
+2 kvalifikácia0i
+1 fond-c
+1 mimoriadny-a|neobyčajný-8
+2 hovoriť0c|rozprávať0c
+2 logika0l
+1 dizertácia0c|diplomová práca0c|esej-8
+1 zázrak0r|div0l|čud0h
+2 dráma0g|hra-e
+1 riaditeľ0d|šéf-8|šéfka-8|manažér-8|správkyňa-8|manažérka-8|riaditeľka-8
+1 vrátane03
+2 vozidlo-h
+1 predísť0d|zabrániť-a|vylúčiť-8|odvrátiť-8|zamedziť-8|znemožniť-8
+4 vek0i
+1 podpora-7|propagácia-7|poradenské činnosti-4
+1 meniť0e|zmeniť0e|premena-9|prechod-8
+2 televízny kanál-9
+2 namiesto09|naopak08
+1 efektívnosť0e|účinnosť-4
+1 známy04
+1 ukázať0c|ukazovať0c
+3 rozvinutý03
+2 celebrita0o|hviezda0m
+2 presvedčiť0f
+1 tím0e
+1 zábava0m|rekreácia-f
+1 odvaha0r|chrabrosť-g
+3 verejnosť09
+1 žena0k
+1 rieka0i
+1 dovoz-9|import-9
+2 hráč09|hráčka07
+2 bohužiaľ-7
+1 podzemný0o
+2 stavať04|budovať03
+1 pôvodný03
+2 miestny09
+1 opakovať0h|opakovanie-c
+1 považovať08|zaobchádzať08
+1 protivník0n|súper0l|odporca-f|protivníčka0e|sok0b|antagonista-b|rival09|sokyňa09|súperka09|rivalka09
+2 mozog04|mozgový02
+1 výmena0d|vymeniť-7|crossing-over-4
+1 pokrok0i
+1 génius-9
+2 zdravotníctvo08
+1 laboratórium0o|laboratória-4
+1 prevod-9|súkolie-9|rýchlosť-9|prevodový stupeň-9
+1 uzol3h
+2 had0l|hady-5
+1 jednako03|napokon03
+1 rozbiť0c|zlomiť0c|rozbiť sa0c|zlomiť sa0c
+1 pojem09
+1 značka09|ochranná známka-8
+1 teraz08|dnes-7
+1 vždy09|odvždy09|odjakživa09|od začiatku09|po celý čas09
+1 nebo0r|obloha0j|nebesia0i|nebesá-e
+2 za03
+1 jediný-c
+1 rovný0e|znamenať-c
+2 zvedavý0h
+2 secesia-e
+1 mentalita-8|psychologická-4|psychologické-4|psychologický-4
+1 oceniť0c|tešiť sa08|baviť sa08
+1 veslovať0d|škrabať1c|škrtať-7|škrtnúť-7
+1 zdvihnúť08
+1 karhať07|nadávať07|vyčítať-6|sprdnúť-6|skritizovať-6
+2 tvrdý0h
+1 zrieť1h|dozrieť1h|zrelý0f|dospelos-4
+1 či03|ak03
+1 krok za krokom09
+1 azda06|možno05
+1 poistenie0i|poistka0c
+2 partner09|partnerka09
+2 skúška-f|test0c|testovanie-4
+1 rast-j|vzrast-h|rásť0h
+1 smernica-9
+2 porodiť1c|rodiť1a
+1 plod-h|ovocie-c
+2 zlepšenie-8
+1 legálny03
+1 nálada0d
+1 farba04
+2 detail0c|podrobnosť0c
+2 prítomný09
+1 kopa0e|stoh-c|zhluk-6
+1 starý0i|dávny08|antický07|starobylý07|staroveký07
+4 kupec0p|obchodník0o|podnikateľ0m|obchodníčka0c|podnikateľka0c|obchodníci-4
+1 prenasledovať0e
+2 pozdĺž03
+1 inovácia0h|inovovať0c
+1 vynikajúci07
+2 zrno0e
+1 nehoda0h
+1 hračka0n
+3 opitý0m|opilosť-8
+1 tvár-f|výraz0c
+1 bezpečie09|bezpečnosť09
+2 súd0g
+2 muž0h|chlap05
+3 robot0h|roboty-4
+2 variť0h|zovrieť09
+1 sklo0o|krištáľ-c
+1 vymeniť0i|namiesto0h|vymeňovať-9
+1 riziko0q
+1 postupne09
+1 autogram-h|podpis0d
+2 rozprávka-j|mýtus0i|bájka-d|príbeh-d
+2 želanie0n|prianie0i|priať0h|túžba0e|priať si0d
+2 vejár08
+2 sťažnosť-9
+1 zlato0i|zlatý09
+1 riadiť0e|šoférovať0d
+1 práca0n
+2 prax0e
+1 zebrať0l|zbierať0l
+1 úsmev0e|usmiať sa09|usmievať sa09
+1 lepiť0b
+1 pozdĺž03
+1 kontakt-7|spojenie-7
+1 vlastniť07
+2 pokoj-m|pokojný09
+1 predpoveď0k|predpovedať0j
+5 javisko0c|aréna-9
+2 pracovná sila-9|personál08
+2 úcta0b|rešpekt09|mať úctu09|rešpektovať09
+1 slabý0c
+1 vytrvať-8|strpieť-8
+1 prosperita-i
+1 výslovnosť0s|vysloviť0h|vyslovovať0h
+1 náhodou-7
+1 profesia-e|povolanie-e
+1 vrecko0h
+2 básnik0o|poeta0h|poetka0h|básnička0h|bard-9
+1 odísť do dôchodku08
+1 vyčnievať-8
+2 komunikácia-8|dorozumenie-8
+1 téma0e|vlákno-c|predmet09|subjekt04
+1 púšť0o|púšte-4
+1 modernizácia-j
+1 slovná zásoba0d
+1 centimeter-f
+1 hľadať0q|hľadanie0h
+3 dospelý0r|dospelosť-9|plnoletosť-9|dospelá08
+2 potešenie0i|rozkoš0h|pôžitok0g|radosť07
+2 odrody-4
+1 dôkladný05
+2 pokročilý07
+2 výročie0e
+1 činný-c|iniciatíva06
+1 rybník0h
+1 vzdialenosť09
+1 interview0c
+1 aktualizovať0o|aktualizácia0m
+1 obraz03
+1 následok0h|dôsledok0h
+1 opica0l|primáty-4
+1 finále02
+1 chutný0c
+1 kvalita0g|charakter1c|akosť09
+4 okolo09
+2 prítomný09|prítomnosť-9
+1 výnosy-4
+3 vzdušný-c
+2 všade03|zôkol-vôkol02
+1 porušiť0d
+3 záver0c
+1 jesť02
+1 nevesta0e|mladucha08
+1 závislý-9|opierať sa09|spoliehať sa09
+1 to nič-7|nevadí-7|srať na to-7|kašľať na to-7
+3 manželia07|pár07
+1 spálňa0l
+1 opísať0d|popísať08|opisovať08|popisovať08
+1 účet0i|konto0h
+1 výsadba-4
+1 sanitka0g|sanita09|ambulancia09|sanitné vozidlo09
+1 škaredý0e
+2 príliš09
+1 často0c
+2 smažiť-e
+2 mlčať0i|ticho-h|mlčanie-h|mlčanlivý-b
+2 ruža0q
+1 veľkosť03
+2 váha0g
+1 popol0o|sivá1f|šedivá1f|prach0e
+2 teplý0b
+1 zub0n|zuby-5|chrup04|chrupový04
+4 rozdiel0i
+1 dom0f
+1 údajne-h
+3 králik0m|zajac-g
+1 tanec0k
+1 objať0k|objatie0i|objímať0f
+1 strava08
+1 rezignácia-c|odstúpiť09|rezignovať09
+1 chyba0j|vada-d|závada-8|defekt-7|porucha-7
+1 sekretár0f|sekretárka0e
+1 dokonalý1a
+2 zastaviť04
+1 technika-e|technológia-e
+1 zrýchliť0i|zrýchľovať0h
+1 stať02
+1 nekonečný09
+1 letec0f|pilot0e|pilotka09|letkyňa09
+2 daň0p
+1 miesto0f|poloha-7|umiestnenie-7
+1 zemetrasenie0n
+1 tendencia0i|trend0g|sklon-9|trendy-4
+1 pomknúť05
+1 tenký0d
+1 fanúšik18|fanynka18|nadšenec18|fanúšička18|nadšenkyňa18|priaznivec18|priaznivkyňa18
+1 presvedčiť07
+1 emócia0f
+2 súcit-g|sústrasť-e|ľútosť-9
+2 klzký0c|pokĺznuť sa1c
+1 stisnúť17
+3 šaty-j|oblečenie0h|oblek0f|úbor09|kostým09|odev09
+1 poprieť09|popierať09
+1 zmluva0k|dohoda0j|kontrakt0d
+1 citlivý0h|umožňujúci-4
+1 tlačiť0f
+1 múdrosť0m
+1 registrácia-g
+1 vlhký0l|mokrý0i|mokrá-4|mokré-4
+1 kde bolo-4
+1 viac-menej-7
+1 prednáška-i
+1 poslúchať09|poslúchnuť09
+1 obísť03
+1 dopraviť-9|prepraviť-9|doručenie-7|komunikovať-7
+4 zablúdiť09|stratiť sa09
+1 príhodný0b|vhodný-7
+1 dávať pozor09|venovať pozornosť09
+1 kláves0c
+1 identita-c|osobnosť09|totožnosť-8
+2 mimo02
+1 inžinier0g|inžinierka09|technici-4
+3 predávať03
+2 láskavý-8|mierny-7|prívetivý-7
+2 uteší0f|utešiť09
+1 mäkký0i
+3 vzletová a pristávacia dráha1e
+1 páliť0g|horieť0f|spáliť09|zhorieť09|horenie-5
+2 dovedna05
+1 purpurový0c
+1 klonovať-f|klon-c|kópia07|replikácia-5|duplikát05
+1 vymeniť03
+2 nocľaháreň0f|internát0e|hostel-7
+2 ostroha03
+2 nevyhnutne09
+1 nehoda0c
+2 situácia0d|poloha08
+1 bohatý1d
+3 esencia0m|podstata0f
+5 spotreba-4
+1 krídlo0i
+1 rozumný03|rozšafný02
+2 súčet-9|súhrnné údaje-4
+1 plytký0f
+1 žalúdok0j
+1 kapacita03
+1 odporúčanie-d|odporúčať0c|odporučiť0c
+1 vyzerať0f|zdať sa-7
+1 generácia02
+1 hláska-c
+3 umenie03
+1 advokát02
+2 výstava03
+1 sval0l|svaly-4
+1 nadísť03
+1 okolo19
+2 rozdeliť-d|deliť-c
+1 registrovať0c|zaregistrovať0c|registrácia-8
+1 pravidlo-e
+1 jeden02
+2 spoľahlivý0b
+1 pokojný-d|živý a zdravý0d
+1 nenosený03
+1 dínom-dánom03|ľahko03
+1 rukavica-j
+4 bremeno0m|náklad-7
+1 zem08
+1 dav0g
+2 skúsenosť0f
+2 diagnóza-k
+2 negácia-j|negovať-c|negovanie-c|popieranie-c|poprieť09|popierať09
+1 postava0f|figúra0b
+2 semeno0f|semená0b|osivo-4
+1 ústa0j
+1 dávno0f|už0c
+2 biedny0g|chudobný0g
+2 domáce zviera0c
+2 fotografia0o|fotografovať-d|snímka0c|fotiť-c
+1 oblek09
+2 lúč-e
+1 interagovať0c|vzájomne pôsobiť0c|komunikácia-8
+2 zvon0g|zvonček0e
+1 triasť0h
+1 súčasný0e
+1 dovoz0h|vchod1c|import09
+2 povinnosť0j|záväzok-9
+2 schváliť0f|schvaľovať09|súhlas-8|schválenie-8
+1 jüan09
+4 ísť0d|chodiť08|ísť peši07|ísť krokom07
+2 zarobiť08|snažiť sa-8|usilovať sa-8|zarábať si06|zarobiť si06
+1 rozprávať09|porozprávať07
+3 vagón-j
+2 hĺbka0j
+4 podpis-c|podpísať09|podpisovať09
+1 útulný-e|pohodlie-c
+1 slza-g
+2 garáž0l
+1 tovar0o|náklad09
+1 rezervácia-e
+1 gesto-e|póza-9
+1 spotrebiteľ0i|spotrebiteľka0c|spotrebitelia-4
+1 balík0e|balíček-8
+7 bubon0i
+2 čakať0e|očakávať-9
+1 energia0f
+2 vyplniť0d|vypĺňať08
+2 náklad0d|stáť0c|výdavok-9|honorár-8|poplatok-8
+1 objektívny0h
+1 poškodenie0k|raniť0c|škoda0c|škodiť0c
+1 bolesť0m
+1 súdiť03
+1 batéria0n|baterka0e|článok-c
+2 kúrenie-e|zohriať-9|zohrievať-9|vykurovanie-5
+3 zôkol-vôkol04
+1 kukurica0j|kukurica siata-5
+1 aplauz0c|potlesk0c
+1 zisk0f|prospech08
+1 dedina-7|ves-6
+6 transakcia-f
+1 riedky02
+2 reč04
+1 naživo0c|na živo0c
+1 dospelý0i|dospelosť09|plnoletosť09|dospelá08
+4 náhodou0e|náhodný0c|náhodne-c|občas-9|občasný-9|zriedkavo-9|príležitostný-9|príležitostne-9
+1 schopnosť0j|šikovnosť08
+1 divadlo0j
+1 ľúbiť0c|milovať0c|mať rád08
+1 baba18|stará matka17
+2 opatrný09|obozretný09|dávať si pozor-9|mať sa na pozore-9
+1 budúci04
+2 mrznúť03
+2 benzín0r
+1 myšlienka-d
+1 pýtať sa0f
+2 pokuta0a
+1 kravata0p|viazanka0h|nákrčník05
+2 váhať08
+1 hmla0m|opar-4
+1 ovocie0h
+1 odmena0i|odmeniť0g|cena-9|ekonomické stimuly-4
+4 zemiak0k|arašid-7|zemiaky-6
+1 dosť-h
+2 pobyt0e
+1 titulok0h|názov09|nadpis09|záhlavie09
+2 približne-8
+1 pozdrav-h|zdraviť0d|vítať09
+1 bezpečnostný pás0c
+1 slon0n
+1 hotový-7|spôsobilý-7|pripravený-7
+1 vopred07
+2 polnoc0k
+1 krok08
+3 zvyk09|obyčaj09
+1 zdolať09|prekonať09
+1 vybrať0i|vyberať0i|vybrať si08|vyberať si08
+1 výživa0i
+1 spoliehať02
+4 spánok0g|spať0b
+1 zmenšiť03
+1 neplatný1c
+3 balíkovanie-4
+1 poleno-c|drevo0a
+1 žatva1c|úroda1c|zber úrody-4
+2 chvost0h
+1 bojové umenie0g
+2 broskyňa0m|broskyne-4|Prunus persica-4
+1 dezert-d|pečivo0c|svačina08|občerstvenie08|predkrm-7|predjedlo-7
+2 cudzí0i|neznámy0i
+1 kaligrafia09
+1 výslovnosť04
+3 vypočúvanie-h|pochybnosť0f|výsluch-c
+1 pás09
+3 rozmazaný0f
+1 užitočný0k
+1 Číňan02|čínsky02
+2 hmyz0f
+4 ostroha03
+1 alergia-h
+1 šoférsky preukaz0j
+1 zamestnanie-f|zamestnanosť-4
+1 nezamestnanosť-j|nezamestnaný06
+1 chvat02|náhliť02
+1 snop-h|viazanica-c|zväzok0a|viecha-8|zhluk-6
+1 motýľ0p
+1 ticho04
+1 zelenina0j
+1 stisk ruky-c|podanie ruky-c|potriasť rukou0c
+5 drahý0h|vzácny0h|cenný0c
+1 hmyz-e
+1 oblasť0e|kraj0d|provincia0d
+1 poštová známka0k|známka0j
+1 konzultácia-7
+1 pohodlie-9
+5 naklonený-f|šikmý-9|skosený-9
+2 oddelenie09
+1 dedko-e|starý otec-e|dedo-e|ded-9
+3 odvrátiť-8
+1 prv04|skôr03
+2 trasa08|itinerár08
+1 kačka0k|kačica0j
+3 škodlivý0i|nezdravý04
+1 bojovať-k|biť sa-e|boj-c|bitka-c|zápas-c|snažiť sa08|usilovať sa08
+1 hrniec09
+1 pozičať si-7|požičiavať si-7
+3 sivý0j|sivá0f|šedivá0f
+1 vizitka0f
+2 plachta-i|prestieradlo-c
+3 tlieskať0e|aplauz-c|potlesk-c
+2 amatérsky-c|neprofesionálny-c
+2 rozhodca0c|rozhodkyňa0c
+1 šírka0k
+1 dlhoročný04
+1 chvála0b|kompliment-9|chváliť08|pochváliť08|pochvala06
+2 obrazovka0h
+1 strom-d
+2 zlepšiť sa-8|vylepšiť sa-8|zlepšovať sa-8|vylepšovať sa-8
+1 balenie-5
+1 hruška0n|hrušky-4
+1 úzky0j
+3 chodec0f|chodkyňa09
+1 pravý0e|úprimný0d|úprimnosť-7
+2 obálka0k
+2 zanedbať0g
+1 schopný0n|zdatný09
+2 vzor-7|štýl07
+1 živý-8|energický-8
+1 ženích0m
+5 chyba-e|trapas-7|prešľap-7
+3 pohľad09
+2 vynoviť03|obnoviť02
+1 darovať03|oferovať03
+1 ulička0h|alej0b
+1 učebné materiály-4
+1 nožnice0n
+1 inteligentný0c|um-7|intelekt-7
+1 domovina-i|vlasť-d|rodné mesto0d|domov-8|otcovizeň-8
+3 stav09|choroba07
+5 subjektívny0h|poddanský-4|podmetový-4
+3 nájom08|nájomné08|renty-4
+3 skriňa0a
+1 schudnúť0h
+1 balón0l
+1 balkón0n|veranda-i
+1 diplom-e|certifikát0d|osvedčenie09
+3 hustý0d
+3 spôsob-c
+1 klávesnica0u|klaviatúra0j
+1 pešo0e|chôdza-e|ísť-b|chodiť-b|chodenie-9|ísť peši-7|ísť krokom-7
+4 piesok0i
+5 liek-8
+3 úradník-f|štátny úradník0c|verejný činiteľ0c|štátny zamestnanec0c|funkcionár-9
+1 hrúbka0k
+1 chan-jü pchin-jin09|latinizácia-7|romanizácia-7
+1 dokumentárny film0f
+1 nabiť0c|nabíjať0c
+1 láskavý0d|prívetivý09|priateľský09
+1 nadšený04|entuziastický04
+1 gril0f|grilovať-8
+2 krok02
+3 materská škola0f|jasle08
+1 slza0g
+1 dať-b|dávať-b|darovať-7
+2 výhľad09|pohľad09
+1 metafora0h|prirovnanie-8
+1 hosť03
+3 dobrovoľník0m|dobrovoľníčka0c
+1 škodlivý0e
+1 tofu0i
+1 výročie0e|jubileum-c
+1 vlaha03
+1 nadpis-9|záhlavie-9
+1 šál0k
+1 colnica-e
+1 rajčina0l|paradajka0k|rajčiak0e|rajčiaky-4
+1 výmenný kurz-4
+1 seminár-c
+3 ubytovanie0d|nocľah-9
+2 ručne04
+3 bojazlivý0d|zbabelý-8|nesmelý07
+3 známy0j|známa0e
+2 kredit0f|úver0c
+2 mandarínka0h|pomaranč0d
+2 krok03
+2 pošta0q
+2 trávenie-j|tráviť0h
+1 pracovňa09
+1 elementárny03
+3 kmotor02|kmotra02
+1 dažďová voda0j|dažďovica0c
+2 úhľadný09|upravený09|usporiadaný09
+3 rezervovať0j|zarezervovať0j|abonmán-9|predplatné-9|predplatenie-9|rezervácia-8
+2 dojemný04
+3 navštíviť09|navštevovať09
+1 nahrať09|poslať09|odoslať09|odovzdať09
+2 večer0d
+1 pasívny0c|záporný0c|negatívny0c
+2 kaďa0j
+4 darovať09
+2 rifle0j|džínsy0h
+2 entuziastický-e|vášeň-8|horlivosť-7
+2 turizmus-d|turistika-d
+4 hlavné mesto07
+1 nespavosť0h
+1 elektrický0e
+1 perón0c|nástupište0c
+2 registrácia-8
+1 životopis-d|rezumé-7
+1 ročník09
+1 mentalita-d
+1 šťastnú cestu0e
+2 paplón06
+4 kupec0f|obchodník09
+4 pantofel-c
+4 vidlička0j
+4 schopnosť08
+1 domáca práca08
+4 obraz0i|kresba0e
+1 chrípka0r
+2 šikovný05
+5 budík0j
+1 skóre0f
+3 zľava0m
+2 uhorka0r|uhorky siate-4|Cucumis sativus-4
+3 sprostredkovateľ-f|prostredník-9|prostredníčka-9|sprostredkovateľka-9
+4 guma0k|kaučuk09
+1 zmrzlina0e|eskimo05
+3 opraviť0e
+1 štvrťrok0c
+1 pracovitý0f|pilný0e|usilovný0e|pracovitosť-9
+1 výnimočne-9
+1 policajná stanica07
+2 ryža05
+3 hlasitosť09
+1 kalendár0k
+1 bambus0m
+5 baba17|stará matka17
+2 štátny sviatok0e
+1 knižnica0k
+1 cestovná kancelária0c
+1 pot0e
+2 Nový rok0l
+1 predpoveď0g|predpovedať09
+1 zľava-9|podpora07|propagácia07|podpora predaja-4
+1 núdzová situácia09
+3 hluk0f
+1 slamka0h
+2 pomaranč0h
+3 Silvester09|silvestrovský04
+a vejár0e
+6 nedávno-b|v poslednej dobe-9
+1 unáhlený-9|prenáhlený-9
+2 QR kód0c
+1 parapet0c
+2 pracovisko0l
+4 zvieratník0c|zverokruh07
+2 myš0f
+6 sójové mlieko09
+1 dotazník09
+2 dobre-i|v poriadku-e|no-c|dobrý-8|súhlas-6|áno-6
+1 pozerať0c|dívať sa0c|podívať sa07
+1 až-9|keď-9|keďže09|považovať08|zaobchádzať08|akonáhle07|ak-7
+1 riadok0d|v poriadku-c|súhlas-6|ísť peši-6|ísť krokom-6
+2 číslo-d|počítať08
+1 oddelenie-d|fakulta-9
+1 šéf-7|hlava-7|náčelník-7
+1 liať-9|naopak-7|dole hlavou-7|hore nohami-7
+2 množstvo0h
+2 chrbát0c
+a skromný07
+6 pravítko0i
+8 okoloidúci0c
+3 na03
+1 avšak02|lenže02
+1 stať sa19|stávať sa19
+1 pretože1d
+1 hou02
+2 zabiť0i|zabíjať08
+1 býk-e
+1 zväzok-f
+3 niť0j|vlákno0i|nitka0h|šnúra-h|špagát-h|povrázok-h|drôt-e|čiara0e|trasa-7|dráha-7
+1 prosiť0e|žobrať0c
+1 pištoľ0h|kopija1c|oštep19
+1 ešte nie0e
+1 látka0e|handra0e|prachovka09|súkno07|plátno07
+1 vydanie28
+1 rod29|rody-4|Myriophyllum-4
+1 veža0j|pagoda09
+1 vojna0m
+1 boh0o|božstvo0j
+1 mesto0h|mestečko-e
+1 stred0j|ústredný1j|centrálny1h|centrum0a
+1 hrom0i
+1 sústava02
+1 mužský99
+1 žltý0p
+1 čeľaď7c
+1 pani0r
+1 vojsko0l|ozbrojené sily0l|armáda-g|oddiel-c
+1 politika0j
+1 stáť0g
+2 definícia0k
+1 ostrov0l
+1 verzia0f|vydanie0d
+2 cisár0k|cár0f
+1 kancelária-9|žúr-7
+1 talent0i|nadanie0d
+1 pešiak-j|vojak-9
+3 ozbrojené sily08
+2 útok0o|napadnutie0e|útočiť0e|agresia-c|prepadnutie-9|napadnúť08
+1 zostať0d|hlúpy29
+2 pozerať03
+1 kradnúť0e|ukradnúť0e
+2 smrť0p|hynúť-8|zhynúť-8|zahynúť-8
+1 hlava0k|kapitola0h|odsek0g
+1 kráľ0q
+1 nazvať2c|menovať2c|nazývať2c|pomenúvať2c
+1 prvok0h|element05|chemické prvky-4
+1 advokát02
+1 moc0h|autorita0e
+1 prečo0b
+1 zbraň0o|zbrane-9|výzbroj-9
+1 séria0c
+1 hoci03
+1 revolúcia0n
+1 špunt16|zátka16
+1 pole0l|roľa0b
+1 rozkaz0k|príkaz0k|rozkázať0c|rozkazovať0c|mandát-8
+1 osoba04|postava03
+2 prejsť03
+1 ľutovať1c|mať súcit s1c
+2 titulok-j|titulky-c
+2 palác0k
+1 oficiálny19
+2 skupina0c|organizácia-9|banda-7
+1 nechaj tak-c|nevšímaj si to-c|netráp sa nad tým-c
+1 prinútiť0b|nútiť16|donútiť16
+1 koža0u|pokožka0f|šupa0e|šupka0e|useň-7
+1 obec-9
+2 za prvé-7|v prvom rade-7|už vôbec nie-7|vonkoncom nie-7|a predovšetkým-7
+1 pokojný0c
+2 mat1l|šach1i|šógun-h|šachmat1c|generál09
+1 energia0l|sila-c
+1 boj1s|bitka1p|bitva1i|bojovať0f|biť sa08
+1 nenávidieť0b|nenávisť09|zášť-7
+1 vystrašiť08
+1 sudca0h|sudkyňa09
+1 vyvolený-c
+2 demokracia0n|demokratický1a
+1 moc1h
+1 bunka0o
+1 jadro0e
+1 vymeniť0c
+2 napísať04
+1 dirigent29|dirigentka29|režisér-9|riaditeľ-9|režisérka-7|riaditeľka-7
+3 nárečie0k|dialekt0d|idióm-c
+1 trajektória3b|dráha0b|orbita19|obežná dráha19
+1 pomoc1h
+1 masa-c|útvar-c|skupina-c|organizácia0b
+2 vrátiť sa27|vracať sa27|navrátiť sa27
+1 pristať03
+1 obchod0m
+1 hrdina0j|hrdinka0e
+2 prírodoveda57
+1 plánovanie-4
+1 kov0m|metal0c|kovy-4
+2 pokúšať sa08|pokúsiť sa08
+1 samovražda0k|spáchať samovraždu0i
+2 rozpor0m|rozdiel0j|diskrepancia0i|nezrovnalosť0i
+1 konflikt0j|stret0h
+1 mier0q|pokoj0g
+1 utiecť09|utekať07
+1 funkcionár0e|úradník09|funkcionárka-9
+1 anšlus-h|anexia-e|fúzia-c
+2 základňa0c
+1 model0c|modely-4
+1 sústava0h|systém0c|režim-8
+1 asociácia0h|spolok0e|združenie0c|spoločnosť09
+2 ženiť sa08|vydať sa08
+1 krok03
+1 výbuch0f|vybuchnúť19|výbuchy-4
+1 nikdy0d
+1 investícia0j
+1 letectvo0g
+1 tma0n|temnota0n|tmavý0e|temný0d|zatemnenie-4
+1 varovanie-c|varovať08|vystríhať08
+1 transakcia2e
+1 objekt0i|predmet0f|teleso0c|vec07
+1 kyvadlo3e|hojdať sa-7|krát-7
+1 hnilý03
+2 pomoc03
+1 okres03|oblasť03
+1 emigrant0h|vysťahovalec0h|prisťahovalectvo-g|prisťahovalec0f|migrant-c|emigrácia-c|migrantka-c|emigrantka0c|vysťahovalkyňa0c|vysťahovalectvo-c|imigrant09|imigrácia-9|imigrantka09|prisťahovalkyňa09
+1 spor07|rozopra07
+1 krúžok0f|oprátka-d|slučka07
+1 princezná0j|kňažná0f
+1 dedičnosť-h|dediť1e|zdediť1c|dedenie-c
+2 vojak0b
+1 vykonať-9|vykonávať-9|fungovať18
+1 sieť0m
+2 štart02
+2 dokument-7
+5 predchádzajúci-c
+3 tkať0f|prepletať0c|organizovať18
+1 pieseň03
+2 hlava0d
+2 meč0h
+1 vlk0q|vlčica-6|vlky-4
+1 výbuch-9|vybuchnúť09
+4 hrôza-9
+1 srdce0m
+1 dvere1b
+1 matka0l|ženský39|matica-8
+1 streliť0o|strieľať0n|vystreliť0h
+2 kancelár0e|vezír-9|minister19|ministryňa19|kancelárka09
+1 tehotenstvo2h|gravidita2g|tehotný0d|počatie-c|brezivý08
+1 manga-h|komiks0e|karikatúra0c
+2 buď02
+1 borovica0g|sosna0e
+1 kopať0i|ryť0h
+2 kanál1l|televízny kanál19
+1 prestavba-c|rekonštrukcia-c|prestaviť04
+1 symbol0i|znak-b
+2 roku Pána-f|po Kr.29|anno Domini-9
+1 charakteristika0e
+3 obruč-7|slučka-7|výbeh-6
+1 tlačiť09
+4 manželstvo0h|sobáš0e
+2 stroj0e|mašina0e|mechanizmus-8
+1 mozog-7
+2 civilizácia0i
+3 rosa0l
+1 občan0k|občianka0f
+1 dobrodružstvo0e
+2 klub0j
+1 riešenie89
+3 výročný19|každoročný19
+1 striebro0r|strieborný09
+1 hriech1h|zločin19
+1 odpovedať0c
+1 poctivý08
+1 utiecť0f|útek0d|únik09
+3 noha0o
+1 vírus0l|počítačový vírus0e|vírusy-5
+1 cena08
+1 vďačný0q
+2 hypotéza2g|domnienka2d|hypotetizovať-9
+1 komentár0i|komentovať0c|kritika-7
+1 génius0j|nadanie0b|talent09
+1 do0e
+1 akadémia-c|spoločnosť1b|spolok17
+1 práca08
+2 ženiť sa08|vydať sa08
+1 zvracať0c|pľuť-7
+1 ťahať1b|tiahnuť1b|potiahnuť1b
+1 vyvstať03
+1 verejnosť09
+2 rýdzi03
+1 pacient0f|pacientka0f|chorý08|chorá08
+1 hustota0h
+2 hlasovať0j|hlasovanie0h|hlas0g|odhlasovať09
+1 princ0l|knieža0j
+3 biť0p|udrieť0n|úder2h|tĺcť-d|útočiť08|napadnúť08
+1 čas0g
+2 ťahať0j|vliecť0i|vláčiť0c
+1 editovať0o|zmeniť0j|redaktor1c|redaktorka1c
+1 sľub0c|sľúbiť0c|súhlas-9|súhlasiť-9|sľubovať07
+1 morálka1j|etika1b
+1 boj0r|bitka0n|bitva0e|zápas0c|bojovať0c|biť sa08
+1 milimeter0m
+1 miešať09|zmiešať09|zmiešavať09
+1 gén0h
+2 aktivovať38
+1 súťaž03
+1 diplomacia0n|diplomatický1h
+1 divý-e|divoký-e|pole0a
+1 trest1f|trestať0c|potrestať0c
+1 brániť03
+2 premeniť03
+1 samo-03|seba02
+1 vrchol2f|vrch0c
+2 násilie0c
+1 vytvoriť03
+2 terén09|reliéf09
+2 osamelosť-e|samota-c|osamelý09
+1 infekcia0i|nákaza0c
+2 prekvapený-g|prekvapenie09
+1 koniec1c
+2 mena0n|peniaze2l|valuta0c|peňažný1c|meny-4
+3 niekedy08
+1 obrad0l|rituál-k|vyznávanie-c
+1 dojča0j|bábätko0f|nemluvňa0d|bábo0a
+2 oponovať-9
+1 súbor0f|archív0f|spis0e|šanón0c|archivovať0b
+1 prsteň0h|obrúčka0f
+1 ropa0k|nafta0j
+4 zahrabať07|pochovať07
+1 hustý0a
+1 kryť09|prikryť09|prikrývať09
+3 zniesť09|vydržať09
+2 ruina-9|rozvalina-9
+1 metastáza-d|presunúť0c|preniesť0c|previesť0c
+1 potvrdiť09|potvrdzovať09
+1 obvod0c
+1 meď0m
+3 mechanizmus0c
+1 myš0h|potkan0g|krysa0e|potkany-4
+1 očividne0j|zjavne0i|evidentne-d|samozrejme0c|zrejme-9
+1 frekvencia0l|početnosť0c
+1 plyn0k|plyny-4
+3 premiér0n|predseda vlády0n|premiérka0h|predsedkyňa vlády0h|kancelár-e|kancelárka-9
+1 spln03
+1 krk0f|šija0d
+2 upraviť-8|čistenie-4
+1 pôvod0i|vznik07
+1 rokovanie1d|vyjednávanie1d|rokovať08
+2 spolu0c|spoločne0c
+5 zázračný03
+1 generovanie-8|generovať05
+4 pevnina-8
+3 rehabilitácia-8|prestavať05
+2 zhodovať24
+1 výstroj0f|vybavenie09
+1 symptóm08|príznak07|symptómy-4
+1 perióda0c
+1 Organizácia Spojených národov0k|OSN-j
+1 studňa0j|studne-4
+2 majster08|majstryňa08|guru-7
+1 približne08|viac-menej07
+1 hnev1l|zlosť1h|zúrivosť1c
+1 norma0f|špecifikácia09
+2 vesmír-e|kosmos-e|kozmický priestor08
+1 predstava0a
+1 kríza0q
+1 skrývať0c|skryť sa08|schovať sa08|skrývať sa08|schovávať sa08|skryť06|schovávať06
+2 fasáda-e
+1 rúcho03
+2 taktika0f
+1 bitka04|bojovať04
+1 prerobiť09
+1 učiteľ-7|učiteľka-7
+1 vývoz1e|export19
+1 prelom0c
+1 či03
+1 štvorcový meter0d
+1 koleso0h|krúžok0e
+1 viesť03
+1 smútok-k|zármutok-j|smutný0f
+1 majetok0m|vlastníctvo08
+1 mesto0i|veľkomesto07
+2 chaos-h|zmätok-h|neporiadok-e|bordel-9
+1 dav-b
+1 česť0g|sláva1c
+1 strieľať0n|streliť0i|streľba-h|výstrel-e|páliť09|vystreliť09
+1 číslo0d|množstvo-a
+4 pena1d|namočiť0c|vymáčať0c|bublina1c
+1 tácka-9|tácňa-9|podnos-9
+1 odolať0e|odpor1e|odolávať08
+3 stavba0n|budova0m|dom0e|výstavba07
+2 opísať0h|popis-e|opisovať0d|popísať08|popisovať08
+1 triezvy0k|zobudiť sa0j
+1 príležitosť0h
+1 rana09|rany-4
+1 zásada09|princíp09|zdôvodnenie-9
+3 neprestajne08
+1 zrod-c
+1 stupeň0c
+2 túžiť0j|cnieť0j|mať zálusk-9
+2 podvod-j|oklamať0i|klamať0f|podviesť-9
+1 hrať-f
+2 bielkovina0n|bielkoviny-4
+1 explodovať03
+3 schopnosť0h|technika08
+1 existujúci0e
+1 krv0c
+1 opierať sa-9|spoliehať sa-9
+2 prístav0o
+1 pomyselný-c|imaginárny-c|ilúzia19|fantázia19|predstava19|halucinácia-9
+1 zostaviť03
+1 ideológia-7
+1 rovnosť1j|rovnaký09
+2 pravítko29
+1 tŕň0j|pichliač0e|žihadlo-d|tetovať-d|bodnúť3b|osteň09|trieska-8|štiepka-8|pichnúť16
+1 titul2c
+1 kresliť0c|nakresliť0c|maliarstvo-9
+1 integrácia-e
+1 elektrina0j|prúd0c
+3 ťažký0d|obtiažny0d
+1 presný0f|precízny06
+1 objem0i
+1 spravodlivosť0o|spravodlivý17
+1 smernica-e|usmernenie-c
+2 od1f|z1e|zo17|pred17
+1 zasoba0e|zásoba-9|inventár-9
+1 prílet-c|príchod-c|príjazd-c
+1 šošovka0h
+1 prejazd class dub1c|komunikácia class ulica1c
+1 iniciatíva-6
+1 trpieť08
+3 jed0j
+1 pre-03|cez03
+1 kontrola-8
+1 finančný1i|financie09
+2 obsadiť03
+1 spor-7|rozopra-7
+1 poradca0k|poradkyňa0f|konzultant0e|radca-c|radkyňa-c|konzultantka0c|poradcovia-4
+1 živý0c
+4 krúžiť-i|obrátka-c|pradenie-4
+3 trvať0f
+1 napätie-9
+2 jedinec08|jednotlivec08
+2 analógový-9|simulácia-4
+1 nerv0h|nervy-4
+1 pravda02
+1 rameno0d|ruka0b|paža09
+3 príležitosť0e
+1 hádka0i|spor0h|hádať sa09
+1 za prvé-7|v prvom rade-7|už vôbec nie-7|vonkoncom nie-7|a predovšetkým-7
+2 napísať04
+1 kontakt-7|spojenie-7
+1 nežný03
+2 chytiť-a|lapať-8|lapiť-8|chytať-8
+1 tendencia0i|sklon09|náchylný-8
+4 klasický03
+2 báseň0j|poézia-e
+1 omáčka-9
+2 geológia0m
+1 ponuka09|poskytnúť08|poskytovať08
+1 ponúkať09|ponúknuť09
+2 bývalý03
+1 dej1e|sujet1b
+3 povinnosť03
+2 pobrežie-k|breh-e|morský breh-e
+1 oslobodiť0q|oslobodzovať0k|oslobodenie1h
+1 technika08
+1 hlava-e|mozog-c
+1 kolobeh-4
+1 kvapka0f
+1 ihla0o|ručička-e
+1 terén-9|reliéf-9
+1 uľahčiť-8
+3 predstaviť03|opísať03
+4 tlstý0e|tučný0c|hnoj-8|hnojivo58
+1 semitský-9
+1 transcendentné-c
+1 potomok0b|potomkyňa07|potomstvo16
+4 kúpeľňa0l
+1 aby0j
+3 mesto0h
+2 spojenie-e|komunikácia-a|dorozumenie-8
+1 pátrať02
+1 obviňovať-7|obžalovať-7|vyčítať-6|sprdnúť-6|skritizovať-6
+1 katastrofa0l|nešťastie0k|pohroma0j|kalamita-d|bieda-c
+3 konverzovať07
+1 roh0d|kút08
+1 osamelosť-e|osamelý09
+2 ústav03
+2 ekológia0h|životný štýl-8|spôsob života-8
+1 požehnanie-c|žehnať-7|požehnať-7
+1 obydlie0g|dom-8
+2 chyba0c|omyl08
+1 kolmý0k|vertikálny0e
+3 beznádej0k|zúfalý1h|beznádejnosť0f|zúfalstvo0c
+1 vojak0f
+1 tvorba krajiny-4
+1 častý-h
+1 hovor29|konverzovať-7
+1 nosiť0k|niesť0k|voziť0b|viezť0b
+2 psychika-8
+2 žať-i|kosiť-i|sekať-c|siecť-8
+1 scenár0f
+1 zástupca1c|úradujúci-c|zástupkyňa1c|agent-4
+2 palivo0m|palivá-4
+2 pozerať02
+2 tehla0k|album-7|tehly-4
+1 búrať0c
+1 kosť0o
+1 zbierka1b|zebrať08|zbierať08
+1 hrdý02
+2 pribiť03
+2 energia0c
+2 mesiac0m
+2 stopa0h
+1 scenár0d
+3 za prvé07|v prvom rade07|už vôbec nie07|vonkoncom nie07|a predovšetkým07
+2 astronómia09|hvezdárstvo09
+2 výbeh06
+1 hltať0b
+2 rozum0a
+1 brakovanie-4
+2 vlastný04|obsadiť02
+1 chodba0k
+4 zosmiešniť-7|zosmiešňovať-7|posmievať sa-7|vysmievať sa-7
+2 súčasný-e|všeobecný-7|vymeniteľný-4
+1 patent0i
+4 žiara-g
+1 odkryť-c|odkrývať-c|prejaviť sa-8|vyjsť najavo-8
+1 depo0h|skladisko1d|sklad1c|skladište1c
+3 zomknúť03
+1 vášeň0f|horlivosť-7
+1 jazyk0l
+4 predok-i
+1 tragédia0f
+3 most0g
+1 identifikácia-8
+1 spoločník0e|spoločnica09|spoločníčka09
+1 obnoviť0i|obnovovať0c
+1 hudobný nástroj0n
+1 výnimočný-7
+1 prekážka0w|bariéra09
+1 pomocník0d|asistent09|pomocníca08|pomocníčka-8|asistentka08
+2 loď0l|plavidlo09
+2 turizmus2d|turistika2d
+4 peniaze0f
+1 hodnotenie1f|ocenenie1d|zhodnotenie1d
+1 prinútiť0k|nútiť0f|donútiť0f|donútenie-9|prinútenie-9
+1 baktéria0o|baktérie-5
+2 svorka-7
+1 bejzbal0j
+3 výrobca04|producent03
+3 výlet0e|cestovanie09|trasa-8|itinerár-8
+1 mólo0h|prístavisko0d|nábreží0c
+1 ponuka-c
+1 bádať09|skúmať09|prebádať09|preskúmať09
+1 surovina0g
+2 poriadok0e
+2 brázda-e|ryha1e
+1 bohatstvo0k|poklad-7
+1 motív0h|motivácia0h
+1 súťaž1n|preteky1e
+2 majetok0g|aktívum-c|vlastníctvo08|aktíva-5
+2 kult-c|uctievanie08|adorácia18|uctievať07
+1 ustúpiť09|stiahnuť sa09|ústup08
+1 v noci-4
+1 poznávanie09
+1 lev0m|levy-4
+2 zvyk0d|obyčaj0d
+2 svah0f
+1 solidárnosť1e|solidarita1c|zomknúť04
+1 šperky-f|klenoty-b
+1 plece0g|rameno0e
+1 výnimka-c|vylúčiť-8|predísť-8|zamedziť-8|zabrániť-8|znemožniť-8
+1 žralok0p
+1 hypotéza1c|domnienka1c|konjektúra19|hypotetizovať-9|hádať-8
+1 zem0k|pôda0k
+2 porozprávať28
+2 žehliť5c|obariť19|horúci78
+1 odpočívať02
+1 hruď0j|hrudník0g|prsia06
+1 konár0f|vetva0f|vetvička-f|výhonky-4
+4 zvýšiť03|ostať03
+1 poslušný-b
+1 šéf2g|šéfka2g|manažér2d|riaditeľ2d|riaditeľka2d|dozorca-8|správkyňa28|manažérka28|dozorkyňa-8
+1 hodiť0e|vrhnúť0a
+2 frekvencia1e|početnosť1c|stupeň4c
+1 kinéza-4
+1 zaostať03
+3 túžiť0l|žiadať0h|želať si0h|priať si0h|túžba0e|želanie0e
+2 pomocník0f|pomocníca0d|asistent09|pomocníčka-8|asistentka08
+1 šíp0j
+1 obrad0m|rituál-j|ceremónia0c
+1 fosília0n|skamenelina0h|fosílie08
+1 význam09|alúzia-8|zmysel08
+1 preháňanie-9
+2 archeológia09
+1 atmosféra02
+1 vôňa0l|pach0k|chuť-7
+1 známy05|eminentný02
+1 z-03
+1 nakoniec0b|konečne09
+2 vŕtačka09
+1 veľkosť0f|rozmer08
+1 pôžička0k|úver0f|požičiavať-c|kredit09|požičať-8
+1 poslušnosť-e|poslúchať09|poslúchnuť09
+1 lepidlo03
+1 rybolov-j|lovenie rýb na udicu-4
+2 riedky0e|vzácny07
+1 ulica03
+1 slogan09
+2 masáž0g
+2 prach0f|prášok0f|púder0c
+1 slabina-9|nevýhoda-9
+1 vmiešať sa17
+1 cukrík0m
+1 plat0p|mzda0l
+1 kapitál0k
+1 nápoveď0c|nápoveda0c
+1 nepriamy0c
+2 tekutina0i|tekutý09|kvapalina09|tekutiny-4
+1 tieň0b|tôňa09
+1 obmedziť03
+1 hierarchia-8|úroveň07
+1 rozísť03
+2 krehký-9
+1 oponovať02
+1 guru-c
+1 vrchol0h|vrcholok0c
+2 potešenie4f|radosť-d
+1 kategória18
+1 okamih-h|okamžik-h|chvíľa-g|moment-d
+2 vládnuť0e|riadiť0a|vedenie17|riadenie17|smerovanie17|dozor-4|kontrola-4
+3 začať03
+1 spodná bielizeň0c
+1 bankrot2h|úpadok2c|konkurz2c|bankrotovať04
+2 nádrž-e|džbán-d|nádoba09|plechovky-4
+4 zasnúbenie-9
+1 suchý0g|sušenie-4
+1 brada0j|fúzy-d|fúz-c
+2 bábika0i|bábätko19|dojča18|bábo16|nemluvňa16
+1 ďaleký0q|vzdialený0d
+2 íl02|hlina02
+3 mierny0e|prívetivý-7
+3 brzdiť0l|brániť0k|prekážať0k|blokovať0e|sťažovať0e|zdržovať0e|spomaľovať0e|komplikovať0e|stáť v ceste09|vmiešať sa-7
+1 akcia1l
+1 skúška2f|skúšať09|testovať09|vyskúšať09
+1 sčítanie-e|pridať08
+3 titul0h|stupeň0c|diplom0c
+1 známy17
+1 symetria09|súmernosť09
+4 zrak0q
+4 zlato0i
+3 dobrovoľný03
+2 momentálne-7
+1 spravodlivý07
+2 zavrieť0l|zatvoriť0j|zatvárať0d
+4 prechod18
+1 odborník0a|znalec08|expert08
+3 zlomiť sa27
+1 kurt-c|dvorec-c
+1 povolenie0d|dovoliť08|povoliť08
+4 doma03|domov03
+3 náhrdelník0h
+1 presvedčenie0g|viera0g
+3 jednoduchý02
+3 porucha0i|havária0h|zlý-9|vadný-9
+1 zachrániť-7|zachraňovať-7
+1 výnimka0i|výnimočný-7
+1 výlet0e|cestovanie09
+1 dedičnosť0i|dediť1e|zdediť1c
+1 slabika0q
+1 organický0h|ekologický0c
+1 siať03
+1 breh0s|pobrežie0l|morský breh0f
+1 krok03
+2 pevná látka0h|pevný09|tuhé látky-4
+1 blížiť sa07|priblížiť sa07|približovať sa07
+2 čistota-h|čistosť-h
+1 úsmev0e
+2 kyslík0i
+2 náhorná rovina0h|náhorná plošina0c|náhorné plošiny-4
+1 dodávkový automobil-d|nákladné auto0d|kamión0c|nákladný vlak-9|vagón-8|nákladiak08
+3 pravdepodobnosť-d
+1 zanedbať0g|ignorovať07
+2 vada0d|závada08|defekt07|porucha07|defekty-4
+3 hostina0e
+1 skúšať0c|testovať0c|vyskúšať0c
+2 stvorenie-c
+2 pohostinnosť0c
+2 veľvyslanec0j|veľvyslankyňa0c
+3 nádrž0i
+4 móda0e
+1 dlhovekosť-4
+1 blesk0n|hrom0g
+6 vodiť1h|viest’1h
+1 organizovať05
+1 idol0c
+2 povodeň0f|potopa07|záplava07
+1 rytmus0k
+1 vada-7|defekt-7|porucha-7
+1 ešte03
+2 próza0n
+2 klobása0o|salámy-4
+2 dobytie-9
+1 prehliadač0h|webový prehliadač0h
+1 motorka0k|motocykel0j
+1 prebiť03
+2 nenávidieť-7
+1 strýko1b
+2 inhibícia-4
+3 spev-9|spievať08
+1 odhodlaný04
+2 vzor-7
+1 kompenzácia-4
+7 štvorcový meter08
+1 dedičstvo0u
+2 prezident-8|prezidentka-8
+2 scéna07
+1 dedina0g|ves0b|dediny-4
+1 voňavka0n|vôňa0h
+1 podstaviť02
+1 domovina0p|vlasť0p|otčina0g|domov-8|otcovizeň-8
+1 brániť0k|brzdiť0k|prekážať0k|blokovať0e|sťažovať0e|zdržovať0e|spomaľovať0e|komplikovať0e|stáť v ceste09|vmiešať sa-7
+2 jasnosť-e
+5 hádať0d
+1 evolúcia0j
+1 mladosť0r
+1 priesvitný-i|číry-h|priehľadný0c
+1 fórum0g
+1 skúška19
+1 alokovať03
+1 skenovať0c
+1 tajfun0h
+1 drahý0l
+2 mejkap09
+2 alkohol0h|etanol09
+1 zahriať sa09|zahrievať sa09
+3 ponuka19|poskytnúť18|poskytovať18|zásobovanie-4
+3 tovar0l|výrobok-8
+3 činný0f|rušný09
+1 inštinkt0f
+1 blahobyt1d|sociálna pomoc19|blaho18
+1 legálny03
+3 prípad03
+1 utekať03
+5 rehabilitácia-8|zotaviť sa07|vyzdravieť07|hojenie-4
+1 zrážka1c|zraziť sa09|náraz-4
+2 častica03
+1 préria0h|step-e
+6 redukcia-4
+3 súkromie0h
+1 zamestnanec-9|zamestnankyňa-9
+1 synovec0e
+1 rovnať-9
+2 komunikovať07
+1 farbiť0h|zafarbiť0c
+1 vzbudiť04
+1 adresár1l|katalóg-k|priečinok-f|obsah0d|inventár-c|zoznam-5
+1 naivnosť-f|naivný09
+1 svár-c|hádka-c|zvada-c|škriepka-c
+1 pľúca0h
+1 výtvarný03
+1 dnes-8
+1 požiar0m|požiare-4
+1 predmet09
+1 tip4g|rada4e
+3 svrbieť1c|svrbenie19
+3 súlad1h|harmónia18
+2 krivý18
+2 spínač09|prepínač09
+2 trvanie-7
+1 prvok-c|element-c|kľúčový09
+2 pridať08
+1 bohatstvo-9|bohatý-7
+4 vracať0e|vrátiť0e|navrátiť08
+1 správať sa-9|čin08|činnosť07|spôsoby-7|vystupovanie-7
+1 začiatok03
+2 vitamín0k|vitamíny-4
+1 hlad0p|hladný1i|hladovanie-4
+2 rozpúšanie-4
+1 tón08
+3 okno0f|oblok0f
+1 zapáliť0i|zažať-e
+1 sklz02
+7 polícia-c
+1 karta0h|hracia karta07
+1 jednaký03|rovnaký02
+1 vankúš0o|poduška0h
+2 drevo0g
+3 ťažký0d
+3 uhlie0r
+1 potrubie1g
+1 chudoba1j|bieda1e
+1 čistka1h
+1 logo09|ochranná známka08
+2 divý0j|divoký0j
+1 talent08|nadanie08
+1 včela0m|včely medonosné-4
+1 pružnosť-5
+1 normálnosť-d
+2 nikdy-c
+1 svetlý0e|jasný0c
+1 apetít03
+3 perla0l|perly-4
+3 odhodlaný02
+1 brzda0i|brzdiť0a
+3 infekcia-h|nákaza-f
+1 svietiť0a|luminiscencia-4
+2 voziť02|viezť02
+2 úzkosť-e|starosť-e
+1 materinský jazyk0e|rodný jazyk09|materinská reč09
+1 šachová figúrka0g|čítač-c|kameň09
+2 vstupenka3f
+1 zmenšiť03|zmenšovať03
+4 súhlas-8|schválenie-8
+2 dúha0k|pestrofarebný-5
+4 nábor-9
+4 prebytok08|nadbytok08
+1 štátna hymna0j|hymna0h|národná hymna0c
+3 sucho0f
+1 lyža03
+1 stena0p|múr0f|hradba0e|val09|steny-4
+1 pokaziť-9|znefunkčniť-9
+1 pracovná sila-f
+1 splniť0m|napĺňať0h|plniť0g
+3 disciplína0c
+1 dokumentácia0j|dokument07
+1 krvný tlak0j
+1 zhluk-6
+1 banálny-8|obyčajný08|priemerný07|prostredný07
+2 ohnúť sa-c|krivý28
+1 cieva-l|krvná cieva-h
+4 kovať02|tepať02
+1 mravec0q
+1 hustý0a
+3 invalidný vozík-4
+2 starena-6
+2 obdiv-c
+2 vidly1b
+2 hrubý03
+1 písomný04
+1 chytiť0c|chytať09|lapať08|lapiť08
+3 science fiction09|vedecká fantastika09
+2 zemný plyn0h
+2 napriek0j|navzdor-7
+1 trestať0c|potrestať0c
+1 spor07|rozopra07
+1 Arktída-j|severný pól0c
+2 účtovný0i|účtovníctvo0f|účtovník0b|účtovníčka09
+2 bezpečne03
+3 uhnúť sa0e|vyhýbať sa0e
+1 oznámenie1f|manifest-7
+2 opera0f
+1 hnedý0i|hnedá0e
+3 práca08
+1 vykonateľný04
+3 odpoveď03
+3 optimalizácia-g
+1 tuk0l|tuky-4
+2 viera0a
+2 prvá pomoc1j
+4 folklór-c
+1 cement0o
+2 výnos-d|príjem-d
+1 chýbať07
+1 vynikajúci-7
+5 chváliť08|pochváliť08
+2 potenciálny03
+1 horúci09
+2 priorita04
+1 hodina0j
+1 oxid uhličitý0j
+1 palica0j|palička0a|prútik-8
+1 nedostatok0f|nedostatky-4
+2 scéna07
+3 šľachetný0e|ušľachtilý0e|vznešený09
+4 mesačné svetlo09
+3 identifikácia-f
+2 najust02
+1 korytnačka0o|paroháč1b
+2 čítať03
+3 vlhký0k|mokrý-9
+3 nápev-8
+1 denník-h|tlač08
+3 príbuzenstvo-d
+1 poddajný-c
+1 prokrastinácia-9
+2 mikrofón0f
+1 recenzia19
+1 hlavný-d
+2 trpný0c|pasívny0c
+1 smer03|smerový03
+1 rozprávka0g
+1 príklad0k|vzor09
+2 raniť09|zraniť09|poraniť09|zraňovať09|trauma-9|úraz-7|zranenie-7
+1 pečeň0r
+1 obezita-g|obézny0c|tlstý09|tučný07
+4 úloha0e|úkol08
+1 úrok0i
+2 prúd0g|rieka0g|tok-f
+5 predpoklad-9
+2 grúň05
+1 náchylný-8
+2 vytvoriť03
+1 náušnica0n
+1 kotol0e|čajník-e|čajová kanvica-e|hrniec09
+2 link09|odkaz09
+1 vhodný-7|príhodný-6
+3 všade03
+2 prach0f
+1 darowizna-k|date-j|datek-4
+2 príhodný0b|vhodný-7
+1 stĺpec29
+1 zápalka0n|sirka0c
+1 hliadka-9
+2 teta17
+3 opraviť0c
+1 degustácia-c
+1 rozum0j|inteligencia0f|um0f|intelekt0d|myseľ-d|myslenie-d
+1 otrava-f
+1 kumšt03|umenie03
+1 autobus07
+4 opuchnutý2c
+2 apokalypsa-g|zjavenie1f
+1 dôsledný03
+2 jednostajne02
+1 Capsicum annuum-4
+1 unáhlený0c|prenáhlený09
+4 dynastia09
+2 chryzantéma0e|chryzantémy-4
+2 dopraviť09|prepraviť09
+1 učeň04|učňovský02
+1 stopa08
+1 deficit08
+5 textúra09|štruktúra povrchu06
+1 kvet0j|kvetina04
+2 obdiv-f|oceniť0c
+3 ústny0c|slovesný08
+4 arašid0d
+1 monitoring-4
+1 stabilný39
+1 pokorný-c|skromnosť-c|skromný07
+2 zmladzovanie-4
+2 behať0e|bežať0d
+1 tvárou v tvár0e|zoči-voči09
+1 chirurgia19
+2 nenosený03
+3 efektívnosť08
+1 štedrosť-c|štedrý0b|šľachetný07
+1 každý03
+2 pole-9
+1 iluminácia0k|osvetlenie0j|svietiť1j
+1 zrak0k
+3 veterná energia-5
+4 pozerať zhora06|pozerať opovržlivo06
+1 model09|modelka09
+1 katastrofa0d|pohroma08|nešťastie08|katastrofy-4
+1 vesta-k|tielko-9
+2 vyzerať04
+1 imunita0g
+1 kaša0i
+2 brigáda04
+1 riadny02
+2 pochybnosť0f
+4 ako08
+1 črevo-c
+2 vybrať08|vyberať08|vybrať si08|vyberať si08
+1 pšenica0l|pšenice-4
+2 trvanie-7
+2 chytrý-h
+1 chrumkavý03
+1 ryža09
+1 užitočnosť0h|úžitok-e
+2 bavlna1b|bavlník19
+1 mobilizovať-c|zmobilizovať-c|prenos08|prevod08
+5 diskusia2e
+1 idiomatický16
+4 atmosféra0e|vajb-c|aura-c
+3 bankrotovať04
+1 nevesta-d
+2 starostlivý08
+2 gesto0f|gestikulácia-c
+1 porcelán0r
+2 cena08
+1 fax0k
+4 zelenanie-4
+1 emergencia-8
+2 koleso0j
+2 obmedziť03
+1 žreb0d
+4 anime39|animácia-9
+2 vlhkosť0j
+6 vnímavý0c|pozorný0c
+4 obočie0j
+1 dezinfekcia-j
+2 slnečná energia-5
+2 film-8
+1 deľba práce1c
+1 zachrániť-7|zachraňovať-7
+2 Severná Amerika0h
+1 zdvihnúť08
+1 ľudová pieseň08
+1 vyčerpávajúci04
+1 študent05
+1 sklz02
+1 chodník0q|cestička-8
+4 hrdlo0i|hrtan-c
+1 obmedziť03
+2 nádej08|dúfať07|tešiť sa06
+2 výstava0c
+1 plodný02
+9 cenný-8
+1 riešenie5j|odpoveď59
+3 grant18|podpora18|dotácia18|výpomoc18|príspevok18|subvencia18|subvencie-4
+3 pneumónia0q|zápal pľúc0o
+2 étos-7
+2 diaľkový02
+1 ocot0r|žiarlivosť19|octový04
+1 slabosť-8
+1 absorbovať04
+3 štruktúra povrchu06
+1 krvná skupina1c|krvné skupiny-4
+4 mentalita-8
+1 Južná Amerika0h
+1 presne0h
+1 ventilácia-4
+1 opatrnosť0c
+4 lakomý0h|skúpy07|chamtivý07
+2 urgentný04|súrny03
+3 múka0p|múky-4
+1 tref1h|kríže1c
+2 rukáv0f
+1 počuť03
+5 obstojný03
+1 známy-7
+1 triedenie-4
+2 synovec-c
+2 detský tábor0c
+1 chutný-b
+3 atletika0j|ľahká atletika0c
+2 unáhlený19|prenáhlený19
+1 na mieru0e|zákaznícky0e|na zakázku0e|neštandardný0e|prispôsobený0e|používateľský1c
+2 kúrenie0e|radiátor-c|ohrievač19
+4 únava0e
+1 turista0d|turistka07
+4 šach0d|šachy08
+1 tešiť sa06
+1 akciový trh09
+3 orchidea1h
+1 hlásateľ0d|hlásateľka0d
+5 vek09
+2 idióm07|výraz06
+4 príležitosť02
+2 predmestie-d
+1 voľný čas08
+1 parník-j
+2 ochrana zdravia-4
+1 zdravý03
+4 žičiť02|želanie02
+1 gymnastika18
+8 samoobsluha0c|svojpomoc-4
+4 sójová omáčka0c
+4 sluch0g|sluchový17
+2 graf-l|diagram08
+4 pracovitosť-9|pracovitý-7
+1 vynikajúci07
+2 umelá inteligencia0j
+1 spätná väzba1j
+3 hobby-8|koníček-8
+2 neplnoletý09
+3 lepidlo0i
+1 komunikácia05
+2 všade04
+3 analógia03
+5 slnečný1h
+3 úspory-5
+1 prestúpiť06|prestupovať06
+2 chuť0j
+6 surovina09|suroviny-4
+5 doma03|domov03
+1 faktúra0g|lístok07|účtenka07|paragón07|príjmový doklad07
+2 pero0c|nalivno pero0c|plniace pero-4
+6 korčuľovať0f|korčuľovanie1e
+2 mávať09|zamávať09
+1 siať0g
+4 lampáš0e|lucerna09
+2 mikrofón0e|slúchadlo18
+3 čulý02|bystrý02
+3 periodizovať-c
+3 Oceánia0i
+2 zápal1e
+7 jednostranný09
+2 Antarktída0k
+2 pitná voda0m
+4 skrúšený-6
+3 hrmieť0c|zahrmieť0c
+5 hluk09
+1 pohostinnosť1c|pohostinný0c
+2 kĺzať0b
+1 predčítať03
+1 izbová teplota09
+6 továreň0h|fabrika09
+1 pracovitý0i|pilný0h|usilovný0h
+1 auto-c|automobil-c
+5 lážo-plážo03
+1 mililiter0g|mililitrový04
+4 biliard0d|gulečník0d
+4 chuť0e
+1 vykonateľný04
+2 krátkozrakosť-h
+2 dážďovník02
+4 sušené mlieko0j
+1 úpal1m
+1 lotéria19
+1 digitalizácia-9
+1 zápal0m
+1 výhoda09
+3 sucho0d
+1 pätica0k|zásuvka0e
+i beseda03
+5 oznámenie0j
+6 majír02
+2 miesto-f|poloha-7|umiestnenie-7
+1 zväzok09
+1 následok-h|záver-e|výsledok-e|dôsledok-d|účinok-7
+1 čakať0c
+1 preplnený-c
+2 dúži02
+3 rosa-8
+1 pľuť0a|zvracať-7
+1 explodovať03
+1 padať27|padnúť27
+1 uzol-8
+1 veslovať-d|škrtať-7|škrabať-7|škrtnúť-7
+3 vejár18
+3 pitvor03
+f odev03|oblečenie03
+2 chvat02|náhliť02
+5 sem-tam0d
+1 elementárny03
+1 predovšetkým-7
+4 ničraz03
+2 umelý03
+1 sluha03|sluhovský03
+5 aj08|tiež08
+1 čiže1e|tzn-7|teda-7
+2 musieť02
+a hovoriť03
+2 prosím0i|preboha-9
+1 bláznivý0e|šialený-9
+3 komisia0o|výbor0k|rada-j|panel-c|zastupiteľstvo-8
+2 hodváb0p
+3 vládnuť1m|vláda0k|riadiť18|vedenie-7|riadenie-7|smerovanie-7
+1 náboženstvo0k|relígia0i
+3 banda-7
+1 duch0e|mátoha08|fantóm07|prízrak07|zjavenie07|strašidlo07
+1 voľby0h
+1 chrám0e|monastier-7
+2 cisárstvo0n|ríša0l|impérium0j
+1 album0i
+1 dlaždica09|škridla04
+2 správa0b|administratívny18
+1 Budha0d
+1 železo0p
+2 námorníctvo0c|vojnové loďstvo0c
+1 väzenie0l|väznica0i|žalár0c
+1 mŕtvola0r|telo0d|korisť-9|úlovok-9|pozostatky08
+1 prístav0o
+1 ríša-h|rovina-9
+1 pretekať02
+2 prisahať0e|zástava09
+2 zväz0o|únia0i|liga-e|sväz0c|trieda-9|konzorcium-9|aliancia08|koalícia05
+1 operácia-9|viesť vojnu-8
+2 zadok-g
+1 abreviatura-5|skrátenie-4
+1 takzvaný1h
+1 ústava0p|konštitúcia05
+1 čo0j
+1 režim0i|moc1c
+3 zomrieť-6
+2 útočiť08|napadnúť08
+1 kontinent0o|svetadiel0n|pevnina0e
+2 osol-f|somár-f|debil-f|magor-f|chruňo-f|chumaj-f|idiot07|blbec07|blázon07|hlupák07|idiotka06
+1 peklo0s|podsvetie08
+1 duša0r|duch0c
+1 vrah0t|vrahyňa0g|atentátnik1e|atentátnička19
+1 zruinovať0e|ruinovať09
+1 kvôli08
+2 dvakrát03
+1 rodina0m|rod0e|klan0a|rodiny-4
+1 noviny0j
+2 územie0h|teritórium0h|územný-c|teritoriálny-c
+1 okupácia-e|chytiť09|ovládnuť-8|zmocniť sa-8|vpád-7|invázia-7
+2 bozkať0d|bozk0b|cuciak-8|pobozkať08
+1 položiť1e|dať1c
+1 vek03
+1 hlúposť0c|hlúpy18
+1 potok-d
+2 komisár-9
+1 ešte03
+1 klenot-9|drahokam-9
+1 šľachtic4p|aristokracia5m|šľachtičná4h|šľachta1c|urodzený-c
+1 stavať02|nastavať02
+1 bomba0o
+2 guľka0f
+2 úbor04|háv03
+1 klamať-e
+3 do08
+2 dobro0j
+2 zastaviť05
+1 zatknutie0i|zatknúť0e|väzba0d
+1 hlupák0e|blázon0c|tupec-9|sprosták-8|sprostaňa-8|idiot07|blbec07|idiotka06
+1 preložiť0e|prekladať0e
+1 hodiť0h|vrhnúť0h|výstrel-e
+1 pozorovanie19
+1 informácia0h
+2 kampaň0e|ťaženie0e|boj-d|bitka-d|bitva-8
+1 zachrániť0e|zachraňovať0e
+3 zločin1e|hrešiť-8
+1 šialenec0i|blázon0d|maniak-9
+1 modlitba0h|modliť sa09
+1 zmiznutie-9
+1 staviť04|stávka04
+3 vesmír0n|kosmos0e
+2 klamať0l
+1 anjel0n
+1 dynastia0f
+1 umelá družica0h|družica0g|mesiac0c
+1 hlúpy0i|pochabý-a
+1 príšera09
+1 občan-f|národ2d|občianka-9|ľud28
+1 rovina0g|planina0e|planiny-4
+1 súdruh0r|súdružka0l|druh0c|družka0c
+1 razia1c|nájazd1c
+1 dobrý0e
+2 mama-j|mamička-j|matka09
+1 delo0h|kanón-b
+2 strach-j|desivý-e|obava-c|bázeň-c|hrôza3c|horor-c
+1 vrah0r|vrahyňa0d|nájomný vrah-c
+1 zmluva0e|dohoda0a|pakt09
+1 politická strana0i|strana0h
+1 zadrieť02
+1 nezmysel09
+2 obeta1j|obetovať1e|obetovať sa1e
+2 súd0o|súdna sieň-c
+2 odporný0d|nechutný-7
+1 ešte raz0e
+1 poslušný0b
+2 tanec02
+2 predstierať09
+1 stratégia0h
+1 informácia0i
+1 socializmus0q
+2 droga-7|Drogy-4
+1 dáma-9|kráľovná-9|cisárovná09
+1 Číňan08|Číňanka08
+1 slnko-e
+1 spojenie09|kontakt07
+1 vojsko0j|armáda0g
+1 raj0k|nebesia0h|nebo0f|nebesá0c
+1 kráľovstvo0m|ríša19
+1 erotika19
+1 vodca0c|hlava-c
+1 republika0m
+2 zvonček0j|hodiny0f|zvon0e|zvonenie0c
+1 uniesť0h|únos2e
+1 zlý0i|zlo0e
+1 svedok0e|svedkyňa0e|svedectvo0c
+1 záporný0c|negatívny0c
+1 diera0f
+2 močiť0d|moč-6
+2 platňa0i|album2e
+1 nákladné auto0d|kamión0c|nákladiak08|nákladné autá-4
+2 -izmus0a
+1 držať0c
+1 naničhodný03
+1 nevlastný syn-9
+1 počítať0e|kalkulovať08
+2 financie0g
+1 rozdeliť0e|deliť0d|rozkol2c|schizma2c
+1 orgán29|správa-9|inštitúcia29|administratíva-9
+1 ešte nie0e
+1 orchester09
+3 vzdušné sily0c|vojenské letectvo0c
+1 s radosťou-c
+1 čert0e|démon-c|diabol0b|príšera-9
+2 druh0e|druhy-4
+1 motor0j
+1 suverenita0c|zvrchovanosť0c
+1 zradiť0j|zrada-9|vlastizrada-7
+1 žehnať07|požehnať07
+1 tunel0f
+1 nevinný09
+2 fŕkať19|frknúť19
+1 mágia1c|kúzlo1c|čarodejníctvo-8
+4 zavraždiť0d|vraždiť0c|zabitie-c
+1 zariadenie0j
+1 mučenie0e|mučiť0b
+1 dobrovoľný03
+1 neuveriteľný0d
+1 chrám07
+3 kapitulácia0e|vzdať se0e|vzdávať sa0e|vydať-8|kapitulovať-8
+1 planéta0v
+1 prípad03
+2 administrovať02
+1 expanzia08|rozšírenie08
+1 autorizácia-c|autorizovať08|mandát-8|povolenie-8
+1 nebeské teleso08
+1 váhy-b
+1 boj02
+2 zrušiť0j|rušiť-9
+1 vyhlásenie1h|manifest-d|prehlásenie1c|výrok19|tvrdenie19
+3 ničiť07|zničiť07|znehodnotiť07
+1 nezmysel07
+1 dať-9|vyhodiť09|odhodiť09|zahodiť09|zahýbať-9|rozísť sa-9
+1 vpád-7|invázia-7|vtrhnúť06|napadnúť06
+2 bojovník0o|vojak1a
+1 zločinec0h|zločinka08|kriminálnik08|kriminálnička08|páchateľ05
+1 kmásať02
+2 mauzóleum09
+2 zmeškať-8|zmeškávať-8
+3 režim-8
+1 dorobiť03|dorábať03
+4 v každom prípade08
+1 tatko0k|tatík0i|otecko0i|otec-b|apko-9|apík-9|ocko-9|ocinko-9|tato-7|foter-7|tatíčko-7
+1 staviť0q|stávka0j|vsadiť0h|stávkovať0h
+1 lož0h|klamstvo0f
+1 nominácia-f|nominovať0e
+2 päsť03
+2 otrok0m|otrokyňa0i
+1 miesto0f
+1 zbrojiť2c|ozbrojiť2c|vyzbrojiť2c
+1 okraj0j|hranica0i|hrana-e|medza0e|ohraničenie pozemkov-4
+2 zničenie-e
+1 secesia-e
+1 etnicita-9|rasa08
+2 vravieť03
+6 obvinenie0e|obviniť2b|obžalovať2b|obviňovať27
+3 protest0k|protestovať0c
+2 farma0f|statok09
+1 lúpež-c
+1 pokúšať sa0c|pokúsiť sa0c
+2 bojisko0q
+1 diamant0n
+1 kandidát0e|kandidátka09
+2 darovať03|ponuka02
+1 predslov-b|predhovor-b
+1 opatrný-9
+1 zákonodarstvo-c
+2 podpísať09|podpisovať09
+1 sekretár09|sekretárka09|úradník17|úradníčka17
+1 spravodlivosť1d|súdny0c
+1 bezdrôtový-4
+1 pohreb1g
+1 obrad28
+1 pláž0k|pláže-4
+1 sliedič0m|špión0j|vyzvedač0h|špeh0c|zved0c|špiónka0c|sliedička0c|vyzvedačka0c
+1 závisť0d|žiarlivosť-7
+2 kritika-7
+3 podľa03
+2 libra2g|váhy-6
+2 partner19|partnerka19
+1 radiácia1g|žiarenie19
+1 dej0b|sujet0b
+1 milenec0i|milenka0e|valentínka-c|láska-c
+1 obžaloba-e|obvinenie-9
+1 nejaký09
+1 paráda0d|prehliadka0d|demonštrácia1b
+1 obraz03
+1 nádej19|dúfať17
+1 smer03|smerový03
+1 tvoriť03|stvoriť02
+1 ísť03|badkať02
+2 obkľúčenie-c
+1 ostrov0l|ostrovy-4
+1 vetva0d
+4 úprimný-8|vyznanie-6|priznanie-6
+1 jadrový2o|nukleárny2k|jadro1b|odkvapová rímsa-6
+1 pekný27|atraktívny27
+1 obrana0n
+2 svätý0p
+1 citovať0f|citát0d|zacitovať09
+1 slepý0e
+3 krvácať0i|krvipreliatie-c|krviprelievanie-c
+6 vrtuľník0p|helikoptéra0j
+2 hnoj-8
+1 odpor-c|odolať09|odolávať08|búriť sa07
+1 prepustenie-c|vyhodiť09|vyhadzovať09
+1 zapnúť1j|aktivovať1e
+2 spoločenstvo0a|komunita-8
+3 stéla19
+3 zlodej0h|zlodejka08
+3 dôstojník0m|oficier05
+1 horstvo04
+1 evolúcia-g
+1 uniforma09|rovnošata09
+1 priemer0j
+2 dať-9|zahýbať-9|rozísť sa-9
+3 istý0e|istota-c
+1 napísať0f|písať0a
+3 zóna07
+2 rukojemník0l|rukojemníčka09
+2 evolúcia1i
+1 úprimnosť07
+5 kód0f|yard-4
+1 zdvihnúť-9|zodvihnúť-7
+2 smiešny0f|zábavný09|absúrdny08|nehorázny08|neuveriteľný08
+3 stiahnuť-c|ústup08
+1 rádiostanica29|rádiová stanica29|rozhlasová stanica29
+2 formát-5
+3 ľudské práva0k|ľudské právo0h
+1 detektív0d
+1 brušná dutina-h
+2 zlo0g
+2 lano0j|povraz08
+1 pomoc0n
+1 mimozemšťan0j|mimozemšťanka0e
+3 podlaha0e|dlážka0b
+1 smiešny0a|absúrdny08|nehorázny08|neuveriteľný08|absurdný07
+1 pevnina18
+3 súčin1c
+1 nešťastný-c|smola07|nešťastie07
+2 úvodie0c|povodie0c
+2 cenzúra2f
+1 zväz0m|únia0k|aliancia0e|liga-9|trieda-9|sväz-7
+3 šek-j
+2 hák0f|dolník-c
+1 esencia0i|extrakt0c
+1 zradiť0e|zrada-9|vlastizrada-7
+1 vdova-c|vdovec-c|slobodný-c|ovdovený-c|ovdovená-c
+2 návrh0r|ponuka-d|ponúkať-9|ponúknuť-9|navrhnúť09|navrhovať09
+1 život0a
+2 kapitalizmus0q
+1 jediný02
+1 krach09|kolaps09|zrútenie09
+1 výhovorka0j|zámienka0c
+1 obor0h
+2 šikanovanie-7
+1 skrývať0c|skryť06|schovávať06
+1 bedro04
+1 pokračovať03
+2 formula0h|vzorec0c
+2 pasca0f|nástraha0c
+2 dobývať0i|prekonať-e|dobyť0c|zdolať-9|dobytie-9
+1 dodatočný03
+1 vytiahnuť03|zastať03
+3 hranica0f
+3 talent-f|nadanie-8
+1 vernosť1e|verný08|lojálni08
+3 vzducholoď1j|kozmická loď07
+3 nariadenie-8
+3 v najhoršom prípade0h
+3 vyhodiť09|vyhadzovať09
+3 mstiť sa0e|pomstiť sa0e|pomsta0c
+1 pristátie-8
+1 mieriť0h|zamieriť0h
+2 šialenstvo-d|šialenosť-8
+1 hrana0j
+1 opatrovnica0j|dozor u dieťaťa0h|pestúnka0c
+3 opraviť-c
+1 púť03
+1 ospravedlniť-8|ospravedlňovať-8
+2 pištoľ0s
+2 sila0h|moc0c
+1 rozpočet0n|rozpočty-4
+1 premeniť03
+1 prekvapivo-8|prekvapujúco-8
+3 zabiť0c|zabíjať06
+1 žiak-d|žiačka-8
+2 zásah-8|intervencia-8
+2 tank0f
+1 tovar03
+1 dohoda0d|protokol-9|zmluva-8|pakt-7
+1 taktika0i
+2 obvinený0h|obvinená0c|žalovaný0c|žalovaná0c|obžalovaný0c|obžalovaná0c
+1 atmosféra0l|ovzdušie0e
+2 lovec0g|poľovník0f|lovkyňa09|poľovníčka09
+1 prinútiť0b|nútiť06|donútiť06
+3 dievča0m|deva-h|panna-h
+2 zviera0n|živočích0e|zver09|šelma09
+1 blana0k|membrána0e|membrány-4
+2 krutý0e|bezcitný-e|krutosť-c|bezohľadný09|nemilosrdný09
+1 priať0c|priať si08
+1 zlepšenie-8
+1 väzeň0o|odsúdenec0e|väzeňkyňa0c|pacient-9|odsúdený09|chovanec-9
+1 autorita0e
+3 sebecký0i
+1 rak0j|rakovina0j
+1 konopa09|konope09
+1 schopnosť05
+1 usadiť sa0e
+1 pirát0g
+3 počas05
+1 organizovať0a
+1 prirobiť03
+1 jama0f
+1 atrament0f
+1 pomsta1h|mstiť sa19|pomstiť sa19
+2 hierarchia-f
+1 rozsudok2e
+2 injekcia0j|vstrekovanie0g|vstreknúť1c|vstrekovať1c|injektovať1c|vstreknutie0c
+2 kričať02
+3 dočasný-c
+1 politika0b
+1 blokovať0j|blokáda0i|zablokovať0e|uzavrieť1c
+1 čudný03|divný03
+2 hrdlo0l
+2 cestička0d|chodníček-8
+1 urážať07|uraziť07
+b udrieť02
+1 utrieť1b|utierať1b
+4 tajomstvo02
+4 uraziť0d|urážka0c|urážať0c|ponížiť08|ponižovať07
+2 prv04|skôr03
+1 raketa0e|strela0e
+1 znalosť29
+3 entita0g
+1 staroba-i
+2 server0i
+1 vyť0h
+1 džungľa0k|húštie1d|húšťava18|húština18
+1 odpadky0j|odpad0h|šrot-8|bagáž-7|zberba-7|chamraď-7
+1 búrka0l
+3 priezvisko0n
+2 priamka0i|čiara0e|rovinka0c
+2 meniť07
+1 plakať0d
+1 syr0o
+1 zámer0j|úmysel0g|ciel0c|účel-b|hodlať18|zamýšľať18|plánovať18|mať v úmysle18
+2 kategória08
+1 obstať03|obstavanie03
+2 ponorka0k
+5 korytnačka0p|Testudines-4
+4 brániť03
+1 dvor0g
+2 podozrivý0c
+1 sláva0e
+1 misia0e|snaha-9|úsilie-9|poslanie09
+3 celé číslo-4
+1 prestať-e|skončiť-c|ukončiť-c|upustiť-9|zdržať sa-9
+1 lízať0e
+1 pliesť0i|tkať0i|štrikovať0e|prepletať0c
+1 zostava03
+1 zmluva0k|dohoda0j|kontrakt0d
+1 rozum0a
+2 palica0d|bakuľa0d|žrď0d|prút-8|rybársky prút-8
+1 percento2e
+2 strážiť1a|údržba-8|obsluha-8|chrániť18
+1 prejsť03
+2 hektár0j|hektáre-4
+1 depresia-7|skrúšený06
+2 postava02
+1 klaun0n
+1 výcvikový02
+1 koleno0m
+2 lacný-a
+1 dávka-e
+1 rvať09|trhať09
+2 krutý0d|krutosť-9|zverstvo-9|ukrutnosť-9|brutalita-9|brutálnosť-9
+1 nadšenkyňa0a|fanúšik08|fanynka08|nadšenec08|fanúšička08|priaznivec08|priaznivkyňa08
+1 radar0j
+1 obmedzenia-4
+1 teória0k|doktrína0d|učenie0c
+1 zámerný-c|úmyselný-c|zámerne-7|úmyselne-7|schválne-7
+4 znamenie09
+3 manifest0i
+1 našťastie0c
+1 verejná mienka0f
+1 dievča0c|deva07|dievčatko07
+1 pátrať04
+3 satira2h|irónia1h|zosmiešniť-7|zosmiešňovať-7|posmievať sa-7|vysmievať sa-7
+2 opera0h
+1 palác0k
+6 vlastnosť0e|atribút-5
+2 dejstvo3c
+1 učiť03
+3 medza0c|limit0c
+1 masakra0i|masaker0e
+2 vôľa0l|sila vôle0e
+2 debata0e
+2 múdry0n|umný0i|rozumný0d
+1 túlavý-e|zatúlaný-e
+1 perzekvovať0c|prenasledovať0c
+1 odliv0e|príliv0e
+1 šiť-f|šitie-8
+1 halucinácia0f|ilúzia09
+1 cisár0d
+1 odpustenie1f|odpúšťať08|odpustiť08
+2 úroveň09
+1 vyslanec0c|emisár09|posol-8|kuriér-8
+5 teleskop0r|ďalekohľad0q
+4 úžasný0b
+3 večný-8
+1 potomstvo0h|potomok0e|potomkyňa0e
+1 -it-8
+1 struna0m|tetiva0k|akord3f|prepona49
+1 sladká voda-j
+1 zásah1d|intervencia18|vmiešať sa-7
+1 odbory0j
+1 smiešny-a|absúrdny-8|nehorázny-8|neuveriteľný-8|absurdný17
+1 dopravné lietadlo-8
+1 korisť0h|zver-9
+1 migrácia-e
+1 náhoda0c
+1 spiknutie1g|sprisahanie1e|komplot1e|intriga-e
+1 pravda0q
+2 zázvor0r|ďumbier0p|Zingiber officinale-4
+2 premeniť04
+2 hrob0k|hrobka0f
+1 vzkriesenie2c
+2 príliv0h|refrén-9|orgazmus-5
+1 lotor-d|chuligán-c|darebák-a|hajzel-9|chuligánka-8|bagáž-7|zberba-7|chamraď-7|lump-6|zlosyn-6|zloduch-6|gauner-5|darebačka-5
+3 priestoročas-j|časopriestor-j
+1 hornina-4
+1 výbušnina0l|výbušné zariadenie09
+4 potomok08|potomkyňa07
+1 istý-8
+1 proroctvo1g|predpoveď-e
+1 večný0a
+1 spievať-c
+3 bodka03|spot03
+1 izolácia-f|karanténa-9|segregácia-4
+2 vyčítať-d|vytýkať-8|obviňovať-7|obžalovať-7|sprdnúť-6|skritizovať-6
+3 baba08|stará matka07
+1 otázny03
+1 orol-h|jastrab-h|jastraby-4
+1 polomer0h
+1 informovať0i
+2 akumulovať03
+1 front09
+5 autorské právo0c
+1 exhumácia-c
+1 jazero0m
+2 svieca0m|sviečka0g
+2 agresia-h|agresivita-h|agresívnosť-c|vpád17|invázia17|vtrhnúť06|napadnúť06
+1 ovládač3e
+2 miesto0d|sedadlo08
+5 sila0k
+5 výstavba03
+1 akademik-c
+1 boj0c|bitka0c|zápas0c
+1 dedko1e|starý otec1e|dedo1e|ded19
+1 musieť02
+1 zvláštny-f|čudný-d|podozrivý-d
+1 zísť03
+1 gitara0o
+5 akreditácia-c|autentizácia-9|autentifikácia-9
+1 prototypy-4
+1 barbarský-i
+1 pekný07|atraktívny07
+1 šéfredaktor-c|šéfredaktorka-c
+3 jeleň0n|laň0c|vysoká zver-5
+1 oltár08
+1 položiť0e|dať0c|umiestnenie-9
+2 bombardovať0j|bombardovanie-d|vybombardovať08
+2 milosrdný2e|milostivý2e|láskavosť19|milosrdnosť-9|zhovievavosť-9
+1 ľudstvo06|ľudskosť03
+1 pláž0e
+1 volič0d|voliči1c|elektorát1c|voličstvo1c
+1 zámer04|úmysel02
+1 duševná porucha06
+1 súdruh03
+2 zunovaný04
+2 odraz18
+1 špecifikácia09
+1 zástava0j|vlajka18
+2 zvyčajný05
+1 fetovať04
+1 stan0k
+4 vnímať08
+1 zajatec1l|zajatkyňa1h|rukojemník-e|rukojemníčka-9|vojnový zajatec09
+4 hliadka0e
+1 zvádzanie-c
+1 tlačidlo0i
+1 inteligencia0e
+2 utiecť-c|utekať-7
+1 prikázanie-c
+1 evakuovať1c|evakuácia-7
+4 protiútok-9
+1 úroveň17
+2 deportovať0j|deportácia-e|vyhostiť09|vysídliť09
+4 stáť03
+2 pozmeniť03|zmeniť03
+1 etiketa0e|štítok09
+1 ovládnuť08|zmocniť sa08
+4 nazad03
+3 variť-d
+1 kaliber0h
+1 nahý0h|holý0h|nahota-e
+1 zhabať0f
+1 dabing0p|dabovať-c|nadabovať-c
+1 súdny proces0e
+1 novorodený2c
+3 polostrov0r
+1 povedať04
+1 napadnutie03|výbojný02
+2 hlúpy07
+1 svedomie0k
+4 vzorka0e
+2 účes0e|strih09
+1 rakva0l
+1 sopka0q|vulkán0p|sopky-4
+1 kóma3l|bezvedomie3f
+1 demonštrácia1b
+2 synchronizovať-4|synchronizácia-4
+1 medaila0f|rád-c
+1 tieň0n|tôňa0g
+1 neutrálny0c|neutralita1c|nestrannosť1c
+1 pera-j
+1 autokefálny-c
+2 obeť0b
+3 hniezdo09
+1 formulovať03
+1 spoločník0e|spoločnica09|spoločníčka09|pár-7
+2 korupcia08
+2 súkromný0b
+1 rokovať-8
+1 klinika0g
+1 dvojča0l
+3 rýdzi04
+3 prítok03
+1 monopoly-4
+5 životopis0p
+3 veko0c|viečko0c
+2 hazardná hra-c|Hazard-5
+1 zásah-8|intervencia-8
+1 klinický09
+4 škrupina0g
+2 manipulácia-9
+1 prezliecť sa08|prezliekať sa08
+1 plameň0h
+4 reč0n|oslovenie-c
+5 chrám0d
+1 poľný maršal-9|veliteľ-8
+2 minca0l
+1 písmo1g
+4 rýchly02
+4 liturgia-e|etiketa09
+1 medové týždne0h
+2 náhodný2p|náhodne-c
+2 vystrašiť08
+1 útlak-9
+1 sup-g|orly-4
+3 sirota0l
+1 diskriminácia1o
+1 generácia1h|pokolenie1c
+2 bezcitný1e|bezohľadný19|nemilosrdný19|neľútostný06
+2 parkovať03
+1 kanál0n|prieplav0h
+3 bieda-8|nešťastie-8
+1 úbor-9|oblek-9|kostým-9
+3 kontrola18
+1 prízvuk18
+1 česť0f|reputácia0c|prestíž-8|povesť07|renomé07|sláva07
+1 náhodou07
+1 efektívnosť-c
+1 tvoriť03|stvoriť03
+3 stabilný09
+1 tanier0g
+1 vila0i
+2 koberec0o|koberček09
+1 prefíkaný0l|ľstivý0i|prešibaný0e|mazaný0c
+1 chudoba-h|bieda-e|biedny0d|chudobný0d
+1 fyziológia09
+1 hľadať0c
+4 dlh0j
+1 dôstojnosť0m
+3 med0m
+1 sláva0c|slávny17
+2 dinosaurus0r|veľjašter0c
+1 vodopád0p|vodopády-4
+2 krv05
+2 slasť-c|rozkoš-c|pôžitok-c
+1 sledovať03
+2 priehrada2c|hrádza2a
+2 zášť1e|nenávisť0d|nenávidieť07
+1 vydanie09|publikácia09
+1 reputácia0c|povesť07|renomé07
+1 čarodejníctvo-8
+2 zdanenie0f|dane-4
+3 premena-9
+1 pokoj-f
+2 vyznanie-6|priznanie-6
+1 vojnová loď07
+2 tvoriť03|stvoriť02
+4 testament0j|závet0i
+2 vmiešať sa-7
+1 sochárstvo2g|socha2g
+1 hnutie03
+1 zhromaždenie1j|zhromažďovanie19
+1 panika0h
+1 pneumatika0l
+3 vešať0h
+1 skrývať0c|skryť06|schovávať06
+1 zbabelec0e|zbabelkyňa06|bojazlivec06|ustrašenec06
+4 defenzívny17
+1 feudalizmus19|feudálny29
+1 pochod0c
+1 štedrosť-c|štedrý17|šľachetný17
+1 chladenie-j|chladiť0h|chladnúť0c|ochladiť0c|schladiť0c|ochladnúť0c
+1 pohreb-c|pohrebisko-c|pochovanie-c|pochovávanie-c|zahrabať07|pochovať07
+2 box0n
+2 prítok0l
+3 loviť-e|poľovať-c|lov-9
+1 holub0t
+4 nekropola-h|cintorín08
+2 vidiek0l|dedina-g
+2 štýl-c
+4 úrad05
+1 pichať03
+1 hanba0g|poníženie09|stud08
+1 mucha-g
+1 opuchnúť0c
+1 adoptovať1e|osvojiť si1c
+2 kradnúť0e|ukradnúť0e|zlodej17
+5 slabý0e|slabosť-8
+1 uvažovanie09|zdôvodnenie-9
+4 učebnica0g
+4 layout03
+1 hroziť09|zastrašiť-9|zastrašovať-9|zastrašovanie-8
+4 dezercia-8
+1 falšovanie-c
+1 zdôrazniť-b|zdôrazňovať-9
+2 poctivý0f|spravodlivý-7
+7 prieliv0l
+1 manéver-c
+1 elita0e
+2 etika0b
+2 útlak29
+1 kreveta0n|krevety a garnáty-4
+1 pomocník08|pomocníca08
+1 colné predpisy-4
+2 ustáť03
+1 vtrhnúť-6|napadnúť-6
+1 obrátnik-9
+3 hlava štátu08
+2 chváliť07|pochváliť07
+1 zásuvka0h|šuplík0c
+1 mobilizácia1h
+1 zmätenosť-c|nedorozumenie-c
+1 orgán0j
+3 chyba0j
+1 tringelt0e|sprepitné0c
+2 naivný-b
+2 rádio0l|rádioprijímač0g|prijímač-c
+2 zbíjať03
+1 záhada-l
+1 škála0b|stupnica09|kritérium-7
+2 dobročinnosť-h
+1 medzi03
+2 svoj04
+2 čižma-g
+1 odmena0e
+1 brániť0h
+1 smiešny0e|zábavný0e|blbý-9|čudný-9|grambľavý-9
+1 hraničiť17
+2 dolina0g|údolie0f|údolia-4
+2 zručnosť03|schopnosť03
+1 zabudnúť03
+1 láskavý-8|prívetivý-8|priateľský-8
+1 necht0l
+1 méta04|cieľ04
+3 okabátiť03
+1 tĺcť-c|stĺkať-c
+2 rekombinácia-4
+1 jaskyňa0f|jaskyne-4
+1 dilema-e
+1 klietka0h|kurník-9
+3 odpor-o|hnus-l|averzia-c|ohavnosť-c|zášť-7|nenávisť-7
+2 umiestnenie29
+2 nenávisť03
+1 rovník0k
+1 prežiť0e|prežívať0e|zažiť-9
+1 dodatočný04
+1 kvasenie-4
+1 dobrosrdečný-c
+2 kúsok-8|kus-7|fragment06
+1 vytrvať-8|strpieť-8
+6 brucho0p
+1 reči09|fáma09|povesť09
+1 škaredý09
+2 pár-7
+3 mokrina05|mokrade-4
+2 skvelý-c|vynikajúci-7
+1 veľryby-4
+1 mlieť0i|trieť0g|naostriť-d|nabrúsiť-d|brúsiť-9|ostriť-9|vybrúsiť-8
+2 socha1q
+1 funkcionár-9|funkcionárka-9
+1 zamestnanie-8
+2 akcia0b
+1 delfín0n
+3 trpieť08
+1 vlhký0k
+1 pašovanie-h|pašeráctvo-c|pašovať09
+4 scenárista2j|dramatik-9
+1 poklad2f
+1 trauma09|úraz07|zranenie07
+7 zápestie0f|zápästie05
+2 databáza0p
+4 ulička08
+2 výrok-9|tvrdenie-9
+4 obviniť0k|obviňovať0e|obžalovať0b|obvinenie-9
+2 stud0d|hanba08
+1 bakalár-h|bakalárka-c|bakalárstvo-9|bakalaureát-9
+1 prenasledovanie0d|prenasledovať0d|hnať08|honiť08|hnať sa08|honiť sa08
+1 zakladateľ07|zakladateľka07
+1 evolúcia-9
+1 reči09|fáma09|povesť09
+5 odviazať03|odväzovať03
+1 obsadiť03
+2 jadro04
+3 výhľad1e|zorné pole0c|pohľad-9
+3 kancelária0j
+1 výbuch03
+4 užitočný03
+4 prekvapenie-c
+1 doteraz0j|doposiaľ09|dosiaľ05|posiaľ05
+3 evakuovať07|evakuácia-7
+2 zemepisná šírka0j
+3 žart0c|špás0c|fígeľ0c|huncútstvo0c
+2 vychovať09|vychovávať09
+1 trúba3i|klaksón0i|reproduktor1h
+2 zvyčajný04
+3 aspirácia02
+1 viniť08|obviňovať08
+1 jedinečný0g|unikátny08
+3 objaviť-8|objavovať-8
+1 byrokrat0i|byrokracia1g|byrokratka0c
+1 v zákulisí0c
+1 rozhodnúť04|súdiť03
+2 neznalosť0i|nevedomosť0i|nevzdelaný0c
+1 autokracia0k|samovláda0b|despotizmus-9
+4 leopard0f|leopardy-4
+3 cítiť-7|dotýkať sa07|dotknúť sa07
+5 dedukovať04|odčítať03
+1 alkoholizmus3c
+1 pamätník0m|pomník0j|monument0h|plaketa-c
+1 chaotický02
+1 domov-8
+1 triasť03
+1 preč2c
+3 rokovanie-8|vyjednávanie-8
+3 dôležitý03|ťažký02
+1 vydať08
+5 luxus-4
+1 líška0o|lišiak0h
+2 röntgen39|film08|platňa27
+1 vzdychať0e|vzdychnúť09
+1 súčasný2d|činný-c|aktívny-c|aktuálny-c|prebiehajúci-c
+1 melódia0h|nápev0c
+1 vankúš06
+1 vešať0c
+1 telegraf-c|telekomunikácie-4
+1 bojkotovať1f|bojkot1e|odolať08|odolávať08
+2 zhabať-c|konfiškovať-c|skonfiškovať-c|zadržať08|zadržiavať07
+3 obstojný03|riadny03
+1 kritérium07
+1 odboj03
+3 dlh09
+1 drahokam0n|klenot0k
+1 starostlivosť0c|starať sa09
+1 vdova0n
+3 rovný0j|plochý0e
+1 porodiť0c|rodiť08|množenie-8
+2 útes1e
+1 galaxia-e
+2 jedinečný-9|neobyčajný-8|mimoriadny-8
+1 úplatok0e
+3 varovať08|vystríhať08
+2 list0h
+2 oblúk28
+2 raj0h|nebesá0c|nebesia0c
+5 trapas-7|prešľap-7
+1 kompromis09
+1 súrodenec0i|krajan1e|krajanka19|súkmeňovec19|súkmeňovkyňa19
+1 chtivosť-8|lakomstvo-8
+3 prísaha09
+1 dusiť sa0e|udusiť sa0e
+2 príroda08
+4 šľachetný1b|ušľachtilý1b|vznešený19
+1 poplach1c
+2 komplic18|spolupáchateľ18|spolupáchateľka17
+1 deka0h|plachta0c
+1 kaňon0i|strž2h|roklina-c
+1 slabosť-8
+1 fungovať-8
+4 luk0m|sláčik0b
+2 hlasovať1g|hlas1f|hlasovanie19|odhlasovať19
+1 štrajk0k|štrajky-4
+1 obálka09
+1 hnilý-e|zhnitý-e|hniť08|hniloby-4
+3 variť-c|varenie09|kulinárstvo-5
+1 charakteristika0f|charakteristický05
+1 výmena04|vymeniť03
+1 hrdý09|chrabrý09|hrdinský07
+2 krokodíl0m|krokodíly-4
+2 hluchý0h|hluchota-c
+1 hniesť-d|miesiť-c|štípať19|štipnúť19|uštipnúť19|stisnúť-7
+1 hus0o|husí04|husy-4
+1 odsúdiť0c|odsudzovať0c
+3 päsť0m
+2 ryť0c|kopať0c
+3 víťaz0e|víťazka08
+3 ústava02
+3 programovať0f|naprogramovať0f|programovanie1e
+1 úporný0d|zarytý0c|zaťatý0c|neoblomný0c|tvrdohlavý0c|tvrdošijný0c|tvrdohlavosť-9
+2 hľadať0c
+1 očariť-c|zblbnúť0c|zmagoriť0c
+2 bezmenný0f|anonymný09
+1 trojuholník09
+3 neschopnosť1a
+1 pošta-9|poštový18
+1 arogantný0d|pyšný0c|arogancia-c|domýšľavosť-c|povýšený08
+2 zatknutie-9
+1 ochrana-9
+1 budiť0e|vzbudiť0e|prebudiť0e
+2 mních0d|rehoľník0d
+6 návnada0g
+1 rozšafný03
+1 vákuum0p
+1 póza-9|spôsoby-7|vystupovanie-7
+2 pripájať sa09|pripojiť sa09
+2 zámerný-c|úmyselný-c|zámerne07|úmyselne07|schválne07|najust05
+1 dýchanie0e
+1 dvojitý0d
+1 korupcia1j
+1 roztvoriť03
+1 verný0j|lojálni-8
+2 bankovka-e
+1 záloha-d|zástava-d
+1 prízemie09
+3 fanatizmus-c
+1 kremeň-e|krištáľ0c
+4 pamäti0c|memoáre0c
+1 nevhodný03
+5 pamäť1j
+2 prúdenie vzduchu-4
+3 anténa0o
+3 útočisko-8|ubytovanie-8
+1 podvádzať0h
+5 samica0h
+2 nádherný03
+1 šľachtic0e
+1 sen02
+2 meteorológia1j
+4 vakcína0j
+4 zavlažovanie-h|závlaha-4
+1 myšlienka03|zámer03
+2 svet07|svetový02
+1 končatina-8
+2 bádať09|skúmať09|prebádať09|preskúmať09
+2 príšera0d|duch-9
+2 smútok-m|zármutok-i|žiaľ-c|melanchólia-9
+4 lupič1d|bandita1d|zlodej1a|lupička18|banditka18|zlodejka18
+1 trpezlivosť0e|zniesť-9|vydržať-9
+1 recesia27
+2 mierne pásma-4
+1 obísť03
+1 stavať02|nastavať02
+1 opona-g
+1 oceľ0m
+6 morálka0f
+3 licencia09|povolenie07
+1 encyklopédia0q
+1 rura0e|trubica0e
+1 premeniť03
+2 trenie-j|šúchanie-c
+1 huba0l|hríb0g
+1 pastvina0j|pasienok0f|pasienky-4
+2 vzorka09
+1 presádzanie-4
+1 kuť-9|kovať-9
+2 pokojný04
+1 polovodič0h
+2 škandál0k
+1 kábel-9
+3 pozičať si-7|požičiavať si-7
+1 ustať03
+2 zmierenie-c|pomerenie-c|uzmierenie-c|kompromis-9
+1 tvár09|obličaj08
+2 predchodca0c|predchodkyňa0c|ex-15
+1 zmluva0b|dohoda0a|kontrakt08|pakt-7
+1 premknúť03
+2 vznik07
+1 nehoda-9|havária-9
+4 dievčenské meno-b
+2 predať0e|predávať0a
+2 hrozný-c
+2 opustiť0i|opúšťať0h|dezercia-8
+2 drahý03
+1 žuvačka0t
+6 dražba0e|výpredaj18|dražby-4
+2 podozrenie09
+5 vajce0i|vajíčko0d|vajcová bunka08
+1 zapáliť0k|zažať0g|podpáliť08
+1 fénix0h
+4 navyše0g|tiež0e|naviac0d
+1 terapia0g|liečba0c
+5 rád03|jasať03
+1 keramika-h
+2 močiar0r|bahnisko0f
+2 odvaha0k
+1 antikvita0c|starožitnosť0c
+3 tichý-e
+1 slušný-9
+2 obec0n
+5 mlieť-8
+2 lož0d|klamstvo0d
+2 martýr0b|mučeník0b|martýrka09|mučeníčka09
+1 anestézia-j|droga-7
+1 čestné slovo-h|sľub0c|sľúbiť0c|sľubovať07
+3 švagriná0a
+2 vopred07
+2 nádor0k
+1 orať-c
+1 triasť sa07|chvieť sa07
+4 uvažovanie-9
+2 trs06|zhluk06
+1 manažér05
+1 inherentný1e|vrodený19|prirodzený19
+1 tábor0c
+2 hore bez1c|vzdušný priestor08
+3 stenóza-j
+5 tvrdza0m|pevnosť0l|citadela-c|bašta-9|bastión-9
+3 kód03
+1 manzarda0h|podkrovie0c|pôjd0a
+1 iniciatíva-6
+7 blaženosť-c|radosť-9|blaho-8
+1 lak0i
+1 drobček-9
+1 odmeniť0g
+8 pionier0h|predvoj0d|avantgarda08
+4 oblička0l|ľadvina0j
+2 žetón09
+4 orať-c|obrábaná poda-4
+2 predpokladať0j|domnievať sa0e|hypotéza3a|domnienka3a|predpoklad-9
+1 množstvo0d
+1 zločinec03|zločinecký03
+2 stĺpček0c
+1 kultivácia-4
+3 orgán-9|organizácia-9|korporácie-4
+2 kríž0e|križovatka-d
+2 márnosť-8
+4 povesť07|renomé07|reputácia07
+4 dotácia1d|príspevok1d|subvencia1d|grant18|podpora18|výpomoc18
+1 prezývka0d
+1 šunka0j|šunky-4
+1 heker09
+1 sebakritika1e
+1 prístav09
+3 únik-c
+2 ľahostajný03
+1 smažiť0e
+1 objať03
+1 krádež-k|kradnúť0e|ukradnúť0e|lúpež-c
+3 bieda-8|nešťastie-8
+1 studená vojna0r
+1 nádoba0o|krhla-h|kanva-h|kanvica-h|schránka0c
+1 príručka0j|prievodca-9
+1 ničiť07|zničiť07|znehodnotiť07
+3 ohúriť02
+7 podceniť0c|podceňovať0c
+2 názor0i
+1 vymeniť03
+2 renomé09|povesť07|reputácia07
+1 vrátiť09|vracať08|navrátiť08
+2 neporaziteľný-9
+1 nekonečný0e
+3 súčet09
+4 holiť0c|oholiť0c
+1 holiť-7|oholiť-7|škrabať-7
+3 ligotať03
+1 filtrácia-j
+1 indukcia3h
+3 adoptovať03
+1 predvečer08
+4 odparovanie-5
+1 zostaviť03
+2 škrtnúť29|škrtať-7
+1 súčiastka0f|zložka09
+1 triasť sa07|chvieť sa07
+3 inovácia1e
+1 súčiastka03|súčasť03
+1 koniec sveta1e|súdny deň39
+1 predsudok0k|zaujatosť0g|predpojatosť0c
+2 zbožný09|úprimný09
+2 epidémia-f|pandémia-9|pandemický-9
+2 mikrób-h|mikroorganizmy-4
+2 žuť0i
+2 konfrontácia-9
+1 akcionár0h|akcionárka0c
+1 vyhýbať sa-c|vyhnúť sa pf vyhýbať sa18
+1 kľudný0c|pokojný0c|nehybný0c
+3 logistika1b
+1 zunovaný04
+3 čuchať0e|cítiť08
+2 inak-c|inakšie-c|naopak08
+1 súdny proces0e
+1 schopnosť03|spôsobilosť03
+2 znamenať2h|význam0f|zmysel0e
+1 stredný rod-h|neutrum-c
+1 zastavenie-9|moratórium-8|prerušiť15
+1 zvracať0e|zvracanie-4
+3 advokát02
+4 moc0c
+1 pasca0f
+2 nemravný2c|nehanebný2c
+1 manévre0c|cvičenie0c
+3 kvíz-e|skúška-b|skúšať09|testovať09|vyskúšať09
+1 dobrá vôľa-9|láskavosť-8
+3 zvar-e
+1 strop0f
+1 škrtenie03
+2 presídlenie-9|premiestnenie-9|presťahovanie-9
+1 urážať37|uraziť37|ospravedlnte27
+2 slepý08
+5 skočiť0g|skákať0f|preskočiť0f|preskakovať0e
+1 tromf0i|farba0c|tromfová karta0c
+2 financovať-9
+3 vymeniť03
+1 jazmín arabský09|jazmín sambakový09
+2 mních03
+1 úprimný08
+2 verbovať08|naverbovať08
+4 hrach08|fazuľa02
+2 zvoliť04|voliť02
+1 objaviť sa1c
+2 jedinečný-c
+1 jazva0d
+5 husle0o
+4 domnienka08
+1 hodnotenie0d|ocenenie0a|zhodnotenie0a
+2 furt03|vždycky03
+2 uhlie0k
+3 návšteva09
+3 pohupovať sa0e|hojdať sa-7
+3 zlomenina2e|zlomiť sa17|zlomeniny-4
+4 prievodca0e|príručka0c
+1 nehnuteľnosť0k
+1 klebetiť19
+1 mydlo0n|mydlá-4
+2 clo0h|clá-4
+3 záliv0r|Perzský záliv09
+1 kryštál2c|kryštalizácia-4
+1 analytický38
+1 bezohľadný0a|ľahkovážny08|bezstarostný08|ľahkomyseľný08
+1 pulz0d|tep08
+2 hoci1d|aj keď18
+3 represia48
+1 piknik0j
+1 melanchólia09
+5 rokovanie-d|vyjednávanie-d|rokovať08
+2 tekvica0r|tekvice-4|Cucurbita moschata-4
+1 hlavné mesto17
+1 rebrík0e
+1 rada0c
+1 sebaobrana1e
+2 adekvátny03|príhodný03
+4 navigácia-h
+2 bavlna0a|bavlník09
+1 módny0d
+1 pozorný-c
+1 okupácia-e
+1 vibrácia-4
+2 chvála0b|chváliť08|pochváliť08|pochvala06
+1 chytiť0i|chytať09|lapať08|lapiť08
+1 zamestnanec0f|zamestnankyňa09
+3 správanie-f|vystupovanie-d|chovanie-9|spôsoby-7
+4 záchod2h|toaleta2c|nočník0c
+4 pýcha-8
+1 ideál-e
+2 program03
+4 rovnaký09
+1 paralýza0g|obrna-9|ochrnutie09
+1 útok19|napadnutie19|prepadnutie19
+3 napokon05
+8 slina0h
+3 láska02
+1 vápnik0q|vápník-5
+2 vrchol04|sokorec03
+1 náhly0e
+1 verejná mienka09
+1 žobrák0f|tulák-9|povaľač-9|bezdomovec-9|žobráčka08
+3 predvídať09
+6 jednostajne02
+1 ustatý04
+3 hrdosť2h
+2 mrznúť07
+1 plechovka0n|konzerva0h
+1 vďakyvzdanie-c|vďačnosť19
+6 faktúra-a|lístok07|účtenka07|paragón07|príjmový doklad07
+4 vyčítať2d|výčitka29|viniť08|vytýkať28|obviňovať08
+2 aids0i
+3 chvastať sa0j|vychvaľovať sa0j|chvastanie-c|pýšiť sa-7|chváliť sa-7|vyťahovať sa-7|vystatovať sa-7
+2 nehovoriac o0d|a už vôbec nie08|tobôž04
+2 povera0j|babona04
+4 plachta0h
+2 menej03
+3 rozpúšťanie-4
+3 hnoj0i
+1 bal-e|zväzok0d|balík-9|balíček-9|viazanica28
+2 teta17
+1 odmeniť05
+1 rozsudok-f|výrok-9|verdikt-9
+1 hypotéka-d|hypotéky-4
+2 všímať si19|všimnúť si19
+1 napríklad0k
+3 či03
+3 nevídaný04
+2 osvietenstvo79
+2 tvrdohlavý0i|tvrdohlavosť-e|úporný0d|zarytý0c|zaťatý0c|neoblomný0c|tvrdošijný0c
+2 legálny03
+3 vedľajší účinok0c|vedľajšie účinky-4
+3 recepcia-7
+2 výchova1c|vychovávanie1c|vzdelávanie-7
+1 dávka1j
+1 počuť03
+2 utiecť-e
+2 hajzel-9
+2 záchrana08|zachrániť07|zachraňovať07
+1 stonka0m|steblo0l|trstina-c
+1 dogma-9
+1 ustráchaný-9
+1 doprosovať sa09
+1 zať0j
+1 oslava03|slávnosť03
+1 obojsmerný-4
+2 súlad-c
+1 známy1i|známa1e
+1 meteorit0j
+2 bankovka-e
+3 iskra0m
+1 brániť0h
+1 maňuška0k|bábka0k
+1 prevaha19|nadradenosť19
+2 hovorca0f|zástupca0f|hovorkyňa0c|zástupkyňa0c
+1 odveci-c|irelevantný-c
+1 trávnik0i
+1 ganč03
+1 pozmeniť04|zmeniť03
+1 začať04|nastať02
+1 túlať sa-9
+2 ožarovanie-4
+1 stopa18
+2 lepiť1e|prilepiť19
+4 lesk03
+2 krátky04
+2 streliť1f|vystreliť1f
+2 nevídaný04
+1 strýko07
+1 zistiť07|zisťovať07
+2 oprava-8|renovácia-8|rekonštrukcia-8
+3 kruh0c|kružnica0c
+1 lak2g|farba2f|maliarstvo-9|farby-4
+2 stopa-8
+2 lepidlo02
+2 plod0h|embryo-9|zárodok-9
+2 lesť05
+2 zbíjať03
+2 kaučuk0g|guma0e
+2 pocit-9|vnímanie09|vnímať-8
+3 ruina-9|rozvalina-9
+1 chórus0c
+2 komiks0c|karikatúra-c|kreslený film0c
+3 aspirácia02
+4 hranica07
+3 dobytok0e|hospodárske zvieratá-5
+3 furt03|vždycky03
+3 nováčik1o|začiatočník-f|začiatočníčka-9
+3 chvála-6|pochvala-6
+1 loď-e|lode-4
+1 poriadok0e
+2 orbita09|obežná dráha09
+4 trhlina0m|škára0l|puklina0j|prasklina0j
+2 podvod-8
+1 jadrová zbraň0i|atómová zbraň0f
+1 strana19
+3 rehabilitácia-8|zotaviť sa17|vyzdravieť17
+1 stelesnenie2f
+1 maloobchod0h|maloobchodný marketing-4
+1 alternatívny0c
+1 súhvezdie0m|znamenie1c
+2 hrýzť0g|hlodať0e
+4 rovnať-9
+2 tolerantný0c
+1 presvedčiť07
+2 vrtoch-7|rozmar-7
+1 diplom0e
+1 pokrytecký0e|pretvárka-8|pokrytectvo-8
+2 chyba04|ganč03
+3 aktivizácia-c|aktivovať09
+2 nevrlý-c|mrzutý-c|rozmrzený-c
+2 rýľ19
+1 chrbát08
+2 uniesť03
+2 riedky09|vzácny07
+3 zásoba-8|rezerva-8
+1 chuligán-c|hrdlorez-a|chuligánka-8
+2 pena0i|bublina1c
+1 pustiť0c|ustúpiť0c|podať sa0c|dať prednosť0c
+4 pozerať zhora06|pozerať opovržlivo06
+3 rezerva0c|voľnosť0c|tolerancia0c
+1 prchký09
+1 prokrastinácia-9
+1 anatómia2j|pitva-c
+3 dláto03|dlátový03
+1 kryha1h
+3 estetika0j
+1 manžel0h|manželka0h|muž0c|žena0c
+1 zvykať si09|zvyknúť si09|privykať si09|privyknúť si09
+1 koreň1i|zdroj-8
+1 definícia02
+4 vydieranie3j|vydierať36
+1 bežný04
+1 nočná zmena0e
+1 pevný disk0l
+2 skočiť0e|skákať0a
+2 priadza0c|pradivo08
+2 leták0m
+1 rozpučiť-c
+2 remeselnik0i|remeselníčka08
+2 zoznam03
+7 čírenie-4
+1 bledý0e
+4 excízia-4
+1 podnecovanie-c|nabádať09|naviesť09|navádzať09|podnietiť09|podnecovať09
+4 teraz06
+1 obväz0e|ovíjadlo0e|ovínadlo09
+1 úprimnosť07
+e kozmický let0c
+1 orech0h
+1 pohostinnosť-c
+2 vnútornosti-5
+2 zášť-7|nenávisť-7
+2 vernosť19
+2 štípať19|štipnúť19|uštipnúť19
+2 klinec0n
+3 ničiť-7|zničiť-7|znehodnotiť-7
+2 žiadosť02
+2 komár0q
+1 dôstojný02
+2 diktát03|dominovať02
+5 vyrátať03
+2 dráp0i|packa-8|laba-6
+4 odmena0j|cena0e
+2 recepcia3i
+2 vývesný štít09|značenie-7
+1 pilier0b
+1 kufor1b|batožinový priestor09
+1 inflácia0n
+3 vykorisťovanie1e|využitie19
+4 krab0h
+1 všedný deň-9|robotný deň-9
+4 šatňa0c
+2 jazva0d
+1 zamestnávateľ09|zamestnávateľka09
+1 kostra0h
+4 víla03
+1 česať0i
+2 tupý-c
+2 údaj06
+1 počúvať03
+1 zem0r|pôda0h
+7 klika07|krídlo07|frakcia07
+2 víťazstvo03
+2 strýko-5
+1 dlaň04
+3 chrbtica-9
+1 mučenie1d
+2 klamať-e|oklamať-e|podvod-c
+1 lichotiť-8|pochlebovať-8
+2 mikro-03
+6 auditorium09
+2 vymeniť03
+5 zásoba08|rezerva08
+1 makroskopický-4
+2 politicky korektný-c
+1 vzbudiť03
+2 zastavať02
+1 kópia0d|prieklep0c
+1 pobrežie1i|pláž-i|breh0e
+2 formy-4
+3 inštinkt-9
+2 priateľ0h|priateľka0h|kamarát0e|kamarátka0d
+2 lastúra0i|ulita09|pancier09
+4 výstroj05|výzbroj03
+2 útulný-9
+1 víla0j
+2 mrkať0d|mrknúť0d
+1 podzemná voda0i
+1 močiť02
+7 námietka0c
+9 hniesť0j|miesiť0c|trieť08
+2 polica0h
+2 apatia-i|nevšímavosť-h|ľahostajnosť-h|ľahostajný-9
+1 náhrobok0e|náhrobný kameň09
+1 súdiť03
+1 vhodný-6|príhodný-6
+1 portrét0f
+1 herecký04
+1 displej0h|monitor0c
+1 výrok-9|verdikt-9|rozsudok-9
+1 otčim0j|nevlastný otec0j
+2 žúžoľ-7
+1 provokácia0m
+3 vyhodiť09|odhodiť09|zahodiť09
+5 plod1f
+2 nepretržite-9
+2 nahý0o|holý0h
+1 hrdý02
+3 poklona0c|klaňať sa08|ukláňať sa08|ukloniť sa08|pokloniť sa08
+2 návšteva0c|navštíviť09|navštevovať09
+1 mrazenie-4
+3 úhor03|najmä03
+4 zrno0e|obilie0e|obilniny-5
+2 palec0m|palec na nohe0e
+4 pohľad19
+1 slepý1d|slepota27
+4 odsek2c|odstavec2c
+1 veľký odpor6c|silná reakcia6c|negatívna odozva6c
+1 kvet-d
+1 trofej0c
+3 harmonogram0b|rozvrh07
+1 remeslo2e
+1 núdzová situácia29
+2 ľahostajný03
+2 brloh0l|dúpä08|nora08
+2 prah0m
+3 rybár0e|rybárka08|rybári-4
+1 zvýšiť03
+2 zostaviť03
+1 značenie-7
+1 prinútiť0b|nútiť06|donútiť06
+1 spravodlivosť-c
+1 senzácia0c
+1 hormón0m|hormóny-4
+1 líce0b|tvár06
+5 rám0c
+2 hrubý0e|drzý09
+2 cunami0q|tsunami0k
+6 ostrý0b
+3 konzul0q|konzulka0c
+2 alúzia-8
+3 nezvyklý03|nezvyčajný03
+3 zapečatiť0h
+1 odísť-8|odcestovať-8
+4 tepna0n
+2 vrava0c|nepokoje08|výtržnosti08
+1 prezývka0d
+1 krst0l
+1 útočisko0e
+1 kĺb0m|kíb-4|kĺby-4
+2 ľahký0c|prostý0c|jednoduchý0c
+1 presný1f|akurátnosť05
+4 komín0e
+3 búdka-e|hangáre-4
+2 predpis0e|ordinovať-9|predpisovať-9
+2 diskutovať-9
+2 šerý03|temnota03
+3 prízvuk-8
+1 cukrovka0j|Diabetes-4
+1 hrdina03
+1 boj04
+3 šalóm-c
+2 ohňostroj-e|ohňostroje-8
+2 nemý0i|nehovoriaci0d
+1 vyhnať-8|vylúčiť-8
+5 neprítomný0c|neprítomnosť-9
+4 trestať0c|potrestať0c|sankcia-9
+2 rybník0g|rybníky-4
+1 hrubý2c
+3 povstať02|pôjsť02
+4 parašutizmus-c
+3 sval03|svalový03
+1 ľalia0f
+3 osobné auto-c|osobný automobil-c
+5 fontána0h
+2 absolútny04
+9 konská sila0l|kôň0c|strojný kôň0c
+2 klenoty-f|šperky-9
+1 intuitívny28
+1 dobrodinec0c
+7 varenie piva-4
+1 tešiť sa-6
+1 vreckovka0m
+1 atrofia-5
+1 premýšľať07
+1 míľnik0n|medzník0k|predel-c
+2 sestra03
+2 hodváb0g
+2 hladký0f
+1 reč07
+4 mdlý0h|slabý0e
+4 volant0g
+2 obrna0f|paralýza09|ochrnutie09
+1 formulovať03
+1 dĺžka03
+7 znalec0e|znalkyňa09
+3 odpustenie-9|odpúšťať08|odpustiť08
+1 vložiť0e
+2 mráz0q|krém3c
+1 žiarenie-9|radiácia-9|rádioaktivita-9
+1 satúra-4
+2 uživiť sa26
+2 evidenčné číslo38
+1 unavený16
+3 končatina-8
+4 svieca0l|vosk1g|sviečka0f|vosky-4
+2 vrchol0k
+4 ospravedlnte07
+2 móda0d
+4 editovať08
+1 koktanie0k|zajakavosť0c|koktať0b|zajakať sa07|jachtať05
+1 dobre myslený-h|dobrá vôľa09
+1 postava03
+1 predpovedať02
+3 slogan09
+4 hosť0f|hostka08
+1 pivonka0c|Paeonia suffruticosa-4
+8 nazývať veci pravými menami-9
+6 zraniteľný04
+3 spor07|rozopra07
+3 múdry0l|umný0i|rozumný0d
+2 naliehavý08
+4 žalobca0j|žalobkyňa0e|prokurátor-a
+1 svokor0j|tesť0h
+2 mikroskop0n
+1 kladivo04
+4 úrokové miery-4
+1 obdiv-e
+7 pozerať03
+5 porušiť-8
+3 spôsoby17|vystupovanie17
+2 námorná doprava-4
+3 vidiecky24
+1 výmena07
+2 riedky09|nezvyčajný07|vzácny07
+2 kozmická stanica09|vesmírna stanica09
+4 ručný05|manuálny05
+1 pohupovať sa0e
+3 okres03
+2 inaugurácia-9
+4 výplň-g|náplň-c
+1 element03
+2 námestník-e|zástupca-9|zástupkyňa-9|námestkyňa-9
+6 živý-8|energický-8
+2 diaľkový02
+2 zbiť-8
+1 napokon04
+2 pozerať zhora06|pozerať opovržlivo06
+2 krajčír0j|krajčírka0d
+5 upokojiť sa-f|upokojovať sa-f|ľahostajnosť-c|ľahostajný09
+1 kúpeľ0b|kúpanie0b|kúpať sa0b|okúpať sa09
+2 elipsa1h
+3 zátvorka-h
+1 rozumieť02
+1 utopit08
+4 nepozorný-8|neopatrný-8|nedbanlivý-8|ledabolosť-7
+1 erb1b
+8 hobby08|koníček08
+1 končatina03
+2 vpád-7|invázia-7|vtrhnúť06|napadnúť06
+2 kvitnúť08
+1 nečakaný03
+1 tabu0h
+3 nesebecký0g|obetavý09
+6 oznámiť-b|upovedomiť-9|udať-8
+4 stáť0f
+5 zvýšiť03|ostať03
+1 klebeta0d|hanobenie0d|ohováranie0d
+2 hubka2h|hubky-4
+1 sporák0h|vyhňa0h|pec0d|kuchynské sporáky-4
+1 pioniersky03|pôjsť03
+2 súmrak0g|večer0g
+3 viecha-8
+3 žiarovka0f|piate koleso u voza-e
+3 bázeň-c|úcta hraničiaca so strachom-c
+4 hypertenzia-4
+3 ľúty03
+3 moc02
+2 ďialkové ovládanie-4
+2 antibiotikum0f
+1 pamäť0j|spomienka0h
+2 kľavý03
+2 labuť0m|labute-4
+1 opadávanie-4
+2 výmena17
+4 fluorescencia0c
+5 zips-h
+1 vyhnúť sa pf vyhýbať sa08
+3 hostina0d
+6 komunita08|spoločenstvo08
+3 preháňanie-9
+3 krok0e
+9 bufet1d
+2 variť0g|varenie-9
+3 empatia-9|vcítenie-9
+1 depresia-7|skrúšený-6
+4 barla2d|trstina0d
+4 pilier0k|stĺp-k
+1 úhľadný19|upravený19|usporiadaný19
+2 kliatba-9
+3 mocný0c
+8 reďkovka0n|reďkev09|reďkev siata-4|Raphanus sativus-4
+2 spolupráca0e|spolupracovať-c|koordinácia17|kooperácia-5
+3 vhodný-6|príhodný-6
+4 skrutkovať04
+2 atmosférický tlak09
+2 monografia0d
+3 schovávačka-9
+4 trapas-7|prešľap-7
+1 prízrak0c
+2 široký03|hrubý02
+1 výstroj02
+4 konvexný0h
+1 vankúš04|vankúšový04
+2 cnosť0k
+7 baníctvo0j
+1 ľahostajný03
+4 kokos0h|kokosový orech0h|Cocos nucifera-4|kokosové orechy-4
+1 obväziť-c
+4 mikro-03
+2 púčik0c|klíček0c
+1 výhovorka-8|ospravedlniť18|ospravedlňovať18
+2 záhada1f|hlavolam14
+2 asistent-9|sprievodca-9
+2 plagiát-9|plagiátorstvo-9
+1 škrob0j
+2 dlaň0j
+4 plachetnica0u
+1 atrament0k
+3 trieť07
+3 prach09|prášok09|prášky-4
+2 chronický18
+1 diaľkový02
+1 srdiečkovať03|zámer03
+5 komerčný04|komerciálny04
+1 ľúbiť0c|milovať0c|mať rád08
+1 jednostranný09
+4 tesár0p|truhlár0j
+4 naopak07|dole hlavou07|hore nohami07
+1 orientačný beh3h|smerový18|orientácia-4
+2 priateľstvo03
+2 malformácia-4
+1 opatrný09|obozretný09
+1 povaha03|príroda03
+3 náklad27
+2 drak0c
+4 hrubý03
+2 vojsť03
+6 dusiť sa17|udusiť sa17
+5 precedens03|precedentný03
+2 konzulát0f
+5 korózia-5
+5 neschopnosť02
+1 štruktúra povrchu06
+1 depresia07
+6 pliesť0p|tkať0i|štrikovať0e|prepletať0c|zapletať0c
+2 jarmok0h|trh0e
+3 pešo0e
+1 kolíska0m
+4 márny02
+1 neschopný03|nezgrabný03
+1 drzý2e|bezočivý2c
+a kocka03
+3 liek-e
+1 učený0e|erudovaný0e
+3 rozumieť04
+1 statok03
+1 prestíž08
+4 veslo0h|pádlo0c
+1 motorová nafta0j
+1 macocha0f
+3 kohútik0k
+1 vydrieť03
+1 návšteva03
+2 vlna0g
+2 zraziť sa29|zrážať sa29|koagulovať29
+3 hruď0i|hrudník0e
+1 vložiť0e
+2 klonovať09|klonovanie-4
+1 bezpečne18
+2 riedky02
+6 koža0m|useň-7
+3 milovať-e
+5 chabý02
+2 korenie0n
+1 mužský rod1h|maskulínum1c|pozitívnosť-c
+2 vojsť04
+4 široký06|šíry04
+3 trhové hospodárstvo-5
+4 konvekcia-5
+1 hnev-9|zlosť-9
+4 spoliehať02
+1 správca03
+2 ako08
+8 dcéra1i
+2 tlak03
+1 výcvik03|cvičba03
+2 opačné pohlavie0h
+3 absolútny07
+2 bočka0h|dieža0h|kaďa07
+4 obsiahly02
+3 iniciatíva26
+3 prestávka1g|pauza1f
+5 zadržať07|zadržiavať07
+3 nápadný04
+2 tvrdiť-c
+3 zvoliť04
+2 myť0c|prať0c
+2 darovať03|pričiniť03
+3 metla0h
+1 ťarchavý03|samodruhý03
+6 ústava03
+1 čuch0l|čuchanie-4
+3 hojdať sa07
+5 pohŕdať07|opovrhovať07
+2 ľúty02
+1 maškrta03
+6 nevyhnutne09
+1 sopeľ0i
+1 pomôcť04|helfnúť02
+1 efektívnosť08
+1 lenivosť-k|lenivý0g
+d okvetné lístok0c
+2 údržba2f|obsluha28
+2 rozprávať-9|porozprávať-7
+1 riedky02
+2 podcteny-h
+5 skleník0r
+2 treba03|potrebný03
+2 loviť2c|poľovať2c
+1 balada18|ľudová pieseň-8
+1 joint venture0d|spoločný podnik07
+1 prostredie03|environment03
+1 divný04
+1 krčiť0h|pokrčiť0c
+1 triezvosť35
+2 depresia-7
+4 zbíjať03
+2 záhada18
+1 urážať07|uraziť07
+3 slávny-7
+3 vyzrážať0c
+6 dutý0f|konkávny0f|vydutý09
+1 neobyčajný-8|mimoriadny-8
+1 dodatočný03
+2 starnutie-i|starnúť0c|zostarnúť0c
+3 nálada02
+3 stolička0k|stolček0f
+3 boháč-7
+4 obísť02
+1 krmivo0q|krm0p|krmivá-4
+1 recesia-e|depresia-c
+3 dialóg0c|rozhovor0c|konverzácia0c
+3 predslov0c|predhovor0c|úvod09
+1 hrdza0f
+1 staroba-8
+4 vyhodnotiť03
+1 recesia-7
+2 peha-e|povlak-9|škvrnitosť-4
+3 prieskum-e
+4 pečať0k|pečiatka0e
+1 dávať si pozor-9|mať sa na pozore-9
+5 skromný0c|úsporný0c|sporovlivý0c|šetrný-b|sporivý-b|sporivosť-9
+1 zadržať07|zadržiavať07
+4 akonáhle0h
+1 monopol0c
+1 hrozný0i|strašný0g
+1 fakľa-e
+4 opilosť-8
+3 ženský rod1h|feminínum1c
+2 náplň0g|plnka0e
+1 hltan-f|hltať0d|farynx-4
+1 nemoc0p|choroba0p
+2 vrieť0e
+3 odkvapová rímsa06
+2 cicanie-4
+1 smútiť-8|trúchliť-8
+1 miešať-9|zmiešať-9|zmiešavať-9
+2 pohŕdať27|opovrhovať27|pozerať zhora-6|pozerať opovržlivo-6
+2 postoj03
+1 vada0c|chyba0a|závada08
+1 britký03
+2 vráska0h
+1 šprint0e|špurtovať09|šprintovať09
+7 lážo-plážo03
+1 príležitosť02
+4 skoro03|čoskoro03
+1 protirečiť02|boj02
+2 dogma0i|doktrína09|viera08
+2 etiketa09
+1 sosna0e|borovica0e
+2 kohútik0k
+1 vrkoč0j|pletenec0h
+1 nepozorný03
+1 pohŕdať07|opovrhovať07
+3 otázka05
+4 kolaborovať0g
+b namočiť0c|vymáčať0c|máčanie-4
+1 žať0k|kosiť0e
+4 hnojivo0i|hnoj-c|hnojivá-4
+1 gambit18
+1 terč0e
+4 seba02
+2 pozerať03|počítať02
+1 rada2c|radiť0c|poradiť0c|odporúčanie-8
+5 vedľa04|mimo02
+2 liahnuť sa-c|vyliahnuť sa-c|liahnutie-4
+4 zárez02
+4 zámer04|účel03
+4 sekera0p
+1 balustrada-c
+2 príbuzenstvo-d
+2 akupunktúra0e
+2 požičať si08|prenajať si08|prenajímať si08|požičiavať si08
+3 pevný1d
+2 maskot0a
+6 úpornosť09|vytrvalosť09
+3 palác04
+1 ľútosť0f|kajúcnosť0b|výčitky svedomia09|pokánie06
+1 jadrová energia-5
+4 osoba02
+2 chápanie02
+1 heslo2i
+6 dielňa0c
+2 morské riasy-4
+7 devalvovať-4|devalvácia-4
+1 UFO-e
+1 súčiastka03|súčasť03
+3 náhodou07
+4 háveď-c|škodci-4
+2 zvoliť04|voliť02
+1 žehliť0d
+1 ledabolosť-7
+1 vankúš0g
+3 bájka0n|rozprávka0h|alegória0g|inotaj0b
+2 vädnúť0i|zvädnúť0c|usychať0c|zosychať0c
+4 neomylný-c
+5 financovať-9|financovanie-5
+6 stisnúť07|extruzia-4
+1 zameniť02
+3 svokra0j|svekruša0e
+3 približne-8
+7 banálny-8|priemerný07|prostredný07
+2 sezóna0h|obdobie0c
+6 zlý-g|pomstivý28|pomstychtivý28
+2 domácnosť02
+5 súlad-c
+1 obnosený02
+1 stroj-9|mašina-9
+1 -stvo04|-yňa03
+8 susedstvo0c
+4 pole0b|roľa0b
+1 drieť03
+2 mŕtvy bod0c
+2 imaginárny04|fatamorganický03
+7 tendencia07
+3 štíhly1j|tenký1h
+2 daňovník0f|daňový poplatník09
+1 nepozorný-9
+6 hrdlo02
+3 mriežka-8
+5 čierna listina0h
+1 milovať0e
+1 fermentovať03
+6 výkrik-9|zvolať-9|zvolanie-9|vykríknuť-9
+1 odčítať03
+a marketing0g
+3 obmeniť03
+2 ľahostajný03
+3 odporný03|hnusný02
+4 slezina0b
+5 klebety1a|reči18
+1 ukázať03
+1 karneval09
+1 schopný0m
+2 zahusťovanie-4
+3 absorbovať04
+1 bagatelizovať03
+1 hrubý02
+3 vysvetliť08
+1 dĺžka0h
+2 oáza0o|oázy-4
+8 konvergencia03
+6 firewall0c
+2 upchať-c|zablokovať-c
+1 tešiť02|prosím02
+1 tento03
+1 zásoba0j|zasoba-e|inventár09
+3 kovoroľníci-4
+9 magnet0l
+1 narodeniny04
+1 rozísť02
+3 premýšľať07
+6 dočasne04
+2 horúčka-f
+2 tajomstvo02
+1 nahý07|holý03
+5 anticipovať02
+3 zotaviť sa-7|vyzdravieť-7|odborná rehabilitácia-4
+6 bojazlivý1c|zbabelý1a|zbabelosť-9|nesmelý17
+1 prienik3j
+4 zôkol-vôkol04
+2 oprava-8|renovácia-8|rekonštrukcia-8|vynoviť04
+1 hrebeň0h
+1 dínom-dánom03
+5 bublina0c
+4 píšťala-8
+3 renomé02
+2 nostalgia19
+1 hádanka0k|hlavolam05
+1 sauna0j
+1 zámer0k|úmysel0e|účel0c
+4 chromý09
+8 márnivosť0e|samoľúbosť09|domýšľavosť09
+1 agenda0i|program0g
+2 verejný04
+1 potenciálny03
+4 veno0d
+6 zraziť sa-9|zrážať sa-9|koagulovať-9
+3 mikrovlnná rúra1g|mikrovlnné rúry-4
+5 únava-7|ustatý05
+a embryo0e|zárodok0e
+1 žobrať0c
+5 vôňa0g
+5 žiadať0c|požadovať08
+4 priedušnica0k
+3 noty1h|hudobnina1h
+3 slama0h|ryžová slama-4
+5 dar04|darček03
+2 hore03
+6 podívaná0c
+1 nevzdelaný0c|negramotný0c
+2 charakter02
+7 predvoj-8|avantgarda-8
+2 vegetariánstvo-e
+1 dormancia-4
+7 šaty0j|oblek0i|oblečenie0i
+1 krivda1g|nespravodlivosť1e|bezprávie19|nespokojný58
+3 kapsula0m
+a deficit08
+1 arogantný0d|pyšný0c|povýšený08
+4 kontajner0l|palety-4
+3 rozmazaný03
+7 hľadať0b
+1 múdry0m|umný0i|rozumný0d
+1 lakomý3h|prstiť-9|skúpy37|chamtivý37
+1 samit08
+1 lakomý0d|skúposť-c|skúpy07|chamtivý07
+1 svieži09|chladný09|mierne chladný09
+1 kýchnuť0n|kýchať0n
+4 vzdať sa03|vzdávať sa03
+2 normálnosť-d|norma-9
+5 konzultácia-7
+5 obsahovať07
+4 snaha-9|úsilie-9
+6 slobodný0o|neženatý0m|slobodná0m|nevydatá0m|celibát-h|vdova-c|vdovec-c|ovdovený-c|ovdovená-c
+2 prestíž08
+2 klíčenie-4
+1 prísť06|dôjsť04
+7 kmeň0j|steblo-e
+3 sezam0h|Sesamum radiatum-4
+2 krivda05|ústrk04
+3 slepo04
+2 kufor02
+1 žuť0i|žuvanie-4
+7 kupec05
+1 príslovie0f|idióm-9
+3 zásoba09|skladové zásoby-4
+1 náhodou07
+5 riedky02
+1 nenosený03
+3 skočiť0e|skákať0e|preskočiť0e|preskakovať0e
+3 motto0n
+3 spálňa0l
+1 synovský03
+1 študent03
+1 ventil0c|chlopňa0c
+4 spací vak0c
+3 aspirácia02
+4 priamo0e|rovno08
+3 prejaviť sa-8|vyjsť najavo-8
+3 plat03
+2 neznámy03|nepoznaný03
+3 sublimácia-4
+2 pomknúť02
+3 nutné03|esencia03
+3 srdiečkovať03
+5 jednostajne04
+8 infraštruktúra0e
+3 fígeľ03
+2 váhy0e
+3 nepriateľský05
+4 výhľad03
+9 prudký0c
+1 štít03
+1 učiť03
+c exkurzia1d|výlet1a
+1 strážne psy-4
+8 manifest-7
+5 piecť0e
+3 spokojný08
+3 skrúšený-6
+1 lastovička0m
+6 známy03
+3 zdroj2c|prameň-9|žriedlo-9
+1 vlhký02
+1 láskavý0e|mierny-7|prívetivý-7
+1 rozumieť04
+5 pokorný0c|pokora-9|skromnosť-9|skromný07
+2 vývojka07
+2 veža02
+4 reštika03|reštaurácia03
+2 kapor0p
+2 chvályhodný19
+1 nehnuteľnosť0k
+5 hrebeň03|česať02
+2 hustý0a
+1 veža02
+2 opotrebovanie-4
+1 eufemistický04
+1 rezignácia0h|demisia0c|odstúpenie0c
+1 dekadentný03
+1 neporiadok09|poruchy-4
+4 história02
+1 výklad0k|vitrína0h
+7 verný08|lojálni08
+2 vlažný-c|chladný-c
+8 sužovať03
+2 sťažnosť09
+3 šeptať-7|šepkať-7
+1 korenie0e
+b vyrátať03
+8 bôľny03
+3 prázdny03
+1 zámerný-c|úmyselný-c|zámerne07|úmyselne07|schválne07
+1 prchký09
+5 absorbovať03
+1 komplex04
+6 cesnak08|cesnakový04
+3 hrozný-c
+5 súci03|pristať02
+7 veľkoobchod0c
+1 dôsledný03
+1 absurdný-7
+1 sláva-9
+1 siahodlhý03
+3 odpad-7|odpadky-7
+1 pupienok0i|dáma-7
+3 úprimnosť17
+3 dravec09|prirodzení nepriatelia-4
+2 slávny17
+1 vzorka09|odoberanie vzoriek-4
+2 priateľstvo03
+4 čierny kôň0c
+2 obstavať04
+2 pečenie-4
+2 včasne25
+2 indukovať04
+3 certifikát0d|osvedčenie08
+1 posteľ04
+9 abonmán09|predplatné09|predplatenie09
+9 koniec všetko napraví-c|koniec dobrý, všetko dobré-c
+4 furt02|stále02
+3 šklbanie-4
+1 odhodlaný03
+1 hnilý0j|zhnitý0e
+7 protokol0f|zápis09|zápisnica09
+b váhať08
+3 nablízku04
+1 slina0h|sliny-4
+2 orech09|Juglans regia-4|vlašské orechy-4
+2 blahoželať03
+5 hnačka0l|sračka08
+2 trapas-7|prešľap-7
+1 laik-h|neodborník-c
+6 jedlo02
+3 mudrc09
+3 hydina0q|hyd04
+1 tabu0h
+2 ustavične07
+1 dôstojný02
+1 nástojiť03
+7 ustáť03
+1 bujný1c
+e venovať pozornosť03
+6 jednostajne02
+5 kŕmiť0f
+1 vážiť si19
+1 prekážka03
+3 domáca stránka0c
+1 získať na cene0j
+1 zôkol-vôkol02
+3 predpis09
+1 zhrnutie0d|resumé0c|prehľad-9|synopsa-8
+a jednoduchý02
+3 sluch03
+7 hobľovať-9
+b únavný-9
+7 sito03|cedák03
+2 problém07
+3 úhľadnosť03|upravenosť03
+a doprosovať sa-9
+5 výšivka1c
+1 látková premena09|metabolizmus-5
+1 páka0l|sochor28|páčidlo28
+6 zatiaľ02
+7 žehnať03|požehnať03
+4 módny07
+2 revue02
+8 prebytok-a|nadbytok-8|prebytky-4
+2 bitka-c|vrava-c
+1 semeno08|semená06
+3 postava04
+4 belasý-9
+3 pozerať zhora06|pozerať opovržlivo06
+6 žonglérstvo-e|žonglovanie-d
+4 hostiteľ03
+3 skúsený05
+2 stisnúť07
+3 katarzia-c
+3 rybí09|rybací09
+3 nervózny03
+3 stabilný-9
+7 prepelica03
+3 trpieť18
+1 hlučný08
+4 apokalypsa07
+1 uvoľnenie-c
+7 pokrčiť plecami29
+3 súrny03|urgentný03
+6 čítať03
+2 opona0f
+1 správanie04
+5 nevyhnutný0h
+3 fantázia19|predstava19
+2 krúpa0i
+2 usilovný-h|pracovitý0f|pilný-e
+1 biedny-c|chudobný-c
+1 gregoriánsky kalendár07
+3 ohovárať02
+2 zastaraný03
+3 údolie03
+2 náklad-7
+1 zručný0g|šikovný-e|zručnosť-9|obratnosť-9|hotový-7|spôsobilý-7|pripravený-7
+c zbabraný0c
+2 vŕba0n
+3 výrečnosť0k
+1 kolega04
+5 cudzí04|neznámy04
+1 myť0c|prať0c
+2 hlien0i|sliz0c
+3 aditíva-4
+2 tendencia03
+1 nádherný03
+4 val0i|hradba07
+9 hmat0c
+1 krátky03
+1 bieda0c
+5 nepretržite-9
+4 hustý0a|výbeh-6
+1 dividenda0e
+4 parkovať03
+k vylúčiť-8|predísť-8|zamedziť-8|zabrániť-8|znemožniť-8
+2 činiť02
+9 vhodný-6|príhodný-6
+a vytvoriť02
+1 pastier0j|pasák08
+5 riadny02
+6 bohatstvo-9
+1 závesné zariadenia-4
+1 chutný0h|výrazne ochutený-7
+2 horký0e
+7 abakus0n|počítadlo0i|poèítadlo-4
+1 nezvyklý03|nezvyčajný03
+1 nielen04
+1 ustúpiť09|stiahnuť sa09|ústup08
+2 narobiť02|nadrieť02
+e odomknúť03
+4 hniezdo0c
+4 neznámy03|nepoznaný03
+4 odvážny02|chrabrý02
+5 nehoda03
+1 podvedomie-9
+1 poklad-h
+2 hosť03
+a vážiť si09
+4 komentár02
+4 zvýšenia výnosov-4
+5 pohŕdanie-c|opovrhnutie-c
+9 večera-d
+1 zaostať04
+7 rašenie-4
+1 samoľúby-e
+4 bezpečie02
+9 odvaha07|smelosť03
+2 vädnúť03
+5 pírsing03
+2 chytrý02
+3 situácia-d
+f príslovie04
+8 konzultácia0d
+1 rozmanitý07
+1 chvat02|náhliť02
+2 pátrať03
+2 zaostať03
+6 zarytý-7|zaťatý-7|úporný-7|neoblomný-7|tvrdohlavý-7|tvrdošijný-7
+3 lunárny kalendár0c
+2 ak05
+3 frflať02
+b nezhubný39
+1 nadšený04
+k špička ľadovca0j
+3 teplomer0k
+4 výletná loď19
+1 sliz-h|kal-4
+c motivačný1c
+4 štedrosť-c|štedrý08|šľachetný07
+4 občasný0c|sporadický0c|prerušovaný0c
+8 povojník batátový0a
+e dvojča03
+3 prevziať03|vystriedať03
+1 astronaut09|kozmonaut09
+4 motyka0h|plečky-4
+2 oko za oko, zub za zub07
+h spoľahlivý-b
+3 úžitok03
+4 hrádza03
+5 chodba09
+1 prenosný0c
+9 kaki0c|hurma0c|churma0c|hurmikaki0c|rajčina1a|paradajka1a|rajčiak18|tomel-4
+7 lichotenie-7
+1 vkladná knižka0c
+1 výhoda09
+3 karta-8|kalória-8
+1 plachý07|nesmelý07
+2 rozpor03
+6 smelosť17
+1 interpunkcia0e|interpunkčné znamienko18
+3 životopis04
+1 triasť sa07|chvieť sa07
+e pavilón0d|kiosk-7
+4 reči-8|klebety-8
+a jesť02
+4 duchovný-9|psychika-8|étos-7|myseľ07|rozum07|myslenie07
+d okabátiť03
+1 agresívny02
+8 správanie-8|vystupovanie-8|spôsoby-7
+1 pole0a
+2 kĺzačka1c
+6 obruč-7|slučka-7|výbeh06
+1 obruč-7|slučka-7|výbeh16
+b tendencia04
+h entuziazmus03
+1 predajňa02
+1 bledý07
+a analyzovať03
+2 kupec05|kupecký04
+v chodiť poza školu07
+1 album07
+f poklad02
+6 vrchovec0c
+4 šitie-8|šiť07
+4 čerešnička na torte-c
+4 naliehavý08
+1 zlomiť sa17
+9 pomoc04
+i balzam-8
+3 pomaly03
+b neupravený-9|neporiadny-9|neusporiadaný-9
+1 nedostatok-b
+r postava04
+1 nevídaný04
+j nezávisle03
+7 najust05
+5 šťastie03
+2 vír1h
+7 jednostranný09
+9 cyprus0i
+8 vzbudiť03
+6 príklad0e|vzor09
+8 únava-7
+p nepozorný08|neopatrný08|nedbanlivý08|ledabolosť-7
+5 vypínavý-e|ostentatívny-e|vystatovačný-e
+e napokon04|jednako03
+3 dusiť sa07|udusiť sa07
+6 výnimočne0g
+6 PSČ-8|smerovacie číslo-8|poštové smerovacie číslo-8
+2 zdanlivý0c
+2 ľahostajný04
+4 vydieranie1c|vydierať16
+6 topoľ0h
+6 pôvodný04|originálny03
+5 chrbtica04
+9 gramatický-c
+m dumping-4
+n dostupný03|prístupný03
+3 proti gustu žiaden dišputát-7
+12 dínom-dánom03
+1 schopný03
+2 priechod pre chodcov0i|zebra-c
+2 zvieratník-c|zverokruh-7
+2 siahodlhý03
+6 Achillova päta-7
+1 zámer03
+f súčasný0g
+h preklep-6
+k ubiť02
+h slovník-f|lexikón-c
+2 mesto04|mestský03
+3 našťastie08
+1 aplaudovať03
+4 inherentný-e|vrodený-9|prirodzený-9
+4 sem-tam0e
+2 správať sa-e
+i nie1d
+1 nie1g|žiaden1b|žiadny1b
+1 nemôcť17|nedokázať17|nebyť schopný17
+2 nemôcť07|nedokázať07|nebyť schopný07
+1 reálny1c|skutočný1c
+2 Spojené štáty0l|USA-k|Spojené štáty americké0f|Amerika0a
+1 tiež0m|navyše-i|naviac-d
+1 kráľ1p
+1 Japonsko0k
+1 Taiwan0m
+1 ťa-c|ti-c|teba-c|tebe-c|tebou-c
+3 Hongkong0k|Hong Kong-5
+1 po prvé0j|prvý0j
+1 cnosť0k|nemecký5e
+3 trochu1i|trošku1e|kúsok-c
+3 nájsť0p|nachádzať0c
+2 chcieť0d|hodlať-8|zamýšľať-8|plánovať-8|mať v úmysle-8
+1 robiť0i|urobiť0d|konať07
+1 mama-c|mamička-c
+1 niekto0q|dakto0l|voľakto0l|ktosi0j
+2 Prunus salicina-4
+2 Spojené kráľovstvo0m|Anglicko-g|Spojené kráľovstvo Veľkej Británie a Severného Írska0a|UK-4
+2 raz2b
+1 mnoho0q|veľa0n|mnohé0j|mnohý0e|mnohá0e|mnohí0e
+1 druhý0k|po druhé-9
+2 nárečie-d|dialekt-d|jazyk-9
+4 trochu0c|trošku08
+1 ahoj0g|servus0c
+2 zlato0k|kov-f|Kim9c|zlatý09
+2 mníška0c|rehoľníčka0c
+1 Boh0g|Pán-9
+1 a ďalší-e|a tak ďalej0d
+2 domov-l
+2 dievča09|dievka07
+2 pád5f
+2 počuť08
+1 prečo08
+1 dnes večer0h|dnes v noci0h|dnešný večer0c
+2 les1n|hora1e
+4 dievčenské meno17
+1 zdať sa-7
+7 deň0f|niekedy09
+1 nič0e|žiaden-9|žiadny-9
+4 angličtina0m|anglický0a
+1 on-8|ona-8
+2 jasný0c|svetlý0c
+5 tretí0n|po tretie-c
+2 hajzel0b|zmrd-a|sviňa-a
+2 ľudia0n|ľud0i
+2 Nemecko0n|nemecký-e
+1 Francúzsko0p
+a nano-4e|platiť3c|zaplatiť3c
+1 niekoľko0m|koľko1c
+1 zlý09
+3 kameň0h|-it-8
+2 Pán39
+1 tatko0c|tatík0c|otecko0c
+6 Peking0p
+2 hodne09|nemálo09|viacero09
+1 orchidea0a
+5 Šanghaj0k
+1 čínsky-8|Čína27
+1 väčšina0c|leví podiel-9
+2 divízia29
+5 strelec-7
+6 čínsky28
+2 čo-e
+1 letopočet35
+3 nepárny0b
+5 Jožo-c
+1 Sovietsky zväz0n|ZSSR-k
+1 elektrón0j
+2 angličtina0m|anglický0a
+1 ročne-c|výročný-9|každoročný-9
+3 anglický5c
+1 kráľ-h|chí2h
+1 živý0h
+2 topoľový04
+1 Ján0n
+2 stroj0e|mašina0e
+4 žať27
+6 lepší0m
+3 Jano0i|Janko0i|Jakub0c
+1 ľudový-e
+6 aspekt5k|vid59
+1 ulita-9|pancier-9|lastúra-9
+4 denne-c
+5 chlapec0f|chlapček09|chalan06
+4 priniesť0k|prinášať0e|priviesť0e|privážať0e|priviezť0e|privádzať0e
+3 okres1j
+1 dieťa0g
+3 meniť sa07|zmeniť sa07
+2 milujem ťa0o|ľúbim ťa0n|mám ťa rád0h|mám ťa rada0h
+1 svätý2o|sv-9
+2 namiesto-9
+3 sadnúť si0d|posadiť sa0d
+5 ďakovať0l|poďakovať08
+9 pšenica0l
+2 Rím1s|rímsky-c|románsky-8
+2 Čínska republika0h
+a republika09
+6 taliansky-h
+5 časť19|diel19|podiel19
+8 ångström1c
+1 list0g|listy-4
+1 zapamätať si0e|zapamätať-d|naučiť sa naspamäť-d
+3 chcieť-6
+2 New York0s
+1 cirkev0h|kostol0f
+2 India0q
+4 štvrtý0o
+1 komora-c
+3 zabiť0h|zabíjať06
+4 Južná Kórea0l|Kórea0e
+2 vnuk08
+6 čitateľ1d|molekula0d
+5 vtedy0e
+2 thajský-h
+a pravdupovediac0e|vlastne0c
+2 jesť0h
+1 funkcia0f
+1 vydavateľstvo0f|nakladateľstvo0e|vydavateľ-8|vydavateľka-8
+1 Severná Kórea0l|Kórea0f
+1 Čínska ľudová republika0i
+4 drevo2i
+1 bež preč0c|odísť0a|odchádzať08
+1 barbarský-9
+1 Mária0g
+5 zostať-7
+1 parlament0c
+1 otec08|tato06|foter06|tatíčko06
+1 dvanásť0q
+1 Karol-e
+1 štít0k
+1 zdať sa27
+2 obrad1f|rituál1e
+5 žúr0d
+1 hviezda0k
+2 piesok2h
+2 hráč0c|hráčka07
+1 niekedy-8
+1 dobré ráno0l
+4 policajt0e|policajtka0c|čatár-8
+1 vražda1k|vraždiť1c|zavraždiť1c
+3 osol-f|somár-f|debil-f|magor-f|chruňo-f|chumaj-f|idiot17|idiotka16
+2 vec0c
+3 prápor2k|tábor0e
+3 ďakujem2l|ďakujem veľmi pekne2g|vďaka0e|díky moc2e|ďakujeme2d
+1 kôstka-9|jadierko-9|zrná-4
+3 šou28|predstavenie28
+2 Tchaj-pej0o
+1 pod07
+9 slon0n|ako-i|strelec-f|slony-4
+3 rieka0i
+4 Juraj0k
+2 vražda0p|zavraždiť0d|vraždiť0c
+3 otec0f|tato0b|tatko0b|foter0b|tatíčko0b
+4 zastaviť0j
+2 kurva-5
+2 brvno19
+2 niekedy0g|občas-e
+5 domov0c
+2 raz0e
+2 Rusko0m
+b podiel49
+4 brat06
+1 jar0f
+4 milión0n
+7 pozerať0c|dívať sa07|podívať sa07
+1 kongres1l|parlament0c|národné zhromaždenie-9
+1 vyrásť0i|dospieť0c
+2 autobus0f
+4 pozerať0g|hľadať0b|dívať sa07
+3 bardo09
+5 Londýn0q
+1 nano--9
+5 Peter0l|Petrov0h
+8 vtip0m|žart0i
+1 farba0e
+2 takmer0i|skoro0e|temer05
+2 federácia1h
+3 Anna-e
+1 polícia0l|policajný05
+3 dvadsať0k
+6 Paríž0q
+2 budhizmus0p|budhistický-c|buddhistický-c
+1 Španielsko0p
+2 Dávid0h
+2 kostol0l|cirkev07
+1 kresťanstvo0h|kresťanský-c
+5 mužský0d|samec0c
+4 detektív08
+3 moruše-4|Morus alba-4
+2 bábätko0c|dojča08|bábo06|nemluvňa06
+2 fľaša0j|fľaše-4
+1 vlažný0f
+1 plukovník1m
+1 míľa0j
+1 Vaše Veličenstvo0g|veličenstvo0c
+5 jesť0h
+2 Pavol0k
+1 atóm0n
+1 piaty0o
+d Henrich0j
+1 Grécko0r
+e prečo26
+3 pred n. l0h|p.n.l.0c
+5 pst-h|psst-9
+2 Žid0s|Židovka0p
+1 kapitán09
+1 Izrael0q
+1 čatár-8
+3 chvost0g
+7 teraz0h|dnes0a
+1 predstaviť si0c|predstavovať si0c
+7 častica0k
+1 Kanada0p
+1 Karol0h
+1 páterko0c|otec0a|páter08
+4 bohatý-c
+1 Ježiš0p
+1 Marek0i
+1 svetský1c
+1 flota09|flotila09|loďstvo09
+2 Jakub0p
+6 Vietnam0q
+2 meter0i
+5 milovať sa0j
+2 Taliansko0n
+1 trinásť0p
+5 pätnásť0o
+1 budiť sa-9|vzbudiť sa-9|prebudiť sa-9
+1 dekáda0f|desaťročie0f
+2 vedec0n|vedkyňa0c
+1 -izmus05
+4 ustavičný18
+7 vystúpiť09
+3 díky moc0e|ďakujem veľmi pekne0e
+4 užívateľ0e|užívateľka09|spotrebiteľ09|spotrebiteľka09
+1 kmeň0j|rod0e
+2 svorka-9
+2 čert0e|démon0d|diabol-c
+1 zriedka0e
+6 teraz-8
+7 štvrť0c
+3 ucho0m|klas07
+1 vajce0l|vajcia-5
+1 Viliam0j
+1 kráľovič0c|korunný princ0c
+1 černoch0k|černoška0k|černošský0c
+9 Kubo-h
+6 Egypt0r|egyptský-4
+3 tiger0m|tigre-4
+1 Macao-6
+3 Tibet-i
+3 jeseň0b
+1 Rus-q
+4 album-7
+1 spievať0j
+6 Poľsko0r
+2 tridsať0q
+3 chichot15
+2 stĺp-c
+3 kedy0q
+2 osemnásť0p
+5 kolónia0j|osada-9
+1 Tokio0p
+7 dať0b|dávať0b|darovať07
+2 láska-c
+2 Los Angeles-5
+1 upír2n|vampír2h
+5 Michal0f
+1 softvér0l
+1 Mongolsko0p
+2 búdka1f|kiosk18
+2 každý0e|všetci0e
+1 úrad0a|kancelária09
+1 kráska-k|krásavica-k
+1 hlasno0f
+3 homosexualita0d|homosexuálnosť05
+3 štrnásť0p
+1 zaspať0m|usnúť0i|usínať0c|zaspávať0c
+2 doska0k|panel08|foršňa-7
+1 panovník0k|monarcha0e|vládca0c
+1 štát0d
+2 kalendár0e
+5 kapitán0c
+6 bež preč1c
+5 záliv0q
+1 dobré ráno0f
+1 šiesty0n
+1 zistiť07|zisťovať07
+1 obeť0e
+3 ahoj0g|servus0c|dobrý deň0c|nazdar0b
+7 sieť1l|Internet17
+2 biblia-k
+4 modrá0l|modrý0g|modré05
+4 nech žije0h|Vaše Veličenstvo1e
+2 zabiť0c|zabíjať06
+2 spoločnosť s ručením obmedzeným0e
+3 šestnásť0n
+1 dostať0i|obdržať0e|dostávať-9
+7 koruna1g
+8 orchester1d
+1 dievča0n|dievčatko0d|deva08
+1 kňaz0q|duchovný3p|kaplán1i|pastor0f|páter0e|otec0d|páterko08
+1 katolicizmus0j|kresťanstvo-9
+4 maličký07
+1 Singapur0n
+1 Rusko0l
+5 leto0l
+1 metamorfóza-4
+2 Anglicko0n
+1 Holandsko0u
+1 doba-8
+2 zamilovať sa09
+1 pár0i
+1 Chongqing-4
+2 blok-c
+1 bál0i|ples0h
+5 Jang-c'-ťiang0e|Jang-c’-ťiang-6
+1 ahoj-m|zbohom-c|dovidenia-c|do videnia-c|čau-6|baj-6
+2 zelená0i|nasadiť parohy-9
+3 výsosť-9
+2 niekto0o|dakto0j|voľakto0j|ktosi0j
+4 vládnuť-9
+1 opiť sa0c
+2 kód0k
+3 program1g
+1 Mexiko0q
+7 hrad0n|zámok0m|pevnosť-i|citadela-h|veža1d|tvrdza-c
+1 chí-c
+5 oko0d|rád6c
+2 pľuť-7
+1 zločinec1e|zločinka18|kriminálnik18|kriminálnička18
+1 brbľať-9|povedať-9|vydávať-9|vysloviť-9|bľabotať-9
+1 jedenásť0q
+2 kliatba0g|prekliatie0f|prekliať0e|preklínať0e|kliať0c|anatéma-c|porobiť-9|uhranúť-9|urieknuť-9
+4 kráľovná0l
+5 dieťa0a
+1 fajčiť0m|fajčenie-e
+1 pero0i|pierko0e
+1 Washington3r
+7 obľúbený09|populárny09
+1 beloch07|beloška07
+2 poručík09
+5 čelo0j|množstvo28
+7 zima0l
+3 Alan0c
+7 detektív08
+4 rytier0j|džez1g|jazz1e|víťaz08
+2 vypnúť09
+2 nebeské telo0c|nebeské teleso08
+2 stôl0d
+4 povstanie1s|vzbura-c|búriť sa-7
+1 vaša výsosť0h|výsosť19
+1 motor0j
+2 Vianoce0m
+1 diaľnica-k|autostráda08
+1 minimálne-d|minimálna-8|minimálny-8|minimálni-8|minimum-7
+1 lotos09
+6 veľa šťastia0d|zlom väz-c
+1 civilista1k|civilistka1f|plebejec-9|civilný17
+2 devätnásť0p
+1 zlúčenina0c
+4 generálny guvernér0c|miestokráľ09
+7 chýba zdroj0h|bez citácie0h|chýba citácia0h
+1 lotor-d|lump-7|zlosyn-6|zloduch-6|gauner-5|darebačka-5
+2 desiaty0n
+5 policajná stanica07
+5 obrad-9|rituál-9
+1 páliť09|strieľať09|vystreliť09
+5 Hunan-4
+1 drahý0k|miláčik0i|milý0c|vážený0c|milovaný0c|srdiečko-9|láska-8
+6 Martin08
+2 chat0h|čet0c|rozprávať sa06
+7 sedemnásť0o
+1 ovocie0h
+3 trón-8
+2 mama-e|mamička-c
+1 cudzinec0h
+1 autonómia0i|autonómny-c|samosprávny-c
+5 siedmy-h
+1 kód0s
+4 stopa0h
+2 prd09
+5 topánka0m|obuv-9
+1 represia18
+1 nebožtík0b|zosnulý09|nebožka09|nebožtička09|nebohý07
+3 gauner-5|darebačka-5
+5 os0k
+5 Chicago0d
+7 Pan-4
+1 päťdesiat0n
+1 priateľ0d|priateľka0d|kamarát0a|kamarátka08
+7 podstatné meno0q|substantívum0n
+3 cár1c|cisár1c
+1 žalobca0c|žalobkyňa0c|prokurátor0c
+1 umrieť0e|skonať0e|zomrieť0d|umierať07
+2 zatvoriť09|zatvárať07
+2 motocykel1g|rušeň0f|lokomotíva0f|skúter2e|motorka1c
+3 algoritmus1l
+1 veliteľ0i
+6 kolienka-4
+1 vtáci-4
+2 Lucia0c
+3 Číňan0f|Číňanka08
+1 všetko najlepšie0j|všetko najlepšie k narodeninám0h
+3 mozog0k
+1 druhá svetová vojna0g
+3 nepriateľ0d|nepriateľka08|nepriateľkyňa08
+1 Bob-c
+4 procesor0k
+1 manželka08
+2 veriaci0f
+2 minister39|ministryňa39
+3 major1c
+1 znásilnenie07|znásilňovať07
+a mohutnosť-c
+1 Lea09
+2 Adam0r
+2 hitlerovský-c
+2 bohoslužba1l|týždeň0i|omša-h|uctievanie-8|uctievať-7
+2 Nemec0h|Nemka0c
+3 Nice0j
+1 prameň0b|žriedlo09
+1 glg0h|hlt-c
+5 svietiť0a
+8 policajná stanica07
+3 potrebný05
+3 vŕba0l
+3 rytier0q|jazdec0k|víťaz08|jazdkyňa18
+2 prostredníctvom04
+3 Kalifornia0l
+7 inými slovami09
+4 vrece0k|taška0e|vrecko09|vrecia-4
+1 zima08
+4 hybridy-4
+2 neodvratný-c
+1 v každom prípade08
+3 Rakúsko0r
+4 whisky0o
+1 debna0m|truhla-j|krabica0f|škatuľa0e|nádrž-9|debnička07|nádrže-4
+3 gróf1k
+1 štyridsať0q
+1 to0b
+1 ďalej-h|vpred0c|dopredu0c
+5 číselný-4
+5 sekunda0j
+5 marihuana1k|konopa0i|konope0i|hašiš-h|konopa siata-4|Cannabis sativa-4
+1 kolonizovať-9|usadiť sa-8
+c umelec0e|maliar0e|umelkyňa08|maliarka08
+4 Alexander0j
+f hlavná ulica0c|alej-c
+1 Irák0k|Irak0c
+1 karát0k
+1 vládca0h
+6 zahnúť-9|zabočiť-9|zákruta-8
+6 starosta0j|starostka0c
+2 odkvapová rímsa-6
+5 hmyz0c
+3 slnovrat09
+1 Taliansko0n
+2 exodus-9
+1 Irán0q
+1 suterén0n|pivnica0g
+4 aby0c
+1 rozpoznanie1c|spoznať09|spoznávať09
+2 ahoj0c|servus0c|dobrý deň0c|nazdar0b
+4 Malajzia0q
+3 prezident08|prezidentka08
+2 strecha0m|strechy-4
+b zbor0h|pluk-f|légia1f
+2 jazdectvo0g|kalvária0c
+1 pechota0r|pešiak2f
+1 územie0h|teritórium0h
+3 fyzika0q
+2 prúd0l|tok0j|elektrický prúd0h|elektrická energia-4
+2 übermenš-c|nadčlovek-c
+1 toponymum1i
+1 ty0j|ťa-c|ti-c|teba-c|tebe-c|tebou-c|vy-8
+2 vedieť0h
+3 idiot0d|blbec07|blázon07|hlupák07|idiotka06
+3 šampanské0f
+2 Írsko0q
+1 pevný09
+2 svetadiel08
+2 zlodej0h|zlodejka08
+1 med0l
+4 terorista0k|teroristka09
+1 cín0p
+1 barbar-7|barbarka-7
+5 riadiť09|ovládať09
+1 nočná mora0e|nočný motýľ0e
+1 vina-c|vínny0c
+3 rozviazať0c|rozväzovať0c
+3 mních0d|rehoľník0d
+3 Južný Vietnam0c
+4 nacista0i|nacistický0i|fašista-e|nacistka0c|fašistka-9
+1 trasa07|dráha07
+3 okraj09
+1 Tomáš0j
+2 ryža1h
+2 Karol0g
+4 ión0q|ióny-5
+1 máj0p
+2 inak-9
+1 Kristus0j
+4 striga0f|bosorka0f|čarodejnica0a
+7 minimálne0i|minimálna0d|minimálny0d|minimálni08|minimum07
+4 rovnica0e
+1 hradba17
+3 puč-9|vzbura08
+1 Daniel0e
+1 Konfucius-5
+3 Škótsko0q
+1 etnická menšina09|menšinové skupiny-4
+3 brána0c|vráta0c
+2 Berlín0r
+1 francúzština0l|francúzsky jazyk0e|francúzsky05
+8 Wikipédia0q
+2 muslim0e|muslimský09|moslim08|moslimka08|muslimka08
+1 reštaurácia0i|reštika0d|reštaurácie-4
+1 biskup0q|strelec0h
+3 ôsmy-h
+9 knieža0d
+6 amen0e
+1 mníška0c|rehoľníčka0c
+1 zoznam0e
+1 zdvihnúť-6
+1 Judea19|židovský-5
+1 denne-c
+2 mušle-4|lastúrniky-4
+3 možnosť0o|pravdepodobnosť0i
+4 peňaženka0l|portmonka08|náprsná taška08
+1 Tichý oceán0k
+3 Richard0j
+1 Brazília0r
+2 rým19
+1 kosť0k
+2 pomsta1k|mstiť sa09|pomstiť sa09
+1 Európska únia0n|EÚ1c
+2 občianska vojna0i
+8 konkubína0a
+3 nohavičky0l|spodky0h
+1 sendvič0g|obložený chlieb09|obložený chlebíček-4
+2 Severná Amerika0e|severné územia Ameriky-4
+4 arabský1k|Arábia-9
+2 Helena0h
+4 brod3g
+5 teší ma0h
+1 Anton0c
+2 volt9j
+3 zoznam08
+2 Červená armáda0c
+3 okolie39|priľahlý15
+3 Filip0h
+5 trikrát-9
+2 magnetické pole0j
+2 október0r|októbrový04
+2 hamburger0h|Hamburg-4
+1 neuropatia17|duševná porucha06
+2 Austrália0s
+2 reťaz1c
+1 olympiáda0k|olympijské hry08
+1 svedčiť09
+7 Moskva0q
+5 pevný09
+1 zradca0d|zradkyňa06
+4 denne0h
+4 svetový pohár0c
+1 Juhovýchodná Ázia0h
+3 kapitán19
+1 pohľad09
+1 vymeniť-d|vymeňovať-9
+2 šalieť09|zošalieť09|blázniť sa09|zblázniť sa09
+3 lev0m
+4 tábor0e
+1 uhlík0r
+5 Mars1k
+2 otec09|tato06|foter06|tatíčko06
+1 polnoc0j|poln-4|o poln-4
+1 fazuľa0m|fazul’a-5
+1 aerolínie0h|letečká spoločnosť0h
+4 kométa0m
+4 tisícročie0m|milénium0l
+3 premiér0k|predseda vlády0k|premiérka0f|predsedkyňa vlády0f
+1 rádio0o|rozhlas0j|rádioprijímač09
+1 parameter09
+2 objaviť08|objavovať08
+6 august0q
+1 apríl0r|aprílový04
+5 senátor0h|senátorka0c
+3 denník0h
+2 ekonomický rozvoj-4
+1 maska09
+4 správa0m|informácia07
+3 tristo0o
+2 komunizmus0r|komunistický-c
+5 porota0c
+5 kresťan0h|kresťanka0h
+6 šteňa0h
+1 model09|modelka09
+1 marec0m
+1 zločin0d
+2 meniť sa07|zmeniť sa07
+2 obrovský07
+6 historik0k|historička0d|dejepisec05
+c telefónne číslo0h
+1 september0r|septembrový04
+1 Perzia0j
+1 trest smrti0j|poprava-8
+1 mandarínčina-8
+4 Jupiter0r
+6 útek0d|únik09
+2 Vigilius-4
+1 dekrét0i|edikt-g|nariadenie0c|zákon-9
+1 nezmysel09
+1 bulvár-f|alej0c|dopravná tepna-7
+4 skratka0i
+4 nehybný-c|imobilný-c
+3 zombi3j|zombia3e|zombie3e|zombík39
+2 premenná0e
+4 nejasný0h
+2 Ľudovít0h
+2 taký07
+1 pokračovať07
+1 dedina0c|ves0b
+4 pápež0o|pontifex-e
+1 suchý-c
+7 brokát05
+1 príklad0o
+1 vražda0e
+2 matica0g
+2 spaľovanie-4
+6 vďakabohu0c|chvalabohu0c|vďaka Bohu0c
+1 jaspisový04
+8 Južná Afrika0r
+3 júl0r|júlový04
+1 vojvoda0o
+1 prečo-6
+3 Austrália0s
+2 zrkadlo0k|zrkadielko0c|šošovka18|ogledalo-4
+2 význam-h
+2 Zuzana0j
+3 prízrak0d|zjavenie0d|mátoha09|duch07|fantóm07|strašidlo07
+7 päťsto0j
+1 Brit0p|Angličan-m|Angličanka-l|Britka-h
+1 Andrej0k|Ondrej0k
+3 Západná Ázia0j
+8 veta0h|teorém0c
+2 prízrak1i|zjavenie1i|fantóm1d|duch17|mátoha17|strašidlo17
+1 súlož0b
+2 politbyro0c
+2 hlupák0e|idiot0d|tupec-9|blbec07|blázon07|idiotka06
+2 vodca-7
+2 Turecko0p
+1 zabudnúť0h|zabúdať0c
+2 amputácia-9|amputovať-9
+1 Artúr0f
+1 videokamera0e|kamera0b
+2 Švédsko0r
+3 oceľ0m
+1 geometria0k
+2 hruď0j|hrudník0e
+2 guvernér0j
+4 zosnulý-9|nebožka-9|nebožtík-9|nebožtička-9
+1 terminológia1l|názvoslovie1i|výraz09|termín09
+4 Chuang-che-4
+1 Portugalsko0r
+7 ekonómia0k
+2 Švajčiarsko0q|švajčiarsky-c
+8 útek-8
+1 žeriav0q
+1 sobota0i|so-5
+6 kasíno0j
+7 Yunnam-4
+1 pozdĺž0m|po0c|popri0c
+1 neutrón-4
+3 jún0r|júnový04
+7 deviaty-j
+1 konvoj-h
+7 kryť09|prikryť09|prikrývať09
+1 izotopy-4
+1 Dávid3e
+2 šesťdesiat0q
+1 cnostný-c
+6 ortodoxný18
+2 nasledujúci0f
+1 fragment0f|trieska0d|úlomok0c|zlomok0a|kúsok09|štiepka08
+8 modliť sa09
+1 článok0c|spojenie0c|prepojenie0c|link09|odkaz09
+1 jedlo0e
+3 škriatok1j|sprievodca-f|džin2e|duch09|asistent-9|víla17
+3 povedať0c
+4 Američan0p|Američanka0o
+2 rýchlosť0i
+2 dedič0l|dedička0e|korunný princ-c
+1 bozk0g|bozkať0d|pobozkať08
+8 viceprezident-9|viceprezidentka-9
+5 légia-9
+1 tetovanie-f
+1 neznámy0b
+7 tešiť sa-6
+1 súostrovie1l|archipelág18
+2 mucha0h
+6 zbabelec0h|zbabelkyňa06|bojazlivec06|ustrašenec06
+4 piatok0k|pi-5
+6 robotník1g|robotníčka-d
+2 taoizmus09
+1 február0r|februárový04
+1 choroby srdca-4
+4 osemdesiat0q
+c stredovek1k
+4 newton0n
+2 pobrežie0i
+1 stíhacie lietadlo0f
+1 bojovník0m|samuraj1m
+2 Omán0r|Ománsky sultanát-4
+1 Východná Ázia0j
+2 lotor0d|šibal-9|nezbedník-9|nezbednica-9|lump-7|zlosyn-6|zloduch-6|gauner05|darebačka05
+1 teoreticky0c
+3 dospievanie-c|tínedžer09
+1 zrkadlo19|zrkadielko18
+3 Západ08
+1 bohyňa0s
+1 Stalin0c
+2 zviera0j|živočích0b|zver09|šelma09|beštiálny28
+3 bozkať0d|bozk0b|pobozkať08
+2 nacionalizmus0o|nacionalistický-c
+3 raj08
+6 dievča09|dievčatko09
+3 Atény0q
+1 cigareta0k
+2 vodík0p
+a enzým04|enzýmy-4
+1 dvadsať štyri0h
+1 brániť0c|strážiť0a|chrániť08
+1 Biely dom0j
+5 vrah0n|vrahyňa0d
+1 kyslík0q
+1 Šanghaj49
+1 zmrzlina0l
+3 kresliť0c|nakresliť0c
+7 Maďarsko0r|Uhorsko0r|uhorský-4|maďarský-4
+1 senát0i
+5 kráska0k|krásavica0k
+6 oceán0l
+2 matematik0q|matematička0j
+6 Amerika1g
+1 to nič37|nevadí37|srať na to37|kašľať na to37
+3 Eduard0j
+1 kilometer-h
+1 aha-5
+5 koliba0q|chalupa0j|chata0j|salaš0d|búda08|zrub08
+2 kruh-c|kružnica-c
+2 tu18
+1 smotana0l
+1 komunita0m|sociálna skupina19|spoločenstvo08
+5 japončina0m|japonský08
+2 Albánsko0r
+5 utečenec0l|utečenkyňa0f|utečenka09|uteèenci-4
+1 Thajsko0q
+7 šíp0l
+2 teológia1i|bohoslovie1i|bohoveda1b
+2 islám0h|islamský-c|Islam-4
+3 mlieko0l
+4 november0q
+2 bilión5p
+3 Mikuláš0e|Ježiško-4
+9 sluha0g|lokaj-8|slúžka07
+5 vysokoškolské vzdelanie0h|vysoké školstvo0c|vysokoškolské vzdelávanie0c|vyššie vzdelanie-4
+6 kokot-g|lotor27|gauner25|darebačka25
+3 škola0c
+2 Mária-e
+7 japončina0h
+2 percento0a
+7 poliš38|hekáč38
+3 komunikovať07
+3 operačný systém0g
+7 puška0j|ručnica08|guľovnica08
+3 originál06
+1 vyčnievať-8
+7 pavúk0m|pavúky-4
+2 bitevná loď09
+a ideológia0f
+3 panna0g
+1 Nemecko0m
+2 biftek0c
+1 osoba0i
+2 cena0c
+2 psychológia0q
+2 piatok0m
+5 hvezdár0n|astronóm0n
+1 ako keby-5
+5 Boston0b
+3 hrozný18
+2 najvyšší súd0c
+1 veselé Vianoce0l
+5 bádateľ09|výskumník09|bádateľka09|výskumníčka09
+4 Sparta0k
+3 autobus09|verejná doprava07
+3 výpoveď0f|svedectvo0f
+4 sloveso0r|verbum05
+1 december0r|decembrový04
+1 poprava0d|popraviť-9
+1 vitajte0e
+2 optika-4
+e Alžbeta0h
+3 zmeškať-8|zmeškávať-8
+2 žlčník09
+8 videokamera1e|kamera1b
+2 sobota0l|ssobota-5
+6 Macedónsko0q
+4 obyčajný človek-c|normálny človek-c
+5 doktrína09|viera08
+1 hladovať0h
+1 sejf08|trezor08
+4 čas vojny0c|vojnový čas0c
+1 Nórsko0r
+6 skladateľ0j|skladateľka0c
+3 astronómia0r|hvezdárstvo0q
+2 napätie0k
+3 nedeľa0d|ne-5
+2 vtáčik3i
+4 súčiastka0e|zložka09|súčasť06|element05
+g Staroveké Grécko0h
+2 pizza0j
+1 čašník0k|servírka0g|čašníčka0e
+5 veľkomesto17
+4 Lenin0h
+2 kráľovná0p
+2 prevrat0f|štátny prevrat0f|puč0e|državni udar-4
+2 server0e
+1 signál09|znamenie09
+1 Rus0k|Ruska0f
+1 raketa0e|strela0e
+1 cól0n|palec0h
+1 blok0f
+5 šalát0j
+2 hovädzie0h
+1 tretina0c
+3 bit0f
+1 libra0l|britská libra0h|libra šterlingov0c
+8 popraviť0f|poprava-8
+6 neznámy0e|nepoznaný08
+4 Katarína0j
+3 Jeruzalem0k
+a erotika-9|pornografia09
+d nočná mora0e|nočný motýľ0e
+3 Dánsko0r
+3 Osaka0c
+1 Matej-h|Matúš-h
+4 lekár0h|doktor0e|lekárka09|doktorka09
+1 utopit08
+1 piť0f|vypiť0b
+2 voz0k|koč0c|kočiar0c
+1 olympiáda07
+4 Filipíny0q
+4 maklér0g
+1 španielčina0h|španielsky0g
+3 Dillí0k
+2 filozof0h|filozofka0c
+1 melón0e
+1 slnečná sústava0h
+2 fotón-4
+2 telegram0n|telegraf1e
+1 veľryba0q
+4 policajt0e|policajtka0c
+1 axióma1j
+3 fajčiť0n|fajčenie-e
+a generál­poručík0c
+3 Francúz-h|Francúzka-h
+3 náhliť sa08|ponáhľať sa08
+1 ateliér-7
+5 libra0c
+4 Viedeň0r
+5 väznica08
+2 vražda-9|atentát-9
+2 architekt1j|architektka1i|návrhár0e|dizajnér09|návrhárka09|dizajnérka09
+1 Viktória0h|Victoria-6
+2 atmosféra0j|ovzdušie0c
+1 monastier-7
+1 nemčina0k|nemecký0a
+2 fotograf0p|fotografista0p|fotografka0i|fotografistka0i|kameraman09
+5 Ema09
+1 Juhoslávia0o
+5 trup1c
+6 munícia0n|strelivo0g
+2 ponížiť0d|stud08|hanba08|poníženie17|ponižovať07
+1 Prusko0j
+5 pondelok0k|po-5
+1 poľný maršal09
+1 štátnik1h|politík0d|politička0d|politik08
+3 ľútosť-b|výčitky svedomia-9
+3 tvár1f
+3 lekársky0f
+4 Miláno1k
+1 hrdina-e|hrdinka-e|bojovník0d
+1 delo0h|kanón0b
+6 bodyguard08|osobný strážca08
+3 Mohamed0i
+2 spektrum0h
+2 pondelok0m
+1 Miami0q
+4 Spojenci-9
+3 cudzinec0r|cudzinka0l
+3 cisár0c|Caesar09
+1 sedemdesiat0p
+5 čudák-c
+2 Kuba0k
+2 ragby-j
+5 vypočúvať39
+1 veľmoc08
+1 Havaj0p
+9 vodrieť05
+1 cár-c|cisár-c
+1 čarodejník0j|kúzelník0i|čarodej0g|mág07
+3 jadro0c
+5 kokaín-5
+1 pes0m|suka0h
+3 prehľad-9|synopsa-8
+4 Indonézia0n
+1 budiť0k|prebudiť0k|vzbudiť0e
+3 mém-6|memečko-6
+2 ahoj0m|nazdar0j|čau0g|servus0c|dobrý deň0c
+4 morská voda-5
+1 nádražie0i|železničná stanica0i|stanica0h
+3 kríž0r|krucifix0i
+5 prestať09
+1 protón0d
+1 kola1h
+1 Kórea1e
+3 Mandžusko0f
+8 svokra0j|svekruša0e|ňaňa-c|starká-c|starena-c
+4 asteroid0k
+5 hrdinka-c
+1 čudný0f|zvláštny0a|podozrivý08
+1 personál08
+2 čln0e
+9 prdieť0l|prdnúť0g|prd09
+1 republikánstvo09|republikanizmus09
+2 spoveď-c|kajúcnosť-b|ľútosť-6|pokánie-6
+1 Juhočínske more0j
+1 kuracina0c|slepačina0c|kuracie mäso-4
+8 pôrod-g|rodenie-d
+3 námornik0f|moreplavec09
+2 gang19|banda19|mafia-9
+1 hvezdáreň0e|observatórium0e
+4 Stredozemné more1k
+1 nevinný09
+1 predmet0f|vec0c|objekt0b
+5 bezcestný05
+2 búda0c|chatrč0c|chalupa07
+6 pápež0n|pontifex0j
+5 odpad-c|odpadky-c
+2 chladný0g|studený0e
+5 chrám1b|kláštor1a|monastier18
+1 roztok0h|roztoky-4
+1 ópium0n
+2 samohláska0q
+9 smrť1e|smrťka-c|zubatá-c
+3 hniezdo0e
+5 netopier0p
+3 kníhkupectvo0h|nakladateľstvo1d
+8 rovnica0g
+6 bombardér0h
+5 lov0l
+7 niekde0h|niekam0h
+2 Hokkaidó-j
+2 dedinčan0k|dedinčanka0e
+5 bielok0d
+2 Erik-c
+1 kazateľ-i|misionár0f|misionárka0d
+6 marxizmus0t|marxismus-4
+1 zub0r
+2 chlapec0c
+5 centimeter-f
+2 penis0a|pohlavný úd-5
+3 nadšenkyňa0e|milovník0c|milovníčka0c|amatér09|amatérka09|fanúšik08|fanynka08|nadšenec08|fanúšička08|priaznivec08|priaznivkyňa08
+1 ovládnuť08|zmocniť sa08
+1 dezert0d|dezerty-4
+1 po Kr.29
+1 viceprezident-g|viceprezidentka-9
+1 Jozef0h|Josif0c
+5 vodka0o
+3 autokracia-f|diktatúra0b|samovláda-b|despotizmus-9|tyrania-7
+2 ahoj1j
+1 Mali0k
+5 generálny tajomník-e
+5 taxi08
+5 vytvarovať2c
+3 sultán0o|Sudán1k
+1 transliterácia18
+3 Afganistan0r
+2 prísaha1l|sľub1k
+2 jed0i
+1 štáb08|veliteľstvo08
+2 Kórejský polostrov09
+1 prvé meno15
+2 železnica0j|železničná trať0d|trať08|koľaj08
+1 teta18
+2 originál06
+2 tvrdza0d|bašta0b|pevnosť0a
+1 klika0d|krídlo07|frakcia07
+5 tučniak0q
+1 mýliť sa-8
+5 Bari0b
+5 rod1c
+3 koncert0f
+1 zrejme-8|zdanlivo-8
+3 rozhranie0c
+2 drzý09|hrubý09|neúcta-7|dešpekt-7
+3 Indiáni-4
+2 vypočúvať0e
+1 trojuholník0f
+1 ženích-h|snúbenec-h
+4 lúč0j|polpriamka0h
+1 šach0b|šachy-5
+3 mandarínčina-8
+2 architekt0k|architektka0j
+1 paluba0h
+1 svedok-8|svedkyňa-8
+1 pravačka0j|pravica0a|pravá ruka04
+8 ignorovať07
+2 haluzina-c|chrastie-c
+1 pristátie0e
+3 televízny program0g
+d rozostavať04
+2 pijan-i|opilec0h|pijanka-d|opilkyňa-6
+6 vojna4b
+1 plece0j|rameno0e
+1 zastupiteľstvo08
+2 cela0d|väzenská cela08
+6 Belgicko0r
+4 leví podiel-9
+1 myš0j|potkan0i|krysa0e|myši-4
+1 bohatý0g
+3 Barbora0e
+2 nastúpiť-9|nastupovať-9
+2 buržoázia0a
+5 polčas-c|polčas premeny0c
+8 králik0b|králiky-4
+2 druhá svetová vojna0g
+2 Argentína0r
+2 Stredný východ0j|Blízky východ0i
+2 uväzniť0d|väzniť07|zajatie-6
+3 prekliať-9|preklínať-9
+2 nos0l|cítiť-8|čuchať-8
+4 klika07|krídlo07|frakcia07
+2 kapitán0h
+1 proletariát0g
+2 dokument0g
+1 kedy0h
+2 Šanghaj07
+8 masaker09|masakra09
+3 Margaréta1h
+2 povstanie0r|vzbura0h
+1 bratranec-6|sesternica-6
+2 Rjúkju-9
+2 čiže0d|tzn-7|teda-7
+1 melódia1j|nápev1h
+3 odpočívaj v pokoji-4
+6 snúbenica0o
+2 čln0i|loď09|džunka-8
+2 veľvyslanectvo0o|ambasáda0h|velvyslanectvo-4
+4 Saturn0k
+1 červené víno09
+5 Mjanmarsko0q|Myanmar-4
+a padať0d|padnúť0c|spad-9
+3 odstúpiť09|rezignovať09
+3 pyžamo0n|pyžama0h|nočná košeľa-d
+2 delegácia0j
+2 mýliť sa-8
+1 putá0k|želiezka0h|náramok-c|náramky-c
+8 kurva09
+1 aplikácia1j
+3 predseda0l|predsedníčka-9
+1 hlásateľ0d|hlásateľka0d
+1 opica0k
+2 krížnik0h
+6 prenasledovať0e|hnať08|honiť08|hnať sa08|honiť sa08
+3 Sársko0a|sársky04
+1 chutný-8
+4 dospelí-4
+3 sporný0h|kontraverzný0h|diskutabilný-c
+b sklz0i|latencia-h|oneskorenie-c|zdržanie09|meškanie09
+1 vaňa0l
+3 dvadsať tri0h
+2 Bulharsko0r
+5 Ďaleký východ0g
+1 referendum09
+2 národný park-4|národné parky-4
+8 Thor-5
+8 bazén0g
+1 ostreľovač0o|snajper0c
+4 federálna vláda0i
+3 Západná Európa0k
+2 helma0k|prilba0h
+3 mnohočlen-4
+1 vrchný veliteľ0c
+2 minerál0c
+2 odkiaľ0i|kde1a
+1 liberalizmus0j
+2 smiech0o
+2 nikde0m
+c Ukrajina0q
+1 Ptolemaios-4
+2 močiť18|moč-6
+3 prisťahovalectvo-e|imigrácia-9
+5 figúra-9|postava-9
+2 operačný systém0f
+1 brat06
+9 ignorovať09
+2 hluk0i
+3 Západ08
+1 poník0e
+3 Mojžíš0l|Mojžiš-5
+1 exodus-9
+1 zajatec0b|vojnový zajatec09
+8 v prípade29
+d Lukáš-c
+3 kritik0e|kritička0e
+3 chválospev-c|óda09|hymnus-8
+4 evidenčné číslo08
+2 exil0a|vyhnanstvo08
+2 nôž0k|nože-4
+1 pec0l|vyhňa0h|rutherfordium-h|piecka-d
+2 močiť18
+1 prápor-9
+2 najhorší0h
+9 Duch Svätý0e
+2 chudák-c
+5 Wilson0c
+4 sekta08
+2 jar-g
+8 ahoj0m|dovidenia0c|čau-6|baj-6
+1 bunda0o|sako0c|žaket0c
+4 kanál0c|jarok09|priekopa07|kanály-4
+2 Venuša2i
+1 penis09
+1 ženský0c
+3 veta09
+1 sčítanie ľudu0g|sčítanie obyvateľstva08|cenzusy-4
+4 elektrické pole0j
+1 dvadsaťšesť0c
+1 statkár0h|statkárka0c|prenajímateľ08
+1 Kolumbia0r
+3 hodne09|nemálo09|viacero09
+6 piroh2j|koláč17
+6 snívať0d
+1 kilowatt0c
+3 Atlantický oceán0r|Atlantik-4
+4 gravitácia0m|priťažlivosť-c|gravitačná priťažlivosť-c|gravitačná sila-4
+1 zubár0k|zubárka09|zubný lekár-6
+2 nočný klub08
+7 biológia0q
+1 električka0k
+2 kríž2h
+3 vydieranie0k|vydierať0b
+3 Štefan0g
+2 párok v rožku0h|hotdog0c|hot dog0c
+1 hybnosť0c
+4 písmo-9
+1 byte0n|bajt0l
+1 Babylon-5
+1 jahoda0s|jahody-4|Fragaria ananassa-4
+3 viesť vojnu08
+a lietadlová loď09
+8 interakcia1l|komunikácia18
+1 hnedý0i|hnedá0e
+3 urán0r|uran-4
+5 zajtra0q
+4 Renesancia-4
+f nenávisť1c|nenávidieť-c|zášť17
+2 priväzovacie reťaze-4
+2 cítiť-7|dotýkať sa07|dotknúť sa07
+1 koncentračný tábor0j|koncentrák m colloquial0c|koncentrák-4
+1 protestantizmus08
+1 vlnová dĺžka0h
+3 osol0r|somár0r
+1 účastník0h|účastníčka09
+2 regenerácia-c
+2 brada0k
+1 vrana0n|krkavec0l|havran-5
+1 chromozóm0q|chromozómy-4
+a York-4
+2 iný0c|druhý0c|odlišný0c
+3 Alah1e
+3 ja09
+c Marek-c
+3 jeseň0m
+6 hudobník0o|hudobníčka0i|muzikant0i|muzikantka0c
+9 krvácanie0k|vnútorné krvácanie-j|krvácať0e
+2 magnetický05
+3 medzihviezdny0i
+3 symfónia0j
+1 počiatočný09
+3 kvapaliny-4
+3 moriak0m|morka0m
+2 koniec sveta0j|apokalypsa-g|súdny deň-9
+3 stáť0c|prísť0c|postaviť sa0c
+2 fyzik0o|fyzici-4
+3 utorok0k|ut-5
+2 webstránka19|webová stránka19
+3 cirkus0e
+3 ľavačka0j|krška05|ľavica05
+7 fotografia0m|fotka0k
+4 vniknutie-c|vpád-7|invázia-7|vtrhnúť16|napadnúť16
+7 cica-h|micka-h|mačka-7|kocúr-7
+1 protivzdušná obrana0c
+2 vemeno1o|prsia09
+6 voz09|tank18
+8 bit0f
+2 euro0o
+3 Rímske cisárstvo0h
+1 objať0e|objímať09
+4 samuraj-9
+2 panovník-b|monarcha-9
+2 baráž09|play-off05
+1 chlapec0e
+6 Východná Európa0j
+3 citrón0p|citróny-4|Citrus limon-4
+5 žaba0l
+3 koktail0e|kokteil09
+2 vrchol0t
+2 bratranec-6|sesternica-6
+4 klan0a|rod08
+1 zdvihnúť0a|vztýčiť08
+1 bazén09
+1 tvrdza0n|pevnosť0l
+3 svetský07
+3 víťazstvo1d
+2 Fínsko0r
+2 napĺňať0e|naplniť0e|zaplniť0c|zapĺňať0c|vypĺňať09|vyplniť09
+7 zrušiť-c
+1 návrh0p
+b šifrovanie-5|šifrovať-4
+4 vagína0b|pošva09
+1 nepriateľský05
+7 pulz-d|tep-8
+3 Východočínské more09
+1 národný0h
+4 mól-4
+2 sociológia0q
+7 golf0j
+1 súcit1c|ľútosť1c
+6 kurča0j
+9 Zeus0b
+a Jakub-c
+2 zväčšiť-8|zväčšovať-8|zväčšiť sa-8|zväčšovať sa-8
+8 stehno0h
+1 zliatina0r|primiešanina04|zliatiny-4
+5 názvoslovie-e|terminológia-e|výraz0d|termín09|vyjadrenie-7
+8 cigara0l
+5 spojiť sa1c
+1 svätý29|svätá29|mudrc09
+6 farnosť1m|diecéza0h
+6 antropológia0q
+4 Okinava0m
+9 transliterácia0d|transkripcia29
+2 Sýria0r|Sýrska arabská republika-4
+4 Irena-h
+3 neter0f
+4 Juhovýchodná Ázia0f
+3 bojová hlavica09|guľka-8
+2 Vavrinec-c
+1 ves0b|dedina0b
+3 majstrovstvo0c
+6 zamestnanie-8
+1 nov-e
+5 pero0l|pierko0g|perie-5
+1 kačka0n|kačica0j
+5 ministerstvo zahraničných vecí0c
+2 ignorovať07
+7 pomník09|pamätník09
+2 posádka1c
+3 hypotéza0e|domnienka0e
+3 slovo0e
+5 Ježiš Kristus0n
+8 riť0a
+3 súboj0j|duel0c
+3 štvrtok0m
+4 parole05
+1 štvrtok0k|št-5
+1 byt1f
+1 mestský štát0d
+1 nikdy-c
+1 pleseň1m
+8 Satan0d
+5 Benátky0s
+2 hladiť19|pohladiť19
+3 spermia0s
+2 jazdec0d|jazdkyňa08
+4 ženatý0n|vydatá09
+2 hostitelia-4
+2 rádiostanica09|rádiová stanica09|rozhlasová stanica09
+1 dno-c|spodok07
+3 exil0f|vyhnanstvo08
+2 ruština0l
+1 prorok1g|prorokyňa1e
+4 deväťdesiat0j|devätdesiat-4
+2 sukničkár-8
+1 protilátka0p
+6 záchrana08
+2 boháč0c
+1 prvočíslo0m
+3 komúny-4
+4 videokazeta0f
+2 nie-c
+3 hadica-7
+2 olovo0j
+b cibuľa0n|Allium cepa-4
+1 zbraň0k|výzbroj0h|zbrane09
+4 Soul0o
+2 vražda-9|atentát-9
+1 Mníchov0q
+1 latinčina0k
+2 jadrová bomba09
+3 šatník09
+1 plurál0i|množné číslo0i
+7 príves-c
+1 produktivita-5
+3 kláštor0q|monastier0d|opátstvo-c
+a sovietsky0n|soviet0h
+1 záchranca09
+5 blyšťať sa1c
+1 dvakrát0c
+6 Francúzsko0b
+3 čatár-c
+4 tuleň0f|tulene-4
+2 bolesť hlavy0e
+2 príčina smrti0c|príčina úmrtia0c
+1 Neptún0k
+2 dopravné lietadlo08
+2 kmeň0j|rod0e
+3 látková premena29|náhrada08
+2 veľmoc08
+7 väzba08|zatknutie08
+1 Lyon0j
+4 čakať0n|očakávať-9
+6 termodynamika0h
+4 utečenec09|utečenka09|utečenkyňa09
+3 sestra1h|sesterský-9
+1 Pakistan0r|pakistanský-c
+3 topológia-4
+c bravčové0n|bravčové mäso-5
+1 germánsky0c
+a syr0n
+7 kvark0m|tvaroh0a
+2 milenec0i|milenka0e|láska-c
+2 hriešnik0i|hriešnica0i
+8 kalendár0d
+4 hrant1j|koryto1j|válov1i|žľab0e
+1 nesmrteľnosť-a
+5 pomfritky07|hranolčeky07
+1 žriebä-f|žriebätá-4
+4 krajan-e|krajanka-9|súkmeňovec-9|súkmeňovkyňa-9
+2 pláž0f
+3 bludisko0l|labyrint0j
+2 krk0g|šija0b
+1 koza0h|cap0g|kozel0e|kozy-4
+5 mechanika0j
+8 štadión0i
+2 predvojnový-c
+2 slnečné hodiny0h
+5 podplukovník1j|podplukovníčka1c
+3 heroín0e
+1 spoluhláska0j
+6 pálenka09|brandy08
+3 vlastný životopis0i
+2 zamknúť0b|zamykať09
+1 orálny sex0i
+2 list0f
+5 producent17|producentka17
+6 hliník-k|hlinník-5
+6 podvod-h
+3 vrece0d
+b čarodejka0h|kúzelníčka0h|striga0h|bosorka0h|čarodejnica0c
+1 ďalší08|budúci08|nasledujúci08
+1 motor0i|motorka1h|motocykel1e
+2 prostredníctvom04
+1 križiak0h|križiacka výprava1h
+5 lotor0h|zlosyn0b|darebák0a|hrdlorez-a|lump06|zloduch06|gauner05|darebačka05
+1 autobus0e
+1 súčasť-4
+3 bezpilotné lietadlo0i
+4 Východné Nemecko0i
+1 prechod-c
+3 smetník08
+2 Alah0j|Boh-8
+4 zložitý05
+1 lepidlo0i
+2 nekonečný-9
+3 vozidlá-4
+4 bitevná loď09
+3 Európan0h|Európanka0c|európsky05
+1 chyžná0e|slúžka07
+1 Talian0j|Talianka0j
+2 trest09|pomsta09|odveta09|odplata09
+1 predvoj-8|priekopník08|avantgarda-8
+1 dejepisec05
+2 spúšť0j
+9 ľadovec0n
+7 horolezectvo2c|alpinizmus28
+2 muž09
+4 prst0n|prst na nohe0h
+c Grék0j|Grékyňa0j
+4 chryzantéma0e|Dendranthema morifolium-4
+7 hladomor0m|hlad0l
+9 politička0f|politík0d|politik09
+9 efektívnosť0i
+5 korunný princ0i|cárovič0g|kráľovič0c
+2 stéla0e
+2 veverica0m
+1 takmer-c|skoro-9
+6 suka07
+4 šejk-9|emír29
+2 guľomet0m
+1 utorok0m
+1 ahoj-m|zbohom2g|dovidenia2g|do videnia2g|čau-6|baj-6
+8 požiar1d
+4 vojnová zóna0c|dejisko bojových operácií0c|dejisko vojnových operácií0c
+2 nosiť0k|niesť0k|voziť0b|viezť0b
+1 milosť0c
+2 riadiť-c|šoférovať-c
+2 mňau0l|mňaukať04
+1 prezervatív09|kondóm05
+a po prvé0i
+7 torpédo0c
+3 hlavné mesto07
+1 dedič1h|dedička1c
+5 Srbsko0r
+2 flirtovať0b
+c hra0g
+6 Detroit-4
+1 krab0b
+1 veliteľ0d
+1 detský domov0j|sirotinec07
+2 erózia-g
+1 motel0j
+3 Florida0g
+3 rozhranie1h
+1 granát0d
+5 čierna diera0r
+4 zoženštený0e
+2 dolu09
+4 rybolov0i|rybárstvo-5
+1 vnútri0b
+1 podsvetie0h
+3 zemepis0q|geografia0p
+3 exmanžel-c
+2 lotos09
+5 Tibet09
+7 strigôň-i|čarodejník-i|bosorák-h|černokňažník-h|čarodej-e|kúzelník-d
+2 Platón-5
+2 žiarlivý0f
+1 prímerie1q|kľud zbraní19
+1 útočník2c|forvard2c
+3 slepý0e
+2 správca0p|správkyňa0e|knihovník-c|knihovníčka-c|bibliotekár-c|bibliotekárka-c|administrátor09|administrátorka09
+1 kvantová mechanika-4
+4 južný pól0c
+4 popálenina0c|popáleniny-4
+1 piesok0a
+3 boh0d
+4 nemčina0i|nemecký0a
+2 dráp-i|packa-8|laba-6|paznechty-4
+2 faraón0o|faraónsky05
+6 po prvé08
+4 mača0i|mačička0i|kocúrik0i|mačiatko0i|mačiatka-4
+8 streda0m
+2 delová guľa-c
+1 pogrom-h|masakra0d|masová vražda0c|masaker09
+5 odznak07
+4 Palestína0n|palestínsky-c
+3 Sydney-5
+1 joga0m
+3 víla0f
+3 cudzinec0k|outsider0e|cudzinka0e|outsiderka09
+1 superstar19|superhviezda19
+2 maslo0m
+2 streda0k|st-5
+3 algebra0i
+1 džús0i|miazga-e|šťava0d|omáčka-9
+2 zdať sa-7
+7 detstvo0m|nedospelí jedinci-4
+4 nie je za čo0l|prosím0i|za málo0i|rado sa stalo0f
+1 rukopis08
+2 bordel07
+2 pyramída0c
+1 divé zvieratá-4
+1 rozptýliť-c|rozptyľovať-c|nepozorný-7
+4 album07
+2 Virgínia09
+5 Západné Nemecko0g
+1 ťava0q|dromedár0k|ťavy-4
+1 pruh0c|vozovka-c
+1 prinútiť28|nútiť26|donútiť26
+2 purpurový0e
+1 mauzóleum09
+7 osmanský0c
+5 obydlie1b
+5 pseudonym17
+2 ekonómovia-4
+2 téza09
+5 šváb0d
+6 povýšenie17
+4 antigény-4
+1 smog0h
+3 odpor1j
+7 nehoda19|havária19
+a brucho0u
+1 Asýria0j
+3 jachta1m
+b čerešňa0p|višňa0n|čerešne-5
+1 veriaci-9
+5 bárium0r
+1 azyl1j|útočište1f|útočisko08
+5 socha0f
+3 robotník0i|robotníčka0d
+4 František-c
+5 uhnúť sa0e|vyhýbať sa0e
+1 Jakub0o
+2 Rút-c
+7 žiaľ05
+2 rádioaktívny0i|rádioaktivita-4
+1 flauta0j
+6 špiniť-c|pošpiniť-c
+7 vetva0m|konár0l|vetvička-e
+1 zrýchlenie0j|akcelerácia09
+7 odkvapová rímsa06
+1 fluór0r
+6 alkohol0j
+1 slíž-g|rezanec-g|rezance0a
+2 filmár-c|filmárka-c
+2 nováčik1d
+4 kožuch1p
+2 pruh0c|prúžok0c
+3 mortalita-5|úmrtnosť-4
+7 petícia0h|žiadosť0f
+1 návštevník0e|návštevníčka0d
+4 prieskum29
+2 jadro38
+2 front29
+7 bodyguard18|osobný strážca18
+9 žehnať0d|požehnať0d
+1 Pluto0t
+8 protijed0d|protiliek08
+f zomknúť04
+2 rad0h
+2 ružový0i
+1 jazykoveda0n|lingvistika0g
+7 zviera2f
+5 výška09
+8 mina0h|mína0c|pozemná mína0c
+1 producent0e|producentka07
+b zákruta08
+6 atentátnik0e|atentátnička09
+4 chunta19
+2 parochňa0o
+8 archa0q
+c kopulácia-4
+1 e-mail0l|email09
+2 imperializmus0p
+4 taxi08
+2 hanba08
+4 pixel-4
+2 vojvodstvo0j|kniežatstvo09
+4 sústrasť-e|kondolencia-9|smútiť-8|trúchliť-8
+1 väzniť07|uväzniť07|zajatie16
+2 nuda-8
+5 krídla-4
+6 zmenšiť04|zmenšovať04
+2 všadeprítomný-9
+9 predávať0f|predať0f
+2 mocný0c
+1 delo1j|kanón0b
+3 výkup0c|výkupné0c
+1 princ0g|knieža09
+1 východ slnka0c
+3 Rumunsko0r
+4 sprosták-8|sprostaňa-8|blbec07|blázon07|hlupák07|idiot-6|idiotka-6
+2 Eugen-4
+7 kaviareň0j
+1 remeslo0e
+1 odsúdiť0f|usvedčiť09|odsudzovať09|usvedčovať09
+2 klietka0g
+1 džbán1d|nádoba09
+6 mních0h|rehoľník0c
+3 Severná Kórea0l
+1 hriech2b
+1 babička05|stará matka05
+6 bunka-9
+3 Kambodža0o
+3 Trója0j
+2 vojnová loď07
+4 Ind0j|Indka0j
+1 supernova0o
+8 orkán0n|uragán05|hurikán05
+4 mysliteľ0c|mysliteľka0c
+3 noviny-e
+3 pop0l|pop-music09|pop hudba09
+6 Bruno-c|dánsky05
+2 hasič0h|hasička0h|požiarnik09|požiarnička09
+3 balet0g
+2 opozícia08
+1 štvrť-h
+1 bradavka0j|prsná bradavka0e|struky-4|prsné bradavky-4
+2 slúžka07|chyžná07
+1 automatizácia-j|automatizovať0j|zaautomatizovať0c
+1 Holanďan0k|Holanďanka0h|holandský04
+1 rúra09|trúbka09|píšťala08
+2 pilot0e|šofér0a|vodič0a|letec09|pilotka09|letkyňa09|vodička08|šoférka08
+1 nikel0q
+1 január0o|januárový04
+3 spása1e|spasenie1e|vykúpenie1e
+2 starena0c
+7 infraštruktúra0m
+2 suši0h
+1 čarodejníctvo0d
+8 judaizmus0p
+2 mamutí-9
+1 stoka0h|kanalizácia0h|kanál0d
+8 yeti-e
+1 industrializácia1f
+1 Byzantion0j
+2 taliančina0p|Talian08|Taliansky-6
+1 mešita0n
+3 archeológia0p
+2 Noe0j
+4 Amur0i
+4 zásobovanie elektrickou energiou-4
+2 temeno-l
+3 pretekár04
+1 generátor0c|elektrické generátory-4
+2 vôl-i|býk0g|býky-4
+1 Konštantínopol0h|Carihrad0g
+3 cicavec0k|cicavce-4
+5 pilulka0e|tableta09
+4 funkcia09
+1 fakt-c
+2 palica0d|palička0a|tyč09|prútik-8
+2 príjem potravy-4
+3 trpaslík0n
+2 munícia09|strelivo09
+6 Lille-5
+a dekrét-8
+1 roľník0k|poľnohospodár0j|sedliak0j|farmár0e|sedliačka0d|roľníca09|roľníčka08|farmárka08|poľnohospodárka08
+8 anektovať0a|pripojiť08
+7 pýcha-8
+1 kentaurus5f|centaurus5e|kentaur59
+1 človek-f|ľudia-d|ľudská bytosť-d|osoba-9
+4 výraz0e
+c mäsiar0e|zabijak0c|zabiják0c|zabijač0c|zabíjač0c|mäsiarka09
+2 narkoman09|narkomanka09
+2 mňau1k
+3 aminokyselina0f
+a licencia0f|povolenie1c
+2 televizor0h
+4 lístok0h
+1 Arménsko0r
+1 boháč-c
+1 trest0g|sankcia-9
+5 prídavné meno0p
+5 bezmenný0o
+j milenka0h
+1 nadzvukový0c
+8 chladnokrvný1c|studenokrvný1c
+3 rozmanitosť0g|diverzita0f
+2 suvenír0c
+4 vôbec-8
+1 zbabelý0e
+2 New York0c
+1 ústie0i
+1 súrodenec-7
+4 torpédoborec0h
+3 neodvratný0c
+1 nepravidelný0c
+1 Mliečna cesta0k|Mliečna dráha-5
+1 Stredná Ázia0j
+7 zabiť0c|zabíjať06
+5 zvoliť04
+1 hladina vody-4
+5 diaspóra-7
+3 Aljaška0a
+3 chemik0o|chemička0n
+6 jama-e|diera0c
+1 jazyk0l
+3 plienka0o
+1 Héra0j
+7 Chruščov0j
+1 Mexičan0j|Mexičanka0j|mexický06|mexicky05
+1 Liaoning-4
+1 astronaut09|kozmonaut09
+4 pravopis2j|ortografia-6
+1 milosť0i|milosrdenstvo0c
+5 dusík0o
+1 rytier0j|víťaz08
+4 krčma0s|hostinec0k|bar-d
+i administratíva07
+5 kapitola0f|hlava0e|odsek09
+1 chvíľu prosím0c|moment, prosím0c
+2 všetko-7
+8 val0i|hradba07
+c snežiť0l|sneženie-9
+1 hypokoristikon-9|hypokoristikum-9|zdrobnenina17
+3 hľadať0j
+1 víno0e
+4 zadok-f|štvrte-4
+1 archeológ0h
+4 Kartágo0q
+2 vrchol0c
+3 trojitý-c
+5 premenná1e
+1 načúvať08|odpočúvať08
+2 sukňa0l
+1 divízia09
+2 politik17
+3 zoči-voči0g|tvárou v tvár0e
+5 koniec08
+1 Santiago0b
+1 snemovňa lordov0c
+2 závrat-8
+2 indukcia3c
+1 Korán-i
+4 hlava štátu08
+1 miliarda0j
+5 aplikácia1j|program0h
+3 kráter0b
+3 papagáj0l|papagáje-4
+1 algoritmus0l
+3 Kolín nad Rýnom0k
+5 stredná škola07
+2 stodola0k
+1 diverzifikácia09
+1 Wales-e
+2 nemý0g|nehovoriaci0d
+7 erekcia09|stoporenie-4
+1 obyčajný-8
+1 generácia1e|pokolenie1c
+3 Chorvátsko0n
+1 osemsto0j
+1 originál06
+1 vzdych0i|výdych0h|povzdych0h|vzdychať0e|vzdychnúť09
+2 medzimestský0c
+1 rebro0l|rebrový0e|rebrá-4
+1 antinómia-8
+2 vegetácia0h|porast09|rastlinstvo08
+1 strelný prach0g
+1 Judáš0j|Júdov list0c
+1 vôňa1n
+3 rupia0h
+b Mandžusko08
+1 uväzniť0d|väzniť07|zajatie-6
+5 prasiatko0e
+3 konkubína0f
+1 Artúr09
+3 božstvo-e
+3 morský rak0j|homár05|homáre-4
+2 síra-i
+2 útok2e
+2 zbor1i|chór1e
+9 pri všetkej úcte0c
+4 chrbát0h
+2 mafia0g
+6 pravopis-c|ortografia-6
+5 cár0o
+h mejkap29
+3 klas0h|strapce19|klasy-4
+6 kohút0l|kohúty-4
+1 občianske právo-5
+a pršať-f
+1 blížiť sa17|priblížiť sa17|približovať sa17
+1 vrchol0h|vrcholok0c
+3 cech09
+7 Boh0g
+1 byť porovnateľný-c
+1 Wales0o
+2 každý0h

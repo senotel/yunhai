@@ -1,0 +1,5223 @@
+aci	tr39 ro37 ca37 lv35 ms30 en26 id23 it22 az22 mak4 su4 tft4 xto4 tao4
+aci balik	tr3
+aci biber	tr3
+aci cekmek	tr3
+aci cigdem	tr3
+aci sorok	ms12
+aci trezza	it12
+acia	la35 lld3
+aciacilay	dru4
+aciano	es26 io4
+aciaria	pt26
+aciarium	la35
+aciarxu	sc4
+acibadem	tr15
+acibar	es13
+acibarado	es12
+acicalado	es26
+acicalal	fax4
+acicalar	es26
+acicate	gl35 es26
+acicatear	es12
+acicaw	shi4
+acici	tr23
+aciclovir	gl35 pt26 de26
+acid	en44 ro44 sq35 tl34 vi31 ca28 id27 is27 ms26 ko24 el24 nl23 hi21 lmo4
+acid abscisic	ca3
+acid acetic	ro12 ca3
+acid acrilic	ro12
+acid adipic	ro12
+acid alginic	ca3
+acid aminobenzoic	ro12
+acid arahidonic	ro12
+acid araquidonic	ca3
+acid arsenic	ro12
+acid ascorbic	ro12 ca3
+acid azotic	ro12
+acid azotos	ro12
+acid barbituric	ro12
+acid benzoic	ro12 ca3
+acid boric	ro12 ca3
+acid bromic	ro12
+acid butiric	ro12
+acid carbamic	ro12
+acid carbolic	ro12 ca3
+acid carbonic	ro12 ca3
+acid carboxilic	ro12
+acid cianhidric	ro12 ca3
+acid citric	ro12 ca3
+acid clorhidric	ro12 ca3
+acid cromic	ro12
+acid desosiribunucleich	lmo3
+acid desossi ribonucleich	pms3
+acid desoxiribonucleic	ca3
+acid dezoxiribonucleic	ro12
+acid estearic	ca3
+acid fluorhidric	ro12 ca3
+acid folic	ca3
+acid formic	ro12
+acid fosforic	ro12 ca3
+acid fosforos	ro12
+acid fulminic	ro12 ca3
+acid fumaric	ro12
+acid galic	ro12
+acid gastric	ro12 ca3
+acid gluconic	ro12 ca3
+acid glutamic	ro12 ca3
+acid gras	ro12 ca3
+acid hipocloros	ro12
+acid hipuric	ro12
+acid iodic	ro12
+acid lactic	ro12 ca3
+acid lisergic	ro12 ca3
+acid maleic	ro12
+acid malic	ro12 ca3
+acid malonic	ro12
+acid manganic	ro12
+acid nitric	ro12 ca3
+acid nitros	ca3
+acid nucleic	ro12 ca3
+acid nucleinic	ro12
+acid oleic	ro12 ca3
+acid oxalic	ro12 ca3
+acid palmitic	ro12
+acid permanganic	ro12
+acid picric	ro12 ca3
+acid prusic	ro12
+acid ribonucleic	ro12 ca3
+acid salicilic	ro12
+acid selenhidric	ro12
+acid silicic	ro12
+acid sorbic	ca3
+acid stearic	ro12
+acid succinic	ro12 ca3
+acid sulfuric	ro12 ca3
+acid tanic	ro12
+acid tannic	ca3
+acid tartaric	ca3
+acid tartric	ro12 ca3
+acid uric	ro12 ca3
+acid ursolic	ro12
+acid valerianic	ro12
+acid valeric	ca3
+acid' karboxilik'	kea3
+acida	eo35 it24 ca8 io4
+acida brasiko	eo35
+acida pluvo	eo35
+acidamente	es13
+acidan	tr24
+acidduzzu	scn3
+acide	fr42 ro25 ia4
+acide abscissique	fr12
+acide acetique	fr3
+acide acetoacetique	fr3
+acide acetylacetique	fr3
+acide aconitique	fr12
+acide amine	fr3
+acide amine essentiel	fr3
+acide arachidonique	fr12
+acide arachique	fr12
+acide arsenique	fr3
+acide ascorbique	fr12
+acide aspartique	fr12
+acide azotique	fr12
+acide benzoique	fr3
+acide biliaire	fr12
+acide borique	fr12
+acide bromique	fr12
+acide butyrique	fr12
+acide cafeique	fr3
+acide caprique	fr12
+acide caproique	fr3
+acide caprylique	fr12
+acide carbamique	fr12
+acide carbonique	fr12
+acide carboxylique	fr12
+acide carminique	fr12
+acide chlorhydrique	fr12
+acide chlorique	fr12
+acide cinnamique	fr12
+acide citrique	fr12
+acide cyanhydrique	fr12
+acide cyanurique	fr12
+acide decanoique	fr3
+acide desoxyribonucleique	fr3
+acide ferulique	fr3
+acide fluorhydrique	fr12
+acide folique	fr12
+acide formique	fr12
+acide fulminique	fr12
+acide gallique	fr12
+acide gastrique	fr12
+acide gibberellique	fr3
+acide gluconique	fr12
+acide glutamique	fr12
+acide glycerique	fr3
+acide gras	fr12
+acide gras essentiel	fr12
+acide gras insature	fr3
+acide gras libre	fr12
+acide gras non esterifie	fr3
+acide gras sature	fr3
+acide hexanoique	fr3
+acide hippurique	fr12
+acide humique	fr12
+acide hyaluronique	fr12
+acide hydrazoique	fr3
+acide hydriodique	fr12
+acide hyperiodique	fr12
+acide hypochloreux	fr12
+acide isobutyrique	fr12
+acide jasmonique	fr12
+acide kojique	fr12
+acide lactique	fr12
+acide laurique	fr12
+acide linoleique	fr3
+acide linolenique	fr3
+acide lysergique	fr12
+acide maleique	fr3
+acide malique	fr12
+acide mefenamique	fr3
+acide methanoique	fr3
+acide muriatique	fr12
+acide nitreux	fr12
+acide nitrique	fr12
+acide nucleique	fr3
+acide octanoique	fr3
+acide oleique	fr3
+acide oxalique	fr12
+acide palmitique	fr12
+acide palmitoleique	fr3
+acide pantothenique	fr3
+acide perchlorique	fr12
+acide permanganique	fr12
+acide phosphorique	fr12
+acide picrique	fr12
+acide propanoique	fr3
+acide propionique	fr12
+acide prussique	fr12
+acide pyrophosphorique	fr12
+acide pyruvique	fr12
+acide ribonucleique	fr3
+acide salicylique	fr12
+acide silicique	fr12
+acide sorbique	fr12
+acide stearique	fr3
+acide succinique	fr12
+acide sulfonique	fr12
+acide sulfurique	fr12
+acide tartrique	fr12
+acide trichloracetique	fr3
+acide urique	fr12
+acide ursolique	fr12
+acide valerique	fr3
+acideco	eo35
+acidentado	pt32
+acidental	pt36
+acidentalmente	pt38
+acidente	pt49 lij3
+acidente geografico	pt3
+acidente vascular cerebral	pt12
+acidentes	pt33
+acidento	io4
+acides	fr28
+acidesa	ca31
+acidez	es33 pt30
+acidez estomacal	es12
+acidezza	it12
+acidi	sq35 it28 tr14
+acidi biliari	it12
+acidi cinnamici	it12
+acidi grassi	it12
+acidi grassi essenziali	it12
+acidi grassi insaturi	it12
+acidi grassi liberi	it12
+acidi grassi saturi	it12
+acidi nucleici	it12
+acidi salicilici	it12
+acidi solfonici	it12
+acidi umici	it12
+acidia	es12
+acidifica	ro12
+acidificacao	pt13
+acidificacio	ca13
+acidificacion	es13
+acidificar	es26 pt26 ca12 ia4 oc4
+acidificare	it26 ro12
+acidification	en27 fr27 ia4
+acidificazione	it26
+acidifier	fr26
+acidifikacia	sk3
+acidigi	eo35
+acidita	cs26 mt22 it21 sk12
+aciditas	la35
+aciditat	de13
+aciditate	ia4
+acidite	fr20
+aciditeit	nl26
+aciditet	sq35 sv12
+acidkremo	eo35
+acido	it43 eo35 es30 pt30 gl22 io4 ia4
+acido abscisico	es3 pt3
+acido abscissico	it12
+acido acetico	it12 es3 pt3
+acido acetico glacial	es3
+acido acetilacetico	pt3
+acido acetilsalicilico	es3
+acido aceto acetico	es3
+acido acetoacetico	it12 pt3
+acido aconitico	it12 es3 pt3
+acido acrilico	it12 es3 pt3
+acido adipico	it12 es3 pt3
+acido alginico	it12 pt3
+acido aminobenzoico	es3 pt3
+acido arachico	it12
+acido arachidico	it12
+acido arachidonico	it12
+acido araquidico	pt3
+acido araquidonico	es3 pt3
+acido aristoloquico	pt3
+acido arsenico	gl22 it12 pt3
+acido ascorbico	gl22 it12 es3 pt3
+acido aspartico	gl22 it12 es3 pt3
+acido barbiturico	it12
+acido basique	fr3
+acido benzensolfonico	it12
+acido benzoico	gl22 it12 es3 pt3
+acido biliar	pt3
+acido biliare	it12
+acido borico	it12 es3 pt3
+acido bromico	it12
+acido butanoico	it12
+acido butilico	pt3
+acido butirico	es3
+acido butirrico	it12
+acido cafeico	es3 pt3
+acido caffeico	it12
+acido caprico	it12 es3 pt3
+acido caprilico	pt3
+acido caprinico	it12
+acido caproico	it12 es3
+acido carbamico	pt3
+acido carbonico	gl22 it12 es3 pt3
+acido carbossilico	it12
+acido carboxilico	es3 pt3
+acido carboxilik'	kea3
+acido carminico	es3
+acido chiquimico	pt3
+acido cianhidrico	es3
+acido cianidrico	it12 pt3
+acido cinamico	es3 pt3
+acido cinnamico	it12
+acido citrico	gl22 it12 es3 pt3
+acido clorhidrico	es3
+acido clorico	es3
+acido cloridrico	it12 pt3
+acido cojico	es3 pt3
+acido coniugato	it12
+acido decanoico	it12
+acido deossiribonucleico	it12
+acido deoxyribonucleic	ia4
+acido desossiribonucleico	it12
+acido desoxirribonucleico	gl22 es3 pt3
+acido desoxyribonucleic	ia4
+acido dodecanoico	pt3
+acido esanoico	it12
+acido estearico	gl22 es3 pt3
+acido ferulico	it12 es3 pt3
+acido fitico	pt3
+acido fluoridrico	it12 pt3
+acido folico	it12 es3 pt3
+acido formico	it12 es3 pt3
+acido fosforico	gl22 it12 es3 pt3
+acido fosforoso	it12
+acido fulminico	it12 es3 pt3
+acido fumarico	it12 es3
+acido gallico	it12
+acido gastrico	es3 pt3
+acido gibberellico	it12
+acido giberelico	es3 pt3
+acido gluconico	it12 es3 pt3
+acido glutamico	gl22 es3 pt3
+acido glutammico	it12
+acido gordo	pt3
+acido gordo essencial	pt3
+acido gordo insaturado	pt3
+acido gordo livre	pt3
+acido gordo saturado	pt3
+acido gordo trans	pt3
+acido graso	es3
+acido graso insaturado	es3
+acido grasso	it12
+acido graxo	gl22 pt3
+acido hexanoico	es3 pt3
+acido hialuronico	es3 pt3
+acido hipocloroso	es3
+acido humico	es3 pt3
+acido ialuronico	it12
+acido iodico	it12
+acido ippurico	it12
+acido jasmonico	it12 es3 pt3
+acido klorhidra	eo35
+acido kojico	it12
+acido lactico	gl22 es3 pt3
+acido latico	pt3
+acido lattico	it12
+acido laurico	it12 es3 pt3
+acido linilenico	es3
+acido linoleico	it12 es3 pt3
+acido linolenico	it12 pt3
+acido lisergico	it12 es3 pt3
+acido liserxico	gl22
+acido maleico	it12 es3 pt3
+acido malico	it12 es3 pt3
+acido malonico	it12
+acido mandelico	it12
+acido mefenamico	es3
+acido metanoico	es3
+acido mevalonico	it12
+acido nitrico	it12 es3 pt3
+acido nitroso	it12 es3 pt3
+acido nucleico	gl22 it12 es3 pt3
+acido octadecanoico	gl22
+acido octanoico	es3
+acido oleico	it12 es3 pt3
+acido ossalico	it12
+acido ottanoico	it12
+acido oxalico	gl22 es3 pt3
+acido oxaloacetico	es3
+acido palmitico	it12 es3 pt3
+acido palmitoleico	it12
+acido pantotenico	it12 es3 pt3
+acido pentanoico	it12
+acido peracetico	it12
+acido periodico	it12
+acido permanganico	es3
+acido picrico	it12 es3 pt3
+acido pirofosforico	it12
+acido piruvico	it12 es3 pt3
+acido propionico	it12 es3 pt3
+acido prussico	it12
+acido ribonucleico	gl22 it12 es3 pt3
+acido salicilico	gl22 it12 es3 pt3
+acido shikimico	es3 pt3
+acido shiquimico	pt3
+acido silicico	it12
+acido siquimico	es3
+acido solfanilico	it12
+acido solfidrico	it12
+acido solfonico	it12
+acido solforico	it12
+acido sorbico	it12 es3 pt3
+acido stearico	it12
+acido succinico	it12 es3 pt3
+acido sulfidrico	pt3
+acido sulfonico	es3 pt3
+acido sulfurico	es3 pt3
+acido tannico	it12
+acido tartarico	it12 es3 pt3
+acido tiosolforico	it12
+acido tricloroacetico	it12 es3
+acido urico	it12 es3 pt3
+acido ursolico	it12 es3 pt3
+acido valproico	es3
+acidogene	fr3
+acidogenico	pt3
+acidos	sv26 es14 pt14
+acidos biliares	es3
+acidos cinamicos	es3
+acidos grasos	es3
+acidos grasos esenciales	es3
+acidos grasos insaturados	es3
+acidos grasos libres	es3
+acidos grasos saturados	es3
+acidos nucleicos	es3
+acidos sulfuricos	es3
+acidose	gl35 fr26 pt26 nl26 no26 da12 nn4
+acidosi	it26 ca26 oc3
+acidosis	es26 en24 ia4
+acidostomako	io4
+acidoza	cs13 sl12 ro3 sk3
+acidoze	lv12 lt3
+acidozis	hu3
+acidozo	eo35
+acids	en38 tl22 ca12
+acidu	ast3 fax3
+acidu carboxilicu	kea3
+acidu desossiribbunucleicu	scn4
+acidu desoxirribonucleico	ast3
+acidu fosforico	ast3
+acidu lactico	ast3
+acidul	ro29
+acidului	ro25
+acidum	la35
+acidum carboxylicum	la35
+acidum hydrochloricum	la35
+acidum lacticum	la35
+acidum muriaticum	la35
+acidum ribonucleicum	la35
+acidum salis	la35
+acidus	la35
+acidus propionicus isobutylphenylus	la35
+acieddu	scn4
+acientifico	es13
+acier	fr43 fro4 oc3
+acier a outil	fr3
+acier au carbone	fr12
+acier inoxydable	fr12
+acierage	fr3
+acieration	fr3
+acieria	oc4
+acierie	fr14
+aciero	ia4
+acierto	es37
+aciertos	es24
+acies	la35
+aciga	tr23
+aciga cikarmak	tr3
+aciga vurma	tr3
+aciga vurmak	tr3
+acigi	eo22 tr17 lv3
+acigs	lv3
+acigu	tt3
+aciika	mia4
+aciikanti	mia4
+acij	lv25
+acik	tr43 sq22
+acik aazli	gag3
+acik anahtar	tr3
+acik ara	tr3
+acik artirma	tr3
+acik arttirma	tr3
+acik cek	tr3
+acik deniz	tr3
+acik dunya	tr3
+acik fikirli	tr3
+acik kaynak	tr3
+acik kaynak yazilim	tr3
+acik mektup	tr3
+acik ordugah	tr3
+acik oturum	tr3
+acik saciklik	tr3
+acik secik	tr3
+acik soylemek gerekirse	tr3
+acik uclu	tr3
+acik urekli	gag3
+acikca	tr34
+acikcasi	tr31
+acikep	tei4
+acikgoz	tr19 gag3
+acikgozluk	tr3
+acikla	tr15
+acikladi	tr27
+acikladigi	tr15
+aciklama	tr37
+aciklamaa	gag3
+aciklamada	tr20
+aciklamak	tr28 gag3
+aciklamalar	tr20
+aciklamalarda	tr15
+aciklamalari	tr17
+aciklamasi	tr24
+aciklamasina	tr14
+aciklamasinda	tr15
+aciklamasini	tr16
+aciklamaya	tr18
+aciklamayi	tr16
+aciklamis	tr14
+aciklanacak	tr14
+aciklanan	tr17
+aciklandi	tr24
+aciklanir	tr12
+aciklanmis	tr13
+aciklanmistir	tr13
+aciklar	tr19
+aciklarinda	tr14
+aciklayacak	tr13
+aciklayan	tr18
+aciklayici not	tr3
+acikli	tr25
+acikliga	tr14
+acikligi	tr14
+aciklik	tr26 gag3
+acikliyor	tr17
+acikret'i	kls4
+acikta	tr17
+aciktan	tr14
+aciktan aciga	tr3
+acikti	tr13
+aciktim	tr16
+aciktir	tr19
+aciku	lhu4
+acil	tr52 es26 ca26 ro12
+acil cikis	tr3
+acil durum	tr12
+acil servis	tr12
+acil susam	tr3
+acil susam acil	tr3
+acila	pt12
+acila bilən korpu	az35
+acilacak	tr18
+aciladhane	dru4
+acilan	tr25
+acilar	tr17
+acilardan	tr12
+acilari	tr15
+acilarini	tr13
+acilasmis	az22
+acilay	dru4
+acildi	tr25
+acildigi	tr14
+acildiginda	tr14
+acile	it26
+acilen	tr43
+acilglicerido	es3
+acili	tr27
+acilico	it12
+acilim	tr12
+acilimi	tr14
+acilin	nci4
+acilip	tr15
+aciliq	crh3
+acilir	tr20
+acilis	tr33 az22
+acilis konusmasi	tr3
+acilis mərasimi	az35
+acilis toreni	tr3
+acilisi	tr19
+acilisina	tr14
+acilisinda	tr15
+acilisini	tr17
+acilismaq	az22
+aciliyet	tr12
+aciliyor	tr20
+acilmaa	gag3
+acilmak	tr21
+acilmaq	az22
+acilmasi	tr19
+acilmasina	tr16
+acilmasini	tr15
+acilmis	tr20
+acilmistir	tr18
+acilmiyor	tr14
+acilo	es26
+acim	lv26 tr17
+acim redzami	lv3
+acim redzams	lv3
+acima	pt52 tr23
+acima de	pt12
+acima de tudo	pt12
+acima mencionado	pt12
+acimak	tr18
+acimasiz	tr30
+acimasizca	tr15
+acimik	tr3
+acimlamak	tr3
+acimowin	crk3
+acimredzami	lv17
+acimredzams	lv13
+acimredzot	lv34
+acimut	gl35 es26
+acimwakw	atj4
+acin	tr22 adl4
+acina	oc4
+acinacaqli	az22
+acinaces	la35
+acinasi	tr22
+acindan olmək	az35
+acinic	din3
+acinin	tr15
+acino	it26
+acino d'uva	it12
+acinomoto	ami4
+acinonyx	la35
+acinos	la35
+acinte	pt26
+acintli	nhn4
+acinus	la35
+acio	gl35
+acioche	lld4
+aciolcer	tr3
+acion	fro3
+acionada	pt22
+acionado	pt23
+acionar	pt23
+acioni	io4
+acioniero	io4
+acionista	pt33
+acionistas	pt28
+aciono	io4
+aciortay	tr3
+acioun	enm3
+acip	tr22
+acipa	tsu4
+acipenser	la35
+acipensero	eo35
+aciq	az22 slr3
+aciq askar	az22
+aciq bucaq	az22
+aciq deniz	crh3
+aciq dunya	az22
+aciq dusuncəli	az35
+aciq fikirli	az22
+aciq havada	az22
+aciq heca	az22
+aciq mektup	crh3
+aciq məktub	az35
+aciqca	az22
+aciqlamaq	az22
+aciqlandirmaq	az22
+aciqlanqusi	slr3
+aciqliq	crh3
+acira	ro12
+acirga	tr3
+acirk	tei4
+acirne	txb4
+aciro	ddo4
+acis	lv42
+acisal devinirlik	tr3
+acisal hiz	tr3
+acisal momentum	tr3
+acisi	tr20
+acisi ve tatlisi	tr3
+acisina	tr13
+acisindan	tr26
+acisini	tr18
+acisiyla	tr14
+acisiz	tr21
+acit	fur4
+acita	tao4
+acitalena	scn4
+acitara	pt12
+acitiyor	tr15
+acitma	az22
+acitmak	tr3
+acito	nap4
+acitqi	crh3
+acitu	scn4
+acitu lisergicu	scn3
+aciu	lt28 scn4
+aciu dievui	lt3
+aciu labai	lt3
+acivro	gl35
+aciwbigo	cy35
+aciwciw	tao4
+aciwsasiwn	cy35
+acixl	ycl4
+acixqusi	slr3
+aciya	tr15
+aciyi	tr19
+aciyla	tr13
+aciyor	tr20
+aciyorum	tr16
+aciyoruz	tr14
+aciz	az35 ku35 tr29 crh4
+aciz kirin	ku35
+acizi	ro30
+acizii	ro25
+aciːc	kyh4
+b.a.	yo35
+be'	arp3 zad3 apm3 nv3 apw3
+be'ak'ah	nv3
+be'ak'id	nv3
+be'aɬ ch'eghwɬdiyi	taa4
+be'aɬ k'oxudeniyi beyi dhedloyi	taa4
+be'aɬ ts'etsan' dedet'odhi	taa4
+be'aɬ xots'elt'ali	taa4
+be'aɬ xwdedebeni	taa4
+be'aɬ xwdelzrayi	taa4
+be'de dil	wyi4
+be'e	jmx4
+be'ek'id	nv3
+be'ek'id honeezitsoh bibaahgi naakaii lizhini bikeyah	nv3
+be'ek'id lani	nv3
+be'elts'ee'	nv3
+be'endrucksvoll	pdt4
+be'endze'	aht3
+be'enoo	arp3
+be'ere'	kkv3
+be'ero	gur4
+be'esdzaa adinii	nv3
+be'ezhoo'	nv3
+be'igozini yika ntaahi	apw3
+be'ists'oz	apw3
+be'jitl'o	nv3
+be'okta	yaq3
+be'te'	zai3
+be'u	tfn3
+btt	es26 ca26
+bʊɣa	orh4
+bʊɣaŋi əlginin	orh4
+coχ	mns4 sah4
+coχcoy	sah4
+coχu χaːta	sah4
+dws	egy3
+dwsel	cy35
+dwsin	cy35
+dwst	cy35
+eig	de27 hu13 rop4 lsi4 lb3 onw3
+eiga	is56 lt33 ja26 fo4 non4
+eiga ad	is3
+eiga heima	is12
+eiga i pokahorninu	is3
+eiga kollgatuna	is3
+eiga skilid	is3
+eiga vid	is3
+eiga von a	is3
+eigan	goh4
+eiganda	is31
+eigandi	is45
+eigandinn	is29
+eigang	pdc4
+eiganhaft	goh4
+eigar	nn4
+eigari	fo4
+eigarskap	nn4
+eige	nn4
+eigedom	nn4
+eigedomsmeklar	nn4
+eigedomsrett	nn4
+eigedomsskatt	nn4
+eigeel	nl26
+eigefall	nn4
+eigelb	de29
+eigen	nl48 de39 mnc4 dum4 fy4
+eigen doelpunt	nl12
+eigen rechter	nl12
+eigen risico	nl12
+eigen vuur	nl12
+eigenaar	nl48
+eigenaardig	nl31
+eigenaardigheid	nl26
+eigenaars	nl27
+eigenaren	nl32
+eigenares	nl29
+eigenaresse	nl24
+eigenart	de32
+eigenarta	nn4
+eigenartig	de34
+eigenartigkeit	de26
+eigenbehorigkeit	de3
+eigenbelang	nl24
+eigenbeschuss	de26
+eigenbeteiligung	de26
+eigenbrotler	de13
+eigenda	is30
+eigendom	nl45 id12
+eigendommen	nl27
+eigendomsrecht	nl29
+eigendomsrechten	nl22
+eigendum	is28
+eigendunk	nl26
+eigendunkel	de13
+eigendur	is34
+eigendurnir	is24
+eigene	de42
+eigene wege gehen	de12
+eigenem	de31
+eigenen	de44
+eigener	de36
+eigener beweging	nl12
+eigenes	de37
+eigenes feuer	de12
+eigenespacio	es12
+eigenfunktion	de12
+eigengewichtsubungen	de3
+eigenhandig	nl34 de20
+eigenhandige niederschrift des verfassers	de3
+eigenhapesire	sq22
+eigenheid	nl27
+eigenheim	de34
+eigenheit	de26
+eigenheiten	de23
+eigenika	lv3
+eigeninitiativ	de26
+eigeninteresse	de28 no12 nn4
+eigenkapital	de35 no12 nn4
+eigenkapitalrendite	de26
+eigenkapitalrentabilitat	de13
+eigenleg	nn4
+eigenlijk	nl54
+eigenlijke	nl27
+eigenlob stinkt	de12
+eigenmachtig	de17
+eigenmann	tl29
+eigennaam	nl26
+eigenname	de26
+eigennamn	nn4
+eigennutz	de28
+eigennutzig	de13
+eigenraum	de26
+eigenruimte	nl12
+eigens	de39
+eigenschaft	de40
+eigenschaften	de35
+eigenschaftswort	de26
+eigenschap	nl39
+eigenschappen	nl34
+eigensinn	de26
+eigensinnig	de27
+eigenskap	nn4
+eigenskapsord	no12 nn4
+eigenskip	fy4
+eigenskip oantsjuttend	fy4
+eigenskipswurd	fy4
+eigenstaatlichkeit	de26
+eigenstandig	de24
+eigenstandige	de14
+eigenstandigen	de12
+eigenstandiges	de10
+eigenstandigkeit	de20
+eigentijds	nl28
+eigentijdse	nl24
+eigentlech	lb4
+eigentleg	nn4
+eigentlich	de56
+eigentliche	de34
+eigentlichen	de33
+eigentlicher flughund	de12
+eigentlik	fy4
+eigentor	de33
+eigentum	de43
+eigentumer	de30
+eigentumerin	de18
+eigentumlichkeit	de13
+eigentums	de24
+eigentumsgrenze	de12
+eigentumsrecht	de26
+eigentumswohnung	de23
+eigentumswohnungen	de23
+eigenvalor	gl35 es12
+eigenvector	gl35 es12 nl12
+eigenvektor	sq35 de26 no12 nn4
+eigenverantwortung	de23
+eigenverdi	nn4
+eigenvlere	sq22
+eigenwaan	nl26
+eigenwaarde	nl34
+eigenwechsel	de12
+eigenwert	de26
+eigenwijs	nl34
+eigenwijze	nl21
+eigenwillig	de28
+eigenzeit	de26
+eigenzinnige	nl21
+eigh	gd4
+eigh bheinn	gd3
+eigh shruth	gd3
+eighe	gd4
+eighniomhaiocht	ga22
+eighrig	gd4
+eight	en50 tl27 id23 vi21
+eighte	enm4
+eightetene	enm4
+eightethe	enm4
+eightety	enm4
+eighth	en42 tl22
+eigi	is50 non4 srn4
+eigi 'at'eego	nv3
+eigi ad sidur	is3
+eigid	is24 sga3
+eigin	is44 ga22 non4
+eigindlegur	is12
+eigineail	ga22
+eiginfall	is12
+eigingildi	is12
+eiginhandararitun	is3
+eiginhandarrit	is12
+eiginkona	is45
+eiginkonu	is36
+eiginkonur	is28
+eiginleg	is24
+eiginlega	is41
+eiginlegt	is24
+eiginlegt hlutmengi	is12
+eiginlegu	is24
+eiginleika	is36
+eiginleikar	is31
+eiginleiki	is38
+eiginleikum	is32
+eiginmadur	is27
+eiginmann	is30
+eiginmanni	is29
+eiginmanns	is28
+eiginn	gd3
+eiginnafn	is31
+eiginneach	gd3
+eiginnleikr	non4
+eiginon	odt4
+eiginrum	is3
+eiginvektor	is12
+eiginvigur	is12
+eigion	cy35
+eigipt	ga22
+eigipteach	ga22
+eigipteolaiocht	ga22
+eigiptis	ga22
+eigir	is27
+eigito	mwl4
+eign	is45 non4
+eigna	is32 nn4
+eignadist	is20
+eignahet	no12
+eignar	is29
+eignarfall	is12
+eignarfalls	is3
+eignarfornafn	is12
+eignarhald	is30
+eignarhaldi	is25
+eignarhaldsfelag	is21
+eignarhlut	is25
+eignarnami	is10
+eignarrett	is12
+eignast	is38
+eigneachadh	gd3
+eignen	de30
+eigner	de33
+eignet	de29
+eignich	gd3
+eignina	is25
+eignioch	ga22
+eignir	is37
+eignist	is25
+eigniu	ga22
+eigniu droinge	ga22
+eignudust	is16
+eignum	is32
+eignung	de36
+eigo	gl35
+eigoje	lt32
+eigos	lt28
+eigra	is12
+eigre	mga4
+eigrecht	mga4
+eigreideamh	ga22
+eigreija	mwl4
+eigreija de jasus cristo de ls santos de ls redadeiros dies	mwl4
+eigrioch	ga22
+eigriochta	ga22
+eigrit	ga22
+eigs	ltg3
+eigtl	de23
+eigu	is40
+eigua	lmo3
+eigulo	xog4
+eigum	is41
+eigur	is31
+ioe	sm4
+ioeil	ga22
+ioel	la35 ro12 gd4 io4
+jɔ	emk4
+krdel	sk18
+krdelo	sl30
+krdo	sr31 hr31 bs31
+m'kabati	ny4
+m'kundu	sw35
+muc	vi45 ga35 sl25 ro12 gd4 rup4 gv4 oc4 aqc3 bsh3 klj3 tyz3
+muc bhiorach	gd3
+muc den	vi3
+muc dich	vi3
+muc dich luan	vi3
+muc do	vi3
+muc ghuine	ga35
+muc hallooin	gv4
+muc khong lo	vi3
+muc locha	gd3
+muc luc	vi3
+muc mhara	ga35 gd3
+muc mhara adharcach	gd3
+muc nang	vi3
+muc nat	vi3
+muc nuoc bien	vi3
+muc ong	vi3
+muc phu	vi3
+muc quy	vi3
+muc so thi	vi3
+muc song	vi3
+muc su	vi3
+muc the	vi3
+muc thoi	vi3
+muc thu	vi3
+muc tieu	vi3
+muc tu	vi3
+muc'	kap3 khv3
+muca	sl36 lv31 es26 rhg4 rmy4 rup3 rom3
+mucac	jbo4
+mucadele	tr40
+mucadele etmek	tr3
+mucadeleci	tr3
+mucadelede	tr18
+mucadeleden	tr12
+mucadelenin	tr16
+mucadelesi	tr22
+mucadelesinde	tr16
+mucadelesine	tr14
+mucadelesini	tr17
+mucadelesinin	tr13
+mucadeleye	tr19
+mucadeleyi	tr17
+mucadilə aparmaq	az35
+mucadore	sc4
+mucahid	ku35 az22 tr3
+mucahit	tr23
+mucahitler	tr3
+mucai	qu4
+mucakwe	ki3
+mucaljiv	sr3 hr3 bs3
+mucama	es28
+mucamo	es26
+mucan	rup4 sr3 hr3 bs3
+mucana	rup3
+mucanami	rup3
+mucaneashti	rup3
+mucanescu	rup3
+mucania	rup3
+mucanii	rup3
+mucanje	sr12 hr12 bs12
+mucarela	pt13
+mucas	lv25
+mucati	sr12 hr12 bs12
+mucava	ro12
+mucbir sebep	tr3
+mucc	sga4
+mucc mara	sga4
+mucca	it38 ruo3
+mucca da mungere	it12
+muccaid	sga4
+muccare	la35
+muccfoil	sga4
+mucche	it26
+mucchietto	it26
+mucchio	it38
+muccidus	la35
+mucco	krl3
+muccu	scn4
+muccullach	sga4
+muccusu	scn4
+mucdeci	tr3
+muce	ku22
+muced	ro12
+mucednice	cs13
+mucednictvi	cs14
+mucednik	cs18
+mucedo	la35
+muceera na mukundu akundukaga taguo	ki3
+muceere	ki3
+mucegai	ro34
+mucege	ki3
+mucek	sl35
+mucelo	toi4
+mucelo class 3	toi4
+mucemanio	ki3
+mucen	sr23 hr23 bs23
+muceni	cs27
+mucenic	ro39
+mucenica	sr19 hr19 bs19 sl3
+mucenici	ro26
+mucenicka	sk3
+mucenictvo	sk3
+mucenie	sk21
+mucenik	sr25 hr25 bs25 sl19 sk18
+mucenistvo	sr20 hr20 bs20 sl3
+mucenita	ro18
+mucenja	sl13
+mucenje	sr25 hr25 bs25 sl25
+mucet	pl12
+muceta	es26 ast4
+mucette	fro4
+mucevher	tr26
+mucevherat	tr17
+mucez	tr12
+mucezi	ro12
+mucgil	tk22
+mucgwyrt	ang4
+much	en60 tl33 ms32 id29 hi28 no28 sv28 de28 pl27 ta27 hu26 cs26 da26 sk26
+much'	quc3
+much'a	qu4
+much'ay	qu4
+much'aykusqayki mariya	qu3
+much'u	qu4
+much'ul	kek4
+mucha	es52 pl37 sk36 uz35 csb4 dsb4 pap4 hsb4 yol4
+mucha domowa	pl12
+mucha konska	pl3
+mucha mierda	es12
+mucha miola	es12
+mucha suerte	es12
+mucha tse tse	pl3
+muchaara	mer4
+muchacha	es41
+muchacha de servicio	es12
+muchachas	es27
+muchachita	es27
+muchacho	es43 tzo4
+muchachos	es33
+muchadh	ga22 gd3
+muchadh doiteain	ga22
+muchamkalen	arn3
+muchamun	arn3
+muchan	ga22 cim4
+muchanga	sw35
+muchas	es56
+muchas gracias	es12 cbk4
+muchas manos en un plato causan arrebato	es12
+muchas manos en un plato hacen mucho garabato	es12
+muchchi	uz35
+muche	pt26 enm4
+muche caba	pcd3
+muchedumbre	es35
+muchel	enm4
+mucher	pcd4
+muchi	ja12 naz4 nrf4 ppl4 mzs3 wa3
+muchidumne	osp4
+muchiguar	lad4
+muchiju	qvi4
+muchila	an4
+muchisima	es13
+muchisimas	es24
+muchisimas gracias	es3
+muchisimo	es28
+muchisimo mas	es3
+muchisimos	es14
+muchiutsu	ja12
+muchlat	cs26
+muchlovani	cs13
+mucho	es60 en26 ca21 cbk4
+mucho gusto	es12
+mucho hablar y poco hacer	es12
+mucho lerele y poco larala	es12
+mucho optimismo	es12
+mucho ruido y pocas nueces	es12
+mucho tiempo	es12
+mucholapka	cs26 sk12
+mucholapka podivna	cs3
+mucholowka	pl13
+mucholowka amerykanska	pl3
+muchomor	pl26
+muchomor czerwony	pl12
+muchomurka	cs13
+muchomurka cervena	cs3
+muchos	es57
+muchotravka	sk3
+muchowki	pl13
+muchowy rybork	hsb4
+muchtar	id23
+muchtern	de12
+muchtoir doiteain	ga22
+muchtoir tine	ga22
+muchu	pap4
+muchudd	cy35
+muchuli	luy4
+muchuriy	qu4
+muchuy	qu4
+muchy	pl28 sk27
+muchyi	wa3
+muci	sr28 hr28 bs28 sl15 ro12
+muciarann	ga35
+muciari	ki3
+muciarithia	ki3
+mucibi	ki3
+mucibince	tr12
+mucice	sr12 hr12 bs12
+mucido	it12
+mucidus	la35
+mucii	ki3
+mucijo	sl13
+mucikari	id22
+mucila class 3	toi4
+mucili	sl14
+mucillo	nap3
+mucina	es26 ro3
+mucine	fr26
+mucinga	ki3
+mucink	ku22
+mucinə	ttt4
+mucio	gl35 vec4
+mucira	fwe3
+mucirna	cs13
+mucit	tr33 cs17 sk3
+muciti	sr21 hr21 bs21 sl17
+mucize	tr45 crh3
+mucizeler	tr26
+mucizevi	tr27
+muck	en31 gv4 sco4
+mucka	sl34 hsb3
+muckamuck	chn4
+muckani se	cs3
+mucke	de21 gmh3
+muckefuck	lb4
+mucken	de11
+muckenspirale	de3
+mucki	de26
+muckibude	de26
+muckle	sco4
+muckle adae anent naething	sco4
+mucksmauschenstill	de13
+muclin kɬan	aqc4
+mucna	dlm4
+mucnata odroda bananov	sk3
+mucnina	sr22 hr22 bs22
+mucno	sr19 hr19 bs19
+mucny	dsb4
+muco	it31 pt31
+mucoasa	ro3
+mucoi	olo3
+mucoo	phl3
+mucoon	plk3
+mucooro wa mathaa	ki3
+mucopiyo	cub3
+mucor	la35
+mucormicosis	es12
+mucormycose	fr12
+mucos	ro12
+mucosa	gl35 it32 es31 pt31 en27 rm4
+mucosidad	es26
+mucosita	it3
+mucosite	fr3
+mucoviscidose	fr26
+mucoviscidosis	es12
+mucre	nrf4
+mucrim	tr3
+mucro	la35
+mucroara	pt12
+mucsai	hu12
+mucsarnok	hu17
+mucsidjr	sw35
+muctin	poi3
+mucucaachuu	om4
+mucuk	tr12
+muculmana	pt24
+muculmanas	pt10
+muculmano	pt24
+muculmanos	pt19
+mucumari	ki3
+mucumbu	pt12
+mucura	pt26
+mucurma	css4
+mucus	la35 en32 ro30 fr28 de26 tl21
+mucuthi	ki3
+mucwe	beq4
+muczec	pl3
+muczenie	pl12
+mucərrəd	az35
+mucːul	dar4
+mucːˤuli	udi4
+nuħħala	mt35
+oːs	tma4
+oːso	kgo4
+oːsy	kca4
+rep	ca48 en44 sr43 hr43 bs43 sl42 sv40 az35 no34 fr34 tl28 ms25 it25 es23
+rep cyx	ii4
+rep mgot	ii4
+rep mip	ii4
+rep son	vi3
+rep vung	vi3
+repa	sr37 hr37 bs37 sl36 sw35 sk34 sv34 lv26 hu24 cs20 ht4 mfe4 crs4 dsb3
+repa upp	sv12
+repabliki	nso4
+repabliki ya afrika borwa	nso3
+repagi	eo35
+repagi per la sama monero	eo35
+repago	eo35 es26
+repahoa	rap4
+repair	en44 ms22 nl22
+repaire	fr33
+repairier	fro4
+repaiseva	fi13
+repaista	fi14
+repaistre	frm4 fro4
+repalassa	ca12
+repale	fi12
+repampanos	es3
+repan	vro3
+repand	fr12
+repandre	fr23
+repandu	fr26
+repandue	fr15
+repandues	fr9
+repandus	fr9
+repanona	mi4
+repar	sv22
+repara	ro38 pt26 mi3
+reparabilis	la35
+reparable	es26 fr13
+reparacao	pt23
+reparace	cs27
+reparacio	ca30
+reparacion	es28
+reparaciones	es28
+reparacions	ca26
+reparacoes	pt10
+reparado	pt24 es22
+reparador	es29 pt26
+reparadora	es26
+reparaitre	fr13
+reparar	es40 pt39 ca39 gl35 io4 lad4 osp4
+repararea	ro27
+reparasi	id23
+reparasjon	no37
+reparasjoner	no25
+reparasyon	tr12
+reparat	ro28 ca21 cs13
+reparateur	nl27 de26 fr18
+reparateurin	de12
+reparatie	nl37 ro23
+reparaties	nl26
+reparatii	ro20
+reparatiile	ro11
+reparation	da39 sv33 fr28 en26 de26
+reparationer	da25 sv23
+reparations	en32 fr16
+reparativ terapia	hu3
+reparatoare	ro12
+reparator	sv14 no13 ro12 nn3
+reparatrice	fr14
+reparatur	de38
+reparaturen	de27
+reparaturfreundlich	de12
+reparaturwerkstatt	de26
+reparaturwerkstatte	de13
+repare	ro27 pt24 fr11 mfe4
+reparei	pt27
+reparem	pt22
+reparer	fr29
+reparera	sv37 nn4
+reparere	no41 da39 nn4
+repareren	nl40
+reparerer	da22 no21
+repareres	da24 no23
+repareret	da28
+reparering	no26
+reparert	no26
+reparierbar	de26
+reparieren	de39
+repariert	de29
+reparle	fr23
+reparler	fr23
+reparlera	fr22
+reparo	pt36 la35 es31 io4 mi3
+reparos	pt26
+reparou	pt24
+repars	fr23
+repart	fr28
+reparte	es25
+repartecarnets	es12
+reparteix	ca25
+reparteixen	ca26
+reparten	es24
+repartent	fr22
+reparti	it29 fr28
+reparticao	pt19
+repartida	oc4
+repartidas	es23
+repartides	ca26
+repartido	es23
+repartidor	es32 ca30
+repartidor de casino	es12
+repartidor de diaris	ca12
+repartidor de naipes	es12
+repartidor de periodicos	es3
+repartidor postal	es12
+repartidora de casino	es12
+repartidos	es25
+repartie	fr32
+repartiendo	es24
+reparties	fr13
+repartiment	ca41
+repartina	qvi4
+repartint	ca23
+repartir	ca41 es38 gl35 fr31 pt28
+repartir a zero	fr3
+repartis	fr22
+repartit	ca26
+repartiteur	fr13
+repartition	fr20
+repartits	ca27
+repartiza	ro12
+repartizarea	ro24
+repartizat	ro36
+repartizate	ro26
+reparto	it43 es41
+repas	fr46 ca17
+repasar	es34 io4
+repasaz	pl13
+repasilo	io4
+repaso	es36
+repasos	es26
+repassa	ca25
+repassage	fr28
+repassant	ca22
+repassar	pt33 ca25 ia4
+repassat	ca21
+repasse	pt26 fr24
+repassem	ca23
+repasser	fr38
+repast	fro4
+repastar	io4
+repasteto	io4
+repasteyo	io4
+repasto	io4 ia4
+repastochambro	io4
+repasuhin	tl22
+repatica	sl12
+repatriacao	pt16
+repatriace	cs26
+repatriacio	ca15
+repatriacion	es18
+repatriacja	pl26
+repatrial	hu3
+repatriant	pl26
+repatriar	es26 ca26
+repatriasi	id12 ms12
+repatriera	sv26
+repatriere	ro12
+repatrieren	nl13
+repatriering	nl15 da12
+repatriierung	de26
+repatriovat	cs26
+repatriowac	pl13
+repaus	ro38 oc4
+repauso	la35
+repautar	es12
+repauza	ro12
+repauzat	ro12
+repce	hu12
+repcemag	hu12
+repcemagolaj	hu12
+repceolaj	hu12
+repe	mi4
+repe huware	mi3
+repe huware pupuhi	mi3
+repe koihi	mi3
+repe noni	mi4
+repe taiaki huka	mi3
+repe tatea	mi3
+repe tenga	mi4
+repe tohau	mi3
+repe tupu	mi4
+repe ure	mi4
+repe waiu	mi3
+repe whakatupu	mi4
+repeama	fi20
+repeamahaava	fi3
+repeat	en45 tl26 sv23 no22 ms20
+repechage	fr22
+repechaje	es30
+repeche	fr13
+repecher	fr13
+repecho	es26
+repede	ro51
+repedes	hu21
+repedesek	hu11
+repelente	gl35 pt30
+repelente de insectos	es12
+repeler	es30
+repelinen	rmc4
+repelir	pt31
+repellente	it28
+repellere	it26
+repello	la35
+repelo	gl35 es26 ca3
+repelon	es13
+repelus	es13
+repeluzno	es12
+repel·lir	ca28
+repen	nl21 cs3
+rependo	la35
+repeng	mrw4
+repenicar	gl35
+repenjar se	ca3
+repens	la35
+repensar	pt36 ca35 es31
+repensar s'hi	ca3
+repense	fr24
+repenser	fr36
+repent	en34 ro12
+repentaglio	it24
+repentance	en32 fr30 frm4 fro4
+repente	pt45 es45 la35
+repentina	es26 pt25
+repentinamente	es36 pt35
+repentinita	it13
+repentino	es35 gl35 pt32
+repentinus	la35
+repentir	fr32 frm4 fro4
+repentizar	es12
+repento	io4
+repepi	eo35
+reper	ro38 sq35
+reperage	fr10
+repercursiune	ro12
+repercursiuni	ro12
+repercusion	es16
+repercusiones	es27
+repercussao	pt28
+repercussio	la35 ca16
+repercussion	fr16
+repercussions	en34 ca25 fr13
+repercussoes	pt11
+repercutir	es28
+repere	ro30 fr25 enm4
+reperee	fr9
+reperendum	tl12
+reperepe	mi4
+reperer	fr16
+reperes	fr14
+reperi	lv26 tl12 ceb4
+reperibile	it34
+reperibili	it24
+reperibilita	it19
+reperimento	it30
+reperio	la35
+reperire	it36
+reperis	lv28 lt26
+reperkusja	pl12
+reperti	it28
+repertoar	no32 sv31 sl28 cs22 hu17 sk13 nn4
+repertoaret	no20
+repertoaru	cs14 sk12
+repertoire	de38 nl36 en34 fr28 da24
+repertor	la35
+repertori	ca31
+repertories	fr9
+repertorio	it40 es38 pt26 io4
+repertoriu	ro36
+repertoriul	ro29
+repertorium	la35 nl26
+repertoryo	tl12
+repertuaari	fi26
+repertuar	az35 uz35 pl34
+repertuara	lt14 lv12
+repertuare	lt26
+repertuars	lv12
+repertum	la35
+repertuvar	tr12
+repesar	ca12
+repesaz	pl3
+repesca	es26
+repescagem	pt28
+repese	vec3
+repesz	hu12
+repet	ro32 ms12
+repeta	ro40 hu12
+repetam	ro11
+repetant	fr9
+repetar	io4 nrf3
+repetare	ro31
+repetarea	ro26
+repetat	ro32
+repetata	ro14
+repetate	ro32
+repetati	ro12
+repete	pt29 ro27 fr20 ht4 mfe4 lou3
+repetee	fr11
+repetees	fr12
+repeteix	ca31
+repeteixen	ca25
+repeteixi	ca22
+repeteixo	ca30
+repetell	ca12
+repetem	pt23
+repeten	enm4
+repetent	fr10
+repetente	pt26
+repeter	fr29 ia4 fro4 wa4
+repetera	sv36
+repeterar	sv23
+repetere	no20 da12
+repeteren	nl33
+repeterende	no28
+repetes	fr11
+repeteur	fr13
+repeti	pt22
+repetia	ca23
+repeticao	pt24
+repeticija	lt34 lv3
+repeticio	ca24
+repeticion	es25 gl22 oc4
+repeticiones	es24
+repeticions	ca20
+repetida	pt25 es24 ca23
+repetidament	ca36
+repetidamente	pt37 es35 gl35
+repetidas	es27 pt26
+repetidas veces	es12
+repetidas vezes	pt12
+repetides	ca23
+repetido	es36 pt25
+repetidor	gl35 ca27 es27
+repetidora	es26
+repetidos	es24 pt23
+repetieren	de26
+repetim	ca22
+repetindo	pt28
+repetint	ca26
+repetir	ca44 pt44 es43 gl35 ast4 oc4
+repetir como loro	es12
+repetira	ca9
+repetirlo	es23
+repetirse	es22
+repetiruida	vep4
+repetisiya	az35
+repetisjon	nn4
+repetit	ca25
+repetiteur	fr13
+repetitie	nl36 ro23
+repetities	nl23
+repetitif	fr18
+repetitii	ro13
+repetitio	la35
+repetitio est mater studiorum	la35
+repetition	en35 sv34 fr28 de26 nrf3
+repetition espacee	fr3
+repetition generale	fr3
+repetitions	en28 fr13
+repetitiu	ca26
+repetitiv	de26
+repetitivo	pt32 es31
+repetitor	ro12 crh4
+repetits	ca22
+repetitsiya	uz35 crh4
+repetiu	pt26
+repeto	la35
+repetundae	la35
+repetycja	pl26
+repezi	ro32
+rephaboliki	st4 tn4
+rephaboliki ya aforika borwa	tn4
+rephaboliki ya afrika borwa	st4
+repi	fi25
+repia	fi27
+repibiki demokratiki ya kongo	ln3
+repibiki tsekɛ	ln4
+repibiki ya afrika ya kati	ln3
+repibiki ya dominikɛ	ln4
+repiblik	ht4 gcf3
+repiblik chek	mfe4
+repiblik d ayiti	ht4
+repiblik d masedoni	ht4
+repiblik demokratik kongo	mfe4
+repiblik dominikan	ht3
+repiblik dominiken	ht3
+repiblik dominikin	mfe4
+repiblik kore	ht4
+repiblik lafrik santral	mfe4
+repiblik santafrik	ht4
+repiblik santar afrik	wo3
+repiblik tchek	gcf3 ht3
+repica	sr12 hr12 bs12 sk12
+repica olejnata	sk3
+repicar	ca27 es26
+repicatalons de laponia	ca3
+repicatalons rustic	ca3
+repii	fi28
+repik	cs13 sl12 sk3 hsb3
+repilinen	rmc4
+repillo	rmc3
+repinac	sr12 hr12 bs12
+repincho	gl35
+repineriya	tl12
+repiquage	fr26
+repisa	es28
+repisa de ventana	es12
+repise	vec3
+repit	fr22
+repita	pt27 es26
+repitan	es22
+repite	es31
+repiten	es27
+repitiendo	es27
+repitio	es13
+repito	es32 pt30
+repiular	ca26
+repizcar	es12
+repizco	es12
+repja	is12
+repjegy	hu12
+repjufrae	is3
+repka	cs19
+repka olejka	cs3
+repka olejna	sk3
+repkeny	hu3
+repkove semeno	sk3
+repkovy olej	cs3 sk3
+repla	ca7 ast4
+replace	en46 ms21
+replacement	en44 tl23
+replacer	fr23
+replaeci	wa3
+replamadi	ro3
+replana	es12
+replanta	ro12
+replantar	es26 pt26
+replantejar	ca23
+replanteo	es26
+replanter	fr26
+replay	en38 tl24 fr24 ms21
+replec	ca26
+replegar	ca29 es26
+replegarse	es27
+repleo	la35
+reples	lt3
+replet	fr26
+repleta	pt28 es23
+repletar	es12
+repleto	pt26 es25
+repli	fr26
+repliable	fr26
+replica	it41 ro39 en37 ca25 es24 pt24 nl24 fr13 ia4 oc4
+replicabilidad	es26
+replicacao	pt16
+replicacio	ca8
+replicacion	es14
+replicar	es33 pt30 ca23
+replicare	it36 ro12
+replicas	en30 es10 pt10
+replicasa	es12
+replicatie	ro3
+replication	en34 fr15
+replicato	it23
+replicazione	it26
+repliche	it26
+replici	ro27
+replicile	ro24
+replico	es10
+repliegue	es27
+repliek	nl29
+replier	fr33
+repliikki	fi28
+replik	sv37 da33 tr32 de32
+replika	id38 hr35 cs35 pl31 sv29 fi26 ms26 tr12 lt12 crh4
+replikaasi	fi12
+replikaatio	fi26
+replikacia	sk3
+replikacio	hu3
+replikacja	pl26
+replikasi	jv3
+replikat	de26
+replikation	de26
+repliken	sv22
+repliker	sv24
+replikera	sv26
+replikering	sv26
+replikk	no24
+replikker	da24 no21
+repliko	eo35 io4
+replikoida	fi26
+replikointi	fi26
+replique	fr27
+replique culte	fr3
+repliquer	fr19
+repliques	fr12 ca12
+replizieren	de26
+replizierung	de12
+replonger	fr31
+reployi	wa3
+reply	en45 tl33 hi27 id24 da24 ms24
+repmuziko	eo35
+repo	fi36 eo35 la35 en31 lt28 mi4 ht4 izh4 krl4 pox4 rar4 vot4
+repobblica	egl3
+repoblacion forestal	es3
+repoblar	es26
+repoblek	kw4
+repoblek chek	kw4
+repoblek dhominikanek	kw4
+repoblek iwerdhon	kw4
+repoblek kongo	kw4
+repoblek korea	kw4
+repoblek makedoni	kw4
+repoblek werinel kongo	kw4
+repoblika	mg35
+repoblika demokratika entim bahoakan'i korea	mg22
+repoblika dominikanina	mg35
+repoblika ivon'afrika	mg22
+repoblikan' i irlandy	mg35
+repoblikan'i kongo	mg22
+repoblikan'i korea	mg22
+repoblikan'i tseky	mg22
+repokw	yur4
+repolarizar	es12
+repolho	pt32
+repolho gamba	pt3
+repolho roxo	pt12
+repollo	es30
+repollo chino	es12
+repollo crespo	es12
+repollo forrajero	es12
+repollu	ast4
+repolo	gl35
+repolper	id12
+repoludo	gl35
+repolyo	tl37 bcl4
+repom	sl26 kek4
+repond	fr24
+repondais	fr9
+repondait	fr13
+repondant	fr16
+reponde	fr12 lou3
+repondent	fr18
+repondeur	fr19
+repondez	fr14
+repondit	fr13
+repondra	fr12
+repondrai	fr10
+repondre	fr37 nrf3
+repondre au nom de	fr3
+reponds	fr20
+repondu	fr23
+reponer	es33
+reponerse	es26
+reponn	ht4 mfe4 crs4 gcr3
+reponne	lou3
+repono	la35
+repons	ht4 mfe4 gcr3
+reponse	fr38 nrf3
+reponse automatique	fr3
+reponse du berger a la bergere	fr3
+reponses	fr23
+repor	pt33
+reporma	tl43 ceb4 bcl4
+repormang	tl28
+repormasyon	tl32
+report	en53 ca38 tl37 ms36 it33 ta31 de30 id30 fr30 pt30 el29 cs28 hi28 sk28
+reporta	es27 mzs3
+reportaasi	fi27
+reportaaz	et22
+reportado	pt32 es26
+reportage	fr43 it38 de37 sv31 nl28 en26 da25
+reportagem	pt44
+reportagen	de25
+reportagens	pt28
+reportages	fr28 nl25
+reportaget	sv25
+reportahe	tl12
+reportaj	ro39 crh4
+reportaje	es40 ro26
+reportajes	es26
+reportan	es26
+reportar	es37 pt25 ca22
+reportaron	es24
+reportase	id30
+reportasje	no26
+reportasjen	no21
+reportasjer	no25
+reportatge	ca46
+reportatges	ca29
+reportaz	cs28 pl26 sk15
+reportaza	hr19 lt12
+reportazas	lt13
+reportaze	cs15 sk13 pl12
+reportazgo	es12
+reportazi	cs13
+reportazu	pl13
+reporte	es42 fr12
+reportee	fr10
+reporteira	gl35
+reporteiro	gl35
+reporter	en44 de41 ro41 fr40 sv39 no39 pl38 sr38 hr38 bs38 it37 ca37 da36 nl36
+reporter ohne grenzen	de12
+reportera	es34 ast4 ro3
+reporteres	pt15
+reporterfotograf	sv12
+reporteri	cs12
+reporterii	ro25
+reporterin	de34
+reporteris	lt35
+reporterka	pl32 cs22 sk19 sr12 hr12 bs12
+reportern	sv26
+reportero	es37
+reporteros	es26
+reporters	en40 tl26 fr22 ca22 nl21
+reporteru	ast4
+reporterul	ro24
+reportes	es30
+reporteur	fr26
+reporteuse f or reportrice	fr12
+reportieri	lv27
+reportieris	lv33
+reporting	en45 tl23
+reportirati	hr12
+reporto	es14
+reportor	crh3
+reportorio	gl35
+reportou	pt23
+reportrar	sv25
+reports	en49 tl27 de24 nl22 fr22 hi22 ur21
+reportteri	fi32
+reportyor	az35 uz35
+repos	fr44 ca25 en24
+reposa	ca23
+reposabracos	ca13
+reposabrazos	es26
+reposacabezas	es26
+reposacaps	ca26
+reposadamente	es12
+reposait	fr23
+reposant	fr27
+reposapeus	ca26
+reposapies	es13
+reposar	ca35 es32 ast4 ia4
+reposarse	es12
+repose	fr34 en28
+repose baguettes	fr3
+repose en paix	fr12
+repose pied	fr3
+repose tete	fr3
+reposent	fr27
+reposer	fr41
+reposera	es26
+reposh	sq22
+reposicao	pt21
+reposicio	ca9
+reposicion	es21
+repositoire	fr12
+repositori	ca30
+repositorio	es31 pt20
+repositorium	sv12
+reposo	es37
+repost	en36 sv22 tl22 id22
+repostagem	pt26
+repostar	es26 pt26
+reposte	es12
+repostear	es26
+reposu	ast4
+repot	id36 ms27
+repotegar	oc4
+repotenciar	es26
+repoulsement	frm4
+repousabrazos	gl35
+repousacabezas	gl35
+repousar	gl35 pt31
+repouse	ht4
+repouse em paz	pt12
+repouso	pt38 gl35
+repoussant	fr22
+repousse	fr37
+repoussee	fr11
+repousser	fr39
+repozar	io4 lad4
+repoze	crs4
+repozo	lad4
+repozytorium	pl30
+repp	lb3
+reppel	nl26
+reppen	nl26
+reppesi	mak3
+reppia	izh3 vot3
+reppjoŋŋ	sms4
+repple	hrx4
+reppu	fi37
+reppumatkaaja	fi12
+reppumatkailu	fi26
+reppuri	fi12
+reppusse	vot3
+repraesentant	da29
+repraesentanter	da20
+repraesentanternes	da9
+repraesentanternes hus	da3
+repraesentantskab	da9
+repraesentantskabet	da13
+repraesentation	da14
+repraesentativa	la35
+repraesentative	da13
+repraesentativus	la35
+repraesentere	da26
+repraesenterede	da13
+repraesenterer	da22
+repraesenteret	da19
+repraesento	la35
+reprann	ht4
+reprasentant	de20
+reprasentanten	de12
+reprasentantenhaus	de18
+reprasentantin	de13
+reprasentation	de11
+reprasentationskonsum	de3
+reprasentativ	de21
+reprasentative	de13
+reprasentativen	de12
+reprasentieren	de24
+reprasentiert	de16
+repreender	pt29
+repreensao	pt16
+reprefe	enm4
+reprehender	es12
+reprehendo	la35
+reprehensio	la35
+reprehension	es3
+reprejentant	lld4
+reprejenter	lld4
+repren	ca14
+reprenait	fr23
+reprenant	fr28
+reprend	fr34
+reprender	gl35 es26
+reprendra	fr25
+reprendre	fr47 ca39 fro4
+reprendre a son compte	fr3
+reprendre a zero	fr3
+reprendre connaissance	fr12
+reprendre ses esprits	fr12
+reprendre son cours	fr12
+reprends	fr27
+repreni	eo35
+reprenne	fr24
+reprennent	fr29
+reprenons	fr22
+reprensio	ca3
+reprension	es13
+represa	ca37 pt36 gl35 es34
+represailles	fr24
+represalia	es34 ca22 pt18
+represaliar	es12
+represalias	es25
+represalier	no20
+represalies	ca12
+represalii	ro32
+represanter	fro4
+represe	cs33
+representa	ca39 pt38 es38
+representaba	es28
+representaban	es25
+representacao	pt32
+representacao proporcional	pt3
+representacio	ca35
+representacion	es33 gl22
+representacion grafica	es3
+representacion proporcional	es3
+representacion unica	es3
+representaciones	es29
+representacions	ca30
+representacoes	pt17
+representada	pt29 es28 ca26
+representadas	pt26 es26
+representades	ca27
+representado	pt30 es30
+representados	pt29 es28
+representaient	fr12
+representait	fr15
+representam	pt34
+representan	es34
+representando	pt32 es28
+representant	ca47 no43 sv40 fr33 nn4 oc4
+representant legal	fr3
+representante	es46 pt46 gl35 tl25 fr21 ia4 pap4
+representanten	no25
+representantene	no29
+representantenes	no20
+representantenes hus	no12
+representanter	no35 sv32
+representantes	es37 pt36
+representanthus	sv26
+representants	ca38 fr22
+representantskapet	no21
+representar	ca44 pt44 es43 gl35 an4 oc4
+representar graficamente	es3
+representara	ca10
+representaram	pt22
+representasi	id27
+representasjon	no29
+representasyon	tl29
+representat	ca40
+representatief	nl26
+representatieve	nl22
+representatif	id23 fr15 frm4
+representatifs	fr11
+representatiiva	se4
+representation	en43 fr32 sv28
+representation proportionnelle	fr3
+representations	en37 fr18
+representatiu	ca35
+representatius	ca24
+representativ	no22 sv22 nn4
+representativa	es27 pt25 ca25 sv23
+representativas	es25 pt23
+representative	en46 tl27 no24 fr12
+representatives	en45 tl27 ca26 fr10
+representatividade	pt35
+representativite	fr20
+representativo	es37 pt24
+representativos	es26 pt23
+representativt	no24 sv22
+representats	ca30
+representava	ca29 pt25
+representaven	ca26
+represente	fr25 es25 pt23
+representee	fr16
+representees	fr14
+representem	ca22
+representen	ca35 es23
+representent	fr21
+representer	fr30 frm4
+representera	sv39 fr9
+representerad	sv22
+representerade	sv29
+representerar	sv33
+representeras	sv25
+representerat	sv23
+representere	no41
+representeren	nl27
+representerer	no37
+representert	no34
+representerte	no27
+representes	fr16
+representi	ca22
+represento	pt22 es14
+representou	pt28
+represi	id12
+represia	sk12
+represija	sr33 hr33 bs33 lt12 lv12 sl12
+represiju	lt15
+represion	es30 gl22 ast3
+represiune	ro34
+represja	pl26
+represje	pl25
+represji	pl29
+represjonowac	pl3
+represko	tl12
+repressao	pt27
+repressie	nl33
+repressio	ca34
+repression	en35 de33 fr29 sv28
+repressione	it40 sc4
+repressioon	et35
+repressiva	ca24
+repressiya	az35 uz35 tk22 crh4
+represso	it32
+reprezante	ht4
+reprezenta	ro45
+reprezentace	cs35
+reprezentaci	cs32
+reprezentacia	sk16
+reprezentacie	sk20
+reprezentacii	sk14
+reprezentacija	sr45 hr45 bs45
+reprezentaciu	sk16
+reprezentacja	pl40
+reprezentacje	pl24
+reprezentacji	pl34
+reprezentacne	sk12
+reprezentacneho	sk13
+reprezentacni	cs18
+reprezentacny	sk14
+reprezentacnych	sk12
+reprezental	hu3
+reprezentanc	sl27
+reprezentanca	sl33
+reprezentance	sl34
+reprezentanci	sl29 pl27
+reprezentancni	sl12
+reprezentanco	sl32
+reprezentand	ro23
+reprezentant	ro45 pl37 cs31 sk30 sl27
+reprezentanta	pl25 ro19
+reprezentantem	pl24
+reprezentanti	sk26 cs26 ro21
+reprezentantii	ro21
+reprezentantilor	ro19
+reprezentantka	pl28
+reprezentanto	io4
+reprezentantov	sk28
+reprezentantow	pl18
+reprezentantu	cs14
+reprezentantul	ro30
+reprezentar	io4
+reprezentare	ro42
+reprezentare proportionala	ro3
+reprezentarea	ro30
+reprezentari	ro13
+reprezentarii	ro11
+reprezentat	ro37
+reprezentata	ro20
+reprezentate	ro31
+reprezentati	ro15
+reprezentatie	ro12
+reprezentatii	ro15
+reprezentativ	ro29 hu16
+reprezentativa	ro24
+reprezentative	ro31
+reprezentativitate	ro12
+reprezentativni	cs14
+reprezentau	ro26
+reprezente	lv12
+reprezenti	eo35
+reprezentoval	sk26
+reprezentovali	sk27
+reprezentovat	cs37 sk15
+reprezentowac	pl25
+reprezentowal	pl13
+reprezentuja	pl16
+reprezentujacy	pl13
+reprezentujacych	pl13
+reprezentuje	pl33 sk30 cs28
+reprezentuji	cs12
+reprezentuju	sk15
+reprezentuoja	lt27
+reprezentuoti	lt31
+reprezint	ro25
+reprezinta	ro31
+reprezinte	ro30
+repriherador	tl12
+reprimand	en29 sv26
+reprimandar	io4
+reprimande	fr14
+reprimander	fr13
+reprimando	io4
+reprimare	ro12
+reprimenda	es28 pt26 it26
+reprimendar	pt12
+reprimer	fr21
+reprimere	it35
+reprimido	es32 pt29
+reprimir	es37 ca36 gl35 pt34 oc4
+reprimo	la35
+repris	fr35 sv26 ms12 es3
+reprisar	pt27
+reprise	fr46 pt35 en30 no27 nl26
+repriser	fr26
+reprisera	sv26
+reprises	fr36
+reprit	fr25
+repriza	cs16 ro12
+reprobacion	es13
+reprobar	gl35 es28
+reprobation	fr14
+reprobo	es13
+reprocesamiento	es26
+reprocessamento	pt26
+reprocha	pap3
+reprochar	es28 pt12 ia4
+reproche	fr42 es31 pt12 oc3
+reprochent	fr23
+reprocher	fr39
+reproches	fr27
+reprochier	fro4
+reproducao	pt31
+reproducao assexuada	pt3
+reproducao sexuada	pt3
+reproducao sexual	pt3
+reproduccio	ca32
+reproduccion	es30 oc4
+reproduccion asexual	es3
+reproduccion sexual	es3
+reproducciones	es25
+reproduccions	ca22
+reproduce	ro37 en36 es27
+reproduceerbaar	nl26
+reproduceerbaarheid	nl26
+reproducen	es24
+reproducera	sv28
+reproducerbarhed	da12
+reproducerbarhet	sv26
+reproducere	ro38 da31
+reproducere asexuata	ro3
+reproducere sexuata	ro3
+reproducerea	ro27
+reproduceren	nl28
+reproducibilidad	es26
+reproducible	gl35 en27 es26
+reproducido	es23
+reproducion	gl22
+reproducir	es38 gl35
+reproducirati	sr12 hr12 bs12
+reproducirse	es32
+reproductibilidad	es26
+reproductibilite	fr13
+reproductie	nl29 ro3
+reproduction	fr42 en38
+reproduction asexuee	fr3
+reproduction sexuee	fr3
+reproductions	en29 fr22
+reproductiva	es24
+reproductive	en38 tl24
+reproductivitate	ro12
+reproductor	gl35 es34 ca27
+reproductor de dvd	es12
+reprodueix	ca25
+reprodueixen	ca23
+reproduir	ca41
+reproduire	fr40
+reproduisent	fr23
+reproduit	fr27
+reprodukce	cs36
+reprodukcie	sk26
+reprodukcija	sl33 sr33 hr33 bs33
+reprodukcio	hu3
+reprodukcja	pl27
+reprodukovat	cs29
+reprodukovatelnost	cs26
+reprodukowac	pl13
+reproduksi	id42
+reproduksiyon	tl12
+reproduksjon	no34 nn4
+reproduksyon	tl12
+reprodukta sistemo	eo35
+reprodukti	eo35
+reproduktibong	tl22
+reproduktion	da34 de33 sv30
+reproduktives recht	de12
+reproduktivni sistem	sr12 hr12 bs12
+reprodukto	eo35
+reprodukto generado	eo35
+reproduktor	sk35 cs31 sr12 hr12 bs12 crh4
+reproduktors	lv12
+reprodus	ro25
+reprodusere	no22
+reprodutiva	pt23
+reprodutor	gl35 pt30
+reproduz	pt25
+reproduzem	pt22
+reproduzida	pt22
+reproduzido	pt23
+reproduzierbarkeit	de26
+reproduzieren	de31
+reproduzione	it12
+reproduzir	pt37
+reprogramar	es26 pt26
+reprogrammer	fr26
+repros	ro3
+reprovacao	pt19
+reprovar	pt28 ca26
+reprover	fro4
+reprymenda	pl26
+repryza	pl12
+reps	en36 ca22
+repse	lv14
+repses	lv12
+repsol	id23 ca23
+repstege	sv26
+reptabundus	la35
+reptaili	sw35
+reptar	es26 pt12 ia4 oc4
+reptatorio	it12
+repte	ca47
+repteis	pt9
+repter	hu25
+reptere	nov4
+repteren	hu17
+repteri	hu11
+reptero	io4
+reptes	ca34
+reptiel	af35 nl29
+reptiele	li4
+reptielen	nl23 zea4
+reptiil	et35
+reptiili	fi12
+reptil	id36 es30 de26 pt26 sv26 no26 ku22 gl22 ca16 ms12 da12 sr12 hr12 bs12
+reptila	ro17
+reptilas	lt12
+reptile	la35 en32 fr30 gl22 ia4
+reptiles	en34 es33 fr23
+reptilia	sw35 la35 ms35 it26 oc4
+reptilien	de33 nds4
+reptilio	eo35
+reptilis	la35
+reptiliya	uz35 zza4
+reptill	is3
+reptilla	fo4
+reptils	lv12 ca10 sgs4
+reptilya	tl12
+repto	pt26 liv3
+reptyl	fy4
+repu	fr26 sl25 br4
+repubblica	it52
+repubblica algerina democratica e popolare	it12
+repubblica araba d'egitto	it12
+repubblica araba saharawi democratica	vec4
+repubblica argentina	it12
+repubblica bolivariana di venezuela	it12
+repubblica ceca	it12
+repubblica centrafricana	it12
+repubblica centroafricana	it12
+repubblica d'albania	it3
+repubblica d'angola	it3
+repubblica d'armenia	it3
+repubblica d'austria	it3
+repubblica d'iraq	it12
+repubblica d'irlanda	it12
+repubblica del botswana	it12
+repubblica del camerun	it12
+repubblica del ciad	it12
+repubblica del congo	it12
+repubblica del ghana	it12
+repubblica del guatemala	it12
+repubblica del kenya	it12
+repubblica del madagascar	it12
+repubblica del malawi	it12
+repubblica del mozambico	it12
+repubblica del niger	it12
+repubblica del panama	it12
+repubblica del paraguay	it12
+repubblica del peru	it3
+repubblica del ruanda	it12
+repubblica del senegal	it12
+repubblica del sudafrica	it12
+repubblica del tagikistan	it12
+repubblica del togo	it12
+repubblica dell'artsakh	it12
+repubblica dell'azerbaigian	it3
+repubblica dell'ecuador	it3
+repubblica dell'india	it12
+repubblica dell'iraq	it3
+repubblica dell'uganda	it3
+repubblica dell'uzbekistan	it3
+repubblica della costa d'avorio	it12
+repubblica della gambia	it12
+repubblica della guyana	it12
+repubblica delle banane	it12
+repubblica delle filippine	it12
+repubblica delle isole marshall	it12
+repubblica delle maldive	it12
+repubblica dello yemen	it12
+repubblica dello zambia	it12
+repubblica dello zimbabwe	it12
+repubblica democratica del congo	it12
+repubblica democratica di sao tome e principe	it3
+repubblica democratica di timor leste	it3
+repubblica democratica popolare di corea	it12
+repubblica democratica socialista di sri lanka	it12
+repubblica democratica tedesca	it12
+repubblica di armenia	it12
+repubblica di bielorussia	it12
+repubblica di bulgaria	it12
+repubblica di burundi	it12
+repubblica di cina	it12
+repubblica di cipro	it12
+repubblica di colombia	it12
+repubblica di corea	it12
+repubblica di costa d'avorio	it12
+repubblica di costa rica	it12
+repubblica di croazia	it12
+repubblica di cuba	it12
+repubblica di el salvador	it12
+repubblica di estonia	it12
+repubblica di finlandia	it12
+repubblica di gibuti	it12
+repubblica di guinea	it12
+repubblica di guinea bissau	it3
+repubblica di guinea equatoriale	it12
+repubblica di haiti	it12
+repubblica di honduras	it12
+repubblica di indonesia	it12
+repubblica di kirghizistan	it12
+repubblica di lettonia	it12
+repubblica di liberia	it12
+repubblica di lituania	it12
+repubblica di macedonia	it12
+repubblica di malta	it12
+repubblica di maurizio	it12
+repubblica di namibia	it12
+repubblica di nauru	it12
+repubblica di nicaragua	it12
+repubblica di san marino	it12
+repubblica di sierra leone	it12
+repubblica di singapore	it12
+repubblica di slovenia	it12
+repubblica di suriname	it12
+repubblica di trinidad e tobago	it12
+repubblica di turchia	it12
+repubblica di turkmenistan	it12
+repubblica di vanuatu	it12
+repubblica di weimar	it12
+repubblica dominicana	it12
+repubblica ex jugoslava di macedonia	it12
+repubblica federale della nigeria	it12
+repubblica federale democratica di etiopia	it12
+repubblica federale di germania	it12
+repubblica federale tedesca	it12
+repubblica islamica del pakistan	it12
+repubblica islamica dell'iran	it12
+repubblica islamica di mauritania	it12
+repubblica italiana	it12
+repubblica libanese	it12
+repubblica orientale dell'uruguay	it3
+repubblica popolare	it12
+repubblica popolare cinese	it12
+repubblica popolare del bangladesh	it12
+repubblica popolare democratica di corea	it12
+repubblica portoghese	it12
+repubblica serba di bosnia erzegovina	it3
+repubblica slovacca	it12
+repubblica socialista del vietnam	it12
+repubblica socialista federale di jugoslavia	it12
+repubblica socialista federativa sovietica russa	it12
+repubblica socialista sovietica ucraina	it12
+repubblica tunisina	it12
+repubblicana	it37
+repubblicanesimo	it26
+repubblicani	it28
+repubblicano	it38
+repubbliche	it26
+repubblika	mt35
+repubblika afrikana centrali	mt22
+repubblika ceka	mt22
+repubblika centru afrikana	mt22
+repubblika demokratika tal poplu tal korea	mt22
+repubblika dominicana	mt35
+repubblika popolari tac cina	mt22
+repubblika popolari tal bangladexx	mt22
+repubblika ta' malta	mt22
+repubblika tal afrika t'isfel	mt22
+repubblika tal irlanda	mt22
+repubblika tal kongo	mt22
+repubblika tal korea	mt22
+repubbreca	nap4
+repubbreca 'e corea	nap4
+repubbrica ceca	lij4
+repubbrica centro africann a	lij3
+repubbrica democratica do congo	lij4
+repubbrica do congo	lij4
+repubbrica dominicann a	lij3
+repubesco	la35
+repubilika ya afelika ya kati	kg4
+repubilika ya afelika ya sudi	kg4
+repubilika ya afrika ngele	kg3
+repubilika ya kongo	kg4
+repubilika ya kongo demokratiki	kg4
+repubilika ya kongo ya dimokalasi	kg4
+republega de artsaj	vec3
+republic	en46 tl33 cs31 hu28 sk25 is25 pl25 nl24 hi23 mk23 vi23 id22 ms22 sco4
+republic de congo	ie4
+republic finland	pdc4
+republic o airlan	sco4
+republic o airlann	sco4
+republic o artsakh	sco4
+republic o cheenae	sco4
+republic o cote d'ivoire	sco3
+republic o ireland	sco4
+republic o ivory coast	sco4
+republic o korea	sco4
+republic o macedonie	sco4
+republic o the congo	sco4
+republic of artsakh	bi4
+republic of china	hif4 pam4
+republic of ireland	pam4
+republic of macedonia	pam4
+republic of moldova	pam4
+republic of the congo	pam4 ts4
+republica	ro52 ca41 es39 pt38 gl22 an4 co4 ia4 lld4 oc4 rm4 vec4 ast3 mwl3
+republica africa de sud	ro12
+republica african central	ia4
+republica arab d'egipte	ca3
+republica araba egipt	ro3
+republica araba saharawi democratica	pms3
+republica arabe d'echipto	an4
+republica arabe d'exipto	ast3
+republica arabe de egipto	es3
+republica arabe de exipto	gl22
+republica arabe do egipto	pt3
+republica arabe do egito	pt3
+republica arabe siria	es3
+republica arabia d'egipte	oc3
+republica arbinishia	rup4
+republica argelina democratica y popular	es3
+republica artah	ro3
+republica bananeira	gl22 pt3
+republica bananera	es3 ca3
+republica bananiera	ro3
+republica bolivariana de venezuela	es3
+republica capului verde	ro12
+republica ceca	co4 vec4 pms3
+republica cecca	co4
+republica ceha	ro3
+republica centrafrican a	pms3
+republica centrafricana	ro3 lmo3
+republica centrafriquena	frp3
+republica centralafricana	rm4
+republica centreafricana	ca3
+republica centro africana	pt3 seh3
+republica centroafrican	ia4
+republica centroafricana	gl22 es3 ast3
+republica chec	ia4
+republica checa	gl22 an4 es3 pt3 ast3 oc3
+republica chineza	ro3
+republica coasta de fildes	ro3
+republica congo	ro12
+republica corea	rm4
+republica coreea	ro12
+republica croatia	ro3
+republica d'altai	ast3
+republica d'armenia	an3
+republica d'artsakh	an4 ca3 sc3
+republica d'eslovenia	ca3
+republica d'indonesia	ca3
+republica d'irlanda	co4 ca3 an3 ast3
+republica d'o congo	an3
+republica da africa do sul	pt3
+republica da albania	pt3
+republica da armenia	pt3
+republica da china	gl22 pt3
+republica da coreia	pt3
+republica da costa do marfim	pt3
+republica da croacia	pt3
+republica da eslovenia	pt3
+republica da finlandia	pt3
+republica da guine	pt3
+republica da guine equatorial	pt3
+republica da india	gl22 pt3
+republica da indonesia	pt3
+republica da irlanda	pt3
+republica da islandia	pt3
+republica da l'irlanda	rm3
+republica da macedonia	pt3
+republica das bananas	pt3
+republica das ilhas marshall	pt3
+republica de albania	es3
+republica de altai	es3
+republica de armenia	es3
+republica de artsaj	es3
+republica de artsakh	gl22 ia4
+republica de artsaque	pt3
+republica de azerbaiyan	es3
+republica de benin	gl22
+republica de botswana	es3
+republica de burundi	es3
+republica de cabo verde	es3
+republica de china	gl22 an4 ia4 oc4 es3 ast3
+republica de chipre	es3
+republica de ch·ina	frp4
+republica de cina	vec4
+republica de colombia	es3
+republica de congo	oc3
+republica de corea	gl22 es3 ca3 an3 ast3 oc3 sc3
+republica de costa d'ivori	ca3
+republica de costa de marfil	es3
+republica de costa rica	es3
+republica de cote d'ivoire	es3
+republica de croacia	gl22 es3 ca3
+republica de eslovenia	gl22 es3
+republica de finlandia	gl22 es3 ca3
+republica de gambia	es3
+republica de guatemala	es3
+republica de guinea	es3 ca3
+republica de guinea bissau	es3
+republica de guinea ecuatorial	es3
+republica de guyana	es3
+republica de honduras	es3
+republica de indonesia	gl22 es3
+republica de irak	es3
+republica de iraq	gl22
+republica de irlanda	gl22 ia4 es3
+republica de kiribati	gl22
+republica de l'altai	ca3
+republica de l'india	ca3
+republica de l'iraq	ca3
+republica de la costa d'ivori	ca3
+republica de la india	es3
+republica de la xina	ca3
+republica de liberia	es3
+republica de macedonia	gl22 vec4 es3 ca3
+republica de macedonie	frp3
+republica de madagascar	pt3
+republica de malawi	es3
+republica de maldivas	es3
+republica de moldabia	an4
+republica de moldavia	ca3
+republica de namibia	es3
+republica de nicaragua	es3
+republica de panama	es3
+republica de rwanda	es3
+republica de san marin	vec3
+republica de san marino	es3
+republica de serbia	es3
+republica de sierra leona	es3
+republica de singapur	gl22 es3 ca3
+republica de singapura	pt3
+republica de sud africa	ca3
+republica de sudafrica	es3
+republica de surafrica	gl22
+republica de suriname	es3
+republica de tayikistan	es3
+republica de tunez	es3
+republica de tzina	sc3
+republica de uganda	es3
+republica de uzbekistan	es3
+republica de vanuatu	es3
+republica de weimar	es3 pt3
+republica de xina	ca3
+republica de zambia	es3
+republica del congo	ia4 vec4 es3 ca3 oc3
+republica del ecuador	es3
+republica del paraguay	es3
+republica del peru	es3
+republica del senegal	es3
+republica democrata congo	ro3
+republica democrata germana	ro3
+republica democrata populara laos	ro3
+republica democratic del congo	ia4
+republica democratica alema	pt3
+republica democratica alemana	es3
+republica democratica d'el congu	ast3
+republica democratica d'o congo	an3
+republica democratica dal congo	rm4
+republica democratica de congo	oc3
+republica democratica de timor leste	es3 pt3
+republica democratica del congo	vec4 es3 ca3 ast3 oc3 pms3
+republica democratica do congo	gl22 pt3
+republica democratica federal do nepal	pt3
+republica democratica popular da coreia	pt3
+republica democratica popular do laos	pt3
+republica democratica popular lao	es3
+republica demucratica del congo	lmo3
+republica di china	co4
+republica di cina	co4
+republica di corea	co4
+republica di u sudafrica	co4
+republica dla cin a	pms3
+republica do congo	pt3
+republica do gana	pt3
+republica do haiti	pt3
+republica do iraque	pt3
+republica do peru	pt3
+republica do quenia	pt3
+republica domeniquena	frp3
+republica dominican	ia4
+republica dominican a	pms3
+republica dominicana	gl22 an4 oc4 rm4 es3 pt3 ro3 ca3 ast3 seh3 vec3
+republica dos camaroes	pt3 seh3
+republica du congo	frp3
+republica ed san marin	pms3
+republica eslovaca	es3
+republica ex iugoslava ali machedonia	rup3
+republica federal d'alemanya	ca3
+republica federal da alemanha	pt3
+republica federal de alemana	gl22
+republica federal de alemania	es3
+republica federal de nigeria	es3
+republica federal democratica de nepal	es3
+republica federal socialista de yugoslavia	es3
+republica federala democrata nepal	ro3
+republica federala democratica nepal	ro3
+republica federala germania	ro3
+republica federale di germania	co4
+republica federale di ghjermania	co4
+republica finlanda	ro12
+republica india	ro12
+republica indonezia	ro12
+republica irak	ro12
+republica irlanda	ro12
+republica islamica de iran	gl22 es3
+republica islamica de l'iran	ca3
+republica islamica de mauritania	es3
+republica islamica de paquistan	ast3
+republica islamica de s'iran	sc3
+republica islamica del afganistan	es3
+republica islamica del pakistan	es3 ca3
+republica islamica do ira	pt3
+republica islamica do irao	pt3
+republica islamica do pakistan	gl22
+republica islamica do paquistao	pt3
+republica islamica iran	ro3
+republica islamica pakistan	ro3
+republica italiana	es3
+republica kirghiz	ia4
+republica macedonia	ro12
+republica machedonia	rup4
+republica mexicana	es3
+republica ning china	pam4
+republica oriental del uruguay	es3
+republica parlamentar	vec3
+republica popular	es3 pt3
+republica popular china	es3 ast3
+republica popular da china	gl22 pt3
+republica popular de bangladesh	es3
+republica popular de china	ia4 es3
+republica popular de korea	ia4
+republica popular de la xina	ca3
+republica popular de mongolia	es3
+republica popular del congo	es3
+republica popular democratica de corea	es3 ca3
+republica popular do bangladexe	pt3
+republica populara	ro3
+republica populara bangladesh	ro3
+republica populara chineza	ro3
+republica populara de china	oc4
+republica populara democratica a coreei	ro3
+republica populera de ch·ina	frp4
+republica portugheza	ro3
+republica portuguesa	gl22 es3 pt3 ca3
+republica servia	pt3
+republica servia da bosnia	pt3
+republica singapore	ro12
+republica slovenia	ro12
+republica socialista de vietnam	gl22 oc4 es3
+republica socialista del vietnam	ca3
+republica socialista do vietna	pt3
+republica socialista do vietname	pt3
+republica socialista federada sovietica de russia	ca3
+republica socialista federativa da iugoslavia	pt3
+republica socialista federativa da jugoslavia	pt3
+republica socialista federativa iugoslavia	ro3
+republica socialista federativa sovietica da russia	pt3
+republica socialista federativa sovietica de rusia	es3 ast3
+republica socialista federativa sovietica rusa	gl22
+republica socialista sovietica d'ucraina	ca3 ast3 oc3
+republica socialista sovietica da ucrania	pt3
+republica socialista sovietica de ucraina	gl22
+republica socialista sovietica ucraniana	es3
+republica socialista vietnam	ro3
+republica somali	es3
+republica sovietica federativa socialista rusa	ro3
+republica sovietica socialista ucraineana	ro3
+republica srpska	es3 pt3 pms3
+republica surafricana	ast3
+republica tchec	ia4 ie4
+republica tcheca	pt3 seh3
+republica tch·eca	frp4
+republica tscheca	rm4
+republica txeca	ca3
+republica xunida de tanzania	ast3
+republica zentroafricana	an4
+republica zsentrafricana	vec4
+republicain	fr29
+republicaine	fr26
+republicaines	fr11
+republicains	fr19
+republican	en47 ro29
+republicana	es38 pt36 ca33
+republicanas	es22
+republicanes	ca26
+republicanism	en27 ro12
+republicanisme	ca33 fr13
+republicanismo	gl35 es29 pt26 an4
+republicanismus	la35
+republicano	es40 pt39
+republicanos	es30 pt27
+republicans	en45 ca32
+republicar	es26
+republicas	es13 pt10
+republicata	ro13
+republice	cs42 pl32
+republiche	fur4
+republiche ceche	fur4
+republiche centri africane	fur4
+republiche democratiche dal congo	fur4
+republiche dominicane	fur4
+republici	ro26
+republicii	ro40
+republick	sco4
+republico	oc3
+republicque	frm4
+republiek	nl47 af35 nds4 pea4 srn4 vls4
+republiek artsach	af35 nl12
+republiek china	nl12 li4 nds4
+republiek congo	nl12
+republiek cote d'ivoire	nl3
+republiek cuba	nl12
+republiek die kongo	af35
+republiek finland	nl12
+republiek ierland	af35 nl12
+republiek ijsland	nl12
+republiek india	nl12
+republiek indonesie	nl3
+republiek irak	nl12
+republiek ivoorkust	nl12
+republiek kongo	nds4
+republiek korea	af35 nl12 nds4
+republiek kroatie	nl3
+republiek macedonie	nl3
+republiek madagaskar	nl12
+republiek makedonien	nds4
+republiek peru	nl12
+republiek singapore	nl12
+republiek sjina	af35
+republiek slovenie	nl3
+republiek van die kongo	af35
+republiek van ierland	af35
+republiek van korea	af35
+republiek van masedonie	af22
+republiek van sjina	af35
+republiek van suid afrika	af22
+republiek van weimar	nl12
+republiek zuid afrika	nl3
+republier	fr26
+republiik	frr4
+republiik arzach	frr4
+republiik korea	frr4
+republik	id48 de46 ms41 da37 sv34 sl26 ku22 bar4 br4 nds4 stq4 gsw4 jv3 vo3
+republik afrika kidul	jv4
+republik afrika selatan	id12 ms12
+republik afrika tengah	id12 ms12 jv4
+republik afrika teungoh	ace4
+republik albanien	de12
+republik altai	de12
+republik angola	de12
+republik aod an olifant	br4
+republik aquatorialguinea	de3
+republik ar bananez	br4
+republik arab mesir	id12 ms12
+republik armenien	de12
+republik artsac'h	br4
+republik artsach	nds4
+republik artsakh	id12 ms12 min4
+republik arzach	de12
+republik bekas yugoslavia macedonia	ms12
+republik bilong china	tpi4
+republik bilong koria	tpi4
+republik bolivien	de12
+republik botsuana	de12
+republik bu cek	wo4
+republik bu ciin	wo4
+republik bu koore	wo4
+republik bu siin	wo4
+republik ceko	id12
+republik china	de12 ms12 bar4 jv4 gsw4
+republik cina	id12 jv3
+republik congo	ms12 na4
+republik costa rica	br4
+republik cote d'ivoire	de3 br3 lb3
+republik czech	ms12
+republik czechia	na4
+republik demokratel ha poblel korea	br4
+republik demokratel kongo	br4
+republik demokratik congo	ms12
+republik demokratik jerman	id12
+republik demokratik kongo	id12
+republik demokratik rakyat korea	ms12
+republik demokratik rakyat lao	ms12
+republik der philippinen	de12
+republik dhemokratis kongo	jv3
+republik dominica	ms12 na4
+republik dominika	id12 ms12
+republik dominikan	br4
+republik dominikee	wo4
+republik dschibuti	de12
+republik ecuador	br4
+republik el salvador	de12
+republik elfebeekust	lb3
+republik elfenbeinkuste	de3
+republik engame congo	na4
+republik engame korea	na4
+republik federal jerman	id12
+republik finnland	de12
+republik gambia	br4
+republik ghana	de12
+republik ginea	br4
+republik guatemala	br4
+republik guinea	de12
+republik guyana	br4
+republik haiti	de12 br4
+republik india	id12 ms12
+republik indien	de12
+republik indonesia	id12 ms12 su3
+republik indonesien	de12
+republik inizi fidji	br4
+republik irak	de12
+republik ireland	ms12 na4
+republik irland	de12 bar4 nds4 lb4
+republik irlandia	id12
+republik islam iran	id12 ms12
+republik islamek pakistan	br4
+republik island	de12
+republik iwerzhon	br4
+republik kamerun	de12
+republik keffrysek almayn	kw4
+republik kenia	de12
+republik kina	bar4
+republik kiprenez	br4
+republik kolombia	br4
+republik kolumbien	de12
+republik kongo	de12 id12 br4 jv4 nds4
+republik korea	de12 id12 ms12 bar4 br4 lb4 min4 srn4 ban3 jv3 su3
+republik koreea	gsw4
+republik kreizafrikan	br4
+republik kroatien	de12
+republik kuba	de12
+republik liban	br4
+republik makedonia	jv4
+republik makedonia bekas yugoslavia	id12
+republik makedonien	gsw4
+republik malawi	br4
+republik maldivez	br4
+republik malediven	de12
+republik mali	br4
+republik marshallinseln	de12
+republik mazedonien	de12
+republik moldau	de12 gsw4
+republik nicaragua	de12
+republik niger	de12 nds4
+republik panama	de12
+republik paraguay	de12
+republik perou	br4
+republik persekutuan jerman	ms12
+republik peru	de12
+republik pisang	id12 ms12
+republik poblel ha demokratel korea	br4
+republik popileer demokaraatik bu laawos	wo4
+republik rakyat	id12 ms12
+republik rakyat china	ms12
+republik rakyat cina	jv4
+republik rakyat demokratik korea	id12
+republik rakyat tiongkok	id12
+republik sechelez	br4
+republik senegal	de12
+republik singapur	de12
+republik singapura	id12 ms12
+republik slowenien	de12
+republik sokialour viet nam	br4
+republik sosialis federasi soviet rusia	id12
+republik sosialis persekutuan soviet rusia	ms12
+republik sosialis uni soviet	id12
+republik suafrika	br4
+republik sudafrika	de3
+republik tchek	br4
+republik tiongkok	id12
+republik togo	de12
+republik tschad	de12
+republik tsiene	na4
+republik turkei	de3
+republik uganda	de12
+republik vietnam	de12
+republik zypern	de12
+republika	sr50 hr50 bs50 cs49 sk47 tl46 sl44 pl44 lv42 rw35 id27 ms25 lad4 dsb4
+republika albanii	pl12
+republika albanija	sl12
+republika altaju	pl3
+republika arcach	pl12 cs12 hsb4
+republika arcah	sr12 hr12 bs12 sl12
+republika argentynska	pl3
+republika armenii	pl12
+republika artsakh	sr12 hr12 bs12
+republika austrii	pl12
+republika bananowa	pl12
+republika ceke	sq22
+republika chinska	pl3
+republika chinskeje	dsb4
+republika chinsko	szl3
+republika chorwacji	pl12
+republika czeka	war4
+republika czeska	pl12
+republika demokratike e gjermanis	sq35
+republika demokratike e kongos	sq35
+republika di china	pap4
+republika di kongu	kea4
+republika di korea	pap3
+republika dimokratika di kongu	kea4
+republika domenikane	sq35
+republika dominikana	kea3
+republika dominikane	sq35
+republika dominikanska	pl3
+republika e afrikes qendrore	sq22
+republika e afrikes se jugut	sq22
+republika e arcahut	sq35
+republika e bananeve	sq35
+republika e indise	sq22
+republika e irlandes	sq22
+republika e kongos	sq35
+republika e korese	sq22
+republika federale e gjermanise	sq22
+republika federalna niemiec	pl12
+republika federalno mjymjcuw	szl3
+republika finlandii	pl12
+republika finska	sr12 hr12 bs12 sl12
+republika han irlandia	war4
+republika han korea	war4
+republika han masedonya	war4
+republika hrvaska	sl3
+republika hrvatska	sr12 hr12 bs12
+republika indii	pl12
+republika indija	sr12 hr12 bs12 sl12
+republika indonezija	sr12 hr12 bs12 sl12
+republika indonezji	pl12
+republika irak	sr12 hr12 bs12 sl12
+republika iraku	pl12
+republika irland	rmy4
+republika irlandii	pl12
+republika irska	sr12 hr12 bs12 sl12
+republika islamike e iranit	sq35
+republika islamike e pakistanit	sq35
+republika juzna afrika	sr3 hr3 bs3 sl3
+republika kina	sr12 hr12 bs12
+republika kineze	sq35
+republika kitajska	sl12
+republika konga	pl12
+republika kongo	cs12 sr12 hr12 bs12 sl12
+republika korei	pl12
+republika koreja	sr12 hr12 bs12 sl12
+republika koreji	csb3
+republika ludowa	pl12
+republika macedonii	pl12
+republika makedonie	cs12
+republika makedonija	sr12 hr12 bs12
+republika makedoniya	rmy4
+republika makedonska	hsb4
+republika marshallove ostrovy	sk12
+republika ng artsakh	tl12
+republika ng congo	tl12
+republika ng gitnang aprika	tl12
+republika ng ireland	tl12
+republika ng irlanda	tl12
+republika ng konggo	tl12
+republika ng pinlandya	tl12
+republika ng timog aprika	tl12
+republika ng tsina	tl12
+republika nin artsakh	bcl4
+republika ning central aprika	pam4
+republika ning ireland	pam4
+republika ning irlanda	pam4
+republika ning kongo	pam4
+republika ning pinlandya	pam4
+republika ning tseka	pam4
+republika ning tsina	pam4
+republika poludniowej afryki	pl3
+republika popullore demokratike e korese	sq22
+republika popullore e bangladeshit	sq35
+republika popullore e kines	sq22
+republika portugalska	pl12
+republika rovnikova guinea	sk3
+republika rzymska	pl12
+republika sa korea	ceb4
+republika sa tsina	ceb4
+republika sentru afrikanu	kea3
+republika singapur	sr12 hr12 bs12 sl12
+republika singapuru	pl12
+republika slovenija	sr12 hr12 bs12 sl12
+republika slovinsko	cs12
+republika slowenii	pl3
+republika socialiste e vietnamit	sq35
+republika socialiste federale sovjetike e rusise	sq22
+republika socialiste sovjetike e ukraines	sq22
+republika srbska	sl12 cs3 sk3
+republika srodkowoafrykanska	pl3
+republika srpska	de12 sr12 hr12 bs12 ia4
+republika ti artsakh	ilo4
+republika ti korea	ilo4
+republika tunis	bs12
+republika txeka	kea4
+republika weimarska	pl12
+republika xeka	tet3
+republika zielonego przyladka	pl3
+republikaan	et35
+republikaani	fi33
+republikaanien	fi27
+republikaanit	fi26
+republikai	lv25
+republikan	sv33 ms21 cs16 vo3
+republikan dominiganik	vo3
+republikana	is12
+republikanar	is11 nn4
+republikaner	de39 no31 sv24 da22
+republikanere	da24 no22
+republikanerin	de26
+republikanerna	sv25
+republikanerne	no26 da22
+republikang	tl27
+republikang arabo ng ehipto	tl12
+republikang bayan	tl12
+republikang bayan ng tsina	tl12
+republikang dominikano	tl12
+republikang pederal ng alemanya	tl12
+republikang popular ng tsina	tl12
+republikang portuges	tl12
+republikang romano	tl12
+republikang tseko	tl12
+republikani	cs12
+republikanie	pl26
+republikanin	pl26
+republikanisch	de26
+republikanische	de23
+republikanischen	de24
+republikanism	sv26
+republikanisme	no26 id12 nl12 ms12 da12 nn4
+republikanismi	fi12
+republikanismo	tl12
+republikanismus	de26 cs12
+republikanizam	sr12 hr12 bs12
+republikanizm	pl26
+republikanizmus	hu12 sk12
+republikanka	pl26
+republikano	tl23
+republikanska	sv23
+republikanske	da24 no23
+republikanstvi	cs13
+republikanstvo	sr12 hr12 bs12 sk3
+republikanus	hu17
+republikanusok	hu11
+republikas	lv41
+republike	sl44 sk37 sq22 pl13 wa4
+republike de china	nov4
+republike de irlande	nov4
+republike democratike do congo	wa4
+republike ed coree	pcd3
+republike popullore	sq22
+republikein	nl31
+republikeinen	nl27
+republikeinse	nl38
+republiken	sv28
+republiken artsach	sv12
+republiken finland	sv12
+republiken indien	sv12
+republiken indonesien	sv12
+republiken irak	sv12
+republiken irland	sv12
+republiken kina	sv12
+republiken kongo	sv12
+republiken korea	sv12
+republiken kroatien	sv12
+republiken portugal	sv12
+republiken singapore	sv12
+republiken slovenien	sv12
+republiken sydafrika	sv12
+republiki	pl37 sl37
+republiki ya ekwateli	ln3
+republiki ya kongo	ln3
+republiki ya kongo demokratiki	ln3
+republiki ya kɔngɔ	ln4
+republiki ya kɔngɔ demokratiki	ln4
+republikim	vo3
+republikismo	io4
+republikj	pdt4
+republikk	no36 nn4
+republikka domenikana	mt35
+republikken	da27 no26
+republikken adygeja	da12
+republikken aekvatorialguinea	da3
+republikken albanien	da12
+republikken altaj	da12
+republikken artsakh	no12 da12
+republikken congo	da12
+republikken elfenbenskysten	da12
+republikken finland	no12 da12 nn4
+republikken india	no12
+republikken indien	da12
+republikken indonesia	no12 nn4
+republikken indonesien	da12
+republikken irak	no12 da12 nn4
+republikken irland	no12 da12 nn4
+republikken kina	no12 da12 nn4
+republikken kiribati	da12
+republikken kongo	no12 nn4
+republikken korea	no12 da12
+republikken kroatia	no12 nn4
+republikken kroatien	da12
+republikken kypros	nn4
+republikken makedonia	no12 nn4
+republikken marshalloerne	da3
+republikken portugal	no12 nn4
+republikken singapore	no12 da12 nn4
+republikken slovenia	no12 nn4
+republikken slovenien	da12
+republikken sor afrika	no3 nn3
+republikken sydafrika	da12
+republikki	kl4
+republiko	sl33 io4
+republiko arcah	io4
+republiko di chinia	io4
+republiko di irlando	io4
+republiko di korea	io4
+republiko di sudafrika	io4
+republiko kongo	io4
+republiko socialista sovietiana di ukraina	io4
+republikou	cs30 sk29
+republiku	cs35 lv31 sk31
+republiky	sk45 cs42
+republique	fr38 frm4
+republique algerienne democratique et populaire	fr3
+republique arabe d'egypte	fr3
+republique arabe syrienne	fr3
+republique bananiere	fr3
+republique bolivarienne du venezuela	fr3
+republique centrafricaine	fr3
+republique d'afrique du sud	fr3
+republique d'albanie	fr3
+republique d'angola	fr3
+republique d'armenie	fr3
+republique d'artsakh	fr3
+republique d'autriche	fr3
+republique d'azerbaidjan	fr3
+republique d'el salvador	fr3
+republique d'indonesie	fr3
+republique d'irak	fr3
+republique d'iraq	fr3
+republique d'irlande	fr3
+republique d'islande	fr3
+republique d'ouzbekistan	fr3
+republique de bulgarie	fr3
+republique de chine	fr3
+republique de chypre	fr3
+republique de colombie	fr3
+republique de coree	fr3
+republique de cote d'ivoire	fr3
+republique de croatie	fr3
+republique de djibouti	fr3
+republique de finlande	fr3
+republique de gambie	fr3
+republique de guinee	fr3
+republique de guinee bissau	fr3
+republique de guinee equatoriale	fr3
+republique de l'equateur	fr3
+republique de l'inde	fr3
+republique de l'ouganda	fr3
+republique de moldova	fr3
+republique de namibie	fr3
+republique de pologne	fr3
+republique de saint marin	fr3
+republique de serbie	fr3
+republique de sierra leone	fr3
+republique de singapour	fr3
+republique de slovenie	fr3
+republique de turquie	fr3
+republique de vanuatu	fr3
+republique de venise	vec3
+republique de weimar	fr3
+republique de zambie	fr3
+republique democratique allemande	fr3
+republique democratique du congo	fr3
+republique democratique du timor leste	fr3
+republique democratique du timor oriental	fr3
+republique democratique populaire lao	fr3
+republique des iles fidji	fr3
+republique des maldives	fr3
+republique des philippines	fr3
+republique dominicaine	fr3 ewo3
+republique du botswana	fr3
+republique du burundi	fr3
+republique du congo	fr3
+republique du costa rica	fr3
+republique du guatemala	fr3
+republique du guyana	fr3
+republique du honduras	fr3
+republique du kenya	fr3
+republique du liberia	fr3
+republique du malawi	fr3
+republique du mozambique	fr3
+republique du nicaragua	fr3
+republique du niger	fr3
+republique du panama	fr3
+republique du paraguay	fr3
+republique du perou	fr3
+republique du rwanda	fr3
+republique du senegal	fr3
+republique du suriname	fr3
+republique du tadjikistan	fr3
+republique ed chine	pcd3
+republique federale d'allemagne	fr3
+republique federale du nigeria	fr3
+republique federative socialiste de yougoslavie	fr3
+republique francaise	fr3
+republique hellenique	fr3
+republique islamique d'afghanistan	fr3
+republique islamique d'iran	fr3
+republique islamique de mauritanie	fr3
+republique islamique du pakistan	fr3
+republique italienne	fr3
+republique kirghize	fr3
+republique libanaise	fr3
+republique orientale de l'uruguay	fr3
+republique populaire	fr3
+republique populaire de chine	fr3
+republique populaire democratique de coree	fr3
+republique populaire du bangladesh	fr3
+republique portugaise	fr3
+republique serbe de bosnie	fr3
+republique slovaque	fr3
+republique socialiste du viet nam	fr3
+republique socialiste federative sovietique de russie	fr3
+republique socialiste sovietique d'ukraine	fr3
+republique tcheque	fr3
+republique turque	fr3
+republique unie de tanzanie	fr3
+republiques	ca13 fr11
+republiski	sl12
+republka socialiste federative e jugosllavise	sq22
+republyique	nrf3
+republyique centrafritchaine	nrf3
+republyique d'irlande	xno3 nrf3
+republyique de chinne	nrf3
+republyique de coree	nrf3
+republyique democratique du congo	nrf3
+republyique dominnicaine	nrf3
+republyique du peupl'ye d'la chinne	xno3 nrf3
+republyique tcheque	xno3 nrf3
+republyk	fy4
+republyk artsach	fy4
+republyk ierlan	fy3
+republyk ivoorkus	af35
+republyk korea	fy3
+republyk masedoanje	fy4
+republyk sina	fy4
+repubrica	ext3 lij3 sc3
+repubrica arabi de egitu	ext3
+repubrica ceca	lij3
+repubrica de china	ext3
+repubrica de corea	ext3
+repubrica de irlanda	sc3
+repubrica islamica de s'iran	sc3
+repubulika	rw35
+repubulika iharanira demokarasi ya kongo	rn4
+repubulika ya ceke	rn4
+repubulika ya dominika	rn4
+repubulika ya santarafurika	rn4
+repudiacion	es13
+repudiar	es30 io4
+repudiatio	la35
+repudiation	en26 fr13
+repudio	es36 pt12
+repudium	la35
+repuellasco	la35
+repuerasco	la35
+repuesto	es35
+repuestos	es26
+repugnance	fr13
+repugnancia	es29 pt14
+repugnant	ca38 en29 frm4 oc4 fro4
+repugnanta	io4
+repugnante	es36 gl35 pt33
+repugnantia	la35
+repugnar	es26 io4
+repugnesar	io4
+repugneso	io4
+repugno	la35 io4
+repuh	sr12 hr12 bs12
+repujado	es26
+repujar	es12
+repul	hu29
+repul az ido	hu3
+repules	hu27
+repulesi	hu15
+repulest	hu11
+repulestan	hu3
+repulgo	es12
+repullo	es26
+repulnek	hu13
+repulni	hu15
+repulo	hu31
+repulo cseszealj	hu3
+repulogep	hu28
+repulogep anyahajo	hu3
+repulogep hordozo	hu3
+repulogep mod	hu3
+repulogepek	hu16
+repulogepet	hu11
+repulogeptorzs	hu3
+repulohal	hu3
+repulojarat	hu3
+repulojegy	hu3
+repulok	hu12
+repulokutya	hu3
+repulon	hu15
+repuloszazad	hu3
+repuloszonyeg	hu3
+repuloter	hu29
+repuloteren	hu16
+repuloterre	hu14
+repulovel	hu11
+repulsa	la35 ca33 es28
+repulsao	pt13
+repulsie	ro12
+repulsif	fr13
+repulsio	fi12
+repulsion	en26 gl22 es17 pms4
+repulsione	it30
+repulsiu	ca26
+repulsivo	es28 pt28
+repult	hu17
+repunante	ast4
+repuntar	es26
+repunte	es30
+repunu	ast4
+repupirita o korea	mi3
+repuq	sq35
+reput	ms28
+reputabel	de12
+reputabil	ro12
+reputable	en34 es12
+reputacao	pt30
+reputace	cs32
+reputaci	cs26
+reputacia	sk18
+reputacija	lt38 sr36 hr36 bs36 lv27
+reputacijos	lt29
+reputaciju	lv20
+reputacio	eo35 ca30
+reputacion	sq35 es29 gl22
+reputaciu	sk13
+reputacja	pl34
+reputacje	pl15
+reputacji	pl25
+reputado	es29
+reputare	it26
+reputasi	ms43 id43
+reputasinya	id26 ms23
+reputasiya	tk22
+reputassion	pms4
+reputasyon	tl42 tr3
+reputatia	ro17
+reputatie	nl43 ro26
+reputatie de	nl12
+reputation	en45 de34 fr32 frm4
+reputatsioon	et35
+reputatsiya	uz35
+reputazione	it42
+repute	en26 fr16
+reputee	fr14
+reputees	fr9
+reputes	fr13
+reputeso	io4
+reputierlich	de12
+reputo	la35 it24
+reputtaa	fi27
+repuvlika	lad3
+repuvlika araba de ayifto	lad3
+repuvlika de artsah	lad4
+repuvlika de kina	lad4
+repuvlika kipriyota	lad4
+repuvlika popular de kina	lad4
+repuvlika popular demokratika de korea	lad4
+repwan	zza4
+repwodiksyon seksyel	ht3
+repy	cs14
+ru:k8	mww4
+ta꞉gil	was4
+ta꞉q'	hup4
+ta꞉wit	moh4
+tho	is49 en44 vi41 ms27 tl24 no24 hak22 ko12 taa4 gml4 lus4 sat4 sco4 txg4
+tho ad	is3
+tho am	vi3
+tho anh	vi3
+tho bac	vi3
+tho ca	vi3
+tho cam	vi3
+tho canh	vi3
+tho cat toc	vi3
+tho coc	vi3
+tho con	vi3
+tho cu	vi3
+tho dai	vi3
+tho dan	vi3
+tho dan chau my	vi3
+tho det	vi3
+tho dien	vi3
+tho dien tu	vi3
+tho dong giay	vi3
+tho duc hon	vi3
+tho duong	vi3
+tho gom	vi3
+tho han	vi3
+tho hao	vi3
+tho ho	vi3
+tho lam banh	vi3
+tho lan	vi3
+tho lau	vi3
+tho lo	vi3
+tho may	vi3
+tho menh	vi3
+tho mo	vi3
+tho moc	vi3
+tho ne	vi3
+tho ngau tuong	vi3
+tho nghi	vi3
+tho ngoc	vi3
+tho ngu	vi3
+tho ngu hoc	vi3
+tho nhi ki	vi3
+tho nhi ky	vi3
+tho nhiep anh	vi3
+tho nhuong hoc	vi3
+tho o	vi3
+tho ren	vi3
+tho rung	vi3
+tho san	vi3
+tho san anh	vi3
+tho son	vi3
+tho sua dien	vi3
+tho sua ong khoa	vi3
+tho sua ong nuoc	vi3
+tho ta	vi3
+tho than	vi3
+tho thiec	vi3
+tho tinh	vi3
+tho tuong trung	vi3
+tho vang	vi3
+tho xay	vi3
+tho'	lsi3
+tho:thel	hur3
+thoa	vi40
+thoa dang	vi3
+thoa hiep	vi3
+thoa man	vi3
+thoa thuan bao mat thong tin	vi3
+thoa thuat bao mat thong tin	vi3
+thoai	vi42 nem4
+thoai chi	vi3
+thoai hoa khop	vi3
+thoai mai	vi3
+thoai vi	vi3
+thoang	vi32
+thoat	vi40
+thoat an thoat hien	vi3
+thoat hoi nuoc	vi3
+thoat nan	vi3
+thoat nhin	vi3
+thoat than	vi3
+thoat vi	vi3
+thoat y vu	vi3
+thobeka	xh35
+thobela	xh35
+thobolo	nmn3
+thoc	vi25 lnj4
+thoc let	vi3
+thoc mach	vi3
+thoch	mtq3
+thocht	sco4
+thochte	ofs4
+thoda m omudi theyi	xtc3
+thoden	ang3
+thogersen	da9
+thogh	enm4
+thoght	enm4
+thoglaar	yap4
+thogn	is25 non3
+thogn er gulls igildi	is3
+thogo	nd4
+thogora	ki4
+thogull	is3 non3
+thoh	kix3
+thoh ie	kix3
+thohchuh	kix3
+thohir	id24
+thohlouh	kix3
+thohlukhua	kix3
+thohsha	kix3
+thoht	ang3
+thoi	vi50 bar4 tyz4 jra3 kix3
+thoi bao	vi3
+thoi binh	vi3
+thoi chien	vi3
+thoi chung	vi3
+thoi co	vi3
+thoi dai	vi3
+thoi dai do da	vi3
+thoi dai do da cu	vi3
+thoi dai do da moi	vi3
+thoi dai do dong	vi3
+thoi dai do sat	vi3
+thoi dai quan phiet	vi3
+thoi doi	vi3
+thoi gian	vi3
+thoi gian bieu	vi3
+thoi gian cach ly	vi3
+thoi gian kiem dich	vi3
+thoi gian la tien bac	vi3
+thoi gian qua mau	vi3
+thoi gian se chua lanh moi vet thuong	vi3
+thoi gian thuc	vi3
+thoi gio tham thoat thoi dua	vi3
+thoi han	vi3
+thoi hoang kim	vi3
+thoi khac bieu	vi3
+thoi khoa bieu	vi3
+thoi ki	vi3
+thoi ky	vi3
+thoi ky trung co	vi3
+thoi loi	vi3
+thoi luong	vi3
+thoi mien	vi3
+thoi qua khu	vi3
+thoi quen	vi3
+thoi roi, luom oi	vi3
+thoi su	vi3
+thoi tat	vi3
+thoi thieu tien	vi3
+thoi thuong	vi3
+thoi tien su	vi3
+thoi tiet	vi3
+thoi trang	vi3
+thoi van	hak22
+thoi viec	vi3
+thoihong	kix3
+thoikhua	kix3
+thoin	gv4
+thoir	gd4
+thoir air falbh	gd4
+thoir aran	gd4
+thoir bho	gd4
+thoir breith	gd4
+thoir comas do	gd4
+thoir comhairle air	gd4
+thoir comhairle do	gd4
+thoir cothrom do	gd4
+thoir dhan mhointeach	gd3
+thoir do chasan leat	gd4
+thoir eich a dh'innse gall	gd4
+thoir eirig	gd3
+thoir fiodhrach do loch abar	gd4
+thoir gearr chunntas air	gd3
+thoir ionnsaigh	gd4
+thoir seachad air mhal	gd3
+thoir suas	gd4
+thoir taing do	gd4
+thoir thairis	gd4
+thoir theas	ga35
+thoir thuaidh	ga35
+thoishoh taupuo	kix3
+thoitsi	kix3
+thok	is10 din4 lnj4 nus4 kix3
+thok balarutha	nus3
+thok betnaamni	nus4
+thok cayna	nus4
+thok dac	nus3
+thok girikni	nus4
+thok indunithiani	nus4
+thok italiani	nus3
+thok ithpaaniani	nus3
+thok ithwidicni	nus3
+thok jalabni	nus4
+thok japanni	nus4
+thok jarmani	nus4
+thok kuriani	nus4
+thok liŋlithni	nus4
+thok mayɛyni	nus4
+thok puɔtigali	nus4
+thok pɔrɔthani	nus4
+thok raciaani	nus3
+thok tayni	nus4
+thok turkicni	nus4
+thok ɣandini	nus4
+thoka	is24 pi4 lkt3 non3
+thokata	lkt3
+thokata omakha kiŋhaŋ	lkt4
+thokatakiya	lkt3
+thokeca	lkt3
+thokelawu	nd4
+thokhala	lkt3
+thoki	ote4
+thokk	is25
+thokk fyrir	is3
+thokk se	is3
+thokkabot	is20
+thokkum	is11
+thoknast	is11
+thoknunarhrifslyf	is3
+thoko	ki4
+thokoza	zu35
+thokozela	zu35
+thokozisa	zu35
+thokpua	kix3
+thoku	is14
+thokusky	is3
+thokwa	st4
+thol	is26 lnj4 zza4 mtq3
+thola	zu35 is31 st4 non3
+tholakala	zu35
+tholandi	is3
+tholdi	is11
+tholemod	ang3
+tholemodnes	ang3
+tholen	nl23
+tholfall	is3
+tholfalls	is3
+tholgaedi	is3
+tholgodur	is3
+tholi	is16
+tholian	ang3
+tholinmaedi	is21
+tholinmodur	is3
+tholir	is19
+tholle	ang3
+tholmynd	is3
+tholmynd sagna	is3
+tholon	odt4 osx4
+tholosa	pro4
+tholouh	kix3
+tholouh ie	kix3
+tholu	kix3
+tholung	ang3
+tholunyu	kix3
+tholus	la35
+tholuta	lkt3
+tholvakia	asa4
+thom	en32 vi32 is24 nl24
+thom a	ce4
+thom khwm	mww4
+thom ngon	vi3
+thoma	sq35 la35 xtc4 nr4
+thomaase	gv4
+thomalia	asa4 din4
+thomas	da50 de50 en48 no48 sv47 fr47 nl46 ms40 is38 ro37 sk37 hu37 sl36 id36
+thomas aquinas	pam4 pag4
+thomas cup	de12
+thomas southorn	de12
+thomas van aquino	nds4
+thomas wade	eo35 de12 sv12
+thomasa	sl28 sk28 pl25
+thomase	cs28
+thomasevangelium	de26
+thomassen	no21
+thomaz	pt23
+thombe	enm4
+thomme	enm4
+thompson	en43 ro30 sl30 is30 da29 ms29 sk29 hu29 nl28 ca28 tr28 id28 vi28 pt28
+thompson konepistooli	fi3
+thomsen	da32 is26 no24
+thomsens	da21
+thomson	en38 fr24 ms23 pt22 vi21
+thon	vi39 fr36 sq35 en29 no27 ko12 frm4 sco4 txg4 ace3 mtq3
+thon a nageoire jaune	fr3
+thon bon	vi3
+thon jaune	fr12
+thon rouge	fr12
+thon tay de	vi3
+thon tha	vi3
+thon thuc	vi3
+thonder	enm4
+thonder clappe	enm4
+thondh	lnj4
+thong	vi48 en32 ko12 trp4 jra3 kix3
+thong bao	vi3
+thong cam	vi3
+thong cao	vi3
+thong cao bao chi	vi3
+thong che	vi3
+thong dich vien	vi3
+thong dien hoc	vi3
+thong diep	vi3
+thong doc	vi3
+thong dung	vi3
+thong duoi ngua	vi3
+thong gia	vi3
+thong hieu	vi3
+thong ke	vi3
+thong ke dan so	vi3
+thong ke hoc	vi3
+thong le	vi3
+thong lo	vi3
+thong long	vi3
+thong luat	vi3
+thong ma vi	vi3
+thong minh	vi3
+thong nhat	vi3
+thong nhat hoa	vi3
+thong phong	vi3
+thong rung la	vi3
+thong so	vi3
+thong soai	vi3
+thong su	vi3
+thong tan xa	vi3
+thong thai	vi3
+thong thuoc	vi3
+thong thuong	vi3
+thong tin	vi3
+thong tin ben le	vi3
+thong tri	vi3
+thong tu	vi3
+thong tuc	vi3
+thong tue	vi3
+thong tuong	vi3
+thonga	nd4
+thongi	phl3
+thongie	kix3
+thongkoi ienyu	kix3
+thonier	fr26
+thonine	fr12
+thonje	tum4
+thonjeza	sq22
+thonjo	ki4
+thonmas	nrf4
+thonne	ang3
+thonokkud	is11
+thonokkur	is10
+thoo	bsk4 sco4
+thoob	mww4 hnj4
+thooj	mww4
+thool gool bu	wyb3
+thool jool	wyb3
+thoom thaub	mww4
+thoome	yol4
+thoong goo r nhee nhu	wyb3
+thoor	nus3
+thoornes	yol4
+thoortta	fit4
+thoosind	sco4
+thoot	gv4 nem4
+thop	vi19
+thopc	sq22
+thoperc	sq22
+thoqona	ay3
+thor	da41 ms39 hu39 is39 pt38 sk38 tr37 ro37 en37 de36 vi36 sl36 it35 es35
+thora	de27 nl27 fr26 is20 li4 sco4 fy4 non3
+thoracique	fr23
+thoradh	gd4
+thorae	sco4
+thorakalkota	sv12
+thorarensen	is27
+thorarinn	is21
+thorarins	is13
+thorarinsdottir	is13
+thorarinsson	is17
+thorax	la35 fr34 de30 en29 nl26 sv26 fi26
+thorax lanius	la35
+thorbergur	is11
+thorbirni	is10
+thorbjorg	is16 non3
+thorbjorn	is17 da12 no9
+thord	is13
+thordar	is17
+thordardottir	is15
+thordargledi	is3
+thordarson	is21
+thordarsonar	is14
+thordarsyni	is12
+thordi	is15
+thordis	is20
+thordisar	is11
+thordisi	is13
+thordur	is22
+thoree	gv4
+thoresen	no28
+thorey	is12
+thorf	is33 non3
+thorfgi	non3
+thorfin	is12
+thorfina	is11
+thorfinnur	is12
+thorfum	is19
+thorgeir	is19
+thorgeiri	is11
+thorgeirs	is12
+thorgeirsdottir	is12
+thorgeirsson	is13
+thorgerdar	is11
+thorgerdi	is11
+thorgerdur	is18
+thorgils	is20
+thorgrimur	is15
+thorhallsdottir	is12
+thorhallsson	is14
+thorhallur	is16
+thorhildur	is15
+thori	is14 vi12
+thorin	en26 is3
+thorir	is22
+thoris	is14
+thorisdottir	is12
+thorisson	is16
+thorium	la35 nl29 no29 en28 fr28 de27 cs26 da12 sk12 nn4 fo4 ia4 lb4 gv4
+thoriwm	cy35
+thorkel	is10
+thorkell	is20
+thorkels	is12
+thorkelsdottir	is10
+thorkelsson	is14
+thorkild	da23
+thorkildsen	no22
+thorlacius	is25
+thorlakshafnar	is12
+thorlakshofn	is15
+thorlaksmessu	is13
+thorlaksson	is14
+thorlakur	is12
+thorleifsson	is12
+thorleifur	is16
+thormar	is10
+thormodr	non3
+thormodur	is16
+thormum	is10
+thorn	en35 ms23 da22 nl22 no20 vi20 enm4 odt4 osx4 ang3 non3
+thorna	is22 non3
+thorne	en33 pt23 id22 vi21 ms21
+thornen	enm4
+thornig	ang3
+thorning	da29
+thornton	en35 is25 ro24 vi22 ms22 no21
+thorny	en29 enm4 non3
+thoro	osx4
+thoroddsen	is30
+thoroddur	is14
+thorolfs	is11
+thorolfur	is17
+thorom	aot4
+thorp	is27 en25 odt4 osx4 non3
+thorpari	is3
+thorpi	is14
+thorpid	is17
+thorpinu	is17
+thorpsbui	is3
+thorpsins	is12
+thorpum	is12
+thorr	non3
+thorra	is15 hif4
+thorrablot	is13
+thorri	is15
+thors	is27 da22
+thorsdagr	non3
+thorsday	sco4
+thorsdei	yol4
+thorsen	no23 da22
+thorshafnar	is11
+thorshane	da12
+thorshani	is3
+thorshavn	pt12 pl12 da12
+thorshofn	is26 non3
+thorshuhnchen	de3
+thorsk	is12
+thorskalysi	is3
+thorski	is12
+thorskr	non3
+thorskur	is24
+thorsmork	is14
+thorsson	is12
+thorsta	is10
+thorstein	is16
+thorsteini	is16
+thorsteinn	is25
+thorsteins	is18
+thorsteinsdottir	is17
+thorsteinsdottur	is11
+thorsteinsson	is25
+thorsteinssonar	is14
+thorsteinssyni	is11
+thorsten	de27
+thorsti	is3 non3
+thoru	is17
+thorungablomi	is3
+thorungur	is3
+thorunn	is20
+thorunnar	is11
+thorunni	is13
+thorup	da27
+thorus	la35
+thorvald	no22 is11
+thorvaldar	is12
+thorvaldi	is12
+thorvalds	is10
+thorvaldsdottir	is13
+thorvaldsen	da27
+thorvaldsens	da26
+thorvaldsson	is16
+thorvaldur	is20
+thorvardur	is13
+thoryu	qu4
+thoryum	kw4
+thos	la35 en26
+thosa	lkt3
+thosapa	lkt3
+thosape	dak3
+thosaŋ	lkt4
+those	en59 ms31 tl29 uk27 id25 bn24 no24 hi24 ko24 sv22 vi22 pt22
+thosha	kix3
+thoshi	kix3
+thost	ang3
+thot	en27 fr26 de26 it26 pl26 sv26 fi26 vi25 scn4
+thot len	vi3
+thot not	vi3
+thot'i	ote4
+thota	is18
+thoterung	ang3
+thoth	it26 nds4 is3
+thotha	xh35
+thothel	hur3
+thothor	ang3
+thoti	twf3
+thott	is41
+thotti	is28
+thottist	is14
+thottu	is18
+thottust	is12
+thotuthreyta	is3
+thou	en42 tl28 ms22 sco4 yol4 kix3 enm3
+though	en55 tl29 ms24
+thought	en56 tl28 ms28 ta28 hi26 id26 vi24 bn24 pt23 nl23 ko22
+thoughts	en48 tl25
+thoukydides	ms12 sk12 br4
+thoulouse	frm4
+thoum	sco4
+thoune	fr26
+thousand	en46 tl27 ms24 id22 vi21 sco4
+thousane	gv4
+thousant	sco4
+thousend	enm4
+thouth thudan	din3
+thov txim	mww4
+thovel	rom4 rmy4
+thoven	rmc4
+thoven tenkre	rmc3
+thovt	cs26
+thow	txg4
+thoy	ko12
+thoyela	lkt3
+thoyh	ing4 taa4
+thoyh tl'esr	taa4
+thoyoshikoa	arw4
+thozhu	njh3
+thoŋ	cng4
+thoŋba	osa4
+thoɬ	taa4
+tˈema l	chl4
+tˈena	csi4 lmw4
+tˈes nek is	chl4
+tˈeslut'iʔ	was4
+tˈew al	chl4
+tˈeypa	abz4
+tˈeʔi ʎ	chl4
+tˈeβis nek	chl4
+uyzka	szl3
+waɓɓugo	ff4
+x uleasca	ro3
+x ulescu	ro3
+xnm t:n35b	egy3
+ɣa gjɨ njɨ	txg4
+ɣa lew lhji	txg4
+ɣa lew njɨ	txg4
+ɣa lhji	txg4
+ɣa ljɨr njɨ	txg4
+ɣa njɨ lhji	txg4
+ɣa njɨ njɨ	txg4
+ɣa sja njɨ	txg4
+ɣa so njɨ	txg4
+ɣa tshjiw njɨ	txg4
+ɣa ŋwə njɨ	txg4
+ɣa •jar njɨ	txg4
+ɲoul	mns4
+ɲouʎ	mns4
+ια΄	grc4
+μετ	el28
+μετ'	el12
+μετ' επιστροφης	el12
+μετα	el62 grc4
+μετα θανατον ζωη	el12
+μετα την επομενη μερα	el12
+μετα τις επομενες μερες	el12
+μετα χαρας	el12
+μετα χριστον	el12
+μετααναλυση	el12
+μεταβαινει	el26
+μεταβαλλεται	el26
+μεταβαλλω	el12 grc4
+μεταβαση	el41
+μεταβασησ	el26
+μεταβατικη	el25
+μεταβατικο μεταλλο	el12
+μεταβατικο ρημα	el12
+μεταβατικος	el12 grc4
+μεταβατικοτητα	el12
+μεταβει	el27
+μεταβιβαση	el36
+μεταβιβασις	grc4
+μεταβλητεσ	el27
+μεταβλητη	el36
+μεταβλητη περιβαλλοντος	el12
+μεταβλητος αστερας	el12
+μεταβλητοτητα	el12
+μεταβλητων	el24
+μεταβολεσ	el30
+μεταβολευς	grc4
+μεταβολη	el31 grc4
+μεταβολησ	el26
+μεταβολικος λογισμος	el12
+μεταβολισμο	el27
+μεταβολισμος	el12
+μεταβολισμοσ	el24
+μεταβολιτης	el12
+μεταβολων	el24
+μεταγγιση	el32
+μεταγγιση αιματος	el12
+μεταγγισμος	grc4
+μεταγενεστερη	el24
+μεταγιγνωσκω	grc4
+μεταγλωσσα	el12
+μεταγλωττιζω	el12
+μεταγλωττιση	el12
+μεταγλωττιστης	el12
+μεταγραμματισμος	el12
+μεταγραφεσ	el27
+μεταγραφη	el42
+μεταγραφη στο κυριλλικο αλφαβητο	el12
+μεταγραφωμα	el12
+μεταδεδομενα	el12
+μεταδιδει	el28
+μεταδιδεται	el27
+μεταδιδονται	el24
+μεταδιδουν	el25
+μεταδιδω	el12
+μεταδιδωμι	grc4
+μεταδοθει	el25
+μεταδοσεισ	el25
+μεταδοση	el44
+μεταδοσησ	el30
+μεταδοτικη ασθενεια	el12
+μεταδοτικος	el12
+μεταδωσει	el24
+μεταθανατιος	el12
+μεταθεση	el27
+μεταθεσις	grc4
+μεταθετω	el12
+μεταιχμιακο συστημα	el12
+μεταιχμιο	el24
+μετακινειται	el26
+μετακινηθει	el27
+μετακινηθουν	el24
+μετακινησεισ	el30
+μετακινηση	el42
+μετακινησησ	el27
+μετακινουνται	el26
+μετακινω	el12
+μετακομιζει	el26
+μετακομιζω	el12 grc4
+μετακομισε	el30
+μετακομισει	el27
+μετακομισεισ	el24
+μετακομιση	el35
+μεταλ	el36
+μεταληψις	grc4
+μεταλλα	el30
+μεταλλαγμενος	el12
+μεταλλαξεισ	el24
+μεταλλαξη	el37
+μεταλλαξιγονο	el12
+μεταλλαξιογονο	el12
+μεταλλασσομαι	el12
+μεταλλαω	grc4
+μεταλλεια	el26
+μεταλλειο	el12
+μεταλλειων	el26
+μεταλλευμα	el12
+μεταλλευτης	grc4
+μεταλλευω	el12
+μεταλλια	el32
+μεταλλικα	el28
+μεταλλικεσ	el25
+μεταλλικη	el27
+μεταλλικο	el30
+μεταλλικο νερο	el12
+μεταλλικος	el12
+μεταλλικων	el24
+μεταλλιο	el46
+μεταλλο	el40
+μεταλλον	grc4
+μεταλλου	el25
+μεταλλουργια	el12
+μεταλλων	el28
+μεταλλωρυχος	el12
+μεταμελεια	el12
+μεταμελομαι	grc4
+μεταμοντερισμος	el12
+μεταμορφοω	grc4
+μεταμορφωθηκε	el24
+μεταμορφωνεται	el25
+μεταμορφωνομαι	el12
+μεταμορφωνω	el12
+μεταμορφωση	el40
+μεταμορφωσησ	el25
+μεταμορφωσιγενες πετρωμα	el12
+μεταμορφωσις	grc4
+μεταμοσχευση	el28
+μεταμωνιος	grc4
+μεταναλυση	el12
+μεταναστασις	grc4
+μεταναστεσ	el36
+μεταναστευση	el41
+μεταναστευσησ	el30
+μεταναστευτικη	el25
+μεταναστευτικο	el29
+μεταναστη	el24
+μεταναστης	el12
+μεταναστησ	el25
+μεταναστρια	el12
+μεταναστων	el35
+μετανιωνω	el36
+μετανιωσει	el25
+μετανιωσεισ	el24
+μετανοεω	grc4
+μετανοια	el34 grc4
+μετανοω	el12
+μεταξα	el28 grc4
+μεταξασ	el26
+μεταξι	el36
+μεταξονιο	el12
+μεταξοσκωληκας	el12
+μεταξυ	el57 grc4
+μεταξυ αστερων	el12
+μεταξυ σκυλλας και χαρυβδης	el12
+μεταπηδηση	el12
+μεταπολιτευση	el28
+μεταπολιτευσησ	el25
+μεταποντιον	grc4
+μεταπρεπω	grc4
+μεταπτυχιακα	el27
+μεταπτυχιακεσ	el26
+μεταπτυχιακο	el40
+μεταπτυχιακος φοιτητης	el12
+μεταπτυχιακων	el26
+μεταπτωση	el12
+μεταπτωσις	grc4
+μεταρρυθμισεισ	el34
+μεταρρυθμισεων	el30
+μεταρρυθμιση	el42
+μεταρρυθμισησ	el30
+μετασεισμος	el12
+μεταστασις	grc4
+μεταστατικος	el12
+μεταστροφη	el24
+μετασυμπαν	el12
+μετασχηματισμο	el24
+μετασχηματισμος	el12
+μετασχηματισμοσ	el24
+μετασχηματισμου	el24
+μετασχηματιστης	el12
+μετατοπιση	el36
+μετατοπιση των ηπειρων	el12
+μετατοπισις των ηπειρων	el12
+μετατραπει	el30
+μετατραπηκε	el29
+μετατρεπει	el28
+μετατρεπεται	el31
+μετατρεπονται	el27
+μετατρεπω	el12
+μετατρεψει	el28
+μετατροπεας	el12
+μετατροπη	el32
+μετατροπησ	el26
+μεταυλικο	el12
+μεταφερει	el34
+μεταφερεται	el30
+μεταφερετε	el26
+μεταφερθει	el31
+μεταφερθηκαν	el28
+μεταφερθηκε	el31
+μεταφερθουν	el26
+μεταφερονται	el28
+μεταφεροντασ	el26
+μεταφερουμε	el27
+μεταφερουν	el32
+μεταφερω	el36 grc4
+μεταφερω απο ενα μπουκαλι σε αλλο	el12
+μεταφιλοσοφια	el12
+μεταφορα	el47 grc4
+μεταφορασ	el34
+μεταφορεας	el12
+μεταφορεσ	el31
+μεταφορικα	el29
+μεταφορικη	el25
+μεταφορικο	el26
+μεταφορικος	el12 grc4
+μεταφορων	el32
+μεταφραζεται	el27
+μεταφραζομαι	el12
+μεταφραζω	el12 grc4
+μεταφρασεισ	el33
+μεταφρασεολογια	el12
+μεταφραση	el47
+μεταφραση των εβδομηκοντα	el12
+μεταφρασησ	el25
+μεταφρασιολογια	el12
+μεταφρασις	grc4
+μεταφραστει	el24
+μεταφραστης	el12 grc4
+μεταφραστησ	el24
+μεταφραστικες σπουδες	el12
+μεταφραστικο δανειο	el12
+μεταφραστρια	el30
+μεταφυσικη	el35
+μεταφυτευω	el12
+μεταφωνια	el12
+μεταχειριζομαι	el12
+μεταχειριση	el38
+μεταχειρισμενος	el12
+μετεβη	el25
+μετεγχειρητικος	el12
+μετεδωσε	el25
+μετειμι	grc4
+μετεμψυχωση	el12
+μετεμψυχωσις	grc4
+μετενσαρκωση	el31
+μετενσωματωσις	grc4
+μετεπειτα	el31 grc4
+μετεπιβιβαζομαι	el12
+μετετρεψαν	el24
+μετετρεψε	el27
+μετεφεραν	el29
+μετεφερε	el32
+μετεχει	el25
+μετεχουν	el27
+μετεχω	el12 grc4
+μετεχων	el12
+μετεωρα	el25
+μετεωρισμος	el12
+μετεωριτης	el12
+μετεωρο	el12
+μετεωρολογια	el12
+μετεωρολογικος	el12
+μετεωρολογικος σταθμος	el12
+μετεωρος	grc4
+μετοικος	grc4
+μετονομαζω	el12
+μετονομασια	el35
+μετονομαστει	el24
+μετουσιωση	el12
+μετοχεσ	el31
+μετοχη	el36 grc4
+μετοχη του ενεστωτα	el12
+μετοχικο κεφαλαιο	el12
+μετοχος	el12 grc4
+μετοχοσ	el26
+μετοχων	el30
+μετρα	el44
+μετραγο	xbc4
+μετραει	el34
+μετραμε	el26
+μετρανε	el27
+μετρασ	el26
+μετραω	el36
+μετρεω	grc4
+μετρημα	el25
+μετρησα	el24
+μετρησε	el26
+μετρησει	el26
+μετρησεισ	el31
+μετρηση	el32
+μετρησησ	el33
+μετρησουμε	el24
+μετρησω	el26
+μετρητα	el40
+μετρητης	el12
+μετρια	el30
+μετριαζω	grc4
+μετριεται	el26
+μετρικη	el12
+μετρικος	el12
+μετριο	el27
+μετριος	el12 grc4
+μετριοτης	grc4
+μετριοτητα	el31
+μετριου μεγεθους	el12
+μετριοφροσυνη	el12
+μετριοφρων	el12
+μετριως	grc4
+μετρο	el46
+μετρον	grc4
+μετρονομος	el12
+μετροσεξουαλ	el12
+μετροταινια	el12
+μετρου	el28
+μετρω	el12
+μετρων	el38
+μετρωντασ	el25
+μετσοβιο	el24
+μετσοβο	el24
+μετων	grc4
+μετωνικος κυκλος	el12
+μετωνυμια	el12
+μετωπα	el29
+μετωπιαιος λοβος	el12
+μετωπικη	el24
+μετωπο	el45
+μετωπον	grc4
+μετωπου	el30
+τρπλουν	el12
+φτου	el35
+быҟ'ә	uby4
+гiэиль	jdt4
+даӈса	gld4
+зэд	bua4 bxr4
+зэдзэкӏакӏо	ady4
+зэдзэкӏакӏу	ady4
+зэдлік	be35
+зэдэгэнэ	bua4
+изу	alt4 tab4
+изу оору	alt4
+изувер	ru26
+изувеченныи	ru26
+изувечить	ru26
+изузетак	sr12
+изузетан	sr12
+изузетно	sr12
+изум	mk37 sr12
+изумети	sr12
+изуми	mk30
+изумира	mk27
+изумирање	mk26
+изумителен	bg22
+изумително	bg23
+изумительныи	ru31
+изумить	ru26
+изумиться	ru26
+изумление	ru28
+изумленныи	ru26
+изумлять	ru26
+изумляться	ru26
+изумре	mk26
+изумруд	ru31 bg12
+изумрудныи	ru29
+изумува	mk26
+изумјети	sr12
+изуродовать	ru26
+изутрина	mk26
+изутринава	mk23
+изутрината	mk23
+изучава	bg29
+изучавам	bg12
+изучаване	bg40
+изучаването	bg28
+изучават	bg28
+изучает	ru28
+изучал	ru29
+изучали	ru27
+изучать	ru41
+изучают	ru27
+изучающая	ru27
+изучающии	ru28
+изучая	ru25
+изучение	ru43
+изучение рынка	ru12
+изучением	ru29
+изучении	ru28
+изучению	ru32
+изучения	ru35
+изученныи	ru26
+изучил	ru27
+изучить	ru41
+изучува	mk24
+изучуваат	mk26
+изучување	mk27
+күжіркеи	kk35
+маˮ	nio4
+мнс	uk28
+нэӏазэ	ady4
+нэӏаплъэкӏ	ady4
+нэӏаплъэщӏ	kbd4
+нэӏу	ady4
+нэӏуасэ	ady4
+нэӏэ зтэгъэтын	ady4
+нэӏэ тегъэтын	ady4
+ніби	uk52 rsk4
+нібито	uk46
+нібы	be35
+нібыта	be35
+пљачка	mk28 sr12
+пљачкати	sr12
+пљачкаш	mk26 sr12
+рупа	sr12
+рупар	be35
+руперт	mk24
+рупия	ru26 bg12
+рупија	mk26 sr12
+руплівасць	be35
+руплівы	be35
+рупор	uk32 ru28 bg12
+руппсэ	sjd4
+рупч	yai4
+рупърт	bg24
+рупь	ru26
+рупэр	sjd4
+рупія	be35 uk26
+сега	mk62 bg61
+сегашен	mk36 bg12
+сегашна	mk25
+сегашната	mk31 bg29
+сегашни	mk25
+сегашниот	mk31
+сегашните	mk32 bg25
+сегашния	bg28
+сегашният	bg24
+сегашно	mk24
+сегашно време	bg12 mk12
+сегашност	mk36
+сегашноста	mk30
+сегашното	bg30 mk24
+сегвеи	ru26
+сегде	mk23
+сегел	tyv4
+сегел сал	tyv4
+сегел салы	tyv4
+сегерткиш	alt4
+сеги	ru26
+сегиз	ky35 krc4 kum4 nog4 atv4
+сегиз бут	ky35
+сегиз мююшлюк	kum4
+сегиз тогиз	bg12
+сегизен	atv4 alt4
+сегизинчи	ky35 cjs4 alt4
+сегизон	cjs4
+сегизу	alt4
+сегис	atv4 cjs4 alt4
+сегис јус	alt4
+сегистолык	alt4
+сегмент	bg37 ru36 uk36 mk31
+сегмента	ru27 bg23
+сегменти	mk30 bg23
+сегментот	mk23
+сего	ru29
+сего дьне	orv4
+сегодня	ru59 uk31
+сегодня вечером	ru12
+сегодня ночью	ru12
+сегодня утром	ru12
+сегодняшнего	ru33
+сегодняшнее	ru26
+сегодняшнеи	ru28
+сегодняшнем	ru26
+сегодняшние	ru26
+сегодняшнии	ru34
+сегодняшнии вечер	ru12
+сегодняшнии день	ru12
+сегодняшних	ru26
+сегодняшняя	ru26
+сегрегация	ru26
+сегрегація	uk26
+сегун	be35 ru26
+сегунат	ru26
+сегуша	tg35
+сегъир	bdk4
+сегь	huz4
+сегі	be35
+сегіз	kk35
+сегізаяқ	kk35
+сегізбұрыш	kk35
+сегіздік	kk35
+сегізкөз	kk35
+сегізінші	kk35
+сегірткес	kjh4
+сегꙑ	cu4
+цьма	be35
+чоабол	inh4
+чоагкь	sjd4
+чоагкэ	sjd4
+чоафэн	sjd4
+чоаһпесь	sjd4
+чоаһпэ	sjd4
+шіңгіл	kk35
+эпштаин	be35 ru26
+эпштеин	ru30
+эпштэин	be35
+інижирне дерево	uk12
+џгура	mk12
+ґав ловити	uk12
+ґава	uk26
+ґавч	rue4
+ҹ	az35
+ӕргъаи	os4
+առօրյա	hy35
+կղէոպատրա	xcl4
+փառահեղ	hy35
+փառանձեմ	xcl4
+փառապանծ	hy35
+փառասիրություն	hy35
+փառավոր	hy35
+փառատոն	hy35
+փառք	hy35 xcl4
+בוט	he37
+בוטאן	yi4
+בוטה	he30
+בוטח	he28
+בוטיק	he37
+בוטל	he39
+בוטלה	he30
+בוטלו	he26
+בוטן	he27
+בוטנים	he29
+בוטניקאי	he26
+בוטניקאית	he26
+בוטניקה	he27
+בוטסואנה	he26
+בוטשאן	yi4
+השעה	he48
+השעון	he35
+השעות	he34
+השער	he37
+השערה	he40 yi4
+השערה hash'ara	he12
+השערות	he30
+השערים	he32
+השעשועים	he27
+חמוד	he46
+חמודה	he44
+חמודות	he26
+חמודי	he27
+חמודים	he28
+חמולה	he26
+חמוס	he26
+חמוץ	he37
+חמוץ מתוק	he12
+חמוצא	arc4
+חמוצים	he35
+חמוצית	he26
+חמוצתא	arc4
+חמור	he48 yi4 hbo4
+חמורה	he35
+חמורות	he30
+חמורים	he32
+חמורתא	arc4
+חמוש	he30
+חמושים	he32
+חמות	he39
+מבסוט	he31
+מל	he41 huy4
+נהנה	he46
+נהנו	he29
+נהנים	he33
+נהנית	he31
+נהניתי	he29
+נהנתה	he26
+נהנתי	he26
+اخشام	ota4 azb4
+اخشي	ar31
+اخشيج كيميايي	fa12
+تفہيم	ur31
+درێژ	ckb4
+درێژ كێشان	ckb4
+درێژايي	ckb4
+درێژي	ckb4
+رصيد	ar40
+رصيف	ar37
+رصيف الميناء	ar12
+طنجره	ar26 ary4 ajp4
+طنجره الكوكوت	ary4
+طنجه	ar29
+طنجہ كا باشندہ	ur12
+عفن	ar30 afb4 acw4 ajp4
+غۇم	ug35
+غۇم ساقليماق	ug35
+كرت	fa39 ar35 ur22 acw4 ajp4
+كرت البريدي	ar12
+كرت بريدي	ar12
+كرتا	ur49
+كرتاتھا	ur23
+كرتار	ur21
+كرتاہوں	ur27
+كرتاہے	ur33
+كرتب	ur24
+كرتما	qwm4
+كرتن كله	fa12
+كرتنكلر	ota4
+كرتنكله	ota4 azb4
+كرته	ps35 fa12 arz4 acw4
+كرتوت	ur24
+كرتوتوں	ur25
+كرتون	ar38 acw4 ajp4
+كرتونه	ar26
+كرتي	ur46
+كرتيس	fa22
+كرتيں	ur31
+كرتے	ur52
+كرتےہويے	ur24
+كرتےہيں	ur26
+لقصف	ar26
+لڈو	ur24
+مجل	ar26
+مجلات	fa32 ar29
+مجلخه	ar12
+مجلد	ar37
+مجلده	ar26
+مجلس	fa56 ar56 ur50 az35 ps35 ota4 fa-AF4
+مجلس اداره	ar12
+مجلس ادني	ar12
+مجلس اعلي	ar12
+مجلس الاداره	ar12
+مجلس الامن الامم المتحده	ar12
+مجلس السوفيت الاعلي	ar12
+مجلس الشيوخ	ar12
+مجلس الشيوخ الروماني	ar12
+مجلس النواب	ar12
+مجلس شوري	ur12
+مجلس عسكري	ar12
+مجلس علوي	ar12
+مجلس عموم	ar12
+مجلس عوام	fa12
+مجلس لوردات	ar12
+مجلسوں	ur24
+مجلسي	fa32 ur24
+مجلل	fa38
+مجله	fa51 ar50 ps35
+مجله هزليه	ar12
+مجله هواه مستقله	ar12
+مجله‌ي	fa22
+مجلي	ar26
+مجلہ	ur37
+مجلے	ur22
+مۈشتلاشماق	ug35
+مۈشك	ug35
+مۈشكۈل	ug35
+مۈشكۈل شاراييت	ug35
+مۈشكۈل مەسيلە	ug35
+مۈشكۈل ييشلار	ug35
+مۈشكۈل يەھۋال	ug35
+مۈشكۈل يەھۋالدا قالماق	ug35
+مۈشكۈل چاغليماق	ug35
+مۈشكۈل ۋە جاپاليق	ug35
+مۈشكۈل ۋەزيپە	ug35
+مۈشكۈلات	ug35
+مۈشكۈللۈك	ug35
+مۈشكۈللۈكتە	ug35
+مۈشكۈلچيليك	ug35
+مۈشۈك	ug35
+مۈشۈك بېليقي	ug35
+مۈشۈك تاتلاش كېسيلي	ug35
+مۈشۈك ياييليسي	ug35
+مۈشۈك ياپيلاق	ug35
+مۈشۈك يۇلتۇز تۈركۈمي	ug35
+مۈشۈك يېييق	ug35
+مۈشۈكتەك ماراپ ماڭماق	ug35
+مۈشۈككۆزي	ug35
+مۈشۈكياپيلاق	ug35
+مۈشۈكياپيلاقنيڭ يۈزي	ug35
+مۈشۈكيېييق	ug35
+مۈشۈكچيلەپ سەكرەش	ug35
+مۈشۈكېيييق	ug35
+نمش	ar26 arz4 aeb4
+نمشي	ar27
+ووسايل	ar32
+ووستر	fa12
+ووسط	ar29
+ووسٹر	ur12
+چاھتے	ur22
+چاھيے	ur21
+چڕي	ckb4
+چڕيي دانيشتوان	ckb4
+ڕاكردن	ckb4
+ڕاكوون	ckb4
+ڕاكێشان	ckb4
+ڕاكێشە	ckb4
+އަޅި	dv4
+މީބަ	dv4
+ࡐࡅࡂࡃࡀࡌࡀ	myz4
+इद्	kfb4
+इद्ध	sa4
+इद्भृशला	hi12
+इमला	hi12
+इमली	hi37
+ओसेनिया	ne35
+जाज़	hi12
+जाज्वल्यमान	sa4
+तूळ	mr35
+पोर	hi20
+पोरगा	mr35
+पोरच्युगीज	hi12
+पोरणें	kok4
+पोरफाइरा	hi12
+पोरी	hi12
+पोर्क	hi20
+पोर्चुगल	ne35
+पोर्चुगीज़्	kok4
+पोर्च्युगाल	hi12
+पोर्ट	hi40
+पोर्ट अउ प्रिन्स	ne35
+पोर्ट अफ् स्पेन	ne35
+पोर्ट अॅलबर्नी	mr35
+पोर्ट ऑ प्रिंस	hi12
+पोर्ट ऑफ स्पेन	mr35
+पोर्ट ऑफ़ स्पेन	brx4
+पोर्ट करना	hi12
+पोर्ट करें	hi12
+पोर्ट डिक्सन	mr35
+पोर्ट मूडी	mr35
+पोर्ट मोरेस्बी	ne35
+पोर्ट मोर्सबी	brx4
+पोर्ट सईद	hi12
+पोर्टफोलियो	hi26
+पोर्टल	hi34
+पोर्टुलाका ओलेरेशिया	hi12
+पोर्टेबल	hi25
+पोर्टो नोभो	ne35
+पोर्टो नोवो	brx4
+पोर्टो नोव्हो	mr35
+पोर्टो रिको	hi12
+पोर्ट्रेट	hi20
+पोर्तगाल	ne35
+पोर्तुगल	ne35
+पोर्तुगाल	mr35
+पोर्तुगाली	ne35
+पोर्तुगी	ne35
+पोर्न	hi32
+पोर्ने	gom4
+पोर्श	mr35
+पोर्शे	mr35
+मलगी	mr35
+लसकर	mwr4
+शाओमी	hi21
+सहभागिता	hi38
+सहभागी	hi26
+सहभागीयता	hi12
+सहभोजिता	hi12
+কতবার	bn27
+কোন	bn64 as4
+কোনই	bn24
+কোনও	bn45
+কোনকিছু	bn29
+কোনটা	bn35
+কোনটাই	bn30
+কোনটার	bn26
+কোনটি	bn33
+কোনটিই	bn24
+কোনটির	bn24
+কোনদিন	bn34
+কোনদিনই	bn24
+কোনভাবে	bn31
+কোনভাবেই	bn33
+কোনরকম	bn27
+কোনরূপ	bn26
+কোনা	bn24
+কোনাক্রি	bn12
+কোনায়	bn30
+কোনে	bn26
+কোনো	bn59
+কোনো এঠাইত	as4
+কোনোটাই	bn23
+কোনোদিন	bn30
+কোনোবা	as4
+কোনোবাফালে	as4
+কোনোভাবে	bn28
+কোনোভাবেই	bn30
+কোনোরকম	bn27
+কোন্দল	bn26
+কোন্‌	bn23
+ঘঁৰিয়াল	as4
+ঝরনা	bn35
+ঝরনার	bn24
+ঠৌগা	as4
+থোৱা	as4
+দ্য	bn41
+দ্য বিটল্স	bn12
+দ্যা	bn40
+দ্যাখ	bn25
+দ্যাট	bn27
+দ্যান	bn23
+শাফা	bn26
+শাফায়াত	bn23
+সুপ	bn24
+সুপরিচিত	bn32
+সুপার	bn40
+সুপারমার্কেট	bn30
+সুপারম্যান	bn34
+সুপারস্টার	bn29
+সুপারহিট	bn25
+সুপারহিরো	bn28
+সুপারি	bn35
+সুপারিশ	bn45
+সুপারিশের	bn23
+সুপারের	bn26
+সুপিরিয়র হ্রদ	bn12
+সুপেয়	bn26
+সুপ্ত	bn27
+সুপ্তি	as4
+সুপ্রতিষ্ঠিত	bn25
+সুপ্রভাত	bn38
+সুপ্রিম	bn38
+সুপ্রিমকোর্ট	bn23
+সুপ্রিয়	bn27
+সুপ্রীম	bn29
+সুপ্রেক্ষণ	as4
+ਮਲੇਛ	pa35
+ਮਲੇਸ਼ੀਆ	pa35
+ਮਲੇਸ਼ੀਆਈ ਰਿੰਗਿਟ	pa35
+જો	kfr4
+ପକେଟ୍	or4
+ஈஸ்டர்	ta29
+ஈஸ்ட்	ta27
+ஈஸ்வரன்	ta39
+ஈஸ்வரி	ta28
+உபுண்டு	ta27
+ஷங்கர்	ta36
+ఎలక్ట్రాన్	te35
+వదరుబోతు	te35
+సూటిగా	te35
+సూటు	te35
+അകാരാദി	ml35
+അകാർബണിക	ml35
+ഞണുക്കം	ml35
+ഞണുക്ക്	ml35
+ഞണുങ്ങുക	ml35
+രാസ	ml35
+രാസവളം	ml35
+രാസവസ്തു	ml35
+രാസഷണ്ഡീകരണം	ml35
+මින්ස්ක්	si35
+මිනි	si35
+මිනි බසය	si35
+මිනිත්තු	si35
+මිනිත්තුව	si35
+මිනිත්‍තුව	si35
+මිනිස්‍සු	si35
+මිනිසා	si35
+මිනිහා	si35
+මිනී ඔළුව	si35
+මිනී ඔළුව සහ හරස් ඇටකටු	si35
+මිනී පෙට්ටිය	si35
+මිනීමරුවා	si35
+ธาร	th35
+ธารน้ำแข็ง	th35
+ธารายนต์	th35
+ฟอด	th35
+อึ	th35
+ມະຫະກຳ	lo35
+ມະຫັບມະຫາຍ	lo35
+ມະຫາກາບ	lo35
+ມະຫາຊົນ	lo35
+ມະຫາຍານ	lo35
+ມະຫາພາຣະຕະ	lo35
+ມະຫາວິທະຍາໄລ	lo35
+ມະຫາສະໝຸດ	lo35
+ມະຫາສະໝຸດປາຊີຟິກ	lo35
+ມະຫາສະໝຸດອັດລັງຕິກ	lo35
+ມະຫາສະໝຸດອາກຕິກ	lo35
+ມະຫາສະໝຸດອິນເດຍ	lo35
+ມະຫາສະໝຸດໃຕ້	lo35
+ມະຫາອຳນາດ	lo35
+ໄພ່ບ້ານ	lo35
+གཡུ	bo35 dz4
+གཡུ་ཁ	bo35
+གཡུ་མདོག	bo35
+གཡུང་དྲུང	bo35
+གཡུང་དྲུང་	bo35
+གཡུལ	bo35
+གཡུལ་བསྲུང	bo35
+གཡུས	dz4
+རྟ	bo35 dz4 lbj4 xsr4
+ལུ་ཛེར་ན།	bo35
+ལུ་སེམ་བའུརག	bo35
+နိဂုံး	my35
+နိဂုံးချုပ်	my35
+နိဂ္ဂဟိတ	my35
+လေမီးဖို	my35
+လေမုန်တိုင်း	my35
+သၢၼ်ႇလႅၵ်ႉ	shn4
+რიფი	ka35
+ሐዲስ	gez4
+ሳው ፓውሉ	am35
+ሸምሽ	tig4
+ኮቴ	am35
+រះ	km35
+លែងមានសង្ឃឹម	km35
+លែងលះ	km35
+ᨹ᩠ᨠᨪᩥ	nod4
+ᱠᱤᱥᱠᱩ	sat4
+ⲉⲟⲛⲓⲟⲭⲟⲥ	cop4
+ⲛ	cop4
+ⵙⴹⵉⵙ	tzm4
+ⵙⴹⵉⵚ	tzm4
+しゅくし	ja12
+ばんげい	ja12
+ふるい	ja30
+アービタ	ja12
+イスタンブル	ja26
+イスタンブール	ja33
+イチイ	ja26
+ガボローネ	ja12
+コミック	ja45
+コミックス	ja37
+コミックブック	ja12
+コミッサール	ja12
+コミッション	ja26
+コミット	ja32
+サッカリン	ja26
+サッカロース	ja12
+サッカー	ja48
+サッカー場	ja12
+シュチェチン	ja12
+シロウリ	ja12
+シーン	ja49
+ゼネラリスト	ja26
+パーリア	ja12
+パーリヤ	ja12
+パーリ語	ja12
+ホウセンカ	ja26
+マラウイ	ja26
+マラウイ共和国	ja12
+ミニバン	ja30
+ミニバー	ja12
+ルーメン	ja29
+ワルキューレ	ja31
+乗車口	ja12
+二日酔い	ja36
+傀	yue35 hak35 ja26 ko12
+八卦	yue35 hak35 ja27
+医学生	ja12
+命	ja49 yue35 hak35 ko12 vi12 ryu4 xug4 mvi4 ams4 yoi4
+姘頭	wuu35
+平均	ja48 yue35
+心拍	ja35
+恴	yue35 hak35
+懇切	ja26
+我唔知	yue35
+我唔知道	yue35
+撒嬌	wuu35
+支配層	ja12
+桮	yue35 hak35
+棉褥	wuu35
+氧化鐵	yue35
+汫	yue35 ja12 vi12
+活用	ja45
+流星	ja39 yue35 wuu35
+灨	yue35
+熱気球	ja12
+知性、思考力	ja12
+祖語	yue35 ja26
+種子島	ja29
+窮 /穷	yue35 cdo4
+籟	yue35 hak35 ja26 ko12
+組織化	ja12
+絵画	ja40
+維基詞典	yue35
+綿生地	ja12
+義母	ja36
+老人學	yue35
+聖化	ja12
+著名な	ja12
+葙	yue35 hak35
+螳螂	ja12
+衖	yue35 hak35 ja12
+語根	yue35 ja26
+講四方	nan35
+譲歩	ja33
+豓	yue35 hak35
+逃がす	ja32
+遐	yue35 hak35 ja26 ko12
+鄭成功	lzh4
+醋酸乙酯	yue35
+金湖	yue35
+鐵觀音	yue35
+養女	ja27
+餐牌	yue35
+骨壺	ja12
+ꆽꉊ	ii4
+ꎆꆫꁍ	ii4
+ꐙꁏ	ii4
+ꙗсли	cu4
+ꜣdw	egy4
+ꠝꠤꠟꠤ	syl4
+ꠝꠤꠟꠥ	syl4
+ꦥ꧀ꦭꦸꦫꦸ	jv4
+ꯇꯔꯥ	mni4
+개땡깔	ko12
+곱하기	ko12
+그대로	ko50
+대천사	ko33
+둔갑하다	ko12
+따라올	ko22
+랭각	ko12
+마음	ko56
+마흔한	ko12
+매복	ko35
+물떼새	ko12
+물떼새과	ko12
+서흐레	okm4
+설명서	ko34
+성과학	ko12
+성염색체	ko12
+쇼트 필름	ko12
+승낙	ko38
+심포지엄	ko32
+안타깝	ko33
+오뎅	ko30
+의학	ko48
+의화단	ko12
+작사가	ko31
+제각기	ko31
+제고	ko36
+즐거워	ko29
+지루함	ko12
+처자식	ko12
+충돌하다	ko12
+충무로	ko24
+케임브리지	ko30
+케임브리지 대학교	ko12
+편람	ko12
+플루옥세틴	ko12
+하영	jje4
+핫하다	ko12
+화산	ko39
+𐌷𐍅𐍃𐍃𐍉𐍀𐍉𐌽	got4
+𑆪𑆷𑆱𑆶𑆦	ks4
+𑣙𑣉𑣜𑣉	hoc4
+𗞢	txg4
+𗾜	txg4

@@ -3,6 +3,9 @@
 // It reads js/dictionary.js; while that is not answering, js/cloud-dictfb.js gives the same answers from Cloud's own word list.
 // Everything the old Words tab did lives here: search, stars, met and new words, your recent look-ups, a word's sentences and characters.
 import * as DICT from './dictionary.js';
+import * as LANG from './langs.js';
+import { pickLanguage, closePick } from './lang-pick.js';
+import { words } from './dict-words.js';
 import { exact } from './find.js';
 import { state, save } from './store.js';
 import { stop, read1 } from './audio.js';
@@ -11,7 +14,7 @@ import { top } from './ui.js';
 import { waitLabel } from './srs.js';
 import { liveSets, newSet, ownCards } from './sets.js';
 import { $, $$, D, main, esc, say, slow, pos, toast, openSheet, glide } from './core.js';
-import { C, flag, setFlag, looked } from './cloud-store.js';
+import { C, flag, setFlag, looked, keep } from './cloud-store.js';
 import { loadLex, levelName } from './cloud-lex.js';
 import { make } from './cloud-dictfb.js';
 import { number, pieces } from './numbers.js';
@@ -23,8 +26,21 @@ const api = () => P ||= (async () => {
   return make(await loadLex());
 })().catch(e => { P = null; throw e; });
 const href = w => '#cloud.dictionary.' + encodeURIComponent(w);
-const row = h => `<li><a class="go" href="${href(h.w)}"><span class="wz"><span class="face" lang="zh-CN"><small>${esc(h.p)}</small><b>${esc(h.w)}</b></span></span><span class="g">${esc(h.g)}</span>${lv(h.level < 8 ? h.level : 0)}</a>${starFor(h.w)}</li>`;
-const asHit = w => { const x = lookup(w); return { w, p: x.p, g: x.g, level: x.lv }; };
+// In which language meanings are shown: English, until another is chosen. What was searched in Spanish is answered in Spanish
+const TALK = { get c() { return ui.via ?? C.mean ?? ''; }, get t() { return this.c ? LANG.now(this.c) : null; } };
+const tongue = async () => { const c = TALK.c; if (!c) return null; await LANG.list(); return LANG.load(c); };
+const T = k => words(TALK.c, k);
+// the meaning beside a word in a list, in that language; English where that language has none for it
+const said = h => { const l = TALK.t?.says(h.id); if (!l?.length) return h.x || h.g; const own = [...new Set([...(h.x ? [h.x] : []), ...l.filter(x => x.s >= l[0].s * .5).map(x => x.x)])]; return own.slice(0, 3).join(', '); };
+const langBtn = () => `<button class="btn small lgb" data-lang aria-haspopup="listbox" aria-expanded="false" aria-label="Language of the meanings">${TALK.c ? esc(LANG.nameNow(TALK.c)?.s || TALK.c) : 'eng'}${icon('down')}</button>`;
+const ENGLISH = { c: '', n: '', e: 'English' };
+async function talkIn(from) {   // the switch: every meaning on the page turns into the language chosen
+  const v = await pickLanguage(from, { value: TALK.c, first: [ENGLISH], recent: C.langs }); if (v === null) return false;
+  ui.via = undefined; C.mean = v; if (v) used(v); keep(); if (v) await tongue().catch(() => toast('That language did not load. Check your connection.')); return true;
+}
+const used = c => { C.langs = [c, ...(C.langs || []).filter(x => x !== c)].slice(0, 6); keep(); };
+const row = h => `<li><a class="go" href="${href(h.w)}"><span class="wz"><span class="face" lang="zh-CN"><small>${esc(h.p)}</small><b>${esc(h.w)}</b></span></span><span class="g">${esc(said(h))}</span>${lv(h.level < 8 ? h.level : 0)}</a>${starFor(h.w)}</li>`;
+const asHit = w => { const x = lookup(w); return { id: DICT.numberOf?.(w) ?? -1, w, p: x.p, g: x.g, level: x.lv }; };
 const fail = again => { const b = $('.dres') || $('.dbody'); if (!b) return; b.innerHTML = '<div class="card tfail"><p>The dictionary did not load. Check your connection.</p><button class="btn main small">Try again</button></div>'; $('button', b).onclick = again; };
 
 // corrections: a tap puts one in the search field
@@ -44,14 +60,15 @@ const MINE = {
 };
 
 /* ---------- home: search, your words, levels ---------- */
-// Three parts: characters, pinyin, English, each named in what is typed there. Left alone, the lens goes to the part that fits what is being
+// Four parts: characters, pinyin, English, others, each named in what is typed there. Left alone, the lens goes to the part that fits what is being
 // typed; a tap keeps to one part (a second tap lets go of it again). Characters are always looked up as characters.
-const ui = { q: '', part: '' }, PARTS = [['zh', '<span lang="zh-CN">汉字</span>', '你好'], ['pinyin', 'pīnyīn', 'nihao'], ['en', 'English', 'hello']];
-const ZH = /[\u3400-\u9fff]/, ANY = PARTS.map(p => p[2]).join(' · ');
+// The fourth part is every other language: it opens the list of them, and takes the short name of the one chosen or recognized.
+const ui = { q: '', part: '', lang: '', seen: '', via: undefined }, PARTS = [['zh', '<span lang="zh-CN">汉字</span>', '你好'], ['pinyin', 'pīn', 'nihao'], ['en', 'eng', 'hello'], ['xx', 'others', '']];
+const ZH = /[\u3400-\u9fff]/, ANY = 'Search in any language';
 function home() {
   main.innerHTML = `<div class="page subp cl tin cdict">${top('Dictionary', { back: '#cloud' })}
     <label class="search">${icon('search')}<input id="dfind" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="${ANY}" aria-label="Search the dictionary" value="${esc(ui.q)}"><button class="clr ib" type="button" aria-label="Clear search" hidden>${icon('x')}</button></label>
-    <div class="seg dparts" role="group" aria-label="Search in" style="--n:3;--i:0" data-none>${PARTS.map(([v, t]) => `<button data-part="${v}" aria-pressed="false">${t}</button>`).join('')}</div>
+    <div class="seg dparts" role="group" aria-label="Search in" style="--n:4;--i:0" data-none>${PARTS.map(([v, t]) => `<button data-part="${v}" aria-pressed="false"${v === 'xx' ? ' aria-haspopup="listbox" aria-expanded="false"' : ''}>${v === 'xx' ? `<span class="xxn">${t}</span>${icon('down')}` : t}</button>`).join('')}</div>
     <div class="dnum" aria-live="polite"></div><div class="dres" aria-live="polite"></div></div>`;
   const find = $('#dfind'), res = $('.dres'), fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
   const idle = d => {
@@ -59,16 +76,48 @@ function home() {
     res.innerHTML = `${rec.length ? `<div class="starts"><span>Recent</span>${rec.map(w => `<a href="${href(w)}" lang="zh-CN">${esc(w)}</a>`).join('')}</div>` : ''}
       <h3>Your words</h3><ul class="nodes">${Object.entries(MINE).map(([k, [name, ic]]) => `<li><a href="#cloud.dictionary.${k}"><i class="sq">${icon(ic)}</i><span><b>${name}</b></span><em class="n">${n(k).toLocaleString()}</em>${icon('right')}</a></li>`).join('')}</ul>
       <h3>Browse by level</h3><ul class="nodes dlv">${d.LEVELS.map(l => `<li><a href="#cloud.dictionary.lv${l.n}"><span><b>${l.name}</b></span><em class="n">${l.count ? l.count.toLocaleString() + ' words' : ''}</em>${icon('right')}</a></li>`).join('')}</ul>
-      ${(d.credits || []).length ? `<button class="dcred">${d.credits.length > 1 ? 'Sources: CC-CEDICT, Wiktionary, Tatoeba and the Yunhai course' : 'Sources: the HSK syllabus and CC-CEDICT'}</button>` : ''}`;
+      ${(d.credits || []).length ? `<button class="dcred">${d.credits.length > 1 ? 'Sources: CC-CEDICT, Wiktionary, PanLex, Tatoeba and the Yunhai course' : 'Sources: the HSK syllabus and CC-CEDICT'}</button>` : ''}`;
     const cr = $('.dcred', res); if (cr) cr.onclick = () => openSheet(`<h1 class="mid">Sources</h1>${d.credits.map(c => `<p class="fine dcredl">${esc(c)}</p>`).join('')}`, 'csheet');
   };
   let turn = 0;
-  const box = $('.dparts'), light = p => { const i = PARTS.findIndex(x => x[0] === p); box.toggleAttribute('data-none', i < 0); if (i >= 0) glide(box, i); [...box.children].forEach((b, k) => b.setAttribute('aria-pressed', k === i)); };
-  const partOf = q => !q ? ui.part : ZH.test(q) ? 'zh' : ui.part && ui.part !== 'zh' ? ui.part : DICT.kinds?.(q)?.guess || '';
+  const box = $('.dparts'), name = $('.xxn', box), call = c => { const t = c && LANG.nameNow(c)?.s || 'others'; if (name.textContent !== t) { name.textContent = t; if (c) name.lang = c; else name.removeAttribute('lang'); } },
+    light = (p, c = own()) => { call(c); const i = PARTS.findIndex(x => x[0] === p); box.toggleAttribute('data-none', i < 0); if (i >= 0) glide(box, i); [...box.children].forEach((b, k) => b.setAttribute('aria-pressed', k === i)); };
+  const own = () => ui.part === 'xx' ? ui.lang : '', han = () => LANG.nameNow(own())?.sc === 'Hani';
+  const partOf = q => !q ? ui.part : own() && (!ZH.test(q) || han()) ? 'xx' : ZH.test(q) && !/[ぁ-ヿ]/.test(q) ? 'zh' : ui.part && ui.part !== 'zh' ? ui.part : DICT.kinds?.(q)?.guess || '';
   // the same letters may be a word in the other part too: one tap away
-  const other = (q, p, none) => { const o = { pinyin: 'en', en: 'pinyin' }[p], k = o && DICT.kinds?.(q)?.[o]; return k === 2 || none && k ? `<button class="btn small dalt" data-part="${o}">“${esc(q)}” in ${o === 'en' ? 'English' : 'pinyin'}</button>` : ''; };
+  const other = (q, p, none) => { const o = { pinyin: 'en', en: 'pinyin' }[p], k = o && DICT.kinds?.(q)?.[o]; return k === 2 || none && k ? `<button class="btn small dalt" data-part="${o}">“${esc(q)}” in ${o === 'en' ? 'English' : 'pinyin'}</button>` : also ? `<button class="btn small dalt" data-in="${also}">“${esc(q)}” in ${esc(LANG.nameNow(also)?.e || 'another language')}</button>` : p === 'zh' || p === 'pinyin' ? langBtn() : ''; };
+  let also = '';   // another language that has exactly this word
+  // Nothing chosen: which language is it? Pinyin and English come first when they know the word; a word much commoner elsewhere wins over a rare one here
+  const heard = async q => {
+    also = ''; const k = DICT.kinds?.(q) || { en: 0, pinyin: 0 }, latin = /[a-z]/i.test(q.normalize('NFD'));
+    await LANG.list(); const g = await LANG.guess(q, C.langs || []), en = g.find(x => x.c === 'en')?.z || 0, b = g.find(x => x.c !== 'en'); if (!b) return '';
+    const two = c => { const o = g.find(x => x.c !== 'en' && x.c !== c); also = o && o.v > b.v - 1.6 ? o.c : ''; return c; };   // spelled the same in another language: one tap away
+    if (!latin) return two(b.c);
+    const n = [...q].length, own = k.en === 0 && k.pinyin === 0 ? b.v > en - .5 : k.pinyin === 2 ? false : / /.test(q) && k.en < 2 ? !en : k.en === 2 ? n > 3 && b.v >= en + 1.5 : n > 3 && b.z >= 3.3 && b.v >= en + .7;
+    if (!own && n > 2 && b.z >= (k.pinyin === 2 ? 4.6 : 4) && b.z > en + (k.en ? .2 : -9)) also = b.c; return own ? two(b.c) : '';
+  };
+  const inTongue = async (q, t, c) => {
+    light('xx', c); ui.seen = c; const gone = () => t !== turn || !res.isConnected;
+    if (!LANG.now(c)) { try { await LANG.list(); await LANG.load(c); } catch { if (!gone()) fail(paint); return; } if (gone()) return; light('xx', c); }
+    const L = LANG.now(c), draw = async () => {
+      const r = L.find(q, 40), h = await DICT.hitsOf(r.hits.map(x => x.id)); if (gone()) return; ui.via = c;
+      const l = LANG.nameNow(c), rows = h.map((x, i) => row({ ...x, x: r.hits[i].g }));
+      res.innerHTML = !h.length ? `<div class="blank"><h2>No match for “${esc(q)}”</h2><p>${esc(l?.e || '')}</p><a class="btn small" href="#cloud.translate">Translate it</a></div>`
+        : `${r.fixes.length ? meant(r.fixes.map(f => ({ q: f }))) : `<p class="tot num"><span>${r.total.toLocaleString()} ${r.total === 1 ? 'match' : 'matches'}</span>${!ui.part && also && also !== c ? `<button class="btn small dalt" data-in="${also}">“${esc(q)}” in ${esc(LANG.nameNow(also)?.e || '')}</button>` : ''}</p>`}<ul class="nodes wl">${rows.join('')}</ul>`;
+    };
+    await draw(); L.all?.then(() => { if (!gone() && L.grown !== true) { L.grown = true; draw(); } });
+  };
   const paint = async () => {
-    const q = find.value.trim(); ui.q = find.value; $('.clr').hidden = !q; const t = ++turn, part = partOf(q), kind = part === 'zh' ? undefined : part || undefined; light(part); find.placeholder = PARTS.find(p => p[0] === ui.part)?.[2] || ANY; const alt = other(q, part), lost = kind && DICT.kinds?.(q)?.[kind === 'en' ? 'pinyin' : 'en'] === 2;   // a word of the other part, not a mistake
+    const q = find.value.trim(); ui.q = find.value; $('.clr').hidden = !q; const t = ++turn; let part = partOf(q); ui.seen = ''; ui.via = part === 'en' ? '' : undefined;
+    if (C.mean && part !== 'en' && !LANG.now(C.mean)) tongue().then(() => { if (t === turn && res.isConnected) paint(); }, () => {});
+    if (q && part === 'xx') { $('.dnum').innerHTML = ''; return void inTongue(q, t, ui.lang); }
+    if (!ui.part && q && part !== 'zh' && !/^[\d.,:%$¥€£ ]+$/.test(q)) {
+      const k = DICT.kinds?.(q), h = heard(q).catch(() => ''), first = !k?.en && !k?.pinyin ? await Promise.race([h, new Promise(f => setTimeout(f, 700, ''))]) : '';
+      if (t !== turn || !res.isConnected) return; if (first && !number(q)) return void inTongue(q, t, first);
+      if (!first) h.then(c => { if (t !== turn || !res.isConnected || number(q)) return; if (c) inTongue(q, ++turn, c); else if (also && !$('.dalt', res)) $('.tot', res)?.insertAdjacentHTML('beforeend', other(q, part)); });
+      if (part === 'en') ui.via = '';
+    } else also = '';
+    const kind = part === 'zh' ? undefined : part || undefined; light(part); find.placeholder = ui.part === 'xx' ? LANG.nameNow(ui.lang)?.n || LANG.nameNow(ui.lang)?.e || ANY : PARTS.find(p => p[0] === ui.part)?.[2] || ANY; const alt = other(q, part), lost = kind && DICT.kinds?.(q)?.[kind === 'en' ? 'pinyin' : 'en'] === 2;   // a word of the other part, not a mistake
     // the commonest words answer at once; the whole dictionary replaces them when it takes longer than a blink
     if (!q) { DICT.core().then(() => { if (t === turn && res.isConnected) idle(DICT); }).catch(() => {}); return void api().then(d => { if (d !== DICT && t === turn && res.isConnected) idle(d); }, () => { if (t === turn && res.isConnected) fail(paint); }); }
     const nm = count(q), nb = $('.dnum'); if (nb.innerHTML || nm) nb.innerHTML = nm; if (nm && !ZH.test(q)) { res.innerHTML = ''; light(''); return; }
@@ -89,7 +138,7 @@ function home() {
     const more2 = () => { if (lost || r.hits.length > 12 || !DICT.spelt(q) || DICT.whole(q) || $('.dfix', res)) return; const f = DICT.mend(q, 1, ui.part ? kind : undefined)?.fixes; if (f?.length) res.insertAdjacentHTML('beforeend', meant(f)); };
     // what is already on the screen stays where it is, the rest joins below; only the very word that was typed may still go first
     if (up.length && r.hits.length) {
-      const id = h => h.w + h.p, have = new Set(up.map(id)), more = r.hits.filter(h => !have.has(id(h))), first = more.filter(h => h.w === q || h.t === q), n = r.hits.length + r.more, ul = $('.wl', res);
+      const id = h => h.w + h.p, have = new Set(up.map(id)), more = r.hits.filter(h => !have.has(id(h))), first = up.some(h => h.w === q || h.t === q) ? [] : more.filter(h => h.w === q || h.t === q), n = r.hits.length + r.more, ul = $('.wl', res);
       ul.insertAdjacentHTML('afterbegin', first.map(row).join('')); ul.insertAdjacentHTML('beforeend', more.filter(h => !first.includes(h)).map(row).join(''));
       $('.tot span', res).textContent = `${Math.max(n, up.length).toLocaleString()} ${n === 1 ? 'match' : 'matches'}`; more2(); return;
     }
@@ -99,9 +148,11 @@ function home() {
     else res.innerHTML = `<div class="blank"><h2>No match for “${esc(q)}”</h2>${other(q, part, true)}<a class="btn small" href="#cloud.translate">Translate it</a></div>`;
   };
   // a part chosen by hand stays chosen; the lit one, tapped again, goes back to finding out by itself
-  const keep = p => { ui.part = p; paint(); scrollTo(0, 0); };
-  box.onclick = e => { const b = e.target.closest('[data-part]'); if (b) { keep(ui.part === b.dataset.part ? '' : b.dataset.part); if (!e.isTrusted || fine || !find.value) find.focus({ preventScroll: true }); } };
-  res.onclick = e => { const b = e.target.closest('[data-fix]'), a = e.target.closest('[data-part]'); if (a) keep(a.dataset.part); if (b) { find.value = b.dataset.fix; paint(); scrollTo(0, 0); } };
+  const pin = (p, c = '') => { ui.part = p; ui.lang = c; if (c) used(c); paint(); scrollTo(0, 0); };
+  // others: the list of languages opens under it; the first row lets go again and every language is searched
+  const languages = async () => { const v = await pickLanguage(box.lastElementChild, { value: ui.lang || ui.seen, first: [{ c: '', n: '', e: 'Any language' }], recent: C.langs }); if (v !== null && box.isConnected) pin(v ? 'xx' : '', v); };
+  box.onclick = e => { const b = e.target.closest('[data-part]'); if (b?.dataset.part === 'xx') { e.stopPropagation(); return void languages(); } if (b) { closePick(null); pin(ui.part === b.dataset.part ? '' : b.dataset.part); if (!e.isTrusted || fine || !find.value) find.focus({ preventScroll: true }); } };
+  res.onclick = e => { const b = e.target.closest('[data-fix]'), a = e.target.closest('[data-part]'), i = e.target.closest('[data-in]'), l = e.target.closest('[data-lang]'); if (l) return void talkIn(l).then(ok => ok && paint()); if (i) return pin('xx', i.dataset.in); if (a) pin(a.dataset.part); if (b) { find.value = b.dataset.fix; paint(); scrollTo(0, 0); } };
   find.oninput = paint;
   find.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); const a = $('.wl .go', res); if (a) a.click(); } else if (e.key === 'Escape' && find.value) { find.value = ''; paint(); } };
   $('.clr').onclick = () => { find.value = ''; paint(); find.focus(); };
@@ -117,7 +168,7 @@ function list(key) {
     if (busy || (from && from >= total)) return; busy = true;
     try {
       let hits;
-      if (mine) { await loadLex().catch(() => {}); words ||= mine[4](); total = words.length; hits = words.slice(from, from + 60).map(asHit); }
+      await tongue().catch(() => {}); if (mine) { await loadLex().catch(() => {}); words ||= mine[4](); total = words.length; hits = words.slice(from, from + 60).map(asHit); }
       else { const d = await api(), r = await d.browse(n, from, 60); total = r.total; hits = r.hits; }
       if (!body.isConnected) return;
       if (!from) body.innerHTML = total ? `<p class="tot num">${total.toLocaleString()} ${total === 1 ? 'word' : 'words'}${mine ? '' : n === 8 ? ', the most used first' : ', in pinyin order'}</p><ul class="nodes wl"></ul>` : `<div class="blank">${icon(mine[1])}<h2>${mine[2]}</h2><p>${mine[3]}</p></div>`;
@@ -143,7 +194,7 @@ async function word(w) {
   stop();
   main.innerHTML = `<div class="page subp cl tin cword">${top('Dictionary', { back: '#cloud.dictionary', right: starFor(w) })}<div class="dbody"><p class="none">Opening…</p></div></div>`;
   const body = $('.dbody'); let d, e;
-  try { d = await api(); e = await d.entry(w); await loadLex().catch(() => {}); } catch { return fail(() => word(w)); }
+  try { d = await api(); [e] = await Promise.all([d.entry(w), tongue().catch(() => {})]); await loadLex().catch(() => {}); } catch { return fail(() => word(w)); }
   if (!body.isConnected) return;
   if (!e) { body.innerHTML = `<div class="blank">${icon('search')}<h2 lang="zh-CN">${esc(w)}</h2><p>This word is not in the dictionary yet.</p><a class="btn small" href="#cloud.dictionary" data-back>Search again</a></div>`; return; }
   looked(e.w);
@@ -151,21 +202,25 @@ async function word(w) {
   // a course word also brings its own sentence when the dictionary has none for it
   const senses = e.senses.length ? e.senses : c ? [{ g: c.g, kind: '', t: '', x: [] }] : [];
   if (c?.s && !senses.some(s => s.x?.length)) senses[0] = { ...senses[0], x: [c.s] };
-  const sent = s => `<div class="dsent">${say(s.t.join(''), 'Play the sentence')}<div>${zline(s.t, s.p, { cls: 's', mark: s.i >= 0 ? [s.i] : [] })}<p class="en">${esc(s.e)}</p></div></div>`;
+  const put = TALK.c ? await LANG.sentences(TALK.c).catch(() => () => '') : () => ''; if (!body.isConnected) return;
+  // the meanings in the language chosen: each word stands with the meaning it belongs to, and one nobody has a word for stays in English
+  const L = TALK.t, own = L && e.id >= 0 ? L.says(e.id) : [], mineOf = k => own.filter(x => x.k === k || x.k < 0 && k === 0).slice(0, 6).map(x => x.x).join(', ');
+  const sent = s => `<div class="dsent">${say(s.t.join(''), 'Play the sentence')}<div>${zline(s.t, s.p, { cls: 's', mark: s.i >= 0 ? [s.i] : [] })}<p class="en"${put(s.t) ? ` lang="${esc(TALK.c)}" dir="auto"` : ''}>${esc(put(s.t) || s.e)}</p></div></div>`;
   body.innerHTML = `<header class="dhead"><p class="dpin">${esc(e.p)}</p><h2 lang="zh-CN" class="${[...e.w].length > 4 ? 'long' : ''}">${esc(e.w)}</h2>
-      <div class="dmeta">${lv(e.level)}${e.pos && pos(e.pos) ? `<span>${esc(pos(e.pos))}</span>` : ''}${e.t ? `<span>Traditional <b lang="zh-Hant">${esc(e.t)}</b></span>` : ''}</div>
+      <div class="dmeta">${lv(e.level)}${e.pos && pos(e.pos) ? `<span>${esc(pos(e.pos))}</span>` : ''}${e.t ? `<span>${T('Traditional')} <b lang="zh-Hant">${esc(e.t)}</b></span>` : ''}</div>
       <div class="says">${say(read1(e.w, e.p))}${slow(read1(e.w, e.p))}</div></header>
-    <h3>${senses.length === 1 ? 'Meaning' : 'Meanings'}</h3>
-    <ol class="dsenses${senses.length === 1 ? ' one' : ''}">${senses.map(s => `<li><p class="dg">${esc(s.g)}${s.kind && KIND[s.kind] ? ` <i>${KIND[s.kind]}</i>` : ''}${s.t && s.t !== e.t ? ` <i lang="zh-Hant">${esc(s.t)}</i>` : ''}</p>${(s.x || []).slice(0, 2).map(sent).join('')}</li>`).join('') || '<li><p class="dg">Meaning on its way</p></li>'}</ol>
+    <div class="dmh"><h3>${T(senses.length === 1 ? 'Meaning' : 'Meanings')}</h3>${langBtn()}</div>
+    <ol class="dsenses${senses.length === 1 ? ' one' : ''}">${senses.map((s, k) => `<li><p class="dg"${mineOf(k) ? ` lang="${esc(TALK.c)}" dir="auto"` : ''}>${esc(mineOf(k) || s.g)}${s.kind && KIND[s.kind] ? ` <i>${T(KIND[s.kind])}</i>` : ''}${s.t && s.t !== e.t ? ` <i lang="zh-Hant">${esc(s.t)}</i>` : ''}</p>${(s.x || []).slice(0, 2).map(sent).join('')}</li>`).join('') || '<li><p class="dg">Meaning on its way</p></li>'}</ol>
     ${e.also?.length ? `<p class="fine dalso">Comes back with a further use at ${e.also.map(levelName).join(', ')}.</p>` : ''}
-    <div class="dacts"><button class="btn small dcard" aria-pressed="${inCards(e.w)}">${icon('cards')}<span>${inCards(e.w) ? 'In your flashcards' : 'Add to flashcards'}</span></button>
-      <button class="btn small dknow" aria-pressed="${known}" ${card ? 'disabled' : ''}>${icon('yes')}<span>${card ? 'Known from your lessons' : known ? 'You know this word' : 'I know this word'}</span></button></div>
-    ${chars.length > 1 || (chars.length === 1 && e.w.length > 1) ? `<h3>Characters</h3><ul class="nodes dchars">${chars.map(ch => { const x = lookup(ch); return `<li><a href="${href(ch)}"><b class="dch" lang="zh-CN">${esc(ch)}</b><span><small>${esc(x.p)}</small>${esc(x.g || '')}</span>${icon('right')}</a></li>`; }).join('')}</ul>` : ''}
-    ${e.others?.length ? `<h3>Also read</h3><ul class="nodes wl">${e.others.map(row).join('')}</ul>` : ''}
-    <ul class="nodes dlinks"><li><a href="#cloud.explorer.${encodeURIComponent(e.w)}"><span><b>What words are related to it?</b></span>${icon('right')}</a></li><li><a href="#cloud.pronunciation.${encodeURIComponent(e.w)}"><span><b>How do I say it correctly?</b></span>${icon('right')}</a></li></ul>
+    <div class="dacts"><button class="btn small dcard" aria-pressed="${inCards(e.w)}">${icon('cards')}<span>${inCards(e.w) ? T('In your flashcards') : T('Add to flashcards')}</span></button>
+      <button class="btn small dknow" aria-pressed="${known}" ${card ? 'disabled' : ''}>${icon('yes')}<span>${card ? T('Known from your lessons') : known ? T('You know this word') : T('I know this word')}</span></button></div>
+    ${chars.length > 1 || (chars.length === 1 && e.w.length > 1) ? `<h3>${T('Characters')}</h3><ul class="nodes dchars">${chars.map(ch => { const x = lookup(ch); return `<li><a href="${href(ch)}"><b class="dch" lang="zh-CN">${esc(ch)}</b><span><small>${esc(x.p)}</small>${esc(said(asHit(ch)))}</span>${icon('right')}</a></li>`; }).join('')}</ul>` : ''}
+    ${e.others?.length ? `<h3>${T('Also read')}</h3><ul class="nodes wl">${e.others.map(row).join('')}</ul>` : ''}
+    <ul class="nodes dlinks"><li><a href="#cloud.explorer.${encodeURIComponent(e.w)}"><span><b>${T('What words are related to it?')}</b></span>${icon('right')}</a></li><li><a href="#cloud.pronunciation.${encodeURIComponent(e.w)}"><span><b>${T('How do I say it correctly?')}</b></span>${icon('right')}</a></li></ul>
     ${c && u ? `<p class="fine dfrom">Chapter ${u.i + 1} · ${esc(u.en)}${card ? ` · ${card.due <= Date.now() ? 'due for review' : 'next review in ' + waitLabel(card.due - Date.now())}` : ''}</p>` : ''}`;
-  $('.dcard', body).onclick = ev => { const b = ev.currentTarget, on = toggleCard({ ...e, senses }); b.setAttribute('aria-pressed', on); $('span', b).textContent = on ? 'In your flashcards' : 'Add to flashcards'; toast(on ? 'Added to your flashcards' : 'Removed from your flashcards'); };
-  $('.dknow', body).onclick = ev => { const b = ev.currentTarget, on = !flag('known', e.w); setFlag('known', e.w, on); b.setAttribute('aria-pressed', on); $('span', b).textContent = on ? 'You know this word' : 'I know this word'; toast(on ? 'Added to the words you know' : 'Removed from the words you know'); };
+  $('[data-lang]', body).onclick = ev => talkIn(ev.currentTarget).then(ok => { if (ok && body.isConnected) word(w); });
+  $('.dcard', body).onclick = ev => { const b = ev.currentTarget, on = toggleCard({ ...e, senses }); b.setAttribute('aria-pressed', on); $('span', b).textContent = on ? T('In your flashcards') : T('Add to flashcards'); toast(on ? 'Added to your flashcards' : 'Removed from your flashcards'); };
+  $('.dknow', body).onclick = ev => { const b = ev.currentTarget, on = !flag('known', e.w); setFlag('known', e.w, on); b.setAttribute('aria-pressed', on); $('span', b).textContent = on ? T('You know this word') : T('I know this word'); toast(on ? 'Added to the words you know' : 'Removed from the words you know'); };
 }
 
 export function dictionaryPage(rest = '') {

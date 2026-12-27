@@ -77,6 +77,7 @@ function onBack() {
   if (!$('#pop').hidden) { hidePop(); return 'stay'; }
   if ($('#pick')?.open) { $('#pick').close(); return 'stay'; }
   if ($('#sheet').open) { closeSheet(); return 'stay'; }
+  const langs = $('.lgp:not(.bye)'); if (langs) { langs.shut(); return 'stay'; }   // the list of languages (js/lang-pick.js)
   const film = $('.yr .yr-x, .opn .op-x'); if (film) { film.click(); return 'stay'; }
   if (closeBegin()) return 'stay';
   if (document.body.classList.contains('playing')) return deckBack() || backOut();
@@ -104,7 +105,8 @@ loadCourse().then(() => needed() ? camp().catch(() => {}) : 0).then(() => {
   let away = 0; document.addEventListener('visibilitychange', () => { if (document.hidden) away = Date.now(); else if (away && Date.now() - away > 18e5 && !document.body.classList.contains('playing') && page !== 'learn') { closeSheet(); location.hash = 'learn'; } });
   // one after the other, so that nothing fights for the connection: what the other searches read, the whole dictionary, what checks speech, the rare words
   const idle = self.requestIdleCallback || setTimeout, light = navigator.connection?.saveData;
-  const speech = () => import('./speech.js').then(m => m.ahead()), rest = [async () => offline(), () => import('./cloud-lex.js').then(m => m.loadLex()), () => import('./find.js').then(m => m.ready()), () => DICT.core(true), () => import('./cloud-explorer.js').then(m => m.load()), camp, DICT.ready];
+  const speech = () => import('./speech.js').then(m => m.ahead()), rest = [async () => offline(), () => import('./cloud-lex.js').then(m => m.loadLex()), () => import('./find.js').then(m => m.ready()), () => DICT.core(true), () => import('./cloud-explorer.js').then(m => m.load()), camp, DICT.ready,
+    async () => { const [l, { C }] = await Promise.all([import('./langs.js'), import('./cloud-store.js')]); return l.ahead([C.mean, ...(C.langs || [])]); }];   // the learner's own languages
   setTimeout(async () => { for (const f of light ? [] : rest) try { await f(); } catch { /* the page that needs it asks again */ } idle(async () => { try { await speech(); if (!light) await DICT.ahead(); } catch { /* next time */ } }); }, 0);
   ownCards(); filmWords(); start(location.hash, route, onBack, layered, passing); route();
   connect(() => { applyPrefs(); paintDisplay(); ownCards(); redraw(); });

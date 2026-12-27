@@ -1,0 +1,2437 @@
+bez	sr61 hr61 bs61 lv61 pl60 cs60 sk60 tr40 uz35 ku35 eu35 de23 br4 csb4
+bez bebek	tr12
+bez broja	sr12 hr12 bs12
+bez cerny	cs3
+bez cienia watpliwosci	pl3
+bez citacie	sk3
+bez czarny	pl12
+bez domova	cs12
+bez dwoch zdan	pl3
+bez dyskusji	pl12
+bez gadania	pl12
+bez grosza przy duszy	pl12
+bez jaj	pl12
+bez kitu	pl12
+bez komentare	cs3
+bez komentarza	pl12
+bez konca	pl3
+bez ladu a skladu	cs12
+bez ladu i skladu	pl3
+bez liku	pl12
+bez mala	pl3
+bez ogrodek	pl3
+bez ohledu na	cs12
+bez penez	cs3
+bez pochyb	cs12
+bez pol	pl3
+bez porownania	pl3
+bez pracy nie ma kolaczy	pl3
+bez pracy nie ma macy	pl12
+bez prec	sk3
+bez premca	sr12 hr12 bs12
+bez prichute	sk3
+bez pristresi	cs3
+bez prutahu	cs3
+bez pryc	cs3
+bez przerwy	pl12
+bez reszty	pl12
+bez rijeci	sr3 hr3 bs3
+bez saubam	lv3
+bez sebe	cs12
+bez sensu	pl12
+bez serca	pl12
+bez siele	pl3
+bez skrupulow	pl3
+bez skutku	pl12
+bez smaku	pl12
+bez szacunku	pl12
+bez szwanku	pl12
+bez tchu	pl12
+bez tigr	zpq3
+bez tluszczu	pl3
+bez trudnosci	pl3
+bez trudu	pl12
+bez tytulu	pl3
+bez ujmy na obecnosti	cs3
+bez urazy	pl12
+bez ustanku	pl12
+bez watpienia	pl3
+bez wyjatku	pl3
+bez wzgledu na	pl3
+bez wzgledu na to	pl3
+bez yeseꞌ	zpq4
+bez zachodu nie ma miodu	pl12
+bez zarzutu	pl12
+bez znaku	pl12
+bez zwiazku	pl3
+bez zwloki	pl3
+beza	ms46 pl26
+bezaaid	nl21
+bezadigd	nl26
+bezahar	osp4
+bezahle	de26
+bezahlen	de48
+bezahlend verlassen	de12
+bezahlschranke	de26
+bezahlst	de23
+bezahlt	de37
+bezahlte	de28
+bezahlten	de26
+bezahlung	de41
+bezahmen	de13
+bezaika	pox3
+bezakan	ms27
+bezakonje	sr12 hr12 bs12
+bezal	sk14
+bezala	eu35 sk12
+bezalkoholno pice	sr12 hr12 bs12
+bezalu	zai3
+bezan	br3
+bezanya	ms31
+bezapelacyjnie	pl29
+bezapelacyjny	pl12
+bezaq	mt22
+bezar	gl35 hu19 lad4
+bezarja	hu11
+bezarok	ku22
+bezart	hu17
+bezarta	hu11
+bezartak	hu14
+bezas	dsb3
+bezat	sk27 nl25 pox3
+bezati	sl21 sr20 hr20 bs20
+bezauberen	lb4
+bezaubern	de26
+bezaubernd	de31
+bezaubernde frau	de12
+bezaubert	de27
+bezba	lad3
+bezbailigs	lv20
+bezbarvy	cs16
+bezbarwny	pl28
+bezbedan	sr40 hr40 bs40
+bezbednost	sr42
+bezbernotiba	lv3
+bezbezan	tao4
+bezbezi	tao4
+bezbladny	csb3
+bezbledny	pl13
+bezbojan	sr12 hr12 bs12
+bezbolan	sr12 hr12 bs12
+bezbolesny	pl26
+bezbolestny	cs13
+bezbostvo	sr3 hr3 bs3
+bezbozan	sr3 hr3 bs3
+bezbozje	hr3
+bezboznica	pl3
+bezboznicki	sr3 hr3 bs3
+bezboznik	pl13 hr3
+bezboznistvo	hr3
+bezboznosc	pl13
+bezbozny	pl13 cs13 sk3
+bezbrehy	cs13
+bezbrizan	sr3 hr3 bs3
+bezbrojan	sr12 hr12 bs12
+bezbronny	pl32
+bezbrzeze	pl3
+bezbrzeznie	pl3
+bezbrzezny	pl13
+bezcelni	cs13
+bezcelowy	pl26
+bezcenny	pl30 cs15 sk3
+bezceriba	lv3
+bezcerigi	lv15
+bezcestny	sk3
+bezcharakterni	cs13
+bezcharakterny	sk3
+bezchmurny	pl26
+bezchybny	cs18
+bezci	sk14 cs13
+bezcielesny	pl26
+bezcilny	cs13
+bezcitny	sk3
+bezclowy	pl13
+bezcukrowy	pl26
+bezczasowy	pl12
+bezczelnosc	pl21
+bezczelny	pl34
+bezczescic	pl13
+bezczynnosc	pl16
+bezczynny	pl26
+bezdalas	lt12
+bezdan	sr34 hr34 bs34
+bezdarba	lv26
+bezdarbnieks	lv34
+bezdarbnieku	lv29
+bezdarbs	lv38
+bezdech senny	pl12
+bezdecny	cs13
+bezdeky	cs13
+bezdeleiga	ltg4
+bezdeliga	lv3
+bezdeligas astes savienojums	lv3
+bezdennie	pl26
+bezdenny	pl26
+bezdeti	lt3
+bezdetny	cs15 sk3
+bezdibenis	lv12
+bezdis	sq35
+bezdisem	sq35
+bezdomnosc	pl15
+bezdomny	pl35
+bezdomnych	pl29
+bezdomovci	cs27
+bezdomovcov	sk25
+bezdomovec	cs36 sk32
+bezdomovectvi	cs16
+bezdovodne	sk12
+bezdratova	cs12
+bezdratove	cs13
+bezdratove pripojeni	cs3
+bezdratovy	cs18
+bezdrotovy	sk18
+bezdroze	pl13
+bezdusan	sr3 hr3 bs3
+bezduszny	pl26
+bezduvodne	cs13
+bezduvodne obohaceni	cs3
+bezduvodny	cs13
+bezdyskusyjnie	pl28
+bezdyskusyjny	pl26
+bezdzietnosc	pl13
+bezdzietny	pl26
+bezdzione	lt21
+bezdziones	lt15
+bezdzioniu	lt16
+bezdzwiecznie	pl13
+bezdzwieczny	pl13
+beze	cs44 pl35 tr30 crs4 lv3
+bezea	ro12
+bezec	sk23 cs22 hsb3
+bezeca stupnica	dsb3
+bezecenstwo	pl13
+bezecke	cs15 sk12
+bezecky	cs12
+bezecky pas	cs3 sk3
+bezecnik	pl12
+bezedny	cs13
+bezeg	sl32
+bezeichnen	de45
+bezeichnend	de35
+bezeichner	de26
+bezeichnet	de39
+bezeichnete	de32
+bezeichneten	de29
+bezeichnig	gsw4
+bezeichnung	de45
+bezeichnungen	de38
+bezeichnungsgemass	de3
+bezeichnungslehre	de12
+bezeien	lb4
+bezeiung	lb3
+bezejmenny	cs15
+bezek	tr12
+bezel	en28 cs17 li4
+bezela	cs14
+bezelye	tr36
+bezem	nl34
+bezemek	tk35
+bezemen	nl26
+bezen pogled	sl3
+bezenec	cs13
+bezenka	cs3
+bezenstvo	sr3 hr3 bs3
+bezero	eu35
+bezerra	pt38
+bezerro	pt30
+bezesporny	cs3
+bezesporu	cs28
+bezesvy	cs13
+bezet	nl43 cs27
+bezet tryskem	cs3
+bezeten	nl33
+bezetene	nl26
+bezette	nl29
+bezetten	nl38
+bezetter	nl32
+bezetters	nl25
+bezetting	nl42
+bezeugen	de34
+bezeugno	lij3
+bezeugt	de26
+bezeugung	de26
+bezeztratovy	cs13
+bezeːk	mha4
+bezfarebny	sk20
+bezgak	uz35
+bezgala	lv30
+bezgaliba	lv3
+bezgalibas	lv12
+bezgaligi	lv16
+bezgaligs	lv20
+bezgek	slr4
+bezgin	tr12
+bezglasan	sr12 hr12 bs12
+bezglos	pl13
+bezglosnie	pl13
+bezglosny	pl13
+bezglut	pl12
+bezglutenowy	pl26
+bezgranican	sr3 hr3 bs3
+bezgranicno	sr3 hr3 bs3
+bezgraniczny	pl26
+bezgrjesan	sr3 hr3 bs3
+bezgħan	mt35
+bezh	sq35
+bezhew	pot4
+bezhig	ciw4 oj4
+bezhigobii'igan	ciw4 oj4
+bezi	ug35 tr30 cs22 sk19 sl13 udi4
+bezia	sk13
+beziak	bar4
+bezian	br3
+bezichtigen	nl27 de26
+bezichtigen van bezienswaardigheden	nl12
+bezichtiging	nl21
+bezicleta	an4
+bezicno	sr3 hr3 bs3
+beziehe	de23
+beziehen	de44
+bezieher	de32
+bezieherin	de26
+beziehig	gsw4
+bezieht	de35
+beziehung	de48
+beziehungen	de46
+beziehungsweise	de44
+bezien	nl36
+bezienswaardig	nl26
+bezienswaardigheden	nl30
+bezienswaardigheid	nl30
+bezier kayra	fi3
+bezierova krivka	cs3
+beziers	fr13
+bezig	nl53
+bezigheden	nl26
+bezigheid	nl33
+bezighouden	nl38
+bezighoudt	nl27
+bezigrad	sl15
+bezijo	sl13
+bezikdirici	az35
+bezim	cs13
+bezimek	ug22
+bezimen	sr12 hr12 bs12
+bezimienny	pl26
+bezin	ku22
+bezingen	nl26
+bezinka	cs26
+bezinken	nl27
+bezinksel	nl26
+bezinning	nl22
+bezino	mwl4
+bezint eer ge begint	nl12
+bezint eer gij begint	nl12
+bezinteresownosc	pl13
+bezinteresowny	pl26
+bezinwazyjny	pl12
+bezir	tr12
+bezirk	de44
+bezirke	de28
+bezirken	de26
+bezirks	de27
+bezirksamt	de23
+bezirksliga	de25
+bezirzen	de26
+bezit	nl48
+bezit nemen van	nl12
+bezitsaanmatiging	nl12
+bezitster	nl26
+bezittelijk	nl26
+bezittelijk voornaamwoord	nl12
+bezitten	nl40
+bezitter	nl31
+bezitting	nl26
+bezittingen	nl42
+beziw	ku22
+bezizgledan	sr12 hr12 bs12
+bezjak	sr12 hr12 bs12
+bezje	fy3 zpq3
+bezjedzigi	lv18
+bezjedzigs	lv18
+bezkarnie	pl26
+bezkarnosc	pl20
+bezklopotliwy	pl3
+bezkompromisowy	pl26
+bezkonkurencyjny	pl26
+bezkontaktni	cs12
+bezkostny	pl12
+bezkovani	cs13
+bezkregowce	pl13
+bezkregowiec	pl13
+bezkres	pl26
+bezkresnie	pl3
+bezkresny	pl26
+bezkridly	cs13
+bezkrolewie	pl13
+bezkrytyczny	pl26
+bezksiezycowy	pl3
+bezksztaltny	pl13
+bezkyna	sk3
+bezkyne	cs19
+bezlad	pl13
+bezladny	pl13
+bezlek	mt22
+bezlepkovy	cs13
+bezleri	tr26
+bezlican	sr3 hr3 bs3
+bezlitosny	pl31
+bezlotek	pl12
+bezludna wyspa	pl12
+bezludny	pl26
+bezm	ku35
+bezmaksas	lv50
+bezmala	cs26
+bezmalo	sr12 hr12 bs12
+bezmenny	sk3
+bezmezny	cs13
+bezmian	pl12
+bezmiegs	lv36
+bezmierny	pl12
+bezmiesieczny	pl3
+bezmis	az22 tr3
+bezmocnost	cs26
+bezmozg	pl13
+bezmyslnie	pl12
+bezmyslnosc	pl13
+bezmyslny	pl14
+bezna	cs18 sk16 ro11
+bezna praxe	cs3
+beznacajan	sr3 hr3 bs3
+beznadan	sr12 hr12 bs12
+beznade	sr3 hr3 bs3
+beznadej	sk19 cs17
+beznadejnost	cs13 sk3
+beznadejny	cs14
+beznadnost	hr12
+beznadzieja	pl29
+beznadziejna	pl26
+beznadziejne	pl26
+beznadziejnosc	pl13
+beznadziejny	pl36
+beznadziejny przypadek	pl12
+beznamietnie	pl13
+beznamietny	pl13
+beznasienny	pl12
+bezne	cs34 sk23
+bezneho	cs18 sk17
+beznej	sk18
+beznem	cs16
+beznom	sk15
+beznoteces	lv12
+beznou	cs17 sk14
+beznu	sk12
+bezny	sk29 cs29
+bezny ucet	cs3 sk3
+beznych	sk20 cs19
+beznym	sk16 cs15
+bezo	es26 sk25 lad4 abe4
+bezoar	gl35 es26 pt26 de26 pl26 cs13 sv12
+bezoard	fr13
+bezoario	it12
+bezoarlar	uz35
+bezoaro	eo35 io4
+bezoarsten	da12
+bezobavezno	sr12 hr12 bs12
+bezobjawowy	pl26
+bezobratly	cs13
+bezobsazny	cs13
+bezocht	nl36
+bezochte	nl27
+bezochten	nl26
+bezocivy	sk3
+bezodplywowy	pl13
+bezodtoky	cs3
+bezoedelen	nl26
+bezoedeling	nl26
+bezoek	nl51 vls4
+bezoeken	nl48
+bezoeker	nl40
+bezoekers	nl38
+bezoekerscentrum	nl22
+bezoeking	nl26
+bezoekje	nl27
+bezoekster	nl26
+bezoekt	nl30
+bezog	de29
+bezogen	de44
+bezogenen	de23
+bezohladny	sk3
+bezohlednost	cs27
+bezohledny	cs16
+bezokolicznik	pl26
+bezoldiging	nl26
+bezolovnaty	cs13
+bezolovni	sr12 hr12 bs12
+bezolowiowy	pl3
+bezonajo	eo22
+bezonar	io4
+bezonata	eo35
+bezoni	eo35
+bezono	eo35 io4
+bezopasan	sr31 hr31 bs31
+bezopen	nl32
+bezorg	nl22
+bezorgd	nl46
+bezorgd zijn	nl12
+bezorgde	nl28
+bezorgdheid	nl37
+bezorgdienst	nl26
+bezorgen	nl34
+bezorger	nl23
+bezorging	nl22
+bezorgt	nl28
+bezori	uz35
+bezosobowi	csb3
+bezosobowy	pl26
+bezostysne	cs14
+bezovta qilmoq	uz35
+bezovy	cs13 sk3
+bezowocny	pl26
+bezowy	pl26
+bezpalcowy	pl12
+bezpanski	pl13
+bezpanski pies	pl3
+bezpanstwowiec	pl3
+bezpanstwowosc	pl3
+bezpanstwowy	pl13
+bezpardonowo	pl26
+bezpardonowosc	pl3
+bezpardonowy	pl26
+bezpartijni	cs13
+bezpartyjna	pl26
+bezpartyjny	pl31
+bezpaternost	cs13
+bezpaterny	cs13
+bezpatkovy	cs3
+bezpeci	cs32 sk18
+bezpecia	sk17
+bezpecie	sk25
+bezpecna	sk15 cs14
+bezpecne	sk32 cs30
+bezpecnej	sk14
+bezpecnejsi	cs15
+bezpecnejsie	sk16
+bezpecnom	sk12
+bezpecnost	sk34 cs34
+bezpecnosti	cs24 sk22
+bezpecnostna	sk16
+bezpecnostna rada osn	sk3
+bezpecnostne	sk22
+bezpecnostneho	sk14
+bezpecnostnej	sk17
+bezpecnostni	cs25
+bezpecnostni pas	cs3
+bezpecnostnich	cs20
+bezpecnostniho	cs15
+bezpecnostnim	cs14
+bezpecnostnu	sk15
+bezpecnostny	sk19
+bezpecnostny pas	sk3
+bezpecnostnych	sk18
+bezpecnostou	sk12
+bezpecnou	cs14
+bezpecnu	sk13
+bezpecny	cs28 sk28
+bezpecny sex	cs3
+bezpelnas	lv14
+bezpera	eu35
+bezpestkowy	pl12
+bezpieczenstwa	pl28
+bezpieczenstwem	pl14
+bezpieczenstwie	pl13
+bezpieczenstwo	pl34
+bezpieczenstwo narodowe	pl3
+bezpieczenstwo zatrudnienia	pl3
+bezpieczna	pl31
+bezpieczna przystan	pl3
+bezpieczne	pl34
+bezpiecznego	pl29
+bezpiecznej	pl28
+bezpieczni	pl27
+bezpiecznie	pl44 szl4
+bezpieczniej	pl28
+bezpiecznik	pl31
+bezpieczny	pl43 csb4
+bezpiecznych	pl25
+bezpiecznym	pl29
+bezpilota	lv27
+bezpilota lidaparats	lv3
+bezpilotne lietadlo	sk3
+bezpilotni	cs12
+bezpilotni letadlo	cs3
+bezpilotni letoun	cs3
+bezpilotowiec	pl12
+bezplatne	sk26 cs22 pl14
+bezplatnie	pl21
+bezplatny	pl20 sk19 cs18
+bezplciowosc	pl3
+bezplciowy	pl13
+bezplodnosc	pl13
+bezplodny	pl13
+bezpochyby	cs39 sk30
+bezpodminecna kapitulace	cs3
+bezpodminecny	cs13
+bezpodstawne	pl25
+bezpodstawnie	pl33
+bezpodstawny	pl26
+bezpohlavni	cs13
+bezpohlavny	sk3
+bezposredni	pl28
+bezposrednia	pl14
+bezposrednich	pl15
+bezposrednie	pl18
+bezposredniego	pl17
+bezposredniej	pl15
+bezposrednim	pl17
+bezposrednio	pl36
+bezpostaciowy	pl12
+bezpotomnosc	pl3
+bezpotomny	pl12
+bezpravi	cs21
+bezpravie	sk3
+bezprawie	pl30
+bezprawnosc	pl13 szl3
+bezprawny	pl26 csb4 szl4
+bezprecedensowy	pl26
+bezprecedentni	cs21
+bezpretensjonalny	pl26
+bezprikladny	cs13
+bezpriznakovy	cs13
+bezprizorni dite	cs3
+bezprizorny	cs13
+bezprocentowy	pl12
+bezprostredne	sk32 cs20
+bezprostrednej	sk28
+bezprostredni	cs27
+bezpruderyjnie	pl12
+bezpruderyjnosc	pl3
+bezpruderyjny	pl12
+bezprzedmiotowy	pl26
+bezprzewodowy	pl31
+bezprzykladny	pl3
+bezqa	mt22
+bezradnosc	pl17
+bezradny	pl32 cs14
+bezradosny	pl12
+bezrazlozan	sr3 hr3 bs3
+bezrefleksyjny	pl26
+bezrekawnik	pl13
+bezro	taa4
+bezrobocia	pl29
+bezrobocie	pl40
+bezrobotni	pl33
+bezrobotny	pl34
+bezrobotnych	pl29
+bezrozumny	pl26
+bezrupigi	lv3
+bezrupigs	lv3
+bezrybie	pl12
+bezrymowy	pl12
+bezrzad	pl3
+bezs	hu18
+bezsennosc	pl20
+bezsens	pl31
+bezsensie	pl26
+bezsensowna dzialalnosc	pl3
+bezsensowne	pl27
+bezsensownie	pl27
+bezsensowny	pl30
+bezserdeczny	pl12
+bezsila	pl3
+bezsilniec	pl3
+bezsilnosc	pl16
+bezsilny	pl31
+bezsiroz	hu3
+bezskrupulozni	cs13
+bezskrzydly	pl3
+bezskutecznie	pl35
+bezskuteczny	pl26
+bezslowny	pl3
+bezsolny	pl12
+bezsporny	pl26
+bezstarostny	sk19 cs18
+bezstavovce	sk12
+bezstavovec	sk12
+bezstratny	pl26
+bezstronnie	pl26
+bezstronnosc	pl16
+bezstronny	pl31
+bezszelestnie	pl26
+bezszelestny	pl26
+bezszeryfowy	pl12
+bezszmerowo	pl12
+bezsznurowy	pl12
+bezszumnie	pl12
+bezszwowy	pl12
+bezt	is26
+beztak	cs27
+bezte	cs15
+bezterminowo	pl26
+beztiaz	sk3
+beztiznost	cs3
+beztizny	cs13
+beztlenowy	pl26
+beztluszczowy	pl13
+beztresciowy	pl3
+beztresciwy	pl3
+beztrestnost	cs26 sk3
+beztrestny	cs13
+beztroski	pl30
+beztvary	cs13
+beztytulowy	pl3
+bezu	ast4 ext4 zai4
+bezu dxina	zai3
+bezuelen	lb4
+bezug	de47
+bezuge	de14
+bezuglich	de32
+bezugliches furwort	de3
+bezugna	lij3
+bezugspunkt	de28
+bezugsrahmen	de26
+bezugssystem	de26
+bezugswort	de26
+bezuhan	hu12
+bezuiden	nl26
+bezuinigen	nl34
+bezuiniging	nl29
+bezuinigingen	nl30
+bezuman	sr12 hr12 bs12
+bezumlje	sr12 hr12 bs12
+bezumnik	sr12 hr12 bs12
+bezung	mbb4
+bezurocny	cs13
+bezuschussen	de26
+bezuslovna predaja	sr12 hr12 bs12
+bezuspeh	hr12 bs12
+bezuspjeh	sr12 hr12 bs12
+bezustannie	pl32
+bezustannosc	pl3
+bezustanny	pl26
+bezusterkowy	pl12
+bezutesny	cs13
+bezuuch	cim4
+bezuuchan	cim4
+bezuvjetan	sr12 hr12 bs12
+bezuzdny	cs13
+bezuzyteczne	pl12
+bezuzyteczny	pl21
+bezva	cs29
+bezvadny	cs18
+bezvadu	lv33
+bezvan	ku35
+bezvedomi	cs26
+bezvedomie	sk12
+bezverec	cs13 sk12
+bezvezan	sr12 hr12 bs12
+bezvezarije	sr12 hr12 bs12
+bezvizovy	cs13 sk3
+bezvladi	cs14
+bezvladie	sk3
+bezvlasce	sr3 hr3 bs3
+bezvlasy	cs3
+bezvrijedan	sr12 hr12 bs12
+bezvucni	sr3 hr3 bs3
+bezvyhradny	cs13
+bezvyrazny	cs13
+bezvysledny	cs13
+bezvyznamny	cs16
+bezwaar	nl43
+bezwaar maken	nl12
+bezwaarschrift	nl26
+bezwaren	nl29
+bezwartosciowy	pl14
+bezwarunkowy	pl26
+bezweerder	nl26
+bezweet	nl26
+bezweifeln	de36
+bezweifelt	de25
+bezweifle	de28
+bezwen	gcr4 ht4
+bezwengen	lb3
+bezweren	nl26
+bezwering	nl26
+bezwiednie	pl26
+bezwiedny	pl26
+bezwijken	nl30
+bezwijmen	nl26
+bezwijming	nl12
+bezwin	mfe4
+bezwingen	de33
+bezwinger	de26
+bezwingerin	de12
+bezwizowy	pl26
+bezwlad	pl13
+bezwladnosc	pl13
+bezwladny	pl13
+bezwlosy	pl13
+bezwodnik	pl26
+bezwodnik kwasowy	pl12
+bezwodny	pl26
+bezwodzie	pl12
+bezwonny	pl26
+bezwstyd	pl26
+bezwstydnie	pl28
+bezwstydnosc	pl3
+bezwstydny	pl26
+bezwungen	de23
+bezwymiarowy	pl26
+bezwyrazowy	pl12
+bezwyznaniowiec	pl12
+bezwzglednie	pl23
+bezwzglednosc	pl13
+bezwzgledny	pl20
+bezza'	mt22
+bezzaf	gho4 kab4
+bezzalogowiec	pl13
+bezzalogowy	pl16
+bezzalogowy statek powietrzny	pl3
+bezzapachowy	pl26
+bezzasadnie	pl26
+bezzasadny	pl26
+bezzebny	pl13
+bezzeg	hu29
+bezzem	nds4
+bezzenstvi	cs3
+bezzenstvo	sk3
+bezzez	rif4
+bezziegħ	mt35
+bezziegħi	mt35
+bezziro	goh4
+bezzisto	goh4
+bezzuby	cs13 sk3
+bezzul	mt22
+bezzula	mt22
+bezzun	mt35
+bezzwlocznie	pl19
+bezzwloczny	pl3
+dhyana	fi12
+dhywar	kw4
+dhywarlinen	kw4
+dhyworth	kw4
+dˈoː	lmw4
+dˈoːno	peq4
+dˈoːˤz u	aqc4
+eɬkax	taa4
+faƙiri	ha35
+hnw	egy4
+hnwt tꜣwj	egy4
+hrɨkɨ	wca4
+həyacan	az35
+həyasiz	az35
+həyat	az35
+həyat tərzi	az35
+həyat təsdiqləyici	az35
+həyat yoldasi	az35
+həyata kecirmək	az35
+həyati təsdiqləyən	az35
+həyqʷ	hur4
+həyvan	klj4 ttt4
+həyvon	tly4
+həyəcan	az35
+həyəcanli	az35
+həyət	az35
+iɲi tːat	mur4
+ltunga	mas4
+ltungai	mas4
+lɪːu⁴⁵	zyg4
+lɪː⁴²	zyg4
+mfi	zdj4
+mfiadini	sw35
+mfikiriaji	sw35
+mfilisi	sw35
+mfilisti	sw35
+mfinda	ktu4 kg4
+mfingimfingi	xh35
+mfini	sw35
+mfinlendi	sw35
+mfinyanzi	sw35
+mfinɛ	aba4
+mfiri	jmc4 rof4 rwk4 vun4
+mfiri o saa	jmc4 rof4 rwk4 vun4
+mfistiki	sw35
+mfit'i	ote4
+mfiti	ny4
+mfitiaseɛ	ak4
+mfitini	sw35
+mfiwa	sw35
+mαρεγκα	el12
+nwt	egy4
+nwtj	egy4
+nwtwt	egy4
+nʉrava	cub4
+oih	ktv3
+oihan	eu35
+oihan beltza	eu35
+oihartzun	eu35
+oihe	chn4
+oihukatu	eu35
+oihwaˀ	cay4
+omər	az35
+orχˤilinnut	aqc4
+oŋko	orh4
+pzs	sl28
+rɨte	huu4
+sof	en26 vo3
+sof a	non3
+sofa	is46 id42 de42 da41 lt41 ms40 en38 no37 sw35 uz35 af35 eu35 nl32 pt31
+sofa cama	es3 pt3
+sofa malas	id12
+sofa yfir sig	is12
+sofabord	no26 da12
+sofaen	no33 da33
+sofala	tby4
+sofaltrulken	arn3
+sofandi	is29
+sofanum	is12
+sofar	ku22
+sofarer	da3
+sofarieshan	jam4
+sofart	da18
+sofatisch	de26
+sofben	tr3
+sofbol	ms23 es13
+sofe	se4
+sofea	ms25
+sofegar	lmo4 vec4
+sofegarse	vec4
+sofele	kg4 ln4
+sofer	ro30 sk24 az22 ku22 sl22 cs18 hr17 vec4
+sofera	lv13 sk12
+sofere	lt3 lv3
+soferi	lv18 ro12
+soferiem	lv12
+soferis	lv30 lt3
+soferita	ro3
+soferka	cs13 sk3 sl3
+sofern	de45
+soferovat	sk21
+sofersajbna	sr3 hr3 bs3
+sofersky preukaz	sk3
+sofert	ca30
+soferul	ro25
+soferului	ro12
+soff	lb4
+soffa	sv40 cy35 ksh4 se3
+soffan	sv36
+soffbord	sv28
+soffega	lmo3
+sofferente	it33
+sofferenza	it43
+sofferenze	it30
+soffermare	it26
+sofferto	it31
+soffia	cy35 it24 is16
+soffiare	it32
+soffiarsi	it26
+soffiarsi il naso	it12
+soffiata	it30
+soffice	it34
+soffietto	it26
+soffio	it36
+soffione	it26
+soffitta	it34
+soffitto	it40
+soffitto di cristallo	it12
+soffitto di vetro	it12
+soffiu	is12
+soffkudde	sv26
+sofflar	ie4 rm4
+soffocante	it31
+soffocare	it35
+soffocarsi	it26
+soffocato	it23
+soffocotto	it12
+soffor	sv21
+soffrance	fro4
+soffratta	it12
+soffre	it32
+soffregare	it12
+soffrendo	it26
+soffri	it23
+soffrire	it43
+soffriva	it24
+soffro	it27
+soffrono	it29
+sofheicthe	ga35
+sofhriotal	ga35
+sofi	sv30 lt26 en24 is23 ms22 tft4
+sofia	sv44 ro42 fi42 it42 pt41 pl40 ca39 da39 sk39 ms39 no39 de37 en37 nl37
+sofiah	ms26
+sofian	fi25
+sofiar	vec4
+sofid	is16
+sofie	da44 no39 cs37 sv28 nl27 en25
+sofii	pl28
+sofija	lt41 sr41 hr41 bs41 lv39 sl34 da12 dsb4
+sofijas	lv24
+sofijos	lt28
+sofiju	lv26
+sofina	mg35
+sofinkazandrano	mg22
+sofio	eo35
+sofism	ro12
+sofisma	es26 pt26 it26 cs12 ca12
+sofismar	pt12
+sofisme	nl26
+sofismi	fi26
+sofismo	es26
+sofist	ro12 da12 sr12 hr12 bs12
+sofista	gl35 es26 pt26 it26 pl26 ca26 cs12 sc4
+sofisteri	sv12
+sofisti	fi26
+sofistica	it26 ro12
+sofisticacao	pt18
+sofisticacio	ca15
+sofisticacion	es16
+sofisticada	pt24 ca23 es23
+sofisticadas	pt23
+sofisticado	pt36 es35
+sofisticado, refinado	es12
+sofisticados	pt25 es22
+sofisticar	ca26
+sofisticat	ro37 ca35
+sofisticata	it23 ro11
+sofisticate	ro25
+sofisticato	it24
+sofisticazione	it26
+sofisticheria	it12
+sofistico	it26
+sofistike	tr35
+sofistikerad	sv32
+sofistikerede	da22
+sofistikeret	da25
+sofistikert	no33 nn4
+sofistikerte	no22
+sofistikoitunut	fi26
+sofisto	eo35
+sofistyka	pl26
+sofitar	ast4
+sofiti	ku22
+sofiya	az35 uz35 tk22 an4 crh4 io4 qu4 rmy4
+sofizm	pl12
+sofizmat	pl26
+sofja	sq35 mt35 izh4
+sofje	sq35
+sofla	lfn4 fur3
+soflama	es26
+soflar	an4
+soflet	fur4
+sofliar	cy35
+soflik	uz35
+sofn	is19
+sofna	is40 non4
+sofna hinsta svefni	is12
+sofna svefninum langa	is12
+sofnar	is23
+sofnin	is11
+sofnudi	is12
+sofnudinn	is10
+sofnudinum	is13
+sofnudir	is10
+sofnudu	is15
+sofnudum	is11
+sofnudur	is21
+sofnudurinn	is13
+sofnudust	is15
+sofnum	is16
+sofnun	is18
+sofo	eo35 tft4
+sofocante	es29
+sofocar	es32
+sofocarse	es26
+sofocle	it29 ro12
+sofocles	gl22 es14 ca13 pt13 ast3 oc3
+sofocli	scn3
+sofoco	es26
+sofofo	yo22
+sofohli	akz4
+sofokle	sr12 hr12 bs12
+sofokles	eu35 pl26 cs26 sv26 no26 fi26 tr12 da12 sk12 is3
+sofoklis	lt12
+sofoklo	eo35 sr12 hr12 bs12
+sofokls	lv12
+sofolito	eo35
+sofolk	da9
+sofoni	ht4
+sofonia	it26 co4 scn3
+sofonias	eu35 pt26 es13 io4 cs3 sk3 an3 ceb3 war3
+sofonie	fur4
+sofonies	ca26 ast3
+sofonija	sl12
+sofonija gramata	lv3
+sofonijo knyga	lt12
+sofonya	tk22
+sofoori	fi3
+sofor	hu30 tr29 crh3
+soforific	ca3
+soforino	eo22
+soforo	eo22
+sofort	de53 hu13
+soforthilfe	de26
+sofortig	de26
+sofortige	de27
+sofortigen	de25
+sofortiger	de25
+sofortiges karma	de12
+sofortnachricht	de12
+soforu	tr18
+sofos	lt32
+sofot	kyj4
+sofra	tr35 pt24 crh4 gag4 rup3
+sofra takimi	tr3
+sofraja	ca12
+sofraja del brac	ca3
+sofran	ro3
+sofranas	ro3
+sofranel	ro3
+sofranell	lmo4
+sofrasi	tr13
+sofre	pt35 ca31 oc4
+sofredor	pt30
+sofreguidao	pt13
+sofreir	es13
+sofreix	ca23
+sofreixen	ca21
+sofrem	pt32
+sofremos	pt25
+sofrendo	pt33
+sofrer	pt45
+sofrera	pt10
+sofreram	pt30
+sofreu	pt35
+sofri	pt26
+sofria	pt28
+sofrida	pt27
+sofridas	pt23
+sofrido	pt31
+sofridos	pt26
+sofriment	ca38
+sofrimento	pt46
+sofrimentos	pt24
+sofrir	ca38 oc4
+sofrito	es26
+sofrivel	pt13
+sofro	pt24
+sofronie	ro26
+soft	en47 cs38 ro38 tl30 id30 da29 sv29 it29 pl29 ms28 sk27 fr27 nl27 tr26
+soft ice	fi12
+soft power	fr12 de12
+soft skill	de12
+softa	fi32 tr12
+softbal	af35 nl30 cs26
+softball	en37 de26 fr26 es26 pt26 pl26 fi26 ms22 ro12 hu12 sc4
+softbol	es26 pt26 ca26
+softbolas	lt12
+softboll	sv26
+softbols	lv12
+softdrinks	tl26
+softe	ang4
+softeis	de26
+softeks	id12
+softewere	nso4
+softice	da12
+softijs	nl26
+softis	no26 fi12
+softiweeriya	wal4
+softly	en38 ms21
+softuer	sq35 vec3
+softvaro	eo35
+softver	sr42 hr42 bs42 sq35 sk33
+softverove	sk13
+softveru	sk20
+softwara	hsb4
+software	tl48 pt48 en48 ro47 it47 es46 de46 cs45 nl45 da44 pl38 eu35 id33 sk33
+software dannoso	it12
+software de open source	ro3
+software de sursa deschisa	ro3
+software espia	es3
+software gratis	pt3
+software gratuito	pt12
+software kaltegarria	eu35
+software liber	ro12
+software libero	it12
+software liberu	sc4
+software libre	es12
+software livre	pt12
+software rau intentionat	ro3
+softwareentwickler	de32
+softwareentwicklung	de32
+softwaren	da24
+softwarepakket	nl26
+softwareprogramma	nl26
+softwares	pt29
+softwaretechnik	de26
+softwaro	io4
+softwarove inzenyrstvi	cs3
+softwarovy	cs18
+softwarovy inzenyr	cs3
+softwaru	cs30
+softwer	mt35 es3
+sofu	tr12 lad4 nia4 njh3
+sofucli	scn4
+sofugl	da3
+sofuluk	tr12
+sofuonejs	sgs3
+sofus	da21
+sofutu	tft4
+sofwe	ms12
+sofya	ku35 tr34
+sofyan	id28
+sofyor	tk22
+sofyrboder	da3
+sofɛlɛ	ln4
+sofʉ	tsu4
+ure	sl42 yo35 en28 da28 sq22 tr21 vi9 mi4 aer4 dum4 enm4 rrm4 rap4 rar4
+ure'	min4
+urea	en28 es28 it26 cs26 sv26 no26 fi26 ca26 ms23 id22 da12 sr12 hr12 bs12
+ureaasi	fi12
+ureacla	ruq3
+ureacle	rup3
+ureaclje	rup4
+ureaclji	rup4
+urealistisk	no37 da35 nn4
+urealistiske	no20
+ureasa	es26
+urease	pt26 de26 fr13
+ureasi	it26
+ureaz	hu3
+ureaza	pl12 ro12 sk3
+ureche	ro41
+ureche externa	ro3
+ureche interna	ro3
+ureche medie	ro12
+urechea	ro29
+urechelnita	ro3
+urechi	ro32
+urechia	ro25
+urechii	ro25
+urechile	ro31
+urechlja	rup3
+urecia	rgn3
+urecle	ruo3
+ured	sr42 hr42 bs42
+ured za informacije	sr12 hr12 bs12
+uredaj	sr30 hr30 bs30
+uredaji	sr27 hr27 bs27
+uredan	sr34 hr34 bs34
+uredba	sl27
+uredbo	sl25
+uredd	no31 nn4
+uredelig	da12
+uredi	sl32
+uredija	lt15
+uredijos	lt19
+uredil	sl35
+uredila	sl30
+uredili	sl33
+uredilo	sl25
+uredimo	sl29
+uredite	sl27
+ureditev	sl45
+urediti	sl44 sr36 hr36 bs36
+ureditve	sl31
+ureditvi	sl29
+uredivac	sr3 hr3 bs3
+uredivati	sr3 hr3 bs3
+urediwn	bzt4
+uredjeza	zdj4
+uredla	lld3
+uredne	cs13
+uredni	cs18
+uredni hodiny	cs3
+uredni jazyk	cs3
+uredni siml	cs3
+urednica	sl39 sr36 hr36 bs36
+urednice	cs19
+urednici	cs19
+urednicke	cs12
+urednik	sr47 hr47 bs47 sl44 cs28
+urednika	sl29 cs14
+uredniki	sl28
+urednikov	sl25
+uredniku	cs18
+uredniky	cs14
+uredniskega	sl13
+urednisko	sl12
+urednistva	sl14
+urednistvo	sl15
+urednistvu	sl14
+uredno	hr36
+uredo	la35
+uredu	sr39 hr39 bs39
+uree	fr14
+ureeru	ja12
+urefu	sw35
+urefushaji	sw35
+ureg	hu19
+uregelmaessig	da21
+uregelmaessige	da9
+uregelmaessigheder	da10
+uregelmaessigt verbum	da3
+uregelmessig	no31
+uregelmessig verb	no12 nn4
+uregelrett	no12 nn4
+ureges	hu12
+uregia	lmo4
+uregistrert	no29 nn4
+ureglia	rm4
+ureglier	rm4
+ureglin	rm4
+uregulert	no28 nn4
+uregulowac	pl17
+uregulowania prawne	pl12
+urei	ja12 srn4
+ureia	pt26 rm4 lld3
+ureinhet	no12
+ureinsleg	nn4
+ureinslig	no12
+ureinwohner	de33
+ureinwohnerin	de26
+ureja	sl31
+urejajo	sl28
+urejal	sl27
+urejanja	sl27
+urejanje	sl33
+urejanju	sl28
+urejati	sl34
+urejen	sl32
+urejena	sl32
+urejene	sl29
+urejeni	sl28
+urejenih	sl28
+urejeno	sl34
+urek	min4 gag3
+urekebishaji	sw35
+urekeɓesha	zdj4
+ureklenmaa	gag3
+urekli	gag3
+ureklja	ruo3
+ureloc	lmo3
+urelt	is15
+ureltur	is17
+urem	tr3
+urema	swb4 zdj4
+urema seho	zdj4
+urembo	sw35
+ureme	tr28
+ureme organlari	tr3
+ureme sistemi	tr3
+uremek	tr17
+uremi	sv26 tr3
+uremia	es26 pt26 it26 fi26 ca13 pl12 hu3 sk3
+uremie	fr13 ro12
+uren	nl48 no31 da12
+urene	da24 no20
+ureneere	li4
+urenga hamili	zdj4
+urenga mimba	wlc4
+urenhet	no26
+urenieere	li3
+urenkel	de30
+urenkelin	de26
+urenkelkind	de12
+urenlang	nl36
+urenlig	da12
+ureno	sw35 asa4 ebu4 guz4 kam4 ki4 luy4 jmc4 mas4 rof4 rwk4 saq4 dav4 teo4
+urenslig	no26
+urent farvann	no12
+urenɗeha	zdj4
+urenɗesheha	zdj4
+ureo	eo35
+urere	yo35
+ureru	ja12
+ures	hu34 sr12 hr12 bs12
+ures halmaz	hu3
+uresavati	hr3
+uresen	hu16
+ureshii	ja12
+uresiti	hr12
+uresjarat	hu3
+uresnicevanje	sl13
+uresnici	sl13
+uresnicijo	sl13
+uresnicil	sl13
+uresnicila	sl14
+uresnicile	sl13
+uresnicitev	sl13
+uresniciti	sl13
+uresseg	hu21
+ureszkoz	hu3
+uret	da42
+uretako eski	eu35
+uretan	nn4
+uretar	sv3
+uretec	tr3
+ureten	tr22
+ureter	la35 pt26 de26 sq22 es13 ca13 id12 ro12 tr3 hu3
+uretere	it26 fr13
+uretero	eo35
+uretfaerdig	da19
+uretfaerdighed	da20
+uretfaerdigt	da16
+urethra	la35 en28 de26 nl26
+urethre	fr3
+urethritis	de26
+uretici	tr27
+ureticiler	tr13
+ureticileri	tr18
+ureticisi	tr18
+uretildi	tr13
+uretildigi	tr13
+uretilen	tr24
+uretilir	tr14
+uretilmektedir	tr16
+uretilmesi	tr13
+uretilmis	tr19
+uretilmistir	tr16
+uretim	tr36
+uretim araclari	tr3
+uretimde	tr13
+uretime	tr17
+uretimi	tr25
+uretimin	tr14
+uretiminde	tr18
+uretimine	tr17
+uretimini	tr16
+uretiminin	tr16
+uretir	tr15
+uretiyor	tr14
+uretken	tr24
+uretme	tr15
+uretmek	tr29
+uretmek; yapmak	tr3
+uretmektedir	tr12
+uretmeye	tr16
+uretra	gl35 mt35 pt28 es27 it27 cs26 ca26 id12 ast4 tr3 sl3 su3
+uretre	fr14
+uretriitti	fi26
+uretrita	ro3
+uretrite	it26 fr13
+uretritida	cs26
+uretritis	es26
+uretro	eo35 io4
+uretru	ro12
+urett	no37
+urettet graf	no12
+urettferdig	no42 nn4
+urettferdige	no21
+urettferdighet	no34
+uretti	tr14
+urettigi	tr19
+urettmessig	no23
+uretu	mi3
+ureueng	ace3
+ureum	nl26
+urevanec	sk12
+urewe	zdj4
+urez	ro28
+urez bete	eu35
+ureztatu ahal	eu35
+ureɣ	tzm4 kab4
+wud	ceb4 mel4 mkj4 bar3
+wuda	jv4 kaw4
+wudalianchi	pl12
+wudar	rom4
+wuddelkhaied	stq4
+wudden	sco4
+wuddu	ff4
+wuddy	sco4
+wudeakeak	mh3
+wudel	frr4
+wudeligv	chr4
+wudere	ff4
+wudha	wrh4
+wudhel wudhel	wyi3
+wudhu	id27
+wudig	ang4
+wudige	chr4
+wudiht	ang4
+wudjin	pox3
+wudkabbe	mh3
+wudojc	dsb4
+wudowa	dsb4 hsb4
+wudra	dsb4 hsb4
+wudrapac	hsb3
+wudu	de26 pl26 id12 tl12 bor4 ang4 hio3
+wudubaere	ang3
+wuducoc	ang4
+wuduheawere	ang4
+wuduk	ms36 kaw4
+wuduland	ang4
+wuduru	ff4
+wuduwasa	ang4
+wudzih	tcb4
+wudʒa꞉	orh4
+zbrajanje	hr12
+zbrajati	hr12
+zbral	sl33
+zbrala	sl30
+zbrali	sl34
+zbralo	sl29
+zbran	cs32 sk32
+zbran hromadneho niceni	cs3
+zbran hromadneho nicenia	sk3
+zbrana	sl30 mt22
+zbranami	sk17
+zbrane	sk47 cs35 sl30
+zbranemi	cs18
+zbrani	sl30 cs25 sk23
+zbranih	sl30
+zbrano	sl28
+zbranou	sk17
+zbrati	sl42
+zbrati se	sl12
+zbraz	sq35
+zbrazeti	sq22
+zbrda zdola	sr3 hr3 bs3
+zbres	sq35
+zbrida	csb4
+zbrinjavanje	sr36 hr36 bs36
+zbrinjavati	hr12 bs12
+zbrinuti	sr32 hr32 bs32
+zbrisati	sr12 hr12 bs12
+zbritja	sq35
+zbritje	sq35
+zbrkle	cs27
+zbrkly	cs13
+zbrocze	pl12
+zbroczyc	pl3
+zbrodni	pl36
+zbrodnia	pl40
+zbrodnia i kara	pl12
+zbrodnia nie poplaca	pl3
+zbrodnia przeciwko ludzkosci	pl3
+zbrodnia wojenna	pl12
+zbrodniarka	pl26
+zbrodniarz	pl32
+zbrodniarz wojenny	pl12
+zbrodniarzy	pl26
+zbrodniczosc	pl3
+zbrodniczy	pl26
+zbrodnie	pl32
+zbroffa	mt22
+zbroic	pl13
+zbroj	cs32 sr12 hr12 bs12
+zbroja	pl31
+zbrojeni	cs22
+zbrojenie	pl26
+zbrojit	cs26 sk3
+zbrojiti	hr12
+zbrojne	pl29
+zbrojnej	pl25
+zbrojni	cs12
+zbrojnica	sk31
+zbrojnice	cs34
+zbrojnych	pl33
+zbrojovka	cs28
+zbrojovky	cs26
+zbrojownia	pl26
+zbrusu	cs26
+zbrusu novy	cs3
+zbrylanie	pl12
+ŧfawŧ	rif4
+ȼesu	str4
+ɣassad	shi4
+ˈoːmaŋ	pms4
+ˈoːwwi	dgl4
+ˈoːŋʒ a	pms4
+εγξυλος	grc4
+νοκ	el29
+ρυθμιζει	el26
+ρυθμιζω	el12
+ρυθμικη γυμναστικη	el12
+ρυθμισεισ	el33
+ρυθμιση	el45
+ρυθμισησ	el28
+ρυθμιστης τασης	el12
+ρυθμο	el35
+ρυθμοι	el24
+ρυθμος	el12 grc4
+ρυθμοσ	el31
+ρυθμου	el28
+ρυθμουσ	el32
+φευ	el12 grc4
+φευγαλεος	el12
+φευγατος	el12
+φευγει	el36
+φευγεισ	el34
+φευγετε	el26
+φευγοντασ	el28
+φευγουμε	el28
+φευγουν	el33
+φευγω	el43 grc4
+ων	grc4
+бен	mk37 bg33 ru33 uk32 sr12 ce4 yah4
+бена	ru26
+беназир	tg35
+бенарес	ru26
+бенгал	mn35 mk33
+бенгал аилагы	tk35
+бенгал богъаз	krc4
+бенгал керфези	crh4
+бенгал култыгы	tt4
+бенгал хомото	sah4
+бенгал хыжьэ	kbd4
+бенгал хэл	mn35
+бенгал қолтығы	kaa4
+бенгал ҡултығы	ba4
+бенгали	os4
+бенгалииы бакӕлӕн	os4
+бенгалия	ky35 ru26 bg12
+бенгалия шығанағы	kk35
+бенгалонь ведьзюра	mdf4
+бенгалски	mk32 sr12 bg12
+бенгалски език	bg12
+бенгалски залив	sr12 bg12 mk12
+бенгалски заљев	sr12
+бенгалски огън	bg12
+бенгалски тигар	mk12
+бенгалски јазик	mk12
+бенгалски језик	sr12
+бенгалуру	ru12 bg12
+бенгалча	tk35
+бенгалын көл уcн	xal4
+бенгальская	be35
+бенгальская кошка	ru12
+бенгальская мова	be35
+бенгальскии	ru26
+бенгальскии залив	ru12
+бенгальскии огонь	ru12
+бенгальскии тигр	ru12
+бенгальскии язык	ru12
+бенгальскі	be35
+бенгальскі агонь	be35
+бенгальскі заліу	be35
+бенгальська	uk26
+бенгальська затока	uk12
+бенгальська мова	uk12
+бенгальськии	uk26
+бенгальськии вогник	uk12
+бенгальськии вогонь	uk12
+бенгальськии тигр	uk12
+бенгалія	be35 uk26
+бенгкулу	bg12
+бенголи ғарби	tg35
+бенд	mk44 bg38 sr12
+бенджамин	bg38 ru36
+бендзин	ru12
+бендин	ru12
+бендисува	mk28
+бендови	mk29
+бендот	mk34
+бенедикт	bg36 mk28 ru25 sr12
+бенедиктин	ru26
+бенедиктинскии	ru26
+бенет	ru26 bg26 mk25
+бенефит	mk27
+бенефициар	ru26
+бенефициарии	ru26
+бенефициент	bg12
+бенефиции	mk27
+бенефіціар	uk26
+бензазапраука	be35
+бензакалонка	be35
+бензапіла	be35
+бензен	uk26 mk26 sr12
+бензиламин	ru12
+бензин	bg42 ru41 uk41 mk40 kk35 ky35 tg35 mn35 sr12 dng4 tt4 sah4
+бензин игъэхъопӏэ	ady4
+бензин колонкасы	kk35
+бензин түгээгүүр	mn35
+бензин құю станциясы	kk35
+бензина	ru27 bg24
+бензинныи	ru12
+бензиностанции	bg25
+бензиностанция	bg35
+бензинот	mk26
+бензинска	mk26
+бензинска пумпа	sr12 mk12
+бензинска станица	mk12
+бензину	uk27
+бензиска пумпа	mk12
+бензоат натрия	ru12
+бензобак	ru26
+бензовоз	ru26 uk26
+бензодиазепин	ru26
+бензоена киселина	bg12
+бензозаправка	ky35 ru26 uk12
+бензозаправочная колонка	ru12
+бензозаправочная станция	ru12
+бензоина кислота	uk12
+бензоиная кислота	ru12
+бензоиная кіслата	be35
+бензоиныи альдегид	ru12
+бензоколонка	ky35 tg35 ru26 uk26
+бензол	kk35 be35 ru26 uk26 sr12 bg12
+бензопила	ru26 uk26
+бензін	be35
+бени	bg24 mk24
+бенилюкс	ba4 cv4 xal4 tt4
+бенин	kk35 uz35 ky35 tg35 mn35 mk31 ru26 sr12 bg12 ce4 cv4 os4 udm4
+бенка	mk26 bg12
+бенкет	uk33
+бенковски	bg31
+беннетт	ru32
+беном	tg35
+бент	bg30
+бентежить	uk26
+бентежнии	uk26
+бентли	ru33 bg30
+бенто	ru26
+бентос	ru26 sr12
+бенчмарк	uk26 bg12
+беньсі	uk12
+бенэ	ket4
+бенілюкс	uk26
+бенін	be35 uk26
+бенџамин	mk38
+бенџо	mk26 sr12
+гим	sr12
+гималаи	ru27 ce4
+гималаи таула	krc4
+гималаи таулары	kaa4
+гималаилар	tt4
+гималаиская соль	ru12
+гималаиская цивета	ru12
+гималаискии медведь	ru12
+гималаитӕ	os4
+гималаихэр	kbd4
+гимен	ru26
+гимении	ru26
+гими	lez4 tab4
+гимиш	lez4
+гиммлер	ru29
+гимн	ru40 kk35 ky35 ba4 ce4 os4 alt4
+гимна	ru26 myv4
+гимназии	ru30 bg26
+гимназистка	mk12
+гимназия	bg45 tg35
+гимназията	bg34
+гимназија	mk42 sr12
+гимназијалка	mk26
+гимназијата	mk29
+гимнаст	kk35 ru30
+гимнастика	bg42 ru35 mk34 sr12
+гимнастике	ru25
+гимнастичар	mk26
+гимнастичарка	mk26
+гимнастически салон	bg12
+гимнастическии	ru26
+гимнастическии зал	ru12
+гимнастичка сала	sr12 mk12
+гимнастички	mk26
+гимнастка	ru32
+гиму	ddo4
+егіз	kk35
+егіздер	kk35
+егіпет	be35
+егіпцянка	be35
+егіпцянін	be35
+елла	sjd4
+еллада	uk26
+елле	sjd4
+еллеи	sjd4
+еллинъ	cu4
+ея	ru12
+зок	udm4
+зокна	rsk4
+зокор	ru12
+зокрема	uk54
+зокум	bg12
+зокъал	udi4
+зокъо	os4
+кѹръ	cu4
+нд	be35 uk32 bg12
+обценьки	uk26
+орған	kjh4
+орғах	kjh4
+тaри	cv4
+төө	ky35
+төө куш	ky35
+төөгү	tyv4
+төөлүүр хорхои	mn35
+төөҗг	xal4
+цәв	xal4
+эигысӄын	ckt4
+ӡугу	ude4
+դժգոհ	hy35 xcl4
+դժգոհություն	hy35
+դժգույն	hy35
+խտօշարակ	hy35
+հմուլ	hy35
+որմ	xcl4
+որմզդեղն	hy35
+որմիզդ	hy35
+որմնադիր	hy35
+որմնանկար	hy35
+որմնանկարչություն	hy35
+որմնաշարել	hy35
+בי"ס	he28
+כויה	he26
+כוית	he26
+לצפון	he31
+לצפות	he39
+לצפייה	he32
+פײנד	yi4
+פײנט	yi4
+פײנט האבן	yi4
+פײנטשאפט	yi4
+פײניקונג	yi4
+פײנקוכן	yi4
+קקדו	he26
+רבע	he45
+רבעון	he36
+רבעון 1	he12
+רבעון 2	he12
+רבעון 3	he12
+רבעון 4	he12
+רבעים	he26
+רבע׳	he12
+שתגיד	he30
+שתגיע	he29
+انضاج	ar26
+انضب	ar12 apc4
+انضباط	ar30 fa26
+انضباط اوقات	ur12
+انضباطي	fa27
+انضم	ar45
+انضم الي	ar12
+انضمام	fa33 ur31 ar30
+انضمت	ar31
+انضموا	ar26
+تسلا	ar30 fa29
+تسلسل	ar36 ur33
+تسلط	ur42 fa34 ar31 ota4
+تسلق	ar39
+تسلق الجبال	ar12
+تسلل	ar39
+تسلم	ar43 acw4
+تسلي	ur35 fa22 ajp4
+تسلياں	ur21
+تسليت	fa33
+تسليح	ar36
+تسليحات	fa30 ota4
+تسليحاتي	fa27
+تسليط	ar28
+تسليك	ar26
+تسليم	fa46 ar45 ur42 ps35
+تسليم بي قيد و شرط	fa12
+تسليم شدن	fa12
+تسليمه	ar27
+تسليمها	ar26
+تسليه	ar34 apc4 ajp4
+جا	fa56 ar37 ug35 arz4 hac4 acw4 ary4 ajp4 aeb4
+حبطرش	ajp4
+خفا	ur27 fa25
+خفاش	fa41 ar30 arz4 ota4
+خفاف	ar26
+خفاقه	ar26
+خفان ، خفاف	ar12
+خەزان	ckb4
+خەزايي	ckb4
+خەزوور	ckb4
+خەزينيدە بار	ug35
+خەزينيچي	ug35
+خەزينە	ug35
+خەزينە قالدۇقي	ug35
+خەزينە قۇرۇپ كەتمەك	ug35
+خەزينە چېكي	ug35
+خەزێم	ckb4
+خەزەر ديڭگېزې	tt4
+خەزەڵوەر	ckb4
+دژم	fa12 ur12
+دژمن	bal4
+رخص	ar27
+رخصت	ur44 ps35 ota4
+رخصتي	ur26
+رخصه	ar44 arz4
+رخصه سواقه	ar12
+رخصه سياقه	ar12
+رخصه قياده	ar12
+سرش	fa39
+سرشار	fa32 ur30
+سرشارسازي اب	fa12
+سرشان	fa26
+سرشت	fa36 ur12
+سرشتن	fa12
+سرشتو	sd35
+سرشماري	fa37
+سرشماريها	fa12
+سرشمېرنه	ps35
+سرشناس	fa41
+سرشو	fa28
+سرشون	fa32
+سرشير	fa12
+سرشٹي	ur12
+سپگيٹي	ur12
+غۇژمەك	ug35
+غۇژمەك يۆسكەن يوت كۆپ	ug35
+غۇژمەك چيڭگيليك	ug35
+غۇژۇلديماق	ug35
+فنحن	ar36
+كفه	fa24 ary4 ajp4
+كفه مدوره	ar12
+كوگ	bqi4
+كوگم	chg4
+كوگو	plk4
+كوگېرېنت	ug35
+كوگېرېنسييە	ug35
+كھؠما	ks4
+كھؠن چؠن	ks4
+لۇن	ug35
+ملن	ur36
+ملنا	ur45
+ملنسار	ur33
+ملني	ur29
+ملنگ	ur34 fa12 ush4
+ملنگي	ur22
+ملنے	ur42
+ههموكهس	ckb4
+ههمولا	ckb4
+يہ	ur69 ks4
+يېكتوپلاست	ug35
+يېكتوپيك ھاميليدارليق	ug35
+يېكران	ug35
+يېكران تام	ug35
+يېكران چۈشەندۈرۈشي	ug35
+يېكرانلاش	ug35
+يېكرانليق تېلېفون	ug35
+يېكزوسفېرا	ug35
+يېكزېما	ug35
+يېكس سيمان پۇت	ug35
+يېكس نۇر	ug35
+يېكس نۇري	ug35
+يېكسا	ug35
+يېكسارخ	ug35
+يېكستراكسيييلەش	ug35
+يېكستراپولياتسييە	ug35
+يېكستريميزم	ug35
+يېكسترېموم قيممەت	ug35
+يېكسترېمۇم	ug35
+يېكسترېمۇم قيممەت	ug35
+يېكسترېمۇم نۇقتا	ug35
+يېكستېرييور يالگېبرا	ug35
+يېكسسيتون	ug35
+يېكسسيزييە يېنزيمي	ug35
+يېكسكاۋاتور	ug35
+يېكسكۇرسييە	ug35
+يېكسكۇرسييە قيلماق	ug35
+يېكسوتوكسين	ug35
+يېكسودۇس	ug35
+يېكسوپاتيك فاكتور	ug35
+يېكسپلاتسييە قيلينغۇچي سينيپ	ug35
+يېكسپورت	ug35
+يېكسپورت قيلماق	ug35
+يېكسپورتچي	ug35
+يېكسپوزيتسيييلەنميگەن كينو لېنتيسي	ug35
+يېكسپوزيتسييە	ug35
+يېكسپوزيتسييە يۆلچيگۈچ	ug35
+يېكسپيلاتاتسييە	ug35
+يېكسپيلاتاتسييە قيلماق	ug35
+يېكسپېديتسيييچي	ug35
+يېكسپېديتسييە	ug35
+يېكسپېديتور	ug35
+يېكلوگيت	ug35
+يېكليپتا يوتي	ug35
+يېكليپتيكا	ug35
+يېكوسفېرا	ug35
+يېكولوگيييليك	ug35
+يېكولوگيييليك تەڭپۇڭلۇق	ug35
+يېكولوگيييليك تەڭپۇڭلۇقي	ug35
+يېكولوگيييليك دېھقانچيليق	ug35
+يېكولوگيييليك سيستېما	ug35
+يېكولوگيييليك قۇرۇلۇش	ug35
+يېكولوگيييليك مۇھيت	ug35
+يېكولوگيييليك يېزا ييگيليكي	ug35
+يېكولوگيييليك يېزاييگيليكي	ug35
+يېكولوگييە	ug35
+يېكيسكيۋاتور	ug35
+يېكيلوگيييليك قۇرۇلۇش	ug35
+يېكيلوگيييليك مۇھيت	ug35
+يېكيلوگيييليك يېزا ييگيليك	ug35
+يېكين	ug35
+يېكينزار	ug35
+يېكينزارليق	ug35
+يېكۇ	ug35
+يېكۋاتور	ug35 tt4
+يېكۋاتور تېلېسكوپي	ug35
+يېكۋاتور تەتۈر يېقيمي	ug35
+يېكۋاتور تەكشيليكي	ug35
+يېكۋاتور جۇمھۇريييتي	ug35
+يېكۋاتور گۋينيييسي	ug35
+يېكۋاتور گۋينېييسي	ug35
+يېكۋادور	ug35
+يېكۋادور قوي تۆگيسي	ug35
+يېكۋيۋالېنت	ug35
+يېكۋيۋالېنت توسما	ug35
+يېكۋيۋالېنتليق	ug35
+يېكۋيۋالېنتليق مۇناسيۋەت	ug35
+يېكەك	ug35
+يېكەكليمەك	ug35
+يېكەن	ug35
+يېكەن توخۇسي	ug35
+يېكەن سۈندۈكي	ug35
+يېكەن سېريق قۇشقيچي	ug35
+يېكەن سېريقي	ug35
+يېكەن شاخسانيغۇچ	ug35
+يېكەن قاپ	ug35
+يېكەن يەلپۈگۈچ	ug35
+يېكەنداز	ug35
+پېر	ug35
+پېرتۇرباتسييە	ug35
+پېرتۇرباتسييە نەزەريييسي	ug35
+پېرخلوريك كيسلاتا	ug35
+پېررون	ug35
+پېرسوناژ	ug35
+پېرسيك	tt4
+پېرسييە	ug35
+پېرسييە قولتۇقي	ug35
+پېرسپېكتيۋ	ug35
+پېرسېي	tt4
+پېرسېيە دەريخي	ug35
+پېرفېنازين	ug35
+پېرل	ps35
+پېرليت	ug35
+پېرم	ug35
+پېرمانگانيك كيسلاتا	ug35
+پېرو	ps35
+پېرودل	ps35
+پېروزي	ps35
+پېروكسي	ug35
+پېروكسيد	ug35
+پېروكسيزوما	ug35
+پېروي	ps35
+پېروڑہ	gwt4
+پېروۋسكيت	ug35
+پېرياني	gwt4
+پېريتونېيوسكوپ	ug35
+پېريخون	ug35
+پېريخۇن	ug35
+پېريدوتيت	ug35
+پېريسكوپ	ug35
+پېريكارديت	ug35
+پېريكاردييە	ug35
+پېريوديك كيسلاتا	ug35
+پېرييوديك سيستېماسي	tt4
+پېريپال بېليقي	ug35
+پېرچ	ug35
+پېرہ	gwt4
+پېرۇ	ug35
+پېرۇ جۇمھۇريييتي	ug35
+پېرۇنيڭ قيسقيچە ياتيليشي	ug35
+پېرېۋوت	ug35
+پېرېۋوت باھاسي	ug35
+پېرېۋوت راسچوتي	ug35
+پېرېۋوت قوبۇللاش	ug35
+پېرېۋوت قيلغۇچي بانكا	ug35
+پېرېۋوت قيلماق	ug35
+پېرېۋوت نيسبيتي	ug35
+پېرېۋوت ياريتيش	ug35
+پېرېۋوت پۇل	ug35
+پېرېۋوت چېكي	ug35
+پېرېۋوت ھەققي	ug35
+پېرېۋود	ug35
+پېرېۋود قيلماق	ug35
+پېرېۋود چېكي	ug35
+پېرېۋود ھەققي	ug35
+ھي ھي	ug35
+ھي ھي ھي قيليپ كۈلمەك	ug35
+ہٹي	pa35 ur22 gju4
+ہٹيلا	ur12
+ہٹيں	ur23
+ܟܫܝܪܐ	aii4
+ܢܘܫܐ	syc4
+ܢܘܫܩܬܐ	arc4 syc4
+ܢܠܐ	syc4
+ࠍࠁࠉ	sam4
+अजहर	hi25
+उपज	hi41
+उपज वृद्धि	hi12
+उपजना	hi12
+उपजा	hi22
+उपजाऊ	hi35
+उपजाऊपन	hi12
+उपजाति	hi12 bho4
+उपजावल	bho4
+उपजी	hi23
+उपजीव्य	sa4
+उपजे	hi25
+घडियाल	ne35
+तळहात	mr35
+दगड	mr35
+दगडफूल	mr35
+धनबाद	hi30
+बेच	hi35
+बेचकर	hi28
+बेचता	hi26
+बेचती	hi23
+बेचते	hi28
+बेचना	hi39 kru4
+बेचने	hi36
+बेचने वाला	hi12
+बेचनेवाला	hi12
+बेचल	bho4
+बेचव	mr35
+बेचा	hi32
+बेचारा	hi39
+बेचारी	hi28
+बेचारे	hi33
+बेचाळीस	mr35
+बेची	hi27
+बेचीं	hi21
+बेचे	hi28
+बेचैन	hi40
+बेचैनी	hi28
+बेचो	hi24
+बेच्नु	ne35
+लैला	hi27
+होई	hi25
+উলঙ্গ	bn38
+নৰক	as4
+বঁটা	as4
+বঁটা চৰাই	as4
+বেল	bn46 as4
+বেলজিয়ান	bn23
+বেলজিয়াম	bn41 as4 bpy4
+বেলজিয়ামে	bn24
+বেলজিয়ামের	bn29
+বেলফাস্ট	bn26
+বেলা	bn50 as4
+বেলায়	bn36
+বেলার	bn29
+বেলারুশ	bn34
+বেলারুশিয়	bn26
+বেলারুশের	bn23
+বেলারুস	bpy4
+বেলাল	bn25
+বেলাৰুছ	as4
+বেলি	bn26 as4
+বেলিজ	bn26 bpy4
+বেলুচিস্তান	bn36
+বেলুচিস্তানের	bn24
+বেলুড়	bn24
+বেলুন	bn41 as4
+বেলুনের	bn23
+বেলেগ	as4
+বেলেগ কৰা	as4
+বেলেগ বেলেগ	as4
+বেলেগকৈ	as4
+বেলের	bn26
+বেলোরুশিয়া	bn12
+বেল্গ্রেড	bn12
+বেল্জিয়াম	as4
+বেল্ট	bn40 as4
+সপোন	as4
+ઈંધણ	gu35
+તોરત	gu35
+સૂપ	gu35
+સૂપડી	gu35
+வாசகம்	ta32
+வாசகர்	ta32
+வாசகர்கள்	ta29
+வாசனை	ta43
+வாசனையை	ta27
+வாசன்	ta32
+வாசம்	ta44
+வாசலில்	ta38
+வாசலுக்கு	ta28
+வாசலை	ta29
+வாசல்	ta46
+வாசஸ்தலம்	ta12
+வாசி	ta38
+வாசிகள்	ta28
+வாசிக்க	ta37
+வாசிக்கும்	ta30
+வாசிங்டன்	ta33
+வாசிங்டன், டி. சி	ta12
+வாசித்த	ta29
+வாசித்தார்	ta27
+வாசித்து	ta29
+வாசிப்பு	ta33
+வாசு	ta30
+வாசுகி	ta29
+வாசுதேவ	ta27
+வாசுதேவன்	ta30
+வாசுதேவ்	ta27
+ఓలి	te35
+కవాటము	te35
+ఖట్వ	te35
+మోదము	te35
+వశ్యము	te35
+వశ్యుడు	te35
+వాలిపో	te35
+వాలీబాల్	te35
+వాలు	te35
+వాలుకుర్చీ	te35
+వాల్రస్	te35
+వెగటు	te35
+ಶರಾಬು	kn35
+ആ	ml35
+ഇരിക്കുക	ml35
+ഭൂരിപക്ഷം	ml35
+മഴത്തുള്ളി	ml35
+ඝෙන්ට්	si35
+බැංකුව	si35
+බැංකොක්	si35
+මරියා මග්දලේනා	si35
+මරියෙහම්න්	si35
+සපොරෝසියේ	si35
+คิด	th35
+คิดค้น	th35
+คิดถึง	th35
+คิดสั้น	th35
+ทูบ	th35
+พิซซ่า	th35
+ว้อ	tts4
+หะดีษ	th35
+ພິຣິຍະ	lo35
+ເນບຕູນ	lo35
+ເນບຣາສກາ	lo35
+ເນບຣາສະກາ	lo35
+တႅမ်ႈ	shn4
+လယ်	my35
+လယ်တော	my35
+လယ်ပြင်	my35
+လယ်ယာ	my35
+လယ်သမား	my35
+არდადეგები	ka35
+არდამსწრე	ka35
+არდასწრება	ka35
+არდგილი	xmf4
+გუგა	ka35
+გუგლავს	ka35
+გუგლი	ka35
+გუგული	ka35
+გუგუნი	ka35
+ვარ	lzz4
+ვარამ	bbl4
+ვარამი	ka35
+ვარაუდი	ka35
+ვარგისი	ka35
+ვარგისობა	ka35
+ვარდ	bbl4
+ვარდი	ka35 lzz4 oge4
+ვარდისფერი	ka35
+ვარდისფერი ღვინო	ka35
+ვარდისფერსაყელოიანი	ka35
+ვარდკაჭაჭა	ka35
+ვარე	sva4
+ვარი	xmf4
+ვარიანტი	ka35
+ვარიაცია	ka35
+ვარნა	lzz4
+ვარსკვლავთშორისი	ka35
+ვარსკვლავი	ka35
+ვარსკვლავური ომები	ka35
+ვარსკვლავური ქარი	ka35
+ვარშავა	ka35
+ვარშავის პაქტი	ka35
+ვარჩხილი	lzz4 xmf4
+ვარცხნა	ka35
+ვარცხნილობა	ka35
+ვარხვი	ka35
+ვარჯიში	ka35
+მკოლი	lzz4
+მკომა	lzz4
+მკორიდა	lzz4
+ღა	ka35 bbl4
+ᄐᆞ가리	jje4
+ምልላይ	ti4
+ቫሌታ	am35
+ተጻወረ	ti4
+ኃሙስ	ti4
+ከበሮ	am35 agj4 gez4 tig4 ti4
+ዕብራስጥ	am35 byn4 gez4 tig4 ti4
+ዕብራይስጥ	am35
+ዕብራይጥ	am35
+ጠበቓ	ti4
+ፎሮፎር	am35 ti4
+កេសនា	km35
+កេសរ	km35
+ពង្រាប	km35
+ពង្រីក	km35
+ពង្រឹង	km35
+ពង្រឹល	km35
+ពង្រូល	km35
+ពុម្ព	km35
+ពុម្ពអក្សរ	km35
+ᠤᠩᠭᠤᠬᠤ	mn35
+ᠯᡠᡥᡠ	mnc4
+ᡨᡠᠪᠠ	mnc4
+ᡨᡠᠪᡳ	mnc4
+ᡨᡠᠪᡳᡥᡝ	mnc4
+ᡶᡝᡴᠰᡳᠮᠪᡳ	mnc4
+ᡶᡝᡴᠴᡠᡥᡠᠨ	mnc4
+ᥐᥣᥢ	tdd4
+ᥐᥣᥢᥲ	tdd4
+‼ʰwe	ktz4
+ⲟⲩⲱϣ	cop4
+ⲟⲩⲱϣⲥ	cop4
+ⲟⲩⲱϣⲧ	cop4
+ⲟⲩⲱϩⲉ	cop4
+ⲟⲩⲱϩⲉⲙ	cop4
+ⲟⲩⲱϩⲙ	cop4
+ⲟⲩⲱϩⲙⲉ	cop4
+ⲟⲩⲱⲓ	cop4
+ⲟⲩⲱⲓⲛⲓ	cop4
+ⲟⲩⲱⲙ	cop4
+ⲟⲩⲱⲛϣ	cop4
+ⲟⲩⲱⲛϩ	cop4
+ⲟⲩⲱⲣⲡ	cop4
+ⲟⲩⲱⲥⳉ	cop4
+ⲟⲩⲱⲧⲃ	cop4
+ⲟⲩⲱⲧⲉⲃ	cop4
+ⲟⲩⲱⲧⲛ	cop4
+ⲟⲩⲱⳉⲉ	cop4
+ⲥⲓⲗⲓ	cop4
+ⲭⲟⲓⲁⲕ	cop4
+ⵙⵙⴰⵄⵓⴷⵉⵢⴰ	zgh4 shi4
+あてにする	ja12
+いちゅび	ryu4
+こばしり	ja12
+でしょ	ja59
+でしょう	ja12
+に対して	ja52
+ネバダ	ja34
+ハイマート	ja12
+ハガッニャ	ja12
+ペルム紀	ja12
+ホール	ja45
+ホールインワン	ja26
+ホールソー	ja12
+ムフティー	ja26
+メタファー	ja12
+ライフ	ja44
+ライフサイクル	ja27
+ライフジャケット	ja12
+ライフスタイル	ja34
+ライフセーバー	ja26
+ライフル	ja39
+ライフル銃	ja12
+ル	ain4
+ルクス	ja26
+ロドリゲス	ja30
+㕵㕵	yue35
+㣥	yue35 hak35
+七十	wuu35 ja12
+乳液	ja29
+会社員	ja12
+作戦	ja48
+個頭	yue35
+儒教	yue35 hak35 ja32
+刑事	ja47
+勿忘草	ja26
+南朝鮮	ja26
+哐	yue35
+大罪	ja32
+子宮脱	ja12
+屏風	wuu35 ja31
+工場長	ja12
+形声	ja26
+征服欲	ja12
+惇	yue35 hak35
+成員	yue35 ja26
+手掛かり	ja30
+手話	ja35
+振り撒く	ja26
+擄	yue35 hak35
+攝石	yue35
+時間割	ja28
+書局	yue35
+棁	yue35 ja12
+欠席	ja37
+毋陀	yue35
+気候変動	ja12
+気候変化	ja12
+水龍頭	yue35 wuu35
+沾	yue35 hak35 ja12 ko12 vi12
+法科	ja30
+演說	yue35
+濟源	yue35
+炻	yue35
+狗仔隊	yue35
+環境要因	ja12
+璸	yue35
+甲懶菜	wuu35
+百貨公司	yue35 wuu35 hak35
+矢形伊佐木	ja12
+礎石	ja26
+粲	yue35 hak35 ja26 ko12
+編纂	ja30
+肯	yue35 wuu35 hak35 ja26 ko12 vi12
+脈石	yue35 ja12
+脫脂牛奶	yue35
+臼辺鳥	ja12
+蘭考	yue35
+衡陽	yue35
+複数	ja48
+那	yue35 hak35
+钠	yue35
+隠れ家	ja35
+雪山神女	yue35 wuu35 cdo4
+额	yue35
+骨髄炎	ja12
+高邁	ja26
+鲚	yue35
+ꅒꆈ	ii4
+ꆀꑴꃰꃅ	ii4
+ꏃꃅ	ii4
+ꠇꠣꠑ	syl4
+ꠇꠣꠑꠟ	syl4
+ꠘꠥꠘꠣ	syl4
+ꡝ ꡏꡟ ꡢꡟ ꡙꡃ	xng4
+ꦧꦼꦗ	jv4
+ꯂꯝꯃꯩ	mni4
+각지	ko39
+고춧가루	ko31
+광물학	ko12
+광주시	ko28
+구속하다	ko12
+그래서	ko55
+꿀떡	ko12
+나올지	ko24
+대요	ko44
+롱아일랜드 아이스티	ko12
+만주국	ko12
+메웁다	jje4
+붉은발슴새	ko12
+살아 있는 화석	ko12
+수일	ko31
+스펙	ko39
+안내서	ko33
+에그타르트	ko12
+유황	ko33
+으십시오	ko25
+이의	ko37
+익다	jje4
+장먼	ko12
+채팅	ko44
+피오나	ko23
+하여튼	ko36
+한나절	ko12
+환대	ko34
+흩다	ko12
+𐌚𐌋𐌖𐌖𐌔𐌀𐌝	osc4
+𐌰𐍃𐌽𐌴𐌹𐍃	got4
+𐌿𐍆	got4
+𐍀𐌴𐌹𐌺𐌰𐌱𐌰𐌲𐌼𐍃	got4
+𐎖𐎍𐎕	uga4
+𐎜𐎋	uga4
+𐩱𐩨𐩺𐩩	xsa4
+𐩱𐩨𐩺𐩩𐩣	xsa4
+𐩱𐩨𐩺𐩩𐩬	xsa4
+𐬯𐬎𐬭𐬍	ae4
+𐱆	otk4
+𘏬	txg4

@@ -1,0 +1,2816 @@
+90	th35 ca12
+ahʋa	abi4
+atd	cs50 sk37
+atdala	lv26
+atdalit	lv24
+atdarinat	lv23
+atdarits	lv3
+atdas	tk22
+atdeva	lv32
+atdeve	lv26
+atdevi	lv29
+atdevis	lv25
+atdhe	sq35
+atdhedashuri	sq35
+atdhetar	sq35
+atdhetare	sq35
+atdod	lv36
+atdodiet	lv27
+atdof	hu3
+atdolgoz	hu3
+atdolgozott	hu11
+atdos	lv28
+atdosim	lv27
+atdosu	lv16
+atdot	lv35
+atdot galus	lv12
+atdots	lv25
+atdotu	lv30
+atdrattarkraft	fo3
+atdu	pam4
+atdugnadr	non3
+atdusas	lv24
+atduseties uz lauriem	lv3
+atdziest	lv25
+atdzimsanu	lv12
+atdzivinat	lv15
+cwcabyra	cy35
+cwcabyra chwarddol	cy35
+cwcer	cy35
+cwch	cy35
+cwch camlas	cy35
+cwch gwenyn	cy35
+cwci	cy35
+cwcw	cy35
+cwcwallt	cy35
+cwcwalltu	cy35
+cwcwll y mynach	cy35
+dar	ro65 lt65 pt58 es55 sv52 tr48 sr46 hr46 bs46 sk46 cs43 sl43 pl42 de38
+dar a conocer	es12
+dar a entender	gl35 es12 pt12
+dar a louca	pt12
+dar a luz	gl35 es12 pt3
+dar a mao	pt3
+dar aci	tr3
+dar acili ucgen	tr3
+dar agaci	az22
+dar al traste	es12
+dar alcance	es12
+dar ar dracii	ro3
+dar as boas vindas a	pt3
+dar asco	es12
+dar aula	pt12
+dar bandeira	pt12
+dar boche	es12
+dar borta	sv3
+dar brincos	es12
+dar cabo	pt12
+dar cajeta	es12
+dar calabazas	es12
+dar calote	es12
+dar cartas	pt12
+dar coba	es12
+dar com a lingua nos dentes	pt3
+dar como certo	pt12
+dar con	es12
+dar conta	pt12
+dar dar	eu22
+dar dar egin	eu22
+dar de baja	es12
+dar de comer	gl35 es12
+dar de jalar	rmq4
+dar de komer	lad4
+dar de mamar	pt12
+dar de ombros	pt12
+dar de pastar	pt12
+dar de presente	pt12
+dar duro	pt12
+dar egn tgit	rm4
+dar ejemplo	es12
+dar ejemplo de	es12
+dar el callo	es12
+dar el cese	es12
+dar el dedo	es12
+dar el pecho	es12
+dar el sen	ast4
+dar el soplo	es12
+dar em cima	pt12
+dar em cima de alguem	pt3
+dar en cara	es12
+dar en el blanco	es12
+dar en el clavo	es12
+dar en ello	es12
+dar en que pensar	es3
+dar en'igleida	rm4
+dar entrada	es12
+dar es salaam	sw35 af35 eu35 gl35 es12 pt12 vi12 it12 pl12 nl12 ro12 ca12 is12 an4
+dar es salam	tk22 fr12
+dar es salam nutomegaƒoƒome	ee4
+dar es salamas	lt12
+dar esquinazo	es12
+dar fastidio	vec4
+dar fe de	es12
+dar guerra	es12
+dar igual	es12
+dar in cuc	rm4
+dar in tgit	rm4
+dar in'egliada	rm4
+dar jabon	es3
+dar jabon a	es3
+dar kaek	tbc3
+dar karar	lad4
+dar karta	lt3
+dar la batalla	es12
+dar la bienvenida	es12
+dar la cara	es12
+dar la casualidad	es12
+dar la espalda	es12
+dar la impresion de que	es3
+dar la lata	es12
+dar la nota	es12
+dar la razon a	es3
+dar la talla	es12
+dar la teta	es12
+dar la ultima mano	es3
+dar la voz de alarma	es12
+dar largas	es12
+dar las gracias	es12
+dar lcog	bo35
+dar le	ga35
+dar le benvenita a	ia4
+dar lecciones	es12
+dar like	pt12
+dar liom	ga35
+dar liomsa	ga35
+dar los buenos dias	es3
+dar mala espina	es12
+dar margaritas a los cerdos	es12
+dar matarile	es12
+dar miedito	es12
+dar miedo	es12
+dar mucho bombo	es12
+dar no pe	pt3
+dar nos nervos	pt12
+dar o bote	pt12
+dar o cavaco	pt12
+dar o dedo	pt12
+dar o maximo de si	pt3
+dar o no	pt3
+dar origem a	pt12
+dar ouvidos	pt12
+dar pabulo	es3
+dar palmas	es12
+dar pane	pt12
+dar papaya	es12
+dar para o gasto	pt12
+dar para o torto	pt12
+dar paso	es12
+dar permiso	es12
+dar perolas a porcos	pt3
+dar pie	es12
+dar planton	es3
+dar poderes a	pt12
+dar pontape	pt3
+dar por descontado	es12
+dar por encerrado	pt12
+dar por hecho	es12
+dar por isso	pt12
+dar por sentado	es12
+dar por supuesto	es12
+dar preferencia	pt3
+dar pt	pt12
+dar que pensar	es12
+dar razon	es3
+dar rienda suelta	es12
+dar risadinhas	pt12
+dar saltitos	es12
+dar satisfacao	pt3
+dar se	pt3
+dar se ao trabalho	pt3
+dar se bem	pt3
+dar se conta	pt3
+dar seguimiento	es12
+dar sepultura	es12
+dar serenata	rmq4 lad4
+dar sokak	tr12
+dar sopa	pt12
+dar srol	bo35
+dar teta	es12
+dar tinelo	es12
+dar tracion	osp3
+dar traspies	es3
+dar tudo mastigado	pt12
+dar um bolo	pt12
+dar um clique duplo	pt12
+dar um duro danado	pt12
+dar um frio na barriga	pt12
+dar um mortal	pt12
+dar um passo	pt12
+dar um passo maior do que a perna	pt12
+dar um pe de ouvido	pt3
+dar um salto	pt12
+dar um show	pt12
+dar um susto	pt12
+dar um tapa	pt12
+dar um tapinha	pt12
+dar um tiro no pe	pt3
+dar uma espiada	pt12
+dar uma olhada	pt12
+dar uma vista de olhos	pt12
+dar uma volta	pt12
+dar un boche	es12
+dar un indicio	es12
+dar un mal paso	es12
+dar un paseo	es12
+dar un paso atras	es3
+dar un paso en falso	es12
+dar un plante	es12
+dar un planton	es3
+dar un portazo	es12
+dar un punetazo	es3
+dar un puntapie	es3
+dar un seguimiento	es12
+dar un traspie	es3
+dar un vistazo	es12
+dar un'ogliada	rm3
+dar una leccion	es3
+dar una paliza	es12
+dar una palmadita	es12
+dar una patada	es12
+dar una vuelta	es12
+dar unha ollada	gl35
+dar unha volta	gl35
+dar uti	lad4
+dar vacuo	pt3
+dar valor	pt12
+dar vents	rm4
+dar vexame	pt12
+dar vienas	lt12
+dar voces en castaneu	ast3
+dar vuelta la tortilla	es12
+dar vueltas	es12
+dar yol	tr12
+dar zancadas	es12
+dar zoom	pt12
+dar)	sv3
+dara	ms45 lv44 id42 uz35 ha35 ku35 ga35 hu33 en30 es23 tl22 it20 pt19 ro12
+dara bawang	mak4
+dara cogadh domhanda	ga35
+dara cogadh mor	gd3
+dara cuid	gd4
+dara hainm	ga35
+dara leabhar na gcroinici	ga22
+dara leabhar na macabaech	ga35
+dara leabhar na rithe	ga22
+dara leabhar shamueil	ga22
+dara litir naomh eoin	ga35
+dara litir naomh peadar	ga35
+dara litir naomh pol chuig na corantaigh	ga22
+dara litir naomh pol chuig na teasalonaigh	ga22
+dara litir naomh pol chuig tiomoid	ga22
+dara n	tbc3
+dara pearsa	ga35 gd4
+dara ukuli	amf3
+dara'	lnd4
+daraahh	irk4
+daraakun	tsg4
+daraaldin	is3
+daraan	tl25
+daraanan	tl23
+daraartuu	om4
+darab	hu50 ms37 id12
+daraba	lzz4
+darabancic	ro12
+darabbal	hu25
+darabban	hu29
+darabbol	hu12
+darabi	sw35
+darabig	hu33
+darabja	hu31
+darabjai	hu26
+darabjait	hu25
+darabjat	hu15
+darabok	hu32
+darabokat	hu28
+darabokban	hu25
+darabokra	hu32
+darabol	hu12
+darabos	hu30
+darabot	hu34
+darabra	hu24
+darac	ro12
+darach	gd4
+daraci	ro3
+darafal	cy35
+daraga	bcl4 msb4 bln4
+daragaci	tr3 zza3
+daragem	su4
+daragh	gv4
+daragis	tl12
+daragiu	ro12
+darah	id54 ms53 ace4 bjn4 cjm4 iba4 min4 cja4
+darah biru	id12
+darah tinggi	id12
+daraheniki	zza3
+darahig	bcl4
+darahku	ms26 id25
+darahnya	id29 ms26
+darahon	bcl4
+darai	lt32 aot4
+daraj	aqc4
+daraja	sw35 uz35 ha35
+daraja la kwanza	sw35
+daraja la pili	sw35
+daraja takatifu	sw35
+darajat celsius	su4
+darajavaus	hu3
+darajibe	rmc4
+darak	uz35 tk35 tl12 cjm4
+darak na bhii	phl3
+daraka	sw35 tr12 pi3
+daraki	uun4
+darako	pi3
+daraktig	sv13
+daral	tl12 rom4 hu3
+daralape	dru4
+daralmak	tr12
+daralmaq	az35
+daralo	hu3
+daraltmak	tr12
+daralwa	war4
+daram	lv32 kac4
+darama	ro18 lv16 orh4
+darama karta	lv3
+daramag	tl12
+daramak	tk35
+daramansiw	kxi4
+daramaq	az35
+daramat	ro13
+daramatura	ro3
+daramey	pag4
+daramite	ro20
+daramiyan	pyu4
+daramo	lv12
+darams	lv29
+daran	de54 es18 uun4 msk4
+daran denken	de12
+darandaran	yo35
+darang	grt4 mjg4
+darangan	tl12
+darangenoo	nys4
+daranggan	itv4
+darangilau	cab3
+darangin	hnn4
+daranno	it29
+darano	rmg4
+darant	lt29
+darao	pt14
+darapa	tl12
+darapana	ro3
+darapanat	ro3
+daraq	az35 slr4
+daraq' dɨ	rut4
+darar	sv13
+dararna	sv8
+dararum	akk3
+daras	es13 tl12 kw4
+daras goredhom	kw4
+darasa	sw35 zdj4
+darasalam	ga22
+darasi	ha35
+darasig	tl12
+darasigin	tl12
+darasigsukat	tl12
+darasik	kw4
+darasuchi	sce4
+darasuda	sce4
+darasutu	sce4
+daraswas	kw4
+darat	id46 ms45 lv24 sv14 kxd4 ilo4 mdr4 su4
+daratan	id44 ms43
+daratan sempit	id12
+daratan utama	id12
+darating	tl42
+darau	lt34
+darauf	de55
+darauffolgend	de26
+darauffolgenden	de25
+daraufhin	de45
+daraufsetzen	de26
+daraus	de39
+darav	sv20
+daravela	ro3
+daraven	rmc4
+daravirag	hu3
+daraxmis be	tly3
+daraxt	uz35
+daray	kap3
+daraza	rmc3
+darazs	hu21
+darazscsipes	hu3
+darazsfeszek	hu3
+darazskurt	hu3
+daraŋ	cwg4
+daraŋ mɔh	cwg4
+darb	dil4
+darb' oħra	mt35
+darba	lv47 mt35 lt33 goh4
+darba devejs	lv3
+darba diena	lv12
+darba kartiba	lv3
+darba laudis	lv3
+darba tirgus	lv12
+darba waħda	mt35
+darbachuu	om4
+darbadienis	lt12
+darbahit	smj3
+darbaholiks	lv12
+darbai	lt43
+darbail	cim3
+darbais	lt33
+darbalaudis	lv17
+darbalaukis	lt12
+darbam	lv37
+darbams	lt34
+darbar	kw4 prn4
+darbarer	kw4
+darbari	kw4
+darbariki	lv12
+darbariks	lv3
+darbariku	lv11
+darbarikus	lv12
+darbarores	kw4
+darbas	lt54
+darbaspeka	lv18
+darbaspeks	lv14
+darbaspeku	lv14
+darbavieta	lv32
+darbavietas	lv29
+darbavietu	lv28
+darbavosi	lt28
+darbbasit	se3
+darbbuheapme	se3
+darbdave	lt3
+darbdaviu	lt14
+darbdavys	lt38
+darbe	tr50 lt39
+darbeci	tr26
+darbeler	tr27
+darbelius	lt27
+darbenin	tr28
+darbesi	tr31
+darbest	ku35
+darbeye	tr28
+darbeyi	tr28
+darbeyle	tr26
+darbi	lv42
+darbiba	lv36
+darbibai	lv19
+darbibam	lv19
+darbibas	lv29
+darbibas vards	lv3
+darbibu	lv29
+darbiem	lv40
+darbietung	de34
+darbigi	lv3
+darbigs	lv3
+darbimesel	tr3
+darbina	lv27
+darbinat	lv12
+darbiniece	lv41
+darbinieka	lv30
+darbiniekam	lv28
+darbinieki	lv38
+darbiniekiem	lv34
+darbinieks	lv48
+darbinieku	lv38
+darbiniekus	lv31
+darbininkai	lt32
+darbininkams	lt26
+darbininkas	lt38
+darbininke	lt3
+darbininku	lt20
+darbininku klase	lt3
+darbininkus	lt26
+darbinio	lt26
+darbinis	lt27
+darbins	lv18
+darbinu	lv15
+darblaudis	lv3
+darbnica	lv30
+darbnicas	lv19
+darbnicu	lv17
+darbo	lt47
+darbo diena	lt12
+darbo jega	lt3
+darbo pasidalinimas	lt12
+darbo rinka	lt12
+darbo stotis	lt12
+darbo sutartis	lt12
+darbo teise	lt3
+darbodus	cy35
+darboholikas	lt12
+darbojas	lv42
+darbojies	lv32
+darbojoties	lv27
+darbojusies	lv24
+darbolla	kw4
+darbon	frp4 oc4
+darborta	sv18
+darbos	lv36
+darbosanas	lv16
+darbosies	lv30
+darboties	lv38
+darbotos	lv28
+darbotvarke	lt19
+darboviete	lt20
+darbs	lv56
+darbstumas	lt3
+darbtejn	mt35
+darbu	lv47 lt34 se3
+darbui	lt36
+darbuose	lt34
+darbuotoja	lt42
+darbuotojai	lt36
+darbuotojams	lt31
+darbuotojas	lt47
+darbuotojo	lt29
+darbuotoju	lt26
+darbuotojus	lt29
+darbus	lt40 lv40
+darbwyllo	cy35
+darby	en32 ms30
+darc'	aqc3
+darce	cs25
+darcek	sk35
+darcekov	sk12
+darceky	sk20
+darchan	de12
+darcheu	rm4
+darcho	rm4 sid4
+darci	it30
+darcin	az22 ku22
+darcini	az22
+darcu	sk25 cs12
+darcy	en33 pt26 ms23 vi20
+darcyn	tk22
+darczynca	pl13
+darcː'an	aqc4
+dard	uz35 fr31 os4
+dard kerden	zza4
+darda	tr12 hu3
+dardaare	aa4
+dardagan	sq35
+dardain	sga3
+dardaise	nrf4
+dardait	ro3
+dardalec	sq35
+dardalhar	oc4
+dardanel	az35
+dardanel bo'g'ozi	uz22
+dardanelai	lt12
+dardanele	pl26 ro12 sl12
+dardanelet	sq35
+dardaneli	sw35 sr12 hr12 bs12 lv3
+dardanellak	hu3
+dardanellane	nn4
+dardanellasund	is12
+dardanelle	af35
+dardanellen	de26 nl26 lb4 fy4
+dardanellene	no26
+dardanellerna	sv26
+dardanellerne	da12
+dardanelles	cy35 fr26 en24 ms12
+dardanelli	mt35 it26
+dardanellia	vi12
+dardanellid	et35
+dardanellit	fi12
+dardanellou	br3
+dardaneloak	eu35
+dardaneloetako itsasartea	eu35
+dardaneloj	eo35
+dardanelos	gl35 es26 pt26
+dardanels	ca26 oc3
+dardanely	cs26 sk12
+dardaniil	so35
+dardar	so35 ca12
+dardara	eu35
+dardaratu	eu35
+dardarkari anizkun	eu35
+dardas	hu3
+darde	nds4 frm4 fro4
+dardedze	lv32 ltg4
+dardeggiare	it12
+darden	en25 zza4
+darder	ca21
+dardhak	sq35
+dardhan	sq35
+dardhe	sq22
+dardir	mt35
+dardo	pt31 it29
+dardoon	nys4
+dardos	es31
+dards	ca30
+darduma	ha35
+dardus	la35
+dardusuncəli	az35
+dardziba	lv3
+dare	it54 en43 ro37 ha35 la35 ja26 id25 ms25 tl25 sv24 lt23 es23 nl22 sq22
+dare a bere	it12
+dare adito	it12
+dare alla luce	it12
+dare alla testa	it12
+dare appuntamento	it12
+dare ascolto	it12
+dare atto	it12
+dare buca	it12
+dare de mita	ro3
+dare di matto	it12
+dare di testa	it12
+dare fuoco	it12
+dare fuoco a	it12
+dare i numeri	it12
+dare il benvenuto	it12
+dare il cinque	it12
+dare il diapason	it12
+dare il la	it12
+dare il massimo	it12
+dare il via	it12
+dare in affitto	it12
+dare in escandescenze	it12
+dare in pasto	it12
+dare la caccia	it12
+dare la precedenza	it12
+dare le dimissioni	it12
+dare luogo	it12
+dare nell'occhio	it12
+dare origine	it12
+dare per scontato	it12
+dare potere	it12
+dare ragione	it12
+dare retta	it12
+dare soddisfazione	it12
+dare spettacolo	it12
+dare sui nervi	it12
+dare tempo al tempo	it12
+dare torto	it12
+dare un calcio	it12
+dare un giro di vite	it12
+dare un pugno	it12
+dare un senso	it12
+dare un'occhiata	it12
+dare una lezione	it12
+dare una pacca a	it12
+dare via	it12
+dare vita	it12
+dare'	mak3
+darea	ro25
+dareba	cs26
+darebacka	cs3 sk3
+darebactvi	cs13
+darebak	cs15 sk3
+darebbe	it28
+daree	ha22
+dareen	so35
+darefter	sv36
+dareh	btx4
+darei	it28 pt26
+darein	de28
+dareios	et35 de26 no26 fi26 da12
+dareiosz	hu12
+dareit	ltg4
+darek	cs34
+darek nizim	ku35
+darekhues	naq4
+darekta	ha35
+dareldeier	lb3
+darels	lv26
+darem	af35 pt28 cs27 pl25
+dareme	lt14
+daremellan	sv14
+daremnie	pl26
+daremny	pl26
+daremo	it27
+daremos	es28 pt26
+daremot	sv37
+darempred	br4
+darempredou revel	br3
+darenk	csb3
+darente	vec4
+dares	en32 jv3
+daresi	lt14
+daressalam	de26 dsb4 rm4 gsw4 hsb4
+daretu	sc4
+darev	br4
+darezljiv	sr3 hr3 bs3 sl3
+darezljivost	sr3 hr3 bs3
+darf	de45
+darf ich bitte durch	de12
+darfi	eo35 aa4 se4
+darfinu	scn4
+darfo	io4
+darfod	cy35
+darfodedig	cy35
+darfoer	nl26
+darfor	sv43 oc4
+darfor att	sv3
+darfour	fr29
+darfst	de34
+darfudiad	cy35
+darfur	pt30 en30 it28 de27 ms26 es26 pl26 sv26 no26 fi26 cs13 da12 bs12 sl12
+darfuras	lt12
+darga	az22 lv19 csb4
+dargais	lv19
+dargak	lv15
+dargaka	lv14
+dargakmeniem	lv12
+dargakmens	lv21
+dargaks	lv14
+dargan	kw4
+dargana	kw4
+darganfod	cy35
+dargas	lv18
+dargelegt	de25
+dargestellt	de36
+dargestellten	de26
+dargi	lv31
+dargie	lv18
+darginlik	tr3
+dargli	it33
+dargludedd	cy35
+dargmetals	lv3
+dargo	lv13 mos3
+dargoz	az22
+dargreiz	br4
+dargs	lv27
+dargu	lv17 jbo4
+dargumi	lv18
+dargums	lv20
+dargumu	lv16
+dargumus	lv12
+dargyfeiredd	cy35
+dargyfeiriad	cy35
+dargyfeiriol	cy35
+darhan	sv15
+darhejir	ku22
+darhemma	sv8
+darhirmi	ku22
+darhus	sv13
+dari	id70 ms68 lv39 sw35 mt35 it28 es26 fr26 pt26 de26 pl26 sv26 fi26 ca26
+dari mana	ms12
+dari mulut ke mulut	id12
+dari n'ucchiata	scn4
+dari na pidata	scn4
+dari pi scuntatu	scn4
+dari sebab itu	id12
+dari situ	id12
+daria	pl36 cy35 pt34 en28 es26 ro24 tl24
+dariam	pt24
+darian	es12
+darias	es9
+dariau	lt31
+dariaus	lt33
+daribland	sv27
+darica	tr13
+daridams	lv3
+darie	ro25
+darieios	sv12
+darien	en27 es14
+darienensis	la35
+darienita	es12
+dariet	lv27
+darifran	sv24
+darigenom	sv26
+darihal	ms12
+dariiq	so35
+dariishad	so35
+darij	ket4
+darija	lv20
+darijam	lv19
+darije	sr31 hr31 bs31
+dariji	lv14
+darijis	lv21
+dariju	lv18
+darijuma	lv18
+darijumi	lv16
+darijumiem	lv18
+darijumos	lv13
+darijums	lv19
+darijumu	lv24
+darijumus	lv18
+darijusi	lv16
+darike tire	ku22
+dariku	id31 ms31
+daril	sl29
+darila	sl35
+darilce	sl25
+darili	sl25
+darilma	tr3
+darilmak	tr3
+darilmaq	az22
+darilo	sl47 sk31 cs17
+darimana	id32
+darimu	id34 ms33
+darin	de50 en27 ku22 sv22
+darinats	lv12
+daring	id39 en37 kyj4
+dariniai	lt27
+dariniu	lt14
+darink	ku22
+darinne	sv21
+darinya	id35 ms32
+darinys	lt28
+dario	it40 pt35 en29 es25 ms23 tl23 ca22 sq22
+darios	ca26
+daripada	ms66 id53
+daripadanya	ms36 id23
+daripado	mfa4
+daris	lv21 peo3
+darisana	lv26
+darisanas	lv15
+darisanas vards	lv3
+darisi	lv18
+darisi versu	scn3
+darisim	lv17
+darisqal	az22
+daristan	ku35 ckb4 diq3 kiu3
+dariste	tly3
+darisu	lv20
+darisuu	mjg4
+darit	lv44 cs14 sk13
+darit galu	lv3
+darit se	cs3
+daritajs	lv17
+daritava	lv14
+darite	sgs3
+daritev	sl25
+darits	lv23
+daritu	lv23
+dariu	sq22
+darius	ro39 lt36 la35 en34 tr33 fr32 nl32 de32 sv28 vi26 id25 ms21
+dariusz	pl40
+darivati	sr12 hr12 bs12
+dariwaʔ	kxi4
+darixdirici	az22
+darixmaq	az22
+dariy	uz35
+dariy tili	uz35
+darja	sl39 cs27 izh4
+darjah	ms47
+darjah celcius	ms12
+darjan	hif4
+darjat	ms40
+darjomebaakoe	sma4
+darju	se3
+dark	en50 tl34 da33 hu32 ms32 pl31 id30 de30 fi30 it30 pt29 cs29 sv29 fr29
+dark light	ro12
+darka	sq35 tfr4
+darka e fundit	sq35
+darkart	lt31
+darke	sq22
+darklins	sco4
+darkness	en43 vi23 pt22 id22 ms22
+darknet	de31 fr26 pt26 pl26
+darko	sl30 en27
+darkova karta	cs3
+darku	cs13
+darkutik	ku35
+darkutok	ku35
+darky	cs22
+darla	en26 it26 tl24 es22
+darla su	it12
+darle	es50 it29
+darle a la zambomba	es12
+darle gusto	es12
+darle una vuelta	es12
+darleg	nn3
+darlegare	nn3
+darlegen	de33
+darlegung	de31
+darlehen	de38
+darlehensgeber	de26
+darles	es33
+darleverel	kw4
+darlig	no42 da38
+darlig ande	no3 da3
+darlig vane	da3
+darlige	no25 da25
+darligere	no33 da29
+darligst	no13 da9
+darligste	no16 da15
+darligt	da28
+darligt selskab	da3
+darlik	tr3
+darling	en41 ms31 id26 da26 sv24 tl22 nl22 fr22 vi21
+darliq	az22
+darlith	cy35
+darlithell	cy35
+darlithio	cy35
+darlithydd	cy35
+darllediad	cy35
+darlledu	cy35
+darlledwr	cy35
+darlledwr newyddion	cy35
+darlledwraig newyddion	cy35
+darllen	cy35
+darllenfa	cy35
+darllenydd	cy35
+darllenyddiaeth	cy35
+darlo	it25 es25
+darlo todo	es12
+darlosgiad	cy35
+darlun	cy35
+darluniadol	cy35
+darlunio	cy35
+darl•lit	bca4
+darm	de39 nl37 nds4
+darma	id35 ha35 ms32 pt26 ban4 pov4
+darmaa	ha22
+darmadagin	tr14
+darmadagin etmək	az35
+darmadaginik	tr3
+darman	kap4 vec4
+darmandane	sq22
+darmanesti	ro18
+darmaq	slr4
+darmausgang	de26
+darmawan	id25
+darmbeen	nl26
+darmbein	de26
+darme	es34
+darmed	sv37
+darmen	nl36
+darmgerausch	de3
+darmi	it32
+darmin	id22
+darmkanker	nl30
+darmo	pl46 eo35
+darmok	csb3
+darmos	pt23
+darmowa	pl29
+darmowa rzecz	pl12
+darmowe	pl35
+darmowego	pl25
+darmowej	pl26
+darmowo	pl26
+darmowy	pl40
+darmowych	pl28
+darmozjad	pl26
+darmsap	nl12
+darmspiegelung	de27
+darmspoeling	nl26
+darmstadi	ca12 lmo4
+darmstadij	sr12 hr12 bs12
+darmstadimi	sm4
+darmstadio	pt3
+darmstadt	de44 en26 pl26 sv26 hu12 an4 lmo4 nds4 qu4 rm4
+darmstadter	de11
+darmstadti	vi12 ca12 fur4
+darmstadtiamo	st4
+darmstadtio	gl35 es12 it12 an4 nci4 pt3
+darmstadtis	lt12 lv12 sgs4
+darmstadtiu	ro12 co4 scn4
+darmstadtium	et35 la35 de26 fr12 nl12 ms12 hu12 cs12 sv12 no12 da12 fi12 nn4 lb4
+darmstadtiumi	sq35
+darmstadtiwm	cy35
+darmstadtiyu	qu4
+darmstadtiyum	ku22 tr12
+darmstadtju	mt35
+darmstatij	sl3
+darmstatijs	lv3
+darmstatijum	sr3 hr3 bs3
+darmstatin	vo4 is3
+darmstatio	eo22 es12
+darmstatis	lt3
+darmstatium	sk3
+darmsztadt	pl12
+darmu	mha4
+darmverschluss	de26
+darmvet	nl12
+darmvlies	nl12
+darn	en36 cy35 pl13 kw4 rif3
+darn arian	cy35
+darn gwyddbwyll	cy35
+darn paper	kw4
+darna	tl34 lt33 gd3 cim3
+darna cogadh mor	gd3
+darna ite sgeith	gd3
+darnaach	cim4
+darnar	io4
+darne	fr26 it23
+darner	fro4
+darnere	sv16
+darnic	ro12
+darniqerk	ku22
+darnos	es31
+darnusis vystymasis	lt12
+daro	lt42 ms28 id22 it16 aa4 bbc4 ceb4 izh4 wal4
+daroes	pt3
+darogan	cy35
+daroganwr	cy35
+daroganwraig	cy35
+darogiella	se3
+daroh	bts4
+darohan	ceb4
+darom	lt30 sk27 sv19
+daroma	lt33
+daromad	uz35
+daromas	lt29
+daromdak	kw4
+darome	lt34
+daromi	lt30
+daromos	lt29
+daromres	kw4
+daromres karnal	kw4
+daron	fr26 odt4
+daros	es23
+darosi	lt35
+daross	lv3
+darostwng	cy35
+darot	lv41
+darot ala	aa3
+darote	lt30
+darov	sk27
+daroval	sk30 sl28 cs27
+darovali	sl26
+darovanemu koni na zuby nehled	cs3
+darovat	cs37 sk25
+darovati	sr31 hr31 bs31 sl30
+darove	sl25
+darovi	sl25
+darovit	sr12 hr12 bs12
+darovitost	hr12
+darowac	pl20
+darowanie	pl26
+darowizna	pl26 sk12
+darowizny	pl25
+darowywac	pl3
+darp	tr30 pdt4
+darpa	en28 sv27 pdt4
+darpar wr	cy22
+darpar wraig	cy35
+darparwr	cy35
+darpsschool	pdt4
+darqafi	irk4
+darr	brh4 non4 rif3 wyi3
+darra	fi28 sv26 xdk4
+darra som ett asplov	sv3
+darragh	gv4
+darrainen	fi12
+darrak	wyi4
+darral	sv3
+darranda	uz35
+darrar	sv22
+darras	mt35
+darre	de26 aa4
+darrej	rif4
+darren	en38 tl29 da28 ms26 fi26 hu25 id25 ro25 vi25 it24 is24 nl24 fr23 no23
+darrepe	sv3
+darrer	ca48
+darrera	ca39
+darrerament	ca39
+darrere	ca49
+darreres	ca34
+darreri	scn4
+darreria	ca23
+darreries	ca34
+darrers	ca39
+darres	rif3
+darreu	ast3
+darreɛ	rif4
+darrgat	nys4
+darri	is26
+darrich	pdc4
+darrier	oc4
+darrig	sv26
+darro	smj3
+darrocka	sv12
+darrolas	se3
+darru	aa4 se3
+darryl	en33 nl21 ms21
+darrəm	ksh4
+dars	sq35 uz35 rif4
+dars bermoq	uz35
+dars eχmus as	aqc4
+darsa	mt35
+darsa tal għaqal	mt35
+darschalet	rm4
+darscht	pdt4
+darschtich	pdt4
+darse	es35 fr26
+darse aires	es12
+darse cita	es12
+darse conta	gl35
+darse cuenta	es12
+darse cuenta de	es12
+darse de alta	es12
+darse de baja	es12
+darse de bruces	es12
+darse de narices	es12
+darse el lote	es12
+darse infulas	es3
+darse la mano	es12
+darse pisto	es12
+darse por vencido	es12
+darse prisa	es12
+darse tono	es12
+darse un atracon de	es3
+darsela a gambe	it12
+darsela con queso	es3
+darsele	es13
+darsele bien	es3
+darsena	es14
+darset	egl3
+darsewya	kw4
+darsewyades	kw4
+darsewyans	kw4
+darsewyas	kw4
+darsi	it43
+darsi alla pazza gioia	it12
+darsi da fare	it12
+darsi delle arie	it12
+darsi la zappa sui piedi	it12
+darsi pena	it12
+darsi un tono	it12
+darsi una mossa	it12
+darsi una regolata	it12
+darskap	no13 nn3
+darslik	uz35
+darsme	sq22
+darstellen	de44
+darstellende geometrie	de12
+darstellende kunst	de12
+darsteller	de29
+darstellt	de33
+darstellte	de25
+darstellung	de46
+darstellung eines ereignisablaufes	de12
+darstellungen	de30
+darstellungsart	de26
+darsua	cim3
+darsunke	nwy4
+darsxona	uz35
+dart	en35 sv31 de31 tr26 da23 ms23 nl22 no20 hrx4 enm4 frm4 fro4 pau4 pdc4
+darta	lv12
+dartaid	sga4
+dartas	ku22
+darte	es35
+dartelen	nl26
+darten	enm4
+darth	en32 da25 cs25 hu24 ca22 sv21 vi20
+darti	it33
+darti quvvəsi	az35
+dartici quvvə	az35
+dartili	az22
+dartill	sv29
+dartiras	ku22
+dartmaq	az35
+dartmouth college	es12 fr12 de12 fi12 tt4
+darts	nl35 hu34 en34 de32 fi26
+dartu	ku22
+dartylma	tk35
+dartys	tk22
+daru	lv39 hu36 cs26 kap4 xgm4 ang4
+daruai	cjm4
+daruak	tet4
+daruan	xgm4
+darub	dil4
+daruber	de41
+daruber hinaus	de3
+daruber schauen	de3
+daruberlegen	de3
+darubersetzen	de3
+darubini	sw35
+darubini ya vidudu	sw35
+darui	ro21
+daruiesc	ro12
+daruieste	ro12
+daruit	ro17
+daruitor	ro3
+daruk	ku22 trv4
+darul	ms36 ro31 id24
+darul roundabout	ms12
+darulaman	ms22
+darulfulful	tr3
+darulfunun	az22 crh4 tr3
+darulkana	crh3
+darum	de52 tiy4 akk3 uun3
+darump	cim3
+darun	kqr4 drg4
+daruna	pi3
+darunter	de49
+darur	aa4 ssy4
+darurat	id46 ms44
+darurat militer	id12
+daruri	ro28 phl3
+darurile	ro25
+darussalam	id27 ms23
+darusselam	tr3
+darute	sv15
+daruti	sv13
+darutover	sv22
+daruur	so35
+daruwa	wal4
+darv	lud3
+darva	lv12
+darvari	ro3
+darvas	hu28
+darvaza	az35
+darveir	rm4
+darven	dum4
+darvesh	uz35
+darvi	it27 se4
+darvid	sv20 vo3
+darvina	lv25
+darvincilik	tr12
+darvinism	ro12
+darvinismo	eo35 es12 pt12 it12
+darvinizam	sr12 hr12 bs12
+darvinizm	tr12
+darvinizmus	sk12
+darvino	eo35
+darvoqe	uz35
+darvos	kw4
+darvoza	uz35
+darvve	smj4
+darwa	cyo4 loc4 krj4 bto4
+darwasgu	cy35
+darwin	ro38 en38 pt36 hu36 es36 da35 tk35 af35 de35 nl35 no34 ca34 pl33 ms30
+darwin award	de12
+darwin dij	hu3
+darwin nandoe	nl3
+darwin nandu	de3 hu3
+darwin nutomegaƒoƒome	ee4
+darwin palkinto	fi3
+darwin strauss	de3
+darwinism	en27 sv26
+darwinisme	fr27 nl26 no26 ca26 da12 nn4 nov4
+darwinisme social	fr12
+darwinismi	fi26
+darwinismo	gl35 it27 es27 pt26 io4 ia4
+darwinismo social	es12 pt12
+darwinismo sociale	it12
+darwinismus	de26 cs26
+darwinizm	pl26
+darwinizm spoleczny	pl3
+darwinizmus	hu12
+darwis	id31
+darwooza	phl3
+darxon	uz35
+darxon inəŋgi	juc4
+dary	mg35 cs30 sk30 pl28
+dary more	cs3
+darya	tl22 kaw4 tt3
+daryba	lt12
+darydamas	lt27
+darydami	lt26
+darydavo	lt27
+daryk	lt28
+darykite	lt29
+daryl	en34 vi27 pt24 tl23 ms22 fr22 nl21
+daryo	uz35
+darys	lt30
+darysime	lt26
+darysite	lt25
+darysiu	lt26
+daryt	lt30
+daryti	lt55
+darytu	lt16
+daryus	ku22
+darza	lv24
+darzajs	lv3
+darzam	lv15
+darzas	lt18
+darzeli	lt17
+darzeliai	lt14
+darzelio	lt17
+darzelis	lt21
+darzeliuose	lt15
+darzelyje	lt12
+darzeni	lv18
+darzeniem	lv17
+darzenis	lv18
+darzenu	lv21
+darzenus	lv15
+darzi	lv17
+darziem	lv15
+darzina	lv17
+darzine	lt21
+darzine zliuge	lt3
+darzininkystes	lt13
+darzins	lv15
+darzkope	lv3
+darzkopiba	lv3
+darzkopibas	lv15
+darzkopis	lv3
+darzniece	lv3
+darznieks	lv21
+darzos	lv15
+darzove	lt22
+darzovemis	lt14
+darzoves	lt20
+darzoviu	lt20
+darzs	lv34
+darzu	lv22
+darzustellen	de30
+darzən	tly4
+darɗ	amf4
+darəɲ	cwg4
+darɪlta	orh4
+darʁ	os4
+enʉ	cub4
+ezb	de28 zza4
+ezbai	eu35
+ezbehar	eu35
+ezbeni	ku22
+ezber	tr34
+ezber kirin	ku35
+ezberdin	eu35
+ezberdintasun	eu35
+ezbere	tr26
+ezberlemek	tr30 crh4
+fdq	egy4
+ii. dunya savasi	tr3
+jjo	lg4 ii4
+jjo ap cy	ii4
+jjo cyt jjo ssy	ii4
+jjo jjux	ii4
+jjo sa	ii4
+jjo ssy	ii4
+jjop di	ii4
+jjot bbip	ii4
+jjox bbu	ii4
+jjox sha	ii4
+laʕ	bdk4
+laʕa	bdk4
+na 'ike a me na hana	haw3
+na 'oihana a ka po'e luna'olelo	haw3
+na 'olelo akamai a solomona	haw3
+na 7okol	tzo4
+na a mying hpa ta	kac4
+na aap	af22
+na ali'i	haw3
+na antenie	pl12
+na aper	af22 nl3
+na asak kade rai	kac4
+na asiirii	ha22
+na aupuni hui pu 'ia	haw3
+na awng	cnk3
+na b'	gd4
+na baa hozho	nv3
+na bahamai	ga22
+na bahamas	gd3
+na baintear an t ainm den bhairin, den bhlonag	ga22
+na bakier	pl12
+na balcain	ga22
+na bang	tyz3
+na bani	pl12
+na bank	pl12
+na bazie	pl12
+na beirmiudai	ga22
+na bezrybiu i rak ryba	pl12
+na biezaco	pl3
+na biyar	ha35
+na biyu	ha22
+na bo	bsh3
+na boga	pl12
+na bok	pl12
+na borth ahwer	kw4
+na bosaka	pl12
+na bot gep	ii4
+na bu	gd4
+na caitear tobac	ga22
+na calej linii	pl3
+na calym swiecie	pl3
+na cerveza	trc3
+na christus	nl12
+na chwile	pl3
+na chybil trafil	pl3
+na cito	pl12
+na co	pl12
+na co dzien	pl3
+na cuig ceadfai	ga22
+na cuir do lamh eadar a' chlach is an sgrath	gd3
+na czas	pl12
+na czasie	pl12
+na czczo	pl12
+na czele	pl12
+na dalku	cs3
+na daoine	ga35
+na darmo	pl12
+na day	tyz3
+na daya	ha35
+na ddi	ii4
+na de komolyan	hu12
+na dean ailgheas air tiodhlac	gd3
+na deich aitheantan	gd3
+na deich naitheanta	ga35
+na desni	sl12
+na dia izany aza	mg35
+na dne	cs3
+na dobitke	pl3
+na dobre	pl12
+na dobre i na zle	pl3
+na dodatek	pl12
+na dol	pl3
+na dole	pl12
+na domiar	pl12
+na druhou stranu	cs12
+na druidhean	gd4
+na duthchannan aonaichte	gd3
+na duza skale	pl3
+na dwor	pl3
+na dworze	pl12
+na epoca	pt3
+na es	hu3
+na es aztan	hu3
+na eyi oha egwu	ig22
+na farko	ha35
+na farkoo	ha22
+na fest	pl12
+na fir chlis	gd3
+na for tiden	no3
+na fram till	sv3
+na frangaich	gd4
+na frem til	da3
+na frente	pt12
+na frente de	pt12
+na ful	pl12
+na gabh dragh	gd4
+na gai	vi12
+na gealain theas	ga22
+na gealain thuaidh	ga22
+na ggux sho	ii4
+na glos	pl3
+na gode	ha35
+na goracym uczynku	pl3
+na gore	pl3
+na gorze	pl3
+na guerra e no amor todo vale	gl35
+na guerra e no amor vale tudo	pt12
+na h abh	gd3
+na h eileanan aland	gd3
+na h eileanan arcaibh	gd3
+na h eileanan bhathama	gd3
+na h eileanan caimean	gd3
+na h eileanan canarach	gd3
+na h eileanan dubha	gd3
+na h eileanan faclannach	gd3
+na h eileanan faro	gd3
+na h eileanan filipineach	gd3
+na h eileanan mairianach a tuath	gd3
+na h eileanan mhaladaibh	gd3
+na h eileanan mhoiriseas	gd3
+na h eileanan sheiseall	gd3
+na h eileanan turcach is caiceo	gd3
+na h eireannaich	gd3
+na h iasgan	gd3
+na h innseachan	gd3
+na h iomaratan arabach aonaichte	gd3
+na h uile	gd3
+na habair e	ga22
+na haindeis	ga22
+na halpa	ga35
+na hamu	wni4
+na hang	tyz3
+na hasoir	ga22
+na healaiona uaisle	ga22
+na heisc	ga22
+na helu	haw3
+na hindiacha thiar	ga35
+na hindiacha thoir	ga35
+na hoileain chanaracha	ga22
+na hoileain fharo	ga22
+na hoileain fhilipineacha	ga22
+na hoileain mhairianacha thuaidh	ga22
+na hora	pt12
+na hxex dde	ii4
+na i	rom3
+na i sosqe	rom3
+na inona na inona	mg35
+na ir kas	lt12
+na ishte njehere	sq22
+na izdisaju	sr12 hr12 bs12
+na izposojo	sl12
+na ja	de12
+na jalowym biegu	pl3
+na jedno kopyto	cs12
+na jezdzca	pl3
+na k'obol	tzo3
+na kacu	pl12
+na kawalki	pl3
+na kazdem sprochu pravdy trochu	cs3
+na ke	ngh4
+na ke ǃaba	ngh4
+na keko	gur3
+na khat	tyz3
+na khau	tyz3
+na khoi	tyz3
+na khum	vi3
+na klar	de12
+na klic	cs3
+na kona	mi3
+na koncu	sr12 hr12 bs12
+na konei	mi3
+na koniec dnia	pl12
+na kopy	pl12
+na kraju	sr12 hr12 bs12
+na kraju snaga	sr12 hr12 bs12
+na kumumea kemikala	haw3
+na kusy	cs12
+na kuzdy pad	dsb3
+na kuzdy part	dsb3
+na kuŋ	aot4
+na kʰal	aot4
+na kʰuŋ	aot4
+na la a pau	haw3
+na lang na lang	wyi4
+na lave	sk3
+na leo ho'olua	haw3
+na leth aonan	gd3
+na levi	sl12
+na lewa strone	pl3
+na lideranca	pt3
+na linntean meadhanach	gd4
+na litosc boska	pl3
+na lochanna mora	ga22
+na los	de12
+na lotu i jisu karisito ni yalododonu edaidai	fj4
+na lozu smierci	pl3
+na lumos	war3
+na luzie	pl12
+na madrai fiaigh	ga22
+na maksa	pl12
+na mala skale	pl3
+na manawa apau loa	haw3
+na manga	pt12
+na marginesie	pl12
+na marne	pl12
+na mas	mzs3
+na masu	fj4
+na matanitu ki papiloni	fj4
+na matanitu ki roma	fj4
+na ma·dze	abg4
+na mea 'elua	haw3
+na meadhan aoisean	gd3
+na meain shoisialta	ga22
+na mesma moeda	pt12
+na metade	pt12
+na mgbagwoju anya	ig22
+na mi bi a	vi3
+na miare	pl3
+na miejsce	pl12
+na miejscu	pl12
+na miekko	pl3
+na mieru	sk12
+na milosc boska	pl3
+na minha opiniao	pt3
+na miru	cs3
+na mizine	cs3
+na mo	swb4
+na mocy	pl12
+na moda	pt12
+na moj rozum	pl3
+na moje	pl12
+na molacai	ga22
+na moment	pl12
+na moo	zdj4
+na mosca	pt12
+na mu run dum da du za ra	xng4
+na mu run he cʽus za ra	xng4
+na mu run tʽe ri •un za ra	xng4
+na muo	zdj4
+na mup na mit	ii4
+na n	kyo3 mgb3
+na na	vi3 tfn3 tyz3
+na nafasi	zdj4
+na neki nacin	sr3 hr3 bs3
+na nettop	no3
+na ni	sga3
+na niby	pl12
+na no	vi3
+na nogach	pl12
+na non	ast4
+na noong	tyz3
+na nowo	pl12
+na nən	nrb4
+na o	hio3
+na odmiane	pl3
+na odtrabiono	pl3
+na odwrot	pl3
+na og da	no3 nn3
+na ogol	pl3
+na okraglo	pl3
+na om dagen	no3
+na opak	pl12
+na oslep	pl3
+na osobnosci	pl3
+na ostatnich nogach	pl12
+na p'ə	abq4
+na palcach	pl12
+na palube	cs3
+na papierze	pl12
+na peczki	pl3
+na pessoa	pt12
+na pewno	pl12
+na pha luan	vi3
+na phjac	tyz3
+na piechote	pl3
+na pierwszy plan	pl12
+na pierwszy rzut oka	pl12
+na pieska	pl12
+na pior	pt12
+na pior das hipoteses	pt3
+na pireini	ga22
+na pismie	pl3
+na pniu	pl12
+na po li	vi3
+na poczatku	pl3
+na podobienstwo	pl3
+na podoredziu	pl3
+na podstawie	pl12
+na pokaz	pl12
+na pokraji	cs12
+na pol	pl3
+na pol etatu	pl3
+na pole	pl12
+na polmetku	pl3
+na poludnie	pl3
+na poly	pl3
+na pomoc	sl3
+na poti	sl12
+na powaznie	pl3
+na prave	sk3
+na prazdny zaludek	cs3
+na prazdny zaludok	sk3
+na predaj	sk12
+na priklad	hsb3
+na primer	sr12 hr12 bs12 sl12
+na primjer	sr12 hr12 bs12
+na prodej	cs12
+na prozno	pl3
+na prvni dojem	cs3
+na prvnim miste	cs3
+na przedzie	pl12
+na przeklod	csb3
+na przekor	pl3
+na przemian	pl12
+na przeszkodzie	pl12
+na przyklad	pl3
+na ps.	dsb3
+na psiklad	dsb3
+na pusty zoladek	pl3
+na putu	sr12 hr12 bs12
+na pych	pl12
+na pθihu	sto4
+na raspolaganju	sr12 hr12 bs12
+na razie	pl12
+na real	pt12
+na realidade	pt12
+na regen komt zonneschijn	nl12
+na reira	mi3
+na roimhe	ga22
+na rowni	pl3
+na rozdil od	cs3
+na rɛ	sjg4
+na saighneain	ga22
+na sasannaich	gd4
+na sasyi	tpw3
+na schovku	cs12
+na scigiri	ga22
+na seachd reultan	gd3
+na seiseil	ga22
+na seolta	ga35
+na serio	pl12
+na shledanou	cs12
+na shy	ii4
+na sile	pl3
+na sionaich	gd3
+na skos	pl12
+na skraju	pl12
+na skutek	pl12
+na slepo	pl3
+na smierc i zycie	pl3
+na spolke z	pl3
+na sprzedaz	pl3
+na sprzedaz po nizszej cenie	pl3
+na staitean aonaichte	gd3
+na staitean aonaichte na h aimeireaga	gd3
+na sto procent	pl12
+na svidenje	sl12
+na swiecie	pl3
+na szczescie	pl3
+na szczycie jest samotnie	pl12
+na ta	brk3
+na tang	tyz3
+na tapecie	pl12
+na te aha	mi4
+na te mea	mi3
+na tenga	mos3
+na terra dos cegos quem tem um olho e rei	pt3
+na teːqe	aht4
+na teːqi	aht4
+na tho	vi3
+na tip top	pl3
+na tirean isle	gd3
+na to thaes hwon	ang3
+na tom nesejde	cs12
+na tom nezalezi	cs3
+na topie	pl12
+na tra	vi12
+na tracht air	ga22
+na trachtaigi air	ga22
+na tri righrean	gd3
+na tta	oht3
+na tuta	ale3
+na twardo	pl12
+na tyle	pl12
+na tziꞌ	trc4
+na tʰu ʔ	aht4
+na u	tyu3
+na u ru	vi3
+na uboczu	pl12
+na ufesi	ig22
+na uku	ha22
+na ulici	cs12
+na ulicy	pl12
+na umor	pl3
+na und	de12
+na unse	srm3
+na uy	vi12
+na veiyalayalati makawa	fj4
+na veiyalayalati vou	fj4
+na veky	cs3
+na verdade	pt12
+na veꞌe	trc4
+na vosa vaka viti	fj3
+na vosa vakaviti	fj4
+na vrijeme	sr12 hr12 bs12
+na vunau e tini	fj4
+na wa o	pcm4
+na waya	cho4
+na wczoraj	pl12
+na widoku	pl12
+na wiedno	csb4
+na wieki	pl12
+na wieki wiekow	pl3
+na wieki wiekow, amen	pl3
+na wies	csb4
+na wlasna reke	pl3
+na wlasne oczy	pl3
+na wlasne ryzyko	pl3
+na wlasne zyczenie	pl3
+na wlasnej skorze	pl3
+na wolnosci	pl3
+na wskros	pl3
+na wstepie	pl3
+na wszelki wypadek	pl12
+na wyciagniecie reki	pl3
+na wylot	pl12
+na wymiar	pl12
+na wynajem	pl12
+na wynos	pl12
+na wypadek	pl12
+na wyrywki	pl12
+na xao	vi3
+na xiem	vi3
+na y na	tfn3
+na ya'aŋa	gur4
+na yakini	swb4
+na yi	tfn3
+na yɛ	tma4
+na zaboj	pl3
+na zachod	pl3
+na zadanie	pl3
+na zakazku	cs3 sk3
+na zalost	sl3
+na zamowienie	pl3
+na zasejwizenje	dsb3
+na zasowidzenje	hsb3
+na zawolanie	pl3
+na zawsze	pl12
+na zawzdy	pl3
+na zdravi	cs3
+na zdravie	sk12
+na zdravje	sl12
+na zdravlje	sr12 hr12 bs12
+na zdrowie	pl12
+na zewnatrz	pl3
+na zicher	szl4
+na zivo	sk3
+na zlamanie karku	pl3
+na zlosc babci odmrazac sobie uszy	pl3
+na zlosc babci odmrozic sobie uszy	pl3
+na zlosc mamie odmrazac sobie uszy	pl3
+na zlosc mamie odmrozic sobie uszy	pl3
+na zlym poziomie	pl3
+na zmiane	pl3
+na zycie i smierc	pl3
+na zywo	pl3
+na ŋ	sjg4 tma4
+na ǁ'aa a	ngh4
+na ǃaba	ngh4
+oba	cs52 sl51 sr49 hr49 bs49 pl46 sk36 az35 tk35 yo35 pt34 tr33 en27 ja26
+oba class iia	tpw3
+oba garlawajy	tk35
+oba hojalygy	tk35
+oba opoje	yo22
+obaali	akz3
+obac	ca31
+obacht	de29
+obad	sr12 hr12 bs12 sl12
+obada	ro3
+obadac	pl13
+obadeia	cy35
+obadia	sw35 mg35 it12 ro12 kw4 li4 war4 is3
+obadiah	yo35 gd4 gv4 sco4
+obadiap allagai	kl4
+obadias	pt26 tl12 no12 da12 fo4 es3
+obadiya	tum4
+obadja	af35 eo35 de26 nl26 no26 fi26 sv12 lv12 dsb4 hsb4 fy4 zea4
+obadja raamat	et35
+obaemulor	la35
+obaeratus	la35
+obaga	ca28
+obahan	jv4
+obahan non blok	jv3
+obaidia	ga22
+obair	ga35 gd4
+obair bhaile	ga35
+obair chruach	ga35
+obair dachaigh	gd3
+obair faoi choim	ga35
+obair ghreise	gd3
+obair laimhe	ga22
+obair lann	gd3
+obair mheatailt	gd3
+obair mheatailtean	gd3
+obair shnathaide	ga22
+obair taighe	gd3
+obaiuba	tpw3
+obaj	pl44
+obaja	sk38 id12 ms12 jv4
+obak	pag4
+obakit	pam4
+obakrat	sl25
+obal	cs40 sk33 mrw4
+obala	sr42 hr42 bs42 sl39
+obala bjelokosti	sr12 hr12 bs12
+obala slonovace	sr3 hr3 bs3
+obala slonove kosti	sl12
+obalac	pl13
+obalans	sv34
+obalce	cs13
+obale	sl33 sk30
+obalenia	pl26
+obali	sl36
+obalic	pl25
+obalit	cs26
+obalka	cs23 sk23
+obalke	sk14
+obalku	sk14 cs13
+obalky	cs15 sk12
+obalna	sl28
+obalne	sl25
+obalni	sl34 sr12 hr12 bs12
+obalnih	sl26
+obalno	sl26
+obalo	sl32
+obalov	sk26
+obalu	sk32 cs29
+obaly	sk35 cs25
+obama	en49 es43 nl43 de43 fi42 fr42 pt41 sr36 hr36 bs36 sw35 it33 is32 cs32
+obaman	fi30
+obamas	en28 no23 de23 sv22
+obambulatio	la35
+obambulo	la35
+obamrlost	sr12 hr12 bs12
+obamy	pl27 cs26
+oban	en26 bar4
+obandazowac	pl3
+obandig	sv13
+obann	gd4
+obao	sr12 hr12 bs12
+obar	gd4
+obar dheathain	gd4
+obara	ig35 sl12
+obarac	sr3 hr3 bs3
+obarczac	pl13
+obarczyc	pl13
+obarit	sk3
+obarmhartig	sv13
+obaro	goh4
+obarsie	ro3
+obarva	sl25
+obarvan	sl27
+obarvana	sl27
+obarvane	sl27
+obarvani	sl26
+obarvano	sl26
+obarvit	cs26
+obaryo	tl35
+obas	vo4
+obasikawaadaanaawaa chi bikwaakwad	ciw3 oj3
+obasjati	hr12 bs12
+obasjavati	hr12
+obat	id54 ms29 jv4 pam4
+obat keras	id12
+obat nyamuk	id12
+obat nyamuk bakar	id12
+obat penenang	id12
+obat tradisional	id12
+obatan	id34
+obati	id26
+obatnya	id32
+obatun	aig4
+obaudio	la35
+obav	cs30 sk18
+obava	cs34 sk33
+obavajici se	cs3
+obaval	sk14 cs13
+obavam	cs20 sk16
+obavat	cs26 sk19
+obavat se	cs3
+obavestavati	sr3 hr3 bs3
+obavestenje	sr23 hr23 bs23
+obavestiti	sr36 hr36 bs36
+obaveza	sr41 hr41 bs41
+obavezan	sr36 hr36 bs36
+obavijest	sr37 hr37 bs37
+obavijestiti	sr39 hr39 bs39
+obaviti	hr43
+obavjestavati	sr3 hr3 bs3
+obavu	cs26
+obavy	sk36 cs35
+obaw	pl32
+obawa	pl36
+obawia	pl26
+obawiac	pl16
+obawiaja	pl12
+obawiam	pl35
+obawie	pl26
+obawy	pl33
+obayeje	yo22
+obaz	goh4
+oy	fi53 tr52 tl36 uz35 ug35 en31 es30 no28 tk22 ko12 aqc4 kw4 fo4 poi4
+psl	lt35 pl32 en27 pt22
+rvk	is25
+tyj	szl4
+tyjater	szl4
+tyjkesel	szl4
+ucywilizowac	pl13
+ve7el	tzo4
+ve7el 7inatab	tzo4
+ve7lil	tzo4
+yiw	dih4 mns4 tkr4 wbl4
+yiw:y	ak4
+yiwainlhaj	mzh4
+yiwalto	knc3
+yiwande	ff4
+yiwen	kab4
+yiwinko	arn3
+yiwo	knc3
+yiwu	ha35
+yiwunak yeddukklen n tamrikt	kab4
+yiwunak yeddukklen n temrikt	kab4
+yiwuti	qu4
+ǁao	ktz4 knw4 hio4
+ɗon	dua4
+ɗonɗegol	ff4
+ɗonɛsu	dua4
+βητα	el36 grc4
+ολβασα	grc4
+ολβιον	grc4
+ολβιος	grc4
+ολβος	grc4
+χοω	grc4
+ϭⲓⲥⲃⲱ	cop4
+ϭⲓⲥⲓ	cop4
+амт	mn35
+амт оруулагч	mn35
+амта	evn4 gld4
+амтака	gld4
+амтан	eve4 gld4
+амтат гуа	mn35
+амтат тѳмс	mn35
+амтатаи	bua4
+амтгүи	mn35
+амтлах	mn35
+амтлах хөхөнцөр	mn35
+амтн	xal4
+амтны цоморлог	mn35
+амттаи	mn35
+амттан	mn35
+амтугын	ysr4
+аԥҭа	ab4
+аԥҭека	ab4
+бээ	ky35
+бээжин	ky35 mn35 tyv4
+бээжин дуурь	mn35
+бээжин хав	mn35
+бээжэн	bua4
+бээлии	mn35
+бээр	mn35 tyv4
+бээтинсэ	sah4
+бээтиҥсэ	sah4
+вiн	uk36
+впс	uk28
+еддошт	tg35
+еддоштҳо	tg35
+едді	uk27
+ишов	uk34
+ишора	tg35
+ишорат	tg35
+к'смет	mk12
+куја	sr12
+кујна	mk46
+кујната	mk34
+кујнска сол	mk12
+кујнски	mk25
+кујунџија	mk26 sr12
+кын	ky35 dng4 koi4 nog4 atv4 alt4 tt4 udm4
+кынат	sah4
+кындан	tyv4
+кыне	mhr4 mrj4
+кынер	mhr4 mrj4
+кынервуи	mhr4 mrj4
+кынжал	nog4
+кыниӽтыӄыӽтыӷа	ysr4
+кынлыӷаныӽ	ysr4
+кынлыӷыӄысӄыӽтыӷа	ysr4
+кынмаӈӄа	ysr4
+кынмыны	udm4
+кыном сюмалом	kpv4
+кынчаал	sah4
+кыны	koi4 kpv4
+кыныӽ	ysr4
+кынь	koi4 kpv4
+кыньсь	ket4
+кынјы	alt4
+нрав	ru34 bg34
+нрави	bg35
+нравилась	ru27
+нравились	ru26
+нравилось	ru30
+нравился	ru27
+нравится	ru42 uk26
+нравиться	ru40
+нравишься	ru27
+нравлюсь	ru27
+нравоучение	ru26
+нравоучительныи	ru26
+нравственность	ru32
+нравственост	bg12
+нравы	ru35
+нравятся	ru35
+ощі	uk12
+плъвдивъ	cu4
+плъзгав	bg12
+плъзгам	bg12
+плъзгам се	bg12
+плъзгач	bg12
+плъкъ	cu4
+плънка	bg30
+плът	bg28
+плътен	bg35
+плътна	bg26
+плътни	bg24
+плътно	bg29
+плътност	bg40
+плътността	bg26
+плътта	bg29
+плъх	bg35
+плъхове	bg28
+плъховете	bg22
+плъыжь	kbd4
+плъыжьгьэф	ady4
+плъыжьы	ady4
+плъыр	ady4
+плъышъо	ady4
+тан	ru36 tg35 bg27 mk25 cv4 dng4 xal4 ykg4 yai4
+тан cинчи ростов	cv4
+тан пин	ru12
+тан пін	uk12
+тан хуа	dng4
+тан ҫинчи ростов	cv4
+тана	kk35 mn35 bua4 inh4 xal4 alt4
+танав	kum4
+танаи	kk35 cv4
+танак	sr12 atv4
+танакӏ	udi4
+танальнасць	be35
+танамоншақ	kk35
+танан	sr12
+тананикам	bg12
+танап	kk35
+танаталогія	be35
+танатология	kk35 ru12
+танау	kk35 ba4
+танах	tk35 be35 ru26 uk26 sr12 bg12 cv4
+танахъ	cu4
+танац	sr12
+танбаку	dar4
+танбал	tg35
+танбали	tg35
+танбеҳ	tg35
+танбоку	tg35
+танг	tg35
+танг белги бермек	kum4
+танг яхшы болсун	kum4
+танга	mk36 tg35 ru26 mrj4
+тангад	mn35
+тангала	kum4
+танганика	bg12
+танганьика	ru26
+танганьика күөл	sah4
+танганьіка	uk26
+тангараг	mn35
+тангарагтны шүүгч	mn35
+тангањика	mk26 sr12
+тангенс	kk35 be35 ru26 uk26 mk26 bg12
+тангента	mk26
+тангерина	sr12
+тангкуча	tg35
+танглав	kum4
+танго	ru37 mk36 bg34 uk27 sr12 gld4
+танго къатмакъ	kum4
+тангра	bg34
+танграм	uk26 ru12
+тангун	ru12
+тангутскии	ru26
+тангутское письмо	ru12
+тангуты	ru26
+тангыж	mrj4
+тангыж шулы	mrj4
+тангыз	mrj4
+тангыт	tyv4
+тандавкс	myv4
+тандал	myv4
+тандаль	myv4
+тандем	ru31 bg26
+тандоо	ky35
+тандур	mk12
+тандурусти	tg35
+тандыр	kk35 ru26
+тандьэ	ykg4
+тане	sr12
+танев	bg24
+танец	ru43 ky35 be35 udm4
+танец живота	ru12
+танец жывата	be35
+танец льва	ru12
+танец на пилоне	ru12
+танець	uk41 rue4
+танець живота	uk12
+танець лева	uk12
+танз	tg35
+танзани	mn35 ce4
+танзанит	mk26 ru12 bg12
+танзания	kk35 uz35 ky35 tg35 bg31 ru26
+танзанија	mk37 sr12
+танзаніт	uk12
+танзанія	be35 uk26
+танил	mn35
+танин	kk35 ru26 bg12
+танинтари	mk12
+танинтарии	tg35 ru12
+танинтхарии	sr12
+танир	mk12
+таних	mn35
+таниха	bua4
+танк	uk42 ru41 bg41 kk35 ky35 mn35 be35 ba4 cv4 alt4 udm4
+танка	ru39 uk29 bg26
+танками	uk27 ru26
+танкер	kk35 ky35 be35 ru32 uk31 bg31 mk26 sr12
+танки	uk35 ru32
+танкист	ru30
+танков	ru33
+танкове	bg31
+танковете	bg24
+танкового	uk25
+танковои	ru25
+танковоі	uk28
+танковые воиска	ru12
+танку	uk28
+танків	uk34
+танкіге қарсы	kk35
+танкіст	uk31
+танла ҫын	cv4
+танлаштарулахан теориие	cv4
+танмари	eve4
+танны	be35
+таннҍ	sjd4
+таноб	tg35
+танок	uk35
+таноо	ky35
+танпоккун	tg35
+тантаи уулзсандаа баяртаи баина	mn35
+тантал	kk35 uz35 tg35 mn35 be35 ru26 uk26 mk26 sr12 bg12 cv4 kpv4 mok4 os4
+танталовыи	ru12
+тантана	ba4
+тантеи	myv4
+тантра	mk26 sr12
+тану	kk35 alt4
+танур	tg35
+танура	tg35
+танути	uk26
+тануць	be35
+танц	bg43 mk43 mn35
+танца	ru29 bg27
+танцавальная пляцоука	be35
+танцаваць	be35
+танцами	ru25
+танцах	ru26
+танцев	ru29
+танцевали	ru25
+танцевальная площадка	ru12
+танцевальныи зал	ru12
+танцевать	ru42
+танци	bg35 mk27
+танците	bg26
+танцмаиданчик	uk26
+танцов	bg25
+танцова	bg24
+танцова зала	bg12
+танцова стъпка	bg12
+танцовац	rsk4
+танцовач	rsk4
+танцови	bg25 mk23
+танцово	bg23
+танцовщик	ru28
+танцор	be35 ru34
+танцот	mk29
+танцош	rsk4
+танцплощадка	ru26
+танцпляцоука	be35
+танцпол	ru29
+танцува	mk36 bg31
+танцуваат	mk25
+танцувам	bg12
+танцуват	bg27
+танцувачка сала	mk12
+танцувачки подиум	mk12
+танцуващи	bg23
+танцување	mk29
+танцувањето	mk23
+танцует	ru27
+танцуют	ru26
+танцът	bg24
+танцы	ru32
+танцы на льду	ru12
+танцьор	bg35
+танцьори	bg26
+танцьорка	bg26
+танцю	uk31
+танцювали	uk24
+танцювальнии	uk24
+танцювальнии маиданчик	uk12
+танцювати	uk40
+танцюрист	uk30
+танцюють	uk26
+танцює	uk26
+танці	uk32
+танців	uk27
+танчарка	mk26
+танчер	mk33
+танчери	mk24
+таншань	ru12
+танъ	atv4
+танълаи	nog4
+танъма	atv4
+таны нэр хэн бэ	mn35
+таны эрүүл мэндиин тѳлѳѳ	mn35
+танык	alt4
+таныксос	alt4
+таным	ysr4
+таным теориясы	kk35
+танымбелгі	kk35
+таныс	kk35
+танысқанымызға қуаныштымын	kk35
+таныу	ba4
+таныш	ba4 kum4 tt4 tyv4
+таныштырар	alt4 tyv4
+танышу	tt4
+таныы	sah4
+таныыр	alt4
+тань	ru29
+таньх	xal4
+танэ	yrk4
+танэд	yrk4
+танюсенькі	be35
+танюткі	be35
+таня	bg31 ru30 uk26
+таня'	yrk4
+танєр	rsk4
+танєц	rsk4
+танєчнік	rsk4
+тані	koi4 kpv4
+танін	uk26
+танінтарі	uk12
+танір	rue4
+танқид	tg35
+танҳо	tg35
+танҳои	tg35
+танӈыгатԓе	ckt4
+ялған	ba4
+ялғау	ba4
+ћор	sr12
+ћорав	sr12
+ћоравац	sr12
+ћорсокак	sr12
+ғұл	kk35
+ғұлама	kk35
+ӈэре	yrk4
+ӈэреи ирии	yrk4
+ӈэри	evn4
+ӈэрин	eve4
+ӈэрм' няӈы ям'	yrk4
+ӈэръамытлыӈэн	ckt4
+ӈэръамытԓыӈэн	ckt4
+әһәмият	tt4
+әһәмиятле	tt4
+әһәмиятле үзенчәлек	tt4
+әһәмиәт	ba4
+ոչխար	hy35 xcl4
+ոչխարանոց	hy35
+ոչխարի միս	hy35
+փղշտացի	hy35
+בצד	he40
+בצד הגלי	he12
+בצדו	he27
+בצדק	he32
+הדס	he41
+הדסא	arc4
+הדסה	he43
+טין	he35
+מעל	he54 yi4
+מעלא	arc4
+מעלאדיע	yi4
+מעלאן	yi4
+מעלאנעזיע	yi4
+מעלבארן	yi4
+מעלבורן	yi4
+מעלדונג	yi4
+מעלה	he51 yi4
+מעלות	he38
+מעלי	he29
+מעליב	he27
+מעליה	he27
+מעליהם	he26
+מעליו	he30
+מעליות	he26
+מעלים	he32
+מעלית	he40
+מעלם	lsd4
+מעלקן	yi4
+מעלת	he26
+מעלתא	arc4
+מעלתו	he28
+ערך	he52
+ערך מוחלט	he12
+ערך מחלט	he12
+ערך עצמי	he12
+اطياف	ar26
+اطيب	ar26
+دكن	ur30
+دكنك	ota4
+دكني	ur24
+راختيسېنترون بېليقي	ug35
+راخيت	ug35
+ستحتاج	ar26
+ستحدث	ar26
+ستحصل	ar27
+طبنجه	ar26 arz4
+عثمان	ur40 ar38 fa32 ota4
+عثمانلو	ota4
+عثمانلوجه	ota4
+عثمانلي	ota4
+عثمانليجه	ota4
+عثماني	ur42 fa40 ps35 ar28 ota4
+عثمانيہ	ur30
+عثمانې ټولواكمني	ps35
+غلصمه	ar12
+يصر	ar28
+يصرح	ar27
+يصرخ	ar30
+يصرخون	ar26
+يصرف	ar28
+يلپازه	ota4
+يلپيك	ota4
+پہمگ	bal4
+ܐܝܩܐ	syc4
+ܐܝܩܪܐ	aii4 syc4
+ܐܝܩܪܬܐ	aii4 syc4
+ܩܫܬܐ	aii4 syc4
+ܩܫܬܐ ܕܡܪܢ	arc4
+ܩܫܬܝܡܪܢ	aii4
+अकल	hi28 mup4
+अकलबायरौ	mwr4
+अकल्पनीय	mr35 hi31
+अ़मरेख्या	bgc4
+अ़मरेख्यासांजुक्ट्टराजये	bgc4
+ओळ	mr35
+खाव	hi12
+खावथाम	brx4
+खावप	kok4
+खावब्रै	brx4
+खावसे	brx4
+खाव्चे	kok4
+जेल	hi52
+जेलर	hi24
+जेलातो	mr35 hi12
+जेलिफ़िश	hi12
+जेली	hi30
+जेलों	hi29
+जेल्डा	mr35
+जेल्ह्	cdm4
+डेउडि	ne35
+डेउस एक्स मॅकिना	mr35
+तत्	hi22
+तत्काल	hi45
+तत्कालीन	hi45
+तत्क्षण	hi12 sa4
+तत्क्षण कॉफी	hi12
+तत्त्व	hi36 new4
+तत्त्वज्ञ	mr35
+तत्त्वमां	new4
+तत्त्वमीमांसा	hi12
+तत्त्वों	hi21
+तत्पर	hi39
+तत्परता	hi37
+तत्पश्चात	hi28
+तत्पश्चात्	hi33 sa4
+तत्र	hi21 sa4
+तत्व	hi48 mr35 ne35 bh4
+तत्वज्ञान	hi27
+तत्वदर्शी	hi30
+तत्वांतरण	hi12
+तत्वाधान	hi22
+तत्वावधान	hi25
+तत्वों	hi35
+तत्सम	hi33
+तबला	hi27
+पवयति	sa4
+फटा	hi24
+फटाका	mr35
+फटाफट	hi27
+फटाव	hi12
+राबड़ी	hi25
+राबर्ट	hi22
+राब्ता	hi12
+राब्बी	mr35
+वाः	cdm4 new4
+वाःङ	kgj4
+४	hi47
+ওলন্দাজ	bn28 as4
+ওলন্দাজ ভাষা	as4
+গরু	bn47
+গরুড়	bn26
+গরুর	bn35
+চৌরঙ্গী	bn24
+চৌরাস্তা	bn30
+চৌর্যোন্মাদ	bn12
+ছাতক	bn28
+ছাতকে	bn23
+ছাতা	bn42
+ছাতার	bn27
+ছাতি	as4
+ছাত্র	bn55
+ছাত্রকে	bn32
+ছাত্রছাত্রী	bn28
+ছাত্রছাত্রীদের	bn32
+ছাত্রছাত্রীরা	bn30
+ছাত্রদল	bn31
+ছাত্রদলের	bn34
+ছাত্রদের	bn37
+ছাত্রনেতা	bn28
+ছাত্ররা	bn33
+ছাত্রলীগ	bn37
+ছাত্রলীগের	bn38
+ছাত্রশিবির	bn24
+ছাত্রশিবিরের	bn25
+ছাত্রাবাস	bn23
+ছাত্রী	bn48
+ছাত্রীকে	bn31
+ছাত্রীদের	bn35
+ছাত্রীর	bn32
+ছাত্রীরা	bn31
+ছাত্রের	bn34
+ছাত্ৰ	as4
+ছাত্ৰ ছাত্ৰী	as4
+ছাত্ৰী	as4
+ছাতৰশালি	as4
+ডেড	bn26
+দিও	bn37
+দিওনা	bn30
+দিওন্যুসোস	bn12
+দিওয়ান	bn31
+দিওয়ানা	bn26
+দু	as4
+মদ	bn48 as4
+ਕਵਿਤਾ	pa35
+ਡੇਹਮੂ	pa35
+ਬੈਨਜ਼ਾਈਲ	pa35
+ਬੈਨਫ	pa35
+થાંકા	gu35
+થાંભલો	gu35
+શરિયત	gu35
+ଗଡ଼	or4
+ଫିଲିପାଇନସ	or4
+ଫିଲିପାଇନସ୍	or4
+ଫିଲିପାଇନ୍ସ	or4
+அவா	ta41
+அவா்கள்	ta26
+ஆட்	ta28
+ஆட்களை	ta31
+ஆட்கள்	ta34
+ஆட்காட்டி	ta31
+ஆட்கொணர்வு மனு	ta12
+ஆட்சி	ta56
+ஆட்சிக்	ta34
+ஆட்சிக்காலத்தில்	ta30
+ஆட்சிக்கு	ta38
+ஆட்சித்	ta29
+ஆட்சிப்	ta30
+ஆட்சிமொழி	ta12
+ஆட்சியமைக்க	ta28
+ஆட்சியர்	ta46
+ஆட்சியாளர்	ta28
+ஆட்சியாளர்களின்	ta30
+ஆட்சியாளர்கள்	ta34
+ஆட்சியின்	ta36
+ஆட்சியிலும்	ta27
+ஆட்சியில்	ta40
+ஆட்சியும்	ta28
+ஆட்சியை	ta38
+ஆட்சியைக்	ta31
+ஆட்சியைப்	ta29
+ஆட்சியையும்	ta27
+ஆட்சேபணை	ta12
+ஆட்ட	ta32
+ஆட்டக்காரர்	ta28
+ஆட்டங்களில்	ta31
+ஆட்டங்கள்	ta29
+ஆட்டத்தின்	ta31
+ஆட்டத்தில்	ta36
+ஆட்டத்தை	ta32
+ஆட்டமிழக்காமல்	ta28
+ஆட்டமிழந்தார்	ta31
+ஆட்டம்	ta49
+ஆட்டாங்கல்	ta12
+ஆட்டி	ta32
+ஆட்டிசம்	ta12
+ஆட்டிறைச்சி	ta30
+ஆட்டு	ta39
+ஆட்டுக்கறி	ta30
+ஆட்டுக்கல்	ta12
+ஆட்டுப்பால்	ta12
+ஆட்டை	ta27
+ஆட்டோ	ta38
+ஆட்டோவில்	ta28
+నూ	te35
+పాడు	te35
+పాడుట	te35
+పాడె	te35
+మకావు	te35
+శైశవము	te35
+సోవియటు రష్యా	te35
+సోవియట్ యూనియన్	te35
+సోవియట్ సోషలిస్టు రిపబ్లిక్కుల సమాఖ్య	te35
+ಚದುರಂಗ	kn35
+ಚದುರಂಗದ ಕಾಯಿ	kn35
+ಡೈಮಂಡ್ ಸೂಟ್	kn35
+ವಿನೆಗರ್	kn35
+ವಿನ್ನಿಪೇಗ್	kn35
+കാറ്	ml35
+കാറ്ററിങ്	ml35
+കാറ്റലോണിയ	ml35
+കാറ്റ്	ml35
+ഗുരു	ml35
+ഗുരുതര	ml35
+ഗുരുത്വാകർഷണം	ml35
+ഗുരുത്വാകർഷണകേന്ദ്രം	ml35
+ഗുരുത്വാകർഷണതരംഗം	ml35
+ഗുരുദ്വാര	ml35
+പെശഹ	ml35
+യാന്ത്രികോർജ്ജം	ml35
+൧	ml35
+රැය	si35
+සොබාදහම	si35
+กุบ	th35
+งบประมาณ	th35
+งบประมาณประจําปี	th35
+ที	th35 ugo4 lcp4
+เม่น	th35
+เม่นทะเล	th35
+เม่นโลกใหม่	th35
+ຖນົນ	lo35
+གང་བྱུང	bo35
+གང་མཚམས	sip4
+གང་ཟག	bo35 dz4
+གང་འདྲ་ཞིག་ལ་དྲོད་ཁང་རླུང་གཟུགས་ཟེར།	bo35
+གང་ཡང	bo35
+གང་ཡང་མད་པ	bo35
+གང་ཡིན་ཟེར་ན	bo35
+གང་ལྟར	bo35
+གང་ལྟར་ཡང	bo35
+གང་ས	bo35
+གནམ	bo35
+གནམ་གང	bo35
+གནམ་གཤིས	bo35
+གནམ་གྲུ	bo35 dz4
+གནམ་གྲུ་ཐང	bo35
+གནམ་གྲུ་བབ་ལམ	bo35
+གནམ་གྲུ་འཇོག་ཁང	bo35
+གནམ་གྲུ་འབབ་ཐང	bo35
+གནམ་གྲུ་འབུཔ	dz4
+གནམ་ཐང	bo35
+གནམ་བྱཱ	dz4
+གནམ་མཚོ	bo35
+གནམ་ལྕགས	bo35
+གནམ་སྒྲོན	bo35
+གནམ།	bo35
+ဆမ်ဆောင်း	my35
+လ်ု	kjp4
+လ်ုဆီ့	kjp4
+ဢလူဝ်ႇ	shn4
+მგზავრი	ka35
+მგზავრობა	ka35
+მგზნებარე	ka35
+მგზნებარება	ka35
+ნუსხური	ka35
+ნუსხური ასო	ka35
+ჲოლ	bbl4
+ሃያ	am35
+ሞስኩ	am35
+ሰይል	gez4
+ከይሲ	gez4
+ጎርጎ	am35
+ጽሟቕ	ti4
+ᐊᓂᕐᓂᐊᓗᒃ	iu4
+ᐊᓂᕐᓂᓯᐊᖅ	iu4
+ᐊᓂᕐᓂᖃᕐᓇᖅᑑᑉ ᖁᑦᓯᓐᓂᖓ	iu4
+ទូសៀយភៅ	km35
+ទូសៀវភៅ	km35
+ទោង	km35
+បថ	km35
+មិថុន	km35
+មិថុនា	km35
+ᠡᠭᠳᠡᠭᠦᠴᠡᠯ	mn35
+ᦙᦱᧉ	khb4
+ᦙᦱᧉᦎᦱᧂᧈ	khb4
+ᦙᦱᧉᦓᧄᧉ	khb4
+ᱡᱟᱯᱟᱜ	sat4
+ᱡᱟᱯᱟᱱ	sat4
+ᱴᱤᱵᱷᱤ	sat4
+ⲟⲃⲓⲟⲛ	cop4
+ⲣⲉⲑⲱⲟⲩ ⲉⲧⲧⲟⲙⲓ `ⲛⲧⲉ ⲁⲙⲉⲣⲓⲕⲏ	cop4
+ⵍⴰⵥ	tzm4
+ⵏ	tzm4 zgh4
+きょくせんび	ja12
+きょくたんしゅぎ	ja12
+さんか	ja12
+さんかくじょうぎ	ja12
+さんかくちゅう	ja12
+さんかく座	ja12
+とおす	ja26
+ほしい	ja53
+サボる	ja31
+スカッシュ	ja28
+スカッシュボール	ja12
+スペイン	ja45
+スペインかぜ	ja12
+スペイン人	ja12
+スペイン王国	ja12
+スペイン語	ja12
+スペイン風邪	ja12
+バフマン	ja12
+ヒステリシス	ja26
+ヒステリー	ja31
+ラホール	ja26
+ランカウイ	ja26
+ランカシャー	ja26
+上吊	wuu35
+下議院	yue35
+不幸	ja43
+交声曲	ja12
+休止符	yue35
+備忘	ja26
+前述	ja37
+加爾文	yue35
+北側	ja37
+北江	yue35
+協約	ja27
+同窗	hak35
+唱	yue35 hak35 ja29 ko12 vi12
+国営農場	ja12
+声音	wuu35 ja26
+央	ja40 yue35 hak35 ko12 vi12
+安芸	ja34
+幽囚	ja26
+形態	ja43
+往燙	wuu35
+急用	ja27
+愨	yue35 hak35 ja12
+我爱侬	wuu35
+攥	yue35
+新賓	yue35
+旅券	ja30
+明仁宗	lzh4
+暴騰する	ja12
+曲がった	ja12
+有能な	ja12
+樹脂	ja37
+機器人	yue35 hak35
+歩み寄り	ja27
+残った	ja12
+殺死	yue35
+水栽培	ja26
+洟	yue35 hak35 ja26
+流竄	ja12
+深遠	ja27
+溝通	yue35
+漏液	ja12
+焜	yue35 hak35 ja12 ko12
+無頓着	ja12
+版権所有	ja12
+甙	yue35
+産地	ja38
+目玉	ja38
+程序	yue35
+紓	yue35 hak35 ja12 ko12
+織女一	yue35
+脐	yue35
+腐蝕	ja26
+衛生兵	ja12
+表彰	ja37 yue35
+褊	yue35 hak35 ja12 ko12
+諫める	ja12
+贇	yue35
+車酔い	ja12
+辛さん	ryu4
+通学鞄	ja12
+鄄	yue35
+锁	yue35 cdo4
+難波	ja38
+飾	yue35 hak35 ja32 ko12 vi12
+鱸魚	yue35
+麝香	yue35 ja26
+ꀒꈤ	ii4
+ꀱꆽꃅ	ii4
+ꋧꈬꂵꈬ	ii4
+ꎭꁱ	ii4
+ꖱꕞꔤ	vai4
+ꭰꭻꭹꮝꮧ	chr4
+ꭰꮒꮫꮅꭹ ꭰꮄ ꭸꭲꭺ ꮪꭶꮪꮫꭲ	chr4
+ꭰꮒꮫꮵ	chr4
+ꭲꮜ	chr4
+ꭶꮄꭶ	chr4
+ꮝꮧꭲꮝꮧ	chr4
+간단한 식사	ko12
+끌르다	jje4
+난초	ko32
+다중국적	ko12
+도치	jje4
+독립적인	ko12
+락다운	ko12
+랍촉	ko12
+물수리	ko12
+미적분	ko31
+미적분학	ko12
+바이코누르	ko12
+반달가슴곰	ko12
+비구름	ko12
+비차락	jje4
+소꿉	ko12
+소학생	ko12
+숫기	ko12
+신나다	ko12
+신생아	ko38
+쓰리 오브 어 카인드	ko12
+알로스타	ko12
+약해진	ko22
+어린	ko49
+여과	ko34
+우로	ko33
+윌뉴스	ko12
+재채기	ko33
+재채기하다	ko12
+전문학교	ko26
+전치사	ko12
+전치사구	ko12
+프라임	ko28
+프라임 타임	ko12
+핸드북	ko12
+𐂰	gmy4
+𐌸𐌿	got4
+𐍂𐌰𐌱𐌱𐌰𐌿𐌽𐌴𐌹	got4
+𐍂𐌰𐌱𐌱𐌴𐌹	got4
+𐎕𐎄	uga4
+𑀡𑀺𑀪𑀺𑀅	pra4
+𑀡𑀺𑀪𑀼𑀅	pra4
+𒋢𒁷𒄷	sux4
+𗁜	txg4
+𗡖	txg4
+𘁐	txg4
+𩽸	vi12

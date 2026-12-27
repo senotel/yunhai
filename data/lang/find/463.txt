@@ -1,0 +1,7330 @@
+1ª	it32
+aev	fr26 da17
+aeva	non3
+aevagi	non3
+aevaliss	sco4
+aevar	is16
+aevarandi	is11
+aevastama	et35
+aevastus	et35
+aeveleg	nn3
+aevi	is36 fo3 non3
+aevilangt	is13
+aeviloka	is17
+aevilysing	fo3
+aevina	is16
+aevinlega	is15
+aevinleiki	fo3
+aevinnar	is16
+aevinni	is17
+aevintyr	fo3
+aevintyra	is12
+aevintyri	is32
+aevintyrid	is15
+aevintyrin	is10
+aevintyrinu	is11
+aevintyrum	is16
+aevisaga	is21
+aevisoga	fo3
+aevisogu	is14
+aevistarf	is10
+chu	vi52 ug35 en35 ja33 de30 ms30 fr29 id28 tl27 es25 ro25 pl25 pt22 ko22
+chu am	vi3
+chu am phu hieu	vi3
+chu angpai	kix3
+chu bai	vi3
+chu but	vi3
+chu cach	vi3
+chu cai	vi3
+chu cai latinh	vi3
+chu choa	vi12
+chu chu	es3
+chu cung	vi3
+chu dai bi	vi3
+chu dan	vi3
+chu dao	vi3
+chu de	vi3
+chu dien	vi3
+chu doanh nghiep	vi3
+chu dong	vi3
+chu du	vi12
+chu ghep	vi3
+chu giai	vi3
+chu han	vi3
+chu han chinh the	vi3
+chu han gian the	vi3
+chu han phon the	vi3
+chu hieu	vi3
+chu hinh nem	vi3
+chu hoa	vi3
+chu in	vi3
+chu iuh	kix3
+chu kanji	vi3
+chu khac	vi3
+chu khai	vi3
+chu khao	vi3
+chu ki	vi3
+chu ki ban ra	vi3
+chu ki kinh doanh	vi3
+chu ki kinh te	vi3
+chu ki phan bao	vi3
+chu ki te bao	vi3
+chu kien	vi3
+chu kirin	vi3
+chu ky	vi3
+chu ky ban ra	vi3
+chu ky kinh nguyet	vi3
+chu ky nua phan ra	vi3
+chu lao dong	vi3
+chu latinh	vi3
+chu luc	vi3
+chu lun	vi3
+chu luu	vi3
+chu mem	vi3
+chu muk long ma fung	hak22
+chu muu	vi3
+chu nan	cs3
+chu ngan hang	vi3
+chu nghia	vi3
+chu nghia anh hung	vi3
+chu nghia bai do thai	vi3
+chu nghia bai hoa	vi3
+chu nghia bai hoa ki	vi3
+chu nghia bai trung quoc	vi3
+chu nghia banh truong	vi3
+chu nghia bao thu	vi3
+chu nghia be phai	vi3
+chu nghia bon se vich	vi3
+chu nghia ca nhan	vi3
+chu nghia ca the	vi3
+chu nghia cap tien	vi3
+chu nghia cau truc	vi3
+chu nghia chong phat xit	vi3
+chu nghia chong tri thuc	vi3
+chu nghia chuyen che	vi3
+chu nghia co yeu	vi3
+chu nghia cong loi	vi3
+chu nghia cong san	vi3
+chu nghia cuc doan	vi3
+chu nghia da trang thuong dang	vi3
+chu nghia da van hoa	vi3
+chu nghia dan toc	vi3
+chu nghia dan toc cuc doan	vi3
+chu nghia dan tuy	vi3
+chu nghia de quoc	vi3
+chu nghia di hoa vi trung	vi3
+chu nghia do thai phuc quoc	vi3
+chu nghia duy vat bien chung	vi3
+chu nghia duy vat lich su	vi3
+chu nghia gia truong	vi3
+chu nghia hanh vi	vi3
+chu nghia hau thuc dan	vi3
+chu nghia hien sinh	vi3
+chu nghia hoa binh	vi3
+chu nghia hoai nghi	vi3
+chu nghia hoi giao	vi3
+chu nghia hu vo	vi3
+chu nghia khac ki	vi3
+chu nghia khoa than	vi3
+chu nghia khung bo	vi3
+chu nghia kinh nghiem	vi3
+chu nghia lang man	vi3
+chu nghia le nin	vi3
+chu nghia mac	vi3
+chu nghia mac le nin	vi3
+chu nghia mac lenin	vi3
+chu nghia mao	vi3
+chu nghia mao hiem	vi3
+chu nghia mao trach dong	vi3
+chu nghia mccarthy	vi3
+chu nghia ngoai le	vi3
+chu nghia nhan ban	vi3
+chu nghia nhan dao	vi3
+chu nghia nhan van	vi3
+chu nghia nu quyen	vi3
+chu nghia phan biet chung toc	vi3
+chu nghia phan lap	vi3
+chu nghia phat xit	vi3
+chu nghia phuc hoi lanh tho	vi3
+chu nghia phuc quoc do thai	vi3
+chu nghia pu chin	vi3
+chu nghia pu tin	vi3
+chu nghia putin	vi3
+chu nghia qua khich	vi3
+chu nghia quan phiet	vi3
+chu nghia quoc dan	vi3
+chu nghia quoc gia	vi3
+chu nghia quoc lien	vi3
+chu nghia quoc te	vi3
+chu nghia quoc toc	vi3
+chu nghia quoc xa	vi3
+chu nghia quoc xa moi	vi3
+chu nghia sieu thuc	vi3
+chu nghia so vanh	vi3
+chu nghia tam dan	vi3
+chu nghia tan co dien	vi3
+chu nghia tan tu do	vi3
+chu nghia tang toc	vi3
+chu nghia than huu	vi3
+chu nghia the tuc	vi3
+chu nghia thuan chay	vi3
+chu nghia thuc chung	vi3
+chu nghia thuc dan	vi3
+chu nghia thuc dan moi	vi3
+chu nghia tien bo	vi3
+chu nghia tieu dung	vi3
+chu nghia tieu thu	vi3
+chu nghia toan tri	vi3
+chu nghia trong thuong	vi3
+chu nghia trung dung	vi3
+chu nghia trung gian	vi3
+chu nghia tu ban	vi3
+chu nghia tu ban phuc loi	vi3
+chu nghia tu do	vi3
+chu nghia tu do ca nhan	vi3
+chu nghia tu do co dien	vi3
+chu nghia tu do moi	vi3
+chu nghia tu do y chi	vi3
+chu nghia vi loi	vi3
+chu nghia vi tha	vi3
+chu nghia vo chinh phu	vi3
+chu nghia vo than	vi3
+chu nghia vo tri	vi3
+chu nghia xa hoi	vi3
+chu nghia xa hoi dan chu	vi3
+chu nghia xa hoi khoa hoc	vi3
+chu nghia xa hoi khong tuong	vi3
+chu nghia xa hoi quoc gia	vi3
+chu nghia xet lai	vi3
+chu nghia xi on	vi3
+chu nghia xi on nit	vi3
+chu nghia xit ta lin	vi3
+chu nghia yeu nuoc	vi3
+chu ngu	vi3
+chu nha	vi3
+chu nha bang	vi3
+chu nhan	vi3
+chu nhat	vi3
+chu nho	vi3
+chu no	vi3
+chu noi	vi3
+chu nom	de3 vi3
+chu pej	cs3
+chu phien am	vi3
+chu phon the	vi3
+chu quan	vi3
+chu quyen	vi3
+chu re	vi3
+chu ruby	vi3
+chu sa	vi12
+chu sam	vi3
+chu so	vi3
+chu so a rap	vi3
+chu so co nghia	vi3
+chu su	vi3
+chu tau	vi3
+chu tchung	cs3
+chu thao	vi3
+chu thap	vi3
+chu thap do	vi3
+chu thap phuong nam	vi3
+chu thau	vi3
+chu the	vi3
+chu thot	vi3
+chu thuong	vi3
+chu tich	vi3
+chu tich doan	vi3
+chu tich hoi dong quan tri	vi3
+chu tich nghi vien	vi3
+chu toan	vi3
+chu tog	bo35
+chu tri	vi3
+chu trung quoc	vi3
+chu truong	vi3
+chu tuoc	vi3
+chu tuong hinh	vi3
+chu um	kix3
+chu van	vi3
+chu vi	vi12
+chu viet	vi3
+chu viet tay	vi3
+chu y	vi3
+chu yeu	vi3
+chu'	mop3
+chu'aktiria	yaq3
+chu'chut	tos4
+chu'hui	tar3
+chu'ke	kek3
+chu'uk	kek4
+chu1	hak35
+chu1pa2	zai4
+chu2	hak35
+chu3	hak35
+chu5	hak35
+chu6	hak35
+chu7	tzo4
+chu7il	tzo4
+chua	vi47 tl29 en26 ms25 grt4 kix3
+chua ba ngoi	vi3
+chua benh	vi3
+chua biet meo nao can miu nao	vi3
+chua cha	vi3
+chua chay	vi3
+chua chien	vi3
+chua con	vi3
+chua dung	vi3
+chua hai cot vi su	vi3
+chua lanh	vi3
+chua lien	cs3
+chua nhat	vi3
+chua nhat le la	vi3
+chua oi	vi3
+chua te cua nhung chiec nhan	vi3
+chua thay quan tai chua do le	vi3
+chua thuong	vi3
+chua trau	vi3
+chua tri chuyen doi	vi3
+chua troi	vi3
+chuac	pt12
+chuala	cho3
+chuan	vi33 en25 tl21 an4 lus4
+chuan bi	vi3
+chuan de bo tat	vi3
+chuan do	vi3
+chuan do doc	vi3
+chuan hoa	vi3
+chuan tinh	vi3
+chuan tuong	vi3
+chuan xac	vi3
+chuana d'arco	an3
+chuang	lus4
+chuang che	cs3 sk3
+chuapa	mcq4
+chuar	blw4
+chub bhii	phl3
+chuba	mwl4
+chuban	mjg4
+chubasco	es26
+chubascu	ast4
+chubasquero	es26
+chubby	en34 tl24
+chubi	mzs3
+chubibo	tl12
+chubs	es12
+chubuko	sw35
+chubut	es26
+chubutense	es26
+chuc	vi48 oc4
+chuc chi	tyz3
+chuc lanh	vi3
+chuc may man	vi3
+chuc mung	vi3
+chuc mung giang sinh	vi3
+chuc mung nam moi	vi3
+chuc mung no en	vi3
+chuc mung sinh nhat	vi3
+chuc nang	vi3
+chuc ngon mieng	vi3
+chuc ngu ngon	vi3
+chuc phuc	vi3
+chuc thu	vi3
+chuc trach	vi3
+chuc tu	vi3
+chuc tung	vi3
+chuc vo dich	vi3
+chuc vu	vi3
+chuca	pt26 ppl4
+chucal	rm4
+chucar	oc4
+chucaro	es13
+chuch	aig4 caa4 hus4 quc4 tzo4
+chuch'e	et35 de12
+chuch'e ideologie	de3
+chucha	es33 pt26 qu4
+chuchag	tta4
+chuchamel	gl35
+chuchanga	es12
+chuchango	es12
+chuchaqui	es12
+chuchar	gl35 pt26
+chuche	es26
+chuchequero	es12
+chucheria	es13
+chucherias	es15
+chucherio	es3
+chuchette	nrf4
+chuchi	ja12 gsw4
+chuchi del	rom4
+chuchichaschtli	gsw3
+chuchkirmoq	uz35
+chucho	gl35 es31 mzs3
+chuchotage	fr12 pt12 it12
+chuchotement	fr26
+chuchoter	fr27 nrf4
+chuchu	sw35 pt28 qvi4 arn4 mzs3
+chuchu quyllur	qu4
+chuchuk	uz35
+chuchuk suv	uz35
+chuchukmiya	uz35
+chuchul	yua4
+chuchulear	lad4
+chuchumeca	mzs4
+chuchut	top3
+chuchuyay	qu4
+chuchuza	ss4
+chuchvara	uz35
+chuck	en42 is34 hu33 tr30 ms30 ro30 pt29 sk29 fi28 cs28 da28 sl28 it28 id28
+chucky	en28 sco4
+chuco	es26 pt13
+chucoto	es12
+chucre	nrf4
+chucre d'orge	nrf4
+chucrin	nrf4
+chucrut	es26
+chucrute	pt26
+chuculat	ppl4
+chudaci	cs12
+chudacka	cs3
+chudaismo	an3
+chudak	cs29 sk23
+chudas	cs13
+chude	cs16
+chude mleko	pl12
+chudel	pau4
+chuderlak	pl26
+chudeusz	pl12
+chudgar	an4
+chudi	cs14
+chudina	cs26
+chudinka	cs28
+chudnac	pl13
+chudoba	cs36 sk36 dsb4 hsb4
+chudobe	sk27 cs12
+chudobka	cs26
+chudobni	sk14
+chudobny	sk24
+chudobnych	sk18
+chudobnym	sk14
+chudoby	sk28 cs28
+chudokrevnost	cs26
+chudokrevny	cs13
+chudokrvnost	sk3
+chudschand	de12
+chudsi	cs12
+chudy	pl36 cs25 sk21 dsb4 hsb4
+chudy jako kostelni mys	cs3
+chudych	cs16
+chudych dusow	dsb3 hsb3
+chudym	cs13
+chudzielec	pl26
+chudzina	pl26
+chudzjand	sv12
+chue	de12
+chuebes	an4
+chueces	an4
+chueche	gsw4
+chueco	es26
+chuego	an4
+chuego d'azar	an4
+chuegos olimpicos	an4
+chuej	crn3
+chuelschrank	gsw3
+chuemilch	gsw4
+chuen	ms20 chk4
+chuerp'ery	yur4
+chueves	an4
+chueves santo	an4
+chuez	an4
+chuezes	an4
+chufa	gl35
+chufak isht impa	cho4
+chufak isht piha	cho4
+chufar	gl35 es12 pt12
+chuffe	enm4
+chufla	es26
+chuflar	es12
+chufon	gl22
+chug	en29 br4
+chug frouezh	br3
+chug'z	uz22
+chugador	an4
+chugar	an4
+chuggie	sco4
+chughu	sce4
+chugo'	ch4
+chugonus	br4
+chugri	qvi4
+chugrichina	qvi4
+chuguete	an4
+chugux	ale3
+chuh	kix3
+chuhaŋ thaŋka	lkt4
+chuhchannay	qu4
+chuhchuy	qu4
+chuhhina	goh4
+chuhil	tzo4
+chuhnil	ale4
+chuhuriashka	rom4 rmy4
+chuhuriezo	rom4 rmy4
+chuhut	mzh4
+chuhut kaniyhoy	mzh4
+chui	sw35 vi33 ms20 mjg4 mtq3
+chui ghau	vi3
+chui mang	vi3
+chui mawingu	sw22
+chui milia	sw35
+chui milia wa bungala	sw22
+chui rua	vi3
+chui sach	vi3
+chui the	vi3
+chui1	hak35
+chui2	hak35
+chui3	hak35
+chui5	hak35
+chui6	hak35
+chuia mar falkland	luo4
+chuia mar marshall	luo4
+chuia mar norfolk	luo4
+chuida	mjg4
+chuig	ga35
+chuinga	pt12
+chuintement	fr26
+chuirt chuarda	ga22
+chuj	pl48
+chuja	sw35 pl34
+chujavica	sk12
+chuje	pl25
+chujem	pl25
+chujgcha	qu4
+chujjcha	qu4
+chujowa	pl28
+chujowe	pl29
+chujowo	pl30
+chujowy	pl39
+chuju	pl27
+chuk	ko12 chk4 ood4 yua4
+chuk ch'util	tzo3
+chuk'	tzo3
+chuk'w	taa4
+chuk7	hak35
+chuk8	hak35
+chuka	cho4 iba4 ppl4
+chukai	ms33 iba4
+chukal	chl4
+chukana	cic4
+chukani	cho4
+chukani isht ʋbi	cho4
+chukanushi	cho4
+chukbenal	tzo4
+chukcha	qu4
+chukcha k'utu	qu3
+chukchi	pt26
+chukchu	ccc4 qu4
+chukela	ts4
+chukfi	cho4
+chukfi hishi	cho4
+chukfi isht abeka	cho4
+chukfi luma	cho4
+chukfi nipi	cho4
+chukfi nishkin	cho4
+chukfi pattakita	cho4
+chukfikoa	cho4
+chuki	sw35 qu4
+chukia	sw35
+chukivu	sw35
+chukka abʋska	cho4
+chukkowa	cho4
+chuko	chk3
+chukolati	kea4
+chukotka	es26 pt26 vi12 it12
+chukpʋlantak	cho4
+chukri	uz35
+chukta	yaq4
+chuktipelo	cho4
+chuku	sw35 mim4 qu4
+chuku chuku	haw3
+chukui	sce4
+chukuk	mzh4
+chukul	mop4
+chukula	yaq4
+chukulat	ppl4
+chukulati	pap4 qu4
+chukuli	yaq4
+chukulia hatua	sw35
+chukuluza	zu35
+chukuna	qu4
+chukup	iba4
+chukurhi	tsz4
+chukuy	qu4
+chukwa	yua4
+chukwa'	yua3
+chukwamedawo	mch3
+chul	id27 en26 ms26 tl25 vi24 quc4 rm3
+chula	sw35 en26 ceb4 cic4 cho4 mfe4
+chulai	cho4 guz4
+chulak	kix3
+chulakjujuo	kix3
+chulam	kix3
+chulampik	kix3
+chulamtsumseu	kix3
+chulaputas	es12
+chulchulal	uli4
+chule	ny3
+chulear	es26
+chulearse	es12
+chulens	unm3
+chuleta	es27 pt26 cbk4
+chuleteria	es3
+chulh	mzh4
+chulhkʋn	cho4
+chulhkʋn chito	cho4
+chuli	tum4
+chuliar	ast4
+chuligan	pl26 cs13 sk3
+chuliganas	lt12
+chuliganizm	pl12
+chuliganka	pl12 cs3 sk3
+chuliganstwo	pl13
+chuling	khg4
+chulio	an4
+chuliol	an4
+chulipa	pt12
+chull	pau4
+chulle	arn3
+chullpa	es26
+chulluchiy	qu4
+chullunku	qu4
+chulluy	qu4
+chulo	es34 pt26
+chulon	es3
+chulu	ast4 kix3
+chuluk	ug22
+chululhuwe	unm4
+chulyin	tfn4
+chum	fr34 vi30 en30 emy4 arn4 pau4 bdq3 kix3
+chum choe	vi3
+chum ruot	vi3
+chum salmon	pam4
+chuma	sw35 uz35 lag4 mer4 wmw4 ny4 sn4 dav4
+chuma cha pua	sw35
+chumacera	es12
+chumaine	guz4
+chumaj	sk12
+chumali	tar3
+chuman te7	tzo4
+chumapiri	guz4
+chumar	bsk3
+chumatano	guz4
+chumatato	guz4
+chumazo	gl35
+chumba	sw35
+chumba cha kulala	sw35
+chumba cha kulia	sw35
+chumba cha maiti	sw35
+chumba cha mazoezi	sw35
+chumbada	pt26
+chumbado	pt26
+chumbalagato	gl35
+chumbar	pt27
+chumbe	es26 zor4
+chumbeira	gl35
+chumbera	es26
+chumbi	qvi4
+chumbinho	pt26
+chumbo	pt40 gl35 gn4 pap4
+chumbo trocado nao doi	pt3
+chumbu	pap4
+chumchuq	uz35
+chumegve	sce4
+chumelenice	cs26
+chumi	rom4 rmy4
+chumia	gl35
+chumico	es12
+chumid	rom4
+chuminada	es26
+chumino	es26
+chumkuria	yaq4
+chumleymi	arn4
+chumngelu	arn4
+chumoli	uz35
+chumoli uyasi	uz35
+chumolixo'r	uz22
+chumpa	es26
+chumpe	es12
+chumpi	qu4
+chumpipe	es12
+chumpiru	arn4
+chumpon	arn3
+chumti	yaq4
+chumu	tsu4 bsk3
+chumuk	yua4
+chumul	arn3
+chumule	ug22
+chumvi	sw35
+chumzalm	nl12
+chun	ga35 ms34 en33 id29 vi28 ja26 ro24 es22 ko12 cho4 tfn4
+chun cinn	ga35
+chun doo hwan	de3
+chun1	hak35
+chun3	hak35
+chuna	sw35 es13
+chunche	es26
+chunches	es26
+chuncho	es26
+chunchul	quy4
+chuncui	mjg4
+chundelaty	cs13
+chundiztl'oo	crx3
+chunear	es3
+chunel	gsw3
+chunelar	rmq4
+chunen	chk4
+chung	vi57 en34 ms33 id28 sk25 ro24 nl23 da21 lus3 gsw3
+chung caik	cdo3
+chung cat	vi3
+chung cchun	cs3
+chung chi	vi3
+chung co	vi3
+chung cu	vi3
+chung cu ngoai pham	vi3
+chung dien	vi3
+chung dung	vi3
+chung ket	vi3
+chung kho doc	vi3
+chung kho mat	vi3
+chung koet	hak22
+chung loan than kinh chuc nang	vi3
+chung loang xuong	vi3
+chung mang nhi	vi3
+chung mat tri	vi3
+chung minh	vi3
+chung minh thu	vi3
+chung nao	vi3
+chung nghen mach	vi3
+chung nghien ruou	vi3
+chung ngua	vi3
+chung nhan	vi3
+chung nhuc dau	vi3
+chung sinh	vi3
+chung suc	vi3
+chung ta	vi3
+chung than	vi3
+chung thap lun	vi3
+chung thu rel	lus3
+chung thuc	vi3
+chung thuy	vi3
+chung to	vi3
+chung toc	vi3
+chung toc thuong dang	vi3
+chung toi	vi3
+chung trang	vi3
+chung vien	vi3
+chung xanh tim	vi3
+chung1	hak35
+chung2	hak35
+chung3	hak35
+chung5	hak35
+chung6	hak35
+chunga	sw35 chk4 qvi4
+chunga ishkay	qvi4
+chunga pishka	qvi4
+chunga shuk	qvi4
+chungal	chl4
+chungarun	arn3
+chungcheong du sud	fr12
+chungcheong polnocny	pl3
+chungcheong poludniowy	pl3
+chungcheongbuk do	de3
+chungcheongnam do	de3
+chungel	gsw3
+chungkull	arn3
+chungkuz	arn3
+chungo	es28
+chungu	sw35
+chunguza	sw22
+chungwa	sw35
+chunin	ms23
+chunio	an4
+chunk	en36 de26 tta4
+chunka	ccc4 qu4
+chunka esqonniyoq	qu4
+chunka hukniyuq	qu4
+chunka ishkayniyoq	qu4
+chunka iskayniyuj	qu4
+chunka iskayniyuq	qu4
+chunka iskayniyuq uya	qu4
+chunka isqunniyuj	qu4
+chunka isqunniyuq	qu4
+chunka kimsayuq	qu4
+chunka ma'pojta	ccc4
+chunka pichqayuq	qu4
+chunka pusakniyoq	qu4
+chunka pusaqniyuq	qu4
+chunka qanchisniyuq	qu4
+chunka suqtayuq	qu4
+chunka taayoq	qu4
+chunka tawayuq	qu4
+chunka ujniyuj	qu4
+chunka waranqa	qu4
+chunkantin kamachiykuna	qu4
+chunkatawayuj	qu4
+chunke	mjg4
+chunki	uz35
+chunkin	es3
+chunlaak	kek4
+chunlaicho	crx4
+chunni	la35
+chuno	es26
+chunra	rom4 rmy4
+chunta	sk12 lt12 qu4
+chunta yura rikch'aq ayllu	qu3
+chuntar	an4
+chuntaro	es3
+chunto	an4
+chuntu	qu4
+chunuba	xh35
+chunun	hus3
+chunusi	sw35
+chunwa republika	qu4
+chunwa runallaqta ripuwlika	qu4
+chunying	kix3
+chunyo	an4
+chuo	sw35 ii4 pl3
+chuo cha zaburi	sw35
+chuo kikuu	sw35
+chuo luo bu	ii4
+chuoc	vi28
+chuoh	bdq3
+chuohtheu	kix3
+chuoi	vi36 mtq3
+chuoi cung ung	vi3
+chuoi hat	vi3
+chuoi phuong ngu	vi3
+chuoi thuc an	vi3
+chuoi trach nhiem	vi3
+chuoke	mjg4
+chuom	vi9
+chuon	vi31
+chuon chuon	vi3
+chuong	vi45
+chuong chau	vi3
+chuong cua	vi3
+chuong dong	vi3
+chuong gio	vi3
+chuong hoa	vi3
+chuong khi	vi3
+chuong lon	vi3
+chuong nao	vi3
+chuong ngai	vi3
+chuong ngua	vi3
+chuong trinh	vi3
+chuong trinh con	vi3
+chuong trinh may tinh	vi3
+chuong trinh nghi su	vi3
+chuong trinh truyen hinh	vi3
+chuonyonyu	kix3
+chuora	luo4
+chuorina	clt4
+chuot	vi36
+chuot bach	vi3
+chuot cam ung	vi3
+chuot chu	vi3
+chuot chui	vi3
+chuot dong	vi3
+chuot dui	vi3
+chuot goc	vi3
+chuot ham to	vi3
+chuot lang	vi3
+chuot lang nuoc	vi3
+chuot may tinh	vi3
+chuot nhay	vi3
+chuot rut	vi3
+chuot soc	vi3
+chuot tui	vi3
+chuot xa huong	vi3
+chuovgat jagi	se4
+chuovyi	clt4
+chuox vyr	ii4
+chuozaa	clt4
+chup	vi38 cak3
+chup anh	vi3
+chup den	vi3
+chup hinh	vi3
+chup man hinh	vi3
+chupa	es40 sw35 pt27 tl23 quy4 ch4 mzs4 qu4
+chupa chupa	pt3
+chupa ombwe	sw35
+chupacabra	de26
+chupachup	es12
+chupachupa	pap4
+chupachups	es26
+chupachus	es3
+chupacirios	es26
+chupada	es27
+chupadero	es26
+chupado	es27
+chupador	es26
+chupadouro	pt12
+chupaflor	es12
+chupain	tl24
+chupamedia	es12
+chupamedias	es26
+chupamiel	es12
+chupana	qvi4
+chupando	pt25 es23
+chupao	pt13
+chupapollas	es26
+chupar	pt37 es36 an4
+chupar del bote	es12
+chupar rueda	es12
+chuparrosa	es12
+chupasangre	es26
+chupatintas	es26
+chupavergas	es26
+chupe	es32 gn4 dak3
+chuperretear	es12
+chupeta	pt31 es26
+chupete	es29
+chupetear	es12
+chupetin	es13
+chupeton	es13
+chupey	ug22
+chupi	sw35 qu4
+chupika	ay4
+chupil	kek4
+chupim	pt26
+chupinazo	es26
+chupio	sw35
+chupista	pt12
+chupiter	an4
+chupito	es26
+chuplitari	rom4 rmy4
+chuplitarka	rom4 rmy4
+chupo	es30
+chupoknyu	kix3
+chupon	gl22 es13
+chupoptero	es3
+chupple	gsw4
+chupu	qvi4
+chupune	ccc3
+chuq	raw4
+chuqa	ay4
+chuqay	qu4
+chuqi	ay4 qu4
+chuqi yapu	qu4
+chuqichaka	qu4
+chuqichinchay warani	qu4
+chuqiyapu	ay4 qu4
+chuqse	raw3
+chuqu usu	ay4
+chuque	pcd4
+chuquear	es12
+chuqupa	ay4
+chuqur	uz35
+chuqurlik	uz35
+chur	de34 ii4 gsw4
+chur ko	ale3
+chur mut	ii4
+chura	sw35 es26 sn4 mzs3
+churajuna	qvi4
+churakuy	qu4
+chural	de12 pl3
+churalla	rm3
+churana	qvi4 ay3
+churay	qu4
+churbis	gsw3
+church	en52 tl36 ms32 da27 el26 pl26 pt26 id25 is25 sv25 ko24 de24 ro24 nl24
+church hay	enm3
+church of jesus christ of latter day saints	pdc3
+churches	en43 tl24
+churchill	en38 ro37 pt34 is29 hu28 vi27 sl27 ca27 nl26 sk26 da26 tr26 sv25 it25
+churchu	qu4
+churel	mfe4
+churfurst	de13
+churi	chk4 cub4 grt4 qvi4 qu4 rmc3 rom3
+churichakuy	qu4
+churika	pi3
+churiol	an4
+churir	gl35
+churiyay	qu4
+churma	sk12
+churna	kw4
+churo	es26
+churra	uz35
+churra nos	kw4
+churrascaria	pt30
+churrasco	pt40
+churrasqueira	pt31
+churrete	es26
+churretera	es12
+churreton	es3
+churria	es12
+churro	es29 pt26 rmq3
+churro de piscina	es12
+churru	ast4
+churrupiar	gl35
+churrusqueiro	gl35
+churu	qvi4 sn4
+churuk	ug22
+churuki	tar3
+churumbel	es26
+churumbela	es12
+churume	gl35
+churuŋ	gjn4
+chus	gl35
+chusaq	qu4
+chusca	es26
+chuschtig	de3
+chusco	es26
+chusdee	gul4
+chuse	an3
+chush	ug22 bsk4
+chushaj	qvi4
+chushep qoymaq	ug22
+chushij	qvi4
+chushiniksiz	ug22
+chushinishlik	ug22
+chushkun	ug22
+chushkunluk	ug22
+chushmek	ug22
+chushun	bsk4
+chushup qalmaq	ug22
+chushurmek	ug22
+chushush	ug22
+chushush bulungi	ug22
+chuski	unm4
+chusku	qvi4
+chusma	gl35 es32
+chusne	tol4
+chusoke	dak3
+chuspa	es26
+chuspi	qvi4 qu4
+chuspigu	qvi4
+chusqueiro	gl35
+chussi	gsw3
+chusta	pl26
+chusta animacyjna	pl12
+chusta pionierska	pl12
+chusteczka	pl26
+chusteczka do nosa	pl12
+chusteczka higieniczna	pl12
+chusteczka nawilzajaca	pl3
+chusticia	an4
+chustka	pl26
+chusto	an4
+chusun	sce4
+chut	vi42 fr36 cs36 sk35 es26 hi23 chl3
+chut ec	vi3
+chut nao	vi3
+chut7	hak35
+chut8	hak35
+chuta	pt23
+chutando	pt22
+chutar	pt38 es26
+chutar o balde	pt12
+chutay	qu4
+chute	fr46 pt40 en32 es26 cs14 ast4
+chute d'eau	fr12
+chute de bicicleta	pt12
+chute de cheveux	fr12
+chute de neige	fr12
+chute des feuilles	fr12
+chute libre	fr12
+chutem	pau4
+chuter	fr35
+chutes	fr29 en27 pt23
+chutes du niagara	fr12
+chutes niagara	fr12
+chuti	cs30 sk28
+chutia	sk27
+chutit	sk14
+chutko	csb3
+chutkosc	csb3
+chutl'a	tfn3
+chutliwy	pl12
+chutna	cs20 sk13
+chutnaji	cs13
+chutnalo	cs25
+chutnat	cs36
+chutne	sk19 cs13 ht4
+chutney	en27 es26 fr26 pt26 de26 it26 sv26 fi26 da12
+chutny	sk25 cs17
+chuto	es26
+chuton	ast3
+chutou	pt25 sk13
+chutsu	ja12
+chutuszko	csb3
+chuu	ja26 bea4 gwi4 jam4 klb4 osa3
+chuu'u	yaq3
+chuub'ak	kek3
+chuub'ank	kek3
+chuuderwaltsch	gsw3
+chuuha	hif4
+chuuk	yua3
+chuukuw	dih4
+chuukwer	mrc4
+chuulkix	ale4
+chuun	mpm4
+chuuna	yaq4
+chuune	yaq4
+chuungish	chl4
+chuunk'in	yua3
+chuunu	phl3
+chuur	phl3
+chuut	aig4 jam4
+chuuta	mch4
+chuute	gsw4
+chuuwe	gsw3
+chuuz	jam4
+chuuza	sw35
+chuuzde	jam4
+chuva	pt48 cs20
+chuva acida	pt3
+chuva congelante	pt12
+chuva de estrelas	pt12
+chuva de granizo	pt12
+chuva de meteoros	pt12
+chuva dourada	pt12
+chuva negra	pt12
+chuva radioativa	pt12
+chuvachia	pt3
+chuvada	pt26
+chuval	gcf4
+chuvas	pt32
+chuvascada	gl35
+chuvasco	gl35
+chuvashia	pt12
+chuvasia	es26
+chuvasqueiro	gl35
+chuvee	trc4
+chuveirada	pt26
+chuveiro	pt40
+chuvenil	an4
+chuvia	gl35
+chuvia de meteoros	gl35
+chuvinento	gl22
+chuvioso	gl35
+chuviscar	pt26
+chuvisco	pt26
+chuviwenet	chl4
+chuvo	io4
+chuvosa	pt23
+chuvoso	pt34
+chuwa	ay4 tog4 qu4 tew4
+chuwa class 1a	tog4
+chuwapchipchiyan kudebi	sto3
+chuwe	dak3 lkt3
+chuwej	mzh4
+chuwi	qu4 dak3 lkt3
+chuwi naxkink	unm3
+chuwinuŋga	lkt4
+chuwiyu	unm4
+chuwuzun	arn3
+chux	ing4
+chuxdi	dak3
+chuy	ug22 vi20
+chuyaw	ceb4
+chuyen	vi46
+chuyen ay	vi3
+chuyen bay	vi3
+chuyen be xe ra to	vi3
+chuyen bien	vi3
+chuyen biet	vi3
+chuyen can	vi3
+chuyen chinh	vi3
+chuyen chinh vo san	vi3
+chuyen cho	vi3
+chuyen chu	vi3
+chuyen co tich	vi3
+chuyen di	vi3
+chuyen do	vi3
+chuyen doi	vi3
+chuyen dong	vi3
+chuyen dong hoc	vi3
+chuyen dung	vi3
+chuyen gia	vi3
+chuyen gioi	vi3
+chuyen hoa	vi3
+chuyen hoa chat	vi3
+chuyen ke	vi3
+chuyen khao	vi3
+chuyen khoa	vi3
+chuyen khoan	vi3
+chuyen luan thanh vuong	vi3
+chuyen luan vuong	vi3
+chuyen nganh	vi3
+chuyen nghiep	vi3
+chuyen nham nhi	vi3
+chuyen nhan	vi3
+chuyen phat	vi3
+chuyen sau	vi3
+chuyen tai	vi3
+chuyen the	vi3
+chuyen tien	vi3
+chuyen tieu lam	vi3
+chuyen trach	vi3
+chuyen tri	vi3
+chuyen tu	vi3
+chuyen vien	vi3
+chuyen vien bat dong san	vi3
+chuyen vien dia oc	vi3
+chuyen vien ghi hinh	vi3
+chuyen vien quay phim	vi3
+chuyma	ay4
+chuyux	ale4
+chuzar	gl35
+chuze	cs28
+chuzhou	de12
+chuzi	cs15
+chuzi geda	mjg4
+chuzistan	cs3
+chuzo	es26
+chuzpe	de26
+chuŋksi	lkt4
+chuŋsoke	dak4 lkt4
+chuŋthehike	lkt4
+chuŋwaŋca	lkt4
+chuꞌ	ctp4
+ekta	is30 nag4 dak3 lkt3
+ektaatham	sto4
+ektadur	fo3
+ektakiya	dak3
+ektamadur	fo3
+ektar	kea4
+ektarya	tl38 ceb4
+ektaryang	tl26
+ektas	pl12
+ektasieg	br4
+ektazij	sr12 hr12 bs12
+ektazio	eo35
+ekte	no50 nn4
+ektefelle	no38 nn4
+ektefellen	no24
+ektefeller	no22
+ektefolt	no13
+ektekone	nn4
+ektelenkedik	hu3
+ektemake	no26 nn4
+ektemann	no41 nn4
+ektemannen	no30
+ektemenn	no21
+ektepar	no35 nn4
+ekteparet	no28
+ekterigar	io4
+ekteskap	no46 nn4
+ekteskap byra	no3
+ekteskapelig	no26
+ekteskapet	no33
+ekteskapsbrytar	nn4
+ekteskapsbryter	no26
+ekteskapsbryterske	no12 nn4
+ekteskapsformidlar	nn4
+ekteskapsformidler	no12
+ektetoy	xpg4
+ektevie	no12
+ektievoete	sma4
+ektigini bicmek	tr3
+ektiviti	sea4
+ektnskap	ovd4
+ektoderm	de26
+ektodermi	fi12
+ektodermo	eo35
+ektolitru	kea4
+ektopisk svangerskap	no12 nn4
+ektra	sv13
+ektrad	sv13
+ektrankviligo	eo22
+ektremi	eo35
+ektroniki	sw35
+ho´zje´n	sms4
+hp	en41 da39 uz35 zu35 egy4
+iqra	ms21
+iqram	ms22
+iqrar	az35 ku22
+iqror	uz35
+kfꜣ	egy4
+kfꜣ jb	egy4
+lfetta	tzm3
+mʉna	xnb4
+nid	fr39 cy35 sv26 no26 en25 is17 dar4 lmo4 goh4 rgn4 vo4 fur3 non3
+nid aur yw popeth melyn	cy35
+nid d'amour	fr12
+nid d'hirondelle	fr12
+nid d'oiseau	fr12
+nid de poule	fr12
+nid hwyrach	cy35
+nid mewn undydd y codwyd rhufain	cy35
+nida	az35 tk35 mt35 tr34 lt30 en26 ku22 ms20 lld4 pri3
+nida isareti	crh3
+nida isarəsi	az35
+nida'alkaa'i'	nv3
+nida'anyeezh	nv3
+nida'iiniish	nv3
+nidaah	nv4
+nidaamka	so35
+nidaashch'aa'igii	nv3
+nidacao	pt13
+nidacion	es13
+nidada	es26
+nidahaltingo	nv3
+nidan	fo3
+nidana	goh4 pi3
+nidap	mic4
+nidar	goh4
+nidarlegen	goh4
+nidarleggen	goh4
+nidaros	no26 is3 non3
+nidarunga	goh4
+nidation	fr26 de26
+nidda	pi3
+nidder	lb4
+nidderlag	lb4
+nidderlanden	lb4
+nidderlannesch	lb3
+nidderloossen	lb4
+niddertrachtegkeet	lb3
+niddingsdad	da3
+nide	fi26 sr3 hr3 bs3
+nidel	tpi4
+nidela	pox3
+nideog	ga35
+niderland	az35 gag4 izh4 tt4 ang3
+niderland dili	az35
+niderlandcha	uz35
+niderlandczycy	pl12
+niderlandczyk	pl12
+niderlande	lv27
+niderlandes	lv17
+niderlandes karaliste	lv3
+niderlandiesu	lv19
+niderlandiesu valoda	lv3
+niderlandiete	lv3
+niderlandietis	lv3
+niderlandisc	ang3
+niderlandisc spraec	ang3
+niderlandisch	gsw3
+niderlandisks	lv3
+niderlandiya	uz35 tk22
+niderlandka	pl12
+niderlandlar	uz35 tk35
+niderlandy	pl26 szl3
+niderlandzki	pl26
+niderlant	wim4
+nidersachse	gsw4
+nidhi	pi4
+nidi	it24 ote4 nv4
+nidia	ast4
+nidiaceo	it12
+nidiandolo	it12
+nidiar	ast3
+nidificacao	pt13
+nidificacion	es13
+nidificar	pt26
+nidification	fr26
+nidificazione	it26
+nidifico	la35
+nidifier	fr26
+nidih	cwg4
+nidik	vo4
+nidika	grt4
+nidim	tpi4
+niding	nn4
+nidingr	non3
+nidingsdad	sv13
+nidingur	fo3
+nidintum	akk4
+nidio	gl35
+nidiyilii	nv3
+nidjatal	is3
+nidjeria	wa4
+nidji	id22 is3
+nidkjaer	no13 nn3
+nidli	nv3
+nido	it41 es39 uz35 tl35 srs4
+nido d'api	it12
+nido de avispas	es12
+nido vacio	es3
+nidod	liv3
+nidog	bno4
+nidoi	mkj4
+nidoje	lt28
+nidonta	fi12
+nidor	la35
+nidora	tl25
+nidos	lt32 fi26 es24
+nidottu	fi26
+nidr	non3
+nidrandi	is23
+nidre	ltg3
+nidreptu	rup4
+nidri	is31
+nidriptati	rup4
+nidrosia	la35
+nids	fr24
+nidsk	sv12
+nidskrift	sv26 nn4
+nidu	co4 ote4 sc4 scn4
+nidulor	la35
+nidur	is45 fo3
+nidurbrot	is13
+nidurbroti	is10
+nidurfallssyki	is3
+nidurgangur	is21
+nidurhal	is20
+nidurhala	is3
+nidurlaeging	is3
+nidurlaegingu	is11
+nidurlaegja	is19
+nidurlag	fo3
+nidurlagsord	is3
+nidurlendingar	is3 fo3
+nidurlendingur	is3 fo3
+nidurlendskt	fo3
+nidurlendsku antillurnar	fo3
+nidurlendskur	fo3
+nidurlogum	is10
+nidurlond	is3 fo3
+nidurrif	is10
+nidursaxneska	is3
+nidursetufolk	fo3
+nidurskipting	is3
+nidurskurd	is10
+nidurstada	is31
+nidurstadan	is20
+nidurstodu	is24
+nidurstodum	is19
+nidurstoduna	is13
+nidurstodur	is25
+nidurstodurnar	is15
+nidursududos	is3
+nidus	la35
+niduuy	aht4
+niduyi	taa4
+nidvise	da12 nn4
+nidyeli	kde4
+nidyelia	kde4
+nidyi	tfn4
+nidɔlɛŋ	vai4
+nɔfolk aeland	ak4
+nɔfɔ tiŋŋɛ	vai4
+ozo	lt26 eo22 ca21 kap3
+ozo mbonde	hz3
+ozod	uz35
+ozod qilmoq	uz35
+ozodlik	uz35
+ozodlik haykali	uz35
+ozodəti	tly4
+ozofajit	tr3
+ozola	lv33
+ozolina	lv19
+ozolins	lv18
+ozolite	lv3
+ozolkoka	lv26
+ozolnieki	lv26
+ozolnieku	lv31
+ozols	lv43
+ozolu	lv30
+ozolzile	lv3
+ozomahtli	nhn4 nci4
+ozomʉ	tsu4
+ozon	tr36 az35 ro34 id33 ms32 sr31 hr31 bs31 de31 sl30 no29 nl29 sv27 pl26
+ozona	mg35 lv25
+ozona tavolo	eo35
+ozonas	lt31
+ozone	en34 fr33 pt26 tl25 vi21 om4
+ozone layer	om4
+ozong	tao4
+ozoni	sw35 sq35
+ozonico	it12
+ozonio	pt19
+ozonlaag	nl27
+ozonlag	no26 da12 nn4
+ozonlager	sv26
+ozono	gl35 eo35 es32 it29 pt26 lt26 io4 ia4
+ozono geruza	eu22
+ozono sluoksnis	lt12
+ozonosfer	tr12
+ozonosfera	eu35 es12 pt12 it12 pl12
+ozonosphare	de3
+ozonosphere	fr3
+ozonova vrstva	cs3
+ozonowy	pl12
+ozonreteg	hu3
+ozons	lv12
+ozonschicht	de26
+ozonska plast	sl12
+ozonski	sr12 hr12 bs12
+ozonu	ast4
+ozonum	la35
+ozonviz	hu19
+ozor	pl13
+ozordi	crs4
+ozouls	sgs3
+ozow	oj4
+plc	en36 hu24 vi24 pt23 fr23 nl22 da22
+plch	cs26 sk12
+plci	pl24
+plcia	pl12
+plciowa	pl12
+rob	sl45 nl44 en44 sr42 hr42 bs42 ro41 cs37 es37 sq35 af35 is33 sk32 hu31
+rob lufte	sq35
+roba	it49 ca49 sr44 hr44 bs44 pl32 sl32 es30 ga22 cbk4 ia4 dsb4 lmo3 vec3
+roba da matti	it12
+roba folctha	ga22
+roba interior	ca12
+roba siroke potrosnje	sr3 hr3 bs3
+robaccia	it32
+robactwo	pl28
+robacuna	es12
+robacunas	es12
+robaczek swietojanski	pl3
+robad	da3
+robada	es25 ca23
+robadas	es24
+robado	es42
+robador	es26
+robados	es26
+robah	su4
+robait	ga22
+robaita	vep4
+robak	pl34
+robaki	pl24
+robakko	vot3
+robal	pl27
+robala	st4 tn3
+robalai	ga22
+robalete	pt12
+robaliza	gl35
+roballiza	ast4
+roballu	ast4
+robalo	gl35 pt28 es13
+robalo legitimo	pt3
+roban	es29
+robando	es29
+robant	ca27
+robar	es44 ca43 ku35 ast4 na4 vec4
+robarle	es25
+robaron	es31
+robartae	sga4
+robas	mrw4
+robat	cy35 ca33 no15 nn3
+robat comhra	ga22
+robatori	ca42
+robatoris	ca28
+robats	ca26
+robb	en33 id25
+robba	mh4 scn4 wo3
+robban	hu34 sv22
+robbanas	hu30
+robbanasra hajlamos	hu3
+robbanekony	hu3
+robbano	hu20
+robbanoanyag	hu17
+robbanoeszkoz	hu3
+robbanofej	hu3
+robbanoszer	hu3
+robbant	hu40
+robbantani	hu26
+robbantas	hu23
+robbantasos halaszat	hu3
+robbe	de29 no26
+robben	de37 en28 nl22 enm4
+robber	en34 frm4
+robberie	enm4
+robbert	nl22
+robbi	scn4
+robbia	it26
+robbie	en38 hu30 tr29 ms28 da28 is27 sk27 nl26 ro26 id26 pt26 cs26 fi26 vi25
+robbins	en35 ro26 ms26 is26 id22 pt22 vi22 da22
+robbour	enm4
+robby	en30 id27 ms26 nl21
+robbynge	enm4
+robcek	sl3
+robcie	pl15
+robcjo	eo22
+robdeshamber	sq22
+robe	fr46 en35 de32 pt28 it28 es24 da18 nrf4 enm4 fro4
+robe c	mur3
+robe chinoise	fr12
+robe de chambre	fr12
+robe de mariee	fr3
+robe de nuit	fr12
+robe de soiree	fr3
+robec	fr26 sl12
+robecu	ast4
+robedi	st4 tn4
+robedis	sgs3
+robek	id38 ms23
+roben	ca28 es24 enm4
+robeor	fro4
+rober	da9 fro4
+roberie	fro4
+roberk	csb4
+robert	en48 ro48 de47 fr47 ca47 sr46 hr46 bs46 sv46 da46 pl46 no45 cs45 hu38
+robert burns	cy35 eu35 eo35 es12 fr12 pt12 de12 vi12 tr12 it12 pl12 nl12 hu12 cs12
+robert frost	se4
+robert morrison	de12
+roberta	la35 sk32 en32 pl31 cs31 lv31 sl30 it28 pt27 ca26 ro24 da22 vi21 ms21
+robertam	lv26
+robertas	lt46
+robertek	cs26
+robertem	cs25
+roberti	sq22
+roberto	pt47 it46 es44 en37 gl35 eo35 lt31 ca31 lv29 hu29 pl28 sl28 id28 tr28
+roberts	lv45 en42 is30 ro29 pt28 sl28 da28 hu27 sk27 sv27 es27 tr27 nl27 fi26
+roberts bernss	lv3
+robertsfors	sv22
+robertson	en39 ms27 nl26 sl26 pl25 ro24 it24 is24 da23 sv22 id22 vi22 no21
+robertu	lv27 co4
+robertus	la35
+robes	en34 fr29 ca26 pap4
+robespierre	en26 fr23
+robete	wa4
+robeza	lv32
+robezai	lv19
+robezam	lv23
+robezas	lv26
+robezojas	lv15
+robezsardzes	lv16
+robezsargu	lv12
+robezu	lv24
+robhine	mnb4
+robi	pl45 ro33 sk29 tl25 ca17 osp4
+robia	sk39 pl28
+robiac	pl19
+robiacy na zlosc	pl3
+robic	pl41
+robic bez namyslu	pl3
+robic do kogos slodkie oczy	pl3
+robic dobra mine do zlej gry	pl3
+robic facepalma	pl3
+robic falstart	pl3
+robic glebokie gardlo	pl3
+robic idiote	pl3
+robic impf zrobic	pl3
+robic interesy	pl3
+robic korekte	pl3
+robic kupe	pl3
+robic lifting	pl3
+robic literowke	pl3
+robic loda	pl3
+robic miejsce	pl3
+robic minete	pl3
+robic na drutach	pl3
+robic na odwal sie	pl3
+robic na zmiane	pl3
+robic notatki	pl3
+robic okrazenia	pl3
+robic pranie	pl3
+robic roznice	pl3
+robic sie na kogos	pl3
+robic sobie przerwe	pl3
+robic tatuaz	pl3
+robic w konia	pl3
+robic wielkie oczy	pl3
+robic z igly widly	pl3
+robic z muchy slonia	pl3
+robic z siebie widowisko	pl3
+robic zakupy	pl3
+robic zamieszanie	pl3
+robicie	pl33
+robida	sl3
+robidnica	sl12
+robie	ro32 pl28
+robienia	pl33
+robienie	pl32
+robienie notatek	pl12
+robieniu	pl27
+robigino	la35
+robigo	la35
+robijn	nl30
+robijnen	nl26
+robil	sk36 pl24
+robila	sk34 pl20
+robilam	pl18
+robilas	pl14
+robilem	pl19
+robiles	pl14
+robili	sk36 pl33
+robilismy	pl15
+robilo	sk28 pl14
+robily	pl14
+robim	sk22
+robime	sk22
+robimy	pl36
+robin	nl44 en43 de42 fr42 tl36 cy35 fi35 hu35 da34 sv34 tr33 ms33 ro33 id32
+robin de los bosques	es3
+robin des bois	fr12
+robin goch	cy35
+robin hood	pt12 de12 it12 pl12 sv12 fi12 gsw4 vec4
+robinar	an4
+robinen	crs4
+robinet	fr38 ro34
+robinet d'arret	fr3
+robinia akacjowa	pl12
+robinia pseudoacacia	th35 es12 fr12 pt12 de12 it12 pl12 hu12 sk12
+robinier faux acacia	fr3
+robinin	fi26
+robinja	sr32 hr32 bs32
+robins	en31 lv28
+robins huds	lv12
+robinson	en42 is32 nl31 no31 sl30 ro29 hu29 da29 ms29 sk29 sv28 tr28 pt28 id28
+robinson ekspeditionen	da12
+robinsonekspedisjonen	no26
+robinsons	lv28 en25 tl25
+robione	pl29
+robiony	pl25
+robis	sk16
+robisz	pl40
+robit	sk41
+robit si starosti	sk3
+robite	sk20
+robiul awal	su4
+robivecchi	it26
+roble	es36 pt26 tl12 ast4
+robledo	es23
+robles	es28 en28 tl22 ca22
+roblizo	es12
+roblon	es13
+robmy	pl13
+robna kuca	sr12 hr12 bs12
+robnik	sl32
+robo	es46 sw35 eo35 en31 it27 sk27 pt27 mg22 ms21 io4 tft4 ast3
+robo 1	asa4 jmc4 rwk4 saq4 vun4
+robo 2	asa4 jmc4 rwk4 saq4 vun4
+robo 3	asa4 jmc4 rwk4 saq4 vun4
+robo 4	asa4 jmc4 rwk4 saq4 vun4
+robo a mano armada	es12
+robo de identidad	es12
+robo fainali	sw35
+robo mwaka ya tatu	sw35
+robo nebo aeng'	kln3
+robo nebo ang'wan	kln3
+robo nebo somok	kln4
+robo netai	kln4
+robo ya 1	sw35
+robo ya 2	sw35
+robo ya 3	sw35
+robo ya 4	sw35
+robo ya gatatu	ki3
+robo ya kaana	rof4
+robo ya kaili	rof4
+robo ya kala	luy4
+robo ya kana	ki4
+robo ya kanne	luy4
+robo ya katatu	rof4
+robo ya kavaga	luy4
+robo ya kaviri	luy4
+robo ya keri	ki3
+robo ya kwanza	rof4
+robo ya mbere	ki4
+robocie	pl28
+robocizna	pl26
+robocop	en28 es27
+robocza	pl26
+roboczej	pl28
+roboczodniowka	pl3
+roboczogodzina	pl12
+roboczy	pl32
+robogo	hu3
+roboh	id38 ms35
+robok	csb3
+robom	sl27
+robong	st4
+robonim	yaq4
+robootika	et35
+roboratif	fr26
+robore	ia4
+roboro	la35
+roborobo	bcl4
+robos	es29 pt16
+robost	vls3
+robot	id46 ms45 it44 tr44 hu43 en42 fr42 sk41 tl41 ro41 da41 nl41 cs41 es40
+robot boulanger	fr12
+robot da cucina	it12
+robot de cocina	es12
+robot de cuina	ca12
+robot kuchenny	pl12
+robot menager	fr3
+robot mixeur	fr12
+robot telefonic	ro12
+robota	pl44 sk40 cs37 sl26 lv24 lt14 szl4
+robota glupiego	pl3
+robota wewnetrzna	pl3
+robotai	lt31
+robotar	sv30
+robotarm	nl26
+robotarna	sv22
+robotas	lt42
+robote	sk26 pl20
+roboteg	cy35
+robotehnica	ro3
+roboten	sv25 no23 de12
+robotene	no23
+roboter	de42 no29
+robotgep	hu3
+roboti	sw35 sq35 sl28 lv27 cs26 ro15
+robotica	it34 nl29 ca24 pt21 es20 ro20
+roboticki	sr3 hr3 bs3
+robotiem	lv27
+robotii	ro12
+robotiikka	fi30
+robotik	tr37 de30 ms28
+robotika	eu35 id32 cs26 hu12 sr12 hr12 bs12 sk12 lt12 lv12 sl12
+robotike	sq22
+robotin	fi26
+robotique	fr34
+robotisointi	fi12
+robotit	fi28
+robotizzato	it26
+robotlar	tr28
+robotnica	pl26
+robotnica rolna	pl12
+robotnici	sk24
+robotnicka	sk3
+robotnicka trieda	sk3
+robotnicy	pl28
+robotniczej	pl28
+robotniczy	pl28
+robotnik	pl36 sk23 szl4 csb3
+robotnik rolny	pl12
+robotnikov	sk16
+robotnikow	pl19
+robotny	pl12
+robotny den	sk3
+roboto	yo35 eo35 lt27 io4
+robotok	hu29
+robotologie	ro12
+robotot	hu24
+robototechnika	lt12
+robototehnika	lv12
+robototexnika	az35
+robotov	sk27 sl26
+robotow	pl13
+robotprogrammatura	lv3
+robotrepulogep	hu3
+robots	en40 lv39 fr30 es29 ca29 nl29 tl22
+robotteja	fi25
+robotteknologi	da12
+robotten	da24
+robotter	da30
+robotterne	da23
+robotti	fi41
+robottiauto	fi27
+robottur	fo4
+robotu	lv30 sk28 tr25 lt17 cs13
+robotu technika	lt3
+robotul	ro27
+robotum	la35
+robotus	lt26
+robotvaz	hu3
+roboty	sk42 pl38 cs27
+robotyka	pl27
+robous	enm4
+robov	sl27
+robove	sl26
+robovi	sl28
+robovih	sl27
+robre	an4
+robredo	tl28
+robrizu	ast4
+robs	lv37 en29
+robson	en32 pt28 nl22
+robte	sk27
+robu	sl36 ro26 ast4
+robud	sga4
+robunkshough	yol4
+robur	la35
+robusnost	sr12 hr12 bs12
+robust	en39 no35 da35 ro35 de33 sv32 ca30 nn4 oc4
+robusta	it36 vi25 es23 sv23 pt23 id22
+robusta kaffee	de12
+robustan	sr12 hr12 bs12
+robuste	fr36 da26 no25
+robustecer	es26
+robustes	fr23
+robustesse	fr30
+robustete	ro3
+robustez	es28 pt27
+robusteza	gl35 es12
+robustezza	it31
+robustheit	de27
+robusthet	sv26
+robusti	it23
+robustni	cs22
+robusto	it37 gl35 es34 pt32
+robustus	la35
+robuszta kave	hu3
+robusztus	hu33
+robuust	nl33
+robuuste	nl22
+robuustheid	nl26
+robyn	af35 en32 sv22
+tra	it62 vi48 sq35 cy35 eo35 en31 sv30 es24 tl23 no22 fr22 ga22 br4 kw4
+tra bo	vi3
+tra boina	mg22
+tra bujeen	wyi3
+tra da	vi3
+tra dao	vi3
+tra dargludedd	cy22
+tra den	vi3
+tra esrede	srn3
+tra gia	vi3
+tra i piedi	it12
+tra il dire e il fare c'e di mezzo il mare	it3
+tra il lusco e il brusco	it12
+tra l'altro	it12
+tra l'incudine e il martello	it12
+tra lai	vi3
+tra loi	vi3
+tra nghe	vi3
+tra o long	vi3
+tra oan	vi3
+tra phong	vi3
+tra scilla e cariddi	it12
+tra sua	vi3
+tra sua tran chau	vi3
+tra tan	vi3
+tra thu	vi3
+tra tran chau	vi3
+tra trang	vi3
+tra vees yn kayt mooie bee ny lughee daunsin	gv4
+tra vinh	vi3
+tra xanh	vi3
+traa	ak4 gv4
+traac	xka3
+traac dii	phl3
+traad	frr4
+traag	nl41 nds4
+traag van begrip	nl12
+traagheid	nl28
+traaginen	fi26
+traagjes	nl26
+traakia	fi26
+traakkipuu	fi12
+traaktig	sv3
+traakvigi	eo35
+traambu	phl3
+traan	af35 nl34 nds4 vls4
+traangas	nl31
+traanklier	nl26
+traanolie	nl12
+traaoil	gv4
+traaps	yol4
+traartagh	gv4
+traase	gv4
+traast	gv4
+traasta	sma4
+traat	et35
+traatti	vot4
+trab	mt35 de23
+trab tal ħasil	mt35
+traba	es35 gl35 pl17
+traba powietrzna	pl3
+traba pylowa	pl3
+traba wodna	pl3
+trabacuenta	es12
+trabadela	gl35
+trabadhu	sc4 src3
+trabadja	kea4
+trabado	es30
+trabahador	tl39 bcl4
+trabahante	ceb4
+trabaho	tl52 ceb4
+trabahong	tl29
+trabaja	es38
+trabajaba	es32
+trabajaban	es27
+trabajabilidad	es26
+trabajado	es34
+trabajador	es44
+trabajador agricola	es3
+trabajador extranjero	es12
+trabajador independiente	es12
+trabajador invitado	es12
+trabajador no remunerado	es12
+trabajador sexual	es12
+trabajador social	es12
+trabajadora	es30
+trabajadora extranjera	es12
+trabajadora invitada	es12
+trabajadoras	es29
+trabajadores	es50
+trabajadores del mundo, unanse	es3
+trabajadores del mundo, unios	es3
+trabajadores sociales	es12
+trabajal	es12
+trabajamos	es31
+trabajan	es35
+trabajana	qvi4
+trabajando	es39
+trabajar	es52
+trabajar como un condenado	es12
+trabajar duro	es12
+trabajara	es10
+trabajaron	es27
+trabajas	es28
+trabaje	es28
+trabajen	es27
+trabajo	es58 ca22
+trabajo atrasado	es12
+trabajo de menores	es12
+trabajo en negro	es12
+trabajo escolar	es12
+trabajo estacional	es12
+trabajo forzado	es12
+trabajo infantil	es12
+trabajo sexual	es12
+trabajo voluntario	es12
+trabajoadicto	es12
+trabajolica	es3
+trabajolico	es13
+trabajos	es39
+trabajos de curso	es12
+trabalenguas	es26
+trabalh	oc4
+trabalha	pt38
+trabalhada	pt23
+trabalhado	pt32
+trabalhador	pt43
+trabalhador convidado	pt12
+trabalhador de choque	pt12
+trabalhador rural	pt12
+trabalhador rural a tempo parcial	pt12
+trabalhador social	pt12
+trabalhadora	pt28
+trabalhadora convidada	pt12
+trabalhadora rural	pt12
+trabalhadoras	pt25
+trabalhadores	pt39
+trabalhadores do mundo, uni vos	pt3
+trabalhaire	oc4
+trabalham	pt34
+trabalhamos	pt31
+trabalhando	pt38
+trabalhar	pt52 oc4
+trabalhar no job	pt12
+trabalharam	pt29
+trabalharem	pt25
+trabalhava	pt33
+trabalhavam	pt28
+trabalhe	pt27
+trabalhei	pt29
+trabalhem	pt24
+trabalhista	pt40
+trabalhistas	pt28
+trabalho	pt58
+trabalho de campo	pt12
+trabalho forcado	pt3
+trabalho infantil	pt12
+trabalho manual	pt12
+trabalho para casa	pt12
+trabalho sazonal	pt12
+trabalholatra	pt3
+trabalhos	pt40
+trabalhou	pt35
+trabalinguas	gl35
+traballador	gl35
+traballadores do mundo, unidevos	gl22
+traballai	sro4 sc4
+traballamento	it12
+traballante	it28
+traballar	gl35
+traballingues	ast3
+traballio	it12
+traballo	gl35
+traballo infantil	gl35
+traballos	gl35
+traballoso	gl35
+traballu	sc4
+traban	gl22
+trabanco	gl35
+trabant	de30
+trabar	gl35 es28
+trabarse	es26
+trabas	es26
+trabasan	jv4
+trabat	sv13
+trabayador	ast4
+trabayadores de tolos paises, xuniivos	ast3
+trabayar	ast4
+trabayu	ast4
+trabazon	es13
+trabe	gl35
+trabea	la35
+trabecula	la35
+traben	de28
+trabes	eu35
+trabica	la35
+trabiccolo	it26
+trabintada	sdc3
+trabixu	mt22
+trabixun	mt35
+trabka	pl17 csb3
+trabka eustachiusza	pl3
+trablasinstrument	sv13
+trablus	ku22 tr12
+trablusgarp	tr12
+trablussam	tr3
+trabo	eo35 io4
+traboccamento	it26
+traboccante	it26
+traboccare	it30
+trabocchetto	it27
+trabojo	nhg3
+trabou	pap4
+trabs	la35
+trabu	sc4
+trabuc	ca26 ro12
+trabucar	gl35 ca12 ast4
+trabuccante	it12
+trabucco	it26
+trabuco	gl35 es26 pt26 mwl4
+trabukete	eu35
+trabuquete	es26
+trabyesa	tl12
+trabzon	tr49 tk35 ku35 pt26 de26 cs26
+trabzon hurmasi	tr3
+trabzonspor	tr36
+trac	ro31 vi31 fr30 en25 ca9 sr3 hr3 bs3
+trac dien	vi3
+traca	es28 ca24 pt23 pl18 oc3
+traca de livros	pt3
+traca dos livros	pt3
+tracabilite	fr18
+tracac	pl13
+tracado	pt14
+tracagnotto	it26
+tracala	es3
+tracamundiar	ast4
+tracannare	it26
+tracao	pt23
+tracar	pt14 ca12
+tracassant	fr12
+tracasser	fr26
+tracat	ca16
+tracati	sr3 hr3 bs3
+tracce	it35
+traccheggiamento	it12
+traccheggiare	it3
+traccia	it45
+tracciamento	it32
+tracciamento dei contatti	it12
+tracciante	it26
+tracciare	it28
+tracciati	it23
+tracciato	it39
+traccio	ca20
+traccion	es23
+traccion oruga	es3
+trace	fr44 en42 tl27 ca24 nl24 ms23 da22 pl13 jam4
+trace numerique	fr3
+tracea	cy35
+tracee	fr9
+tracejado	pt26
+tracer	en32 fr27
+traceren	nl24
+traces	fr45 en39 ca25
+traceur	fr27
+trach	vi40 ga35 oc4 hsb4
+trach nhiem	vi3
+trache	gmh4 ie3
+trachea	la35 it29 en27 de26 nl26 cs26 co4 rm4 vls4
+trachee	fr16 nl12
+tracheide	de12 it12 fr3
+tracheidi	it12
+tracheidy	pl12 sk12
+tracheite	it26 fr13
+tracheitida	sk3
+tracheitis	de12
+tracheja	lt3
+tracheotomia	it26 pl26 sk3
+tracheotomie	de26 fr13
+trachia	la35
+trachier	nrf4
+trachle	sco4
+trachly	sco4
+trachom	de26
+trachoma	pl12
+trachome	fr26
+trachor	pro4
+tracht	de36 nl27 ga22 sga4 pdt4
+tracht ar	ga22
+trachtail	ga22
+trachte	pdt4
+trachten	nl34 de24 dum4
+trachtig	de13
+trachtigkeit	de13
+trachtigkeitsdauer	de13
+trachtigkeitshormon	de3
+trachwant	cy35
+trachwantus	cy35
+trachycarpus	th35 it26 es12 fr12 pt12 de12 pl12 hu12 sk12
+traci	pl34 lv27 en26
+tracia	ro31 it30 es26 pt13 ca13
+tracic	pl27
+tracic czas na	pl3
+tracic glowe	pl3
+tracic na sile	pl3
+tracic nadzieje	pl3
+tracic rozum	pl3
+tracic twarz	pl3
+tracic zycie	pl3
+tracimazione	it26
+tracimy	pl28
+tracina	lv28
+tracisz	pl27
+tracja	pl26
+track	en50 tl32 ms32 nl32 id31 da30 de29 hu28 fi27 el26 ko26 cs26 pt26 sk26
+trackball	fr26 de26 fi26 sv12
+tracke	ksh3
+tracker	en36 de32 nl22 ms21
+tracki	pl26
+tracking	en42 de24 id24 ms24 nl22 da21
+trackpad	es26
+trackpot	sco4
+tracks	en44 nl28 de27 da26 tl23
+tracnica	sr18 hr18 bs18
+tracnik	cs13
+traco	pt24
+traco m distintivo	pt3
+tracoddu	scn3
+tracolla	it31
+tracollo	it32
+tracologie	fr3
+tracoma	es26 pt26 it26 ca12
+tracos	pt18
+tracsiwt	cy35
+tract	en37 fr33 tl29
+tracta	ca43
+tractabilis	la35
+tractable	ca26
+tractada	ca27
+tractades	ca21
+tractament	ca49
+tractamento	ia4
+tractaments	ca30
+tractamiento	an4
+tractant	ca30
+tractar	ca48 es12 gd4
+tractar de	ca12
+tractara	ca10
+tractarem	ca22
+tractaria	ca21
+tractat	ca46 oc4
+tractat de pau	ca12
+tractatio	la35
+tractation	fr26
+tractator	la35
+tractatrix	la35
+tractats	ca33
+tractatus	la35
+tractava	ca33
+tractaven	ca25
+tracte	ca45
+tracte desigual	ca12
+tractem	ca25
+tracten	ca32
+tracter	fr26
+tractes	ca27
+tracteu	nrf4
+tracteur	fr35 wa4
+tracteurs	fr23
+tracti	ca25
+tractim	la35
+tractin	ca22
+traction	en38 fr37
+tractirgiu	ro12
+tractiune	ro26
+tractiune pe patru roti	ro3
+tracto	la35
+tracto de union	ia4
+tracto digestivo	es12
+tracto urinario	gl35
+tractoare	ro26
+tractocamion	es13
+tractomula	es26
+tractor	en38 nl35 cy35 gl35 ca34 es34 ro34 pt27 ast4 ia4 oc4
+tractor agrario	es12
+tractor agricola	es3
+tractor oruga	es12
+tractorbestuurder	nl12
+tractores	es33
+tractorist	ro12
+tractorista	gl35 es26 ca12 ro3
+tractoriste	fr12
+tractors	en33 ca22
+tracts	en32 fr24
+tractului	ro25
+tractum	la35
+traculer	wa3
+tracwisg	cy35
+tracy	en38 ro28 ms27 tr27 sl27 is27 pt26 hu26 sk26 vi26 id26 nl25 da25 fr25
+tracyng	enm4
+tracz	pl27
+tracz chinski	pl3
+trad	sv33 no32 da31 nl30 en29 fr28 it28 ro25 es24 pt23 pl13 nn3 tzm3
+trada	sv22 ro20 fo3
+trada i kraft	sv3
+trada un secret	ro3
+tradar	gl35 sv16
+tradare	ro28
+tradarea	ro14
+tradarna	sv10
+tradat	ro14
+tradatoare	ro3
+tradator	ro23
+tradatori	ro12
+tradbank	sv3
+tradbuss	sv13
+tradde	sv13
+traddodiad	cy35
+traddodiadol	cy35
+traddodiadwr	cy35
+trade	en51 de38 gl35 tl34 id32 hu29 sk29 no28 nl28 sv28 ta27 ms27 it27 pl27
+trade off	de3
+tradear	gl35
+tradeaza	ro12
+tradeetion	sco4
+tradeetional	sco4
+trademark	en39 tl25 ms23
+traden	nl26 no21 sv19 da16 rmc3 pdt3
+tradene	no12 da11
+trader	en38 fr33 no15 sv13
+tradera	sv25
+trades	en40 tl23
+tradet	sv16
+tradgard	sv28
+tradgardar	sv12
+tradgarden	sv19
+tradgardsarbete	sv16
+tradgardschampinjon	sv3
+tradgardsland	sv13
+tradgardsmastare	sv20
+tradgardsodlare	sv13
+tradgardsodling	sv13
+tradgardsrattika	sv3
+tradgardssax	sv3
+tradgardsskotsel	sv13
+tradgardsstad	sv13
+tradghaoth	ga22
+tradgren	sv13
+tradh	gd4 lnj4
+tradhetoj	sq22
+tradhtar	sq35
+tradhti	sq35
+tradic	cs28
+tradicao	pt34
+tradice	cs45
+tradici	cs34
+tradicia	eo35 sk29
+tradicia cina skribo	eo22
+tradiciaj cinaj signoj	eo22
+tradicie	sk22
+tradicii	sk18
+tradicij	sl26
+tradicija	lt45 sr44 hr44 bs44 sl43 lv31
+tradicijam	lv18
+tradicijas	lt36 lv23
+tradicije	sl34
+tradiciji	sl31
+tradicijo	sl35
+tradicijomis	lt30
+tradicijos	lt36
+tradicijska medicina	sr12 hr12 bs12
+tradicijski	sl3
+tradiciju	lt21 lv20
+tradicine	lt27
+tradicineje	lt15
+tradicines	lt28
+tradicini	lt16
+tradiciniai	lt31
+tradiciniais	lt28
+tradicinio	lt31
+tradicinis	lt44
+tradiciniu	lt27
+tradicinius	lt30
+tradicio	ca36 eo35 hu21
+tradicion	es34 oc4 fro4 ast3
+tradicion oral	es3
+tradicionais	pt36
+tradicional	ca49 pt48 es47 gl35 ast4 mwl4 oc4
+tradicionala	lv16 io4
+tradicionalais	lv17
+tradicionalaja	lv14
+tradicionalajam	lv12
+tradicionalan	sr32 hr32 bs32
+tradicionalas	lv19
+tradicionalen	sl25
+tradicionales	es35
+tradicionali	lv21
+tradicionalie	lv12
+tradicionalin han	prg3
+tradicionalin kiniskan	prg3
+tradicionalis	hu17
+tradicionalisme	ca26
+tradicionalismo	es26
+tradicionalist	sr12 hr12 bs12
+tradicionalista	gl35 es29 pt27 ca26
+tradicionalisticki	sr3 hr3 bs3
+tradicionalizam	sr12 hr12 bs12
+tradicionalizmus	sk12
+tradicionalment	ca33
+tradicionalmente	es30 pt30
+tradicionalna	sl32
+tradicionalna kitajscina	sl3
+tradicionalna medicina	sl12
+tradicionalne	sl34
+tradicionalne chinske pismo	hsb4
+tradicionalne han	dsb4
+tradicionalnega	sl28
+tradicionalnem	sl27
+tradicionalni	sl34
+tradicionalnih	sl33
+tradicionalnim	sl26
+tradicionalnimi	sl26
+tradicionalno	sl37
+tradicionalnost	sr12 hr12 bs12
+tradicionalo	lv20
+tradicionals	ca36 lv20
+tradiciones	es33
+tradiciono	io4
+tradicions	ca34
+tradiciou	sk16
+tradicioun	enm4
+tradiciskai	lt24
+tradiciu	sk20
+tradicna	sk17
+tradicne	cs22 sk22
+tradicneho	sk17
+tradicnej	sk18
+tradicni	cs36
+tradicnich	cs19
+tradicniho	cs15
+tradicnim	cs19
+tradicnom	sk15
+tradicnou	sk13
+tradicnu	sk14
+tradicny	sk29
+tradicnych	sk20
+tradicnym	sk17
+tradicnymi	sk13
+tradicoes	pt20
+tradiena medicina	sk3
+tradieren	de26
+tradig	sv26
+tradiment	mt35 lld4 pms4
+tradimenti	it23
+tradimento	it42
+tradimentu	scn4
+trading	en46 fr34 es32 tl27 it27 id26 de25 nl25 ms25 no24 ro24 da24 is23 sv23
+tradire	it37
+tradisce	it26
+tradisi	id47 ms46
+tradisie	af35
+tradision	ilo4 lad4 vec4
+tradisional	id50 ms43
+tradisionalisme	id12
+tradisioneel	af35
+tradisjon	no45 nn4
+tradisjoneel	fy4
+tradisjoneel sineesk	fy4
+tradisjonell	no44 nn4
+tradisjonell kinesisk	no12 nn4
+tradisjonelle	no35
+tradisjonelt	no33
+tradisjonen	no31
+tradisjonene	no24
+tradisjoner	no32
+tradisjonsrik	nn4
+tradisjonsrike	no20
+tradission	pms4
+tradissional	pms4
+tradisyon	tl45 ku22 tr12 ht4
+tradisyonal	tl39
+tradisyong	tl28
+tradisyunal	tl36
+tradita	it24
+tradite	sq22
+traditia	ro22
+traditie	nl45 ro32 pea4
+traditiei	ro18
+tradities	nl30
+traditii	ro20
+traditiile	ro19
+traditiilor	ro15
+traditio	la35 fi31
+tradition	de46 fr46 en45 da44 sv44 tl23 hi21 ia4 frm4
+tradition orale	fr12
+traditionaalinen	fi26
+traditional	en48 ro32 tl27 ko21
+traditionala	ro21
+traditionale	ro23
+traditionalism	ro3
+traditionalisme	fr26 nl26
+traditionalismi	fi12
+traditionalist	en28 de26 ro3
+traditionaliste	fr27
+traditionalistinen	fi26
+traditioneel	nl42
+traditioneel chinees	nl12
+traditionel	da42
+traditionel kinesisk medicin	da12
+traditionele	nl37
+traditionell	de42 sv40
+traditionell kinesisk medicin	sv12
+traditionell kinesiska	sv12
+traditionella	sv32
+traditionelle	da35 de32
+traditionelle chinesische medizin	de12
+traditionellen	de33
+traditioneller	de25
+traditionelles	de23
+traditionelles chinesisch	de12
+traditionells chinesis	wae3
+traditionellt	sv31
+traditionelt	da32
+traditionelt kinesisk	da12
+traditionen	da30 de30 sv28
+traditioner	da31 sv30
+traditionerna	sv22
+traditionerne	da22
+traditionnel	fr42
+traditionnelle	fr32
+traditionnellement	fr28
+traditionnelles	fr30
+traditionnels	fr31
+traditions	en41 fr32
+traditionsrige	da22
+traditioun	lb4
+traditjoneel sineesk	fy4
+tradito	it29
+traditor	la35 pms4
+traditore	it38
+traditori	it28
+traditrice	it30
+traditrix	la35
+traditsioon	et35
+traditsiya	uz35
+tradituri	scn4
+traditzionale	sc4
+tradizio	eu35
+tradizional	eu35
+tradizionale	it47
+tradizionali	it35
+tradizionalismo	it26
+tradizionalista	it30
+tradizionalistico	it12
+tradizionalmente	it29
+tradizione	it49
+tradizionells chineesisch	gsw4
+tradizioni	it34
+tradizjonall schineesesche schreff	ksh3
+tradizzionale	nap4
+tradizzionali	scn4
+tradizzioni	scn4
+tradizziuni	scn4
+tradizzjonali	mt35
+tradizzjoni	mt35
+tradk	fo3
+tradka	non3
+tradka a	is3
+tradkrona	sv13
+tradkrypare	sv13
+tradlaus	no3 nn3
+tradleopard	sv3
+tradlos	da21 no18 sv18 ovd3
+tradlosa	sv9
+tradlose	da11 no9
+tradlost	da10 sv9 no7
+tradmharc	ga22
+tradmharc claraithe	ga22
+trado	la35 pt26
+tradotta	it28
+tradotte	it25
+tradotti	it27
+tradotto	it33
+tradpiplarka	sv3
+tradslag	sv13
+tradsmal	sv13
+tradstam	sv13
+tradstartare	sv3
+tradstubbe	sv3
+tradt	da16
+tradte	da20 no13
+tradtionelles arzneimittel	de12
+tradtopp	sv13
+traducao	pt39
+traducao automatica	pt3
+traducatoare	ro3
+traducator	ro25
+traducatori	ro12
+traduccio	ca35
+traduccio automatica	ca3
+traduccion	es33 oc4 ast3
+traduccion a la vista	es3
+traduccion automatica	es3
+traduccion literal	es3
+traducciones	es30
+traduccions	ca32
+traduce	ro41 es30 it29
+traducen	es23
+traducere	ro45 la35 nap3
+traducere automata	ro3
+traducerea	ro34
+traduceri	ro31
+traducerii	ro25
+traducerile	ro26
+traduci	mt35
+traducibilidad	es26
+traducida	es26
+traducidas	es22
+traducido	es41
+traducidos	es24
+traducion	gl22
+traducion automatica	gl22
+traducir	es39 gl35 ast4
+traduco	la35
+traducoes	pt18
+traducon	mwl3
+traducteur	fr37
+traducteurs	fr23
+traducteux	nrf4
+traductibilitate	ro12
+traductibilite	fr3
+traductio	la35
+traduction	fr46 ia4
+traduction a vue	fr3
+traduction automatique	fr12
+traduction del nove mundo del sancte scripturas	ia4
+traductions	fr28
+traductioun	lb4
+traductologia	ca26 es13
+traductologie	fr26 ro12
+traductor	ca41 es40 ast4 ia4 oc4
+traductora	ca37 es31
+traductores	es27
+traductors	ca29
+traductrice	fr29
+tradueix	ca28
+tradueixen	ca21
+tradui	ht4
+traduibilitat	ca3
+traduida	ca16
+traduides	ca10
+traduint	ca21
+traduir	ca42
+traduire	fr41 oc4
+traduire a vue	fr3
+traduire en justice	fr12
+traduisant	fr22
+traduisent	fr24
+traduisibilite	fr3
+traduit	fr34 ca20
+traduite	fr25
+traduites	fr22
+traduits	fr25 ca12
+tradujhaedje	wa4
+tradujheu	wa4
+tradujheuse	wa4
+tradujo	es26
+tradukajo	eo22
+tradukantino	eo35 io4
+tradukanto	eo35 io4
+tradukantulo	io4
+tradukar	io4
+tradukeblo	eo35
+tradukesar	io4
+traduki	eo35
+tradukilo	eo35
+tradukistino	eo35 io4
+tradukisto	eo35 io4
+tradukistulo	io4
+traduko	eo35 io4
+tradukprunto	eo35
+traduktologia	pl12 hu3
+traduktologija	sr12 hr12 bs12
+tradukuro	io4
+tradur	fo3
+tradure	wa4
+tradurre	it42
+tradus	ro42
+tradusa	ro15
+traduse	ro29
+tradussion	pms4 vec4
+tradut	vo4
+tradutam	vo4
+tradutan	vo4
+tradutes	pt3
+tradutod	vo4
+tradutologia	pt12
+tradutoloxia	gl22
+traduton	vo3
+tradutor	pt40 gl35 pms4
+tradutora	gl35 pt32
+tradutores	pt25
+tradutov	vo4
+traduttese	it12
+traduttologia	it26
+traduttore	it39
+traduttori	it26
+traduttrice	it30
+traduttur	mt35
+tradutzione	sc4
+traduz	pt28
+traduzida	pt28
+traduzidas	pt23
+traduzido	pt32
+traduzidos	pt25
+traduzindo	pt24
+traduzione	it48
+traduzione automatica	it12
+traduzioni	it31 scn4
+traduzir	pt41
+traduziu	pt25
+traduzzione	nap4
+traduzzioni	scn4
+traduzzjoni	mt35
+tradwy	cy35
+tradycja	pl43
+tradycja ludowa	pl12
+tradycja ustna	pl12
+tradycje	pl31
+tradycji	pl36
+tradycjonalista	pl26
+tradycjonalizm	pl26
+tradycyjna	pl27
+tradycyjne	pl33
+tradycyjnego	pl29
+tradycyjnej	pl30
+tradycyjnie	pl33
+tradycyjny	pl39
+tradycyjnych	pl32
+tradycyjnym	pl28
+tradysjes	fy4
+tradzik	pl22
+tradzik rozowaty	pl3
+trae	es36 da36 it28 en24 nn3 fo3 lij3
+trae bladhveps	da3
+traeanu	cy35
+traebad	da3
+traebaenk	da3
+traebevoksning	da3
+traeblaeseinstrument	da3
+traeblaeser	da3
+traebro	da3
+traebrugv	fo3
+traebuk	da3
+traebulur	fo3
+traed	da8
+traedal	no12
+traede	da31
+traede i kraft	da3
+traede i spinaten	da3
+traede tilbage	da3
+traedepude	da3
+traeder	da21
+traedesten	da3
+traedyrkning	da3
+traeer	da23
+traeerne	da18
+traeet	da20
+traeets	da10
+traef	da13
+traeffe	da30
+traeffer	da16
+traeffes	da13
+traefning	da3
+traeg	da3
+traeghed	da3
+traeglian	ang3
+traehest	da3
+traehus	da3
+traein	ga35
+traein earrai	ga22
+traein faoi thalamh	ga35
+traein lastais	ga35
+traek	da38
+traekbasun	da3
+traekdyr	da3
+traekfugl	da3
+traekfugle	da11
+traekharmonika	da3
+traekkamp	da3
+traekke	da36
+traekke frem	da3
+traekke i land	da3
+traekke pa skuldrene	da3
+traekke sig	da3
+traekke sig tilbage	da3
+traekke ud	da3
+traekke vejret	da3
+traekker	da26
+traekkerdreng	da3
+traekkes	da20
+traekket	da8
+traekol	fo3
+traekpapir	da3
+traekrone	da3
+traekul	da17
+trael	no13 da3 nn3
+traeldom	da3
+traeldomur	fo3
+traeleopard	da3
+traelkona	fo3
+traelkone	da3
+traelkvinne	no3 nn3
+traellur	fo3
+traelober	da3
+traels	da15
+traelsom	da3
+traelur	fo3
+traem	bi4
+traemos	es25
+traen	es31 gv4 dum4
+traenail	ga22
+traenalai	ga22
+traene	da31
+traenede	da16
+traener	da36 li4
+traenere	da19
+traeneren	da15
+traenerne	da10
+traenes	da12
+traenet	da20
+traenge	da19
+traenge ind	da3
+traengende	da12
+traenger	da24
+traengt	da15
+traengte	da19
+traening	da36
+traeningen	da19
+traeningscenter	da18
+traeningskamp	da10
+traeningskampe	da8
+traeningslejr	da20
+traeningspas	da3
+traenta	ast4
+traer	es45 gl35 no19 osp4
+traer a colacion y particion	es3
+traer al fresco	es12
+traer al pairo	es12
+traer el pan a casa	es12
+traer sin cuidado	es12
+traera	es14
+traeria	es10
+traerne	no15
+traes	es26
+traesaft	da3
+traeske	da3
+traesko	da19
+traeskonaeb	da3
+traesponur	fo3
+traestamme	da3
+traestub	da3
+traet	da37
+traet af	da3
+traeth	cy35
+traeth byw	cy35
+traeth gwyllt	cy35
+traeth ifori	cy35
+traethawd	cy35
+traethed	da21
+traethell	cy35
+traethiad	cy35
+traethodwr	cy35
+traethu	cy35
+traethwr	cy35
+traette	da20
+traettende	da22
+traettes	da3
+traezh	br4
+traezhek	br4
+traezhenn	br4
+traf	de35 da29 pl28
+trafa	es26
+trafaelio	cy35
+trafaig	gd4
+trafalgar	en30 ca29 es28 pt26
+trafalgar square	de12
+trafalgarin aukio	fi12
+trafaret	sr12 hr12 bs12
+trafarets	lv12
+trafe	ksh3
+trafear	es12
+trafegante	vec4
+trafego	pt31 vec4
+trafelamento	it12
+trafelato	it26
+trafen	de32
+trafero	es12
+traff	no35 sv28
+traffa	sv39
+traffa pa	sv3
+traffad	sv14
+traffade	sv24
+traffades	sv17
+traffande	sv19
+traffar	sv25
+traffas	sv32
+traffat	sv24
+traffats	sv15
+traffec	sco4
+traffec sign	sco4
+traffeck	sco4
+traffen	sv14
+trafferth	cy35
+trafferthu	cy35
+trafferthus	cy35
+traffic	en48 tl35 id27 de26 ms26 hi25 nl24 pt23 vi22 fr22
+trafficante	it33
+trafficanti	it28
+trafficatore	it12
+traffici	it26
+trafficking	en39 sv32 tl24
+traffico	it48
+traffico di esseri umani	it12
+trafficone	it26
+traffig	cy35
+traffikinq	az35
+traffinera	scn4
+trafford	en34 id26 ms25 vi25 no23
+traffordd	cy35
+traffsaker	sv18
+traffsakerhet	sv15
+trafi	eo35 pl33 fi26 nrf4
+trafi du celojn per unu stono	eo22
+trafia	pl33
+trafiac	pl18
+trafiac sie	pl3
+trafiac w dziesiatke	pl3
+trafiac w sedno	pl3
+trafiaja	pl18
+trafic	fr45 ro44 ca29 pl20
+trafic d'etres humains	fr3
+trafic de carne vie	ro12
+trafic de drogues	fr12
+trafic de persoane	ro12
+trafic sie	pl3
+trafic w dziesiatke	pl3
+trafic w sedno	pl3
+traficacion humana	es3
+traficant	ro31
+traficanta	ro3
+traficante	pt37 es32
+traficante de humanos	es12
+traficantes	pt28 es25
+traficanti	ro11
+traficants	ca24
+traficar	pt27
+trafich	pms3
+trafico	es33 gl22 pt20
+trafico de personas	es3
+trafico de pessoas	pt3
+trafico humano	pt3
+trafics	fr23
+traficu	scn3
+traficul	ro31
+traficului	ro30
+trafienie	pl34
+trafienie w dolek za jednym uderzeniem kija golfowego	pl3
+trafige	tr15
+trafigi	tr17
+trafigu	ast3
+trafik	tr47 da47 sv44 ms43 sq35 de26 id22 hu12
+trafik isareti	tr3
+trafik isigi	tr3
+trafik kazasi	tr3
+trafik konisi	tr12
+trafik polisi	tr12
+trafik sikisikligi	tr3
+trafika	cs28 pl26 sr12 hr12 bs12 sk12
+trafikakcidento	eo35
+trafikant	de26 sv26
+trafikanter	da25 no25
+trafikcirklo	eo35
+trafiken	sv33
+trafikflygplan	sv26
+trafiki	sw35
+trafikinsulo	eo35
+trafikk	no46 nn4
+trafikk kork	no3 nn3
+trafikken	no35 da34
+trafikkerte	no20
+trafikklys	no28 nn4
+trafikkon	sv26
+trafikkork	no26 nn4
+trafikkoy	no13 nn3
+trafikksikkerhet	no29
+trafikkskilt	no26 nn4
+trafikkulukke	nn4
+trafikkulykke	no33 nn4
+trafikkulykker	no24
+trafikliuos	ovd4
+trafikljus	sv30
+trafiklumoj	eo35
+trafiklys	da12
+trafikmarke	sv3
+trafiko	eu35 eo35 io4 lad4 da3
+trafiko seinale	eu35
+trafikolycka	sv34
+trafikolyckor	sv22
+trafikplats	sv24
+trafikprop	da12
+trafikpulsader	sv3
+trafiksakerhet	sv16
+trafiksignal	sv26
+trafiksigno	eo35
+trafiksikkerheden	da21
+trafikskilt	da12
+trafikskola	sv26
+trafikskylt	sv26
+trafikstockning	sv26
+trafikstopigo	eo22
+trafikte	tr28
+trafikuheld	da21
+trafikulykke	da24
+trafikverket	sv30
+trafikverkets	sv22
+trafiky	cs25
+trafil	sk29 pl22
+trafila	it30 pl19
+trafilabilita	it3
+trafilam	pl14
+trafilatura	it26
+trafilem	pl15
+trafiles	pl15
+trafiletto	it28
+trafili	pl27
+trafilo	pl16
+trafily	pl16
+trafin	fi28
+trafiony	pl26
+trafiquant	fr32
+trafiquants	fr24
+trafique	fr26 es26 frm4
+trafiquer	fr28
+trafiqueuse	fr12
+trafisz	pl27
+trafit	sk14
+trafittura	it26
+trafkem	arn4
+trafla	arn4
+trafnidiaeth	cy35
+trafnie	pl26
+trafny	pl30
+trafny przyklad	pl3
+trafo	tr36 mg35 eo35 no26 hu11 nn4 arn4
+trafod	cy35
+trafodaeth	cy35
+trafok	szl3
+traforare	it26
+traforo	it29
+trafoye	ku22
+trafulcar	gl35 ast4
+trafunk	csb3
+trag	sr45 hr45 bs45 ro32 de25 sv13 rup4
+traga	es34 pt31 ro18
+tragacant	ca12
+tragacanta	es12 pt12
+tragacanto	es26
+tragaci	ro3
+tragaderas	es26
+tragahumo	es12
+tragakanta	pl12
+tragala	dlm4
+tragalibros	es26
+tragaluz	es26
+tragam	pt25
+tragamonedas	es26
+tragand	ro12
+traganek	pl26
+traganiquel	es3
+tragant	de26 pl12
+tragant gummi	de12
+tragante	es12
+tragantmezga	hu3
+traganton	es3
+tragantona	es12
+tragantti	fi12
+tragaperras	es26
+tragar	es36 gl35 pt26 hu18 an4 ast4
+tragarse	es31
+tragarz	pl26
+tragator	ro19
+tragbahre	de26
+tragbar	de34
+tragblatt	de26
+trage	ro46 de42 nl27 sq22 dum4
+trage chiulul	ro12
+trage cu ochiul	ro12
+trage cu urechea	ro12
+trage de timp	ro12
+trage la masea	ro3
+trage la raspundere	ro3
+trage pe dreapta	ro12
+trage pe sfoara	ro3
+trage targa pe uscat	ro12
+trage un pui de somn	ro12
+tragea	af35 ro13
+tragedi	ms44 id42 sv37
+tragedia	it45 pl43 es43 fi38 eo35 pt30 ca29 hu29 ro29 sk27 cbk4 pms4 is3
+tragedia de los bienes comunales	es12
+tragedia dei beni comuni	it12
+tragedia wspolnego pastwiska	pl3
+tragediaja	hu11
+tragediante	it12
+tragedias	es25 pt12
+tragediat	hu11
+tragedie	ro42 no39 da39 nl38 af35 cs29 fr28 it28 sk14 nn4 enm4
+tragedie des biens communs	fr3
+tragedie van de meent	nl12
+tragediei	ro24
+tragedien	no27 da24
+tragedier	no22 da22
+tragedies	en33 ca11 fr10
+tragedii	pl32 ro25 cs14
+tragedija	sr42 hr42 bs42 lt42 sl39 lv27
+tragedija zajednickog dobra	sr3 hr3 bs3
+tragedijas	lv17
+tragedije	sl26
+tragedijo	sl26
+tragedijos	lt29
+tragediju	lv14
+tragedin	sv22
+tragedio	eo35
+tragediya	az35 uz35 tk22
+tragedja	mt22
+tragella	ca12
+tragem	ro28
+tragema	la35
+tragen	de50
+tragende	de25
+tragende saule	de3
+tragenden	de23
+trager	de30 nl25
+tragere	ro40
+tragerea	ro29
+tragergerust	de3
+tragerhemd	de13
+trageriemen	de26
+tragern	de11
+tragerrakete	de13
+tragerschaft	de11
+tragersubstanz	de13
+tragerwelle	de13
+tragetasche	de26
+trageti	ro14
+tragetute	de3
+tragezeit	de26
+tragflache	de13
+tragflachenboot	de13
+tragflugel	de13
+tragflugelboot	de13
+tragg'	egl4
+traggono	it24
+tragheit	de17
+tragheitsmoment	de13
+traghet	pms3
+traghettare	it26
+traghetto	it37
+tragi	ro28 goh3
+tragic	en41 ro30 ca27
+tragica	it29 ca15 es14 ro14 pt13
+tragice	ro25
+tragich	pms3
+tragici	it24
+tragicita	mt22
+tragicka	cs13
+tragicke	cs14 sk13
+tragickej	sk25
+tragicky	cs28 sk27
+tragicni	sl12
+tragicno	sl15
+tragico	it40 pt26 es25
+tragicomedia	es26 ca13
+tragicomedie	fr13 ro12
+tragicommedia	it26
+tragicomoedia	la35
+tragicque	frm4
+tragiczna	pl26
+tragiczne	pl28
+tragicznie	pl28
+tragiczny	pl37
+tragiikka	fi12
+tragik	ms23
+tragik der allmende	de12
+tragik des gemeinguts	de12
+tragika	eo35
+tragikomedia	pl26 fi26
+tragikomedie	cs27
+tragikomedija	sr12 hr12 bs12
+tragikomedio	eo35
+tragikomiikka	fi12
+tragikomodie	de14 gsw3
+tragiku	mt22
+tragikus	hu32
+tragique	fr40
+tragiques	fr23
+tragis	id40 ms26
+tragisch	nl37 de37
+tragische	nl26 de25
+tragischen	de26
+tragisk	no42 da39 sv35 nn4
+tragiska	sv28 lt14
+tragiskai	lt13
+tragiske	no27 da27
+tragiski	lv15
+tragisks	lv12
+tragiskt	sv33
+tragitto	it39
+tragjedi	sq35
+tragjoch	de12
+traglast	de26
+traglischar	rm4
+tragn	bar3
+trago	pt40 es39
+trago amargo	es12
+tragodie	de27
+tragodie des allgemeinguts	de3
+tragoedia	la35
+tragoid	ga22
+tragolo	eo35
+tragon	es13 odt4
+tragonero	es12
+tragoodia	et22
+tragos	es25
+tragst	de13
+tragstange	de12
+tragt	de26 da12
+tragtier	de26
+traguardi	it24
+traguardo	it42
+tragubbe	sv13
+traguer	gl35
+tragul	ca13
+tragula	la35
+tragulideo	pt3
+tragulo	it12 pt3
+tragweite	de33
+tragwyddol	cy35
+tragya	hu19
+tragyadomb	hu3
+tragyaz	hu3
+tragyazas	hu3
+tragyazatlan	hu3
+tragzeit	de26
+trah	xum3
+traha	pap4
+trahan	goh4
+trahaus	cy35
+trahauster	cy35
+trahax	la35
+trahe de boda	tl3
+trahedia	ilo4
+trahedya	tl41 ceb4
+trahedyang	tl25
+trahee	ro12
+traheida	ro3
+traheja	sr12 hr12 bs12 lv12
+traheo	eo22
+traheotomie	ro12
+trahhea	et35
+trahho	goh4
+trahi	fr28 nrf4
+trahir	fr36
+trahis	fr24
+trahison	fr40 nrf4 frm4
+trahit	fr24
+trahizanto	io4
+trahizemo	io4
+trahizero	io4
+trahizinto	io4
+trahizo	io4
+traho	la35
+trahom	tr12 ro12
+trahomo	eo22
+traht	enm4 ang4
+trahter	et35
+trahtian	ang4
+trahton	odt4 osx4
+trahtung	ang4
+trahuorfi	xum4
+trahus	sv19
+trahv	et35
+trahvikviitung	et35
+trai	vi56 cy35 ro33 hi25 pt24 ovd4 txb4
+trai cam	vi3
+trai cay	vi3
+trai cha la	vi3
+trai dat	vi3
+trai duong dao	vi3
+trai khoan	vi3
+trai ki wi	vi3
+trai le	vi3
+trai linh	vi3
+trai man	vi3
+trai me	vi3
+trai mit	vi3
+trai ngay	vi3
+trai nghia	vi3
+trai nghiem	vi3
+trai pha	vi3
+trai phep	vi3
+trai phieu	vi3
+trai phieu chinh phu	vi3
+trai qua	vi3
+trai quyen	vi3
+trai sa ke	vi3
+trai tap trung	vi3
+trai ti nan	vi3
+trai tim	vi3
+trai tim ban tay	vi3
+trai tim ngon tay	vi3
+trai tre mo coi	vi3
+trai voi	vi3
+trai xoai	vi3
+trai xoan	vi3
+traia	ro17 es15
+traiam	ro11
+traian	ro48 es10
+traiano	it23
+traiasca	ro32
+traiau	ro16
+traicao	pt29
+traice	ga22
+traicio	la35 ca28
+traicion	es29
+traicion a la patria	es3
+traicionado	es25
+traicionar	es34
+traicoeiro	pt14
+traicte	frm3
+traictement	frm4
+traicter	frm4
+traid	stq3
+traidd	cy35
+traidesch	rm4
+traidire	ga22
+traidiseanta	gd4
+traidisiun	ga22
+traidisiunta	ga22
+traido	es28 pt23
+traido por los pelos	es3
+traidoira	oc3
+traidor	es39 pt37 gl35 ca24 tl12 cbk4 oc3
+traidora	es30 pt28 ca18
+traidores	es28 pt25
+traidors	ca15
+traidos	es10
+traie	gv4
+traieagh	gv4
+traiectoria	ro26
+traiectorie	ro33
+traiectum	la35
+traiectum ad mosam	la35
+traiectum ad rhenum	la35
+traiektoria	eu35
+traiem	ca24
+traient	ca28
+traies	ruq3
+traiesc	ro28
+traieste	ro25
+traiesti	ro20
+traiettoria	it36
+traieu	ca21
+traig	sga4
+traiga	es28
+traigan	es27
+traigeide mhic bheatha	ga22
+traigh	ga22 gd3
+traigia	sga4
+traigid	sga3
+traigo	es30
+traik	sco4 tcs4
+traikaant	frr3
+traikant	frr3
+traike	txb4
+traiket	sco4
+trail	en44 de34 ca30 tl28 id27 sl27 lt26 fr26 nl25 sk25 is24 ro24 da24 vi23
+traile	ast4
+trailer	en43 pt42 it41 de40 id39 nl39 da39 sv36 es36 cs36 pl36 fr34 tl31 ms29
+trailere	no20
+traileren	no25 da22
+traileri	fi38
+trailern	sv25
+trailers	en36 pt22
+traill	ga22 gd3 sga3
+trailla	es13
+traillealachd	gd3
+traim	ro27 tpi4
+train	fr52 en50 tl35 ms30 nl28 ta28 hu28 da26 id25 ko25 de24 hi24 pt23 vi23
+train a grande vitesse	fr3
+train a vapeur	fr3
+train blinde	fr3
+train d'atterrissage	fr12
+train de fret	fr12
+train de marchandises	fr12
+train de vie	fr12
+train de voyageurs	fr12
+train leger	fr3
+trainailler	fr3
+trainar	ia4
+trainard	fr13
+trainare	it27
+traind	ro16
+trainde	nl23
+traindo	pt25
+traine	fr25 fro4
+traineau	fr18
+trainee	en34 de29 id27 tl22 fr14
+traineira	pt26
+trainen	nl44
+trainent	fr10
+trainer	de48 nl46 en41 tl28 fr25 id25 it23 ro12 vls4 nrf3
+trainerin	de34
+trainers	en37 nl29
+traineur	nrf3
+traineurs	nrf3
+trainic	ro12
+trainicie	ro3
+trainieren	de42
+trainiert	de32
+trainierte	de24
+training	en52 nl47 de46 tl35 ms31 id31 ta29 ro27 it26 el24 is24 pt24 vi24 hi24
+trainingen	nl30
+trainings	en27 de26
+trainingsanzug	de27
+trainingsgerat	de13
+trainingskamp	nl22
+trainingslager	de35
+trainingsmachine	nl12
+trainingspak	nl30
+trainnse	gd4
+traino	it32 ia4
+trains	en43 fr33
+trainster	nl26
+traint	nl26
+trainta	rm4
+traintrain	fr26
+traip	lb3
+traipela	tpi4
+trair	pt38 ca34 ovd4 ia4 fro4 rm4 ruq3 oc3
+traire	fr28 oc4 wa4
+trairejo	eo35
+trairi	eo35
+trairo	dlm4
+trais	cy35 nrf4 rm4
+trais chents	nrf4
+trais reues	nrf3
+traisarel	rom4
+traisen	de26
+traisg	gd4
+traishon	pap4
+traisieme	nrf3
+traisieme personne	nrf3
+traison	fro4
+traista ciobanului	ro3
+traistre	frm4
+traistuta	ro3
+traisun	xno3
+trait	fr42 en37 ro27 ca14 id12 oc4
+trait d'esprit	fr12
+trait d'union	fr12
+traita	oc4
+traitait	fr23
+traitance	fr23
+traitant	fr30
+traitants	fr24
+traite	fr44 ro11 oc4 wa4 lb3
+traite d'interdiction complete des essais nucleaires	fr3
+traite de paix	fr3
+traite des etres humains	fr3
+traite les autres comme tu voudrais etre traite	fr3
+traitee	fr15
+traitees	fr14
+traitement	fr49
+traitement automatique du langage naturel	fr12
+traitement de donnees	fr3
+traitement de faveur	fr12
+traitement de texte	fr12
+traitement intensif	fr12
+traitement phytosanitaire semences	fr12
+traitement preliminaire	fr3
+traitement thermique	fr12
+traitements	fr32
+traitent	fr27
+traiter	fr46
+traiter de tous les noms	fr12
+traites	fr24
+traiteur	fr33
+traith	sco4
+traithe	nrf4
+traithie	nrf4
+traithieme	nrf3
+traiti	ro15
+traitille	fr3
+traitmint	wa4
+traito	io4
+traitor	en37 fro4 pro4
+traitorie	enm4
+traitre	fr24 nrf3
+traitre a la race	fr3
+traitres	fr12
+traitresse	fr13
+traitrise	fr14
+traits	en40 fr31
+traittie	frm3
+traiu	pt28
+traiul	ro27
+traiva	pox3
+traivel	sco4
+traiwo	txb4
+traizoar	gl35
+traizon	gl22
+traja	sk46 sl37
+trajajo	sl28
+trajal	sl32
+trajala	sl33
+trajalo	sl34
+trajan	sr37 hr37 bs37 en25
+trajanja	sl29
+trajanje	sr41 hr41 bs41 sl40
+trajar	pt26
+trajati	sr45 hr45 bs45 sl35
+trajbhaus	szl4
+trajcht	pdt4
+trajda	dsb4
+traje	es44 pt38
+traje a paisana	pt3
+traje acuatico	es3
+traje contra materiales azarosos	es12
+traje de banho	pt12
+traje de bano	es3
+traje de ceremonia	es12
+traje de novia	es12
+traje espacial	es12 pt12
+traje humedo	es3
+traje seco	es12
+trajebano	es3
+traject	nl43
+trajecte	ca29
+trajecten	nl25
+trajectensis	la35
+trajectoire	fr39
+trajectoires	fr23
+trajectoria	ca33 pt18
+trajectum	la35
+trajedi	tr36
+trajekt	sr35 hr35 bs35 sl35 cs33 sk33
+trajektoor	et35
+trajektori	ms23
+trajektoria	pl26 sk3
+trajektorie	cs31 de26
+trajektorija	lt36 lv32 sr12 hr12 bs12 sl3
+trajektoriju	lv24
+trajektorio	eo35
+trajen	sl26
+trajeron	es28
+trajes	es30 pt27
+trajet	fr42
+trajeto	pt28
+trajetoria	pt29
+trajets	fr27
+trajik	tr29
+trajin	es13
+trajinero	es12
+trajna	sl27
+trajna roba	hr12
+trajne	sl28
+trajner	sq35
+trajni	sl27
+trajnica	sl32
+trajnih	sl25
+trajnim	sq35
+trajno	eo35 sl32
+trajnost	sr33 hr33 bs33
+trajnostnega	sl26
+trajnostni	sl28
+trajnostno	sl25
+trajo	es33 rom4
+trajte	sq22
+trajto	eo35
+trajturka	pl12
+trak	ms43 sl43 da37 tl30 bi4 ceb4 rop4 mdh4 pis4 tpi4 cs3
+trak angkat susun	ms12
+trak ng bombero	tl12
+trak sampah	ms12
+trak tunda	ms12
+traka	sr41 hr41 bs41 lv34
+traka ut	sv3
+trakai	lt32
+trakais	lv31
+trakak	lv15
+trakam	txb3
+trakar	cs13
+trakas	lv28
+trakase	ht4
+trakassera	sv23
+trakasserar	sv23
+trakassere	no32
+trakasseri	sv26
+trakasserier	sv30
+trakassering	no31
+trakassert	no25
+trakavica	sr12 hr12 bs12
+trakavice	hr12
+trakcie	pl41
+trake	tr12 ksh3
+trakea	eu35 no26 id12 tr12 ms12
+trakeotomia	fi12
+trakets	eu35
+traki	lv48
+trakie	lv26
+trakig	sv30
+trakiga	sv20
+trakigare	sv11
+trakigaste	sv11
+trakigt	sv26
+trakija	sr12 hr12 bs12 sl12
+trakitra	mg35
+trakjen	pdt4
+trakk	mt35 no35
+trakk taz zibel	mt22
+trakke	no14
+trakke i salaten	no3
+trakker	no10
+trakket	no15
+traknet	ltg3
+traknivela pasejo	eo35
+trako	eo35 lv30 zdj4
+trakokin	wo4
+trakol	sv13
+trakom	sl25
+trakoma	id12 ms12
+trakomo	eo35
+trakooma	fi12
+trakov	sl25
+trakove	sl25
+trakovi	sl28
+traks	lv44
+traksid	et35
+trakt	sq35 de30 sv30 no26 nn4 fo4
+trakta	lv27 sl26
+traktaat	nl26
+traktaatti	fi12
+traktado	eo35
+traktajo	eo22
+traktat	pl38 sq35 da34 de28 no28 sv26 cs13 id12 nn4
+traktat pokojowy	pl12
+traktaten	da27 no26
+traktatie	nl22
+traktato	eo35
+traktatu	pl28
+trakteer	nl22
+trakten	sv28
+trakter	sv23
+traktera	sv26
+trakteren	nl34
+trakterna	sv23
+trakti	eo35
+trakti malserioze	eo35
+traktieren	de26
+traktion	de26
+traktir	id38 ms25
+traktkantarell	no26
+trakto	eo35 lt28
+traktor	da37 id36 ms36 de36 sv35 sl35 no35 et35 sq35 az35 uz35 tk35 ku35 cs35
+traktora	ceb4 izh4
+traktore	eu35
+traktoren	de23 no23
+traktorer	da26 sv26 no22
+traktorforare	sv3
+traktorforer	da3
+traktorfulke	hu3
+traktori	fi34
+traktorininkas	lt12
+traktorininke	lt3
+traktorinkuljettaja	fi12
+traktorist	et35 de26
+traktorista	cs27 hu12 sr12 hr12 bs12 sk12 izh4
+traktoristas	lt3
+traktoriste	lv12 lt3
+traktoristin	de12
+traktoristka	cs26
+traktorists	lv12
+traktoriu	lt15
+traktorius	lt35
+traktorjev	sl25
+traktoro	eo35 io4
+traktoros	hu12
+traktorove kabiny	sk3
+traktors	lv12
+traktorstrahl	de26
+traktoru	lv27
+traktorur	fo4
+traktorvezeto	hu3
+traktory	sk33
+traktorzysta	pl26
+traktorzystka	pl12
+traktovre	sma4
+traktowac	pl30
+traktowac jak powietrze	pl3
+traktowal	pl14
+traktowana	pl27
+traktowane	pl31
+traktowani	pl26
+traktowania	pl29
+traktowanie	pl41
+traktowany	pl29
+trakttor	sms4
+traktu	sk27 cs26
+traktuja	pl18
+traktuje	pl34
+traktujesz	pl25
+traktuorios	sgs4
+traktur	mdh4
+traku	lv30 sl29 lt26
+trakulja	sr12 hr12 bs12 sl12
+trakulje	sl12
+trakums	lv40
+trakuol	ovd3
+trakuose	lt30
+trakuri	eo35
+trakus	lt26
+traky	sk12
+trakya	tr42
+trakze	sq22
+tral	pl13 sv13
+trala	sv13
+tralach	ga22
+tralai siopadoireachta	ga22
+tralair	gd3
+tralala	aig4
+tralalere et tralali	fr3
+tralar	nn3
+tralare	sv13
+tralasciando	it25
+tralasciare	it33
+traldom	sv15
+trale	nrf3
+tralegi	eo35
+traler	no13 nrf4
+tralfiskare	sv3
+tralh	oc4
+trali	tft4
+traliccio	it27
+tralie	nl26
+tralies	nl27
+tralignare	it12
+traljav	sr12 hr12 bs12
+tralka	arn4
+tralkan	arn4
+tralla	gl35 es26 val4
+trallada	gl35
+trallar	gl35
+trallo	mwl4
+trallod	cy35
+trallvanlig	sv13
+trallwysiad gwaed	cy35
+tralofun	arn3
+traloquor	la35
+tralowiec	pl13
+tralun	pyu4
+tralusent	pms4
+tram	ca46 nl42 it39 fr38 vi36 mg35 ga35 de35 en35 sl30 sv26 ms22 cs17 nn4
+tram bien ap	vi3
+tram cam	vi3
+tram cuu hoa	vi3
+tram gai dau	vi3
+tram huong	vi3
+tram khong gian	vi3
+tram lam viec	vi3
+tram lay xang	vi3
+tram nam	vi3
+tram ngan	vi3
+tram nghe khong bang mat thay	vi3
+tram nghe khong bang mot thay	vi3
+tram nghin	vi3
+tram phat dien	vi3
+tram thu phi	vi3
+tram tich	vi3
+tram tich phu sa	vi3
+tram tich song	vi3
+tram tran tram thang	vi3
+tram trieu	vi3
+tram vu tru	vi3
+tram xang	vi3
+tram xe buyt	vi3
+trama	it43 ca42 es42 pt42 gl35 la35 bar4 oc4 vec4 ro3 rup3
+tramado	pt28
+tramadol	sv28 fr26 tr12
+tramadoli	fi26
+tramaga	pt12
+tramaglio	it26
+tramagueira	pt12
+tramandare	it30
+tramande	pms3
+tramannari	scn4
+tramant	egl3
+tramar	es26 ca26
+tramar algo	es12
+tramare	it26
+tramas	es23
+tramazan	gl22
+trambahn	de26
+trambita	ro3
+trambiya	tl12
+trambolho	pt26
+trambolin	tr12
+trambulin	hu12
+trambulina	ro18
+trambullon	gl22
+trambusto	it31
+tramcar	ro12
+tramcaur	sco4
+trame	fr38 it26 fur4
+tramen	la35
+tramer	fr26
+trames	la35 ca24
+tramestare	it12
+tramestio	it26
+tramet	ang4
+trametre	ca26 fro4 pro4
+trametter	rm4
+tramezzino	it26
+tramgarr	br4
+tramhalte	nl26
+tramit	ca15
+tramita	pt22
+tramitacao	pt12
+tramitacio	ca15
+tramitacion	es22
+tramitar	es34 ca24
+tramite	it51 es27
+tramites	es27
+tramits	ca14
+tramm	et35
+tramma kassie	af35
+trammammuro	nap4
+tramman	gv4
+tramme	enm4
+trammelant	nl26
+trammiarse	nap4
+trammipeatus	et35
+tramo	es41 eo35
+tramo impositivo	es12
+tramontana	it28 hu12
+tramontare	it26
+tramonti	it23
+tramonto	it42
+tramor	cy35
+tramos	es27
+tramoveturo	io4
+tramp	sq35 az35 uz35 en32 pl26 crh4 gag4
+trampa	es42 ca41 sv38 gl35 sr32 hr32 bs32 lv29 qvi4
+trampa etmek	crh4
+trampa i klaveret	sv12
+trampade	sv23
+trampailin	ga22
+trampantojo	es26
+trampar	sv26
+trampare	sc3
+trampas	lt31 es28
+trampdyna	sv26
+trampe	da33
+trampear	es26
+trampejar	ca26
+trampek	pl26
+trampel	lb4
+trampelar	oc4
+trampelen	lb4
+trampeln	de26
+trampeln uber	de3
+trampeltier	de26
+trampen	de26
+tramper	da22
+trampes	ca28
+trampet	tr12
+trampete	crh4
+trampi	sq35
+trampi'ina	twf3
+trampilla	es26
+trampista	ca12 scn4
+trampiti	sr12 hr12 bs12
+tramplinleksana	lv3
+trampo	eo35
+trampoli	ca16
+trampoliere	it26
+trampoliini	fi30
+trampolim	pt32
+trampolin	de32 sv28 cy22 gl22 ms20 es18 fr12 id12 tl12 da12 pms4 sl3 is3
+trampolina	pl29 cs13 tl12 sk3
+trampoline	nl32 en31 fr31 no28 nn4
+trampolino	eo35 it34 io4
+trampolino di lancio	it12
+trampolino elastico	it12
+trampolinum	la35
+trampolo	it12
+trampos	ca18
+tramposa	ca26
+tramposo	es30
+tramps	lv41 en26
+trampucheta	es12
+trampulinare	sc4
+tramr	non4
+trams	sv41 ca32 en30 nl23
+tramsa	sv22
+tramset	sv22
+tramtadada	cs13
+tramud	pms4
+tramuntana	ca39 mt35
+tramutamento	it12
+tramutamentu	scn4
+tramutare	it26
+tramutola	it26
+tramvai	ro41 vep4
+tramvaie	ro28
+tramvaiele	ro24
+tramvaiul	ro26
+tramvaj	cs39 sr36 hr36 bs36 sq35 sl32 liv4
+tramvaja	lv33
+tramvaje	cs32
+tramvaji	cs25
+tramvajove	cs15
+tramvajs	lv41
+tramvaju	lv30
+tramvajus	lt32
+tramvay	tr40 az35 uz35 crh4 lad4
+tramvia	ca38
+tramvies	ca21
+tramwaj	pl39 csb4
+tramwaje	pl27
+tramwajem	pl24
+tramwajka	hsb4
+tramwajow	pl12
+tramwajowy	pl27
+tramwaju	pl29
+tramwajus	lt12
+tramway	fr38 ku35 en28 de26 tk22
+tramways	en27 fr23
+tramwey	ku35
+tramwyfa	cy35
+tran	vi43 no35 en31 fr30 pl30 de28 cs27 ms23 nn4 nrf4 kaw3
+tran ai	vi3
+tran ap	vi3
+tran bi	vi3
+tran cau	vi3
+tran chau	vi3
+tran chau cang	vi3
+tran danh	vi3
+tran dau	vi3
+tran day	vi3
+tran dia	vi3
+tran duc luong	de3
+tran giang	vi3
+tran lan	vi3
+tran ngap	vi3
+tran nha	vi3
+tran nuoc	vi3
+tran the	vi3
+tran thi b	vi3
+tran thuat	vi3
+tran tran	it12
+tran tro	vi3
+tran troc	vi3
+tran trong	vi3
+tran truong	vi3
+tran vong	vi3
+tran wielorybi	pl12
+trana	sv34 is12 jbo4 non4
+tranad	sv12
+tranade	sv18
+tranan	sv26
+trananaf	vo3
+tranar	sv21
+tranare	sv32
+tranaren	sv16
+tranarna	sv9
+tranas	sv14 lt12
+tranastemanaf	vo3
+tranat	sv18
+tranawun	arn3
+tranbar	sv15
+tranbarsjuice	sv13
+tranbia	eu35
+tranbleman	ht4
+tranbleman d ter	crs3
+tranbleman dete	ht3
+tranblemandte	ht3
+tranblemannte	ht3
+tranc	cy35 goh4
+tranca	pt34 es30
+trancada	pt24
+trancadera	es12
+trancado	pt25
+trancajo	eo22
+trancanitor	ro3
+trancar	pt35 es26
+trancas	pt10
+trance	sk36 hu35 et35 sq35 gl35 es35 en35 nl34 de33 da33 it32 sr32 hr32 bs32
+trancendanta	io4
+tranceo	eo22
+tranchant	fr35
+tranchar	io4
+tranche	fr41 it27 pt26 de26 en25 nrf4
+tranche d'age	fr3
+tranche de credit	fr3
+tranchee	fr23
+tranchees	fr14
+trancheo	io4
+trancher	fr37
+tranches	fr28
+trancheuse	fr26
+tranchi	nrf4
+tranchie	nrf4
+tranchieren	de26
+tranchiliza	ro12
+tranchilizant	ro12
+tranci	eo22
+trancia	la35 it26
+trancilo	eo22
+trancinha de raiz	pt12
+trancio	it26
+trancire	sc4
+tranco	es26 io4
+trancodento	eo22
+trancon	es13
+trancou	pt23
+trancoville	ilo4
+trancrando	eo22
+trandafila	rup3
+trandafir	ro38
+trandafiri	ro29
+trandafirii	ro24
+trandafirilor	ro24
+trandafiriu	ro12
+trandafirul	ro24
+trandak	cs3
+trandav	ro3
+trandavire	ro3
+trandraka	mg35
+trane	da34 no27 de21 nn4
+tranebaer	da18 no14 nn3
+tranebaerjuice	da3
+tranebaersaft	da3
+traneksaamihappo	fi12
+tranello	it30
+tranemo	sv32
+tranen	nl34 de30 da12 nn4 dum4
+tranendruse	de13
+tranengas	de19
+tranenkanal	de13
+tranenreich	de13
+tranentrekker	nl26
+tranentropfen	de3
+tranetrekker	af35
+tranformare fourier	ro12
+trang	vi59 no40 gl35 da29 en25 ms24 sv21 gd4
+trang an	vi3
+trang bi	vi3
+trang boolabil	wyi3
+trang ca nhan	vi3
+trang chi	vi3
+trang chinh	vi3
+trang chu	vi3
+trang dau	vi3
+trang den	vi3
+trang diem	vi3
+trang hat	vi3
+trang hoa	vi3
+trang le	vi3
+trang lop	vi3
+trang lua	vi3
+trang luoi liem	vi3
+trang luoi liem do	vi3
+trang mang	vi3
+trang mieng	vi3
+trang nghiem	vi3
+trang nguyen	vi3
+trang nha	vi3
+trang nhat	vi3
+trang non	vi3
+trang phao	vi3
+trang phao tay	vi3
+trang phuc	vi3
+trang phuc boi	vi3
+trang ram	vi3
+trang su	vi3
+trang tay	vi3
+trang thach	vi3
+trang thai	vi3
+trang thai luong tu	vi3
+trang thai vat chat	vi3
+trang thong tin dien tu	vi3
+trang trai	vi3
+trang trai gio	vi3
+trang tri	vi3
+trang troi	vi3
+trang tron	vi3
+trang tu	vi3
+trang vien	vi3
+trang vo tay	vi3
+trang web	vi12
+tranga	mg35 sv24 zdj4 fpe3
+tranga sig	sv3
+tranga sig in	sv3
+tranga undan	sv3
+trangallo	gl35
+trangas	sv20
+trangboddhet	sv13
+trangde	sv10
+trange	no27 da23
+trangen	no22 da21
+tranger	sv14
+tranghet	sv3
+trangis	pyu4
+trangka	ceb4
+trangkaso	tl39 ceb4 kyj4 xsb4
+trangkilo	bcl4
+tranglam trachta	ga22
+tranglin	arn3
+tranglini	arn3
+trangmal	sv13
+trangol	ca18
+trangs	sv9
+trangsel	sv19
+trangselskatt	sv10
+trangsinnad	sv3
+trangsynt	no26 sv14
+trangsynthet	no26 sv14
+trangt	no28 sv16
+trangugiare	it26
+trangull	sq35
+trangull m kastravec	sq35
+tranh	vi58
+tranh biem hoa	vi3
+tranh cai	vi3
+tranh chap	vi3
+tranh co dong	vi3
+tranh dau	vi3
+tranh gianh	vi3
+tranh kham	vi3
+tranh luan	vi3
+tranh son dau	vi3
+tranh tai	vi3
+tranh tu hoa	vi3
+tranh vo dua gap vo dua	vi3
+tranh xa	vi3
+trani	it26 et22 fo4
+traning	sv34
+traningar	sv11
+traningen	sv19
+traningsdrakt	sv3
+traningsklader	sv10
+traningslager	sv20
+traningsmatch	sv19
+traningsoverall	sv13
+traningspass	sv22
+traningsvark	sv22
+tranita	es12
+trank	de37 txb3
+tranka	lad4
+tranke	de16
+tranken	de14
+trankil	ht4 crs4
+trankile	wa4
+trankilite	crs4
+tranko	txb4
+trankopfer	de26
+trankvila	eo35
+trankvile	eo35
+trankvileco	eo35
+trankviligi	eo35
+trankviligilo	eo35
+trankvilizator	sr12 hr12 bs12
+trankvilo	eo35
+trankyti	lt12
+tranlaasagh	gv4
+trannde	ht4
+tranne	it47
+trannkat	ht4
+trannoeth	cy35
+trannsa	gd4
+trannsenk	ht4
+trannset	ht3
+trannsis	ht4
+tranntwa	ht4
+trano	mg35 jbo4
+trano bongo	mg35
+trano fiambenana	mg35
+trano fianarana	mg35
+trano fiangonana	mg35
+trano fiarovana	mg35
+trano fiasana	mg22
+trano fitsaboana	mg22
+trano manaka danitra	mg22
+tranokti	eo35
+tranomaizina	mg35
+tranombarotra	mg22
+tranon'ny konsily	mg35
+tranonkala	mg22
+tranowy	pl12
+tranpa	eu35
+tranpolin	eu35
+tranque	es26
+tranqueira	gl35 pt26
+tranqueiro	gl35
+tranquero	es12
+tranqui	ca31 es28
+tranquil	ca45 en31 pms4
+tranquila	es34 pt32 ca23
+tranquilamente	pt36 gl35 es28
+tranquilas	es25
+tranquilidad	es42
+tranquilidade	pt40 gl35
+tranquilitat	ca22
+tranquilizante	es26 pt26
+tranquilizar	es31
+tranquilla	it35 es26
+tranquillamente	it41
+tranquille	fr46 it25 enm4
+tranquillement	fr41
+tranquilles	fr26
+tranquilli	it31
+tranquillisant	fr26
+tranquilliser	fr26
+tranquillita	it27
+tranquillitas	la35
+tranquillite	fr25 enm4
+tranquillite d'esprit	fr3
+tranquillizzante	it26
+tranquillizzare	it29
+tranquillizzarsi	it26
+tranquillizzato	it26
+tranquillo	it46 la35 es26
+tranquillum	la35
+tranquillus	la35
+tranquilo	es46 pt42 gl35 vec3
+tranquilos	es30 pt24
+tranquils	ca33
+tranquil·la	ca41
+tranquil·lament	ca36
+tranquil·les	ca22
+tranquil·litat	ca39
+tranquil·litat i bons aliments	ca12
+tranquil·litzar	ca22
+trans	en44 tr40 pl38 de38 is38 nl38 sv38 cs37 cy35 eo35 la35 lv34 id33 it32
+trans erkek	tr12
+trans frau	de3
+trans hali	tr3
+trans inimene	et35
+trans kaukasie	nl3
+trans muz	sk3
+trans sooǥǥbeallsazvuodast	sms4
+trans zena	sk3
+trans*	de12
+transa	pt36 es26
+transabeo	la35
+transacao	pt24
+transaccao	pt16
+transaccio	ca22
+transaccion	es24 gl22
+transacciones	es29
+transaccions	ca27
+transacoes	pt15
+transactie	nl36 ro3
+transacties	nl26
+transaction	en42 fr40 tl22
+transactions	en42 fr30
+transagem	pt12
+transakce	cs39
+transakci	cs13
+transakcia	sk32
+transakcie	sk26
+transakcija	sr34 hr34 bs34 sl12
+transakcja	pl35
+transakcje	pl26
+transakcji	pl32
+transaksi	id45 ms41
+transaksinya	id22
+transaksion	sq35
+transaksiyon	tl25
+transaksjon	no32 nn4
+transaksjonen	no23
+transaksjoner	no28
+transaksyon	tl34 ceb4
+transaktio	fi26
+transaktion	de35 sv32 da31
+transaktionen	de25
+transaktioner	da24 sv24
+transaktsioon	et35
+transakzio	eu35
+transaminaasi	fi12
+transaminasa	es26
+transaminase	fr26
+transandantalizm	tr12
+transando	pt28
+transaolmmos	se3
+transar	pt41 es26
+transat	fr33
+transatlantic	en32 ca15
+transatlantico	it29 es14
+transatlantique	fr23
+transazione	it38
+transazioni	it28
+transbord	ca26
+transbordador	gl35 es32 ca32 oc4
+transbordador espacial	es12
+transbordamento	pt26
+transbordar	gl35 pt29 es26
+transbordeur	fr26
+transbordo	es27
+transbordos	es26
+transcarpatia	ro32 pt3
+transcatarrhactium	la35
+transcaucasia	es26 ca13 pt3
+transcaucasie	fr26
+transcaucazia	ro12
+transcendance	fr29
+transcendante	fr26
+transcende	ro12
+transcendeix	ca21
+transcendencia	es26 pt17 ca9
+transcendens	la35
+transcendent	ca33 ro30 en30 nl26 da12 nn4 vls4
+transcendent getal	nl12
+transcendent tal	sv12
+transcendenta	ro3
+transcendental	en30 sv26 ca22 ro12
+transcendental nummer	sco4
+transcendentalis	la35
+transcendentalism	sv12
+transcendentalisme	ca26
+transcendentalismo	pt26
+transcendentalismus	la35
+transcendentalizm	pl12
+transcendentalt	no12
+transcendente	gl35 pt29
+transcendentie	nl26
+transcendentinis	lt12
+transcendentne	sk3
+transcendentni	cs13
+transcendentni broj	sr12 hr12 bs12
+transcendentno	sl12
+transcendents	lv12
+transcender	pt29 fr28 es26
+transcendi	eo35
+transcendir	ca27
+transcendirati	sr12 hr12 bs12
+transceptar	es12
+transceptor	es26 ca26
+transcibidor	es12
+transcluir	es12
+transclure	fr12
+transcodage	fr26
+transcodificacion	es13
+transcodificazione	it12
+transcorporo	la35
+transcorre	ca26
+transcorregut	ca21
+transcorrer	pt26 ca20
+transcreacion	es3
+transcreation	fr3
+transcrever	pt29
+transcriberen	nl26
+transcribir	gl35 es29
+transcricao	pt25
+transcricao reversa	pt3
+transcricion	gl22
+transcrie	ro12
+transcriere	ro31
+transcriere inversa	ro3
+transcripcio	ca26
+transcripcion	es24
+transcripcion inversa	es3
+transcript	en37 ms22
+transcriptasa	es26
+transcriptasa inversa	es12
+transcriptase inversa	pt12
+transcriptase inverse	fr12
+transcriptasi	it12
+transcriptie	nl32 ro3
+transcriptio	la35
+transcription	fr36 en35
+transcription en caracteres romains	fr3
+transcription inverse	fr12
+transcriptoma	pt26 ca26 es12
+transcriptome	fr26
+transcrire	fr29
+transcrit	ca24
+transcrito	pt28
+transcriure	ca29
+transcurre	es24
+transcurrido	es26
+transcurrir	es30
+transcurs	ca30
+transcurso	es40
+transdanastria	la35
+transdnestrio	eo35
+transdonar	io4
+transdoni	eo35
+transdono	eo35
+transduccionar	es12
+transducer	en28 es12
+transducir	es12
+transducteur	fr26
+transductor	es26 ro12
+transduksi	id12
+transduktion	de26
+transduktor	hr12
+transdutor	pt26
+transdzimums	lv12
+transe	pt34 de31 fr22 no21 cs13 nn4
+transeat	la35 it26
+transee	ro21
+transeetion	sco4
+transeja	sr3 hr3 bs3 lv3
+transeksueli	kl4
+transenden	ms12
+transendental	id12
+transenna	la35 it26
+transeo	la35
+transept	fr29 de26 pl26 ro12
+transepto	gl35 eo35 es26
+transessuale	it34
+transessuali	it24
+transessualidade	sc4
+transessualismo	it26
+transessualita	it13
+transetto	it28
+transeunt	ca13
+transeunte	pt26 gl22 es16
+transeuntes	es9
+transexuais	pt24
+transexual	gl35 es34 pt33
+transexuales	es24
+transexualidad	es27
+transexualidade	gl35
+transexualismo	eu35 es26
+transexualitate	ia4
+transexuelle	fr26
+transfaal	fy4
+transfedtsyre	da12
+transfeminismo	es26
+transfer	tr50 id47 en47 ro43 pl30 tl29 nl29 ms29 de29 da28 sk27 ta26 hi24 pt22
+transfer de tehnologie	ro12
+transfer etmek	tr12
+transfer technologii	pl12
+transfer tehnologic	ro12
+transfera	ro37
+transferaasi	fi12
+transferabil	ro12
+transferable	en31 fr13
+transferarea	ro24
+transferasa	es26
+transferase	de26 fr13
+transferasi	it26
+transferat	ro42
+transferata	ro13
+transferate	ro29
+transferati	ro12
+transferaza	pl12
+transfere	ro26 pt24 fr15
+transferee	fr11
+transferencia	es42 pt32 ca18
+transferencia bancaria	es12 ca3
+transferencia de tecnologia	es3 pt3
+transferencia directa	es12
+transferencia eletronica	pt3
+transferencias	es28 pt15
+transferencies	ca13
+transferenssi	fi26
+transferer	fr25
+transferes	fr12
+transferi	tr34
+transferible	es26
+transferida	pt27
+transferido	pt40 es25
+transferidor	pt26
+transferidos	pt28
+transferindo	pt24
+transferini	tr26
+transferir	pt40 ca37 es37
+transferirati	sr12 hr12 bs12
+transferit	ca27
+transferiu	pt24
+transferivel	pt13
+transferler	tr28
+transfero	la35
+transferriini	fi12
+transferrin	de26
+transferrina	es26 it26
+transferrine	fr26
+transfers	en40 nl26 de25
+transfert	fr45
+transfert de technologie	fr12
+transferts	fr29
+transferu	pl28
+transferul	ro32
+transferului	ro24
+transferuri	ro27
+transfery	pl25
+transfether	nrf3
+transfett	sv26
+transfettsyre	no12
+transfigo	la35
+transfiguracion	es13
+transfigureren	nl12
+transfiguro	la35
+transfodio	la35
+transfolk	is3
+transfoma	sw35
+transfomasyon	ht3
+transfondre	ca12
+transforma	ro44 pt32 es30 ca29 fur3
+transformaasje	fy4
+transformaator	et35
+transformacao	pt30
+transformace	cs38
+transformaci	cs25
+transformacia	sk13
+transformacie	sk14
+transformacija	lt27
+transformacije	sl26
+transformacijos	lt27
+transformacio	ca30
+transformacion	es30 gl22
+transformacion quimica	es3
+transformaciones	es26
+transformacions	ca26
+transformacioun	enm4
+transformaciu	sk12
+transformacja	pl35
+transformacja ustrojowa	pl12
+transformacji	pl29
+transformacoes	pt15
+transformada	pt38 gl35 es32 ca29 rmq4 lad4
+transformada de fourier	es12
+transformada integral	pt12
+transformadas	pt24
+transformado	eo35 pt30 es28
+transformador	pt33 es32 ca32
+transformadora	ca22
+transformadore	eu35
+transformados	pt25
+transformam	pt27 ro12
+transforman	es24
+transformand	ro13
+transformando	pt31 es24
+transformandu	ro13
+transformant	ca24 fr24
+transformar	pt46 ca44 es40 gl35 rmq4 io4 lad4
+transformar se em	pt3
+transformaram	pt27
+transformare	ro42
+transformarea	ro33
+transformari	ro15
+transformarii	ro13
+transformarile	ro11
+transformarse	es35 rmq4 lad4
+transformasi	id40 ms27
+transformasie	af35
+transformasjon	no21
+transformason	kea4
+transformat	ro46 ca29
+transformata	ro16
+transformate	ro29
+transformateur	fr31
+transformatie	nl39
+transformatio	la35
+transformation	fr44 en42 de38 sv29 tl25 da25
+transformation de fourier	fr12
+transformations	en34 fr27
+transformator	sq35 az35 uz35 tk35 sr32 hr32 bs32 sl31 nl30 de28 pl28 no27 sv26 sk17
+transformatorius	lt32
+transformatoro	io4
+transformators	lv31
+transformatorstation	da12
+transforme	fr32 ro30 pt26
+transformee	fr25
+transformeer	af35
+transformees	fr10
+transformen	ca23 enm4
+transforment	fr26
+transformer	fr43 en34 ms26 fi26 id22 tl22 da12 es3
+transformera	sv26
+transformere	da12
+transformeren	nl35
+transformering	sv26
+transformers	en36 fi31 de30 es30 sv29 nl29 it28 pl27 hu26 tl22 ms12
+transformerstation	da12
+transformes	fr13
+transformi	eo35 ro26
+transformieren	de28
+transformigi	eo22
+transformigo	eo22
+transformirati se	hr12
+transformisme	fr26 ca26
+transformismo	es26 pt26
+transformista	es26 pt26
+transformo	la35 es14
+transformoj	sq35
+transformou	pt33
+transformovat	cs30
+transformowac	pl13
+transfrau	de26
+transfretano	pt12
+transfreundlich	de12
+transfriendly	fr12
+transfrontalier	fr27
+transfrontaliero	it26
+transfronteirico	pt13
+transfronteirizo	gl35
+transfronterer	ca27
+transfronterizo	es26
+transfuga	la35 es13 ca13 pt3
+transfuge	fr27
+transfugi	eo22
+transfugio	la35
+transfugium	la35
+transfundir	es26
+transfusao de sangue	pt3
+transfuser	fr26
+transfusi	id24 ms12
+transfusi darah	id12 ms12
+transfusie	nl26
+transfusio	ca18
+transfusio de sang	ca3
+transfusion	en31 fr31 de26 gl22 es17 da12
+transfusion de sangre	es3 an3
+transfusion de sangue	gl22
+transfusion sanguina	oc4
+transfusion sanguine	fr12 ia4
+transfuze	cs27
+transfuzie	ro33
+transfuzie de sange	ro3
+transfuzie sanguina	ro3
+transfuzija krvi	sr12 hr12 bs12 sl12
+transfuzja	pl26
+transfuzja krwi	pl12
+transfuzo	eo35
+transfyr	da12
+transgen	ro12
+transgender	en39 nl34 it34 de33 ro30 tl26 id23 jv3
+transgenderin	de12
+transgenders	nl22
+transgendher	jv3
+transgenera	es3
+transgenere	ca18 it12 ia4 pt3 sc3
+transgenero	es20 pt17
+transgeni	scn4
+transgenicos	es9
+transgenra	eo35 io4
+transgenre	fr31
+transgenro	io4
+transgenrulo	eo35
+transgeschlechtlich	de12
+transgloutir	frm4
+transgraniczny	pl26
+transgredior	la35
+transgredir	pt26 ca26
+transgresa	ro12
+transgresion	gl22 es16
+transgressao	pt9
+transgressen	enm4
+transgresser	fr27
+transgressio	fi12 ca9
+transgression	fr30 en29 de26
+transgressioun	enm4
+transgressor	pt26
+transgressour	enm4
+transheya	uz35
+transhimalajski	pl12
+transhomme	fr12
+transhumance	fr27
+transhumancja	pl12
+transhumans	sv12
+transhumanta	ro3
+transi	fr26
+transicao	pt32
+transicao de fase	pt3
+transicio	ca33
+transicio de fase	ca3
+transicion	es31 gl22 oc4
+transicion de fase	es3
+transicional	es28
+transicionar	pt26
+transicions	ca22
+transien	id12
+transigencia	es26
+transigere	it26
+transigir	es26 pt26
+transigo	la35
+transihminen	fi26
+transilvaania	et35
+transilvania	ro49 sq35 eu35 gl35 it31 es28 no26 fi26 pt15 id12 vi12 nn4 ast4 io4
+transilvaniei	ro34
+transilvanija	sr12 hr12 bs12 lt12 sl12 lv3
+transilvanio	eo35
+transilvaniya	az35
+transilvanya	tr32
+transinimene	et35
+transir	es12 pt12
+transirar	io4
+transirati	sr3 hr3 bs3
+transirejo	eo35
+transiri	eo35
+transiri rubikonon	eo35
+transisi	id33
+transisional	id12
+transisjonsmetall	no12 nn4
+transistol	ext4
+transistor	et35 gl35 id33 en32 fr28 de28 it28 es27 pt26 nl26 sv26 no26 ca26 ms12
+transistore	it26 stq4
+transistori	fi26
+transistoriradio	fi26
+transistoro	eo35 io4
+transistorradio	de26 nl26 sv26 no26 da12 nn4
+transistors	en31 lv12
+transisturi	scn3
+transisyon	tl23
+transit	en42 fr38 tr37 ca34 de33 tl29 id29 ms26 sk25 da23 nl23 vi21
+transit leger sur rail	fr3
+transitabile	it26
+transitar	es34 pt29
+transitar al y del trabajo	es12
+transiter	fr28
+transitibo	tl12
+transitie	nl26
+transitief	nl12
+transitief werkwoord	nl12
+transitif	fr26 nrf4
+transitiiva	se4
+transitiivinen	fi26
+transitiivinen verbi	fi12
+transitiivisuus	fi12
+transitiiviverbi	fi12
+transition	en45 fr44 tl27
+transition de phase	fr12
+transitioneel	nl12
+transitionnel	fr26
+transitions	en36 fr23
+transitiu	ca26 oc4
+transitiv	de26 sv26 no26 da12 nov4
+transitiv verbe	nov4
+transitiva	eo35 io4
+transitiva verbo	eo35
+transitives verb	de12
+transitives verbum	de12
+transitividad	es26
+transitividade	gl35 pt26
+transitivita	it13
+transitivitat	de13
+transitivite	fr13
+transitiviteit	nl12
+transitivitet	sv12
+transitivo	gl35 es26 pt26 it26
+transitivs verbs	lv3
+transitivt verb	sv12
+transitivt verbum	da12
+transitivum	de12
+transitivverb	de12
+transito	pt32 es31 it29 gl22 io4
+transitoire	fr34
+transitori	ca30 ia4
+transitoria	es23
+transitoriamente	it26
+transitorieta	it13
+transitorio	gl35 it33 es33 pt15
+transitorisch	nl12
+transitorisk	no26 nn4
+transitorisk ischemisk attack	sv12
+transitorisk iskemisk anfall	no12
+transitraum	de26
+transitus	la35
+transiver	id12
+transizionale	it26
+transizione	it41
+transizione di fase	it12
+transjakarta	id30
+transjo	sv3
+transkafkasya	tr12
+transkapiga salto	eo22
+transkarpatie	nl3
+transkarpatien	de26 sv12
+transkaukasien	de26
+transkaukazja	pl12
+transkei	it12
+transkendenttiluku	fi12
+transkjonnet	no13
+transkjonnethet	no13
+transkludera	sv12
+transkludieren	de12
+transkludowac	pl3
+transkobieta	pl12
+transkona	is12
+transkonnede	da11
+transkoodaus	fi12
+transkribera	sv26
+transkribering	sv26
+transkribieren	de26
+transkriboida	fi12
+transkrip	ms25 id23
+transkrip akademik	id12
+transkripce	cs26
+transkripcia	sk12
+transkripcija	sr32 hr32 bs32 lt12 lv12 sl12
+transkripene faktory	sk3
+transkripsi	id12 ms12
+transkripsiya	az35 uz35 tk22
+transkripsiyon	tr12
+transkripsjon	no26
+transkripsyon	ku22 ht4
+transkript	nn4
+transkriptase balik	id12
+transkriptim	sq35
+transkriptio	fi26
+transkription	de29 sv26 da12
+transkriptionsfaktor	de26
+transkriptioun	lb4
+transkriptom	de26
+transkriptomi	fi12
+transkriptsioon	et35
+transkrybowac	pl3
+transkrypcja	pl29
+transkrypcja odwrotna	pl12
+transkryptaza odwrotna	pl12
+transkryptom	pl12
+transkvinde	da12
+transkvinna	sv26
+transkvinne	no26 nn4
+translaatio	fi26
+translacao	pt13
+translace	cs26
+translacija	sr12 hr12 bs12 lv3
+translacion	gl22 oc4 fro4
+translacioun	enm4
+translacja	pl26
+transladar	es26 pt26
+translasi	id12
+translatare	ro12
+translate	en39 ms31 id29 tl25 sv22
+translated	en42 ms31 id30 bn28 vi27 hi23 fa23 ko22 tl22
+translaten	enm4
+translater	fr26
+translaticius	la35
+translatie	nl26 ro3
+translatiiv	et35
+translatiivi	fi26
+translatio	la35
+translation	en44 fr35 de34 sv32 tl30 hi29 uk28 bn26 fa24 pt23 nl22 id22 no21 sco4
+translations	en37 tl30
+translatioun	lb4
+translativ	de12
+translativo	pt26 es12
+translativus	la35 pl12 hu12
+translativus factitivus	hu3
+translativus factivus	hu3
+translatoare	ro12
+translatoida	fi12
+translatologia	pl12
+translatologie	cs26 de12
+translator	en37 la35 ro33 pl30 id24 ms23 tl23 vi21
+translatorka	pl12
+translatoryka	pl26
+translatour	enm4
+translatur	rm4
+translatura	rm4
+translatus	la35
+translatynge	enm4
+translet	lv3
+transliacija	lt39
+transliacijos	lt29
+transliavimas	lt12
+translimitar	es12
+translinggwal	pam4
+transliruida	vep4
+translitera	ro12
+transliteracao	pt13
+transliterace	cs26
+transliteracia	sk3
+transliteracija	sr12 hr12 bs12 lt12 sl12 lv3
+transliteracio	ca13
+transliteracion	gl22 es13
+transliteracja	pl26
+transliterar	gl35 es12 pt12 ca12
+transliterasi	id12 ms12
+transliterasie	af35
+transliterasiya	az35 tk22
+transliterasyon	tr12 tl12
+transliteratie	nl26 ro3
+transliteration	de26 en24
+transliteratsioon	et35
+transliteratsiya	uz35
+transliterer	fr3
+translitereren	nl12
+transliterieren	de12
+transliterigo	eo35
+transliterim	sq35
+transliterirati	sr12 hr12 bs12
+transliterovat	cs12
+transliteruoti	lt12
+translitteraatio	fi26
+translitterasjon	no26
+translitteratio	la35
+translitteration	fr13 sv12 da12
+translitterazione	it26
+translitterer	fr3
+translitterera	sv12
+translitterering	sv26
+translitteroida	fi26
+translitterointi	fi26
+transliuoti	lt38
+transloca	ro12
+translocasa	es12
+translocasi	it12
+translogigi	eo22
+translogigo	eo22
+translokigi	eo35
+translokigo	eo35
+translokoida	fi12
+translokoitua	fi12
+translucens	la35
+translucid	ca13 ro12
+translucida	io4
+translucide	fr29
+translucido	it26 gl22 es13 pt13
+transluciente	es12
+transluzent	de26
+transluzente	pt12
+translyasiya	az35
+translyatsiya	uz35
+transmadur	is3
+transman	nl26
+transmand	da12
+transmann	de26
+transmarinamente	es12
+transmembrana	es26 it26
+transmembranar	pt12
+transmensch	de12
+transmes	ca12
+transmet	ca30 fr28
+transmeten	ca26
+transmetent	ca20
+transmetim	sq35
+transmetre	ca43
+transmettent	fr23
+transmetteur	fr28
+transmettre	fr41 frm4
+transmeuf	fr12
+transmezczyzna	pl3
+transmies	fi26
+transmigracion	gl22 es13
+transmigrado	eo35
+transmigrar	es12 ca12
+transmigrasi	id36 ms22
+transmigratio	la35
+transmigration	fr26 sv12
+transmigrer	fr12
+transmigri	eo35
+transmigro	la35
+transmis	ro34 fr30
+transmisa	ro17
+transmise	ro31 fr27
+transmisen	tpi4
+transmises	fr25
+transmisi	id33 ms30
+transmisia	ro26
+transmisie	ro39
+transmisie automata	ro3
+transmisija	lv31 lt28
+transmision	es32 gl22
+transmision automatica	es3
+transmision de cadena	es3
+transmision en vivo	es3
+transmision hidraulica	es3
+transmisiones	es27
+transmisiune	ro31
+transmisja	pl28
+transmisje	pl26
+transmisji	pl31
+transmisor	es32
+transmissao	pt34
+transmissie	nl34
+transmissio	ca30 fi26
+transmission	en43 fr43 sv28 tl27 da27 hi21
+transmission par chaine	fr3
+transmissions	en34 ca25 fr23
+transmissoes	pt16
+transmissor	pt35 ca32
+transmisyon	tl25
+transmit	en37 ro32
+transmita	ro15
+transmitancja	pl26
+transmitator	ro3
+transmite	ro45 es29 pt28
+transmitem	ro28 pt23
+transmiten	es26
+transmitere	ro38
+transmiterea	ro31
+transmiterii	ro24
+transmiteti	ro11
+transmiti	ro11
+transmitida	pt29 es25
+transmitidas	pt26
+transmitido	pt32 es27
+transmitidos	pt24
+transmitiendo	es24
+transmitindo	pt26
+transmitio	es12
+transmitir	pt42 es41 gl35
+transmitir en vivo	es12
+transmitiu	pt25
+transmitted	en39 tl24
+transmittere	da12
+transmitto	la35
+transmoveo	la35
+transmudacion linguistica	es3
+transmudamiento linguistico	es3
+transmudar	es12 pt12
+transmundo	es12
+transmutacao	pt14
+transmutacio	ca13
+transmutacion	es13
+transmutacja	pl26
+transmutatio	la35
+transmutation	fr26 de26 en26
+transmuz	cs3
+transnacional	es32 pt30
+transnacionales	es24
+transnainen	fi26
+transnarodowy	pl12
+transnasional	id12
+transnationaal	nl26
+transnational	en32 fr26 de26 ro3
+transnational korperschaft	de3
+transnationalis	la35
+transnationell	sv26
+transnato	la35
+transnazionale	it30
+transnistria	ro40 et35 eu35 es26 it26 no26 fi26 pt13 ca13 id12 vi12 ast4 pms4 is3
+transnistrie	fr26 nl13 sco4
+transnistriei	ro24
+transnistrien	de26 sv26 da12
+transnistrija	sl12
+transnistrio	eo35
+transnomino	la35
+transoceanico	gl22 es13
+transoceaniczny	pl12
+transoceanique	fr13
+transou	pt24
+transoxanien	de26
+transoxiana	la35 pt12
+transoxiane	fr26
+transpale	es3
+transpaleta	es26
+transpalette	fr26
+transpallet	it12
+transparan	id40 tr12
+transparansi	id36
+transparant	nl35
+transparante	nl24
+transparantie	nl39
+transparence	fr41
+transparencia	es43 gl35 ca33 pt29
+transparency	en39 uk25 tl24
+transparens	sv34 da12
+transparent	ca41 en40 de38 fr37 ro36 pl34 sv32 cs31 da30 no29 tl25 nn4 lb4 oc4
+transparenta	ro21
+transparente	es41 pt41 gl35 fr26 ro25 de24 tl12
+transparenten	de23 sl12
+transparentes	es26 pt25 fr22
+transparentni	cs25
+transparentnost	cs32 sr30 hr30
+transparentny	pl26
+transparentpapier	de26
+transparents	ca26 fr22 lv12
+transparenz	de41
+transpasi	eo22
+transpasi la limon	eo22
+transpathenche	nrf4
+transpathent	nrf4
+transpercement	fr12
+transperson	sv30 no26 de12 da12 nn4
+transpersoner	sv25 no23
+transpira	ro12
+transpiraatio	fi12
+transpiracao	pt15
+transpiracia	sk3
+transpiracion	gl22 es16
+transpiracja	pl26
+transpirar	gl35 es26 pt26 ca26
+transpirasi	ms12
+transpirasjon	no26 nn4
+transpirasyon	ht4
+transpiratie	ro21
+transpiratievocht	nl26
+transpiration	fr32 de26
+transpire	fr22
+transpirer	fr30
+transpireren	nl26
+transpirieren	de26
+transpirowac	pl3
+transplant	en38 ro28 tl25
+transplanta	ro12
+transplantacao	pt13
+transplantace	cs35
+transplantaci	cs25
+transplantacijos	lt26
+transplantacijski	sr12 bs12
+transplantacion	es3
+transplantacja	pl26
+transplantar	gl35 es26 pt26
+transplantare	ro12
+transplantasi	id36
+transplantasyon	ht4
+transplantat	de26
+transplantation	en32 de32 fr32 sv28 da12
+transplante	pt37 gl35 es31
+transplanter	fr26
+transplantere	da12
+transplantieren	de26
+transplantio	pt12
+transplanto	la35
+transplantovat	cs26
+transplciowy	pl13
+transplianter	nrf4
+transpo	ht3
+transpondedor	es26
+transponder	en31 de30 nl28 it26 es26 pt26 pl26 id22 ms22 sr12 hr12 bs12
+transponderi	fi26
+transpondeur	fr26
+transponedor	ca12
+transponering	sv26
+transponerse	es12
+transponieren	de26
+transponierer	de12
+transponierung	de26
+transponoida	fi26
+transponointi	fi26
+transpor	pt30 id12 ms12
+transpor aktif	id12
+transporcie	pl25
+transpormasyon	tl24
+transport	ca49 ro49 fr49 da47 en47 no46 pl45 nl44 sr44 hr44 bs44 de43 sv42 sl32
+transport aerien	fr3
+transport collectif	fr12
+transport de l'eau	fr3
+transport en commun	fr12
+transport in comun	ro3
+transport lotniczy	pl12
+transport maritime	fr12
+transport morski	pl12
+transport par mer	fr12
+transport public	fr12 ro12
+transport publiczny	pl12
+transport publik	sq35
+transport publyi	nrf4
+transport uliczny	pl12
+transporta	ro40 lv39 sl28 pt25 ca24 es23 lt13
+transportaba	es22
+transportabel	de26 no26
+transportacion	es16
+transportado	pt25
+transportador	pt32 es30 ca29
+transportador de	es12
+transportadora	pt22
+transportadores	pt22
+transportados	pt25
+transportait	fr22
+transportam	lv25 pt22
+transportan	es22
+transportando	pt25
+transportant	fr24 ca21
+transportar	pt40 ca38 es38 gl35 oc4
+transportare	ro12
+transportarea	ro25
+transportas	lt36
+transportasaun	tet4
+transportasi	id48 ms25
+transportasi umum	id12 jv4
+transportasyon	tl37
+transportat	ro31 ca24
+transportata	ro13
+transportate	ro29
+transportati	ro14
+transportation	en46 tl29 fr27 nrf3
+transportator	ro12
+transportava	pt23 ca22
+transportavimo	lt27
+transportband	de26 sv26 no13 nn4 da3
+transportbedrijf	nl21
+transportbendo	eo35
+transportbesorging	af35
+transporte	pt50 es49 gl35 fr26 ro25 de23 tl12
+transporte aereo	es3 pt3
+transporte colectivo	es12
+transporte de agua	pt3
+transporte de joie	fr3
+transporte de mercancias	es3
+transporte maritimo	es3 pt3
+transporte masivo	es12
+transporte publico	gl22 es3 pt3
+transportebla	eo35
+transportee	fr10
+transportees	fr9
+transportem	pl25
+transporten	da28 no26 sv25 ca23
+transportent	fr22
+transporter	fr41 de37 sr35 hr35 bs35 en32 sv28 da25 nl21 no20
+transportera	sv37
+transporterar	sv23
+transporteras	sv24
+transportere	da39 no37 nn4
+transporteren	nl33
+transporterer	da25 no22
+transporteres	da26 no22
+transporteret	da26
+transportert	no24
+transportes	pt34 es30 fr12
+transportesanas	lv12
+transporteur	fr36
+transporteurs	fr23
+transporti	eo35
+transportierbar	de26
+transportieren	de38
+transportierer	de12
+transportieris	lv12
+transportiert	de30
+transportilo	io4
+transportimine	et35
+transportin	es13
+transportir	uz35
+transportirati	hr12
+transportista	gl35 es28
+transportistas	es23
+transportkedja	sv12
+transportlidzekla	lv13
+transportlidzekli	lv12
+transportlidzekliem	lv15
+transportlidzeklis	lv21
+transportlidzeklu	lv16
+transportmedel	sv33
+transportmiddel	no33 da23 nn4
+transportmidler	da23 no20
+transportminister	da23
+transportmittel	de32
+transportne	sl25
+transportni	cs13
+transportnih	sl27
+transporto	lt41 la35 io4
+transportoj	sq35
+transportor	ro32 sv13 da3
+transportowiec	pl28
+transportplan	no24
+transports	lv46 fr37 en33 ca28
+transportskip	no26 nn4
+transportstyrelsen	sv25
+transportsyge	da12
+transportu	pl36 lv31 lt28 cs27 sl25
+transportui	lt27
+transportul	ro36
+transportului	ro30
+transporturi	ro30
+transporturile	ro25
+transporturilor	ro30
+transposasa	es12
+transposicao	pt13
+transposicion	es15
+transposition	fr32 de26 en25
+transposon	de26 es13 fr12 nl12
+transposoni	fi12
+transpotasyon	ht3
+transpozice	cs26
+transpozitie	ro3
+transpozon	pl12
+transpozycja	pl26
+transpuan	id12
+transpunere	ro30
+transrasva	fi26
+transrasvahappo	fi12
+transricevere	it12
+transrodan	sr12 hr12 bs12
+transrodna	sr12 hr12 bs12
+transrodno	sr12 hr12 bs12
+transruga	eo22
+transrugo	eo22
+transs	lv12
+transseksa	eo35
+transseksa ino	eo35
+transseksa viro	eo35
+transsekseco	eo35
+transseksismo	eo35
+transseksuaalinen	fi26
+transseksuaalisuus	fi26
+transseksuaalsus	et35
+transseksualisme	da12
+transseksualismi	fi12
+transseksualisms	lv3
+transseksualista	pl26
+transseksualistka	pl12
+transseksualiteit	nl26 fy4
+transseksualizm	pl26
+transseksualny	pl26
+transseksualumas	lt12
+transseksueel	nl26
+transseksuel	tr3
+transseksuell	nn4
+transseksuelle	no20
+transseksulo	eo35
+transsendenssi	fi26
+transsendent	az35
+transsendent ədəd	az35
+transsendentaalinen	fi26
+transsendentti	fi26
+transsendenttiluku	fi12
+transsendenttinen	fi26
+transsendenttinen meditaatio	fi12
+transsepte	ca28
+transsexual	en30 ca29 cs13 ia4
+transsexualidade	pt26
+transsexualism	sv26 ro12
+transsexualisme	fr26
+transsexualismus	de26
+transsexualita	cs26
+transsexualitat	ca26 de13
+transsexualitate	ro12
+transsexualite	fr13 nrf3
+transsexuals	en24 ca24
+transsexuel	fr26 nrf4
+transsexuell	sv28
+transsexuell person	sv12
+transsexuelle	de32 fr26 nrf4
+transsexueller	de26
+transsilvania	la35 ca13
+transsilvanie	af22 fr12 frm4
+transsilvanien	de26
+transskribere	da12
+transskribi	eo35
+transskribo	eo35
+transskription	da12
+transsohkabeallevuohta	se4
+transsubstantiatie	ro3
+transsubstantiere	ro3
+transsudat	fr12 ro12
+transsuhapelivuota	smn3
+transsukupuolinen	fi28
+transsukupuolisuus	fi26
+transsylvanie	nl13 fr12 frm4
+transsylvanien	sv26 da12
+transtombo	eo35
+transtornado	pt26
+transtorno	pt29 es26
+transtorno alimentar	pt12
+transtorno bipolar	pt12
+transtorno de ansiedade	pt12
+transtorno de aprendizagem	pt12
+transtorno de deficit de atencao e hiperatividade	pt3
+transtorno de estresse pos traumatico	pt3
+transtorno de identidade de genero	pt3
+transtorno de personalidade	pt12
+transtorno de personalidade borderline	pt12
+transtorno de personalidade esquizoide	pt12
+transtorno de personalidade limitrofe	pt3
+transtorno de personalidade paranoica	pt3
+transtorno dissociativo de identidade	pt12
+transtorno do deficit de atencao com hiperatividade	pt3
+transtorno do espectro autista	pt12
+transtorno esquizoafetivo	pt12
+transtorno invasivo do desenvolvimento	pt12
+transtorno mental	pt12
+transtorno obsessivo compulsivo	pt3
+transtornos	pt27
+transtrum	la35
+transtsendentne	et35
+transtyrania	la35
+transu	fi30
+transubsitasyon	tr3
+transubstanciacion	gl22 es13
+transubstansi	ms12
+transubstansiasi	id12
+transulo	eo35
+transumancia	pt13
+transumanza	it27
+transumare	it12
+transvaal	af35 en29 nl27 pt26 de26 da12
+transvaalensis	la35
+transvaalicus	la35
+transvado	la35
+transvalis	lt12
+transvanlig	sv3
+transvasament	ca21
+transvasar	es12
+transvaser	fr26
+transvaseur	fr12
+transversaalitaso	fi12
+transversal	ca39 gl35 pt34 es27
+transversale	fr35
+transversales	es23
+transversalidad	es26
+transversalitat	ca29
+transversals	ca23
+transversalwelle	de12
+transverso	es26 pt26
+transversus	la35
+transvestiitti	fi28
+transvestir	pt12
+transvestism	sv26 ro12
+transvestisme	ca26 fr12
+transvestismi	fi26
+transvestismo	es12
+transvestisuus	fi26
+transvestit	da30 de26 sv26 sr12 hr12 bs12
+transvestita	cs26
+transvestitismi	fi12
+transvestitismus	de26 cs26
+transvestitlik	uz35
+transvestitt	no26 nn4
+transvestulo	eo35
+transvet	nl26
+transviro	eo35
+transvivi	eo35
+transvivo	eo35
+transvolo	la35
+transvrouw	nl26
+transwestyta	pl26
+transwestytyzm	pl26
+transxenera	gl22
+transxenero	gl22
+transylvania	ms36 en29 is3
+transylvanie	fr30 cs14
+transylwania	pl26
+transz	hu33
+transz ferfi	hu3
+transz no	hu3
+transza	pl26
+transzcendens	hu35
+transzcendens szam	hu3
+transzeja	pl12
+transzendent	de26
+transzendentale meditation	de12
+transzendentalismus	de26
+transzendente	eu35
+transzendente zahl	de12
+transzendenz	de27
+transzendieren	de26
+transzformal	hu3
+transzformator	hu18
+transzfuzio	hu3
+transzkripcio	hu3
+transzkripcios faktor	hu3
+transzlacio	hu3
+transzlatorika	hu12
+transzliteracio	hu3
+transznacionalis	hu3
+transznacionalis vallalat	hu3
+transznemu	hu19
+transznisztria	hu12
+transzparens	hu12
+transzspiracio	hu3
+transzszexualis	hu3
+transzvesztita	hu30
+trant	nl22 gcr4 ht4 enm4 mfe4 rcf4
+tranta	dlm4 fo4 pms4 egl3
+trantatstse	txb3
+trantchilisant	nrf4
+tranteyen	ht4
+tranti	ro3
+trantmus	fo3
+trantnef	ht3
+trantor	ro3
+trantuit	ht4
+trantulijari	scn4
+trantun	arn4
+tranuber	fo4
+tranvai	it26
+tranvia	gl22 es22
+tranzactie	ro22
+tranzactii	ro13
+tranzactiile	ro12
+tranzactionare	ro19
+tranzakcio	hu19
+tranzaksiya	az35
+tranzar	es26
+tranzazziuni	scn4
+tranzelka	pl12
+tranzicija	sr34 hr34 bs34 sl12
+tranzicijski	sr12 hr12 bs12
+tranzisto	ht3
+tranzistor	cs28 ro12 sr12 hr12 bs12 sk12 tt4
+tranzistorius	lt30
+tranzisyon	ht4
+tranzisztor	hu12
+tranzit	ro28
+tranzita	lv17
+tranzitia	ro14
+tranzitie	ro27
+tranzitie de faza	ro3
+tranzitiei	ro11
+tranzitional	ro3
+tranzitiv	ro12
+tranzitivan	sr12 hr12 bs12
+tranzitivitate	ro12
+tranzitivni	cs13
+tranzitivnost	sr12 hr12 bs12
+tranzito	lt26
+tranzitorni ischemicka ataka	cs3
+tranzitul	ro25
+tranzuoti	lt12
+tranzycja	pl26
+tranzystor	pl26
+tranzyt	pl26
+tranzytywnosc	pl3
+tranzytywny	pl12
+trao	vi53
+trao doi	vi3
+trao doi chat	vi3
+trao doi ngon ngu	vi3
+trao luu	vi3
+traoch	ga35
+traochta	ga35
+traojf	wym4
+traola	eu35
+traon	gd4
+traonach	ga35
+traonienn	br3
+traore	nl11 fr11
+traosis	tbc4
+trap	nl46 en43 sq35 af35 cy35 pt33 fr32 pl30 da28 tl26 ms25 it24 id23 es23
+trap trung	vi3
+trap van vergelijking	nl12
+trapa	gl35 ca27 lv15 frp4 csb4 ro3
+trapaca	pt19
+trapacear	pt26
+trapaceiro	pt27
+trapacero	es26 an4
+trapallada	gl35
+trapalleiro	gl35
+trapan	mt35
+trapanamento	it12
+trapanare	it26
+trapanatura	it26
+trapanazione	it26
+trapani	it29
+trapano	it33
+traparna	cs13
+trapas	cs34 sk32
+trapasar	io4
+trapasi	eo35
+trapassare	it26
+trapast	sl12
+trapav	sr12 hr12 bs12
+trapazar	gl35
+trape	fro4 wa4
+trapeador	es26
+trapear	es26
+trapece	lv12
+trapecija	lt12
+trapecio	gl35 es29
+trapecista	gl35 es26
+trapeez	lb4
+trapegelanner	lb3
+trapeira	gl35 pt12
+trapela	gl35 oc3
+trapelare	it32
+trapella	ca26
+trapelo	vec3
+trapeni	cs26
+trapenie	sk15
+traper	pl26
+traperice	sr12 hr12 bs12
+traperka	pl12
+trapero	es26
+traperstwo	pl12
+trapesium	id12
+trapesiya	az35
+trapesoyde	tl12
+trapets	sv26
+trapetsi	fi26
+trapetsitaiteilija	fi26
+trapez	de28 pl26 hu18 tr12 ro12 da12 sr12 hr12 bs12
+trapez kasi	tr3
+trapez rownoramienny	pl3
+trapeza	sw35
+trapezcsont	hu3
+trapeze	en27 fr17
+trapezi	ca31
+trapezio	eu35 it30 pt15
+trapezion	la35
+trapezist	ro12
+trapezista	it26 ca26
+trapeziste	fr13
+trapezium	nl26
+trapezo	eo35 io4
+trapezoid	de26 id12 pl12 ro12
+trapezoide	gl35 es26 it26 ca26 fr13
+trapezoides	la35
+trapezunt	de26 cs12
+trapezunta	it12
+trapezus	la35
+trapfugels	fy3
+traphoethi	cy35
+traphont	cy35
+traphont ddwr	cy22
+trapi	lt26 cs22 sk20 arn4
+trapial	arn4
+trapiant	pms4
+trapiantare	it26
+trapiantazione	it12
+trapiante	pms3
+trapianti	it23
+trapianto	it38
+trapiche	pt26
+trapicheado	es12
+trapicheos	es26
+trapigi	lv12
+trapija	lv14
+trapik	tl37 ceb4
+trapika	ceb4
+trapikante	tl12
+trapiko	tl45 ceb4
+trapintada	sdn3
+trapisonda	es26
+trapit	cs26 sk17 lv16
+trapito	es26
+trapne	cs16 sk16
+trapny	cs24
+trapo	es36 gl35 tl32 pt28 ceb4 bcl4 xsb4
+trapola	vec3
+traponta	pms4
+trapos	es34
+trapos sucios	es12
+trapp	no36 sv30 en27 nn4 lb4 txb3
+trappa	sv39 no28 is12 fo4 odt4
+trappa upp	sv12
+trappage	fr26
+trappan	sv30
+trappe	da38 fr35 af35 de26 no23 nrf4 enm4
+trappen	nl42 da29 no29 sv24
+trappene	no24
+trappenhuis	nl32
+trapper	en30 no28 da28
+trapperne	da26
+trappes	fr32
+trappet	no21
+trappetrinn	no29 nn4
+trapphus	sv22
+trapphuset	sv25
+trappi	fi12
+trappino	nap4
+trappito	nap4
+trapplek	lb3
+trappola	it40
+trappola per topi	it12
+trappole	it25
+trappoleria	it12
+trappolone	it26
+trappor	sv26
+trapporna	sv25
+trappracke	sv13
+trappsteg	sv32
+trappstege	sv26
+trappu	izh4 vot4
+trappuppgang	sv16
+traps	en38 ltg3
+trapsuutjie	af35
+trapt	nl25
+trapte	nl23
+trapu	fr27
+trapunta	it26
+trapuntare	it12
+trapus	lt34
+traput	izh4
+traqa	dhv4
+traque	pt26 fr25
+traquea	gl22 es15 ca13 val3
+traqueador	es12
+traqueia	pt29
+traqueida	es12
+traqueido	pt3
+traqueidos	es12
+traqueite	pt13
+traqueitis	es12
+traquenard	fr26
+traqueotomia	pt26 ca26 es13
+traquer	fr34
+traquet	fr26
+traqueteo	es26
+traquia	rmq4
+traquq	ckv4
+trar	no9 arn4 vec4
+trara	pt15
+traria	pt24
+trarigardi	eo35
+trarin	arn4
+trarit	rif3
+trariwe	arn4
+trariwtuwe	arn4
+trarne	it26
+trarou	tbc4
+trarre	it30
+tras	es54 pt38 ro36 cy35 gl35 cs28 pl27 ga22 sk17 tr14 zpq4 ca3 mzs3
+tras anteontem	pt3
+tras bambalinas	es12
+tras de par	ro3
+tras las rejas	es12
+tras lo cual	es12
+tras lo que	es12
+trasa	sk43 pl43 lt43 cs42 sr35 hr35 bs35 sv32 sl28 ro12
+trasa koncertowa	pl12
+trasa podrozy	pl3
+trasabil	ro12
+trasacco	it26
+trasacordar	gl35
+trasacordo	gl35
+trasamare	it12
+trasanteayer	es12
+trasanteontem	pt12
+trasantiel	ext4
+trasantier	es12
+trasantonte	gl35
+trasantontem	pt12
+trasate	ro24
+trasatura	ro24
+trasaturi	ro17
+trasaturile	ro16
+trasavno	rom3
+trasavo	gl22
+trasavoa	gl35
+trasbalsar	ca26
+trasbalsat	ca26
+trasbhealach	ga35
+trascarton	es3
+trascendeent	lmo4
+trascendencia	es26
+trascendental	es34
+trascendentale	it31
+trascendente	it30 mwl4
+trascender	es31
+trascendere	it28
+trasch	enm4
+trasciende	es23
+trascina	it25
+trascina e rilascia	it12
+trascinare	it36
+trascinari	scn4
+trascinata	it23
+trascinato	it26
+trascinnenti	scn4
+trascoloramento	it12
+trascorre	it24
+trascorrere	it39
+trascorsa	it24
+trascorse	it25
+trascorsi	it29
+trascorso	it42
+trascrission	pms4
+trascrittasi	it26
+trascrittasi inversa	it12
+trascrittoma	it12
+trascrittore	it26
+trascrivere	it29
+trascrizione	it38
+trascrizione inversa	it12
+trascurabile	it36
+trascurare	it35
+trascurataggine	it12
+trascuratezza	it28
+trascurato	it34
+trasdocka	sv26
+trasdonte	mwl4
+trasdontonte	mwl4
+trasduciri	scn3
+trasdurre	it12
+trasduttore	it26
+trase	lv43 cs34 sk33 ro29 sl27 pl20 id12 no12 nap4 idb3
+trasecolare	it26
+trasecolato	it12
+trasee	ro31
+traseele	ro25
+traseen	no21
+trasegar	es26
+traseira	pt39
+traseiras	pt25
+traseiro	pt38
+traseiros	pt25
+trasemar	io4
+trasen	cs3
+trasera	es40
+traseras	es23
+traseri	sro4
+trasero	es41
+traseros	es24
+traseru	ast4
+trases	lv35
+traseu	ro42
+traseul	ro34
+traseului	ro27
+trasferi	it10
+trasferibile	it26
+trasferimenti	it27
+trasferimento	it44
+trasferimento bancario	it12
+trasferimento delle tecnologie	it12
+trasferire	it40
+trasferirmi	it24
+trasferirsi	it38
+trasferisce	it27
+trasferita	it29
+trasferite	it24
+trasferiti	it29
+trasferito	it32
+trasferta	it30
+trasfheisteoir	ga35
+trasfigurazione	it30
+trasfondere	it26
+trasfondo	es35
+trasforma	it32
+trasformando	it27
+trasformano	it26
+trasformar	es26
+trasformare	it42
+trasformarse	es26
+trasformarsi	it38
+trasformata	it40
+trasformate	it24
+trasformati	it26
+trasformato	it32
+trasformatore	it30
+trasformazione	it34
+trasformazioni	it28
+trasformi	it24
+trasformo	it10
+trasfusione	it30
+trasg	gd4
+trasghleas	ga22
+trasghleasadh	ga22
+trasghneasach	ga22
+trasghneasachas	ga22
+trasgo	es26
+trasgredi	lij3 pms3
+trasgredire	it26
+trasgression	pms4
+trasgressione	it23
+trasgressivita	it13
+trash	en44 sq35 it27 de24 fr24 sv23 pt22 tl22 da22 ms21 no21
+trashe	sq22
+trashegim	sq22
+trashegimtar	sq22
+trashem	sq35
+trashi	sq35
+trashojar	es12
+trashumancia	es26
+trasi	lv31 sl27 jv4
+trasie	pl35
+trasiego	es26
+trasig	sv41
+trasiga	sv29
+trasigt	sv27
+trasimirce	ga35
+trasinscneach	ga35
+trasiri	scn3
+trasj	rmg4
+trask	en26 sv22
+traska	sv22
+traskalle	sv13
+traskavina	cs13
+traskavka	cs3
+traske	no26 da12
+trasked	sv13
+trasket	sv10
+traskig	sv3
+trasko	sv13
+traskonabb	sv3
+trasksangare	sv3
+traskutis	lt3
+traslacion	es16
+traslada	es26
+trasladada	es23
+trasladado	es29
+trasladados	es25
+trasladan	es23
+trasladar	es38 gl35 pt26 an4
+trasladaron	es25
+trasladarse	gl35 es26
+traslado	es42 gl35 pt28
+traslados	es23
+traslapar	es12
+traslaticio	es12
+traslato	it27
+traslatore	it26
+traslazione	it30
+traslev	sv13
+trasliterazion	fur4
+traslitriu	ga22
+traslitterare	it26
+traslitterazione	it26
+trasllada	ca29
+traslladada	ca23
+traslladar	ca45
+traslladar se	ca3
+traslladat	ca31
+traslladats	ca25
+traslladen	ca23
+trasllat	ca41
+traslocar	es12
+traslocare	it28
+traslocarsi	it12
+traslocasi	it12
+trasloco	it34
+trasloeiro	gl35
+traslucido	it26
+trasmallo	es26
+trasmarino	it12
+trasmessa	it29
+trasmesse	it26
+trasmessi	it27
+trasmesso	it33
+trasmette	it30
+trasmettendo	it23
+trasmettere	it42
+trasmettiri	scn3
+trasmettono	it26
+trasmhir	ga22
+trasmigrare	it26
+trasmil	gl35
+trasmision	vec4
+trasmissibile	it26
+trasmission	pms4
+trasmissione	it46
+trasmissione televisiva	it12
+trasmissioni	it30
+trasmittente	it27
+trasmundo	es26
+trasmutato	it26
+trasmutazione	it26
+trasna	gd4
+trasnada	gl35
+trasnamheadar	ga22
+trasnan	ga22
+trasnazziunali	scn4
+trasnenka	cs13
+trasnet	ro18
+trasnideri	sv13
+trasnitor	ro3
+trasnitt	sv13
+trasno	gl35
+trasnochada	es26
+trasnochado	es26
+trasnochador	es26
+trasnochar	es26
+trasnoitar	gl35
+trasognare	it12
+trasognato	it26
+trasoir	es3
+trasoje	lt32
+trasoritka	cs13
+trasos	lt33
+trasose	lt26
+trasou	sk26
+trasovisko	cs3
+traspalar	es12
+traspare	it23
+trasparent	pms4
+trasparente	it41
+trasparenti	it27
+trasparenza	it43
+trasparire	it32
+traspas	ca25
+traspasable	es12
+traspasadomanana	es3
+traspasando	es26
+traspasar	es32
+traspaso	es36 gl35
+traspassa	ca21
+traspassar	ca35
+traspassat	ca25
+traspatio	es26
+traspie	es13
+traspirare	it26
+traspirazione	it27
+traspire	pms3
+trasplantacion	es3
+trasplantament	ca25
+trasplantar	es26 ca26
+trasplante	es36
+trasponditore	it12
+trasporta	it25
+trasportare	it40
+trasportata	it23
+trasportati	it26
+trasportato	it37
+trasportatore	it29
+trasporti	it35
+trasporto	it47
+trasporto aereo	it12
+trasporto marittimo	it12
+trasporto pubblico	it12
+trasposicion	es13
+trasposizione	it34
+trasposone	it12
+trasprit	sv13
+trasproletariat	sv26
+traspuar	ca12
+traspuart	fur4
+traspurtari	scn4
+trasquir	an4
+trasrian	ga35
+trasrian coisithe	ga35
+trasrian siogach	ga22
+trass	no36 nn4
+trass persoon	gv4
+trassa	pms4 sc4 rif3
+trasse	de26
+trassel	sv32
+trassent	sv12
+trassera	sc3
+trasseri	sc3
+trassering	sv12
+trassig	no26 nn4
+trassla	sv28
+trassla sig	sv12
+trast	sv26 ca26 cs17 nn4 rmc4 ofs4
+trast se	cs3
+trasta	lv25 gd4 mga3
+trastabillar	es26
+trastabillear	es12
+trastada	es26 ast4
+trastavai	gl35
+traste	es31 pt29 sq22
+trasteo	es26
+traster	ca28
+trastero	es26
+trasterrar	es12
+trastevere	it25
+trasto	es26
+trastolpe	sv3
+trastomhas	ga35
+trastorn	ca39
+trastorn bipolar	ca12
+trastorn d'identitat de genere	ca3
+trastorn de comportament alimentari	ca12
+trastorn de l'alimentacio	ca3
+trastorn de la personalitat	ca12
+trastorn esquizoide de la personalitat	ca12
+trastorn mental	ca12
+trastorn paranoide de la personalitat	ca12
+trastorn per deficit d'atencio amb hiperactivitat	ca3
+trastorn per estres posttraumatic	ca3
+trastorn per ressentiment posttraumatic	ca3
+trastornado	es28
+trastornador	es12
+trastornar	es26 ca26
+trastornarse	es12
+trastorno	es39 gl35
+trastorno alimentario	es12
+trastorno alimenticio	es12
+trastorno bipolar	gl35 es12
+trastorno da personalidade	gl35
+trastorno de ansiedad	es12
+trastorno de ansiedad generalizada	es12
+trastorno de ansiedad social	es12
+trastorno de estres postraumatico	es3
+trastorno de identidad disociativo	es12
+trastorno de la conducta alimentaria	es12
+trastorno de la identidad sexual	es12
+trastorno de la personalidad	es12
+trastorno de panico	es3
+trastorno de personalidad	es12
+trastorno de personalidad fronteriza	es12
+trastorno de personalidad limitrofe	es3
+trastorno de personalidade esquizoide	gl35
+trastorno del espectro autista	es12
+trastorno del sueno	es3
+trastorno do espectro autista	gl35
+trastorno esquizoide de la personalidad	es12
+trastorno histrionico de la personalidad	es3
+trastorno limite de la personalidad	es3
+trastorno mental	es12
+trastorno obsesivo compulsivo	es3
+trastorno paranoide de la personalidad	es12
+trastorno por deficit de atencion con hiperactividad	es3
+trastorno por desfase	es12
+trastorno por estres postraumatico	es3
+trastornos	es39
+trastorns	ca29
+trastorns de la conducta alimentaria	ca3
+trastos	es29 ca22
+trastrabillar	es12
+trastrabillear	es12
+trastrocamiento linguistico	es3
+trastrocar	es12
+trastronado	es12
+trastsangare	sv3
+trastula	nap4
+trastularu	scn4
+trastullamento	it12
+trastullare	it26
+trastuzumab	es26
+trasu	cs32 sk29 lt17
+trasudar	es12
+trasudare	it26
+trasudor	es12
+trasuntar	es12
+trasunto	es26
+trasura	ro20
+trasvaiar	gl35
+trasvard	sv13
+trasvasar	es26
+trasvase de aguas	es12
+trasversale	it37
+trasversali	it23
+trasvestismo	es12
+trasvirar	gl35
+trasvolare	it26
+trasy	pl35 sk35 cs34
+traszka	pl26
+trat	de36 vi33 cs32 sk32 lld4 vo3
+trat "ban phai mang co the"	vi3
+trat banh	vi3
+trat bao than	vi3
+trat toa	vi3
+trata	es53 ro42 pt41 sl32 cs26 ga22 pms3
+trata de personas	es12
+trataa thii	phl3
+trataba	es34
+trataban	es26
+tratable	es26
+tratad	lmo4
+tratada	pt30 es26
+tratadas	pt27 es24
+tratado	es47 pt46 gl35 tl23
+tratado de paz	es12 pt12
+tratado fundador	es12
+tratados	es43 pt32
+tratain	frr3
+tratallu	sc4
+tratam	pt31 ro13
+tratamara	srn4
+tratamendu	eu35
+tratament	ro45 fur4 lld4 pms4
+tratament cu ventuze	ro12
+tratamente	ro29
+tratamentele	ro24
+tratamentist	ro12
+tratamento	pt49 gl35
+tratamento fitossanitario semente	pt3
+tratamentos	pt28
+tratamentul	ro36
+tratamentului	ro29
+tratamiento	es48
+tratamiento de textos	es12
+tratamiento medico	es3
+tratamiento preliminar	es12
+tratamiento termico	es3
+tratamientos	es30
+tratamientu	ast4
+tratamos	es29 pt23
+tratan	es34
+tratando	es37 pt30
+tratandose	es10
+tratante	pt26
+tratar	es49 pt48 gl35 ast4
+tratar de	es12
+tratar de no hundirse	es12
+tratar delicadamente	es12
+tratara	es27
+trataram	pt24
+trataran	es9
+tratare	ro26 es10
+tratarea	ro32
+trataremos	es23
+trataria	es11
+trataron	es29
+tratarse	es29
+tratas	es27
+tratase	es22
+tratat	ro44 lld4 fur3
+tratat de pace	ro12
+tratata	ro15
+tratate	ro32
+tratatele	ro26
+tratatelor	ro24
+tratati	ro15
+tratativa	es12
+tratative	ro33
+tratatu	eu35
+tratatul	ro32
+tratatului	ro30
+tratau	ast3
+trataur	egl3
+tratava	pt31
+tratavam	pt22
+trate	sk34 es32 pt29 cs18 mzs4
+trateaza	ro18
+tratem	pt24
+traten	de32 es28
+trates	es26
+trateze	ro27
+tratezi	ro24
+trath	sq35 ga22 gd3 sga3
+trath caithte	gd3
+trath da raibh	ga22
+trath lathaireach	gd3
+trath teachdail	gd3
+trathach	sga3
+trathaigthech	sga3
+trathail	gd3
+trathamail	sga3
+trathchlar	ga22
+trathnona	ga22
+trathnona maith agat	ga22
+trathuil	ga22
+trathulacht	ga22
+trati	cs38 sk34
+tratiach	sk27
+tratich	cs14
+tratin	rif3
+tratincica	sr3 hr3 bs3
+tratiti	sr12 hr12 bs12
+trato	es47 pt41 gl35 tl27 ceb4 bcl4 lad4
+trato hecho	es12
+trato respiratorio	pt3
+tratoer	hrx4
+trator	pt35 pms4 vec4
+tratorak	sr12 hr12 bs12
+tratores	pt24
+tratos	es28 pt26
+tratou	pt30
+tratra	mg35 ak4
+tratringal	pyu4
+tratry ny tsingerin taona	mg22
+tratsch	de29
+tratschen	de26
+tratschtante	de26
+tratt	sv27 lb4
+tratta	it43
+trattabile	it27
+trattamenti	it30
+trattamento	it47
+trattamento dei residui forestali	it12
+trattamento del silenzio	it12
+trattamento di fine rapporto m usually shortened to tfr	it12
+trattando	it26
+trattandosi	it27
+trattano	it29
+trattare	it44
+trattare in malo modo	it12
+trattarsi	it26
+trattasi	it25
+trattasse	it29
+trattat	mt35
+trattata	it29
+trattate	it28
+trattati	it35
+trattativa	it39 mt35
+trattative	it30
+trattato	it48
+trattato di varsavia	it12
+trattava	it33
+trattazione	it24
+tratte	it30
+tratteggio	it26
+trattenere	it38
+trattenere il fiato	it12
+trattenersi	it30
+trattenimento	it26
+tratteniri	scn3
+trattenuta	it24
+trattenuto	it27
+trattera	it10
+tratterebbe	it25
+tratti	it37 fi12
+trattien	stq3
+trattiene	it25
+trattino	it32
+trattis	sv12
+trattkantarell	sv26
+tratto	it48
+trattore	it34
+trattoria	it24
+trattorista	it26
+trattrici	it26
+tratuhin	tl25
+tratwa	pl26
+tratzn	bar4
+trau	vi35 ca32 no26 de25 nn4 src4 sc4
+trau nuoc	vi3
+trau rung	vi3
+traub	hrx4
+traube	de32
+trauben	de36
+traubenkartatsche	de3
+traubenlese	de26
+traubensaft	de26
+traubenzucker	de27
+traubo	eo22
+trauc	oc4
+trauce	lv22
+traucedams	lv3
+trauceja	lv12
+traucejam	lv3
+traucejoss	lv3
+traucejot	lv19
+traucejumi	lv20
+traucejumiem	lv21
+traucejums	lv18
+traucejumu	lv17
+traucejumus	lv16
+traucesana	lv3
+traucet	lv29
+trauceta	lv13
+traucets	lv18
+traud	nn4
+traudla	non3
+traudliga	non3
+traudr	non3
+traudur	is3
+traue	de28
+trauen	de41 lb4
+trauer	de41 hrx4 lb4
+traueranzeige	de26
+trauereg	lb4
+traueren	lb4
+trauerente	de12
+trauerfeier	de33
+trauerflor	de26
+trauerhalle	de26
+trauern	de35
+trauerrede	de26
+trauersang	de12
+trauerschnapper	de13
+trauerschwan	de26
+trauerseeschwalbe	de26
+trauerspiel	de23
+trauert	de23
+trauerweid	lb4
+trauerweide	de26
+traufe	de26
+traufeln	de13
+trauguen	oc4
+trauka	lt38 lv26
+trauke	lt15
+trauki	lv28
+traukia	lt35
+traukiantis	lt26
+traukiasi	lt29
+traukiem	lv27
+traukimo	lt26
+traukini	lt16
+traukiniai	lt28
+traukinio	lt31
+traukiniu	lt31
+traukinys	lt42
+traukos	lt32
+trauks	lv38 ltg4
+trauksme	lv38
+trauksmes	lv33
+trauksmi	lv29
+traukti	lt40
+trauktis	lt32
+trauku	lv32
+trauku mazgajama masina	lv3
+traukus	lv30
+traul	cy35
+trauler	ro12
+traulerist	ro12
+traulich	de26
+traum	de47
+trauma	id43 en41 it40 pt40 nl39 hu39 es38 de38 ca37 sr37 hr37 bs37 cs36 af35
+trauma cranien	fr3
+traumaattinen	fi30
+traumam	lv16
+trauman	sv23
+traumaperainen	fi13
+traumaperainen katkeruushairio	fi3
+traumaperainen stressihairio	fi3
+traumas	lv34 en28 pt25 es23
+traumatic	en38 ro31 ca16 ia4
+traumatica	ca8
+traumatican	sr3 hr3 bs3
+traumaticky	cs13
+traumatico	it34 gl22 es19 pt19
+traumatik	id12
+traumatique	fr34
+traumatis	id30
+traumatisch	nl29 de26
+traumatische	nl24
+traumatise	fr10
+traumatisiert	de23
+traumatisk	no36 da33 sv29 nn4
+traumatiske	no23
+traumatism	ro33
+traumatisme	fr37
+traumatisme cranien	fr3
+traumatisme cranio cerebral	fr3
+traumatismes	fr23
+traumatismo	gl35 pt32 es32
+traumatismo craneoencefalico	es3
+traumatismo cranioencefalico	pt3
+traumatizant	ro12
+traumato	eo22
+traumatyczny	pl26
+traumbild	de26
+traume	da33 ro25 no21 de21 nn4
+traumen	de30
+traumer	no27 da23 de19
+traumerei	de13
+traumerin	de13
+traumfanger	de13
+traumhaft	de25
+traumi	it26
+trauminet	bar4
+traumland	de26
+traummann	de28
+traumos	lt31
+traumplen	pdt4
+traumprinz	de26
+traumschloss	de26
+traumt	de14
+traumte	de10
+traumteam	de26
+traumu	lv30 lt16
+traumwandeln	de12
+traumwelt	de30
+traumwerk	de12
+traun	rgn3
+traunce	enm4
+traunsom	enm4
+traura	ca8
+traurar	io4
+traure	ca28
+traurem	ca22
+traurig	de46 no26
+traurige	de30
+traurige beruhmtheit	de3
+traurigen	de26
+trauriger	de25
+trauriges	de24
+traurigkeit	de35
+trauring	de26
+trauro	io4
+traus	ask4
+trausch	lb4
+trauschein	de26
+trausls	lv36
+traust	is45 no26 nn4
+trausta	is24
+traustason	is24
+trausti	is34
+trausts	is25
+traustur	is38
+traut	de29 tpi4
+traute	de24
+trautear	pt26
+trautt	non4
+trauung	de34
+trauzeuge	de26
+trauzeugin	de26
+trav	sv26 en26 da23 no22
+trava	sr42 hr42 bs42 sl38 pt38 cs27 sk27 sv26 ca26 izh4 oc4
+trava lingua	pt3
+trava linguas	pt3
+trava maiusculas	pt3
+travada	pt25
+travaddu	co4
+travadi	eo35
+travado	pt24
+travador	ca12
+travadostono	eo22
+travagghiari	scn4
+travagghiatu	scn4
+travagghiaturi	scn4
+travagghiu	scn4
+travaggio	lij4
+travagliadore	co4
+travaglio	it40
+travagliosamente	it12
+travagliu	co4
+travail	fr56 en25 frm4 fro4
+travail au noir	fr12
+travail d'interet general	fr3
+travail d'orfevre	fr3
+travail des enfants	fr12
+travail dissimule	fr3
+travail du sexe	fr12
+travail du sol	fr12
+travail force	fr3
+travail manuel	fr12
+travail profond du sol	fr12
+travail scolaire	fr12
+travail social	fr12
+travaillaient	fr26
+travaillais	fr24
+travaillait	fr30
+travaillant	fr31
+travaille	fr38
+travaillees	fr9
+travaillent	fr34
+travailler	fr50 fro4
+travailler au corps	fr12
+travailler comme un derate	fr3
+travailler comme un forcene	fr3
+travailler tard le soir	fr12
+travaillera	fr22
+travailles	fr26
+travailleur	fr39
+travailleur agricole	fr12
+travailleur du savoir	fr12
+travailleur du sexe	fr12
+travailleur etranger	fr3
+travailleur immigre	fr3
+travailleur independant	fr3
+travailleur invite	fr3
+travailleur paysan	fr12
+travailleur saisonnier	fr12
+travailleur social	fr12
+travailleurs	fr36
+travailleuse	fr30
+travailleuse etrangere	fr3
+travailleuse immigree	fr3
+travailleuse invitee	fr3
+travailleuse sociale	fr12
+travailleuses	fr22
+travailleux	nrf4
+travaillez	fr25
+travailli	nrf4
+travailliste	fr22
+travaillons	fr27
+travaillos	fro4
+travailous	enm4
+travaioni	sc4
+travaj	pms4
+travaje	pms3
+travajeur	pms4
+travajo	lad4
+travaliar	ia4
+travalicare	it26
+travallengua	ca12
+travamento	pt26
+travanca	pt26
+travanj	sr36 hr36 bs36
+travanjski	sr12 hr12 bs12
+travao	pt14
+travao de mao	pt3
+travar	pt38 ca26 lad4
+travaron	vo3
+travas	nrf4
+travasare	it26
+travasi di acque	it12
+travaso	it28
+travata	izh4
+travaux	fr41
+travaux agricoles	fr12
+travaux communautaires	fr12
+travaux forces	fr3
+travaux pratiques	fr12
+travay	gcr4 ht4 mfe4
+travaye	crs4 ht3
+travaye nan tout peyi, ini	ht3
+trave	pt36 it34 sl30 cs16 sk14 frm4
+trave de equilibrio	pt3
+trave di equilibrio	it12
+traveco	pt26
+travees	fr9
+traveillie	frm3
+traveir	vls4
+travejamento	pt26
+travel	en50 no39 id34 ms32 tl32 ro30 ta30 el29 is29 cs29 da28 hu27 bg27 nl27
+traveler	en36 id25 tl24
+traveling	en43 id29 an4
+traveller's cheque	it12
+travelling	en42 id26 ms21
+travelo	es26 fr26
+travelt	no26
+traven	sv22
+traveni	cs24
+travenie	sk22
+travenina	cs13
+travers	fr41 tr31 en31 vi21 oc3
+traversa	it34 ro27
+traversait	fr22
+traversant	fr27
+traversar	oc4 vec4
+traversare	ro32 it26
+traversarea	ro27
+traversat	ro28
+traversata	it34
+traverse	fr42 en34 de26
+traverseaza	ro17
+traversee	fr27 nrf3
+traversees	fr10
+traversent	fr27
+traverser	fr42 fro4
+traverses	en27 fr22
+traverseze	ro25
+traversin	fr26
+traverso	it36 io4 vec4
+traverssi	fi12
+traverten	tr30
+traverti	ca13
+travertiini	fi26
+travertijn	nl26
+travertijnsteen	nl12
+travertin	fr26 de26 sv26 ro12
+travertino	eo35 it31 es26 pt26
+traves	ca42 es31
+travesa	gl35
+travesano	es14
+travesar	es26 ast4
+traveseiro	gl35
+travesia	es24
+travesia primeriza	es3
+travessa	ca42 pt34
+travessant	ca28
+travessao	pt16
+travessar	ca42
+travessat	ca26
+travesseiro	pt37
+travessen	ca24
+travesser	ca31
+travessera	ca24
+travesses	ca21
+travessia	pt27 ca25
+travesso	pt28
+travessura	pt26
+travessuras	pt29
+travessuras ou gostosuras	pt12
+travesti	tr38 pt35 es32 fr31 gl22 id12
+travestido	es26 pt26
+travestie	nl26
+travestiet	nl32
+travestilik	tr12
+travestimento	it31
+travestir	pt26
+travestirsi	it26
+travestis	pt25
+travestism	ro12
+travestisme	fr26
+travestismo	gl35 es26 pt26
+travestissement	fr26
+travestiti	it24
+travestitismo	it26
+travestito	it34
+travesura	es30
+travesuras	es32
+travetto	it26
+travi	sl28 it25 cs19 sk15
+traviaceho	sk13
+travici soustava	cs3
+travici trakt	cs3
+travida	vep4
+travidebla	eo35
+traviesa	es31
+travieso	es32
+travil	cs14 sk14
+travili	sk12
+travim	cs13 sk12
+travindzel'l'	vep3
+travintri	eo35
+travis	en40 is28 da27 pt26 sk26 tr26 ro26 hu26 id25 ms25 fi25 fr25 it24 nl24
+travisare	it26
+travit	cs29 sk28
+travivebla	eo35
+travivi	eo35
+travl	da41
+travle	no25 da24
+travlhed	da25
+travlt	da36
+travma	tr40 az35 uz35 sl32
+travma sonrasi stres bozuklugu	tr3
+travmatik	tr25
+travme	sl25
+travnaty	cs15
+travnik	sl39 cs26 sk25
+travnike	sl25
+travniki	sl28
+travnikih	sl28
+travnikov	sl27
+travniku	sl26 cs15 sk12
+travnjak	sr36 hr36 bs36
+travo	sl30
+travolgente	it23
+travolgere	it30
+travolta	en28 it23
+travolto	it25
+travon	gl22
+travou	pt24
+travova zelena	cs3
+travu	cs18 sk16 zdj4
+travuarda	fur3
+travullu	sc4
+travy	cs17 sk17
+traw	cy35
+trawa	pl36 arn4 hsb4
+trawa morska	pl12
+trawe	pl13
+trawersowac	pl3
+trawertyn	pl26
+trawfforch	cy35
+trawiad ar y galon	cy35
+trawiadol	cy35
+trawiasty	pl26
+trawic	pl13
+trawie	pl28
+trawienie	pl29
+trawieniec	pl12
+trawig	de12
+trawka	pl26
+trawler	en27 de26 pl26 nl26 cs26 da12 csb4
+trawma	ku35 tl12
+trawn	bsa4
+trawnik	pl36 hsb4
+traws	cy22
+trawsatebwr	cy35
+trawsblannu	cy35
+trawsleoli	cy35
+trawslythrennu	cy35
+trawsnewid	cy35
+trawsnewidiad gwedd	cy35
+trawsnewidiol	cy35
+trawsnewidydd	cy35
+trawsosod	cy35
+trawsrywedd	cy35
+trawsryweddol	cy35
+trawsrywioldeb	cy35
+trawst	cy35
+trawstoriad	cy35
+trawstorri	cy35
+trawswch	cy35
+trawy	pl28
+trax	fr26 en25
+traxe	gl35
+traxe de bano	gl22
+traxebanu	ast3
+traxectoria	gl35
+traxedia	gl35
+traxico	gl22
+traxicomedia	gl35
+traxin	ast3
+traxt	rif4
+tray	en38 vi15 ckv4 ovd3 fpe3
+traya	zdj4
+trayaama	phl3
+trayanggol	ceb4
+trayanggulo	ceb4 war4
+traydor	tl24
+trayecto	es39
+trayectoria	es42
+trayek	id34
+trayektoriya	az35
+trayendo	es26
+trayengko	arn4
+trayer	an4 ast4
+trayeuse	fr26
+trayken	arn4
+traynta	ceb4
+trayntay dos	ceb4
+trayntay kwatro	ceb4
+trayntay nuybe	ceb4
+trayntay sayis	ceb4
+trayntay singko	ceb4
+trayntay siyete	ceb4
+trayntay tres	ceb4
+trayntay uno	ceb4
+trayon	fr26
+traysikad	ceb4
+traysikel	tl36 laa4
+traytour	kw4 enm4
+traytoures	kw4
+traytray ko	arn4
+traz	pt39 prn3
+traza	es35 gl35 ast4
+trazabilidad	es26
+trazado	es38
+trazador	es26
+trazar	gl35 es25
+traze	pt11 wa4
+trazem	pt31
+trazemos	pt25
+trazen	sr19 hr19 bs19
+trazendo	pt33
+trazer	pt49
+trazer a luz	pt3
+trazer a luz do dia	pt3
+trazi se izvor	sr3 hr3 bs3
+trazia	pt28
+traziam	pt24
+trazida	pt26
+trazidas	pt25
+trazido	pt29
+trazidos	pt26
+trazilac azila	sr3 hr3 bs3
+trazilica	sr3 hr3 bs3
+trazilo	sr21 hr21 bs21
+trazione	it38
+trazione alla sbarra	it12
+trazire	sq22
+traziti	sr34 hr34 bs34
+trazo	gl35 es33
+trazo m distintivo	gl35
+trazodona	es26
+trazoj	sq35
+trazos	es22
+trazumar	es12
+təɯ³²kɪn²⁴	zyg4
+zsylac	pl13
+zsynchronizowac	pl13
+ɔsram	ak4
+ɲi₅₃	buh4
+ɲi₅₅	bfc4
+ʑɔm²	zng4
+ʔɨwɨ	nsq4
+ʔɨwːɨ	skd4
+ετυμηγορια	el34
+ετυμο	el12
+ετυμολογια	el34 grc4
+ετυμος	grc4
+ετυχε	el31
+μοζαμβικη	el12
+υερσεη	el12
+вии	mn35 bg23
+вииде	uk39
+вииду	uk25
+виидуть	uk28
+вииз	vot4
+виилгитэнэӈ	ckt4
+виилка	dlg4
+виин	ckt4
+вииняток	uk12
+виити	uk48
+виити з себе	uk12
+виити заміж	uk12
+виишла	uk38
+виишли	uk37
+виишло	uk37
+виишов	uk40
+виияфтомс	mdf4
+жожагӏате	inh4
+жәҩанԥшҭәала	ab4
+исе	rue4
+исекне нос	mk12
+иселени	mk25
+иселеник	mk28
+иселеници	mk26
+иселениците	mk25
+иселеничка	mk26
+иселиле	mk28
+иселити	sr12
+иселување	mk40
+иселувањето	mk25
+исем	ba4 tt4
+исемендәге	tt4
+исемлек	ba4 tt4
+исен	tg35
+исенгар	tg35
+исенкор	tg35
+исень	myv4
+исече	mk33
+исечени	mk25
+исељавати	sr12
+исељеник	sr12
+исељеница	sr12
+исељеништво	sr12
+исељење	sr12
+исећи	sr12
+куҷо	tg35
+отэр	ady4
+отэшху	ady4
+рэберны	be35
+рэбус	be35
+сaмахсен кeнеки	cv4
+сaмса	cv4
+сaмҳәӆта	kca4
+тшы	abq4
+тшыг	koi4 kpv4
+тшыглун	kpv4
+тшыгъялом	kpv4
+тшыгьялом	koi4
+тшын	koi4 kpv4
+тшыхӏвра	abq4
+ф'ючерс	uk26
+ф'ючерснии контракт	uk12
+хељда	sr12
+хә	dng4
+ці	uk58 be35 rue4
+чиј	mk37
+чија	mk39
+чијашто	mk27
+чијшто	mk26
+щумуртқа	clw4
+юл	ba4 cv4 mhr4 chm4 rue4 tt4
+үидүк барак	ky35
+բոինգ	hy35
+հօտ	xcl4
+ռոբերտ	hy35
+ռոբին հուդ	hy35
+ռոբոտ	hy35
+վճռական	hy35
+վճռել	hy35
+վճռեմ	xcl4
+ֆտոր	hy35
+חנעוודיק	yi4
+כצנלסון	he29
+לטהר	he28
+מכדור	he27
+מכדי	he32
+פפאיה	he26
+רעש	he45
+רעש אדמה	he12
+רעש וצלצולים	he12
+רעש לבן	he12
+רעשט	yi4
+רעשים	he26
+רעשן	he26
+שהם	he58
+ادۄے	ks4
+جبس	ar28 apc4
+جبسين	ar12
+جهيدن	fa12
+جهيز	fa12
+جهيزيه	fa36
+جهيل	pst4 fa-AF4
+جهيم	ar26
+دېو	ps35
+دېوال	ps35 pst4
+دېوناگري	ps35
+سگي	fa26 ur24
+شجيره	ar28
+شجيع	arz4
+صمغ	ar30 fa22 arz4 acw4 ajp4
+صمغ الكثيراء	ar12
+صمغ عربي	ar12 fa12
+صمغگيري	fa12
+طوع	ar29
+طوعا	ar36
+طوعا او قسرا	ar12
+طوعا او كرها	ar12
+غصه	ar32 fa30
+كسطرح	ur20
+كٹي	ur29
+كٹيا	ur12
+للقاء	ar31
+للقاعده	ar26
+للقانون	ar34
+للقبض	ar28
+للقبول	ar26
+للقتال	ar33
+للقتل	ar30
+للقدس	ar26
+للقراءه	ar28
+للقرار	ar26
+للقران	ar29
+للقسم	ar26
+للقصه	ar26
+للقضاء	ar33
+للقضيه	ar28
+للقطاع	ar27
+للقلب	ar28
+للقلق	ar31
+للقمر	ar26
+للقمه	ar26
+للقناه	ar26
+للقوات	ar35
+للقوانين	ar27
+للقوه	ar28
+للقوي	ar26
+للقياده	ar28
+للقيام	ar36
+لږ	ps35
+ناڭ	ug35
+نبت	ar32
+نبت وردان امريكيه	ar12
+نبتعد	ar26
+نبته	ar37
+نبته الحمل التتاريه	ar12
+نبتون	ar31 ary4
+نبتوني	ar12
+نبتونيوم	ar12
+نهفتن	fa12
+نهفته	fa41
+نهفتگي	fa12
+نهفه	apc4
+ود صنين	shi4
+يخبازي	fa12
+يخبر	ar29
+يخبرك	ar31
+يخبرنا	ar30
+يخبرني	ar26
+يخبندان	fa38
+چتوڻ	sd35
+گرج	ur39
+گرجا	ur39 pa35
+گرجاگھر	ur21
+گرجستان	fa43 ur12
+گرجستاني	fa12
+گرجستون	mzn4
+گرجنا	phr4
+گرجه	fay4
+گرجي	fa36
+گرجے	ur22
+ہكہ	ush4
+މޫޑަނީ	dv4
+ސަން މަރީނޯ	dv4
+ސަންދިޔަ	dv4
+ސަންތި ހެލީނާ	dv4
+ސަންތި ކިޓަސް އަދި ނޭވީސް	dv4
+ސަންތި ވިސެންޓޭ އަދި ގުރެނާޑީން	dv4
+ސަންތި ލޫސިއާ	dv4
+ސަންސްކްރިއްތް	dv4
+अभी	hi58 bho4
+अभीनेत्री	mr35
+अभीष्ट	hi31
+आईं	hi30
+इरिट्रिया	hi12
+इरिथ्रोमाइसिन	hi12
+इरिथ्रोसाइट्स	hi12
+एकिडना	hi12
+कॅसिनो	mr35
+कॅसेट	mr35
+कॅस्टेलन	mr35
+कॅस्पियन समुद्र	mr35
+गंतव्य	hi37
+चखमा़	klr4
+थाङ्‍सुवा	ybh4
+फु	klr4
+भूरा	hi36
+भूरा बौना तारा	hi12
+भूरा भालू	hi12
+भूराजनीति	hi12
+भूरि	hi22
+भूरी	hi26
+भूरे	hi29
+भूरे रंग की समुद्रीय सीपी	hi12
+भूर्ज	sa4
+रयाजान	hi12
+लूइस	mr35
+ধুর	bn28
+নফিস	bn12
+ফেম	bn24
+বুইড়া	bn26
+সৃষ্ট	bn36
+সৃষ্টি	bn55
+সৃষ্টিকর্তা	bn32
+সৃষ্টিকর্তার	bn30
+সৃষ্টিকারী	bn31
+সৃষ্টিতে	bn30
+সৃষ্টির	bn38
+সৃষ্টিশীল	bn27
+সোজা	bn47
+সোজাসুজি	bn24
+ਉਜ਼ਬੇਕਿਸਤਾਨ	pa35
+ਡੈਕਸਟ੍ਰੋਮੇਥੋਰਫਨ	pa35
+ਪਾਠ	pa35
+ਪਾਠੀ	pa35
+ਰਿਸਣਾ	pa35
+ਰਿਸ਼ਤੇਦਾਰ	pa35
+ਰਿਸ਼ਵਤ	pa35
+ਰਿਸ਼ੀ	pa35
+ਰਿਸਾਲਾ	pa35
+ઘણું	gu35
+છેકણી	gu35
+પાસપોર્ટ	gu35
+પાસબુક	gu35
+પાસાં	gu35
+પાસું	gu35
+પાસ્ખા	gu35
+વિધર્મ	gu35
+વિધર્મી	gu35
+વિધવા	gu35
+વિધાયક	gu35
+વિધુર	gu35
+କାରଣ	or4
+କାରାକୋରମ	or4
+କାରିବିଆନ୍	or4
+କାର୍	or4
+ଚାଇନା	or4
+ଚାଇନୀଜ୍	or4
+ଜୁଆଙ୍ଗ	or4
+ମୌଳିକ	or4
+ସବ୍ୟସାଚୀ	or4
+ஒபாமா	ta33
+கடறு	ta12
+கடற்	ta29
+கடற்கன்னி	ta12
+கடற்கரை	ta47
+கடற்கரைக்கு	ta28
+கடற்கரைப்	ta28
+கடற்கரையில்	ta35
+கடற்கரையை	ta27
+கடற்குதிரை	ta12
+கடற்கொள்ளை	ta12
+கடற்கொள்ளைக்காரன்	ta12
+கடற்கொள்ளையன்	ta12
+கடற்கோள்	ta12
+கடற்பசு	ta12
+கடற்படை	ta46
+கடற்படைத்	ta26
+கடற்படையினர்	ta32
+கடற்படையின்	ta29
+கடற்பரப்பில்	ta27
+கடற்பாசி	ta12
+சாடு	ta12
+சாட்	ta40
+சாட் ஏரி	ta12
+சாட்சி	ta45
+சாட்சிகள்	ta29
+சாட்சியாக	ta28
+சாட்டப்பட்ட	ta28
+சாட்டி	ta27
+சாட்டினார்	ta28
+சாட்டை	ta36
+అమ్	kfb4
+అమ్ద	kfb4
+అమ్మ	te35
+అమ్మకము	te35
+అమ్మమ్మ	te35
+అమ్మాయి	te35
+అమ్మీటరు	te35
+అమ్ము	te35
+అమ్మోనియం క్లోరైడు	te35
+అమ్మోనియం సల్ఫేటు	te35
+చాషము	te35
+శుభ ప్రయాణం	te35
+శుభరాత్రి	te35
+శుభవార్త	te35
+శుభాకాంక్షలు	te35
+శుభోదయం	te35
+శుభ్రం చేయు	te35
+శుభ్రము	te35
+ಪಿಕೋಮೀಟರ್‌ಗಳು	kn35
+ಹೆಂಗಸು	kn35
+ಹೆಂಡತಿ	kn35
+തമോഗർത്തം	ml35
+തമോദ്വാരം	ml35
+താക്കീത്	ml35
+താക്കോല്	ml35
+താക്കോൽ	ml35
+ദൈർഘ്യം	ml35
+രംഗം	ml35
+രംഗകല	ml35
+ซะโด	th35
+ปัจจัย	th35
+ปัจจัยการถอดรหัส	th35
+ปัจจัยการผลิต	th35
+ปัจจัยการเจริญเติบโต	th35
+ปัจจัยภาพ	th35
+ปัจจัยร่วม	th35
+ปัจจัยสิ่งแวดล้อม	th35
+ปัจจัยโน้มเอียง	th35
+ปัจจุบัน	th35
+ปัจฉบท	th35
+ปัจฉิม	th35
+ปัจฉิมบท	th35
+ปัจฉิมลิขิต	th35
+ปัจเจกนิยม	th35
+พี่	th35
+พี่ชาย	th35
+พี่น้อง	th35
+พี่บ่าว	sou4
+พี่สาว	th35
+พี่เลี้ยง	th35
+รถจักร	th35
+เสฉวน	th35
+ທຳງານ	lo35
+ເສມ	lo35
+ཕ་གླང	bo35
+ཝང	bo35
+འགེབ	xsr4
+འགེབས	bo35
+འགེབས་སྲུང་ཡོ་ཆས	bo35
+སེམ་ཅན	xkz4
+སེམས	bo35
+སེམས་གསོ	bo35
+སེམས་ཅན	bo35 dz4
+སེམས་ཅན་དམྱལ་བ	bo35
+སེམས་ཅན།	bo35
+སེམས་ནད	dz4
+སེམས་པ	bo35
+སེམས་པ་ཤོར	bo35
+སེམས་ཤུགས	bo35
+སེམས་ཤོར	bo35
+ဂျနီဗာမြို့	my35
+ဗလဝ	my35
+သံ	my35 ksw4
+ၵျၢပ်ႈ	shn4
+ၵျၢမ်းမႂ်ႇ	shn4
+ၵျၢမ်းၵဝ်ႇ	shn4
+ၵျၢမ်ႇမႃႇ	shn4
+ოჭუმე	lzz4
+უ ო	ka35
+უ ოდ	ka35
+ሕሱር	ti4
+ሕንዚዝ	ti4
+ራይን ወንዝ	am35
+ራይንላንት	am35
+ሸለመ	am35
+ቸኮላታ	am35
+ንቅሳት	am35
+የልኬት ስርዓት	am35
+ᒥᒋᓯᐤ	cr4
+ចងចាំ	km35
+ចន្ទ	km35
+ចន្ទរង្សី	km35
+ចន្ទា	km35
+ចន្ទាភា	km35
+ចន្ទាស	km35
+ចន្ទាស់	km35
+ចន្ទិមា	km35
+ចន្ទ្រ	km35
+ចន្ទ្ររស្មី	km35
+ចន្ទ្រា	km35
+ចន្លុះ	km35
+ចន្លោះ	km35
+ធំឡើង	km35
+វាចា	okz4
+វាចិក	km35
+ᠯᠣᡴᡩᠣᡥᠣᠨ	mnc4
+ᠰᡳᠪᡝ	mnc4
+ᠰᡳᠪᡝ ᡠᡴᠰᡠᡵᠠ	mnc4
+ᠰᡳᠪᡝ ᡤᡳᠰᡠᠨ	mnc4
+ᠰᡳᠪᡳᡵ	mnc4
+ᡝᡨᡝ᠋ᠮᠪᡳ	mnc4
+ᡝᡨᡝᠮᠪᡳ	mnc4
+ᥛᥭᥳ	tdd4
+ᥝᥣ	tdd4
+ᮠᮞᮩᮕ᮪	su4
+ⴰⵣⵓⵍ	tzm4
+しーぐ	ryu4
+すったもんだ	ja26
+アミド	ja26
+エアコン	ja41
+エアコン 冷房	ja12
+エアコンディショナー	ja26
+エアコンプレッサー	ja26
+カウンセラー	ja36
+カウンタ	ja28
+カウンター	ja41
+カウンティング	ja26
+カウントダウン	ja37
+シトシン	ja26
+トラフィッキング	ja12
+トラフィック	ja32
+トラフズク	ja26
+ビット	ja43
+ビット レート	ja12
+ビットコイン	ja12
+ビットマップ	ja12
+ビットレート	ja12
+フロックス	ja26
+フロッピー	ja27
+フロッピーディスク	ja26
+フロッピーディスクドライブ	ja12
+ベルボトム	ja12
+ベルボーイ	ja12
+ベンチ	ja40
+ベンチプレス	ja12
+ベンチマーク	ja30
+ベンチャー	ja36
+ベンチャーキャピタル	ja12
+ベンチレーター	ja26
+マルコ	ja37
+マルコによる福音書	ja12
+マルコフ連鎖	ja12
+マルコフ過程	ja12
+䆟	yue35
+七十年代	ja12
+中古英語	yue35
+仄声	ja12
+住家婆	yue35
+信陽	yue35 ja12
+假設	yue35
+冓	yue35 hak35 ja12 ko12
+出版社	ja12
+前斜角筋	ja12
+卓上	ja32
+史籍	ja26
+喐	yue35
+地獄への道は善意で舗装されている	ja12
+失望	ja38
+妍	yue35 hak35 ja26 ko12 vi12
+姮娥	ja12
+安眠	ja31
+平塚	ja34
+後者	ja41
+悔悟	ja26
+憇	yue35 hak35
+插座	yue35
+斄	yue35
+文法違反	ja12
+樹杪子	gan4
+渋面	ja12
+潜在能力	ja12
+炭疽症	ja12
+煻	yue35 hak35
+熟慮	ja28
+用心深い	ja26
+男児	ja37
+異名	ja32
+畸	yue35 hak35
+真人騷	yue35
+絲	yue35 wuu35 hak35 ja26 ko12 vi12
+腯	yue35 hak35
+蛋殼	yue35
+豪商	ja26
+赦	yue35 hak35 ja26
+逃亡者	ja12
+酣	yue35 hak35
+镠	yue35
+集合型風力発電所	ja12
+飲勝	yue35
+饝	yue35
+鬆獅犬	yue35
+鹿嶋	ja27
+ꅗ	ii4
+ꭶꮜꮄꮎ	chr4
+ꯊꯋꯥꯟ	mni4
+겨울철	ko34
+공정사	ko12
+공증인	ko12
+괴로움	ko35
+그거	ko52
+길동무	ko12
+대한제국	ko21
+동포	ko38
+두터비	ko12
+듀ᇰ	okm4
+마운트	ko27
+부족하다	ko12
+북서부	ko22
+분까이	ko12
+사라고사	ko12
+선임	ko44
+소젖	ko12
+스미스	ko41
+시장	ko52
+아쉬워	ko24
+아트리움	ko12
+야구공	ko12
+예심	ko12
+오십견	ko12
+우계	ko12
+유일무이하다	ko12
+이상민	ko22
+인건비	ko34
+전문직	ko22
+쿵후	ko12
+터틀넥	ko12
+해방자	ko12
+해벽	ko12
+형수	ko34
+𐄏	omn4 gmy4
+𐍉𐍃𐌰𐌽𐌽𐌰	got4
+𑀟𑀸𑀇𑀡𑀻	pra4
+𑂣𑂩	mag4
+𒃷	sux4
+𗂻	txg4
+𗒸	txg4
+𘒬	txg4

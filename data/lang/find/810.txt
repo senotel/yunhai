@@ -1,0 +1,3081 @@
+'o'	inz3
+'o'o	haw3
+'o'odham	ood4
+'o'ohana	ood4
+'o'ohona	ood4
+'o'ol	ami4
+'o'ole'a	haw3
+'o'opa	haw3
+'o'wow	inz3
+adɔdɪ	gwx4
+adɔkɔdɔkɔdeɛ	ak4
+adɔma	ak4
+adɔrɔ	dyu4
+adɔvi	fon4 guw4
+aɲa	xtc4
+aɲan	orh4
+de 'n t ainm a tha oirbh	gd3
+de 'n t ainm a tha ort	gd3
+de ... enca	ca3
+de a a z	pt12 fr3
+de a baba oarba	ro3
+de a coudre	fr3
+de a lungul	ro3
+de a pie	es12
+de a v ati ascunselea	ro3
+de aad	ksh3
+de abajo	es12
+de abia	ro12
+de aca para aculla	es3
+de aca para alla	es3
+de accu opladen	nl12
+de aceeasi categorie	ro3
+de aceiro inoxidabel	gl22
+de acero inoxidable	es12
+de acord	ro12
+de acordo	gl35 pt12
+de acordo com	pt12
+de acuerdo	es12
+de acuerdo con	es12
+de acum incolo	ro3
+de aderton	sv12
+de affrica	cy35
+de afwas doen	nl12
+de agora em diante	pt12
+de ahi	es3
+de ahi que	es3
+de ahora	es12
+de ahora en adelante	es12
+de ahora para ahorita	es12
+de air thalamh	gd3
+de ajuns	ro12
+de ajuste	es12
+de akodro	lad4
+de alfebeijnkoss	ksh3
+de algum jeito	pt12
+de alguma forma	pt12
+de alguma maneira	pt12
+de algun modo	es3
+de alguna manera	es12
+de alkiler	tl3
+de alliancefrie landes bevaegelse	da3
+de allierede	da12
+de altura	es12
+de america	cy35
+de amerikanske jomfruoer	da3
+de amerikanske jomfruoyene	no3
+de amerikanske jomfruoyer	no3
+de ammarrikahnesche juffer enselle	ksh3
+de an	vi3
+de an diofar	gd3
+de anadido	es3
+de andes	nl12
+de anglo normandiske oer	da3
+de angulo ancho	es3
+de ani de zile	ro12
+de anteman	gl22
+de antemano	es12
+de antemao	pt3
+de anteontem	pt12
+de antigua estampa	es12
+de aquellos polvos, estos lodos	es12
+de aqui en adelante	es3
+de aqui para ali	gl22
+de aqui para alla	es3
+de aqui para alli	es3
+de araque	pt12
+de arriba abajo	es12
+de asemenea	ro12
+de asia	cy35
+de atlan	ga22
+de atras	es3
+de atunci	ro12
+de atunci cand	ro3
+de atunci incoace	ro3
+de audio	es12
+de aupa	es3
+de aur	ro12
+de auro	ia4
+de awstralia	cy35
+de ayuda	es12
+de b	khv3
+de ba dat da	vi3
+de bahamas	ksh4
+de baja estofa	es12
+de bajon	es3
+de bajos recursos	es12
+de balde	gl35 es12
+de baldre	ast4
+de bandeja	pt12
+de bando	ist4
+de bao	vi3
+de barein	fy4
+de barlavento	pt12
+de barlovento	es12
+de barriga cheia	pt12
+de bas en haut	fr12
+de base	es12 ca12
+de batterij opladen	nl12
+de baza	ro3
+de be	vi3 gin3
+de be de	vi3
+de bermudas	ksh4
+de bestreta	ca12
+de bharr	ga35
+de bhreis ar	ga35
+de bhri go	ga22
+de bhur mbeatha	ga22
+de bi	ddo3
+de bird	nl12
+de bloemetjes buiten zetten	nl12
+de bo gusto	gl35
+de boa	pt12
+de boa vontade	pt12
+de boas intencoes esta cheio o inferno	pt3
+de boas intencoes esta o inferno cheio	pt3
+de boas intencoes o inferno esta cheio	pt3
+de bobeira	pt12
+de boca en boca	es12
+de bom grado	pt12
+de bon augure	fr12
+de bon coeur	fr3
+de bon gout	fr3
+de bon grat	ca12
+de bon gre	fr3
+de bon gust	ca12
+de bon matin	fr12
+de bonne foi	fr12
+de bonne heure	fr12
+de bonne humeur	fr12
+de borla	pt12
+de bosj	li3
+de bosk	fy4
+de bosnie herzegovine	fr3
+de bote	tl3
+de bote y voleo	es12
+de botelya	tl3
+de bouche	fr12
+de bouon tchoeu	nrf3
+de bout en bout	fr12
+de boutique	es12
+de braak	nl12
+de brettesche juffer enselle	ksh3
+de britiske jomfruoer	da3
+de britiske jomfruoyene	no3
+de britiske oyer	no3
+de broek aanhebben	nl12
+de broma	es12
+de bruces	es12
+de brucos	pt3
+de bruzos	gl35
+de buen corazon	es3
+de buen grado	es12
+de buen parecer	es12
+de buen ver	es12
+de buena cepa	es12
+de buena educacion	es3
+de buena fe	es12
+de buena gana	es12
+de buena voluntad	es12
+de buenas a primeras	es12
+de buenas costumbres	es12
+de buenos modales	es12
+de bunavoie	ro3
+de bung	vi3
+de bursada	ca12
+de but en blanc	fr12
+de bute	es12
+de buten	es12
+de buurt	nl12
+de buvee ensel	ksh3
+de buze	sg3
+de ca met	vi3
+de cabeca para baixo	pt3
+de cabeza	es12
+de cabo a cabo	es12
+de cabo a rabo	es12 pt12
+de cac	vi3
+de cacat	ro3
+de calidad	es12
+de calidade	gl35
+de calle	es12
+de calquera maneira	gl35
+de calquera xeito	gl35
+de cami	ca3
+de cand	ro3
+de cao	vi3
+de cap	ca12 vi3
+de cap i de nou	ca12
+de cap manera	ca12
+de capa caida	es3
+de capital intensivo	pt12
+de carteirinha	pt12
+de casi no se muere nadie	es12
+de casualidad	es12
+de catre	ro3
+de ce	ro12
+de ce fait	fr12
+de ce pas	fr12
+de ceadaoin	ga22
+de ceca en meca	es12
+de cette facon	fr3
+de charybde en scylla	fr12
+de che	vi3
+de che thu ba	vi3
+de chemis	es3
+de chicha y nabo	es12
+de chichinabo	es12
+de chill	es12
+de chiripa	es12
+de chiu	vi3
+de cho	vi3
+de cho fad 's	gd3
+de chocolat	fr12
+de chocolate	es12
+de choir	ga22
+de chois	ga35
+de choix	fr12
+de chui	vi3
+de ciento a viento	es12
+de ciento en viento	es12
+de cierto	es12
+de ciocolata	ro3
+de civil	es12
+de clase alta	es12
+de classe internationale	fr12
+de classe mondiale	fr12
+de clown uithangen	nl12
+de coeur	fr3
+de coll blanc	ca12
+de colo colo	ro12
+de colo pana colo	ro3
+de color	es12
+de color khaki	ia4
+de color xocolata	ca12
+de compte a demi	fr3
+de comunidad	es12
+de confiance	fr12
+de confianza	es12
+de confrontatie aangaan met	nl12
+de contado	es12
+de continuo	es12
+de cop	ca12
+de cop i volta	ca12
+de cor	gl35 pt12
+de coracao	pt3
+de coracao mole	pt3
+de corazon	es3
+de corea	cy35
+de correguda	ca12
+de corrido	es12
+de corta duracion	es3
+de costadillo	es12
+de costado	es12
+de costas	gl35
+de costuma	oc4
+de costumbre	es12
+de cote	fr3
+de couleur	fr12
+de couteume	nrf4
+de coutume	fr12
+de cu	vi3
+de cualquier forma	es12
+de cualquier manera	es12
+de cualquier modo	es12
+de cuando en cuando	es12
+de cubierta	es12
+de culoare	ro12
+de cuna	es3
+de curand	ro3
+de curent	ro12
+de curso legal	es12
+de cymru newydd	cy35
+de daad bij het woord voegen	nl12
+de dag ervoor	nl12
+de dang	vi3
+de danh	vi3
+de dans leiden	nl12
+de dar	sv3
+de dat	vi3
+de ddwyrain	cy22
+de ddwyrain asia	cy22
+de debo	ca3
+de degens kruisen	nl12
+de demmokraatesche republik konggo	ksh4
+de den cay	vi3
+de departe	ro12
+de der	no12
+de derecha	es12
+de derechas	es12
+de derriere	fr3
+de dheoin	ga35
+de dhith	ga22
+de dicho en dicho	es12
+de dingen bij hun naam noemen	nl12
+de direita	pt12
+de do bheatha	ga22
+de do dheoin fein	ga22
+de do leointe fein	ga22
+de do leontail fein	ga22
+de doa	vi3
+de doble filo	es12
+de domhnaigh	ga22
+de dommenekaanesche reppublik	ksh4
+de donde vienes? manzanas traigo	es3
+de doodssnik geven	nl12
+de dorit	ro12
+de dragul	ro12
+de dreapta	ro12
+de druppel die de emmer doet overlopen	nl12
+de du	kdu3
+de dui	vi3
+de duivel	nl12
+de duivel heeft het vragen uitgevonden	nl12
+de durata	ro3
+de een na de ander	nl12
+de eeuwigheid	nl12
+de eeuwigheid in gaan	nl12
+de eindjes aan elkaar knopen	nl12
+de el	es3
+de elite	pt12
+de emet	lad4
+de ensel barbados	ksh4
+de ensel man	ksh3
+de ensel zint hellena	ksh4
+de ensel zint lutscha	ksh3
+de enselle svalbard un jan mayen	ksh4
+de enselle turks un kaikos	ksh4
+de entrada	es12
+de entrecasa	es12
+de ese modo	es12
+de esguello	gl35
+de esquerda	pt12
+de esta manera	es12
+de europahjesche unijon	ksh3
+de europajesche unijon	ksh3
+de ewrop	cy35
+de ex	la35
+de ex.	ro12
+de exemplu	ro12
+de exito	es3
+de exteriores	es12
+de extranjis	es12
+de facon que	fr3
+de facto	gl35 es12 fr12 pt12 de12 it12 pl12 nl12 sv12 da12 fi12 co4
+de fait	fr12
+de falkland enelle	ksh3
+de falkland enselle	ksh3
+de fapt	ro12
+de farror enselle	ksh3
+de fat	lld4
+de fato	pt12 mwl4
+de fecho	es12
+de fechu	ast4
+de feito	gl35 an4
+de fet	ca12
+de fiar	es12
+de fidschi endelle	ksh3
+de fiecare data	ro3
+de fio a pavio	pt12
+de flesta	sv12
+de fleste	no12 nn4
+de fond	fr12
+de fond en comble	fr12
+de fondo	es12
+de force	fr12
+de forenede nationer	da12
+de forente arabiske emirater	no12
+de forente nasjoner	no12
+de forente stater	no12
+de forma alguma	pt12
+de forma nenhuma	pt12
+de franc	ca12
+de frente	es12
+de fresa	es12
+de fria konsterna	sv12
+de frisiske oyer	no3
+de front	fr12
+de fuech	lld4
+de fufer u's weggli ha	gsw3
+de fusta	ca12
+de fyras gang	sv3
+de gaiete de coeur	fr3
+de galis	oc3
+de gan	vi3
+de gana	es12
+de ganse +period of time	nl12
+de garda	ro3
+de garde	fr12
+de gatinas	gl22
+de geer	nl12
+de geest geven	nl12
+de geest is gewillig, maar het vlees is zwak	nl12
+de gente a gente	es12
+de genul	ro12
+de geslacht	nl3
+de gheall ar	ga35
+de gheit	ga35
+de ghnath	ga22
+de ghra	ga22
+de ghreas	ga22
+de gia	vi3
+de gian	vi3
+de giu	cdo3
+de golpe	es12
+de golpe y porrazo	es12
+de gra	lld4
+de graca	pt3
+de grado en grado	es12
+de graduacao	pt3
+de grand matin	fr12
+de gratis	pt3
+de gre a gre	fr3
+de gre ou de force	fr3
+de grote reis aanvaarden	nl12
+de guant blanc	ca12
+de guante blanco	es12
+de guardia	es12 ca3
+de gueto	es12
+de guindas a brevas	es12
+de guingois	fr12
+de gustibus non est disputandum	la35 da12
+de gwener	kw4
+de ha	nl12
+de haach	fy4
+de haag	nl12
+de haar	nl12
+de halan gwav	kw3
+de hali	tr3
+de handen in onschuld wassen	nl12
+de haoine	ga22
+de har	sv3
+de haut en bas	fr12
+de haute volee	fr3
+de heart ensel un de mcdonald enselle	ksh3
+de hecho	es12
+de hees	nl12
+de heide	nl12
+de hel	nl12
+de hele dag	nl12
+de hellige tre konger	da12
+de helliges udholdenhed	da12
+de helliges utholdenhet	no12
+de hen	vi3
+de heul	nl12
+de higos a brevas	es12
+de ho hyɛ mu	ak4
+de hoef	nl12
+de hoek	nl12
+de hoja ancha	es12
+de hoja caduca	es12
+de hoja perenne	es12
+de hoje em diante	pt12
+de hond uitlaten	nl12
+de hoogte	nl12
+de hoorns opzetten	nl12
+de horst	nl12
+de hoven	nl12
+de hoxe en diante	gl35
+de huid niet verkopen voor de beer geschoten is	nl12
+de i.)	nl12
+de ida y de vuelta	es12
+de imediato	pt12
+de imitacion	es3
+de improviso	la35
+de indata	ro3
+de industria	la35 es12
+de inmediato	es12
+de installeren	nl3
+de interne kaj de ekstere	eo35
+de internet	ro12
+de izquierdas	es12
+de jeito algum	pt12
+de jeito nenhum	pt12
+de jornada completa	es12
+de jornada parcial	es12
+de jour	fr12
+de jour en jour	fr12
+de justesse	fr12
+de kaiman enselle	ksh3
+de kalidad	tl3 bcl3
+de kanaaleilanden	nl12
+de kanariske oer	da3
+de kannaresche enselle	ksh4
+de kansen	nl12
+de kansen keren	nl12
+de kapp reselen	lb3
+de kapvardesche enselle	ksh3
+de karribik	ksh4
+de kat sturen	nl12
+de kat uit de boom kijken	nl12
+de keten is zo sterk als haar zwakste schakel	nl12
+de kiam	eo35
+de kie	eo35
+de kievit	nl12
+de kip met de gouden eieren slachten	nl12
+de kjiep kjrieen	pdt4
+de kleine zeemeermin	nl12
+de knoop	nl12
+de koe bij de hoorns vatten	nl12
+de kommoore	ksh4
+de koog	nl12
+de koran	nl12
+de korea	cy35
+de kriebels hebben	nl12
+de krim	nl12
+de krimo, oni ne profitas	eo35
+de kroeenenberg	li3
+de kroon spannen	nl12
+de kuuk enselle	ksh3
+de l'apres midi	fr3
+de l'arithmetique	fr3
+de l'autre cote du decor	fr3
+de la	fr12 ro12 nov4
+de la a a la z	ca12 oc4
+de la a la z	ro12
+de la ceca a la meca	es12
+de la cruz a la fecha	es12
+de la facon suivante	fr3
+de la madrugada	es12
+de la manana	es3
+de la mano	es12
+de la mano a la boca desaparece la sopa	es12
+de la misma manera	es12
+de la nada	es12
+de la noche	es12
+de la noche a la manana	es3
+de la nuit	fr12
+de la siguiente manera	es12
+de la sine	ro12
+de la sine evident	ro12
+de la sine inteles	ro3
+de la tarde	es12
+de la vieille ecole	fr3
+de la vieja escuela	es12
+de laan uitsturen	nl12
+de laatste adem uitblazen	nl12
+de laatste tijd	nl12
+de lado	gl35
+de lado a lado	es12
+de larga data	es12
+de lateinesche omschreff noh hepburn	ksh3
+de lectura escritura	es3
+de lectura y escritura	es12
+de lejos	es12
+de lemn	ro12
+de len xki	vi3
+de ley	es12
+de li	vi3
+de liefde bedrijven	nl12
+de lippen tuiten	nl12
+de llavors	ca12
+de lleno	es12
+de lo	vi3
+de lo contrario	es12
+de lo penal	es12
+de loj	li4
+de lombatzi mache	gsw4
+de long en large	fr12
+de longe	eo35
+de longue date	fr12
+de longue main	fr12
+de los nervios	es12
+de los pies a la cabeza	es12
+de luain	ga22
+de lujo	es12
+de lun	kw4
+de luto	es12 pt12
+de lux	ro12
+de luxe	fr12 de12
+de luxo	pt12
+de machschall enselle	ksh3
+de madeira	gl35 pt12
+de madera	es12
+de madre	es12
+de mai	oc4
+de mai multe ori	ro12
+de maior	pt12
+de mairt	ga22
+de mal creire	oc4
+de mal temperamento	es12
+de mala fama	es12
+de mala fe	es12
+de mala muerte	es12
+de malade	fr12
+de mallevihne	ksh4
+de mallevihnesche enselle	ksh4
+de malleviinesche enselle	ksh4
+de man a tha sibh	gd3
+de man a tha thu	gd3
+de mana a doua	ro3
+de mane	la35
+de maneira nenhuma	pt12
+de manera	es12
+de manera que	es12
+de manera senzilla	ca12
+de manga ancha	es12
+de manha	pt3
+de maniere inattendue	fr3
+de manskliga rattigheterna	sv3
+de manual	es12
+de mao beijada	pt3
+de mao unica	pt3
+de maos a ilharga	pt3
+de maos abanando	pt3
+de maos dadas	pt3
+de maos nas ancas	pt3
+de maos vazias	pt3
+de mar a tha sibh	gd3
+de marbre	fr12
+de marca	es12
+de mare	pt3
+de marea	es12
+de maree	fr3
+de marras	es12
+de mas esta decir	es3
+de mas estar decir	es3
+de mat	vi3
+de mau gosto	pt12
+de mauvais poil	fr12
+de mazzel	nl12
+de mecha corta	es12
+de medio ciclo	es12
+de medio periodo	es12
+de medio semestre	es12
+de medio termino	es3
+de meia largura	pt12
+de meio expediente	pt12
+de melderse	li4
+de meme	fr3
+de meme que	fr3
+de meme sexe	fr3
+de memoria	es12
+de memorieta	es12
+de menor	pt12
+de mens	nl12
+de mens wikt, god beschikt	nl12
+de mentalidad abierta	es12
+de mente aberta	pt12
+de mente cuadriculada	es12
+de mentira	pt12
+de merda	gl35 pt12
+de merde	fr12
+de merher	kw4
+de merth	kw4
+de mica en mica	ca12
+de miedo	es12
+de mieeterik	li3
+de mierda	es12
+de mijne	nl12
+de mil amores	es12
+de minsche	ksh4
+de mise	fr12
+de mo rong	vi3
+de moca	gl35
+de moda	es12
+de modo algum	pt12
+de modo que	es12 pt12
+de moeite lonend	nl12
+de moeite waard	nl12
+de moeite waard zijn	nl12
+de mogelijkheid hebben	nl12
+de moinas	lt12
+de moins	sgs4
+de mojn	sr12 hr12 bs12
+de molde	es12
+de molt	ca12
+de moment	ca12
+de momento	es12
+de momio	es12
+de motu propio	es12
+de mouwen opstropen	nl12
+de moyn	az22
+de mpaz	lld3
+de muchos, uno	es12
+de muerte	es12
+de muevo	lad4
+de muitos, um	pt12
+de multiple opcion	es3
+de muren hebben oren	nl12
+de nacimiento	es12
+de nada	gl35 es12 pt12 ast4
+de nagel uf de chopf treffe	gsw4
+de nang	vi3
+de neconceput	ro12
+de necrezut	ro12
+de nederlandske antillene	no12
+de nederlandske antiller	no12
+de nederlang	ksh3
+de nederlanne	nds4
+de nedescris	ro12
+de neinlaturat	ro3
+de neinteles	ro3
+de nen	vi3
+de nenhuma maneira	pt12
+de nenumarat	ro3
+de neocolit	ro12
+de nepriceput	ro12
+de neuf a cinq	fr3
+de neuitat	ro12
+de neuvo	lij3
+de neville	nrf4 fr3
+de nghe	vi3
+de nghi	vi3
+de nhat phu nhan	vi3
+de nhat the chien	vi3
+de nhi cap	vi3
+de nhi luat	vi3
+de nhi the chien	vi3
+de nhu an banh	vi3
+de nhu an chao	vi3
+de nhu an keo	vi3
+de nhu tro ban tay	vi3
+de nhui	vi3
+de nici un fel	ro3
+de ningun modo	es3
+de ninguna forma	es12
+de ninguna manera	es12
+de nit	ca12
+de nivel alto	es12
+de noche	es12
+de noite	gl35 pt12
+de nombreux	fr12
+de noodlijje marijanne enselle	ksh3
+de noofok ensel	ksh3
+de nos jours	fr12
+de notoriete publique	fr3
+de notre ere	fr3
+de nou	ca12 oc3
+de nouveau	fr12
+de novo	gl35 la35 pt12 ia4
+de novo e de novo	pt12
+de nuevo	es12 ast4 osp4
+de nuevo cuno	es3
+de nuit	fr12
+de nulle part	fr12
+de nummere	ksh4
+de nunca acabar	es12
+de nyigui nyogui	ca3
+de o seu melhor	pt3
+de o suta de procente	ro3
+de obicei	ro12
+de ocasion	es3
+de ocsaid	ga22
+de ocsaid charboin	ga22
+de oficio	es12
+de ohland enselle	ksh3
+de onde	gl35 pt12
+de oorlog verklaren	nl12
+de opcion multiple	es3
+de ordago	es3
+de ordeno y mando	es12
+de ordinario	es12
+de orllewin	cy22
+de oro	es12
+de ossetia	cy35
+de ot	vi3
+de otra manera	es12
+de ouro	pt12
+de outra forma	pt12
+de outro jeito	pt12
+de pacotilla	es12 ca12
+de padres gochos fios marranos	ast3
+de paisano	es12
+de palaestinensiske omrader	da3
+de pana la nastere	ro3
+de par en par	es12
+de par le monde	fr12
+de parca	ro3
+de parole	fr12
+de parte de	es12
+de pas	nl12
+de pasada	es12
+de pascuas a ramos	es12
+de paso	gl35 es12
+de paso en paso	es12
+de passada	ca12
+de passagem	pt12
+de pasta dura	gl35
+de pata negra	es12
+de pe a pa	es12
+de pe atras	pt3
+de pe o parte pe alta	ro12
+de pecado	es12
+de pecado mortal	es12
+de peixe	pt12
+de pelotas	es12
+de pena	es12
+de perdidos al rio	es3
+de pernas cruzadas	pt12
+de pernas para o ar	pt12
+de perplejidad	es12
+de perrito	es12
+de persona a persona	es12
+de perto	pt12
+de peu	fr12
+de peur que	fr12
+de phong	vi3
+de phreab	ga35
+de pied en cap	fr12
+de pijp uit gaan	nl12
+de pilda	ro3
+de pique	es12
+de pitimini	es3
+de pitkarn ensel	ksh3
+de plano	es12
+de plantao	pt3
+de plastico	es3
+de plein air	fr12
+de plein gre	fr3
+de plus	fr12
+de plus belle	fr12
+de plus en plus	fr12
+de plus in plus	ia4
+de plusieurs, un	fr12
+de pocas palabras	es12
+de poeper dichtknijpen	nl12
+de pointe	fr12
+de poisson	fr12
+de polle	nl12
+de polso	it12
+de ponta	pt12
+de ponta cabeca	pt3
+de por medio	es12
+de porrazo	es12
+de porta a porta	gl35
+de porta em porta	pt12
+de porta en porta	gl35
+de pot verwijt de ketel dat hij zwart ziet	nl12
+de pouco em pouco	pt12
+de pouquinho em pouquinho	pt12
+de praktijk zal het leren	nl12
+de preference	fr3
+de preferencia	pt3
+de premier choix	fr12
+de premier ordre	fr12
+de premiere distillation	fr3
+de pres	fr3
+de pressa	ca12
+de prima clasa	ro3
+de prime abord	fr12
+de primeira	pt12
+de primeira clase	gl35
+de primeira classe	pt12
+de primeira mao	pt3
+de primera	es12 ca12
+de primera destilacion	es3
+de primera intencion	es3
+de primera ma	ca3
+de primera mano	es12
+de prisa	es12
+de prisos	ro12
+de proche en proche	fr12
+de prometre a complir hi ha molt a dir	ca12
+de prometre a complir hi ha molt tros per penedir	ca12
+de pronto	es12
+de propos delibere	fr3
+de proposito	pt3
+de protection	fr12
+de puerta en puerta	es12
+de punta	es12
+de puntillas	es12
+de pure forme	fr12
+de pus en pus	nrf3
+de pus'th en pus	nrf3
+de puta madre	es12
+de qualidade	pt12
+de qualitat	ca12
+de qualite	fr3
+de qualquer forma	pt12
+de qualquer jeito	pt12
+de qualquer maneira	pt12
+de qualsevol manera	ca12
+de quand en quand	oc4
+de quatro	pt12
+de que	es3
+de que manera	es3
+de quita y pon	es12
+de quoc	vi3
+de quoc anh	vi3
+de quoc ao hung	vi3
+de quoc chu nghia	vi3
+de quoc dong la ma	vi3
+de quoc la ma	vi3
+de quoc la ma than thanh	vi3
+de quoc nga	vi3
+de quoc nhat ban	vi3
+de quoc o xman	vi3
+de quoc ot toman	vi3
+de quy	vi3
+de raiz	es3
+de razon	es3
+de realiteit	nl12
+de rebajas	es12
+de rebote	es12
+de rechazo	es12
+de regle	fr3
+de regreso	es12
+de reijefollsch zom zotiere	ksh4
+de reir	ga22
+de reir cosulachta	ga22
+de reir dealraimh	ga22
+de rejjohn om austraalije	ksh3
+de rejjohn om austrahlije	ksh3
+de rejohn vun mikroneeseje	ksh4
+de rejohn vun mikronehseje	ksh4
+de relance	pt12
+de relumbron	es3
+de renom	fr12
+de renombre	es12
+de renome	pt12
+de reojo	es12
+de reollo	gl35
+de repente	es12 pt12
+de republik konggo	ksh4
+de republik sodaffrika	ksh3
+de repuesto	es12
+de res	ca12 oc4
+de reserva	es12
+de retour	fr12
+de retour a la case depart	fr3
+de reves	es3
+de rien	fr12
+de rien du tout	fr12
+de riet	nl12
+de rocha	pt12
+de ronde doen	nl12
+de rotina	pt12
+de rubicon oversteken	nl12
+de rue	es3
+de rug toekeren	nl12
+de rutina	es12
+de s'gonde main	nrf3
+de sa	ht4
+de sa propre initiative	fr12
+de saco cheio	pt12
+de sadorn	kw4
+de sal	pt12
+de sang froid	fr12
+de sangre fria	es3
+de sangue frio	gl22 pt12
+de sathairn	ga22
+de schijn ophouden	nl12
+de schone slaapster	nl12
+de schoonheid der vrijster ligt in 's vrijers oog	nl12
+de schweiz	ksh4
+de second ordre	fr12
+de second rang	fr12
+de seconde main	fr12
+de seguida	es12 ca12
+de seguido	es12
+de segunda man	gl35
+de segunda mano	es12
+de segunda mao	pt3
+de seischalle	ksh3
+de sempre	pt12
+de service	fr12
+de servicio	es12
+de seu	gl35
+de seura	lld3
+de sgonda man	lld4
+de shior	ga22
+de shiul cos	ga22
+de shiul na gcos	ga22
+de similor	es12
+de simsens	ksh4
+de sinople	fr12
+de sjukas smorjelse	sv3
+de sma antiller	no3
+de sma gra	sv3
+de so	vi3
+de sobreaviso	pt12
+de sobte	ca12
+de socato	gl35
+de soeur	fr3
+de solapa	es12
+de solo lectura	es12
+de solomone enselle	ksh3
+de soltera	es12
+de son propre chef	fr12
+de sona	gl35
+de sonido	es12
+de sont	nl12 fy4
+de sopeto	ast3
+de sopeton	es3
+de sora	ro3
+de sorte que	fr12
+de soslaio	pt12
+de soslayo	es12
+de sotavento	es12
+de souche	fr12
+de spectacol	ro12
+de spijker op de kop slaan	nl12
+de stafford	nrf4
+de stanga	ro3
+de stock	fr12
+de store antiller	no12
+de store sjoer	no3
+de strijdbijl begraven	nl12
+de stuipen op het lijf jagen	nl12
+de subito	es3
+de sul	kw4
+de supeto	gl22
+de surcroit	fr3
+de swdan	cy35
+de tai	vi3
+de taille	fr12
+de taille moyenne	fr12
+de tal padre, tal hijo	es12
+de tal palo a tal astilla	es12
+de tal palo, tal astilla	es12
+de tal pau, tal racha	gl35
+de tam	vi3
+de tam quoc te	vi3
+de tam the chien	vi3
+de tant en tant	ca12
+de tanto en tanto	es12
+de tapadillo	es12
+de tarde a tarde	es12
+de tempo a tempo	io4
+de tempo al tempo	eo35
+de tempo integral	pt12
+de temporada	es12
+de tempos em tempos	pt12
+de temps a autre	fr3
+de temps en temps	fr12 oc4
+de temps passat	oc4
+de tercera	es12
+de texte	fr12
+de thairbhe	ga35
+de thaisme	ga35
+de theodha	gd3
+de thich thien	vi3
+de thimpiste	ga35
+de thuong	vi3
+de ti bud	no12 da12
+de tiempo real	es12
+de tijd heelt alle wonden	nl12
+de tijd nemen	nl12
+de tijd vliegt	nl12
+de tijolo	pt12
+de tio budorden	sv12
+de tirar o folego	pt3
+de toda la vida	es12
+de todas as maneiras	gl35
+de todas formas	es12
+de todas maneras	es12
+de todo	gl35 pt12
+de todo coracao	pt3
+de todo corazon	gl22 es3
+de todo modo	pt12
+de todo o modo	pt12
+de todo punto	es12
+de todos modos	es12
+de toes formes	ast4
+de tong uitsteken	nl12
+de torkei	ksh3
+de tot biais	oc4
+de tous cotes	fr3
+de tous les jours	fr12
+de tout coeur	fr3
+de tout poil	fr12
+de toute evidence	fr3
+de toute facon	fr3
+de toute maniere	fr3
+de toutes parts	fr12
+de toutes ses forces	fr12
+de trang	vi3
+de tras	pt3
+de tras para frente	pt3
+de travers	fr12
+de traves	es3
+de traviole	fr12
+de tre vise maend	da3
+de trecho en trecho	es12
+de trei ori	ro12
+de tren	vi3
+de tres al cuarto	es12
+de trinh	vi3
+de tronc o de bronc	ca12
+de trong	vi3
+de trop	fr12
+de trui	vi3
+de trung	vi3
+de trwa	mfe4
+de tschaschei	ksh3
+de tschechei	bar4
+de tshi	cng3
+de turno	es12
+de ukra'iine	ksh3
+de ultima tecnologia	es3 pt3
+de um dia para o outro	pt12
+de uma vez por todas	pt12
+de un aliento	es12
+de un brinco	es12
+de un dia para otro	es3
+de un golpe	es12 lad4
+de un jalon	es3
+de un lado a	es12
+de un modo u otro	es12
+de un saque	es12
+de un solo uso	es12
+de un tiempo a esta parte	es12
+de un tiron	es3
+de una	es12
+de una parte	lad4
+de una parte a	es12
+de una sentada	es12
+de una tacada	es12
+de una vez	es12
+de una vez para siempre	es12
+de una vez por todas	es12
+de unde	ro12
+de unica folosinta	ro3
+de unu flanko	eo35
+de unul singur	ro12
+de usar y tirar	es12
+de valeur	fr12
+de valor	es12 ia4
+de vanzare	ro3
+de vegades	ca12
+de vennen	nl12
+de vento em popa	pt12
+de veras	es12
+de verdad	es12
+de vereineschte schtaate vun ammarrika	ksh3
+de verlichting	nl12
+de vero	es12
+de vez	gl35 pt12
+de vez em nunca	pt12
+de vez em quando	pt12
+de vez en cuando	es12
+de vez en kuando	lad4
+de victoire	fr12
+de vieja escuela	es12
+de viejo	es12
+de vijand van mijn vijand is mijn vriend	nl12
+de vina	ro3
+de vises stein	no12
+de vises sten	sv12
+de visu	fr12
+de viva voz	es12 ast4
+de vive voix	fr12
+de vlaanders	nl12
+de vo	vi3
+de volada	es12
+de volgende dag	nl12
+de volta	pt12
+de voluntad	es12
+de vormaals ens jugosslaawesch jewaase republik mazedoonije	ksh3
+de vorst	nl12
+de vreme ce	ro12
+de vuelta	es12
+de vuelta a la casilla de salida	es12
+de vyttin	kw4
+de was doen	nl12
+de was en de plas	nl12
+de weere	nl12
+de weg naar de hel is geplaveid met goede voornemens	nl12
+de weihnaachs ensel	ksh3
+de wereld verlaten	nl12
+de werkelijkheid	nl12
+de whee	nl12
+de wijk	nl12
+de xocolata	ca12
+de xuat	vi3
+de xuong	vi3
+de y	vi3
+de y den	vi3
+de ynternasjonale	fy4
+de yow	kw4
+de zadorn	kw4
+de zantraalaffrikaanesche republik	ksh3
+de zero	fr3
+de zici ca	ro3
+de zint battalmi enselle	ksh3
+de zint maates ensel	ksh3
+de zoot jeld	ksh4
+de ɕe	cng4
+de “manera	es12
+dtm	en24 de23
+efa	is46 cy35 la35 ca26 yo22 huu4 igl3
+efa polo	mg22
+efacar	io4
+efacilo	io4
+efahyggja	is12
+efaina	mg35
+efalaust	is12
+efallai	cy35
+efan	kw4 ulb3
+efander	kw4
+efangeli	gsw4
+efanhe	kw4
+efanheans	kw4
+efani	kw4
+efant	wa4 nrf3
+efant d'galiotage	nrf3
+efant sodard	wa3
+efanvos	kw4
+efanyans	kw4
+efapolo	mg35
+efarasi	luy4
+efasemd	is12
+efasemdir	is28
+efasemdum	is23
+efast	is44
+efatra	mg35
+efatra ambinifolo	mg35
+fwltur	cy35
+fwltur du	cy35
+goŋ	wo4
+gɔbga bɔba	gur4
+həʔ	cwg4
+həʔ cnbɨt	cwg4
+həʔ mayek	cwg4
+həʔ mtol	cwg4
+həʔ nwɨt	cwg4
+həʔ ːəcːə	pmw4
+idz	pl27 rmc3
+idz precz	pl3
+idz stad	pl3
+idzaex	aht4
+idzcie	pl15
+idzedze	xh35
+idzen	nzd4
+idzie	pl42
+idziemy	pl35
+idziesz	pl35
+idzinyani	nr4
+li7	tzo4
+mꜣꜣ	egy4
+n₂₂	bwn4
+o'dam	stp4
+o'doku	mch4
+o'du	mch3
+o'dumo	mch3
+o'dza'	see3
+omwa	abe3
+omwaha	nuj4
+omwaka	cgg4 lg4 guz4 cwa4 nyn4 xog4
+omwalimu	luy4
+omwana	lg4 luy4 nyn4 nuj4
+omwana class 1	luy4 nuj4 ttj4
+omwedi	kj4
+omweezi	lg4
+omweg	nl34
+omwen	ht4
+omwenda	ttj4
+omwenge	lg4
+omwenteling	nl30 vls4
+omwentelingslichaam	nl12
+omweri	cwa4
+omweru	lg4
+omwesi	nuj4
+omweso	lg4
+omwezi	cgg4 nyn4 xog4
+omwezi ogw'omunaana	lg3
+omwezi ogwokuna	lg4
+omwiindjangeki	ng4
+omwiindjangeki class 1	ng4
+omwijuhulu	nuj4
+omwijuhulu class 1	nuj4
+omwijukuru	cwa4 nyo4
+omwijukuru class 1	cwa4 nyo4
+omwika	ttj4
+omwika class 3	ttj4
+omwikkelen	nl26
+omwille	nl31
+omwille van	nl12
+omwinden	nl26
+omwirara	na3
+omwiro	luy4
+omwisiki	ttj4
+omwiti	cwa4 nuj4
+omwiti class 1	cwa4 nuj4
+omwodhvos	kw4
+omwolghi	kw4
+omwonenden	nl28
+omwoyo	lg4 ttj4
+omwrald	fy3
+po5	hak35 mww4
+pʌʌm	ngt4
+s'	sq35 nrf4 fro4
+ssu	sv27 co4 rif4 ii4 scn4
+ssu bit	ii4
+ssu'ar	coc3
+ssua	rif3
+ssucker	nds4
+ssudan	tzm4 shi4
+ssudem	rif4
+ssudm	shi4
+ssufs	shi4
+ssugerixxa	mt22
+ssumal	tzm3 shi3
+ssumm	shi4
+ssunt	shi4
+ssup	ii4
+ssuq	rif4
+ssuseq	kl3
+ssuss	shi4
+ssut	ii4
+ssut bbip	ii4
+ssuumi	coc3
+ssuwicida	mt22
+ssux ngo	ii4
+ssuyes	rif4
+sɩːnɩ	koe4
+tei	ro39 sq35 cy35 ja26 is25 en24 plw4 fur4 hur4 ngt4 liv4 lus4 sm4 sco4
+tei bo	cy35
+tei hea	ty4
+tei31 hlei55	onb4
+teia	pt36 ca26 nn4 tkl3
+teia de aranha	pt12
+teiar	cy35
+teiar sbar	cy22
+teibigh	ga35
+teibiocht	ga22
+teibol	es26
+teic	lv31
+teica	lv44
+teicam	lv12
+teicami	lv32
+teicams	lv35
+teiccauh	nci4
+teich	de38 gd4
+teichhuhn	de26
+teichid	sga4
+teichralle	de12
+teichrohrsanger	de13
+teichrose	de26
+teichwasserlaufer	de3
+teici	lv32
+teiciens	lv40
+teicienu	lv27
+teicis	lv34
+teicnealathai	ga22
+teicnealathas	ga35
+teicneitiam	ga22 gd3 sco3
+teicneoir	ga35
+teicneolai	ga22
+teicneolaioch	ga22
+teicneolaiocht	ga22
+teicneolas	gd4
+teicneolas fiosrachaidh	gd4
+teicnic	ga22
+teicnidhath	ga35
+teicniocht	ga22
+teicniuil	ga22
+teicoltore	it12
+teicoss	lv3
+teicot	lv12
+teicteonach	ga35
+teicteonaic	ga35
+teicteonaic phlatai	ga22
+teicu	lv38
+teicuh	nci4
+teidan	fi37
+teidan armonne	fi3
+teidan korkeutenne	fi3
+teidan majesteettinne	fi3
+teidat	fi27
+teidealach	ga35
+teidealacht	ga35
+teiden	fi30
+teidsjrif	li4
+teidʉ	cub4
+teie	et35 ty4
+teie korgeausus	et22
+teie majesteet	et35
+teiel	li4
+teier	bar4 li4
+teiera	it28
+teifeach	ga35
+teifei	srn4
+teiffwn	cy22
+teifl	bar4
+teig	de37 no26 nn4 goh4
+teigdamas	lt27
+teige	lt26
+teigen	no27 en24
+teigh	ga22 gv4
+teigh a chodladh	ga22
+teigh ag spaisteoireacht	ga22
+teigh amach	ga22
+teigh amu	ga22
+teigh ar ceal	ga22
+teigh ar do ghluine	ga22
+teigh ar gcul	ga22
+teigh ar scor	ga22
+teigh ar strae	ga22
+teigh i bhfeabhas	ga22
+teigh i bhfeidhm ar	ga22
+teigh i bhfolach	ga22
+teigh suas	ga22
+teigh trasna	ga22
+teigi	srm3
+teigia	lt40
+teigiama	lt38
+teigiamai	lt30
+teigiamas	lt30
+teigiami	lt26
+teigiamo	lt27
+teigiamos	lt26
+teigiamu	lt20
+teigimu	lt34
+teigini	lt14
+teiginiai	lt30
+teiginiu	lt15
+teiginius	lt27
+teiginys	lt41
+teigla	khg4
+teigne	fr28 nrf4
+teigneux	fr26
+teigr	cy35 non4
+teigrolle	de26
+teigti	lt40
+teigur	is12 fo4
+teigwaren	de26
+teigyr	gv4
+teih	gv4 pac4 kix3
+teihana	mi4
+teihin	fi26
+teihn	nds4
+teihnte	nds4
+teiitoox	arp3
+teija	fi36
+teik	ms26 cqd4 tli3
+teika	lv39
+teika whenua o te rangi	mi3
+teikarointi	fi12
+teikas	lv30
+teikdams	lv31
+teike	lt19
+teikejas	lt19
+teiken	af35
+teikia	lt37
+teikiama	lt31
+teikiamas	lt28
+teikiami	lt26
+teikiamos	lt30
+teikiant	lt26
+teikianti	lt29
+teikimas	lt26
+teikimo	lt31
+teikimu	lt27
+teikkohappo	fi12
+teiklys	ltg4
+teikn	is33 nn4
+teikna	is42
+teiknad	is15
+teiknadi	is15
+teiknar	is23
+teikne	nn4
+teiknebord	nn4
+teiknebrett	nn4
+teiknimynd	is26
+teiknimyndir	is24
+teikning	is36 nn4
+teikningar	is32
+teikningarnar	is23
+teikningu	is29
+teikningum	is29
+teiknodis	rop4
+teiknsalat	nn4
+teiknsett	nn4
+teiknsprak	nn3
+teiknud	is11
+teiks	lv32
+teiksana	lv17
+teiksi	lv28
+teiksim	lv35
+teiksu	lv22
+teikt	lv54
+teikta	lv15
+teiktais	lv29
+teiktajam	lv25
+teikti	lt44
+teikto	lv29
+teikts	lv36
+teiktu	lv37
+teikuma	lv27
+teikums	lv39
+teikumu	lv29
+teikusi	lv26
+teil	de56 nl26 rop4 goh4 tli4
+teil der red	gmh4
+teila	pms4 rm4
+teila filien	rm4
+teila filunza	rm3
+teilaffel	lb3
+teilata	fi26
+teilatu	eu35
+teilbegriff	de12
+teilbereich	de30
+teilchen	de36
+teilchenbeschleuniger	de27
+teilchenphysik	de26
+teildruck	de26
+teile	de49 ga35
+teile und herrsche	de12
+teileabhisean	gd4
+teileachlo	ga22
+teileafon	ga22
+teileagraf	ga35
+teileagram	gd4
+teileaguis	ga22
+teileascop	ga22
+teilefisi	srn4
+teilefown	srn4
+teilen	de49 goh4
+teilendskur	fo4
+teileolaiocht	ga22
+teiler	de30
+teilerfremd	de26
+teilgean	ga35
+teilgean learscaile	ga22
+teilgean mapa	ga35
+teilgebiet	de28
+teilgenommen	de30
+teilgeoir	ga35
+teilgeoir lasrach	ga35
+teilgeoir roicead	ga22
+teilgeoir tuilsholais	ga35
+teilhabe	de37
+teilhaben	de36
+teilhaber	de31
+teilhaberschaft	de26
+teilifis	ga22
+teilifisean	ga22
+teilih	kix3
+teilim	bhh4
+teilimeadracht	ga22
+teiliprinteir	ga22
+teiliwr	cy35
+teilla	fi25
+teille	fi39
+teillean de	gd3
+teilmenge	de29
+teilnahme	de45
+teilnahmen	de24
+teilnahmslos	de26
+teilnahmslosigkeit	de26
+teilnehmen	de43
+teilnehmenden	de27
+teilnehmer	de48
+teilnehmerin	de31
+teilnehmerinnen	de24
+teilnehmerliste	de26
+teilnehmern	de30
+teilnemunga	goh4
+teilnimmt	de23
+teilo	cy35 kix3
+teilon	goh3
+teilors	lv30
+teilpachter	de3
+teilprodukt	de12
+teilrepublik	de26
+teils	de36
+teilsatz	de26
+teilsiwr	cy35
+teilstuck	de19
+teilsystem	de26
+teilt	de33
+teilta	fi15
+teilte	de31
+teilten	de26
+teilukuho	kix3
+teilung	de38
+teilungsrest	de12
+teilweise	de50
+teilzeit	de28
+teilzeitstelle	de26
+teilzunehmen	de29
+teim	cy35 fo4 gv4
+teima	gl35
+teimado	gl35
+teimar	gl35 pt26 nv3
+teimerjannchen	lb3
+teimlad	cy35
+teimladau	cy35
+teimlo	cy35
+teimma	sms4
+teimme	fi32
+teimosa	pt24
+teimosia	pt32 gl22
+teimoso	gl35 pt33
+teimplead	ga22
+teimudo	gl35
+teimum	fo4
+tein	fi41 nn4 azg4
+teina	mi4 non4 ty4
+teind	sco4
+teindre	fr29 nrf4
+teindy	gn4
+teine	et35 nn4 gd4 sga4 sm4 tkl4
+teine ealain	gd3
+teine isik	et35
+teine maailmasoda	et22
+teine moosese raamat	et35
+teine poore	et22
+teineja	fi13
+teinellili	nci4 nah4
+teingne	khg4
+teini	fi35
+teini ikainen	fi3
+teinina	fi14
+teinipoika	fi30
+teinit	fi29
+teinkatu	eu35
+teinn	non4
+teint	fr39 de32 nl26 sv12 da12 nn4 lb4
+teinte	fr38
+teinter	fr26
+teintes	fr25
+teinture	fr34
+teinture pour les cheveux	fr12
+teinturier	fr26
+teiohoserare	moh3
+teiotahia꞉kton	moh4
+teiotien:taron	moh3
+teiotien꞉taron	moh4
+teip	et35 cy35 no29 ga22 is12 nn4 gd4
+teip chumhdaigh	ga22
+teip fise	ga22
+teip ghreamaitheach	ga22
+teip rhufeinig	cy35
+teip steigeach	gd4
+teipa	saq4
+teipata	fi27
+teipe	es26 no26
+teipi	es12
+teipiadur	cy35
+teipio	cy35
+teippi	fi30
+teipthaifeadan	ga22
+teipydd	cy35
+teipyddes	cy35
+teir	ga35 br4 fo4
+teir gwech	br4
+teir m taer	fo3
+teira	mi3
+teiraf	tma3
+teirannu	cy35
+teiraujasi	lt26
+teirbiam	ga35 gd4 sco4
+teireavada	ga22
+teirgwaith	cy35
+teiria	mi4
+teirig	gd4
+teiripe	ga35 gd4
+teiripe chognaiochta agus iompraiochta	ga22
+teiripe ghniomhachd	gd3
+teiripeoir	ga35
+teiripiche	gd4
+teiripiche gniomhachd	gd3
+teiritigineacht	ga35
+teirlen	cy35
+teirmeach	ga35
+teirmeachupla	ga22
+teirmeasfear	ga22
+teirmeastat	ga35
+teirmidinimic	ga35
+teirmimeadar	ga22
+teirrodeg	br4
+teirserdeigs	ltg4
+teirums	ltg4
+teirvet	br4
+teis	id12 oc4 lld3
+teis bo	cy35
+teis meadhan	gd3
+teisdai	frr4
+teise	lt36
+teise kursuse tudeng	et35
+teisei	lt26
+teiseja	lt26
+teisejai	lt20
+teisejas	lt33
+teiseje	lt15
+teisejo	lt18
+teiseju	lt21
+teiseju knyga	lt3
+teisejus	lt14
+teiseks	et35
+teisekuros	lt13
+teisemis	lt19
+teisems	lt13
+teisen	cy35
+teisen benblwydd	cy35
+teisen driphwys	cy35
+teisen fechan	cy35
+teisen felen	cy35
+teisen gaws	cy35
+teisen gri	cy35
+teisen gwpan	cy35
+teisen radell	cy35
+teisen sbwnj	cy35
+teisen siocled	cy35
+teisendus	et35
+teises	lt43
+teisesaugos	lt17
+teisestamine	et35
+teiseta	lt14
+teisetai	lt13
+teisetas	lt25
+teisetvarkos	lt13
+teishtys	gv4
+teisi	lt27
+teisiamas	lt26
+teisieju kninga	sgs3
+teisine	lt19
+teisines	lt27
+teisinga	lt35
+teisingai	lt39
+teisingas	lt44
+teisingi	lt28
+teisingos	lt25
+teisinguma	lt18
+teisingumas	lt43
+teisingumo	lt38
+teisini	lt16
+teisiniai	lt29
+teisininkai	lt30
+teisininkas	lt41
+teisininke	lt13
+teisininko	lt27
+teisininku	lt17
+teisinio	lt29
+teisinis	lt42
+teisiniu	lt19
+teisinius	lt28
+teisipaev	et22
+teisiskai	lt17
+teisiti	et35
+teisiu	lt28
+teisiwingisku	prg3
+teism	et35 sv26 ro12
+teisma	lt23
+teismai	lt32
+teismas	lt49
+teisme	lt34 no26 ca26 da12 nn4 oc3
+teismeline	et35
+teismi	fi26
+teismo	lt42 eo35 it26 es13 pt13 tl12 io4
+teismo sale	lt3
+teismu	lt22
+teismui	lt30
+teismuose	lt28
+teismus	cs26 lt26
+teissa	rm4
+teisser	rm4 oc3
+teissut	oc4
+teist	az35 sv26 tr12 ro12 sr12 hr12 bs12
+teista	it26 pl26 cs26 ca26 fi20 es13 pt13 tl12
+teiste sonadega	et22
+teister	fy4
+teisti	lt38 fi26
+teistimeireacht	ga22
+teistka	pl12
+teisto	eo35
+teisus	lt32
+teisybe	lt24
+teisybes	lt15
+teit	no43 fi32 nn4 nrf4 nds4 pms3
+teit do	sga3
+teita	fi34 kix3
+teite	no27
+teiteanas	ga35
+teiteas	ga22
+teitei	mi4
+teith	ga35 bzt4
+teitheadh	ga35
+teitheb	cy35
+teitheoir uisce	ga22
+teithihkuheiko	kix3
+teithio	cy35
+teithio drwy amser	cy35
+teithio mewn amser	cy35
+teithiwr	cy35
+teithiwr cudd	cy35
+teithlyfr	cy35
+teiti	is36 non4
+teitl	cy35
+teito	gl35 an4 lij3
+teito da boca	gl35
+teito de cristal	gl35
+teito de vidro	gl35
+teitr	non4
+teitreacloirid charboin	ga22
+teits	cy35
+teitsoh	kix3
+teitsou e	kix3
+teitsuhko	kix3
+teitsumongko	kix3
+teitsunukou	kix3
+teitsutei	kix3
+teitur	is39 fo4
+teiu	sea4
+teix	ca26 an4
+teix'	tli3
+teixcuepani	nci4
+teixeira	pt32 en26
+teixelo	gl35
+teixhuinotl	nci4
+teixidor	ca33 an4
+teixint	ca21
+teixir	ca37 an4
+teixit	ca42
+teixit adipos	ca3
+teixit conjuntiu	ca12
+teixit texa	ca3
+teixits	ca30
+teixo	gl35 pt26 ca14
+teixoeira	gl35
+teixon	gl22
+teixoramo	gl35
+teixugo	gl35
+teizam	sr12 hr12 bs12
+teizm	pl26 tr12
+teizmus	hu12 sk12
+tei³³təm²¹³	zyg4
+tei³³tən²¹³	zyg4
+tei³³ɾɔːi³¹	zyg4
+tei³⁴ɻaɯ³¹	zyg4
+tei˦˥ dɦeu˨˦˨	wuu35
+tei˦˥ ɔ˨˩˨	wuu35
+tei˦˦	wuu35
+tei˦˧ mai˩˩	wuu35
+tei˧˨˧	wuu35
+tei˨˩ zɦaŋ˩˨	wuu35
+tei₃₃	pha4
+tei₃₃ pʰɨe₃₅	tjs4
+tei₄₄	pha4
+teiꞌ	azg4
+tu3	hak35
+uvthyi	clt4
+wys	af35 pl28 enm4
+wysadzac	pl13
+wyschly	pl13
+wyschnac	pl13
+wyscig	pl29
+wyscig szczurow	pl3
+wyscig z czasem	pl3
+wyscig zbrojen	pl3
+wyscigi	pl25
+wyscigi konne	pl3
+wyscigi samochodowe	pl3
+wyscigow	pl12
+wyscigowka	pl13
+wyscigu	pl19
+wysciolczak	pl3
+wysciolka	pl13
+wyse	af35
+wysepka	pl26
+wysepki langerhansa	pl12
+wyser	af35
+wysg	cy35
+wysg ei din	cy35
+wysg ei gefn	cy35
+wysheid	af35
+wysiadac	pl13
+wysiasc	pl20
+wysiek	pl13
+wysig	af35
+wysilek	pl28
+wysilki	pl14
+wysilkow	pl12
+wysilku	pl20
+wysiwyg	ru26 de26 it26 pl26 uk26 sv26 fi26 tr12 hu12 sl12
+wyska	tk22
+wyskakiwac	pl13
+wyskakujace okienko	pl3
+wyskakuje	pl27
+wyskoczy	pl26
+wyskoczyc	pl22
+wyskoczyl	pl12
+wyskokowy	pl12
+wyskrobac	pl13
+wyskrobywac	pl3
+wyslac	pl32
+wyslac kopie	pl3
+wyslac wiadomosc elektroniczna	pl3
+wyslac zapytanie	pl3
+wyslal	pl21
+wyslala	pl17
+wyslalam	pl12
+wyslalem	pl17
+wyslali	pl16
+wyslana	pl13
+wyslane	pl14
+wyslania	pl13
+wyslanie	pl14
+wyslaniec	pl13
+wyslannik	pl17
+wyslano	pl14
+wyslany	pl15
+wyslawiac	pl13
+wyslawic	pl3
+wysle	pl17
+wyslij	pl19
+wyslizgiwac	pl3
+wyslizgnac	pl13
+wysluchac	pl24
+wysluzony	pl13
+wysmarkac	pl3
+wysmarkiwac	pl3
+wysmiac	pl13
+wysmiac sie	pl3
+wysmienity	pl19
+wysmiewac	pl18
+wysmiewac sie	pl3
+wysmiewny	pl3
+wysmukly	pl13
+wysnic	pl13
+wysoce	pl30
+wysoczyzna	pl26
+wysoka	pl33
+wysoka czestotliwosc	pl3
+wysoka karta	pl12
+wysoka technika	pl12
+wysoki	pl46 szl4 hsb4
+wysoki komisarz	pl12
+wysoki sadzie	pl3
+wysoki urzednik	pl3
+wysokich	pl34
+wysokie	pl37
+wysokie krzeselko dla dziecka	pl3
+wysokiego	pl32
+wysokiej	pl34
+wysokim	pl34
+wysokimi	pl26
+wysoko	pl46
+wysokojakosciowy	pl3
+wysokosc	pl34 szl3
+wysokosc bezwzgledna	pl3
+wysokosc dzwieku	pl3
+wysokosci	pl27
+wysokosciowiec	pl13
+wysokosciowy	pl13
+wysp	pl31
+wyspa	pl43 szl4
+wyspa bouveta	pl12
+wyspa bozego narodzenia	pl3
+wyspa koralowa	pl12
+wyspa ksiecia edwarda	pl3
+wyspa man	pl12
+wyspa norfolk	pl12
+wyspa polnocna	pl3
+wyspa poludniowa	pl3
+wyspa wezowa	pl3
+wyspa wielkanocna	pl12
+wyspa wight	pl12
+wyspa wniebowstapienia	pl3
+wyspac	pl21
+wyspac sie	pl3
+wyspach	pl29
+wyspe	pl19
+wyspecjalizowac	pl13
+wyspecjalizowany	pl26
+wyspiarka	pl12
+wyspiarz	pl26
+wyspie	pl36
+wysportowany	pl27
+wyspowiadanie sie	pl3
+wysprzatac	pl13
+wyspuln	wym3
+wyspy	pl36
+wyspy alandzkie	pl12
+wyspy brytyjskie	pl12
+wyspy cooka	pl12 szl4
+wyspy dziewicze stanow zjednoczonych	pl3
+wyspy heard i mcdonalda	pl12
+wyspy kanaryjskie	pl12
+wyspy karolinskie	pl3
+wyspy kurylskie	pl12
+wyspy marshalla	pl12
+wyspy nawietrzne	pl12
+wyspy normandzkie	pl12
+wyspy owcze	pl12
+wyspy podwietrzne	pl12
+wyspy salomona	pl12
+wyspy swietego tomasza i ksiazeca	pl3
+wyspy tokelau	pl12
+wyspy turks i caicos	pl12
+wyspy zawietrzne	pl12
+wyspy zielonego przyladka	pl3
+wyssac z mlekiem matki	pl3
+wystajacy gwozdz trzeba wbic	pl3
+wystapi	pl16
+wystapic	pl18
+wystapic lepiej, niz sie oczekiwalo	pl3
+wystapien	pl12
+wystapienia	pl20
+wystapienie	pl28
+wystapieniu	pl13
+wystapil	pl18
+wystapila	pl15
+wystapili	pl14
+wystapily	pl14
+wystarcza	pl31
+wystarczac	pl13
+wystarczajaca	pl14
+wystarczajace	pl15
+wystarczajacej	pl12
+wystarczajaco	pl34
+wystarczajacy	pl23
+wystarczalny	pl12
+wystarczy	pl43
+wystarczyc	pl26 szl3
+wystarczylo	pl19
+wystarczyloby	pl12
+wystartowac	pl21
+wystartowal	pl13
+wystaw	pl28
+wystawa	pl43
+wystawa swiatowa	pl3
+wystawac	pl13
+wystawca	pl26
+wystawe	pl17
+wystawia	pl27
+wystawiac	pl22
+wystawiac do wiatru	pl3
+wystawic	pl25
+wystawic do wiatru	pl3
+wystawie	pl29
+wystawienia	pl26
+wystawil	pl15
+wystawila	pl12
+wystawiona	pl25
+wystawiony	pl25
+wystawy	pl33
+wystep	pl31
+wystepek	pl14
+wystepem	pl12
+wystepie	pl13
+wystepow	pl16
+wystepowac	pl26
+wystepowac lepiej, niz sie oczekiwalo	pl3
+wystepowal	pl15
+wystepowania	pl16
+wystepowanie	pl13
+wystepu	pl17
+wystepuja	pl21
+wystepujace	pl16
+wystepujacy	pl13
+wystepujacych	pl16
+wystepuje	pl23
+wystepy	pl17
+wyster	af35
+wysterylizowac	pl13
+wystn	cy35
+wystrajac	pl3
+wystraszac	pl3
+wystraszony	pl27
+wystraszyc	pl16
+wystroic	pl13
+wystroj	pl23
+wystroj wnetrz	pl3
+wystrugac	pl13
+wystrychnac na dudka	pl3
+wystrys	cy35
+wystrzegac sie	pl3
+wystrzelenie	pl26
+wystrzelic	pl15
+wystrzelic w kosmos	pl3
+wystrzeliwac	pl13
+wystrzeliwac w kosmos	pl3
+wystymp	szl4
+wysunac	pl15
+wysunac sie	pl3
+wysuplac	pl3
+wysuplywac	pl3
+wysuszac	pl13
+wysuszyc	pl15
+wysuszyc na sloncu	pl3
+wysuwac	pl13
+wysuwac sie	pl3
+wysvinger	af35
+wyswabadzac	pl3
+wyswatac	pl13
+wyswiadczyc	szl3
+wyswiechtany	pl13
+wyswiecic	pl13
+wyswietla	pl13
+wyswietlac	pl16
+wyswietlacz	pl19
+wyswietlania	pl12
+wyswietlen	pl15
+wyswiodczac	szl3
+wyswobadzac	pl3
+wyswobodzic	pl13
+wysychac	pl13
+wysyla	pl20
+wysylac	pl28
+wysylac kopie	pl3
+wysylac zapytanie	pl3
+wysylaja	pl16
+wysylajac	pl13
+wysylal	pl12
+wysylam	pl15
+wysylamy	pl12
+wysylane	pl13
+wysylania	pl13
+wysylanie	pl13
+wysypac	pl13
+wysypac sie	pl3
+wysypiac	pl13
+wysypisko	pl29
+wysypka	pl30
+wysypywac sie	pl3
+wysyrdamak	tk22
+wyszarpnac	pl13
+wyszczerzyc zeby	pl3
+wyszczuplac	pl3
+wyszczuplic	pl13
+wyszedl	pl23
+wyszedlem	pl15
+wyszla	pl22
+wyszlam	pl16
+wyszli	pl31
+wyszlismy	pl13
+wyszlo	pl25
+wyszly	pl18
+wyszorowac	pl13
+wyszukac	pl19
+wyszukiwac	pl16
+wyszukiwania	pl30
+wyszukiwanie	pl35
+wyszukiwarka	pl35
+wyszukiwarki	pl26
+wyszyc	pl13
+wyszykowac	pl13
+wyszynskiego	pl12
+yuꞌu	xta4 mpm4
+yuꞌveꞌ	trc4
+z nadwaga	pl3
+z nagla	pl3
+z nozem w zebach	pl3
+znf	egy4
+zəhləsi getmək	az35
+zəhmli	az35
+zəhmət	az35
+zəhmət olmasa	az35
+zəhmətkes	az35
+zəhmətkeslik	az35
+zəhmətsevən	az35
+zəhrimara qalsin	az35
+zəhər	az35
+zəhərli	az35
+ŋŋ	knw4
+ǁxɛu	hnh4
+ǃwi	ktz4 hio4
+ȼiⱡmitiⱡnatanik	kut4
+ɣɯ₃₃	bfs4
+ɣɯ₃₅	bca4
+ʒ'k'ari	lzz4
+ʒ'k'uni	lzz4
+αιδεομαι	grc4
+αιδεσιμοτατος	el12
+αιδηλος	grc4
+αιδημοσυνη	el12 grc4
+αιδημων	grc4
+αιδης	grc4
+αιδιος	grc4
+αιδιοτης	el12
+αιδιοτητα	el12
+αιδοια	grc4
+αιδοιο	el34
+αιδοιολειξια	el12
+αιδοιον	grc4
+αιδοιος	grc4
+αιδοσδε	grc4
+αιδοσυνη	grc4
+αιδως	el12
+ξενα	el31
+ξεναγηση	el28
+ξεναγος	el12
+ξενεσ	el32
+ξενη	el41 grc4
+ξενησ	el25
+ξενια	el30 grc4
+ξενιδιον	grc4
+ξενο	el42
+ξενο νομισμα	el12
+ξενοδοκος	grc4
+ξενοδοχεια	el32
+ξενοδοχειο	el49
+ξενοδοχειου	el31
+ξενοδοχειων	el25
+ξενοι	el34
+ξενοιαστος	el12
+ξενοποδα	el12
+ξενος	el12 grc4
+ξενοσ	el29
+ξενου	el27
+ξενουσ	el32
+ξενοφοβια	el32
+ξενοφοβος	el12
+ξεντυνομαι	el12
+ξεντυνω	el12
+ξενυχταω	el12
+ξενυχτης	el12
+ξενων	el33 grc4
+ξενωνα	el27
+ξενωνας	el12
+ξενωνας νεοτητας	el12
+ρωχμος	grc4
+φριζιακα	el12
+φριιο	xbc4
+φρικασμος	grc4
+φρικη	el29 grc4
+φρικτο	el26
+φρικτος	el12
+φρικωδης	grc4
+φριμαιρ	el12
+φριντα	el24
+φρισσω	grc4
+аян	kk35 mn35 gld4
+аян чорук	tyv4
+аян чорук кылыр	tyv4
+аяна	kk35
+аянга	mn35
+аянгатаи бороо	mn35
+аянт	ky35
+аянч	mn35
+аянчин	mn35
+бӕмбӕг	os4
+бӕмпӕг	os4
+г дин	mk12
+гмыз	be35
+епъл	bg23
+жбогар	mk24
+идна	mk29
+идната	mk32
+идни	mk31
+иднина	mk51
+иднината	mk40
+идниот	mk32
+идните	mk35 bg25
+идно	mk26
+идно време	mk12
+идното	mk23
+онкiа	khv4
+онкология	kk35 uz35 ky35 ru28 bg12 tt4
+онкологија	mk28 sr12
+онкологія	uk26
+онкс	myv4
+онкст	myv4
+риєка	rsk4
+риєцки	rsk4
+су	ru45 kk35 agx4 cv4 evn4 atv4 alt4 tt4 udm4 uum4
+туи	bg42 tg35 ba4 cv4 koi4 kpv4 nio4 rue4 tt4
+туиах	uum4 sah4
+туигак	atv4 alt4
+туигун	ky35
+туие	sjd4
+туии	sjd4
+туикы	rue4
+туикэтуи	ckt4
+туил	mn35
+туилын цасчхөмрөг	mn35
+туимеен	alt4
+туипуу	mn35
+туит	mns4
+туитър	bg38
+туиук	alt4
+туиук табыш	alt4
+туиукка	atv4
+туиун	alt4
+туиыу	ba4
+туиыӷривых	ysr4
+туиыӽтыӄыӽтыӷа	ysr4
+туиған	ba4
+туиғақ	cjs4
+ты сам	be35 ru12
+ты сама	be35 ru12
+ты ханода	yrk4
+хац	sgh4
+хацар	mn35
+хацецца	be35
+хацець	be35
+хаця	be35
+хаціна	be35
+чӏега	inh4
+чӏегу	ani4
+чӏегӏардиг	ce4
+чӏегӏардиган кӏа	ce4
+чӏегӏера	av4
+чӏегӏераб	av4
+чӏегӏераб гъеду	av4
+чӏегӏераб каратӏ	av4
+чӏегӏералъад	av4
+чӏегӏергъеду	av4
+чӏегӏернарт	av4
+чӏел	rut4
+чӏелму	lbe4
+чӏенг	inh4
+чӏениг	ce4
+чӏер	bdk4
+чӏериидохург	ce4
+чӏериилецархо	ce4
+чӏетӏ	av4
+чӏехи	lez4
+эмтик	alt4
+эмтодос	udm4
+япсар	kum4
+џанаса	uby4
+џандар	mk38
+џандари	mk26
+џанта	ro12
+բիճ	hy35 axm4
+בגג	he26
+דוב	he43
+דוב הקוטב	he12
+דוב נמלים	he12
+דוב צעצוע	he12
+דובא	jdt4
+דובאי	he30
+דובדבן	he35
+דובון	he28
+דובון מים	he12
+דובי	he30
+דובים	he26
+דובלין	yi4
+דובניום	he12
+דובר	he46
+דובר ילידי	he12
+דוברה	he28
+דוברות	he28
+דוברי	he32
+דוברים	he26
+דוברמן	he26
+דוברמן פינצ׳ר	he12
+דוברשקרים	yi4
+דוברת	he30
+דובשא	tmr4
+ד״ר	he36 yi4
+הצל	he30
+הצלב	he32
+הצלב האדום	he12
+הצלב הדרומי	he12
+הצלבנים	he27
+הצלה	he43
+הצלחה	he48 yi4
+הצלחה און ברכה	yi4
+הצלחה וברכה	he12
+הצלחהדיק	yi4
+הצלחות	he29
+הצלחנו	he31
+הצלחת	he34
+הצלחתו	he28
+הצלחתי	he36
+הצלחתם	he28
+הצליח	he49
+הצליחה	he35
+הצליחו	he37
+הצליל	he30
+הצלילים	he27
+הצליף	he26
+הצללים	he28
+הצלם	he30
+הצלעות	he27
+הצלת	he30
+וטאפיא	yi4
+חדתא	arc4
+כירה	he26
+כירורג	yi4
+כירורגיה	he31
+כירורגיע	yi4
+כיריים	he27
+כירים	he26
+לײט	yi4
+תנו	he38
+תנובה	he28
+תנודה	he29
+תנוח	he26
+תנוחה	he32
+תנוך	he26
+תנועה	he49
+תנועות	he35
+תנועת	he39
+תנועת הצופים	he12
+תנופה	he27
+תנור	he39
+תנור חימום	he12
+תנור מקלה	he12
+תנורא	arc4 huy4
+ايم	ur48 fa39 bsk4
+ايما	ar35 ur29 bqi4
+ايماء	ar26 ur22
+ايماءه	ar26
+ايمان	ur53 fa48 ar42 pa35 ps35 sd35 ks4 ota4 fa-AF4
+ايمانا	ar29
+ايماندار	ur41
+ايمانداري	ur31
+ايمانماك	zkh4
+ايمانه	ar26
+ايمانويل	ar28
+ايمانوں	ur21
+ايماني	ur27 ar26 fa24
+ايمبولنس	ur23
+ايمبولينس	ur39
+ايمتي	ar12 ajp4
+ايمدي	chg4
+ايمرجنسي	ur34
+ايمرجنگ	ur21
+ايمز	ur21
+ايمس	ur20
+ايمسٹرڈيم	ur31 ks4 pnb4
+ايمل	ur23
+ايمن	ar43 fa42 ur26
+ايمنس	shi4
+ايمنسازي	fa12
+ايمنسٹي	ur28
+ايمني	fa47
+ايمني به واسطه سلول	fa12
+ايمني جمعي	fa12
+ايمني غير فعال	fa12
+ايمني هومورال	fa12
+ايمنيدرماني	fa12
+ايمنيسنجي پرتوي	fa12
+ايمنيشناسي	fa12
+ايمه	fa32 ar31
+ايموجي	ur32 ar26 fa12
+ايمونولوژي	fa12
+ايمي	ar30 fa28 ur23 aeb4
+ايميدازول	ar12
+ايميدازولها	fa12
+ايميزغانماق	zkh4
+ايميزون	ur22
+ايميل	fa46 ar32 acw4 ary4
+ايميلي	fa23
+ايميل‌هاي	fa22
+ايمپاير	ur28
+ايمپراطور	ota4
+ايمپراطورلق	ota4
+ايمپراطوريچه	ota4
+ايمپريس	ur22
+ايمپلنت	fa23
+ايمڤيريكل	ms12
+ايمھارڪ	sd35
+ايمہ	ur33
+بېل	ps35 ug35 gwt4
+بېل بېل	ps35
+بېل گلاد	ug35
+بېلاروس	ps35
+بېلاروسي	ps35
+بېلاروسيه	ps35
+بېلارۇسييە	ug35
+بېلايز	ps35
+بېلجيم	ps35
+بېلفاست	ug35
+بېلموپان	ug35
+بېله	ps35
+بېلوروسيه	ps35
+بېلورۇس	ug35
+بېلورۇس تيل	ug35
+بېلورۇسسييە	ug35
+بېلورۇسييە	ug35
+بېلي	gwt4
+بېلي چيڭ بولماق	ug35
+بېليجان	ug35
+بېليدين يۇقيريسي ياليڭاچ	ug35
+بېليز	ug35
+بېليق	ug35
+بېليق باقماق	ug35
+بېليق بېقيش قاچيسي	ug35
+بېليق توري	ug35
+بېليق تورينيڭ تۇتقۇسي	ug35
+بېليق تۇتماق	ug35
+بېليق تۇتيديغان سايمانلار	ug35
+بېليق تۇتيديغان يەسۋاب	ug35
+بېليق تۇتۇش	ug35
+بېليق تۇتۇش رايوني	ug35
+بېليق تۇتۇش سايمانليري	ug35
+بېليق تۇتۇش سايميني	ug35
+بېليق تۇتۇش سېۋيتي	ug35
+بېليق تۇخۇمي	ug35
+بېليق تەڭگيچيسي	ug35
+بېليق جيگيري مېيي	ug35
+بېليق سپېرميسي	ug35
+بېليق سۇغا يېتيشكەندك	ug35
+بېليق سۇغا يېريشكەندەك	ug35
+بېليق سېسيقي	ug35
+بېليق شورپيسي	ug35
+بېليق قارميقي	ug35
+بېليق قاسيريقي	ug35
+بېليق قوتۇرميچي	ug35
+بېليق قيلتيريقليري	ug35
+بېليق قيلتيريقي	ug35
+بېليق قۇرتي	ug35
+بېليق قۇيرۇقيسيمان تاختا	ug35
+بېليق قېقي	ug35
+بېليق كالپۇكي	ug35
+بېليق كۆزي	ug35
+بېليق كۆلچيكي	ug35
+بېليق كۇميليچي	ug35
+بېليق مېيي	ug35
+بېليق يولي	ug35
+بېليق يوۋلاش	ug35
+بېليق يوۋلاش مەۋسۇمي	ug35
+بېليق يوۋلاش ياريسي	ug35
+بېليق ييديشي	ug35
+بېليق يۈسۈن	ug35
+بېليق يۈسۈني	ug35
+بېليق يۈچييي	ug35
+بېليق يېليم	ug35
+بېليق يېليمي	ug35
+بېليق يەمچۈكي	ug35
+بېليق پاراشوكي	ug35
+بېليق پۇرايديغان	ug35
+بېليق پۇريقي	ug35
+بېليق پۈۋيكي	ug35
+بېليق پۈۋەكچيسي	ug35
+بېليق گۆشي	ug35
+بېليق ھيدي	ug35
+بېليق ۋە راكلار	ug35
+بېليققا يەم بولماق	ug35
+بېليقنيڭ سۇدا يۈزۈشي	ug35
+بېليقنيڭ قورساق گۆشي	ug35
+بېليقيالغۇچ	ug35
+بېليقيوتي	ug35
+بېليقچي	ug35
+بېليقچي قۇش	ug35
+بېليقچي كېميسي چيريغي	ug35
+بېليقچي يانتۇس قۇشي	ug35
+بېليقچيلار	ug35
+بېليقچيليق	ug35
+بېليقچيليق بازيسي	ug35
+بېليقچيليق ساناييتي	ug35
+بېليقچيليق سايمانليري	ug35
+بېليقچيليق كېميسي	ug35
+بېليقچيليق ييگيليكي	ug35
+بېليقچيليق پورتي	ug35
+بېليقچيليق ۋە يوۋچيليق	ug35
+بېليقگۈل	ug35
+بېليني تۇتۇپ تۇرماق	ug35
+بېليني قويۇۋەتمەك	ug35
+بېليني پۈكمەك	ug35
+بېليگە تايانماق	ug35
+بېليگە تەپمەك	ug35
+بېلچه	ps35
+بېلګراد	ps35
+بېلګه	ps35
+بېلگراد	ug35
+بېلگييە	ug35
+بېلگييە فرانكي	ug35
+بېلېنييوس بېليقي	ug35
+بېلەت	ug35
+بېلەت باھاسي	ug35
+بېلەت ساتقۇچي	ug35
+بېلەت سېتيش رۇجيكي	ug35
+بېلەت سېتيش يورني	ug35
+بېلەت سېتيش يۆيي	ug35
+بېلەت سېتيلماق	ug35
+بېلەت سېتيليپ بولماق	ug35
+بېلەت قايتۇرماق	ug35
+بېلەت كيريمي	ug35
+بېلەت كۆتيكي	ug35
+بېلەت كەسمەك	ug35
+بېلەت ييغقۇچي	ug35
+بېلەت ھېسابلاش	ug35
+بېلەت ھېسابليماق	ug35
+بېلەتسيز	ug35
+جگن	ur24
+جگنا	ur12
+جگنو	ur35
+د هغوي	ps35
+د هغە	ps35
+د هند سمندر	pst4
+رزلٹ	ur29
+شاطر	ar33 ur24 arz4 ajp4
+شاطي	ar43 fa12 afb4 acw4 ota4
+لطيف	ar44 ur35 fa30 arq4 ajp4
+لطيفا	ar28
+لطيفه	ar43 fa35 ota4
+لطيفه ايتمك	ota4
+لطيفه‌جي	ota4
+لطيفوں	ur20
+لطيفي	fa25
+لطيفہ	ur42
+لطيفے	ur25
+مبہم	ur29
+ومحاربه	ar28
+ومحاولات	ar26
+ومحاوله	ar30
+ومحبت	ur21
+ومحبه	ar27
+ومحطات	ar27
+ومحمد	ar35
+ومحمود	ar27
+يوجا	ar26
+يوجد	ar56
+يوجسلافيا	ar12
+يوجماح قوشي	tt4
+يوجنا	ur20
+يوجنو ساخالينسك	ar12
+يوجه	ar31
+يوجوسلافيا	ar26 arz4
+يوجين	ar27 fa24
+يوجۇقتۇرۇۋەتكمەك	ug35
+ٹوك	ur28
+ٹوكا	ur21
+ٹوكر	ks4
+ٹوكري	ur38
+ٹوكن	ur23
+ٹوكو	plk4 scl4 ush4
+ٹوكومن	ks4
+ٹوكيلاو	ur12
+ٹوكيو	ur39 ks4
+ٹوكيے	ush4
+ٹوكݨا	pa35
+ٽامو	sd35
+ٽامڪ	sd35
+ۋات	ug35
+ۋات ۋات	ug35
+ۋاتقان	ug35
+ۋاتيكان	ug35
+ۋاتيكان شەھيري	ug35
+ۋاتيلداق	ug35
+ۋاتيلديماق	ug35
+ۋاتېرپاس	ug35
+ܚܘܣܝܪܐ	aii4
+ܚܘܣܟܢܐ	aii4
+ܚܘܣܪܢܐ	aii4 syc4
+ܟܐܕ	aii4
+ܡܲܫܟܲܢܬܵܐ	aii4
+ܡܲܫܠܝܘܿܢܵܐ	aii4
+ܡܲܫܪܝܼܬ݂ܵܐ	aii4
+ܣܵܪܹܓ݂	aii4
+ܦܪܝܐ	aii4
+ܦܪܝܣ	aii4
+ܦܪܝܣܬܐ	aii4 syc4
+ܦܪܝܫܐ	aii4 syc4
+ܦܪܝܫܐܝܬ	aii4
+ܦܪܝܫܝܐ	aii4
+ܦܪܝܼܫܵܐ	aii4
+अनभिज्ञ	hi36
+अनभिज्ञता	hi12
+ऐंठन	hi32
+ऐंठना	hi12
+कसी	hi23
+कसीस	hi12
+गजनवी	hi20
+गजनी	hi33
+चन्द	hi29
+चन्दन	hi38 sa4
+चन्दा	hi23
+चन्द्र	hi33 sa4
+चन्द्र पंचांग	hi12
+चन्द्रकान्ति	sa4
+चन्द्रगुप्त	hi25
+चन्द्रतारक	sa4
+चन्द्रप्रभ	sa4
+चन्द्रमा	hi42 ne35
+चन्द्रमासिक सम्वत्	ne35
+चन्द्रवार	hi12
+चन्द्रशेखर	hi28
+चन्द्रिका	hi12 sa4
+ढकलणे	mr35
+दम	hi51 mr35 sa4
+दूबे	hi23
+पंगकल्पनांग	mr35
+पंगकल्पिनंग	hi12
+पंगा	hi22
+पंगारा	mr35
+पंगु	hi32
+पैपरिका	hi12
+पैपिलियोनिडी	hi12
+मटेरियल	hi20
+समूचा	hi37
+समूची	hi22
+समूचे	hi29
+समूरो	sd35
+समूल	hi22
+समूह	hi49 mr35 ne35 bho4
+समूह माध्यम	hi12
+समूह सिद्धांत	hi12
+समूह ८	hi12
+समूहकर्ता	hi12
+समूहों	hi32
+हेल	hi25
+हेलगा	mr35
+हेलमेट	hi38
+हेलस	hi12
+हेलसिंकी	mr35 hi12
+हेलिकप्टर	ne35
+हेलिकॉप्टर	hi34
+हेलियम	mr35
+हेली	hi21
+हेलीएन्थस एनस	hi12
+हेलीएन्थस टयूबरोसस	hi12
+हेलीकाप्टर	hi26
+हेलीकॉप्टर	hi29
+हेलीकोबैक्टर पाहलोरी	hi12
+हेलीकोवर्पा आर्मीजेरा	hi12
+हेलेन	mr35
+हेलो	hi36 ne35
+हेल्थ	hi31
+हेल्थकेयर	hi23
+हेल्प	hi28
+हेल्पलाइन	hi26
+हेल्मेट	mr35
+हेल्लो	hi27
+हेल्सिन्की	ne35
+আচহুৱা	as4
+গোড়া	bn29
+গোড়ায়	bn29
+গোড়ার	bn27
+গোড়ালি	bn24
+তেপায়া	bn26
+সাত	bn51 as4 bpy4 haj4
+সাত বছরের যুদ্ধ	bn12
+সাতকানিয়া	bn26
+সাতক্ষীরা	bn34
+সাতক্ষীরায়	bn25
+সাতক্ষীরার	bn28
+সাতচল্লিছ	as4
+সাতচল্লিশ	bn26
+সাতজন	bn30
+সাতটা	bn27
+সাতটায়	bn25
+সাতটি	bn34
+সাতত্ৰিছ	as4
+সাতদিন	bn26
+সাতদিনের	bn23
+সাতষট্টি	bn26
+সাতষষ্ঠি	as4
+সাতসত্তৰ	as4
+সাতাইছ	as4
+সাতাত্তর	bn26
+সাতানব্বই	bn12
+সাতানো	bn12
+সাতান্ন	bn26
+সাতান্নব্বৈ	as4
+সাতার	bn24
+সাতাশ	bn27
+সাতাশি	bn26
+সাতাশী	as4
+সাতাৱন	as4
+সাত্তার	bn30
+স্ৱাধীনতা	as4
+ৰং	as4
+ਅਰੂਬਾ	pa35
+ਅਸਧਾਰਨ	pa35
+ਗੋਹ	pa35
+ଆପୋଲୋ	or4
+ଇଜିପ୍ଟ	or4
+ଦଳିତ	or4
+ଶୋଷ	or4
+ଶୋଷିଲା	or4
+ஆலை	ta46
+ஆலைகள்	ta31
+ஆலையின்	ta26
+ஆலையில்	ta28
+ஆலையை	ta30
+குசராத்	ta12
+குசராத்தி	ta12
+குசு	ta12
+குசு விடு	ta12
+குசுகுசு	ta12
+குசும்பு	ta32
+குச்சி	ta40
+குச்சிக் கிழங்கு	ta12
+குச்சிப்புடி	ta12
+குச்சிவள்ளிக் கிழங்கு	ta12
+டைரக்டர்	ta35
+டைரக்ட்	ta27
+டைரி	ta29
+நடத்த	ta43
+நடத்தத்	ta28
+நடத்தப்	ta30
+நடத்தப்பட	ta28
+நடத்தப்படுகின்றன	ta29
+நடத்தப்படுகிறது	ta33
+நடத்தப்படும்	ta36
+நடத்தப்பட்ட	ta37
+நடத்தப்பட்டது	ta36
+நடத்தப்பட்டன	ta29
+நடத்தப்பட்டு	ta32
+நடத்தலாம்	ta27
+நடத்தல்	ta37
+நடத்தவில்லை	ta28
+நடத்தி	ta40
+நடத்திக்	ta27
+நடத்திச்	ta27
+நடத்தின	ta28
+நடத்தினர்	ta35
+நடத்தினார்	ta36
+நடத்தினால்	ta30
+நடத்திய	ta40
+நடத்தியது	ta35
+நடத்தியவர்	ta27
+நடத்தியுள்ளார்	ta28
+நடத்து	ta36
+நடத்துகின்றனர்	ta27
+நடத்துகிறது	ta30
+நடத்துகிறார்	ta27
+நடத்துநர்	ta12
+நடத்தும்	ta39
+நடத்துவதற்கான	ta26
+நடத்துவதற்கு	ta29
+நடத்துவது	ta29
+நடத்துவோம்	ta28
+நடத்தை	ta33
+ரொஷ்டு	ta12
+కులము	te35
+కులము వర్ణము	te35
+కులాసా	te35
+నెసరు	te35
+ತಂತಿ	kn35
+ತಂತಿವಾದ್ಯ	kn35
+ತಂತ್ರಜ್ಞಾನ	kn35
+ತಂತ್ರಜ್ಞಾನದ ಮೂಲತತ್ವದ ಆವಿಷ್ಕಾ	kn35
+ഉഷ്ണതരംഗം	ml35
+ഉഷ്ണമാനി	ml35
+ഉഷ്ണമാപിനി	ml35
+പലവക	ml35
+ലാറ്റിനമേരിക്ക	ml35
+ലാറ്റിന്	ml35
+ലാറ്റിൻ	ml35
+ലാറ്റ്വിയ	ml35
+ഷമാം	ml35
+ධර්මදූත ලූක් තුමා	si35
+සැක්සෆෝනය	si35
+සැකිල්ල	si35
+හෙවනැල්ල	si35
+คุรุ	th35
+ซน	th35
+ผีปอบ	th35
+มอญ	th35
+ฮมัจ	lwl4
+ฮมัญ	lwl4
+ฮ่องกง	th35
+ฮ่องกงฟุต	th35
+ฮ่องเต้	th35
+ไปสู่สรวงสวรรค์	th35
+ไปสู่สุคติ	th35
+ດູກຂ້າງ	lo35
+ດູກອ່ອນ	lo35
+༡	bo35
+ཁོང	bo35 dz4 sip4
+ཁོང་ཁྲོ	sip4
+ཁོང་ཁྲོ་ལང	bo35
+ཁོང་ཁྲོ་སྐྱེ	bo35
+ཁོང་ཁྲོ།	bo35
+ཁོང་གཉིས	bo35
+ཁོང་ཉིད	bo35
+ཁོང་ཚོ	bo35
+ཁོང་རྣམ་པ	bo35
+ཁོང་རྣམ་ཚོ	bo35
+ཁོངས	sip4
+ཁོངས་རྷོགས	sip4
+གསན	bo35
+ཏེ་ལུ་གུ་	dz4
+ཏེ་ལོ	bo35
+ཏེ་ཧི་རན	bo35
+ཟང་པོ	xkz4
+သမၣ်	ksw4
+သေဒဏ်	my35
+အဖျဉ်း	my35
+အဖျား	my35
+အဖျားဖြတ်ဆေး	my35
+အဖျားအနာ	my35
+ၵၼၢၼ်း	shn4
+ვეჯ	bbl4
+ვნება	ka35
+ვნებიანი	ka35
+ვნებითი	ka35
+ვნებითი გვარი	ka35
+ვნების კვირა	ka35
+მოწ	bbl4
+მოწამე	ka35
+მოწამეობა	ka35
+მოწამვლა	ka35
+მოწევა	ka35
+მოწევა აკრძალულია	ka35
+მოწესრიგება	ka35
+მოწეული	ka35
+მოწვევა	ka35
+მოწითალო	ka35
+მოწითალო მოლურჯო	ka35
+მოწითალო ყავისფერი	ka35
+მოწითალო წაბლისფერი	ka35
+მოწინააღმდეგე	ka35
+მოწინავე	ka35
+მოწიფული	ka35
+მოწმე	ka35
+მოწმობა	ka35
+მოწოდება	ka35
+მოწონება	ka35
+მოწყალება	ka35
+მოწყენილობა	ka35
+მოწყვეტილი ვარსკვლავი	ka35
+მოწყვინობა	lzz4
+მოწყვლადი	ka35
+მოწყვლადობა	ka35
+მოწყობა	ka35
+მოწყობილობა	ka35
+მოწყურებული	ka35
+ორძო	lzz4
+ოშავა	ka35
+წყირი	xmf4
+ታራዋ	am35
+አንዲዝ	am35
+አውስትራሊያ	am35
+አውስትራሊያ እና ኒው ዚላንድ	ti4
+አውስትራልያ	am35
+አውስትሬሊያ	ti4
+ገመድ	am35 ti4
+ᒨᐦᑯᒫᓐ	cr4
+ᓂᐅᕕᕐᕕᒃ	iu4
+ជៀសវាង	km35
+ភេ	km35 okz4
+ᠶᠡᠷᠦᠩᠬᠡᠢ ᠰᠠᠶᠢᠳ	mn35
+ᠶᠡᠷᠦᠩᠬᠡᠶᠢᠯᠡᠭᠴᠢ	mn35
+ᥐᥫ	tdd4
+ᦆᦴ	khb4
+ᮎᮥᮛᮥᮌ᮪	su4
+ᱛᱩᱭᱩ	sat4
+…jalin	mnc4
+ⰲⱑⱅⱃⱏ	cu4
+けども	ja43
+めいせい	ja12
+アカフサスグリ	ja12
+エツ゜	ain4
+カニ	ja40 ain4
+ケメィキ	ain4
+ジャー	ja42
+ジャーキー	ja12
+ジャーゴン	ja26
+ジャージー	ja32
+ジャージー島	ja12
+ジャータカ	ja12
+ジャーティ	ja12
+ジャーナリスト	ja41
+ジャーナリズム	ja34
+ジャーナル	ja35
+ジャービル	ja12
+ジャーン	ja26
+スティック	ja39
+スティレット	ja26
+スティーブン	ja35
+スティーヴ	ja30
+スティーヴン	ja28
+マシタンペ	ain4
+マタイ	ja28
+マタイによる福音書	ja12
+マタイタ	ain4
+ラグドール	ja26
+㻽	yue35
+七星瓢虫	ja12
+三角朱古力	yue35
+三角錐	ja12
+上個月日	wuu35
+不正確	ja28
+世宗	ja12
+介護者	ja12
+佛羅倫斯	yue35
+佛羅倫薩	hak35
+加強	ja12
+啤啤熊	yue35
+嗅ぎタバコ	ja12
+囫	yue35 hak35
+地熱エネルギー	ja12
+坂井	ja32
+奧康納	yue35
+媳婦	yue35
+廥	yue35 hak35
+弱くする	ja12
+忍者	ja40 yue35
+拢	yue35
+掃墓	wuu35
+曟	yue35 hak35
+服従	ja36
+東呉	ja12
+権化	ja27
+櫜	yue35 hak35
+歷史語言學	yue35
+気楽	ja40
+洗礼盤	ja12
+滙	yue35 ko12
+独創性	ja12
+珍味	ja28
+経営者	ja12
+绍	yue35
+苊	yue35
+草市	ja26
+蛇	ja41 yue35 wuu35 hak35 ko12 ryu4 gan4 cjy4 xug4 lzh4 mnp4 cdo4 mvi4 okn4
+衣架	yue35 ja12
+褲襠	wuu35
+諄	yue35 hak35 ja26 ko12 xng4
+路盤	ja26
+銾	yue35
+阴道	yue35
+隻	yue35 hak35
+額爾古納	yue35
+骸	yue35 hak35 ja30 ko12 vi12
+鳥兜	ja12
+麵	yue35 hak35 ja26 ko12 vi12
+ꁥꅇ	ii4
+ꇇꁧꇇꇰ	ii4
+ꈩꅍ	ii4
+ꋋꈨ	ii4
+ꌩꇪ	ii4
+ꒊꃀ	ii4
+ꠁꠞꠣꠇ	syl4
+ꠁꠞꠣꠘ	syl4
+ꠙꠣꠀꠠ	syl4
+ꢥꢵꢒ꣄	saz4
+ꭲᏻꮎꮩꮣꮖꮝꮧ	chr4
+ꭽꮲ	chr4
+ꮋꮟꭶꮒ	chr4
+ꮹꮆꮝ	chr4
+가져가	ko35
+가져가다	okm4
+내후년	ko12
+눈덩이	ko12
+둥글다	ko12
+말뿌리	ko12
+머리까락	jje4
+명상	ko38
+모터스	ko25
+서명하다	ko12
+서서히	ko40
+석면	ko34
+선진국	ko38
+스티비	ko22
+실내악	ko12
+십자고상	ko12
+아이유	ko27
+알려줘	ko24
+어데	ko12
+에이스	ko43
+오디션	ko41
+오디션에 참가하다	ko12
+오디션을 보다	ko12
+오디션을 열다	ko12
+우쿨렐레	ko12
+이주민	ko24
+정월	ko32 jje4
+주제가	ko12
+직무	ko43
+창백한	ko12
+코시체	ko12
+한없이	ko25
+호북	ko12
+효과음	ko32
+𐀶𐀫	gmy4
+𐎅𐎗𐎂	uga4
+𐎠𐎿𐎶𐎠	peo4
+𐤏𐤁𐤃	xpu4
+𐰴𐰢𐰍	otk4
+𑀅𑀫𑀘𑁆𑀘	pra4
+𑀓𑀸𑀬𑀭	pra4
+𑀘𑀉𑀢𑀻𑀲	pra4
+𑀘𑀉𑀢𑁆𑀣	pra4
+𑀯𑀳𑀽	pra4
+𑜒𑜢𑜃𑜫	aho4
+𒉒	xlu4 hit4 sux4
+𗘓	txg4
+𗨐	txg4
+𘘇	txg4

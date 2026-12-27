@@ -88,3 +88,17 @@ A word is chosen by two things together: how likely the slip is (keys side by si
 Measured on 2,000 real English misspellings (codespell's list, used for the test only): the right word is first 90 times in 100, and among the first three 97 times.
 Pinyin, on 700 made-up slips (no list of real ones was found): first 77, among three 92. Characters are mended by sound, by shape, by order, and by one too many or too few.
 Word frequency: wordfreq by Robyn Speer (CC BY-SA 4.0). Order of work: `dictionary.py`, `dict_fix.py`, `dict_fast.py`.
+
+## Every other language
+`js/langs.js` reads `data/lang/` (made by `tools/langs/`, run in the order of their numbers from the root of the project, with a working folder `lang/`). One file for each language holds the words that say each Chinese word, which of its meanings they belong to, and how sure that is; `find/` says which languages have a word, `s/` holds the example sentences as people have put them in that language.
+A pair of words is weighed by three kinds of evidence: they stand in the same translation table of English Wiktionary (dump of 1 October 2026, Hugging Face `DataDock/wiktextract`); the word's own Wiktionary entry has an English meaning that the Chinese word has too, counted for less the more meanings the English word has; and PanLex sources give both for one meaning (Hugging Face `cointegrated/panlex-meanings`, CC0). Weak pairs are left out where a stronger one exists. Vulgar meanings are left out.
+Sentences: Tatoeba, matched on exactly the same English sentence (Hugging Face `agentlans/tatoeba-english-translations`). How common a word is, to tell languages apart: wordfreq.
+No native speakers have read any of it. `tools/langs/7_check.py` measures it; its last figures are below.
+
+Measured 27 December 2026 on pairs people had made, hidden from the builder and then looked for again. "First" is how often the best answer was exactly the hidden word (another good word counts as wrong), "sure" the same for pairs with the highest score, "HSK 1-5" how many of those words have a meaning in the language; the rest show English.
+
+| | es | fr | de | ru | ja | pt | ko | ar | hi | vi | id | sw | th |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| First | 78 | 82 | 79 | 77 | 85 | 84 | 84 | 77 | 71 | 76 | 76 | 80 | 78 |
+| Sure | 97 | 98 | 97 | 97 | 97 | 98 | 99 | 98 | 99 | 99 | 97 | 100 | 99 |
+| HSK 1-5 | 92 | 92 | 93 | 92 | 94 | 90 | 89 | 84 | 78 | 87 | 81 | 62 | 81 |

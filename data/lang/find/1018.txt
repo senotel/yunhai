@@ -1,0 +1,3072 @@
+'a'	nv3 tzo3
+'a'a	pwn4 sm4 coc3 haw3
+'a'abas	xsy4
+'a'ahu kaua	haw3
+'a'ala	haw3
+'a'alona	haw3
+'a'alu	haw3
+'a'amar	xsy4
+'a'an	ood4
+'a'ano	haw3 sm3
+'a'anu	rap4
+'a'apol	xsy4
+'a'au	sm3 ty3
+'a'awet	chl4
+'a'awpong	xsy4
+'a'e	alu4 haw3
+'a'i	haw3 ty3 tzo3
+'a'i'olo'olo	haw3
+'a'ibay	xsy4
+'a'inola'	xsy4
+'a'is	xsy4
+'a'l	inz3
+'a'leb	xsy4
+'a'lilimuw	inz3
+'a'o	ty3
+'a'ohe	haw3
+'a'ohe mea	haw3
+'a'ole	haw3
+'a'ole au i 'ike	haw3
+'a'ole hiki ke wanana 'ia	haw3
+2ʃalaŋ	nmm4
+aqzdir	shi4
+aqzin	rif4
+bcn	ca28
+ctyr	cs24
+ctyrech	cs21
+ctyrem	cs12
+ctyrhra	cs21
+ctyrhry	cs15
+ctyri	cs40
+ctyriactyricet	cs13
+ctyriadvacet	cs17
+ctyriatricet	cs13
+ctyricet	cs28
+ctyricet ctyri	cs3
+ctyricet devet	cs3
+ctyricet dva	cs3
+ctyricet jedna	cs3
+ctyricet osm	cs3
+ctyricet pet	cs3
+ctyricet sedm	cs3
+ctyricet sest	cs3
+ctyricet tri	cs3
+ctyriceti	cs14
+ctyricitka	cs13
+ctyrikrat	cs18
+ctyrka	cs23
+ctyrlistek	cs18
+ctyrmi	cs21
+ctyrrozmerny	cs13
+ctyrsten	cs13
+ctyruhelnik	cs13
+ctyrversi	cs13
+fil	fr48 ca46 tr41 da41 sv40 no39 sr36 hr36 bs36 sq35 az35 uz35 en33 tl29
+fil a plomb	fr3
+fil a putain	fro4
+fil barbele	fr3
+fil batal	mt22
+fil beraħ	mt35
+fil d'actualite	fr3
+fil d'actualites	fr3
+fil d'aram	ca12
+fil d'ariane	fr12
+fil d'estendre	ca12
+fil d'execution	fr3
+fil dante	ht3
+fil de discussion	fr12
+fil de fer barbele	fr3
+fil de la vierge	fr12
+fil de trame	fr12
+fil dentaire	fr12
+fil dental	ca12
+fil disi	az22
+fil disi sahili	az22
+fil electrique	fr3
+fil elmasi	tr3
+fil hastaligi	tr3
+fil marsyal	ms12
+fil mija	mt22
+fil sumuyu	az22
+fil suyagi	uz35
+fil suyagi qirg'og'i	uz22
+fil suyagi qirg‘og‘i	uz35
+fil tisi	crh3
+fil verita	mt22
+fil xəstəliyi	az35
+fil ħin	mt35
+fil'tr	uz22
+fil'ye	nrf4
+fil'ye d'honneu	nrf4
+fila	it47 pt45 es43 ca41 sw35 yo35 gl35 eo35 sv32 en25 is16 mzs4 bm3 goh3
+fila india	gl35 es12
+fila indiana	pt12 it12
+filaafilii	ha22
+filabein	is3 fo3
+filabeinsstrondin	is3 fo3
+filabeinstorn	fo3
+filabeinsturn	is3
+filabel	vo4
+filaboad	vo4
+filade	rm3
+filadelfi	pdc4
+filadelfia	es36 eu35 gl35 it33 pl28 pt24 ca22 is3
+filadelfie	cs31
+filadelfii	pl25
+filadelfija	lt35 sq35 lv31 sl31 sr30 hr30 bs30
+filadelfijas	lv27
+filadelfijoje	lt27
+filadelfijos	lt28
+filadelfio	eo35
+filadelfiu	is13
+filadelfiya	tr12
+filafili	ha35
+filage	fr26
+filagoria	hu3
+filalaovana	mg35
+filalotong	ami4
+filam	hif4
+filamaboad	vo4
+filamastof	vo3
+filament	en31 fr28 no26 nn4
+filamenteux	fr26
+filamento	gl35 it30 es28 pt28
+filamentos	ro12
+filamentoso	es26 it26
+filamentosus	la35
+filamentti	fi26
+filaminana	mg35
+filamu	sw35
+filamu ya kutisha	sw35
+filamu ya ngono	sw35
+filan	tr47 sq35 az35 so35 ku35
+filan kes	ku35
+filanchi	cho4
+filande	lu4
+filandelse	sv13
+filander	de12
+filandɛ	ln4
+filanelina	mg35
+filange	it3
+filangrocca	co4
+filani	nup4
+filankes	ku35
+filankəs filankəsov	az35
+filannoo	om4
+filanonana	mg35
+filantroop	af35 nl32
+filantroopia	et35
+filantrooppi	fi26
+filantrop	cs32 pl31 sv26 ca26 da12 sr12 hr12 bs12 hu3 oc3
+filantropi	sv26 no26 id12 da12 nn4
+filantropia	pt28 it28 ca26 pl26 fi26 gl22 es16 oc4 ast3
+filantropie	cs26 ro12
+filantropija	sr12 hr12 bs12
+filantropio	eo35 csb3
+filantropkinja	hr12
+filantropo	eo35 it29 pt27 gl22 es16
+filantropy	fy4
+filanzane	fr12
+filapodemia	it12
+filar	pl33 ca28 es26 is12
+filar prim	ca12
+filare	it30
+filargiria	pt3
+filaria	es26 it26 id12
+filaria di medina	it12
+filariaasi	fi12
+filariasi	it12
+filariasis	es26 id12
+filariose	fr26 pt26
+filariosi	it26 ca12
+filarioza	ro3
+filarmonic	ro12
+filarmonica	it33 ro28 es18 pt15
+filarmonicii	ro28
+filarmonico	it26 es13 pt3
+filarsela all'inglese	it3
+filas	ha35 es32 pt28
+filasepulop	vo3
+filasta	kdr3
+filastica	es3
+filastrocca	it30
+filat	ebk4
+filateelia	et35
+filatelefia	sm4
+filateli	sv26 no26 id12 tr12 da12 nn4
+filatelia	es26 pt26 it26 fi26 ca13 hu3
+filatelico	it26 es13
+filatelie	nl26 cs26 ro12
+filatelija	lv12
+filatelis	id12
+filatelist	et35 nl26 sv26 no26 tr12 ro12 da12 nn4 crh4
+filatelista	gl35 es26 pt26 pl26 cs26 it12 hu12 sk12 ca12
+filatelisti	fi26
+filatelistka	pl12
+filatelistyka	pl26
+filato	it33
+filatoio	it26
+filattiera	it26
+filatura	it27
+filature	fr23
+filavaf	vo4
+filavin	vo4
+filazantsara	mg35
+filazap	vo3
+filaːl e	brk4
+filbma	se4
+filbmadahkki	se4
+filc	pl26 cs26 hu12 sr12 hr12 bs12 dsb4
+filcan	crh4
+filch	ms22
+filcka	cs26 sk12
+filclauz	wym3
+filcs	lv12
+filctoll	hu12
+fildes	ro21
+fildiferro	it12
+fildish	sq35
+fildishte	sq22
+fildisi	tr23
+fildisi kiyisi	tr3
+fildisi kule	tr3
+fildisi sahili	tr3
+fildzan	sr3 hr3 bs3
+file	en48 it47 nl44 fr43 tr37 id36 vi36 ku35 ga35 tl34 sl34 de33 hi30 ta30
+file del linwe	wa3
+file indienne	fr12
+file mignon	pt3
+file system	it12
+file transfer protocol	de12 nl12 hu12 ia4 gsw4
+file z ryb	sk3
+filea	xfa4
+fileanta	gd4
+fileantach	gd4
+filecht	frr4
+filedelfiya	tr12
+fileepihvi	fi26
+fileira	pt34
+fileiras	pt27
+fileki	sr12 hr12 bs12
+fileli cop kovasi	tr3
+fileli cop kutusu	tr3
+filem	ms57 id22 jv4
+filem aksi	ms12
+filem bisu	ms12
+filem dokumentari	ms12
+filem pendek	ms12
+filem seram	ms12
+fileme	st4
+filemnya	ms26
+filemon	pt13 jv4
+filemonam	lv12
+filemoni	sw35
+filemonsbraevid	fo3
+filemu	tvl4 sm3 tkl3
+filen	sv27 da27 no26
+filendelse	no26 da12
+filending	nn4
+filene	no26
+filentehana	mg35
+filenya	id24
+fileo	xfa4
+fileovana	mg35
+filer	fr40 da31 sv29 no29 en24
+filer a l'anglaise	fr3
+filera	ca33
+fileres	ca22
+filerna	sv24
+filerne	da24
+files	en45 ca32 tl30 nl29 fr27 hi26 ta26 vi25 it25 id24 pt23 ko22 da21 no20
+filet	fr40 de29 en28 no27 pl26 ca23 ro12 nrf4
+filet a cheveux	fr3
+filet de peche	fr3
+filet de poisson	fr12
+filet de securite	fr3
+filet de securite sociale	fr3
+filet mignon	fr12 fi12
+filet rybny	pl12
+filetage	fr26
+filetatop	vo4
+filetatopafon	vo3
+filete	es31 pt26
+filete de carne	pt12
+filete de peixe	pt12
+filete minon	es3
+filete t bone	es3
+filetes	es30
+filetes de pescado	es12
+fileton	vo3
+filetowac	pl3
+filets	fr28
+filetternavn	no12 nn4
+filetti	it29
+filetti di pesce	it12
+filetto	it32
+filfa	es26
+filfel	mt35
+filferro	ca34
+filferro espinos	ca3
+filfil	ku35 ami4
+filformat	sv26
+filga	mt22
+filgħaxija	mt35
+filgħodu	mt35
+filh	idb4 oc4 pro4
+filh de puta	oc4
+filha	pt53 mwl4 oc4
+filha unica	pt3
+filhaq	ssf4
+filharmonia	pl29 fi26
+filharmonic	ca13
+filharmonica	ca9
+filharmonie	cs38
+filharmonii	pl24
+filharmonije	sl25
+filharmonijos	lt27
+filharmoninen	fi26
+filharmonisch	nl26
+filhas	pt34
+filheta	oc4
+filhinho da mamae	pt3
+filhinho de papai	pt12
+filho	pt56 mwl4
+filho da mae	pt3
+filho da puta	pt12
+filho de deus	pt12
+filho de peixe, peixinho e	pt3
+filho do homem	pt12
+filho ilegitimo	pt3
+filho prodigo	pt3
+filho unico	pt3
+filhos	pt53
+filhota	pt28
+filhote	pt38
+filhote de aguia	pt3
+filhote de ave	pt12
+filhote de cao	pt3
+filhote de cisne	pt12
+filhote de urso	pt12
+filhotes	pt29
+fili	ha35 it30 tl23 lzz4 nia4 sga4 sm4 gul4 to4 no3 da3 nn3 frp3
+filia	la35 pl34 es26 pt26 gl22 ia4 lmo4 nov4 fi3 ca3
+filia fratris	la35
+filia infante	ia4
+filia regis	la35
+filia sororis	la35
+filiaal	nl36 et35
+filiacao	pt22
+filiacio	ca10
+filiado	pt25
+filiais	pt23
+filial	ca40 es38 pt36 sq35 az35 uz35 gl35 da33 sv32 no30 en26 fr26 ro12 crh4
+filiala	ro33
+filialai	lt26
+filialas	lt42
+filiale	fr41 de40 it38 lv29 ro28 lt26
+filialei	ro30
+filialen	de28 nl25
+filialer	da22
+filiales	fr26 es24 lv17
+filiali	it25 lv16
+filialis	la35
+filialo	lt32 io4
+filials	ca21
+filiaster	la35
+filiastra	la35
+filiatie	ro3
+filiation	fr26
+filib	gd4
+filibbin	shi4
+filibe	tr12
+filibiin	so35
+filibuster	en29 de26 nl26 no26 da12
+filibusteri	fi12
+filibusterisme	ca26
+filibusterismo	tl28
+filibustern	de12
+filibustero	es26
+filice	ia4
+filiche	sc3
+filichii	rup4
+filici	scn4
+filicidio	es26 pt13
+filicineo	es3
+filidakandel	vo4
+filidecht	mga4 sga4
+filidelfi	pdc4
+filidom	vo3
+filie	cs26 nov4 ro3
+filien	rm4
+filiera	it33 ro17
+filiere	fr28
+filieres	fr15
+filieu	nrf4
+filifili	sm4
+filiforoteto	io4
+filig	ebk4 ksc4 vo4
+filighe	sc4
+filigineacht	ga22
+filignano	it26
+filigo	ln3
+filigorie	ro3
+filigraan	nl26
+filigraani	fi26
+filigran	sq35 de27 pl26 sv26 no26 cs13 id12 tr12 ro12 da12 sr12 hr12 bs12 sl12
+filigrana	eu35 it28 es26 ca26
+filigranarbeit	de26
+filigranas	lt12
+filigrane	fr31
+filigraner	fr12
+filigrano	eo35 io4
+filiino	io4
+filika	tr12
+filiko	eo35
+filildi	is3
+filim	tbc4
+filimbi	sw35
+filimbi ndogo	sw35
+filimeala	ga22
+filimi	lzz4
+filimica	ro3
+filimina	ro3
+filimon	ro24
+filimumu	mqs4
+filin	neu4 es3
+filin jirgin sama	ha35
+filina	eo35
+filing	en40 mfe4
+filinia	scn4
+filiniga	scn3
+filino	eo35
+filio	eo35 io4 ia4 nov4
+filio illegitime	ia4
+filiocht	ga22
+filip	sr46 hr46 bs46 cs44 ro44 sk42 sv41 no41 pl39 nl38 da37 is31 sl28 en26
+filipa	cs30 sk27 pl26 pt25
+filipaina	sm4
+filipaini	fj4 to4
+filipas	lt28
+filipe	pt42 gl35 en25 oc4
+filipenes	wa4
+filipens	da12
+filipescu	ro24
+filipi	ca18 jv4 tum4
+filipiene	li4
+filipiin	ff4 fuc4 wo4 yav3
+filipiini meri	et35
+filipiini saared	et35
+filipiini saarestik	et35
+filipiinid	et35
+filipiiniq	vor4 vro4
+filipijn	nl26
+filipijnen	nl42 fy4
+filipijnenzee	nl12
+filipijns	nl26
+filipijnse	nl41
+filipijnse koekoeksduif	nl12
+filipin	ha35 pl25 ku22 diq4 ht4 kab4 nmg4 wa4 wo4 ast3 bas3 ewo3
+filipin denizi	tr12
+filipin e	pms3
+filipina	id44 ms42 mg35 es32 tl31 en30 ace4 bug4 iba4 jv4
+filipina maro	eo35
+filipinach	pl26 cs12
+filipinah	nci4
+filipinai	lt33
+filipinak	eu35
+filipinanino	eo35
+filipinano	eo35
+filipinas	tl42 es42 pt42 gl35 lv18 an4 bcl4 nch4 nhn4 nci4 ilo4 kea4 oc4 pam4
+filipinczyk	pl13
+filipine	ro36 sq35 rw35 khq4 ses4 twq4 vec4 dje4
+filipine deti	sq35
+filipineach	ga22
+filipinec	cs13
+filipineh	smn4
+filipinen	fy4
+filipines	ca42 ast4 ie4 nov4
+filipinet	sq35
+filipinetako itsasoa	eu35
+filipinez	ro12 br4
+filipineza	ro3
+filipini	sr32 hr32 bs32 sl31 yo22 bm4 io4 sg3
+filipini nutome	ee4
+filipinis	ga22 fur4
+filipinka	pl26 cs13
+filipinler	tr35
+filipinn	gcf4 lmo4 mfe4
+filipino	tl53 en37 gl35 es34 pt33 fr26 de26 nl26 asa4 bcl4 ebu4 guz4 kam4 ki4
+filipinoj	eo35
+filipinong	tl27
+filipinos	en32 tl27
+filipins	tpi4
+filipinska	sv12
+filipinske more	cs3 sk3
+filipinski	pl17
+filipinsko more	sr12 hr12 bs12
+filipinsko morje	sl12
+filipinsky	cs13
+filipinu	lt13
+filipinu jura	lt3 lv3
+filipiny	pl35 cs21 sk20 dsb4 szl4 hsb4
+filipinys	kw4
+filipinɛ	ln4
+filipio	eo35
+filipiŋ	mua4
+filipo	eo35 tl24 vec3
+filipopoje	sq22
+filipos	tl36 es26 ca26
+filippa	sv24
+filippi	it36 af35 pl26 sv26
+filippiinien saaristo	fi12
+filippiinienkakikyyhky	fi3
+filippiinienmeri	fi12
+filippiinilainen	fi14
+filippiinit	fi32
+filippiinnat	se4
+filippiino	fi26
+filippin	az35 uz35 ug35 tzm4
+filippin dengizi	uz35
+filippin dənizi	az35
+filippina	it31
+filippinad	vep4
+filippinane	nn4
+filippinar	nn4
+filippinare	sv26
+filippinarhavet	nn4
+filippinas	rm4
+filippine	it39
+filippinene	no38
+filippiner	no26
+filippinergjokdue	no3
+filippinerhavet	no12
+filippinerna	sv36
+filippinerne	da35
+filippingokduva	sv3
+filippini	mt35 it33 co4
+filippinier	sv26
+filippinler	tk35 crh4
+filippinli	az35
+filippinn e	lij3
+filippinno	gur4
+filippino	it32 hu3
+filippino tenger	hu3
+filippinsk	no29 da12 nn4
+filippinska	sv30
+filippinska sjon	sv3
+filippinske	da22 no20
+filippinske hav	da12
+filippo	it45 en26
+filippoi	fi12
+filippopoli	it26
+filippos	sv26 fi26
+filippseyjahaf	is12
+filippseyjar	is30
+filippseyjum	is24
+filippu	scn4
+filippus	et35 nl26 fi26 is25
+filippyn	af35
+filippyne	af35
+filippyner	af35
+filippyns	af35
+filippynse eilande	af35
+filippynse see	af35
+filips	lv39
+filipsescu	rup4
+filipsoyggjar	fo4
+filipstad	sv24
+filipu	zdj4
+filipuans	vo3
+filipus	id12
+filipynske see	fy4
+filipǝn	ksf4
+filis	kea3
+filisidadi	kea4
+filisiin ungilis	yav3
+filisitiya	tum4
+filispiti	lzz3
+filistan	vo4
+filistanef	vo4
+filistanefik	vo4
+filistanik	vo4
+filistar	nn4
+filistari	fo4
+filiste	sv3
+filistea	es26 it26 ca26 pl12 oc3
+filistealainen	fi26
+filisteia	pt26
+filisteisk	sv12
+filisteo	es26 it26 tl24
+filister	pl26 no26 da12
+filisteri	fi12
+filisterski	pl12
+filisteu	pt26 ca26 oc3
+filistia	pt13 it12
+filistijn	nl26
+filistijnse	nl26
+filistik	vo4
+filistin	tr46 ku22 crh4 cs3 sga3
+filistina	ang4
+filistineach	ga22
+filistini	ku22
+filistinli	tr42
+filistio	eo22
+filistiya	nv3
+filistiya dine	nv3
+filisto	eo22
+filistros	sv3 no3
+filistujo	eo22
+filistyn	pl12
+filistynka	pl12
+filiszter	hu12
+filiszteus	hu12
+filitin	ku22
+filitnayis	zza3
+filiulo	io4
+filius	la35
+filius dei	la35
+filius fratris	la35
+filius hominis	la35
+filius sororis	la35
+filix	la35
+filiz	tr40 az35
+filiz ano	mzs4
+filiz natal	mzs4
+filizanka	pl16
+filizid	de12
+filizlenmek	tr12
+filiɓusa	swb4
+filje	ruo4
+fill	ca54 en46 sq35 ga35 tl23 is20 gd4 ksh4 pdc4 non3
+fill de puta	ca12
+fill prodig	ca3
+fill unic	ca3
+filla	ca51 gl35 an4 fax4 pro4 sc4
+filla de puta	gl35
+filla unica	gl22 ca3
+fillanda	shi4
+fillannia	scn4
+fillar	gl35 gag3
+fillari	fi32
+fillastra	gl35 ca26
+fillastre	ca29
+fillastro	gl35
+fillatre	fr3
+fille	fr54 no27 nn4 ksh4 nrf4 enm4 frm4 fro4 pdc4
+fille au pair	fr12
+fille chat	fr3
+fille de	fr12
+fille de comptoir	fr12
+fille mere	fr3
+fille publique	fr12
+fille unique	fr12
+fillebiter	no27
+filledokke	no26 nn4
+filledukke	no26
+filleme	ksh4
+fillen	lb4 enm4 odt4
+filleonkel	no26
+filler	en34 tr26 no24 tl23
+fillerekbol	hu3
+filles	fr41 ca34
+fillestar	sq35
+filletante	no12
+fillette	fr38
+fillettes	fr22
+filleul	fr30
+filley	gv3
+filli	mt35
+fillid	sga4
+filliimbi	irk4
+fillim	sq35
+fillimi	sq35
+fillipiine	ksh4
+filliu	gv4
+fillka	arn4
+fillkun	arn3
+fillo	sq35 gl35 an4 snk3
+fillo de gaaza	gl35
+fillo de puta	gl35
+fillo unico	gl22
+filloa	gl35 es12
+filloj	sq35
+filloj ze	sq35
+fillol	ca26 fro4
+fillon	fr34
+fills	ca44 en37
+filltean	ga22
+fillu	fax4
+film	id56 hu55 pl55 it55 tr55 nl55 da54 fr54 cs53 ro52 de52 sv52 sk52 en52
+film akcji	pl12
+film animowany	pl12
+film banyosu ilaci	tr3
+film culte	fr12
+film d'action	fr12
+film d'epouvante	fr3
+film d'horreur	fr12
+film de groaza	ro3
+film de lung metraj	ro12
+film de scurt metraj	ro12
+film dlugometrazowy	pl3
+film documentaire	fr12
+film documentar	ro12
+film dokumentalny	pl12
+film dokumentar	sq35
+film dokumenter	id12
+film dzwiekowy	pl3
+film estirable	es12
+film etirable	fr3
+film fabularny	pl12
+film grozy	pl12
+film horor	id12
+film horror	sq35 it12
+film idol	ro12
+film katastroficzny	pl12
+film kostiumowy	pl12
+film krotkometrazowy	pl3
+film me kartone	sq22
+film me tmerre	sq35
+film muet	fr12
+film mut	ro12
+film negatif	fr3
+film niemy	pl12
+film parlant	fr12
+film pelnometrazowy	pl3
+film pendek	id12
+film pour adultes	fr12
+film rysunkowy	pl12
+film sensacyjny	pl12
+film tal biza'	mt22
+film tal orrur	mt22
+film und buhnencosmetologe	de3
+film und buhnencosmetologin	de3
+film vizatimor	sq35
+film yonetmeni	tr3
+film za odrasle	sr12 hr12 bs12
+filma	lv53 sv41 sl39 eu35 is31 lt26 ro25 pt23
+filma tirse	ku22
+filmaaminen	fi26
+filmach	pl32
+filmacio	ca22
+filmacio a intervals	ca3
+filmacion	es23
+filmacion por intervalos	es3
+filmada	pt23
+filmade	sv29
+filmado	pt28 es24
+filmagem	pt39
+filmagem em intervalos	pt12
+filmagens	pt28
+filmai	lt36 lv32
+filmais	lt27
+filmalskare	sv13
+filmam	lv22
+filmami	pl26
+filmams	lt27
+filmando	pt27 es23
+filmar	pt40 ca38 sv29 es26 sk19 ast4 oc4
+filmare	it33 ro30
+filmarea	ro26
+filmari	ro14
+filmarile	ro14
+filmarka	sk3
+filmaro	eo35
+filmas	lt52 lv42
+filmat	ro33 sv25
+filmata	fi26 ro11
+filmate	ro27
+filmati	it30
+filmatisointi	fi26
+filmato	it31
+filmausmateriaali	fi12
+filmautor	de26
+filmautorin	de26
+filmavimas	lt28
+filmavimo	lt32
+filmavo	lt26
+filmbearbeitung	de26
+filmben	hu34
+filmbildner	de26
+filmbol	hu14
+filmbranche	da12
+filmbransch	sv12
+filmbransjen	no21
+filmde	tr35 nl22
+filmdeki	tr27
+filmden	tr28
+filmdrama	hu17
+filmduk	sv26
+filme	pt55 no42 ro41 da40 es38 de37 lt37 sk36 gl35 sl33 tr32 fr26 lv14 ast4
+filme cult	pt12
+filme de acao	pt3
+filme de terror	gl35 pt12
+filme mudo	pt12
+filmeaza	ro12
+filmech	cs32
+filmede	da24
+filmee	fr11
+filmek	hu38
+filmekben	hu29
+filmeket	hu32
+filmele	ro34
+filmelor	ro30
+filmem	pl31 cs30
+filmemachen	de26
+filmemacher	de36
+filmemacherin	de27
+filmen	sv41 no40 da38 de34 nl32 hu26 lb4 ang4
+filmene	no34 da30
+filmens	da29 sv26 no25
+filmer	sv40 no39 fr29 da26 de26 nrf4
+filmerin	de26
+filmerna	sv32
+filmertarfik	kl4
+filmes	pt40 hu33 es24 fr9
+filmesana	lv16
+filmesanas	lv19
+filmet	hu38 no32 da28 lv16
+filmethie	nrf3
+filmeto	eo35
+filmez	hu12
+filmezes	hu17
+filmfelvetel	hu3
+filmfestival	nl38 sv22
+filmfesztival	hu27
+filmforfattar	nn4
+filmforfattare	sv13
+filmforfatter	no26 da12
+filmforgatas	hu3
+filmfotograf	sv26 da12
+filmgeschichtlich	de12
+filmgrosse	de3
+filmgyartas	hu3
+filmhez	hu28
+filmhistoria	sv26
+filmi	tr41 fi38 sl33 kl4
+filmiaineisto	fi12
+filmibeat	ta27
+filmic	ca13
+filmie	pl38
+filmifestivaali	fi26
+filmifestival	et35
+filmih	sl32
+filmijuhlat	fi12
+filmik	pl34
+filmikamera	fi26
+filmiki	pl32
+filmikortti	fi12
+filmikow	pl17
+filmiku	pl31
+filmiliorpoq	kl4
+filmilo	eo35
+filmimaterjal	et35
+filmin	tr37 fi27
+filminayttelija	fi3
+filminde	tr33
+filmindeki	tr27
+filminden	tr27
+filmindustri	no26 da12 nn4
+filmindustrie	de29 nl27
+filmine	tr28
+filming	en42 no33
+filmini	tr32
+filminin	tr33
+filmino	it26
+filminstruktor	da18
+filmioperaator	et35
+filmipar	hu12
+filmique	fr26
+filmirulla	fi26
+filmisch	de26
+filmitaht	et22
+filmitahti	fi13
+filmitegija	et35
+filmiteollisuus	fi26
+filmiyle	tr27
+filmje	hu33
+filmjeben	hu12
+filmjei	hu29
+filmjet	hu13
+filmjolk	sv18
+filmkamera	sv26 no26 nn4
+filmkannare	sv13
+filmkeunst	fy4
+filmklappe	de26
+filmklipp	sv23
+filmkocka	hu12
+filmkomodie	de13
+filmkritiker	sv26
+filmkunst	nl26
+filmle	tr26
+filmleinwand	de26
+filmler	tr36
+filmlerde	tr30
+filmlerden	tr28
+filmlere	tr27
+filmleri	tr37
+filmlerin	tr30
+filmlerinde	tr28
+filmlerinden	tr28
+filmlerini	tr28
+filmlerinin	tr28
+filmmager	da12
+filmmakare	sv26
+filmmaker	en36 nl36 no26 tl26
+filmmakers	en35 nl23
+filmmateriaal	nl28
+filmmaterial	de30 sv26
+filmmateriale	no26 da12
+filmmaterialo	eo35
+filmmel	hu26
+filmmeter	de12
+filmmuveszet	hu19
+filmnek	hu27
+filmning	sv29
+filmnya	id33
+filmo	lt40 eo35 es10 io4 lad4 vot3
+filmoch	sk32
+filmodruk	pl12
+filmom	sk32 sl29
+filmoteca	ca23
+filmou	pt26
+filmov	sk37 sl37
+filmova	cs17 sk15
+filmove	cs21 sk18
+filmoveho	sk17 cs17
+filmovej	sk31
+filmovem	cs13
+filmovom	sk27
+filmovou	cs28
+filmovu	sk14
+filmovy	cs19 sk18
+filmovych	cs18 sk18
+filmow	pl25
+filmowa	pl28
+filmowe	pl30
+filmowego	pl29
+filmowej	pl30
+filmowi	pl25
+filmowiec	pl29
+filmowy	pl32
+filmowych	pl28
+filmowym	pl27
+filmpje	nl34
+filmpjes	nl34
+filmproducent	nl26
+filmproduktion	da12
+filmre	hu28
+filmregisseur	nl36 af35 de27
+filmregisseurin	de26
+filmregisseuse	af35 nl12
+filmregissor	no24 sv13
+filmregistrilo	io4
+filmrendezo	hu23
+filmreszlet	hu3
+filmriss	de26
+filmrol	hu12
+filmrulle	sv26
+films	en46 nl40 fr39 tl35 de31 ca30 es25 hi24 da23 sv21 no21
+filmschaffende	de26
+filmschaffender	de26
+filmset	nl26
+filmsjonleikari	fo3
+filmska	sl29
+filmskadespelare	sv13
+filmskadis	sv3
+filmskapar	nn4
+filmskapare	sv30
+filmskaper	no29
+filmskarm	sv3
+filmske	sl32
+filmskega	sl30
+filmskem	sl28
+filmski	sr43 hr43 bs43 sl33
+filmski materijal	sr12 hr12 bs12
+filmskih	sl32
+filmsko	sl31
+filmsorozat	hu12
+filmstar	de30
+filmster	nl30
+filmstjarna	sv13
+filmstjerne	no28 da12 nn4
+filmstrio	eo35
+filmszenarist	de12
+filmszenaristin	de12
+filmszinhaz	hu3
+filmsztar	hu3
+filmt	nl25
+filmtheater	de26
+filmu	lv43 cs41 pl41 sk39 sl36 lt29 is27
+filmui	lt29
+filmuka	lt14
+filmul	ro39
+filmulet	ro18
+filmului	ro36
+filmuntertitel	de12
+filmuose	lt32
+filmuota	lt27
+filmuoti	lt40
+filmuotis	lt27
+filmur	is24 fo4
+filmus	lt35
+filmvaszon	hu3
+filmy	sk47 pl40 cs38
+filmyn	gv4
+filnavn	no26
+filnavnsuffiks	no12 nn4
+filnik	dsb4
+filo	it46 tr41 es38 gl35 eo35 pt29 en24 mg22 ca13 da12 an4 sm4 to4 osx3
+filo a piombo	it12
+filo del ragionamento	it12
+filo elettrico	it12
+filo interdentale	it12
+filo metallico	it12
+filo spinato	it12
+filoberht	odt4
+filobus	it27
+filodramatico	es3
+filodrammatico	it26
+filogeneza	pl12
+filogenezo	io4
+filogenia	pt26
+filogenie	ro12
+filogenija	hr12
+filoha	mg35
+filokana	mg35
+filoleg	ca22
+filolog	sr37 hr37 bs37 ro30 pl26 cs26 sv26 no26 da12 nn4 sk3 oc3
+filologa	it26 gl22 ca16 es13 pt3 ast3 oc3
+filologe	nl12 lv3
+filologi	sv26 no26 fi26 id12 ms12 da12 nn4
+filologia	ca38 it34 pl32 pt26 fi26 es20 oc4 sc4 hu3 sk3
+filologia klasyczna	pl12
+filologicka	sk3
+filologie	ro37 af35 nl26 cs26
+filologij	lud4
+filologija	sr31 hr31 bs31 lt31 mt22 sl12 lv3
+filologijas	lv11
+filologijos	lt30
+filologino	eo35
+filologio	eo35 io4
+filologista	pt12
+filologiya	az35 tk22 crh4
+filologji	sq35
+filologo	eo35 it30 gl22 es14 pt13
+filologs	lv12
+filologu	ast3
+filologus	hu3
+filologusno	hu3
+filoloji	tr12
+filolojia	sw35
+filoloog	nl26
+filoloogia	et35
+filoloxia	gl22 ast3
+filolozka	pl13 cs13
+filomana	mg35
+filomanosana	mg35
+filomena	ast4
+filon	fr22 es16
+filone	it27
+filonien	fr12
+filoo	om4
+filooras	woe4
+filop	vo4
+filoraeda	la35
+filosfa	mt35
+filosfu	mt35
+filoso	es26
+filosof	da37 no36 az35 uz35 tk35 cs33 sv32 ro27 ca27 nn4 kaa4 lud4 oc3
+filosofa	it27 gl22 pt18 ca16 es14 oc3
+filosofai	lt27
+filosofal	es28
+filosofare	it26
+filosofas	lt43
+filosofe	nl26
+filosofek	kw4
+filosofen	nl26 sv23 no22
+filosofer	no23 sv22 kw4
+filosoffer	da22
+filosofi	no42 da42 id41 sv40 fi38 it28 ro24 nn4 ce4
+filosofia	it47 pt46 ca46 fi39 eu35 es33 ro30 gl22 rup4 cbk4 ilo4 lld4 lij4 nov4
+filosofia del absurdo	es3
+filosofiaa	fi26
+filosofian	fi31
+filosofian tohtori	fi12
+filosofias	pt22
+filosofic	ro25 ca21 oc4
+filosofica	it26 ro12 es12 pt12 ca10
+filosoficas	es10 pt10
+filosofice	ro27
+filosofiche	it24
+filosofici	it24
+filosofico	it37 es22 pt22 gl22
+filosoficu	ast3
+filosofie	nl41 cs37 af35 ro32 fur4 li4
+filosofie kandidatexamen	sv12
+filosofiei	ro27
+filosofien	no25 da24
+filosofieth	kw4
+filosofii	ro24
+filosofiija	se4
+filosofij	lud4
+filosofija	lt44 mt35 lv25
+filosofijoje	lt26
+filosofijos	lt36
+filosofikum	da23
+filosofin	sv23
+filosofinen	fi33
+filosofis	id27
+filosofisch	nl33
+filosofische	nl26
+filosofisk	no36 da34 sv34 nn4
+filosofiska	sv25
+filosofiske	no25 da25
+filosofiya	tk22 ba4 kaa4
+filosofka	cs26
+filosofo	it41 eu35 lt29 es27 pt26 gl22 an4 nap4
+filosofores	kw4
+filosofos	es14 pt13
+filosofs	ca11
+filosofu	lt15 ast3
+filosoful	ro26
+filosofy	fy4
+filosoof	nl38 et35 af35 frr4 fy4
+filosoofia	et35 vro4
+filosop	vo4
+filosopan	vo4
+filosu	tr29
+filosufia	co4
+filot	vo4
+filotaikina	fi12
+filotav	vo4
+filoteig	de12
+filotraquea	es3
+filotraqueia	pt12
+filou	fr28 nrf4
+filouterie	fr26
+filoveicolo	it12
+filovirus	fi12
+filoxofia	vec3
+filoxofico	vec3
+filozoafa	ro3
+filozof	sr41 hr41 bs41 pl39 sl39 tr39 sk38 sq35 ro35 cs35 ku22 csb4 dsb4 hsb4
+filozofa	sk27 sl25
+filozofe	sq35 lv12 wa4
+filozofeye	wa4
+filozofi	sq35 sl25 ht4
+filozofia	pl41 sk40 eo35 ro28 hu27 mg22 lad4 tet4
+filozofiai	hu26
+filozofiar	io4
+filozofic	ro32
+filozofice	ro24
+filozoficka	cs12
+filozoficke	cs14 sk13
+filozofickej	sk30
+filozoficky	cs15
+filozoficzny	pl33
+filozoficznych	pl25
+filozofie	ro40 cs39 sk32 pl15
+filozofiezh	br4
+filozofii	pl33 cs27 sk27
+filozofija	sr42 hr42 bs42 sl41 lv39 dsb4 hsb4
+filozofijas	lv32
+filozofije	sl33
+filozofiji	sl27
+filozofijo	sl32 szl4 csb3
+filozofiju	lv30
+filozofikus	hu30
+filozofinja	sl12
+filozofio	eo35 io4
+filozofiou	sk28
+filozofisks	lv12
+filozofiu	sk30
+filozofka	pl26 cs26 sk12 csb4 hsb4
+filozofkinja	sr12 hr12 bs12
+filozofo	eo35 io4 lad4
+filozofow	pl13
+filozofs	lv37
+filozofska	sl26
+filozofske	sl30
+filozofski	sl31
+filozofskih	sl25
+filozofsko	sl27
+filozofu	lv26
+filozofu akmens	lv12
+filozofus	hu24
+filozofy	mg35
+filozonka	csb4
+filpen	ms12
+fils	fr54 ca32 lv28 en24 nrf4
+fils a maman	fr3
+fils a papa	fr3
+fils de	fr12
+fils de dieu	fr12
+fils de l'homme	fr12
+fils de la vierge	fr12
+fils de putain	fr12
+fils de pute	fr12
+fils du ciel	fr12
+fils prodigue	fr12
+fils unique	fr12
+filsafat	id41 ms21 jv4 su4
+filsatre	fr3
+filsbein	nn4 is3
+filse	gwd3
+filseira	gl35
+filst	enm4
+filstorlek	sv26
+filstorrelse	no13
+filsuf	id36 ms12
+filsystem	sv26 no26 da12
+filt	sv39 da30 no27 nn4
+filtar	sv25 sr12 hr12 bs12
+filten	sv23
+filter	en43 de41 id41 no40 sv40 sk39 da38 nl38 sl37 sr35 hr35 bs35 et35 af35
+filterblase	de27
+filterboble	no12 nn4
+filterbubbla	sv26
+filteren	nl36
+filteret	da25 no23
+filtern	de35
+filterpapier	de26
+filters	en39 nl26 tl22
+filtr	cs39 pl38 az35 uz35 tk35 crh4
+filtr powietrza	pl12
+filtra	es24 ca22 ro12 nn4
+filtraat	nl26
+filtraatti	fi12
+filtracao	pt17
+filtrace	cs31
+filtracia	sk3
+filtracija	sr12 hr12 bs12 sl12
+filtracio	ca23
+filtracion	es22
+filtraciones	es23
+filtracions	ca23
+filtracja	pl26
+filtracna bublina	sk3
+filtrado	es25
+filtrage	fr22
+filtragem	pt24
+filtraggio	it30
+filtraj	ro12
+filtrar	ca36 es35 pt35 oc4
+filtrare	it35 ro34
+filtras	lt38
+filtrasi	id12
+filtrat	ca34 fr26 de26 id12 ro12 sv12
+filtratie	nl26
+filtration	en33 fr32 de26 sv26
+filtrato	it32
+filtrazione	it30
+filtre	fr40 ca40 tr38 sk36 ro25 da22 oc4
+filtre a air	fr3
+filtre bombolla	ca12
+filtream	ga35
+filtrer	fr34
+filtrera	sv35
+filtrerar	sv21
+filtrere	no25
+filtres	fr26 ca26
+filtret	sv23
+filtri	it39 eo35 sl26
+filtrieren	de26
+filtrierung	de26
+filtrilo	eo35
+filtrimull	et35
+filtro	it41 es40 pt40 gl35
+filtro burbuja	es12
+filtro burbulas	lt12
+filtro de aire	es12
+filtro de bolha	pt12
+filtro dos sonhos	pt12
+filtro labial	pt12
+filtro solar	pt12
+filtro solare	it12
+filtros	es39 pt29
+filtrow	pl15
+filtrs	lv34
+filtru	ro36 lv26 ast4
+filtru burbulis	lv12
+filtru de aer	ro12
+filtrum	cs12 fi12
+filtry	pl28 cs26
+filtstovel	sv3
+filtteri	fi30
+filtype	da12
+filu	ast4 qvi4 li4 arn4 goh4 osx4 scn4
+filu a chiummu	scn4
+filu spinatu	scn4
+filuga	sc4
+filugello	it12
+filulog	rup4
+filuluggia	scn3
+filuluyii	rup4
+filum	af35 la35 ca13 id12 tr12 ms12 oc4
+filumo	eo35
+filun	vo4 rm3
+filunki	fi12
+filunul	vo3
+filunza	rm4
+filur	sv30 fo3
+filusoafa	rup3
+filusof	rup4
+filusofa	rup3
+filusofe	rup4
+filusufia	lmo3 scn3
+filut	pl12
+filuterny	pl12
+filutu	tft4
+filuu	om4
+filuzoafa	rup3
+filuzof	rup4
+filuzofa	rup3
+filuzofe	rup4
+filvan	ku22
+filxhan	sq35
+filyo	neu4
+filz	de33 lb4 frm4 goh4
+filzah	ms22
+filzen	de27
+filzer	de26
+filzhut	de26
+filzlaus	de26
+filzlocken	de12
+filzschreiber	de26
+filzsteft	lb3
+filzstiefel	de26
+filzstift	de26
+fil·lotraquea	ca12
+filǝ	mij4
+filə	mij4
+filɛ	bm4
+filɛli	bm4
+filʌm	nmm4
+gaŋ	dak4
+gaŋe reŋ	tma4
+gaŋga	nfr4
+gaŋgaŋ	tbc4
+gaŋgle	moa4
+gaŋkui	ee4
+gaŋriɛl	dik4
+gaŋsa	sah4
+hlk	de26 yur3
+hlkeleekra'	yur4
+hlker'ermery	yur4
+hlkerrwers	yur4
+hˌammsˈiˑ	yuf4
+hˌamsˈiˑ	yuf4
+joj	sr55 hr55 bs55 sk30 sl28 rml4 caa4 kjb4 tzo4 yua4
+joja	xh35 gn4 mak4
+jojaga	mqs4
+jojang	njh4
+joje	lt42
+jojej	mh3
+joji	pox4
+jojia	sw35 yo22 asa4 ebu4 guz4 kln4 kam4 ki4 luo4 luy4 jmc4 mas4 mer4 rof4
+jojikas	lt12
+jojimo	lt27
+jojiya	sbp4
+jojj	hu12
+jojjenek	hu13
+jojjon	hu24
+jojn	poi4
+jojo	cs36 sv35 et35 af35 sk35 en33 nl33 fi32 no31 tl29 id26 ms26 pl25 ro24
+jojo effect	nl3
+jojoba	es26
+jojolaihduttaminen	fi12
+jojolaihdutus	fi12
+jojong	grt4
+jojoto	es26
+jojton	ht3
+jojuk	tk35
+mt'eri	lzz3
+mt'i	lzz3
+mt'k'a	lzz3
+mt'veri	lzz3
+mꜣqt	egy4
+mꜣqꜣrꜣ	egy4
+nuh	ms40 tr38 uz35 id29 en29 ku22 jam4 gul4 bhh3 jup3
+nuh badda	jam4
+nuh hohod	jup3
+nuh pohow'	jup3
+nuh tufan'i	tr3
+nuh'un gemisi	tr12
+nuha	fi31 haw4 kix3
+nuhaita	vep3
+nuhakuume	fi26
+nuhat	sq35
+nuhatje	sq35
+nuhd	mkj4
+nuhdaluch'	tfn3
+nuhde	fi12
+nuhdella	fi26
+nuhei	kix3
+nuheni	szy4
+nuhha	lmy4
+nuhi	agr4
+nuhin	sco4
+nuhipepa	tkl4
+nuhjata	fi12
+nuhjuinen	fi26
+nuhk	ku35
+nuhkomeq	pqm4
+nuhkvara	et35
+nuhl	hsb3
+nuhnaanisisu'	ari3
+nuhnaanunawi	ari4
+nuhning kemasi	uz35
+nuholani	haw3
+nuhong	kix3
+nuhongkok	kix3
+nuhruinen	fi26
+nuht'e	tfn3
+nuhteleminen	fi12
+nuhtelu	fi26
+nuhtlus	et35
+nuhtta	vep3
+nuhu	sw35 ha35
+nuhu'	arp3
+nuhui	abi3
+nuhun	su4
+nuhun gəmisi	az35
+nuhusi	sw35
+nuhuwewey	pqm4
+nuhuy tuk	jup3
+nuhuːsːu	sht4
+nyə	bbj4
+nyən212	zyb4
+nyən33	zyb4
+nyənyɔ	bbj4
+pa5	hak35
+pa53	zyb4
+pa54	lic4
+pa55	zyb4
+saʁatː	udi4
+saʁdu	aqc4
+seu	pt65 ca64 gl35 la35 is31 ja26 en25 ga22 vi17 rup4 fj4 kea4 lij4 mch4
+seu central	ca12
+seu desejo e uma ordem	pt3
+seu nhat ban	vi3
+seu1	hak35
+seu2	hak35
+seu3	hak35
+seu5	hak35
+seua	ca42
+seuata	ba3
+seubab	ace4
+seucea	wa4
+seuche	de35
+seuchenzentrum	de12
+seud	is12 gd4
+seud muineil	gd3
+seudaire	gd4
+seudhel	kw4
+seudociencia	es26
+seudocientifico	es3
+seudoefedrina	es12
+seudoescorpion	es3
+seudohermafroditismo	es12
+seudonimo	es23
+seudopodo	es3
+seuduilla	fi25
+seudulla	fi35
+seudulle	fi30
+seudulta	fi26
+seudun	fi36
+seues	ca37
+seueur	su4
+seufzen	de30
+seufzer	de30
+seugn	pms4
+seuh	kix3
+seuhsu um	kix3
+seuil	fr44
+seuil de pauvrete	fr3
+seuil de rentabilite	fr3
+seuils	fr25
+seujti	ppl4
+seukeut	su4
+seukko	izh4
+seukku	krl3
+seukuran	id27
+seul	fr56 pt36 az35 uz35 tk35 eu35 mt35 ro35 tr35 it34 sl33 sr31 hr31 bs31
+seul clic	fr3
+seul en scene	fr3
+seula	fi32 lv12 gd4
+seulabrys	kw4
+seulakoko	fi12
+seulalokero	fi12
+seulaluu	fi12
+seulaluun ontelo	fi12
+seulandia baro	ace3
+seulas	lt31
+seulaset	fi26
+seulatan	ace4
+seule	fr44 vls4
+seulement	fr55
+seulement si	fr12
+seulensis	la35
+seules	fr35
+seuli	sq35
+seulmint	wa4
+seulo	eo35
+seuloa	fi29
+seuls	fr39 sgs4
+seulski	pl26
+seulu	pl27
+seulum	la35
+seulvegyns	kw4
+seum	is22
+seumaidh	gd4
+seumarlan	gd4
+seumas	gd4 sco4
+seumpama	ms30
+seumpamanya	ms24
+seumur	id36 ms33
+seumur hidup	id12 ms12
+seumuran	id26
+seun	af35 gd4 xng3
+seun van god	af35
+seuna	oc4
+seuneu	su4
+seung	ms31 id31 en31 tr26 vi23
+seungri	ms22
+seungu	ace3
+seunno	lij3
+seunta	gd4
+seuntas	gd4
+seuntjie	af35
+seunyit	duu4
+seupanyo	ace4
+seupenu	fud4
+seur	fro4 wa4
+seur sacilike	wa3
+seura	fi48
+seura tekee kaltaisekseen	fi12
+seuraa	fi43
+seuraaja	fi39
+seuraajaa	fi27
+seuraajaksi	fi26
+seuraajan	fi25
+seuraajia	fi27
+seuraamaan	fi34
+seuraamalla	fi27
+seuraaminen	fi29
+seuraamme	fi28
+seuraamuksia	fi26
+seuraamus	fi29
+seuraan	fi34
+seuraat	fi27
+seuraava	fi51
+seuraavaa	fi35
+seuraavaan	fi34
+seuraavaksi	fi40
+seuraavalla	fi34
+seuraavalle	fi32
+seuraavan	fi40
+seuraavana	fi38
+seuraavana paivana	fi3
+seuraavanlainen	fi31
+seuraavassa	fi34
+seuraavasta	fi29
+seuraavasti	fi42
+seuraavat	fi39
+seuraavia	fi32
+seuraavien	fi32
+seuraaviin	fi30
+seuraavilla	fi26
+seuraavina	fi26
+seuraavissa	fi31
+seuraavista	fi30
+seuraelain	fi3
+seurailija	fi26
+seurailla	fi28
+seuraisi	fi27
+seuraksi	fi28
+seurakunnallinen	fi26
+seurakunnan	fi34
+seurakunnassa	fi27
+seurakunta	fi42
+seurakuntakoulu	fi12
+seurakuntien	fi29
+seuralainen	fi34
+seuralle	fi27
+seurallinen	fi30
+seuramatka	fi26
+seuramatkalainen	fi12
+seuran	fi39
+seurana	fi26
+seuranainen	fi12
+seuranhakupalvelu	fi12
+seurankipea	fi13
+seurannan	fi26
+seuranneet	fi27
+seurannut	fi34
+seuransa	fi26
+seuranta	fi30
+seurantaa	fi27
+seurantaan	fi28
+seurantakaynti	fi13
+seurantalaite	fi26
+seurapiiri	fi26
+seurasaaret	fi12
+seurasi	fi36
+seurasin	fi28
+seurasivat	fi29
+seurassa	fi36
+seurasta	fi30
+seurat	fi30
+seurata	fi49
+seurata esimerkkia	fi3
+seurata jalanjaljissa	fi3
+seurata katseella	fi12
+seurataan	fi32
+seuratanssi	fi26
+seuratkaa	fi26
+seurauksena	fi49
+seuraukset	fi32
+seurauksia	fi32
+seurauksista	fi29
+seuraus	fi40
+seurausta	fi30
+seure	ca41
+seurfer	nrf4
+seurfethie	nrf3
+seurgien	nrf4
+seuri	su4
+seurnouais	nrf4
+seuroja	fi25
+seurojen	fi28
+seurt	lld3
+seurte	fro3
+seurue	fi35
+seurustelee	fi26
+seurusteleva	fi26
+seurustella	fi37
+seurustella vakituisesti	fi12
+seurustelu	fi34
+seurusteluhuone	fi26
+seus	pt51 ca50 gl35
+seusai	id28
+seuseup	su4
+seusi	yao4
+seusia	id23 ms21
+seusianya	id22
+seuta	tk35 gur4 lad4
+seutu	fi41
+seutua	fi26
+seutuhnya	id27
+seux	nrf4
+seu¸eƚ	str4
+seu˦˥	wuu35
+seu˦˥ kuɔ˦˥ lɛ˦˥ ȵiaŋ˨˩	wuu35
+seu˦˥ lɔ˨˩ tɕ‘o˦˦	wuu35
+seu˦˥ sei˨˩˨	wuu35
+seu˦˥ tɕiɛ˨˩˨	wuu35
+seu˦˥ uɔ˨˩ uɔ˦˥	wuu35
+seu˦˥ yɛ˨˩˨	wuu35
+seu˦˥˦ kɔ˦˥	wuu35
+seu˦˥˦ piɛ˦˥	wuu35
+seu˦˦ tɕiɛ˦˧	wuu35
+seu˦˦ zɦɔu˨˩˨	wuu35
+seu˦˧	wuu35
+seu˦˧ kuɔ˦˥	wuu35
+seu˦˧ k‘au˦˥	wuu35
+seu˦˧ lei˦˥	wuu35
+seu˦˧ leŋ˨˦˨	wuu35
+seu˦˧ maŋ˨˦˨	wuu35
+seu˦˧ ma˦˥	wuu35
+seu˦˧ pai˦˧	wuu35
+seu˦˧ teŋ˦˦	wuu35
+seu˦˧ uɔ˦˦	wuu35
+seu˦˧ yɛ˦˥	wuu35
+seu˦˧ ʋan˨˦˨	wuu35
+seu˦˧ ʋoŋ˩˩	wuu35
+seu˨˩ dɦyɛ˩˨	wuu35
+seu˨˩ tsɿ˦˦ dɦɛ˩˨ ŋ	wuu35
+sɛː	ktz4
+sɛː i	tma4
+sɛːm	kca4
+tt	en36 mi4 to4 hu3
+uht	pon4
+uhta	vot3
+uhte	vot3
+uhtein	vot3
+uhtekuhik	et35
+uhtenzoitta	vep3
+uhteta	vep3
+uhtfugal	osx4
+uhthevedo	vep3
+uhthevedota	vep3
+uhtlasi	et22
+uhtneda	vep3
+uhtsang	ang4
+uhtsete	et35
+uhtsus	et22
+uhtusvallat	krl3
+ynragh	gv4
+ynrican	gv4
+ynru	pbv4
+yətit	gdq4
+ǂʰoe	huc4
+ʁˤine	khv4
+ʈo₂₁	bfc4
+δοξα	el46 grc4
+δοξα τω θεω	el12
+δοξαζω	grc4
+δοξαρι	el12
+δοξασ	el27
+δοξασια	el12
+δοξολογια	el32 grc4
+δοξυκυκλινη	el12
+θυμα	el46 grc4
+θυμαμαι	el49
+θυμαρι	el30
+θυμασαι	el36
+θυμαστε	el35
+θυματα	el37
+θυμαται	el34
+θυματοσ	el28
+θυματων	el32
+θυμβραρα	grc4
+θυμελη	grc4
+θυμηθει	el26
+θυμηθεισ	el26
+θυμηθειτε	el30
+θυμηθηκα	el31
+θυμηθηκε	el26
+θυμηθηκεσ	el26
+θυμηθουμε	el28
+θυμηθω	el31
+θυμηρης	grc4
+θυμηση	el12
+θυμησου	el27
+θυμιαμα	grc4
+θυμιατηριον	grc4
+θυμιατο	el12
+θυμιζε	el25
+θυμιζει	el36
+θυμιζεισ	el27
+θυμιζουν	el30
+θυμιζω	el36
+θυμιον	grc4
+θυμισε	el28
+θυμισουμε	el25
+θυμισω	el28
+θυμο	el31
+θυμομαστε	el31
+θυμον	grc4
+θυμος	el12 grc4
+θυμοσ	el29
+θυμοταν	el24
+θυμου	el27
+θυμουνται	el31
+θυμωμενη	el24
+θυμωμενος	el12
+θυμωμενοσ	el24
+θυμωνει	el24
+θυμωνεισ	el25
+θυμωνω	el33
+νεω	grc4
+νεωδοχος	el12
+νεων	el40
+νεωριο	el12
+νεωριον	grc4
+νεωστι	grc4
+νεωτερικοτητα	el12
+νεωτερισμος	el12
+νεωτεροποιος	grc4
+χα	el46
+аснаванне	be35
+асним	udm4
+аснова	be35
+асном	mk30
+асноуны	be35
+асноуны закон	be35
+асныминлъяӷвых	ysr4
+в работе	ru12
+в рабочем состоянии	ru12
+в распоряжении	ru12
+в растерянности	ru12
+в реальном времени	ru12
+в ред	mk12
+в результате	ru12
+в результате чего	ru12
+в рим като римляните	bg12
+в розницу	ru12
+в руках	uk12
+гу	ru41 ady4 ce4 dar4 dng4 eve4 evn4 kbd4 koi4 kpv4 lbe4 gld4 udm4
+нәжибә	ba4
+нәжип	ba4
+нәжіс	kk35
+пѧсть	cu4
+суфивал	lez4
+суфигари	tg35
+суфизам	mk26 sr12
+суфизм	ru26
+суфикс	mk26 sr12 bg12 rue4
+суфиски	mk26
+суфицит	mk27
+суфле	kk35 ru30 bg12
+суфлер	uk26
+суфлировать	ru12
+суфра	tg35
+суфта	tg35
+суффикс	ky35 tg35 ru31
+суфыисылыҡ	ba4
+суфізм	uk26
+суфікс	be35 uk26
+теи	kk35 ky35 rue4
+теи яля	yrk4
+теиен	ba4
+теиеш	ba4
+теиеү	ba4
+теизам	mk26 sr12
+теизм	ru26
+теии	xas4
+теилеген	alt4
+теилор	ru40 uk30
+теилър	bg42
+теилъров ред	bg12
+теилээшкин	tyv4
+теине	myv4
+теинчлиннк	sjd4
+теинчлиӈк	sjd4
+теири къылыч	krc4
+теист	ru26 sr12 mk12
+теистички	mk26
+теит	bg23
+теитеренть церазо	myv4
+теитерь	myv4
+уцуномия	ru26
+физ	ru28
+физалис	ru26
+физалис перуанскии	ru12
+физалия	ru12
+физвоспитание	ru12
+физзарядка	ru26 bg12
+физик	ru36 bg36 kk35 ky35 tg35 mn35 xal4 sah4
+физик ядерщик	ru12
+физика	bg44 ru42 mk42 kk35 ky35 tg35 tk35 sr12 av4 ba4 ce4 cv4 crh4 kaa4
+физика на елементарните частици	bg12
+физика элементарных частиц	ru12
+физикалық	kk35
+физикалық шама	kk35
+физиката	mk29 bg28
+физикдон	tg35
+физике	ru31
+физики	ru34
+физико	ru32
+физикч	mn35
+физикэ	kbd4 bxr4
+физикӕ	os4
+физиолог	kk35 ru28 mk26 sr12 xal4
+физиологии	ru28
+физиологическии	ru27
+физиологическии раствор	ru12
+физиологични	bg23
+физиология	kk35 ru34 bg33 sah4
+физиологиялық	kk35
+физиологија	mk30 sr12
+физиолошки	mk23
+физиономика	ru12 bg12
+физиономия	bg28 ru27
+физиотерапевт	mk27 ru26
+физиотерапия	ru26
+физиотерапија	mk26
+физичар	mk35 sr12
+физичарка	sr12
+физичарски	mk12
+физическа	bg32
+физическа култура	bg12
+физическа сила	bg12
+физическата	bg27
+физическая	ru28
+физическая величина	ru12
+физическая культура	ru12
+физическая химия	ru12
+физически	ru41 bg35
+физические	ru31
+физическии	ru37
+физическии труд	ru12
+физическим	ru28
+физическими	ru26
+физическите	bg31
+физических	ru33
+физическия	bg24
+физическо	bg40
+физическо възпитание	bg12
+физическо лице	bg12
+физического	ru31
+физическое	ru28
+физическое воспитание	ru12
+физическое лицо	ru12
+физическои	ru34
+физическом	ru26
+физическото	bg27
+физическую	ru26
+физичка	mk34 bg12
+физичка величина	mk12
+физичката	mk30
+физички	mk39
+физичкиот	mk28
+физичките	mk29
+физичко	mk32
+физичко лице	mk12
+физичкото	mk27
+физична величина	bg12
+физкултура	bg32
+физкультура	ky35 ru33
+физкультурник	ru26
+физкультуры	ru27
+физра	ru26
+физуха	ru12
+физы	dng4
+чьсти	cu4
+чьстьнъ	cu4
+шоеа	tg35
+կրոն	hy35
+կրոնագիտություն	hy35
+կրոնական	hy35
+կրոնապետություն	hy35
+կրուասան	hy35
+կրուկ	xcl4
+կրուկն	xcl4
+կրունկ	hy35
+ջին	hy35
+ջինգոիզմ	hy35
+ջինջ	hy35
+ջինս	hy35
+քացախ	hy35 xcl4
+քացու տակ գցել	hy35
+ֆլեյտա	hy35
+ֆլեշ	hy35
+ֆլեշ ռոյալ	hy35
+ֆլեշմոբ	hy35
+ֆլերովիում	hy35
+הטלוויזיה	he36
+הטלויזיה	he27
+הטלפון	he38
+הטלפונים	he28
+הטלת	he31
+ושקט	he27
+לא אשם	he12
+לא בא בחשבון	he12
+לא בכדי	he12
+לא בכוונה	he12
+לא במקום	he12
+לא ברור	he12
+לא בשר ולא חלב	he12
+לא זמין	he12
+לא יאמן	he12
+לא יאמן כי יספר	he12
+לא יוצלח	he12
+לא כל הנוצץ זהב הוא	he12
+לא כל שכן	he12
+לא לעשן	he12
+לא מבוית	he12
+לא מגמר	he12
+לא מזיק	he12
+לא מקוון	he12
+לא משנה	he12
+לא משנה מה	he12
+לא מתעיף	he12
+לא נודע	he12
+לא נכון	he12
+לא נראה לי	he12
+לא פופולרי	he12
+לפטון	he26
+לפטופ	he28
+לפטור	he28
+לפטירתו	he26
+לפטר	he41
+מקח	he29
+נתז	he26
+צ׳דר	he12
+שנסע	he26
+תגובה	he47
+תגובות	he34
+תגובית	he12
+תגובת	he32
+תגובת שרשרת	he12
+תגובתו	he28
+الت	fa43 ota4 fa-AF4
+الت تناسلي	fa12
+الت جنسي	fa12
+التابع	ar47
+التابعه	ar40
+التابعين	ar29
+التاثر	ar26
+التاثير	ar36
+التاثيرات	ar29
+التاج	ar29
+التاج السمالي	ar12
+التاجر	ar28
+التاخر	ar26
+التاخير	ar30
+التاريخ	ar43
+التاريخ الشجري	ar12
+التاريخي	ar36
+التاريخيه	ar49
+التاسع	ar38
+التاسعه	ar36
+التاسيس	ar28
+التاسيسي	ar28
+التاسيسيه	ar28
+التاشيره	ar27
+التاقلم	ar26
+التاكد	ar34
+التاكسي	ar26
+التاكيد	ar33
+التالي	ar52
+التاليف	ar30
+التاليه	ar41
+التام	ar32
+التامل	ar28
+التامه	ar29
+التاميليه	ar26
+التامين	ar34
+التاني	ar26
+التاهل	ar29
+التاهيل	ar31
+التاي	kk35 ar26 fa12 ota4
+التايلانديه	ar36
+التايمز	ar27
+التايي	ar12 fa12
+التاييد	ar26
+التاݣڎ	bsk4
+التبادل	ar31
+التباس	ar28
+التباين	ar26
+التبت	ar37
+التبتيه	ar32
+التبديل	ar26
+التبرع	ar40
+التبرعات	ar30
+التبريد	ar28
+التبس	ar26
+التبغ	ar29
+التبليغ	ar30
+التبول	ar26
+التتويج	ar27
+التثبيت	ar25
+التجا	ur28 ota4
+التجا ايتمك	ota4
+التجار	ar32
+التجارب	ar35
+التجاره	ar38
+التجاري	ar36
+التجاريه	ar40
+التجديد	ar30
+التجربه	ar37
+التجربه والخطا	ar12
+التجريبي	ar28
+التجريبيه	ar29
+التجريد من الانسانيه	ar12
+التجزيه	ar28
+التجسس	ar31
+التجمع	ar35
+التجمعات	ar30
+التجميل	ar30
+التجميل اللغوي	ar12
+التجميليه	ar25
+التجنيد	ar29
+التجهيزات	ar28
+التجول	ar29
+التحالف	ar38
+التحام	ar29
+التحتيه	ar36
+التحدث	ar35
+التحدي	ar43
+التحديات	ar34
+التحديث	ar30
+التحديثات	ar27
+التحديد	ar31
+التحذير	ar28
+التحرر	ar30
+التحرش	ar30
+التحرك	ar35
+التحركات	ar27
+التحرير	ar39 ur23 fa22
+التحريض	ar29
+التحسن	ar27
+التحسينات	ar26
+التحصيل	fa29 ur27
+التحصيلان	fa28
+التحصيلي	fa24
+التحضير	ar32
+التحضيريه	ar26
+التحف	ar26
+التحفظ	ar26
+التحق	ar29
+التحق ب	ar12
+التحقق	ar34
+التحقق من صحه	ar12
+التحقيق	ar39
+التحقيقات	ar36
+التحكم	ar39
+التحكيم	ar34
+التحليل	ar34
+التحليليه	ar26
+التحمل	ar28
+التحميل	ar32
+التحول	ar34
+التحول الي حاله زجاجيه	ar12
+التحويل	ar30
+التحيز	ar27
+التحيه	ar31
+التخدير	ar28
+التخرج	ar32
+التخريب	ar27
+التخزين	ar30
+التخصص	ar28
+التخصصات	ar31
+التخصصي	ar26
+التخطيط	ar35
+التخفيف	ar29
+التخلص	ar36
+التخلف	ar28
+التخلي	ar34
+التدابير	ar31
+التداول	ar32
+التدبير	ar27
+التدخل	ar36
+التدخلات	ar27
+التدخين	ar34
+التدخين ممنوع	ar12
+التدريب	ar38
+التدريب اثناء الخدمه	ar12
+التدريب اثناء العمل	ar12
+التدريبات	ar29
+التدريبي	ar26
+التدريبيه	ar30
+التدريجي	ar26
+التدريس	ar34
+التدفق	ar28
+التدفق النقدي	ar12
+التدفيه	ar27
+التدقيق	ar29
+التدمير	ar28
+التدهور	ar26
+التدوير	ar26
+التدوين	ar27
+التدوينه	ar26
+التدين	ar26
+التذاكر	ar32
+التذكاري	ar28
+التذكاريه	ar26
+التذكره	ar28
+التذكير	ar26
+التر	bsk4
+التراب	ar32
+الترابط	ar26
+الترابيه	ar28
+التراث	ar36
+التراثيه	ar27
+التراجع	ar32
+التراخيص	ar26
+الترام	ar33
+التراويح	ar26
+التربه	ar32
+التربوي	ar29
+التربويه	ar27
+التربيع الاول	ar12
+التربيع الثاني	ar12
+التربيع المتزايد	ar12
+التربيع المتناقص	ar12
+التربيه	ar37
+الترتيب	ar34
+الترتيبات	ar27
+الترجمه	ar37
+الترجمه الاليه	ar12
+الترجمه السبعينيه	ar12
+الترجي	ar26
+الترجيح	ar26
+الترحيب	ar31
+الترحيل	ar26
+الترخيص	ar30
+التردد	ar30
+الترددات	ar26
+الترشح	ar30
+الترشيح	ar30
+الترفيه	ar33
+الترفيهيه	ar28
+الترقيه	ar26
+الترك	ar28
+التركمانيه	ar28
+التركي	ar38
+التركيب	ar30
+التركيبه	ar28
+التركيز	ar37
+التركيه	ar49
+التركيه العثمانيه	ar12
+الترم	ar27
+الترمذي	ar28 ur22
+الترناتيو	fa27
+الترويج	ar31
+التزام	ar42 ur23 fa22
+التزام بتقديم الدليل	ar12
+التزامات	ar35
+التزامات بتقديم الدليل	ar12
+التزامي	fa12
+التزلج	ar30
+التزم	ar37
+التزم بوعودك	ar12
+التزوير	ar27
+التسامح	ar32
+التساول	ar27
+التساولات	ar27
+التسبب	ar27
+التسجيل	ar38
+التسجيلات	ar29
+التسرب	ar26
+التسريبات	ar26
+التسع	ar26
+التسعه	ar29
+التسعينات	ar30
+التسعينيات	ar29
+التسلح	ar26
+التسلسل	ar27
+التسلق	ar26
+التسلل	ar28
+التسليح	ar26
+التسليم	ar29
+التسليه	ar27
+التسمم	ar27
+التسميه	ar30
+التسوق	ar32
+التسويق	ar33
+التسويه	ar28
+التشابه	ar28
+التشاور	ar26
+التشجيع	ar28
+التشخيص	ar29
+التشريح	ar27
+التشريع	ar31
+التشريع الاجتماعي	ar12
+التشريعات	ar30
+التشريعي	ar30
+التشريعيه	ar34
+التشغيل	ar34
+التشفير	ar29
+التشكيك	ar27
+التشكيل	ar29
+التشكيله	ar29
+التشكيليه	ar27
+التشهير	ar26
+التشويش	ar27
+التشيك	ar36 acw4
+التشيكيه	ar34
+التشيلي	ar26
+التشينغليش	ar12
+التصاق	ar28
+التصاميم	ar26
+التصحيح	ar26
+التصدي	ar29
+التصدير	ar28
+التصديق	ar31
+التصرف	ar34
+التصرفات	ar29
+التصريح	ar31
+التصريحات	ar31
+التصريف ٱلصوتي	ar12
+التصعيد	ar27
+التصفح	ar26
+التصفيات	ar29
+التصلب الضموري الجانبي	ar12
+التصميم	ar37
+التصميم الذكي	ar12
+التصنيع	ar29
+التصنيف	ar32
+التصنيفات	ar27
+التصور	ar26
+التصوف	ar26
+التصويت	ar37
+التصوير	ar38
+التصيد	ar27
+التضاد	ar26
+التضامن	ar32
+التضحيات	ar28
+التضحيه	ar30
+التضخم	ar30
+التطبيق	ar36
+التطبيقات	ar33
+التطبيقيه	ar29
+التطرف	ar32
+التطرق	ar26
+التطعيم	ar26
+التطهير	ar29
+التطور	ar36
+التطورات	ar34
+التطوع	ar28
+التطوعي	ar28
+التطوعيه	ar26
+التطوير	ar34
+التظاهر	ar31
+التظاهرات	ar28
+التظاهره	ar26
+التظي	ar12
+التعادل	ar31
+التعازي	ar28
+التعاطف	ar28
+التعافي	ar26
+التعاقد	ar30
+التعامل	ar40
+التعاون	ar40
+التعاوني	ar26
+التعاونيه	ar27
+التعايش	ar30
+التعب	ar30
+التعبير	ar38
+التعبيه	ar28
+التعداد	ar26
+التعدد	ar26
+التعدديه	ar28
+التعدديه الثقافيه	ar12
+التعدي	ar26
+التعديل	ar33
+التعديلات	ar33
+التعدين	ar30
+التعذيب	ar33
+التعرض	ar35
+التعرف	ar37
+التعريف	ar34
+التعريفات	ar26
+التعصب	ar30
+التعقيد	ar28
+التعلق	ar27
+التعلم	ar45
+التعلم عن طرق الاله	ar12
+التعليق	ar33
+التعليقات	ar33
+التعليم	ar43
+التعليم الثانوي	ar12
+التعليم المهني	ar12
+التعليمات	ar32
+التعليمي	ar33
+التعليميه	ar36
+التعميم	ar26
+التعويض	ar28
+التعويضات	ar25
+التعيين	ar27
+التغذيه	ar34
+التغريد	ar29
+التغريدات	ar31
+التغريده	ar32
+التغرينيه	ar26
+التغطيه	ar31
+التغلب	ar32
+التغير	ar33
+التغيرات	ar33
+التغيرات المصاحبه لتطور الخلايا	ar12
+التغيير	ar37
+التغييرات	ar34
+التفات	ar26 ur22
+التفاح	ar30
+التفاح لا تسقط بعيدا عن الشجره	ar12
+التفاصيل	ar38
+التفاضل و التكامل	ar12
+التفاعل	ar34
+التفاعلات	ar26
+التفاعليه	ar28
+التفاهم	ar27
+التفاوض	ar31
+التفاول	ar29
+التفت	ar36
+التفتيش	ar32
+التفجير	ar31
+التفجيرات	ar28
+التفرقه	ar27
+التفريق	ar27
+التفسير	ar32 ur23
+التفسيرات	ar26
+التفكير	ar40
+التفوق	ar28
+التقاء الساكنين	ar12
+التقارب	ar26
+التقارير	ar36
+التقاط	ar32
+التقاعد	ar31
+التقاليد	ar32
+التقت	ar28
+التقدم	ar38
+التقدمي	ar28
+التقدميه	ar26
+التقدير	ar31
+التقديرات	ar30
+التقديم	ar31
+التقرير	ar38
+التقرير المدرسي عن الطالب	ar12
+التقسيم	ar29
+التقصير	ar25
+التقط	ar39
+التقط صوره	ar12
+التقطت	ar29
+التقطيرالمباشر	ar12
+التقليد	ar30
+التقليدي	ar35
+التقليديه	ar38
+التقليل	ar29
+التقني	ar32
+التقنيات	ar34
+التقنيه	ar38
+التقوي	ar28
+التقويم	ar31
+التقويم الشرقي	ar12
+التقويم الغربي	ar12
+التقويم الميلادي	ar12
+التقويم الميلادي الغربي	ar12
+التقويم الهجري	ar12
+التقي	ar42 acw4 ajp4
+التقيت	ar30
+التقينا	ar28
+التقييم	ar31
+التكاليف	ar32
+التكامل	ar28
+التكبير	ar26
+التكتيكيه	ar26
+التكرار	ar27
+التكرير	ar29
+التكريم	ar28
+التكفير	ar28
+التكلفه	ar32
+التكلم	ar28
+التكنولوجي	ar27
+التكنولوجيا	ar37
+التكنولوجيه	ar31
+التكوين	ar42
+التكيف	ar30
+التكييف	ar26
+التل	ar30
+التلات	arz4 ary4
+التلاتا	ajp4
+التلاته	apc4
+التلاعب	ar31
+التلال	ar29
+التلاميذ	ar30
+التلفاز	ar36
+التلفزه	ar26
+التلفزيون	ar37
+التلفزيوني	ar31
+التلفزيونيه	ar34
+التلقايي	ar29
+التلوث	ar32
+التلي	kk35
+التليف الكيسي	ar12
+التليفزيون	ar29
+التليفزيونيه	ar26
+التليفون	ar28
+التم	ar27
+التماثيل	ar28
+التمارين	ar29
+التماس	ar37 fa34 ur24
+التماس كردن	fa12
+التماسيح	ar26
+التمبݸ	bsk4
+التمتع	ar29
+التمثال	ar28
+التمثيل	ar34
+التمثيليه	ar26
+التمدد	ar26
+التمر	ar27
+التمرد	ar32
+التمريض	ar28
+التمرين	ar29
+التمز	ar12
+التمس	ar30
+التمساح	ar26
+التمسك	ar28
+التمش	ur22 ota4
+التمهيديه	ar27
+التمويل	ar35
+التميز	ar31
+التميمي	ar30
+التمييز	ar36
+التمييز ضد ٱلمعاقين	ar12
+التن	xqa4
+التنازل	ar30
+التنازلي	ar26
+التناسليه	ar27
+التنافس	ar30
+التنافسيه	ar27
+التناقض	ar29
+التنبو	ar31
+التنبيه	ar27
+التنجي	ota4
+التنس	ar28
+التنسيق	ar32
+التنصت	ar26
+التنظيف	ar31
+التنظيم	ar36
+التنظيمات	ar29
+التنظيمي	ar27
+التنظيميه	ar30
+التنفس	ar34
+التنفسي	ar26
+التنفيذ	ar35
+التنفيذي	ar36
+التنفيذيه	ar34
+التنقل	ar32
+التنقيب	ar29
+التنموي	ar26
+التنميه	ar38
+التنوع	ar33
+التنوير	ar35
+التنين	ar40 ary4 apc4
+التهاب	ar44 fa42
+التهاب الاذن	ar12
+التهاب الاذن الوسطي	ar12
+التهاب البربخ	ar12
+التهاب البنكرياس	ar12
+التهاب التامور	ar12
+التهاب الثدي	ar12
+التهاب الجلد	ar12
+التهاب الدماغ	ar12
+التهاب الرغامي	ar12
+التهاب الزايده الدوديه	ar12
+التهاب الزليلي	ar12
+التهاب السحايا	ar12
+التهاب الشفاف	ar12
+التهاب الصفاق	ar12
+التهاب العضلات	ar12
+التهاب العظم والنقي	ar12
+التهاب القرنيه	ar12
+التهاب القصبات	ar12
+التهاب القولون	ar12
+التهاب الكبد	ar12
+التهاب الكلي	ar12
+التهاب اللفافه الاخمصيه	ar12
+التهاب المثانه	ar12
+التهاب المعده	ar12
+التهاب المعده والامعاء	ar12
+التهاب المفاصل	ar12
+التهاب المفاصل الروماتويدي	ar12
+التهاب الملتحمه	ar12
+التهاب المهبل	ar12
+التهاب ريوي	ar12
+التهاب سحايا	ar12
+التهاب صفاق	fa12
+التهاب عضلات القلب	ar12
+التهاب عضله	fa12
+التهاب غشاي زلالي	fa12
+التهاب غلاف وتر	fa12
+التهاب غمد الوتر	ar12
+التهاب قرنيه	fa12
+التهاب لوزالمعده	fa12
+التهاب مثانه	fa12
+التهاب معده	fa12
+التهاب معدي رودهاي	fa12
+التهاب مغز استخوان	fa12
+التهاب مفصل	fa12
+التهاب ملتحمه	fa12
+التهاب مهبل	fa12
+التهاب ناي	fa12
+التهاب نايژه	fa12
+التهاب پستان	fa12
+التهاب گوش	fa12
+التهابات	ar26
+التهابي	fa26
+التهابيه	ar12
+التهاني	ar28
+التهب	ajp4
+التهديد	ar33
+التهديدات	ar31
+التهرب	ar26
+التهريب	ar27
+التهم	ar32
+التهمه	ar30
+التهويه	ar27
+التو	ar32 fa12
+التوا	ur23
+التواء	ar30 ur24
+التواءه	ar12
+التوابل	ar27
+التواجد	ar31
+التوازن	ar34
+التواصل	ar42
+التواضع	ar26
+التوافق	ar29
+التوالي	ar36
+التوام	ar28
+التوبه	ar31
+التوبہ	ur20
+التوت	ar28
+التوتر	ar35
+التوترات	ar28
+التوته	ar26
+التوثيق	ar28
+التوجه	ar35
+التوجهات	ar27
+التوجيه	ar31
+التوجيهات	ar26
+التوجيهيه	ar27
+التوحد	ar28
+التوحيد	ar33 ur21
+التوراه	ar39 acw4
+التورط	ar26
+التوزيع	ar31
+التوسع	ar31
+التوصل	ar33
+التوصيات	ar26
+التوصيل	ar30
+التوضيح	ar27
+التوطين	ar25
+التوظيف	ar30
+التوعيه	ar30
+التوفيق	ar33
+التوقعات	ar30
+التوقف	ar34
+التوقيت	ar33
+التوقيع	ar34
+التون	fa23 xqa4 ota4
+التون طوپ	ota4
+التونجي	ota4
+التونجيه	ar12
+التونسي	ar36
+التونسيه	ar36
+التونسيين	ar27
+التونلمق	ota4
+التونه	ar33
+التونه الصفراء الزعانف	ar12
+التويتر	ar29
+التي	ar66 ur20 ota4
+التي پرمق	ota4
+التيا افيسيناليس	fa12
+التيار	ar35
+التيارات	ar30
+التيام	fa36 ar26
+التيبر	ar26
+التيفيه	ar26
+التيلجو	ar26
+التيلوجو	ar12
+التيمور	ar26
+التيمور الشرقيه	ar12
+التين	ar28
+التہذيب	ur21
+التݳ	bsk4
+التݸ	bsk4
+بێ باوەڕي	ckb4
+بێ باوەڕي: چاوبەست	ckb4
+بێ بەشكردن	ckb4
+بێ دەسەڵات	ckb4
+بێ زهحمهت	ku35
+بێ سنور	ku35 ckb4
+بێ سوود	ckb4
+بێ عەقڵ	ckb4
+بێ قيمهت	ku35
+بێ قيمەت	ckb4
+بێ كهڵك	ckb4
+بێ كەڵك	ckb4
+بێ ييشي	ku35 ckb4
+بێ گرێ	ckb4
+بێ گومان	ckb4
+حمق	ary4 ajp4
+حمقاء	ar29
+دوف	ydg4
+دوفر	ar30
+ساك	fa42
+ساكا	fa12
+ساكار	ckb4
+ساكارز	fa12
+ساكاروم افيسيناروم	fa12
+ساكاري	ckb4
+ساكارين	fa12
+ساكبۇت	ug35
+ساكت	fa48 ar33 ur22 arz4
+ساكت شدن	fa12
+ساكتب	ar27
+ساكته	fa24 arz4
+ساكرامنتو	ar29
+ساكرامېنتو	ug35
+ساكس	fa26
+ساكسفون	ar26
+ساكسوفون	ug35 fa12
+ساكسوني	ar26 fa12
+ساكسوني سفلا	fa12
+ساكسونيا السفلي	ar12
+ساكسيفون	ug35
+ساكشي	ur20
+ساكشيہ	ur12
+ساكن	fa45 ar38 ur31 arz4 ota4 ajp4
+ساكن اصلي	ar12
+ساكن شدن	fa12
+ساكنا	ar28
+ساكنان	fa33
+ساكنلنمك	ota4
+ساكنه	ar36
+ساكنين	fa29
+ساكورا	ar33 fa30
+ساكون	ar31
+ساكي	ar29 fa12
+ساكيامۇني	ug35
+ساكيامۇنينيڭ ھۆرمەت نامي	ug35
+ساكيت اوكيان	azb4
+ساكٹ	ur12
+ساكښل	ps35
+ساكھ	ur33
+ساكھا	pnb4
+سدباب	ur25
+لرد	fa32
+لردگان	fa22
+نشخه	ar12
+نشخوار	fa12
+نشخواركنندگان	fa12
+ودود	ar34
+ودور	ar31
+ودول	ar32
+ودوله	ar27
+ودوليه	ar26
+ودون	ar32 ks4
+يغج	xqa4
+ھېكايينيڭ مۇھيم نۇقتيسي	ug35
+ھېكايە	ug35
+ھېكايە فيليم	ug35
+ھېكايە قيلماق	ug35
+ھېكايە قيليپ بەرمەك	ug35
+ھېكايە كيتاب	ug35
+ھېكايە يازغۇچيسي	ug35
+ھېكايە يۇسلۇبي	ug35
+ھېكايەت	ug35
+ھېكمەت	ug35
+ھېكمەتليك سۆز	ug35
+ھېكمەتليك سۆزلەر	ug35
+ܗܝܕܝܢ ܟܕ ܗܝܕܝܢ	syc4
+ܗܝܕܪܘܓܝܢ	aii4
+ܡܬܐ	aii4 syc4
+ܡܬܐܕܫܢܐ	aii4
+ܡܬܐܘܝܢܘܬܐ	aii4
+ܡܬܐܟܠܢܐ	aii4
+ܢܽܛܳܪܳܐ	syc4
+ܥܪܩ	arc4 aii4
+ܥܪܩܘܒܐ	syc4
+ܥܪܩܬܐ	syc4
+ࡀࡃࡀࡌ	myz4
+एंबुलेंस	hi25
+एंबेसडर	hi22
+खोकर	hi27
+खोकला	mr35
+खोकी	ne35
+खोक्नु	ne35
+गवत	mr35
+झाड	mr35 kok4
+झाडणे	mr35
+झाड़	hi38
+झाड़ फ़ानूस	hi12
+झाड़ फूँक	hi12
+झाड़ना	hi12
+झाड़ा	hi12
+झाड़ियों	hi24
+झाड़ी	hi32
+झाड़ू	hi43 bh4
+झाडु	ne35
+झाडू	mr35 hi22
+डकार	hi33
+डकारना	hi12
+दबे	hi30
+धन ऐंठन	hi12
+धन दौलत	hi12
+धन पूर्ण संख्या	hi12
+धन पूर्णांक	hi12
+धन शोधन	hi12
+फतह	hi27
+मीन	hi39 sa4
+मीन मेख निकालना	hi12
+मीन सॉस	hi12
+मीनपक्ष	hi12
+मीना	hi42
+मीनाक्षी	hi28
+मीनार	hi40
+मीनारा	hi12
+मीनू	hi22
+উননব্বই	bn26
+নিন	bn42
+নিনজা	bn23
+নিনটেনডো	bn27
+নিনা	bn26
+নিনাও	as4
+নিনো	bn23
+নিন্টেন্ডো	bn26
+নিন্দ	rkt4
+নিন্দনীয়	bn23
+নিন্দা	bn37
+নিন্দা করা	bn12
+নিন্দাবাদ	bn26
+নিন্দিত	bn23
+নিন্ম	bn23
+নিন্মে	bn25
+মৈথুন	bn26
+রতন	bn32
+সনি	bn42
+হুয়া	bn23
+হুয়াওয়ে	bn24
+হুয়ান	bn29
+ৱিশাল	as4
+ৱিশেষ	as4
+ৱিশ্ৱ	as4
+ৱিশ্ৱাস	as4
+ઈટલી	gu35
+ବାଆନ	or4
+ఉండ	te35
+ఉండవల్లి	te35
+ఉండిపోవు	te35
+ఉండు	te35
+ఎద	te35
+సంసారి	te35
+సంస్కరించు	te35
+సంస్కృతం	te35
+సంస్కృతము	te35
+సంస్కృతి	te35
+ಏಪ್ರಿ	kn35
+ಏಪ್ರಿಲ್	kn35
+ನೀವು	kn35
+ನೀವು ಹೇಗಿದ್ದೀರ	kn35
+ಬೆಳಕಿನ ವರ್ಷಗಳು	kn35
+ಬೆಳಕು	kn35
+ಬೆಳಕು ಹಮ್ಮುಗೆ	kn35
+ಬೆಳಗು	kn35
+ಬೆಳಗ್ಗೆ	kn35
+ಬೆಳದಿಂಗಳು	kn35
+ಬೆಳವಲ	kn35
+ಬೆಳಿಗ್ಗೆ	kn35
+ಬೆಳೆ	kn35
+ಬೆಳೆಯುತ್ತಿರುವ ಹೃದಯ	kn35
+ಬೆಳ್ಳಿ	kn35
+ಬೆಳ್ಳುಳ್ಳಿ	kn35
+ആകൃതി	ml35
+എഡിറ്റിങ്	ml35
+എഡിൻബറോ	ml35
+കതക്	ml35
+കഫ	tcy4
+ജെംജി	tcy4
+നൈല്യ	ml35
+ഭീതിദമാണ്	ml35
+ඉන්ඩිගෝ	si35
+ඉන්ඩියානපොලිස්	si35
+ඉන්දියානු රුපියල්	si35
+ඉන්දියානු සාගරය	si35
+ඉන්දියාව	si35
+ඉන්දුනීසියානු	si35
+ඉන්දුනීසියානු රුපියා	si35
+ඉන්දුනීසියාව	si35
+ඉන්ධන	si35
+ඉන්‍දියන් සාගරය	si35
+ඉන්‍දියානුවා	si35
+อังกฤษ	th35
+อังกฤษบริเตน	th35
+อังกฤษอเมริกัน	th35
+อังกอร์	th35
+อังการา	th35
+อังคาร	th35
+อังสตรอม	th35
+ກີ່	lo35
+ກີ່ວ	lo35
+ນາເຂົ້າ	lo35
+ອັຟກັນ ອັຟການິ	lo35
+ອັຟການິດສະຖານ	lo35
+ໂບຍ	lo35
+མཱལ་ཊ	dz4
+མཱལ་དིབས	dz4
+ཚུར།	bo35
+ཡལ	bo35
+တိူၵ်ႇလိူၼ်	shn4
+ოლაგე	xmf4
+სიჩუანი	ka35
+სიჩუმის დაცვა	ka35
+სიჩქარე	ka35
+სიჩქარეთა კოლოფი	ka35
+ღამე	ka35
+ღამე მშვიდობისა	ka35
+ღამე ნებისა	ka35
+ღამეს	ka35
+ღამეული	ka35
+ღამით	ka35
+ღამის	ka35
+ღამის კლუბი	ka35
+ღამის პეპელა	ka35
+ღამის პერანგი	ka35
+ღამის ცხოვრება	ka35
+ღამურა	ka35
+ღამფერი	lzz4
+ღამფო	lzz4
+ხეჲირი	lzz4
+ᄡᅵ	okm4
+ለያየ	am35
+ሐርነት	ti4
+ቅርፂ	ti4
+ብጫ	am35 ti4
+ተክኖሎጊ	ti4
+រមណីយ	km35
+រមណីយដ្ឋាន	km35
+ᤅᤠᤛᤡ	lif4
+ᨴᩦ᩵ᨶᩬᩁ	nod4
+ᨴᩦ᩵ᨻᩮᩥ᩠᩵ᨦ	nod4
+ᨴᩦ᩵ᩀᩪ᩵	nod4
+ᨴᩦ᩵ᩉᩢ᩠᩶ᨶ	nod4
+ᨴᩦ᩵ᩓ᩠ᩅ	nod4
+ᰚᰩᰭ	lep4
+ᱨᱟᱛᱟᱝ	sat4
+ᱴᱩᱰᱩ	sat4
+ᵑɡɔᵑɡɔnɔ	mdn4
+ⲁⲛϣⲉϣⲃ	cop4
+からかう	ja31
+くじゃく座	ja12
+くじゃく石	ja12
+このかた	ja12
+でも	ja62
+アンゲラ	ja12
+イエス	ja42
+イエスキリスト	ja12
+イエスマン	ja12
+イエス・キリスト	ja12
+イタルタス通信	ja12
+ザリガニ	ja32
+ザリガニの類	ja12
+シㇼパㇱクㇽ	ain4
+パンドラ	ja36
+パンドラの箱	ja12
+パンドーラー	ja12
+パンドーラーの箱	ja12
+フィリップ	ja38
+フィリップス	ja34
+フィリバスター	ja26
+フィリピン	ja42
+フィリピンオナガバト	ja12
+フィリピン人	ja12
+フィリピン共和国	ja12
+フィリピン海	ja12
+フィリピン語	ja12
+フィリピン諸島	ja12
+フィリポ	ja26
+ブルセラ	ja26
+ブルセラ病	ja12
+ブルセリン	ja12
+プレー	ja43
+プレーオフ	ja31
+プレート	ja41
+プレートテクトニクス	ja26
+プレーバック	ja12
+プレーフィールド	ja12
+プレーヤー	ja38
+プレーリー	ja26
+プレーン	ja28
+プレーンテキスト	ja26
+マケイン	ja27
+リコピン	ja26
+ヴィジュアル系	ja12
+㿍	yue35
+䯄	yue35
+俁	yue35 ja12
+倉頡	yue35 ja12
+公判	ja34
+冒険者	ja12
+切除	ja36
+南アフリカ	ja37
+南アフリカ人	ja12
+南アフリカ共和国	ja12
+反シオニズム	ja12
+向陽	yue35
+和靜	yue35
+垻	yue35 ja12
+増進	ja33
+宸	yue35 hak35 ja12 ko12
+年下	ja38
+幻影肢	ja12
+当て字	ja27
+徵	yue35 hak35 ja12 ko12 vi12
+掇茶	wuu35
+接近音	ja12
+掲	ja26
+文豪	ja33
+旬邑	yue35
+春捲	yue35
+枯	yue35 wuu35 hak35
+極座標	ja26
+氷砂糖	ja26
+沙羅	ja31
+泰卢固语	wuu35
+泰国	wuu35 ja12
+海洛英	yue35
+炭酸ナトリウム	ja12
+煮沸	ja26
+玦	yue35 hak35 ko12
+甘ったるい	ja27
+真ん中	ja43
+立て直す	ja31
+箠	yue35 hak35 ja12 ko12
+羝	yue35 hak35
+莚	yue35 hak35 ja26 ko12
+萬國公制	yue35
+萬國公法	yue35
+虎穴に入らずんば虎子を得ず	ja12
+螗	yue35 hak35 ja12 ko12
+裁判権	ja12
+西曆	yue35
+謳い文句	ja27
+躱す	ja26
+辑	yue35
+遊手	ja12
+鄰居	yue35 wuu35 cjy4
+陰道成形術	yue35
+鞋	yue35 wuu35 hak35 ja26 cjy4 mnp4 cdo4
+鮈	yue35
+龅	yue35
+ꅲꋿꒉ	ii4
+ꈌꄀ	ii4
+ꎂ	ii4
+ꏷꄂ	ii4
+ꓟꓬꓱꓼ	lis4
+ꓟꓬꓱꓼ ꓐꓬꓱꓼ	lis4
+ꓟꓬꓱꓼ ꓟꓬꓱꓼ	lis4
+ꠘꠣꠌ	syl4
+ꠘꠣꠌꠣ	syl4
+ꦠꦠꦃ	jv4
+ꦢꦺꦴꦔꦺꦁ	jv4
+ꦢꦺꦴꦚ	jv4
+ꦢꦺꦴꦩ꧀	jv4
+ꩫ︀ွꩫ︀်	aio4
+ꭰꮧꭰ	chr4
+ꭴꮝꮤꮃꮎꮅ	chr4
+ꮜꮋꮘꮿ	chr4
+가라데	ko12
+개월	ko50
+고수부지	ko12
+공익	ko40
+관리법	ko24
+군론	ko12
+그늘	ko37
+끄덕이다	ko12
+대축제	ko23
+레퍼토리	ko32
+무용수	ko25
+민서	ko31
+바쳐지다	ko12
+별칭	ko33
+비애	ko31
+샬롬	ko12
+세몰리나	ko12
+스커트	ko37
+시부모	ko12
+실링	ko34
+아귀	ko31
+안티오키아	ko12
+야수파	ko12
+지도력	ko32
+직감	ko35
+튼튼하다	ko12
+한물	ko12
+한월어	ko12
+화가	ko42
+𐌚𐌉𐌊𐌕𐌖	xum4
+𐎐𐎂𐎌	uga4
+𐰴𐰔𐰍𐰣	otk4
+𐰴𐰔𐰍𐰴	otk4
+𑂃𑂚𑂱𑂃𑂪	mag4
+𑄞𑄌𑄴	ccp4
+𑄞𑄌𑄴𑄟𑄖𑄴	ccp4
+𑘧𑘦	omr4
+𒌢	sux4
+𗀇𗦣	txg4
+𗛣	txg4
+𗫠	txg4
+𘛗	txg4

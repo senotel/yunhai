@@ -1,0 +1,4211 @@
+'nte	vec4
+'ntennere	nap3
+'ntrellece	nap3
+'ntussecoso	nap4
+aozadur ar broadou unanet	br3
+aozadur bedel ar c'henwerzh	br4
+aozadur feur emglev norzh atlantel	br3
+aozer	br4
+ban	vi60 hu47 id47 en46 ro42 nl41 ms41 fr40 pl39 tr38 sl36 ca36 ja36 fi35
+ban a	non3
+ban ab	ga22
+ban aba	gd3
+ban actair	gd3
+ban adhaltraiche	gd3
+ban aisteoir	ga22
+ban alde'yu	apw3
+ban an	vi3
+ban bac	vi3
+ban bam errim	wyi3
+ban ban	nys3
+ban bao cao	vi3
+ban be	vi3
+ban berjalan	id12
+ban bi a	vi3
+ban bi thu	vi3
+ban bo	vi3
+ban bum	tyz3
+ban buon	vi3
+ban cadangan	id12
+ban cau	vi3
+ban cau bac	vi3
+ban cau hoi	vi3
+ban cau nam	vi3
+ban chai	vi3
+ban chai danh rang	vi3
+ban chan	vi3
+ban chap hanh	vi3
+ban chap hanh trung uong	vi3
+ban chat	vi3
+ban chay	vi3
+ban chay nhu tom tuoi	vi3
+ban chi	vi3
+ban chleasaiche	gd3
+ban chluicheadair	gd3
+ban choinean	gd3
+ban chu	vi3
+ban co	vi3
+ban cong	vi3
+ban cung	vi3
+ban cung lop	vi3
+ban cung phong	vi3
+ban da	ha22
+ban da xe ri be ga oan	vi3
+ban dalam	id12
+ban dalta	gd3
+ban dam	vi3
+ban dang gioi	vi3
+ban dao	vi3
+ban dao a rap	vi3
+ban dao an–trung	vi12
+ban dao dong duong	vi3
+ban dao hoa–an	vi12
+ban dao iberia	vi3
+ban dao lieu dong	vi3
+ban dao nam cuc	vi3
+ban dao sinai	vi3
+ban dao trieu tien	vi3
+ban dao y	vi3
+ban dap	vi3
+ban dau	vi3
+ban dau gia	vi3
+ban de	egl3
+ban dem	vi3
+ban dhearg	gd3
+ban dia	gd3
+ban dich	vi3
+ban diuc	gd3
+ban do	vi3
+ban do hoc	vi3
+ban draoidh	gd3
+ban dung	kac4
+ban e flud	vo3
+ban gai	vi3
+ban ghaisgeach	gd3
+ban ghi	vi3
+ban ghi hinh	vi3
+ban ghi video	vi3
+ban ghlas	gd3
+ban giao	vi3
+ban giay	vi3
+ban goc	vi3
+ban gu	de12
+ban ha	vi3
+ban han	vi3
+ban hang da cap	vi3
+ban hanh	vi3
+ban het	vi3
+ban hoa thach	vi3
+ban iasgair	gd3
+ban impire	gd3
+ban iompaire	gd3
+ban ket	vi3
+ban khe	vi3
+ban ki moon	es3 fr3 frp3 nci3 se3 pms3
+ban kinh	vi3
+ban la	vi3
+ban le	vi3
+ban likane	apw3
+ban luan	vi3
+ban mai	vi12
+ban mau	vi3
+ban minh	vi3
+ban mo	vi3
+ban mon diem	vi3
+ban na sul	ga22
+ban nang	vi3
+ban naomh	ga22
+ban nga	vi3
+ban ngay	vi3
+ban ngu	vi3
+ban nguyen am	vi3
+ban nhac	vi3
+ban nhac nu	vi3
+ban nhai	vi3
+ban nhan ma	vi3
+ban ogha	gd3
+ban oglach	gd3
+ban pengganti	id12
+ban phan	vi3
+ban phat	vi3
+ban phim	vi3
+ban phuc	vi3
+ban qua thu	vi3
+ban quay cop	vi3
+ban quay phim	vi3
+ban quyen	vi3
+ban ron	vi3
+ban sao	vi3
+ban sasannach	gd3
+ban seni severim	gag3
+ban serep	id12
+ban sglamhrainn	gd3
+ban sgoth	gd3
+ban si	vi3
+ban tay	vi3
+ban tay thep	vi3
+ban tham	vi3
+ban than	vi3
+ban thang phan luoi nha	vi3
+ban thao	vi3
+ban thau	vi3
+ban the luan	vi3
+ban thien lat ma	vi3
+ban thiu	vi3
+ban tho	vi3
+ban thoi gian	vi3
+ban thu	vi3
+ban ti mo	vi3
+ban tia	vi3
+ban tin	vi3
+ban tin ban nghi	vi3
+ban tinh	vi3
+ban trai	vi3
+ban tri am	vi3
+ban tri ki	vi3
+ban trung	vi3
+ban tsoro	ha35
+ban ui	vi3
+ban vi	vi3
+ban vi vang	vi3
+ban viet	vi3
+ban'se	nrf4
+ban1	yue35 hak35
+ban2	yue35
+ban3	yue35 hak35
+ban5	hak35
+ban6	yue35 hak35
+bana	tr51 is44 sv42 sw35 ha35 tl31 pl27 en26 sk25 ms24 id22 es10 arw4 bm4
+bana bhuidseach	gd3
+bana ghaisgeach	gd3
+bana ghoistidh	gd3
+bana gore	tr3
+bana mhorair	gd3
+bana phrionnsa	gd3
+bana shearbhanta	gd3
+bana vag	sv3
+bana'	xsy4
+banaag	tl23 bcl4 hil4
+banaal	nl26
+banaali	fi26
+banaalius	fi12
+banaalne	et35
+banaan	nl37 et35 li4 nds4 frr4 fy4
+banaana	aig4 ses4 wo4
+banaani	fi37
+banaania	fi26
+banaanikarpanen	fi13
+banaanileipa	fi13
+banaaninlehti	fi12
+banaanitasavalta	fi26
+banaanivabariik	et35
+banaanivaltio	fi26
+banaasɩ	gur4
+banaba	kld4
+banabana	ceb4
+banabil	wyi4
+banacem	vo4
+banach	en24 ga22
+banach raum	de3
+banach ruimte	af22
+banach ter	hu3
+banacharaid	gd4
+banachdach	gd4
+banachin avaruus	fi12
+banachov prostor	sr12 hr12 bs12
+banachrum	sv12 da12
+banadeir	rm4
+banadera	es13
+banadhaltrach	ga35
+banadhi	pi3
+banadio	eu35
+banadioa	eu35
+banadir	rm4
+banadl	cy35
+banado	es10
+banador	es17 ast3
+banadura	tr12
+banadyo	tl12
+banag	ilo4 kyj4 ify4 pam4
+banag banag	hil3
+banagaladesa	haw4
+banagan	ceb4 cbk4 war4
+banah	ms12
+banai	ga22 ntp3
+banaigh	ga22
+banail	gd4
+banais	gd4 sga4
+banajaanh	oj4
+banak	tr12 ilo4 war4 kaw3
+banakal	tl12
+banakier	sq35
+banakiere	sq35
+banakisɛ	bm4
+banakon	ceb4
+banal	tl53 fr38 sq35 gl35 ro35 pt34 de32 es31 ca30 en29 no28 sv27 pl19 id12
+banal a espiritu	pam4
+banal a sede	pam4
+banal na digmaan	tl12
+banal na espiritu	tl12
+banal na imperyong romano	tl12
+banal na kasulatan	tl12
+banal na kopita	tl12
+banal na santatlo	tl12
+banala	eo35
+banalajo	eo22
+banalan	sr12 hr12 bs12
+banalang	tl23
+banale	it40 fr26
+banaleco	eo35
+banalen	sl12
+banali	it25
+banalidad	es26
+banalidade	gl35 pt27
+banalin	tl12
+banalis	hu3
+banalisation	fr30
+banalisointi	fi12
+banalita	cs26 it21
+banalitas	hu3
+banalitat	ca27 de14
+banalitate	ro12
+banalite	fr18
+banaliteetti	fi12
+banalitet	sv26 da12
+banalitzacio	ca14
+banaliza	ro12
+banalizirati	sr12 hr12 bs12
+banalizovat	cs26
+banalizzare	it26
+banallik	tr12
+banalni	cs20
+banalnosc	pl13
+banalnost	sr12 hr12 bs12
+banalny	pl29 sk3
+banaltra	ga35
+banaltra chiche	ga22
+banaltra fir	ga35
+banaltra na cuaiche	ga35
+banaltracht	ga35
+banaltraim	gd4
+banalus	lt31
+banama	shi4
+banamadr	non3
+banamadur	fo3
+banamail	mga4
+banan	sv45 no36 da36 az35 uz35 tk35 pl33 hu26 sk24 cs22 nn4 aqc4 kap4 crh4
+banan manilski	pl12
+banan rajski	pl12
+banan respublikasi	uz35 az22
+banan respublikasy	tk35
+banan wlasciwy	pl3
+banan zwyczajny	pl12
+banana	pt41 en40 it39 sr36 hr36 bs36 es36 af35 ga35 cy35 eu35 gl35 mt35 la35
+banana comprida	pt3
+banana da terra	pt12
+banana drzava	sr3 hr3 bs3
+banana errepublika	eu35
+banana hollt	cy35
+banana pao	pt3
+banana republika	sr12 hr12 bs12 sl12
+banana split	es12 fr12 pt12 ro12 sv12 da12 fi12
+bananab	dyo4
+bananabraud	is3
+bananai	lt27
+bananalydveldi	is3
+bananar	is24
+bananas	en37 lt32 pt27 sv23 no22
+bananasplit	nl26
+bananaw	kmk4
+bananbrod	sv13
+banande	mos4
+banandu	eu35
+banane	fr38 it38 de37 sq35 sl27 ro27 fur4 nrf4
+banane a cuire	fr3
+banane cochon	fr12
+banane farine	fr12
+banane plantain	fr12
+bananeira	pt30
+bananen	de27 nl26
+bananenblatt	de26
+bananenbrood	nl26
+bananenbrot	de26
+bananenrepubliek	nl26
+bananenrepublik	de28
+bananensplit	de26
+bananenvlieg	nl12
+bananer	sv27 ca26 da26 no24
+bananerepublyk	fy4
+bananero	es27
+bananes	fr26
+bananey	gv4
+bananfluga	sv26
+banang	dtp4
+bananhajo	hu3
+banani	is32 lv12 iu4 kl4
+bananier	fr26
+bananine respublika	lt3
+banankenyer	hu3
+banankoztarsasag	hu3
+bananku	bm4 ses4
+banann	hrx4 lb4 mfe4
+bananne	vls4
+banano	eo35 es30 it26 io4 rmc3
+bananondo	eu35
+bananova republika	cs3 sk3
+bananovnik	cs13 sk3
+bananovy	cs14 sk3
+bananow	pl12
+bananowiec	pl26
+bananowka	pl3
+bananowy	pl30
+bananrepublik	sv26 da12
+bananrepublikk	no26 nn4
+bananrespubliko	eo35
+banans	sgs4 lv3
+bananska republika	sl12
+banansplitt	no26 nn4
+bananstat	da12
+banant	hu13
+bananu	lv16 lt15 ast4
+bananu republika	lv3
+banany	pl26 sk24 cs14
+banaon	frr4
+banar	es19
+banarse	gl22 es21
+banas	hil4
+banas feise	gd3
+banas sa higad sang suba	hil4
+banas taighe	gd3
+banasmod	hu21
+banastar	ga35
+banat	tl39 ro33 hu26
+banatan	tl22
+banatean	ro12
+banati	ceb4
+banatos	hu19
+banatosan	hu3
+banatu	eu35
+banatub	vo3
+banatul	ro28
+banatului	ro31
+banau	sc4
+banaue	tl22
+banause	de26
+banausin	de12
+banaw	ceb4 ibl4 kyj4 ckv4
+banawa	ceb4
+banawag	war4
+banawan	tl12 kaw3
+banay	ceb4 kld4 xsy4 war4
+banayaban	tl12
+banayad	tl41
+banayan	ceb4
+banayaw	ceb4 mrw4
+banaybanay	tl12
+banayɛlɛmata	bm4
+banaʔ	muz4
+banaːr	sah4
+bana꞉ne	moh4
+banb	sga4
+banba	yo35 ga35 dyu4 sga4 emk3
+banban	wyi4
+banbanzi	mjg4
+banbara	crs4
+banbein	ist3
+banber	mjg4
+banbh	ga35
+banbh ballain	ga22
+banbha	ga35
+banbhia	ga22
+banbhui	ga22
+banbiad	sga3
+banboccia	lij3
+banbou	ht4 mfe4 rcf4 crs4
+banbrytande	sv34
+banbrytare	sv26
+banbu	kld4
+banbʊr	orh4
+banc	ca48 fr42 ga35 cy35 ro34 en26 tl22 nrf4 oc4 ang4 rhg3
+banc bia	ga35
+banc bwyd	cy35
+banc canolog	cy35
+banc canolog ewrop	cy35
+banc ceannais	ga35
+banc ceannais eorpach	ga35
+banc central	ca12
+banc central europeu	ca12
+banc d' nive	wa4
+banc d'aliments	ca12
+banc d'sablion	nrf4
+banc de fidele	fr3
+banc de lucru	ro12
+banc de neige	fr12
+banc de sable	fr12
+banc de sang	ca12
+banc de sorra	ca12
+banc de touche	fr12
+banc des accuses	fr3
+banc fola	ga35
+banc lloegr	cy35
+banc mundial	ca12
+banc solaire	fr12
+banc speirme	ga35
+banc taisce	ga35
+banc tywod	cy35
+banca	it49 es43 pt38 ro36 gl35 ca31 gd4 ast4 ia4 oc4 rm4 sc4 vec4
+banca centrala	ro3
+banca centrala europea	oc3
+banca centrala europeana	ro3
+banca centrale	it12
+banca centrale europea	it12
+banca cintrali europea	scn4
+banca cintrali eurupea	scn4
+banca cooperativa	ro3
+banca d'affari	it12
+banca dati	it12
+banca de date	ro3
+banca de jornal	pt12
+banca del sangue	it12
+banca di investimento	it12
+banca internazionale per la ricostruzione e lo sviluppo	it12
+banca mondiala	ro3
+banca mondiale	it12
+bancac	ga22
+bancada	pt41 es34
+bancadas	pt23
+bancaire	fr32
+bancaires	fr29
+bancaixa	ca21
+bancal	fr29 vec4
+bancale	it26
+bancambro	eo22
+bancan	id12 zza4
+bancana	kaw3
+bancar	pt37 es32 ro29
+bancara	ro12
+bancare	ro28
+bancarella	it31
+bancarelle	it23
+bancari	it27 ca27
+bancaria	es29 it25 pt16 ca14
+bancarias	es28 pt14
+bancarie	it23
+bancaries	ca13
+bancario	it29 es28 pt16
+bancarios	es26 pt13
+bancaris	ca25
+bancarota	oc4
+bancarotta	it38
+bancarrota	es36 gl35 pt29
+bancarroter	ca12
+bancas	pt25 es25
+bancassicurativo	it12
+bance	gl35 cs31
+banceira	gl35
+bancha	kyj4
+banchan	fr12 pl12
+bancharaid	gd4
+banche	it36 sce4
+banche commerciali	it12
+banche di geni	it12
+banchealgaire	ga35
+bancher	ro36
+banchera	ro3
+banchet	ro32
+bancheta	ro25
+banchettare	it26
+banchetti	it23
+banchetto	it37
+banchi	it30 dag4 gjn4
+banchiera	it26
+banchiere	it35
+banchieri	it26
+banchiero	it12
+banchieru	co4
+banchigire	ga35
+banchina	it33 scn4
+banchisa	it26
+banchiza	ro3
+banchliamhain	ga35
+banchuramoir	ga22
+banci	id39 ms38 ro19
+bancian	ms23
+banciao	lt3
+bancii	ro20
+bancile	ro15
+bancilor	ro13
+banciti	hr3
+bancje mondial	fur3
+bancjerote	fur4
+bancne	sl12
+bancni	sl17
+bancni racun	sl3
+bancnica	sl3
+bancnik	sl17
+bancnota	ro20
+bancnote	ro28
+banco	pt51 es50 it43 gl35 en30 ca26 ia4
+banco alimentar	pt12
+banco alimentare	it12
+banco arenoso	es12
+banco central	gl35 es12 pt12
+banco central europeo	gl35 es12
+banco central europeu	pt12
+banco central ouropeu	mwl4
+banco comercial	es12 pt12
+banco de alimentos	es12 pt12
+banco de area	gl35
+banco de areia	pt12
+banco de arena	es12
+banco de dados	pt12
+banco de datos	es12
+banco de genes	es12 pt12
+banco de iglesia	es12
+banco de igreja	pt12
+banco de inglaterra	es12
+banco de inversiones	es12
+banco de pagos internacionales	es12
+banco de prensa	es12
+banco de sangre	es12
+banco de sangue	pt12
+banco de trabajo	es12
+banco de tras	pt3
+banco degli imputati	it12
+banco dei pegni	it12
+banco di prova	it12
+banco di sabbia	it12
+banco dos reus	pt3
+banco imobiliario	pt3
+banco inversionista	es12
+banco mundial	es12 pt12
+banco traseiro	pt12
+bancoc	vec3
+bancocum	la35
+bancomat	it37 ro32 fr26
+bancone	it36
+banconiere	it26
+banconista	it26
+banconota	it34
+banconota funeraria	it12
+banconote	it28
+bancos	es36 pt36
+bancos comerciales	es12
+bancos de gelo flutuante	pt12
+bancruta	ro12
+bancrutar	ro12
+bancs	ca35 fr28
+bancu	ast4 sdn4 sc4 sdc4
+bancu central	ast4
+bancu central europeu	ast3
+bancu cintrali eurupeu	scn4
+bancuh	ms31 id12
+bancwr	cy35
+bancykling	sv12
+band	de51 nl50 en49 sv47 da44 is44 no44 id39 ms37 it36 uz35 af35 yue35 hu34
+band aid	pt3
+band eang	cy35
+band llydan	cy35
+banda	ca55 pt50 es50 tl48 it45 hu44 sr41 hr41 bs41 pl41 sl39 cs39 sk38 lv38
+banda aceh	de12 id12 jv4 ace3
+banda adeziva	ro3
+banda ancha	es12
+banda czworga	pl12
+banda de chicos	es12
+banda de gaza	ia4
+banda de los cuatro	es12
+banda de magnetofon	ro3
+banda de metalls	ca12
+banda de mobius	gl22 es3 ca3 ia3
+banda de montaj	ro3
+banda de urgenta	ro3
+banda desenata	ro3
+banda desenhada	pt12
+banda designate	ia4
+banda elastica	ro3
+banda interzisa	ro3
+banda izolanta	ro3
+banda la motokaa	sw35
+banda larga	pt12 it12
+banda magnetica	ro3
+banda muinchille	ga35
+banda rugosa	ca12
+banda rulanta	ro3
+banda sonica	es3
+banda sonora	es12 pt12 ca12
+banda stagnata	it12
+banda tenger	hu3
+banda zabal	eu35
+bandaarr	kld4
+bandabstand	de26
+bandach	ga35
+bandacht	ga35
+bandacut	ga22
+bandada	gl35 es28 ca26 oc4
+bandado	es12 pt12
+bandaga	zai4
+bandage	en32 fr30 sv28 de26 nl26 da12 ia4 nrf4
+bandagem	pt26
+bandagera	sv26
+bandagere	da12
+bandagi	nrf4
+bandagieren	de26
+bandago	eo22
+bandahali	tl12
+bandai	en28 lt27
+bandaj	az35 uz35 ro32 tr31
+bandaja	hu12
+bandajizar	io4
+bandajo	io4
+bandalag	is40
+bandalagi	is26
+bandalagid	is15
+bandalaginu	is25
+bandalags	is28
+bandalagsins	is30
+bandallo	gl35
+bandamadur	is18
+bandamanna	is26
+bandamenn	is30
+bandamonnum	is10
+bandan	zmi4
+bandana	af35 cy35 pt30 en28 it27 pl26 id12 tr12
+bandang	tl39 id35 mjg4
+bandant	lt30 fr26
+bandar	ms58 id51 en26
+bandar abbas	id12 es3
+bandar antariksa	id12
+bandar bijak	ms12
+bandar chihuahua	ms12
+bandar pintar	ms12
+bandar quezon	ms12
+bandar raya	ms12
+bandar seri begaua	pt3
+bandar seri begavan	sr12 hr12 bs12
+bandar seri begavanas	lt12
+bandar seri begavano	eo22
+bandar seri begawan	af35 es12 fr12 de12 id12 pl12 nl12 ms12 cs12 da12 fi12 sk12 sl12
+bandar udara	id12 ban4
+bandara	id50 ms28
+bandaran	ms12
+bandaraya	ms33
+bandaren	rmc3
+bandargoh	uz35
+bandari	sw35 fi13
+bandariki	is12
+bandariki nordur ameriku	is3
+bandarikin	is33
+bandarikjadala	is15
+bandarikjadalur	is3
+bandarikjaforseta	is15
+bandarikjaforseti	is15
+bandarikjaher	is15
+bandarikjahers	is12
+bandarikjamadur	is19
+bandarikjamadurinn	is10
+bandarikjamanna	is17
+bandarikjamenn	is22
+bandarikjamonnum	is14
+bandarikjanna	is26
+bandarikjastjorn	is12
+bandarikjastjornar	is10
+bandarikjathings	is10
+bandarikjunum	is28
+bandarisk	is18
+bandariska	is23
+bandariska borgarastridid	is3
+bandariska samoa	is3
+bandariskan	is11
+bandariskar	is12
+bandariski	is17
+bandariskir	is16
+bandariskra	is16
+bandariskri	is12
+bandariskt	is14
+bandariskt tonn	is3
+bandarisku	is19
+bandarisku jomfrureyjar	is3
+bandariskum	is17
+bandariskur	is29
+bandarnya	ms22
+bandarra	es26
+bandarseribegavana	lv12
+bandas	es34 pt33 lv27 dyo4
+bandasee	de12
+bandasje	no28 nn4
+bandasjere	no26
+bandat	hu15
+bandato	it26
+bandau	lt32
+bandavezer	hu3
+banday	tl12
+bandayo	xh35
+bandaz	pl16 cs13
+bandazo	es26
+bandazowac	pl13
+bandbredd	sv30
+bandbredde	no18 da17
+bandbreedte	nl31
+bandbreidd	is12 nn4
+bandbreite	de38
+banddriven	sv12
+bande	fr50 de42 da40 et35 it30 no30 lt27 ro27 sq22 nn4
+bande ang nan ngi golt ta	wyi3
+bande annonce	fr3
+bande cyclable	fr12
+bande d'arret d'urgence	fr3
+bande de circulation	fr12
+bande de gaza	fr12
+bande des quatre	fr12
+bande dessinee	fr3
+bande elastique	fr3 nrf3
+bande interdite	fr12
+bande magnetique	fr3
+bande originale de film	fr12
+bande passante	fr12
+bande son	fr12
+bande sonore	fr12
+bande sprechen	de3
+bande transporteuse	fr12
+bande video	fr3
+bandeado	es26
+bandear	gl35
+bandearg	ga22
+bandearse	es12
+bandeau	fr35
+banded	en31 bi4
+bandeeji	yo35
+bandeggio	it26
+bandeha	tl12 hil4
+bandehado	hil4
+bandei	ro25
+bandeira	pt46 gl35 mwl4
+bandeira arco iris	pt3
+bandeira branca	pt12
+bandeira de oracao	pt3
+bandeira do arco iris	pt3
+bandeira nacional	pt12
+bandeira pirata	gl35
+bandeira vermelha	pt12
+bandeirantes	pt28
+bandeiras	pt31
+bandeja	es37 pt35
+bandeja de rotatoria	es12
+bandeja giratoria	es12 pt3
+bandejament	ca26
+bandejao	pt13 cbk4
+bandejar	ca28
+bandejat	ca26
+bandejon	es3
+bandel	id27
+bandele	lt19
+bandeles	lt26
+bandelete	pt26
+bandeliu	lt13
+bandelkorsnabb	sv13
+bandeloos	nl26
+bandeme	lt15
+bandemedlem	da12
+banden	nl35 da31 sv28 de26 no22
+bandene	no22 da9
+bandeng	id34 nl12 slr3
+bandenn	br4
+bandenn gaza	br4
+bandeo	es26
+bandeord	da31
+bander	da29 fr23 de14
+bandera	ca49 es47 eu35 pl31 tl25 an4 ast4 ceb4 hil4 ist4 lad4 pam4 pap4
+bandera blanca	es12 ca12
+bandera de oracion	es3
+bandera de paz	es12
+bandera llena de estrellas	es12
+bandera nacional	es12 ast4
+bandera negra	es12
+bandera pirata	es12
+bandera piratow	pl3
+bandera roja	es12 ca12
+bandera zuri	eu35
+banderas	es32 en24
+banderearse	es12
+banderes	ca34
+banderilla	es26
+banderne	da21
+banderol	az35 id30
+banderola	ca26
+banderole	fr33 de26
+banderoll	sv30
+banderolli	fi26
+banderolowac	pl3
+banderuola	it26
+bandes	ca34 fr33 de23 lt13
+bandet	sv35 no34 da32
+bandeta	ist4
+bandets	da25 sv24 no22
+bandexa	gl35
+bandfisch	de12
+bandha	jv4 pi4
+bandhal	wyi3
+bandhana	pi4
+bandhanagara	pi3
+bandhawa	kaw3
+bandhig	so35
+bandhot	jv4
+bandhu	kaw4 pi4
+bandi	uz35 hu32 fi30 is28 it26 tr17 iu3 kl3 lmo3 pms3
+bandia	sw35 ga35 fi13
+bandicoot	fr26 pt26 it26 en25
+bandicut	es12 ca3
+bandid	is17
+bandida	es26 ca12
+bandidaje	es26
+bandide	kea4
+bandido	pt41 gl35 es34 tl25 bcl4 cbk4
+bandidos	pt33 es26
+bandidu	kea4
+bandiera	it45 mt35 ia4 lld4 lad4 rm4 vec4 oc3
+bandiera bianca	it12
+bandiera nazionale	it12
+bandiera nazzjonali	mt35
+bandiera nera	it12
+bandiera rossa	it12
+bandiere	it30 fur4
+bandiet	nl27
+bandieten	nl23
+bandigen	de18
+bandiger	de13
+bandiin	kky4
+bandiit	et35
+bandiitti	fi26
+bandikoto	eo35
+bandikut	hu12 cs12 sr12 hr12 bs12
+bandikutas	lt12
+bandila	tl43
+bandilang	tl22
+bandilang pula	tl12
+bandilang puti	tl12
+bandiltis	de12
+bandin	fi20 mjg4
+banding	id43 ms35 en29 mbf4 iba4
+bandingi	is12 non4
+bandingkan	id42 ms27
+bandinieks	lv32
+bandinla	mjg4
+bandinu	is27
+bandir	egl3
+bandira	war4 tr3
+bandire	it33
+bandirma	tr17
+bandissa	fi13
+bandit	id37 sq35 az35 uz35 tk35 en34 ro33 fr33 sv33 sr33 hr33 bs33 da31 de29
+bandit manchot	fr12
+bandita	it32 hu32 cs28 sk12 ro3
+banditai	lt26
+banditas	lt33
+banditdad	sv3
+bandite	fr12
+banditer	sv22
+banditi	it27
+banditin	de12
+banditism	ro12
+banditisme	fr30
+banditismi	fi12
+banditismo	it26 pt26
+banditka	cs12 sk12
+bandito	it38 eo35 io4
+banditore	it26
+bandits	en34 fr25 ca24 lv3
+banditt	no26
+banditter	no20
+banditu	lt14
+bandiuc	ga22
+bandja	srm4
+bandjapapaibonu	srm3
+bandje	nl27
+bandjes	nl24
+bandjir	nl12
+bandla likajesu kristu labangcwele bezinsuku zokugcina	zu35
+bandlaufwerk	de26
+bandleden	nl25
+bandlucke	de13
+bandlysning	da12
+bandlyst	da22
+bandmask	sv26
+bandmaskar	sv26
+bandmass	de3
+bandmaterial	de26
+bandnya	id22
+bando	pt43 es40 lt39 gl35 eo35 tr35 it33 id32 ms22 wli3
+bando dos quatro	pt12
+bandoeng	nl26
+bandoglav	hr12 bs12
+bandol	ca28 id12
+bandoler	ca31
+bandolera	es26
+bandolerisme	ca26
+bandolerismo	es26
+bandolero	es27
+bandolers	ca21
+bandolete	pt26
+bandoliera	it26
+bandoliethe	nrf3
+bandolim	pt27
+bandols	ca15
+bandoma	lt33
+bandome	lt30
+bandon	fro4 rmc3
+bandona	kea4
+bandonadu	kea4
+bandong	mak4
+bandonode	kea3
+bandopnemer	af35 nl26
+bandopptaker	no13
+bandoptager	da17
+bandoptageri	iu3 kl3
+bandormur	is12
+bandos	es28 lt27 pt22
+bandot	id12
+bandote	lt27
+bandouliere	fr15
+bandoxo	gl35
+bandprjonn	is3
+bandraiodoir	ga22
+bandrecorder	nl26
+bands	en44 de31 nl29 da27 tl23
+bandsag	sv13 nn4
+bandsage	de13
+bandscheibe	de26
+bandscheibenvorfall	de27
+bandscheif	lb4
+bandske more	cs3 sk3
+bandspelare	sv28
+bandstation	da3
+bandstrik	is12
+bandt	da26 no22
+bandu	cs26 mkz4 tet4
+bandua	sw35
+banduan	ms45
+banduan politik	ms12
+bandubas	phl3
+banducel	fur4
+bandukol	hu12
+bandul	id12 ms12
+banduliera	ro3
+bandullo	gl35
+bandun	kaw3
+bandung	id54 ms41 gl35 en27 es26 fr26 pt26 de26 it26 pl26 nl26 sv26 no26 fi26
+bandupptakari	fo4
+bandus	tl12 ilo4
+banduyu	ast4
+bandvidd	is3
+bandwidth	en36 id24 tl22
+bandwurm	de26
+bandwurmer	de13
+bandy	sv30 pl27 en26 no20 sco4
+bandya	srm4
+bandyci	pl26
+bandyctwo	pl12
+bandydamas	lt29
+bandydami	lt27
+bandyma	lt15
+bandymai	lt33
+bandymas	lt45
+bandymo	lt28
+bandymu	lt22
+bandymus	lt30
+bandyo	tl12
+bandys	lt31
+bandysime	lt27
+bandysiu	lt28
+bandyta	pl35 lt28
+bandyterka	pl12
+bandyti	lt42
+bandytka	pl12
+bandytow	pl14
+bandytyzm	pl26
+bandza	lt3
+bandziau	lt20
+bandzo	et22 pl13 lv3
+bandzsa	hu12
+bandzsitas	hu3
+bandzul	pl13
+bandzula	lv3
+bandzulis	lt3
+bandə	tly4
+bane	da46 no45 en33 sk30 ms24 sq22 sv21 nn4 gv4 dum4 enm4 ofs4 sco4 gsw3
+bane cspor	da12
+bane veg	nn4
+bane vei	no12
+baneang	mak4
+banear	es26
+baneasa	ro27
+banebrydende	da28
+banebrytende	no35
+banebryter	no26
+banecykling	da25
+banedanmark	da26
+banede	da25
+banedz	rup3
+banedzu	rup3
+baneen	phl3
+banegard	da18
+banegarden	da10
+banehalvdel	no29
+baneira	gl22
+baneiro	gl35
+banejo	eo35
+baneman	sv26
+banemand	da12
+banemann	no26 nn4
+banen	nl45 da40 no38
+banena	egl3
+banene	no26
+banens	da27 no24
+baneo	es26
+baneque	nrf3
+baner	pl35 cy35 da31 no30 sv26 kw4
+baner enysekter	kw4
+banera	es23
+banere	nov4
+banereg	cy35
+baneri	cy35
+banerne	da25
+banero	es13
+baneronieth	kw4
+baneror	kw4
+banerwr	cy35
+banesan	ku22
+banesc	ro3
+banese	sq22
+banesti	ro14
+baney	lnd4 sco4
+banfang	slr3
+banfangzi	mjg4
+banff	en29 fr26
+banfhlaith	ga35
+banfhlath	gd4
+banfi	jbo4
+banfileno	es3
+banfuengz	za4
+bang	nl52 vi51 ms47 id46 tl45 da43 en43 de38 af35 sk31 no31 pt30 ro30 it30
+bang an	vi3
+bang anh	vi3
+bang aw	tl3
+bang bac	vi3
+bang bai	tyz3
+bang binh	tyz3
+bang bo	vi3
+bang bol	mtq3
+bang brollaigh	ga35
+bang buon	tyz3
+bang ca	vi3 tyz3
+bang ca nhan	vi3
+bang cap	vi3
+bang cau hoi	vi3
+bang chan	vi3
+bang chi dan	vi3
+bang chien truong	vi3
+bang chon	vi3
+bang chu cai	vi3
+bang chu cai la tinh	vi3
+bang chu giai	vi3
+bang chung	vi3
+bang chung ngoai pham	vi3
+bang chuyen	vi3
+bang coc	vi3
+bang cong bao	vi3
+bang cu	vi3
+bang cuu chuong	vi3
+bang dan	vi3
+bang dang	vi3
+bang dao	vi3
+bang dao dong	vi3
+bang den	vi3
+bang dieu khien	vi3
+bang dinh	vi3
+bang do	vi3
+bang do thi luc	vi3
+bang doc quyen sang che	vi3
+bang dong ho	vi3
+bang gan'oo	wyi3
+bang ghi am	vi3
+bang gia	vi3
+bang giu	vi3
+bang ha	vi3
+bang ha hoc	vi3
+bang hinh	vi3
+bang huu	vi3
+bang it	kmk3
+bang ke	vi3
+bang ke mon an	vi3
+bang keo	vi3
+bang keo ca nhan	vi3
+bang khen	vi3
+bang khong	vi3
+bang la det	vi3
+bang lai xe	vi3
+bang lang	vi3
+bang lien	vi3
+bang long	vi3
+bang ma	vi3
+bang ma ki tu	vi3
+bang ma ky tu	vi3
+bang mach in	vi3
+bang maken	nl12
+bang mat	vi3
+bang mau tu phien am quoc te	vi3
+bang moi gia	vi3
+bang neen	wyi3
+bang phan	vi3
+bang phang	vi3
+bang phien	vi3
+bang qua	vi3
+bang quang	vi3
+bang quyen	vi3
+bang sang che	vi3
+bang sinn	ksh4
+bang son	vi3
+bang sonico	it12
+bang sonique	fr12
+bang tai	vi3
+bang tam	vi3
+bang thaoibh	ga35
+bang thu am	vi3
+bang tin	vi3
+bang trac	vi3
+bang trang	vi3
+bang troi	vi3
+bang tu	vi3
+bang tuan hoan	vi3
+bang tuan hoan cac nguyen to hoa hoc	vi3
+bang ua ce	cdo3
+bang un	wyi3
+bang ve sinh	vi3
+bang vi de o	vi3
+bang vu khanh	vi3
+bang xanh	vi12
+bang zijn voor	nl12
+bang1	yue35 hak35
+bang2	yue35
+bang3	hak35
+bang5	hak35
+bang6	yue35
+banga	lt44 tl39 sv28 is12 ace4 aot4 ceb4 bcl4 duo4 hil4 kyj4 kmk4 ln4 mrw4
+bangaaladheesh	so35
+bangaalhu	dv4
+bangad	tl12
+bangag	tl23 bcl4 msk4
+bangai	ngi4
+bangaid	gd4
+bangala	crs4
+bangaladash	ha35
+bangaladeeshi	lag3
+bangaladesa	ks3
+bangaladeshi	rn4
+bangaladesi	lg4 xog4
+bangaladɛs	ewo4
+bangalan	vo3
+bangalisch	de12
+bangalo	eo35 pt13
+bangalor	hu12 sr12 hr12 bs12
+bangalora	lv12
+bangalore	en37 cy35 gl35 ta31 nl29 pt29 no29 es28 it27 fr27 de27 sv26 fi26 ca26
+bangalur	pl12 sk3
+bangaluri	scn4
+bangaluru	vo4 war4
+bangan	oj4
+bangana	es3
+bangananan	tl12
+bangang	ms41
+bangara	nys4
+bangaradeshi	cgg4 nyn4
+bangas	lt30 lv12
+bangasal	tet3
+bangaskiya	ha35
+bangate	dru4
+bangau	ms39 id35 min4
+bangaw	tl31 ceb4 kyj4 mrw4 tsg4 nmc3
+bangawog	ceb4
+bangayan	tl24
+bangbang	ace4 kne4 mrw4 tft4
+bangber	mjg4
+bangbun	wrr4
+bangcoh	za4
+bangcola	mrw4
+bangdo	kyj4
+bange	da50 de35 nl24 bm4 xmz4
+bangeba	bm4
+bangebuks	da12
+banged	en34 ckv4
+bangeibr	cy35
+bangel	ckv4
+bangelijk	nl26
+bangen	de33 mrw4
+bangenlɛgsre	mos4
+bangenugu	bm4
+banger	en30 nl21
+bangerd	nl26
+bangere	dru4
+bangeri	fi3
+bangerik	vls4
+bangese	ku22
+banget	id51 ms27
+bangga	ms50 id50 ceb4 bcl4 xgm4 su4
+banggaa	wal4
+banggaan	tl26
+banggai	id22
+banggakan	ms28 id25
+bangganya	id23 ms22
+banggerahan	tl12
+banggi	bcl4 bln4
+banggiitan	ceb4
+banggit	tl38
+banggitin	tl36
+bangglades	tl12
+banghaiscioch	ga22
+bangharda	ga35
+banghasog	ga22
+banghay	tl27
+banghay aralin	tl3
+bangheid	af35
+banghiligan	ceb4
+banghitaw	ceb4
+bangi	sw35 ms33 pl26 lv12 iba4 ln4 mak4 pam4 sg4 crs4 srn4
+bangigkeit	de26
+bangih	xsy4
+bangii	oj4
+bangikoi	pau4
+bangil	id22 ceb4
+bangiladas	ha35
+bangiladeshi	sbp4
+bangili	sw35
+bangilidaashe	wal4
+bangilsi	fo4
+bangin	tl38 en25 fo4 war4
+bangine funkcija	lt3
+banginiai	lt30
+banginio	lt26
+banginis	lt35
+banginiu	lt19
+bangio	eo35 it12
+bangir	ilo4
+bangiradeshi	mer4
+bangis	tl24 lt12 bcl4 hil4
+bangishimon	oj4
+bangishin	oj4
+bangit	bcl4
+bangiy	ht4
+bangjahlesch	ksh3
+bangka	tl45 id33 ms29 ceb4 kyj4 kmk4 msk4 max4 tsg4 war4
+bangka'	tsg4
+bangkaak	kxi4
+bangkahulu	ms12
+bangkai	ms42 id39 iba4 mrw4
+bangkal	tl12
+bangkala	pam4
+bangkalan	id27
+bangkalang	tl12
+bangkang	tl28 iba4
+bangkang pantawid	tl12
+bangkarota	ceb4
+bangkarote	tl12
+bangkaw	bno4 ceb4 mba4 hil4 mrw4 war4
+bangkawat	kxd4
+bangkawbangkaw	ceb4
+bangkawot	kxi4
+bangkay	tl44 bcl4 hil4 ivb4 ilo4 krj4 mrw4 bto4 xsb4 tsg4
+bangke	pam4
+bangkele	klw4
+bangkeng	mak4
+bangkeng langi'	mak3
+bangkeng palusu'	mak3
+bangkeng saluara'	mak3
+bangkero	tl22 bcl4
+bangketa	tl35
+bangkey	yka4
+bangkil	ceb4 hil4 msb4
+bangking	tl12 ilo4
+bangkirig	ilo4
+bangkirin	ku35
+bangkit	ms47 id47
+bangkit tubi	ms12
+bangkita	xsb4
+bangkitkan	ms27 id23
+bangkitlah	ms28 id26
+bangkitnya	id22
+bangkito	ceb4
+bangkiunde	pmf4
+bangkiwi	tl12
+bangko	tl47 ceb4 bcl4 hil4
+bangko ng dugo	tl12
+bangko sentral	tl12 bcl4
+bangkoh	iba4
+bangkok	id43 vi41 ms40 en38 da38 is38 nl38 tl38 de37 no36 ca36 it36 fr35 sw35
+bangkok nutomegaƒoƒome	ee4
+bangkoka	lv12
+bangkoku	sq35 pl24
+bangkong	ms22 tl22 su4
+bangkong pandaigdig	tl12
+bangkrut	id40
+bangku	id42 ms41 iba4 kqr4 mdh4 pam4
+bangku kaki	ms12
+bangkuang	su4
+bangkulis	bcl4
+bangkur	bdr4
+bangla	bn38 en29 ca25 ms22 bs12 lfn4
+bangla bikeyah	nv3
+bangla desh	sw35 ca12
+bangla dine'e bizaad	nv3
+bangladac	kab4
+bangladais	gd4
+bangladech	ht3
+bangladeche	pt26
+bangladejan	vo3
+banglades	tr22 tk22 ku22 sr18 hr18 bs18 cs15 es14 hu12 dyo4 mfe4 naq4 fy4 ro3
+banglades halk cumhuriyeti	tr3
+bangladesa	lv3
+bangladesas	lt18
+bangladesas tautas republika	lv3
+bangladesch	de34 bar4 ksh4 nds4 lb4 rm4 gsw4
+bangladesci	scn4
+bangladesh	en40 nl37 pt37 id37 vi36 bn36 fr36 it36 sv35 sw35 et35 sq35 uz35 ha35
+bangladesh nutome	ee4
+bangladesh xalq respublikasi	uz35
+bangladesh বাংলাদেশ	gl35
+bangladeshi	sw35 sq35 en31 bn23 asa4 ebu4 guz4 kam4 ki4 luy4 jmc4 kde4 mas4 rof4
+bangladeshin kansantasavalta	fi12
+bangladeshiya	mua4
+bangladesi	khq3 ses3 twq3 dje3
+bangladesi nepi koztarsasag	hu3
+bangladesia	la35
+bangladesj	af35 fo4 li4
+bangladeso	eo22
+bangladeso liaudies respublika	lt3
+bangladess	is33
+bangladessj	fo4
+bangladesy	mg35
+bangladesz	pl31 csb4
+bangladeszu	pl25
+bangladex	ast4 nci4
+bangladexe	pt12 tet4
+bangladexi	kea4
+bangladic	tzm4 shi4
+bangladɛhye	ak4
+banglaeg	br4
+banglai	phl3
+banglaideis	ga22
+banglane	gv4
+banglava	avk4
+bangli	id24
+banglich	de3
+banglladech·e	frp4
+banglo	ms38 id12 ilo4
+banglodesas	sgs3
+banglu	pam4
+banglus	alj4
+bangneresse	xno3 nrf3
+bangnis	de12
+bango	tl40 sw35 ha35 eo22 rmc4 ny4 rom4 bxg3 ln3
+bangog	bcl4
+bangoko	ln4
+bangol	uz35
+bangola	uz35
+bangolf	sv26
+bangomis	lt28
+bangon	tl35 ceb4 msk4 max4
+bangongot	xsb4
+bangoon narroo	wyi3
+bangor	en32 su4
+bangorwaith	cy35
+bangos	lt35 mrw4 msb4
+bangos ilgis	lt12
+bangraw	bcl4 ckv4
+bangrich	pdt4
+bangrklingo	jbo4
+bangrmalti	jbo4
+bangrnesperanto	jbo4
+bangros	war4
+bangs	en34 tl27 da26
+bangsa	id53 ms52 is24 ban4 jv4 su4 tft4
+bangsa han	ms12
+bangsa inggeris	jv4
+bangsa inggris	id12
+bangsa mikro	id12 ms12
+bangsa pertama	ms12
+bangsal	ms38 id37 su4
+bangsal benih	id12
+bangsamoro	tl41 ms12
+bangsanya	id24 ms24
+bangsar	ms29
+bangsat	ms46 id40 jv4 su4
+bangsawan	ms44 id44
+bangseme	sma4
+bangshaan	ibl4
+bangsi	is34 id12 tl12 ceb4
+bangsimon	is19
+bangsis	ckv4
+bangstyrig	sv13
+bangte	cnk4
+bangu	pt34 lt20 sro4 ses4 jbo4
+bangue	pt26
+bangue bangue	pt3
+banguecoque	pt29
+bangued	ilo4
+bangui	sw35 et35 sq35 af35 eu35 gl35 eo35 fr31 es26 pt26 de26 it26 nl26 cs26
+bangula	djk4 srm3
+bangun	ms54 id54
+bangun bangun	ms3
+bangun tubi	ms12
+bangunan	ms53 id52
+bangunan megah	id12
+bangunannya	id27 ms23
+bangungot	tl36
+banguni	id12
+bangunkan	id33 ms28
+bangunlah	ms26 id26
+banguotoji papugele	lt3
+bangus	tl37 ceb4 bcl4 cbk4 kmk4 tiy4 yog4
+bangxciengz	za4
+bangxdah	za4
+bangɔndɔ nsambo	ln4
+bangɛyɛ	bm4 dyu4
+banh	vi43 oc4 tyz3
+banh ba trang	vi3
+banh bao	vi3
+banh bia	vi3
+banh bich quy	vi3
+banh bong lan	vi3
+banh bot ngo nuong	vi3
+banh ca lat	vi3
+banh chay	vi3
+banh che	vi3
+banh chien gion	vi3
+banh chung	vi3
+banh con cua	vi3
+banh croa xang	vi3
+banh cu cai	vi3
+banh cua hang	vi3
+banh da	vi3
+banh da heo	vi3
+banh da lon	vi3
+banh dau xanh	vi3
+banh de lieng	vi3
+banh deo lanh	vi3
+banh dua	vi3
+banh ga to	vi3
+banh gao	vi3
+banh giay	vi3
+banh gung	vi3
+banh ho	vi3
+banh kem	vi3
+banh kep	vi3
+banh lai	vi3
+banh le	vi3
+banh lot	vi3
+banh mi	vi3
+banh mi bo toi	vi3
+banh mi chuoi	vi3
+banh mi den	vi3
+banh mi gung	vi3
+banh mi hoa cuc	vi3
+banh mi kep	vi3
+banh mi kep xuc xich	vi3
+banh mi lua mach	vi3
+banh mi nau	vi3
+banh mi ngu coc nguyen cam	vi3
+banh mi nuong	vi3
+banh mi phap	vi3
+banh mi trang	vi3
+banh mi vong	vi3
+banh minfoi	vi3
+banh minphoi	vi3
+banh my	vi3
+banh ngot	vi3
+banh nuong	vi3
+banh nuong chao	vi3
+banh pho mat	vi3
+banh phong tom	vi3
+banh pizza	vi3
+banh quy	vi3
+banh ran	vi3
+banh rang	vi3
+banh sinh nhat	vi3
+banh su kem	vi3
+banh sung bo	vi3
+banh tay	vi3
+banh thanh	vi3
+banh tieu	vi3
+banh trang	vi3
+banh tro	vi3
+banh troi nuoc	vi3
+banh trung duong	vi3
+banh trung thu	vi3
+banh u	vi3
+banh vong	vi3
+banh xe	vi3
+banh xe be	vi3
+banh xe bi xi	vi3
+banh xe con chuot	vi3
+banh xe cuon	vi3
+banh xe nuoc	vi3
+banh xe rang cua	vi3
+banh xe xep	vi3
+banh xeo	vi3 fi3
+banha	pt33 bjb4 ceb4
+banhadal	pt12
+banhadoira	oc4
+banhador	oc4
+banhaemh	za4
+banhar	pt32 oc4
+banheira	pt39
+banheiro	pt47
+banheiros	pt27
+banhfap	za4
+banhig	ceb4
+banhilan	ssf4
+banho	pt48
+banho de sangue	pt12
+banho de sol	pt12
+banho turco	pt12
+banhod	ceb4 war4
+banhof	szl3
+banhos	pt26
+banhsaeh	za4
+banhu	kea4
+banhuangzi	mjg4
+banhud	tsg4
+banhul	wyi4
+banhungradur	is3
+bani	ro55 is36 az35 eo35 ms31 id30 sk27 pl27 en26 ku22 ban4 mak4 non4 svs4
+bani been	tet3
+bani de buzunar	ro12
+bani gheata	ro3
+bani langka	mak4
+bani lichizi	ro12
+bani murdari	ro12
+bani n ate n	tbc3
+bani n ŋdu n	tbc4
+bani negri	ro12
+bani papang	mak4
+bani pesin	ro3
+bani songkolang	mak4
+bania	sw35 pl29 csb4 kha4 szl4 ca3
+baniaga	ilo4 mdh4
+baniah	min4
+banian	fr26 fi26 pl12 ro12
+baniana	pt12
+baniani	sw35
+baniano	es26
+banianviikuna	fi12
+banias	ilo4
+banica	ro14
+banicja	pl26
+banictva	sk12
+banictvo	sk20
+banicyjny	pl12
+banida	pt22
+banido	pt26
+banidos	pt22
+banie	sco4
+banier	nl28
+baniere	ie4
+banig	tl36 ceb4 hil4 kne4 mrw4 war4
+banigi	eo22
+banii	ro42
+banii nu pica din cer	ro3
+banijim	rop4
+banik	hu22 sk22 cs18 ask3
+banika	sw35 ceb4
+banikov	sk14
+baniku	cs16
+banilad	tl12 ceb4
+banilejo	es12
+banilla	eu35
+banilog	kmk4
+banilor	ro31
+baniludik	vo4
+banimento	pt22
+banimpire	ga35
+banin	dyu4 tet4
+baning	zmi4
+baninih	szy4
+banio	ia4 nia4
+baniqued	pag4
+banir	gl35 pt33 frm4 fro4
+banis	bi4 tpi4
+banis bilong susu	tpi4
+banisa	lv11
+banishen	enm4
+banisim	tpi4
+banita	pl26
+baniti	tl12
+banitj	nys4
+banitka	pl12
+banitowac	pl3
+baniw	ckv4
+banj	za4
+banja	sl33 hu11 dsb4 ny4 hsb4
+banja luka	de12 sr12 hr12 bs12
+banjaa	om4
+banjalahm	bdy4
+banjaluka	sr34 hr34 bs34
+banjan	sr12 hr12 bs12
+banjar	id42 ms23
+banjaran	ms20
+banjaran gunung	ms12
+banjarbaru	id26
+banjarmasin	id43 ms24 de12
+banjarnegara	id27
+banjbuenq	za4
+banje	sq22
+banjer	nl26
+banjgienz	za4
+banji	ms12
+banjica	sr36 hr36 bs36
+banjimbi	mnc4
+banjir	ms49 id47
+banjir bandang	id12
+banjir kilat	ms12
+banjo	sw35 af35 cy35 eu35 en33 sv32 ro31 cs30 da30 de30 pt30 nl30 ca29 no29
+banjooli	wo4
+banjooli bi	wo3
+banjoul	ht4
+banjour	nrf4
+banju	mt35
+banju tad demm	mt22
+banjul	sw35 et35 af35 eu35 es26 fr26 pt26 de26 it26 nl26 sv26 no26 fi26 ca26
+banjuli	es3
+banjulo	eo22
+bank	id54 ms53 en52 nl50 de49 da49 hu49 no48 pl47 sv45 tr44 tl36 cs35 az35
+bank centrali ewropew	mt22
+bank centralny	pl12
+bank danych	pl12
+bank daya	id12
+bank detaliczny	pl12
+bank drzew	pl12
+bank emisyjny	pl12
+bank energii	pl12
+bank genow	pl3
+bank glosow	pl3
+bank handlowy	pl12
+bank hesabi	az22
+bank inwestycyjny	pl12
+bank kliring	id12
+bank komercyjny	pl12
+bank krwi	pl12
+bank makanan	ms12
+bank nasienia	pl12
+bank of china	de12
+bank of communications	de12
+bank of east asia	de12
+bank of england	de12
+bank of japan	de12
+bank oszczednosciowy	pl3
+bank perdagangan	ms12
+bank pusat	ms12
+bank pusat eropah	ms12
+bank rizab	ms12
+bank sentral	id12
+bank sentral eropa	id12
+bank spermy	pl12
+bank swiatowy	pl3
+bank umum	id12
+bank uniwersalny	pl12
+bank zywnosci	pl3
+banka	lv48 tr47 is46 sk45 cs45 sr44 hr44 bs44 sl44 sv35 sq35 az35 uz35 tk35
+banka filtrujaca	pl3
+banka hesabi	tr3
+banka informacyjna	pl3
+banka konto	eo35
+banka mydlana	pl3
+banka qendrore	sq35
+banka qendrore evropiane	sq35
+bankaahlaup	is3
+bankach	pl26
+bankaci	tr22
+bankacilik	tr28
+bankada	tr26
+bankadan	tr27
+bankafschrift	nl26
+bankahrunid	is15
+bankahruninu	is24
+bankahrunsins	is27
+bankai	lt34 lv30
+bankakonta	fo4
+bankakonto	fo4
+bankalar	tr30
+bankalari	tr13
+bankalsono	eo35
+bankam	lv17
+bankamatik	tr31
+bankana	is24 mos3
+bankangestellte	de26
+bankangestellter	de26
+bankanin	tr16
+bankann	is30
+bankanna	is31
+bankans	is33
+bankansturm	de12
+bankanum	is33
+bankar	sr36 hr36 bs36 is31 sv24 hu22 sk22
+bankaran	is12
+bankareikningur	is12
+bankarica	sr12 hr12 bs12
+bankarka	sk3
+bankarnir	is27
+bankas	lt48 lv41
+bankasedil	fo3
+bankasi	tr24
+bankastarfsmadur	is3
+bankastjora	is14
+bankastjori	is15
+bankastraeti	is10
+bankautibu	is3
+bankautomat	de26
+bankautomata	hu12
+bankautomato	eo22
+bankaya	tr30
+bankban	hu24
+bankbediende	nl26
+bankbetet	hu3
+bankbiljet	af35 nl26
+bankbog	da12
+bankbogi	iu4 kl4
+bankbok	sv26 no26
+bankbuch	de12
+bankchi	uz35
+bankdrucken	de14
+banke	no41 da39 ku35 sl35 sk33 lt33 sq22 de11 nn4 non4 mjg4
+banke opp	no12
+banke pa dora	no3
+bankeand	no13
+bankede	da28
+bankedi	eo35
+bankedo	eo35
+banken	no35 de35 nl35 da35 sv34
+bankene	no31
+bankenes	no21
+bankenkrise	de28
+bankenote	sq22
+bankens	da27 no24 sv23
+bankensturm	de12
+banker	en38 de35 no35 da35 sv32 id23 cs22 lad4
+bankerin	de26
+bankerka	cs13
+bankerna	sv28
+bankernas	sv22
+bankerne	da28
+bankerot	da30
+bankerott	no26
+bankert	de26 bar3
+banket	da38 sq35 uz35 sr32 hr32 bs32 sl31 nl30 no30 id12
+banketas	lt12
+banketbakkersroom	nl26
+bankets	lv12
+bankett	et35 de31 no28 sv26 hu12 nn4
+banketti	fi26
+banketxe	eu35
+bankevani	ku22
+bankfilial	da12
+bankfiok	hu3
+bankhalter	de26
+bankhaus	de29
+banki	is42 hu40 ha35 sl34 pl33 bol4 fo4 ff4 iu4 kl4 zdj4 ny4 knc3 ln3
+banki kuu	sw35
+bankia	ca28 es25 pdt4
+bankid	no27 sv26
+bankiem	pl25
+bankier	nl35 sq35 af35 mt35 pl33 de32 no26 da12 nn4 pea4
+bankiera	mt35
+bankieren	nl22
+bankierin	de12
+bankieris	lv21
+bankierka	pl12
+bankiero	eo35
+bankiers	nl24
+bankiet	pl30
+bankii	ha22
+bankiira	se4
+bankilal	tzo4
+bankina	mt35
+banking	en44 de37 id29 tl27 ms26 el24 hi22
+banking electronic	ro12
+banking pe internet	ro12
+bankininkas	lt38
+bankininkystes	lt16
+bankinn	is32
+bankir	id37 az35 uz35 tk35 sv29 sl25
+bankiraro	mg22
+bankistino	eo35
+bankisto	eo35 io4
+bankiwa	pl12
+bankiz	tr12
+bankje	nl27
+bankjegy	hu32
+bankkaart	nl26
+bankkar	ku35
+bankkarte	de26
+bankkartya	hu24
+bankkasisto	eo35
+bankkasserer	da12
+bankkonto	sv37 no34 da34 de33 nn4
+bankkonton	sv22
+bankkontor	sv26
+bankkort	no35 sv32
+bankladis	qu4
+bankmand	da22
+banknegyed	hu12
+banknoot	nl12
+banknosu	lv13
+banknot	az35 uz35 tk35 ku35 tr33 pl32
+banknota	sr12 hr12 bs12
+banknotare	sv13
+banknotas	lt12
+banknote	de26 en25 lv12
+banknotes	lv29 en28
+banknoto	eo35
+banknotoj	eo35
+banknotow	pl12
+banknotowy	pl12
+banknotu	lt13
+banknoty	pl25
+banko	lt38 tr37 eo35 sl32 tl22 io4 ote4 tzo4 yaq4 cim3 vot3
+banko'	nv3
+bankok	hu32
+bankokas	lt30
+bankoko	eo35
+bankokonto	io4
+bankomat	sq35 az35 uz35 tk35 sl32 pl31 cs31 sk31 sv31 de26 hu12 sr12 hr12 bs12
+bankomatas	lt31
+bankomatiko	lad3
+bankomatowy	pl12
+bankomats	lv3
+bankomatu	cs25
+bankostumo	eo35
+bankot	hu25
+bankou	cs27 sk27
+bankove	sk14
+bankovec	sl32
+bankovek	cs25
+bankoviek	sk27
+bankovka	cs29 sk12
+bankovky	sk29 cs27
+bankovni	cs21
+bankovni konto	cs3
+bankovni racun	sr3 hr3 bs3
+bankovni ucet	cs3
+bankovnich	cs14
+bankovnictvi	cs28
+bankovnictvo	sk23
+bankovniho	cs13
+bankovnim	cs12
+bankovy	sk15
+bankovy ucet	sk3
+bankovych	sk12
+bankow	pl19
+bankowe	pl27
+bankowego	pl26
+bankowo	pl26
+bankowosc	pl20
+bankowosc elektroniczna	pl3
+bankowosc rezerwy czastkowej	pl3
+bankowosci	pl14
+bankowy	pl25
+bankowych	pl27
+bankpanik	hu3
+bankpas	nl30
+bankpress	sv16
+bankrap	ms23
+bankrekening	nl36 af35
+bankrekeningen	nl22
+bankroet	nl33
+bankroham	hu12
+bankrot	af35 cs34 hr34 sk34
+bankrota	eo35 lv27
+bankrotar	io4
+bankrotas	lt36
+bankroti	eo35
+bankrotigar	io4
+bankrotirati	sr12 hr12 bs12
+bankrotlik	uz35
+bankroto	eo35 lt31 io4
+bankrotovat	sk3
+bankrotowas	dsb3
+bankrots	lv34
+bankrotskap	af35
+bankrott	de34 lb4 pdt4
+bankrott gehen	de12
+bankrottgehen	de26
+bankrotu	lv24
+bankructwa	pl25
+bankructwo	pl32
+bankrun	nl26
+bankrup	ms23
+bankrusning	sv12
+bankrut	pl26
+bankrutavo	lt26
+bankrutowac	pl13
+bankrutt	sv30
+banks	en47 no29 da29 hu29 is28 ms28 ro27 sl27 vi26 sv26 pt26 tr26 nl25 id25
+bankschroef	nl26
+banksia	fi26 es12 fr12 it12
+banksie	de12
+banksja	pl12
+bankskwattyans	kw4
+bankskwattyes	kw4
+bankszamla	hu17
+bankszamlakivonat	hu3
+banktak	af35
+banktala	pdt4
+banku	lv38 pl38 eu35 cs31 sk30 lt26 qvi4 emk3 srm3
+banku zentral	eu35
+bankuak	eu35
+bankuberweisung	de13
+bankugy	hu3
+bankui	lt28
+bankus	lt28
+bankuvo	eo35
+bankuy	szy4
+bankverksamhet	sv26
+bankwerker	nl26
+bankwesen	de29
+bankwezen	nl29
+bankwout	ht4
+banky	cs37 sk37 mg35
+banky foibe eoropeana	mg35
+bankye	ak4
+banla	mjg4
+banla simi	qu4
+banladish	qu4
+banlangen	de12
+banlaoch	ga35
+banlaongan	ilo4
+banlas	hil4
+banlat	tl12
+banlaw	tl12
+banleas	ang4
+banliacht	ga35
+banlian	tl12
+banlieue	fr43
+banlieues	fr26
+banlieusard	fr26
+banlik	tl12 pam4
+banliyo	tr21
+banllawr	cy35
+banln	bar4
+banloko	eo35
+banlos	tl12
+banmacc	sga4
+banmantelo	eo35
+banmeshi	ja12
+bann	is44 de29 no23 gd4 kw4 ht4 pdc4 xpm4 crs4
+bann bet	ht3
+bann duirn	gd3
+bann gass	no3
+bann la	mfe3
+bann laimhe	gd3
+bann lalimyer artik	crs4
+bann leathann	gd3
+bann na briogais	gd4
+bann pinne	no3
+banna	is43 ga35 sv28 ms24 cic4 kw4 fo4 gil4 non4 scn4 slr3
+banna prais	ga22
+banna stait	ga22
+bannach	gd4
+bannad	sv29 is22
+bannadar	is14
+bannadi	is13
+bannadur	is22 fo3
+bannag	gd4 ibg4
+bannaght	gv4
+bannah	gyn4
+bannai	ga22
+bannak	hu15
+bannam	hu12
+bannan	ang4 osx4 sga3
+bannanburg	ang4
+bannang	mak4
+bannann	gcf4 ht4 crs4
+bannar	is26
+bannas	gd4
+bannata	fi26
+bannawag	ilo4 kmk4
+bannbouden	gcf4
+banne	no36 sv26 nn4 br4 fy4
+banned	en44 tl23 ms22
+bannee	gv4
+banneem	wyi4
+bannek	kw4
+banneling	af35 nl26
+bannen	nl33 de32 lb4 dum4
+banneord	no27
+banner	en41 id40 pt39 de39 no38 da37 pl35 it30 tl28 ms26 nl26 vi26 es25 ro24
+bannera	sro4 scn4
+bannere	da24 no20
+banneret	no20
+bannerez vein	br3
+banners	en36 pt24
+bannet	no21
+bannete	nrf3
+banneton	fr12
+bannfaera	is3
+bannfaering	is3
+bannfluch	de26
+banngi	mak4
+banngi pole	mak4
+banngoenz	za4
+banni	is30 fi26 fr25 hu17 emk3
+bannid	is13
+banniel	br4
+banniere	fr26
+banniere etoilee	fr3
+bannieres	fr10
+bannin	bm4
+banning	en38 no32 nl29 ms21
+bannir	fr34
+bannis	fr22
+bannish	gv4
+bannissement	fr31
+bannissement furtif	fr12
+bannit	gv4
+bannjdom	nrn3
+bannjulu	ff4
+bannlysa	sv26
+bannlyse	nn4
+bannlysing	no26 nn4
+bannlysning	sv26 no26
+bannlyst	no23
+banno	osp4 se3
+bannod	cy35
+bannod amhenodol	cy35
+bannod benodol	cy35
+bannod penodol	cy35
+bannoo	gv4
+bannskap	no26
+bannstrahl	de26
+banntank	no12
+banntara	ff4
+banntrach	gd4
+bannu	lmy4
+bannuc	ang4
+bannug	ilo4
+bannuku	emk3
+bannɛ	gur4
+bano	es35 eo35 tl31 gl22 goh4 osx4 cbk3
+bano de damas	es3
+bano de realidad	es3
+bano de sangre	es3
+bano de sangue	gl22
+bano de sol	es3
+bano publico	es3
+bano solar	es3
+bano turco	gl22 es3
+bano'aat'oo	nv3
+banoa	mak4
+banoclach	sga3
+banodolyn	cy35
+banodolyn meddiannol	cy35
+banof	csb4
+banog	ga22 ceb4 bcl4 mba4 msk4 mrw4
+banoglach	ga22
+banoglawin	tl12
+banoj	sq35
+banol	kmk4
+banom	hu19
+banom is en	hu3
+banon	vo3
+banong	kmk4
+banor	sq35 sv29
+banor i shba	sq35
+banore e shba	sq35
+banorem	vo4
+banorna	sv24
+banos	es18 tl14 ca12
+banostach	ga22
+banovce	sk14
+banow	kw4
+banowac	pl13 szl3
+banowiszcze	csb4
+banoy	tl12
+banphrionsa	ga35
+banpiro	eu35
+banpo siedlung	de3
+banq	crh4 za4
+banqi	amf3
+banqiao	it26 de12
+banqkok	az35
+banqlades	az22
+banqlades xalq respublikasi	az22
+banqo	sid4
+banque	fr49 en25 nrf4
+banque africaine de developpement	fr3
+banque alimentaire	fr12
+banque asiatique de developpement	fr3
+banque centrale	fr12
+banque centrale europeenne	fr3
+banque commerciale	fr12
+banque cooperative	fr3
+banque d'affaires	fr12
+banque d'angleterre	fr3
+banque d'epargne	fr3
+banque d'investissement	fr12
+banque de detail	fr3
+banque de donnees	fr3
+banque de genes	fr3
+banque de second rang	fr12
+banque de sperme	fr12
+banque des reglements internationaux	fr3
+banque du sang	fr12
+banque du sperme	fr12
+banque mondiale	fr12
+banque universelle	fr12
+banqueira	pt26
+banqueiro	pt36
+banqueiros	pt25
+banquer	ca36
+banquera	es26 ca12
+banquero	es35
+banqueros	es26
+banqueroute	fr30 nrf4
+banqueroutier	fr12
+banquers	ca26
+banques	fr35
+banquet	en36 ca35 fr35
+banqueta	ca38 gl35 es30 pt26 cbk4
+banquete	es36 pt35 gl35
+banqueter	fr12
+banqueteria	es3
+banquets	en27 ca22
+banquette	fr34
+banquier	fr39
+banquiere	fr13
+banquiers	fr26
+banquillo	es36
+banquillo de los acusados	es12
+banquina	es26
+banquinho	pt28
+banquisa	es26 pt26 ca26
+banquise	fr32
+banquito	es26
+banrach	ga35
+banrewagi	nup4
+banrigh	gd4
+banrinceoir	ga35
+banringz	za4
+banringzgvaq	za4
+banrion	ga22
+banrion draig	ga22
+banron	ga22
+banru	jbo4
+bans	en37 mt35
+bansa	tl60 ceb4 iba4 mdh4 msk4 mrw4 osn3
+bansag	tl37 bcl4 hil4
+bansagart	ga35
+bansaik	min4
+bansang	tl41
+bansay	bcl4 mrw4
+banscal	sga3
+banse d' oxheas	wa4
+banseirbhiseach	ga22
+banser	id23
+bansere	ak4
+banshee	en28 pt27 fr27 es26 de26 nl26 fi26 ca26 da12 sco4
+banshie	fr12
+bansi	ku22 mbd4
+bansil	mdh4 pam4
+bansilag	ceb4
+bansin	vo3
+bansinacub	vo3
+bansing	ify4 mrw4
+bansinop	vo3
+bansio	eo22
+bansiw	tl12
+banska	sk24
+banske	sk14
+banskeho	sk13
+banskej	sk39
+banskobystrickeho	sk15
+banskobystrickej	sk25
+banskobystrickom	sk27
+banskobystricky	sk14
+bansku	fi26 sk12
+bansky	sk13
+banskych	sk14
+banso	ceb4 min4
+bansok	bcl4
+bant	tr42 cy35 hu25 szl4
+banta	tl44 sv34 hil4 mrw4 slm4 xsb4
+bantabantaan	mrw4
+bantabiga	dag4
+bantaeng	id24
+bantah	ms37 id30
+bantahan	ms40 id33
+bantai	ace4
+bantak	pag4
+bantakuure	ff4
+bantal	id44 ms42 kxd4 jv4
+bantal guling	id12
+bantal kursi	id12
+bantal paluk	kxd4
+bantal sofa	id12
+bantalan	id38
+bantalan rel	id12
+bantalan sentuh	id12
+bantalmazas	hu20
+bantalom	hu3
+bantam	en28 hu13
+bantamgewicht	de26
+bantamgewichtler	de12
+bantamvikt	sv26
+bantamviktare	sv12
+bantang	tl22 ceb4
+bantani	hu12
+bantankurw	tuz3
+bantar	su4
+bantara	snk4
+bantaran	id25
+bantas	tl33 mrw4 hu3
+bantath	ssf4
+bantaw	xsb4
+bantay	tl44 ceb4 bcl4 hil4 ilo4 isd4
+bantay butbot	ceb4
+bantay dagat	tl3
+bantay everest	ilo4
+bantay pinto	tl3
+bantay ti brokeback	ilo4
+bantayan	tl31 ilo4
+bantayog	tl36 ceb4
+bantchet	nrf4
+bantchi	nrf4
+bantchie	nrf4
+bante	knc3
+banteay meanchey	fr12
+bantee	ha22
+bantel	cim4
+banten	id36 ban4 kaw3
+banteng	id41 ms26
+banterismid	sga4
+banti	srn4 ss4 srm3
+bantiarna	ga35
+bantiluku	klw4
+banting	id37 ms29 ceb4 mrw4 pag4 tiy4
+banting tulang	id12
+bantingan	ms23
+bantiox	kek3
+bantiti	tl12
+bantja a szemet	hu3
+bantkravato	eo35
+bantning	sv29
+banto	eo35 pt26 hu19 mrw4 mer4
+banto'on	mrw4
+bantod	tl12
+bantoe	af35 nl26
+bantoestan	af35 nl12
+bantog	tl40 ceb4 bcl4 hil4 msk4 msb4 xsb4
+bantogan	ceb4 bcl4 mba4 msk4
+bantok	tl12 ceb4
+bantol	war4
+bantolinaw	hil4
+banton	jam4
+bantos	su4
+bantot	tl12 pag4
+bantou	fr26
+bantoustan	fr26
+bantta	izh4
+banttasolmi	izh4
+bantu	ms55 id52 en30 de26 it26 pl26 no26 fi26 gl22 es13 ro12 hu12 da12 nn4
+bantu sprachfamilie	de3
+bantu_schprohche	ksh4
+bantuan	ms54 id53
+bantuan teknis	id12
+bantuannya	id30 ms28
+bantuay	cwg4
+bantuch	ga22
+bantug	hil4 slm4 tsg4 mbb4
+bantugan	mba4
+bantui	ro3
+bantuie	ro13
+bantuin	id22
+bantukieli	fi12
+bantuko	eo35
+bantul	id31
+bantulah	ms27 id26
+bantulihaw	tl12 ceb4
+bantulot	tl12
+bantuluk	ivv4
+bantuski	pl12
+bantustan	it26 pl26 de12 ro12 fi12 sr12 hr12 bs12 es3
+bantustao	pt3
+bantut	slm4 tsg4
+bantzala	cim4
+bantziga	sdc3
+bantəgəne	knc4
+banu	tr29 ro25 ms23 ga22 ast3 jv3 xtm3
+banu an lae	ga22
+banua	id23 bbc4 mdr4 min4 nia4 pam4 pag4
+banug banog	war3
+banui	ro19
+banuiesc	ro15
+banuil	ga22
+banuit	ro24
+banujo	eo35
+banul	ro26 ckv4 szy4
+banului	ro25
+banum	akk3
+banun	kaw3
+banupka	xyy4
+banur	ckv4
+banus	ca13 ckv4
+banusa	tft4
+banut	ro20
+banutel	ro3
+banuti	sr12 hr12 bs12
+banuu	om4
+banuwa	mba4
+banuwatu	ha35
+banvaen	is11
+banvaenn	is17
+banvgno	egl3
+banvloek	nl26
+banwa	tl30 ceb4 bcl4 hil4 krj4 cts4 war4
+banwaan	bcl4
+banwahanin	tl12
+banwahanon	hil4
+banwatu	tl12
+banwet	yog4
+banwit	bcl4
+banxul	ast4
+bany	ca44 din3 dik3
+bany de sang	ca12
+banya	ca36 hu31 id23 ms21 nys4
+banya d'africa	ca3
+banya de cervol	ca3
+banya'	mak3
+banyaa	bpl4
+banyador	ca32
+banyaga	tl43 ceb4 msk4
+banyaga'	tsg4
+banyagang	tl34
+banyak	id64 ms62 jv4
+banyak akal	id12
+banyak banyak	id3
+banyak cakap	ms12
+banyak jalan menuju roma	id12
+banyak omong	id12
+banyak terima kasih	id12
+banyakkan	ms24
+banyaklah	ms23
+banyaknya	id41 ms33
+banyan	nl26 fi26 en26 cs13
+banyar	ca36 an4
+banyar se	ca3
+banyarriquer	ca12
+banyas	tl12
+banyasz	hu23
+banyaszat	hu21
+banyaszati	hu13
+banyaszerencsetlenseg	hu3
+banyaszik	hu3
+banyegar	ca12
+banyera	ca35 tl30 an4 ceb4
+banyeres	ca24
+banyes	ca26
+banyo	tl45 tr45 ku35 es26 id12 an4 ceb4 bcl4 hil4 lad4 cts4 pag4 wli4 saj3
+banyo havlusu	tr12
+banyo yapmak	tr12
+banyo yaptirmak	tr3
+banyoda	tr28
+banyol	su4
+banyoles	ca31
+banyosu	tr26
+banyoya	tr27
+banys	ca29
+banyshya	kw4
+banyu	id24 ms22 bjn4 jv4
+banyu kawah	jv4
+banyu mancurat	bjn4
+banyu tajun	bjn4
+banyuasin	id25
+banyuhay	tl12
+banyuhing bato	tl12
+banyumas	id30
+banyun	vo3
+banyuwangi	id45 ms27
+banz	pcc4
+banza	rw35 ttj4 ln3
+banzado	gl35
+banzai	pt26 ms20 fr13 id12
+banzaj	hu3
+banzau	ast3
+banzelu	sc4
+banzhim	sjo4
+banzi	zu35 amf3
+banziggalettu	sc4
+banzo	gl35 an4 amf3
+banzol	egl3
+banzon	ast3
+c'	sq22 aht3
+cry	en46 ms29 tl29 hu28 nl27 pt27 da27 id26 pl26 bg25 ko24 lv24 de24 sv23
+cry eyewater	jam4
+crybwyll	cy35
+crybwylliad	cy35
+crycc	ang3
+crych	cy35
+crychiad	cy35
+crychlamu	cy35
+crychneidio	cy35
+crychu	cy35
+crychu'r aeliau	cy35
+crychydd	cy35
+crychydd glas	cy35
+cryd	cy35
+crydd	cy35
+cryer	frm4
+cryf	cy35
+cryfder	cy35
+cryfhau	cy35
+cryg	cy35
+cryglusen	cy35
+crying	en46 tl25 da23 id22 ms21
+crykke	enm4
+cryman	cy35
+crymder	cy35
+crymedd	cy35
+cryminal	enm4
+crymu	cy35
+crymynous	enm4
+cryn	cy35 kw4
+cryndod	cy35
+crynhoad	cy35
+crynhoydd	cy35
+cryno	cy35
+cryno lun	cy22
+crynoddisg	cy35
+crynodeb	cy35
+crynswth	cy35
+crynu	cy35
+crynwr	cy35
+cryogeniano	it12
+cryogenien	fr3
+cryogenium	de12 nl12
+cryolit	cy35
+cryolite	fr12
+cryolithe	fr12
+cryophore	fr12
+cryoprotecteur	fr12
+cryosfeer	nl12
+cryosphere	fr13
+cryovolcan	fr12
+cryovulkaan	nl12
+crypel	ang4
+crypt	cy35 en31
+crypta	la35
+crypte	fr32 nl30
+crypter	fr26
+cryptique	fr26
+cryptisch	nl26
+crypto	en36 fr22 nl3
+crypto cyfred	cy22
+cryptocurrentia	la35
+cryptodepression	fr3
+cryptogeld	nl26
+cryptograffeg	cy35
+cryptografie	nl26
+cryptographia	la35
+cryptographic	en27 nv4
+cryptographie	fr27
+cryptologie	fr26
+cryptomonnaie	fr26
+cryptomunt	nl12
+crypton	cy35 la35 kw4
+cryptonit	cy35
+cryptorchidie	fr26
+cryptovaluta	nl26 scn4
+cryptozoologie	fr26 nl13
+crys	cy35
+crys chwys	cy35
+crys nos	cy35
+crys t	cy22
+crys y brenin	cy35
+crysalis	cy35
+crysau t	cy22
+crysolit	de12
+crysopras	cy35
+cryss	gv4
+cryss kuiper	gv4
+cryss ny cruinney	gv4
+cryss roltageagh	gv4
+cryss sauchys	gv4
+cryss yn antarctagh	gv4
+cryss yn arctagh	gv4
+cryst	kw4
+crystal	en44 id31 is28 fi28 ro28 hu28 no28 sk28 pl28 de27 ms27 nl27 sv27 vi27
+crystallo	ia4
+crystallographia	la35 ia4
+crystalloides	la35
+crystallum	la35
+crystiog	cy35
+ddm	shi4
+ddman	rif4
+ddmmaa	no3
+ddmmaaaa	no3
+dˈɔːn a	pms4
+dˈɔːrm i	pms4
+eux	fr56
+eux autres	fr3
+euxenesia	gl35
+hjk	fi36
+hjk:n	fi30
+jmj	egy4
+jmj bꜣh	egy4
+jmj hrw.f	egy4
+jmj ht	egy3
+jmj hꜣt	egy4
+jmj jb	egy4
+jmj r	egy3
+jmj r pr	egy3
+jmj r snt	egy3
+jmj rn.f	egy3
+jmj st ꜥ	egy4
+jmj wrt	egy4
+jmj ꜥ	egy4
+jmjtw	egy4
+jmjtw nj	egy3
+jmjw tꜣ mw	egy4
+kʷons	mns4
+kʷos	ine4
+kʷoss	mns4
+kʷotsʌ	nmm4
+lpi	id22
+lpiku	sjs4
+lpinwar	sjs4
+lpitrul	rif4
+lɛki	ln4
+lɛk²¹	zyg4
+lɛk³³	zyg4
+lɛk⁴⁴ʔɛːŋ²¹	zyg4
+lɛk⁵⁵	zyg4
+lɛk⁷	eee4
+lɛk⁷ tsiep⁸	eee4
+mʌꞌaj	zor4
+nsher	rup4
+nshiuedz	rup4
+nshwaasmidna	otw4
+nshwaaswi	otw4
+nwə	bbj4 txg4
+pvgyeu	duu4
+ra·chaka	grt4
+rt	hu47 ja44 sr40 hr40 bs40 en40 sl37
+scu	pms4
+scua	lmo4 rm4 ang3
+scuab	ga35
+scuab eich ghoirt	ga35
+scuab fiacla	ga35
+scuab fiacla leictreach	ga35
+scuab ghruaige	ga35
+scuab pheinteala	ga22
+scuac	lld4
+scuad lamhaigh	ga22
+scuadiari	scn4
+scuaid	ga35
+scuaine	ga35
+scuais	ga35
+scuajar	vec4
+scuam	fur4
+scuama	ro3
+scuap	mga3
+scuarce	fur4
+scuaxi	vec4
+scuba	en33 id22
+scucca	ang4
+scucchiari	scn4
+scucchiata	scn4
+scud	en25 lmo4 rgn4
+scudan	ang4
+scudaria	vec3
+scuddawn	sco4
+scudden	odt4
+scuddo	lij3
+scudedda	scn4
+scudela	vec3
+scuderia	it34
+scuderie	it31
+scudeto	vec4
+scudetto	it29 id22
+scudi	it27
+scudicia	la35
+scudiele	fur4
+scudiero	it30
+scudisciare	it12
+scudo	it40 mwl4
+scudo umano	it12
+scudowac	pl3
+scudrian	ang4
+scuedi	fur4
+scuelar	fur3
+scuele	fur4
+scuet	rm4
+scuetta	rm4
+scueƚa	vec4
+scufan	ang4
+scuffatu	scn4
+scuffina	it12
+scufia	vec3
+scufie	ro12
+scufita rosie	ro3
+scufla	rm4
+scufunda	ro32
+scufundare	ro35
+scufundari	ro12
+scufundat	ro30
+scufundator	ro3
+scufundatura	ro3
+scugh	gv4
+scughey uillinagh	gv4
+scugnizzo	it26 nap4
+scuichid	sga4
+scuid	ga35
+scuindi	fur4
+scuio	ist4
+scuipa	ro30
+scuipat	ro34
+scuipatoare	ro3
+scuizer	egl3
+scuj sevuu	trc3
+scujatul	egl3
+scuka	sl17
+scul	dlm4
+scula	ro34 lmo3
+sculacciata	it27
+sculan	ang3
+sculapasta	scn4
+sculari	scn4
+sculat	ro26
+sculd	goh4
+sculdigon	odt4
+sculdor	ang4
+sculdra	ang3
+scule	ro27
+sculele	ro24
+sculie	rup4
+sculii	rup4
+sculke	enm4
+sculken	enm4
+sculkere	enm4
+sculle	enm4
+sculloppiu	sdn3
+sculpo	la35
+sculponea	la35
+sculpta	ro12
+sculptat	ro25
+sculptate	ro24
+sculpte	fr10
+sculpter	fr29
+sculpteur	fr36
+sculpteurs	fr22
+sculptilis	la35
+sculptor	ro35 la35 en33 es26 pt26 tr12
+sculptorita	ro3
+sculptorul	ro35
+sculptrice	fr26
+sculptura	la35 ro26
+sculptura in gheata	ro3
+sculpture	fr39 en39
+sculptures	en36 fr28
+sculpturi	ro26
+sculptuur	nl31
+scult	odt4
+sculteure	wa4
+scultira	goh4
+scultor	pms4
+scultore	it37
+scultori	it23
+scultreye	wa4
+scultrice	it26
+scultura	it40 co4 lmo4 mwl4 pms4
+sculture	it28 fur4
+scum	en37 clm3
+scuma	ia4 scn4
+scumanzar	rm4
+scumarola	scn4
+scumassa	egl4
+scumenciadiva	lld4
+scumgear	rm4
+scumiar	rm4
+scuminciar	vec3
+scuminsiar	vec4
+scumma	nap4
+scummattiri	scn3
+scummigghiata	scn4
+scump	ro43
+scump la tarate si ieftin la faina	ro3
+scumpa	ro27
+scumparriri	scn3
+scumpe	ro40
+scumpi	ro33
+scumpu	rup4
+scumputa	scn4
+scunc	ga22 rm4
+scunchiudutu	scn4
+scunchiuta	scn4
+scuncicari	scn4
+scund	ro34
+scunden	odt4
+scunner	sco4
+scunparir	egl3
+scunse	yol4
+scuntentu	scn4
+scuo	lij3
+scuoba	goh4
+scuobba	goh4
+scuoh	goh4
+scuoiare	it26
+scuoiatura	it26
+scuola	it55 itk4
+scuola dell'infanzia	it12
+scuola di medicina	it12
+scuola di musica	it12
+scuola di pensiero	it12
+scuola elementare	it12
+scuola materna	it12
+scuola media	it12
+scuola medica	it12
+scuola normale	it12
+scuola primaria	it12
+scuola professionale	it12
+scuola secondaria	it12
+scuola superiore	it12
+scuola universitaria	it12
+scuolabus	it32
+scuole	it50
+scuorno	nap4
+scuote	it23
+scuotere	it33
+scuotere la testa	it12
+scuotersi	it26
+scup	ruq4
+scupa	scn4
+scupetta	scn4
+scupi	la35
+scupillo	nap4
+scupittata	scn4
+scuppiari	scn4
+scupriri	scn4
+scur	rup4 lmo4 goh4 egl3
+scura	it28 goh4 hsb3
+scurda	nap3
+scurdarisi	scn3
+scurdore	nap4
+scure	it36
+scurek	sl3
+scurf	ang4
+scurge	ro28
+scurgen	odt4
+scurgere	ro27
+scurgerea	ro26
+scurgeri	ro26
+scuri	it27
+scuria	vec4
+scuriolo	ia4
+scurire	it26
+scurirsi	it26
+scurmu	scn4
+scurnen	enm4
+scuro	it41 vec3
+scurpian	egl3
+scurpiglione	nap4
+scurpiuni	scn4
+scurra	la35
+scurriolu	co4
+scurriri	scn3
+scurror	la35
+scurs	ro28
+scursale	co4
+scursuni	scn4
+scurt	ro52 ruo4
+scurt metraj	ro12
+scurt si gros	ro3
+scurta	ro38 odt4 fur3 nap3
+scurtatura	ro3
+scurtcircuit	ro31
+scurtcircuita	ro12
+scurtcircuitare	ro12
+scurte	ro35
+scurter	lld4
+scurti	ro12
+scurtmetraj	ro34
+scurtmetraje	ro24
+scurtu	rup3
+scuru	sc4
+scurura	scn4
+scurzaria	scn3
+scurze	rgn3
+scurzonu	sdn3
+scusa	it51 lmo4 egl3
+scusa, non accettiamo le carte di credito	it12
+scusami	it42
+scusante	it27
+scusare	it32
+scusarsi	it36
+scusate	it46
+scusatemi	it26
+scuse	it43
+scuser	egl3
+scusi	it40 lmo4
+scuso	it27
+scusse	fur4
+scusson	fur4
+scusuta	scn4
+scut	ro39 fur3
+scut uman	ro12
+scutar	ga22
+scutari	it26
+scutarum	la35
+scute	lld3
+scuteala	ro3
+scutec	ro32
+scutec de unica folosinta	ro3
+scutece	ro26
+scutel	ang4
+scutella	la35
+scuter	ro31 lld4
+scuteri	scn4
+scuti	ro33
+scutic	rup4
+scutica	la35
+scutide	rup4
+scutidhi	rup4
+scutidi	rup4
+scutiforme	fr12
+scutigera	it12
+scutinar	rm4
+scutire	ro12
+scutit	ro34
+scutit de taxe	ro12
+scutit de vama	ro3
+scutiwen	str3
+scuto	ia4
+scutra	la35 scn4
+scutrettolare	it12
+scutro	dlm4
+scuttari	scn4
+scutu	scn4
+scutul	ro39
+scutum	la35 es26 pt12 tr12 co4
+scutura	ro31
+scuturi	ro25
+scutx	lut3
+scutχ	lut4
+scuvanje	sl3
+scuvierzi	fur4
+scuvrir	rm4
+scuxa	vec4
+scuza	ro36
+scuza ma	ro3
+scuzabil	ro12
+scuzati	ro21
+scuzati ma	ro3
+scuze	ro34
+scuzele	ro24
+scuŋ	clm4
+scuɫəyʔ	lut4
+scuɬəyʔ	lut4
+səː	yug4
+t.muaŋ³	ukk4
+te3	hak35
+te31 ngɛ35	onb4
+u a ga du gu	vi3
+u agasti	zu22
+u am	vi3
+u anyanisi	zu22
+u apholo	zu22
+u ayisikhilimu	zu22
+u ayisikhilimu class 1a	zu22
+ufti	ms12
+uftuce	aa4
+wis	af35 en32 nl25 id22 acn4 chk4 kab4 mgb4 odt4 ang4 goh4 osx4 prg4 fy4
+wis ŧnayen	rif4
+wis ŧraŧa	rif4
+wisa	ku35 jv4 kaw4 ang4 ovd3
+wisa'	mt35
+wisac	hsb3
+wisae	unm4
+wisaere	gmh3
+wisahk	unm3
+wisahkim	unm4
+wisahkimenshi	unm3
+wisamekw	unm3
+wisaminii	unm4
+wisaopelish	unm3
+wisaotaek	unm3
+wisaotaes	unm3
+wisapa	lkt3
+wisasidis	prg3
+wisata	id42 ms28
+wisatawan	id45
+wisate	nso4
+wisaw	unm3
+wisaw ahsen	unm3
+wisawsi	unm4
+wisawsit	unm4
+wisaya	id12
+wisch	de32
+wischen	de35 nds4 enm4
+wischmopp	de26
+wischn	bar4
+wischnu	de12 nds4
+wisconsene	wa4
+wisconsin	en44 da37 gl35 pl34 pt34 es33 de32 fr32 it32 tr32 sk31 cs28 fi28 is27
+wisconsinensis	la35
+wisdom	en43 tl26 enm4 ang4
+wise	en45 tl25 ms25 id24 hi21 vi21 ang4 unm4
+wise prezident	tk22
+wise wife	sco4
+wise woman	sco4
+wisei	tya4
+wisel	ms35 lb4
+wiself	jam4
+wisen	dum4 enm4 gmh4 goh4
+wisent	de26 nl26
+wisepiipsert	lb4
+wisesa	id12
+wisgeren	cy35
+wisgers	cy35
+wish	en52 tl34 ms29 id28 hi26 sv26 no26 nl25 pt25 da25 ko24 vi23 fr22 jam4
+wisheit	gmh4 odt4 goh4
+wisheksi	unm3
+wishes	en44 tl24 hi23 ms22
+wishful thinking	pt12
+wishi	nl12
+wishiwaiper	es12
+wishkbabo	pot4
+wishkosen	pot4
+wishkpemishkos	pot4
+wishlist	en30 pt26
+wishtesh	ksh3
+wishwa	sw35
+wisi	pl30 ku22 srn4 goh3 tun3
+wisian	ang4
+wisiec	pl19
+wisiec na wlosku	pl3
+wisielczy	pl26
+wisiena	twf3
+wisienka na torcie	pl12
+wisigoth	fr26
+wisihwam	ak4
+wisik	bcl4 kaw4
+wisilo	ood4
+wisink	kla4
+wisint	fy4
+wisior	pl26
+wisiorek	pl30
+wisjnoe	af35
+wisk	moh4 nwy4 one3 zza3
+wisk biyen	zza3
+wisk kerden	zza3
+wiska	rop4
+wiskaansin hahoodzo	nv4
+wiskala	nsq3 skd3
+wiskate	lkt3
+wisken	odt4 goh4
+wiskhalla	ay4
+wiskhaton	moh3
+wiski	sw35 tk35 mt35 id33 ms32 es26 ku22 tl12 br4 mel4 pap4
+wiskie	li4
+wiskio	io4
+wiskit	tcs4
+wiskonde	li3
+wiskonsin	fy4
+wiskonsiwakiing	ciw4 oj4
+wiskoza	pl26
+wiskuen	frs3
+wiskul	qu4
+wiskunde	nl44 af35 nds4 fy4
+wiskundig	nl21
+wiskundige	nl35 fy4
+wiskundige analyse	nl12
+wiskunner	frs3
+wisla	pl18
+wisle	pl15
+wislic	ang4
+wisliche	enm4
+wislla	ay4 qu4
+wisllasapa	qu4
+wisly	pl20
+wisma	id28 ms28
+wisma putra	ms12
+wismahiŋ	lkt4
+wismai	txb4
+wisman	id24
+wismar	de24
+wismut	de28 lb4
+wismutu	qu4
+wisnes	ang4
+wisnia	pl16
+wisnian	ang4
+wisnja	dsb3 hsb3
+wisnu	id38 ban4 jv4 qu4
+wiso	ovd4 goh4
+wispearje	fy4
+wispeln	de12
+wispelturig	nl26
+wisperen	nl12
+wispern	de26
+wisq	mt35
+wisq'ay	qu4
+wisqasaw	mic4
+wisrefi	srn4
+wisrussis	wae3
+wisrussland	wae3
+wiss	de24 lb4
+wissa	mt35
+wissambris	prg4
+wissang	mdr4
+wissaseydis	prg4
+wissbegierig	de26
+wisse	de27 hrx4 enm4
+wissel	nl37 dum4 pea4
+wisselbestand	nl12
+wisselbrief	nl26
+wisselden	nl22
+wisselen	nl43 dum4
+wisselend	nl25
+wisselende	nl27
+wisselgeld	nl29
+wisseling	nl23
+wisselkantoor	nl26
+wisselkoers	af35 nl28
+wissels	nl23
+wisselstroom	af35 nl26
+wisselstroomgenerator	nl26
+wisselstuk	nl12
+wisselt	nl25
+wisselteelt	nl12
+wisselvalligheid	nl26
+wisselwerking	nl31
+wissen	de56 nl37 enm4 cst3
+wissen ist macht	de12
+wissens	de31
+wissenschaft	de47
+wissenschaften	de32
+wissenschafter	de27
+wissenschafterin	de26
+wissenschaftler	de44
+wissenschaftlerin	de31
+wissenschaftlern	de27
+wissenschaftlich	de41
+wissenschaftliche	de34
+wissenschaftliche methode	de12
+wissenschaftliche schule	de12
+wissenschaftlichen	de34
+wissenschaftlicher	de30
+wissenschaftliches	de25
+wissenschaftlichkeit	de27
+wissenschaftsgeschichtlich	de26
+wissenschaftspark	de26
+wissenschoft	pdt4
+wissenschoftla	pdt4
+wissensdatenbank	de26
+wissenswertes	de24
+wisser	af35
+wisseschaft	hrx4
+wissi	dil4
+wissla	ovd4
+wissn	de26 bar4
+wissnschaft	bar4
+wissnschoft	de12 bar4
+wissrusslond	gsw4
+wisst	de34
+wissung	ang4
+wist	nl42 pl26 ang4
+wist'u	qu4
+wista	pl13 crk3
+wistaj	wim4
+wistarie	cs3
+wistawaw	crk3
+wistaⱡa	kut4
+wisten	nl36
+wister	ovd3
+wisteria	la35 pl28 es26 fr26 pt26 de26 it26 sv26 no26 en26 ms12
+wistitio	io4
+wisu	qu4 su4
+wisu wisu	mak3
+wisuda	id41
+wisuh	jv4
+wisung	ang4
+wisungo	osx4
+wisunto	goh4
+wisus	pl12
+wiswiru	qu4
+wisza	pl12
+wisznia	csb4
+wisznu	pl26
+wisʸ	mns4
+ylr	non4
+əyə	az35 orh4
+əyə:	orh4
+əyəmkun	orh4
+ʊtʊn	orh4
+ηβατας	grc4
+ηβαω	grc4
+μωκαομαι	grc4
+ριχαρδος	el12
+ριχνει	el32
+ριχνει κανταρια	el12
+ριχνει καρεκλοποδαρα	el12
+ριχνεισ	el30
+ριχνετε	el28
+ριχνοντασ	el25
+ριχνουμε	el28
+ριχνουν	el30
+ριχνω	el38
+ριχνω αλατι στην πληγη	el12
+ριχνω λαδι στη φωτια	el12
+ριχνω φως	el12
+ριχτερ	el31
+φαι	el28
+φαια ουσια	el12
+φαιδρος	grc4
+φαιλονιο	el12
+φαιναλ	el24
+φαινεσαι	el30
+φαινεστε	el25
+φαινεται	el44
+φαινμαν	el12
+φαινολη	el12
+φαινομαι	el38 grc4
+φαινομενα	el34
+φαινομενικα	el28
+φαινομενο	el46
+φαινομενο θερμοκηπιου	el12
+φαινομενο ντομινο	el12
+φαινομενο της πεταλουδας	el12
+φαινομενο του θερμοκηπιου	el12
+φαινομενολογια	el12
+φαινομενου	el29
+φαινομενων	el29
+φαινονται	el36
+φαινονταν	el25
+φαινοταν	el32
+φαινοτυπος	el12
+φαιντανυλη	el12
+φαινυλαλανινη	el12
+φαινω	grc4
+φαιο	el12
+φαιος	el12 grc4
+апноэ во сне	ru12
+биҙ	ba4
+биҙгәк	ba4
+биҙрә	ba4
+биҙәк	ba4
+бу	ru40 kk35 mk32 dlg4 dng4 eve4 evn4 enf4 xal4 xas4 krc4 ket4 kum4 lfn4
+гда	tk35
+гданск	bg12
+гданськ	uk27
+гданьск	be35 ru26 cv4
+гданьскии	ru26
+гдањск	mk26 sr12
+дні	uk42
+днів	uk44
+дніпер	rsk4
+дніпр	uk26 rue4
+дніпра	uk37
+дніпро	uk49
+дніпровськии	uk26
+дніпровського	uk28
+дніпровському	uk24
+дніпровськоі	uk27
+дніпром	uk26
+дніпропетровськ	uk44
+дніпропетровська	uk34
+дніпропетровськии	uk37
+дніпропетровського	uk28
+дніпропетровськоі	uk33
+дніпропетровську	uk30
+дніпропетровськіи	uk29
+дніпропетровщини	uk25
+дніпропетровщині	uk25
+дніпрі	uk34
+дністер	uk26
+дністра	uk25
+и'н	ket4
+и'ны	ckt4
+и'нь	ket4
+иҫ	ba4
+кэһче	sjd4
+кэһчче	sia4
+лич	ru30
+личат	mk28 bg24
+личен	bg48 mk46
+личен сметач	mk12
+личен състав	bg12
+личеше	mk25
+личи	mk45 bg43 kk35 ru26
+личико	ru34
+личина	ru26 sr12
+личинка	ky35 tg35 ru31 uk26 sr12 bg12
+личинка на комар	bg12
+личинки	ru27
+личинкотерапия	ru12
+личить	uk26
+личиш	mk27
+лична	mk36 bg33
+лична заменка	mk12
+лична именица	sr12
+лична именка	mk12
+лична карта	sr12 bg12 mk12
+личната	bg33 mk28
+личная	ru31
+личная броня	ru12
+личная гигиена	ru12
+личная жизнь	ru12
+лични	mk37 bg36
+лични отношения	bg12
+личниот	mk29
+личните	bg34 mk32
+личния	bg32
+личният	bg29
+лично	bg51 mk50 ru49 sr12
+лично дигитално помагало	mk12
+лично име	mk12
+лично пространство	bg12
+лично съобщение	bg12
+личного	ru34
+личное	ru33
+личное местоимение	ru12
+личное пространство	ru12
+личное сообщение	ru12
+личное удостоверение	ru12
+личнои	ru34
+личном	ru30
+личному	ru26
+личност	mk52 bg44 sr12
+личноста	mk36
+личностеи	ru27
+личности	mk39 bg36 ru36
+личностите	mk28
+личностное расстроиство	ru12
+личностныи	ru28
+личността	bg32
+личность	ru44
+личностью	ru25
+личното	bg30 mk27
+личную	ru30
+личные	ru34
+личные весы	ru12
+личные данные	ru12
+личные качества	ru12
+личные нападки	ru12
+личныи	ru44
+личныи обыск	ru12
+личныи опознавательныи номер	ru12
+личныи состав	ru12
+личным	ru31
+личными	ru26
+личных	ru33
+пох	uk26
+похабан	sr12
+похабныи	ru26
+похабщина	ru26
+похан	mn35
+поханг	kk35
+похасновац	rsk4
+похва	be35
+похвала	bg34 ru32 uk28 mk26
+похвала покоиному	ru12
+похвалвам се	bg12
+похвали	bg30
+похвалил	ru26
+похвалити	sr12
+похвалить	ru31
+похвалиться	ru26
+похвальнии	uk26
+похвальныи	ru26
+похваля	bg25
+похваля се	bg12
+похваляння	uk12
+похваляться	ru26
+похвастаться	ru36
+похватен	bg12
+похвати	bg23
+похватност	bg12
+похвы	be35
+похерить	ru26
+похибка	uk34
+похилии	uk26
+похилого	uk28
+похитил	ru27
+похитили	ru31
+похитител	bg12
+похитителите	bg23
+похитителка	bg12
+похититель	ru32
+похитительница	ru26
+похитить	ru35
+похитя	bg12
+похищавам	bg12
+похищать	ru27
+похищение	ru38 bg12
+похищение тождественности	ru12
+похищении	ru26
+похищения	ru27
+похлебка	ru26
+похлепа	sr12
+похлепан	sr12
+похлопать	ru26
+похлопывать	ru26
+похлупак	bg12
+похлъзване	bg12
+похмелье	ru33
+похмельныи	ru26
+похмурии	uk32
+похмілля	uk33
+поховали	uk29
+поховании	uk29
+поховання	uk41
+поховань	uk25
+поховані	uk26
+поховати	uk35
+поход	ru43 bg40 mk27 sr12
+похода	ru29 uk26 bg25
+походе	ru26
+походження	uk49
+походженням	uk27
+походи	uk27 bg25
+походить	ru34 uk31
+походка	ru33 bg32
+походная кровать	ru12
+походно легло	bg12
+походныи	ru28
+походныи ботинок	ru12
+походу	uk33
+походы	ru26
+походя	ru26
+походять	uk24
+походів	uk27
+похож	ru35
+похожа	ru33
+похожая	ru27
+похождение	ru26 bg12
+похоже	ru49 uk30
+похожего	ru26
+похожее	ru28
+похожеи	ru26
+похожесть	ru26
+похожи	ru33
+похожие	ru30
+похожии	ru39
+похожим	ru28
+похожих	ru26
+похолодание	ru32
+похопиованє	rsk4
+похопиовац	rsk4
+похопиц	rsk4
+похопліви	rsk4
+похорон	uk39 ru28
+похоронах	ru27
+похоронен	ru28
+похорони	uk36
+похоронили	ru27
+похоронити	uk26
+похоронить	ru35
+похоронныи	ru28
+похоронныи зал	ru12
+похороны	ru41
+похота	sr12
+похотан	sr12
+похотен	mk12
+похотлив	bg12 mk12
+похотливость	ru26
+похотливыи	ru26
+похотліви	rsk4
+похотліво	rsk4
+похотлівосц	rsk4
+похотни	rsk4
+похотник	ru12
+похотно	rsk4
+похоть	ru31 cu4
+похотљив	sr12
+похранити	sr12
+похребцина	rsk4
+похресник	uk26
+похудение	ru26
+похудеть	ru33
+похуи	uk30
+похід	uk42
+похіднии	uk26
+похідних	uk25
+похідні	uk24
+похітливии	uk12
+похіть	uk26
+сѣꙗти	cu4
+у черта на куличках	ru12
+у черта на рогах	ru12
+у чорта на рагах, у віру на калу	be35
+уфукъ	kum4
+уфунат	tg35
+уфуқ	tg35
+уфуқи	tg35
+шмекер	sr12
+шмелев	ru26
+шмели	rsk4
+шмело	rsk4
+шмелосц	rsk4
+шмель	ru29
+шмеліц	rsk4
+шмерц	rsk4
+шметанка	rsk4
+шмец	rsk4
+шмеце	rsk4
+щэрихьат	ady4
+щэрыу	ady4
+щэрэб	ady4
+щэрэхъ	ady4
+ъпдеит	bg24
+юән	kk35
+ոռը ճղել	hy35
+גדם	he26
+דפרנא	arc4
+זיכוי	he34
+זיכער	yi4
+זיכערהייט	yi4
+זיכרון	he46
+זיכרון \ זכרון	he12
+זיכרון וירטואלי	he12
+זיכרון קולקטיבי	he12
+זיכרונות	he41
+לעטיח	he12
+לעטיש	yi4
+לעטלאנד	yi4
+לעטלענדיש	yi4
+לעטלענדער	yi4
+שמסביב	he28
+שמסוגל	he26
+שמספר	he32
+שמסר	he27
+תאו	he34
+תאודוליט	he12
+תאוה	he29
+תאוה לעינים	he12
+תאווה	he34 yi4
+תאוות	he26
+תאולוגיה	he26
+תאולוגיה \ תאולוגיה	he12
+תאום	he35
+תאומא	arc4
+תאומה	he33
+תאומות	he26
+תאומים	he42
+תאונה	he43
+תאונות	he31
+תאונת	he32
+תאוצה	he39
+תאוקרטיה	he26
+תאור	he26
+תאורה	he41
+תאוריה	he36
+תאוריית קשר	he12
+תאותני	he12
+اغماء	ar29
+اغماد البرعم الاول	ar12
+اغماق	zkh4
+اغمض العينين عن	ar12
+اغمي	ar27 ajp4
+اقتات	ar26
+اقتاد	ar26
+اقتباس	ur40 ar37 ps35 fa27 ota4
+اقتباسات	ur28
+اقتبس	ar34
+اقتتال شوارع	ar12
+اقتحام	ar32
+اقتحم	ar28
+اقتحمت	ar27
+اقتدا	ur23
+اقتداء	ur22
+اقتدار	ur51 fa33
+اقتدارميں	ur21
+اقتدارگرايي	fa12
+اقتراب	ar40
+اقتراح	ar43
+اقتراحات	ar27
+اقتراض غير عفوي	ar12
+اقتراع	ar34
+اقتران	ar29 ota4
+اقترب	ar41
+اقتربت	ar29
+اقترح	ar44 acw4 ajp4
+اقترحت	ar29
+اقترض	ar26
+اقترع	ar26
+اقتص	ar26
+اقتصاد	fa54 ar44 ps35 ur32 acw4 ota4 fa-AF4
+اقتصاد السوق	ar12
+اقتصاد خرد	fa12
+اقتصاددان	fa38
+اقتصاددانان	fa35
+اقتصادهاي بازار	fa12
+اقتصادهاي مختلط	fa12
+اقتصادي	fa55 ur48 ar42 ps35 sd35 ota4
+اقتصاديا	ar31
+اقتصاديات	ur39 fa-AF4
+اقتصاديات السوق	ar12
+اقتصاديات دان	ur12
+اقتصاديات مختلطه	ar12
+اقتصاديه	ar35
+اقتصاديون	ar26
+اقتصار	ar26
+اقتصد	ar26
+اقتصر	ar35
+اقتضاي	fa23
+اقتضي	ar30
+اقتطف	ar26
+اقتعد	ar12
+اقتلاع	ar26
+بجع	ar26
+بجعل	ar27
+بجعه	acw4
+ثوب	ar40
+ثوب نوم	ar12
+دات	ug35 fa30 ary4
+دات باسماق	ug35
+دات دېغي	ug35
+دات كېسەلليكي	ug35
+داتا	ur29 ckb4
+داتا سنتر	ar12
+داتاڭ	ug35
+داتسيت	ug35
+داتشينغ	ar12
+داتلاشماس پولات	ug35
+داتلاشماق	ug35
+داتليشيشتين ساقليماق	ug35
+داتليشيپ چيريش	ug35
+داتورا استرامونيوم	fa12
+داتورا صفراويه	ar12
+داتورا ماثله	ar12
+داتورا متل	fa12
+داتونغ	ar26
+داتچيك	ug35
+داتھ	ks4
+داتۇڭ شەھير	ug35
+داتۇڭ يېزيس	ug35
+داتەك	hac4
+دنفيل	ary4
+رخ دادن	fa12
+سحب	ar47 ajp4
+سحب ثقه	ar12
+سحبت	ar29
+سہس	ur12
+سہسر	ur12
+لاي	fa42 ar40 ug35
+لاي بيلەن يەتمەك	ug35
+لاي بۇدساتۋا	ug35
+لاي سۇ	ug35
+لاي قورچاق	ug35
+لاي قېزيش كېميسي	ug35
+لاي لاتقا ۋولقيني	ug35
+لاي ياتقۇزماق	ug35
+لاي يېقيمي	ug35
+لاي چانيسي	ug35
+لاي چيقيريش كېميسي	ug35
+لاي ھەيكەل	ug35
+لاي، لايقا، لېييماق	ug35
+لايا	ur38
+لاياجايے	ur20
+لاياقەت	ug35
+لاياقەت گۇۋاھناميسي	ug35
+لاياقەتسيز	ug35
+لاياقەتليك	ug35
+لاياقەتليك بولماق	ug35
+لاياقەتنامە	ug35
+لايام	ar27
+لايبريا	ps35
+لايبريري	ur44
+لايبريرياں	ur21
+لايبريرين	ur21
+لايبريريوں	ur23
+لايبزغ	ar26
+لايبزيغ	ar27
+لايبيريا	ur34 ks4
+لايبېريا	ps35
+لايت	fa28 ar27
+لايتر	fa-AF4
+لايجاد	ar32
+لايحه	ar44 ps35 fa35 fa-AF4
+لايحہ	ur41
+لايخورەك	ug35
+لايخورەك ياييليسي	ug35
+لايدن	ar26
+لايدين ياسالغان يۆي	ug35
+لايران	ar31
+لايرز	ur20
+لايروبها	fa12
+لايزال	ar30
+لايسنس	ur43 fa23
+لايسنس رانندگي	fa-AF4
+لايسيمان نەرسيلەر	ug35
+لايسين	ar26
+لايش	fa12
+لايعرف	ar26
+لايعقل	fa12
+لايعني	ar26
+لايغەزەل	ug35
+لايغەزەلليك	ug35
+لايغەزەلليك قيلماسليق	ug35
+لايغەزەلليك قيلماق	ug35
+لايف	ar33 ur32 fa28
+لايق	ur45 ar38 fa28
+لايقا	ug35
+لايقاف	ar29
+لايقه	ar28
+لايك	fa38 ar28 ur22
+لايكا	fa22
+لايكي	ar26
+لايل	ur24
+لايلپور	ur23
+لايمكن	ar31
+لايموت	ota4
+لاين	ur52 ar35 fa31 ks4
+لاينز	ur31
+لاينوں	ur28
+لاينيں	ur26
+لايه	fa48 ar26 fa-AF4
+لايه اوزون	fa12
+لايه‌هاي	fa27
+لايو	fa34 lrc4
+لايوجد	ar31
+لايوس	ug35 fa31 mzn4 fa-AF4
+لايوسي	fa12
+لايوسچە	ug35
+لايويي	mzn4
+لايويۇن	ug35
+لايي	ur35 fa23
+لاييدن	fa12
+لاييق	ug35
+لاييق بولماق	ug35
+لاييق كەلمەسليك	ug35
+لاييق كەلمەك	ug35
+لاييق يەمەس	ug35
+لاييق يەمەسمەن	ug35
+لاييقلاشماق	ug35
+لاييقي	ug35
+لاييقيدا	ug35
+لاييقيدا بولماق	ug35
+لاييقيدا چاقچاق قيلماق	ug35
+لاييك	ur22
+لايين	ur26
+لايينز	ur21
+لاييو	ur32
+لاييٹ	ur21
+لاييڈ	ur23
+لاييں	ur36
+لاييھيليمەك	ug35
+لاييھيليگۈچي	ug35
+لاييھيلەش قاييديسي	ug35
+لاييھە	ug35
+لاييھە بېكيتمەك	ug35
+لاييھە تۈزمەك	ug35
+لاييھە تەييارليماق	ug35
+لاييېگەك	ug35
+لاييے	ur21
+لايٹ	ur33
+لايٹر	ur12
+لايٹس	ur28
+لايټر	ps35
+لايپزيگ	fa12
+لايڈن	ur12
+لايۇر دەريخي	ug35
+لايۇر يوپۇرميقي	ug35
+لايۇريك كيسلاتا	ug35
+لايۇسان	ug35
+لايے	ur39
+نەچير	sdh4
+نەچچينچي	ug35
+نەچچە	ug35
+نەچچە كۈنلۈك مەنسەپ	ug35
+نەچە	ckb4
+هز	ar39 aeb4
+وحوالي	ar27
+وحوش	ar27
+وحول	ar31
+وصحبه	ar29
+وصحه	ar29
+وصحيفه	ar27
+يذهب	ar36
+يذهبوا	ar26
+يذهبون	ar30
+ژبه	ps35 pst4
+ہان	pa35 ur24
+ہانانا	ush4
+ہانجا	ur12
+ہانك	ur22
+ہاني	pa35 ur25
+ہانياں	pa35
+ہانيہ	ur12
+ہانڈورس	ks4
+ہانڈي	ur23
+ہانگ	ur31
+ہانگ كانگ	ur12
+ہانگ كانگ ايس اے ار چين	ks4
+ہانگل	ks4
+۱	ur41 pa35 ota4
+ܐܘܿܪܓܵܢܘܿܢ	aii4
+ܐܘܿܪܙܵܐ	aii4
+ܐܘܿܪܵܢܘܿܣ	aii4
+ܡܢܫܐ	aii4 syc4
+ܡܢܫܘܩܬܐ	aii4
+ܡܢܫܠܬܢܐ	aii4
+ܡܢܫܠܬܢܝܐ	aii4
+ܡܪܐ	aii4 syc4
+ܣܥܪ	syc4
+ܣܥܪܐ	syc4
+ܣܥܪܬܐ	aii4 syc4
+ތުވާލޫ	dv4
+ސްކޫލު	dv4
+कनीज़	hi12
+कनीन	sa4
+कनीनिका	sa4
+कनीयस्	sa4
+कनीसा	hi12
+खुर	hi33 sa4
+खुरंड	hi12
+खुरचना	hi12
+खुरचनी	hi12
+खुरप	hi12
+खुरपका और मुहंपका रोग	hi12
+खुरशीद	hi12
+खुराक	ne35 hi30
+खुराना	hi30
+खुराफत	hi12
+खुराफात	hi12
+खुरीय प्राणी	hi12
+खुर्ची	mr35
+खुर्द	hi24
+खुर्दबीन	bh4
+खुर्शीद	hi26
+खुर्सानी	ne35
+चेमालुङ	klr4
+चेमेन्दोक	xsr4
+दलबदलू	hi12
+दलबीर	hi21
+धृषु	sa4
+धृष्ट	sa4
+धृष्णु	sa4
+धृष्णोति	sa4
+पीए	hi22
+पीएच	hi22
+पीएचडी	hi30
+पीएफ	hi20
+पीएम	hi50
+पीएमओ	hi27
+पीएसएलवी	hi24
+पीएसी	hi21
+मान	hi52 mr35 kok4 sa4
+मान जाना	hi12
+मानक	hi44
+मानक समय	hi12
+मानकन करणे	mr35
+मानकर	hi33
+मानकीकरण	hi12
+मानकीकरण करणे	mr35
+मानकीकरण करना	hi12
+मानकों	hi30
+मानचित्र	hi39 sa4
+मानचित्रकला	hi12
+मानचित्रण	hi12
+मानचित्रविज्ञान	hi12
+मानचित्रावली	hi12
+मानणे	mr35
+मानता	hi36
+मानति	sa4
+मानती	hi32
+मानते	hi40
+मानद	hi22
+मानद महावाणिज्यदूत	hi12
+मानदंड	hi36
+मानदंडों	hi27
+मानदेय	hi37
+मानधन	mr35 kok4
+मानना	hi50
+माननी	hi22
+माननीय	hi44
+मानने	hi36
+मानपुर	hi21
+मानभंग	mr35
+मानमंदिर	hi12
+मानयति	sa4
+मानव	hi51 mr35 ne35 sa4
+मानव अधिकार	ne35 hi12
+मानव निर्मित	hi12
+मानव रहित विमान	hi12
+मानव स्रोत	hi12
+मानवजाति	hi32
+मानवजातिविज्ञान	hi12
+मानवता	hi44 ne35
+मानवता विरोधी अपराध	hi12
+मानवतावाद	hi12
+मानवतावादी	hi22
+मानवभक्षी	hi12
+मानवरहित	hi12
+मानवरहित हवाई वाहने	mr35
+मानववाद	hi12
+मानववादी	hi12
+मानवविज्ञान	hi12
+मानवशास्त्र	hi12
+मानवाधिकार	hi43
+मानवाधिकारों	hi27
+मानविकी	hi35 ne35
+मानवी	hi21
+मानवी हक्क	mr35
+मानवीय	hi43
+मानवीयता	hi20
+मानवों	hi21
+मानवोचित	hi12
+मानस	hi41 sa4
+मानसरोवर	hi37
+मानसशास्त्र	mr35 hi12
+मानसिंह	hi24
+मानसिक	hi39 sa4
+मानसिक चिकित्सा	ne35
+मानसिक चिकित्सालय	hi12
+मानसिक रोग	ne35 hi12
+मानसिक ल्वय्	new4
+मानसिक स्वास्थ्य	hi12
+मानसिकता	hi44 mr35
+मानसी	hi34
+मानसून	hi41
+मानहाइम	mr35 hi12
+मानहानि	hi38
+माना	hi44
+मानाउस	mr35 ne35
+मानागुआ	hi12
+मानाग्वा	mr35
+मानादो	mr35
+मानिए	hi24
+मानिक	hi12
+मानिकपुर	hi22
+मानित्व	sa4
+मानी	hi36 sd35
+मानुन	ks4
+मानुष	hi35
+मानुष्य	sa4
+मानुष्यक	sa4
+मानुस	hi12
+माने	hi38 ne35
+मानें	hi27
+मानेंगे	hi27
+मानेगा	hi21
+मानेसर	hi22
+मानो	hi46
+मानों	hi38
+मान्चु	ne35
+मान्छे	ne35
+मान्त्रिक	hi12
+मान्नु	ne35
+मान्य	hi31 sa4
+मान्यता	hi37
+मान्यताएं	hi22
+मान्यताओं	hi29
+मान्यताप्राप्त	hi12
+मान्यवर	hi28
+मान्हुआ	hi12
+मान्हुआ लेखक	hi12
+मान्हुआ लेखिका	hi12
+रहूँ	hi30
+रहूँगा	hi31
+रहूं	hi21
+रहूंगा	hi30
+रहूंगी	hi22
+रुधिर	hi12 sa4
+रुधिरसमूह	hi12
+रुध्	sa4
+ওভাবে	bn26
+ওভার	bn37
+ওভারে	bn33
+ওভারের	bn29
+ওভাল	bn24
+ওভালে	bn23
+ছুটছে	bn27
+ছুটতে	bn25
+ছুটি	bn49
+ছুটিতে	bn33
+ছুটির	bn36
+ছুটির দিন	bn12
+ছুটে	bn36
+টিসি	bn23
+টিস্যু	bn29
+বৃদ্ধ	bn37 as4
+বৃদ্ধদের	bn23
+বৃদ্ধা	bn30
+বৃদ্ধার	bn25
+বৃদ্ধি	bn44
+বৃদ্ধিতে	bn32
+বৃদ্ধির	bn39
+বৃদ্ধের	bn27
+সমতল	bn39
+সমতা	bn44 as4
+সমতাবাদ	bn12
+সমতার	bn28
+সমতুল্য	bn30
+হিয়ঙগৈ	mni4
+হিয়া	as4
+হিয়া জালী	as4
+ਕੀਟਸ	pa35
+ਲਭਤ	pa35
+અનિદ્રા	gu35
+તેત્રીસ	gu35
+૮	gu35
+ଥୁକିବା	or4
+கனவாக	ta28
+கனவிலும்	ta28
+கனவில்	ta35
+கனவு	ta50
+கனவுகளில்	ta27
+கனவுகளை	ta30
+கனவுகள்	ta34
+கனவுகாண்	ta12
+கனவும்	ta27
+கனவை	ta32
+டீக்கடை	ta28
+வலன்	ta12
+హసితము	te35
+ಆಲೂಗಡ್ಡೆ	kn35
+ಟಂಗ್ಸ್ಟನ್	kn35
+ನಾವು	kn35
+ನಾವೆ	kn35
+ಮೇಲಕ್ಕೆ ತೋರಿಸುತ್ತಿರುವುದು	kn35
+ಮೇಲಿನ ಹ್ಯಾಟ್	kn35
+ಮೇಲೆ	kn35
+ಮೇಲೋಗರ	kn35
+ಮೇಲ್ಮುಖ ಪುಟ	kn35
+ಶತ್ರು	kn35
+ಹೈಡ್ರೋಪೋನಿಕ್ಸ್	kn35
+അംസഫലകം	ml35
+ഉൽപത്തി	ml35
+ഉൽപാദനം	ml35
+കുബേരൻ	ml35
+കുബ്ബൂസ്	ml35
+നെല്പാടം	ml35
+നെല്ലി	ml35
+നെല്ലിക്ക	ml35
+നെല്ല്	ml35
+ഭഗന്ദരം	ml35
+യുണൈറ്റഡ് അറബ് എമിറൈറ്റ്‌സ്	ml35
+യുണൈറ്റഡ് കിംഗ്ഡം	ml35
+യുണൈറ്റഡ് കിങ്ഡം	ml35
+രണ്ടാം	ml35
+രണ്ടാം പാദം	ml35
+രണ്ടാം ലോകമഹായുദ്ധം	ml35
+രണ്ടാമത്തെ	ml35
+രണ്ടിലൊന്ന്	ml35
+രണ്ടു	ml35
+രണ്ടുതവണ	ml35
+രണ്ടുമാ	ml35
+രണ്ട്	ml35
+സെൻ	ml35
+സെൻ ബുദ്ധമതം	ml35
+സെൻട്രൽ ആഫ്രിക്കൻ റിപ്പബ്ലിക്	ml35
+സെൻട്രൽ പ്രൊസസിങ് യൂണിറ്റ്	ml35
+സെൻറ് മാർട്ടിൻ	ml35
+സെൻറ് ലൂസിയ	ml35
+സെൻറ് ഹെലീന	ml35
+අනන්ත	si35
+ටොරන්ටෝ	si35
+නහය	si35
+නහයෙන් හුමාලය එන මුහුණ	si35
+ผลประโยชน์	th35
+พกพา	th35
+ฟูลเลอรีน	th35
+ภริยา	th35
+อวยพร	th35
+โวโรเนช	th35
+ຕາວັນຕົກ	lo35
+ນະເລນ	lo35
+ང་ཚོ།	bo35
+ཅིག	bo35
+ကရဝေးရွက်	my35
+ဂွဳ	mnw4
+မၢꩫ်ႈ	kht4
+သမိုင်း	my35
+သမိုင်းပညာရှင်	my35
+သမိုင်းမတိုင်မီခေတ်	my35
+ၶုၵ်း	shn4
+ၶုၵ်းထူပ်း	shn4
+ၶုၵ်းယၢၼ်း	shn4
+ၶုၵ်းၸႂ်	shn4
+ၶုၵ်းၸႂ်လႆႈ	shn4
+ၶုၵ်းၸႂ်လႆႈမႆႈၸႂ်	shn4
+ၶုၵ်းၸႂ်လႆႈၶႆႈၸႂ်ထိုင်	shn4
+ၶုၵ်ႉၸႂ်	shn4
+ၶုၵ်ႉၸႂ်လႆႈ	shn4
+ၶုၵ်ႉၸႂ်လႆႈၶႆႈၸႂ်ထူပ်း	shn4
+ცეკვა	ka35
+ცეკვავს	ka35
+ჴუენეჟ	sva4
+መዲና	gez4
+ሣጹን	gez4
+ተመለስ ቀስት	am35
+አጋር	gez4
+ኡጋዱጉ	am35
+የ	am35
+የመርከብ ሸራ	am35
+የፈረሰኞች ጭፍራ	am35
+የፈረስ እሽቅድምድም	am35
+የፈረስ ጉልበት	am35
+የፈረስ ፊት	am35
+የፈረንሳይ ጉዊአና	am35 byn4 tig4 ti4 wal4
+የፈረንሳይ ፖሊኔዢያ	am35 byn4 tig4 ti4 wal4
+የፈረንሳይ፡ጉዊአና	gez4
+የፈረንሳይ፡ፖሊኔዢያ	gez4
+ឆាំ	km35
+ឆាំង	km35
+ជីងចក់	km35
+អេឡិចត្រុង	km35
+អេឡិចត្រុងវ៉ាឡង់	km35
+អេឡិចត្រូត	km35
+អេឡិចត្រូលីត	km35
+ᥘᥣᥭᥰ	tdd4
+ᥘᥫᥒ	tdd4
+ᥘᥫᥒᥴ	tdd4
+ᦷᦣᦇᦶᦂᦇ	khb4
+ⲁⲙϣⲉ	cop4
+ⲡⲉⲍⲁ	cop4
+ⲧⲱⲡ	cop4
+ⴰⵎⵀⴰⴷ	tzm4 kab4
+ⵍⴻⵅⵎⵉⵙ	kab4
+ⵍⴻⵅⵕⵉⴼ	tzm4
+あない	ja12
+いれずみ	ja12
+とんでもない	ja12
+アズレン	ja27
+ギンモクセイ	ja12
+コンスタンタン	ja12
+コンスタンチノープル	ja26
+コンスタンツ	ja26
+コンスタンツァ	ja12
+コンスタンティノス	ja26
+コンスタンティノポリス	ja26
+コンスタンティノープル	ja26
+シㇺパヤ	ain4
+スーザン	ja34
+ノーブラ	ja12
+ファリサイ派	ja12
+ボリビア	ja30
+ボリビア ボリビアーノ	ja12
+ボリビア共和国	ja12
+ローイング	ja26
+二重引用符	ja12
+亻	yue35 hak35
+休暇	ja41
+價値	ko12
+八重歯	ja27
+内核	ja12
+出版物	ja12
+南洋	ja26
+同調圧力	ja12
+嚵	yue35 ja12
+報復	ja39
+夜会	ja29
+媲	yue35 hak35 ja12
+実部	ja12
+庯	vi12
+意見書	ja12
+懐中電灯	ja12
+懐中電燈	ja12
+抬	yue35 hak35
+指矩	ja12
+普及活動	ja12
+暴食	ja30
+曲用	ja12
+有啲	yue35
+桑植	yue35
+欄干	ja26
+注意書き	ja12
+滞る	ja26
+濰城	yue35
+物件	ja40 yue35 wuu35 hak35
+白雲	yue35
+皝	yue35 ja12
+相対	ja40
+瞎目	hak35
+米菓	ja12
+紅谷灘	yue35
+緋衣草	ja12
+芔	yue35 hak35
+茶葉茶	wuu35
+蛋糕	yue35
+血行動態	ja12
+行李	yue35 wuu35 ja26
+覚える	ja41
+親家	yue35 wuu35
+計學	lzh4
+課す	ja32
+貴池	yue35
+超自然の	ja12
+超自然現象	ja12
+躋	yue35 hak35
+車牌	yue35
+退位	ja34
+鍾山	ko12
+闖顕	wuu35
+阿姆話	hak35
+隅	ja40 yue35 hak35
+騒ぎ	ja42
+骂	yue35
+高登	yue35
+高足蟹	ja12
+鹿	ja41 yue35 hak35 ko30 vi12 ryu4
+ꀑꀮ	ii4
+ꃣꁧ	ii4
+ꈜꏁ	ii4
+ꉼ	ii4
+ꊋꀥꇱ	ii4
+ꏃꊪ	ii4
+ꗨꗡꖩ	vai4
+ꗩꕞꖩꔻ	vai4
+ꦕꦝꦔꦤ꧀	jv4
+ꦫꦶꦤ	jv4
+ꦫꦶꦤ꧀ꦠꦼꦤ꧀	jv4
+ꮷꮢꭿꮣ	chr4
+경사롭다	ko12
+길경	ko12
+노트패드	ko12
+누에	ko12
+다시	ko58
+두절	ko34
+뒝벌	ko12
+뜨거워	ko24
+뜨거워지다	ko12
+라던가	ko30
+모호하다	ko12
+보병	ko35
+산길	ko32
+서울	ko57 jje4
+소극장	ko24
+쇼크 업소버	ko12
+스웨트셔츠	ko12
+시클라멘	ko12
+알베도	ko12
+엄마야	ko21
+울퉁불퉁하다	ko12
+워털루	ko12
+이터븀	ko12
+젯가락	jje4
+중셍	jje4
+지식인	ko12
+지인	ko43
+진공청소기	ko12
+키츠	ko12
+티라나	ko12
+펀드레이징	ko12
+행정명령	ko12
+확	ko43
+𐌲𐍂𐌰𐌱𐌰	got4
+𐌲𐍂𐌰𐌱𐌰𐌽	got4
+𐌲𐍂𐌰𐌼𐌾𐌰𐌽	got4
+𐌲𐍂𐌰𐌼𐍃𐍄𐌰	got4
+𐌲𐍂𐌰𐍃	got4
+𐤇𐤌𐤃𐤕	phn4
+𑀯𑀳𑀇	pra4
+𒈜	sux4
+𗇠	txg4
+𗗝	txg4
+𘇔	txg4

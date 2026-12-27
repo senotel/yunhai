@@ -38,6 +38,7 @@
 //          words, their pinyin ('' for punctuation), English, i = index of this word in t (-1 when it is split up),
 //          m = which meaning other words have (as in the course), src: 'course' | 'tatoeba' | 'wiktionary' | 'own'
 // segment(text)              -> Promise<[{ w, id, level }]>: a sentence cut into dictionary words; id -1 for punctuation and unknown text.
+// hitsOf(ids)                the words with these numbers, in this order: Hit[] at once for the commonest, else a promise
 // levelOf(word)              -> Promise<number | 0>: 1 to 8, 0 when it is not in the dictionary
 // credits: string[]          the lines a "Sources" page should show (the licences ask for it)
 
@@ -54,6 +55,7 @@ export const credits = [
   'Meanings: CC-CEDICT, by its contributors, published by MDBG (CC BY-SA 4.0), and English Wiktionary, by its contributors (CC BY-SA 4.0).',
   'Sentences: the Yunhai course, Tatoeba.org, by its contributors (CC BY 2.0 FR), and English Wiktionary (CC BY-SA 4.0).',
   'Word frequency: Langle word data (CC BY-SA 4.0), from FrequencyWords by Hermit Dave and the Leipzig Corpora Collection; wordfreq by Robyn Speer (CC BY-SA 4.0).',
+  'Other languages: PanLex, by The Long Now Foundation (CC0), English Wiktionary translation tables (CC BY-SA 4.0) and Tatoeba.org (CC BY 2.0 FR).',
   'The dictionary data was selected, ordered and edited for Yunhai, and is shared under CC BY-SA 4.0.'];
 const KIND = ['', 'surname', 'name', 'variant', 'measure', 'old', 'note'], SRC = ['course', 'tatoeba', 'wiktionary', 'own'];
 
@@ -327,6 +329,8 @@ export async function entry(w, pinyin) {
   return { ...pick, also: also ? also.split(',').map(Number) : [], pos, alt, mw: mw.map(([w, p]) => ({ w, p })), others: all.filter(h => h !== pick),
     senses: ss.map(([g, k = 0, t = '', x = []]) => ({ g, kind: KIND[k], t, x: x.map(([t, p, e, src, m]) => { const ts = t.split(' '); return { t: ts, p: p.split(' ').map(a => a.replace(/_/g, ' ')), e, i: ts.indexOf(pick.w), src: SRC[src], ...(m && { m }) }; }) })) };
 }
+// the words with these numbers: at once when they are among the commonest, else a promise
+export const hitsOf = ids => Q && ids.every(i => i < Q.w.length) ? ids.map(i => ({ id: i, w: Q.w[i], t: Q.d.t[i] || '', p: Q.d.p[i], level: 1 + Q.d.starts.findIndex((x, l) => i < Q.d.starts[l + 1]), g: Q.d.g[i] })) : ready().then(() => Promise.all(ids.map(hit)));
 export async function browse(level, from = 0, n = 50) {
   await ready();
   const l = Number(level), a = I.starts[l - 1], total = I.starts[l] - a; if (!(l >= 1 && l <= 8)) return { total: 0, hits: [] };
@@ -347,5 +351,6 @@ export async function segment(text) {
   return out.reduce((r, x) => { const p = r.at(-1); if (x.id < 0 && p?.id < 0 && /^[a-z0-9]$/i.test(x.w) && /[a-z0-9]$/i.test(p.w)) p.w += x.w; else r.push(x); return r; }, []);
 }
 // after ready(): is this a word, and its simplified form
+export const numberOf = w => I ? table().get(w) ?? -1 : -1;
 export const isWord = w => table().has(w);
 export const plain = w => simplify(w);

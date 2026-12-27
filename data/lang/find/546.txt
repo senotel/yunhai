@@ -1,0 +1,3343 @@
+bol	sk55 tr51 sr50 hr50 bs50 nl42 fr42 ca37 es36 pl36 az35 af35 cy35 ro35
+bol bol	tr12
+bol brzucha	pl3
+bol caled	cy35
+bol de toilette	fr12
+bol fantomowy	pl3
+bol glowy	pl3
+bol lasa	tbc3
+bol lok	wyi3
+bol menstruacyjny	pl3
+bol ucha	pl3
+bol zeba	pl3
+bola	id57 ms54 sk53 pt49 tl46 es44 ca42 uz35 zu35 xh35 cy35 en26 is24 gl22
+bola antiestres	es3
+bola ao cesto	pt12
+bola basket	id12
+bola beisbolistica	es3
+bola bola	tl3 ceb3 pam3
+bola branca	gl35
+bola d'atac	ca12
+bola daging	id12
+bola de alcanfor	es12
+bola de balonvolea	es12
+bola de basquete	pt12
+bola de beisebol	pt12
+bola de berlim	pt12
+bola de cristal	es12 pt12
+bola de feno	pt12
+bola de fuego	es12
+bola de futebol	pt12
+bola de golf	es12
+bola de gude	pt12
+bola de naftalina	es12
+bola de neu	ca12
+bola de neve	gl22 pt12
+bola de nieve	es12
+bola de pel	ca3
+bola de pelo	pt12
+bola de pescado	es12
+bola de rugby	pt12
+bola de tenis	es12
+bola de vidre	ca12
+bola de vidrio	es12
+bola de volei	pt3
+bola do pe	pt3
+bola dunia	id12
+bola hong	bew4
+bola ikan	ms12
+bola jaring	id12 ms12
+bola keranjang	id12 ms12
+bola langit	id12
+bola mala	es12
+bola mano	ceb4
+bola nival	es12
+bola nivea	es3
+bola panas	id12
+bola rugbi	id12
+bola salju	id12
+bola sepak	ms12
+bola sepak amerika	ms12
+bola tampar	ms12
+bola tampar pantai	ms12
+bola voli	id12
+bolaaliya	wal4
+bolabola	tl12 ceb4
+bolacear	es12
+bolacha	pt33
+bolacha da praia	pt3
+bolacha de chope	pt12
+bolachas	pt24
+bolacho	ch4 mzs4
+bolacy	pl13
+bolad	sga4
+bolada	eu35 pt29 es26
+boladh	ga35
+boladh coirp	ga35
+boladmar	sga4
+bolado	es26
+bolador	ceb4
+bolaedje	wa4
+bolag	sv47
+bolagen	sv29
+bolaget	sv35
+bolagets	sv27
+bolago	klw4
+bolagsskatt	sv26
+bolagsstamma	sv17
+bolagsstyrelser	sv21
+bolah	ms22
+bolai	ln4 sc4
+bolaigh	ga35
+bolaiv	ga35
+bolak	id31 ms24 msk4 mrw4 xsb4
+bolaki	xsb4
+bolalar bog'chasi	uz22
+bolalar falaji	uz35
+bolalar maydonchasi	uz35
+bolalar uyi	uz35
+bolalik	uz35
+bolalo	pl15
+bolaluma	eu35
+bolamu	bni4 ln4
+bolamyrkur	fo3
+bolan	sl39 sr35 hr35 bs35 en24 sv21 ubl4 kyj4 mrw4 xsb4
+boland	af35 en28
+bolang	tl24 pam4
+bolang bolang	mak3
+bolang kristal	tl12 ceb4
+bolangan	mrw4
+bolangina	mg35
+bolangiti	ln4
+bolant	wa4
+bolante	eu35
+bolanya	id27
+bolao	pt17
+bolard	ro12
+bolardo	es26
+bolare	sc4
+bolarse	lad4
+bolas	es34 pt31 oc3
+bolasch	hrx4
+bolasepak	ms34
+bolasitra	mg35
+bolat	crh4 kmk4
+bolau	mh3
+bolavy	cs14 sk3
+bolawan	mba4 mrw4
+bolawullam	knc3
+bolaxir	zza3
+bolaya	st4 tn4
+bolb	ga35
+bolba	ket4
+bolbe	sq22 sgs3
+bolber	ceb4
+bolbliksem	nl26
+bolbo	pt26 akz4
+bolbok	tl12
+bolbokon	orh4
+bolbol	mrw4
+bolborategi	eu35
+bolboreta	gl35
+bolboɣi	orh4
+bolbrynja	is12
+bolca	tr32
+bolcall	ca12
+bolcalls	ca12
+bolcan	ga22 an3
+bolcan beo	ga22
+bolcanach	ga22
+bolcanachas	ga22
+bolcanacht	ga22
+bolcaneolaiocht	ga22
+bolcar	ca32
+bolchaca	es12
+bolche	es26
+bolcheksi	grt4
+bolchevik	fr26
+bolchevique	es31 pt27 fr26
+bolcheviquismo	es12 pt12
+bolcheviquista	pt12
+bolcheviser	fr12
+bolchevisme	fr26
+bolchevismo	es26 pt26
+bolchevista	pt26 es12
+bolcheviste	fr26
+bolchevizar	pt12
+bolcho	fr26
+bolcs	hu29
+bolcs mondas	hu3
+bolcsek	hu15
+bolcsek kove	hu3
+bolcselet	hu3
+bolcsesseg	hu26
+bolcsessegfog	hu3
+bolcsesz	hu19
+bolcseszet	hu3
+bolcseszettudomany	hu3
+bolcseszettudomanyi	hu12
+bolcso	hu18
+bolcsodal	hu3
+bolcsode	hu18
+bold	da43 en43 ro32 tl28 id26 pl26 no26 ms26 el24 sv13 ceb4
+bolddawns	cy35
+bolddreng	da12
+bolde	da29 enm4 stq4
+boldel	rom4 rmy4
+bolden	da36 en25
+bolder	en30 nl27
+boldgetael	ang3
+boldir	uz35
+boldizsar	hu15
+boldklub	da29
+boldklubs	da24
+boldog	hu53
+boldog karacsonyt	hu3
+boldog szuletesnapot	hu3
+boldog szulinapot	hu3
+boldog uj evet	hu3
+boldog uj evet kivanok	hu3
+boldog uj evet kivanunk	hu3
+boldogabb	hu29
+boldogan	hu32
+boldogasszony	hu29
+boldogga	hu19
+boldogga avatas	hu3
+boldognak	hu24
+boldogok	hu30
+boldogsag	hu31
+boldogsagos szuz	hu3
+boldogsagos szuz maria	hu3
+boldogsagot	hu18
+boldogtalan	hu26
+boldogul	hu31
+boldogulas	hu3
+boldoon	yol4
+boldoq	uz35
+boldpest	sv13
+boldrie	pt3
+boldrini	it29
+boldspil	da34
+bolduque	es26
+boldyak	tl12
+bole	sq35 en24 ms23 id22 tr20 pl16 enm4 gmh4 pgu4 wa4 hu3 nn3 pox3 fy3
+bole menstruacyjne	pl3
+bole perendan	pox3
+boleada	es26
+boleak	mh3
+bolebole	tft4
+bolec	pl24 sl21 szl3 hsb3
+boleca	sl12
+bolece	sl19
+bolecin	sl17
+bolecina	sl32
+bolecina v krizu	sl3
+bolecinah	sl12
+bolecinam	sl13
+bolecine	sl23
+bolecini	sl14
+bolecino	sl22
+boled	br4
+boledji	wa3
+boledjresse	wa4
+boledjreye	wa4
+bolegar	oc4
+boleh	ms70 id54
+boleh jadi	ms12
+boleh skala	ms12
+bolehkah	ms37 id27
+bolehkan	ms30 id22
+bolehlah	ms33 id23
+bolehlav	cs26
+bolehnya	ms26
+boleia	pt32
+boleibol	eu35
+boleiro	pt26
+bolek	pl24 tk22 ug22
+boleka	zu35 xh35 ss4
+bolela	st4
+bolelo	cs27 sk26 sl25
+bolem	pl16
+bolen	tr22
+bolen ayi	tr3
+bolenge	bni4 ln4
+bolengen	kyj4
+bolenger	frm4
+bolengier	fro4
+boleni	cs15
+bolenn	br4
+boleny	hu21
+bolepi	st4
+bolera	es26
+bolerang	su3
+boleraz	sk3
+bolerca	gl35
+bolercas	gl35
+bolere	sc4
+boleristico	es3
+bolero	tl31 es30 nl28 pl26 fi26 en25 vi24 fr13 id12 ro12
+boles	ca29 en25 se4 dsb3
+bolesc	pl13 csb3
+boleslav	cs34
+boleslavi	cs32
+boleslaw	pl13
+boleslawa	pl12
+bolesna	pl25
+bolesne	pl30
+bolesnica	sr12 hr12 bs12
+bolesnicka soba	sr3 hr3 bs3
+bolesnie	pl23
+bolesnik	sr38 hr38 bs38
+bolesnita	ro3
+bolesnosc	pl13
+bolesny	pl33
+bolest	sr48 hr48 bs48 cs46 sk36
+bolest hlavy	cs12 sk3
+bolest v krku	cs12
+bolest zad	cs12
+bolest zaludku	cs3
+bolest zubov	sk3
+bolest zubu	cs3
+bolestan	sr40 hr40 bs40
+bolesti	sk38 cs36
+bolestinstvi	cs3
+bolestive	sk17 cs15
+bolestivy	cs19
+bolestny	cs15
+bolestou	sk15
+bolet	cs42 ca35 oc4
+bolet al·lucinogen	ca12
+bolet de greix	ca12
+bolet de la palla	ca12
+bolet verinos	ca3
+boleta	es35 an4
+boleta de calificaciones	es12
+boleta de loteria	es3
+boletaje	es26
+boletas	es26
+boleteria	es13
+boletero	es26
+boleti	eo35 sl33 sr12 hr12 bs12
+boletim	pt40
+boletim oficial	pt12
+boletin	es28 gl22
+boletin de calificaciones	es3
+boletin de notas	es3
+boletin de noticias	gl22 es3
+boletin de novas	gl22
+boletin informativo	gl22 es3
+boletin oficial	es3
+boletines	es23
+boletins	pt24
+boleto	es39 eo35 pt24
+boletos	es29
+bolets	ca30
+boletus	la35
+boleu	tft4
+boleva	agq3
+boley	zza4
+bolezen	sl50
+bolezenskih	sl25
+bolezni	sl43
+boleznih	sl31
+boleznijo	sl32
+boleznim	sl26
+boleznimi	sl29
+bolf	bar4 cim4 mhn4
+bolfelagi	is3
+bolfestu	is11
+bolg	ga35 gv4 sga4
+bolg beice	ga22
+bolg le grein	ga22
+bolg'a	uz22
+bolga	is22
+bolgaars	li3
+bolgach	ga35
+bolgach bo	ga22
+bolgach de	ga22
+bolgam	ga35
+bolgan	ga22 gd4 gv4
+bolgan beice	ga22
+bolgan cainte	ga22
+bolgantong	grt4
+bolgar	uz35 tk35 hu28 sl12 kw4
+bolgaraland	non4
+bolgarca	tk22
+bolgarcha	uz35
+bolgari	ckb3
+bolgariee	li3
+bolgarii	vep4
+bolgarija	sl37
+bolgarije	sl26
+bolgariji	sl28
+bolgariya	uz35 tk22 kaa4
+bolgariyaly	tk22
+bolgarka	sl12
+bolgarok	hu14
+bolgarscina	sl18
+bolgarskiy	uz35
+bolgary	mg35
+bolgchaint	ga35
+bolge	tr39 da28 no26 nn3
+bolgeblik	da3
+bolgeblikk	no13
+bolgebryder	da3
+bolgebrytar	nn3
+bolgebryter	no13
+bolgede	tr27
+bolgedeki	tr22
+bolgeden	tr19
+bolgeform	no13
+bolgefunksjon	no3
+bolgefunktion	da3
+bolgelaengde	da20
+bolgelengd	nn3
+bolgelengde	no19 nn3
+bolgeler	tr18
+bolgelerde	tr21
+bolgelerdeki	tr13
+bolgelerden	tr14
+bolgelere	tr18
+bolgeleri	tr19
+bolgelerin	tr15
+bolgelerinde	tr20
+bolgelerinden	tr15
+bolgelerine	tr16
+bolgelerini	tr12
+bolgelerinin	tr13
+bolgen	no16 da13
+bolgene	no13
+bolgenin	tr23
+bolger	en24 no17 da17
+bolgerie	li3
+bolgerne	da14
+bolgersj	li3
+bolgesel	tr23
+bolgesi	tr25
+bolgesinde	tr26
+bolgesindeki	tr20
+bolgesinden	tr17
+bolgesine	tr21
+bolgesini	tr16
+bolgesinin	tr19
+bolgeye	tr24
+bolgeyi	tr21
+bolgh	kw4
+bolgha	kw4
+bolghanda	ug35
+bolgi	cy35
+bolgia	it30
+bolginn	is3 non3
+bolgje	nn3
+bolgjeblekk	nn3
+bolgjefunksjon	nn3
+bolgjelengd	nn3
+bolgna	is18 fo3
+bolgodog	cy35
+bolgong	grt4
+bolgrim	grt4
+bolgu	is13
+bolguiar	ast4
+bolgurak	is3
+bolgə	az35
+bolha	pt39 hu33 sl12
+bolha de ar	pt12
+bolha de sabao	pt3
+bolhabol elefantot csinal	hu3
+bolhapiac	hu12
+bolhar	hsb3
+bolharscina	hsb3
+bolharska	hsb3
+bolhas	pt26
+bolhir	oc4
+bolho	mwl4
+bolhoed	af35 nl26
+bolhon	oc4
+bolhoop	nl26
+boli	sk51 pl48 ro37 is35 eu35 eo35 sl32 ca30 es29 cs24 dtp4 svs4
+boli kosta	eu35
+boli'	mak3
+boli' boli'	mak3
+boli' ripa'mai'	mak3
+bolian	pns4
+boliar	io4
+bolibar	eu35
+bolibia	eu35 an4
+bolibiya	ha35 nv3
+bolibya	tl12
+bolicha	ast4
+boliche	es36 gl35 pt33
+bolichera	es26
+bolid	pl28 cs26 ca13 de12 ro12 sk12
+bolidas	lt31
+bolide	nl28 it27
+boliden	sv21
+bolidi	fi12
+bolido	eo35 es13 io4
+boliet	sk25
+bolifia	yo35 cy35 srn4
+bolig	no49 da46
+boligblokk	no26
+boligbyggeri	da23
+boligejere	da24
+boligen	no30 da30
+boligene	no25
+boliger	no36 da35
+boligerne	da21
+boligfelt	no29
+bolighus	no21
+boligi	eo35
+boliglan	no20 da20
+boliglos	da3
+boligmarkedet	no28 da24
+boligomrade	no18 da14
+boligomrader	da11 no7
+boligprisene	no27
+boligpriser	no24
+boligraf	ca21
+boligraf de gel	ca3
+boligrafo	gl22 es18
+boligrafo de gel	es3
+boligrafu	ast3
+boligsameie	no26
+bolii	ro33
+boliibi	wo4
+boliico	kbc4
+boliid	et35
+boliifiya	so35
+boliigar	io4
+boliis	aa4
+boliisa	se4
+boliivi	dyo4
+boliivia	et35
+boliivie	gsw4
+bolijo	sl25
+bolik	kw4
+bolikas	kyj4
+bolila	mg35
+bolile	ro30
+bolillo	es28
+bolilor	ro31
+bolilyaso	tl12
+bolimbingan	dtp4
+bolin	en25 tt3
+bolinaw	ceb4
+bolincera	vec4
+bolincha	es12
+bolinche	es12
+bolindre	es12
+boliney	ilo4
+boling	ms35 no13
+bolingo	bni4 ln4
+bolingue	pt3
+bolinha	pt25
+bolinha de sagu	pt12
+bolinhas	pt24
+bolinho	pt36
+bolinhos	pt25
+bolint	hu3
+bolintani	hu3
+bolintas	hu3
+boliog	cy35
+bolipen	rmq3
+boliri	sc3
+bolis	tly3
+bolish	uz35
+bolistu	aa4
+bolisukari	sw35
+bolisə dim	tly4
+bolit	vo4 tt3
+bolita	es32
+bolita de mandioca	es12
+bolitan	vo4
+bolitas	es22 tl12
+bolitik	vo4
+bolivan	vo3
+bolivar	es31 fr28 en28 nl26 ca13 pt12 ro12
+bolivares	es14
+bolivariana	es28
+bolivariano	es24
+boliveje	sgs3
+bolivi	sq35 bm4 kw4 ht4 ln4 mfe4
+bolivia	es47 nl39 ms38 it36 id36 en35 sw35 sq35 af35 mg35 cy35 eu35 gl35 la35
+bolivia boliviano	fo4
+bolivia nutome	ee4
+boliviaanse	nl23
+boliviaanse boliviano	af35 nl12
+boliviaanske boliviano	fy4
+boliviab	naq4
+boliviaga boliviano	ee4
+boliviai boliviano	hu3
+boliviana	es27 pt23
+bolivianisch	de26
+boliviano	es39 it29 pl26 no26 pt25 id12 nn4 ln4 rm4 gsw4
+boliviano bolivia	vi12 ms12 br4
+bolivianos	es27
+bolivianske boliviano	no12
+bolivie	fr35 af22 cs21 nl13 frp4 fur4 nrf4 sco4
+bolivien	de34 fr27 nds4 lb4
+bolivii	sg3
+bolivija	lt33 sr31 hr31 bs31 lv19 sl12
+bolivijas boliviano	lv3
+bolivio	eo35
+bolivitlan	nci3
+boliviya	az35 uz35 crh4 lg4 mua4 rn4 sbp4 xog4
+boliviya bolivianosi	uz35
+bolivja	mt35
+bolivtlan	nci3
+bolivya	tr34 ku22 diq4
+boliwar	pl26
+boliwi	wo4
+boliwia	pl33
+boliwie	wae4
+boliwii	pl27 ff4 fuc4
+boliwija	prg3
+boliwiska	dsb4 hsb4
+boliwiski boliviano	dsb4 hsb4
+boliwiskich bolivianow	dsb4 hsb4
+boliwiya	tk22
+boliwiya boliwianosy	tk22
+boliwiyano	ug35
+bolj	sl48
+bolja	sv13
+bolje	sr55 hr55 bs55 sl43
+bolje pozno kot nikoli	sl12
+bolje spreciti nego leciti	sr3 hr3 bs3
+bolje sprijeciti nego lijeciti	sr3 hr3 bs3
+boljeti	sr12 hr12 bs12
+bolji	sr50 hr50 bs50
+boljka	hr12
+boljsa	sl23
+boljse	sl29
+boljsega	sl21
+boljsem	sl14
+boljsevik	sr3 hr3 bs3 sl3
+boljsevizam	sr3 hr3 bs3
+boljsevizem	sl3
+boljsi	sl28
+boljsih	sl15
+boljso	sl22
+bolka	ug35 fo3
+bolkan	ceb4 bcl4 hil4
+bolkanologia	eu35
+bolkenkind	nds3
+bolkh	mhn4
+bolkhennt	cim3
+bolking	fo3
+bolkruco	eo22
+bolkur	fo3
+boll	sv43 mt35 en25 de23 is12 ovd4 nds4 lb4 pdt4
+bolla	it41 is41 af35 es26 sv22 kw4 co4 ang4 cim3
+bolla d'aria	it12
+bolla di filtraggio	it12
+bolla di sapone	it12
+bollaa	wal4
+bollag	gv4
+bollaire	ga35
+bollakaka	is12
+bollan	ga22
+bollanoireacht	ga22
+bollar	sv30
+bollard	fr26
+bollarna	sv23
+bollat	kmk4
+bollchen	de12
+bolle	da38 no37 sq35 de30 it29 nl26 nn4 nrf4 nap4 ang4 fy4 gsw3
+bolle a satellite	nrf3
+bollefjochtsje	fy4
+bolleklipp	no26
+bollen	sv35 de26 nl24 no21 kw4
+bollente	it39
+bolleo	es12
+boller	da32 no28 de20
+bollern	de26
+bollerne	da21
+bollesveis	no26
+bolletje	nl33
+bolletjes	nl22
+bolletjesslikker	nl12
+bolletjie	af35
+bolletta	it37
+bollette	it27
+bollettino	it39
+bolleven	da12
+bollflicka	sv12
+bollgur	sq35
+bolli	is40 fo4 sc4
+bollicina	it26
+bolliivije	ksh4
+bollire	it36
+bolliri	sc3
+bollito	it32
+bollitore	it28
+bollitura	it26
+bollivijano	ksh4
+bollkalle	sv26
+bolln	cim3
+bollnas	sv17
+bollo	it38 es31
+bollo postale	it12
+bollo suizo	es12
+bollore	fr11
+bollottur	is3
+bolloween	wyi4
+bollpojke	sv12
+bollr	non3
+bollsinne	sv26
+bollspel	sv26
+bollt	cy35
+bollten	cy35
+bollu	ast4 co4 se4
+bollujese	sq22
+bolluk	tr36
+bolluq	az35
+bollur	is23
+bollwerk	de32
+bollywood	en36 hi31 fi30 pt29 de29 es28 fr28 it28 ms24 bn24 id24 nl21 vi12 ceb4
+bollywoodiano	it12
+bolmak	tk35
+bolman	ga22
+bolmaq	ug35 crh4
+bolmasa	kaa4
+bolme	tr25
+bolme islemi	tr3
+bolmek	tr24 ug22
+bolmenni	fo3
+bolmoncka	hsb3
+bolmort	sv13
+bolmso	sv13
+bolmə	az35
+bolmək	az35
+bolna	nn4
+bolnav	ro44
+bolnava	ro16
+bolnave	ro24
+bolnavi	ro31
+bolnavii	ro26
+bolnavilor	ro26
+bolne	sl27
+bolnega	sl25
+bolni	sl27
+bolnica	sr44 hr44 bs44 sl36
+bolnicar	sr18 hr18 bs18
+bolnicarka	sr20 hr20 bs20
+bolnicarska kola	sr3 hr3 bs3
+bolnice	sl27
+bolnici	sl25
+bolnik	sl42
+bolnika	sl31
+bolnike	sl30
+bolniki	sl32
+bolnikih	sl34
+bolnikom	sl27
+bolnikov	sl34
+bolniku	sl28
+bolnisa	ket4
+bolniski	sl13
+bolnisko	sl12
+bolnisnic	sl13
+bolnisnica	sl29
+bolnisnicah	sl13
+bolnisnice	sl20
+bolnisnici	sl21
+bolnisnico	sl20
+bolnitsa	izh4
+bolno	sr40 hr40 bs40
+bolnong	kyj4
+bolny	sk3
+bolo	sk52 pt46 gl35 es32 it28 en27 id23 ms20 an4 bm4 kap4 hrx4 huz4 io4
+bolo alimenticio	es12
+bolo bate pau	mzs3
+bolo de aniversario	pt3
+bolo de chocolate	pt12
+bolo de gengibre	pt12
+bolo de queijo	pt12
+bolo do pote	gl35
+bolo esponjoso	pt12
+bolo esponxoso	gl35
+bolo floresta negra	pt12
+bolo ingles	pt3
+bolo lunar	pt12
+bolo nata	mzs3
+bolo ya lehloa	st4
+bolobolo	so35 mg35 tft4
+bolobou	dtp4 kqr4 dtr4 mvv4 tih4
+boloci	bm4
+bolody	mg35
+bolofɛn	bm4
+bolog	ga22 pag4
+bologna	it50 ro37 de36 en32 nl31 sv31 no30 hu29 ms26 cs26 fi26 tl24 id24 is23
+bolognaise	fr26
+bolognankastike	fi12
+bologne	fr35 fur4
+bolognese	it29 pl26 fi26 en26
+bolognesekastike	fi12
+bolognesi	es26 it24
+bolohi	tft4
+boloho	su4
+boloi	st4 tft4
+boloko	ktu4 kg4 ln4
+bolokoli	bm4
+bolokot	su4
+bolokurun	bm4
+boloky	mg35
+bolokɔni	bm4
+bolol	ff4
+bololo	bni4 ln4 pcm4
+bolom	max4 tzo4 srm3
+bolombika	hu3
+bolomlujump'ej	ctu3
+bolon	es13 bbc4 emy4 oc4 yua4
+bolona	mg35 gl22 cs13 lv3
+bolonae	la35
+bolond	hu43
+bolondaa	ff4
+bolondgomba	hu12
+bolondit	hu3
+bolondito belendek	hu3
+bolondmatt	hu12
+bolondnak	hu26
+bolondok	hu29
+bolondok napja	hu12
+bolondokhaza	hu3
+bolondos	hu34
+bolondot csinal	hu3
+bolondozik	hu12
+bolonesa	es13
+bolong	id28 ms22 kyj4 trp4 pag4 xsb4
+bolongan ireng	jv4
+bolongani	bxg3 ln3
+bolongi	dua4
+bolonha	pt31 oc4
+bolonia	eu35 la35 es33 pl26 ro12
+bolonija	lt12
+bolonio	gl35
+bolonja	mt35 sr12 hr12 bs12
+bolonjedh	kw4
+bolonjezo	eo35
+bolonjo	eo35
+bolonlajun	yua4
+bolonne	pcd4
+bolontade	sc4
+bolonya	ca36
+bolonyesa	ca26
+boloq	mt35
+bolor	pt27
+boloradu	kea4
+bolori	mnc4
+bolori dosimbi	mnc4
+bolori dulin	mnc4
+bolos	id37 es33 pt28 ms25
+bolosan	ms21
+bolostru	sc4
+bolot	sah4
+bolota	pt27
+bolotangana	svs4
+boloto	mrw4
+bolotok	dtp4
+bolotu	pns4
+bolou	bol4 bdq3
+bolovan	ro33
+bolovanje	sr32 hr32 bs32
+bolp	fur4 vec4
+bolpang	grt4
+bolpapaver	nl12
+bolpe	vec4
+bolpen	tl31 id12 ceb4 bcl4
+bolpoin	id12
+bolpoint	tl12
+bolpunkto	eo35
+bolqa	ug35
+bolqar	az35
+bolqaristan	az22
+bolqon yarim oroli	uz35
+bolquer	ca28
+bolquer d'un sol us	ca3
+bolquers	ca34
+bolquet	ca26
+bolr	non4
+bolra	gl35
+bolrond	nl26
+bolrwym	cy35
+bolrwymedd	cy35
+bolrwymiad	cy35
+bols	es26
+bolsa	es46 pt46 ug35 gl35 ast4 kea4 lad4 ilo3
+bolsa aerea	es3
+bolsa de agua caliente	es12
+bolsa de aire	es12
+bolsa de ar	pt12
+bolsa de basura	es12
+bolsa de corporales	es12
+bolsa de dinero	es12
+bolsa de dormir	es12
+bolsa de estudo	pt12
+bolsa de estudos	pt12
+bolsa de gel	es12
+bolsa de hielo	es12
+bolsa de la compra	es12
+bolsa de nueva york	es12
+bolsa de pastor	pt3
+bolsa de plastico	es3
+bolsa de trabajo	es12
+bolsa de valores	pt12
+bolsa del pastor	es12
+bolsa marsupial	es12
+bolsa negra	es12
+bolsa neumatica	es3
+bolsa para frejoles	es12
+bolsa plastica	es3
+bolsas	es32 pt32
+bolsas de compras	es12
+bolscaire	ga35
+bolscaireacht	ga35
+bolscevica	it26
+bolscevico	it27
+bolscevismo	it26
+bolsch	pdt4
+bolschevikki	iu4 kl4
+bolschewik	de26
+bolschewikin	de12
+bolschewismus	de27
+bolschewist	de26
+bolschewistin	de12
+bolschewistisch	de26
+bolsear	es12
+bolseira	pt26
+bolseiro	pt31
+bolsero	es26
+bolsevic	ro21
+bolsevica	la35
+bolsevici	cs12
+bolsevicky	sk3
+bolsevicus	la35
+bolsevik	hu36 et22 az22 tr21 cs17 sk3 is3
+bolsevikai	lt15
+bolsevikas	lt3
+bolsevikki	fi13
+bolseviklik	tr3
+bolseviko	eo22
+bolseviks	lv3
+bolseviku	lt19
+bolsevism	et22 ro3
+bolsevismi	fi3
+bolsevisms	lv3
+bolsevismus	cs13
+bolsevisti	fi3
+bolseviza	ro3
+bolsevizm	az22 tr3
+bolsevizmas	lt3
+bolsevizmus	hu12 sk3
+bolsevizovat	sk3
+bolsewik	tk22
+bolsewizm	tk22
+bolshevik	sq35 uz35 vi31 en30
+bolshevizem	sq22
+bolshevizm	uz35
+bolsico	es12
+bolsillo	es43
+bolsillos	es30
+bolsiom	yaq4
+bolsiquear	es12
+bolsista	pt33 es26
+bolsistas	pt22
+bolsita	es31
+bolsita de te	es3
+bolsjak	sl3
+bolsje	da12
+bolsjevik	sv26 no26 da12
+bolsjevikisk	sv26
+bolsjevism	sv26
+bolsjevisme	no26 da12 pea4
+bolsjewiek	nl26
+bolsjewisme	nl26
+bolso	pt44 es40 rmq4 lad4 mwl4
+bolsonaro	pt35
+bolsos	pt28 es24
+bolss	ltg4
+bolstar	goh4
+bolster	en33 sv26 da12 nn4 enm4 ang4
+bolstr	non3
+bolstraberg	is3
+bolstrasky	is3
+bolsttar	se4
+bolsu	ast4 tet4
+bolsward	nl23
+bolsynn	is3
+bolszewia	pl26
+bolszewiczka	pl12
+bolszewik	pl26
+bolszewizm	pl26
+bolt	hu44 ms40 en40 da38 no36 az35 uz35 tk35 id28 nl26 es24 sv24 pt23 vi23
+bolta	uz35 ga35 is32 ro25 tl12 gd4
+bolta palatina	ro3
+boltahe	tl39 ceb4 war4
+boltaithe	nrf4
+boltaithrott	is3
+boltaitta	vot4
+boltametro	tl12
+boltann	is36
+boltanum	is34
+boltar	is23
+boltatumshuq	uz35
+boltba	hu30
+boltban	hu33
+boltcovitka bezova	cs3
+boltcovitka ucho jidasovo	cs3
+bolte	da21
+boltec	cs26
+boltecke morze	csb3
+boltedhu	sc4
+boltek	csb3
+bolti	hu39 is36 sw35
+boltilo	eo35
+boltingo	eo35
+boltinn	is33
+boltiq dengizi	uz35
+boltiv	hu3
+boltiyo	tl12
+boltja	hu24
+boltkoros	hu3
+boltkriveja	ltg3
+bolto	eo35
+boltok	hu30
+boltokban	hu27
+bolton	en36 vi28 sl26 id26 ro25 da24 hu24 no24 sv22 ms22 pt22
+boltons	ltg4
+boltos	hu31
+boltot	hu25
+boltozat	hu12
+bolts	en36 tl22 ltg4
+boltta	izh4
+bolttrancilo	eo22
+boltur	fo3
+boltut	se4
+bolu	tr35 id34 pl23 kea4 sc4 xwg3 srm3
+bolucu	tr16
+boluda	es26
+boludeces	es26
+boludencia	es12
+boludo	es40
+boludos	es25
+boluds	ltg3
+boluefni	is24
+bolugu	tr13
+boluk	tr26 tk22
+boluk porcuk	tr3
+bolum	tr42 tk22 ug22
+bolumbu	ln4
+bolumde	tr23
+bolumden	tr19
+bolume	tr19
+bolumen	eu35
+bolumler	tr19
+bolumlerde	tr17
+bolumlere	tr14
+bolumleri	tr20
+bolumlerin	tr14
+bolumlerinde	tr19
+bolumlerinden	tr13
+bolumlerini	tr15
+bolumlerinin	tr12
+bolumlu magaza	tr3
+bolumu	tr29
+bolumun	tr18
+bolumunde	tr25
+bolumundeki	tr13
+bolumunden	tr20
+bolumune	tr20
+bolumunu	tr22
+bolumunun	tr19
+bolumuyle	tr16
+bolun'guchi	ug22
+bolunebilir	tr3
+bolunen	tr20
+bolung	kqr4 trv4
+bolungarvik	is20
+bolungarvikur	is15
+bolunme	tr15
+bolunmesi	tr13
+bolunmez	tr13
+bolunmus	tr17
+boluntadi	sc4
+boluntaryo	tl38
+boluntaryong	tl27
+bolunter	ceb4
+boluntir	tl12
+bolunuv	crh3
+bolunən	az35
+boluot	tgb4
+bolur	is34
+bolurinn	is25
+bolus	la35 en26 tk22
+bolusetja	is18
+bolusetning	is19
+bolusetningu	is10
+bolushi mumkin	ug35
+bolushsizliq	ug35
+bolusmək	az35
+bolusott	is3
+boluspor	tr26
+bolustigan	cim3
+bolutu	tft4
+bolva	is19 non3
+bolvaerk	da3
+bolvana	izh4
+bolvaneagh	gv4
+bolvel	cim3
+bolverk	no26
+bolvormig	nl26
+bolvun	is22
+bolwen	cy35
+bolwerk	nl35
+bolxevic	ca35
+bolxevics	ca21
+bolxevique	gl35
+bolxevisme	ca26
+bolxevismo	gl35
+bolxevismu	ast4
+boly	hu12
+bolyai	ro30 hu28
+bolyf	af35
+bolygo	hu31
+bolygoideg	hu3
+bolygoja	hu11
+bolygok	hu14
+bolygon	hu18
+bolygonk	hu11
+bolygora	hu12
+bolygorendszer	hu3
+bolygot	hu14
+bolygotuz	hu3
+bolyh	hu12
+bolyhos	hu32
+bolyhossag	hu3
+bolyong	hu12
+bolyum	tl33
+bolz	nds4
+bolzano	it31
+bolzen	de33
+bolzenschneider	de26
+bolzone	it26
+bolɔzi	ln4
+bolən	az35
+bolɛngɛ	ln4
+bolʹniccu	olo4
+bolʹnittso	vot4
+drk	de27
+fuj	cs40 pl36 hu29 lv24 sr12 hr12 bs12 za4
+fuja	sw35 pt23
+fujairah	es26 it26 nl26 sv26 ca26 pms4
+fujajro	eo22
+fujarka	pl26
+fujavica	sk12
+fujavice	cs26
+fujeri	rmy4
+fuji	et35 en32 ja31 fr30 fi29 id28 sv28 vi24 ms24 nl22 ca22 da12 kea4 lu4
+fuji fjellet	nn3
+fuji monto	eo22
+fuji vuori	fi3
+fujian	pl28 fr26 sv26 en26 id12
+fujibaka	ja12
+fujimori	es35 pt29 tl12
+fujio	eo22
+fujion	lld4
+fujiri	scn3
+fujisan	de12
+fujitina	scn4
+fujitsu	de27 en26
+fujiwara	ms25
+fujiyama	fr26 de26 it26
+fujo	sw35
+fujoshi	fr26 pt26
+fujt	hu13
+fujtaro	hu3
+fujtat	hu3
+fujtato	hu3
+fujul	dyo4
+fujuta	scn4
+fyɛfyɛ	bm4
+ha7	lac4
+ha7av	tzo4
+ha7m	blc4
+hxi	ii4
+hxi ci	ii4
+hxi fu nyuo ti	ii4
+hxi go	ii4
+hxi jit	ii4
+hxi jox	ii4
+hxi mgex	ii4
+hxi mgo vut na	ii4
+hxi mu	ii4
+hxi ndot	ii4
+hxi nyi	ii4
+hxi po	ii4
+hxi py	ii4
+hxi qu	ii4
+hxi sit	ii4
+hxi sy	ii4
+hxi yi	ii4
+hxi yip	ii4
+hxi zhet	ii4
+hxi zy	ii4
+hxie	ii4
+hxie ap sa	ii4
+hxie ap yyp	ii4
+hxie ggut ci	ii4
+hxie guo	ii4
+hxie jjuo	ii4
+hxie jjup bbip	ii4
+hxie kat	ii4
+hxie lup	ii4
+hxie mat kat	ii4
+hxie mat nbop	ii4
+hxie mat pur	ii4
+hxie mat py	ii4
+hxie mgat	ii4
+hxie mgat hxop	ii4
+hxie na	ii4
+hxie nbut	ii4
+hxie ndot	ii4
+hxie nep ndit	ii4
+hxie nze nyuo tuo	ii4
+hxie nzie w	ii4
+hxie qyt	ii4
+hxie sa	ii4
+hxie sa zix	ii4
+hxie sha	ii4
+hxie syt	ii4
+hxie vur	ii4
+hxie yyp	ii4
+hxie zut	ii4
+hxie zyr	ii4
+hxie zyt	ii4
+hxiep kuo	ii4
+hxiet	ii4
+hxiet ggur	ii4
+hxiet guop	ii4
+hxiex die	ii4
+hxip	ii4
+hxip bbur	ii4
+hxip bot qip	ii4
+hxip cyt	ii4
+hxip ke zix	ii4
+hxip mgep	ii4
+hxip pie	ii4
+hxip tie	ii4
+hxit	ii4
+hxit dde yu	ii4
+hxit jjo	ii4
+hxit jjop	ii4
+hxit mgot	ii4
+hxix da	ii4
+hxix die	ii4
+hxix ho	ii4
+hxix hxi	ii4
+hxix hxi mu	ii4
+hxix ke vop nzi	ii4
+hxix lo	ii4
+hxix lur	ii4
+hxix ne	ii4
+kew	ku35 en30 ms26 txg4
+kewa	yo22 mi4
+kewaa	yo22
+kewai	mi3
+kewajaran	ms23
+kewajiban	id45 ms38
+kewajibannya	id24
+kewajipan	ms29
+kewal	grt4
+kewalahan	id36
+kewan	jv4 arn4
+kewan mawa ros rosan	jv3
+kewandin	ku35
+kewangan	ms45
+kewanitaan	ms22 id22
+kewar	kw4
+kewarasan	ms26
+kewargaan	id12
+kewarganegaraan	id40 ms35
+kewarghlen	kw4
+kewartawanan	ms34 id12
+kewashii	ja12
+kewaskitaan	id12
+kewaspadaan	id35
+kewatasan	pam4
+kewawasan	id12
+kewcik	ckb3
+kewe	kiu4 yol4
+keweintsapai	wau4
+kewel	wo3
+kewel gi	wo3
+kewelik	pon4
+kewen	arn4
+kewenangan	id42 ms21
+kewenangannya	id22
+keweng	kne4
+kewer	kw4
+kewerder	kw4
+kewere	ku35
+keweronieth	kw4
+kewewen	pot3
+kewha	mi4
+kewirausahaan	id37
+kewiye	txb4
+kewkba	mt35
+kewkba fegga	mt22
+kewkurd	ku35
+kewn	ku35 mt35
+kewni	kw4
+kewo	mnk4
+keworra	kw4
+kewosi	sce4
+kewr	txg4
+kewsel	kw4
+kewst ig	ce3
+kewten	zza4
+kewuh	yim3
+kewuhnu	yim4
+kewujudan	ms35
+kewujudannya	ms27
+kewun	arn3
+kewvh	arn4
+kewwes	mt35
+ni·s	mez4
+ni·w	mez4
+oku	tr38 yo35 ig35 xh35 ms31 pl30 sk30 cs29 ja26 id25 tkl4 mi3 abi3
+oku class 17	ttj4
+oku eniyan	yo22
+oku mmuo	ig22
+okuani	ak4
+okubanza	ttj4
+okubatiza	lg4
+okubi	ja12
+okubo	ms21
+okubo toshimichi	de3
+okubukai	ja12
+okubuuza	lg4
+okubwatuka	lg4
+okucita	umb4
+okudajada	mch3
+okudla okufile	zu35
+okudu	yo35 tr32
+okudugu	tr17
+okudugum	tr18
+okudugunu	tr14
+okuduk	tr26
+okuduktan	tr28
+okudum	tr36
+okudun	tr26
+okudunuz	tr26
+okufumba	lg4
+okugaki	ja12
+okugui	dtp4
+okugulu	lg4
+okuguru	ttj4
+okuhukai	ja12
+okuidada	luq3
+okuilin	azz4
+okuiya	hz4
+okujja	lg4
+okujjako	lg4
+okujola	kj4
+okuju	ttj4
+okuju class 15	ttj4
+okujwayelekile	zu35
+okuka	hr12
+okukaaba	lg4
+okuko	ig35
+okukola	lg4
+okukomerera	lg4
+okukookoonya	lg4
+okukoowa	lg4
+okul	tr53 fo3
+okul bahcesi	tr3
+okul cantasi	tr3
+okul muduru	tr3
+okul otobusu	tr3
+okul servisi	tr12
+okul uniformasi	tr3
+okula	tr40
+okulaari	fi26
+okulaaza	lg4
+okulamaga	lg4
+okulambula	lg4
+okulamusa	lg4
+okular	de26 pl26 sv26 cs13 sk3
+okularach	pl24
+okularbesiktiga	sv3
+okularnik	pl26
+okularow	pl15
+okulary	pl43
+okulary do czytania	pl12
+okulary do plywania	pl3
+okulary korekcyjne	pl12
+okulary ochronne	pl12
+okulary plywackie	pl3
+okulary przeciwsloneczne	pl3
+okulary sloneczne	pl3
+okulda	tr38
+okuldaki	tr30
+okuldan	tr36
+okule	yo35 nov4
+okuler	tr3
+okuleyfi	is3
+okulfrapa	eo35
+okulglobo	eo35
+okulharo	eo35
+okuliare	sk46
+okuliarmi	sk26
+okuliarnik	sk12
+okulilongisa	umb4
+okulimba	lg4
+okulinda	lg4
+okulist	de12
+okulista	pl29
+okulistika	sl3
+okulistin	de12
+okulistka	pl26
+okulistyka	pl26
+okuljeti	eo22
+okuljos	is3
+okulklapo	eo35
+okulkovro	eo35
+okulkuracado	eo35
+okullar	tr35
+okullara	tr30
+okullarda	tr33
+okullari	tr21
+okullarin	tr19
+okullarina	tr13
+okullarinda	tr16
+okullarinin	tr12
+okulo	eo35 io4
+okulo po okulo e dento po dento	io4
+okulon pro okulo	eo35
+okulon pro okulo, denton pro dento	eo35
+okulonda	lg4
+okulongoosa	lg4
+okuloota	lg4
+okulranda sminko	eo22
+okulsigni	eo35
+okulsminko	eo22
+okulta	eo35 io4
+okultism	et35
+okultisme	id12
+okultismo	eo35
+okultismus	cs26
+okultizam	sr12 hr12 bs12
+okultizm	tr3
+okultizmas	lt12
+okultizmi	sq35
+okultizmus	sk12
+okultyzm	pl26
+okulu	tr40
+okulumuz	tr27
+okulun	tr36
+okuluna	tr31
+okulunda	tr30
+okulundan	tr26
+okulunu	tr28
+okulunun	tr26
+okulvitro	eo35
+okulvitroj	eo35
+okulya	lg4
+okulya emmere	lg4
+okuma	tr47 eo35
+okuma yazma	tr12
+okumadan	tr26
+okumadim	tr13
+okumadur	is24
+okumak	tr46
+okumalar	tr27
+okumanin	tr12
+okumanya	nyo4
+okumasi	tr15
+okumaya	tr33
+okumayi	tr19
+okumenikus	hu11
+okumenischen	de10
+okumenn	is15
+okumi	ja12
+okumiselwe khon	zu35
+okumus	tr28
+okumustum	tr14
+okun	yo35 sk3
+okun alafia	yo22
+okun apa ariwa	yo22
+okun arabia	yo22
+okun arktiki	yo22
+okun atlantiki	yo22
+okun dudu	yo22
+okun ile	yo22
+okun india	yo22
+okun mediterani	yo22
+okun omi iyo	yo22
+okun pupa	yo22
+okuna	car4
+okunabilir	tr34
+okunacak	tr25
+okunakli	tr3
+okunaksiz	tr3
+okunan	tr30
+okundu	tr27 luy4
+okunfa	yo35
+okunkun	yo35
+okunmak	tr12
+okunmasi	tr14
+okunnig	sv36
+okunniga	sv26
+okunnighet	sv34
+okunnighet ar salighet	sv3
+okunnur	is18
+okunrin	yo35
+okunskap	sv39
+okunu	ak4 mch3
+okunur	tr31
+okunus	tr3
+okunusu	tr13
+okunuyor	tr26
+okunyonnyoka	lg4
+okunywa	lg4
+okup	pl30
+okupa	pap3
+okupa'en	car3
+okupa'entoima	car4
+okupace	cs40
+okupaci	cs30
+okupacia	sk19
+okupacie	sk13
+okupacija	lt39 sr39 hr39 bs39 sl33 lv21
+okupacijai	lt26
+okupacijas	lv24
+okupacije	sl26
+okupacijo	sl27
+okupacijos	lt35
+okupaciju	lv17
+okupacines	lt14
+okupacio	eo35
+okupacion	sq35
+okupacja	pl35
+okupacji	pl32
+okupacni	cs12
+okupado	tl31 io4
+okupaen	car3
+okupaen toima	car3
+okupant	et35 pl28 cs26 sk12
+okupantas	lt12
+okupante	tl12 ceb4
+okupantka	pl12
+okupanto	io4
+okupants	lv12
+okupar	ceb4
+okupasion	lad4
+okupasyon	tl12
+okupat sa	sk3
+okupata	eo35 io4
+okupator	sq35 sr34 hr34 bs34 sl33
+okupatorju	sl26
+okupatorka	sl12
+okupatsioon	et35
+okupavus	lt26
+okupero	io4
+okuphinki	zu35
+okupi	eo35
+okupiti	sr37 hr37 bs37
+okupljanje	sr40 hr40 bs40
+okupljati	sr32 hr32 bs32
+okupo	eo35
+okupowac	pl13
+okuprof	is3
+okupuotoje	lt26
+okupuotos	lt26
+okur	tr33 is32 fo4
+okurama	hz4
+okureru	ja12
+okuri	ja12
+okuribito	ja12
+okurime	ja12
+okurimono	ja12
+okurina	ja12
+okurka	cs30
+okurka nakladacka	cs3
+okurken	tr33
+okurky	cs26
+okurmek	crh3
+okurteis	is3
+okuru	ja12
+okurum	tr28
+okuryazar	tr12
+okuryazarlik	tr18
+okus	sl47 sr35 hr35 bs35
+okusa	sl31
+okusaba	lg4
+okusabukhwebezane	zu35
+okusanhlamvu	zu35
+okusen	sl36
+okusie	ak4
+okusimuula	lg4
+okusiti	hr12
+okuskirteini	is25
+okuskoli	is3
+okusna	sl27
+okusne	sl25
+okusni	sr12 hr12 bs12
+okusno	sl29
+okusom	sl27
+okussa omukka	lg4
+okusu	sl28
+okusuru	ja12
+okuta	yo22 bin4
+okuta yinyin	yo22
+okutaeki	is26
+okutaekja	is12
+okutambula	lg4
+okutandiika	lg4
+okute	ja12
+okuteela	lg4
+okutegeera	lg4
+okutobala	ny4 tum4
+okutonnya	lg4
+okutu	yo35 ttj4
+okutwala	lg4
+okutwi	hz4 cwa4
+okuvandja	umb4
+okuvlig	sv26
+okuw kitaby	tk35
+okuwandiika	lg4
+okuwayiriza	lg4
+okuwcy	tk22
+okuxinu	ote3
+okuyabilir	tr26
+okuyacagim	tr12
+okuyacak	tr28
+okuyan	tr35
+okuyarak	tr28
+okuyimba	lg4
+okuyor	tr32
+okuyorsun	tr26
+okuyorum	tr32
+okuyoruz	tr26
+okuyucu	tr39
+okuyun	tr32
+okuyunca	tr28
+okuyunuz	tr25
+okuyup	tr32
+okuz	tr26 az22 tk22 crh3 gag3
+okuz doyuscusu	az22
+okuz doyusu	az22
+okuz gibi bakmak	tr3
+okuzb	sl18
+okuzba	sl27
+okuzbe	sl22
+okuzbi	sl13
+okuzbo	sl18
+okuzenih	sl15
+okuzenje	sl3
+okuzgozu	tr3
+okuzimba	lg4
+okuziti	sl3
+okuzun trene baktigi gibi bakmak	tr3
+qnt	egy4
+qəv	tly4
+qəvcərəz	tly4
+qəvencə	tly4
+qəvizə	tly4
+qəvə	aii4
+riχ	bdk4 kry4
+sqsa	shi4
+utr	dhv4
+utra	hu21 ast4
+utra kel	hu3
+utra mare	swb4
+utracet	cs24
+utracic zycie	pl3
+utracie	pl25
+utracivy	cs3
+utracjusz	pl26
+utracjuszka	pl12
+utradere	no26 nn4
+utraderingskultur	sv12
+utraettelig	da3
+utrakning	sv17
+utrangere	nn4
+utrantu	scn4
+utrapienie	pl26
+utrapieniec	pl12
+utras	is15
+utrata	pl41 cs13
+utrata wlosow	pl3
+utrate	pl16
+utrati	cs13
+utratil	cs25
+utratit	cs38
+utratta	sv10
+utraty	pl31
+utravalo	hu3
+utraw	tt4
+utrawa	zdj4
+utrdba	sl36
+utrdbe	sl26
+utrdbo	sl27
+utrdil	sl25
+utrdili	sl26
+utrditi	sl25
+utre	ast4 duf4
+utrech	es26 li4
+utrecht	nl51 de33 fr32 ca30 it30 en30 es27 pt26 pl26 fi26 is24 nds4 dum4 pcd4
+utrechtas	lt12
+utrechts	nl22
+utrechtse	nl30
+utrect	frp3
+utreda	sv32
+utredare	sv38
+utredaren	sv22
+utredas	sv25
+utrede	no28
+utreder	sv29
+utredet	no23
+utredning	sv35 no30
+utredningar	sv30
+utredningen	sv33 no22
+utredninger	no22
+utreds	sv25
+utregning	no22
+utreht	az35 vep4
+utrehta	lv12
+utrehto	eo22
+utrei	li4
+utreikning	is11
+utreikninga	is15
+utreikningar	is11
+utreikningum	is13
+utreikningur	is20
+utrenskning	no26
+utrensning	sv28
+utreque	pt26
+utrett	sv23
+utrette	no22
+utrettelig	no29
+utrettet	no22
+utrext	az35 uz35
+utrhnout	cs30
+utria mro	zdj4
+utria ndziani	swb4 zdj4
+utriculaire	fr26
+utriculus	la35
+utriet	sk20
+utrikes	sv39
+utrikes arende	sv3
+utrikesdepartement	sv26
+utrikesdepartementet	sv23
+utrikesfodda	sv9
+utrikeshandel	sv26
+utrikesminister	sv39
+utrikesministerium	sv26
+utrikesministern	sv23
+utrikespolitik	sv36
+utrikespolitiska	sv21
+utrinek	sl32
+utringning	no26
+utrinidad na tobago	mgh4
+utrip	sl43
+utripa	sl29
+utrir	arn3
+utris	ltg3
+utrit	cs14
+utrium	et22
+utrjevanje	sl26
+utrnuo	sr12 hr12 bs12
+utrnuti	hr12 bs12
+utro	no41 da41 swb4
+utro class 11	swb4
+utroba	sr32 hr32 bs32 cs3 sk3
+utroby	cs13
+utrol	hu17
+utrolig	no54 da46
+utrolige	no31 da28
+utroligt	da39
+utrona	sv18
+utroop	pdt4
+utroopa	pdt4
+utrop	sv31 no28
+utropa	sv29
+utropande	sv26
+utropstecken	sv31
+utropstegn	no27
+utropt	no24
+utroskab	da37
+utroskap	no39
+utrota	sv36
+utrotad	sv29
+utrotas	sv23
+utrotning	sv32
+utrotningslager	sv13
+utrottelig	no3
+utrpel	sk29 sl28 cs17
+utrpela	sk26 sl25 cs14
+utrpeli	sk27 sl25
+utrpeni	cs31
+utrpenia	sk30
+utrpenie	sk42
+utru	nn4 pov4
+utrudnia	pl29
+utrudniac	pl21
+utrudnic	pl19
+utrudnienia	pl26
+utrudnienie	pl27
+utrufentun	arn3
+utrujen	sl38
+utrujena	sl27
+utrujeni	sl30
+utrujenost	sl40
+utrujenosti	sl27
+utruleg	nn4
+utrulig	no28 nn4
+utrulivu	zdj4
+utruliza	zdj4
+utrullning	sv26
+utrum	la35 de26 sv26 da12 arn4
+utrumnam	la35
+utrunaqun	arn3
+utrupe	lv3
+utrusta	sv29
+utrustad	sv25
+utrustade	sv26
+utrustande	sv26
+utruste	no27
+utrustet	no22
+utrustning	sv44
+utrustningen	sv28
+utrwalac	pl13
+utrwalanie zywnosci	pl3
+utrwalic	pl13
+utryckning	sv29
+utrydde	no38
+utryddelse	no22
+utryddelsesleir	no26
+utryddet	no28
+utrydding	nn4
+utryddingsleir	nn4
+utryg	da25
+utrygg	no24
+utrygge	no21
+utryghed	da26
+utrykk	no21
+utrykning	no20
+utryma	is18
+utrymingarbudir	is3
+utrymingarhaettu	is14
+utrymingu	is12
+utrymma	sv27
+utrymme	sv45
+utrymmen	sv25
+utrymmet	sv25
+utrymning	sv28
+utrymt	is12
+utrzek	cs13
+utrzyma	pl28
+utrzymac	pl33
+utrzymac sie	pl3
+utrzymanek	pl12
+utrzymania	pl34
+utrzymanie	pl44
+utrzymanie alkierzowe	pl12
+utrzymaniem	pl24
+utrzymaniu	pl28
+utrzymanka	pl26
+utrzymuja	pl15
+utrzymuje	pl33
+utrzymywac	pl26
+utrzymywac sie	pl3
+utrzymywal	pl15
+utrzymywania	pl26
+utrzymywanie	pl28
+utrzymywanie pokoju	pl12
+vff	vi25
+xie	en29 fr23 id23 ii4
+xie die	ii4
+xie gule	zai4
+xiec	vi24
+xiegħeb	mt35
+xiegħel	mt35
+xieira	gl35
+xieiro	gl35
+xiel	mt35
+xiem	vi25
+xiem la	vi3
+xiem riep	vi3
+xien	vi24 tyz3
+xien nuong thit	vi3
+xieng	vi20 mtq3
+xieng xich	vi3
+xiep	ii4
+xiet	vi22 ii4
+xieu	vi3
+xieu long	vi3
+xiex	mt35
+xɔgbonu	guw4
+ǀq'an	nmn4
+ǀq'au	huc4
+ǀq'i	huc4
+ǃ'oa	nmn4
+əɲəkə	orh4
+ɲɕo₁₃	bwn4
+ɲɕo₃₁	pha4 bwn4
+ʁeʁe r	agx4
+γκαγκαριν	el12
+γκαζι	el40
+γκαζοζα	el12
+γκαζον	el36
+γκαι	el25
+γκαιντα	el12
+γκαιτε	el32
+γκαιτεανικος	el12
+γκαλαπαγκος	el12
+γκαλερι	el40
+γκαμα	el27
+γκαμπαρντινα	el12
+γκαμπια	el12
+γκαμπον	el31
+γκαμπορονε	el12
+γκαμπριελ	el28
+γκανα	el12
+γκανγκναμ	el12
+γκανγκστερ	el24
+γκαντεμης	el12
+γκαντι	el36
+γκαραζ	el37
+γκαρι	el28
+γκαριζω	el12
+γκαρντ	el26
+γκαρνταρομπα	el33
+γκαρντενμπεργκερ	el12
+γκαρσια	el28
+γκασμα	el12
+γκατζετ	el12
+γκατινο	el12
+γκαφα	el33
+γκαφα f σφαλμα	el12
+ϫⲡⲟ	cop4
+афәт	tt4
+ахілесава пята	be35
+ахілл	uk26
+ахіллес	uk26
+ахіллесова п'ята	uk12
+ахіллове сухожилля	uk12
+ақгүл	kk35
+гүн	tk35 mn35 xal4
+гүн системасы	tk35
+гүн ухаан	mn35 bxr4
+гүндогар	tk35
+гүнж	mn35
+гүнжид	mn35
+гүнжэд	bua4
+гүнзгии	mn35
+гүнорта океаны	tk35
+гүнорта полюс	tk35
+ивлаӽ	itl4
+ивлеев	ru12
+кек	kk35 ky35 krc4 kum4 lez4 mrj4
+кеке	av4
+кекек	kk35
+кекечтенүү	ky35
+кекештенуl	kk35
+кекештік	kk35
+кекиртек	ky35
+кеклик	bg12
+кекс	tg35 mn35 be35 ru32 uk32 mk26 bg26 sr12 cv4 rsk4 tt4
+кекси	uk29
+кекшіл	kk35
+кекээр	ky35
+кекюрек	krc4 kum4
+має	uk50
+маємо	uk42
+маєстатичнии	uk12
+маєте	uk38
+маєтки	uk26
+маєтку	uk28
+маєтність	uk26
+маєток	uk40 rsk4
+мається	uk28
+маєш	uk36
+оли	tg35 neg4
+олив	mn35 ady4
+олива	ru26 uk26 ce4 inh4 lfn4 tyv4
+оливер	ru38 mk35 sr12
+оливера	mk24
+оливие	bg23
+оливиин тос	mn35
+оливин	kk35 ky35 ru26 ba4
+оливия	bg36 ru34
+оливија	mk25 sr12
+оливка	ru26 uk26
+оливкова олія	uk12
+оливковая ветвь	ru12
+оливковое масло	ru12
+оливковыи	ru26
+оливковыи сомик	ru12
+оливър	bg40
+оливье	ru38
+олигарси	bg25
+олигарх	kk35 ky35 tg35 ru33 mk26 ro12 sr12 bg12
+олигархия	kk35 ky35 tg35 ru26 bg12
+олигархија	mk26 sr12
+олигархов	ru25
+олигомер	kk35 ky35 ru12 bg12
+олигопол	sr12 bg12 mk12
+олигополи	mn35
+олигополия	kk35 ky35 ru26
+олигосахарид	kk35
+олигофрения	ru26
+олим	tg35 atv4
+олимниг	atv4
+олимп	bg35 ru35 mk32
+олимп ваииисем	cv4
+олимпиад	ru26
+олимпиада	bg41 ru40 kk35 ky35 tg35
+олимпиада оиындары	kk35
+олимпиада оюндары	ky35
+олимпиадата	bg31
+олимпиаде	ru32
+олимпиади	bg23
+олимпиаду	ru28
+олимпиады	ru34
+олимпиика	ru26
+олимпиин ловзарш	ce4
+олимпиин наадам	mn35
+олимпииская	ru27
+олимпииски	bg35
+олимпииски игри	bg12
+олимпииские	ru33
+олимпииские игры	ru12
+олимпииские кольца	ru12
+олимпиискии	ru42
+олимпиискии лук	ru12
+олимпииским	ru27
+олимпииските	bg32
+олимпииских	ru37
+олимпииския	bg23
+олимпииского	ru30
+олимпиискои	ru29
+олимпииском	ru26
+олимпиискую	ru26
+олимпик	bg25
+олимписки	mk34
+олимписки игри	mk12
+олимпискиот	mk28
+олимписките	mk34
+олимпиското	mk22
+олимпия	ru30 bg23
+олимпия оонньуулара	sah4
+олимпия уеннары	tt4
+олимпия уиындары	ba4
+олимпияда оиындары	kk35
+олимпија	mk23
+олимпијада	mk41 sr12
+олимпијадата	mk29
+олимпијске игре	sr12
+олимпијски	sr12
+олингито	ru12 sr12
+олинго	mk12
+олиндьа	eve4
+олинклузив	bg12
+олио	bg42 lfn4
+олисея	bg12
+олифэ	kbd4
+олица	mrj4
+олицетворение	mk35 bg34 ru31
+олицетвори	mk26
+олицетворить	ru12
+олицетворява	bg23
+олицетворявам	bg12
+олицетворять	ru26
+олињао	sr12
+олиҳа	tg35
+олиҷаноб	tg35
+пыӆькэи чушшк	sjd4
+роз	tg35 ru29 uk27 ady4
+роз'яснення	uk38
+роз'яснити	uk26
+роз'яснювати	uk26
+роз'єднании	uk26
+роз'єднання	uk27
+роз'єм	uk32
+роза	bg43 ru42 mk40 uk36 kk35 ky35 av4 ba4 ce4 cv4 mhr4 eve4 evn4 inh4
+розарии	ru26
+розариум	bg12
+розаріи	uk26
+розата	bg26
+розбавити	uk26
+розбавляти	uk26
+розбагатіти	uk27
+розберемося	uk25
+розбестити	uk12
+розбещении	uk26
+розбещення	uk26
+розбещування	uk12
+розбещувати	uk26
+розбив	uk29
+розбивати	uk28
+розбиватися	uk26
+розбився	uk27
+розбили	uk28
+розбиральна дошка	uk12
+розбирати	uk33
+розбиратися	uk26
+розбиратися в	uk12
+розбите серце	uk12
+розбити	uk37
+розбитися	uk26
+розбиті	uk27
+розблокувати	uk31
+розбомбити	uk26
+розбуджувати	uk12
+розбудити	uk34
+розбіжності	uk28
+розбіжність	uk28
+розбіиник	uk30
+розбіиниця	uk26
+розбір	uk26
+розв'язання	uk38
+розв'язати	uk36
+розв'язка	uk32
+розв'язувати	uk27
+розваг	uk30
+розвага	uk33
+розваги	uk31
+розважальнии	uk34
+розважати	uk30
+розважити	uk28
+розвалении	uk26
+розвалина	uk12
+розвалини	uk26
+розвалити	uk33
+розвалитися	uk26
+розвалювати	uk12
+розвалюватися	uk26
+розвалюватити	uk12
+розвантаження	uk25
+розведена	uk26
+розведении	uk26
+розведення	uk30
+розвернути	uk26
+розвертати	uk26
+розвести	uk34
+розвести руками	uk12
+розвестися	uk26
+розвешельовац	rsk4
+розвешеліц	rsk4
+розвивати	uk40
+розвиватися	uk39
+розвивац	rsk4
+розвиваються	uk29
+розвиває	uk26
+розвивається	uk33
+розвилка	uk26
+розвинена	uk27
+розвинена краіна	uk12
+розвинении	uk32
+розвинених	uk28
+розвинути	uk35
+розвинутии	uk26
+розвинутися	uk27
+розвита жем	rsk4
+розвити	uk26 rsk4
+розвитком	uk31
+розвитку	uk43
+розвиток	uk50
+розвиц	rsk4
+розвод	rsk4
+розводити	uk35
+розводити руками	uk12
+розводитися	uk12
+розводять	uk25
+розвои	rsk4
+розвід	uk26
+розвідати	uk26
+розвіддані	uk26
+розвідка	uk39
+розвідки	uk35
+розвідку	uk28
+розвідник	uk36
+розвідники	uk26
+розвідниця	uk26
+розвідувальних	uk25
+розвідувального	uk24
+розвідувати	uk26
+розвідувач	uk12
+розвідувачка	uk12
+розвінчати	uk26
+розвінчувати	uk12
+розвітак	be35
+розвіювати	uk26
+розвіяти	uk28
+розвіятися	uk26
+розга	ru26 cu4
+розгадувати	uk26
+розгалуження	uk28
+розганяти	uk33
+розгардіяш	uk26
+розгварка	rsk4
+розгляд	uk46
+розглядав	uk27
+розглядали	uk27
+розглядати	uk44
+розглядатися	uk26
+розглядають	uk29
+розглядаються	uk26
+розглядає	uk32
+розглядається	uk30
+розгляду	uk36
+розгляді	uk27
+розгляне	uk24
+розглянемо	uk26
+розглянути	uk31
+розгнуздании	uk12
+розговор	uk12 rue4
+розголосити	uk26
+розголосу	uk25
+розголошувати	uk32
+розгону	uk26
+розгорнути	uk33
+розгорнутися	uk26
+розгортання	uk37
+розгортати	uk28
+розгортатися	uk26
+розгортається	uk25
+розграбовувати	uk12
+розграбувати	uk26
+розгромили	uk25
+розгромити	uk26
+розгромлювати	uk12
+розгублении	uk26
+розгін	uk24
+роздавати	uk34
+роздати	uk30
+роздвоювати	uk12
+роздвоєнии	uk26
+роздвоіти	uk12
+роздерти	uk26
+роздоріжжя	uk26
+роздратовании	uk27
+роздратовувати	uk12
+роздратувати	uk26
+роздрук	uk26
+роздріб	uk32
+роздрібноі	uk25
+роздум	be35
+роздумати	uk12
+роздуми	uk28
+роздумувати	uk26
+роздумів	uk26
+роздягальня	uk26
+роздягати	uk26
+роздягатися	uk26
+роздягнути	uk26
+роздягнутися	uk26
+роздягти	uk26
+роздягтися	uk26
+розділ	uk45
+розділення	uk37
+розділення відходів	uk12
+розділи	uk27
+розділити	uk30
+розділовии знак	uk12
+розділу	uk30
+роздільність	uk26
+розділяти	uk34
+розділяє	uk25
+розділі	uk28
+розділів	uk26
+розе	ru32 mk30 sr12
+розе вино	sr12 mk12
+розева	mk24
+розевата	mk22
+розеви	mk23
+розенко	uk25
+розета	mk23
+розетка	kk35 ky35 tg35 mn35 uk30 ru28 bg12
+розетки	uk25
+розетски камък	bg12
+розеттскии камень	ru12
+роззброєння	uk35
+рози	tg35 bg32 mk29 uk25
+розите	bg26 mk26
+розкаже	uk25
+розкажи	uk31
+розкажу	uk27
+розкажуть	uk27
+розкажіть	uk32
+розказ	uk26
+розказав	uk28
+розказати	uk40
+розказували	uk25
+розказувати	uk39
+розказують	uk27
+розказує	uk28
+розкаяння	uk26
+розквартирування	uk26
+розквіт	uk35
+розквітати	uk26
+розквітнути	uk26
+розквіту	uk27
+розклад	uk42
+розкладання	uk32
+розкладати	uk26
+розкладатися	uk26
+розкладачка	uk26
+розкладнии диван ліжко	uk12
+розкладом	uk26
+розкладу	uk26
+розкласти	uk31
+розкластися	uk12
+розкол	uk37
+розколу	uk28
+розколювати	uk26
+розкопати	uk26
+розкопки	uk25
+розкопок	uk26
+розкопувати	uk26
+розкошування	uk12
+розкошувати	uk12
+розкрадання	uk30
+розкрив	uk26
+розкривати	uk34
+розкриває	uk26
+розкрити	uk38
+розкритиковувати	uk12
+розкритикував	uk25
+розкритикувати	uk26
+розкриття	uk39
+розкришити	uk12
+розкришитися	uk12
+розкришувати	uk12
+розкришуватися	uk12
+розкіш	uk34
+розкішнии	uk35
+розлагатися	uk12
+розлад	uk34
+розлад аутистичного спектру	uk12
+розлад дефіциту уваги та гіперактивності	uk12
+розлад особистості	uk12
+розлад харчовоі поведінки	uk12
+розлади	uk25
+розламании	uk26
+розламати	uk26
+розлетітися	uk12
+розлив	uk32
+розливати	uk26
+розлити	uk26
+розлогии	uk26
+розложитися	uk12
+розлука	uk27
+розлучати	uk26
+розлучатися	uk28
+розлучена	uk27
+розлучении	uk26
+розлучення	uk41
+розлучилися	uk24
+розлучити	uk26
+розлучитися	uk32
+розлюднення	uk12
+розлюднити	uk12
+розлюднювати	uk12
+розлютитися	uk12
+розлютованість	uk12
+розлютовувати	uk12
+розлючении	uk33
+розлітатися	uk26
+розм'якати	uk12
+розм'якшити	uk26
+розм'якшитися	uk12
+розм'якшувати	uk12
+розм'якшуватися	uk12
+розмагнітити	uk12
+розмагнічувати	uk12
+розмарин	ru28 uk26 bg12
+розмаринґ	rsk4
+розмария	rsk4
+розмародерити	uk12
+розмахувати	uk26
+розмежування	uk33
+розмивати	uk26
+розминка	uk26
+розмити	uk26
+розмитии	uk26
+розмитнення	uk26
+розмноження	uk38
+розмножити	uk26
+розмножитися	uk12
+розмножиц	rsk4
+розмножовац	rsk4
+розмножувати	uk26
+розмножуватися	uk31
+розмов	uk31
+розмова	uk44
+розмови	uk37
+розмовити	uk12
+розмовляв	uk28
+розмовляли	uk29
+розмовляти	uk45
+розмовляю	uk30
+розмовляють	uk30
+розмовляє	uk31
+розмовнии	uk26
+розмову	uk34
+розмові	uk29
+розморожувати	uk12
+розморозити	uk26
+розмін	uk26
+розміновування	uk12
+розміновувати	uk26
+розмінування	uk33
+розмінувати	uk26
+розмір	uk48
+розмірами	uk28
+розмірах	uk26
+розміри	uk32
+розмірковувати	uk26
+розміркувати	uk12
+розміром	uk34
+розміру	uk34
+розмірі	uk36
+розмірів	uk31
+розмістив	uk25
+розмістили	uk27
+розмістити	uk38
+розміститися	uk26
+розмітити	uk26
+розмітка	uk26
+розмічати	uk12
+розмішати	uk26
+розмішувати	uk12
+розміщати	uk26
+розміщатися	uk26
+розміщена	uk27
+розміщении	uk26
+розміщення	uk44
+розміщено	uk29
+розміщені	uk30
+розміщувати	uk34
+розміщуватися	uk26
+розміщується	uk25
+розница	ru28
+розничная продажа	ru12
+розничная торговля	ru12
+розничная цена	ru12
+розничнои	ru27
+розничныи	ru30
+розничныи торговец	ru12
+розносити	uk26
+розношувач	uk12
+розны	be35
+розніжувати	uk12
+розніца	be35
+розо	ru26 uk26 mk26
+розов	bg40 mk24
+розов цвят	bg12
+розова	mk38 bg27
+розова ябълка	bg12
+розовата	bg25
+розовая гималаиская соль	ru12
+розовая чаика	ru12
+розови	bg28 mk23
+розово	bg39 mk24
+розово вино	bg12
+розово фламинго	bg12 mk12
+розовое вино	ru12
+розовощекии	ru12
+розовые	ru27
+розовые очки	ru12
+розовыи	ru38
+розовыи какаду	ru12
+розовыи скворец	ru12
+розовыи фламинго	ru12
+розорити	uk26
+розоряти	uk26
+розп'яття	uk31
+розпад	uk28
+розпадатися	uk26
+розпаду	uk29
+розпакування	uk26
+розпал	uk35
+розпалити	uk27
+розпалювати	uk26
+розпалюватися	uk12
+розпастися	uk26
+розпач	uk32
+розпачливии	uk12
+розпещении	uk26
+розпещувати	uk12
+розпинати	uk12
+розпис	uk28
+розписка	uk26
+розпису	uk28
+розписувати	uk26
+розпитати	uk29
+розпитувати	uk27
+розплавити	uk26
+розплавлення	uk26
+розплавляти	uk12
+розплановувати	uk12
+розпланувати	uk26
+розплата	uk26
+розплатитися	uk30
+розплачуватися	uk28
+розпливчастии	uk26
+розплутати	uk26
+розплутувати	uk26
+розповсюджении	uk29
+розповсюдження	uk43
+розповсюджувати	uk33
+розповсюджується	uk25
+розповів	uk40
+розповідав	uk33
+розповідала	uk29
+розповідали	uk30
+розповідання	uk26
+розповідати	uk44
+розповідач	uk26
+розповідачка	uk12
+розповідають	uk33
+розповідає	uk36
+розповідається	uk24
+розповідь	uk42
+розповіді	uk29
+розповіла	uk35
+розповіли	uk34
+розповім	uk28
+розповісти	uk45
+розповість	uk28
+розподіл	uk43
+розподіл державноі влади	uk12
+розподілом	uk25
+розподілу	uk31
+розподільна здатність	uk12
+розподіляти	uk29
+розпорошении	uk26
+розпорошити	uk26
+розпорошувати	uk26
+розпоряджатися	uk32
+розпорядження	uk43
+розпорядженням	uk28
+розпорядженні	uk29
+розпорядок	uk30
+розпочав	uk33
+розпочався	uk33
+розпочала	uk32
+розпочалась	uk27
+розпочалася	uk31
+розпочали	uk32
+розпочалися	uk28
+розпочало	uk25
+розпочалось	uk25
+розпочалося	uk30
+розпочати	uk42
+розпочато	uk32
+розпочинати	uk26
+розпочинає	uk27
+розпочинається	uk29
+розпочнеться	uk29
+розпродаж	uk33
+розпрощатися	uk26
+розпука	uk26
+розпуск	uk34
+розпускати	uk29
+розпуснии	uk26
+розпуста	uk27
+розпустити	uk36
+розпушувач	uk26
+розпущении	uk26
+розпущеніна	rsk4
+розпізнавальнии	uk26
+розпізнавання	uk36
+розпізнавання мовлення	uk12
+розпізнавати	uk29
+розпізнати	uk36
+розрада	uk26
+розраховании	uk25
+розраховувати	uk40
+розраховувати на	uk12
+розраховують	uk25
+розраховує	uk26
+розрахувати	uk29
+розрахуватися	uk29
+розрахунками	uk24
+розрахунки	uk28
+розрахунку	uk32
+розрахунків	uk30
+розрахунок	uk40
+розрив	uk41
+розривати	uk28
+розривка	uk12
+розриву	uk28
+розробив	uk29
+розробила	uk27
+розробили	uk30
+розробити	uk28
+розробка	uk33
+розробки	uk36
+розробкою	uk29
+розробку	uk32
+розроблена	uk29
+розроблении	uk30
+розроблення	uk26
+розроблено	uk30
+розроблені	uk29
+розробляти	uk26
+розробляють	uk26
+розробляються	uk27
+розробляє	uk28
+розробник	uk37
+розробника	uk26
+розробники	uk29
+розробників	uk28
+розробниця	uk26
+розробок	uk27
+розробці	uk30
+розруха	uk26
+розряд	uk37
+розрядка	uk26
+розряду	uk28
+розріджении	uk26
+розріз	uk33
+розрізнення	uk32
+розрізнити	uk30
+розрізняти	uk33
+розрізняють	uk29
+розсекретити	uk26
+розсекречувати	uk12
+розсердити	uk26
+розсердитися	uk12
+розсилати	uk28
+розсипатися	uk26
+розслабитися	uk35
+розслаблении	uk26
+розслаблення	uk28
+розслаблюватися	uk12
+розслаблятися	uk30
+розслідування	uk51
+розслідуванням	uk27
+розслідуванні	uk27
+розслідувань	uk31
+розслідувати	uk31
+розслідують	uk25
+розслідує	uk26
+розсоль	rsk4
+розставатися	uk26
+розставити ноги	uk12
+розстатися	uk26
+розстроєнии	uk26
+розстріл	uk36
+розстрілу	uk28
+розстріляли	uk29
+розстрілянии	uk28
+розстріляні	uk26
+розстріляти	uk26
+розсуд	uk36
+розсудливии	uk26
+розсудок	uk26
+розсівати	uk12
+розсіл	uk26
+розсічення	uk26
+розсіювати	uk26
+розсіюватися	uk26
+розсіянии	uk26
+розсіяти	uk26
+розтавати	uk12
+розтанути	uk26
+розташована	uk32
+розташоване	uk29
+розташовании	uk34
+розташованих	uk28
+розташовано	uk26
+розташованого	uk25
+розташовані	uk34
+розташовувати	uk26
+розташовуються	uk24
+розташовується	uk26
+розташування	uk44
+розтерзании	uk26
+розтерзати	uk26
+розтерти	uk26
+розтин	uk32
+розтратливии	uk12
+розтривожити	uk12
+розтривожувати	uk12
+розтрощити	uk26
+розтрощувати	uk12
+розтяг	uk26
+розтягати	uk12
+розтягатися	uk12
+розтягнення	uk29
+розтягнути	uk28
+розтягти	uk12
+розтягтися	uk12
+розтягування	uk27
+розтягувати	uk26
+розтяжка	uk26
+розум	uk44 be35 rue4 rsk4
+розуменє	rsk4
+розумиц	rsk4
+розумліви	rsk4
+розумлівосц	rsk4
+розумна	uk32
+розумне	uk26
+розумни	rsk4
+розумнии	uk42
+розумним	uk27
+розумних	uk27
+розумно	uk37
+розумносц	rsk4
+розумні	uk33
+розумов зуб	rsk4
+розумовии багаж	uk12
+розумововідсталии	uk12
+розумом	uk29
+розуму	uk35
+розумъ	orv4
+розумів	uk30
+розуміла	uk25
+розуміли	uk31
+розуміння	uk47
+розумінням	uk27
+розумінні	uk31
+розуміти	uk46
+розумію	uk43
+розуміють	uk35
+розуміючи	uk29
+розуміє	uk37
+розуміємо	uk31
+розумієте	uk38
+розуміється	uk26
+розумієш	uk35
+розфарбовувати	uk26
+розфарбувати	uk26
+розходяться	uk26
+розхід	uk12
+розцвісти	uk12
+розцвітати	uk12
+розчавлении	uk26
+розчаровании	uk34
+розчарованість	uk26
+розчаровувати	uk26
+розчарування	uk39
+розчарувати	uk26
+розчаруватися	uk26
+розчин	uk36
+розчинити	uk26
+розчинитися	uk26
+розчинна кава	uk12
+розчинник	uk31
+розчину	uk28
+розчиняти	uk26
+розчинятися	uk26
+розчиніться	uk12
+розчленовувати	uk26
+розчленувати	uk26
+розчувати	uk12
+розчути	uk26
+розчісувати	uk26
+розширення	uk45
+розширені	uk24
+розширити	uk38
+розширитися	uk26
+розширювати	uk35
+розширюватися	uk29
+розширює	uk25
+розширюється	uk27
+розшифровувати	uk26
+розшифрувати	uk30
+розшук	uk40
+розшуку	uk32
+розшукувати	uk27
+розщепити	uk26
+розщеплення	uk31
+розщеплювати	uk26
+розы	ru31
+розыгрыш	ru40 be35
+розыгрыша	ru27
+розыгрыше	ru27
+розыск	ru39
+розыске	ru25
+розь	myv4
+розэ	kbd4
+розі	uk32
+розібрати	uk35
+розібратись	uk27
+розібратися	uk44
+розігнати	uk34
+розігнатися	uk26
+розіграш	uk39
+розіграшу	uk25
+розіграші	uk25
+розізлитися	uk12
+розіишлися	uk27
+розірвав	uk25
+розірвання	uk36
+розірвання шлюбу	uk12
+розірвати	uk38
+розіслати	uk26
+розӕ	os4
+сят	lez4
+сяти	uk12
+сятказ	myv4
+сятко	myv4
+сятчатка	be35
+цiыхъва	abq4
+экран	ru42 kk35 ky35 tg35 be35 tt4
+экран лупасы	tt4
+экрана	ru30
+экране	ru32
+экранировать	ru26
+экраном	ru26
+экраны	ru28
+լոլիկ	hy35
+լոլիկի հյութ	hy35
+պօրսա	hy35
+ռափայել	hy35
+אמלל	he26
+אמלעט	yi4
+באאול	lad4
+באאײנפלוסונג	yi4
+באאײנפלוסן	yi4
+הפך	he50
+הפך סובב	he12
+זקיף	he28
+זקית	he12
+זקיתא	arc4
+חבר	he56 yi4 arc4
+חבר \ חבר	he12
+חבר אוריינות	he12
+חבר אקדמיה	he12
+חבר הלאומים	he12
+חבר המדינות	he12
+חבר העמים הבריטי	he12
+חבר ילדות	he12
+חבר לכתה	he12
+חבר לעט	he12
+חבר מושבעים גדול	he12
+חברא	arc4
+חברה	he54
+חברה לחיים	he12
+חברהמאן	yi4
+חברהשאפט	yi4
+חברו	he36
+חברובסק	he26
+חברון	he45 yi4
+חברות	he53
+חברותא	arc4
+חברותי	he36
+חברטע	yi4
+חברי	he43
+חבריה	he31
+חבריהם	he29
+חבריו	he35
+חבריי	he30
+חבריך	he28
+חברים	he43
+חברינו	he27
+חבריש	yi4
+חברן	yi4
+חברשאפט	yi4
+חברת	he44
+חברת האם	he12
+חברת הזנק	he12
+חברת וולט דיסני	he12
+חברת ילדות	he12
+חברת סטארטאפ	he12
+חברת תעופה	he12
+חברתא	arc4
+חברתה	he28
+חברתו	he28
+חברתי	he38
+חברתיות	he34
+חברתיים	he35
+חברתית	he39
+יה	arc4
+כחצי	he32
+פוזאפﬞלור	lad4
+פוזיטיבי	he26
+פוזיטרון	he26
+רכה	he41
+תמד	he26
+؟	ps35 ug35 ar12 fa12 ur12 aii4 ckb4
+ابگاهه	sd35
+ابگر	ur12
+ابگرم	fa25
+ابگرمكن	fa12
+ابگوشت	fa34
+ابگونه	fa12
+ابگونهسازي	fa12
+ابگير	fa30
+ابگيري	fa25
+ابگينه	fa12 ota4
+ابگينہ	ur12
+اوك	fa28 ota4
+اوكادوها	fa12
+اوكارينا	fa12
+اوكاش	ur12
+اوكالبتوس	ar26
+اوكالبتوس ستريودورا	ar12
+اوكاليبتوس قوي	ar12
+اوكاليپتوس روبوستا	fa12
+اوكاليپتوس سيتريودورا	fa12
+اوكانر	fa23
+اوكاي	gwt4
+اوكاياما	ar26
+اوكاڑوي	ur20
+اوكاڑہ	ur41
+اوكتان	ar26
+اوكتانت	azb4
+اوكتوبر	az35
+اوكتيابر	azb4
+اوكجه	ota4
+اوكد	ar28
+اوكدول	ota4
+اوكرانماك	zkh4
+اوكراني	ar26
+اوكرانيا	ar45 arz4 acw4 ajp4
+اوكرانيه	ar33
+اوكراين	fa43 ps35 mzn4 fa-AF4
+اوكرايني	fa38 ps35 fa-AF4
+اوكرتمك	ota4
+اوكرستا هورسفلدياي	fa12
+اوكرنمك	ota4
+اوكسجين	ar28
+اوكسز	ota4
+اوكسز اورغاني	ota4
+اوكسفورد	ar26 arz4
+اوكسه	ota4
+اوكسوروك	ota4
+اوكسوروك اوتي	ota4
+اوكسيتانيه	ar12
+اوكسيد النيتريك	ar12
+اوكسيگين	azb4
+اوكل	ar31
+اوكلاند	ar35
+اوكلاهوما	ar33
+اوكلند	fa33
+اوكماك	chg4
+اوكمك	ota4
+اوكنج	ota4
+اوكندره	ota4
+اوكورغه	ota4
+اوكورمك	ota4
+اوكوز	ota4 azb4
+اوكوش	chg4
+اوكوليله	arz4
+اوكوميا اولميه	ar12
+اوكون	ota4
+اوكي	fa42 ar33 acw4 mfa4
+اوكيانييا	azb4
+اوكيك	ota4
+اوكيناوا	ar32
+اوكچه	ota4
+اوكچه سڭيري	ota4
+اوكھ	ur12
+اوكھا	pa35 phr4
+اوكھلي	ur12
+اوكے	ur24
+بێقيمەت	ckb4
+ثامر	ar34
+ثامن	ar32 fa24 acw4
+ثامنه	ar26
+خش	acw4 mzn4 ajp4
+فوغا	ar26
+كيڼ پرليكون	ps35
+لصوت	ar26
+لصوص	ar28
+لصوصيه	ar26
+وكثره	ar27
+وكثير	ar31
+وكثيرا	ar30
+ينتج	ar34
+ينتشر	ar32
+ينتشوان	ar26
+ينتصر	ar26
+ينتظر	ar36
+ينتظرك	ar26
+ينتظرون	ar32
+ينتقد	ar29
+ينتقل	ar32
+ينتمون	ar31
+ينتمي	ar34 arz4
+ينتهي	ar37
+چيداشليق	ug35
+چيداشليق بېرەلمەسليك	ug35
+چيداشليق بەرمەك	ug35
+چيدام	ug35
+چيدام مۇسابيقيسي	ug35
+چيدامسيز	ug35
+چيدامليق	ug35
+چيدامليق بولماق	ug35
+چيدامليق كۆرسەتمەك	ug35
+چيدامليق يادەم	ug35
+چيدامليق ۋە قەيسەر	ug35
+چيدامليقلاشتۇرماق	ug35
+چيداپ تۇرالماسليق	ug35
+چيداپ تۇرغيلي بولماسليق	ug35
+چيداپ تۇرغيلي بولمايديغان	ug35
+چيداپ تۇرماق	ug35
+چيداپ تۇرۇپ	ug35
+چيداپ يۈرمەك	ug35
+چيدمان	fa37
+چيدن	fa37
+چيده	fa27
+چيدياۋ	ug35
+چيديغيلي بولمايديغان	ug35
+چيديغۇسيز	ug35
+چيديغۇسيز ياۋاريچيليق	ug35
+چيديغۇسيز ييزا ياھانەت	ug35
+چيديغۇسيز پاجييە	ug35
+چيديغۇچيليكي قالماسليق	ug35
+چيديماسليق	ug35
+چيديماق	ug35
+چيدہ	ur25
+ހަތަރު	dv4
+ހަތަރެއް	dv4
+ހަތަލެއް	dv4
+ހަތާވީސް	dv4
+ހަތި	dv4
+ހަތިޔާރު	dv4
+ހަތުރު	dv4
+ހަތެއް	dv4
+ހަތް	dv4
+ހަތްދިހަ	dv4
+ހަތްތަރި	dv4
+ހަތްތެރި	dv4
+ޚަރީފު މޫސުން	dv4
+ओळिया	bgc4
+कशा	hi12
+काण	sa4
+काणी	kok4
+काणूक बदक	mr35
+काण्ट	hi12
+काण्ड	hi39 sa4
+खरगोन	hi23
+खरगोश	hi38 bh4
+खरगौ	mwr4
+चमर	sa4
+चमरी गाय	hi12
+तब	hi58 ne35 bho4
+दीप	hi44 sa4
+दीपंकर	mr35 sa4
+दीपक	hi45
+दीपगृह	hi12
+दीपछत्र	hi12
+दीपन	sa4
+दीपमालिका	hi12
+दीपमाली	hi12
+दीपस्तंभ	mr35 sa4
+दीपा	hi28
+दीपातु	hi12
+दीपाधार	hi12
+दीपाली	hi12 sa4
+दीपावलि	hi12 sa4
+दीपावली	hi42 mr35 ne35
+दीपिका	hi31 sa4
+दीपों	hi22
+दीपोत्सव	hi12 sa4
+दीप्त तीव्रता	hi12
+दीप्तरस	hi12
+दीप्ति	hi34
+पटबीजणा	bgc4
+मौद्रिक	hi25
+मौद्रिक नीति	hi12
+यशवंत	hi25
+याच वेळी	mr35
+याचक	hi12 pi4 sa4
+याचना	hi37
+याचना करना	hi12
+याचिका	hi43
+याचिकाकर्ता	hi12
+याच्	sa4
+वष्टि	sa4
+विल	hi30
+विलंब	hi38
+विलक्षण	mr35 hi28 sa4
+विलग	hi12
+विलम्ब	hi25
+विलय	hi42
+विलयन	hi12
+विलवणीकरण	hi12
+विला	hi36
+विलाप	hi36 ne35
+विलाप हें पुस्तक	kok4
+विलापगीत	mr35 hi12 awa4
+विलायक	hi12
+विलायत	mr35 hi32
+विलायती	hi12
+विलायती जीरा	hi12
+विलायती पानी	hi12
+विलास	mr35 hi28
+विलासिता	hi23
+विलिप्ता	sa4
+विलियम	hi36
+विलियमसन	hi21
+विलियम्स	hi26
+विलीन	hi27
+विलीयते	sa4
+विलुप्त	hi38
+विलेज	hi22
+विलेन	hi26
+विलेय	hi12
+विलोपन	hi35
+विलोम	hi33
+विलोम शब्द	hi12
+विलोमतः	hi12 sa4
+विलोमित	hi12
+विल्डबीस्ट	hi12
+विल्निउस	brx4
+विल्नियस	hi12
+विल्सन	hi32
+वेग	hi36 mr35 sa4
+वेगमापी	hi12
+वेगळे	mr35
+वेगळे होणे	mr35
+वेगळें	kok4
+वेगळेपण	mr35
+वेगळेहोणे	mr35
+सबील	hi12
+অদৃশ্য	bn44
+অদৃশ্য হত্তয়া	bn12
+অদৃষ্ট	bn26
+অমন	bn35
+উবুন্টু	bn24
+ধৰ	as4
+বপন	bn26
+হইচই	bn27
+ਅਮੀਰ	pa35
+ਚਾਪ ਸਕਿੰਟ	pa35
+ਪਟੜੀ	pa35
+ਸਕਾਟਲੈਂਡ	pa35
+ટન	gu35
+ଆରମ୍ଭ	or4
+ଓଟ	or4
+ତମାଖୁ	or4
+ଦୁଇ	or4
+ପିଠ	or4
+ପିଠା	or4
+ପିଠି	or4
+ହାନିବାଲ	or4
+ஜலதோஷம்	ta12
+பிஸி	ta27
+பிஸினஸ்	ta27
+பிஸ்கட்	ta40
+பிஸ்கே விரிகுடா	ta12
+பிஸ்க்	tcx4
+பிஸ்டல்	ta12
+பிஸ்தா	ta36
+பிஸ்தா மரம்	ta12
+பிஸ்மத்	ta12
+కిరణజన్య సంయోగ క్రియ	te35
+కిరణము	te35
+కిరానా	te35
+కిరాయి	te35
+కిరిబాటి	te35
+కిరీటము	te35
+కిరీటాకృతి	te35
+కిర్గిజిస్తాన్	te35
+కిర్గిజ్ స్తాన్	te35
+కిర్గిజ్స్తాన్	te35
+కేక	te35
+కేక్	te35
+దుష్ట	te35
+వైతాళికుడు	te35
+సభ్యత	te35
+సభ్యత్వము	te35
+సభ్యము	te35
+ಗಣರಾಜ್ಯ	kn35
+ಗೊಬ್ಬರ	kn35 tcy4
+ಚಿಟ	kn35
+ಚಿಟ್ಟನೆ	kn35
+ಚಿಟ್ಟೆ	kn35
+ಲಬ್ಧ	kn35
+അയ് അയ്	ml35
+അയ്യോ	tcy4
+ആംപിയർ	ml35
+ആഡുനി	tcy4
+നഖം	ml35
+നഖംവെട്ടി	ml35
+අභ්යන්තර දහන එන්ජිම	si35
+අභ්යවකාශ ෂටල	si35
+අභ්යවකාශය	si35
+නිමිත්ත	si35
+නිමුන්	si35
+กา	th35 thm4 lcp4
+กู้	th35
+กู้ภัย	th35
+คงเส้นคงวา	th35
+ถ้ำ	th35
+ทำโทษ	th35
+ปูเลา	urk4
+ปูเสฉวน	th35
+วิจัย	th35
+วิจารณ์	th35
+วิจิตร	th35
+วิจิตรศิลป์	th35
+สนับ	th35
+สนับสนุน	th35
+สนั่น	th35
+สุ่ม	th35
+สุ่มเทียม	th35
+ຖານ	lo35
+ຖານຂໍ້ມູນ	lo35
+ཕྲ	bo35
+བརླ	bo35
+བརླ་ཤ	bo35
+བརླགས	bo35
+བརླད་དོ།	dz4
+འཚོ་དབུགས literally	bo35
+འཚོ་བ	bo35
+འཚོ་རླུང literally	bo35
+འཚོང	bo35
+འཚོང་ཡག་ཡིན note: the colloquial nominalizer	bo35
+འཚོང་ཡག་རེད	bo35
+འཚོད་པ	bo35
+ဖရုသဝါစာ	my35
+ဖရုံ	my35
+ဖရုံဆွဲ	my35
+သကုဏဗေဒ	my35
+သုတ	my35
+သုတေသန	my35
+သုတေသီ	my35
+သုတ္တံကျမ်း	my35
+သုတ်	my35
+သုတ်း	shn4
+အန္တရာယ်	my35 mnw4
+အန္တာတိက	my35
+ဧဝံဂေလိ	my35
+ატრაქციონების პარკი	ka35
+ატრია	ka35
+ბეემვე	ka35
+კრაბი	ka35
+კრაველი	ka35
+კრავი	ka35 oge4
+კრაზანა	ka35
+კრაკოვი	ka35
+კრამიტი	ka35
+კრანი	ka35
+კრაოტ	bbl4
+კრასნოდარი	ka35
+კრასნოიარსკი	ka35
+კრატერი	ka35
+შო	bbl4
+መርዛም	ti4
+ሥራ	am35
+ኒሺ	am35 ti4
+ዛይሎፎን	am35
+ᐃᓗ	iu4
+ᒥᓲᑦᑕᒐᖅ	iu4
+កប់	km35
+សុផល	km35
+ᠠᡳᠴᡳ	mnc4
+ᨤᩢ᩠ᨶᨤᩣ᩠ᨠ	nod4
+あへあへ	ja12
+ご夫人	ja12
+まさかの友は真の友	ja12
+まさかの時の友こそ真の友	ja12
+アトリウム	ja26
+アトリエ	ja37
+キアポ	ja12
+クサウオ	ja12
+ダクト	ja34
+ダクトテープ	ja12
+ハート	ja45
+ハートフォード	ja12
+ビャクシン	ja26
+ビャクダン	ja26
+ポッドキャスト	ja31
+マリ共和国	ja12
+䇲	yue35
+乗せる	ja37
+乗せること	ja12
+事業計画	ja12
+冷凍	ja41
+処	ja39 yue35 ko12
+取引	ja49
+同等	ja40
+嗣	yue35 hak35 ja35 ko12 vi12
+富士山	ja40 yue35
+小学三年生	ja12
+川	ja48 ko35 yue35 hak35 vi12
+幻聴	ja30
+店主	ja38
+弱電	ja26
+恐怖片	yue35
+我各儂	cdo4
+技術	ja52 yue35
+旗	ja42 yue35 hak35
+末期	ja40
+槔	yue35
+欧米人	ja12
+淑	yue35 hak35
+演算子	ja12
+炭素循環	ja12
+燎	yue35 hak35 ja26 ko12 vi12 gan4
+現象學	yue35
+生日	yue35 wuu35 hak35 ja12 ryu4 gan4 cjy4 mnp4 cdo4 hsn4
+石炭紀	ja12
+硬水	ja26
+秈	yue35
+称える	ja31
+緅	yue35 hak35 ja12
+聾 /聋	yue35
+臂	yue35 hak35 ja26
+自愛	ja27
+薬草	ja31
+薿	yue35 hak35
+趹	yue35 hak35 ja12
+過剰	ja42
+遲 /迟	cdo4
+避難路	ja12
+酸酐	yue35
+金城	yue35 ja34
+青山湖	yue35
+飼槽	ja12
+鳥屋	ja26
+黒坊	ja12
+ꀋꎴꈢ	ii4
+ꁖꏯ	ii4
+ꆪ	ii4
+ꖳꔓꗝꔀ	vai4
+ꠇꠥꠞꠣꠘ	syl4
+ꠇꠥꠞꠦꠡꠤꠀ	syl4
+ꨟꨓꨩ	cjm4
+ꭴꮩꮢꮓꭱꭿ	chr4
+군용비행장	ko12
+동 시대 사람	ko12
+류저우	ko12
+부제	ko38
+붕	ko36
+생활비	ko36
+숙박	ko36
+시력표	ko12
+시아버지	ko12
+심폐소생술	ko12
+쓸다	ko12
+앉아	ko12
+어릿광대	ko12
+엘아윤	ko12
+음란하다	ko12
+인디애나	ko31
+인디애나폴리스	ko12
+진화론	ko12
+터너 증후군	ko12
+터부	ko12
+페니스	ko31
+한국	ko59 jje4
+환전	ko36
+황무지	ko34
+𐀓𐀙𐀊	gmy4
+𐎎𐎋𐎋	uga4
+𑀔𑀁𑀢𑀺	pra4
+𑂩𑂸𑂠𑂰	mag4
+𑜓𑜂𑜫	aho4
+𒄑𒍣𒃶	sux4
+𒅊	akk4 sux4
+𗄎	txg4
+𗴅	txg4
+𘓿	txg4
+𡂖	yue35

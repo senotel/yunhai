@@ -1,0 +1,2033 @@
+&	ru12 ja12
+'i55	zyb3
+ar a d e	abz3
+ar a d i	abz3
+ar a fhad	ga35
+ar a laghad	ga35
+ar a mach	gd3
+ar a mhead	ga22
+ar a seal	ga35
+ar accuis	sga4
+ar aghaidh	ga35
+ar aghaidh leat	ga35
+ar aghaidh libh	ga35
+ar agor	cy35
+ar air	cy35
+ar ais	ga35
+ar amcan	cy35
+ar amser	cy35
+ar an aiste sin	ga35
+ar an asc sin	ga22
+ar an bhfascadh sin	ga22
+ar an gcead dul sios	ga22
+ar an gcuma cheanna	ga22
+ar an iarguil	ga22
+ar an iarracht sin	ga35
+ar an lamh eile	ga22
+ar an mbealach ceanna	ga22
+ar an mean	ga22
+ar an morchoir	ga22
+ar an spota	ga35
+ar an toirt	ga35
+ar aon chaoi	ga35
+ar aon chuma	ga35
+ar aon nos	ga22
+ar athphratai	ga22
+ar ball	ga35
+ar ben	cy35
+ar bharr	ga35
+ar bis	ga22
+ar bith	ga35
+ar bord	ga35
+ar brofiad	cy35
+ar brydiau	cy35
+ar bwys	cy35
+ar chaoi ar bith	ga35
+ar chapall	ga35
+ar chenn	sga4
+ar chor ar bith	ga35
+ar chuma ar bith	ga35
+ar chuma eigin	ga22
+ar chuntar	ga35
+ar comprimido	pt12
+ar condicionado	pt12
+ar cuairt	ga35
+ar daith	cy35
+ar dan	cy22
+ar daro	cy35
+ar ddamwain	cy35
+ar ddu a gwyn	cy35
+ar deireadh	ga35
+ar deko	az22
+ar derfyn y dydd	cy35
+ar dheis de go raibh a anam	ga22
+ar dheis de go raibh a hanam	ga22
+ar dhroim capaill	ga35
+ar dievpaligu	lv3
+ar diol	ga22
+ar do theitheadh	ga35
+ar dozu	ote4
+ar draws	cy35
+ar dro	cy35
+ar droed	cy35
+ar dtus	ga22
+ar du snall	sv3
+ar eagla go	ga35
+ar ei ddegfed	cy35
+ar eich deudroed	cy35
+ar eicin	sga3
+ar eigean	ga22
+ar er or r n	sv3
+ar ertek arany	hu3
+ar fad	ga35
+ar fai	cy35
+ar feadh	ga35
+ar feadh an ama	ga35
+ar feadh piosa	ga22
+ar feadh tamaill	ga35
+ar fheabhas	ga35
+ar fin	cy35
+ar fonamh	ga22
+ar frys	cy35
+ar fud	ga35
+ar gael	cy35
+ar ganol	cy35
+ar gau	cy35
+ar gcul	ga22
+ar ge	tr3
+ar gefn ei geffyl	cy35
+ar gerdded	cy35
+ar gof a chadw	cy35
+ar gownt	cy35
+ar gyfartaledd	cy35
+ar gyfer	cy35
+ar gyfrif	cy35
+ar hap	cy35
+ar herw	cy35
+ar hu'a	ote3
+ar hu'i	ote4
+ar hugi	ote4
+ar hyd	cy35
+ar hyn o bryd	cy35
+ar hynny	wlm4
+ar hyt	wlm4
+ar i	agx3
+ar iarraidh	ga35
+ar inte	sv3
+ar iochtar	ga22
+ar kidɛ	kec4
+ar kisi	tk22
+ar labu nakti	lv12
+ar lein	cy35
+ar leith	ga35
+ar leithligh	ga35
+ar line	ga22
+ar long	cy35
+ar mans	br3
+ar meisce	ga35
+ar mhaithe le	ga35
+ar mi 'rangdi	ote4
+ar mi 'rangudi	ote3
+ar mitxa	lzz4
+ar miz man	br3
+ar muin capaill	ga35
+ar n athair	gd3
+ar nathair	ga22
+ar ndoigh	ga22
+ar ngat'i	ote3
+ar nos	ga22
+ar nos cuma liom	ga22
+ar nos da	ga22
+ar nos go	ga22
+ar nos mar	ga22
+ar og dag	da3 nn3
+ar og sid	is3
+ar ol	cy22
+ar oscailt	ga35
+ar osod	cy35
+ar phaipear	ga22
+ar potese ar	lzz3
+ar putea fi mai rau	ro3
+ar ran	cy35
+ar reunion	br3
+ar riyad	et22
+ar riyod	uz22
+ar scath	ga22
+ar sheala	ga22
+ar shiul	ga22
+ar shladmhargadh	ga35
+ar siul	ga22
+ar son	ga35
+ar sourouc'han beg kromm	br4
+ar strae	ga35
+ar suil	sga3
+ar tam	apq4
+ar thaobh amhain	ga22
+ar thuhu	ote3
+ar ti	ga22
+ar trebui	ro12
+ar tsar	irk4
+ar unwaith	cy35
+ar uχ	udi4
+ar vatikan	br4
+ar wahan	cy22
+ar werc'hez vari	br4
+ar werth	cy35
+ar xudi	ote4
+ar y cam	cy35
+ar y cychwyn	cy35
+ar y cyntaf	cy35
+ar y ffordd	cy35
+ar y foment	cy35
+ar y llaw arall	cy35
+ar y mwyaf	cy35
+ar ymyl	cy35
+ar yn ail	cy35
+ar yr olwg gyntaf	cy35
+ar ˈa	abz4
+ar ˈu y	abz4
+bsa	en30 id22 tl22
+cул	cv4
+cулca	cv4
+cуллахи вaхaт	cv4
+cулти	cv4
+ifm	da27 no25
+kil	tr38 af35 sv34 nl34 pl27 en25 ms24 fr23 no22 sk17 ko12 ro12 ba4 kap4
+kil koku iltihabi	tr3
+kil kuyruklu kumkusu	tr3
+kil tak'in	tzo3
+kil'	irk3
+kil'l'uhanhi	olo4
+kila	sr36 hr36 bs36 sw35 tl35 sv32 cs29 lv19 pl13 sk13 sl12 bni4 kw4 fj4
+kila kila	su3
+kila la kheri	sw35
+kila mahali	sw35
+kila nyani na starehe zake	sw35
+kila runt hornet	sv3
+kila siku	sw35
+kila stadigt	sv12
+kilaa	wyb4
+kilaajo	ff4
+kilaasi	yo22
+kilabal	hu3
+kilaban	kyj4
+kilabot	tl29
+kilacak	tr13
+kilag	bcl4
+kilagi	tr3
+kilahdella	fi12
+kilahdus	fi26
+kilahs	mkj4
+kilahtaa	fi33
+kilahuwa	wal4
+kilaingkong	xxt3
+kilaj	mh4
+kilakila	haw4
+kilakilangan	ami4 szy4
+kilakilat	yog4
+kilakoltat	hu12
+kilakoltatas	hu3
+kilala	tl54 kxd4 ceb4 mba4 mrw4
+kilalang	tl39
+kilalanin	tl43
+kilalao	mg35
+kilaluib	vo4
+kilam	ku35
+kilambej	ku22
+kilan	tr20
+kilang	ms48 id37 ami4 mrw4 szy4
+kilang minyak	id12
+kilango	sw35
+kilanlin	tl12
+kilanuus	nuk3
+kilaograma	mg35
+kilaometatra	mg35
+kilaosi	sw35
+kilap	bew4
+kilapi	ln4
+kilapit	hu3
+kilapsaw	tl12
+kilar	tr17
+kilara	msk4
+kilarinety	mg35
+kilas	id22 bcl4
+kilas balik	id12
+kilasan	ms22
+kilasimandry	mg35
+kilasimody	mg35
+kilasin' anarana	mg35
+kilasy	mg35
+kilat	ms46 id40 ace4 kxd4 ubl4 ceb4 mbd4 duo4 mba4 hil4 ibg4 ilm4 jv4 kaw4
+kilatan	id32
+kilatas	hu29
+kilatasba	hu11
+kilatasok	hu11
+kilatast	hu12
+kilate	eu35
+kilates	tl12
+kilati	pi3
+kilatini	sw35 kg4 ln4
+kilatis	tl12
+kilato	hu23
+kilatszik	hu3
+kilatvia	sw35
+kilau	id32 ms22 mvv4
+kilauan	ms26
+kilauttaa	fi26
+kilautus	fi12
+kilavuz	tr24
+kilavuzluk	tr19
+kilavuzu	tr15
+kilaw	ceb4 kxi4 yka4
+kilawu	ktu4 kg4
+kilay	tl44 bno4 ceb4 mba4 hil4 sjm4 klg4 tsg4 tiy4
+kilaz	liv3
+kilben	sv12
+kilbot	mh3
+kilcal damar	tr3
+kilch	gsw4
+kilcik	tr3
+kilcik temizlemek	tr3
+kild	et35 liv4
+kilda	en31 lv3
+kildap	pam4
+kildavo	lt26
+kilde	da46 no46
+kilde mangler	da12
+kildeg	vo4
+kildegbal	vo4
+kildegfol	vo4
+kildegjol	vo3
+kildegkil	vo4
+kildeglul	vo4
+kildegmal	vo3
+kildegtel	vo4
+kildegvel	vo4
+kildegzul	vo3
+kildekode	no32 da12
+kildekritikk	no24
+kildemateriale	no28
+kilden	da41 no33
+kildene	no31
+kildenna	kw4
+kilder	da44 no38
+kilderne	da23
+kildesortering	da12
+kildesprog	da12
+kildevand	da12
+kildi	tr15
+kildre	da12
+kildrer	da12
+kildzi	liv4
+kile	et35 no33 da31 sq22 lt19 tr12 br4 pam4 tt4 lv3 cam3 ht3
+kilee	mjg4
+kilehel	hu12
+kileheli a lelket	hu3
+kilekott	et35
+kilele	sw35 mkj4
+kilelehk	mkj4
+kilelidi	mjg4
+kilema	sw35 mg35
+kilemba	sw35
+kilembwe	sw35
+kilen	jv4 tt4
+kilenc	hu47
+kilencedik	hu42
+kilencedik osztaly	hu3
+kilences	hu30
+kilencszog	hu3
+kilencven	hu33
+kilencvenegy	hu12
+kilencvenes	hu40
+kilencvenharom	hu3
+kilencvenhat	hu12
+kilencvenhet	hu3
+kilencvenketto	hu3
+kilencvenkilenc	hu12
+kilencvennegy	hu3
+kilencvennyolc	hu12
+kilencvenot	hu3
+kilendraza	mg35
+kileno	ksb4
+kileo	sw35
+kilep	hu25
+kilepaka	haw4
+kilepett	hu17
+kilepni	hu13
+kiler	tr32 pl28 ku22
+kiles	lt23 ht3
+kileskrift	da12
+kilet	hu3
+kiletet	hu12
+kiley	mbd4 yka4
+kilez	sq22
+kilfet	ku35
+kilformad	sv26
+kilformat ben	sv12
+kilformig	sv12
+kilgi	kw4
+kilgo	liv3
+kilgso	liv3
+kilgun	ik4
+kilhog	br4
+kilhog indez	br3
+kilhog raden	br3
+kilhouwe	gmh4
+kili	tl37 sq35 is24 nch4 fo4 haw4 izh4 tbl4 to4 bas3
+kilia	sq35
+kilian	de24
+kilib	tbl4
+kilibas	nv3
+kilibati	kde4 sm4 sbp4
+kilibik	tr3
+kilic	tr34 gag3
+kilic baligi	tr3
+kilic disli kaplan	tr3
+kilicbaligi	tr3
+kilicdaroglu	tr21
+kilici	tr26
+kilid	az35 ku22 ceb4 mba4 vo4
+kilid sa dagat	mba4
+kilidi	tr28
+kilidini	tr26
+kilidini acmak	tr3
+kilidləmək	az35
+kiliep	sah4
+kiliet	sne4
+kilif	tr24 az22 ha22
+kiliffak	iu4 kl4
+kilifi	tr13
+kilig	tl41 ku35
+kiligin	tl23
+kiligina	tr15
+kiliginda	tr13
+kiligisisitani	sbp4
+kiligizistani	kde4
+kilihimahi	tkl4
+kiliil	uli4
+kiliishii	ha22
+kilik	ku35 tr24 ik3
+kilik degistirme	tr3
+kilika	haw4
+kilikil	pon4
+kilikili	tl40 bcl4 ibg4 ilo4 ktu4 pam4 pag4 tpi4 yog4
+kilikina	haw4
+kilikisistaŋ	yav4
+kilikiti	to4
+kilikko	vot3
+kilikli	tr13
+kilikopela	haw4
+kilil	ku22
+kililing	knb4
+kilim	tr34 ku22 crh4 tpi4
+kilima	sw35 lt15
+kilima ndscharo	de3
+kilimai	lt26
+kilimandjaro	af35 fr26
+kilimandscharo	de27 nds4 rm4
+kilimandscharo massiv	de3
+kilimandzaro	pl15 cs14 sr3 hr3 bs3
+kilimandzsaro	hu3
+kilimangiaro	it27
+kilimanjaro	sw35 en27 pt27 es26 fi26 an4 vec4 gaz4
+kilimanjaru	tet4
+kilimas	lt38
+kilimelis	lt3
+kilimi	sw35 to4
+kilimia	sw35
+kilimki	orh4
+kilimo	sw35 lt32
+kilimo biashara	sw35
+kilimo ir tupimo takas	lt12
+kilimu	lt16
+kilin	tr12
+kilin kau	mh4
+kilin kidi	pon4
+kilina	fi13 izh3
+kilinahanglanon	hil4
+kilinan	tr13
+kilincs	hu12
+kilindi	sw35
+kiling	ku35 tl31 mnk4
+kilingan	ceb4
+kilinganisho	sw35
+kilinge	sw35
+kilinika	lg4
+kiliningan	su4
+kilinjini	tiw4
+kilio	sw35 io4
+kiliona	haw4
+kilipasi	to4
+kilipati	yav3
+kilipukaji	sw35
+kilipukki	fi12
+kilipuzi	sw35
+kilir	id12
+kilirampani	tiw4
+kiliru	bot3
+kilis	lt30 tr29 lv22 ceb4
+kilisa	aqc4
+kilise	tr45 kiu3 zza3
+kilise ortasi	tr3
+kilisede	tr27
+kiliseminen	fi12
+kilisenin	tr31
+kilisesi	tr31
+kiliseye	tr29
+kiliseye kabul toreni	tr3
+kilisia	lad4
+kilissa	izh3
+kilista	fi13
+kilistaa	fi13
+kilistaminen	fi3
+kilistella	fi13
+kilit	tr44 ku22 tl12 zza3
+kilit ng balat	tl12
+kilitdahon	tl12
+kilitepw	pon4
+kilithuania	sw35
+kiliti	tl38
+kilitiin	tl12
+kilitl	nch4 nhn4
+kilitlemek	tr12
+kilitlenme	tr12
+kilitli	tr30
+kiliyo	sw35
+kiliyor	tr15
+kiliz baligi	tr3
+kilja	is12
+kiljahdus	fi26
+kiljahtaa	izh4
+kiljahus	izh4
+kiljahussana	izh4
+kiljaisu	fi26
+kiljan	is23
+kiljatus	et35
+kilje	et35
+kiljua	fi33 izh4
+kiljuhanhi	fi26
+kiljukotka	fi26
+kiljuminen	fi26
+kiljunta	fi26
+kilk	et35
+kilka	pl58 rom4 szl4
+kilka dni temu	pl12
+kilkadziesiat	pl20
+kilkakrotnie	pl28
+kilkana	qvi4
+kilkanascie	pl22
+kilkapan	tr3
+kilkaset	pl41
+kilkattaminen	fi12
+kilke	fi26
+kilkens	lv3
+kilker	eu35
+kilkil	kyj4
+kilkiling	kyj4
+kilkilotik	ku22
+kilkin	wyb4
+kilkkuseppa	fi3
+kilko	ccc4
+kilkoma	pl33
+kilkoro	pl25
+kilku	pl54
+kilkudziesieciu	pl18
+kilkujezyczny	pl3
+kilkujezykowy	pl3
+kilkukrotnie	pl29
+kilkunastu	pl33
+kilkuset	pl30
+kilkustopniowy	pl26
+kilkuttaminen	fi12
+kilkutus	fi12
+kilkuyruk	tr3
+kill	en51 tl29 id28 ms27 hu27 pl27 pt27 sv27 nl26 de26 da26 vi26 cs26 sk25
+kill ˈa	aiw4
+killa	sv26 en25 quy4 qvi4 qu4
+killa pacha	qu4
+killa unquy	qu4
+killachaw	qu4
+killag	gv4
+killapura	qu4
+killar	sv41
+killarna	sv36
+kille	sv51 nl22 dum4
+killed	en52 ta27 hi25 ms22
+killeen	en25 gv4
+killen	sv38
+killens	sv23
+killeq	kl4
+killer	en45 it42 de39 ro34 ms30 tl30 id28 pt28 nl27 el25 sv24 da24 vi23 fr23
+killerin	de26
+killerkeime	de12
+killers	en39 ms22
+killerwal	de26
+killi	tr24 gwd4 lmw3
+killien	vo4
+killig	sv12
+killigruaq	ik3 esi3
+killijijuk	iu4
+killik	tr3
+killilerpaa	kl4
+killing	en49 da36 nl25 tl24 pt23 sv22
+killinger	da22
+killings	en37 tl22
+killinki	fi26
+killior	kl3
+killissa	fi3
+killisse	vot4
+killki	qu4
+killmu	qu4
+killo	liv3
+killomeeter	ksh4
+killpana	qvi4
+kills	en43 tl22
+killu	qvi4
+killussiaq	kl4
+killustik	et35
+killy killykari	pjt3
+kilm	zza3
+kilma	liv3
+kilmak	tr25
+kilmaku	liv3
+kilman	tpi4
+kilme	lt29
+kilmeej	mh4
+kilmes	lt27
+kilmininkas	lt12
+kilmir	mh4
+kilmo	liv3
+kilmoor	yol4
+kilmos	tl12
+kiln	en31 id12
+kilne	enm4
+kilniece	lv3
+kilnieks	lv3
+kilnus	lt35
+kilnusis erelis	lt12
+kilo	tr51 da44 no44 cs43 sv43 de42 pl40 lt39 es39 tl39 fi38 fr36 sk36 nl35
+kilo almak	tr12
+kilo hoku	haw3
+kilo kaybetmek	tr12
+kilo kaybi	tr3
+kilo vermek	tr12
+kiloa	fi36
+kiloaka	sw35
+kilobaeti	is3
+kilobait	ms12
+kilobaitas	lt12
+kilobaiti	sw35
+kilobajt	pl26 cs26 sr12 hr12 bs12 hu3
+kilobajto	eo35
+kilobayt	tk22 tr12
+kilobitoko	eo35
+kilobitti	fi12
+kilobouochie	nrf4
+kilobyte	eu35 es26 pt26 de26 it26 nl26 cs26 sv26 no26 vi12 ro12 el12 hu12 ca12
+kilobytey	hsb4
+kiloca zencefili	ku22
+kilocaloria	it12 ca12 es3
+kilocalorie	fr12 ro12
+kilociclo	es12 it12
+kilociclu	ro12
+kilocycle	fr12
+kilocykel	nn4
+kiloda	tr27
+kilode	yo35
+kilof	pl26 wym4
+kilog	hu12
+kilogam	vi3
+kilogeramo	st4
+kilogerts	tk35 ug22
+kilogiraamu	yo35
+kilogram	id39 tr38 ms37 sl36 pl35 ro35 sk35 sq35 af35 nl34 sr34 hr34 bs34 cs32
+kilograma	pt26 mg22
+kilogramas	lt31
+kilograme	ro31
+kilogrami	lv26
+kilogramiem	lv25
+kilogramm	de39 hu36 et35 uz35 tk35 mt35 ksh4 crh4 fo4 hrx4 gsw4 is3
+kilogramma	la35 fi26 izh4 ia4 se3
+kilogramme	fr28
+kilogrammi	kl4
+kilogrammo	vot3
+kilogrammos	hu32
+kilogramo	eu35 eo35 es29 tl12 io4
+kilogramos	es24
+kilogramov	sl31 sk28
+kilogramow	pl16
+kilogramowy	pl26
+kilograms	lv34 en32
+kilogramu	sw35 lv27 lt17 cs16 ast4
+kilogramus	lv29 lt26
+kilograum	pdt4
+kilohana	haw4
+kiloherc	pl12
+kilohercio	es12
+kilohertsi	fi12
+kilohertz	eu35 fr26 de26 it26 nl26 sv26 ro12 cs12 zza4
+kilohertzy	dsb4 hsb4
+kiloheti	to3
+kilohezi	sw35
+kilohi	haw4
+kiloi	haw4
+kilojoul	uz35
+kilojoule	de26 cs26 fr12 pt12 ro12 hu12 fi12 fo4
+kilojul	zza4 is3
+kilojuli	sw35
+kilojulio	es12
+kilojulios	es12
+kilok	tpi4
+kilokaloli	to4
+kilokalori	sw35 tr12 fi12 kw4 zza4
+kilokaloria	pl12 hu3 is3
+kilokalorie	de26
+kilokalorije	dsb4 hsb4
+kilokaloriya	tk22
+kilolitro	es12
+kilolitru	ro12
+kilolu	tr36
+kiloluk	tr26
+kilomaka	pi4
+kilombo	kmb4
+kilomeadar kerrinagh	gv4
+kilomeeta	pdt4
+kilomeeter	et35
+kilomeetriloendur	et35
+kilomehter	se4
+kilomehtera	se4
+kilomet	vi3 ht3
+kilometa	sw35
+kilometa tapa fa	wls3
+kilometar	sr38 hr38 bs38
+kilometara	bs49
+kilometatra	mg35
+kilometatra tora droa	mg22
+kilomete cware	wa3
+kilometer	nl49 de48 da47 no46 id45 sv45 ms44 sl40 sk38 af35 en32 hu30 sq22 nn4
+kilometer i timmen	sv12
+kilometer pasagi	su3
+kilometer pesagi	jv3
+kilometer pro stunde	de12
+kilometer szamlalo	hu3
+kilometeres	hu18
+kilometeri	kl4
+kilometerko	hu3
+kilometern	de30
+kilometerora	hu3
+kilometerre	hu19
+kilometerrel	hu11
+kilometers	en38 nl30 da24 rm4
+kilometerstein	de26
+kilometert	hu18
+kilometerteller	nl26 no26
+kilometerzahler	de13
+kilometr	cs40 pl37 az35 uz35 tk35 tt4
+kilometr kwadratowy	pl12
+kilometr na godzine	pl3
+kilometra	sl28 sk27 lv25 pl25 is21 izh4
+kilometrai	lt28
+kilometraj	ro12
+kilometramaelir	is3
+kilometrar	is14
+kilometras	lt33
+kilometre	tr48 en32 sk29 sl28 fr25 ku22 ca14 sco4 zza4
+kilometre carre	fr3
+kilometre par heure	fr3
+kilometre tasi	tr3
+kilometrech	cs25
+kilometreja	fi15
+kilometrekare	tr12
+kilometrelerce	tr27
+kilometrelik	tr28
+kilometres	en38 fr24 ca14
+kilometri	lv41 fi37 ro37 vot4 is3
+kilometria	fi25
+kilometric	ro12
+kilometriem	lv28
+kilometrien	fi28
+kilometrih	sl25
+kilometrilla	fi12
+kilometrin	fi39
+kilometripylvas	fi13
+kilometrique	fr16
+kilometritehtailija	fi12
+kilometritolppa	fi12
+kilometro	tl44 eu35 eo35 lt29 es25 an4 cbk4 io4 ia4 zav4 vot3 zpq3
+kilometro cuadrado	es3
+kilometro kwadrado	war4
+kilometro quadrate	ia4
+kilometro quadrato	an4
+kilometrong	tl24
+kilometrong kuwadrado	tl12
+kilometros	es24
+kilometros pasajero	es3
+kilometrov	sl39 sk38
+kilometrow	pl23
+kilometrowy	pl30
+kilometrs	lv31
+kilometrski stevec	sl3
+kilometru	ro36 lv35 cs30 lt22 ast3 kea3
+kilometru kuadradu	kea3
+kilometru patrat	ro3
+kilometrum	is13
+kilometrus	lv33 lt27
+kilometru³	trs4
+kilometry	cs31 pl27 dsb4 hsb4
+kilomita	sw35 yo35 tpi4 to4
+kilomita sikuea	to4
+kilomita za mraba	sw35
+kilomitro	laa4
+kilon	fi31
+kilonda	kmb4
+kilonensis	la35
+kilong	tl23
+kilonga	mg35
+kilonia	pl26
+kilonjy	mg35
+kilooat	vi3
+kilooctet	fr12 ro12
+kilopaiti	to4
+kiloqram	az35
+kilor	zza3
+kilorofi	yo35
+kilos	tl48 es33 en32 fr31 hu15
+kilos okko	kap4
+kilos ƛ'aq'alo	kap4
+kilosu	tr29
+kilot	hu17 tiy4
+kilotavu	fi26
+kilote	sr12 hr12 bs12
+kilotoi	eu35
+kiloton	es13
+kilotona	ro3
+kilotonelada	es12
+kilotonne	fr26 de12
+kilotonni	fi12
+kilottaa	fi12
+kilotuna	cs26
+kilouate	to4
+kilouate houa	to3
+kilouh	kix3
+kilovat saat	tr12
+kilovatas	lt12
+kilovatio	es26
+kilovatio hora	es3
+kilovato	eo35
+kilovats	lv12
+kilovatstunda	lv12
+kilovatt	et35 az35 is3
+kilovattstund	is3
+kilovatvalande	lt3
+kilovoallas	hu3
+kilovolt	de26 it26 fr12 ro12 tt4
+kilovoltio	es12
+kilovoltti	fi26
+kilovoplatform	hu3
+kilowat	pl26 zza4
+kilowat sagat	tk22
+kilowati	sw35
+kilowati kwa saa	sw35
+kilowatogodzina	pl12
+kilowatt	tk35 af35 eu35 de29 en28 es26 fr26 it26 cs26 sv26 id12 ms12 ro12 sk12
+kilowatt heure	fr3
+kilowatt ora	ro3
+kilowatt time	no3 da3 nn3
+kilowattheure	fr26
+kilowatthodina	cs26
+kilowatti	fi26 kl4
+kilowattime	no26 da12 nn4
+kilowattimme	sv26
+kilowattitunti	fi26
+kilowattora	it26 hu3
+kilowattowe goziny	dsb3
+kilowattowe hodziny	hsb3
+kilowattstunde	de28
+kilowatty	dsb4 hsb4
+kilox	ku35
+kiloy	xsb4
+kilp	et35 acy4
+kilpa	fi40 lt37
+kilpa ajaja	fi3
+kilpa auto	fi3
+kilpa autoilija	fi3
+kilpaa	fi29
+kilpahevonen	fi26
+kilpailee	fi30
+kilpailemaan	fi30
+kilpailevat	fi29
+kilpaili	fi26
+kilpailija	fi40
+kilpailijaa	fi26
+kilpailijan	fi27
+kilpailijat	fi30
+kilpailijoiden	fi27
+kilpailijoita	fi28
+kilpailla	fi41
+kilpaillaan	fi26
+kilpaillut	fi26
+kilpailu	fi48 krl4
+kilpailua	fi35
+kilpailuetu	fi31
+kilpailuhenkinen	fi28
+kilpailuhenkisyys	fi26
+kilpailuihin	fi27
+kilpailuissa	fi30
+kilpailuja	fi27
+kilpailujen	fi28
+kilpailukieltolauseke	fi12
+kilpailukyky	fi38
+kilpailukykya	fi16
+kilpailukykyinen	fi36
+kilpailukyvyn	fi28
+kilpailulaji	fi26
+kilpailun	fi38
+kilpailupaikka	fi26
+kilpailussa	fi35
+kilpailusta	fi29
+kilpailut	fi31
+kilpailuton	fi12
+kilpailuttaa	fi27
+kilpailuun	fi34
+kilpakarryt	fi3
+kilpakavely	fi13
+kilpakentta	fi3
+kilpapelaaminen	fi26
+kilpapyora	fi13
+kilpapyoraily	fi3
+kilparata	fi26
+kilparatsastaja	fi26
+kilparatsastus	fi26
+kilpasyoksy	fi3
+kilpatanssi	fi26
+kilpavarustelu	fi26
+kilpavene	fi26
+kilpelainen	fi13
+kilpi	fi37
+kilpikonna	fi34 krl4
+kilpikonna voittaa janiksen	fi3
+kilpikonnahyytelo	fi3
+kilpikonnankuori	fi26
+kilpininkas	lt12
+kilpirauhanen	fi26
+kilpirauhasen	fi25
+kilpirauhasen liikatoiminta	fi12
+kilpirauhasen vajaatoiminta	fi12
+kilpirauhashormoni	fi26
+kilpirauhassyopa	fi13
+kilpirauhastulehdus	fi12
+kilpiruoho	fi12
+kilpirusto	fi26
+kilpitulivuori	fi12
+kilpkonn	et35
+kilplasetood tegema	et22
+kilpnaare	et22
+kilpnaarme alatalitlus	et22
+kilpnaarme uletalitlus	et22
+kilpos	lt26
+kilptai	et22
+kilpukka	fi12
+kilpukut	gue4
+kilpuri	fi26
+kilraksts	lv3
+kils	lt32 vo4
+kilsa	fi26
+kilse	crh4
+kilsebal	vo4
+kilsefol	vo4
+kilsejol	vo3
+kilsekil	vo4
+kilselul	vo4
+kilsemal	vo3
+kilsetel	vo4
+kilsevel	vo4
+kilsezul	vo3
+kilsiz	tr3
+kilskrift	sv26
+kilsə	az35 azb4
+kilt	en29 sv27 fr27 pt26 de26 pl26 ro12 ceb4
+kilta	fi32
+kilti	lt43 ht4
+kiltirel	ht3
+kiltisti	fi40
+kilto	eo35
+kiltsa	et35
+kiltteys	fi26
+kiltti	fi40
+kiltu	lt14
+kiltum	vo4
+kilu	fi26 lv15 qu4 laa4
+kilu'una	twf3
+kilubanan	pam4
+kiludel	vo3
+kilul	vo4
+kilumitru	mdh4
+kilumkilom	ceb4
+kilupi	tiw4
+kilus	lt32
+kilusan	tl43
+kilusang	tl32
+kilusi	lt32 ksb4
+kilusing kusog	tl12
+kilusio	lt27
+kilusios	lt27
+kilusiu	lt14
+kiluuru	phl3
+kiluussaq	ik4
+kiluwiluwi	sw35
+kilva	kw4
+kilw	zpq4
+kilwa	mt35
+kilwagren	kw4
+kilwan	tk35
+kilwater	pl26
+kilx ɫ uvik	itl4
+kily	mg35
+kilya	tl12
+kilyawan	tl12 ceb4
+kilyd	wlm4
+kilyukad	hu12
+kilyukaszt	hu12
+kil·i	csm4
+kilɑt	cwg4
+kilɛɛk	yav4
+kilːi	nsq4 skd4
+kɔn akyi	ak4
+kɔnaŋ	mym4
+kɔnde	vai4
+kɔndu ndu	kdu4
+kɔndɔ	bxg4
+kɔndɔŋ	bas4
+kɔnflikt	kri4
+kɔngo	ksf4
+kɔngo anyɔn	ksf4
+kɔngɔ	ln4
+kɔnnɛ tu	wll4
+kɔn³¹	zyg4
+kɔnɔ	bm4
+kɔnɔntɔn	bm4
+laŋ	kyo4 mur4 kmc4
+laŋat	ket4
+laŋg s	got4
+laŋit	cwg4
+laŋ²⁴	zyg4
+laŋ³¹	aou4
+laŋ³¹ ɕaŋ⁴³	aou4
+laŋ³⁵	zyg4
+laŋ˦˧ tsɿ˦˥	wuu35
+laŋ˨˩ bɦo˩˨	wuu35
+laŋ˨˩ yɛ˩˨	wuu35
+laŋ˨˩ ɦɔ˩˨	wuu35
+laŋ˨˩ ʋai˩˨	wuu35
+laŋ⁴⁵	zyg4
+laŋ⁵²	zyg4
+laŋ⁵³	zyg4
+laŋ₁₃	bwn4
+laŋ₂₂	pha4
+laŋ₂₄ ka₅₅	tji4
+laŋ₄₄ da₃₅	pnu4
+laŋ₅₃	pnu4
+laŋ₈	bwx4
+m5	en30 pt27
+mˌat kˈaːm	coc4
+ooj	li4 mh4 tzj4
+ooje	mch4 igl3
+oojiins	oj4
+oojoima	mch4
+oojoj	mh3
+ooju	yo35
+oojuma	mch3
+osɛ	guw4
+osɛɛ	nzd4
+pa^nan	ami4
+qrib	mt35
+qrifon	az35
+qrija	az35
+qrim	az35 uz35
+qrim yarim oroli	uz35
+qrin	mt35
+qrip	az35
+qriqori təqvimi	az35
+qrivna	az35
+qriwarwar	ckv4
+s'pather	nrf4
+s'pit'a	rif3
+s'pllaindre	nrf4
+suh	sl39 sr32 hr32 bs32 en30 ms26 id23 gul4
+suha	sl33 tl32
+suha juzina	sl3
+suha sliva	sl12
+suhahdus	fi26
+suhahtaa	fi26
+suhahtelu	fi12
+suhail	ms22
+suhaimi	ms31
+suhan	hu12
+suhanni	shh3
+suhapeeli	smn3
+suhari	fi26
+suharto	en26 id25 tl22
+suhartum	akk3
+suharum	akk3
+suhay	tl12 war4
+suhbat	uz35
+suhbatdosh	uz35
+suhbatlashmoq	uz35
+suhbet	ku35
+suhch'ishch'idi	srs4
+suhdannekierto	fi12
+suhdannesykli	fi12
+suhdannevaihtelu	fi26
+suhde	fi48
+suhdekaava	fi12
+suhdeluku	fi32
+suhdesana	fi12
+suhdetoiminta	fi26
+suhdetoimintanainen	fi12
+suhdetta	fi32
+suhe	et35 sl30
+suhega	sl27
+suhem	sl28 tzo4
+suhestiyon	tl22
+suhga	xsl3
+suhi	eu35 sl31 maq4
+suhi dok	sl12
+suhih	sl30
+suhiltzaile	eu35
+suhiltzaile etxe	eu35
+suhiltzaileak	eu35
+suhistus	fi12
+suhkka	se3
+suhkoa karak	mkj4
+suhkruleht	et35
+suhkruroog	et35
+suhkruvatt	et35
+suhkur	et35
+suhkurtobi	et22
+suhl	de23 lmo4
+suhlas	sk30
+suhlasi	sk18
+suhlasia	sk13
+suhlasil	sk19
+suhlasila	sk14
+suhlasili	sk14
+suhlasim	sk22
+suhlasit	sk29
+suhlasite	sk17
+suhlasom	sk16
+suhlasu	sk16
+suhlenz	za4
+suhlienz	za4
+suhlu	ksh4
+suhmuh	yim3
+suhne	de17
+suhneleistung	de13
+suhneopfer	de13
+suhngu	tsu4
+suhnung	de13
+suho	sl32 tl22 id22
+suhog	hu12
+suhol	tl37 ceb4 bcl4 war4
+suhonen	fi27
+suhonjav	sr12 hr12 bs12
+suhpi	se4
+suhr	pal3 wiy3
+suhret	crh3
+suhrkamp	de25
+suhrn	sk17
+suhrnne udaje	sk3
+suhru	fi12
+suht	et35 fi33 ang4 goh4 osx4
+suhtamptune	fro4
+suhtaudutaan	fi28
+suhtautua	fi42
+suhtautua kevyesti	fi12
+suhtautui	fi26
+suhtautuminen	fi41
+suhtautumista	fi27
+suhtautumistapa	fi26
+suhtautuu	fi32
+suhtautuvat	fi29
+suhteellinen	fi38
+suhteellinen atomimassa	fi12
+suhteellinen enemmisto	fi3
+suhteellinen kosteus	fi12
+suhteellinen vaalitapa	fi12
+suhteellisen	fi47
+suhteellisesti	fi37
+suhteellistaa	fi12
+suhteellisuus	fi26
+suhteellisuusajattelu	fi12
+suhteellisuusperiaate	fi26
+suhteellisuusteoria	fi27
+suhteen	fi52
+suhteensa	fi27
+suhteeseen	fi28
+suhteessa	fi49
+suhteesta	fi31
+suhteet	fi44
+suhteeton	fi26
+suhteiden	fi29
+suhteisiin	fi25
+suhteissa	fi26
+suhteista	fi27
+suhteita	fi33
+suhteliselt	et35
+suhteutettu	fi28
+suhteutettuna	fi28
+suhteuttamaton	fi12
+suhthamptune	fro4
+suhtkoht	et35
+suhtlema	et35
+suhttamptune	fro4
+suhttat	se4
+suhtumine	et35
+suhu	id48 ms45 su4
+suhuaanne	fi3
+suhud	zza4
+suhuks	paw3
+suhulan	tl30
+suhumi	fi12
+suhun	su4
+suhunan	su4
+suhunya	id25 ms23
+suhuoχ	sah4
+suhupit	squ3
+suhvezdie	sk17
+suhvezdie ryby	sk3
+suhvezdie trojuholnik	sk3
+suhvli	vro4
+syəp	thp4
+ƙamus	ha35
+ɴqai₃₃	bwn4
+ειπα	el42 grc4
+ειπαμε	el37
+ειπαν	el38
+ειπανε	el24
+ειπατε	el30
+ειπε	el46
+ειπερ	grc4
+ειπεσ	el37
+ειπον	grc4
+ειπωθει	el27
+ειπωθηκε	el25
+ημουν	el41
+ημουνα	el30
+καβα	el35
+καβαισος	grc4
+καβαλα	el43
+καβαλαρια	el12
+καβαλασ	el33
+καβαλαω	el12
+καβαλετο	el12
+καβαφη	el24
+καβαφησ	el25
+καβγα	el24
+καβγαδιζω	el12
+καβγας	el12
+καβγασ	el24
+καβος	el12
+καβουρας	el12
+καβουρδιζω	el12
+καβουρι	el32
+καβρομαμουνα	el12
+καβυλη	grc4
+νυμφα	grc4
+νυμφη	el32 grc4
+νυμφιδιο	el12
+νυμφιος	grc4
+νυμφοληπτος	grc4
+ϭⲁⲗ	cop4
+ϭⲁⲗⲁϣⲓⲣⲉ	cop4
+ϭⲁⲗⲁⲩϫ	cop4
+ϭⲁⲗⲉϫ	cop4
+ϭⲁⲗⲟϫ	cop4
+ащы	kk35
+гоо саихны бүтээгдэхүүн	mn35
+гоо саихны салон	mn35
+гоо саихны хэрэгсэл	mn35
+гоо үзэсгэлэн	mn35
+гоожих	mn35
+гоон	ady4
+гоорот	yux4
+дав	uk40 ru28 kpv4 kum4
+дав гьал	kum4
+дава	mk53 bg44 kum4 gld4
+дава повод	mk12
+даваа	mn35 mk29
+даваат	mk39
+давав	uk32
+даваенны	be35
+даваи	ru49 uk48 bg35
+даваики	bg27
+даваите	uk52 ru50 bg25
+давак	yai4
+давал	ru33 mk28 bg26
+давала	ru29 uk29 bg23
+давалац	sr12
+давале	mk26
+давали	ru32 uk32 bg24
+давало	ru26 uk25
+давальнии	uk26
+давальнии відмінок	uk12
+давальны	be35
+давальны склон	be35
+давам	bg46 mk35
+давам вид	bg12
+давам за скрап	bg12
+давам израз	bg12
+давам мигач	bg12
+давам неохотно	bg12
+давам обет	bg12
+давам под наем	bg12
+давам предписание	bg12
+давам път	bg12
+давам работа	bg12
+давам титла	bg12
+давам уроци	bg12
+даваме	bg33 mk32
+даван	tyv4
+даванда	tg35
+даване	bg30
+даването	bg23
+даванчиң	ug35
+даванє	rsk4
+даваніна	rsk4
+давао	ru26 bg12
+давар	yai4
+дават	bg40
+давате	bg31 mk29
+давател	mk28
+даватель	rsk4
+давателька	rsk4
+давати	uk45 sr12 orv4
+давати напрокат	uk12
+давати хабар	uk12
+давать	ru46
+давать банкет	ru12
+давать в долг	ru12
+давать взаимы	ru12
+давать взятку	ru12
+давать всходы	ru12
+давать начало	ru12
+давать обет	ru12
+давать оплеуху	ru12
+давать отпор	ru12
+давать повод	ru12
+давать показания	ru12
+давать пощечину	ru12
+давать расценку	ru12
+давать слабину	ru12
+давать уроки	ru12
+давах	bg22
+даваха	bg25
+давац	rsk4
+даваць	be35
+даваць слабіну	be35
+давач	uk26 mk26 bg12
+давачки	mk23
+даваш	bg34 mk31
+даваше	mk29 bg27
+давая	ru28
+давај	mk29
+давајки	mk31
+давајте	mk25
+давање	mk34
+давањето	mk29
+даведацца	be35
+даведачное бюро	be35
+даведвальнік	be35
+даведвальніца	be35
+даведнік	be35
+давер	be35
+давер'е	be35
+давераны	be35
+давернік	be35
+давеча	ru28
+дави	mk25
+давид	mk44 bg42 ru41 uk38
+давида	ru27 uk25
+давидан	tg35
+давиденко	uk30
+давидов	bg31 ru26
+давидова	ru26
+давидовић	sr12
+давильня	ru26
+давильця	uk12
+давит	ru27
+давити	uk32
+давитися	uk12
+давить	ru38
+давиться	ru26
+давка	ru29
+давладеми	evn4
+давлат	tg35
+давлат арбоби	tg35
+давлати	tg35
+давлати исломи	tg35
+давлати исроил	tg35
+давлати соҳибихтиер	tg35
+давлатманд	tg35
+давлатмард	tg35
+давление	ru47
+давление крови	ru12
+давлением	ru32
+давлении	ru26
+давления	ru35
+давненько	uk27 ru25
+давни	sr12 rsk4
+давние	ru25
+давние времена	ru12
+давнии	ru34
+давним давно	uk12
+давнина	uk26 sr12
+давнини	uk29
+давнину	uk25
+давно	uk54 ru53 sr12 rsk4
+давно не бачились	uk12
+давно не виделись	ru12
+давности	ru30
+давность	ru26
+давності	uk28
+давным	ru27
+давным давно	ru12
+давньоангліиськии	uk12
+давнього	uk26
+давньогрецька мова	uk12
+давньокитаиськии	uk26
+давньоримськии	uk26
+давньоруська	uk26
+давньоруськии	uk26
+давня	uk28
+давнєише	rsk4
+давнєиши	rsk4
+давні	uk30
+давніи	uk39
+давніна	rsk4
+давніх	uk30
+даводзіцца	be35
+давои зидди заҳр	tg35
+давол	tg35 mdf4
+даволков	myv4 mdf4
+даволі	be35
+давос	ru29
+давот	tg35
+давр	tg35
+давра	tg35
+давраи сулх	tg35
+давраи яхбанди	tg35
+давриш	uby4
+даврон	tg35
+давс	mn35
+давсаг	mn35
+давсг	xal4
+давсн	xal4
+давстаи	mn35
+давсу	ulc4
+даву	lbe4
+давулгъа	kum4
+давхар	mn35
+давхар харьяалал	mn35
+давхар хос хөлтөн	mn35
+давхар цэг	mn35
+давхарга	mn35
+давхрг	xal4
+давчуу орчноос аих	mn35
+давчуу орчноос эмээх	mn35
+давыд	ru26 tt4
+давыдов	ru28
+давыдова	ru25
+давыл	tt4
+давын	os4
+давьць	cu4
+давя	bg12
+давя се	bg12
+давяраць	be35
+давід	be35
+давіцца	be35
+еснаф	mk29 bg12
+з різдвом	uk12
+з різдвом христовим	uk12
+ижад	ba4
+ижал	xdq4
+лък	bg37
+лъка	bg26
+лъкатушен	bg12
+лъки	bg27
+тәж	kk35
+тәжигистан	tk35
+тәжикче	tk35
+тәжрибә	ba4
+тәжік	kk35
+тәжікстан	kk35
+тәжірибе	kk35
+тәжірибеленуші	kk35
+тәжірибелі	kk35
+тәжүид	ba4
+уж	ru53 inh4 koi4 kpv4 rsk4 udm4
+хљеб	sr12
+цуфеж	mk12
+чеи	ru43 cv4 myv4 kjh4
+чеи курки	cv4
+чеиз	mk26 bg12
+чеиндж	bg12
+чеини	bg23
+чеир	ky35
+чеирек	ky35
+чеис	bg24
+щиззет	enf4
+щизы	enf4
+ылжыр	ky35
+ылжыроо	ky35
+џвака	mk30
+џвакање	mk26
+һөөшкэ	kim4
+ախ	hy35
+ընգղայ	xcl4
+մրուր	hy35 xcl4
+אעבת עמולעת	he12
+הנתבע	he28
+הנתון	he30
+הנתונים	he37
+הנתיב	he28
+חום	he48
+ספטמבר	he45
+רחפת	he26
+اېٹېك سكا	gwt4
+تعني	ar40
+تعنيه	ar26
+تل	ar46 ur42 fa41 pa35 ps35 bsk4 arz4 gwt4 ks4 ayl4 ary4 ota4 ajp4
+جلتا	ur29
+جلتي	ur30
+جلتي جھاڑي	ur12
+جلتے	ur30
+ذيب	ar36 ms12 afb4 acw4
+ذيب الارض	ar12
+ذيب في ثوب حمل	ar12
+ذيب كبير سيي	ar12
+ذيبه	ar26
+ذيبه المهل	ar12
+ذيبه حماميه مجموعيه	ar12
+ذيبه حمراء	ar12
+ذيبهالمهل	fa12
+شوف	ar27
+شوفاج	apc4
+شوفان	ar27 fa12 acw4
+شوفان مزروع	ar12
+شوفاژ	fa33
+شوفر	fa12
+شوفرات	aeb4
+شوفه	ar26 ajp4
+شوفير	ajp4
+شوفينيه	ar26
+غزا	ar35
+غزال	ar36 fa35 ur22 arz4 ary4
+غزال افريقايي	fa12
+غزالي	ur27 fa27
+غزالہ	ur24
+فلي	aeb4
+فليتا	ar12
+فليتشه	ayl4
+فليجه	aeb4
+فليس	ar35
+فليش	ur24
+فليفله	ar26
+فليفله حوليه	ar12
+فليفله دغليه	ar12
+فليفله شايعه	ar12
+فليفله شجيريه	ar12
+فليكس	ur24
+فليكن	ar27
+فلين	ar34 fa24
+فلينه	ar26
+فليٹ	ur42
+فليٹس	ur29
+فليپين	ckb4 bgn4
+فليگ	ur25
+فليۇگېر	ug35
+قصہ	ur45 bal4 ks4
+قصہ گو	ur12
+كاڵ	ckb4
+كاڵانە	ckb4
+كاڵەك	ckb4
+كبزه	ota4
+ميو	fa34 ur28 ayl4 apc4
+ميوان	fa12 ckb4
+ميوانه	fa12
+ميواني	ckb4
+ميواو	ckb4
+ميوتوما	ug35
+ميور	ps35
+ميورقه	ar26
+ميورمانسك	ar12
+ميوز	fa12
+ميوزك	ur32
+ميوزيكل	ur24
+ميوزيم	ur40
+ميوزين	ug35 ar12 fa12
+ميوزڪ	sd35
+ميوسلي	ar12
+ميوغلوبين	ar12
+ميوفته	fa31
+ميوكارديت	fa12
+ميوكومما	ug35
+ميول	ar26
+ميومد	fa31
+ميومدم	fa25
+ميومدي	fa22
+ميون	fa37
+ميون رودون	mzn4
+ميونخ	ar39 ur35 pnb4
+ميونر	plk4
+ميونسپل	ur32
+ميونسپلٹي	ur23
+ميوني اسيا	mzn4
+ميوني افريقا	mzn4
+ميوني امريكا	mzn4
+ميونيخ	ar38 arz4
+ميوه	fa48 avd4 chg4 afb4 ota4 tly4
+ميوه اژدها	fa12
+ميوهاوري	fa12
+ميوهزدايي	fa12
+ميوههاي خشكشده	fa12
+ميوههاي شيرينشده	fa12
+ميوههاي مغزدار شيا	fa12
+ميوههاي مغزدار ماكاداميا	fa12
+ميوههاي نرم	fa12
+ميوههاي گلساعتي	fa12
+ميوه‌ها	fa25
+ميوه‌هاي	fa25
+ميوو	sd35
+ميويه	ar33
+ميوٹ	ks4
+ميوگلوبين	ug35 fa12
+ميوہ	ur34 phr4 scl4
+ميوے	ur21
+ميوە	ckb4
+ميوݳ	bsk4
+نېهامېدل	ps35
+پڇھالي	plk4
+چاب زن	mzn4
+چابك	fa34 ur31
+چابهار	fa32
+چابي	ur37 ps35
+چابياں	ur23
+چابہار	ur21
+گلہ	ur41
+گلہرؠ	ks4
+گلہري	ur30
+گݣݵ	bsk4
+ہوچكا	ur34
+ہوچكاہے	ur25
+ہوچكي	ur36
+ہوچكے	ur34
+ܣܐܡ	aii4
+ܣܐܡ ܐܒܪܐ	aii4
+ܣܐܡ ܐܝܕܐ	aii4
+ܣܐܡ ܒܠܐ	aii4
+ܣܐܡ ܚܝܪܗ	aii4
+ܥܓܠ	syc4
+ܥܓܠܬܐ	aii4 syc4
+ލަފު	dv4
+ލަފުޒު	dv4
+अब की बार	hi12
+अब नहीं	hi12
+उनहत्तर	hi12
+गव्य	sa4
+गव्यूति	sa4
+गव्हाचे पीठ	mr35
+गव्हाणी घुबड	mr35
+छोकिरी	sd35
+जवति	sa4
+टॉम	hi27
+टॉमस	mr35
+टॉमाहॉक	mr35
+टॉमी	mr35 hi20
+ढाड	ne35
+निहत्थे	hi23
+निहाई	hi12
+निहायत	hi33
+निहार	hi22
+निहारना	hi12
+निहारने	hi20
+निहारिका	hi33
+निहाल	hi25
+निहित	hi31
+निहितार्थ	hi21
+निहुरिरहेको व्यक्ति	ne35
+निहोनियम	hi12
+यूएई	hi26
+यूएन	ne35 hi25
+यूएस	hi30
+यूएस डॉलर	hi12
+यूएसए	hi26
+यूएसबी	hi22
+रोवर	hi22
+रोव्हर	mr35
+सरवर	hi12
+অপসারণ	bn34
+অপসারণের	bn31
+অপসারন	bn24
+অপসারিত	bn25
+আজব	bn45
+উরশ্ছদ	bn12
+খবিছ	as4
+নেশন	bn25
+নেশনস	bn27
+নেশন্স	bn23
+নেশা	bn44
+নেশাখোর	bn26
+নেশাগ্রস্ত	bn23
+নেশায়	bn29
+নেশার	bn27
+ভিন	bn36 as4
+ভিনদেশী	bn23
+ভিনসেন্ট	bn39
+ভিনসেন্ট ভ্যান গখ	bn12
+ভিনসেন্ট ভ্যান গগ	bpy4
+ভিনেগার	bn35
+ভিন্ন	bn53
+ভিন্নতর	bn24
+ভিন্নতা	bn30
+ভিন্নতার	bn23
+ভিন্নভাবে	bn27
+ভিন্নমত	bn26
+ভিন্নমতাবলম্বী	bn27
+সর্কার	bn12
+সর্জি	bn12
+সর্জিকা	bn12
+সর্তক	bn27
+সর্দার	bn32
+সর্দি	bn38
+সর্প	bn36
+সর্ব	bn45
+সর্বকনিষ্ঠ	bn27
+সর্বকামিতা	bn12
+সর্বকালের	bn32
+সর্বক্ষেত্রে	bn24
+সর্বজন	bn23
+সর্বজনীন	bn28
+সর্বত্র	bn34
+সর্বত্রই	bn26
+সর্বদলীয়	bn27
+সর্বদা	bn46
+সর্বদাই	bn30
+সর্বনাম	bn26
+সর্বনাশ	bn30
+সর্বনাশা	bn23
+সর্বনিম্ন	bn33
+সর্বপ্রথম	bn34
+সর্ববৃহৎ	bn45
+সর্বব্যাপী	bn23
+সর্বভারতীয়	bn31
+সর্বভুক	bn26
+সর্বমোট	bn32
+সর্বশক্তি	bn24
+সর্বশক্তিমান	bn28
+সর্বশেষ	bn42
+সর্বশেষে	bn26
+সর্বশ্রেষ্ঠ	bn33
+সর্বসম্মত	bn23
+সর্বসাধারণের	bn26
+সর্বস্তরে	bn25
+সর্বস্তরের	bn28
+সর্বস্ব	bn26
+সর্বস্বত্ব সংরক্ষিত	bn12
+সর্বহারা	bn32
+সর্বাগ্রে	bn24
+সর্বাত্মক	bn30
+সর্বাধিক	bn35
+সর্বাধিক কৰক	as4
+সর্বাধিনায়ক	bn36
+সর্বাপেক্ষা	bn26
+সর্বোচ্চ	bn53
+সর্বোচ্চ আদালত	bn12
+সর্বোত্তম	bn41
+সর্বোপরি	bn31
+সর্বোৎকৃষ্ট	bn23
+সর্ম্পক	bn23
+সর্ম্পকে	bn28
+ਗਦਰ	pa35
+ਫ਼ੁਟਬਾਲ	pa35
+ਹੁੰਮ੍ਹ	pa35
+અલ્જિરિયા	gu35
+અલ્જીરિઆ	gu35
+અલ્જીરિયા	gu35
+અલ્ઝાઇમર રોગની	gu35
+અલ્પાકા	gu35
+અલ્બેનિયા	gu35
+અલ્લડ઼	vgr4
+અલ્લાહ	gu35
+અલ્લાહાબાદ	gu35
+અલ્લાહુ અકબર	gu35
+અલ્હાબાદ	gu35
+આતુર	vgr4
+આબદસ્ત	gu35
+બાગ	gu35
+બાગકામ	gu35
+મુખ	gu35
+મુખ મૈથુન	gu35
+મુખત્રિકોણ	gu35
+મુખપૃષ્ઠ	gu35
+મુખ્યત્વે	gu35
+ଏଯ	mha4
+ମୁମ୍ବାଇ	or4
+ଲେବାନନ୍	or4
+ଲେବୀୟ ପୁସ୍ତକ	or4
+ஆகத்து	ta27
+தூக்க	ta33
+தூக்கணம்	ta12
+தூக்கணாங்குருவி	ta12
+தூக்கத்தில்	ta30
+தூக்கத்தை	ta28
+தூக்கமின்மை	ta27
+தூக்கம்	ta47
+தூக்கான்	ta12
+தூக்கி	ta42
+தூக்கிக்	ta29
+தூக்கிச்	ta29
+தூக்கிட்டு	ta31
+தூக்கிப்	ta32
+தூக்கிய	ta26
+தூக்கில்	ta29
+தூக்கு	ta44
+தூக்குத்	ta26
+தூக்கும்	ta29
+நீம்	ta12
+ఎండకాలము	te35
+ఎండదెబ్బ	te35
+ఎండమావి	te35
+ఎండా వానలో కుక్కల	te35
+ఎండు	te35
+ఎండు గడ్డి	te35
+ఎండు మిరపకాయ	te35
+ఎండుద్రాక్ష	te35
+ఎండె	kfb4
+ఎండోస్కోప్	te35
+పోప్	te35
+ಖಭೌತ ಶಾಸ್ತ್ರ	kn35
+ತೊಪ್ಪಿಗೆ	kn35
+ಸಹಿ	kn35
+ಸಹಿಸು	kn35
+ಸುತ್ತಳತೆ	kn35
+ಸುತ್ತಿಗೆ	kn35
+ഓഡിറ്റോറിയം	ml35
+ചതകുപ്പ	ml35
+വൻപയർ	ml35
+එළුවා	si35
+ජාවා	si35
+රෝස	si35
+රෝස මල	si35
+คณบดี	th35
+ซอย	th35
+ซีงะฮ	urk4
+ซีงี	urk4
+ลอนดอน	th35
+อูตก	urk4
+ຍຸພະ	lo35
+ཟུར	bo35
+ཟུར་གསུམ	bo35
+ཟུར་ཆ	bo35
+ཟུར་དགུ	bo35
+ཟུར་དགུའི་དབྱིབས	bo35
+ཟུར་བདུན་གྱི་དབྱིབས	bo35
+ཟུར་བརྒྱད་མ	bo35
+ཟུར་ཟ	bo35
+ཟུར་འཇོག་བྱེད	bo35
+ကိတိာ်	ksw4
+ကိတ်ဗာဒီ	my35
+ကိတ်မုန့်	my35
+ပိူင်ႇ	shn4
+ပိူဝ်	shn4
+ပိူဝ်ႈ	shn4
+ပိူၵ်ႇ	shn4
+ပိူၼ်ႈ	shn4
+မ ဗၞး	mnw4
+ယ	mnw4
+လူဆိုး	my35
+အဘီ	my35 ksw4
+ၻေၵၢမဵတ	shn4
+აღვირი	ka35
+აღვიძებს	ka35
+აღვსებაჲ	oge4
+ტლაპო	ka35
+ძამლი	oge4
+ᄌᆞ미	jje4
+ᄌᆞ미지다	jje4
+መጓዓዝያ	ti4
+ሲሚንቶ	am35
+ሴፕቴ	am35
+ሴፕቴምበር	am35 tig4 ti4
+በረኸ	ti4
+ቡሪቶ	am35
+እግር	am35 agj4 gez4
+እግር ኳስ	am35
+ᐱᐚᐱᐢᐠ	cr4
+ᓂᕿᑐᐃᓐᓇᖅ	iu4
+រះមុខ	km35
+᠔	mn35
+ᠶᠣᠪᠣ	mnc4
+ᮙᮠᮘᮛᮒ	su4
+ᱩᱸᱴ	sat4
+⠈	lb4
+ⲕⲁⲡϣⲱ	cop4
+ⲕⲁⲡⲡⲁ	cop4
+ⲕⲱ ⲉⲃⲁⲗ	cop4
+ⲕⲱ ⲉⲃⲟⲗ	cop4
+ⲙⲏ	cop4
+ⲡⲓⲛ	cop4
+ⲱⲛⳉ	cop4
+。	ja12
+くー	yoi4
+ぶつぶつ言う	ja12
+みず	ja12
+みなか	mvi4 rys4
+ウィークデー	ja26
+ウィーチャット	ja26
+ウィーン	ja39
+サオラ	ja12
+トブルローヌ	ja12
+バイス	ja26
+バイスロイ	ja12
+ボウラー	ja26
+リリック	ja30
+レザー	ja35
+㟼	yue35
+㿶	yue35
+三日はしか	ja12
+二十三	yue35 ja12
+人でなし	ja28
+什锦	yue35
+俪	yue35
+公爵	yue35 ja34
+十人並み	ja12
+千米	yue35
+咬住	yue35
+嘔吐する	ja12
+埤	yue35 hak35 ja12 ko12
+夜明け	ja38
+夭死	ja12
+好評	ja43
+嫁ぐ	ja26
+寡	yue35 hak35 ja26 ko12 vi12
+後年	wuu35
+忞	yue35 hak35
+換	yue35 hak35 ja30 ko12
+擤む	ja12
+敬虔な	ja12
+日本銀行	ja30
+早く早く	ja12
+時差ぼけ	ja12
+最高会議	ja12
+柘	yue35 hak35 ja26 ko12
+構造	ja48
+歌人	ja28
+歯茎音	ja12
+毕	yue35
+治療	ja48 yue35
+洮南	yue35
+海膽	yue35
+満足	ja48
+濒	yue35
+無ん	ryu4
+珏	yue35
+生命力	ja12
+発病	ja30
+砂岩	ja26
+種子	ja37 wuu35 gan4
+空耳	ja30
+第2四半期	ja12
+築	ja35 yue35 hak35 ko12 vi12
+胡蜂	yue35
+若手	ja42
+菃	yue35
+葉護	ja12
+薬物治療	ja12
+蜂巢	yue35
+蟀	yue35 hak35
+製糸業	ja12
+記念物	ja12
+讽	yue35
+辺	ja45 yue35
+追悼式	ja12
+適時の	ja12
+金持ち	ja44
+金持ちの	ja12
+鎮賚	yue35
+陰陽	ja37
+鞴	yue35 ja26 ko12
+飴ん棒	ja12
+ꀁꆓ	ii4
+ꁓꍹꆶ	ii4
+ꃘꌺ	ii4
+ꇓꎓꌺ	ii4
+ꎫ	ii4
+ꏮꇉ	ii4
+ꕮꕜꕭꔻꕪ	vai4
+ꜥꜥw	egy4
+ꦧꦺꦴꦁ	jv4
+ꦧꦺꦴꦏꦺꦴꦁ	jv4
+ꦧꦺꦴꦗꦺꦴ	jv4
+ꦧꦺꦴꦠꦺꦴꦃ	jv4
+ꦧꦺꦴꦧꦺꦴꦠ꧀	jv4
+ꦧꦺꦴꦧꦿꦺꦴꦏ꧀	jv4
+ꦧꦺꦴꦫꦺꦴꦏ꧀	jv4
+ꪡ꫁ꪱ	blt4
+ꪡ꫁ꪱꪵꪠ꫁	blt4
+ꭶꮑꭿ ꮧꭸꮺꮆꮧ	chr4
+ꭼꮹꮓꮝꮣ	chr4
+관광공사	ko21
+국련 총회	ko12
+국제 관계	ko12
+국제 단위	ko12
+국제 련합	ko12
+국제 연맹	ko12
+국제 연합	ko12
+국제 연합 안전 보장 이사회	ko12
+국제 음성 기호	ko12
+국제 축구 련맹	ko12
+국제 축구 연맹	ko12
+국제 통화 기금	ko12
+국제 표준 도서 번호	ko12
+국제 표준화 기구	ko12
+누ᇇ부텨	okm4
+당선자	ko27
+대가족	ko12
+도중	ko44
+랜	ko42
+리볼버	ko31
+머리물비누	ko12
+미나미	ko26
+밀물	ko12
+방데미에르	ko12
+벤호사	jje4
+비소	ko33
+사하	ko34
+삼성	ko49
+새위	jje4
+서리얼리즘	ko12
+서혜부	ko12
+세속	ko36
+송장	ko32
+시상을 버리다	jje4
+시염	jje4
+십자말	ko12
+육십년대	ko12
+이리듐	ko12
+일대일	ko12
+자	ko63
+지철기	ko12
+치아바타	ko12
+한다구	ko28
+한다구요	ko24
+합계	ko38
+𐌼𐌴𐌽𐌰	got4
+𐌼𐌴𐌽𐍉𐌸𐍃	got4
+𐰀𐰴	otk4
+𒄭𒄿𒆷𒀸	hit4
+𒊭𒀭𒄴𒍣	hit4
+𒐼𒀝	elx4
+𗌏	txg4
+𗬉	txg4
+𘌃	txg4
+𘜀	txg4

@@ -1,0 +1,3095 @@
+'aa	gun4 aht3 nmn3
+'aa'	nv3
+'aak'eed	nv3
+'aany	dih3
+'aapalata	sxr3
+'aashaa	dih3
+'aat	aht3
+'aatl'	aht3
+'aaw	dih3
+'aaxe	aht3
+7	ko61 tr58 hu58 ru58 vi57 lt57 ta57 cs56 id56 ro56 pl56 en56 no55 pt55
+abg	id27 ms23
+abga	mos3
+abgabe	de40
+abgaben	de29
+abgabenfrei	de26
+abgabenpflichtig	de26
+abgabepreis	de26
+abgang	de38
+abgangig	de13
+abgangszeugnis	de26
+abganithtan	nus4
+abgas	de30
+abgasleitung	de26
+abgauscht	lb4
+abgebaut	de30
+abgeben	de44
+abgebildet	de29
+abgebildeten	de24
+abgebrannt	de34
+abgebrochen	de31
+abgedeckt	de27
+abgedreht	de23
+abgedroschen	de26
+abgedroschene phrase	de12
+abgedroschenheit	de12
+abgedruckt	de24
+abgefahren	de26
+abgefallene	de26
+abgefallener	de26
+abgefallenes laub	de12
+abgefangen	de23
+abgefaste kante	de12
+abgefeimt	de26
+abgefeuert	de23
+abgefuhrt	de20
+abgefullt	de18
+abgegeben	de32
+abgegebenen	de24
+abgegrenzt	de32
+abgehalten	de29
+abgehangt	de10
+abgehangte decke	de3
+abgehartet	de13
+abgehen	de34
+abgehoben	de25
+abgeholt	de30
+abgehort	de10
+abgeht	de27
+abgekartetes spiel	de12
+abgeklartheit	de13
+abgekurzt	de10
+abgelagert	de29
+abgelaufen	de28
+abgeld	de12
+abgelegen	de28
+abgelegenen	de23
+abgelegt	de29
+abgelehnt	de44
+abgeleitet	de28
+abgelenkt	de26
+abgeliefert	de25
+abgelost	de15
+abgemacht	de30
+abgemagert	de28
+abgemagertheit	de12
+abgemildert	de26
+abgeneigt	de32
+abgenommen	de30
+abgenutzt	de30
+abgeordnete	de42
+abgeordneten	de34
+abgeordnetenhaus	de36
+abgeordneter	de39
+abgerechnet	de24
+abgereichertes uran	de12
+abgerissen	de29
+abgerufen	de28
+abgerundet	de35
+abgesagt	de30
+abgesandte	de27
+abgesandter	de26
+abgeschafft	de29
+abgeschaltet	de27
+abgeschieden	de28
+abgeschiedenheit	de30
+abgeschlagen	de33
+abgeschlossen	de37
+abgeschlossene	de25
+abgeschlossenen	de26
+abgeschnitten	de29
+abgeschoben	de27
+abgeschossen	de26
+abgeschragte kante	de3
+abgeschrieben	de24
+abgeschwacht	de18
+abgesehen	de36
+abgesehen von	de12
+abgesetzt	de30
+abgesichert	de26
+abgesondert	de26
+abgesperrt	de32
+abgespielt	de24
+abgesprochen	de26
+abgestanden	de26
+abgestellt	de27
+abgestimmt	de40
+abgestumpft	de28
+abgesturzt	de13
+abgetragen	de23
+abgetrennt	de24
+abgewickelt	de25
+abgewiesen	de27
+abgewohnen	de16
+abgezogen	de29
+abgibt	de25
+abgiessen	de3
+abgleich	de31
+abgot	goh4
+abgott	de26
+abgotterei	de13
+abgottschlange	de12
+abgrenzen	de32
+abgrenzung	de39
+abgrund	de38
+abgrunde	de10
+abgrundig	de13
+abgua	vo3
+abgunst	de12
+abgur	shi4
+abguss	de26
+abgərdən	az35
+bsrb	is29
+cef	ms31 lld4
+cefa	eo22 crh4
+cefa afergvida oficisto	eo22
+cefa fako	eo22
+cefa komputilo	eo22
+cefa strato	eo22
+cefafero	eo22
+cefajo	eo22
+cefal	pl12
+cefalalgia	es12
+cefalea	it30 es27 cs26
+cefaleia	pt26
+cefalgia	it12
+cefalgie	cs12
+cefalka	pl3
+cefalo	it26
+cefalofo	gl35 it12
+cefalone	it26
+cefalopod	ro12
+cefalopode	it26 sq22 pt13
+cefalopodes	pt13
+cefalopodi	it26
+cefalopodo	eo35 gl22 es13
+cefalopodos	es13
+cefalosporin	cs26
+cefalosporina	es26 pt26 it26 ca26
+cefalosporyna	pl26
+cefalotorace	it26 ro12
+cefalotorax	es13 pt13
+cefang	ami4
+cefangelo	eo22
+cefanja	eo35 lv12 dsb4 hsb4
+cefanjas gramata	lv3
+cefaro	nap4
+cefartikolo	eo22
+cefas	es26 pt26
+cefcirklo	eo22
+cefdirektoro	eo22
+cefe	eo22
+cefeco	eo22
+cefejas	lt3
+cefel	sq22
+cefenirejo	eo22
+cefeo	gl35 eo35 es26 it26
+cefepiskopo	eo22
+cefeu	pt26 ca26 ro12
+cefeus	es12 cs12
+cefeusz	pl12
+cefey	ba4
+ceff	bzt4
+ceffiguro	eo22
+cefflegistino	eo22
+ceffone	it28
+ceffyl	cy35
+ceffyl pren troea	cy35
+cefgeneralo	eo22
+cefi	zza3
+cefiro	es13
+cefkarto	eo22
+cefkomputilo	eo22
+cefkonsulo	eo22
+cefkuiristo	eo22
+cefkvartiro	eo22
+ceflando	eo22
+ceflis	sq35
+ceflitero	eo22
+cefloj	sq35
+cefmangajo	eo22
+cefmango	eo22
+cefmasto	eo22
+cefmemoro	eo22
+cefministrejo	eo22
+cefministro	eo22
+cefn	cy35 kw4
+cefn codi	cy35
+cefn gwlad	cy35
+cefn llwyfan	cy35
+cefn y daflod	cy35
+cefnddant	cy35
+cefndedyn	cy35
+cefnder	cy35
+cefndryd	cy35
+cefnfor	cy35
+cefnfor arctig	cy35
+cefnfor india	cy35
+cefnfor iwerydd	cy35
+cefnfor tawel	cy35
+cefnfor y de	cy35
+cefnfor yr arctig	cy35
+cefnfor yr iwerydd	cy35
+cefngymal	cy35
+cefnog	cy35
+cefnogaeth	cy35
+cefnogol	cy35
+cefnogwr	cy35
+cefnwlad	cy35
+cefo	eo22
+cefontes	ast4
+ceforgano	eo22
+cefparte	eo22
+cefparto	eo22
+cefpastro	eo22
+cefpersono	eo22
+cefprocesoro	eo22
+cefprocezilo	eo22
+cefran	fr13
+cefredaktoro	eo22
+cefrolanto	eo22
+cefrolulo	eo22
+cefsaltilo	eo22
+cefservisto	eo22
+cefsipo	eo22
+cefstila	eo22
+cefstono	eo22
+cefstrato	eo22
+cefsubtenantilo	eo22
+cefsubtenanto	eo22
+ceftabulo	eo22
+ceftemo	eo22
+ceftera cinio	eo22
+ceftitolo	eo22
+ceftriaxon	cs26
+ceftriaxona	es26
+ceftriaxone	fr26
+cefulo	eo22
+cefurbo	eo22
+cefuroxim	cs12
+cefuzanto	eo22
+cefverko	eo22
+cefveziro	eo22
+cefvojo	eo22
+ea	ro58 en38 ga35 la35 mi4 rup4 nfl4 bar4 haw4 ang4 pdt4 rm4 klw4 cja4
+ehe	de49 et35 ote4 pdt4 xto4 vot4 sah4 mi3
+ehe ohne trauschein	de12
+ehe:e	ksb4
+ehe:n	rof4
+ehea	mi3
+eheahnliche gemeinschaft	de3
+eheanbahnung	de26
+ehebescheinigung	de12
+ehebracharstwo	dsb4
+ehebrechen	de26
+ehebrecher	de26
+ehebrecherin	de26
+ehebruch	de31 pdt4
+ehebruch begehen	de12
+ehecalquixohuayan	nah3
+ehecatehuiltic	nci3 nah3
+ehecatl	nhn4 nci4
+ehecatlanonotzaloni	nhn4
+ehecatlanonotzqui	nah4
+ehecayoh	nci4
+ehecayoh quiyahuitl	nci4
+ehedydd	cy35
+ehedydd llwyd	cy35
+ehedydd traeth	cy35
+ehefrau	de43
+ehefrau des hausherrn	de12
+ehefrauen	de23
+ehefru	pdt4
+ehegatte	de28
+ehegatten	de24
+ehegespons	de12
+ehejepei	wau4
+ehek	kw4
+ehekiera	mi4
+ehekutibo	tl38
+ehelamalikenkw	unm3
+eheleute	de33
+ehelich	de26
+ehelos	de26
+ehelyett	hu32
+ehem	de26 ms24
+ehemalig	de26
+ehemalige	de36
+ehemalige jugoslawische republik mazedonien	de12
+ehemaligen	de37
+ehemaliger	de42
+ehemaliges	de23
+ehemals	de40
+ehemann	de43
+ehemann und ehefrau	de12
+ehemaun	pdt4
+ehemmiyet	tr12
+ehemoligi jugoslawischi republik mazedonie	gsw4
+ehemoniya	tl12
+ehemplo	tl32
+ehemundig	de3
+ehen	de26 hu12 wau4
+ehen marad	hu3
+ehenhal	hu3
+ehenog	amn4
+ehenta ahkensink	unm3
+ehenta lixink	unm3
+ehentasalasink	unm3
+ehentawisek	unm3
+ehepaar	de39
+ehepartner	de34
+ehepartnerin	de26
+ehepikw	atj4
+eher	de53 hrx4
+ehering	de29
+eherlich	hrx4
+eherlichkeet	hrx4
+eherlichkeit	hrx4
+ehersisyo	tl43 ceb4 hil4
+ehersisyong	tl23
+ehersito	tl12 gn3
+ehes	hu34 unm4
+ehes ember nem valogat	hu3
+ehescheiden	pdt4
+ehescheidung	de26
+eheschliessung	de23
+ehesek	hu15
+eheshantek	unm3
+ehesten	de27
+ehestifter	de26
+ehestiftung	de26
+eheta	tkl3
+ehetek	hu24
+ehetere	mi4
+eheto	hu26
+ehetzapocuahuitl	nah4
+ehetzapotl	nah4
+ehetʰa	guu4
+eheu	la35
+eheurkunde	de26
+ehevermittler	de12
+ehevermittlung	de26
+ehevertrag	de30
+ehevorgestern	de12
+eheweib	de26
+eheyotzapotl	nah4
+eheys	fi26
+eheytys	fi26
+eheytyshoito	fi12
+ehezes	hu21
+ehezik	hu17
+ehezzoh	nci4
+fʋni	cho4
+i kabul	zu22
+i kaliningrad	zu22
+i kamchatka	zu22
+i kampala	zu22
+i katakana	zu22
+i kathmandu	zu22
+i kauh	kix3
+i kauhale	haw4
+i kazakhstan	zu22
+i kaʔ	lhu4
+i kdyz	cs3
+i ke	tma3
+i kenaqur	sq22
+i kenya	zu22
+i keq	sq35
+i ketvirtis	lt12
+i khartoum	zu22
+i kiev	zu22
+i kigali	zu22
+i kiribati	zu22 gil3
+i km m f27	egy3
+i kolkata	zu22
+i kona he	rap3
+i koniec	pl12
+i koniec kropka	pl12
+i konings	af35
+i konkurs	sv12
+i kontakt	no12
+i kor	sv3
+i korean	zu22
+i korintus	jv4
+i korthet	sv12 no12
+i korus	sv12
+i kosovo	zu22
+i kpa mo pɛ	ada4
+i kraft af	da12
+i kraft av	sv12 no12
+i krasnoyarsk	zu22
+i krig och karlek ar allt tillatet	sv3
+i krig og kaerlighed gaelder alle kneb	da3
+i kripur	sq35
+i kropka	pl12
+i kuala lumpur	zu22
+i kuching	zu22
+i kujdesshem	sq22
+i kuwait	zu22
+i kvall	sv3
+i kveld	no12 nn4
+i kvold	is3 fo3
+i kwartal	pl3
+i kwita	pl12
+i kyrgyzstan	zu22
+inc	en48 tl38 cy35 sk31 bg30 nl30 ro30 es30 lt29 tr29 fr28 id28 de28 it28
+inc o data	ro3
+inc'mode	nrf3
+inc'o c	mym3
+inca	ro44 ca38 es38 pt36 la35 it34 fr30 en30 nl28 ang4 zza3
+inca allah	rhg3
+inca nu	ro3
+inca o	ro3
+inca o data	ro3
+inca un	ro3
+incaddu	sdn3
+incadrarea	ro12
+incadrat	ro16
+incadrata	ro12
+incadrate	ro13
+incadreaza	ro18
+incaeduus	la35
+incagliare	it26
+incagliarsi	it26
+incaierare	ro18
+incala	ro3
+incalara	ro3
+incalca	ro22
+incalca o promisiune	ro3
+incalcare	ro24
+incalcarea	ro16
+incalcari	ro12
+incalcat	ro18
+incalcolabile	it28
+incalculabil	ro12
+incalculable	es31 fr30 ca29 en25
+incaleca	ro3
+incallidus	la35
+incalorirsi	it12
+incaltaminte	ro25
+incaltator de pantofi	ro3
+incalzante	it30
+incalzeste	ro14
+incalzi	ro21
+incalzire	ro28
+incalzire centrala	ro3
+incalzire globala	ro3
+incalzire prin pardoseala	ro3
+incalzirea	ro16
+incalzirii	ro11
+incalzit	ro13
+incalzitor	ro3
+incam yomntla	xh35
+incam yomzantsi	xh35
+incamerare	it26
+incamminare	it26
+incanca	xh35
+incancellabile	it26
+incancherire	it12
+incanda	xh35
+incandescence	fr27
+incandescente	it30
+incandescenza	it26
+incannucciata	it12
+incannucciatura	it12
+incansabel	gl22
+incansable	gl35 ca35 es34
+incansables	ca21
+incansavel	pt21
+incanta	ro17
+incantamento	ia4
+incantamentum	la35
+incantare	it30 ro20
+incantare pentru ochi	ro3
+incantat	ro28
+incantata	it23 ro14
+incantati	ro15
+incantatie	nl26 ro3
+incantatio	la35
+incantation	fr28 en26
+incantato	it34
+incantatoare	ro12
+incantator	la35 ro20
+incantatrice	it26
+incantesimi	it24
+incantesimo	it36
+incantevole	it36
+incanto	it36
+incantu	co4
+incapabil	ro36
+incapable	fr43 en37
+incapables	fr29
+incapac	ca29
+incapace	it41
+incapaces	es28
+incapaci	it30
+incapacidad	es40
+incapacidad temporal	es12
+incapacidade	pt39
+incapacita	it28
+incapacitado	es29
+incapacitar	pt26 ca26
+incapacitat	ca39
+incapacitate	ro32
+incapacitatea	ro27
+incapacite	fr27
+incapacos	ca14
+incapatana	ro3
+incapatanare	ro3
+incapatanat	ro21
+incapator	ro3
+incapaz	pt41 es41
+incapazes	pt27
+incape	ro13
+incapea	ro19
+incapelarse	vec3
+incapere	ro26
+incaperea	ro12
+incaperi	ro15
+incaperile	ro11
+incaponirsi	it26
+incapsula	ro3
+incapsulare	it26 ro3
+incapsulato	it26
+incar	id26
+incaran	id27
+incarca	ro20
+incarcare	ro16
+incarcarea	ro13
+incarcat	ro18
+incarcata	ro16
+incarcate	ro16
+incarcati	ro13
+incarcator	ro21
+incarcatura	ro25
+incarcera	ro3
+incarcerare	it26 ro3
+incarcerat	ro12
+incarceration	en34 fr20
+incarcerazione	it27
+incarcere	fr10
+incarcerer	fr13
+incaricare	it27
+incaricarsi	it26
+incaricata	it26
+incaricati	it27
+incaricato	it41
+incaricato d'affari	it12
+incarichi	it30
+incarico	it44
+incarna	it23 ro12
+incarnacion	fro4
+incarnare	it27
+incarnat	fr26
+incarnatie	ro3
+incarnatio	la35
+incarnation	fr36 en34
+incarnato	it32
+incarnazione	it34
+incarne	fr29
+incarnee	fr10
+incarner	fr36
+incartamento	it26
+incartapecorito	it26
+incartare	it26
+incaruntire	ro3
+incaruntit	ro3
+incas	en26 es24 pt23 ro12
+incasa	ro12
+incasable	es26
+incasada	egl3
+incasadura	egl3
+incasari	ro16
+incasarile	ro12
+incasat	ro15
+incaseda	egl3
+incasinare	it26
+incassa	it22
+incassare	it34
+incassato	it24
+incassatura	it26
+incasseren	nl24
+incassi	it26
+incasso	it25 nl23
+incassum	la35
+incastellamento	it26
+incastellatura	it26
+incastonare	it26
+incastrare	it32
+incastrato	it24
+incastuno	lij3
+incat	ro31
+incatenare	it26
+incatlan	nci3
+incatramare	it12
+incaut	ca26
+incautacion	es17
+incautar	es26
+incauto	es26
+incautus	la35
+incavo	it26
+incay	ami4
+incazadura	egl3
+incazo	zu35
+incazza	it23
+incazzare	it29
+incazzata	it25
+incazzati	it23
+incazzato	it38
+incazzoso	it26
+ince	tr50 en27 tk22 crh4 ayu3
+ince bagirsak	tr3
+ince dilim	tr12
+ince gagali marti	tr3
+ince taneli	tr12
+inceach	ga35
+inceapa	ro25
+incearca	ro30
+inceba	xh35
+incedo	la35
+incegey	sah3
+inceku	zu35
+inceledi	tr27
+inceledik	tr26
+inceleme	tr45
+incelemek	tr41
+incelemeler	tr28
+incelemelerde	tr27
+incelemeleri	tr26
+incelemesi	tr29
+incelemeye	tr28
+incelenir	tr26
+incelenmesi	tr29
+inceler	tr26
+inceleyen	tr30
+inceleyerek	tr26
+incelik	tr36
+incelikli	tr30
+incelmek	tr12
+inceltici	tr12
+incendeo	la35
+incendi	ca44 it39 oc4
+incendi criminal	ca12
+incendi forestal	ca12
+incendi spontanei	it12
+incendia	ro12
+incendiaire	fr30
+incendiar	ca33 pt33 es32 io4
+incendiare	it28 ro24
+incendiari	ca27
+incendiaria	gl35 es26 pt13 ca13 ast4
+incendiario	gl35 es29 it27 pt18
+incendiariu	ast4
+incendiarius	la35
+incendiarsi	it26
+incendiat	ro34 ca22
+incendiatoare	ro12
+incendiator	ro12
+incendie	fr44
+incendie criminel	fr12
+incendie de foret	fr3
+incendie spontane	fr3
+incendier	fr30
+incendiere	ro12
+incendies	fr28
+incendii	eo35 ro27
+incendiilor	ro28
+incendio	es44 it44 gl35 eo35 pt32 io4 ia4
+incendio avertilo	io3
+incendio boschivo	it12
+incendio criminal	es12
+incendio criminoso	pt3
+incendio delictivo	es12
+incendio delictuoso	es12
+incendio doloso	it12
+incendio domo	io3
+incendio espontaneo	pt3
+incendio florestal	pt3
+incendio forestal	gl35 es12
+incendio intencional	es12
+incendio malicioso	es12
+incendio piromaniaco	es3
+incendio piromano	es3
+incendio premeditado	es12
+incendio provocado	es12
+incendio salvaje	es12
+incendiopumpilo	io4
+incendios	es41 pt17
+incendis	ca33
+incendiu	ro44
+incendiu de padure	ro3
+incendiul	ro28
+incendiului	ro25
+incendium	la35
+incendo	la35
+incenerire	it26
+inceneritore	it29
+incens	mt22 fur4 lmo4 pms4 rgn3
+incensamento	it12
+incensar	es12
+incensario	gl35 es26 pt13
+incensariu	ast4
+incensiere	it26
+incenso	gl35 eo35 pt33 it31 io4 lij3
+incensu	co4
+incentief	nl12
+incentiu	ca29
+incentius	ca23
+incentiva	pt27
+incentivado	pt22
+incentivador	es26
+incentivando	pt25
+incentivar	pt41 es36 ca26
+incentivare	it26
+incentive	en40 de26
+incentivi	it39
+incentivo	pt41 es36 it36
+incentivos	es38 pt27
+incentivou	pt24
+incentrare	it26
+incentrata	it27
+incentrato	it27
+incentro	pt26
+incep	ro29
+incepand	ro30
+incepatoare	ro17
+incepator	ro23
+incepatori	ro11
+incepcion	es13
+incepe	ro40
+incepea	ro16
+incepeau	ro12
+incepem	ro24
+incepere	ro23
+inceperea	ro20
+inceperii	ro13
+incepeti	ro17
+incepi	ro19
+incepind	ro11
+inceppato	it26
+inceptio	la35
+incepto	la35
+inceptor	la35
+inceptum	la35
+incepuse	ro17
+incepusem	ro11
+incepusera	ro12
+inceput	ro44
+inceputa	ro16
+incepute	ro14
+inceputul	ro29
+inceputului	ro13
+inceputuri	ro14
+inceputurile	ro16
+incerata	it26
+incerato	it26
+inceratura	it12
+incerc	ro28
+incerca	ro35
+incercam	ro24
+incercand	ro21
+incercare	ro32
+incercarea	ro21
+incercari	ro19
+incercarile	ro17
+incercarilor	ro12
+incercat	ro31
+incercati	ro25
+incercau	ro15
+incerce	ro19
+incerci	ro24
+incercui	ro3
+incercuire	ro3
+incert	ro33 ca26
+incerta	it27 ca24 pt24 ro11
+incertain	fr36
+incertaine	fr26
+incertesa	ca40
+incerteses	ca25
+incerteza	pt38 gl35 es26
+incertezas	pt27
+incertezza	it40
+incertezze	it26
+incerti	it23
+incertidumbre	es40
+incertinidad	es12
+incertitud	es12
+incertitude	fr38 frm4
+incertitude de mesure	fr12
+incertitudes	fr24
+incertitudine	ro36
+incerto	it38 pt37
+incertum	la35
+incertus	la35
+incesablemente	es12
+incesante	gl35 es33
+incesantemente	gl35 es29
+incespicare	it26
+incessabile	it12
+incessabilmente	it12
+incessamment	fr29
+incessant	ca34 en30 fr30
+incessante	it33 pt33
+incessantemente	it33 pt31
+incessantment	ca26
+incesso	la35
+incessus	la35
+incest	nl34 sv34 en34 ca33 sr32 hr32 bs32 no31 cs29 da22 tl22 ro12 sk12
+inceste	fr33
+incesto	eo35 pt33 es33 it32
+incestu	ast4
+incestus	la35
+incet	ro33
+inceta	ro26
+inceta din viata	ro3
+incetare	ro13
+incetare a focului	ro3
+incetarea	ro18
+incetat	ro19
+inceteaza	ro18
+inceteze	ro15
+incetineste	ro12
+incetini	ro20
+incetinit	ro11
+incettare	it12
+incetul	ro13
+incew ra tsa	txb3
+inch	vi45 en45 ro30 nl29 tl27 id25 ms24 hi23 io4
+inch o man	sco4
+inch'allah	fr27 br4
+incha	es26
+inchaalaaxu	wo4
+inchacao	pt13
+inchaco	pt21
+inchado	pt34
+inchaka	grt4
+inchalen	arn3
+inchange	fr18
+inchar	pt27
+incharse	gl35
+inchazo	gl35
+inchazon	gl22
+inche	guz4 arn3
+inche ni uy ta	arn3
+inchecken	nl34
+incheckning	sv26
+inchega	ro3
+inchei	ro14
+incheia	ro27
+incheiat	ro26
+incheiata	ro16
+incheiate	ro15
+incheie	ro22
+incheiem	ro12
+incheiere	ro22
+incheiere judecatoreasca	ro3
+incheierea	ro22
+incheierii	ro12
+incheietura	ro11
+incheietura mainii	ro3
+incheint	ist3
+incheon	en30 fr26 nl26 vi24 ms23 id22
+inches	en44 tl25 vi23
+inchi	sw35 id26
+inchid	ro16
+inchida	ro16
+inchide	ro31
+inchide ochii	ro3
+inchidem	ro12
+inchidere	ro25
+inchiderea	ro18
+inchideti	ro12
+inchiesta	it44
+inchieste	it28
+inchietant	ro12
+inchietare	sc4
+inchik	qu4
+inchin	arn3
+inchina	ro18
+inchinare	ro11
+inchinarsi	it26
+inchinat	ro14
+inchinata	ro13
+inchinate	ro11
+inchinato	it26
+inchinator	ro3
+inchinevolmente	it12
+inchinn	ga35
+inchino	it32
+inchiostro	it38
+inchipala	qu4
+inchipota	cic4
+inchipui	ro24
+inchipuie	ro13
+inchipuire	ro3
+inchipuit	ro22
+inchir	lad4
+inchiri	scn3
+inchiria	ro21
+inchiriat	ro17
+inchiriere	ro11
+inchis	ro35
+inchisa	ro22
+inchise	ro20
+inchisi	ro16
+inchisoare	ro36
+inchisoare pe viata	ro3
+inchisoarea	ro20
+inchisori	ro13
+inchisorii	ro15
+inchisorile	ro12
+inchiw	arn3
+inchizi	ro11
+inchizitia	ro3
+inchizitie	ro3
+inchjostru	co4
+inchokma	cic4
+inchomo	mch4
+inchomo'ko	mch3
+inchreidteacht	ga35
+inchrineach	ga22
+inchu	arn3
+inchuna	rm3
+inchxo'i	nv3
+inchyn	gv3
+inci	ms46 tr45 id44 az35 crh4 slr4 tly4
+inci cayi	tr3
+inci cicegi	tr3
+inci persegi	ms12
+inciampare	it29
+inciampo	it28
+incicicəyi	az35
+incide	it26
+incidemment	fr28
+incidence	en36 fr28 frm4
+incidencia	es29 ca18 pt15
+incidencias	es23
+incidencies	ca14
+incidens	hu40 da12
+incident	en45 nl43 fr42 ro42 sr42 hr42 bs42 sk40 cs39 sl39 sv36 sq35 ca33 tl24
+incidenta	sl25 ro12
+incidental	en33 pt28 es28
+incidentale	it27
+incidentali	mt22
+incidentalmente	it29 es26 pt26
+incidentas	lt29
+incidente	it47 pt44 es43 ro30 sk27
+incidente aereo	it12
+incidente stradale	it12
+incidenteel	nl22
+incidenten	nl30 sv25
+incidenter	sv24
+incidentes	pt30 es30
+incidenti	it32
+incidentia	la35 ia4
+incidento	lt28
+incidents	en42 ca31 fr29 lv26
+incidentu	cs29 sk26 lv25
+incidentul	ro30
+incidentului	ro24
+incidenza	it28
+incidere	it37
+incidere all'acquaforte	it12
+incidir	es32 pt29 ca21
+incido	la35
+inciegan	ang4
+inciendu	ext4
+incienso	es32
+inciensu	ast4
+incierta	es23
+incierto	es26
+incik	tr12 slr4
+incil	az35 tr29 ku22 ttt4 zza4
+incile	la35 diq3 kiu3
+incilor	zza3
+inciman	jv4
+incinda	xh35
+incinera	mt22 ro12
+incinerace	cs12
+incineracio	ca8
+incineracion	gl22
+incinerador	pt26 es26 ca26
+incineradora	es26
+incinerar	es26 pt26 ca26 ia4
+incinerare	it12 ro12
+incinerateur	fr14
+incineratie	ro3
+incineration	en25 fr17
+incinerazione	it26
+incinerer	fr13
+incinge	ro19
+incingo	zu35
+inciniba	xh35
+incinme	tr12
+incins	ro13
+incinta	it42 ro32
+incinte	it24 fur4
+incinto	it26
+incio	vec3
+incioda	lmo4
+incion	rgn3
+inciostar	rgn3
+inciostr	pms3
+incipere	la35
+incipient	en25 ca22
+incipiente	es24
+incipientemente	es26
+incipio	la35
+incipit	it24
+incir	tr40 az35
+incir agaci	az22
+incir cekirdegini doldurmaz	tr3
+incira	ayu3
+incirata	mt22
+incirculo	es3
+inciri	scn3
+incisa	it24
+incisao	pt17
+incisar	pt12
+incise	it23
+inciser	fr26
+incisi	it22
+incisif	fr27
+incisio	ca16
+incision	en32 fr30 es18
+incisione	it37
+incisioni	it26
+incisiu	ca26
+incisiv	ro12 sv12
+incisiva	ca26
+incisive	en28 fr26
+incisivo	gl35 it32 pt29 es28
+incisivus	la35
+inciso	es34 it29 pt24
+incisor	es12
+incisore	it29
+incit	ang4
+incita	la35 es22
+incitacao	pt16
+incitacao ao odio	pt3
+incitacio	ca21
+incitacion	es18
+incitador	es26 pt26
+incitadora	es26 pt12
+incitament	sv36 da34
+incitamento	it32 pt26
+incitamentum	la35
+incitant	fr32 ro24
+incitante	es26
+incitar	gl35 ca34 es32 pt31 ia4 oc4
+incitare	it30 ro12
+incitat	ro12
+incitate	la35
+incitateur	fr26
+incitatie	ro3
+incitatif	fr28
+incitation	fr36
+incitatrice	fr26
+incite	en31 fr28
+incitent	fr22
+inciter	fr38
+inciteti	eo35
+inciti	eo35
+incitigema	eo22
+incitmək	az35
+incito	la35
+incitus	la35
+inciucched	rgn3
+inciuciare	it12
+inciucio	it27
+incivilire	it12
+incivilmente	it12
+incizap	crh4
+incizia	sk3
+incizie	ro31
+incizim	sq35
+incizio	hu3
+incizivo	eo35 io4
+incizoj	sq35
+incky	cs13
+incl	en32 nl31 de25
+inclamo	la35
+inclauda	fur3
+inclaudicable	es26
+inclaustrar	es12
+incle	gl35
+incleger	rm4
+incleia	ro3
+inclemens	la35
+inclemente	it26
+inclementemente	es12
+incler	rm4
+inclik	tr12
+inclina	es23 ro17
+inclinacao	pt23
+inclinacio	ca24
+inclinacion	es25 gl22
+inclinada	es22 ca21
+inclinado	es24 pt24
+inclinaison	fr35
+inclinar	gl35 ca31 es30 pt29 oc4
+inclinar se	ia4 pt3
+inclinare	it26
+inclinarse	es30
+inclinarsi	it26
+inclinat	ca33 ro24
+inclinat spre	ro3
+inclinatie	nl26 ro21
+inclinatio	la35
+inclination	en34 fr27
+inclinato	it32
+inclinazione	it36
+incline	it34 en32 fr25
+inclinee	fr9
+incliner	fr34
+inclinis	la35
+inclino	la35
+inclito	it26 es13
+inclitus	la35
+incloent	ca37
+inclogui	ca26
+incloia	ca16
+inclos	ca32
+inclosa	ca33
+incloses	ca31
+inclosos	ca34
+inclou	ca39
+inclouen	ca36
+incloura	ca12
+incloure	ca46
+inclua	pt24
+incluant	fr31
+includ	ro36
+includa	ro15
+include	en52 ro40 it33 id23 ms23 tl23 ko21
+included	en50 tl22
+includendo	it25
+includere	it39
+includerea	ro29
+includes reptiles	be35 ru12 uk12
+includeva	it23
+including	en55 tl27 ta26 hi25 ko23 no20
+includo	la35
+includono	it30
+incluem	pt34
+incluent	fr25
+inclui	pt38
+incluia	es15 pt13
+incluiam	pt10
+incluian	es13
+incluida	es32 pt15
+incluidas	es30 pt14
+incluido	es45 pt18
+incluidos	es33 pt16
+incluindo	pt52
+incluir	pt44 es44 gl22 ast4
+incluira	es11
+incluiram	pt12
+incluiu	pt30
+inclure	fr39 oc4
+inclus	ro46 fr42 ca29
+inclusa	it32 es26 ro18 an4
+inclusao	pt31
+incluse	ro36 it30 fr24
+incluses	fr23
+inclusi	it32 ro13
+inclusief	nl48
+inclusio	la35 ca18
+inclusion	en40 fr35 es19
+inclusione	it28
+inclusiu	ca26
+inclusiv	ro53
+inclusiva	ca25 pt24 es22
+inclusive	es41 en40 pt40 bg30 cs26 de23 sv23 nl23 fr22
+inclusividad	es26
+inclusivita	it13
+inclusivitate	ro12
+inclusivo	es24
+inclusivo de todo	es12
+incluso	es54 it44 gl35 pt35
+inclusus	la35
+inclut	fr30
+incluya	es26
+incluyan	es22
+incluye	es39
+incluyen	es35
+incluyendo	es48
+incluyeron	es25
+incluyo	es23
+incluzand	ro19
+inco	ram3 egl3 lld3 lmo3
+incoace	ro20
+incoace si incolo	ro3
+incoace si ncolo	ro3
+incoar	es26
+incocciare	it12
+incodina	sc3
+incodine	sc3
+incoerent	ro12
+incoerente	it33
+incoeu	lmo4
+incogible	es26
+incogitabilis	la35
+incogitatus	la35
+incognit	ca13
+incognita	la35 it32 gl22 es19 pt18 ca18 ast3
+incognitae	la35
+incogniti	la35
+incognito	en31 it24 fr22 ro12
+incognitum	la35
+incognitus	la35
+incognoscibil	ro12
+incognoscible	es26
+incoherence	fr19
+incoherences	fr9
+incoherent	en31 ca30 nl26
+incoherente	es31
+incoinquinatus	la35
+incoisig	sga4
+incoko	xh35
+incola	la35 ss4 es3 pt3
+incolla	it23
+incollare	it31
+incollati	it22
+incolo	la35 ro20
+incolor	la35 ro31 pt29 ca26
+incolore	it29 fr29
+incoloro	gl35 es27
+incoloru	ast4
+incolpare	it36
+incolpazione	it26
+incolpevole	it26
+incolti	ro3
+incolume	it26 es13 pt13
+incolumis	la35
+incolumita	it23
+incombe	fr23 it23
+incombente	it31
+incombenza	it26
+incomber	fr26
+incombere	it26
+incombo	zu35
+income	en50 id28 tl28 ms26 hi25
+incomible	es26
+incomincia	it25
+incominciare	it32
+incominciato	it23
+incoming	en39 tl23
+incommensurabile	it26
+incommensurable	fr28
+incommode	la35 fr26
+incommoditas	la35
+incommodum	la35
+incommodus	la35
+incommun	ia4
+incomod	ro36
+incomoda	pt32 es24 ro12 ca8
+incomodada	pt24
+incomodado	pt26
+incomodador	es12
+incomodam	pt25
+incomodando	pt27
+incomodante	es12
+incomodar	pt40 es28
+incomodare	ro12
+incomode	ca23 oc3
+incomodes	ca11
+incomodidad	es34
+incomoditat	ca27
+incomodo	it29 es26 pt23 gl22
+incomodos	es10
+incomodou	pt24
+incomparabil	ro12
+incomparabile	it29
+incomparabilis	la35
+incomparable	fr35 ca31 en30 es23 oc4
+incomparavel	pt19
+incompatibil	ro12
+incompatibile	it34
+incompatibili	it24
+incompatibilidad	es31
+incompatibilidade	gl35 pt32
+incompatibilita	it22
+incompatibilitat	ca29
+incompatibilitate	ro12
+incompatibilite	fr19
+incompatibiliteit	nl26
+incompatible	fr35 gl35 en35 es35 ca32 oc4
+incompatibles	fr24 es23
+incompativel	pt21
+incompetence	en34 fr23
+incompetencia	es36 gl35 ca23 pt13
+incompetent	en36 ro32 ca25 nl21 fr10 oc4
+incompetenta	ro3
+incompetente	it35 es24 pt24
+incompetenti	it24
+incompetentie	nl29
+incompetenza	it37
+incompiuto	it30
+incompleet	nl30
+incompleix	ca24
+incomplet	ro34 fr33 ca30
+incompleta	es25 pt24 it24 ca21 ro11
+incomplete	en38 ro25 tl22 fr11
+incompleto	gl35 pt35 es33 it33
+incompletu	ast4
+incompletus	la35
+incompliment	ca25
+incompliments	ca21
+incomplir	ca22
+incomportabile	it12
+incomposite	la35
+incompositus	la35
+incompreensible	oc4
+incompreensivel	pt18
+incomprehensibilis	la35
+incomprehensible	en32 fr24 frm4
+incomprehension	fr13
+incomprensibile	it36
+incomprensibili	it23
+incomprensible	gl35 es34 ca32 oc4
+incomprensio	ca8
+incomprensioni	it23
+incomptable	ca26
+incomptables	ca23
+incomptus	la35
+incomum	pt41
+incomun	es3
+incomunicabilitate	ro12
+incomuns	pt24
+inconcebible	es32 ca30 ast4
+inconcebivel	pt17
+inconcepibile	it34
+inconceptibil	ro12
+inconcessus	la35
+inconcevable	fr33
+inconcibibel	gl22
+inconcibible	gl35
+inconcinnus	la35
+inconcludente	it29
+inconcludenza	it26
+inconcluso	es28 pt26
+inconcluyente	es26
+inconcrecion	es3
+inconcreto	es26
+inconcusso	it12
+incondicionado	es26
+incondicional	es38 pt37 ca36 gl35
+incondicionalment	ca29
+incondicionalmente	pt32 es32
+inconditionnel	fr32
+inconditus	la35
+incondizionato	it34
+inconducteur	fr12
+inconexo	es26
+inconfessabile	it26
+inconfiavel	pt13
+inconformista	es26
+inconfort	fr30
+inconfortable	fr33
+inconfutabile	it29
+incongneu	frm4
+incongru	fr27
+incongruencia	pt13 ca13
+incongruens	la35
+incongruent	nl26
+incongruenta	ro3
+incongruente	es28 pt26
+incongruenza	it27
+incongruenza di genere	it12
+incongruidad	es12
+incongruidade	pt12
+incongruita	it13
+incongruite	fr13
+incongruo	it26
+incongruus	la35
+inconjoara	ro18
+inconjura	ro20
+inconjurare	ro3
+inconjurat	ro19
+inconjurata	ro15
+inconjurati	ro13
+inconjuratoare	ro14
+inconjurator	ro28
+inconnaissable	fr26
+inconnex	ca26
+inconnu	fr44
+inconnue	fr41
+inconnues	fr26
+inconnus	fr31
+incono	eo22
+inconoscibile	it26
+inconsapevole	it33
+inconsapevolezza	it26
+inconsapevolmente	it33
+inconsciamente	it33
+inconsciemment	fr34
+inconscient	ca39 fr39 an4
+inconsciente	es39 pt39 fr24
+inconscientemente	es33 pt32
+inconscientes	pt22
+inconscientment	ca28
+inconscients	ca22
+inconscio	it34 pt3
+inconsiderado	es26
+inconsiderat	ca12 oc4
+inconsiderato	it12
+inconsidere	fr13
+inconsistente	es30
+inconsolabel	lld4
+inconsolabile	it26
+inconsolabilis	la35
+inconsolable	fr27 es26 en24
+inconsolavel	pt13
+inconstans	la35
+inconstant	fr26 ca26 ro12 oc4
+inconstante	es26
+inconstient	ro26
+inconstienta	ro11
+inconstitucional	ca36 es35 gl35 pt35
+inconstitucionalidad	es33
+inconstitucionalidade	gl35 pt32
+inconstitucionalitat	ca33
+inconstitutional	ro3
+inconstitutionnalite	fr13
+inconstitutionnel	fr26
+inconsultamente	it12
+inconsummatus	la35
+inconsutil	es13 pt13 oc4 ca3
+inconsutile	fr12
+incontabel	gl22
+incontable	gl35 es26
+incontables	es24
+incontaveis	pt12
+incontavel	pt13
+incontenible	es26
+incontentabile	it26
+incontestabile	it27
+incontestable	fr34 es26
+incontestablement	fr34
+incontestavel	pt9
+incontinence	en29 fr28
+incontinencia	es28 pt14 ca13
+incontinencia de orina	es12
+incontinent	fr26 frm4 oc4
+incontinente	it26
+incontinentie	nl26
+incontinenza	it28
+incontinuu	ro22
+incontornavel	pt16
+incontournable	fr38
+incontournables	fr24
+incontra	it34
+incontrando	it24
+incontrano	it31
+incontrare	it46
+incontrarlo	it24
+incontrarsi	it36
+incontrarti	it22
+incontrata	it24
+incontrate	it26
+incontrati	it28
+incontrato	it35
+incontrera	it10
+incontreremo	it23
+incontri	it37
+incontriamo	it26
+incontro	it50 ia4
+incontro al vertice	it12
+incontrolable	fr9
+incontrolavel	pt10
+incontrollata	it22
+incontroverso	it26
+incontrovertibile	it27
+incontrovertiblemente	es12
+inconvenant	fr26
+inconvenible	es12
+inconveniencia	es26 pt16 ca13 val3
+inconveniens	la35
+inconvenient	ca36 en35 fr24 frm4
+inconvenienta	ro3
+inconveniente	es38 pt37 it34
+inconvenientes	es28
+inconvenienti	it23
+inconvenients	ca27 fr15
+incopho	xh35
+incoquo	la35
+incoraggia	it24
+incoraggiamento	it36
+incoraggiante	it31
+incoraggiare	it36
+incoraggiato	it25
+incorariar	ia4
+incordare	ro3
+incordat	ro3
+incordiar	es26
+incorect	ro36
+incornare	it12
+incornorat	ro3
+incorona	ro3
+incoronare	it26 ro19
+incoronatie	ro3
+incoronazione	it32
+incorpora	ca30 es29 pt24
+incorporacao	pt13
+incorporacio	ca17
+incorporacion	es18
+incorporacions	ca23
+incorporada	pt23 es23 ca22
+incorporadas	pt23
+incorporado	es28 pt23
+incorporados	es24 pt24
+incorporal	ro12
+incorporale	it12
+incorporan	es24
+incorporando	es24 pt23
+incorporant	ca24
+incorporar	ca43 es39 pt36 oc4
+incorporar se	ca3
+incorporare	it30
+incorporarse	es35
+incorporat	ca30 ro15
+incorporata	ro11
+incorporate	en38 ro12
+incorporated	en42 tl25
+incorporatie	nl26
+incorporation	en34 fr22
+incorporato	it23
+incorporats	ca21
+incorpore	fr9
+incorporeaza	ro12
+incorporel	fr26
+incorporen	ca25
+incorporeo	it26 gl22 es13 pt13
+incorporer	fr32
+incorporeus	la35
+incorpori	ca26
+incorporo	la35 es12
+incorrect	en39 fr31 nl30
+incorrecta	es26 ca25
+incorrectament	ca27 oc3
+incorrectamente	gl35 es31
+incorrecte	ca36 ia4 oc3
+incorrectement	fr26
+incorrectes	ca23
+incorrecto	es37 gl35
+incorregible	es26
+incorrer	pt29 ca8
+incorrere	it24
+incorreta	pt23
+incorretamente	pt28
+incorreto	pt34
+incorreutu	ast4
+incorrigible	fr26 en25 enm4
+incorrotto	it26
+incorruptibilis	la35
+incorruptible	es27 fr26 en25
+incorruttibile	it26
+incoruptibil	ro12
+incosciente	it32
+incostante	it27
+incostituzionale	it36
+incostituzionalita	it19
+incostose	ia4
+incotro	ro26
+incovoiala	ro3
+incovoietura	ro3
+increase	en51 tl23 hi21
+incredendus	la35
+incredere	ro37
+increderea	ro24
+increderii	ro11
+incredibil	ro44
+incredibila	ro24
+incredibile	it47 ro27
+incredibili	it30
+incredibilis	la35
+incredibiliter	la35
+incredibilmente	it41
+incredible	en46 ms22 oc4
+incredinta	ro18
+incredintat	ro16
+incredintata	ro12
+incredinteaza	ro11
+incredivel	pt3
+incredula	pt13
+incredulidad	es22
+incredulitas	la35
+incredulitat	ca21
+incredulite	fr16
+incredulo	pt13
+increible	es35 ca32 ast3
+increiblement	ca25
+increiblemente	es25
+increibles	es17 ca15
+increment	ca42 en30 fr13
+incrementa	ca28 es27
+incrementado	es26
+incremental	en34 es26 ca26
+incrementale	it26
+incrementando	es24
+incrementant	ca25
+incrementar	es40 ca32
+incrementare	it37
+incrementarse	es28
+incrementat	ca27
+incrementen	ca23
+incrementer	fr13
+incrementi della resa	it12
+incremento	es44 it42 pt26
+incremento delle nascite	it12
+incremento demografico	it12
+incrementos	es23
+incrementum	la35
+increngatura	ro3
+increpar	es26
+increscioso	it26
+increspamento	it12
+increspatura	it26
+increti	ro3
+increvable	fr26
+increyible	ast4
+increzatoare	ro11
+increzator	ro24
+incribel	gl22
+incrible	gl35
+incriblemente	gl35
+incriminar	pt32
+incriminar falsamente	es12
+incriminare	it28
+incriminarsi	it12
+incriminato	it23
+incrinatura	it26
+incrippi	sdc3
+incriveis	pt20
+incrivel	pt37
+incrivelmente	pt39
+incroci	it24
+incrocia	it23
+incrociare	it33
+incrociare le dita	it12
+incrociare le spade	it12
+incrociarsi	it26
+incrociate	it25
+incrociati	it23
+incrociato	it25
+incrociatore	it27
+incrocio	it38
+incroiable	frm4
+incrollabilita	it3
+incrollabilmente	it26
+incropi	ro3
+incrostamento	it12
+incrostazione	it26
+incroyable	fr47
+incroyablement	fr37
+incroyables	fr28
+incrucisate	ro12
+incrudelire	it12
+incrudire	it12
+incrunta	ro3
+incruntare	ro3
+incrustacion	es13
+incrustar	es26
+incrustation	fr26
+incrustation d'image	fr12
+incruster	fr29
+incselkedik	hu12
+incu	su4 egl3 rgn3
+incub	ro12 ca3
+incubacio	ca17
+incubacion	gl22 es18
+incubadeira	pt12
+incubadora	gl35 pt31 es30 ca28
+incubadoras	es27
+incubar	gl35 es26 pt26 ca26
+incubare	it26
+incubateur	fr30
+incubatietijd	nl26
+incubationsdauer	de12
+incubationsstadium	de12
+incubatoi	it26
+incubator	la35 en31 ro12
+incubatore	it27
+incubatrice	it26
+incubatrici	it26
+incubatrix	la35
+incubazione	it30
+incube	fr26 fro4 ca3
+incuber	fr26
+incubi	it27
+incubo	it42 la35 es13 pt13 ia4
+incubus	la35 nl26 cs26 sv26 fi26 en25
+incudina	sc3
+incudine	it29 sc3
+incudo	la35
+incue	sc3
+incuestionabel	gl22
+incuestionable	gl35 es31
+incuia	ro3
+incuiat	ro19
+incuiata	ro18
+incuibat	ro3
+incuietoare	ro3
+incuin	fur4
+incuiner	egl3
+incukalna	lv17
+incukuthu	xh35
+inculca	ro12
+inculcar	ca31 es31 pt26
+inculcare	it28
+inculco	la35
+inculpa	ro12
+inculpacion	es13
+inculpar	gl35 ca27 es26 pt26
+inculpar falsamente	es12
+inculpar injustamente	es12
+inculpare	ro12
+inculpation	fr31
+inculpe	fr21
+inculpee	fr13
+inculper	fr26
+inculpo	la35
+inculquer	fr30
+incult	ro12
+inculte	ca26
+incultes	fr22
+inculto	es28 pt26
+incuman	ang4
+incumbencia	es29 pt18
+incumbent	en38 ig35 id22 tl22
+incumbente	pt26
+incumbido	pt26
+incumbir	es12
+incumeta	ro3
+incumo	xh35
+incumplible	es12
+incumplido	es29
+incumplimiento	es38
+incumplimiento de contrato	es12
+incumplir	es31
+incumprimento	pt26
+incun	sq22 sr12 hr12 bs12 sl3
+incunabula	la35
+incuncu	zu35
+incund	ang4
+incunea	vec3
+incuntrari	scn4
+incununa	ro3
+incuorare	it12
+incupire	it26
+incurable	en30 fr22 frm4
+incuraja	ro24
+incurajare	ro20
+incurajarea	ro14
+incurajat	ro17
+incurajata	ro11
+incurajati	ro11
+incurajator	ro19
+incurajeaza	ro15
+incurajeze	ro11
+incurca	ro19
+incurcat	ro13
+incurcator	ro3
+incurcatura	ro20
+incuria	la35 it29 es26
+incurie	fr26
+incuriosito	it23
+incuriosus	la35
+incurrir en falsedad	es12
+incurro	la35
+incursao	pt12
+incursio	la35 ca13
+incursion	en30 es23 fr22 ast3
+incursionar	es29
+incursionar en	es12
+incursione	it33
+incursione aerea	it12
+incursiones	es24
+incursioni	it23
+incursions	en30 ca27 fr22
+incursiune	ro25
+incurso	la35
+incursoes	pt11
+incurvamento	it26
+incurvare	it26
+incurvarsi	it26
+incurvato	it26
+incurvatura	it26
+incurvus	la35
+incus	af35 la35 fr12
+incusativus	la35
+incuso	la35
+incustodito	it26
+incuti	rw35
+incutine	sc3
+incutshe	xh35
+incuviinta	ro3
+incuviintare	ro3
+incuxene	vec4
+incuzene	vec4
+incwadana	xh35
+incwadi	zu35 xh35
+incwadi ka mormoni	xh35
+incwadi kamormoni	zu35
+incwadi yamamaphu	zu35
+incwadzi	ss3
+incwajana	zu35
+incwincwi	zu35
+incwm	cy35
+incwm gwario	cy35
+incydent	pl38
+incydentalnie	pl26
+incydentalny	pl26
+incydentu	pl25
+incə	az35
+incəlik	az35
+incəsənət	az35
+incəsənət akademiyasi	az35
+incˈi	kjj4
+jɪp⁴⁴	zyg4
+k'ɛc ɛ	xwg4
+kuɓa	kcp4 zdj4
+kuɓali	zdj4
+kuɓanza	bxg4
+kuɓewa	ha35
+kuɓiː ni	xtc4
+kuɓwaka	bxg4
+kuɓɓa	xtc4
+kuɓʋː ni	xtc4
+ls chineses	mwl4
+mta	hu35 en29 id23 pt22 ms21 bwr4
+mtaa	sw35
+mtaala	sw35
+mtaalam	sw35
+mtaalamu	sw35 zdj3
+mtaalamu wa chembe za urithi	sw35
+mtadan	tao4
+mtafaruku	sw35
+mtafiti	sw35
+mtafsiri	zdj4
+mtagusano	sw35
+mtagusano sumakuumeme	sw35
+mtah	ayz4
+mtahini	sw35
+mtaimbo	sw35
+mtaiwani	sw35
+mtaji wa uendeshaji	sw35
+mtaji wa watu	sw35
+mtajiri	sw35
+mtaka	sw35
+mtaka cha mvunguni sharti ainame	sw35
+mtakatifu	sw35
+mtakatifu helena	sw35
+mtakwimu	sw35
+mtakwimu bima	sw35
+mtali	sw35
+mtalii	sw35
+mtama	sw35
+mtambaachi	sw35
+mtambaji	sw35
+mtambao	sw35
+mtambo	sw35 ny4
+mtambo wa transfoma	sw35
+mtambuzi	sw35
+mtandao	sw35
+mtandao wa ndani	sw35
+mtandaoni	sw35
+mtandio	sw35
+mtangamano	sw35
+mtangawizi	sw35
+mtangazaji	sw35
+mtango	sw35
+mtangulizi	sw35
+mtanziko	sw35
+mtao	zdj4 rad3
+mtap	bbj4
+mtapo	sw35
+mtapta	sw35
+mtaro	sw35
+mtauni	luy4
+mtawa	sw35
+mtawalifu	zdj4
+mtawegn	mic4
+mtawekn	mic4
+mtazamaji	sw35
+mtazamo	sw35
+naˤkɬ'	aqc4
+naˤkɬ' du t	aqc4
+naˤkɬ' kumul	aqc4
+naˤqˤ	dar4
+naˤɮdut	aqc4
+p:s n:z9	egy3
+pao	sw35 vi35 pt34 en31 tl28 id23 ms23 ca13 mi4 haw4 mak4 ty4 tyz4 tbc3
+pao branco	pt3
+pao com ovo	pt3
+pao de abelha	pt3
+pao de acucar	pt3
+pao de alho	pt3
+pao de banana	pt3
+pao de centeio	pt3
+pao de lo	pt3
+pao de mel	pt3
+pao de passarinho	pt3
+pao duro	pt3
+pao integral	pt3
+pao n tatuw a n	tbc3
+pao ralado	pt3
+pao reial	ca3
+pao, pao, queijo, queijo	pt3
+paoa	mi4
+paochong	ksc4
+paocsi	hu12
+paod	tl12
+paoi	mi4
+paojk	wym4
+paoka	mi4
+paokaoka	mi3
+paoke	mi4
+paokiirus	et35
+paol	br4 lld3
+paola	it42 en27 es25 pt25 mjg4
+paoli	it24
+paolino paperino	it12
+paolo	it50 en34 tl34 sl27 ro26 sv26 fr25 es25 hu25 de25 pt24 id24 da24 nl24
+paolu	mjg4
+paoma	mg35
+paomme	nrf4
+paompy	mg35
+paon	fr31 akl4 bth4 bcl4 nrf4 fro4 vec3
+paon^on	ami4
+paona	id12 no12 ca12 lt12
+paonazzo	it26
+paone	sc4
+paoneaanga	sw35
+paoni	src4 sc4
+paonia suffruticosa	de3
+paonie	de3
+paonjo'	mak3
+paonne	fr12
+paonsina	vec4
+paopao	mi4
+paoplag	vo3
+paor	ga35 pro4
+paora	roo4 mi3
+paoraora	mi3
+paoros	ca13
+paos	sne4 jv4 msk4 su4
+paoseiland	li4
+paositra	mg35
+paosje	li4
+paosken	nds4
+paostolan	vo4
+paosy	mg35
+paot	wym4
+paoting	hu12
+paotou	hu12
+paotr	br4
+paotr an tan	br4
+paotr e vec'h lann	br4
+paour	br4
+paour evel ur razh iliz	br3
+paoy	bcl4
+paozinho	pt16
+pao₁	hmd4
+suy	vi54 ug35 tfn4 crh3 zko3
+suy bien	vi3
+suy bung ta ra bung nguoi	vi3
+suy deryasi	ug35
+suy dien	vi3
+suy doan	vi3
+suy giam tri nho	vi3
+suy i	kuz3
+suy liq'a	tfn3
+suy luan	vi3
+suy ly	vi3
+suy nghi	vi3
+suy nghi ky cang ve dieu gi do	vi3
+suy tinh	vi3
+suy ton	vi3
+suy tu	vi3
+suy yeu	vi3
+suya	tr36 es34 tl12 ceb4 bcl4
+suyai	qu4
+suyak	uz35 hil4
+suyakuy	qu4
+suyang	bno4
+suyaon	ceb4
+suyas	es39
+suyat	poi4
+suyay	qu4
+suydemdiriji	tk22
+suyek	tk22 crh3
+suyem barmak	tk22
+suyen	vi22
+suygesiklik	tk22
+suygili	crh3
+suygu	crh3
+suyill	chl4
+suyji	tk22
+suyk'u	qu4
+suyk'upin	qu4
+suyla	tr30
+suylaalaa	wal4
+suyliya	wal4
+suymek	crh3
+suyo	es46 bcl4 kln4
+suyos	es42
+suyotl	nhg3
+suyoz	za4
+suyreniji	tk22
+suysuy	qu4 tsg4
+suysya	qu4
+suyt	tk22 vi17
+suyt dis	tk22
+suyt'u	qu4 ay3
+suytan	orh4
+suytli cay	tk22
+suytour	fro4
+suyu	tr49 az35 ast4 qu4 tsu4
+suyu runa	qu4
+suyud	az22
+suyumapai	wau4
+suyun	tr36
+suyuna	tr26
+suyunu	tr31
+suyunun	tr28
+suyuqlik	uz35
+suyuqluq	ug35
+suyurin	tl12
+suyuy	qu4
+suyyakma	cst4
+xaʒʒ	kru4
+zpj	egy4
+zɛlan anyɔn	ksf4
+zɛlɔ	ln4
+zɛlɔ class 9a	ln4
+ɔtɔ	tma4
+ə˧bɑ˧	nxq4
+ə˧bɑ˧ zo˧	nxq4
+ə˧bɛ˧	nxq4
+ə˧bʋ˩	nxq4
+ɣoku	aba4
+ɩːya	tbr4
+ʑiːp⁷	zng4
+ʑiː³	zng4
+ʑiː⁶	zng4
+ʒʰao	knw4
+αλθαια	grc4
+αλθαινω	grc4
+αλθεξις	grc4
+αλθεστηρια	grc4
+αλθευς	grc4
+αλθος	grc4
+ερζεγοβινη	el31
+ερζερουμ	el12
+κασ	el31
+κασα	el34
+κασαγια	el12
+κασελα	el12
+κασετα	el36
+κασετεσ	el24
+κασετινα	el31
+κασια	grc4
+κασιγνητος	grc4
+κασιους	el12
+κασις	grc4
+κασκα	el12
+κασκαντερ	el31
+κασκαρα	cpg4
+κασκολ	el35
+κασκος	grc4
+κασμιρ	el31
+κασμιρι	el12
+κασονι	el12
+κασουαριο	el12
+κασπια	grc4
+κασπια θαλασσα	el12
+κασσανδρα	el35 grc4
+κασσιεπεια	grc4
+κασσιοπεια	grc4
+κασσιοπη	el12
+κασσιτερος	el12 grc4
+κασσιτερουργος	grc4
+κασσυω	grc4
+καστ	el24
+καστα	el12
+καστανεα	grc4
+καστανερυθρο	el12
+καστανερυθρος	el12
+καστανια	el12
+καστανιετα	el12
+καστανο	el32
+καστανοκιτρινος	el12
+καστανοκοκκινο	el12
+καστανοκοκκινος	el12
+καστανον	grc4
+καστανος	el12
+καστελανος	el12
+καστελοριζο	el24
+καστιλλη	el12
+καστορας	el12
+καστορελαιο	el12
+καστορι	el12
+καστορια	el30
+καστοριασ	el32
+καστρα	el27
+καστρις	el12
+καστρο	el46
+καστρου	el28
+καστωρ	el12 grc4
+κασυτας	grc4
+ξηρα	el39 grc4
+ξηραινομαι	grc4
+ξηραινω	grc4
+ξηρασ	el27
+ξηρασια	el35
+ξηρο	el30
+ξηρος	el12 grc4
+ξηρος καρπος	el12
+ξηρος παγος	el12
+ξηροσ	el24
+ξηροστομια	el12
+ξηρου	el25
+ξηρουσ	el25
+ϧⲟⲧϧⲉⲧ	cop4
+буе	myv4
+буедү	nio4
+буеи	tg35
+буек	ru12
+буел	udm4
+буен	bg33 mk26
+буен огън	bg12
+буенос	mk28 bg26
+буенос аирес	uk12 bg12 mk12 rsk4
+буенос ајрес	sr12
+буеносаирески	mk12
+буер	ru26
+буерак	ru26
+гоя	bg12
+д	bg55 ru54 uk52 kk35 uz35 ky35 mn35 sr12 os4
+дау	kk35
+дауа	kk35 ba4
+дауам	ba4
+дауамлылыҡ	ba4
+дауахана	ba4
+даубешка	be35
+даугавечны	be35
+даугалецце	be35
+дауганосік	be35
+даугапят	be35
+даугата	be35
+даугахвалевы	be35
+даужнік	be35
+даужніца	be35
+даужыня	be35
+даужыня хвалі	be35
+даул	uby4
+даулаушы	kk35
+даулы	kk35
+даун	bg25
+даун синдромы	kk35
+даунвоут	ru12
+даунвоутить	ru12
+даунлоуд	ru12
+дауно	be35
+дауно не бачыліся	be35
+даунов	mk24
+даунсаизинг	ru12
+дауні	be35
+даур	ru26 uk26 udm4
+даурка	ru12 uk12
+даурки	ru12
+даурскии	ru26
+даурскии язык	ru12
+даурська мова	uk12
+дауры	ru26
+даусыз	kk35
+даут	ady4
+даушь	uby4
+дауыл	kk35 ba4
+дауыс	kk35
+дауыс беру	kk35
+дауыс шымылдығы	kk35
+дауыссыз дыбыс	kk35
+дауысты	kk35
+дауыстылар үндестігі	kk35
+дауыт	ba4
+дауыш	abq4
+дауэ ущыт	ady4
+есюмлюк	krc4
+зфэӏон	ady4
+зьвер	be35
+зьвяз	be35
+зьвяз радавых сацыялістычных рэспублік	be35
+зьвяз савецкіх сацыялістычных рэспублік	be35
+зьвіх	be35
+иҫем	cv4
+иҫерек	ba4
+иҫеү	ba4
+иәҙүәл	ba4
+лъы	ady4 kbd4
+лъы къикӏын	ady4
+лъыгъачъэ	ady4
+лъыдэкӏое лъыкъеох	ady4
+лъымыӄыӽтилъыӽ	ysr4
+лъын	ady4 huz4 kbd4
+лъынтфэ	ady4
+лъынтхуэ	kbd4
+лъыплъэн	ady4
+лъыхъуакӏо	ady4
+лъыхъун	ady4 kbd4
+лъычъэн	ady4
+лъышӏэжь	ady4
+лъыᵸ	huz4
+мѣлъкъ	cu4
+нөкер	kk35
+нөкес	tt4
+нөкр	xal4
+нөктә	ba4 tt4
+нөктәле өтөр	ba4
+нөкәдүр	xal4
+озљеда	sr12
+опоблок	uk26
+оповестить	ru28
+оповестявам	bg12
+оповестяване	bg12
+оповещать	ru27
+оповещение	ru30
+оповзень	uk12
+оповивати	uk12
+оповити	uk12
+оповргавати	sr12
+оповргнути	sr12
+оповідання	uk42
+оповідань	uk27
+оповідач	uk27
+оповідачка	uk26
+оповідь	uk31
+оповістити	uk26
+оповіщати	uk12
+оповіщення	uk31
+оподатковувати	uk26
+оподаткування	uk43
+оподаткувати	uk26
+опожарување	mk26
+опожарявам	bg12
+опоздал	ru27
+опоздание	ru31
+опоздать	ru34
+опозив	sr12
+опозиционер	bg12
+опозиционерка	bg12
+опозициска	mk29
+опозициската	mk29
+опозициски	mk28
+опозициските	mk24
+опозиция	bg42
+опозицията	bg29
+опозиција	mk44 sr12
+опозицијата	mk36
+опозиціинии	uk30
+опозиціиних	uk26
+опозиціиного	uk28
+опозиціонер	uk28
+опозиціонерка	uk26
+опозицію	uk26
+опозиція	uk41
+опозиціі	uk34
+опознавание	ru26
+опознавать	ru26
+опознание	ru30
+опознать	ru33
+опозорен	bg12
+опозорить	ru26
+опои	yrk4
+ополе	ru26 uk26
+оползень	ru27
+ополномоштеник	mk26
+ополномоштеничка	mk12
+ополоник	uk26
+ополонка	uk26
+ополоуметь	ru12
+ополченец	ru29
+ополчение	ru37
+ополчения	ru31
+ополчення	uk26
+ополченцев	ru27
+ополченцы	ru27
+опомена	mk33 sr12
+опоменути	sr12
+опомниться	ru28
+опона	cu4
+опонашати	sr12
+опонент	uk30 bg25
+опонента	uk25 bg24
+опоненти	uk25 bg24
+опонентите	bg23
+опонентка	uk12
+опонентів	uk28
+опор	sr12 mk12
+опора	bg37 ru36 uk34
+опора моста	ru12
+опора ходунок	ru12
+опоравак	sr12
+опорави	mk24
+опоравити	sr12
+опоравува	mk24
+опоравување	mk26
+опорављати	sr12
+опорезовати	sr12
+опори	uk25 bg24
+опорна точка	bg12
+опорнии	uk25
+опорнии сигнал	uk12
+опорныи прыжок	ru12
+опорныи пункт	ru12
+опоро	gld4
+опорожнение	ru26
+опорожнить	ru26
+опорожнять	ru26
+опорочить	ru28
+опорою	uk24
+опортун	sr12
+опортунизам	mk26 sr12
+опортуніст	uk12
+опортуністка	uk12
+опору	uk33
+опорука	sr12
+опорцииованє	rsk4
+опорцииовац	rsk4
+опоры	ru29
+опосередковано	uk36
+опосредованная воина	ru12
+опосредствана воина	bg12
+опоссум	kk35 ru26
+опосум	uk26 mk26 sr12 bg12 rsk4
+опоясывать	ru26
+опоясывающии лишаи	ru12
+опојан	sr12
+узагальнення	uk38
+узагалі	uk25
+узад уперад	be35
+узадар	alt4
+узаемавыключальны	be35
+узаемадзеянне	be35
+узаемадзеяньне	be35
+узаемазалежнасць	be35
+узаемасувязь	be35
+узаемна	be35
+узаемнасць	be35
+узаемны	be35
+узак	sr12 alt4
+узаконение	ru26
+узаконення	uk27
+узакони	mk12
+узаконивание	ru26
+узаконивать	ru26
+узаконити	uk29
+узаконить	ru31
+узаконува	mk12
+узаконьваць	be35
+узаконювати	uk26
+узаконя	bg12
+узаконявам	bg12
+узаконіць	be35
+узакъ	kum4
+узалуд	sr12
+узалудан	sr12
+узаман	sr12
+узаныкчы	tyv4
+узараць	be35
+узарвацца	be35
+узастопно	sr12
+узатмакъ	kum4
+узах	kjj4
+узајаман	sr12
+узајамно	sr12
+уч	alt4 tt4 uum4
+фрі	uk25
+фрідріх	uk34
+фрізерство	rue4
+фрілансер	uk26
+фрімер	uk12
+фрісбі	uk26
+фрітаун	uk26
+хвъргач	bg12
+хвърлен	bg24
+хвърлени	bg24
+хвърли	bg36
+хвърлил	bg24
+хвърля	bg43
+хвърлям	bg36
+хвърлям в затвора	bg12
+хвърлям хаивер	bg12
+хвърляме	bg24
+хвърляне	bg37
+хвърлят	bg31
+хвърчило	bg12
+цыкада	be35
+цыкл	be35
+цыкламен	be35
+цыклон	be35
+цыклоп	be35
+цыкорыя	be35
+імжыць	be35
+ճշգրիտ	hy35
+մաղ	hy35 xcl4
+մաղադանոս	hy35
+մաղալ	hy35
+մաղաս	xcl4
+մաղաքիա	hy35
+մաղել	hy35
+մաղեմ	xcl4
+մաղթ	xcl4 axm4
+մաղթանք	xcl4
+մաղթեմ	xcl4
+մաղձ	hy35 xcl4
+בהזדמנות	he31
+דחו	he28
+דחוף	he43
+דחופה	he28
+מאן	he33 yi4
+מאן בלאנק	yi4
+מאןאוןווײבלעבן	yi4
+נדמה	he37
+פיל	he42 yi4
+פיל בחדר	he12
+פילא	arc4
+פילאדעלפיע	yi4
+פילאווינעס	yi4
+פילאט	yi4
+פילאלאג	yi4
+פילאלאגין	yi4
+פילאלאגיע	yi4
+פילאנטראפיע	yi4
+פילאסאף	yi4
+פילאסאפיע	yi4
+פילאף	he26
+פילבוקס	he26
+פילגש	he34
+פילדלפיה	he37
+פילדמרשל	he26
+פילה	he34
+פילהארמאניע	yi4
+פילוג	he36
+פילולוגיה	he26
+פילוסוף	he38
+פילוסופא	arc4
+פילוסופיה	he40
+פילוסופיה של המוסר	he12
+פילוסופית	he27
+פילטער	yi4
+פיליאל	yi4
+פיליגרינו	itk4
+פילייו	itk4
+פילים	he26
+פילינעס	yi4
+פיליערווארג	yi4
+פיליפ	he33
+פיליפוס	he30
+פיליפיני	he26
+פיליפינים	he29
+פיליפינען	yi4
+פיליפס	he27
+פילל	he26
+פילם	he32 yi4
+פילנעווען	yi4
+פילע	yi4
+פילעכץ	yi4
+פילעק	yi4
+פילפארביק	yi4
+פילצל	yi4
+פילקע	yi4
+פילתא	arc4
+פילײה	itk4
+احزاب	fa35 ar34 ur26
+احزمه وعاييه	ar12
+اٻتا	skr4
+توڤاي	ms12
+توڤي	ms12
+رشوت	ur44 ps35 ota4 fa-AF4 ush4
+رشوتلمك	ota4
+رشوه	fa42 ar38 fa-AF4
+رشوه دادن	fa12
+سطهن	sqt4
+سۊە	sdh4
+شبھ	ur12
+شبھ بڑا دن	ur12
+شبھ كامنا	ur12
+شبھ كرسمس	ur12
+قصے	ur32
+كبك	fa37 ar26 acw4
+كبكب	shu4 ajp4
+كذب	ar44 fa27 ur21 acw4 ajp4
+كذبا	ar26
+كذبت	ar26
+كذبه	ar41
+كۄس	ks4
+مثقاب	ar26
+مثقال	fa22 ur22
+مثقب	ota4
+مثقبيه	ar12
+مسا	fa22 arz4 ajp4
+مسا الخير	apc4
+مسا النور	apc4
+مساء	ar53
+مساء الخير	ar12 acw4 ota4
+مساء النور	ar12 acw4
+مساءا	ar32
+مسابقات	fa41 ar31
+مسابقت	ur37
+مسابقتي	ur24
+مسابقه	fa52 ar48 ps35 acw4 ary4 fa-AF4
+مسابقه الجمال	ar12
+مسابقه اواز يوروويژن	fa12
+مسابقه تسليحاتي	fa12
+مسابقه يوروفيجن للاغاني	ar12
+مسابقه‌اي	fa22
+مسابقه‌ي	fa23
+مسابقہ	ur12
+مسات	skr4
+مساج	ps35 ar34 ur12 acw4
+مساجد	ur36 fa32 ar32
+مساح	ar26
+مساحات	ar32
+مساحت	fa44 ur12
+مساحت سطحي	fa12
+مساحته	ar26
+مساحتها	ar30
+مساحتي	fa23
+مساحه	ar49 acw4 ota4
+مساحه الاسم	ar12
+مساحه بريه	ar12
+مساحه شريدي	ota4
+مساحيق	ar33
+مسار	ar46 acw4
+مسار الرحله	ar12
+مسار الشاه	ar12
+مسار الشمس	ar12
+مسار مهني	ar12
+مسارات	ar29
+مسارد	ar26
+مسارعت	ota4
+مساره	ar27
+مسارها	ar28
+مساري	ar29
+مساريه	ary4
+مساس	ur12
+مساعد	ar47 fa38
+مساعدا	ar28
+مساعدات	ar42
+مساعدات سمع	ar12
+مساعدات فنيه	ar12
+مساعدت	fa24 ur12 fa-AF4
+مساعدتك	ar26
+مساعدته	ar27
+مساعدتها	ar27
+مساعدتهم	ar27
+مساعده	ar51 acw4 ota4
+مساعي	ur24
+مسافات	ar29
+مسافت	ur39 fa32 fa-AF4
+مسافت پيما	ur12
+مسافتي	fa24
+مسافر	ur46 ar39 ps35 fa35 gju4 ota4 fa-AF4
+مسافر خانہ	ur12
+مسافر شيك	ar12
+مسافرا	fa24
+مسافران	fa35
+مسافربري	fa30
+مسافرت	fa45
+مسافرت كردن	fa12
+مسافرتي	fa26
+مسافرخانه	fa23
+مسافرخانهچي	fa12
+مسافره	ar29
+مسافرها	fa22
+مسافروں	ur33
+مسافري	fa27
+مسافرين	fa25 ur22
+مسافه	ar46
+مساك الله بالخير	ar12
+مساكن	ar39
+مساكنه	ar26
+مساكيت	ur12
+مساكين	ur25
+مسالك	ur26
+مسالم	ar34
+مسالمت	fa27
+مسالمت‌اميز	fa23
+مسالمه	ar32
+مساله	ar48 fa36 ps35
+مسالي	ary4
+مسالہ	ur21
+مسالے	ur21
+مسالے دار	ur12
+مسام	arz4
+مسامحه	ar31
+مسامي	ar26
+مسانده	ar28
+مساهم	ar33
+مساهمات	ar27
+مساهمه	ar42
+مساو	ar32
+مساوات	ur43 ps35 fa23
+مساواتيه	ar26
+مساواه	ar36 afb4
+مساوي	fa34 ur32
+مساوي بودن	fa12
+مساوي قوت خريد	pnb4
+مسايل	fa51 ur41 ar31
+مسايلي	fa30
+مساژ	ps35
+مۇز	ug35
+مۇز تاغ	ug35
+مۇز توپ	ug35
+مۇز توپي	ug35
+مۇز توڭليماق	ug35
+مۇز تۇتماق	ug35
+مۇز تېييلماق	ug35
+مۇز تەنھەريكيتي	ug35
+مۇز جازيسي	ug35
+مۇز جوتۇسي	ug35
+مۇز دەۋري	ug35
+مۇز قاتماق	ug35
+مۇز قيستيقي	ug35
+مۇز كريستال	ug35
+مۇز كريستالي	ug35
+مۇز كونۇسي	ug35
+مۇز كۇپي	ug35
+مۇز لومي	ug35
+مۇز مۇنار	ug35
+مۇز مەلھيمي	ug35
+مۇز مەيداني	ug35
+مۇز يادروسي	ug35
+مۇز يارغۇچ كېمە	ug35
+مۇز يارغۇچي پاراخوت	ug35
+مۇز يارماق	ug35
+مۇز يازگيلي	ug35
+مۇز ياقماق	ug35
+مۇز يامبيري	ug35
+مۇز ييسكينيسي	ug35
+مۇز يۆسۈملۈكي	ug35
+مۇز يۆڭكۈري	ug35
+مۇز يۇسسۇلي	ug35
+مۇز پارچيسي	ug35
+مۇز پوستي	ug35
+مۇز چوققا	ug35
+مۇز چوكا	ug35
+مۇز چېچەك	ug35
+مۇز گېريمي	ug35
+مۇز ۋە قيراۋ	ug35
+مۇزا	ug35
+مۇزاكيريلەشمەك	ug35
+مۇزاكيرە	ug35
+مۇزاكيرە قيلماق	ug35
+مۇزاينيڭ يۈگۈرۈشي سامانليققيچە	ug35
+مۇزايۋېشي	ug35
+مۇزخانا	ug35
+مۇزدا يوينايديغان باندي	ug35
+مۇزدەك	ug35
+مۇزدەك سوغۇق	ug35
+مۇزدەك سۇ	ug35
+مۇزلاتقۇ	ug35
+مۇزلاتماق	ug35
+مۇزلاتماق مۇز	ug35
+مۇزلاش تېمپېراتۇريسي	ug35
+مۇزلاش نۇقتيسي	ug35
+مۇزلاپ قېتيپ قالماق	ug35
+مۇزليتيلغان تۇخۇم	ug35
+مۇزليتيلغان ياتسېتيك كيسلاتا	ug35
+مۇزليتيلغان چاي	ug35
+مۇزليغاندا يوت بەرمەك	ug35
+مۇزليماق	ug35
+مۇزلۇق	ug35
+مۇزلۇق دەۋر	ug35
+مۇزلۇق سۇ	ug35
+مۇزلۇق كۆلي	ug35
+مۇزلۇق يېريقي	ug35
+مۇزيكا	ug35 tt4
+مۇزيكا تاكت	ug35
+مۇزيكا تەڭكەش قيلينغان	ug35
+مۇزيكا سېزيمي	ug35
+مۇزيكا سەپلەش	ug35
+مۇزيكا قۇتيسي	ug35
+مۇزيكا نامي	ug35
+مۇزيكا نەزەريييسي	ug35
+مۇزيكا يورۇنليماق	ug35
+مۇزيكا ييجاد قيلماق	ug35
+مۇزيكا ييشليمەك	ug35
+مۇزيكا چالماق	ug35
+مۇزيكا چېليش	ug35
+مۇزيكا ۋە ناخشا	ug35
+مۇزيكانت	ug35
+مۇزيكولوگييە	ug35
+مۇزيكيدا ياھاڭ نامي	ug35
+مۇزيكيغا سالماق	ug35
+مۇزيكيليق	ug35
+مۇزيكيليق دراما	ug35
+مۇزيكيليق يالفاۋيت	ug35
+مۇزيكيليق ياۋاز	ug35
+مۇزيكيليق يۇسسۇل	ug35
+مۇزيكيليق يەسەر	ug35
+مۇزيكيليق يەسەر يازماق	ug35
+مۇزيكيليق يەسەرلەرني يورۇنليماق	ug35
+مۇزيكينيڭ ياڭراق ياۋازي	ug35
+مۇزيكيچيلار	ug35
+مۇزېي	ug35
+مۇزېيشۇناسليق	ug35
+مۇزەككەر	ug35
+مۇزەككەرنيڭ كۈچيييشي	ug35
+مۇزەككەرنيڭ ياجيزليشيشي	ug35
+وهر	fa22
+وهران	ar36 fa12
+وهرزش	ku35
+وهرست	ota4
+وهره	aeb4
+وهرگێڕ	ku35
+ييذلاماق	zkh4
+پگوڈا	ur12
+چۇ ناخشيلير	ug35
+ڈھك	ur22
+ڈھكا	ur25
+ڈھكن	ur36
+ڈھكنا	ur12
+ڈھكنے	ur20
+ڈھكواں	pa35
+ڈھكي	ur25
+ڈھكے	ur24
+ژەھر	ckb4
+گلے	ur37
+گلے لگانا	ur12
+گلے ملنا	ur12
+ܡܕܘܪ	aii4
+މިނި	dv4
+މިނިކާ	dv4
+މިނިކާވަގަ	dv4
+މިނިކާވަގު	dv4
+މިނިވަންކަން	dv4
+މިނިސްޓަރު	dv4
+މިނެޓު	dv4
+अलख	hi25 mup4
+अलखना	kru4
+ख़ंजपा	kru4
+ख़ंजर	hi12
+ख़ंदक़	hi12
+ख़ंदा	hi12
+ढाल	hi39 mr35 ne35 sa4
+ढालने	hi21
+ढाला	hi23
+ढाल्नु	ne35
+धाउनु	ne35
+नल	hi40
+भिडणे	mr35
+भिड़	hi34
+भिड़ंत	hi33
+भिड़ना	hi12
+भिड़े	hi22
+भिडियो	ne35
+रग	mwr4
+वज़न	hi38
+वज़ह	hi25
+वज़ा	hi12
+वज़ीर	hi31
+वज़ीर ए आज़म	hi12
+वज़ीर ए आला	hi12
+वज़ीर ए ख़ारजा	hi12
+वज़ू	hi12
+सीऐटल	hi12
+নরক	bn40
+নরকে	bn26
+নরকের	bn28
+বইলা	bn25
+রবে	bn24
+রবের	bn27
+ৰায়	as4
+ৰায়ত	as4
+ਚੂਰ	pa35
+ਚੂਰ ਚੂਰ	pa35
+ਚੂਰਮਾ	pa35
+ਫੌਜੀ ਉਦਯੋਗਿਕ ਤੰਤਰ	pa35
+અછબડા	gu35
+ગમાણ	gu35
+તપેલી	gu35
+સંપ	gu35
+સંપૂર્ણતા	gu35
+સંપૂર્ણપણું	gu35
+સંપૂર્ણપણે	gu35
+સંપ્રદાય	gu35
+ଋତୁ	or4
+ଏପିଡେମିକ୍	or4
+அணு	ta50
+அணு ஆயுதம்	ta12
+அணு எண்	ta12
+அணுக	ta31
+அணுகலாம்	ta27
+அணுகி	ta30
+அணுகு	ta36
+அணுகுண்டு	ta29
+அணுகுமுறை	ta43
+அணுகுமுறையை	ta28
+அணுகும்	ta29
+அணுக்கம்	ta12
+அணுக்கரு	ta36
+அணுக்கரு உருகல்	ta12
+அணுக்கரு உலை	ta12
+அணுக்கள்	ta30
+அணுசக்தி	ta31
+அணுமின்	ta29
+ஆகவில்லை	ta30
+ஆகவும்	ta34
+ஆகவே	ta38
+ஆகவேண்டும்	ta32
+ஐதரசன்	ta34
+ஐதராபாத்	ta43
+ஐதராபாத்தில்	ta29
+ஐதரோகுளோரிக் காடி	ta12
+நைதரசன்	ta12
+போண்டா	ta26
+ఆక్టోపస్	te35
+ఆక్యుపంక్చర్	te35
+ఆక్రమణ	te35
+ఆక్రమించు	te35
+ఆక్సిజను	te35
+ఆక్సైడు	te35
+ఆక్స్ఫర్డ్	te35
+పతితుడు	te35
+మ	te35
+సహస్రము	te35
+సహస్రాబ్ది	te35
+ಕೋಳಿ	kn35 kfa4 tcy4
+ಕೋಳಿ ಅಂಕ	kn35
+ಕೋಳಿ ಕಾಲು	kn35
+ಕೋಳಿಮಾಂಸ	kn35
+ಸುವಿಧೆ	kn35
+මල	si35
+คาโงชิมะ	th35
+คาโอลิไนต์	th35
+ฉาน	th35
+ถึง	th35
+ถึงจะ	th35
+ถึงจุดสุดยอด	th35
+ถึงแม้	th35
+ทื่อ	th35
+ลอสแอนเจลิส	th35
+โยดา	th35
+ไต้	th35
+ไต้ก๋ง	th35
+ไต้ฝุ่น	th35
+ไต้หวัน	th35
+ไต้หวันตะวันตก	th35
+ສອນ	lo35
+ཀབ་ལི	sip4
+ཟོམ	bo35
+ཨིལ་སལ་ཝ་ཌོར	bo35
+ဈေး	my35
+ဈေးကြီး	my35
+ဈေးကွက်စီးပွားရေး	my35
+ဈေးချို	my35
+ဈေးစကား	my35
+ဈေးဆိုင်	my35
+ဈေးနှုန်း	my35
+ဈေးရောင်းစက်	my35
+ဈေးဝယ်	my35
+ဈေးဝယ်စင်တာ	my35
+ဈေးသည်	my35
+ဈေးဦးပေါက်	my35
+ါ	pwo4
+ၽိဝ်ၼင်	shn4
+ႁင်း	shn4
+ႁင်းသႃႇ	shn4
+ბილ	ka35
+ბილაბიალური	ka35
+ბილანჩო	lzz4
+ბილარდო	lzz4
+ბილგისაჲარი	lzz4
+ბილე	lzz4
+ბილევი	lzz4
+ბილეზუღი	lzz4
+ბილეთი	ka35
+ბილიარდი	ka35
+ბილიკი	ka35
+ბილინგვიზმი	ka35
+ბილინგვური	ka35
+ბილწი	ka35
+მყვინთავის სკანფანდრი	ka35
+მყვირალა	ka35
+პეული	xmf4
+ფორთოხალი	ka35
+ფორთოხლის წვენი	ka35
+ფორთოხლისფერი	ka35
+ფორი	ka35
+ფორიაქი	ka35
+ფორმა	ka35
+ფორმალდეჰიდი	ka35
+ფორმალიზმი	ka35
+ფორმალინი	ka35
+ფორმალური	ka35
+ფორმირება	ka35
+ფორმის დამახინჯება	ka35
+ფორმის შეცვლა	ka35
+ფორმულა	ka35
+ფორმულარი	ka35
+ფორმულირება	ka35
+ფორს მაჟორი	ka35
+ფორსაჟის კამერა	ka35
+ფორტეპიანო	ka35
+ფორუმი	ka35
+ფორჩა	lzz4
+ფორჩლიკ	sva4
+ფორცხოლი	xmf4
+ሐብል	am35 gez4
+ሐጅ	am35
+ሖመር	gez4 tig4 ti4
+ቀባ	am35
+ባልዲ	am35
+ኤቨረስት ተራራ	am35
+ፍርስራሽ	am35
+បត់	km35
+សមសែម	km35
+សមស្តនិយម	km35
+ឥទ្ធិពល	km35
+ᠯᠠᡥᡠ ᡠᡣᠰᡠᠷᠠ	sjo4
+ᠯᠠᡥᡠ ᡤᡞᠰᡠᠨ	sjo4
+ᠵᡠᠨ ᡤᠠᡵ	mnc4
+ᡎᡇᠯᠴᠠ	xwo4
+ᡨᠠᠪᠰᡳᡨᠠᠮᠪᡳ	mnc4
+ᡨᠠᠪᠰᡳᡨᠠᠰᡳ	mnc4
+ᡨᠠᠪᠰᡳᡨᠠᡴᡡ	mnc4
+ᦀᦸᧅᦝᦸᧆ	khb4
+ᦀᦸᧅᧈᦶᦀᧅᧈ	khb4
+ᦀᦸᧅᧈᦶᦣᧂ	khb4
+ᱮᱸᱜᱟᱠᱩᱞ	sat4
+ⲕⲉⲗⲓ	cop4
+ⲙⲁϣϫ	cop4
+ⲙⲁϣⲑⲱϯ	cop4
+ⵉⵏⴰⵡ	zgh4
+かかし	ja28
+ガー ガー	ja12
+グラノーラ	ja26
+ダモクレスの剣	ja12
+デザイナー	ja42
+デザイン	ja51
+デネブ	ja26
+バイナリ	ja31
+マケマケ	ja12
+リビア	ja34
+ワックス	ja34
+ワックス処理	ja12
+丁卯	ja12
+万歩計	ja12
+上り坂	ja12
+主体性	ja29
+九十七	ja12
+乾いた	ja12
+伊比利半島	lzh4
+位する	ja26
+來 /来	wuu35 cdo4
+俻	yue35 ja12 ko12
+健啖	ja26
+偶発的	ja12
+入學試	yue35
+冒險	yue35
+副腎	ja30
+勉強	ja50 wuu35
+口號	yue35
+司	ja40 yue35 hak35 ko32 vi12
+埵	yue35 hak35 ja12
+変移	ja26
+姫路	ja38
+婚約	ja41
+嬉しい	ja50
+定足数	ja26
+家へ向かって	ja12
+必然	ja38
+思い思い	ja26
+支出	ja38
+放物線	ja26
+放縦	ja26
+月の物	ja26
+有耶無耶	ja26
+柩	yue35 hak35
+汽車旅店	yue35
+深坑	yue35
+清教徒	yue35
+為啥	wuu35
+狐猿	ja12
+珠	ja38 yue35 hak35 ko12
+瓦礫	ja32
+白む	ja12
+着力顕着力顕	wuu35
+禁止された	ja12
+空き巣	ja29
+篚	yue35 hak35
+純白	ja32
+網絡	yue35
+聖誕老人	yue35
+脱税	ja33
+艱巨	yue35
+花糸	ja12
+菔	yue35 hak35
+萼片	ja12
+蟑	yue35 hak35
+裏を取る	ja12
+覚める	ja36
+诎	yue35
+貸下げる	ja12
+身寄り	ja27
+軍国主義	ja12
+軍国主義者	ja12
+迋	yue35 hak35 ja12 ko12
+連発	ja40
+醜くする	ja12
+金川	yue35
+鏈	yue35 hak35 ja12 ko12
+鑑識家	ja12
+阿比	ja12
+霍爾木茲海峽	yue35
+青画面	ja12
+韅	yue35
+ꎼ	ii4
+ꏴꆜꏯꆜ	ii4
+ꮧꮣtꮅꮆꮝꮩꮧ	chr4
+ꮶ	chr4
+ꯃꯍꯥꯛ	mni4
+긴 의자	ko12
+날조하다	ko12
+노동조합	ko40
+노동조합주의	ko12
+동사무소	ko21
+랭	ko41
+목별자	ko12
+비아 페라타	ko12
+삐까고라	cia4
+살구	ko12
+숙고하다	ko12
+쐐기문자	ko12
+아무리	ko37
+아미딘	ko12
+앞날	ko34
+연출	ko47
+와 친한 사이다	ko12
+우직하다	ko12
+자동 응답기	ko12
+잘못하다	ko12
+잡	ko57
+전람회	ko12
+초코바	ko12
+페	ko37
+푸조	ko12
+하르방	jje4
+효도하다	ko12
+𐌌𐌄𐌕𐌖𐌔	ett4
+𐌾𐌿𐌲𐌲𐌰𐌻𐌰𐌿𐌸	got4
+𐌾𐌿𐌲𐌲𐌰𐌻𐌰𐌿𐌸𐍃	got4
+𐌾𐌿𐌲𐌲𐍃	got4
+𑂒𑂱𑂢𑂹𑂞𑂰	mag4
+𑂣𑂳𑂩𑂰𑂢	bh4
+𑜁𑜢𑜀𑜫	aho4
+𒍜	sux4
+𗌠	txg4
+𗬚	txg4
+𗼗	txg4
+𘜑	txg4

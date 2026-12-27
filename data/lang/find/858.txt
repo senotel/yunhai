@@ -1,0 +1,2311 @@
+env	en26 fr22 br3
+env'loppe	nrf4
+env'yer	nrf4
+env'yer eune cliaque	nrf4
+env'yeux	nrf4
+enva	ca14 rmc3
+envaeix	ca25
+envaeixen	ca21
+envahi	fr27 nrf4
+envahie	fr22
+envahir	fr37 frm4
+envahissant	fr30
+envahissent	fr23
+envahisseur	fr30
+envahisseurs	fr23
+envahisseuse	fr12
+envahit	fr25
+envaint	ca24
+envair	ca39 fro4 lad3
+envaironmen	tpi4
+envait	ca10
+envalde	sv13
+envaldsharskare	sv13
+envalentonar	es26
+envanesyimento	lad4
+envansyon	ht4
+envanter	tr35
+envar	sv32
+envas	ca21
+envasamento	pt26
+envasamiento	es12
+envasat	ca21
+envase	es34
+envase de carton	es3
+envase flexible	es12
+envaser	fr12
+envases	es25
+envasir	oc4
+envasos	ca27
+envce	mus4
+enveja	ca39 oc4
+envejable	ca29
+envejar	ca30
+envejecer	es32
+envejecerse	es12
+envejecimiento	es35
+envejos	ca13 oc3
+envel	br4
+envelat	ca27
+envelenamento	gl35
+envelhecer	pt34
+envelhecimento	pt35
+envellecemento	gl35
+envellecer	gl35
+envelliment	ca36
+envellir	ca29
+envellit	ca22
+envelop	nl36 en25 es12
+envelope	en39 pt36 tl23
+envelope vermelho	pt12
+envelopes	en33 pt22
+enveloppe	fr41 nl22 lb4
+enveloppe rouge	fr12
+enveloppen	nl21
+envelopper	fr29
+enveloppes	fr25
+envenenado	pt24 es22
+envenenamento	pt36
+envenenamiento	es34
+envenenar	pt30 es30
+enver	tr42 sq35
+enverano	lad4
+enverdecimiento	es12
+envergadura	ca37 es35 pt30
+envergonha	pt23
+envergonhada	pt23
+envergonhado	pt36
+envergonhar	pt23
+envergure	fr39
+enverguro	eo35
+enverinament	ca36
+enverinar	ca29
+enverinat	ca22
+envermellir	ca26
+envernissar	ca26
+envernizar	pt26
+enverra	fr23
+enverrai	fr22
+envers	fr48 ca43
+enves	es15
+envestida	ca26
+envestidoiro	gl35
+envestisman	tr12
+envetura kinejo	eo35
+envexa	gl35
+envexable	gl35
+envexar	gl35
+envexoso	gl35
+enveya	ast4
+enveyer	nrf4
+enveze	lld4
+envi	fr23 kw4
+envia	ca35 pt31 es20 nov4
+enviaba	es23
+enviable	fr30 en29 es12
+enviada	pt32 es28 ca26
+enviadas	pt30 es25
+enviades	ca26
+enviado	es45 pt45
+enviador	pt12
+enviados	pt32 es30
+enviajado	es12
+enviam	pt25
+enviament	ca39
+enviaments	ca21
+enviamos	es26 pt26
+envian	es15
+enviando	pt30 es28
+enviant	ca30
+enviar	ca49 pt47 es46 gl35 oc4
+enviar seguimiento	es12
+enviar un seguimiento	es12
+enviara	ca12 es12 pt9
+enviaram	pt29
+enviarem	ca23
+enviarle	es24
+enviarlo	es22
+enviaron	es29
+enviat	ca36
+enviats	ca30
+enviava	ca22
+enviciado	es26
+envidar	pt26 rm4
+envidia	es41
+envidiable	es31
+envidiar	es30
+envidio	es24
+envidioso	es30
+envido	es26
+envie	fr52 pt32 es13 lou4 enm4
+enviei	pt26
+enviejar	es12
+enviem	ca28 pt24
+envien	ca32 es12 enm4
+envier	fr34
+enviern	rm4
+envies	fr28 ca24
+enviesado	pt26
+envieu	ca30
+envieux	fr30 nrf4
+envieyecer	ast4
+envii	eo35 ca9
+enviin	ca8
+enviiri	lg4
+envilecer	es26
+envinagrat	ca12
+envio	pt41 eo35 es30 ca22 gl22
+envion	es13
+envios	es14
+enviou	pt35
+envious	en32 enm4 fro4
+environ	fr52 frm4 oc4 fro4
+environament	oc4
+environment	en49 sk32 tl30 hi26 ms25 ko23 id23 nl23
+environmental	en47 tl28 nl22
+environmentalista	cs26
+environmentalistika	cs26
+environmentalne	sk13
+environmentalni	cs22
+environmentalny	sk18
+environnant	fr30
+environnantes	fr22
+environnement	fr49
+environnement graphique	fr12
+environnemental	fr37
+environnementale	fr28
+environnementales	fr27
+environnementalisme	fr26
+environnementaliste	fr26
+environnementaux	fr26
+environnements	fr24
+environs	fr43 en29
+envis	sv36 ast3
+envisa	sv23
+envisage	fr30 en27
+envisageable	fr25
+envisagee	fr13
+envisagees	fr10
+envisageieren	lb3
+envisagent	fr23
+envisager	fr41
+envisas	sv28
+enviscar	es12
+envishet	sv22
+envist	sv22
+envitar	ast4
+envite	es26 ast4 ht4 crs4
+envithonnementa	nrf4
+envithonnementaliste	nrf4
+envitoue	nrf3
+envitricollament	ca12
+envitricollat	ca12
+enviudar	es26
+envius	kw4
+enviuvar	pt26
+enviza	gl35
+envizib	ht4
+envoi	fr44
+envoie	fr37
+envoient	fr29
+envoies	fr24
+envoiier	fro4
+envois	fr26
+envoiseure	fro4
+envoisier	fro4
+envol	ca26 fr24
+envole	fr25
+envolee	fr9
+envoler	fr26
+envolopa	oc4
+envolta	ca32 pt22
+envoltada	ca29
+envoltades	ca22
+envoltant	ca22
+envoltar	ca35
+envoltat	ca31
+envoltats	ca27
+envolten	ca30
+envolto	pt23
+envoltorio	es31
+envoltura	es31
+envoltura convexa	es12
+envoluntariarse	es12
+envolupant	ca26
+envolupar	ca12
+envoluper	fro4
+envolva	pt26
+envolvam	pt24
+envolvar	io4
+envolve	pt34
+envolvem	pt30
+envolvendo	pt35
+envolvente	pt34
+envolvente convexa	es12
+envolver	pt43 gl35 es32
+envolveram	pt25
+envolveu	pt31
+envolvi	eo35
+envolvia	pt24
+envolvida	pt31
+envolvidas	pt31
+envolvido	pt34
+envolvidos	pt35
+envolvimento	pt43
+envolvimiento	es26
+envorcallar	gl35
+envorcar	gl35
+envoute	fr13
+envoutement	fr26
+envouter	fr13
+envoya	fr24
+envoyait	fr24
+envoyant	fr28
+envoye	fr35 sv13
+envoye special	fr3
+envoyee	fr17
+envoyees	fr14
+envoyer	fr49
+envoyer chez saint pierre	fr12
+envoyes	fr18
+envoyeur	fr26
+envoyez	fr30
+envrke	mus4
+envuelta	es25
+envuelto	es28
+envueltos	es25
+envuelve	es24
+envurullar	gl35
+fo·algi	sga4
+fo·ceird	sga4
+fo·gleinn	sga4
+fo·loing	sga4
+fo·saig	sga4
+fo·slig	sga4
+gqugula	xh35
+gqula	zu35
+gquma	xh35
+gqusha	xh35
+hci	sl35 en24 sr12 hr12 bs12 osa3
+i.a	az35
+itt	hu63 en31 ms22 no3 nn3 xhu3 onw3
+itt es most	hu3
+itt ott	hu3
+itta	aa4 nci4 itv4 nah4 ppl4 scn3
+ittaa	izh3
+ittabi	akz4
+ittafama	cic4
+ittafamaꞌ	cic4
+ittakoba'	cic4
+ittam	hu32 zen3
+ittapela	cho4
+ittas	hu39
+ittas vezetes	hu3
+ittatipkachi	akz4
+ittayokommo	cic4
+itte	fi30
+itten	hu24 smn4
+itteni	hu34
+ittera	itv4
+itterbio	it26 lij4
+itterbiu	co4 scn4
+itterbium	af35 hu12 li4
+itterbiy	uz35
+itterbju	mt35
+itterbjum	mt35
+itteri	vi3
+itterizia	it26
+ittermek	ug35
+ittero	it26
+ittero alirosse	it12
+ittesit	ket4
+ittha	pi3
+itthaka	pi3
+itthi	pi4
+itthilinga	pi3
+itthon	hu40
+itthoni	hu27
+itthoottwa class 9	mgh4
+itti	tr26 akk4 akz3 om3
+itti pakna	cho3
+itti'	cic4 cho4
+itti' tanapo	cho3
+ittialbiꞌ	cic4
+ittibaachaffa	cic4
+ittibaapishi	cic4
+itticione	it12
+ittifak	tr44
+ittifaki	tr18
+ittifaq	az35
+ittifoq	uz35
+ittifoqchi	uz35
+ittifoqdosh	uz35
+ittiham	az35
+ittiham etmək	az35
+ittihamci	az22
+ittihamlandirmaq	az22
+ittihamlar irəli surmək	az35
+ittihat	tr26
+ittihod	uz35
+ittik	ug35
+ittilbachoba	akz4
+ittilbi	akz4
+ittimanompoli	cic4
+ittimasilhha	cic4
+ittimokla	akz4 mus4
+ittiocolla	it12
+ittiologia	it26
+ittiosauro	it26
+ittiosi	it26
+ittipisa	cic4
+ittirmek	tr12
+ittish	cic3
+ittisuu	om4
+ittito	it12
+ittiɬi	akz4
+ittiɬimpalissi	akz4
+ittiꞌ	cic4
+ittiꞌchanaa	cic4
+ittiꞌshiꞌ	cic4
+itto	akz4
+ittobaksa	akz4
+ittokoowisa	akz4
+ittoo	om4
+ittoqerpoq	kl4
+ittoɬpa	akz4
+ittra	mt35
+ittra kapitali	mt35
+ittraduca	mt22
+ittriju	mt35
+ittrio	it26 lij4
+ittriu	co4 scn4
+ittrium	hu12
+ittriy	uz35
+ittu	scn3
+ittˈima	xrn4
+joχt	mns4
+kws	mww4
+kws kho mob	mww4
+kwsede	mrc4
+kwshama	coc3
+kwshatay	unm4
+kwshikshakokan	unm3
+kwsicw	lil3
+kwsk'	pal3
+kwska	taa4
+kwsp	ms24
+kʰma	poo4
+leɳɖ aː	kru4
+lig	tr50 da46 sq35 af35 ga35 nl31 lt31 mww4 mdh4 arn4 mrw4 ang4 sco4 sv3
+lig an	got3
+lig ar	ga35
+lig ar ceal	ga35
+lig ar iontaoibh le	ga35
+lig do scith	ga22
+lig fead	ga35
+lig gu rru	wyb3
+lig in	tl3
+lig ing	tl3
+lig kobrɛ	gur4
+lig meanfach	ga22
+lig sraoth	ga35
+liga	id53 ms52 pt51 lt50 de47 es47 hu47 cs46 sr45 hr45 bs45 da45 pl44 sk43
+liga arab	ms12
+liga araba	ro3
+liga arabba	scn3
+liga arabe	an4 ia4 lad4 es3 pt3
+liga arabskych statov	sk3
+liga arabskych statu	cs3
+liga bangsa	ms12
+liga bangsa bangsa	id3
+liga d'estatos arabes	an3
+liga das nacions	gl22
+liga das nacoes	pt3
+liga de estados arabes	lad4
+liga de statos arabe	ia4
+liga de yedra	es12
+liga der arabischen staaten	de12
+liga di stati arabbi	scn3
+liga ereban	kiu4
+liga hanseatica	es3 pt3
+liga jezykowa	pl3
+liga na	fj3
+liga nacional para la democracia	es12
+liga naroda	sr12 hr12 bs12
+liga narodow	pl3
+liga natiunilor	ro3
+liga panstw arabskich	pl3
+liga panstw arabskych	szl3
+liga statelor arabe	ro12
+ligaasi	fi12
+ligaban	hu17
+ligacao	pt35
+ligacao covalente	pt3
+ligacao entre redes	pt3
+ligacao ionica	pt3
+ligacao metalica	pt3
+ligacao peptidica	pt3
+ligacao quimica	pt3
+ligacoes	pt22
+ligacupen	no24
+ligad	ceb4
+ligada	pt34 es27
+ligadas	pt32 es23
+ligado	pt46 es37 eo35 lad4
+ligados	pt34 es26
+ligadura	es28 pt26
+ligadze	ss4
+ligaen	da35 no34
+ligaer	no22
+ligai	lt28 lv12 sc4 nv3 apw3
+ligaii	nv3
+ligaja	hu21
+ligajaban	hu15
+ligajo	eo22
+ligakuu	krl4 olo4
+ligal	tl27
+ligali	scn4
+ligalig	tl24
+ligallo de nazions surasiaticas	an4
+ligalu	kmk4
+ligam	pt28 oc4
+ligamal	no9
+ligaman	tr12 ht4
+ligamaza	es12
+ligamen	ms31 id12
+ligament	sq35 en33 fr32 de26 nl26 sv26 tr12 ro12 sr12 hr12 bs12 enm4
+ligamentario	es12
+ligamento	gl35 es31 pt30 tl12 ia4
+ligamentos	es30
+ligaments	en31 fr22
+ligamentti	fi12
+ligamine	ia4
+ligamintu	rup3
+ligan	ms32 sv32 id12
+ligand	en30 fr26 de26 pl26 sv26
+ligandi	fi12 sr12 hr12 bs12
+ligando	pt42 gl35 es30 it26 io4
+ligandum	hu12
+ligans	sv23
+ligante	es26 pt26
+ligaor	vec4
+ligaora	vec4
+ligar	pt47 es36 gl35 an4 ia4 oc4 vec4
+ligar para	pt12
+ligaram	pt25
+ligare	sq35 la35 sc4
+ligari	scn4
+ligarse las trompas	es12
+ligas	es38 lt32 lv28 pt26 ms12 tl12
+ligasa	es26
+ligase	pt26 de26 fr12 id12
+ligasi	it26
+ligat	ms12 kne4 xsb4
+ligatabell	sv12
+ligati	ss4
+ligatine	sq22
+ligatishte	sq22
+ligatne	lv12
+ligatnes	lv20
+ligatur	de26 sv26 da12
+ligatura	pl26 cs26 pt12 sr12 hr12 bs12 ilo4 ia4 ro3 hu3 rup3
+ligature	en28 fr27 enm4
+ligatuur	nl26
+ligatuuri	fi26
+ligava	pt26 lv26
+ligavainis	lv22
+ligavas	lv16
+ligavec	sq35
+ligavu	lv14
+ligaw	tl45
+ligaw na bala	tl12
+ligawa	pl26
+ligawan	tl28
+ligaya	tl43
+ligayiza	ss4
+ligaz	tr12
+ligaza	uz35 vi12 pl12
+ligazlar	tr12
+ligazon	gl22 es13
+ligazy	pl12
+ligbad	nl26
+ligbe	yo22
+ligbes	mbd4
+ligbi	ada4
+ligbleg	da12
+ligbraending	da3
+ligbus	tl12
+ligciyane	ss4
+ligdae	sga3
+ligde	tr35
+ligdeki	tr26
+ligden	tr26
+ligdong	ceb4
+lige	da63 sl37 sk34 tr31 sq22 pl15 fro4 sga4 fy4
+lige born leger bedst	da3
+lige funktion	da12
+lige meget	da12
+lige nu	da12
+lige sa	da3
+lige tal	da12
+lige ved og naesten slar ingen mand af hesten	da3
+ligean	ga35
+ligean fola	ga35
+ligebehandling	da12
+ligefrem	da45
+ligeglad	da45
+ligeglade	da32
+ligegyldig	da38
+ligegyldige	da22
+ligegyldighed	da32
+ligegyldigt	da43
+ligeira	pt25
+ligeiramente	pt38
+ligeiramente embriagado	pt12
+ligeiro	pt35
+ligeledes	da49
+ligeleki	ln4
+ligeligt	da24
+ligemeget	da29
+ligen	de26 lb4
+ligencia	ca9
+ligene	da24
+ligener	lb4
+ligenj	sl3
+ligent	ca22
+liger	la35 de26 da12 ca12 br4 rm4 fy4 pt3
+ligera	es31
+ligeramente	es42
+ligeras	es26
+ligere	sc3
+ligereza	es32
+ligero	es41
+ligeros	es26
+ligesa	da32
+ligesidet trekant	da12
+ligesindede	da22
+ligesom	da44
+ligestillede	da21
+ligestilling	da41
+liget	hu39 da28
+ligetil	da38
+ligeud	da22
+ligevaegt	da21
+ligevaegtig	da3
+ligevaegtskonstant	da3
+ligevaerdige	da8
+ligg	sv29 no24
+ligg ya	non3
+ligga	sv50
+ligga i	sv12
+ligga i bakhall	sv3
+ligga lagt	sv3
+ligga och dra	sv12
+ligga steget fore	sv3
+liggaam	af35
+liggaamsgewig	af35
+liggaamsholte	af35
+liggaamsmassa	af35
+liggaamsomloop	af35
+liggaamstemperatuur	af35
+liggaay	aht3
+liggaeuq	za4
+liggande	sv27
+liggandes	sv24
+liggare	sv26
+ligge	da49 no49 de12 ff4 gsw4 zea4
+ligge i ske	da12
+ligge taet	da3
+ligge til familjen	da12
+liggedag	nn4
+liggeey	wo3
+liggen	nl53 nds4 dum4 odt4
+liggend	nl26
+liggende	no34 da33 nl29
+liggenna	scn4
+ligger	sv47 da46 no46
+liggeru	scn4
+liggesar	no13 da3
+liggestol	no26 da12 nn4
+ligget	da33 no32
+liggi	is29 scn4 fo3
+liggian	osx4
+liggidina	ssy4
+ligging	nl41
+ligging van het gebied	nl12
+liggiri	scn4
+liggja	is51 nn4 fo4
+liggja fyrir	is12
+liggja fyrir daudanum	is3
+liggja i augum uppi	is3
+liggja vid	is3
+liggjandi	is27
+liggje	nn4
+liggjedag	nn4
+liggjestol	nn4
+liggo	liv3
+liggplats	sv26
+liggsar	sv13
+liggu	duo4
+liggumu	co4
+liggunderlag	sv26
+liggur	is43
+liggvagn	sv26
+ligh	ga35
+ligha	mjg4
+lighay	tl12
+lighay ng pinakaangkop	tl12
+lighay'bet'	aht3
+lighed	da41
+ligheden	da24
+ligheder	da26
+ligher	egl3 rgn3
+lighiche	gd4
+lighiche bheathaichean	gd3
+lighiche inntinn	gd3
+lighioana	ro3
+light	en53 nl41 ms36 tl35 id33 hu32 sk32 pl32 ko31 pt31 el31 vi31 de30 tr30
+light novel	pl12
+lightenstayn	kw4
+lighter	en41 no32 es26 tl24 da12 nn4
+lighthouse	en36 da22
+lighting	en43 tl24 ms22
+lightning	en42 id26 sk25 vi25 ro24 da24 de23 fr23 nl23 no22 sv22 ms22
+lights	en46 tl28 ms26 hu25 pt24 vi24 id23 sv22 nl22
+lightstick	it26
+lightsum	enm4
+lighu'	aht3
+lighuen	arn4
+lighus	da12
+ligi	tr38 sl36 pl35 sw35 et35 eo35 lt29 mt22 nrf4 sc4
+ligi ya mabingwa ulaya	sw35
+ligi ya mabingwa ya uefa	sw35
+ligi ya premia	sw35
+ligia	rm4
+ligid	tl32 ceb4 mba4 sga4 bgs4
+ligige'	aht3
+ligii	ro36
+ligiidae heimon siira	fi3
+ligikaudu	et35
+ligilahedane	et22
+ligilo	eo35 io4 ss4
+ligin	tr34
+liginde	tr30
+ligine	tr26
+ligio	it26
+ligipaasetav	et22
+ligiran	tl12
+ligiranan	tl12
+ligiri	sc3
+ligister	sv21
+ligiya	cab4
+ligj	sq35
+ligj i luftes	sq22
+ligj ushtarak	sq35
+ligjaar	af35
+ligjare	af35
+ligje	sq35
+ligjent	pdt4
+ligjerate	sq22
+ligjerate e drejte	sq22
+ligjerim	sq22
+ligjeroj	sq22
+ligjerues	sq22
+ligji i perterire	sq22
+ligji nderkombetar	sq22
+ligjvenes	sq22
+ligjzbatues	sq35
+ligkal	tl12
+ligkapel	da12
+ligke	li4
+ligkiste	da12
+ligklaede	da3
+liglig	xsb4
+liglud	vo4
+lign	da31
+ligna	eo35 scn4 vec4 ist3
+ligna blovinstrumento	eo35
+lignage	fr28 ia4
+lignaggio	it31
+lignaige	frm4
+lignaloe	es3
+lignarius	la35
+lignatio	la35
+lignator	la35
+ligne	fr54 da42 no37
+ligne aerienne	fr3
+ligne d'arrivee	fr3
+ligne d'horizon	fr12
+ligne d'univers	fr12
+ligne de base	fr12
+ligne de bataille	fr12
+ligne de changement de date	fr12
+ligne de chemin de fer	fr12
+ligne de commande	fr12
+ligne de contact	fr12
+ligne de credit	fr3
+ligne de crete	fr3
+ligne de demarcation	fr3
+ligne de flottaison	fr12
+ligne de fond	fr12
+ligne de fond de court	fr12
+ligne de front	fr12
+ligne de grains	fr12
+ligne de mire	fr12
+ligne de montage	fr12
+ligne de partage des eaux	fr12
+ligne de peche	fr3
+ligne de production	fr12
+ligne de tir	fr12
+ligne de vie	fr12
+ligne directrice	fr12
+ligne droite	fr12
+ligne du temps	fr12
+ligne ferroviaire	fr12
+ligne fixe	fr12
+ligne intermediaire	fr3
+ligne laterale	fr3
+ligne melodique	fr3
+ligne pa	no3
+ligne rouge	fr12
+ligne telephonique	fr3
+lignede	da32
+lignee	fr25
+lignelse	no26 da12
+lignende	da49 no48
+ligneo	it28
+ligner	da40 no35
+lignes	fr38
+lignet	no28
+ligneur	fr26
+ligneus	la35
+ligneux	fr26
+lignicolor	ro12
+ligniet	af35 nl12
+ligniin	et35
+ligniini	fi26
+ligniitti	fi12
+lignile	la35
+lignin	de26 cs26 en24 hu12
+lignina	es26 pt26 it26 pl26 ro3
+ligninas	es12
+lignine	fr26 nl26 it12
+ligning	da34 no30
+ligningen	da24 no22
+ligninger	da23
+lignino	eo35
+ligniny	sk3
+lignit	uz35 de26 cs26 ca26 id12 pl12 ro12 hu12 sv12 sr12 hr12 bs12 sk12 sl12
+lignitas	lt12
+lignite	fr26 it26 en25 pt12
+lignito	eu35 gl35 eo35 es26 pt12 io4
+lignits	lv3
+lignitu	ast4
+lignitus	la35
+lignja	sr12 hr12 bs12
+lignje	sr12 hr12 bs12
+ligno	eo35 ia4 nap4 ist3
+lignokarbo	eo35
+lignose	ia4
+lignosuo	eo22
+lignu	scn4
+lignu cumpinzatu	scn4
+lignum	la35
+ligo	tl35 eo35 la35 pt33 sl32 lv19 ceb4 liv3
+ligo de arabaj statoj	eo22
+ligo de nacioj	eo35
+ligo dil nacioni	io4
+ligoh	fos4
+ligok	mel4
+ligombau	oc4
+ligomis	lt32
+ligoms	lt29
+ligona	gl22
+ligoniai	lt28
+ligoniams	lt28
+ligonine	lt31
+ligoninei	lt25
+ligonineje	lt24
+ligonines	lt27
+ligoninese	lt14
+ligoniniu	lt14
+ligonio	lt28
+ligonis	lt40
+ligoniu	lt20
+ligoniui	lt26
+ligonius	lt26
+ligor	sv24
+ligos	lt41 tl12 akl4
+ligos istorija	lt12
+ligos sukelejas	lt3
+ligota	vep4
+ligotat	sk3
+ligoter	fr26
+ligotta	vot4
+ligou	pt32
+ligouaisi	nrf3
+ligove	cs17
+ligovem	cs13
+ligovy	cs15
+ligovych	cs13 sk13
+ligowy	pl30
+ligoy	tl25
+ligplaats	nl29
+ligr	non3
+ligre	es26 fr26 pt26
+ligreki	ln4
+ligrimo	es3
+ligron	fr12
+ligroos	af35
+ligru	ro12
+ligsinnig	af35
+ligstoel	nl26
+ligstɛntan	bas4
+ligt	nl45
+ligta	tl12
+ligtale	da12
+ligtanstan	vo3
+ligtas	tl45 bcl4
+ligtekop	af35
+ligtoring	af35
+ligtorn	da12
+ligu	cs33 sk31 lt25 lv19
+liguan	vo4
+liguar	dlm4
+ligue	fr49 pt32 es31 en30 vi24 id24
+ligue arabe	fr12 xno4 wa4
+ligue hanseatique	fr3
+ligue nationale pour la democratie	fr3
+ligue para a policia	pt3
+liguei	pt31
+liguem	pt26
+ligues	fr25
+liguilla	es23
+liguista	es26
+ligulo	yao4
+liguluwe	yao3
+liguluwe class 5	yao3
+liguma	lv25
+ligumam	lv13
+ligumi	lv20
+ligumiem	lv16
+ligums	lv36
+ligumu	lv28
+ligumus	lv18
+liguna	mjg4
+ligundvwane	ss4
+liguor	dlm4
+ligur	dlm4 fo3
+ligurcek	sk3
+ligure	it30
+liguri	it25 kw4
+liguria	it42 ga35 cy35 eu35 gl35 la35 es26 pl26 no26 fi26 pt13 ca13 id12 ro12
+ligurie	fr26 cs26 af22 nl13 frp4 fur4
+ligurien	de26 sv26 da12
+ligurija	sr12 hr12 bs12 lt12 sl12 lv3
+ligurisch	de26
+liguritor	la35
+ligurje	fy4
+ligurujo	eo35
+ligurya	tr12
+ligusta	it12
+liguster	de26 nl26 sq22 rm4
+ligustico	it26
+ligusticum	la35
+ligustr	pl26
+ligustrina	es26
+ligustro	es26 it26
+ligustrum	la35 sr12 hr12 bs12
+liguuria	et35
+ligverbo	eo35
+ligvogn	da12
+ligwami	heh4
+ligwayi	ss4
+ligy	cs40 sk38
+ligzda	lv40
+ligzdas	lv29
+ligzdosanas	lv13
+ligzdu	lv32
+lɔi¹	byk4
+nˈɨkːa	csm4
+nˈɨn	mjd4
+oɣ	tma4
+poe	en36 tl34 ms28 pt27 da27 ro26 hu26 pl25 es25 nl24 id24 it24 ca23 fr23
+poe3	hak35
+poe5	hak35
+poeale	li4
+poeci	pl27
+poeco	cub3
+poed	nl12
+poedan	vo4
+poedav	vo4
+poedecocʉ	cub4
+poedel	nl30
+poedelbad	nl12
+poeder	nl37
+poedersuiker	nl27
+poedoe	nl12
+poedot	vo4
+poedot degfollianik	vo3
+poeem	et35
+poeet	nl13
+poef	nl30
+poefago	eo35 it12
+poeg	et35
+poegima	et35
+poeh	nl22
+poei	lij3
+poeier	af35
+poeira	pt40
+poeira cosmica	pt3
+poeirento	pt26
+poeitadlo	sk3
+poek mongkleng buta rajin	su3
+poeko	haw4
+poel	nl37 ext4
+poeland	pih4
+poele	fr23
+poele a frire	fr3
+poelee	fr13
+poelenburg	nl26
+poelgis	lt26
+poell	br4
+poelladenn	br4
+poelpolder	nl12
+poelruiter	nl12
+poem	en42 ro40 de27 tl27 sv26 hi25 pt13 sco4 wym4
+poem in proza	ro3
+poem simfonic	ro12
+poema	ca43 es43 pt43 it38 lt36 sr36 hr36 bs36 az35 uz35 tk35 af35 eu35 gl35
+poema en prosa	es12
+poema simfonic	ca3
+poema sinfonico	es3
+poemari	ca23
+poemario	es32
+poemariu	ast4
+poemas	es33 pt32
+poemat	pl30
+poemat epicki	pl12
+poematowy	pl12
+poematyczny	pl12
+poeme	ro30 fr28 sq22 fur4
+poeme symphonique	fr3
+poemeedee	ty4
+poemele	ro27
+poemes	ca34 fr17
+poemi	it23
+poemo	eo35 io4
+poemos	lt26
+poems	en41 tl27 hi21
+poemul	ro28
+poen	cy35 nl32 hu27
+poen yn y bol	cy35
+poen yn y cylla	cy35
+poena	la35
+poenarius	la35
+poendod	cy35
+poenedig	cy35
+poeng	no52
+poengene	no30
+poenger	no27
+poenget	no38
+poengsum	no34
+poengterer	no22
+poeni	cy35
+poenie	nl12
+poenipan	mwp3
+poenladdwr	cy35
+poenos	hu3
+poenostavljena kitajscina	sl3
+poenostavljeno	sl25
+poent dall	br4
+poente	pt31
+poento	eo35
+poentoj	eo35
+poentsumo	eo35
+poenydio	cy35
+poep	nl36 af35 li4
+poepeletaat	fy4
+poepen	nl34
+poepert	fy4
+poepie	nl29
+poepoe	haw4 ty4
+poepoe hapa	haw4
+poepoe hapa 'akau	haw3
+poer	cy35 lou3
+poere	wa4
+poerem	nl12
+poeri	cy35 kw4 wa3
+poeriem	nl12
+poerim	nl26
+poerlestr	cy35
+poes	nl40 af35 li4 wa4 vls4
+poes d' souke	wa4
+poesche	li3
+poesi	sv40 da39 no38 nn4
+poesia	ca47 it46 pt45 es33 gl22 oc4 pap4 an3 ast3
+poesias	pt27 es11
+poesie	de38 it33 fr31 af22 lb4 frm4
+poesies	ca23 fr11
+poesis	la35
+poesje	nl37
+poeslief	nl26
+poeso	chy4
+poespas	nl26
+poessimaaenn	sms3
+poeste	fro3
+poestif	fro4
+poet	ro44 en42 sv36 sq35 de33 no33 nl26 hi24 da22 nn4
+poeta	ca46 es45 it45 pt44 pl41 eu35 gl35 mt35 la35 ro26 cs26 lt13 sk12 ast4
+poetai	lt28
+poetas	lt46 es32 pt30
+poete	fr31 lt27 fur4 enm4 frm4 fro4 nl3 nrf3
+poeteggiare	it12
+poeten	no25 sv23
+poeter	sv22
+poetes	ca31 fr16
+poetessa	mt35 it35 oc4
+poetesse	fr15
+poeth	cy35
+poethdon	cy35
+poethlyslyn	cy35
+poethwg m sychin	cy35
+poeti	it30 ro17
+poetic	en37 ro29 ca15
+poetica	it29 ro26 ca16 es15 pt14
+poeticas	pt10
+poetice	ro28
+poetiche	it23
+poetici	it22
+poeticidad	es12
+poeticidade	gl35 pt12
+poeticitat	ca12
+poeticizzare	it12
+poetico	it26 es12 pt11
+poetics	en28 ca8
+poetii	ro14
+poetiikka	fi26
+poetik	de29 sv26 tr12
+poetika	sr33 hr33 bs33 hu3
+poetiko	eo35 io4
+poetilor	ro12
+poetin	nl40 af35 de26
+poetinisme	nl12
+poetinne	no12
+poetique	fr27
+poetiques	fr11 ca9
+poetisa	pt34 es32
+poetisch	nl10
+poetische	nl9
+poetisk	da27 no23
+poetiske	da23 no20
+poetissa	sv12
+poetizzare	it12
+poetka	pl35 cs26 sk12
+poeto	eo35 lt34 io4 oc3
+poetow	pl14
+poetria	la35
+poetrija	mt35
+poetry	en44 tl27 ur26 de24 hi24
+poets	en38 af35 nl23 ltg4
+poetsen	nl38
+poetu	lt18
+poetui	lt26
+poetul	ro34
+poetului	ro32
+poety	pl27
+poetyka	pl26
+poetyzowac	pl3
+poeu	lmo3
+poeve	wa4
+poevri	wa3
+poevron	wa4
+poexia	lij4
+poeyi	pcd3
+poezd	uz35 ket4
+poezi	sq35
+poezia	ro45 sq35 sk23
+poezie	ro48 cs40 nl28 sk17
+poeziei	ro32
+poezii	ro37 cs27
+poeziile	ro28
+poezija	lt43 sr43 hr43 bs43 sl41 mt22
+poezije	sl33
+poeziji	sl27
+poezijo	sl31
+poezijoje	lt26
+poezijos	lt37
+poezio	eo35 io4
+poeziu	sk14
+poeziya	az35 uz35 kaa4
+poezja	pl39
+poezje	pl12
+poezji	pl31
+qɯɣet	ket4
+t'k'ʷtups	oka4
+t'ksnimta	blc3
+t'kw	blc3
+t'kx'am	nmn3
+tuc	vi44 en27 pms3
+tuc cau	vi3
+tuc chau	vi3
+tuc dong	vi3
+tuc khac	vi3
+tuc la	vi3
+tuc le	vi3
+tuc menh	vi3
+tuc ngu	vi3
+tuc nhien	vi3
+tuc thi	vi3
+tuc thoi	vi3
+tuc tiu	vi3
+tuc tuc	vi3
+tuc tuoi	vi3
+tuca	sr22 hr22 bs22 ca13
+tucak	sr3 hr3 bs3
+tucan	ga22 es13 ro12 gd3 ast3
+tucana	la35 pt31 es26 tr12 co4
+tucani	it26
+tucano	pt36 gl35 it26
+tucanos	pt24
+tucanul	ro12
+tucar	ckb4
+tucat	hu44
+tucatnyi	hu29
+tucay	top3 ppl3
+tucca	nap3
+tuccar	tr25 rm4
+tuccari	scn4
+tuccetum	la35
+tucci	ms21
+tuce	sr12 hr12 bs12
+tucel	hsb3
+tucerie	ro12
+tucet	cs34 sk34 sr12 hr12 bs12
+tuch	de38 gml4 fy3
+tuch'	tzo3
+tuch'el	tzo3
+tuch'ulil	tzo3
+tuchee	om4
+tuchel	de23
+tuchen	gmh4 tfn4 egl3
+tucher	rm4
+tuchfuhlung	de13
+tuchill	chl4
+tuchina	cho4
+tuchive	chl4
+tuchnacatl	nhg4
+tuchokchok	kix3
+tucht	stq4
+tuchti	ppl4
+tuchtig	de19
+tuchtigen	nl26
+tuchtigkeit	de13
+tuchtli	nhn4 nhg3
+tuchuk	iba4
+tuchum	iba4
+tuchwx	taa4
+tuci	arn4
+tucian	ang4
+tucidide	it27 ro12 pms3
+tucidides	gl22 es13 pt13 ca13 tl12 an4 oc4 ast3 mwl3
+tucididi	scn3
+tucidido	eo35
+tucjar	tk22
+tuck	en36 ms24
+tucker	en38 is28 ro27 tr26 vi25 sk25 sl25 nl24 pt24 id24 da24 ms24 it23 sv22
+tuckern	de26
+tuckisch	de13
+tucnak	cs19
+tucnak cisarsky	cs3
+tucne	sk15 cs12 dsb4
+tucniak	sk21
+tucnjava	hr3 bs3
+tucno	hsb3
+tucny	sk24 cs19
+tuco	es29
+tucsok	hu19
+tucson	en35 hu30 fr28 de28 fi26 vi21 ms21 es13 lmo4 pam4
+tuctovy	cs13
+tuctuojau	lt13
+tucu	prn3
+tucuaan	trc3
+tucuaan caya	trc3
+tuculona	twf3
+tucum	scn3
+tucuman	es27 to4 rm3 fy3
+tucumanensis	la35
+tucumano	es28
+tucup	nuk3
+tucuquere	es3
+tucura	es12
+tucusito	es12
+tucutucu	ast4
+tucz	pl26
+tuczyc	pl13
+vˋ	nmz4
+yep	en44 ms29 nl26 fr25 da25 de24 id23 sv23 tl21 no21 ko12
+yepajsotl	ngu4
+yeparxiya	az35
+yepasojtli	nhg3
+yepasotl	ncj4 nuz4
+yepatl	nhn4 ngu4 nhq4 nhm4 nah4 ncj4 nhg4 nuz4
+yepazotl	nhn4
+yepe	txb4 yrl3
+yepe papasawa	yrl3
+yepe yepe	aer3
+yepere	yo22
+yepi	srn4
+yepilmaq	ug22
+yepiman	srn4
+yepip qoymaq	ug22
+yepishiwalmaq	ug22
+yepiskop	az35 uz35 tk22 crh4
+yepisyeni	tr12
+yepo	car3
+yepohualli	nci4
+yepoko	ubu4
+yepokopakara	ubu4
+yepta	ppl4
+yepyeni	tr43 az35
+yepyollotli	nah4
+yu:	orh3
+ǂi	ktz4 ngh4 vaj4 nmn4
+ɓei	zdj4
+ɛqeb	rif4
+ɛqel	gho4
+ɠarse	gwd4
+ɹou²²na³⁴	zyg4
+ɹou²³na³²	zyg4
+ɹou²¹	zyg4
+ɹou²¹na²⁴	zyg4
+ɹou²⁴³na²⁴³	zyg4
+ɹou¹²na³³	zyg4
+ɹou⁴⁵	zyg4
+αρωγη	el32 grc4
+αρωμα	el45 grc4
+αρωματα	el29
+αρωματικα	el27
+αρωματικο	el25
+αρωματικος	el12 grc4
+αρωματοθεραπεια	el12
+αρωματοπιπερι	el12
+κοιλαδα	el42
+κοιλαδα της αοστα	el12
+κοιλαδα της αοστης	el12
+κοιλαδασ	el25
+κοιλακανθος	el12
+κοιλαρφανος	el12
+κοιλας	grc4
+κοιλη συρια	el12 grc4
+κοιλια	el43 grc4
+κοιλιακη	el26
+κοιλιακη μαρμαρυγη	el12
+κοιλιακος	grc4
+κοιλιακος τυφος	el12
+κοιλιακουσ	el24
+κοιλιασ	el26
+κοιλιοκακη	el12
+κοιλος	el12 grc4
+κοιλοτητα	el35
+κοιλωμα	el12 grc4
+κοιμαμαι	el42
+κοιμαομαι	grc4
+κοιμασαι	el33
+κοιμαστε	el26
+κοιμαται	el33
+κοιμηθει	el31
+κοιμηθεισ	el30
+κοιμηθειτε	el27
+κοιμηθηκα	el30
+κοιμηθηκε	el27
+κοιμηθουμε	el28
+κοιμηθουν	el25
+κοιμηθω	el35
+κοιμησεωσ	el26
+κοιμηση	el25
+κοιμησου	el29
+κοιμητηρι	el12
+κοιμητηριο	el35
+κοιμητηριον	grc4
+κοιμισμενος	el12
+κοιμομαστε	el27
+κοιμομουν	el24
+κοιμοταν	el26
+κοιμουνται	el30
+κοιμπρα	el12
+κοιμωμενος	el12
+κοινα	el34
+κοινεσ	el30
+κοινη	el48 grc4
+κοινη f γλωσσα	el12
+κοινη γνωμη	el12
+κοινη γνωση	el12
+κοινη εποχη	el12
+κοινη λογικη	el12
+κοινη περιοδος	el12
+κοινη συναινεση	el12
+κοινη χρονολογια	el12
+κοινησ	el32
+κοινο	el51
+κοινο αηδονι	el12
+κοινο γενος	el12
+κοινο κτημα	el12
+κοινο ορτυκι	el12
+κοινο ουσιαστικο	el12
+κοινοβουλευτικη	el30
+κοινοβουλευτικησ	el28
+κοινοβουλευτικο	el24
+κοινοβουλευτικος	el12
+κοινοβουλιο	el44
+κοινοβουλιου	el33
+κοινοι	el24
+κοινολεκτικος	el12
+κοινολεξια	el12
+κοινον	el12
+κοινοποιηση	el35
+κοινοπολιτεια	el31
+κοινοπολιτεια ανεξαρτητων κρατων	el12
+κοινοπολιτεια της αυστραλιας	el12
+κοινοπραξια	el36
+κοινος	el12 grc4
+κοινος κυκνος	el12
+κοινος νους	el12
+κοινος παρονομαστης	el12
+κοινος φασιανος	el12
+κοινοσ	el29
+κοινοτητα	el47
+κοινοτητασ	el36
+κοινοτητεσ	el32
+κοινοτητων	el31
+κοινοτικη	el24
+κοινοτικησ	el24
+κοινοτικο	el27
+κοινοτοπια	el12
+κοινοτοπος	el12
+κοινοτυπια	el12
+κοινου	el36
+κοινουσ	el26
+κοινοχρηστα	el24
+κοινοχρηστος	el12
+κοινοω	grc4
+κοιντινος	el12
+κοινων	el28 grc4
+κοινωνεω	grc4
+κοινωνια	el50 grc4
+κοινωνια γαμου	el12
+κοινωνια των εθνων	el12
+κοινωνιασ	el35
+κοινωνιεσ	el29
+κοινωνικα	el34
+κοινωνικεσ	el34
+κοινωνικη	el37
+κοινωνικη ασφαλιση	el12
+κοινωνικη δικαιοσυνη	el12
+κοινωνικη επιστημη	el12
+κοινωνικη θεση	el12
+κοινωνικη μηχανικη	el12
+κοινωνικη ταξη	el12
+κοινωνικη ψυχολογια	el12
+κοινωνικησ	el36
+κοινωνικο	el35
+κοινωνικο συμβολαιο	el12
+κοινωνικοοικονομικος	el12
+κοινωνικοποιηση	el31
+κοινωνικος	el12 grc4
+κοινωνικος δαρβινισμος	el12
+κοινωνικοσ	el28
+κοινωνικου	el30
+κοινωνικουσ	el26
+κοινωνικων	el34
+κοινωνιογλωσσολογια	el12
+κοινωνιολεκτος	el12
+κοινωνιολογια	el34
+κοινωνιστης	el12
+κοινωνος	grc4
+κοινως	grc4
+κοινωσ	el28
+κοινωφελουσ	el25
+κοιρανος	grc4
+κοιτα	el38
+κοιταει	el31
+κοιταζε	el25
+κοιταζει	el31
+κοιταζεισ	el26
+κοιταζοντασ	el28
+κοιταζουν	el27
+κοιταζω	el42
+κοιταμε	el29
+κοιτανε	el28
+κοιταξα	el27
+κοιταξε	el30
+κοιταξει	el29
+κοιταξεισ	el28
+κοιταξετε	el27
+κοιταξουμε	el26
+κοιταξουν	el24
+κοιταξτε	el30
+κοιταξω	el27
+κοιτασ	el36
+κοιτασμα	el33
+κοιτασματα	el25
+κοιτατε	el30
+κοιταω	el41
+κοιτη	el33 grc4
+κοιτουν	el26
+κοιτουσα	el25
+κοιτουσε	el28
+κοιτων	grc4
+κοιτωνας	el12
+κοιτωντασ	el28
+ξυηλη	grc4
+σετ	el46
+σετζονγκ	el12
+σετλαντ	el12
+ϣⲧⲟⲣⲧⲣ	cop4
+аил	mn35
+аила	kk35
+аиладучы	alt4
+аилалара	ab4
+аиланар	alt4
+аиланарға	kjh4
+аиландырар	alt4
+аиландыры бызарға	kjh4
+аиланма	kum4
+аилант	kk35 bg12
+аилантуу	ky35
+аилануу	ky35
+аиланчық	cjs4
+аилар	ab4
+аилаткыш	alt4
+аилаш јол	alt4
+аилашыл	kk35
+аилақ	kk35
+аилақь	ab4
+аилаң куш	tyv4
+аилгах	mn35
+аилин	kk35
+аилипӏалан	lbe4
+аилкаара	ab4
+аилов	koi4 kpv4
+аилоки	gld4
+аилурофобия	ru12 bg12
+аилурофобія	uk12
+аилчлал	mn35
+аилчлах	mn35
+аилшан	bxr4
+аилънд	bg28
+аилык	ky35 tt4
+аилық	kk35
+аилһ	xal4
+влксм	ru28
+кiэца	khv4
+лаӈр	niv4
+мꙑтарь	cu4
+мꙑти	cu4 orv4
+мꙑто	cu4
+мꙑтоимьць	cu4
+ндфл	ru25
+пзу	ru26
+умӄа	alr4 kpy4
+умӄы	ckt4
+унсигез	tt4
+унсо	uk25
+унсс	bg33
+унсур	tg35
+фэӏаз	ady4
+фэӏэпыӏас	ady4
+фібра	uk26
+фіброцит	uk12
+хррр	ru12
+чуп	cv4
+чупа	evn4
+чупати	sr12
+чупе	mk26
+чупи	bg27
+чупка	bg12
+чуплив	bg12
+чупольэсум	ykg4
+чупон	tg35
+чупту	cv4
+чупух	udi4
+чупя	bg12
+чупя се	bg12
+шег	kpv4 udm4
+шега	bg44 mk44
+шегата	mk25 bg23
+шеге	kk35
+шегежұлғыш	kk35
+шегерім	kk35
+шегесуырғыш	kk35
+шеги	mk30 bg25
+шеговит	bg12
+шегрт	sr12
+шегу	kk35
+шегува	mk25
+шегувам	bg34
+шегувам се	bg12
+шегь	bdk4
+шегьер	lez4
+шегіртке	kk35
+шегіршін	kk35
+яяльӄын	kpy4
+ґестиньов	rsk4
+ґестиньови	rsk4
+ґестиня	rsk4
+ґестиняр	rsk4
+ғирбол	tg35
+ӄулаӄ	kim4
+ӄулмысигытаӽ	ysr4
+әҙип	ba4
+աբսենտ	hy35
+աբսոլյուտիզմ	hy35
+աբսորբել	hy35
+աբսուրդ	hy35
+աբստրակտ	hy35
+աբստրակտ հանրահաշիվ	hy35
+աբստրակցիոնիզմ	hy35
+աբսցիս	hy35
+կմ	hy35
+պոեզիա	hy35
+պոեմ	hy35
+պոետ	hy35
+אל המלחמה הרומי	he12
+אל סלבדור	he12
+אל סלודור	he12
+אל סלוודור	he12
+אל קאעידה	he12
+אװטאמאט	yi4
+טוטאנכאמון	yi4
+טוטה	itk4
+טוטו	he27 itk4
+טוטי	itk4
+טוטל לוס	he12
+טוטליטריזם	he26
+כשעה	he28
+ממוות	he26
+ממוחשבת	he28
+ממול	he28
+ממון	he41
+ממונא	arc4
+ממונה	he32
+ממוצא	he32
+ממוצע	he45
+ממוצעת	he28
+ממוקד	he29
+ממוקם	he33
+ממוקמים	he27
+ממוקמת	he29
+ממושך	he42
+ממושכת	he31
+ממותה	he30
+ממותק	he27
+נסה	he32
+תרתי	he28 arc4
+תרתין	arc4
+תרתעסרא	arc4
+اسكا	ur36
+اسكات	fa34
+اسكاتس	fa12
+اسكاتلند	fa40
+اسكاتلندي	fa22
+اسكادران	fa31
+اسكار	fa50
+اسكارس	ar12
+اسكارف	ur21
+اسكارلت	fa26
+اسكارياز	fa12
+اسكاريس	fa12
+اسكاف	ar26
+اسكافي	ar26
+اسكالر	ur30
+اسكالر شپ	ur12
+اسكالرز	ur23
+اسكالرشپ	ur23
+اسكالوب	ar12
+اسكاليرا	ary4
+اسكالپل	fa12
+اسكان	fa40 ar34 arz4 ota4
+اسكان ايتمك	ota4
+اسكان ريفي	ar12
+اسكانديم	fa12
+اسكانديناوي	fa32
+اسكانيا	fa23
+اسكاي	fa29
+اسكايي	ur24
+اسكايپ	fa24
+اسكاٹ	ur29
+اسكاٹ لينڈ	ur12
+اسكاٹلينڈ	ur12
+اسكاچ	fa25
+اسكاچستان	ur12
+اسكت	ar37 acw4 ajp4
+اسكتا	ur28
+اسكتلندا	ar34 acw4
+اسكتلندا الجديده	ar12
+اسكتلندي	ar26
+اسكتلنديه	ar26
+اسكتي	ar30 ur30 ajp4
+اسكتے	ur26
+اسكدنيا	ar12
+اسكر	ar29 ur28
+اسكربوت	fa12
+اسكردو	ur22
+اسكرلت	ota4
+اسكروتوم	fa12
+اسكروج	fa12
+اسكريم	acw4
+اسكرين	ur32 fa27
+اسكريننگ	ur21
+اسكريپت	fa27
+اسكرپٹ	ur28
+اسكفه	ar26
+اسكل	fa25
+اسكلت	fa40 az35 ota4
+اسكلتي	fa23
+اسكلروز جانبي اميوتروفيك	fa12
+اسكله	fa38 ota4 fa-AF4
+اسكلېت	ps35
+اسكمله	ota4
+اسكن	fa33 ar26
+اسكناس	fa40
+اسكنجا	ush4
+اسكنجہ	gwt4
+اسكندر	fa38 ar34 ur23 ota4
+اسكندر مقدوني	fa12
+اسكندري	fa28
+اسكندريه	fa12 arz4 ota4
+اسكندريہ	pa35 ur33
+اسكندنافيا	ar26
+اسكندناوه	ar12
+اسكندناويه	ar12
+اسكندينافيا	ar26
+اسكندڑ	gwt4
+اسكنر	fa35
+اسكنه	fa12
+اسكو	ur35
+اسكواش	fa30 ur24
+اسكوالن	fa12
+اسكواير	ur27
+اسكواڈ	ur30
+اسكوب	fa12
+اسكوبار	fa25
+اسكوبيه	ar12
+اسكوتر	az35 fa33
+اسكور	ur30
+اسكوربيك اسيد	fa12
+اسكورت	fa27
+اسكوفتالموس ماكزيموس	fa12
+اسكول	ur51 fa24
+اسكولز	ur26
+اسكولوں	ur35
+اسكولي	ur23
+اسكومبر اسكومبروس	fa12
+اسكويي	fa23
+اسكوپيا	fa12
+اسكوپيه	ps35 fa12
+اسكوپيہ	ur12
+اسكي	fa42 ur39 ota4
+اسكي دنيا	ota4
+اسكيباز	fa12
+اسكيت	fa28
+اسكيت كردن	fa12
+اسكيت نمايشي	fa12
+اسكيتباز	fa12
+اسكيتبورد	fa12
+اسكيترولر	fa12
+اسكيتسوار	fa12
+اسكيتسواري	fa12
+اسكيت‌بورد	fa12
+اسكيجي	ota4
+اسكيدنيا	ar12
+اسكيزوفرني	fa32 mzn4
+اسكيل	ur24
+اسكيلنمك	ota4
+اسكيم	ur31
+اسكيمو	ps35
+اسكيموں	ur24
+اسكيميں	ur21
+اسكين	ur22
+اسكينڈل	ur42
+اسكينڈينيويا	ur12
+اسكيپ ولاسٹي	ur12
+اسكے	ur40
+اسكݸ	bsk4
+بہا	ur33
+بہاء	ur24
+بہاء اللہ	ur12
+بہاءالدين	ur21
+بہاتے	ur23
+بہادر	ur49 pa35 gwt4
+بہادروں	ur22
+بہادري	ur44
+بہار	ur48 sd35 ks4
+بہاران	ur12
+بہاراں	ur20
+بہاروں	ur20
+بہاري	ur28
+بہاريں	ur23
+بہاماس	ur12 ks4
+بہامس	ks4
+بہانا	ur24
+بہانوں	ur25
+بہانہ	ur42 pa35
+بہانے	ur33
+بہاو	ur32
+بہاوالدين	ur25
+بہاول	ur26
+بہاولنگر	ur26
+بہاولپور	ur33
+بہايا	ur26
+بہايي	ur33
+بہاييت	ur12
+بہايے	ur23
+تبضع	ar26
+تنېتسې چيۋيني	ug35
+رفہ	mnj4
+شطرطون	acw4
+شطرنج	fa44 ur37 pa35 sd35 ar34 pst4 acw4 apc4 ajp4 pnb4
+شطرنج دا مہرہ	pa35
+شطرنجباز	fa12
+شطرنجي	fa24
+شطرنج‌باز	fa22
+فۇميديميق گاتسييە	ug35
+فۇميگاتسييە	ug35
+فۇميگانت	ug35
+قلم	ur48 fa48 ar43 pa35 ps35 arz4 acw4 ota4
+قلم الرصاص ميقانيقي	ar12
+قلم تحديد	ar12
+قلم تراش	ks4
+قلم حبر	ar12
+قلم حبر سايل	ar12
+قلم رسم	fa12
+قلم رصاص	ar12 acw4
+قلم كار	ur12
+قلم لبدي	ar12
+قلم مداد	ar12
+قلم يخ	ur12
+قلما	ar37 ota4
+قلماق	xqa4
+قلمبك	ota4
+قلمبند	ur28
+قلمبه	fa34
+قلمتراش	fa12 ota4
+قلمداد	fa30
+قلمدان	ur25
+قلمرو	fa45 ur12
+قلمرو بريتانيا در اقيانوس هند	fa12
+قلمرو شمالي	fa12
+قلمرو پايتختي استراليا	fa12
+قلمروي	fa23
+قلمريه	ar12
+قلمكار	ur22
+قلمه	fa23
+قلمهها	fa12
+قلمي	ur28 fa26 ota4
+كمچه	fa12
+كمچينه	ps35
+كمچھٹكا	ks4
+لؠون	ks4
+لبحث	ar29
+معظم	ar53 ur39 fa34 arz4 ota4 ajp4
+معظمها	ar32
+معظمهم	ar32
+معظمہ	ur27
+مەبلەغ	ug35
+مەبلەغ بانكيسي	ug35
+مەبلەغ توپليماق	ug35
+مەبلەغ تەكشۈرۈش	ug35
+مەبلەغ دەسمايە	ug35
+مەبلەغ سالغۇچي	ug35
+مەبلەغ سالماق	ug35
+مەبلەغ سېليش	ug35
+مەبلەغ ياجراتماق	ug35
+مەبلەغ يۈرۈشتۈرۈش	ug35
+مەبلەغ چيقيمي	ug35
+مەبو	hac4
+مەبۇد	ug35
+مەبۇدە	ug35
+مەبەس	ckb4
+نيك	fa46 ur40 ar39 ks4 ush4
+نيك عمل	ush4
+نيك ٹايي	ur12
+نيكا	fa23
+نيكاراجوا	ar27 arz4
+نيكاراغوا	ar37
+نيكاراګوا	ps35
+نيكاراگوا	ps35 fa12 ckb4 fa-AF4
+نيكاراگويه	fa33 mzn4
+نيكاراگۇيا	ug35
+نيكان	fa23
+نيكاھ	ug35
+نيكاھ توختيمي	ug35
+نيكاھ تونۇشتۇرۇش	ug35
+نيكاھ تەنتەنيسي	ug35
+نيكاھ ييشي	ug35
+نيكاھ گۇۋاھچيسي	ug35
+نيكاھتين ياجراشماق	ug35
+نيكاھتين يېنيۋالماق	ug35
+نيكاھسيز	ug35
+نيكاھسيز بيرگە تۇرۇش	ug35
+نيكاھسيز بيللە تۇرماق	ug35
+نيكاھسيز تۇغۇلغان بالا	ug35
+نيكاھسيز تۇغۇلماق	ug35
+نيكاھسيز يەر خوتۇن بولۇشماق	ug35
+نيكاھغا چات كېريۋالماق	ug35
+نيكاھقا چات كېريۋېليش	ug35
+نيكاھلانغان	ug35
+نيكاھلانماق	ug35
+نيكاھلينيش يېشي	ug35
+نيكاھلينيش ۋاقتي	ug35
+نيكاھلينيشقا لاييق	ug35
+نيكبخت	fa22
+نيكتايي	fa-AF4
+نيكتيكوراكس تۇرنيسي	ug35
+نيكزاد	fa22
+نيكس	fa23
+نيكسون	ar36 fa12
+نيككامه	fa12
+نيكل	az35 fa35 ar29 pst4 ota4 fa-AF4
+نيكنام	fa22
+نيكه	ps35
+نيكو	fa29 ar27
+نيكوتين	fa35 ps35 ug35 ar26
+نيكوتيناميد	ug35 fa12
+نيكوتينيك كيسلاتا	ug35
+نيكوزيا	fa12
+نيكوزييە	ug35
+نيكوسيا	ur12
+نيكوسييە	ug35
+نيكوكار	fa33 ur20
+نيكوكاران	fa25
+نيكوكاري	fa26
+نيكول	ar29 fa23
+نيكولا	ar28 fa22
+نيكولاس	fa33 ar31
+نيكولايفسك	ar12
+نيكولايفسك نا امور	ar12
+نيكون	fa22
+نيكويي	fa22
+نيكي	ur47 fa43 ar28 ush4
+نيكياں	ur28
+نيكيتا	fa23
+نيكيل	azb4
+نيكيوں	ur28
+نيكٹا	ur24
+نيكٹايي	ur12
+نيكڵ	ckb4
+نيكۇتين	ug35
+نيكېل	ug35 tt4
+نيكېل سۇلفات	ug35
+يرتاح	ar27
+يرتبط	ar31
+يرتدون	ar30
+يرتدي	ar33
+يرتعش	ar28
+يرتفع	ar31
+يرتكب	ar28
+يرتكز	ar26
+يرتيجي	ota4
+يرتيق	ota4
+پويا	fa34
+پوياشناسي	fa12
+پويان	fa25
+پويانمايي	fa27
+پويايي	fa36
+پوياڭ كۆلي	ug35
+پويرا	ota4
+پويرارييە ييلتيزي	ug35
+پويرارييە چاتقيلي	ug35
+پويرارييە چېچيكي	ug35
+پويش	fa36
+پويلين	ur23
+پوينت	fa30
+پويي	ush4
+پوييز	ug35
+پوييز باشليقي	ug35
+پوييز خاديم	ug35
+پوييز خيزمەتچيسي	ug35
+پوييز شوپۇر	ug35
+پوييز قاتنيماق	ug35
+پوييز قېتيم	ug35
+پوييز كۈتۈش يۆيي	ug35
+پوييز نومۇر	ug35
+پوييز ياشخانيسي	ug35
+پوييز يالماشتۇرماق	ug35
+پوييز يالماشماق	ug35
+پوييز ييستانسيسي	ug35
+پوييزدا خيزمەت قيلماق	ug35
+پوييزغا كېچيكمەك	ug35
+پوييزغا يۈلگۈرەلمەسليك	ug35
+پوييس	ug35
+پوييسسون	ug35
+پوييسسون تەقسيماتي	ug35
+پوييسسون نيسبيتي	ug35
+پويينت	ug35
+پويېتيكا	ug35
+پويېرتو ريكو	ug35
+پويېزيييليك	ug35
+پويېزييە	ug35
+پويېزييەت	ug35
+پويېما	ug35
+چك	fa52 ps35 bal4 tly4
+ܐܙܢܐ	aii4
+ܚܨܝܢܐ	syc4
+ܚܨܝܦܘܬܐ	syc4
+ܛܒܬܐ	aii4
+ܟܘܪܐ	syc4
+ܟܘܪܗܢܐ	syc4
+ܟܘܪܚܐ	aii4
+ܟܘܪܝܐ	aii4
+ܟܘܪܝܝܐ	aii4
+ܟܘܪܟܝܐ	syc4
+ܟܘܪܟܡܐ	aii4
+ܟܘܪܣ ܝܘܡܐ	aii4
+ܟܘܪܣܐ	aii4
+ܟܘܪܣܝܐ	arc4 syc4
+ܟܘܪܣܬܐ	aii4
+ܟܘܪܦܐ	aii4 syc4
+ܟܘܪܬܐ	syc4
+މޮޓަ	dv4
+अरूण	hi24
+अरूणाचल	hi22
+अरूबा	hi12 brx4
+अरूस	hi12
+उशी	mr35
+कंधा	hi37 bho4
+कंधार	hi32
+कंधे	hi32
+कंधों	hi27
+कडा	ne35
+गोह	hi12 bho4
+गोहत्या	hi21
+गोहद	hi22
+गोहर	hi12
+गोहूँ	bho4 bh4
+तँय्	new4
+तनफ़ीस	hi12
+थुछे	xsr4
+बबून	mr35 hi12
+बबूल	hi36 bho4
+बबूला	hi12
+लखन	hi26
+लखनऊ	hi51 mr35 new4
+लखनवी	hi31
+लखनौ	mr35
+सगी	hi23
+सगीर	hi12
+हनोई	hi12
+हनोक	hi12
+हनोवर	hi12
+অসি	bn33
+অসিদ্ধ	bn26
+অসিয়ত	bn28
+এঠা	as4
+জোন	bn34 as4
+জোন অফ আর্ক	bn12
+জোনস	bn28
+জোনাক	as4
+জোনাকি	bn30
+জোনাকী	as4
+জোনাকী পৰুৱা	as4
+জোনাথন	bn27
+জোনাল	bn25
+জোনাস	bn24
+জোনে	bn25
+জোনের	bn28
+জোন্স	bn30
+নমুনা	bn46 as4
+বকনি	as4
+বোৱনী	as4
+বোৱা	as4
+বোৱাৰী	as4
+ভ্যাকসিন	bn27
+ভ্যাকুয়াম	bn24
+ভ্যাকুয়াম ক্লিনার	bn12
+ভ্যাক্সিন	bn26
+ভ্যাগাবন্ড্	bn12
+ভ্যাঙ্কুভার	bn27
+ভ্যাট	bn39
+ভ্যাটিকান	bn33
+ভ্যাটিকান সিটি	bn12 bpy4
+ভ্যান	bn36
+ভ্যান গখ	bn12
+ভ্যানকুভার	bn26
+ভ্যানকুভার জিঞ্জিরা	bn12
+ভ্যানিলা	bn24
+ভ্যানে	bn27
+ভ্যানের	bn27
+ভ্যাম্পায়ার	bn34
+ভ্যালি	bn26
+ভ্যালিতে	bn24
+ভ্যালির	bn24
+ভ্যালু	bn27
+ভ্যালেন্টাইন	bn29
+ভ্যালেন্টাইনস	bn23
+রূঢ়	bn23
+ਖੱਤਰੀ	pa35
+ਖੱਤਾ	pa35
+ਤਰੀਕ਼ਾ	pa35
+ਤਰੀਮਤ	pa35
+અંદર	gu35
+અંદાજ	gu35
+ઊન	gu35 kfr4
+કહવા	gu35
+પચાસ	gu35
+મેસિડોનિઆ	gu35
+મેસેડોનિયા	gu35
+ସିଙ୍ଗଡ଼ା	or4
+ସିଙ୍ଗାପୁର	or4
+ସିଙ୍ଗାପୁର୍	or4
+லாங்	ta28
+ఉష్ట్రము	te35
+ఉష్ణమాపకం	te35
+ఉష్ణోగ్రత	te35
+ఎయిడ్స్	te35
+కలక	te35
+కలకత్తా	te35
+కలకల	te35
+కలకాలము	te35
+ಟುನಿಶಿಯಾ	kn35
+ಟುನೀಶಿಯ	kn35
+ಟುನೀಸ್	kn35
+ನಿಘಂಟು	kn35
+ಪಲ್ಲಿ	kn35
+ಮೀರು	kn35
+ಮೈಕೆಲ್	kn35
+ಮೈಕ್ರೊನೇಷ್ಯದ ಸಂಯುಕ್ತ ರಾಜ್ಯಗಳು	kn35
+ಮೈಕ್ರೊಫೋನ್	kn35
+ಮೈಕ್ರೊಮೀಟರ್‌ಗಳು	kn35
+ಮೈಕ್ರೊಸೆಕೆಂಡುಗಳು	kn35
+ಮೈಕ್ರೋ ಗ್ರಾಂಗಳು	kn35
+ಮೈಕ್ರೋನೇಶಿಯನ್ ಪ್ರದೇಶ	kn35
+ಮೈಕ್ರೋನೇಶಿಯಾ	kn35
+ಮೈಕ್ರೋಫೋನ್	kn35
+ಮೈಕ್ರೋವೇವ್ ಓವನ್	kn35
+ಮೈಕ್ರೋಸ್ಕೋಪು	kn35
+ಲಗ್ನ	kn35
+ಹುಟ್ಟಿದ ಹಬ್ಬ ಶುಭಾಶಯಗಳು	kn35
+ಹುಟ್ಟು	kn35
+ಹುಟ್ಟುಹಬ್ಬ	kn35
+അച്ചടക്കം	ml35
+അച്ചടിയന്ത്രം	ml35
+അച്ചി	ml35
+അച്ചുതണ്ട്	ml35
+അച്ചൻ	ml35
+അച്ഛന്	ml35
+അച്ഛൻ	ml35
+നിര	ml35
+നിരക്ഷരൻ	ml35
+നിരന്തരം	ml35
+നിരവധി	ml35
+നിരസിക്കുക	ml35
+നിരാകരണം	ml35
+നിരാകരിക്കൽ	ml35
+നിരാശ	ml35
+നിരാശരാണ്	ml35
+നിരീക്ഷണം	ml35
+നിരീശ്വരത്വം	ml35
+നിരീശ്വരവാദം	ml35
+നിരീശ്വരവാദി	ml35
+നിരുക്തം	ml35
+നിരൂപകൻ	ml35
+നിരൂപണം	ml35
+നിരോധനം	ml35
+നിരോധിക്കുക	ml35
+നിര്യാതനാകുക	ml35
+സൗന്ദര്യം	ml35
+පෙට්රල්	si35
+හයෙන්‍ පංගුව	si35
+ฟารัด	th35
+ฟาร์ม	th35
+ฟาร์มกังหันลม	th35
+ฟาร์มของรัฐ	th35
+ฟาร์วาร์ดิน	th35
+มียา	urk4
+สร่าง	th35
+สร่างเมา	th35
+เอซ	th35
+เอซีน	th35
+แทบจะไม่	th35
+ເອຣິເທຣຍ	lo35
+ເອຣີເຕຣ	lo35
+ໄຫຼ	lo35
+ཀྱོང	sip4
+ཀྱོམ	sip4
+གཏད	sip4
+ཐྲག	xkz4 xsr4
+ད	bo35
+ནག་ཁུང།	bo35
+ནག་ཅན	bo35
+ནག་ཆུ	bo35
+ནག་པང	bo35
+ནག་པུ	xsr4
+ནག་པོ	bo35 lbj4
+ནག་པོ་ཆེན་པོ	bo35
+ནག་པོ།	bo35
+ནག་ཚོང	bo35
+མའོ	bo35
+མའོ་ཙེ་ཏུང་དགོངས་པ	bo35
+འོག	bo35
+འོག་མ	bo35
+འོག་འཇུག	bo35
+ལགཔ	dz4
+ကလကတ်	my35
+စရၚ်	mnw4
+ပျ့ၤ	ksw4
+ბღალავს	ka35
+ბღაფა	lzz4
+გაჟღენთილი	ka35
+გჷმათუთა	xmf4
+დო	ka35 lzz4 xmf4
+რქიანი	ka35
+ყიფლიანდი	ka35
+ყიფლიბანდი	ka35
+ხე^ნ	bbl4
+ሰገም	gez4
+ኣኹ	awn4
+ዓመታት	am35
+ፈላ	am35
+ᐊᑉᕕᒃ	iu4
+ងូត	km35
+ងូតទឹក	km35
+ជ័យ	km35
+ទីមទាម	km35
+ទីមួយ	km35
+ទីម័រ	km35
+ទីម័រខាងកើត	km35
+នវកលាបនិយម	km35
+ម្ហូប	km35
+ម្ហូបតាមផ្លូវ	km35
+ម្ហូបសាល់	km35
+ម្ហូបអាហារ	km35
+យោបល់	km35
+ᠡᠩᠬᠡ	mn35
+ᠡᠩᠬᠡᠵᠢᠨ ᠦᠨ ᠰᠢᠪᠠᠭᠤ	mn35
+ᠪᡝᡥᡝ	mnc4
+ᨽᩣᩈᩣ	kkh4 khb4 nod4
+ᨽᩣᩈᩣᨴᩱ᪁᪂ᨻᩢ᩠ᨶᨶᩣ	khb4
+ᰣᰦᰀᰦᰮ	lep4
+ⲉⲅⲓⲇ	onw4
+あかんたい	ja12
+おまる	ja26
+とうげ	ja12
+どくへび	ja12
+カスタネット	ja26
+カスタマイズ	ja38
+カスタマイズする	ja12
+カスタマー	ja26
+カスタム	ja39
+カスタムス	ja12
+カスタムズ	ja12
+カスタムハウス	ja12
+カスタード	ja31
+ステビア	ja26
+ゾーン	ja42
+タイ語	ja12
+ポーチ	ja37
+ポーチドエッグ	ja26
+ユニバーサルデザイン	ja12
+ユニバーサル・シリアル・バス	ja12
+ユニバーシアード	ja26
+ラダック	ja26
+㌶	ja12
+㬰	yue35 hak35
+䬤	yue35
+一人エッチ	ja12
+一式	ja36
+互い	ja38
+仕方	ja49
+俺等	ja12
+公敵	ja12
+南票	yue35
+反賊	ja12
+喇嘛	ja26
+四氫大麻酚	yue35
+国税	ja33
+圛	yue35 ja12 ko12
+埋没費用	ja12
+山越	ja26
+引	ja36 yue35 hak35 ko12 vi12
+強ーせん	xug4
+影響力	ja12
+忌み嫌う	ja26
+手指陀螺	yue35
+拜年	wuu35
+掃把星	yue35
+整数論	ja12
+朏	yue35 hak35
+横暴	ja31
+民族舞踊	ja12
+汎理神論	ja12
+洗濯洗剤	ja12
+漉	yue35 hak35 ja26 ko12 vi12
+火災予防	ja12
+画像	ja53
+社交場	ja12
+福音	ja35
+笀	yue35
+绽	yue35
+苺	ja37 yue35 ryu4 xug4 okn4
+荒れ地	ja26
+蒜尸	oko4
+詰め込み教育	ja12
+詰め込む	ja29
+語調	ja26
+請求書	ja12
+諴	yue35 hak35 ja12 ko12
+費用	ja44
+軱	yue35
+連続	ja48
+鉄砲魚	ja12
+鋮	yue35
+雫	ja36
+風牌	ja12
+風鈴	ja30
+髨	yue35
+黥	yue35 hak35 ja12 ko12
+ꀋꋌꉬ	ii4
+ꌺꅪꇬꅪ	ii4
+ꏮꄀ	ii4
+ꕿꔞꖃ	vai4
+ꠞꠣꠇꠣꠔ	syl4
+ꪹꪭꪙ	blt4
+ꭶꭺ	chr4
+ꭿꮝꭶꮪ	chr4
+ꮣꮔꮹ	chr4
+공개하다	ko12
+기생벌	ko12
+기치하다	ko12
+능히	ko32
+닌자	ko40
+단기집중코스	ko12
+라니까	ko32
+라니까요	ko22
+루이지아나	ko12
+루이지애나	ko32
+마세루	ko12
+명관	ko12
+백악	ko12
+뿔새위	jje4
+새끼 토끼	ko12
+서스캐처원	ko12
+어색하다	ko12
+여든세	ko12
+왜구	ko32
+월스트리트	ko23
+육각렌치	ko12
+이음매	ko12
+지포스	ko23
+태극기	ko38
+호메로스	ko12
+𐀟𐀩	gmy4
+𐌱𐍉𐌺𐌰	got4
+𐌱𐍉𐌺𐌰𐍂𐌴𐌹𐍃	got4
+𐌱𐍉𐌺𐍉𐍃	got4
+𐌽𐌴𐌸𐌻𐌰	got4
+𑀘𑀸𑀳𑀇	pra4
+𗩀	txg4
+𗸽	txg4
+𘈺	txg4
+𘘷	txg4

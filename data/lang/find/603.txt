@@ -1,0 +1,3331 @@
+'eyet	chl4
+30	th35 ca12
+a l	dil3
+a l du	kdu3 wll3
+a l g20 i i n:a n25	egy3
+a l ə	kko4
+a l' adroet di	wa4
+a l' ouxh	wa4
+a l'adresse de	fr3
+a l'affut	fr3
+a l'aide	fr3
+a l'aide de	fr3
+a l'aire lliure	ca12
+a l'aise	fr3
+a l'amiable	fr3
+a l'ancienne	fr3
+a l'antenne	fr3
+a l'aria	scn3
+a l'ario	scn3
+a l'ariu	scn3
+a l'arrache	fr3
+a l'article de la mort	fr3
+a l'asard	oc4
+a l'atzar	ca12
+a l'avance	fr3
+a l'avant plan	fr3
+a l'avenir	fr3
+a l'azard	oc4
+a l'azard bautesar	oc4
+a l'ecart	fr3
+a l'ecrit	fr3
+a l'egard de	fr3
+a l'emporte piece	fr3
+a l'encontre de	fr3
+a l'encop	oc3
+a l'engros	ca3
+a l'entorn	oc4
+a l'envers	fr3
+a l'envi	fr3
+a l'epoque	fr3
+a l'est	fr3
+a l'estranger	ca12
+a l'etage	fr3
+a l'etranger	fr3
+a l'etrangi	nrf3
+a l'evidence	fr3
+a l'exception de	fr3
+a l'exclusion de	fr3
+a l'exterieur	fr3
+a l'heure	fr3
+a l'heure actuelle	fr3
+a l'heure du laitier	fr3
+a l'hora	ca12
+a l'horizon	fr3
+a l'improviste	fr3
+a l'impruvisa	rgn3
+a l'infini	fr3
+a l'inreves	ca3
+a l'instant	fr3
+a l'instar de	fr3
+a l'intention de	fr3
+a l'interieur	fr3
+a l'interieur de	fr3
+a l'interior	ca12
+a l'inverse	fr3
+a l'inverse de	fr3
+a l'oeil	fr3
+a l'oeil nu	fr3
+a l'oeuvre	fr3
+a l'oiseau royal	fr3
+a l'ombre	fr3
+a l'origine	fr3
+a l'unanimite	fr3
+a l'unisson	fr3
+a la	es12 vi3 bdk3
+a la altura de	es12
+a la antigua	es12
+a la antigua usanza	es12
+a la ba ma	vi3
+a la babala	ca3
+a la baisse	fr3
+a la barre	fr3
+a la bartola	es12
+a la base	fr3
+a la belle etoile	fr3
+a la bonne heure	fr3
+a la bourre	fr3
+a la brevedad	es12
+a la cabeza	es12
+a la cacerola	es12
+a la caida de la noche	es3
+a la carta	es12
+a la carte	no12 da12 fr3 pt3 de3 pl3 nl3 sv3 fi3
+a la champa	es12
+a la chaude	fr3
+a la coque	fr3
+a la corta o a la larga	es12
+a la de veces	es12
+a la demande	fr3
+a la derecha	es12 ast4
+a la derobee	fr3
+a la desesperada	es12
+a la esquierda	ast4
+a la expectativa	es12
+a la faveur de	fr3
+a la fi	ca12
+a la file	fr3
+a la fin	fr3
+a la fin des fins	fr3
+a la final	es12
+a la finela	rgn3
+a la fois	fr3
+a la fraiche	fr3
+a la fuerza	es12
+a la fuga	es12
+a la garjola	ca12
+a la gomme	fr3
+a la grena	es3
+a la guerre comme a la guerre	fr3
+a la han	vi3
+a la hate	fr3
+a la inclemencia	es12
+a la intemperie	es12
+a la inversa	es12
+a la izquierda	es12 ast4
+a la larga	es12
+a la lesthra	sdc4
+a la llama	es12
+a la louche	fr3
+a la lumiere de	fr3
+a la lumiere du jour	fr3
+a la luorga	dlm4
+a la luz del dia	es3
+a la main	fr3
+a la maison	fr3
+a la mayor brevedad	es12
+a la moda	es12 ca12
+a la mode	fr3 no3
+a la muda	es12
+a la nit	ca12
+a la noix	fr3
+a la nuit tombante	fr3
+a la one again	fr3
+a la papa	fr3
+a la par	ca12
+a la pelle	fr3
+a la perchoine	nrf3
+a la perfection	fr3
+a la pira	rm4
+a la place	fr3
+a la place de	fr3
+a la postre	es12
+a la poursuite d'octobre rouge	fr3
+a la premiere heure	fr3
+a la prochaine	fr3
+a la rasa	es12
+a la rastra	es12
+a la remanguille	es3
+a la renverse	fr3
+a la rue	fr3
+a la sauvette	fr3
+a la sazon	es3
+a la serena	ca12
+a la suite de	fr3
+a la suite de quoi	fr3
+a la tercera va la vencida	es12
+a la ultima	es3
+a la vapeur	fr3
+a la vegada	ca12
+a la venta	es12
+a la vez	es12
+a la vieja usanza	es12
+a la vista de	es12
+a la volada	es12
+a la volee	sco3
+a la vora	ca12
+a la vostra	oc3
+a la vue de tous	fr3
+a ladje	wa3
+a lan	ga22 sga3
+a lan dai	vi3
+a larghezza intera	it12
+a largo plazo	es12
+a las	fro4
+a las bezes	mwl4
+a las duras y a las maduras	es12
+a lasa	ro3
+a lasa la o parte	ro3
+a lat xca	vi3
+a le hap	vi3
+a lectura	ro12
+a legge an pa	no3
+a leggyengebb lancszemnel szakad a lanc	hu3
+a legjobb esetben	hu12
+a legkevesbe sem	hu3
+a legnagyobb kedvezmeny elve	hu3
+a legrosszabb esetben	hu12
+a leheto leggyorsabban	hu3
+a leheto leghamarabb	hu3
+a leheto legtobbet	hu3
+a lei	it12
+a leid	is3
+a leidinni	is3
+a lelek kesz, de a test erotlen	hu3
+a les fosques	ca12
+a letra	pt3
+a letto	it12
+a leud	gd4
+a levegoben	hu3
+a li seu do daik	cdo3
+a liah	prk3
+a lich	dlm4
+a lich son	vi3
+a lies eghen	kw4
+a lies sort	kw4
+a lifi	is3
+a limita	ro12
+a llarg termini	ca12
+a lo	es12 vi3
+a lo hecho, pecho	es12
+a lo largo	es12
+a lo largo de	es12
+a lo lejos	es12
+a lo llargo	ast4
+a lo llargo de	ast4
+a lo mejor	es12
+a lo menos	es12
+a lo natural	es12
+a lo peor	es12
+a lo sumo	es12
+a lo zorro	es12
+a locui	ro12
+a loisir	fr3
+a long terme	fr3
+a longo prazo	gl35 pt12
+a longueur de journee	fr3
+a longueur de temps	fr3
+a loro	it12
+a los anos	es3
+a lou	prk3
+a loue ye	sco4
+a louer	fr3
+a lua	tyz3
+a lua masa	ro12
+a lua o masa	ro3
+a luive ye	sco4
+a lume de biqueira	gl35
+a lume di naso	it12
+a lungo	it12
+a lungo termine	it12
+a luz de	pt3
+a luz do dia	gl22 pt3
+a luz no fim do tunel	pt3
+abʋa	any4
+abʋchi	cho4
+abʋnni	cho4
+abʋska	cho4
+and	en74 sv52 da52 no52 fr50 ro50 tl49 ca49 ms48 hi46 ta45 pt45 ko45 uk44
+and daglari	tr3 azb3
+and icmək	az35
+and swa forth	ang3
+and tawlari	tt3
+and viermək	klj4
+and'ra	rif3
+anda	ms66 id57 is49 es48 tr45 sv45 lv41 pt37 zu35 en27 ro25 tl24 no20 sr12
+anda con dios	es3
+anda gio	lmo3
+anda sekalian	id12
+anda selvadia	rm4
+anda semua	id12
+anda su	lmo3
+andaa	sw35 phl3
+andaatan	mvv4
+andaba	es30
+andaban	es24
+andac	tr3
+andach	sga4
+andacht	de34
+andad	is11 dtp4
+andada	gl35 es26 pt26 ast4
+andadeiro	gl35
+andadera	es26
+andaderu	ast4
+andades	sv23
+andadike	arw4
+andadist	is16
+andado	pt27
+andador	es26 pt26 tl12
+andadora	es12
+andadura	es31 pt26 osp4
+andafiandrefana	mg35
+andafiatsimo	mg35
+andafiatsinanana	mg35
+andafiavaratra	mg35
+andafy	mg35
+andag	tsg4
+andagagg	is12
+andagassii	se3
+andaglas	is12
+andagwak	yog4
+andai	ms44 id34 it28 lt12 sc4
+andaian	ms29 id12
+andaikan	ms26 id26
+andaime	pt26
+andaina	gl35
+andainya	ms25
+andaj	sq35
+andakaaru	gur4
+andaki	tr28
+andakt	sv26 nn4
+andaktsfull	sv12
+andal	id34 ms12 iba4
+andala	id12
+andalah	id24
+andalan	id32 ms22
+andalannya	id23
+andalas	id24 ms22
+andalauss	non4
+andale	es14
+andalea	sw35
+andaligur	fo4
+andaliman	bbc4
+andalio	tl21
+andalkan	id37
+andaloesie	nl3
+andalosia	oc4
+andalosie	frp4
+andalousi	kw4
+andalousie	fr32
+andalsnes	no12
+andaluces	es26
+andalucia	es31 cy22 gl22 no13 ca9 tl3 nn3 ast3 qu3
+andalus	ca14
+andalusa	ca24
+andalusia	ca41 it30 id30 en26 fi26 ms12 ro12 co4 ia4 jv4 gv4 pms3 vec3
+andalusie	cs27 nl19 fur4 frm4
+andalusien	de30 sv28 da12 lb4
+andalusiya	az35 tl12 rmy4
+andalusje	fy3
+andaluski	sr12 hr12 bs12
+andalusos	ca27
+andaluusia	et35
+andaluxia	nci4
+andaluz	es28
+andaluza	es26
+andaluzas	es22
+andaluzia	eu35 pt32 ro12 io4 hu3 sk3 an3
+andaluzija	sr12 hr12 bs12 lt12 sl12 lv3
+andaluzio	eo35
+andaluziya	lad4
+andaluzja	pl28
+andaluzujo	eo35
+andam	pt32 tl12 ceb4 bcl4 hil4
+andama	sw35
+andamaanienmeri	fi12
+andamaanit	fi12
+andamaanske see	fy4
+andamal	sv17
+andamalet	sv12
+andamalsenlig	sv13
+andaman	en27 ca26
+andaman dengizi	uz35
+andaman denizi	tr12
+andaman dənizi	az35
+andaman tenger	hu3
+andamana	sw35
+andamana maro	eo35
+andamanen	de26
+andamanensee	de26
+andamanensis	la35
+andamango itsasoa	eu35
+andamanhaf	is12
+andamanhavet	no26 da12 nn4
+andamani meri	et35
+andamanicus	la35
+andamanse see	af35
+andamanse zee	nl12
+andamansjon	sv13
+andamanske more	cs3 sk3
+andamansko more	sr12 hr12 bs12
+andamansko morje	sl12
+andamanu jura	lt3 lv3
+andamento	pt42 it41
+andameo	gl22
+andami	tl27
+andamiada	es12
+andamiaje	es26
+andamiar	es12
+andaming	tl25
+andamio	gl35 es27 hil4
+andamio metalico	es3
+andamizi	sw35
+andamos	pt25 es25
+andamusescu	rup3
+andamusi	rup4
+andamyo	tl12 ceb4
+andan	tr33 es31 sv28
+andan dasi	slr3
+andana	ca34 ga22 tl12 oc4
+andanada	es26 ca26
+andanar	tl25
+andando	it37 pt34 es29
+andanes	ca22
+andang	hnn4
+andann	is29
+andans	is25
+andante	pt30 it28 fr26 fi26 tl12 ro12
+andanum	is28
+andap	tl30 kne4
+andapens	tpi4
+andar	pt49 es45 gl35 it30 is30 tl28 sv24 ast4 bts4 cim4
+andar a caza de ventos	gl22
+andar a la mira	es12
+andar a zancajadas	es12
+andar com	pt12
+andar com a cabeca numa arredouca	pt3
+andar com dificuldade	pt12
+andar com passos largos	pt12
+andar con	es12
+andar con ambages	es12
+andar con evasivas	es12
+andar con rodeos	es12
+andar de	pt12
+andar de aqui para alli	es3
+andar de bicicleta	pt12
+andar de ceca en meca	es12
+andar en	es12
+andar en bicicleta	gl35
+andar en la cuerda floja	es12
+andar en lluellu	ast4
+andar entre algodones	es12
+andar fuori di testa	it12
+andar logo com	pt12
+andar na corda bamba	pt12
+andar para diante	pt12
+andar por inercia	es12
+andar por las nubes	es12
+andar sin acelerar	es12
+andar sin pedalear	es12
+andar via	it12
+andarai	pt13
+andaram	pt22
+andaras	se3
+andarci	it32
+andarci piano	it12
+andare	it56
+andare a dormire	it12
+andare a fanculo	it12
+andare a finire	it12
+andare a fondo	it12
+andare a letto	it12
+andare a male	it12
+andare a piedi	it12
+andare a ruba	it12
+andare a sentimento	it12
+andare a spasso	it12
+andare a testa bassa	it12
+andare al diavolo	it12
+andare all'inferno	it12
+andare alle stelle	it12
+andare avanti	it12
+andare bene	it12
+andare coi piedi di piombo	it12
+andare d'accordo	it12
+andare da se	it3
+andare e venire	it12
+andare fiero	it12
+andare fuori	it12
+andare fuori controllo	it12
+andare in bancarotta	it12
+andare in cerca di guai	it12
+andare in cerca di rogne	it12
+andare in cortocircuito	it12
+andare in frantumi	it12
+andare in fumo	it12
+andare in pensione	it12
+andare in pezzi	it12
+andare lontano	it12
+andare pazzo	it12
+andare per le spicce	it12
+andare per negozi	it12
+andare per terra	it12
+andare via	it12
+andarela	gl35
+andarengo	gl35
+andares	pt30 es26
+andarilha	pt26
+andarilhar	pt12
+andarilho	pt29
+andarilla	es12
+andarina	ast4
+andarina apegona	ast4
+andarina culu cande	ast4
+andarivel	es26
+andarmene	it27
+andarne	it26
+andarono	it28
+andarra	egl3
+andarraya	es12
+andarrios	ast3
+andarrios bastardo	es3
+andarrios chico	es3
+andarrios grande	es3
+andarse	es26
+andarse con rodeos	es12
+andarse por las ramas	es12
+andarsene	it42
+andarsene all'inglese	it12
+andarstba	cim4
+andarstbia	cim3
+andarsteggur	is12
+andartak	is25
+andartene	it24
+andartu	ms12
+andarungi	is12
+andas	sv46 gl35 es28 pt25 ms12 ce3
+andas in	sv12
+andas ut	sv12
+andaseni	lzz4
+andasse	it30
+andassero	it25
+andassi	it24
+andast	is32 fo4
+andastan	jam4
+andata	it40
+andata e ritorno	it12
+andate	it36 es24
+andati	it36
+andato	it40
+andatura	it31
+andau	ms12 bkr4 nij4 ast3
+andauern	de32
+andauernd	de38
+andauernde	de24
+andauernden	de24
+andava	it36 uz35 pt29
+andaval	tr12
+andavam	pt23
+andavamo	it24
+andavanandro	mg35
+andavano	it31
+andavi	it22
+andavia	gl22
+andavo	it30
+andaw	mdh4
+andawendan	oj4
+anday	rif4
+andaya	tl24
+andazi	sw35
+andazo	gl35
+andazzo	it28
+andaɣar	sah4
+andbeorma	ang4
+andbidian	ang4
+andbinda	ofs4
+andbindan	osx4
+andbita	ang4
+andbu	nmy3
+andbyr	is12
+andcwiss	ang4
+anddoora	wal4
+andduk	ovd4
+anddyri	is34
+ande	sv40 it33 da26 es26 pt24 no16 sr12 hr12 bs12 sl12 gwd4 rom4 stq4 csb3
+ande ud	da3
+ande:a	seh4
+andeak	eu35
+andebol	pt30
+andecavis	la35
+andecken	lb4
+andedan	ht4
+andedraet	da22
+andedraetssystem	da3
+andedrag	da8
+andedrakt	sv20
+andedrett	no16
+andeelen	lb4
+andeelung	lb4
+andefattig	sv26
+andefimandry	mg35
+andefni	is12
+andeg	kaw3
+andege	id12
+andehit	vi3
+andei	pt29
+andeif	lb3
+andeikal	yxg4
+andeind	is12
+andeitur	fo4
+andeiwenzalot	lb3
+andej	sq35
+andej ketej	sq22
+andekas	et35
+andeket	pag4
+andeks	et35
+andeks andma	et35
+andeksand	et35
+andeksandmine	et35
+andektig	nn4
+andel	no47 sv45 da44 gl35 cs30 es26 jv4 bs3 kaw3 pox3
+andel strazce	cs3
+andel strazny	cs3
+andela	sr27 hr27 bs27 cs25
+andelar	sv23
+andelbaere	ang3
+andele	da22 cs16
+andelen	no33 sv32 da29
+andeler	no25
+andelig	no24 da24
+andelige	no16 da16
+andeligt	da11
+andelika	cs13 sr3 hr3 bs3
+andelse	sv13
+andelta	vep4
+andelu	cs13 srm3
+andely	cs13
+andemad	da12
+andemain	frm4
+andemat	nn4
+andemponana	mg35
+anden	da59 de32 sv26 es23 no14
+anden ar villig, men kottet ar svagt	sv3
+anden base	da12
+anden er rede, men kodet er skrobeligt	da3
+anden er villig men kjodet er svakt	no3
+anden juledag	da12
+anden kongebog	da12
+anden makibar	de3
+anden mosebog	da12
+anden verdenskrig	da12
+anden vill, men kroppen ar svag	sv3
+andenaud	nn4
+andeng	tl22
+andengradsligning	da12
+andengradsligningi	kl4
+andenken	de37 gml4
+andenod	da18 no13 nn3
+andenplads	da22
+andenpladsen	da27
+andens	da28
+andenudgave	da12
+andeo	sr28 hr28 bs28
+andeo cuvar	sr3 hr3 bs3
+andep	tao4
+andepekibe	rmc3
+ander	nl54 af35 eu35 en27 da16 no15 tl12 ceb4 dum4 odt4 goh4 wym4 zea4 rif3
+ander da bunal	ceb4
+ander da saya	ceb4
+ander de bunal	ceb4
+ander de saya	tl12 ceb4
+andere	nl61 de58 eu35
+andere belarra	eu22
+andere geslacht	nl12
+andere lander, andere sitten	de3
+anderem	de41
+anderen	nl52 de48
+andereno	eu22
+anderer	de50
+anderer meinung sein	de12
+andererseits	de46
+anderes	de41
+anderes geschlecht	de12
+anderes ich	de12
+anderhalb	goh4
+anderhalf	nl42
+anderhalve	nl29
+anderlecht	nl31 en26 fr24
+anderledes	da49 no25
+andermaal	nl23
+anderman	nl12
+andermans	nl28
+andern	de36 ofs4
+anderna	sv27
+andernd	de13
+anderne	lad3
+andernfalls	de38
+andernorts	de32
+anderntags	de26
+anders	nl57 de53 sv49 da49 no45 af35 en34 fi31 is27 sk27 sl25 pl25 hu25 ro25
+anders and	da12
+anders gesagt	de12
+anders zijn	nl12
+andersartigkeit	de26
+andersdenkend	de12
+andersdenkende	nl26
+andersdenkenden	nl21
+andersdenkender	de26
+anderseits	de32
+andersen	da48 no44 en33 is31 sv25 nl24
+andersens	da30
+andersgezind	nl12
+andersherum	de32
+andersins	dum4
+andersistu	xum4
+andersom	nl40
+anderson	en44 is34 sl32 ms32 pt32 hu32 ro31 da30 sk30 tr30 tl30 fi30 lt30 id29
+andersonas	lt26
+andersone	lv26
+andersons	lv28
+andersrum	de35
+anderssein	de26
+andersson	sv48 fi33 da29 en28 no27 ms21
+anderssonin	fi26
+anderssons	sv25
+andersvalide	nl12
+anderswar	gmh4
+anderswo	de39
+andersyds	af35
+anderszins	nl34
+andert	de22 fy4
+anderte	de16
+anderthalb	de38
+anderuacose	xum4
+anderung	de32
+anderungen	de21
+anderwarts	de13
+anderweitig	de37
+anderzijds	nl42
+andes	es41 pt36 nl35 sw35 af35 gl35 la35 fr32 en31 ca31 no26 sv22 tl12 nn4
+andesbjergene	da12
+andesfjella	nn4
+andesfjellene	no27
+andesfjoll	is3
+andesiitti	fi12
+andesit	id31 de26
+andesita	es26 pt12
+andesite	it26 fr13 pt12
+andesito	pt26
+andestama	et35
+andestegg	nn4
+andestust	et35
+andesvarit	se3
+andesyn	sv12
+andet	da49
+andetag	sv29
+andetkammer	da12
+andetnes	ang4
+andetnesse	enm4
+andetsteds	da37
+andettan	ang4
+andeutdrivning	sv26
+andeuten	de33
+andeutung	de29
+andevarld	sv13
+andevo	mg35
+andew	mbb4
+andewi	su3
+andezit	tr12 ro12
+andezito	eo35
+andezyt	pl12
+andezytowy	pl12
+andfadd	sv17
+andfaddhet	sv13
+andfeax	ang4
+andfelagslegur	is3
+andfeng	ang4
+andfenge	ang4
+andfengelic	ang4
+andfengnes	ang4
+andfyla	is3
+andga	lzz3
+andgeldan	osx4
+andgeloma	ang4
+andgiet	ang4
+andgiete	ang4
+andgietfullic	ang4
+andgietol	ang4
+andginnan	osx4
+andgyte	ang4
+andha	ctg4 jv4 rhg4
+andhae	sc4
+andhakara	pi3
+andhallplats	sv13
+andhapan	jv4
+andharaning toret	jv4
+andhebbian	osx4
+andheftian	osx4
+andheiti	is12 fo4
+andhemedhys	kw4
+andhetan	osx4
+andhidro	kw4
+andhika	id24
+andhil	jv4
+andhra	en32 ms24
+andhra prades	tr3 pl3 hu3
+andhra pradesa	lv3
+andhra pradesas	lt3
+andhra pradesch	de12
+andhra pradesh	es12 fr12 pt12 de12 it12 pl12 ms12 hu12 fi12 ca12 an4 qu4
+andhraprades	sk3
+andhuk	jv4
+andhweorfan	ang4
+andi	is43 de36 id34 sl32 bs32 en30 hu27 tl27 ro25 ms24 tr13 lv12 fo4 ibl4
+andi'	mak3
+andiamo	it48
+andian	ang4
+andian'olona	mg35
+andiang	mdr4
+andiany	mg35
+andic	tr3
+andican	tr12
+andicar	mwl4
+andichten	de26
+andid	et35
+andidan	ht4
+andidipot	kxi4
+andidis	smk4
+andidit	ilo4
+andien	id22
+andija	pt3
+andijan	fr26 ro12 kaa3
+andijk	nl29
+andijon	uz35 de12
+andijvie	nl27
+andik	xxt4 tr3
+andika	sw35 rw35 id27 ms27
+andikiza	sw35
+andiko	sw35
+andil	id27
+andilahi	kaw3
+andilana	mg35
+andilas	krl3
+andin keyin	ug22
+andina	es27
+anding	hnn4
+andingartol	fo3
+andininy	mg35
+andinn	is28
+andino	es36
+andira	pt13 yrl3
+andira qalmis	az22
+andira qalsin	az22
+andiran	tr25
+andirgan	crh3
+andiri	kaw3
+andirit	pag4
+andirivieni	it26
+andis	lv28
+andit	fi26
+andito	tl31
+andiva	ro3
+andividualizmi	sq35
+andiyan	tl26
+andizan	pl3
+andjak	lad4
+andje	wa4
+andjel	lad4
+andjelo	lad3
+andjoen	vls4
+andkarlhormon	is3
+andl	is12
+andlag	is31
+andlala	xh35
+andlang	ang4
+andlanges	ang4
+andlangur	is12
+andlat	is28
+andlati	is12
+andlats	is11
+andlean	ang4
+andleg	is29
+andlega	is32
+andlegan	is23
+andlegar	is23
+andlegri	is24
+andlegt	is26
+andlegu	is26
+andlegum	is27
+andlegur	is24
+andlet	nn4
+andletsuttrykk	nn4
+andlid	ovd3
+andlifen	ang4
+andlig	sv34
+andliga	sv27
+andlighet	sv29
+andligt	sv22
+andlit	is44 fo4 non4
+andliti	is30
+andlitid	is17
+andlitinu	is28
+andlitsmynd	is12
+andlitsokenni	is3
+andlitsvatn	is12
+andlitum	is23
+andloma	ang4
+andlos	sv13
+andloshet	sv3
+andlova	ofs4
+andlukan	osx4
+andma	et35 vro4
+andmaela	is21
+andmaeli	is22
+andmeait	et35
+andmebaas	et35
+andmed	et35
+andmestruktuur	et35
+andmetootlus	et22
+andmeturve	et35
+andn	bar4
+andnifteind	is12
+andning	sv34
+andningen	sv22
+andningssystem	sv26
+andnod	sv16
+ando	mg35 pt32 es31 en26 id24 gl22 vi21 it20 odt4 osx4 ht3 liv3
+ando la vyey	ht3
+ando verpia	la35
+andoba	es12
+andobal	es3
+andobas	es12
+andock	sv20
+andockstation	de12
+andoerweer	uli4
+andohalambo	mg22
+andoilu	rup4
+andoj	eo35
+andok	hu12
+andokey	pag3
+andoks	liv3
+andola	gl35 ca12 kde4 sbp4 ksb4 agq3
+andomaze	mfe4 crs4
+andon	br4 odt4
+andong	id22
+andoni	sq22
+andoniou	br3
+andooghyssagh	gv4
+andoon	tl25
+andoor	wo4
+andoora	khq4 ses4 twq4 dje4
+andoorn	nl26
+andor	hu37 pt26 mfe4 ewo3
+andora	sw35 sq35 ha35 so35 rw35 mg35 lv35 sr32 hr32 bs32 lt31 pl27 yo22 ig22
+andora la velja	lv12
+andoras	lv25 jbo4
+andore	fur4 lu4 pcd4 wa4
+andorga	gl35
+andorgar	ast4
+andorina	gl22
+andorina de cu branco	gl22
+andorinha	pt30
+andorinha comum	pt12
+andorinha das barreiras	pt3
+andorinha das chamines	pt3
+andorinha de bando	pt3
+andorinha do mar	pt3
+andorinha dos beirais	pt3
+andorinhao	pt13
+andoro	eo35 rof4 sg3
+andoro malnova	eo35
+andorr	vep4
+andorr la vel'j	vep3
+andorra	ca48 nl35 es35 sw35 et35 sq35 az35 uz35 tk35 yo35 af35 so35 mg35 ku35
+andorra a velha	pt3
+andorra a vella	gl35
+andorra la biella	an4
+andorra la vella	et35 sq35 az35 yo35 af35 mg35 ga35 eu35 es12 de12 id12 tr12 it12 nl12
+andorra la velya	uz22
+andorra la vieja	es12
+andorra la viella	an4
+andorra la vielye	frp3
+andorra la vieya	ast4
+andorra nutome	ee4
+andorra nutomegaƒoƒome	ee4
+andorra tuan	tet4
+andorrab	naq4
+andorrae	sco4
+andorrakondre	srn4
+andorrana	ca26
+andorrans	ca24
+andorre	fr33 sq22 xno4 nrf4 li3
+andorre la vieille	fr3
+andorrie	sco4
+andorɛ	ln4
+andosa	ro12
+andosca	gl35
+andosco	gl35
+andosirana	mg35
+andossolo	pt12
+andostorang	id12
+andoti	mak4
+andoti doti	mak3
+andou	pt28 br3
+andouille	fr29
+andouiller	fr12
+andous	fro4
+andowa	nv3
+andoy	tl26 ceb4
+andoy purdoy	ceb4
+andoya	no10
+andpusten	no26 nn4
+andra	sv62 lv32 is30 ro26 id26 it23 sco4
+andra ars elev	sv3
+andra asikt	sv3
+andra hem	sv12
+andra johannesbrevet	sv12
+andra korinthierbrevet	sv12
+andra kronikeboken	sv3
+andra kungaboken	sv12
+andra mackabeerboken	sv12
+andra mening	sv3
+andra mosebok	sv12
+andra moseboken	sv12
+andra person	sv12
+andra petrusbrevet	sv12
+andra pradesh	pt12
+andra samuelsboken	sv12
+andra sig	sv3
+andra thessalonikerbrevet	sv12
+andra timotheosbrevet	sv12
+andra varldskriget	sv3
+andrachne	la35
+andrad	sv12
+andradan	osx4
+andrade	gl35 pt33 en28 es27 sv20
+andrades	sv15
+andraett ord	is3
+andrafiering	sv12
+andragende	da12
+andragrads	sv3
+andragradspolynom	sv26
+andrahandskontrakt	sv26
+andrahandsuthyrning	sv26
+andrai	it28
+andraigin	ga35
+andraigineach	ga22
+andraikitra	mg35
+andraimeide	ga22
+andrajo	es12 pt12
+andrajoso	es26
+andrake	sv12
+andrana	mg35
+andranno	it32
+andrao	mg35
+andraplats	sv22
+andrapristagare	sv12
+andrar	sv22 rif4
+andras	hu37 sv36 cy35 fo4
+andrasprak	sv18
+andrassy	hu17
+andrat	sv20
+andrats	sv17
+andratx	ca21
+andrawina	id12
+andraz	sl16
+andre	no63 da61 en38 af35 eu35 pt33 fr33 sv32 de31 id30 ro29 tr29 sl28 ms28
+andre juledag	no12 nn4
+andre kongebok	no12
+andre kronikebok	no3
+andre mosebok	no12 nn4
+andre person	no12
+andre veien	no12
+andre verdenskrig	no12
+andre verdskrigen	nn4
+andrea	it48 ro40 en39 hu36 tl34 de33 sk32 ms31 cs31 ca31 es31 pt31 is30 id30
+andreana	mg22
+andreapta	rup4
+andreas	de47 da45 sv44 no43 fi40 id36 nl36 et35 af35 cy35 la35 en35 es33 it27
+andreasen	da23
+andreassen	no24
+andreays	gv4
+andrebbe	it33
+andrebbero	it29
+andree	fr10 izh4
+andreea	ro33
+andreescu	ro35
+andrefana	mg35
+andreg	rup3
+andregai	eu35
+andrehen	de29
+andrei	ro51 en32 it29 fi27 vi25 pt25 tl25 ca23 nl23
+andreia	pt23
+andrej	sl47 cs46 sk46 sr41 hr41 bs41 hu30 en24 de24
+andreja	sl35 sk32 lv30 lt15
+andreje	cs32
+andrejem	cs26 sl25
+andreji	cs25
+andrejic	sr12 hr12 bs12
+andrejom	sk25
+andrejs	lv45
+andreju	sl26 lv25
+andrejus	lt30
+andreman	sv26
+andremari	eu35
+andremma	is12
+andremo	it30
+andreo	eo35
+andreotti	it26
+andrepilot	sv26
+andreplass	no39 nn4
+andreplassen	no21
+andreptu	rup3
+andreredaktor	sv3
+andres	no37 da35 et35 tl34 es32 en31 is28 sv24 de24 id24 ca22 pt14 nl11 it10
+andres ond	is3
+andresar	is11
+andresen	no25
+andresprak	no14 nn3
+andressa	pt22
+andresson	is13
+andreu	ca46 is24 sq22 an4 rup4 oc4
+andreulu	rup4
+andrev	br4
+andrew	en46 is36 sk34 sl34 ro34 id33 tr33 hu33 vi33 tl33 pl32 ms32 pt32 da32
+andrews	en39 ro28 ms27 is27 vi27 sl27 hu25 id24 da24 no24 sv24 pt24 nl23 de23
+andrey	en28 pt22
+andri	is43 lv30 id26 nrf4 wa3
+andria	it24 co4 sc4
+andriamanibavy	mg35
+andriamanitra	mg35
+andriamanjaka	mg35
+andriamatoa	mg35
+andriambavy	mg35
+andriambe	mg35
+andriamby	mg35
+andriamparany	mg35
+andriana	mg35
+andrias	fo4
+andriasevca noua	ro3
+andriasevca veche	ro3
+andriaus	lt32
+andric	sr12 hr12 bs12
+andriej	pl24
+andriejus	lt33
+andries	af35 nl34 vls4
+andriessen	nl28
+andrieu	oc4
+andrija	sr42 hr42 bs42
+andrijasevic	sr3 hr3 bs3
+andrik	da12
+andrim	lv28
+andring	sv27
+andringar	sv16
+andringarna	sv9
+andringen	sv12
+andrintsambo	mg22
+andriou	fj4
+andris	lv49 hu32
+andrisa	mg35
+andriu	oc4
+andrius	lt48
+andro	mg35 it19
+androany	mg35
+androbe	mg35
+androcee	fr13
+androceo	es26 it26
+androceu	pt26
+androgen	en28 de26 pl26 cs26 sv26 ca26 id12 is3
+androgene	fr13
+androgeno	eo35 it26 es13 pt13
+androgin	ca26 ro12
+androgina	io4
+androginia	pl12
+androgino	eo35 it26 es13 pt13 io4
+androgun	hu3
+androguun	et22
+androgyn	de26 nl26 da12
+androgynaidd	cy35
+androgyne	fr27 pl12
+androgyniczny	pl12
+androgyyni	fi26
+androgyyninen	fi26
+androhen	de26
+androhina	mg35
+androhung	de33
+android	id51 tr46 cs44 en44 de44 vi43 es43 pt43 sv42 ro40 pl38 fi35 it35 ms34
+androida	pl27
+androide	es30 it29 pt28 ca28 de26 fr15 nl13 da12
+androidem	cs26
+androidi	fi29
+androido	eo35
+androidos	hu25
+androidu	cs27
+androjen	tr12
+andromania	it12
+andromaque	fr26
+andromax	id25
+andromeda	ro37 sr36 hr36 bs36 sw35 eu35 la35 tr33 sl33 nl32 id32 ms32 lt32 en32
+andromeda galaksio	eo35
+andromeda galaxie	de3
+andromeda galaxis	hu3
+andromedagalaksen	no26 da12
+andromedagalaxen	sv26
+andromedagalaxie	de12
+andromedan galaksi	fi12
+andromedanebel	de26
+andromedanevel	nl26
+andromede	fr14
+andromedina galaksija	sl12
+andromedo	eo35
+andromena	gl22
+andromenas	gl22
+andron	la35
+androna	ist3
+androne	it26
+andronescu	ro25
+androngo	mg35
+andronic	ro26 ca13
+andronico	it27 es13 pt13
+andronicus	la35
+andronikos	de26 tr12 fi12
+andronikosz	hu12
+androny	pl26
+andropausa	pt26 it26
+andropause	fr26 id12
+andropaussi	fi12
+andropauza	pl26
+androstediona	es12
+androstendion	de26
+androstenedion	pl12 sk12
+androstenediona	es26 pt26
+androstenedione	it26 fr3
+androsztenedion	hu12
+androteind	is3
+androvic	sr12 hr12 bs12
+androw	kw4
+androwari	kw4
+androxino	gl22
+androxinu	ast3
+androzeum	de3
+andru	mh4
+andrucik	pl12
+andrucken	gml4
+andrum	sv30
+andrumsloft	is25
+andrumslofti	is16
+andrumsloftid	is17
+andrumsloftinu	is15
+andrut	pl12
+andry	mg35
+andrzej	pl48 en25
+andrzeja	pl34
+andrzejem	pl26
+andrzejewicz	pl26
+ands	no7
+andsaca	ang4
+andsaec	ang3
+andsakan	osx4
+andsete	enm4
+andsfravaerende	no13 da3
+andsfraverande	nn3
+andskotans	is37
+andskoti	is33
+andskotinn	is33
+andsogn	fo3
+andspaenis	is15
+andspurnnes	ang4
+andssvag	da3
+andssvagt	da15
+andstada	is14
+andstaed	is12
+andstaeda	is14
+andstaeding	is12
+andstaedinga	is17
+andstaedingar	is18
+andstaedingum	is14
+andstaedingur	is27
+andstaedingurinn	is12
+andstaedu	is11
+andstaedum	is10
+andstaedur	is14
+andstaett	is15
+andstation	sv13
+andstodu	is20
+andstundian	ang4
+andstyggilegur	is12
+andstyggiligur	fo4
+andsvagt	da9
+andsvar	non4
+andsverk	no18 nn3
+andswarian	ang4
+andswaru	ang4
+andsynes	nn4
+andtappa	sv13
+andtarm	sv13
+andtarms	sv3
+andtimber	ang4
+andu	adt4 mbb4
+andu'	ilm4
+andua	krl4 olo4
+anduang	min4
+anduchasach	ga22
+andud	is24
+andudun	smk4
+anduh	uz35
+andui	bjn4
+anduil	ga22
+anduil i ndrugai	ga22
+anduileach	ga22
+anduileach codlaidin	ga22
+anduileach drugai	ga22
+andujin	mpm4
+anduk	bew4 kkv4 lnd4 mad4
+andukang	tsg4
+andulka	cs26 sk12
+andultsescu	rup3
+andum	tsg4
+andun	tl31
+andunen	srb4
+andung	id12 ang4
+andunge	no26 sv12 nn4
+anduni	mos3
+andunisya	shi4
+anduora	sgs4
+andur	et35 dlm4
+andura	shi4
+anduranta	ro3
+andurarum	akk3
+andurbio	gl35
+andurina	gl22
+anduron	gl22
+andurra	ay4 qu4 tzm3
+andurrial	es12
+andurriales	es26
+andustria	pms4
+anduvo	es24
+anduʔ	kxi4
+andvaka	is33
+andvana	is23
+andvana faeding	is3
+andvari	is32
+andvarpa	is12
+andvekur	fo4
+andvidri	is3
+andvigir	is11
+andvigur	is12
+andvirdi	is17
+andvoke	nn4
+andwa	ht4
+andwadde	pdc4
+andward	osx4
+andweard	ang4
+andweard tid	ang4
+andweardnes	ang4
+andweorc	ang4
+andwig	ang4
+andwis	ang4
+andwist	ang4
+andwlita	ang4
+andwlitan	ang4
+andwlite	ang4
+andwyo	cy35
+andwyrdan	ang4
+andwyrde	ang4
+andy	sk45 en44 cs42 nl41 pl41 fr40 es40 hu35 fi34 ms34 is34 id33 tr32 ro32
+andy lau	de12
+andyan	tl29
+andyang pakananu	pam4
+andyho	sk26
+andyvie	af35
+andza	zdj4
+andzela	lt16
+andzelas	lt15
+andzele	lt20
+andzelo	lt20
+andȝit	enm4
+andɔr	bm4
+andɔra	nmg4
+andɔri	bm4
+andɔrǝ	ksf4
+andɛ	jgo4
+andɨvɨ	mpm4
+c'ɜχ	os4
+cuɔgəgu	tuz4
+cuɔli	tuz4
+cавaрма	cv4
+ehʉngʉ	tsu4
+ehʉʉ	tsu4
+fiˊlmm	sms4
+gwa	tl24 rw22 irk4 kmw4 otw4 ttj4 guz3 heh3
+gwa'yam	kwk3
+gwa1	hak35
+gwa3	hak35
+gwa5	hak35
+gwaa1	yue35
+gwaa2	yue35
+gwaa3	yue35
+gwaadalup	ff4 fuc4
+gwaai1	yue35
+gwaai2	yue35
+gwaai3	yue35
+gwaak3	yue35
+gwaan	jam4
+gwaan1	yue35
+gwaan3	yue35
+gwaanda	irk4
+gwaang2	yue35
+gwaang6	yue35
+gwaat2	yue35
+gwaat3	yue35
+gwaaɓii	ha35
+gwabrom	bsa4
+gwach	bzt4
+gwacsaw	cy35
+gwacter	cy35
+gwactod	cy35
+gwad	br4 bzt4
+gwadaa	ha22
+gwadal	cy35
+gwadalkanal	tk35
+gwadalub	shi4
+gwadaluf	ha35
+gwadalukpɛ	agq4
+gwadalup	tzm4
+gwadalupe	mt35 lg4 xog4
+gwadalupi	kab4
+gwadaluupe	gur4
+gwadar	de12
+gwadd	cy35
+gwaddod	cy35
+gwaddodi	cy35
+gwaddodiad	cy35
+gwaddol	cy35
+gwadegenn	br4
+gwadek	br4
+gwadeloup	br4 kw4
+gwadeloupe	wa4
+gwadelup	bm4 bas3
+gwadelupa	tk35 pl26
+gwadelupe	sw35 mt35 asa4 ebu4 guz4 kam4 ki4 luy4 jmc4 kde4 mas4 mer4 rof4 rn4
+gwadeluup	khq4 ses4 twq4 dje4
+gwadeluupe	lag3
+gwaderupe	cgg4 nyn4
+gwadiluup	jam4
+gwadloup	gcf4 ht4
+gwadlula	zu35
+gwadlup	mfe4
+gwadn	cy35
+gwadu	cy35
+gwadɛlup	ksf4
+gwadɛlupɛ	ln4
+gwae fi	cy35
+gwaed	cy35
+gwaed ifanc	cy35
+gwaed newydd	cy35
+gwaedd	cy35
+gwaedfaen	cy35
+gwaedlif	cy35
+gwaedlyd	cy35
+gwaedlyn	cy35
+gwaedu	cy35
+gwaedu trwyn	cy35
+gwaeg	cy22
+gwael	cy35
+gwaeledd	cy35
+gwaell	cy22
+gwaell y fraich	cy22
+gwaellen	cy35
+gwaelod	cy35
+gwaelodion	cy35
+gwaelu	cy35
+gwaeth	cy35
+gwaethygu	cy35
+gwaf	kw4
+gwafa	cy35
+gwag	cy35 kw4
+gwagedd	cy35
+gwaggo	ha35
+gwagho'	gwi3
+gwago	zad4
+gwagolyn	cy35
+gwagowahneh	cay3
+gwagrenn ruz	br4
+gwagva	kw4
+gwagwa	ln4
+gwahain	shh4
+gwahal	kyj4
+gwahan	cy22
+gwahanglwyf	cy35
+gwahaniaeth	cy35
+gwahaniaethu	cy35
+gwahannod	cy35
+gwahanol	cy35
+gwahanu	cy35
+gwahardd	cy35
+gwaharddiad	cy35
+gwahodd	cy35
+gwahoddiad	cy35
+gwahsdoh	cay3
+gwahsdohonoˀgeh	cay4
+gwahsdoho꞉noˀ	cay4
+gwai1	yue35 hak35
+gwai2	yue35 hak35
+gwai3	yue35 hak35
+gwai5	hak35
+gwai6	yue35
+gwain	cy35
+gwair	cy35
+gwaith	cy35
+gwaith cartref	cy35
+gwaith glo	cy35
+gwaith gwiail	cy35
+gwajakol	pl12
+gwajakolowy	pl12
+gwakes	kyj4
+gwakkin	mt22
+gwal	ha35 cy35 tli3
+gwala	cy35
+gwalaa	tli3
+gwalalanjovu	ny4
+gwalarn	br4
+gwalc'h	br4
+gwalc'hin	br3
+gwalch	cy35
+gwalch glas	cy35
+gwalch marth	cy35
+gwalch y nos	cy35
+gwalch y pysgod	cy35
+gwalchdylluan	cy35
+gwalchwyfyn	cy35
+gwalcic	pl18
+gwalciciel	pl19
+gwalcicieli	pl12
+gwalcicielka	pl3
+gwaled	cy35
+gwaleel	irk4
+gwalia	cy35
+gwalkwas	ha35
+gwall	cy35
+gwallgof	cy35
+gwallgofdy	cy35
+gwallgofrwydd	cy35
+gwallt	cy35 bzt4
+gwallt to	cy35
+gwallt y forwyn	cy35
+gwallus	cy35
+gwallvuhezek	br4
+gwalo	kyj4
+gwalt	pl29
+gwalt w sensie prawnym	pl3
+gwaltow	pl14
+gwaltowne	pl12
+gwaltownie	pl16
+gwaltownosc	pl13
+gwaltowny	pl22
+gwaltu	pl18
+gwalty	pl12
+gwam	ha35 mt35 agq4 asa4 bm4 tzm4 ebu4 guz4 kab4 kam4 ki4 luy4 jmc4 kde4
+gwamal	cy35
+gwamalu	cy35
+gwamna	ha35
+gwamnati	ha35
+gwampert	bar3
+gwamu	cgg4 lg4 nyn4 rn4 sbp4 xog4
+gwamɛ	ln4
+gwan	cy35 ms23 br4
+gwan1	yue35 hak35
+gwan2	yue35
+gwan3	yue35
+gwan5	hak35
+gwan6	yue35
+gwana	kw4 rop4
+gwanaat	br4
+gwanako	pl12
+gwanako andyjskie	pl12
+gwanc	cy35
+gwancus	cy35
+gwand	bar3
+gwanda	ha35
+gwaneg	cy35
+gwaneth	kw4
+gwang	ms24 id22
+gwang1	yue35 hak35
+gwang2	hak35
+gwang3	hak35
+gwangwala	ha35
+gwangwanii	ha22
+gwangwaraa'	irk4
+gwani	lag4
+gwanjo	ha35
+gwann	mt22
+gwanni	mt22
+gwanni l battista	mt22
+gwanni l għammied	mt35
+gwantes	hil4 yog4
+gwanu	cy35
+gwanwyn	cy35
+gwanwynol	cy35
+gwanychu	cy35
+gwanɖ	brh4
+gwaoh	cay3
+gwape	ny4
+gwapo	tl43 ceb4 hil4 yog4
+gwapong	tl26
+gwapɽa	awg4
+gwar	cy35 pl28 txg4
+gwara	pl30 kw4
+gwaradwydd	cy35
+gwaradwyddus	cy35
+gwarafun	cy35
+gwaraji	kw4
+gwarak	kw4
+gwarancja	pl36
+gwarancje	pl14
+gwarancji	pl30
+gwarant	pl26 br4
+gwaranti	br4
+gwarantka	pl12
+gwarantowac	pl13
+gwarantuje	pl31
+gwarchae	cy35
+gwarcheidwad	cy35
+gwarchodgi	cy35
+gwarchodwr	cy35
+gwarchodwr banbanod	cy35
+gwarchodwr corff	cy35
+gwarddrws	cy35
+gwardia	pl24
+gwardii	pl27
+gwardzista	pl26
+gwaredawc	wlm4
+gwarediad	cy35
+gwaredig	cy35
+gwaredigaeth	cy35
+gwaredol	cy35
+gwaredu	cy35
+gwaredwr	cy35
+gwarees	irk4
+gwareg	br4
+gwareg ar glav	br3
+gwareger	br4
+gwareiddiad	cy35
+gwarek	pl26
+gwarek czczony	pl12
+gwargaled	cy35
+gwargoch	cy35
+gwari	kw4
+gwari bord	kw4
+gwari dall	kw4
+gwari kan	kw4
+gwari mildam	kw4
+gwariant	cy35
+gwariell	kw4
+gwarier	kw4
+gwario	cy35
+gwariores	kw4
+gwarny	pl12
+gwarowy	pl26
+gwaroznawstwo	pl12
+gwarth	cy35
+gwartha	kw4
+gwarthafl	cy35
+gwartheg	cy35
+gwarthek	kw4
+gwarthnod	cy35
+gwarthol	cy35
+gwarthus	cy35
+gwarume	ho4 meu4
+gwary	kw4
+gwarzo	ha35
+gwarzyc	pl3
+gwas	cy35 kw4 xcb4 wlm4
+gwas allor	cy35
+gwas ffarm	cy35
+gwas fferm	cy35
+gwas lifrai	cy35
+gwas march	wlm4
+gwas sifil	cy35
+gwas y neidr	cy35
+gwas y weilgi	cy35
+gwas ystauell	wlm4
+gwasanaeth	cy35
+gwasanaeth iechyd gwladol	cy35
+gwasanaethau	cy35
+gwasarn	cy35
+gwasay	kyj4
+gwasg	cy35
+gwasg argraffu	cy35
+gwasgariad	cy35
+gwasgaru	cy35
+gwasgedd	cy35
+gwasgedd atmosfferig	cy35
+gwasgod	cy35
+gwasgodau	cy35
+gwasgu	cy35
+gwasgu i lawr	cy35
+gwashi	shh4
+gwask	kw4
+gwaska	kw4
+gwassanaeth	wlm4
+gwastad	cy35
+gwastadedd	cy35
+gwastadrwydd gwres	cy35
+gwastatir	cy35
+gwastel	kw4
+gwastell	br4
+gwastraff	cy35
+gwasz	pl26
+gwat1	yue35
+gwat6	yue35
+gwat7	hak35
+gwat8	hak35
+gwata	awg3
+gwatamala	ha35
+gwatemaala	khq4 ses4 twq4 dje4 lag3
+gwatemala	sw35 tk35 cy35 mt35 pl31 asa4 bm4 kw4 crh4 ebu4 lg4 guz4 ht4 kln4
+gwatemalczyk	pl12
+gwatemali	pl26
+gwatemalski	pl26
+gwatemara	cgg4 nyn4
+gwatimala	tzm4 kab4 shi4
+gwatwar	cy35
+gwatwarus	cy35
+gwatymala	szl4
+gwatǝmala	ksf4
+gwatɨmala	agq4
+gwau	cy35
+gwaudd	cy35
+gwaun	cy35
+gwauroo	ha22
+gwav	kw4
+gwavha	sn4
+gwavuma	zu35
+gwawch	cy35
+gwawdio	cy35
+gwawdlun	cy35
+gwawdlyd	cy35
+gwawn	cy35
+gwawr	cy35
+gwawrio	cy35
+gwaya	ln4
+gwayak	ciw4 oj4
+gwayana	kw4
+gwayana frynkek	kw4
+gwayana y'abafaransa	rn3
+gwaynten	kw4
+gwaytyas	kw4
+gwayutik	tta4
+gwayw	cy35
+gwaywffon	cy35
+gwaz	br4
+gwaz nevez	br4
+gwaza	ha35
+gwazhiadurezh	br4
+gwazhienn	br4
+gwazsparfell	br4
+gwaˀyoˀ	cay4
+gwa꞉go꞉wah	cay4
+gɦɔ˨˩˨	wuu35
+hap	tr40 nl38 vi37 sq35 cy35 no35 en30 fr28 ms23 ko12 xmm4 enm4 pap4 sei4
+hap bel	tpi4
+hap dan	vi3
+hap gojen	sq22
+hap phu	vi3
+hap piep	ii4
+hap ret	tpi4
+hap tap	vi3
+hap thu	vi3
+hap yyr	ii4
+hap'iy	qu4
+hap1	yue35
+hap2	yue35
+hap6	yue35
+hap7	hak35
+hap8	hak35
+hapa	sw35 mi4 haw4 dsb4 su4 mqs4 nn3 dak3 osa3
+hapa miliona	haw4
+hapaanokfila	cic4
+hapaappe	gwd4
+hapag	tl36
+hapag kainan	tl3
+hapah	ain4
+hapaha	haw3
+hapahapai	mi4
+hapahiku	haw4
+hapai	mi3 haw3
+hapailan	tpi4
+hapaina	haw4 rap4
+hapaira	mi4
+hapaiseminen	fi13
+hapaista	fi13
+hapaisy	fi13
+hapaj	sei4
+hapak	tsg4
+hapakin	tl12
+hapakolu	haw4
+hapakuku	mi4
+hapal	id23
+hapalima	haw4
+hapalka	izh4
+hapalyk	tk35
+hapam	nru4
+hapan	fi35 izh4 krl4 tao4
+hapan aine	fi12
+hapana	sw35 mi4
+hapana chinhu	sn4
+hapanchokko	akz4
+hapanga	mi4
+hapanik	vep4
+hapanimela	fi13
+hapanimelakastike	fi3
+hapanjuuri	fi12
+hapankaali	fi26
+hapankerma	fi26
+hapankirsikka	fi12
+hapankorppu	fi26
+hapannaama	fi26
+hapannoittaa	izh4
+hapansilakka	fi26
+hapantaikina	fi12 izh4
+hapantunut	fi26
+hapanu	lud4
+hapaono	haw4
+hapap	tpi4
+hapapa	mi3
+hapara	tet4 mi3 gsw3
+haparanda	sv26
+haparangi	mi3
+haparapara	mi3
+haparaparatanga	mi3
+haparatanga	mi3
+haparo	mi3
+haparoida	fi26
+haparoija	izh4
+haparotahi	mi3
+haparovsk nuna	ik4
+haparu	mi3
+hapas	ceb4
+hapaspoj cmatsj	sei4
+hapat	uun4
+hapata	izh4 krl4 lud4 vep4
+hapate	fi26
+hapati	mi3
+hapay	tl12 qu4
+hapa·ʔaqsiɫ	myh4
+hapchot	fr12
+hapci	hu12
+hapciu	ro12
+hapdi	tl39 bcl4
+hapdori	uz35
+hape	et35 no34 id27 mi4 to4 fwe3
+hape pongo	max4
+hapea	fi28
+hapeaa	fi15
+hapealauta	fi3
+hapeallinen	fi14
+hapeallista	fi13
+hapeallisyys	fi3
+hapeamaton	fi13
+hapeamattomyys	fi13
+hapeamerkki	fi3
+hapean	fi15
+hapeapaalu	fi13
+hapeatahra	fi13
+hapefull	no14 nn3
+hapeilematon	fi13
+hapeissaan	fi15
+hapelikas	izh3
+hapen	fi25 sv13 tao4
+hapenda	xbr4
+hapendatud	et35
+hapenhet	sv3
+hapenpuute	fi26
+haper	no32 wa4
+haper det smaker	no3
+hapera	fi12
+haperen	nl27
+haperlejka	hsb4
+haperlejski zort	hsb3
+hapert	nl21
+hapertua	fi26
+haperuus	fi12
+hapesire	sq22
+hapesire koha	sq22
+hapesire kohe	sq22
+hapesire kozmike	sq22
+hapet	no23
+hapete	fi12
+hapetin	fi26
+hapeton	fi26
+hapettaa	fi26
+hapettua	fi26
+hapettuminen	fi26
+hapettumisenestoaine	fi26
+hapetus	fi26
+hapetus pelkistysreaktio	fi3
+hapetusluku	fi26
+hapetustila	fi12
+hapeu	wa4
+hapey	tao4
+hapfal	gsw3
+haphap	su4 kix3
+haphee	om4
+hapi	tl22 tr15 mi4 akz4 cho4 dak3
+hapia	mi3
+hapihan	unm4
+hapihapi	ceb4
+hapilon	tl22
+hapin	tl12
+hapiro	mi3
+hapis	tr47 tl35 xsy4
+hapishane	tr40
+hapishanede	tr28
+hapishaneden	tr26
+hapishaneye	tr26
+hapiste	tr30
+hapisten	tr28
+hapisten kacis	tr3
+hapisten kacma	tr3
+hapit	tl22 ceb4 cwg4 su4
+hapita	mi3
+hapiti	xlu3
+hapje	nl28
+hapjes	nl26
+hapka	dsb4
+hapkido	fi26
+hapla	ceb4
+haplas	ceb4
+haplem	uli4
+haplogroep	nl26
+haplogroupe	fr26
+haplogrup	ca26
+haplogrupa	pl26
+haplogrupo	es26 pt12
+haplogruppe	de26
+haploid	de26 sv26 ku22 pl12 ro12 hu12
+haploidalny	pl12
+haploidan	sr12 hr12 bs12
+haploide	es26 ca26 fr13 pt12 ia4
+haploidi	fi26
+haploidinen	fi12
+haploidni	cs13
+haploit	tr12
+haploryhma	fi13
+haplos	tl27 no26
+haplose	no13
+haploshet	no13
+haploskupina	cs26
+haplost	no19
+haplotipo	es26 pt13
+haplotipus	hu3
+haplotyp	de26
+haplotype	fr12
+haplotyyppi	fi26
+haplusin	tl22
+hapmeoahppa	se3
+hapmi	se3
+hapna	sv10
+hapnad	sv17
+hapnadsvackande	sv24
+hapnewidyn	cy35
+hapnig	ceb4
+hapnik	et35
+hapnikumask	et35
+hapo	tl12 ain4 bcl4 gn3
+hapo zamani za kale	sw35
+hapoel	tr26
+hapogas	hu3
+hapogua	gn3
+hapoh iing	kha3
+hapokas	fi27
+hapoki	mi3
+hapokkuus	fi26
+hapoko	mi3
+hapollo	cho4
+hapon	tl52 bno4 ceb4 bcl4 hil4 pam4 war4
+hapones	tl42 bcl4
+hapong	tl25
+haponkestava	fi13
+hapono	mi3
+haponotanga	mi3
+hapori	mi4
+hapot	bcl4
+hapottaa	fi26
+hapottua	fi12
+hapoy	mba4
+happ	en25 fo4 non4
+happamia, sanoi kettu pihlajanmarjoista	fi12
+happamoittaa	fi26
+happamoittaminen	fi12
+happamoitua	fi12
+happamoituminen	fi26
+happamuus	fi29
+happdraetti	is20
+happe	fr26 fy4
+happea	fi30
+happeline	et35
+happen	en52 de31 nl25 tl25 ms23 id22
+happened	en52 tl26 ms24 id22
+happenen	enm4
+happening	en48 pl33 nl32 cs30 fi28 de28 fr28 es27 tl24 ms22 no21 ro12
+happens	en50 tl24
+happere	gsw3
+happesademed	et35
+happeuttaa	fi12
+happi	fi37
+happia	izh3
+happiatomi	fi26
+happibaari	fi12
+happich	fy4
+happie	af35
+happig	bar4
+happihakuinen	fi12
+happihappo	fi12
+happikyllasteisyys	fi3
+happinaamari	fi26
+happiness	en44 tl27 ms26 nl24 id24 bn24 ko21 hi21
+happipullo	fi26
+happirikastin	fi12
+happisailio	fi13
+happisaturaatio	fi26
+happiteltta	fi12
+happivajaus	fi26
+happn	no21
+happo	fi35 izh4
+happoanhydridi	fi12
+happokloridi	fi12
+happomarja	fi12
+happomyrkytys	fi26
+happori	gsw3
+happosade	fi26
+happotesti	fi12
+happset	smj4
+happu	ff4
+happun	pcm4
+happy	en54 de42 tl38 ms35 hi35 nl35 id35 ko32 da32 no32 hu32 pt31 sv31 sk31
+happy end	fr12 de12 pl12
+happy ending	nl12 no12
+happy hallow	ilo4
+happy hour	pt12 de12 it12 pl12 fi12
+happyend	sk12
+haprif	cy35
+hapros	bcl4
+hapsan	ro3
+hapsani	rup3
+hapsa·yup	myh4
+hapse	tr34
+hapsenje	sr27 hr27 bs27
+hapsenkakkiainen	fi12
+hapsetme	tr12
+hapsetmek	tr12
+hapsi	tr26 hu12 rup4
+hapsijdit	smj4
+hapsil	tub3
+hapsirik	tr3
+hapsirmak	tr3
+hapsiti	sr12 hr12 bs12
+hapsu	tr3
+hapt	non4
+haptak	hu3
+hapte	no8
+haptyka	hsb4
+hapu	et35 mi3 sad3
+hapu hoia	mi3
+hapu sezam	sq35
+hapua	mi3
+hapuhap	ceb4
+hapuilla	fi26
+hapuitanga	mi4
+hapukapsas	et35
+hapukoor	et35
+hapuku	mi3
+hapukurk	et35
+hapun	mba4 agv4
+hapunan	tl41
+hapunkti	is11
+hapunktur	is25
+hapupiim	et35
+hapupu	mi3
+hapur	sq35 su4
+hapuru	mi4
+hapus	id42 ms37 cy35
+hapusilk	et35
+hapuskan	ms38 id22
+hapusrwydd	cy35
+haputa	mi4
+haputanga	mi3
+hapuy	qu4 mbb4
+hapwa	sn4
+hapxi'ho'ikaheke	mhq3
+hapy	fi13 izh3
+hapyhermo	fi3
+hapyhuulen rauhanen	fi3
+hapyhuuli	fi13
+hapykarva	fi13
+hapykarvat	fi13
+hapykarvoitus	fi13
+hapykieli	fi13
+hapykukkula	fi3
+hapyliitos	fi3
+hapyluu	fi13
+hapyrako	fi13
+hapɔn	ewo4
+hapɔy	cwg4
+hapχu	bdk4
+hap⁴⁴	zyg4
+iy	az35 dar4 kca4 klb4 tma4 wa4 tr3 tpw3
+jdou	cs38
+kuz	uz35 ug22 crh3 kab3 kdr3 liv3 tt3 vep3
+kuz ay	kdr3
+kuz kuz'	vep3
+kuz qabagi	tt3
+kuz'	vep3
+kuz'aan	aht3
+kuz'in	tfn3
+kuza	sw35 sl15 vot4 gub3 tt3
+kuza kuza	arn4
+kuza'	dtp4
+kuzaa	sw35
+kuzaba	bxg3
+kuzale	vot4
+kuzanibutʹ	vot4
+kuzari	ha35
+kuzass	kab3
+kuzatish	uz35
+kuzaw	arn3
+kuzawam	arn3
+kuzawngelu	arn3
+kuzaz	tr3
+kuzbere	tr3
+kuzd	hu28
+kuzdelem	hu29
+kuzdelemben	hu15
+kuzdelmet	hu15
+kuzdenek	hu14
+kuzdeni	hu15
+kuzdesys	lt3
+kuzdo	hu17
+kuzdott	hu19
+kuzdottek	hu12
+kuzdy	dsb3
+kuze	cs32 arn3
+kuzegi	ybe3
+kuzek	sl18
+kuzel	cs21 sk20
+kuzelna	cs13
+kuzelnicka	sk3
+kuzelnik	sk23
+kuzelny prutik	sk3
+kuzelosecka	cs13
+kuzelovy	cs13
+kuzelta	vep3
+kuzen	tr38 mbb4
+kuzeni	tr29
+kuzenim	tr31
+kuzera	dsb3
+kuzey	tr51
+kuzey adasi	tr3
+kuzey afrika	tr12
+kuzey amerika	tr12
+kuzey atlantik	tr12
+kuzey atlantik antlasmasi orgutu	tr3
+kuzey avrupa	tr12
+kuzey buz denizi	tr12
+kuzey carolina	tr12
+kuzey denizi	tr12
+kuzey irlanda	tr3
+kuzey kibris	tr3
+kuzey kore	tr12
+kuzey koreli	tr12
+kuzey kutbu	tr12
+kuzey kutup dairesi	tr12
+kuzey kuzey dogu	tr3
+kuzey makedonya	tr12
+kuzey mariana adalari	tr3
+kuzey topraklari	tr3
+kuzey vietnam	tr12
+kuzey yarimkure	tr3
+kuzey yildizi	tr3
+kuzeybati	tr23
+kuzeyde	tr29
+kuzeydeki	tr26
+kuzeyden	tr27
+kuzeydogu	tr23
+kuzeye	tr32
+kuzeyi	tr26
+kuzeyinde	tr31
+kuzeyindeki	tr28
+kuzeytaci	tr3
+kuzga	tum4
+kuzgu	crh3
+kuzgun	tr36
+kuzgun otu	tr12
+kuzguni	tr12
+kuzguni siyah	tr12
+kuzh heol	br3
+kuzhine	sq22
+kuzi	cs23 vep4 ba3
+kuzichana	qvi4
+kuzicka	cs13
+kuziga	bxg3
+kuzika	bxg3
+kuzima	sw35
+kuzimitsa	ny3
+kuzimu	sw35 wmw4
+kuzin	tr12
+kuzina	lad4
+kuzino	eo35 io4
+kuzir	uz35 lad4
+kuzira	pau4
+kuziti	bs3
+kuzka	sl12
+kuzkimdo	liv3
+kuzla	sk15
+kuzlarnca	hsb3
+kuzlo	sk28
+kuzluk	ug22
+kuznia	pl19
+kuzo	eo35 io4 liv3
+kuzov	az35 uz35 crh4
+kuztuoiston	liv3
+kuzu	tr42 es26 ja26 nl22 gag4 vep3
+kuzu disi	tr3
+kuzu karin	tr3
+kuzu mantari	tr3
+kuzu pitragi	tr3
+kuzuch	trv4
+kuzuda	lud3 vep3
+kuzugevregi	tr3
+kuzugobegi	tr3
+kuzukulagi	tr3
+kuzul	br4
+kuzulo	io4
+kuzuls	ltg3
+kuzun	arn4
+kuzund	vep3
+kuzungumza	sw35
+kuzure	ja12
+kuzureru	ja12
+kuzusu	ja12
+kuzuun ts'en	aht3
+kuzuveke	bbn4
+kuzwa	pl22
+kuzya	toi4
+kuzyn	pl41
+kuzyna	pl28
+kuzynka	pl37
+kuzza	vot4 smn3
+kuzzo	liv3
+kuzʹ	vep4
+kuzʹkumne	vep4
+kuzʹtostkumne	vep4
+kɨaraabu	lag4
+kɨaraɣas	sah4
+kɨayɨː	sah4
+pmlp	lv25
+qʷqʷc'we	fla4
+qʷqʷəʔeʔyəs	clm4
+sɬxʷəməyqsən	str4
+sɬxʷɬnat	clm4
+tsj	es24
+tsja	nl22 txg4
+tsjaad	af35 nl33 fy4
+tsjad	af35 no26 is12 nn4
+tsjagadai	no12
+tsjaikofski	af35
+tsjajkovskij	no26 is3
+tsjc	ca23
+tsjeaf	fy4
+tsjeak	fy4
+tsjech	nl26
+tsjechie	nl27 nds4 li3
+tsjechisch	nl31 li4
+tsjechische	nl39
+tsjechische republiek	nl12
+tsjechisj	li3
+tsjechje	fy4
+tsjechoslowakije	nl26
+tsjechysk	fy4
+tsjechyske republyk	fy4
+tsjef	fy3
+tsjeg	af35
+tsjeggie	af22
+tsjeggies	af35
+tsjeggiese republiek	af35
+tsjeka	no12 nn4
+tsjekkar	nn4
+tsjekker	no26
+tsjekkia	no36 nn4
+tsjekkisk	no32 nn4
+tsjekkiske	no21
+tsjekkoslovakia	no31 nn4
+tsjeljabinsk	nl28 no26
+tsjelk	fy4
+tsjema	maz4
+tsjen	fy4
+tsjerke	fy4
+tsjerke fan jezus kristus fan de hilligen fan de leste dagen	fy3
+tsjerkfaar	fy4
+tsjerkhof	fy3
+tsjerkule	fy3
+tsjerne	fy4
+tsjernihiv	nl12
+tsjernobyl	no30 nl30 nn4
+tsjetsjeen	nl26
+tsjetsjeens	nl26
+tsjetsjeense	nl31
+tsjetsjeensk	fy4
+tsjetsjenar	nn4
+tsjetsjener	no12
+tsjetsjenia	no32 nn4
+tsjetsjenie	nl19
+tsjetsjensk	no26 nn4
+tsjetsjnie	af22
+tsjettel	fy4
+tsji	txg4
+tsjij	txg4
+tsjil	fy4
+tsjin	fy4
+tsjinfoarbyld	fy4
+tsjinje	fy4
+tsjintwurdich	fy4
+tsjinval	es26
+tsjir	txg4
+tsjirk	fy4
+tsjiw	txg3
+tsjo	txg4
+tsjoch	fy4
+tsjoen	fy4
+tsjoend	fy4
+tsjoender	fy4
+tsjoenderij	fy4
+tsjoene	fy4
+tsjoengking	nl12
+tsjoenster	fy4
+tsjokfol	fy4
+tsjontanꞌ	azg4
+tsjow	txg3
+tsjow lhji	txg3
+tsjoꞌ	azg4
+tsju	txg3
+tsjuge	fy3
+tsjuktsjisk	nn4
+tsjuster	fy4
+tsjusternis	fy4
+tsjutsk	fy4
+tsjwar	txg4
+tsjwi	txg4
+tsjwiw	txg3
+tsjwow	txg3
+tsjwu	txg4
+tsjwɨ	txg4
+tsjwɨr	txg4
+tsjɨ	txg4
+tsjɨj	txg4
+tsjɨr	txg4
+twɛn	ak4
+twɛreboɔ	ak4
+vvibra	mt35
+vvicche	enm4
+vvina	mt35
+vvino	nap4
+vvitch	enm4
+vvitche	enm4
+vvizwalizza	mt22
+vvizzja	mt35
+xизаза	ce4
+ze5	yue35 hak35
+ɗine yo	muz4 suq4
+ɗinis	gwd4
+ɗinka	ha35
+ɗinkaa	ha35
+ɛ	dil4 nus4 tma4
+αχελωος	grc4
+αχερωις	grc4
+αχευω	grc4
+αχευων	grc4
+βατ	el12
+βατα	grc4
+βαταβια	el12
+βαταυια	grc4
+βατη	grc4
+βατης	el12
+βατικανο	el37
+βατικανου	el24
+βατις	grc4
+βατις ιδαια	grc4
+βατομουρια	el12
+βατομουρο	el31
+βατον	grc4
+βατος	grc4
+βατραχανθρωπος	el12
+βατραχιον	grc4
+βατραχοπεδιλο	el12
+βατραχος	el12 grc4
+βατραχοσ	el25
+βατταλογεω	grc4
+βαττολογια	grc4
+μπο	el30
+μπογια	el35
+μπογιατζης	el12
+μπογκοτα	el12
+μποεμικος	el12
+μποζα	el12
+μποζονιο	el12
+μποζονιο χιγκς	el12
+μποι	el25
+μποικοταζ	el32
+μποινγκ	el12
+μποισι	el12
+μποκ τσοι	el12
+μπολ	el39
+μπολι	el12
+μπολιγουντ	el12
+μπολικο	el26
+μπολικος	el12
+μπολονεζ	el12
+μπολονια	el35
+μπολσεβικα	el12
+μπολσεβικικος	el12
+μπολσεβικισμος	el12
+μπολσεβικος	el12
+μπολτ	el25
+μπολτον	el24
+μπολυγουντ	el12
+μπομπ	el42
+μπομπι	el27
+μπομπινα	el12
+μπον	el26
+μπονι	el25
+μπονομπο	el12
+μπονους	el12
+μπονουσ	el28
+μπονσαι	el12
+μποντ	el28
+μποντισατβα	el12
+μποξ	el36
+μποξερ	el31
+μποουλινγκ	el32
+μποπαλ	el12
+μπορα	el34
+μποραγο	el12
+μπορει	el51
+μπορεισ	el44
+μπορειτε	el44
+μπορεσα	el28
+μπορεσαμε	el25
+μπορεσαν	el30
+μπορεσε	el33
+μπορεσει	el34
+μπορεσεισ	el28
+μπορεσετε	el26
+μπορεσουμε	el31
+μπορεσουν	el29
+μπορεσω	el28
+μποριο	el12
+μπορισ	el27
+μπορνμουθ	el12
+μπορντο	el36
+μπορντω	el31
+μπορουμε	el43
+μπορουν	el44
+μπορουσα	el36
+μπορουσαμε	el34
+μπορουσαν	el39
+μπορουσατε	el28
+μπορουσε	el43
+μπορουσεσ	el31
+μπορς	el12
+μπορω	el54
+μπορω να	el12
+μποσ	el25
+μποσα	el12
+μποτ	el33
+μποτα	el33
+μποτεσ	el28
+μποτιλιαρισμα	el32
+μποτοξ	el12
+μποτσουανα	el12
+μπου	el35
+μπου χου	el12
+μπουαπα	el12
+μπουαπης	el12
+μπουβε	el12
+μπουγαδα	el34
+μπουγιοτα	el12
+μπουγκαινβιλ	el12
+μπουενος αιρες	el12
+μπουενοσ	el25
+μπουζι	el12
+μπουζουκι	el34
+μπουζουμπουρα	el12
+μπουκαλι	el43
+μπουκαλι του κρασιου	el12
+μπουκαλια	el30
+μπουκαμβιλια	el12
+μπουκετο	el34
+μπουκια	el36
+μπουκλα	el12
+μπουλ	el25
+μπουλντογκ	el30
+μπουλντοζα	el12
+μπουμ	el35
+μπουμε	el30
+μπουμερανγκ	el34
+μπουμπουκα	el12
+μπουμπουκι	el12
+μπουν	el34
+μπουνια	el36
+μπουνσεν	el12
+μπουντουαρ	el12
+μπουντρουμι	el12
+μπουργιατια	el12
+μπουργκας	el12
+μπουρδελο	el25
+μπουρδεσ	el28
+μπουρεκι	el12
+μπουρζουαζια	el12
+μπουριτο	el12
+μπουρκα	el12
+μπουρκινα φασο	el12
+μπουρμα	el12
+μπουρνουζι	el12
+μπουρουντι	el12
+μπους	el12
+μπουσ	el28
+μπουσαν	el12
+μπουταν	el12
+μπουταρη	el24
+μπουτι	el33
+μπουφαν	el40
+μπουφε	el26
+μπουφες	el12
+μπουφετζoυ	el12
+μπουφετζης	el12
+μπουφος	el12
+μπουχαρα	el12
+μπουχτισμενος	el12
+μποφορ	el28
+μποχα	el32
+μποχουμ	el12
+χιων	grc4
+еқут	tg35
+еқутистон	tg35
+еқуҭ	uby4
+ито	mhr4
+итоат	tg35
+итоат кардан	tg35
+итоаткори	tg35
+итог	ru41
+итогам	ru36
+итогах	ru26
+итоге	ru39
+итоги	ru46
+итого	ru38
+итогов	ru28
+итогом	ru26
+итолие	tg35
+итолиеви	tg35
+итолияви	tg35
+кәш	tt4
+кәшр	tk35
+кәштә	ba4
+лішаи	be35
+лішаинік	be35
+лішак	be35
+лішка	be35 rsk4
+лішне	be35
+лішні	be35
+лішніца	be35
+пеъ	tab4
+роsluсhаc	hsb4
+рюкан	bg12
+рюкзак	uk38 ru38 kk35 ky35 os4 tt4
+рюкъ	tab4
+рюкю	ru26
+рюкюсец	ru12
+рюкюска	ru12
+рюкюскии	ru12
+улшанулла ток	cv4
+хоч	uk54 mn35
+хоч не хоч	uk12
+хоча	uk55 tg35
+хоча би	uk12
+хочаб	uk26
+хоче	uk45 tkr4
+хочемо	uk37
+хочет	ru43
+хочете	uk41
+хочется	ru39
+хочеться	uk40
+хочеш	uk40
+хочешь	ru41 uk26
+хочо	sah4
+хочу	ru47 uk46
+хочуть	uk42
+хоччорхои	sah4
+цал	lez4 tab4
+цалавацца	be35
+цалаваць	be35
+цалаӷ'әа	uby4
+цалдaeр	os4
+цалевачка	be35
+цали	rsk4
+цалин	mn35
+цалин хөлс	mn35
+цалкам	be35
+цалковаи	mdf4
+цалком	rsk4
+цалосни	rsk4
+цалосно	rsk4
+цалосносц	rsk4
+цалосц	rsk4
+цалх	os4
+цаль	uk26
+цаля	be35
+цаляць	be35
+цалі	be35
+љестве	sr12
+љествица	sr12
+ћирилица	sr12
+ҡыр	ba4
+ҡырау	ba4
+ҡырағаи	ba4
+ҡырмыҫҡа	ba4
+ҡырпа	ba4
+ҡырпағаи	ba4
+ҡырпаҡ	ba4
+ҡыртыш	ba4
+ҡырым	ba4 clw4
+ҡырым татарҙары теле	ba4
+ҡырым ярымутрауы	ba4
+ҡырымтатар теле	ba4
+ҡырыныу	ba4
+ҡырыу	ba4
+ҡырыҫ	ba4
+ҡырғаяҡ	ba4
+ҡырғыс	ba4
+ҡырғыҙ	ba4
+ҡырғыҙ теле	ba4
+ҡырғыҙса	ba4
+ҡырғыҙстан	ba4
+ҡырҡ	ba4
+ҡырҡбыуын шыршы үләне	ba4
+ҡырҡыу	ba4
+ҡырҡҡыс	ba4
+ҡырһуң	ba4
+ӄаӻн	niv4
+լաճ	axm4
+בנדון	he28
+בנדיגו	lad4
+בנדיקוט	he26
+בנדר	he26
+בנדר סרי בגוואן	he12
+וצבע	he26
+זאנדאגונא	jdt4
+חשא	arc4
+חשאי	he29
+חשאית	he27
+יפת	he38
+יפתח	he33
+יפתחו	he27
+לים	he37
+מלל	hbo4
+שח	he40
+اري	ar48 fa40 ps35 ur31 ota4 fa-AF4 azb4
+اري ديكني	ota4
+اري قوشي	ota4
+اريا	fa31
+ارياف	arz4
+اريامهر	fa22
+اريان	fa34
+اريانا	fa26
+اريايي	fa40 ur21
+اريب	fa12
+اريتره	ps35 fa12 mzn4
+اريترومايسين	fa12
+اريتروميسين	ar12
+اريتريا	ar36 ur12 fa-AF4
+اريترينه	ar12
+اريثروميسين	ar12
+اريج	ar32
+اريحا	ar36 fa12
+اريد	ar40
+اريدك	ar27
+اريده	ar26
+اريديوم	ar26
+اريزونا	ar38 fa34
+اريس	fa34 ar26
+اريستوتيل	azb4
+اريستوكراسي	fa12
+اريغ	chg4
+اريق	chg4
+اريك	ar43 fa29 ota4
+اريكا	fa23
+اريكسون	fa25
+اريكه	ar33
+اريكولين	ar12
+اريلق	ota4
+اريمك	ota4
+ارين	fa28
+اريه	ar26
+اريوان	ota4
+اريوبوتريا ژاپونيكا	fa12
+اريون	ar26
+اريوں	ur24
+اريٹريا	ur12
+اريٹيريا	ur12
+اريڑہ	ush4
+اريژينال	fa12
+اريگامي	fa12
+اريہ	ur40
+اعد	ar46
+اعداء	ar34
+اعداء طبيعيون	ar12
+اعداد	ar47 fa45 ur37 sd35
+اعداد البذار	ar12
+اعداد الخمور	ar12
+اعداد الموقع	ar12
+اعداد خانہ	ur12
+اعداد طبيعي	fa12
+اعداد متعالي	fa12
+اعدادخانو	sd35
+اعدادوشمار	ur30
+اعدام	fa49 ar40 ps35 fa-AF4
+اعدام كردن	fa12
+اعدامش	fa25
+اعدام‌ها	fa22
+اعدام‌هاي	fa23
+اعدت	ar31
+اعدم	ar34
+اعده	ar27
+اعدها	ar28
+اعدي	ar26
+اوټاوا	ps35
+بيغ	ar28
+بيغ بن	ar12
+بيغ ماك	ar12
+بيغنگ	brh4
+بيغيه	mfa4
+بيغەرەز	ug35
+بيغەم	ug35
+بيغەم ۋە يەركين	ug35
+بيغەمليك	ug35
+روت	ar37 fa34 ur12 ary4 azb4
+روتا	ur28 fa12
+روتا گراويولنس	fa12
+روتاباغ	ar12
+روتاباغه	ar12
+روتاتسييە	ug35
+روتاتور	ug35
+روتانا	ar28
+روتاويروس	fa12
+روتتېردام	ug35
+روتر	fa32
+روتردام	ar29
+روتنيم	fa12
+روتنيوم	fa12
+روته	fa22
+روتو	fa25
+روتور	ug35 fa23
+روتوش	fa23
+روتون	ug35 fa23
+روتي	ur27
+روتيل	fa12
+روتين	ar37 fa24
+روتيني	ar26
+روتينيوم	ar12
+روتڤ	ajp4
+روتھ	ur22
+روتھينيم	pnb4
+روتېر	ug35
+روتے	ur32
+سكل	ur12
+صاج	ar26
+فرفاره	ary4
+فرفحين	ar12
+فرفر	ajp4
+فرفره	ar26
+فرفش	arz4
+فرفطو	aeb4
+فرفيونيان	fa12
+قير	fa40 ug35 ar32 acw4 ota4
+قير ماہي	ur12
+قير، بەل	ug35
+قيراط	ar33 ur32 fa12 arz4 acw4 mzn4
+قيراك	ota4
+قيران	ug35 ota4
+قيران چاغ	ug35
+قيران چاغلار	ug35
+قيران ۋاقيت	ug35
+قيرانيغا يەتمەك	ug35
+قيرايەت قيلماق	ug35
+قيرايەتخان	ug35
+قيرايەتخانا	ug35
+قيراچ	ota4
+قيراۋ	ug35
+قيراۋ ياپيتي	ug35
+قيراۋ يۈششۈكي	ug35
+قيراۋ چۈشۈكي	ug35
+قيراۋ گۈلي	ug35
+قيراۋدەك ياقارغان	ug35
+قيراۋسيز مەزگيل	ug35
+قيراۋسيمان نەرسيلەر	ug35
+قيراۋسيمان پاراشوك	ug35
+قيراۋليق سوغۇق سەھەر	ug35
+قيرتاق	ug35
+قيرتاو	ckb4
+قيرتماق	ug35
+قيرتيش	ug35
+قيرتيش تاختاي	ug35
+قيرعيز تيلي	ky35
+قيرعيزچا	ky35
+قيرغاق	ug35
+قيرغاق بېكيتمەك	ug35
+قيرغاق يەگيمي	ug35
+قيرغاق گۈللۈك جييەك	ug35
+قيرغاقتيكي	ug35
+قيرغاقتيكي بەلگە	ug35
+قيرغاقتيكي بەلگە چيراغ	ug35
+قيرغاقتين تېشيپ چيققان	ug35
+قيرغاقتين يايريلغان يېقيم	ug35
+قيرغاۋۇل	ug35
+قيرغاۋۇلنيڭ ياۋازي	ug35
+قيرغيز	ug35
+قيرغيز تيلي	ug35
+قيرغيز ميلليتي	ug35
+قيرغيزستان	ar33
+قيرغيزي	ar12
+قيرغيزيستان	ug35
+قيرغيزيه	ar12
+قيرغين قيلماق	ug35
+قيرغين قيليش كۈچي	ug35
+قيرغينچيليق	ug35
+قيرغينچيليق قيلماق	ug35
+قيرغينچيليق قيليشماق	ug35
+قيرغۇچ	ug35
+قيرغۇچي يايروپيلان	ug35
+قيرغۇچي ييشچي	ug35
+قيرق پۇرچاق	ug35
+قيرقي تويي قيلماق	ug35
+قيرقي ييچي	ug35
+قيرقي ييچي ۋاقتي	ug35
+قيرقي چاچ	ug35
+قيرقي چېچي	ug35
+قيرقيش	ug35
+قيرقيماق	ug35
+قيرقيپ تاشليماق	ug35
+قيرقۇم	ug35
+قيركليك	ug35
+قيرلانغيج	ota4
+قيرليق بامبۇك تاياق	ug35
+قيرليق تاش تۈۋرۈك	ug35
+قيرليق تاياق	ug35
+قيرليق تۆمۈر	ug35
+قيرليق سەندەل	ug35
+قيرليق قارا بۇغداي	ug35
+قيرليق لينييە	ug35
+قيرليق نەرسيلەر	ug35
+قيرليق ياغيچە يۇغۇچ	ug35
+قيرليق ييتيز	ug35
+قيرليق ييستيھكام	ug35
+قيرليق يېتيز	ug35
+قيرليق پۇرچاق	ug35
+قيرليماق	ug35
+قيرما كاتلېت	ug35
+قيرماق	ug35
+قيرماق، شيلماق، ياقليماق	ug35
+قيرمق	ota4
+قيرميز	avd4
+قيرميزي	azb4
+قيرميزي دنيز	azb4
+قيرميسقا	tt4
+قيرو	ug35
+قيرو زيييني	ug35
+قيرو يۈششۈكي	ug35
+قيرو چۈشمەك	ug35
+قيرو چۈشۈش	ug35
+قيروسيز مەزگيل	ug35
+قيريش ستانوكي	ug35
+قيريش ستانوكينيڭ پيچيقي	ug35
+قيريش ستاني	ug35
+قيريش كۈچي	ug35
+قيريش ييزي	ug35
+قيريش ييستانوكي	ug35
+قيريش ييستانوگي	ug35
+قيريش پيچيقي	ug35
+قيريش چۆمۈچ	ug35
+قيريشماق	ug35
+قيريق	ug35
+قيريق بوغۇم	ug35
+قيريق كۈنلۈك روزا	ug35
+قيريق ياماق كيييم	ug35
+قيريقبوغۇم	ug35
+قيريليپ تۈگيمەك	ug35
+قيريم	ug35
+قيريم يۇرۇشي	ug35
+قيريندي	ug35
+قيريندي تاختاي	ug35
+قيريپ تاشليماق	ug35
+قيريپ سيليقليماق	ug35
+قيريپ يوقيتيش	ug35
+قيريۋەتمەك	ug35
+قيرچاڭغۇ يات	ug35
+قيرچيل	ota4
+قيرچينتال	ug35
+نوي	ar36 ps35 sd35 fa34 ur20 acw4 ary4
+نوي زيلانډ	ps35
+نوي كال	ps35
+نويابر	ug35 azb4 tt4
+نويابير	ug35
+نويد	ur45 fa43
+نويدن	ur12
+نوير	fa23
+نويز	fa27
+نويزېلنډ	ps35
+نويس	fa35 ur29
+نويسان	fa28
+نويسد	fa25
+نويسم	fa25
+نويسند	fa23
+نويسنده	fa50 mzn4 fa-AF4
+نويسنده‌ي	fa22
+نويسندگان	fa34
+نويسندگي	fa30 fa-AF4
+نويسندہ	ur12
+نويسه	fa34
+نويسه جانشين	fa12
+نويسهگرداني كردن	fa12
+نويسوں	ur24
+نويسي	fa35 ur27
+نويع	ar12
+نويعات	ar26
+نويل	ar29 fa26 arz4
+نويل بابا	ota4
+نويل پدر	ota4
+نويلي	ur22
+نوين	fa47 ur22
+نويني	fa23
+نويه	ar26
+نويي	fa26
+نوييڈا	ur33
+نويں	ur31
+نويۇگات كەمپۈتي	ug35
+هگزانوييك اسيد	fa12
+هگزوكيناز	fa12
+وجز	ar26
+وجزء	ar28
+وجزر	ar27
+يدرا	ar26
+يدرس	ar33
+يدرسون	ar27
+يدرك	ar33
+يدركون	ar28
+يدري	ar32
+ڕێخستن	ckb4
+ژار	ckb4
+ژارن	ks4
+ژارو	ks4
+ژنو	fa43
+ژنوتيپها	fa12
+ژنوم	fa33
+ژنومها	fa12
+ژنوميك	fa12
+ڤرن	aeb4
+ڤرنده	apc4
+ܛܘܘܝܐ	aii4
+ܣܢ ܡܪܝܢܘ	arc4 aii4 syc4
+ܩܥܬܐ	syc4
+ސާދަ	dv4
+आँदू	bra4
+उकरणे	mr35
+चाळणे	mr35
+चाळीस	mr35 mtr4
+जुल	ne35
+जुलकरनैन	hi12
+जुलता	hi24
+जुलती	hi23
+जुलते	hi22
+जुलय	ks4 kok4
+जुला	hi21
+जुलाइ	brx4
+जुलाई	hi51 ne35 doi4 sa4
+जुलाहा	hi12
+जुलिएट	mr35
+जुली	hi22
+जुलुम	awa4
+जुलूस	hi41
+जुले	hi24
+जुलै	mr35 gom4 kok4
+जुल्फें	hi23
+जुल्म	hi26
+जुल॰	hi12
+जॉगिंग	mr35 hi12
+तञ्ज़ानिया	hi12
+तमग़ा	hi12
+तमगा	hi33
+त्मन्	sa4
+फडणवीस	hi27
+फैट	hi26
+फैटसीआ जैपोनिका	hi12
+फैटी	hi22
+वसः	new4
+सके	hi44
+सकें	hi37
+सकेंगे	hi33
+सकेगा	hi31
+सकेगी	hi27
+हाँ	hi51 ne35 brx4
+हाँकना	hi12
+हाँग काँग	mr35 hi12
+हाँगकाँग	mr35 brx4
+हाँगर	hi12
+हाँगा	ne35
+हाँगो	ne35
+हाँथ	hi26
+हाँप्स	hi12
+हाँर्मोन्स	hi12
+हाँर्स रैडिश	hi12
+हाँस	ne35
+हाँसो	ne35
+हाँसोउठ्दो	ne35
+हाँसोलाग्दो	ne35
+हाँस्नु	ne35
+আরটিভি	bn23
+এমএ	bn30
+এমএনএ	bn26
+এমএলএ	bn24
+এমএস	bn24
+গলদা	bn31
+ডুড	bn23
+ডুডল	bn23
+বওয়া	bn12
+মখমল	bn26
+হাঙর	bn32
+হাঙ্গর	bn35
+হাঙ্গামা	bn36
+হাঙ্গেরি	bn36
+হাঙ্গেরিয়ান	bn26
+হাঙ্গেরির	bn27
+হাঙ্গেরী	bpy4
+হাঙ্গেরীয়	bn27
+হাঙৰ	as4
+ਕਿਉਂ	pa35
+ਕਿਉਂਕਿ	pa35
+ਗਲਾਸ	pa35
+ਗਲਾਸਗੋ	pa35
+ਲੋਥ	pa35
+ઍફીલ ટાવર	gu35
+એમિથિસ્ટ	gu35
+દુનિયા	gu35
+દુનિયાભર	gu35
+વીર	gu35
+વીર્ય	gu35
+ଅଧୁନା	or4
+ଯିରିମିୟ ଭବିଷ୍ୟଦ୍ବକ୍ତାଙ୍କ ପୁସ୍ତକ	or4
+ଯିରିମିୟଙ୍କ ବିଳାପ	or4
+ஆங்	ta30
+ஆங் மோ கியோ	ta12
+ஆங்காங்கே	ta33
+ஆங்கில	ta52
+ஆங்கிலக்	ta29
+ஆங்கிலக் கால்வாய்	ta12
+ஆங்கிலச்	ta28
+ஆங்கிலத்திலும்	ta30
+ஆங்கிலத்தில்	ta39
+ஆங்கிலத்தை	ta27
+ஆங்கிலப்	ta33
+ஆங்கிலப்பெயர்	ta12
+ஆங்கிலம	ta12
+ஆங்கிலமும்	ta26
+ஆங்கிலம்	ta49
+ஆங்கிலேய	ta32
+ஆங்கிலேயன்	ta12
+ஆங்கிலேயர்	ta42
+ஆங்கிலேயர்கள்	ta31
+ஆங்கிலோ	ta26
+சிநேகிதன்	ta12
+சிந்தனை	ta37
+சிந்தனைகளை	ta28
+சிந்தனைகள்	ta33
+சிந்தனைக்கு	ta28
+சிந்தனைப்	ta27
+சிந்தனையாளர்	ta28
+சிந்தனையாளர்கள்	ta27
+சிந்தனையில்	ta30
+சிந்தனையை	ta28
+சிந்தாமணி	ta29
+சிந்தி	ta41
+சிந்திக்க	ta36
+சிந்திக்கவும்	ta27
+சிந்திக்கும்	ta29
+சிந்தித்து	ta33
+சிந்திய	ta27
+சிந்தியுங்கள்	ta28
+சிந்து	ta47
+சிந்து நதி	ta12
+பரத	ta28
+பரதன்	ta30
+பரதேசி	ta27
+பரத்	ta30
+வனம்	ta40
+జొత్తిల్లు	te35
+మాట	te35
+మాటకారి	te35
+మాటలమారి	te35
+మాట్లాడు	te35
+ಸ್ಲಾಟ್ ಯಂತ್ರ	kn35
+ಸ್ಲೇವ್	kn35
+ಸ್ಲೊವಾಕಿಯ	kn35
+ಸ್ಲೊವೇನಿಯ	kn35
+ಸ್ಲೋವಾಕಿಯಾ	kn35
+ಸ್ಲೋವೇಕಿಯಾ	kn35
+ಸ್ಲೋವೇನಿಯಾ	kn35
+കസറത്ത്	ml35
+കേൾക്കുക	ml35
+ഫലപ്രാപ്തി	ml35
+മെഴുകുതിരി	ml35
+മെഴുക്	ml35
+മെഴുമീൻ	ml35
+ගේබ්රියෙල්	si35
+ටීවී	si35
+තොල	si35
+තොල් ආලේපන	si35
+යන්ත්රය	si35
+හය	si35
+กาบ	th35
+กาบมะพร้าว	th35
+กาบหอยแครง	th35
+กาบอง	th35
+กาบูเวร์ดี	th35
+สัน	th35
+สันดอน	th35
+สันดาน	th35
+สันดาป	th35
+สันตะปาปา	th35
+สันตะสำนัก	th35
+สันตาลี	th35
+สันติ	th35
+สันตินิยม	th35
+สันติภาพ	th35
+สันถวไมตรี	th35
+สันทัด	th35
+สันธาน	th35
+สันนิบาต	th35
+สันนิบาตชาติ	th35
+สันนิบาตอาหรับ	th35
+สันสกฤต	th35
+สันหลัง	th35
+สันโดษ	th35
+สันโดษนิยม	th35
+เป่ย์จิง	th35
+เป่า	th35
+เป่าปาก	th35
+เป่ายิ้งฉุบ	th35
+เรอ	th35
+เรอาลโพลิทีค	th35
+เรอูนียง	th35
+เรอูว์นียง	th35
+เรอแนซ็องส์	th35
+๒	th35
+ຊຸງ	lo35
+ကညွတ်	my35
+ကညွတ်ပင်	my35
+ကညွတ်ရိုး	my35
+က္သေဲ	mnw4
+စေတနာ	my35
+စေတနာရှင်	my35
+စေတနာ့ဝန်ထမ်း	my35
+စေတီ	my35
+စေတဳ	mnw4
+ზეფირი	ka35
+ნოსა	xmf4
+ნოსერი	lzz4
+ნოსი	lzz4
+ნოსიჲარი	lzz4
+ნოსონი	lzz4
+ნოსტალგია	ka35
+ნოსტონჲაჲი	lzz4
+ჰემატიტი	ka35
+ჰემატოლოგია	ka35
+ჰემისფერო	ka35
+ჰემოგლობინი	ka35
+ჰემოლიმფა	ka35
+ჰემოფილია	ka35
+ჰემფშირი	ka35
+ቆልዓ	ti4
+በቅል	gez4
+ባኒ	ti4
+ብርስን	gez4 tig4 ti4
+ብርስኖት	gez4
+ብርስዩን	gez4
+ብርስዮን	gez4
+ታይቫኝ	am35
+አፈቅርሀለሁ	am35
+አፈቅርሻለሁ	am35
+ኳታር	am35 ti4
+ፈንጣጣ	am35
+តុច្ចភាព	km35
+សប្ដាហ៍	km35
+សប្ដាហ៍ក្រោយ	km35
+សប្ដាហ៍នេះ	km35
+សប្ដាហ៍មុន	km35
+សប្តាហៈ	km35
+សប្តាហ៍	km35
+សប្តិ	km35
+សប្តិអាក្រក់	km35
+សប្បាយ	km35
+ᠠᡤᠠ	mnc4
+ᠠᡤᠠ ᠠᡤᠠᠮᠪᡳ	mnc4
+ᠠᡤᠠ ᠮᡠᡴᡝ	mnc4
+ᠠᡤᠠᠩᡤᠠ	mnc4
+ᠠᡤᠠᠮᠪᡳ	mnc4
+ᠠᡤᠠᡩᠠ ᠮᠣᡠ	mnc4
+ᥚᥥᥖᥱ	tdd4
+ᱥᱟᱭ	sat4
+ⲙⲓⲭⲁⲏⲗ	cop4 onw4
+ⲭⲱⲣϣ	cop4
+ⲭⲱⲣⲁ	cop4
+ⲭⲱⲣⲓⲟⲛ	cop4
+ⴰⵅⵅⴰⵎ	tzm4
+んき	yoi4
+ウエア	ja29
+エナジードリンク	ja12
+エナジーバー	ja12
+オソロ	ain4
+カタカナ	ja36
+コイカ	ain4
+タージ・マハル	ja26
+ナノテクノロジー	ja12
+ニプレス	ja26
+バハマ	ja30
+フタル酸エステル	ja12
+マウォポルスカ	ja12
+㘴	yue35 hak35
+万物	ja31
+三浦	ja42
+丢	yue35 vi12
+中国	ja53 wuu35
+丸花蜂	ja12
+予て	ja26
+八角形	ja12
+円仏教	ja12
+前頭骨	ja12
+口唇裂	ja12
+同定	ja31
+嘜	yue35
+国都	ja12
+地盤	yue35
+埃菲爾鐵塔	wuu35
+夜景	ja36
+大規模	ja12
+大規模の	ja12
+大規模殺傷性武器	yue35
+妙手	ja26
+宇治	ja37
+安息香	yue35
+安息香酸	ja12
+安息香酸ナトリウム	ja12
+専売特許	ja12
+巻物	ja30
+市立	ja39
+帕賽	yue35
+帖	yue35 hak35 ja34 ko12 vi12
+志丹	yue35
+急がば回れ	ja12
+抐桮	nan35
+押し寄せる	ja30
+整傷	yue35
+文盲の	ja12
+本番環境	ja12
+歯車	ja35
+泰國灣	lzh4
+淒慘	yue35 hak35
+渊	yue35 ja12
+溶かせない	ja12
+爇	yue35
+登録商標	ja12
+確山	yue35 ja12
+級長	ja26
+腓骨	ja26
+膨張	ja36
+臻	yue35 hak35 ja26 ko12
+蚯蚓	yue35 ja26
+西夏文字	ja12
+觵	yue35
+詐取する	ja12
+話 /话	yue35
+説得力	ja12
+豆腐皮	wuu35
+貯める	ja34
+赫爾辛基	yue35
+赫爾辛福	yue35
+跲	yue35 hak35 ja12
+闬	yue35
+雪だるま	ja32
+電波探知機	ja12
+食感	ja12
+鷦	yue35 hak35
+龍蝦	yue35 wuu35
+ꀋꁧꀉꌺ	ii4
+ꌞꊿ	ii4
+ꜥrq	egy4
+ꜥrq rnpt	egy4
+ꭰꮳꮧ	chr4
+ꭶꭾꭶꮅꭽ	chr4
+ꭻꮕꭿ	chr4
+ꮑ'ꮪꮒ	chr4
+ꮧꮨᏺꭿꭿ	chr4
+ꮴꮅꭺ	chr4
+ꮵꮖꮅꮣ	chr4
+ꯍꯨꯝꯐꯨ	mni4
+ꯍꯨꯝꯐꯨꯇꯔꯥ	mni4
+ꯑꯇꯟꯕ	mni4
+교육	ko54
+레시	ko12
+말을 더듬다	ko12
+말을 타다	ko12
+무술	ko37
+무협	ko33
+미국화	ko12
+미국화하다	ko12
+바톨〮	okm4
+반석	ko30
+발화점	ko12
+부신피질	ko12
+블랙베리	ko32
+빙하학	ko12
+사전학	ko12
+수병	ko12
+스러웠	ko31
+오리너구리	ko12
+오줌보	ko12
+용골	ko12
+용산구	ko27
+음성	ko45
+이맹이	jje4
+직승기	ko12
+진시황	ko12
+팽창	ko38
+홈그라운드	ko12
+𐎕𐎎𐎚	uga4
+𐨯𐨿𐨤	pgd4
+𐨯𐨿𐨤𐨭𐨂𐨪	pgd4
+𐨯𐨿𐨤𐨯𐨂	pgd4
+𑀟𑀩𑁆𑀩𑀭	pra4
+𑣘𑣃𑣌𑣃𑣜𑣂	hoc4
+𒆃	sux4
+𗕄	txg4
+𗥁	txg4
+𘔸	txg4

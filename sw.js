@@ -10,7 +10,7 @@
 // The page asks for a check when it opens and when it comes back into view: one small file is fetched and compared, then only what changed.
 // Saved progress is not touched here.
 const BASE = new URL('./', self.location).href, LIST = 'data/files.json';
-const META = 'yunhai-marks', FILES = 'yunhai-files', DICT = 'yunhai-dict', APP = 'yunhai-copy-', BEFORE = ['yunhai-packs', 'yunhai-sound'];
+const META = 'yunhai-marks', FILES = 'yunhai-files', DICT = 'yunhai-dict', LANG = 'yunhai-lang', APP = 'yunhai-copy-', BEFORE = ['yunhai-packs', 'yunhai-sound'];
 // The worker before this one kept its copies under these names, and may still be finishing its own check while this one moves in: nothing is shared with it.
 const former = async () => { let n = 0; for (const k of await caches.keys()) if (k === 'yunhai-meta' || k.startsWith('yunhai-app-')) { n++; await caches.delete(k); } return n; };
 
@@ -116,10 +116,10 @@ const fill = () => filling ||= (async () => {
 })().finally(() => { filling = null; });
 
 // The dictionary's files carry their version in the address, so a kept one is always right and is used at once.
-async function word(req) {
-  const c = await caches.open(DICT), hit = await c.match(req.url); if (hit) return hit;
+async function word(req, at = DICT, first = '/index.json') {
+  const c = await caches.open(at), hit = await c.match(req.url); if (hit) return hit;
   busy++; let r; try { r = await fetch(req); } finally { busy--; }
-  if (r.status === 200) c.put(req.url, r.clone()).then(async () => { const u = new URL(req.url); if (u.pathname.endsWith('/index.json')) for (const k of await c.keys()) if (new URL(k.url).search !== u.search) await c.delete(k); }).catch(() => {});
+  if (r.status === 200) c.put(req.url, r.clone()).then(async () => { const u = new URL(req.url); if (u.pathname.endsWith(first)) for (const k of await c.keys()) if (new URL(k.url).search !== u.search) await c.delete(k); }).catch(() => {});
   return r;
 }
 
@@ -128,6 +128,7 @@ self.addEventListener('fetch', e => {
   if (req.method !== 'GET' || !url.startsWith(BASE)) return;
   const p = decodeURI(url.slice(BASE.length).split('?')[0]);
   if (p.startsWith('data/dict/')) return e.respondWith(word(req));
+  if (p.startsWith('data/lang/')) return e.respondWith(word(req, LANG, '/list.json'));
   e.respondWith((async () => {
     const v = await copyOf(e); if (!v) return fetch(req);
     const hit = await (await caches.open(v.name)).match(req.mode === 'navigate' ? BASE : BASE + p); if (hit) return hit;

@@ -1,0 +1,5932 @@
+asa	ms48 ro47 tl41 lv40 pt40 tr37 id36 sw35 mg35 gl35 la35 es34 en34 pl34
+asa atbilde	lv12
+asa ca	ro3
+asa cum	ro3
+asa cum faci asa ti se face	ro3
+asa delta	pt3
+asa dianteira	pt12
+asa fiantrana	mg35
+asa i	ro3
+asa i nu i asa	ro3
+asa iti trebuie	ro3
+asa numit	ro3
+asa poo	tao4
+asa sa mi ajute dumnezeu	ro3
+asa si asa	ro3
+asa z1	egy3
+asa zis	ro3
+asa:z2	egy4
+asaa	sw35 ig35 ak4 hai3
+asaa'	nv3
+asaa' yilghaali	nv3
+asaa'tsoh	nv3
+asaaki	paw4
+asaala	cku4
+asaama	akz4
+asaang	mak4
+asaas	so35
+asaasii	hai3
+asab	uz35 mg35 oj4 tpw4
+asab naadazina'igane	oj3
+asaba	eu35 crh4
+asabajani	sbp4
+asabar	ha35
+asabi	tr34
+asabike	oj4
+asabikeshi	ciw4 oj4
+asabikeshiinh	ciw4 oj4
+asabiy	uz35 crh4
+asabiye	tr12 ota4
+asabotsy	mg35
+asabuta	yo35
+asacar	es12
+asachi	ro27
+asackelen	lb3
+asad	uz35 ms32 id30 en27 lad4
+asada	es32 en27 tl12 bcl4 yog4
+asadachi	dag4
+asadar	ro36
+asadeiro	gl35
+asadero	es26
+asadha	id12 no12 hr12 lt12 ast4
+asadi	sw35
+asado	es38 gl35
+asado de tira	es12
+asadol	bcl4
+asador	es31
+asadura	es26
+asaekja	is3
+asaeteador	es12
+asaettanlegur	is3
+asaf	tr26 wo4
+asafar	rif4 shi4
+asafo	ak4
+asafu	shi4
+asaga	so35 az22
+asagi	tr37 az22 crh3
+asagi almanca	tr3
+asagi derecede olan	tr3
+asagi kuark	tr3
+asagi misir	tr3
+asagi palata	az22
+asagi saksonya	tr3
+asagi yukari	tr3
+asagida	tr35
+asagidadir	tr13
+asagidaki	tr28
+asagidan	tr14
+asagilama	tr21
+asagilamak	tr20
+asagilanmis	tr3
+asagilayici	tr23
+asagilik	tr29
+asagilik kimse	tr3
+asagilik kompleksi	tr3
+asagisi	az22
+asagiya	az22 tr21
+asagua	ch4
+asagusi	sga3
+asagwir	bej4
+asah	ms33 id23
+asahan	tl43 id24
+asahang	tl22
+asahi	ja31 en28 tl23 vi21
+asahi shimbun	de12
+asahit	se3
+asai	ja26 ms24 es3 kix3
+asai bikeyah sa'oodi	nv3
+asai bikeyah yazhi alhidadiidzooigii	nv3
+asai bizaad	nv3
+asaiberi	sw35
+asaid	sga3
+asaie	tpn3
+asaigar	oc4
+asaihnukong	kix3
+asailia	ga22
+asaimis	ga35
+asaio	eo35
+asairis	ga35
+asaisu inde	yrl3
+asaite	ch3
+asaitigh	ga22
+asaito	ja12
+asaje	gn4
+asajepyte	gn4
+asak	tl12 su4 kac3
+asaka	is20 lv12 bci4 lt3
+asakaimo	car4
+asakanir	is16
+asakhwot	kcg3
+asakmek	pot3
+asakpaa	srm3
+asakusa	de26
+asakwa	txb3
+asal	ms57 id54 tr36 uz35 ga35 tl34 gd4 grt4 jv4 msk4 sga4 rom4 sco4 vec4
+asal ada, kecil pun pada	ms12
+asal sayi	tr3
+asal stiallach	gd3
+asal usul	ms12 id3
+asala'	mak3
+asalaa	guc4
+asalak	tr33
+asalan	id23 tl12
+asalari qutisi	uz35
+asalari uyasi	uz35
+asalariados	es23
+asaldatu	eu35
+asale	yo22
+asalea	cy35 no26 tl12 nn4 fo4
+asalet	tr33
+asalha	pi3
+asali	sw35 ha35
+asalin	tl12
+asalir	es12
+asalkan	id33 ms33
+asalna	su4
+asalnya	ms35 id34
+asalt	ro40 fro4
+asalta	ro12
+asaltacunas	es26
+asaltante	es30
+asaltantes	es22
+asaltar	gl35 es33 vec4
+asaltaron	es23
+asalto	es42 gl35 vec4
+asaltos	es26
+asaltul	ro24
+asalu	pga4
+asalxo'r	uz22
+asam	id49 ms44 tl34 jv4 stw4 tsg4 crk3 xto3 txb3
+asam 2 hidroksipropanoat	su3
+asam absisat	id12
+asam alkanoat	id12
+asam aminat	su4
+asam amino	id12 jv4 su4
+asam asetat	id12
+asam asetilsalisilat	id12
+asam askorbat	id12
+asam benzoat	id12
+asam cuka	id12
+asam deoksiribonukleat	id12 su3
+asam folat	id12
+asam format	su4
+asam fosfat	id12
+asam garam	ms12
+asam hidrogen karboksilat	su3
+asam jawa	id12 ms12
+asam karboksilat	id12 su4
+asam klorida	id12
+asam konjugat	id12
+asam kuat	id12
+asam laktat	id12 su4
+asam lambung	id12
+asam lemah	id12
+asam lemak	id12
+asam maleat	id12
+asam malonat	id12
+asam manis	id12
+asam metanoat	su3
+asam nitrat	id12 jv4
+asam nukleat	id12
+asam sinamat	id12 jv4
+asam sitrat	id12
+asam sulfat	id12
+asam susu	su4
+asam urat	id12
+asama	tr29 lv12 ff4 pi4
+asamaa'u	ff4
+asamaan	wo4
+asamada	tr19
+asamalari	tr13
+asamali	tr14
+asamanviwa	hi12
+asamaq	crh3
+asamas	tzm4 shi4
+asamasi	tr17
+asamasina	tr15
+asamasinda	tr20
+asamat	ga35
+asamava	avk4
+asamaya	tr15
+asambla	ro12
+asamblare	ro25
+asamblarea	ro24
+asamble	sq35
+asamblea	es48
+asamblea mundial de la salud	es12
+asamblea nacional	es12
+asambleas	es39
+asambleas de dios	es12
+asamblei	srn4
+asambleja	lv32 lt23
+asambleja e pergjithshme e kombeve te bashkuara	sq22
+asamblejas	lv26
+asamblejos	lt15
+asame	zko3
+asameg	br4
+asamena	nap3
+asames	es13 lfn4 ast3
+asamesa	eu35
+asamesarra	eu35
+asami	en25 ms25
+asamise	zko3
+asamiya	de26
+asamkaniya	hi12
+asamsattha	pi3
+asamstina	cs3
+asamt	is46
+asamvuta	pi3
+asan	az35 ku35 tl29 tr19 rmn4 rmc4 gur4 pam4 rm4 slr4 tta4 klj3
+asan danum	pam4
+asan usen	ace3
+asan' ny apostoly	mg22
+asana	es26 pt26 de26 pl26 fi26 cs13 id12 ban4 kaw3 kho3 pi3 wbk3
+asanalaigh	ga22
+asanar	gl22
+asanarse	gl22
+asanc	xto3
+asandza	rup3
+asane	no15 dru4
+asang	tl30 sne4 bcl4 duo4 ilo4 msk4 mrw4 pam4 mvv4 bdr4
+asangal	ff4
+asanglu	kix3
+asani	pi4
+asanike	txb3
+asanla	ug35
+asanlasdirmaq	az22
+asanninneq	kl4
+asano	ms24 gl22 id22 vi22
+asanorya	tl12
+asansi	ses4
+asansor	tr28
+asansori	lzz4
+asansoru	tr14
+asanta	zdj4
+asante	sw35 en25 zza4
+asante kabisa	sw35
+asante sana	sw35
+asanti	kcn4
+asantrofie	ak4
+asantrofie anomaa	ak4
+asao	jra3 rad3
+asap	ms47 id45 en38 et35 tl32 fi31 pl28 cs27 sv25 no24 tr12 ace4 kxd4 crh4
+asap kabut	id3
+asap rokok orang lain	id12
+asapala'	mak3
+asapi suta	dak3
+asapnya	id22
+asapou	dtp4
+asaprani	hop4
+asaq	phl3 slr3
+asar	tl38 uz35 gl35 ms35 id31 es29 tr14 is10 tft4 pl3 knc3 jra3 phl3
+asara	lv35 ha35 lt20
+asara'	mak3
+asarag	shi4
+asarak	tr14
+asaram	lv16
+asaramaab	bej4
+asaran	tl23
+asaras	lv33 lt15
+asarbaidean	gd4
+asarbaidseainis	ga22
+asarbaiseain	ga22
+asarbaiseainis	ga22
+asarbaiseanach	ga22
+asaret	ug35
+asari	lv25 txb3
+asarines dujos	lt3
+asaris	lv36
+asarlai	ga22
+asarlaiocht	ga22
+asaro	yo22
+asarol	tl12
+asaron	cak4 mfy3
+asaros	lt18
+asarot	lv12
+asarsar	rif3
+asarsuyu	qu4
+asaru	lv32 lt17
+asaru gaze	lv3
+asas	ms47 id40 ug35 lt33 pt32 lv28 aqc4 poi4 nhx4
+asas larangan pauli	id12
+asasaweminan	oj4
+asase wosoɔ	ak4
+asasemfoni	ak4
+asasen	ug35
+asasepɔn	ak4
+asasetam	ak4
+asasi	ms42 sw35 id31 ro3
+asasin	ro36 ist3
+asasin in serie	ro3
+asasina	gl35 ro30 nov4
+asasina en serie	gl35
+asasinar	gl35 io4
+asasinare	ro33
+asasinare in masa	ro3
+asasinarea	ro28
+asasinasyon	ceb4
+asasinat	ro40
+asasinato	gl35
+asasini	ro24
+asasino	gl35 lad4 nov4
+asasino en serie	gl35
+asasinul	ro23
+asasiy	ug35
+asasiy jehettin	ug35
+asasiy ton	ug35
+asasnya	ms32
+asassiz gep	ug35
+asat	tt3
+asatapai	wau4
+asatare	sv13
+asatatin	tr12
+asatis	zza3
+asatiy	mez3
+asato	ig35
+asatr	pyu4
+asatu	lg4 ttj4
+asau	cjm4
+asaua	pam4
+asaun	esu4
+asav	cv4
+asavakkit	iu4 kl4
+asaventar	lad4
+asaw	srn4 tbc4
+asawa	tl54 akl4 btw4 cps4 ceb4 mbd4 ebk4 mba4 ilo4 kne4 kmk4 msk4 mbt4 pam4
+asawaan	ciw4 oj4
+asawang	tl37
+asawe	txb3
+asay	tbl4
+asayen	zza4
+asayis	tr24 az22 ku22
+asayn	ceb4
+asaynment	tl12 ceb4
+asaytliq	crh3
+asaz	es26
+asaza	ro13
+asaŋpi	lkt4
+asaŋpi gli	lkt4
+asaŋpi skumna	dak4
+asaŋpi suta	dak4 lkt4
+asaŋpi wigli	lkt4
+asaŋpibdu	dak4
+asaŋpiblu	lkt4
+asaŋpigi	lkt4
+asaː	kca4
+asaːhɨn	sah4
+fcn	da23
+iꞌi	maz4
+jil	ms23 cs16 cmg3 kaa3 xng3 nv3 tsg3
+jila	ay4 grt4 om4 mjg4
+jilaa	aa4
+jilake	ms28
+jilalkiman	vo4
+jilan	kaa3
+jiland	sr12 hr12 bs12
+jilanedal	vo3
+jilanglutshi	kix3
+jilarvat	vo4
+jilaskioman	vo3
+jilaskiomanik	vo3
+jilat	ms42 id34 vo3
+jilat memek	id12
+jilata	ay4 scn4
+jilatu	scn4
+jilava	ro28
+jilavaran	vo4
+jilavi	ro3
+jilb	so35
+jilba	om4
+jilbab	id33 ms21
+jild	uz35 fy4
+jildam	kaa3
+jilde	fy4
+jilec	cs13
+jilekanan	vo4
+jilepismat	vo4
+jilepismatul	vo3
+jileplekan	vo4
+jilescu	rup4
+jilet	tr35 az35
+jiletca	ro3
+jiletka	uz35
+jileto	io4
+jileu	mkj4
+jilevolutan	vo4
+jilgha	ug35
+jilguero	es26
+jilguero lugano	es3
+jilguero tibetano	es12
+jilhazhi	nv3
+jili	so35 knc3
+jilib	so35
+jilibiri	yii4
+jilicsan	so35
+jilid	ms40 id40
+jilie	kix3
+jilievul	vo3
+jilifavan	vo4
+jilihjek	mkj4
+jilimpilyura	vma4
+jilin	pt26 de26 id12 fi12
+jilin universitat	de3
+jilingka	vma4
+jilipwki	mkj4
+jiljino	mh4
+jiljinonoul	mh3
+jilk wani	gue3
+jilkarla	wbp4
+jill	en38 nl27 is27 ms27 id26 ro26 sk26 tr26 sl26 hu25 sv25 da25 pt24 no24
+jilli	qu4
+jillian	en31 tl25 da21
+jillʹge	sjt4
+jilm	cs26
+jilma	ce4
+jilmayish	uz35
+jilmaymoq	uz35
+jilmek	id12
+jilmungpari	gue4
+jilnuul	mh3
+jilo	rmy4
+jiloa	mkj4
+jilofab	vo3
+jilok	kek4
+jilomanalan	vo3
+jilonk	kek4
+jilosc	csb4
+jilosink	kek4
+jilovita bridlice	cs3
+jilowka	hsb3
+jilpir	xda4
+jilqi	kaa3
+jilt'o'i	nv3
+jilu	mh4
+jilubegan	vo4
+jilubeganef	vo4
+jilucil	vo4
+jilugan	vo4
+jilujukel	vo4
+jilup	vo4
+jilupal	vo4
+jilwa	kr4
+jilypirrpa	wbp4
+jɔn	bm4
+jɔnya	bm4 emk4
+jɔn³³jəi⁴³	zyg4
+jɔnɔ	gjn4
+kaŋ	abz4 ket4 ses4 lkt4 pms4 xpm4 xeg4
+kaŋ goo nda	ses4
+kaŋar ti	brk4
+kaŋbhodiya	vai4
+kaŋen	dyo4
+kaŋiqsi	ik4
+kaŋiqsingit	ik4
+kaŋiqsiŋit	ik4
+kaŋki	nmm4
+kaŋna	orh4
+kaŋnaŋki	orh4
+kaŋo	mnk4
+kaŋ² ȵaŋ³	byk4
+kaŋŋe	ff4
+kaŋŋir	smn4
+kaŋ˦˥	wuu35
+kaŋ˦˦ tɕ‘i˦˥	wuu35
+kaŋ⁵ loŋ²	eee4
+kaŋ₁	cqd4 hea4
+kaŋ₁ kəu₇	hea4
+kaŋ₂₂	pha4
+kaŋ₃₅	pnu4
+kaŋ₄	hnj4
+kaŋ₅₃	pnu4
+kaŋ₆	mmr4
+llks	lt27
+llkus	tay4
+noj	sr34 hr34 bs34 sl12 da12 mww4 yua4
+noj hmo	mww4
+noj kaaj	yua4
+noj qab nyob zoo	mww4
+noj su	mww4
+noj sus	mww3
+noja	sv27
+nojaa	fi28
+nojabr	ttt4
+nojabri	izh4 vot4
+nojabrʹa	krl4
+nojagtig	da29
+nojagtige	da15
+nojagtighed	da22
+nojagtigt	da17
+nojaktig	sv13
+nojalla	fi41
+nojapuut	fi26
+nojastuula	krl4
+nojata	fi31
+nojatuoli	fi26
+nojaukt	lv27
+nojaus arka	lt12
+nojausmas	lv28
+nojaust	lv25
+nojautua	fi26
+nojavaaka	fi12
+nojd	sv36
+nojda	sv22
+nojdar	ku35
+noje	sv30 da29 pms3
+nojedes	da9
+nojen	sv12
+nojenta	pt25
+nojento	pt39
+nojentos	pt22
+nojer	sv16
+nojeregnende	da3
+nojes	da31 sv9
+nojesfalt	sv16
+nojespark	sv17
+nojet	sv14
+nojeva barka	sr12 hr12 bs12
+noji kadobidaphowad	abe3
+nojig	sv31
+nojiltri	dlm4
+nojim	quc4
+nojkaaj	yua4
+nojo	pt39 maz4
+nojoch tuunich	yua4
+nojoo	fi26
+nojpal	nhn4
+nojpali	nch4
+nojsom	da3
+nojsomhed	da3
+nojt	sv19
+nojus	lt36
+nojuuze	bea3
+nsɛnkwaayifoɔ	ak4
+nsɛrɛ	bm4
+nv	en34 sv28
+pri	sl66 sk64 sr56 hr56 bs56 cs48 sq35 eo35 es33 en31 nl27 it26 ca26 pt24
+pri cinu	cs3
+pri gwynn	kw4
+pri la lupo rakonto, kaj la lupo renkonte	eo35
+pri nejmensim	cs3
+pri ruci	sr12 hr12 bs12
+pri to ri a	vi3
+pri tse	ruq4
+pri vsetkej ucte	sk3
+pri xti na	vi3
+pria	id58 ms38 vec4
+pria precioza	lij3
+priaclach	ga35
+priadka morusova	sk3
+priadza	sk12
+prial	sk26 ngt4
+priala	sk26
+priam	sk30
+priama	sk30
+priama rec	sk3
+priame	sk33
+priame zdanenie	sk12
+priameho	sk30
+priamej	sk29
+priamka	sk12
+priamo	sk54
+priamom	sk28
+priamou	sk27
+priamu	sk29
+priamy	sk44
+priamy marketing	sk12
+priamy uhol	sk12
+priamych	sk29
+priamym	sk32
+priania	sk27
+prianie	sk39
+prianya	id22
+priao	pt13
+priartejo	lt14
+priarteti	lt15
+priast	dlm4 sk3
+priat	sk25
+priat si	sk3
+priatel	sk33
+priatela	sk21
+priatelia	sk36
+priatelka	sk30
+priatelkou	sk15
+priatelku	sk15
+priatelky	sk18
+priatelmi	sk23
+priatelom	sk23
+priatelov	sk27
+priatelovi	sk15
+priatelska	sk14
+priatelske	sk15
+priatelsky	sk27
+priatelsky ohen	sk3
+priatelstva	sk16
+priatelstvo	sk28
+priato	nap4
+priatorio	nap4
+priauskulto	eo22
+priazen	sk15
+priaznivci	sk26
+priaznivcov	sk28
+priaznive	sk16
+priaznivec	sk12
+priaznivkyna	sk3
+priaznivo	sk26
+pribadaca	sr3 hr3 bs3
+pribadi	id54 ms29
+pribadinya	id31
+pribado	tl41 ceb4 bcl4
+pribadong	tl38
+pribadong bahin	ceb4
+pribadong parte	ceb4
+pribadong sakyanan	ceb4
+pribarvit	cs13
+pribatisasyon	tl31
+pribatizazio	eu35
+pribegit	ro12
+pribeh	sk39 cs38
+pribehem	cs15
+pribehnout	cs13
+pribehom	sk15
+pribehov	sk19
+pribehu	sk23 cs22
+pribehy	cs23 sk23
+pribek	hu3
+pribezalisce	sl19
+pribeziste	sr3 hr3 bs3
+pribeznica	sl3
+pribeznik	sl3
+pribhead	ga22
+pribhleid	ga22
+pribihat	cs13
+pribijati	hr12
+pribilegio	eu35
+pribilehiyo	tl39 ceb4
+pribilehiyong	tl22
+pribit	sk3
+pribiti	hr12
+pribjeziste	sr3 hr3 bs3
+pribliza	sl16
+priblizal	sl17
+priblizala	sl13
+priblizali	sl13
+priblizan	hr19 bs19
+priblizati	sl17
+priblizati se	sl3
+priblizavati se	hr3
+priblizek	sl12
+priblizeni	cs24
+priblizenie	sk23
+priblizevanja	sl12
+priblizevanje	sl20
+priblizi	cs15 sk12
+priblizil	cs14 sk14
+priblizit	cs27 sk18
+priblizit sa	sk3
+priblizit se	cs3
+pribliziti se	sr3 hr3 bs3
+priblizne	sk40 cs36
+priblizno	sl41 sr31 hr31 bs31
+priblizny	cs17
+priblizovanie	sk3
+priblizovat sa	sk3
+priblizovat se	cs3
+priblizuje	sl17 sk17 cs16
+priblizujejo	sl12
+pribocnik	sl3
+priboj	cs13
+pribor	sr40 hr40 bs40 sl28 sk19 cs19
+pribor za jelo	sr12 hr12 bs12
+pribor za pecanje	sr12 hr12 bs12
+pribora	izh4
+pribornik	cs13
+pribram	cs21
+pribrami	cs18
+pribrat	cs17
+pribrati	sr12 hr12 bs12
+pribrojnik	hr12
+pribude	cs12
+pribudla	sk29
+pribudli	sk31
+pribudlo	sk28
+pribudol	sk28
+pribumi	id40 ms30
+pribuzenstvi	cs14
+pribuzenstvo	sk18
+pribuzna	cs23 sk21
+pribuzne	cs16 sk12
+pribuzni	cs18 sk16
+pribuznost	cs14
+pribuzny	sk27 cs25
+pribuznych	sk19 cs17
+pribuznym	cs13 sk12
+pribuznymi	cs13 sk12
+pribyl	cs15
+pribyla	cs15
+pribylo	cs14
+pribyly	cs14
+pribytek	cs18
+pribyva	cs16
+pribyvat impf pribyt	cs3
+pric	sl15
+prica	sr38 hr38 bs38 sl34 ang4 ltg3
+pricad	rup4
+pricajo	sl19
+pricakoval	sl20
+pricakovala	sl17
+pricakovali	sl20
+pricakovana	sl15
+pricakovanj	sl13
+pricakovanja	sl17
+pricakovanje	sl22
+pricakovanju	sl13
+pricakovano	sl15
+pricakovati	sl27
+pricakuje	sl22
+pricakujejo	sl19
+pricakujem	sl18
+pricakujemo	sl19
+pricakujes	sl12
+pricakujete	sl17
+pricastie	sk3
+pricastie minule	sk3
+pricati	sr28 hr28 bs28
+pricaz	ro12
+pricce	cs15
+priccs	hu12
+priccsesnadrag	hu3
+price	en52 tl32 ms31 id29 no29 is29 ro29 hu28 da28 pt28 pl28 sl28 fr28 fi28
+price solomunove	sr3 hr3 bs3
+priceiba	ltg3
+priceigs	ltg3
+pricel	sl22
+pricela	sl22
+pricele	sl14
+priceli	sl22
+pricelo	sl18
+pricels	ang4
+pricemz	cs35
+pricenja	sl12
+pricenjati	sl3
+pricep	ro30
+pricepe	ro39
+pricepere	ro32
+pricepi	ro24
+priceput	ro39
+prices	en49 tl23
+priceska	sl21
+pricesko	sl13
+pricesti	cs13
+pricesti minule	cs3
+pricesti pritomne	cs3
+pricestovat	cs13
+pricetek	sl14
+priceti	sl20
+pricetku	sl12
+pricetny	cs13
+pricevanja	sl13
+pricevanje	sl13
+prichadza	sk27
+prichadzaju	sk24
+prichadzajuce	sk12
+prichadzajuci	sk12
+prichadzali	sk17
+prichadzam	sk15
+prichadzame	sk16
+prichadzat	sk26
+prichadzec	hsb3
+prichazeji	cs20
+prichazejici	cs13
+prichazeli	cs12
+prichazet	cs25
+prichazi	cs25
+prichazim	cs14
+prichindel	ro12
+prichod	sk30 cs29 hsb3
+prichode	sk21
+prichodem	cs17
+prichodny mesac	hsb3
+prichodny nan	hsb3
+prichodom	sk20
+prichodu	cs20 sk17
+prichozi	cs25
+prichut	sk24 cs21
+prichuti	cs14
+prichyoska	uz35
+prichytit se	cs3
+pricin	sk20 cs17
+pricina	ro29 sk28 cs27
+pricina smrti	cs3 sk3
+pricina umrti	cs3
+pricina umrtia	sk3
+pricinit	sk3
+pricinlivost	cs13
+pricinlivy	cs13
+pricinnost	cs13
+pricinou	sk23 cs20
+pricinu	sk17 cs17
+priciny	sk21 cs19
+priciny poziaru	sk3
+pricisupirfettu	scn4
+pricit	cs13
+pricitat	sk3
+prick	sv39 en36
+pricka	sv26 cs22
+prickar	sv25
+prickeln	de26
+prickelnd	de29
+pricken	sv27
+pricken over i	sv3
+prickskytt	sv28
+prickskyttegevar	sv13
+pricku	cs17
+pricky	cs14
+pricljiv	sr3 hr3 bs3
+pricna fletna	cs3
+pricne	sl22
+pricnejo	sl16
+pricny	cs15
+pricny prah	cs3
+pricny rez	cs3
+pricny tracnik	cs3
+pricobezoar	pt12
+pricocu	scn4
+pricolici	ro12
+pricom	sk32
+pricu	scn4
+priculu	scn3
+priculusu	scn4
+pricuocu	scn4
+pricuva	sr3 hr3 bs3
+pricuvati	sr3 hr3 bs3
+pricuvna kopija	sr3 hr3 bs3
+pricvrscivati	bs3
+pricvrstiti	sr3 hr3 bs3
+prid	cy35 sl32 cs19 sk15 rgn4
+prida	sl26 cs17 sk15
+pridaj	sk26
+pridajte	sk30
+pridal	sk35 cs22
+pridala	sk30 cs19
+pridali	sk32 cs18
+pridalo	sk25
+pridam	sk17 cs16
+pridame	cs16 sk14
+pridan	ht4
+pridana	sk15
+pridane	sk17 cs14
+pridani	cs14
+pridanie	sk26
+pridanim	sk17 cs13
+pridanou	cs13
+pridany	sk15
+pridaryti	lt26
+pridat	sk33 cs32
+pridate	sk13 cs13
+pridatny nerv	cs3
+pridava	cs18 sk18
+pridavaji	cs14
+pridavaju	sk15
+pridavam	cs13
+pridavat	cs14 sk13
+pridavek	cs20
+pridavne	sk17
+pridavne jmeno	cs3
+pridavne jmeno n adjektivum	cs3
+pridavne meno	sk3
+pridavnych	sk13
+pridavok	sk12
+pridchaid	sga4
+pridd	cy35
+pridd pannwr	cy35
+priddell	cy35
+pride	en45 sl43 fi39 pl36 fr33 sv32 tl30 nl29 sk29 no28 it28 da27 cs26 el25
+pride maand	af22 nl3
+pride month	es12 de12
+pridebede	pox3
+pridech	cs13
+prideda	lt26
+pridedama	lt29
+pridedamas	lt26
+pridedant	lt27
+pridej	cs16
+pridejo	sl38 lt16
+pridejte	cs19
+pridejus	lt14
+pridel	cs20
+pridelava	sl27
+pridelave	sl26
+pridelavi	sl25
+pridelavo	sl28
+pridelek	sl37
+pridelene	sk17
+pridelenec	cs13 sk12
+prideleni	cs12
+prideleny	sk14
+pridelka	sl26
+pridelke	sl26
+pridelki	sl26
+pridelkov	sl28
+pridelujejo	sl27
+pridem	la35 sl30 sk18
+pridemandi	eo35
+pridemando	eo35
+prideme	sk16
+pridemo	sl34
+priden	sl35
+pridengti	lt27
+prides	en29 sl18 sk13
+pridesiu	lt13
+prideta	sl26 lt15
+pridete	sl31 sk20
+prideti	lt27
+pridetines vertes mokestis	lt3
+pridev	sr30 hr30 bs30
+pridevek	sl12
+pridevnik	sl36
+pridi	sl26
+pridicari	scn4
+pridiga	sl34 ist3
+pridigar	sl38
+pridigati	sl3
+pridignuti	sr12 hr12 bs12
+pridite	sl28
+pridjev	sr12 hr12 bs12
+pridna	sl26
+pridni	sl27
+pridnjestrovje	sl12
+pridnjestrovlje	sr12 hr12 bs12
+pridno	sl28
+pridobi	sl33
+pridobijati	sr12 hr12 bs12
+pridobijo	sl30
+pridobil	sl36
+pridobila	sl34
+pridobili	sl33
+pridobilo	sl27
+pridobimo	sl26
+pridobis	sl12
+pridobitev	sl33
+pridobiti	sl44 sr34 hr34 bs34
+pridobitve	sl28
+pridobitvi	sl25
+pridobiva	sl30
+pridobivajo	sl30
+pridobival	sl25
+pridobivali	sl27
+pridobivanja	sl30
+pridobivanje	sl35
+pridobivanju	sl28
+pridobivati	sl34 sr12 hr12 bs12
+pridobljen	sl26
+pridobljena	sl29
+pridobljene	sl28
+pridobljeni	sl27
+pridobljenih	sl27
+pridobljeno	sl32
+pridodatak	sr12 hr12 bs12
+pridodati	hr31
+pridodavanje	sr12 hr12 bs12
+pridodavati	hr12
+pridonijeti	sr12 hr12 bs12
+pridonositi	sr12 hr12 bs12
+pridoslica	sr3 hr3 bs3
+pridrijemati	sr12 hr12 bs12
+pridruzena vyroba	sk3
+pridruzi	sl21
+pridruzijo	sl17
+pridruzil	sl23
+pridruzila	sl21
+pridruzile	sl13
+pridruzili	sl20
+pridruzilo	sl15
+pridruzite	sl19
+pridruziti	hr26 sl14
+pridruziti se	sl3
+pridrzati	sl3
+pridrzevati	sl3
+prids	ltg3
+pridte	sk20
+pridu	sk24
+pridubi	eo35
+pridurti	lt29
+priduseny	cs13
+pridwerth	cy35
+pridwerthu	cy35
+pridyidir	ceb4
+prie	lt63 fr32 kha4 lld3
+priebalsis	lt12
+priebeh	sk36
+priebehu	sk42
+priebezne	sk15
+prieblanda	lt12
+priebojny	sk3
+prieca	lv12
+priecajamies	lv18
+priecajas	lv18
+priecajies	lv14
+priecajos	lv23
+priecasimies	lv12
+priecasos	lv12
+priecaties	lv19
+priecatos	lv15
+priece	lv18
+prieces	lv15
+priechod	sk38
+priechod pre chodcov	sk12
+prieciga	lv20
+priecigas	lv13
+priecigi	lv22
+priecigs	lv33
+priecigu	lv16
+priecigus	lv20
+priecigus ziemassvetkus	lv3
+priecinok	sk3
+priecke	sk16
+priecku	sk18
+priecky	sk14
+priecna flauta	sk3
+priecne	sk14
+pried	br4
+prieda	lt16
+priedai	lt31
+priedainis	lt31
+priedais	lt26
+priedas	lt44
+priede	lv38
+priedegen	lb4
+priedeger	lb4
+priedegt	lb4
+priedeklis	lv3
+priedes	lv31
+priedo	lt27
+priedu	lt16
+prieduchy	sk30
+priedus	lt27
+priedusky	sk3
+priedusnica	sk3
+prieel	nl26
+priegalvio uzvalkalas	lt3
+priegalvis	lt12
+prieglauda	lt37
+prieglaudoje	lt26
+prieglaudos	lt26
+prieglobscio	lt16
+prieglobscio prasytoja	lt3
+prieglobscio prasytojas	lt3
+prieglobsti	lt16
+prieglobstis	lt34
+priego	nap3
+priehladny	sk22
+priehlavok	sk12
+priehrada	sk35
+priehrady	sk27
+prieiga	lt29
+prieigos	lt28
+prieigose	lt28
+prieina	lt28
+prieinama	lt29
+prieinamas	lt29
+prieinami	lt28
+prieinamos	lt26
+prieinamumas	lt32
+prieiti	lt32
+priejima	lt15
+priejimo	lt13
+priejo	lt19
+prieka	lv36
+priekalas	lt12
+priekam	lv28
+prieki	lv27 lt26
+priekiem	lv27
+priekine	lt17
+priekineje	lt13
+priekines	lt19
+priekini	lt12
+priekiniai	lt28
+priekinio	lt28
+priekinis	lt29
+priekiniu	lt15
+priekio	lt30
+priekis	lt35
+prieklep	sk12
+priekopa	sk32
+priekopnicky	sk3
+priekopnik	sk20
+prieks	lv53
+prieksa	lv41
+prieksada	lv3
+prieksas	lv12
+prieksauts	lv3
+prieksdziedzeris	lv3
+priekseja	lv18
+prieksejais	lv11
+prieksejas	lv16
+prieksejo	lv17
+prieksgala	lv18
+prieksgals	lv17
+priekslaicigi	lv13
+priekslikums	lv26
+priekslikumu	lv20
+priekslikumus	lv12
+prieksmeta	lv14
+prieksmeti	lv19
+prieksmetiem	lv16
+prieksmets	lv30
+prieksmetu	lv21
+prieksmetus	lv18
+prieksnesumi	lv14
+prieksnesums	lv13
+prieksnesumu	lv17
+prieksniek	lv13
+prieksnieka	lv21
+prieksniekam	lv13
+prieksnieks	lv22
+prieksnieku	lv18
+prieksnoteikums	lv19
+prieksp	lv3
+priekspilseta	lv25
+priekspilsetas	lv16
+prieksplana	lv12
+priekspulks	lv3
+priekspusdiena	lv3
+priekspuse	lv15
+prieksrociba	lv17
+prieksrocibas	lv20
+prieksrocibu	lv15
+prieksroka	lv25
+prieksroku	lv21
+priekssedetaja	lv35
+priekssedetajs	lv36
+priekssedetaju	lv20
+prieksstats	lv26
+prieksstatu	lv17
+prieksu	lv28
+prieksvakara	lv13
+prieksvakars	lv3
+prieksvards	lv3
+prieksvelesanu	lv20
+prieku	lv41
+priekule	lv25
+priekules	lv26 lt12
+priekulos	lv14
+priekulu	lv18
+priekyje	lt36
+prielaida	lt30
+prielaidas	lt28
+prielaidos	lt28
+prielaidu	lt14
+prielinksnis	lt12
+prieliv	sk12
+prieloh	sk12
+prieloznik stepny	sk3
+priem	nl26
+priemaisu	lt15
+prieme	lt25
+priemer	sk48
+priemere	sk34
+priemerna	sk22
+priemerne	sk31
+priemernej	sk27
+priemernou	sk27
+priemernu	sk14
+priemerny	sk30
+priemerom	sk35
+priemeru	sk31
+priemgetal	af35 nl26
+priemiestis	lt12
+priemiestyje	lt27
+priemima	lt14
+priemimas	lt16
+priemimo	lt20
+priemone	lt34
+priemonemis	lt21
+priemonems	lt14
+priemones	lt35
+priemoniu	lt25
+priemus	lt17
+priemysel	sk45
+priemysel sluzieb	sk3
+priemyselna	sk15
+priemyselna revolucia	sk3
+priemyselne	sk26
+priemyselneho	sk15
+priemyselnej	sk32
+priemyselny	sk15
+priemyselnych	sk19
+priemysle	sk34
+priemyslu	sk36
+prienai	lt28
+prienik	sk37
+prienu	lt24
+prienuose	lt27
+priepast	sk23
+priepasti	sk27
+prieplauka	lt37
+prieplaukos	lt26
+prieplav	sk12
+priepuolis	lt36
+priepust	sk12
+priepustnost	sk13
+prier	fr41 ro12 nrf4 frm4
+priera	pms4
+priere	fr30 frm4
+priere de	fr3
+prieres	fr17
+prierez	sk28
+pries	lt49 kw4 nds4
+priesa	es26 lt17 osp4
+priesaga	lt35
+priesai	lt18
+priesaika	lt35
+priesaikos	lt28
+priesais	lt34
+priesakyje	lt13
+priesakys	lt3
+priesas	lt29
+priesc	lld4
+priesdelis	lt3
+priese	lt3
+priesecnik	sk3
+priesgaisrines	lt14
+priesinasi	lt14
+priesine liauka	lt3
+priesinga	lt16
+priesingai	lt23
+priesingas	lt15
+priesingos	lt14
+priesingu	lt14
+priesingybe	lt13
+priesinimasis	lt3
+priesininka	lt15
+priesininkai	lt14
+priesininkas	lt26
+priesininko	lt14
+priesininku	lt15
+priesininkus	lt13
+priesinosi	lt15
+priesintis	lt27
+priesiskai	lt14
+priesiskumas	lt19
+prieskario	lt14
+prieskoniai	lt28
+prieskoniais	lt27
+prieskonis	lt35
+prieskoniu	lt17
+prieskum	sk44
+prieskum trhu	sk12
+prieskume	sk28
+prieskumnicka	sk3
+prieskumnik	sk19
+prieskumov	sk26
+prieskumu	sk32
+prieskumy	sk37
+prieslektuvine gynyba	lt3
+priesmokyklinio	lt20
+priesnuodis	lt18
+prieso	lt22
+priespauda	lt32
+priespaudos	lt26
+priespiet	lt3
+priespriesa	lt13
+priess	pdt4
+priessa	ext4
+priest	en43 tl26 ms22
+priesta	pdt4
+priestar	goh4
+priestarauja	lt18
+priestarauti	lt22
+priestaravimas	lt19
+priestaravimu	lt13
+priestaringai	lt14
+priestaringas	lt18
+priester	de43 nl42 af35 hrx4 gmh4
+priestera	lv26
+priesteramt	de26
+priesteres	nl27
+priesteri	lv29
+priesteriba	lv3
+priesteriem	lv25
+priesteriene	lv12
+priesterin	de29 nl12
+priesteris	lv42
+priesters	nl29
+priesterschaft	de26
+priesterschap	nl27
+priesterseminar	de27
+priestertum	de26
+priesteru	lv25
+priesterwurde	de3
+priesth	yol4
+priestor	sk50 liv3
+priestore	sk38
+priestormi	sk26
+priestorocas	sk3
+priestoroch	sk34
+priestorom	sk31
+priestorov	sk35
+priestorove	sk15
+priestorovo	sk25
+priestorovych	sk12
+priestoru	sk39
+priestory	sk36
+priests	en40 tl22
+priestupny rok	sk3
+priestupok	sk27
+priesu	lt20
+priesui	lt13
+priesus	lt17
+priesvitny	sk20
+prieta	es29
+prietaisa	lt17
+prietaisai	lt31
+prietaisas	lt42
+prietaiso	lt26
+prietaisu	lt19
+prietaisu skydelis	lt3
+prietaisus	lt28
+prietaras	lt12
+prieten	ro48
+prieten din copilarie	ro3
+prieten fals	ro12
+prieten la catarama	ro3
+prietena	ro32
+prietena din copilarie	ro3
+prietene	ro31
+prietenei	ro24
+prietenele	ro27
+prietenesc	ro12
+prieteni	ro39
+prietenia	ro30
+prietenie	ro43
+prieteniei	ro27
+prietenii	ro39
+prietenilor	ro33
+prietenoasa	ro13
+prietenos	ro40
+prietenul	ro34
+prietenul la nevoie se cunoaste	ro3
+prietenului	ro29
+priethe	nrf3
+prietka	mt35
+prieto	es38 tl22 ca22
+prietok	sk31
+prietok krvi	sk12
+prietokova rychlost	sk3
+prietoku	sk28
+prietpraat	nl26
+prietrz	sk18
+prietu	ast4
+prieur	fr25
+prieure	fr11
+prieure de sion	de3
+prievards	lv3
+prievarta	lt39
+prievartos	lt28
+prieveiksmis	lt12
+prievel	rm4
+prievidza	sk35
+prievidze	sk27
+prievidzi	sk31
+prievlus	rm4
+prievodca	sk12
+prievole	lt22
+prievoles	lt14
+prievoliu	lt15
+priewautliera	pdt4
+priewautschool	pdt4
+priez	fr24
+priezasciu	lt25
+priezasti	lt20
+priezasties	lt25
+priezastimi	lt18
+priezastis	lt37
+priezastys	lt22
+prieziura	lt20
+prieziurai	lt13
+prieziuros	lt24
+priezor	sk12
+priezu	lv19
+priezviska	sk28
+priezvisko	sk46
+priezza	nap4
+prif	cy35
+prif feridian	cy35
+prif fwyd	cy35
+prif gymal	cy35
+prif oleuadau	cy35
+prif weinidog	cy35
+prif weithredwr	cy35
+prifair	cy35
+prifarit se	cs3
+prifathrawes	cy35
+prifathro	cy35
+prifbwnc	cy35
+prifddinas	cy35
+prifet	cy35 vo4
+priffordd	cy35
+priflamp	cy35
+prifriponi	eo35
+prift	sq35
+priftescu	rup4
+prifung	wym4
+prifwynt	cy35
+prifysgol	cy35
+prighel	rm4
+prighera	scn4
+prighjo	co3
+prigi	sne4
+prigijo	lt26
+prigimti	lt17
+prigimties	lt30
+prigimtis	lt30
+prigio	co3
+prigione	it47 co4
+prigione sotterranea	it12
+prigioni	it27
+prigionia	it38
+prigioniera	it34
+prigioniera di guerra	it12
+prigioniera politica	it12
+prigionieri	it33
+prigioniero	it42
+prigioniero di coscienza	it12
+prigioniero di guerra	it12
+prigioniero politico	it12
+priglaus	egl3
+prigoana	ro17
+prigoare	ro12
+prigoda	sr31 hr31 bs31
+prigogine	fr26
+prigojine	fr12
+prigond	oc4
+prigondor	oc4
+prigonire	ro12
+prigonitor	ro12
+prigorie	ro12
+prigovarati	hr12 bs12
+prigovor	sr42 hr42 bs42
+prigrizek	sl38
+prigrizke	sl25
+prigrliti	sr12 hr12 bs12
+prigulus	rm4
+prigunier	mt22
+prigunier politiku	mt22
+prigusivac	sr3 hr3 bs3
+priha	izh4 krl4 vep4
+prihaja	sl40
+prihajajo	sl38
+prihajal	sl27
+prihajala	sl27
+prihajali	sl30
+prihajalo	sl29
+prihajam	sl26
+prihajamo	sl26
+prihajati	sl36
+prihatin	id42 ms40
+prihlaseni	cs14
+prihlasi	cs13
+prihlasil	cs17 sk17
+prihlasila	cs14 sk13
+prihlasili	cs14 sk12
+prihlasilo	sk15 cs13
+prihlasit	cs27 sk15
+prihlasit se	cs3
+prihlaska	cs16
+prihlasku	cs15 sk12
+prihlasky	cs15
+prihlaste	cs14
+prihnat	cs13
+priho	izh4
+prihod	sl44 sr39 hr39 bs39
+prihoda	sl31 cs23 sk21
+prihodek	sl35
+prihodke	sl26
+prihodki	sl27
+prihodkov	sl30
+prihodnje	sl31
+prihodnjega	sl25
+prihodnji	sl41
+prihodnjih	sl27
+prihodnjik	sl12
+prihodnost	sl49
+prihodnosti	sl38
+prihodny	cs14 sk3
+prihodom	sl32
+prihodu	sl36
+prihody	sk14 cs12
+priholes	tl12
+prihovor	sk15
+prihradka	cs13
+prihradovy	cs13
+prihradovy nosnik	cs3
+prihrani	sl30
+prihranili	sl27
+prihranite	sl26
+prihraniti	sl25
+prihranke	sl26
+prihrat	cs14
+prihravka dopredu	cs3
+prihvacati	hr12
+prihvat	hr34
+prihvatiti	sr44 hr44 bs44
+prihvatljivost	sr12 hr12 bs12
+prii	et35
+priich	jam4
+priidu	et35
+priima	lt33 fi26
+priimamas	lt26
+priimame	lt27
+priimami	lt31
+priimant	lt28
+priimas	fi12
+priimek	sl46
+priimi	fi12
+priimie	krl4
+priimka	sl27
+priimkom	sl26
+priimnu	rup4
+priims	lt32
+priimta	lt33
+priimtas	lt37
+priimti	lt49
+priimtina	lt27
+priimtinas	lt33
+priimtos	lt28
+priimtu	lt14
+priimu	lt26
+priimus	fi26
+priimusa	izh4
+priimuskeitin	fi12
+priinsu	phl3
+priis	jam4
+priister	lb4
+priit	et35
+prij	sq35
+prija	sr38 hr38 bs38
+prijal	sk35 cs21
+prijala	sk32 cs18
+prijali	sk33 cs18
+prijalo	sk27
+prijan	sr12 hr12 bs12
+prijat	sk33 cs16
+prijata	sk16 cs15
+prijatan	sr40 hr40 bs40
+prijate	sk19 cs15
+prijatelj	sr47 hr47 bs47 sl46
+prijatelja	sl35
+prijatelje	sl34
+prijateljem	sl33
+prijateljev	sl37
+prijateljevati se	sr12 hr12 bs12
+prijatelji	sl38
+prijateljica	sl40 sr39 hr39 bs39
+prijateljice	sl29
+prijateljici	sl26
+prijateljico	sl29
+prijateljih	sl25
+prijateljska zona	sr12 hr12 bs12
+prijateljske	sl26
+prijateljski	sr42 hr42 bs42 sl38
+prijateljskih	sl26
+prijateljsko	sl27
+prijateljstva	sl30
+prijateljstvo	sr43 hr43 bs43 sl42
+prijateljstvu	sl26
+prijatelju	sl30
+prijatelne	cs13
+prijatelnost	cs13
+prijatelny	cs19
+prijati	sk17 sr12 hr12 bs12
+prijatia	sk30
+prijatie	sk33
+prijatim	sk15
+prijatno	sr43 hr43 bs43
+prijato	cs12
+prijaty	sk18
+prijatych	sk14
+prijava	sr37 hr37 bs37
+prijave	sl25
+prijavi	sl28
+prijavil	sl29
+prijavila	sl28
+prijavili	sl30
+prijavite	sl26
+prijaviti	sr43 hr43 bs43 sl30
+prijaviti se	sr12
+prijavljenih	sl26
+prijavo	sl29
+prijazan	sr12 hr12 bs12
+prijazd	sk3
+prijazen	sl43
+prijazna	sl33
+prijazne	sl26
+prijaznega	sl25
+prijazni	sl33
+prijazno	sl35 sr12 hr12 bs12
+prijaznost	sl28
+prijaznosti	sl25
+prijd	cs15
+prijde	cs29
+prijdes	cs15
+prijdete	cs18
+prijdou	cs24
+prijdte	cs20
+prijdu	cs22
+prije	sr56 hr56 bs56
+prije podne	bs12
+prijeciti	hr3
+prijede	cs21
+prijedlog	sr42 hr42 bs42
+prijedlog zakona	sr12 hr12 bs12
+prijedou	cs16
+prijedte	cs13
+prijedu	cs16
+prijegled	sr12 hr12 bs12
+prijegovori	sr12 hr12 bs12
+prijekor	sr12 hr12 bs12
+prijel	sl27 cs22
+prijela	sl25 cs19
+prijelaz	sr34 hr34 bs34
+prijelazan	sr12 hr12 bs12
+prijelazni element	sr12 hr12 bs12
+prijelazni glagol	sr12 hr12 bs12
+prijelazni metal	sr12 hr12 bs12
+prijeli	sl26 cs20
+prijelo	sl25
+prijelom	sr32 hr32 bs32
+prijem	sr45 hr45 bs45 cs31 sk30
+prijem potravy	sk3
+prijemca	sk17
+prijemce	cs24
+prijemci	cs12
+prijemkyna	sk3
+prijemkyne	cs13
+prijemna	cs17 sk15
+prijemne	sk22 cs22
+prijemne prohraty	cs3
+prijemne teply	cs3
+prijemnejsi	cs14
+prijemnost	cs13
+prijemnou	cs16
+prijemnu	sk16
+prijemny	cs31 sk30
+prijenos	sr40 hr40 bs40
+prijenosnik	sr12 hr12 bs12
+prijenosno racunalo	hr3
+prijepodne	sr12 hr12 bs12
+prijepor	hr12
+prijera	scn4
+prijes	sq22
+prijese	sq22
+prijeslov	sr12 hr12 bs12
+prijestolje	sr37 hr37 bs37
+prijestolnica	sr12 hr12 bs12
+prijestolonasljednica	sr12 hr12 bs12
+prijestolonasljednik	sr12 hr12 bs12
+prijestup	sr12 hr12 bs12
+prijestupna godina	sr12 hr12 bs12
+prijet	cs29
+prijeten	sl44
+prijeti	sr39 hr39 bs39 sl33 cs33
+prijetim	cs15
+prijetiti	hr12
+prijetna	sl32
+prijetne	sl26
+prijetnega	sl26
+prijetni	sl26
+prijetnja	sr37 hr37 bs37
+prijetno	sl37
+prijetvoran	sr12 hr12 bs12
+prijevara	sr31 hr31 bs31
+prijevod	sr42 hr42 bs42
+prijevoz	sr41 hr41 bs41
+prijevoznik	sr12 hr12 bs12
+prijevremen	hr12
+prijezd	cs26
+prijezdova cesta	cs3
+prijezdu	cs20
+prijezir	sr12 hr12 bs12
+prijhon	wa4
+prijice	cs13
+prijima	sk18 cs17
+prijimac	sk24 cs21
+prijimaci	cs14
+prijimaci pohovor	cs3
+prijimacky	cs20
+prijimaji	cs13
+prijimaju	sk14
+prijimame	cs13 sk12
+prijimani	cs16
+prijimania	sk12
+prijimanie	sk15
+prijimat	cs27 sk27
+prijit	cs36
+prijit na buben	cs3
+prijit vnivec	cs3
+prijizdet	cs15
+prijizdi	cs16
+prijme	sk27 cs17
+prijmem	cs12
+prijmeme	cs14
+prijmeni	cs31
+prijmeni ispit	sr12 hr12 bs12
+prijmete	cs13
+prijmite	sk25
+prijmom	sk13
+prijmout	cs32
+prijmov	sk19
+prijmovy	cs13
+prijmovy doklad	sk3
+prijmu	cs21 sk17
+prijmy	cs21 sk18
+prijs	nl53
+prijs kwaliteitsverhouding	nl3
+prijsgeven	nl28
+prijsindex	nl26
+prijskaart	nl26
+prijskaartje	nl32
+prijslijst	nl22
+prijsopgave	nl26
+prijst	nl24
+prijsuitreiking	nl25
+prijsvraag	nl23
+prijswinnaar	nl26
+prijungimo	lt27
+prijungta	lt27
+prijungtas	lt28
+prijungti	lt43
+prijuoste	lt3
+prijzen	nl49
+prijzengeld	nl31
+prijzenswaardig	nl26
+prijzig	nl30
+prik	da37 nl35 is34 acy4
+prikaati	fi33
+prikaatikenraali	fi27
+prikaatinkenraali	fi26
+prikaatinkomentaja	fi26
+prikan	sr12 hr12 bs12
+prikaz	sr46 hr46 bs46 sl35 sk32 cs30
+prikaza	sr41 hr41 bs41 sl26
+prikazal	sl32 sk18 cs12
+prikazala	sl28
+prikazali	sl27
+prikazan	sl31
+prikazana	sl31
+prikazane	sl30
+prikazani	sl30 cs22
+prikazanie	sk19
+prikazano	sl30
+prikazany	cs13
+prikazat	cs13
+prikazati	sl39
+prikaze	sl19
+prikazejo	sl12
+prikazen	sl32
+prikazi	sl14
+prikazivati	sr34 hr34 bs34
+prikazom	sl25
+prikazov	sk14
+prikazova radka	cs3
+prikazovanja	sl26
+prikazovanje	sl27
+prikazovy radek	cs3
+prikazu	cs14 sk14
+prikazuje	sl36
+prikazujejo	sl33
+prikazy	sk18 cs17
+prikbord	nl29
+prike	sq22
+prikelti	lt28
+prikje	nl27
+prikk	no36 nn4
+prikka	fi26
+prikke	da22
+prikkel	nl32
+prikkelbaar	nl26
+prikkelbaredarmsyndroom	nl26
+prikkeldraad	nl34
+prikkeldraadversperring	nl26
+prikkelen	nl27
+prikkeling	nl26
+prikkels	nl23
+prikken	nl26 enm4
+prikken over i'en	no12
+prikken over i'et	da12
+prikker	da27 no25
+prikku	vot4
+priklad	sk34 cs34
+prikladac	cs3
+prikladan	sr34 hr34 bs34
+priklade	sk13
+prikladem	cs22
+prikladmi	sk13
+prikladno	sr36 hr36 bs36
+prikladom	sk23
+prikladov	sk15
+prikladu	cs15
+priklady	sk20 cs20
+priklausancia	lt13
+priklausancio	lt14
+priklausancios	lt16
+priklausanciu	lt18
+priklausanti	lt30
+priklausantis	lt30
+priklausantys	lt29
+priklause	lt23
+priklauso	lt45
+priklausoma	lt27
+priklausomai	lt38
+priklausomas	lt28
+priklausomi	lt26
+priklausomybe	lt19
+priklausomybes	lt18
+priklausys	lt31
+priklausyti	lt40
+priklausytu	lt13
+prikli	eo35
+priklijuoti	lt31
+priklimonade	nl26
+prikljucek	sl12
+prikljuci	sl13
+prikljucil	sl13
+prikljucili	sl13
+prikljucitev	sl15
+prikljuciti se	sl3
+prikloniti	sr12 hr12 bs12
+prikloniti se	sl12
+priklonka	cs3 sk3
+priklopnik	sl3
+prikolica	sr31 hr31 bs31 sl3
+prikolico	sl26
+prikon	cs16
+prikop	cs23
+prikopu	cs14
+prikprodukt	da12
+prikraslit	cs13
+prikriti	sl36 sr30 hr30 bs30
+prikrito	sl26
+prikrivanje	sr33 hr33 bs33
+prikrivati	hr12 bs12
+prikry	cs13
+prikryt	cs14 sk3
+prikryvat	cs13 sk3
+prikryvka	cs13
+prikryvka na postel	cs3
+prikryvky	sk13
+priks	ltg3
+prikske	lv3
+priksvuords	ltg3
+prikt	nl22
+priktwijfel	nl12
+prikukkoin	vot3
+prikwater	nl12
+prikyvnout	cs13
+prikyvnut	sk3
+prikyvovat	cs13
+pril	nl26
+prilagaja	sl26
+prilagajanja	sl27
+prilagajanje	sl28
+prilagodba	sr32 hr32 bs32
+prilagodeni	sr22 hr22 bs22
+prilagodi	sl26
+prilagodil	sl25
+prilagodili	sl27
+prilagoditev	sl29
+prilagoditi	sr38 hr38 bs38 sl28
+prilagoditve	sl28
+prilagodljiv	sr12 hr12 bs12
+prilagodljivost	sr12 hr12 bs12
+prilagodnik	hr12
+prilagojen	sl28
+prilagojena	sl28
+prilagojene	sl28
+prilagojeni	sl26
+prilagojeno	sl26
+prilahly	sk3
+prilahlych	sk13
+prilakat	cs13
+prilaku	id25
+prilanser	tl12
+prilastek	sl12
+prilastiti si	sl12
+prilaz	sr37 hr37 bs37
+prilaziti	hr12
+prilba	sk37 cs19
+prilbice	cs13
+prilbu	sk26
+prilby	sk26 cs12
+prilega	sl25
+prilehat	cs13
+prilehle	cs12
+prilehly	cs15
+prilehlych	cs12
+prilej	ro31
+prilejul	ro33
+prilepit	cs15 sk3
+prilet	cs20 sk18
+priletat	cs13
+priletel	cs12
+priletet	cs16
+prileti	cs13
+priletu	cs13
+prilezitost	sk36 cs34
+prilezitostech	cs13
+prilezitosti	sk25 cs24
+prilezitostiach	sk14
+prilezitostne	sk25 cs23
+prilezitostny	sk19 cs17
+prilicno	sr37 hr37 bs37
+prilika	sr48 hr48 bs48 sl33
+priliki	sl25
+prilipinti	lt12
+prilipti	lt12
+prilis	cs40 sk40
+prilis mnoho kucharu presoli polevku	cs3
+prilis narocny	cs3
+prilit olej do ohne	cs3
+priliv	sr34 hr34 bs34 cs24 sk22
+priliv a odliv	sk3
+prilivova vlna	cs3
+priljubiti	sr12 hr12 bs12
+priljubljen	sl45
+priljubljena	sl36
+priljubljene	sl31
+priljubljeni	sl31
+priljubljenih	sl30
+priljubljeno	sl32
+priljubljenost	sl40
+priljubljenosti	sl28
+priljubljivati	sr12 hr12 bs12
+prill	sq35
+prille	nl22
+prilli	sq35
+prillid	et35
+prillitoos	et35
+prilly	id22
+prilocaina	es3
+prilog	sr43 hr43 bs43
+priloga	sl38
+priloha	sk28 cs24
+prilohy	sk13 cs12
+priloze	cs13
+prilozit	cs19
+priloznik	cs13
+priloznost	sl39
+priloznosti	sl24
+priloznostih	sl15
+priloznostno	sl13
+prilul	vo4
+prilygsta	lt27
+prim	ro50 ca40 mt35 tr32 en29 sl27 sv27 cs26 lld4 mwl4 oc4 ang4 pms4 vo4
+prim ajutor	ro12
+prim ministru	mt35 ro12
+prim model	ro3
+prim plan	ro12
+prima	it62 nl51 ro48 pt45 cs44 sr44 hr44 bs44 es44 de42 ca40 sl38 sv37 gl35
+prima aprilis	pl12
+prima arabia	oc3
+prima base	it12
+prima cittadina	it12
+prima clasa	ro3
+prima colazione	it12
+prima di tutto	it12
+prima dona	pt3
+prima donna	fr12 it12
+prima faktorigo	eo35
+prima faktoro	eo35
+prima gherra mundiale	src4 sc4
+prima guera mondiale	vec3
+prima guerra mondiale	it12
+prima guerra mundiale	co4
+prima guerra munniali	scn4
+prima infanzia	it12
+prima iubire	ro12
+prima le signore	it12
+prima linea	it12
+prima littra a li curinzi	scn3
+prima marcia	it12
+prima ministra	it12
+prima natiune	ro3
+prima o poi	it12
+prima persona	it12
+prima pietra	it12
+prima politica	es3
+prima rec	cs3
+prima serata	it12
+prima specie	la35
+prima tercera	es12
+prima vera	la35
+prima vista	no12
+prima vista kaantaminen	fi3
+prima vista tulkkaus	fi3
+primaaprilisowy	pl26
+primaarienergia	fi13
+primaarinen	fi26
+primaarinen alkoholi	fi3
+primaarirakenne	fi12
+primaarisuus	fi12
+primaat	et35 af35 nl27
+primab'era	kek3
+primabera	an4 mwl4
+primado	es29 pt26
+primadona	cs26 id25 ms22 sk12
+primadonna	de26 it26 pl26 sv26 tr12 nn4 is3
+primaer	da23 no20 nn3
+primaere	da21 no14
+primaernaering	no13 nn3
+primaert	da25 no22
+primaervalg	da3
+primaevus	la35
+primagloramuls	vo4
+primagloravigs	vo4
+primair	nl36
+primair bos	nl12
+primaire	fr36 nl31
+primaire sector	nl12
+primaires	fr31
+primaithe	nrf4
+primal	en33 ca26
+primalac	hr12
+primalja	sr12 hr12 bs12
+primamail	mga3
+primamente	it26
+primamiti	hr12
+priman	vo4
+primanjkuje	sl28
+primar	ro49 de28 cs20 sv19
+primara	ro19 sv15 lv13 io4
+primarais	lv13
+primaras	lv12
+primare	ro32 de12
+primareasa	ro3
+primaren	de10
+primarenergie	de13
+primarer alkohol	de3
+primarfarbe	de3
+primari	ca36 ro31 it26 lv12 iba4 ia4
+primaria	es45 ca32 ro32 it31 pt27
+primariamente	it28 pt22
+primarias	es40 pt12
+primariato	it26
+primarie	it32 ro26
+primariei	ro20
+primaries	en35 ca16
+primarii	ro26
+primarilor	ro25
+primario	it41 es38 pt27
+primarios	es25 pt12
+primaris	ca21
+primarita	ro3
+primarius	la35
+primark	en26 nl21
+primarminne	sv13
+primarna	sl27 sk12
+primarne	sl28 sk21 cs19
+primarnega	sl25
+primarneho	sk13
+primarnej	sk13
+primarni	sl31 cs28
+primarni pece	cs3
+primarnih	sl26
+primarno	sl31
+primarny	sk14
+primarny sektor	sk3
+primarnym	sk13
+primaro	lv12
+primarschoul	lb3
+primarsektor	de13
+primart	sv14
+primarul	ro38
+primarului	ro29
+primarval	sv13
+primarvard	sv16
+primarwald	de13
+primary	en49 tl27 hi22 id22 ko22
+primary schuil	sco4
+primarya	tl30
+primas	la35 es30 pt28 de26 sv26 hu18
+primase	fr12
+primat	sr37 hr37 bs37 sq35 az35 uz35 tk35 sl34 ro32 ms31 fr29 ca29 de28 sv26
+primata	id34 pt29
+primatai	lt32
+primatar	is3
+primatas	pt33 lt31
+primate	gl35 en31 it29 fr26 es26 ro12 ast4
+primatelj	sr12 hr12 bs12
+primateljica	sr12 hr12 bs12
+primaten	de30 nl29
+primater	sv28 no28 da12
+primates	eu35 la35 en32 es30 fr30
+primati	sr37 hr37 bs37 it33 cs13 is3
+primatite	sgs3
+primato	it39 eo35
+primato mondiale	it12
+primatoj	eo35
+primator	sk18 cs16
+primatora	sk19 cs16
+primats	ca32 lv3
+primatu	scn4
+primaty	sk3
+primaute	fr9
+primavaira	rm4
+primavara	ro29 rom4
+primavara araba	ro3
+primavaruta	ro3
+primaver	neu4
+primavera	ca48 it47 es46 pt44 gl35 en24 ast4 co4 ia4 lad4 lfn4 osp4 scn4
+primavera arab	ca3
+primavera araba	it12
+primavera arabba	scn3
+primavera arabe	gl22 es3 pt3 ast3
+primaveral	es30
+primaverii	ro15
+primaverile	it24
+primbla	rm4
+primda	sga3
+primdacht	mga3 sga3
+prime	en48 fr44 it41 ro34 ms31 tl31 id31 ta29 de29 tr28 pt28 sl28 vi27 es27
+prime guerra mundial	ia4
+prime jeunesse	fr12
+prime meinster	sco4
+prime minister	ilo4
+prime ministro	ia4
+prime nomine	ia4
+prime time	fr12 de12 pl12
+prime velocitate	ia4
+prime vuere mondial	fur3
+primea	ro28
+primeasca	ro19
+primeau	ro27
+primecivati	sr12 hr12 bs12
+primeggiare	it27
+primeho	cs17
+primei	ro36
+primeira	pt57
+primeira dama	pt3
+primeira guerra mundial	gl35 pt12
+primeira impressao	pt3
+primeira lina	gl22
+primeira ministra	pt3
+primeira nacao	pt3
+primeira nacion	gl22
+primeira pagina	pt3
+primeira pedra	pt12
+primeira persoa	gl35
+primeira pessoa	pt12
+primeira posicion	gl22
+primeira serie	pt3
+primeiramente	pt44 gl35
+primeiramente e sobretudo	pt12
+primeiras	pt38
+primeiro	pt58 gl35
+primeiro a chegar, primeiro a ser atendido	pt12
+primeiro amor	pt12
+primeiro as damas	pt12
+primeiro cavalheiro	pt3
+primeiro de abril	pt12
+primeiro de maio	pt12
+primeiro de tudo	pt12
+primeiro ministro	gl35 pt12
+primeiro mundo	pt12
+primeiro nome	pt12
+primeiro plano	pt12
+primeiro sargento	pt3
+primeiro tempo	pt12
+primeiro tenente	pt3
+primeiros	pt40
+primeiros auxilios	gl35
+primeiros socorros	gl35 pt12
+primejaire	oc4
+primejdie	ro37
+primejdui	ro12
+primejduit	ro12
+primel	de26 cs13
+primel guerra mundial	ext4
+primele	ro43
+primelor	ro33
+primem	cs19
+primena	sr43 hr43 bs43 lt37
+primenanti	lt26
+primenantis	lt29
+primeni	ro12
+primeniti	sr37
+primenu	lt27
+primer	ca59 sl56 es56 sr50 hr50 bs50 en35 id34 fr30 tr25 hu25 pt23 nl23 tl22
+primer amor	es12
+primer de maig	ca12
+primer ministre	ca12
+primer ministro	es12
+primer ministru	ast4
+primer movil	es3
+primer mundo	es12
+primer oficial	es12
+primer oficial de cubierta	es12
+primer piso	es12
+primer plano	es12
+primer premio	es12
+primer szektor	hu12
+primer tiempo	es12
+primera	ca57 es57 sl44 is24 pt23 tl22 nl21 izh4
+primera base	ca12
+primera cambra	ca12
+primera dama	es12
+primera ensenanza	es3
+primera gerra mundial	lad4
+primera guerra mundial	es12 ca12 an4 ast4
+primera guitarra	es12
+primera linea	es3
+primera ministra	es12
+primera nacio	ca3
+primera nacion	es3
+primera oficial de cubierta	es12
+primera part	ca12
+primera parte	es12
+primera persona	es12 ca12
+primera piedra	es12
+primera plana	es12
+primera posicion	es3
+primerako	eu35
+primerament	ca37
+primeramente	es35 ast4
+primeran	eu35
+primerane	sk25
+primeras	es38
+primere	sl33
+primerek	sl38
+primeren	sl44 nl26 hr12 bs12
+primerenca	ca23
+primerene	cs13
+primereny	cs18
+primeres	ca40
+primeri	sl36 cs28
+primerice	sr12 hr12 bs12
+primerie	sk26
+primerih	sl39
+primeriti	sl12
+primerja	sl29
+primerjajo	sl26
+primerjal	sl26
+primerjali	sl29
+primerjalne	sl25
+primerjalno	sl28
+primerjamo	sl28
+primerjati	sl39
+primerjava	sl42
+primerjave	sl28
+primerjavi	sl39
+primerjavo	sl30
+primerke	sl25
+primerki	sl26
+primerkov	sl29
+primerljiv	sl26
+primerljiva	sl27
+primerljivo	sl26
+primerna	sl34
+primerne	sl32
+primernega	sl27
+primerni	sl30
+primernih	sl28
+primernik	sl3
+primerno	sl35
+primero	es54 cbk4 lad4 tzo4 war4
+primero el deber y despues el placer	es3
+primero en entrar, primero en salir	es12
+primero que nada	es12
+primerom	sl27
+primeros	es41
+primeros auxilios	es12 ast4
+primeros socorros	es12
+primerose	fr26
+primerov	sl38
+primers	ca42 en28
+primers auxilis	ca12
+primeru	sl42 ast4 ch4
+primes	fr29 en29 ca27 fro4
+primesc	ro37
+primesou	sk12
+primeste	ro28
+primesti	ro26
+primestske oblasti	sk3
+primet	cs25
+primetime	tl34 en32
+primetiti	sr39 hr39 bs39
+primeur	nl25
+primevere	fr13 fur4
+primez	sl3
+primfaktor	de12 no12
+primfaktorizacio	hu3
+primfaktoroplosning	da3
+primfaktorzerlegung	de26
+primfilar	ca12
+primhourit oko	cs3
+primi	ro50 it43
+primicia	es32 ca9
+primier	oc3
+primier ministre	oc3
+primier nacion	oc3
+primiera guerra mondiala	oc3
+primiero	it28
+primiesanina	sk3
+primigenio	es27
+primii	ro37
+primijeniti	hr36
+primijetiti	sr34 hr34 bs34
+primilor	ro27
+primim	ro33
+primind	ro31
+primine	lt17
+primins	lt26
+priminsiu	lt27
+priminti	lt44 pap3
+primir	ast4
+primire	ro33
+primirea	ro30
+primirje	sr40 hr40 bs40
+primis	it28
+primise	ro26
+primissimi	it23
+primit	ro44
+primita	ro18
+primite	ro33
+primiti	sr42 hr42 bs42 ro24
+primitibo	tl12
+primitief	nl34 vls4
+primitieve	nl25
+primitieveling	nl12
+primitif	fr35 ms30 id27 tr12
+primitifs	fr22
+primitiiva	se4
+primitiivinen	fi28
+primitiivinen juuri	fi12
+primitiu	ca34
+primitius	ca22
+primitiv	ro35 de32 da24 no22 hu16
+primitiv fuggveny	hu3
+primitiv funktion	sv12
+primitiva	ca38 es36 it35 gl35 eo35 la35 pt35 sv24 ro11 ast4
+primitivan	sr31 hr31 bs31
+primitivas	pt23
+primitive	en38 fr35 it33 da27 no26 ro25
+primitivement	fr26
+primitives	en26 fr22
+primitivi	it34
+primitivism	ro12
+primitivisme	fr26
+primitivismi	fi12
+primitivismo	es26 pt26 it26
+primitivling	de26
+primitivne	sk12
+primitivni	cs26
+primitivo	es37 it36 pt35
+primitivos	es24 pt22
+primitivt	da22 no21
+primitivum	la35
+primitivus	la35
+primitivwurzel	de12
+primitus	la35
+primjecivati	sr12 hr12 bs12
+primjer	sr48 hr48 bs48
+primjeren	sr12 hr12 bs12
+primjerice	sr40 hr40 bs40
+primjesa	sr12 hr12 bs12
+primka	cs16
+primluvit	cs13
+primmabera	sdc4
+primmaveja	lij4
+primmo	nap4
+primmone	sc4
+primmu	sc4
+primo	it58 pt45 es44 cs41 fr36 gl35 eo35 la35 ro31 en30 nl28 tl27 da26 is26
+primo amore	it12
+primo cittadino	it12
+primo gemelo	es12
+primo maggio	it12
+primo ministro	it12
+primo mobile	it12
+primo nazione	it12
+primo piano	it12
+primo politico	es3
+primo quarto	it12
+primo soccorso	it12
+primo sole	it12
+primo tercero	es12
+primocary	cs16
+primog	sr12 hr12 bs12
+primogenit	ca10
+primogenito	it35 es10
+primogenitore	it12
+primolo	eo35
+primon	vo3
+primone	sc4
+primopredajnik	sr12 hr12 bs12
+primor	es27
+primorati	hr12 bs12
+primoravati	hr12
+primordial	es37 ca36 en31 pt27 fr26 ro26
+primordiala	io4
+primordiale	fr24 it24
+primordio	es26 it26
+primordios	pt11
+primordium	la35
+primorear	es12
+primorie	es26 fr26 pt3
+primorje	sl39 de26
+primorjen aluepiiri	fi12
+primoroso	es26 pt26
+primorozec	cs13
+primorska	sl28
+primorske	sl31
+primorskem	sl32
+primorski	sl29
+primorski kraj	sr12 hr12 bs12
+primorskih	sl27
+primorskij kraj	da12
+primorsko	sl28
+primorsky	cs13 pt12
+primorsky kraj	cs3 sk3
+primos	pt30 es30
+primou	cs18
+primoz	sl20
+primoza	sl15
+primpustatu	scn4
+primrozo	io4
+prims	ca23
+primsie	sco4
+primszam	hu3
+primtal	da30 sv27 nn4
+primtala	is3
+primtall	no28 nds4
+primtalsfaktorisering	da12
+primtalstvilling	sv12
+primtenyezo	hu3
+primtipo	io4
+primtolur	is17
+primu	ast4 co4 sc4 scn4
+primu'una	twf3
+primul	ro47
+primul ajutor	ro12
+primul meridian	ro12
+primul razboi mondial	ro3
+primul venit, primul servit	ro12
+primula	it26 no26 es13 pt13 ca13 nn4
+primului	ro37
+primum	la35
+primum mobile	la35
+primum non nocere	la35
+primum ver	la35
+primus	la35 en27 de23 no22 ro12
+primus kocher	de3
+primus natio	la35
+primusbrander	nl12
+primuveara	rup3
+primuzlo	vot3
+primy	cs31
+primy kop	cs3
+primy marketing	cs3
+primy uhel	cs3
+primych	cs15
+primygtinai	lt29
+primym	cs16
+primzahl	de26
+primzahlsatz	de12
+primzahlzwilling	de12
+primzuel	lb4
+prin	ro63 cy35 dlm4 fur4 ht4 kaw3
+prin aceasta	ro12
+prin intermediul	ro12
+prin socors	fur4
+prin trimestri	fur4
+prin urmare	ro12
+prinajmensom	sk18
+prinalezi	sk21
+prinanses	ceb4
+prinasa	sl21 sk20
+prinasajo	sl16
+prinasaju	sk14
+prinasali	sk13
+prinasam	sk14
+prinasame	sk13
+prinasat	sk20
+prinasati	sl3
+prinaseji	cs15
+prinaset	cs22
+prinasi	cs23
+prinasime	cs16
+princ	sl47 sr46 hr46 bs46 sk45 cs44 sq35 csb4 dsb4 ang4 hsb3
+princ na belom konju	sr12 hr12 bs12
+princa	eo35 sk33 sl33 lv15 lt13
+princas	lt45
+prince	fr48 en47 tl33 ms33 cs32 hu31 nl31 da30 lt30 id29 vi29 ta28 pl28 it28
+prince charmant	fr12
+prince de la paix	fr12
+prince edward island	de12 pam4
+prince edward sziget	hu3
+prince edwardsoy	fo4
+prince electeur	fr3
+prince heritier	fr3
+prince imperial	fr3
+prince royal	fr12
+princeb	osp4
+princem	sl26
+princep	ca34 mt22 osp4
+princep blau	ca3
+princep encantador	ca3
+princeps	la35 ca14
+princeps elector	la35
+princeps elector imperii	la35
+princes	en37 fr30
+princesa	pt47 sl46 ca45 es45 gl35 tl28 an4 ast4 cbk4 csb4
+princesas	pt28 es25
+princese	lv44 lt30 sl28
+princeses	lv29 ca26 lt17
+princeshe	sq22
+princesi	lv27
+princeso	sl31
+princess	en45 tl33 ms32 id31 da28 fi27 no25 el24 nl24 sv24 pt24 de23 ko23 vi22
+princessa	it26 ia4
+princesse	fr45 fro4 wa4 nrf3
+princesses	en33 fr25
+princeton	en38 de32 is27 ro26 ms26 vi25 sl25 da24 pt24 id23 es23 it23 sv23 fr22
+princeton universiteti	tt3
+princeton university	de12
+princeza	sr44 hr44 bs44
+princezna	cs43 sk31
+princeznej	sk28
+princeznou	sk26 cs26
+princeznu	cs26 sk12
+princezny	cs29
+prinche	nrf4
+princhipe	nrf4
+princi	lv31
+princiar	ro12
+princier	fr29
+princierement	fr13
+princim	lv24
+princino	eo35
+princip	sv47 cs44 sr44 hr44 bs44 da41 sl40 sk32
+principa	lv31 lt18
+principa de monego	lij3
+principaa d'andora	lmo4
+principaal	nl26
+principadi	rm4
+principado	es35 gl35 pt27
+principado de andorra	es12
+principado de liechtenstein	es12
+principado de monaco	es3
+principado de sealand	es12
+principai	lt34
+principais	pt42 lt31
+principal	pt53 es52 ca52 ro51 fr48 en45 gl35 tl28 sr12 hr12 bs12 ast4 oc4 nrf3
+principal de escuela	es12
+principal pagine	ie3
+principala	ro35
+principalament	oc4
+principale	it51 ro37 fr36
+principalele	ro37
+principalelor	ro28
+principalement	fr47 nrf3
+principales	es41 fr36
+principales attractions	fr12
+principali	it40 ro28 scn4
+principalidad	es26
+principalii	ro31
+principalis	la35
+principalitas	la35
+principallement	frm4
+principalment	ca48
+principalmente	pt52 es48 it47 gl35
+principals	ca41 en35
+principalul	ro36
+principas	lt45
+principat	ca42 ro31
+principate	sq22
+principatelor	ro28
+principato	it37
+principato d'andorra	it3
+principato del liechtenstein	it12
+principato di monaco	it12
+principatul moldovei	ro12
+principatus	la35
+principau	ast3
+principaute	fr23
+principaute d'andorre	fr3
+principaute de monaco	fr3
+principaute de sealand	fr3
+principaute du liechtenstein	fr3
+principaux	fr37
+principe	fr49 it48 nl45 pt35 eo35 es33 en25 ro25 gl22 sk20 ca12 an4 cbk4 ast3
+principe azul	es3
+principe azzurro	it12
+principe azzurro sul cavallo bianco	it12
+principe consorte	es3
+principe d'exclusion de pauli	fr12
+principe d'incertitude d'heisenberg	fr12
+principe de le chatelier	fr12
+principe de paz	es3
+principe de plaisir	fr12
+principe directeur	fr12
+principe du tiers exclu	fr12
+principe eleitor	pt3
+principe elettore	it12
+principe encantado	pt3
+principe ereditario	it12
+principe herdeiro	pt3
+principe heredero	es3
+principe nutritivo	it12
+principele	ro28
+principelui	ro24
+principem	cs25
+principen	sv30
+principer	sv31
+principerna	sv24
+principes	fr35 nl31 es14 pt12
+principesa	ro28
+principesc	ca26 ro12
+principesco	gl35 es26 it26
+principessa	it44 mt22 co4
+principesse	it26
+principfast	sv28
+principi	ca50 it37 lv31 oc4
+principi actiu	ca12
+principi de le chatelier	ca12
+principi nutritivi	it12
+principia	cbk4
+principial	ro12
+principialis	la35
+principiant	ca28
+principiante	gl35 it33 es32 pt27
+principiantes	es23
+principianti	it24
+principiants	ca22
+principiar	gl35 es26 pt26 an4
+principiare	it26
+principieel	nl22
+principiellt	sv21
+principielt	da28
+principiem	lv31
+principii	ro33
+principiile	ro33
+principiilor	ro29
+principijelan	sr12 hr12 bs12
+principio	es51 it47 gl35 pt34 an4 cbk4 lad4 vec3
+principio activo	es12
+principio attivo	it12
+principio da relatividade	gl35
+principio de exclusao de pauli	pt3
+principio de indeterminacion de heisenberg	es3
+principio de le chatelier	es12
+principio di esclusione di pauli	it12
+principio di indeterminazione di heisenberg	it12
+principio di le chatelier	it3
+principios	es40 pt23
+principis	ca40
+principissa	la35
+principista	es26
+principiu	ro43 ast4
+principiul	ro35
+principiul incertitudinii al lui heisenberg	ro12
+principiului	ro29
+principium	la35
+principium tertii exclusi	la35
+principju	mt22
+principle	en43 tl22
+principles	en44 tl22
+principlos	da3
+principo	eo35 lt30
+principoch	sk13
+principom	sk16
+principov	sk18
+principper	da32
+principperne	da24
+princippet	da32
+princips	lv44
+principu	lt35 cs34 lv33 sl30 sk18
+principus	lt34 lv29
+principy	cs32 sk20
+princis	lv44
+princlando	eo35
+princo	eo35 lt30 io4
+princo elektisto	eo22
+princom	sk27
+princow	csb3
+princu	sl27 lt26
+prind	sq35 ro31
+prinda	ro19
+prinde	ro45
+prinde cu mata in sac	ro3
+prinde feu	wa4
+prinde si pinsion	wa4
+prindem	ro25
+prinder	cy35
+prindere	ro25
+prinderea	ro27
+prindis	fur4
+prindu	rup4
+prinejhorsim	cs14
+prinejlepsim	cs16
+prinejmensim	cs29
+prinese	sl34 cs20
+prinesejo	sl28
+prinesel	sl35
+prinesete	sl27
+prinesie	sk34
+prinesieme	sk25
+prinesite	sl26
+prinesl	cs22
+prinesla	sl35 cs20
+prinesle	sl27
+prinesli	sl33 cs16
+prineslo	sl32 cs16
+prinesly	cs14
+prinesou	cs15
+prinest	cs30
+prinest vysledky	cs3
+prineste	sk25
+prinesti	sl37
+prinesu	sk15
+prinfwyn	cy35
+pring	grt4 jv4
+pringa	es26
+pringado	es26
+pringapie	es3
+pringar	es26
+pringiu	sc4
+pringj	sq35
+pringjeri	sq22
+pringjeria	sq22
+pringle	en29 es26 fr26 pt26 de26 nl26 fi26
+pringles	de26 en26 hu12
+pringnam	grt4
+pringor	es12
+pringote	es12
+pringsewu	id26
+pringue	es26
+priniesla	sk34
+priniesli	sk34
+prinieslo	sk31
+priniesol	sk35
+priniest	sk34
+prinjesc	hsb3
+prinmiye	lou3
+prinnsa	mga4
+prinos	cs29 sk21
+prinosem	cs15
+prinosenje zrtve	sr3 hr3 bs3
+prinosny	cs15
+prinosom	sk15
+prinosyc	hsb3
+prins	ro48 nl46 is45 da45 sv43 no42 af35 nn4 pdt4 fy4 br3
+prins charmig	sv12
+prins edward eiland	af22 nl3
+prins edwardeiland	nl12
+prins gemaal	nl3
+prins op het witte paard	nl12
+prins pa den hvide hest	da3
+prinsa	ro16 tl12 se4 nov4
+prinsaght	gv4
+prinsdom	nl26
+prinsdom van liechtenstein	af35
+prinse	ro27 gv4
+prinselezh andorra	br3
+prinselezh liechtenstein	br3
+prinselijk	nl26
+prinsen	no30 da30 sv27 nl24
+prinsen pa den hvide hest	da3
+prinsens	da22
+prinsep	dlm4
+prinser	da22
+prinses	nl45 af35
+prinsesa	tl46 ceb4
+prinsesang	tl25
+prinsessa	fi44 is43 sv38 uz35 fo4
+prinsessa ruusunen	fi12
+prinsessan	sv30 is27
+prinsesse	da45 no43 nn4 fy4
+prinsessen	da28 no27 nl22
+prinsesser	da23 no22
+prinsessor	sv22
+prinsessu	is29
+prinsessunni	is24
+prinsez	br3
+prinsgemal	sv13 da12
+prinsi	ro18
+prinsihppa	se4
+prinsiippi	fi26
+prinsinn	is31
+prinsinum	is24
+prinsip	ms50 id48 az35 uz35 tk35 vo4
+prinsipa ed monaco	pms3
+prinsipaal	af35
+prinsipal	tl33 ceb4
+prinsipale	vec4
+prinsipalmente	lad4
+prinsipe	tl44 ceb4
+prinsipe ng kapayapaan	tl12
+prinsipe sa pakigdait	ceb4
+prinsipeng	tl23
+prinsipiell	no23 nn4
+prinsipielle	no21
+prinsipielt	no23
+prinsipnya	id26 ms24
+prinsipp	no40 is12 nn4 fo4
+prinsippene	no28
+prinsipper	no33
+prinsippet	no34
+prinsipplaus	nn4
+prinsipplos	no13
+prinsipprogram	nn4
+prinsipyo	tl36
+prinsipyong	tl28
+prinsjesdag	nl21
+prinso	nov4
+prinsoil	gv4
+prinssa	smn3
+prinssi	fi45
+prinssi edwardin saari	fi12
+prinssillinen	fi12
+prinssin	fi26
+prinssipuoliso	fi12
+prinsur	fo4
+print	en45 pt37 tl31 id30 ro30 da30 ms29 de28 nl28 ta28 el27 cs26 sk26 hu26
+print mostenitor	ro3
+printa	sw35 ceb4
+printanier	fr28
+printans	fro4
+printe	da12 rup4
+printeir	ga22
+printem	lou4
+printempa	eo35
+printempe	nov4
+printempo	eo35 io4
+printemps	fr46
+printemps arabe	fr12
+printemps arabi	oc4
+printen	nl36
+printer	en39 id38 da36 nl35 et35 sq35 az35 uz35 tk35 tl26 ms22 sr12 hr12 bs12
+printeri	lv25
+printeris	lv32 lt12
+printers	en36 nl22
+printesa	ro31
+printese	ro11
+printesei	ro13
+printeu	nrf4
+printi	rup4
+printilo	eo35
+printing	en43 ms27 id26 tl25 vi20
+printio	cy35
+printplaat	nl27
+printplade	da12
+printr	ro42
+printre	ro55
+prints	en41 et35
+prints edwardi saar	et35
+printsess	et35
+printsi	izh4
+printsiip	et35
+printsip	liv4
+printsu	rup4
+printsy	mg35
+printteri	fi26
+printtimedia	fi26
+printul	ro24
+printului	ro15
+printze	eu35
+printze xarmant	eu35
+printzesa	eu35
+printzipal	eu35
+printzipio	eu35
+prinuda	sr12 hr12 bs12
+prinutenie	sk3
+prinuti	sk12
+prinutil	sk17
+prinutila	sk13
+prinutili	sk15
+prinutilo	sk13
+prinutit	sk24 cs21
+prinz	de44 dlm4 hrx4
+prinz eduard insel	de3
+prinzator de vise	ro3
+prinzen	de30
+prinzessbohne	de12
+prinzessin	de43 hrx4 lb4
+prinzessinnen	de23
+prinzgemahl	de26
+prinzi	ro27
+prinzi da paraula	rm4
+prinzip	de46 lld4 lb4
+prinzipadi	rm4
+prinzipal	de26
+prinzipi	rgn4 rm4
+prinzipiell	de40
+prinzipien	de30
+prinzipienfestigkeit	de26
+prinzipienreiter	de26
+prinzlich	de12
+prinzsipato de monaco	vec3
+prinzu	sc4
+prio	sv26 ca13
+priob	gd4
+priobadh	gd4
+priobhaideach	ga22 gd3
+priobhaideachas	ga22
+prioc	ga35
+priod	cy35
+priodas	cy35
+priodas glec	cy35
+priodas orfod	cy35
+priodfab	cy35
+priodfeibion	cy35
+priodferch	cy35
+priodi	cy35
+priodol	cy35
+priodoldeb	cy35
+priodolder	cy35
+priodoledd	cy35
+priodoli	cy35
+priogosu	sc3
+priok	id28 ms22
+priokus	sl12
+priomh	ga22 gd3
+priomh aire	ga22
+priomh aireamh	gd3
+priomh am	ga22
+priomh am sceidil	ga22
+priomh aros	gd3
+priomh bhaile	gd3
+priomh bhreitheamh	ga22
+priomh dhuilleag	gd3
+priomh eaglais	gd3
+priomh sholas	gd3
+priomhabhar	ga22
+priomhaid	gd3
+priomhair	gd3
+priomhbhaile contae	ga22
+priomhchara	ga22
+priomhchathair	ga22
+priomhchlasal	ga22
+priomhchuram	ga22
+priomhlongfort	ga22
+priomhoide	ga22
+priomhoifig	ga22
+priomhoifigeach oibriuchain	ga22
+priomhscannan	ga22
+priomhsheicheamh	ga22
+priomhshraid	ga22
+priomhshrutha	ga22
+priompallan	ga22
+prion	az35 es26 fr26 de26 pl26 en25 ga22 pt13 id12 ms12 ro12
+prione	it26
+prioni	fi26
+prionnsa	gd4
+prionnsabal	gd4
+priono	eo35
+prions	fr25
+prionsa	ga35
+prionsabal	ga35
+prionsacht	ga35
+prionsacht andora	ga22
+prionsuil	ga22
+prionuti	sl12
+priopcenje	hr12
+prior	en48 la35 ms27 pt23 de23 es23 tl22 da22 ca22 no21
+priorat	ca31
+prioratus	la35
+priore	it24
+priori	fr31 it29 en28 fi26 ca26 es25 pt22
+prioridad	es43 tl22
+prioridade	pt44 gl35
+prioridades	pt41 es30
+priorinen	fi12
+priorita	sk37 cs36 it31 mt22
+prioritaire	fr37
+prioritaires	fr25
+prioritari	ca28
+prioritario	es24 pt20
+prioritaris	ca23
+prioritas	id43 ms24
+prioritat	ca44 de27 oc4
+prioritate	ro40 lv28
+prioritatea	ro28
+prioritatem	lv14
+prioritaten	de14
+prioritates	lv19
+prioritati	lv12
+prioritatile	ro11
+prioritato	eo35
+prioritats	ca31
+priorite	fr31
+prioriteet	et35
+prioriteetti	fi33
+prioritehta	se4
+prioriteit	nl41
+prioriteiten	nl28
+prioritera	sv31
+prioriterad sittplats	sv12
+prioriterade	sv23
+prioriterar	sv30
+prioriteras	sv27
+prioriterat	sv24
+prioritere	no32 da29
+prioriterer	no30 da29
+prioriteres	no27
+prioriteret	da28
+prioritering	sv35 no28
+prioriteringar	sv28
+prioriteringene	no22
+prioriteringer	no27
+prioritert	no28
+prioriterte	no23
+priorites	fr17
+prioritet	sr42 hr42 bs42 no40 sv39 da39 sq35 az35 uz35 nn4
+prioriteta	sl28
+prioritetas	lt37
+prioriteter	da24
+priorities	en41 tl24
+prioritou	sk29 cs28
+priority	en44 tl32 cs30 sk28
+prioritza	ca21
+prioritzar	ca25
+priorizar	pt24 es22
+priorytet	pl37
+priorytetem	pl30
+priorytety	pl28
+prios	ga35 gv4
+priosan	gd3
+priosanach	gd3
+priosanach chogaidh	gd3
+priosanach cogais	gd3
+priosma	ga35
+priosun	ga22
+priosunach	ga22
+priosunacht	ga22
+priosunu	ga22
+prip	sk20
+pripa	ro3
+pripad	cs37 sk36
+pripad pouziti	cs3
+pripada	sl37 cs23 sk19
+pripadaji	cs13
+pripadajo	sl32
+pripadajoce	sl12
+pripadal	sl27 cs13
+pripadala	sl27 cs14
+pripadalo	sl25 sk25 cs14
+pripadam	cs17
+pripadat	cs16
+pripadati	sr33 hr33 bs33 sl12
+pripade	cs32 sk31
+pripadech	cs25
+pripadel	sl25
+pripadem	cs16
+pripadla	sl26
+pripadlo	sl26
+pripadna	cs15
+pripadne	sk28 cs26
+pripadneho	cs12
+pripadnik	sr43 hr43 bs43 sl26
+pripadnike	sl26
+pripadniki	sl33
+pripadnikov	sl31
+pripadnost	sr39 hr39 bs39 sl30
+pripadnosti	sl30
+pripadnou	cs14
+pripadny	cs15 sk12
+pripadnych	cs14
+pripadnym	cs12
+pripadoch	sk25
+pripadom	sk16
+pripadov	sk22
+pripadova studie	cs3
+pripadove studie	sk3
+pripadu	cs23 sk20
+pripady	cs22 sk20
+pripai	jbo4
+pripaja	sk16
+pripajaju	sk12
+pripajat sa	sk3
+pripajati	sr12 hr12 bs12
+priparoli	eo35
+pripasti	sr34 hr34 bs34
+pripazinima	lt18
+pripazinimas	lt17
+pripazinimo	lt22
+pripazino	lt24
+pripazinta	lt20
+pripazintas	lt22
+pripazinti	lt24
+pripazinti kaltu	lt3
+pripazintos	lt14
+pripazintu	lt15
+pripazista	lt18
+pripazistama	lt15
+pripazistamas	lt15
+pripaziti	sr12 hr12 bs12
+pripeljal	sl34
+pripeljala	sl33
+pripeljale	sl27
+pripeljali	sl33
+pripeljalo	sl32
+pripeljati	sl29
+pripelje	sl34
+pripeljejo	sl28
+pripeljemo	sl26
+pripeljete	sl26
+pripensema	eo35
+pripensi	eo35
+pripete	lt3
+pripeti	sl26
+pripetiti se	sl12
+pripev	sr12 hr12 bs12
+pripevnene	sk13
+pripevnit	cs16
+pripi	ro12
+pripiat	fr26 es13 pt12
+pripildyti	lt26
+pripinacek	cs13
+pripinacik	sk3
+pripis	cs13
+pripisal	sk16
+pripisali	sl26
+pripisat	sk12
+pripisati	sl29
+pripisemo	sl13
+pripisovat	cs13
+pripisuje	sl27 sk27
+pripisujejo	sl29
+pripisuju	sk12
+pripit	ro12
+pripitek	cs18
+pripitok	sk18
+pripitomiti	sr12 hr12 bs12
+pripjat	cs13
+pripjaty	hu12
+pripjev	sr12 hr12 bs12
+priplatek	cs12
+priplatky	sk3
+priplori	eo35
+pripodobnit	cs13
+pripojen	cs14
+pripojena	sk15
+pripojene	sk18
+pripojeni	cs22 sk15
+pripojenia	sk28
+pripojenie	sk34
+pripojenim	sk15 cs12
+pripojeny	cs19 sk17
+pripoji	cs16 sk13
+pripojil	sk28 cs16
+pripojila	cs13
+pripojili	sk27 cs13
+pripojit	sk29 cs29
+pripojit sa	sk3
+pripojit se	cs3
+pripojiti	sr12 hr12 bs12
+pripojovat se	cs3
+pripojte	sk26 cs13
+pripojuje	cs12
+pripombe	sl25
+pripomene	cs15
+pripomenme	cs12
+pripomenout	cs29
+pripomenul	sk28
+pripomenula	sk26
+pripomenut	sk29
+pripomenuti	cs13 sr12 hr12 bs12
+pripomienka	sk35
+pripomienky	sk25
+pripomina	cs24 sk23
+pripominac	cs3
+pripominaji	cs17
+pripominajici	cs16
+pripominaju	sk17
+pripominajuce	sk13
+pripominajuci	sk22
+pripominal	sk13 cs12
+pripominam	cs14 sk13
+pripominat	cs28 sk27
+pripominka	cs22
+pripominky	cs15
+pripomnel	cs17
+pripomnil	sl25
+pripomocek	sl16
+pripomocke	sl14
+pripomocki	sl16
+pripomockov	sl15
+pripomogel	sl29
+pripomogla	sl30
+pripomogle	sl25
+pripomogli	sl27
+pripomoglo	sl29
+pripomore	sl29
+pripomorejo	sl27
+pripona	cs13 sl12 sk3
+pripona souboru	cs3
+pripor	sl27 ro12
+priporoca	sl18
+priporocajo	sl15
+priporocam	sl18
+priporocati	sl3
+priporocil	sl16
+priporocila	sl16
+priporocilo	sl25
+priporociti	sl3
+priporocljivo	sl16
+priporu	sl27
+pripoustet	cs13
+pripousti	cs14
+pripoutani	cs13
+pripoutat	cs16
+pripoved	sl42
+pripovedac	sr18 hr18 bs18
+pripovedacica	sr3 hr3 bs3
+pripovedanje	sr12 hr12 bs12
+pripovedati	sr12 hr12 bs12
+pripovedi	sl32
+pripovediti	sr12 hr12 bs12
+pripovedoval	sl27
+pripovedovala	sl25
+pripovedovalec	sl35
+pripovedovalka	sl12
+pripovedovanju	sl26
+pripoveduje	sl34
+pripovedujejo	sl26
+pripovest	sr12 hr12 bs12
+pripovetka	sr31 hr31 bs31
+pripovijedanje	sr12 hr12 bs12
+pripovijedati	sr12 hr12 bs12
+pripovijest	sr12 hr12 bs12
+pripovijetka	sr12 hr12 bs12
+pripovjedac	sr3 hr3 bs3
+pripovjedacica	sr3 hr3 bs3
+pripovjediti	sr12 hr12 bs12
+pripowedar	hsb3
+pripowedarka	hsb3
+pripowedzer	hsb3
+pripowedzerka	hsb3
+priprask	lt12
+priprasti	lt29
+priprav	sl27 sk16 cs14
+priprava	sl43 cs32 sk31 sr12 hr12 bs12
+priprava stanovista	sk3
+pripravah	sl27
+pripravami	sl26
+priprave	sl33 cs21 sk21
+pripravek	cs12
+pripraven	cs22
+pripravena	sk22 cs21
+pripravene	sk24 cs19
+pripravenej	cs14
+pripraveni	sk21 cs20
+pripraveno	cs20
+pripravenost	cs21
+pripravenou	cs13
+pripravenu	sk13
+pripraveny	sk35 cs19
+pripravenych	sk12 cs12
+pripravi	sl39 cs17 sk15
+pripravijo	sl27
+pripravil	sl36 sk34 cs20
+pripravila	sl35 sk31 cs18
+pripravili	sl32 sk31 cs19
+pripravilo	cs12
+pripravim	sl27
+pripravime	sk13 cs12
+pripravimo	sl30
+pripravit	sk36 cs33
+pripravit sa	sk3
+pripravit se	cs3
+pripravit se, pozor, ted	cs3
+pripravite	sl34
+pripraviti	sl45 sr12 hr12 bs12
+pripravki	sl27
+pripravkov	sl26
+pripravku	cs13
+pripravky	sk16 cs15
+pripravlja	sl34
+pripravljajo	sl30
+pripravljal	sl29
+pripravljala	sl27
+pripravljali	sl27
+pripravljam	sl26
+pripravljamo	sl28
+pripravljati	sl39 sr12 hr12 bs12
+pripravljen	sl48
+pripravljena	sl36
+pripravljene	sl31
+pripravljeni	sl39
+pripravljenih	sl25
+pripravljeno	sl33
+pripravljenost	sl29
+pripravljenosti	sl31
+pripravne	cs14 sk14
+pripravnem	cs12
+pripravnik	sl26
+pripravnistvo	sl21
+pripravny	cs22
+pripravo	sl34
+pripravou	cs16 sk15
+pripravoval	sk28 cs16
+pripravovala	sk26 cs13
+pripravovali	sk28 cs14
+pripravovane	cs14 sk12
+pripravovany	sk12
+pripravovat	sk27 cs18
+pripravovat sa	sk3
+pripravte	sk33 cs18
+pripravu	sk21 cs21
+pripravuje	sk33 cs22
+pripravujem	sk26
+pripravujeme	sk27 cs17
+pripravuji	cs18
+pripravuju	sk15
+pripravy	sk23 cs22
+priprema	sr44 hr44 bs44
+pripreman	sr12 hr12 bs12
+pripremiti	sr42 hr42 bs42
+pripremiti se	sr12 hr12 bs12
+priprost	hr12 bs12
+pripsal	cs18
+pripusizzioni	scn4
+pripustit	cs26 sk25
+pripustiti	sl12
+priputsa	rup3
+pripyat	fr26 pt26
+priqe	sq35
+prir	rup4
+priradene	sk12
+priradit	cs20 sk12
+prirastok	sk14
+prirazeni	cs18
+priredba	sl41 sr30 hr30 bs30
+priredbe	sl25
+priredil	sl31
+priredila	sl26
+priredili	sl28
+prireditev	sl34
+prirediti	sl12
+prireditvah	sl29
+prireditve	sl37
+prireditvi	sl30
+prireike	lt20
+prireikia	lt28
+prireiks	lt34
+prireikti	lt32
+prireiktu	lt13
+prireikus	lt30
+prireja	sl27
+prirejajo	sl27
+prirent	fr24
+pririgardo	eo35
+prirje	sq35
+prirobit	sk3
+prirocni	sl13
+prirocnik	sl30
+prirocno	sl12
+priroda	sr43 hr43 bs43 cs31 sk30 szl3 hsb3
+prirodan	sr37 hr37 bs37
+prirode	sk23 cs22
+priroden	sr3 hr3 bs3
+prirodna	sk21
+prirodna katastrofa	sr12 hr12 bs12
+prirodna selekcija	sr12 hr12 bs12
+prirodne	sk27
+prirodne katastrofy	sk3
+prirodne rezervacie	sk3
+prirodne tkaniny	sk3
+prirodne zdroje	sk3
+prirodneho	sk19
+prirodnej	sk21
+prirodni	cs36
+prirodni gas	sr12 hr12 bs12
+prirodni jezik	sr12 hr12 bs12
+prirodni logaritam	sr12 hr12 bs12
+prirodni okolis	sr3 hr3 bs3
+prirodni veda	cs3
+prirodni vyber	cs3
+prirodni zakon	cs3
+prirodni zdroj	cs3
+prirodnich	cs19
+prirodniho	cs16
+prirodnim	cs15
+prirodnimi	cs12
+prirodno	sr44 hr44 bs44
+prirodno bogatstvo	sr12 hr12 bs12
+prirodnom	sk12
+prirodnou	sk15
+prirodnu	sk17
+prirodny	sk31
+prirodny zdroj	sk3
+prirodnych	sk25
+prirodnym	sk15
+prirodnymi	sk15
+prirodopis	cs14 sl12
+prirodou	sk16 cs15
+prirodoveda	sk3
+prirodoznanstvo	sr12 hr12 bs12
+prirodu	cs16 sk16
+prirody	sk27 cs24
+prirodzena	sk15
+prirodzene	sk34
+prirodzeneho	sk17
+prirodzenej	sk28
+prirodzeni nepriatelia	sk3
+prirodzenom	sk26
+prirodzenost	sk13
+prirodzenosti	sk26
+prirodzenou	sk28
+prirodzenu	sk15
+prirodzeny	sk30
+prirodzeny vyber	sk3
+prirodzenych	sk16
+prirodzenym	sk16
+prirok	sr12 hr12 bs12
+prirost	cs3
+prirovnani	cs22
+prirovnanie	sk33
+prirovnat	cs20
+prirovnavat	cs13
+prirozena	cs15
+prirozene	cs30
+prirozene cislo	cs3
+prirozene pravo	cs3
+prirozeneho	cs14
+prirozeni	cs20
+prirozenou	cs17
+prirozeny	cs17
+prirozeny jazyk	cs3
+prirozeny logaritmus	cs3
+prirozenych	cs12
+prirozenym	cs14
+priruba	cs13
+prirucan	sr3 hr3 bs3
+prirucka	sk26 cs25
+prirucky	sk14
+prirucnik	sr25 hr25 bs25
+prirunac	hsb3
+prirustek	cs24
+pris	no52 da51 sv49 fr44 sq35 cy35 nn4 kw4 fro4 pis4 gd3 liv3
+pris de vertige	fr12
+pris nobel	xno4
+pris priodferch	cy35
+prisa	es41 sv33 scn4 tpi4
+prisaca	ro3
+prisacar	ro3
+prisacarie	ro3
+prisacarit	ro3
+prisacarita	ro3
+prisada	sk21 cs18
+prisady	sk21 cs12
+prisaha	sk21 cs18
+prisaham	cs16
+prisahat	cs15 sk3
+prisahu	sk15 cs12
+prisao	pt38
+prisao de ventre	pt3
+prisao domiciliar	pt3
+prisao domiciliaria	pt3
+prisao perpetua	pt3
+prisar	ca12
+prisas	es24
+prisavka	cs13 sk3
+prisbelonnede	da8
+prisc	lld4
+priscila	pt26
+priscilla	en31 pt22 nl22
+priscus	la35
+prise	fr50 de34 no34 da31 en24 fro4
+prise alimentaire	fr12
+prise d'air	fr12
+prise de bec	fr12
+prise de controle	fr3
+prise de courant	fr12
+prise de notes	fr12
+prise de poids	fr12
+prise de sang	fr12
+prise de terre	fr12
+prise electrique	fr3
+prise en main	fr12
+prise en masse	fr12
+prise jack	fr12
+prise murale	fr12
+prisecati	hr12 bs12
+priseci	sl19
+prisedici	cs15
+prisega	sl37 sr12 hr12 bs12
+prisegati	sl12
+prisegel	sl27
+prisegnuti	hr12
+prisego	sl28
+prisegti	lt32
+prisegu	fax4
+priseil	gd3
+prisel	cs29 sl29
+priseljencev	sl28
+priseljenci	sl27
+priseljenec	sl30
+priseljenka	sl12
+priseljevanje	sl32
+prisemi	eo35
+prisen	no40 da40 dum4
+prisene	no33
+prisenta	nov4
+prisenti	scn4
+priser	da38 no38 sv36 fr26
+prisera	sk18 cs17
+priserci	eo22
+priserna	sv33
+priserne	da32 cs14
+priserny	cs18 sk3
+prises	fr37
+prisesek	sl12
+prisesti	lt15
+priset	sv38 no25
+prisezati	hr12
+prish	sq35
+prish thyej	sq35
+prishil	lad4
+prishtina	sq35 uz35 hu12 kw4
+prishtine	sq22
+prishur	sq35
+prisian	tl12
+prisideda	lt31
+prisidejes	lt12
+prisidejo	lt24
+prisidente	ote4
+prisideti	lt28
+prisidin	tsg4
+prisidinti	qvi4 mdh4 tsg4
+prisieke	lt16
+prisiel	sk28
+prisieme	lt13
+prisier	fro4
+prisiimti	lt41
+prisijunge	lt22
+prisijunges	lt24
+prisijungia	lt29
+prisijungimo	lt27
+prisijungs	lt28
+prisijungti	lt47
+prisijungus	lt26
+prisijunkite	lt29
+prisikelimas	lt22
+prisikelimo	lt20
+prisila	sr12 hr12 bs12 sl12
+prisilan	sr12 hr12 bs12
+prisili	sl28
+prisilil	sl32
+prisilila	sl29
+prisilili	sl30
+prisiliti	sl35 sr33 hr33 bs33
+prisiljavati	sr12 hr12 bs12
+prisiljen	sl29
+prisiljena	sl26
+prisiljeni	sl29
+prisilni rad	sr12 hr12 bs12
+prisilno	sr36 hr36 bs36 sl30
+prisilno delo	sl12
+prisilno iseljenje	sr12 hr12 bs12
+prisima	mxb3
+prisimena	lt31
+prisimenate	lt26
+prisimenu	lt34
+prisimine	lt14
+prisiminiau	lt30
+prisiminimai	lt33
+prisiminimais	lt26
+prisiminimas	lt27
+prisiminimu	lt19
+prisiminimus	lt32
+prisiminkite	lt30
+prisimins	lt28
+prisiminti	lt49
+prisindeks	no26 nn4
+prisindex	sv26
+prision	es34 gl22 ia4 ast3
+prision perpetua	es3
+prisional	pt26
+prisioneira de guerra	gl35 pt12
+prisioneiro	pt40 gl35
+prisioneiro de consciencia	pt3
+prisioneiro de guerra	gl35 pt12
+prisioneiros	pt33
+prisionera de guerra	es12
+prisionero	es40 ia4
+prisionero de guerra	es12 ia4
+prisioneros	es33
+prisioneru	ast4
+prisiones	es26
+prisipazinimas	lt19
+prisipazino	lt17
+prisipazinsiu	lt15
+prisipazinti	lt26
+prisipazista	lt14
+prisiri	srn4
+prisirie	srn4
+prisirvari	scn4
+prisirvativu	scn4
+prisistatyti	lt27
+prisitaikyti	lt30
+prisitraukimas	lt12
+prisjagare	sv13
+prisjecati	sr12 hr12 bs12
+priske	et35
+priskiria	lt28
+priskiriama	lt30
+priskiriamas	lt30
+priskiriami	lt31
+priskiriamos	lt29
+priskirta	lt28
+priskirtas	lt30
+priskirti	lt33
+priskirtos	lt25
+priskrbel	sl27
+priskrbi	sl25
+priskrbite	sl25
+priskribi	eo35
+priskribo	eo35
+priskrig	sv26 no26 nn4
+prisla	cs27 sl27 sk26
+prislapp	sv32 no28 nn4
+prislappen	sv22
+prisle	sl20
+prisli	sl28 sk28 cs25
+prislista	sv26
+prisliste	no26 da12 nn4
+prislisti	fo3
+prislo	sl29 cs24 sk24
+prislop	ro25
+prislov	sl12
+prislovce	cs13
+prislovecne urceni	cs3
+prislovi	cs24
+prislovia	sk19
+prislovie	sk23
+prislovka	sk3
+prislovkove urcenie	sk3
+prislovno dolocilo	sl3
+prislowa	hsb3
+prislowow	dsb3
+prislub	sk12
+prislubil	sk13
+prislucha	sk20
+prisluhnite	sl25
+prisluhovac	sk3
+prisluni	cs13
+prislusenstvi	cs14
+prislusenstvo	sk14
+prislusi	cs12
+prisluskivanje	sr19 hr19 bs19
+prisluskivati	sr3 hr3 bs3
+prislusna	sk13 cs12
+prislusne	cs18 sk17
+prislusneho	sk17 cs14
+prislusnej	sk16
+prislusnici	sk21 cs17
+prislusnik	cs23 sk16
+prislusnika	sk13
+prislusnikmi	sk15
+prislusnikom	sk16
+prislusnikov	sk22
+prislusniku	cs17
+prislusniky	cs17
+prislusnost	sk17 cs14
+prislusnosti	sk16 cs13
+prislusnou	cs12
+prislusny	cs25 sk16
+prislusnych	sk16 cs14
+prislusnym	sk13
+prisluzil	sl15
+prisluzila	sl12
+prisly	cs20
+prism	cy35 en34 ca25 ms21
+prisma	fi38 et35 eu35 gl35 la35 pt35 es33 id32 it31 de31 nl31 ca29 sv29 ro27
+prisma optico	eu35
+prisma triangolare	it12
+prisman	fi27
+prismassa	fi26
+prismat	vo4
+prismatico	gl22 es13
+prismaticos	gl22 es15
+prismatics	ca15
+prismatikoak	eu35
+prismato	io4
+prisme	fr35 no26 da12 nn4 fur4
+prisme triangulaire	fr12
+prismerki	fo3
+prismo	eo35
+prisna	cs12
+prisne	cs28 sk20
+prisne tajne	cs3 sk3
+prisne vzato	cs3
+prisniva	no17
+prisnost	sr12 hr12 bs12
+prisny	sk24 cs23
+priso	ceb4
+prisoes	pt17
+prisohan	ceb4
+prisol	rm4
+prison	fr50 en48 ms27 tl26 da25 pt24 nl24 id24 sv22 no20 kw4 ht4 nrf4 fro4
+prison break	de12 kab4 li4 vls4
+prison militaire	fr12
+prison ouverte	fr12
+prisoner	en42 enm4
+prisong	hrx4 lb4
+prisonier	fro4
+prisonneier	lb3
+prisonnier	fr42 frm4
+prisonnier d'opinion	fr12
+prisonnier de guerre	fr12
+prisonnier politique	fr12
+prisonniere	fr21
+prisonniere de guerre	fr3
+prisonniers	fr34
+prisonnyi	nrf4
+prisons	en38 fr30
+prisoten	sl44
+prisotna	sl35
+prisotne	sl32
+prisotni	sl34
+prisotnih	sl28
+prisotno	sl29
+prisotnost	sl46
+prisotnosti	sl35
+prisotnostjo	sl26
+prisoun	enm4
+prispe	sl29
+prispel	sl31 sk30 cs19
+prispela	sl30 sk28 cs15
+prispeli	sl32 sk31 cs13
+prispelo	sk27 sl27 cs13
+prispely	cs12
+prispemo	sl25
+prispeng	sv12
+prispeni	cs22
+prispet	cs27
+prispeti	sl12
+prispeva	sl33
+prispevajo	sl31
+prispeval	sl33
+prispevala	sl32
+prispevale	sl25
+prispevali	sl31
+prispevalo	sl28
+prispevati	sl35
+prispevek	sl46 cs33
+prispevka	sl26
+prispevke	sl31
+prispevkem	cs13
+prispevki	sl32
+prispevkov	sl31 sk16
+prispevku	cs18 sk13
+prispevky	cs20 sk19
+prispevok	sk28
+prispiet	sk14
+prispieva	sk30
+prispievaju	sk13
+prispievat	sk12
+prispiva	cs17
+prispivaji	cs14
+prispivat	cs23
+prispjeti	hr12 bs12
+prispodoba	sr12 hr12 bs12
+prispolone indiano	it12
+prisposobena	sk12
+prisposobene	sk15
+prisposobenie	sk23
+prisposobeny	sk24
+prisposobit	sk26
+prisrcno	sl15
+prissattning	sv9
+prisskelti	fo3
+prist	sk36 cs13 sr3 hr3 bs3
+prist spat	sk3
+pristagare	sv21
+pristahovalcov	sk12
+pristahovalec	sk3
+pristahovalectvo	sk3
+pristahovalkyna	sk3
+pristaja	sl26
+pristajalna steza	sl12
+pristajati	hr12
+pristal	sl33 sk16 cs15
+pristala	sl30
+pristali	sl27 sk14
+pristalica	sr41 hr41 bs41
+pristan	uz35 sl34
+pristanak	sr38 hr38 bs38
+pristane	sk29 sl28
+pristanek	sl39
+pristani	cs29 izh4
+pristanisca	sl18
+pristanisce	sl28
+pristaniscu	sl17
+pristaniste	sr22 hr22 bs22
+pristanka	sl26
+pristanku	sl26
+pristari	scn4
+pristasa	sr3 hr3 bs3
+pristat	cs24 sk15
+pristate	lt24
+pristati	sr37 hr37 bs37 sl36
+pristatie	sk27
+pristato	lt35
+pristatoma	lt28
+pristatomas	lt27
+pristatomi	lt28
+pristatomos	lt26
+pristatyma	lt16
+pristatymas	lt39
+pristatymo	lt29
+pristatys	lt26
+pristatysime	lt26
+pristatyta	lt33
+pristatytas	lt35
+pristatyti	lt37
+pristatytos	lt28
+pristav	sk27 cs26
+pristavaci	cs14
+pristavat	cs17
+pristave	sk17
+pristavek	cs13
+pristavisko	sk3
+pristaviste	cs21
+pristavni hraz	cs3
+pristavni mesto	cs3
+pristavni mustek	cs3
+pristavu	cs19 sk17
+priste	cs35
+pristehovalci	cs13
+pristehovalcu	cs13
+pristehovalec	cs14
+pristehovalectvi	cs17
+pristehovalkyne	cs13
+pristen	sl25
+pristevamo	sl12
+pristi	cs38
+pristi noc	cs3
+pristich	cs19
+pristiho	cs18
+pristim	cs18
+pristin	frm4
+pristina	af35 mt35 es26 fr26 pt26 de26 it26 nl26 sv26 fi26 sr25 hr25 bs25 et22
+pristine	en33 tr3
+pristino	eo22
+pristipkar	cs13
+pristis	la35
+pristitne telieska	sk3
+pristitne teliesko	sk3
+pristitne telisko	cs3
+pristno	sl26
+pristojan	sr37 hr37 bs37
+pristojba	sr12 hr12 bs12
+pristojbeni	sr12 hr12 bs12
+pristojbina	sl12
+pristojen	sl25
+pristojno	sr38 hr38 bs38
+pristojnost	sr30 hr30 bs30 sl28
+pristojnosti	sl33
+pristolnic	ro12
+pristop	sl36
+pristopa	sl30
+pristopati	sl12
+pristope	sl26
+pristopi	sl30
+pristopil	sl26
+pristopiti	sl31
+pristopom	sl26
+pristopov	sl27
+pristopu	sl28
+pristoupil	cs14
+pristoupit	cs24
+pristranost	sr12 hr12 bs12
+pristranski	sl31
+pristranskost	sl30
+pristresek	cs20
+pristresok	sk21
+pristroj	cs30 sk20
+pristroja	sk17
+pristroje	sk21 cs20
+pristrojem	cs12
+pristroji	cs13
+pristrojmi	sk13
+pristrojom	sk12
+pristrojov	sk19
+pristroju	cs18
+pristup	sr48 hr48 bs48 sk37 cs37
+pristupacan	hr3 bs3
+pristupe	sk12
+pristupem	cs17
+pristupil	sk13
+pristupit	sk13
+pristupiti	sr38 hr38 bs38
+pristupna	sk17 cs16
+pristupne	sk19 cs16
+pristupni kod	sr12 hr12 bs12
+pristupnost	cs17
+pristupny	sk27 cs26
+pristupom	sk17
+pristupovat	cs13
+pristupove	sk13 cs12
+pristupu	cs21 sk20
+pristupuje	sk25
+pristupy	sk15 cs13
+pristut	chk4
+prisu	kls3
+prisudek	cs13
+prisudkovy	sk3
+prisudok	sk3
+prisun	cs14 sk13 ang4 mga3
+prisunach	mga3
+prisupra	rup3
+prisur	fo3
+prisustvo	sr44 hr44 bs44
+prisutan	sr44 hr44 bs44
+prisutnost	sr39 hr39 bs39
+prisvard	sv19
+prisvarda	sv9
+prisvardhet	sv3
+prisvart	sv10
+prisvindende	da23
+prisvinder	da12
+prisvojit si	cs3
+prisvojovat si	cs3
+prisya	tl12 kw4
+prisztina	pl26
+prit	fr33 rup4 bdq4 rgn4 egl3
+pritahnout	cs20
+pritahovat	cs18
+pritahuje	sk17 cs15
+pritahuju	sk12
+pritaikant	lt27
+pritaike	lt15
+pritaikymas	lt29
+pritaikymas individualiam vartojimui	lt12
+pritaikymo	lt27
+pritaikyta	lt32
+pritaikytas	lt33
+pritaikyti	lt34
+pritaikytos	lt28
+pritajenost	sr12 hr12 bs12
+pritana	izh4
+pritare	lt19
+pritaria	lt28
+pritarimo	lt27
+pritariu	lt31
+pritarti	lt37
+pritazeny za vlasy	cs3
+pritazliva	sk12
+pritazlivost	cs22 sk3
+prite	sq22
+pritece	sl12
+pritegne	sl26
+pritegnil	sl29
+pritegnila	sl29
+pritegnili	sl25
+pritegnilo	sl25
+pritegniti	sl26
+pritegnuti	hr12
+pritel	cs32
+pritel na dopisovani	cs3
+pritele	cs22
+pritelem	cs20
+priteli	cs15
+pritelkyne	cs31
+pritelkyni	cs18
+prites	sq35
+priti	sl47 sr12 hr12 bs12
+pritil	ga35
+pritisak	sr47 hr47 bs47
+pritisk	sl46
+pritiska	sl33
+pritiskati	hr12
+pritiski	sl27
+pritiskom	sl33
+pritiskov	sl27
+pritisku	sl27
+pritisnite	sl28
+pritisnuti	sr35 hr35 bs35
+pritje	sq35
+pritlicje	sl23
+pritlicju	sl17
+pritlikavec	sl12
+pritlikavi planet	sl12
+pritlikavka	sl12
+prito	tl23 ceb4
+pritok	sl34 cs21 sk20 sr12 hr12 bs12
+pritoka	sr37 hr37 bs37
+pritom	sk37 cs29
+pritomen	cs16
+pritomna	sk16 cs12
+pritomne	sk18 cs14
+pritomni	sk14 cs12
+pritomnost	sk33 cs32
+pritomnosti	sk22 cs21
+pritomnostou	sk16
+pritomny	sk28 cs21
+pritomny cas	cs3 sk3
+pritomnych	sk16 cs15
+pritondi	eo35
+pritondilo	eo35
+pritong	tl25
+pritong itlog	tl12
+pritong manok	tl12
+pritozb	sl12
+pritozba	sl20
+pritozbe	sl15
+pritozbo	sl16
+pritozil	sl12
+pritozujejo	sl12
+pritraktado	eo35
+pritrauke	lt15
+pritraukia	lt29
+pritraukti	lt39
+pritrditi	sl31
+pritrjen	sl26
+pritrjena	sl25
+pritruko	lt15
+prits	et35
+pritsche	de28
+pritscheln	de12
+pritschenwagen	de26
+pritsep	ug22
+pritulit se	cs3
+pritupimas	lt12
+pritvarati	hr12
+pritvirtintas	lt26
+pritvirtinti	lt26
+pritvor	sr39 hr39 bs39
+pritvoriti	hr12
+priuccuparisi	scn3
+priuilege	enm4
+prius	la35 en30 ms21
+priusni zlaza	cs3
+priusnice	cs13
+priuwe	fy4
+priv	pl36
+priva	it31 es31 ro12
+priva di significato	it12
+privaat	af35 nl31
+privaatboodskap	af35
+privaatrecht	nl28
+privaatspeurder	af35
+privablja	sl25
+privacao	pt21
+privacao de agua	pt3
+privacar	io4
+privacia	lt15
+privaciai	lt15
+privaciame	lt13
+privacias	lt13
+privacida	ast3
+privacidad	es43
+privacidade	pt44 gl35
+privacio	ca9
+privacioje	lt14
+privacion	es21
+privacion del agua	es3
+privacios	lt18
+privaciose	lt14
+privacitat	ca41 oc4
+privaciu	lt20
+privacius	lt12
+privaco	io4
+privacy	nl45 it45 en44 tl29 hi26 da24 id24 no24 ms23 de23
+privacybeleid	nl26
+privada	pt46 es37 ca36 sc4
+privadament	ca27
+privadamente	gl35 es26 pt26
+privadas	es34 pt33
+privades	ca33
+privadesa	ca29
+privadet	cs15
+privadi	cs14
+privado	es48 pt45 gl35
+privados	es34 pt31
+privadza	sk16
+privadzat	sk3
+privalai	lt30
+privalau	lt28
+privalejo	lt18
+privaleti	lt3
+privalgyti	lt12
+privalo	lt47
+privaloma	lt29
+privalomas	lt30
+privalome	lt33
+privalote	lt31
+privalumai	lt30
+privalumas	lt27
+privalumu	lt14
+privant	ro12
+privanza	gl35 es26
+privar	gl35 ca33 es31 pt31
+privar se	pt3
+privara	sr12 hr12 bs12
+privare	it32 ro12
+privasca	ro3
+privasi	id42 ms28
+privat	no48 da48 sv48 ca46 de46 ro44 id38 hu30 nn4 oc4
+privat eie	no12
+privat eiendom	no12
+privat sektor	sv12
+privat uzenet	hu3
+privata	it47 sv37 eo35 ro31 lv21
+privata delar	sv12
+privata lernejo	eo35
+privatagda	sv9
+privatais	lv15
+privataja	lv16
+privatamente	it33
+privatan	sr32 hr32 bs32
+privatas	lv18
+privataus	lt31
+privatauto	de26
+privatbesitz	de34
+privatbil	sv26 no26 da12 nn4
+privatbilur	fo4
+privatchat	de26
+privatdeckare	sv26
+privatdetektiv	de29 sv27 no26 da12
+privatdetektivin	de26
+private	en52 de46 no39 da39 ro36 it35 nl33 tl33 ms32 id31 ta28 pt26 sk26 ko26
+private dele	da12
+private nachricht	de12
+privateco	eo35
+privategendom	sv26
+privateigentum	de31
+privatejendom	da12
+privatekonomi	sv32
+privaten	de36
+privater	de29
+privater schlussel	de3
+privatermittler	de26
+privatermittlerin	de12
+privates	en28 de28
+privateso	io4
+privatetterforsker	no27
+privatezza	it26
+privatfly	no20 nn4
+privati	it36 lt31 lv15 ro12
+privati nuosavybe	lt3
+privatiems	lt27
+privatigi	eo35
+privatim	la35
+privation	fr33
+privation d'eau	fr3
+privation de sommeil	fr12
+privatipasums	lv20
+privatisation	fr36 en31 de12
+privatiser	fr29
+privatisera	sv26
+privatiseren	nl26
+privatisering	no36 nl33 sv30 da22 nn4
+privatisieren	de27
+privatisierung	de36
+privatisoituminen	fi12
+privatistico	it26
+privatitzacio	ca24
+privatitzar	ca31
+privatiune	ro3
+privativamente	es26
+privatizacao	pt25
+privatizace	cs36
+privatizaci	cs26
+privatizacia	sk19
+privatizacija	sr33 hr33 bs33 lt12 sl12 lv3
+privatizacijas	lv15
+privatizacio	hu17
+privatizacion	es24 gl22 oc4 ast3
+privatizacoes	pt10
+privatizador	es26
+privatizal	hu3
+privatizar	gl35 es32 pt31 ast4 oc4
+privatizare	ro37
+privatizarea	ro25
+privatizatsiya	uz35
+privatizavimo	lt27
+privatizovat	cs26 sk3
+privatizza	scn4
+privatizzare	it29
+privatizzazione	it35
+privatizzazioni	it22
+privatkapital	de26
+privatkundenbank	de26
+privatlaerer	no13 da3
+privatlarare	sv13
+privatleben	de38
+privatliv	da42 no40 sv39 nn4
+privatlivet	no25 da22
+privatlivspolitik	da12
+privatmaju	lv12
+privatmeddelande	sv12
+privatna svojina	sr12 hr12 bs12
+privatni	sr44 hr44 bs44 sl26 cs26
+privatnih	sl25
+privatno	sl27
+privatno vlasnistvo	sr3 hr3 bs3
+privatnost	sr40 hr40 bs40
+privato	it48 lv19
+privatos	lv12
+privatperson	sv28 no25
+privatpersonam	lv11
+privatpersonen	de27
+privatpersoner	sv30 no29 da23
+privatratt	sv13
+privatrecht	de30 no12
+privatret	da12
+privatrett	no26 nn4
+privats	ca33 lv14
+privatschoul	lb4
+privatschule	de33
+privatsektor	de26
+privatskola	sv27
+privatskole	no31 da23 nn4
+privatskoler	da23 no22
+privatskule	nn4
+privatspanare	sv26
+privatsphare	de27
+privatu	lv17 lt15
+privatuma	lt14
+privatumo	lt30
+privatunternehmen	de28
+privatur	fo4
+privatus	la35 lt31
+privatwagen	de26
+privatwirtschaft	de32
+privazat	cs13 sk3
+privazet	cs13
+privazione	it32
+privazione dell'acqua	it3
+privazovacie retaze	sk3
+prive	fr35 nl33 it29 id12 enm4
+prive eigendom	nl3
+prive leraar	nl3
+privea	ro27
+priveala	ro3
+priveam	ro26
+priveasca	ro16
+priveau	ro24
+privebericht	nl13
+privebezit	nl13
+privechauffeur	nl13
+privecorrespondentie	nl3
+prived	rup4
+privede	sl31 lt15 cs14
+privedejo	sl26
+privedel	sl27
+privedetective	nl14
+privedhyow	kw4
+privedie	sk28
+privedl	cs18
+privedla	sl26 cs16
+privedli	sl26 cs12
+privedlo	sl27 cs12
+privee	fr34
+priveement	fro4
+privees	fr20
+privegebruik	fy3
+priveghea	ro12
+priveghere	ro12
+priveghetor	ro12
+priveghi	ro12
+privel	rm4
+privela	sk18
+priveleven	nl24
+priveliste	ro24
+privelistea	ro12
+privelmi	sk17
+privement	fro4
+priver	fr38
+privercia	lt18
+priverno	it26
+privers	lt30
+priversta	lt30
+priverstas	lt33
+priversti	lt47
+priverstinai	lt26
+priverte	lt22
+privertimas	lt12
+prives	fr21 sk21 cs20
+privesak	sr12 hr12 bs12
+privesc	ro35
+privesek	cs22
+privesok	sk24
+privest	cs27
+privest k vedomi	cs3
+priveste	ro33
+privesti	ro17
+privesy	sk3
+privete	fro3
+privetivy	sk17 cs15
+priveze	cs12
+priveziou	br3
+privezl	cs17
+privezla	cs13
+privezli	cs15
+privezt	cs22
+privi	ro43 it30 hu12
+privid	sl31
+prividan	sr12 hr12 bs12
+prividenje	sr3 hr3 bs3
+prividno	sr37 hr37 bs37
+priviedla	sk28
+priviedli	sk28
+priviedol	sk32
+priviest	sk28
+priviezt	sk3
+privighetoare	ro12
+privighetoare roscata	ro3
+privigna	la35
+privignus	la35
+privika	sr12 hr12 bs12
+priviknut	sk3
+privileeg	et35
+privileg	de37
+privilege	en42 nl34 fr27
+privilegerede	da22
+privilegeret	da34
+privilegert	no30
+privileges	en38 nl25 fr16
+privilegi	ca41 it31
+privilegiada	ca27 pt27 es27
+privilegiado	pt37 es36
+privilegiados	es25 pt22
+privilegiant	fr9
+privilegiar	es28 pt26
+privilegiat	ca37 oc4
+privilegiata	it26
+privilegiati	it25
+privilegiato	it26
+privilegiats	ca24
+privilegie	fr26
+privilegiee	fr14
+privilegiees	fr9
+privilegien	de28
+privilegier	sv26 da25 no24 fr14
+privilegierad	sv30
+privilegierade	sv23
+privilegieren	de26
+privilegiert	de30
+privilegies	fr14
+privilegii	ro27
+privilegiile	ro24
+privilegij	sl28 sr12 hr12 bs12
+privilegija	sr37 hr37 bs37 lt27
+privilegijas	lt26 lv16
+privilegije	sl25
+privilegijos	lt26
+privilegiju	lt14 lv13
+privilegio	es41 it40 eo35 pt28 cbk4
+privilegios	es31 pt16
+privilegis	ca31
+privilegiu	ro36
+privilegiul	ro27
+privilegium	da36 la35 sv35 no33 cs32 sk12 nn4
+privilejo	io4
+privilexiado	gl35
+privilexio	gl35
+privim	ro30
+privind	ro53
+privindu	ro26
+privinout se	cs3
+privinta	ro28
+privinte	ro11
+privire	ro51
+privirea	ro34
+priviri	ro26
+privirile	ro25
+privirti koses	lt3
+privisiuna du tempu	scn3
+privit	ro34
+privita	ro16 cs12
+privital	cs13 sk12
+privitali	cs13
+privitani	cs12
+privitanie	sk13
+privitat	sk14
+privite	ro26
+priviti	ro17
+privitoare	ro41
+privitor	ro37
+privjesak	sr12 hr12 bs12
+privlacen	sl17
+privlaci	sl16
+privlacijo	sl14
+privlaciti	hr3 bs3
+privlacna	sl18
+privlacne	sl12
+privlacno	sl15
+privlacnost	sl24
+privlacnosti	sl12
+privlastek	cs17
+privlastnit si	cs3
+privlastnovaci	cs13
+privlastnovat si	cs3
+privlastok	sk24
+privlous	rm4
+privlus	rm4
+privo	la35 it33
+privo di senso	it12
+privo di vista	it12
+privod	sk13
+privodit	cs18
+privola	sr12 hr12 bs12
+privoleti	sr12 hr12 bs12
+privolil	sl25
+privoljeti	sr12 hr12 bs12
+privosci	sl17
+privoscil	sl15
+privoscila	sl14
+privoscim	sl15
+privoscimo	sl12
+privoscite	sl12
+privosciti	sl19
+privoz	cs22
+privreda	sr42 hr42 bs42
+privredna komora	sr12 hr12 bs12
+privredni	hr39
+privrednik	sr35 hr35 bs35
+privremen	sr12 hr12 bs12
+privremeno	sr45 hr45 bs45
+privrzen	hr18
+privrzencev	sl13
+privrzenci	sl13
+privrzenec	cs13
+privstat	sk3
+privuci	sr12 hr12 bs12
+privus	la35
+privykat si	sk3
+privyknut si	sk3
+privzeto	sl31
+priwjesc	hsb3
+priwjezc	hsb3
+priwodzic	hsb3
+priwozyc	hsb3
+prix	fr56 en38 da31 lv31 cs30 lt29 pl28 sk28 nl28 no28 is28 de28 fi27 el26
+prix a l'unite	fr3
+prix catalogue	fr12
+prix d'achat	fr12
+prix d'ami	fr12
+prix de consolation	fr12
+prix de la fiancee	fr3
+prix de marche	fr3
+prix de reserve	fr3
+prix de revient	fr12
+prix de vente	fr12
+prix du marche	fr3
+prix nobel	fr12
+prix offert	fr12
+prix pulitzer	fr12
+prix unitaire	fr12
+prixtina	ast4
+priya	en29 ms26 id22
+priyang	jv4
+priyayi	jv4
+priye	mfe4 ht3
+priyi	wa3
+priyi l' bondjou	wa3
+priyire	wa3
+priyire do signeur	wa4
+priyok	cwg4
+priyoridad	tl32
+priz	tr34 br4 csb4
+priz adaptoru	tr3
+priza	ro31 lt20 csb4
+prizadel	sl29
+prizadela	sl30
+prizadelo	sl26
+prizadene	sl30
+prizadenejo	sl25
+prizadet	sl27
+prizadeta	sl27
+prizadete	sl27
+prizadeti	sl29
+prizadetih	sl28
+prizadeto	sl25
+prizadeva	sl30
+prizadevajo	sl27
+prizadeval	sl28
+prizadevala	sl27
+prizadevali	sl27
+prizadevanj	sl28
+prizadevanja	sl33
+prizadevanje	sl29
+prizadevanjem	sl26
+prizadevanjih	sl26
+prizadevanju	sl27
+prizadevati si	sl12
+prizai	lt27
+prizar	io4
+prizas	lt42
+prize	en46 tl30 nl27 ro27 pl25 id24 pt23 cs22 hi22 sq22
+prize takmak	tr12
+prizem	sq22
+prizemi	cs30 sk17
+prizemie	sk23
+prizemlje	sr35 hr35 bs35
+prizemljenje	sr12 hr12 bs12
+prizemni	cs26
+prizen	cs26
+prizentar	io4
+prizerajuci	sk3
+prizes	en40 tl23
+prizgati	sl18
+prizidek	sl25
+prizininkai	lt27
+priziurejo	lt14
+priziureti	lt22
+priziuretojai	lt12
+priziuretojas	lt13
+priziuri	lt19
+priziurimas	lt13
+prizius	br4
+prizivni	sr12 hr12 bs12
+prizivnik	cs13 sk3
+prizma	az35 uz35 lv32 sl30 mt22 tr12 hu12 sr12 hr12 bs12
+prizme	lt3
+prizmo	sl25
+prizna	sl31
+priznak	sk23 cs20
+priznak nemoci	cs3
+priznakmi	sk14
+priznakom	sk13
+priznakov	sk17
+priznaku	cs15
+priznaky	sk21 cs19
+priznal	sl34 sk32 cs20
+priznala	sl30 sk28 cs16
+priznali	sl28
+priznam	sl32 cs17 sk14
+priznan	sl30
+priznana	sl31
+priznane	sl27
+priznani	cs31 sl30
+priznanica	sr12 hr12 bs12
+priznanie	sk41
+priznanih	sl28
+priznanj	sl30
+priznanja	sl37
+priznanje	sl48 sr45 hr45 bs45
+priznanju	sl26
+priznano	sl27
+priznany	sk12
+priznat	cs32 sk31
+priznat barvu	cs3
+priznat se	cs3
+priznati	sr44 hr44 bs44 sl44
+priznava	sl32 cs18 sk14
+priznavajo	sl28
+priznavam	cs16 sk15
+priznavat	cs13 sk3
+priznavati	hr12 sl12
+priznica	sl3
+priznivce	cs16
+priznivci	cs16
+priznivcu	cs17
+priznive	cs15
+priznivec	cs19
+priznivkyne	cs13
+priznivy	cs22
+prizo	lt29
+prizon	br4 ht4 mfe4
+prizona	eo35
+prizoniad	br4
+prizonie	mfe4
+prizonier	ro42
+prizonier de razboi	ro3
+prizonieri	ro32
+prizonierii	ro29
+prizonierilor	ro24
+prizonierul	ro24
+prizono	eo35
+prizonulo	eo35
+prizonye	ht4
+prizonye politik	ht4
+prizor	sl43 sr40 hr40 bs40
+prizore	sl28
+prizorgi	eo35
+prizori	sl29
+prizorisca	sl16
+prizorisce	sl21
+prizoriscih	sl12
+prizoriscu	sl16
+prizorov	sl28
+prizpusobeni	cs22
+prizpusobeny	cs14
+prizpusobit	cs27
+prizpusobit se	cs3
+prizpusobivost	cs13
+prizpusobivy	cs14
+prizrak	cs19 sk17
+prizs	ltg4
+prizu	lt28
+prizus	lt26
+prizvat	cs15
+prizvati	sr12 hr12 bs12
+prizvuk	sk23 cs20
+qt'en	teh4
+r'pas	nrf4
+r'pas a la broche	nrf3
+r'pas rouoya	nrf4
+r'pather	nrf4
+r'penti	nrf4
+r'pugnant	nrf4
+ruh	tr49 az35 uz35 tg35 tk35 ku35 id34 de25 crh4 gag4 hrx4 lus4 ang4 pdc4
+ruh bilimi	tr12
+ruh gocu	tr3
+ruh ikizi	tr12
+ruh ve sinir hastaliklari hastanesi	tr3
+ruha	hu47 rw35 tr27 mi4 bno4 fos4 tvx4
+ruhaanyag	hu12
+ruhaban	hu18
+ruhad	hu14
+ruhainies	ms22
+ruhait	hu12
+ruhaja	hu14
+ruhajat	hu13
+ruhak	hu30 su4
+ruhakat	hu19
+ruham	hu15
+ruhani	tr40 az35
+ruhaniy	crh4
+ruhany	tk35
+ruhas	hu13
+ruhaszarito csipesz	hu3
+ruhaszarito kotel	hu3
+ruhaszaritogep	hu3
+ruhat	hu23
+ruhat sa	sk3
+ruhatanga	mi4
+ruhatar	hu3
+ruhati	pi3
+ruhatisztito	hu3
+ruhatlan	hu3
+ruhatlansag	hu3
+ruhaujj	hu12
+ruhaw	ivb4 ivv4
+ruhay	su4
+ruhaz	hu3
+ruhazat	hu28
+ruhazati	hu11
+ruhban	tr31
+ruhbilimsel	tr12
+ruhe	de49
+ruhe in frieden	de12
+ruheenergiebedarf	de12
+ruheenergieumsatz	de12
+ruheka	tft4
+ruhekissen	de26
+ruhelage	de26
+ruhell	hu3
+ruhelos	de26
+ruhelosigkeit	de26
+ruhen	de39
+ruhender vulkan	de12
+ruheni	ki3
+ruheshi	rw35 rn4
+ruhesseg	hu3
+ruhestand	de41
+ruhestatte	de17
+ruhestoffwechsel	de12
+ruhestorung	de16
+ruhetag	de29
+ruhezustand	de26
+ruhezustand einnehmen	de12
+ruhgun	tk22
+ruhi	az35 tr28 mi4 apt4 ki3
+ruhia	mi3 ki3
+ruhig	de48
+ruhige	de29
+ruhigen	de28
+ruhiger	de30
+ruhiges	de23
+ruhira	pi4
+ruhiu	ki3
+ruhiy	uz35 crh4
+ruhiy kasallik	uz35
+ruhiyat	crh4
+ruhiyyət	az35
+ruhje	fi26
+ruhjevamma	fi26
+ruhjoa	fi12
+ruhl	mkj4
+ruhlandirmaq	az22
+ruhlanuv	crh4
+ruhlar	tr29
+ruhlari	tr17
+ruhlarin	tr12
+ruhlu	tr27
+ruhm	de39 et22
+ruhmateooria	et22
+ruhmen	de16
+ruhmenswert	de3
+ruhmeshalle	de26
+ruhmlich	de13
+ruhmvoll	de26
+ruho	sr32 hr32 bs32 fi27 abi3
+ruhonge	ki3
+ruhoniy	uz35
+ruhr	de40 et35 eo35 fr28 pt26 nl26 sv26 no26 fi26 ca26 en26 tr12 da12 nn4
+ruhr bolgesi	tr3
+ruhr mich nicht an	de3
+ruhra	pl26
+ruhrei	de17
+ruhren	de25
+ruhrend	de19
+ruhrgebied	nl26
+ruhrgebiet	de40 gsw4
+ruhrkuchen	de13
+ruhrmaschine	de3
+ruhromradet	sv13
+ruhrpott	de32 ksh4
+ruhrselig	de13
+ruhrt	de14
+ruhrt euch	de3
+ruhrtrommel	de3
+ruhrung	de14
+ruhsal	tr42
+ruhsal bozukluk	tr12
+ruhsal es	tr3
+ruhsat	tr36
+ruhss	ksh3
+ruhstin	ku22
+ruhsuz	gag4
+ruht	de28
+ruhta	se4
+ruhtinaallinen	fi26
+ruhtinas	fi34
+ruhtinaskunta	fi26
+ruhtinassuku	fi12
+ruhtinatar	fi33
+ruhttu	se4
+ruhu	tr36 ha35
+ruhubelentlik	tk35
+ruhuhuma	rw35 rn4
+ruhuk	drg4
+ruhuka	rw35
+ruhum	tr28
+ruhumu	tr29
+ruhun	tr32 kaw4
+ruhuna	tr30
+ruhunu	tr34
+ruhunu teslim etmek	tr12
+ruhunun	tr28
+ruhur	kaw4
+ruhusu	sw35
+ruhvi	izh4
+ta55	zyb4
+ta55 maan55	zyb4
+tɣirdent	rif4
+weu	mi4
+weu pumua	mi3
+weu whekau	mi3
+weune	zea4
+weupe	sw35
+weuste	li4
+weuteuh	su4
+wɛː	sjg4
+yht	fi29
+yhta	fi44
+yhta aikaa	fi3
+yhta kaikki	fi3
+yhta kuin	fi3
+yhta mielta	fi3
+yhta mittaa	fi3
+yhta paata	fi3
+yhta soittoa	fi3
+yhtaa	izh3
+yhtaaikaa	fi14
+yhtaaikainen	fi13
+yhtaalta	fi20
+yhtaalta ... toisaalta	fi3
+yhtaan	fi41
+yhtaikaa	fi32
+yhtajaksoinen	fi13
+yhtajaksoisesti	fi23
+yhtakaan	fi20
+yhtakkia	fi35
+yhtakkinen	fi14
+yhtakkisyys	fi3
+yhtalailla	fi14
+yhtalaisesti	fi13
+yhtalaistaa	fi3
+yhtalaisyyksia	fi13
+yhtalaisyys	fi13
+yhtalo	fi27
+yhtaloryhma	fi13
+yhtaperraa	izh3
+yhtasuuri	fi13
+yhtasuuruus	fi13
+yhtasuuruusmerkki	fi13
+yhtee	izh4
+yhteen	fi52
+yhteen aaneen	fi3
+yhteen menoon	fi12
+yhteenajo	fi12
+yhteenkasvettuma	fi12
+yhteenkasvettuminen	fi12
+yhteenkuuluvuudentunne	fi12
+yhteenkuuluvuus	fi26
+yhteenlaskettava	fi12
+yhteenlaskettu	fi26
+yhteenlasku	fi26
+yhteenliittyma	fi17
+yhteenotto	fi32
+yhteensa	fi40
+yhteensattuma	fi32
+yhteensopimaton	fi26
+yhteensopimattomuus	fi26
+yhteensopiva	fi36
+yhteensopivuus	fi31
+yhteensovittamaton	fi12
+yhteensulautuminen	fi26
+yhteentormays	fi14
+yhteenveto	fi38
+yhtehos	izh3
+yhtehys	izh4
+yhtein	izh4
+yhteinen	fi48
+yhteinen nimittaja	fi3
+yhteinen pohja	fi12
+yhteinen suku	fi12
+yhteinen tekija	fi3
+yhteinen tili	fi12
+yhteis	fi3
+yhteisarvo	fi26
+yhteisasuminen	fi26
+yhteisasunto	fi12
+yhteiseen	fi30
+yhteisella	fi13
+yhteiselo	fi31
+yhteisen	fi35
+yhteisessa	fi12
+yhteisesta	fi16
+yhteisesti	fi36
+yhteiset	fi30
+yhteiset varat	fi12
+yhteishanke	fi26
+yhteishauta	fi12
+yhteishenki	fi32
+yhteisia	fi19
+yhteisiin	fi26
+yhteisista	fi13
+yhteiskaytto	fi14
+yhteiskeittio	fi13
+yhteiskoulutus	fi12
+yhteiskunnalle	fi32
+yhteiskunnallinen	fi41
+yhteiskunnallinen ilmoitus	fi12
+yhteiskunnallinen liike	fi12
+yhteiskunnallinen oikeudenmukaisuus	fi12
+yhteiskunnallis taloudellinen	fi3
+yhteiskunnallisen	fi29
+yhteiskunnallisesti	fi25
+yhteiskunnalliset	fi28
+yhteiskunnallisia	fi28
+yhteiskunnallista	fi28
+yhteiskunnan	fi38
+yhteiskunnan vihollinen	fi12
+yhteiskunnassa	fi34
+yhteiskunnasta	fi29
+yhteiskunta	fi45
+yhteiskuntaa	fi33
+yhteiskuntaan	fi30
+yhteiskuntajarjestelma	fi13
+yhteiskuntajarjestys	fi13
+yhteiskuntaluokka	fi26
+yhteiskuntaoppi	fi28
+yhteiskuntapolitiikka	fi27
+yhteiskuntarakenne	fi26
+yhteiskuntasopimus	fi28
+yhteiskuntatiede	fi26
+yhteislaukaus	fi26
+yhteismaa	fi26
+yhteismaalein	fi26
+yhteismaan ongelma	fi12
+yhteismaara	fi15
+yhteismitallinen	fi26
+yhteiso	fi30
+yhteisoa	fi14
+yhteisoja	fi13
+yhteisojen	fi16
+yhteisollinen	fi20
+yhteisollisyys	fi23
+yhteisollisyytta	fi13
+yhteison	fi21
+yhteisoon	fi13
+yhteisossa	fi15
+yhteisot	fi15
+yhteisovero	fi16
+yhteispituus	fi26
+yhteissumma	fi26
+yhteissuoli	fi12
+yhteista	fi33
+yhteistekijaton	fi3
+yhteisten	fi28
+yhteistili	fi12
+yhteistoiminnallinen	fi26
+yhteistoiminta	fi33
+yhteistuotanto	fi27
+yhteistyo	fi33
+yhteistyo on voimaa	fi3
+yhteistyohon	fi19
+yhteistyokumppaneita	fi12
+yhteistyokumppani	fi21
+yhteistyolla	fi14
+yhteistyon	fi21
+yhteistyona	fi12
+yhteistyossa	fi23
+yhteistyosta	fi18
+yhteistyota	fi25
+yhteisvaikutteinen	fi12
+yhteisvaikutus	fi28
+yhteisymmarryksessa	fi12
+yhteisymmarrys	fi19
+yhteisymmarrysmuistio	fi3
+yhteisymmarryspoytakirja	fi13
+yhteisyritys	fi30
+yhtena	fi24
+yhtena joukkona	fi3
+yhtena miehena	fi3
+yhtenaan	fi19
+yhtenainen	fi28
+yhtenaisen	fi13
+yhtenaisesti	fi14
+yhtenaista	fi13
+yhtenaistaa	fi16
+yhtenaisyydesta voimaa	fi3
+yhtenaisyys	fi20
+yhtenevyys	fi26
+yhteyden	fi34
+yhteydenotto	fi30
+yhteydenpito	fi32
+yhteydessa	fi40
+yhteydesta	fi14
+yhteydet	fi32
+yhteydeton	fi13
+yhteydettomassa tilassa	fi3
+yhteyksia	fi19
+yhteyksissa	fi17
+yhteyksista	fi12
+yhteys	fi48
+yhteys jumaluuteen	fi12
+yhteyshenkilo	fi19
+yhteyspiste	fi26
+yhteystiedot	fi39
+yhteystieto	fi26
+yhteysupseeri	fi26
+yhteyteen	fi31
+yhteytta	fi28
+yhteyttaminen	fi13
+yhtio	fi36
+yhtioiden	fi19
+yhtioita	fi15
+yhtioittaa	fi13
+yhtiojarjestys	fi13
+yhtiokokous	fi17
+yhtiokumppani	fi13
+yhtiolla	fi16
+yhtiolle	fi17
+yhtiomies	fi13
+yhtion	fi28
+yhtion alainen ammattiliitto	fi3
+yhtion alainen ammattiyhdistys	fi3
+yhtiooikeus	fi13
+yhtioon	fi14
+yhtiosopimus	fi13
+yhtiossa	fi15
+yhtiosta	fi15
+yhtiot	fi19
+yhtiota	fi16
+yhtistynnyot kanzukunnat	olo3
+yhtya	fi21 izh3
+yhtye	fi43
+yhtyeen	fi35
+yhtyma	fi21
+yhtymakohta	fi13
+yhtymiin	izh4
+yhtyminen	fi26
+ɛti	yo35
+ɛtiyɔpi	jgo4
+ɦɛ˩˩	wuu35
+ɦɛ˩˩ p‘uɔ˦˧	wuu35
+διπλα	el52
+διπλα σε	el12
+διπλανο	el29
+διπλανος	el12
+διπλαξ	grc4
+διπλαρωμα	el12
+διπλασια	el26
+διπλασιαζω	el12
+διπλασιασμος	el12 grc4
+διπλασιο	el26
+διπλασιος	el12 grc4
+διπλεσ	el27
+διπλη	el34
+διπλη ιθαγενεια	el12
+διπλη τελεια	el12
+διπλησ	el28
+διπλο	el36
+διπλο κλικ	el12
+διπλοος	grc4
+διπλοπαρκαρω	el12
+διπλοποδα	el12
+διπλοποδο	el12
+διπλος	el12
+διπλος αστερας	el12
+διπλοσ	el26
+διπλοσαγονο	el12
+διπλοσαινο	el12
+διπλου	el27
+διπλους	grc4
+διπλοω	grc4
+διπλωμα	el43 grc4
+διπλωμα οδηγησης	el12
+διπλωματα	el24
+διπλωματεσ	el26
+διπλωματησ	el25
+διπλωματια	el38
+διπλωματιασ	el24
+διπλωματικεσ	el27
+διπλωματικη	el28
+διπλωματικο	el27
+διπλωματικος	el12
+διπλωματικων	el24
+διπλωματοσ	el25
+διπλωνω	el12
+διπλωπια	el12
+διπλωσις	grc4
+διπολικη διαταραχη	el12
+διπολικη συναισθηματικη διαταραχη	el12
+διπους	grc4
+διπροσωπια	el12
+διπυρος	grc4
+ιαβα	el12 grc4
+ιαβαι	el12
+ρεω	el12 grc4
+ωρυγγες	grc4
+ωρυγη	grc4
+ωρυομαι	el12
+алп	ky35
+алпабыыт	sah4
+алпака	mk26 bg12
+алпауыт	kk35 tt4
+алперерге	atv4
+алпи	bg32 mk31 sr12 rsk4
+алпииски	bg24
+алпинеум	bg12
+алпинизам	mk26 sr12
+алпинизъм	bg32
+алпинист	bg31 mk26
+алпинистка	mk26
+алпите	bg30 mk23
+алпразолам	kk35 ky35 ru26 ba4
+алпски	rsk4
+алпско скијање	mk12
+алпхэр	kbd4
+алпы	rue4
+алпыс	kk35 nog4
+алпқәа	ab4
+ау'ҟ'әа	uby4
+вообичаен	mk37
+вообичаена	mk29
+вообичаената	mk26
+вообичаени	mk29
+вообичаениот	mk24
+вообичаените	mk28
+вообичаено	mk36
+вообичаеното	mk27
+воображаемыи	ru30
+воображать	ru26
+воображение	ru39
+воображения	ru27
+вообразба	mk26
+вообразен	mk26
+вообрази	mk26
+вообразить	ru34
+вообще	ru56 uk35 mhr4 rsk4
+вообще то	ru12
+воодушевен	mk27
+воодушевена	mk23
+воодушевени	mk25
+воодушевеност	mk26
+воодушеви	mk27
+воодушевить	ru26
+воодушевиться	ru12
+воодушевление	ru27
+воодушевленныи	ru12
+воодушевлять	ru26
+воодушевляться	ru26
+воодушевляющии	ru26
+воодушевува	mk23
+воодушевувачки	mk26
+воодушевување	mk36
+вооз	uk28
+воопшто	mk52
+воопшто не	mk12
+вооружан грабеж	mk12
+вооружать	ru27
+вооружаться	ru26
+вооружен	mk31
+вооружена	mk28
+вооружени	mk33
+вооружени сили	mk12
+вооружение	ru42
+вооружении	ru31
+вооружениот	mk24
+вооружените	mk29
+вооружения	ru42
+вооруженного	ru26
+вооруженное ограбление	ru12
+вооруженные	ru30
+вооруженные силы	ru12
+вооруженныи	ru27
+вооруженныи конфликт	ru12
+вооруженныи преступник	ru12
+вооруженныи разбои	ru12
+вооруженных	ru34
+вооружены	ru26
+вооружи	mk26
+вооружить	ru30
+вооружува	mk26
+вооружувања	mk26
+вооружување	mk35
+воочию	ru31
+гав	mn35 ru32
+гав гав	ru12
+гава	uk26
+гавазн	tg35
+гаваии	kk35 ky35 tg35 ru34
+гаваиская гитара	ru12
+гаваиские острова	ru12
+гаваискии	ru26
+гаваискии язык	ru12
+гавал	mn35
+гаван	tab4
+гавана	be35 ru27 uk26 ce4 cv4
+гавани	ru27
+гаванськии	uk26
+гавань	ru37 uk35 kk35 ky35 be35 alt4
+гавані	uk26
+гавар	mn35
+гаваркі	be35 ru12
+гаварлівы	be35
+гаварыць	be35
+гаварэнне	be35
+гаварэньне	be35
+гаваі	be35 uk34
+гавдан	myv4
+гавиал	ru12
+гавкати	uk26
+гавкать	ru26
+гавкнути	uk12
+гавкіт	uk26
+гавно	uk25
+гавол	mk26
+гаволи	mk23
+гаволите	mk34
+гаволот	mk34
+гаволски	mk24
+гаволче	mk12
+гаволштина	mk12
+гаворка	be35
+гавот	ru26
+гавр	ru26
+гавра	bg32
+гавран	mk34 sr12
+гавриил	ru32
+гаврил	mk36 bg23
+гаврило	uk34
+гаврилюк	uk28
+гавриіл	uk26 rsk4
+гавҳар	tg35
+гавҳарак	tg35
+дснс	uk32
+зеҳ	tg35
+зеҳн	tg35
+зеҳни сунъи	tg35
+зжаць	be35
+къкря	bg12
+къкъаркъкъа	xdq4
+къкъвяш	xdq4
+къкънꙗ	cu4
+къкъужа	xdq4
+къкъум	xdq4
+пүліш	kk35
+урхи	mn35
+урхьу	dar4
+цеи	uk60 ddo4
+цеиво	uk12
+цеилон	ru26 uk26 bg12
+цеилонскии	ru26
+цеихгауз	ru26
+шизма	mk26 sr12
+шизо	ru12
+шизоидно разстроиство на личността	bg12
+шизоидное личностное расстроиство	ru12
+шизоидное расстроиство личности	ru12
+шизофрени	mn35
+шизофреник	ru27 uk12
+шизофрения	bg35 kk35 ky35 ru32 ba4 tt4
+шизофренија	mk32 sr12
+шизофренічнии	uk12
+шизофренія	uk33
+шизоіднии розлад особистості	uk12
+єс	uk54
+џул	mk28 sr12
+џули	mk38 sr12
+џулија	mk35 sr12
+џулијан	mk28
+ҫимеҫ	cv4
+էնգելս	hy35
+իռացիոնալ	hy35
+իռացիոնալ թիվ	hy35
+տինաբառիս	xcl4
+տինիտուս	hy35
+הגמוניה	he30
+הגמור	he27
+הגמל	he29
+הגמר	he34
+הגמרא	he32
+זום	he27
+חצר	he43 hbo4
+חצרות	he27
+מסי	he30
+מסיבה	he36
+מסיבה \ מסבה	he12
+מסיבות	he35
+מסיבי	he36
+מסיבת	he36
+מסיבת עיתונאים	he12
+מסיבת עיתונאים \ מסבת עתונאים	he12
+מסיג גבול	he12
+מסידור	he26
+מסיים	he32
+מסיימים	he28
+מסיימת	he28
+מסייע	he32
+מסייעים	he28
+מסייעת	he30
+מסילות	he28
+מסילת	he29
+מסילת ברזל	he12
+מסילת רכבת	he12
+מסים	he39
+מסין	he28
+מסינה	he27
+מסיני	he27
+מסיף	he26
+מסיק	he36
+מסיר	he28
+מסירה	he39
+מסירות	he29
+מסירת	he30
+נפט	he43
+נפטא	arc4
+נפטון	he33
+נפטוניום	he26
+נפטר	he46
+נפטרה	he32
+נפטרו	he28
+נפטרים	he26
+נפטרת	he28
+باھ	sd35
+باھا	ug35
+باھا بەرمەك	ug35
+باھا بەلگيليمەك	ug35
+باھا تۆۋەنليمەك	ug35
+باھا جەديۋيلي	ug35
+باھا جەدۋيلي	ug35
+باھا سوريماق	ug35
+باھا سۆزي	ug35
+باھا سۇندۇرماق	ug35
+باھا سېليشتۇرميسي	ug35
+باھا قويماق	ug35
+باھا قويۇش	ug35
+باھا قويۇپ سېتيش	ug35
+باھا كۆرسەتمەك	ug35
+باھا مەلۇم قيليش	ug35
+باھا نيسبيتي	ug35
+باھا يورني	ug35
+باھا ييندېكسي	ug35
+باھا يۆرليمەك	ug35
+باھا يۆرلەش يۈزلينيشي	ug35
+باھا يۇرۇشي	ug35
+باھا يېتيكېتكيسي	ug35
+باھا پەرقي	ug35
+باھا چۈشمەك	ug35
+باھادا يول قويۇش	ug35
+باھادير	ug35
+باھار	ug35
+باھار بايريمي	ug35
+باھار بېغيشليميسي	ug35
+باھار تۈسي	ug35
+باھار سەيليسي	ug35
+باھار شاميلي	ug35
+باھار قارليري	ug35
+باھار مەنزيريسي	ug35
+باھار يامغۇري	ug35
+باھار يايريميسي	ug35
+باھار يوتتۇريسي	ug35
+باھار يېتيپ كەلمەك	ug35
+باھار چۈشي	ug35
+باھار ۋە كۈز	ug35
+باھارديكي بامبۇك نوتيسي	ug35
+باھارليق زيياپەت	ug35
+باھارنيڭ ييككنچي يېيي	ug35
+باھارنيڭ يۈچ يېيي	ug35
+باھارگۈل	ug35
+باھاسي	ug35
+باھاسي يۆسمەك	ug35
+باھاسي چۈشمەك	ug35
+باھاسي چۈشۈرۈلگەن بۇيۇم	ug35
+باھاسيغا چيققاندا ساتماق	ug35
+باھاسيني توختاشماق	ug35
+باھاسيني سۆزلەشمەك	ug35
+باھاسيني كۆرسەتمەك	ug35
+باھاسيني يۆستۈرمەك	ug35
+باھاسيني يېيتماق	ug35
+باھاسيني چۈشۈرمەك	ug35
+باھاسيني چۈشۈرۈپ ساتماق	ug35
+باھاغا سۇندۇرماق	ug35
+باھاغا سۇندۇرۇش	ug35
+باھالاش	ug35
+باھالاش تەريزيديكي تەرجيميھال	ug35
+باھالاش سۆزي	ug35
+باھالاپ بېكيتمەك	ug35
+باھالاپ تەكشۈرۈش	ug35
+باھالاپ مۇكاپات بەرمەك	ug35
+باھالاپ ييزاھليماق	ug35
+باھالاپ پەرقلەندۈرمەك	ug35
+باھاليق	ug35
+باھاليماق	ug35
+باھاما	ug35
+باھامالار	ug35
+باھانا	ug35
+باھاني تۆۋەنليتيپساتماق	ug35
+باھاني تەڭشيمەك	ug35
+باھاني مۇقيملاشتۇرماق	ug35
+باھاني يۆستۈرمەك	ug35
+باھاني چۈشۈرمەك	ug35
+باھاني چۈشۈرۈش	ug35
+باھاني چۈشۈرۈشكە مەجبۇرليماق	ug35
+باھاني چۈشۈرۈپ سېتيش	ug35
+باھانيڭ يۆرليشيني كۈتمەك	ug35
+باھانە	ug35
+باھانە بولماق	ug35
+باھانە بيلەن	ug35
+باھانە تاپماق	ug35
+باھانە قيلماق	ug35
+باھانە قيليپ	ug35
+باھانە ييزليمەك	ug35
+باھايييليك	ug35
+باھر	ur22
+بنەريا ھيندي	ku35
+بنەمالە	ckb4
+بنەماڵە	sdh4
+بنەوشە	ckb4
+بنەوشەيي	ckb4
+بڕيار	ckb4
+تۇت	ug35
+تۇت دەريخي	ug35
+تۇتاش	ug35
+تۇتاش تاغ تيزميسي	ug35
+تۇتاش تاغلار	ug35
+تۇتاش زەنجير	ug35
+تۇتاش قاچيلار	ug35
+تۇتاش قيزيل	ug35
+تۇتاش قەدەم	ug35
+تۇتاش كەتكەن	ug35
+تۇتاش كەتكەن تاغ	ug35
+تۇتاش يورۇن	ug35
+تۇتاش يول	ug35
+تۇتاش يوللۇق تېلېۋيزييە	ug35
+تۇتاش يۈچ ياھاڭ	ug35
+تۇتاش ھەرپ	ug35
+تۇتاشتۇ	ug35
+تۇتاشتۇرغۇچي	ug35
+تۇتاشتۇرم	ug35
+تۇتاشتۇرماق	ug35
+تۇتاشتۇرۇۋالماق	ug35
+تۇتاشليق	ug35
+تۇتاشماق	ug35
+تۇتال	ug35
+تۇتام	ug35
+تۇتام تارميقي	ug35
+تۇتامسيز	ug35
+تۇتامغا چيقمايديغان	ug35
+تۇتامغا چيقمايديغان نەرسيلەر	ug35
+تۇتامغا چيمايديغان	ug35
+تۇتامي يوق	ug35
+تۇترۇقسيزليق	ug35
+تۇتقا	ug35
+تۇتقاق كېسەل	ug35
+تۇتقاقليق	ug35
+تۇتقاقليق كېسيلي	ug35
+تۇتقان يورني	ug35
+تۇتقان يوليني يۆزگەرتمەك	ug35
+تۇتقاندا ياغريش	ug35
+تۇتقۇ	ug35
+تۇتقۇن	ug35
+تۇتقۇن قيلماق	ug35
+تۇتقۇن قيليش بۇلاش	ug35
+تۇتقۇن ماشينيسي	ug35
+تۇتقۇنلۇقتا	ug35
+تۇتقۇچ	ug35
+تۇتقۇچلۇق تور	ug35
+تۇتماق	ug35
+تۇتماق ۋە يۆلتۈرمەك	ug35
+تۇتماقماق	ug35
+تۇتي	ug35
+تۇتي قۇش قيزيتميسي	ug35
+تۇتيشيپ تۇرماق	ug35
+تۇتيشيپ كەتكەن	ug35
+تۇتيشيپ كەتمەك	ug35
+تۇتييا	ug35
+تۇتۇرقي يوق	ug35
+تۇتۇرۇق	ug35
+تۇتۇرۇق قەغەز	ug35
+تۇتۇرۇق يوتۇن	ug35
+تۇتۇرۇقسيز	ug35
+تۇتۇرۇقسيز سۆز	ug35
+تۇتۇرۇقسيز نەرسە	ug35
+تۇتۇرۇقسيز گەپ	ug35
+تۇتۇرۇقسيز گەپ قيلماق	ug35
+تۇتۇرۇقسيزليق	ug35
+تۇتۇرۇقلۇق بولماق	ug35
+تۇتۇرۇمي يوق	ug35
+تۇتۇش	ug35
+تۇتۇش بۇيرۇقي	ug35
+تۇتۇش بۇيرۇقي چيقيريش	ug35
+تۇتۇش قيلماق	ug35
+تۇتۇش ۋە يۆلتۈرۈش	ug35
+تۇتۇشماق	ug35
+تۇتۇشۇش	ug35
+تۇتۇشۇپ قالماق	ug35
+تۇتۇشۇپ يۇرۇشماق	ug35
+تۇتۇق	ug35
+تۇتۇق بولۇپ قالماق	ug35
+تۇتۇق تۇمانليق	ug35
+تۇتۇق سيزيق	ug35
+تۇتۇق سيزيقليق سپېكتر	ug35
+تۇتۇق ماددا	ug35
+تۇتۇق يەينەك	ug35
+تۇتۇق ھاۋا	ug35
+تۇتۇقلۇق دەريجيسي	ug35
+تۇتۇلماق	ug35
+تۇتۇلميغان	ug35
+تۇتۇلۇش چوڭلۇقي	ug35
+تۇتۇلۇش ھاليتي	ug35
+تۇتۇلۇشنيڭ ياخيرليشيشي	ug35
+تۇتۇلۇپ قالماق	ug35
+تۇتۇنماق	ug35
+تۇتۇپ بەرمەك	ug35
+تۇتۇپ تۇرماق	ug35
+تۇتۇپ قالماق	ug35
+تۇتۇپ قاميماق	ug35
+تۇتۇپ قويماق	ug35
+تۇتۇپ قېليش	ug35
+تۇتۇپ كۆرمەك	ug35
+تۇتۇپ كېليش	ug35
+تۇتۇپ كېليپ جازالاش	ug35
+تۇتۇپ كەتمەك	ug35
+تۇتۇپ كەلمەك	ug35
+تۇتۇپ ياپيريپ بېريش	ug35
+تۇتۇپ يۆلتۈرۈش	ug35
+تۇتۇپ يېمەك	ug35
+تۇتۇۋالماق	ug35
+تۇتۇۋېليش قابيليييتي	ug35
+تۇتۇۋېليپ قويۇۋەتمەسليك	ug35
+تۇتۇۋېليپ ياپيريپ بەرمەك	ug35
+تۇتېم	ug35
+ديب	ar40 egy4 arz4 ary4 ajp4
+ديبا	fa26
+ديباجه	ar28
+ديباچه	fa12 fa-AF4
+ديباچہ	ur35
+ديباچے	ur23
+ديباگ كردن	fa12
+ديبك	ota4
+ديبلودوكس	ar12
+ديبوران	ug35
+ديبيق	ug35
+سوف	ar55
+سوفا	ar26 fa12
+سوفار	ota4
+سوفت	ar27
+سوفوكليس	ar26
+سوفي	fa25
+سوفيا	fa34
+سوفيات	ar26
+سوفياتي	ar26
+سوفياتيه	ar26
+سوفيت	ar26
+سوفيتي	ar26
+سوفيزم	ug35
+سوفيستيكا	ug35
+سوفيصد	ur21
+سوفيه	fa12
+سوفييت	ar26
+سوفييتي	ar26
+سوفييە	ug35
+سوفٹ	ur27
+طاك	ota4
+عزا	ar32 ur26 fa26 acw4
+عزاء	ar38
+عزابے دے	ush4
+عزادار	fa35
+عزاداران	fa25
+عزاداروں	ur22
+عزاداري	fa33 ur29
+عزام	ar28
+عزاي	fa26
+عزايم	ur32
+كش	fa48 ush4
+ليو	fa35 ar32 ur28 tly4
+ليوا	ur30
+ليوار	ota4
+ليوارد	ar26
+ليوان	fa44
+ليوبليانا	ps35 ar26 fa12 ur12
+ليوجو	ar12
+ليور	ur36
+ليور پول	pnb4
+ليورموريوم	fa12
+ليورپول	fa42 mzn4
+ليوس	ur21
+ليوسطونيه	ar12
+ليوصطونه	ar12
+ليوك	ur22
+ليول	ur32
+ليوم	ar36
+ليومين	ar27
+ليون	ar42 ur39 fa34 ota4
+ليون شهري	ota4
+ليونارد	fa28 ar28
+ليوناردو	fa27 ar26
+ليونل	fa26
+ليوني	ur22 ush4
+ليونيل	ar30
+ليونگ	ur22
+ليوي	ur22
+ليويز	ur25
+ليويليلر	azb4
+ليويو	ur12
+ليوں	ur12
+ملء	ar41
+هګۍ	ps35 pst4
+ورد	ar48 fa41 ur28 ckb4 apc4 ajp4
+ورد بلدي	ar12
+وردا	ar29
+وردار	fa23
+وردبين	ckb4
+وردت	ar33
+وردش	ush4
+وردك	fa31
+وردنه	fa12
+ورده	ar40 arz4
+ورده بلدي	ar12
+وردي	ur40 ar38 ps35 fa23 ary4
+وردياں	ur20
+ورديه	ar36
+وردپرس	fa30
+وردھن	ur21
+وردە وردە	ckb4
+چپن كي ڀيچڻ	sd35
+چپنؠ	ks4
+گۆ	ckb4
+ہيل	ur24 brh4 ush4
+ہيلا	ush4
+ہيلا بلا	ush4
+ہيلتھ	ur33
+ہيلري	ur26
+ہيلز	ur21
+ہيلميٹ	ur12
+ہيلمٹ	ur24
+ہيلن	ur23
+ہيلو	ur36
+ہيلي	ur36 ush4
+ہيلي كاپٹر	ur12
+ہيليم	pa35 ur12
+ہيلپ	ur27
+ܚܫܡܝܬܐ	syc4
+ܩܪܩܘܪܐ	syc4 tru4
+ܩܪܩܣܐ	syc4
+ܩܪܩܦ	syc4
+ܩܪܩܦܬܐ	aii4 syc4
+ݽݳس	bsk4
+एफएम	hi22
+चक	ne35
+चोक	ne35 hi22
+चोकर	hi12 bho4
+चोकलद	kok4
+चोक्ची	xsr4
+चोक्पा	lrr4
+चोक्‍चि	lrr4
+ढरकी	hi12
+थका	hi35
+थकाऊ	hi12
+थकान	hi40
+थकावट	hi33
+लीन	hi38
+लीना	hi26
+लीनाति	hi12 sa4
+আধ	bn39
+কবি	bn52 as4
+কবিগুরু	bn24
+কবিতা	bn51 as4
+কবিতাটি	bn29
+কবিতায়	bn32
+কবিতার	bn36
+কবিদের	bn29
+কবির	bn37
+কবিরা	bn24
+কবিরাজ	bn27
+বিন	bn40
+বিনতে	bn26
+বিনম্র	bn27
+বিনয়	bn28
+বিনয়ী	bn29
+বিনয়ের	bn25
+বিনষ্ট	bn40
+বিনা	bn48 as4
+বিনামূল্য	bn30
+বিনামূল্যে	bn38
+বিনামূল্যের	bn28
+বিনায়ক	bn23
+বিনাশ	bn35
+বিনাশ্রম	bn24
+বিনিময়	bn37
+বিনিময়ে	bn38
+বিনিময়ের	bn28
+বিনিয়োগ	bn49
+বিনিয়োগকারী	bn39
+বিনিয়োগকারীদের	bn28
+বিনিয়োগকারীরা	bn29
+বিনিয়োগে	bn28
+বিনিয়োগের	bn32
+বিনীত	bn27
+বিনোদ	bn24
+বিনোদন	bn48
+বিনোদনমূলক	bn24
+বিনোদনের	bn32
+বিন্দাস	bn26
+বিন্দু	bn44 as4
+বিন্দুতে	bn24
+বিন্দুমাত্র	bn30
+বিন্দুর	bn24
+বিন্ধা	as4
+বিন্যস্ত	bn23
+বিন্যাস	bn29
+বিন্যাসকৰণ	as4
+বিন্যাসে	bn23
+ਦਾਨ	pa35
+ਦਾਨਸ਼ਮੰਦ	pa35
+ਦਾਨੀ	pa35
+ਸੁੰਗੜਨਾ	pa35
+ਸੁੰਘਣਾ	pa35
+ਸੁੰਡ	pa35
+ਸੁੰਡੀ	pa35
+ਸੁੰਢ	pa35
+ਸੁੰਦਰਤਾ	pa35
+ਸੁੰਦਰੀ	pa35
+ਸੁੰਨ	pa35
+ਸੌ	pa35
+રમત	gu35
+રમતગમત	gu35
+ଅବାଚିକା	or4
+ପଥିକ	or4
+ବନାରସ	or4
+அகதி	ta38
+அகதிகளாக	ta27
+அகதிகள்	ta33
+அகத்திய	ta28
+அகத்தியர்	ta32
+ஈனம்	ta12
+கௌளி	ta12
+ఆదేశము	te35
+ఆదేశించు	te35
+రాశి	te35
+రాశి చక్రము	te35
+రాశిపోయు	te35
+ആശുപത്രി	ml35
+ദിവസം	ml35
+ദിവസേന	ml35
+ദിവ്യ	ml35
+ദിവ്യം	ml35
+ദിവ്യമായ	ml35
+ബൈലോറഷ്യന്	ml35
+മതവിശ്വാസം	ml35
+පත්තරේ	si35
+පත්තුකරනවා	si35
+ලිබියාව	si35
+හලෝ	si35
+ขนแกะ	th35
+ขนแข็ง	th35
+ขนแพะ	th35
+ซึ่ง	th35
+ซึ่งก่อให้เกิดความเจ็บปวด	th35
+ซึ่งคุ้มครอง	th35
+ซึ่งต้องพิสูจน์	th35
+ซึ่งทรยศ	th35
+ซึ่งปาก	th35
+ซึ่งมองเห็นได้ด้วยตาเปล่า	th35
+ซึ่งสร้างสรรค์	th35
+ซึ่งอารักขา	th35
+เกฮ	lwl4
+โคอาที	th35
+โคอาลา	th35
+ຄິງ	lo35
+ນິວ ຄາເລໂດເນຍ	lo35
+ນິວ ອໍລີນ	lo35
+ນິວ ອໍລີນສ໌	lo35
+ນິວ ໄຕ້ຫວັນ ໂດລ່າ	lo35
+ນິວຊີແລນ	lo35
+ນິວຊີແລນ ໂດລ່າ	lo35
+ນິວຊີແລນດ໌	lo35
+ນິວອໍລີນ	lo35
+ນິວອໍລີນສ໌	lo35
+ນິວເຈີຊີ	lo35
+ນິວເດລີ	lo35
+ນິວເມັກຊິໂກ	lo35
+ນິວແຮມເຊຍ	lo35
+ນິວແຮມເຊັຽ	lo35
+ໄຮເປີລິ້ງ	lo35
+ཉུག་རུམ	bo35
+သပုန်	mnw4 rki4
+အေသင်	my35
+အေသင်မြို့	my35
+ဤသာ	my35
+კჵაკამ	bbl4
+პ	ka35
+სლავთმცოდნეობა	ka35
+სლავი	ka35
+სლავიანური	ka35
+სლავისტიკა	ka35
+სლავური	ka35
+სლალომი	ka35
+ტუჶა	lzz4
+ცამეტი	ka35
+ቪሊነስ	am35
+ቴክኖሎጂ	am35
+ቴክኖዎሎጂ	am35
+እጅጌ	am35
+ጉሮሮ	am35
+ᐊ'ᐊ'ᐋᒃ	iu4
+ខ្ចប់	km35
+ខ្ចាត់	km35
+ខ្ចាយ	km35
+ខ្ចី	km35
+ខ្ចោះ	km35
+ខ្ចៅ	km35
+ខ្ចៅឈ្មោល	km35
+ខ្ចៅញី	km35
+គូប	km35
+គូប្រជែង	km35
+នំកែកឃឺ	km35
+នំក្រូសង់	km35
+លលា	km35
+លលាដ៍ក្បាល	km35
+លលាតែ	km35
+ᠪᡠᡩ᠋ᠠ	mnc4
+ᠪᡠᡩᠠ ᠠᡵᠠᠮᠪᡳ	mnc4
+ᦙᦲ	khb4
+ⵉⴱⵉⴱⴸ	tzm4
+ⵜⵥⴰ	tzm4
+あね	ja12
+げろる	ja12
+ふんしん	ja12
+シュワルツ	ja27
+シュワルツェネッガー	ja26
+シュワー	ja26
+セルロイド	ja26
+セルロース	ja28
+タペストリー	ja31
+ドラゴン	ja46
+ドラゴンフルーツ	ja12
+ドラゴンボート	ja12
+ヒグマ	ja30
+ペルセウス	ja29
+ペルセウス座	ja12
+ホウライショウ	ja12
+䂺	yue35
+䢴	yue35
+丸め込む	ja26
+主日學	yue35
+互いの	ja12
+付与する	ja12
+低俗な	ja12
+傮	yue35 hak35
+入京	ja26
+兩必先	wuu35
+分封	yue35 nan35 ja26
+双書	ja26
+口笛	ja32
+咫	yue35
+回転寿司	ja12
+墨	ja37 yue35 wuu35 hak35 ko12 ryu4 mvi4 ams4
+島流し	ja26
+希求	ja27
+平武	yue35
+悢	yue35
+悪運	ja26
+憂喜	ja12
+招遠	yue35
+握手する	ja12
+撟	yue35 hak35 ja12 ko12 vi12
+暮らし	ja47
+暮らしを立てる	ja12
+松茸	ja30
+梜	yue35 hak35
+沙	ja41 yue35 wuu35 hak35 ko12 vi12 gan4 cjy4 lzh4 mnp4 cdo4 hsn4
+漸く	ja29
+炖	yue35 hak35 ja12 vi12
+獨生仔	yue35
+珠江	yue35 ja26
+生産構造	ja12
+疑い深い	ja26
+真珠貝	ja26
+磁束	ja26
+礼砲	ja26
+福音の伝道者	ja12
+肊	yue35
+胸腺腫	ja12
+蒇	yue35
+袄	yue35 vi12
+複写する	ja12
+辛巴威	nan35
+鈾 /铀	yue35
+錆びる	ja26
+鐵道	cjy4
+雪風巻	ja12
+順化	yue35
+顸	yue35
+魚網	wuu35
+鱵	yue35
+ꁲ	ii4
+ꌦꄳ	ii4
+ꏃꂠ	ii4
+ꖏꔸꘂꘋ	vai4
+ꜥwn jb	egy4
+ꡅꡘ	xng4
+ꪠ꫁ꪱ	blt4
+ꮵꮓꮝꭶ	chr4
+가맹하다	ko12
+게이지	ko25
+계속	ko55
+고혈당증	ko12
+굴허ᇰ	okm4
+금은	ko12
+기니	ko33
+나이피다우	ko12
+납매	ko12
+도쿄사람	ko12
+로메	ko12
+론	ko51
+루수이	ko12
+보이다	ko12
+보츠와나	ko12
+불상사	ko12
+브루네이	ko12
+사관학교	ko12
+서부 도이췰란드	ko12
+서부 아프리카	ko12
+숨소리	ko25
+약국	ko40
+어려운	ko36
+어려운데	ko22
+오실로스코프	ko12
+완전 새	ko12
+우동	ko37
+유공자	ko28
+유학생	ko36
+음식물	ko36
+이물	ko12
+전자파	ko24
+찔구배나무	ko12
+채심	ko12
+천막	ko34
+코난	ko40
+택시	ko46
+패배자	ko21
+홍조	ko34
+𐌘𐌀𐌍𐌖 class inanimate	ett4
+𐌰𐌻𐌳𐍃	got4
+𐌰𐌻𐌳𐍉𐌼𐌹𐌽	got4
+𐍃𐍀𐌹𐌻𐌻	got4
+𐍃𐍀𐌹𐌻𐌻𐌰	got4
+𐍃𐍀𐌹𐌻𐌻𐍉𐌽	got4
+𐤒𐤁𐤏	phn4
+𑀖𑀡	pra4
+𒈣𒁻	akk4 sux4
+𒊭𒂵𒀭	hit4
+𒐏	sux4
+𗏓	txg4
+𗟐	txg4
+𗯍	txg4
+𗿊	txg4
+𘟄	txg4
+𞤶𞤫𞥅𞤪𞤫	ff4

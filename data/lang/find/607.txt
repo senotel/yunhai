@@ -1,0 +1,3840 @@
+'mbari	scn4
+'mbollo	nap3
+'mbriacone	nap3
+'mbruglione	nap4
+1.er trimestre	es12
+a p'assissi	scn3
+a p:d g38	egy3
+a paciencia e uma virtude	pt3
+a pae	ty4
+a pagamento	it12
+a pai adao	pt3
+a paine	fro4
+a paisana	pt3
+a palavra e de prata, o silencio e de ouro	pt3
+a palo seco	es12
+a palos	es12
+a pan pedir	gl35
+a pancia in giu	it3
+a par de	gl35
+a parler franc	fr3
+a parole siamo tutti bravi	it12
+a parole so' bravo anch'io	it12
+a part	ca12 fr3
+a part ca	fr3
+a part de	ca12
+a parte	la35 it12 pt3
+a parte cio	it3
+a partes iguales	es12
+a participa	ro12
+a partir de	gl35 es12 pt12 ast4 ia4 oc4
+a partir de agora	pt12
+a partir de ahora	es12
+a partir de maintenant	fr3
+a partir de zero	fr3
+a partire da	it12
+a pas de loup	fr3
+a pas feutres	fr3
+a paso tirado	es12
+a pasos agigantados	es12
+a patadas	es12
+a patatin	es3
+a patto che	it12
+a pau	haw4
+a pauc pres	oc3
+a pawene	wa4
+a pe	gl22 pt3
+a pecorina	it12
+a pedagna	it12
+a pedepsi	ro12
+a pedi	scn4
+a peine	fr3
+a peldabeszedek konyve	hu3
+a penes	ca12
+a pequena escala	gl35
+a pequena sereia	pt12
+a perdida	es3
+a perdua	ca3
+a perpetuidad	es12
+a perpetuite	fr3
+a perro flaco todo son pulgas	es12
+a perro flaco, todo son pulgas	es12
+a persecuta	ro12
+a perte	fr3
+a pesar de	es12
+a pesar de ello	es12
+a peste	gl35
+a petite echelle	fr3
+a peu	ca12 swb3 zdj3
+a peu de choses pres	fr3
+a peu pres	fr3 nrf3
+a phien	vi3
+a phu han	vi3
+a pi a	vi3
+a piacere	it12
+a piacimento	it12
+a picco	it12
+a pie	es12 ast4
+a pied	fr3
+a piedi	it12
+a piedi nudi	it12
+a pierde	ro12
+a pies pelados	es12
+a pique	es12
+a pirdirisi u pilu	scn3
+a pis dischas	wa3
+a pis dschas	wa3
+a piu non posso	it3
+a piu tardi	it3
+a pix	ii4
+a planta	ro12
+a plat	fr3
+a plati cu aceeasi moneda	ro3
+a plein gaz	fr3
+a plein regime	fr3
+a plein temps	fr3
+a plena escala	es12
+a plena llum	ca12
+a plena llum del dia	ca12
+a plena luz	es12
+a plena luz del dia	es3
+a plena luz do dia	gl22
+a plente	fro3
+a ploua cu galeata	ro3
+a plus	fr3
+a plus dans le bus	fr3
+a plus tard	fr3
+a plusieurs reprises	fr3
+a plusieurs reprises a maintes reprises	fr3
+a poc a poc	ca12
+a poco a poco	it12 ast4
+a poco que	es12
+a podobne	cs3
+a poenne	wa4
+a pogipogi	niu4
+a poil	fr3
+a point	fr3
+a pokke	af22
+a pokolba vezeto ut joszandekkal van kikovezve	hu3
+a ponto de	pt12
+a popa	es12
+a poquitos	es12
+a portas fechadas	pt12
+a portata di mano	it12
+a porte chiuse	it12
+a portee de main	fr3
+a portuguesa	ia4 jv4 ln4 tet4
+a posta	ca12
+a posteriori	es12 fr12 pt12 de12 it12 pl12 cs12 no12 da12
+a posto	it12
+a praga	gl35
+a pratica faz a perfeicao	pt3
+a precipizio	it12
+a predikator konyve	hu3
+a predovsetkym	sk3
+a premiere vue	fr3
+a prendre ou a laisser	fr3
+a presa	gl22
+a prescindere	it12
+a prescindere da	it12
+a presencia	es12
+a present	fr3
+a pressa e a inimiga da perfeicao	pt3
+a presto	it12
+a prestu	scn4
+a prezenta	ro12
+a prima vista	it12
+a primeira vista	pt3
+a primera luz	es12
+a primera sangre	es12
+a primera vista	es12 ca12
+a primeros	es12
+a principio	pt3
+a priori	gl35 la35 es12 fr12 pt12 de12 it12 pl12 nl12 ro12 cs12 no12 da12 fi12
+a pris	sv3
+a prop	ca12
+a propos	fi12 fr3 pl3
+a propos de	fr3
+a proposit	ca3
+a proposito	gl22 it12 es3 pt3
+a proposito de	es3
+a proprement parler	fr3
+a proprio agio	it12
+a prova de balas	pt3
+a prova de bales	ca12
+a prova de fogo	pt3
+a proximite	fr3
+a prueba de balas	es12
+a prueba de tontos	es12
+a psik	pl12
+a puding probaja az eves	hu3
+a puerta cerrada	es12
+a pulso	es12
+a puncto	lb4
+a pune caruta inaintea cailor	ro3
+a pune sare pe rana	ro3
+a punt de	ca12
+a punta de pistola	es12 ca12
+a punta pala	es12
+a punto	es12
+a punto de	gl35 es12
+a puntu de	ast4
+a pus sovint	wa3
+anh	vi63 en27 ppl3
+anh ao	vi3
+anh ay	vi3
+anh cat loi	vi3
+anh chi em	vi3
+anh chong	vi3
+anh chot lam vua xu mu	vi3
+anh chup man hinh	vi3
+anh dung	vi3
+anh em	vi12
+anh giao	vi3
+anh ho	vi3
+anh hung	vi3
+anh hung ban phim	vi3
+anh hung tuong ngo	vi3
+anh huong	vi3
+anh khoa than	vi3
+anh loa the	vi3
+anh mat	vi3
+anh nang	vi3
+anh ngu	vi3
+anh nhin	vi3
+anh noi ba chieu	vi3
+anh or anh trai	vi12
+anh quoc	vi3
+anh re	vi3
+anh sang	vi3
+anh sang mat troi	vi3
+anh sao	vi3
+anh tai	vi3
+anh thanh	vi3
+anh that	vi3
+anh thu	vi3
+anh thuong em	vi3
+anh tien	vi3
+anh trai	vi12
+anh trang	vi3
+anh tu chup	vi3
+anh tu suong	vi3
+anh tuc	vi3
+anh vo	vi3
+anh yeu em	vi3
+anha	oc4 es3
+anhaben	de33
+anhaenger	da3
+anhaengertraek	da12
+anhafal	cy35
+anhafaledd	cy35
+anhaften	de26
+anhaga	ang4
+anhalla om	sv3
+anhallen	sv22
+anhalt	de33
+anhalten	de39
+anhaltend	de32
+anhaltende	de26
+anhaltenden	de25
+anhalter	de23
+anhaltspunkt	de33
+anhaltspunkte	de27
+anhanchakua	tsz4
+anhand	de45
+anhang	de39
+anhanga	tpw4
+anhanga rata	tpw3
+anhanga retama	tpw4
+anhangare	sv28
+anhangen	de22
+anhanger	de33
+anhangerin	de13
+anhangern	de15
+anhangerschaft	de17
+anhangevorrichtung	de13
+anhangig	de17
+anhanglich	de14
+anhanglichkeit	de13
+anhangsel	de16
+anhangsilbe	de3
+anhanguera	pt23
+anhanken	lb3
+anhara	pt12
+anharddu	cy35
+anhardir	fro4
+anhatapu	tsz4 pua4
+anhauchen	de26
+anhaufen	de14
+anhaufung	de14
+anhawster	cy35
+anhdi	taa4
+anheben	de35
+anhebung	de23
+anheddu	cy35
+anhedhadow	kw4
+anhedhek	kw4
+anheften	de26
+anheiltys	gv4
+anheimelnd	de26
+anheizen	de29
+anhel	ca35 oc3
+anhela	eo35 io4 oc3
+anhelado	eo35
+anhelante	es26
+anhelar	es26 ca26 io4
+anhelegar	io4
+anheler	fr3
+anheleri	eo35
+anheli	eo35 krl4
+anhelitus	la35
+anhelo	es36 eo35 la35 io4
+anheloso	es12
+anhels	ca22
+anhelus	la35
+anhembi	pt23
+anhepgor	cy35
+anhepgorol	cy35
+anherre	aer4
+anheuern	de29
+anhewul	kw4
+anhi	ceb4 cic4
+anhidraso	es12
+anhidre	ca26
+anhidrid	ca13
+anhidrid carbonic	ca3
+anhidrida	ro3
+anhidrida acetica	ro3
+anhidrida carbonica	ro3
+anhidrido	eo35 es13
+anhidrido carbonico	es3
+anhidrido carbonico solido	es3
+anhidrido karboniko	eu35
+anhidrido sulfurico	es3
+anhidrido sulfuroso	es3
+anhidried	af35
+anhidro	es26
+anhidru	ro12
+anhieb	de27
+anhil	tmh4
+anhing	hil4
+anhir	shi4
+anhit anokfilli	cic4
+anhit ishtanokfilli	cic4
+anhmenzyoz	za4
+anho	pt26 kea4 gun4 mwl4 tpw3
+anhohe	de19
+anhola	zea4
+anholde	da31
+anholdelse	da38
+anholdelsen	da22
+anholdt	da36 no26
+anholdte	da23
+anholt	da23
+anhonanus	kw4
+anhopning	sv26
+anhoren	de18
+anhorig	sv23
+anhoriga	sv19
+anhoriginvandring	sv9
+anhorn	ang4
+anhort	de13
+anhorung	de24
+anhostatu	xum4
+anhoui	wa4
+anhrefn	cy35
+anhrefnus	cy35
+anhrwythedig	cy35
+anhuelen	lb4
+anhui	fr26 pt26 de26 pl26 sv26 en25 id12 lv3
+anhui universitat	de3
+anhuj	hu12
+anhujo	eo35
+anhujus	lt12
+anhun	cy35
+anhunanol	cy35
+anhunedd	cy35
+anhveih	za4
+anhwei	sv12
+anhwek	kw4
+anhwylder	cy35
+anhwylder bwyta	cy35
+anhwylder deubegwn	cy35
+anhwylder diffyg canolbwyntio a gorfywiogrwydd	cy35
+anhwylus	cy35
+anhyblyg	cy35
+anhydawdd	cy35
+anhydraza weglanowa	pl3
+anhydre	fr26
+anhydrid	de26 sv12
+anhydride	fr26
+anhydride acetique	fr3
+anhydride carbonique	fr12
+anhydride sulfureux	fr12
+anhydridi	fi12
+anhydrin	cy35
+anhyfedr	cy35
+anhyfryd	cy35
+anhygoel	cy35
+anhysbys	cy35
+anhysbysyn	cy35
+arə qinie	tly4
+arəf	rif4
+arəhenətina	ewo4
+arəmenia	ewo4
+arənc	klj4
+ca₅₃	pnu4
+etf	en31 de23
+etfingro	eo35
+fɔːk²¹	zyg4
+fɔːn³¹	zyg4
+gwe	cy35 br4 kw4 mhi4 srn4 txg4 ckb3
+gwe corryn	cy35
+gwe fyd eang	cy22
+gwe pryf cop	cy35
+gwe pryf copyn	cy35
+gwe rwydo	cy22
+gwe'edaa	irk3
+gwe'eedo	irk4
+gwead	cy35
+gweadedd	cy35
+gweadur	cy35
+gweadwaith	cy35
+gweb	bar4
+gweba	zu35
+gwecke	ckb3
+gwedd	cy35
+gweddaidd	cy35
+gweddi	cy35
+gweddi'r arglwydd	cy35
+gweddill	cy35
+gweddillion	cy35
+gweddio	cy22
+gweddol	cy35
+gweddus	cy35
+gweddw	cy35
+gweder	kw4
+gweder miras	kw3
+gweder myras	kw4
+gwedh	kw4
+gwedhan	kw4
+gwedhen	kw4
+gwedhen grappys	kw4
+gwedhen krabbys	kw4
+gwedhen nadelik	kw4
+gwedhra	kw4
+gwedhrys	kw4
+gwedhyn	kw4
+gwedla	zu35
+gwedren	kw4
+gwedy	wlm4
+gweedig	cy35
+gweehh	irk4
+gweehhamo	irk4
+gweehn	jam4
+gweem	sco4
+gweeni	awg4
+gweens	tli3
+gweer	irk4
+gwefan	cy35
+gwefl	cy35
+gwefliad	cy35
+gwefr	cy35 wlm4
+gwefrebyr	cy35
+gwefus	cy35
+gwefus fylchog	cy35
+gwegbys	kw4
+gwegil	cy35
+gwegl	bzt4
+gwegwa	ss4
+gwehe	shh4
+gwehilion	cy35
+gwehydd	cy35
+gwehyddu	cy35
+gweiddi	cy35
+gweilgi	cy35
+gweillen fwyta	cy35
+gweinaa	tli3
+gweinidog	cy35
+gweinidogaeth	cy35
+gweinydd	cy35
+gweinyddes	cy35
+gweinyddol	cy35
+gweinyddu	cy35
+gweinyddwr	cy35
+gweirglodd	cy35
+gweithdy	cy35
+gweithgaredd	cy35
+gweithgarwch	cy35
+gweithiad	cy35
+gweithio	cy35
+gweithio allan	cy35
+gweithiwr	cy35
+gweithlu	cy35
+gweithrediad	cy35
+gweithredoedd yr apostolion	cy35
+gweithredol	cy35
+gweithredu	cy35
+gweithredwr	cy35
+gweithwyr	cy35
+gweithwyr y byd, unwch	cy35
+gwejdi	mt22
+gwejjef	mt22
+gwek	bsa4
+gwekibagizo	oj4
+gwekii	ciw4
+gwel	kw4
+gwel kala	kw4
+gweladow	kw4
+gweladwy	cy35
+gweld	cy35 kw4
+gweld eisiau	cy35
+gwele	br4
+gwele skourr	br3
+gwelededd	cy35
+gweledig	cy35
+gwelednik	kw4
+gwelen hus	kw4
+gwelennik	kw4
+gweles	kw4
+gwelet	br4
+gwelet a ran da gazh er jardin	br4
+gweli	kw4
+gweli bynk	kw4
+gwell	cy35 br4 kw4
+gwell rhywbryd na byth	cy35
+gwella	cy35
+gwellaat	br4
+gwellhe	kw4
+gwelliant	cy35
+gwelloc'h	br4
+gwelloc'h diwezhat eget gwech ebet	br4
+gwellt	cy35 kw4
+gwelltyn	cy35
+gwellwelerezh	br4
+gwels	kw4
+gwelsdebrer	kw4
+gwelsigow	kw4
+gwelt	br4
+gwelw	cy35
+gwelwlas	cy35
+gwely	cy35 kw4
+gwely a brecwast	cy35
+gwely blodau	cy35
+gwely bwnc	cy35
+gwely gwynt	cy35
+gwelyau	cy35
+gwelyau bwnc	cy35
+gwelydd	cy35
+gwen	cy35 en35 tl27 ro27 tr26 ms25 is25 hu24 pt24 nl24 id23 fr23 da23 vi22
+gwen1	hak35
+gwen2	hak35
+gwen3	hak35
+gwenaenn	br4
+gwenan	br4
+gwenanenn	br4
+gwenci	cy35
+gwenci fawr	cy35
+gwendaaseg	oj4
+gwendid	cy35
+gweneira	cy35
+gwenen	kw4
+gwenen sia	kw4
+gwenenen	kw4
+gwener	cy35 br4 bzt4 kw4
+gwener ar groaz	br3
+gwener y groglith	cy35
+gwenga	sn4
+gwengamp	br4
+gwengolo	br4
+gwengwe	ny4
+gwenieithio	cy35
+gwenieithwr	cy35
+gwenieithwraig	cy35
+gwenina	br4
+gwenith	cy35
+gwenith yr hydd	cy35
+gwenithfaen	cy35
+gwenivar	br4
+gwenn	br4 kw4
+gwennel	br4 kw4
+gwennerc'h	br4
+gwennili	br4
+gwennili siminal	br3
+gwennol	cy35
+gwennol ddu	cy35
+gwennol ofod	cy35
+gwennol y muriau	cy35
+gweno	ach4 luo4
+gwenodenn	br4
+gwenola	br4
+gwenon	kw4
+gwent	en29 bzt4
+gwentan	br3
+gwentell	br4
+gwenti	srn4
+gwenton	kw4
+gwenu	cy35
+gwenwialen	cy35
+gwenwyn	cy35
+gwenwyn bwyd	cy35
+gwenwyn llygod	cy35
+gwenwyniad gwaed	cy35
+gwenwynig	cy35
+gwenwyno	cy35
+gwenyn	cy35 kw4
+gwenyn gormes	cy35
+gwenyn meirch	cy35
+gwenyn segur	cy35
+gwenyna	kw4
+gwenynen	cy35
+gwenynen feirch	cy35
+gwenynen fel	cy22
+gwenynen wyllt	cy35
+gwenynwr	cy35
+gwenynwraig	cy35
+gwenynysor	cy35
+gwenynysor yddflas	cy35
+gweplyfr	cy35
+gwer	br4 bzt4 kw4
+gweran	bzt4
+gwerdad	bzt4
+gwerddem	cy35
+gwerddon	cy35
+gwerddyr	cy35
+gwerem	kw4
+gweren	cy35
+gweren eni	cy35
+gweres	kw4
+gwereskynn	wlm4
+gwerin	cy35
+gweriniaeth	cy35
+gweriniaeth canolbarth affrica	cy35
+gweriniaeth corea	cy35
+gweriniaeth ddemocrataidd congo	cy35
+gweriniaeth de affrica	cy35
+gweriniaeth dominica	cy35
+gweriniaeth fanana	cy35
+gweriniaeth ffederal yr almaen	cy35
+gweriniaeth iwerddon	cy35
+gweriniaeth pobl ddemocrataidd corea	cy35
+gweriniaeth pobl tsieina	cy35
+gweriniaeth sofietaidd yr wcrain	cy22
+gweriniaeth sosialaidd fietnam	cy35
+gweriniaeth tsiec	cy35
+gweriniaeth tsieina	cy35
+gweriniaeth y congo	cy35
+gweriniaeth yr ariannin	cy35
+gweriniaetholdeb	cy35
+gwerinieth	kw4
+gwerinlywodraeth	cy35
+gwerinor	kw4
+gwerinvotyans	kw4
+gwerinwr	cy35
+gwerlas	br4 kw4
+gwern	cy35 br4 kw4
+gwernen	cy35
+gwernenez	br4
+gwernenys	kw4
+gwerniar	cy35
+gweronell	br4
+gwerra	mt35
+gwerra bierda	mt35
+gwerra civili amerikana	mt22
+gwerrier	mt35
+gwerriera	mt35
+gwers	cy35
+gwerslyfr	cy35
+gwersyll	cy35
+gwersylla	cy35
+gwersyllfa	cy35
+gwersyllu	cy35
+gwerth	cy35 kw4
+gwerth chweil	cy35
+gwerth eigen	cy35
+gwerth enwol	cy35
+gwerth marchnadol	cy35
+gwertha	kw4
+gwerther	kw4
+gwerthfawr	cy35
+gwerthfawrogi	cy35
+gwerthfawrogiad	cy35
+gwerthiant	cy35
+gwerthji	kw4
+gwerthu	cy35
+gwerthuso	cy35
+gwerthwr	cy35
+gwerthwr gorau	cy35
+gwerthwr pysgod	cy35
+gwerthyd	cy35
+gweryd	cy35
+gwerzhan	br3
+gwes	gcf3 csb3
+gwesiam	bsa4
+gwesigen vor	kw4
+gwesnota	csb3
+gwespedenn	br4
+gwesper	kw4
+gwestai	cy35
+gwestei	wlm4
+gwesteiwr	cy35
+gwesty	cy35
+gwet7	hak35
+gwet8	hak35
+gweta	sn4
+gweth	kw4
+gwethhe	kw4
+gwetsets	lil3
+gwetur	br4
+gweu	cy35
+gweus	kw4
+gweuz	br4
+gwewen	kw4
+gwewyr	cy35
+gwewyrllys	cy35
+gweyllen	cy35
+gweyllen y ffer	cy22
+gweyth	kw4
+gweythor	kw4
+gweythores	kw4
+gweythva	kw4
+gwez	br4
+gwez avalou	br3
+gwez kanell	br3
+gwez padus o deliou	br3
+gwezboell	br4
+gwezda	dsb3
+gwezda z psutom	dsb3
+gwezdka	dsb3
+gwezenn	br4
+gwezenn bourc'hidik	br4
+gwezenn nedeleg	br4
+gwezenn oranjez	br3
+gwezh	br4
+gwezhall	br4
+gwezvoud	br4
+gwezvoudenn	br4
+gwe꞉niˀ	cay4
+gwe꞉seˀ	cay4
+hat	de56 hu53 sv46 tr46 en45 no44 da43 vi42 tk35 ms31 id29 pl26 lv26 tl25
+hat akkor	hu3
+hat aztan	hu3
+hat ca phe	vi3
+hat cacao	vi3
+hat cai dau	vi3
+hat dao lon hot	vi3
+hat ddur	ii4
+hat de	vi3
+hat de cuoi	vi3
+hat dieu	vi3
+hat ga	ii4
+hat gop	ii4
+hat ha nguyen tu	vi3
+hat ha phan tu	vi3
+hat ho tran	vi3
+hat hoi	vi3
+hat hui	vi3
+hat ku	ii4
+hat meg	hu3
+hat nhan	vi3
+hat nhep	vi3
+hat nhua thom	vi3
+hat nhuc dau khau	vi3
+hat nyi	ii4
+hat phi	vi3
+hat ru	vi3
+hat sen	vi3
+hat soi	vi3
+hat tieu	vi3
+hat tric	cy22
+hat trick	eu22 tr12 pl12 lv12 es3 pt3 vi3 ro3 sv3 no3 sl3 nn3
+hat uk	aas3
+hat xi	vi3
+hat yai	de12
+hat ʔey	jup4
+hat'alliy	qu4
+hat'alliykuy	qu4
+hat'ansillay	qu4
+hat'e huli	chp3
+hat'enhihi	mzh3
+hat'es	mzh3
+hat'isah	tzo3
+hat't'o	kap3
+hat1	yue35
+hat6	yue35
+hat7	hak35
+hat8	hak35
+hat:t*y f34	egy3
+hata	tr50 sv44 is39 sw35 sq35 ga35 fi28 ja26 hu19 crh4 fo4 zdj4 ang4 non4
+hata ard	ga35
+hata ayiklama	tr3
+hata ei ole taman nakoinen	fi3
+hata etmek	tr12
+hata hivyo	sw35
+hata keinot keksii	fi3
+hata kidogo	sw35
+hata mpaka	zdj4
+hata yapmak	tr12
+hataa	fi22
+hataal	nv3
+hataalii	nv3
+hataapu	fi13
+hataashi	ja12
+hataavustus	fi3
+hataay	bej3
+hatabang	bnn4
+hatabashira	ja12
+hatabish	cho4
+hataca	es12
+hatachemhinlo'	mzh3
+hatad	sv23
+hatade	sv30
+hatadoir	ga22
+hataekni	is20
+hataetael	uli4
+hataffo	akz4
+hatafo	cic3
+hatag	ceb4
+hatagashira	ja12
+hatahiin	izh3
+hatahuuto	fi13
+hatahya	izh3
+hatai	cjm4 cja4
+hataia	ro12
+hatailla	fi13
+hataily	fi13
+hatainen	fi16
+hatais	tet4
+hataisesti	fi19
+hataisyys	fi3
+hataito	ja12
+hatajarrutus	fi13
+hatajo	es26
+hatak	tl36 cho4
+hatak illi	cho4
+hatakazari	ja12
+hatake	ja26
+hatakehi	mi3
+hatakeino	fi13
+hatakin	tl30
+hatalar	tr32
+hatalari	tr18 is3 fo3
+hatalarin	tr13
+hatalarini	tr14
+hatalasku	fi13
+hatalhposhik	cic4
+hatali	tr30 crh3
+hatali bulmak	tr3
+hatallyal	hu14
+hatalma	hu32
+hatalmaba	hu11
+hatalmaba kerit	hu3
+hatalmak	hu25
+hatalmas	hu53
+hatalmasat	hu26
+hatalmaskodik	hu12
+hatalmaskodo	hu3
+hatalmat	hu33
+hatalmaval visszaelo vezeto	hu3
+hatalmi	hu32
+hatalmi harc	hu12
+hatalmi jatszma	hu3
+hatalmon	hu25
+hatalmon levo	hu3
+hatalom	hu47
+hatalommal	hu28
+hatalomra	hu28
+hatalya	hu11
+hatalyba	hu14
+hatalyon	hu13
+hatalyon kivul helyez	hu3
+hatalyos	hu24
+hatalytalanit	hu3
+hatalytalanitas	hu3
+hatam	hu18 uli4
+hatamerkki	fi13
+hatamu	sw35
+hatan	hu25 ang4 tet3
+hatana	mi3
+hatanorana	mg35
+hatanumeroon	fi15
+hatap	bjn4 gwd4
+hatapiatakw	unm3
+hatapoistumistie	fi13
+hatapushik	cho4
+hatapysaytin	fi3
+hatar	sv41 tk35 hu33 is25 nn4
+hatara	fi30 hu15 izh4
+hataraban	hu15
+hatarai	hu12
+hatarain	hu14
+hatarait	hu15
+hataraki	ja12
+hataraku	ja12
+hataran	hu17
+hatarat	hu14
+hataratkaisu	fi13
+hataratkelo	hu3
+hataratkelohely	hu3
+hatare	sv31
+hatare pitautahi	mi3
+hatarei	mi3
+hatarertek	hu18
+hataretare	mi3
+hatarfelulet	hu3
+hatari	sw35 rmc3
+hatarichiy	qu4
+hatarido	hu27
+hatarii	qu4
+hatarishi	sw35
+hatariy	qu4
+hatarkoltseg	hu3
+hatarnap	hu3
+hatarok	hu17
+hatarokat	hu14
+hatarokon	hu15
+hatarol	hu3
+hatarolt	hu11
+hataron	hu22
+hataror	hu18
+hatarorseg	hu18
+hataros	hu27
+hataroz	hu22
+hatarozat	hu33
+hatarozata	hu13
+hatarozatlan	hu26
+hatarozatlan integral	hu3
+hatarozatlan nevelo	hu3
+hatarozatlan nevmas	hu3
+hatarozatot	hu14
+hatarozatot hoz	hu3
+hatarozni	hu11
+hatarozo	hu3
+hatarozoi eset	hu3
+hatarozos vagy eloljaros ige	hu3
+hatarozoszo	hu3
+hatarozott	hu30
+hatarozott integral	hu3
+hatarozott nevelo	hu3
+hatarozottan	hu32
+hatarozottsag	hu3
+hatarozta	hu14
+hataroztak	hu11
+hatarozza	hu20
+hatarozzak	hu17
+hatarserto	hu3
+hatart	hu19
+hatartalan	hu25
+hatarterulet	hu3
+hatartol	hu12
+hatarvadasz	hu3
+hatarzarat rendel el	hu3
+hatas	hu30 bnn4 xsy4
+hatasa	hu24
+hatasai	hu19
+hatasait	hu16
+hatasanak	hu13
+hatasara	hu23
+hatasat	hu20
+hatasfok	hu17
+hatasi	tr21
+hatasiil	nv3
+hatasini	tr14
+hatasiz	tr13 crh3
+hatasiz kul olmaz	tr3
+hatasizlastirmak	tr3
+hataskor	hu3
+hataskore	hu12
+hataskorebe	hu13
+hataskoret	hu11
+hatasok	hu17
+hatasokat	hu12
+hatasos	hu30
+hatasossag	hu3
+hatassal	hu24
+hatassal van	hu3
+hatasszunetet tart	hu3
+hatast	hu21
+hatastalanit	hu3
+hatastya	izh3
+hatasu	hu20 ja12
+hatasuk	hu11
+hatasuunnitelma	fi3
+hatat	sv24 hu14
+hatat fordit	hu3
+hatathli	nv4
+hatatila	fi19
+hatatilanne	fi15
+hatatiri	rap4
+hatatlan	hu3
+hatats'inhi	mzh3
+hatatu	rap3
+hatauloskaynti	fi13
+hatav	tzo4
+hatavalhe	fi13
+hatavara	fi13
+hatavarjelu	fi13
+hataw	tl29
+hatawasei	uli4
+hatay	tr46 mdh4
+hataya	tr27
+hatayi	tr18
+hataz	bnn4
+hataza	sw35
+hataŋbet	ket4
+hatba szur	hu3
+hatba tamad	hu3
+hatborzongato	hu27
+hatborzongato volgy	hu3
+hatbrott	sv37
+hatch	en38 ms24
+hatchad	wa3
+hatchback	en30 es26 id24
+hatche	wa4
+hatcheat	yol4
+hatcher	en28 is24 ms21
+hatchi	ny4
+hatckatchatur	kuz4
+hatcsigolya	hu3
+hatdin	ch3
+hatdog	tl12 ceb4
+hate	en51 no43 pt37 sk33 fr31 ja31 ro31 tl29 de27 ms27 da26 id26 pl26 sv25
+hate rend dechets	fr3
+hatea	mi3
+hatefulle	no24
+hateg	ro11
+hatekony	hu34
+hatekonyabb	hu17
+hatekonyan	hu24
+hatekonysag	hu21
+hatekonysagat	hu12
+hatel	enm4
+hateliche	enm4
+hatelijk	nl27
+hatelk	stq4
+hatella	st4
+hatemopil	unm3
+haten	nl42 nds4 enm4
+hatene	tet4
+hatepe	mi3
+hatepe papatono	mi3
+hater	no50 en31 it28 nl26 tl25 de23 fr15 ro12
+hatere	enm4
+haterede	enm4
+haterel	enm4 fro4
+haters	en35 tl26 id23 nl22
+haterynge	enm4
+hates	en42 unm3
+hatesum	enm4
+hatet	no32 sv29
+hatetika	mg35
+hateup	su4
+hateves	hu12
+hatewere	nso4
+hateʔ	cwg4
+hatfully	enm4
+hatgerinc	hu3
+hatha	hu35
+hathaata	nsq3
+hathataa	fi13
+hathaway	en33 ms25 is25
+hatheort	ang4
+hatheorte	ang4
+hatheortnes	ang4
+hathiertan	ang4
+hathor	tl23 ms22
+hathoria	tl23
+hathras	hi21
+hathrystingur	is17
+haththol	rhg3
+hati	ms61 id59 tl42 sw35 ig35 cab4 kaw4 kha4 nag4 srm3
+hati berlemak	ms12
+hati fungani	sw35
+hati hati	id3 ms3
+hati miliki	sw35
+hati nurani	id12
+hati ya kusafiria	sw35
+hati ya makubaliano	sw35
+hati ya utambulisho	sw35
+hatia	sw35
+hatian	id24 tl24 ang4
+hatiboonu	srm3
+hatice	tr31
+hatid	tl44 is32 fo3 non3
+hatidarhald	fo3
+hatidarhalda	fo3
+hatidarhold	is10
+hatidarinnar	is17
+hatidarligur	fo3
+hatidin	is21
+hatidina	is18
+hatidinni	is20
+hatidir	is16
+hatidlap	tl12
+hatidleg	is10
+hatidlega	is14
+hatidlegur	is16
+hatidum	is13
+hatif	fr13
+hatign	is11
+hatiin	tl40
+hatiiul	uli4
+hatikointi	fi13
+hatikoity	fi13
+hatiku	ms39 id38
+hatilah	ms34 id32
+hatillano	es12
+hatima	sw35
+hatimaye	sw35
+hatimbilang	tl12
+hatimbilog	tl12
+hatimbulog	tl12
+hatimbutod	tl12
+hatime	crh4
+hatimu	id36 ms34
+hatin	ku35 bcl4
+hatin dinyaye	ku22
+hating	en38 tl28
+hating daigdig	tl3
+hatinggabi	tl39
+hatini	mi4
+hatinig	tl12
+hatinig diglap	tl3
+hatinsihay	tl12
+hatintaon	tl12
+hatinya	id37 ms37
+hatip	tr43
+hatipoglu	tr14
+hatipwɨg	jup4
+hatir	tr20 lad4
+hatira	tr29 crh3
+hatiralar	tr14
+hatiralari	tr13
+hatirang karera	tl3
+hatirang pangmadla	tl12
+hatirasi	tr12
+hatirat	tr3
+hatire	crh4
+hatiri	tr15
+hatiri sayilir	tr3
+hatirina	tr13
+hatirla	tr19
+hatirladim	tr15
+hatirlamak	tr28
+hatirlamaq	crh3
+hatirlamiyorum	tr19
+hatirlar	tr14
+hatirlatan	tr24
+hatirlatir	tr13
+hatirlatiyor	tr16
+hatirlatma	tr25
+hatirlatmak	tr27
+hatirlatti	tr18
+hatirlatuv	crh3
+hatirlav	crh3
+hatirlayin	tr15
+hatirliyor	tr14
+hatirliyorum	tr19
+hatisk	sv32
+hatistaa	fi13
+hatistella	fi13
+hatitaska	hu3
+hatiumwlae	uli4
+hativement	fr13
+hatiwosu	srm3
+hatix	ale4
+hatizsak	hu23
+hatka	akz4
+hatkahdyttava	fi13
+hatkahtaa	fi13
+hatkahtaminen	fi3
+hatkor	hu26
+hatl'aa'	nv3
+hatl'es	chp3
+hatlap	hu12
+hatlar	tr29
+hatlari	tr19
+hatlarini	tr14
+hatlarinin	tr13
+hatlas	szl3
+hatlasowy	szl3
+hatlit	irk4
+hatmatilka	cs26
+hatmetmek	tr12
+hatmi	tr12
+hatnak	hu26
+hatni	hu27
+hato	es31 ja26 hu25 eo22 mi4
+hatoanyag	hu20
+hatod	hu12 bcl4
+hatod og lubong	ceb4
+hatod og patay	ceb4
+hatodik	hu44
+hatodik erzek	hu3
+hatodik osztaly	hu3
+hatoero	hu3
+hatokni	fo3
+hatokor	hu3
+hatokwassi	akz4
+hatol	tl42 hu34 bcl4
+hatolt	hu24
+haton	hu13 odt4 osx4
+hator	id12 no12 lt12
+hatoralog	uli4
+hatos	hu26
+hatosag	hu29
+hatosagi	hu20
+hatosagi engedely	hu3
+hatosagi erkolcsi bizonyitvany	hu3
+hatosagok	hu21
+hatosagokat	hu11
+hatosagoknak	hu12
+hatot	hu24
+hatotanana	mg35
+hatott	hu30
+hatour	fr3
+hatpropaganda	sv26
+hatr	non4
+hatra	hu36
+hatradol	hu3
+hatrafele	hu23
+hatrahagy	hu3
+hatrahagy maga utan	hu3
+hatrahagyott	hu12
+hatrahokol	hu3
+hatrakuld	hu3
+hatralek	hu3
+hatralekos	hu3
+hatralevo	hu27
+hatranez	hu3
+hatrany	hu20
+hatranya	hu15
+hatranyos	hu15
+hatranyos helyzetu	hu3
+hatranyos helyzetu szemely	hu3
+hatranyos megkulonboztetes	hu3
+hatraszalto	hu3
+hatratchatur	kuz4
+hatrea	wa4
+hatrebb	hu13
+hatri	is26
+hats	en40 de28 pau4
+hats'i	ote3
+hats'ihyaa	nv3
+hats'iis	nv3
+hats'ik	yua4
+hats'uts	yua3
+hatsa	abx4
+hatsanditu	eu35
+hatschelen	lb3
+hatscheln	de13
+hatschert	de12 bar4
+hatschi	de26
+hatset	tl12
+hatshi:h	nd4
+hatsi	ceb4 oyd4 ve4
+hatsi'	nv3
+hatsi' ajil'ini	nv3
+hatsi' jil'ini	nv3
+hatsiists'iin	nv3
+hatsikana	mg35
+hatsing	tl12 bcl4
+hatsit	ceb4
+hatsjie	nl26
+hatsjoe	nl26
+hatso	hu35
+hatso ajto	hu3
+hatso fertaly	hu3
+hatso resz	hu3
+hatso szandek	hu3
+hatso ules	hu3
+hatsoh	nv4
+hatsoi ashkiigii	nv3
+hatsu	ja26
+hatsune	ms22
+hatszel	hu3
+hatszog	hu3
+hatszor	hu26
+hatt	no56 sv40 is32 de24 da22 nn4 kw4 lud4
+hatt einspil	is3
+hatta	tr54 ha35 id35 ms33 is26 fo4 smn3 lad3
+hattad	is16
+hattak	cic4 cho4
+hattak aakapassaa ashaꞌ	cic4
+hattak abi'	cic3
+hattak abiꞌ	cic4
+hattak apa'	cic3
+hattak holbaafokha'	cic4
+hattak holbaafokhaꞌ	cic4
+hattak holbaꞌ	cic4
+hattak ihoo tobaꞌ	cic4
+hattak illapa'	cic4
+hattak illapaꞌ	cic4
+hattak losa' aa asha'	cic3
+hattak losaꞌ aa ashaꞌ	cic4
+hattak moma	cic3
+hattak nakni'	cic4
+hattak shawi'	cic4
+hattak shawiꞌ	cic4
+hattak upi homma	cho4
+hattak yoka'	cic4
+hattal	hu12
+hattamakari	is12
+hattamla	hu3
+hattar	sv26 is25
+hattara	fi27 izh4
+hattari	is12
+hattarokfraedi	is3
+hattarsagnord	is3
+hattarsogn	is3
+hattat	tr33
+hattatlik	tr3
+hatte	de51 da26
+hatte gern	de3
+hattefagol	ang4
+hattem	nl24
+hattemager	da12
+hatten	de45 da31 no31 sv30 enm4
+hattepaa	dih4
+hatter	hu32 en28 no22
+hatterbe	hu16
+hatterben	hu20
+hattere	hu17 enm4
+hattereben	hu17
+hattereben allo	hu3
+hatterellenorzes	hu3
+hatteret	hu12
+hatterrel	hu12
+hattersugarzas	hu3
+hatterzene	hu3
+hattest	de32
+hattet	de27
+hatthin	pi4
+hatti	is26 tr24
+hattin	tr15
+hattina	tr16
+hattinda	tr17
+hattingen	de31
+hattini	tr16
+hattinin	tr17
+hattinn	is23
+hattinum	is25
+hattip	cho4
+hattmakare	sv26
+hatto	uz35
+hattoki	uz35
+hattori	id22
+hattr	non3
+hattrick	cs36 da33 nl32 de30 sv29
+hattrikk	fo4
+hattsemi	is12
+hattsettur	is11
+hattu	fi41 izh4
+hattua	fi30
+hattum	is11
+hattur	is33 fo4
+hatturinn	is27
+hattutemppu	fi33
+hattutempun	fi26
+hattuu	om4
+hattuun	fi26
+hattuuntunut	fi12
+hattvirtur	is17
+hattyu	hu24
+hattyudal	hu3
+hatu	rap4
+hatua	sw35
+hatuchaq	qu4
+hatuhatu	ak4 rap4
+hatuk	cic4
+hatul	hu31
+hatulan	tl25
+hatulja	hu3
+hatuljan	hu11
+hatull	sq35
+hatulrol	hu17
+hatulrol nekiutkozes	hu3
+hatulso	hu18
+hatuluto	hu3
+hatun	tr45 fi27 quy4 qu4 fo3
+hatun illapa	qu4
+hatun islawu qucha	qu4
+hatun llaqta	qu4
+hatun pillunkuy	qu4
+hatun puquy	qu4
+hatun puquy killa	qu4
+hatun qucha	qu4
+hatun sach'a allqu	qu4
+hatun yaya	qu4
+hatunchay	qu4
+hatuncu	tr12
+hatunga	odt4
+hatunkaray llikilliki	qu4
+hatunlar	tr27
+hatuntekija	fi13
+hatunu	tr28
+hatunun	tr27
+hatur	is38 nl12 fo4 kaw4 fy4
+hatur nuhun	su4
+hatur nuhun pisan	su4
+hatur nuwun	jv4
+hatursordraeda	is3
+hatusta	fi26
+hatuszas	hu3
+hatuu	om4
+hatvakaro	hu3
+hatvan	hu42
+hatvanas	hu29
+hatvanas evek	hu3
+hatvanegy	hu12
+hatvanharom	hu3
+hatvanhat	hu12
+hatvanhet	hu3
+hatvani	hu25
+hatvanketto	hu3
+hatvankilenc	hu12
+hatvannegy	hu3
+hatvannyolc	hu12
+hatvanot	hu3
+hatvany	hu3
+hatvanyhalmaz	hu3
+hatvanyoz	hu3
+hatvanyozas	hu3
+hatvanyra emel	hu3
+hatvanyra emeles	hu3
+hatvanysor	hu3
+hatved	hu20
+hatwari	zdj4
+hatwibu	zdj4
+hatwok	tpi4
+hatyn	tk35
+hatynge	enm4
+hatyytella	fi13
+hatyyttaa	fi13
+hatz	eu35
+hatz bizar	eu22
+hatz egin	eu35
+hatz erakusle	eu35
+hatz erdiko	eu35
+hatz lodi	eu35
+hatzi	de12
+hat³³pʲou³³	zyg4
+hat³³ɾei³¹	zyg4
+hat·e·	csm4
+hatɨŋ	ngt4
+hatːe	skd4
+hat⁴⁴	zyg4
+hat⁴⁴koŋ⁵²	zyg4
+hat⁴⁴kɔːŋ³⁵	zyg4
+hat⁴⁴ləɨ⁵³	zyg4
+hat⁴⁴tɕau⁵⁴	zyg4
+hat⁵⁵	zyg4
+hat⁵⁵kɔːŋ⁴⁵	zyg4
+hat⁵⁵kɔːŋ⁵³	zyg4
+hat⁵⁵tsam³¹	zyg4
+hat⁵⁵ɲa²³	zyg4
+hat⁵⁵ɻəɯ³¹	zyg4
+hat⁷	zng4
+izda	sl32 mt22
+izdahnuti	sr12 hr12 bs12
+izdaj	sl28
+izdaja	sl46 sr39 hr39 bs39
+izdajah	sl25
+izdajajo	sl26
+izdajal	sl25
+izdajalec	sl33
+izdajalka	sl12
+izdajanje	sl27
+izdajatelj	sl26
+izdajati	sl26
+izdaje	sl35
+izdaji	sl34
+izdajica	sr12 hr12 bs12
+izdajnica	sr12 hr12 bs12
+izdajnik	sr38 hr38 bs38
+izdajo	sl35
+izdajstvo	sl31 sr12 hr12 bs12
+izdal	sl38
+izdala	sl35 lv29
+izdalas	lv14
+izdali	sl33
+izdalija	lv14
+izdalit	lv13
+izdalo	sl28
+izdan	sl30
+izdana	sl30
+izdanak	sr33 hr33 bs33
+izdane	sl28
+izdani	sl27
+izdanih	sl28
+izdanje	sr48 hr48 bs48
+izdano	sl29
+izdara	lv34
+izdarams	lv12
+izdari	lv34
+izdariba	lv3
+izdarigi	lv3
+izdarigs	lv3
+izdarija	lv22
+izdarijam	lv14
+izdarijis	lv20
+izdariju	lv19
+izdarijusi	lv19
+izdaris	lv19
+izdarisu	lv19
+izdarit	lv29
+izdarita	lv14
+izdariti	lv11
+izdarito	lv14
+izdarits	lv22
+izdaritu	lv18
+izdarot	lv26
+izdaru	lv28
+izdasan	sr3 hr3 bs3
+izdateljstva	izh4
+izdati	sr40 hr40 bs40 sl40
+izdavac	sr29 hr29 bs29
+izdaχa	aqc4
+izdela	sl28
+izdelajo	sl26
+izdelal	sl33
+izdelala	sl30
+izdelali	sl34
+izdelalo	sl25
+izdelan	sl34
+izdelana	sl33
+izdelane	sl32
+izdelani	sl32
+izdelanih	sl30
+izdelano	sl29
+izdelati	sl39
+izdelava	sl32
+izdelave	sl33
+izdelavi	sl33
+izdelavo	sl37
+izdelek	sl42
+izdelka	sl29
+izdelke	sl33
+izdelki	sl34
+izdelkih	sl28
+izdelkov	sl35
+izdelovalci	sl25
+izdelovalec	sl36
+izdelovali	sl31
+izdelovalka	sl12
+izdelovanje	sl28
+izdelovati	sl39
+izdeluje	sl30
+izdelujejo	sl31
+izdeva	lv30
+izdevas	lv28
+izdeveji	lv12
+izdevejs	lv17
+izdeviba	lv16
+izdevibas	lv12
+izdevibu	lv17
+izdevies	lv37
+izdeviga	lv15
+izdevigi	lv20
+izdevigs	lv14
+izdevigu	lv15
+izdevis	lv30
+izdevnieciba	lv16
+izdevniecibas	lv17
+izdevuma	lv30
+izdevumi	lv34
+izdevumiem	lv30
+izdevumos	lv28
+izdevums	lv44
+izdevumu	lv32
+izdevumus	lv31
+izdevusi	lv26
+izdevusies	lv27
+izdi	shi3
+izdiham	az35 tr31
+izdihavati	sl12
+izdihniti	sl12
+izdiktirati	hr12
+izdimek	ug35
+izdir	shi3
+izdirap	tr22
+izdisati	sr12 hr12 bs12
+izdivac	tr19
+izdo	lt14
+izdod	lv31
+izdodas	lv38
+izdoma	lv20
+izdomaja	lv18
+izdomajam	lv14
+izdomajis	lv15
+izdomaju	lv21
+izdomas	lv12
+izdomasu	lv15
+izdomat	lv31
+izdomats	lv16
+izdomatu	lv12
+izdosana	lv21
+izdosanas	lv14
+izdosanu	lv15
+izdosies	lv38
+izdot	lv32
+izdota	lv31
+izdotas	lv26
+izdoti	lv27
+izdoties	lv27
+izdoto	lv29
+izdotos	lv30
+izdots	lv30
+izdrazt	lv12
+izdrukat	lv24
+izdrzati	sr26 hr26 bs26
+izdrzavati	sr3 hr3 bs3
+izdrzljivost	sr21 hr21 bs21
+izdut	ltg3
+izdzan	apw3
+izdzert	lv29
+izdzeru	lv14
+izdzes	lv13
+izdzest	lv17
+izdzierst	ltg4
+izdzirdeju	lv12
+izdzivo	lv15
+izdzivoja	lv15
+izdzivosana	lv24
+izdzivosanas	lv15
+izdzivosanu	lv15
+izdzivot	lv21
+izdzivotu	lv13
+kaˀŋ	ket4
+ke´rjj	sms4
+ke´rjjportt	sms4
+kɨe₅₅ sa₂₁	tjs4
+pmpc	tl26
+pɛ˦˥ to˩˨	wuu35
+pɛ˦˧ dzɦeu˨˦˨	wuu35
+pɛ˦˧ iaŋ˦˧	wuu35
+pɛ˦˧ kyɛ˦˥	wuu35
+pɛ˦˧ pai˦˧	wuu35
+pɛ˦˧ tɕi˦˥	wuu35
+pɛ˦˧ ʋəu˩˩	wuu35
+qʷuʔ	clm4 lut4 thp4
+qʷuˀ	lil4
+rpo	pl25
+rpozat	mt22
+tsnarl	dsb3
+tʰəc	tfn4
+tʰəi	aot4
+tʰəiʔ	aot4
+tʰək⁴⁴	zyg4
+tʰək⁵⁵	zyg4
+tʰəla pak	aot4
+tʰəlam pak	aot4
+tʰən	zkg4 tfn4
+tʰən³¹	zyg4
+tʰən³¹pʰʲa³¹	zyg4
+tʰən³⁵	zyg4
+tʰən³⁵pʰʲa³⁵	zyg4
+tʰənːiː	ktw4
+tʰən⁴⁵	zyg4
+tʰən⁴⁵pʰʲa⁴⁵	zyg4
+tʰən⁵²	zyg4
+tʰən⁵³	zyg4
+tʰən⁵³pʰʲa⁵³	zyg4
+tʰən⁵⁵	zyg4
+tʰəu³²	zyg4
+tʰəu³⁵	zyg4
+tʰəŋ₂₂	buh4
+tʰəɨ³⁵	zyg4
+tʰəʔ yaʔ	eya4
+ueber	de30
+uebos	osp4
+uebst	lb4
+uebstbam	lb4
+uebstjus	lb4
+uebstzalot	lb4
+wha	en33 mi4 dgr4 iso4 sco4
+wha tekau	mi3
+wha:a v1 in	egy3
+whaal	gv4
+whaaley	gv4
+whae	mi4 sco4
+whaea	mi4
+whaea ke	mi3
+whaea keke	mi3
+whaea whakaangi	mi4
+whaea whangai	mi3
+whaeatanga	mi4
+whaem	enm3
+whaene	mi4
+whahaurehu	mi3
+whahaurehutanga	mi3
+whahutahi	mi3
+whai	mi4
+whai awhero	mi4
+whai repo	mi4
+whaia ka	mi3
+whaiaipo	mi3
+whaiao	mi4
+whaiapu	mi4
+whaiaro	mi4
+whaiaronga	mi4
+whaiawa	mi4
+whaiere	mi4
+whaihanganga	mi4
+whaihara	mi4
+whaihoki	mi4
+whaihua	mi4
+whaihuruhuru	mi4
+whaiki totahi	mi3
+whaikingi	mi3
+whaikorero	mi3
+whaikupu	mi4
+whaimana	mi4
+whaina	mi4
+whaine	mi4
+whainga	mi3
+whaipara	mi4
+whaipo	mi4
+whairaihana	mi4
+whairawa	mi4
+whaisle	sco4
+whaita	mi3
+whaitake	mi4
+whaitaua	mi4
+whaitikanga	mi4
+whaitiri	mi4
+whaitua	mi4
+whaitua auto	mi3
+whaitua hiko	mi4
+whaiuru	mi4
+whaiwaia	mi3
+whaiwariu	mi4
+whaiwaro	mi4
+whaiwhai	mi4
+whaiwhai pihau	mi3
+whaiwhaia	mi3
+whaiwhaikorero	mi3
+whaiwhakaaro	mi4
+whakaae	mi4
+whakaae tahi	mi4
+whakaaeaea	mi4
+whakaaetanga	mi4
+whakaahu	mi4
+whakaahu kerekere	mi4
+whakaahu rangi	mi4
+whakaahua	mi4
+whakaahua kiriaro	mi4
+whakaahuake	mi3
+whakaahuaketanga	mi3
+whakaahuatanga	mi4
+whakaaio	mi4
+whakaakoranga	mi4
+whakaakuto	mi3
+whakaanea	mi4
+whakaanewanewa	mi3
+whakaanga	mi4
+whakaangi	mi4
+whakaapaapa	mi4
+whakaapi	mi4
+whakaapiapi	mi4
+whakaara	mi4
+whakaaraara	mi4
+whakaaranga	mi4
+whakaarawhiti	mi4
+whakaare	mi4
+whakaari	mi4
+whakaariki	mi4
+whakaaro	mi4
+whakaaro a te etita	mi3
+whakaaro arohaehae	mi4
+whakaaro ohia	mi4
+whakaaroaro	mi4
+whakaaroarohanga	mi4
+whakaaroha	mi4
+whakaaroharoha	mi4
+whakaarokore	mi4
+whakaaromohio	mi3
+whakaarorangi	mi4
+whakaarotau	mi4
+whakaata	mi4
+whakaataahua	mi3
+whakaatanga	mi4
+whakaatatanga	mi4
+whakaatu	mi4
+whakaatuatu	mi4
+whakaaturanga	mi4
+whakaauau	mi4
+whakaauautanga	mi4
+whakaaunoa	mi4
+whakaaunoatanga	mi4
+whakaauraki	mi4
+whakaawe	mi4
+whakaaweawe	mi4
+whakaawhi	mi4
+whakaawhiawhi	mi4
+whakaawhiwhi	mi4
+whakaea	mi4
+whakaehu	mi4
+whakaeke	mi4
+whakaekeeke	mi4
+whakaekenga	mi4
+whakaene	mi4
+whakaeo	mi4
+whakaepa	mi4
+whakaero	mi4
+whakaete	mi4
+whakaetieti	mi4
+whakaeto	mi4
+whakaha	mi3
+whakaha oro	mi3
+whakahaehae	mi4
+whakahaere	mi4
+whakahaere tikanga	mi4
+whakahaha	mi3
+whakahahake	mi4
+whakahahaki	mi4
+whakahahani	mi4
+whakahaina	mi4
+whakahainatanga	mi4
+whakahaka	mi4
+whakahakahaka	mi4
+whakahakokotanga	mi4
+whakahakune	mi4
+whakahamama	mi3
+whakahamero	mi4
+whakahana	mi4
+whakahanepi	mi3
+whakahangai	mi3
+whakahangaitanga	mi3
+whakahangu	mi3
+whakahanumi	mi4
+whakahao	mi4
+whakahapa	mi4
+whakahara	mi4
+whakaharahara	mi4
+whakaharakoretanga	mi4
+whakaharangi	mi3
+whakaharangirangi	mi3
+whakaharatau	mi4
+whakaharatau whanotu	mi3
+whakahari	mi4
+whakahariharitae	mi4
+whakaharitanga	mi4
+whakaharuru	mi4
+whakahau	mi4
+whakahau a pukapuka	mi3
+whakahau rongoa	mi3
+whakahaua	mi3
+whakahauhau	mi4
+whakahaumako	mi4
+whakahaumanu	mi4
+whakahaumaru	mi4
+whakahauora	mi4
+whakahaurangi	mi4
+whakahauraro	mi4
+whakahaurehu	mi4
+whakahawe	mi4
+whakahawea	mi3
+whakahawenga	mi4
+whakaheahea	mi4
+whakaheanga	mi3
+whakahehe	mi3
+whakahei	mi4
+whakaheke	mi4
+whakaheke ngaru	mi4
+whakaheke tunga	mi3
+whakaheke tupu	mi4
+whakahekeheke	mi4
+whakahekeheke ngaru	mi4
+whakahekenga	mi4
+whakahekenga utu	mi4
+whakahemanawa	mi3
+whakahemo	mi4
+whakahemonga	mi4
+whakahenga	mi3
+whakahenumi	mi4
+whakahere	mi4
+whakaherehere	mi4
+whakahewa	mi4
+whakahi	mi3
+whakahiapo	mi4
+whakahiato	mi4
+whakahie	mi4
+whakahihi	mi3
+whakahihiko	mi4
+whakahihikotanga	mi4
+whakahihiwa	mi4
+whakahiko	mi4
+whakahiku	mi4
+whakahinamoe	mi4
+whakahinga	mi4
+whakahinganga	mi4
+whakahinuhinu	mi4
+whakahioi	mi3
+whakahipa	mi4
+whakahira	mi4
+whakahirahira	mi4
+whakahirahiratanga	mi4
+whakahirau	mi3
+whakahirihiri	mi4
+whakahiweka	mi3
+whakahoa	mi4
+whakahoahoa	mi4
+whakahoahoatanga	mi4
+whakahoe	mi4
+whakahoenga	mi4
+whakahoha	mi3
+whakahohe	mi4
+whakahoho	mi4
+whakahoi	mi4
+whakahoki	mi4
+whakahoki moni	mi4
+whakahokinga moni	mi4
+whakahokirua	mi4
+whakahonore	mi3
+whakahonorekore	mi3
+whakahopo	mi4
+whakahoputu	mi3
+whakahora	mi4
+whakahorapa	mi3
+whakahorapatanga	mi3
+whakahorihori	mi4
+whakahoro	mi4
+whakahorohoro	mi4
+whakahoromata	mi4
+whakahoromatatanga	mi4
+whakahotaetae	mi3
+whakahotu	mi4
+whakahotuhotu	mi4
+whakahou	mi4
+whakahouhou	mi4
+whakahu	mi3
+whakahua	mi4
+whakahuatoka	mi4
+whakahuihui	mi4
+whakai	mi3
+whakaihi	mi4
+whakaihiihi	mi4
+whakaiho	mi4
+whakaihuwaka	mi4
+whakaingoa	mi4
+whakaingoatanga	mi4
+whakaingoingo	mi4
+whakaioio	mi4
+whakaipo	mi4
+whakaipuipu	mi4
+whakaipurangi rongoa	mi3
+whakaira	mi4
+whakaira tangata	mi4
+whakairi	mi4
+whakairinga rangitaki	mi4
+whakaironga	mi4
+whakaita	mi4
+whakaiti	mi4
+whakaiwikore	mi4
+whakaka	mi3
+whakakaewa	mi4
+whakakaha	mi4
+whakakahore	mi3
+whakakahoretanga	mi3
+whakakahu	mi4
+whakakai	mi4
+whakakaikiri	mi4
+whakakaitoa	mi4
+whakakakapa	mi4
+whakakakara	mi4
+whakakakau	mi4
+whakakake	mi4
+whakakanapa	mi4
+whakakanohi	mi4
+whakakanorau	mi4
+whakakanorautanga	mi4
+whakakapi	mi4
+whakakapinga	mi4
+whakakapura	mi3
+whakakaraunatanga	mi4
+whakakarekare	mi4
+whakakarukaru	mi4
+whakakata	mi4
+whakakatanga	mi4
+whakakati	mi4
+whakakaupapa	mi4
+whakakaurahi	mi4
+whakakaurapa	mi4
+whakakaurera	mi4
+whakakawa	mi4
+whakakawai	mi3
+whakakawakawa	mi4
+whakakawatanga	mi4
+whakakawhena	mi4
+whakake	mi3
+whakakeke	mi4
+whakakeko	mi4
+whakakenakena	mi4
+whakakereta	mi3
+whakaki	mi3
+whakakiki	mi3
+whakakiki paraoa	mi3
+whakakikini	mi4
+whakakikiwi	mi4
+whakakikoika	mi4
+whakakini	mi4
+whakakino	mi4
+whakakinokino	mi4
+whakakinonga	mi4
+whakakipakipa	mi4
+whakakite	mi4
+whakakitenga	mi4
+whakakiwi	mi4
+whakakoekoe	mi4
+whakakoha	mi4
+whakakohukitanga	mi4
+whakakoi	mi4
+whakakoia	mi4
+whakakoikoi	mi4
+whakakoikoia	mi4
+whakakoingoingo	mi3
+whakakokiri	mi3
+whakakoma	mi3
+whakakomau	mi3
+whakakonuka	mi4
+whakakopa	mi4
+whakakopaka	mi3
+whakakopekapeka	mi3
+whakakorara	mi4
+whakakore	mi4
+whakakorekore	mi4
+whakakorenga	mi4
+whakakoro	mi4
+whakakoroiroi	mi3
+whakakorokoro	mi4
+whakakoroni	mi4
+whakakoronitanga	mi4
+whakakotahi	mi4
+whakakotahitanga	mi4
+whakakoungatanga	mi4
+whakakuene	mi4
+whakakuikui	mi4
+whakakuku	mi3
+whakakumu	mi4
+whakakunawheke	mi3
+whakakurakuraku	mi3
+whakakurepe	mi4
+whakakurimori	mi3
+whakama	mi3
+whakamaene	mi4
+whakamahana	mi4
+whakamahara	mi4
+whakamaharatanga	mi4
+whakamahau	mi4
+whakamahea	mi4
+whakamaheni	mi4
+whakamaherehere	mi3
+whakamahi	mi4
+whakamahine	mi4
+whakamahinga	mi4
+whakamahiri	mi4
+whakamaho	mi4
+whakamahu	mi4
+whakamahue	mi4
+whakamahuki	mi4
+whakamahuru	mi4
+whakamaimoa	mi4
+whakamaioha	mi4
+whakamakaka	mi4
+whakamakakakaka	mi3
+whakamakaro	mi4
+whakamakere	mi4
+whakamakoha	mi4
+whakamaku	mi3
+whakamakuhane	mi4
+whakamakuku	mi3
+whakamakuru	mi4
+whakamamae	mi4
+whakamamaoa	mi4
+whakamamatanga	mi3
+whakamana	mi4
+whakamanahau	mi4
+whakamanakore	mi4
+whakamananga wira	mi4
+whakamanatanga	mi4
+whakamanatanga wira	mi4
+whakamanawa	mi4
+whakamanawatanga	mi4
+whakamanea	mi4
+whakamangeongeo	mi3
+whakamania	mi4
+whakamanioro	mi4
+whakamanuhiri	mi4
+whakamanumanu	mi4
+whakamanunu	mi3
+whakamanutanga	mi3
+whakamaoko	mi4
+whakamaori	mi3
+whakamaoritanga	mi3
+whakamapuna	mi3
+whakamara	mi4
+whakamarama	mi3
+whakamaramatanga	mi3
+whakamaranga	mi4
+whakamarara	mi4
+whakamarari	mi3
+whakamararitanga	mi3
+whakamarie	mi3
+whakamarire	mi3
+whakamaro	mi3
+whakamarohi	mi4
+whakamaroke	mi4
+whakamaroketanga	mi4
+whakamarumaru	mi4
+whakamata	mi3
+whakamataaratanga	mi4
+whakamatakitaki	mi3
+whakamataku	mi4
+whakamatara	mi4
+whakamatariki	mi4
+whakamatau	mi3
+whakamataunga	mi3
+whakamatauranga	mi3
+whakamatautau	mi3
+whakamate	mi4
+whakamate ohonoa	mi4
+whakamatekiritanga	mi4
+whakamatenga	mi4
+whakamatika	mi4
+whakamatora	mi4
+whakamatua	mi4
+whakamatuatanga	mi4
+whakamatutu	mi3
+whakamau	mi4
+whakamauahara	mi3
+whakamaui	mi3
+whakamaumahara	mi4
+whakamaumaharatanga	mi4
+whakamaumau	mi4
+whakamaunu	mi3
+whakamaurakau	mi3
+whakamauru	mi4
+whakamaurutanga	mi4
+whakamea	mi4
+whakameatanga	mi4
+whakameme	mi4
+whakamemeke	mi4
+whakamenemene	mi4
+whakamere	mi4
+whakameremere	mi4
+whakameto	mi4
+whakametometo	mi4
+whakamiere	mi4
+whakamiha	mi4
+whakamiharo	mi3
+whakamihi	mi4
+whakamikiki	mi4
+whakamimi	mi4
+whakamimiti	mi4
+whakamine	mi4
+whakaminenga	mi4
+whakaminita	mi4
+whakamito	mi4
+whakamoamoa	mi4
+whakamoana	mi4
+whakamoe	mi4
+whakamoemiti	mi4
+whakamohio	mi3
+whakamohiotanga	mi3
+whakamoho	mi4
+whakamohoa	mi4
+whakamohoao	mi4
+whakamohoatanga	mi4
+whakamohou	mi4
+whakamoi	mi3
+whakamoitanga	mi3
+whakamokai	mi3
+whakamokamoka	mi4
+whakamoke	mi4
+whakamokeke	mi4
+whakamokihi	mi3
+whakamokito	mi3
+whakamomoka	mi4
+whakamomona korero	mi3
+whakamomori	mi4
+whakamomotu	mi4
+whakamone	mi4
+whakamonenehu	mi3
+whakamono	mi4
+whakamorahi	mi3
+whakamorea	mi3
+whakamorearea	mi3
+whakamoreareatanga	mi3
+whakamoroki	mi4
+whakamoteko	mi4
+whakamoti	mi3
+whakamotitanga	mi3
+whakamotutoke	mi4
+whakamowai	mi3
+whakamowaitanga	mi3
+whakamua	mi4
+whakamuhore	mi3
+whakamutu	mi4
+whakamutunga	mi4
+whakana	mi3
+whakanaha	mi4
+whakanakana	mi3
+whakanako	mi4
+whakanana	mi4
+whakananawe	mi4
+whakanano	mi4
+whakananu	mi4
+whakanao	mi4
+whakanaonao	mi4
+whakanaonga	mi4
+whakanaonga tapeke katoa	mi4
+whakanaonga tapeke ki uta	mi4
+whakanau	mi4
+whakanawenawe	mi4
+whakanehenehe	mi4
+whakanehu	mi4
+whakaneinei	mi4
+whakaneke	mi4
+whakanekeneke	mi4
+whakanewha	mi4
+whakanewhanewha	mi4
+whakanga	mi3
+whakangahangaha	mi4
+whakangahau pati	mi4
+whakangahi	mi4
+whakangahoro	mi4
+whakangaio	mi4
+whakangakau	mi3
+whakangako	mi4
+whakanganga	mi3
+whakangangahu	mi4
+whakangao	mi4
+whakangao moni	mi4
+whakangaoko	mi4
+whakangaonga	mi4
+whakangaonga moni	mi4
+whakangarahu	mi3
+whakangari	mi4
+whakangaro	mi4
+whakangaromanga	mi4
+whakangatanga	mi3
+whakangau	mi4
+whakangaueue	mi3
+whakangaunga	mi4
+whakangawari	mi3
+whakangawhere	mi4
+whakangawheretanga	mi4
+whakangawhi	mi4
+whakangehenga	mi4
+whakangehengehe	mi4
+whakangeongeo	mi4
+whakangita	mi4
+whakangohengohe	mi4
+whakangoikore	mi4
+whakangongo	mi4
+whakangoru	mi4
+whakangotangotatanga	mi4
+whakangote	mi4
+whakangotengote	mi4
+whakangu	mi3
+whakangungu	mi4
+whakangutungutu	mi4
+whakanihoniho	mi4
+whakanikoniko	mi4
+whakanoatanga	mi4
+whakanoho	mi4
+whakanohoanga	mi4
+whakanohonga	mi4
+whakanohonoho	mi4
+whakanokenoke	mi4
+whakanonoi	mi4
+whakanou	mi4
+whakanounou	mi4
+whakanui	mi4
+whakanuka	mi4
+whakanuka kari	mi3
+whakanumi	mi4
+whakaoati	mi4
+whakaoatitanga	mi4
+whakaohiti	mi4
+whakaoho	mi4
+whakaohomauri	mi4
+whakaohooho	mi4
+whakaohoohonga	mi4
+whakaohorere	mi4
+whakaoioi	mi4
+whakaoko	mi4
+whakaomoomo	mi4
+whakaongaonga	mi4
+whakaoraora	mi4
+whakaoti	mi4
+whakaotinga	mi4
+whakapa	mi3
+whakapa he	mi3
+whakapae	mi4
+whakapae huarere	mi4
+whakapaepae	mi4
+whakapaha	mi3
+whakapahake	mi3
+whakapaheko a wa	mi3
+whakapaho	mi3
+whakapahoho	mi4
+whakapahotanga	mi3
+whakapahunu	mi3
+whakapai	mi4
+whakapai kanohi	mi4
+whakapaiahaha	mi3
+whakapaipai	mi4
+whakapairua	mi4
+whakapairuaki	mi4
+whakapakaka	mi3
+whakapakanga	mi3
+whakapakari	mi4
+whakapakaritanga	mi4
+whakapakaru	mi4
+whakapakarutanga	mi4
+whakapakeka	mi3
+whakapakeke	mi4
+whakapakepake	mi4
+whakapakihi	mi3
+whakapako	mi4
+whakapakoko	mi4
+whakapakotanga	mi4
+whakapaku	mi4
+whakapakuku	mi3
+whakapakuwha	mi3
+whakapanga	mi3
+whakapaoa	mi4
+whakapaoho	mi4
+whakapaohotanga	mi4
+whakapapa	mi4
+whakapapaku	mi3
+whakapaparanga	mi4
+whakapara	mi4
+whakaparahako	mi4
+whakaparakore	mi4
+whakaparakoretanga	mi4
+whakaparanga	mi4
+whakaparawhenua	mi4
+whakaparori	mi4
+whakaparoro	mi4
+whakapata	mi4
+whakapataritari	mi3
+whakapateko	mi4
+whakapati	mi4
+whakapatuiro	mi4
+whakapau	mi4
+whakapaunga	mi4
+whakapaunga moni	mi4
+whakapaunga utu	mi4
+whakapawera	mi3
+whakapawerawera	mi3
+whakape	mi3
+whakapeau	mi4
+whakapehapeha	mi4
+whakapehi	mi3
+whakapeka	mi4
+whakapeke	mi4
+whakapepeha	mi4
+whakaperori	mi4
+whakapeti	mi4
+whakapeto	mi4
+whakapetohanga	mi4
+whakapetohanga pungao	mi3
+whakapi	mi3
+whakapiata	mi4
+whakapiki	mi4
+whakapikinga utu	mi4
+whakapiko	mi4
+whakapinepine	mi4
+whakapipi	mi4
+whakapirata	mi3
+whakapirau	mi4
+whakapiri	mi4
+whakapiripiri	mi4
+whakapiriti	mi4
+whakapiro	mi4
+whakapitau	mi3
+whakapiwari	mi3
+whakapo	mi3
+whakapoa	mi4
+whakapoapoa	mi4
+whakapoapoatanga	mi4
+whakapoauau	mi3
+whakapoha	mi4
+whakapohara	mi3
+whakapohehe	mi3
+whakapokaikaha	mi3
+whakapoke	mi4
+whakapokenga	mi4
+whakapokiki	mi3
+whakapoko	mi4
+whakaponana	mi3
+whakapongere	mi4
+whakapongi	mi4
+whakapono	mi4
+whakapono karaitiana	mi4
+whakapononga	mi4
+whakaponongatanga	mi4
+whakaponotanga	mi4
+whakapopo	mi4
+whakapopopo	mi3
+whakaporearea	mi3
+whakaporepore	mi4
+whakaporo	mi4
+whakapotae	mi3
+whakapotaetanga	mi3
+whakapoto	mi4
+whakapoturitanga	mi3
+whakapouri	mi4
+whakapoururu	mi4
+whakapoutiki	mi4
+whakapoutikitanga	mi4
+whakapu	mi3
+whakapua	mi4
+whakapuaho	mi3
+whakapuakanga	mi4
+whakapuaki	mi4
+whakapuangiangi	mi3
+whakapuawai	mi3
+whakapuawaitanga	mi3
+whakapuhana	mi3
+whakapuheto	mi4
+whakapuhi	mi4
+whakapuhoi	mi3
+whakapuioio	mi3
+whakapukahu	mi3
+whakapuke	mi4
+whakapukete	mi3
+whakapumau	mi3
+whakapungarehu	mi4
+whakapungenengene	mi3
+whakapunoatanga	mi3
+whakapuoro	mi4
+whakapupu	mi3
+whakapupuni	mi4
+whakapuranga	mi3
+whakapureirei	mi3
+whakapuru	mi4
+whakapurua	mi3
+whakaputa	mi4
+whakaputa mohio	mi3
+whakaputa uri totahi	mi3
+whakaputanga	mi4
+whakaputanga ngahue	mi4
+whakaputu	mi4
+whakaputunga	mi4
+whakapuweto	mi4
+whakapuwharu	mi3
+whakapuwheto	mi4
+whakarae	mi4
+whakarahi	mi4
+whakarahinga	mi4
+whakaraka	mi4
+whakarakai	mi3
+whakarakei	mi3
+whakaranea	mi4
+whakarangaranga	mi4
+whakarangatira	mi4
+whakarangimarie	mi3
+whakaranu	mi4
+whakaranunga	mi4
+whakarapa	mi4
+whakaraparapa	mi4
+whakarapopoto	mi3
+whakarapopototanga	mi3
+whakarapu	mi4
+whakarara	mi4
+whakararakai	mi3
+whakararakei	mi3
+whakararangi	mi3
+whakarare	mi4
+whakararo	mi4
+whakararu	mi4
+whakararuraru	mi4
+whakararurarutanga	mi4
+whakaratarata	mi4
+whakarato	mi4
+whakarato inu	mi4
+whakarau	mi4
+whakarau kakai	mi4
+whakarau pungao	mi3
+whakaraunga	mi4
+whakarauora	mi4
+whakaraupapa	mi4
+whakaraupeka	mi4
+whakarautanga	mi4
+whakarautanga pungao	mi3
+whakarawa	mi4
+whakarawai	mi3
+whakarawaka	mi4
+whakarawarawa	mi4
+whakarawe	mi4
+whakarea	mi4
+whakareanga	mi4
+whakarehu	mi4
+whakarei	mi4
+whakareka	mi4
+whakarekereke	mi4
+whakareko	mi4
+whakarere	mi4
+whakarereke	mi3
+whakarereketanga	mi3
+whakareretanga	mi4
+whakareri	mi4
+whakareti	mi4
+whakaretireti	mi4
+whakareto	mi3
+whakarewa	mi4
+whakarewai	mi3
+whakarewanga	mi4
+whakarihariha	mi4
+whakarikarika	mi4
+whakarikiriki	mi4
+whakarira	mi3
+whakariri	mi4
+whakaririka	mi4
+whakariroi	mi4
+whakaritenga	mi4
+whakariteritenga	mi4
+whakaroa	mi4
+whakaroaroa	mi4
+whakaroau	mi4
+whakaroha	mi4
+whakarohatanga	mi4
+whakarongo	mi4
+whakarongo korero	mi3
+whakarongoa	mi3
+whakaropu	mi3
+whakaroputanga	mi3
+whakarora	mi3
+whakarorerore	mi4
+whakarori	mi4
+whakaroriki	mi3
+whakarorirori	mi4
+whakaroto	mi4
+whakarua	mi4
+whakarua kotare	mi3
+whakaruaki	mi4
+whakaruerue	mi4
+whakaruhi	mi4
+whakaruke	mi4
+whakaruna	mi3
+whakarunaruna	mi4
+whakarunatanga	mi3
+whakarunga	mi4
+whakarupe	mi4
+whakaruru	mi4
+whakaruruhau	mi4
+whakarurutanga	mi4
+whakata	mi3
+whakataenga	mi4
+whakataewa	mi3
+whakataha	mi4
+whakataharahara	mi3
+whakatahataha	mi4
+whakatahe	mi4
+whakatahi	mi4
+whakatahurihuri	mi3
+whakataimaha	mi4
+whakatairanga	mi4
+whakatairi	mi3
+whakatairite	mi4
+whakatairitenga	mi4
+whakatairuhi	mi4
+whakataiwhenua	mi4
+whakataiwhenuatanga	mi4
+whakataka	mi4
+whakatakahuri	mi4
+whakatakanga	mi4
+whakatakao	mi4
+whakatakariri	mi4
+whakatake	mi3
+whakatakere	mi4
+whakataketanga	mi3
+whakataki	mi4
+whakatakinga	mi4
+whakatakohekohe	mi3
+whakatakoto	mi4
+whakatakoto kara	mi4
+whakatakoto whakaaro	mi4
+whakatakotoranga	mi4
+whakatakune	mi4
+whakatakupe	mi4
+whakatamahana	mi3
+whakatamarahi	mi4
+whakatamatama	mi4
+whakatamau	mi3
+whakatane	mi3
+whakatangatake	mi3
+whakatangatanga	mi4
+whakatangatawhenua	mi4
+whakatangatawhenuatanga	mi4
+whakatangi	mi4
+whakatangipo	mi3
+whakatanguru	mi4
+whakatao	mi4
+whakataongahoko	mi4
+whakatapapa	mi3
+whakatapeha	mi4
+whakatapehatanga	mi4
+whakatapitapi	mi4
+whakatapoko	mi4
+whakatapu	mi4
+whakataputapu	mi4
+whakataputaputanga	mi4
+whakatara	mi4
+whakatarapeke	mi4
+whakatarapi	mi3
+whakatarariki	mi4
+whakatarawa	mi3
+whakataraweti	mi4
+whakatare	mi4
+whakatarehe	mi3
+whakataretare	mi4
+whakatarewa	mi3
+whakataringa	mi4
+whakataruna	mi4
+whakatataha	mi4
+whakatatare	mi3
+whakatatu	mi3
+whakatau	mi4
+whakatau mauiui	mi3
+whakatauira	mi4
+whakatauke	mi3
+whakatauki	mi3
+whakataumaha	mi4
+whakataunahua	mi4
+whakataunga	mi4
+whakataupetanga	mi3
+whakataupoki	mi4
+whakataurekareka	mi4
+whakataurekarekatanga	mi4
+whakataurite	mi4
+whakatautauhea	mi4
+whakatautauwhea	mi4
+whakataute	mi4
+whakatauteute	mi3
+whakatautokorua	mi4
+whakatautokotahitanga	mi4
+whakatauweweru	mi4
+whakatawahi	mi3
+whakataweke	mi4
+whakatea	mi4
+whakateitei	mi4
+whakatekaraka	mi4
+whakatekateka	mi4
+whakatekau	mi4
+whakateke	mi4
+whakateki	mi4
+whakatekoteko	mi4
+whakatenatena	mi4
+whakatenetene	mi4
+whakatepe	mi4
+whakatere	mi4
+whakatete	mi4
+whakatetea	mi3
+whakatetere	mi4
+whakatetetanga	mi3
+whakatetonga	mi4
+whakatewhatewha	mi4
+whakatewhatewha panga	mi3
+whakatiaho	mi4
+whakatieke	mi3
+whakatihake	mi3
+whakatihi	mi4
+whakatihohe	mi3
+whakatika	mi4
+whakatikai	mi3
+whakatikatika	mi4
+whakatiketike	mi4
+whakatiki	mi4
+whakatikorokoro	mi3
+whakatikotiko	mi4
+whakatina	mi4
+whakatinaku	mi4
+whakatinana	mi4
+whakatinanatanga	mi4
+whakatio	mi4
+whakatioro	mi4
+whakatipa	mi4
+whakatipi	mi4
+whakatipihori	mi4
+whakatipu	mi4
+whakatipuranga	mi4
+whakatiriwhana	mi4
+whakatitaha	mi3
+whakatitina	mi3
+whakatiwha	mi4
+whakatiwheta	mi3
+whakatiwhetatanga	mi3
+whakato	mi3
+whakatoa	mi4
+whakatoatoa	mi4
+whakatohe	mi4
+whakatohenehene	mi3
+whakatohetohe	mi4
+whakatohi	mi3
+whakatoi	mi4
+whakatoihara	mi4
+whakatoitoi	mi4
+whakatoka	mi4
+whakatoke	mi4
+whakatokeke	mi3
+whakatoki	mi4
+whakatomene	mi3
+whakatomuri	mi3
+whakatonanawe	mi4
+whakatonga	mi4
+whakatongene	mi4
+whakatopatopa	mi4
+whakatopu	mi3
+whakatopu kongakonga	mi3
+whakatopunga kongakonga	mi3
+whakatoreatanga	mi3
+whakatoretore	mi4
+whakatorotoro	mi4
+whakatorouka	mi4
+whakatote	mi4
+whakatotoka	mi4
+whakatowenewene	mi3
+whakatu	mi3
+whakatuaho	mi3
+whakatuaki	mi4
+whakatuanui	mi4
+whakatuapeka	mi4
+whakatuapuku	mi4
+whakatuatea	mi4
+whakatuhera	mi4
+whakatukari	mi3
+whakatukutahi	mi4
+whakatukutahitanga	mi4
+whakatuma	mi4
+whakatumatuma	mi4
+whakatumu	mi4
+whakatungou	mi4
+whakatunguru	mi3
+whakatuohu	mi4
+whakatuoi	mi3
+whakatupa	mi3
+whakatupato	mi3
+whakatupe	mi3
+whakatupehupehu	mi3
+whakatupu	mi4
+whakatupuranga	mi4
+whakatuputupu moni	mi4
+whakaturanga	mi3
+whakature	mi4
+whakaturetanga	mi4
+whakaturi	mi4
+whakaturoro	mi3
+whakaturuma	mi4
+whakaturumatanga	mi4
+whakaturuturu	mi4
+whakatutataki	mi3
+whakatutuki	mi4
+whakatutukitanga	mi4
+whakatuturi	mi4
+whakatuturu	mi3
+whakau	mi3
+whakau mahana	mi3
+whakauaua	mi4
+whakauenuku	mi4
+whakaui	mi4
+whakauka	mi4
+whakaumu	mi4
+whakaunga	mi3
+whakaupa	mi4
+whakaupoko	mi4
+whakauriuri	mi4
+whakauru	mi4
+whakauruhi	mi4
+whakaurutau	mi4
+whakauta	mi4
+whakaute	mi4
+whakautiuti	mi4
+whakautu	mi4
+whakautu moni	mi4
+whakautunga	mi4
+whakautunga moni	mi4
+whakautuutu	mi4
+whakauwhi	mi4
+whakawaerau	mi4
+whakawaha	mi4
+whakawahi	mi4
+whakawaho	mi4
+whakawai	mi4
+whakawaikawa	mi4
+whakawaikawatanga	mi4
+whakawairangi	mi4
+whakawaireka	mi4
+whakawairua	mi4
+whakawaitanga	mi4
+whakawaiwai	mi4
+whakawakanga	mi3
+whakawana	mi4
+whakawanawana	mi4
+whakaware	mi4
+whakawarea	mi4
+whakawareware	mi4
+whakawatea	mi3
+whakawateatanga	mi3
+whakawawao	mi4
+whakawehe	mi4
+whakawehenga	mi4
+whakawehewehe	mi4
+whakawera	mi4
+whakawerewere	mi4
+whakaweti	mi4
+whakawetiweti	mi4
+whakaweto	mi4
+whakawetonga	mi4
+whakawhaiaipo	mi3
+whakawhaiaro	mi4
+whakawhaihuruhuru	mi4
+whakawhaipo	mi4
+whakawhaiti	mi3
+whakawhana	mi4
+whakawhanake	mi4
+whakawhanaketanga	mi4
+whakawhanau	mi3
+whakawhara	mi4
+whakawharona	mi3
+whakawhata	mi4
+whakawhatunga	mi4
+whakawheauau	mi3
+whakawhena	mi4
+whakawhenanau	mi3
+whakawhenua	mi4
+whakawhere	mi4
+whakawhero	mi4
+whakawheru	mi3
+whakawhetai	mi4
+whakawhete	mi3
+whakawhetoto	mi4
+whakawheuaua	mi3
+whakawhirinaki	mi4
+whakawhiti	mi4
+whakawhitianga	mi4
+whakawhitinga	mi4
+whakawhitinga korero	mi3
+whakawhitiwhiti	mi4
+whakawhitiwhiti korero	mi3
+whakawhiu	mi4
+whakawhiwhi	mi4
+whakawhiwhinga	mi4
+whakawiri	mi4
+whakawiriwiri	mi4
+whaki	mi4
+whakinga	mi3
+whakinga waina	mi3
+whakiwhaki	mi4
+whakoki	mi3
+whakoki hukawaiu	mi3
+whakoki huware	mi3
+whakoki ngako	mi3
+whakoki ngako waiu	mi3
+whakoki reihuka	mi3
+whakoki waerau	mi3
+whakorekore	mi3
+whal	enm4
+whale	en40 tl22
+whale feeacklagh	gv4
+whalie	nay4
+whamere	mi3
+whamutu	mi3
+whan	enm4 sco4
+whana	mi4
+whana hiko	mi4
+whana whakairi	mi4
+whanaketanga	mi4
+whanako	mi3
+whanako korero	mi3
+whananga	mi4
+whanatu	mi4
+whanau	mi3
+whanau a tamanuitera	mi3
+whanau koaro	mi3
+whanau marama	mi3
+whanau poka	mi3
+whanaunga	mi4
+whanaungatanga	mi4
+whanautanga	mi3
+whanautanga koaro	mi3
+whanautanga poka	mi3
+whanewhane	mi4
+whanga	mi4
+whangai	mi3
+whangai karaehe	mi3
+whanganga	mi4
+whangawhanga	mi4
+whangewhange	mi4
+whango	mi4
+whangote	mi3
+whank	sco4
+whanne	enm4
+whano	mi4
+whanoke	mi3
+whanonga	mi4
+whanui	mi3
+whan³³	yha4
+whao	mi4
+whaomoomo	mi3
+whaowhao	mi4
+whaowiri	mi4
+whapahare	mi3
+whapoapoa	mi3
+whara	mi4
+wharahi	mi3
+wharanga	mi4
+wharangi	mi3
+wharanu	mi3
+wharara	mi4
+wharatanga	mi4
+wharau	mi4
+wharau hoko	mi4
+wharaunga	mi4
+whare	mi4
+whare ariki	mi4
+whare hakinakina	mi3
+whare hamanu	mi3
+whare haumanu	mi4
+whare herehere	mi4
+whare hiko	mi4
+whare hoiho	mi3
+whare hokomaha	mi4
+whare kakahu	mi3
+whare kanikani	mi4
+whare karakia	mi4
+whare karioi	mi4
+whare katimauhe	mi4
+whare kaukau	mi4
+whare kingi	mi3
+whare kopiro	mi3
+whare korana	mi3
+whare korikori	mi4
+whare kotahi	mi4
+whare mahi maitai	mi4
+whare mangai	mi3
+whare matai atea	mi3
+whare matapuputu	mi3
+whare miere	mi3
+whare monaki	mi4
+whare noho	mi4
+whare none	mi4
+whare o runga	mi4
+whare paku	mi4
+whare patu kararehe	mi4
+whare patu miti	mi3
+whare perehi	mi4
+whare petipeti	mi4
+whare pikitia	mi4
+whare pirihimana	mi4
+whare poti	mi3
+whare pukainga taonga	mi3
+whare pukapuka	mi4
+whare puranga	mi3
+whare purei	mi4
+whare purei moni	mi3
+whare purokuroku	mi3
+whare rama	mi4
+whare rangihori	mi4
+whare rihi	mi3
+whare rongoa	mi3
+whare tahana	mi3
+whare tahu tupapaku	mi3
+whare taonga	mi4
+whare tapere	mi4
+whare tikoke	mi3
+whare tinei ahi	mi4
+whare toatini	mi4
+whare toi	mi4
+whare toma	mi4
+whare tongarewa	mi4
+whare tupapaku	mi3
+whare turama	mi3
+whare turoro	mi3
+whare waina	mi3
+whare wananga	mi3
+whare whakaako pirihi	mi4
+whare whakamatakitaki	mi3
+whare whakapakari	mi4
+whare whakapakari tinana	mi4
+whare whakapungarehu	mi4
+whare whakarewa	mi4
+whare whakawa	mi3
+whareako	mi4
+whareatua	mi4
+whareer	sco4
+wharehoko	mi4
+wharekai	mi4
+wharekakano	mi3
+wharekano	mi4
+wharekura	mi4
+wharemahi	mi4
+wharemoe	mi4
+wharenoho	mi4
+wharepa	mi3
+wharepaku	mi4
+wharepani	mi4
+wharepatanga	mi3
+wharepatu	mi4
+wharepi	mi3
+wharepuni	mi4
+wharetangata	mi4
+wharetiko	mi4
+wharetira	mi4
+whareto	mi3
+whareturoro	mi3
+wharewhare	mi4
+wharf	en35 de26 enm4
+whariki	mi3
+whariki moenga	mi3
+wharikiriki	mi3
+wharite	mi3
+wharite purua	mi3
+wharite putoru	mi3
+wharo	mi4
+wharoa	mi3
+wharona	mi3
+wharona awatea	mi3
+wharonga	mi3
+wharowharo	mi4
+wharu	mi4
+wharua	mi3
+wharven	enm4
+what	en64 ms38 tl38 id36 no34 ta34 uk34 sk34 sv34 da34 pl34 fi34 hu33 bn33
+whata	mi4
+whata pakaiahi	mi3
+whata pukapuka	mi4
+whataamo	mi4
+whataboutism	de26 sv26 nl12
+whataboutisme	fr12 id12 nl12
+whataboutismi	fi12
+whataboutyzm	pl12
+whatarangi	mi3
+whatare	mi3
+whataretare	mi3
+whatata	mi3
+whatau	mi3
+whate	enm4
+whatero	mi3
+whatever	en51 no36 tl27 sv26 ms23 id23 da22 nl21
+whati	mi4
+whati anga	mi3
+whatianga	mi3
+whatika	mi3
+whatikana	mi4
+whatinga	mi4
+whatino	mi3
+whatinotino	mi3
+whatioata	mi3
+whatitoka	mi4
+whatiwhati	mi4
+whatoto	mi3
+whats	en39 ms26
+whatsapp	en36 hi35 id35 pt34 es33 tr33 it32 de32 ca31 ta31 nl30 fi28 sk26 lv26
+whatsoever	en40 enm4
+whatstane	sco4
+whatu	mi4
+whatu katoa	mi4
+whatu kokiri	mi3
+whatua	mi3
+whatui	mi3
+whatukuhu	mi4
+whatumanawa	mi4
+whatunga	mi4
+whatunga rohe paetata	mi4
+whatungarongaro	mi4
+whatupango	mi4
+whaturama	mi4
+whaturei	mi4
+whaturua	mi4
+whatutoto	mi4
+whatuturi	mi3
+whatuwhatu	mi4
+whau	mi3
+whau puira	mi3
+whaul	sco4
+whaup	sco4
+whaur	sco4
+whaurutau	mi3
+whawha	mi3
+whawhai	mi4
+whawhaki	mi4
+whawhapu	mi3
+whawharo	mi4
+whawharua	mi3
+whawhati	mi4
+whawhati tata	mi4
+whawhe	mi4
+whawhenga	mi4
+whawhewhawhe	mi4
+whay	tew3
+whayl	gv4
+wha꞉wh	hup4
+xylan	de12
+xylane	fr26
+xylano	it12
+xylany	sk3
+xyleem	nl26
+xylem	de26 sv26 da12 cs3 sk3
+xyleme	fr13
+xylen	cs26 sv26 de12 sk3
+xylene	fr13
+xylinum	la35
+xylit	de26 sk12
+xylitol	fr26 de26 sv26
+xylofon	de26 cs26 sv26 no26 da12 nn4 sk3
+xylofoon	nl26
+xylol	de26
+xylon	la35
+xylophon	de26
+xylophone	fr26
+xylophonium	la35
+xylophono	ia4
+xylopolis	la35
+xylose	fr26 de26
+xylospongium	la35
+xyloza	cs3 sk3
+z.s.m	nl30
+ƙuda	ha35
+ƙudaa	ha35
+ɂamii	xsl4
+ɕi˧	nxq4
+ɕi˧˥	nxq4
+ɕi˧˥kʰɯ˧	nxq4
+ɕi˧˥tʰɑ˩	nxq4
+ɕjɤ˧˥pʰi˩ tɑ˩nɑ˧	nxq4
+ɕjɤ˩	nxq4
+ɕɑuχots	cng4
+əlqərəz	az35
+ʉfaraansa	lag4
+ʋoŋ˦˥ ɦo˨˩ ʋy˦˥	wuu35
+ʋoŋ˩˩	wuu35
+αχιβαδα	el12
+αχιλλεα	el27
+αχιλλεας	el12
+αχιλλεασ	el28
+αχιλλεια νησος	grc4
+αχιλλεια πτερνα	el12
+αχιλλειος δρομος	grc4
+αχιλλειος πτερνα	el12
+αχιλλειος τενοντας	el12
+αχιλλευς	grc4
+αχιλλεως νησος	grc4
+αχινος	el12
+βαψει	el24
+βαψιμο	el25
+θomɛ	bwe4
+ρθει	el30
+ρθεισ	el29
+χəwaː	eya4
+χəwaː cʰeʔq' kaʔ	eya4
+ωτακουστια	el12
+ωταλγια	el12
+ωτασπιδα	el12
+аб	be35 ru32 abq4 ab4 av4 crh4
+бяжу	xdq4
+гѹбитєль	cu4
+гѹбитєльство	cu4
+еж рыба	ru12
+итт	ce4 inh4
+итт эзар	ce4
+иттaeг	os4
+иттар	ru12
+иттархъен	lbe4
+иттацӏани	lbe4
+иттерби	mn35 cv4
+иттербиевыи	ru12
+иттербии	kk35 uz35 tg35 ru26 kpv4 os4
+иттербиум	sah4
+итти	kum4
+иттилоот	tg35
+иттилоъ	tg35
+иттисол	tg35
+иттифоқ	tg35
+иттифоқ афтодан	tg35
+иттифоқи касаба	tg35
+иттифоқчи	tg35
+иттиҳод	tg35
+иттиҳоди аврупо	tg35
+иттиҳоди давлатҳои муштаракулманофеъ	tg35
+иттиҳоди шурави	tg35
+иттиҳоди ҷумҳуриҳои шуравии сосиалисти	tg35
+иттиҳодияи аврупо	tg35
+иттиҳодияи аврупои	tg35
+иттлин	agx4
+иттри	mn35
+иттриевыи	ru12
+иттрии	kk35 uz35 tg35 ru26
+итть	niv4
+иттэи	eve4
+иттікен	kk35
+иттӕг	os4
+кoні	koi4 kpv4
+маґазин	rsk4
+маґарец	rsk4
+маґарчи	rsk4
+маґарчи кашель	rsk4
+маґистрала	rsk4
+маґл	uk12
+маґнет	rue4
+маґніи	uk12
+маґоч	rsk4
+сиэ	sah4
+сиэгэн	sah4
+сиэл	sah4
+сиэмэх	sah4
+сиэп	sah4
+сиэп төлөппүөнэ	sah4
+сиэрдээх	sah4
+сиэркилэ	sah4
+сиэркэп	sah4
+сиэрпэ	sah4
+сиэрпэ уонна өтүиэ	sah4
+сиэстэрэ	sah4
+сиэтл	ru33 os4
+сиэх	sah4
+сиэҕаи	ykg4
+укӏ	tab4
+укӏакӏо	ady4
+укӏорэин	ady4
+укӏу	tab4
+укӏыт	ady4 kbd4
+укӏытэн	ady4 kbd4
+уль	ket4
+ульбънна ӄип	ket4
+ульгит	ket4
+ульдо	ket4
+ульм	ru26
+ульсан	ru26
+ультиматум	uk37 ru36 kk35
+ультра	uk25
+ультра үн	ky35
+ультрагук	be35
+ультрагукавы	be35
+ультрадыбыс	kk35
+ультрадыбысты	kk35
+ультрадыбыстық	kk35
+ультразвук	ky35 ru28 uk28 ba4 sah4
+ультразвуковии	uk28
+ультразвуковои	ru30
+ультракүлгін	kk35
+ультралевы	be35
+ультралевыи	ru12
+ультрамарин	ru26
+ультранационализм	ru12
+ультранаціоналізм	uk12
+ультраправы	be35
+ультраправыи	ru26
+ультрасадо	tg35
+ультратавыш	tt4
+ультрафиолетовое излучение	ru12
+ультрафиолетовые лучи	ru12
+ультрафиолетовыи	ru26
+ультрафіолетове випромінювання	uk12
+ультрафіолетовии	uk26
+ультрафіялетавае выпраменьванне	be35
+ультрафіялетавы	be35
+ультраұлтшылдық	kk35
+ультыматум	be35
+ульця	myv4 mdf4
+ульча	udm4
+ульчскии	ru26
+ульэгэ	ykg4
+ульэгэраал	ykg4
+ульяновск	ru25
+ульяновскои	ru27
+цап	uk33 ru27
+цапать	ru12
+цапвам	bg12
+цапиха	uk12
+цапля	ru28
+цапфа	ru26 bg12
+яш	kum4
+єхидна	uk26
+һылтанма	ba4
+һылыу	ba4
+өсүм	ky35
+өсүмдүк	ky35
+өсүү	ky35
+գիլ	xcl4
+գիլաս	hy35
+գիլգամեշ	hy35
+գիլդիա	hy35
+գիլյոտին	hy35
+ձոր	hy35 xcl4
+ձորակ	hy35
+ձորձ	xcl4
+ձրեմ	xcl4
+սիգ	hy35
+սիգամ	xcl4
+սիգար	hy35
+սիգարետ	hy35
+սիգնալ	hy35
+בנחל	he30
+בנחת	he38
+וצוות	he28
+זאפאראזשיע	yi4
+זאפארט	yi4
+זאפט	yi4
+זאפטיק	yi4
+זאפרען	yi4
+חשה	he32
+ליס	he26
+ליסאבאן	yi4
+ליסבאן	yi4
+ליסבון	he36
+ליסה	he27
+ליסטע	yi4
+ליסינע	yi4
+מלנזיה	he26
+מלנין	he29
+מלנכולי	he26
+מלנכוליה	he27
+שותה	he35
+שותים	he30
+שותף	he46
+שותפה	he41
+שותפו	he28
+שותפות	he43 yi4
+שותפותא	arc4
+שותפים	he45
+שותק	he27
+اعسار	ar26
+اعسار مالي	ar12
+اعسر	ar27
+اوڀر ايشيا	sd35
+دمدم	ar26
+دمدمي مزاج	fa12
+روخسەت	ug35
+روخسەت قيلماق	ug35
+روخسەت يوق	ug35
+روخنه	mzn4
+روخني	khw4
+زەڕافە	ckb4
+زەڕنەقووتە	ckb4
+سسپار	ps35
+سسپنس	ur20
+سكو	sd35 ur31 fa27
+سكواش	ur22 ckb4
+سكواڈ	ur24
+سكوبا	fa12
+سكوبيا	ar26
+سكوبيه	ar29
+سكوت	fa47 ar44 ur37 arz4 ota4
+سكوتر	ar31
+سكوتش	ary4
+سكوتلاند يارد	ar12
+سكوتلندا	ajp4
+سكوتوپييە	ug35
+سكور	ur31
+سكورپييون بېليقي	ug35
+سكوفتالمس مكسيماس	ar12
+سكول	ur39 pa35
+سكولار	fa40
+سكولاريسم	fa34
+سكولز	ur27
+سكولوں	ur34
+سكومبروپس بېليقي	ug35
+سكون	ur48 ar26 fa24
+سكون دہ	ur12
+سكونت	fa31 ur29
+سكوني	ur22
+سكوها	fa22
+سكوهاي	fa24
+سكوي	fa30
+سكوير فٹ	ur12
+سكوير ميٹر	ur12
+سكويي	fa23
+سكويڈ	ur12
+سكوٹر	ur22
+سكوپ	ug35 ur22
+سكوپلي	ug35
+سكوپليې	ug35
+سكوں	ur33
+فرم	fa47 ur26
+فرما	ur40 fa25
+فرماتا	ur32
+فرماتي	ur27
+فرماتے	ur39
+فرماج	ar12 ary4 aeb4
+فرماديا	ur23
+فرمادے	ur22
+فرمارہے	ur21
+فرماكر	ur23
+فرمالدهيد	fa12
+فرمالدييد	fa12
+فرمان	fa48 ur47 ps35 ota4
+فرمان دہ	ur12
+فرمان علني	fa12
+فرمان كبير	fa12
+فرمانا	ur35
+فرمانبر	fa12
+فرمانبردار	ur26
+فرمانبرداري	ur23
+فرماندار	fa46
+فرمانداران	fa24
+فرمانداري	fa32
+فرمانده	fa50
+فرمانده كل قوا	fa12
+فرماندهان	fa33
+فرماندهي	fa34
+فرمانروا	fa35 ur27
+فرمانرواي	fa23
+فرمانروايان	fa26
+فرمانروايي	fa36
+فرماني	fa24
+فرمانے	ur28
+فرمايا	ur44
+فرمايد	fa27
+فرمايش	ur40 fa34 fa-AF4
+فرمايش كرنا	ur12
+فرمايشات	fa23
+فرمايند	fa23
+فرمايي	ur37
+فرماييد	fa30
+فرماييں	ur36
+فرماييے	ur37
+فرمايے	ur38
+فرماں	ur29
+فرمت	fa30
+فرمشاني	ajp4
+فرمشيه	ajp4
+فرمل	ar26
+فرمله	ar26
+فرمني	mzn4
+فرمه	ary4
+فرمود	fa34
+فرمودات	ur23
+فرمودن	fa12
+فرمودند	fa33
+فرموده	fa29
+فرموديد	fa23
+فرمول	fa45
+فرمول اولر	fa12
+فرمول يك	fa12
+فرمولبنديها	fa12
+فرمون	fa29
+فرمي	fa24
+فرميك اسيد	fa12
+فرميم	fa12
+فرميوم	ar12
+فرميون	ar12 fa12
+فرمێسك	ckb4
+قيصاج	ota4
+قيصر	ur44 ar38 fa37 ps35 fa-AF4
+قيصراق	ota4
+قيصراني	ur23
+قيصره	ar26
+قيصريه	ar33
+قيصقاج	ota4
+قيصه	ota4
+قيصوم	ar26
+قيصي	fa12 ota4
+قيصير	ota4
+قيصيرلق	ota4
+ككڑ	pa35 ur21 skr4
+ككڑي	pa35 ur12
+كېش	ug35
+كېشې	tt4
+كېشەك	ug35
+كېشەك رام	ug35
+لړه	ps35
+ماٹي	ur12
+چۇما	ug35
+چۇما كېسەل	ug35
+ڕزق	ckb4
+ڕێز	ckb4
+ڕێز گرتن	ckb4
+ڕێزمان	ku35 ckb4
+ڤريمبيسن	ms12
+گۆل	tt4
+گۆلچەچەك	tt4
+ܒܚܬܐ	tru4
+ܘܣܩܐ	syc4
+ܙܕܝܩܐ	aii4
+ܙܕܝܩܘܬܐ	syc4
+ܡܡܙܓ	aii4
+ܦܸܢܓܵܢܵܐ	aii4
+अम्	sa4
+अम्न	ks4
+अम्नस्	sa4
+अम्पि	new4
+अम्ब	doi4 ks4 sa4
+अम्बः	new4
+अम्बर	hi36 sa4
+अम्बा	sa4
+अम्बा f ^) मातर	sa4
+अम्बानी	hi28
+अम्बाला	hi24
+अम्बिका	hi21
+अम्बिकापुर	hi21
+अम्बु	sa4
+अम्बुधि	hi12
+अम्बेडकर	hi31
+अम्म	kru4
+अम्मा	hi41
+अम्माँ	hi12
+अम्मान	mr35 hi12
+अम्मी	hi41
+अम्र	hi12
+अम्राड़ि	dty4
+अम्ल	hi35 new4 sa4
+अम्लकर	sa4
+अम्लकरः	sa4
+अम्लपित्त	ne35
+अम्लम्	sa4
+अम्लरक्तता	hi12
+अम्लराज	hi12
+अम्लिका	sa4
+अम्लिमा	hi12
+अम्लीय वर्षा	hi12
+अम्लीयकरण	hi12
+अम्लीयता	hi12
+अम्हरी	hi12
+अम्हारिक	ne35
+अम्हारी	hi12
+अम्हारी भाषा	hi12
+आँप	ne35 dty4
+घोंगा	hi12
+घोंघा	hi12 bho4 bh4
+घोंट	hi23
+घोंसला	hi33 bh4
+घोंसले	hi21
+चाषः	sa4
+बप्पा	hi26
+शुभ	hi50 ne35 sa4
+शुभ अपराह्न	hi12
+शुभ कामना	ne35 hi12
+शुभ क्रिस्मस	hi12
+शुभ दोपहर	hi12
+शुभ बड़ा दिन	hi12
+शुभ यात्रा	hi12
+शुभ रात्रि	hi12
+शुभ संध्या	hi12
+शुभं जन्मदिनम्	sa4
+शुभं भवतु	sa4
+शुभकामना	hi39 ne35
+शुभकामनाएँ	hi29
+शुभकामनाएं	hi43
+शुभकामनाओं	hi21
+शुभकामनाये	hi25
+शुभकामनायें	hi29
+शुभचिंतक	hi20
+शुभम	hi20
+शुभरात्रिः	sa4
+शुभा	hi12
+शुभापराह्वः	sa4
+शुभारंभ	hi32
+शुभारम्भ	hi28
+शुभेच्छा	hi12
+शुभ्रक	hi12
+सको	hi28
+सकोगे	hi25
+অায়	bn24
+আনা	bn51 as4 rah4
+আনাগোনা	bn23
+আনাড়ি	bn32
+আনাতোলিয়া	bn26
+আনান	bn25
+আনানাস	bn12
+আনাম	bn25
+আনার	bn49
+আনারস	bn38
+আনাস	bn30
+আনাৰস	as4
+আনাৰসvie	as4
+ইচলা	bn12
+ইচলামী পঞ্জিকা	as4
+ইচলি	bn12
+এইগুলা	bn38
+এইগুলো	bn32
+ওতে	bn27
+ঘোচ	as4
+পিক	bn29
+পিকআপ	bn28
+পিকচার	bn28
+পিকনিক	bn28
+পিকনিকে	bn23
+পিকা পহু	as4
+পিকাসো	bn23
+পিকিং	bn31
+পিকে	bn31
+পিকোমিটার	bn12
+পিক্সেল	bn27 as4
+মখলুক	bn12
+মখলুকাত	bn12
+ਤਾਕ	pa35
+ਤਾਕਤ	pa35
+ਤਾਕੀ	pa35
+દહેજ	gu35
+દુબઈ	gu35
+இலுமு	ta12
+இலும்	ta26
+பரந்த	ta45
+பரந்து	ta33
+பரந்துபட்ட	ta27
+జొన్న	te35
+నవద్వయము	te35
+పరీక్ష	te35
+పరీక్షకుడు	te35
+ದಲಿತ	kn35
+ಹಿಪ್ಪಲಿ	kn35
+മെസന്ററി	ml35
+മെസിഡർ	ml35
+മെസ്രേൻ	ml35
+กาพย์	th35
+นวัตกรรม	th35
+ปาตัย	urk4
+ปาตากามาเก๊า	th35
+ปาติล	th35
+ฝีดาษ	th35
+ฝีดาษลิง	th35
+๖	th35
+ທິດ	lo35
+ທິດຕາເວັນຕົກ	lo35
+ທິດຕາເວັນອອກ	lo35
+ທິດທາງ	lo35
+ທິດສະດີ	lo35
+ທິດສະດີບົດ	lo35
+ທິດເໜືອ	lo35
+ທິດໃຕ້	lo35
+ປາອີ່ຮື	lo35
+ຣຶໄທ	lo35
+ສູບ	lo35
+ສູບຢາ	lo35
+ເຄາະ	lo35
+ເຄາະດີ	lo35
+ແລງ	lo35
+ཆང།	bo35
+དྲ་ཕས་སྤོ་ལོ།	bo35
+དྲ་བ	bo35
+དྲ་སྤྲིན་མྱུར་སྤྲོད​	bo35
+ཡོ་ཀོ་ཧ་མ།	bo35
+ཡོ་ག	bo35
+ཡོ་གླིང།	bo35
+ཡོ་ནན་སྐད།	bo35
+ཡོ་བ	bo35
+ཡོ་རོབ	bo35
+ཡོ་རོབ་གླིང	bo35
+ཡོ་རོབ་གླིང་	bo35
+ཡོ་རོབ་གླིང།	bo35
+ကာ	my35 mnw4
+ဖင်	my35
+ဖင်လန်	my35
+ဖျက်	my35
+ဖျက်ဆီး	my35
+ადა	lzz4
+ადათ წესი	ka35
+ადათი	ka35
+ადალეთი	lzz4
+ადამიანების ტრეფიკინგი	ka35
+ადამიანთა მოდგმა	ka35
+ადამიანთაშორისი	ka35
+ადამიანი	ka35
+ადამიანის უფლებები	ka35
+ადამიანობა	ka35
+ადამის ვაშლი	ka35
+ადანაშაულებს	ka35
+ადაპტერი	ka35
+ადარებს	ka35
+ადარი	ka35
+ადარი i	ka35
+ზეშთაგონება	ka35
+ნოქტიურნი	ka35
+ኣምላክ	ti4
+ዋንጫ	am35 ti4
+ደፋር	am35
+ጓንት	am35
+ፐሽቶ	am35
+គិលានុបដ្ឋាក	km35
+គិលានុបដ្ឋាន	km35
+គិលានុបដ្ឋាយិកា	km35
+វិធវា	km35
+វិធានការ	km35
+វិធី	km35
+វិធីគុណ	km35
+វិធីចែក	km35
+វិធីដក	km35
+វិធីបូក	km35
+វិធីសាស្ត្រ	km35
+ᠻᠧᠮᠪᠷᠢ ᠶᠢᠨ ᠭᠠᠯᠪᠠ	mn35
+ᦎᦲᧃ	khb4
+ᱜᱩᱦᱩᱢ	sat4
+ᱥᱟᱱᱛᱟᱲ	sat4
+ᱥᱟᱱᱛᱟᱲᱤ	sat4
+ᱥᱟᱱᱛᱟᱲᱤ ᱯᱟᱹᱨᱥᱤ	sat4
+ᱵᱷᱩᱛ	sat4
+ᱵᱷᱩᱛ ᱮᱸᱜᱮᱞ	sat4
+ᱵᱷᱩᱴᱟᱱ	sat4
+ⵏⵡ	tzm4
+つば	ja38
+ひも理論	ja12
+アスペ	ja29
+アスペクト	ja28
+アスペクト比	ja12
+アスペルガー症候群	ja12
+アスペルギルス	ja26
+アスペルギルス ニゲル	ja12
+アスペルギルス フラウス	ja12
+イゼベル	ja26
+カタクチイワシ	ja26
+グロリア	ja31
+コッテージチーズ	ja12
+シアトル	ja35
+スバ	ja26
+チケット	ja45
+プィプィ	ain4
+ベーコン	ja38
+ポゴスティック	ja12
+メタ解析	ja12
+レナンテラ	ja12
+㘸	yue35 hak35
+㨵	yue35 hak35
+䨩	yue35
+並	ja41 yue35 hak35 ko12
+伯力	yue35
+佛堂	wuu35
+侮慢	hak35
+做夢	wuu35
+光景	ja41
+共通語	ja12
+分数	ja31
+分業	ja30
+刣	mnp4 cdo4
+受身	ja28
+后生兒	wuu35
+吾里	oko4
+嗜好	ja37 yue35
+嘠	yue35
+夏天	yue35 wuu35 hsn4
+大風	yue35 hak35 cdo4
+客車	ja29 ko12
+専門	ja51
+山岳	ja36
+帚	yue35 hak35 ja26 ryu4
+彰化	yue35 hak35 ja12
+急症室	yue35
+恐怖	ja45 yue35
+愚行	ja30
+感覺	yue35
+戗	yue35
+打ち解ける	ja26
+提携	ja41
+散歩する	ja12
+日常生活	ja12
+昔	ja52 yue35 hak35 ko12 vi12
+木瓜	yue35 wuu35 hak35 ja26
+木賊	ja26
+柳河	yue35
+梭兒	wuu35
+樑	yue35 ja12 ko12 vi12
+歐陽脩	lzh4
+気が違う	ja12
+沙市	yue35 ja12
+清真	yue35
+渎	yue35
+湖西	yue35 ja27
+満ち潮	ja26
+火球	ja12
+焼け焦げ	ja26
+王妃	ja38
+用意ができた	ja12
+瘈	yue35 hak35 ja12 ko12
+眠り姫	ja12
+神経症	ja31
+稅	yue35 wuu35 hak35 ja12 ko12
+緑一色	ja12
+縂	yue35 ja12 ko12
+背伸び	ja31
+脱穀する	ja12
+臿	yue35 hak35
+薬室	ja12
+藼	yue35
+走資派	yue35 ja12
+跶	yue35
+里加	yue35
+釐米	yue35
+金石	ja26
+鋨 /锇	yue35
+闰	yue35
+陰裂	ja12
+隣の芝生は青い	ja12
+隣の芝生は青く見える	ja12
+面貌	ja26
+音楽理論	ja12
+駭	yue35 hak35 ja12 ko12 vi12
+鷪	ko12
+麻薬常習者	ja12
+ꈧꆈ	ii4
+ꋧꃅꇣꄧ	ii4
+ꔤꖆꕇꔻꕩ	vai4
+ꔤꖆꕇꔻꘂꘋ	vai4
+ꖢꕟꘋꔻ	vai4
+ꭴꭻꭻ	chr4
+ꭴꮹꮩꮅ	chr4
+ꯉꯥ	mni4
+ꯑꯇꯣꯞꯄ	mni4
+ꯑꯇꯣꯠꯄ	mni4
+ꯑꯇꯣꯡꯕ	mni4
+갑신	ko12
+걸음걸이	ko31
+관찰	ko45
+군법회의	ko12
+김제동	ko23
+네이비	ko24
+네이비 블루	ko12
+다완	ko12
+당일	ko44
+동종	ko35
+떠올려	ko25
+만하다	ko12
+민소매	ko12
+민소매 셔츠	ko12
+발사하다	ko12
+백채	ko12
+범부	ko12
+베어링	ko30
+변증법	ko12
+보청기	ko12
+부풀리다	ko12
+산양	ko31
+상완이두근	ko12
+서모스탯	ko12
+순수예술	ko12
+십일	ko12 jje4
+아점	ko12
+앞니	ko31
+어휘학	ko12
+으쿠다	jje4
+저널리스트	ko34
+저널리즘	ko34
+점점점	ko12
+직장인	ko38
+청명	ko32
+취해야	ko24
+통합	ko50
+해운대	ko30
+해운대구	ko22
+𐌅𐌝𐌊𐌕𐌖𐌓𐌓𐌀𐌝	osc4
+𐌐𐌖𐌔𐌕𐌄	xum4
+𐌐𐌖𐌔𐌕𐌓𐌀	xum4
+𐍆𐌰𐌳𐌰𐍂	got4
+𐍆𐌰𐌳𐍂𐌴𐌹𐌽	got4
+𐍆𐌰𐌳𐍂𐌴𐌹𐌽𐍃	got4
+𐒖𐒍	so35
+𑂙𑂰𑂯	mag4
+𑂙𑂰𑂯𑂎𑂷𑂗	mag4
+𑂙𑂰𑂯𑂮𑂲	mag4
+𑣗𑣙𑣁𑣜𑣕	hoc4
+𒄑𒊏	sux4
+𒈾𒀜𒋫	hit4
+𗅋	txg4
+𗵂	txg4
+𘄿	txg4
+𘔼	txg4
+𡣍	yue35 hak35
+𢃇	yue35

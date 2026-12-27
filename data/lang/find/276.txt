@@ -1,0 +1,1456 @@
+dpc	id28
+dpcm	vi3
+dɛef	rif4
+eрнест	bg12
+fsb	en29 ms21 da21
+g8	en29 pl26 lij4 scn4
+gu ai gik	cdo3
+gu am	vi3
+gu bhith	gd4
+gu brath	gd3
+gu da	wuh3
+gu dearbh	gd4
+gu di	ii4
+gu ding	war3
+gu grad	gd4
+gu gu	vi3
+gu h aona ghuthach	gd3
+gu h araidh	gd3
+gu h ard	gd3
+gu h obann	gd3
+gu hi lak ngu	cdo3
+gu hi le na ngu	cdo3
+gu ho	ii4
+gu ho fi	ak4
+gu kaizhi	de12
+gu kut lie kut	ii4
+gu le	nmn3
+gu leir	gd3
+gu leor	gd3
+gu math	gd4
+gu qy lie ssyt	ii4
+gu ruige	gd4
+gu sebura	rw22
+gu shy lix shy	ii4
+gu sior	gd3
+gu siorraidh	gd3
+gu snog	gd4
+gu sonraichte	gd3
+gu ti	war3
+gu ti ay	war3
+gu tric	gd4
+gu tur	gd4
+gu yo	muz3 suq3
+gu zhut li nyot	ii4
+gu zyt	ii4
+hva	no65 da37
+hva angar	no3
+hva faen	no12
+hva for en	no12
+hva for et	no12
+hva gjelder	no12
+hva heter du	no12
+hva i helvete	no12
+hva i huleste	no12
+hva koster det	no12
+hva om	no12
+hva sa	no3
+hva skjer	no12
+hva slags	no12
+hva som helst	no12
+hva t	non3
+hva' sa	da3
+hvac	en30 es26 pt26
+hvad	da64 is48
+hvad angar	da3
+hvad enten	da12
+hvad er ad	is3
+hvad er ad fretta	is3
+hvad er klokken	da12
+hvad er klukkan	is3
+hvad er titt	is3
+hvad et menneske sar skal han hoste	da3
+hvad hedder du	da12
+hvad heitir thu	is3
+hvad heitirdu	is3
+hvad helvede	da12
+hvad i alverden	da12
+hvad i andskotanum	is3
+hvad i fjandanum	is3
+hvad i helvitinu	is3
+hvad med	da12
+hvad med thad	is3
+hvad rager det mig	da12
+hvad sa	da3
+hvad sagdirdu	is3
+hvad segid ther gott	is3
+hvad segid thid gott	is3
+hvad segidi gott	is3
+hvad segir thu	is3
+hvad segir thu gott	is3
+hvad segirdu	is3
+hvad segirdu gott	is3
+hvad segist	is3
+hvad sker der	da12
+hvad som helst	da12
+hvad tha heldur	is3
+hvad ur hverju	is3
+hvada	is38
+hvadan	is30 non3
+hvadanaeva	is12
+hvadani	fo3
+hvadbehager	da12
+hvadeina	is12
+hvael	fo3
+hvaelv	da3
+hvaelving	da3
+hvaes	da3
+hvaesa	is3 non3
+hvaese	da3
+hvaesen	da3
+hvagar	fo4
+hval	no36 da34 is26
+hvala	sl51 sr50 hr50 bs50 is23
+hvala bogu	sr12 hr12 bs12 sl12
+hvala lepa	sl12
+hvala lijepa	sr12 hr12 bs12
+hvala najljepsa	sr3 hr3 bs3
+hvalaskodun	is22
+hvalbat	no13
+hvalen	no24 da22
+hvaler	no27 da25
+hvalerne	da21
+hvalezen	sl26
+hvalezna	sl18
+hvalezni	sl18
+hvaleznost	sl25
+hvaleznosti	sl13
+hvalfanger	no26 da12
+hvalfangst	no30 da12
+hvalfirdi	is15
+hvalfisk	da12
+hvalfisken	da12
+hvalfjardarsveit	is11
+hvalfjord	is12
+hvalhai	no26
+hvalhaj	da12
+hvali	sl25 is25
+hvalir	is24
+hvalirnir	is24
+hvalisanje	sl12
+hvalisati se	sr12 hr12 bs12
+hvalisav	sr12 hr12 bs12
+hvaliti	sr33 hr33 bs33 sl30
+hvaliti se	sr12 hr12 bs12 sl12
+hvalolie	da12
+hvalolje	no26 da12
+hvalospjev	sr12 hr12 bs12
+hvalp	da39
+hvalpe	da30
+hvalr	non4
+hvalreki	is12
+hvalros	da12
+hvalross	no26
+hvalso	da10
+hvalspro	no3
+hvalur	is34 fo4
+hvalveidar	is24
+hvalveidiskip	is3
+hvam	da21
+hvammi	is27
+hvammstanga	is28
+hvanneyri	is30
+hvar	is53 fo4 non4
+hvar er	fo4
+hvarf	is47
+hvarfi	is24
+hvarfpunktur	is12
+hvargi	non3
+hvarki	non3
+hvarmur	is12
+hvarr	non3
+hvars	non4
+hvarvetna	is37
+hvass	is31 non4
+hvassordadur	fo3
+hvasst	is24
+hvassur	fo4
+hvastati se	sr12 hr12 bs12
+hvat	sr12 hr12 bs12 fo4 non4
+hvat kostar tad	fo3
+hvata	is28
+hvatac snova	sr3 hr3 bs3
+hvatah	peo4
+hvatamadur	is23
+hvatana	kho4
+hvatar	is24
+hvatati	hr12
+hvatberi	is12
+hvati	is37
+hvatinn	is23
+hvatir	is24
+hvatki	non4
+hvatleikr	non4
+hvatning	is38
+hvatningu	is27
+hvatr	non4
+hvatt	is30
+hvatti	is32
+hvattir	is27
+hvatvetna	non4
+hvatvis	is3
+hvaya	tfn4
+hvaz	non4
+nwy	cy35 txg4
+nwy mwstard	cy35
+nwy naturiol	cy35
+nwy petroliwm hylifol	cy35
+nwydd	cy35
+nwyddau	cy35
+nwydus	cy35
+nwyf	cy35
+nwyfre	cy35
+oim	ga22
+oimair mux	nrf3
+oimiakon	fr3
+oimiocron	ga22
+oimjakon	de12
+oimore	luo4
+oimos	es10
+oimuluu	et35
+riʹmjj	sms4
+sok	hu60 id43 sl43 sr42 hr42 bs42 pl41 nl35 no34 tr33 da33 is31 cs29 ms26
+sok ananasowy	pl12
+sok biyayen	zza3
+sok cytrynowy	pl12
+sok dalgasi	tr3
+sok jablkowy	pl3
+sok jolomej	kek4
+sok kicsi sokra megy	hu12
+sok mleczny	pl12
+sok od jabuke	sr12 hr12 bs12
+sok od narance	sr3 hr3 bs3
+sok od narandze	sr3 hr3 bs3
+sok od pomorandze	sr3 hr3 bs3
+sok owocowy	pl12
+sok pintar	id12
+sok pomaranczowy	pl3
+sok pomidorowy	pl12
+sok roslinny	pl3
+sok sikert	hu12
+sok sok	hu3
+sok suci	id12
+sok szerencset	hu3
+sok tau	id12
+sok vitat kivalto	hu3
+sok warzywny	pl12
+sok winogronowy	pl12
+sok z trzciny cukrowej	pl12
+sok zoladkowy	pl3
+sok zurawinowy	pl3
+sok'	jic3
+sok'o	xwg3
+sok3	yue35
+sok7	hak35
+sok8	hak35
+soka	sv36 sw35 zu35 eu35 sl28 eo22 lt18 lv16 grt4 kne4 kyj4 ktu4 kg4 ln4
+soka efterlikna	sv3
+soka'	bdr4
+sokacak	tr27
+sokadik	hu26
+sokaffi	akz4
+sokaga	tr22
+sokaga cikma kisitlamasi	tr3
+sokaga cikma yasagi	tr3
+sokagi	tr19
+sokagin	tr16
+sokaig	hu37
+sokaig alszik	hu3
+sokaiseva	fi26
+sokaista	fi26
+sokajki	ccc4
+sokajo'nei	mch3
+sokajsu	ccc4
+sokajy	mg35
+sokak	tr49 hu30 sr12 hr12 bs12 gag4
+sokak cocugu	tr3
+sokak feneri	gag4
+sokak lambasi	tr3
+sokak sanati	tr3
+sokakat	hu28
+sokaklar	tr31
+sokaklara	tr30
+sokaklarda	tr34
+sokaklari	tr16
+sokaklarinda	tr17
+sokakta	tr36
+sokaktaki	tr28
+sokaktan	tr28
+sokal	yka4
+sokalate	sm4
+sokale	yo22
+sokaleod	vo3
+sokaman	crh3
+sokan	hu52 tr39
+sokande	sv27
+sokandet	sv11
+sokar	tr29
+sokara	hu20
+sokare	sv15
+sokarljus	sv13
+sokas	lt15
+sokasag	hu19
+sokasaga	hu15
+sokasodas	hu3
+sokasodik	hu12
+sokat	hu55
+sokat igero	hu3
+sokatira	eu35
+sokatra	mg35
+sokav	vo3
+sokay	mg35
+sokayim	tr13
+sokba	hu29
+sokban	hu27
+sokbreker	id12
+soke	no36 yo35 tr23 qua3 wao3
+sokea	fi40
+sokea hieronta	fi12
+sokea kuin lepakko	fi12
+sokea piste	fi12
+sokeainkirjoitus	fi12
+sokeasti	fi35
+sokeiden maassa yksisilmainen on kuningas	fi3
+sokeja	lt19
+sokejai	lt17
+sokejas	lt26
+sokejos	lt14
+sokejosi	lv12
+sokeju	lt16
+sokel	tr3
+sokelys	no22 nn3
+sokelyset	no11
+sokemotor	no16
+sokemotoroptimalisering	no8
+soken	no23 tbc4 tpi4 nds3
+sokeord	no10
+soker	no38 mt35 sv29
+sokere	no19
+sokeren	no10
+sokeri	fi40
+sokeria	fi34
+sokeriannoona	fi12
+sokeriherne	fi12
+sokerijuurikas	fi26
+sokerikakku	fi26
+sokeriliemi	fi26
+sokerimaissi	fi12
+sokerin	fi29
+sokerina pohjalla	fi12
+sokerinen	fi26
+sokeriorava	fi12
+sokeripala	fi26
+sokeripitoinen	fi26
+sokeripitoisuus	fi26
+sokeriruoko	fi26
+sokeriruokojate	fi3
+sokeristumisindeksi	fi12
+sokeritauti	fi26
+sokeritehdas	fi26
+sokeriton	fi26
+sokeritoppa	fi26
+sokeritorakka	fi12
+sokeritoukka	fi26
+sokerivesi	fi26
+sokerivesikuorrute	fi12
+sokeroida	fi26
+sokeroimaton	fi26
+sokes	no16 sv11
+soket	ms32 id31 cs26 no15
+soket listrik	id12
+sokete	wa4
+soketi	sw35
+sokeus	fi30
+sokfajta	hu12
+sokfele	hu29
+sokfeleseg	hu3
+sokgipa	grt4
+sokha	akz4
+sokha hatka	cku4
+sokho	wuh4
+sokhop	aot4
+sokhowa	tew3
+sokhumi	jv4
+sokhv	mus4
+sokhvhatkv	mus4
+soki	lt18 fj4 ln4
+soki nendra	mg22
+sokiai	lt19
+sokialouriezh	br4
+sokian	osx4
+sokid	kqr4
+sokierka	sgs4
+sokigi	eo22
+sokijayotl	nch4
+sokikaulis	lt3
+sokin	uz35 id12 fo3
+sokineja	lt13
+sokineti	lt24
+soking	nn3
+sokio	lt24
+sokiolektenn	br4
+sokiologiezh	br4
+sokioyezhoniezh	br4
+sokis	lt30
+sokitl	nch4 nhn4 nhe4
+sokitra	mg35
+sokiu	lt26
+sokius	lt18
+sokja	nn3 fo3 non3
+sokjemotor	nn3
+sokk	hu38 et35 no27 is26 nn4 li4
+sokka	is27 izh4 fo3 vot3
+sokkabuxur	is34
+sokkal	hu55
+sokkalta	hu30
+sokkaluu	izh4
+sokkar	is25 aa4 cim3
+sokkdyr	nn3
+sokke	stq4
+sokkel	no37 da34 nl30 nn4
+sokkelen	no22
+sokkeli	fi26
+sokkelo	fi26
+sokken	nl30
+sokkene	no22
+sokker	af35 da29 no29 li3
+sokkerai	stq4
+sokkerspan	af35
+sokki	fi13
+sokkie	af35
+sokkihoito	fi12
+sokko	fi26 vot3
+sokkojato	mch4
+sokkokiitaja	fi3
+sokkoleikki	fi12
+sokkoliina	fi12
+sokkolo	hu25
+sokkopanos	fi26
+sokkosilla olo	fi12
+sokkot	hu27
+sokkotreffit	fi26
+sokkr	non4
+sokkt	is12
+sokku	krl3
+sokkum	is25
+sokkur	is30 fo4
+sokkva	is27 non3
+sokkvat	no13 nn3
+sokl	cs29
+sokla	hil4
+soklat	jv4
+soklat panas	jv4
+soklen	slr3
+soklet	tpi4
+sokliavoris	lt3
+sokljus	sv13
+soklo	eo35 io4
+sokma	tr38
+sokmak	tr41 kdr4
+sokmar	crh3
+sokmaya	tr29
+sokmek	tr3
+sokmotor	sv15
+sokmək	az35
+sokn	is30 no28 nn4 non3
+soknad	no30 nn3
+soknaden	no17
+soknadene	no7
+soknader	no16
+soknadsfrist	no12
+soknadsskjema	no13 nn3
+soknaeler	da3
+soknar	is12
+soknarprestur	is16
+soknbara	non3
+soknin	is10
+sokning	sv24
+sokningen	sv9
+sokninni	is11
+soknir	is12
+sokno'oot	irk4
+soknudur	is19
+soknyelvu	hu3
+soko	sr36 hr36 bs36 sw35 ja26 eo22 lt19 fj4 da3 myb3
+soko huru	sw35
+soko la ajira	sw35
+soko la fedha	sw35
+soko la fedha za kigeni	sw35
+soko la hisa	sw35
+soko la nje	sw35
+soko la nyumbani	sw35
+soko la samaki	sw35
+sokocalo	sr12 hr12 bs12
+sokod	vo3
+sokodrevo	mg22
+sokol	cs42 sk39 sl38 sq35 sr33 hr33 bs33 pl22 csb3 dsb3 hsb3
+sokol kobec	sk12
+sokol mysiar	sk3
+sokol selec	sl12
+sokol stahovavy	sk3
+sokol stehovavy	cs3
+sokol wedrowny	pl3
+sokola	xh35 mg35 cs26 mfe4
+sokolaad	et22
+sokolaadi	vot3
+sokolad	az22 tk22 crh3
+sokolada	lt13 dsb3
+sokoladas	lt26
+sokolade	lv29
+sokolades	lv23
+sokoladi	lv20
+sokoladinis	lt21
+sokoladka	dsb3
+sokoladko	hsb3
+sokoladli tort	az22 tr3
+sokolado	lt19 hsb3
+sokoladu	lt14
+sokolahde	pon4
+sokolarstvo	sr12 hr12 bs12 sl12
+sokolate	sm4
+sokoldalu	hu24
+sokoled	pon4
+sokoleeti	yo22
+sokoleti	to4
+sokoli	krl3
+sokoliarstvo	sk12
+sokoliti	sr12 hr12 bs12
+sokolnictvi	cs13
+sokolnictwo	pl26
+sokoloka	ny4
+sokolov	cs29
+sokolove	cs12
+sokoluadu	olo3
+sokoly	sk12
+sokomoko	sw35
+sokonau	ja12
+sokondo	eo22
+sokoneru	ja12
+sokong	ms42 id12
+sokongan	ms50 id31 jv4
+sokopleye	ccc4
+sokor kynsa	kw4
+sokorec	sk12
+sokorow	so35
+sokos	fi26
+sokoteŋa	gur4
+sokotgo	gur4
+sokoto	en25 yo22
+sokotra	pl12
+sokotɩŋa	gur4
+sokova terapie	cs3
+sokovany	cs14
+sokovnik	sr12 hr12 bs12 sl12
+sokowirowka	pl13
+sokoꞌchi	cic4
+sokpop	nl26
+sokpɛn	guw4
+sokra	hu26
+sokra tart	hu12
+sokrat	az35 sr34 hr34 bs34 sl32 ba4 ckb4 azb4 tt4
+sokratas	lt35 sgs4
+sokrate	mt35
+sokrates	sw35 et35 af35 ku35 eu35 tr34 de34 no32 da31 sv30 fi30 cs28 pl28 is21
+sokrati	sq35
+sokratis	qu4
+sokrato	eo35
+sokrats	lv12
+sokretu	hu21
+sokretuve tesz	hu3
+sokrivec	sl12
+sokrivka	sl12
+sokrop	aot4
+sokros	sgs4
+soks	lv16 frr4
+sokshuk	frr4
+soksi	sw35 irk4
+soksmal	no24
+soksmalet	no9
+sokstain	frr4
+sokszinu	hu26
+sokszinuseg	hu3
+sokszog	hu3
+sokszor	hu50
+sokszoroz	hu12
+sokt	no21 sv19
+sokta	ccc4 se4
+sokte	no22 sv21
+sokti	lt31
+soktu	tr30 srn4
+soktum	tr27
+soku	pl27 ja26 cs17 sk16 tr13
+sokua	aau4
+sokudolgur	is3
+sokujici	cs26
+sokujuce	sk13
+sokull	is3
+sokulmak	tr12
+sokum	is25 tr12
+sokun	tr26 chk4
+sokuntu	az22
+sokuon	sah4
+sokup	tr29
+sokur	tr12
+sokurso	io4
+sokus	crh3
+sokuyor	tr28
+sokvag	sv13
+sokwe	sw35
+sokwe mtu	sw35
+sokyna	sk3
+sokyne	cs13
+sokɛ	bm4
+sokːe tːi	nsq4
+urja	hi12
+urjanta	io4
+urjanteso	io4
+urjar	io4
+urjarmu	hu3
+urjen	lou4
+urjenje	sl39
+urjensia	lad4
+urjeta	ofs4
+urjeva	ofs4
+urjigar	io4
+urjigo	io4
+urjii	om4
+urjja	smj3
+urjo	io4
+wui	mjg4 guc3
+wui1	yue35 hak35
+wui2	yue35 hak35
+wui3	yue35 hak35
+wui4	yue35
+wui5	yue35 hak35
+wui6	yue35 hak35
+wuiade	ee4
+wuiadre	ee4
+wuiasieke	ee4
+wuiatɔ	ee4
+wuid	bar4
+wuiene	ee4
+wuienyi	ee4
+wuietɔ	ee4
+wuieve	ee4
+wuif	bar4
+wuiki	mjg4
+wuin	guc3
+wuir	mns3
+wuiru	guc3
+wuiven	nl26
+wuiɖekɛ	ee4
+xw'aɬ	taa4
+xw'el	thp3
+xw'ogha	taa4
+ŋɵnƨlɯenƨ	zyb4 za4
+əyyam	az35
+əyyasliq	az35
+əyyub	az35 azb4
+ʒit'a n	tkr4
+ʒit'a nʸ	tkr4
+ʔlsq'iyuʔ	clm4
+δωδεκα	el44 grc4
+δωδεκαγωνο	el12
+δωδεκαδακτυλο	el12
+δωδεκαεδρον	grc4
+δωδεκανησα	el28
+δωδεκανησου	el28
+δωδεκας	grc4
+νοοθεωρια	el12
+νοος	grc4
+νοοτροπια	el38
+νοουμενον	grc4
+ως	el12 grc4
+ϣⲓⲛⲉ	cop4
+ϣⲓⲛⲓ	cop4
+бет	kk35 ky35 bg26 mk26 ba4 krc4 ket4 kum4 tt4
+бет аарчу жоолук	ky35
+бет аарчы	ky35
+бет суьеги	nog4
+бетiела	kap4
+бета	mk40 uk40 bg39 ru39 tg35 sr12
+бета частица	ru12
+беталыс	kk35
+бетараф	tg35
+бетарафи	tg35
+бетачар	ky35
+бетақсир	tg35
+бетбедел	kk35
+бетелгез	mk26 sr12
+бетелгеизе	bg12
+бетель	ru26
+бетельгеизе	ru26 uk26 os4
+бетеліна	rsk4
+бетелінов	rsk4
+бетер	mk28 crh4
+бетерергә	tt4
+бетеү	ba4
+бети	bg27 mk25
+бетилида	ru12
+бетк	xal4
+бетлегем	rsk4
+бетлехем	kk35 sr12 jct4 nog4
+бетмен	mk41 uk26
+бетовен	mk36 bg35 uk12
+бетон	mk40 bg37 uk35 kk35 ky35 tg35 mn35 be35 ru34 sr12 sah4
+бетона	ru26
+бетонен	bg12
+бетонныи	ru31
+бетонски	mk26
+бетону	uk25
+бетперде	kk35
+бетсиз	kum4
+беттанаш	ce4
+беттеме	ky35
+бетти	ru25
+беттса	ce4
+бетті	uk25
+беттік активті заттек	kk35
+бетховен	mn35 be35 ru32 uk30 bg30
+бетъырбух	os4
+бетырбух	os4
+бетэльгеизэ	be35
+бетэман	ady4
+бетяр	uk12
+бетӏер	av4
+бетӏербахъи	av4
+бетӏергьан	av4
+гис	kjj4
+гиснеи	ttt4
+гистамин	kk35 ru26
+гистерезис	kk35 ky35 ru26
+гистерэктомия	ru26
+гистидин	kk35 ky35 ru26
+гистограмма	ru26
+гистология	kk35 ky35 ru26 ba4
+гистон	ru26
+гистоны	ru26
+жьы	abq4 ady4 kbd4 uby4
+жьы къэщэн	ady4
+жьыбгъэ	ady4
+жьыгъогу	ady4
+жьыгъэбыу	ady4
+жьыдзэ	ady4
+жьызалъ	ady4
+жьызеф	ady4
+жьызэхуэ	kbd4
+жьыкорен	ady4
+жьыкъуз	ady4
+жьыкъухь	ady4
+жьыкъыдэгъэкӏын	ady4
+жьыкъэщэн	ady4
+жьыкъэщэуз	ady4
+жьынду	kbd4
+жьытхьэ	ady4
+жьыуаи	ady4
+жьыуз	ady4
+жьыхъырз	ady4
+жьыхьарз	ady4
+жьышъаб	ady4
+жьышъхьал	ady4
+жьыщэ	ady4
+жьыӏо	ady4
+обыватель	ru29
+обывательница	ru12
+обывательскии	ru26
+обыграв	ru25
+обыграл	ru30
+обыграла	ru29
+обыграли	ru27
+обыграть	ru28
+обыденныи	ru26
+обыкновeнныи кальмар	ru12
+обыкновeнныи лолиго	ru12
+обыкновение	ru28
+обыкновенная	ru25
+обыкновенная кваква	ru12
+обыкновенная кряква	ru12
+обыкновенная луна рыба	ru12
+обыкновенная маина	ru12
+обыкновенная пищуха	ru12
+обыкновенная ремень рыба	ru12
+обыкновенная рысь	ru12
+обыкновенно	ru34
+обыкновенныи	ru37
+обыкновенныи барсук	ru12
+обыкновенныи гоголь	ru12
+обыкновенныи лаврак	ru12
+обыкновенныи пескарь	ru12
+обыкновенныи скворец	ru12
+обыкновенныи стенбок	ru12
+обыкновенныи толстолобик	ru12
+обыкновенныи уж	ru12
+обыкновенныи фламинго	ru12
+обыкновенныи шакал	ru12
+обыкновенныи щегол	ru12
+обыр	kk35
+обырлық	kk35
+обыск	ru39
+обыскать	ru28
+обыски	ru27
+обыскивать	ru28
+обычаи	ru36
+обычная	ru31
+обычно	ru52
+обычного	ru31
+обычное	ru30
+обычное право	ru12
+обычнои	ru32
+обычном	ru28
+обычную	ru27
+обычные	ru32
+обычныи	ru44
+обычным	ru30
+обычными	ru27
+обычных	ru32
+пълен	bg50
+пълзя	bg12
+пълзящ	bg12
+пълкъ	orv4
+пълна	bg40
+пълна греховност	bg12
+пълна проводимост	bg12
+пълната	bg32
+пълнеж	bg33
+пълнене	bg26
+пълни	bg36
+пълните	bg24
+пълнител	bg34
+пълния	bg31
+пълният	bg28
+пълно	bg37
+пълно затъмнение	bg12
+пълногръд	bg12
+пълнозърнест	bg12
+пълнозърнест хляб	bg12
+пълнолетен	bg31
+пълнолетие	bg33
+пълнолуние	bg34
+пълномощник	bg33
+пълномощница	bg12
+пълнота	bg30
+пълното	bg33
+пълноценен	bg27
+пълноценно	bg30
+пълня	bg12
+пълхтамс	mdf4
+пълчище	bg12
+сэкешфэхэрвар	be35
+сэкономить	ru38
+сэкс	be35 myv4
+сэкс шоп	be35
+сэксэ	evn4 gld4
+сэксізм	be35
+сэкта	be35
+сэктар	be35
+сэку	ady4
+сэкунда	be35
+сэкундамер	be35
+сэкундная стрэлка	be35
+сэкцыя	be35
+сэкъат	ady4 kbd4
+тaхлан	cv4
+шѧтати	cu4
+эии	sjd4
+эр амьтан	mn35
+эр бэлгэ эрхтэн	mn35
+эр гиши	kum4
+эр зориг	mn35
+эр кижи	alt4 tyv4
+эр кижизи	alt4
+эр киши	krc4
+эр киһи	dlg4 sah4
+эр къардаш	kum4
+эр рияд	kk35 ky35 tg35 mn35 ru12
+эр рыяд	be35
+эр санаа	sah4
+эр санаалаах	sah4
+эр тахиа	mn35
+эр таӄӄыняӄ	kim4
+эр хүис	mn35
+эр хүн	mn35
+эр қарындаш	cjs4
+эр үг	mn35
+эр үхэр	mn35
+ялзрал	mn35
+ғыибадатһана	kk35
+қаи кардан	tg35
+қаиа	cjs4
+қаид	tg35
+қаида	kk35 cjs4
+қаидан	kk35
+қаидаң	cjs4
+қаидкуни	tg35
+қаила	kk35 tg35
+қаилаи помидор	tg35
+қаимақ	kk35
+қаимок	tg35
+қаинар	kk35
+қаинату	kk35
+қаинау	kk35
+қаинау температурасы	kk35
+қаинаған қазан	kk35
+қаиран	cjs4
+қаиран қалған	kk35
+қаираткер	kk35
+қаираң	kk35
+қаисар	kk35 tg35
+қаисари	tg35
+қаисы	kk35
+қаита	kk35
+қаита тиклениу дәуири	kaa4
+қаита тәрбиелеу лагері	kk35
+қаита қаита	kk35
+қаита құру	kk35
+қаита өркендеу дәуірі	kk35
+қаита өсіру	kk35
+қаитадан	kk35
+қаиталау	kk35
+қаиту	kk35
+қаичи	tg35
+қаишы	kk35
+қаиызғақ	kk35
+қаиыр	kk35
+қаиырлы кеш	kk35
+қаиырлы күн	kk35
+қаиырлы таң	kk35
+қаиырлы түн	kk35
+қаиырма	kk35
+қаиырымдылық	kk35
+қаиық	kk35 tt4
+қаиың	kk35
+қаиғал	cjs4
+қаиғы	kk35
+қаиғы қасірет	kk35
+қаиғылы	kk35
+қаиғырма	kk35
+қаиқ	tg35
+қаиқи мотордор	tg35
+գոմ	hy35 xcl4
+գոմաղբ	hy35
+գոմեշ	hy35
+գոմէշ	xcl4
+գոմոր	hy35
+զեւս	hy35 xcl4
+ժիր	hy35 xcl4
+լնդախտ	hy35
+մ.թ	hy35
+մ.թ.ա	hy35
+սոիուզ	hy35
+քիշնեւ	hy35
+քիշնև	hy35
+אלה	he58
+אלהא	arc4 tmr4 lsd4
+אלהא יאריזוך הבל	huy4
+אלהותא	arc4
+אלהי	he28
+אלהיילער	yi4
+אלהיך	he29
+אלהים	he44
+אלהים אדירים	he12
+אלהינו	he26
+העגול	he26
+העגל	he27
+העגלה	he30
+טרא	arc4
+טראבﬞאזﬞו	lad4
+טראגן	yi4
+טראגעדיק	yi4
+טראגעדיקייט	yi4
+טראדיציאנעל	yi4
+טראדיציע	yi4
+טראוואגע	yi4
+טראומה	he41
+טראטואר	yi4
+טראטשינעס	yi4
+טראכט	yi4
+טראכטן	yi4
+טראכטען	yi4
+טראל	yi4
+טראלד	yi4
+טראמבאיי	lad4
+טראמווײ	yi4
+טראמפ	he45 yi4
+טראן	yi4
+טראנס	he36 yi4
+טראנסילוואניע	yi4
+טראנססעקסואליסט	yi4
+טראנספרוי	yi4
+טראף	yi4
+טראפ	yi4
+טראפיי	yi4
+טראפן	yi4
+טראצקי	yi4
+טראצקיזם	yi4
+טראצקיסט	yi4
+טראצקיסטיש	yi4
+טראקט	yi4
+טראקטאר	yi4
+יגן	he26
+כומוס	yi4
+כומור	jdt4
+כומר	he39
+כומתה	he30
+משרד	he54
+משרד החוץ	he12
+משרד שידוכים	he12
+משרדו	he28
+משרדי	he34
+משרדים	he30
+משרה	he44
+משרות	he32
+משרפה \ משרפה	he12
+משרת	he44 yi4 lad4
+משרתו	he26
+משרתים	he30
+משרתת	he28
+סמכויות	he32
+סמכות	he45
+סמכותו	he28
+סמכותנות	he26
+קקטוס	he31
+רבקה	he46 yi4
+שתחזור	he27
+שתחת	he27
+امھولي	ush4
+اڳي	sd35
+بذيء اللسان	ar12
+بچا	ur38
+بچاتا	ur25
+بچاتي	ur23
+بچاتے	ur27
+بچار	ur24
+بچاريسٹ	ks4
+بچاليا	ur24
+بچانا	ur41 pa35
+بچانے	ur39
+بچاو	ur32
+بچاو كي كمري	ur12
+بچايا	ur31
+بچايو	ur23
+بچايي	ur27
+بچاييں	ur27
+بچايے	ur31
+جج	ur50 ar26
+دتھ	ks4
+دتھاں	bal4
+دژي	fa22 ckb4
+سرع	ar28 acw4
+سرعات	ar26
+سرعام	ur29
+سرعان	ar34
+سرعان ما	ar12
+سرعت	fa53 ur37 ps35 ota4
+سرعت برداري	fa12
+سرعت فاز	fa12
+سرعت نور	fa12
+سرعت گروه	fa12
+سرعت گري	fa12
+سرعت گريز	fa12
+سرعتش	fa27
+سرعته	fa24
+سرعتها	ar26
+سرعتي	fa28
+سرعتگير	fa12
+سرعسكر	ota4
+سرعه	ar48
+سرعه الافلات	ar12
+سرعه الزمره	ar12
+سرعه الصوت	ar12
+سرعه الضوء	ar12
+سرعه الطور	ar12
+سرعه القلب	ar12
+سرعوف	ar26 acw4
+شقلب	arz4 apc4
+شقلباز	arz4
+شقله	mey4
+فنزويلا	ar43 acw4
+قذف	ar38
+ههيني	ckb4
+وەخت	ckb4
+وەخت گرتن	ckb4
+يۆ	ug35
+پشن	ks4
+پشن فروت	fa12
+پشنگه	fa12
+چوار	ckb4
+چواردە	ckb4
+چوارشەم	ckb4
+چوارشەممە	ckb4
+چوارشەمە	ckb4
+چوارمشقي	ckb4
+چوارچێوە	ckb4
+چوال	ota4
+چوالدوز	ota4
+چواليس	ur33
+چوايس	ur23
+ڭلاص	ary4
+ܣܱܠܽܘܪܴܐ	syc4
+ނާރިގު	dv4
+ނާރު	dv4
+ނާރުތަކުގެ ނިޒާމް	dv4
+ބުނަނީ	dv4
+ބުން	dv4
+अजा	hi21 new4 sa4
+अजागरूकता	hi12
+अजाजि	sa4
+अजान	hi33
+अजाना	hi12
+अजायबघर	hi12
+ककटेल गिलास	ne35
+चि	klr4 new4 sa4
+झील	hi44 bh4
+झील जीव विज्ञान	hi12
+झीलें	hi30
+झीलों	hi24
+दाढ़	hi12
+दाढ़ी	hi42
+दाढ़ी बनाना	hi12
+दाढा	mr35
+दाढिका	sa4
+दाढी	mr35 hi12
+पकिस्तान	hi36
+बघार	hi12
+बेट	mr35
+बेटा	hi52 bh4
+बेटियाँ	hi28
+बेटियां	hi29
+बेटियो	hi26
+बेटियों	hi33
+बेटी	hi52 bh4 mtr4
+बेटे	hi41
+बेटो	mtr4
+बेटों	hi31
+बेट्टी	hi24
+बेट्होफ़न्	new4
+मूह	hi23
+উপহার	bn50
+উপহারের	bn26
+উপহাস	bn29
+উপহাস করা	bn12
+উপহাৰ	as4
+গিল	bn26
+গিলবার্ট	bn31
+গিলা	as4
+গিলে	bn30
+গিল্লা	bn12
+জিউ	bn23
+জিউস	bn35
+জিউসের	bn24
+দগাযুঁজ	as4
+বেষ্ট	bn23
+বেষ্টনী	bn28
+বেষ্টনীর	bn23
+বেষ্টিত	bn26
+মই তোমাক ভাল পাওঁ	as4
+মই তোমাক ভালপাওঁ	as4
+মই তোমাক মৰম কৰোঁ	as4
+মই নাজানোঁ	as4
+মই নেজানোঁ	as4
+ਬਨਸਪਤੀ ਵਿਗਿਆਨ	pa35
+ਬਨਸਰਾ	pa35
+ਸੂਗ	pa35
+ઓચ્છવ	gu35
+ખાડ	gu35
+ખાડી	gu35
+ખાડો	gu35
+ગરકાવ	gu35
+જિહાદ	gu35
+લુગત	gu35
+શિરસ્ત્રાણ	gu35
+શિરામણ	gu35
+શેકવું	gu35
+ଉଲ	or4
+ଘୁସ୍	or4
+ଡିନାର୍	or4
+ବର୍ଣ୍ଣମାଳା	or4
+ବର୍ଣ୍ଣାନ୍ଧତା	or4
+ବର୍ଷ	or4
+ବର୍ଷା	or4
+ஆமா	ta36
+ஆமாங்க	ta28
+ஆமாம்	ta48
+வாடகை	ta46
+வாடகைக்கு	ta33
+வாடா	ta31
+வாடி	ta31
+வாடிகன் நகரம்	ta12
+வாடிக்கையாளர்	ta44
+வாடிக்கையாளர்களின்	ta27
+வாடிக்கையாளர்களுக்கு	ta30
+வாடிக்கையாளர்களை	ta27
+வாடிக்கையாளர்கள்	ta31
+வாடிய	ta27
+வாடு	ta12
+வாடும்	ta31
+வாடை	ta36
+வாடைக்காற்று	ta12
+வாட்	ta35
+வாட்சன்	ta38
+வாட்ச்	ta31
+வாட்டம்	ta12
+வாட்டர்	ta32
+வாட்டி	ta31
+வாட்ஸ்	ta46
+வாட்ஸ்அப்	ta31
+வாட்ஸ்ஆப்	ta29
+బైబిల్	te35
+వాషింగ్టను	te35
+వాషింగ్టన్	te35
+వాషింగ్టన్, డి.సి	te35
+వెజ్జ	te35
+ඔප්පුව	si35
+වාමන ග්‍රහය	si35
+ขับ	th35
+ขับรถ	th35
+ขับร้อง	th35
+ขับไล่	th35
+ว้า	th35
+ว้าง	th35
+ว้างเวิ้ง	th35
+ว้าว	th35
+ว้าวุ่นใจ	th35
+ว้าเหว่	th35
+อดกลั้น	th35
+แบ่ง	th35
+โดม	th35
+โดมินิก	th35
+โดมินิกา	th35
+โดมิโน	th35
+ຊີ້ນ	lo35
+ຊີ້ນງົວ	lo35
+ຊີ້ນດາດ	lo35
+ຊີ້ນປົງ	lo35
+ຊີ້ນສະຫວັນ	lo35
+ຊີ້ນຫມູ	lo35
+ຊີ້ແຈງ	lo35
+ຍາມ	lo35
+ຍາມຝົນ	lo35
+ຍາມພັກ	lo35
+ຍາມແລງ	lo35
+ມ່ານ	lo35
+အဒေါ်	my35
+არია	ka35
+არიან	ka35
+არიდება	ka35
+არიერგარდი	ka35
+არიზა	lzz4
+არიზონა	ka35
+არითმეტიკა	ka35
+არის	ka35
+არისტოკრატი	ka35
+არისტოკრატია	ka35
+არისტოტელე	ka35
+არისტოფანე	ka35 xmf4
+არიფი	ka35
+გუთა^ნ	bbl4
+გუთანი	ka35 xmf4
+ვაქცინა	ka35
+ვაქცინაცია	ka35
+ვაქცინაციას აწარმოებს	ka35
+ვაქცინაციას ახდენს	ka35
+ვაქცინირება	ka35
+ვაქცინირებს	ka35
+იწერს	ka35
+ციცაბო	ka35
+ციცაბო დაღმართი	ka35
+ციცაბო კლდე	ka35
+ციცერო	ka35
+ციცერონი	ka35
+ციცინათელა	ka35
+ციცუ	sva4
+ციცულ	sva4
+ციცულდ	sva4
+ციცუნია	ka35
+ციცქნა	ka35
+ციცხჳ	oge4
+ჯანგი	lzz4
+ჯანდაბა	ka35
+ჯანდამა	lzz4
+ჯანთხენ	lzz4
+ჯანთხოზენ	lzz4
+ჯანმრთელი	ka35
+ჯანმრთელობა	ka35
+ჯანს	lzz4
+ჯანსაღი	ka35
+ჯანსაღი აზრი	ka35
+ჯანჯაფილი	ka35
+ማረካ	agj4
+ទុំ	km35 okz4
+រ៉ក	km35
+រ៉ក់	tpu4
+ᡨᡠᠯᡝᡵᡤᡳ ᠮᠣᠩᡤᠣ	mnc4
+ᡨᡠᠯᡝᡵᡤᡳ ᡤᡠᡵᡠᠨ ᡩᡝ ᡨᡝᡥᡝ ᡩᡠᠯᡳᠮᠪᠠᡳ ᡤᡠᡵᡠᠨ ᡳ ᠨᡳᠶᠠᠯᠮᠠ	mnc4
+ᡨᡠᠯᡥᡠᠨ	mnc4
+ᡨᡠᠯᡶᠠᠮᠪᡳ	mnc4
+ᱱᱟᱜᱟᱢ	sat4
+ᱱᱟᱜᱟᱨ	sat4
+ⲓⲟⲡⲡⲏ	cop4
+ⲥⲛⲁϥ	cop4
+ⲥⲛⲁⲧ	cop4
+ⲥⲛⲁⲩ	cop4
+ⲥⲛⲁⲩϩ	cop4
+うんな	yoi4
+うんなんむぬい	yoi4
+お名前	ja12
+くちー	xug4
+すべすべ	ja28
+ずっと	ja53
+ずっと前に	ja12
+アテモヤ	ja12
+アロマ	ja34
+アロマセラピー	ja26
+アロマターゼ	ja26
+ウサギ	ja40
+ウサギ粘液腫症	ja12
+ウサギ肉	ja12
+ガーベジコレクション	ja12
+サイレン	ja34
+サイレンサー	ja12
+サイレント映画	ja12
+サイレージ	ja26
+ザボン	ja26
+シェル	ja39
+シェルスクリプト	ja12
+テーバイ	ja12
+ドラマ	ja50
+ドラマー	ja35
+ノベル	ja36
+ノベルゲーム	ja12
+モスコビウム	ja12
+モスコー	ja26
+リピーター	ja30
+リピート	ja37
+リピートする	ja12
+ワンリキー	ja26
+㓭	yue35
+䣞	yue35
+䳛	yue35
+乳首	ja44
+倒壊	ja35
+卒業する	ja12
+又甥	ja12
+反逆罪	ja12
+古代	ja44
+史太林	yue35
+哕	yue35
+壒	yue35 hak35
+女郎蜘蛛	ja26
+小作人	ja12
+差し上げる	ja27
+引退する	ja12
+惌	yue35 hak35
+擉	yue35 ja12 ko12 vi12
+死亡記事	ja12
+気圧計	ja12
+泃	yue35 hak35
+浮草	ja26
+混植	ja26
+漬け物	ja12
+烀	yue35
+牙商	ja12
+璽	yue35 hak35 ja27
+生活環	ja12
+確	ja35 yue35 hak35 ko12 vi12
+福綿	yue35
+算盤	yue35 wuu35 ja26
+紀の川	ja26
+純正	ja37
+細部	ja36
+絲 /丝	yue35
+肴	yue35 hak35
+苛め	ja29
+茶布巾	ja12
+葡萄乾	yue35
+蒱	yue35 hak35
+袮	yue35
+貫	ja35 yue35 hak35 ko12 vi12
+逸れる	ja26
+邨	yue35 hak35 ja26 ko12
+銀河間	ja12
+钥	yue35
+閉会式	ja12
+陽イオン	ja12
+霜鬢	ja12
+面形	ja12
+颢	yue35
+鲟	yue35
+ꁁꀕꉌ	ii4
+ꂱꀯ	ii4
+ꄉꃆꄉꈁ	ii4
+ꊂꆈ	ii4
+ꒈꎭ	ii4
+ꓐꓯꓺ	lis4
+ꠟꠃ	syl4
+ꦏꦿꦤ	jv4
+ꦚꦸꦮꦸꦤ꧀ꦥꦶꦂꦱ	jv4
+ꦥꦱꦸꦁ	jv4
+ꦥꦱꦸꦏꦤ꧀	jv4
+ꦥꦱꦸꦫꦸꦃꦲꦤ꧀	jv4
+ꭰꮙꮷꭶꮅ	chr4
+ꮭ ꭺꮁꮝꮧ	chr4
+가메	jje4
+가벼운	ko31
+가스승ᄒᆞ다	jje4
+감수	ko42
+고마운	ko28
+고요하다	ko12
+공법	ko36
+구분자	ko12
+김진태	ko22
+깡통	ko33
+끈질긴	ko22
+뇌산	ko12
+루퍼트	ko22
+망루	ko12
+머저리	ko34
+몽골인	ko12
+벨뷰	ko12
+성현	ko37
+슬래시	ko12
+엄지손가락	ko32
+엄지손톱	ko12
+연마하다	ko12
+위생	ko39
+유자차	ko12
+은신처	ko33
+인ᄉᆞᆷ	jje4
+잃어버렸	ko29
+잃어버린	ko31
+자연재해	ko25
+재목	ko30
+정상	ko50
+진주조개	ko12
+징후	ko38
+코카콜라	ko12
+팔꿈치	ko37
+폭뢰	ko12
+해기스	ko12
+헬스 클럽	ko12
+혈전	ko35
+호혈호자	ko12
+회색머리아비	ko12
+흰배쥐	ko12
+𐀫𐀄𐀰	gmy4
+𐌚𐌓𐌀𐌕𐌄𐌓	xum4
+𐌚𐌓𐌀𐌕𐌓𐌞𐌌	osc4
+𐎎𐎉𐎃	uga4
+𐎘𐎐𐎙𐎗𐎐	uga4
+𐎡𐎭𐎠	peo4
+𐬟𐬭𐬀	ae4
+𐬟𐬭𐬀𐬎𐬎𐬁𐬑𐬴	ae4
+𑀨𑀼𑀧𑁆𑀨𑀼𑀲	pra4
+𑜑𑜥	aho4
+𗀀	txg4
+𗏽	txg4
+𘏱	txg4

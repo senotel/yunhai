@@ -1,0 +1,4148 @@
+4 dimensiona	io3
+akt	pl46 de42 sv40 cs40 no37 da37 et35 hu32 lt32 sl31 sk30 nn4 kw4 lb4
+akt malzenstwa	pl3
+akt oskarzenia	pl3
+akt urodzenia	pl12
+akt zgonu	pl12
+akta	ms45 id40 pl37 sv34 cs30 lv26 no26 sl25 lt19 tl12 hu12 ceb4 wym4 rmg3
+akta brak	sv3
+akta delmangd	sv3
+akta halft	sv3
+akta kanel	sv3
+akta kelahiran	id12
+akta kematian	id12
+akta maka	sv3
+akta make	sv3
+akta malort	sv3
+akta nikah	id12
+akta och ara	sv3
+akta pa	sv3
+akta par	sv3
+akta perkawinan	id12
+akta sig	sv12
+aktach	pl29
+aktai	lt32
+aktais	lt26
+aktak	hu12
+aktarici	tr3
+aktarilan	tr15
+aktarilir	tr13
+aktarim	tr13
+aktarimi	tr14
+aktarma	tr39
+aktarmak	tr35
+aktarmali	tr18
+aktaro	eo35
+aktarx	mt35
+aktas	lt33 tr17
+aktataska	hu3
+aktavsan	tr3
+akte	de39 nl38 lt28 sv27 no26 id23 abs4 sma4 fy4
+akte van beschuldiging	nl12
+aktekanne	txb3
+akteke	txb3
+aktelse	no31
+aktem	pl27
+akten	de32 sv25 no20
+aktenis	sgs3
+aktenkoffer	de26
+aktenmappe	de26
+aktenschrank	de26
+aktenskap	sv30
+aktenskapet	sv17
+aktenskaplig	sv13
+aktenskapsbrott	sv15
+aktenskapsbrytare	sv13
+aktenskapsbryterska	sv13
+aktenskapsbyra	sv3
+aktenskapsforord	sv13
+aktenskapsmaklare	sv13
+aktenskapsskillnad	sv13
+aktenstuck	de13
+aktentasche	de28
+aktentask	frr4
+aktenvernichter	de26
+akter	no37 sv35 da22
+akterende	no26 nn4
+akterskeppet	sv26
+akterspegel	nn4
+akterspeil	no26
+akterstamn	nn4
+akterstavn	no26
+akterstavnen	no26
+akterstemnen	nn4
+akterut	sv26 no20 nn4
+aktet	no31
+aktetas	af35 nl26
+akteur	af35 de34
+akteure	de30
+akteuren	de25
+akteurin	de26
+aktgjykim	sq35
+akth	sq35
+akthari	sw35
+akthet	sv15
+akti	lv27 sl25 tr13
+aktibatu	eu35
+aktibidad	tl37 ceb4
+aktibidades	tl21 ceb4
+aktibismo	tl31
+aktibista	tl30 ceb4
+aktibistang	tl24
+aktibo	tl45 eu35
+aktibong	tl37
+aktie	de41 sv38 da38 nl22 lb4
+aktieagare	sv22
+aktieagarna	sv9
+aktiebolag	sv38
+aktieejer	da12
+aktief	af35
+aktiegesellschaft	lb3
+aktieindex	sv26
+aktiekurs	sv26
+aktiem	lv26
+aktiemarked	da12
+aktiemarkedet	da24
+aktiemarknad	sv26
+aktien	de45 sv26
+aktienanteil	de26
+aktienborse	de13
+aktiengesellschaft	de37
+aktienindex	de28
+aktienkapital	de26
+aktienkurs	de30
+aktienmarkt	de32
+aktieoption	da12
+aktier	da35 sv35
+aktiera	lv30
+aktieri	lv35
+aktieriem	lv29
+aktieris	lv44
+aktierna	sv24
+aktierne	da28
+aktieru	lv31
+aktieselskab	da33
+aktiew	pdt4
+aktif	ms53 tr52 id43 jv4
+aktif karbon	tr12
+aktifitas	id32
+aktifkan	id30
+aktiflestirmek	tr3
+aktifnya	id24
+aktig	no24 sv3
+aktige	no21
+aktiini	fi26
+aktiininen keratoosi	fi12
+aktiinium	et35 vro4
+aktiiv	et35
+aktiiva	se4
+aktiivi	fi36
+aktiivihiili	fi26
+aktiivikeskus	fi12
+aktiivinen	fi45
+aktiivinen ainesosa	fi12
+aktiivinen kuljetus	fi12
+aktiivinen tulivuori	fi12
+aktiivipalvelus	fi12
+aktiivisen	fi28
+aktiivisena	fi26
+aktiivisesti	fi37
+aktiiviset	fi25
+aktiivisia	fi30
+aktiivista	fi31
+aktiivisuuden ja tarkkaavaisuuden hairio	fi3
+aktiivisuus	fi38
+aktiivsus	et35
+aktiivvalas	se3
+aktik	ht4
+aktike	txb3
+aktiki	sw35
+aktin	sq35 de26 sv26 id12 hu12 ks4 csb4 sk3 is3
+aktindsigt	da27
+akting	id41 tl33 ms20 ceb4
+aktingnya	id26
+aktiniamo	st4
+aktinid	cs12 sr12 hr12 bs12 nn4 is3
+aktinida	id12 hu12
+aktinidi	fi12
+aktinidia	izh4
+aktinidy	sk12
+aktinied	af35
+aktinij	sr12 hr12 bs12 sl12
+aktinijs	lv3
+aktinijum	sr12 hr12 bs12
+aktinimi	sm4
+aktinio	eu35 eo35 io4
+aktinioa	eu35
+aktiniom	br4
+aktinis	lt12
+aktinit	tr12
+aktinium	sq35 az35 af35 cs26 de12 id12 ms12 sv12 fi12 lb4 hu3 sk3
+aktiniy	uz35 tk22
+aktinjum	mt35
+aktinoid	et35 cs12 sr12 hr12 bs12 sk12
+aktinoida	hu12
+aktinoidai	lt12
+aktinoidi	fi12 hr12
+aktinoidid	et35
+aktinoido	eo35
+aktinoidy	cs12
+aktinoliet	af35
+aktinoliitti	fi12
+aktinolith	de26 nds4
+aktinolits	lv3
+aktinomikozis	hu3
+aktinomukoos	et22
+aktinomykeetti	fi12
+aktinomykoosi	fi12
+aktinomykoza	sk3
+aktinoto	eo35
+aktinyu	qu4
+aktinyum	tr12 tl12
+aktion	de48 da31 sv26
+aktionaer	da18
+aktionaerer	da11
+aktionar	de19
+aktionare	de13
+aktionarin	de13
+aktionen	de34 da24
+aktioner	da28 sv25
+aktionsart	de26
+aktionsplan	de30
+aktionspotential	de26 sv26
+aktionspotenzial eines neurons	de12
+aktionstag	de24
+aktip	ug35
+aktisto	eo35
+aktit	se3
+aktitud	tl12
+aktiv	de49 da48 no48 sv46 hu36 sq35 cs29 ku22 sk15 sr12 hr12 bs12 nn4
+aktiv dodshjaelp	da3
+aktiv ingrediens	da12
+aktiv om natten	sv12
+aktiv szen	hu3
+aktiv vulkan	sv12 da12
+aktiva	cs37 eo35 sv34 id31 de28 sk24 lv21 no21 hr12 io4
+aktiva lancar	id12
+aktiva voco	eo22
+aktivaatio	fi26
+aktivaatioenergia	fi12
+aktivaattori	fi26
+aktivace	cs35
+aktivaci	cs26
+aktivacija	sr31 hr31 bs31
+aktivacije	sl25
+aktivacijo	sl27
+aktivacijska energija	sr12 hr12 bs12
+aktivaja	lv11
+aktivajo	eo22
+aktivak	hu11
+aktival	hu3
+aktivalas	hu17
+aktivalja	hu11
+aktivan	sr43 hr43 bs43 hu17
+aktivas	lv16
+aktivasi	id39
+aktivasyon	tr32
+aktivator	de26 id12
+aktive	da36 no36 de34 tr27
+aktiveco	eo35
+aktiveer	af35
+aktiveerima	et35
+aktiveieren	lb3
+aktiven	sl34 de34
+aktiver	da30 de29
+aktiver dienst	de12
+aktiver vulkan	de12
+aktivera	sv39
+aktiverad	sv22
+aktiverar	sv24
+aktiveras	sv24
+aktiverat	sv24
+aktivere	da38 no34 nn4
+aktiverede	da22
+aktiverer	da26 no22
+aktiveres	da26 no22
+aktiveret	da30 se4
+aktivering	da28
+aktiveringsfrist	da12
+aktivert	no26
+aktives	de26
+aktivi	lv26
+aktividad	lad4
+aktividat	pap4
+aktivie	lv12
+aktiviem	lv12
+aktivieren	de38
+aktiviert	de30
+aktivierung	de35
+aktivierungsenergie	de26
+aktivierungszeitraum	de12
+aktivigi	eo35
+aktivigo	eo35
+aktivira	sl29
+aktivirajo	sl26
+aktivirati	sr35 hr35 bs35 sl34
+aktivis	id42 ms30 ban4 jv4 min4 su4
+aktivisere	no26 da12
+aktivism	sv35
+aktivisme	no31 id12 da12
+aktivismi	fi28 is3
+aktivismo	eo35
+aktivismus	de30 cs28
+aktivist	tr35 sv35 et35 sq35 de35 sl34 da32 no22 sr12 hr12 bs12 nn4 bar4 fy4
+aktivista	sr40 hr40 bs40 hu38 cs36 sk36
+aktiviste	cs15 fy4
+aktivisten	de30
+aktivister	da28 sv28 no28
+aktivisti	fi36 sk28 sl27 lv13
+aktivistica	sr12 hr12 bs12
+aktivistiem	lv12
+aktivistin	de32 bar4
+aktivistit	fi27
+aktivistka	sl32 sk31 cs31
+aktivistkinja	sr31 hr31 bs31
+aktivisto	io4
+aktivistov	sl25
+aktivists	lv22
+aktivisty	cs25
+aktivit	cs33 sk21
+aktivita	sk43 cs42 kw4
+aktivitach	sk15 cs14
+aktivitam	sk14 cs13
+aktivitami	sk26 cs25
+aktivitas	id50 ms34 hu14
+aktivitasnya	id28
+aktivitast	hu11
+aktivitasu	lv19
+aktivitat	de27
+aktivitate	lv32
+aktivitatem	lv20
+aktivitaten	de22
+aktivitates	lv23
+aktivitati	lv20
+aktivite	tr39 sk28 cs13 ht4
+aktiviteetti	fi29
+aktivitehta	se4
+aktiviteler	tr26
+aktiviteleri	tr27
+aktivitesi	tr25
+aktivitet	no46 da44 sv41 sq35 nn4
+aktiviteten	no28 sv24 da23
+aktivitetene	no25
+aktiviteter	da37 no33 sv32
+aktiviteterne	da26
+aktiviti	ms47
+aktivitou	sk29 cs26
+aktivitu	sk31 cs31
+aktivity	sk38 cs36
+aktivizacia	sk3
+aktivizal	hu3
+aktivizam	sr35 hr35 bs35
+aktivizem	sq22
+aktivizet	lv24
+aktivizirati	sr12 hr12 bs12
+aktivizm	ku22 tr12
+aktivizmo	lad4
+aktivizoj	sq35
+aktivkohle	de26
+aktivlik	az35 uz35
+aktivləsdirmək	az35
+aktivna	sl33 sk19
+aktivne	sl32 sk25 cs22
+aktivne uhlie	sk3
+aktivnega	sl30
+aktivneho	sk16
+aktivnej	sk18
+aktivni	cs36 sl33 sk13
+aktivnich	cs15
+aktivnih	sl31
+aktivniho	cs13
+aktivnim	cs15
+aktivno	sl37
+aktivnost	sr46 hr46 bs46 sl34
+aktivnosti	sl37
+aktivnostih	sl27
+aktivnostjo	sl26
+aktivnostmi	sl25
+aktivnou	sk13
+aktivnu	sk16
+aktivny	sk31
+aktivnych	sk18
+aktivnym	sk17
+aktivo	eo35 lv18 pap4
+aktivoi	fi27
+aktivoida	fi34
+aktivoiminen	fi26
+aktivointi	fi32
+aktivointienergia	fi12
+aktivoitumisenergia	fi12
+aktivos	lv13
+aktivovat	cs35 sk26
+aktivs	lv32
+aktivt	no36 sv35 da33
+aktivt kol	sv12
+aktivu	lv21
+aktivuje	sk27 cs25
+aktivulo	eo35
+aktivum	cs28 de26 sv26 hu3 sk3
+aktivumok	hu3
+aktivus	lv13
+aktiwiteit	af35
+aktiwizerowas	dsb3
+aktmaleri	no12
+aktning	sv27
+aktningsfull	sv12
+akto	lt36 eo35 tl28 pl12 pap4
+aktoba	cho4
+aktobe	tk35 dsb4 gsw4 hsb4
+aktobe nutomegaƒoƒome	ee4
+aktok	iu4
+aktong	tl27
+aktor	tl51 id46 pl43 sq35 ku35 no34 tr29 ms25 sv24 da10 crh3 csb3
+aktor glosowy	pl3
+aktor ng boses	tl12
+aktor suara	id12
+aktora	pl29
+aktorado	eo35
+aktore	sq35 eu35 lt33 tr3
+aktorem	pl30
+aktoren	no8
+aktorene	no15
+aktorer	no21 sv19 da16
+aktorerna	sv10
+aktores	lt19
+aktori	eo35 lzz4
+aktoriai	lt34
+aktoriais	lt27
+aktoriaus	lt32
+aktorino	eo35 io4
+aktoriu	lt22
+aktoriui	lt25
+aktoriumi	lt27
+aktorius	lt47
+aktorka	pl41
+aktorki	pl26
+aktorler	tr12
+aktoro	eo35 io4
+aktorow	pl18
+aktorstwo	pl34
+aktorszczyzna	pl12
+aktorulo	io4
+aktorzy	pl30
+aktorzyc	pl3
+aktos	lv26
+aktov	sk26 sl25
+aktovka	cs27 sr12 hr12 bs12 sk12 sl12
+aktow	pl17
+aktowka	pl13
+aktowy	pl12
+aktpagivenhet	no13
+aktres	tl41 ceb4
+aktrice	de26
+aktris	id43 tr38 sv26 ms23
+aktrisa	az35 uz35 tk35 gag4
+aktrise	lv43 af35
+aktrises	lv26
+aktrisi	lv26
+akts	lv40
+aktsam	sv26 nn4
+aktsamhet	sv26
+aktse	smj4
+aktselahke	smj3
+aktsent	et35
+aktsia	et35
+aktsiaselts	et35
+aktsiaturg	et35
+aktsionar	et22
+aktsom	no26
+akttsie	sju3
+aktu	lv34 pl31 lt28 cs27 sk26
+aktuaari	fi26
+aktuaarinen	fi12
+aktuaaritiede	fi12
+aktual	id28
+aktuala	lv17 io4
+aktualas	lv14
+aktuale	eo35
+aktuali	lv18
+aktualia	pl12
+aktualigar	io4
+aktualigo	io4
+aktualis	hu36
+aktualiseerima	et35
+aktualisera	sv26
+aktualisering	sv12
+aktualisieren	de33
+aktualisiert	de30
+aktualisierte	de23
+aktualisierung	de36
+aktualismus	de26
+aktualita	cs27 sk12
+aktualitat	de21
+aktualitatem	lv14
+aktualite	tr3
+aktualiteter	sv26
+aktuality	cs28
+aktualizace	cs43
+aktualizaci	cs29
+aktualizacia	sk22
+aktualizacie	sk13
+aktualizacija	sr12 hr12 bs12 sl12
+aktualizacio	hu3
+aktualizacja	pl41
+aktualizacje	pl26
+aktualizacji	pl30
+aktualizal	hu3
+aktualizalas	hu3
+aktualizet	lv22
+aktualizirati	sr12 hr12 bs12 sl12
+aktualizm	pl12
+aktualizovane	sk15
+aktualizovano	cs14
+aktualizovat	cs36 sk18
+aktualizowac	pl17
+aktualmente	lad4
+aktualna	pl29 sl27 sk16
+aktualne	pl32 sl26 cs23 sk22
+aktualnego	pl27
+aktualneho	sk14
+aktualnej	pl26 sk14
+aktualni	sl30 cs27
+aktualnich	cs14
+aktualnie	pl47
+aktualnih	sl27
+aktualniho	cs15
+aktualnim	cs18
+aktualno	sl27
+aktualnosc	pl13
+aktualnosci	pl25
+aktualny	pl40 sk28
+aktualnych	pl27 sk14
+aktualnym	pl25 sk12
+aktuals	lv18
+aktualus	lt33
+aktuar	de26 da12
+aktuaria	id12
+aktuarie	sv26
+aktuaris	id12
+aktuarius	hu3
+aktuariusz	pl26
+aktueel	fy4
+aktuel	da41
+aktuell	de49 no40 sv31 nn4 lb4
+aktuella	sv32
+aktuella handelser	sv3
+aktuelle	de38 no34 da32
+aktuelle begivenheder	da12
+aktuelle hendelser	no12
+aktuellem	de24
+aktuellen	de38
+aktueller	de30
+aktuelles	de29
+aktuelles tagesgeschehen	de12
+aktuellt	sv34
+aktuelt	no33 da32
+aktuer	tr3
+aktujo	eo35
+aktuoba	jam4
+aktuore	sgs3
+aktuorios	sgs4
+aktuose	lt27
+aktur	sv16
+aktus	hu34 lt30 lv26
+aktuwal	tl30 ceb4
+aktuwaryo	tl12
+aktverdig	nn4
+aktwal	tl32
+aktwel	gcf4
+akty	pl30 sk26
+aktyn	pl26
+aktyna	pl12
+aktynolit	pl12
+aktynolitowy	pl12
+aktynomikoza	pl12
+aktynowce	pl12
+aktynowiec	pl12
+aktynowy	pl12
+aktyor	az35 uz35 tk22 gag3
+aktyvas	lt30
+aktyvaus	lt28
+aktyvi	lt31
+aktyvia	lt16
+aktyviai	lt40
+aktyviausiu	lt13
+aktyvinti	lt33
+aktyvios	lt31
+aktyvistai	lt28
+aktyvistu	lt15
+aktyviu	lt17
+aktyvu	lt15
+aktyvuma	lt15
+aktyvumas	lt41
+aktyvumo	lt30
+aktyvuoti	lt26
+aktyvus	lt36
+aktywa	pl32
+aktywa trwale	pl3
+aktywacja	pl31
+aktywacyjny	pl26
+aktywator	pl26
+aktywisci	pl12
+aktywista	pl31
+aktywistka	pl29
+aktywistow	pl12
+aktywizator	pl12
+aktywizm	pl30
+aktywizowac	pl13
+aktywna	pl28
+aktywne	pl31
+aktywnego	pl29
+aktywnej	pl27
+aktywni	pl25
+aktywnie	pl33
+aktywnosc	pl30
+aktywnosci	pl21
+aktywny	pl43
+aktywnych	pl31
+aktywnym	pl29
+aktywowac	pl18
+aǂkhib	naq4
+cnsas	ro25
+eqrebe	ku35
+hfer	gho3 sjs3
+hu²	byk4
+hu²⁴lau⁵³	zyg4
+jid	so35
+jid dun jid dun	wyb3
+jida	eo35 pt13 ht4 luq3
+jida lingvo	eo35
+jidaada	pga4
+jidai	sw35
+jidali	ha35
+jidan	ro12 rop4
+jidanca	ro3
+jidaoptan	vo4
+jidar	ms12 rif4
+jidarvid	vo3
+jidas	cs16
+jidas iskariotsky	cs3
+jidasuv strom	cs3
+jidat	ms12 bew4
+jidatuvan	vo4
+jidaulan	vo3
+jidayis	ht4
+jidda	uz35 sv12 no12 rhg3
+jiddah	et35 nl12 li4
+jidde	tk35
+jiddefalls	lb4
+jidder	nds4 lb4
+jiddereen	lb4
+jiddesch	ksh4
+jiddi	fi12
+jiddis	fi13 hu12
+jiddisch	de28 sv27 nl26 no26 ca26 da12 nn4 li4 nds4 gsw4
+jiddisch sprak	nn3
+jiddisj	af35 nl26 li4
+jiddisk	no26 da12 nn4
+jiddiska	is3
+jiddiskt	fo4
+jiddiy	uz35 ug35
+jiddiylik	uz35
+jiddysk	fy4
+jide	ig35
+jideadofan	vo3
+jidel	cs15
+jidelna	cs23
+jidelne	cs15
+jidelni	cs14
+jidelni hulka	cs3
+jidelni listek	cs3
+jidelni vuz	cs3
+jidelnicek	cs12
+jidelnicku	cs15
+jidelny	cs14
+jideoni	swb4
+jidiab	vo4
+jidiabalan	vo3
+jidinkan	emk3
+jidiotan	vo4
+jidis	lt23 et22 cs15 sr3 hr3 bs3 sk3 sl3
+jidisch	de12
+jidiscina	hsb3
+jidisht	sq35
+jidisi	et22
+jidisi keel	et22
+jidisin	nv3
+jidiso	eo22
+jidiss	lv3
+jidisz	csb4
+jiditu	scn4
+jidizhah	nv4
+jidka	so35
+jidla	cs24
+jidle	cs18
+jidlem	cs18
+jidlo	cs38
+jidlu	cs18
+jidmoo	otw4
+jido	eo35 ht4
+jidog	vo4
+jidogil	vo4
+jidohsa	mkj4
+jidok	vo3
+jidokan	vo4
+jidoo	emk3
+jidramatan	vo4
+jidramatavan	vo4
+jidredofan	vo3
+jidrogan	vo4
+jiduk	vo3
+jidysz	pl27
+jɔfɔ	emk4
+llc	en38 lv24 tl22
+nn	it42 de35 la35 pl34 es33 sv32 en30 egy4
+nob	sl32 hu27 en26 tl25
+nobadi	bzj4 jam4
+nobailiam	ga22 gd3
+nobain	vo4
+nobalha	abe3
+nobalsoja	lv31
+nobalsot	lv27
+nobanta	sc4
+nobasu	ja12
+nobat	tk35
+nobaudit	lv15
+nobaː	abm4
+nobbili	scn3
+nobboi	rhg4
+nobe	et35 sc4
+nobedar	ku35
+nobeden	sl29
+nobeelium	et35 vro4
+nobeiguma	lv12
+nobeigums	lv27
+nobel	pt42 fi39 en38 nl36 sv34 da34 de34 ca32 ro32 hu31 es31 pl31 it31 tr30
+nobel bulage	tt3
+nobel dij	hu3
+nobel odulu	tr3
+nobel palkinto	fi3
+nobel premie	nov4
+nobel premio	eo22 io3
+nobel sari	eu35
+nobel sunay	qu3
+nobel sunay qasikaypi	qu3
+nobel sunay simi kapchiypi	qu3
+nobela	tl46 eu35 lv29 ceb4 bcl4
+nobelagile	eu35
+nobelang	tl33
+nobelaro	eo35
+nobele literaturas premeje	sgs3
+nobelheidurslon	fo3
+nobeli	vi12 ca12 fur4
+nobeliamo	st4
+nobelij	sr12 hr12 bs12 sl12
+nobelijs	lv12
+nobelijum	sr12 hr12 bs12
+nobelimi	sm4
+nobelin	fi29 vo4 is3
+nobelino	eo35
+nobelio	gl35 eo35 lt33 es12 it12 an4 nci4 pt3
+nobelioa	eu35
+nobeliom	br4
+nobelis	lt12
+nobelista	tl32
+nobeliu	ro12 ast4 co4
+nobelium	sq35 af35 la35 no26 de12 id12 nl12 ms12 cs12 sv12 da12 fi12 sk12 fo4
+nobeliumu	rup4
+nobeliwm	cy35
+nobeliy	uz35
+nobelju	mt35
+nobeljum	mt35
+nobelo	eo35
+nobelova cena	cs12
+nobelovej	sk27
+nobelovka	cs26
+nobelovo	sl26
+nobelovu	cs26
+nobelovy	cs28
+nobelprais	lb3
+nobelpreis	de35 gsw4
+nobelpreis fur literatur	de3 gsw3
+nobelpreis fur physik	de3 gsw3
+nobelpries	nds4
+nobelpriis	fy4
+nobelpriis foar de frede	fy4
+nobelpriis foar de literatuer	fy4
+nobelprijs	nl39
+nobelprijswinnaar	nl27
+nobelpris	sv34 no27 nn4
+nobelprisen	no22 da22
+nobelpriset	sv25
+nobelpristagare	sv22
+nobelprys	af35
+nobels	no26 sv23 is12
+nobelsverdlaunin	is20
+nobeltussois	fr12
+nobelu	ln4
+nobelyu	qu4
+nobelyum	tr12 kw4
+nobemba	guz4
+nobembol	aot4
+nobembre	mwl4
+nobembwa	gil4
+nobembyl	aot4
+noben	sl36
+nobena	sl36
+nobena og sugong	ceb4
+nobene	sl38
+nobenega	sl38
+nobenem	sl28
+nobenemu	sl26
+nobeni	sl30
+nobenih	sl38
+nobenim	sl26
+nobeno	sl32
+nobenta	tl32 ceb4 bcl4 pap4
+nobentay dos	ceb4
+nobentay kuwatro	ceb4
+nobentay kwatro	ceb4
+nobentay nuybe	ceb4
+nobentay otso	ceb4
+nobentay sayis	ceb4
+nobentay singko	ceb4
+nobentay siyete	ceb4
+nobentay tres	ceb4
+nobentay uno	ceb4
+noberu	ja12
+nobet	tr30
+nobetci	tr27
+nobetdar	ku35
+nobeti	tr15
+nobhail	gd4
+nobi	ja26 isi3
+nobiembiri	pam3
+nobiembre	an4 ch4 ilo4
+nobiembri	pam4
+nobil	ro42 fur4 lmo4
+nobila	ro25
+nobildonna	it26
+nobile	it44 ro27 ia4
+nobili	it32 ro26
+nobilii	ro24
+nobilime	ro12
+nobilis	la35
+nobilitare	it26
+nobilitas	la35
+nobilitat	de13
+nobilitate	ia4
+nobilitowac	pl3
+nobilta	it26 lmo3
+nobilta d'animo	it3
+nobiltat	fur3
+nobiluomo	it26
+nobimbri	kyj4 mrw4
+nobiru	ja12
+nobis	la35
+nobita	ms29 id28 vi25
+nobiyembre	ceb4
+nobl'ye	nrf4
+nobla	eo35 pl32 io4
+nobla gaso	eo35
+noble	es43 en42 ca42 fr42 is24 da24 no21 ast4 fro4 oc3
+nobles	en34 es30 ca30 fr29
+noblesa	ca37
+noblesni	cs16
+noblesse	fr41 de26
+noblete	ro19
+nobleye	enm4
+nobleza	es39 ast4
+noblia	izh4
+nobliau	fr26
+noblieche	nrf3
+nobo	fi12 pap4 ndd3
+nobody	en50 id24 ms24 da23 tl23 vi22 nl22 ko21
+nobogha	taa4
+noboin	vo4
+nobolow	kxi4
+nobomba	mh3
+nobori	ja26
+noboru	ja26
+nobrauca	lv26
+nobre	pt44 gl35
+nobrega	pt10
+nobres	pt29
+nobreza	pt36 gl35
+nobriedis	lv33
+nobu	en27 et22 kea4 ln4 sc4 srm3
+nobugə	ttt4
+nobya	tl38
+nobyembre	tl48 ceb4 bcl4 hil4
+nobyo	tl36 ceb4
+oq ayiq	uz35
+oq dengiz	uz35
+oq uy	uz35
+oq yo'l	uz22
+pra	pt48 id33 ms32 tl31 en29 pl25 eo22 kgp4 lld4 vec4 de3 cs3 sk3 sl3
+pra chuchu	pt12
+pra ha	vi3
+pra paskah	id3 ms3
+praach	fy4
+praachot	cim4
+praacu	phl3
+praadima	et35
+praag	nl40 af35 li4 gv4
+praakima	et35
+praaks	et22
+praal	nl29
+praalgraf	af35
+praalhans	nl26
+praalima	et35
+praalwagen	nl26
+praalziek	nl12
+praam	et35
+praambel	de18
+praanik	et22
+praarbaro	eo35
+praarie	pdt3
+praase	gv4
+praaseyn broojit	gv4
+praaseyn lahnit	gv4
+praasu	phl3
+praat	nl39 af35
+praatata	fit4
+praate	yol4
+praatgraag	nl26
+praatgroep	nl26
+praatje	nl36
+praatjes	nl26
+praatprogramma	nl26
+praatsk	fy4
+praatte	nl28
+praatten	nl24
+praatziek	nl26
+praavihua	izh4
+praavihussa	izh4
+praavila	izh4
+praavino	eo35
+praavitos	izh4
+praavitta	vot4
+praaviusso	vot3
+praavo	eo35
+praaznikka	izh4
+praaznikko	vot3
+prababa	cs13 sr12 hr12 bs12 sk12
+prababcia	pl28
+prababica	sl12
+prababicka	cs15 sk3
+prababka	pl26
+prabaka	sr12 hr12 bs12
+prabalingga	mad3
+prabanga	lt27
+prabangiu	lt12
+prabangos	lt29
+prabangus	lt26
+prabayar	id25
+prabbeli	lb4
+prabego	lt18
+prabhawa	kaw3
+prabicara	ms12
+prabildo	eo35
+prabilo	lt26
+prabowo	id34 ms25
+prabu	id37 ban4 jv4
+prabumulih	id26
+prabuseste	ro13
+prabusi	ro22
+prabusire	ro11
+prabusirea	ro16
+prabusirii	ro12
+prabusit	ro19
+prac	pl38 sk25 cwg4 csb4 szl3
+prac brudne pieniadze	pl3
+prac mozg komu	pl3
+praca	pl52 sk39 pt36
+praca badawcza	pl12
+praca de alimentacao	pt3
+praca de taxis	pt3
+praca domowa	pl12
+praca dyplomowa	pl12
+praca dzieci	pl12
+praca dziecka	pl12
+praca fizyczna	pl12
+praca kobiet	pl12
+praca magisterska	pl12
+praca mezczyzn	pl3
+praca na dniowke	pl3
+praca ochotnicza	pl12
+praca przymusowa	pl12
+praca seksualna	pl12
+praca sezonowa	pl12
+praca terenowa	pl12
+praca vermelha	pt3
+praca w toku	pl12
+praca wakacyjna	pl12
+praca zien	sk3
+pracach	pl30 sk19
+pracami	pl26 sk16
+pracar	xto4
+pracas	pt17
+pracatarum	xum4
+pracavuot	ltg3
+pracaya	kaw4
+prace	cs45 pl40 sk31
+prace domowe	pl12
+prace kvapna malo platna	cs3
+prace kvapna, malo platna	cs3
+prace reczne	pl3
+prace se snem	cs3
+prace spoleczne	pl3
+pracelo	eo22
+pracenteiro	gl35
+pracer	gl35
+prach	sk43 cs41
+pracha	pdt4
+prachac	cs13
+prachasak	pdt4
+prachatice	cs28
+pracher	de26
+prachere	sc4
+pracherin	de12
+prachmanat	cim3
+prachom	sk26
+prachovka	cs26 sk12
+prachren	pdt4
+pracht	nl36 de36
+prachtexemplaar	nl26
+prachtig	nl51 de23
+prachtige	nl40 de10
+prachtigen	de11
+prachtkerl	de26
+prachtmees	nl12
+prachtstrasse	de3
+prachtstuck	de13
+prachtvoll	de28
+prachtweer	nl12
+prachu	sk32 cs31
+prachuvzdorny	cs13
+prachy	cs46 sk28
+praci	cs33 sk29
+praci prasek	cs3
+praci prasok	sk3
+praci prostredek	cs3
+pracich	cs14
+pracie	pl13
+pracka	sv26 cs23 sk19 sr12 hr12 bs12
+pracke	sk15
+pracl	hsb4
+praclik	sk3
+praclovek	cs13
+pracny	cs13
+praco	xum4
+pracochlonny	pl13
+pracodawca	pl40
+pracodawce	pl12
+pracodawcow	pl17
+pracodawcy	pl32
+pracodawczyni	pl26
+pracoholiczka	pl26
+pracoholik	pl26
+pracou	sk23
+pracoval	sk40 cs38
+pracovala	sk36 cs34
+pracovali	sk34 cs33
+pracovalo	sk28 cs27
+pracovat	cs50 sk38
+pracovat dlho do noci	sk3
+pracovat dlouho do noci	cs12
+pracovat dnem i noci	cs3
+pracovat vo dne v noci	sk3
+pracovisk	sk12
+pracoviska	sk26
+pracovisko	sk41
+pracovisku	sk27
+pracoviste	cs28
+pracovisti	cs15
+pracovitost	cs30 sk3
+pracovity	sk19 cs17
+pracovna	cs32 sk20
+pracovna doba	sk3
+pracovna doska	sk3
+pracovna kapacita	sk3
+pracovna sila	sk3
+pracovna stanica	sk3
+pracovna zmluva	sk3
+pracovne	sk29 cs17
+pracovne pravo	sk3
+pracovne zmluvy	sk3
+pracovneho	sk20
+pracovnej	sk32
+pracovni	cs28
+pracovni den	cs3
+pracovni kapital	cs3
+pracovni plast	cs3
+pracovni pohovor	cs3
+pracovni pravo	cs3
+pracovni sila	cs3
+pracovni smlouva	cs3
+pracovni stanice	cs3
+pracovni stul	cs3
+pracovnice	cs28
+pracovnich	cs23
+pracovnici	cs22 sk20
+pracovnicka	sk13
+pracovniho	cs20
+pracovnik	cs30 sk21
+pracovnika	cs14 sk13
+pracovnikom	sk15
+pracovnikov	sk21
+pracovniku	cs20
+pracovniky	cs17
+pracovnim	cs17
+pracovnom	sk28
+pracovnu	sk15
+pracovny	sk20
+pracovny den	sk3
+pracovny stol	sk3
+pracovnych	sk21
+pracovnym	sk13
+pracowac	pl36
+pracowac do poznej nocy	pl3
+pracowac jako konferansjer	pl3
+pracowac od switu do nocy	pl3
+pracowal	pl24
+pracowala	pl20
+pracowalam	pl16
+pracowalem	pl18
+pracowali	pl31
+pracowaly	pl12
+pracowitosc	pl13
+pracowity	pl32
+pracowity jak mrowka	pl3
+pracowni	pl30
+pracownia	pl37
+pracownica	pl32
+pracownicy	pl47
+pracowniczych	pl26
+pracownik	pl46
+pracownik socjalny	pl12
+pracownik wiedzy	pl12
+pracownika	pl34
+pracownikami	pl29
+pracownikiem	pl30
+pracownikom	pl30
+pracownikow	pl27
+practic	ro47 ca27
+practica	ca36 es36 ro34 gl22
+practicabil	ro12
+practicabilitate	ro12
+practicable	en28 es26 ca26
+practicado	es25
+practicador	es12
+practical	en45 ms25 tl23
+practical joke	nl12
+practicament	ca33
+practicamente	gl35 es33
+practican	es26
+practicando	es36
+practicant	ca37
+practicante	es33
+practicantes	es24
+practicar	ca43 es42 gl35
+practicar culturismo	es12
+practicar furtivismo	es12
+practicarea	ro29
+practicas	es33
+practicas laborales	es3
+practicas sexuales sin riesgo	es3
+practicat	ro30 ca26
+practicata	ro13
+practicate	ro27
+practicava	ca21
+practice	en51 ro34 tl31 ms29 hu24 de24 ko24 id24 nl24 da23 pt23 it23 hi21 no21
+practices	en46 tl23
+practiceste	ro3
+practici	ro31
+practician	ro12
+practicidad	es26
+practicien	frm4
+practicii	ro25
+practicile	ro29
+practicilor	ro25
+practico	es28
+practicos	es16
+practicque	frm4
+practics	ca13
+practicum	ca3
+practicus	la35
+practiquen	ca27
+practiques	ca33
+practisour	enm4
+pracu	sk31
+pracuja	pl23
+pracujac	pl18
+pracujaca	pl13
+pracujace	pl13
+pracujacego	pl12
+pracujacy	pl18
+pracujacy na czarnym rynku	pl3
+pracujacy w biurze	pl3
+pracujacy w sektorze uslug	pl3
+pracujacych	pl20
+pracujacym	pl12
+pracuje	sk40 pl39 cs39
+pracujem	sk32
+pracujeme	sk33 cs31
+pracujemy	pl31
+pracujesz	pl30
+pracujete	sk30 cs26
+pracuji	cs32
+pracujici	cs19
+pracujicich	cs15
+pracuju	cs27 sk22
+pracujuci	sk16
+pracujucich	sk18
+pracuplik	id12
+pracy	pl48
+praczka	pl26
+prad	pl30 rup4 csb3
+prad elektryczny	pl3
+prad odplywowy	pl3
+prad przemienny	pl3
+prad staly	pl3
+prad zatokowy	pl3
+prad zmienny	pl3
+prada	ca35 en32 ro29 es23 it23 da21 rup3
+prada usoara	ro3
+pradaciuni	rup3
+pradairo	gl35
+pradairo comun	gl22
+pradal	gl35
+pradanginti	lt12
+pradaria	pt26 gl22 lmo4 oc3
+pradarie	fur4
+pradation	de3
+pradator	ro19 de13
+pradatori	ro12
+praded	sl32 cs18 sk12
+pradeda	lt40 sr32 hr32 bs32
+pradedama	lt30
+pradedamas	lt30
+pradedame	lt32
+pradedami	lt26
+pradedant	lt36
+pradedate	lt26
+pradedecek	cs17
+pradedi	lt30
+pradedo	sk12
+pradedu	lt31
+pradeira	gl35
+pradejau	lt25
+pradeje	lt15
+pradejes	lt20
+pradejimas	lt3
+pradejo	lt32
+pradejom	lt14
+pradejome	lt20
+pradejote	lt13
+pradejus	lt23
+pradejusi	lt17
+pradek	lt14
+pradekime	lt16
+pradekite	lt19
+pradelko	cs13
+pradelna	cs18
+pradelnik	cs13
+pradem	pl15
+pradenc	ca12
+pradenie	sk12
+pradeno	cs13
+pradera	es34 ast4
+pradera marina	es12
+pradera temporal	es12
+praderas	es23
+praderia	ca26 ast3
+prades	ca28 lt24
+pradesh	en36 hi29 ta26 nl26 ca26 bn24 is24 ms23 it23
+pradesime	lt16
+pradesiu	lt15
+pradestination	de13
+pradestiniert	de18
+pradeta	lt24
+pradetas	lt24
+pradeti	lt39
+pradetos	lt19
+pradetu	lt16
+pradial	es12 pt12 ca12
+pradicht	pdt3
+pradikat	de22
+pradikativ	de13
+pradikativum	de3
+pradiktabel	de3
+pradine	lt22
+pradine mokykla	lt3
+pradineje	lt15
+pradines	lt20
+pradinese	lt12
+pradini	lt16
+pradininkas	lt29
+pradininku	lt13
+pradinio	lt32
+pradinis	lt41
+pradiniu	lt18
+pradio	gl35
+pradivo	sk12
+pradja	pdt3
+pradjen	pdt3
+pradla	cs15
+pradle	cs12
+pradlena	cs26
+pradlo	cs30 sk28
+pradnica	pl13
+pradnica pradu stalego	pl3
+pradnya	hu3
+prado	es40 pt39 gl35 en28 ca24 nl23
+prado para feno	pt12
+prados	es24
+prados de siega	es12
+pradu	pl21 sc4
+praduga tidak bersalah	id12
+pradze	pl28
+pradzia	lt38
+pradziadek	pl33
+pradziadkowie	pl26
+pradziai	lt19
+pradzioje	lt41
+pradzios	lt28
+pradzios knyga	lt3
+pradziu	lt29
+pradziuos kninga	sgs3
+pradznaparamita	pl3
+pradznia	pl3
+pradzsnya	hu3
+prae	la35 da13
+praealtus	la35
+praeambulus	la35
+praebeo	la35
+praebitor	la35
+praecaveo	la35
+praecedent	frm4
+praecello	la35
+praeceps	la35
+praeceps desilio	la35
+praeceptor	la35
+praeceptrix	la35
+praeceptum	la35
+praecerpo	la35
+praecessor	la35
+praechen	gmh3
+praecido	la35
+praecipio	la35
+praecipitatum	la35
+praecipue	la35
+praecis	da39
+praecise	da18
+praecision	da23
+praecist	da21
+praecisum	la35
+praecisus	la35
+praeclamo	la35
+praeclarus	la35
+praecludo	la35
+praeco	la35
+praecordia	la35
+praecox	la35
+praecursio	la35
+praecursor	la35
+praecursus	la35
+praeda	la35
+praedatio	la35
+praedator	la35
+praedestination	da3
+praedetermino	la35
+praediator	la35
+praediatrix	la35
+praedicatio	la35
+praedicator	la35
+praedicatum	la35
+praedico	la35
+praedictum	la35
+praedifficilis	la35
+praedikant	da20
+praedikari	fo3
+praedikarin	fo3
+praedikastolur	fo3
+praedikat	da3
+praedike	da20
+praediken	da23
+praedikener	da9
+praediker	da9
+praedikerens bog	da3
+praedikestol	da3
+praedikumadur	fo3
+praedilectio	la35
+praedispono	la35
+praedispositio	la35
+praedium	la35
+praedives	la35
+praedo	la35
+praedor	la35
+praeductal	la35
+praedulcis	la35
+praeeminentia	la35
+praeexigo	la35
+praefatio	la35
+praefectura	la35
+praefectus	la35
+praeference	da3
+praeferencer	da9
+praeferox	la35
+praefiks	da3
+praefinio	la35
+praefixum	la35
+praefor	la35
+praefulgeo	la35
+praeg	da19
+praege	da24
+praegede	da11
+praeger	en25 da15
+praeget	da22
+praegnans	la35
+praegnant	da3
+praegnas	la35
+praegnatio	la35
+praegrande emporium	la35
+praegrandis	la35
+praegtige	da11
+praegu	et35
+praegune	et35
+praeiaceo	la35
+praeina	lt33
+praeis	lt30
+praeita	lt20
+praeitais	lt30
+praeiti	lt32
+praeities	lt35
+praeitimi	lt27
+praeitis	lt42
+praeito	lt27
+praeitu	lt14
+praeityje	lt33
+praeiudicium	la35
+praeiudico	la35
+praeivis	lt31
+praejo	lt23
+praejus	lt24
+praejusi	lt18
+praejusia	lt22
+praejusiais	lt14
+praejusio	lt18
+praejusiu	lt16
+praekambrium	da3
+praekana	et35
+praeksplodo	eo35
+praeksplodoteorio	eo35
+prael	frm4
+praelat	da3
+praeliminaris	la35
+praelongus	la35
+praeloquor	la35
+praeludium	la35
+praelusio	la35
+praemandata	la35
+praemature	la35
+praematurus	la35
+praementuens	la35
+praemie	da30
+praemien	da12
+praemier	da16
+praemiere	da18
+praemis	da14
+praemisser	da9
+praemium	la35
+praemoneo	la35
+praemonitio	la35
+praemorior	la35
+praemuna	et35
+praemunio	la35
+praenj mishaenjdaema	mdf4
+praenomen	la35
+praenotio	la35
+praenuntia	la35
+praenuntius	la35
+praepann	et35
+praeparat	da3
+praeparation	frm4 da3
+praeparatorius	la35
+praeparer	frm4
+praeparvus	la35
+praepositio	la35
+praeposition	da3
+praepositionsforbindelse	da3
+praepositus	la35
+praepositus villae	la35
+praeputium	la35
+praequam	la35
+praerie	no13 fro4 da3 nn3
+praerieantilope	no3 nn3
+praerieulv	no13 da3 nn3
+praerogativ	da3
+praerumpo	la35
+praeruptus	la35
+praes	la35 bi4
+praesaepe	la35
+praesaepium	la35
+praesagio	la35
+praesagium	la35
+praesaige	frm4
+praescientia	la35
+praescio	la35
+praescius	la35
+praescriptum	la35
+praesens	la35 da3
+praesens participium	da3
+praesentation	da26
+praesentationen	da10
+praesentere	da33
+praesenterede	da17
+praesenterer	da21
+praesenteres	da15
+praesenteret	da21
+praesentia	la35
+praesertim	la35
+praeses	la35
+praeses vicarius	la35
+praesidens	la35
+praesident	da36
+praesidenten	da19
+praesidentens	da14
+praesidenter	da10
+praesidentfrue	da3
+praesidenti	kl3
+praesidentielt dekret	da3
+praesidentis	la35
+praesidentkandidat	da14
+praesidenttid	da3
+praesidentvalg	da19
+praesidentvalget	da10
+praesideo	la35
+praesider	frm4
+praesidium	la35 da3
+praest	da32
+praestabilis	la35
+praestans	la35
+praestation	da30
+praestationer	da15
+praestegard	da10
+praestegarden	da9
+praesten	da19
+praestens	da10
+praester	da18
+praestere	da13
+praesterede	da8
+praesteret	da12
+praesterne	da12
+praesteskab	da3
+praestigiae	la35
+praestigiator	la35
+praestigiatrix	la35
+praestinde	da3
+praesto	la35 da13
+praestolor	la35
+praestringo	la35
+praesum	la35
+praesumo	la35
+praesuppono	la35
+praetego	la35
+praetention	da3
+praetentios	da3
+praetento	la35
+praeter	la35
+praeterbito	la35
+praeterea	la35
+praetereo	la35
+praeterhac	la35
+praeterire	la35
+praeterita	la35
+praeteritum	la35 da3
+praeteritus	la35
+praetermissio	la35
+praetermitto	la35
+praeterquam	la35
+praetextatus	la35
+praetextum	la35
+praetor	la35
+praetorium	la35
+praett	ang3
+praettig	ang3
+praetud kana	et35
+praetumidus	la35
+praevalens	la35
+praevalidus	la35
+praevaricatrix	la35
+praevenir	frm4
+praevention	da20
+praeverbium	la35
+praevideo	la35
+praevoir	frm4
+praeɛ	ak4
+praf	ro46
+praf de copt	ro12
+praf de pusca	ro3
+praf de spalat	ro3
+prafaktor	sl12
+prafekt	de16
+prafektur	de16
+prafektur kyoto	de3
+praferenz	de17
+praferenzen	de10
+praferieren	de13
+praff	lb4
+prafit	jam4
+prafix	de17
+prafrentex	pt26
+prafrontaler cortex	de3
+prafuit	ro3
+praful	ro31
+prafului	ro24
+prag	de42 sr42 hr42 bs42 is39 sv38 da38 sl38 ro38 tr36 sq35 ku35 cy35 no26
+praga	pt42 ro41 sl39 it39 pl38 ca37 es36 sq35 uz35 tk35 eu35 gl35 mt35 la35
+pragaban	hu16
+pragai	hu19
+pragara	lt14
+pragaras	lt36
+pragaro	lt29
+pragas	pt26 lv12
+pragata	tl12
+prage	sq22
+prageavo	eo35
+pragebowiec	pl3
+pragel	sv21
+pragen	de24
+prager	de26
+pragermancina	sk3
+pragermanscina	sl3
+pragermanski	pl3
+pragermansky	cs3
+pragermanstina	cs3
+pragg a	lij3
+praghas	ga35
+praghaslipead	ga22
+praghe	fur4
+praghere	sc4
+pragi	sl30 pl25
+pragla	sv17
+praglad	sv9
+praglade	sv8
+praglar	sv9
+praglas	sv14
+praglat	sv10
+pragliwy	szl4
+pragmaattinen	fi28
+pragmaattisuus	fi26
+pragmalinguistica	es3
+pragmateg	cy35
+pragmatic	en35 ro32 ca18
+pragmatica	gl22 ro20 pt19 ca18 es18
+pragmatican	sr3 hr3 bs3
+pragmaticky	cs14
+pragmatico	it32 gl22 es19 pt17
+pragmaticus	la35
+pragmatiek	nl26
+pragmatiikka	fi26
+pragmatik	de26 sv26 ku22 id12 ms12 da12
+pragmatika	cs26 id12 sr12 hr12 bs12 lt12
+pragmatikk	no26
+pragmatiklinguistik	de12
+pragmatikus	hu12
+pragmatique	fr36
+pragmatis	id32
+pragmatisch	de33 nl28
+pragmatisk	no31 da31 sv29 nn4
+pragmatism	en30 sv26 ro12 pms4
+pragmatisme	fr32 ca29 nl26 id12 ms12
+pragmatismi	fi26
+pragmatismo	gl35 eo35 es32 it31 pt30 an4 io4 ia4
+pragmatismus	la35 de31 cs26
+pragmatizam	sr12 hr12 bs12
+pragmatizmus	hu12 sk12
+pragmatyczny	pl26
+pragmatyka	pl26
+pragmatyzm	pl26
+pragna	pl16
+pragnac	pl15 csb3
+pragnal	pl13
+pragnant	de17
+pragne	pl19
+pragnere	sc4
+pragnie	pl32
+pragniemy	pl28
+pragnienia	pl28
+pragnienie	pl40
+pragniesz	pl26
+pragnonc	szl3
+pragnu	sc3
+prago	eo35
+pragois	fr26
+pragt	da34 de12
+pragte	de11
+pragtfuld	da34
+pragtfulde	da25
+pragtfuldt	da23
+pragtig	af35
+pragu	et35 sl27
+prague	fr37 en36 ms36 cs33 tl12 xno4 pam4 sco4 to4
+prague nutomegaƒoƒome	ee4
+pragul	ro31
+pragung	de12
+pragyvenimo	lt29
+pragyvenimui	lt26
+prah	sl44 sr41 hr41 bs41 sk36 cs24 ace4
+prah chudoby	cs3
+praha	cs58 sk44 no37 fi36 id36 sw35 et35 ms34 lt34 vi32 nn4 br4 kw4 fo4
+praha nebyla postavena za jeden den	cs12
+prahan	fi27
+prahara	id12 jv4
+prahassa	fi25
+prahe	sk36
+prahistorija	sr12 hr12 bs12
+prahistorio	eo35
+prahistorisch	de13
+prahlen	de30
+prahlend	de26
+prahlerei	de26
+prahlerisch	de26
+prahlhans	de26
+prahnouci	cs13
+prahnout	cs26
+praho	rmc4 rom4
+prahoje	lt27
+prahorni	cs3
+prahory	cs26
+prahos	lt28
+prahoto	id12
+prahou	cs32
+prahova	ro35
+prahovei	ro27
+praht	et35 wym3
+prahu	cs35 sl33 sk29
+prahy	cs43 sk34
+prai	nrf3
+prai a	vi3
+praia	pt51 af35 ga35 gl35 it27 es27 nl27 en26 de26 pl26 fi26 da12 sr12 hr12
+praias	pt31
+praidhig	gd4
+prailginti	lt33
+praim minista	aig4 tpi4
+praim nomba	ig22
+praiminisitra	mg35
+praimo	dlm4
+praindoeuropcina	sk3
+praindoeuropejski	pl12
+praindoevropscina	sl3
+praindoevropsky	cs3
+praindoevropstina	cs3
+prainha	pt22
+prainneach	ga22
+praino	mwl4
+prairais	tpi4
+praire	fr26
+prairial	fr28 de26 pl12 nl12 ro12 sv12 fi12
+prairie	en37 fr36 nl31
+prairie de fauche	fr12
+prairie temporaire	fr12
+prairies	en28 fr27
+prairiewolf	nl26
+prais	gd4 tpi4 lb3
+praise	en43 tl25
+praiseach	ga35 gd3
+praiseidimiam	ga22
+praiseoidimiam	gd4
+praissen	nds4
+praivet	tpi4
+praj	sq35 da21
+praja	id25 sc4
+prajanjian anyar	jv4
+prajapati	or4
+prajatantr	hif4
+prajawamwrika	hi12
+prajazyk	cs26 sk12
+prajazykovy	sk3
+praje	sk28
+prajel	sv3
+prajelito	pl12
+prajem	sk36
+prajete	sk28
+prajezik	sl12
+prajezyk	pl3
+prajezykowy	pl3
+praji	ro3
+prajit	ro12
+prajita	ro12
+prajite	ro11
+prajiti	ro13
+prajitor	ro3
+prajitor de paine	ro3
+prajitura	ro24
+prajitura cu branza	ro3
+prajitura cu ravas	ro3
+prajituri	ro16
+prajna	ug35
+prajs	sq35
+prajudiz	de13
+prajurit	id48 ms28 jv4 kaw4
+prajuritnya	id23
+prajzən	wim4 wym4
+prak	cs27 grt3
+prakaitas	lt36
+prakaito	lt27
+prakaituotas	lt12
+prakaituoti	lt33
+prakalba	lt12
+prakalbeti	lt3
+prakalbo	lt26
+prakambrium	de13 nds3
+prakarsa	id33
+prakarya	id31
+prakasa	kaw3
+prakash	en28 ms24 id22
+prakata	id12
+prakeikimas	lt32
+prakeiksmas	lt32
+prakeikta	lt12
+prakeiktas	lt32
+prakeikti	lt30
+prakeseere	li3
+praki	guu4
+prakiraan	id34
+prakiraan cuaca	id12
+prakiraan resiko	id12
+prakodan	ak4
+prakonam	ak4
+prakosa	kaw4
+prakraune	txb3
+prakre	txb3
+prakrepiki	hi12
+prakrta	kaw3
+prakrti	kaw3
+praks	sl28
+praksa	sr42 hr42 bs42 sl42
+prakse	lv46 sl33
+praksei	lv27
+prakseri	srn4
+prakses	lv33
+praksi	sl35 lv30
+praksis	no49 da47 fi26 nn4
+praksisen	no29
+praksiyon	tl12
+prakso	sl32
+prakt	no32 sv30
+praktek	id32 ms22
+praktekkan	id23
+prakteknya	id22
+praktfull	no30 sv27
+praktfulle	no24
+praktican	sr19 hr19 bs19
+prakticeskoi	izh4
+prakticka	cs16 sk13
+prakticke	cs19 sk19
+praktickeho	sk15 cs12
+praktickej	sk27
+prakticki	hr24
+prakticky	cs49 sk39
+prakticky lekar	cs3
+praktickych	cs16 sk15
+prakticna	sl14
+prakticne	sl15
+prakticnega	sl13
+prakticni	sl15
+prakticnih	sl14
+prakticno	sr30 hr30 bs30 sl24
+prakticnost	cs15 sr3 hr3 bs3
+prakties	af35
+praktig	sv15
+praktijk	nl46
+praktijken	nl30
+praktik	id44 da41 sv40 de27 cs25 sk12
+praktik baik	id12
+praktika	lt45 uz35 tk35 eo35 de25 tl12 hu12
+praktikado	eo35
+praktikal	tl45 ms30 ceb4
+praktikala	io4
+praktikant	da37 de34 sv34 no28 cs26 sk12
+praktikanten	de25
+praktikanter	da23 sv21
+praktikantin	de31
+praktikantka	cs26 sk12
+praktikas	lt27
+praktike	eo35 sq22
+praktiken	sv34 de27
+praktiker	de33
+praktikforlob	da9
+praktiki	eo35
+praktikisto	eo35 io4
+praktikko	fi12
+praktiknya	id23
+praktiko	eo35 tl12
+praktikoje	lt32
+praktikos	lt35
+praktikplads	da34
+praktikplats	sv22
+praktiku	lt13
+praktikum	de40 id36
+praktikus	hu42
+praktiky	cs29 sk28
+praktine	lt13
+praktines	lt15
+praktinio	lt27
+praktinis	lt36
+praktiniu	lt13
+praktis	id44 ms36 tl25 ceb4 bcl4
+praktisch	de46 nl42 hrx4
+praktische	de32 nl32
+praktischen	de31
+praktischer	de27
+praktischerweise	de28
+praktisches	de23
+praktisera	sv32
+praktiserar	sv22
+praktisere	no35 da23
+praktiserende	da26
+praktiserende laege	da3
+praktiserer	no25 da23
+praktiseres	no24
+praktiseret	da22
+praktisert	no24
+praktisi	id38
+praktisi medis	id12
+praktisk	no47 da45 sv38 nn4
+praktisk arbetslivsorientering	sv12
+praktisk talt	no12 nn4
+praktiska	sv30 lv25
+praktiskai	lt25
+praktiskais	lv26
+praktiskas	lv30
+praktiske	da33 no33
+praktiski	lv38
+praktisko	lv26
+praktiskt	sv34
+praktiskt taget	sv12
+praktiskur	is3
+praktizieren	de34
+praktiziert	de27
+praktyce	pl35
+praktyczne	pl29
+praktycznie	pl48
+praktycznosc	pl13
+praktyczny	pl35
+praktycznych	pl27
+praktyk	pl42 af35
+praktyka	pl41
+praktykant	pl28
+praktykantka	pl26
+praktyke	pl16
+praktyki	pl33
+praktykuj, jak glosisz	pl3
+prakursor	de3
+prakwen	bsa4
+pral	cs21 da12 rmc4 rmy4
+prala	cs19 sv3
+pralahir	id12
+pralaimejima	lt17
+pralaimejimai	lt13
+pralaimejimas	lt26
+pralaimejimo	lt17
+pralaimejimu	lt15
+pralaimejo	lt21
+pralaimeta	lt13
+pralaimeti	lt13
+pralaimi	lt26
+pralat	pl17 de16 wym3
+prale	da38
+praleidau	lt30
+praleides	lt14
+praleido	lt35
+praleidome	lt28
+praleidzia	lt19
+praleis	lt27
+praleisdavo	lt26
+praleisti	lt48
+praleistu	lt14
+prales	sk34 cs34 hsb3
+prali	cs15 prg3
+pralig	sv13
+praliminar	de3
+pralin	sv26
+pralina	it26 dsb4 ro3
+praline	de26 fr26 nl26 hu3
+pralinen	de23
+pralingvo	eo35
+pralinka	pl26
+pralino	hsb4
+pralisti	lt3
+pralja	sr12 hr12 bs12
+pralka	pl31
+prall	de33
+prallen	de24
+prallkissen	de12
+prallmuhle	de3
+pralni	sl25
+pralni prasek	sl3
+pralni stroj	sl12
+pralnia	pl31
+pralnia chemiczna	pl12
+pralnia samoobslugowa	pl3
+pralnica	sl31
+praludium	de13
+pram	cy35 da31 en28 no26 id22 sv14 txb3
+prama	sro4 dsb4 sc4
+pramac	sr31 hr31 bs31
+pramajka	sr12 hr12 bs12
+pramakedonio	eo35
+pramaly	cs13
+pramana	kaw3
+pramarital	de3
+prambanan	id27 ms23
+prambuwesas	tl31
+pramea	fi26
+prameilla	fi12
+prameilu	fi12
+pramen	cs38 sk28 sr12
+pramen vlasov	sk3
+pramena	sk15
+pramene	sk30
+prameni	sk14 cs13
+pramenita voda	cs3
+pramenom	sk13
+pramenov	sk18
+pramenu	cs15
+pramenulis	id12
+prameny	cs28
+prameus	fi26
+prami	lv13 jbo4
+pramice	cs26
+pramicedo	mzs4
+pramie	de23
+pramiegoti	lt12
+pramien	de13
+pramieren	de13
+pramierung	de13
+praminek	cs14
+pramis	tl22 lv21 jam4
+pramisse	de20
+pramja	lv13
+prammatica	it26
+prammi	is12
+pramo	eo35
+pramoedya	ms23 id22
+pramoga	lt38
+pramogos	lt30
+pramogu	lt21
+pramogu parkas	lt3
+pramolar	de13
+pramone	lt31
+pramonei	lt30
+pramoneje	lt20
+pramones	lt27
+pramones perversmas	lt3
+pramonines	lt16
+pramonininku	lt14
+pramoniniu	lt14
+pramono	id25
+pramor di	mzs4
+pramugara	ms30 id12
+pramugari	id40 ms37
+pramugolf	id12
+pramuka	id46 ms24
+pramukha	kaw4
+pramulayan	id12
+pramuones perversmos	sgs3
+pramupintu	id12
+pramurawat	ms12
+pramusiwi	id12
+pramutama bar	id12
+pramuterbang	id12
+pramuwisata	id12 jv4
+pramviare	rup3
+pramyayr naasyoon	crg4
+pramzan	egl4
+pran	es26 ht4 mfe4 sco4 crs4
+prana	gl35 ckv4 sc4
+pranala	id12 jv4
+pranas	lt32
+pranasas	lt25
+pranasautojas	lt3
+pranasi	srn4
+pranaso	lt13
+pranasuma	lt19
+pranasumas	lt14
+pranasumas ore	lt3
+pranasumo	lt13
+pranasystes	lt12
+pranata	id32
+pranatal	de13 id12
+pranawa	kaw3
+pranc	cy35 lt29
+prancha	pt36
+prancha de desembarque	pt12
+prancha de mergulho	pt12
+pranchas	pt22
+prancheta	pt26
+prancio	cy35
+prancis	id46 ms26 bew4 jv4 su4
+pranciskaus	lt20
+pranciskonu	lt17
+pranciskus	lt30
+prancoziska gujana	prg3
+prancoziskan	prg3
+prancuzai	lt18
+prancuzas	lt15
+prancuze	lt3
+prancuzeje	sgs3
+prancuzejes gviana	sgs3
+prancuzejes polinezeje	sgs3
+prancuzija	lt22
+prancuzijoje	lt24
+prancuzijos	lt27
+prancuzijos flandrija	lt12
+prancuzijos gviana	lt12
+prancuzijos indokinija	lt12
+prancuzijos polinezija	lt12
+prancuziskai	lt17
+prancuziskas	lt14
+prancuziskas bucinys	lt3
+prancuzu	lt26
+prancuzu buldogas	lt3
+prancuzu gviana	lt3
+prancuzu kalba	lt3
+prancuzu polinezija	lt3
+prandaj	sq35
+prandar	dlm4
+prandeo	la35
+prandio	ia4 pt3
+prandium	la35
+prandzu	rup3
+prane	sq22
+pranela	tl12
+pranepino	eo35
+pranepo	eo35
+pranes	lt12
+pranesa	lt19
+pranesama	lt13
+pranese	lt23
+pranesejas	lt20
+pranesima	lt23
+pranesimai	lt17
+pranesimas	lt32
+pranesimas ziniasklaidai	lt3
+pranesime	lt16
+pranesimo	lt18
+pranesimu	lt18
+pranesimus	lt18
+praneskite	lt15
+pranesta	lt20
+pranesti	lt34
+praneta	ext4
+pranevino	eo35
+pranevo	eo35
+prang	tl24 ace4 rad3
+prang besar	ms12
+pranga	sq35 tr12
+pranga vurmak	tr12
+prangende	no29 da22
+pranger	de33
+pranggul	jv4
+pranghere	sc4
+prangjate	cnk4
+prangka	tl33 ceb4
+prangkisa	tl27
+prangko	id31 tl12 jv4
+prango	gl35
+prangrana	aig4
+prangsman	bew4
+prani	cs35 kn35 srn4
+prani spinavych penez	cs3
+prania	pl30
+pranice	cs26
+pranie	pl42 sk36
+pranie brudnych pieniedzy	pl3
+pranie mozgu	pl3
+pranie pieniedzy	pl3
+pranie spinavych penazi	sk3
+pranigala ahara	kn35
+pranikah	id12
+pranim	sq35 cs14
+praning	tl23
+pranis	tpi4
+pranishem	sq22
+praniu	pl24
+pranje	sr41 hr41 bs41 sl29
+pranje denarja	sl12
+pranje mozganov	sl3
+pranje novca	sr12 hr12 bs12
+prank	en37 ms26 txb3
+prankriki	prg3
+prannikka	izh3
+prano	sq35 lt30
+pranoj	sq35
+pranoko	lt26
+pranowo	id25
+prans	tpi4
+pranses	tl43 bcl4
+pransia	ilo4
+pransiya	tl30 ceb4
+pranso	lad4
+pransya	tl37
+prant	na4
+pranta	src4 sc4
+prantar	gl35
+prantaritta	sc4
+pranto	pt30
+prants	txb3
+prantslane	et35
+prantslanna	et35
+prantslased	et35
+prantsmo	liv3
+prantsuse	et35
+prantsuse guajaana	et35
+prantsuse keel	et35
+prantsuse poluneesia	et22
+prantsusmaa	et35 vro4
+prantsuzmo	liv3
+pranu	sro4 sc4
+pranvera arabe	sq35
+pranvere	sq22
+pranz	ro30
+pranzare	it24
+pranzi	it24
+pranzip	egl3
+pranzo	it48
+pranzo al sacco	it12
+pranzo festivo	it12
+pranzolazione	it12
+pranzu	mt35 scn4
+pranzul	ro12
+praofesora	mg35
+praojciec	pl26
+praong	cjm4
+praonica	sr12 hr12 bs12
+praonklino	eo35
+praonklo	eo35
+praoperativ	de13
+praotac	sr12 hr12 bs12
+praotec	cs27
+prap	txb3
+prapa	sq35
+prapadi	ro3
+prapadui	ro3
+prapanice	sq22
+prapaqan	sq35
+praparat	de20
+praparate	de11
+praparation	de13
+praparieren	de13
+prapartal	de3
+prapashtese	sq22
+prapaskah	id12
+prapastie	ro21
+prapatro	eo35
+prape	sq22
+prapembayaran	id12 ms12
+praperadilan	id32
+prapesi	sq22
+praplesti	lt14
+prapod	vo3
+prapodivny	cs13
+prapok	sl12
+praponderanz	de3
+prapor	cs38 sk23 sr12 hr12 bs12
+praporecnik	cs13
+praporek	cs26
+praporscak	sl22
+praporscakinja	sl3
+praporu	cs27 sk17
+praposition	de14
+prapositionalgefuge	de3
+prapositionalgruppe	de3
+prapositionalphrase	de13
+prapovijest	sr12 hr12 bs12
+prapraavo	eo35
+praprababcia	pl26
+praprababicka	cs13
+praprababka	pl26
+prapradedecek	cs13
+prapradziad	pl26
+prapranepo	eo35
+praprawnucze	pl3
+praprawnuczka	pl12
+praprawnuk	pl26
+praprot	sl12
+praprzodek	pl26
+praptic	sl3
+prapulti	lt12
+praputium	de3
+praqa	az35
+praqe	sq35
+prarade	lt13
+prarades	lt15
+praradimas	lt30
+praradimo	lt27
+prarado	lt36
+praradus	lt26
+praraja	lt31
+praranda	lt31
+praras	lt28
+prarasta	lt27
+prarastas	lt28
+prarasti	lt45
+prari	txb3
+prarie	de16 sv13 frp3
+prariekattrav	sv3
+prarielopare	sv3
+prarietrana	sv3
+prarievarg	sv13
+prariewolf	de3
+prarodic	cs13
+prarodice	cs12
+praroditelj	sr12 hr12 bs12
+prarodzic	pl12
+prarogative	de13
+pras	ga35 pt25 id22
+prasa	pl42 lv39 sk35 sr12 hr12 bs12 csb4 lad4 tet4
+prasa drukarska	pl12
+prasac	sr12 hr12 bs12
+prasad	en30 ms26 hi21 ro3
+prasada	kaw3
+prasak	sr21 hr21 bs21
+prasak za pecivo	sr3 hr3 bs3
+prasak za pranje	sr3 hr3 bs3
+prasalinti	lt3
+prasan	hr3
+prasangka	ms39 id37
+prasara	srn4
+prasarana	id41 ms38
+prasargi	eo22
+prasas	lv14
+prasasti	id38 ms12 jv4 min4 su4 kaw3
+prasat	cs27
+prasata	cs28
+prasatko	cs22
+prasau	lt32
+prasauti	lt3
+praschun	rm4
+prasciau	lt15
+prase	cs42 sr34 hr34 bs34 lt21 pl14 sl12
+prase bradavicnate	cs3
+prase divoke	cs3
+praseci	cs13
+praseit	ltg4
+prasejarah	id34 ms33
+prasek	cs28 sl13
+prasek do peciva	cs3
+prasek na spani	cs3
+prasekolah	id12 ms12
+prasenje	hsb3
+prasens	de16
+prasent	de26
+prasentation	de28 gsw3
+prasentationen	de10
+prasentator	de13
+prasentieren	de30
+prasentiert	de23
+prasentierte	de15
+prasentierteller	de13
+prasentierten	de12
+prasentismus	de13
+prasenz	de17
+prasenzbestand	de13
+prasenzflotte	de3
+praseodim	tr12 ro12
+praseodimi	ca12 fur4
+praseodimij	sr12 hr12 bs12
+praseodimimi	sm4
+praseodimio	gl35 es26 it26 pt13 an4 nci4
+praseodimioa	eu35
+praseodimiu	ast4 co4
+praseodimium	af35 id12 ms12 li4
+praseodimju	mt35
+praseodimjum	mt35
+praseodims	lv3
+praseodimyu	qu4
+praseodin	vo4
+praseodiwm	cy35
+praseoduum	et22 vro3
+praseodym	de26 cs12 sv12 no12 da12 lb4 is3
+praseodyme	fr13
+praseodymiamo	st4
+praseodymiom	kw4
+praseodymium	la35 nl12 da12 fo4 fy4
+praseodymiwm	cy35
+praseodyymi	fi12
+praser	de3
+praservativ	de13
+prasetya	id22
+prasetyo	id28
+praseudimi	lmo3
+prash	rup4 gv4
+prashescu	rup3
+prashodymmium	gv4
+prasi	lv30 ro3
+prasiatko	sk34
+prasiau	lt13
+prasiba	lv27
+prasibam	lv20
+prasibas	lv22
+prasibu	lv20
+prasic	sl21
+prasica	sr12 hr12 bs12
+prasicek	sl19
+prasicev	sl13
+prasideda	lt41
+prasidedant	lt29
+prasidejes	lt17
+prasidejo	lt29
+prasidejus	lt22
+prasidejusi	lt14
+prasident	de37
+prasident des oberhauses	de3
+prasident des unterhauses	de3
+prasidenten	de23
+prasidentenwahl	de18
+prasidentin	de26
+prasidentin des oberhauses	de3
+prasidentin des unterhauses	de3
+prasidentschaft	de22
+prasidentschaftswahl	de20
+prasides	lt23
+prasideti	lt16
+prasidium	de23
+prasie	pl30
+prasija	lv20
+prasikap	id12
+prasina	sr25 hr25 bs25
+prasis	lv20
+prasisana	lv3
+prasiskverbti	lt33
+prasisunkti	lt12
+prasiswazah	ms12
+prasit	lv32
+prasitaja	lv20
+prasitajs	lv19
+prasitu	lv15
+prasivina	cs13
+prask	cs22
+praska do czosnku	pl12
+praskac	cs13
+praskalauti	lt12
+praskat	cs13
+praskati	hr12 bs12 sl12
+praskavac	hr12
+praske	sl27
+praski	pl26 izh3
+praskla	cs25
+prasklina	cs27 sk12
+praskly	cs14
+prasknout	cs27
+prasknuti	cs22
+praskovy cukr	cs3 sk3
+praskozorje	sr12 hr12 bs12
+prasku	cs12
+prasky	sk23 cs18
+praslacha	ga35
+praslacha choiteann	ga35
+praslava lingvo	eo35
+praslavenski	sr12 hr12 bs12
+praslea	ro3
+praslicka	sk3
+praslovancina	sk3
+praslovanscina	sl3
+praslovanski	sl12
+praslovansky	cs3
+praslovanstina	cs3
+praslovenski	sr12 hr12 bs12
+praslowianski	pl13
+praslowianszczyzna	pl3
+prasman	bew4 jv4
+prasmanan	id31 bew4
+prasme	lt39 lv39
+prasmem	lv15
+prasmes	lv32 lt23
+prasmi	lv27
+prasmigi	lv16
+prasmik	kls3
+prasmingas	lt32
+prasmju	lv28
+prasnica	sr3 hr3 bs3 sl3
+prasnice	cs26 sk12
+prasnik	cs3 sr3 hr3 bs3 sk3 sl3
+prasnjav	sr3 hr3 bs3
+prasnuti	sr12 hr12 bs12
+praso	lt24
+prasodyum	kw4
+prasok	sk25
+prasom	lt28
+prasoma	lt14
+prasome	lt25
+prasoro	srn4
+prasot	lv25
+prasowa	pl28
+prasowac	pl13
+prasowanie	pl26
+prasowanie w bele	pl12
+prasowe	pl27
+prasowego	pl26
+prasowej	pl29
+prasowy	pl28
+prasowych	pl26
+praspanelstina	cs3
+prassam	txb3
+prassel	sv26
+prassen	de26
+prasser	de26
+prasserei	de26
+prasserin	de12
+prassi	it30 fi15
+prassiesa	pdt4
+prast	lv34 sv29 xto3
+prast jako uhod	cs3
+prasta	lt32
+prastai	lt33
+prastary	cs16
+prastas	lt31
+prasten	sv15
+praster	sv15
+prasterna	sv9
+prasterskap	sv14
+prastevilo	sl3
+prasti	lt27
+prastie	ro3
+prastig	vo3
+prastigik	vo3
+prastinna	sv13
+prastintan han	prg4
+prastintan kiniskan	prg3
+prastit	cs15
+prastkrage	sv13
+prasto	lt27
+prastos	lt30
+prastric	sl12
+prastryc	cs13
+prasts	lv31
+prastviga	sv13
+prasu	lv31
+prasuma	sr3 hr3 bs3
+prasupponieren	de3
+prasy	pl33
+prasyarat	id32
+prasydamas	lt13
+prasyma	lt21
+prasymas	lt29
+prasymo	lt15
+prasymu	lt18
+prasymus	lt14
+prasynovec	cs26 sk12
+prasyti	lt32
+prat	ca45 no44 sv40 cs29 en26 es25 sk22 oc4 frp3 fo3 fur3
+prat borgno	frp3
+prat pradlo	cs3
+prat si	cs3
+prata	sv54 pt45 gl35 lv30 ga22 no21 src4 sc4 sdc3
+prata bacailte	ga22
+prata milis	ga22
+prata skit	sv12
+prata spainneach	ga22
+prata vetras metode	lv3
+pratada	pt26
+pratade	sv38
+pratades	sv23
+pratai	ga35
+pratam	lv19
+pratama	id29
+pratap	en26 ms24 id22
+pratapa	kaw3
+pratar	sv44
+pratarme	lt3
+pratas	sv29 fr12
+pratat	sv36
+pratbubbla	sv26
+prate	no46 fy4
+prate dritt	no12
+prateado	gl35 pt34
+prateira	gl35 pt12
+prateiro	gl35 pt12
+pratek	pl13
+pratel	cs22
+pratelak	cs13
+pratelan unsur miturut lambang	jv3
+pratele	cs25
+prateleira	gl35 pt34
+prateleiras	pt25
+prateli	cs21
+pratelska	cs12
+pratelska palba	cs3
+pratelske	cs16
+pratelsky	cs25
+pratelsky ohen	cs3
+pratelsky zapas	cs3
+pratelstvi	cs32
+pratelum	cs18
+praten	nl53 no23
+pratende	nl21
+pratendent	de13
+pratensis	la35
+pratentios	de13
+prater	no33 en24
+prateria	it32
+prateritum	de14
+praterniti	ceb4
+prates	lt12
+pratese	lt16
+pratesimo	lt16
+pratestas	lt13
+pratesti	lt16
+pratet	no29
+prateta	cs26
+pratext	de3
+pratglad	sv26
+prathama	kaw4
+prathana	nag4
+prati	sr49 hr49 bs49 it38 sl30
+pratica	it50 pt36
+pratica cultural	pt3
+praticabilidade	pt26
+praticabilita	it13
+praticabilite	fr13
+praticable	fr28
+praticada	pt27
+praticadas	pt23
+praticado	pt28
+praticados	pt26
+praticam	pt26
+praticamente	it48 pt47
+praticando	pt26
+praticano	it24
+praticante	pt34 it23
+praticante de snowboard	pt12
+praticantes	pt26
+praticanti	it22
+praticar	pt42
+praticare	it40
+praticas	pt23
+praticata	it27
+praticato	it28
+praticavel	pt13
+pratich	lld4 lmo4
+pratiche	it35
+pratici	it29
+praticidade	pt28
+praticien	fr34
+praticiens	fr24
+praticita	it19
+pratico	it43 pt26
+praticos	pt14
+praticou	pt23
+pratiga	lv12
+pratigi	lv18
+pratigs	lv19
+pratijangkit	id12
+pratik	tr44
+pratik kural	tr12
+pratik yapmak	tr12
+pratikte	tr27
+pratile	it26
+pratim	xto4 txb3
+pratimai	lt29
+pratimas	lt34
+pratimu	lt14
+pratimus	lt26
+pratipo	eo35
+pratiquant	fr27
+pratiquants	fr24
+pratique	fr50 nrf4
+pratique culturale	fr12
+pratiquee	fr14
+pratiquees	fr9
+pratiquement	fr43
+pratiquent	fr27
+pratiquer	fr42
+pratiques	fr36
+pratitelj	sr12 hr12 bs12
+pratiti	sr45 hr45 bs45
+prativo	it26
+pratkvarn	sv26
+pratnja	sr36 hr36 bs36
+prato	pt44 it44 gl35 lv14 io4
+prato principal	pt12
+prato suspenso	pt12
+pratoju	lv14
+pratolina	it26
+pratonton	ms12
+pratos	pt31
+pratoso	it12
+prats	lv33 ca31 tl24
+pratsako	txb3
+pratsam	sv26 nn4
+pratschig	de12
+pratshow	sv26
+pratsom	no26
+pratsosiini	fi12
+pratstund	sv22
+pratt	en36 sl25 ro24 fr23 pt22 da22 nl21 ms21 vi21
+pratta	sc4
+prattig	gsw4
+pratto	liv3
+prattu	sc4
+pratu	lv25 scn4 kea3
+pratum	la35
+pratur	cs26
+pratus	lv14
+pratybas	lt26
+pratybos	lt40
+pratybu	lt12
+pratzn	bar4
+prau	an4 ast4 jv4 ruq4 rm4 scn4
+prauchen	mhn4
+prauda	lt12
+praudu	krl4
+praukkuo	krl4
+praularo	eo35
+praulo	eo35
+praum	lb4
+praumebam	lb4
+praunuce	sr3 hr3 bs3
+praunuk	sr32 hr32 bs32
+praunuka	sr31 hr31 bs31
+prausti	lt12
+praustuvas	lt12
+prauticamente	ast3
+prauticar	ast4
+prautke	txb4
+prav	sl51 sr31 hr31 bs31 sk25 cs25
+prava	sl52 eo35 cs30 sk29 lv11
+prava dusevneho vlastnictva	sk3
+prava kamilica	sr12 hr12 bs12
+prava ruka	sk3
+prava zvirat	cs3
+pravac	hr44
+pravach	sk14
+pravacka	cs13 sk3
+pravacky	cs3
+pravak	cs14 sk3
+pravalenz	de16
+pravalie	ro3
+pravami	sk13
+pravarde	lt25
+pravas	lv12
+pravaziuoti	lt13
+pravda	cs52 sk50 sr43 hr43 bs43 fr28 en27 pt27 pms4 rup3
+pravdati	sr12 hr12 bs12
+pravdaze	sk17
+pravde	sk32 cs18
+pravdepodobne	sk53 cs37
+pravdepodobnost	sk29 cs29
+pravdepodobnosti	sk25 cs17
+pravdepodobnostou	sk17
+pravdepodobny	cs22 sk19
+pravdiva	cs12
+pravdive	sk18 cs16
+pravdivost	cs34 sk14
+pravdivostni hodnota	cs3
+pravdivostni tabulka	cs3
+pravdivy	cs23 sk13
+pravdomluvnost	cs26
+pravdou	sk34 cs33
+pravdu	cs42 sk39
+pravdupovediac	sk35
+pravdy	sk33 cs33
+prave	sk46 cs45 sl37
+prave tehdy, kdyz	cs3
+prave veverice	sl12
+pravech	cs17
+pravedad	es12
+pravednost	sr34 hr34 bs34
+pravega	sl36
+praveho	cs19 sk17
+pravej	sk36
+pravek	cs14 sk12
+praveku	sk26
+praveky	cs13
+pravem	sl34 cs19
+pravention	de25
+praventiv	de19
+pravers	lt31
+praversti	lt26
+praverstu	lt14
+pravests	lv12
+praveze	sk13
+pravi	sl56 sr52 hr52 bs52 cs17
+pravi kut	sr12 hr12 bs12
+pravi se prijatelj u nevolji poznaje	sr12 hr12 bs12
+pravi smrcak	hr3
+pravi ugao	sr12 hr12 bs12
+pravic	sl37
+pravica	sl44 sk34
+pravicah	sl30
+pravicak	cs13
+pravicami	sl27
+pravican	sr3 hr3 bs3
+pravice	cs41 sl40
+pravicen	sl23
+pravici	sl33 cs27
+pravicna	sl12
+pravicni	sl12
+pravicno	sl18
+pravicnost	sl28
+pravicnosti	sl17
+pravico	sl39
+pravicove	cs16
+pravicovy	cs21
+pravidel	cs35
+pravidelna	sk15 cs15
+pravidelne	sk38 cs35
+pravidelne sloveso	cs3 sk3
+pravidelneho	sk13 cs12
+pravidelnej	sk28
+pravidelnost	cs29
+pravidelnou	cs28
+pravidelnu	sk14
+pravidelny	cs25 sk16
+pravidelnych	sk17 cs15
+pravidelnym	sk15 cs12
+pravidiel	sk34
+pravidla	cs39 sk36
+pravidla silnicniho provozu	cs3
+pravidlam	sk14
+pravidlami	sk28
+pravidlech	cs26
+pravidlem	cs26
+pravidlo	sk44 cs44
+pravidlom	sk26
+pravidlum	cs13
+pravidly	cs29
+pravieniskiu	lt12
+praviesa	lv13
+pravietis	lv36
+pravih	sl32
+pravijo	sl40
+pravil	sl36 cs28
+pravila	sl40
+pravilan	sr35 hr35 bs35
+pravilan glagol	sr12 hr12 bs12
+pravilas	ro3
+pravilen	sl39
+pravili	sl31
+pravilih	sl32
+pravilist	ro12
+pravilna	sl30
+pravilne	sl29
+pravilnega	sl28
+pravilni	sl31
+pravilni glagol	sl12
+pravilnic	ro12
+pravilnih	sl27
+pravilnik	sl29
+pravilno	sl38
+pravilo	sr45 hr45 bs45 sl45
+pravilom	sl27
+praviloma	sl36
+pravilu	sl26
+pravim	sl33
+pravimi	sl26
+pravimo	sl33
+pravis	sl15
+pravite	sl26
+pravitelstva	sah4
+praviti	hr41 sl12
+praviti drustvo	sr3 hr3 bs3
+praviti salto	sr12 hr12 bs12
+pravitko	sk20 cs15
+pravkar	sl33
+pravljenje zaliha	sr12 hr12 bs12
+pravljic	sl31
+pravljica	sl40
+pravljice	sl33
+pravljici	sl27
+pravljicna	sl13
+pravljicni	sl12
+pravljicno	sl13
+pravljico	sl28
+pravna	sl32 sk17
+pravna posledica	sr12 hr12 bs12
+pravna posljedica	sr12 hr12 bs12
+pravne	sl34 sk22 cs14
+pravnega	sl29
+pravneho	sk19
+pravnej	sk18
+pravnem	sl25
+pravni	sl36 cs25
+pravni stat	cs3
+pravnica	sr12 hr12 bs12
+pravnich	cs18
+pravnici	sk18 cs17
+pravnicka	sk24 cs23
+pravnicka osoba	cs3
+pravnicke	cs19 sk15
+pravnickej	sk21
+pravnickou	cs14
+pravnicku	sk15
+pravnicky	cs15
+pravnickych	sk14 cs13
+pravnih	sl31
+pravniho	cs18
+pravnik	sr41 hr41 bs41 sl39 sk34 cs33
+pravnika	cs15 sk14
+pravniki	sl27
+pravnikov	sl26 sk14
+pravniku	cs12
+pravniky	cs15
+pravnim	cs18
+pravno	sl34
+pravnom	sk13
+pravnu	sk16
+pravnucka	cs13 sk3
+pravnuk	cs26 sk12 sl12
+pravnukinja	sl12
+pravny	sk20
+pravnych	sk20
+pravnym	sk15
+pravo	sr56 hr56 bs56 sl51 sk39 cs39
+pravo na religiju	sr12 hr12 bs12
+pravo zadrzaja	sr3 hr3 bs3
+pravoa	gl35
+pravobok	cs26
+pravobrezni	cs13
+pravobrezny	sk3
+pravocasno	sl31
+pravodoban	sr12 hr12 bs12
+pravodobno	sr12 hr12 bs12
+pravogovor	sr12 hr12 bs12
+pravokotnik	sl32
+pravokotno	sl26
+pravokutni trokut	sr12 hr12 bs12
+pravokutnik	sr12 hr12 bs12
+pravom	sk33 sl25
+pravomoc	cs29 sk16
+pravomoci	cs30 sk19
+pravomocna presuda	sr12 hr12 bs12
+pravopis	sr37 hr37 bs37 sl34 sk33 cs31
+pravoruky	cs13 sk3
+pravoslav	az35
+pravoslav kilsəsi	az35
+pravoslavan	sr12 hr12 bs12
+pravoslaven	sl12
+pravoslavi	cs16
+pravoslavie	sk3
+pravoslaviye	uz35
+pravoslavje	sl12
+pravoslavlik	gag3
+pravoslavliq	az22
+pravoslavlje	sr44 hr44 bs44
+pravoslavna cerkev	sl12
+pravoslavna cirkev	cs3 sk3
+pravoslavna crkva	sr12 hr12 bs12
+pravoslavne	sl25
+pravoslavnej	sk12
+pravoslavny	sk19 cs16
+pravosodje	sl40
+pravoszlav	hu3
+pravoszlav egyhaz	hu3
+pravou	cs34 sk28
+pravougaonik	sr12 hr12 bs12
+pravouhelnik	cs3
+pravouhly trojuhelnik	cs3
+pravouhly trojuholnik	sk3
+pravovaljan	hr12 bs12
+pravoverny	cs13
+pravovjeran	hr12
+pravovremeno	sr32 hr32 bs32
+pravs	lv3
+pravtako	sl26
+pravu	sl30 sk21 cs19
+pravus	la35
+pravy	cs32 sk32
+pravy uhel	cs3
+pravy uhol	sk3
+pravy zlomek	cs3
+pravych	sk12
+pravym	cs16 sk15
+pravzaprav	sl42
+praw	pl40
+prawa	pl56 kap4
+prawa czlowieka	pl3
+prawa kobiet	pl12
+prawa obywatelskie	pl12
+prawa reka	pl3
+prawa zwierzat	pl3
+prawach	pl32
+prawami	pl30
+prawd	pl25
+prawda	pl55 de26
+prawda czy wyzwanie	pl12
+prawde	pl27
+prawde mowiac	pl3
+prawdomownosc	pl13
+prawdopodobienstwa	pl12
+prawdopodobienstwo	pl28
+prawdopodobienstwo warunkowe	pl3
+prawdopodobne	pl33
+prawdopodobnie	pl52
+prawdopodobny	pl34
+prawdy	pl37
+prawdzie	pl30
+prawdziwa	pl37
+prawdziwe	pl39
+prawdziwe zycie	pl3
+prawdziwego	pl34
+prawdziwej	pl33
+prawdziwek	pl12
+prawdziwi	pl29
+prawdziwie	pl41
+prawdziwosc	pl22
+prawdziwy	pl48
+prawdziwych	pl34
+prawdziwych przyjaciol poznaje sie w biedzie	pl3
+prawdziwym	pl36
+prawdziwymi	pl28
+prawe	pl38
+prawe jahly	hsb3
+prawego	pl26
+prawej	pl37
+prawem	pl38
+prawf gwaed	cy35
+prawf gyrru	cy35
+prawfddarllen	cy35
+prawfddarllenydd	cy35
+prawic	csb4 szl3
+prawica	pl37
+prawicowe	pl25
+prawicowej	pl26
+prawicowiec	pl26
+prawicowy	pl25
+prawicowych	pl28
+prawicy	pl31
+prawiczek	pl27
+prawidlo	pl13 hsb3
+prawidlowa	pl12
+prawidlowe	pl12
+prawidlowo	pl19
+prawidlowosc	pl16
+prawidlowy	pl21
+prawie	pl55 csb4 szl4
+prawie nic	pl12
+prawie robi wielka roznice	pl3
+prawie ze	pl3
+prawir	ckv4
+prawira	id12 jv4
+prawko	pl34
+prawna	pl30
+prawne	pl34
+prawnego	pl32
+prawnej	pl33
+prawnicy	pl31
+prawnicze	pl26
+prawniczka	pl33
+prawnie	pl30
+prawnik	pl44
+prawnika	pl32
+prawnikiem	pl29
+prawnikow	pl17
+prawnucze	pl3
+prawnuczek	pl12
+prawnuczka	pl26
+prawnuk	pl26
+prawny	pl42
+prawnych	pl34
+prawnym	pl30
+prawnymi	pl25
+prawo	pl56 szl4
+prawo administracyjne	pl12
+prawo autorskie	pl12
+prawo azylu	pl12
+prawo cywilne	pl12
+prawo czlowieka	pl3
+prawo do bycia zapomnianym	pl12
+prawo do glosowania	pl3
+prawo do naprawy	pl12
+prawo do pracy	pl12
+prawo do zachowania milczenia	pl12
+prawo do zapomnienia	pl12
+prawo dzungli	pl3
+prawo formalne	pl12
+prawo handlowe	pl12
+prawo hubble'a	pl12
+prawo i sprawiedliwosc	pl3
+prawo jazdy	pl12
+prawo karne	pl12
+prawo konstytucyjne	pl12
+prawo materialne	pl12
+prawo miedzynarodowe	pl3
+prawo miejscowe	pl12
+prawo moore'a	pl3
+prawo morskie	pl12
+prawo narodow	pl3
+prawo naturalne	pl12
+prawo natury	pl12
+prawo niepisane	pl12
+prawo ohma	pl12
+prawo piesci	pl3
+prawo powszechne	pl12
+prawo pracy	pl12
+prawo precedensowe	pl12
+prawo procesowe	pl12
+prawo prywatne miedzynarodowe	pl3
+prawo prywatneo	pl12
+prawo publiczne	pl12
+prawo rodzinne	pl12
+prawo socjalne	pl12
+prawo spolek	pl3
+prawo wlasnosci	pl3
+prawo wlasnosci intelektualnej	pl3
+prawo wybierania	pl12
+prawo zatrzymania	pl12
+prawo zwyczajowe	pl12
+prawobrzezny	pl13
+prawodawca	pl26
+prawodawczyni	pl12
+prawodawstwo	pl27
+praworeczny	pl13
+praworeki	pl3
+praworozk	hsb3
+praworzadnosc	pl19
+praworzadnosci	pl13
+praworzadny	pl13
+prawosc	pl13
+prawoskretnie	pl3
+prawoskretny	pl13
+prawoskrzydlowy	pl13
+prawoslaw	tk35
+prawoslawie	pl13
+prawoslawnego	pl13
+prawoslawny	pl23
+prawoslaz lekarski	pl3
+prawowierny	pl12
+prawowity	pl26
+prawoznawstwo	pl26
+prawu	pl27
+prawy	pl40
+prawy hromak	hsb4
+prawy kocornik	hsb4
+prawy kwetlowc	hsb3
+prawybory	pl29
+prawym	pl30
+prawzor	pl3
+prax	sk43
+praxe	cs46 sk32 pt32
+praxi	cs38 sk36 ca21
+praxis	de48 sv39 la35 en29 es23 pt13
+praxistauglichkeit	de26
+praxiu	ro12
+praxou	sk26
+pray	en44 tl29 ko23 id22 ms22
+praya	yrl4 nov4
+praybeyt	tl12
+prayer	en44 tl29 sco4
+prayers	en41 tl24
+praying	en40 tl22
+prayitno	id22
+prayle	tl39
+prayleng	tl22
+prayoridad	tl25
+praysya	kw4
+praz	ro12
+praza	gl35 hsb3
+praza do mercado	gl35
+praza vermella	gl35
+prazan	sr41 hr41 bs41
+prazane	cs13
+prazdna	cs18 sk16
+prazdna makovice	cs3
+prazdna mnozina	cs3 sk3
+prazdne	sk19 cs19
+prazdnin	cs18 sk13
+prazdninach	cs17 sk12
+prazdniny	cs30 sk19
+prazdno	cs12
+prazdnota	cs19
+prazdnou	cs15
+prazdnu	sk13
+prazdny	cs28 sk27
+prazdnych	sk12
+praze	cs46
+prazec	cs13
+prazedenz	de13
+prazedenzfall	de17
+prazen	sl41
+prazena kukurica	sk3
+prazena kukurice	cs3
+prazenica	sk3
+prazeodijum	sr12 hr12 bs12
+prazeodim	sq35 uz35 sl12 br4 vi3 ks3 csb3
+prazeodimis	lt12
+prazeodimium	hu3
+prazeodimo	eo35
+prazeodims	lv3
+prazeoduomis	sgs4
+prazeodym	pl12 sk3
+prazeoodimiumu	rup4
+prazer	pt48
+prazer culpado	pt12
+prazer em conhece la	pt3
+prazer em conhece lo	pt3
+prazeres	pt28
+prazeroso	pt31
+prazession	de13
+prazgodovina	sl12
+praziluk	sr12 hr12 bs12
+prazipitat	de3
+prazipitation	de13
+prazise	de26
+praziser	de10
+prazision	de23
+prazisionsschutze	de3
+prazitu	scn3
+prazma	pl3
+prazna	sl31
+prazne	sl30
+prazni	sl28
+praznic	ro12
+praznih	sl29
+praznik	sl47 sr41 hr41 bs41 hsb3
+praznika	sl28
+praznike	sl30
+prazniki	sl32
+praznikih	sl29
+praznikov	sl27
+prazniku	sl25
+praznina	sr37 hr37 bs37 sl35
+praznino	sl26
+prazniti	sl12
+prazno	sl31
+praznoslovlje	sr12 hr12 bs12
+praznoval	sl27
+praznovali	sl27
+praznovanja	sl29
+praznovanje	sl41
+praznovanju	sl27
+praznovati	hr12
+praznoveren	sl12
+praznoverje	sr12 hr12 bs12 sl12
+praznovernost	sr12 hr12 bs12
+praznovjeran	sr12 hr12 bs12
+praznovjerica	sr12 hr12 bs12
+praznovjerje	sr12 hr12 bs12
+praznovjernost	sr12 hr12 bs12
+praznuje	sl32
+praznujejo	sl28
+praznujemo	sl25
+prazo	pt47 gl35
+prazo final	pt12
+prazo limite	pt3
+prazona kukurydza	pl3
+prazos	pt25
+prazosina	es12
+prazska	cs22
+prazske	cs26
+prazskeho	cs24 sk12
+prazskej	sk15
+prazskem	cs22
+prazskom	sk12
+prazskou	cs16
+prazsky	cs32 sk22
+prazskych	cs21
+prazskym	cs15
+prazuti	lt3
+prazvlastni	cs13
+prazyc	pl13
+prazynka	pl3
+raʢ	agx4
+sǝbǝd	lut4
+ubn	ms22
+ubnd	vi32
+wem	de36
+wem a goschn ahanga	bar3
+wem fall	de3
+wema	sw35
+wemaa	dih4
+weman	ang4
+wemapulango	ss3
+wematt	dih4
+wemba	khc4
+wembe	sw35 khc4
+wember	kab4
+wembley	en36 da25 no25 id23 ms23 sv22 vi20
+wemelen	nl26
+wemelen van	nl12
+wemelt	nl21
+wemen	mt35
+wemfall	de12
+wemi	unm3
+wemistikosiw	crk3
+wemitigoozhi	oj4
+wemitigoozhiimowin	oj4
+wemitigoozhiimowin gichi aki	oj3
+wemitigoozhikwe	oj4
+wemitigoozhikweg	oj4
+wemitigoozhiwag	oj4
+wemlesse	enm4
+wemman	ang4
+wemmen	mt35
+wemmend	ang4
+wemming	ang4
+wemo	tya4
+wempa	pdt4
+wemper	lb3
+wempesani	ain4
+wempra	gsw4
+wemtegoshi	pot3
+wemtegoshike	pot3
+wemtegoshimwen	pot3
+wemtigoozh	otw4
+wemtigoozhii	otw4
+wemtigoozhiig	otw4
+wemtigoozhiikwe	otw4
+wemtigoozhiikweg	otw4
+wemtigoozhiimwin	otw4
+wemtigoshikiwen	pot4
+wemts	txb3
+wemtwei	prg3
+wemul	arn3
+yhlas	tk35
+zywa	pl16
+zywa mowa	pl3
+zywa skamielina	pl3
+zywa skamienialosc	pl3
+zywcem	pl28
+zywe	pl18
+zywe slobro	dsb3
+zywe srebro	pl3
+zywego	pl14
+zywej	pl13
+zywi	pl15
+zywic	pl16
+zywica	pl13
+zywica akrylowa	pl3
+zywica epoksydowa	pl3
+zywiciel	pl13
+zywidlowa loda	dsb3
+zywidlowy wobchod	dsb3
+zywienie	pl15
+zywienie przed odsadzeniem	pl3
+zywienie ryb	pl3
+zywiol	pl17
+zywiolak	pl13
+zywiolowy	pl13
+zywis	dsb3
+zywis se	dsb3
+zywjenje	dsb3
+zywnosc	pl28
+zywnosc dla dzieci	pl3
+zywnosc fast food	pl3
+zywnosc mrozona	pl3
+zywnosc pelnoziarnista	pl3
+zywnosci	pl22
+zywo	pl24
+zywoplot	pl13
+zyworodny	pl3
+zywostan	pl3
+zywot	pl23 dsb3
+zywotnosc	pl17
+zywy	pl29 dsb3 szl3
+zywy bys	dsb3
+zywy lancuch	pl3
+zywych	pl18
+zywym	pl15
+ŋʌn	tma4
+ŋʌni	did4
+ŋʌnːi	tex4
+ǂqoe	ngh4
+ɛta	ak4
+ɛtaref	gho4
+ɲo₃₅	pha4
+ατυπη	el24
+ατυχεστατος	el12
+ατυχεω	grc4
+ατυχη	el24
+ατυχημα	el46
+ατυχηματα	el30
+ατυχηματοσ	el27
+ατυχης	grc4
+ατυχια	el38
+ατυχος	el12
+ατυχοσ	el27
+ατυχως	el12
+διθυμια	grc4
+μυδι	el12
+μυδια	el25
+μυδρος	el12 grc4
+οβς	el12
+υλοποιει	el24
+υλοποιηθηκε	el24
+υλοποιηση	el41
+υλοποιησησ	el25
+υλοποιω	el12
+υλοτομος	grc4
+алза ... болор	alt4
+алзас	mk26
+алзина	ru12
+атҟәа	ab4
+вож	mhr4 kpv4 udm4
+вож кыи	udm4
+вожа	tg35
+вожак	ru31 uk26
+вожанома	tg35
+вожацка дозвола	rsk4
+вожач	rsk4
+вожашиноси	tg35
+вожд	bg37 rsk4
+вожда	bg25
+вождеи	ru25
+вожделение	ru26
+вождение	ru36
+вождения	ru26
+вождство	rsk4
+вождът	bg22
+вождь	ru40 uk38 cu4 kpv4
+вождь племени	ru12
+вождэс эн вае	udm4
+вождя	ru28 uk27
+вожжа	ru26
+вожжи	ru26
+вожиц ше на бициґли	rsk4
+вожотолэзь	udm4
+вожшиноси	tg35
+вожык	be35
+вожь	orv4
+вожња	sr12
+дӕр	os4
+ичгери	kum4
+ичгүүр	mn35
+къвал	av4 lez4
+къвалав	lez4
+къван	lez4
+къвандзин асир	lez4
+къватӏ	av4
+къвашвхӏа	abq4
+къвекі	av4
+къвекӏ	av4
+къвел	khv4
+къверкъ	av4
+къвеӏ	aqc4
+къвиiл	ddo4
+къвил	gin4
+къвуу	abq4
+къвым	abq4
+мэбля	be35
+мэбэгъон	ady4
+ошым	kpv4
+ошымшулыш	mhr4
+ошын	koi4
+сељак	sr12
+сељакиња	sr12
+сељанин	sr12
+сељанка	sr12
+сељаштво	sr12
+сноб	ru28 uk26 mk26 sr12 bg12
+снобизм	ru26
+снобизъм	bg12
+снобовски	mk26
+снов	ru29
+снова	ru54 uk26 sr12 bg12
+снова и снова	ru12
+сновать	ru26
+снове	mk12
+сновидение	ru26
+сновидіння	uk28
+сновиђење	sr12
+сногсшибающии	ru12
+снодіине	uk26
+сном	ru30 uk30
+сном праведника	ru12
+сноп	be35 bg32 mk31 ru28 sr12
+снопавязалка	be35
+снопов'язалка	uk12
+сноповръзвачка	bg12
+сноповязалка	ru12
+снопъ	cu4
+сноркелинг	ru12
+сноркелінг	uk26
+снорклинг	ru26
+снорклінг	uk12
+сноровка	ru26
+снос	ru35
+сносить	ru33
+сноска	ru26
+снотворное	ru31
+снотворныи	ru26
+сноу	bg23
+сноуборд	kk35 ky35 tg35 bg32 ru31
+сноубординг	kk35 tg35 ru26 uk26 tt4
+сноудон	ru26 uk26 mk26
+сноха	ru26 cu4
+сночӽ	itl4
+сношаться	ru26
+сношај	sr12
+сношение	ru27
+сношти	mk34
+снощи	bg47
+урн зокъял	xal4
+урн тосхлт	xal4
+урна	mk39 be35 bg31 ru28 uk26 sr12
+урнатина	mk26
+урнатини	mk25
+урнатините	mk27
+урнаштыру	tt4
+урнаштырырга	tt4
+урнашу	tt4
+урне	mk32
+урнебес	sr12
+урнебесен	mk12
+урнек	mk28 sr12
+хум	eve4 kjh4 kum4 uum4
+хум сагьат	kum4
+хума	ru26 bg12
+хумаини	tg35
+хуман	mk36 sr12
+хуманен	bg12
+хумани	mk27
+хуманизам	mk27 sr12
+хуманизъм	bg31
+хуманист	mk28 bg12
+хуманистички	mk34 sr12
+хуманитаран	sr12
+хуманитарен	mk38
+хуманитарен коридор	bg12
+хуманитаризъм	bg12
+хуманитарна	mk30 bg27
+хуманитарната	mk25
+хуманитарни	mk28 bg25
+хуманитарните	mk23
+хуманост	mk28
+хуманоста	mk24
+хумла функци	cv4
+хумор	mk44 bg43 sr12
+хумористичен	bg12
+хуморот	mk26
+хумп	mns4
+хумс	mn35
+хумсн	xal4
+хумсны будаг арилгагч	mn35
+хумсны хаич	mn35
+хумсны хутга	mn35
+хуму	evn4
+хумус	bg31 mk28 ru26 uk26 sr12
+хумусен	mk12
+хумух	huz4
+хумхаа	mn35 bua4
+цеассан	sjd4
+шаъбан барз	lbe4
+шаъбон	tg35
+шаъкъ	udi4
+шаън	tg35
+јағмур	az35
+јағыш	az35
+ҡаҡ	ba4
+ҡаҡырыу	ba4
+ҡаҡырыҡ	ba4
+өч иөз	tt4
+ի սեր աստծո	hy35
+הגז	he35
+הגזים	he36
+הגזמה	he34
+הגזע	he31
+הגזע הארי	he12
+הגזענות	he27
+הגזרה	he27
+זוויות	he26
+זווית	he41
+זווית \ זוית	he12
+זווית חדה	he12
+זווית ישרה	he12
+זווית קהה	he12
+זווית ראיה	he12
+זווית שטוחה	he12
+זוועה	he27
+ישן	he49 hbo4
+ישן נושן	he12
+למגדל	he27
+למגוון	he27
+למגורים	he30
+למגזר	he29
+למגע	he26
+למגרש	he29
+מסב	he32
+מסב כדורי	he12
+מסביב	he48
+מסביב לשעון	he12
+מסביר	he36 yi4
+מסביר זײן	yi4
+מסבירה	he31
+מסבירים	he29
+מסבך	he32
+מסבת תחפשות	he12
+נפאל	he31
+נפאלית	he26
+פﬞאגﬞה	lad4
+פﬞאמברי	lad4
+פﬞאמייה	lad4
+اګست	ps35 pst4
+ببساطه	ar37
+ببستوار	gwt4
+ببسين	ar12
+بهي	fa34 ur31
+بهيان	ku35
+بهيج	ar31
+بهيجنا	ur12
+بهيجه	ar27
+بهيم	aeb4
+بهيمه	ary4
+بهيموث	ar12
+بهينه	fa44
+بهينه‌سازي	fa26
+بهينيدن	fa12
+بهييه	ar25
+خپګان	ps35
+دگيگ	ary4
+سوعيدو	sqt4
+قاڭالتير	ug35
+قاڭشار	ug35
+قاڭقيماق	ug35
+قاڭقيپ كەتمەك	ug35
+كج	fa43 ur37
+نخب	ar26
+نخبه	fa41 ar39
+نخبهگرايي	fa12
+نخبه‌گرا	fa12
+نخبه‌گرايي	fa12
+نخبويه	ar27
+نخبگان	fa30
+ورا	fa30 ar28 arz4 acw4 ary4 ajp4
+وراء	ar51
+وراء القضبان	ar12
+وراء الكواليس	ar12
+وراءه	ar30
+وراءها	ar27
+وراثت	ur42 fa36
+وراثتي	ur22
+وراثه	ar31 aeb4
+وراثيات	ar12
+وراثہ	ur12
+وراج	fa12
+وراجي	fa12
+وراح	ar28
+وراره	ps35
+وراز	mzn4
+وراس	ar28
+وراشه	ps35
+وراك	bal4
+ورامين	fa29
+ورانكاري	ps35
+ورانہ	ur34
+وراوردن	fa12
+وراي	fa27 ar26
+ورايت	ar27
+ورايها	ar26
+ورايٹي	ur21
+ورايڻ	sd35
+يۈردەك	tt4
+يۈركۈتمەك	ug35
+يۈركۈتۈپ قاچۇرۇۋەتمەك	ug35
+يۈركۈتۈپ قويماق	ug35
+يۈركۈتۈۋەتمەك	ug35
+يۈركۈمەك	ug35
+يۈركۈپ كەتمەك	ug35
+يۈرمەك	ug35
+يۈرمەك، ماڭماق	ug35
+يۈرمەكۈچ	tt4
+يۈريكي	ug35
+يۈريكي جيغيلديماق	ug35
+يۈريكي ياغزيغا تيقيلماق	ug35
+يۈريكي يېزيليپ كەتمەك	ug35
+يۈريكي يېچيشماق	ug35
+يۈريكي پوك پوك	ug35
+يۈريكي پوك پوك بولۇش	ug35
+يۈريكي پوكۇلداپ كەتمەك	ug35
+يۈريكي پوكۇلديماق	ug35
+يۈريكي پۇكۇلديماق	ug35
+يۈريكي چوڭ	ug35
+يۈريكي چيقيپ كەتمەك	ug35
+يۈريكيدە يوتي بار	ug35
+يۈريكيم	ug35
+يۈريكيني توختاتماق	ug35
+يۈريكيني قاپتەك قيلماق	ug35
+يۈريكيني قاپتەك قيليش	ug35
+يۈريكيني قاپتەك قيليپ	ug35
+يۈريكيني يورنيغا چۈشۈرمەك	ug35
+يۈريكيني پيچاق تيلغاندەك	ug35
+يۈريكيني چوڭايتماق	ug35
+يۈرپ	ug35
+يۈرگيني	ug35
+يۈرگۈزمەك	ug35
+يۈرگۈزگۈچي كۈچ	ug35
+يۈرگۈزۈشكە بوليديغان	ug35
+يۈرۈش	ug35
+يۈرۈش بەلگيسي	ug35
+يۈرۈش تۇرۇش	ug35
+يۈرۈش تۇرۇشي گۇمانليق	ug35
+يۈرۈش تۇرۇشي گۇمانليق بولۇش	ug35
+يۈرۈش قيلماق	ug35
+يۈرۈش لينيييسي	ug35
+يۈرۈش مۇساپيسي	ug35
+يۈرۈش ياريليقي	ug35
+يۈرۈش يۆنيليشي	ug35
+يۈرۈش ۋە تيجارەت	ug35
+يۈرۈشتۇرۇش	ug35
+يۈرۈشتۈرۈش ييلمي	ug35
+يۈرۈشلۈك	ug35
+يۈرۈشلۈك شېيير	ug35
+يۈرۈشلۈك قوڭغۇراق	ug35
+يۈرۈشلۈك مۇزيكا	ug35
+يۈرۈشلۈك ياتاق بيناسي	ug35
+يۈرۈشلۈك يول ساني	ug35
+يۈرۈشلۈك يۆي	ug35
+يۈرۈشلۈك يۈسكۈنيلەر	ug35
+يۈرۈشلەشتۈرمەك	ug35
+يۈرۈشلەشتۈرۈش	ug35
+يۈرۈشلەشتۈرۈلمەك	ug35
+يۈرۈشلەشمەك	ug35
+يۈرۈشمەك	ug35
+يۈرۈشمەي قېليش	ug35
+يۈرۈشۈشچانليقي	ug35
+يۈرۈمچي	ug35
+يۈرۈمچي شەھيري	ug35
+يۈرۈمچي ناھيييسي	ug35
+يۈرۈپ كەتمەك	ug35
+يۈرەك	ug35
+يۈرەك باغري خۇن بولماق	ug35
+يۈرەك باغري داغلانماق	ug35
+يۈرەك باغري پارە پارە بولماق	ug35
+يۈرەك باغريني يېريتمەك	ug35
+يۈرەك تاري	ug35
+يۈرەك تاريني تيتريتيديغان	ug35
+يۈرەك تاريني تيتيريتيديغان	ug35
+يۈرەك تاۋۇشي	ug35
+يۈرەك توختيماق	ug35
+يۈرەك جيغيلدايديغان	ug35
+يۈرەك دالانچيسي	ug35
+يۈرەك دولقۇني	ug35
+يۈرەك ريتيمي تەرتيپسيزلينيش	ug35
+يۈرەك ساداسي	ug35
+يۈرەك سالماق	ug35
+يۈرەك سانچيقي	ug35
+يۈرەك سوقماق	ug35
+يۈرەك سوقۇشي	ug35
+يۈرەك سيرليري	ug35
+يۈرەك سيري	ug35
+يۈرەك سييريليديغان	ug35
+يۈرەك سۆزي	ug35
+يۈرەك سەدپارە بولماق	ug35
+يۈرەك غەيريي ياۋازليري	ug35
+يۈرەك قۇليقي	ug35
+يۈرەك قېتيدين	ug35
+يۈرەك قېرينچيسي	ug35
+يۈرەك قېرينچيسي توسۇقي	ug35
+يۈرەك قېني	ug35
+يۈرەك قېپي	ug35
+يۈرەك قېپي بوشلۇقي	ug35
+يۈرەك قېپي ياللۇغي	ug35
+يۈرەك كلاپانليري	ug35
+يۈرەك كېسيلي	ug35
+يۈرەك كېسيلي قوزغالماق	ug35
+يۈرەك مۇجۇپ ياغريش	ug35
+يۈرەك مۇسكۇلي	ug35
+يۈرەك مۇسكۇلي تيقيلميسي	ug35
+يۈرەك مۇسكۇلي كېسەلليكي	ug35
+يۈرەك مۇسكۇلي ياللۇغي	ug35
+يۈرەك ييچكي پەرديسي	ug35
+يۈرەك يۇچي	ug35
+يۈرەك يۇچي ھەريكيتي	ug35
+يۈرەك يۇچينيڭ سوقۇشي	ug35
+يۈرەك پارە پارە بولماق	ug35
+يۈرەك پوكۇلداش كېسيلي	ug35
+يۈرەك ھەريكيتي	ug35
+يۈرەك ۋە يۆت	ug35
+يۈرەك ۋە ھەيۋەت	ug35
+يۈرەكتيكي ييسسيقليقني تازيليماق	ug35
+يۈرەكتيكي پيكيرلەر	ug35
+يۈرەكسيز	ug35
+يۈرەكسيز قيليپ ييلگيريليمەسليك	ug35
+يۈرەكسيزليك	ug35
+يۈرەكسيزليك قيلماق	ug35
+يۈرەكسيمان بۆلجۈرگەن	ug35
+يۈرەكليك	ug35
+يۈرەكليك ھالدا	ug35
+يۈرەكليكليك	ug35
+يۈرەكني جيغيلتيديغان	ug35
+يۈرەكني يېريپ كۆرسەتمەك	ug35
+يۈرەكني يېزيديغان	ug35
+يۈرەكنيڭ چوڭقۇر يېري	ug35
+يۈرەكيالدي بولماق	ug35
+يۈرەكيالدي بولۇپ يۈرمەك	ug35
+يۈرەكيالدي قيليۋەتكەن ياپەت	ug35
+ڊڪڻ	sd35
+ګرجستان	ps35
+ګرجي	ps35
+ܒܟܝܐ	aii4
+ܒܟܝܪܐ	aii4
+ܒܟܝܪܐܝܬ	aii4
+ܒܟܝܪܝܐ	aii4 syc4
+ܩܪܡܝܕܐ	aii4
+ܩܪܡܝܙܝܐ	aii4
+އޮސްޓަރުލިޔާ	dv4
+އޮސްޓުރިއާ	dv4
+އޮސްޓްރިއާ	dv4
+ތަނބި ކަށިގަނޑު	dv4
+ތަނބުރު	dv4
+ތަން	dv4
+ތަންބޫރަ	dv4
+कोश	hi36 mr35 sd35 sa4
+कोशकर्म	hi12
+कोशकार	hi12
+कोशर	hi12
+कोशविज्ञान	hi12
+कोशसत्र	hi12
+कोशाधु	mr35 ne35 hi12
+कोशिका	hi36
+कोशिका केंद्रक	hi12
+कोशिका चक्र	hi12
+कोशिका झिल्लियाँ	hi12
+कोशिका द्रव्य	hi12
+कोशिका भक्षण	hi12
+कोशिका माघ्यमिक प्रतिरक्षा	hi12
+कोशिका मित्ती	hi12
+कोशिका विज्ञान	hi12
+कोशिका संर्वधन	hi12
+कोशिकाएँ	hi24
+कोशिकाएं	hi24
+कोशिकाओं	hi31
+कोशिकाविज्ञान	hi12
+कोशिश	hi54 ne35
+कोशिश करना	hi12
+कोशिशें	hi27
+कोशिशों	hi27
+कोशीस	mr35
+दमदार	hi39
+बया	hi20
+बयाँ	hi25
+बयां	hi29
+बयान	hi51
+बयान करना	hi12
+बयानबाजी	hi29
+बयानब्बे	ne35
+बयानों	hi27
+बयाबान	hi12
+बयार	hi23
+बयालीस	ne35 hi12
+बयासी	ne35 hi12
+भङ्ग	sa4
+मूइ	gom4 kok4
+शाह	hi52 ne35
+शाह आलम	mr35 hi12
+शाहकार	hi12
+शाहगंज	hi22
+शाहजहाँ	hi24
+शाहजहां	hi24
+शाहजहांपुर	hi26
+शाहजीरा	hi12
+शाहदरा	hi22
+शाहनवाज	hi23
+शाहनामा	mr35 hi12
+शाहपारा	hi12
+शाहपुर	hi25
+शाहपुरा	hi22
+शाहबलूत	hi12
+शाहराह	hi12
+शाहरुख	hi32
+शाहरुख़	hi28
+शाहरूख	hi22
+शाहाबाद	hi21
+शाहिद	hi29
+शाही	hi32
+शाही परिवार	hi12
+शाहीन	hi35
+शाहीर	mr35
+सुसंगत	hi30
+सुसंस्कृत	hi22 sa4
+सुसज्जित	hi27 sa4
+सुसमाचार	hi32
+सुसर	mr35
+सुसाइड	hi30
+सुसाङ्ख्य	ne35
+सुसी	ne35
+सुसु	mr35
+सुसु करणे	mr35
+सुसेगाद	kok4
+सुसेल्नु	ne35
+सुस्कारा	mr35
+सुस्कारा टाकणे	mr35
+सुस्त	hi36 ne35
+सुस्ती	mr35 hi31
+सुस्पष्ट	hi12
+सुस्वागतम्	sa4
+सुस्वादन	hi12
+सुस्वादु	hi12 sa4
+सुस्सा	hi12
+हत	sa4
+আট	bn50 as4 bpy4
+ইগা	bn12
+এই বছর	bn12
+এই মাস	bn12
+এই সপ্তাহ	bn12
+ঐকমত্য	bn32
+চোথা	bn12
+দমা	as4
+দমাতে	bn23
+ধনগুলৈ	as4
+ধেমালি	as4
+ਅਜ਼ਦਹਾ	pa35
+ਅਜ਼ਰਬਾਈਜਾਨ	pa35
+ਅਜ਼ਾਦ	pa35
+ਅਜ਼ਾਦ ਕਰਨਾ	pa35
+ਅਜ਼ਾਦੀ	pa35
+ਅਜ਼ਾਨ	pa35
+ਅਜ਼ੋਵ ਸਮੁੰਦਰ	pa35
+ਬਿਸਕੁਟ	pa35
+ਬਿਸਕੇ ਦੀ ਖਾੜੀ	pa35
+ਬਿਸਤਰਾ	pa35 pap4
+ਬਿਸ਼ਕੇਕ	pa35
+ਮੱਘਰ	pa35
+ગિરદી	gu35
+ગિરફતારી	gu35
+ગિરૉ	kfr4
+બેવડો	gu35
+બેવા	gu35
+રમજાન	gu35
+રમજાન ઈદ	gu35
+ଅବଶ୍ୟ	or4
+ଖାଇବା	or4
+ଶିଖାଇବା	or4
+ଶିଖିବା	or4
+ହତିଆର	or4
+ஓசோன்	ta37
+தோளில்	ta35
+தோள்	ta44
+தோள்களில்	ta27
+தோள்கள்	ta27
+தோள்பட்டை	ta36
+லுக்	ta35
+ఆది	te35
+ఆదికాండము	te35
+ఆదివారం	te35
+నప్పు	te35
+రామ	te35
+రామ ములక్కాయ	te35
+రామచిలక	te35
+రామాయణము	te35
+రాముడు	te35
+ಜನವರಿ	kn35
+ಜನವರೀ	kn35
+ದಿಕ್ಕು	kn35
+ದಿಕ್ಸೂಚಿ	kn35
+ജന്തു	ml35
+ജന്തുശാസ്ത്രം	ml35
+ജന്മ ദിനാശംസകള	ml35
+ജന്മദിനം	ml35
+ജന്മദിനാശംസകള്	ml35
+ജന്മദിനാശംസകൾ	ml35
+ജന്മദേശം	ml35
+ജന്മവാസന	ml35
+ജന്മസ്ഥലം	ml35
+ബംഗാളി	ml35
+ബംഗാൾ	ml35
+ബംഗാൾ ഉൾക്കടൽ	ml35
+ബംഗ്ലാദേശ്	ml35
+ബംഗ്ലാവ്	ml35
+വാവ	ml35
+വാവ്	ml35
+යෝර්ක්	si35
+යෝර්ක්ශිර්	si35
+จ้าง	th35
+จ้างแรงงาน	th35
+ชอบ	th35
+ชอบก้าวก่าย	th35
+ชอบด้วยกฎหมาย	th35
+ชอบธรรม	th35
+ชอบยุ่ง	th35
+ฮิวมัส	th35
+โคลชิซิน	th35
+โคลน	th35
+โคลนถล่ม	th35
+โคลนนิ่ง	th35
+โคลอมเบีย	th35
+โคลอสเซียม	th35
+โคลอี	th35
+โคลัมเบีย	th35
+โคลัมโบ	th35
+โคลิเซียม	th35
+โคลีน	th35
+โคลีนเอสเทอเรส	th35
+โคลเวอร์	th35
+โคล่า	th35
+ຂ່າ	lo35
+ຂ່າຍ	lo35
+ຂ່າວ	lo35
+ຂ່າວປະເສີດ	lo35
+ຂ່າວລື	lo35
+ຂ່າວສານ	lo35
+ຊມ	lo35
+ལག	bo35
+ས་རུད	bo35
+ས་རྒྱུས་རིག་པ	bo35
+ས་རྟགས	bo35
+ငြာ	my35
+တကီ	ksw4
+ၼဝ်ႈ	shn4
+ინიექცია	ka35
+ინიციატივა	ka35
+ინიციატორი	ka35
+ქისა	ka35
+ქისლევი	ka35
+ᄎᆞ츰ᄎᆞ츰	jje4
+ማሌ	am35 tig4
+ዎሮ	tig4
+ድሪ	am35
+ᜉᜈᜄ᜔ᜉᜃᜋᜆᜌ᜔	ilo4
+ខន្តី	km35
+ទុប្បញ្ញា	km35
+រឹង	km35
+ᠬᠥᠲᠦᠯᠦᠭᠴᠢ	mn35
+ᤆᤫᤠ᤹ᤸ	lif4
+ᱥᱤᱢ	sat4
+ᱥᱤᱢᱲᱤ	sat4
+ⲁⲣⲏⲥ	cop4
+ⲁⲣⲏⲩ	cop4
+ⲓⲏⲥ	cop4
+ⲓⲏⲥⲟⲩⲥ	cop4
+ⲓⲏⲥⲟⲩⲥⲓ	onw4
+ⵊⵊⴱⵍ	tzm4
+ⵔⵉⵢⵓⵏⵢⵓⵏ	zgh4 shi4
+さいえん	ja12
+さった	ja12
+どち	ja12
+ないと駄目だ	ja12
+へへへ	ja12
+ほうはい	ja12
+むん	ams4
+クィア	ja26
+クラサオ	ja12
+サイズ	ja48
+テレピン油	ja12
+ハット	ja37
+ハットトリック	ja27
+フン	ja37
+フンチ・ヌプリ	ain4
+マズルカ	ja26
+ラッタ	ja26
+㢸	yue35
+㲵	yue35
+䂲	yue35
+上杭	yue35
+乳酪	yue35 ja12
+代える	ja26
+以北	ja27
+候補	ja47 yue35
+全部	ja53
+兵器	ja46 yue35
+前置	ja12
+勇壮	ja12
+印刷	ja43
+呆れる	ja32
+咣	yue35
+哥斯大黎加	lzh4
+堂妹	yue35
+塞爾維亞	yue35 wuu35
+墠	yue35 hak35
+多市	yue35
+子守	ja36
+官話	yue35 wuu35 hak35 ja26 ryu4
+容疑	ja46
+岝	yue35
+当てそこなう	ja12
+悚	yue35 hak35
+打清秋	yue35
+日本学	ja12
+日産	ja40
+曰く	ja39
+最近	ja54 yue35
+有機体	ja12
+梔	yue35 ja26
+檐墘頭	cdo4
+汝南	yue35
+洞簫	ja12
+海洋性貧血	yue35
+炎	ja46 yue35 hak35 ko12 vi12 ojp4
+璋	yue35 hak35 ja26 ko12
+生産関係	ja12
+癲人	wuu35
+直近	ja36
+着想	ja30
+碈	yue35
+綱引き	ja29
+美馬	ja28
+聴取	ja38
+苧痲	ja12
+行田	ja28
+衝撃	ja46
+課税	ja38
+豹	yue35 hak35 ja32 ko12 vi12
+通信	ja49 yue35
+遶	yue35 hak35 ja12 ko12 vi12
+選定	ja40
+雙翼機	yue35
+顰	yue35 hak35 ja12 ko12
+鱭	yue35 hak35 ja12
+麻栗坡	yue35
+ꀋꃋꌺ	ii4
+ꁯꄸꐒꑆ	ii4
+ꐪꎹ	ii4
+ꦕꦸꦥꦸ	jv4
+ꦫꦺꦃ	jv4
+ꪁꪾ	blt4
+ꭰꮙꮅꮟ	chr4
+ꭴꮏꮹ	chr4
+ꭷꮔꭶꮈ	chr4
+ꭹꭶ	chr4
+가늘다	ko12
+가출하다	ko12
+개렵다	ko12
+경석	ko12
+난공불락	ko12
+딤섬	ko12
+로부인	ko12
+리니지	ko22
+매카서	ko12
+명칭	ko43
+몸으로 말해요	ko12
+박물관	ko46
+반송파	ko12
+버립니다	ko24
+부러웠	ko22
+브뤼헤	ko12
+상대성이론	ko12
+상의	ko40
+석방	ko39
+성매매	ko39
+셜록 홈즈	ko12
+술어학	ko12
+스펙터클	ko12
+알렉산더	ko39
+알렉산드로스 대왕	ko12
+알렉산드리아	ko35
+어서	ko59
+열여섯	ko12
+의과대학	ko12
+자고	ko12
+직공	ko12
+착실히	ko12
+청주	ko46
+포르핀	ko12
+𐁁𐀼	gmy4
+𐔴𐔲𐔼𐕢𐕜𐕒𐕚	xag4
+𐤄𐤍	phn4
+𐰙	otk4
+𐰴𐰆𐰢𐰆𐰺𐰽𐰍𐰀	otk4 oui4
+𑜁𑜩	aho4
+𒀊	akk4 xhu4 sux4
+𒄑𒄒	sux4
+𗏋	txg4
+𗿂	txg4
+𫛘	ja12

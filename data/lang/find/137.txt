@@ -1,0 +1,969 @@
+'yba	tpw4
+'ybaguasu	tpw3
+'ybarema	tpw4
+'ybaremusu	tpw4
+'ybotyra	tpw4
+azha	nv3
+azha'aad	nv3
+azha...ndi	nv3
+azhal	vec4
+azhar	ms36 id30 en28
+azhari	ms28
+azhe	oj3
+azhe'e	nv3
+azhe'e beehaniih	nv3
+azhe'e yazhi	nv3
+azheboyaanaak	oj4
+azhee'	nv3
+azhegiiwe	oj4
+azhi	nv3
+azhi'	nv3
+azhi'ts'in	nv3
+azhigwa	oj4
+azhiih	nv3
+azhiin	nv4
+azhish	nv4
+azhool	nv4
+aメロ	ja12
+boːl	sjg4
+boːlʤoχ	sah4
+boːn³	ukk4
+boːŋ	pms4
+boːɖ	brh4
+boːɽ	brh4
+fjuard	frr4
+fjuka	is13
+fjumrear	da3
+fjun	sv26
+fjund	stq4
+fjundskup	stq4
+fjur	mt35
+fjura	mt35
+fjuri	mt35
+fjus	fo3
+fjuur	frr4 stq4
+fjuurenboom	stq4
+fjuurfljooge	stq4
+fjuurhuk	frr4
+fjuurtain	frr4
+fjuwil	mt35
+gꜣbt	egy4
+h'a	mrc4
+hmt	egy3
+hmt ntr	egy3
+hmtnw	egy3
+hmtw	egy3
+icəri	az35
+icəridən	az35
+kɤ₃₂	bfs4
+kɤ₃₃	bfc4
+maɲ	mns4 onw4
+mefa	yo22
+mefait	fr15
+mefaithe	nrf3
+mefaits	fr11
+mefenaamihappo	fi12
+mefer	ku35
+mefhum	ku22 tr12
+mefi ae	bsa4
+mefiance	fr24
+mefiant	fr19
+mefie	fr13
+mefient	ro12
+mefier	fr14
+mefiez	fr9
+mefistofelico	it26
+mefito	eo35
+mefkure	tr3
+mefoot	lnd4
+mefrou	fy4
+mefshte	sq22
+meftun	crh3
+mefurwe	arn3
+mefusen	cy35
+nhꜣhꜣ	egy4
+ohe	et35 eu35 la35 nia4 guw3
+ohean sartu	eu35
+ohebnost	cs26
+ohebny	cs14
+ohederlig	sv30
+ohederligt	sv23
+ohefdbundnar	is11
+ohefladur	is3
+oheim	de26
+oheimill	is3
+oheimilt	is15
+oheisilmio	fi3
+oheislaite	fi26
+oheismerkitys	fi12
+oheistaa	fi12
+oheistarvike	fi12
+oheistuote	fi26
+oheisvahinko	fi12
+ohejdad	sv26
+oheketanga	mi3
+ohelemamehele	unm3
+ohelemi	unm3
+ohella	fi48
+ohemja	is3
+ohemju	is11
+ohen	sk31 cs30
+ohen na strese	cs3
+ohenhsa	moh3
+ohenne	fi12
+ohennin	fi12
+ohentaa	fi26
+ohentaminen	fi12
+ohente	moh3
+ohentuminen	fi26
+oheppni	is3
+oher	hrx4
+ohera joan	eu35
+oherag	nwy4
+oheratu	eu35
+ohere	mi4
+oherwydd	cy35 kw4
+ohessa	fi34
+ohestalyonti	fi3
+pyp	af35 ram3
+pyp chyp hlyr	ii4
+pyp ndip	ii4
+pype	gn4
+pyped	cy35
+pypke	lt3
+pyplyn	af35
+pypyrs	ltg4
+pypytenongara	gn3
+qoɕl du	mjt4
+s ka a u13	egy3
+s krizkem	cs3
+snc'l'e	fla3
+sncf	fr33 en25
+snclep	fla3
+srɔ	ee4
+srɔnyɔnu	ee4
+srɔŋutsu	ee4
+srɔɖeɖe	ee4
+tsʕa	rif4
+vs klein omliggende eilande	af35
+wta	cs30 en29 ro28 uk27 ru26 lv26 sk25 da25 fr24 nl23
+wtahwe	unm4
+wtajemniczac	pl13
+wtajemniczony	pl27
+wtajemniczyc	pl13
+wtapiac	pl13
+wtargniecie	pl13
+xn:n s28	egy3
+z:s:n m9	egy3
+z:s:s t y8	egy3
+z:sa a f5 y1	egy3
+zao	sr37 hr37 bs37 sw35
+zaobchadzanie	sk23
+zaobchadzat	sk25
+zaobera	sk23
+zaoberaju	sk17
+zaoberajuca	sk14
+zaoberajucich	sk12
+zaoberal	sk28
+zaoberala	sk26
+zaoberali	sk28
+zaoberat	sk18
+zaobljen	sr12 hr12 bs12 sl12
+zaobljuba	sl12
+zaobljube	sl27
+zaobljubiti se	sl12
+zaobserwowac	pl25
+zaobserwowal	pl12
+zaobstarat	sk13
+zaobycz	szl3
+zaoceaniczny	pl12
+zaod	li4
+zaof	wim4 wym4
+zaoferowac	pl27
+zaoferowac sie	pl3
+zaoferowal	pl13
+zaoferowania	pl30
+zaognic sie	pl3
+zaoha	mjg4
+zaohang	mjg4
+zaohuan	mjg4
+zaoj	wym4
+zaoka	sr3 hr3 bs3
+zaokraglac	pl13
+zaokraglanie	pl13
+zaokraglic	pl13
+zaokraglony	pl15
+zaokrouhleni	cs13
+zaokrouhlit	cs26
+zaokrozanje	sl3
+zaokroziti	sl3
+zaokruziti	sr3 hr3 bs3
+zaola	lld3
+zaolc	wym3
+zaond	wym4
+zaopatrywac	pl13
+zaopatrzenia	pl27
+zaopatrzenie	pl36
+zaopatrzenie w wode	pl3
+zaopatrzeniowiec	pl26
+zaopatrzyc	pl20
+zaopiekowac sie	pl3
+zaoponowac	pl3
+zaoralek	cs13
+zaordynowac	pl3
+zaosijati	sr3 hr3 bs3
+zaostajati	hr12 bs12
+zaostal	sl27
+zaostanka	sl27
+zaostat	sk3
+zaostati	sr12 hr12 bs12
+zaostava	cs12
+zaostavat	cs13
+zaostrzac	pl13
+zaostrzyc	pl13
+zaoszczedzic	pl24
+zaoterdig	li4
+zaova	sr12 hr12 bs12
+zaovac	sr12 hr12 bs12
+zaowocowac	pl13
+zaowocowalo	pl12
+zaozhuang	de12
+zao₅	hmd4
+ŋɤ₄₂ ti₄₂	bfc4
+ɓotˈo	nmu4
+ʉracʉ	cub4
+ʉrangʉ	sxr4
+εβλεπα	el33
+εβλεπαν	el28
+εβλεπε	el32
+εβλεπεσ	el26
+θoʔ	kvq4
+τασ	el31
+τασακι	el32
+τασεισ	el35
+τασεων	el25
+ταση	el45
+τασησ	el29
+τασις	grc4
+τασκενδη	el12
+τασμανια	el12
+τασο	el26
+τασοσ	el33
+τασου	el27
+τασσεται	el25
+τασσω	grc4
+ταστιερα	el12
+ταστο	el12
+χzum	lil4
+даҕааһын аат	sah4
+екинши дүнья жүзлик урыс	kaa4
+екип	bg48
+екипа	mk48 bg37 sr12
+екипаж	bg40 mk38
+екипажа	bg32
+екипажот	mk30
+екипажът	bg27
+екипата	mk37
+екипи	mk35 bg32
+екипиране	bg12
+екипировка	bg38
+екипировката	bg23
+екипите	mk32 bg27
+екипът	bg32
+ноя	ky35
+нояб	koi4
+ноябр	uz35 tg35 kpv4
+ноябре	ru36
+ноябри	gag4
+ноябры	os4
+ноябрь	ru42 kk35 ky35 tk35 abq4 ady4 av4 ba4 bua4 ce4 cv4 crh4 dar4 mhr4
+ноябрьков	mdf4
+ноября	ru43
+ноябьр	sjd4
+ноян	tyv4
+сфэра	be35
+сфэра уплыву	be35
+сьвет	be35
+сьветабудова	be35
+сьветапогляд	be35
+сьветлавы год	be35
+сьвядомасьць	be35
+сьвятар	be35
+сьвятло	be35
+сьвятляк	be35
+сьвяты вінцэнт і грэнадзіны	be35
+сьвяшчэннаслужыцель	be35
+сьвяшчэньнiк	be35
+сьвіньня	be35
+сьвініна	be35
+сьвіст	be35
+сьвісток	be35
+сѫщьство	cu4
+тәҙрә	ba4
+тәҙрә төбө	ba4
+уцӏынын	ady4
+уцӏэлэн	ady4
+хъыбыллӕ	os4
+хъыджэбз	kbd4
+хъызмэт	ady4
+хъыкӏы	ady4
+хъыппи	os4
+хъырбыдз	ady4
+хъырцеи	kbd4
+хъырцые	ady4
+хъырцэ	ady4
+хъырым	os4
+хъырымы ӕрдӕгсакъадах	os4
+хъытыдж	ady4
+хъытыу	ady4
+хъышв	abq4
+цѣлитель	cu4
+цѣлити	cu4
+цѣловати	orv4
+цѣломѫдрьѥ	cu4
+цѣлъ	cu4
+цѣльба	cu4
+цѣлѣти	cu4
+цѣлꙑ	cu4
+шпон	ru26
+шпонджия	rsk4
+шпонка	be35 ru26 uk26
+шпора	ky35 be35 ru26 uk26 bg12
+шпоргет	rsk4
+шпорет	mk33 sr12
+шпорт	sr12 rue4 rsk4
+шпорцевая лягушка	ru12
+эза	mdf4
+эзал	khv4
+эзар	ce4 inh4
+эзар а	ce4
+юрі	uk31
+юріи	uk42
+юріиович	uk27
+юрію	uk27
+юрія	uk37
+юрієм	uk28
+јак	mk41 sr12
+јака	mk40 alt4
+јака интеракција	sr12
+јака киша	sr12
+јака нуклеарна интеракција	sr12
+јаказынча	alt4
+јакарулу самара	alt4
+јаки	mk29
+јакна	mk40 sr12
+јакната	mk27
+јакне	mk26
+јакнење	mk23
+јако	mk31 sr12
+јакоб	mk24
+јаков	mk39 sr12
+јакост	sr12
+јакутск	mk26 sr12
+јакутски	mk26
+јакутски, саха	sr12
+јакшы	alt4
+јакшы јыт	alt4
+јакшылык	alt4
+ҡаш	ba4
+ҡашығаяҡ	ba4
+ҡашыҡ	ba4
+ҡашҡалаҡ	ba4
+үхсэн	mn35
+һап	ba4
+әждаркан	ba4
+әждаһа	az35
+դաջել	hy35
+դաջում	hy35
+դաջվածք	hy35
+եպիկուրոս	xcl4
+եպիսկոպոս	hy35 xcl4
+թոք	hy35 xcl4
+թոքաբորբ	hy35
+թոքախտ	hy35
+թոքերի բորբոքում	hy35
+թոքի քաղցկեղ	hy35
+թրթնջուկ	hy35
+թրթուր	hy35 xcl4
+թրթռուն	hy35
+ձեթ	hy35
+վաղ	hy35 xcl4
+վաղ թե ուշ	hy35
+վաղամեռուկ	xcl4
+վաղանցիկ	hy35
+վաղեմի	hy35
+վաղէս	hy35
+վաղը	hy35
+վաղը չէ մյուս օրը	hy35
+վաղիւ	xcl4
+վաղնջա	hy35
+վաղուց	hy35
+վաղվաղկոտ	xcl4
+վաղր	xcl4
+היץ׳	huy4
+זלפה	he28
+יבחר	he29
+יבחרו	he26
+שסתום	he34
+שסתום בטיחות	he12
+תדמור	he26
+תדמית	he39
+امس	ar50 bsk4 shu4 acw4 aeb4
+امس الاول	ar12
+امسا	ps35
+امساك	ar32
+امسال	fa50 mzn4
+امستردام	ar40 fa37 az35 ps35 arz4 ota4
+امسك	ar38 fa12 ur12
+امسكت	ar26
+امسيه	ar28
+امسټرډام	ps35
+بدقسمت	ur26
+بدقسمتي	ur34
+بدقسمتي سے	ur12
+بدقه	ar34
+بدقيافه	fa12
+بطاريات	ar26
+بطاريه	ar40 arz4 ota4
+بطاط	afb4
+بطاطا	ar32 ary4 apc4 ajp4
+بطاطا حلوه	ar12 ary4
+بطاطا قصبيه	ary4
+بطاطا مقليه	ar12 ary4 apc4
+بطاطس	ar35 arz4 acw4
+بطاطس مقلي	acw4
+بطاطس مقليه	ar12
+بطاطس منفوخه	ar12
+بطاطسايه	arz4
+بطاطه	ar26 arz4
+بطاقات	ar34
+بطاقه	ar47 acw4 acm4
+بطاقه sim	ar12
+بطاقه استذكار	ar12
+بطاقه المغادره	ar12
+بطاقه ايتمان	ar12
+بطاقه تحقيق الشخصيه	ar12
+بطاقه تسليف	ar12
+بطاقه تعريف	ar12
+بطاقه تعليميه	ar12
+بطاقه حصانه	ar12
+بطاقه سعر	ar12
+بطاقه شخصيه	ar12
+بطاقه صعود	ar12
+بطاقه صعود الطايره	ar12
+بطاقه صفراء	ar12
+بطاقه عمل	ar12
+بطاقه عيد الميلاد	ar12
+بطاقه مدين	ar12
+بطاقه موسسه	ar12
+بطاقه هويه	ar12
+بطاله	ar34
+بطانه	ar36 ary4 ota4
+بطانه الرحم	ar12
+بطانيه	ar30 arz4 acw4 ary4 ota4 ajp4
+بطاين	ar12
+تێر	ckb4
+حاشا	fa31 ar27 ur12
+حاشا و كلا	fa12
+حاشده	ar26
+حاشيه	fa39 ar34
+حاشيه زينتي	fa12
+حاشيه‌اي	fa24
+حاشيه‌هاي	fa24
+حاشيہ	ur30
+حاشيے	ur24
+سذرك	xqa4
+لۆكه‌	ckb4
+لۆكە	ckb4
+لێبوردن	ckb4
+مسٹ	brh4
+مسٹر	ur34
+مسٹرڈ گيس	pnb4
+ميګابايټ	ps35
+هنقاريا	acw4
+ٹكر	ur42
+ٹكرا	ur31
+ٹكراتا	ur20
+ٹكراتي	ur22
+ٹكراتے	ur21
+ٹكرانے	ur27
+ٹكراو	ur27
+ٹكراوݨ	pa35
+ٹكرايا	ur23
+ٹكرايے	ur23
+ٹكرو	plk4
+ٹكرے	ur22
+ژس	ks4
+ܐܫܒܥ	amw4
+ܓܒ	tru4
+ܓܘܠܒܐ	syc4
+ܓܘܠܕܢܐ	aii4
+ܓܘܠܙܢܐ	aii4
+ܓܘܠܝܬ	aii4
+ܓܘܠܥܝܐ	aii4
+ܓܘܠܦܐ	aii4 syc4
+ܓܘܠܬܐ	syc4
+ܙܡܝܡܐ	syc4
+ܙܡܝܢܐ	aii4
+ܙܡܝܪܬܐ	arc4 syc4
+ܙܡܝܬܐ	syc4
+आबुत्त	sa4
+डॅनवर	brx4
+डॅन्यूब	mr35
+बाल	hi52 mr35
+बाल बाल	hi12
+बाल रतिचित्रण	hi12
+बाल विवाह	hi12
+बाल श्रम	hi12
+बाल श्रमिक	hi12
+बालअवस्था	hi12
+बालक	hi47 sa4
+बालकः	sa4
+बालकथा	ne35
+बालकनी	hi21
+बालकान्स	hi12
+बालकृष्ण	hi27
+बालकेलि	sa4
+बालकों	hi27
+बालक्रीडा	sa4
+बालछड़	hi12
+बालज़बूब	hi12
+बालटिक सागर	hi12
+बालदी	mr35
+बालन	hi26
+बालपण	mr35
+बालपन	hi12
+बालप्रणय	sa4
+बालब्रह्मचारी	hi12
+बालरोगशास्त्र	ne35
+बालव	xsr4
+बालवाड़ी	hi12
+बालश्रम	ne35
+बाला	hi31 sa4
+बालाघाट	hi25
+बालाजी	hi28
+बालालय्का	hi12
+बालिका	hi43 sa4
+बालिकाओं	hi25
+बालिग	hi22
+बालिग़	hi12
+बालिश	hi12 sa4
+बालिश्त	hi12
+बाली	hi40 mr35 bho4
+बालीवुड	hi23
+बालुकूट	hi12
+बालुवा	ne35
+बालू	hi38 bho4 bh4
+बालू का तूफ़ान	hi12
+बालू घड़ी	hi12
+बाले	hi25
+बालेंस्या	mr35
+बालो	hi26
+बालो त्वचा का काला रंग वर्णक	hi12
+बालों	hi35
+बालोतरा	hi20
+बाल्कन	mr35 hi12 new4
+बाल्टिक समुद्र	mr35
+बाल्टिक सागर	ne35 hi12
+बाल्टी	hi36
+बाल्ड ईगल	hi12
+बाल्म	hi12
+बाल्य	mr35 sa4
+बाल्य ग्रन्थि	hi12
+बाल्यकाल	hi25
+महौत	hi12
+महौषध	hi12
+महौषधि	hi12
+लेयते	hi12
+लेयर	hi26
+ইঞ্চি	bn45 as4
+ইঞ্চির	bn28
+ইঞ্জিন	bn46 as4
+ইঞ্জিনিয়ার	bn34
+ইঞ্জিনিয়ারদের	bn23
+ইঞ্জিনিয়ারিং	bn35
+ইঞ্জিনিয়ার্স	bn28
+ইঞ্জিনীয়াৰ	as4
+ইঞ্জিনে	bn26
+ইঞ্জিনের	bn30
+ইঞ্জিল	bn27
+ইঞ্জীল	bn26
+ইঞ্জেকশন	bn23
+ওরে	bn36
+ওরেঞ্জ কাউন্টি	bpy4
+ওসব	bn32
+ছকে	bn24
+জাঁ	bn25
+জাঁইফল	as4
+জাঁকড়	bn12
+জাঁতা	bn26
+জাঁপ	as4
+জাঁপ মাৰা	as4
+পতঙ্গ	bn32
+পোক	as4
+পোকা	bn41
+পোকামাকড়	bn26
+পোকামাকড়ের	bn23
+পোকার	bn28
+পোকৰ	as4
+ভরা	bn48
+ভরাট	bn27
+ভরার	bn23
+ভেৰা	as4
+ভেৰা ছাগলী	as4
+ভেৰাৰখীয়া	as4
+ਅਣੋਖਾ	pa35
+ਅਫਰੀਕਾ	pa35
+ਐਬਟਸਫੋਰਡ	pa35
+આથડવું	gu35
+કોથમીર	gu35
+શાને	gu35
+સુધારવું	gu35
+સુધી	gu35
+କତୁରୀ	or4
+இடப்	ta26
+இடப்பெயர் ஆய்வு	ta12
+இடப்பெயர்ச்சி	ta32
+எற்பாடு	ta12
+டோஃபூ	ta12
+అతను	te35
+ఈర్ష్య	te35
+ఈర్ష్యపడు	te35
+ఉపదేశము	te35
+ఐక్యరాజ్య సమితి	te35
+ఐక్యరాజ్యసమితి	te35
+గిటారు	te35
+గిట్ట	te35
+గిట్టు	te35
+నుదురు	te35
+ಮಣಿ	kn35
+ಮಣಿಕಟ್ಟು	kn35
+ಮಣಿಪುರ	kn35
+ಮಣಿಶಿಲೆ	kn35
+ರಮಣೀಯ	kn35
+ജിദ്ദ	ml35
+സൂജി	tcy4
+ඇදුම	si35
+ඇදුරු	si35
+දහහත	si35
+දහහතර	si35
+จัสติน	th35
+ญัก	lwl4
+ทุทรรศนนิยม	th35
+ปฏิกิริยา	th35
+ปฏิกิริยาการเกิดพอลิเมอร์	th35
+ปฏิกิริยาทางเคมี	th35
+ปฏิกิริยานิวเคลียร์	th35
+ปฏิกิริยาฟอสโฟรีเลชั่น	th35
+ปฏิกิริยารีดอกซ์	th35
+ปฏิกิริยารีดักชัน	th35
+ปฏิกิริยาลูกโซ่พอลิเมอเรส	th35
+ปฏิกิริยาเคมี	th35
+ปฏิจจสมุปบาท	th35
+ปฏิชีวนะ	th35
+ปฏิญาณ	th35
+ปฏิทรรศน์	th35
+ปฏิทิน	th35
+ปฏิทินจันทรคติ	th35
+ปฏิทินสุริยคติ	th35
+ปฏิทินเกรโกเรียน	th35
+ปฏิบัติกับ	th35
+ปฏิบัติการ	th35
+ปฏิบัติตาม	th35
+ปฏิพจน์	th35
+ปฏิมากรรม	th35
+ปฏิยานุพันธ์	th35
+ปฏิรูป	th35
+ปฏิวัติ	th35
+ปฏิสสาร	th35
+ปฏิสัมพันธ์	th35
+ปฏิเสธ	th35
+เจียงซู	th35
+เจียม	th35
+เจียมตัว	th35
+เจียมใจ	th35
+เจียว	th35
+เจี่ยจื่อ	th35
+เจี่ยอิ๋น	th35
+เจี่ยเฉิน	th35
+เจี่ยเซิน	th35
+แมลง	th35
+แมลงชีปะขาว	th35
+แมลงที่เป็นประโยชน์	th35
+แมลงปอ	th35
+แมลงปีกแข็ง	th35
+แมลงวัน	th35
+แมลงวันบ้าน	th35
+แมลงสาบ	th35
+แมลงหวี่	th35
+แมลงเต่าทอง	th35
+ຍັນ	lo35
+མེད	bo35
+མེད་པ	bo35
+སྦོ	bo35
+སྦོམ	dz4
+སྦོས	bo35
+စွန့်	my35
+စွန့်စား	my35
+စွန့်စားခြင်း	my35
+စွန့်ဦးတီထွင်သူ	my35
+စွန်	my35
+စွန်ကုပ်	my35
+စွန်ပလွံ	my35
+စွန်သဲ	my35
+စွန်း	my35
+ပီတိ	my35
+ဖတ်	my35
+ဖတ်စာ	my35
+ဖတ်တီး	my35
+ဖတ်သူ	my35
+აჟალლი	lzz4
+მილაკი	ka35
+მილანი	ka35
+მილდიუ	ka35
+მილები	ka35
+მილევა	ka35
+მილი	ka35
+მილიარდერი	ka35
+მილიარდი	ka35
+მილიგრამი	ka35
+მილიმეტრი	ka35
+მილიონერი	ka35
+მილიონი	ka35
+მილისეკუნდი	ka35
+მილიტარიზაცია	ka35
+მილიტარიზმი	ka35
+მილიტარისტი	ka35
+მილიცია	ka35
+მილკბილა	ka35
+მილოცვა	ka35
+მილსადენი	ka35
+ომკულანამს	lzz4
+რჯული	ka35
+შეუბერავს	ka35
+შეუბრალებელი	ka35
+შეუბრალებლობა	ka35
+შეუბღალავი	ka35
+შეუგნებლად	ka35
+შეუდავებელი	ka35
+შეუდარებელი	ka35
+შეუდრეკელი	ka35
+შეუერთდება	ka35
+შეუვალი	ka35
+შეუზღუდავი	ka35
+შეუთავსებელი	ka35
+შეუიარაღებელი თვალი	ka35
+შეუმჩნევლად	ka35
+შეუპოვარი	ka35
+შეუპოვრად	ka35
+შეუპოვრობა	ka35
+შეურაცხადი	ka35
+შეურაცხყოფა	ka35
+შეუსაბამო	ka35
+შეუსაბამობა	ka35
+შეუსწავლელი	ka35
+შეუფასებელი	ka35
+შეუფასებლობა	ka35
+შეუფერებელი	ka35
+შეუქცევადი	ka35
+შეუღლდება	ka35
+შეუძლებელი	ka35
+შეუძლებლობა	ka35
+შეუძლია	ka35
+შეუწუხებელი	ka35
+შეუწყვეტელი	ka35
+შეუწყნარებელი	ka35
+ხორაგი	ka35
+ხორბალი	ka35
+ხორბლეული	ka35
+ხორბლის	ka35
+ხორდადი	ka35
+ხორვატი	ka35
+ხორვატია	ka35
+ხორვატიის რესპუბლიკა	ka35
+ხორვატული	ka35
+ხორთუმი	ka35
+ხორუმონა	lzz4
+ხორცი	ka35 lzz4 xmf4
+ხორციანი	ka35
+ხორცის ბურთი	ka35
+ხორცისმჭამელი	ka35
+ხორცისმჭამელი ცხოველი	ka35
+ხორცისმჭამელი ძუძუმწოვარი	ka35
+ხორცისფერი	ka35
+ხორცსაკეპი	ka35
+ხორცშესხმა	ka35
+ხორხი	ka35 xmf4
+ხორხის მაღლობი	ka35
+ხორხის შვერილი	ka35
+ხორხოტა	xmf4
+ხორხსარქველი	ka35
+ᄇᆞᄅᆞᆷ	okm4
+አይጥ	am35
+ᓇᓄᒃ	iu4
+រៀន	km35
+ឡុងដុង	km35
+ឡុងដ៍	km35
+ឡុងបុតយន្ត	km35
+ឡុងប៊ិច	km35
+ឱវាទ	km35
+ᠭᠢ	cmg4
+ᡩᡠᡨᡠ	mnc4
+ᡴᠣᠩᡤᠣᠯᠣ	mnc4
+ᡴᠣᠩᡤᠣᡵᠣ	mnc4
+ᩉ᩠ᨶᩢᨦ	nod4
+ᩉ᩠ᨶᩣ᩠ᨾ	nod4
+ᩉ᩠ᨶᩪ	nod4
+ᩉ᩠ᨶᩬᩴ᩵ᨾᩱ᩶ᨺᩡᩁᩢ᩠᩵ᨦ	nod4
+ᩉ᩠ᨶ᩶ᩣᩉ᩠ᨶᩯᨷ	nod4
+ⲣⲁϣⲉ	cop4
+ⲣⲁϣⲓ	cop4
+ⲱⲡ	cop4
+からプラグを抜く	ja12
+がんぺき	ja12
+とる	ja48
+ばば	ja35
+カイコ	ja26
+カニクイイヌ	ja12
+カモメ	ja32
+ダイビング	ja36
+デュプリケート	ja12
+パーシモン	ja12
+ムンペ	ain4
+一塁	ja32
+予防する	ja12
+人情	wuu35 ja34
+到着ビザ	ja12
+十一	yue35 hak35 ja12
+取り引き	ja34
+告	yue35 hak35 ja35 ko12
+呼び鈴	ja26
+壬申	ja12
+大内転筋	ja12
+奥地	ja29
+屄	yue35 hak35 gan4
+後代	yue35 ja26
+復活祭	ja12
+恁	yue35 hak35 ja12
+打火機	yue35 hak35
+搾	yue35 hak35
+更正教	yue35
+木苺	ja26
+栻	yue35 hak35
+永	ja41 yue35 hak35
+海港	yue35 ja26
+深林	ja12
+瀵	yue35 hak35
+無風	ja26
+琲	yue35 hak35
+産婆	ja26
+田原	ja35
+發電廠	yue35
+砯	yue35 hak35
+社団	ja36
+私室	ja26
+積み上げる	ja27
+窓口	ja40
+簬	yue35
+練習	ja48 yue35 wuu35 hak35 cjy4
+美國手語	yue35
+耕す	ja26
+耩	yue35 hak35
+肺魚	ja26
+茄仔	hak35
+萦	yue35
+蓮子	yue35 wuu35
+薬疹	ja12
+蜜瓜	yue35
+蜜糖	yue35 hsn4
+蝦 /虾	yue35
+蠣	yue35 hak35 ja12
+設計圖	yue35
+谠	yue35
+返答	ja38
+這個	wuu35
+逝	yue35 hak35 ja26 ko12
+運命の輪	ja12
+鄲城	yue35
+釋放	wuu35
+鉛筆	ja37 yue35 wuu35 hak35 gan4 cjy4 mnp4 cdo4 hsn4
+錶盤	yue35
+青二才	ja26
+靚 /靓	yue35
+鞦韆	ja12
+頗	yue35 hak35 ja26 ko12 vi12
+飛び降りる	ja29
+香柑	yue35
+鼻煙壺	yue35
+ꀑ	ii4
+ꀧꌋꃅ	ii4
+ꇓꋌ	ii4
+ꇙꎷ	ii4
+ꋊꐇ	ii4
+ꌗꏂꁋ	ii4
+ꎞꌺ	ii4
+ꐎ	ii4
+ꐧꃬ	ii4
+ꙗболонь	orv4
+ꠉꠥꠍꠔ	syl4
+ꭰꮻ	chr4
+ꮟꮜ	chr4
+갈	ko53
+감비아	ko12
+감속	ko33
+공적	ko35
+교류	ko47
+교화소	ko12
+권태기	ko12
+기껍다	ko12
+나아졌	ko23
+넘어선	ko24
+다국적	ko26
+란타넘	ko12
+란타넘족	ko12
+래스터	ko22
+레이싱	ko32
+레이싱 카	ko12
+레이싱 카트	ko12
+리모트 컨트롤	ko12
+리에주	ko12
+마켓	ko41
+마흔세	ko12
+모를까	ko24
+민	ko47
+박탈	ko38
+사모님	ko23
+사진	ko55 jje4
+센트럴	ko29
+소비품	ko12
+소원	ko44
+소유격 형용사	ko12
+시내버스	ko25
+아까	ko47
+아스타나	ko12
+아스타틴	ko12
+암탕나귀	ko12
+위해선	ko29
+이종환식	ko12
+재수	ko38
+춘절	ko12
+코펜하겐	ko32
+탄음	ko12
+폭력	ko48
+피차	ko12
+행사	ko50
+형광봉	ko12
+홀딩스	ko27
+홈스	ko32
+홍반	ko12
+𐌰𐍂𐌺𐌰	got4
+𐌰𐍂𐌺𐌰𐌲𐌲𐌹𐌻𐌿𐍃	got4
+𐌾𐌰𐌷	got4
+𐕛𐔽𐔰𐕎	xag4
+𐨒𐨡	pgd4
+𐽻𐽰𐽷𐽶𐽴	oui4
+𒅎𒋛𒀀	akk4
+𗭬	txg4
+𘍦	txg4
+𘝣	txg4
+𠊛𢞅	vi12

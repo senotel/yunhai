@@ -18,8 +18,8 @@ while (todo.length) {
   if (kind === 'js') for (const m of text.matchAll(/(?:from|import|new URL)\s*\(?\s*['"](\.{1,2}\/[^'"]+)['"]/g)) found.push(m[1]);
   for (const x of found) { const n = posix.normalize(posix.join(posix.dirname(f), x.split('?')[0])); if (n !== '.' && n !== './' && !n.startsWith('..') && existsSync(n) && statSync(n).isFile()) todo.push(n); }
 }
-// data/dict carries its own version in every address (js/dictionary.js); the model that hears speech keeps itself (js/speech-own.js)
-const packs = {}, walk = d => { for (const e of readdirSync(d, { withFileTypes: true })) { const f = d + '/' + e.name; if (e.isDirectory()) { if (f !== 'data/dict') walk(f); } else if (!core[f] && f !== 'data/files.json') { const b = readFileSync(f); packs[f] = [mark(b), b.length]; } } };
+// data/dict and data/lang carry their own version in every address (js/dictionary.js, js/langs.js); the model that hears speech keeps itself (js/speech-own.js)
+const packs = {}, walk = d => { for (const e of readdirSync(d, { withFileTypes: true })) { const f = d + '/' + e.name; if (e.isDirectory()) { if (f !== 'data/dict' && f !== 'data/lang') walk(f); } else if (!core[f] && f !== 'data/files.json') { const b = readFileSync(f); packs[f] = [mark(b), b.length]; } } };
 for (const d of ['data', 'art', 'voice', 'sfx', 'film']) if (existsSync(d)) walk(d);
 packs['speech/readings.txt'] = [mark(readFileSync('speech/readings.txt')), statSync('speech/readings.txt').size];
 const sort = o => Object.fromEntries(Object.entries(o).sort(([a], [b]) => a < b ? -1 : 1)), all = { core: sort(core), packs: sort(packs) };
