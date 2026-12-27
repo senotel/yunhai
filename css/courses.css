@@ -47,9 +47,9 @@
 .as-tones{display:grid;grid-template-columns:1fr 1fr}.as-list{flex-direction:column}.as-list .shi{grid-template-columns:auto 1fr;justify-items:start;text-align:left;gap:16px;padding:12px 18px;flex:none}.as-list .shz{justify-items:start}.as-list .shz b{font-size:30px}.as-list em{text-align:right;justify-self:end;align-self:center}
 .shb{justify-self:center;max-width:26em;text-align:center;font-size:var(--t-md);line-height:1.45;color:var(--ink2);text-wrap:balance}
 .tcurve{width:56px;height:42px;overflow:visible}.tcurve path{fill:none;stroke:currentColor;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
-.shi.on .tcurve path{stroke-dasharray:1;animation:tdraw .5s ease-out both}@keyframes tdraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+
 .opts.tns{grid-template-columns:1fr 1fr}.opts.tns button{min-height:104px}.tno{display:grid;justify-items:center;gap:6px}.tno b{font-size:24px;font-weight:500}.tns .mark{right:10px;top:10px;margin:0}
-.tnr{display:flex;align-items:center;gap:14px}.tnr b{font-size:26px;font-weight:500}.tnr span{color:var(--ink2)}
+.tnr{display:flex;align-items:center;gap:14px;width:100%;text-align:left}.tnr .ic{margin-left:auto;width:22px;height:22px;fill:currentColor;color:var(--ink2)}.tnr b{font-size:26px;font-weight:500}.tnr span{color:var(--ink2)}
 .cgoal{padding:6px 12px;margin-top:auto}.cgoal li{display:flex;align-items:center;gap:10px;min-height:60px;font-size:var(--t-md)}.cgoal li+li{box-shadow:inset 0 .5px 0 var(--line)}.cgoal b{font-weight:500}
 .scp{max-height:26vh}.scp .photo{max-height:26vh}.is-scene:has(.talk) :is(.scp,.scp .photo){height:clamp(130px,100dvh - 640px,26vh);aspect-ratio:auto;width:100%}@media(max-height:720px){.is-scene:has(.talk) :is(.scp,.scp .photo){height:clamp(60px,100dvh - 600px,26vh);width:auto;aspect-ratio:2;margin-inline:auto}.is-scene.opts{gap:6px}.is-scene .opts button{min-height:60px;padding-block:6px}.is-scene .qq.big{margin-block:6px;font-size:20px}}.is-scene .talk{margin-block:4px auto}.is-scene .turn{display:flex;align-items:center;gap:8px}.is-scene .qq{text-align:center}
 .ledge{max-width:440px;margin:56px auto 0;padding:0 8px;text-align:left}.ledge h2{font-size:var(--t-2xl);font-weight:500;letter-spacing:-.03em;margin-bottom:20px}.ledge section{margin-bottom:22px}.ledge h3{display:flex;justify-content:space-between;gap:12px;font-size:var(--t-base);font-weight:500;margin-bottom:4px}.ledge h3 span{color:var(--muted);font-weight:400}.ledge li{display:flex;gap:12px;min-height:40px;align-items:center;color:var(--ink2);box-shadow:inset 0 .5px 0 var(--line)}.ledge li i{font-style:normal;color:var(--muted);min-width:1.6em}.campl .ledge{margin-top:36px;max-width:none;padding:0}
@@ -57,10 +57,7 @@
 .is-word .meet:last-child{margin-block:auto}.is-word .meet:last-child h2{--c:1.4}
 
 /* Base Camp: the place a stop begins in, and a tone to follow with a finger */
-.arv{position:relative;flex:1;align-self:stretch;min-height:min(62vh,560px);border-radius:28px;overflow:hidden;isolation:isolate;background:#10131f;box-shadow:0 18px 50px -22px rgb(10 14 40/.55);touch-action:pan-y}
-.arv canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
-.arv::after{content:'';position:absolute;inset:auto 0 0;height:52%;background:linear-gradient(#0000,rgb(6 8 18/.72));pointer-events:none}
-.arw{position:absolute;z-index:1;left:22px;right:22px;bottom:24px;color:#fff;text-align:center;text-wrap:balance;pointer-events:none}
+.is-arrive .step{justify-content:flex-end;padding-bottom:112px}.arw{padding:0 6px;color:#fff;text-align:center;text-wrap:balance;pointer-events:none}
 .arw h1{margin:0 0 8px;color:#fff;font-size:clamp(27px,7.6vw,38px);line-height:1.12;letter-spacing:-.024em;animation:op-in .9s cubic-bezier(.16,1,.3,1) .35s backwards}.arw p{margin:0;font-size:var(--t-md);line-height:1.4;color:rgb(255 255 255/.9);animation:op-in .9s cubic-bezier(.16,1,.3,1) .75s backwards}
 .stim.tun{position:relative;display:grid;grid-template-rows:1fr auto 1fr;justify-items:center;align-items:center;gap:0;width:100%;flex:1;min-height:min(52vh,440px);padding:18px 26px;border-radius:28px;overflow:hidden;color:#fff;background:radial-gradient(circle at 24% 18%,#fff9 0 1px,#0000 1.6px),radial-gradient(circle at 71% 12%,#fff8 0 1.2px,#0000 1.8px),radial-gradient(circle at 87% 33%,#fff6 0 1px,#0000 1.6px),radial-gradient(circle at 12% 52%,#fff6 0 .9px,#0000 1.5px),radial-gradient(circle at 48% 27%,#fff5 0 .8px,#0000 1.4px),radial-gradient(120% 70% at 50% 108%,#5d63a8,#0000 70%),linear-gradient(#080c20,#1b2350);box-shadow:0 18px 50px -22px rgb(10 14 40/.55)}
 .tup{border:0;background:none;color:inherit;padding:8px 22px;border-radius:18px}.tup b{font-size:clamp(48px,15vw,68px);font-weight:500;letter-spacing:-.02em}
@@ -116,3 +113,32 @@ html:has(body.playing){scroll-padding:70px 0 116px}
 @media(max-height:700px){.wnd.mslot{gap:10px;min-height:232px;padding:14px 12px 58px}.mslot .wse{bottom:16px}.mtk b{font-size:29px}.mdrop{height:16px}.is-slot .wadd{padding-top:10px}.is-slot .wti{padding:8px 18px 7px}.is-slot .wti b{font-size:36px}.is-slot .wti b[lang=en]{font-size:24px;line-height:40px}}
 @media(prefers-reduced-motion:reduce){.morb::before,.mslot.lglow .hole{animation:none!important}}
 @media(prefers-reduced-motion:reduce){.wtr b,.wbase .new,.fuse.lglow::before,.sky polyline{animation:none!important}}
+
+/* what a lesson stands in (js/backdrop.js) */
+:root[data-cine]{color-scheme:dark}
+#bd{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:#08080a;animation:s-fade .5s both}
+#bd.wash{background:none}.wash .photo{position:absolute;width:54px;height:54px;opacity:0}.wash .bds{opacity:0}.wash.on .bds{opacity:.32}
+.bdp,.bdp canvas,.bdp .flat{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover}.bdp{opacity:0;transition:opacity .9s}.on .bdp{opacity:1}
+.bds{position:absolute;inset:0;width:100%;height:100%;filter:none;transition:opacity .7s var(--ease)}.bdv{position:absolute;inset:0;background:linear-gradient(#0a0a0cb8,#0a0a0cd9);transition:opacity .7s var(--ease)}.open :is(.bdv,.bds),.near .bds{opacity:0}
+.bdn{position:absolute;inset:0;background:linear-gradient(#08080acc,#08080a66 30%,#08080a8c 55%,#08080af2 82%);opacity:0;transition:opacity .7s var(--ease)}.near .bdv{opacity:0}.near .bdn{opacity:1}
+[data-cine] .is-word .step{justify-content:space-between}[data-cine] .is-word .meet{margin-block:auto}[data-cine] .is-word .meet h2{font-size:min(calc(112px*var(--z)),calc((100vw - 2*var(--gutter) - 8px)/var(--c,2)));text-shadow:0 4px 40px #000a}
+.bdf{position:absolute;inset:0;background:linear-gradient(#08080a99,#08080a00 130px,#08080a00 40%,#08080ad9 77%,#08080a);opacity:0;transition:opacity .7s}.open .bdf{opacity:1}
+[data-cine] .play{--card:#ffffff17;--solid:#ffffff24;--fill:#ffffff14}
+:is([data-cine],:root:has(#bd)) .play .foot:not(.result)::before{inset:-22px -50vw 0;background:none;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);-webkit-mask:linear-gradient(#0000,#000 34px);mask:linear-gradient(#0000,#000 34px)}:root:has(#bd) .play .ptop::before{background:none}:root:has(#bd) .play:has(.is-arrive:not(.out),.pict:not(.out)) .ptop::before,:root:has(.is-arrive:not(.out)) .play .foot::before{opacity:0}
+.flat.strip{width:100%;height:100%;object-fit:cover;object-position:50% 34%;display:block}
+[data-cine] .play.end{text-shadow:0 1px 18px #0008}
+.bdp .flat{object-position:50% 40%}
+[data-cine] .is-word{--muted:#ffffffc7}[data-cine] .is-word .egl{padding:14px 16px;border-radius:22px;background:#1212149c;-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);box-shadow:inset 0 .5px 0 #ffffff24}
+[data-cine] .stim.tun{background:none;box-shadow:none}[data-cine] .wnd:not(.turn):not(.mact){background:#ffffff0d;box-shadow:inset 0 .5px 0 #ffffff1f}
+/* a photograph from edge to edge: a new word, and the question a stop opens with */
+.bleed{position:relative;align-self:stretch;height:clamp(170px,40dvh,380px);margin:calc(-64px - env(safe-area-inset-top)) calc(-1*var(--gutter)) 0;-webkit-mask:linear-gradient(#000 62%,#0000);mask:linear-gradient(#000 62%,#0000)}
+.bleed .photo{height:100%;aspect-ratio:auto;border-radius:0}.bleed .photo::after{box-shadow:none;background:linear-gradient(light-dark(#f1f1f2d9,#0d0d0ecc),#0000 104px)}.bleed .photo img{object-position:50% 30%}
+.pict.is-word .step{gap:0}.pict.is-word .ask{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.pict.is-word .meet{margin-top:-14px;position:relative}.pict.is-word .eg{margin-top:auto;padding-top:16px}
+.pict.is-hook .step{justify-content:flex-start}.pict.is-hook .bleed{height:clamp(180px,46dvh,440px);margin-bottom:-22px}.pict.is-hook .step>*{position:relative}
+.pane.in .step>.bleed{animation-name:s-fade}.bleed .photo.in img{animation:drift 9s var(--ease) both}@keyframes drift{from{scale:1.07}}
+@media(min-width:640px){.bleed{border-radius:var(--r-lg)}}@media(prefers-reduced-motion:reduce){.bleed .photo.in img{animation:none}}
+.play.end .again{align-self:center;margin:22px auto 0}
+[data-cine] .play.end{--muted:#ffffffd0}[data-cine] #bd.open:has(~ main .play.end) .bdn,[data-cine]:has(.play.end) .bdn{opacity:.75}
+/* the line of a tone is drawn while it is said, for as long as it lasts */
+.shi.on .tcurve path,.tnr.playing .tcurve path{stroke-dasharray:1;animation:tdraw var(--d,.5s) .06s linear both}@keyframes tdraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.duel .shi{padding-block:26px}.duel .tcurve{width:116px;height:87px}.duel .tpy{font-size:34px;font-weight:500}

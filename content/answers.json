@@ -148,7 +148,7 @@
    }
   },
   "t": {
-   "Your friend says 我外公病了. Who is sick?｜Their father's father｜Their mother's father｜Their husband's father": {
+   "You hear “我外公病了” from a friend. Who is sick?｜Their father's father｜Their mother's father｜Their husband's father": {
     "qe": "",
     "why": "外 marks the mother's side of the family, so 外公 is her father.",
     "o": {}

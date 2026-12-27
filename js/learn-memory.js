@@ -41,14 +41,6 @@ export const fades = k => k != null && settled(state.cards[k]);
 export function paintFade() { document.body.classList.toggle('py-all', state.opt.fade === 'off'); }
 if (typeof document !== 'undefined') paintFade();
 
-/* ---------- a good place to stop for today ---------- */
-const REST = 'pomron.rest';
-export const stopsToday = () => { const d = store.today(); return Object.entries(state.done).filter(([k, v]) => k.includes('.') && v?.t && store.today(v.t) === d).length; };
-// Once a day, after the fourth stop: true the first time it is asked for that day.
-export function restNow() {
-  try { const d = store.today(); if (stopsToday() < 4 || localStorage.getItem(REST) === d) return false; localStorage.setItem(REST, d); return true; } catch { return false; }
-}
-
 /* ---------- leaving and coming back ---------- */
 // Each stop keeps its own place: the steps (plain JSON), how far, the score and what was missed. Kept for the five stops
 // touched last, for three weeks, and only while the chapter's content is the one the steps were made from.

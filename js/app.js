@@ -46,7 +46,7 @@ function route({ back = false } = {}) {
   const h = here() || 'learn', [uid, ...more] = h.split('.'), rest = more.join('.');
   if (key && !$('.deck,.dend')) { scrolls[key] = scrollY; typed[key] = $$('input[type=search],input[type=text],textarea', main).map(x => x.value); }
   closeSheet(); hidePop(); settled();
-  if (D.unit[uid] && nodeOf(uid + '.' + rest)) { page = key = ''; leave(); openNode(uid + '.' + rest); return; }
+  if (D.unit[uid] && (nodeOf(uid + '.' + rest) || rest === 'more' && D.unit[uid].camp)) { page = key = ''; leave(); openNode(uid + '.' + rest); return; }
   if (uid === 'play' && rest) { page = key = ''; leave(); tab = 'discover'; main.innerHTML = ''; disc().then(m => { if (here() === h) m.playPage(rest); }).catch(() => go('discover')); return; }   // a lesson from Discover
   leave(); stop();
   page = PAGES[uid] ? uid : 'learn'; key = PAGES[uid] ? h : 'learn'; tab = TAB[page] || tab;

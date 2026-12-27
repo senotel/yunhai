@@ -15,7 +15,7 @@ MARK = {'a': 'āáǎà', 'e': 'ēéěè', 'i': 'īíǐì', 'o': 'ōóǒò', 'u':
 def marked(s, n):
     """ma, 3 -> mǎ"""
     v = next((c for c in 'ae' if c in s), 'o' if 'ou' in s else [c for c in s if c in 'aeiou'][-1]); return s.replace(v, MARK[v][n - 1], 1)
-tones = lambda c: sorted({(a, int(n)) for t in c['stops'] for q in t[3] if q[:5] in ('tone ', 'tune ') for a, n in [(q.split()[1][:-1], q.split()[1][-1])]} | {('ma', n) for n in range(1, 5)})
+tones = lambda c: sorted({(q.split()[1].rstrip('1234'), n) for t in c['stops'] for q in t[3] if q[:5] in ('tone ', 'tune ', 'duel ') for n in range(1, 5)} | {('ma', n) for n in range(1, 5)})   # all four of a syllable: they can be compared
 made = [c for c in C['chapters'] if 'stops' in c]
 listed = [w for c in C['chapters'] for w in c['words']]
 assert sorted(listed) == sorted(ROWS), 'every HSK 1 word stands in exactly one chapter'
@@ -51,6 +51,7 @@ def chapter(c, n):
         if a == 'spell': ks = list(r[0]); more = [x for w in c['words'] for x in w if x not in ks]; return {'type': a, 'k': key(r[0]), 'keys': ks + list(dict.fromkeys(more))[:7 - len(ks)]}
         if a == 'gist': return {'type': a, 'of': key(r[0]), 'k': key(r[0]), 'dir': 'en', 'opts': [key(x) for x in r]}
         if a == 'tone': return {'type': a, 's': marked(r[0][:-1], int(r[0][-1])), 'n': int(r[0][-1]), 'of': [int(x) for x in (r[1] if len(r) > 1 else '1234')], 'all': [marked(r[0][:-1], i) for i in range(1, 5)]}
+        if a == 'duel': return {'type': a, 's': [marked(r[0], 2), marked(r[0], 3)]}
         if a == 'do': assert r[0] in c['acts'], q; return {'type': a, 'n': r[0]}
         if a in ('slot', 'name'): assert r[0] in c['slots'], q; return {'type': a, 'n': r[0]}
         if a in ('show', 'scene'): assert r[0] in c[a + 's'], q; return {'type': a, 'n': r[0]}

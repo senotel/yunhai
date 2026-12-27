@@ -487,34 +487,13 @@
      "An introduction to Chinese",
      "play",
      "What Chinese is, in four minutes",
-     [
-      "arrive first",
-      "turn shan",
-      "turn huo",
-      "two volcano",
-      "turn ren",
-      "turn mu",
-      "fuse rest",
-      "fuse forest",
-      "turn yue",
-      "show mel",
-      "same be",
-      "sky first"
-     ]
+     ["arrive first", "turn shan", "show mel", "turn huo", "two volcano", "turn ren", "same be", "turn mu", "fuse rest", "turn yue", "fuse forest", "sky first"]
     ],
     [
      "The arrival",
      "train",
      "Your first word",
-     [
-      "arrive platform",
-      "word 你好",
-      "show two",
-      "word 你",
-      "word 好",
-      "listen 你好 你 好",
-      "speak 你好 hi"
-     ]
+     ["arrive platform", "word 你好", "show two", "word 你", "meaning 你", "word 好", "listen 你好 你 好", "speak 你好 hi"]
     ],
     [
      "The teahouse",
@@ -537,22 +516,7 @@
      "Across the river",
      "sound",
      "Sing the four tones",
-     [
-      "arrive valley",
-      "show ton",
-      "tune ma1",
-      "tune ma2",
-      "tune ma3",
-      "tune ma4",
-      "tone ma4 14",
-      "tone ma1 14",
-      "tone ma3 23",
-      "tone ma2 23",
-      "tone hao3 23",
-      "tone xie4 14",
-      "tone ni3",
-      "show low"
-     ]
+     ["arrive valley", "show ton", "tune ma1", "listen 你好 谢谢 不客气", "tune ma4", "tone ma4 14", "tune ma2", "tone ma2 24", "tune ma3", "duel ma", "tone ma3 23", "meaning 谢谢", "tone ma2 23", "duel hao", "tone hao3 23", "listen 你好 你 好", "tone xie4 24", "speak 谢谢 tyy", "tone ni3 23", "show low"]
     ],
     [
      "The lantern street",
@@ -562,7 +526,7 @@
       "arrive market",
       "listen 你好 谢谢 不客气",
       "meaning 不客气",
-      "tone hao1 14",
+      "tone hao1 12",
       "listen 谢谢 你 好",
       "meaning 你好",
       "order hi2",
@@ -575,20 +539,7 @@
      "The round gate",
      "learn",
      "Greet with respect",
-     [
-      "arrive gate",
-      "word 老师",
-      "word 您",
-      "show heart",
-      "listen 您 你 老师",
-      "show per",
-      "order th",
-      "order nh",
-      "scene walk",
-      "scene old",
-      "order ty",
-      "speak 老师 th"
-     ]
+     ["arrive gate", "word 老师", "meaning 老师", "word 您", "show heart", "listen 您 你 老师", "order th", "show per", "order nh", "scene walk", "order ty", "scene old", "speak 老师 th"]
     ],
     [
      "Ink",
@@ -622,47 +573,19 @@
      "The train back",
      "speaking",
      "Say it out loud",
-     [
-      "arrive bridge",
-      "speak 你好 hi",
-      "speak 谢谢 ty",
-      "speak 不客气 wel",
-      "speak 老师 th",
-      "speak 再见 tb",
-      "speak2 谢谢 ty",
-      "speak2 老师 th"
-     ]
+     ["arrive bridge", "speak 你好 hi", "listen 您 你 老师", "speak 谢谢 ty", "meaning 不客气", "speak 不客气 wel", "scene walk", "speak 老师 th", "order nh", "speak 再见 tb", "gist 谢谢 你好 不客气", "speak2 谢谢 ty", "pairs 再见 您 老师 谢谢 不客气", "speak2 老师 th"]
     ],
     [
      "Dinner with everyone",
      "flag",
      "A whole evening in Chinese",
-     [
-      "arrive friends",
-      "scene meet",
-      "scene help",
-      "scene door",
-      "scene old",
-      "scene leave"
-     ]
+     ["arrive friends", "scene meet", "spell 你好", "scene help", "order ty", "scene door", "listen 不客气 谢谢 您", "scene old", "speak 老师 th", "scene leave"]
     ],
     [
      "Under the moon",
      "cards",
      "Keep all eight",
-     [
-      "arrive moon",
-      "meaning 不客气",
-      "spell 你好",
-      "listen 您 你 老师",
-      "spell 谢谢",
-      "meaning 老师",
-      "spell 再见",
-      "pairs 你好 您 老师 谢谢 再见 不客气",
-      "spell 老师",
-      "spell 不客气",
-      "order ht"
-     ]
+     ["arrive moon", "meaning 不客气", "spell 你好", "listen 您 你 老师", "spell 谢谢", "meaning 老师", "spell 再见", "pairs 你好 您 老师 谢谢 再见", "spell 老师", "order ht", "spell 不客气"]
     ]
    ],
    "places": {
@@ -1403,32 +1326,13 @@
      "Rain on the glass",
      "learn",
      "Ask for a name",
-     [
-      "arrive rain",
-      "meaning 谢谢",
-      "word 什么",
-      "word 名字",
-      "listen 什么 名字 我",
-      "order q1",
-      "slot name",
-      "scene ask",
-      "speak 什么 q1"
-     ]
+     ["arrive rain", "meaning 谢谢", "word 什么", "listen 什么 我 叫", "word 名字", "meaning 名字", "listen 名字 什么 我", "order q1", "slot name", "scene ask", "speak 什么 q1"]
     ],
     [
      "The tunnel",
      "headphones",
      "Know them by ear",
-     [
-      "arrive tunnel",
-      "listen 名字 什么 叫",
-      "tone wo3 23",
-      "tone jiao4 14",
-      "gist 什么 名字 我",
-      "listen 我 叫 您",
-      "order q1",
-      "pairs 我 叫 什么 名字 谢谢"
-     ]
+     ["arrive tunnel", "listen 名字 什么 叫", "duel wo", "tone wo3 23", "gist 什么 名字 我", "tone jiao4 14", "listen 我 叫 您", "order q1", "pairs 我 叫 什么 名字 谢谢"]
     ],
     [
      "The older man",
@@ -1495,37 +1399,13 @@
      "Nice to meet you",
      "speaking",
      "Say you are glad",
-     [
-      "arrive night",
-      "spell 什么",
-      "word 很",
-      "word 高兴",
-      "do glad",
-      "show hen",
-      "order hap",
-      "show nic",
-      "order nice",
-      "scene nice",
-      "speak 高兴 nice"
-     ]
+     ["arrive night", "spell 什么", "word 很", "listen 很 是 叫", "word 高兴", "do glad", "show hen", "order hap", "show nic", "order nice", "scene nice", "speak 高兴 nice"]
     ],
     [
      "City lights",
      "review",
      "A whole conversation",
-     [
-      "arrive city",
-      "spell 认识",
-      "scene ask",
-      "scene old",
-      "pairs 请问 认识 高兴 是 很 名字 什么",
-      "order nicep",
-      "speak2 什么 q1",
-      "speak2 高兴 nice",
-      "meaning 高兴",
-      "scene kt",
-      "scene off"
-     ]
+     ["arrive city", "spell 认识", "scene ask", "order nicep", "scene old", "pairs 请问 认识 高兴 是 很", "speak2 什么 q1", "meaning 高兴", "scene kt", "speak2 高兴 nice", "scene off"]
     ]
    ]
   },

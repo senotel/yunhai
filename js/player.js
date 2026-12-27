@@ -10,7 +10,10 @@ import { go, goBack } from './back.js';
 import { held } from './week.js';
 import { built, FLAG } from './forget.js';
 import { awake } from './awake.js';
-import { regain, dueFor, warmFor, known, mark, commit, restNow, stash, stashed, unstash, lastLeft, hasPlace, stamp, paintFade } from './learn-memory.js';
+import { round } from './further.js';
+import { vary, place } from './vary.js';
+import { clear, inside, light, look } from './backdrop.js';
+import { regain, dueFor, warmFor, known, mark, commit, stash, stashed, unstash, lastLeft, hasPlace, stamp, paintFade } from './learn-memory.js';
 import { noteAnswer } from './activity.js';
 import { spring, tracker, project, rubber } from './sheet-drag.js';
 import { diff, spot, press, chars as marked, words as wordDiff } from './learn-diff.js';
@@ -23,7 +26,7 @@ import { moment, span } from './film-time.js';
 import { unitDeck, closeDeck } from './deck.js';
 import { settled } from './settle.js';
 import { scoreCard } from './word-score.js';
-import { steps as campSteps, queue as campQueue } from './camp.js';
+import { alive, steps as campSteps, queue as campQueue } from './camp.js';
 
 let run = null, live = 0, quietUntil = 0, pct = 0;
 const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -33,12 +36,15 @@ const lost = k => { const c = state.cards[k]; return !!D.byKey[k] && (!c || !c.g
 const ready = (q, seen) => { const made = new Set(state.log.filter(built).map(r => r[0])); return teachFirst(q, lost, k => !!D.byKey[k] && !made.has(k), seen).map(s => s.back && !state.cards[s.k] ? { type: 'word', k: s.k, first: 1 } : s); };
 // a place kept from before: what is left of it is looked over again, since words may have slipped, or never been taught, since then
 const carry = r => { const done = r.q.slice(0, r.i), rest = ready(r.q.slice(r.i), done), more = rest.length - (r.q.length - r.i); return { ...r, q: [...done, ...rest], n: (r.n || r.q.length) + more }; };
-const PLAN = 5, forget = id => unstash(id);
+const taughtHere = () => (run?.q || []).slice(0, run?.i + 1).filter(s => s.type === 'word').map(s => s.k);
+// never the same activity twice running (js/vary.js). Words met: those of this chapter with a card that went well
+const mixed = (q, unit, prev, before = []) => vary(q, { met: [...before, ...unit.lessons.flatMap(l => l.words)].filter(k => state.cards[k]?.g || taughtHere().includes(k)), byKey: D.byKey, pool: unit.lessons.flatMap(l => l.words).map(k => D.byKey[k]).filter(Boolean), audio: !quiet(), prev });
+const PLAN = 6, forget = id => unstash(id);
 export const resumeId = lastLeft;
 const homeOf = it => it.auto || 'discover.item.' + it.id;
 const home = () => run?.made ? homeOf(run.made) : 'learn';   // where leaving a lesson leads
 export { hasPlace };
-export const leave = () => { live++; stop(); closeDeck(); run = null; document.body.classList.remove('playing'); };
+export const leave = () => { live++; stop(); closeDeck(); run = null; clear(); document.body.classList.remove('playing'); };
 const fail = () => { main.innerHTML = '<div class="play end"><h1>This lesson didn’t load</h1><p>Check your connection, then try again.</p><div class="acts"><button class="btn" onclick="location.reload()">Try again</button></div></div>'; };
 const quiet = () => Date.now() < quietUntil;
 
@@ -57,7 +63,7 @@ export async function openMade(item, n) {
     const none = { chats: [], says: [], notes: [], chars: [], talks: [], dialogues: [] }, unit = { ...none, id: u.id, lessons: [{ words: ws.map(w => w.k) }], pics: [pics] }, ink = Object.assign({}, ...inks);
     const near = D.words.filter(w => !w.own && homes.has(w.u) && !ws.includes(w)), pool = [...near, ...shuffle(D.words.filter(w => !w.own && !homes.has(w.u))).slice(0, 60)];
     const kept = stashed(id, sig), old = kept && carry(kept), q = old?.q || ready(stepsFor('z', unit, item.film ? { ...D.byKey } : D.byKey, { flow: item.flow, pool, audio: !quiet(), strokes: new Set(Object.keys(ink)), hard: HARD, easy: EASY.c, due: [], known, held }));
-    run = { id, i: 0, n: q.length, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0, ...old, q, unit, u, node: { n: 'z', t: item.lessons.length > 1 ? `Lesson ${n + 1}` : item.name, type: 'made' }, ink, sig, made: item, said, at: 0, no: n };   // a lesson left half way carries on where it was
+    if (!old) q.splice(0, q.length, ...mixed(q, unit)); run = { id, i: 0, n: q.length, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0, ...old, q, unit, u, node: { n: 'z', t: item.lessons.length > 1 ? `Lesson ${n + 1}` : item.name, type: 'made' }, ink, sig, made: item, said, at: 0, no: n };   // a lesson left half way carries on where it was
     pct = 100 * run.i / run.n; shell(); draw();
   } catch (e) { console.error(e); if (mine === live) fail(); }
 }
@@ -74,7 +80,7 @@ function finishMade(r, score, taught) {
 }
 
 export async function openNode(id) {
-  const u = D.unit[id.split('.')[0]], node = nodeOf(id), mine = ++live;
+  const u = D.unit[id.split('.')[0]], more = id.endsWith('.more') && u.camp && round(u, D.camp.units, { done: state.done, cards: state.cards, names: ['林月', '林森'], shuffle }), node = more ? { n: 'more', t: 'Another round', type: 'camp', q: more } : nodeOf(id), mine = ++live; if (!node) { location.hash = 'learn'; return; }
   document.body.classList.add('playing'); paintFade(); if (!u.camp) await askReading(); if (mine !== live) return;   // (someone new to characters is not asked how to read them)
   if (u.camp) return openStop(u, node, id);
   if (node.type === 'cards') return unitDeck(u, id, res => finish({ id, u, node, deck: true, ...res }));
@@ -83,7 +89,7 @@ export async function openNode(id) {
     const [theme, ink, more] = await Promise.all([loadTheme(u.th), loadStrokes(u.th), loadMore(u.th).catch(() => ({ s: {} })), loadGrammar()]);
     if (mine !== live) return;
     const point = G.list.find(p => p.u === u.id && p.n === node.n), unit = theme.units.find(x => x.id === u.id), sig = stamp(point || unit, PLAN), old = stashed(id, sig);
-    const fresh = () => ({ id, i: 0, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0, q: point ? stopSteps(point) : mixIn(ready(stepsFor(node.n, unit, D.byKey, { pool: D.words.filter(w => w.th === u.th), audio: !quiet(), strokes: new Set(Object.keys(ink)), hard: HARD, easy: EASY.c, owed: owedIn(unit), more: more.s, due: dueFor(u.id, D.byKey), warm: warmFor(u.id, D.byKey), known })), backPoints(node.n)) });
+    const fresh = () => ({ id, i: 0, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0, q: mixed(point ? stopSteps(point) : mixIn(ready(stepsFor(node.n, unit, D.byKey, { pool: D.words.filter(w => w.th === u.th), audio: !quiet(), strokes: new Set(Object.keys(ink)), hard: HARD, easy: EASY.c, owed: owedIn(unit), more: more.s, due: dueFor(u.id, D.byKey), warm: warmFor(u.id, D.byKey), known })), backPoints(node.n)), unit) });
     const begin = r => { if (mine !== live) return; run = r; run.n ||= run.q.length; run.tally ||= {}; run.sp ||= [0, 0]; Object.assign(run, { unit, u, node, ink, sig }); pct = 100 * run.i / run.n; shell(); draw(); };
     if (!old) return begin(fresh());
     // a place was kept: carry on from it, or start the stop again
@@ -97,9 +103,9 @@ export async function openNode(id) {
 }
 // A stop of Base Camp: its steps are written out in the course data, so nothing is chosen here but the order of the choices
 async function openStop(u, node, id) {
-  const sig = 'b' + node.q.map(s => s.type + (s.k || s.n || s.s || '')).join(), old = stashed(id, sig), q = old?.q || campQueue(node, shuffle); warm('camp');
+  const sig = 'c' + node.q.map(s => s.type + (s.k || s.n || s.s || '')).join(), old = stashed(id, sig), q = old?.q || campQueue(node, shuffle); warm('camp');
   const none = { chats: [], says: [], notes: [], chars: [], talks: [], dialogues: [] }, unit = { ...none, id: u.id, lessons: [{ words: u.words.map(w => w.k) }], pics: u.pics };
-  u.words.forEach(w => { pyOf[w.w] ||= w.p; });
+  u.words.forEach(w => { pyOf[w.w] ||= w.p; }); if (!old) q.splice(0, q.length, ...mixed(q, unit, null, D.camp.units.slice(0, D.camp.units.indexOf(u)).flatMap(x => x.words || []).map(w => w.k)));
   run = { id, i: 0, n: q.length, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0, ...old, q, unit, u, node, ink: u.ink, sig, at: 0 }; pct = 100 * run.i / run.n; shell(); draw();
 }
 /* ---------- new words stand out; a word that has not been taught is explained ---------- */
@@ -128,6 +134,8 @@ function keep() { const { id, q, i, n, right, asked, missed, tally, sp, ms, sig 
 
 /* ---------- the frame: it stays put while the steps slide past ---------- */
 function shell() {
+  if (run.u.camp) { const at = q => q.find(s => s.type === 'arrive')?.n, x = run.u.places[at(run.q) || run.u.stops.filter(s => state.done[`${run.u.id}.${s.n}`]).map(s => at(s.q)).filter(Boolean).pop()]; x ? inside(x.art, run.id, alive) : clear(); }
+  else { const o = run.unit.open?.[+run.id.split('.l')[1] - 1], pic = o ? run.unit.pics[o.pic[0]]?.[o.pic[1]]?.pic : run.u.pic || run.unit.pics?.flat()[0]?.pic; pic ? light(pic, run.id) : clear(); }
   main.innerHTML = `<div class="play"><header class="ptop"><button class="ib quit" aria-label="Leave">${icon('x')}</button>
     <div class="track" role="progressbar" aria-label="Progress" aria-valuemin="0" aria-valuemax="100" style="--v:${pct / 100}"><b><span></span></b><i class="tip"><i class="burst"></i></i></div>
     <button class="ib noear" aria-label="I can’t listen now" hidden>${icon('noear')}</button><button class="ib rep" aria-label="Report a problem">${icon('flag')}</button><button class="ib disp" aria-label="Lesson options">${icon('dots')}</button></header><div class="stage"></div></div>`;
@@ -162,14 +170,14 @@ const recapRow = w => `<li><span class="wz">${token(w.w, w.p)}</span><span>${esc
 const xrow = (s, mark = '') => `<li>${mark}<div>${line(s)}<p class="en">${esc(s.e)}</p></div>${say(plain(s))}</li>`;
 
 function draw() {
-  while (quiet() && run.i < run.q.length && EAR.has(run.q[run.i].type)) run.i++;
+  if (quiet() && run.q.slice(run.i).some(s => EAR.has(s.type))) run.q = [...run.q.slice(0, run.i), ...mixed(run.q.slice(run.i).filter(s => !EAR.has(s.type)), run.unit, run.q[run.i - 1], taughtHere())];
   if (run.i >= run.q.length) return finish(run);
   keep(); stop(); hidePop(); run.hint = run.swap = false; run.plays = 0; run.at = Date.now(); run.aw = awake();
   const st = run.q[run.i], w = D.byKey[st.k], stage = $('.stage'), old = $('.pane:not(.out)', stage), pane = document.createElement('div');
   bar();
   $('.track').classList.remove('won'); $('.noear').hidden = quiet() || !(EAR.has(st.type) || ['pairs', 'reply'].includes(st.type));
   pane.className = 'pane is-' + st.type; pane.innerHTML = '<div class="step"></div><footer class="foot"></footer>';
-  stage.append(pane); scrollTo(0, 0); settled();
+  stage.append(pane); scrollTo(0, 0); settled(); look(st.type === 'arrive', st.type === 'word');
   STEPS[st.type](st, w, $('.step', pane), $('.foot', pane)); glass(pane); if (run.unit && run.id) dress(pane, st);
   if (st.again) $('.step', pane).insertAdjacentHTML('afterbegin', `<p class="was">${icon('redo')}Previous mistake</p>`);
   if (old) {
@@ -217,7 +225,7 @@ function judge(ok, foot, body, { retry = true, override = false, title, voice: a
   if (!ok) {
     if (st.gid) st.miss = 1;
     if (st.k && !run.missed.includes(st.k)) run.missed.push(st.k);
-    if (retry && (st.again || 0) < 2) { const end = run.q.length - 1; back = again(st); let at = run.i >= end ? end + 1 : Math.min(run.i + 5, end); const by = j => run.q[j]?.k != null && run.q[j].k === back.k; while (at < end && (by(at) || by(at - 1))) at++; run.q.splice(at, 0, back); }   // (not beside the same word)
+    if (retry && !st.fill && (st.again || 0) < 2) { back = again(st); const at = place(run.q, run.i, back, run.q.length); if (at == null) run.q.push(...mixed([back], run.unit, run.q.at(-1), taughtHere())); else run.q.splice(at, 0, back); }   // (beside neither the same word nor the same activity)
   }
   run.combo = ok ? (run.combo || 0) + 1 : 0;
   chime(ok ? 'yes' : 'no'); if (ok) bar(true);
@@ -447,7 +455,7 @@ const STEPS = {
   // The hook: a question from the story and one line that can't be read yet. Nothing is asked; the stop is the way to the answer.
   hook(st, w, el, foot) {
     const o = run.unit.open[st.n], [a, i] = o.pic;
-    el.innerHTML = `<div class="hero-pic hookp">${photo(run.unit.pics[a][i].pic)}</div>${st.n ? '' : `<p class="kick hookc">Chapter ${run.u.i + 1} · ${esc(run.u.en)}</p>`}<h1 class="hookh">${esc(o.q)}</h1><div class="hookg" role="radiogroup" aria-label="Your guess">${o.g.map((g, i) => `<button role="radio" aria-checked="${st.g === i}" data-g="${i}">${esc(g)}</button>`).join('')}</div><div class="hookl">${say(plain(o.s), 'Play the line')}<div><p lang="zh-CN">${esc(plain(o.s))}</p><small>You’ll understand this line in ${mins(run.q)} minutes.</small></div></div>`;
+    el.parentNode.classList.add('pict'); el.innerHTML = `<div class="bleed">${photo(run.unit.pics[a][i].pic)}</div>${st.n ? '' : `<p class="kick hookc">Chapter ${run.u.i + 1} · ${esc(run.u.en)}</p>`}<h1 class="hookh">${esc(o.q)}</h1><div class="hookg" role="radiogroup" aria-label="Your guess">${o.g.map((g, i) => `<button role="radio" aria-checked="${st.g === i}" data-g="${i}">${esc(g)}</button>`).join('')}</div><div class="hookl">${say(plain(o.s), 'Play the line')}<div><p lang="zh-CN">${esc(plain(o.s))}</p><small>You’ll understand this line in ${mins(run.q)} minutes.</small></div></div>`;
     // a guess first: people who have guessed want the answer more and remember it better. It is never marked.
     $('.hookg', el).onclick = e => { const b = e.target.closest('[data-g]'); if (!b) return; st.g = +b.dataset.g; chime('tap'); $$('[data-g]', el).forEach(x => x.setAttribute('aria-checked', x === b)); clearTimeout(st.t); const at = run.i, r = run; st.t = setTimeout(() => { delete st.t; if (run === r && r.i === at) next(); }, 620); };
     cont(foot, 'Find out'); speak(plain(o.s));
@@ -464,9 +472,10 @@ const STEPS = {
     // the picture's own sentence only when the word is the one thing new in it
     const plainly = p && p.s.t.every(x => { const v = D.byWord[x]; return x === w.w || (v ? D.words.indexOf(v) < at || OLD.has(x) || x.length < 2 : !HARD.has(x)); });
     const s = run.said?.[w.k] || (plainly ? { ...p.s, i: p.s.t.indexOf(w.w) } : w.s);
-    el.innerHTML = `${ask(st.back ? 'Look again' : 'New word')}<div class="meet"><p class="pin" data-peek>${esc(w.p)}</p><h2 lang="zh-CN" style="--c:${Math.max(2, [...w.w].length)}"><button data-say="${esc(read1(w.w, w.p))}">${esc(w.w)}</button></h2><div class="says">${say(read1(w.w, w.p), 'Play audio', 'bigsay')}${slow(read1(w.w, w.p))}${starBtn(w.k)}</div>
+    const hero = p && !run.u.camp && !st.bare; el.parentNode.classList.toggle('pict', !!hero);
+    el.innerHTML = `${hero ? `<div class="bleed">${photo(p.pic, p.hint)}</div>` : ''}${ask(st.back ? 'Look again' : 'New word')}<div class="meet"><p class="pin" data-peek>${esc(w.p)}</p><h2 lang="zh-CN" style="--c:${Math.max(2, [...w.w].length)}"><button data-say="${esc(read1(w.w, w.p))}">${esc(w.w)}</button></h2><div class="says">${say(read1(w.w, w.p), 'Play audio', 'bigsay')}${slow(read1(w.w, w.p))}${starBtn(w.k)}</div>
       <p class="gl">${esc(w.g)}</p><p class="pos">${esc(pos(w.pos))}</p></div>
-      ${st.bare ? '' : `<div class="eg">${p ? `<div class="hero-pic">${photo(p.pic, p.hint, 'two')}</div>` : ''}<div class="egl"><div>${line(s)}<p class="en">${esc(s.e)}</p>${literalBtn(s)}</div>${say(plain(s))}</div>${fromFilm(w, s)}</div>`}`;
+      ${st.bare ? '' : `<div class="eg"><div class="egl"><div>${line(s)}<p class="en">${esc(s.e)}</p>${literalBtn(s)}</div>${say(plain(s))}</div>${fromFilm(w, s)}</div>`}`;
     cont(foot); speak(read1(w.w, w.p));
   },
   meaning(st, w, el, foot) {
@@ -494,7 +503,7 @@ const STEPS = {
   // and the next set grows out of it; the heading, the bar and the page stand still.
   pairs(st, _, el, foot) {
     // (with sound off every set is read, so one set is enough)
-    const all = [{ ks: st.ks, right: st.right, mode: st.see ? 'wm' : 'sm' }, ...(st.more || [])].filter((s, i) => !i || !quiet()), W = k => D.byKey[k], slipped = new Set(), seen = [];
+    const all = [{ ks: st.ks, right: st.right, mode: st.see ? 'wm' : 'sm' }], W = k => D.byKey[k], slipped = new Set(), seen = [];
     let sel = null, slips = 0, n = 0, left = 0, mode = 'sm';
     const face = k => `<b lang="zh-CN">${esc(W(k).w)}</b>`;
     el.innerHTML = `${ask('Tap the matching pairs')}<ul class="pdone" aria-label="Pairs matched so far"></ul><div class="pairs"></div>`;
@@ -888,8 +897,8 @@ export function finish(r) {
   if (!r.deck) commit(r.tally || {}, taught, r.asked ? Math.round((r.ms || 0) / r.asked / 1000) : 0);
   const [t1, t2] = r.sp || [0, 0], quicker = t1 && t2 && t2 < t1 ? Math.round(100 * (1 - t2 / t1)) : 0;
   if (r.made) return finishMade(r, score, taught);
-  const medal = complete(id, score), nx = after(id), ks = taught.length ? taught : r.missed || [], same = nx && nx.split('.')[0] === r.u.id, nn = nx && nodeOf(nx);
-  const days = streak(), rest = restNow(), due = rest ? dueCards().length : 0;
+  const medal = complete(id, score), again = r.u.camp ? r.u.id + '.more' : '', nx = r.node.n === 'more' ? again : after(id) || again, ks = taught.length ? taught : r.missed || [], same = nx && nx.split('.')[0] === r.u.id, nn = nx && (nx === again ? { t: 'Another round' } : nodeOf(nx));
+  const days = streak();
   const stat = (v, label, unit = '') => `<div><b class="num"><span data-to="${v}">${v}</span>${unit}</b><span>${label}</span></div>`;
   // the result is the picture: the medal just earned, or the score, or the number of cards, set large
   // a low score is never set large: the page leads with what to do about it, and the count is small print
@@ -899,16 +908,16 @@ export function finish(r) {
   const stats = [r.asked && medal ? stat(score, 'Accuracy', '%') : '', taught.length ? stat(taught.length, taught.length === 1 ? 'New word' : 'New words') : '', stat(days, 'Day streak'), '<div><b class="num">+10</b><span>XP</span></div>'].filter(Boolean);
   const still = r.deck || low || !r.node || !r.u ? '' : openQ(r.u.id, medal ? 'chapter' : 'stop', nx && !same ? nx.split('.')[0] : '', !!state.done[r.u.id + '.s'] || r.node.type === 'story');
   const nh = same && !low && nn.type === 'lesson' && r.unit?.open?.[+nn.n[1] - 1];
-  main.innerHTML = `<div class="play end">${medal ? `<div class="won">${medalOf(r.u, 'xl')}</div>` : `<p class="kick">${esc(nodeTitle(r.u, r.node))} · ${esc(r.u.en)}</p>${big}`}
+  look(true); main.innerHTML = `<div class="play end">${medal ? `<div class="won">${medalOf(r.u, 'xl')}</div>` : `<p class="kick">${esc(nodeTitle(r.u, r.node))} · ${esc(r.u.en)}</p>${big}`}
     <h1${big || medal ? '' : ' class="solo"'}>${medal ? 'Chapter complete' : low ? lost ? `${lost} word${lost === 1 ? '' : 's'} to look at again` : 'Worth one more go' : read ? 'Words you can read' : r.deck ? `Card${n === 1 ? '' : 's'} reviewed` : score >= 90 ? 'Sharp work' : `${esc(r.node.t)} complete`}</h1>${medal ? `<p class="lead">${esc(r.u.en)}</p>` : low ? `<p class="lead lowl"><small class="num">${r.right} of ${r.asked} right first time</small></p>` : ''}
     <div class="score">${stats.join('')}</div>${nh ? `<a class="card nexth" href="#${nx}">${photo(r.unit.pics[nh.pic[0]][nh.pic[1]].pic)}<b>${esc(nh.q)}</b></a>` : ''}${still && (medal || r.node.type === 'story') ? `<div class="hookb"><small>${medal ? 'Next chapter' : 'Still open'}</small><p>${esc(still)}</p></div>` : ''}${quicker >= 5 ? `<p class="pace num">${icon('bolt')}Second time through: ${quicker}% quicker</p>` : ''}
-    ${rest ? `<div class="rest"><i class="sq">${icon('clock')}</i><div><b>A good place to stop for today</b><p>Words settle while you sleep, so four stops a day is plenty. The next one stays open whenever you want it.</p>${due ? `<a class="lit" href="#cards">Review ${due} due card${due === 1 ? '' : 's'} instead${icon('right')}</a>` : ''}</div></div>` : ''}
-    ${ks.length ? `<h3>${taught.length ? 'Words you met' : 'Worth another look'}</h3><ul class="recap card">${ks.map(k => D.byKey[k]).filter(Boolean).map(recapRow).join('')}</ul>` : ''}</div>
-    <footer class="foot endf">${nx && !low && !rest ? `<a class="btn main go" href="#${nx}" aria-label="${same ? `Next: ${esc(nn.t)}` : 'Start the next chapter'}">Next${icon('right')}</a><a class="btn soft" data-back href="#learn">Done</a>` : `<a class="btn main go" data-back href="#learn">Done</a>`}${nx && !low && !rest ? '' : low ? `<button class="btn soft re1">Go again${icon('redo')}</button>` : nx ? `<a class="btn soft" href="#${nx}" aria-label="${same ? `Next: ${esc(nn.t)}` : 'Start the next chapter'}">Next${icon('right')}</a>` : ''}</footer>`;
+    ${ks.length ? `<h3>${taught.length ? 'Words you met' : 'Worth another look'}</h3><ul class="recap card">${ks.map(k => D.byKey[k]).filter(Boolean).map(recapRow).join('')}</ul>` : ''}${again && again !== nx && !low && r.node.n !== 'z0' ? `<a class="btn soft again" href="#${again}">${icon('redo')}Another round</a>` : ''}</div>
+    <footer class="foot endf">${nx && !low ? `<a class="btn main go" href="#${nx}" aria-label="${same ? `Next: ${esc(nn.t)}` : 'Start the next chapter'}">${nx === again ? 'Another round' : 'Next'}${icon('right')}</a><a class="btn soft" data-back href="#learn">Done</a>` : `<a class="btn main go" data-back href="#learn">Done</a>`}${nx && !low ? '' : low ? `<button class="btn soft re1">Go again${icon('redo')}</button>` : nx ? `<a class="btn soft" href="#${nx}" aria-label="${same ? `Next: ${esc(nn.t)}` : 'Start the next chapter'}">Next${icon('right')}</a>` : ''}</footer>`;
   if (!calm()) $$('[data-to]', main).forEach(el => {
     const to = +el.dataset.to, t0 = performance.now() + 380, tick = t => { const k = Math.min(1, Math.max(0, (t - t0) / 700)); el.textContent = Math.round(to * (1 - (1 - k) ** 3)); if (k < 1 && el.isConnected) requestAnimationFrame(tick); };
     el.textContent = 0; requestAnimationFrame(tick);
   });
+  if (again) $$('.endf .go,.again', main).forEach(a => a.addEventListener('click', e => { if (a.getAttribute('href') === location.hash) { e.preventDefault(); openNode(again); } }));
   $('.re1', main)?.addEventListener('click', () => openNode(id));
   run = null; settled(); scrollTo(0, 0); sfxReset('right'); sfx(medal ? 'medal' : r.asked && score === 100 ? 'perfect' : 'done');
 }

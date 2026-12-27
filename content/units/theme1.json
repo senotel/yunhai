@@ -104,7 +104,7 @@
       }
      ],
      "q": {
-      "q": "Your friend says 我外公病了. Who is sick?",
+      "q": "You hear “我外公病了” from a friend. Who is sick?",
       "o": [
        "Their father's father",
        "Their mother's father",
