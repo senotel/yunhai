@@ -21,7 +21,7 @@ import { diff, spot, press, chars as marked, words as wordDiff } from './learn-d
 import { icon } from './icons.js';
 import { glass } from './glass.js';
 import { $, $$, D, libOf, main, esc, pos, photo, monogram, medal as medalOf, plain, say, slow, starBtn, token, line, senseIn, glue, sentence, literalBtn, loadTheme, loadStrokes, loadMore, dueCards, nodeOf, nodeTitle, after, done, nodeIds, openSheet, closeSheet, hidePop, streak } from './core.js';
-import { displayPanel, askReading, readBoth } from './display.js';
+import { displayPanel, askReading, undoBoth } from './display.js';
 import { openReport } from './report.js';
 import { moment, span } from './film-time.js';
 import { unitDeck, closeDeck } from './deck.js';
@@ -83,7 +83,7 @@ function finishMade(r, score, taught) {
 
 export async function openNode(id) {
   const u = D.unit[id.split('.')[0]], more = id.endsWith('.more') && u.camp && round(u, D.camp.units, { done: state.done, cards: state.cards, names: ['林月', '林森'], shuffle }), node = more ? { n: 'more', t: 'Another round', type: 'camp', q: more } : nodeOf(id), mine = ++live; if (!node) { location.hash = 'learn'; return; }
-  document.body.classList.add('playing'); paintFade(); if (u.camp) readBoth(); else await askReading(); if (mine !== live) return;   // (someone new to characters is not asked how to read them)
+  document.body.classList.add('playing'); paintFade(); if (u.camp) undoBoth(); else await askReading(); if (mine !== live) return;   // (someone new to characters is not asked how to read them)
   if (u.camp) return openStop(u, node, id);
   if (node.type === 'cards') return unitDeck(u, id, res => finish({ id, u, node, deck: true, ...res }));
   main.innerHTML = '<p class="wait">Opening…</p>'; warm(u.id, 'w' + u.th);

@@ -19,8 +19,8 @@ export function askReading() {
   if (state.opt.rd) return; setOption('rd', 1);
   return new Promise(ok => { const d = openSheet(`<h1 class="mid">How do you want to read?</h1><div data-panel>${showList()}</div><button class="btn main wide rdgo">Start</button>`); $('.rdgo', d).onclick = closeSheet; d.addEventListener('close', () => ok(), { once: true }); });
 }
-// a complete beginner starts with pinyin over everything, until they choose a way themselves
-export function readBoth() { if (state.opt.rd || state.opt.show !== 'new') return; setOption('show', 'both'); paintDisplay(); }
+// For part of 27 December 2026 beginners were switched to pinyin over everything without being asked: put back, unless they chose it
+export function undoBoth() { if (state.opt.rd || state.opt.show !== 'both') return; setOption('show', 'new'); paintDisplay(); }
 export function paintDisplay() {
   const b = document.body; SHOW.forEach(([k]) => b.classList.toggle('show-' + k, k === nowShow()[0]));
   b.dataset.size = state.opt.size || 'm';

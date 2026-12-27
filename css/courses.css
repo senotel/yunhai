@@ -173,3 +173,4 @@ html:has(body.playing){scroll-padding:70px 0 116px}
 /* the learner's own name, however long: one line, small enough for the phone, on a row of its own when it needs one */
 .is-slot .wadd{flex-wrap:wrap}.is-slot .wti{max-width:100%}.is-slot .wti b[lang=en],.mtk.hole b[lang=en]{white-space:nowrap}.is-slot .wti b[lang=en]{font-size:min(28px,calc((100vw - 90px)/var(--n)*1.7))}.mrw{max-width:100%}.mtk.hole b[lang=en]{font-size:min(1em,calc((100vw - 90px)/var(--n,8)*1.7))}
 @media(max-height:620px){.fuse .wcap{bottom:14px}.fuse .wbase{bottom:78px;top:4px}}
+.show-new .is-slot .mtk small{display:none}

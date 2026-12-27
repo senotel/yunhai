@@ -3,8 +3,8 @@
 // node tools/plain.cjs   (the app on http://localhost:8130, or AT)
 const { chromium } = require('playwright'), AT = process.env.AT || 'http://localhost:8130/';
 (async () => {
-  const b = await chromium.launch(), bad = new Set(), ids = ['t1u1.l1', 't1u1.l2', 't1u1.p1', 't1u1.g1']; let k = 0, seen = 0;
-  await Promise.all([0, 1].map(async () => { for (;;) {
+  const b = await chromium.launch(), bad = new Set(), ids = (process.env.IDS || 't1u1.l1 t1u1.l2 t1u1.p1 t1u1.g1 b1.z2 b1.z5').split(' '); let k = 0, seen = 0;
+  await Promise.all([0, 1, 2].map(async () => { for (;;) {
     const id = ids[k++]; if (!id) return; const c = await b.newContext({ viewport: { width: 360, height: 740 }, hasTouch: true, isMobile: true, serviceWorkers: 'block', reducedMotion: 'reduce' }), p = await c.newPage(), T = Date.now(); p.setDefaultTimeout(8000); p.on('pageerror', e => bad.add(`${id}: ${e.message}`));
     await p.goto(AT); await p.waitForSelector('#tabs a[aria-current]'); await p.evaluate(async id => { const s = await import('/js/store.js').catch(() => import('./js/store.js')); s.state.opt.stage = 5; s.state.opt.rd = 1; s.save(); location.hash = id; }, id); await p.waitForSelector('.pane');
     while (Date.now() - T < 20000 && !await p.$('.play.end')) {

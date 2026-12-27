@@ -21,7 +21,7 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'
 clean = lambda t: t.replace(' ', '')
 text = lambda s: clean(''.join(s['t']))
 HAN = re.compile('[\u3400-\u9fff]')
-word = lambda t: 'zf_002' if cast.h(t) % 2 else 'zm_012'
+word = lambda t: 'zf_002'   # one voice reads every lone word that no person has read
 SAMPLE = '慢慢来，不着急。'
 
 def aloud(x):
