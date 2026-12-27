@@ -27,10 +27,10 @@ export const plan = () => data;
 // asked for before the first page when the learner is here or has its words among the cards; otherwise when a page needs it
 export const needed = () => inCamp() || Object.keys(state.cards).some(k => k.startsWith('b:'));
 export const load = () => got ||= Promise.all([fetch('data/camp.json').then(r => { if (!r.ok) throw 0; return r.json(); })]).then(([d]) => {
-  data = d; const units = d.chapters.map((c, i) => ({ ...c, id: 'b' + (i + 1), i, th: 1, camp: true })).filter(c => c.stops);
-  for (const u of units) { u.nodes = u.stops; D.unit[u.id] = u; for (const w of u.words) { D.byKey[w.k] = w; D.byWord[w.w] ||= w; } }
+  const words = {}; data = d; const units = d.chapters.map((c, i) => ({ ...c, id: 'b' + (i + 1), i, th: 1, camp: true })).filter(c => c.stops);
+  for (const u of units) { u.nodes = u.stops; D.unit[u.id] = u; for (const w of u.words) { D.byKey[w.k] = w; D.byWord[w.w] ||= w; words[w.w] ||= w; } }
   for (const n in d.names) { D.senses[n] ||= `${plainly(d.names[n])}, a name`; D.dict[n] ||= D.senses[n]; }
-  D.camp = { units, outline: [{ n: 1, camp: true, en: d.units[0].en, zh: d.units[0].zh, of: d.units.length, units }] };
+  D.camp = { units, words, outline: [{ n: 1, camp: true, en: d.units[0].en, zh: d.units[0].zh, of: d.units.length, units }] };
   loadArt('camp'); loadVoice(PACK); return d;
 }).catch(e => { got = null; throw e; });
 const plainly = p => p.normalize('NFD').replace(/[\u0300-\u036f]/g, '');

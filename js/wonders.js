@@ -49,7 +49,7 @@ export const wonders = k => ({
   },
   fuse(st, _, el, foot) {
     const x = k.run().u.wonders[st.n]; let n = 0; for (const a of x.add) if (SOLID[a[2]]) new Image().src = `art/turn/c-${SOLID[a[2]]}.webp`;
-    el.innerHTML = `${k.ask(esc(x.h))}<div class="wnd fuse"><button class="wbase" data-say="${esc(x.at[0])}">${solid(x.at[0])}</button>${cap({ p: x.at[1], e: x.at[2] })}</div><div class="wadd">${x.add.map(a => `<button class="wti" aria-label="${esc(a[1])}"><b lang="zh-CN">${esc(a[0])}</b><small>${esc(a[1])}</small></button>`).join('')}</div>`;
+    el.innerHTML = `${k.ask(esc(x.h))}<div class="wnd fuse"><button class="wbase" aria-label="Hear ${esc(x.at[1])}, ${esc(x.at[2])}" data-say="${esc(x.at[0])}">${solid(x.at[0])}</button>${cap({ p: x.at[1], e: x.at[2] })}</div><div class="wadd">${x.add.map(a => `<button class="wti" aria-label="${esc(a[1])}"><b lang="zh-CN">${esc(a[0])}</b><small>${esc(a[1])}</small></button>`).join('')}</div>`;
     const box = $('.wnd', el), base = $('.wbase', el), tiles = $$('.wti', el), free = lead(k, foot, () => auto());
     const put = t => {
       if (t.disabled || n >= x.add.length) return; const a = x.add[n++], from = t.getBoundingClientRect(), aim = base.getBoundingClientRect(); t.classList.add('gone'); t.disabled = true;

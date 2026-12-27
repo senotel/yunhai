@@ -203,8 +203,10 @@ const MARK = ok => `<i class="tick">${icon(ok ? 'yes' : 'no')}</i>`;
 const full = ls => ls.map(({ s, who, fix, fixc }) => `<div class="fl${who || plain(s).length > 12 ? '' : ' big'}">${who ? `<i class="ab">${who}</i>` : ''}<div>${line(s, { mark: -1, fix, fixc })}<p class="en">${esc(s.e)}</p>${ls.length < 2 ? literalBtn(s) : ''}</div>${who ? say(plain(s)) : ''}</div>`).join('');
 /* What the learner gave, and what it means: every wrong answer is shown beside the right one.
    mine: { lab: 'You chose' | 'You wrote' | 'You built', html }; why: one short line, only where the reason is known. */
-const meansOf = t => brief(D.byWord[t]?.g || D.dict[t] || '');
-const wordMine = t => `<div class="gw"><span class="zh" lang="zh-CN">${token(t, D.byWord[t]?.p || pyOf[t] || '')}</span><p>${esc(meansOf(t)) || '<span class="nomean">not a word on its own</span>'}</p></div>`;
+// in Base Camp a word means what Base Camp taught: 好 is hǎo, good
+const wordOf = t => run?.u.camp && D.camp?.words[t] || D.byWord[t];
+const meansOf = t => brief(wordOf(t)?.g || D.dict[t] || '');
+const wordMine = t => `<div class="gw"><span class="zh" lang="zh-CN">${token(t, wordOf(t)?.p || pyOf[t] || '')}</span><p>${esc(meansOf(t)) || '<span class="nomean">not a word on its own</span>'}</p></div>`;
 // (a line that differs in most of its words is a different sentence: marking every word would say nothing)
 const sentMine = (s, off) => `<div class="fl"><div>${line(s, { mark: -1, off: off && off.length * 2 <= s.t.length ? off : null })}${s.e ? `<p class="en">${esc(s.e)}</p>` : ''}</div></div>`;
 const others = (opts, pick, right, show) => opts.filter(o => o !== pick && o !== right).map(show);

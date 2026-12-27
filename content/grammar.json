@@ -610,6 +610,408 @@
      "why": "The thing comes first, then 由 and the person."
     }
    ]
+  },
+  {
+   "id": "de-result",
+   "u": "t1u1",
+   "n": "g4",
+   "at": "p1",
+   "kind": "form",
+   "keys": [
+    "得"
+   ],
+   "t": "得",
+   "en": "So happy that you cry",
+   "f": [
+    [
+     "feeling",
+     0
+    ],
+    [
+     "得",
+     1
+    ],
+    [
+     "what it led to",
+     0
+    ]
+   ],
+   "ex": [
+    {
+     "s": "姥姥 高兴 得 哭 了 。",
+     "e": "Grandma was so happy that she cried."
+    },
+    {
+     "s": "孩子 们 高兴 得 不得了 。",
+     "e": "The children were extremely happy."
+    }
+   ],
+   "x": [
+    {
+     "h": "When to use it",
+     "b": "You show how strong a feeling is by saying what it led to.",
+     "ex": [
+      {
+       "s": "他 累 得 一 坐下 就 睡着 了 。",
+       "e": "He was so tired that he fell asleep as soon as he sat down.",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "h": "Word order",
+     "b": "Feeling first, 得 right after it, then what happened. No 很 in front of the feeling.",
+     "ex": [
+      {
+       "s": "我 紧张 得 忘 了 他 的 名字 。",
+       "e": "I was so nervous that I forgot his name.",
+       "ok": true
+      },
+      {
+       "s": "我 很 紧张 得 忘 了 他 的 名字 。",
+       "e": "得 already says how strong it is. 很 has no place here.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "h": "得不得了",
+     "b": "When there is nothing more to say, end with 不得了. It means “extremely”.",
+     "ex": [
+      {
+       "s": "外面 冷 得 不得了 。",
+       "e": "It's freezing outside.",
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "q": "fill",
+     "s": "他 累 得 不 想 说话 。",
+     "e": "He was so tired that he didn't want to talk.",
+     "i": "得",
+     "o": [
+      "得",
+      "的",
+      "地"
+     ],
+     "oe": [
+      "so … that",
+      "links to a noun",
+      "in that way"
+     ],
+     "why": "得 stands after the feeling and leads to what it caused."
+    },
+    {
+     "q": "build",
+     "s": "外公 高兴 得 一 晚上 没 睡 。",
+     "e": "Grandpa was so happy that he didn't sleep all night."
+    },
+    {
+     "q": "mean",
+     "s": "房间 里 热 得 大家 都 跑 出去 了 。",
+     "e": "It was so hot in the room that everyone ran outside.",
+     "ask": "Why did everyone leave the room?",
+     "o": [
+      "It was too hot",
+      "They were late",
+      "Someone called them"
+     ],
+     "a": 0,
+     "why": "热 is the feeling. After 得 comes what it made people do."
+    },
+    {
+     "q": "fix",
+     "s": "我 紧张 得 不 知道 说 什么 。",
+     "e": "I was so nervous that I didn't know what to say.",
+     "bad": "我 很 紧张 得 不 知道 说 什么 。",
+     "why": "得 already says how strong it is, so 很 stays away."
+    },
+    {
+     "q": "build",
+     "s": "他 忙 得 没 时间 看望 姥姥 。",
+     "e": "He is so busy that he has no time to visit Grandma."
+    },
+    {
+     "q": "fill",
+     "s": "听到 这个 好 消息 ， 姥姥 高兴 得 不得了 。",
+     "e": "Grandma was overjoyed at the good news.",
+     "i": "不得了",
+     "o": [
+      "不得了",
+      "非常",
+      "特别"
+     ],
+     "oe": [
+      "extremely",
+      "very",
+      "especially"
+     ],
+     "why": "不得了 comes last. 非常 and 特别 go in front of the feeling."
+    },
+    {
+     "q": "mean",
+     "s": "外面 吵 得 我 睡 不 着 。",
+     "e": "It was so noisy outside that I couldn't sleep.",
+     "ask": "Why couldn't I sleep?",
+     "o": [
+      "It was noisy",
+      "It was cold",
+      "I was hungry"
+     ],
+     "a": 0,
+     "why": "吵 is noisy. After 得 comes what the noise did to me."
+    }
+   ],
+   "more": [
+    {
+     "q": "build",
+     "s": "新娘 激动 得 不得了 。",
+     "e": "The bride was extremely excited."
+    },
+    {
+     "q": "mean",
+     "s": "新郎 紧张 得 忘 了 新娘 的 名字 。",
+     "e": "The groom was so nervous that he forgot the bride's name.",
+     "ask": "What did the groom forget?",
+     "o": [
+      "The bride's name",
+      "The rings",
+      "The time"
+     ],
+     "a": 0,
+     "why": "忘了 comes after 得: it is what being nervous led to."
+    },
+    {
+     "q": "fill",
+     "s": "大家 饿 得 走 不 动 了 。",
+     "e": "Everyone was so hungry they couldn't walk any farther.",
+     "i": "得",
+     "o": [
+      "得",
+      "的",
+      "地"
+     ],
+     "oe": [
+      "so … that",
+      "links to a noun",
+      "in that way"
+     ],
+     "why": "得 stands after 饿 and leads to what it caused."
+    },
+    {
+     "q": "fix",
+     "s": "他 忙 得 没 吃 午饭 。",
+     "e": "He was so busy that he didn't eat lunch.",
+     "bad": "他 忙 没 吃 午饭 得 。",
+     "why": "得 stands right after 忙, before what it led to."
+    }
+   ]
+  },
+  {
+   "id": "zhe-zhe",
+   "u": "t1u1",
+   "n": "g5",
+   "at": "r2",
+   "kind": "form",
+   "keys": [
+    "说着说着",
+    "走着走着",
+    "看着看着",
+    "聊着聊着",
+    "哭着哭着",
+    "听着听着"
+   ],
+   "t": "说着说着",
+   "en": "One thing turns into another",
+   "f": [
+    [
+     "verb",
+     0
+    ],
+    [
+     "着",
+     1
+    ],
+    [
+     "same verb",
+     0
+    ],
+    [
+     "着",
+     1
+    ],
+    [
+     "就",
+     2
+    ],
+    [
+     "what happened",
+     0
+    ]
+   ],
+   "ex": [
+    {
+     "s": "姥姥 说着说着 就 哭 了 。",
+     "e": "Grandma was talking, and before she knew it she was crying."
+    },
+    {
+     "s": "我们 走着走着 就 到 了 海边 。",
+     "e": "We walked and walked, and there we were at the sea."
+    }
+   ],
+   "x": [
+    {
+     "h": "When to use it",
+     "b": "One thing is going on, and another starts without anyone planning it.",
+     "ex": [
+      {
+       "s": "他 看着看着 书 就 睡着 了 。",
+       "e": "He was reading, and he fell asleep.",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "h": "Word order",
+     "b": "What was going on comes first. Then 就 and what happened, with 了 at the end.",
+     "ex": [
+      {
+       "s": "孩子 哭着哭着 就 睡着 了 。",
+       "e": "The child was crying, and then fell asleep.",
+       "ok": true
+      },
+      {
+       "s": "孩子 就 睡着 了 哭着哭着 。",
+       "e": "What was going on comes first, not last.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "h": "Not the same as 笑着说",
+     "b": "笑着说 is two things at once: saying it with a smile. 说着说着 is a change from one thing to the next.",
+     "ex": [
+      {
+       "s": "她 笑 着 说 谢谢 。",
+       "e": "She said thank you with a smile.",
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "q": "fill",
+     "s": "我 看着看着 电视 就 睡着 了 。",
+     "e": "I was watching TV, and I fell asleep.",
+     "i": "看着看着",
+     "o": [
+      "看着看着",
+      "听着听着",
+      "走着走着"
+     ],
+     "oe": [
+      "while watching",
+      "while listening",
+      "while walking"
+     ],
+     "why": "电视 is something you watch, so the verb is 看."
+    },
+    {
+     "q": "build",
+     "s": "他们 聊着聊着 就 成 了 好 朋友 。",
+     "e": "They were just chatting, and before long they were good friends."
+    },
+    {
+     "q": "mean",
+     "s": "宝贝 哭着哭着 就 睡着 了 。",
+     "e": "The baby was crying, and then fell asleep.",
+     "ask": "What is the baby doing now?",
+     "o": [
+      "Sleeping",
+      "Crying",
+      "Eating"
+     ],
+     "a": 0,
+     "why": "哭着哭着 is what was going on. 就 brings what came after."
+    },
+    {
+     "q": "fix",
+     "s": "我们 走着走着 就 忘 了 时间 。",
+     "e": "We walked and walked, and lost track of time.",
+     "bad": "我们 就 忘 了 时间 走着走着 。",
+     "why": "What was going on comes first, then 就 and what happened."
+    },
+    {
+     "q": "fill",
+     "s": "外婆 听着听着 音乐 就 笑 了 。",
+     "e": "Grandma was listening to the music, and a smile came over her face.",
+     "i": "听着听着",
+     "o": [
+      "听着听着",
+      "走着走着",
+      "吃着吃着"
+     ],
+     "oe": [
+      "while listening",
+      "while walking",
+      "while eating"
+     ],
+     "why": "音乐 is something you listen to, so the verb is 听."
+    },
+    {
+     "q": "build",
+     "s": "大家 吃着吃着 就 开始 唱歌 了 。",
+     "e": "Everyone was eating, and then they started to sing."
+    }
+   ],
+   "more": [
+    {
+     "q": "build",
+     "s": "新娘 说着说着 就 哭 了 。",
+     "e": "The bride was talking, and then she was in tears."
+    },
+    {
+     "q": "mean",
+     "s": "他 想着想着 就 笑 了 。",
+     "e": "He was thinking, and then he smiled.",
+     "ask": "What happened in the end?",
+     "o": [
+      "He smiled",
+      "He fell asleep",
+      "He left"
+     ],
+     "a": 0,
+     "why": "就 brings what came after: 笑了."
+    },
+    {
+     "q": "fill",
+     "s": "我 看着看着 书 就 饿 了 。",
+     "e": "I was reading, and I got hungry.",
+     "i": "看着看着",
+     "o": [
+      "看着看着",
+      "喝着喝着",
+      "走着走着"
+     ],
+     "oe": [
+      "while reading",
+      "while drinking",
+      "while walking"
+     ],
+     "why": "书 is something you read, so the verb is 看."
+    },
+    {
+     "q": "fix",
+     "s": "姥爷 听着听着 就 睡着 了 。",
+     "e": "Grandpa was listening, and he fell asleep.",
+     "bad": "姥爷 就 睡着 了 听着听着 。",
+     "why": "What was going on comes first, then 就 and what happened."
+    }
+   ]
   }
  ]
 }

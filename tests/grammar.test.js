@@ -38,8 +38,8 @@ test('every question has one right answer, a reason and its translations', () =>
 });
 test('a stop only uses course words already taught', () => {
   for (const p of G.list) {
-    const u = theme.find(u => u.id === p.u), k = { p1: 1, p2: 2, p3: 3, p4: 4 }[p.at], known = new Set(theme.slice(0, theme.indexOf(u)).flatMap(v => v.lessons.flatMap(l => l.words)).concat(u.lessons.slice(0, k).flatMap(l => l.words)));
-    for (const x of p.steps) for (const t of x.s.t) if (t.length > 1 && at.has(t) && !['共同', '双方'].includes(t)) assert.ok(known.has(words[at.get(t)].k), `${p.id}: ${t} in ${text(x.s)}`);
+    const u = theme.find(u => u.id === p.u), k = { p1: 1, p2: 2, p3: 3 }[p.at] || 4, known = new Set(theme.slice(0, theme.indexOf(u)).flatMap(v => v.lessons.flatMap(l => l.words)).concat(u.lessons.slice(0, k).flatMap(l => l.words)));
+    for (const x of p.steps) for (const t of x.s.t) if (t.length > 1 && at.has(t) && !['共同', '双方', '不得了'].includes(t)) assert.ok(known.has(words[at.get(t)].k), `${p.id}: ${t} in ${text(x.s)}`);
   }
 });
 test('a point comes back later, each time in another sentence, sooner when it was missed', () => {
