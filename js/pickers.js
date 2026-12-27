@@ -41,11 +41,11 @@ const done = v => { answer = v; dlg.close(); };
 export function slideList(root, { rows = '[role=option]', scroller = root } = {}) {
   root.insertAdjacentHTML('afterbegin', '<i class="sl" aria-hidden="true"><i></i></i>');
   const lens = $('.sl', root), skin = lens.firstChild;
-  let R = [], hold = null, y = 0, v = 0, ty = 0, h = 0, L = 0, lv = 0, over = -1, raf = 0, last = 0, top0 = 0, st = 0, vh = 0, fy = 0, placed = false, anim = null;
+  let R = [], hold = null, y = 0, v = 0, ty = 0, h = 0, L = 0, lv = 0, over = -1, raf = 0, last = 0, top0 = 0, st = 0, st0 = 0, gap = 0, vh = 0, fy = 0, placed = false, anim = null;
   const all = () => $$(rows, root).filter(r => !r.disabled && r.offsetParent);
   const put = (sy = 1) => { lens.style.transform = `translate3d(0,${y.toFixed(1)}px,0)`; skin.style.transform = `scale(${(1 + .025 * L).toFixed(4)},${(sy * (1 + .08 * L)).toFixed(4)})`; };
   function measure() {
-    const b = root.getBoundingClientRect(), sb = scroller.getBoundingClientRect(); st = scroller.scrollTop; top0 = b.top; vh = sb.height;
+    const b = root.getBoundingClientRect(), sb = scroller.getBoundingClientRect(); st = st0 = scroller.scrollTop; top0 = b.top; vh = sb.height;
     const off = scroller === root ? st : 0;
     R = all().map(el => { const r = el.getBoundingClientRect(); return { el, t: r.top - b.top + off, h: r.height, l: r.left - b.left, w: r.width }; });
     measure.sTop = sb.top; measure.max = scroller.scrollHeight - scroller.clientHeight;
@@ -63,28 +63,31 @@ export function slideList(root, { rows = '[role=option]', scroller = root } = {}
     }
     placed = true;
   }
-  const at = cy => { const c = cy - top0 + (scroller === root ? st : 0); let best = 0, d = 1e9; R.forEach((r, i) => { const k = c < r.t ? r.t - c : c > r.t + r.h ? c - r.t - r.h : 0; if (k < d) { d = k; best = i; } }); return best; };
+  // where the finger is inside the list, however far the list has moved on since it was measured
+  const inside = cy => cy - top0 + scroller.scrollTop - (scroller === root ? 0 : st0);
+  const at = cy => { const c = inside(cy); let best = 0, d = 1e9; R.forEach((r, i) => { const k = c < r.t ? r.t - c : c > r.t + r.h ? c - r.t - r.h : 0; if (k < d) { d = k; best = i; } }); return best; };
   function aim(cy) {
     fy = cy; if (!R.length) return;
-    const i = at(cy), r = R[i], c = cy - top0 + (scroller === root ? st : 0);
+    const i = at(cy), r = R[i], c = inside(cy);
     ty = Math.max(R[0].t, Math.min(R.at(-1).t, c - r.h / 2));
     if (i !== over) { if (over >= 0) tick(5); over = i; R.forEach((x, j) => x.el.toggleAttribute('data-over', j === i)); size(r); }
     if (calm()) { y = r.t; put(); }
   }
   function frame(t) {
     raf = 0; if (!hold?.on) return;
-    let dt = Math.min(.034, (t - last) / 1000 || .016); last = t;
+    let dt = Math.min(.034, (t - last) / 1000 || .016); const span = dt; last = t;
     // near an edge the list moves on under the finger
     const edge = 44, up = measure.sTop + edge - fy, dn = fy - (measure.sTop + vh - edge), step = up > 0 ? -Math.min(14, up / 4) : dn > 0 ? Math.min(14, dn / 4) : 0;
     if (step && measure.max > 0) { const n = Math.max(0, Math.min(measure.max, st + step)); if (n !== st) { st = n; scroller.scrollTop = n; aim(fy); } }
-    for (; dt > 0; dt -= .004) { const s = Math.min(.004, dt); v += (-(y - ty) * 560 - v * 40) * s; y += v * s; lv += (-(L - 1) * 420 - lv * 34) * s; L += lv * s; }
-    put(1 + Math.min(.22, Math.abs(v) / 2600)); raf = requestAnimationFrame(frame);
+    for (; dt > 0; dt -= .004) { const s = Math.min(.004, dt); gap *= Math.exp(-34 * s); lv += (-(L - 1) * 420 - lv * 34) * s; L += lv * s; }
+    // under the finger itself, never behind it: only the first grab closes a gap, in a blink
+    const was = y; y = ty + gap; v += ((y - was) / span - v) * .3; put(1 + Math.min(.22, Math.abs(v) / 2600)); raf = requestAnimationFrame(frame);
   }
   function lift() {
     if (!hold || hold.on) return; hold.on = true; clearTimeout(hold.timer); anim?.cancel(); measure(); if (!R.length) { hold = null; return; }
     try { root.setPointerCapture(hold.id); } catch { /* the gesture still works inside the list */ }
     const i = at(hold.e.clientY); if (lens.hidden || !placed) { lens.hidden = false; size(R[i]); y = R[i].t; v = 0; placed = true; }
-    root.setAttribute('data-hold', ''); over = -1; aim(hold.e.clientY); tick(6);
+    root.setAttribute('data-hold', ''); over = -1; aim(hold.e.clientY); gap = y - ty; v = 0; tick(6);
     if (!calm()) { last = performance.now(); raf ||= requestAnimationFrame(frame); }
   }
   root.addEventListener('pointerdown', e => {

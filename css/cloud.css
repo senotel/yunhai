@@ -16,13 +16,13 @@
 .cdial::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity var(--d-base);background:radial-gradient(90px 60px at var(--fx,50%) 50%,light-dark(#ffffffd9,#ffffff2e),#0000 70%)}
 .cdial.press::before{opacity:1}
 .cstrip{position:relative;display:flex;gap:2px;width:max-content;min-width:100%;justify-content:space-between;height:100%;padding:4px;transition:transform var(--d-glide) var(--settle);will-change:transform}
-.cdial.scrub .cstrip{transition:transform .16s var(--ease)}
+.cdial.scrub .cstrip{transition:none}
 .cstrip button{position:relative;flex:none;height:44px;padding:0 16px;border-radius:var(--r-full);font-weight:500;font-size:15px;letter-spacing:-.01em;color:var(--muted);white-space:nowrap;transition:color var(--d-base);pointer-events:none}
 .cstrip button[aria-checked=true]{color:var(--ink)}.cstrip button:focus-visible{outline-offset:-3px}
 .cthumb{position:absolute;left:0;top:4px;height:44px;width:60px;border-radius:var(--r-full);background:light-dark(#fff,#5e5e63);box-shadow:inset 0 1px 0 light-dark(#fff,#ffffff38),0 0 0 .5px var(--line),0 1px 1px light-dark(#1011140f,#0006),0 4px 10px -4px var(--shade);
-  transition:transform var(--d-glide) var(--settle),scale var(--d-base) var(--spring-soft),box-shadow var(--d-base)}
+  transition:translate var(--d-glide) var(--settle),scale var(--d-base) var(--spring-soft),box-shadow var(--d-base)}
 .cdial.press .cthumb{scale:1.04 1.08;box-shadow:inset 0 1px 0 light-dark(#fff,#ffffff4d),0 0 0 .5px var(--line),0 8px 18px -6px var(--shade)}
-.cdial.scrub .cthumb{transition:transform .2s var(--ease),scale var(--d-base) var(--spring-soft)}
+.cdial.scrub .cthumb{transition:scale var(--d-base) var(--spring-soft)}
 .cmline{min-height:2.9em;margin:10px 6px 0;font-size:var(--t-sm);line-height:1.45;color:var(--muted)}
 
 /* ---------- hub ---------- */
@@ -209,7 +209,6 @@ button.dcred{display:block;width:100%;min-height:44px;padding:10px 4px;text-alig
 
 /* ---------- the dictionary's languages: the glass drop-down (js/lang-pick.js) ---------- */
 .dparts button{padding:0 4px;min-width:0}.dparts [data-part=xx]{display:flex;align-items:center;justify-content:center;gap:3px}.dparts .xxn{overflow:hidden;text-overflow:clip;white-space:nowrap}.dparts [data-part=xx] .ic{flex:none;width:12px;height:12px;opacity:.6;transition:rotate var(--d-base) var(--settle)}.dparts [aria-expanded=true] .ic,.lgb[aria-expanded=true] .ic{rotate:180deg}
-.dparts::before{background:linear-gradient(115deg,light-dark(#fff,#ffffff3b) 0,light-dark(#ffffffb3,#ffffff17) 34%,light-dark(#ffffff99,#ffffff12) 62%,light-dark(#fff,#ffffff2b) 100%);box-shadow:inset 0 0 0 1px light-dark(#ffffffe6,#ffffff57),inset 0 1.5px 1px light-dark(#fff,#ffffffa6),inset 5px 0 7px -6px light-dark(#10111426,#ffffff59),inset -5px 0 7px -6px light-dark(#10111426,#ffffff59),0 0 0 .5px light-dark(#1011142e,#000000b3),0 6px 14px -7px light-dark(#1011144d,#000000d9)}
 .lgp{position:absolute;z-index:30;padding:8px;border-radius:26px;animation:lgin .34s var(--settle) both;
   background:light-dark(#fbfbfcc7,#26262ac9);backdrop-filter:blur(26px) saturate(1.7);-webkit-backdrop-filter:blur(26px) saturate(1.7);
   box-shadow:inset 0 0 0 1px light-dark(#ffffffd9,#ffffff24),inset 0 1.5px 1px light-dark(#fff,#ffffff4d),0 0 0 .5px light-dark(#10111429,#000c),0 24px 60px -18px light-dark(#10111466,#000000e6)}

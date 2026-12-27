@@ -93,15 +93,24 @@ export function dial(root, { onInput = () => {}, onChange = () => {} } = {}) {
   const seen = k => { const [l, w] = cs[k]; return clamp(Math.max(l + w + 26 - W, Math.min(l - 26, cur))); };   // moves only as far as it must to show the whole name
   const at = s => { let best = 0, d = 1e9; cs.forEach(([l, w], k) => { const x = Math.abs(s - l - w / 2) - w / 2; if (x < d) { d = x; best = k; } }); return best; };
   const slide = o => { cur = o; root.classList.toggle('mid', o > 2); root.classList.toggle('endd', o >= Math.max(0, S - W) - 2); strip.style.transform = `translate3d(${(-o).toFixed(1)}px,0,0)`; };
-  const mark = k => { if (!cs[k]) return; thumb.style.transform = `translate3d(${cs[k][0]}px,0,0)`; thumb.style.width = cs[k][1] + 'px'; btns.forEach((b, j) => { b.setAttribute('aria-checked', j === k); b.tabIndex = j === k ? 0 : -1; }); };
+  const mark = k => { if (!cs[k]) return; thumb.style.translate = `${cs[k][0]}px`; thumb.style.width = cs[k][1] + 'px'; btns.forEach((b, j) => { b.setAttribute('aria-checked', j === k); b.tabIndex = j === k ? 0 : -1; }); };
   const set = (k, live) => { if (k === i) return; i = k; mark(k); sfx(live ? 'tick' : 'tap'); if (live) { try { navigator.vibrate?.(4); } catch { /* not allowed here */ } } onInput(btns[k].dataset.v, live); };
   const rest = () => { measure(); mark(i); slide(seen(i)); };
-  let raf = 0;
+  let raf = 0, gap = 0, was = 0, tl = 0;
+  // the lens lies under the finger itself, as wide as the names it is between; only the first grab closes a gap, in a blink
+  const under = c => {
+    const mid = ([l, w]) => l + w / 2, z = cs.length - 1; let k = 0; while (k < z - 1 && mid(cs[k + 1]) < c) k++;
+    const a = cs[k], b = cs[Math.min(z, k + 1)], u = b === a ? 0 : Math.max(0, Math.min(1, (c - mid(a)) / (mid(b) - mid(a)))), w = a[1] + (b[1] - a[1]) * u;
+    return [Math.max(cs[0][0], Math.min(cs[z][0] + cs[z][1] - w, c - w / 2)), w];
+  };
   const follow = () => {
     raf = 0; if (!g?.on) return; const x = g.x1, edge = 40, push = x < edge ? (x - edge) / 7 : x > W - edge ? (x - W + edge) / 7 : 0, o = clamp(cur + push);
-    if (o !== cur) slide(o); set(at(x + cur), true); if (push && o !== 0 && o !== S - W) raf = requestAnimationFrame(follow);
+    if (o !== cur) slide(o); set(at(x + cur), true);
+    const [l, w] = under(x + cur), now = performance.now(); if (was) gap *= Math.exp(-Math.min(50, now - was) / 30); else gap = tl - l; was = now; if (Math.abs(gap) < .3) gap = 0;
+    tl = l + gap; thumb.style.translate = `${tl.toFixed(1)}px`; thumb.style.width = w.toFixed(1) + 'px';
+    if (gap || push && o !== 0 && o !== S - W) raf = requestAnimationFrame(follow);
   };
-  const engage = () => { if (!g || g.on || g.pan) return; g.on = true; root.classList.add('scrub'); follow(); };
+  const engage = () => { if (!g || g.on || g.pan) return; g.on = true; was = 0; tl = cs[i][0]; root.classList.add('scrub'); follow(); };
   root.addEventListener('pointerdown', e => {
     if (!e.isPrimary || e.button) return;
     measure(); const r = root.getBoundingClientRect(), x = e.clientX - r.left; g = { l: r.left, x0: x, x1: x, o0: cur, on: false, pan: false, from: i, own: at(x + cur) === i, tr: [[e.timeStamp, x]] };

@@ -6,7 +6,7 @@ const nav = $('#tabs'), links = $$('#tabs a'), N = links.length;
 nav.insertAdjacentHTML('afterbegin', '<i class="tl" aria-hidden="true"><i></i></i>');
 const lens = $('.tl', nav), skin = lens.firstChild;
 const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
-let at = 0, cell = 0, left = 0, x = 0, v = 0, L = 0, lv = 0, tx = 0, hold = null, raf = 0, last = 0, over = -1, runs = [], placed = false;
+let at = 0, cell = 0, left = 0, x = 0, v = 0, L = 0, lv = 0, tx = 0, hold = null, raf = 0, last = 0, over = -1, runs = [], gap = 0, placed = false;
 const measure = () => { const r = nav.getBoundingClientRect(), pad = parseFloat(getComputedStyle(nav).paddingLeft) || 5; cell = (r.width - 2 * pad) / N; left = r.left + pad; };
 const put = (px, sx = 1, sy = 1) => { lens.style.transform = `translate3d(${px.toFixed(2)}px,0,0)`; skin.style.transform = `scale(${sx.toFixed(4)},${sy.toFixed(4)})`; };
 // how much each icon grows: 1 right under the lens, 0 a whole cell away
@@ -26,8 +26,10 @@ function rest(i, animate) {
 export function tabAt(i) { if (i < 0 || hold) return; if (!cell) measure(); if (i !== at || !placed) rest(i, placed); placed = true; }
 function frame(t) {
   raf = 0; if (!hold?.on) return;
-  let dt = Math.min(.034, (t - last) / 1000 || .016); last = t;
-  for (; dt > 0; dt -= .004) { const h = Math.min(.004, dt); v += (-(x - tx) * 520 - v * 38) * h; x += v * h; lv += (-(L - 1) * 420 - lv * 34) * h; L += lv * h; }
+  let dt = Math.min(.034, (t - last) / 1000 || .016); const span = dt; last = t;
+  for (; dt > 0; dt -= .004) { const h = Math.min(.004, dt); gap *= Math.exp(-34 * h); lv += (-(L - 1) * 420 - lv * 34) * h; L += lv * h; }
+  // under the finger itself, never behind it: only the first grab closes a gap, in a blink
+  const was = x; x = tx + gap; v += ((x - was) / span - v) * .3;
   const s = Math.min(.34, Math.abs(v) / 2400);
   put(x, 1 + .2 * L + s, 1 + .34 * L - s * .3); swell(Math.max(0, L));
   raf = requestAnimationFrame(frame);
@@ -41,7 +43,7 @@ function aim(cx) {
 }
 function lift(e) {
   if (!hold || hold.on) return; hold.on = true; nav.setAttribute('data-hold', ''); still(); measure();
-  x = at * cell; v = 0; over = -1; aim(e.clientX);
+  x = at * cell; v = 0; over = -1; aim(e.clientX); gap = x - tx;
   if (!calm()) { last = performance.now(); raf ||= requestAnimationFrame(frame); }
 }
 nav.addEventListener('pointerdown', e => {
