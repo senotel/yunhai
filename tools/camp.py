@@ -55,6 +55,8 @@ def chapter(c, n):
         if a == 'do': assert r[0] in c['acts'], q; return {'type': a, 'n': r[0]}
         if a in ('slot', 'name'): assert r[0] in c['slots'], q; return {'type': a, 'n': r[0]}
         if a in ('show', 'scene'): assert r[0] in c[a + 's'], q; return {'type': a, 'n': r[0]}
+        if a in ('whole', 'snap', 'swap', 'after'):                       # the end of the introduction: one sentence (js/sentence.js)
+            x = c['wonders'][r[0]]; return {'type': a, 'n': r[0], **({'tiles': [t[0] for t in x['t']]} if a == 'snap' else {'opts': x['o']} if a == 'after' else {})}
         if a in ('turn', 'two', 'fuse', 'same', 'sky'): assert r[0] in c['wonders'], q; return {'type': a, 'n': r[0], **({'opts': c['wonders'][r[0]]['o']} if a == 'two' else {})}
         if a in ('goal', 'film'): return {'type': a}
         if a == 'arrive': assert r[0] in c['places'], q; return {'type': a, 'n': r[0]}
@@ -105,6 +107,9 @@ def heard(c):
     for v in c['wonders'].values():
         if 'c' in v: yield v['c']
         for x in v.get('add', []): yield x[2]
+        for x in v.get('t', []): yield x[0]                               # the sentence at the end: its pieces, itself, and what can stand in it
+        for x in v.get('of', []) if 'stay' in v else []: yield x[0]; yield x[2]
+        if 's' in v: yield v['s']; yield from v.get('also', [])
         if 'v' in v: yield from (i[0] + v['v'][0] for i in v['i'])
     for v in c.get('slots', {}).values():
         if v.get('me'): yield v['a'].split('_')[0].replace(' ', '')

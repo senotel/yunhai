@@ -9,14 +9,15 @@ import { $, $$, esc } from './core.js';
 import { speak } from './audio.js';
 import { sfx } from './sfx.js';
 
-const COLS = 6, FRAMES = 36, still = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
+const COLS = 6, FRAMES = 36;
+export const still = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
 const sheet = {}, load = n => sheet[n] ||= new Promise((ok, no) => { const i = new Image(); i.onload = () => (i.decode ? i.decode().catch(() => {}) : Promise.resolve()).then(() => ok(i)); i.onerror = () => { delete sheet[n]; no(); }; i.src = `art/turn/${n}.webp`; });
 // a character standing in space: the same solid as in the film where there is one, plain type elsewhere
 const SOLID = { 山: 'shan', 火: 'huo', 木: 'mu', 休: 'xiu', 林: 'lin', 森: 'sen' }, solid = (c, cls = '') => SOLID[c] ? `<b lang="zh-CN" class="wg solid ${cls}"><img src="art/turn/c-${SOLID[c]}.webp" alt="${esc(c)}" draggable="false"></b>` : glyph(c, cls);
 const glyph = (c, cls = '') => `<b lang="zh-CN" class="wg ${cls}">${esc(c)}</b>`;
 const cap = x => `<p class="wcap"><b>${esc(x.p)}</b><span>${esc(x.e)}</span></p>`;
-// the main button: does the thing for the learner, then leads on
-const lead = (k, foot, act, label = 'Show me') => { foot.innerHTML = `<button class="btn main go">${label}</button>`; const b = $('.go', foot); let done = false; b.onclick = () => { if (!done) { b.disabled = true; act(); } }; return (last = 'Continue') => { if (done) return; done = true; k.cont(foot, last); }; };
+// the main button: does the thing for the learner, then leads on (the second half of a double tap on the button before it does not count)
+export const lead = (k, foot, act, label = 'Show me') => { const t0 = performance.now(); foot.innerHTML = `<button class="btn main go">${label}</button>`; const b = $('.go', foot); let done = false; b.onclick = () => { if (!done && performance.now() - t0 > 400) { b.disabled = true; act(); } }; return (last = 'Continue') => { if (done) return; done = true; k.cont(foot, last); }; };
 
 export const wonders = k => ({
   turn(st, _, el, foot) {
@@ -45,7 +46,7 @@ export const wonders = k => ({
     el.innerHTML = `${k.ask(esc(x.h))}<div class="wnd wpair">${x.of.map(([c, e]) => `<button data-say="${esc(c)}">${solid(c)}<small>${esc(e)}</small></button>`).join('')}</div>`;
     // a guess, so nothing is marked: the answer lights up, and the two characters step together
     foot.innerHTML = '<button class="btn main go" disabled>Continue</button>'; const box = document.createElement('div'); box.className = 'opts'; box.innerHTML = st.opts.map(o => `<button>${esc(o)}</button>`).join(''); el.append(box);
-    box.onclick = e => { const b = e.target.closest('button'); if (!b || box.classList.contains('told')) return; box.classList.add('told'); for (const o of $$('button', box)) o.classList.add(o.textContent === x.o[0] ? 'yes' : 'no'); const w = $('.wnd', el); w.classList.add('as1'); w.insertAdjacentHTML('beforeend', cap({ p: x.p, e: x.o[0].toLowerCase() })); sfx('right'); speak(x.c); k.cont(foot); };
+    box.onclick = e => { const b = e.target.closest('button'); if (!b || box.classList.contains('told')) return; box.classList.add('told'); for (const o of $$('button', box)) o.classList.add(o.textContent === x.o[0] ? 'yes' : 'no'); const w = $('.wnd', el); w.classList.add('as1'); w.insertAdjacentHTML('beforeend', cap({ p: x.p, e: x.o[0].toLowerCase() })); b.classList.add('yrs'); if (b.textContent === x.o[0]) sfx('right'); speak(x.c); k.cont(foot); };
   },
   fuse(st, _, el, foot) {
     const x = k.run().u.wonders[st.n]; let n = 0; for (const a of x.add) if (SOLID[a[2]]) new Image().src = `art/turn/c-${SOLID[a[2]]}.webp`;
@@ -78,6 +79,6 @@ export const wonders = k => ({
   sky(st, _, el, foot) {
     const x = k.run().u.wonders[st.n], P = [[24, 18], [70, 10], [49, 28], [80, 36], [19, 45], [52, 53], [80, 62], [30, 70], [66, 82]];
     el.innerHTML = `${k.ask(esc(x.h))}<div class="wnd sky"><svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none"><polyline points="${P.map(p => p.join()).join(' ')}"/></svg>${x.i.map((r, i) => `<button class="wst" data-say="${esc(r[0])}" style="left:${P[i][0]}%;top:max(${P[i][1]}%,48px);--d:${i * 90}ms">${glyph(r[0])}<small>${esc(r[2])}</small></button>`).join('')}</div>`;
-    $('.wnd', el).addEventListener('click', e => { e.target.closest('.wst')?.classList.add('lglow'); }); k.cont(foot, 'Finish');
+    $('.wnd', el).addEventListener('click', e => { e.target.closest('.wst')?.classList.add('lglow'); }); k.cont(foot);
   }
 });

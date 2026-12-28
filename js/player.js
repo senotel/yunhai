@@ -925,7 +925,7 @@ const STEPS = {
     };
   }
 };
-Object.assign(STEPS, campSteps({ run: () => run, ask, kick, choices, judge, cont, voice, ears, full, next }));
+Object.assign(STEPS, campSteps({ run: () => run, ask, kick, choices, judge, cont, voice, ears, full, next, board }));
 // Which expected characters were heard, in order (longest common subsequence)
 export function hits(a, b) {
   const T = Array.from({ length: a.length + 1 }, () => Array(b.length + 1).fill(0));
@@ -967,7 +967,7 @@ export function finish(r) {
   // the result is the picture: the medal just earned, or the score, or the number of cards, set large
   // a low score is never set large: the page leads with what to do about it, and the count is small print
   const low = !medal && r.asked > 0 && score < 60, lost = (r.missed || []).filter(k => D.byKey[k]).length;
-  const read = r.node.n === 'z0' && !medal ? r.u.wonders.first.i.length : 0;   // the introduction ends with what can now be read
+  const read = r.node.n === 'z0' && !medal ? r.u.wonders.first.i.length + r.u.wonders.want.t.length + r.u.wonders.tea.n : 0;   // the introduction ends with what can now be read
   const n = r.deck ? r.n ?? D.words.filter(w => w.u === r.u.id).length : 0, gain = !medal && !read && !r.deck && taught.length, big = gain ? '' : read ? `<p class="fig num"><span data-to="${read}">${read}</span></p>` : low || medal || !r.asked && !r.deck ? '' : `<p class="fig num"><span data-to="${r.deck ? n : score}">${r.deck ? n : score}</span>${r.deck ? '' : '<small>%</small>'}</p>`;
   const stats = [r.asked && medal ? stat(score, 'Accuracy', '%') : '', taught.length && !gain ? stat(taught.length, taught.length === 1 ? 'New word' : 'New words') : '', stat(days, 'Day streak'), '<div><b class="num">+10</b><span>XP</span></div>'].filter(Boolean);
   const still = r.deck || low || !r.node || !r.u ? '' : openQ(r.u.id, medal ? 'chapter' : 'stop', nx && !same ? nx.split('.')[0] : '', !!state.done[r.u.id + '.s'] || r.node.type === 'story');

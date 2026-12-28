@@ -35,6 +35,7 @@ A chapter has ten stops: the goal, tones, new words, listening, new words, sente
 - A new idea is one picture and at most one short line. Sentences only use words already shown (`tests/camp.test.js`).
 - Tone questions are recordings of one real person (audio-cmn, CC BY-SA), checked by their pitch.
 - It ends by using the words in a situation, not by filling a gap.
+- The introduction (`z0`) ends with one whole sentence (`js/sentence.js`, `wonders.want` and `wonders.tea`): 我想学中文 is heard before it means anything, opened piece by piece, put back together, changed into 我想喝茶, and heard again. Both orders of the sentence that people really say are right (`js/orders.js`) and recorded.
 
 To write the next chapter: give its entry in `content/camp.json` its lines, shows, scenes and stops, run the two commands, run the tests.
 

@@ -6,7 +6,7 @@
 //   tune   a tone, followed with a finger while it is sung
 //   show   one idea on a screen, with its sound: nothing is asked before it was shown
 //   tone   one syllable, said by a person: which way does it move?
-//   (js/wonders.js has the introduction’s own: turn, two, fuse, same, sky)
+//   (js/wonders.js has the introduction’s own: turn, two, fuse, same, sky; js/sentence.js its end: whole, snap, swap, after)
 //   scene  a moment in English, and what to say in it
 import { D, $, $$, esc, photo, thumb, say, line, plain, loadArt } from './core.js';
 import { icon } from './icons.js';
@@ -15,6 +15,7 @@ import { current } from './paths.js';
 import { speak, loadVoice } from './audio.js';
 import { sfx } from './sfx.js';
 import { wonders } from './wonders.js';
+import { sentence } from './sentence.js';
 import { meet, you } from './meet.js';
 
 export const PACK = 17;                                   // its recordings: data/voice17.json
@@ -82,6 +83,7 @@ function singer() {
 // k: what every step in the player is made of (js/player.js)
 export const steps = k => ({
   ...wonders(k),
+  ...sentence(k),
   ...meet(k, alive),
   film(st, _, el, foot) {
     // under the film, and there for whoever comes back a step: its first picture, to watch it again, and the way on

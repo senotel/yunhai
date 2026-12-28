@@ -355,6 +355,11 @@
      "as": "sum",
      "b": "再 is “again”. 见 is “see”."
     },
+    "cha": {
+     "h": "Two new words",
+     "as": "sum",
+     "i": [["喝", "hē", "drink"], ["茶", "chá", "tea"], ["喝茶", "hē chá", "drink tea"]]
+    },
     "mel": {
      "h": "Say “ma” four ways, get four words",
      "as": "tones",
@@ -490,8 +495,8 @@
     [
      "An introduction to Chinese",
      "play",
-     "What Chinese is, in four minutes",
-     ["film", "arrive first", "turn shan", "show mel", "turn huo", "two volcano", "turn ren", "same be", "turn mu", "fuse rest", "turn yue", "fuse forest", "sky first"]
+     "What Chinese is, in five minutes",
+     ["film", "arrive first", "turn shan", "show mel", "turn huo", "two volcano", "turn ren", "same be", "turn mu", "fuse rest", "turn yue", "fuse forest", "sky first", "whole want", "snap want", "show cha", "swap tea", "after want"]
     ],
     [
      "The arrival",
@@ -661,6 +666,26 @@
     }
    },
    "wonders": {
+    "want": {
+     "h": "You’ll understand this in a minute",
+     "tap": "Tap each piece",
+     "put": "Put it back together",
+     "now": "What does it mean now?",
+     "got": "You understood that",
+     "miss": "Now you know",
+     "s": "我想学中文。",
+     "also": ["中文我想学。"],
+     "e": "I want to learn Chinese.",
+     "t": [["我", "wǒ", "I"], ["想", "xiǎng", "want to"], ["学", "xué", "learn"], ["中文", "Zhōngwén", "Chinese"]],
+     "at": [0.16, 0.35, 0.62, 0.86, 1.2],
+     "o": ["I want to learn Chinese", "I want to drink tea", "I am drinking tea"]
+    },
+    "tea": {
+     "h": "Change it to tea",
+     "n": 2,
+     "stay": ["我想", "I want to"],
+     "of": [["学中文", "learn Chinese", "我想学中文。"], ["喝茶", "drink tea", "我想喝茶。"]]
+    },
     "shan": {
      "c": "山",
      "p": "shān",
