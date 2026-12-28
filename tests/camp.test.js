@@ -55,30 +55,6 @@ test('the plan of HSK 1: every chapter is there under its name, and its line use
     for (const t of row[5].replace(/\*.*?\*/g, '').split(' ')) assert.ok(!/[\u4e00-\u9fff]/.test(t) || met.has(t), `${i + 1}: ${t}`);
   });
 });
-test('the introduction: nothing in it was not shown first, everything has its recording and its picture, and nothing is marked', () => {
-  const c = D.chapters[0], s = c.stops[0], W = c.wonders, rows = new Set(read('data/voice17.json').camp.map(r => r[0])), seen = new Set(); assert.equal(s.n, 'z0'); 
-  for (const q of s.q) {
-    const x = W[q.n]; if (['film', 'show', 'arrive'].includes(q.type)) continue; assert.ok(x, q.n);
-    if (q.type === 'turn') { seen.add(x.c); assert.ok(rows.has(x.c)); assert.ok(fs.statSync(new URL(`../art/turn/${q.n}.webp`, import.meta.url)).size < 9e5); }
-    if (q.type === 'two') { for (const [z] of x.of) assert.ok(seen.has(z), z); assert.deepEqual([...x.c], x.of.map(o => o[0])); assert.ok(rows.has(x.c)); seen.add(x.c); }
-    if (q.type === 'fuse') { assert.ok(seen.has(x.at[0])); for (const a of x.add) { assert.ok(seen.has(a[0])); assert.ok(rows.has(a[2])); seen.add(a[2]); } }
-    if (q.type === 'same') for (const i of x.i) assert.ok(rows.has(i[0] + x.v[0]));
-    if (q.type === 'whole') { x.t.forEach(t => seen.add(t[0])); assert.equal(x.t.map(t => t[0]).join('') + '。', x.s); assert.equal(x.at.length, x.t.map(t => t[0]).join('').length); }
-    if (q.type === 'sky') { assert.equal(x.i.length, 9); for (const i of x.i) assert.ok(seen.has(i[0]), i[0]); }
-  }
-});
-test('the introduction ends with a sentence: heard, opened, put together, changed, understood', async () => {
-  const c = D.chapters[0], q = c.stops[0].q, W = c.wonders, x = W.want, tea = W.tea, rows = read('data/voice17.json').camp, has = new Set(rows.map(r => r[0])), bare = s => s.replace(/[^\u4e00-\u9fff]/g, ''); const { rightOrder, ORDERS } = await import('../js/orders.js'), { kind } = await import('../js/vary.js');
-  assert.deepEqual(q.slice(-5).map(s => s.type), ['whole', 'snap', 'show', 'swap', 'after']); q.forEach((s, i) => assert.ok(!i || kind(s) !== kind(q[i - 1]), s.type));
-  const level = new Map(txt('content/hsk2026.tsv').trim().split('\n').slice(1).map(l => l.split('\t')).map(r => [r[4], r[1]])), cha = c.shows.cha.i, words = [...x.t.map(t => t[0]), cha[0][0], cha[1][0]]; for (const w of words) assert.equal(level.get(w), '1', w);
-  // every piece, every sentence, and each order that counts as right, usual and slow; the slow ones stand after all the others
-  const said = [...words, cha[2][0], ...tea.of.map(o => o[2]), x.s, ...(ORDERS.get(bare(x.s)) || []).map(o => o + '。')]; for (const t of said) { assert.ok(has.has(t), t); assert.ok(has.has('~' + t), '~' + t); }
-  const at = rows.findIndex(r => r[0][0] === '~'); assert.ok(rows.slice(at).every(r => r[0][0] === '~')); assert.equal(rows.reduce((n, r) => n + r[1], 0), fs.statSync(new URL('../voice/camp.mp3', import.meta.url)).size);
-  // the pieces are the sentence's own; every order a Chinese speaker would use is right, any other is not
-  assert.deepEqual(q.find(s => s.type === 'snap').tiles, x.t.map(t => t[0])); const eq = (a, b) => a === b; assert.equal(rightOrder('我想学中文', bare(x.s), eq), 'same'); assert.equal(rightOrder('中文我想学', bare(x.s), eq), 'other'); for (const no of ['想我学中文', '我学想中文', '我想中文学', '学中文我想']) assert.equal(rightOrder(no, bare(x.s), eq), '', no);
-  // the pattern: what stays is the same in both lines, and what is put in was taught before
-  for (const [z, , line] of tea.of) assert.equal(tea.stay[0] + z + '。', line); assert.equal(tea.of[1][0], cha[2][0]); assert.equal(tea.of.length, tea.n); assert.ok(x.at.every((t, i) => !i || t > x.at[i - 1])); assert.ok(x.now && x.got && x.miss && x.miss !== x.now); assert.equal(q.find(s => s.type === 'after').opts[0] + '.', x.e);
-});
 test('Progress and the dictionary give the same number of words for every HSK level', async () => {
   const src = fs.readFileSync(new URL('../js/progress-tab.js', import.meta.url), 'utf8').match(/ENTRIES = \{([^}]*)\}/)[1], E = Object.fromEntries(src.split(',').map(x => x.split(':').map(y => y.trim().replace(/'/g, '')))), s = JSON.parse(fs.readFileSync(new URL('../data/dict/c0.json', import.meta.url))).starts;
   ['1', '2', '3', '4', '5', '6', '7-9'].forEach((k, i) => assert.equal(+E[k], s[i + 1] - s[i], k));

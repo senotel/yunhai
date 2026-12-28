@@ -1,7 +1,7 @@
 // Base Camp: HSK 1 of Summit, for someone who has never read a character. content/camp.json -> tools/camp.py -> data/camp.json.
 // Its chapters are units like any other (id b1, b2 …) with stops of their own, so the road, the player, the medal and the cards treat them
 // alike; they never count as chapters of level 5. Here: which road Learn shows, bringing the data over, and the steps only beginners need:
-//   film   the opening: why anyone would want this (js/overture.js)
+//   begin  the introduction: a first sentence, built by the learner inside the clouds (js/begin.js)
 //   arrive a living place, and what is happening there: every stop is one moment of a journey (js/place.js)
 //   tune   a tone, followed with a finger while it is sung
 //   show   one idea on a screen, with its sound: nothing is asked before it was shown
@@ -85,10 +85,10 @@ export const steps = k => ({
   ...wonders(k),
   ...sentence(k),
   ...meet(k, alive),
-  film(st, _, el, foot) {
-    // under the film, and there for whoever comes back a step: its first picture, to watch it again, and the way on
-    el.innerHTML = `<button class="fagain" aria-label="Watch the film"><img src="film/start.jpg" alt=""><i>${icon('play')}</i></button>`; k.cont(foot);
-    const roll = () => import('./overture.js').then(m => { if (el.isConnected) m.opening({ done: () => { if (el.isConnected) k.next(); } }); }, () => k.next()); el.firstChild.onclick = roll; roll();
+  begin(st, _, el, foot) {
+    // under the introduction, and there for whoever closed it: the mark, and the way in again
+    el.innerHTML = `<button class="bgagain" aria-label="Start the introduction"><i class="ymk" aria-hidden="true"></i></button><h1 class="mid">An introduction to Chinese</h1>`;
+    const roll = () => import('./begin.js').then(m => { if (el.isConnected) m.opening({ done: () => { if (el.isConnected) k.next(); }, left: () => { if (el.isConnected) $('.quit')?.click(); } }); }, () => k.next()); k.cont(foot, 'Start'); $('.go', foot).onclick = roll; el.firstChild.onclick = roll; roll();
   },
   arrive(st, _, el, foot) {
     const x = k.run().u.places[st.n]; el.innerHTML = `<div class="arw"><h1>${esc(x.h)}</h1><p>${esc(x.l)}</p></div>`; k.cont(foot, x.go || 'Go in');

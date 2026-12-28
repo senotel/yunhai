@@ -33,7 +33,6 @@ import { whyUsual } from './usual.js';
 import { noteFor, trailSteps, PAIRS } from './natural.js';
 import { naturalSteps } from './natural-steps.js';
 import { FIRST, firstSteps } from './first-lesson.js';
-import { aheadHTML, wireAhead, pledgeHTML, wirePledge } from './ahead.js';
 import { courseOf } from './paths.js';
 import { tookMinutes } from './minutes.js';
 import { alive, steps as campSteps, queue as campQueue } from './camp.js';
@@ -130,7 +129,7 @@ function finishFirst(r) {
 }
 // A stop of Base Camp: its steps are written out in the course data, so nothing is chosen here but the order of the choices
 async function openStop(u, node, id) {
-  const sig = 'c2' + node.q.map(s => s.type + (s.k || s.n || s.s || '')).join(), old = stashed(id, sig), q = old?.q || [...campQueue(node, shuffle), ...(u.id === 'b1' && node.n === 'z0' ? [{ type: 'ahead' }, { type: 'pledge' }] : [])]; warm('camp');
+  const sig = 'c3' + node.q.map(s => s.type + (s.k || s.n || s.s || '')).join(), old = stashed(id, sig), q = old?.q || [...campQueue(node, shuffle)]; warm('camp');
   const none = { chats: [], says: [], notes: [], chars: [], talks: [], dialogues: [] }, unit = { ...none, id: u.id, lessons: [{ words: u.words.map(w => w.k) }], pics: u.pics };
   u.words.forEach(w => { pyOf[w.w] ||= w.p; }); if (!old) q.splice(0, q.length, ...mixed(q, unit, null, D.camp.units.slice(0, D.camp.units.indexOf(u)).flatMap(x => x.words || []).map(w => w.k)));
   run = { id, i: 0, n: q.length, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0, ...old, q, unit, u, node, ink: u.ink, sig, at: 0 }; pct = 100 * run.i / run.n; shell(); draw();
@@ -963,8 +962,6 @@ const STEPS = {
   }
 };
 Object.assign(STEPS, {
-  ahead(st, _, el, foot) { el.innerHTML = `${ask('Where this can take you')}${aheadHTML()}`; cont(foot, 'Slide to HSK 5'); const b = $('.go', foot); b.disabled = true; wireAhead(el, lv => { if (lv >= 5 && b.disabled) { b.disabled = false; b.textContent = 'Continue'; } }); },
-  pledge(st, _, el, foot) { el.innerHTML = `${ask('What are you learning for?')}${pledgeHTML()}`; wirePledge(el, foot, () => { if (el.isConnected && !el.closest('.out')) next(); }); }
 }, naturalSteps({ ask, choices, judge, cont, voice, ears }), firstSteps({ run: () => run, ask, choices, judge, cont, voice, ears, next }), campSteps({ run: () => run, ask, kick, choices, judge, cont, voice, ears, full, next, board }));
 // Which expected characters were heard, in order (longest common subsequence)
 export function hits(a, b) {
@@ -1003,20 +1000,20 @@ export function finish(r) {
   const [t1, t2] = r.sp || [0, 0], quicker = t1 && t2 && t2 < t1 ? Math.round(100 * (1 - t2 / t1)) : 0;
   if (r.made) return finishMade(r, score, taught);
   const medal = complete(id, score), again = r.u.camp ? r.u.id + '.more' : '', nx = r.node.n === 'more' ? again : after(id) || again, ks = taught.length ? taught : r.missed || [], same = nx && nx.split('.')[0] === r.u.id, nn = nx && (nx === again ? { t: 'Another round' } : nodeOf(nx));
+  if (r.u.id === 'b1' && r.node.n === 'z0') { run = null; settled(); location.replace('#' + nx); return; }   // the introduction has its own ending: straight on
   const days = streak();
   const stat = (v, label, unit = '') => `<div><b class="num"><span data-to="${v}">${v}</span>${unit}</b><span>${label}</span></div>`;
   // the result is the picture: the medal just earned, or the score, or the number of cards, set large
   // a low score is never set large: the page leads with what to do about it, and the count is small print
   const low = !medal && r.asked > 0 && score < 60, lost = (r.missed || []).filter(k => D.byKey[k]).length;
-  const read = r.node.n === 'z0' && !medal ? r.u.wonders.first.i.length + r.u.wonders.want.t.length + r.u.wonders.tea.n : 0;   // the introduction ends with what can now be read
-  const n = r.deck ? r.n ?? D.words.filter(w => w.u === r.u.id).length : 0, gain = !medal && !read && !r.deck && taught.length, big = gain ? '' : read ? `<p class="fig num"><span data-to="${read}">${read}</span></p>` : low || medal || !r.asked && !r.deck ? '' : `<p class="fig num"><span data-to="${r.deck ? n : score}">${r.deck ? n : score}</span>${r.deck ? '' : '<small>%</small>'}</p>`;
+  const n = r.deck ? r.n ?? D.words.filter(w => w.u === r.u.id).length : 0, gain = !medal && !r.deck && taught.length, big = gain ? '' : low || medal || !r.asked && !r.deck ? '' : `<p class="fig num"><span data-to="${r.deck ? n : score}">${r.deck ? n : score}</span>${r.deck ? '' : '<small>%</small>'}</p>`;
   const stats = [r.asked && medal ? stat(score, 'Accuracy', '%') : '', taught.length && !gain ? stat(taught.length, taught.length === 1 ? 'New word' : 'New words') : '', stat(days, 'Day streak'), '<div><b class="num">+10</b><span>XP</span></div>'].filter(Boolean);
   const still = r.deck || low || !r.node || !r.u ? '' : openQ(r.u.id, medal ? 'chapter' : 'stop', nx && !same ? nx.split('.')[0] : '', !!state.done[r.u.id + '.s'] || r.node.type === 'story');
   const nh = same && !low && nn.type === 'lesson' && r.unit?.open?.[+nn.n[1] - 1];
   // a stop that taught words ends with them, large, before any number: what the learner takes home
   const met = ks.length ? `${gain ? '' : `<h3>${taught.length ? 'Words you met' : 'Worth another look'}</h3>`}<ul class="recap card${gain ? ' gain' : ''}">${ks.map(k => D.byKey[k]).filter(Boolean).map(recapRow).join('')}</ul>` : '';
   look(false, false, true); main.innerHTML = `<div class="play end">${medal ? `<div class="won">${medalOf(r.u, 'xl')}</div>` : `<p class="kick">${esc(nodeTitle(r.u, r.node))} · ${esc(r.u.en)}</p>${big}`}
-    <h1${big || medal ? '' : ' class="solo"'}>${medal ? 'Chapter complete' : gain ? `${gain} new word${gain === 1 ? '' : 's'}` : low ? lost ? `${lost} word${lost === 1 ? '' : 's'} to look at again` : 'Worth one more go' : read ? 'Words you can read' : r.deck ? `Card${n === 1 ? '' : 's'} reviewed` : score >= 90 ? 'Sharp work' : `${esc(r.node.t)} complete`}</h1>${medal ? `<p class="lead">${esc(r.u.en)}</p>` : gain && !low ? r.asked ? `<p class="lead lowl"><small class="num">${score}% right first time</small></p>` : '' : low ? `<p class="lead lowl"><small class="num">${gain ? lost ? `${lost} to look at again` : 'Worth one more go' : `${r.right} of ${r.asked} right first time`}</small></p>` : ''}
+    <h1${big || medal ? '' : ' class="solo"'}>${medal ? 'Chapter complete' : gain ? `${gain} new word${gain === 1 ? '' : 's'}` : low ? lost ? `${lost} word${lost === 1 ? '' : 's'} to look at again` : 'Worth one more go' : r.deck ? `Card${n === 1 ? '' : 's'} reviewed` : score >= 90 ? 'Sharp work' : `${esc(r.node.t)} complete`}</h1>${medal ? `<p class="lead">${esc(r.u.en)}</p>` : gain && !low ? r.asked ? `<p class="lead lowl"><small class="num">${score}% right first time</small></p>` : '' : low ? `<p class="lead lowl"><small class="num">${gain ? lost ? `${lost} to look at again` : 'Worth one more go' : `${r.right} of ${r.asked} right first time`}</small></p>` : ''}
     ${gain ? met : ''}<div class="score">${stats.join('')}</div>${nh ? `<a class="card nexth" href="#${nx}">${photo(openPic(r.unit, nh))}<b>${esc(nh.q)}</b></a>` : ''}${still && (medal || r.node.type === 'story') ? `<div class="hookb"><small>${medal ? 'Next chapter' : 'Still open'}</small><p>${esc(still)}</p></div>` : ''}${quicker >= 5 ? `<p class="pace num">${icon('bolt')}Second time through: ${quicker}% quicker</p>` : ''}
     ${gain ? '' : met}${again && again !== nx && !low && r.node.n !== 'z0' ? `<a class="btn soft again" href="#${again}">${icon('redo')}Another round</a>` : ''}</div>
     <footer class="foot endf">${nx && !low ? `<a class="btn main go" href="#${nx}" aria-label="${same ? `Next: ${esc(nn.t)}` : 'Start the next chapter'}">${nx === again ? 'Another round' : 'Next'}${icon('right')}</a><a class="btn soft" data-back href="#learn">Done</a>` : low ? `<button class="btn main re1">Go again${icon('redo')}</button><a class="btn soft go" data-back href="#learn">Done</a>` : `<a class="btn main go" data-back href="#learn">Done</a>`}${nx && !low || low ? '' : nx ? `<a class="btn soft" href="#${nx}" aria-label="${same ? `Next: ${esc(nn.t)}` : 'Start the next chapter'}">Next${icon('right')}</a>` : ''}</footer>`;

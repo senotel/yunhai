@@ -58,7 +58,7 @@ def chapter(c, n):
         if a in ('whole', 'snap', 'swap', 'after'):                       # the end of the introduction: one sentence (js/sentence.js)
             x = c['wonders'][r[0]]; return {'type': a, 'n': r[0], **({'tiles': [t[0] for t in x['t']]} if a == 'snap' else {'opts': x['o']} if a == 'after' else {})}
         if a in ('turn', 'two', 'fuse', 'same', 'sky'): assert r[0] in c['wonders'], q; return {'type': a, 'n': r[0], **({'opts': c['wonders'][r[0]]['o']} if a == 'two' else {})}
-        if a in ('goal', 'film'): return {'type': a}
+        if a in ('goal', 'begin'): return {'type': a}
         if a == 'arrive': assert r[0] in c['places'], q; return {'type': a, 'n': r[0]}
         if a == 'tune': return {'type': a, 's': marked(r[0][:-1], int(r[0][-1])), 'n': int(r[0][-1])}
         raise SystemExit('no such step: ' + q)
