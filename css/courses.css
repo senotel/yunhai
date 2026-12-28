@@ -174,3 +174,6 @@ html:has(body.playing){scroll-padding:70px 0 116px}
 .is-slot .wadd{flex-wrap:wrap}.is-slot .wti{max-width:100%}.is-slot .wti b[lang=en],.mtk.hole b[lang=en]{white-space:nowrap}.is-slot .wti b[lang=en]{font-size:min(28px,calc((100vw - 90px)/var(--n)*1.7))}.mrw{max-width:100%}.mtk.hole b[lang=en]{font-size:min(1em,calc((100vw - 90px)/var(--n,8)*1.7))}
 @media(max-height:620px){.fuse .wcap{bottom:14px}.fuse .wbase{bottom:78px;top:4px}}
 .show-new .is-slot .mtk small{display:none}
+/* over a bright photo the bar at the top stands on a soft light of its own, so the arrows and the progress are always easy to see */
+:root:has(#bd) .play:has(.pane.pict.is-word:not(.out)) .ptop::before{opacity:1;background:linear-gradient(light-dark(#ffffffd9,#0e0e10d1) 30%,light-dark(#ffffff00,#0e0e1000));-webkit-backdrop-filter:none;backdrop-filter:none;-webkit-mask:none;mask:none;inset:0 -50vw -34px}
+:root:has(#bd) .play:has(.pane.pict.is-word:not(.out)) .track{background:light-dark(#0000002e,#ffffff3d)}:root:has(#bd) .play:has(.pane.pict.is-word:not(.out)) .hop:disabled{opacity:.55}
