@@ -73,7 +73,7 @@ Paid services, listed only for comparison and not used: Azure neural voices abou
 
 | Source | What | Licence | Use for us |
 |---|---|---|---|
-| audio-cmn (Shtooka, Yue Tan) | 8,596 single words, one woman, clean studio sound | CC BY-SA 4.0 | **In use**: 3,0xx of our words and tiles (section 7) |
+| audio-cmn (Shtooka, Yue Tan) | 8,596 single words, one woman, clean studio sound | CC BY-SA 4.0 | **In use**: 3,166 of our words and tiles (section 7) |
 | audio-cmn syllables (Chen Wang) | 1,707 syllables with tones | CC BY-SA 4.0 | reference syllables for our checks; a second voice for lone characters if wanted |
 | Lingua Libre on Wikimedia Commons | single words by volunteers (the first 1,000 Mandarin files: CanonNi, Fake estate, Luilui6666, Jouketou and others) | CC BY-SA 4.0 or CC0 per file | could fill words audio-cmn lacks, with a second speaker. Blocked for now: the Commons API answers our address with "too many requests", and the files are on upload.wikimedia.org |
 | Tatoeba | sentences read by volunteers | chosen by each speaker: CC BY, CC BY-NC, or none | few of our sentences exist there word for word; many clips are non-commercial. Useful as a reference for natural sentence melody, not as course audio |

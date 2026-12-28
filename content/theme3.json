@@ -6,7 +6,7 @@
    "zh": "走进厨房",
    "lessons": [
     {
-     "en": "Breakfast at Uncle Wang’s",
+     "en": "Breakfast at Uncle Wang's",
      "zh": "王大爷家的早饭",
      "words": [
       {
@@ -15,9 +15,11 @@
        "s": "奶奶 烤 的 饼 特别 香 ， 我 一下子 吃 了 两 张 。",
        "e": "The flatbread Grandma bakes smells wonderful; I ate two pieces in no time.",
        "x": [
-        "豆浆",
-        "米饭"
-       ]
+        "电影",
+        "天气"
+       ],
+       "s2": "饼 掉 到 地 上 ， 他 捡 起来 擦 了 擦 就 吃 了 。",
+       "e2": "The flatbread fell on the floor. He picked it up, gave it a wipe and ate it."
       },
       {
        "k": "炸",
@@ -25,43 +27,47 @@
        "s": "他 把 鱼 放 进 热 油 里 炸 了 五 分钟 。",
        "e": "He put the fish in hot oil and deep-fried it for five minutes.",
        "x": [
-        "切",
-        "咬"
+        "穿",
+        "借"
        ],
-       "s2": "师傅 正在 油 里 炸 饼 。",
-       "e2": "The cook is deep-frying flatbreads in oil."
+       "s2": "姥爷 爱 吃 炸 的 东西 ， 医生 一 说 ， 他 就 躲 起来 。",
+       "e2": "Grandpa loves fried food. As soon as the doctor mentions it, he hides."
       },
       {
        "k": "油条",
        "g": "fried dough stick",
-       "s": "刚 炸 好 的 油条 很 香 。",
-       "e": "Fried dough sticks smell wonderful fresh from the pan.",
+       "s": "早上 来 一 根 刚 炸 好 的 油条 ， 再 喝 一 碗 豆浆 ， 真 舒服 。",
+       "e": "A freshly fried dough stick in the morning with a bowl of soy milk is just perfect.",
        "x": [
-        "大米",
-        "牛奶"
+        "季节",
+        "颜色"
        ],
-       "s2": "这 家 的 油条 很 好吃 。",
-       "e2": "The fried dough sticks here are delicious."
+       "s2": "他 从 楼梯 上 摔 下来 ， 手 里 的 油条 却 没 掉 。",
+       "e2": "He fell down the stairs, but he never let go of his dough stick."
       },
       {
        "k": "豆浆",
        "g": "soy milk",
-       "s": "这 杯 豆浆 是 早上 刚 做 的 ， 没有 加 糖 。",
-       "e": "This soya milk was made fresh this morning, with no sugar.",
+       "s": "这 杯 豆浆 是 用 黄豆 做 的 ， 没有 加 糖 。",
+       "e": "This cup of soy milk is made from soybeans, with no added sugar.",
        "x": [
-        "绿茶",
-        "果汁"
-       ]
+        "筷子",
+        "帽子"
+       ],
+       "s2": "开水 洒 了 ， 豆浆 也 洒 了 ， 这 个 早上 真 糟糕 。",
+       "e2": "The hot water got spilled, and so did the soy milk. What an awful morning."
       },
       {
        "k": "煮",
        "g": "to boil, to cook in water",
        "s": "水 开 了 ， 把 饺子 放 进去 煮 十 分钟 就 好 了 。",
-       "e": "The water’s boiling; put the dumplings in and boil them for ten minutes, and they’re done.",
+       "e": "The water's boiling; put the dumplings in and boil them for ten minutes, and they're done.",
        "x": [
-        "切",
-        "喂"
-       ]
+        "骑",
+        "唱"
+       ],
+       "s2": "她 一边 煮 面 一边 看 手机 ， 结果 锅 都 烧 黑 了 。",
+       "e2": "She was looking at her phone while she cooked the noodles, and the pan got burnt black."
       },
       {
        "k": "玉米",
@@ -69,11 +75,11 @@
        "s": "秋天 到 了 ， 地 里 的 玉米 长 得 比 人 还 高 。",
        "e": "Autumn is here, and the corn in the fields has grown taller than a person.",
        "x": [
-        "豆浆",
-        "油条"
+        "筷子",
+        "雨伞"
        ],
-       "s2": "这 块 地 种 的 是 玉米 。",
-       "e2": "This field is planted with maize."
+       "s2": "傍晚 ， 爷爷 在 院子 里 烤 玉米 ， 邻居 家 的 孩子 都 来 了 。",
+       "e2": "At dusk Grandpa was roasting corn in the yard, and all the neighbours' children turned up."
       },
       {
        "k": "主食",
@@ -81,24 +87,28 @@
        "s": "北方人 常 吃 面 ， 南方人 的 主食 多 是 米饭 。",
        "e": "Northerners often eat noodles, while the staple food of southerners is mostly rice.",
        "x": [
-        "饮料",
-        "水果"
-       ]
+        "护照",
+        "新闻"
+       ],
+       "s2": "他 在 减肥 ， 晚饭 不 吃 主食 ， 一 到 半夜 就 饿 。",
+       "e2": "He's trying to lose weight and has no rice or noodles at dinner, so by midnight he's always hungry."
       },
       {
        "k": "大米",
        "g": "(uncooked) rice",
-       "s": "妈妈 买 了 十 斤 大米 。",
-       "e": "Mom bought five kilos of rice.",
+       "s": "用 东北 产 的 大米 做 出来 的 饭 特别 香 。",
+       "e": "Rice from the Northeast smells especially good when it's cooked.",
        "x": [
-        "黄瓜",
-        "豆浆"
-       ]
+        "椅子",
+        "铅笔"
+       ],
+       "s2": "大米 洒 了 一 地 ， 院子 里 的 小鸟 高兴 极了 。",
+       "e2": "Rice got spilled all over the ground, and the little birds in the yard were delighted."
       }
      ],
      "grammar": {
       "p": "拿……当……",
-      "n": "“Take A as B”, i.e. treat or use A as if it were B. It is more colloquial than 把……当作……. Remember that A comes right after 拿 and B right after 当.",
+      "n": "\"Take A as B\", i.e. treat or use A as if it were B. It is more colloquial than 把……当作……. Remember that A comes right after 拿 and B right after 当.",
       "ex": [
        {
         "s": "很多 北方人 拿 饼 当 主食 。",
@@ -106,7 +116,11 @@
        },
        {
         "s": "他 工作 太 忙 ， 常常 拿 饼干 当 午饭 。",
-        "e": "He’s so busy at work that he often has cookies for lunch."
+        "e": "He's so busy at work that he often has biscuits for lunch."
+       },
+       {
+        "s": "他 拿 日历 当 本子 ， 上面 写 满 了 电话 。",
+        "e": "He uses the calendar as a notebook. It is covered in phone numbers."
        }
       ]
      },
@@ -119,27 +133,47 @@
       {
        "w": "林晓雨",
        "s": "是 啊 ， 在 上海 习惯 了 。",
-       "e": "Yes, I got used to it in Shanghai."
+       "e": "Yes, I got used to it in Shanghai.",
+       "how": "build",
+       "cue": "Say yes, you got used to it in Shanghai.",
+       "x": []
       },
       {
        "w": "王大爷",
        "s": "那 怎么 行 ！ 来 ， 我 给 你 炸 几 根 油条 。",
-       "e": "That won’t do! Come on, I’ll fry you some dough sticks."
+       "e": "That won't do! Come on, I'll fry you some dough sticks."
       },
       {
        "w": "林晓雨",
        "s": "您 太 客气 了 。 有 豆浆 吗 ？",
-       "e": "You’re too kind. Is there any soy milk?"
+       "e": "You're too kind. Is there any soy milk?",
+       "how": "build",
+       "cue": "Say he's too kind. Then ask if there's any soy milk.",
+       "x": []
       },
       {
        "w": "王大爷",
        "s": "有 ， 刚 煮 好 的 ， 还 热 着 呢 。",
-       "e": "There is. I’ve just boiled it, and it’s still hot."
+       "e": "There is. I've just boiled it, and it's still hot."
       },
       {
        "w": "林晓雨",
        "s": "这 张 饼 是 用 什么 做 的 ？ 真 香 。",
-       "e": "What’s this flatbread made of? It smells great."
+       "e": "What's this flatbread made of? It smells great.",
+       "how": "pick",
+       "cue": "Ask what the flatbread is made of, and say how good it smells.",
+       "x": [
+        {
+         "s": "这 根 油条 是 谁 炸 的 ？ 真 香 。",
+         "e": "Who fried this dough stick? It smells great.",
+         "why": "油条 is a fried dough stick. The flatbread is 饼, and 谁 asks who, not what."
+        },
+        {
+         "s": "这 张 饼 放 了 几 天 了 ？ 真 硬 。",
+         "e": "How many days has this flatbread been here? It's so hard.",
+         "why": "放了几天 asks how old it is, and 硬 is hard. You want to know what it is made of: 用什么做的."
+        }
+       ]
       },
       {
        "w": "王大爷",
@@ -149,7 +183,21 @@
       {
        "w": "林晓雨",
        "s": "以后 早饭 我 就 来 您 家 吃 了 ！",
-       "e": "From now on I’m coming to your place for breakfast!"
+       "e": "From now on I'm coming to your place for breakfast!",
+       "how": "pick",
+       "cue": "Say that from now on you'll come to his place for breakfast.",
+       "x": [
+        {
+         "s": "以后 早饭 您 就 来 我 家 吃 吧 ！",
+         "e": "From now on, come to my place for breakfast!",
+         "why": "This invites him to your home. You want to eat at his: 来您家."
+        },
+        {
+         "s": "以后 早饭 我 就 不 吃 了 ！",
+         "e": "From now on I won't have breakfast any more!",
+         "why": "不吃 means not eating at all. You mean the opposite."
+        }
+       ]
       }
      ],
      "qs": [
@@ -171,7 +219,8 @@
        ],
        "a": 0
       }
-     ]
+     ],
+     "me": "林晓雨"
     },
     {
      "en": "At the vegetable market",
@@ -183,31 +232,35 @@
        "s": "医生 让 我 少 吃 肉 ， 多 吃 新鲜 的 蔬菜 。",
        "e": "The doctor told me to eat less meat and more fresh vegetables.",
        "x": [
-        "热量",
-        "饮料"
-       ]
+        "毛巾",
+        "报纸"
+       ],
+       "s2": "冰箱 里 的 蔬菜 忘 了 吃 ， 都 臭 了 。",
+       "e2": "We forgot to eat the vegetables in the fridge, and now they smell."
       },
       {
        "k": "番茄",
        "g": "tomato",
-       "s": "番茄 是 蔬菜 而 不是 水果 。",
-       "e": "The tomato is a vegetable, not a fruit.",
+       "s": "番茄 还 没 红 ， 现在 吃 会 有点儿 酸 。",
+       "e": "The tomatoes aren't red yet; they'd be a bit sour now.",
        "x": [
-        "黄瓜",
-        "豆腐"
+        "天气",
+        "季节"
        ],
-       "s2": "他 在 他 的 花园 种 番茄 。",
-       "e2": "He grows tomatoes in his garden."
+       "s2": "他 随手 把 番茄 放 在 椅子 上 ， 后来 自己 坐 了 上去 。",
+       "e2": "He put the tomatoes down on a chair without thinking, and later he sat on them."
       },
       {
        "k": "黄瓜",
        "g": "cucumber",
-       "s": "天气 热 的 时候 ， 我 喜欢 吃 黄瓜 做 的 凉菜 。",
-       "e": "When it’s hot, I like cold dishes made with cucumber.",
+       "s": "把 黄瓜 切 成 片 ， 加 点儿 盐 ， 就是 一 道 凉菜 。",
+       "e": "Slice the cucumber, add a little salt, and you have a cold dish.",
        "x": [
-        "大米",
-        "豆浆"
-       ]
+        "眼睛",
+        "办法"
+       ],
+       "s2": "奶奶 把 黄瓜 片 贴 在 脸 上 ， 把 宝贝 吓 哭 了 。",
+       "e2": "Grandma stuck slices of cucumber on her face and scared the baby into tears."
       },
       {
        "k": "土豆",
@@ -215,21 +268,23 @@
        "s": "土豆 是 长 在 土 里 的 ， 做 菜 以前 要 好好 洗 一 洗 。",
        "e": "Potatoes grow in the soil, so wash them well before cooking.",
        "x": [
-        "番茄",
-        "豆腐"
+        "牛奶",
+        "空气"
        ],
-       "s2": "让 我们 来 煮 土豆 吧 ！",
-       "e2": "Let’s boil potatoes."
+       "s2": "停电 那天 晚上 ， 我们 在 院子 里 烤 土豆 ， 玩 到 半夜 。",
+       "e2": "The night the power went off, we baked potatoes in the yard and stayed up until midnight."
       },
       {
        "k": "豆腐",
        "g": "tofu, bean curd",
-       "s": "好 ， 那 我 就 要 一 碗 豆腐 面 。",
-       "e": "Good, then I’ll have a bowl of the tofu noodles.",
+       "s": "豆腐 是 用 黄豆 做 的 ， 牙 不 好 的 老人 也 能 吃 。",
+       "e": "Tofu is made from soybeans; even old people with bad teeth can eat it.",
        "x": [
-        "黄瓜",
-        "玉米"
-       ]
+        "毛衣",
+        "衬衫"
+       ],
+       "s2": "豆腐 从 袋子 里 掉 出来 ， 全 碎 了 。",
+       "e2": "The tofu fell out of the bag and broke into pieces."
       },
       {
        "k": "挑",
@@ -237,9 +292,11 @@
        "s": "他 挑 了 半天 ， 才 买 了 两 个 西瓜 。",
        "e": "He spent ages choosing before he bought two watermelons.",
        "x": [
-        "咬",
-        "炸"
-       ]
+        "迟到",
+        "毕业"
+       ],
+       "s2": "姥姥 挑 了 一 把 淡 蓝色 的 扇子 ， 送 给 客人 。",
+       "e2": "Grandma chose a pale blue fan and gave it to the guest."
       },
       {
        "k": "品种",
@@ -247,24 +304,28 @@
        "s": "这里 的 苹果 品种 很 多 ， 有的 甜 ， 有的 酸 。",
        "e": "There are many varieties of apple here; some are sweet, some are sour.",
        "x": [
-        "价钱",
-        "时间"
-       ]
+        "作业",
+        "生日"
+       ],
+       "s2": "宠物 店 里 狗 的 品种 很 多 ， 她 却 只 喜欢 那 只 小猫 。",
+       "e2": "The pet shop has lots of breeds of dog, but all she likes is that kitten."
       },
       {
        "k": "吨",
        "g": "ton (1,000 kg)",
-       "s": "这 辆 大 车 一 次 能 拉 二十 吨 蔬菜 。",
-       "e": "This big truck can carry twenty tonnes of vegetables at a time.",
+       "s": "这 辆 大 货车 一 次 能 运 二十 吨 蔬菜 。",
+       "e": "This big truck can carry twenty tons of vegetables in one trip.",
        "x": [
-        "副",
-        "句"
-       ]
+        "岁",
+        "次"
+       ],
+       "s2": "妈妈 看 着 我 的 箱子 问 ： “ 你 带 了 一 吨 书 吗 ？ ”",
+       "e2": "Mum looked at my suitcase and asked, “Did you pack a ton of books?”"
       }
      ],
      "grammar": {
       "p": "非……不可",
-      "n": "“Must; insist on”: a double negative meaning that nothing else will do. It can show necessity or a person’s stubborn wish. 不可 closes the pattern; in speech it is sometimes left out.",
+      "n": "\"Must; insist on\": a double negative meaning that nothing else will do. It can show necessity or a person's stubborn wish. 不可 closes the pattern; in speech it is sometimes left out.",
       "ex": [
        {
         "s": "要 做 好 这 道 菜 ， 非 用 新鲜 的 番茄 不可 。",
@@ -273,6 +334,10 @@
        {
         "s": "他 非 自己 挑 不可 ， 谁 说 都 没用 。",
         "e": "He insists on choosing them himself, and nobody can talk him out of it."
+       },
+       {
+        "s": "孩子 非 要 那个 红 气球 不可 ， 在 店 里 又 哭 又 闹 。",
+        "e": "The child just had to have that red balloon, and cried and made a scene in the shop."
        }
       ]
      },
@@ -280,27 +345,44 @@
       {
        "w": "老板",
        "s": "两 位 看看 ， 今天 的 蔬菜 都 是 早上 刚 到 的 。",
-       "e": "Have a look, you two. All today’s vegetables came in this morning."
+       "e": "Have a look, you two. All today's vegetables came in this morning."
       },
       {
        "w": "林晓雨",
        "s": "番茄 怎么 卖 ？ 我 要 两 斤 。",
-       "e": "How much are the tomatoes? I’ll take two jin."
+       "e": "How much are the tomatoes? I'll take two jin.",
+       "how": "pick",
+       "cue": "Ask the price of the tomatoes and say you want two jin (one kilo).",
+       "x": [
+        {
+         "s": "番茄 怎么 卖 ？ 我 要 两 吨 。",
+         "e": "How much are the tomatoes? I'll take two tons.",
+         "why": "吨 is a thousand kilos. 斤 is half a kilo."
+        },
+        {
+         "s": "黄瓜 怎么 卖 ？ 我 要 两 斤 。",
+         "e": "How much are the cucumbers? I'll take two jin.",
+         "why": "黄瓜 is a cucumber. A tomato is 番茄."
+        }
+       ]
       },
       {
        "w": "王大爷",
        "s": "别 急 ， 得 先 挑 一 挑 。 这 几 个 还 没 熟 。",
-       "e": "Not so fast, we have to pick them over first. These few aren’t ripe yet."
+       "e": "Not so fast, we have to pick them over first. These few aren't ripe yet."
       },
       {
        "w": "林晓雨",
        "s": "那 黄瓜 呢 ？ 我 看 都 差不多 。",
-       "e": "What about the cucumbers? They all look the same to me."
+       "e": "What about the cucumbers? They all look the same to me.",
+       "how": "build",
+       "cue": "Ask about the cucumbers. Say they all look much the same to you.",
+       "x": []
       },
       {
        "w": "王大爷",
        "s": "品种 不同 ， 这 种 小 的 更 好吃 。",
-       "e": "They’re different varieties. These small ones taste better."
+       "e": "They're different varieties. These small ones taste better."
       },
       {
        "w": "老板",
@@ -315,7 +397,21 @@
       {
        "w": "林晓雨",
        "s": "王大爷 ， 咱们 又 不 是 要 买 一 吨 ！",
-       "e": "Uncle Wang, we’re not here to buy a ton!"
+       "e": "Uncle Wang, we're not here to buy a ton!",
+       "how": "pick",
+       "cue": "He keeps on buying. Tell him you two aren't here to buy a ton.",
+       "x": [
+        {
+         "s": "王大爷 ， 咱们 再 买 一 吨 吧 ！",
+         "e": "Uncle Wang, let's buy another ton!",
+         "why": "This asks for more. You think it is already too much."
+        },
+        {
+         "s": "王大爷 ， 您 还 没 给 钱 呢 ！",
+         "e": "Uncle Wang, you haven't paid yet!",
+         "why": "This is about paying, not about how much he is buying."
+        }
+       ]
       }
      ],
      "qs": [
@@ -337,7 +433,8 @@
        ],
        "a": 0
       }
-     ]
+     ],
+     "me": "林晓雨"
     },
     {
      "en": "A cooking lesson",
@@ -347,43 +444,49 @@
        "k": "请教",
        "g": "to ask for advice, to consult",
        "s": "有 个 问题 我 想 请教 您 ， 您 现在 方便 吗 ？",
-       "e": "There’s a question I’d like to ask your advice on. Is now a good time?",
+       "e": "There's a question I'd like to ask your advice on. Is now a good time?",
        "x": [
-        "拒绝",
-        "批评"
-       ]
+        "下雪",
+        "睡觉"
+       ],
+       "s2": "小狗 几 天 不 吃 东西 ， 我 只好 去 请教 宠物 店 的 老板 。",
+       "e2": "My puppy hasn't eaten for days, so I had to go and ask the pet shop owner for advice."
       },
       {
        "k": "切",
        "g": "to cut, to slice",
-       "s": "请 帮 我 切 一下 西瓜 ， 大家 都 想 吃 。",
-       "e": "Please cut the watermelon for me. Everyone wants some.",
+       "s": "请 把 这 个 西瓜 切 成 八 块 ， 每 人 一 块 。",
+       "e": "Please cut this watermelon into eight pieces, one for each person.",
        "x": [
-        "煮",
-        "喂"
+        "唱",
+        "借"
        ],
-       "s2": "这 个 西瓜 要 怎么 切 才 好 ？",
-       "e2": "What’s the best way to cut this watermelon?"
+       "s2": "姥姥 切 的 黄瓜 片 比 纸 还 薄 。",
+       "e2": "The cucumber slices Grandma cuts are thinner than paper."
       },
       {
        "k": "炒",
        "g": "to stir-fry",
        "s": "锅 里 放 点儿 油 ， 把 鸡蛋 炒 一下 就 能 吃 了 。",
-       "e": "Put a little oil in the pan, stir-fry the eggs, and they’re ready to eat.",
+       "e": "Put a little oil in the pan, stir-fry the eggs, and they're ready to eat.",
        "x": [
-        "喂",
-        "赏"
-       ]
+        "穿",
+        "借"
+       ],
+       "s2": "他 亲自 炒 了 两 个 菜 ， 客人 不好意思 不 吃 。",
+       "e2": "He cooked two dishes himself, so the guests felt they had to eat them."
       },
       {
        "k": "口味",
-       "g": "taste, flavor preference",
-       "s": "我 爸爸 的 口味 比较 重 ， 喜欢 吃 辣 的 。",
-       "e": "My dad likes strong flavors; he loves spicy food.",
+       "g": "taste, flavour preference",
+       "s": "四川人 的 口味 比较 重 ， 喜欢 吃 辣 的 。",
+       "e": "People from Sichuan have a taste for strong flavours and like spicy food.",
        "x": [
-        "个子",
+        "楼梯",
         "天气"
-       ]
+       ],
+       "s2": "夫妻 俩 口味 不同 ， 各自 做 各自 的 饭 。",
+       "e2": "The couple have different tastes, so each of them cooks their own meals."
       },
       {
        "k": "适当",
@@ -391,44 +494,52 @@
        "s": "你 每天 都 坐 着 工作 ， 应该 适当 运动 一下 。",
        "e": "You sit at work every day; you should get a reasonable amount of exercise.",
        "x": [
-        "过度",
-        "互相"
+        "从来",
+        "已经"
        ],
-       "s2": "他 感冒 了 ， 应该 适当 休息 几 天 。",
-       "e2": "He’s got a cold; he should take a few days’ proper rest."
+       "s2": "适当 晒 晒 太阳 ， 对 老人 的 身体 有 好处 。",
+       "e2": "A bit of sunshine is good for older people."
       },
       {
        "k": "配",
        "g": "to go with, to match",
-       "s": "她 裙子 和 鞋子 的 颜色 很 配 。",
-       "e": "The color of her dress and that of her shoes go well together.",
+       "s": "这 条 裙子 配 那 双 白 鞋 ， 特别 好看 。",
+       "e": "This skirt looks especially good with those white shoes.",
        "x": [
-        "切",
-        "欠"
-       ]
+        "骑",
+        "教"
+       ],
+       "s2": "豆浆 配 油条 ， 他 吃 了 几十 年 也 没 吃 够 。",
+       "e2": "Soy milk with dough sticks: after decades, he still hasn't had enough of it."
       },
       {
        "k": "尝试",
        "g": "to try, to attempt",
        "s": "失败 了 没关系 ， 你 可以 尝试 别的 方法 。",
-       "e": "It doesn’t matter that it failed; you can try another method.",
+       "e": "It doesn't matter that it failed; you can try another method.",
        "x": [
-        "喂",
-        "预约"
-       ]
+        "下雪",
+        "毕业"
+       ],
+       "s2": "他 尝试 了 很 多 次 ， 那 只 猫 还是 不 让 他 摸 。",
+       "e2": "He has tried many times, but that cat still won't let him stroke it."
       }
      ],
      "grammar": {
       "p": "向……请教",
-      "n": "“Ask somebody for advice”. 请教 is respectful: use it when you learn from someone, never when others ask you. You can say 向老师请教 or put the person or question directly after the verb: 请教老师, 请教一个问题.",
+      "n": "\"Ask somebody for advice\". 请教 is respectful: use it when you learn from someone, never when others ask you. You can say 向老师请教 or put the person or question directly after the verb: 请教老师, 请教一个问题.",
       "ex": [
        {
         "s": "我 想 向 您 请教 一 个 做 菜 的 问题 。",
-        "e": "I’d like to ask you a question about cooking."
+        "e": "I'd like to ask you a question about cooking."
        },
        {
         "s": "遇到 不 懂 的 地方 ， 他 总是 马上 请教 老师 。",
-        "e": "Whenever he doesn’t understand something, he always asks the teacher right away."
+        "e": "Whenever he doesn't understand something, he always asks the teacher right away."
+       },
+       {
+        "s": "我 向 邻居 请教 怎么 给 花 浇 水 。",
+        "e": "I asked my neighbour how to water the flowers."
        }
       ]
      },
@@ -436,17 +547,34 @@
       {
        "w": "林晓雨",
        "s": "王大爷 ， 我 想 向 您 请教 怎么 炒 土豆丝 。",
-       "e": "Uncle Wang, I’d like you to teach me how to stir-fry shredded potato."
+       "e": "Uncle Wang, I'd like you to teach me how to stir-fry shredded potato.",
+       "how": "pick",
+       "cue": "Tell Uncle Wang you'd like his advice on how to stir-fry shredded potato.",
+       "x": [
+        {
+         "s": "王大爷 ， 我 想 给 您 炒 一 盘 土豆丝 。",
+         "e": "Uncle Wang, I'd like to stir-fry you a plate of shredded potato.",
+         "why": "This offers to cook for him. To ask someone for advice is 向……请教."
+        },
+        {
+         "s": "王大爷 ， 我 想 向 您 请教 怎么 种 土豆 。",
+         "e": "Uncle Wang, I'd like your advice on how to grow potatoes.",
+         "why": "种 is to grow. To stir-fry is 炒."
+        }
+       ]
       },
       {
        "w": "王大爷",
        "s": "这 个 简单 。 先 把 土豆 切 成 丝 。",
-       "e": "That’s easy. First cut the potato into thin strips."
+       "e": "That's easy. First cut the potato into thin strips."
       },
       {
        "w": "林晓雨",
        "s": "我 切 得 太 粗 了 ， 像 铅笔 一样 。",
-       "e": "I’ve cut them too thick. They look like pencils."
+       "e": "I've cut them too thick. They look like pencils.",
+       "how": "build",
+       "cue": "Say you cut them too thick. They look like pencils.",
+       "x": []
       },
       {
        "w": "王大爷",
@@ -456,22 +584,50 @@
       {
        "w": "林晓雨",
        "s": "要 加 盐 吗 ？",
-       "e": "Should I add salt?"
+       "e": "Should I add salt?",
+       "how": "pick",
+       "cue": "Ask if it needs salt.",
+       "x": [
+        {
+         "s": "要 加 糖 吗 ？",
+         "e": "Should I add sugar?",
+         "why": "糖 is sugar. Salt is 盐."
+        },
+        {
+         "s": "要 加 水 吗 ？",
+         "e": "Should I add water?",
+         "why": "水 is water. Salt is 盐."
+        }
+       ]
       },
       {
        "w": "王大爷",
        "s": "适当 加 一点儿 。 口味 重 的 人 ， 可以 配 点儿 辣椒 。",
-       "e": "Just a suitable amount. People who like strong flavors can have some chilli with it."
+       "e": "Just a suitable amount. People who like strong flavours can have some chilli with it."
       },
       {
        "w": "林晓雨",
        "s": "我 想 尝试 放 一点儿 茶叶 ， 行 吗 ？",
-       "e": "I’d like to try putting in a few tea leaves. Would that be all right?"
+       "e": "I'd like to try putting in a few tea leaves. Would that be all right?",
+       "how": "pick",
+       "cue": "Say you'd like to try putting in a few tea leaves, and ask if that's all right.",
+       "x": [
+        {
+         "s": "我 想 先 喝 一点儿 茶 ， 行 吗 ？",
+         "e": "I'd like to drink a little tea first. Is that all right?",
+         "why": "喝茶 is drinking tea. You want to put 茶叶, tea leaves, in the pan."
+        },
+        {
+         "s": "我 想 尝试 放 一点儿 辣椒 ， 行 吗 ？",
+         "e": "I'd like to try putting in a little chilli. Is that all right?",
+         "why": "辣椒 is chilli. Tea leaves are 茶叶."
+        }
+       ]
       },
       {
        "w": "王大爷",
        "s": "茶叶 ？ 这 我 可 没 做 过 ！",
-       "e": "Tea leaves? Now that I’ve never done!"
+       "e": "Tea leaves? Now that I've never done!"
       }
      ],
      "qs": [
@@ -493,7 +649,8 @@
        ],
        "a": 1
       }
-     ]
+     ],
+     "me": "林晓雨"
     },
     {
      "en": "In the orchard",
@@ -501,47 +658,51 @@
      "words": [
       {
        "k": "果实",
-       "g": "fruit (of a plant); fruits (of labor)",
+       "g": "fruit (of a plant); fruits (of labour)",
        "s": "秋天 ， 树 上 挂 满 了 红红 的 果实 。",
        "e": "In autumn the trees are hung all over with red fruit.",
        "x": [
-        "豆腐",
-        "蔬菜"
-       ]
+        "牛奶",
+        "作业"
+       ],
+       "s2": "果实 还 没 熟 ， 孩子 们 已经 爬 上 树 去 摘 了 。",
+       "e2": "The fruit isn't ripe yet, but the children have already climbed the tree to pick it."
       },
       {
        "k": "桃",
        "g": "peach",
-       "s": "夏天 的 桃 又 大 又 甜 ， 我 一 天 能 吃 三 个 。",
-       "e": "Summer peaches are big and sweet; I can eat three a day.",
+       "s": "夏天 的 桃 又 大 又 甜 ， 皮 上 有 一 层 细 毛 。",
+       "e": "Summer peaches are big and sweet, with a layer of fine fuzz on the skin.",
        "x": [
-        "香蕉",
-        "橘子"
+        "灯",
+        "笔"
        ],
-       "s2": "除了 桃 ， 还 有 别的 水果 吗 ？",
-       "e2": "Do you have any fruit besides peaches?"
+       "s2": "她 挑 了 一 个 最 大 的 桃 给 我 ， 自己 吃 小 的 。",
+       "e2": "She picked out the biggest peach for me and ate a small one herself."
       },
       {
        "k": "梨",
        "g": "pear",
        "s": "我 咳嗽 的 时候 ， 妈妈 常 用 梨 煮 水 给 我 喝 。",
-       "e": "When I have a cough, Mom often boils pears in water for me to drink.",
+       "e": "When I have a cough, Mum often boils pears in water for me to drink.",
        "x": [
-        "饼",
-        "油条"
+        "鞋",
+        "笔"
        ],
-       "s2": "这 个 绿色 的 梨 上 还 有 水 。",
-       "e2": "There is still water on this green pear."
+       "s2": "梨 切 好 了 放 着 ， 一会儿 就 变 黑 了 。",
+       "e2": "Leave a pear out after you cut it, and it soon turns brown."
       },
       {
        "k": "橘子",
        "g": "mandarin orange, tangerine",
-       "s": "冬天 南方 的 橘子 熟 了 ， 味道 酸酸甜甜 的 。",
-       "e": "In winter the southern tangerines are ripe, sweet and a little sour.",
+       "s": "冬天 南方 的 橘子 熟 了 ， 皮 黄黄 的 ， 味道 酸酸甜甜 的 。",
+       "e": "In winter the southern tangerines ripen, with orange-yellow skin and a sweet-and-sour taste.",
        "x": [
-        "豆腐",
-        "玉米"
-       ]
+        "筷子",
+        "铅笔"
+       ],
+       "s2": "她 从 树 上 摘 了 两 个 橘子 ， 一 个 自己 吃 ， 一 个 给 猫 玩 。",
+       "e2": "She picked two tangerines off the tree, one to eat and one for the cat to play with."
       },
       {
        "k": "挑选",
@@ -549,9 +710,11 @@
        "s": "她 认真 挑选 了 一 件 礼物 送 给 妈妈 。",
        "e": "She carefully picked out a present for her mother.",
        "x": [
-        "消化",
-        "等待"
-       ]
+        "迟到",
+        "感冒"
+       ],
+       "s2": "伙伴 们 一起 挑选 了 一 个 玩具 熊 ， 送 给 她 的 孩子 。",
+       "e2": "Her partners chose a teddy bear together and gave it to her child."
       },
       {
        "k": "排列",
@@ -559,9 +722,11 @@
        "s": "请 把 这些 名字 按 年龄 大小 排列 好 。",
        "e": "Please arrange these names in order of age.",
        "x": [
-        "消化",
-        "炒"
-       ]
+        "游泳",
+        "感冒"
+       ],
+       "s2": "柜子 里 的 玩具 排列 得 很 整齐 ， 可是 从来 没 人 玩 。",
+       "e2": "The toys in the cupboard are lined up neatly, but nobody ever plays with them."
       },
       {
        "k": "赏",
@@ -569,32 +734,40 @@
        "s": "春天 来 了 ， 公园 里 来 赏 花 的 人 很 多 。",
        "e": "Spring is here, and lots of people come to the park to admire the flowers.",
        "x": [
-        "煮",
-        "欠"
-       ]
+        "喝",
+        "教"
+       ],
+       "s2": "晚上 ， 姥爷 坐 在 院子 里 喝茶 赏 月 ， 连 电视 都 不 看 了 。",
+       "e2": "In the evening Grandpa sits in the yard, drinking tea and enjoying the moon. He doesn't even watch TV any more."
       },
       {
        "k": "充足",
        "g": "ample, abundant",
        "s": "这里 阳光 充足 ， 水果 长 得 特别 好 。",
-       "e": "There’s plenty of sunshine here, so fruit grows especially well.",
+       "e": "There's plenty of sunshine here, so fruit grows especially well.",
        "x": [
-        "随意",
-        "过期"
-       ]
+        "年轻",
+        "礼貌"
+       ],
+       "s2": "家 里 的 大米 很 充足 ， 就是 没有 人 会 做饭 。",
+       "e2": "There's plenty of rice in the house. It's just that nobody can cook."
       }
      ],
      "grammar": {
       "p": "以……为主",
-      "n": "“Mainly; with … as the main part”. Put the main thing between 以 and 为主. It describes the largest share, so other things are present as well.",
+      "n": "\"Mainly; with … as the main part\". Put the main thing between 以 and 为主. It describes the largest share, so other things are present as well.",
       "ex": [
        {
         "s": "这 个 村子 的 收入 以 水果 为主 。",
-        "e": "This village’s income comes mainly from fruit."
+        "e": "This village's income comes mainly from fruit."
        },
        {
         "s": "她 的 早饭 以 牛奶 和 面包 为主 。",
         "e": "Her breakfast consists mainly of milk and bread."
+       },
+       {
+        "s": "她 的 工作 以 画图 为主 ， 有时候 也 替 朋友 拍照 。",
+        "e": "Her work is mostly drawing, but sometimes she takes photos for friends too."
        }
       ]
      },
@@ -602,27 +775,58 @@
       {
        "w": "游客",
        "s": "大叔 ， 您 家 的 桃 真 大 ！",
-       "e": "Sir, your peaches are really big!"
+       "e": "Sir, your peaches are really big!",
+       "how": "pick",
+       "cue": "Tell the grower how big his peaches are.",
+       "x": [
+        {
+         "s": "大叔 ， 您 家 的 梨 真 大 ！",
+         "e": "Sir, your pears are really big!",
+         "why": "梨 is a pear. A peach is 桃."
+        },
+        {
+         "s": "大叔 ， 您 家 的 桃 真 贵 ！",
+         "e": "Sir, your peaches are really expensive!",
+         "why": "贵 is expensive. Big is 大."
+        }
+       ]
       },
       {
        "w": "大叔",
        "s": "今年 阳光 充足 ， 果实 长 得 好 。",
-       "e": "There’s been plenty of sun this year, so the fruit has grown well."
+       "e": "There's been plenty of sun this year, so the fruit has grown well."
       },
       {
        "w": "游客",
        "s": "除了 桃 ， 还 有 别的 水果 吗 ？",
-       "e": "Do you have any fruit besides peaches?"
+       "e": "Do you have any fruit besides peaches?",
+       "how": "build",
+       "cue": "Ask if he has any other fruit besides peaches.",
+       "x": []
       },
       {
        "w": "大叔",
        "s": "秋天 有 梨 ， 冬天 有 橘子 ， 不过 以 桃 为主 。",
-       "e": "Pears in the fall and tangerines in winter, but it’s mainly peaches."
+       "e": "Pears in autumn and tangerines in winter, but it's mainly peaches."
       },
       {
        "w": "游客",
        "s": "您 为什么 把 桃 一 排 一 排 地 排列 好 ？",
-       "e": "Why do you arrange the peaches in rows?"
+       "e": "Why do you arrange the peaches in rows?",
+       "how": "pick",
+       "cue": "Ask why he arranges the peaches in rows.",
+       "x": [
+        {
+         "s": "您 为什么 把 桃 都 藏 起来 ？",
+         "e": "Why do you hide all the peaches?",
+         "why": "藏 is to hide. To set things out in order is 排列."
+        },
+        {
+         "s": "您 为什么 不 挑选 大 的 桃 ？",
+         "e": "Why don't you choose big peaches?",
+         "why": "挑选 is to choose. To set things out in order is 排列."
+        }
+       ]
       },
       {
        "w": "大叔",
@@ -632,7 +836,21 @@
       {
        "w": "游客",
        "s": "春天 能 来 您 这儿 赏 花 吗 ？",
-       "e": "Can we come here in spring to see the blossom?"
+       "e": "Can we come here in spring to see the blossom?",
+       "how": "pick",
+       "cue": "Ask if you can come here in spring to see the blossom.",
+       "x": [
+        {
+         "s": "秋天 能 来 您 这儿 吃 梨 吗 ？",
+         "e": "Can we come here in autumn to eat pears?",
+         "why": "秋天 is autumn, and this is about pears. You mean 春天 and 赏花."
+        },
+        {
+         "s": "春天 能 来 您 这儿 种 花 吗 ？",
+         "e": "Can we come here in spring to plant flowers?",
+         "why": "种花 is planting flowers. Going to enjoy the blossom is 赏花."
+        }
+       ]
       },
       {
        "w": "大叔",
@@ -659,7 +877,8 @@
        ],
        "a": 1
       }
-     ]
+     ],
+     "me": "游客"
     }
    ],
    "story": {
@@ -668,7 +887,7 @@
     "p": [
      {
       "s": "早上 六 点 ， 王大爷 就 在 楼下 喊 ： “ 晓雨 ， 快 起床 ， 跟 我 去 买 菜 ！ ”",
-      "e": "At six in the morning Uncle Wang was already shouting from downstairs: “Xiaoyu, get up, come and buy vegetables with me!”"
+      "e": "At six in the morning Uncle Wang was already shouting from downstairs: \"Xiaoyu, get up, come and buy vegetables with me!\""
      },
      {
       "s": "市场 里 人 很 多 。 王大爷 挑选 蔬菜 特别 认真 ， 买 一 块 豆腐 也 要 看 半天 。",
@@ -676,7 +895,7 @@
      },
      {
       "s": "回到 茶馆 ， 他 拿 出 一 个 旧 本子 ： “ 以前 茶馆 卖 的 点心 ， 做法 都 在 这里 。 ”",
-      "e": "Back at the teahouse he took out an old notebook. “The snacks the teahouse used to sell, how to make them, it’s all in here.”"
+      "e": "Back at the teahouse he took out an old notebook. \"The snacks the teahouse used to sell, how to make them, it's all in here.\""
      },
      {
       "s": "他们 先 学 做 玉米 饼 。 晓雨 切 菜 ， 王大爷 煮 茶 ， 厨房 里 又 热 又 香 。",
@@ -684,15 +903,15 @@
      },
      {
       "s": "“ 现在 炸 ！ 火 别 太 大 ！ ” 王大爷 话 没 说 完 ， 饼 已经 黑 了 。",
-      "e": "“Now fry them! Not too hot!” Before Uncle Wang had finished speaking, the cakes had turned black."
+      "e": "\"Now fry them! Not too hot!\" Before Uncle Wang had finished speaking, the cakes had turned black."
      },
      {
       "s": "晓雨 差点儿 哭 了 ： “ 我 只 会 画 图 ， 可能 不 适合 做 饭 。 ”",
-      "e": "Xiaoyu nearly cried. “I only know how to draw. Maybe I’m not cut out for cooking.”"
+      "e": "Xiaoyu nearly cried. \"I only know how to draw. Maybe I'm not cut out for cooking.\""
      },
      {
       "s": "“ 我 第一 次 炒 土豆 ， 锅 都 着火 了 。 ” 王大爷 笑 着 说 ， “ 别 怕 ， 再 尝试 一 次 。 ”",
-      "e": "“The first time I stir-fried potatoes, the pan caught fire,” Uncle Wang said, laughing. “Don’t be afraid. Try once more.”"
+      "e": "\"The first time I stir-fried potatoes, the pan caught fire,\" Uncle Wang said, laughing. \"Don't be afraid. Try once more.\""
      },
      {
       "s": "做 到 第四 次 ， 饼 终于 变 成 了 金黄色 。 姥姥 走 过来 ， 配 着 红茶 吃 了 一 小 口 ， 忽然 不 说话 了 。",
@@ -700,11 +919,11 @@
      },
      {
       "s": "“ 口味 不 对 吗 ？ ” 晓雨 紧张 地 问 。",
-      "e": "“Doesn’t it taste right?” Xiaoyu asked nervously."
+      "e": "\"Doesn't it taste right?\" Xiaoyu asked nervously."
      },
      {
       "s": "“ 四十 年 没 吃 到 这 个 味道 了 。 ” 姥姥 轻声 说 ， 然后 慢慢 走 回 了 房间 。",
-      "e": "“I haven’t tasted this for forty years,” Grandma said softly, and she walked slowly back to her room."
+      "e": "\"I haven't tasted this for forty years,\" Grandma said softly, and she walked slowly back to her room."
      }
     ],
     "qs": [
@@ -750,7 +969,7 @@
        "k": "饮食",
        "g": "diet, food and drink",
        "s": "医生 说 他 的 饮食 不 太 健康 ， 油 和 盐 太 多 。",
-       "e": "The doctor said his diet isn’t very healthy, with too much oil and salt.",
+       "e": "The doctor said his diet isn't very healthy, with too much oil and salt.",
        "x": [
         "品种",
         "年龄"
@@ -770,13 +989,11 @@
        "k": "热量",
        "g": "calories, heat energy",
        "s": "一 块 蛋糕 的 热量 很 高 ， 吃 了 要 跑 半 个 小时 。",
-       "e": "A slice of cake is high in calories; you’d have to run for half an hour after eating it.",
+       "e": "A slice of cake is high in calories; you'd have to run for half an hour after eating it.",
        "x": [
         "气候",
         "速度"
-       ],
-       "s2": "一 杯 奶茶 的 热量 不 低 。",
-       "e2": "A cup of milk tea has quite a few calories."
+       ]
       },
       {
        "k": "减肥",
@@ -821,7 +1038,7 @@
      ],
      "grammar": {
       "p": "不足 + number / noun + 不足",
-      "n": "Before a number, 不足 means “less than” (formal, like 不到). After a noun such as 经验, 时间 or 营养 it means “not enough”. Don’t say 不足经验.",
+      "n": "Before a number, 不足 means \"less than\" (formal, like 不到). After a noun such as 经验, 时间 or 营养 it means \"not enough\". Don't say 不足经验.",
       "ex": [
        {
         "s": "来 参加 活动 的 人 不足 二十 个 。",
@@ -837,12 +1054,12 @@
       {
        "w": "小张",
        "s": "你 中午 就 吃 一 个 苹果 ？",
-       "e": "Is one apple all you’re having for lunch?"
+       "e": "Is one apple all you're having for lunch?"
       },
       {
        "w": "小李",
        "s": "我 在 减肥 ， 怕 热量 太 高 。",
-       "e": "I’m on a diet. I’m worried about the calories."
+       "e": "I'm on a diet. I'm worried about the calories."
       },
       {
        "w": "小张",
@@ -852,12 +1069,12 @@
       {
        "w": "小李",
        "s": "可是 我 一 个 星期 才 瘦 了 不足 一 斤 。",
-       "e": "But I’ve lost less than a jin in a week."
+       "e": "But I've lost less than a jin in a week."
       },
       {
        "w": "小张",
        "s": "你 的 饮食 有 问题 ， 营养 不够 。",
-       "e": "There’s something wrong with your diet. You’re not getting enough nutrition."
+       "e": "There's something wrong with your diet. You're not getting enough nutrition."
       },
       {
        "w": "小李",
@@ -872,7 +1089,7 @@
       {
        "w": "小李",
        "s": "好 吧 ， 晚上 咱们 一起 去 跑步 ！",
-       "e": "All right. Let’s go for a run together this evening!"
+       "e": "All right. Let's go for a run together this evening!"
       }
      ],
      "qs": [
@@ -934,19 +1151,17 @@
        "k": "牙齿",
        "g": "tooth, teeth",
        "s": "睡觉 前 吃 糖 又 不 刷牙 ， 牙齿 会 坏 的 。",
-       "e": "If you eat candy before bed and don’t brush, your teeth will go bad.",
+       "e": "If you eat sweets before bed and don't brush, your teeth will go bad.",
        "x": [
         "皮肤",
         "胳膊"
-       ],
-       "s2": "他 的 牙齿 是 黄色 的 。",
-       "e2": "His teeth are yellow."
+       ]
       },
       {
        "k": "咬",
        "g": "to bite",
        "s": "别 怕 ， 我 家 的 狗 从来 不 咬 人 。",
-       "e": "Don’t be scared, our dog never bites.",
+       "e": "Don't be scared, our dog never bites.",
        "x": [
         "切",
         "煮"
@@ -964,28 +1179,26 @@
       },
       {
        "k": "尽量",
-       "g": "as far as possible, to the best of one’s ability",
+       "g": "as far as possible, to the best of one's ability",
        "s": "你 的 胃 不 好 ， 尽量 少 喝 咖啡 。",
        "e": "You have a bad stomach, so drink as little coffee as possible.",
        "x": [
         "竟然",
         "几乎"
-       ],
-       "s2": "我 尽量 留 着 胃 吃 甜点 。",
-       "e2": "I’m trying to save room for dessert."
+       ]
       }
      ],
      "grammar": {
       "p": "宁可……也不／也要……",
-      "n": "“Would rather … than …”. The first part is an unpleasant price the speaker accepts. 也不 introduces what they refuse; 也要 introduces what they are determined to do.",
+      "n": "\"Would rather … than …\". The first part is an unpleasant price the speaker accepts. 也不 introduces what they refuse; 也要 introduces what they are determined to do.",
       "ex": [
        {
         "s": "他 宁可 饿 着 ， 也 不 吃 快餐 。",
-        "e": "He’d rather go hungry than eat fast food."
+        "e": "He'd rather go hungry than eat fast food."
        },
        {
         "s": "我 宁可 晚 睡 一会儿 ， 也 要 把 作业 写 完 。",
-        "e": "I’d rather go to bed a bit late and get my homework finished."
+        "e": "I'd rather go to bed a bit late and get my homework finished."
        }
       ]
      },
@@ -998,22 +1211,22 @@
       {
        "w": "妈妈",
        "s": "他 牙齿 疼 ， 两 天 没 好好 吃 饭 了 。",
-       "e": "His tooth hurts. He hasn’t eaten properly for two days."
+       "e": "His tooth hurts. He hasn't eaten properly for two days."
       },
       {
        "w": "医生",
        "s": "这 颗 牙 坏 了 。 他 平时 常 吃 糖 吧 ？",
-       "e": "This tooth has gone bad. He eats candy a lot, doesn’t he?"
+       "e": "This tooth has gone bad. He eats sweets a lot, doesn't he?"
       },
       {
        "w": "妈妈",
        "s": "是 ， 他 宁可 不 吃 饭 ， 也 要 吃 糖 。",
-       "e": "Yes. He’d rather skip meals than go without candy."
+       "e": "Yes. He'd rather skip meals than go without sweets."
       },
       {
        "w": "医生",
        "s": "以后 尽量 少 吃 ， 这 两 天 别 咬 太 硬 的 东西 。",
-       "e": "Eat as few as possible from now on, and don’t bite anything too hard for a couple of days."
+       "e": "Eat as few as possible from now on, and don't bite anything too hard for a couple of days."
       },
       {
        "w": "妈妈",
@@ -1064,9 +1277,7 @@
        "x": [
         "顺序",
         "性格"
-       ],
-       "s2": "这 种 面包 的 主要 成分 是 什么 ？",
-       "e2": "What are the main ingredients of this bread?"
+       ]
       },
       {
        "k": "包含",
@@ -1081,14 +1292,12 @@
       {
        "k": "过敏",
        "g": "to be allergic",
-       "s": "我 一 吃 鸡蛋 就 过敏 ， 全身 都 很 难受 。",
-       "e": "I’m allergic to eggs: my whole body feels awful the moment I eat one.",
+       "s": "我 一 吃 花生 就 过敏 ， 全身 又 红 又 痒 。",
+       "e": "As soon as I eat peanuts I have an allergic reaction and go red and itchy all over.",
        "x": [
         "减肥",
         "过期"
-       ],
-       "s2": "我 对 牛奶 过敏 。",
-       "e2": "I have an allergy to milk."
+       ]
       },
       {
        "k": "海鲜",
@@ -1133,7 +1342,7 @@
      ],
      "grammar": {
       "p": "一旦……就……",
-      "n": "“Once; if ever … then …”. It stresses that when something happens, a (usually serious) result follows. 一旦 goes before or after the subject, and 就 always follows the second subject.",
+      "n": "\"Once; if ever … then …\". It stresses that when something happens, a (usually serious) result follows. 一旦 goes before or after the subject, and 就 always follows the second subject.",
       "ex": [
        {
         "s": "食品 一旦 过期 ， 就 不 能 再 食用 了 。",
@@ -1141,7 +1350,7 @@
        },
        {
         "s": "一旦 发现 自己 过敏 ， 你 就 应该 马上 去 医院 。",
-        "e": "As soon as you find you’re having an allergic reaction, you should go to the hospital at once."
+        "e": "As soon as you find you're having an allergic reaction, you should go to hospital at once."
        }
       ]
      },
@@ -1159,27 +1368,27 @@
       {
        "w": "顾客",
        "s": "那 不行 ， 我 对 海鲜 过敏 ， 一 吃 脸 就 红 。",
-       "e": "That’s no good. I’m allergic to seafood; my face goes red as soon as I eat it."
+       "e": "That's no good. I'm allergic to seafood; my face goes red as soon as I eat it."
       },
       {
        "w": "服务员",
        "s": "您 可以 试试 这 种 豆腐 面 ， 没有 海鲜 。",
-       "e": "You could try these tofu noodles. There’s no seafood in them."
+       "e": "You could try these tofu noodles. There's no seafood in them."
       },
       {
        "w": "顾客",
        "s": "这 瓶 辣椒酱 呢 ？ 不 会 过期 了 吧 ？",
-       "e": "And this bottle of chilli sauce? It isn’t out of date, is it?"
+       "e": "And this bottle of chilli sauce? It isn't out of date, is it?"
       },
       {
        "w": "服务员",
        "s": "您 放心 ， 保质期 到 明年 三月 呢 。",
-       "e": "Don’t worry, it’s good until March next year."
+       "e": "Don't worry, it's good until March next year."
       },
       {
        "w": "顾客",
        "s": "好 ， 那 我 就 要 一 碗 豆腐 面 。",
-       "e": "Good, then I’ll have a bowl of the tofu noodles."
+       "e": "Good, then I'll have a bowl of the tofu noodles."
       }
      ],
      "qs": [
@@ -1211,13 +1420,11 @@
        "k": "过于",
        "g": "too, excessively (adverb, formal)",
        "s": "你 不要 过于 担心 ， 孩子 已经 长 大 了 。",
-       "e": "Don’t worry too much; your child is grown up now.",
+       "e": "Don't worry too much; your child is grown up now.",
        "x": [
         "互相",
         "尽快"
-       ],
-       "s2": "这 个 蛋糕 过于 甜 了 ， 我 吃 不 下 。",
-       "e2": "This cake is far too sweet; I can’t eat it."
+       ]
       },
       {
        "k": "过分",
@@ -1233,7 +1440,7 @@
        "k": "相当",
        "g": "quite, considerably; to be equal to",
        "s": "这 家 饭馆 相当 有名 ， 周末 得 排队 。",
-       "e": "This restaurant is quite famous; you have to wait in line on weekends.",
+       "e": "This restaurant is quite famous; you have to queue at weekends.",
        "x": [
         "尽量",
         "互相"
@@ -1243,7 +1450,7 @@
        "k": "特殊",
        "g": "special, out of the ordinary",
        "s": "今天 情况 特殊 ， 你 可以 不 参加 会议 。",
-       "e": "Today’s circumstances are special, so you may skip the meeting.",
+       "e": "Today's circumstances are special, so you may skip the meeting.",
        "x": [
         "随意",
         "充足"
@@ -1273,7 +1480,7 @@
        "k": "欠",
        "g": "to owe; to lack",
        "s": "我 还 欠 他 一百 块 钱 ， 明天 一定 还 。",
-       "e": "I still owe him a hundred yuan; I’ll definitely pay it back tomorrow.",
+       "e": "I still owe him a hundred yuan; I'll definitely pay it back tomorrow.",
        "x": [
         "赏",
         "配"
@@ -1282,7 +1489,7 @@
      ],
      "grammar": {
       "p": "过于／过分／过度",
-      "n": "All mean “too much”. 过于 is an adverb before an adjective or a feeling verb (过于复杂). 过分 mostly judges behavior as unreasonable (太过分了). 过度 describes doing something beyond a healthy limit (过度减肥, 过度使用).",
+      "n": "All mean \"too much\". 过于 is an adverb before an adjective or a feeling verb (过于复杂). 过分 mostly judges behaviour as unreasonable (太过分了). 过度 describes doing something beyond a healthy limit (过度减肥, 过度使用).",
       "ex": [
        {
         "s": "这 个 题目 过于 简单 ， 大家 都 会 做 。",
@@ -1308,12 +1515,12 @@
       {
        "w": "客人",
        "s": "说 实话 ， 过于 甜 了 ， 我 吃 不 下 。",
-       "e": "To be honest, it’s too sweet. I can’t eat it."
+       "e": "To be honest, it's too sweet. I can't eat it."
       },
       {
        "w": "林晓雨",
        "s": "对不起 ， 这 道 菜 的 做法 比较 特殊 。",
-       "e": "I’m sorry. This dish is made in a rather unusual way."
+       "e": "I'm sorry. This dish is made in a rather unusual way."
       },
       {
        "w": "客人",
@@ -1328,7 +1535,7 @@
       {
        "w": "客人",
        "s": "那 不行 ， 我 从来 不 欠 别人 的 钱 。",
-       "e": "No, I can’t do that. I never owe anyone money."
+       "e": "No, I can't do that. I never owe anyone money."
       }
      ],
      "qs": [
@@ -1359,11 +1566,11 @@
     "p": [
      {
       "s": "晓雨 画 了 一 张 漂亮 的 新 菜单 ， 上面 有 十二 道 “ 茶 菜 ” ， 每 道 都 写 着 营养 和 热量 。",
-      "e": "Xiaoyu designed a beautiful new menu with twelve “tea dishes”, each with its nutrition and calories written beside it."
+      "e": "Xiaoyu designed a beautiful new menu with twelve \"tea dishes\", each with its nutrition and calories written beside it."
      },
      {
       "s": "“ 看 起来 相当 不错 。 ” 王大爷 说 ， “ 可是 菜名 过于 复杂 ， 我 都 看 不 懂 。 ”",
-      "e": "“It looks pretty good,” said Uncle Wang, “but the names are so complicated that even I can’t understand them.”"
+      "e": "\"It looks pretty good,\" said Uncle Wang, \"but the names are so complicated that even I can't understand them.\""
      },
      {
       "s": "星期六 中午 ， 第一 桌 客人 来 了 。 一 位 先生 咬 了 一 口 绿茶 鱼 ， 嘴巴 马上 不 动 了 。",
@@ -1371,19 +1578,19 @@
      },
      {
       "s": "“ 这 是 菜 还是 药 ？ ” 他 问 ， “ 我 的 胃 可 受不了 。 ”",
-      "e": "“Is this food or medicine?” he asked. “My stomach can’t take it.”"
+      "e": "\"Is this food or medicine?\" he asked. \"My stomach can't take it.\""
      },
      {
       "s": "这 时候 ， 另 一 桌 的 姑娘 忽然 站 起来 ， 脸 全 红 了 ： “ 汤 里 有 海鲜 吗 ？ 我 过敏 ！ ”",
-      "e": "Just then a young woman at another table stood up suddenly, her whole face red. “Is there seafood in the soup? I’m allergic!”"
+      "e": "Just then a young woman at another table stood up suddenly, her whole face red. \"Is there seafood in the soup? I'm allergic!\""
      },
      {
       "s": "晓雨 吓 坏 了 。 菜单 上 写 了 热量 ， 却 忘 了 写 成分 。 她 赶紧 陪 姑娘 去 医院 。",
-      "e": "Xiaoyu was terrified. The menu gave the calories, but she had forgotten to list the ingredients. She rushed the young woman to the hospital."
+      "e": "Xiaoyu was terrified. The menu gave the calories, but she had forgotten to list the ingredients. She rushed the young woman to hospital."
      },
      {
       "s": "还好 ， 医生 说 不 严重 。 姑娘 对 她 说 ： “ 没关系 ， 以后 尽量 写 清楚 。 ”",
-      "e": "Luckily the doctor said it wasn’t serious. “It’s all right,” the young woman told her. “Just try to write things clearly in future.”"
+      "e": "Luckily the doctor said it wasn't serious. \"It's all right,\" the young woman told her. \"Just try to write things clearly in future.\""
      },
      {
       "s": "晚上 ， 晓雨 一 个 人 坐 在 茶馆 里 。 十二 道 菜 ， 只 卖 出 三 道 。",
@@ -1391,7 +1598,7 @@
      },
      {
       "s": "姥姥 端 来 一 碗 容易 消化 的 热 粥 ： “ 菜 和 人 一样 ， 不用 太 特殊 ， 让 人 舒服 就 好 。 ”",
-      "e": "Grandma brought her a bowl of hot porridge, easy on the stomach. “Food is like people. It needn’t be too special. It’s enough if it makes others feel good.”"
+      "e": "Grandma brought her a bowl of hot porridge, easy on the stomach. \"Food is like people. It needn't be too special. It's enough if it makes others feel good.\""
      },
      {
       "s": "晓雨 喝 完 粥 ， 拿 起 笔 ， 把 十二 道 菜 改 成 了 四 道 。",
@@ -1441,7 +1648,7 @@
        "k": "预订",
        "g": "to book, to reserve",
        "s": "春节 的 火车票 很 难 买 ， 最好 提前 预订 。",
-       "e": "Train tickets for Spring Festival are hard to get, so it’s best to book ahead.",
+       "e": "Train tickets for Spring Festival are hard to get, so it's best to book ahead.",
        "x": [
         "消化",
         "食用"
@@ -1450,8 +1657,8 @@
       {
        "k": "预约",
        "g": "to make an appointment",
-       "s": "我 明天 去 预约 洗 牙 。",
-       "e": "I’m going to book a teeth cleaning tomorrow.",
+       "s": "看 这 位 专家 ， 必须 提前 一 个 星期 预约 。",
+       "e": "To see this specialist you must make an appointment a week ahead.",
        "x": [
         "过期",
         "充满"
@@ -1480,8 +1687,8 @@
       {
        "k": "西餐",
        "g": "Western food",
-       "s": "吃 西餐 一般 用 刀子 ， 不用 筷子 。",
-       "e": "You usually eat Western food with a knife, not chopsticks.",
+       "s": "吃 西餐 一般 用 刀 和 叉 ， 不用 筷子 。",
+       "e": "Western food is generally eaten with a knife and fork, not chopsticks.",
        "x": [
         "火锅",
         "饺子"
@@ -1526,22 +1733,22 @@
       {
        "w": "顾客",
        "s": "你好 ， 我 想 预订 今晚 七 点 的 座位 。",
-       "e": "Hello, I’d like to book a table for seven this evening."
+       "e": "Hello, I'd like to book a table for seven this evening."
       },
       {
        "w": "服务员",
        "s": "不好意思 ， 七 点 已经 满 了 。 八 点 行 吗 ？",
-       "e": "I’m sorry, seven is fully booked. Would eight be all right?"
+       "e": "I'm sorry, seven is fully booked. Would eight be all right?"
       },
       {
        "w": "顾客",
        "s": "可以 。 你们 是 西餐厅 吧 ？ 我 奶奶 不 会 用 刀叉 。",
-       "e": "Fine. You’re a Western restaurant, aren’t you? My grandmother can’t use a knife and fork."
+       "e": "Fine. You're a Western restaurant, aren't you? My grandmother can't use a knife and fork."
       },
       {
        "w": "服务员",
        "s": "没关系 ， 我们 给 她 准备 一 副 碗筷 。",
-       "e": "No problem, we’ll have a bowl and chopsticks ready for her."
+       "e": "No problem, we'll have a bowl and chopsticks ready for her."
       },
       {
        "w": "顾客",
@@ -1551,12 +1758,12 @@
       {
        "w": "服务员",
        "s": "一 有 空 位 ， 我们 就 尽快 安排 。 您 贵 姓 ？",
-       "e": "As soon as a table is free, we’ll seat you as quickly as we can. May I have your name?"
+       "e": "As soon as a table is free, we'll seat you as quickly as we can. May I have your name?"
       },
       {
        "w": "顾客",
        "s": "姓 李 。 谢谢 ， 晚上 见 ！",
-       "e": "It’s Li. Thank you, see you this evening!"
+       "e": "It's Li. Thank you, see you this evening!"
       }
      ],
      "qs": [
@@ -1587,8 +1794,8 @@
       {
        "k": "餐饮",
        "g": "catering, food and drink (industry)",
-       "s": "这 条 街上 的 餐饮 店 越来越 多 。",
-       "e": "There are more and more places to eat on this street.",
+       "s": "他 在 餐饮 行业 干 了 二十 年 ， 开 过 三 家 饭店 。",
+       "e": "He has worked in the food and drink business for twenty years and has opened three restaurants.",
        "x": [
         "海洋",
         "天气"
@@ -1602,9 +1809,7 @@
        "x": [
         "消化",
         "减肥"
-       ],
-       "s2": "下 雨 天 配送 会 慢 一些 。",
-       "e2": "Deliveries are slower when it rains."
+       ]
       },
       {
        "k": "盒饭",
@@ -1620,7 +1825,7 @@
        "k": "打包",
        "g": "to pack up (food to take away), to pack",
        "s": "菜 没 吃 完 ， 请 帮 我们 打包 带 走 。",
-       "e": "We haven’t finished the food; please pack it up for us to take away.",
+       "e": "We haven't finished the food; please pack it up for us to take away.",
        "x": [
         "预约",
         "过期"
@@ -1629,14 +1834,12 @@
       {
        "k": "适用",
        "g": "to be applicable, to be valid",
-       "s": "这个 方法 对 他 不 适用 。",
-       "e": "This method doesn’t work for him.",
+       "s": "这 张 打折卡 只 适用 于 周一 到 周五 。",
+       "e": "This discount card is only valid from Monday to Friday.",
        "x": [
         "消化",
         "等候"
-       ],
-       "s2": "这 张 票 只 对 学生 适用 。",
-       "e2": "This ticket is only valid for students."
+       ]
       },
       {
        "k": "点赞",
@@ -1656,14 +1859,12 @@
        "x": [
         "筷子",
         "牙刷"
-       ],
-       "s2": "这 种 纸 吸管 很 容易 坏 。",
-       "e2": "These paper straws fall apart easily."
+       ]
       }
      ],
      "grammar": {
       "p": "适用于……",
-      "n": "“Apply to; be valid for” a scope, rule or situation: 适用于学生. Compare 适合, “to suit” a person, which takes its object directly: 这个工作适合你, not 适用你.",
+      "n": "\"Apply to; be valid for\" a scope, rule or situation: 适用于学生. Compare 适合, \"to suit\" a person, which takes its object directly: 这个工作适合你, not 适用你.",
       "ex": [
        {
         "s": "这 个 办法 适用 于 各种 情况 。",
@@ -1679,7 +1880,7 @@
       {
        "w": "陈浩",
        "s": "晓雨 ， 现在 做 餐饮 ， 没有 外卖 可 不行 。",
-       "e": "Xiaoyu, you can’t be in the food business these days without takeout."
+       "e": "Xiaoyu, you can't be in the food business these days without takeaway."
       },
       {
        "w": "林晓雨",
@@ -1694,7 +1895,7 @@
       {
        "w": "林晓雨",
        "s": "饼 怎么 打包 才 不 会 破 ？",
-       "e": "How do we pack the cakes so they don’t break?"
+       "e": "How do we pack the cakes so they don't break?"
       },
       {
        "w": "陈浩",
@@ -1704,12 +1905,12 @@
       {
        "w": "林晓雨",
        "s": "配送 费 会 不 会 很 贵 ？",
-       "e": "Won’t delivery be expensive?"
+       "e": "Won't delivery be expensive?"
       },
       {
        "w": "陈浩",
        "s": "三 公里 内 免费 ， 适用 于 五十 块 以上 的 订单 。",
-       "e": "It’s free within three kilometers, for orders over fifty yuan."
+       "e": "It's free within three kilometres, for orders over fifty yuan."
       },
       {
        "w": "林晓雨",
@@ -1746,13 +1947,11 @@
        "k": "夜市",
        "g": "night market",
        "s": "夜市 晚上 七 点 才 开始 ， 一直 热闹 到 半夜 。",
-       "e": "The night market doesn’t start until seven in the evening and stays lively until midnight.",
+       "e": "The night market doesn't start until seven in the evening and stays lively until midnight.",
        "x": [
         "早餐",
         "银行"
-       ],
-       "s2": "晚上 我们 去 夜市 吃 点儿 东西 吧 。",
-       "e2": "Let’s go to the night market tonight and eat something."
+       ]
       },
       {
        "k": "火锅",
@@ -1768,7 +1967,7 @@
        "k": "烧烤",
        "g": "barbecue",
        "s": "他们 在 院子 里 做 烧烤 ， 很 远 就 能 闻 到 肉 香 。",
-       "e": "They’re having a barbecue in the yard, and you can smell the meat from far away.",
+       "e": "They're having a barbecue in the yard, and you can smell the meat from far away.",
        "x": [
         "雪糕",
         "豆浆"
@@ -1782,15 +1981,13 @@
        "x": [
         "药店",
         "机场"
-       ],
-       "s2": "下班 以后 ， 他们 常常 去 酒吧 聊天 。",
-       "e2": "They often go to a bar to chat after work."
+       ]
       },
       {
        "k": "醉",
        "g": "to be drunk",
        "s": "他 喝 醉 了 ， 连 回 家 的 路 都 不 认识 了 。",
-       "e": "He got so drunk that he couldn’t even find his way home.",
+       "e": "He got so drunk that he couldn't even find his way home.",
        "x": [
         "熟",
         "懂"
@@ -1800,7 +1997,7 @@
        "k": "充满",
        "g": "to be full of, to be filled with",
        "s": "放学 后 ， 操场 上 充满 了 孩子 们 的 笑声 。",
-       "e": "After school the playground is filled with the children’s laughter.",
+       "e": "After school the playground is filled with the children's laughter.",
        "x": [
         "消化",
         "预订"
@@ -1819,15 +2016,15 @@
      ],
      "grammar": {
       "p": "与其……不如……",
-      "n": "“Rather than …, it would be better to …”. The option after 不如 is the one the speaker recommends. Don’t reverse the order.",
+      "n": "\"Rather than …, it would be better to …\". The option after 不如 is the one the speaker recommends. Don't reverse the order.",
       "ex": [
        {
         "s": "与其 在 家 看 电视 ， 不如 去 夜市 走走 。",
-        "e": "Rather than watching TV at home, let’s go for a stroll round the night market."
+        "e": "Rather than watching TV at home, let's go for a stroll round the night market."
        },
        {
         "s": "与其 后悔 ， 不如 重新 开始 。",
-        "e": "It’s better to start again than to regret it."
+        "e": "It's better to start again than to regret it."
        }
       ]
      },
@@ -1835,7 +2032,7 @@
       {
        "w": "陈浩",
        "s": "马克 ， 今晚 有 空 吗 ？ 一起 去 酒吧 吧 。",
-       "e": "Mark, are you free tonight? Let’s go to a bar."
+       "e": "Mark, are you free tonight? Let's go to a bar."
       },
       {
        "w": "马克",
@@ -1850,7 +2047,7 @@
       {
        "w": "马克",
        "s": "天气 这么 好 ， 与其 坐 在 屋 里 ， 不如 去 夜市 。",
-       "e": "The weather’s so nice. Rather than sitting indoors, let’s go to the night market."
+       "e": "The weather's so nice. Rather than sitting indoors, let's go to the night market."
       },
       {
        "w": "陈浩",
@@ -1865,7 +2062,7 @@
       {
        "w": "陈浩",
        "s": "先 说 好 ， 这 次 我 只 喝 豆浆 ！",
-       "e": "Let’s be clear: this time I’m only drinking soy milk!"
+       "e": "Let's be clear: this time I'm only drinking soy milk!"
       }
      ],
      "qs": [
@@ -1906,8 +2103,8 @@
       {
        "k": "点心",
        "g": "light snack, pastry",
-       "s": "奶奶 拿出 刚 做 好 的 点心 ， 请 客人 吃 。",
-       "e": "Grandma brought out some freshly made snacks for the guests.",
+       "s": "奶奶 端 出 一 盘 刚 做 好 的 点心 ， 请 客人 吃 。",
+       "e": "Grandma brought out a plate of freshly made pastries for the guests.",
        "x": [
         "豆浆",
         "吸管"
@@ -1916,8 +2113,8 @@
       {
        "k": "雪糕",
        "g": "ice cream bar",
-       "s": "天 太 热 了 ， 我们 去 买 雪糕 吧 。",
-       "e": "It’s so hot. Let’s go and get ice creams.",
+       "s": "天 太 热 了 ， 快 吃 ， 雪糕 要 化 了 ！",
+       "e": "It's so hot. Eat up quickly, your ice cream is melting!",
        "x": [
         "黄瓜",
         "饼"
@@ -1936,8 +2133,8 @@
       {
        "k": "试用",
        "g": "to try out, to use on trial",
-       "s": "公司 先 让 我 试用 三 个 月 。",
-       "e": "The company is giving me a three-month trial first.",
+       "s": "这 种 洗衣机 可以 免费 试用 七 天 ， 不 满意 可以 退 。",
+       "e": "You can try this washing machine free for seven days and return it if you're not satisfied.",
        "x": [
         "食用",
         "消化"
@@ -1946,20 +2143,18 @@
       {
        "k": "领取",
        "g": "to collect, to claim (formal)",
-       "s": "请 带 上 身份证 ， 到 二 楼 领取 礼物 。",
-       "e": "Please bring your ID card to the second floor to collect your gift.",
+       "s": "请 带 上 身份证 ， 到 二 楼 领取 奖品 。",
+       "e": "Please bring your ID card and collect your prize on the second floor.",
        "x": [
         "食用",
         "减肥"
-       ],
-       "s2": "参加 比赛 的 人 都 可以 领取 一 份 小 礼物 。",
-       "e2": "Everyone who enters the competition can collect a small gift."
+       ]
       },
       {
        "k": "品",
-       "g": "to savor, to taste carefully; (suffix) product, article",
+       "g": "to savour, to taste carefully; (suffix) product, article",
        "s": "好 茶 要 慢慢 品 ， 不 能 一 口 喝 完 。",
-       "e": "Good tea should be savored slowly, not drunk in one gulp.",
+       "e": "Good tea should be savoured slowly, not drunk in one gulp.",
        "x": [
         "切",
         "咬"
@@ -1969,7 +2164,7 @@
        "k": "领",
        "g": "to collect, to receive; to lead; collar",
        "s": "开学 第一 天 ， 学生 们 排队 去 领 新 课本 。",
-       "e": "On the first day of term the students line up to collect their new textbooks.",
+       "e": "On the first day of term the students queue up to collect their new textbooks.",
        "x": [
         "炸",
         "咬"
@@ -1978,7 +2173,7 @@
      ],
      "grammar": {
       "p": "凡是……都……",
-      "n": "“Every; all those that …”. 凡是 comes at the start of the sentence and marks a whole group without exception, and 都 is needed in the second part.",
+      "n": "\"Every; all those that …\". 凡是 comes at the start of the sentence and marks a whole group without exception, and 都 is needed in the second part.",
       "ex": [
        {
         "s": "凡是 今天 来 的 客人 ， 都 可以 领 一 份 点心 。",
@@ -2029,7 +2224,7 @@
       {
        "w": "林晓雨",
        "s": "我们 还 在 试用 ， 下 个 月 开始 卖 。",
-       "e": "We’re still trying them out. They go on sale next month."
+       "e": "We're still trying them out. They go on sale next month."
       }
      ],
      "qs": [
@@ -2068,35 +2263,35 @@
      },
      {
       "s": "第二 天 早上 ， 陈浩 跑 进来 喊 ： “ 晓雨 ， 有 三 万 人 点赞 ！ ”",
-      "e": "The next morning Chen Hao ran in shouting, “Xiaoyu, thirty thousand people have liked it!”"
+      "e": "The next morning Chen Hao ran in shouting, \"Xiaoyu, thirty thousand people have liked it!\""
      },
      {
       "s": "话 没 说 完 ， 电话 就 响 了 。 有人 要 预订 座位 ， 有人 问 能 不 能 打包 。",
-      "e": "Before he had finished, the phone rang. Some people wanted to book tables; others asked about takeout."
+      "e": "Before he had finished, the phone rang. Some people wanted to book tables; others asked about takeaway."
      },
      {
       "s": "十一 点 ， 门口 排 起 了 长 队 。 晓雨 让 大家 先 领 号 ， 坐 在 院子 里 等待 。",
-      "e": "By eleven there was a long line at the door. Xiaoyu had everyone take a number and wait in the courtyard."
+      "e": "By eleven there was a long queue at the door. Xiaoyu had everyone take a number and wait in the courtyard."
      },
      {
       "s": "椅子 不够 ， 邻居 们 就 从 家 里 搬 来 。 陈浩 端 茶 ， 马克 洗 碗 ， 谁 都 没 时间 说话 。",
-      "e": "There weren’t enough chairs, so the neighbors brought some from home. Chen Hao served tea, Mark washed dishes, and no one had time to talk."
+      "e": "There weren't enough chairs, so the neighbours brought some from home. Chen Hao served tea, Mark washed dishes, and no one had time to talk."
      },
      {
       "s": "忽然 ， 王大爷 在 厨房 里 喊 ： “ 坏 了 ， 没有 面 了 ！ ”",
-      "e": "Suddenly Uncle Wang shouted from the kitchen, “Oh no, we’re out of flour!”"
+      "e": "Suddenly Uncle Wang shouted from the kitchen, \"Oh no, we're out of flour!\""
      },
      {
       "s": "姥姥 戴 上 一 副 眼镜 ， 慢慢 走 出来 ： “ 各位 别 急 ， 先 品 一 杯 我 泡 的 茶 ， 点心 我们 尽快 做 。 ”",
-      "e": "Grandma put on her glasses and walked slowly out. “Don’t worry, everyone. First enjoy a cup of the tea I’ve made. We’ll have the snacks ready as soon as we can.”"
+      "e": "Grandma put on her glasses and walked slowly out. \"Don't worry, everyone. First enjoy a cup of the tea I've made. We'll have the snacks ready as soon as we can.\""
      },
      {
       "s": "屋子 里 安静 下来 ， 充满 了 茶 香 。 最后 一 位 客人 走 的 时候 ， 已经 十 点 了 。",
-      "e": "The room grew quiet and filled with the scent of tea. It was ten o’clock when the last customer left."
+      "e": "The room grew quiet and filled with the scent of tea. It was ten o'clock when the last customer left."
      },
      {
       "s": "看 着 一 桌子 的 空 杯子 ， 姥姥 笑 得 格外 开心 ： “ 这儿 好久 没 这么 热闹 了 。 ”",
-      "e": "Looking at a table full of empty cups, Grandma smiled with special joy. “It’s a long time since this place was so lively.”"
+      "e": "Looking at a table full of empty cups, Grandma smiled with special joy. \"It's a long time since this place was so lively.\""
      }
     ],
     "qs": [

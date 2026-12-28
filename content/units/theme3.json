@@ -8,9 +8,10 @@
    "goal": "Name everyday vegetables and staples, say how something is cooked and pick the best of a pile.",
    "icon": "🌽",
    "lead": {
-    "en": "You have skipped breakfast for ten years. Uncle Wang has just found out, and he is coming toward you with a frying pan.",
+    "en": "It is six in the morning. A stallholder is holding out a tomato, Uncle Wang is shaking his head at it, and both of them are waiting to hear what you think.",
     "b": "kitchen",
-    "o": "👴 30 90 44; 🍳 56 66 28 -15; 😨 82 90 32"
+    "o": "👴 24 90 44; 🍅 52 66 24; 👩 82 90 42; 🥔 52 96 16",
+    "last": "Last time: Grandma sat up in the night with a locked box in her arms, and Xiaoyu did not ask."
    },
    "pics": [
     [
@@ -41,8 +42,8 @@
       "b": "room",
       "o": "👩 26 90 42; 🐶 68 90 38; 🧺 88 94 20",
       "s": "妈妈 让 狗 去 买 蔬菜 。",
-      "e": "Mom sent the dog out to buy vegetables.",
-      "hint": "Mom sends the dog shopping"
+      "e": "Mum sent the dog out to buy vegetables.",
+      "hint": "Mum sends the dog shopping"
      },
      {
       "b": "street",
@@ -55,17 +56,55 @@
       "b": "room",
       "o": "🥔 74 92 50; 😱 28 88 40; 🥒 52 94 16",
       "s": "妈妈 只 想要 一 根 黄瓜 。",
-      "e": "Mom only wanted one cucumber.",
-      "hint": "All Mom wanted was this green thing"
+      "e": "Mum only wanted one cucumber.",
+      "hint": "All Mum wanted was this green thing"
      }
     ]
    ],
    "talks": [
     {
+     "t": "Never order a bowl of 大米",
+     "b": [
+      "大米 is rice as it comes out of the sack: hard, dry and bad for your teeth. Once it is cooked it becomes 米饭. English uses one word for both, so this slip is easy to make.",
+      "In a restaurant, listen for “主食要什么？”, often near the end of ordering. The dishes are sorted; now they want to know which rice, noodles or dumplings will fill you up."
+     ],
+     "ex": [
+      {
+       "s": "家 里 没有 大米 了 ， 我 去 买 一 袋 。",
+       "e": "We're out of rice; I'll go and buy a bag.",
+       "ok": true
+      },
+      {
+       "s": "大米 要 先 洗 两 遍 ， 再 放 进 锅 里 煮 。",
+       "e": "Wash the rice twice, then put it in the pot to cook.",
+       "ok": true
+      },
+      {
+       "s": "主食 要 什么 ？ 米饭 还是 面条儿 ？",
+       "e": "What would you like as your staple? Rice or noodles?",
+       "ok": true
+      },
+      {
+       "s": "服务员 ， 来 一 碗 大米 。",
+       "e": "You would get a bowl of raw rice. Say 米饭.",
+       "ok": false
+      }
+     ],
+     "q": {
+      "q": "服务员问：“主食要什么？” 你可以说：",
+      "o": [
+       "一杯豆浆",
+       "一块蛋糕",
+       "一碗面条儿"
+      ],
+      "a": 2
+     }
+    },
+    {
      "t": "One tomato, two passports",
      "b": [
       "Tomatoes came to China from abroad, and both names say so: 番 and 西 each hint at “foreign”. 西红柿 is what you mostly hear at home in the north; 番茄 is common in the south and on packaging.",
-      "Everyone understands both, so pick one and relax. In one place there is little choice, though: ketchup is 番茄酱, wherever you order your fries."
+      "Everyone understands both, so pick one and relax. In one place there is little choice, though: ketchup is 番茄酱, wherever you order your chips."
      ],
      "ex": [
       {
@@ -79,13 +118,18 @@
        "ok": true
       },
       {
+       "s": "这 个 品种 的 番茄 又 小 又 甜 。",
+       "e": "This kind of tomato is small and sweet.",
+       "ok": true
+      },
+      {
        "s": "我 要 两 个 番茄 和 两 个 西红柿 。",
        "e": "Odd: you have just asked for the same thing twice.",
        "ok": false
       }
      ],
      "q": {
-      "q": "Your fries need ketchup. What do you ask for?",
+      "q": "Your chips need ketchup. What do you ask for?",
       "o": [
        "土豆酱",
        "番茄酱",
@@ -112,52 +156,24 @@
        "ok": true
       },
       {
+       "s": "她 把 坏 了 的 土豆 都 挑 了 出来 。",
+       "e": "She picked out all the potatoes that had gone bad.",
+       "ok": true
+      },
+      {
        "s": "大家 投票 挑 了 一 位 班长 。",
        "e": "Wrong for a vote: electing someone is 选.",
        "ok": false
       }
      ],
      "q": {
-      "q": "A friend eats only white rice and chips. They are very…",
+      "q": "A friend eats only white rice and crisps. They are very…",
       "o": [
        "挑食",
        "能干",
        "客气"
       ],
       "a": 0
-     }
-    },
-    {
-     "t": "Never order a bowl of 大米",
-     "b": [
-      "大米 is rice as it comes out of the sack: hard, dry and bad for your teeth. Once it is cooked it becomes 米饭. English uses one word for both, so this slip is easy to make.",
-      "In a restaurant, listen for “主食要什么？”, often near the end of ordering. The dishes are sorted; now they want to know which rice, noodles or dumplings will fill you up."
-     ],
-     "ex": [
-      {
-       "s": "家 里 没有 大米 了 ， 我 去 买 一 袋 。",
-       "e": "We're out of rice; I'll go and buy a bag.",
-       "ok": true
-      },
-      {
-       "s": "主食 要 什么 ？ 米饭 还是 面条儿 ？",
-       "e": "What would you like as your staple? Rice or noodles?",
-       "ok": true
-      },
-      {
-       "s": "服务员 ， 来 一 碗 大米 。",
-       "e": "You would get a bowl of raw rice. Say 米饭.",
-       "ok": false
-      }
-     ],
-     "q": {
-      "q": "服务员问：“主食要什么？” 你可以说：",
-      "o": [
-       "一杯豆浆",
-       "一块蛋糕",
-       "一碗面条儿"
-      ],
-      "a": 2
      }
     }
    ],
@@ -168,8 +184,8 @@
     "o": "👴 26 90 38; 🍳 62 88 34; 😱 88 90 26; 📖 46 97 14",
     "p": [
      {
-      "s": "早上 六 点 ， 天 刚 亮 ， 王大爷 就 在 楼下 喊 ： “ 晓雨 ， 快 起床 ， 跟 我 去 买菜 ！ ”",
-      "e": "At six in the morning, when it was barely light, Uncle Wang shouted from downstairs, “Xiaoyu, get up! You're coming to the market with me!”"
+      "s": "早上 六 点 ， 天 刚 亮 。 晓雨 一 晚上 没 睡 好 ， 还 在 想 那个 锁 着 的 盒子 。 王大爷 在 楼下 喊 ： “ 快 起床 ， 跟 我 去 买菜 ！ ”",
+      "e": "Six in the morning, barely light. Xiaoyu had slept badly all night and was still thinking about that locked box. Uncle Wang shouted from downstairs, “Get up! You're coming to the market with me!”"
      },
      {
       "s": "市场 里 人 很 多 ， 到处 都 是 油条 和 豆浆 的 香味 。 晓雨 的 肚子 大声 地 叫 了 起来 。",
@@ -184,20 +200,20 @@
       "e": "“Are you buying the tofu or giving it a check-up?” Xiaoyu asked under her breath."
      },
      {
-      "s": "回到 茶馆 ， 王大爷 拿出 一 个 旧 本子 ： “ 以前 茶馆 卖 的 小吃 ， 做法 都 在 这里 。 ”",
-      "e": "Back at the teahouse, Uncle Wang took out an old notebook. “All the snacks the teahouse used to sell: this is how they were made.”"
+      "s": "回到 茶馆 ， 王大爷 拿出 一 个 旧 本子 ： “ 以前 茶馆 卖 的 小吃 ， 做法 都 在 这里 。 你 姥姥 早已 不 做 了 。 ”",
+      "e": "Back at the teahouse, Uncle Wang took out an old notebook. “All the snacks the teahouse used to sell: this is how they were made. Your grandma stopped making them long ago.”"
      },
      {
-      "s": "他们 先 学 做 玉米 饼 。 晓雨 洗 菜 ， 王大爷 煮 茶 ， 厨房 里 又 热 又 香 。",
-      "e": "They started with corn cakes. Xiaoyu washed the vegetables, Uncle Wang boiled the tea, and the kitchen was hot and smelt wonderful."
+      "s": "他们 先 学 做 玉米 饼 。 晓雨 洗 菜 ， 王大爷 煮 茶 。 厨房 里 又 热 又 香 ， 他 随手 拿 起 一 把 扇子 ， 扇 了 起来 。",
+      "e": "They started with corn cakes. Xiaoyu washed the vegetables and Uncle Wang made the tea. The kitchen was hot and smelt wonderful, so he picked up a fan and began to fan himself."
      },
      {
       "s": "“ 现在 炸 ！ 火 别 太 大 ！ ” 王大爷 站 在 旁边 ， 比 晓雨 还 紧张 。 晓雨 把 饼 一 个 一 个 放 进 锅 里 。",
       "e": "“Fry them now! Not too much heat!” Uncle Wang stood beside her, even more nervous than she was. Xiaoyu put the cakes into the pan one by one."
      },
      {
-      "s": "可是 他 的 话 还 没 说完 ， 晓雨 就 闻到 了 一 种 奇怪 的 味道 。",
-      "e": "But before he had even finished speaking, Xiaoyu smelt something odd."
+      "s": "可是 他 的 话 还 没 说完 ， 晓雨 就 闻到 了 一 种 奇怪 的 味道 。 “ 糟糕 ！ 什么 东西 这么 臭 ？ ”",
+      "e": "But before he had even finished speaking, Xiaoyu smelt something odd. “Oh no! What stinks like that?”"
      },
      {
       "s": "她 往 锅 里 一 看 ： 饼 已经 黑 了 ， 黑 得 像 没有 月亮 的 晚上 。",
@@ -244,7 +260,8 @@
    "lead": {
     "en": "You told eight friends that you are a wonderful cook. They arrive at six, and you have just asked Uncle Wang which end of the knife to hold.",
     "b": "kitchen",
-    "o": "😰 30 88 42; 🔪 58 72 22 20; 🥔 72 92 30; 🥔 90 94 18"
+    "o": "😰 30 88 42; 🔪 58 72 22 20; 🥔 72 92 30; 🥔 90 94 18",
+    "last": "Last time: the first corn cakes came out as black as a night with no moon."
    },
    "pics": [
     [
@@ -309,7 +326,12 @@
       },
       {
        "s": "我 把 老板 炒 了 ， 明天 去 旅游 ！",
-       "e": "I've sacked my boss. I'm off traveling tomorrow!",
+       "e": "I've sacked my boss. I'm off travelling tomorrow!",
+       "ok": true
+      },
+      {
+       "s": "他 炒 了 老板 ， 自己 开 了 一 家 豆腐 店 。",
+       "e": "He sacked his boss and opened his own tofu shop.",
        "ok": true
       },
       {
@@ -346,6 +368,11 @@
        "ok": true
       },
       {
+       "s": "番茄 有点儿 酸 ， 可以 适当 放 点儿 糖 。",
+       "e": "The tomatoes are a bit sour. You can add a little sugar.",
+       "ok": true
+      },
+      {
        "s": "这 双 鞋 我 穿 很 适当 。",
        "e": "Wrong word: things that fit are 合适.",
        "ok": false
@@ -365,7 +392,7 @@
      "t": "Why couples won't share a pear",
      "b": [
       "梨 sounds exactly like 离, “to leave”. So 分梨, sharing a pear, sounds just like 分离, parting. Some people really won't cut one pear in two for a couple. Everyone gets a whole one.",
-      "Mandarins have better luck. 橘 sounds a bit like 吉, “lucky”, so they are a favorite at New Year, especially in the south. Same fruit bowl, very different careers."
+      "Mandarins have better luck. 橘 sounds a bit like 吉, “lucky”, so they are a favourite at New Year, especially in the south. Same fruit bowl, very different careers."
      ],
      "ex": [
       {
@@ -377,10 +404,15 @@
        "s": "过年 的 时候 ， 桌子 上 总 有 橘子 。",
        "e": "There are always mandarins on the table at New Year.",
        "ok": true
+      },
+      {
+       "s": "奶奶 说 ： “ 梨 不 能 分 ， 橘子 可以 分 着 吃 。 ”",
+       "e": "Grandma says, “You mustn’t share a pear, but you can share a mandarin.”",
+       "ok": true
       }
      ],
      "q": {
-      "q": "Two newlyweds, one pear. What would a superstitious grandma say?",
+      "q": "Two newlyweds, one pear. What would a superstitious granny say?",
       "o": [
        "一人吃一个！",
        "你们分着吃！",
@@ -405,20 +437,20 @@
       "e": "But Uncle Wang laughed. “The first time I fried potatoes, the wok caught fire, and the whole family lived on bread for three days. Don't be afraid. Try again.”"
      },
      {
-      "s": "晓雨 擦 了 擦 脸 ， 认真 地 向 他 请教 ： 菜 要 切 多 大 ， 油 要 放 多少 。",
-      "e": "Xiaoyu wiped her face and earnestly asked his advice: how big to cut the vegetables, how much oil to use."
+      "s": "晓雨 擦 了 擦 脸 ， 认真 地 向 他 请教 ： 菜 要 切 多 大 ， 油 要 放 多少 。 王大爷 替 她 切 好 黄瓜 ， 又 亲自 看 着 火 。",
+      "e": "Xiaoyu wiped her face and earnestly asked his advice: how big to cut the vegetables, how much oil to use. Uncle Wang cut the cucumber for her and watched the heat himself."
      },
      {
       "s": "第二 次 ， 饼 太 硬 ； 第三 次 ， 饼 碎 了 。 它们 排列 在 桌子 上 ， 像 一 排 没 考好 的 学生 。",
       "e": "The second batch was too hard; the third fell apart. They sat lined up on the table like a row of pupils who had failed an exam."
      },
      {
-      "s": "“ 火 再 适当 小 一点儿 。 ” 王大爷 说 。",
-      "e": "“Turn the heat down just a touch more,” said Uncle Wang."
+      "s": "“ 火 再 适当 小 一点儿 。 ” 王大爷 说 着 ， 用 扇子 替 她 扇 了 扇 。",
+      "e": "“Turn the heat down just a touch more,” said Uncle Wang, fanning her with his fan."
      },
      {
-      "s": "做到 第四 次 ， 饼 终于 变成 了 金黄色 。 两 个 人 高兴 得 像 中 了 大奖 。",
-      "e": "On the fourth try, the cakes finally came out golden. The two of them were as happy as if they had won the lottery."
+      "s": "做到 第四 次 ， 饼 终于 变成 了 金黄色 。 王大爷 大声 称赞 ， 两 个 人 高兴 得 像 中 了 大奖 。",
+      "e": "On the fourth try, the cakes finally came out golden. Uncle Wang praised them loudly, and the two of them were as happy as if they had won the lottery."
      },
      {
       "s": "姥姥 走 过来 ， 挑选 了 最 小 的 一 块 ， 配 着 红茶 吃 了 一 小 口 ， 忽然 不 说话 了 。",
@@ -429,8 +461,8 @@
       "e": "“Does it taste wrong?” Xiaoyu asked nervously. Uncle Wang didn't dare move either. The kitchen was so quiet that you could hear the water boiling."
      },
      {
-      "s": "“ 四十 年 没 吃到 这个 味道 了 。 ” 姥姥 轻声 说 ， 然后 慢慢 走 回 了 房间 。",
-      "e": "“I haven't tasted this for forty years,” Grandma said softly, and she walked slowly back to her room."
+      "s": "“ 四十 年 没 吃到 这个 味道 了 。 ” 姥姥 轻声 说 ， 然后 慢慢 走 回 房间 ， 锁 上 了 门 。",
+      "e": "“I haven’t tasted this for forty years,” Grandma said softly. Then she walked slowly back to her room and locked the door."
      }
     ],
     "qs": [
@@ -467,8 +499,7 @@
   {
    "id": "2a",
    "en": "Talk about diet and eating well",
-   "zh": "谈饮食和营养",
-   "goal": "Talk about nutrition, eating too much or too little, and a stomach or tooth that hurts.",
+   "zh": "谈饮食和营养", "goal": "Talk about nutrition, eating too much or too little, and a stomach or tooth that hurts.",
    "icon": "🦷",
    "lead": {
     "en": "Your diet began at nine o'clock this morning. It is now ten past nine, your tooth hurts, and a cake is staring at you.",
@@ -701,8 +732,7 @@
   {
    "id": "2b",
    "en": "Read a food label and say what you can't eat",
-   "zh": "看食品说明，说过敏",
-   "goal": "Read ingredients and dates on a packet and tell a restaurant what you are allergic to.",
+   "zh": "看食品说明，说过敏", "goal": "Read ingredients and dates on a packet and tell a restaurant what you are allergic to.",
    "icon": "🦐",
    "lead": {
     "en": "You are allergic to seafood. The waiter swears there is none in the soup, but something in there is waving at you.",
@@ -874,7 +904,7 @@
      },
      {
       "s": "她 赶紧 陪 姑娘 去 医院 。 路上 ， 姑娘 的 脸 红 得 像 番茄 ， 晓雨 的 脸 白 得 像 豆腐 。",
-      "e": "She rushed the young woman to the hospital. On the way, the young woman's face was as red as a tomato, and Xiaoyu's was as white as tofu."
+      "e": "She rushed the young woman to hospital. On the way, the young woman's face was as red as a tomato, and Xiaoyu's was as white as tofu."
      },
      {
       "s": "还好 ， 医生 说 不 严重 。 “ 真 对不起 ， 我 欠 你 一 顿 饭 。 ” 晓雨 说 。",
@@ -935,8 +965,7 @@
   {
    "id": "3a",
    "en": "Book a table and order delivery",
-   "zh": "订座位，点外卖",
-   "goal": "Book a table, ask how long the wait is, order delivery and ask to take food away.",
+   "zh": "订座位，点外卖", "goal": "Book a table, ask how long the wait is, order delivery and ask to take food away.",
    "icon": "🥡",
    "lead": {
     "en": "You promised Grandma dinner at seven. You forgot to book a table, and Grandma has already put on her lipstick.",
@@ -996,7 +1025,7 @@
      "t": "“Doggy bag, please!” Is that embarrassing?",
      "b": [
       "Not at all. Wrapping up leftovers is completely normal, and Chinese campaigns against food waste encourage it. Wave at the last three dumplings and say “打包！”. A box will appear.",
-      "打包 covers takeout too: 打包带走. Outside restaurants it means packing things up, such as boxes before moving house. No dogs are involved in any of these."
+      "打包 covers takeaway too: 打包带走. Outside restaurants it means packing things up, such as boxes before moving house. No dogs are involved in any of these."
      ],
      "ex": [
       {
@@ -1044,7 +1073,7 @@
       },
       {
        "s": "你 等待 我 一下 ， 我 去 洗手间 。",
-       "e": "Far too grand for a trip to the bathroom. Say 等我一下.",
+       "e": "Far too grand for a trip to the loo. Say 等我一下.",
        "ok": false
       }
      ],
@@ -1061,7 +1090,7 @@
     {
      "t": "点赞 has escaped from the phone",
      "b": [
-      "It began as tapping the thumbs-up on a post. Now people say it aloud to praise real life: 为你点赞！ You helped a grandma carry her bags? 点赞.",
+      "It began as tapping the thumbs-up on a post. Now people say it aloud to praise real life: 为你点赞！ You helped a granny carry her bags? 点赞.",
       "The person or post you like goes in front, with 给 or 为. And you can't turn it up with 很: 点赞 is something you do, not something you feel."
      ],
      "ex": [
@@ -1120,7 +1149,7 @@
      },
      {
       "s": "话 没 说完 ， 电话 就 响 了 。 有人 要 预订 座位 ， 有人 问 能不能 打包 ， 还有人 问 能不能 配送 到 上海 。",
-      "e": "Before he could finish, the phone rang. Some people wanted to book a table, some asked about takeout, and someone even asked if they delivered to Shanghai."
+      "e": "Before he could finish, the phone rang. Some people wanted to book a table, some asked about takeaway, and someone even asked if they delivered to Shanghai."
      },
      {
       "s": "“ 好 的 ， 我们 尽快 给 您 回 电话 ！ ” 晓雨 左手 拿 着 电话 ， 右手 写字 ， 头发 都 乱 了 。",
@@ -1132,7 +1161,7 @@
      },
      {
       "s": "十一 点 ， 晓雨 打开 门 ， 一下子 说 不 出 话 来 ： 门口 排 起 了 长队 ， 所有 人 都 在 等待 开门 。",
-      "e": "At eleven, Xiaoyu opened the door and was lost for words. There was a long line outside, and everyone was waiting for them to open."
+      "e": "At eleven, Xiaoyu opened the door and was lost for words. There was a long queue outside, and everyone was waiting for them to open."
      }
     ],
     "qs": [
@@ -1169,8 +1198,7 @@
   {
    "id": "3b",
    "en": "Eat out at a night market",
-   "zh": "逛夜市，吃小吃",
-   "goal": "Order snacks and candy, say something tastes wonderful and collect what you ordered.",
+   "zh": "逛夜市，吃小吃", "goal": "Order snacks and sweets, say something tastes wonderful and collect what you ordered.",
    "icon": "🍢",
    "lead": {
     "en": "You only popped into the night market for a quick look. That was six skewers, one hotpot and two ice creams ago.",
@@ -1229,7 +1257,7 @@
     {
      "t": "Is 点心 just “dim sum”?",
      "b": [
-      "“Dim sum” is simply 点心 in Cantonese. In Guangdong it includes plenty of savory things, like shrimp dumplings. In the north, 点心 makes people think of cakes and pastries, the kind you take to relatives.",
+      "“Dim sum” is simply 点心 in Cantonese. In Guangdong it includes plenty of savoury things, like shrimp dumplings. In the north, 点心 makes people think of cakes and pastries, the kind you take to relatives.",
       "甜品 is always sweet and often arrives in a bowl or a glass. 小吃 is local street food, sweet or not. So stinky tofu is a 小吃 and never, ever a 甜品."
      ],
      "ex": [
@@ -1268,7 +1296,7 @@
      "ex": [
       {
        "s": "下雨天 ， 坐 在 窗边 慢慢 品茶 。",
-       "e": "On a rainy day, sit by the window and savor your tea slowly.",
+       "e": "On a rainy day, sit by the window and savour your tea slowly.",
        "ok": true
       },
       {
@@ -1278,7 +1306,7 @@
       },
       {
        "s": "渴 死 了 ， 快 让 我 品 一 瓶 水 ！",
-       "e": "Nobody savors a bottle of water when dying of thirst. Say 喝.",
+       "e": "Nobody savours a bottle of water when dying of thirst. Say 喝.",
        "ok": false
       }
      ],
@@ -1301,7 +1329,7 @@
      "ex": [
       {
        "s": "他 喝 醉 了 ， 抱 着 树 叫 妈妈 。",
-       "e": "He got drunk, hugged a tree and called it Mom.",
+       "e": "He got drunk, hugged a tree and called it Mum.",
        "ok": true
       },
       {
@@ -1333,7 +1361,7 @@
      },
      {
       "s": "椅子 不 够 ， 邻居 们 就 从 家 里 搬 来 。 小 院子 热闹 得 像 夜市 。",
-      "e": "There weren't enough chairs, so the neighbors carried some over from their homes. The little courtyard was as lively as a night market."
+      "e": "There weren't enough chairs, so the neighbours carried some over from their homes. The little courtyard was as lively as a night market."
      },
      {
       "s": "陈浩 端 茶 ， 马克 洗 碗 ， 谁 都 没 时间 说话 。",

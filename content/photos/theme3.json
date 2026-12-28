@@ -17,7 +17,11 @@
      "s": "师傅 正在 油 里 炸 饼 。",
      "e": "The cook is deep-frying flatbreads in oil.",
      "hint": "A cook frying flatbreads in hot oil",
-     "w": "饼"
+     "no": [
+      "油条",
+      "主食",
+      "蔬菜"
+     ]
     },
     {
      "p": 10500517,
@@ -25,7 +29,10 @@
      "s": "红色 的 锅 里 煮 着 四 个 玉米 。",
      "e": "Four cobs of corn are boiling in a red pot.",
      "hint": "Corn cobs boiling in a red pot",
-     "w": "煮"
+     "no": [
+      "主食",
+      "蔬菜"
+     ]
     },
     {
      "p": 13362298,
@@ -33,7 +40,9 @@
      "s": "勺子 里 装 满 了 白色 的 大米 。",
      "e": "The wooden scoop is full of white rice.",
      "hint": "A wooden scoop full of white rice",
-     "w": "大米"
+     "no": [
+      "主食"
+     ]
     }
    ],
    [
@@ -41,9 +50,12 @@
      "p": 11860951,
      "f": "60 45",
      "s": "红色 的 番茄 放 得 像 一 座 小 山 。",
-     "e": "The tomatoes are red and round, piled up like a little hill.",
+     "e": "The red tomatoes are piled up like a little hill.",
      "hint": "Red tomatoes piled like a little hill",
-     "w": "番茄"
+     "no": [
+      "蔬菜",
+      "品种"
+     ]
     },
     {
      "p": 17975573,
@@ -51,7 +63,10 @@
      "s": "这些 黄瓜 都 是 绿色 的 ， 非常 新鲜 。",
      "e": "These cucumbers are all green and very fresh.",
      "hint": "A heap of fresh green cucumbers",
-     "w": "黄瓜"
+     "no": [
+      "蔬菜",
+      "品种"
+     ]
     },
     {
      "p": 5709277,
@@ -59,7 +74,14 @@
      "s": "两 个 女人 在 市场 里 挑 蔬菜 。",
      "e": "Two women are choosing vegetables at the market.",
      "hint": "Two women picking vegetables at a market",
-     "w": "蔬菜"
+     "no": [
+      "番茄",
+      "黄瓜",
+      "土豆",
+      "豆腐",
+      "玉米",
+      "品种"
+     ]
     }
    ]
   ],
@@ -89,8 +111,7 @@
       "切",
       "口味",
       "配"
-     ],
-     "w": "炒"
+     ]
     },
     {
      "p": 6593597,
@@ -101,8 +122,7 @@
      "no": [
       "配",
       "炒"
-     ],
-     "w": "切"
+     ]
     },
     {
      "p": 18212064,
@@ -116,8 +136,7 @@
       "橘子",
       "果实",
       "挑选"
-     ],
-     "w": "排列"
+     ]
     }
    ],
    [
@@ -129,8 +148,7 @@
      "hint": "Ripe red peaches on the tree",
      "no": [
       "果实"
-     ],
-     "w": "桃"
+     ]
     },
     {
      "p": 18858884,
@@ -140,8 +158,7 @@
      "hint": "A green pear covered in water drops",
      "no": [
       "果实"
-     ],
-     "w": "梨"
+     ]
     },
     {
      "p": 19809480,
@@ -151,8 +168,7 @@
      "hint": "Tangerines with green leaves in a basket",
      "no": [
       "果实"
-     ],
-     "w": "橘子"
+     ]
     }
    ]
   ],
@@ -177,24 +193,21 @@
      "f": "50 80",
      "s": "医生 正在 仔细 地 检查 他 的 牙齿 。",
      "e": "The dentist is carefully checking his teeth.",
-     "hint": "A dentist examining a patient's teeth",
-     "w": "牙齿"
+     "hint": "A dentist examining a patient's teeth"
     },
     {
      "p": 19124807,
      "f": "50 50",
      "s": "他 用 手 喂 水 里 的 大 鱼 。",
      "e": "He is feeding the big fish in the water by hand.",
-     "hint": "A man hand-feeding big fish",
-     "w": "喂"
+     "hint": "A man hand-feeding big fish"
     },
     {
      "p": 19702971,
      "f": "50 50",
      "s": "它们 的 嘴巴 张 得 非常 大 。",
      "e": "Their mouths are open very wide indeed.",
-     "hint": "Hippos with mouths wide open",
-     "w": "嘴巴"
+     "hint": "Hippos with mouths wide open"
     }
    ],
    [
@@ -203,24 +216,21 @@
      "f": "50 50",
      "s": "这 块 巧克力 蛋糕 的 热量 一定 很 高 。",
      "e": "This slice of chocolate cake must be very high in calories.",
-     "hint": "A calorie-heavy slice of chocolate cake",
-     "w": "热量"
+     "hint": "A calorie-heavy slice of chocolate cake"
     },
     {
      "p": 14775664,
      "f": "50 50",
      "s": "这 个 盘子 里 的 蔬菜 营养 很 丰富 。",
      "e": "The vegetables on this plate are full of nutrition.",
-     "hint": "A colourful, nutritious plate of vegetables",
-     "w": "营养"
+     "hint": "A colourful, nutritious plate of vegetables"
     },
     {
      "p": 7938187,
      "f": "65 50",
      "s": "孩子 咬 了 一 大 口 苹果 。",
      "e": "The child takes a big bite of an apple.",
-     "hint": "A child biting into a red apple",
-     "w": "咬"
+     "hint": "A child biting into a red apple"
     }
    ]
   ],
@@ -245,24 +255,21 @@
      "f": "50 50",
      "s": "这些 海鲜 放 在 冰 上 ， 非常 新鲜 。",
      "e": "This seafood is laid out on ice and is very fresh.",
-     "hint": "Fresh crabs laid out on ice",
-     "w": "海鲜"
+     "hint": "Fresh crabs laid out on ice"
     },
     {
      "p": 18859390,
      "f": "50 50",
      "s": "这些 红色 的 菜 看 起来 相当 辣 。",
      "e": "These red things look pretty hot.",
-     "hint": "A heap of fiery dried red chillies",
-     "w": "相当"
+     "hint": "A heap of fiery dried red chillies"
     },
     {
      "p": 19923494,
      "f": "50 50",
      "s": "这 种 红色 的 东西 很 漂亮 ， 但 不 能 食用 。",
      "e": "This red thing is very pretty, but it is not for eating.",
-     "hint": "A red mushroom you must not eat",
-     "w": "食用"
+     "hint": "A red mushroom you must not eat"
     }
    ],
    [
@@ -271,24 +278,21 @@
      "f": "50 50",
      "s": "这 道 菜 很 特殊 ， 上面 放 着 花 。",
      "e": "This dish is rather special: there are flowers on top.",
-     "hint": "An unusual dish topped with flowers",
-     "w": "特殊"
+     "hint": "An unusual dish topped with flowers"
     },
     {
      "p": 7365320,
      "f": "50 50",
      "s": "衣服 被 随意 地 扔 在 地 上 。",
      "e": "Clothes have been thrown carelessly on the floor.",
-     "hint": "Clothes dropped any old how on the floor",
-     "w": "随意"
+     "hint": "Clothes dropped any old how on the floor"
     },
     {
      "p": 4087417,
      "f": "50 35",
      "s": "她 对 花 过敏 ， 可是 还 想 闻 一 闻 。",
      "e": "She is allergic to flowers, but she still wants a sniff.",
-     "hint": "Allergic, sniffing a flower through a mask",
-     "w": "过敏"
+     "hint": "Allergic, sniffing a flower through a mask"
     }
    ]
   ],
@@ -313,24 +317,21 @@
      "f": "50 50",
      "s": "这 是 西餐 ， 要 用 刀 来 切 肉 。",
      "e": "This is Western food: you cut the meat with a knife.",
-     "hint": "A steak being cut with a knife",
-     "w": "西餐"
+     "hint": "A steak being cut with a knife"
     },
     {
      "p": 17597420,
      "f": "50 50",
      "s": "这 份 盒饭 里 有 肉 ， 也 有 蔬菜 。",
      "e": "This boxed meal has meat in it, and vegetables too.",
-     "hint": "A boxed meal with meat and vegetables",
-     "w": "盒饭"
+     "hint": "A boxed meal with meat and vegetables"
     },
     {
      "p": 6174880,
      "f": "50 22",
      "s": "绿色 的 饮料 里 放 着 黑色 的 吸管 。",
      "e": "There is a black straw in the green drink.",
-     "hint": "A green drink with a black straw",
-     "w": "吸管"
+     "hint": "A green drink with a black straw"
     }
    ],
    [
@@ -339,24 +340,21 @@
      "f": "65 60",
      "s": "他 骑 着 车 在 街 上 配送 午饭 。",
      "e": "He is delivering lunches on his bike through the streets.",
-     "hint": "A rider delivering food by motorbike",
-     "w": "配送"
+     "hint": "A rider delivering food by motorbike"
     },
     {
      "p": 8165294,
      "f": "50 50",
      "s": "打包 的 午饭 和 咖啡 放 在 楼梯 上 。",
      "e": "A packed-up lunch and a coffee are sitting on the steps.",
-     "hint": "A takeaway bag and coffee on steps",
-     "w": "打包"
+     "hint": "A takeaway bag and coffee on steps"
     },
     {
      "p": 9017416,
      "f": "50 50",
      "s": "他 用 两 只 手 给 你 点赞 。",
      "e": "He is giving you a thumbs-up with both hands.",
-     "hint": "Two thumbs up for you",
-     "w": "点赞"
+     "hint": "Two thumbs up for you"
     }
    ]
   ],
@@ -381,24 +379,21 @@
      "f": "50 50",
      "s": "火锅 有 两 种 汤 ， 里面 有 肉 和 蔬菜 。",
      "e": "The hotpot has two kinds of broth, with meat and vegetables inside.",
-     "hint": "A two-sided hotpot of meat and vegetables",
-     "w": "火锅"
+     "hint": "A two-sided hotpot of meat and vegetables"
     },
     {
      "p": 9287802,
      "f": "50 50",
      "s": "这么 多 肉 正在 火 上 烧烤 。",
      "e": "All this meat is barbecuing over the fire.",
-     "hint": "Lots of meat skewers barbecuing over coals",
-     "w": "烧烤"
+     "hint": "Lots of meat skewers barbecuing over coals"
     },
     {
      "p": 17922843,
      "f": "50 50",
      "s": "从 高 的 地方 看 ， 夜市 的 灯 特别 亮 。",
      "e": "Seen from above, the lights of the night market are especially bright.",
-     "hint": "A bright night market seen from above",
-     "w": "夜市"
+     "hint": "A bright night market seen from above"
     }
    ],
    [
@@ -407,24 +402,21 @@
      "f": "50 50",
      "s": "盘子 里 有 一 个 雪糕 和 几 个 水果 。",
      "e": "On the plate there is an ice cream bar and some fruit.",
-     "hint": "An ice cream bar with some fruit",
-     "w": "雪糕"
+     "hint": "An ice cream bar with some fruit"
     },
     {
      "p": 17480991,
      "f": "50 50",
      "s": "他 正 往 杯子 里 的 甜品 上 倒 东西 。",
      "e": "He is pouring something over the dessert in the glass.",
-     "hint": "Sauce being poured over a dessert",
-     "w": "甜品"
+     "hint": "Sauce being poured over a dessert"
     },
     {
      "p": 17127756,
      "f": "50 50",
      "s": "酒吧 的 桌子 上 只 有 一 个 杯子 。",
      "e": "There is just one glass on the bar.",
-     "hint": "A single cocktail on a bar",
-     "w": "酒吧"
+     "hint": "A single cocktail on a bar"
     }
    ]
   ],
