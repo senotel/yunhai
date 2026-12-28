@@ -42,12 +42,12 @@ export async function writePage(id) {
   if (t !== R.n) return;
   if (c && IX.ch[c]) return oneChar(box, c);
   const pool = chars();
-  box.innerHTML = `<label class="tfind"><span class="vh">Find a character</span>${icon('search')}<input type="search" id="tchq" placeholder="Any character, pinyin or meaning" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"></label>
+  box.innerHTML = `<label class="tfind"><span class="vh">Find a character</span>${icon('search')}<input type="search" id="tchq" placeholder="Character, pinyin or English" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"></label>
     <div class="tfound" hidden></div><div class="tstage"></div>`;
   const entries = Object.entries(IX.ch).map(([w, v]) => ({ w, p: v[2], g: D.dict[w] || D.dict[v[3]] || '' }));
   $('#tchq', box).oninput = e => {
     const q = e.target.value, f = $('.tfound', box), hits = lookUp(q, entries, 24); f.hidden = !q.trim(); $('.tstage', box).hidden = !!q.trim();
-    f.innerHTML = hits.length ? `<div class="tgridc">${hits.map(h => `<a href="#tools.write.${encodeURIComponent(h.w)}"><b lang="zh-CN">${esc(h.w)}</b><small>${esc(h.p)}</small></a>`).join('')}</div>` : `<p class="none">No character with stroke data matches. ${plural(entries.length, 'character')} can be written here.</p>`;
+    f.innerHTML = hits.length ? `<div class="tgridc">${hits.map(h => `<a href="#tools.write.${encodeURIComponent(h.w)}"><b lang="zh-CN">${esc(h.w)}</b><small>${esc(h.p)}</small></a>`).join('')}</div>` : `<p class="none">No character found.</p>`;
   };
   const stage = $('.tstage', box);
   const start = () => {

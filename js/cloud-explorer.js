@@ -32,7 +32,7 @@ function home() {
       res.innerHTML = `<div class="ctry xtry"><span>Try</span><div class="ctryrow">${['高兴', '经验', '突然', '帮助', '简单'].map(w => `<a href="${href(w)}" lang="zh-CN">${w}</a>`).join('')}</div></div>
         
         <h2 class="xh2">Often confused</h2>
-        ${groupsByLevel(d).map(([n, gs]) => `<h3>${levelName(n)}</h3><ul class="nodes xsets">${gs.map(g => `<li><a href="${href(g.w[0].w)}"><span lang="zh-CN">${g.w.map(x => `<b>${esc(x.w)}</b>`).join('')}</span><em>${esc(apart(g.w).join(' · '))}</em>${icon('right')}</a></li>`).join('')}</ul>`).join('')}`;
+        ${groupsByLevel(d).map(([n, gs]) => `<h3>${levelName(n)}</h3><ul class="nodes xsets">${gs.map(g => `<li><a href="${href(g.w[0].w)}"><span lang="zh-CN">${g.w.map(x => `<b>${esc(x.w)}</b>`).join('')}</span><em>${apart(g.w).map((x, i, a) => `<i>${esc(x)}${i < a.length - 1 ? ' ·&nbsp;' : ''}</i>`).join('')}</em>${icon('right')}</a></li>`).join('')}</ul>`).join('')}`;
       return;
     }
     const hits = find(q, d);
@@ -54,16 +54,16 @@ function word(w) {
   const paint = async () => {
     let d; try { d = await load(); } catch { return fail(paint); }
     if (!res.isConnected) return;
-    const r = explore(w, d), sec = (title, note, list) => list.length ? `<h3>${title}</h3><ul class="nodes wl">${list.map(row).join('')}</ul>${note ? `<p class="fine xnote">${note}</p>` : ''}` : '';
+    const r = explore(w, d), sec = (title, list) => list.length ? `<h3>${title}</h3><ul class="nodes wl">${list.map(row).join('')}</ul>` : '';
     const group = g => `<section class="xgroup"><h3>How they differ</h3><p class="xtip">${esc(g.tip)}</p>
       ${g.w.map(x => `<article class="xw${x.w === r.w ? ' on' : ''}"><header><span class="face" lang="zh-CN"><small>${esc(x.p)}</small><b>${esc(x.w)}</b></span><span class="xg">${esc(x.g)}</span>${x.w === r.w ? '' : `<a class="ib" href="${href(x.w)}" aria-label="Explore ${esc(x.w)}">${icon('right')}</a>`}</header>
         <p class="xu">${esc(x.u)}</p><div class="dsent"><div>${zline(x.x.t, x.x.p, { cls: 'm', mark: x.x.i >= 0 ? [x.x.i] : [] })}<p class="en">${esc(x.x.e)}</p></div>${say(x.x.t.join(''), 'Listen')}</div></article>`).join('')}</section>`;
     const nothing = !r.groups.length && !r.syn.length && !r.ant.length;
     const mates = [...new Map(r.groups.flatMap(g => g.w).filter(x => x.w !== r.w).map(x => [x.w, { w: x.w, p: x.p, g: x.g, lv: d.lex?.get(x.w)?.lv || 0 }])).values()], same = [...mates, ...r.syn];
     res.innerHTML = `<div class="cin"><header class="dhead xhead"><p class="py">${esc(r.p)}</p><h1 lang="zh-CN">${esc(r.w)}</h1><p class="xmean">${esc(r.g)}</p><div class="dmeta">${lv(r.lv)}${say(read1(r.w, r.p), 'Listen')}</div></header>
-      ${sec('The same idea', same.length && r.groups.length ? 'How they differ is set out below.' : '', same)}
-      ${sec('The opposite', '', r.ant)}
-      ${sec('Built with the same character', '', r.family)}
+      ${sec('The same idea', same)}
+      ${sec('The opposite', r.ant)}
+      ${sec('Built with the same character', r.family)}
       ${nothing && !r.family.length ? '<p class="xnone">Nothing is recorded for this word yet.</p>' : ''}
       ${r.groups.map(group).join('')}
       <ul class="nodes dlinks"><li><a href="#cloud.pronunciation.${encodeURIComponent(r.w)}"><span><b>How do I say it correctly?</b></span>${icon('right')}</a></li></ul>

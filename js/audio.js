@@ -9,7 +9,7 @@ const json = u => indexes[u] ||= fetch(u).then(r => { if (!r.ok) throw 0; return
 });
 export const loadVoice = n => json(`data/voice${n}.json`);
 // where every recording of the course is: small, brought over once the app is open, so that a word of any chapter can be said on any page
-export const everyVoice = () => Promise.all(Array.from({ length: 19 }, (_, n) => loadVoice(n)));
+export const everyVoice = () => Promise.all(Array.from({ length: 20 }, (_, n) => loadVoice(n)));
 // Read bytes from..to of a file as they arrive, handing each piece to `put(offset, piece)`. Asks for just that range; a server that
 // sends the whole file anyway is read from the start and stopped once `to` has gone by. Resolves to whether ranges worked.
 async function read(url, from, to, put, head) {
@@ -96,6 +96,7 @@ export async function speak(text, slow = false) {
   if (!text.includes('\n')) return one(text, slow);
   for (const t of text.split('\n')) { const p = one(t, slow), mine = turn; await p; if (mine !== turn) return; }
 }
+// A line of a story that several people say has one recording for each of them (你好！|林月, data/voice19.json).
 // A character that is read in two ways carries its reading (长|zhǎng) and plays the clip of that reading, where it has one of its own.
 export const read1 = (t, p) => p && [...t].length === 1 && !/\s/.test(p) ? `${t}|${p.toLowerCase()}` : t;
 async function one(text, slow) {
@@ -106,7 +107,7 @@ async function one(text, slow) {
       const u = await joined(text, slow ? .16 : 0); if (mine !== turn) return; told(text.slice(1), 'clip'); player.src = u; player.playbackRate = player.defaultPlaybackRate = Math.max(.5, Math.min(2, rate * (slow ? .88 : 1)));
       player.onended = player.onerror = () => { if (mine === turn) settle?.(); }; await player.play(); return ended;
     }
-    if (text.includes('|')) { await loadVoice(0); if (mine !== turn) return; if (!clips[text]) text = text.split('|')[0]; }
+    if (text.includes('|')) { await loadVoice(/\|([\u4e00-\u9fff]|$)/.test(text) ? 19 : 0); if (mine !== turn) return; if (!clips[text]) text = text.split('|')[0]; }
     if (!clips[text]) { await everyVoice(); if (mine !== turn) return; }      // a word of another chapter: in a review, a set of cards, the dictionary
     const real = slow && clips['~' + text];   // spoken slowly by the same voice, not stretched
     if (slow && !real && !clips[text]?.[3]) rate *= .75;

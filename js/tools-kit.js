@@ -13,7 +13,7 @@ import { onCamp, allWords, PACK } from './camp.js';
 import { LEVELS, levelNote, fromRow, levelMap, offered, pickLevel, verdict, xpFor } from './tools-level.js';
 
 /* ---------- what is remembered ---------- */
-const KEY = 'pomron.tools', BLANK = { lv: '', topic: 0, n: {}, xp: 0, best: {}, read: {}, mode: {}, last: '' };
+const KEY = 'pomron.tools', BLANK = { lv: '', topic: 0, n: {}, xp: 0, best: {}, read: {}, rl: '', mode: {}, last: '' };
 export const T = (() => { try { return { ...BLANK, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { return { ...BLANK }; } })();
 export const keep = () => { try { localStorage.setItem(KEY, JSON.stringify(T)); } catch { /* storage may be blocked: the choice lasts until the page closes */ } };
 
@@ -75,6 +75,7 @@ export const speedBtn = () => `<button class="tspd num" aria-label="Speed, now $
 /* ---------- the page frame ---------- */
 let redraw = () => {};
 export const setRedraw = f => { redraw = f; };
+// scope: true for the shared row of levels, or a row of the page's own
 const scopeBar = () => { const ls = levels(); return `<div class="tscope">${seg('Level', 'tlv', LEVELS.filter(([v]) => ls.includes(v)), level())}</div>`; };
 // The topic lives in the title bar: a small button that opens our own sheet with the course's sixteen sections. No native control.
 const topicBtn = () => `<button class="ttopic${+T.topic ? ' set' : ''}" aria-haspopup="dialog" aria-label="Topic: ${+T.topic ? esc(topicName()) : 'all topics'}">${icon('list')}${+T.topic ? `<b class="num">${+T.topic}</b>` : ''}</button>`;
@@ -87,7 +88,7 @@ export { scopeBar };
 // title bar with Back, the level (and topic) row, then the tool
 export function page(cls, title, body, { back = '#cloud', scope = true, topic = false, right = '' } = {}) {
   turn(); stop();
-  main.innerHTML = `<div class="page subp tools tin ${cls}">${top(title, { back, right: right || (topic ? topicBtn() : '') })}${scope ? scopeBar() : ''}${topic && +T.topic ? `<p class="ttopicn">${esc(topicName())}</p>` : ''}<div class="tbox">${body}</div></div>`;
+  main.innerHTML = `<div class="page subp tools tin ${cls}">${top(title, { back, right: right || (topic ? topicBtn() : '') })}${scope === true ? scopeBar() : scope || ''}${topic && +T.topic ? `<p class="ttopicn">${esc(topicName())}</p>` : ''}<div class="tbox">${body}</div></div>`;
   return $('.tbox');
 }
 main.addEventListener('click', e => {

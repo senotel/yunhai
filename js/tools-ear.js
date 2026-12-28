@@ -73,7 +73,7 @@ export function build(x, pool, el, answer, { heard = true, task = 'Build what yo
   };
 }
 // the sentences one after another, with a gap to say each one yourself
-const GAPS = [['short', 'Short gap'], ['same', 'Room to repeat'], ['long', 'Long gap']];
+const GAPS = [['short', 'Short gap'], ['same', 'Medium gap'], ['long', 'Long gap']];
 const pl = { i: 0, gap: 'same', show: false };
 function playlist(stage, pool) {
   const list = shuffle(pool).slice(0, 40); pl.i = 0;

@@ -56,7 +56,7 @@ export function weekPage() {
   main.innerHTML = `<div class="page subp weekpg">${top('Don’t lose these', { back: '#progress' })}
     ${ws.length ? `<ul class="recap card">${ws.map(row).join('')}</ul>
       ${next ? `<button class="btn main wide wgo" data-s="${next}">${next === 'cards' ? `Save ${plural(ws.length, 'word')}` : 'Start the lesson'}</button>` : ''}
-      <ul class="nodes wsteps">${step('cards', 'cards', 'Flash cards', d.cards)}${step('lesson', 'learn', 'Lesson', lessonOk(d))}</ul>
+      <ul class="nodes wsteps">${step('cards', 'cards', 'Flashcards', d.cards)}${step('lesson', 'learn', 'Lesson', lessonOk(d))}</ul>
       <div class="wways" role="group" aria-label="Other ways">${[['ear', 'headphones', 'Listen'], ['type', 'keys', 'Type'], ['recall', 'speaking', 'Say']].map(([m, ic, t]) => `<button class="btn small" data-m="${m}">${icon(ic)}${t}</button>`).join('')}</div>
       <h3>Last 7 days</h3><section class="card wsum"><div class="wdots" role="img" aria-label="${plural([...Array(7)].filter((_, i) => on(i)).length, 'day')} studied">${[...Array(7)].map((_, i) => `<i class="${on(i) ? 'on' : ''}">${wd(i)}</i>`).join('')}</div>${tries.length >= 10 ? `<p><b class="num">${right}</b><span class="num">of ${tries.length} remembered</span></p>` : ''}</section>`
       : `<div class="blank">${icon('learn')}<h2>Learn a few words first</h2><a class="btn main" href="#learn">Start</a></div>`}</div>`;

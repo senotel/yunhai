@@ -15,7 +15,7 @@ const POS = { 名: 'noun', 动: 'verb', 形: 'adjective', 副: 'adverb', 量: 'm
 export const pos = p => p.replace(/[（）()]/g, '').split('、').map(x => POS[x] || x).filter(Boolean).join(', ');
 
 /* ---------- course data ---------- */
-export const D = { outline: [], words: [], dict: {}, senses: {}, byKey: {}, byWord: {}, units: [], unit: {} };
+export const D = { outline: [], words: [], dict: {}, senses: {}, names: {}, byKey: {}, byWord: {}, units: [], unit: {} };
 const memo = {};
 async function getJSON(u) { const r = await fetch(u); if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); }
 const once = u => memo[u] ||= getJSON(u).catch(e => { delete memo[u]; throw e; });
@@ -95,6 +95,7 @@ const sensesOf = t => { const d = D.senses[t]; return d == null ? [] : typeof d 
 const courseWord = (t, p) => { const w = D.byWord[t]; return w && flatP(w.p) !== flatP(p) && D.words.find(x => x.w === t && flatP(x.p) === flatP(p)) || w; };
 // n: the number the sentence gives; null for a word on its own, which means what the course teaches
 export function senseOf(t, p, n = null) {
+  if (D.names[t + p]) return { w: null, g: D.names[t + p], main: true, more: [], name: true };   // a person called 高兴 is Gao Xing, not happy (data/stories.json)
   const all = sensesOf(t), w = courseWord(t, p), usual = q => 1 + Math.max(0, all.findIndex(([r]) => !r || r === flatP(q)));
   const taught = w && all.length ? w.s.m?.[w.s.i] || usual(w.p) : 0;
   if (all.length < 2 || n == null && w) return { w, g: w ? w.g : all[0]?.[1] || '', main: true, more: [] };
@@ -194,11 +195,11 @@ const LVL = new Map(); setTimeout(() => fetch('data/hsk.json').then(r => r.json(
 const levelOf = (t, p) => { const w = courseWord(t, p); return w && !w.k.startsWith('b:') && flatP(w.p) === flatP(p) ? '5' : LVL.get(t); };
 export function hidePop() { if (pop.hidden) return; pop.hidden = true; $$('.tok.sel').forEach(x => x.classList.remove('sel')); }
 function showPop(el) {
-  const t = el.dataset.t, { w, g, main: taught, more } = senseOf(t, el.dataset.p, el.dataset.m == null ? null : +el.dataset.m), host = el.closest('dialog') || document.body;
+  const t = el.dataset.t, { w, g, main: taught, more, name } = senseOf(t, el.dataset.p, el.dataset.m == null ? null : +el.dataset.m), host = el.closest('dialog') || document.body;
   // exactly this word is outlined while its bubble is open, and it is said at once
   $$('.tok.sel').forEach(x => x.classList.remove('sel')); el.classList.add('sel'); speak(read1(t, el.dataset.p));
   if (pop.parentNode !== host) host.append(pop);
-  pop.innerHTML = `<div class="ph"><span class="pw"><small>${esc(el.dataset.p)}</small><b lang="zh-CN">${esc(t)}</b></span>${levelOf(t, el.dataset.p) ? `<em class="plv num">HSK ${levelOf(t, el.dataset.p)}</em>` : ''}${say(read1(t, el.dataset.p))}${w ? starBtn(w.k) : ''}</div><p>${w && taught && pos(w.pos) ? `<i>${esc(pos(w.pos))}</i> ` : ''}${esc(g || 'No entry')}</p>${more.length ? `<div class="also"><b>It can also mean</b>${more.slice(0, 4).map(([r, m]) => `<span>${r ? `<i>${esc(r)}</i> ` : ''}${esc(m)}</span>`).join('')}</div>` : ''}`;
+  pop.innerHTML = `<div class="ph"><span class="pw"><small>${esc(el.dataset.p)}</small><b lang="zh-CN">${esc(t)}</b></span>${!name && levelOf(t, el.dataset.p) ? `<em class="plv num">HSK ${levelOf(t, el.dataset.p)}</em>` : ''}${say(read1(t, el.dataset.p))}${w ? starBtn(w.k) : ''}</div><p>${w && taught && pos(w.pos) ? `<i>${esc(pos(w.pos))}</i> ` : ''}${esc(g || 'No entry')}</p>${more.length ? `<div class="also"><b>It can also mean</b>${more.slice(0, 4).map(([r, m]) => `<span>${r ? `<i>${esc(r)}</i> ` : ''}${esc(m)}</span>`).join('')}</div>` : ''}`;
   pop.hidden = false; pop.style.left = pop.style.top = '0'; pop.style.animation = 'none';
   // inside a sheet "fixed" is measured from the sheet, so find where 0,0 really is; the bubble then grows out of the word
   const o = pop.getBoundingClientRect(), r = el.getBoundingClientRect(), mid = r.left + r.width / 2;

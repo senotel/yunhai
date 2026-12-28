@@ -3,6 +3,7 @@
 import { bdg } from './tab-badge.js';
 import { state, setOption } from './store.js';
 import { icon } from './icons.js';
+import { top } from './ui.js';
 import { chime } from './sfx.js';
 import { shuffle } from './exercises.js';
 import { recall } from './srs.js';
@@ -51,7 +52,7 @@ export const count = () => { const n = +state.opt.count; return COUNTS.includes(
 export function reviewPage(route) {
   if (route === 'chapters') tab = 'chap';
   const on = chosen(), box = id => `<button class="ck" role="checkbox" aria-checked="${on.has(id)}" data-id="${esc(id)}" aria-label="Choose"><i>${icon('check')}</i></button>`;
-  main.innerHTML = `<div class="page picker rvp"><h1 class="big">Review</h1>${seg('What to review', 'rvt', [['you', 'For you'], ['chap', 'Chapters'], ['sets', 'Your sets']], tab)}<div class="rvb"></div>
+  main.innerHTML = `<div class="page subp picker rvp">${top('Review', { back: '#cloud' })}${seg('What to review', 'rvt', [['you', 'For you'], ['chap', 'Chapters'], ['sets', 'Your sets']], tab)}<div class="rvb"></div>
     <footer class="pf glass"><button class="drop rmode" aria-label="Mode"><em></em>${icon('down')}</button><button class="drop rcount" aria-label="Number of cards"><em class="num"></em>${icon('down')}</button><button class="btn main begin"></button></footer></div>`;
   const body = $('.rvb'), all = road().outline, outline = () => all.find(x => x.n === unit) || all[0];
   const row = (id, pic, name, n, more = '') => `<li data-id="${esc(id)}"><div class="ur"><button class="un">${pic}<span><b>${esc(name)}</b></span>${id === 'due' ? bdg(n) : `<em class="num">${n.toLocaleString('en')}</em>`}</button>${more}${box(id)}</div></li>`;

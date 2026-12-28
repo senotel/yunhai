@@ -28,12 +28,13 @@
 .stage{position:relative;overflow-x:clip;margin:0 calc(-1*var(--gutter))}.pane{padding:0 var(--gutter)}
 .step{min-height:calc(100dvh - 56px - env(safe-area-inset-top));padding:8px 0 132px;display:flex;flex-direction:column;gap:18px}
 .pane.out{position:absolute;inset:0 0 auto;pointer-events:none}
-.pane.out .step>*{animation:s-leave var(--d-fast) var(--ease-in) both}
-.pane.in .step>*{animation:s-arrive .22s var(--ease) .05s backwards}.pane.in .step>:nth-child(2){animation-delay:.065s}.pane.in .step>:nth-child(3){animation-delay:.08s}.pane.in .step>:nth-child(n+4){animation-delay:.095s}
+.pane.out .step>*{animation:s-leave .09s linear both}
+/* the old words are gone before the new ones show: two lines never lie over each other */
+.pane.in .step>*{animation:s-arrive .22s var(--ease) .08s backwards}.pane.in .step>:nth-child(2){animation-delay:.095s}.pane.in .step>:nth-child(3){animation-delay:.11s}.pane.in .step>:nth-child(n+4){animation-delay:.125s}
 .pane.in.back .step>*{animation-name:s-return}@keyframes s-return{from{opacity:0;transform:translateX(-18px)}}
 .pane.keep.in .step>.ask:first-child{animation:none}.pane.keep.out .step>.ask:first-child{animation:none;visibility:hidden}
-.pane.out .foot{animation:s-fade var(--d-fast) both reverse}.pane.out .foot.result{animation:s-sink .16s var(--ease-in) both}.pane.in .foot{animation:s-fade var(--d-base) .05s backwards}
-@keyframes s-leave{to{transform:translateX(-48px);opacity:0}}@keyframes s-arrive{from{transform:translateX(56px);opacity:0}}@keyframes s-fade{from{opacity:0}}@keyframes s-sink{to{transform:translateY(110%)}}
+.pane.out .foot{animation:s-fade var(--d-fast) both reverse}.pane.out .foot.result{z-index:10;animation:s-sink .16s var(--ease-in) both}.pane.in .foot{animation:s-fade var(--d-base) .05s backwards}.pane.in.late .foot{animation-delay:.14s}
+@keyframes s-leave{to{transform:translateX(-24px);opacity:0}}@keyframes s-arrive{from{transform:translateX(56px);opacity:0}}@keyframes s-fade{from{opacity:0}}@keyframes s-sink{to{transform:translateY(110%)}}
 @keyframes s-lift{from{transform:translateY(12px);opacity:0}}
 .was{display:flex;align-items:center;gap:6px;font-size:var(--t-sm);font-weight:500;color:var(--bad);margin-bottom:-10px}.was .ic{width:15px;height:15px}
 

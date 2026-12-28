@@ -67,5 +67,6 @@
 [data-season=winter] .wall .fx::after{--dot:light-dark(#ffffff,#ffffffb3);inset:-720px 0 0;opacity:.5;animation:t-fall 180s linear infinite}
 [data-season=spring] .ymark,[data-season=summer] .ymark,[data-season=autumn] .ymark,[data-season=winter] .ymark{outline:0}
 
-@media(prefers-reduced-motion:reduce){.wall::before,.wall .fx::after{animation:none!important}}
-[data-calm] .wall::before,[data-calm] .wall .fx::after{animation:none!important}
+/* points that drift are light; points that stand still look like dust, so they go when motion does */
+@media(prefers-reduced-motion:reduce){.wall::before,.wall .fx::after{animation:none!important}:is([data-season=newyear],[data-season=springfestival],[data-season=winter]) .wall .fx::after{opacity:0}}
+[data-calm] .wall::before,[data-calm] .wall .fx::after{animation:none!important}[data-calm]:is([data-season=newyear],[data-season=springfestival],[data-season=winter]) .wall .fx::after{opacity:0}

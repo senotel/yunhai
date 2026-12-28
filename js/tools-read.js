@@ -1,36 +1,51 @@
-// Reading: all 96 stories, open from the first day, easiest first for the chosen level. Tap a word, listen along, answer the questions.
+// Reading: eight short stories for HSK 1 (data/stories.json, voices in tools/stories.py) and the course's 96, open from the first day, easiest first for the chosen level. Tap a word, listen along, answer the questions.
 // Going to China: the practical guide (content/guide.json, sources in docs/guide-sources.md).
 import { state } from './store.js';
-import { stop } from './audio.js';
+import { stop, loadVoice, warm } from './audio.js';
 import { icon } from './icons.js';
 import { isPunct } from './exercises.js';
-import { $, $$, D, esc, line, say, plain, thumb, photo, loadTheme } from './core.js';
-import { T, keep, R, turn, wait, page, setRedraw, level, hear, loading, failed, round, index, IX, plural } from './tools-kit.js';
+import { $, $$, D, esc, line, say, plain, thumb, photo, loadTheme, seg, main } from './core.js';
+import { T, keep, R, turn, wait, page, setRedraw, level, levels, hear, loading, failed, round, index, IX, plural } from './tools-kit.js';
+import { LEVELS } from './tools-level.js';
 
 /* ---------- reading ---------- */
 const COL = { 1: 0, 2: 0, 3: 0, 4: 1, 5: 2 }, UPTO = { 1: 'HSK 1 to 3', 2: 'HSK 1 to 3', 3: 'HSK 1 to 3', 4: 'HSK 1 to 4', 5: 'HSK 1 to 5' };
+// HSK 1's own stories. In a line, `who` says it; a name written like a word (高兴) is told apart by its pinyin's capitals.
+const VOICE = 19; let short = null;
+const shorts = () => short ||= fetch('data/stories.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => { for (const [w, [p, g]] of Object.entries(d.names)) D.names[w + p] = g; return d.stories; }).catch(e => { short = null; throw e; });
+// The levels here always begin with HSK 1, also for someone further on, whose other tools begin at HSK 3: that choice is this page's own (T.rl).
+const rung = () => T.rl && !levels().includes('1') ? '1' : level();
+const rungs = () => { const ls = ['1', ...levels().filter(v => v !== '1')]; return `<div class="tscope">${seg('Level', 'trl', LEVELS.filter(([v]) => ls.includes(v)), rung())}</div>`; };
+main.addEventListener('click', e => {
+  const v = e.target.closest('[data-o=trl] [data-v]')?.dataset.v; if (!v || v === rung()) return;
+  if (v === '1' && !levels().includes('1')) T.rl = '1'; else { T.rl = ''; T.lv = v; }
+  keep(); const t = R.n; setTimeout(() => { if (t === R.n) readPage(); }, 160);   // the thumb glides first
+});
+const item = (id, pic, title, small) => `<li><a href="#tools.read.${id}">${pic}<span><b>${esc(title)}</b>${small}</span>${T.read[id] != null ? `<em>${icon('check')}</em>` : icon('right')}</a></li>`;
 export async function readPage(id) {
   if (id && D.unit[id]) return story(D.unit[id]);
+  if (/^r\d+$/.test(id || '')) return story({ id, short: true, th: VOICE });
   setRedraw(readPage);
-  const box = page('tread', 'Reading', '', { topic: true }), t = R.n; loading(box);
-  try { await index(); } catch { if (t === R.n) failed(box, readPage); return; }
+  const box = page('tread', 'Reading', '', { topic: true, scope: rungs() }), t = R.n; loading(box); let own;
+  try { [own] = await Promise.all([shorts(), index()]); } catch { if (t === R.n) failed(box, readPage); return; }
   if (t !== R.n) return;
-  const lv = level(), col = COL[lv], mine = +T.topic ? D.units.filter(u => u.th === +T.topic) : D.units;
+  const lv = rung(), col = COL[lv], mine = +T.topic ? D.units.filter(u => u.th === +T.topic) : D.units;
   const list = col == null ? [...mine] : [...mine].sort((a, b) => IX.st[b.id][col] - IX.st[a.id][col] || a.i - b.i);
   const fact = u => col == null ? `Chapter ${u.i + 1}` : `${IX.st[u.id][col]}% ${UPTO[lv]} words`;
-  const nread = Object.keys(T.read).length;
-  box.innerHTML = `<ul class="nodes tlib">${list.map(u => `<li><a href="#tools.read.${u.id}">${thumb(u.pic)}<span><b>${esc(u.story)}</b><small>${fact(u)}</small></span>${T.read[u.id] != null ? `<em>${icon('check')}</em>` : icon('right')}</a></li>`).join('')}</ul>`;
+  box.innerHTML = `<ul class="nodes tlib">${lv === '1' && !+T.topic ? own.map((s, i) => item(s.id, `<i class="sq num">${i + 1}</i>`, s.en, `<small lang="zh-CN">${esc(s.zh)}</small>`)).join('') : ''}${list.map(u => item(u.id, thumb(u.pic), u.story, `<small>${fact(u)}</small>`)).join('')}</ul>`;
 }
 async function story(u) {
   setRedraw(() => story(u));
   const box = page('tread tstory', 'Reading', '', { back: '#tools.read', scope: false }), t = R.n; loading(box, 'Opening the story');
-  let th; try { [th] = await Promise.all([loadTheme(u.th), index()]); } catch { if (t === R.n) failed(box, () => story(u)); return; }
+  let st; try { st = u.short ? (await Promise.all([shorts(), loadVoice(VOICE)]))[0].find(x => x.id === u.id) : (await Promise.all([loadTheme(u.th), index()]))[0].units.find(x => x.id === u.id)?.story; } catch { if (t === R.n) failed(box, () => story(u)); return; }
   if (t !== R.n) return;
-  const st = th.units.find(x => x.id === u.id)?.story; if (!st?.p) { box.innerHTML = '<p class="none">This story is not available.</p>'; return; }
+  if (!st?.p) { box.innerHTML = '<p class="none">This story is not available.</p>'; return; }
+  if (u.short) warm(u.id);
+  const said = p => plain(p) + (u.short ? '|' + (p.who || '') : '');   // who says it: 你好！ has a recording by each of them
   const n = st.p.reduce((a, p) => a + p.t.filter(w => !isPunct(w)).length, 0);
-  box.innerHTML = `${st.pic ? photo(st.pic, '', 'tpic') : ''}<h2 class="ttitle">${esc(st.en)}<span lang="zh-CN">${esc(st.zh || '')}</span></h2><p class="tby">Chapter ${u.i + 1} · ${esc(u.en)} · ${n} words, about ${Math.max(1, Math.round(n / 110))} min</p>
+  box.innerHTML = `${st.pic ? photo(st.pic, '', 'tpic') : ''}<h2 class="ttitle">${esc(st.en)}<span lang="zh-CN">${esc(st.zh || '')}</span></h2><p class="tby">${u.short ? 'HSK 1' : `Chapter ${u.i + 1}`} · ${n} words · ${Math.max(1, Math.round(n / 110))} min</p>
     <div class="trow tall"><button class="btn small tplayall">${icon('play')}<span>Listen along</span></button><button class="btn small ten" aria-pressed="false">English</button></div>
-    <div class="tbody">${st.p.map((p, i) => `<div class="tp" data-i="${i}"><div>${line(p, { mark: -1 })}<p class="en" hidden>${esc(p.e)}</p></div>${say(plain(p))}</div>`).join('')}</div>
+    <div class="tbody">${st.p.map((p, i) => `<div class="tp" data-i="${i}"><div>${p.who ? `<small class="twho" lang="zh-CN">${esc(p.who)}</small>` : ''}${line(p, { mark: -1 })}<p class="en" hidden>${esc(p.e)}</p></div>${say(said(p))}</div>`).join('')}</div>
     ${st.qs?.length ? `<h3>Did you follow it?</h3><div class="card tqs"><div class="tround"></div></div>` : ''}`;
   $('.ten', box).onclick = e => { const on = e.currentTarget.getAttribute('aria-pressed') !== 'true'; e.currentTarget.setAttribute('aria-pressed', on); $$('.tbody .en', box).forEach(x => { x.hidden = !on; }); };
   let going = 0;
@@ -41,7 +56,7 @@ async function story(u) {
     for (let i = 0; i < st.p.length && me === going && t === R.n; i++) {
       const el = $(`.tp[data-i="${i}"]`, box); if (!el) return; $$('.tp.on', box).forEach(x => x.classList.remove('on')); el.classList.add('on');
       el.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' });
-      await hear(plain(st.p[i]), u.th); if (me === going) await wait(450);
+      await hear(said(st.p[i]), u.th); if (me === going) await wait(450);
     }
     if (me === going && b.isConnected) idle(b);
   };
@@ -55,7 +70,7 @@ async function story(u) {
       $('.opts', el).onclick = e => {
         const b = e.target.closest('button'); if (!b || el.dataset.done) return; el.dataset.done = 1;
         $$('.opts button', el).forEach((o, j) => { o.disabled = true; if (j === q.a) o.classList.add('good'); else if (o === b) o.classList.add('bad'); });
-        answer(+b.dataset.j === q.a, +b.dataset.j === q.a ? '' : `<p class="tfix">The story says: <span lang="zh-CN">${esc(q.o[q.a])}</span></p>`);
+        answer(+b.dataset.j === q.a, u.short ? `<p class="tfix">${esc(q.why)}</p>` : +b.dataset.j === q.a ? '' : `<p class="tfix">The story says: <span lang="zh-CN">${esc(q.o[q.a])}</span></p>`);
       };
     }
   });

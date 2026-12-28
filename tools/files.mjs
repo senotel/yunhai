@@ -6,7 +6,7 @@ import { createHash } from 'node:crypto';
 import { readFileSync, readdirSync, statSync, writeFileSync, existsSync } from 'node:fs';
 import { posix } from 'node:path';
 process.chdir(new URL('..', import.meta.url).pathname);
-const SEEDS = ['index.html', 'manifest.webmanifest', 'data/outline.json', 'data/words.json', 'data/dict.json', 'data/voice0.json', 'content/guide.json', 'data/above.json', 'data/trip.json', 'data/navigator.json', 'data/camp.json', 'sfx/yunhai.mp3',
+const SEEDS = ['index.html', 'manifest.webmanifest', 'data/outline.json', 'data/words.json', 'data/dict.json', 'data/voice0.json', 'content/guide.json', 'data/above.json', 'data/trip.json', 'data/navigator.json', 'data/camp.json', 'data/stories.json', 'sfx/yunhai.mp3',
   'img/mark.svg', 'img/senotel.svg', 'img/icon-48.png', 'img/icon-180.png', 'img/icon-192.png', 'img/icon-512.png', 'img/icon-192-maskable.png', 'img/icon-512-maskable.png'];
 const mark = b => createHash('sha256').update(b).digest('hex').slice(0, 16);
 const core = {}, todo = [...SEEDS];

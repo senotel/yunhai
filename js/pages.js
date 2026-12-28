@@ -56,7 +56,7 @@ const row = (x, raw = '', q = '') => {
 const recent = () => { try { return JSON.parse(localStorage.getItem('pomron.recent') || '[]').filter(k => D.byKey[k]); } catch { return []; } };
 const seen = k => { try { localStorage.setItem('pomron.recent', JSON.stringify([k, ...recent().filter(x => x !== k)].slice(0, 8))); } catch { /* storage may be blocked */ } };
 const FILTERS = [['', 'All'], ['met', 'Met'], ['new', 'New'], ['star', 'Starred']], TRY = ['hunli', 'grandma', '客', 'to hope'];
-const BLANK = { met: ['learn', 'No words met yet', 'Words join this list as you meet them in lessons and cards.'], new: ['yes', 'Every word met', 'There are no new words left. Cards will keep them fresh.'], star: ['star', 'No starred words yet', 'Tap the star beside any word to keep it here.'] };
+const BLANK = { met: ['learn', 'No words met yet', 'Meet a word in a lesson and it lands here.'], new: ['yes', 'Every word met', 'Cards will keep them fresh.'], star: ['star', 'No starred words yet', 'Tap a star to keep a word here.'] };
 const ui = { q: '', f: '' };
 let hits = [];
 

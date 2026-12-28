@@ -34,7 +34,7 @@ const IDEAS = ['Weddings', 'Technology', 'Food', 'Travel', 'Feelings', 'Work'];
 function home() {
   stop(); const d = draft(), own = mine();
   main.innerHTML = `<div class="page disc"><header class="ztop"><h1 class="big">Discover</h1><a class="round glass" href="#discover.liked" aria-label="Liked">${icon('heart')}</a></header>
-    <label class="search">${icon('search')}<input id="dq" type="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="A word or a theme" aria-label="Search courses" value="${esc(q)}"></label>
+    <label class="search">${icon('search')}<input id="dq" type="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="A word or a theme" aria-label="Search courses" value="${esc(q)}"><button class="clr ib" type="button" aria-label="Clear search"${q ? '' : ' hidden'}>${icon('x')}</button></label>
     <div class="dideas chips" role="group" aria-label="Ideas">${IDEAS.map(x => `<button data-idea="${x}">${x}</button>`).join('')}</div>
     <div class="zres" aria-live="polite"></div>
     <div class="dhome"><section class="dmake glass"><div class="dblocks" aria-hidden="true">${['words', 'listen', 'build', 'speak'].map(b => `<i>${icon(BLOCK[b][3])}</i>`).join('')}</div><h2>Design your own</h2>
@@ -46,13 +46,14 @@ function home() {
   inp.onkeydown = e => { if (e.key === 'Enter') { inp.blur(); results(); } };
   $('.dideas').onclick = e => { const b = e.target.closest('[data-idea]'); if (!b) return; q = q === b.dataset.idea ? '' : b.dataset.idea; inp.value = q; if (q) noteSearch(q); chime('tap'); results(); };
   $('.disc').addEventListener('click', e => { const w = e.target.closest('[data-word]'), u = e.target.closest('[data-unit]'), m = e.target.closest('[data-makeof]'); if (w) openWord(w.dataset.word); if (u) { e.preventDefault(); toUnit(u.dataset.unit); } if (m) startWith(m.dataset.makeof); });
+  $('.disc .clr').onclick = () => { q = inp.value = ''; results(); inp.focus(); };
   if (q.trim()) results(); ready().catch(() => {});
 }
 // a chapter opens at the first stop not finished yet
 const toUnit = id => { const u = D.unit[id]; import('./core.js').then(c => { const ids = c.nodeIds(u); go(ids.find(x => !c.done(x)) || ids[0]); }); };
 async function results() {
   const box = $('.zres'), home = $('.dhome'), mark = ++turn, t = q.trim(); if (!box) return;
-  $$('[data-idea]').forEach(b => b.setAttribute('aria-pressed', b.dataset.idea === t));
+  $$('[data-idea]').forEach(b => b.setAttribute('aria-pressed', b.dataset.idea.toLowerCase() === t.toLowerCase())); $('.disc .clr').hidden = !q;
   if (!t) { box.innerHTML = ''; home.hidden = false; return; }
   const now = plainly(t); if (now && (now.units.length || now.ws.length)) { home.hidden = true; box.innerHTML = `${now.units.length ? `<h3>Chapters</h3><ul class="zlist card">${now.units.map(u => unitRow(u, now.hits(u))).join('')}</ul>` : ''}${now.ws.length ? `<h3>Words</h3><ul class="zlist card">${now.ws.map(wordRow).join('')}</ul>` : ''}`; }
   let r, made; try { [r, made] = await Promise.all([chapters(t, 4), fits(t, [...mine(), ...likes().filter(x => x.by !== 'Yunhai' && x.by), ...shelf()])]); } catch { box.innerHTML = '<p class="none">Search did not load. Check your connection.</p>'; home.hidden = true; return; }
@@ -60,7 +61,7 @@ async function results() {
   const ws = exact(t).slice(0, 3), near = (await themeWords(t, 8)).words.filter(w => !ws.includes(w)).slice(0, 6 - ws.length); if (mark !== turn) return;
   const seen = new Set(), its = made.filter(x => !seen.has(x.id) && seen.add(x.id)).slice(0, 4);
   home.hidden = true;
-  box.innerHTML = `${r.sure ? '' : `<p class="dnone"><b>Nothing called “${esc(t)}” yet.</b> These might be what you are after.</p>`}
+  box.innerHTML = `${r.sure ? '' : `<p class="dnone"><b>Nothing called “${esc(t)}” yet.</b></p>`}
     <h3>${r.sure ? 'Chapters' : 'Chapters you could try'}</h3><ul class="zlist card">${r.units.slice(0, r.sure ? 3 : 4).map(u => unitRow(u, r.hits(u))).join('')}</ul>
     <h3>${ws.length ? 'Words' : 'Words close to it'}</h3><ul class="zlist card">${[...ws, ...near].map(wordRow).join('')}</ul>
     ${its.length ? `<h3>Lessons and courses</h3>${list(its)}` : ''}
@@ -68,7 +69,7 @@ async function results() {
 }
 function liked() {
   const ls = likes();
-  main.innerHTML = `<div class="page disc">${top('Liked', { back: '#discover' })}${ls.length ? list(ls) : `<div class="dempty">${icon('heart')}<h2>Nothing liked yet</h2><p>Tap the heart on a lesson or course and it waits for you here.</p><a class="btn main" href="#discover">Find one</a></div>`}</div>`;
+  main.innerHTML = `<div class="page disc">${top('Liked', { back: '#discover' })}${ls.length ? list(ls) : `<div class="dempty">${icon('heart')}<h2>Nothing liked yet</h2><p>Tap a heart to keep it here.</p><a class="btn main" href="#discover">Find one</a></div>`}</div>`;
 }
 
 /* ---------- one lesson or course ---------- */
@@ -130,7 +131,7 @@ function step2() {
 }
 async function step3() {
   const [lo, hi, mid] = RANGE[W.kind]; W.n ||= mid; const auto = W.from === 'theme';
-  frame(3, auto ? 'The words' : 'Your words', auto ? `Picked for “${esc(W.theme)}”. Swap anything you don’t want, or tap a word to choose its sentence.` : 'Tap a word to choose its sentence.', `<div class="dcount"><span><b class="num">0</b> words</span><div class="dstep"><button class="ib" data-by="-1" aria-label="Fewer words">${icon('minus')}</button><button class="ib" data-by="1" aria-label="More words">${icon('plus')}</button></div></div>
+  frame(3, auto ? 'The words' : 'Your words', 'Tap a word to choose its sentence.', `<div class="dcount"><span><b class="num">0</b> words</span><div class="dstep"><button class="ib" data-by="-1" aria-label="Fewer words">${icon('minus')}</button><button class="ib" data-by="1" aria-label="More words">${icon('plus')}</button></div></div>
     <ul class="zlist card dpick"></ul><label class="search dadd">${icon('plus')}<input id="da" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="Add a word: English, pinyin or 汉字" aria-label="Add a word"></label><ul class="zlist card dfound" hidden></ul>`, 'Next', false);
   const box = $('.dpick'); let rank = [], sure = true;
   if (auto) { box.innerHTML = '<li class="none">Picking words…</li>'; try { ({ words: rank, sure } = await themeWords(W.theme, 90)); } catch { box.innerHTML = '<li class="none">The word finder did not load. Check your connection, or go back and choose the words yourself.</li>'; return; } if (!box.isConnected) return; if (!sure) $('.zsub').textContent = `Nothing matches “${W.theme}” exactly. These are the closest.`; }
@@ -166,7 +167,7 @@ function step5() {
     <div class="dborn${W.made ? ' still' : ''}" aria-hidden="true">${cards}</div><h1>${W.id ? 'Save your changes' : `Your ${W.kind} is ready`}</h1><p class="zsub">${plural(W.words.length, 'word')}${W.kind === 'course' ? `, ${plural(split(W.words, 'course').length, 'lesson')}` : ''}</p>
     <label class="dfield"><span>Name</span><input id="dn" maxlength="60" autocomplete="off" value="${esc(W.name || guessName())}"></label>
     <label class="dfield"><span>Description</span><textarea id="dd" rows="2" maxlength="200" placeholder="What is it good for?">${esc(W.about)}</textarea></label></div>
-    <footer class="zfoot two"><button class="btn main wide dsave">Save for me</button><button class="btn wide dsend">Save and share a link</button></footer>`;
+    <footer class="zfoot two"><button class="btn main wide dsave">Save</button><button class="btn wide dsend">Save and share</button></footer>`;
   W.step = 5; if (!W.made) { sfx('done'); W.made = 1; } keep(); glass();
   $('.dback').onclick = () => go('discover.make.4', { back: true });
   $('#dn').oninput = e => { W.name = e.target.value; able2(); keep(); }; $('#dd').oninput = e => { W.about = e.target.value; keep(); };

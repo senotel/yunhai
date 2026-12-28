@@ -37,6 +37,6 @@
 .weekpg .wsteps{margin-top:14px}.rhero{padding:18px;display:grid;gap:6px;justify-items:start}.rhero .photo,.rhero>img{width:100%;height:150px;border-radius:var(--r-md);margin-bottom:8px;object-fit:cover}.rhero small{color:var(--muted)}.rhero h2{font-size:var(--t-xl)}.rhero p{color:var(--ink2);font-size:18px}.rhero .btn{margin-top:12px}.mpicks>.nodes{margin-top:14px}
 .pg-next{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:26px;color:var(--muted);font-size:var(--t-sm)}.pg-next .ic{width:14px;height:14px}
 
-.weekpg .recap li{min-height:62px}.weekpg .recap .wz{min-width:84px!important}
+.weekpg .recap li{min-height:62px}.weekpg .recap .wz{min-width:84px!important}.weekpg .recap .tok{align-items:flex-start}
 /* what is new, on the page of its tab (js/tab-badge.js) */
 .whyc .pc b{font-size:var(--t-md);text-wrap:balance}.whyc .pc small{white-space:normal}.whyc .btn{position:relative;flex:none}.pgp .whyc{margin:0 0 12px}.whyc+.mhero{margin-top:14px}

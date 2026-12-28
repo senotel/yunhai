@@ -1,7 +1,7 @@
 /* Pages behind the tabs (streak, XP, settings, inbox, a card set): one top row, then the page. Streak, XP and the calendar. */
 .page.subp{padding-top:max(6px,env(safe-area-inset-top))}
 .tbar{position:sticky;top:0;z-index:8;display:grid;grid-template-columns:44px 1fr auto;align-items:center;min-height:56px;margin:0 -10px 6px;padding:4px 0}
-@media(max-width:700px){.tbar::before{content:"";position:absolute;inset:0 calc(10px - var(--gutter)) -14px;z-index:-1;pointer-events:none;background:linear-gradient(var(--paper) 72%,#0000)}}
+@media(max-width:700px){.tbar::before{content:"";position:absolute;inset:-6px calc(10px - var(--gutter)) -14px;z-index:-1;pointer-events:none;background:linear-gradient(var(--paper) 72%,#0000)}}
 .tbar h1{font-size:var(--t-md);letter-spacing:-.015em;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tbar .ib{font-size:20px}
 .tbar-r{display:flex;justify-content:flex-end;min-width:44px}.tbar.bare h1{visibility:hidden}
 .tbar .txt{min-height:44px;padding:0 10px;font-weight:500;color:var(--ink);border-radius:var(--r-full)}.tbar .txt.dn{background:var(--fill)}.tbar .txt:disabled{color:var(--muted);opacity:.6}
@@ -66,11 +66,11 @@ body:has(.deck,.dend) #snack,.playing #snack{bottom:max(20px,env(safe-area-inset
 .xw-bars .nil i{background:var(--fill2);animation:none}.xw-bars .now i{background:var(--gold)}.xw-bars .now.nil i{background:var(--fill2);box-shadow:inset 0 0 0 1.5px var(--gold)}.xw-bars .now span{color:var(--ink);font-weight:500}
 .xw-bars:has([aria-pressed=true]) button:not([aria-pressed=true]) i{opacity:.32}.xw-bars .later i{opacity:.5}
 .xw-bars button:focus-visible{outline-offset:-3px;border-radius:var(--r-sm)}
-.xc-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px}.xc-h b{font-weight:500;letter-spacing:-.01em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.xc-h span{font-size:15px;color:var(--ink2);white-space:nowrap}
-.xc-bar{display:grid;grid-template-columns:repeat(16,1fr);gap:3px;margin:14px 0 12px}.xc-bar i{height:8px;border-radius:3px;background:linear-gradient(90deg,var(--ink) calc(var(--p)*100%),var(--fill2) 0)}
+.xc-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px}.xc-h b{font-weight:500;letter-spacing:-.01em;text-wrap:balance}.xc-h span{font-size:15px;color:var(--ink2);white-space:nowrap}
+.xc-bar{display:grid;grid-template-columns:repeat(16,1fr);gap:3px;margin:14px 0 4px}.xc-bar i{height:8px;border-radius:3px;background:linear-gradient(90deg,var(--ink) calc(var(--p)*100%),var(--fill2) 0)}
 .xp-course p{font-size:var(--t-sm);color:var(--muted)}
 .xp-log li>div{min-height:58px}.xp-log em.n{color:var(--ink2);font-size:15px}
-.xw-bars[hidden],.xw-none[hidden],.xw-none a[hidden]{display:none}.xw-none{display:flex;align-items:center;gap:14px;margin-top:10px}.xw-none p{flex:1;color:var(--muted);text-wrap:pretty}.xw-none .btn{flex:none}
+.xw-bars[hidden],.xw-none[hidden],.xw-none a[hidden]{display:none}.xw-none{display:flex;align-items:center;gap:14px;margin-top:10px}.xw-none p{flex:1;margin-left:8px;color:var(--muted);text-wrap:pretty}.xw-none .btn{flex:none}
 /* wide screens: the figures stay put on the left, the detail scrolls on the right */
 @media(min-width:1100px){.page.me,.page.streak,.page.xp,.page.set{max-width:1000px}.page.subp.streak,.page.subp.xp,.page.subp.set{padding-top:56px}.me .mtop{justify-content:flex-end;gap:10px}
   .cols{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:0 56px;align-items:start}
@@ -81,7 +81,8 @@ body:has(.deck,.dend) #snack,.playing #snack{bottom:max(20px,env(safe-area-inset
 .cd.later{color:var(--ink2)}.cd.pre{color:var(--faint)}
 .cd.ev::after,.cd.hol::before{content:"";position:absolute;bottom:1px;left:50%;width:5px;height:5px;margin-left:-2.5px;border-radius:50%}
 .cd.ev::after{background:var(--ink)}.cd.hol::before{box-shadow:inset 0 0 0 1.2px var(--muted)}.cd.ev.hol::before{margin-left:-7px}.cd.ev.hol::after{margin-left:2px}
-.cd em{position:absolute;bottom:-3px;left:50%;translate:-50% 0;padding:0 4px;border-radius:var(--r-full);background:var(--card);font-style:normal;font-size:11px;font-weight:600;letter-spacing:.02em;line-height:12px;white-space:nowrap;color:var(--ink2);z-index:1}
+/* the first day wears a small tag, ringed by the ground it lies on, so the circle under it stays whole */
+.cd em{position:absolute;bottom:-4px;left:50%;translate:-50% 0;padding:0 6px;border-radius:var(--r-full);background:var(--ink);box-shadow:0 0 0 2px var(--card);font-style:normal;font-size:10.5px;font-weight:600;letter-spacing:.01em;line-height:14px;white-space:nowrap;color:var(--paper);z-index:1}
 .cal-now{margin-right:4px;height:32px;min-height:32px;padding:0 12px}
 .cal-k{flex-wrap:wrap;justify-content:flex-start;row-gap:6px}.cal-k b{display:flex;align-items:center;gap:5px;margin-right:10px;font-weight:400}.cal-k em{flex:1 1 20px}.cal-k b i{width:6px;height:6px;border-radius:50%}.cal-k .kd{background:var(--ink)}.cal-k .kh{box-shadow:inset 0 0 0 1.2px var(--muted)}
 .cal-d .cal-1{color:var(--ink);font-weight:500}.cal-hol{display:flex;align-items:baseline;gap:8px;margin-top:8px}.cal-hol span{color:var(--ink);font-size:var(--t-md)}

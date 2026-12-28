@@ -58,8 +58,8 @@ const count = q => {
 
 /* ---------- your words ---------- */
 const MINE = {
-  starred: ['Starred', 'star', 'No starred words yet', 'Tap the star beside any word to keep it here.', () => [...new Set([...D.words, ...campWords()].filter(w => state.stars[w.k]?.on).map(w => w.w).concat(Object.keys(C.stars)))]],
-  known: ['Words you know', 'yes', 'No known words yet', 'Words join this list once you remember them, or when you mark one as known.', () => [...new Set([...knownWords(), ...allWords().filter(w => (state.cards[w.k]?.g || 0) >= 1).map(w => w.w)])]],
+  starred: ['Starred', 'star', 'No starred words yet', 'Tap a star to keep a word here.', () => [...new Set([...D.words, ...campWords()].filter(w => state.stars[w.k]?.on).map(w => w.w).concat(Object.keys(C.stars)))]],
+  known: ['Words you know', 'yes', 'No known words yet', 'Remember a word and it lands here.', () => [...new Set([...knownWords(), ...allWords().filter(w => (state.cards[w.k]?.g || 0) >= 1).map(w => w.w)])]],
   new: ['New words', 'learn', 'Every course word met', 'Cards will keep them fresh.', () => road().words.filter(w => !state.cards[w.k]).map(w => w.w)]
 };
 

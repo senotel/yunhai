@@ -16,7 +16,7 @@ const MODES = [['read', 'Read aloud'], ['shadow', 'Shadow'], ['answer', 'Answer'
 const TASK = { read: 'Say it aloud', shadow: 'Listen, then say the same', answer: 'Answer aloud' };
 const seen = new Set(), PASS = 70, ORD = ['neutral', '1st', '2nd', '3rd', '4th'];
 // the sentence itself, every character under the shape of its tone; a word is still one thing to tap
-const shapes = s => `<div class="tsay" lang="zh-CN">${s.t.map((t, i) => { if (isPunct(t)) return `<span class="pu">${esc(t)}</span>`; const cs = [...t], k = toneKey(tones(s.p[i] || '', cs.length)); return `<span class="tok" data-t="${esc(t)}" data-p="${esc(s.p[i] || '')}"><b>${cs.map((c, j) => `<i>${toneSvg(+k[j] || 0)}${esc(c)}</i>`).join('')}</b></span>`; }).join('')}</div>`;
+const shapes = s => `<div class="tsay" lang="zh-CN">${s.t.map((t, i) => { if (isPunct(t)) return `<span class="pu">${esc(t)}</span>`; const cs = [...t], k = toneKey(tones(s.p[i] || '', cs.length)); return `<span class="tok" data-t="${esc(t)}" data-p="${esc(s.p[i] || '')}"><b>${cs.map((c, j) => `<i>${toneSvg(+k[j] || 0)}${esc(c)}</i>`).join('')}</b></span>`; }).join('').replace(/(<span class="tok"(?:(?!<span).)*<\/span>)((?:<span class="pu">[，。！？、；：”’…]+<\/span>)+)/g, '<span class="tpu">$1$2</span>')}</div>`;   // a comma or a full stop never starts a line of its own
 
 export async function speakPage() {
   setRedraw(speakPage);

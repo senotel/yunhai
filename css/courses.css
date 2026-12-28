@@ -1,5 +1,5 @@
 /* The six courses: photographs first, then few words. White text always stands on the photograph's own shade */
-.page.copg{padding-top:0;padding-bottom:130px;max-width:560px}.copg>h1{margin:4px 0 18px;font-size:var(--t-2xl);text-align:center;text-wrap:balance}
+.page.copg:not(.coone,.cost){padding-top:max(6px,env(safe-area-inset-top))}.page.copg{padding-top:0;padding-bottom:130px;max-width:560px}.copg>h1{margin:4px 0 18px;font-size:var(--t-2xl);text-align:center;text-wrap:balance}
 .cobar{position:sticky;top:0;z-index:6;display:flex;align-items:center;justify-content:space-between;padding:max(12px,env(safe-area-inset-top)) 0 10px}.cobar .ib{background:var(--solid);box-shadow:var(--ring),0 2px 0 1px var(--lip1)}
 .colist{display:grid;gap:16px}
 .cocard{position:relative;display:block;height:min(300px,46svh);border-radius:var(--r-xl);overflow:hidden;color:#fff;isolation:isolate;background:#39424d;box-shadow:var(--sh-2);transition:transform var(--d-base) var(--spring-soft)}.cocard.dn{transform:scale(.975);transition-duration:var(--d-press)}

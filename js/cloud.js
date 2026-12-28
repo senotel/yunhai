@@ -18,7 +18,6 @@ import { open as online } from './cloud-server.js';
 import { pronunciationPage } from './cloud-pron.js';
 
 const SUB = { dictionary: dictionaryPage, analyzer: analyzerPage, explorer: explorerPage, pronunciation: pronunciationPage, check: checkPage };   // the other tools
-const mline = () => '';
 const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
 // swap what a box shows so that the new content rises into place
 function swap(el, html, cls = 'cin') { el.innerHTML = html; if (calm()) return; el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls); }
@@ -61,12 +60,11 @@ function translator() {
   stop();
   const lname = (set, v) => (LANGS[set].find(l => l[0] === v) || LANGS[set][0])[1], from = C.from, to = C.to;
   main.innerHTML = `<div class="page subp cl tin ctr">${top('Cloud Translator', { back: '#cloud', right: `<button class="ib chist" aria-label="History and saved">${icon('clock')}</button>` })}
-    <button class="clang" aria-label="Languages: ${lname('from', from)} to ${lname('to', to)}"><b>${lname('from', from)}</b>${icon('arrow')}<b>${lname('to', to)}</b></button>
+    <${PAIRS ? 'button' : 'p'} class="clang" aria-label="Languages: ${lname('from', from)} to ${lname('to', to)}"><b>${lname('from', from)}</b>${icon('arrow')}<b>${lname('to', to)}</b></${PAIRS ? 'button' : 'p'}>
     <div class="cin0"><label class="cfield"><span class="vh">English to translate</span><textarea id="cin" rows="2" maxlength="600" placeholder="Type or paste English" autocomplete="off" autocapitalize="sentences" spellcheck="true" enterkeyhint="go">${esc(T.text)}</textarea></label>
       <button class="ib cclr" aria-label="Clear" hidden>${icon('x')}</button></div>
     <div class="ctry"><span>Try</span><div class="ctryrow"></div></div>
     ${dialHTML(MODES, C.mode)}
-    <p class="cmline">${esc(mline(C.mode))}</p>
     <div class="cout" aria-live="polite"></div>
     <div class="cbar"><button class="btn main wide cdo" disabled>Translate</button></div></div>`;
   const input = $('#cin'), out = $('.cout'), go = $('.cdo'), clr = $('.cclr');
@@ -128,7 +126,7 @@ function translator() {
   const same = () => T.res?.ok && input.value.trim() === T.res.text;
   const dl = dial($('.cdial'), {
     // ready answers follow the finger; an answer that has to be made is asked for once, when the finger lifts
-    onInput: m => { C.mode = m; $('.cmline').textContent = mline(m); if (same() && T.res.source === 'example') run(false); else button(); },
+    onInput: m => { C.mode = m; if (same() && T.res.source === 'example') run(false); else button(); },
     onChange: () => { keep(); if (same() && T.res.source === 'example') remember(T.res); else if (same()) run(); }
   });
   $('.page').addEventListener('click', async e => {
@@ -141,7 +139,7 @@ function translator() {
     else if (b.matches('.chist')) history(useLine);
     else if (b.matches('.clang')) languages();
   });
-  const useLine = it => { input.value = it.text; T.sense = it.sense || ''; if (T.res) T.res.text = ''; grow(); if (it.mode !== C.mode) { C.mode = it.mode; keep(); dl.set(it.mode); $('.cmline').textContent = mline(it.mode); } run(); };
+  const useLine = it => { input.value = it.text; T.sense = it.sense || ''; if (T.res) T.res.text = ''; grow(); if (it.mode !== C.mode) { C.mode = it.mode; keep(); dl.set(it.mode); } run(); };
   loadExamples().then(() => { if (!input.isConnected) return; tries(); if (T.text) { T.res = null; run(false); } }, () => {});
   loadLex().catch(() => {});
   grow(); button();
@@ -161,7 +159,8 @@ function history(use) {
   };
   paint();
 }
-// Our own language list. One pair today; the control already has its final shape.
+// Our own language list. With one pair there is nothing to choose, so the pair is a label and not a button.
+const PAIRS = LANGS.from.length + LANGS.to.length > 2;
 function languages() {
   const col = (set, title) => `<h3>${title}</h3><ul class="nodes pick">${LANGS[set].map(([v, n]) => `<li><button data-set="${set}" data-v="${v}" aria-pressed="${C[set] === v}"><span><b>${n}</b></span><i class="dot"></i></button></li>`).join('')}</ul>`;
   openSheet(`<h1 class="mid">Languages</h1>${col('from', 'From')}${col('to', 'To')}`, 'csheet');

@@ -75,11 +75,11 @@ body:has(.deck,.dend) :is(#tabs,.brand){display:none!important}
 .drop{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 18px;border-radius:var(--r-full);background:var(--solid);box-shadow:var(--ring),0 2px 0 1px var(--lip1);font-weight:500;transition:transform var(--d-base) var(--spring-soft)}.drop.dn{transform:scale(.97);transition-duration:var(--d-press)}.drop .ic{width:12px;height:12px;color:var(--muted)}.drop em{font-style:normal}
 
 /* Review: choose, then start */
-.rvp .big{margin-bottom:16px}.rvp .rvb{margin-top:16px}.rvp .srow{margin:0 0 14px}.un em{font-style:normal;color:var(--muted);font-size:15px}.un .sq{flex:none}.rvp .newset{margin-top:12px}.rvp .newset.first{margin-top:0}
+.rvp .rvb{margin-top:16px}.rvp .srow{margin:0 0 14px}.un em{font-style:normal;color:var(--muted);font-size:15px}.un .sq{flex:none}.rvp .newset{margin-top:12px}.rvp .newset.first{margin-top:0}
 .rvp .pf .drop{flex:0 1 auto;padding:0 12px;white-space:nowrap}.rvp .pf .btn{flex:1 1 auto}
 /* Chapters: pick them, then review */
-.page.picker{padding-top:max(20px,env(safe-area-inset-top));padding-bottom:210px}.pt.mid2{margin:0 -8px}
-.srow{display:flex;align-items:center;gap:4px;margin:12px 0 14px}.sect{flex:1;justify-content:space-between}.sect span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.srow .all{padding:0 12px;color:var(--ink);margin-right:-8px}
+.page.picker{padding-bottom:210px}.pt.mid2{margin:0 -8px}
+.srow{display:flex;align-items:center;gap:8px;margin:12px 0 14px}.sect{flex:1;justify-content:space-between}.sect span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.srow .all{min-height:48px;min-width:96px;padding:0 14px;color:var(--ink)}
 .units{background:var(--card);border-radius:var(--r-lg);box-shadow:var(--sh-1);overflow:hidden}.units>li+li{box-shadow:inset 0 .5px 0 var(--line)}
 .ur{display:flex;align-items:center;padding-right:8px}.un{flex:1;display:flex;align-items:center;gap:14px;min-height:68px;padding:10px 4px 10px 16px;text-align:left;transition:background var(--d-fast)}.un.dn{background:var(--fill)}
 .un span{flex:1;line-height:1.3}.un b{display:block;font-weight:500;letter-spacing:-.01em}.un small{font-size:var(--t-sm);color:var(--muted)}

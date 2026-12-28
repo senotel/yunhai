@@ -93,13 +93,13 @@ export function settings(sub) {
 function more() {
   main.innerHTML = `<div class="page subp set">${top('More', { back: '#settings' })}
     <ul class="nodes"><li><button class="dexp"><i class="sq">${icon('lock')}</i><span><b>Copy a backup</b></span></button></li>
-      <li><button class="dimp"><i class="sq">${icon('redo')}</i><span><b>Restore a backup</b><small>Adds to what is here. Nothing is erased.</small></span>${icon('right')}</button></li>
+      <li><button class="dimp"><i class="sq">${icon('redo')}</i><span><b>Restore a backup</b><small>Nothing is erased</small></span>${icon('right')}</button></li>
       <li><button class="dera"><i class="sq">${icon('trash')}</i><span><b class="danger">Erase all progress</b><small>Lessons, cards, streak and your sets. Settings stay.</small></span></button></li></ul>
     <ul class="nodes"><li><a href="#settings.reports"><span><b>Your reports</b></span>${icon('right')}</a></li><li><a href="#settings.licenses"><span><b>Licenses</b></span>${icon('right')}</a></li></ul></div>`;
   $('.dexp').onclick = async () => { const code = exportCode(); try { await navigator.clipboard.writeText(code); toast('Backup copied'); } catch { backupSheet(code); } };
   $('.dimp').onclick = () => backupSheet();
   $('.dera').onclick = async () => {
-    if (!await ask({ title: 'Erase all progress?', text: 'Finished stops, card memory, your streak, starred words and your own sets will be removed, here and wherever this account is signed in.', yes: 'Erase', danger: true })) return;
+    if (!await ask({ title: 'Erase all progress?', text: 'Lessons, cards, streak, starred words and sets are erased on every device with this account.', yes: 'Erase', danger: true })) return;
     const keep = exportCode(); eraseAll(); ownCards(); more();
     snack('Progress erased', () => { importCode(keep); ownCards(); more(); toast('Progress restored'); });
   };
@@ -109,7 +109,7 @@ function licenses() {
 }
 // Shown when copying is blocked (the text is selected to copy by hand), and for pasting a backup in.
 function backupSheet(code = '') {
-  openSheet(`<h1 class="mid">${code ? 'Backup' : 'Restore a backup'}</h1><p class="lead2">${code ? 'Copying is blocked here. Select all of this text, copy it and keep it somewhere safe.' : 'Paste the backup text. It is added to what is here, so two devices never erase each other.'}</p>
+  openSheet(`<h1 class="mid">${code ? 'Backup' : 'Restore a backup'}</h1><p class="lead2">${code ? 'Copying is blocked here. Select all of this text, copy it and keep it somewhere safe.' : 'It is added to what is here. Nothing is erased.'}</p>
     <textarea id="bk" rows="5" placeholder="Paste a backup here" aria-label="Backup text" spellcheck="false" ${code ? 'readonly' : ''}>${esc(code)}</textarea>
     ${code ? '' : '<button class="btn main wide" id="bkgo" disabled>Restore</button>'}<p class="msg" role="status" id="bkm"></p>`, 'bksheet');
   const bk = $('#bk'), msg = $('#bkm');
@@ -149,10 +149,10 @@ export function inbox() {
       : `<div class="blank">${icon('bell')}<h2>Nothing new</h2></div>`}
     <h3>Remind me about</h3>
     <ul class="nodes">${sw('ntDue', want('ntDue'), 'Words due', '')}${sw('ntStreak', want('ntStreak'), 'Streak', '')}
-      <li class="nt-from"><div><span><b>Streak reminder from</b></span><div class="step3" data-step="ntFrom"><button data-c="-1" aria-label="Earlier">${icon('minus')}</button><output class="num" aria-live="polite"></output><button data-c="1" aria-label="Later">${icon('plus')}</button></div></div></li>
+      <li class="nt-from"><div><span><b>Streak reminder</b></span><div class="step3" data-step="ntFrom"><button data-c="-1" aria-label="Earlier">${icon('minus')}</button><output class="num" aria-live="polite"></output><button data-c="1" aria-label="Later">${icon('plus')}</button></div></div></li>
       ${sw('ntCourse', want('ntCourse'), 'Chapters and medals', '')}</ul>
     </div>`;
-  const paint = () => { const h = hourFrom(), el = $('[data-step=ntFrom]'); $('output', el).textContent = String(h).padStart(2, '0') + ':00'; $('[data-c="-1"]', el).disabled = h <= 6; $('[data-c="1"]', el).disabled = h >= 23; $('.nt-from').classList.toggle('dim', !want('ntStreak')); }; paint();
+  const paint = () => { const h = hourFrom(), el = $('[data-step=ntFrom]'); $('output', el).textContent = `${h % 12 || 12} ${h < 12 ? 'AM' : 'PM'}`; $('[data-c="-1"]', el).disabled = h <= 6; $('[data-c="1"]', el).disabled = h >= 23; $('.nt-from').classList.toggle('dim', !want('ntStreak')); }; paint();
   $('.inbox').onclick = e => {
     const s = e.target.closest('[data-sw]'), st = e.target.closest('[data-step] button');
     if (s) { const on = s.getAttribute('aria-checked') !== 'true'; s.setAttribute('aria-checked', on); setOption(s.dataset.sw, on); paint(); mark(); }

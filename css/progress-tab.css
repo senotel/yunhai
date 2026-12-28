@@ -68,7 +68,7 @@
 .pkp.has{padding-bottom:230px}.pk-bar{position:fixed;z-index:19;left:50%;translate:-50% 0;bottom:calc(max(14px,env(safe-area-inset-bottom)) + 82px);width:min(420px,100vw - 32px);isolation:isolate;animation:pk-up .34s var(--spring-soft)}@keyframes pk-up{from{transform:translateY(24px);opacity:0}}
 .pk-bar::before{content:"";position:absolute;inset:-34px -40px -120px;z-index:-1;background:linear-gradient(#0000,var(--paper) 40px);pointer-events:none}
 .pk-chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:6px 2px 12px}.pk-chips::-webkit-scrollbar{display:none}.pk-chip{flex:none;display:flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;background:light-dark(#fff,#3a3a3e)}.pk-chip .ic{width:12px;height:12px;color:var(--muted)}
-@media(min-width:1100px){.page.pgp{max-width:1000px}.pgp .pg-replay{max-width:none}}
+@media(min-width:1100px){.page.pgp{max-width:min(1000px,100vw - 380px)}.pgp .pg-replay{max-width:none}}
 @media(prefers-reduced-motion:reduce){.pgtip,.pg-sky::before,#tabs a[data-replay]::after{animation:none}}
 [data-calm] .pgtip,[data-calm] .pg-sky::before,[data-calm] #tabs a[data-replay]::after{animation:none}
 

@@ -8,7 +8,7 @@
 .badge span{overflow:hidden;white-space:nowrap}.badge i{font-style:normal}.badge b{font-weight:500;display:none}.badge.short i{display:none}.badge.short b{display:inline}.badge .ic{width:12px;height:12px;color:var(--muted)}
 .chip{flex:none;gap:2px;justify-content:center;min-width:52px;padding:0 12px 0 8px;line-height:1;font-variant-numeric:tabular-nums}.chip .ic{width:20px;height:20px}.chip.c-fl .ic{color:var(--tint)}.chip.cold .ic{color:var(--faint)}.chip.c-xp .ic{color:var(--gold)}
 .chip{transition:transform var(--d-base) var(--spring-soft)}.chip.dn{transform:scale(.95);transition-duration:var(--d-press)}
-.chip.up .ic{animation:p-bump .7s var(--spring) 1.2s backwards}@keyframes p-bump{from{transform:scale(.3) rotate(-30deg)}}
+.chip.up .ic{animation:p-bump .7s var(--ease-io) 1.2s}@keyframes p-bump{40%{transform:scale(1.35) rotate(-14deg)}}
 
 /* road: a top face and a side wall, so it has thickness. Walked stretches are ink */
 .path{position:relative;margin:0 auto;--off:-20px;--rd:light-dark(color-mix(in oklab,var(--ink) 11%,var(--paper)),color-mix(in oklab,var(--ink) 15%,var(--paper)));--rdw:light-dark(color-mix(in oklab,var(--ink) 24%,var(--paper)),color-mix(in oklab,var(--ink) 7%,var(--paper)));--go:color-mix(in oklab,var(--ink) 50%,var(--paper));--gow:light-dark(color-mix(in oklab,var(--ink) 70%,var(--paper)),color-mix(in oklab,var(--ink) 30%,var(--paper)))}

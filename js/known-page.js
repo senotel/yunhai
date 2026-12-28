@@ -24,7 +24,7 @@ export function knownPage({ LV, hsk, vocab }) {
     <footer class="pk-bar" hidden><div class="pk-chips"></div><button class="btn main wide"></button></footer></div>`;
   const root = $('.pkp'), res = $('.pk-res'), bar = $('.pk-bar'), go = $('.pk-bar>.btn'), out = $('.pk-out'), ta = $('.pk-paste textarea'), inp = $('.pk-find input');
   const sum = () => { if (!root.isConnected) return; /* left before the word list came */ $('.pk-sum').innerHTML = `<b>${vocab().total.toLocaleString()}</b> known`; };
-  const levels = () => { if (!root.isConnected) return; $('.pk-lv').innerHTML = H ? LV.map(([l, name]) => { const ws = H.by[l] || [], n = ws.filter(on).length; return `<li><button data-lv="${l}" role="switch" aria-checked="${(K.lv[l] || 0) > 0}"><span><b>${name}</b><small class="num">${n && n < ws.length ? `${n.toLocaleString()} of ` : ''}${plural(ws.length)}</small></span><i class="switch"></i></button></li>`; }).join('') : ''; };
+  const levels = () => { if (!root.isConnected) return; const per = vocab().per; $('.pk-lv').innerHTML = H ? LV.map(([l, name], i) => { const { n, of } = per[i]; return `<li><button data-lv="${l}" role="switch" aria-checked="${(K.lv[l] || 0) > 0}"><span><b>${name}</b><small class="num">${n && n < of ? `${n.toLocaleString()} of ` : ''}${plural(of)}</small></span><i class="switch"></i></button></li>`; }).join('') : ''; };
   const chosen = () => way === 's' ? [...pick.keys()] : found ? [...found.words, ...found.own].filter(w => !off.has(w) && !on(w)) : [];
   // the bar: what is chosen, and the one button that adds it
   const chip = (w, x) => `<button class="pk-chip" data-c="${esc(w)}" lang="zh-CN" aria-label="Leave out ${esc(w)}">${esc(w)}${x ? icon('x') : ''}</button>`;

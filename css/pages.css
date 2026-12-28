@@ -100,8 +100,8 @@
 .chip2 .ic{width:0;height:14px;opacity:0;transition:width var(--d-base) var(--ease),opacity var(--d-fast)}.chip2[aria-pressed=true]{background:var(--ink);color:var(--paper)}.chip2[aria-pressed=true] .ic{width:14px;opacity:1}
 .tsnew{display:flex;gap:8px;width:100%;margin-top:4px}.tsnew input{flex:1;height:44px;padding:0 16px;border:0;border-radius:var(--r-full);background:var(--fill);outline:0;font-size:var(--t-base)}.tsnew input:focus-visible{box-shadow:0 0 0 2px var(--ink)}.tsnew input::placeholder{color:var(--muted);opacity:1}
 /* backup sheet */
-.lead2{color:var(--ink2)}.bksheet h3{margin-top:26px}.bksheet .fine{margin:8px 4px 0}.inner .lead2+.btn.wide{margin-bottom:0}.inner #bkgo{margin-bottom:0}
-textarea{display:block;width:100%;border:0;border-radius:var(--r-md);padding:14px 16px;background:var(--fill);font-size:var(--t-base);line-height:1.4;resize:vertical;outline:0}textarea:focus-visible{box-shadow:0 0 0 2px var(--ink)}textarea::placeholder{color:var(--muted);opacity:1}
+.lead2{color:var(--ink2)}.bksheet .lead2{margin:0 0 14px;text-align:center}.bksheet h3{margin-top:26px}.bksheet .fine{margin:8px 4px 0}.inner .lead2+.btn.wide{margin-bottom:0}.inner #bkgo{margin-bottom:0}
+textarea{display:block;width:100%;border:0;border-radius:var(--r-md);padding:14px 16px;background:var(--fill);font-size:var(--t-base);line-height:1.4;resize:vertical;outline:0}textarea:focus-visible{outline:0;box-shadow:0 0 0 2px var(--ink)}textarea::placeholder{color:var(--muted);opacity:1}
 .msg{margin:10px 4px 0;color:var(--bad);font-size:var(--t-sm)}.msg:empty{display:none}
 
 /* ---------- Display: a sample line that changes as you choose ---------- */

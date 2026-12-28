@@ -39,7 +39,7 @@ export function filmPage() {
   };
   $('.ftry').onclick = async () => { try { use([{ name: 'scene.srt', text: await (await fetch('data/scene.srt')).text() }], 'The missing letter'); } catch { say2('That did not open. Check your connection and try again.'); } };
   $('.fpaste').onclick = () => {
-    const sh = openSheet(`<h1 class="mid">Paste text</h1><textarea class="fpt" rows="8" lang="zh-CN" spellcheck="false" aria-label="Subtitles or a script"></textarea><button class="btn main wide fpgo" disabled>Continue</button>`), t = $('.fpt', sh), b = $('.fpgo', sh);
+    const sh = openSheet(`<h1 class="mid">Paste text</h1><textarea class="fpt" rows="8" lang="zh-CN" spellcheck="false" placeholder="你好！好久不见。" aria-label="Subtitles or a script"></textarea><button class="btn main wide fpgo" disabled>Continue</button>`), t = $('.fpt', sh), b = $('.fpgo', sh);
     t.oninput = () => { b.disabled = !/[\u3400-\u9fff]/.test(t.value); }; b.onclick = () => { const text = t.value; closeSheet(); use([{ name: 'pasted.txt', text }], 'My movie'); }; t.focus();
   };
 }

@@ -190,7 +190,8 @@ function draw() {
   fitStep(pane, st.type);
   if (old) {
     const a = $('.step>.ask:first-child', old), b = $('.step>.ask:first-child', pane), same = a && b && a.textContent === b.textContent;
-    old.classList.add('out'); old.inert = true; pane.classList.add('in'); [old, pane].forEach(x => x.classList.toggle('keep', !!same));
+    old.classList.remove('in', 'late', 'back'); old.classList.add('out'); old.inert = true; pane.classList.add('in'); pane.classList.toggle('late', !!$('.foot.result', old));   // the button waits until the answer sheet is out of its place
+    [old, pane].forEach(x => x.classList.toggle('keep', !!same));
     away(old);
   }
 }
@@ -203,8 +204,8 @@ function again1(pane) {
   keep(); stop(); hidePop(); const st = run.q[run.i], old = $('.pane:not(.out)', $('.stage')); if (old === pane) return;
   run.hint = run.swap = false; run.plays = 0; run.at = Date.now(); run.aw = awake(); bar();
   $('.noear').hidden = quiet() || !(EAR.has(st.type) || ['pairs', 'reply'].includes(st.type));
-  pane.classList.remove('out', 'keep', 'in', 'back'); pane.inert = false; void pane.offsetWidth; pane.classList.add('in', ...(run.way < 0 ? ['back'] : [])); $('.stage').append(pane); scrollTo(0, 0); settled(); look(st.type === 'arrive' || st.type === 'hook', st.type === 'word');
-  if (old) { old.classList.add('out'); old.inert = true; old.classList.remove('keep'); away(old); }
+  pane.classList.remove('out', 'keep', 'in', 'back', 'late'); pane.inert = false; void pane.offsetWidth; pane.classList.add('in', ...(run.way < 0 ? ['back'] : [])); $('.stage').append(pane); scrollTo(0, 0); settled(); look(st.type === 'arrive' || st.type === 'hook', st.type === 'word');
+  if (old) { old.classList.remove('in', 'late', 'back', 'keep'); old.classList.add('out'); old.inert = true; away(old); }
 }
 // Everything a question needs stands above its button, on every screen: a step that is too tall is drawn tighter, one notch at a time
 // (css/courses.css, "tight"), before it is seen, so nothing moves afterwards. Texts that are read by scrolling are left alone.
