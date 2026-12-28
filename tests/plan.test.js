@@ -15,7 +15,7 @@ const chapters = Object.fromEntries(plan.chapters.map(c => [c.id, c]));
 // the same test of "could be mistaken for each other" the plan was built with
 const flat = p => p.normalize('NFD').replace(/[\u0300-\u036f\s’'·-]/g, '').toLowerCase();
 const SMALL = new Set('to a an the of be in on at for and or with by as one sth sb so not is it up out from into that this very also usage sb sth somebody something'.split(' '));
-const bits = g => new Set(g.toLowerCase().replace(/\(.*?\)/g, '').split(/[^a-z']+/).filter(x => x.length > 1 && !SMALL.has(x)));
+const bits = g => new Set(g.toLowerCase().replace(/’/g, "'").replace(/\(.*?\)/g, '').split(/[^a-z']+/).filter(x => x.length > 1 && !SMALL.has(x)));
 const alike = (a, b) => { const A = bits(a), B = bits(b); let n = 0; for (const t of A) if (B.has(t)) n++; return a === b || n > Math.min(A.size, B.size) / 2; };
 const twin = (a, b) => [...a.w].some(c => b.w.includes(c)) || flat(a.pinyin) === flat(b.pinyin) || alike(a.sense, b.sense);
 

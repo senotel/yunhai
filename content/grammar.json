@@ -29,7 +29,7 @@
    "ex": [
     {
      "s": "我 好不容易 才 买到 回 北京 的 火车票 。",
-     "e": "I finally managed to get a train ticket back to Beijing, and it wasn't easy."
+     "e": "I finally managed to get a train ticket back to Beijing, and it wasn’t easy."
     },
     {
      "s": "他 好不容易 找到 了 工作 ， 却 又 生病 了 。",
@@ -96,7 +96,7 @@
      "q": "fill",
      "s": "路上 堵车 ， 我们 好不容易 才 到 姥姥 家 。",
      "i": "好不容易",
-     "e": "Traffic was bad, and it took us forever to get to Grandma's.",
+     "e": "Traffic was bad, and it took us forever to get to Grandma’s.",
      "o": [
       "好不容易",
       "很不容易",
@@ -112,7 +112,7 @@
     {
      "q": "build",
      "s": "外婆 好不容易 才 学会 用 手机 。",
-     "e": "Grandma finally learned to use a cell phone, and it wasn't easy."
+     "e": "Grandma finally learned to use a cell phone, and it wasn’t easy."
     },
     {
      "q": "fix",
@@ -165,7 +165,7 @@
     {
      "q": "build",
      "s": "我们 好不容易 才 见面 ， 多 聊 一会儿 吧 。",
-     "e": "It was so hard for us to meet up. Let's talk a little longer."
+     "e": "It was so hard for us to meet up. Let’s talk a little longer."
     },
     {
      "q": "mean",
@@ -231,7 +231,7 @@
       "爬"
      ],
      "s": "茶馆 在 山 上 ， 我们 走 上去 吧 。",
-     "e": "The teahouse is up on the hill. Let's walk up."
+     "e": "The teahouse is up on the hill. Let’s walk up."
     },
     "new": {
      "h": "看 or 听 + 上去",
@@ -311,7 +311,7 @@
     {
      "q": "job",
      "s": "楼 不 高 ， 我们 爬 上去 吧 。",
-     "e": "The building isn't tall. Let's climb up.",
+     "e": "The building isn’t tall. Let’s climb up.",
      "a": 0,
      "why": "爬 is movement, so 上去 says which way: up."
     },
@@ -319,7 +319,7 @@
      "q": "fill",
      "s": "这 个 计划 听上去 不错 ， 我们 试试 吧 。",
      "i": "听上去",
-     "e": "This plan sounds good. Let's try it.",
+     "e": "This plan sounds good. Let’s try it.",
      "o": [
       "听上去",
       "走上去",
@@ -413,9 +413,9 @@
     {
      "q": "job",
      "s": "山 太 高 了 ， 我 走 不 上去 。",
-     "e": "The mountain is too high. I can't walk up.",
+     "e": "The mountain is too high. I can’t walk up.",
      "a": 0,
-     "why": "走 is movement. 不 in the middle says you can't make it up."
+     "why": "走 is movement. 不 in the middle says you can’t make it up."
     }
    ]
   },
@@ -459,7 +459,7 @@
     },
     {
      "s": "今天 的 晚饭 由 我 来 做 。",
-     "e": "I'll take care of dinner today."
+     "e": "I’ll take care of dinner today."
     }
    ],
    "x": [
@@ -504,10 +504,10 @@
     {
      "q": "mean",
      "s": "客人 由 新郎 的 爸爸 来 迎接 。",
-     "e": "The groom's father will welcome the guests.",
+     "e": "The groom’s father will welcome the guests.",
      "ask": "Who does the welcoming?",
      "o": [
-      "The groom's father",
+      "The groom’s father",
       "The groom",
       "The guests"
      ],
@@ -518,7 +518,7 @@
      "q": "fill",
      "s": "这 件 事 由 我 来 负责 ， 你 放心 吧 。",
      "i": "由",
-     "e": "I'm in charge of this. Don't worry.",
+     "e": "I’m in charge of this. Don’t worry.",
      "o": [
       "由",
       "被",
@@ -551,12 +551,12 @@
       "by, up to (whose job it is)",
       "takes the thing you act on"
      ],
-     "why": "This happened to the bike. It was nobody's job, so not 由."
+     "why": "This happened to the bike. It was nobody’s job, so not 由."
     },
     {
      "q": "fix",
      "s": "今天 的 节目 由 她 来 介绍 。",
-     "e": "She will introduce today's program.",
+     "e": "She will introduce today’s program.",
      "bad": "今天 的 节目 她 由 来 介绍 。",
      "why": "由 stands in front of the person."
     },
@@ -589,7 +589,7 @@
      "q": "fill",
      "s": "明天 的 会议 由 经理 来 安排 。",
      "i": "由",
-     "e": "The manager will arrange tomorrow's meeting.",
+     "e": "The manager will arrange tomorrow’s meeting.",
      "o": [
       "由",
       "被",
@@ -600,7 +600,7 @@
       "by (what happened to it)",
       "takes the thing you act on"
      ],
-     "why": "Arranging it is the manager's job, so 由."
+     "why": "Arranging it is the manager’s job, so 由."
     },
     {
      "q": "fix",
@@ -680,7 +680,7 @@
      "ex": [
       {
        "s": "外面 冷 得 不得了 。",
-       "e": "It's freezing outside.",
+       "e": "It’s freezing outside.",
        "ok": true
       }
      ]
@@ -690,7 +690,7 @@
     {
      "q": "fill",
      "s": "他 累 得 不 想 说话 。",
-     "e": "He was so tired that he didn't want to talk.",
+     "e": "He was so tired that he didn’t want to talk.",
      "i": "得",
      "o": [
       "得",
@@ -707,7 +707,7 @@
     {
      "q": "build",
      "s": "外公 高兴 得 一 晚上 没 睡 。",
-     "e": "Grandpa was so happy that he didn't sleep all night."
+     "e": "Grandpa was so happy that he didn’t sleep all night."
     },
     {
      "q": "mean",
@@ -725,7 +725,7 @@
     {
      "q": "fix",
      "s": "我 紧张 得 不 知道 说 什么 。",
-     "e": "I was so nervous that I didn't know what to say.",
+     "e": "I was so nervous that I didn’t know what to say.",
      "bad": "我 很 紧张 得 不 知道 说 什么 。",
      "why": "得 already says how strong it is, so 很 stays away."
     },
@@ -754,8 +754,8 @@
     {
      "q": "mean",
      "s": "外面 吵 得 我 睡 不 着 。",
-     "e": "It was so noisy outside that I couldn't sleep.",
-     "ask": "Why couldn't I sleep?",
+     "e": "It was so noisy outside that I couldn’t sleep.",
+     "ask": "Why couldn’t I sleep?",
      "o": [
       "It was noisy",
       "It was cold",
@@ -774,10 +774,10 @@
     {
      "q": "mean",
      "s": "新郎 紧张 得 忘 了 新娘 的 名字 。",
-     "e": "The groom was so nervous that he forgot the bride's name.",
+     "e": "The groom was so nervous that he forgot the bride’s name.",
      "ask": "What did the groom forget?",
      "o": [
-      "The bride's name",
+      "The bride’s name",
       "The rings",
       "The time"
      ],
@@ -787,7 +787,7 @@
     {
      "q": "fill",
      "s": "大家 饿 得 走 不 动 了 。",
-     "e": "Everyone was so hungry they couldn't walk any farther.",
+     "e": "Everyone was so hungry they couldn’t walk any farther.",
      "i": "得",
      "o": [
       "得",
@@ -804,7 +804,7 @@
     {
      "q": "fix",
      "s": "他 忙 得 没 吃 午饭 。",
-     "e": "He was so busy that he didn't eat lunch.",
+     "e": "He was so busy that he didn’t eat lunch.",
      "bad": "他 忙 没 吃 午饭 得 。",
      "why": "得 stands right after 忙, before what it led to."
     }

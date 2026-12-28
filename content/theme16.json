@@ -13,7 +13,7 @@
        "k": "话题",
        "g": "topic of conversation, subject",
        "s": "我们 换 个 话题 吧 ， 别 再 谈 工作 了 。",
-       "e": "Let's change the subject; no more talk about work.",
+       "e": "Let’s change the subject; no more talk about work.",
        "x": [
         "温度",
         "气候"
@@ -23,7 +23,7 @@
        "k": "角度",
        "g": "angle, point of view",
        "s": "从 孩子 的 角度 看 ， 这 个 规定 没有 道理 。",
-       "e": "From a child's point of view, this rule makes no sense.",
+       "e": "From a child’s point of view, this rule makes no sense.",
        "x": [
         "作业",
         "温度"
@@ -43,7 +43,7 @@
        "k": "围绕",
        "g": "to center on; to go around",
        "s": "今天 的 会议 主要 围绕 房租 问题 进行 讨论 。",
-       "e": "Today's meeting mainly centers on discussing the issue of rent.",
+       "e": "Today’s meeting mainly centers on discussing the issue of rent.",
        "x": [
         "离开",
         "参加"
@@ -55,7 +55,7 @@
        "k": "明确",
        "g": "clear and definite; to make clear",
        "s": "经理 的 要求 很 明确 ： 星期五 以前 必须 完成 。",
-       "e": "The manager's requirement is clear: it must be finished before Friday.",
+       "e": "The manager’s requirement is clear: it must be finished before Friday.",
        "x": [
         "热情",
         "新鲜"
@@ -67,7 +67,7 @@
        "k": "如何",
        "g": "how (formal)",
        "s": "很多 父母 不 知道 如何 跟 孩子 交流 。",
-       "e": "Many parents don't know how to communicate with their children.",
+       "e": "Many parents don’t know how to communicate with their children.",
        "x": [
         "多么",
         "多少"
@@ -89,7 +89,7 @@
        "k": "意义",
        "g": "meaning, significance",
        "s": "对 我 来说 ， 这 份 工作 很 有 意义 ， 不 只是 为了 赚 钱 。",
-       "e": "To me this job is really meaningful; it's not just about making money.",
+       "e": "To me this job is really meaningful; it’s not just about making money.",
        "x": [
         "速度",
         "数量"
@@ -109,7 +109,7 @@
        "k": "或许",
        "g": "perhaps, maybe",
        "s": "他 没 接 电话 ， 或许 正在 开会 。",
-       "e": "He didn't answer the phone; perhaps he's in a meeting.",
+       "e": "He didn’t answer the phone; perhaps he’s in a meeting.",
        "x": [
         "千万",
         "必须"
@@ -118,7 +118,7 @@
      ],
      "grammar": {
       "p": "从……（的）角度（来）看",
-      "n": "\"From the point of view of ...\": put a person or a field between 从 and 角度, then give the judgment. 看 can be replaced by 说 or 考虑. Don't leave out 从.",
+      "n": "“From the point of view of ...”: put a person or a field between 从 and 角度, then give the judgment. 看 can be replaced by 说 or 考虑. Don’t leave out 从.",
       "ex": [
        {
         "s": "从 健康 的 角度 来 看 ， 你 应该 早 点儿 睡 。",
@@ -144,22 +144,22 @@
       {
        "w": "李老师",
        "s": "这 个 角度 有点儿 普通 ， 大家 都 听 过 了 。",
-       "e": "That angle is a bit ordinary; everyone's heard it."
+       "e": "That angle is a bit ordinary; everyone’s heard it."
       },
       {
        "w": "小张",
        "s": "那 我 围绕 “ 学生 如何 安排 时间 ” 来 讲 ？",
-       "e": "Then what if I center it on \"how students can organize their time\"?"
+       "e": "Then what if I center it on “how students can organize their time”?"
       },
       {
        "w": "李老师",
        "s": "好 ， 这 个 题目 很 明确 ， 也 有 意义 。",
-       "e": "Good. That title is clear, and it's meaningful too."
+       "e": "Good. That title is clear, and it’s meaningful too."
       },
       {
        "w": "小张",
        "s": "不过 ， 我 还 没有 自己 的 观点 。",
-       "e": "But I don't have my own viewpoint yet."
+       "e": "But I don’t have my own viewpoint yet."
       },
       {
        "w": "李老师",
@@ -208,7 +208,7 @@
        "k": "把握",
        "g": "certainty, confidence of success; to grasp",
        "s": "这 次 考试 我 准备 了 很 久 ， 有 把握 通过 。",
-       "e": "I've prepared for this exam for a long time and I'm confident I'll pass.",
+       "e": "I’ve prepared for this exam for a long time and I’m confident I’ll pass.",
        "x": [
         "礼貌",
         "温度"
@@ -218,7 +218,7 @@
        "k": "万一",
        "g": "in case, what if; contingency",
        "s": "带 上 伞 吧 ， 万一 下雨 就 麻烦 了 。",
-       "e": "Take an umbrella; it'll be a nuisance if it rains.",
+       "e": "Take an umbrella; it’ll be a nuisance if it rains.",
        "x": [
         "虽然",
         "不但"
@@ -228,7 +228,7 @@
        "k": "哪怕",
        "g": "even if",
        "s": "哪怕 只有 一 个 客人 ， 我们 也 要 认真 服务 。",
-       "e": "Even if there's only one customer, we must serve them properly.",
+       "e": "Even if there’s only one customer, we must serve them properly.",
        "x": [
         "不但",
         "而且"
@@ -248,7 +248,7 @@
        "k": "不然",
        "g": "otherwise, or else",
        "s": "快 走 吧 ， 不然 就 赶 不 上 地铁 了 。",
-       "e": "Let's hurry, or else we'll miss the subway.",
+       "e": "Let’s hurry, or else we’ll miss the subway.",
        "x": [
         "虽然",
         "因为"
@@ -258,19 +258,19 @@
        "k": "反正",
        "g": "anyway, in any case",
        "s": "你 慢慢 吃 ， 不用 着急 ， 反正 时间 还 早 。",
-       "e": "Take your time eating, no need to rush; it's early anyway.",
+       "e": "Take your time eating, no need to rush; it’s early anyway.",
        "x": [
         "甚至",
         "否则"
        ],
        "s2": "反正 有 时间 ， 我们 走 着 去 吧 。",
-       "e2": "We've got time anyway, so let's walk."
+       "e2": "We’ve got time anyway, so let’s walk."
       },
       {
        "k": "说不定",
        "g": "maybe, perhaps, you never know",
        "s": "再 等 等 吧 ， 说不定 他 一会儿 就 来 了 。",
-       "e": "Let's wait a bit longer; maybe he'll be here in a moment.",
+       "e": "Let’s wait a bit longer; maybe he’ll be here in a moment.",
        "x": [
         "千万",
         "从来"
@@ -282,7 +282,7 @@
        "k": "要不",
        "g": "how about; otherwise",
        "s": "外面 太 冷 了 ， 要不 我们 在 家 吃 吧 。",
-       "e": "It's too cold outside. How about we eat at home?",
+       "e": "It’s too cold outside. How about we eat at home?",
        "x": [
         "虽然",
         "不但"
@@ -292,7 +292,7 @@
        "k": "毕竟",
        "g": "after all",
        "s": "别 生 他 的 气 ， 他 毕竟 还 是 个 孩子 。",
-       "e": "Don't be angry with him; after all, he's still a child.",
+       "e": "Don’t be angry with him; after all, he’s still a child.",
        "x": [
         "千万",
         "互相"
@@ -301,7 +301,7 @@
      ],
      "grammar": {
       "p": "哪怕……，也/都……",
-      "n": "\"Even if ...\": introduces an extreme or imagined case that does not change the result. The second half needs 也 or 都. It is more colloquial than 即使 and often stresses determination.",
+      "n": "“Even if ...”: introduces an extreme or imagined case that does not change the result. The second half needs 也 or 都. It is more colloquial than 即使 and often stresses determination.",
       "ex": [
        {
         "s": "哪怕 再 忙 ， 他 也 每天 给 妈妈 打 电话 。",
@@ -309,7 +309,7 @@
        },
        {
         "s": "哪怕 大家 都 反对 ， 我 也 要 试 一 试 。",
-        "e": "Even if everyone is against it, I'm going to try."
+        "e": "Even if everyone is against it, I’m going to try."
        }
       ]
      },
@@ -322,22 +322,22 @@
       {
        "w": "小张",
        "s": "风险 不 小 啊 ， 你 有 把握 吗 ？",
-       "e": "That's no small risk. Are you confident?"
+       "e": "That’s no small risk. Are you confident?"
       },
       {
        "w": "小李",
        "s": "没有 ， 不过 哪怕 失败 ， 我 也 不 后悔 。",
-       "e": "No, but even if I fail, I won't regret it."
+       "e": "No, but even if I fail, I won’t regret it."
       },
       {
        "w": "小张",
        "s": "万一 没有 客人 怎么办 ？ 毕竟 你 没 做 过 生意 。",
-       "e": "What if there are no customers? You've never run a business, after all."
+       "e": "What if there are no customers? You’ve never run a business, after all."
       },
       {
        "w": "小李",
        "s": "反正 我 还 年轻 ， 可以 重新 开始 。",
-       "e": "I'm still young anyway; I can start again."
+       "e": "I’m still young anyway; I can start again."
       },
       {
        "w": "小张",
@@ -347,7 +347,7 @@
       {
        "w": "小李",
        "s": "好 主意 ！ 说不定 很 快 就 有 老 顾客 了 。",
-       "e": "Good idea! Maybe I'll soon have regular customers."
+       "e": "Good idea! Maybe I’ll soon have regular customers."
       }
      ],
      "qs": [
@@ -389,7 +389,7 @@
        "k": "说服",
        "g": "to persuade, to convince",
        "s": "我 说 了 半天 ， 还是 没 能 说服 爸爸 去 医院 。",
-       "e": "I talked for ages but still couldn't persuade Dad to go to the hospital.",
+       "e": "I talked for ages but still couldn’t persuade Dad to go to the hospital.",
        "x": [
         "解释",
         "概括"
@@ -399,7 +399,7 @@
        "k": "理由",
        "g": "reason, grounds",
        "s": "你 每天 都 迟到 ， 总 得 给 我 一 个 理由 吧 ？",
-       "e": "You're late every day. You have to give me some reason, don't you?",
+       "e": "You’re late every day. You have to give me some reason, don’t you?",
        "x": [
         "角度",
         "爱好"
@@ -431,7 +431,7 @@
        "k": "的确",
        "g": "indeed, really",
        "s": "你 说 得 对 ， 这 件 事 的确 是 我 的 错 。",
-       "e": "You're right, this really is my fault.",
+       "e": "You’re right, this really is my fault.",
        "x": [
         "千万",
         "互相"
@@ -441,7 +441,7 @@
        "k": "显然",
        "g": "obvious; obviously",
        "s": "他 一直 在 看 手表 ， 显然 是 在 等 人 。",
-       "e": "He keeps looking at his watch; obviously he's waiting for someone.",
+       "e": "He keeps looking at his watch; obviously he’s waiting for someone.",
        "x": [
         "千万",
         "稍微"
@@ -461,7 +461,7 @@
        "k": "必要",
        "g": "necessary; need",
        "s": "这 是 件 小事 ， 我 觉得 没有 必要 告诉 父母 。",
-       "e": "It's a small matter; I don't think there's any need to tell our parents.",
+       "e": "It’s a small matter; I don’t think there’s any need to tell our parents.",
        "x": [
         "重要",
         "详细"
@@ -469,9 +469,9 @@
       },
       {
        "k": "要不是",
-       "g": "if it weren't for, but for",
+       "g": "if it weren’t for, but for",
        "s": "要不是 你 提醒 我 ， 我 就 忘 了 今天 要 开会 。",
-       "e": "If you hadn't reminded me, I'd have forgotten there was a meeting today.",
+       "e": "If you hadn’t reminded me, I’d have forgotten there was a meeting today.",
        "x": [
         "不管",
         "虽然"
@@ -480,15 +480,15 @@
      ],
      "grammar": {
       "p": "要不是……，（就）……",
-      "n": "\"If it weren't for ...\": the first half states something that really happened, and the second half imagines the opposite result. Often used to express thanks or relief. Don't use it for future conditions; use 要是不 for those.",
+      "n": "“If it weren’t for ...”: the first half states something that really happened, and the second half imagines the opposite result. Often used to express thanks or relief. Don’t use it for future conditions; use 要是不 for those.",
       "ex": [
        {
         "s": "要不是 你 帮忙 ， 我 今天 就 做 不 完 了 。",
-        "e": "If you hadn't helped, I wouldn't have finished today."
+        "e": "If you hadn’t helped, I wouldn’t have finished today."
        },
        {
         "s": "要不是 下雨 ， 我们 早 就 到 家 了 。",
-        "e": "If it weren't for the rain, we'd have been home long ago."
+        "e": "If it weren’t for the rain, we’d have been home long ago."
        }
       ]
      },
@@ -496,22 +496,22 @@
       {
        "w": "经理",
        "s": "我 想 周六 也 开门 ， 大家 赞成 吗 ？",
-       "e": "I'd like to open on Saturdays too. Are you all in favor?"
+       "e": "I’d like to open on Saturdays too. Are you all in favor?"
       },
       {
        "w": "小李",
        "s": "我 不 赞成 ， 大家 的确 太 累 了 。",
-       "e": "I'm not. Everyone really is too tired."
+       "e": "I’m not. Everyone really is too tired."
       },
       {
        "w": "经理",
        "s": "我 承认 最近 很 忙 ， 可是 周六 客人 最 多 。",
-       "e": "I admit it's been busy lately, but Saturday is when we'd get the most customers."
+       "e": "I admit it’s been busy lately, but Saturday is when we’d get the most customers."
       },
       {
        "w": "小张",
        "s": "这 个 理由 不 充分 。 客人 多 ， 可以 多 请 几 个 人 。",
-       "e": "That reason isn't good enough. If there are more customers, we can hire more people."
+       "e": "That reason isn’t good enough. If there are more customers, we can hire more people."
       },
       {
        "w": "经理",
@@ -521,12 +521,12 @@
       {
        "w": "小张",
        "s": "有 。 要不是 小李 天天 加班 ， 店 里 早 就 乱 了 。",
-       "e": "It is. If Xiao Li didn't work overtime every day, the shop would have been in chaos long ago."
+       "e": "It is. If Xiao Li didn’t work overtime every day, the shop would have been in chaos long ago."
       },
       {
        "w": "经理",
        "s": "好 吧 ， 你们 说服 我 了 ， 下 周 就 招聘 。",
-       "e": "All right, you've convinced me. We'll start hiring next week."
+       "e": "All right, you’ve convinced me. We’ll start hiring next week."
       }
      ],
      "qs": [
@@ -568,9 +568,9 @@
       },
       {
        "k": "居然",
-       "g": "unexpectedly, to one's surprise",
+       "g": "unexpectedly, to one’s surprise",
        "s": "这么 简单 的 字 ， 你 居然 不 认识 ？",
-       "e": "Such a simple character, and you don't recognize it?",
+       "e": "Such a simple character, and you don’t recognize it?",
        "x": [
         "最好",
         "稍微"
@@ -580,13 +580,13 @@
        "k": "简直",
        "g": "simply, practically (exaggeration)",
        "s": "这里 的 风景 太 美 了 ， 简直 像 画 一样 。",
-       "e": "The scenery here is so beautiful, it's simply like a painting.",
+       "e": "The scenery here is so beautiful, it’s simply like a painting.",
        "x": [
         "千万",
         "稍微"
        ],
        "s2": "昨晚 的 音乐会 简直 太 好 了 ！",
-       "e2": "Last night's concert was just wonderful!"
+       "e2": "Last night’s concert was just wonderful!"
       },
       {
        "k": "不得了",
@@ -614,7 +614,7 @@
        "k": "似乎",
        "g": "it seems, apparently",
        "s": "他 今天 话 很 少 ， 似乎 有点儿 不 高兴 。",
-       "e": "He isn't saying much today; he seems a little unhappy.",
+       "e": "He isn’t saying much today; he seems a little unhappy.",
        "x": [
         "千万",
         "必须"
@@ -644,7 +644,7 @@
        "k": "反而",
        "g": "on the contrary, instead",
        "s": "吃 了 药 以后 ， 他 的 病 不但 没 好 ， 反而 更 严重 了 。",
-       "e": "After taking the medicine, he didn't get better; on the contrary, he got worse.",
+       "e": "After taking the medicine, he didn’t get better; on the contrary, he got worse.",
        "x": [
         "所以",
         "或者"
@@ -654,7 +654,7 @@
        "k": "摇",
        "g": "to shake, to wave",
        "s": "他 没有 说话 ， 只是 轻轻 地 摇 了 摇 头 。",
-       "e": "He didn't speak; he just gently shook his head.",
+       "e": "He didn’t speak; he just gently shook his head.",
        "x": [
         "踢",
         "写"
@@ -663,15 +663,15 @@
      ],
      "grammar": {
       "p": "不但不/没……，反而……",
-      "n": "\"Not only not ..., but on the contrary ...\": the result is the opposite of what one would expect. 反而 is an adverb, so it goes after the subject of its clause. For a simple contrast with no failed expectation, use 却 or 但是.",
+      "n": "“Not only not ..., but on the contrary ...”: the result is the opposite of what one would expect. 反而 is an adverb, so it goes after the subject of its clause. For a simple contrast with no failed expectation, use 却 or 但是.",
       "ex": [
        {
         "s": "雨 不但 没 停 ， 反而 越 下 越 大 。",
-        "e": "The rain didn't stop; on the contrary, it got heavier and heavier."
+        "e": "The rain didn’t stop; on the contrary, it got heavier and heavier."
        },
        {
         "s": "听 了 批评 ， 他 不但 不 生气 ， 反而 笑 了 。",
-        "e": "On hearing the criticism he wasn't angry; instead, he smiled."
+        "e": "On hearing the criticism he wasn’t angry; instead, he smiled."
        }
       ]
      },
@@ -689,12 +689,12 @@
       {
        "w": "小张",
        "s": "完全 看 不 出来 ， 你 显得 很 轻松 。",
-       "e": "You couldn't tell at all. You looked relaxed."
+       "e": "You couldn’t tell at all. You looked relaxed."
       },
       {
        "w": "小李",
        "s": "我 看见 老师 一直 摇 头 ， 似乎 不 太 满意 。",
-       "e": "I saw the teacher shaking his head the whole time. He didn't seem very satisfied."
+       "e": "I saw the teacher shaking his head the whole time. He didn’t seem very satisfied."
       },
       {
        "w": "小张",
@@ -704,7 +704,7 @@
       {
        "w": "小李",
        "s": "居然 是 这样 ！ 我 还 以为 我 唱 错 了 。",
-       "e": "So that was it! I thought I'd sung something wrong."
+       "e": "So that was it! I thought I’d sung something wrong."
       },
       {
        "w": "小张",
@@ -740,39 +740,39 @@
     "p": [
      {
       "s": "春节 以后 ， 茶馆 收到 一 封 邮件 。 陈浩 读 完 ， 简直 不 敢 相信 ： “ 晓雨 ， 青年 创业 大赛 居然 请 你 去 演讲 ！ ”",
-      "e": "After Spring Festival, the teahouse got an email. When Chen Hao finished reading it, he could hardly believe it: \"Xiaoyu, the young entrepreneurs' competition is actually asking you to give a speech!\""
+      "e": "After Spring Festival, the teahouse got an email. When Chen Hao finished reading it, he could hardly believe it: “Xiaoyu, the young entrepreneurs’ competition is actually asking you to give a speech!”"
      },
      {
       "s": "晓雨 看 了 一 遍 ， 摇 了 摇 头 ： “ 台下 有 八百 人 ， 我 一点儿 把握 都 没有 。 万一 忘 了 词 怎么办 ？ ”",
-      "e": "Xiaoyu read it and shook her head. \"There'll be eight hundred people in the audience. I'm not at all confident. What if I forget my lines?\""
+      "e": "Xiaoyu read it and shook her head. “There’ll be eight hundred people in the audience. I’m not at all confident. What if I forget my lines?”"
      },
      {
       "s": "“ 你 天天 跟 客人 聊天儿 ， 怕 什么 ？ ” 王大爷 说 。",
-      "e": "\"You chat with customers every day. What are you afraid of?\" said Uncle Wang."
+      "e": "“You chat with customers every day. What are you afraid of?” said Uncle Wang."
      },
      {
       "s": "“ 我 承认 ， 我 就是 害怕 。 而且 我们 只是 一 家 小 茶馆 ， 能 讲 什么 话题 呢 ？ ”",
-      "e": "\"I admit it, I'm just scared. Besides, we're only a small teahouse. What topic could I talk about?\""
+      "e": "“I admit it, I’m just scared. Besides, we’re only a small teahouse. What topic could I talk about?”"
      },
      {
       "s": "屋子 里 安静 了 。 姥姥 似乎 没 听见 ， 继续 洗 杯子 。",
-      "e": "The room went quiet. Grandma didn't seem to have heard, and went on washing cups."
+      "e": "The room went quiet. Grandma didn’t seem to have heard, and went on washing cups."
      },
      {
       "s": "过 了 一会儿 ， 她 忽然 问 ： “ 你 刚 回来 的 时候 ， 有 把握 让 茶馆 活 下来 吗 ？ ” “ 没有 。 ” “ 那 你 为什么 留下 ？ ”",
-      "e": "After a while she suddenly asked, \"When you first came back, were you sure you could keep the teahouse alive?\" \"No.\" \"Then why did you stay?\""
+      "e": "After a while she suddenly asked, “When you first came back, were you sure you could keep the teahouse alive?” “No.” “Then why did you stay?”"
      },
      {
       "s": "晓雨 想 了 想 ： “ 因为 我 觉得 有 意义 。 哪怕 失败 ， 我 也 想 试试 。 ”",
-      "e": "Xiaoyu thought for a moment. \"Because I felt it was meaningful. Even if I failed, I wanted to try.\""
+      "e": "Xiaoyu thought for a moment. “Because I felt it was meaningful. Even if I failed, I wanted to try.”"
      },
      {
       "s": "“ 你 看 ， ” 姥姥 笑 了 ， “ 这 不 就是 你 的 理由 吗 ？ ”",
-      "e": "\"You see,\" Grandma smiled, \"isn't that your reason?\""
+      "e": "“You see,” Grandma smiled, “isn’t that your reason?”"
      },
      {
       "s": "晓雨 重新 打开 电脑 ： “ 好 吧 ， 您 说服 我 了 。 反正 最 坏 也 就是 忘 词 ， 说不定 大家 还 会 笑 呢 。 ”",
-      "e": "Xiaoyu opened the computer again. \"All right, you've convinced me. The worst that can happen is that I forget my lines anyway, and maybe people will even laugh.\""
+      "e": "Xiaoyu opened the computer again. “All right, you’ve convinced me. The worst that can happen is that I forget my lines anyway, and maybe people will even laugh.”"
      }
     ],
     "qs": [
@@ -811,7 +811,7 @@
    "zh": "怎样讲道理",
    "lessons": [
     {
-     "en": "Where's your evidence?",
+     "en": "Where’s your evidence?",
      "zh": "依据是什么",
      "words": [
       {
@@ -838,7 +838,7 @@
        "k": "理论",
        "g": "theory; to argue",
        "s": "学 开车 只 懂 理论 不 行 ， 还 要 多 练习 。",
-       "e": "When learning to drive, just knowing the theory isn't enough; you need lots of practice too.",
+       "e": "When learning to drive, just knowing the theory isn’t enough; you need lots of practice too.",
        "x": [
         "天气",
         "房租"
@@ -864,7 +864,7 @@
         "虽然"
        ],
        "s2": "他 一 句 话 也 没 说 ， 可见 很 生气 。",
-       "e2": "He didn't say a word, so he must be very angry."
+       "e2": "He didn’t say a word, so he must be very angry."
       },
       {
        "k": "由此",
@@ -880,7 +880,7 @@
        "k": "客观",
        "g": "objective",
        "s": "介绍 情况 时 要 客观 ， 不 能 只 说 自己 的 好处 。",
-       "e": "When describing a situation you should be objective, not just mention what's good about yourself.",
+       "e": "When describing a situation you should be objective, not just mention what’s good about yourself.",
        "x": [
         "害羞",
         "免费"
@@ -892,7 +892,7 @@
        "k": "主观",
        "g": "subjective",
        "s": "这 只是 你 的 主观 看法 ， 没有 任何 证明 。",
-       "e": "That's only your subjective opinion; there's no proof at all.",
+       "e": "That’s only your subjective opinion; there’s no proof at all.",
        "x": [
         "免费",
         "新鲜"
@@ -902,7 +902,7 @@
        "k": "不符",
        "g": "not to match, to be inconsistent with",
        "s": "他 说 的 和 实际 情况 不符 ， 我 当时 就 在 那儿 。",
-       "e": "What he says doesn't match what actually happened; I was there at the time.",
+       "e": "What he says doesn’t match what actually happened; I was there at the time.",
        "x": [
         "见面",
         "聊天儿"
@@ -921,7 +921,7 @@
      ],
      "grammar": {
       "p": "……，由此可见，……",
-      "n": "\"From this it can be seen that ...\": draws a conclusion from facts just given, mostly in writing or formal speech. 可见 alone works the same way in conversation. The evidence must come first; you can't open a topic with it.",
+      "n": "“From this it can be seen that ...”: draws a conclusion from facts just given, mostly in writing or formal speech. 可见 alone works the same way in conversation. The evidence must come first; you can’t open a topic with it.",
       "ex": [
        {
         "s": "报名 的 人 比 去年 多 一 倍 ， 由此 可见 ， 这 门 课 很 受 欢迎 。",
@@ -942,7 +942,7 @@
       {
        "w": "马克",
        "s": "老 茶馆 受 欢迎 ， 是 因为 价格 便宜 。",
-       "e": "Old teahouses are popular because they're cheap."
+       "e": "Old teahouses are popular because they’re cheap."
       },
       {
        "w": "教授",
@@ -957,22 +957,22 @@
       {
        "w": "教授",
        "s": "那 太 主观 了 ， 而且 有 八 个 人 说 价格 不 便宜 。",
-       "e": "That's too subjective, and eight of them said the prices aren't cheap."
+       "e": "That’s too subjective, and eight of them said the prices aren’t cheap."
       },
       {
        "w": "马克",
        "s": "啊 ， 这 和 我 的 结论 不符 ！",
-       "e": "Ah, that doesn't match my conclusion!"
+       "e": "Ah, that doesn’t match my conclusion!"
       },
       {
        "w": "教授",
        "s": "可见 ， 材料 不 客观 ， 逻辑 再 好 也 没 用 。",
-       "e": "So you see, if the material isn't objective, even the best logic is useless."
+       "e": "So you see, if the material isn’t objective, even the best logic is useless."
       },
       {
        "w": "马克",
        "s": "明白 了 ， 我 再 去 调查 一百 个 人 。",
-       "e": "I understand. I'll go and survey another hundred people."
+       "e": "I understand. I’ll go and survey another hundred people."
       }
      ],
      "qs": [
@@ -1004,7 +1004,7 @@
        "k": "对比",
        "g": "to compare, to contrast; comparison",
        "s": "把 这 两 张 照片 对比 一下 ， 你 就 能 看出 变化 了 。",
-       "e": "Compare these two photos and you'll be able to see the change.",
+       "e": "Compare these two photos and you’ll be able to see the change.",
        "x": [
         "成立",
         "参加"
@@ -1014,7 +1014,7 @@
        "k": "类似",
        "g": "similar; to resemble",
        "s": "我 以前 也 遇到 过 类似 的 问题 ， 可以 帮 你 。",
-       "e": "I've run into a similar problem before, so I can help you.",
+       "e": "I’ve run into a similar problem before, so I can help you.",
        "x": [
         "害羞",
         "年轻"
@@ -1062,13 +1062,13 @@
         "准时"
        ],
        "s2": "她 今天 明显 不 高兴 。",
-       "e2": "She's clearly unhappy today."
+       "e2": "She’s clearly unhappy today."
       },
       {
        "k": "本质",
        "g": "essence, nature",
        "s": "这 两 个 问题 看 起来 不同 ， 本质 上 却 是 一样 的 。",
-       "e": "These two problems look different, but in essence they're the same.",
+       "e": "These two problems look different, but in essence they’re the same.",
        "x": [
         "厨房",
         "楼梯"
@@ -1098,7 +1098,7 @@
        "k": "概念",
        "g": "concept",
        "s": "这 个 数学 概念 我 不 懂 ， 您 能 再 解释 一 遍 吗 ？",
-       "e": "I don't understand this mathematical concept. Could you explain it again?",
+       "e": "I don’t understand this mathematical concept. Could you explain it again?",
        "x": [
         "心情",
         "操场"
@@ -1128,17 +1128,17 @@
       {
        "w": "小张",
        "s": "对比 过 。 样子 很 相似 ， 价格 却 差 得 很 多 。",
-       "e": "I have. They look very alike, but there's a clear difference in price."
+       "e": "I have. They look very alike, but there’s a clear difference in price."
       },
       {
        "w": "小李",
        "s": "贵 的 那 部 好 在 哪儿 ？",
-       "e": "What's better about the expensive one?"
+       "e": "What’s better about the expensive one?"
       },
       {
        "w": "小张",
        "s": "照相 好 一些 ， 不过 相对 重 一点儿 。",
-       "e": "It takes better photos, but it's relatively heavy."
+       "e": "It takes better photos, but it’s relatively heavy."
       },
       {
        "w": "小李",
@@ -1148,12 +1148,12 @@
       {
        "w": "小张",
        "s": "是 ， 本质 上 差不多 ， 我 觉得 买 便宜 的 就 行 。",
-       "e": "Yes, they're essentially much the same. I think the cheap one is fine."
+       "e": "Yes, they’re essentially much the same. I think the cheap one is fine."
       },
       {
        "w": "小李",
        "s": "我们 的 意见 一致 ， 就 买 这 部 ！",
-       "e": "We agree, then. Let's get this one!"
+       "e": "We agree, then. Let’s get this one!"
       }
      ],
      "qs": [
@@ -1185,7 +1185,7 @@
        "k": "观念",
        "g": "idea, concept, mindset",
        "s": "在 花钱 这 件 事 上 ， 年轻人 的 观念 和 父母 不 一样 。",
-       "e": "When it comes to spending money, young people's ideas are different from their parents'.",
+       "e": "When it comes to spending money, young people’s ideas are different from their parents’.",
        "x": [
         "个子",
         "体温"
@@ -1249,7 +1249,7 @@
        "k": "思维",
        "g": "thinking, way of thinking",
        "s": "这 种 游戏 可以 锻炼 孩子 的 思维 能力 。",
-       "e": "This kind of game can train children's thinking skills.",
+       "e": "This kind of game can train children’s thinking skills.",
        "x": [
         "天气",
         "交通"
@@ -1259,7 +1259,7 @@
        "k": "否定",
        "g": "to reject, to deny the value of; negative",
        "s": "不要 因为 一 次 失败 就 否定 自己 的 能力 。",
-       "e": "Don't write off your own ability because of one failure.",
+       "e": "Don’t write off your own ability because of one failure.",
        "x": [
         "参加",
         "参观"
@@ -1269,7 +1269,7 @@
        "k": "根本",
        "g": "(not) at all; fundamental; root",
        "s": "我 根本 不 认识 他 ， 怎么 会 有 他 的 电话 ？",
-       "e": "I don't know him at all. How would I have his phone number?",
+       "e": "I don’t know him at all. How would I have his phone number?",
        "x": [
         "千万",
         "稍微"
@@ -1279,7 +1279,7 @@
        "k": "彻底",
        "g": "thorough, complete",
        "s": "休息 了 两 个 月 ， 他 的 病 彻底 好 了 。",
-       "e": "After two months' rest, he has completely recovered from his illness.",
+       "e": "After two months’ rest, he has completely recovered from his illness.",
        "x": [
         "互相",
         "亲自"
@@ -1288,7 +1288,7 @@
      ],
      "grammar": {
       "p": "把 A 看作/当作/视为 B",
-      "n": "\"Regard / treat A as B\". All three need 把 (or 被 in the passive) because the verb is followed by B. 当/当作 is colloquial and can be about how you act, 看作 is neutral, and 视为 is formal.",
+      "n": "“Regard / treat A as B”. All three need 把 (or 被 in the passive) because the verb is followed by B. 当/当作 is colloquial and can be about how you act, 看作 is neutral, and 视为 is formal.",
       "ex": [
        {
         "s": "很多 人 把 这里 看作 自己 的 第二 个 家 。",
@@ -1296,7 +1296,7 @@
        },
        {
         "s": "他 没有 把 我 的 话 当作 玩笑 。",
-        "e": "He didn't treat what I said as a joke."
+        "e": "He didn’t treat what I said as a joke."
        }
       ]
      },
@@ -1304,12 +1304,12 @@
       {
        "w": "爸爸",
        "s": "你 天天 玩 游戏 ， 根本 不 想 将来 的 事 ！",
-       "e": "You play games every day and don't think about your future at all!"
+       "e": "You play games every day and don’t think about your future at all!"
       },
       {
        "w": "女儿",
        "s": "爸 ， 我 不 是 在 玩 ， 我 是 在 设计 游戏 。",
-       "e": "Dad, I'm not playing. I'm designing a game."
+       "e": "Dad, I’m not playing. I’m designing a game."
       },
       {
        "w": "爸爸",
@@ -1319,22 +1319,22 @@
       {
        "w": "女儿",
        "s": "您 的 观念 该 变 了 ， 很多 人 把 它 看作 艺术 。",
-       "e": "It's time to change your ideas. Many people regard it as art."
+       "e": "It’s time to change your ideas. Many people regard it as art."
       },
       {
        "w": "爸爸",
        "s": "艺术 ？ 我 不 太 懂 。",
-       "e": "Art? I don't really get it."
+       "e": "Art? I don’t really get it."
       },
       {
        "w": "女儿",
        "s": "设计 游戏 很 锻炼 思维 ， 您 别 马上 否定 我 。",
-       "e": "Designing games is great training for the mind. Please don't dismiss me straight away."
+       "e": "Designing games is great training for the mind. Please don’t dismiss me straight away."
       },
       {
        "w": "爸爸",
        "s": "好 吧 ， 只要 你 认真 对待 ， 我 就 支持 你 。",
-       "e": "All right. As long as you take it seriously, I'll support you."
+       "e": "All right. As long as you take it seriously, I’ll support you."
       }
      ],
      "qs": [
@@ -1384,7 +1384,7 @@
         "哪怕"
        ],
        "s2": "他 很 努力 ， 因而 进步 很 快 。",
-       "e2": "He works hard, and so he's improving fast."
+       "e2": "He works hard, and so he’s improving fast."
       },
       {
        "k": "使得",
@@ -1420,7 +1420,7 @@
        "k": "必然",
        "g": "inevitable; inevitably",
        "s": "他 从来 不 听 别人 的 意见 ， 失败 是 必然 的 结果 。",
-       "e": "He never listens to others' opinions; failure was the inevitable result.",
+       "e": "He never listens to others’ opinions; failure was the inevitable result.",
        "x": [
         "热情",
         "新鲜"
@@ -1430,7 +1430,7 @@
        "k": "必",
        "g": "certainly, surely (formal)",
        "s": "你 这么 努力 ， 我 相信 将来 必 会 成功 。",
-       "e": "You work so hard; I'm sure you will succeed one day.",
+       "e": "You work so hard; I’m sure you will succeed one day.",
        "x": [
         "较",
         "曾"
@@ -1469,7 +1469,7 @@
      ],
      "grammar": {
       "p": "……在于……",
-      "n": "\"... lies in ...\": used after abstract nouns such as 关键, 问题, 原因, 区别 to say what the heart of the matter is. It is more formal than 是. For contrast, use 不在于……，而在于…….",
+      "n": "“... lies in ...”: used after abstract nouns such as 关键, 问题, 原因, 区别 to say what the heart of the matter is. It is more formal than 是. For contrast, use 不在于……，而在于…….",
       "ex": [
        {
         "s": "这 个 办法 的 好处 在于 简单 。",
@@ -1485,7 +1485,7 @@
       {
        "w": "老板",
        "s": "店 里 客人 越来越 少 ， 是 天气 的 原因 吗 ？",
-       "e": "We're getting fewer and fewer customers. Is it because of the weather?"
+       "e": "We’re getting fewer and fewer customers. Is it because of the weather?"
       },
       {
        "w": "小周",
@@ -1500,7 +1500,7 @@
       {
        "w": "小周",
        "s": "不 一定 ， 街 上 的 人 也 会 更 多 。",
-       "e": "Not necessarily. There'll be more people on the street as well."
+       "e": "Not necessarily. There’ll be more people on the street as well."
       },
       {
        "w": "老板",
@@ -1515,7 +1515,7 @@
       {
        "w": "老板",
        "s": "这 意味着 要 花 很多 钱 吧 ？",
-       "e": "That'll mean spending a lot of money, won't it?"
+       "e": "That’ll mean spending a lot of money, won’t it?"
       },
       {
        "w": "小周",
@@ -1555,23 +1555,23 @@
      },
      {
       "s": "她 刚 讲 完 ， 陈浩 就 说 ： “ 太 主观 了 。 你 的 依据 是 什么 ？ ” “ 客人 都 这么 说 啊 ！ ”",
-      "e": "She had only just finished when Chen Hao said, \"It's too subjective. What's your evidence?\" \"That's what all the customers say!\""
+      "e": "She had only just finished when Chen Hao said, “It’s too subjective. What’s your evidence?” “That’s what all the customers say!”"
      },
      {
       "s": "“ 那 是 我们 的 客人 ， 当然 这么 说 。 ” 晓雨 有点儿 生气 ： “ 你 是 在 否定 我 吗 ？ ” “ 跟 你 无关 ， 是 逻辑 有 问题 。 ”",
-      "e": "\"They're our customers, of course they say that.\" Xiaoyu was a little angry. \"Are you dismissing me?\" \"It's nothing to do with you. It's the logic that has a problem.\""
+      "e": "“They’re our customers, of course they say that.” Xiaoyu was a little angry. “Are you dismissing me?” “It’s nothing to do with you. It’s the logic that has a problem.”"
      },
      {
       "s": "晚上 ， 赵总 来 喝 茶 ， 听说 了 这 件 事 。 他 想 了 想 说 ： “ 我 以前 一直 把 老 房子 看作 麻烦 。 你 知道 我 的 观念 为什么 变 了 吗 ？ ”",
-      "e": "That evening Mr. Zhao came for tea and heard about it. He thought for a moment and said, \"I always used to regard old houses as a nuisance. Do you know why my thinking changed?\""
+      "e": "That evening Mr. Zhao came for tea and heard about it. He thought for a moment and said, “I always used to regard old houses as a nuisance. Do you know why my thinking changed?”"
      },
      {
       "s": "“ 因为 历史 ？ ” “ 不 是 。 那 天 我 看见 王大爷 在 教 马克 做饭 ， 孩子们 在 旁边 写 字 ， 大家 像 一家人 一样 。 ”",
-      "e": "\"Because of the history?\" \"No. That day I saw Uncle Wang teaching Mark to cook and children writing characters beside them, everyone like one family.\""
+      "e": "“Because of the history?” “No. That day I saw Uncle Wang teaching Mark to cook and children writing characters beside them, everyone like one family.”"
      },
      {
       "s": "晓雨 一下子 明白 了 ： 茶馆 的 意义 根本 不 在于 新 还是 老 ， 而 在于 人 ！",
-      "e": "Xiaoyu suddenly understood: the meaning of the teahouse wasn't about new or old at all. It was about people!"
+      "e": "Xiaoyu suddenly understood: the meaning of the teahouse wasn’t about new or old at all. It was about people!"
      },
      {
       "s": "她 跑 上 楼 ， 把 演讲 彻底 改 了 一 遍 ， 还 对比 了 这 一 年 的 客人 数量 ， 变化 非常 明显 。",
@@ -1579,7 +1579,7 @@
      },
      {
       "s": "半夜 十二 点 ， 她 给 陈浩 发 了 一 条 短信 ： “ 你 是 对 的 。 明天 再 听 一 次 ， 好 吗 ？ ” 他 马上 回复 ： “ 我 一直 在 等 你 这 句 话 。 ”",
-      "e": "At midnight she texted Chen Hao: \"You were right. Will you listen again tomorrow?\" He replied at once: \"I've been waiting for you to say that.\""
+      "e": "At midnight she texted Chen Hao: “You were right. Will you listen again tomorrow?” He replied at once: “I’ve been waiting for you to say that.”"
      }
     ],
     "qs": [
@@ -1625,7 +1625,7 @@
        "k": "动手",
        "g": "to start doing, to get to work; to hit",
        "s": "材料 都 准备 好 了 ， 我们 现在 就 动手 做 吧 。",
-       "e": "The materials are all ready, so let's get started now.",
+       "e": "The materials are all ready, so let’s get started now.",
        "x": [
         "摇头",
         "生病"
@@ -1635,13 +1635,13 @@
        "k": "艰苦",
        "g": "hard, tough, arduous",
        "s": "那时候 山 里 的 生活 很 艰苦 ， 冬天 连 热水 都 没有 。",
-       "e": "Life in the mountains was tough then; there wasn't even hot water in winter.",
+       "e": "Life in the mountains was tough then; there wasn’t even hot water in winter.",
        "x": [
         "热情",
         "聪明"
        ],
        "s2": "他们 不怕 艰苦 的 工作 。",
-       "e2": "They're not afraid of hard work."
+       "e2": "They’re not afraid of hard work."
       },
       {
        "k": "依靠",
@@ -1659,7 +1659,7 @@
        "k": "才2",
        "g": "talent, ability",
        "s": "他 很 有 才 ， 会 写 诗 ， 也 会 画画 。",
-       "e": "He's very talented: he can write poetry and paint.",
+       "e": "He’s very talented: he can write poetry and paint.",
        "x": [
         "桥",
         "雨"
@@ -1677,7 +1677,7 @@
       },
       {
        "k": "没法儿",
-       "g": "to be unable to, there's no way to",
+       "g": "to be unable to, there’s no way to",
        "s": "雪 太 大 了 ， 飞机 没法儿 起飞 ， 大家 只好 等 着 。",
        "e": "The snow is too heavy for the plane to take off, so everyone has to wait.",
        "x": [
@@ -1689,7 +1689,7 @@
        "k": "满足",
        "g": "to satisfy, to meet (needs); satisfied",
        "s": "这 家 店 的 服务 能 满足 不同 客人 的 需要 。",
-       "e": "This shop's service can meet the needs of different customers.",
+       "e": "This shop’s service can meet the needs of different customers.",
        "x": [
         "否认",
         "说服"
@@ -1699,7 +1699,7 @@
        "k": "头",
        "g": "suffix forming nouns (看头 worth seeing, 里头 inside)",
        "s": "那 部 电影 没 什么 看 头 ， 你 别 浪费 钱 了 。",
-       "e": "That film isn't worth seeing; don't waste your money.",
+       "e": "That film isn’t worth seeing; don’t waste your money.",
        "x": [
         "者",
         "化"
@@ -1715,7 +1715,7 @@
         "害羞"
        ],
        "s2": "我 今天 早晨 感觉 良好 。",
-       "e2": "I'm feeling good this morning."
+       "e2": "I’m feeling good this morning."
       },
       {
        "k": "自从",
@@ -1730,7 +1730,7 @@
      ],
      "grammar": {
       "p": "自从……（以后/以来），……",
-      "n": "\"Ever since ...\": marks a past starting point; the second half describes the situation from then until now. It only refers to the past. For present or future starting points use 从……起/开始: 从明天开始.",
+      "n": "“Ever since ...”: marks a past starting point; the second half describes the situation from then until now. It only refers to the past. For present or future starting points use 从……起/开始: 从明天开始.",
       "ex": [
        {
         "s": "自从 学 了 书法 ， 他 的 心情 好 多 了 。",
@@ -1738,7 +1738,7 @@
        },
        {
         "s": "自从 毕业 以来 ， 我们 只 见 过 两 次 面 。",
-        "e": "Since graduating we've only met twice."
+        "e": "Since graduating we’ve only met twice."
        }
       ]
      },
@@ -1751,7 +1751,7 @@
       {
        "w": "周岚",
        "s": "很 艰苦 ， 没有 路 ， 车 没法儿 开 进来 。",
-       "e": "Very tough. There was no road, so cars couldn't get in."
+       "e": "Very tough. There was no road, so cars couldn’t get in."
       },
       {
        "w": "记者",
@@ -1761,7 +1761,7 @@
       {
        "w": "周岚",
        "s": "主要 依靠 邻居 的 帮助 ， 大家 一起 动手 修 路 。",
-       "e": "Mainly by relying on our neighbors' help. We all got to work and built a road together."
+       "e": "Mainly by relying on our neighbors’ help. We all got to work and built a road together."
       },
       {
        "w": "记者",
@@ -1855,7 +1855,7 @@
        "k": "所1",
        "g": "measure word for schools, hospitals, houses; place",
        "s": "这 所 学校 虽然 不 大 ， 但是 老师 都 很 优秀 。",
-       "e": "This school isn't big, but all the teachers are excellent.",
+       "e": "This school isn’t big, but all the teachers are excellent.",
        "x": [
         "条",
         "位"
@@ -1885,7 +1885,7 @@
        "k": "合",
        "g": "to suit, to fit; to close, to join",
        "s": "这 双 鞋 很 漂亮 ， 可是 不 合 脚 ， 走路 会 疼 。",
-       "e": "These shoes are pretty but don't fit; they hurt when I walk.",
+       "e": "These shoes are pretty but don’t fit; they hurt when I walk.",
        "x": [
         "围",
         "摇"
@@ -1904,7 +1904,7 @@
      ],
      "grammar": {
       "p": "为 + doer + 所 + verb",
-      "n": "Formal written passive, \"to be ... by\": 为 is read wéi here. The verb is usually two syllables (熟悉, 喜爱, 接受) and takes no 了 or other ending. In speech use 被 instead.",
+      "n": "Formal written passive, “to be ... by”: 为 is read wéi here. The verb is usually two syllables (熟悉, 喜爱, 接受) and takes no 了 or other ending. In speech use 被 instead.",
       "ex": [
        {
         "s": "这 首 歌 为 几 代 人 所 喜爱 。",
@@ -1920,7 +1920,7 @@
       {
        "w": "小张",
        "s": "您 好 ， 我 想 参加 演讲 比赛 ， 要 准备 什么 ？",
-       "e": "Hello, I'd like to enter the speech contest. What do I need to prepare?"
+       "e": "Hello, I’d like to enter the speech contest. What do I need to prepare?"
       },
       {
        "w": "工作人员",
@@ -1999,13 +1999,13 @@
        "k": "随后",
        "g": "soon afterwards, then",
        "s": "你们 先 走 ， 我 关 好 门 随后 就 到 。",
-       "e": "You go ahead; I'll lock up and be there right after.",
+       "e": "You go ahead; I’ll lock up and be there right after.",
        "x": [
         "从来",
         "曾经"
        ],
        "s2": "你们 先 走 ， 我 随后 就 到 。",
-       "e2": "You go first. I'll be right behind you."
+       "e2": "You go first. I’ll be right behind you."
       },
       {
        "k": "随",
@@ -2031,7 +2031,7 @@
        "k": "面2",
        "g": "side, aspect; surface, face",
        "s": "每 件 事 都 有 好 的 一 面 ， 你 别 太 难过 。",
-       "e": "Everything has its good side; don't be too upset.",
+       "e": "Everything has its good side; don’t be too upset.",
        "x": [
         "岁",
         "代"
@@ -2080,7 +2080,7 @@
      ],
      "grammar": {
       "p": "令人 + feeling",
-      "n": "\"To make people feel ...\", more formal than 让人. Common set phrases: 令人感动, 令人吃惊, 令人难忘, 令人失望. They can be a predicate (很令人感动) or go before a noun with 的. 令 can't be followed directly by the feeling: not 令感动.",
+      "n": "“To make people feel ...”, more formal than 让人. Common set phrases: 令人感动, 令人吃惊, 令人难忘, 令人失望. They can be a predicate (很令人感动) or go before a noun with 的. 令 can’t be followed directly by the feeling: not 令感动.",
       "ex": [
        {
         "s": "她 的 故事 真 令 人 感动 。",
@@ -2111,7 +2111,7 @@
       {
        "w": "小张",
        "s": "正如 老师 说 的 ， 不管 发生 什么 都 别 停 。",
-       "e": "Just as our teacher said: whatever happens, don't stop."
+       "e": "Just as our teacher said: whatever happens, don’t stop."
       },
       {
        "w": "小李",
@@ -2178,7 +2178,7 @@
        "k": "假如",
        "g": "if, supposing",
        "s": "假如 明天 不 下雨 ， 我们 就 去 爬山 。",
-       "e": "If it doesn't rain tomorrow, we'll go hiking.",
+       "e": "If it doesn’t rain tomorrow, we’ll go hiking.",
        "x": [
         "虽然",
         "不但"
@@ -2198,7 +2198,7 @@
        "k": "绝对",
        "g": "absolutely; absolute",
        "s": "这 是 秘密 ， 你 绝对 不 能 告诉 别人 ！",
-       "e": "This is a secret; you absolutely mustn't tell anyone else!",
+       "e": "This is a secret; you absolutely mustn’t tell anyone else!",
        "x": [
         "互相",
         "曾经"
@@ -2228,7 +2228,7 @@
        "k": "当中",
        "g": "among, in the middle of",
        "s": "在 所有 的 参赛者 当中 ， 她 是 最 年轻 的 。",
-       "e": "Among all the contestants, she's the youngest.",
+       "e": "Among all the contestants, she’s the youngest.",
        "x": [
         "以来",
         "左右"
@@ -2237,7 +2237,7 @@
      ],
      "grammar": {
       "p": "假如……，（就/会）……",
-      "n": "\"If / supposing ...\", mostly for imagined situations, and more literary than 如果. The second half often has 就, 会 or 该. It can end in 的话: 假如……的话.",
+      "n": "“If / supposing ...”, mostly for imagined situations, and more literary than 如果. The second half often has 就, 会 or 该. It can end in 的话: 假如……的话.",
       "ex": [
        {
         "s": "假如 你 是 我 ， 你 会 怎么 做 ？",
@@ -2245,7 +2245,7 @@
        },
        {
         "s": "假如 有 机会 ， 我 就 去 云南 住 一 年 。",
-        "e": "If I had the chance, I'd go and live in Yunnan for a year."
+        "e": "If I had the chance, I’d go and live in Yunnan for a year."
        }
       ]
      },
@@ -2268,7 +2268,7 @@
       {
        "w": "小王",
        "s": "邻居 关系 密切 ， 遇到 困难 就 有 人 帮 。",
-       "e": "When neighbors are close, there's someone to help when things get hard."
+       "e": "When neighbors are close, there’s someone to help when things get hard."
       },
       {
        "w": "老师",
@@ -2278,7 +2278,7 @@
       {
        "w": "小王",
        "s": "不 多 ， 正 因为 如此 ， 我 才 想 讲 这个 话题 。",
-       "e": "Not many. That's exactly why I want to talk about this topic."
+       "e": "Not many. That’s exactly why I want to talk about this topic."
       },
       {
        "w": "老师",
@@ -2318,27 +2318,27 @@
      },
      {
       "s": "台下 一点儿 声音 都 没有 。 此时 ， 她 看见 了 第一 排 的 姥姥 和 周明 。 姥姥 对 她 点 了 点 头 。",
-      "e": "There wasn't a sound from the audience. At that moment she saw Grandma and Zhou Ming in the front row. Grandma nodded to her."
+      "e": "There wasn’t a sound from the audience. At that moment she saw Grandma and Zhou Ming in the front row. Grandma nodded to her."
      },
      {
       "s": "晓雨 慢慢 地 开口 ： “ 假如 一 家 店 每天 只有 三 个 客人 ， 你 会 关门 吗 ？ ”",
-      "e": "Slowly, Xiaoyu began to speak: \"If a shop had only three customers a day, would you close it?\""
+      "e": "Slowly, Xiaoyu began to speak: “If a shop had only three customers a day, would you close it?”"
      },
      {
       "s": "“ 我 姥姥 的 茶馆 曾经 就是 这样 。 那 段 日子 很 艰苦 ， 我们 依靠 的 是 邻居 和 朋友 。 正如 姥姥 说 的 ， 茶 凉 了 可以 再 倒 ， 人 走 了 就 难以 再 见 。 总之 ， 老店 能 活 下来 ， 是 因为 人 。 ”",
-      "e": "\"My grandmother's teahouse was once like that. Those were hard days, and what we relied on was neighbors and friends. As Grandma says, when tea goes cold you can pour another cup, but when people leave it's hard to meet again. In short, an old shop survives because of people.\""
+      "e": "“My grandmother’s teahouse was once like that. Those were hard days, and what we relied on was neighbors and friends. As Grandma says, when tea goes cold you can pour another cup, but when people leave it’s hard to meet again. In short, an old shop survives because of people.”"
      },
      {
       "s": "大家 都 站 了 起来 。 随后 ， 一 个 女孩儿 跑 过来 问 ： “ 我 奶奶 也 有 一 家 小店 ， 我 该 从 哪儿 动手 呢 ？ ”",
-      "e": "Everyone rose to their feet. Soon after, a girl ran up and asked, \"My grandma has a little shop too. Where should I start?\""
+      "e": "Everyone rose to their feet. Soon after, a girl ran up and asked, “My grandma has a little shop too. Where should I start?”"
      },
      {
       "s": "一 年 以后 ， 清风茶馆 依然 坐 满 了 客人 。 马克 的 论文 成 了 一 本 书 ， 那个 女孩儿 也 寄 来 了 奶奶 小店 的 照片 ， 里面 都 是 客人 。",
-      "e": "One year later, the Qingfeng Teahouse was still full of customers. Mark's thesis had become a book, and the girl had sent a photo of her grandma's little shop, full of customers."
+      "e": "One year later, the Qingfeng Teahouse was still full of customers. Mark’s thesis had become a book, and the girl had sent a photo of her grandma’s little shop, full of customers."
      },
      {
       "s": "院子 里 ， 大家 围 着 桌子 看 姥姥 和 周明 下 棋 。 “ 四十 年 了 ， 你 还是 如此 粗心 ！ ” “ 我 绝对 没 看 错 ！ ”",
-      "e": "In the courtyard, everyone gathered around the table to watch Grandma and Zhou Ming play chess. \"Forty years, and you're still this careless!\" \"I absolutely did not misread it!\""
+      "e": "In the courtyard, everyone gathered around the table to watch Grandma and Zhou Ming play chess. “Forty years, and you’re still this careless!” “I absolutely did not misread it!”"
      },
      {
       "s": "晓雨 笑 着 给 他们 倒 茶 。 一 阵 清风 吹 过 ， 满 院子 都 是 茶 香 。",

@@ -79,7 +79,7 @@
        "k": "季度",
        "g": "quarter (three months of a year)",
        "s": "公司 第一 季度 的 收入 比 去年 同期 高 了 一 倍 。",
-       "e": "The company's first-quarter income was double that of the same period last year.",
+       "e": "The company’s first-quarter income was double that of the same period last year.",
        "x": [
         "温度",
         "心情"
@@ -98,7 +98,7 @@
      ],
      "grammar": {
       "p": "预计……将……",
-      "n": "A formal way to make a forecast based on facts or figures: \"is expected to\". The subject can come before 预计 or be left out. Do not use it for personal hopes or plans; use 希望 or 打算 instead.",
+      "n": "A formal way to make a forecast based on facts or figures: “is expected to”. The subject can come before 预计 or be left out. Do not use it for personal hopes or plans; use 希望 or 打算 instead.",
       "ex": [
        {
         "s": "新 图书馆 预计 将 在 九月 正式 开门 。",
@@ -114,7 +114,7 @@
       {
        "w": "陈浩",
        "s": "上 个 季度 我们 的 客人 多 了 不少 ， 茶叶 不 够 用 了 。",
-       "e": "We had a lot more customers last quarter, and now there isn't enough tea."
+       "e": "We had a lot more customers last quarter, and now there isn’t enough tea."
       },
       {
        "w": "林晓雨",
@@ -144,7 +144,7 @@
       {
        "w": "陈浩",
        "s": "好 ， 明天 上午 他们 一 营业 ， 我们 就 去 问问 。",
-       "e": "Great. We'll go and ask as soon as they open tomorrow morning."
+       "e": "Great. We’ll go and ask as soon as they open tomorrow morning."
       }
      ],
      "qs": [
@@ -210,7 +210,7 @@
        "k": "届",
        "g": "measure word for regular events, graduating classes, etc.",
        "s": "她 是 我们 学校 第一 届 毕业生 ， 现在 已经 当 了 校长 。",
-       "e": "She was in our school's first graduating class, and now she is the head teacher.",
+       "e": "She was in our school’s first graduating class, and now she is the head teacher.",
        "x": [
         "只",
         "件"
@@ -236,7 +236,7 @@
         "世纪"
        ],
        "s2": "今日 的 新闻 你 看 了 吗 ？",
-       "e2": "Have you seen today's news?"
+       "e2": "Have you seen today’s news?"
       },
       {
        "k": "集合",
@@ -292,12 +292,12 @@
       {
        "w": "林晓雨",
        "s": "九 点 。 我们 八 点 半 在 东门 集合 。",
-       "e": "Nine o'clock. Let's meet at the east gate at half past eight."
+       "e": "Nine o’clock. Let’s meet at the east gate at half past eight."
       },
       {
        "w": "陈浩",
        "s": "这 已经 是 第十 届 茶叶 展览 了 吧 ？",
-       "e": "This is already the tenth tea fair, isn't it?"
+       "e": "This is already the tenth tea fair, isn’t it?"
       },
       {
        "w": "林晓雨",
@@ -312,12 +312,12 @@
       {
        "w": "林晓雨",
        "s": "不过 ， 新茶 要 到 闭幕式 那天 才 能 买 。",
-       "e": "But the new tea won't be on sale until the day of the closing ceremony."
+       "e": "But the new tea won’t be on sale until the day of the closing ceremony."
       },
       {
        "w": "陈浩",
        "s": "那 我们 周日 再 来 一 趟 ！",
-       "e": "Then we'll come back on Sunday!"
+       "e": "Then we’ll come back on Sunday!"
       }
      ],
      "qs": [
@@ -425,7 +425,7 @@
        "k": "形势",
        "g": "situation, circumstances (economic, political, etc.)",
        "s": "目前 的 就业 形势 不 太 好 ， 很多 毕业生 找 不 到 工作 。",
-       "e": "The job situation is not very good at the moment, and many graduates can't find work.",
+       "e": "The job situation is not very good at the moment, and many graduates can’t find work.",
        "x": [
         "形状",
         "风景"
@@ -434,11 +434,11 @@
      ],
      "grammar": {
       "p": "增加 / 扩大 + 了…… vs 到……",
-      "n": "After verbs of change, 了 + number gives the size of the change (\"by\"), while 到 + number gives the final result (\"to\"). Mixing them up changes the meaning completely.",
+      "n": "After verbs of change, 了 + number gives the size of the change (“by”), while 到 + number gives the final result (“to”). Mixing them up changes the meaning completely.",
       "ex": [
        {
         "s": "公司 的 员工 从 五十 人 增加 到 了 八十 人 。",
-        "e": "The company's staff grew from fifty to eighty people."
+        "e": "The company’s staff grew from fifty to eighty people."
        },
        {
         "s": "公司 的 员工 比 去年 增加 了 三十 人 。",
@@ -455,7 +455,7 @@
       {
        "w": "张经理",
        "s": "喝茶 的 年轻人 越来越 多 ， 这 是 大 趋势 。",
-       "e": "More and more young people drink tea. That's the big trend."
+       "e": "More and more young people drink tea. That’s the big trend."
       },
       {
        "w": "记者",
@@ -517,7 +517,7 @@
        "k": "初级",
        "g": "elementary, beginner-level",
        "s": "她 刚 开始 学 法语 ， 只能 上 初级 班 。",
-       "e": "She has only just started learning French, so she can only take the beginners' class.",
+       "e": "She has only just started learning French, so she can only take the beginners’ class.",
        "x": [
         "高级",
         "著名"
@@ -537,7 +537,7 @@
        "k": "高级",
        "g": "advanced; high-class; senior",
        "s": "这 家 高级 酒店 住 一 晚 要 三千 块 ， 太 贵 了 。",
-       "e": "A night in this high-class hotel costs three thousand yuan. It's too expensive.",
+       "e": "A night in this high-class hotel costs three thousand yuan. It’s too expensive.",
        "x": [
         "初级",
         "免费"
@@ -578,11 +578,11 @@
      ],
      "grammar": {
       "p": "以……为……",
-      "n": "\"To take … as …\". It is fairly formal and describes what something is based on or centered around, as in 以……为主 (mainly). 以 here is not the 以 of 以前 or 以后.",
+      "n": "“To take … as …”. It is fairly formal and describes what something is based on or centered around, as in 以……为主 (mainly). 以 here is not the 以 of 以前 or 以后.",
       "ex": [
        {
         "s": "这 家 店 一直 以 质量 第一 为 原则 。",
-        "e": "This shop has always taken \"quality first\" as its principle."
+        "e": "This shop has always taken “quality first” as its principle."
        },
        {
         "s": "南方 人 一般 以 米饭 为 主食 。",
@@ -594,7 +594,7 @@
       {
        "w": "林晓雨",
        "s": "刘 老师 ， 我 想 学 评茶 ， 应该 从 哪儿 开始 ？",
-       "e": "Teacher Liu, I'd like to learn to judge tea. Where should I start?"
+       "e": "Teacher Liu, I’d like to learn to judge tea. Where should I start?"
       },
       {
        "w": "刘老师",
@@ -609,7 +609,7 @@
       {
        "w": "刘老师",
        "s": "不行 。 一 级 一 级 地 学 ， 这 是 我们 的 原则 。",
-       "e": "I'm afraid not. One level at a time: that's our principle."
+       "e": "I’m afraid not. One level at a time: that’s our principle."
       },
       {
        "w": "林晓雨",
@@ -624,7 +624,7 @@
       {
        "w": "林晓雨",
        "s": "好 ， 我 先 报 初级 班 吧 。",
-       "e": "All right, I'll sign up for the elementary class first."
+       "e": "All right, I’ll sign up for the elementary class first."
       }
      ],
      "qs": [
@@ -659,7 +659,7 @@
      },
      {
       "s": "“ 供应商 又 涨价 了 ！ ” 陈浩 看 着 统计 表 说 ， “ 预计 下 个 季度 还要 涨 。 ”",
-      "e": "“The supplier has raised the price again!” said Chen Hao, looking at the figures. “It's expected to go up again next quarter.”"
+      "e": "“The supplier has raised the price again!” said Chen Hao, looking at the figures. “It’s expected to go up again next quarter.”"
      },
      {
       "s": "第二 天 ， 他们 赶到 茶叶 展览 的 开幕式 。 中外 企业 来 了 几百 家 ， 看 得 人 头晕 。",
@@ -671,7 +671,7 @@
      },
      {
       "s": "“ 怎么样 ？ ” 陈浩 小声 问 。 晓雨 摇摇头 ： “ 姥姥 的 原则 是 ， 自己 不 爱 喝 的 茶 不 卖 。 ”",
-      "e": "“Well?” Chen Hao whispered. Xiaoyu shook her head. “Grandma's principle is never to sell a tea she doesn't like drinking herself.”"
+      "e": "“Well?” Chen Hao whispered. Xiaoyu shook her head. “Grandma’s principle is never to sell a tea she doesn’t like drinking herself.”"
      },
      {
       "s": "快 关门 时 ， 她 在 角落 里 看见 一 张 小 桌子 。 桌上 有 一 壶 茶 ， 旁边 却 没有 人 。",
@@ -679,15 +679,15 @@
      },
      {
       "s": "她 倒 了 一 小 杯 ， 忽然 愣住 了 。 这 味道 ， 和 小时候 在 姥姥 那儿 喝 的 一模一样 ！",
-      "e": "She poured a small cup, and suddenly froze. It tasted exactly like the tea she used to drink at Grandma's as a child!"
+      "e": "She poured a small cup, and suddenly froze. It tasted exactly like the tea she used to drink at Grandma’s as a child!"
      },
      {
       "s": "“ 这 是 谁 的 茶 ？ ” 她 急忙 问 。 旁边 的 人 说 ： “ 老板 刚 走 ， 今日 就要 飞 回 云南 。 ”",
-      "e": "“Whose tea is this?” she asked urgently. The person at the next stand said, “The owner has just left. She's flying back to Yunnan today.”"
+      "e": "“Whose tea is this?” she asked urgently. The person at the next stand said, “The owner has just left. She’s flying back to Yunnan today.”"
      },
      {
       "s": "桌上 只 留下 一 张 名片 ， 上面 写 着 一 个 茶园 的 地址 。 晓雨 抬起 头 ： “ 陈浩 ， 我们 去 云南 ！ ”",
-      "e": "All that was left on the table was a card with the address of a tea farm. Xiaoyu looked up. “Chen Hao, we're going to Yunnan!”"
+      "e": "All that was left on the table was a card with the address of a tea farm. Xiaoyu looked up. “Chen Hao, we’re going to Yunnan!”"
      }
     ],
     "qs": [
@@ -809,7 +809,7 @@
        "k": "高大",
        "g": "tall and big",
        "s": "街道 两边 种 着 高大 的 树 ， 夏天 走 在 下面 很 凉快 。",
-       "e": "Tall trees line both sides of the street, and it's nice and cool walking under them in summer.",
+       "e": "Tall trees line both sides of the street, and it’s nice and cool walking under them in summer.",
        "x": [
         "幽默",
         "详细"
@@ -818,7 +818,7 @@
      ],
      "grammar": {
       "p": "动词 + 自 (产自 / 来自 / 寄自)",
-      "n": "自 after a verb means \"from\" and marks the origin. It is more formal than 从. Because 自 already means \"from\", do not add 从 as well: say 来自中国, not 从来自中国.",
+      "n": "自 after a verb means “from” and marks the origin. It is more formal than 从. Because 自 already means “from”, do not add 从 as well: say 来自中国, not 从来自中国.",
       "ex": [
        {
         "s": "这 种 茶叶 产 自 云南 的 高山 。",
@@ -864,7 +864,7 @@
       {
        "w": "林晓雨",
        "s": "好 香 ！ 就是 有点儿 浓 。",
-       "e": "It smells wonderful! It's just a little strong."
+       "e": "It smells wonderful! It’s just a little strong."
       },
       {
        "w": "李大叔",
@@ -986,7 +986,7 @@
       "ex": [
        {
         "s": "这次 晚会 由 三 班 负责 。",
-        "e": "Class Three is in charge of this evening's party."
+        "e": "Class Three is in charge of this evening’s party."
        },
        {
         "s": "这 种 机器 由 一 家 德国 公司 制造 。",
@@ -1013,7 +1013,7 @@
       {
        "w": "陈浩",
        "s": "它 有 什么 特别 的 地方 ？",
-       "e": "What's special about it?"
+       "e": "What’s special about it?"
       },
       {
        "w": "厂长",
@@ -1092,7 +1092,7 @@
        "k": "高科技",
        "g": "high technology, high-tech",
        "s": "这些 高科技 产品 用 了 最新 的 技术 ， 价格 当然 不 低 。",
-       "e": "These high-tech products use the latest technology, so of course they aren't cheap.",
+       "e": "These high-tech products use the latest technology, so of course they aren’t cheap.",
        "x": [
         "过期",
         "二手"
@@ -1132,7 +1132,7 @@
        "k": "创新",
        "g": "to innovate; innovation",
        "s": "年轻 的 工程师 喜欢 创新 ， 不 愿意 总是 用 老 办法 。",
-       "e": "The young engineer likes to innovate and doesn't want to keep using the old ways.",
+       "e": "The young engineer likes to innovate and doesn’t want to keep using the old ways.",
        "x": [
         "迟到",
         "重复"
@@ -1141,7 +1141,7 @@
      ],
      "grammar": {
       "p": "一方面……，另一方面……",
-      "n": "\"On the one hand …, on the other hand …\". It lists two sides or two reasons that exist together. They need not contradict each other, and often 也 or 又 appears in the second part.",
+      "n": "“On the one hand …, on the other hand …”. It lists two sides or two reasons that exist together. They need not contradict each other, and often 也 or 又 appears in the second part.",
       "ex": [
        {
         "s": "一方面 ， 公司 要 引进 新 技术 ， 另一方面 ， 也 要 培养 自己 的 人才 。",
@@ -1149,7 +1149,7 @@
        },
        {
         "s": "我 没 买 那 台 电脑 ， 一方面 是 因为 贵 ， 另一方面 是 因为 太 重 。",
-        "e": "I didn't buy that computer, partly because it was expensive and partly because it was too heavy."
+        "e": "I didn’t buy that computer, partly because it was expensive and partly because it was too heavy."
        }
       ]
      },
@@ -1172,7 +1172,7 @@
       {
        "w": "李老师",
        "s": "我们 刚 研制 出 一 种 冷水 也 能 泡 的 茶 。",
-       "e": "We've just developed a tea that can be brewed even in cold water."
+       "e": "We’ve just developed a tea that can be brewed even in cold water."
       },
       {
        "w": "陈浩",
@@ -1231,7 +1231,7 @@
        "k": "建设",
        "g": "to build, to develop (a place, a country)",
        "s": "我们 一起 建设 自己 的 城市 。",
-       "e": "We're building our city together.",
+       "e": "We’re building our city together.",
        "x": [
         "录取",
         "呼吸"
@@ -1253,7 +1253,7 @@
        "k": "发达",
        "g": "developed, flourishing",
        "s": "这 座 城市 交通 发达 ， 坐 地铁 去 哪儿 都 方便 。",
-       "e": "This city has a well-developed transport system, and it's easy to get anywhere by metro.",
+       "e": "This city has a well-developed transport system, and it’s easy to get anywhere by metro.",
        "x": [
         "严格",
         "诚实"
@@ -1322,11 +1322,11 @@
      ],
      "grammar": {
       "p": "缺乏 vs 缺少",
-      "n": "Both mean \"to lack\". 缺乏 goes with abstract things such as 经验, 信心 or 耐心 and never takes a number. 缺少 also works for people or things you can count.",
+      "n": "Both mean “to lack”. 缺乏 goes with abstract things such as 经验, 信心 or 耐心 and never takes a number. 缺少 also works for people or things you can count.",
       "ex": [
        {
         "s": "他 很 聪明 ， 但是 缺乏 耐心 。",
-        "e": "He's clever, but he lacks patience."
+        "e": "He’s clever, but he lacks patience."
        },
        {
         "s": "我们 队 还 缺少 两 名 队员 。",
@@ -1358,12 +1358,12 @@
       {
        "w": "林晓雨",
        "s": "如今 变化 真 大 。",
-       "e": "It's changed so much now."
+       "e": "It’s changed so much now."
       },
       {
        "w": "司机",
        "s": "是 啊 ， 这些 年 大力 开发 旅游 ， 还 建 了 新 学校 。",
-       "e": "Yes, they've been pushing hard to develop tourism these past years, and they built a new school too."
+       "e": "Yes, they’ve been pushing hard to develop tourism these past years, and they built a new school too."
       },
       {
        "w": "林晓雨",
@@ -1373,7 +1373,7 @@
       {
        "w": "司机",
        "s": "初期 缺乏 有 经验 的 老师 ， 现在 好 多 了 。",
-       "e": "In the early days it lacked experienced teachers, but it's much better now."
+       "e": "In the early days it lacked experienced teachers, but it’s much better now."
       }
      ],
      "qs": [
@@ -1408,7 +1408,7 @@
      },
      {
       "s": "山 越来越 高 ， 雾 越来越 浓 。 “ 会 不 会 又 找 错 地方 ？ ” 晓雨 有点儿 担心 。 上 次 来 云南 ， 她 和 马克 就 迷了路 。",
-      "e": "The mountains grew higher and the fog thicker. “What if we've come to the wrong place again?” Xiaoyu worried. On her last trip to Yunnan, she and Mark had got lost."
+      "e": "The mountains grew higher and the fog thicker. “What if we’ve come to the wrong place again?” Xiaoyu worried. On her last trip to Yunnan, she and Mark had got lost."
      },
      {
       "s": "突然 ， 雾 散 了 。 山上 全 是 高大 的 茶树 ， 十几 个 农民 正在 采 茶 。",
@@ -1420,15 +1420,15 @@
      },
      {
       "s": "“ 这里 怎么 没有 智能 机器 ？ ” 陈浩 忍不住 问 ， “ 如今 很多 茶园 都 引进 了 高科技 。 ”",
-      "e": "“Why are there no smart machines here?” Chen Hao couldn't help asking. “Lots of tea farms have brought in high technology these days.”"
+      "e": "“Why are there no smart machines here?” Chen Hao couldn’t help asking. “Lots of tea farms have brought in high technology these days.”"
      },
      {
       "s": "“ 机器 造 得 出 茶饼 ， 造 不 出 这个 味道 。 ” 身后 传来 一 个 女人 的 声音 ， “ 不过 ， 我们 也 请 专家 帮忙 ， 慢慢 创新 。 ”",
-      "e": "“A machine can make a tea cake, but it can't make this taste,” came a woman's voice from behind them. “We do ask experts for help, though. We innovate slowly.”"
+      "e": "“A machine can make a tea cake, but it can’t make this taste,” came a woman’s voice from behind them. “We do ask experts for help, though. We innovate slowly.”"
      },
      {
       "s": "她 四十多 岁 ， 皮肤 晒 得 很 黑 ， 眼睛 很 亮 。 “ 我 是 这里 的 老板 。 你们 从 哪儿 来 ？ ”",
-      "e": "She was in her forties, her skin dark from the sun and her eyes bright. “I'm the owner. Where have you come from?”"
+      "e": "She was in her forties, her skin dark from the sun and her eyes bright. “I’m the owner. Where have you come from?”"
      },
      {
       "s": "“ 北京 ， 清风 茶馆 。 ” 晓雨 回答 。",
@@ -1436,7 +1436,7 @@
      },
      {
       "s": "女人 手 里 的 茶杯 一下子 掉 在 了 地上 。",
-      "e": "The teacup in the woman's hand fell straight to the floor."
+      "e": "The teacup in the woman’s hand fell straight to the floor."
      }
     ],
     "qs": [
@@ -1554,7 +1554,7 @@
        "k": "建立",
        "g": "to establish, to build up (relations, a system)",
        "s": "他们 建立 了 很 好 的 关系 。",
-       "e": "They've built a good relationship.",
+       "e": "They’ve built a good relationship.",
        "x": [
         "安装",
         "打印"
@@ -1565,7 +1565,7 @@
      ],
      "grammar": {
       "p": "由……组成 / 构成",
-      "n": "\"To be made up of …\". The whole comes first, then 由 + the parts, then the verb. 组成 is common for groups of people or parts; 构成 sounds more formal and also suits abstract things.",
+      "n": "“To be made up of …”. The whole comes first, then 由 + the parts, then the verb. 组成 is common for groups of people or parts; 构成 sounds more formal and also suits abstract things.",
       "ex": [
        {
         "s": "我们 的 小组 由 设计师 和 工程师 组成 。",
@@ -1591,7 +1591,7 @@
       {
        "w": "林晓雨",
        "s": "我 、 陈浩 和 您 ， 结构 很 简单 。",
-       "e": "Me, Chen Hao and you. It's a very simple structure."
+       "e": "Me, Chen Hao and you. It’s a very simple structure."
       },
       {
        "w": "王大爷",
@@ -1611,7 +1611,7 @@
       {
        "w": "王大爷",
        "s": "电脑 我 不 懂 ， 我 来 组织 邻居 们 试喝 ！",
-       "e": "I don't understand computers. I'll organize the neighbors for a tasting!"
+       "e": "I don’t understand computers. I’ll organize the neighbors for a tasting!"
       }
      ],
      "qs": [
@@ -1673,7 +1673,7 @@
        "k": "形式",
        "g": "form, format",
        "s": "这次 考试 采用 网上 答题 的 形式 ， 学生 不用 来 学校 。",
-       "e": "This exam takes the form of an online test, so students don't need to come to school.",
+       "e": "This exam takes the form of an online test, so students don’t need to come to school.",
        "x": [
         "形状",
         "性格"
@@ -1683,7 +1683,7 @@
        "k": "智慧",
        "g": "wisdom",
        "s": "老人 的 话 虽然 简单 ， 却 充满 了 生活 的 智慧 。",
-       "e": "The old man's words were simple but full of wisdom about life.",
+       "e": "The old man’s words were simple but full of wisdom about life.",
        "x": [
         "速度",
         "顺序"
@@ -1693,7 +1693,7 @@
        "k": "统一",
        "g": "unified, uniform, in agreement; to unify",
        "s": "大家 的 意见 还 不 统一 ， 会议 只好 明天 继续 开 。",
-       "e": "People still don't agree, so the meeting will have to continue tomorrow.",
+       "e": "People still don’t agree, so the meeting will have to continue tomorrow.",
        "x": [
         "新鲜",
         "热闹"
@@ -1714,7 +1714,7 @@
      ],
      "grammar": {
       "p": "把 A 和 B 结合起来",
-      "n": "\"To combine A and B\". Here 起来 shows separate things being brought together, as in 集中起来 and 加起来. Do not forget 起来 when the 把 sentence ends with 结合.",
+      "n": "“To combine A and B”. Here 起来 shows separate things being brought together, as in 集中起来 and 加起来. Do not forget 起来 when the 把 sentence ends with 结合.",
       "ex": [
        {
         "s": "她 把 传统 图案 和 现代 设计 结合 起来 ， 做 出 了 新 包装 。",
@@ -1722,7 +1722,7 @@
        },
        {
         "s": "我们 应该 把 大家 的 力量 集中 起来 。",
-        "e": "We should bring everyone's strengths together."
+        "e": "We should bring everyone’s strengths together."
        }
       ]
      },
@@ -1755,12 +1755,12 @@
       {
        "w": "林晓雨",
        "s": "对 ， 都 用 绿色 。 姥姥 说 ， 简单 就 是 智慧 。",
-       "e": "Yes, they'll all be green. Grandma says simplicity is wisdom."
+       "e": "Yes, they’ll all be green. Grandma says simplicity is wisdom."
       },
       {
        "w": "陈浩",
        "s": "那 今晚 集中 精力 ， 把 它 画 完 ！",
-       "e": "Then let's concentrate tonight and finish drawing it!"
+       "e": "Then let’s concentrate tonight and finish drawing it!"
       }
      ],
      "qs": [
@@ -1792,7 +1792,7 @@
        "k": "中期",
        "g": "middle period, mid-",
        "s": "二十 世纪 中期 ， 这个 国家 的 经济 开始 快速 发展 。",
-       "e": "In the mid-twentieth century, the country's economy began to develop rapidly.",
+       "e": "In the mid-twentieth century, the country’s economy began to develop rapidly.",
        "x": [
         "周末",
         "旁边"
@@ -1802,7 +1802,7 @@
        "k": "开展",
        "g": "to launch, to carry out (an activity, work)",
        "s": "学校 开展 了 “ 每天 读书 一 小时 ” 的 活动 。",
-       "e": "The school launched a \"read for an hour a day\" activity.",
+       "e": "The school launched a “read for an hour a day” activity.",
        "x": [
         "打扫",
         "违反"
@@ -1863,7 +1863,7 @@
      ],
      "grammar": {
       "p": "……，从而……",
-      "n": "\"Thereby, thus\". It introduces the result of the action just mentioned. It is formal, starts the second clause, and normally shares the subject of the first clause, so do not put a new subject after it.",
+      "n": "“Thereby, thus”. It introduces the result of the action just mentioned. It is formal, starts the second clause, and normally shares the subject of the first clause, so do not put a new subject after it.",
       "ex": [
        {
         "s": "工厂 引进 了 新 机器 ， 从而 提高 了 生产 速度 。",
@@ -1879,7 +1879,7 @@
       {
        "w": "记者",
        "s": "村长 ， 你们 村 的 茶叶 产业 是 怎么 开始 的 ？",
-       "e": "How did your village's tea industry begin?"
+       "e": "How did your village’s tea industry begin?"
       },
       {
        "w": "村长",
@@ -1946,7 +1946,7 @@
        "k": "结",
        "g": "to form (ice, fruit); to settle (a bill)",
        "s": "天气 太 冷 ， 水 上面 结 了 一 层 厚厚 的 冰 。",
-       "e": "It's so cold that a thick layer of ice has formed on the water.",
+       "e": "It’s so cold that a thick layer of ice has formed on the water.",
        "x": [
         "寄",
         "借"
@@ -1978,7 +1978,7 @@
        "k": "开放",
        "g": "to open to the public; open",
        "s": "这个 市场 还 没有 对外 开放 。",
-       "e": "This market isn't open to the public yet.",
+       "e": "This market isn’t open to the public yet.",
        "x": [
         "毕业",
         "降落"
@@ -2016,7 +2016,7 @@
         "多"
        ],
        "s2": "今天 的 比赛 ， 乙 队 赢 了 。",
-       "e2": "Team B won today's match."
+       "e2": "Team B won today’s match."
       },
       {
        "k": "方",
@@ -2031,7 +2031,7 @@
      ],
      "grammar": {
       "p": "到……为止",
-      "n": "\"Up to, until\". It marks the end point of a period or an amount. 到目前为止 (so far) is a very common set phrase. In notices, 到……止 is a shorter formal version.",
+      "n": "“Up to, until”. It marks the end point of a period or an amount. 到目前为止 (so far) is a very common set phrase. In notices, 到……止 is a shorter formal version.",
       "ex": [
        {
         "s": "到 目前 为止 ， 已经 有 两百 人 报名 。",
@@ -2039,7 +2039,7 @@
        },
        {
         "s": "今天 的 课 就 到 这里 为止 。",
-        "e": "That's all for today's lesson."
+        "e": "That’s all for today’s lesson."
        }
       ]
      },
@@ -2052,7 +2052,7 @@
       {
        "w": "律师",
        "s": "你们 付 钱 ， 是 甲 方 。 茶园 是 乙 方 。",
-       "e": "You are paying, so you're Party A. The tea farm is Party B."
+       "e": "You are paying, so you’re Party A. The tea farm is Party B."
       },
       {
        "w": "林晓雨",
@@ -2112,7 +2112,7 @@
      },
      {
       "s": "姓 周 ？ 晓雨 心里 一 跳 ， 但 没有 马上 问 。 她 拿出 自己 设计 的 茶盒 ： “ 我们 想 和 您 建立 长期 合作 。 ”",
-      "e": "Zhou? Xiaoyu's heart skipped a beat, but she didn't ask straight away. She took out the tea box she had designed. “We'd like to build a long-term partnership with you.”"
+      "e": "Zhou? Xiaoyu’s heart skipped a beat, but she didn’t ask straight away. She took out the tea box she had designed. “We’d like to build a long-term partnership with you.”"
      },
      {
       "s": "“ 大 公司 也 来 找过 我 。 ” 周岚 说 ， “ 他们 要求 统一 味道 ， 只 把 茶 当成 赚钱 的 手段 。 我 没 同意 。 ”",
@@ -2120,7 +2120,7 @@
      },
      {
       "s": "“ 我们 不 一样 。 ” 晓雨 说 ， “ 您 的 茶 里 有 老人 的 智慧 。 我们 想 把 它 和 茶馆 的 故事 结合 起来 。 ”",
-      "e": "“We're different,” said Xiaoyu. “There is the wisdom of older generations in your tea. We want to combine it with the teahouse's story.”"
+      "e": "“We’re different,” said Xiaoyu. “There is the wisdom of older generations in your tea. We want to combine it with the teahouse’s story.”"
      },
      {
       "s": "周岚 看 了 她 很 久 ， 终于 拿起 笔 ， 在 合同 的 “ 乙 方 ” 后面 写下 了 名字 。 “ 先 签 两 年 ， 每 个 月 结 一 次 钱 。 ”",
@@ -2132,15 +2132,15 @@
      },
      {
       "s": "屋子 里 安静 极 了 。 “ 他 是 我 父亲 。 ” 周岚 说 ， “ 四十 年 了 ， 他 至今 不 愿意 提 那 家 茶馆 。 ”",
-      "e": "The room went completely silent. “He's my father,” said Zhou Lan. “It's been forty years, and to this day he won't talk about that teahouse.”"
+      "e": "The room went completely silent. “He’s my father,” said Zhou Lan. “It’s been forty years, and to this day he won’t talk about that teahouse.”"
      },
      {
       "s": "“ 我 能 见见 他 吗 ？ ” “ 他 还 没 准备 好 。 ” 周岚 摇摇头 ， “ 给 他 一点儿 时间 吧 。 ”",
-      "e": "“Could I meet him?” “He isn't ready yet.” Zhou Lan shook her head. “Give him a little time.”"
+      "e": "“Could I meet him?” “He isn’t ready yet.” Zhou Lan shook her head. “Give him a little time.”"
      },
      {
       "s": "走 的 时候 ， 她 送 他们 到 路口 ： “ 茶园 的 门 ， 一直 对 你们 开放 。 ”",
-      "e": "When they left, she walked them to the end of the road. “The farm's gate is always open to you.”"
+      "e": "When they left, she walked them to the end of the road. “The farm’s gate is always open to you.”"
      }
     ],
     "qs": [

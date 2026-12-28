@@ -25,3 +25,10 @@ test('either spelling finds the word in the dictionary', async () => {
     const x = (await D.search(a, { limit: 12, kind: "en" })).hits.map(h => h.w), y = (await D.search(b, { limit: 12, kind: "en" })).hits.map(h => h.w); assert.ok(y.length, b); assert.deepEqual(x, y, a);
   }
 });
+
+test('apostrophes and quotation marks are real ones in every text of the course (tools/quotes.py)', () => {
+  for (const d of ['data', 'data/lib', 'content']) for (const f of fs.readdirSync(new URL(`../${d}/`, import.meta.url))) {
+    if (!f.endsWith('.json') || /^(voice|strokes|files|hsk)/.test(f)) continue;
+    const t = fs.readFileSync(new URL(`../${d}/${f}`, import.meta.url), 'utf8'), m = t.match(/[^"]{0,20}\b(?:n't|[a-z]+'(?:s|re|ll|ve|d|m))\b[^"]{0,20}/); assert.equal(m, null, `${d}/${f}: ${m?.[0]}`);
+  }
+});

@@ -23,7 +23,7 @@
        "k": "行程",
        "g": "itinerary, travel schedule",
        "s": "五 天 的 行程 安排 得 很 满 ， 没有 休息 时间 。",
-       "e": "The five-day itinerary is packed; there's no time to rest.",
+       "e": "The five-day itinerary is packed; there’s no time to rest.",
        "x": [
         "温度",
         "味道"
@@ -75,13 +75,13 @@
        "k": "欧洲",
        "g": "Europe",
        "s": "他们 打算 去 欧洲 旅行 ， 第一 站 是 法国 。",
-       "e": "They're planning a trip to Europe; the first stop is France.",
+       "e": "They’re planning a trip to Europe; the first stop is France.",
        "x": [
         "非洲",
         "亚洲"
        ],
        "s2": "我 希望 我 能 住 在 欧洲 。",
-       "e2": "I'd like to live in Europe."
+       "e2": "I’d like to live in Europe."
       },
       {
        "k": "非洲",
@@ -106,7 +106,7 @@
      ],
      "grammar": {
       "p": "往返于 A 和 B 之间",
-      "n": "\"To travel back and forth between A and B\". 于 is a formal \"at / between\" placed after the verb. In speech you can also say 在 A 和 B 之间往返. 往返 already means \"there and back\", so 往返票 is a return ticket.",
+      "n": "“To travel back and forth between A and B”. 于 is a formal “at / between” placed after the verb. In speech you can also say 在 A 和 B 之间往返. 往返 already means “there and back”, so 往返票 is a return ticket.",
       "ex": [
        {
         "s": "这 趟 高铁 往返 于 北京 和 天津 之间 。",
@@ -122,7 +122,7 @@
       {
        "w": "丈夫",
        "s": "今年 假期 我们 去 海外 玩 吧 ！",
-       "e": "Let's go abroad for our holiday this year!"
+       "e": "Let’s go abroad for our holiday this year!"
       },
       {
        "w": "妻子",
@@ -152,7 +152,7 @@
       {
        "w": "丈夫",
        "s": "正好 十 天 ， 路线 我 都 看 好 了 。",
-       "e": "Exactly ten days. I've already looked over the route."
+       "e": "Exactly ten days. I’ve already looked over the route."
       }
      ],
      "qs": [
@@ -226,7 +226,7 @@
        "k": "铁路",
        "g": "railway",
        "s": "这 条 铁路 修 好 以后 ， 坐 火车 进 山 就 方便 了 。",
-       "e": "Once this railway is built, it'll be easy to get into the mountains by train.",
+       "e": "Once this railway is built, it’ll be easy to get into the mountains by train.",
        "x": [
         "裤子",
         "新闻"
@@ -246,7 +246,7 @@
        "k": "挤",
        "g": "crowded; to squeeze",
        "s": "早上 的 地铁 太 挤 了 ， 我 连 手机 都 拿 不 出来 。",
-       "e": "The morning metro is so crowded I can't even get my phone out.",
+       "e": "The morning metro is so crowded I can’t even get my phone out.",
        "x": [
         "空",
         "香"
@@ -256,7 +256,7 @@
        "k": "一路顺风",
        "g": "have a good trip, bon voyage",
        "s": "听说 你 明天 就 要 去 上海 了 ， 祝 你 一路顺风 ！",
-       "e": "I hear you're leaving for Shanghai tomorrow. Have a good trip!",
+       "e": "I hear you’re leaving for Shanghai tomorrow. Have a good trip!",
        "x": [
         "新年快乐",
         "生日快乐"
@@ -275,15 +275,15 @@
      ],
      "grammar": {
       "p": "眼看（就）要……了",
-      "n": "\"Any moment now, about to ...\". 眼看 adds urgency: the speaker can see it is about to happen, often with worry. The subject can go before or after 眼看, and the sentence normally ends with 了.",
+      "n": "“Any moment now, about to ...”. 眼看 adds urgency: the speaker can see it is about to happen, often with worry. The subject can go before or after 眼看, and the sentence normally ends with 了.",
       "ex": [
        {
         "s": "眼看 火车 就 要 开 了 ， 他 还 没 来 。",
-        "e": "The train is just about to leave and he still isn't here."
+        "e": "The train is just about to leave and he still isn’t here."
        },
        {
         "s": "眼看 要 下雨 了 ， 我们 快 走 吧 。",
-        "e": "It's about to rain any moment. Let's hurry."
+        "e": "It’s about to rain any moment. Let’s hurry."
        }
       ]
      },
@@ -301,17 +301,17 @@
       {
        "w": "女儿",
        "s": "六 号 ， 是 靠 窗 的 位置 。",
-       "e": "Number six. It's a window seat."
+       "e": "Number six. It’s a window seat."
       },
       {
        "w": "妈妈",
        "s": "站台 上 人 多 ， 太 挤 了 ， 拿 好 行李 。",
-       "e": "There are lots of people on the platform. It's so crowded. Hold on to your luggage."
+       "e": "There are lots of people on the platform. It’s so crowded. Hold on to your luggage."
       },
       {
        "w": "女儿",
        "s": "知道 了 。 晚上 九 点 到达 ， 我 给 您 打 电话 。",
-       "e": "I know. I arrive at nine tonight. I'll call you."
+       "e": "I know. I arrive at nine tonight. I’ll call you."
       },
       {
        "w": "妈妈",
@@ -360,7 +360,7 @@
        "k": "飞行员",
        "g": "pilot",
        "s": "他 从小 就 想 当 飞行员 ， 自己 开 飞机 。",
-       "e": "Ever since he was little he's wanted to be a pilot and fly planes himself.",
+       "e": "Ever since he was little he’s wanted to be a pilot and fly planes himself.",
        "x": [
         "律师",
         "厨师"
@@ -370,7 +370,7 @@
        "k": "时差",
        "g": "time difference; jet lag",
        "s": "美国 和 中国 有 十 几 个 小时 的 时差 ， 打 电话 不 方便 。",
-       "e": "America and China are more than ten hours apart, so phoning isn't easy.",
+       "e": "America and China are more than ten hours apart, so phoning isn’t easy.",
        "x": [
         "护照",
         "体重"
@@ -422,7 +422,7 @@
        "k": "停留",
        "g": "to stop over, to stay for a time",
        "s": "我们 只 在 上海 停留 一 天 ， 第二 天 就 飞 欧洲 。",
-       "e": "We're only stopping in Shanghai for a day; the next day we fly to Europe.",
+       "e": "We’re only stopping in Shanghai for a day; the next day we fly to Europe.",
        "x": [
         "毕业",
         "出生"
@@ -434,7 +434,7 @@
        "k": "里头",
        "g": "inside (colloquial)",
        "s": "箱子 里头 装 的 都 是 书 ， 特别 重 。",
-       "e": "The suitcase is full of books; it's really heavy.",
+       "e": "The suitcase is full of books; it’s really heavy.",
        "x": [
         "对面",
         "附近"
@@ -443,7 +443,7 @@
      ],
      "grammar": {
       "p": "将近 / 大约 + 数量",
-      "n": "将近 means the number is almost reached but not passed: 将近两个小时 is a bit less than two hours. 大约 means \"about\", so the real number may be higher or lower. Neither is used together with 左右.",
+      "n": "将近 means the number is almost reached but not passed: 将近两个小时 is a bit less than two hours. 大约 means “about”, so the real number may be higher or lower. Neither is used together with 左右.",
       "ex": [
        {
         "s": "飞机 晚点 了 将近 三 个 小时 。",
@@ -451,7 +451,7 @@
        },
        {
         "s": "从 这儿 到 机场 大约 四十 公里 。",
-        "e": "It's about forty kilometers from here to the airport."
+        "e": "It’s about forty kilometers from here to the airport."
        }
       ]
      },
@@ -464,17 +464,17 @@
       {
        "w": "妈妈",
        "s": "是 啊 ， 你 看 ， 我们 都 在 云 上面 了 。",
-       "e": "Yes. Look, we're above the clouds now."
+       "e": "Yes. Look, we’re above the clouds now."
       },
       {
        "w": "小男孩儿",
        "s": "我 长大 要 当 飞行员 ！ 我们 要 飞 多久 ？",
-       "e": "I'm going to be a pilot when I grow up! How long will we be flying?"
+       "e": "I’m going to be a pilot when I grow up! How long will we be flying?"
       },
       {
        "w": "妈妈",
        "s": "将近 十 个 小时 ， 中间 还 要 在 迪拜 停留 一下 。",
-       "e": "Nearly ten hours, and we'll stop over in Dubai on the way."
+       "e": "Nearly ten hours, and we’ll stop over in Dubai on the way."
       },
       {
        "w": "小男孩儿",
@@ -484,7 +484,7 @@
       {
        "w": "妈妈",
        "s": "有 时差 ， 那儿 还是 下午 呢 。",
-       "e": "There's a time difference. It'll still be afternoon there."
+       "e": "There’s a time difference. It’ll still be afternoon there."
       },
       {
        "w": "小男孩儿",
@@ -521,7 +521,7 @@
        "k": "报到",
        "g": "to report for duty, to register on arrival",
        "s": "新生 九 月 一 号 去 学校 报到 ， 别 忘了 带 通知书 。",
-       "e": "New students report to the school on September 1st; don't forget your admission letter.",
+       "e": "New students report to the school on September 1st; don’t forget your admission letter.",
        "x": [
         "退休",
         "离婚"
@@ -549,7 +549,7 @@
       },
       {
        "k": "签名",
-       "g": "to sign one's name; signature",
+       "g": "to sign one’s name; signature",
        "s": "请 在 表格 的 最 下面 签名 。",
        "e": "Please sign at the very bottom of the form.",
        "x": [
@@ -677,35 +677,35 @@
     "p": [
      {
       "s": "“ 你 真 的 要 去 云南 ？ 四十 年 前 的 地址 ， 他 还 会 在 那儿 吗 ？ ” 陈浩 问 。",
-      "e": "\"Are you really going to Yunnan? It's a forty-year-old address. Will he still be there?\" asked Chen Hao."
+      "e": "“Are you really going to Yunnan? It’s a forty-year-old address. Will he still be there?” asked Chen Hao."
      },
      {
       "s": "“ 不 去 怎么 知道 ？ ” 晓雨 没有 找 旅行社 ， 自己 查 好 了 路线 。 马克 正好 放假 ， 要 陪 她 一起 前往 。",
-      "e": "\"How will I know if I don't go?\" Xiaoyu didn't use a travel agency; she worked out the route herself. Mark was on vacation and wanted to go with her."
+      "e": "“How will I know if I don’t go?” Xiaoyu didn’t use a travel agency; she worked out the route herself. Mark was on vacation and wanted to go with her."
      },
      {
       "s": "出发 那天 ， 王大爷 来 到 站台 ， 递 给 他们 一 大 包 吃 的 。 “ 姥姥 有 我 照顾 ， 你们 放心 。 一路顺风 ！ ”",
-      "e": "On the day they left, Uncle Wang came to the platform and handed them a big bag of food. \"I'll look after your grandma, so don't worry. Have a good trip!\""
+      "e": "On the day they left, Uncle Wang came to the platform and handed them a big bag of food. “I’ll look after your grandma, so don’t worry. Have a good trip!”"
      },
      {
       "s": "列车 里头 人 很 多 ， 特别 挤 。 马克 高兴 地 说 ： “ 这 是 我 第一 次 在 中国 坐 长途 火车 ！ ”",
-      "e": "The train was full of people and very crowded. Mark said happily, \"This is my first long-distance train in China!\""
+      "e": "The train was full of people and very crowded. Mark said happily, “This is my first long-distance train in China!”"
      },
      {
       "s": "半夜 ， 车厢 里 很 安静 。 晓雨 睡 不 着 ， 又 拿 出 了 那 封 信 。",
-      "e": "In the middle of the night the carriage was quiet. Xiaoyu couldn't sleep and took the letter out again."
+      "e": "In the middle of the night the carriage was quiet. Xiaoyu couldn’t sleep and took the letter out again."
      },
      {
       "s": "“ 要是 找 不 到 他 呢 ？ ” 她 小声 问 。",
-      "e": "\"What if we can't find him?\" she asked in a low voice."
+      "e": "“What if we can’t find him?” she asked in a low voice."
      },
      {
       "s": "“ 那 我们 至少 努力 过 。 ” 马克 说 。",
-      "e": "\"Then at least we'll have tried,\" said Mark."
+      "e": "“Then at least we’ll have tried,” said Mark."
      },
      {
       "s": "突然 ， 火车 停 了 。 乘务员 说 ： “ 前面 雨 太 大 ， 铁路 出 了 点儿 问题 ， 要 停留 将近 三 个 小时 。 ”",
-      "e": "Suddenly the train stopped. The attendant said, \"The rain ahead is too heavy and there's a problem on the railway. We'll be stopped for nearly three hours.\""
+      "e": "Suddenly the train stopped. The attendant said, “The rain ahead is too heavy and there’s a problem on the railway. We’ll be stopped for nearly three hours.”"
      },
      {
       "s": "天 快 亮 的 时候 ， 列车 终于 又 开 了 。 太阳 慢慢 升 起来 ， 窗外 已经 是 绿色 的 大山 。",
@@ -763,9 +763,9 @@
       },
       {
        "k": "驾照",
-       "g": "driver's license",
+       "g": "driver’s license",
        "s": "我 刚 拿到 驾照 ， 还 不 敢 上 高速 公路 。",
-       "e": "I've only just got my driver's license and don't dare go on the highway yet.",
+       "e": "I’ve only just got my driver’s license and don’t dare go on the highway yet.",
        "x": [
         "菜单",
         "门票"
@@ -787,7 +787,7 @@
        "k": "车库",
        "g": "garage",
        "s": "晚上 要 下 大雪 ， 你 把 车 停 进 车库 吧 。",
-       "e": "It's going to snow heavily tonight. Put the car in the garage.",
+       "e": "It’s going to snow heavily tonight. Put the car in the garage.",
        "x": [
         "厨房",
         "电梯"
@@ -827,7 +827,7 @@
        "k": "车祸",
        "g": "traffic accident",
        "s": "前面 出 了 车祸 ， 有 两 个 人 受伤 了 。",
-       "e": "There's been a car accident ahead; two people are injured.",
+       "e": "There’s been a car accident ahead; two people are injured.",
        "x": [
         "主意",
         "成绩"
@@ -836,15 +836,15 @@
      ],
      "grammar": {
       "p": "非……不可",
-      "n": "\"Must, absolutely have to; be bound to\". Put a verb phrase between 非 and 不可. It expresses strong necessity, a stubborn wish, or an outcome that seems certain. Do not add 必须 as well.",
+      "n": "“Must, absolutely have to; be bound to”. Put a verb phrase between 非 and 不可. It expresses strong necessity, a stubborn wish, or an outcome that seems certain. Do not add 必须 as well.",
       "ex": [
        {
         "s": "这么 晚 了 ， 你 非 去 不可 吗 ？",
-        "e": "It's so late. Do you really have to go?"
+        "e": "It’s so late. Do you really have to go?"
        },
        {
         "s": "开 得 这么 快 ， 非 出 事 不可 。",
-        "e": "Driving this fast, there's bound to be an accident."
+        "e": "Driving this fast, there’s bound to be an accident."
        }
       ]
      },
@@ -857,7 +857,7 @@
       {
        "w": "哥哥",
        "s": "放心 ， 我 有 十 年 驾照 了 ， 不 会 超速 。",
-       "e": "Relax. I've had my license for ten years. I won't speed."
+       "e": "Relax. I’ve had my license for ten years. I won’t speed."
       },
       {
        "w": "妹妹",
@@ -867,7 +867,7 @@
       {
        "w": "哥哥",
        "s": "真 的 ？ 好 ， 那 我 慢慢 开 。",
-       "e": "Really? OK, I'll drive slowly then."
+       "e": "Really? OK, I’ll drive slowly then."
       },
       {
        "w": "妹妹",
@@ -882,7 +882,7 @@
       {
        "w": "妹妹",
        "s": "两 公里 外 有 一 个 。 下 次 我 来 驾驶 ！",
-       "e": "There's one two kilometers away. Next time I'm driving!"
+       "e": "There’s one two kilometers away. Next time I’m driving!"
       }
      ],
      "qs": [
@@ -930,7 +930,7 @@
         "顾客"
        ],
        "s2": "这 条 路 不 让 车辆 进入 。",
-       "e2": "Vehicles aren't allowed on this road."
+       "e2": "Vehicles aren’t allowed on this road."
       },
       {
        "k": "行人",
@@ -978,7 +978,7 @@
        "k": "陆续",
        "g": "one after another, in succession",
        "s": "客人 们 从 六 点 开始 陆续 到 了 。",
-       "e": "The guests arrived one after another from six o'clock.",
+       "e": "The guests arrived one after another from six o’clock.",
        "x": [
         "从来",
         "稍微"
@@ -997,7 +997,7 @@
      ],
      "grammar": {
       "p": "陆续 vs 纷纷",
-      "n": "陆续 means \"one after another\" over a period of time, with gaps. 纷纷 means many people act at about the same time, usually as a reaction, and it needs a plural subject. 陆续 can also be used for one person doing things in turn; 纷纷 cannot.",
+      "n": "陆续 means “one after another” over a period of time, with gaps. 纷纷 means many people act at about the same time, usually as a reaction, and it needs a plural subject. 陆续 can also be used for one person doing things in turn; 纷纷 cannot.",
       "ex": [
        {
         "s": "下班 以后 ， 同事 们 陆续 离开 了 办公室 。",
@@ -1028,7 +1028,7 @@
       {
        "w": "司机",
        "s": "听说 五 点 以后 才 能 通行 。",
-       "e": "I hear the road won't open until after five."
+       "e": "I hear the road won’t open until after five."
       },
       {
        "w": "乘客",
@@ -1038,12 +1038,12 @@
       {
        "w": "司机",
        "s": "可以 从 老 城区 走 ， 不过 要 多 花 十 块 钱 。",
-       "e": "We can go through the old town, but it'll cost ten yuan more."
+       "e": "We can go through the old town, but it’ll cost ten yuan more."
       },
       {
        "w": "乘客",
        "s": "没关系 ， 快 走 吧 ！",
-       "e": "That's fine. Let's go, quick!"
+       "e": "That’s fine. Let’s go, quick!"
       }
      ],
      "qs": [
@@ -1073,7 +1073,7 @@
      "words": [
       {
        "k": "迷路",
-       "g": "to lose one's way, to get lost",
+       "g": "to lose one’s way, to get lost",
        "s": "我 迷路 的 时候 ， 我 就 在 河边 。",
        "e": "When I got lost, I was right by the river.",
        "x": [
@@ -1097,7 +1097,7 @@
        "k": "朝",
        "g": "toward, facing",
        "s": "你 朝 北 走 五 分钟 ， 就 能 看见 地铁站 。",
-       "e": "Walk north for five minutes and you'll see the metro station.",
+       "e": "Walk north for five minutes and you’ll see the metro station.",
        "x": [
         "比",
         "被"
@@ -1107,7 +1107,7 @@
        "k": "沿",
        "g": "along",
        "s": "沿 这 条 路 一直 走 就 到 了 。",
-       "e": "Go straight along this road and you're there.",
+       "e": "Go straight along this road and you’re there.",
        "x": [
         "比",
         "被"
@@ -1166,7 +1166,7 @@
      ],
      "grammar": {
       "p": "朝 / 向 / 往 + 方向",
-      "n": "All three can mean \"toward\" before a verb of movement. With people and body actions, use 朝 or 向 (朝我笑, 向他点头), not 往. With abstract verbs such as 学习, 道歉, 介绍, only 向 works. After a verb, use 向 or 往 (飞往, 走向), not 朝.",
+      "n": "All three can mean “toward” before a verb of movement. With people and body actions, use 朝 or 向 (朝我笑, 向他点头), not 往. With abstract verbs such as 学习, 道歉, 介绍, only 向 works. After a verb, use 向 or 往 (飞往, 走向), not 朝.",
       "ex": [
        {
         "s": "她 朝 我 笑 了 笑 ， 然后 走 了 。",
@@ -1174,7 +1174,7 @@
        },
        {
         "s": "我 想 向 您 学习 做 菜 。",
-        "e": "I'd like to learn cooking from you."
+        "e": "I’d like to learn cooking from you."
        }
       ]
      },
@@ -1182,12 +1182,12 @@
       {
        "w": "游客",
        "s": "你好 ， 我 迷路 了 ， 请问 火车站 怎么 走 ？",
-       "e": "Hello, I'm lost. How do I get to the train station?"
+       "e": "Hello, I’m lost. How do I get to the train station?"
       },
       {
        "w": "路人",
        "s": "你 走 反 了 ， 应该 朝 南 走 。",
-       "e": "You're going the wrong way. You should head south."
+       "e": "You’re going the wrong way. You should head south."
       },
       {
        "w": "游客",
@@ -1202,17 +1202,17 @@
       {
        "w": "游客",
        "s": "过 了 桥 就 到 了 吗 ？",
-       "e": "And it's right there after the bridge?"
+       "e": "And it’s right there after the bridge?"
       },
       {
        "w": "路人",
        "s": "再 隔 一 条 街 就 是 ， 走 十五 分钟 吧 。",
-       "e": "It's one street further on. About fifteen minutes' walk."
+       "e": "It’s one street further on. About fifteen minutes’ walk."
       },
       {
        "w": "游客",
        "s": "太 谢谢 了 ！ 我 四处 找 了 半天 呢 。",
-       "e": "Thank you so much! I've been looking everywhere for ages."
+       "e": "Thank you so much! I’ve been looking everywhere for ages."
       }
      ],
      "qs": [
@@ -1266,7 +1266,7 @@
        "k": "本地",
        "g": "this locality, local (here)",
        "s": "他 是 本地 人 ， 这儿 的 每 条 小路 他 都 认识 。",
-       "e": "He's a local; he knows every little lane here.",
+       "e": "He’s a local; he knows every little lane here.",
        "x": [
         "外地",
         "周末"
@@ -1326,7 +1326,7 @@
        "k": "度",
        "g": "degree (temperature, angle etc.)",
        "s": "今天 最高 气温 三十五 度 ， 出门 要 多 喝 水 。",
-       "e": "Today's high is thirty-five degrees; drink plenty of water when you go out.",
+       "e": "Today’s high is thirty-five degrees; drink plenty of water when you go out.",
        "x": [
         "米",
         "斤"
@@ -1351,7 +1351,7 @@
       {
        "w": "小吴",
        "s": "你 是 本地 人 吗 ？ 我 想 找 个 地方 住 。",
-       "e": "Are you from here? I'm looking for somewhere to stay."
+       "e": "Are you from here? I’m looking for somewhere to stay."
       },
       {
        "w": "老板",
@@ -1361,12 +1361,12 @@
       {
        "w": "小吴",
        "s": "最好 在 市 中心 ， 出门 方便 。",
-       "e": "Preferably the city center, so it's easy to get around."
+       "e": "Preferably the city center, so it’s easy to get around."
       },
       {
        "w": "老板",
        "s": "那 你 看看 前面 那 座 大厦 ， 里面 有 家 酒店 。",
-       "e": "Then take a look at that tower ahead. There's a hotel in it."
+       "e": "Then take a look at that tower ahead. There’s a hotel in it."
       },
       {
        "w": "小吴",
@@ -1417,11 +1417,11 @@
     "p": [
      {
       "s": "小城 位于 大山 之中 ， 四周 都 是 茶园 。 信 上 写 的 是 “ 清水街 12 号 ” ， 可是 手机 地图 上 根本 没有 这 条 街 。",
-      "e": "The little town lay among high mountains, with tea fields on all sides. The letter said \"12 Qingshui Street\", but there was no such street on the phone map."
+      "e": "The little town lay among high mountains, with tea fields on all sides. The letter said “12 Qingshui Street”, but there was no such street on the phone map."
      },
      {
       "s": "“ 应该 朝 东 走 。 ” 马克 看 着 手机 说 。",
-      "e": "\"We should go east,\" said Mark, looking at his phone."
+      "e": "“We should go east,” said Mark, looking at his phone."
      },
      {
       "s": "他们 沿 着 小河 走 了 一 个 小时 ， 房子 越来越 少 ， 连 行人 都 看 不 见 了 。",
@@ -1429,23 +1429,23 @@
      },
      {
       "s": "“ 马克 ， 我们 是不是 迷路 了 ？ ”",
-      "e": "\"Mark, are we lost?\""
+      "e": "“Mark, are we lost?”"
      },
      {
       "s": "“ 没有 ， 只是 多 绕 了 一点儿 。 ” 刚 说完 ， 他 的 手机 就 没 电 了 。",
-      "e": "\"No, we've just taken a bit of a detour.\" He had barely finished when his phone died."
+      "e": "“No, we’ve just taken a bit of a detour.” He had barely finished when his phone died."
      },
      {
       "s": "天 黑 了 ， 气温 降 到 了 五 度 。 晓雨 又 冷 又 急 ： “ 早 知道 就 问 路人 了 ！ ” 马克 低 着 头 说 ： “ 对不起 ， 都 是 我 的 错 。 ”",
-      "e": "It got dark and the temperature dropped to five degrees. Xiaoyu was cold and anxious. \"If I'd known, we'd have asked a passer-by!\" Mark hung his head. \"I'm sorry, it's all my fault.\""
+      "e": "It got dark and the temperature dropped to five degrees. Xiaoyu was cold and anxious. “If I’d known, we’d have asked a passer-by!” Mark hung his head. “I’m sorry, it’s all my fault.”"
      },
      {
       "s": "这时 ， 一 辆 小车 停 在 他们 旁边 。 车主 是 一 位 本地 大姐 ： “ 你们 要 去 哪儿 ？ ”",
-      "e": "Just then a small car stopped beside them. The owner was a local woman. \"Where are you trying to go?\""
+      "e": "Just then a small car stopped beside them. The owner was a local woman. “Where are you trying to go?”"
      },
      {
       "s": "听到 “ 清水街 ” ， 大姐 笑 了 ： “ 那 是 以前 的 名字 ， 现在 叫 中心 路 ， 就 在 老 城区 ， 距 这儿 六 公里 。 上车 吧 ！ ”",
-      "e": "When she heard \"Qingshui Street\", she laughed. \"That's the old name. It's called Central Road now, right in the old town, six kilometers from here. Get in!\""
+      "e": "When she heard “Qingshui Street”, she laughed. “That’s the old name. It’s called Central Road now, right in the old town, six kilometers from here. Get in!”"
      },
      {
       "s": "车 慢慢 向 山下 行驶 ， 远处 的 灯 一 个 一 个 亮 了 起来 。",
@@ -1517,7 +1517,7 @@
        "k": "邮票",
        "g": "postage stamp",
        "s": "别 忘 了 在 你 的 信 上 贴 张 邮票 。",
-       "e": "Don't forget to put a stamp on your letter.",
+       "e": "Don’t forget to put a stamp on your letter.",
        "x": [
         "机票",
         "糖"
@@ -1549,7 +1549,7 @@
        "k": "运费",
        "g": "shipping cost, freight",
        "s": "网上 买 东西 满 一百 块 ， 就 不用 付 运费 。",
-       "e": "If you spend a hundred yuan or more online, you don't have to pay for shipping.",
+       "e": "If you spend a hundred yuan or more online, you don’t have to pay for shipping.",
        "x": [
         "学费",
         "房租"
@@ -1606,22 +1606,22 @@
       {
        "w": "顾客",
        "s": "您好 ， 我 想 把 这个 箱子 邮寄 到 加拿大 。",
-       "e": "Hello, I'd like to mail this box to Canada."
+       "e": "Hello, I’d like to mail this box to Canada."
       },
       {
        "w": "工作人员",
        "s": "里面 是 什么 ？ 重量 有点儿 超出 规定 了 。",
-       "e": "What's in it? It's slightly over the weight limit."
+       "e": "What’s in it? It’s slightly over the weight limit."
       },
       {
        "w": "顾客",
        "s": "是 书 和 茶杯 。 那 我 拿 出 两 本 书 吧 。",
-       "e": "Books and teacups. I'll take out two books, then."
+       "e": "Books and teacups. I’ll take out two books, then."
       },
       {
        "w": "工作人员",
        "s": "现在 可以 了 ， 运费 三百 二十 块 。",
-       "e": "It's fine now. The postage is three hundred and twenty yuan."
+       "e": "It’s fine now. The postage is three hundred and twenty yuan."
       },
       {
        "w": "顾客",
@@ -1631,12 +1631,12 @@
       {
        "w": "工作人员",
        "s": "多 放 点儿 报纸 就 没 问题 。",
-       "e": "Put in some more newspaper and they'll be fine."
+       "e": "Put in some more newspaper and they’ll be fine."
       },
       {
        "w": "顾客",
        "s": "好 。 我 还 要 一 个 信封 和 两 张 邮票 。",
-       "e": "OK. I'd also like an envelope and two stamps."
+       "e": "OK. I’d also like an envelope and two stamps."
       }
      ],
      "qs": [
@@ -1674,13 +1674,13 @@
         "出生"
        ],
        "s2": "我 访问 不 了 那个 网站 。",
-       "e2": "I can't get onto that website."
+       "e2": "I can’t get onto that website."
       },
       {
        "k": "场所",
        "g": "place, venue",
        "s": "图书馆 是 公共 场所 ， 请 不要 大声 说话 。",
-       "e": "A library is a public place; please don't talk loudly.",
+       "e": "A library is a public place; please don’t talk loudly.",
        "x": [
         "汽车",
         "节日"
@@ -1690,7 +1690,7 @@
        "k": "内部",
        "g": "inside, interior",
        "s": "大楼 内部 正在 装修 ， 暂时 不 能 参观 。",
-       "e": "The inside of the building is being renovated and can't be visited for now.",
+       "e": "The inside of the building is being renovated and can’t be visited for now.",
        "x": [
         "从前",
         "将来"
@@ -1700,7 +1700,7 @@
        "k": "外部",
        "g": "outside, exterior",
        "s": "这 座 老 房子 外部 很 旧 ， 里面 却 很 漂亮 。",
-       "e": "The outside of this old house is shabby, but inside it's beautiful.",
+       "e": "The outside of this old house is shabby, but inside it’s beautiful.",
        "x": [
         "明天",
         "内心"
@@ -1720,7 +1720,7 @@
        "k": "在场",
        "g": "to be present, to be on the scene",
        "s": "事情 发生 的 时候 我 不 在场 ， 所以 不 清楚 。",
-       "e": "I wasn't there when it happened, so I don't know.",
+       "e": "I wasn’t there when it happened, so I don’t know.",
        "x": [
         "着火",
         "降价"
@@ -1759,7 +1759,7 @@
      ],
      "grammar": {
       "p": "……期间",
-      "n": "\"During\". 期间 follows a noun or verb phrase naming an event or a stretch of time: 春节期间, 住院期间. It suggests a lasting period, so for a short moment use 的时候. 在 before it is optional.",
+      "n": "“During”. 期间 follows a noun or verb phrase naming an event or a stretch of time: 春节期间, 住院期间. It suggests a lasting period, so for a short moment use 的时候. 在 before it is optional.",
       "ex": [
        {
         "s": "住院 期间 ， 朋友 们 经常 来 看 他 。",
@@ -1790,7 +1790,7 @@
       {
        "w": "店员",
        "s": "内部 都 是 烟 ， 什么 也 看 不 清楚 。",
-       "e": "It was full of smoke inside. You couldn't see anything clearly."
+       "e": "It was full of smoke inside. You couldn’t see anything clearly."
       },
       {
        "w": "记者",
@@ -1852,7 +1852,7 @@
        "k": "移",
        "g": "to move, to shift",
        "s": "请 把 桌子 往 左边 移 一点儿 ， 门 打 不 开 了 。",
-       "e": "Please move the table a little to the left; the door won't open.",
+       "e": "Please move the table a little to the left; the door won’t open.",
        "x": [
         "喝",
         "借"
@@ -1872,7 +1872,7 @@
        "k": "处于",
        "g": "to be in (a state, a situation)",
        "s": "他 现在 处于 很 好 的 状态 。",
-       "e": "He's in very good condition now.",
+       "e": "He’s in very good condition now.",
        "x": [
         "来自",
         "低于"
@@ -1890,13 +1890,13 @@
         "结婚"
        ],
        "s2": "我 准备 再 前进 一点 。",
-       "e2": "I've decided to go a little further."
+       "e2": "I’ve decided to go a little further."
       },
       {
        "k": "向上",
        "g": "upward; to go up",
        "s": "他 是 个 积极 向上 的 年轻人 。",
-       "e": "He's a positive young person who is keen to do well.",
+       "e": "He’s a positive young person who is keen to do well.",
        "x": [
         "互相",
         "从前"
@@ -1916,7 +1916,7 @@
        "k": "一路",
        "g": "all the way, the whole journey",
        "s": "这 一路 上 ， 我们 认识 了 不少 新 朋友 。",
-       "e": "We've made quite a few new friends along the way.",
+       "e": "We’ve made quite a few new friends along the way.",
        "x": [
         "一定",
         "一般"
@@ -1935,7 +1935,7 @@
      ],
      "grammar": {
       "p": "光……没有用，得……",
-      "n": "\"Just ... is no use; you have to ...\". 光 here is an adverb meaning \"only, just\" and goes before the verb. It is conversational and usually implies that something more is needed. 得 is pronounced děi, \"have to\".",
+      "n": "“Just ... is no use; you have to ...”. 光 here is an adverb meaning “only, just” and goes before the verb. It is conversational and usually implies that something more is needed. 得 is pronounced děi, “have to”.",
       "ex": [
        {
         "s": "光 看 书 没有 用 ， 得 多 练习 。",
@@ -1956,17 +1956,17 @@
       {
        "w": "队长",
        "s": "不 行 ， 太 危险 了 ， 我们 马上 返回 。",
-       "e": "No, it's too dangerous. We're turning back right now."
+       "e": "No, it’s too dangerous. We’re turning back right now."
       },
       {
        "w": "小高",
        "s": "可是 再 向上 走 半 个 小时 就 到 山顶 了 ！",
-       "e": "But it's only another half an hour up to the top!"
+       "e": "But it’s only another half an hour up to the top!"
       },
       {
        "w": "队长",
        "s": "你 看 ， 黑云 正 朝 这边 移动 ， 快 下雨 了 。",
-       "e": "Look, dark clouds are moving this way. It's about to rain."
+       "e": "Look, dark clouds are moving this way. It’s about to rain."
       },
       {
        "w": "小高",
@@ -1976,12 +1976,12 @@
       {
        "w": "队长",
        "s": "山 不 会 走 ， 下 次 再 来 。",
-       "e": "The mountain isn't going anywhere. We'll come again."
+       "e": "The mountain isn’t going anywhere. We’ll come again."
       },
       {
        "w": "小高",
        "s": "说 得 对 ， 那 就 快 行动 吧 ！",
-       "e": "You're right. Let's get moving, then!"
+       "e": "You’re right. Let’s get moving, then!"
       }
      ],
      "qs": [
@@ -2013,7 +2013,7 @@
        "k": "本领",
        "g": "skill, ability",
        "s": "他 有 一 个 特别 的 本领 ： 听 声音 就 知道 车 哪儿 坏 了 。",
-       "e": "He has a special skill: just from the sound he can tell what's wrong with a car.",
+       "e": "He has a special skill: just from the sound he can tell what’s wrong with a car.",
        "x": [
         "行李",
         "座位"
@@ -2031,7 +2031,7 @@
         "垃圾"
        ],
        "s2": "他 是 个 很 有 前途 的 年轻人 。",
-       "e2": "He's a young man with a bright future."
+       "e2": "He’s a young man with a bright future."
       },
       {
        "k": "运用",
@@ -2043,13 +2043,13 @@
         "打扰"
        ],
        "s2": "学 了 新 方法 ， 要 会 运用 才 行 。",
-       "e2": "Once you've learned a new method, you have to be able to apply it."
+       "e2": "Once you’ve learned a new method, you have to be able to apply it."
       },
       {
        "k": "环节",
        "g": "link, step (in a process)",
        "s": "安全 检查 是 最 重要 的 环节 ， 一点儿 也 不 能 粗心 。",
-       "e": "The safety check is the most important step; you can't be the least bit careless.",
+       "e": "The safety check is the most important step; you can’t be the least bit careless.",
        "x": [
         "天气",
         "颜色"
@@ -2079,7 +2079,7 @@
        "k": "名牌",
        "g": "famous brand",
        "s": "衣服 穿 着 舒服 就 行 ， 不 一定 要 买 名牌 。",
-       "e": "Clothes just need to be comfortable; you don't have to buy big brands.",
+       "e": "Clothes just need to be comfortable; you don’t have to buy big brands.",
        "x": [
         "机票",
         "药品"
@@ -2089,7 +2089,7 @@
        "k": "超级",
        "g": "super",
        "s": "他 是 个 超级 球迷 ， 一 场 比赛 都 没 错过 。",
-       "e": "He's a super fan; he hasn't missed a single match.",
+       "e": "He’s a super fan; he hasn’t missed a single match.",
        "x": [
         "详细",
         "及时"
@@ -2120,7 +2120,7 @@
      ],
      "grammar": {
       "p": "运用 vs 使用",
-      "n": "使用 is the general word for using tools, money, machines or services (使用手机). 运用 means applying something flexibly to a real situation, and its object is usually abstract: 运用知识, 运用方法. Don't say 运用手机 for everyday phone use.",
+      "n": "使用 is the general word for using tools, money, machines or services (使用手机). 运用 means applying something flexibly to a real situation, and its object is usually abstract: 运用知识, 运用方法. Don’t say 运用手机 for everyday phone use.",
       "ex": [
        {
         "s": "考试 时 不 能 使用 词典 。",
@@ -2128,7 +2128,7 @@
        },
        {
         "s": "学 了 新 方法 ， 要 会 运用 才 行 。",
-        "e": "Once you've learned a new method, you have to be able to apply it."
+        "e": "Once you’ve learned a new method, you have to be able to apply it."
        }
       ]
      },
@@ -2136,7 +2136,7 @@
       {
        "w": "表弟",
        "s": "姐 ， 我 想 学 修车 ， 爸爸 不 同意 。",
-       "e": "I want to learn car repair, but Dad won't agree."
+       "e": "I want to learn car repair, but Dad won’t agree."
       },
       {
        "w": "表姐",
@@ -2166,7 +2166,7 @@
       {
        "w": "表弟",
        "s": "好 ， 我 一定 不 让 他 失望 ！",
-       "e": "OK, I definitely won't let him down!"
+       "e": "OK, I definitely won’t let him down!"
       }
      ],
      "qs": [
@@ -2209,27 +2209,27 @@
      },
      {
       "s": "“ 你们 找 谁 ？ ” 门外 来 了 一 位 七十 岁 上下 的 老人 。",
-      "e": "\"Who are you looking for?\" An old man of about seventy had appeared outside the door."
+      "e": "“Who are you looking for?” An old man of about seventy had appeared outside the door."
      },
      {
       "s": "“ 周明 ！ 您 认识 他 吗 ？ ”",
-      "e": "\"Zhou Ming! Do you know him?\""
+      "e": "“Zhou Ming! Do you know him?”"
      },
      {
       "s": "“ 老周 啊 ， 我们 处 得 很 好 。 他 做 茶 的 本领 可 大 了 ！ 不过 ， 他 很多 年 前 就 搬 走 了 。 ”",
-      "e": "\"Old Zhou? We got along very well. He was so good at making tea! But he moved away many years ago.\""
+      "e": "“Old Zhou? We got along very well. He was so good at making tea! But he moved away many years ago.”"
      },
      {
       "s": "“ 搬 到 哪儿 去 了 ？ ” “ 不 知道 。 那天 我 不 在场 。 邮局 的 人 也 四处 找 过 他 。 ”",
-      "e": "\"Where did he move to?\" \"I don't know. I wasn't there that day. The people from the post office looked everywhere for him too.\""
+      "e": "“Where did he move to?” “I don’t know. I wasn’t there that day. The people from the post office looked everywhere for him too.”"
      },
      {
       "s": "晓雨 坐 在 门口 ， 差点儿 哭 出来 ： “ 我们 一路 找 到 这儿 ， 还是 晚 了 。 ”",
-      "e": "Xiaoyu sat down in the doorway, close to tears. \"We came all this way, and we're still too late.\""
+      "e": "Xiaoyu sat down in the doorway, close to tears. “We came all this way, and we’re still too late.”"
      },
      {
       "s": "马克 说 ： “ 光 难过 没有 用 ， 我们 先 返回 北京 ， 再 想 办法 。 至少 知道 他 是 做 茶 的 。 ”",
-      "e": "Mark said, \"Just being sad is no use. Let's go back to Beijing first and think of something. At least we know he made tea for a living.\""
+      "e": "Mark said, “Just being sad is no use. Let’s go back to Beijing first and think of something. At least we know he made tea for a living.”"
      },
      {
       "s": "晓雨 点点头 ， 把 信封 放 进 包 里 。 她 决定 继续 行动 ， 不 放弃 。",

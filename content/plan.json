@@ -262,7 +262,7 @@
    "Pinyin fades word by word as now; it is never part of a question.",
    "No two items of one kind in a row; first answer within ten seconds.",
    "Photographs only, free license, source recorded; no faces as characters; no emoji.",
-   "Plain short English; no exclamation marks in the app's own voice."
+   "Plain short English; no exclamation marks in the app’s own voice."
   ]
  },
  "paces": [
@@ -346,7 +346,7 @@
    "name": "Listening",
    "minutes": 2.5,
    "items": "12 to 14",
-   "purpose": "Know the first stop's words by ear alone.",
+   "purpose": "Know the first stop’s words by ear alone.",
    "mix": [
     {
      "item": "match by ear",
@@ -401,8 +401,8 @@
     }
    ],
    "handwriting": "4 characters",
-   "hook": "Its four characters return by hand in the next chapter's first pit stop.",
-   "reference-app": "Yunhai's own; the owner's favorite. the reference app has a separate character course."
+   "hook": "Its four characters return by hand in the next chapter’s first pit stop.",
+   "reference-app": "Yunhai’s own; the owner’s favorite. the reference app has a separate character course."
   },
   "sentences": {
    "name": "Sentences",
@@ -425,7 +425,7 @@
    ],
    "handwriting": "none",
    "hook": "Next is a mixed review: everything so far, no score.",
-   "reference-app": "stays: this is the reference app's Practice stop, production after recognition."
+   "reference-app": "stays: this is the reference app’s Practice stop, production after recognition."
   },
   "pit_stop": {
    "name": "Pit stop",
@@ -438,7 +438,7 @@
      "n": 3
     },
     {
-     "item": "this half's words in the forms they have not had yet",
+     "item": "this half’s words in the forms they have not had yet",
      "n": "8 to 10"
     },
     {
@@ -451,7 +451,7 @@
     }
    ],
    "handwriting": "1 word",
-   "hook": "\"Good place to stop for today\" with the count of words that are now on the schedule.",
+   "hook": "“Good place to stop for today” with the count of words that are now on the schedule.",
    "reference-app": "stays: review stop with ear-first matching and no score. changes: look-alikes are matched against each other only once both are known."
   },
   "teacher_talk": {
@@ -478,14 +478,14 @@
     }
    ],
    "handwriting": "none",
-   "hook": "The note's title is a question; the answer is the stop.",
+   "hook": "The note’s title is a question; the answer is the stop.",
    "reference-app": "changes: the reference app puts notes behind a button; here it is the place look-alike words are finally compared."
   },
   "writing": {
    "name": "Writing",
    "minutes": 3.5,
    "items": "12 to 14",
-   "purpose": "Write the chapter's words: half by hand from the meaning, half typed into a sentence by pinyin.",
+   "purpose": "Write the chapter’s words: half by hand from the meaning, half typed into a sentence by pinyin.",
    "mix": [
     {
      "item": "handwrite a whole word from its meaning, no model, stroke by stroke check",
@@ -502,7 +502,7 @@
    ],
    "handwriting": "5 or 6 words",
    "hook": "Shows the handwritten words side by side when done.",
-   "reference-app": "changes: today's stop is choosing characters from a keypad, which is spelling. Real handwriting takes half; typing by pinyin takes the other half."
+   "reference-app": "changes: today’s stop is choosing characters from a keypad, which is spelling. Real handwriting takes half; typing by pinyin takes the other half."
   },
   "replies": {
    "name": "Replies",
@@ -558,7 +558,7 @@
    "name": "Role-play",
    "minutes": 3,
    "items": "about 12",
-   "purpose": "Take one side of a conversation that uses the chapter's words, then hear it back.",
+   "purpose": "Take one side of a conversation that uses the chapter’s words, then hear it back.",
    "mix": [
     {
      "item": "your turn: choose or build your line from a cue, one retry",
@@ -604,7 +604,7 @@
    "name": "Story",
    "minutes": 4,
    "items": "1 story and 5 items",
-   "purpose": "Read one episode of the teahouse story on your own. This chapter's words are marked; a tap gives the sense used here.",
+   "purpose": "Read one episode of the teahouse story on your own. This chapter’s words are marked; a tap gives the sense used here.",
    "mix": [
     {
      "item": "the episode: about 8 short paragraphs, 220 to 300 characters, at least 8 returning words",
@@ -624,7 +624,7 @@
     }
    ],
    "handwriting": "none",
-   "hook": "Ends on an open question. The next chapter's first screen answers it in one line.",
+   "hook": "Ends on an open question. The next chapter’s first screen answers it in one line.",
    "reference-app": "new for a main course: a serial story with a recurring cast."
   },
   "recall_check": {
@@ -639,7 +639,7 @@
     }
    ],
    "handwriting": "none",
-   "hook": "Shows the chapter goal as done (\"You can now ...\") and the date the first words are due.",
+   "hook": "Shows the chapter goal as done (“You can now ...”) and the date the first words are due.",
    "reference-app": "changes: the reference app ends a chapter with a score; here it ends with the words placed on the schedule."
   }
  },
@@ -738,7 +738,7 @@
    "pinyin": "Lín Xiǎoyǔ",
    "age": 27,
    "sex": "f",
-   "job": "designer who left Shanghai to run her grandmother's teahouse",
+   "job": "designer who left Shanghai to run her grandmother’s teahouse",
    "manner": "warm, quick, laughs at herself; speaks standard Mandarin at a natural young-adult pace",
    "role": "the lead; in almost every chapter"
   },
@@ -748,7 +748,7 @@
    "pinyin": "Chén Hào",
    "age": 30,
    "sex": "m",
-   "job": "software engineer, later Xiaoyu's business partner",
+   "job": "software engineer, later Xiaoyu’s business partner",
    "manner": "dry, precise, fast when excited; hides worry behind sums",
    "role": "friend and partner; units 1, 2, 4, 6 to 9, 11, 12, 14, 16"
   },
@@ -760,7 +760,7 @@
    "sex": "m",
    "job": "graduate student from abroad writing a thesis on the teahouse",
    "manner": "careful, a little formal, makes the mistakes learners make and is corrected kindly; a clear, slightly slower voice",
-   "role": "the learner's stand-in; units 6, 10, 12"
+   "role": "the learner’s stand-in; units 6, 10, 12"
   },
   {
    "id": "wang",
@@ -768,7 +768,7 @@
    "pinyin": "Wáng dàye",
    "age": 68,
    "sex": "m",
-   "job": "retired bus driver, the hutong's 'living map', the teahouse's unpaid cook",
+   "job": "retired bus driver, the hutong’s “living map”, the teahouse’s unpaid cook",
    "manner": "Beijing color (light erhua), teasing, loud, unhurried",
    "role": "comic relief and local knowledge; most units"
   },
@@ -837,7 +837,7 @@
    "zh": "身边的人",
    "was": "Family and relationships",
    "goal": "Talk about family, friends and partners: greeting, quarreling, comforting and thanking.",
-   "story": "Xiaoyu comes home to her grandmother's teahouse for a wedding, and does not take the train back.",
+   "story": "Xiaoyu comes home to her grandmother’s teahouse for a wedding, and does not take the train back.",
    "chapters": [
     "t1u1",
     "t1u2",
@@ -873,7 +873,7 @@
    "zh": "吃的",
    "was": "Eating well",
    "goal": "Shop, cook, read a label, book a table and eat out.",
-   "story": "Xiaoyu burns her first pancake, then finds Grandma's old recipe notebook and writes a menu.",
+   "story": "Xiaoyu burns her first pancake, then finds Grandma’s old recipe notebook and writes a menu.",
    "chapters": [
     "t3u1",
     "t3u2",
@@ -999,7 +999,7 @@
    "zh": "学习和语言",
    "was": "School and language",
    "goal": "Talk about classes, credits, writing and what words really say.",
-   "story": "The teahouse opens classes; Mark's thesis is four words long; a poem turns up.",
+   "story": "The teahouse opens classes; Mark’s thesis is four words long; a poem turns up.",
    "chapters": [
     "t10u1",
     "t10u2",
@@ -1089,7 +1089,7 @@
    "zh": "中国文化",
    "was": "Chinese culture and history",
    "goal": "Talk about old streets, festivals, poetry and what traditions mean.",
-   "story": "The decision on the street arrives, and so does New Year's Eve, with one extra pair of chopsticks.",
+   "story": "The decision on the street arrives, and so does New Year’s Eve, with one extra pair of chopsticks.",
    "chapters": [
     "t15u1",
     "t15u2",
@@ -1107,7 +1107,7 @@
    "zh": "说出你的看法",
    "was": "Making your case",
    "goal": "Argue, persuade, give evidence and sum up, in spoken and written style.",
-   "story": "Xiaoyu has to tell the teahouse's story to eight hundred people.",
+   "story": "Xiaoyu has to tell the teahouse’s story to eight hundred people.",
    "chapters": [
     "t16u1",
     "t16u2",
@@ -1131,13 +1131,13 @@
     "en": "Grandma and the Wedding",
     "zh": "姥姥和婚礼"
    },
-   "goal": "Name your mother's side of the family, welcome someone warmly and congratulate a couple at their wedding.",
-   "situation": "Arriving at a relative's home the day before a family wedding, then the wedding itself.",
+   "goal": "Name your mother’s side of the family, welcome someone warmly and congratulate a couple at their wedding.",
+   "situation": "Arriving at a relative’s home the day before a family wedding, then the wedding itself.",
    "new_words": 19,
    "grammar": [
     {
      "pattern": "好不容易（才）……",
-     "note": "\"With great difficulty, finally did it.\" It describes something that has already been achieved after much effort. 好容易才 means exactly the same, even though it has no 不."
+     "note": "“With great difficulty, finally did it.” It describes something that has already been achieved after much effort. 好容易才 means exactly the same, even though it has no 不."
     },
     {
      "pattern": "由 + person（来）+ verb",
@@ -1420,7 +1420,7 @@
     "6 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
     "2 words have no second sentence",
     "Characters stop is new: data for 4 characters",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": []
   },
@@ -1434,17 +1434,17 @@
     "en": "Polite to Strangers",
     "zh": "您贵姓？"
    },
-   "goal": "Address older people and strangers politely, ask someone's name and ask around for information.",
+   "goal": "Address older people and strangers politely, ask someone’s name and ask around for information.",
    "situation": "Meeting neighbors and wedding guests you do not know and working out what to call them.",
    "new_words": 19,
    "grammar": [
     {
      "pattern": "把 A 称为 B / A 被称为 B",
-     "note": "\"To call A B; A is known as B.\" It is more formal than 叫 and is used for titles, nicknames and definitions. B must follow 称为 directly."
+     "note": "“To call A B; A is known as B.” It is more formal than 叫 and is used for titles, nicknames and definitions. B must follow 称为 directly."
     },
     {
      "pattern": "幸亏……，要不然……",
-     "note": "\"Luckily ..., otherwise ...\". 幸亏 introduces the lucky fact that prevented a bad result; the second half gives the result that did not happen. 不然 or 否则 can replace 要不然."
+     "note": "“Luckily ..., otherwise ...”. 幸亏 introduces the lucky fact that prevented a bad result; the second half gives the result that did not happen. 不然 or 否则 can replace 要不然."
     }
    ],
    "minutes": 54,
@@ -1656,8 +1656,8 @@
      {
       "photo": 5731846,
       "zh": "小狗舒服地躺在主人的腿上。",
-      "en": "The dog is lying comfortably on its owner's lap.",
-      "hint": "Dog lying happily on its owner's lap"
+      "en": "The dog is lying comfortably on its owner’s lap.",
+      "hint": "Dog lying happily on its owner’s lap"
      },
      {
       "photo": 5709643,
@@ -1741,10 +1741,10 @@
    },
    "to_build": [
     "5 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "1 of 19 returning words are not yet in this chapter's texts",
+    "1 of 19 returning words are not yet in this chapter’s texts",
     "1 words have no second sentence",
     "Characters stop is new: data for 4 characters",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "外公"
@@ -1761,16 +1761,16 @@
     "zh": "恋爱和吵架"
    },
    "goal": "Describe how a couple gets along, say who complained or blamed whom, and say what you can no longer put up with.",
-   "situation": "Talking a friend's relationship over, and living through a family argument.",
+   "situation": "Talking a friend’s relationship over, and living through a family argument.",
    "new_words": 18,
    "grammar": [
     {
      "pattern": "再……也……",
-     "note": "\"No matter how ..., still ...\". 再 comes before an adjective or verb and describes a possible extreme; 也 (or 都) introduces a result that does not change."
+     "note": "“No matter how ..., still ...”. 再 comes before an adjective or verb and describes a possible extreme; 也 (or 都) introduces a result that does not change."
     },
     {
      "pattern": "动不动就……",
-     "note": "\"At the slightest thing, all too often ...\". Describes something that happens too easily and too often. It is always a complaint, so do not use it for good habits."
+     "note": "“At the slightest thing, all too often ...”. Describes something that happens too easily and too often. It is always a complaint, so do not use it for good habits."
     }
    ],
    "minutes": 54,
@@ -2003,8 +2003,8 @@
      {
       "photo": 15986568,
       "zh": "两个人在桌子上拉着彼此的手。",
-      "en": "Two people are holding each other's hands on the table.",
-      "hint": "Holding each other's hands on the table"
+      "en": "Two people are holding each other’s hands on the table.",
+      "hint": "Holding each other’s hands on the table"
      }
     ]
    },
@@ -2065,9 +2065,9 @@
    },
    "to_build": [
     "3 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "1 of 19 returning words are not yet in this chapter's texts",
+    "1 of 19 returning words are not yet in this chapter’s texts",
     "1 words have no second sentence",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "大妈"
@@ -2089,11 +2089,11 @@
    "grammar": [
     {
      "pattern": "与其……，不如……",
-     "note": "\"Rather than A, it would be better to B.\" The speaker prefers B. 不如 may be strengthened to 还不如. Do not reverse the order: the rejected option always comes first."
+     "note": "“Rather than A, it would be better to B.” The speaker prefers B. 不如 may be strengthened to 还不如. Do not reverse the order: the rejected option always comes first."
     },
     {
      "pattern": "一旦……，就……",
-     "note": "\"Once, if one day ...\". 一旦 introduces a possible event that would bring serious or lasting results; 就 introduces those results. It sounds weightier than 如果."
+     "note": "“Once, if one day ...”. 一旦 introduces a possible event that would bring serious or lasting results; 就 introduces those results. It sounds weightier than 如果."
     }
    ],
    "minutes": 53,
@@ -2403,8 +2403,8 @@
    },
    "to_build": [
     "1 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "2 of 37 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "2 of 37 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "老婆",
@@ -2427,11 +2427,11 @@
    "grammar": [
     {
      "pattern": "在……（的）+ 帮助 / 影响 / 鼓励 + 下",
-     "note": "\"With / under someone's help, influence, encouragement.\" The noun phrase must sit between 在 and 下. Do not leave out 下."
+     "note": "“With / under someone’s help, influence, encouragement.” The noun phrase must sit between 在 and 下. Do not leave out 下."
     },
     {
      "pattern": "哪怕……，也……",
-     "note": "\"Even if ..., still ...\". 哪怕 introduces an extreme case, real or imagined, and 也 (or 都) shows that the result stays the same. It is more colloquial than 即使."
+     "note": "“Even if ..., still ...”. 哪怕 introduces an extreme case, real or imagined, and 也 (or 都) shows that the result stays the same. It is more colloquial than 即使."
     }
    ],
    "minutes": 54,
@@ -2744,9 +2744,9 @@
    },
    "to_build": [
     "6 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "1 of 36 returning words are not yet in this chapter's texts",
+    "1 of 36 returning words are not yet in this chapter’s texts",
     "1 words have no second sentence",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "大妈"
@@ -2768,11 +2768,11 @@
    "grammar": [
     {
      "pattern": "以……为……",
-     "note": "\"To take ... as ...; with ... as ...\". A formal pattern, common in writing: 以 A 为 B means A is treated as the center, goal, standard or basis."
+     "note": "“To take ... as ...; with ... as ...”. A formal pattern, common in writing: 以 A 为 B means A is treated as the center, goal, standard or basis."
     },
     {
      "pattern": "替 + person + feeling / action",
-     "note": "替 means \"in someone's place\" (替我开会) or \"for someone's sake\", with feelings (替你高兴 \"happy for you\"). With feelings, the person who causes the feeling comes after 替, never after the adjective."
+     "note": "替 means “in someone’s place” (替我开会) or “for someone’s sake”, with feelings (替你高兴 “happy for you”). With feelings, the person who causes the feeling comes after 替, never after the adjective."
     }
    ],
    "minutes": 52,
@@ -3006,7 +3006,7 @@
     ]
    },
    "teacher_talks": [
-    "Don't 亲自 brush your teeth",
+    "Don’t 亲自 brush your teeth",
     "A gift for you: 替你 or 给你?",
     "Can you 好评 your teacher?"
    ],
@@ -3031,7 +3031,7 @@
     }
    ],
    "story": {
-    "title": "The Train She Didn't Take",
+    "title": "The Train She Didn’t Take",
     "zh": "没有坐上的火车",
     "hook": "She may stay, Grandma says, but first she has to learn to make tea."
    },
@@ -3081,9 +3081,9 @@
     "story": []
    },
    "to_build": [
-    "2 of 37 returning words are not yet in this chapter's texts",
+    "2 of 37 returning words are not yet in this chapter’s texts",
     "1 words have no second sentence",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "亲爱",
@@ -3106,11 +3106,11 @@
    "grammar": [
     {
      "pattern": "除非……，否则……",
-     "note": "\"Unless ..., otherwise ...\". 除非 gives the only condition that would change things, and 否则 (or 不然) says what happens without it. The 否则 clause states the normal outcome."
+     "note": "“Unless ..., otherwise ...”. 除非 gives the only condition that would change things, and 否则 (or 不然) says what happens without it. The 否则 clause states the normal outcome."
     },
     {
      "pattern": "显得 + adjective",
-     "note": "\"To appear, to look.\" It describes the impression something gives, often because of some detail, and usually takes a degree word such as 很 or 更. It is not used for a guess about facts; use 好像 for that."
+     "note": "“To appear, to look.” It describes the impression something gives, often because of some detail, and usually takes a degree word such as 很 or 更. It is not used for a guess about facts; use 好像 for that."
     }
    ],
    "minutes": 55,
@@ -3357,7 +3357,7 @@
    },
    "teacher_talks": [
     "Nobody invites you to their 住房",
-    "Don't 退还 your friend's umbrella",
+    "Don’t 退还 your friend’s umbrella",
     "Can a person be 舒适?"
    ],
    "role_play": [
@@ -3425,8 +3425,8 @@
    },
    "to_build": [
     "4 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "31 of 32 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "31 of 32 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "伙伴",
@@ -3482,7 +3482,7 @@
     },
     {
      "pattern": "要不是……，就……",
-     "note": "\"If it weren't for ..., if it hadn't been for ...\". What follows 要不是 is a real fact; the second half is something that did not happen. This differs from 如果不是, which can also be a neutral condition."
+     "note": "“If it weren’t for ..., if it hadn’t been for ...”. What follows 要不是 is a real fact; the second half is something that did not happen. This differs from 如果不是, which can also be a neutral condition."
     }
    ],
    "minutes": 54,
@@ -3713,13 +3713,13 @@
      {
       "photo": 6943418,
       "zh": "半夜四点多了，闹钟旁边的灯还亮着。",
-      "en": "It's past four in the middle of the night, and the lamp by the alarm clock is still on.",
+      "en": "It’s past four in the middle of the night, and the lamp by the alarm clock is still on.",
       "hint": "Past 4 a.m.; lamp by the clock still on"
      },
      {
       "photo": 5838309,
       "zh": "床上的白色被子还没有整理。",
-      "en": "The white duvet on the bed hasn't been straightened yet.",
+      "en": "The white duvet on the bed hasn’t been straightened yet.",
       "hint": "The white duvet on the bed is still unmade"
      },
      {
@@ -3808,9 +3808,9 @@
    },
    "to_build": [
     "4 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "17 of 40 returning words are not yet in this chapter's texts",
+    "17 of 40 returning words are not yet in this chapter’s texts",
     "2 words have no second sentence",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "成年1",
@@ -3842,17 +3842,17 @@
     "en": "Do It Yourself",
     "zh": "自己动手"
    },
-   "goal": "Say what is leaking, crooked or broken, name tools and ask the building's staff for a repair.",
+   "goal": "Say what is leaking, crooked or broken, name tools and ask the building’s staff for a repair.",
    "situation": "A leak, a crooked shelf and a call to the property office.",
    "new_words": 19,
    "grammar": [
     {
      "pattern": "非……不可",
-     "note": "\"Must, have to; insist on.\" Two negatives make a strong positive: 非去不可 = \"simply must go\". It can also show stubborn insistence. In speech 不可 is sometimes dropped after 非要 or 非得."
+     "note": "“Must, have to; insist on.” Two negatives make a strong positive: 非去不可 = “simply must go”. It can also show stubborn insistence. In speech 不可 is sometimes dropped after 非要 or 非得."
     },
     {
      "pattern": "早晚（会 / 要）……",
-     "note": "As an adverb, \"sooner or later\": the speaker is sure something will happen but not when. As a noun it means \"morning and evening\" (早晚很凉). Unlike 迟早, it has both uses."
+     "note": "As an adverb, “sooner or later”: the speaker is sure something will happen but not when. As a noun it means “morning and evening” (早晚很凉). Unlike 迟早, it has both uses."
     }
    ],
    "minutes": 54,
@@ -4119,7 +4119,7 @@
    "story": {
     "title": "Crooked!",
     "zh": "斜了，斜了！",
-    "hook": "Xiaoyu wants to say \"careful\", but Chen Hao has already pushed."
+    "hook": "Xiaoyu wants to say “careful”, but Chen Hao has already pushed."
    },
    "moved_words": 2,
    "brings_back": {
@@ -4186,8 +4186,8 @@
    },
    "to_build": [
     "2 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "34 of 54 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "34 of 54 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "存放",
@@ -4242,11 +4242,11 @@
    "grammar": [
     {
      "pattern": "……，以免……",
-     "note": "\"So as not to, lest.\" 以免 begins the second clause and introduces an unwanted result that the first clause tries to prevent. The subject of both clauses is often the same and is dropped. More formal than 免得."
+     "note": "“So as not to, lest.” 以免 begins the second clause and introduces an unwanted result that the first clause tries to prevent. The subject of both clauses is often the same and is dropped. More formal than 免得."
     },
     {
      "pattern": "差点儿 / 差点儿没……",
-     "note": "For bad events, 差点儿摔倒 and 差点儿没摔倒 mean the same: \"nearly fell\" (but did not). For wished-for events they differ: 差点儿没赶上 = \"only just caught it\"; 差点儿就赶上了 = \"just missed it\"."
+     "note": "For bad events, 差点儿摔倒 and 差点儿没摔倒 mean the same: “nearly fell” (but did not). For wished-for events they differ: 差点儿没赶上 = “only just caught it”; 差点儿就赶上了 = “just missed it”."
     }
    ],
    "minutes": 54,
@@ -4579,8 +4579,8 @@
    },
    "to_build": [
     "5 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "18 of 59 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "18 of 59 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "贵姓",
@@ -4623,7 +4623,7 @@
     },
     {
      "pattern": "怎么也 / 怎么都 + 不 / 没 + verb",
-     "note": "\"No matter how one tries, one can't ...\". It stresses that every attempt fails. The verb often has a potential or result complement: 怎么也找不到."
+     "note": "“No matter how one tries, one can’t ...”. It stresses that every attempt fails. The verb often has a potential or result complement: 怎么也找不到."
     }
    ],
    "minutes": 54,
@@ -4843,8 +4843,8 @@
      {
       "photo": 15266819,
       "zh": "一只手轻轻地摸着猫的头。",
-      "en": "A hand is gently stroking the cat's head.",
-      "hint": "A hand gently stroking the cat's head"
+      "en": "A hand is gently stroking the cat’s head.",
+      "hint": "A hand gently stroking the cat’s head"
      },
      {
       "photo": 18070274,
@@ -4955,8 +4955,8 @@
    },
    "to_build": [
     "1 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "18 of 56 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "18 of 56 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "存放",
@@ -4995,11 +4995,11 @@
    "grammar": [
     {
      "pattern": "趁（着）……",
-     "note": "\"While, taking advantage of (a chance or favorable time)\". Followed by a noun, adjective or clause: 趁热吃, 趁年轻. The favorable condition will not last, so the action should be done now."
+     "note": "“While, taking advantage of (a chance or favorable time)”. Followed by a noun, adjective or clause: 趁热吃, 趁年轻. The favorable condition will not last, so the action should be done now."
     },
     {
      "pattern": "毕竟",
-     "note": "\"After all.\" It points to a basic fact that explains or excuses something. It is placed before the verb or at the start of a clause, and it does not mean \"finally\" (最后 / 终于)."
+     "note": "“After all.” It points to a basic fact that explains or excuses something. It is placed before the verb or at the start of a clause, and it does not mean “finally” (最后 / 终于)."
     }
    ],
    "minutes": 52,
@@ -5206,7 +5206,7 @@
      {
       "photo": 18555593,
       "zh": "蓝色的木门上了锁，进不去。",
-      "en": "The blue wooden door is locked; there's no getting in.",
+      "en": "The blue wooden door is locked; there’s no getting in.",
       "hint": "A locked blue wooden door; no way in"
      },
      {
@@ -5323,9 +5323,9 @@
    },
    "to_build": [
     "2 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "16 of 55 returning words are not yet in this chapter's texts",
+    "16 of 55 returning words are not yet in this chapter’s texts",
     "Characters stop needs 1 more characters",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "失恋",
@@ -5362,11 +5362,11 @@
    "grammar": [
     {
      "pattern": "拿……当……",
-     "note": "\"Take A as B\", i.e. treat or use A as if it were B. It is more colloquial than 把……当作……. Remember that A comes right after 拿 and B right after 当."
+     "note": "“Take A as B”, i.e. treat or use A as if it were B. It is more colloquial than 把……当作……. Remember that A comes right after 拿 and B right after 当."
     },
     {
      "pattern": "非……不可",
-     "note": "\"Must; insist on\": a double negative meaning that nothing else will do. It can show necessity or a person's stubborn wish. 不可 closes the pattern; in speech it is sometimes left out."
+     "note": "“Must; insist on”: a double negative meaning that nothing else will do. It can show necessity or a person’s stubborn wish. 不可 closes the pattern; in speech it is sometimes left out."
     }
    ],
    "minutes": 52,
@@ -5612,7 +5612,7 @@
    ],
    "role_play": [
     {
-     "en": "Breakfast at Uncle Wang's",
+     "en": "Breakfast at Uncle Wang’s",
      "zh": "王大爷家的早饭",
      "speakers": [
       "林晓雨",
@@ -5697,8 +5697,8 @@
    },
    "to_build": [
     "2 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "48 of 52 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "48 of 52 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "傍晚",
@@ -5767,11 +5767,11 @@
    "grammar": [
     {
      "pattern": "向……请教",
-     "note": "\"Ask somebody for advice\". 请教 is respectful: use it when you learn from someone, never when others ask you. You can say 向老师请教 or put the person or question directly after the verb: 请教老师, 请教一个问题."
+     "note": "“Ask somebody for advice”. 请教 is respectful: use it when you learn from someone, never when others ask you. You can say 向老师请教 or put the person or question directly after the verb: 请教老师, 请教一个问题."
     },
     {
      "pattern": "以……为主",
-     "note": "\"Mainly; with … as the main part\". Put the main thing between 以 and 为主. It describes the largest share, so other things are present as well."
+     "note": "“Mainly; with … as the main part”. Put the main thing between 以 and 为主. It describes the largest share, so other things are present as well."
     }
    ],
    "minutes": 52,
@@ -6010,9 +6010,9 @@
     ]
    },
    "teacher_talks": [
-    "Can you fry your boss's squid?",
+    "Can you fry your boss’s squid?",
     "适当 is not for trying on shoes",
-    "Why couples won't share a pear"
+    "Why couples won’t share a pear"
    ],
    "role_play": [
     {
@@ -6035,7 +6035,7 @@
    "story": {
     "title": "The Old Notebook, Part 2",
     "zh": "旧本子（下）",
-    "hook": "\"I have not tasted this in forty years,\" Grandma says, and walks back to her room."
+    "hook": "“I have not tasted this in forty years,” Grandma says, and walks back to her room."
    },
    "moved_words": 0,
    "brings_back": {
@@ -6097,8 +6097,8 @@
     ]
    },
    "to_build": [
-    "33 of 50 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "33 of 50 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "家务",
@@ -6152,11 +6152,11 @@
    "grammar": [
     {
      "pattern": "不足 + number / noun + 不足",
-     "note": "Before a number, 不足 means \"less than\" (formal, like 不到). After a noun such as 经验, 时间 or 营养 it means \"not enough\". Don't say 不足经验."
+     "note": "Before a number, 不足 means “less than” (formal, like 不到). After a noun such as 经验, 时间 or 营养 it means “not enough”. Don’t say 不足经验."
     },
     {
      "pattern": "宁可……也不／也要……",
-     "note": "\"Would rather … than …\". The first part is an unpleasant price the speaker accepts. 也不 introduces what they refuse; 也要 introduces what they are determined to do."
+     "note": "“Would rather … than …”. The first part is an unpleasant price the speaker accepts. 也不 introduces what they refuse; 也要 introduces what they are determined to do."
     }
    ],
    "minutes": 52,
@@ -6354,7 +6354,7 @@
       "photo": 3779696,
       "zh": "医生正在仔细地检查他的牙齿。",
       "en": "The dentist is carefully checking his teeth.",
-      "hint": "A dentist examining a patient's teeth"
+      "hint": "A dentist examining a patient’s teeth"
      },
      {
       "photo": 19124807,
@@ -6389,7 +6389,7 @@
     ]
    },
    "teacher_talks": [
-    "You can't 减肥 five kilos",
+    "You can’t 减肥 five kilos",
     "足够 is polite, 够 does the shouting",
     "Porridge: the national medicine"
    ],
@@ -6479,8 +6479,8 @@
    },
    "to_build": [
     "2 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "36 of 51 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "36 of 51 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "傍晚",
@@ -6525,7 +6525,7 @@
    "id": "t3u4",
    "unit": 3,
    "n": 16,
-   "en": "Read a food label and say what you can't eat",
+   "en": "Read a food label and say what you can’t eat",
    "zh": "看食品说明，说过敏",
    "was": {
     "en": "Read the Label",
@@ -6537,11 +6537,11 @@
    "grammar": [
     {
      "pattern": "一旦……就……",
-     "note": "\"Once; if ever … then …\". It stresses that when something happens, a (usually serious) result follows. 一旦 goes before or after the subject, and 就 always follows the second subject."
+     "note": "“Once; if ever … then …”. It stresses that when something happens, a (usually serious) result follows. 一旦 goes before or after the subject, and 就 always follows the second subject."
     },
     {
      "pattern": "过于／过分／过度",
-     "note": "All mean \"too much\". 过于 is an adverb before an adjective or a feeling verb (过于复杂). 过分 mostly judges behavior as unreasonable (太过分了). 过度 describes doing something beyond a healthy limit (过度减肥, 过度使用)."
+     "note": "All mean “too much”. 过于 is an adverb before an adjective or a feeling verb (过于复杂). 过分 mostly judges behavior as unreasonable (太过分了). 过度 describes doing something beyond a healthy limit (过度减肥, 过度使用)."
     }
    ],
    "minutes": 52,
@@ -6776,7 +6776,7 @@
    "teacher_talks": [
     "Allergic to what? Mind the 对",
     "How good is 相当好, exactly?",
-    "您随意, I'm finishing mine"
+    "您随意, I’m finishing mine"
    ],
    "role_play": [
     {
@@ -6862,8 +6862,8 @@
    },
    "to_build": [
     "3 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "20 of 50 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "20 of 50 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "包裹",
@@ -6908,7 +6908,7 @@
     },
     {
      "pattern": "适用于……",
-     "note": "\"Apply to; be valid for\" a scope, rule or situation: 适用于学生. Compare 适合, \"to suit\" a person, which takes its object directly: 这个工作适合你, not 适用你."
+     "note": "“Apply to; be valid for” a scope, rule or situation: 适用于学生. Compare 适合, “to suit” a person, which takes its object directly: 这个工作适合你, not 适用你."
     }
    ],
    "minutes": 52,
@@ -7229,8 +7229,8 @@
    },
    "to_build": [
     "3 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "19 of 48 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "19 of 48 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "安装",
@@ -7270,11 +7270,11 @@
    "grammar": [
     {
      "pattern": "与其……不如……",
-     "note": "\"Rather than …, it would be better to …\". The option after 不如 is the one the speaker recommends. Don't reverse the order."
+     "note": "“Rather than …, it would be better to …”. The option after 不如 is the one the speaker recommends. Don’t reverse the order."
     },
     {
      "pattern": "凡是……都……",
-     "note": "\"Every; all those that …\". 凡是 comes at the start of the sentence and marks a whole group without exception, and 都 is needed in the second part."
+     "note": "“Every; all those that …”. 凡是 comes at the start of the sentence and marks a whole group without exception, and 都 is needed in the second part."
     }
    ],
    "minutes": 52,
@@ -7591,8 +7591,8 @@
    },
    "to_build": [
     "2 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "16 of 46 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "16 of 46 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "充电",
@@ -7617,23 +7617,23 @@
    "id": "t4u1",
    "unit": 4,
    "n": 19,
-   "en": "Describe someone's character and mood",
+   "en": "Describe someone’s character and mood",
    "zh": "说性格，说心情",
    "was": {
     "en": "School Reports, Sleepless Nights",
     "zh": "个性与失眠"
    },
-   "goal": "Describe a person's strengths, weaknesses and mood, and say you slept badly.",
+   "goal": "Describe a person’s strengths, weaknesses and mood, and say you slept badly.",
    "situation": "Talking about a colleague or a child; explaining why you look tired.",
    "new_words": 16,
    "grammar": [
     {
      "pattern": "各有各的 + noun",
-     "note": "\"Each has its own …\". Use it to say that people or things differ and that none is simply better. The noun may be dropped if it is clear: 各有各的好."
+     "note": "“Each has its own …”. Use it to say that people or things differ and that none is simply better. The noun may be dropped if it is clear: 各有各的好."
     },
     {
      "pattern": "动不动就……",
-     "note": "\"At the slightest thing; all too easily\". It describes something that happens too often, usually something unwanted, so it sounds critical or complaining."
+     "note": "“At the slightest thing; all too easily”. It describes something that happens too often, usually something unwanted, so it sounds critical or complaining."
     }
    ],
    "minutes": 52,
@@ -7887,7 +7887,7 @@
      ]
     },
     {
-     "en": "Can't sleep",
+     "en": "Can’t sleep",
      "zh": "睡不着",
      "speakers": [
       "小李",
@@ -7959,8 +7959,8 @@
    },
    "to_build": [
     "4 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "48 of 48 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "48 of 48 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "夜市",
@@ -8029,11 +8029,11 @@
    "grammar": [
     {
      "pattern": "不但不／没……反而……",
-     "note": "\"Not only not …, but on the contrary …\". Use it when the result is the opposite of what you would expect. 反而 goes before the verb, after any subject. Use 没 for past events and 不 for refusals or habits."
+     "note": "“Not only not …, but on the contrary …”. Use it when the result is the opposite of what you would expect. 反而 goes before the verb, after any subject. Use 没 for past events and 不 for refusals or habits."
     },
     {
      "pattern": "越是……越……",
-     "note": "\"The more …, the more …\", with stress on the first condition. It often states something surprising or a piece of advice: exactly when it is like this, then even more so."
+     "note": "“The more …, the more …”, with stress on the first condition. It often states something surprising or a piece of advice: exactly when it is like this, then even more so."
     }
    ],
    "minutes": 52,
@@ -8274,8 +8274,8 @@
    },
    "teacher_talks": [
     "有毛病: is it the computer or you?",
-    "不要紧 is not “you're welcome”",
-    "You can't be “very 急忙”"
+    "不要紧 is not “you’re welcome”",
+    "You can’t be “very 急忙”"
    ],
    "role_play": [
     {
@@ -8355,8 +8355,8 @@
     ]
    },
    "to_build": [
-    "29 of 45 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "29 of 45 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "预约",
@@ -8406,11 +8406,11 @@
    "grammar": [
     {
      "pattern": "忍不住 + verb",
-     "note": "\"Can't help doing\". The action happens because the speaker cannot hold it back: 忍不住笑了. A verb must follow, or 忍不住了 can stand alone."
+     "note": "“Can’t help doing”. The action happens because the speaker cannot hold it back: 忍不住笑了. A verb must follow, or 忍不住了 can stand alone."
     },
     {
      "pattern": "哪怕……也……",
-     "note": "\"Even if …, still …\". 哪怕 introduces an extreme case, real or imagined, and 也 (or 都) must follow in the second part. It is more colloquial than 即使."
+     "note": "“Even if …, still …”. 哪怕 introduces an extreme case, real or imagined, and 也 (or 都) must follow in the second part. It is more colloquial than 即使."
     }
    ],
    "minutes": 52,
@@ -8650,7 +8650,7 @@
     ]
    },
    "teacher_talks": [
-    "You can't 想念 a train",
+    "You can’t 想念 a train",
     "One drop, three words",
     "遗憾 or 后悔: whose fault was it?"
    ],
@@ -8675,7 +8675,7 @@
    "story": {
     "title": "The Box Is Opened, Part 1",
     "zh": "打开的盒子（上）",
-    "hook": "She stands at Grandma's door, the box in her hands. \"Who is it?\""
+    "hook": "She stands at Grandma’s door, the box in her hands. “Who is it?”"
    },
    "moved_words": 3,
    "brings_back": {
@@ -8735,9 +8735,9 @@
    },
    "to_build": [
     "3 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "29 of 47 returning words are not yet in this chapter's texts",
+    "29 of 47 returning words are not yet in this chapter’s texts",
     "1 words have no second sentence",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "夜市",
@@ -8781,17 +8781,17 @@
     "en": "Lucky Meetings, Small Miracles",
     "zh": "相遇与奇迹"
    },
-   "goal": "Tell how a chance meeting or a piece of luck changed something, and praise someone's courage.",
+   "goal": "Tell how a chance meeting or a piece of luck changed something, and praise someone’s courage.",
    "situation": "Telling a friend how two people met.",
    "new_words": 17,
    "grammar": [
     {
      "pattern": "偶然 vs 偶尔",
-     "note": "偶然 means \"by chance, unexpectedly\" and can be an adjective (很偶然). 偶尔 means \"occasionally\" and describes how often something happens. Don't mix up chance and frequency."
+     "note": "偶然 means “by chance, unexpectedly” and can be an adjective (很偶然). 偶尔 means “occasionally” and describes how often something happens. Don’t mix up chance and frequency."
     },
     {
      "pattern": "再……也……",
-     "note": "\"No matter how …, still …\". 再 comes before an adjective or verb and marks an extreme degree; 也 introduces what does not change. It is a compact form of 无论多么……也……."
+     "note": "“No matter how …, still …”. 再 comes before an adjective or verb and marks an extreme degree; 也 introduces what does not change. It is a compact form of 无论多么……也……."
     }
    ],
    "minutes": 53,
@@ -9028,7 +9028,7 @@
     ]
    },
    "teacher_talks": [
-    "A stranger isn't a strange person",
+    "A stranger isn’t a strange person",
     "When the weather wants your 命",
     "了不起 can bow or bite"
    ],
@@ -9053,7 +9053,7 @@
    "story": {
     "title": "The Box Is Opened, Part 2",
     "zh": "打开的盒子（下）",
-    "hook": "Grandma's voice is calm, her eyes are not. \"The tea is cold. I will change it.\""
+    "hook": "Grandma’s voice is calm, her eyes are not. “The tea is cold. I will change it.”"
    },
    "moved_words": 4,
    "brings_back": {
@@ -9113,8 +9113,8 @@
    },
    "to_build": [
     "4 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "14 of 47 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "14 of 47 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "请教",
@@ -9149,11 +9149,11 @@
    "grammar": [
     {
      "pattern": "何必……呢",
-     "note": "\"Why bother; there's no need to …\". A rhetorical question that gently advises someone against doing something. 何必呢 can also stand alone. It isn't used to ask for a real reason."
+     "note": "“Why bother; there’s no need to …”. A rhetorical question that gently advises someone against doing something. 何必呢 can also stand alone. It isn’t used to ask for a real reason."
     },
     {
      "pattern": "为……而……",
-     "note": "Links a purpose or cause to an action: \"for the sake of / because of … do …\". It is rather formal. The purpose or cause goes after 为 and the verb after 而."
+     "note": "Links a purpose or cause to an action: “for the sake of / because of … do …”. It is rather formal. The purpose or cause goes after 为 and the verb after 而."
     }
    ],
    "minutes": 52,
@@ -9460,9 +9460,9 @@
    },
    "to_build": [
     "2 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "14 of 47 returning words are not yet in this chapter's texts",
+    "14 of 47 returning words are not yet in this chapter’s texts",
     "Characters stop needs 1 more characters",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "饮食",
@@ -9497,11 +9497,11 @@
    "grammar": [
     {
      "pattern": "幸亏……，要不……",
-     "note": "\"Luckily …, otherwise …\". 幸亏 introduces the lucky condition and usually starts the sentence; 要不 (or 不然, 否则) introduces the bad result that was avoided."
+     "note": "“Luckily …, otherwise …”. 幸亏 introduces the lucky condition and usually starts the sentence; 要不 (or 不然, 否则) introduces the bad result that was avoided."
     },
     {
      "pattern": "verb + 来 + verb + 去",
-     "note": "\"Do again and again, back and forth\". It shows an action repeated many times, often before a conclusion or without much result: 想来想去, 找来找去. Both verbs must be the same."
+     "note": "“Do again and again, back and forth”. It shows an action repeated many times, often before a conclusion or without much result: 想来想去, 找来找去. Both verbs must be the same."
     }
    ],
    "minutes": 52,
@@ -9757,7 +9757,7 @@
    "story": {
     "title": "The Ugly Cake, Part 2",
     "zh": "丑蛋糕（下）",
-    "hook": "\"Zhou Ming? You want to find him?\""
+    "hook": "“Zhou Ming? You want to find him?”"
    },
    "moved_words": 2,
    "brings_back": {
@@ -9816,9 +9816,9 @@
    },
    "to_build": [
     "2 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "13 of 46 returning words are not yet in this chapter's texts",
+    "13 of 46 returning words are not yet in this chapter’s texts",
     "2 words have no second sentence",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "成分",
@@ -9847,16 +9847,16 @@
     "zh": "动一动"
    },
    "goal": "Say where you are stiff or sore, and talk about sleep, walking and getting stronger.",
-   "situation": "A desk worker's body complaining; a friend recommending exercise.",
+   "situation": "A desk worker’s body complaining; a friend recommending exercise.",
    "new_words": 16,
    "grammar": [
     {
      "pattern": "一旦……就……",
-     "note": "\"Once / if ever ... then ...\". 一旦 introduces something that may happen and has clear, often serious, results. It sounds weightier than 如果, so don't use it for small everyday conditions."
+     "note": "“Once / if ever ... then ...”. 一旦 introduces something that may happen and has clear, often serious, results. It sounds weightier than 如果, so don’t use it for small everyday conditions."
     },
     {
      "pattern": "A 对 B 有益",
-     "note": "\"A is good for B\". The person or thing that benefits goes after 对, before 有益. Don't say 有益身体 in everyday speech; say 对身体有益, or in writing 有益于身体."
+     "note": "“A is good for B”. The person or thing that benefits goes after 对, before 有益. Don’t say 有益身体 in everyday speech; say 对身体有益, or in writing 有益于身体."
     }
    ],
    "minutes": 52,
@@ -10113,7 +10113,7 @@
    "story": {
     "title": "Slower and Slower",
     "zh": "越来越慢的脚步",
-    "hook": "The teahouse goes silent. Grandma's legs give way."
+    "hook": "The teahouse goes silent. Grandma’s legs give way."
    },
    "moved_words": 2,
    "brings_back": {
@@ -10172,8 +10172,8 @@
    },
    "to_build": [
     "2 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "44 of 46 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "44 of 46 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "运气",
@@ -10238,11 +10238,11 @@
    "grammar": [
     {
      "pattern": "……，以免……",
-     "note": "\"So as to avoid / lest\". 以免 starts the second clause and is followed by the bad result you want to avoid. The result itself is not negated: say 以免着凉, not 以免不着凉."
+     "note": "“So as to avoid / lest”. 以免 starts the second clause and is followed by the bad result you want to avoid. The result itself is not negated: say 以免着凉, not 以免不着凉."
     },
     {
      "pattern": "随时 + 动词",
-     "note": "\"At any time, whenever needed\". 随时 goes before the verb, often with 可以, 会 or 能. Compare 及时 (promptly, in good time): 随时 means any moment is fine, while 及时 means not too late."
+     "note": "“At any time, whenever needed”. 随时 goes before the verb, often with 可以, 会 or 能. Compare 及时 (promptly, in good time): 随时 means any moment is fine, while 及时 means not too late."
     }
    ],
    "minutes": 52,
@@ -10449,7 +10449,7 @@
      {
       "photo": 6382998,
       "zh": "天太冷了，呼吸都变成了白气。",
-      "en": "It's so cold that breath turns into white mist.",
+      "en": "It’s so cold that breath turns into white mist.",
       "hint": "So cold you can see breath"
      },
      {
@@ -10504,7 +10504,7 @@
    "story": {
     "title": "Eight Minutes",
     "zh": "八分钟",
-    "hook": "Grandma opens her eyes: \"Do not turn off the teahouse lights.\""
+    "hook": "Grandma opens her eyes: “Do not turn off the teahouse lights.”"
    },
    "moved_words": 1,
    "brings_back": {
@@ -10564,8 +10564,8 @@
    },
    "to_build": [
     "1 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "30 of 47 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "30 of 47 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "主动",
@@ -10616,11 +10616,11 @@
    "grammar": [
     {
      "pattern": "临时 + 动词 / 临时 + 名词",
-     "note": "As an adverb, 临时 means \"at the last moment, unplanned\" (临时改时间). As an adjective it means \"temporary\" (临时工作). It does not mean \"for the time being\": for that, use 暂时 (暂时不能出院)."
+     "note": "As an adverb, 临时 means “at the last moment, unplanned” (临时改时间). As an adjective it means “temporary” (临时工作). It does not mean “for the time being”: for that, use 暂时 (暂时不能出院)."
     },
     {
      "pattern": "立即 / 立刻 / 马上",
-     "note": "All mean \"at once\". 立即 is formal, common in notices and orders; 立刻 is used in both speech and writing; 马上 is the most conversational and is looser, so it can also mean \"soon\" (马上就到春节了). 立即 and 立刻 cannot be used that way."
+     "note": "All mean “at once”. 立即 is formal, common in notices and orders; 立刻 is used in both speech and writing; 马上 is the most conversational and is looser, so it can also mean “soon” (马上就到春节了). 立即 and 立刻 cannot be used that way."
     }
    ],
    "minutes": 52,
@@ -10830,7 +10830,7 @@
      {
       "photo": 18623554,
       "zh": "门诊还没开门，一排椅子都空着。",
-      "en": "The outpatient clinic isn't open yet; the whole row of chairs is empty.",
+      "en": "The outpatient clinic isn’t open yet; the whole row of chairs is empty.",
       "hint": "Clinic not open, chairs all empty"
      },
      {
@@ -10855,7 +10855,7 @@
    },
    "teacher_talks": [
     "No 挂号, no doctor",
-    "Don't tell your boss you have a 疾病",
+    "Don’t tell your boss you have a 疾病",
     "后果 never brings good news"
    ],
    "role_play": [
@@ -10938,8 +10938,8 @@
    },
    "to_build": [
     "1 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "30 of 46 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "30 of 46 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "运气",
@@ -10990,11 +10990,11 @@
    "grammar": [
     {
      "pattern": "始终 vs 一直",
-     "note": "Both can mean \"all along\", but 始终 covers a period from its beginning to its end or to now. It is not followed by a length of time: 我一直等了三个小时 is fine, but 始终等了三个小时 is wrong. It also cannot refer to the future, while 一直 can."
+     "note": "Both can mean “all along”, but 始终 covers a period from its beginning to its end or to now. It is not followed by a length of time: 我一直等了三个小时 is fine, but 始终等了三个小时 is wrong. It also cannot refer to the future, while 一直 can."
     },
     {
      "pattern": "幸亏……，否则……",
-     "note": "\"Luckily ..., otherwise ...\". 幸亏 introduces the lucky fact that prevented something bad; 否则 (or 要不然 in speech) says what would have happened. 幸亏 usually comes at the start of the sentence."
+     "note": "“Luckily ..., otherwise ...”. 幸亏 introduces the lucky fact that prevented something bad; 否则 (or 要不然 in speech) says what would have happened. 幸亏 usually comes at the start of the sentence."
     }
    ],
    "minutes": 52,
@@ -11312,9 +11312,9 @@
    },
    "to_build": [
     "2 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "16 of 46 returning words are not yet in this chapter's texts",
+    "16 of 46 returning words are not yet in this chapter’s texts",
     "1 words have no second sentence",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "沉默",
@@ -11351,11 +11351,11 @@
    "grammar": [
     {
      "pattern": "在……（的）+ 名词 + 下",
-     "note": "\"Under / with (someone's help, care, treatment)\". The noun in the middle is usually an action noun such as 帮助, 照顾, 治疗, 鼓励 with whoever does it in front. The phrase normally comes before the main clause."
+     "note": "“Under / with (someone’s help, care, treatment)”. The noun in the middle is usually an action noun such as 帮助, 照顾, 治疗, 鼓励 with whoever does it in front. The phrase normally comes before the main clause."
     },
     {
      "pattern": "A 有助于 + 动词 / 名词",
-     "note": "\"A helps (to) ...\". 有助于 is followed directly by what is helped, with no 对: 有助于睡眠. It is fairly formal. With 有利 or 有益 you can use 对……有利 or 有利于……, but never 对……有助于."
+     "note": "“A helps (to) ...”. 有助于 is followed directly by what is helped, with no 对: 有助于睡眠. It is fairly formal. With 有利 or 有益 you can use 对……有利 or 有利于……, but never 对……有助于."
     }
    ],
    "minutes": 52,
@@ -11589,7 +11589,7 @@
     ]
    },
    "teacher_talks": [
-    "Please don't drink the 中医",
+    "Please don’t drink the 中医",
     "药, 药物, 药品: same pill?",
     "保持 or 坚持: calm or sweaty?"
    ],
@@ -11614,7 +11614,7 @@
    "story": {
     "title": "Worse than Medicine",
     "zh": "比中药还难喝",
-    "hook": "\"This teahouse,\" she says at last, \"I opened it with him.\""
+    "hook": "“This teahouse,” she says at last, “I opened it with him.”"
    },
    "moved_words": 4,
    "brings_back": {
@@ -11674,9 +11674,9 @@
    },
    "to_build": [
     "4 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "17 of 47 returning words are not yet in this chapter's texts",
+    "17 of 47 returning words are not yet in this chapter’s texts",
     "2 words have no second sentence",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "无效",
@@ -11718,7 +11718,7 @@
     },
     {
      "pattern": "A、B 及 C",
-     "note": "Formal \"and\", joining nouns or noun phrases, usually before the last item. The items before 及 are often the more important ones. It is mainly written, and it cannot join two clauses or sentences."
+     "note": "Formal “and”, joining nouns or noun phrases, usually before the last item. The items before 及 are often the more important ones. It is mainly written, and it cannot join two clauses or sentences."
     }
    ],
    "minutes": 52,
@@ -11910,8 +11910,8 @@
      {
       "photo": 11111068,
       "zh": "下棋加深了几位老人的友谊。",
-      "en": "Playing chess has deepened these old men's friendship.",
-      "hint": "Chess deepens the old men's friendship"
+      "en": "Playing chess has deepened these old men’s friendship.",
+      "hint": "Chess deepens the old men’s friendship"
      },
      {
       "photo": 8776834,
@@ -11946,7 +11946,7 @@
     ]
    },
    "teacher_talks": [
-    "需: \"need\" in a suit and tie",
+    "需: “need” in a suit and tie",
     "体验 or 经历: did you choose it?",
     "背: one character, two tones, one sore back"
    ],
@@ -12031,8 +12031,8 @@
    },
    "to_build": [
     "4 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "18 of 47 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "18 of 47 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "药品",
@@ -12071,11 +12071,11 @@
    "grammar": [
     {
      "pattern": "往返于 A 和 B 之间",
-     "note": "\"To travel back and forth between A and B\". 于 is a formal \"at / between\" placed after the verb. In speech you can also say 在 A 和 B 之间往返. 往返 already means \"there and back\", so 往返票 is a return ticket."
+     "note": "“To travel back and forth between A and B”. 于 is a formal “at / between” placed after the verb. In speech you can also say 在 A 和 B 之间往返. 往返 already means “there and back”, so 往返票 is a return ticket."
     },
     {
      "pattern": "眼看（就）要……了",
-     "note": "\"Any moment now, about to ...\". 眼看 adds urgency: the speaker can see it is about to happen, often with worry. The subject can go before or after 眼看, and the sentence normally ends with 了."
+     "note": "“Any moment now, about to ...”. 眼看 adds urgency: the speaker can see it is about to happen, often with worry. The subject can go before or after 眼看, and the sentence normally ends with 了."
     }
    ],
    "minutes": 54,
@@ -12339,7 +12339,7 @@
    "story": {
     "title": "A Bag of Pancakes",
     "zh": "一大包饼",
-    "hook": "The train leaves Beijing. In her bag: Zhou Ming's last letter."
+    "hook": "The train leaves Beijing. In her bag: Zhou Ming’s last letter."
    },
    "moved_words": 5,
    "brings_back": {
@@ -12398,8 +12398,8 @@
    },
    "to_build": [
     "5 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "44 of 46 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "44 of 46 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "医疗",
@@ -12464,7 +12464,7 @@
    "grammar": [
     {
      "pattern": "将近 / 大约 + 数量",
-     "note": "将近 means the number is almost reached but not passed: 将近两个小时 is a bit less than two hours. 大约 means \"about\", so the real number may be higher or lower. Neither is used together with 左右."
+     "note": "将近 means the number is almost reached but not passed: 将近两个小时 is a bit less than two hours. 大约 means “about”, so the real number may be higher or lower. Neither is used together with 左右."
     },
     {
      "pattern": "签名 / 签字 是 动宾词",
@@ -12669,7 +12669,7 @@
      {
       "photo": 4269517,
       "zh": "天快黑了，飞行员还在工作。",
-      "en": "It's getting dark, and the pilot is still at work.",
+      "en": "It’s getting dark, and the pilot is still at work.",
       "hint": "Pilot still working as night falls"
      },
      {
@@ -12792,9 +12792,9 @@
    },
    "to_build": [
     "3 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "29 of 49 returning words are not yet in this chapter's texts",
+    "29 of 49 returning words are not yet in this chapter’s texts",
     "2 words have no second sentence",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "治",
@@ -12844,11 +12844,11 @@
    "grammar": [
     {
      "pattern": "非……不可",
-     "note": "\"Must, absolutely have to; be bound to\". Put a verb phrase between 非 and 不可. It expresses strong necessity, a stubborn wish, or an outcome that seems certain. Do not add 必须 as well."
+     "note": "“Must, absolutely have to; be bound to”. Put a verb phrase between 非 and 不可. It expresses strong necessity, a stubborn wish, or an outcome that seems certain. Do not add 必须 as well."
     },
     {
      "pattern": "陆续 vs 纷纷",
-     "note": "陆续 means \"one after another\" over a period of time, with gaps. 纷纷 means many people act at about the same time, usually as a reaction, and it needs a plural subject. 陆续 can also be used for one person doing things in turn; 纷纷 cannot."
+     "note": "陆续 means “one after another” over a period of time, with gaps. 纷纷 means many people act at about the same time, usually as a reaction, and it needs a plural subject. 陆续 can also be used for one person doing things in turn; 纷纷 cannot."
     }
    ],
    "minutes": 52,
@@ -13107,7 +13107,7 @@
     }
    ],
    "story": {
-    "title": "The Street That Isn't There",
+    "title": "The Street That Isn’t There",
     "zh": "地图上没有的街",
     "hook": "His phone goes black. No battery, no map."
    },
@@ -13169,8 +13169,8 @@
    },
    "to_build": [
     "5 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "31 of 47 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "31 of 47 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "海关",
@@ -13222,7 +13222,7 @@
    "grammar": [
     {
      "pattern": "朝 / 向 / 往 + 方向",
-     "note": "All three can mean \"toward\" before a verb of movement. With people and body actions, use 朝 or 向 (朝我笑, 向他点头), not 往. With abstract verbs such as 学习, 道歉, 介绍, only 向 works. After a verb, use 向 or 往 (飞往, 走向), not 朝."
+     "note": "All three can mean “toward” before a verb of movement. With people and body actions, use 朝 or 向 (朝我笑, 向他点头), not 往. With abstract verbs such as 学习, 道歉, 介绍, only 向 works. After a verb, use 向 or 往 (飞往, 走向), not 朝."
     },
     {
      "pattern": "位于 vs 处于",
@@ -13437,7 +13437,7 @@
      {
       "photo": 4196877,
       "zh": "两个人戴着口罩，沿着水边散步。",
-      "en": "Two people in masks are strolling along the water's edge.",
+      "en": "Two people in masks are strolling along the water’s edge.",
       "hint": "Two masked people walking along the water"
      },
      {
@@ -13548,9 +13548,9 @@
    },
    "to_build": [
     "6 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "14 of 49 returning words are not yet in this chapter's texts",
+    "14 of 49 returning words are not yet in this chapter’s texts",
     "1 words have no second sentence",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "着凉",
@@ -13589,7 +13589,7 @@
     },
     {
      "pattern": "……期间",
-     "note": "\"During\". 期间 follows a noun or verb phrase naming an event or a stretch of time: 春节期间, 住院期间. It suggests a lasting period, so for a short moment use 的时候. 在 before it is optional."
+     "note": "“During”. 期间 follows a noun or verb phrase naming an event or a stretch of time: 春节期间, 住院期间. It suggests a lasting period, so for a short moment use 的时候. 在 before it is optional."
     }
    ],
    "minutes": 54,
@@ -13858,7 +13858,7 @@
    "story": {
     "title": "Nobody Home",
     "zh": "十二号的门",
-    "hook": "A voice at the door: \"Who are you looking for?\""
+    "hook": "A voice at the door: “Who are you looking for?”"
    },
    "moved_words": 5,
    "brings_back": {
@@ -13920,9 +13920,9 @@
    },
    "to_build": [
     "5 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "16 of 49 returning words are not yet in this chapter's texts",
+    "16 of 49 returning words are not yet in this chapter’s texts",
     "1 words have no second sentence",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "海关",
@@ -13959,11 +13959,11 @@
    "grammar": [
     {
      "pattern": "光……没有用，得……",
-     "note": "\"Just ... is no use; you have to ...\". 光 here is an adverb meaning \"only, just\" and goes before the verb. It is conversational and usually implies that something more is needed. 得 is pronounced děi, \"have to\"."
+     "note": "“Just ... is no use; you have to ...”. 光 here is an adverb meaning “only, just” and goes before the verb. It is conversational and usually implies that something more is needed. 得 is pronounced děi, “have to”."
     },
     {
      "pattern": "运用 vs 使用",
-     "note": "使用 is the general word for using tools, money, machines or services (使用手机). 运用 means applying something flexibly to a real situation, and its object is usually abstract: 运用知识, 运用方法. Don't say 运用手机 for everyday phone use."
+     "note": "使用 is the general word for using tools, money, machines or services (使用手机). 运用 means applying something flexibly to a real situation, and its object is usually abstract: 运用知识, 运用方法. Don’t say 运用手机 for everyday phone use."
     }
    ],
    "minutes": 54,
@@ -14173,7 +14173,7 @@
      {
       "photo": 10614535,
       "zh": "雾太大了，三个人看不清前面的情景。",
-      "en": "The fog is so thick that the three of them can't make out what lies ahead.",
+      "en": "The fog is so thick that the three of them can’t make out what lies ahead.",
       "hint": "Three people, thick fog, nothing visible ahead"
      }
     ]
@@ -14267,9 +14267,9 @@
    },
    "to_build": [
     "3 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "17 of 50 returning words are not yet in this chapter's texts",
+    "17 of 50 returning words are not yet in this chapter’s texts",
     "Characters stop needs 2 more characters",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "场所",
@@ -14302,7 +14302,7 @@
     "zh": "东西又涨价了"
    },
    "goal": "Say prices went up and by how much, add up a bill, top up a phone and ask about an exchange rate.",
-   "situation": "Paying bills and doing the month's sums.",
+   "situation": "Paying bills and doing the month’s sums.",
    "new_words": 20,
    "grammar": [
     {
@@ -14311,7 +14311,7 @@
     },
     {
      "pattern": "凭 + noun",
-     "note": "凭 introduces the document or grounds that entitle you to do something: 凭票, 凭身份证. In questions, 凭什么 means \"on what grounds?\" and sounds confrontational, so use it with care."
+     "note": "凭 introduces the document or grounds that entitle you to do something: 凭票, 凭身份证. In questions, 凭什么 means “on what grounds?” and sounds confrontational, so use it with care."
     }
    ],
    "minutes": 54,
@@ -14518,8 +14518,8 @@
      {
       "photo": 7054395,
       "zh": "我用计算器计算这个月的花费。",
-      "en": "I'm working out this month's spending on a calculator.",
-      "hint": "Working out the month's spending by calculator"
+      "en": "I’m working out this month’s spending on a calculator.",
+      "hint": "Working out the month’s spending by calculator"
      },
      {
       "photo": 11933549,
@@ -14639,9 +14639,9 @@
    },
    "to_build": [
     "4 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "50 of 53 returning words are not yet in this chapter's texts",
+    "50 of 53 returning words are not yet in this chapter’s texts",
     "2 words have no second sentence",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "返回",
@@ -15047,9 +15047,9 @@
    },
    "to_build": [
     "4 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "32 of 52 returning words are not yet in this chapter's texts",
+    "32 of 52 returning words are not yet in this chapter’s texts",
     "2 words have no second sentence",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "等于",
@@ -15102,11 +15102,11 @@
    "grammar": [
     {
      "pattern": "A 归 A，……",
-     "note": "Repeating a word around 归 concedes a point before giving the real one: \"yes, it's A, but…\". It is colloquial. The second clause often contains 可是, 但 or 还是, and it carries the speaker's actual view."
+     "note": "Repeating a word around 归 concedes a point before giving the real one: “yes, it’s A, but…”. It is colloquial. The second clause often contains 可是, 但 or 还是, and it carries the speaker’s actual view."
     },
     {
      "pattern": "白 + verb",
-     "note": "As an adverb, 白 before a verb means either \"in vain, with no result\" (白等, 白跑一趟) or \"without paying\" (白吃, 白送). Context decides which. It has nothing to do with the color white here."
+     "note": "As an adverb, 白 before a verb means either “in vain, with no result” (白等, 白跑一趟) or “without paying” (白吃, 白送). Context decides which. It has nothing to do with the color white here."
     }
    ],
    "minutes": 54,
@@ -15311,7 +15311,7 @@
      {
       "photo": 12943691,
       "zh": "这么多领带，不知道该选哪一条。",
-      "en": "So many ties: I don't know which one to choose.",
+      "en": "So many ties: I don’t know which one to choose.",
       "hint": "Too many ties to choose from"
      },
      {
@@ -15442,8 +15442,8 @@
    },
    "to_build": [
     "2 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "37 of 57 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "37 of 57 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "小型",
@@ -15505,7 +15505,7 @@
     },
     {
      "pattern": "之所以……，是因为……",
-     "note": "This puts the result first and then stresses the reason: \"the reason why… is that…\". 之所以 goes after the subject, never before it. It sounds more formal than 因为……所以……."
+     "note": "This puts the result first and then stresses the reason: “the reason why… is that…”. 之所以 goes after the subject, never before it. It sounds more formal than 因为……所以……."
     }
    ],
    "minutes": 56,
@@ -15838,8 +15838,8 @@
    },
    "to_build": [
     "3 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "19 of 57 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "19 of 57 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "等于",
@@ -15883,7 +15883,7 @@
     },
     {
      "pattern": "据 + source + verb，……",
-     "note": "据 cites where information comes from: 据报道, 据了解, 据他介绍. It normally needs a verb such as 说, 介绍 or 报道 after the source. 据说 is a fixed word meaning \"people say\", with no source named."
+     "note": "据 cites where information comes from: 据报道, 据了解, 据他介绍. It normally needs a verb such as 说, 介绍 or 报道 after the source. 据说 is a fixed word meaning “people say”, with no source named."
     }
    ],
    "minutes": 55,
@@ -16149,7 +16149,7 @@
    "story": {
     "title": "The Man in the Gray Suit",
     "zh": "穿灰色西装的客人",
-    "hook": "Mr. Zhao makes an offer. Uncle Wang's spoon hits the floor."
+    "hook": "Mr. Zhao makes an offer. Uncle Wang’s spoon hits the floor."
    },
    "moved_words": 6,
    "brings_back": {
@@ -16220,9 +16220,9 @@
    },
    "to_build": [
     "6 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "18 of 58 returning words are not yet in this chapter's texts",
+    "18 of 58 returning words are not yet in this chapter’s texts",
     "2 words have no second sentence",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "小型",
@@ -16265,7 +16265,7 @@
     },
     {
      "pattern": "宁可……，也不……",
-     "note": "You accept the first, unpleasant option in order to avoid the second, which is worse: \"would rather… than…\". The rejected choice follows 也不. Don't use it for a simple preference between two good things; use 更喜欢 for that."
+     "note": "You accept the first, unpleasant option in order to avoid the second, which is worse: “would rather… than…”. The rejected choice follows 也不. Don’t use it for a simple preference between two good things; use 更喜欢 for that."
     }
    ],
    "minutes": 54,
@@ -16529,7 +16529,7 @@
    "story": {
     "title": "The Card Under the Cup",
     "zh": "杯子下面的名片",
-    "hook": "Under the cup is a card: \"The price can be discussed.\""
+    "hook": "Under the cup is a card: “The price can be discussed.”"
    },
    "moved_words": 0,
    "brings_back": {
@@ -16600,8 +16600,8 @@
     ]
    },
    "to_build": [
-    "18 of 59 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "18 of 59 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "商务",
@@ -16640,11 +16640,11 @@
    "grammar": [
     {
      "pattern": "要么……，要么……",
-     "note": "This presents two options and says that it must be one or the other. It is stronger than 或者, and it is used in statements, not in questions; to ask \"A or B?\" use 还是."
+     "note": "This presents two options and says that it must be one or the other. It is stronger than 或者, and it is used in statements, not in questions; to ask “A or B?” use 还是."
     },
     {
      "pattern": "由 + person + verb",
-     "note": "由 marks who is responsible for doing something: \"it is up to / done by…\". Unlike 被, it carries no idea of something being suffered; it is common in formal arrangements with verbs like 负责, 担任, 主持 and 决定."
+     "note": "由 marks who is responsible for doing something: “it is up to / done by…”. Unlike 被, it carries no idea of something being suffered; it is common in formal arrangements with verbs like 负责, 担任, 主持 and 决定."
     }
    ],
    "minutes": 52,
@@ -16876,7 +16876,7 @@
      {
       "photo": 5668859,
       "zh": "他握着对方的手，欢迎新来的人才。",
-      "en": "He shakes the other person's hand, welcoming the new talent.",
+      "en": "He shakes the other person’s hand, welcoming the new talent.",
       "hint": "A handshake to welcome the new talent"
      }
     ]
@@ -16978,8 +16978,8 @@
    },
    "to_build": [
     "2 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "55 of 58 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "55 of 58 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "交易",
@@ -17055,11 +17055,11 @@
    "grammar": [
     {
      "pattern": "以……为……",
-     "note": "A formal frame meaning \"take… as…\". Common fillers after 为 are 主题, 主, 中心 and 目标. In everyday speech people say 把……当作…… instead."
+     "note": "A formal frame meaning “take… as…”. Common fillers after 为 are 主题, 主, 中心 and 目标. In everyday speech people say 把……当作…… instead."
     },
     {
      "pattern": "在……（的）……下",
-     "note": "This frame gives the conditions or help under which something happens; typical nouns inside it are 帮助, 领导, 指导, 影响 and 努力. Don't leave out 下, and put the result in the main clause."
+     "note": "This frame gives the conditions or help under which something happens; typical nouns inside it are 帮助, 领导, 指导, 影响 and 努力. Don’t leave out 下, and put the result in the main clause."
     }
    ],
    "minutes": 52,
@@ -17260,8 +17260,8 @@
      {
       "photo": 4331578,
       "zh": "话筒准备好了，主持大会的人还没来。",
-      "en": "The microphone is ready, but whoever is chairing the conference hasn't arrived.",
-      "hint": "Microphone ready; the conference host hasn't come"
+      "en": "The microphone is ready, but whoever is chairing the conference hasn’t arrived.",
+      "hint": "Microphone ready; the conference host hasn’t come"
      },
      {
       "photo": 16516563,
@@ -17390,8 +17390,8 @@
    },
    "to_build": [
     "2 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "38 of 56 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "38 of 56 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "数据",
@@ -17450,7 +17450,7 @@
    "grammar": [
     {
      "pattern": "再……也……",
-     "note": "\"No matter how… / however…\": 再 + adjective or verb states an extreme condition, and 也 introduces what still holds true. The 也 cannot be dropped. It works for both imagined and real situations."
+     "note": "“No matter how… / however…”: 再 + adjective or verb states an extreme condition, and 也 introduces what still holds true. The 也 cannot be dropped. It works for both imagined and real situations."
     },
     {
      "pattern": "对……进行 + two-syllable verb",
@@ -17649,7 +17649,7 @@
       "photo": 5149635,
       "zh": "老师正在指导小女孩跳舞。",
       "en": "The teacher is coaching the little girl in her dancing.",
-      "hint": "A teacher coaching a little girl's dancing"
+      "hint": "A teacher coaching a little girl’s dancing"
      },
      {
       "photo": 6328844,
@@ -17758,9 +17758,9 @@
    },
    "to_build": [
     "5 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "37 of 54 returning words are not yet in this chapter's texts",
+    "37 of 54 returning words are not yet in this chapter’s texts",
     "Characters stop needs 2 more characters",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "交易",
@@ -17818,11 +17818,11 @@
    "grammar": [
     {
      "pattern": "与其……，不如……",
-     "note": "\"Rather than A, better B.\" The speaker compares two options and recommends the second one. Note the order: the rejected option comes first, after 与其. With 宁可……也不…… the chosen option comes first."
+     "note": "“Rather than A, better B.” The speaker compares two options and recommends the second one. Note the order: the rejected option comes first, after 与其. With 宁可……也不…… the chosen option comes first."
     },
     {
      "pattern": "一提起……就……",
-     "note": "\"Whenever… is mentioned, (someone) immediately…\". It describes a habitual reaction, so it is usually about feelings or talk. 提起 is followed directly by the topic, with no 关于."
+     "note": "“Whenever… is mentioned, (someone) immediately…”. It describes a habitual reaction, so it is usually about feelings or talk. 提起 is followed directly by the topic, with no 关于."
     }
    ],
    "minutes": 52,
@@ -18079,7 +18079,7 @@
    "story": {
     "title": "An Answer in the Dark",
     "zh": "停电的时候",
-    "hook": "Grandma does not mention Shanghai. \"Silly child, the tea is cold.\""
+    "hook": "Grandma does not mention Shanghai. “Silly child, the tea is cold.”"
    },
    "moved_words": 3,
    "brings_back": {
@@ -18143,9 +18143,9 @@
    },
    "to_build": [
     "3 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "18 of 51 returning words are not yet in this chapter's texts",
+    "18 of 51 returning words are not yet in this chapter’s texts",
     "2 words have no second sentence",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "便利",
@@ -18184,11 +18184,11 @@
    "grammar": [
     {
      "pattern": "为……而……",
-     "note": "为 gives the goal or cause, and 而 links it to the action: \"do… for the sake of / because of…\". It is a written-style pattern. The word after 而 is typically a verb such as 奋斗, 努力, 高兴 or 生气."
+     "note": "为 gives the goal or cause, and 而 links it to the action: “do… for the sake of / because of…”. It is a written-style pattern. The word after 而 is typically a verb such as 奋斗, 努力, 高兴 or 生气."
     },
     {
      "pattern": "不是……，而是……",
-     "note": "\"Not A but B\": it rejects one idea and replaces it with the right one. The two parts should have the same structure. Don't confuse it with 不是……就是……, which means \"either… or…\"."
+     "note": "“Not A but B”: it rejects one idea and replaces it with the right one. The two parts should have the same structure. Don’t confuse it with 不是……就是……, which means “either… or…”."
     }
    ],
    "minutes": 52,
@@ -18371,14 +18371,14 @@
      {
       "photo": 18162493,
       "zh": "这项工程还没有完成，楼还在盖。",
-      "en": "This construction project isn't finished: the building is still going up.",
+      "en": "This construction project isn’t finished: the building is still going up.",
       "hint": "Construction unfinished; the building is still rising"
      },
      {
       "photo": 5529569,
       "zh": "这一篮葡萄是今年的成果。",
-      "en": "This basket of grapes is this year's result.",
-      "hint": "A basket of grapes: this year's results"
+      "en": "This basket of grapes is this year’s result.",
+      "hint": "A basket of grapes: this year’s results"
      },
      {
       "photo": 1640765,
@@ -18491,9 +18491,9 @@
    },
    "to_build": [
     "3 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "19 of 51 returning words are not yet in this chapter's texts",
+    "19 of 51 returning words are not yet in this chapter’s texts",
     "Characters stop needs 2 more characters",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "当前",
@@ -18533,11 +18533,11 @@
    "grammar": [
     {
      "pattern": "自……以来",
-     "note": "\"Ever since…\": it marks a starting point in the past, and the situation continues up to now. The main clause often has 一直 or 越来越. It is more formal than 从……到现在."
+     "note": "“Ever since…”: it marks a starting point in the past, and the situation continues up to now. The main clause often has 一直 or 越来越. It is more formal than 从……到现在."
     },
     {
      "pattern": "哪怕……，也……",
-     "note": "\"Even if…, still…\": 哪怕 gives an extreme or hypothetical case, and 也 (or 都) shows that the result doesn't change. It means the same as 即使 but is more colloquial and more emphatic."
+     "note": "“Even if…, still…”: 哪怕 gives an extreme or hypothetical case, and 也 (or 都) shows that the result doesn’t change. It means the same as 即使 but is more colloquial and more emphatic."
     }
    ],
    "minutes": 52,
@@ -18711,7 +18711,7 @@
      {
       "photo": 19045886,
       "zh": "这个房间的窗户面向大海。",
-      "en": "This room's window faces the sea.",
+      "en": "This room’s window faces the sea.",
       "hint": "A room whose window faces the sea"
      },
      {
@@ -18748,7 +18748,7 @@
    "story": {
     "title": "The Old Key",
     "zh": "欢迎加入",
-    "hook": "She puts a key in his hand: \"Welcome aboard.\""
+    "hook": "She puts a key in his hand: “Welcome aboard.”"
    },
    "moved_words": 1,
    "brings_back": {
@@ -18813,10 +18813,10 @@
    },
    "to_build": [
     "1 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "20 of 52 returning words are not yet in this chapter's texts",
+    "20 of 52 returning words are not yet in this chapter’s texts",
     "1 words have no second sentence",
     "Characters stop needs 4 more characters",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "朵",
@@ -18857,7 +18857,7 @@
    "grammar": [
     {
      "pattern": "预计……将……",
-     "note": "A formal way to make a forecast based on facts or figures: \"is expected to\". The subject can come before 预计 or be left out. Do not use it for personal hopes or plans; use 希望 or 打算 instead."
+     "note": "A formal way to make a forecast based on facts or figures: “is expected to”. The subject can come before 预计 or be left out. Do not use it for personal hopes or plans; use 希望 or 打算 instead."
     },
     {
      "pattern": "自……至……",
@@ -19050,7 +19050,7 @@
      {
       "photo": 16647820,
       "zh": "这家企业的大楼全是玻璃。",
-      "en": "This company's building is all glass.",
+      "en": "This company’s building is all glass.",
       "hint": "A company building made of glass"
      },
      {
@@ -19087,7 +19087,7 @@
    "story": {
     "title": "The Tea Runs Out",
     "zh": "茶叶不够了",
-    "hook": "The manager waits for her \"yes\". She does not say a word."
+    "hook": "The manager waits for her “yes”. She does not say a word."
    },
    "moved_words": 7,
    "brings_back": {
@@ -19150,9 +19150,9 @@
    },
    "to_build": [
     "7 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "47 of 50 returning words are not yet in this chapter's texts",
+    "47 of 50 returning words are not yet in this chapter’s texts",
     "Characters stop needs 3 more characters",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "成立",
@@ -19220,11 +19220,11 @@
    "grammar": [
     {
      "pattern": "增加 / 扩大 + 了…… vs 到……",
-     "note": "After verbs of change, 了 + number gives the size of the change (\"by\"), while 到 + number gives the final result (\"to\"). Mixing them up changes the meaning completely."
+     "note": "After verbs of change, 了 + number gives the size of the change (“by”), while 到 + number gives the final result (“to”). Mixing them up changes the meaning completely."
     },
     {
      "pattern": "以……为……",
-     "note": "\"To take … as …\". It is fairly formal and describes what something is based on or centered around, as in 以……为主 (mainly). 以 here is not the 以 of 以前 or 以后."
+     "note": "“To take … as …”. It is fairly formal and describes what something is based on or centered around, as in 以……为主 (mainly). 以 here is not the 以 of 以前 or 以后."
     }
    ],
    "minutes": 52,
@@ -19438,7 +19438,7 @@
       "photo": 7680744,
       "zh": "她正在统计这个月花了多少钱。",
       "en": "She is adding up how much she spent this month.",
-      "hint": "Adding up this month's spending"
+      "hint": "Adding up this month’s spending"
      },
      {
       "photo": 16659262,
@@ -19543,8 +19543,8 @@
    },
    "to_build": [
     "4 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "31 of 50 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "31 of 50 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "离职",
@@ -19596,7 +19596,7 @@
    "grammar": [
     {
      "pattern": "动词 + 自 (产自 / 来自 / 寄自)",
-     "note": "自 after a verb means \"from\" and marks the origin. It is more formal than 从. Because 自 already means \"from\", do not add 从 as well: say 来自中国, not 从来自中国."
+     "note": "自 after a verb means “from” and marks the origin. It is more formal than 从. Because 自 already means “from”, do not add 从 as well: say 来自中国, not 从来自中国."
     },
     {
      "pattern": "由 + 人 / 机构 + 动词",
@@ -19782,7 +19782,7 @@
      {
       "photo": 17536089,
       "zh": "这杯茶泡得很浓，颜色很深。",
-      "en": "This tea has been brewed strong; it's very dark.",
+      "en": "This tea has been brewed strong; it’s very dark.",
       "hint": "Strong, dark glass of tea"
      },
      {
@@ -19838,7 +19838,7 @@
    "story": {
     "title": "Into the Fog",
     "zh": "雾里的茶山",
-    "hook": "A woman's voice behind them: \"A machine cannot make this taste.\""
+    "hook": "A woman’s voice behind them: “A machine cannot make this taste.”"
    },
    "moved_words": 2,
    "brings_back": {
@@ -19895,10 +19895,10 @@
    },
    "to_build": [
     "2 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "29 of 44 returning words are not yet in this chapter's texts",
+    "29 of 44 returning words are not yet in this chapter’s texts",
     "1 words have no second sentence",
     "Characters stop needs 2 more characters",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "成立",
@@ -19948,11 +19948,11 @@
    "grammar": [
     {
      "pattern": "一方面……，另一方面……",
-     "note": "\"On the one hand …, on the other hand …\". It lists two sides or two reasons that exist together. They need not contradict each other, and often 也 or 又 appears in the second part."
+     "note": "“On the one hand …, on the other hand …”. It lists two sides or two reasons that exist together. They need not contradict each other, and often 也 or 又 appears in the second part."
     },
     {
      "pattern": "缺乏 vs 缺少",
-     "note": "Both mean \"to lack\". 缺乏 goes with abstract things such as 经验, 信心 or 耐心 and never takes a number. 缺少 also works for people or things you can count."
+     "note": "Both mean “to lack”. 缺乏 goes with abstract things such as 经验, 信心 or 耐心 and never takes a number. 缺少 also works for people or things you can count."
     }
    ],
    "minutes": 54,
@@ -20160,7 +20160,7 @@
      {
       "photo": 12688884,
       "zh": "这座城市的经济非常发达。",
-      "en": "This city's economy is highly developed.",
+      "en": "This city’s economy is highly developed.",
       "hint": "A city with a booming economy"
      },
      {
@@ -20203,7 +20203,7 @@
    "story": {
     "title": "The Dropped Cup",
     "zh": "掉在地上的茶杯",
-    "hook": "The woman's smile goes. Her cup falls to the floor."
+    "hook": "The woman’s smile goes. Her cup falls to the floor."
    },
    "moved_words": 6,
    "brings_back": {
@@ -20265,9 +20265,9 @@
    },
    "to_build": [
     "6 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "15 of 49 returning words are not yet in this chapter's texts",
+    "15 of 49 returning words are not yet in this chapter’s texts",
     "Characters stop needs 1 more characters",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "农业",
@@ -20303,11 +20303,11 @@
    "grammar": [
     {
      "pattern": "由……组成 / 构成",
-     "note": "\"To be made up of …\". The whole comes first, then 由 + the parts, then the verb. 组成 is common for groups of people or parts; 构成 sounds more formal and also suits abstract things."
+     "note": "“To be made up of …”. The whole comes first, then 由 + the parts, then the verb. 组成 is common for groups of people or parts; 构成 sounds more formal and also suits abstract things."
     },
     {
      "pattern": "把 A 和 B 结合起来",
-     "note": "\"To combine A and B\". Here 起来 shows separate things being brought together, as in 集中起来 and 加起来. Do not forget 起来 when the 把 sentence ends with 结合."
+     "note": "“To combine A and B”. Here 起来 shows separate things being brought together, as in 集中起来 and 加起来. Do not forget 起来 when the 把 sentence ends with 结合."
     }
    ],
    "minutes": 52,
@@ -20501,7 +20501,7 @@
       "photo": 19701833,
       "zh": "这座老房子的木头结构很复杂。",
       "en": "The wooden structure of this old building is very complex.",
-      "hint": "Old building's complicated wooden structure"
+      "hint": "Old building’s complicated wooden structure"
      },
      {
       "photo": 9618126,
@@ -20616,9 +20616,9 @@
    },
    "to_build": [
     "3 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "15 of 47 returning words are not yet in this chapter's texts",
+    "15 of 47 returning words are not yet in this chapter’s texts",
     "Characters stop needs 1 more characters",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "承受",
@@ -20654,11 +20654,11 @@
    "grammar": [
     {
      "pattern": "……，从而……",
-     "note": "\"Thereby, thus\". It introduces the result of the action just mentioned. It is formal, starts the second clause, and normally shares the subject of the first clause, so do not put a new subject after it."
+     "note": "“Thereby, thus”. It introduces the result of the action just mentioned. It is formal, starts the second clause, and normally shares the subject of the first clause, so do not put a new subject after it."
     },
     {
      "pattern": "到……为止",
-     "note": "\"Up to, until\". It marks the end point of a period or an amount. 到目前为止 (so far) is a very common set phrase. In notices, 到……止 is a shorter formal version."
+     "note": "“Up to, until”. It marks the end point of a period or an amount. 到目前为止 (so far) is a very common set phrase. In notices, 到……止 is a shorter formal version."
     }
    ],
    "minutes": 52,
@@ -20882,7 +20882,7 @@
    "story": {
     "title": "A Name on the Contract",
     "zh": "合同上的名字",
-    "hook": "\"The tea garden's gate stays open to you.\""
+    "hook": "“The tea garden’s gate stays open to you.”"
    },
    "moved_words": 1,
    "brings_back": {
@@ -20941,9 +20941,9 @@
    },
    "to_build": [
     "1 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "15 of 46 returning words are not yet in this chapter's texts",
+    "15 of 46 returning words are not yet in this chapter’s texts",
     "Characters stop needs 3 more characters",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "农业",
@@ -20979,7 +20979,7 @@
    "grammar": [
     {
      "pattern": "把 A + 念 / 写 / 看 + 成 B",
-     "note": "\"To read / write / see A as B\", usually by mistake. 成 shows what A turns into, so it must be followed by B. The 把 structure is needed here because A changes into something else."
+     "note": "“To read / write / see A as B”, usually by mistake. 成 shows what A turns into, so it must be followed by B. The 把 structure is needed here because A changes into something else."
     },
     {
      "pattern": "反复 vs 重复",
@@ -21206,8 +21206,8 @@
      {
       "photo": 18528942,
       "zh": "红灯的时候不能走，这是常识。",
-      "en": "You don't cross on a red light; that's common sense.",
-      "hint": "Don't walk on red: common sense"
+      "en": "You don’t cross on a red light; that’s common sense.",
+      "hint": "Don’t walk on red: common sense"
      },
      {
       "photo": 16791328,
@@ -21218,7 +21218,7 @@
     ]
    },
    "teacher_talks": [
-    "Is it the word's sound or yours?",
+    "Is it the word’s sound or yours?",
     "Think before you send a 60-second 语音",
     "You can 拼 a taxi, too"
    ],
@@ -21304,8 +21304,8 @@
    },
    "to_build": [
     "3 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "45 of 48 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "45 of 48 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "中期",
@@ -21371,11 +21371,11 @@
    "grammar": [
     {
      "pattern": "凡是……都……",
-     "note": "\"Every single one that …\". 凡是 goes at the very beginning and covers all members of a group with no exception; 都 is needed in the second part."
+     "note": "“Every single one that …”. 凡是 goes at the very beginning and covers all members of a group with no exception; 都 is needed in the second part."
     },
     {
      "pattern": "不是……，而是……",
-     "note": "\"Not … but rather …\". The first part is denied and the second is the truth. Compare 不是……就是……, which means \"either … or …\"."
+     "note": "“Not … but rather …”. The first part is denied and the second is the truth. Compare 不是……就是……, which means “either … or …”."
     }
    ],
    "minutes": 52,
@@ -21610,7 +21610,7 @@
    "teacher_talks": [
     "Who may give a 讲话?",
     "道理 is good, 大道理 is not",
-    "You don't 分享 an apartment"
+    "You don’t 分享 an apartment"
    ],
    "role_play": [
     {
@@ -21633,7 +21633,7 @@
    "story": {
     "title": "A Hundred New Names",
     "zh": "一百个人报名",
-    "hook": "Over a hundred people have signed up. \"Quick, more textbooks!\""
+    "hook": "Over a hundred people have signed up. “Quick, more textbooks!”"
    },
    "moved_words": 3,
    "brings_back": {
@@ -21688,8 +21688,8 @@
    },
    "to_build": [
     "3 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "28 of 42 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "28 of 42 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "组合",
@@ -21738,7 +21738,7 @@
    "grammar": [
     {
      "pattern": "一旦……就……",
-     "note": "\"Once …, then …\". It stresses that when something happens, the result follows at once or is hard to undo. The first part is often a condition that has not happened yet."
+     "note": "“Once …, then …”. It stresses that when something happens, the result follows at once or is hard to undo. The first part is often a condition that has not happened yet."
     },
     {
      "pattern": "调查显示 / 表明，…… vs 反映了……",
@@ -21968,13 +21968,13 @@
      {
       "photo": 9258380,
       "zh": "新学年还没开始，教室是空的。",
-      "en": "The new school year hasn't started; the classroom is empty.",
+      "en": "The new school year hasn’t started; the classroom is empty.",
       "hint": "Empty classroom before the new school year"
      }
     ]
    },
    "teacher_talks": [
-    "You can't 及格 an exam",
+    "You can’t 及格 an exam",
     "学历 is a level, not a school",
     "问, 询问, 咨询: how serious is it?"
    ],
@@ -22059,9 +22059,9 @@
    },
    "to_build": [
     "7 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "28 of 47 returning words are not yet in this chapter's texts",
+    "28 of 47 returning words are not yet in this chapter’s texts",
     "1 words have no second sentence",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "中期",
@@ -22110,7 +22110,7 @@
    "grammar": [
     {
      "pattern": "从……来看",
-     "note": "\"Judging from …, from the point of view of …\". It gives the basis for a judgment and is followed by a comma and the conclusion. It is about evidence; for a person's opinion use 在……看来."
+     "note": "“Judging from …, from the point of view of …”. It gives the basis for a judgment and is followed by a comma and the conclusion. It is about evidence; for a person’s opinion use 在……看来."
     },
     {
      "pattern": "动词 + 下来",
@@ -22337,7 +22337,7 @@
    "story": {
     "title": "Until the Sun Came Up",
     "zh": "一直写到天亮",
-    "hook": "\"There is a lot to revise,\" the teacher says, \"but now I want to visit that teahouse.\""
+    "hook": "“There is a lot to revise,” the teacher says, “but now I want to visit that teahouse.”"
    },
    "moved_words": 4,
    "brings_back": {
@@ -22392,10 +22392,10 @@
    },
    "to_build": [
     "4 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "14 of 42 returning words are not yet in this chapter's texts",
+    "14 of 42 returning words are not yet in this chapter’s texts",
     "1 words have no second sentence",
     "Characters stop needs 3 more characters",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "统计",
@@ -22430,11 +22430,11 @@
    "grammar": [
     {
      "pattern": "……到……的程度",
-     "note": "\"To the point / degree that …\". An adjective or verb comes before 到, and a clause describing the extreme comes before 的程度. It is stronger and more vivid than simply using 很 or 非常."
+     "note": "“To the point / degree that …”. An adjective or verb comes before 到, and a clause describing the extreme comes before 的程度. It is stronger and more vivid than simply using 很 or 非常."
     },
     {
      "pattern": "难怪……，（原来）……",
-     "note": "\"No wonder …\". Use it when you have just found out the reason for something that puzzled you. The reason can come before or after; it is often introduced by 原来."
+     "note": "“No wonder …”. Use it when you have just found out the reason for something that puzzled you. The reason can come before or after; it is often introduced by 原来."
     }
    ],
    "minutes": 50,
@@ -22626,7 +22626,7 @@
       "photo": 19901924,
       "zh": "一片叶子落在水的表面。",
       "en": "A leaf has fallen on the surface of the water.",
-      "hint": "A leaf on the water's surface"
+      "hint": "A leaf on the water’s surface"
      },
      {
       "photo": 10117905,
@@ -22726,9 +22726,9 @@
    },
    "to_build": [
     "2 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "17 of 45 returning words are not yet in this chapter's texts",
+    "17 of 45 returning words are not yet in this chapter’s texts",
     "Characters stop needs 2 more characters",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "标题",
@@ -22766,11 +22766,11 @@
    "grammar": [
     {
      "pattern": "与其……，不如……",
-     "note": "\"Rather than …, it would be better to …\". The speaker compares two choices and prefers the second one, after 不如. With 说, as in 与其说……不如说……, it means \"not so much … as …\"."
+     "note": "“Rather than …, it would be better to …”. The speaker compares two choices and prefers the second one, after 不如. With 说, as in 与其说……不如说……, it means “not so much … as …”."
     },
     {
      "pattern": "要不是……，就……",
-     "note": "\"If it hadn't been for …\". It describes something that really did happen and imagines the opposite result. 就 goes after the subject of the second part."
+     "note": "“If it hadn’t been for …”. It describes something that really did happen and imagines the opposite result. 就 goes after the subject of the second part."
     }
    ],
    "minutes": 50,
@@ -23072,9 +23072,9 @@
    },
    "to_build": [
     "4 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "18 of 45 returning words are not yet in this chapter's texts",
+    "18 of 45 returning words are not yet in this chapter’s texts",
     "Characters stop needs 1 more characters",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "研制",
@@ -23117,7 +23117,7 @@
     },
     {
      "pattern": "在……方面",
-     "note": "\"In the area of…\", \"when it comes to…\". It limits what you say to one field. Put it before the verb, or at the start of the sentence, and do not drop 方面."
+     "note": "“In the area of…”, “when it comes to…”. It limits what you say to one field. Put it before the verb, or at the start of the sentence, and do not drop 方面."
     }
    ],
    "minutes": 52,
@@ -23431,8 +23431,8 @@
     ]
    },
    "to_build": [
-    "39 of 41 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "39 of 41 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "思想",
@@ -23486,17 +23486,17 @@
     "en": "Our First App",
     "zh": "第一个用户"
    },
-   "goal": "Download, register, log in, scan a code and explain what an app's functions do.",
+   "goal": "Download, register, log in, scan a code and explain what an app’s functions do.",
    "situation": "Helping someone older with a new app.",
    "new_words": 16,
    "grammar": [
     {
      "pattern": "动词 + 起来 + 形容词",
-     "note": "Gives your impression when you actually do something: \"it is … to use / to do\". 起来 here does not mean \"start\" or \"up\". The adjective usually takes 很, 更, 真 or a comparison."
+     "note": "Gives your impression when you actually do something: “it is … to use / to do”. 起来 here does not mean “start” or “up”. The adjective usually takes 很, 更, 真 or a comparison."
     },
     {
      "pattern": "非……不可",
-     "note": "\"Must\", \"have no choice but to\". Stronger than 必须 and mostly spoken. The verb goes between 非 and 不可, and although it looks negative the meaning is positive."
+     "note": "“Must”, “have no choice but to”. Stronger than 必须 and mostly spoken. The verb goes between 非 and 不可, and although it looks negative the meaning is positive."
     }
    ],
    "minutes": 52,
@@ -23754,7 +23754,7 @@
    "story": {
     "title": "Twenty People, One Table",
     "zh": "二十个人一张桌子",
-    "hook": "\"The software needs an upgrade,\" a customer wrote. \"Grandma's tea does not.\""
+    "hook": "“The software needs an upgrade,” a customer wrote. “Grandma’s tea does not.”"
    },
    "moved_words": 0,
    "brings_back": {
@@ -23809,8 +23809,8 @@
     ]
    },
    "to_build": [
-    "24 of 43 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "24 of 43 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "测试",
@@ -23846,7 +23846,7 @@
    "en": "Sell and serve online",
    "zh": "在网上卖东西",
    "was": {
-    "en": "We're Live",
+    "en": "We’re Live",
     "zh": "我们直播了"
    },
    "goal": "Talk about live selling, customers, credit and getting connected.",
@@ -23855,11 +23855,11 @@
    "grammar": [
     {
      "pattern": "在……的同时",
-     "note": "\"While…, at the same time\". It joins two things done in the same period, often where the second balances or adds to the first. More formal than 一边……一边……."
+     "note": "“While…, at the same time”. It joins two things done in the same period, often where the second balances or adds to the first. More formal than 一边……一边……."
     },
     {
      "pattern": "除非……，否则……",
-     "note": "\"Unless…, otherwise…\". 除非 gives the only condition that would change things, and 否则 gives what happens without it. In speech, 不然 can replace 否则."
+     "note": "“Unless…, otherwise…”. 除非 gives the only condition that would change things, and 否则 gives what happens without it. In speech, 不然 can replace 否则."
     }
    ],
    "minutes": 53,
@@ -24164,9 +24164,9 @@
    },
    "to_build": [
     "1 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "25 of 41 returning words are not yet in this chapter's texts",
+    "25 of 41 returning words are not yet in this chapter’s texts",
     "Characters stop needs 1 more characters",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "思想",
@@ -24212,11 +24212,11 @@
    "grammar": [
     {
      "pattern": "……，以便……",
-     "note": "\"So that…\", \"in order to make it easy to…\". It introduces the second clause and gives the useful result of the first. It is formal, and it cannot begin the whole sentence; use 为了 for that."
+     "note": "“So that…”, “in order to make it easy to…”. It introduces the second clause and gives the useful result of the first. It is formal, and it cannot begin the whole sentence; use 为了 for that."
     },
     {
      "pattern": "一旦……，就……",
-     "note": "\"Once…, then…\". 一旦 introduces a possible event with important or lasting results, so it often appears in warnings. For small everyday things use 一……就…… or 如果 instead."
+     "note": "“Once…, then…”. 一旦 introduces a possible event with important or lasting results, so it often appears in warnings. For small everyday things use 一……就…… or 如果 instead."
     }
    ],
    "minutes": 51,
@@ -24471,7 +24471,7 @@
    "story": {
     "title": "A False Review",
     "zh": "一条假评论",
-    "hook": "\"Whether the tea is good,\" Grandma says, \"let people come and see.\""
+    "hook": "“Whether the tea is good,” Grandma says, “let people come and see.”"
    },
    "moved_words": 1,
    "brings_back": {
@@ -24532,9 +24532,9 @@
    },
    "to_build": [
     "1 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "14 of 48 returning words are not yet in this chapter's texts",
+    "14 of 48 returning words are not yet in this chapter’s texts",
     "1 words have no second sentence",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "教材",
@@ -24569,11 +24569,11 @@
    "grammar": [
     {
      "pattern": "……之所以……，是因为……",
-     "note": "Gives the result first and then the reason, to stress the reason: \"The reason why… is that…\". 之所以 comes after the subject. Do not add 所以 in the second half."
+     "note": "Gives the result first and then the reason, to stress the reason: “The reason why… is that…”. 之所以 comes after the subject. Do not add 所以 in the second half."
     },
     {
      "pattern": "由 + 人 + 动词",
-     "note": "由 marks the person responsible for doing something: \"by\", \"it's up to… to\". It is about who takes charge, not about being affected, so do not replace it with 被."
+     "note": "由 marks the person responsible for doing something: “by”, “it’s up to… to”. It is about who takes charge, not about being affected, so do not replace it with 被."
     }
    ],
    "minutes": 51,
@@ -24790,7 +24790,7 @@
     ]
    },
    "teacher_talks": [
-    "An interview that won't get you a job",
+    "An interview that won’t get you a job",
     "Before what, exactly?",
     "应当 or 应该?"
    ],
@@ -24873,9 +24873,9 @@
     ]
    },
    "to_build": [
-    "16 of 44 returning words are not yet in this chapter's texts",
+    "16 of 44 returning words are not yet in this chapter’s texts",
     "Characters stop needs 1 more characters",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "搜索",
@@ -24912,11 +24912,11 @@
    "grammar": [
     {
      "pattern": "随着……的 + 动词，……",
-     "note": "\"As… develops / grows / changes\". The part after 随着 must be a noun phrase such as 技术的发展, not a full sentence. The main clause then describes a gradual result."
+     "note": "“As… develops / grows / changes”. The part after 随着 must be a noun phrase such as 技术的发展, not a full sentence. The main clause then describes a gradual result."
     },
     {
      "pattern": "从……来看",
-     "note": "\"Judging from…\", \"from the point of view of…\". It gives the basis for an opinion and usually stands at the beginning, followed by a comma. To give a person's opinion, use 在我看来 or 对……来说 instead."
+     "note": "“Judging from…”, “from the point of view of…”. It gives the basis for an opinion and usually stands at the beginning, followed by a comma. To give a person’s opinion, use 在我看来 or 对……来说 instead."
     }
    ],
    "minutes": 51,
@@ -25097,7 +25097,7 @@
      {
       "photo": 275289,
       "zh": "上海的高楼像一座未来的城市。",
-      "en": "Shanghai's towers look like a city of the future.",
+      "en": "Shanghai’s towers look like a city of the future.",
       "hint": "Shanghai towers, like a city of the future"
      },
      {
@@ -25109,7 +25109,7 @@
      {
       "photo": 38866,
       "zh": "红色的锁上有一颗心，希望爱情长久。",
-      "en": "There's a heart on the red padlock: here's hoping love lasts.",
+      "en": "There’s a heart on the red padlock: here’s hoping love lasts.",
       "hint": "A heart on a red padlock, hoping love lasts"
      }
     ]
@@ -25117,7 +25117,7 @@
    "teacher_talks": [
     "Long, long and long",
     "Are you a 八零后 or a 零零后?",
-    "Tomorrow's word: 未来 or 将来?"
+    "Tomorrow’s word: 未来 or 将来?"
    ],
    "role_play": [
     {
@@ -25198,9 +25198,9 @@
    },
    "to_build": [
     "4 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "12 of 44 returning words are not yet in this chapter's texts",
+    "12 of 44 returning words are not yet in this chapter’s texts",
     "Characters stop needs 3 more characters",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "论文",
@@ -25233,11 +25233,11 @@
    "grammar": [
     {
      "pattern": "以……为主",
-     "note": "\"Mainly…\", \"with… as the main part\". 以 comes before the noun and 为主 after it. It says what makes up the largest part, not the only part."
+     "note": "“Mainly…”, “with… as the main part”. 以 comes before the noun and 为主 after it. It says what makes up the largest part, not the only part."
     },
     {
      "pattern": "A 是 A ，就是 / 不过……",
-     "note": "Repeating the adjective around 是 means \"It is A, I admit, but…\". First you accept a point, then you give the drawback. The second part needs 就是, 不过, 可是 or a similar word."
+     "note": "Repeating the adjective around 是 means “It is A, I admit, but…”. First you accept a point, then you give the drawback. The second part needs 就是, 不过, 可是 or a similar word."
     }
    ],
    "minutes": 52,
@@ -25475,7 +25475,7 @@
    "teacher_talks": [
     "搞: the verb that does everything",
     "Only things have a 名称",
-    "Don't tell people what you 擅长"
+    "Don’t tell people what you 擅长"
    ],
    "role_play": [
     {
@@ -25549,9 +25549,9 @@
     ]
    },
    "to_build": [
-    "35 of 38 returning words are not yet in this chapter's texts",
+    "35 of 38 returning words are not yet in this chapter’s texts",
     "1 words have no second sentence",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "机器人",
@@ -25607,11 +25607,11 @@
    "grammar": [
     {
      "pattern": "V 来 V 去",
-     "note": "Repeats an action many times or in all directions: \"V this way and that\", \"over and over\". The next clause often says that nothing changed, or gives the final result. Do not add 了 inside the pattern."
+     "note": "Repeats an action many times or in all directions: “V this way and that”, “over and over”. The next clause often says that nothing changed, or gives the final result. Do not add 了 inside the pattern."
     },
     {
      "pattern": "动词 + 于 + 时间 / 地点",
-     "note": "Formal 于 means \"at\", \"in\" or \"on\" and gives the time or place, as in notices and news. It can also come before the verb: 于五月三日开始. In conversation use 在 or 是……的 instead."
+     "note": "Formal 于 means “at”, “in” or “on” and gives the time or place, as in notices and news. It can also come before the verb: 于五月三日开始. In conversation use 在 or 是……的 instead."
     }
    ],
    "minutes": 52,
@@ -25850,7 +25850,7 @@
      ]
     },
     {
-     "en": "Children's pictures",
+     "en": "Children’s pictures",
      "zh": "孩子们的画",
      "speakers": [
       "客人",
@@ -25860,9 +25860,9 @@
     }
    ],
    "story": {
-    "title": "Mark's Song",
+    "title": "Mark’s Song",
     "zh": "马克的歌",
-    "hook": "\"If you sing it wrong, we will sing it wrong with you.\""
+    "hook": "“If you sing it wrong, we will sing it wrong with you.”"
    },
    "moved_words": 2,
    "brings_back": {
@@ -25916,9 +25916,9 @@
    },
    "to_build": [
     "2 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "26 of 41 returning words are not yet in this chapter's texts",
+    "26 of 41 returning words are not yet in this chapter’s texts",
     "Characters stop needs 1 more characters",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "优美",
@@ -25965,7 +25965,7 @@
    "grammar": [
     {
      "pattern": "趁……，……",
-     "note": "\"While…\", \"taking advantage of…\". 趁 introduces a good chance or condition that will not last, followed by what you do with it. It can take a noun, an adjective or a clause, and 着 may follow it."
+     "note": "“While…”, “taking advantage of…”. 趁 introduces a good chance or condition that will not last, followed by what you do with it. It can take a noun, an adjective or a clause, and 着 may follow it."
     },
     {
      "pattern": "V 着 V 着，……",
@@ -26227,7 +26227,7 @@
    "story": {
     "title": "The Man in the Photo",
     "zh": "照片里的人",
-    "hook": "The director stops at one group photograph: \"Who is this gentleman?\""
+    "hook": "The director stops at one group photograph: “Who is this gentleman?”"
    },
    "moved_words": 0,
    "brings_back": {
@@ -26284,9 +26284,9 @@
     ]
    },
    "to_build": [
-    "29 of 45 returning words are not yet in this chapter's texts",
+    "29 of 45 returning words are not yet in this chapter’s texts",
     "1 words have no second sentence",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "机器人",
@@ -26336,11 +26336,11 @@
    "grammar": [
     {
      "pattern": "动词 + 为",
-     "note": "为 (wéi) after verbs such as 评, 选, 称, 变 and 分 means \"as\" or \"into\" and is followed by the result. It is common with 被 or 把, and slightly formal."
+     "note": "为 (wéi) after verbs such as 评, 选, 称, 变 and 分 means “as” or “into” and is followed by the result. It is common with 被 or 把, and slightly formal."
     },
     {
      "pattern": "难怪……，原来……",
-     "note": "\"No wonder…, (it turns out)…\". 难怪 marks something that no longer surprises you because you have just learned the reason. The two halves can come in either order, and 原来 can be left out."
+     "note": "“No wonder…, (it turns out)…”. 难怪 marks something that no longer surprises you because you have just learned the reason. The two halves can come in either order, and 原来 can be left out."
     }
    ],
    "minutes": 54,
@@ -26557,7 +26557,7 @@
      {
       "photo": 7593016,
       "zh": "这个姿势看起来一点儿也不舒服。",
-      "en": "This position doesn't look comfortable at all.",
+      "en": "This position doesn’t look comfortable at all.",
       "hint": "A pose that looks far from comfortable"
      },
      {
@@ -26604,9 +26604,9 @@
     }
    ],
    "story": {
-    "title": "Perhaps He'll See It",
+    "title": "Perhaps He’ll See It",
     "zh": "也许他会看到",
-    "hook": "\"Keep it. Perhaps one day he will see it too.\""
+    "hook": "“Keep it. Perhaps one day he will see it too.”"
    },
    "moved_words": 2,
    "brings_back": {
@@ -26665,9 +26665,9 @@
    },
    "to_build": [
     "2 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "17 of 46 returning words are not yet in this chapter's texts",
+    "17 of 46 returning words are not yet in this chapter’s texts",
     "1 words have no second sentence",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "摄影",
@@ -26705,11 +26705,11 @@
    "grammar": [
     {
      "pattern": "眼看……就要……了",
-     "note": "\"Any moment now\", \"just about to\". 眼看 shows that the speaker can see something coming very soon, often with worry or urgency. It can go before or after the subject and needs 就要……了 or 就……了."
+     "note": "“Any moment now”, “just about to”. 眼看 shows that the speaker can see something coming very soon, often with worry or urgency. It can go before or after the subject and needs 就要……了 or 就……了."
     },
     {
      "pattern": "再……也……",
-     "note": "\"No matter how…, still…\". 再 comes before an adjective or verb and gives an extreme case, and 也 or 都 introduces what stays the same. Here 再 does not mean \"again\"."
+     "note": "“No matter how…, still…”. 再 comes before an adjective or verb and gives an extreme case, and 也 or 都 introduces what stays the same. Here 再 does not mean “again”."
     }
    ],
    "minutes": 53,
@@ -26933,8 +26933,8 @@
      {
       "photo": 6345349,
       "zh": "他双手拿着冠军的奖杯。",
-      "en": "He holds the champion's trophy in both hands.",
-      "hint": "The champion's trophy held in both hands"
+      "en": "He holds the champion’s trophy in both hands.",
+      "hint": "The champion’s trophy held in both hands"
      },
      {
       "photo": 17092294,
@@ -26971,7 +26971,7 @@
    "story": {
     "title": "When the Lights Went Out",
     "zh": "灯灭了",
-    "hook": "Drums in the dark. \"Do not stop, keep going!\""
+    "hook": "Drums in the dark. “Do not stop, keep going!”"
    },
    "moved_words": 2,
    "brings_back": {
@@ -27035,8 +27035,8 @@
    },
    "to_build": [
     "2 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "16 of 51 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "16 of 51 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "影视",
@@ -27073,7 +27073,7 @@
    "grammar": [
     {
      "pattern": "A 也好，B 也好，……都……",
-     "note": "\"Whether A or B, … either way\". It lists two or more examples and says the result is the same for all of them. 都 or 也 is needed in the last part. 也好 here does not mean \"also good\"."
+     "note": "“Whether A or B, … either way”. It lists two or more examples and says the result is the same for all of them. 都 or 也 is needed in the last part. 也好 here does not mean “also good”."
     },
     {
      "pattern": "一 阵 + 名词",
@@ -27392,9 +27392,9 @@
    },
    "to_build": [
     "3 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "12 of 44 returning words are not yet in this chapter's texts",
+    "12 of 44 returning words are not yet in this chapter’s texts",
     "1 words have no second sentence",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "摄影",
@@ -27427,11 +27427,11 @@
    "grammar": [
     {
      "pattern": "以……为主",
-     "note": "\"Mainly ..., with ... as the main part.\" It names the largest or most important part of something. 为 is read wéi here, and the noun goes between 以 and 为主."
+     "note": "“Mainly ..., with ... as the main part.” It names the largest or most important part of something. 为 is read wéi here, and the noun goes between 以 and 为主."
     },
     {
      "pattern": "一旦……就……",
-     "note": "\"Once / as soon as ... happens, then ...\" It is used for a possible event with an important, often serious result. It is stronger than 如果, so it sounds odd for small everyday matters."
+     "note": "“Once / as soon as ... happens, then ...” It is used for a possible event with an important, often serious result. It is stronger than 如果, so it sounds odd for small everyday matters."
     }
    ],
    "minutes": 54,
@@ -27651,7 +27651,7 @@
      {
       "photo": 20033030,
       "zh": "草地上有一只灰色的兔子。",
-      "en": "There's a gray rabbit on the grass.",
+      "en": "There’s a gray rabbit on the grass.",
       "hint": "A gray rabbit sitting in the grass"
      },
      {
@@ -27663,8 +27663,8 @@
      {
       "photo": 6756468,
       "zh": "沙漠里的太阳很大，它却不怕热。",
-      "en": "The desert sun is fierce, but it doesn't mind the heat.",
-      "hint": "Fierce desert sun; it doesn't mind"
+      "en": "The desert sun is fierce, but it doesn’t mind the heat.",
+      "hint": "Fierce desert sun; it doesn’t mind"
      },
      {
       "photo": 8780543,
@@ -27759,9 +27759,9 @@
    },
    "to_build": [
     "6 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "46 of 46 returning words are not yet in this chapter's texts",
+    "46 of 46 returning words are not yet in this chapter’s texts",
     "1 words have no second sentence",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "剧场",
@@ -27828,11 +27828,11 @@
    "grammar": [
     {
      "pattern": "大多 / 大多数",
-     "note": "大多 is an adverb and goes before a verb: 他们大多是学生. 大多数 means \"the majority\" and can go before a noun: 大多数学生. Don't put 大多 directly in front of a noun to mean \"most ...\"."
+     "note": "大多 is an adverb and goes before a verb: 他们大多是学生. 大多数 means “the majority” and can go before a noun: 大多数学生. Don’t put 大多 directly in front of a noun to mean “most ...”."
     },
     {
      "pattern": "随着……",
-     "note": "\"As ... / along with ...\" It goes at the start of a sentence, before a noun phrase about change (often with 的): 随着天气的变化. The main clause then says what changes with it."
+     "note": "“As ... / along with ...” It goes at the start of a sentence, before a noun phrase about change (often with 的): 随着天气的变化. The main clause then says what changes with it."
     }
    ],
    "minutes": 54,
@@ -28076,7 +28076,7 @@
    "teacher_talks": [
     "Is it a 虫子 or a 昆虫?",
     "Ninety-nine roses mean something",
-    "Don't say 我爱护你"
+    "Don’t say 我爱护你"
    ],
    "role_play": [
     {
@@ -28099,7 +28099,7 @@
    "story": {
     "title": "The light at the top",
     "zh": "山顶的灯",
-    "hook": "\"Tomorrow I want to go up there on my own.\""
+    "hook": "“Tomorrow I want to go up there on my own.”"
    },
    "moved_words": 5,
    "brings_back": {
@@ -28162,9 +28162,9 @@
    },
    "to_build": [
     "5 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "31 of 50 returning words are not yet in this chapter's texts",
+    "31 of 50 returning words are not yet in this chapter’s texts",
     "2 words have no second sentence",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "陆地",
@@ -28456,7 +28456,7 @@
     ]
    },
    "teacher_talks": [
-    "The weather never 'rises' in Chinese",
+    "The weather never “rises” in Chinese",
     "防止 or 避免: block it or dodge it?",
     "Come in and 温暖? Not quite"
    ],
@@ -28546,8 +28546,8 @@
    },
    "to_build": [
     "3 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "33 of 51 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "33 of 51 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "水分",
@@ -28601,11 +28601,11 @@
    "grammar": [
     {
      "pattern": "眼看（就）要……了",
-     "note": "\"Be just about to ..., any moment now.\" It describes something you can see coming very soon, and it often sounds urgent. Don't forget 了 at the end."
+     "note": "“Be just about to ..., any moment now.” It describes something you can see coming very soon, and it often sounds urgent. Don’t forget 了 at the end."
     },
     {
      "pattern": "越……越……",
-     "note": "\"The more ..., the more ...\" The two parts can share one subject or have different ones. 越 is an adverb, so the subject must come before it: 风越大，船越难划."
+     "note": "“The more ..., the more ...” The two parts can share one subject or have different ones. 越 is an adverb, so the subject must come before it: 风越大，船越难划."
     }
    ],
    "minutes": 54,
@@ -28810,7 +28810,7 @@
      {
       "photo": 13199992,
       "zh": "山上有一个又大又黑的洞。",
-      "en": "There's a big, dark cave in the hillside.",
+      "en": "There’s a big, dark cave in the hillside.",
       "hint": "A big dark cave in the hillside"
      },
      {
@@ -28840,7 +28840,7 @@
      {
       "photo": 17590695,
       "zh": "路上有雪，很滑，车开得很慢。",
-      "en": "There's snow on the road; it's slippery and the car is crawling.",
+      "en": "There’s snow on the road; it’s slippery and the car is crawling.",
       "hint": "Snowy, slippery road and a slow car"
      }
     ]
@@ -28871,7 +28871,7 @@
    "story": {
     "title": "The road is gone",
     "zh": "路断了",
-    "hook": "An old man with white hair looks at her wet clothes: \"Come in, quickly.\""
+    "hook": "An old man with white hair looks at her wet clothes: “Come in, quickly.”"
    },
    "moved_words": 2,
    "brings_back": {
@@ -28940,9 +28940,9 @@
    },
    "to_build": [
     "2 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "17 of 56 returning words are not yet in this chapter's texts",
+    "17 of 56 returning words are not yet in this chapter’s texts",
     "1 words have no second sentence",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "陆地",
@@ -28980,11 +28980,11 @@
    "grammar": [
     {
      "pattern": "含 / 含有 / 含量",
-     "note": "含 and 含有 are verbs (\"to contain\"). 含 is short and common in 不含糖; 含有 is a little more formal and usually takes a longer object. 含量 is a noun, \"amount contained\": 糖的含量很高."
+     "note": "含 and 含有 are verbs (“to contain”). 含 is short and common in 不含糖; 含有 is a little more formal and usually takes a longer object. 含量 is a noun, “amount contained”: 糖的含量很高."
     },
     {
      "pattern": "……化",
-     "note": "化 follows an adjective or noun and means \"to become / make ...\": 现代化 (modernize), 绿化 (make green), 老龄化 (aging). Most of these words don't take an object, except a few such as 美化 and 绿化."
+     "note": "化 follows an adjective or noun and means “to become / make ...”: 现代化 (modernize), 绿化 (make green), 老龄化 (aging). Most of these words don’t take an object, except a few such as 美化 and 绿化."
     }
    ],
    "minutes": 54,
@@ -29210,7 +29210,7 @@
    "teacher_talks": [
     "The sentence on every cigarette packet",
     "Are there 人类 on your bus?",
-    "Fire! Don't shout 燃烧!"
+    "Fire! Don’t shout 燃烧!"
    ],
    "role_play": [
     {
@@ -29300,9 +29300,9 @@
    },
    "to_build": [
     "5 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "16 of 54 returning words are not yet in this chapter's texts",
+    "16 of 54 returning words are not yet in this chapter’s texts",
     "Characters stop needs 1 more characters",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "沙子",
@@ -29334,7 +29334,7 @@
     "zh": "规律和设计"
    },
    "goal": "Describe a gradual change, a regular pattern and what an object looks and measures like.",
-   "situation": "Explaining a habit; describing a product's design.",
+   "situation": "Explaining a habit; describing a product’s design.",
    "new_words": 17,
    "grammar": [
     {
@@ -29343,7 +29343,7 @@
     },
     {
      "pattern": "与其……不如……",
-     "note": "\"Rather than A, it would be better to B.\" The speaker compares two choices and prefers the second. Put the rejected choice after 与其, not after 不如."
+     "note": "“Rather than A, it would be better to B.” The speaker compares two choices and prefers the second. Put the rejected choice after 与其, not after 不如."
     }
    ],
    "minutes": 53,
@@ -29510,13 +29510,13 @@
      {
       "photo": 7151697,
       "zh": "桌子上放着一个黑色的鼠标。",
-      "en": "There's a black mouse on the desk.",
+      "en": "There’s a black mouse on the desk.",
       "hint": "A black mouse sitting on the desk"
      },
      {
       "photo": 5428154,
       "zh": "这就是人体里面的样子，一点儿肉都没有。",
-      "en": "This model of the human body hasn't an ounce of flesh on it.",
+      "en": "This model of the human body hasn’t an ounce of flesh on it.",
       "hint": "A body model without an ounce of flesh"
      },
      {
@@ -29528,7 +29528,7 @@
      {
       "photo": 5973895,
       "zh": "他在量这块木头有多少厘米。",
-      "en": "He's measuring how many centimeters long this piece of wood is.",
+      "en": "He’s measuring how many centimeters long this piece of wood is.",
       "hint": "Measuring the wood in centimeters"
      },
      {
@@ -29547,7 +29547,7 @@
    },
    "teacher_talks": [
     "Is there a rat on your desk?",
-    "Don't 预测 someone's age",
+    "Don’t 预测 someone’s age",
     "When a person is a piece of wood"
    ],
    "role_play": [
@@ -29571,7 +29571,7 @@
    "story": {
     "title": "Two cups of tea",
     "zh": "两杯茶",
-    "hook": "He pours two cups. \"Tell me. Is she well?\""
+    "hook": "He pours two cups. “Tell me. Is she well?”"
    },
    "moved_words": 3,
    "brings_back": {
@@ -29640,10 +29640,10 @@
    },
    "to_build": [
     "3 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "18 of 56 returning words are not yet in this chapter's texts",
+    "18 of 56 returning words are not yet in this chapter’s texts",
     "1 words have no second sentence",
     "Characters stop needs 3 more characters",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "影视",
@@ -29682,11 +29682,11 @@
    "grammar": [
     {
      "pattern": "凡是……都……",
-     "note": "\"Every / all ... without exception.\" 凡是 goes at the start, before the whole group, and 都 is normally needed in the second part. It suits rules and general statements."
+     "note": "“Every / all ... without exception.” 凡是 goes at the start, before the whole group, and 都 is normally needed in the second part. It suits rules and general statements."
     },
     {
      "pattern": "为……做（出）贡献",
-     "note": "\"To make a contribution to ...\" Whatever benefits goes after 为, before the verb. Don't follow the English order: 做贡献社会 is wrong; say 为社会做贡献."
+     "note": "“To make a contribution to ...” Whatever benefits goes after 为, before the verb. Don’t follow the English order: 做贡献社会 is wrong; say 为社会做贡献."
     }
    ],
    "minutes": 54,
@@ -29898,19 +29898,19 @@
      {
       "photo": 17507234,
       "zh": "晚上很晚了，保安还在工作。",
-      "en": "It's very late at night, and the security guard is still at work.",
+      "en": "It’s very late at night, and the security guard is still at work.",
       "hint": "Late at night, the guard still working"
      },
      {
       "photo": 20015836,
       "zh": "天还没有亮，他已经在为社区打扫街道了。",
-      "en": "It isn't light yet, and he's already sweeping the street for the neighborhood.",
-      "hint": "Sweeping the neighborhood's street before dawn"
+      "en": "It isn’t light yet, and he’s already sweeping the street for the neighborhood.",
+      "hint": "Sweeping the neighborhood’s street before dawn"
      },
      {
       "photo": 3797402,
       "zh": "他们在公园里照了一张集体照片。",
-      "en": "They've taken a group photo in the park.",
+      "en": "They’ve taken a group photo in the park.",
       "hint": "A group photo in the park"
      }
     ]
@@ -30008,9 +30008,9 @@
    },
    "to_build": [
     "1 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "50 of 54 returning words are not yet in this chapter's texts",
+    "50 of 54 returning words are not yet in this chapter’s texts",
     "Characters stop needs 1 more characters",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "人体",
@@ -30081,11 +30081,11 @@
    "grammar": [
     {
      "pattern": "除非……否则……",
-     "note": "\"Unless ..., otherwise ...\" 除非 gives the only condition that can prevent the result; 否则 gives what happens if that condition isn't met. It is stronger than 如果不……就……."
+     "note": "“Unless ..., otherwise ...” 除非 gives the only condition that can prevent the result; 否则 gives what happens if that condition isn’t met. It is stronger than 如果不……就……."
     },
     {
      "pattern": "用 A 代替 B",
-     "note": "\"Use A instead of B.\" The new thing (A) comes after 用, and the thing being replaced (B) comes after 代替. In formal writing 以 can take the place of 用."
+     "note": "“Use A instead of B.” The new thing (A) comes after 用, and the thing being replaced (B) comes after 代替. In formal writing 以 can take the place of 用."
     }
    ],
    "minutes": 54,
@@ -30306,7 +30306,7 @@
      {
       "photo": 17273706,
       "zh": "出了事故，他们正在想办法打开车门。",
-      "en": "There's been an accident, and they're working to get the car door open.",
+      "en": "There’s been an accident, and they’re working to get the car door open.",
       "hint": "After an accident, getting the car door open"
      },
      {
@@ -30318,8 +30318,8 @@
      {
       "photo": 12585832,
       "zh": "他举起了红牌，有人要被罚了。",
-      "en": "He's holding up a red card: somebody's about to be punished.",
-      "hint": "Red card up: someone's being punished"
+      "en": "He’s holding up a red card: somebody’s about to be punished.",
+      "hint": "Red card up: someone’s being punished"
      },
      {
       "photo": 18841361,
@@ -30330,7 +30330,7 @@
     ]
    },
    "teacher_talks": [
-    "You're late: 罚三杯!",
+    "You’re late: 罚三杯!",
     "某人 is looking at you",
     "通常 or 常常: habit or how often?"
    ],
@@ -30419,8 +30419,8 @@
    },
    "to_build": [
     "1 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "31 of 51 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "31 of 51 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "化学",
@@ -30476,7 +30476,7 @@
     },
     {
      "pattern": "属于",
-     "note": "\"To belong to.\" It is followed directly by the owner or category. It describes a state, so it doesn't take 了, 着 or 过: say 这属于我, not 这属于了我."
+     "note": "“To belong to.” It is followed directly by the owner or category. It describes a state, so it doesn’t take 了, 着 or 过: say 这属于我, not 这属于了我."
     }
    ],
    "minutes": 53,
@@ -30657,7 +30657,7 @@
      {
       "photo": 18502392,
       "zh": "法院的大门关着，门前一个人也没有。",
-      "en": "The court's great door is shut, and there's nobody outside.",
+      "en": "The court’s great door is shut, and there’s nobody outside.",
       "hint": "Court door shut, nobody outside"
      },
      {
@@ -30675,19 +30675,19 @@
      {
       "photo": 16827051,
       "zh": "她在地里劳动，周围一片黄色。",
-      "en": "She's working in the field, with yellow all around her.",
+      "en": "She’s working in the field, with yellow all around her.",
       "hint": "Working in a field of yellow"
      },
      {
       "photo": 11591913,
       "zh": "手机摔坏了，这是不小的损失。",
-      "en": "The phone is smashed, and that's no small loss.",
+      "en": "The phone is smashed, and that’s no small loss.",
       "hint": "A smashed phone, no small loss"
      }
     ]
    },
    "teacher_talks": [
-    "真实 can't say how much you care",
+    "真实 can’t say how much you care",
     "Do you 劳动 in an office?",
     "Serious face or serious work?"
    ],
@@ -30712,7 +30712,7 @@
    "story": {
     "title": "Knocking on doors",
     "zh": "敲开八十家的门",
-    "hook": "\"Xiaoyu, there is something I want to ask you alone.\""
+    "hook": "“Xiaoyu, there is something I want to ask you alone.”"
    },
    "moved_words": 3,
    "brings_back": {
@@ -30780,9 +30780,9 @@
    },
    "to_build": [
     "3 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "36 of 55 returning words are not yet in this chapter's texts",
+    "36 of 55 returning words are not yet in this chapter’s texts",
     "Characters stop needs 2 more characters",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "人体",
@@ -30843,7 +30843,7 @@
     },
     {
      "pattern": "哪怕……也……",
-     "note": "\"Even if ..., still ...\" It introduces an extreme or supposed case that won't change the result. It means the same as 即使……也…… but is more colloquial and more emphatic."
+     "note": "“Even if ..., still ...” It introduces an extreme or supposed case that won’t change the result. It means the same as 即使……也…… but is more colloquial and more emphatic."
     }
    ],
    "minutes": 54,
@@ -31035,13 +31035,13 @@
      {
       "photo": 6804078,
       "zh": "他看着墙上的纸，正在制订计划。",
-      "en": "Looking at the notes on the wall, he's drawing up a plan.",
+      "en": "Looking at the notes on the wall, he’s drawing up a plan.",
       "hint": "Drawing up a plan from notes on the wall"
      },
      {
       "photo": 7322494,
       "zh": "他们用比力气的办法解决矛盾。",
-      "en": "They're settling their differences with a test of strength.",
+      "en": "They’re settling their differences with a test of strength.",
       "hint": "Settling a conflict by a test of strength"
      },
      {
@@ -31059,7 +31059,7 @@
      {
       "photo": 14418888,
       "zh": "相机下面有三条腿，所以很稳定。",
-      "en": "The camera has three legs under it, so it's very steady.",
+      "en": "The camera has three legs under it, so it’s very steady.",
       "hint": "Three legs under the camera: nice and steady"
      }
     ]
@@ -31158,9 +31158,9 @@
    },
    "to_build": [
     "3 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "20 of 55 returning words are not yet in this chapter's texts",
+    "20 of 55 returning words are not yet in this chapter’s texts",
     "Characters stop needs 1 more characters",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "昆虫",
@@ -31201,7 +31201,7 @@
    "grammar": [
     {
      "pattern": "在……下",
-     "note": "\"Under / with ...\" The phrase between 在 and 下 names the conditions, help or influence that make something possible: 在朋友的帮助下. A plain noun such as 朋友 alone isn't enough; you need something like 帮助, 影响 or 情况."
+     "note": "“Under / with ...” The phrase between 在 and 下 names the conditions, help or influence that make something possible: 在朋友的帮助下. A plain noun such as 朋友 alone isn’t enough; you need something like 帮助, 影响 or 情况."
     },
     {
      "pattern": "促进 / 促使",
@@ -31364,7 +31364,7 @@
      {
       "photo": 15434151,
       "zh": "这是讨论政治的地方，现在没有人。",
-      "en": "This is where politics gets debated; just now it's empty.",
+      "en": "This is where politics gets debated; just now it’s empty.",
       "hint": "A hall for debating politics, empty now"
      },
      {
@@ -31383,7 +31383,7 @@
       "photo": 17244023,
       "zh": "这座给人民开会用的楼又红又高。",
       "en": "This hall, where the people hold their meetings, is red and tall.",
-      "hint": "A tall red hall for the people's meetings"
+      "hint": "A tall red hall for the people’s meetings"
      },
      {
       "photo": 7688660,
@@ -31394,7 +31394,7 @@
     ]
    },
    "teacher_talks": [
-    "Your fridge isn't 很巨大",
+    "Your fridge isn’t 很巨大",
     "人民 is on the money, not the bus",
     "我宣布: dinner is on me"
    ],
@@ -31419,7 +31419,7 @@
    "story": {
     "title": "Three words into the speech",
     "zh": "才说了三个字",
-    "hook": "\"I represent...\" Three words in, someone in the audience stands up."
+    "hook": "“I represent...” Three words in, someone in the audience stands up."
    },
    "moved_words": 4,
    "brings_back": {
@@ -31488,9 +31488,9 @@
    },
    "to_build": [
     "4 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "19 of 56 returning words are not yet in this chapter's texts",
+    "19 of 56 returning words are not yet in this chapter’s texts",
     "Characters stop needs 4 more characters",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "预报",
@@ -31530,11 +31530,11 @@
    "grammar": [
     {
      "pattern": "不但不 / 没……反而……",
-     "note": "\"Not only not ..., but on the contrary ...\" Use it when the result is the opposite of what was expected. 反而 goes after the subject, directly before the verb phrase."
+     "note": "“Not only not ..., but on the contrary ...” Use it when the result is the opposite of what was expected. 反而 goes after the subject, directly before the verb phrase."
     },
     {
      "pattern": "有权 + verb",
-     "note": "\"To have the right / authority to do something.\" It goes directly before a verb and is formal; the negative is 无权 or 没有权. With the noun 权利 the order changes: 有……的权利."
+     "note": "“To have the right / authority to do something.” It goes directly before a verb and is formal; the negative is 无权 or 没有权. With the noun 权利 the order changes: 有……的权利."
     }
    ],
    "minutes": 52,
@@ -31699,7 +31699,7 @@
      {
       "photo": 2293027,
       "zh": "他手里拿着刚得到的证书。",
-      "en": "He's holding the certificate he has just received.",
+      "en": "He’s holding the certificate he has just received.",
       "hint": "Holding a freshly awarded certificate"
      },
      {
@@ -31723,7 +31723,7 @@
      {
       "photo": 8371715,
       "zh": "他要把这个文件袋子提交上去。",
-      "en": "He's about to hand in this folder of papers.",
+      "en": "He’s about to hand in this folder of papers.",
       "hint": "A folder of papers about to be handed in"
      },
      {
@@ -31737,7 +31737,7 @@
    "teacher_talks": [
     "Which tribe do you belong to?",
     "认 is what your eyes do",
-    "唯一 is not 'only' in every sentence"
+    "唯一 is not “only” in every sentence"
    ],
    "role_play": [
     {
@@ -31760,7 +31760,7 @@
    "story": {
     "title": "They heard us",
     "zh": "他们听见我们了",
-    "hook": "\"We do not know yet. But they heard us.\""
+    "hook": "“We do not know yet. But they heard us.”"
    },
    "moved_words": 0,
    "brings_back": {
@@ -31826,10 +31826,10 @@
     ]
    },
    "to_build": [
-    "16 of 54 returning words are not yet in this chapter's texts",
+    "16 of 54 returning words are not yet in this chapter’s texts",
     "1 words have no second sentence",
     "Characters stop needs 3 more characters",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "滑",
@@ -31866,7 +31866,7 @@
    "grammar": [
     {
      "pattern": "随着……，……",
-     "note": "\"As/along with ...\": introduces a gradual change that brings about another change. 随着 is followed by a noun phrase, often noun + 的 + verb (城市的发展), and the second half usually describes the resulting change. Don't use it for a single sudden event."
+     "note": "“As/along with ...”: introduces a gradual change that brings about another change. 随着 is followed by a noun phrase, often noun + 的 + verb (城市的发展), and the second half usually describes the resulting change. Don’t use it for a single sudden event."
     },
     {
      "pattern": "由 + person/organization + verb",
@@ -32085,7 +32085,7 @@
       "photo": 7364046,
       "zh": "孩子的手里有一小块黄金。",
       "en": "The child has a small piece of gold in their hand.",
-      "hint": "A little gold in a child's hand"
+      "hint": "A little gold in a child’s hand"
      },
      {
       "photo": 19208265,
@@ -32197,8 +32197,8 @@
    },
    "to_build": [
     "2 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "49 of 51 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "49 of 51 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "破坏",
@@ -32268,11 +32268,11 @@
    "grammar": [
     {
      "pattern": "noun/adjective + 化",
-     "note": "The suffix 化 means \"-ize / -ization\": it turns a word into a verb of change (现代 → 现代化, 绿 → 绿化, 美 → 美化). Many 化 words do not take an object, so use 使/让: 让城市现代化. You can't add 化 freely to every word."
+     "note": "The suffix 化 means “-ize / -ization”: it turns a word into a verb of change (现代 → 现代化, 绿 → 绿化, 美 → 美化). Many 化 words do not take an object, so use 使/让: 让城市现代化. You can’t add 化 freely to every word."
     },
     {
      "pattern": "曾/曾经 + verb + 过",
-     "note": "Says something happened or was true at some time in the past and is no longer the case; 曾 is more formal. Compare 已经, which means \"already\" and often still matters now. The negative is not 不曾经: say 没 + verb + 过 (or the formal 不曾)."
+     "note": "Says something happened or was true at some time in the past and is no longer the case; 曾 is more formal. Compare 已经, which means “already” and often still matters now. The negative is not 不曾经: say 没 + verb + 过 (or the formal 不曾)."
     }
    ],
    "minutes": 52,
@@ -32459,8 +32459,8 @@
     ]
    },
    "teacher_talks": [
-    "You can't 修建 a ship",
-    "曾经: it's over now",
+    "You can’t 修建 a ship",
+    "曾经: it’s over now",
     "近代 is not “recently”"
    ],
    "role_play": [
@@ -32484,7 +32484,7 @@
    "story": {
     "title": "Read the next bit!",
     "zh": "快读下面的！",
-    "hook": "\"This cup is on me.\""
+    "hook": "“This cup is on me.”"
    },
    "moved_words": 4,
    "brings_back": {
@@ -32547,9 +32547,9 @@
    },
    "to_build": [
     "4 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "34 of 50 returning words are not yet in this chapter's texts",
+    "34 of 50 returning words are not yet in this chapter’s texts",
     "Characters stop needs 4 more characters",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "总统",
@@ -32595,10 +32595,10 @@
    "en": "Celebrate the Spring Festival",
    "zh": "过春节",
    "was": {
-    "en": "New Year's Eve",
+    "en": "New Year’s Eve",
     "zh": "过年啦"
    },
-   "goal": "Talk about New Year's Eve dinner, red envelopes, zodiac animals and what customs stand for.",
+   "goal": "Talk about New Year’s Eve dinner, red envelopes, zodiac animals and what customs stand for.",
    "situation": "The week before the New Year.",
    "new_words": 16,
    "grammar": [
@@ -32608,7 +32608,7 @@
     },
     {
      "pattern": "像……似的",
-     "note": "\"As if / just like\": describes something by comparison, usually with exaggeration, and is common in speech. 似的 goes at the end of the comparison and is read shìde. 像……一样 is similar, but only 一样 can be followed by an adjective: 像雪一样白, not 像雪似的一样白."
+     "note": "“As if / just like”: describes something by comparison, usually with exaggeration, and is common in speech. 似的 goes at the end of the comparison and is read shìde. 像……一样 is similar, but only 一样 can be followed by an adjective: 像雪一样白, not 像雪似的一样白."
     }
    ],
    "minutes": 52,
@@ -32811,8 +32811,8 @@
      {
       "photo": 15241740,
       "zh": "门上贴着两个红色的福字。",
-      "en": "Two red 'fu' characters are stuck on the door.",
-      "hint": "Two red 'fu' signs on a door"
+      "en": "Two red “fu” characters are stuck on the door.",
+      "hint": "Two red “fu” signs on a door"
      },
      {
       "photo": 7363760,
@@ -32835,8 +32835,8 @@
      {
       "photo": 16569160,
       "zh": "年夜饭太多了，桌子都放不下。",
-      "en": "There's so much New Year's Eve dinner that the table can't hold it.",
-      "hint": "Too much New Year's dinner for the table"
+      "en": "There’s so much New Year’s Eve dinner that the table can’t hold it.",
+      "hint": "Too much New Year’s dinner for the table"
      },
      {
       "photo": 20063687,
@@ -32847,13 +32847,13 @@
     ]
    },
    "teacher_talks": [
-    "Don't open that red envelope yet!",
+    "Don’t open that red envelope yet!",
     "Is he your brother, or your 亲 brother?",
-    "Chinese dragons don't eat princesses"
+    "Chinese dragons don’t eat princesses"
    ],
    "role_play": [
     {
-     "en": "New Year's Eve",
+     "en": "New Year’s Eve",
      "zh": "除夕夜",
      "speakers": [
       "晓雨",
@@ -32934,8 +32934,8 @@
    },
    "to_build": [
     "2 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "29 of 48 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "29 of 48 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "破坏",
@@ -32989,7 +32989,7 @@
     },
     {
      "pattern": "以……为主",
-     "note": "\"Mainly / with ... as the main part\": 以 introduces the most important item and 为主 (wéi zhǔ) closes the phrase. The structure works as the predicate, so no extra 是 is needed before 以 in simple statements."
+     "note": "“Mainly / with ... as the main part”: 以 introduces the most important item and 为主 (wéi zhǔ) closes the phrase. The structure works as the predicate, so no extra 是 is needed before 以 in simple statements."
     }
    ],
    "minutes": 54,
@@ -33173,7 +33173,7 @@
      {
       "photo": 4150916,
       "zh": "店里的花茶丰富多彩，一瓶一瓶的。",
-      "en": "The shop's flower teas come in every variety, jar after jar.",
+      "en": "The shop’s flower teas come in every variety, jar after jar.",
       "hint": "Jars of flower tea, rich and varied"
      },
      {
@@ -33197,8 +33197,8 @@
      {
       "photo": 5848595,
       "zh": "烤鸭是北京最有名的特产。",
-      "en": "Roast duck is Beijing's most famous specialty.",
-      "hint": "Roast duck, Beijing's famous specialty"
+      "en": "Roast duck is Beijing’s most famous specialty.",
+      "hint": "Roast duck, Beijing’s famous specialty"
      }
     ]
    },
@@ -33229,7 +33229,7 @@
    "story": {
     "title": "One more pair of chopsticks",
     "zh": "多一双筷子",
-    "hook": "\"Those chopsticks,\" Grandma says slowly, \"put them next to me.\""
+    "hook": "“Those chopsticks,” Grandma says slowly, “put them next to me.”"
    },
    "moved_words": 3,
    "brings_back": {
@@ -33292,9 +33292,9 @@
    },
    "to_build": [
     "3 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "17 of 50 returning words are not yet in this chapter's texts",
+    "17 of 50 returning words are not yet in this chapter’s texts",
     "Characters stop needs 2 more characters",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "规则",
@@ -33332,11 +33332,11 @@
    "grammar": [
     {
      "pattern": "verb + 自 + source",
-     "note": "自 after certain verbs means \"from\" and is slightly formal: 出自 (a source text), 来自 (a place), 选自 (a collection). The source comes directly after 自. Do not add 从: say 来自北京, not 从来自北京."
+     "note": "自 after certain verbs means “from” and is slightly formal: 出自 (a source text), 来自 (a place), 选自 (a collection). The source comes directly after 自. Do not add 从: say 来自北京, not 从来自北京."
     },
     {
      "pattern": "讲究 as verb and adjective",
-     "note": "As a verb, 讲究 + noun/verb phrase means \"to pay careful attention to, to set store by\" (讲究卫生). As an adjective, 很讲究 describes things or habits that are refined. In 有讲究 it acts as a noun, meaning \"there are rules or reasons behind it\"."
+     "note": "As a verb, 讲究 + noun/verb phrase means “to pay careful attention to, to set store by” (讲究卫生). As an adjective, 很讲究 describes things or habits that are refined. In 有讲究 it acts as a noun, meaning “there are rules or reasons behind it”."
     }
    ],
    "minutes": 52,
@@ -33572,7 +33572,7 @@
     ]
    },
    "teacher_talks": [
-    "Don't 赠 your mom an apple",
+    "Don’t 赠 your mom an apple",
     "Your grandpa is not 古老",
     "Say 床前明月光 and wait"
    ],
@@ -33597,7 +33597,7 @@
    "story": {
     "title": "The empty chair",
     "zh": "空椅子",
-    "hook": "Grandma's shoulders shake. Everyone thinks she is crying."
+    "hook": "Grandma’s shoulders shake. Everyone thinks she is crying."
    },
    "moved_words": 4,
    "brings_back": {
@@ -33660,9 +33660,9 @@
    },
    "to_build": [
     "4 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "17 of 50 returning words are not yet in this chapter's texts",
+    "17 of 50 returning words are not yet in this chapter’s texts",
     "1 words have no second sentence",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "法院",
@@ -33700,7 +33700,7 @@
    "grammar": [
     {
      "pattern": "对……产生……影响",
-     "note": "\"To have a ... influence on\": the person or thing affected goes between 对 and 产生, and the adjective goes before 影响 (深远的, 很大的). With 影响 as a verb you don't need 对: 影响了我, not 对我影响了."
+     "note": "“To have a ... influence on”: the person or thing affected goes between 对 and 产生, and the adjective goes before 影响 (深远的, 很大的). With 影响 as a verb you don’t need 对: 影响了我, not 对我影响了."
     },
     {
      "pattern": "一 + measure word + 又 + 一 + measure word",
@@ -33922,9 +33922,9 @@
     ]
    },
    "teacher_talks": [
-    "You can't fly to 中华",
+    "You can’t fly to 中华",
     "Precious time, precious pandas",
-    "Careful: 你太现实了 isn't praise"
+    "Careful: 你太现实了 isn’t praise"
    ],
    "role_play": [
     {
@@ -33947,7 +33947,7 @@
    "story": {
     "title": "Forty years late",
     "zh": "迟到四十年",
-    "hook": "\"The teahouse has to be handed on, and you will help.\""
+    "hook": "“The teahouse has to be handed on, and you will help.”"
    },
    "moved_words": 3,
    "brings_back": {
@@ -34009,9 +34009,9 @@
    },
    "to_build": [
     "3 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "19 of 49 returning words are not yet in this chapter's texts",
+    "19 of 49 returning words are not yet in this chapter’s texts",
     "Characters stop needs 1 more characters",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "伟大",
@@ -34051,11 +34051,11 @@
    "grammar": [
     {
      "pattern": "从……（的）角度（来）看",
-     "note": "\"From the point of view of ...\": put a person or a field between 从 and 角度, then give the judgment. 看 can be replaced by 说 or 考虑. Don't leave out 从."
+     "note": "“From the point of view of ...”: put a person or a field between 从 and 角度, then give the judgment. 看 can be replaced by 说 or 考虑. Don’t leave out 从."
     },
     {
      "pattern": "哪怕……，也/都……",
-     "note": "\"Even if ...\": introduces an extreme or imagined case that does not change the result. The second half needs 也 or 都. It is more colloquial than 即使 and often stresses determination."
+     "note": "“Even if ...”: introduces an extreme or imagined case that does not change the result. The second half needs 也 or 都. It is more colloquial than 即使 and often stresses determination."
     }
    ],
    "minutes": 54,
@@ -34382,9 +34382,9 @@
    },
    "to_build": [
     "3 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "47 of 49 returning words are not yet in this chapter's texts",
+    "47 of 49 returning words are not yet in this chapter’s texts",
     "1 words have no second sentence",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "中华民族",
@@ -34452,11 +34452,11 @@
    "grammar": [
     {
      "pattern": "要不是……，（就）……",
-     "note": "\"If it weren't for ...\": the first half states something that really happened, and the second half imagines the opposite result. Often used to express thanks or relief. Don't use it for future conditions; use 要是不 for those."
+     "note": "“If it weren’t for ...”: the first half states something that really happened, and the second half imagines the opposite result. Often used to express thanks or relief. Don’t use it for future conditions; use 要是不 for those."
     },
     {
      "pattern": "不但不/没……，反而……",
-     "note": "\"Not only not ..., but on the contrary ...\": the result is the opposite of what one would expect. 反而 is an adverb, so it goes after the subject of its clause. For a simple contrast with no failed expectation, use 却 or 但是."
+     "note": "“Not only not ..., but on the contrary ...”: the result is the opposite of what one would expect. 反而 is an adverb, so it goes after the subject of its clause. For a simple contrast with no failed expectation, use 却 or 但是."
     }
    ],
    "minutes": 54,
@@ -34699,7 +34699,7 @@
    "teacher_talks": [
     "居然 can ruin a compliment",
     "说服 only counts if you win",
-    "Your boss doesn't 赞成 your holiday"
+    "Your boss doesn’t 赞成 your holiday"
    ],
    "role_play": [
     {
@@ -34723,7 +34723,7 @@
    "story": {
     "title": "A good reason",
     "zh": "你的理由",
-    "hook": "\"All right, you have persuaded me.\""
+    "hook": "“All right, you have persuaded me.”"
    },
    "moved_words": 4,
    "brings_back": {
@@ -34786,8 +34786,8 @@
    },
    "to_build": [
     "4 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "27 of 50 returning words are not yet in this chapter's texts",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "27 of 50 returning words are not yet in this chapter’s texts",
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "不然",
@@ -34835,7 +34835,7 @@
    "grammar": [
     {
      "pattern": "……，由此可见，……",
-     "note": "\"From this it can be seen that ...\": draws a conclusion from facts just given, mostly in writing or formal speech. 可见 alone works the same way in conversation. The evidence must come first; you can't open a topic with it."
+     "note": "“From this it can be seen that ...”: draws a conclusion from facts just given, mostly in writing or formal speech. 可见 alone works the same way in conversation. The evidence must come first; you can’t open a topic with it."
     },
     {
      "pattern": "A 和/跟/与 B 相似 / 一致",
@@ -35083,7 +35083,7 @@
    ],
    "role_play": [
     {
-     "en": "Where's your evidence?",
+     "en": "Where’s your evidence?",
      "zh": "依据是什么",
      "speakers": [
       "教授",
@@ -35102,7 +35102,7 @@
    "story": {
     "title": "Not a word of applause",
     "zh": "谁没有鼓掌",
-    "hook": "Her face goes red: \"What exactly do you mean?\""
+    "hook": "Her face goes red: “What exactly do you mean?”"
    },
    "moved_words": 6,
    "brings_back": {
@@ -35165,9 +35165,9 @@
    },
    "to_build": [
     "6 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "28 of 50 returning words are not yet in this chapter's texts",
+    "28 of 50 returning words are not yet in this chapter’s texts",
     "2 words have no second sentence",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "中华民族",
@@ -35204,7 +35204,7 @@
    "id": "t16u4",
    "unit": 16,
    "n": 94,
-   "en": "Change someone's mind, or your own",
+   "en": "Change someone’s mind, or your own",
    "zh": "改变看法",
    "was": {
     "en": "Change of Heart",
@@ -35216,11 +35216,11 @@
    "grammar": [
     {
      "pattern": "把 A 看作/当作/视为 B",
-     "note": "\"Regard / treat A as B\". All three need 把 (or 被 in the passive) because the verb is followed by B. 当/当作 is colloquial and can be about how you act, 看作 is neutral, and 视为 is formal."
+     "note": "“Regard / treat A as B”. All three need 把 (or 被 in the passive) because the verb is followed by B. 当/当作 is colloquial and can be about how you act, 看作 is neutral, and 视为 is formal."
     },
     {
      "pattern": "……在于……",
-     "note": "\"... lies in ...\": used after abstract nouns such as 关键, 问题, 原因, 区别 to say what the heart of the matter is. It is more formal than 是. For contrast, use 不在于……，而在于……."
+     "note": "“... lies in ...”: used after abstract nouns such as 关键, 问题, 原因, 区别 to say what the heart of the matter is. It is more formal than 是. For contrast, use 不在于……，而在于……."
     }
    ],
    "minutes": 54,
@@ -35404,8 +35404,8 @@
      {
       "photo": 17963083,
       "zh": "红灯意味着现在不能过马路。",
-      "en": "A red light means you can't cross the road now.",
-      "hint": "Red light means don't cross now"
+      "en": "A red light means you can’t cross the road now.",
+      "hint": "Red light means don’t cross now"
      },
      {
       "photo": 6223030,
@@ -35459,7 +35459,7 @@
    "story": {
     "title": "Midnight message",
     "zh": "半夜的短信",
-    "hook": "He answers at once: \"I have been waiting for you to say that.\""
+    "hook": "He answers at once: “I have been waiting for you to say that.”"
    },
    "moved_words": 6,
    "brings_back": {
@@ -35527,10 +35527,10 @@
    },
    "to_build": [
     "6 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "17 of 55 returning words are not yet in this chapter's texts",
+    "17 of 55 returning words are not yet in this chapter’s texts",
     "1 words have no second sentence",
     "Characters stop needs 2 more characters",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "理论",
@@ -35568,11 +35568,11 @@
    "grammar": [
     {
      "pattern": "自从……（以后/以来），……",
-     "note": "\"Ever since ...\": marks a past starting point; the second half describes the situation from then until now. It only refers to the past. For present or future starting points use 从……起/开始: 从明天开始."
+     "note": "“Ever since ...”: marks a past starting point; the second half describes the situation from then until now. It only refers to the past. For present or future starting points use 从……起/开始: 从明天开始."
     },
     {
      "pattern": "为 + doer + 所 + verb",
-     "note": "Formal written passive, \"to be ... by\": 为 is read wéi here. The verb is usually two syllables (熟悉, 喜爱, 接受) and takes no 了 or other ending. In speech use 被 instead."
+     "note": "Formal written passive, “to be ... by”: 为 is read wéi here. The verb is usually two syllables (熟悉, 喜爱, 接受) and takes no 了 or other ending. In speech use 被 instead."
     }
    ],
    "minutes": 54,
@@ -35739,7 +35739,7 @@
      {
       "photo": 14699494,
       "zh": "雪太深了，车没法儿往前开。",
-      "en": "The snow is too deep; the vehicle can't move forward.",
+      "en": "The snow is too deep; the vehicle can’t move forward.",
       "hint": "Snow too deep to drive on"
      },
      {
@@ -35857,9 +35857,9 @@
    },
    "to_build": [
     "1 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "16 of 56 returning words are not yet in this chapter's texts",
+    "16 of 56 returning words are not yet in this chapter’s texts",
     "Characters stop needs 4 more characters",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "必然",
@@ -35896,11 +35896,11 @@
    "grammar": [
     {
      "pattern": "令人 + feeling",
-     "note": "\"To make people feel ...\", more formal than 让人. Common set phrases: 令人感动, 令人吃惊, 令人难忘, 令人失望. They can be a predicate (很令人感动) or go before a noun with 的. 令 can't be followed directly by the feeling: not 令感动."
+     "note": "“To make people feel ...”, more formal than 让人. Common set phrases: 令人感动, 令人吃惊, 令人难忘, 令人失望. They can be a predicate (很令人感动) or go before a noun with 的. 令 can’t be followed directly by the feeling: not 令感动."
     },
     {
      "pattern": "假如……，（就/会）……",
-     "note": "\"If / supposing ...\", mostly for imagined situations, and more literary than 如果. The second half often has 就, 会 or 该. It can end in 的话: 假如……的话."
+     "note": "“If / supposing ...”, mostly for imagined situations, and more literary than 如果. The second half often has 就, 会 or 该. It can end in 的话: 假如……的话."
     }
    ],
    "minutes": 53,
@@ -36196,9 +36196,9 @@
    },
    "to_build": [
     "3 words changed stop: check that each exercise sentence, chat and note uses only words taught by then",
-    "20 of 57 returning words are not yet in this chapter's texts",
+    "20 of 57 returning words are not yet in this chapter’s texts",
     "Characters stop needs 3 more characters",
-    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter's words, end on the hook"
+    "role-play: turn dialogue 1 into a role-play with cues; story: mark this chapter’s words, end on the hook"
    ],
    "returning_missing": [
     "理论",
@@ -36842,7 +36842,7 @@
    "w": "背后",
    "pinyin": "bèihòu",
    "pos": "名",
-   "sense": "behind; behind sb.'s back",
+   "sense": "behind; behind sb.’s back",
    "official": 2037,
    "chapter": "t1u4",
    "stop": "t1u4.l3",
@@ -36893,7 +36893,7 @@
    "w": "本",
    "pinyin": "běn",
    "pos": "副、代",
-   "sense": "originally; this, one's own",
+   "sense": "originally; this, one’s own",
    "official": 2040,
    "chapter": "t15u6",
    "stop": "t15u6.l3",
@@ -37369,7 +37369,7 @@
    "w": "病房",
    "pinyin": "bìngfáng",
    "pos": "名",
-   "sense": "hospital ward, patient's room",
+   "sense": "hospital ward, patient’s room",
    "official": 2068,
    "chapter": "t5u3",
    "stop": "t5u3.l1",
@@ -37386,7 +37386,7 @@
    "w": "病情",
    "pinyin": "bìngqíng",
    "pos": "名",
-   "sense": "condition of an illness, patient's condition",
+   "sense": "condition of an illness, patient’s condition",
    "official": 2069,
    "chapter": "t5u3",
    "stop": "t5u3.l3",
@@ -37573,7 +37573,7 @@
    "w": "不要紧",
    "pinyin": "búyàojǐn",
    "pos": "形",
-   "sense": "it doesn't matter, not serious",
+   "sense": "it doesn’t matter, not serious",
    "official": 2080,
    "chapter": "t4u2",
    "stop": "t4u2.l3",
@@ -39239,7 +39239,7 @@
    "w": "除夕",
    "pinyin": "chúxī",
    "pos": "名",
-   "sense": "(Lunar) New Year's Eve",
+   "sense": "(Lunar) New Year’s Eve",
    "official": 2178,
    "chapter": "t15u3",
    "stop": "t15u3.l2",
@@ -39460,7 +39460,7 @@
    "w": "创业",
    "pinyin": "chuàngyè",
    "pos": "动",
-   "sense": "to start one's own business",
+   "sense": "to start one’s own business",
    "official": 2191,
    "chapter": "t8u5",
    "stop": "t8u5.l3",
@@ -40735,7 +40735,7 @@
    "w": "低头",
    "pinyin": "dītóu",
    "pos": "动",
-   "sense": "to lower one's head, to look down",
+   "sense": "to lower one’s head, to look down",
    "official": 2266,
    "chapter": "t5u1",
    "stop": "t5u1.l1",
@@ -41704,7 +41704,7 @@
    "w": "发音",
    "pinyin": "fāyīn",
    "pos": "动、名",
-   "sense": "(a person's) pronunciation; to pronounce",
+   "sense": "(a person’s) pronunciation; to pronounce",
    "official": 2323,
    "chapter": "t10u1",
    "stop": "t10u1.l2",
@@ -43047,7 +43047,7 @@
    "w": "各自",
    "pinyin": "gèzì",
    "pos": "代",
-   "sense": "each, respectively, one's own",
+   "sense": "each, respectively, one’s own",
    "official": 2402,
    "chapter": "t1u6",
    "stop": "t1u6.l2",
@@ -43625,7 +43625,7 @@
    "w": "光临",
    "pinyin": "guānglín",
    "pos": "动",
-   "sense": "(polite) to honor with one's presence, welcome",
+   "sense": "(polite) to honor with one’s presence, welcome",
    "official": 2436,
    "chapter": "t12u2",
    "stop": "t12u2.l4",
@@ -45767,7 +45767,7 @@
    "w": "驾照",
    "pinyin": "jiàzhào",
    "pos": "名",
-   "sense": "driver's license",
+   "sense": "driver’s license",
    "official": 2562,
    "chapter": "t6u3",
    "stop": "t6u3.l2",
@@ -46549,7 +46549,7 @@
    "w": "尽量",
    "pinyin": "jǐnliàng",
    "pos": "副",
-   "sense": "as far as possible, to the best of one's ability",
+   "sense": "as far as possible, to the best of one’s ability",
    "official": 2608,
    "chapter": "t3u3",
    "stop": "t3u3.l4",
@@ -46634,7 +46634,7 @@
    "w": "尽力",
    "pinyin": "jìnlì",
    "pos": "动",
-   "sense": "to do one's best",
+   "sense": "to do one’s best",
    "official": 2613,
    "chapter": "t4u5",
    "stop": "t4u5.l4",
@@ -46974,7 +46974,7 @@
    "w": "居然",
    "pinyin": "jūrán",
    "pos": "副",
-   "sense": "unexpectedly, to one's surprise",
+   "sense": "unexpectedly, to one’s surprise",
    "official": 2633,
    "chapter": "t16u2",
    "stop": "t16u2.l3",
@@ -47909,7 +47909,7 @@
    "w": "姥姥",
    "pinyin": "lǎolao",
    "pos": "名",
-   "sense": "mom's mom (in the north)",
+   "sense": "mom’s mom (in the north)",
    "official": 2688,
    "chapter": "t1u1",
    "stop": "t1u1.l1",
@@ -47926,7 +47926,7 @@
    "w": "姥爷",
    "pinyin": "lǎoye",
    "pos": "名",
-   "sense": "mom's dad (in the north)",
+   "sense": "mom’s dad (in the north)",
    "official": 2689,
    "chapter": "t1u1",
    "stop": "t1u1.l2",
@@ -48096,7 +48096,7 @@
    "w": "离职",
    "pinyin": "lízhí",
    "pos": "动",
-   "sense": "to leave one's job",
+   "sense": "to leave one’s job",
    "official": 2699,
    "chapter": "t8u5",
    "stop": "t8u5.l1",
@@ -48368,7 +48368,7 @@
    "w": "脸色",
    "pinyin": "liǎnsè",
    "pos": "名",
-   "sense": "complexion, look (on one's face)",
+   "sense": "complexion, look (on one’s face)",
    "official": 2715,
    "chapter": "t4u1",
    "stop": "t4u1.l3",
@@ -49048,7 +49048,7 @@
    "w": "没法儿",
    "pinyin": "méifǎr",
    "pos": "动",
-   "sense": "to be unable to, there's no way to",
+   "sense": "to be unable to, there’s no way to",
    "official": 2755,
    "chapter": "t16u5",
    "stop": "t16u5.l2",
@@ -49184,7 +49184,7 @@
    "w": "迷路",
    "pinyin": "mílù",
    "pos": "动",
-   "sense": "to lose one's way, to get lost",
+   "sense": "to lose one’s way, to get lost",
    "official": 2763,
    "chapter": "t6u4",
    "stop": "t6u4.l2",
@@ -49813,7 +49813,7 @@
    "w": "年夜饭",
    "pinyin": "niányèfàn",
    "pos": "名",
-   "sense": "New Year's Eve family dinner",
+   "sense": "New Year’s Eve family dinner",
    "official": 2800,
    "chapter": "t15u3",
    "stop": "t15u3.l1",
@@ -50153,7 +50153,7 @@
    "w": "配合",
    "pinyin": "pèihé",
    "pos": "动",
-   "sense": "to coordinate with, cooperate with (someone's work)",
+   "sense": "to coordinate with, cooperate with (someone’s work)",
    "official": 2820,
    "chapter": "t8u4",
    "stop": "t8u4.l3",
@@ -50850,7 +50850,7 @@
    "w": "签名",
    "pinyin": "qiānmíng",
    "pos": "动、名",
-   "sense": "to sign one's name; signature",
+   "sense": "to sign one’s name; signature",
    "official": 2861,
    "chapter": "t6u2",
    "stop": "t6u2.l1",
@@ -51513,7 +51513,7 @@
    "w": "全力",
    "pinyin": "quánlì",
    "pos": "名、副",
-   "sense": "all one's strength; with full effort",
+   "sense": "all one’s strength; with full effort",
    "official": 2900,
    "chapter": "t4u5",
    "stop": "t4u5.l3",
@@ -53315,7 +53315,7 @@
    "w": "失业",
    "pinyin": "shīyè",
    "pos": "动",
-   "sense": "to lose one's job, to be unemployed",
+   "sense": "to lose one’s job, to be unemployed",
    "official": 3006,
    "chapter": "t14u3",
    "stop": "t14u3.l3",
@@ -56069,7 +56069,7 @@
    "w": "外公",
    "pinyin": "wàigōng",
    "pos": "名",
-   "sense": "mom's dad (in the south)",
+   "sense": "mom’s dad (in the south)",
    "official": 3168,
    "chapter": "t1u1",
    "stop": "t1u1.l1",
@@ -56103,7 +56103,7 @@
    "w": "外婆",
    "pinyin": "wàipó",
    "pos": "名",
-   "sense": "mom's mom (in the south)",
+   "sense": "mom’s mom (in the south)",
    "official": 3170,
    "chapter": "t1u1",
    "stop": "t1u1.l2",
@@ -59010,7 +59010,7 @@
    "w": "要不是",
    "pinyin": "yàobúshì",
    "pos": "连",
-   "sense": "if it weren't for, but for",
+   "sense": "if it weren’t for, but for",
    "official": 3341,
    "chapter": "t16u2",
    "stop": "t16u2.l1",
@@ -59894,7 +59894,7 @@
    "w": "用力",
    "pinyin": "yònglì",
    "pos": "动",
-   "sense": "to use force, to put one's strength into it",
+   "sense": "to use force, to put one’s strength into it",
    "official": 3393,
    "chapter": "t2u3",
    "stop": "t2u3.l1",
@@ -60489,7 +60489,7 @@
    "w": "元旦",
    "pinyin": "Yuándàn",
    "pos": "名",
-   "sense": "New Year's Day (January 1)",
+   "sense": "New Year’s Day (January 1)",
    "official": 3428,
    "chapter": "t15u4",
    "stop": "t15u4.l1",
@@ -61152,7 +61152,7 @@
    "w": "展现",
    "pinyin": "zhǎnxiàn",
    "pos": "动",
-   "sense": "to show, to unfold before one's eyes",
+   "sense": "to show, to unfold before one’s eyes",
    "official": 3467,
    "chapter": "t12u6",
    "stop": "t12u6.l4",
@@ -62410,7 +62410,7 @@
    "w": "主动",
    "pinyin": "zhǔdòng",
    "pos": "形",
-   "sense": "on one's own initiative, proactive",
+   "sense": "on one’s own initiative, proactive",
    "official": 3541,
    "chapter": "t4u5",
    "stop": "t4u5.l1",
@@ -63022,7 +63022,7 @@
    "w": "自身",
    "pinyin": "zìshēn",
    "pos": "名",
-   "sense": "oneself, one's own",
+   "sense": "oneself, one’s own",
    "official": 3577,
    "chapter": "t11u6",
    "stop": "t11u6.l4",
@@ -63427,7 +63427,7 @@
   }
  ],
  "calendar": {
-  "note": "Dates are defaults to show, marked \"check with your test center\". Source of record: chinesetest.cn, which this session could not open. agreed=true means two independent sources gave the date.",
+  "note": "Dates are defaults to show, marked “check with your test center”. Source of record: chinesetest.cn, which this session could not open. agreed=true means two independent sources gave the date.",
   "exam": {
    "name": "HSK 3.0, level 5",
    "first_sitting_of_hsk3": "2026-12-13",
@@ -63524,7 +63524,7 @@
   "festivals_2027": [
    {
     "id": "newyear",
-    "en": "New Year's Day",
+    "en": "New Year’s Day",
     "zh": "元旦",
     "date": "2027-01-01"
    },
@@ -63590,14 +63590,14 @@
    },
    {
     "id": "newyear2028",
-    "en": "New Year's Day",
+    "en": "New Year’s Day",
     "zh": "元旦",
     "date": "2028-01-01"
    }
   ]
  },
  "other_courses": {
-  "note": "Outlines. Words taught here that are outside the 1,600 are extra: they never count toward the main course and are marked \"festival word\" or \"travel word\".",
+  "note": "Outlines. Words taught here that are outside the 1,600 are extra: they never count toward the main course and are marked “festival word” or “travel word”.",
   "exam_prep": {
    "en": "Exam prep",
    "zh": "考试准备",
@@ -63693,7 +63693,7 @@
     },
     {
      "en": "Long turns",
-     "content": "speak for 30, 60, 90 seconds on a chapter's situation from three cue words"
+     "content": "speak for 30, 60, 90 seconds on a chapter’s situation from three cue words"
     },
     {
      "en": "Listening at speed",
@@ -63751,7 +63751,7 @@
     {
      "n": 8,
      "en": "Places",
-     "content": "Beijing, Shanghai, Xi'an, Chengdu, Guilin, Yunnan (the story's tea mountains): three things to see and three things to say in each"
+     "content": "Beijing, Shanghai, Xi’an, Chengdu, Guilin, Yunnan (the story’s tea mountains): three things to see and three things to say in each"
     },
     {
      "n": 9,
@@ -63874,7 +63874,7 @@
       "春雨"
      ],
      "good_to_know": [
-      "A day for the dead and for spring: do not wish people a \"happy\" Qingming",
+      "A day for the dead and for spring: do not wish people a “happy” Qingming",
       "The Du Mu poem 清明 (public domain), read slowly"
      ],
      "ties_to": "t15u5 (poetry) and t15u6",
@@ -63947,7 +63947,7 @@
      "good_to_know": [
       "The cowherd and the weaver girl in ten lines",
       "How to ask someone out, and how to say no kindly",
-      "Also 5 May 20 (520) and February 14: three Valentine's days"
+      "Also 5 May 20 (520) and February 14: three Valentine’s days"
      ],
      "ties_to": "t1u3 and t1u4",
      "theme": "night sky photographs",
@@ -63982,8 +63982,8 @@
      ],
      "good_to_know": [
       "Mooncake fillings and how to give a box",
-      "Chang'e and the rabbit",
-      "Su Shi's line 但愿人长久，千里共婵娟 (public domain)"
+      "Chang’e and the rabbit",
+      "Su Shi’s line 但愿人长久，千里共婵娟 (public domain)"
      ],
      "ties_to": "t15u4 (故乡)",
      "theme": "full moon photographs",
@@ -64090,7 +64090,7 @@
      "good_to_know": [
       "Two New Years: 元旦 and 春节",
       "Say your plans for the year with 打算 and 争取",
-      "Set next year's study pace in the calendar"
+      "Set next year’s study pace in the calendar"
      ],
      "ties_to": "t15u4 (元旦), t4u5 (愿望, 决心)",
      "theme": "winter morning photographs",
@@ -64127,7 +64127,7 @@
      "wall": "snow on gray roof tiles"
     }
    ],
-   "festivals": "From the day a festival course opens until three days after the festival, its wall photograph replaces the season's. The learner can turn themes off."
+   "festivals": "From the day a festival course opens until three days after the festival, its wall photograph replaces the season’s. The learner can turn themes off."
   }
  },
  "progress": {
@@ -64139,11 +64139,11 @@
   "rules": [
    "A finished stop stays finished, whatever its new contents.",
    "Memory cards are per word, so every word already on the schedule keeps its history.",
-   "A word that moved into a new-word stop the learner had already finished, and has no card yet, is taught as a short \"new for you\" item at the start of the next pit stop the learner opens in that chapter, or of the recall check if both pit stops are done.",
+   "A word that moved into a new-word stop the learner had already finished, and has no card yet, is taught as a short “new for you” item at the start of the next pit stop the learner opens in that chapter, or of the recall check if both pit stops are done.",
    "One word (代表) moved from t15u2 to t15u5: a learner who finished t15u2 keeps its card; one who has not meets it in t15u5.",
    "A half-finished stop saved under pomron.resume4 is dropped if its steps name a word no longer in that stop; the stop restarts from its first item.",
    "Chapter medals already earned stay earned. Characters stops newly added to chapters 1 and 2 of unit 1 are optional and do not un-earn a medal."
   ],
-  "moved_words": "each word in \"words\" has was_stop (where the present app teaches it) and stop (where the plan teaches it)"
+  "moved_words": "each word in “words” has was_stop (where the present app teaches it) and stop (where the plan teaches it)"
  }
 }

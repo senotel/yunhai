@@ -100,7 +100,7 @@ test('our own sentences and meanings are used, and hold no template or empty tex
   for (const [k, by] of Object.entries(own)) {
     const [w, ...p] = k.split(' '), e = await entry(w, p.join(' ')); assert.ok(e, k);
     for (const [g, xs] of Object.entries(by)) for (const [zh, en] of xs) {
-      assert.ok(zh.includes(w), k + ': ' + zh); assert.match(zh, /[。！？”]$/, zh); assert.match(en, /[.!?"]$/, en); assert.ok(!en.includes('\u2014'), en);
+      assert.ok(zh.includes(w), k + ': ' + zh); assert.match(zh, /[。！？”]$/, zh); assert.match(en, /[.!?”’]$/, en); assert.ok(!en.includes('\u2014'), en);
       assert.ok(!seen.has(k + zh), zh); seen.add(k + zh);
     }
   }

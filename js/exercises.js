@@ -121,7 +121,7 @@ export function strangers(s, unit, byKey, { limit, hard = new Set(), old = new S
 /* ---------- telling answers apart ---------- */
 const twins = {};   // word pairs already compared: the same few thousand come up at every stop
 const SMALL = new Set('to a an the of be in on at for and or with by as one sth sb so not is it up out from into that this very also usage sb sth somebody something'.split(' '));
-const bitsOf = {}, bits = g => bitsOf[g] ||= new Set(g.toLowerCase().replace(/\(.*?\)/g, '').split(/[^a-z']+/).filter(x => x.length > 1 && !SMALL.has(x)));
+const bitsOf = {}, bits = g => bitsOf[g] ||= new Set(g.toLowerCase().replace(/’/g, "'").replace(/\(.*?\)/g, '').split(/[^a-z']+/).filter(x => x.length > 1 && !SMALL.has(x)));
 const shared = (a, b) => { let n = 0; for (const t of bits(a)) if (bits(b).has(t)) n++; return n; };
 // Two glosses a learner could fairly take for each other: more than half of the shorter one's words are in the other
 export const alike = (a, b) => a === b || shared(a, b) > Math.min(bits(a).size, bits(b).size) / 2;

@@ -45,7 +45,7 @@
        "k": "保安",
        "g": "security guard",
        "s": "小区 门口 的 保安 不 让 送 外卖 的 人 进去 。",
-       "e": "The security guard at the gate doesn't let delivery riders in.",
+       "e": "The security guard at the gate doesn’t let delivery riders in.",
        "x": [
         "婴儿",
         "乘客"
@@ -65,7 +65,7 @@
        "k": "平安",
        "g": "safe and sound",
        "s": "到 家 以后 给 我 发 个 短信 ， 让 我 知道 你 平安 到达 。",
-       "e": "Text me when you get home so I know you've arrived safely.",
+       "e": "Text me when you get home so I know you’ve arrived safely.",
        "x": [
         "严肃",
         "公平"
@@ -106,7 +106,7 @@
      ],
      "grammar": {
       "p": "凡是……都……",
-      "n": "\"Every / all ... without exception.\" 凡是 goes at the start, before the whole group, and 都 is normally needed in the second part. It suits rules and general statements.",
+      "n": "“Every / all ... without exception.” 凡是 goes at the start, before the whole group, and 都 is normally needed in the second part. It suits rules and general statements.",
       "ex": [
        {
         "s": "凡是 来访 的 客人 ， 都 要 说明 身份 。",
@@ -127,7 +127,7 @@
       {
        "w": "客人",
        "s": "我 找 三 号 楼 二 单元 的 李 老师 。",
-       "e": "I'm here to see Teacher Li in Building 3, Entrance 2."
+       "e": "I’m here to see Teacher Li in Building 3, Entrance 2."
       },
       {
        "w": "保安",
@@ -224,7 +224,7 @@
         "罚款"
        ],
        "s2": "你 不用 担心 宣传 的 事 。",
-       "e2": "You don't have to worry about publicity."
+       "e2": "You don’t have to worry about publicity."
       },
       {
        "k": "提倡",
@@ -250,7 +250,7 @@
        "k": "贡献",
        "g": "contribution; to contribute",
        "s": "这 位 科学家 为 国家 的 发展 做出 了 很 大 的 贡献 。",
-       "e": "This scientist made a great contribution to the country's development.",
+       "e": "This scientist made a great contribution to the country’s development.",
        "x": [
         "损失",
         "事故"
@@ -260,7 +260,7 @@
        "k": "其余",
        "g": "the rest, the others",
        "s": "我 只 认识 前面 两 个 人 ， 其余 的 都 没 见 过 。",
-       "e": "I only know the two people in front; I've never met the rest.",
+       "e": "I only know the two people in front; I’ve never met the rest.",
        "x": [
         "自己",
         "互相"
@@ -281,7 +281,7 @@
      ],
      "grammar": {
       "p": "为……做（出）贡献",
-      "n": "\"To make a contribution to ...\" Whatever benefits goes after 为, before the verb. Don't follow the English order: 做贡献社会 is wrong; say 为社会做贡献.",
+      "n": "“To make a contribution to ...” Whatever benefits goes after 为, before the verb. Don’t follow the English order: 做贡献社会 is wrong; say 为社会做贡献.",
       "ex": [
        {
         "s": "志愿者 为 社区 做出 了 很多 贡献 。",
@@ -297,7 +297,7 @@
       {
        "w": "小王",
        "s": "你好 ， 我 想 当 志愿者 。",
-       "e": "Hello, I'd like to be a volunteer."
+       "e": "Hello, I’d like to be a volunteer."
       },
       {
        "w": "负责人",
@@ -307,7 +307,7 @@
       {
        "w": "小王",
        "s": "没有 ， 不过 我 周末 都 有 时间 。",
-       "e": "No, but I'm free every weekend."
+       "e": "No, but I’m free every weekend."
       },
       {
        "w": "负责人",
@@ -388,7 +388,7 @@
        "k": "违反",
        "g": "to violate, to break (a rule)",
        "s": "因为 违反 了 学校 的 规定 ， 他 受到 了 批评 。",
-       "e": "He was criticized for breaking the school's rules.",
+       "e": "He was criticized for breaking the school’s rules.",
        "x": [
         "遵守",
         "庆祝"
@@ -440,7 +440,7 @@
        "k": "限制",
        "g": "to limit, to restrict; restriction",
        "s": "这 条 路 限制 车速 ， 最 快 不 能 超过 六十 公里 。",
-       "e": "This road has a speed limit; you can't go over sixty kilometers an hour.",
+       "e": "This road has a speed limit; you can’t go over sixty kilometers an hour.",
        "x": [
         "鼓励",
         "提高"
@@ -459,11 +459,11 @@
      ],
      "grammar": {
       "p": "除非……否则……",
-      "n": "\"Unless ..., otherwise ...\" 除非 gives the only condition that can prevent the result; 否则 gives what happens if that condition isn't met. It is stronger than 如果不……就…….",
+      "n": "“Unless ..., otherwise ...” 除非 gives the only condition that can prevent the result; 否则 gives what happens if that condition isn’t met. It is stronger than 如果不……就…….",
       "ex": [
        {
         "s": "除非 遵守 规则 ， 否则 你 不 能 参加 比赛 。",
-        "e": "Unless you obey the rules, you can't take part in the match."
+        "e": "Unless you obey the rules, you can’t take part in the match."
        },
        {
         "s": "除非 限制 车速 ， 否则 还 会 发生 事故 。",
@@ -475,12 +475,12 @@
       {
        "w": "交警",
        "s": "您好 ， 这里 不 能 停车 。",
-       "e": "Hello, you can't park here."
+       "e": "Hello, you can’t park here."
       },
       {
        "w": "司机",
        "s": "对不起 ， 我 就 停 两 分钟 ， 买 个 药 。",
-       "e": "Sorry, I'm only stopping for two minutes to buy some medicine."
+       "e": "Sorry, I’m only stopping for two minutes to buy some medicine."
       },
       {
        "w": "交警",
@@ -495,7 +495,7 @@
       {
        "w": "交警",
        "s": "有 辆 车 停 在 这儿 ， 后面 的 车 没 看见 。",
-       "e": "A car was parked here, and the one behind didn't see it."
+       "e": "A car was parked here, and the one behind didn’t see it."
       },
       {
        "w": "司机",
@@ -567,13 +567,13 @@
        "k": "改善",
        "g": "to improve (conditions, relations)",
        "s": "安 了 空调 以后 ， 工人 的 工作 条件 改善 了 很多 。",
-       "e": "Since air conditioning was installed, the workers' conditions have improved a lot.",
+       "e": "Since air conditioning was installed, the workers’ conditions have improved a lot.",
        "x": [
         "损害",
         "遵守"
        ],
        "s2": "太 好 了 ， 这 才 叫 改善 生活 ！",
-       "e2": "Wonderful. Now that's what I call improving life!"
+       "e2": "Wonderful. Now that’s what I call improving life!"
       },
       {
        "k": "措施",
@@ -601,7 +601,7 @@
        "k": "代替",
        "g": "to replace, to stand in for",
        "s": "经理 病 了 ， 今天 由 我 代替 他 开会 。",
-       "e": "The manager is sick, so I'm attending the meeting in their place today.",
+       "e": "The manager is sick, so I’m attending the meeting in their place today.",
        "x": [
         "促进",
         "破坏"
@@ -630,7 +630,7 @@
      ],
      "grammar": {
       "p": "用 A 代替 B",
-      "n": "\"Use A instead of B.\" The new thing (A) comes after 用, and the thing being replaced (B) comes after 代替. In formal writing 以 can take the place of 用.",
+      "n": "“Use A instead of B.” The new thing (A) comes after 用, and the thing being replaced (B) comes after 代替. In formal writing 以 can take the place of 用.",
       "ex": [
        {
         "s": "很多 人 用 自行车 代替 汽车 上班 。",
@@ -651,17 +651,17 @@
       {
        "w": "陈浩",
        "s": "对 ， 要 用 电动车 代替 旧 的 公交车 。",
-       "e": "Yes, they're replacing the old buses with electric ones."
+       "e": "Yes, they’re replacing the old buses with electric ones."
       },
       {
        "w": "王大爷",
        "s": "这 可 是 老百姓 的 大事 ！ 票价 呢 ？",
-       "e": "Now that's a big matter for ordinary people! What about fares?"
+       "e": "Now that’s a big matter for ordinary people! What about fares?"
       },
       {
        "w": "陈浩",
        "s": "不 变 。 车 还 会 多 一些 ， 不用 等 太 久 。",
-       "e": "No change. There'll be more buses too, so no long waits."
+       "e": "No change. There’ll be more buses too, so no long waits."
       },
       {
        "w": "王大爷",
@@ -671,12 +671,12 @@
       {
        "w": "陈浩",
        "s": "以后 差不多 五 分钟 就 有 一 辆 。",
-       "e": "From now on there'll be one about every five minutes."
+       "e": "From now on there’ll be one about every five minutes."
       },
       {
        "w": "王大爷",
        "s": "太 好 了 ， 这 才 叫 改善 生活 ！",
-       "e": "Wonderful. Now that's what I call improving life!"
+       "e": "Wonderful. Now that’s what I call improving life!"
       }
      ],
      "qs": [
@@ -711,7 +711,7 @@
      },
      {
       "s": "王大爷 大声 地 读 ： “ 为了 改善 市民 的 居住 条件 ， 政府 计划 改造 这 条 街 ， 部分 老 房子 可能 会 拆掉 。 ”",
-      "e": "Grandpa Wang read aloud: \"In order to improve residents' living conditions, the government plans to redevelop this street, and some of the old houses may be demolished.\""
+      "e": "Grandpa Wang read aloud: “In order to improve residents’ living conditions, the government plans to redevelop this street, and some of the old houses may be demolished.”"
      },
      {
       "s": "居民 们 通常 只 聊 天气 和 菜价 ， 今天 却 没有 人 笑 。",
@@ -719,15 +719,15 @@
      },
      {
       "s": "“ 这 可 是 大事 ！ ” 王大爷 急 了 ， “ 我 在 这儿 住 了 一辈子 ！ ”",
-      "e": "\"This is a big deal!\" Grandpa Wang was upset. \"I've lived here all my life!\""
+      "e": "“This is a big deal!” Grandpa Wang was upset. “I’ve lived here all my life!”"
      },
      {
       "s": "个别 邻居 却 很 高兴 ： “ 新楼 有 电梯 ， 有 什么 不 好 ？ ” 大家 马上 吵 了 起来 。",
-      "e": "One or two neighbors, though, were pleased: \"New buildings have elevators. What's wrong with that?\" Everyone immediately began to argue."
+      "e": "One or two neighbors, though, were pleased: “New buildings have elevators. What’s wrong with that?” Everyone immediately began to argue."
      },
      {
       "s": "姥姥 走 出来 ， 给 每 个 人 倒 了 茶 ： “ 老百姓 的 想法 ， 不 说 出来 ， 别人 怎么 知道 ？ ”",
-      "e": "Grandma came out and poured tea for everyone. \"If ordinary people don't say what they think, how will anyone know?\""
+      "e": "Grandma came out and poured tea for everyone. “If ordinary people don’t say what they think, how will anyone know?”"
      },
      {
       "s": "林晓雨 又 看 了 一 遍 通知 。 最后 一 行 写 着 ： 欢迎 居民 参与 ， 月底 以前 可以 提 意见 。",
@@ -735,7 +735,7 @@
      },
      {
       "s": "她 拿出 本子 ： “ 我 来 当 志愿者 ， 一 家 一 家 地 去 问 。 ”",
-      "e": "She took out a notebook. \"I'll volunteer. I'll go and ask house by house.\""
+      "e": "She took out a notebook. “I’ll volunteer. I’ll go and ask house by house.”"
      },
      {
       "s": "陈浩 第一 个 举起 手 ， 其余 的 人 也 慢慢 举起 了 手 。",
@@ -785,7 +785,7 @@
        "k": "法院",
        "g": "court (of law)",
        "s": "两 家 公司 谈 不 好 ， 最后 只好 去 法院 解决 。",
-       "e": "The two companies couldn't agree, and in the end they had to settle it in court.",
+       "e": "The two companies couldn’t agree, and in the end they had to settle it in court.",
        "x": [
         "邮局",
         "餐厅"
@@ -795,7 +795,7 @@
        "k": "证据",
        "g": "evidence, proof",
        "s": "没有 证据 ， 你 不能 随便 说 他 拿 了 东西 。",
-       "e": "Without evidence you can't just say he took something.",
+       "e": "Without evidence you can’t just say he took something.",
        "x": [
         "工资",
         "地位"
@@ -805,7 +805,7 @@
        "k": "事实",
        "g": "fact",
        "s": "请 你 把 事实 告诉 我 ， 不 要 骗 我 。",
-       "e": "Please tell me the facts and don't deceive me.",
+       "e": "Please tell me the facts and don’t deceive me.",
        "x": [
         "义务",
         "制度"
@@ -847,7 +847,7 @@
        "k": "承担",
        "g": "to bear, to take on (responsibility, cost)",
        "s": "如果 出 了 问题 ， 我 愿意 承担 全部 责任 。",
-       "e": "If anything goes wrong, I'm willing to take full responsibility.",
+       "e": "If anything goes wrong, I’m willing to take full responsibility.",
        "x": [
         "宣布",
         "参观"
@@ -867,7 +867,7 @@
        "k": "严肃",
        "g": "serious, solemn",
        "s": "爷爷 的 表情 很 严肃 ， 孩子 们 都 不 敢 说话 。",
-       "e": "Grandpa looked so serious that the children didn't dare speak.",
+       "e": "Grandpa looked so serious that the children didn’t dare speak.",
        "x": [
         "合法",
         "便宜"
@@ -907,7 +907,7 @@
       {
        "w": "店主",
        "s": "有 ， 手机 里 有 视频 。",
-       "e": "Yes, there's a video on my phone."
+       "e": "Yes, there’s a video on my phone."
       },
       {
        "w": "律师",
@@ -952,7 +952,7 @@
      "words": [
       {
        "k": "失业",
-       "g": "to lose one's job, to be unemployed",
+       "g": "to lose one’s job, to be unemployed",
        "s": "工厂 关门 以后 ， 三百 多 名 工人 失业 了 。",
        "e": "After the factory closed, more than three hundred workers lost their jobs.",
        "x": [
@@ -994,7 +994,7 @@
        "k": "公平",
        "g": "fair, just",
        "s": "两 个 人 做 同样 的 工作 ， 工资 却 不同 ， 这 不 公平 。",
-       "e": "Two people do the same job but get different pay; that's not fair.",
+       "e": "Two people do the same job but get different pay; that’s not fair.",
        "x": [
         "严肃",
         "温暖"
@@ -1006,7 +1006,7 @@
        "k": "单独",
        "g": "alone, separately",
        "s": "老师 ， 我 想 单独 跟 您 谈谈 ， 不 想 让 别人 听见 。",
-       "e": "Teacher, I'd like to talk to you alone; I don't want others to hear.",
+       "e": "Teacher, I’d like to talk to you alone; I don’t want others to hear.",
        "x": [
         "全体",
         "互相"
@@ -1016,7 +1016,7 @@
        "k": "属于",
        "g": "to belong to",
        "s": "这 辆 车 属于 公司 ， 不 是 我 自己 的 。",
-       "e": "This car belongs to the company; it isn't my own.",
+       "e": "This car belongs to the company; it isn’t my own.",
        "x": [
         "违反",
         "代替"
@@ -1026,7 +1026,7 @@
        "k": "处理",
        "g": "to handle, to deal with",
        "s": "这 件 事 很 急 ， 你 最好 马上 处理 。",
-       "e": "This is urgent; you'd better deal with it right away.",
+       "e": "This is urgent; you’d better deal with it right away.",
        "x": [
         "居住",
         "属于"
@@ -1035,7 +1035,7 @@
      ],
      "grammar": {
       "p": "属于",
-      "n": "\"To belong to.\" It is followed directly by the owner or category. It describes a state, so it doesn't take 了, 着 or 过: say 这属于我, not 这属于了我.",
+      "n": "“To belong to.” It is followed directly by the owner or category. It describes a state, so it doesn’t take 了, 着 or 过: say 这属于我, not 这属于了我.",
       "ex": [
        {
         "s": "成功 属于 努力 的 人 。",
@@ -1051,7 +1051,7 @@
       {
        "w": "小张",
        "s": "陈浩 ， 能 单独 聊聊 吗 ？ 我 失业 了 。",
-       "e": "Chen Hao, can we talk in private? I've lost my job."
+       "e": "Chen Hao, can we talk in private? I’ve lost my job."
       },
       {
        "w": "陈浩",
@@ -1066,7 +1066,7 @@
       {
        "w": "陈浩",
        "s": "别 急 着 签 ， 这样 处理 不 公平 。",
-       "e": "Don't rush to sign. It's not fair to handle it like that."
+       "e": "Don’t rush to sign. It’s not fair to handle it like that."
       },
       {
        "w": "小张",
@@ -1081,7 +1081,7 @@
       {
        "w": "小张",
        "s": "好 ， 我 下午 就 去 。",
-       "e": "OK, I'll go this afternoon."
+       "e": "OK, I’ll go this afternoon."
       }
      ],
      "qs": [
@@ -1151,13 +1151,13 @@
         "罚款"
        ],
        "s2": "他 看 着 墙 上 的 纸 ， 正在 制订 计划 。",
-       "e2": "Looking at the notes on the wall, he's drawing up a plan."
+       "e2": "Looking at the notes on the wall, he’s drawing up a plan."
       },
       {
        "k": "推进",
        "g": "to push forward, to advance",
        "s": "在 大家 的 努力 下 ， 工作 正在 顺利 地 推进 。",
-       "e": "Thanks to everyone's efforts, the work is moving forward smoothly.",
+       "e": "Thanks to everyone’s efforts, the work is moving forward smoothly.",
        "x": [
         "失业",
         "违法"
@@ -1187,7 +1187,7 @@
        "k": "执行",
        "g": "to carry out, to execute",
        "s": "这 是 公司 的 决定 ， 所有 人 都 必须 执行 。",
-       "e": "This is the company's decision, and everyone must carry it out.",
+       "e": "This is the company’s decision, and everyone must carry it out.",
        "x": [
         "失业",
         "居住"
@@ -1214,7 +1214,7 @@
        },
        {
         "s": "我们 正在 制订 明年 的 工作 计划 。",
-        "e": "We are drawing up next year's work plan."
+        "e": "We are drawing up next year’s work plan."
        }
       ]
      },
@@ -1222,7 +1222,7 @@
       {
        "w": "记者",
        "s": "听说 你们 的 预约 制度 改革 了 ？",
-       "e": "I hear you've reformed your appointment system?"
+       "e": "I hear you’ve reformed your appointment system?"
       },
       {
        "w": "公务员",
@@ -1247,7 +1247,7 @@
       {
        "w": "公务员",
        "s": "要 听 市民 的 意见 ， 还 要 等 上面 批准 。",
-       "e": "We had to hear the public's opinions and then wait for approval from above."
+       "e": "We had to hear the public’s opinions and then wait for approval from above."
       },
       {
        "w": "记者",
@@ -1299,13 +1299,13 @@
        "k": "人际",
        "g": "interpersonal",
        "s": "会 听 别人 说话 ， 人际 关系 才 会 好 。",
-       "e": "You'll only have good relationships with people if you know how to listen.",
+       "e": "You’ll only have good relationships with people if you know how to listen.",
        "x": [
         "违法",
         "寒冷"
        ],
        "s2": "他 很 会 处理 人际 关系 。",
-       "e2": "He's very good at handling relationships with people."
+       "e2": "He’s very good at handling relationships with people."
       },
       {
        "k": "群体",
@@ -1333,7 +1333,7 @@
        "k": "稳定",
        "g": "stable, steady",
        "s": "她 想 找 一 份 稳定 的 工作 ， 不 想 总是 换 公司 。",
-       "e": "She wants a stable job and doesn't want to keep changing companies.",
+       "e": "She wants a stable job and doesn’t want to keep changing companies.",
        "x": [
         "违法",
         "个别"
@@ -1353,7 +1353,7 @@
        "k": "应对",
        "g": "to cope with, to respond to",
        "s": "为了 应对 明天 的 暴雨 ， 学校 决定 停课 。",
-       "e": "To cope with tomorrow's rainstorm, the school has decided to cancel classes.",
+       "e": "To cope with tomorrow’s rainstorm, the school has decided to cancel classes.",
        "x": [
         "庆祝",
         "促进"
@@ -1382,7 +1382,7 @@
      ],
      "grammar": {
       "p": "哪怕……也……",
-      "n": "\"Even if ..., still ...\" It introduces an extreme or supposed case that won't change the result. It means the same as 即使……也…… but is more colloquial and more emphatic.",
+      "n": "“Even if ..., still ...” It introduces an extreme or supposed case that won’t change the result. It means the same as 即使……也…… but is more colloquial and more emphatic.",
       "ex": [
        {
         "s": "哪怕 再 忙 ， 也 要 注意 健康 。",
@@ -1398,27 +1398,27 @@
       {
        "w": "楼上",
        "s": "你好 ， 听说 我 儿子 弹琴 影响 你 休息 了 ？",
-       "e": "Hello, I hear my son's piano playing has been disturbing your rest?"
+       "e": "Hello, I hear my son’s piano playing has been disturbing your rest?"
       },
       {
        "w": "楼下",
        "s": "是 啊 ， 晚上 十一 点 还 在 弹 。",
-       "e": "Yes, he's still playing at eleven at night."
+       "e": "Yes, he’s still playing at eleven at night."
       },
       {
        "w": "楼上",
        "s": "真 抱歉 ， 我们 马上 采取 措施 。",
-       "e": "I'm really sorry. We'll do something about it right away."
+       "e": "I’m really sorry. We’ll do something about it right away."
       },
       {
        "w": "楼下",
        "s": "其实 我 也 不 想 产生 矛盾 。",
-       "e": "Actually, I don't want any conflict either."
+       "e": "Actually, I don’t want any conflict either."
       },
       {
        "w": "楼上",
        "s": "以后 他 只 在 八 点 以前 弹 ， 行 吗 ？",
-       "e": "From now on he'll only play before eight. Is that all right?"
+       "e": "From now on he’ll only play before eight. Is that all right?"
       },
       {
        "w": "楼下",
@@ -1428,7 +1428,7 @@
       {
        "w": "楼上",
        "s": "谢谢 ！ 邻居 之间 ， 维持 好 人际 关系 很 重要 。",
-       "e": "Thank you! It's important for neighbors to stay on good terms."
+       "e": "Thank you! It’s important for neighbors to stay on good terms."
       }
      ],
      "qs": [
@@ -1467,31 +1467,31 @@
      },
      {
       "s": "开 小店 的 刘 阿姨 很 严肃 ： “ 我 不 签名 。 我 家 冬天 特别 冷 。 你们 只 想 保护 老 房子 ， 想 过 我们 吗 ？ ”",
-      "e": "Auntie Liu, who ran a small shop, was very serious. \"I'm not signing. My home is freezing in winter. You only want to protect old houses. Have you thought about us?\""
+      "e": "Auntie Liu, who ran a small shop, was very serious. “I’m not signing. My home is freezing in winter. You only want to protect old houses. Have you thought about us?”"
      },
      {
       "s": "陈浩 想 解释 ， 林晓雨 拉住 了 他 ： “ 您 说 的 是 事实 ， 我 会 写 进去 。 ”",
-      "e": "Chen Hao wanted to explain, but Lin Xiaoyu held him back. \"What you say is a fact. I'll put it in.\""
+      "e": "Chen Hao wanted to explain, but Lin Xiaoyu held him back. “What you say is a fact. I’ll put it in.”"
      },
      {
       "s": "晚上 ， 陈浩 问 ： “ 写上 反对 的 话 ， 不 会 损害 我们 自己 吗 ？ ”",
-      "e": "That evening Chen Hao asked, \"If we include the objections, won't it hurt our own side?\""
+      "e": "That evening Chen Hao asked, “If we include the objections, won’t it hurt our own side?”"
      },
      {
       "s": "“ 只有 真实 的 意见 才 有用 。 这 条 街 属于 每 一 个 人 ， 大家 的 权利 都 一样 。 ”",
-      "e": "\"Only genuine opinions are useful. This street belongs to every one of us, and we all have the same rights.\""
+      "e": "“Only genuine opinions are useful. This street belongs to every one of us, and we all have the same rights.”"
      },
      {
       "s": "姥姥 拿出 一 张 老 照片 ， 上面 的 街 和 今天 差不多 。 “ 这个 能 当 证据 吗 ？ ”",
-      "e": "Grandma took out an old photo; the street in it looked much the same as today. \"Can this serve as evidence?\""
+      "e": "Grandma took out an old photo; the street in it looked much the same as today. “Can this serve as evidence?”"
      },
      {
       "s": "第四 天 ， 刘 阿姨 来 了 ： “ 如果 能 修 房子 ， 又 不用 搬走 ， 我 就 签 。 ”",
-      "e": "On the fourth day Auntie Liu came by. \"If the houses can be repaired and we don't have to move, I'll sign.\""
+      "e": "On the fourth day Auntie Liu came by. “If the houses can be repaired and we don’t have to move, I’ll sign.”"
      },
      {
       "s": "林晓雨 笑 了 。 原来 矛盾 没有 那么 大 ， 大家 想要 的 都 是 稳定 的 生活 。",
-      "e": "Lin Xiaoyu smiled. So the conflict wasn't that big after all; what everyone wanted was a stable life."
+      "e": "Lin Xiaoyu smiled. So the conflict wasn’t that big after all; what everyone wanted was a stable life."
      }
     ],
     "qs": [
@@ -1549,7 +1549,7 @@
        "k": "政治",
        "g": "politics; political",
        "s": "爷爷 每天 看 新闻 ， 很 关心 国家 的 政治 和 经济 。",
-       "e": "Grandpa watches the news every day and takes a keen interest in the country's politics and economy.",
+       "e": "Grandpa watches the news every day and takes a keen interest in the country’s politics and economy.",
        "x": [
         "翅膀",
         "味道"
@@ -1571,7 +1571,7 @@
        "k": "地位",
        "g": "status, position",
        "s": "女性 的 社会 地位 比 以前 高 多 了 。",
-       "e": "Women's status in society is much higher than it used to be.",
+       "e": "Women’s status in society is much higher than it used to be.",
        "x": [
         "事故",
         "证据"
@@ -1583,7 +1583,7 @@
        "k": "敌人",
        "g": "enemy",
        "s": "他们 以前 是 敌人 ， 现在 却 成为 了 好 朋友 。",
-       "e": "They used to be enemies, but now they've become good friends.",
+       "e": "They used to be enemies, but now they’ve become good friends.",
        "x": [
         "事实",
         "制度"
@@ -1605,7 +1605,7 @@
        "k": "自由",
        "g": "free; freedom",
        "s": "退休 以后 他 很 自由 ， 想 去 哪儿 就 去 哪儿 。",
-       "e": "Since retiring he's been free to go wherever he likes.",
+       "e": "Since retiring he’s been free to go wherever he likes.",
        "x": [
         "公平",
         "严肃"
@@ -1615,7 +1615,7 @@
        "k": "重大",
        "g": "major, significant",
        "s": "这 是 一 个 重大 的 决定 ， 会 影响 公司 的 将来 。",
-       "e": "This is a major decision that will affect the company's future.",
+       "e": "This is a major decision that will affect the company’s future.",
        "x": [
         "温暖",
         "便宜"
@@ -1625,7 +1625,7 @@
        "k": "事件",
        "g": "event, incident",
        "s": "这个 历史 事件 改变 了 很多 人 的 生活 。",
-       "e": "This historical event changed many people's lives.",
+       "e": "This historical event changed many people’s lives.",
        "x": [
         "证书",
         "厨房"
@@ -1634,7 +1634,7 @@
      ],
      "grammar": {
       "p": "在……下",
-      "n": "\"Under / with ...\" The phrase between 在 and 下 names the conditions, help or influence that make something possible: 在朋友的帮助下. A plain noun such as 朋友 alone isn't enough; you need something like 帮助, 影响 or 情况.",
+      "n": "“Under / with ...” The phrase between 在 and 下 names the conditions, help or influence that make something possible: 在朋友的帮助下. A plain noun such as 朋友 alone isn’t enough; you need something like 帮助, 影响 or 情况.",
       "ex": [
        {
         "s": "在 人民 的 支持 下 ， 他 当上 了 总统 。",
@@ -1650,12 +1650,12 @@
       {
        "w": "女儿",
        "s": "爸 ， 这 部 电影 讲 的 是 什么 ？",
-       "e": "Dad, what's this film about?"
+       "e": "Dad, what’s this film about?"
       },
       {
        "w": "爸爸",
        "s": "一 个 总统 和 他 的 敌人 的 故事 。",
-       "e": "It's the story of a president and his enemy."
+       "e": "It’s the story of a president and his enemy."
       },
       {
        "w": "女儿",
@@ -1670,7 +1670,7 @@
       {
        "w": "女儿",
        "s": "政治 电影 会 不 会 很 难 懂 ？",
-       "e": "Aren't political films hard to understand?"
+       "e": "Aren’t political films hard to understand?"
       },
       {
        "w": "爸爸",
@@ -1789,7 +1789,7 @@
        "k": "改进",
        "g": "to improve (methods, work, technique)",
        "s": "厨师 根据 客人 的 意见 改进 了 这 道 菜 的 做法 。",
-       "e": "The chef improved the way this dish is made based on customers' feedback.",
+       "e": "The chef improved the way this dish is made based on customers’ feedback.",
        "x": [
         "违反",
         "遵守"
@@ -1806,7 +1806,7 @@
        },
        {
         "s": "顾客 的 批评 促使 我们 改进 服务 。",
-        "e": "Customers' criticism prompted us to improve our service."
+        "e": "Customers’ criticism prompted us to improve our service."
        }
       ]
      },
@@ -1819,7 +1819,7 @@
       {
        "w": "陈浩",
        "s": "变化 巨大 ， 连 卖菜 的 都 不 收 现金 了 。",
-       "e": "The change is enormous. Even vegetable sellers don't take cash any more."
+       "e": "The change is enormous. Even vegetable sellers don’t take cash any more."
       },
       {
        "w": "记者",
@@ -1891,7 +1891,7 @@
        "k": "威胁",
        "g": "to threaten",
        "s": "严重 的 空气 污染 正在 威胁 人们 的 健康 。",
-       "e": "Serious air pollution is threatening people's health.",
+       "e": "Serious air pollution is threatening people’s health.",
        "x": [
         "改善",
         "促进"
@@ -1921,7 +1921,7 @@
        "k": "唯一",
        "g": "only, sole",
        "s": "他 是 家里 唯一 的 孩子 ， 没有 兄弟 姐妹 。",
-       "e": "He's the only child in the family, with no brothers or sisters.",
+       "e": "He’s the only child in the family, with no brothers or sisters.",
        "x": [
         "全体",
         "其余"
@@ -1950,7 +1950,7 @@
      ],
      "grammar": {
       "p": "不但不 / 没……反而……",
-      "n": "\"Not only not ..., but on the contrary ...\" Use it when the result is the opposite of what was expected. 反而 goes after the subject, directly before the verb phrase.",
+      "n": "“Not only not ..., but on the contrary ...” Use it when the result is the opposite of what was expected. 反而 goes after the subject, directly before the verb phrase.",
       "ex": [
        {
         "s": "他 不但 没有 阻止 我 ， 反而 帮 了 我 。",
@@ -1958,7 +1958,7 @@
        },
        {
         "s": "街道 改造 以后 ， 游客 不但 没 增加 ， 反而 减少 了 。",
-        "e": "After the street was redeveloped, visitor numbers didn't rise; they actually fell."
+        "e": "After the street was redeveloped, visitor numbers didn’t rise; they actually fell."
        }
       ]
      },
@@ -1976,7 +1976,7 @@
       {
        "w": "马克",
        "s": "可是 拆 了 ， 历史 就 破坏 了 。",
-       "e": "But if they're knocked down, the history is destroyed."
+       "e": "But if they’re knocked down, the history is destroyed."
       },
       {
        "w": "赵总",
@@ -1986,7 +1986,7 @@
       {
        "w": "马克",
        "s": "我 也 年轻 ， 可 我 最 喜欢 的 就是 老街 。",
-       "e": "I'm young too, but what I like best is old streets."
+       "e": "I’m young too, but what I like best is old streets."
       },
       {
        "w": "赵总",
@@ -2001,7 +2001,7 @@
       {
        "w": "赵总",
        "s": "你 的 话 ， 我 会 想 一 想 。",
-       "e": "I'll think about what you've said."
+       "e": "I’ll think about what you’ve said."
       }
      ],
      "qs": [
@@ -2073,7 +2073,7 @@
        "k": "认",
        "g": "to recognize, to identify; to admit",
        "s": "他 的 字 写 得 太 乱 ， 我 一 个 也 认 不 出来 。",
-       "e": "His handwriting is so messy that I can't make out a single character.",
+       "e": "His handwriting is so messy that I can’t make out a single character.",
        "x": [
         "吃",
         "穿"
@@ -2093,7 +2093,7 @@
        "k": "证书",
        "g": "certificate",
        "s": "通过 考试 以后 ， 你 会 拿到 一 张 证书 。",
-       "e": "After you pass the exam, you'll receive a certificate.",
+       "e": "After you pass the exam, you’ll receive a certificate.",
        "x": [
         "法院",
         "矛盾"
@@ -2103,7 +2103,7 @@
        "k": "单",
        "g": "only, solely; single",
        "s": "买 东西 不 能 单 看 价格 ， 还 要 看 质量 。",
-       "e": "When buying things, don't look only at the price; consider the quality too.",
+       "e": "When buying things, don’t look only at the price; consider the quality too.",
        "x": [
         "很",
         "更"
@@ -2112,7 +2112,7 @@
      ],
      "grammar": {
       "p": "有权 + verb",
-      "n": "\"To have the right / authority to do something.\" It goes directly before a verb and is formal; the negative is 无权 or 没有权. With the noun 权利 the order changes: 有……的权利.",
+      "n": "“To have the right / authority to do something.” It goes directly before a verb and is formal; the negative is 无权 or 没有权. With the noun 权利 the order changes: 有……的权利.",
       "ex": [
        {
         "s": "每 个 居民 都 有 权 发表 意见 。",
@@ -2133,37 +2133,37 @@
       {
        "w": "林晓雨",
        "s": "提交 了 。 这 是 居民 签名 ， 您 看看 。",
-       "e": "They have. These are the residents' signatures. Take a look."
+       "e": "They have. These are the residents’ signatures. Take a look."
       },
       {
        "w": "王大爷",
        "s": "哎呀 ， 这 几 个 字 我 都 认 不 出来 ！",
-       "e": "Goodness, I can't make out any of these characters!"
+       "e": "Goodness, I can’t make out any of these characters!"
       },
       {
        "w": "林晓雨",
        "s": "这 是 您 自己 写 的 名字 啊 ！",
-       "e": "That's your own name, written by you!"
+       "e": "That’s your own name, written by you!"
       },
       {
        "w": "王大爷",
        "s": "哈哈 ， 我 没 戴 眼镜 。 明天 派 谁 发言 ？",
-       "e": "Haha, I'm not wearing my glasses. Who are we sending to speak tomorrow?"
+       "e": "Haha, I’m not wearing my glasses. Who are we sending to speak tomorrow?"
       },
       {
        "w": "林晓雨",
        "s": "大家 选 了 我 。 我 有点儿 紧张 。",
-       "e": "Everyone chose me. I'm a bit nervous."
+       "e": "Everyone chose me. I’m a bit nervous."
       },
       {
        "w": "王大爷",
        "s": "别 怕 ， 全体 邻居 都 支持 你 。",
-       "e": "Don't be afraid. All the neighbors are behind you."
+       "e": "Don’t be afraid. All the neighbors are behind you."
       },
       {
        "w": "林晓雨",
        "s": "单 靠 我 一 个 人 不行 ， 您 也 要 来 。",
-       "e": "It won't work with just me. You have to come too."
+       "e": "It won’t work with just me. You have to come too."
       }
      ],
      "qs": [
@@ -2198,35 +2198,35 @@
      },
      {
       "s": "赵总 先 说 ： “ 改造 能 带动 经济 ， 促进 旅游 ， 对 广大 市民 都 有 好处 。 ” 他 很 有 礼貌 ， 数字 也 很 清楚 。",
-      "e": "Mr. Zhao spoke first. \"Redevelopment can boost the economy and promote tourism. It's good for all the city's residents.\" He was polite, and his figures were clear."
+      "e": "Mr. Zhao spoke first. “Redevelopment can boost the economy and promote tourism. It’s good for all the city’s residents.” He was polite, and his figures were clear."
      },
      {
       "s": "轮到 林晓雨 了 。 她 的 手 有点儿 抖 ： “ 我 代表 全体 居民 … … ”",
-      "e": "Then it was Lin Xiaoyu's turn. Her hands shook a little. \"I represent all the residents...\""
+      "e": "Then it was Lin Xiaoyu’s turn. Her hands shook a little. “I represent all the residents...”"
      },
      {
       "s": "台下 有 人 喊 ： “ 你 有 权 代表 我 吗 ？ ”",
-      "e": "Someone in the audience shouted, \"Do you have the right to represent me?\""
+      "e": "Someone in the audience shouted, “Do you have the right to represent me?”"
      },
      {
       "s": "她 停 了 一下 ： “ 您 说 得 对 。 那 我 只 讲 我 听到 的 。 ”",
-      "e": "She paused. \"You're right. Then I'll only tell you what I've heard.\""
+      "e": "She paused. “You’re right. Then I’ll only tell you what I’ve heard.”"
      },
      {
       "s": "“ 我们 面临 的 问题 是 真 的 ， 老 房子 该 修 ， 管理 办法 也 该 改进 。 可是 ， 这 是 附近 唯一 的 老街 ， 破坏 了 就 再 也 没有 了 。 ”",
-      "e": "\"The problems we face are real. The old houses should be repaired, and the way things are managed should be improved too. But this is the only old street around here. Once destroyed, it's gone for good.\""
+      "e": "“The problems we face are real. The old houses should be repaired, and the way things are managed should be improved too. But this is the only old street around here. Once destroyed, it’s gone for good.”"
      },
      {
       "s": "会议室 里 一下子 安静 了 。 赵总 没有 反对 ， 反而 点 了 点头 。",
-      "e": "The meeting room suddenly fell quiet. Mr. Zhao didn't object; instead, he nodded."
+      "e": "The meeting room suddenly fell quiet. Mr. Zhao didn’t object; instead, he nodded."
      },
      {
       "s": "最后 ， 负责人 宣布 ： “ 这 是 重大 的 决定 ， 今天 没有 结果 。 我们 会 派 专家 去 调查 。 ”",
-      "e": "Finally, the person in charge announced, \"This is a major decision, and there will be no result today. We'll send experts to investigate.\""
+      "e": "Finally, the person in charge announced, “This is a major decision, and there will be no result today. We’ll send experts to investigate.”"
      },
      {
       "s": "走 出 大门 ， 王大爷 问 ： “ 我们 赢 了 吗 ？ ” 林晓雨 说 ： “ 还 不 知道 。 但是 他们 听见 我们 了 。 ”",
-      "e": "As they walked out of the gate, Grandpa Wang asked, \"Did we win?\" Lin Xiaoyu said, \"We don't know yet. But they heard us.\""
+      "e": "As they walked out of the gate, Grandpa Wang asked, “Did we win?” Lin Xiaoyu said, “We don’t know yet. But they heard us.”"
      }
     ],
     "qs": [

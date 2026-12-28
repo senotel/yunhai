@@ -23,7 +23,7 @@
        "k": "键盘",
        "g": "keyboard",
        "s": "果汁 流 进 了 键盘 ， 好 几 个 字 都 打 不 出来 。",
-       "e": "Juice got into the keyboard, and several characters won't type.",
+       "e": "Juice got into the keyboard, and several characters won’t type.",
        "x": [
         "毛巾",
         "杂志"
@@ -33,7 +33,7 @@
        "k": "屏幕",
        "g": "screen",
        "s": "别 一直 看 手机 屏幕 ， 让 眼睛 休息 一会儿 吧 。",
-       "e": "Don't keep looking at your phone screen; give your eyes a rest.",
+       "e": "Don’t keep looking at your phone screen; give your eyes a rest.",
        "x": [
         "味道",
         "气候"
@@ -43,13 +43,13 @@
        "k": "硬件",
        "g": "hardware",
        "s": "这 台 电脑 的 硬件 有点儿 旧 了 。",
-       "e": "This computer's hardware is a bit old.",
+       "e": "This computer’s hardware is a bit old.",
        "x": [
         "亲戚",
         "气候"
        ],
        "s2": "这 台 电脑 的 硬件 很 好 。",
-       "e2": "This computer's hardware is good."
+       "e2": "This computer’s hardware is good."
       },
       {
        "k": "更换",
@@ -65,7 +65,7 @@
        "k": "音量",
        "g": "volume (of sound)",
        "s": "已经 十 点 了 ， 请 把 电视 的 音量 调 低 一点儿 。",
-       "e": "It's already ten o'clock. Please turn the TV volume down a little.",
+       "e": "It’s already ten o’clock. Please turn the TV volume down a little.",
        "x": [
         "座位",
         "节目"
@@ -75,7 +75,7 @@
        "k": "回收",
        "g": "to recycle, to take back (used goods)",
        "s": "旧 手机 不要 随便 扔 ， 可以 送 到 商店 回收 。",
-       "e": "Don't just throw old phones away; you can take them to a shop for recycling.",
+       "e": "Don’t just throw old phones away; you can take them to a shop for recycling.",
        "x": [
         "道歉",
         "起飞"
@@ -98,7 +98,7 @@
       "ex": [
        {
         "s": "键盘 坏 了 ， 这个 字 打 不 出来 。",
-        "e": "The keyboard is broken, so this character won't type."
+        "e": "The keyboard is broken, so this character won’t type."
        },
        {
         "s": "你 听 得 出来 这 是 谁 的 声音 吗 ？",
@@ -115,7 +115,7 @@
       {
        "w": "林晓雨",
        "s": "是 我 上 大学 时 用 的 。 桌子 倒 了 ， 它 掉 到 了 地上 。",
-       "e": "It's the one I used at university. The desk fell over and it dropped on the floor."
+       "e": "It’s the one I used at university. The desk fell over and it dropped on the floor."
       },
       {
        "w": "陈浩",
@@ -135,7 +135,7 @@
       {
        "w": "林晓雨",
        "s": "那 就 送 去 回收 吧 。",
-       "e": "Then let's send it for recycling."
+       "e": "Then let’s send it for recycling."
       },
       {
        "w": "陈浩",
@@ -233,7 +233,7 @@
         "毕业"
        ],
        "s2": "别 让 皮肤 接触 到 这 种 水 。",
-       "e2": "Don't let this water touch your skin."
+       "e2": "Don’t let this water touch your skin."
       },
       {
        "k": "先进",
@@ -258,7 +258,7 @@
      ],
      "grammar": {
       "p": "在……方面",
-      "n": "\"In the area of…\", \"when it comes to…\". It limits what you say to one field. Put it before the verb, or at the start of the sentence, and do not drop 方面.",
+      "n": "“In the area of…”, “when it comes to…”. It limits what you say to one field. Put it before the verb, or at the start of the sentence, and do not drop 方面.",
       "ex": [
        {
         "s": "他 在 计算机 方面 很 有 经验 。",
@@ -284,7 +284,7 @@
       {
        "w": "马克",
        "s": "那时候 学校 的 电脑 先进 吗 ？",
-       "e": "Were the school's computers advanced back then?"
+       "e": "Were the school’s computers advanced back then?"
       },
       {
        "w": "陈浩",
@@ -309,7 +309,7 @@
       {
        "w": "陈浩",
        "s": "当然 ， 我 还 学会 了 一 个 新 技能 ： 泡茶 ！",
-       "e": "Of course. And I've learned a new skill as well: making tea!"
+       "e": "Of course. And I’ve learned a new skill as well: making tea!"
       }
      ],
      "qs": [
@@ -371,7 +371,7 @@
        "k": "系统",
        "g": "system",
        "s": "学校 的 选课 系统 坏 了 ， 大家 都 没 办法 报名 。",
-       "e": "The school's course selection system is down, so nobody can sign up.",
+       "e": "The school’s course selection system is down, so nobody can sign up.",
        "x": [
         "邻居",
         "心情"
@@ -381,7 +381,7 @@
        "k": "操作",
        "g": "to operate (a machine, software)",
        "s": "这 台 机器 操作 起来 很 简单 ， 看 一 遍 就 会 。",
-       "e": "This machine is simple to operate; watch once and you'll know how.",
+       "e": "This machine is simple to operate; watch once and you’ll know how.",
        "x": [
         "商量",
         "表扬"
@@ -411,7 +411,7 @@
        "k": "模式",
        "g": "mode; model, pattern",
        "s": "这 家 公司 的 经营 模式 很 特别 。",
-       "e": "This company's business model is unusual.",
+       "e": "This company’s business model is unusual.",
        "x": [
         "态度",
         "风景"
@@ -420,7 +420,7 @@
      ],
      "grammar": {
       "p": "动词 + 起来 + 形容词",
-      "n": "Gives your impression when you actually do something: \"it is … to use / to do\". 起来 here does not mean \"start\" or \"up\". The adjective usually takes 很, 更, 真 or a comparison.",
+      "n": "Gives your impression when you actually do something: “it is … to use / to do”. 起来 here does not mean “start” or “up”. The adjective usually takes 很, 更, 真 or a comparison.",
       "ex": [
        {
         "s": "这 道 菜 看 起来 简单 ， 做 起来 却 很 麻烦 。",
@@ -446,27 +446,27 @@
       {
        "w": "林晓雨",
        "s": "那 就 先 做 订座 功能 。",
-       "e": "Then let's build the booking feature first."
+       "e": "Then let’s build the booking feature first."
       },
       {
        "w": "姥姥",
        "s": "别 太 复杂 ， 我 这个 年龄 的 人 也 得 会 用 。",
-       "e": "Don't make it too complicated. People my age need to be able to use it too."
+       "e": "Don’t make it too complicated. People my age need to be able to use it too."
       },
       {
        "w": "陈浩",
        "s": "您 放心 ， 操作 起来 很 简单 ， 还 有 大字 模式 呢 。",
-       "e": "Don't worry, it's simple to operate, and there's even a large-print mode."
+       "e": "Don’t worry, it’s simple to operate, and there’s even a large-print mode."
       },
       {
        "w": "姥姥",
        "s": "大字 好 ！ 那 我 来 当 第一 个 用户 。",
-       "e": "Large print is good! Then I'll be the first user."
+       "e": "Large print is good! Then I’ll be the first user."
       },
       {
        "w": "林晓雨",
        "s": "太 好 了 ， 您 就是 最佳 用户 ！",
-       "e": "Wonderful, you're the best user we could have!"
+       "e": "Wonderful, you’re the best user we could have!"
       }
      ],
      "qs": [
@@ -518,7 +518,7 @@
        "k": "登录",
        "g": "to log in",
        "s": "我 忘 了 密码 ， 所以 没 办法 登录 邮箱 。",
-       "e": "I've forgotten my password, so I can't log in to my email.",
+       "e": "I’ve forgotten my password, so I can’t log in to my email.",
        "x": [
         "批评",
         "结婚"
@@ -568,7 +568,7 @@
        "k": "升级",
        "g": "to upgrade; to go up a level",
        "s": "你 的 手机 系统 太 旧 了 ， 应该 升级 一下 。",
-       "e": "Your phone's system is too old; you should upgrade it.",
+       "e": "Your phone’s system is too old; you should upgrade it.",
        "x": [
         "鼓掌",
         "道歉"
@@ -577,15 +577,15 @@
      ],
      "grammar": {
       "p": "非……不可",
-      "n": "\"Must\", \"have no choice but to\". Stronger than 必须 and mostly spoken. The verb goes between 非 and 不可, and although it looks negative the meaning is positive.",
+      "n": "“Must”, “have no choice but to”. Stronger than 必须 and mostly spoken. The verb goes between 非 and 不可, and although it looks negative the meaning is positive.",
       "ex": [
        {
         "s": "手机 系统 太 旧 了 ， 非 升级 不可 。",
-        "e": "The phone's system is too old; it simply has to be upgraded."
+        "e": "The phone’s system is too old; it simply has to be upgraded."
        },
        {
         "s": "明天 的 考试 很 重要 ， 你 今晚 非 早点儿 睡 不可 。",
-        "e": "Tomorrow's exam is important; you absolutely must go to bed early tonight."
+        "e": "Tomorrow’s exam is important; you absolutely must go to bed early tonight."
        }
       ]
      },
@@ -613,7 +613,7 @@
       {
        "w": "王大爷",
        "s": "每次 登录 都 要 密码 ？ 我 肯定 记 不 住 ！",
-       "e": "A password every time I log in? I'll never remember it!"
+       "e": "A password every time I log in? I’ll never remember it!"
       },
       {
        "w": "陈浩",
@@ -623,7 +623,7 @@
       {
        "w": "王大爷",
        "s": "这个 好 ！ 那 更新 呢 ， 也 得 我 自己 来 吗 ？",
-       "e": "That's good! What about updates? Do I have to do those myself?"
+       "e": "That’s good! What about updates? Do I have to do those myself?"
       },
       {
        "w": "陈浩",
@@ -663,7 +663,7 @@
      },
      {
       "s": "“ 订座 、 买 茶 、 看 活动 ， 三 个 功能 都 做 好 了 。 ” 他 把 屏幕 转 向 林晓雨 。",
-      "e": "\"Booking seats, buying tea, checking events: all three features are done.\" He turned the screen toward Lin Xiaoyu."
+      "e": "“Booking seats, buying tea, checking events: all three features are done.” He turned the screen toward Lin Xiaoyu."
      },
      {
       "s": "第二 天 ， 门口 贴 上 了 二维码 。 王大爷 第一 个 下载 ， 成 了 第一 个 注册 用户 。",
@@ -671,7 +671,7 @@
      },
      {
       "s": "他 登录 以后 ， 订 了 窗边 的 桌子 。 “ 操作 起来 真 简单 ！ ”",
-      "e": "After logging in, he booked the table by the window. \"It's so easy to use!\""
+      "e": "After logging in, he booked the table by the window. “It’s so easy to use!”"
      },
      {
       "s": "没 想到 ， 中午 突然 来 了 二十 个 客人 ， 都 说 自己 订 的 是 那 张 桌子 。",
@@ -679,11 +679,11 @@
      },
      {
       "s": "“ 糟糕 ， 程序 出错 了 ！ ” 陈浩 的 脸 一下子 红 了 。",
-      "e": "\"Oh no, there's a bug in the program!\" Chen Hao's face went red at once."
+      "e": "“Oh no, there’s a bug in the program!” Chen Hao’s face went red at once."
      },
      {
       "s": "姥姥 却 不 着急 ， 笑 着 给 每 个 人 送 上 热茶 。 “ 机器 也 会 犯错 。 先 喝 茶 ， 座位 慢慢 安排 。 ”",
-      "e": "But Grandma was in no hurry. Smiling, she brought everyone hot tea. \"Machines make mistakes too. Have some tea first; we'll sort out the seats in good time.\""
+      "e": "But Grandma was in no hurry. Smiling, she brought everyone hot tea. “Machines make mistakes too. Have some tea first; we’ll sort out the seats in good time.”"
      },
      {
       "s": "陈浩 赶紧 更新 系统 。 一 个 小时 后 ， 软件 终于 正常 了 。",
@@ -691,7 +691,7 @@
      },
      {
       "s": "晚上 ， 林晓雨 读 着 客人 的 意见 ， 笑 了 ： “ 有 人 说 ， 软件 需要 升级 ， 姥姥 的 茶 不用 。 ”",
-      "e": "That evening Lin Xiaoyu read the customers' comments and laughed. \"Someone says the app needs an upgrade, but Grandma's tea doesn't.\""
+      "e": "That evening Lin Xiaoyu read the customers’ comments and laughed. “Someone says the app needs an upgrade, but Grandma’s tea doesn’t.”"
      }
     ],
     "qs": [
@@ -771,7 +771,7 @@
        "k": "在线",
        "g": "online; to be online",
        "s": "这 位 医生 每天 晚上 在线 回答 病人 的 问题 。",
-       "e": "This doctor answers patients' questions online every evening.",
+       "e": "This doctor answers patients’ questions online every evening.",
        "x": [
         "到底",
         "千万"
@@ -781,7 +781,7 @@
        "k": "留言",
        "g": "to leave a message; message, comment",
        "s": "我 不 在 的 时候 ， 有 事 可以 给 我 留言 。",
-       "e": "If anything comes up while I'm away, you can leave me a message.",
+       "e": "If anything comes up while I’m away, you can leave me a message.",
        "x": [
         "散步",
         "毕业"
@@ -797,7 +797,7 @@
         "理想"
        ],
        "s2": "这里 没有 移动 网络 。",
-       "e2": "There's no mobile network here."
+       "e2": "There’s no mobile network here."
       },
       {
        "k": "连接",
@@ -819,16 +819,16 @@
         "饱"
        ],
        "s2": "坐 直 一点儿 ， 别 总 低 着 头 。",
-       "e2": "Sit up straight; don't keep your head down."
+       "e2": "Sit up straight; don’t keep your head down."
       }
      ],
      "grammar": {
       "p": "在……的同时",
-      "n": "\"While…, at the same time\". It joins two things done in the same period, often where the second balances or adds to the first. More formal than 一边……一边…….",
+      "n": "“While…, at the same time”. It joins two things done in the same period, often where the second balances or adds to the first. More formal than 一边……一边…….",
       "ex": [
        {
         "s": "她 在 直播 的 同时 ， 还 要 回答 大家 的 留言 。",
-        "e": "While livestreaming, she also has to answer everyone's comments."
+        "e": "While livestreaming, she also has to answer everyone’s comments."
        },
        {
         "s": "在 努力 工作 的 同时 ， 也 要 注意 身体 。",
@@ -840,7 +840,7 @@
       {
        "w": "陈浩",
        "s": "平台 选 好 了 ， 网络 也 连接 上 了 。",
-       "e": "We've chosen the platform, and the network is connected too."
+       "e": "We’ve chosen the platform, and the network is connected too."
       },
       {
        "w": "林晓雨",
@@ -850,7 +850,7 @@
       {
        "w": "马克",
        "s": "别 紧张 ， 看 着 镜头 ， 坐 直 一点儿 。",
-       "e": "Don't be nervous. Look at the camera and sit up a bit straighter."
+       "e": "Don’t be nervous. Look at the camera and sit up a bit straighter."
       },
       {
        "w": "林晓雨",
@@ -865,12 +865,12 @@
       {
        "w": "马克",
        "s": "有 人 留言 了 ！ 他 问 茶 怎么 泡 才 香 。",
-       "e": "Someone's left a comment! They're asking how to brew tea so it smells good."
+       "e": "Someone’s left a comment! They’re asking how to brew tea so it smells good."
       },
       {
        "w": "林晓雨",
        "s": "太 好 了 ， 我 一边 泡茶 ， 一边 跟 他 互动 。",
-       "e": "Great, I'll chat with them while I make the tea."
+       "e": "Great, I’ll chat with them while I make the tea."
       }
      ],
      "qs": [
@@ -954,13 +954,13 @@
        "k": "接收",
        "g": "to receive (signals, messages, files)",
        "s": "山里 信号 太 差 ， 手机 接收 不 到 短信 。",
-       "e": "The signal in the mountains is so bad that the phone can't receive texts.",
+       "e": "The signal in the mountains is so bad that the phone can’t receive texts.",
        "x": [
         "打扰",
         "毕业"
        ],
        "s2": "我 的 手机 坏 了 ， 不能 接收 信息 。",
-       "e2": "My phone's broken and can't receive messages."
+       "e2": "My phone’s broken and can’t receive messages."
       },
       {
        "k": "约定",
@@ -995,15 +995,15 @@
      ],
      "grammar": {
       "p": "除非……，否则……",
-      "n": "\"Unless…, otherwise…\". 除非 gives the only condition that would change things, and 否则 gives what happens without it. In speech, 不然 can replace 否则.",
+      "n": "“Unless…, otherwise…”. 除非 gives the only condition that would change things, and 否则 gives what happens without it. In speech, 不然 can replace 否则.",
       "ex": [
        {
         "s": "除非 客户 同意 ， 否则 我们 不 能 改 时间 。",
-        "e": "Unless the client agrees, we can't change the time."
+        "e": "Unless the client agrees, we can’t change the time."
        },
        {
         "s": "除非 你 告诉 她 ， 否则 她 不 会 知道 。",
-        "e": "Unless you tell her, she won't know."
+        "e": "Unless you tell her, she won’t know."
        }
       ]
      },
@@ -1016,12 +1016,12 @@
       {
        "w": "客户",
        "s": "我 在 你们 网 店 买 的 茶 还 没 收到 。",
-       "e": "I haven't received the tea I bought from your online shop."
+       "e": "I haven’t received the tea I bought from your online shop."
       },
       {
        "w": "客服",
        "s": "约定 的 时间 是 昨天 ， 真 对不起 ！ 我 马上 查 。",
-       "e": "The agreed date was yesterday. I'm so sorry! I'll check right away."
+       "e": "The agreed date was yesterday. I’m so sorry! I’ll check right away."
       },
       {
        "w": "客户",
@@ -1031,7 +1031,7 @@
       {
        "w": "客服",
        "s": "是 我们 的 问题 。 查 到 了 ， 快递 今天 下午 就 到 。",
-       "e": "That's our fault. I've found it: the package will arrive this afternoon."
+       "e": "That’s our fault. I’ve found it: the package will arrive this afternoon."
       },
       {
        "w": "客户",
@@ -1041,12 +1041,12 @@
       {
        "w": "客服",
        "s": "有 ， 我 现在 就 发 到 您 的 邮箱 ， 请 注意 接收 。",
-       "e": "Yes, I'll send it to your email now. Please look out for it."
+       "e": "Yes, I’ll send it to your email now. Please look out for it."
       },
       {
        "w": "客户",
        "s": "行 ， 你们 很 讲 信用 ， 下次 我 还 买 。",
-       "e": "OK. You're true to your word. I'll buy from you again."
+       "e": "OK. You’re true to your word. I’ll buy from you again."
       }
      ],
      "qs": [
@@ -1078,7 +1078,7 @@
        "k": "搜",
        "g": "to search, to look up (informal)",
        "s": "你 不 知道 路 怎么 走 ， 上网 搜 一下 就 行 了 。",
-       "e": "If you don't know the way, just look it up online.",
+       "e": "If you don’t know the way, just look it up online.",
        "x": [
         "躺",
         "挂"
@@ -1151,7 +1151,7 @@
      ],
      "grammar": {
       "p": "……，以便……",
-      "n": "\"So that…\", \"in order to make it easy to…\". It introduces the second clause and gives the useful result of the first. It is formal, and it cannot begin the whole sentence; use 为了 for that.",
+      "n": "“So that…”, “in order to make it easy to…”. It introduces the second clause and gives the useful result of the first. It is formal, and it cannot begin the whole sentence; use 为了 for that.",
       "ex": [
        {
         "s": "请 把 资料 上传 到 网上 ， 以便 大家 查看 。",
@@ -1172,7 +1172,7 @@
       {
        "w": "马克",
        "s": "我 浏览 了 一下 别人 的 ， 大部分 只有 两 分钟 。",
-       "e": "I had a browse through other people's. Most are only two minutes."
+       "e": "I had a browse through other people’s. Most are only two minutes."
       },
       {
        "w": "林晓雨",
@@ -1192,12 +1192,12 @@
       {
        "w": "马克",
        "s": "题目 要 清楚 ， 搜 “ 北京 老 茶馆 ” 就 能 看见 。",
-       "e": "The title should be clear, so that searching \"old Beijing teahouse\" brings it up."
+       "e": "The title should be clear, so that searching “old Beijing teahouse” brings it up."
       },
       {
        "w": "林晓雨",
        "s": "行 ， 我 把 照片 也 共享 给 你 ， 你 帮 我 选 一 张 。",
-       "e": "Fine. I'll share the photos with you too; help me pick one."
+       "e": "Fine. I’ll share the photos with you too; help me pick one."
       }
      ],
      "qs": [
@@ -1249,7 +1249,7 @@
        "k": "删除",
        "g": "to delete",
        "s": "这些 文件 很 重要 ， 千万 别 删除 。",
-       "e": "These files are important; whatever you do, don't delete them.",
+       "e": "These files are important; whatever you do, don’t delete them.",
        "x": [
         "鼓掌",
         "出生"
@@ -1288,7 +1288,7 @@
      ],
      "grammar": {
       "p": "一旦……，就……",
-      "n": "\"Once…, then…\". 一旦 introduces a possible event with important or lasting results, so it often appears in warnings. For small everyday things use 一……就…… or 如果 instead.",
+      "n": "“Once…, then…”. 一旦 introduces a possible event with important or lasting results, so it often appears in warnings. For small everyday things use 一……就…… or 如果 instead.",
       "ex": [
        {
         "s": "密码 一旦 丢 了 ， 就 很 难 找 回来 。",
@@ -1296,7 +1296,7 @@
        },
        {
         "s": "一旦 养成 坏 习惯 ， 就 不 容易 改 。",
-        "e": "Once you form a bad habit, it isn't easy to change."
+        "e": "Once you form a bad habit, it isn’t easy to change."
        }
       ]
      },
@@ -1304,7 +1304,7 @@
       {
        "w": "陈浩",
        "s": "晓雨 ， 有 人 发布 了 假 评论 ， 说 我们 的 茶 不 干净 。",
-       "e": "Xiaoyu, someone has posted a fake review saying our tea isn't clean."
+       "e": "Xiaoyu, someone has posted a fake review saying our tea isn’t clean."
       },
       {
        "w": "林晓雨",
@@ -1314,22 +1314,22 @@
       {
        "w": "陈浩",
        "s": "已经 申请 了 。 可 消息 一旦 传 开 ， 就 很 难 控制 。",
-       "e": "I've already applied. But once word gets around, it's hard to control."
+       "e": "I’ve already applied. But once word gets around, it’s hard to control."
       },
       {
        "w": "王大爷",
        "s": "我 时常 在 这儿 喝 茶 ， 身体 好 得 很 ！",
-       "e": "I often drink tea here, and I'm in excellent health!"
+       "e": "I often drink tea here, and I’m in excellent health!"
       },
       {
        "w": "林晓雨",
        "s": "大爷 ， 谢谢 您 。 可是 网友 不 认识 您 啊 。",
-       "e": "Thank you, Uncle Wang. But people online don't know you."
+       "e": "Thank you, Uncle Wang. But people online don’t know you."
       },
       {
        "w": "王大爷",
        "s": "那 我 就 去 网上 说 ， 让 他们 都 认识 我 ！",
-       "e": "Then I'll go online and say it, and they'll all get to know me!"
+       "e": "Then I’ll go online and say it, and they’ll all get to know me!"
       },
       {
        "w": "陈浩",
@@ -1373,7 +1373,7 @@
      },
      {
       "s": "网友 不断 留言 ， 客服 电话 也 响 个 不停 。 “ 成功 了 ！ ” 马克 高兴 得 跳 了 起来 。",
-      "e": "Viewers kept commenting, and the customer service phone rang nonstop. \"We did it!\" Mark jumped for joy."
+      "e": "Viewers kept commenting, and the customer service phone rang nonstop. “We did it!” Mark jumped for joy."
      },
      {
       "s": "可是 第二 天 早上 ， 陈浩 浏览 平台 时 ， 脸色 变 了 。",
@@ -1381,7 +1381,7 @@
      },
      {
       "s": "有 人 发布 评论 ， 说 清风 茶馆 的 茶叶 不 干净 ， 喝 了 会 生病 。",
-      "e": "Someone had posted a review saying the Qingfeng Teahouse's tea was dirty and would make you ill."
+      "e": "Someone had posted a review saying the Qingfeng Teahouse’s tea was dirty and would make you ill."
      },
      {
       "s": "消息 传 得 很 快 ， 一 个 上午 就 有 十 位 客户 取消 了 订单 。",
@@ -1389,15 +1389,15 @@
      },
      {
       "s": "“ 让 平台 把 它 删 了 ！ ” 王大爷 气 得 直 敲 桌子 。",
-      "e": "\"Make the platform delete it!\" Uncle Wang was so angry he kept banging on the table."
+      "e": "“Make the platform delete it!” Uncle Wang was so angry he kept banging on the table."
      },
      {
       "s": "“ 评论 一旦 不见 了 ， 别人 会 更 怀疑 我们 。 ” 林晓雨 说 ， “ 别人 怎么 想 ， 我们 控制 不 了 。 ”",
-      "e": "\"Once the review disappears, people will suspect us even more,\" said Lin Xiaoyu. \"We can't control what other people think.\""
+      "e": "“Once the review disappears, people will suspect us even more,” said Lin Xiaoyu. “We can’t control what other people think.”"
      },
      {
       "s": "屋子 里 很 安静 。 姥姥 放下 杯子 ， 慢慢 地 说 ： “ 茶 好 不 好 ， 让 大家 自己 来 看 。 ”",
-      "e": "The room was quiet. Grandma put down her cup and said slowly, \"Whether the tea is good or not, let people come and see for themselves.\""
+      "e": "The room was quiet. Grandma put down her cup and said slowly, “Whether the tea is good or not, let people come and see for themselves.”"
      }
     ],
     "qs": [
@@ -1471,13 +1471,13 @@
         "家具"
        ],
        "s2": "他 不 喜欢 跟 媒体 说话 。",
-       "e2": "He doesn't like talking to the media."
+       "e2": "He doesn’t like talking to the media."
       },
       {
        "k": "报道",
        "g": "to report (news); news report",
        "s": "今天 的 报纸 报道 了 这次 比赛 的 结果 。",
-       "e": "Today's paper reported the result of the competition.",
+       "e": "Today’s paper reported the result of the competition.",
        "x": [
         "拨打",
         "打扮"
@@ -1487,7 +1487,7 @@
        "k": "事先",
        "g": "beforehand, in advance",
        "s": "你 要是 想 来 ， 最好 事先 给 我 打 个 电话 。",
-       "e": "If you want to come, you'd better give me a call beforehand.",
+       "e": "If you want to come, you’d better give me a call beforehand.",
        "x": [
         "从来",
         "刚刚"
@@ -1497,7 +1497,7 @@
        "k": "系a",
        "g": "to tie, to fasten (jì)",
        "s": "跑步 以前 ， 别 忘 了 把 鞋带 系 好 。",
-       "e": "Before you run, don't forget to tie your shoelaces.",
+       "e": "Before you run, don’t forget to tie your shoelaces.",
        "x": [
         "喝",
         "睡"
@@ -1516,7 +1516,7 @@
      ],
      "grammar": {
       "p": "……之所以……，是因为……",
-      "n": "Gives the result first and then the reason, to stress the reason: \"The reason why… is that…\". 之所以 comes after the subject. Do not add 所以 in the second half.",
+      "n": "Gives the result first and then the reason, to stress the reason: “The reason why… is that…”. 之所以 comes after the subject. Do not add 所以 in the second half.",
       "ex": [
        {
         "s": "电视台 之所以 采访 他 ， 是 因为 他 救 了 一 个 孩子 。",
@@ -1524,7 +1524,7 @@
        },
        {
         "s": "我 之所以 事先 打 电话 ， 是 因为 怕 你 不 在家 。",
-        "e": "The reason I called beforehand is that I was afraid you wouldn't be home."
+        "e": "The reason I called beforehand is that I was afraid you wouldn’t be home."
        }
       ]
      },
@@ -1532,17 +1532,17 @@
       {
        "w": "记者",
        "s": "您好 ， 我 是 北京 电视台 的 ， 想 采访 你们 。",
-       "e": "Hello, I'm from a Beijing TV station. I'd like to interview you."
+       "e": "Hello, I’m from a Beijing TV station. I’d like to interview you."
       },
       {
        "w": "林晓雨",
        "s": "欢迎 。 您 是 为 网上 那些 评论 来 的 吧 ？",
-       "e": "Welcome. You're here about those online reviews, aren't you?"
+       "e": "Welcome. You’re here about those online reviews, aren’t you?"
       },
       {
        "w": "记者",
        "s": "对 。 有些 媒体 报道 了 这 件 事 ， 我 想 听听 你们 的 说法 。",
-       "e": "Yes. Some media have reported on it, and I'd like to hear your side."
+       "e": "Yes. Some media have reported on it, and I’d like to hear your side."
       },
       {
        "w": "林晓雨",
@@ -1562,7 +1562,7 @@
       {
        "w": "王大爷",
        "s": "我 是 邻居 ， 不过 时刻 准备 着 帮忙 ！",
-       "e": "I'm a neighbor, but I'm always ready to help!"
+       "e": "I’m a neighbor, but I’m always ready to help!"
       }
      ],
      "qs": [
@@ -1653,7 +1653,7 @@
      ],
      "grammar": {
       "p": "由 + 人 + 动词",
-      "n": "由 marks the person responsible for doing something: \"by\", \"it's up to… to\". It is about who takes charge, not about being affected, so do not replace it with 被.",
+      "n": "由 marks the person responsible for doing something: “by”, “it’s up to… to”. It is about who takes charge, not about being affected, so do not replace it with 被.",
       "ex": [
        {
         "s": "这次 实验 由 两 位 教授 负责 。",
@@ -1661,7 +1661,7 @@
        },
        {
         "s": "晚饭 由 我 来 做 ， 你 休息 吧 。",
-        "e": "I'll be the one to make dinner. You rest."
+        "e": "I’ll be the one to make dinner. You rest."
        }
       ]
      },
@@ -1679,7 +1679,7 @@
       {
        "w": "林晓雨",
        "s": "可靠 ， 他们 先后 检查 过 几百 种 茶 。",
-       "e": "Yes. Over time they've tested hundreds of kinds of tea."
+       "e": "Yes. Over time they’ve tested hundreds of kinds of tea."
       },
       {
        "w": "陈浩",
@@ -1699,7 +1699,7 @@
       {
        "w": "姥姥",
        "s": "写 清楚 就 行 ， 别 说 难听 的 话 。",
-       "e": "Just explain it clearly. Don't say anything unpleasant."
+       "e": "Just explain it clearly. Don’t say anything unpleasant."
       }
      ],
      "qs": [
@@ -1804,7 +1804,7 @@
      ],
      "grammar": {
       "p": "随着……的 + 动词，……",
-      "n": "\"As… develops / grows / changes\". The part after 随着 must be a noun phrase such as 技术的发展, not a full sentence. The main clause then describes a gradual result.",
+      "n": "“As… develops / grows / changes”. The part after 随着 must be a noun phrase such as 技术的发展, not a full sentence. The main clause then describes a gradual result.",
       "ex": [
        {
         "s": "随着 技术 的 发展 ， 机器人 会 做 的 事 越来越 多 。",
@@ -1850,7 +1850,7 @@
       {
        "w": "王大爷",
        "s": "我 还是 找 晓雨 她 姥姥 ， 机器人 不 会 陪 我 聊天儿 ！",
-       "e": "I'll stick with Xiaoyu's grandma. A robot won't keep me company and chat!"
+       "e": "I’ll stick with Xiaoyu’s grandma. A robot won’t keep me company and chat!"
       }
      ],
      "qs": [
@@ -1888,13 +1888,13 @@
         "厚"
        ],
        "s2": "想 让 生意 长久 ， 就 不 能 骗 人 。",
-       "e2": "If you want a business to last, you can't cheat people."
+       "e2": "If you want a business to last, you can’t cheat people."
       },
       {
        "k": "长期",
        "g": "long-term; a long period",
        "s": "长期 不 运动 ， 身体 很 容易 出 问题 。",
-       "e": "If you don't exercise for a long time, you can easily develop health problems.",
+       "e": "If you don’t exercise for a long time, you can easily develop health problems.",
        "x": [
         "互相",
         "千万"
@@ -1904,7 +1904,7 @@
        "k": "长远",
        "g": "long-range, long-term (plans, interests)",
        "s": "别 只 看 眼前 ， 做 决定 时 要 有 长远 的 打算 。",
-       "e": "Don't look only at the present; when making decisions, have a long-term plan.",
+       "e": "Don’t look only at the present; when making decisions, have a long-term plan.",
        "x": [
         "新鲜",
         "害羞"
@@ -1914,7 +1914,7 @@
        "k": "短期",
        "g": "short-term; a short period",
        "s": "这个 问题 很 复杂 ， 短期 内 解决 不 了 。",
-       "e": "This problem is complicated and can't be solved in the short term.",
+       "e": "This problem is complicated and can’t be solved in the short term.",
        "x": [
         "皮肤",
         "脾气"
@@ -1932,7 +1932,7 @@
       },
       {
        "k": "自身",
-       "g": "oneself, one's own",
+       "g": "oneself, one’s own",
        "s": "想 进步 ， 首先 要 了解 自身 的 优点 和 缺点 。",
        "e": "If you want to improve, you must first know your own strengths and weaknesses.",
        "x": [
@@ -1943,7 +1943,7 @@
      ],
      "grammar": {
       "p": "从……来看",
-      "n": "\"Judging from…\", \"from the point of view of…\". It gives the basis for an opinion and usually stands at the beginning, followed by a comma. To give a person's opinion, use 在我看来 or 对……来说 instead.",
+      "n": "“Judging from…”, “from the point of view of…”. It gives the basis for an opinion and usually stands at the beginning, followed by a comma. To give a person’s opinion, use 在我看来 or 对……来说 instead.",
       "ex": [
        {
         "s": "从 长远 来 看 ， 学 一 门 外语 很 有用 。",
@@ -1964,12 +1964,12 @@
       {
        "w": "林晓雨",
        "s": "是 的 ， 短期 内 少 了 一些 客人 ， 现在 都 回来 了 。",
-       "e": "Yes. For a short while we had fewer customers, but they're all back now."
+       "e": "Yes. For a short while we had fewer customers, but they’re all back now."
       },
       {
        "w": "赵总",
        "s": "这 件 事 你 最 大 的 收获 是 什么 ？",
-       "e": "What's the biggest thing you gained from all this?"
+       "e": "What’s the biggest thing you gained from all this?"
       },
       {
        "w": "林晓雨",
@@ -1984,7 +1984,7 @@
       {
        "w": "林晓雨",
        "s": "所以 以后 每 个 月 的 检查 报告 ， 客人 都 能 看到 。",
-       "e": "That's why customers will be able to see the test report every month from now on."
+       "e": "That’s why customers will be able to see the test report every month from now on."
       },
       {
        "w": "赵总",
@@ -2024,19 +2024,19 @@
      },
      {
       "s": "“ 网上 说 你们 的 茶 不 干净 ， 您 怎么 看 ？ ” 记者 问 。",
-      "e": "\"People online say your tea isn't clean. What do you say to that?\" the reporter asked."
+      "e": "“People online say your tea isn’t clean. What do you say to that?” the reporter asked."
      },
      {
       "s": "林晓雨 拿出 一 份 报告 ： “ 我们 把 茶叶 送 去 做 实验 ， 先后 三 次 ， 全部 合格 。 ”",
-      "e": "Lin Xiaoyu took out a report. \"We sent the tea for lab tests, three times in a row. It passed every time.\""
+      "e": "Lin Xiaoyu took out a report. “We sent the tea for lab tests, three times in a row. It passed every time.”"
      },
      {
       "s": "“ 报告 可靠 吗 ？ ” “ 您 可以 自己 去 问 。 厨房 也 开 着 门 ， 不用 事先 通知 。 ”",
-      "e": "\"Is the report reliable?\" \"You can go and ask them yourself. The kitchen door is open too, no notice needed.\""
+      "e": "“Is the report reliable?” “You can go and ask them yourself. The kitchen door is open too, no notice needed.”"
      },
      {
       "s": "姥姥 系 好 围裙 ， 在 镜头 前 泡茶 ： “ 茶 和 人 一样 ， 应当 干干净净 。 ”",
-      "e": "Grandma tied on her apron and made tea in front of the camera. \"Tea is like people: it ought to be clean through and through.\""
+      "e": "Grandma tied on her apron and made tea in front of the camera. “Tea is like people: it ought to be clean through and through.”"
      },
      {
       "s": "节目 播出 以后 ， 好 几 家 媒体 也 报道 了 这 件 事 。",
@@ -2044,15 +2044,15 @@
      },
      {
       "s": "几 天 后 ， 一 个 年轻人 低 着 头 走 进来 ： “ 那 条 评论 是 我 写 的 。 别人 给 我 钱 ， 其实 我 没 来 过 。 对不起 。 ”",
-      "e": "A few days later a young person came in, head down. \"I wrote that review. Someone paid me. I'd never actually been here. I'm sorry.\""
+      "e": "A few days later a young person came in, head down. “I wrote that review. Someone paid me. I’d never actually been here. I’m sorry.”"
      },
      {
       "s": "林晓雨 看 了 他 一会儿 ， 送 上 一 杯 茶 ： “ 现在 你 来 过 了 ， 请 发表 一 条 真 的 吧 。 ”",
-      "e": "Lin Xiaoyu looked at him for a while, then brought him a cup of tea. \"Now you've been here. Please post a real one.\""
+      "e": "Lin Xiaoyu looked at him for a while, then brought him a cup of tea. “Now you’ve been here. Please post a real one.”"
      },
      {
       "s": "那天 晚上 ， 座位 又 满 了 。 陈浩 说 ： “ 短期 内 少 了 客人 ， 从 长远 来 看 ， 我们 收获 了 信任 。 ”",
-      "e": "That evening the seats were full again. Chen Hao said, \"We lost customers in the short term, but in the long run we've gained trust.\""
+      "e": "That evening the seats were full again. Chen Hao said, “We lost customers in the short term, but in the long run we’ve gained trust.”"
      }
     ],
     "qs": [
