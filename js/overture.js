@@ -1,4 +1,4 @@
-// The opening of Base Camp: a film of real places and people (film/opening.mp4; sources: docs/film.md), full screen, with one way out at
+// The opening of Base Camp: a film made in Blender (film/opening.mp4; sources: docs/film.md), full screen, with one way out at
 // the top, one way on at the end. Touch the picture to stop and go on. If it cannot play, the last frame is there with the same button: no one
 // ever waits here for something that does not come.
 import { icon } from './icons.js';
