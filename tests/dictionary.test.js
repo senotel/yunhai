@@ -19,7 +19,7 @@ test('levels carry a count and add up to a whole dictionary', () => {
 });
 test('a word that is both pinyin and English shows both at the top', async () => {
   for (const [q, w] of [['he', '喝'], ['he', '他'], ['like', '喜欢'], ['man', '慢'], ['man', '男人'], ['fan', '饭'], ['fan', '扇子'], ['gun', '枪']]) { assert.ok((await words(q)).slice(0, 8).includes(w), `${q}: ${w}`); }
-  assert.equal(await top('like'), '喜欢'); assert.equal(await top('women'), '我们'); assert.ok((await words('keep someone company')).includes('陪伴'));
+  assert.equal(await top('like'), '喜欢'); assert.equal(await top('women'), '女人'); assert.ok((await words('women')).slice(0, 6).includes('我们')); assert.ok((await words('keep someone company')).includes('陪伴'));
 });
 test('every HSK word typed in characters is the first result', async () => {
   const ws = [...new Set(readFileSync(new URL('content/hsk2026.tsv', ROOT), 'utf8').trim().split('\n').map(l => l.split('\t')).filter(r => /^\d/.test(r[0])).map(r => r[3].replace(/\d/g, '')))].filter(w => /^\p{Script=Han}+$/u.test(w)), miss = [];
@@ -128,7 +128,7 @@ test('the version in the address is the one of the data', () => {
 test('three parts: characters, pinyin and English keep to themselves, and the likelier one is guessed', async () => {
   await core(true); const top = (q, k) => quick(q, 5, k).map(h => h.w);
   assert.equal(top('women', 'pinyin')[0], '我们'); assert.ok(!top('women', 'en').includes('我们'));
-  for (const [q, k] of [['water', 'en'], ['happy', 'en'], ['learn chinese', 'en'], ['nihao', 'pinyin'], ['women', 'pinyin'], ['hǎo', 'pinyin'], ['hao3', 'pinyin'], ['shi', 'pinyin']]) assert.equal(kinds(q).guess, k, q);
+  for (const [q, k] of [['water', 'en'], ['happy', 'en'], ['learn chinese', 'en'], ['nihao', 'pinyin'], ['women', 'en'], ['he', 'en'], ['hen', 'pinyin'], ['hǎo', 'pinyin'], ['hao3', 'pinyin'], ['shi', 'pinyin']]) assert.equal(kinds(q).guess, k, q);
   assert.equal(kinds('can').pinyin, 2); assert.equal(kinds('can').en, 2);
   const p = await search('can', { kind: 'pinyin' }), e = await search('can', { kind: 'en' });
   assert.ok(p.hits.every(h => /^c[aāáǎà]n/i.test(h.p) || /c[aāáǎà]n/i.test(h.p))); assert.ok(e.hits.slice(0, 5).some(h => h.w === '能')); assert.ok(!(await search('water', { kind: 'pinyin' })).hits.length);

@@ -102,3 +102,7 @@ Measured 27 December 2026 on pairs people had made, hidden from the builder and 
 | First | 78 | 82 | 79 | 77 | 85 | 84 | 84 | 77 | 71 | 76 | 76 | 80 | 78 |
 | Sure | 97 | 98 | 97 | 97 | 97 | 98 | 99 | 98 | 99 | 99 | 97 | 100 | 99 |
 | HSK 1-5 | 92 | 92 | 93 | 92 | 94 | 90 | 89 | 84 | 78 | 87 | 81 | 62 | 81 |
+
+## English first (28 December 2026)
+
+`data/dict/w0.json` and `w1.json` (`tools/dict_en.py`) hold about 58,000 English words and phrases, each with its best Chinese answers in order: the dictionary's own meanings, the translation tables of the English Wiktionary (CC BY-SA 4.0) and how common the Chinese word is. Plural and past forms go to their plain word (lemmatization-lists, ODbL), words without an answer of their own to a synonym (WordNet 3.1). `which()` in `js/dictionary.js` decides at once what a query is: an English word is English whatever else it is elsewhere, and so is one with a letter wrong; `around()` in `js/langs.js` finds what it is, begins or nearly is in every other language. Checked by `tests/dict-english.test.js`.

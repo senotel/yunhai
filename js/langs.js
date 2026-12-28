@@ -6,6 +6,8 @@
 // Tongue.find(q, n)   -> { hits: [{ id, g }], exact, fixes }: Chinese words (numbers of js/dictionary.js), best first; fixes: what was probably meant
 // Tongue.says(id)     -> [{ x, k, s }]: words for that Chinese word, best first; k: which of its meanings (-1 not known), s: how sure
 // guess(q)            -> Promise<[{ c, z }]>: which languages have this word, likeliest first; z: how common it is there (0 to 8). English is among them
+// around(q)           -> Promise<[{ c, w, z, v, how }]>: the words of every language that q is ('is'), begins ('begins') or nearly is ('near'), one for a
+//                        language, likeliest first. So a word half typed or mistyped has a way on, in whichever language it is
 import { VERSION } from './langs-version.js';
 const BASE = new URL('../data/lang/', import.meta.url);
 let read = async f => { const r = await fetch(new URL(`${f}?v=${VERSION}`, BASE)); if (!r.ok) throw new Error(`${f} ${r.status}`); return r.text(); };
@@ -86,4 +88,20 @@ export async function guess(q, likes = []) {
   const f = fold(q); if (!f) return []; let l; try { l = (await lines(shard(f))).get(f); } catch { return kept(q, likes); } if (!l) return [];
   const own = mine();   // a language the phone speaks, or one looked up lately, is likelier
   return l.split(' ').map(x => { const [, c, z] = x.match(/^(\D+)(\d+)$/); return { c, z: z / 10, v: z / 10 + (own.includes(c) && c !== 'en' ? 1 : 0) + (likes.includes(c) ? .8 : 0) + (c === 'en' ? .3 : 0) }; }).sort((a, b) => b.v - a.v);
+}
+// how likely the languages are for this person
+const lean = (c, likes) => (likes.includes(c) ? .8 : 0) + (mine().includes(c) ? 1 : 0);
+export async function around(q, likes = []) {
+  const f = fold(q), n = [...f].length; if (n < 3) return (await guess(q, likes)).filter(x => x.c !== 'en').map(x => ({ ...x, w: q, how: 'is' }));
+  const best = new Map(), put = (w, l, how, off) => { for (const x of l.split(' ')) { const [, c, z] = x.match(/^(\D+)(\d+)$/); if (c === 'en') continue; const v = z / 10 + lean(c, likes) - off, o = best.get(c); if (!o || o.how !== 'is' && v > o.v) best.set(c, { c, w, z: z / 10, v, how }); } };
+  let main; try { main = await lines(shard(f)); } catch { return (await kept(q, likes)).map(x => ({ ...x, w: q, how: 'is' })); }
+  if (main.has(f)) put(f, main.get(f), 'is', 0);
+  const most = n < 5 ? 1 : 2, look = (m, first) => { for (const [w, l] of m) { if (w === f || !l) continue; if (w.startsWith(f)) { put(w, l, 'begins', .4 + .25 * (w.length - f.length)); continue; } if (n < 4 || Math.abs(w.length - f.length) > most) continue; const d = edits(f, w, most); if (d <= most) put(w, l, 'near', 1.9 * d + (first ? .2 : 0) + (f.startsWith(w) ? 1.5 : 0) + (w.length < f.length ? .6 : w.length > f.length ? -.3 : 0)); } };
+  look(main);
+  // a slip in the first three letters: they are kept elsewhere, so look there too
+  if (!main.has(f) && n > 3) { const c = [...f], t = [[1, 0, 2, 3], [0, 2, 1, 3], [0, 1, 3, 2]].map(o => shard([...o.map(i => c[i]), ...c.slice(4)].join(''))), more = [shard(c.slice(0, 2).join('') + c.slice(3).join('')), shard(c.slice(0, 1).join('') + c.slice(2).join('')), shard(c.slice(0, 2).join('') + c.slice(1).join('')), shard(c.slice(0, 3).join('').slice(0, 2) + c[2] + c.slice(2).join(''))];
+    const see = l => Promise.all([...new Set(l)].filter(x => x !== shard(f)).map(x => lines(x).then(m => look(m, true), () => {})));
+    await see([...t, ...more]); const good = () => [...best.values()].some(x => x.v > 2.4);
+    if (!good() && /^[a-z]+$/.test(f)) await see([...'aeiou'].flatMap(a => [c[0] + a + c[1], c[0] + c[1] + a]).map(shard)); }   // a vowel left out: grcias
+  return [...best.values()].sort((a, b) => (b.how === 'is') * 1.2 + b.v - (a.how === 'is') * 1.2 - a.v);
 }

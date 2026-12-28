@@ -96,6 +96,7 @@ const words = p => { if (!Y || p.length < 5) return null; const n = p.length, be
   for (let i = 0; i < n; i++) for (let k = 2; k < 13 && i + k <= n; k++) { const j = Y.at.get(p.slice(i, i + k)); if (j === undefined || k === 1) continue; const c = best[i] + 9 - Y.z[j]; if (c < best[i + k]) { best[i + k] = c; back[i + k] = i; } }
   if (best[n] > 1e8) return null; const out = []; for (let e = n; e; e = back[e]) out.unshift(p.slice(back[e], e)); return out.length > 1 && out.length < 9 ? out : null; };
 const SYL = /^(?:(?:[zcs]h?|[bpmfdtnlgkhjqxryw])?(?:iang|iong|uang|ueng|ang|eng|ing|ong|ian|iao|uai|uan|ai|an|ao|ei|en|er|ia|ie|in|iu|ou|ua|ue|ui|un|uo|ve|a|e|i|o|u|v))+$/, syllables = p => SYL.test(p);
+export const syllable = s => SYL.test(s.replace(/ü/g, 'v').replace(/[ ']/g, ''));
 
 // Several words, each perhaps a word by itself (gree tea, want ot): the whole is compared with the meanings the dictionary really has.
 //   list: [{ t: 'green tea', j: 'greentea', m: mask }], commonest first
@@ -107,7 +108,12 @@ export function phrase(q, list) {
 }
 
 /* ---------- what was typed ---------- */
-export function fixes(q, n = 3) {
+let kept = new Map(), kn = 0;
+export function fixes(q, n = 3, how = false) {   // how: with v, how likely each is. Asked for several times while a letter is typed: worked out once
+  const at = (Y?.w.length || 0) + (E?.w.length || 0); if (at !== kn || kept.size > 60) { kept = new Map(); kn = at; }
+  let l = kept.get(q); if (!l) kept.set(q, l = work(q)); return l.slice(0, n).map(f => how ? f : { q: f.q, kind: f.kind });
+}
+function work(q, n = 12) {
   if (!E) return []; const ws = wordsOf(q), p = flat(q), out = []; if (!ws.length || p.length > 40) return [];
   if (ws.length < 7) {   // each word that is unknown is mended, the others stay
     let list = [{ q: [], v: 0, k: 0 }];
@@ -115,7 +121,7 @@ export function fixes(q, n = 3) {
       const ok = LINK.has(w) || has(E, w), rare = ok && !LINK.has(w) && E.z[E.at.get(w)] < 3.4, one = !ok ? word(w) : rare ? [{ w, v: E.z[E.at.get(w)] }, ...word(w).filter(o => o.w !== w)].sort((a, b) => b.v - a.v) : [{ w, v: 0 }]; if (!ok) { const s = split(w); if (s) { one.push(s); one.sort((a, b) => b.v - a.v); } if (!one.length) one.push(null); }
       list = list.flatMap(x => one.slice(0, ws.length > 1 ? 2 : 6).map(o => o ? { q: [...x.q, o.w], v: x.v + o.v, k: x.k + (!ok || rare) } : { q: x.q, v: x.v - 4, k: x.k + 1 })).filter(x => x.q.length).sort((a, b) => b.v - a.v).slice(0, 6);
     }
-    for (const x of list) { const t = x.q.join(' '); if (t !== ws.join(' ') && x.q.some(w => !LINK.has(w))) out.push({ q: t, kind: 'en', v: x.v / (x.k || 1) }); }
+    for (const x of list) { const t = x.q.join(' '); if (t !== ws.join(' ') && (x.q.length === 1 ? t.length > 2 : x.q.some(w => !LINK.has(w)))) out.push({ q: t, kind: 'en', v: x.v / (x.k || 1) }); }
   }
   // letters that make up whole syllables are more likely pinyin, and so is a word no English one is near
   const lean = ws.length > 1 ? -.9 : syllables(p) ? .9 : -.35;
@@ -124,6 +130,6 @@ export function fixes(q, n = 3) {
   if (!out.length || out.every(x => x.v < 0)) { const w = words(p); if (w) out.unshift({ q: w.join(' '), kind: 'words', v: 8 }); }
   const top = out.sort((a, b) => b.v - a.v)[0]?.v ?? 0, seen = new Set();
   const forms = q => [q, q + 's', q.replace(/s$/, '')];   // a word and its plural are one suggestion
-  return out.filter(x => x.v > top - 4 && !forms(x.q).some(f => seen.has(f)) && seen.add(x.q)).slice(0, n).map(({ q, kind }) => ({ q: kind === 'pinyin' ? q.replace(/v/g, 'ü') : q, kind }));
+  return out.filter(x => x.v > top - 4 && !forms(x.q).some(f => seen.has(f)) && seen.add(x.q)).slice(0, n).map(({ q, kind, v }) => ({ q: kind === 'pinyin' ? q.replace(/v/g, 'ü') : q, kind, v }));
 }
 export function shapeCost(a, b) { if (!S) return 1; if (S.alike.some(g => g.includes(a) && g.includes(b))) return .5; const x = S.parts.get(a) || [], y = S.parts.get(b) || [], n = x.filter(c => y.includes(c) || c === b).length + (y.includes(a) ? 1 : 0); return n ? .75 : 1.3; }

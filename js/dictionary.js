@@ -17,6 +17,9 @@
 //                            hits are best first: exact, then starts with, then contains; within each, HSK 1 upwards, then by use.
 //                            near: nearest matches for a typing mistake, only filled when hits is empty; fixes: what was probably meant, as text.
 // mender()                   -> Promise. What mend() needs. mend(q) -> { fixes: [{ q, kind }], hits } | null, at once: corrections and what the first one finds.
+// which(q)                   -> { part: 'pinyin' | 'en' | '', sure, v } at once: what a query without characters is. English wins whenever it is an English word
+//                            or most likely becomes one; only a word that sounds like Chinese and hardly exists in English is pinyin first. sure: no other
+//                            language needs to be asked; v: how likely the English (0 to 8), to weigh against a word of another language (js/langs.js)
 // whole(q)                   whether every word typed is complete (clen is only the start of clench: clean may have been meant)
 // spelt(q)                   whether what is typed is (the start of) something the dictionary knows
 //                            level: a number or an array of numbers, to keep only those levels.
@@ -44,9 +47,9 @@
 
 import * as FIX from './dict-fix.js';
 // VERSION is the fingerprint of data/dict (tools/dict_fast.py writes it): with it in the address a phone keeps a file until the data changes
-const BASE = new URL('../data/dict/', import.meta.url), VERSION = '5a7dc653';
+const BASE = new URL('../data/dict/', import.meta.url), VERSION = '087e8ec9';
 let read = async f => { const r = await fetch(new URL(`${f}?v=${VERSION}`, BASE)); if (!r.ok) throw new Error(`${f} ${r.status}`); return r.json(); };
-export const useReader = fn => { read = fn; store.clear(); I = P = W = Q = null; FIX.reset(); };   // for tests: fn(file) -> parsed JSON
+export const useReader = fn => { read = fn; store.clear(); I = P = W = Q = null; X.clear(); XR.clear(); XK = null; FIX.reset(); };   // for tests: fn(file) -> parsed JSON
 const store = new Map();
 const get = f => { if (!store.has(f)) store.set(f, read(f).catch(e => { store.delete(f); throw e; })); return store.get(f); };
 
@@ -55,6 +58,7 @@ export const credits = [
   'Meanings: CC-CEDICT, by its contributors, published by MDBG (CC BY-SA 4.0), and English Wiktionary, by its contributors (CC BY-SA 4.0).',
   'Sentences: the Yunhai course, Tatoeba.org, by its contributors (CC BY 2.0 FR), and English Wiktionary (CC BY-SA 4.0).',
   'Word frequency: Langle word data (CC BY-SA 4.0), from FrequencyWords by Hermit Dave and the Leipzig Corpora Collection; wordfreq by Robyn Speer (CC BY-SA 4.0).',
+  'English search: English Wiktionary translation tables (CC BY-SA 4.0), WordNet 3.1 by Princeton University, and lemmatization-lists by Michal Měchura (ODbL).',
   'Other languages: PanLex, by The Long Now Foundation (CC0), English Wiktionary translation tables (CC BY-SA 4.0) and Tatoeba.org (CC BY 2.0 FR).',
   'The dictionary data was selected, ordered and edited for Yunhai, and is shared under CC BY-SA 4.0.'];
 const KIND = ['', 'surname', 'name', 'variant', 'measure', 'old', 'note'], SRC = ['course', 'tatoeba', 'wiktionary', 'own'];
@@ -206,17 +210,47 @@ async function byEnglish(q) {
     for (const k of need) sets.push(new Set(post(await shardFile(k), k).flat()));
     if (sets.length) put([...sets[0]].filter(i => sets.every(s => s.has(i))), sets.length > 1 ? 2 : 4);
   }
+  const own = answers(q.toLowerCase().replace(/[a-z]+/g, w => (I.am ||= new Map([...I.us].map(([a, b]) => [b, a]))).get(w) || w)); if (own.own.length > 1) return { list: [...new Set([...own.own, ...rank(found), ...own.all])], exact: own.own.slice().sort((a, b) => a - b) };
+  if (own.all.length) return { list: [...new Set([...own.own, ...(raw.length > 1 ? rank(found) : []), ...own.all, ...rank(found)])], exact: own.own.length ? own.own.slice() : exact };
+  if (slip(q)) return { list: [], exact: [] };
   const start = raw.length === 1 && raw[0].length > 1 ? (ks[0].length < raw[0].length ? ks[0] : raw[0]) : raw.length > 1 ? key : '';
   if (start) for (const k in main) if (k !== key && k.startsWith(start)) put(post(main, k)[0], k.startsWith(start + ' ') ? 2 : 3);
   return { list: rank(found), exact };
 }
+
+// ---------- English words and their best answers (data/dict/w0.json, w1.json; tools/dict_en.py) ----------
+const X = new Map(), XR = new Map(); let XK = null;   // word -> its line; rarer Chinese words these answers start with; the words in alphabetical order
+const takeEn = d => {
+  for (const l of d.w.split('\n')) { const i = l.indexOf('\t'); X.set(l.slice(0, i), l.slice(i + 1)); }
+  if (d.r) for (const l of d.r.split('\n')) { const [a, w, t, p, g] = l.split('\t'), id = parseInt(a, 36); XR.set(id, { id, w, t, p, level: 8, g }); } XK = null;
+};
+const plainEn = q => q.toLowerCase().replace(/’/g, "'").replace(/[.!?,]+$/, '').replace(/[\s-]+/g, ' ').trim();
+const lineOf = q => { const s = plainEn(q); if (!s) return null; for (const x of [s, s.replace(/^(to|a|an|the) (?=.)/, ''), s.replace(/'s$/, '')]) { const l = X.get(x); if (l) return l; } return null; };
+// { z: how common (1.5 to 7.5), plain: a word people mean, not a name, near: its answers only come close, ids }
+export function english(q) {
+  const l = lineOf(q); if (!l) return null; const name = l[1] === '!', near = l[name ? 2 : 1] === '~';
+  return { z: 1.5 + (l.charCodeAt(0) - 97) * .24, plain: !name, near, ids: l.slice(1 + name + near).split(' ').map(x => parseInt(x, 36)) };
+}
+// the English words that begin like this, commonest first
+export function goesOn(q, n = 12) {
+  const s = plainEn(q); if (s.length < 2 || !X.size) return []; XK ||= [...X.keys()].sort(); let a = 0, b = XK.length; while (a < b) { const m = a + b >> 1; if (XK[m] < s) a = m + 1; else b = m; }
+  const out = []; for (; a < XK.length && XK[a].startsWith(s); a++) if (XK[a] !== s) { const l = X.get(XK[a]); out.push([l.charCodeAt(0) - 97 - (l[1] === '!' ? 4 : 0) - (XK[a].length - s.length) * .25, XK[a]]); }
+  return out.sort((x, y) => y[0] - x[0]).slice(0, n).map(x => x[1]);
+}
+// the Chinese words for it: its own, then (still being typed) those of the likeliest English words that begin so
+// a slip that also happens to begin a rarer word: "teh" begins Tehran, but it is "the"
+const slip = q => { const s = plainEn(q); if (s.length < 3 || !FIX.loaded() || !/^[a-z' ]+$/.test(s) || X.has(s) || every(s) || FIX.syllable(s) && (Q.py.some(p => p.startsWith(flat(s))) || Q.pu.some(p => p.startsWith(flat(s))))) return false; const g = goesOn(s, 1)[0], z = g ? english(g).z - .1 * (g.length - s.length) : 0, f = FIX.fixes(s, 8, true).find(x => x.kind === 'en'); return !!f && f.v > z + 1.2; };
+const answers = q => { const e = english(q), g = (slip(q) ? [] : goesOn(q, 14)).map(w => english(w).ids), out = e ? [...e.ids] : []; for (let k = 0; k < 2; k++) for (const ids of g) if (ids[k] !== undefined) out.push(ids[k]);   // a sentence nobody wrote down as a word: what each of its words is
+  if (!out.length && every(plainEn(q))) for (const w of plainEn(q).match(/[a-z']+/g)) if (!SMALL.has(w)) { const x = english(w); if (x && (x.plain || x.z > 4)) out.push(x.ids[0]); }
+  return { own: e ? e.ids : [], all: [...new Set(out)] }; };
+const SMALL = new Set("a an the is are am was were be been to of in on at do does did it its that this and or for with by as so i'm it's".split(' '));
 
 // ---------- typing mistakes (js/dict-fix.js) ----------
 // what a mistake is mended with comes just after the commonest words, so it is there before anything is typed
 export const mender = () => FIX.loaded() ? Promise.resolve() : get('fix.json').then(d => { if (!FIX.loaded()) FIX.load(d); if (Q && !FIX.heard()) FIX.sounds(Q.py); });
 // At once: what was probably meant, and the words it finds. null while everything typed is known, or nothing is near.
 // three suggestions, and never all of one kind while the other has a likely one: "sunv" may be sun, and may be sūnnǚ
-const blend = (a, b, own) => { const x = b.filter(i => own.has(i)).slice(0, 4), h = new Set(x); return [...a.filter(i => !h.has(i)).slice(0, 4), ...x, ...a, ...b]; };   // "he", "like", "fan": pinyin and English at once. The likelier reading first, the other one's own words right behind it
+const blend = (a, b, own) => { const top = a.slice(0, 4), x = b.filter(i => own.has(i) && !top.includes(i)).slice(0, 4); return [...top, ...x, ...a, ...b]; };   // "he", "like", "fan": pinyin and English at once. The likelier reading first, the other one's own words right behind it
 const both = l => { const a = l.slice(0, 3), o = a.length === 3 && new Set(a.map(f => f.kind)).size === 1 && l.slice(3).find(f => f.kind !== a[0].kind); return o ? [...a, o] : a; };
 // every meaning of the common words, by itself: what a mistyped phrase is held against
 const said = () => { if (Q.said?.n === Q.en.length) return Q.said; const seen = new Set(), l = []; for (const g of Q.en) for (const x of g.split(/[;,]/)) { const t = x.trim().replace(/^(to|a|an|the) (?=.)/, ''); if (t.length > 4 && t.length < 40 && t.includes(' ') && /^[a-z' -]+$/.test(t) && !seen.has(t)) { seen.add(t); l.push(FIX.heading(t)); } } l.n = Q.en.length; return Q.said = l; };
@@ -228,7 +262,7 @@ export function mend(q, limit = 40, kind) {
   return { fixes: good.map(({ q, kind }) => ({ q, kind })), hits: good[0].hits };
 }
 export const whole = q => !FIX.loaded() || FIX.whole(String(q ?? ''));
-export const spelt = q => !FIX.loaded() || FIX.known(String(q ?? ''));
+export const spelt = q => !FIX.loaded() || !!english(String(q ?? '')) || !slip(String(q ?? '')) && FIX.known(String(q ?? ''));
 // Characters: another word that sounds the same, looks almost the same, has them the other way round, or one too many or too few
 async function nearest(q, limit, kind) {
   if (!/[\u3400-\u9fff]/.test(q)) {
@@ -258,9 +292,11 @@ async function nearest(q, limit, kind) {
 const MARK = /[\u0300-\u036f]/g, flat = s => s.toLowerCase().normalize('NFD').replace(/u\u0308/g, 'v').replace(MARK, '').replace(/[^a-z]/g, '');
 const add = (d, n = Q.w.length) => { Q.w.push(...d.w.split('\n')); Q.d.p.push(...d.p); Q.d.g.push(...d.g); for (const k in d.t) Q.d.t[+k + n] = d.t[k]; Q.py.push(...d.p.map(flat)); Q.pu = Q.py.map(p => p.includes('v') ? p.replace(/v/g, 'u') : p); had = ['', null]; Q.said = null; Q.en.push(...d.g.map(g => ' ' + g.toLowerCase().replace(/\([^)]*\)/g, ''))); };
 export async function core(more = false) {
+  if (!X.size) get('w0.json').catch(() => {});   // both at once
   if (!Q) { const d = await get('c0.json'); if (!Q) { LEVELS.forEach((l, i) => { l.count = d.starts[i + 1] - d.starts[i]; }); Q = { d: { starts: d.starts, p: [], g: [], t: {} }, w: [], py: [], en: [], all: false }; add(d); } }
+  if (!X.size) { const d = await get('w0.json').catch(() => null); if (d && !X.size) { takeEn(d); had = ['', null]; } }
   if (more) await mender().catch(() => {});
-  if (more && !Q.all) { const d = await get('c1.json'); if (!Q.all) { Q.all = true; add(d); if (FIX.loaded()) FIX.sounds(Q.py); } }
+  if (more && !Q.all) { const d = await get('c1.json'); if (!Q.all) { Q.all = true; add(d); if (FIX.loaded()) FIX.sounds(Q.py); } const e = await get('w1.json').catch(() => null); if (e && !Q.more) { Q.more = true; takeEn(e); had = ['', null]; } }
 }
 export async function ahead(kept = 'yunhai.dict') {
   const n = globalThis.navigator?.connection; if (n?.saveData || !navigator.serviceWorker?.controller || localStorage.getItem(kept) === VERSION) return;
@@ -270,10 +306,29 @@ export async function ahead(kept = 'yunhai.dict') {
 }
 export function kinds(q) {
   const s = String(q ?? '').normalize('NFC').trim().toLowerCase(); if (/[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]|[a-z][1-5]/.test(s)) return { pinyin: 1, en: 0, guess: 'pinyin' }; if (!Q || !s) return null;
-  const [P, E] = latin(s), of = L => L[0].length ? 2 : L.some(x => x.length) ? 1 : 0, r = { pinyin: of(P), en: of(E) }, a = P[0][0] ?? 1e9, b = E[0][0] ?? 1e9;
-  r.guess = r.pinyin + r.en ? a === 1e9 && b === 1e9 ? E[1].length || E[2].length || !r.pinyin ? 'en' : 'pinyin' : a < b ? 'pinyin' : 'en' : / /.test(s) && s.split(/ +/).every(w => latin(w)[1].some(x => x.length)) ? 'en' : FIX.loaded() ? FIX.fixes(s, 1)[0]?.kind === 'en' ? 'en' : 'pinyin' : 'pinyin';
-  return r;
+  const [P, E] = latin(s), of = L => L[0].length ? 2 : L.some(x => x.length) ? 1 : 0, w = which(s);
+  return { pinyin: of(P), en: Math.max(of(E), english(s) ? 2 : 0), guess: w.part };
 }
+const every = s => { const ws = s.match(/[a-z]+(?:'[a-z]+)?/g) || []; return ws.length > 1 && !/[^a-z' .,!?-]/.test(s) && ws.every(w => X.has(w) || LITTLE.has(w)); }, LITTLE = new Set("a i s t m d re ll ve im ive id x i'm it's i've i'll i'd he's she's don't what's that's".split(' '));
+export function which(q) {
+  const s = plainEn(String(q ?? '').normalize('NFC')); if (!Q || !s) return { part: '', sure: false, v: 0 };
+  if (/[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]|[a-z][1-5]/.test(s)) { const [P] = latin(s); return { part: P.some(x => x.length) || /[1-5]/.test(s) ? 'pinyin' : '', sure: P[0].length > 0, v: 0 }; }
+  if (/[^a-zü' .,!?-]/.test(s)) return { part: '', sure: false, v: 0 };
+  const [P] = latin(s), e = english(s), py = P[0][0], n = s.length, one = n < 7 && FIX.syllable(s);
+  if (e && py !== undefined) {   // both: he, long, women, hen
+    const en = e.plain && (n < 3 ? e.z > 5.5 : e.z > 4.3 || !one && n > 3 && (e.z > 3.6 || py > 1990) || py >= I_HSK) || !e.plain && !one && py >= I_HSK;
+    return { part: en ? 'en' : 'pinyin', sure: true, v: e.z };
+  }
+  if (e) return { part: 'en', sure: e.plain ? e.z > 3 : e.z > 4.2, v: e.z + (e.plain ? 1 : 0) };
+  if (every(s)) return { part: 'en', sure: true, v: 7 };
+  if (py !== undefined) return { part: 'pinyin', sure: true, v: 0 };
+  // neither yet: the start of an English word, of a word in pinyin, or a slip
+  const g = goesOn(s, 1)[0], z = g ? english(g).z - .1 * (g.length - n) : 0, f = FIX.loaded() ? FIX.fixes(s, 4, true) : [], fe = f.find(x => x.kind === 'en'), begins = P[1].length ? 6.6 - 1.15 * Math.log10(P[1][0] + 12) : FIX.syllable(s) ? 1.5 : 0;
+  const en = Math.max(z > 0 ? z - .7 : 0, fe ? fe.v : 0), pin = Math.max(begins, f[0]?.kind === 'pinyin' ? f[0].v : 0);
+  const wrong = !P[1].length && slip(s);
+  return { part: !en && !pin ? '' : pin > en ? 'pinyin' : 'en', slip: wrong, sure: n < 3 || !!g && n < 4 && !wrong, v: Math.max(en, begins && n > 2 ? begins + .6 : 0) };
+}
+const I_HSK = 5375;
 let had = ['', null];
 function latin(s) {   // the common words it may be: as pinyin, as English; each exact first
   if (had[0] === s && had[2] === Q.w.length) return had[1]; const { d, py, pu, en } = Q, n = Q.w.length;
@@ -282,6 +337,8 @@ function latin(s) {   // the common words it may be: as pinyin, as English; each
     if (p && (py[i].startsWith(p) || pu[i].startsWith(p)) && (!tone || d.p[i].toLowerCase().replace(/[\s'’-]/g, '').startsWith(tone))) P[py[i] === p || pu[i] === p ? 0 : 1].push(i);
     if (e.length > 1) { const g = en[i], k = g.indexOf(' ' + e); if (k >= 0) { const parts = g.split(/[;,]/), full = parts.findIndex(x => x.trim().replace(/^(to|a|an|the) /, '') === e); E[full === 0 ? 0 : full > 0 ? 1 : /[a-z]/.test(g[k + e.length + 1] || '') ? 3 : 2].push(i); } }
   }
+  // English: the answers of the list, then meanings that hold the whole word; a word that only looks like it (mall in mallet) is no answer
+  if (e.length > 1 && X.size) { const o = answers(s), now = i => i < n || XR.has(i); if (o.own.length || E[0].length || slip(s)) E[3] = []; E[1] = [...new Set([...E[0], ...E[1], ...E[2]])]; E[0] = o.own.filter(now); E[2] = o.all.filter(now); }
   had = [s, [P, E], n]; return had[1];
 }
 export function quick(q, limit = 40, kind) {
@@ -291,10 +348,10 @@ export function quick(q, limit = 40, kind) {
     if (/\d/.test(s)) return null;
     const [P, E] = latin(s);
     if (kind) by.splice(0, 5, (kind === 'en' ? E : P).flat()); else {
-    const a = P[0][0] ?? 1e9, b = E[0][0] ?? 1e9, first = a === 1e9 && b === 1e9 ? E[1].length || E[2].length ? E : P : a < b ? P : E, then = first === P ? E : P;
+    const first = which(s).part === 'pinyin' || !E.some(x => x.length) ? P : E, then = first === P ? E : P;
     by.splice(0, 5, blend(first.flat(), then.flat(), new Set([...then[0], ...then[1]]))); }
   }
-  return [...new Set(by.flat())].slice(0, limit).map(i => ({ id: i, w: w[i], t: d.t[i] || '', p: d.p[i], level: 1 + d.starts.findIndex((x, l) => i < d.starts[l + 1]), g: d.g[i] }));
+  return [...new Set(by.flat())].slice(0, limit).map(i => XR.get(i) || ({ id: i, w: w[i], t: d.t[i] || '', p: d.p[i], level: 1 + d.starts.findIndex((x, l) => i < d.starts[l + 1]), g: d.g[i] }));
 }
 
 // ---------- the functions pages use ----------
@@ -307,7 +364,7 @@ export async function search(q, { level, limit = 30, kind: part } = {}) {
   else {
     const latin = s.toLowerCase(), py = letters(latin) ? byPinyin(latin) : { list: [], exact: [], whole: 0 };
     const spelt = /[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü1-5]/.test(latin), en = part === 'pinyin' || part !== 'en' && spelt && py.list.length ? { list: [], exact: [] } : await byEnglish(latin);
-    const a = py.exact[0] ?? 1e9, b = en.exact[0] ?? 1e9, first = !en.list.length ? 'pinyin' : !py.list.length ? 'en' : a === 1e9 && b === 1e9 ? (py.whole || py.short ? 'pinyin' : 'en') : a < (py.whole > 1 ? b * 3 + 2000 : b) ? 'pinyin' : 'en';
+    const a = py.exact[0] ?? 1e9, b = en.exact[0] ?? 1e9, first = !en.list.length ? 'pinyin' : !py.list.length ? 'en' : which(s).part || (a < b ? 'pinyin' : 'en');
     const word_ = /[0-9]|^[a-z]{1,4}$/.test(latin) ? byLatin(s) : [];
     if (part) { kind = part; ids = part === 'en' ? en.list : py.list; }
     else { kind = first; ids = [...new Set([...word_, ...(first === 'en' ? blend(en.list, py.list, new Set(py.exact)) : blend(py.list, en.list, new Set(en.exact)))])]; }

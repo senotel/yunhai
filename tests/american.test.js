@@ -8,7 +8,7 @@ const cheap = s => s.replace(NAMES, '');
 test('no British English in anything that is served', () => {
   const bad = [], see = (f, x) => { if (typeof x === 'string') { const m = cheap(x).match(UK); if (m && x.includes(' ') | x.length < 30 && !/^[\w,;]+[,;]/.test(x)) bad.push(`${f}: ${m[0]} in “${x.slice(0, 90)}”`); } else if (x && typeof x === 'object') for (const v of Object.values(x)) see(f, v); };
   const list = d => fs.readdirSync(at(d)).filter(f => f.endsWith('.json')).map(f => d + f);
-  for (const f of [...list('data/'), ...list('data/lib/'), ...list('data/dict/'), ...list('data/dict/h/')]) if (!/voice|strokes|topics|dict\/(index|order|fix)/.test(f)) see(f, JSON.parse(fs.readFileSync(at(f), 'utf8')));
+  for (const f of [...list('data/'), ...list('data/lib/'), ...list('data/dict/'), ...list('data/dict/h/')]) if (!/voice|strokes|topics|dict\/(index|order|fix|w[01])/.test(f)) see(f, JSON.parse(fs.readFileSync(at(f), 'utf8')));
   assert.deepEqual(bad.slice(0, 15), [], bad.length + ' texts');
 });
 test('no British English in the words on the buttons and pages', () => {
