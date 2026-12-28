@@ -57,17 +57,20 @@ export async function openMade(item, n) {
   const mine = ++live, les = item.lessons[n], ws = les.words.map(k => D.byKey[k]).filter(Boolean), id = `z-${item.id}.z${n + 1}`, sig = 'z' + ws.map(w => w.k).join('') + item.flow.join(), u = { id: 'z-' + item.id, en: item.name, th: ws[0]?.th };
   document.body.classList.add('playing'); paintFade(); main.innerHTML = '<p class="wait">Opening…</p>'; await askReading(); if (mine !== live) return;
   try {
-    const ths = [...new Set(ws.map(w => w.th).filter(Boolean))], [themes, inks] = await Promise.all([Promise.all(ths.map(loadTheme)), Promise.all(ths.map(loadStrokes))]);
+    for (const [k, x] of Object.entries(item.lent || {})) if (D.byKey[k] && !D.byKey[k].s) D.byKey[k].s = x.s;   // (the dictionary's sentence for a word that has none)
+    const hsk1 = ws.some(w => w.camp), ths = [...new Set([...ws.map(w => w.camp ? 0 : w.th), ...ws.map(w => item.lent?.[w.k]?.th)].filter(Boolean))], [themes, inks] = await Promise.all([Promise.all(ths.map(loadTheme)), Promise.all(ths.map(loadStrokes))]);
     if (mine !== live) return;
     // the sentence chosen for a word by whoever made the lesson; only one the library really has is used
     const said = {}; for (const w of ws) { const z = item.say?.[w.k]; if (z) { const s = (await libOf(w).catch(() => [])).find(s => plain(s) === z); if (s) said[w.k] = s; } }
     if (mine !== live) return;
     if (item.film) for (const w of ws) { const l = item.lines[w.k]?.[0]; if (l?.e) said[w.k] = l; }   // the film's own line, when it has a translation
+    // HSK 1's own sentences are a word or two: to build one, the longest line of the word's chapter that holds it
+    const longer = w => (w.camp && Object.values(D.unit[w.u].lines).filter(l => l.t.includes(w.w) && l.t.length < 9).sort((a, b) => b.t.length - a.t.length)[0]) || w.s;
     const homes = new Set(ws.map(w => w.u)), pics = themes.flatMap(t => t.units).filter(x => homes.has(x.id)).flatMap(x => x.pics.flat()).filter(p => ws.some(w => p.w === w.w));
-    const none = { chats: [], says: [], notes: [], chars: [], talks: [], dialogues: [] }, unit = { ...none, id: u.id, lessons: [{ words: ws.map(w => w.k) }], pics: [pics] }, ink = Object.assign({}, ...inks);
-    const near = D.words.filter(w => !w.own && homes.has(w.u) && !ws.includes(w)), pool = [...near, ...shuffle(D.words.filter(w => !w.own && !homes.has(w.u))).slice(0, 60)];
-    const kept = stashed(id, sig), old = kept && carry(kept), q = old?.q || ready(stepsFor('z', unit, item.film ? { ...D.byKey } : D.byKey, { flow: item.flow, pool, audio: !quiet(), strokes: new Set(Object.keys(ink)), hard: HARD, easy: EASY.c, due: [], known, care: les.care }));
-    if (!old) q.splice(0, q.length, ...mixed(q, unit)); run = { id, i: 0, n: q.length, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0, ...old, q, unit, u, node: { n: 'z', t: item.lessons.length > 1 ? `Lesson ${n + 1}` : item.name, type: 'made' }, ink, sig, made: item, said, at: 0, no: n };   // a lesson left half way carries on where it was
+    const none = { chats: [], says: [], notes: [], chars: [], talks: [], dialogues: [] }, unit = { ...none, id: u.id, lessons: [{ words: ws.map(w => w.k) }], pics: [pics] }, ink = Object.assign({}, ...inks, ...(hsk1 ? D.camp.units.map(x => x.ink || {}) : []));
+    const near = [...(hsk1 ? D.camp.units.flatMap(x => x.words) : []), ...D.words.filter(w => !w.own && homes.has(w.u))].filter(w => !ws.includes(w)), pool = hsk1 && near.length > 6 ? near : [...near, ...shuffle(D.words.filter(w => !w.own && !homes.has(w.u))).slice(0, 60)];
+    const kept = stashed(id, sig), old = kept && carry(kept), q = old?.q || (item.only ? a => a : ready)(stepsFor('z', unit, item.film ? { ...D.byKey } : D.byKey, { flow: item.flow, only: item.only, lines: hsk1 && item.only ? longer : undefined, pool, audio: !quiet(), strokes: new Set(Object.keys(ink)), hard: HARD, easy: EASY.c, due: [], known, care: les.care }));
+    if (!old && !item.only) q.splice(0, q.length, ...mixed(q, unit)); if (!q.length) throw Error('no steps'); run = { id, i: 0, n: q.length, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0, ...old, q, unit, u, node: { n: 'z', t: item.lessons.length > 1 ? `Lesson ${n + 1}` : item.name, type: 'made' }, ink, sig, made: item, said, at: 0, no: n };   // a lesson left half way carries on where it was
     pct = 100 * run.i / run.n; shell(); draw();
   } catch (e) { console.error(e); if (mine === live) fail(); }
 }

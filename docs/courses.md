@@ -51,3 +51,9 @@ To write the next chapter: give its entry in `content/camp.json` its lines, show
 ## The day (`js/today.js`)
 
 Three actions at most, two or three words each, each one thing that can be ticked. The nearest exam or trip in the calendar gives the first two; the course fills the rest from its own lean (Summit: all skills in turn; Wayfinder: speaking and listening; Trade Winds: reading, speaking, writing; the intensive ones: more lessons and reviews). Nothing is asked for that cannot be done that day.
+
+## The Review Center
+
+Cloud, Review Center (`js/review-center.js`, `#cloud.review`): the words tagged Fading or Relearn, those due, and the likeliest to slip next. Words are
+chosen one by one or all at once. Then: a review lesson (the Memory lesson's plan), the flashcards, or one activity alone (listening, reading, writing,
+pairs, speaking, typing, sentences, meanings), ten words to a lesson. Words added from the dictionary borrow the dictionary's sentence.

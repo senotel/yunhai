@@ -264,7 +264,8 @@ function plan(node, unit, byKey, ctx) {
   ctx.mk = meaning;
   const len = w => [...w.w].length;
   const listen = w => {
-    const c = cand.filter(v => v.w !== w.w && !said[v.w].has(flat(w.p)) && len(v) === len(w) && !unseen.includes(v) && !early(w, v));
+    let c = cand.filter(v => v.w !== w.w && !said[v.w].has(flat(w.p)) && len(v) === len(w) && !unseen.includes(v) && !early(w, v));
+    if (ctx.only && c.length < 3) c = cand.filter(v => v.w !== w.w && !said[v.w].has(flat(w.p)));   // (a listening lesson stays one: words of another length will do)
     if (!ear || c.length < 3) return meaning(w);
     const o = take(c, 3, v => ([...v.w].some(x => w.w.includes(x)) ? -1.5 : 0) + (v.u === w.u ? 0 : .8) + rnd() * 1.5, (v, got) => got.every(x => x.w !== v.w && flat(x.p) !== flat(v.p)));
     return o.length < 3 ? meaning(w) : { type: 'listen', k: w.k, opts: mix([w.w, ...o.map(v => v.w)]) };
@@ -298,7 +299,7 @@ function plan(node, unit, byKey, ctx) {
   const ADDS = new Set(['很', '也', '都', '又', '就', '还', '才', '再', '最', '太', '真', '更', '不', '没', '非常', '已经', '一直', '常常', '经常']);
   const order = (s, k, m, x = [], more = {}) => {
     const need = s.t.filter(t => !isPunct(t)), near = need.map(t => byWord[t]).filter(Boolean);
-    if (need.length < 3 || need.length > 22) return null;
+    if (need.length < (ctx.only ? 2 : 3) || need.length > 22) return null;
     // A spare tile must never make a second right answer: not a word of the same kind as one in the sentence (老婆 beside 老板,
     // 骂 beside 怪), and not a small word that can simply be added (很, 也, 都). With no safe spare there is none.
     const kinds = new Set(near.map(sort)), fits = v => kinds.has(sort(v)) || ADDS.has(v.w);
@@ -540,6 +541,8 @@ function plan(node, unit, byKey, ctx) {
     const ws = groups[0], some = (f, n = ws.length) => mix(ws).slice(0, n).map(f).filter(Boolean), chunks = a => { const o = []; for (let i = 0; i < a.length; i += 5) o.push(a.slice(i, i + 5)); if (o.length > 1 && o.at(-1).length < 3) o.at(-2).push(...o.pop()); return o; };
     // a film's line may come with no translation: then the word is not asked for inside it
     const told = ws.filter(w => w.s.e), some2 = f => mix(told).map(f).filter(Boolean);
+    // ctx.only: a lesson that is one activity and nothing else (js/review-center.js): every word chosen, not a sample of them
+    const five = ctx.only ? ws.length : 5;
     const BLOCK = {
       words: () => ws.flatMap((w, i) => { unseen = ws.slice(i + 1); const r = [{ type: 'word', k: w.k }, meaning(w), !ctx.flow.includes('fill') && ws[i - 1]?.s.e && cloze(ws[i - 1])]; unseen = []; return r; }),
       // Words that are slipping, and nothing else. ctx.care: key => what the word needs (planFor in js/forget.js). In groups of four: each is
@@ -568,10 +571,13 @@ function plan(node, unit, byKey, ctx) {
         const last = hot.length ? hot : ws, end = [...last].sort((a, b) => size(a.s) - size(b.s)).map(w => build(w, 2)).find(s => s && s.k !== all.at(-1)?.k); return end ? [...all, end] : all;
       },
       pairs: () => { const r = chunks(mix(ws)).map(g => sets(pairs(g, 5, true), ...(ear ? ['sm'] : []))).filter(Boolean); return r.length ? r : some(meaning); },   // (words too alike to be told apart are asked one by one)
-      listen: () => some(listen), fill: () => some2(w => cloze(w)), read: () => some2((w, i) => gist(w, i % 2 ? 'zh' : 'en', told)),
-      build: () => [...told].sort((a, b) => size(a.s) - size(b.s)).map(w => build(w, 2)), type: () => some(w => w.s.e ? type(w) : spell(w)), check: () => some(meaning),
-      write: () => some(w => { const c = [...w.w].find(c => ink.has(c)); return c && { type: 'write', k: w.k, c }; }, 5),
-      speak: () => [...told].filter(w => w.s.t.length <= 18).sort((a, b) => size(a.s) - size(b.s)).slice(0, 5).map(w => ({ type: 'speak', k: w.k, pass: 1 })), pic: () => some(w => picword(w, ws))
+      listen: () => { const r = some(listen); return ctx.only ? r.filter(s => s.type === 'listen' || tones(byKey[s.k]).type !== 'tones') : r; }, fill: () => some2(w => cloze(w)), read: () => some2((w, i) => gist(w, i % 2 ? 'zh' : 'en', told)),
+      build: () => [...told].sort((a, b) => size(a.s) - size(b.s)).map(w => build(w, 2, ctx.lines?.(w)) || ctx.only && spell(w)), type: () => some(w => w.s.e ? type(w) : spell(w)), check: () => some(meaning),
+      write: () => some(w => { const c = [...w.w].find(c => ink.has(c)); return c && { type: 'write', k: w.k, c, ...(ctx.only ? { all: 1, stage: 'word' } : {}) }; }, five),
+      tones: () => ear ? some(tones).filter(s => s.type === 'tones') : [],
+      // the same words on two boards: what they look like, then what they sound like
+      match: () => { const b = chunks(mix(ws)).map(g => pairs(g, 5, true)).filter(Boolean); return b.length ? [...b, ...(ear ? b.map(p => ({ ...p, see: 0, ks: mix(p.ks), right: mix(p.ks) })) : [])] : some(meaning); },
+      speak: () => [...told].filter(w => w.s.t.length <= 18).sort((a, b) => size(a.s) - size(b.s)).slice(0, five).map(w => ({ type: 'speak', k: w.k, pass: 1 })), pic: () => some(w => picword(w, ws))
     };
     return (ctx.flow || []).flatMap(b => BLOCK[b]?.() || []).filter(Boolean);
   }

@@ -18,7 +18,7 @@ const faceOf = r => { const at = r.u.places && r.n.ic !== 'play' && r.n.q?.find(
 
 // a short screen is told once, when the app opens: a browser bar that comes and goes never moves the road
 const SHORT = innerHeight < 780; if (SHORT) document.documentElement.dataset.short = '';
-const STEP = 112, wideQ = matchMedia('(min-width:700px)');
+const STEP = 62, wideQ = matchMedia('(min-width:700px)');
 let section = 0, last = null, lastXp = null, G, TH = {}, seen = null;
 // The ring round a coin says how much of the stop is done: part way while a place is saved, full once finished,
 // gold once it was passed again on a later day. p0 is where a ring that is about to fill starts from.
@@ -41,28 +41,30 @@ wideQ.addEventListener('change', () => { if ($('.learn')) learn(); });
 
 /* ---------- the road ---------- */
 const heights = {};
-const curve = (a, b) => { const m = (a.y + b.y) / 2; return `M${a.x} ${a.y}C${a.x} ${m} ${b.x} ${m} ${b.x} ${b.y}`; };
+const curve = (a, b) => { const mid = Math.abs(a.x - G.W / 2) < 2, m = (a.y + b.y) / 2, h = (b.x - a.x) * .5; return mid ? `M${a.x} ${a.y}C${a.x + h} ${a.y + 12} ${b.x} ${m} ${b.x} ${b.y}` : `M${a.x} ${a.y}C${a.x} ${m} ${b.x - h} ${b.y - 12} ${b.x} ${b.y}`; };
 const lane = (cls, d, attr = '') => d ? `<g class="${cls}"><path class="w" d="${d}"${attr}/><path d="${d}"${attr}/></g>` : '';
 const count = u => nodeIds(u).filter(done).length;
 const headOf = u => { const { W } = G; return Math.min(W / 2, SHORT ? 128 : W) + 178 + 30 * (Math.ceil(u.en.length * 12.6 / W) - 1); };
-const tall = t => heights[HK(t)] ||= t.units.reduce((y, u) => y + headOf(u) + nodesOf(u).length * STEP, 20);
+const tall = t => heights[HK(t)] ||= t.units.reduce((y, u) => y + headOf(u) + nodesOf(u).length * STEP + 58, 20);
 function road(t, now, from, fx) {
   const { W, A } = G, C = W / 2, stops = [], heads = [], cu = now ? D.unit[now.split('.')[0]].i : 1e9; let y = 0;
   t.units.forEach((u, k) => {
     heads.push({ u, y }); y += headOf(u);
-    const sx = i => Math.sin(i * Math.PI / 2.5 + (k % 2 ? Math.PI : 0));
+    const sx = i => [0, 1, 0, -1][i % 4] * (k % 2 ? -1 : 1); y += 26;
     nodesOf(u).forEach((n, i) => { stops.push({ u, n, i, id: u.id + '.' + n.n, x: Math.round(C + sx(i) * A), y: y + STEP / 2 }); y += STEP; });
+    y += 32;
   });
   const pairs = stops.slice(1).map((s, i) => [stops[i], s]).filter(p => p[0].u === p[1].u), at = id => stops.find(s => s.id === id), here = at(now), was = from && at(from);
   const isNew = p => was && p[0] === was && p[1] === here, walked = p => done(p[0].id) && (done(p[1].id) || p[1].id === now);
-  const side = s => s.x > C ? -1 : 1, twigs = stops.filter(s => s.u.c && s.n.n === 'l3');
+  // the side stop for characters goes where the most room is, within reach of its own stop
+  const twigs = stops.filter(s => s.u.c && s.n.n === 'l3').map(s => { let best = null; for (let a = 0; a < 24; a++) { const x = s.x + 82 * Math.cos(a * Math.PI / 12), y = s.y + 82 * Math.sin(a * Math.PI / 12); if (x < 24 || x > W - 24) continue; const free = Math.min(...stops.filter(o => o !== s && Math.abs(o.i - s.i) < 5).map(o => Math.hypot(o.x - x, o.y - y))); if (!best || free > best.free) best = { free, tx: Math.round(x), ty: Math.round(y) }; } return { ...s, ...best }; });
   // fx: the stop whose ring is about to fill. It keeps its old look until the ring closes.
   const cls = id => { const d = state.done[id]; return fx?.id === id ? (fx.gold ? ' done strong' : '') + ' fresh' : d ? ' done' + (d.g ? ' strong' : '') : ''; }, rg = id => fx?.id === id ? ring(fx.gold ? 1 : fx.p0, true) : ring(share(id));
-  return `<svg class="road" viewBox="0 0 ${W} ${y + 20}" aria-hidden="true">${lane('rd-a', pairs.map(p => curve(...p)).join('') + twigs.map(s => `M${s.x} ${s.y}h${side(s) * 78}`).join(''))}${lane('rd-g', pairs.filter(p => walked(p) && !isNew(p)).map(p => curve(...p)).join(''))}${lane('rd-g rd-n', pairs.filter(isNew).map(p => curve(...p)).join(''), ' pathLength="1"')}</svg>
+  return `<svg class="road" viewBox="0 0 ${W} ${y + 20}" aria-hidden="true">${lane('rd-a', pairs.map(p => curve(...p)).join('') + twigs.map(s => `M${s.x} ${s.y}L${s.tx} ${s.ty}`).join(''))}${lane('rd-g', pairs.filter(p => walked(p) && !isNew(p)).map(p => curve(...p)).join(''))}${lane('rd-g rd-n', pairs.filter(isNew).map(p => curve(...p)).join(''), ' pathLength="1"')}</svg>
     ${heads.map(h => { const n = count(h.u), all = n === nodesOf(h.u).length; return `<div class="uh${h.u.i > cu ? ' far' : ''}" style="top:${h.y}px" data-u="${h.u.id}">${h.u.camp ? placeAt(h.u) : photo(h.u.pic, '', 'two')}<h2><small class="num${all ? ' gilt' : ''}">${all ? icon('medal') : ''}Chapter ${h.u.i + 1}${all ? ' · Complete' : ` · ${h.u.n} new words`}</small>${esc(h.u.en)}<span lang="zh-CN">${esc(h.u.zh)}</span></h2></div>`; }).join('')}
     ${here ? `<i class="ymark" style="top:${here.y}px;left:${here.x}px"></i>` : ''}
     ${stops.map(r => `<button class="stop${cls(r.id)}${r.id === now ? was ? ' soon' : ' here' : ''}" style="top:${r.y}px;left:${r.x}px" data-id="${r.id}" aria-label="${esc(nodeTitle(r.u, r.n))}${done(r.id) ? ', done' : r.id === now ? ', your next stop' : ''}"><i class="sw"></i><span class="sc">${faceOf(r) || icon(r.n.ic || r.n.type)}</span>${rg(r.id)}</button>`).join('')}
-    ${twigs.map(r => `<button class="stop twig${cls(r.u.id + '.c')}" style="top:${r.y}px;left:${r.x + side(r) * 78}px" data-id="${r.u.id}.c" aria-label="Chinese characters: ${esc(r.u.c)}${done(r.u.id + '.c') ? ', done' : ''}"><i class="sw"></i><span class="sc" lang="zh-CN">${glyph(r.u.c[0])}</span>${rg(r.u.id + '.c')}</button>`).join('')}
+    ${twigs.map(r => `<button class="stop twig${cls(r.u.id + '.c')}" style="top:${r.ty}px;left:${r.tx}px" data-id="${r.u.id}.c" aria-label="Chinese characters: ${esc(r.u.c)}${done(r.u.id + '.c') ? ', done' : ''}"><i class="sw"></i><span class="sc" lang="zh-CN">${glyph(r.u.c[0])}</span>${rg(r.u.id + '.c')}</button>`).join('')}
     <div class="bubble-host"></div>`;
 }
 // under a finished unit: its six medals (16 units, six chapters in each; in the code a unit is a theme, a chapter a unit)
@@ -81,7 +83,7 @@ function aside(t, now, u) {
 }
 const units = (t, u) => `<h3>Unit ${t.n} · ${esc(t.en)}</h3><ul class="nodes ulist">${t.units.map(v => { const c = count(v), all = c === nodesOf(v).length; return `<li${v === u ? ' class="next"' : ''}><button data-u="${v.id}">${medal(v, 's')}<span><b>${esc(v.en)}</b><small class="num">Chapter ${v.i + 1}${all ? ' · complete' : c ? ' · started' : ''}</small></span></button></li>`; }).join('')}</ul>`;
 export function learn() {
-  G = wideQ.matches ? { W: 440, A: 112 } : { W: Math.min(320, innerWidth - 40), A: innerWidth < 360 ? 64 : 78 };   // the narrowest phones have less room than the road is wide
+  { const W = wideQ.matches ? 440 : Math.min(330, innerWidth - 36); G = { W, A: Math.min(136, Math.round(W / 2 - 50)) }; }   // three across: left, middle, right, middle
   camp = inCamp() && !!D.camp; const R = roadNow(), now = nextOn(R.units), u = now && D.unit[now.split('.')[0]], st = streak(), pts = xp(); section ||= u ? u.th : R.outline.at(-1).n;
   // t: the unit on screen. mine: the unit of the next stop. Usually the same
   const t = R.outline.find(x => x.n === section), mine = u ? R.outline.find(x => x.n === u.th) : t;

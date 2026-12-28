@@ -40,9 +40,22 @@ test('a word’s tag follows what the learner says and what happens after', asyn
   globalThis.addEventListener ||= () => {}; globalThis.localStorage ||= { getItem: () => null, setItem() {}, removeItem() {} };
   const { state } = await import('../js/store.js'), { tagOf } = await import('../js/tag-chip.js'), day = 864e5, now = Date.now(), k = 'x', keep = [state.cards, state.log, state.tags];
   Object.assign(state, { cards: {}, log: [], tags: {} }); assert.equal(tagOf(k), -1);
-  state.cards = { x: { s: 3, t: now, due: now } }; assert.equal(tagOf(k), 0);
+  state.cards = { x: { s: 3, t: now, due: now + day } }; assert.equal(tagOf(k), 0); state.cards.x.due = now - 1; assert.equal(tagOf(k), 1, 'due: fading'); state.cards.x.due = now + day;
   state.log = [[k, now - 9 * day, 1, 1, 'listen']]; assert.equal(tagOf(k), 1, 'missed last time: fading');
   state.tags = { x: { v: 2, t: now - 8 * day } }; assert.equal(tagOf(k), 2);
   state.log.push([k, now - 5 * day, 3, 1, 'listen']); assert.equal(tagOf(k), 1); state.log.push([k, now - 2 * day, 3, 1, 'listen']); assert.equal(tagOf(k), 0);
   [state.cards, state.log, state.tags] = keep;
+});
+test('one activity from the Review Center is that activity and nothing else, for every word chosen', async () => {
+  const fs = await import('node:fs'), { stepsFor } = await import('../js/exercises.js'), { WAYS } = await import('../js/review-center.js').catch(() => ({}));
+  const FLOW = { listen: ['listen', 'tones'], read: ['read', 'fill'], write: ['write'], pair: ['match'], speak: ['speak'], type: ['type'], build: ['build'], mean: ['check'] }, KIND = { listen: ['listen', 'tones'], read: ['gist', 'cloze'], write: ['write'], pair: ['pairs', 'meaning'], speak: ['speak'], type: ['type', 'spell'], build: ['order', 'spell'], mean: ['meaning'] };
+  if (WAYS) assert.deepEqual(Object.fromEntries(WAYS.map(w => [w[0], w[3]])), FLOW);
+  const camp = JSON.parse(fs.readFileSync(new URL('../data/camp.json', import.meta.url))), ks = camp.chapters.flatMap(c => c.words || []), byKey = typeof camp.words === 'object' ? {} : {}, src = fs.readFileSync(new URL('../js/review-center.js', import.meta.url), 'utf8');
+  for (const [id, f] of Object.entries(FLOW)) assert.ok(src.includes(`['${id}'`) && src.includes(JSON.stringify(f).replace(/"/g, "'").replace(/,/g, ', ')), id);
+  const ws = ks.filter(w => w && w.w).slice(0, 8); ks.forEach(w => { if (w?.w) byKey[w.k] = w; }); if (ws.length < 6) return;
+  const none = { chats: [], says: [], notes: [], chars: [], talks: [], dialogues: [] }, ink = new Set(camp.chapters.flatMap(c => Object.keys(c.ink || {})));
+  for (const [id, flow] of Object.entries(FLOW)) {
+    const q = stepsFor('z', { ...none, id: 'z-a', lessons: [{ words: ws.map(w => w.k) }], pics: [[]] }, byKey, { flow, only: true, pool: ks.filter(w => w?.w && !ws.includes(w)), audio: true, strokes: ink, hard: new Set(), easy: new Set(), due: [], known: () => true });
+    assert.ok(q.length >= (id === 'pair' ? 2 : 4) && q.every(s => KIND[id].includes(s.type)), `${id}: ${q.map(s => s.type)}`);
+  }
 });

@@ -15,7 +15,7 @@ import { lastMonth, monthOf, monthOpen } from './replay-data.js';
 export { monthOpen };
 
 const DAY = 'yunhai.week', MO = 'yunhai.month', get = k => { try { return JSON.parse(localStorage.getItem(k)) || {}; } catch { return {}; } }, put = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* storage may be blocked */ } };
-const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`, has = k => D.byKey[k] && !D.byKey[k].own;
+const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`, has = k => D.byKey[k] && (!D.byKey[k].own || !!D.byKey[k].camp);   // (course words, HSK 1's among them)
 const lessonsFor = (ks, size) => planFor(ks, { cards: state.cards, log: state.log, looks: state.looks, size });
 
 /* ---------- today ---------- */

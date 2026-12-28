@@ -14,10 +14,11 @@ import { dictionaryPage } from './cloud-dict.js';
 import { analyzerPage } from './cloud-analyzer.js';
 import { explorerPage } from './cloud-explorer.js';
 import { checkPage } from './cloud-check.js';
+import { centerPage, centerHero } from './review-center.js';
 import { open as online } from './cloud-server.js';
 import { pronunciationPage } from './cloud-pron.js';
 
-const SUB = { dictionary: dictionaryPage, analyzer: analyzerPage, explorer: explorerPage, pronunciation: pronunciationPage, check: checkPage };   // the other tools
+const SUB = { dictionary: dictionaryPage, analyzer: analyzerPage, explorer: explorerPage, pronunciation: pronunciationPage, check: checkPage, review: centerPage };   // the other tools
 const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
 // swap what a box shows so that the new content rises into place
 function swap(el, html, cls = 'cin') { el.innerHTML = html; if (calm()) return; el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls); }
@@ -28,9 +29,9 @@ const put = (el, html) => { if (el && el.innerHTML !== html) swap(el, html, 'cno
 const TOOLS = [
   ['check', '改', 'Writing Check'],
   ['dictionary', '典', 'Dictionary'],
-  ['explorer', '辨', 'Word Explorer'],
   ['pronunciation', '音', 'Pronunciation'],
-  ['analyzer', '析', 'Sentence Analyzer']
+  ['analyzer', '析', 'Sentence Analyzer'],
+  ['explorer', '辨', 'Word Explorer']
 ];
 const SHOW = 'eat';   // the line the hub plays with
 function hub() {
@@ -42,6 +43,7 @@ function hub() {
       ${dialHTML(MODES, C.mode)}
       <a class="btn${dueCards().length ? '' : ' main'} wide cgo" href="#cloud.translate">Translate something</a>
     </section>
+    ${centerHero()}
     <div class="ctiles">${TOOLS.filter(t => SUB[t[0]] && (t[0] !== 'check' || online())).map(([r, g, name]) => `<a class="ctile glass" href="#${SUB[r] ? 'cloud.' + r : r === 'dictionary' ? 'words' : 'cloud.' + r}"><b class="cg" lang="zh-CN" aria-hidden="true">${g}</b><span><b>${name}</b></span></a>`).join('')}</div>${part.html}</div>`; part.bind();
   const zh = $('.cdzh'), en = $('.cden');
   const paint = (m, first) => { const e = examplesNow()?.find(x => x.id === SHOW); if (!e) return; en.textContent = e.en; const r = e.m[m]; first ? (zh.innerHTML = zline(r.t, r.p, { cls: 'l' })) : put(zh, zline(r.t, r.p, { cls: 'l' })); };
