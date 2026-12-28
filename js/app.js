@@ -4,13 +4,14 @@ import './press.js';
 import { stop } from './audio.js';
 import { icon } from './icons.js';
 import { glass } from './glass.js';
-import { openNode, leave, backOut, midway } from './player.js';
+import { openFirst, openNode, leave, backOut, midway } from './player.js';
 import { start, here, go } from './back.js';
 import { toolsPage } from './tools.js';
 import { deckBack } from './deck.js';
 import { reviewPage } from './review.js';
 import { planPage } from './plan-page.js';
 import { learn as summit, home } from './path.js';
+import { FIRST } from './first-lesson.js';
 import { coursesPage, skeleton, closeBegin } from './courses.js';
 import { current, made } from './paths.js';
 import { needed, inCamp, load as camp } from './camp.js';
@@ -48,6 +49,7 @@ function route({ back = false } = {}) {
   if (key && !$('.deck,.dend')) { scrolls[key] = scrollY; typed[key] = $$('input[type=search],input[type=text],textarea', main).map(x => x.value); }
   closeSheet(); hidePop(); settled();
   if (D.unit[uid] && (nodeOf(uid + '.' + rest) || rest === 'more' && D.unit[uid].camp)) { page = key = ''; leave(); openNode(uid + '.' + rest); return; }
+  if (uid === 'first' && FIRST[rest]) { page = key = ''; leave(); openFirst(rest); return; }
   if (uid === 'play' && rest) { page = key = ''; leave(); tab = 'discover'; main.innerHTML = ''; disc().then(m => { if (here() === h) m.playPage(rest); }).catch(() => go('discover')); return; }   // a lesson from Discover
   leave(); stop();
   page = PAGES[uid] ? uid : 'learn'; key = PAGES[uid] ? h : 'learn'; tab = TAB[page] || tab;

@@ -4,6 +4,7 @@ import { isPunct, NODES, CHARS, GRAM, nodesOf } from './exercises.js';
 import { icon } from './icons.js';
 import { sfx } from './sfx.js';
 import { tagChip } from './tag-chip.js';
+import { trailAt } from './natural.js';
 import { streaks } from './streak.js';
 import { fades } from './learn-memory.js';
 import { sheetDrag } from './sheet-drag.js';
@@ -36,8 +37,8 @@ export async function loadCourse() {
 // every step of the course, in order: "t1u1.l1"
 export const nodeIds = u => nodesOf(u).map(n => u.id + '.' + n.n);
 export const done = id => !!state.done[id];
-export const nodeOf = id => { const [uid, n] = id.split('.'), own = D.unit[uid]?.nodes; return own ? own.find(x => x.n === n) : n[0] === 'g' ? { ...GRAM, n } : [...NODES, CHARS].find(x => x.n === n); };
-export const after = id => { if (id.endsWith('.c')) return nextId(); const u = D.unit[id.split('.')[0]], ids = nodeIds(u), i = ids.indexOf(id); return ids[i + 1] || (u.camp ? D.camp.units[u.i + 1] ? D.camp.units[u.i + 1].id + '.z1' : null : D.units[u.i + 1] ? D.units[u.i + 1].id + '.l1' : null); };
+export const nodeOf = id => { const [uid, n] = id.split('.'), own = D.unit[uid]?.nodes, trail = trailAt(id); return trail || (own ? own.find(x => x.n === n) : n[0] === 'g' ? { ...GRAM, n } : [...NODES, CHARS].find(x => x.n === n)); };
+export const after = id => { if (id.endsWith('.c')) return nextId(); if (trailAt(id)) return id[0] === 'b' ? nextOn(D.camp.units) : nextId(); const u = D.unit[id.split('.')[0]], ids = nodeIds(u), i = ids.indexOf(id); return ids[i + 1] || (u.camp ? D.camp.units[u.i + 1] ? D.camp.units[u.i + 1].id + '.z1' : null : D.units[u.i + 1] ? D.units[u.i + 1].id + '.l1' : null); };
 // the next stop of a road: level 5, or Base Camp's own (js/camp.js)
 // a learner who already knows more begins at the chapter HSK Navigator found (state.opt.from); what lies before it comes last
 const fromHere = us => { const i = us.findIndex(u => u.id === state.opt.from); return i > 0 ? [...us.slice(i), ...us.slice(0, i)] : us; };

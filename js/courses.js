@@ -11,6 +11,7 @@ import { $, $$, D, main, esc, thumb, nodeIds, done, medal, streak, xp } from './
 import { toUnit } from './path.js';
 import { navCard } from './navigator.js';
 import * as CAMP from './camp.js';
+import { aheadHTML, wireAhead, goalLine, goalSheet } from './ahead.js';
 
 const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
 const pic = c => `<img src="${picture(c)}" alt="" draggable="false" decoding="async">`;
@@ -26,7 +27,7 @@ export function coursesPage(rest = '') {
 /* ---------- all six ---------- */
 function all() {
   main.innerHTML = `<div class="page copg">${top('Choose your course', { back: '#learn' })}${navCard()}
-    <div class="colist">${[...COURSES].sort((a, b) => active(b) - active(a)).map(c => `<a class="cocard" href="#courses.${c.id}">${pic(c)}${active(c) ? `<i class="coyou">${icon('check')}Your course</i>` : ''}<span><b>${esc(c.name)}</b><i>${esc(c.for)}</i><em class="num">${c.words} words<u></u>${esc(c.time)}</em></span></a>`).join('')}</div></div>`;
+    <div class="colist">${[...COURSES].sort((a, b) => active(b) - active(a)).map(c => `<a class="cocard" href="#courses.${c.id}">${pic(c)}${active(c) ? `<i class="coyou">${icon('check')}Your course</i>` : c.id === 'summit' && !COURSES.some(active) ? `<i class="coyou">${icon('star')}Recommended</i>` : ''}<span><b>${esc(c.name)}</b><i>${esc(c.for)}</i><em class="num">${c.words} words<u></u>${esc(c.time)}</em></span></a>`).join('')}</div></div>`;
 }
 
 /* ---------- one course ---------- */
@@ -36,10 +37,11 @@ function one(c) {
     <div class="cofacts"><div><b class="num">${c.words}</b><span>words</span></div><div><b>${esc(c.time)}</b><span>from start to finish</span></div></div>
     <p class="coway"><b>${esc(c.from)}</b>${icon('right')}<b>${esc(c.to)}</b></p>
     <p class="cohow">${esc(c.how)}</p>
-    <div class="cogo">${on ? '<a class="btn main wide" href="#learn">Continue</a>' : `<button class="btn main wide">Choose ${esc(c.name)}</button>`}${live ? '' : '<p class="cosoon">Lessons are being made</p>'}</div>
+    <div class="cogo">${on ? '<a class="btn main wide" href="#learn">Continue</a>' : `<button class="btn main wide">Choose ${esc(c.name)}</button>`}<a class="btn soft wide cofirst" href="#${c.id === 'summit' ? 'b1.z0' : 'first.' + c.id}">${icon('play')}Try the first lesson</a>${live ? '' : '<p class="cosoon">More lessons are being made</p>'}</div>${c.id === 'summit' ? `<button class="cogoal"><span><small>Your goal</small><b>${esc(goalLine() || 'Set one in ten seconds')}</b></span>${icon('right')}</button><section class="coahead"><h2>Where it can take you</h2>${aheadHTML(4)}</section>` : ''}
     <ol class="costages">${c.stages.map((s, i) => { const got = s.live && !s.camp && D.units.filter(u => nodeIds(u).every(done)).length; return `<li${s.live ? ' class="live"' : ''}><a href="#courses.${c.id}.${i + 1}"><i class="codot"></i><span><b>${esc(s.name)}</b><small>${s.level ? `${s.level} · ` : ''}${esc(s.can)}</small></span><em class="num">${s.live && got ? `${got} of ${D.units.length}` : `${s.extra ? 'up to ' : ''}${n1(s.words)} words${s.shape === 'steps' ? `<small>${chaptersOf(c, i)} chapters</small>` : ''}`}</em>${icon('right')}</a></li>`; }).join('')}</ol>
 </div>`;
   const go = $('.cogo button'); if (go) go.onclick = () => begin(c);
+  if (c.id === 'summit') { wireAhead($('.coahead')); $('.cogoal').onclick = () => goalSheet(() => { const b = $('.cogoal b'); if (b) b.textContent = goalLine(); }); }
 }
 
 /* ---------- the choice: held, not tapped ---------- */

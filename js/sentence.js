@@ -87,8 +87,8 @@ export const sentence = k => ({
   after(st, _, el, foot) {
     const x = k.run().u.wonders[st.n];
     el.innerHTML = `${k.ask(esc(x.now))}<div class="wnd snt"><button class="snr" lang="zh-CN" data-say="${esc(x.s)}"><span class="snp"><b>${chars(plain(x.s))}</b></span></button>${say(x.s, 'Hear it again', 'snd')}<p class="wse sne" aria-live="polite"></p></div><div class="opts">${st.opts.map(o => `<button>${esc(o)}</button>`).join('')}</div>`;
-    const box = $('.wnd', el), opts = $('.opts', el); foot.innerHTML = '<button class="btn main go" disabled>Finish</button>'; box.addEventListener('click', e => { if (e.target.closest('[data-say]')) sung(box, x); });
-    opts.onclick = e => { const b = e.target.closest('button'); if (!b || opts.classList.contains('told')) return; opts.classList.add('told'); for (const o of $$('button', opts)) o.classList.add(o.textContent === x.o[0] ? 'yes' : 'no'); const ok = b.textContent === x.o[0]; b.classList.add('yrs'); $('.ask', el).textContent = ok ? x.got : x.miss; if (ok) sfx('right'); $('.sne', box).textContent = x.e; box.classList.add('snu'); k.cont(foot, 'Finish'); tell(box, x); };
+    const box = $('.wnd', el), opts = $('.opts', el); foot.innerHTML = '<button class="btn main go" disabled>Continue</button>'; box.addEventListener('click', e => { if (e.target.closest('[data-say]')) sung(box, x); });
+    opts.onclick = e => { const b = e.target.closest('button'); if (!b || opts.classList.contains('told')) return; opts.classList.add('told'); for (const o of $$('button', opts)) o.classList.add(o.textContent === x.o[0] ? 'yes' : 'no'); const ok = b.textContent === x.o[0]; b.classList.add('yrs'); $('.ask', el).textContent = ok ? x.got : x.miss; if (ok) sfx('right'); $('.sne', box).textContent = x.e; box.classList.add('snu'); k.cont(foot); tell(box, x); };
     wait(350).then(() => { if (here(el) && !opts.classList.contains('told')) tell(box, x); });
   }
 });

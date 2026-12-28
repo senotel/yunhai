@@ -30,6 +30,12 @@ import { toneRow } from './tone-shape.js';
 import { toneKey } from './tools-level.js';
 import { rightOrder } from './orders.js';
 import { whyUsual } from './usual.js';
+import { noteFor, trailSteps, PAIRS } from './natural.js';
+import { naturalSteps } from './natural-steps.js';
+import { FIRST, firstSteps } from './first-lesson.js';
+import { aheadHTML, wireAhead, pledgeHTML, wirePledge } from './ahead.js';
+import { courseOf } from './paths.js';
+import { tookMinutes } from './minutes.js';
 import { alive, steps as campSteps, queue as campQueue } from './camp.js';
 
 let run = null, live = 0, quietUntil = 0, pct = 0;
@@ -46,7 +52,7 @@ const mixed = (q, unit, prev, before = []) => vary(q, { met: [...before, ...unit
 const PLAN = 6, forget = id => unstash(id);
 export const resumeId = lastLeft;
 const homeOf = it => it.auto || 'discover.item.' + it.id;
-const home = () => run?.made ? homeOf(run.made) : 'learn';   // where leaving a lesson leads
+const home = () => run?.made ? homeOf(run.made) : run?.course ? 'courses.' + run.course : 'learn';   // where leaving a lesson leads
 export { hasPlace };
 export const leave = () => { live++; stop(); closeDeck(); run = null; clear(); document.body.classList.remove('playing'); };
 const fail = () => { main.innerHTML = '<div class="play end"><h1>This lesson didn’t load</h1><p>Check your connection, then try again.</p><div class="acts"><button class="btn" onclick="location.reload()">Try again</button></div></div>'; };
@@ -88,7 +94,7 @@ function finishMade(r, score, taught) {
 
 export async function openNode(id) {
   const u = D.unit[id.split('.')[0]], more = id.endsWith('.more') && u.camp && round(u, D.camp.units, { done: state.done, cards: state.cards, names: ['林月', '林森'], shuffle }), node = more ? { n: 'more', t: 'Another round', type: 'camp', q: more } : nodeOf(id), mine = ++live; if (!node) { location.hash = 'learn'; return; }
-  document.body.classList.add('playing'); paintFade(); if (u.camp) undoBoth(); else await askReading(); if (mine !== live) return;   // (someone new to characters is not asked how to read them)
+  document.body.classList.add('playing'); paintFade(); if (node.type === 'trail') return openTrail(u, node, id); if (u.camp) undoBoth(); else await askReading(); if (mine !== live) return;   // (someone new to characters is not asked how to read them)
   if (u.camp) return openStop(u, node, id);
   if (node.type === 'cards') return unitDeck(u, id, res => finish({ id, u, node, deck: true, ...res }));
   main.innerHTML = '<p class="wait">Opening…</p>'; warm(u.id, 'w' + u.th);
@@ -108,9 +114,23 @@ export async function openNode(id) {
     sheet.addEventListener('close', () => { if (!chosen) begin({ ...carry(old), id }); }, { once: true });
   } catch (e) { console.error(e); if (mine === live) fail(); }
 }
+// A Side Trail (js/natural.js): the same few steps for everyone, nothing in it is a course word
+function openTrail(u, node, id) {
+  const sig = 'n' + node.two.join(), old = stashed(id, sig), q = old?.q || trailSteps(node, shuffle, quiet()), unit = { id: u.id, lessons: [{ words: [] }], pics: [], chats: [], says: [], notes: [], chars: [], talks: [], dialogues: [] }; warm('nat');
+  run = { id, i: 0, n: q.length, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0, ...old, q, unit, u, node, ink: {}, sig, at: 0 }; pct = 100 * run.i / run.n; shell(); draw();
+}
+// The first lesson of a course that is not Summit (js/first-lesson.js)
+export function openFirst(c) {
+  live++; document.body.classList.add('playing'); paintFade(); warm('nat'); const f = FIRST[c], unit = { id: 'first', lessons: [{ words: [] }], pics: [], chats: [], says: [], notes: [], chars: [], talks: [], dialogues: [] };
+  run = { id: 'first.' + c, course: c, i: 0, n: 0, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0, q: f.q(shuffle).filter(s => !quiet() || s.type !== 'gist1'), unit, u: { id: 'first', en: courseOf(c).name }, node: { n: 'first', t: 'First lesson', type: 'first' }, ink: {}, at: 0 }; run.n = run.q.length; pct = 0; shell(); draw();
+}
+function finishFirst(r) {
+  const c = courseOf(r.course), f = FIRST[r.course], got = r.q.filter(s => r.knows?.[s.w]).length; state.done['first.' + c.id] = { s: 100, t: Date.now() }; save(); run = null;
+  main.innerHTML = `<div class="play end fend"><div class="fscene"><img src="img/courses/${c.id}.webp" alt=""><div><h1>${esc(f.end || (got ? `${got} word${got === 1 ? '' : 's'} you never have to study` : 'You start right at the beginning'))}</h1><p>${esc(c.how)}</p></div></div></div><footer class="foot endf"><a class="btn main go" data-back href="#courses.${c.id}">Continue</a></footer>`; settled(); scrollTo(0, 0); sfx('done');
+}
 // A stop of Base Camp: its steps are written out in the course data, so nothing is chosen here but the order of the choices
 async function openStop(u, node, id) {
-  const sig = 'c' + node.q.map(s => s.type + (s.k || s.n || s.s || '')).join(), old = stashed(id, sig), q = old?.q || campQueue(node, shuffle); warm('camp');
+  const sig = 'c2' + node.q.map(s => s.type + (s.k || s.n || s.s || '')).join(), old = stashed(id, sig), q = old?.q || [...campQueue(node, shuffle), ...(u.id === 'b1' && node.n === 'z0' ? [{ type: 'ahead' }, { type: 'pledge' }] : [])]; warm('camp');
   const none = { chats: [], says: [], notes: [], chars: [], talks: [], dialogues: [] }, unit = { ...none, id: u.id, lessons: [{ words: u.words.map(w => w.k) }], pics: u.pics };
   u.words.forEach(w => { pyOf[w.w] ||= w.p; }); if (!old) q.splice(0, q.length, ...mixed(q, unit, null, D.camp.units.slice(0, D.camp.units.indexOf(u)).flatMap(x => x.words || []).map(w => w.k)));
   run = { id, i: 0, n: q.length, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0, ...old, q, unit, u, node, ink: u.ink, sig, at: 0 }; pct = 100 * run.i / run.n; shell(); draw();
@@ -119,9 +139,10 @@ async function openStop(u, node, id) {
 // data/above.json: the words above HSK 4 in the course's sentences that the course does not teach (tools/above.py)
 const HARD = new Set(), OLD = new Set(), EASY = { c: '' }; fetch('data/above.json').then(r => r.json()).then(a => { for (const t of a.hard) HARD.add(t); for (const t of a.old) OLD.add(t); EASY.c = a.easy || ''; }).catch(() => {});
 const brief = g => (g || '').split(/[;(]/)[0].trim() || g;
-const NEWHERE = new Set(['word', 'show', 'char']);
+const NEWHERE = new Set(['word', 'show', 'char', 'ways', 'meet1']);
+const dressKey = (pane, at, key) => $$(at + ' .tok', pane).forEach(t => { t.classList.add('nw'); if (key.includes($('b', t)?.textContent)) t.classList.add('aim'); });
 function dress(pane, st) {
-  const node = run.id.split('.')[1], kind = node[0], n = +node.slice(1);
+  const node = run.id.split('.')[1], kind = node[0], n = +node.slice(1); if (run.course) return st.type === 'meet1' ? dressKey(pane, '.nw2', st.key) : undefined; if (run.node?.type === 'trail') return st.type === 'ways' ? dressKey(pane, '.nw2', PAIRS[st.n].key) : undefined;
   const fresh = new Set(run.u.camp ? [...run.u.words.map(w => w.w), '林月', '林森'] : kind === 'l' || kind === 'p' ? run.unit.lessons[n - 1]?.words : kind === 's' || kind === 'z' ? run.unit.lessons.flatMap(l => l.words) : []);   // in the story, all the chapter's words
   const met = new Set(kind === 'z' ? [...run.unit.lessons[0].words, ...Object.keys(state.cards)] : run.q.slice(0, run.i + 1).filter(s => s.type === 'word').map(s => s.k));
   // the meaning printed is the one the word has in this sentence (core.js senseIn). A later course word used in an
@@ -143,6 +164,7 @@ function keep() { const { id, q, n, right, asked, missed, tally, sp, ms, sig } =
 
 /* ---------- the frame: it stays put while the steps slide past ---------- */
 function shell() {
+  run.t0 = awake(); run.i0 = run.i;
   if (run.u.camp) { const at = q => q.find(s => s.type === 'arrive')?.n, x = run.u.places[at(run.q) || run.u.stops.filter(s => state.done[`${run.u.id}.${s.n}`]).map(s => at(s.q)).filter(Boolean).pop()]; x ? inside(x.art, run.id, alive) : clear(); }
   else { const o = run.unit.open?.[+run.id.split('.l')[1] - 1], pic = o ? openPic(run.unit, o) : run.u.pic || run.unit.pics?.flat()[0]?.pic, n = OPEN[o && pic?.p]; if (SETS.has(run.id.match(/^t(\d+)/)?.[1])) maps(run.id.match(/^t(\d+)/)[1]); pic ? light(pic, run.id, n && { hd: `art/open/${pic.p}.webp`, id: 'o' + pic.p, n }) : clear(); }
   main.innerHTML = `<div class="play"><header class="ptop"><button class="ib quit" aria-label="Leave">${icon('x')}</button>
@@ -267,6 +289,8 @@ function builtMine(given, s, off) {
 const alsoRight = (x, s) => ({ mine: { also: 1, why: whyUsual(x, plain(s)), lab: 'Yours is right', html: `<p class="zh built" lang="zh-CN">${esc(bare(x))}</p>` } });
 // rest: the other options, each with its meaning, kept under one tap ("All answers")
 // aloud: the Chinese of the right answer. Every answer has one: it is said at once, and again from the button beside the verdict. Several lines are joined by a line break.
+// Natural Speech is on: under the answer, what people say in that moment. Once a lesson for each line
+const everyday = said => { const p = run.node?.type === 'trail' || run.course ? null : noteFor(said); if (!p || (run.told ||= []).includes(p.why)) return ''; run.told.push(p.why); return `<div class="natl"><small>${icon('dialogue')}In real life</small><div>${line(p.n, { mark: -1 })}<p class="en">${esc(p.n.e)}</p></div>${say(plain(p.n))}</div>`; };
 function judge(ok, foot, body, { retry = true, override = false, title, voice: aloud, mine, why, rest, ctx, own } = {}) {
   const st = run.q[run.i], pw = run.pick && !ok && st.k ? D.byWord[run.pick]?.k || D.words.find(x => x.g === run.pick)?.k : null, how = { sec: (awake() - run.aw) / 1000, flags: (run.hint ? FLAG.hint : 0) | (run.plays > 2 ? FLAG.replayed : 0) | (run.swap ? FLAG.changed : 0) | (run.shown ? FLAG.gaveUp : 0), pick: pw && pw !== st.k ? pw : undefined }; let back = null; run.pick = null; if (run.shown) { title ||= 'Here it is'; run.shown = false; }
   const seen = st.dn; st.dn = 1;
@@ -282,7 +306,7 @@ function judge(ok, foot, body, { retry = true, override = false, title, voice: a
   chime(ok ? 'yes' : 'no'); if (ok) bar(true);
   foot.className = 'foot result ' + (ok ? 'yes' : 'no'); settled();
   foot.innerHTML = `<button class="grab" aria-label="Hide the answer" aria-expanded="true"><i></i></button><div class="res" role="status"><div class="rh">${MARK(ok)}<strong>${title || (!ok ? pickOf(MISS) : [3, 5, 8, 12].includes(run.combo) ? `${run.combo} in a row` : praise(st))}</strong>${aloud ? say(aloud) : ''}</div>
-    <div class="full">${!ok && mine ? `<p class="lab yours">${icon('no')}${mine.lab}</p><div class="mineb">${mine.html}</div>${why && own ? `<p class="why">${esc(why)}</p>` : ''}` : ''}${ok && mine?.also ? `<p class="lab right1">${icon('yes')}${mine.lab}</p><div class="mineb">${mine.html}</div><p class="lab">${mine.why && /^Yours is/.test(mine.why) ? 'Also common' : 'Preferred answer'}</p>` : ''}${!ok && body && (!title || mine) ? `<p class="lab right1">${icon('yes')}Correct answer</p>` : ''}${Array.isArray(body) ? full(body) : body || ''}${ok && mine?.why ? `<p class="why">${esc(mine.why)}</p>` : ''}${!ok && why && !(own && mine) ? `<p class="why">${esc(why)}</p>` : ''}${ctx || ''}${G.by[st.gid] ? `<button class="lit gx" data-g="${st.gid}">${icon('tip')}Explain ${esc(G.by[st.gid].t)}</button>` : ''}${rest?.length ? `<button class="lit alla" aria-expanded="false">${icon('down')}All answers</button><div class="allb" hidden>${rest.map(h => `<div class="alli">${h}</div>`).join('')}</div>` : ''}</div></div>
+    <div class="full">${!ok && mine ? `<p class="lab yours">${icon('no')}${mine.lab}</p><div class="mineb">${mine.html}</div>${why && own ? `<p class="why">${esc(why)}</p>` : ''}` : ''}${ok && mine?.also ? `<p class="lab right1">${icon('yes')}${mine.lab}</p><div class="mineb">${mine.html}</div><p class="lab">${mine.why && /^Yours is/.test(mine.why) ? 'Also common' : 'Preferred answer'}</p>` : ''}${!ok && body && (!title || mine) ? `<p class="lab right1">${icon('yes')}Correct answer</p>` : ''}${Array.isArray(body) ? full(body) : body || ''}${ok && mine?.why ? `<p class="why">${esc(mine.why)}</p>` : ''}${!ok && why && !(own && mine) ? `<p class="why">${esc(why)}</p>` : ''}${ctx || ''}${everyday(aloud)}${G.by[st.gid] ? `<button class="lit gx" data-g="${st.gid}">${icon('tip')}Explain ${esc(G.by[st.gid].t)}</button>` : ''}${rest?.length ? `<button class="lit alla" aria-expanded="false">${icon('down')}All answers</button><div class="allb" hidden>${rest.map(h => `<div class="alli">${h}</div>`).join('')}</div>` : ''}</div></div>
     <div class="rf"><button class="dnmore" aria-label="Scroll down" tabindex="-1">${icon('down')}</button>${!ok && override ? '<button class="btn soft ovr">I was right</button>' : ''}<button class="btn ${ok ? 'good' : 'main'} go">Continue</button></div>`;
   $('.go', foot).onclick = next; $('.go', foot).focus({ preventScroll: true });
   const aa = $('.alla', foot), lits = $$('.full .lit:not(.alla)', foot).filter(l => !l.closest('.allb'));
@@ -938,7 +962,10 @@ const STEPS = {
     };
   }
 };
-Object.assign(STEPS, campSteps({ run: () => run, ask, kick, choices, judge, cont, voice, ears, full, next, board }));
+Object.assign(STEPS, {
+  ahead(st, _, el, foot) { el.innerHTML = `${ask('Where this can take you')}${aheadHTML()}`; cont(foot, 'Slide to HSK 5'); const b = $('.go', foot); b.disabled = true; wireAhead(el, lv => { if (lv >= 5 && b.disabled) { b.disabled = false; b.textContent = 'Continue'; } }); },
+  pledge(st, _, el, foot) { el.innerHTML = `${ask('What are you learning for?')}${pledgeHTML()}`; wirePledge(el, foot, () => { if (el.isConnected && !el.closest('.out')) next(); }); }
+}, naturalSteps({ ask, choices, judge, cont, voice, ears }), firstSteps({ run: () => run, ask, choices, judge, cont, voice, ears, next }), campSteps({ run: () => run, ask, kick, choices, judge, cont, voice, ears, full, next, board }));
 // Which expected characters were heard, in order (longest common subsequence)
 export function hits(a, b) {
   const T = Array.from({ length: a.length + 1 }, () => Array(b.length + 1).fill(0));
@@ -966,7 +993,8 @@ function complete(id, score) {
   return !had && nodeIds(u).every(done);
 }
 export function finish(r) {
-  stop(); forget(r.id); hidePop(); learned(r.q || []);
+  stop(); forget(r.id); hidePop(); if (r.course) return finishFirst(r);
+  if (!r.deck && !r.made && r.t0 != null) tookMinutes(r.u, (r.q || []).length - r.i0, awake() - r.t0); learned(r.q || []);
   const score = r.asked ? Math.round(100 * r.right / r.asked) : 100, id = r.id;
   // a late word (one that moved into a stop already finished) gets its card here too, though it was only shown and checked
   const taught = [...(r.node.type === 'lesson' ? r.unit.lessons[+r.node.n[1] - 1].words : []), ...(r.q || []).filter(s => (s.late || s.first || r.made) && s.type === 'word').map(s => s.k)];

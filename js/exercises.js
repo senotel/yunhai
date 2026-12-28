@@ -32,7 +32,7 @@ export const NODES = [
 // A side branch from the third unit on: how characters are built. The road doesn't wait for it.
 export const CHARS = { n: 'c', type: 'characters', t: 'Characters', job: 'See how the characters are built', ic: 'characters' };
 // steps that can't be done with the sound off
-export const EAR = new Set(['tone', 'tones', 'listen', 'hear']);
+export const EAR = new Set(['tone', 'tones', 'listen', 'hear', 'overhear', 'gist1', 'reply1']);
 // how hard a step is: 1 choose, 2 build, 3 type, write or say. Only 2 and 3 show the word was produced, not picked.
 // The Writing stop: how much handwriting. Change the numbers here and the stop follows (tests read them too).
 // chars: how many characters are learned by hand; stages: what is done with each, in order (trace over the outline after

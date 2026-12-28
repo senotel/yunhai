@@ -57,3 +57,15 @@ Three actions at most, two or three words each, each one thing that can be ticke
 Cloud, Review Center (`js/review-center.js`, `#cloud.review`): the words tagged Fading or Relearn, those due, and the likeliest to slip next. Words are
 chosen one by one or all at once. Then: a review lesson (the Memory lesson's plan), the flashcards, or one activity alone (listening, reading, writing,
 pairs, speaking, typing, sentences, meanings), ten words to a lesson. Words added from the dictionary borrow the dictionary's sentence.
+
+## The first lesson of each course
+
+`js/first-lesson.js`, `#first.<course>`, about two minutes, open before choosing. Each lets the learner do what the course is for, so none is built like another: Wayfinder orders dinner with two words; Horizon answers a neighbor (你吃了吗？); Trade Winds receives a business card with tact; Trade Winds Intensive goes into a meeting unprepared, learns the two missing words and goes in again; Summit Intensive finds out what can be skipped. Summit's is Base Camp's `z0`: the film, the first sentence, then `js/ahead.js`: a slider from HSK 1 to HSK 9 that shows what each level is asked for, and a goal of one's own (why and when), held to commit, never forced ("Not now"). What a level opens is worded as "asks for", never as a promise; the official site is linked. Look the facts up again each autumn.
+
+## Natural Speech
+
+`js/natural.js`, `js/natural-steps.js`: a switch (off by default) on Learn and in every Settings panel. On, it adds (1) one everyday line under an answer whose sentence or word has one, once a lesson; (2) Side Trails: one or two optional lessons of about two minutes that leave the road after the stop whose words they use. They never count toward finishing a chapter. The exam's line always comes first and is never called wrong; the reason says who says the other, and when. To add one: a pair in `PAIRS`, a trail in `TRAILS`, a recording in the pack `nat`, then the tests. The pairs have not yet been read by a native speaker.
+
+## Parts and minutes
+
+`js/minutes.js`: the chapter being learned shows its named parts and how long is left of the current one; every stop shows its minutes. The number is the stop's steps times this learner's own seconds per step, learned from the stops they finish.

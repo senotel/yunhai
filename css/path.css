@@ -110,3 +110,10 @@ a.tohere{position:fixed;left:50%;margin-left:-120px;width:240px;bottom:calc(max(
 a.tohere:has(~.dayslip){margin-left:-38px;width:198px;padding:0}.tohere.off~.dayslip,.learn:has(.bub1:not(.bye)) .dayslip{opacity:0;pointer-events:none;visibility:hidden}
 @media(max-width:339px){.btn.dayslip{margin-left:-148px;width:104px}a.tohere:has(~.dayslip){margin-left:-34px;width:182px;font-size:16px}}
 @media(min-width:900px){.btn.dayslip{display:none}}
+/* Natural Speech: the switch under the unit's name, and its side stops */
+.natsw{display:inline-flex;align-items:center;gap:10px;min-height:44px;margin-top:16px;padding:0 10px 0 16px;border-radius:var(--r-full);background:var(--card);box-shadow:var(--sh-1);font-size:var(--t-base);font-weight:500;color:var(--ink)}.natsw .ic{width:19px;height:19px}.natsw .switch{scale:.82}
+.trail{--face:light-dark(#fff,color-mix(in oklab,var(--ink) 26%,var(--paper)))}.trail .sc .ic{width:22px;height:22px}
+.uparts{margin:14px auto 0;width:min(220px,70%)}.uparts span{display:flex;gap:5px}.uparts i{position:relative;height:5px;border-radius:3px;background:var(--fill2);overflow:hidden}.uparts i::before{content:"";position:absolute;inset:0;background:var(--ink);transform:scaleX(var(--v));transform-origin:0 50%}.uparts .cur{box-shadow:0 0 0 1px var(--line)}
+.partn{margin-top:8px;font-size:var(--t-sm);color:var(--muted)}.partn b{font-weight:500;color:var(--ink)}.bub1 small em{margin-left:auto;font-style:normal}
+@media(min-width:1200px) and (max-width:1340px){.brand{font-size:0}}
+.natsw.dn{box-shadow:var(--ring);background:color-mix(in srgb,var(--solid) 88%,var(--ink))}

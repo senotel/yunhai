@@ -30,6 +30,7 @@ export const displayPanel = () => `<div class="panel" data-panel>
   <h3>Reading</h3>${readRow()}
   <h3>Text size</h3>${seg('Text size', 'size', [['s', '<span class="a1">A</span>'], ['m', '<span class="a2">A</span>'], ['l', '<span class="a3">A</span>']], state.opt.size || 'm')}
   <h3>Voice speed</h3>${speedHTML()}
+  <ul class="nodes fxrow"><li><button data-nat role="switch" aria-checked="${state.opt.nat === true}"><span><b>Natural Speech</b></span><i class="switch"></i></button></li></ul>
   <ul class="nodes fxrow"${SILENT ? ' hidden' : ''}><li><button data-fx role="switch" aria-checked="${state.opt.sound !== 'off'}"><span><b>Sound effects</b></span><i class="switch"></i></button></li></ul></div>`;
 export const openDisplay = () => openSheet(`<h1 class="mid">Settings</h1>${displayPanel()}`);
 document.addEventListener('click', e => {
@@ -38,6 +39,7 @@ document.addEventListener('click', e => {
   const u = b.closest('.rdl'); if (u && !u.classList.contains('open')) return unfold(u, true);
   if (b.dataset.show) { setOption('show', b.dataset.show); setOption('rd', 1); $$('[data-show]', p).forEach(x => x.setAttribute('aria-pressed', x === b)); paintDisplay(); setTimeout(unfold, 260, u, false); }
   if (b.dataset.v && b.closest('[data-o=size]')) { setOption('size', b.dataset.v); paintDisplay(); }
+  if ('nat' in b.dataset) { const on = state.opt.nat !== true; setOption('nat', on); b.setAttribute('aria-checked', on); }
   if ('fx' in b.dataset) { const on = state.opt.sound === 'off'; if (!on) sfx('tap'); setOption('sound', on ? 'on' : 'off'); b.setAttribute('aria-checked', on); }
 });
 document.addEventListener('speed', e => { if (e.target.closest('[data-panel]')) speak('慢慢来，不着急。'); });
