@@ -7,7 +7,6 @@ import { recall } from './srs.js';
 import { openPic, stepsFor, teachFirst, again, isPunct, shuffle, EAR, TIER, WRITING, strangers, sents, taughtBefore } from './exercises.js';
 import { G, loadGrammar, stopSteps, back as backPoints, mixIn, learned } from './grammar.js';
 import { go, goBack } from './back.js';
-import { held } from './week.js';
 import { built, FLAG } from './forget.js';
 import { awake } from './awake.js';
 import { round } from './further.js';
@@ -66,7 +65,7 @@ export async function openMade(item, n) {
     const homes = new Set(ws.map(w => w.u)), pics = themes.flatMap(t => t.units).filter(x => homes.has(x.id)).flatMap(x => x.pics.flat()).filter(p => ws.some(w => p.w === w.w));
     const none = { chats: [], says: [], notes: [], chars: [], talks: [], dialogues: [] }, unit = { ...none, id: u.id, lessons: [{ words: ws.map(w => w.k) }], pics: [pics] }, ink = Object.assign({}, ...inks);
     const near = D.words.filter(w => !w.own && homes.has(w.u) && !ws.includes(w)), pool = [...near, ...shuffle(D.words.filter(w => !w.own && !homes.has(w.u))).slice(0, 60)];
-    const kept = stashed(id, sig), old = kept && carry(kept), q = old?.q || ready(stepsFor('z', unit, item.film ? { ...D.byKey } : D.byKey, { flow: item.flow, pool, audio: !quiet(), strokes: new Set(Object.keys(ink)), hard: HARD, easy: EASY.c, due: [], known, held }));
+    const kept = stashed(id, sig), old = kept && carry(kept), q = old?.q || ready(stepsFor('z', unit, item.film ? { ...D.byKey } : D.byKey, { flow: item.flow, pool, audio: !quiet(), strokes: new Set(Object.keys(ink)), hard: HARD, easy: EASY.c, due: [], known, care: les.care }));
     if (!old) q.splice(0, q.length, ...mixed(q, unit)); run = { id, i: 0, n: q.length, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0, ...old, q, unit, u, node: { n: 'z', t: item.lessons.length > 1 ? `Lesson ${n + 1}` : item.name, type: 'made' }, ink, sig, made: item, said, at: 0, no: n };   // a lesson left half way carries on where it was
     pct = 100 * run.i / run.n; shell(); draw();
   } catch (e) { console.error(e); if (mine === live) fail(); }

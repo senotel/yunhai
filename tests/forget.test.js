@@ -1,6 +1,6 @@
 // Which words are slipping (js/forget.js): the worked cases of docs/forgetting.md, and what the week and the month choose.
 import test from 'node:test'; import assert from 'node:assert/strict';
-import { facts, risk, learnerShift, dayOf, holds, laboured, paceOf, SLIP } from '../js/forget.js'; import { interests, sizeFor } from '../js/interest.js';
+import { facts, risk, learnerShift, dayOf, holds, laboured, paceOf, planFor, SLIP } from '../js/forget.js'; import { interests, sizeFor } from '../js/interest.js';
 const DAY = 864e5, now = 1.77e12, ago = d => now - d * DAY, R = (d, g, form, sec = 4, fl = 0, pick) => ['w', ago(d), g, 1, form, sec, 10, fl, pick];
 const near = (x, y, m) => assert.ok(Math.abs(x - y) < .001, `${m}: ${x.toFixed(3)} against ${y}`), at = (card, rows, pace, sh) => risk(card, now, rows ? facts(rows, pace) : null, sh);
 test('the worked cases', () => {
@@ -38,4 +38,10 @@ test('slow is measured against the learner, by kind of question, and written wor
   const l = Array.from({ length: 30 }, (_, i) => ['姥姥', i, 3, 1, 'type', 5 + i % 3]), p = paceOf(l);
   assert.ok(Math.abs(Math.exp(p.type.m) - 3) < .1, 'seconds for one character'); assert.ok(!laboured(p, '姥姥', 'type', 9)); assert.ok(laboured(p, '姥姥', 'type', 24)); assert.ok(!laboured(p, '亲戚朋友', 'type', 14));
   assert.ok(!laboured(p, '姥姥', 'card', 12), 'nothing known yet'); assert.ok(laboured(p, '姥姥', 'card', 40));
+});
+test('the Memory lesson holds every word that is due, the likeliest to be lost first, and knows how each was missed', () => {
+  const ks = Object.keys(cards), l = planFor(ks, { cards, log, now, size: 100 }); assert.equal(l.length, 1); assert.deepEqual([...l[0].words].sort(), [...ks].sort());
+  assert.ok(l[0].words.slice(0, 20).every(k => +k.slice(1) < 20)); assert.equal(Object.keys(l[0].care).length, 8); assert.ok(Object.entries(l[0].care).every(([k, c]) => +k.slice(1) < 20 && c.form === 'type'));
+  const p = planFor(ks, { cards, log, now }); assert.equal(p.length, 2); assert.equal(p.flatMap(x => x.words).length, 40); assert.ok(p.every(x => x.words.length <= 24 && Object.keys(x.care).length === 8));
+  assert.equal(planFor(['a'], { cards: { a: { s: 1, t: ago(2), n: 1 } }, log: [['a', ago(2), 1, 0, 'listen', 3, 10, 0, 'b']], now })[0].care.a.pick, 'b');
 });

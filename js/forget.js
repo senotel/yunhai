@@ -55,3 +55,17 @@ export function dayOf({ cards, log, now = Date.now(), has, looks, most = 8, leas
   const ks = [...bad.slice(0, most), ...[...next, ...late].slice(0, want)].map(x => x.k);
   return { ks, slipped: bad.slice(0, most).map(x => x.k) };
 }
+
+/* ---------- a lesson made for the words that are due ---------- */
+// The very words given, the likeliest to be lost first, in lessons of at most `size`. care says what a word needs: the shakiest ones of each
+// lesson (at most `most`) are taught again and practiced in the way they were last missed (form), beside the word they were mixed up with
+// (pick). A word whose last answers held is asked for once, from memory.
+export function planFor(ks, { cards, log, looks = {}, now = Date.now(), size = 24, most = 8 }) {
+  const set = new Set(ks), by = rowsBy(log), all = slipping(Object.fromEntries(ks.map(k => [k, cards[k] || { s: .01, t: 0 }])), log, now, k => set.has(k), looks), n = Math.max(1, Math.ceil(all.length / size)), out = Array.from({ length: n }, () => []);
+  all.forEach((x, i) => out[i % n].push(x));   // dealt out in turn, so that every lesson has its share of the hard ones
+  return out.map(xs => {
+    const care = {}; let c = 0;
+    for (const { k } of xs) { const rows = by[k] || []; if (c >= most || holds(cards[k] || { s: .01, t: 0 }, rows, now)) continue; c++; const m = rows.findLast(r => r[2] === 1 && !shown(r)), p = rows.findLast(r => r[8]); care[k] = { form: m?.[4] || '', ...(p && p[8] !== k ? { pick: p[8] } : {}) }; }
+    return { words: xs.map(x => x.k), care };
+  });
+}

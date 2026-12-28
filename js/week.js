@@ -7,7 +7,7 @@ import { icon } from './icons.js';
 import { top } from './ui.js';
 import { dayNum, numKey } from './streak.js';
 import { startDeck } from './deck.js';
-import { dayOf, holds } from './forget.js';
+import { dayOf, planFor } from './forget.js';
 import { interests, sizeFor } from './interest.js';
 import { store, wordsOf, shelf, cover, lessonDone, find, likes, mine, split, searches } from './made.js';
 import { dates, daysTo } from './calendar.js';
@@ -16,14 +16,14 @@ export { monthOpen };
 
 const DAY = 'yunhai.week', MO = 'yunhai.month', get = k => { try { return JSON.parse(localStorage.getItem(k)) || {}; } catch { return {}; } }, put = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* storage may be blocked */ } };
 const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`, has = k => D.byKey[k] && !D.byKey[k].own;
-export const held = k => holds(state.cards[k] || { s: .01, t: 0 }, state.log.filter(r => r[0] === k));
+const lessonsFor = (ks, size) => planFor(ks, { cards: state.cards, log: state.log, looks: state.looks, size });
 
 /* ---------- today ---------- */
 const idOf = d => 'w' + d.day.replaceAll('-', '');
 export function slips() {
   const day = today(), old = get(DAY); if (old.day === day && old.ks?.length) return old;
   const d = { day, ...dayOf({ cards: state.cards, log: state.log, looks: state.looks, has }) }; if (!d.ks.length) return null;
-  put(DAY, d); store({ id: idOf(d), auto: 'week', kind: 'lesson', name: 'Don’t lose these', flow: ['again'], lessons: [{ words: d.ks }] });
+  put(DAY, d); store({ id: idOf(d), auto: 'week', kind: 'lesson', name: 'Don’t lose these', flow: ['keep'], lessons: lessonsFor(d.ks) });
   return d;
 }
 const lessonOk = d => !!state.done[`z-${idOf(d)}.z1`], safe = d => !!d.cards && lessonOk(d), zh = d => d.ks.map(k => D.byKey[k]?.w).filter(Boolean);
@@ -34,17 +34,18 @@ export function weekCard(main1 = '') {
 }
 // Beside the lesson button on Learn: the words due now, the very number on the Cloud tab. Reviewed words are gone from it at once,
 // and with none left the button is gone too. How to review them is the learner's choice.
-const owed = () => dueCards().filter(has), MOST = 10;
+// The Memory lesson holds the very same words as the cards: the ones most likely to be lost get the most of it (planFor in js/forget.js).
+const owed = () => dueCards().filter(has);
 export function dueBtn() { const n = D.words.length ? owed().length : 0; return n ? `<button class="btn dayslip" aria-label="Review ${plural(n, 'word')}">Review <span class="num">${n}</span></button>` : ''; }
 export function reviewWays() {
-  const ks = owed(), few = ks.slice(0, MOST); if (!ks.length) return;
+  const ks = owed(); if (!ks.length) return;
   const s = openSheet(`<h1 class="mid">Review</h1><ul class="nodes rways"><li><button data-w="cards"><i class="sq">${icon('cards')}</i><span><b>Flashcards</b><small class="num">${plural(ks.length, 'word')}</small></span>${icon('right')}</button></li>
-    <li><button data-w="lesson"><i class="sq">${icon('learn')}</i><span><b>Memory lesson</b><small class="num">${plural(few.length, 'word')}</small></span>${icon('right')}</button></li></ul>`);
+    <li><button data-w="lesson"><i class="sq">${icon('learn')}</i><span><b>Memory lesson</b><small class="num">${plural(ks.length, 'word')}</small></span>${icon('right')}</button></li></ul>`);
   $('.rways', s).onclick = e => {
     const w = e.target.closest('[data-w]')?.dataset.w; if (!w) return; closeSheet();
     if (w === 'cards') return startDeck(ks);
-    const id = 'due' + [...few.join() + today()].reduce((h, c) => (h * 31 + c.codePointAt(0)) >>> 0, 7).toString(36);   // the same words on the same day are the same lesson, so one left half way goes on
-    store({ id, auto: 'learn', kind: 'lesson', name: 'Memory lesson', flow: ['again'], lessons: [{ words: few }] }); location.hash = `play.${id}.0`;
+    const id = 'due' + [...[...ks].sort().join() + today()].reduce((h, c) => (h * 31 + c.codePointAt(0)) >>> 0, 7).toString(36);   // the same words on the same day are the same lesson, so one left half way goes on
+    store({ id, auto: 'learn', kind: 'lesson', name: 'Memory lesson', flow: ['keep'], lessons: lessonsFor(ks) }); location.hash = `play.${id}.0`;
   };
 }
 const row = w => `<li><span class="wz">${token(w.w, w.p)}</span><span>${esc(w.g.replace(/\s*\([^)]*\)/g, '') || w.g)}</span>${say(read1(w.w, w.p))}</li>`;

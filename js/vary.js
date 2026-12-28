@@ -22,7 +22,7 @@ export function vary(q, { met = [], byKey = {}, pool = [], audio = true, rnd = M
   };
   while (rest.length) {
     if (!last || kind(rest[0]) !== kind(last)) { put(rest.shift()); continue; }
-    let i = FIXED.has(rest[0].type) ? -1 : rest.findIndex(s => kind(s) !== kind(last)); if (i > 6 || i > 0 && FIXED.has(rest[i].type)) i = -1;
+    let i = FIXED.has(rest[0].type) ? -1 : rest.findIndex((s, i) => i && kind(s) !== kind(last) && (s.k == null || s.k !== last.k && s.k !== rest[0].k)); if (i > 6 || i > 0 && FIXED.has(rest[i].type)) i = -1;
     if (i > 0) { put(rest.splice(i, 1)[0]); continue; }
     const f = between(last, rest[0]); if (f) put(f); put(rest.shift());
   }

@@ -36,9 +36,13 @@ test('every kind of teaching gives steps that can be answered, for small and lar
   }
 });
 
-test('the lesson of slipping words teaches a lost word before it asks, ends every word from memory, and never asks the same word twice running', () => {
-  const units = Array.from({ length: 200 }, (_, i) => { const ks = words.slice(i * 8, i * 8 + 8).map(w => w.k); return { words: ks, pool: words.slice(0, 1600).filter(w => !ks.includes(w.k)).slice(0, 80), unit: { id: 'z-' + i, lessons: [{ words: ks }], pics: [[]], chats: [], says: [], notes: [], chars: [], talks: [], dialogues: [] } }; });
-  for (const u of units) { const ws = u.words, bad = new Set(ws.filter((_, i) => i % 2)), q = stepsFor('z', u.unit, byKey, { flow: ['again'], pool: u.pool, strokes: new Set(), due: [], known: () => false, held: k => !bad.has(k) });
-    for (const k of ws) { const mine = q.filter(s => s.k === k); assert.ok(mine.some(s => s.type === 'spell' || s.type === 'type'), k); assert.equal(mine[0].type === 'word', bad.has(k), k); }
-    for (let i = 1; i < q.length; i++) assert.ok(q[i].k !== q[i - 1].k || q[i - 1].type === 'word', `${u.unit.id} ${i} ${q[i].k}`); }
+test('the Memory lesson: its own words only, a lost word taught before it is asked, every word made from memory, never one word twice running', () => {
+  const units = Array.from({ length: 200 }, (_, i) => { const n = [1, 3, 8, 24][i % 4], ks = words.slice(i * 8, i * 8 + n).map(w => w.k); return { words: ks, pool: words.slice(0, 1600).filter(w => !ks.includes(w.k)).slice(0, 80), unit: { id: 'z-' + i, lessons: [{ words: ks }], pics: [[]], chats: [], says: [], notes: [], chars: [], talks: [], dialogues: [] } }; });
+  const forms = ['tones', 'listen', 'cloze', 'meaning', 'write', 'card', '']; let slow = 0;
+  for (const u of units) { const ws = u.words, care = Object.fromEntries(ws.filter((_, i) => i % 3 === 0).map((k, i) => [k, { form: forms[i % 7], pick: ws[(i + 1) % ws.length] }])), q = stepsFor('z', u.unit, byKey, { flow: ['keep'], care, pool: u.pool, strokes: new Set(), due: [], known: () => false });
+    assert.ok(q.every(s => ws.includes(s.k)), 'only the words that are due');
+    for (const k of ws) { const mine = q.filter(s => s.k === k); assert.ok(mine.some(s => s.type === 'spell' || s.type === 'type'), k); assert.equal(mine[0].type === 'word', !!care[k], k); if (care[k]) assert.ok(mine.length >= 4, k); }
+    for (const s of q) if (s.opts) assert.equal(new Set(s.opts).size, s.opts.length);
+    if (ws.length > 7) for (let i = 1; i < q.length; i++) if (q[i].k === q[i - 1].k && q[i - 1].type !== 'word') slow++; }
+  assert.equal(slow, 0, 'one word twice running');
 });

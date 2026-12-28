@@ -538,17 +538,30 @@ function plan(node, unit, byKey, ctx) {
     const told = ws.filter(w => w.s.e), some2 = f => mix(told).map(f).filter(Boolean);
     const BLOCK = {
       words: () => ws.flatMap((w, i) => { unseen = ws.slice(i + 1); const r = [{ type: 'word', k: w.k }, meaning(w), !ctx.flow.includes('fill') && ws[i - 1]?.s.e && cloze(ws[i - 1])]; unseen = []; return r; }),
-      // words that are slipping: the ones missed are shown again, a word apart, then met in a sentence, then written from memory; one that
-      // held is only asked for once. ctx.held: key => the word was right the last time
-      again: () => {
-        const ok = mix(ws.filter(w => ctx.held?.(w.k))), bad = mix(ws.filter(w => !ok.includes(w))), out = [], sent = w => second(w) || w.s, ends = [], mid = [];
-        bad.forEach((w, i) => { unseen = bad.slice(i + 1); out.push({ type: 'word', k: w.k, back: 1 }); const p = i ? bad[i - 1] : bad.length === 1 ? w : null; if (p) out.push(meaning(p)); unseen = []; }); if (bad.length > 1) out.push(meaning(bad.at(-1)));
-        bad.forEach((w, i) => { mid.push(i % 2 && ear ? listen(w) : cloze(w, sent(w)) || meaning(w));  });
-        ok.forEach((w, i) => mid.push(i % 2 && ear ? listen(w) : cloze(w, sent(w)) || meaning(w)));
-        [...ok, ...bad].forEach(w => ends.push(ctx.recall(w)));
-        const all = [...out, ...mix(mid), ...mix(ends)].filter(Boolean), clash = (i, k) => all[i]?.k === k;   // never the same word twice running
-        for (let i = out.length; i < all.length; i++) if (clash(i - 1, all[i].k)) { const j = all.findIndex((s, j) => j > i && !clash(i - 1, s.k)); if (j > 0) [all[i], all[j]] = [all[j], all[i]]; }
-        const last = [...ws].sort((a, b) => size(a.s) - size(b.s)).map(w => build(w, 2)).find(s => s && s.k !== all.at(-1)?.k); return last ? [...all, last] : all;
+      // Words that are slipping, and nothing else. ctx.care: key => what the word needs (planFor in js/forget.js). In groups of four: each is
+      // shown again and asked a word later, practiced the way it was last missed, met in a sentence, and written from memory once the next
+      // group has begun, so that it has to come back over a gap. Words that held are asked for once, spread between them.
+      keep: () => {
+        const care = ctx.care || Object.fromEntries(ws.map(w => [w.k, {}])), hot = ws.filter(w => care[w.k]), easy = ws.filter(w => !care[w.k]), sent = w => second(w) || w.s, seen = new Set();
+        // beside the word it was mixed up with, when that is no second right answer
+        const against = (s, w) => { const v = byKey[care[w.k]?.pick], f = s?.type === 'meaning' ? 'g' : s?.type === 'listen' ? 'w' : ''; if (!v || !f || v.w === w.w || alike(v.g, w.g) || flat(v.p) === flat(w.p) || s.opts.includes(v[f])) return s; const i = s.opts.findIndex(o => o !== w[f]); return { ...s, opts: s.opts.map((o, j) => j === i ? v[f] : o) }; };
+        const weak = (w, i) => { const f = care[w.k].form; return f === 'tones' ? tones(w) : f === 'write' ? write(w, [...w.w].find(c => ink.has(c))) || listen(w) : /^(cloze|order|gist|gq)$/.test(f) ? build(w, 1, sent(w)) || cloze(w) : /^(listen|hear|sound)$/.test(f) || i % 2 ? against(listen(w), w) : f === 'pic' || f === 'picword' ? picword(w, ws) || listen(w) : listen(w); };
+        const out = []; let late = [];
+        for (let g = 0; g < hot.length; g += 4) {
+          const grp = mix(hot.slice(g, g + 4)), a = [], b = [], c = [];
+          grp.forEach((w, i) => { unseen = hot.filter(x => x !== w && !seen.has(x)); seen.add(w); a.push({ type: 'word', k: w.k, back: 1 }); const p = grp[i - 1] || (grp.length === 1 ? w : null); if (p) a.push(against(meaning(p), p)); });
+          unseen = []; if (grp.length > 1) a.push(against(meaning(grp.at(-1)), grp.at(-1)));
+          grp.forEach((w, i) => { b.push(weak(w, i)); c.push(w.s.e ? cloze(w, sent(w)) : null); });
+          out.push(...a, ...late, ...b, ...c); late = grp.map(w => ctx.recall(w));
+        }
+        out.push(...late);
+        const all = weave(out.filter(Boolean), easy.map((w, i) => i % 3 === 1 && w.s.e ? type(w, sent(w)) : ctx.recall(w)));
+        // never the same word twice running: the second one goes to the nearest place, after its own card, that is beside neither
+        for (let i = 1; i < all.length; i++) if (all[i].k === all[i - 1].k && all[i - 1].type !== 'word') {
+          const [s] = all.splice(i, 1), from = all.findIndex(x => x.type === 'word' && x.k === s.k) + 2, to = Array.from({ length: all.length - from + 1 }, (_, j) => j + from).filter(j => all[j - 1]?.k !== s.k && all[j]?.k !== s.k && !(all[j - 1]?.type === 'word' && all[j]?.k === all[j - 1].k)).sort((x, y) => Math.abs(x - i) - Math.abs(y - i))[0];
+          all.splice(to ?? i, 0, s);
+        }
+        const last = hot.length ? hot : ws, end = [...last].sort((a, b) => size(a.s) - size(b.s)).map(w => build(w, 2)).find(s => s && s.k !== all.at(-1)?.k); return end ? [...all, end] : all;
       },
       pairs: () => { const r = chunks(mix(ws)).map(g => sets(pairs(g, 5, true), ...(ear ? ['sm'] : []))).filter(Boolean); return r.length ? r : some(meaning); },   // (words too alike to be told apart are asked one by one)
       listen: () => some(listen), fill: () => some2(w => cloze(w)), read: () => some2((w, i) => gist(w, i % 2 ? 'zh' : 'en', told)),
