@@ -2,6 +2,7 @@
 //   Flashcards on top (js/review.js to choose, js/deck.js to review), then Listening  Speaking  Reading  Characters  Tones  Match  Patterns  Going to China
 // Their front page is the lower half of Cloud (toolsPart). Routes: #tools.listen, .speak, .read, .read.<chapter>, .write, .write.<character>, .tones, .match, .grammar, .china, .china.<section>
 // The level and topic live in js/tools-kit.js (localStorage key pomron.tools); the sentences are graded by tools/tools_index.py.
+import { course as road } from './camp.js';
 import { bdg } from './tab-badge.js';
 import { neediest } from './deck.js';
 import { $, D, main, esc, dueCards } from './core.js';
@@ -25,7 +26,7 @@ const TOOLS = [
 const PAGES = { listen: listenPage, speak: speakPage, read: readPage, write: writePage, tones: tonesPage, match: matchPage, grammar: grammarPage, china: chinaPage };
 // Flashcards lead Cloud (js/cloud.js hub): the card that needs you most lies on top. What to review is chosen on the next page (js/review.js).
 export function cardsHero() {
-  const due = dueCards(), topw = D.byKey[neediest(1)[0]] || D.words[0], n = Math.min([...topw.w].length, 5);
+  const due = dueCards(), topw = D.byKey[neediest(1)[0]] || road().words[0], n = Math.min([...topw.w].length, 5);
   return `<a class="tcards glass" href="#cards"><span class="tcstack" aria-hidden="true"><i></i><i></i><span><b lang="zh-CN" class="n${n}">${esc(topw.w)}</b></span></span>
       <span class="tcinfo"><b class="tct">Flashcards</b>${due.length ? `<span class="tcdue"><b class="num">${due.length}</b><span>due</span></span>` : ''}<span class="btn main tcgo">Review${bdg(due.length)}</span></span></a>`;
 }

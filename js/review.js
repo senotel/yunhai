@@ -7,8 +7,9 @@ import { chime } from './sfx.js';
 import { shuffle } from './exercises.js';
 import { recall } from './srs.js';
 import { startDeck, modeName, modeSheet, sections } from './deck.js';
+import { course as road, face } from './camp.js';
 import { liveSets, keyOf, newSetBtn } from './sets.js';
-import { $, $$, D, main, esc, thumb, seg, openSheet, closeSheet, starred, dueCards, token, starBtn } from './core.js';
+import { $, $$, D, main, esc, seg, openSheet, closeSheet, starred, dueCards, token, starBtn } from './core.js';
 
 const COUNTS = [10, 20, 30, 50, 0];
 let tab = 'you', unit = 1;
@@ -19,7 +20,7 @@ const restful = k => { const c = state.cards[k], now = Date.now(); return !!c &&
 const left = id => { const all = wordsOf(id), rest = all.filter(k => !restful(k)); return rest.length || id[1] !== ':' ? rest : all; };
 // the words of one source, in the order they are most useful
 export function wordsOf(id) {
-  const now = Date.now(), course = D.words.filter(w => !w.own);
+  const now = Date.now(), course = road().words;
   if (id === 'due') return dueCards();
   if (id === 'weak') { const due = new Set(dueCards()); return met().filter(k => !due.has(k)).sort((a, b) => recall(state.cards[a], now) - recall(state.cards[b], now)); }
   if (id === 'star') return Object.keys(state.stars).filter(k => starred(k) && D.byKey[k]);
@@ -52,12 +53,12 @@ export function reviewPage(route) {
   const on = chosen(), box = id => `<button class="ck" role="checkbox" aria-checked="${on.has(id)}" data-id="${esc(id)}" aria-label="Choose"><i>${icon('check')}</i></button>`;
   main.innerHTML = `<div class="page picker rvp"><h1 class="big">Review</h1>${seg('What to review', 'rvt', [['you', 'For you'], ['chap', 'Chapters'], ['sets', 'Your sets']], tab)}<div class="rvb"></div>
     <footer class="pf glass"><button class="drop rmode" aria-label="Mode"><em></em>${icon('down')}</button><button class="drop rcount" aria-label="Number of cards"><em class="num"></em>${icon('down')}</button><button class="btn main begin"></button></footer></div>`;
-  const body = $('.rvb'), outline = () => D.outline.find(x => x.n === unit);
+  const body = $('.rvb'), all = road().outline, outline = () => all.find(x => x.n === unit) || all[0];
   const row = (id, pic, name, n, more = '') => `<li data-id="${esc(id)}"><div class="ur"><button class="un">${pic}<span><b>${esc(name)}</b></span>${id === 'due' ? bdg(n) : `<em class="num">${n.toLocaleString('en')}</em>`}</button>${more}${box(id)}</div></li>`;
   const draw = () => {
     if (tab === 'you') body.innerHTML = `<ul class="units">${YOU.map(([id, t, ic]) => [id, t, ic, left(id).length]).filter(x => x[3]).map(([id, t, ic, n]) => row(id, `<i class="sq">${icon(ic)}</i>`, t, n)).join('')}</ul>`;
-    else if (tab === 'chap') body.innerHTML = `<div class="srow"><button class="drop sect"><span>${esc(outline().en)}</span>${icon('down')}</button><button class="btn soft small all"></button></div>
-      <ul class="units">${outline().units.map(u => row('u:' + u.id, thumb(u.pic), u.en, left('u:' + u.id).length, `<button class="ex" aria-expanded="false" aria-label="Show words">${icon('down')}</button>`).replace('</li>', '<div class="fold"><div></div></div></li>')).join('')}</ul>`;
+    else if (tab === 'chap') body.innerHTML = `<div class="srow">${all.length > 1 ? `<button class="drop sect"><span>${esc(outline().en)}</span>${icon('down')}</button>` : `<b class="sect1">${esc(outline().en)}</b>`}<button class="btn soft small all"></button></div>
+      <ul class="units">${outline().units.map(u => row('u:' + u.id, face(u), u.en, left('u:' + u.id).length, `<button class="ex" aria-expanded="false" aria-label="Show words">${icon('down')}</button>`).replace('</li>', '<div class="fold"><div></div></div></li>')).join('')}</ul>`;
     else { const ss = liveSets(); body.innerHTML = `${ss.length ? `<ul class="units">${ss.map(s => { const ks = wordsOf('s:' + s.id); return row('s:' + s.id, `<i class="sq zhsq" lang="zh-CN">${esc([...(D.byKey[ks[0]]?.w || s.name)][0] || '')}</i>`, s.name, left('s:' + s.id).length, `<a class="ex" href="#set.${s.id}" aria-label="Open ${esc(s.name)}">${icon('right')}</a>`); }).join('')}</ul>` : ''}${newSetBtn(ss.length)}`; }
     paint();
   };

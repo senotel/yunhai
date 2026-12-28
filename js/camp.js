@@ -8,7 +8,7 @@
 //   tone   one syllable, said by a person: which way does it move?
 //   (js/wonders.js has the introduction’s own: turn, two, fuse, same, sky)
 //   scene  a moment in English, and what to say in it
-import { D, $, $$, esc, photo, say, line, plain, loadArt } from './core.js';
+import { D, $, $$, esc, photo, thumb, say, line, plain, loadArt } from './core.js';
 import { icon } from './icons.js';
 import { state, setOption } from './store.js';
 import { current } from './paths.js';
@@ -22,6 +22,18 @@ let got = null, data = null;
 // someone who has chosen nothing and learned nothing yet begins here
 const blank = () => state.opt.stage == null && !Object.keys(state.done).some(k => /^t\d/.test(k)) && Object.keys(state.cards).every(k => k.startsWith('b:'));
 export const inCamp = () => current().id === 'summit' && (state.opt.stage === 1 || blank());
+// The course the learner is on, for every page that speaks of "the course": its units, chapters and words. A beginner's cards, tools and figures
+// are HSK 1's, never level 5's. chapters and size count the whole level, written or not.
+export const onCamp = () => inCamp() && !!D.camp;
+export const course = () => onCamp() ? { camp: true, level: 1, outline: D.camp.outline, units: D.camp.units, words: campWords(), chapters: data.chapters.length, size: data.chapters.reduce((n, c) => n + c.n, 0) }
+  : { camp: false, level: 5, outline: D.outline, units: D.units, words: D.words.filter(w => !w.own), chapters: D.units.length, size: D.words.length };
+export const campWords = () => D.camp ? D.camp.units.flatMap(u => u.words) : [];
+// Every course word that can be on a card, of both roads
+export const allWords = () => [...D.words.filter(w => !w.own), ...campWords()];
+// a chapter's own picture: its photograph, or on HSK 1 the place it stands at on the road
+export const face = (u, cls = '') => u.camp ? `<span class="photo th in ${cls}" aria-hidden="true"><img src="art/place/${ROAD[(parseInt(u.id.slice(1)) - 1) % 8]}.webp" alt="" loading="lazy" decoding="async"></span>` : thumb(u.pic, cls);
+// its sentence patterns, each with the lines that are built on it
+export const patterns = () => D.camp ? D.camp.units.flatMap(u => Object.values(u.slots || {}).flatMap(s => s.o.map(o => Object.values(u.lines).find(l => plain(l) === o[3])).filter(Boolean).map(l => ({ th: PACK, g: { p: s.h, n: s.w.join(' ') }, s: l })))) : [];
 export const toStage = n => setOption('stage', n);
 export const plan = () => data;
 // asked for before the first page when the learner is here or has its words among the cards; otherwise when a page needs it
@@ -30,7 +42,7 @@ export const load = () => got ||= Promise.all([fetch('data/camp.json').then(r =>
   const words = {}; data = d; const units = d.chapters.map((c, i) => ({ ...c, id: 'b' + (i + 1), i, th: 1, camp: true })).filter(c => c.stops);
   for (const u of units) { u.nodes = u.stops; D.unit[u.id] = u; for (const w of u.words) { D.byKey[w.k] = w; D.byWord[w.w] ||= w; words[w.w] ||= w; } }
   for (const n in d.names) { D.senses[n] ||= `${plainly(d.names[n])}, a name`; D.dict[n] ||= D.senses[n]; }
-  D.camp = { units, words, outline: [{ n: 1, camp: true, en: d.units[0].en, zh: d.units[0].zh, of: d.units.length, units }] };
+  D.camp = { units, words, outline: [{ n: 1, camp: true, en: d.units[0].en, zh: d.units[0].zh, of: d.units.length, chs: d.chapters.filter(c => !c.u).length, units }] };
   loadArt('camp'); loadVoice(PACK); return d;
 }).catch(e => { got = null; throw e; });
 const plainly = p => p.normalize('NFD').replace(/[\u0300-\u036f]/g, '');

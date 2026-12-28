@@ -1,9 +1,9 @@
 // The parts of Tools that only think: levels, picking, tone patterns, scores. No page, no storage, so they can be tested (tests/tools.test.js).
 // Levels come from data/tools.json (tools/tools_index.py): a sentence is as hard as its hardest word in the official HSK 3.0 list.
-export const LEVELS = [['3', 'HSK 3'], ['4', 'HSK 4'], ['5', 'HSK 5'], ['me', 'My words']];
+export const LEVELS = [['1', 'HSK 1'], ['2', 'HSK 2'], ['3', 'HSK 3'], ['4', 'HSK 4'], ['5', 'HSK 5'], ['me', 'My words']];
 export const MIN_MINE = 12;   // "My words" is offered once this many words have been met in lessons
 // what each choice honestly is, in a line
-export const levelNote = (lv, n = {}) => lv === '3' ? `Every word is HSK 1 to 3. ${(n[3] || 0).toLocaleString()} sentences.`
+export const levelNote = (lv, n = {}) => lv === '1' || lv === '2' ? `The hardest word is HSK ${lv}. ${(n[lv] || 0).toLocaleString()} sentences.` : lv === '3' ? `Every word is HSK 1 to 3. ${(n[3] || 0).toLocaleString()} sentences.`
   : lv === '4' ? `The hardest word is HSK 4. ${(n[4] || 0).toLocaleString()} sentences.`
   : lv === '5' ? `The course's own sentences, one new HSK 5 word in each. ${(n[5] || 0).toLocaleString()} sentences.`
   : `Only words you have met in lessons. ${(n.me || 0).toLocaleString()} sentences.`;
@@ -12,8 +12,9 @@ export const levelMap = lv => { const m = {}; for (const k in lv) for (const w o
 const punct = t => /^[^\p{L}\p{N}]+$/u.test(t);
 export const hardest = (s, map) => s.t.reduce((a, t) => punct(t) ? a : Math.max(a, map[t] ?? 0), 0);
 // which levels may be shown: one with too little in it is hidden, never padded out
-export const offered = (counts, min = 30) => LEVELS.filter(([v]) => v === 'me' ? (counts.mine || 0) >= MIN_MINE : (counts[v] || 0) >= min).map(([v]) => v);
-export const pickLevel = (want, list) => list.includes(want) ? want : list.includes('4') ? '4' : list[0] || '5';
+// low: for someone on HSK 1, whose three levels are the first three; everyone else has 3, 4 and 5
+export const offered = (counts, min = 30, low = false) => LEVELS.filter(([v]) => v !== 'me' && (low ? v > 3 : v < 3) ? false : v === 'me' ? (counts.mine || 0) >= MIN_MINE : (counts[v] || 0) >= min).map(([v]) => v);
+export const pickLevel = (want, list) => list.includes(want) ? want : list.includes('1') ? '1' : list.includes('4') ? '4' : list[0] || '5';
 export function shuffle(a, rnd = Math.random) { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 // n things for a session, never the ones just seen while others remain
 export function draw(pool, n, seen = new Set(), key = x => x, rnd = Math.random) {

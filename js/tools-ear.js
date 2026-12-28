@@ -5,7 +5,7 @@ import { sfx } from './sfx.js';
 import { icon } from './icons.js';
 import { isPunct } from './exercises.js';
 import { $, $$, esc, seg, line, plain, tones } from './core.js';
-import { T, keep, R, turn, wait, page, setRedraw, sentences, words, audible, hear, speedBtn, notice, loading, failed, reveal, round, index } from './tools-kit.js';
+import { T, keep, R, turn, wait, page, setRedraw, sentences, words, audible, hear, speedBtn, notice, loading, failed, reveal, round, index, levels } from './tools-kit.js';
 import { shuffle, draw, toneKey, toneChoices } from './tools-level.js';
 
 const seen = new Set();   // what this visit has already asked
@@ -28,7 +28,7 @@ export async function listenPage() {
   const stage = $('.tstage', box); loading(stage);
   let pool; try { await index(); pool = await audible(await sentences()); } catch { if (t === R.n) failed(stage, listenPage); return; }
   if (t !== R.n) return;
-  if (pool.length < 4) { stage.innerHTML = `<div class="card tfail"><p>This device has no Chinese voice, and nothing at this level and topic has been recorded yet.</p><button class="btn main small">Use HSK 5, all topics</button></div>`; $('button', stage).onclick = () => { T.lv = '5'; T.topic = 0; keep(); listenPage(); }; return; }
+  if (pool.length < 4) { stage.innerHTML = `<div class="card tfail"><p>This device has no Chinese voice, and nothing at this level and topic has been recorded yet.</p><button class="btn main small">All topics</button></div>`; $('button', stage).onclick = () => { T.lv = levels().filter(v => v !== 'me').at(-1); T.topic = 0; keep(); listenPage(); }; return; }
   if (mode === 'play') return playlist(stage, pool);
   const start = () => {
     const N = Math.min(8, pool.length), qs = draw(pool, N, seen, x => plain(x.s)); qs.forEach(x => seen.add(plain(x.s)));
@@ -119,7 +119,7 @@ export async function tonesPage() {
   if (t !== R.n) return;
   pool = pool.map(w => ({ ...w, key: toneKey(tones(w.p, [...w.w].length)) })).filter(w => /^[0-4]+$/.test(w.key) && /[1-4]/.test(w.key) && w.key.length === [...w.w].length);
   const two = pool.filter(w => w.key.length === 2); if (two.length >= 20) pool = two;   // pairs are where tones go wrong
-  if (pool.length < 8) { box.innerHTML = `<div class="card tfail"><p>There are too few recorded words at this level for this device. HSK 5 has them all.</p><button class="btn main small">Use HSK 5</button></div>`; $('button', box).onclick = () => { T.lv = '5'; keep(); tonesPage(); }; return; }
+  if (pool.length < 8) { box.innerHTML = `<div class="card tfail"><p>There are too few recorded words at this level for this device. </p><button class="btn main small">Use HSK ${levels().filter(v => v !== 'me').at(-1)}</button></div>`; $('button', box).onclick = () => { T.lv = levels().filter(v => v !== 'me').at(-1); keep(); tonesPage(); }; return; }
   const start = () => {
     const N = 10, qs = draw(pool, N, seen, w => 't' + w.w); qs.forEach(w => seen.add('t' + w.w));
     box.innerHTML = '<div class="tround"></div>';

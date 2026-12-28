@@ -6,6 +6,7 @@ import { icon } from './icons.js';
 import { isPunct } from './exercises.js';
 import { $, $$, D, esc, seg, line, say, plain, loadTheme, loadStrokes } from './core.js';
 import { T, keep, R, page, setRedraw, level, words, loading, failed, round, result, index, IX, known, plural } from './tools-kit.js';
+import { onCamp, patterns } from './camp.js';
 import { shuffle, draw, clock, lookUp } from './tools-level.js';
 import { build } from './tools-ear.js';
 
@@ -15,7 +16,7 @@ const seen = new Set();
 const chars = () => {
   const lv = level(), all = Object.entries(IX.ch).map(([c, [n, l, p, w, wp]]) => ({ c, n, l, p, w, wp }));
   if (lv === 'me') { const mine = new Set(known().flatMap(w => [...w.w])), out = all.filter(x => mine.has(x.c)); if (out.length >= 5) return out; }
-  const out = all.filter(x => lv === '3' ? x.l <= 3 : lv === '4' ? x.l === 4 : x.l >= 5);
+  const out = all.filter(x => lv === '3' ? x.l <= 3 : lv < 5 ? x.l === +lv : x.l >= 5);
   return out.length >= 5 ? out : all;
 };
 const about = x => `<p class="tchp">${esc(x.p)}</p><p class="tchw">as in <span lang="zh-CN">${esc(x.w)}</span>${D.dict[x.w] ? `, ${esc(D.dict[x.w].split('; ')[0])}` : ''}</p>`;
@@ -125,17 +126,18 @@ export async function grammarPage() {
     let qs = [];
     try {
       await index();
-      for (const n of shuffle(D.outline.map(o => o.n)).slice(0, 2)) {
+      if (onCamp()) qs = draw(patterns(), 6, seen, q => 'g' + q.g.p + q.s.e);
+      else for (const n of shuffle(D.outline.map(o => o.n)).slice(0, 2)) {
         const th = await loadTheme(n), all = [];
         for (const u of th.units) for (const le of u.lessons) { const g = le.grammar; if (g?.ex?.length) { const ex = g.ex.filter(s => s.e && s.t.filter(w => !isPunct(w)).length <= 12); if (ex.length) all.push({ th: n, g, s: ex[Math.floor(Math.random() * ex.length)] }); } }
         qs.push(...draw(all, 3, seen, q => 'g' + q.g.p));
       }
     } catch { if (me === R.n) failed(box, grammarPage); return; }
-    if (me !== R.n) return; qs.forEach(q => seen.add('g' + q.g.p)); qs = shuffle(qs);
+    if (me !== R.n) return; qs.forEach(q => seen.add('g' + q.g.p + (onCamp() ? q.s.e : ''))); qs = shuffle(qs);
     box.innerHTML = '<div class="tround"></div>';
     round($('.tround', box), { tool: 'grammar', n: qs.length, again: start, ask: (i, el, answer) => {
       const q = qs[i];
-      el.innerHTML = `<div class="tpat"><h2 lang="zh-CN">${esc(q.g.p)}</h2><p>${esc(q.g.n)}</p></div><div class="tbuild"></div>`;
+      el.innerHTML = `<div class="tpat"><h2${/[a-z]{3}/.test(q.g.p) ? '' : ' lang="zh-CN"'}>${esc(q.g.p)}</h2><p>${esc(q.g.n)}</p></div><div class="tbuild"></div>`;
       build(q, [], $('.tbuild', el), answer, { heard: false, task: 'Build it with the pattern' });
     } });
   };

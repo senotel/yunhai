@@ -8,7 +8,7 @@ import { $, $$, D, esc, line, say, plain, thumb, photo, loadTheme } from './core
 import { T, keep, R, turn, wait, page, setRedraw, level, hear, loading, failed, round, index, IX, plural } from './tools-kit.js';
 
 /* ---------- reading ---------- */
-const COL = { 3: 0, 4: 1, 5: 2 }, UPTO = { 3: 'HSK 1 to 3', 4: 'HSK 1 to 4', 5: 'HSK 1 to 5' };
+const COL = { 1: 0, 2: 0, 3: 0, 4: 1, 5: 2 }, UPTO = { 1: 'HSK 1 to 3', 2: 'HSK 1 to 3', 3: 'HSK 1 to 3', 4: 'HSK 1 to 4', 5: 'HSK 1 to 5' };
 export async function readPage(id) {
   if (id && D.unit[id]) return story(D.unit[id]);
   setRedraw(readPage);

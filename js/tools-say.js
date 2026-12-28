@@ -9,13 +9,14 @@ import * as speech from './speech.js';
 import { scoreCard } from './word-score.js';
 import { $, esc, seg, line, plain, tones } from './core.js';
 import { T, keep, R, page, setRedraw, sentences, level, hear, speedBtn, notice, loading, failed, round, index, IX } from './tools-kit.js';
-import { draw, toneKey } from './tools-level.js';
+import { draw, toneKey, hardest } from './tools-level.js';
 import { toneSvg } from './tools-ear.js';
 
 const MODES = [['read', 'Read aloud'], ['shadow', 'Shadow'], ['answer', 'Answer']];
 const TASK = { read: 'Say it aloud', shadow: 'Listen, then say the same', answer: 'Answer aloud' };
 const seen = new Set(), PASS = 70, ORD = ['neutral', '1st', '2nd', '3rd', '4th'];
-const shapes = s => { const out = []; s.t.forEach((t, i) => { if (isPunct(t)) return; const cs = [...t], k = toneKey(tones(s.p[i] || '', cs.length)); cs.forEach((c, j) => out.push([c, +k[j] || 0])); }); return `<div class="tshape" role="img" aria-label="Tone shapes">${out.map(([c, d]) => `<span>${toneSvg(d)}<b lang="zh-CN">${esc(c)}</b></span>`).join('')}</div>`; };
+// the sentence itself, every character under the shape of its tone; a word is still one thing to tap
+const shapes = s => `<div class="tsay" lang="zh-CN">${s.t.map((t, i) => { if (isPunct(t)) return `<span class="pu">${esc(t)}</span>`; const cs = [...t], k = toneKey(tones(s.p[i] || '', cs.length)); return `<span class="tok" data-t="${esc(t)}" data-p="${esc(s.p[i] || '')}"><b>${cs.map((c, j) => `<i>${toneSvg(+k[j] || 0)}${esc(c)}</i>`).join('')}</b></span>`; }).join('')}</div>`;
 
 export async function speakPage() {
   setRedraw(speakPage);
@@ -43,7 +44,8 @@ export async function speakPage() {
 // Question and answer pairs from the chapters (data/tools.json, qa). The question is within the level; the answers carry the course's words.
 function chats() {
   const lv = level(), row = r => ({ th: r[0], q: { t: r[2].split('|'), p: r[3].split('|'), e: r[4] }, s: { t: r[5].split('|'), p: r[6].split('|'), e: r[7] } });
-  const all = (IX.qa || []).filter(r => lv === '3' ? r[1] <= 3 : lv === '4' ? r[1] === 4 : true).map(row), mine = +T.topic ? all.filter(x => x.th === +T.topic) : all;
+  // on HSK 1 and 2 the answer is as easy as the question may be; there is no harder word to say
+  const low = lv < 3, all = (IX.qa || []).filter(r => low ? r[1] <= +lv + 1 : lv === '3' ? r[1] <= 3 : lv === '4' ? r[1] === 4 : true).map(row).filter(x => !low || hardest(x.s, IX.map) <= 3), mine = +T.topic ? all.filter(x => x.th === +T.topic) : all;
   if (mine.length >= 6) return mine;
   all.wide = !!+T.topic; return all;
 }
@@ -51,7 +53,7 @@ function one(mode, x, el, answer, scores) {
   const text = plain(x.s), hidden = mode !== 'read';
   el.innerHTML = `<h2 class="task">${TASK[mode]}</h2>
     ${x.q ? `<div class="tqa"><div>${line(x.q, { mark: -1 })}<p class="en">${esc(x.q.e)}</p></div><button class="say" data-say="${esc(plain(x.q))}" aria-label="Hear the question">${icon('sound')}</button></div><p class="tcue">Think of your answer, then see one you can use and say it.</p>` : ''}
-    <div class="tcard${hidden ? ' covered' : ''}"><div class="tline">${line(x.s, { mark: -1 })}</div>${x.q ? '' : shapes(x.s)}<p class="en">${esc(x.s.e)}</p>${hidden ? `<button class="tpeek">${icon('eye')}${x.q ? 'Show an answer' : 'Show the words'}</button>` : ''}</div>
+    <div class="tcard${hidden ? ' covered' : ''}"><div class="tline">${x.q ? line(x.s, { mark: -1 }) : shapes(x.s)}</div><p class="en">${esc(x.s.e)}</p>${hidden ? `<button class="tpeek">${icon('eye')}${x.q ? 'Show an answer' : 'Show the words'}</button>` : ''}</div>
     <div class="thear flat"><button class="round tplay" aria-label="Hear the model">${icon('sound')}</button><button class="tslow">Slow</button>${speedBtn()}</div>
     <div class="tmicw"><button class="tmic" aria-label="Start speaking"><i></i>${icon('speaking')}</button><p class="tstate" aria-live="polite">Tap and say it</p></div>
     <div class="tres" aria-live="polite"></div>`;

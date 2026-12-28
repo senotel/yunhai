@@ -4,9 +4,10 @@ import { go } from './back.js';
 import { state, save } from './store.js';
 import { icon } from './icons.js';
 import { top, ask, snack } from './ui.js';
+import { course as road, face } from './camp.js';
 import { startDeck, modeName, modeSheet } from './deck.js';
 import { findWords, openWord } from './pages.js';
-import { $, $$, D, main, esc, thumb, seg, openSheet, closeSheet, toast } from './core.js';
+import { $, $$, D, main, esc, seg, openSheet, closeSheet, toast } from './core.js';
 
 const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
 export const keyOf = it => typeof it === 'string' ? it : '~' + it.id;
@@ -128,7 +129,7 @@ function addSheet(id, after) {
   const show = () => {
     if (addTab === 'own') { body.innerHTML = `<button class="btn main wide mkown">Write a card</button>`; $('.mkown', body).onclick = () => ownSheet(id, null, after); return; }
     if (addTab === 'chap') {
-      body.innerHTML = D.outline.map(o => `<h3>Unit ${o.n} · ${esc(o.en)}</h3><ul class="nodes chaps">${o.units.map(u => { const ws = D.words.filter(w => w.u === u.id), n = ws.filter(w => has(w.k)).length; return `<li><button data-u="${u.id}" aria-pressed="${n === ws.length}">${thumb(u.pic)}<span><b>${esc(u.en)}</b><small class="num">Chapter ${u.i + 1} · ${ws.length} words${n && n < ws.length ? ` · ${n} in the set` : ''}</small></span><i class="ckm">${icon('check')}</i></button></li>`; }).join('')}</ul>`).join('');
+      const R = road(); body.innerHTML = R.outline.map(o => `<h3>Unit ${o.n} · ${esc(o.en)}</h3><ul class="nodes chaps">${o.units.map(u => { const ws = R.words.filter(w => w.u === u.id), n = ws.filter(w => has(w.k)).length; return `<li><button data-u="${u.id}" aria-pressed="${n === ws.length}">${face(u)}<span><b>${esc(u.en)}</b><small class="num">Chapter ${u.i + 1} · ${ws.length} words${n && n < ws.length ? ` · ${n} in the set` : ''}</small></span><i class="ckm">${icon('check')}</i></button></li>`; }).join('')}</ul>`).join('');
       return;
     }
     body.innerHTML = `<label class="search">${icon('search')}<input id="afind" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Character, pinyin or English" aria-label="Search words"></label><ul class="nodes wl ares"></ul><p class="fine ahint"></p>`;
@@ -143,7 +144,7 @@ function addSheet(id, after) {
     const t = e.target.closest('.tog'), c = e.target.closest('[data-u]');
     if (t) { t.setAttribute('aria-pressed', toggleIn(id, t.dataset.k)); after(); }
     if (c) {
-      const ks = D.words.filter(w => w.u === c.dataset.u).map(w => w.k), all = ks.every(has);
+      const ks = road().words.filter(w => w.u === c.dataset.u).map(w => w.k), all = ks.every(has);
       if (all) s.items = s.items.filter(it => !ks.includes(it)); else ks.forEach(k => { if (!has(k)) s.items.push(k); });
       touch(s); c.setAttribute('aria-pressed', !all); toast(all ? `${ks.length} words removed` : `${ks.length} words added`); after();
     }

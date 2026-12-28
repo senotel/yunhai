@@ -2,6 +2,7 @@
 // Routes: #cloud.dictionary, .dictionary.lv<N> (one level), .dictionary.starred / .known / .new (your words), .dictionary.<word>
 // It reads js/dictionary.js; while that is not answering, js/cloud-dictfb.js gives the same answers from Cloud's own word list.
 // Everything the old Words tab did lives here: search, stars, met and new words, your recent look-ups, a word's sentences and characters.
+import { course as road, allWords, campWords } from './camp.js';
 import * as DICT from './dictionary.js';
 import * as LANG from './langs.js';
 import { pickLanguage, closePick, fitName, wholeName } from './lang-pick.js';
@@ -57,9 +58,9 @@ const count = q => {
 
 /* ---------- your words ---------- */
 const MINE = {
-  starred: ['Starred', 'star', 'No starred words yet', 'Tap the star beside any word to keep it here.', () => [...D.words.filter(w => state.stars[w.k]?.on).map(w => w.w), ...Object.keys(C.stars)]],
-  known: ['Words you know', 'yes', 'No known words yet', 'Words join this list once you remember them, or when you mark one as known.', () => [...new Set([...knownWords(), ...D.words.filter(w => !w.own && (state.cards[w.k]?.g || 0) >= 1).map(w => w.w)])]],
-  new: ['New words', 'learn', 'Every course word met', 'Cards will keep them fresh.', () => D.words.filter(w => !w.own && !state.cards[w.k]).map(w => w.w)]
+  starred: ['Starred', 'star', 'No starred words yet', 'Tap the star beside any word to keep it here.', () => [...new Set([...D.words, ...campWords()].filter(w => state.stars[w.k]?.on).map(w => w.w).concat(Object.keys(C.stars)))]],
+  known: ['Words you know', 'yes', 'No known words yet', 'Words join this list once you remember them, or when you mark one as known.', () => [...new Set([...knownWords(), ...allWords().filter(w => (state.cards[w.k]?.g || 0) >= 1).map(w => w.w)])]],
+  new: ['New words', 'learn', 'Every course word met', 'Cards will keep them fresh.', () => road().words.filter(w => !state.cards[w.k]).map(w => w.w)]
 };
 
 /* ---------- home: search, your words, levels ---------- */

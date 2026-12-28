@@ -1,4 +1,5 @@
 // The Words tab and the Me tab.
+import { course as road, face } from './camp.js';
 import { bdg, cause } from './tab-badge.js';
 import { ahead } from './calendar.js';
 import { planCard } from './plan-page.js';
@@ -164,31 +165,31 @@ function wordLib(box, w, all, pick) {
 /* ---------- me ---------- */
 
 // A chapter's medal: its photograph set in a struck ring. Earned is gold and in colour; until then the ring fills as stops are finished.
-const coin = (u, a, n) => `<span class="coin${a === n ? ' on' : ''}" style="--p:${a / n}">${thumb(u.pic)}</span>`;
-const coinXL = (u, a, n) => `<div class="coin xl${a === n ? ' on' : ''}" style="--p:${a / n}">${thumb(u.pic)}<svg viewBox="0 0 200 200" aria-hidden="true"><path id="mring" fill="none" d="M100 100m-85.5 0a85.5 85.5 0 1 1 171 0a85.5 85.5 0 1 1-171 0"/><text><textPath href="#mring" textLength="530" lengthAdjust="spacing">YUNHAI · HSK 3.0 LEVEL 5 · CHAPTER ${u.i + 1} OF 96 · ${esc(D.outline.find(o => o.n === u.th).en.toUpperCase())} ·</textPath></text></svg></div>`;
+const coin = (u, a, n) => `<span class="coin${a === n ? ' on' : ''}" style="--p:${a / n}">${face(u)}</span>`;
+const coinXL = (u, a, n) => `<div class="coin xl${a === n ? ' on' : ''}" style="--p:${a / n}">${face(u)}<svg viewBox="0 0 200 200" aria-hidden="true"><path id="mring" fill="none" d="M100 100m-85.5 0a85.5 85.5 0 1 1 171 0a85.5 85.5 0 1 1-171 0"/><text><textPath href="#mring" textLength="530" lengthAdjust="spacing">YUNHAI · HSK 3.0 LEVEL ${u.camp ? 1 : 5} · CHAPTER ${u.i + 1} OF ${u.camp ? 40 : 96} · ${esc((u.camp ? D.camp : D).outline.find(o => o.n === u.th).en.toUpperCase())} ·</textPath></text></svg></div>`;
 let medalsOpen = false;
 export function me() {
-  const met = Object.keys(state.cards).filter(k => D.byKey[k] && !D.byKey[k].own).length, total = D.words.length, S = streaks(state.days), pts = xp(), did = state.days[today()] || 0, name = (state.opt.name || '').trim(), waits = news(), tops = waits.slice(0, 2), rest = waits.length - tops.length;
-  const prog = D.units.map(u => { const ids = nodeIds(u); return [ids.filter(done).length, ids.length]; }), got = prog.filter(([a, n]) => a === n).length, last = prog.findLastIndex(p => p[0]), cur = D.units[Math.max(0, last)];
+  const R = road(), met = R.words.filter(w => state.cards[w.k]).length, total = R.size, S = streaks(state.days), pts = xp(), did = state.days[today()] || 0, name = (state.opt.name || '').trim(), waits = news(), tops = waits.slice(0, 2), rest = waits.length - tops.length;
+  const prog = R.units.map(u => { const ids = nodeIds(u); return [ids.filter(done).length, ids.length]; }), got = prog.filter(([a, n]) => a === n).length, last = prog.findLastIndex(p => p[0]), cur = R.units[Math.max(0, last)];
   const fresh = !met && !pts;
   const stat = (n, label, ic, href, cls = '') => `<a class="${cls}" href="${href}"><b class="num" data-n="${n}">${n.toLocaleString()}</b><span>${icon(ic)}${label}</span>${icon('right')}</a>`;
   // medals: one row for each unit, six chapters across; units not reached yet wait behind "Show all"
-  const shown = Math.min(D.outline.length, Math.max(2, cur.th + 1));
+  const shown = Math.min(R.outline.length, Math.max(2, cur.th + 1));
   main.innerHTML = `<div class="page me"><header class="mtop"><a class="round bell" href="#inbox" aria-label="Notifications${rest ? `, ${rest} new` : ''}">${icon('bell')}${bdg(rest)}</a><a class="round" href="#settings" aria-label="Settings">${icon('gear')}</a></header>
     <div class="cols"><div class="col">
-    <div class="mwho">${avatar('big')}<h1>${name ? esc(name) : 'Me'}</h1><p>Chapter ${cur.i + 1} of ${D.units.length}</p></div>
+    <div class="mwho">${avatar('big')}<h1>${name ? esc(name) : 'Me'}</h1><p>Chapter ${cur.i + 1} of ${R.chapters}</p></div>
     ${tops.map(n => cause({ id: n.id, ic: n.ic, small: n.s, t: n.t, go: n.href === '#learn' ? 'Start' : 'See', href: n.href })).join('')}
-    <section class="card mhero" aria-label="Progress"><div class="stats">${stat(S.n, 'day streak', 'flame', '#streak', did && S.n ? 'alive' : '')}${stat(pts, 'XP', 'bolt', '#xp', pts ? 'gilt2' : '')}${stat(met, `of ${total.toLocaleString()} words`, 'words', '#words')}${stat(got, `of ${D.units.length} medals`, 'medal', '#me-medals')}</div>
+    <section class="card mhero" aria-label="Progress"><div class="stats">${stat(S.n, 'day streak', 'flame', '#streak', did && S.n ? 'alive' : '')}${stat(pts, 'XP', 'bolt', '#xp', pts ? 'gilt2' : '')}${stat(met, `of ${total.toLocaleString()} words`, 'words', '#words')}${stat(got, `of ${R.chapters} medals`, 'medal', '#me-medals')}</div>
       <div class="bar" role="img" aria-label="${met} of ${total} words met"><i style="width:${met ? Math.max(1.5, 100 * met / total) : 0}%"></i></div>${fresh ? '<a class="btn main wide" href="#learn">Start learning</a>' : ''}</section>
     ${navCard()}<div class="plan-slot">${planCard(false)}</div>
     ${fresh ? '' : memoryBlock()}</div><div class="col">
     <div class="hrow"><h3>Consistency</h3><a class="more" href="#streak">Streak${icon('right')}</a></div>
     <section class="card cal" aria-label="Calendar"></section>
     <div class="ahead-slot">${ahead()}</div>
-    <div class="hrow" id="medals"><h3>Medals</h3><span class="num">${got} of ${D.units.length}</span></div>
-    <section class="card mwrap${medalsOpen ? ' all' : ''}">${D.outline.map((o, j) => { const cs = o.units, n = cs.filter(c => prog[c.i][0] === prog[c.i][1]).length;
-      return `<div class="mrow${j < shown ? '' : ' far'}"><p><b>Unit ${o.n}</b><span>${esc(o.en)}</span><em class="num">${n ? `${n} of ${cs.length}` : ''}</em></p><div class="medals">${cs.map(c => { const [a, b] = prog[c.i]; return `<button data-u="${c.i}" aria-label="Chapter ${c.i + 1}, ${esc(c.en)}, ${a === b ? 'medal earned' : `${a} of ${b} stops`}">${coin(c, a, b)}<small class="num">${c.i + 1}</small></button>`; }).join('')}</div></div>`; }).join('')}
-      ${shown < D.outline.length ? `<button class="btn soft small wide mall" aria-expanded="${medalsOpen}"><span class="t1">Show all ${D.units.length}</span><span class="t2">Show less</span></button><div class="mless"><button class="glass">${icon('up')}Show less</button></div>` : ''}</section></div></div></div>`;
+    <div class="hrow" id="medals"><h3>Medals</h3><span class="num">${got} of ${R.chapters}</span></div>
+    <section class="card mwrap${medalsOpen ? ' all' : ''}">${R.outline.map((o, j) => { const cs = o.units, n = cs.filter(c => prog[c.i][0] === prog[c.i][1]).length;
+      return `<div class="mrow${j < shown ? '' : ' far'}"><p><b>Unit ${o.n}</b><span>${esc(o.en)}</span><em class="num">${n ? `${n} of ${o.chs || cs.length}` : ''}</em></p><div class="medals">${cs.map(c => { const [a, b] = prog[c.i]; return `<button data-u="${c.i}" aria-label="Chapter ${c.i + 1}, ${esc(c.en)}, ${a === b ? 'medal earned' : `${a} of ${b} stops`}">${coin(c, a, b)}<small class="num">${c.i + 1}</small></button>`; }).join('')}</div></div>`; }).join('')}
+      ${shown < R.outline.length ? `<button class="btn soft small wide mall" aria-expanded="${medalsOpen}"><span class="t1">Show all ${R.chapters}</span><span class="t2">Show less</span></button><div class="mless"><button class="glass">${icon('up')}Show less</button></div>` : ''}</section></div></div></div>`;
   calendar($('.cal')); bindMemory();
   // a date added or changed in the calendar shows at once in the plan and in the list of what is ahead
   $('.cal').addEventListener('dates', () => { $('.plan-slot').innerHTML = planCard(false); $('.ahead-slot').innerHTML = ahead(); });
@@ -204,7 +205,7 @@ export function me() {
     if (e.target.closest('.mall')) return toggle(!medalsOpen);
     if (e.target.closest('.mless')) return toggle(false);
     const b = e.target.closest('[data-u]'); if (!b) return;
-    const u = D.units[+b.dataset.u], [a, n] = prog[u.i], o = D.outline.find(x => x.n === u.th), when = a === n ? Math.max(...nodeIds(u).map(id => state.done[id]?.t || 0)) : 0;
+    const u = R.units[+b.dataset.u], [a, n] = prog[u.i], o = R.outline.find(x => x.n === u.th), when = a === n ? Math.max(...nodeIds(u).map(id => state.done[id]?.t || 0)) : 0;
     openSheet(`<div class="msheet">${coinXL(u, a, n)}<p class="mk">Chapter ${u.i + 1}</p><h1>${esc(u.en)}</h1><p class="mz" lang="zh-CN">${esc(u.zh)}</p>
       <p class="ms">${a === n ? `Earned${when ? ' on ' + new Date(when).toLocaleDateString('en-US', { day: 'numeric', month: 'long', year: 'numeric' }) : ''}` : a ? `${a} of ${n} stops finished` : 'Not started'}</p>
       ${a === n ? '' : `<div class="bar"><i style="width:${100 * a / n}%"></i></div>`}<p class="fine">Unit ${o.n} · ${esc(o.en)}${a === n ? '' : '. Finish every stop of the chapter to earn it.'}</p></div>`, 'medalsheet');

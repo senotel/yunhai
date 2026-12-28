@@ -5,6 +5,7 @@ import { A, K, days, sum, skill, span, dayKey, isKnown, startActivity } from './
 import { weekCard, monthOpen, monthPicks } from './week.js';
 import { replayWaiting, replayStats, lastMonth, monthOf, nextOpens } from './replay-data.js';
 import { streaks, dayNum, numKey } from './streak.js';
+import { course as road, left as campUnits, allWords } from './camp.js';
 import { remembered } from './memory.js';
 import { icon } from './icons.js';
 import { show, bdg, cause } from './tab-badge.js';
@@ -34,7 +35,7 @@ const hsk = () => hP ||= getJ('data/hsk.json').then(d => H = parseHsk(d)).catch(
 
 /* ---------- vocabulary ---------- */
 // A word counts once it has been recalled in a lesson or on a card (a card with one successful day), or the learner added it.
-const learned = () => new Set(D.words.filter(w => !w.own && (state.cards[w.k]?.g || 0) >= 1).map(w => w.w));
+const learned = () => new Set(allWords().filter(w => (state.cards[w.k]?.g || 0) >= 1).map(w => w.w));
 // skip: words to leave out (those first met in a given month, for "where you stood before")
 export function vocab(skip = null, before = Infinity) {
   const mine = learned(), k = { ...K, lv: Object.fromEntries(Object.entries(K.lv).filter(([, t]) => Math.abs(t) < before)), w: Object.fromEntries(Object.entries(K.w).filter(([, t]) => Math.abs(t) < before)) };
@@ -69,7 +70,8 @@ function weekly(rows, f, n = 8, need = 5) {
 
 /* ---------- the page ---------- */
 const toReplay = (d = new Date()) => new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate() - d.getDate() + 1;
-const course = () => { const ids = D.units.flatMap(nodeIds), got = ids.filter(done).length, ch = D.units.filter(u => nodeIds(u).every(done)).length; return { n: ids.length, got, ch, chs: D.units.length, units: D.outline.map(o => { const u = o.units.flatMap(nodeIds); return u.filter(done).length / u.length; }) }; };
+// of HSK 1 only the first chapters are written: a chapter still to come counts as long as one that is here
+const course = () => { const R = road(), ids = R.units.flatMap(nodeIds), got = ids.filter(done).length, ch = R.units.filter(u => nodeIds(u).every(done)).length, per = ids.length / R.units.length; if (R.camp) return { n: Math.round(per * R.chapters), got, ch, chs: R.chapters, units: campUnits().map(n => { const mine = R.units.filter(u => u.u === n.i).flatMap(nodeIds); return mine.filter(done).length / (per * n.ch.length); }) }; return { n: ids.length, got, ch, chs: D.units.length, units: D.outline.map(o => { const u = o.units.flatMap(nodeIds); return u.filter(done).length / u.length; }) }; };
 const skillCard = (name, ic, s, rows, k) => {
   const tr = trend(weekly(rows, r => { const x = r.sk?.[k]; return x ? [x[0], x[0] + x[1]] : [0, 0]; }), `${name}, share right each week`);
   return s.n >= 20 ? `<div class="pg-skill"><span>${icon(ic)}${name}</span><b class="num">${s.pct}<small>%</small></b><em>right first time, ${plural(s.n, 'answer')}</em>${tr}</div>`
@@ -98,7 +100,7 @@ function drawOverview() {
       </section>` : ''}
     <h3>Course</h3>
     <section class="card pg-course">${ring(100 * C.got / C.n, `${C.got} of ${C.n} stops finished`)}<div><b class="num">${Math.floor(100 * C.got / C.n)}<small>%</small></b><span>${C.ch} of ${C.chs} chapters</span></div>
-      <div class="pg-units" role="img" aria-label="The sixteen units, how far each is done">${C.units.map(p => `<i style="--p:${p.toFixed(3)}"></i>`).join('')}</div></section>
+      <div class="pg-units" role="img" aria-label="The units, how far each is done">${C.units.map(p => `<i style="--p:${p.toFixed(3)}"></i>`).join('')}</div></section>
     </div><div class="col">
     ${sl.n >= 20 || sr.n >= 20 ? `<h3>Listening and reading</h3><section class="card pg-skills">${skillCard('Listening', 'headphones', sl, rows, 'l')}${skillCard('Reading', 'book', sr, rows, 'r')}</section>` : ''}
     ${M.pct != null ? `<h3>Flashcard memory</h3><section class="card pg-keep"><div class="pg-h"><b class="num">${M.pct}<small>%</small></b><span>remembered at review</span></div>${kept}</section>` : ''}

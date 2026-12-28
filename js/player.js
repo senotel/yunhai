@@ -378,7 +378,7 @@ function deepen(el, pic) {
   const id = String(pic?.p ?? pic), host = $('.bleed .photo', el); let n = 0; if (!host) return;
   const t = setInterval(() => { const img = $('img:not(.lo)', host); if (!host.isConnected || n++ > 60) return clearInterval(t); if (!has(id) || !img?.complete || !img.naturalWidth || host.closest('.pane')?.getAnimations().some(a => a.playState === 'running')) return; clearInterval(t); inDepth(host, img.src, id, { focus: [.5, .3], push: .022, zoom: 1.07 }); }, 120);
 }
-const ears = (text, cls = '') => `<div class="sound ${cls}">${bars}${text ? say(text, 'Play again', 'snd') : `<button class="say snd" aria-label="Play again">${icon('sound')}</button>`}${bars}<button class="say slow pill"${text ? ` data-say="${esc(text)}" data-slow="1"` : ''} aria-label="Play slowly">Slower</button></div>`;
+const ears = (text, cls = '') => `<div class="sound ${cls}">${bars}${text ? say(text, 'Play again', 'snd') : `<button class="say snd" aria-label="Play again">${icon('sound')}</button>`}${bars}<button class="say slow pill"${text ? ` data-say="${esc(text)}" data-slow="1"` : ''} aria-label="Play slowly">Slow</button></div>`;
 const wave = text => `<span class="wave"><button class="say" data-say="${esc(text)}" aria-label="Play">${icon('sound')}</button><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>${slow(text)}</span>`;
 // Play from code and light the same button a tap would
 const voice = (el, text, sel = '.snd,.wave .say') => { const b = $(sel, el); b?.classList.add('on'); return speak(text).then(() => b?.classList.remove('on')); };

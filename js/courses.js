@@ -69,7 +69,7 @@ function campPage(c, s) {
   const on = CAMP.inCamp() && active(c);
   main.innerHTML = `<div class="page copg cost">${bar('#courses.' + c.id)}<h1>${esc(s.name)}</h1><p class="cocan">${s.level} · ${esc(s.can)}</p><div class="cogo"><button class="btn main wide">${on ? 'Continue' : 'Start Base Camp'}</button></div><div class="campl"></div></div>`;
   $('.cogo button').onclick = () => { if (!active(c)) choose(c.id); CAMP.toStage(1); go('learn', { fresh: true }); };
-  CAMP.load().then(() => { const box = $('.campl'); if (box) box.innerHTML = `<ul class="nodes counits">${D.camp.units.map(u => `<li><button data-c>${thumb(u.pic.p)}<span><b>${esc(u.en)}</b><small class="num">Chapter ${u.i + 1} · ${u.n} new words</small></span>${nodeIds(u).every(done) ? `<em class="gilt">${icon('medal')}</em>` : icon('right')}</button></li>`).join('')}</ul>${CAMP.ledge()}`; box?.addEventListener('click', e => { if (e.target.closest('[data-c]')) $('.cogo button').click(); }); }).catch(() => {});
+  CAMP.load().then(() => { const box = $('.campl'); if (box) box.innerHTML = `<ul class="nodes counits">${D.camp.units.map(u => `<li><button data-c>${CAMP.face(u)}<span><b>${esc(u.en)}</b><small class="num">Chapter ${u.i + 1} · ${u.n} new words</small></span>${nodeIds(u).every(done) ? `<em class="gilt">${icon('medal')}</em>` : icon('right')}</button></li>`).join('')}</ul>${CAMP.ledge()}`; box?.addEventListener('click', e => { if (e.target.closest('[data-c]')) $('.cogo button').click(); }); }).catch(() => {});
 }
 
 /* ---------- a stage that is made: its units ---------- */

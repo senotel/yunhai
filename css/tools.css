@@ -79,8 +79,8 @@
 
 /* speaking */
 .tcard{position:relative;display:grid;justify-items:center;gap:12px;padding:22px 16px 18px;border-radius:var(--r-lg);background:var(--card);box-shadow:var(--sh-1);text-align:center}
-.tcard .tline{font-size:var(--t-xl)}.tcard .zh{justify-content:center}.tcard .en{color:var(--ink2);max-width:36ch;text-wrap:balance}.tcard .tshape{color:var(--ink)}
-.tcard.covered{min-height:84px}.tcard.covered .tline,.tcard.covered .tshape,.tcard.covered .en{display:none}.tcard .tpeek{position:absolute;inset:0;margin:auto;height:44px;width:max-content}.tcard:not(.veil) .tpeek{display:none}
+.tcard .tline{font-size:var(--t-xl)}.tcard .zh{justify-content:center}.tcard .en{color:var(--ink2);max-width:36ch;text-wrap:balance}.tsay{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:12px 3px}.tsay .tok{padding:0 1px}.tsay b{display:flex}.tsay i{display:grid;justify-items:center;gap:3px;width:1.32em;font-style:normal}.tsay svg{width:100%;height:auto;max-width:28px}.tsay path{fill:none;stroke:var(--tint);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}.tsay circle{fill:var(--tint)}.tsay .pu{margin-left:-.35em}
+.tcard.covered{min-height:84px}.tcard.covered .tline,.tcard.covered .en{display:none}.tcard .tpeek{position:absolute;inset:0;margin:auto;height:44px;width:max-content}.tcard:not(.veil) .tpeek{display:none}
 .tqa{display:flex;gap:12px;align-items:flex-start;padding:2px 2px 0}.tqa .zh{font-size:calc(20px*var(--z))}.tq>.tcue{font-size:var(--t-sm);color:var(--muted);margin:-6px 2px -6px}.tqa>div{flex:1}.tqa .en{margin-top:6px;color:var(--ink2);font-size:15px}
 .tmicw{display:grid;justify-items:center;gap:10px;padding:10px 0 2px}.tstate{font-size:var(--t-sm);color:var(--muted)}
 .tmic{position:relative;width:84px;height:84px;border-radius:50%;display:grid;place-items:center;font-size:32px;background:linear-gradient(light-dark(#2e2e31,#ffffff),light-dark(#101011,#e2e2e5));color:light-dark(#fff,#111112);box-shadow:0 14px 28px -14px var(--shade);transition:transform var(--d-base) var(--spring-soft)}

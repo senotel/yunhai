@@ -9,6 +9,7 @@ import { top } from './ui.js';
 import { noteAnswer } from './activity.js';
 import { speedNow, speedText } from './speed.js';
 import { $, D, main, esc, seg, line, say, plain, openSheet, closeSheet } from './core.js';
+import { onCamp, allWords, PACK } from './camp.js';
 import { LEVELS, levelNote, fromRow, levelMap, offered, pickLevel, verdict, xpFor } from './tools-level.js';
 
 /* ---------- what is remembered ---------- */
@@ -30,18 +31,19 @@ const json = u => fetch(u).then(r => { if (!r.ok) throw new Error(u + ' ' + r.st
 export const index = () => ixP ||= json('data/tools.json').then(d => { d.map = levelMap(d.lv); IX = d; return d; }).catch(e => { ixP = null; throw e; });
 const graded = k => files[k] ||= json(`data/tools${k}.json`).then(rows => rows.map(fromRow)).catch(e => { delete files[k]; throw e; });
 export const gradedAll = () => Promise.all([graded('3'), graded('4')]).then(a => a.flat());
-export const known = () => D.words.filter(w => !w.own && state.cards[w.k]);
+export const known = () => allWords().filter(w => state.cards[w.k]);
+const inLevel = lv => x => lv === '3' ? x <= 3 : x === +lv;   // 3 holds everything up to it
 const course = () => D.words.filter(w => !w.own && w.s);
-export const counts = () => ({ 3: IX?.n[3] ?? 99, 4: IX?.n[4] ?? 99, 5: course().length, mine: known().length, me: known().filter(w => w.s).length });
-export const levels = () => offered(counts());
+export const counts = () => ({ 1: IX ? IX.w.filter(x => x[2] === 1).length : 99, 2: IX ? IX.w.filter(x => x[2] === 2).length : 99, 3: IX?.n[3] ?? 99, 4: IX?.n[4] ?? 99, 5: course().length, mine: known().length, me: known().filter(w => w.s).length });
+export const levels = () => offered(counts(), 30, onCamp());
 export const level = () => pickLevel(T.lv, levels());
 export const topics = () => D.outline.map(t => [t.n, t.en]);
 export const topicName = () => D.outline.find(t => t.n === +T.topic)?.en || '';
 // The sentences of the chosen level, of the chosen topic when it has enough of them. list.wide says the topic was too thin.
 export async function sentences(min = 8) {
   const lv = level(); let all;
-  if (lv === '3' || lv === '4') all = await graded(lv);
-  else all = (lv === 'me' ? known().filter(w => w.s) : course()).map(w => ({ th: w.th, lv: 5, s: w.s, w }));
+  if (lv === '4') all = await graded(lv); else if (lv < 4) all = (await graded('3')).filter(x => inLevel(lv)(x.lv));
+  else all = (lv === 'me' ? known().filter(w => w.s) : course()).map(w => ({ th: w.camp ? PACK : w.th, lv: w.camp ? 1 : 5, s: w.s, w }));
   const mine = +T.topic ? all.filter(x => x.th === +T.topic) : all;
   if (mine.length >= min) return mine;
   const out = [...all]; out.wide = !!+T.topic; return out;
@@ -49,7 +51,7 @@ export async function sentences(min = 8) {
 // Words for the level: [{ w, p, g, th }]
 export function words() {
   const lv = level();
-  if (lv === '3' || lv === '4') return (IX?.w || []).filter(x => lv === '3' ? x[2] <= 3 : x[2] === 4).map(([w, p]) => ({ w, p, g: D.dict[w] || '', th: 0 })).filter(x => x.g);
+  if (lv <= 4) return (IX?.w || []).filter(x => inLevel(lv)(x[2])).map(([w, p]) => ({ w, p, g: D.dict[w] || '', th: 0 })).filter(x => x.g);
   const all = lv === 'me' ? known() : D.words.filter(w => !w.own), mine = +T.topic ? all.filter(w => w.th === +T.topic) : all;
   return mine.length >= 12 ? mine : all;
 }

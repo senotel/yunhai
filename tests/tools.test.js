@@ -16,13 +16,17 @@ test('no tool waits for a finished lesson', () => {
   }
   assert.match(readFileSync(new URL('../js/tools-kit.js', import.meta.url), 'utf8'), /const KEY = 'pomron\.tools'/);
 });
+test('someone on HSK 1 is given HSK 1 first, and never HSK 4 or 5', () => {
+  const at = n => ix.w.filter(w => w[2] === n).length, low = offered({ 1: at(1), 2: at(2), 3: ix.n[3], 4: ix.n[4], 5: words.length, mine: 0 }, 30, true);
+  assert.deepEqual(low, ['1', '2', '3']); assert.equal(pickLevel('', low), '1'); assert.equal(pickLevel('5', low), '1');
+});
 test('a new learner is offered HSK 3, 4 and 5, and "My words" only once there are some', () => {
   const fresh = offered({ 3: ix.n[3], 4: ix.n[4], 5: words.length, mine: 0 });
   assert.deepEqual(fresh, ['3', '4', '5']);
   assert.equal(pickLevel('', fresh), '4'); assert.equal(pickLevel('me', fresh), '4'); assert.equal(pickLevel('3', fresh), '3');
-  assert.deepEqual(offered({ 3: 500, 4: 500, 5: 1600, mine: MIN_MINE }), LEVELS.map(l => l[0]));
+  assert.deepEqual(offered({ 1: 90, 2: 90, 3: 500, 4: 500, 5: 1600, mine: MIN_MINE }), ['3', '4', '5', 'me']);
   assert.deepEqual(offered({ 3: 4, 4: 500, 5: 1600, mine: 0 }), ['4', '5'], 'a level with too little is hidden');
-  for (const [v] of LEVELS) assert.match(levelNote(v, { 3: 1, 4: 2, 5: 3, me: 4 }), /sentences\.$/);
+  for (const [v] of LEVELS) assert.match(levelNote(v, { 1: 1, 2: 1, 3: 1, 4: 2, 5: 3, me: 4 }), /sentences\.$/);
 });
 test('graded sentences are what their label says', () => {
   const map = levelMap(ix.lv);
