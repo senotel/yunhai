@@ -64,7 +64,7 @@ pairs, speaking, typing, sentences, meanings), ten words to a lesson. Words adde
 
 ## Natural Speech
 
-`js/natural.js`, `js/natural-steps.js`: a switch (off by default) on Learn and in every Settings panel. On, it adds (1) one everyday line under an answer whose sentence or word has one, once a lesson; (2) Side Trails: one or two optional lessons of about two minutes that leave the road after the stop whose words they use. They never count toward finishing a chapter. The exam's line always comes first and is never called wrong; the reason says who says the other, and when. To add one: a pair in `PAIRS`, a trail in `TRAILS`, a recording in the pack `nat`, then the tests. The pairs have not yet been read by a native speaker.
+`js/natural.js`, `js/natural-steps.js`: a switch (off by default) on Learn and in every Settings panel. On, it adds (1) one everyday line under a right answer whose sentence or word has one, once a lesson; (2) Side Trails: one or two optional lessons of about two minutes that leave the road after the stop whose words they use. They never count toward finishing a chapter. The exam's line always comes first and is never called wrong; the reason says who says the other, and when. To add one: a pair in `PAIRS`, a trail in `TRAILS`, a recording in the pack `nat`, then the tests. The pairs have not yet been read by a native speaker.
 
 ## Parts and minutes
 
