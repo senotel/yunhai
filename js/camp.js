@@ -72,7 +72,9 @@ export const steps = k => ({
   ...wonders(k),
   ...meet(k, alive),
   film(st, _, el, foot) {
-    el.innerHTML = ''; import('./overture.js').then(m => { if (el.isConnected) m.opening({ done: () => { if (el.isConnected) k.next(); } }); }, () => k.next());
+    // under the film, and there for whoever comes back a step: its first picture, to watch it again, and the way on
+    el.innerHTML = `<button class="fagain" aria-label="Watch the film"><img src="film/start.jpg" alt=""><i>${icon('play')}</i></button>`; k.cont(foot);
+    const roll = () => import('./overture.js').then(m => { if (el.isConnected) m.opening({ done: () => { if (el.isConnected) k.next(); } }); }, () => k.next()); el.firstChild.onclick = roll; roll();
   },
   arrive(st, _, el, foot) {
     const x = k.run().u.places[st.n]; el.innerHTML = `<div class="arw"><h1>${esc(x.h)}</h1><p>${esc(x.l)}</p></div>`; k.cont(foot, x.go || 'Go in');
