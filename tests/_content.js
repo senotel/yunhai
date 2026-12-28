@@ -182,7 +182,7 @@ function checkStop(q, id, u, audio) {
     // two of its words at most are recalled from their meaning, well after they were shown
     const sp = q.filter(s => s.type === 'spell'); assert.ok(sp.length <= 2, where); for (const s of sp) assert.ok(q.indexOf(s) - q.findIndex(x => x.type === 'word' && x.k === s.k) > 4, `${where}: ${s.k} is recalled too soon`);
   }
-  const only = (...ts) => assert.ok(q.every(s => s.due || ts.includes(s.type)), `${where}: ${types}`);
+  const only = (...ts) => assert.ok(q.every(s => s.due || s.hand || ts.includes(s.type)), `${where}: ${types}`);
   if (id === 'p1') { only('pairs', 'listen', 'hear', 'type'); for (const k of G[0]) assert.ok((!audio || has(k, 'listen') || q.some(s => s.type === 'pairs' && s.ks.includes(k))) && has(k, 'type'), `${where}: ${k} is not heard and typed`); }
   if (id === 'p2') { only('order', 'chat', 'reply', 'meaning', 'spell'); for (const k of [...G[0], ...G[1]]) assert.ok(q.some(s => ['order', 'spell'].includes(s.type) && s.k === k) || stepsFor('l' + (G[0].includes(k) ? 1 : 2), u, byKey, ctxOf(units.indexOf(u), seeded(1))).some(s => s.type === 'order' && s.k === k), `${where}: ${k} is never built`); }
   if (id === 'p3') {
@@ -241,7 +241,7 @@ light('no exercise comes twice in a chapter, except in its review stops', () => 
       const q = stepsFor(n.n, u, byKey, ctxOf(i, rnd)), mine = new Set();
       for (const s of q) for (const a of asks(s, u, byKey)) {
         // (the story writes the chapter's two weakest words from memory once more: recall after a pause, as in the review stops)
-        if (!n.review && !(n.n === 's' && s.type === 'spell')) assert.ok(!seen.has(a), `${u.id}.${n.n} repeats “${a}” from ${seen.get(a)}`);
+        if (!n.review && !(s.type === 'write' && s.all) && !(n.n === 's' && s.type === 'spell')) assert.ok(!seen.has(a), `${u.id}.${n.n} repeats “${a}” from ${seen.get(a)}`);
         if (s.type !== 'speak') assert.ok(!mine.has(a) || n.review, `${u.id}.${n.n} asks “${a}” twice`);
         mine.add(a);
       }

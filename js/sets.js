@@ -22,6 +22,8 @@ const cardsOf = s => (s.items || []).map(keyOf).filter(k => D.byKey[k]);
 const dueOf = s => { const now = Date.now(); return cardsOf(s).filter(k => state.cards[k] && state.cards[k].due <= now); };
 const sub = s => { const n = cardsOf(s).length, d = dueOf(s).length; return n ? `${n} card${n === 1 ? '' : 's'}${d ? ` · ${d} due` : ''}` : 'No cards yet'; };
 export function newSet(name = '', items = []) { const id = uid(), n = liveSets().length + 1; state.sets[id] = { name: name || `My set ${n}`, c: Date.now(), t: Date.now(), items }; save(); ownCards(); return id; }
+// flashcards: every word added from the dictionary goes to one set of the learner's own, made the first time it is needed
+export const dictSet = make => { const s = liveSets().find(x => x.src === 'cloud'); if (s || !make) return s ? state.sets[s.id] : null; const id = newSet('From the dictionary'); state.sets[id].src = 'cloud'; return state.sets[id]; };
 export function toggleIn(id, k) { const s = state.sets[id]; if (!s) return false; const i = s.items.indexOf(k), on = i < 0; on ? s.items.push(k) : s.items.splice(i, 1); touch(s); return on; }
 
 /* ---------- on the Cards tab ---------- */

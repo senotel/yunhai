@@ -11,6 +11,7 @@ import { streaks } from './streak.js';
 import { calendar } from './progress.js';
 import { avatar, news, markRead } from './settings.js';
 import { addToSetBtn } from './sets.js';
+import { tagChip } from './tag-chip.js';
 import { memoryBlock, bindMemory } from './memory.js';
 import { libOf, plain, $, $$, D, main, esc, photo, thumb, sentence, pos, say, slow, starBtn, starred, seg, loadTheme, loadMore, nodeIds, done, openSheet, xp } from './core.js';
 import { navCard } from './navigator.js';
@@ -127,7 +128,7 @@ export function openWord(k, dir = '', list, pick) {
   const side = (d, o) => `<button class="${d < 0 ? 'prev' : 'next'}" ${o ? `data-k="${esc(o.k)}"` : 'disabled'} aria-label="${d < 0 ? 'Previous' : 'Next'} word${o ? ', ' + esc(o.w) : ''}">${d < 0 ? icon('left') : ''}<span lang="zh-CN">${esc(o?.w || '')}</span>${d > 0 ? icon('right') : ''}</button>`;
   const sh = openSheet(`<article class="word ${dir}" data-k="${esc(k)}">
     <header class="whead"><p class="pin">${esc(w.p)}</p><h2 lang="zh-CN">${esc(w.w)}</h2><div class="says">${say(read1(w.w, w.p))}${slow(read1(w.w, w.p))}${starBtn(w.k)}</div></header>
-    <p class="gl">${esc(w.g)}</p><p class="fine">${[pos(w.pos), when].filter(Boolean).map(esc).join(' · ')}</p>${addToSetBtn(k)}
+    <p class="gl">${esc(w.g)}</p><p class="fine">${[pos(w.pos), when].filter(Boolean).map(esc).join(' · ')}</p><div class="wtag">${tagChip({ k, w: w.w })}</div>${addToSetBtn(k)}
     <h3>In a sentence</h3><div class="wsents">${sentence(w.s, { slow: true })}</div><div class="wlib"></div><div class="wchars"></div>
     <p class="fine from">Chapter ${u.i + 1} · ${esc(u.en)}</p></article>
     ${i >= 0 && hits.length > 1 ? `<nav class="wnav" aria-label="Other words">${side(-1, D.byKey[hits[i - 1]])}<span class="num">${(i + 1).toLocaleString()} of ${hits.length.toLocaleString()}</span>${side(1, D.byKey[hits[i + 1]])}</nav>` : ''}`, 'wordsheet');

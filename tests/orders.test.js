@@ -31,3 +31,18 @@ test('a right order is right, a wrong one is wrong', () => {
   assert.equal(rightOrder('我要去医院看望外公', '我要去医院看望姥爷', eq, true), 'other');
   assert.equal(rightOrder('我要去医院看望外公', '我要去医院看望姥爷', eq), '');
 });
+
+test('a right answer that is not the usual one always comes with a reason', async () => {
+  const { whyUsual } = await import('../js/usual.js');
+  for (const [mine, usual] of [['谢谢老师', '老师，谢谢您'], ['我认识您很高兴', '认识您很高兴'], ['热烈', '热情']]) { const w = whyUsual(mine, usual); assert.ok(typeof w === 'string' && (w === '' || w.length > 12 && w.length < 180), `${mine}: ${w}`); }
+});
+test('a word’s tag follows what the learner says and what happens after', async () => {
+  globalThis.addEventListener ||= () => {}; globalThis.localStorage ||= { getItem: () => null, setItem() {}, removeItem() {} };
+  const { state } = await import('../js/store.js'), { tagOf } = await import('../js/tag-chip.js'), day = 864e5, now = Date.now(), k = 'x', keep = [state.cards, state.log, state.tags];
+  Object.assign(state, { cards: {}, log: [], tags: {} }); assert.equal(tagOf(k), -1);
+  state.cards = { x: { s: 3, t: now, due: now } }; assert.equal(tagOf(k), 0);
+  state.log = [[k, now - 9 * day, 1, 1, 'listen']]; assert.equal(tagOf(k), 1, 'missed last time: fading');
+  state.tags = { x: { v: 2, t: now - 8 * day } }; assert.equal(tagOf(k), 2);
+  state.log.push([k, now - 5 * day, 3, 1, 'listen']); assert.equal(tagOf(k), 1); state.log.push([k, now - 2 * day, 3, 1, 'listen']); assert.equal(tagOf(k), 0);
+  [state.cards, state.log, state.tags] = keep;
+});

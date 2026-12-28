@@ -3,6 +3,7 @@ import { speak, loadVoice, everyVoice, warm, read1 } from './audio.js';
 import { isPunct, NODES, CHARS, GRAM, nodesOf } from './exercises.js';
 import { icon } from './icons.js';
 import { sfx } from './sfx.js';
+import { tagChip } from './tag-chip.js';
 import { streaks } from './streak.js';
 import { fades } from './learn-memory.js';
 import { sheetDrag } from './sheet-drag.js';
@@ -199,7 +200,7 @@ function showPop(el) {
   // exactly this word is outlined while its bubble is open, and it is said at once
   $$('.tok.sel').forEach(x => x.classList.remove('sel')); el.classList.add('sel'); speak(read1(t, el.dataset.p));
   if (pop.parentNode !== host) host.append(pop);
-  pop.innerHTML = `<div class="ph"><span class="pw"><small>${esc(el.dataset.p)}</small><b lang="zh-CN">${esc(t)}</b></span>${!name && levelOf(t, el.dataset.p) ? `<em class="plv num">HSK ${levelOf(t, el.dataset.p)}</em>` : ''}${say(read1(t, el.dataset.p))}${w ? starBtn(w.k) : ''}</div><p>${w && taught && pos(w.pos) ? `<i>${esc(pos(w.pos))}</i> ` : ''}${esc(g || 'No entry')}</p>${more.length ? `<div class="also"><b>It can also mean</b>${more.slice(0, 4).map(([r, m]) => `<span>${r ? `<i>${esc(r)}</i> ` : ''}${esc(m)}</span>`).join('')}</div>` : ''}`;
+  pop.innerHTML = `<div class="ph"><span class="pw"><small>${esc(el.dataset.p)}</small><b lang="zh-CN">${esc(t)}</b></span>${!name && levelOf(t, el.dataset.p) ? `<em class="plv num">HSK ${levelOf(t, el.dataset.p)}</em>` : ''}${say(read1(t, el.dataset.p))}${w ? starBtn(w.k) : ''}</div><p>${w && taught && pos(w.pos) ? `<i>${esc(pos(w.pos))}</i> ` : ''}${esc(g || 'No entry')}</p>${more.length ? `<div class="also"><b>It can also mean</b>${more.slice(0, 4).map(([r, m]) => `<span>${r ? `<i>${esc(r)}</i> ` : ''}${esc(m)}</span>`).join('')}</div>` : ''}${g && !name ? `<div class="ptag">${tagChip({ k: w?.k, w: t, p: el.dataset.p, g })}</div>` : ''}`;
   pop.hidden = false; pop.style.left = pop.style.top = '0'; pop.style.animation = 'none';
   // inside a sheet "fixed" is measured from the sheet, so find where 0,0 really is; the bubble then grows out of the word
   const o = pop.getBoundingClientRect(), r = el.getBoundingClientRect(), mid = r.left + r.width / 2;

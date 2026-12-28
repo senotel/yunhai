@@ -20,6 +20,7 @@ import { streakPage, xpPage } from './progress.js';
 import { settings, inbox, applyPrefs, unread } from './settings.js';
 import { setPage, ownCards } from './sets.js';
 import { filmWords } from './made.js';
+import './tag.js';
 import { tabAt } from './tabs.js';
 import { show } from './tab-badge.js';
 import { paintDisplay } from './display.js';

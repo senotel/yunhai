@@ -210,7 +210,11 @@ export function stepsFor(node, unit, byKey, ctx = {}) {
   // ctx.owed: words of this chapter that moved into a New words stop the learner had already finished, so they were
   // never shown. The next stop opened shows them first (a New word card marked late, then its meaning), before its own steps.
   ctx = { ...ctx };
-  const p0 = plan(node, unit, byKey, ctx), shown = p0.findIndex(s => s.type !== 'lead' && s.type !== 'hook');
+  const p0 = plan(node, unit, byKey, ctx);
+  // the word a lesson ended on by hand comes back in the practice stop after it, written from memory halfway through
+  const hp = /^p([12])$/.exec(node), hw = hp && byKey[unit.lessons[hp[1] - 1]?.hand], hc = hw && [...hw.w].find(c => (ctx.strokes || new Set()).has(c));
+  if (hc && p0.length > 5) { const st = { type: 'write', k: hw.k, c: hc, all: 1, stage: 'word', hand: 1 }, mid = Math.floor(p0.length / 2), at = [mid, mid + 1, mid - 1, mid + 2, mid - 2].find(i => i > 0 && i < p0.length && p0[i - 1]?.k !== hw.k && p0[i]?.k !== hw.k); if (at) p0.splice(at, 0, st); }
+  const shown = p0.findIndex(s => s.type !== 'lead' && s.type !== 'hook');
   // ctx.warm: words of this chapter last seen on an earlier day and not yet safe. A night later they are asked for from their
   // meaning, before anything new. (Not at the pit stops, which go over everything anyway.)
   const warm = 'lpdxks'.includes(node[0]) ? (ctx.warm || []).map(k => byKey[k]).filter(w => w?.u === unit.id && !p0.some(s => s.type === 'word' && s.k === w.k || (s.type === 'spell' || s.type === 'type') && s.k === w.k)).slice(0, 3).map(w => ({ ...ctx.recall(w), warm: 1 })) : [];

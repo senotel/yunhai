@@ -13,7 +13,8 @@ import { stop, read1 } from './audio.js';
 import { icon } from './icons.js';
 import { top } from './ui.js';
 import { waitLabel } from './srs.js';
-import { liveSets, newSet, ownCards } from './sets.js';
+import { dictSet, ownCards } from './sets.js';
+import { tagChip } from './tag-chip.js';
 import { $, $$, D, main, esc, say, slow, pos, toast, openSheet, glide } from './core.js';
 import { C, flag, knownWords, setFlag, looked, keep } from './cloud-store.js';
 import { loadLex, levelName } from './cloud-lex.js';
@@ -187,8 +188,6 @@ function list(key) {
 
 /* ---------- one word ---------- */
 const KIND = { surname: 'surname', name: 'name', variant: 'another way to write', measure: 'measure word', old: 'older use', note: 'note' };
-// flashcards: every word added from the dictionary goes to one set of the learner's own, made the first time it is needed
-const dictSet = make => { const s = liveSets().find(x => x.src === 'cloud'); if (s || !make) return s ? state.sets[s.id] : null; const id = newSet('From the dictionary'); state.sets[id].src = 'cloud'; return state.sets[id]; };
 const cardKey = w => courseWord(w)?.k || null;
 const inCards = w => { const s = dictSet(false), k = cardKey(w); return !!s && s.items.some(it => k ? it === k : typeof it === 'object' && it.f === w); };
 function toggleCard(e) {
@@ -196,6 +195,7 @@ function toggleCard(e) {
   if (on) s.items.push(k || { id: 'd' + Date.now().toString(36), f: e.w, p: e.p, m: e.senses.slice(0, 2).map(x => x.g).join('; ') }); else s.items.splice(i, 1);
   s.t = Date.now(); save(); ownCards(); return on;
 }
+const ownKey = w => { const it = dictSet(false)?.items.find(x => typeof x === 'object' && x.f === w); return it ? '~' + it.id : ''; };
 async function word(w) {
   stop();
   main.innerHTML = `<div class="page subp cl tin cword">${top('Dictionary', { back: '#cloud.dictionary', right: starFor(w) })}<div class="dbody"><p class="none">Opening…</p></div></div>`;
@@ -214,7 +214,7 @@ async function word(w) {
   const sent = s => `<div class="dsent">${say(s.t.join(''), 'Play the sentence')}<div>${zline(s.t, s.p, { cls: 's', mark: s.i >= 0 ? [s.i] : [] })}<p class="en"${put(s.t) ? ` lang="${esc(TALK.c)}" dir="auto"` : ''}>${esc(put(s.t) || s.e)}</p></div></div>`;
   body.innerHTML = `<header class="dhead"><p class="dpin">${esc(e.p)}</p><h2 lang="zh-CN" class="${[...e.w].length > 4 ? 'long' : ''}">${esc(e.w)}</h2>
       <div class="dmeta">${lv(e.level)}${e.pos && pos(e.pos) ? `<span>${esc(pos(e.pos))}</span>` : ''}${e.t ? `<span>${T('Traditional')} <b lang="zh-Hant">${esc(e.t)}</b></span>` : ''}</div>
-      <div class="says">${say(read1(e.w, e.p))}${slow(read1(e.w, e.p))}</div></header>
+      <div class="says">${say(read1(e.w, e.p))}${slow(read1(e.w, e.p))}${tagChip({ k: c?.k || ownKey(e.w), w: e.w, p: e.p, g: senses.slice(0, 2).map(x => x.g).join('; ') })}</div></header>
     <div class="dmh"><h3>${T(senses.length === 1 ? 'Meaning' : 'Meanings')}</h3>${langBtn()}</div>
     <ol class="dsenses${senses.length === 1 ? ' one' : ''}">${senses.map((s, k) => `<li><p class="dg"${mineOf(k) ? ` lang="${esc(TALK.c)}" dir="auto"` : ''}>${esc(mineOf(k) || s.g)}${s.kind && KIND[s.kind] ? ` <i>${T(KIND[s.kind])}</i>` : ''}${s.t && s.t !== e.t ? ` <i lang="zh-Hant">${esc(s.t)}</i>` : ''}</p>${(s.x || []).slice(0, 2).map(sent).join('')}</li>`).join('') || '<li><p class="dg">Meaning on its way</p></li>'}</ol>
     ${e.also?.length ? `<p class="fine dalso">Comes back with a further use at ${e.also.map(levelName).join(', ')}.</p>` : ''}

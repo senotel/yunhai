@@ -29,6 +29,7 @@ import { scoreCard } from './word-score.js';
 import { toneRow } from './tone-shape.js';
 import { toneKey } from './tools-level.js';
 import { rightOrder } from './orders.js';
+import { whyUsual } from './usual.js';
 import { alive, steps as campSteps, queue as campQueue } from './camp.js';
 
 let run = null, live = 0, quietUntil = 0, pct = 0;
@@ -232,7 +233,12 @@ const next = () => { closeSheet(); run.way = 1; run.i++; draw(); };
 function cont(foot, label = 'Continue') { foot.innerHTML = `<button class="btn main go">${label}</button>`; $('.go', foot).onclick = next; }
 
 /* ---------- the answer sheet ---------- */
-const PRAISE = ['Correct', 'Nicely done', 'Spot on', 'Exactly', 'Well done', 'That’s it'];
+// What a right answer is met with says what was done well, and is never the same twice running.
+const PRAISE = { any: ['Correct', 'Nicely done', 'Spot on', 'Exactly', 'That’s it', 'You’ve got it', 'Lovely', 'Right again'], ear: ['Good ear', 'You heard it', 'Well heard'], made: ['You built that yourself', 'That reads well', 'Just right', 'Well put'], hard: ['From memory, nicely done', 'You remembered it', 'It’s sticking'], back: ['You got it this time', 'Now it’s yours', 'That one came back'], ink: ['Beautifully written', 'Lovely strokes', 'That looks good'], inked: ['You wrote it', 'That’s one more in your hand', 'Every stroke is there'] };
+const MISS = ['Not quite', 'Not this time', 'Good try', 'Here’s the one'];
+let said = '';
+const pickOf = a => { const o = a.filter(x => x !== said); return said = o[(run.i + run.right) % o.length]; };
+const praise = st => { const t = st.type, n = run.i + run.right, own = st.again ? 'back' : /^(spell|type)$/.test(t) ? 'hard' : /^(order|chat|join)$/.test(t) ? 'made' : /^(listen|tone|tones|hear)$/.test(t) ? 'ear' : ''; return pickOf(own && (st.again || n % 2) ? PRAISE[own] : PRAISE.any); };
 const MARK = ok => `<i class="tick">${icon(ok ? 'yes' : 'no')}</i>`;
 // body: [{ s, who }] sentences to show in full, or plain HTML
 // fix: the words of s the learner did not get, shown in the colour of a right answer (and heavier, underlined)
@@ -255,7 +261,7 @@ function builtMine(given, s, off) {
   return { mine: { lab: 'You built', html: `<div class="fl"><div><span class="zh built" lang="zh-CN">${given.map((t, i) => `<span class="tok${off.includes(i) ? ' off' : ''}"><b>${esc(t)}</b></span>`).join('')}</span></div></div>` }, why };
 }
 // Another right way to put it: the learner's own line stays on top, the one the course teaches under it.
-const alsoRight = x => ({ mine: { also: 1, lab: 'Yours is right', html: `<p class="zh built" lang="zh-CN">${esc(bare(x))}</p>` } });
+const alsoRight = (x, s) => ({ mine: { also: 1, why: whyUsual(x, plain(s)), lab: 'Yours is right', html: `<p class="zh built" lang="zh-CN">${esc(bare(x))}</p>` } });
 // rest: the other options, each with its meaning, kept under one tap ("All answers")
 // aloud: the Chinese of the right answer. Every answer has one: it is said at once, and again from the button beside the verdict. Several lines are joined by a line break.
 function judge(ok, foot, body, { retry = true, override = false, title, voice: aloud, mine, why, rest, ctx, own } = {}) {
@@ -272,8 +278,8 @@ function judge(ok, foot, body, { retry = true, override = false, title, voice: a
   run.combo = ok ? (run.combo || 0) + 1 : 0;
   chime(ok ? 'yes' : 'no'); if (ok) bar(true);
   foot.className = 'foot result ' + (ok ? 'yes' : 'no'); settled();
-  foot.innerHTML = `<button class="grab" aria-label="Hide the answer" aria-expanded="true"><i></i></button><div class="res" role="status"><div class="rh">${MARK(ok)}<strong>${title || (!ok ? 'Not quite' : [3, 5, 8, 12].includes(run.combo) ? `${run.combo} in a row` : PRAISE[run.i % PRAISE.length])}</strong>${aloud ? say(aloud) : ''}</div>
-    <div class="full">${!ok && mine ? `<p class="lab yours">${icon('no')}${mine.lab}</p><div class="mineb">${mine.html}</div>${why && own ? `<p class="why">${esc(why)}</p>` : ''}` : ''}${ok && mine?.also ? `<p class="lab right1">${icon('yes')}${mine.lab}</p><div class="mineb">${mine.html}</div><p class="lab">Another way to say it</p>` : ''}${!ok && body && (!title || mine) ? `<p class="lab right1">${icon('yes')}Correct answer</p>` : ''}${Array.isArray(body) ? full(body) : body || ''}${!ok && why && !(own && mine) ? `<p class="why">${esc(why)}</p>` : ''}${ctx || ''}${G.by[st.gid] ? `<button class="lit gx" data-g="${st.gid}">${icon('tip')}Explain ${esc(G.by[st.gid].t)}</button>` : ''}${rest?.length ? `<button class="lit alla" aria-expanded="false">${icon('down')}All answers</button><div class="allb" hidden>${rest.map(h => `<div class="alli">${h}</div>`).join('')}</div>` : ''}</div></div>
+  foot.innerHTML = `<button class="grab" aria-label="Hide the answer" aria-expanded="true"><i></i></button><div class="res" role="status"><div class="rh">${MARK(ok)}<strong>${title || (!ok ? pickOf(MISS) : [3, 5, 8, 12].includes(run.combo) ? `${run.combo} in a row` : praise(st))}</strong>${aloud ? say(aloud) : ''}</div>
+    <div class="full">${!ok && mine ? `<p class="lab yours">${icon('no')}${mine.lab}</p><div class="mineb">${mine.html}</div>${why && own ? `<p class="why">${esc(why)}</p>` : ''}` : ''}${ok && mine?.also ? `<p class="lab right1">${icon('yes')}${mine.lab}</p><div class="mineb">${mine.html}</div><p class="lab">${mine.why && /^Yours is/.test(mine.why) ? 'Also common' : 'Preferred answer'}</p>` : ''}${!ok && body && (!title || mine) ? `<p class="lab right1">${icon('yes')}Correct answer</p>` : ''}${Array.isArray(body) ? full(body) : body || ''}${ok && mine?.why ? `<p class="why">${esc(mine.why)}</p>` : ''}${!ok && why && !(own && mine) ? `<p class="why">${esc(why)}</p>` : ''}${ctx || ''}${G.by[st.gid] ? `<button class="lit gx" data-g="${st.gid}">${icon('tip')}Explain ${esc(G.by[st.gid].t)}</button>` : ''}${rest?.length ? `<button class="lit alla" aria-expanded="false">${icon('down')}All answers</button><div class="allb" hidden>${rest.map(h => `<div class="alli">${h}</div>`).join('')}</div>` : ''}</div></div>
     <div class="rf"><button class="dnmore" aria-label="Scroll down" tabindex="-1">${icon('down')}</button>${!ok && override ? '<button class="btn soft ovr">I was right</button>' : ''}<button class="btn ${ok ? 'good' : 'main'} go">Continue</button></div>`;
   $('.go', foot).onclick = next; $('.go', foot).focus({ preventScroll: true });
   const aa = $('.alla', foot), lits = $$('.full .lit:not(.alla)', foot).filter(l => !l.closest('.allb'));
@@ -292,7 +298,7 @@ function judge(ok, foot, body, { retry = true, override = false, title, voice: a
 // Nothing behind the sheet is ever sliced by its edge: what it would cut in two steps out of sight, and is back as soon as there is room. (A picture may go under.)
 function tuck(step, foot) {
   const all = $$('button,p,h1,h2,h3,small,li,svg,.bub,.zh,.pin,.face,.tok,.tag,.gap', step), of = all.filter(e => !all.some(o => o !== e && o.contains(e) && o.offsetHeight < 200));
-  const look = () => { if (!foot.isConnected || step.closest('.out')) return; const top = foot.getBoundingClientRect().top; for (const [e, r] of of.map(e => [e, e.getBoundingClientRect()])) e.classList.toggle('tucked', r.height > 0 && r.top < top - 1 && r.bottom > top + 1); };
+  const look = () => { if (!foot.isConnected || step.closest('.out')) return; const top = foot.getBoundingClientRect().top; for (const [e, r] of of.filter(e => !e.closest('.pad')).map(e => [e, e.getBoundingClientRect()])) e.classList.toggle('tucked', r.height > 0 && r.top < top - 1 && r.bottom > top + 1); };
   new ResizeObserver(look).observe(foot); foot.addEventListener('animationend', look, { once: true });
   addEventListener('scroll', function on() { if (foot.isConnected) look(); else removeEventListener('scroll', on); }, { passive: true });
 }
@@ -630,7 +636,7 @@ const STEPS = {
       t.onkeydown = e => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); if (!go.disabled) go.click(); } };
     };
     go.onclick = () => {
-      b.lock(); const t = $('.typed', el), how = rightOrder(bare(now), bare(want), same, !!t), ok = !!how; let fix = null, mw = how === 'other' ? alsoRight(now) : {};
+      b.lock(); const t = $('.typed', el), how = rightOrder(bare(now), bare(want), same, !!t), ok = !!how; let fix = null, mw = how === 'other' ? alsoRight(now, s) : {};
       // wrong: the tiles (or typed characters) that are not right are marked where they stand; the answer shows what was needed
       if (t && !ok) { const d = typedDiff(now, s); fix = d.fix; mw = { mine: { lab: 'You wrote', html: `<div class="fl"><div><span class="zh built" lang="zh-CN">${d.html}</span></div></div>` } }; t.outerHTML = `<div class="typed shown" lang="zh-CN">${d.html}</div>`; } else if (t) t.disabled = true;
       else if (!ok) { const d = sentDiff(got, s); b.mark(d.off); fix = d.fix; mw = builtMine(got, s, d.off); }
@@ -642,7 +648,7 @@ const STEPS = {
     el.innerHTML = `${ask('Complete the chat using <mark>all the words</mark>')}<div class="talk">${turn(c.a, 'l')}<div class="turn r"><div class="bub ans"><div class="tray"></div></div>${hintBtns(plain(c.b))}</div></div><div class="tiles"></div>`;
     const go = checkBtn(foot); let now = [];
     const b = board(st, $('.ans .tray', el), $('.tiles', el), { grow: $('.ans', el), onChange: ws => { now = ws; go.disabled = ws.length !== st.tiles.length; $('.ans', el).classList.toggle('has', !!ws.length); } });
-    go.onclick = () => { b.lock(); const how = rightOrder(bare(now.join('')), bare(plain(c.b)), same), ok = !!how, d = ok ? null : sentDiff(now, c.b); if (d) b.mark(d.off); $('.ans', el).classList.add(ok ? 'good' : 'bad'); judge(ok, foot, ok ? [{ s: c.a, who: 'A' }, { s: c.b, who: 'B' }] : [{ s: c.b, who: 'B', fix: d.fix }, { s: c.a, who: 'A' }], { override: true, voice: plain(c.b), ...(d ? builtMine(now, c.b, d.off) : how === 'other' ? alsoRight(now.join('')) : {}) }); };
+    go.onclick = () => { b.lock(); const how = rightOrder(bare(now.join('')), bare(plain(c.b)), same), ok = !!how, d = ok ? null : sentDiff(now, c.b); if (d) b.mark(d.off); $('.ans', el).classList.add(ok ? 'good' : 'bad'); judge(ok, foot, ok ? [{ s: c.a, who: 'A' }, { s: c.b, who: 'B' }] : [{ s: c.b, who: 'B', fix: d.fix }, { s: c.a, who: 'A' }], { override: true, voice: plain(c.b), ...(d ? builtMine(now, c.b, d.off) : how === 'other' ? alsoRight(now.join(''), c.b) : {}) }); };
     voice(el, plain(c.a), '.turn .say');
   },
   reply(st, _, el, foot) {
@@ -741,10 +747,14 @@ const STEPS = {
         // tracing and writing over the fading outline are practice: nothing is marked, the next step follows
         if (sg === 'trace' || sg === 'fade') return setTimeout(() => { if (box.isConnected && live === run.i) next(); }, 700);
         if (blind) $('.wordhead h2', el).textContent = w.w;   // written: now it can be seen
-        judge(slips < 5 * cs.length, foot, gloss(w), { retry: false, voice: w.w });
+        // a character that stands on the page is right; many slips only mean that the word comes back sooner
+        if (slips >= 5 * cs.length) run.hint = true;
+        judge(true, foot, gloss(w), { retry: false, voice: w.w, title: pickOf(slips ? slips < 3 * cs.length ? PRAISE.ink : PRAISE.inked : ['Every stroke right', ...PRAISE.ink]) });
+        // what was written stays in view: it moves up into the room above the answer
+        requestAnimationFrame(() => { const p = box.parentNode, r = p.getBoundingClientRect(), top = Math.max(...$$('.wordhead,.gl.center,.cparts,.wsent', el).map(x => x.getBoundingClientRect().bottom)) + 12, end = innerHeight - foot.offsetHeight - 14, k = Math.max(.4, Math.min(1, (end - top) / r.height)); p.style.cssText += `;transition:transform .55s cubic-bezier(.22,1,.36,1);transform:translateY(${Math.min(0, (top + end) / 2 - r.top - r.height / 2)}px) scale(${k})`; });
       }, onCorrectStroke: d => { if (sg === 'fade' && d.strokesRemaining <= Math.ceil((d.strokeNum + 1 + d.strokesRemaining) / 2)) hw.hideOutline(); } });
       const live = run.i;
-      const make = () => { box.innerHTML = ''; hw = HW.create(box, cs[at], { width: px, height: px, padding: px * .06, charDataLoader: (c, ok) => ok(run.ink[c]), showCharacter: false, strokeAnimationSpeed: 1.8, delayBetweenStrokes: 220, showOutline: sg !== 'memory' && sg !== 'word', strokeColor: dark, outlineColor: 'rgba(136,136,136,.3)', drawingColor: dark, drawingWidth: 22, highlightColor: '#ba163f', showHintAfterMisses: sg === 'trace' ? 1 : sg === 'memory' || sg === 'word' ? 3 : 2, leniency: sg === 'trace' ? 1.6 : 1.35 }); if (sg === 'trace') demo(); else quiz(); };
+      const make = () => { box.innerHTML = ''; hw = HW.create(box, cs[at], { width: px, height: px, padding: px * .06, charDataLoader: (c, ok) => ok(run.ink[c]), showCharacter: false, strokeAnimationSpeed: 1.8, delayBetweenStrokes: 220, showOutline: sg !== 'memory' && sg !== 'word', strokeColor: dark, outlineColor: 'rgba(136,136,136,.3)', drawingColor: dark, drawingWidth: 22, highlightColor: '#ba163f', showHintAfterMisses: sg === 'trace' ? 1 : 2, markStrokeCorrectAfterMisses: 4, leniency: sg === 'trace' ? 2.1 : 1.8 }); if (sg === 'trace') demo(); else quiz(); };
       make();
       $('.eye', foot).onclick = () => demo();
       // the strokes are shown once; a touch on the pad ends the showing and the writing begins

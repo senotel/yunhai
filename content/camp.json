@@ -502,7 +502,7 @@
      "The arrival",
      "train",
      "Your first word",
-     ["arrive platform", "word 你好", "show two", "word 你", "meaning 你", "word 好", "listen 你好 你 好", "speak 你好 hi"]
+     ["arrive platform", "word 你好", "show two", "word 你", "meaning 你", "word 好", "listen 你好 你 好", "write 好 好 once", "speak 你好 hi"]
     ],
     [
      "The teahouse",
@@ -516,7 +516,7 @@
       "show guest",
       "meaning 谢谢",
       "listen 不客气 谢谢 你好",
-      "scene door",
+      "scene door", "write 你 你 once",
       "pairs 你好 谢谢 不客气 你 好",
       "speak 谢谢 tyy"
      ]
@@ -548,7 +548,7 @@
      "The old gate",
      "learn",
      "Greet with respect",
-     ["arrive gate", "word 老师", "meaning 老师", "word 您", "show heart", "listen 您 你 老师", "slot hi", "order th", "scene walk", "order nh", "slot ty", "order ty", "scene old", "speak 老师 th"]
+     ["arrive gate", "word 老师", "meaning 老师", "word 您", "show heart", "listen 您 你 老师", "write 您 您 once", "slot hi", "order th", "scene walk", "order nh", "slot ty", "order ty", "scene old", "speak 老师 th"]
     ],
     [
      "Ink",
@@ -572,7 +572,7 @@
       "show again",
       "listen 再见 谢谢 你好",
       "order tb",
-      "gist 再见 老师 谢谢",
+      "gist 再见 老师 谢谢", "write 再见 见 once",
       "meaning 再见",
       "scene leave",
       "speak 再见 bye"
@@ -582,7 +582,7 @@
      "The train back",
      "speaking",
      "Say it out loud",
-     ["arrive bridge", "speak 你好 hi", "listen 您 你 老师", "speak 谢谢 ty", "meaning 不客气", "speak 不客气 wel", "scene walk", "speak 老师 th", "order nh", "speak 再见 tb", "gist 谢谢 你好 不客气", "speak2 谢谢 ty", "pairs 再见 您 老师 谢谢 不客气", "speak2 老师 th"]
+     ["arrive bridge", "speak 你好 hi", "listen 您 你 老师", "speak 谢谢 ty", "meaning 不客气", "speak 不客气 wel", "scene walk", "speak 老师 th", "order nh", "speak 再见 tb", "write 你好 all", "gist 谢谢 你好 不客气", "speak2 谢谢 ty", "pairs 再见 您 老师 谢谢 不客气", "speak2 老师 th"]
     ],
     [
      "Dinner with everyone",
@@ -594,7 +594,7 @@
      "Under the moon",
      "cards",
      "Keep all eight",
-     ["arrive moon", "meaning 不客气", "spell 你好", "listen 您 你 老师", "spell 谢谢", "meaning 老师", "spell 再见", "pairs 你好 您 老师 谢谢 再见", "spell 老师", "order ht", "spell 不客气"]
+     ["arrive moon", "meaning 不客气", "spell 你好", "listen 您 你 老师", "spell 谢谢", "meaning 老师", "spell 再见", "write 好 好 once", "pairs 你好 您 老师 谢谢 再见", "spell 老师", "order ht", "spell 不客气"]
     ]
    ],
    "places": {
@@ -1329,7 +1329,7 @@
       "meaning 你好",
       "word 我",
       "do me",
-      "listen 我 你 您",
+      "listen 我 你 您", "write 我 我 once",
       "word 叫",
       "order ly",
       "speak 叫 ly"
@@ -1345,7 +1345,7 @@
       "show nam",
       "listen 叫 我 谢谢",
       "gist 我 叫 再见",
-      "name name",
+      "name name", "write 叫 叫 once",
       "order hly",
       "meaning 叫"
      ]
@@ -1354,7 +1354,7 @@
      "Rain on the glass",
      "learn",
      "Ask for a name",
-     ["arrive rain", "meaning 谢谢", "word 什么", "listen 什么 我 叫", "word 名字", "meaning 名字", "listen 名字 什么 我", "order q1", "slot name", "scene ask", "speak 什么 q1"]
+     ["arrive rain", "meaning 谢谢", "word 什么", "listen 什么 我 叫", "word 名字", "meaning 名字", "write 名字 名 once", "listen 名字 什么 我", "order q1", "slot name", "scene ask", "speak 什么 q1"]
     ],
     [
      "The tunnel",
@@ -1374,7 +1374,7 @@
       "meaning 名字",
       "order q2",
       "scene old",
-      "spell 请问",
+      "spell 请问", "write 请问 问 once",
       "speak 请问 q2"
      ]
     ],
@@ -1389,7 +1389,7 @@
       "order imt",
       "show who",
       "listen 是 叫 什么",
-      "order iml",
+      "order iml", "write 是 是 once",
       "scene job",
       "gist 是 叫 请问",
       "speak 是 imt"
@@ -1417,7 +1417,7 @@
       "word 认识",
       "do meet",
       "order ky",
-      "listen 认识 是 名字",
+      "listen 认识 是 名字", "write 认识 认 once",
       "order kt",
       "gist 认识 是 叫",
       "speak 认识 ky"
@@ -1427,13 +1427,13 @@
      "Nice to meet you",
      "speaking",
      "Say you are glad",
-     ["arrive night", "spell 什么", "word 很", "listen 很 是 叫", "word 高兴", "do glad", "show hen", "order hap", "show nic", "order nice", "scene nice", "speak 高兴 nice"]
+     ["arrive night", "spell 什么", "word 很", "listen 很 是 叫", "word 高兴", "do glad", "write 高兴 兴 once", "show hen", "order hap", "show nic", "order nice", "scene nice", "speak 高兴 nice"]
     ],
     [
      "City lights",
      "review",
      "A whole conversation",
-     ["arrive city", "spell 认识", "scene ask", "order nicep", "scene old", "pairs 请问 认识 高兴 是 很", "speak2 什么 q1", "meaning 高兴", "scene kt", "speak2 高兴 nice", "scene off"]
+     ["arrive city", "spell 认识", "scene ask", "order nicep", "write 名字 all", "scene old", "pairs 请问 认识 高兴 是 很", "speak2 什么 q1", "meaning 高兴", "scene kt", "speak2 高兴 nice", "scene off"]
     ]
    ]
   },

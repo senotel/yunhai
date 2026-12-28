@@ -27,7 +27,7 @@ async function pad(el, x, stage, done) {
   const [{ default: HW }, ink] = await Promise.all([import('./hanzi-writer.js'), loadStrokes(x.n)]);
   if (t !== R.n || !box.isConnected) return null;
   const dark = getComputedStyle(document.body).color, px = box.clientWidth; box.innerHTML = '';
-  const hw = HW.create(box, x.c, { width: px, height: px, padding: px * .06, charDataLoader: (c, ok) => ok(ink[c]), showCharacter: false, showOutline: stage === 'trace', strokeColor: dark, outlineColor: 'rgba(136,136,136,.3)', drawingColor: dark, drawingWidth: 22, highlightColor: '#ba163f', showHintAfterMisses: stage === 'trace' ? 1 : 3, leniency: stage === 'trace' ? 1.6 : 1.35 });
+  const hw = HW.create(box, x.c, { width: px, height: px, padding: px * .06, charDataLoader: (c, ok) => ok(ink[c]), showCharacter: false, showOutline: stage === 'trace', strokeColor: dark, outlineColor: 'rgba(136,136,136,.3)', drawingColor: dark, drawingWidth: 22, highlightColor: '#ba163f', showHintAfterMisses: stage === 'trace' ? 1 : 2, markStrokeCorrectAfterMisses: 4, leniency: stage === 'trace' ? 2.1 : 1.8 });
   const quiz = () => hw.quiz({ onComplete: d => done?.(d.totalMistakes) });
   const show = () => hw.animateCharacter({ onComplete: () => { if (stage !== 'watch' && box.isConnected) setTimeout(() => { if (box.isConnected) { hw.hideCharacter(); quiz(); } }, 500); } });
   if (stage === 'watch') show(); else quiz();
