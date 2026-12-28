@@ -10,7 +10,7 @@ import { scoreCard } from './word-score.js';
 import { $, esc, seg, line, plain, tones } from './core.js';
 import { T, keep, R, page, setRedraw, sentences, level, hear, speedBtn, notice, loading, failed, round, index, IX } from './tools-kit.js';
 import { draw, toneKey, hardest } from './tools-level.js';
-import { toneSvg } from './tools-ear.js';
+import { toneSvg } from './tone-shape.js';
 
 const MODES = [['read', 'Read aloud'], ['shadow', 'Shadow'], ['answer', 'Answer']];
 const TASK = { read: 'Say it aloud', shadow: 'Listen, then say the same', answer: 'Answer aloud' };

@@ -1,5 +1,6 @@
 // Tools for the ear. Listening: hear a sentence and choose its meaning, or build it from its words, or let a playlist run hands-free.
 // Tones: hear a word and pick its tone shape. Each is a short session with feedback on every answer.
+import { toneSvg, toneRow } from './tone-shape.js';
 import { stop } from './audio.js';
 import { sfx } from './sfx.js';
 import { icon } from './icons.js';
@@ -107,11 +108,6 @@ function playlist(stage, pool) {
 }
 
 /* ---------- tones ---------- */
-// One syllable's pitch as a line in a five-level box: high and level, rising, dipping, falling, or a dot for the neutral tone.
-const SHAPE = ['', 'M3 5H25', 'M3 17L25 5', 'M3 12C9 24 14 24 25 8', 'M3 5L25 21'];
-export const toneSvg = d => `<svg viewBox="0 0 28 26" aria-hidden="true">${SHAPE[d] ? `<path d="${SHAPE[d]}"/>` : '<circle cx="14" cy="14" r="2.2"/>'}</svg>`;
-const NAME = ['neutral', 'first', 'second', 'third', 'fourth'];
-export const toneRow = key => `<span class="tshape" role="img" aria-label="${[...key].map(d => NAME[d]).join(', ')}">${[...key].map(d => `<span>${toneSvg(+d)}<b class="num">${+d || '·'}</b></span>`).join('')}</span>`;
 export async function tonesPage() {
   setRedraw(tonesPage);
   const box = page('ttones', 'Tones', ''), t = R.n; loading(box);

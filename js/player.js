@@ -20,13 +20,15 @@ import { spring, tracker, project, rubber } from './sheet-drag.js';
 import { diff, spot, press, chars as marked, words as wordDiff } from './learn-diff.js';
 import { icon } from './icons.js';
 import { glass } from './glass.js';
-import { $, $$, D, libOf, main, esc, pos, photo, monogram, medal as medalOf, plain, say, slow, starBtn, token, line, senseIn, glue, sentence, literalBtn, loadTheme, loadStrokes, loadMore, dueCards, nodeOf, nodeTitle, after, done, nodeIds, openSheet, closeSheet, hidePop, streak } from './core.js';
+import { $, $$, D, tones, libOf, main, esc, pos, photo, monogram, medal as medalOf, plain, say, slow, starBtn, token, line, senseIn, glue, sentence, literalBtn, loadTheme, loadStrokes, loadMore, dueCards, nodeOf, nodeTitle, after, done, nodeIds, openSheet, closeSheet, hidePop, streak } from './core.js';
 import { displayPanel, askReading, undoBoth } from './display.js';
 import { openReport } from './report.js';
 import { moment, span } from './film-time.js';
 import { unitDeck, closeDeck } from './deck.js';
 import { settled } from './settle.js';
 import { scoreCard } from './word-score.js';
+import { toneRow } from './tone-shape.js';
+import { toneKey } from './tools-level.js';
 import { rightOrder } from './orders.js';
 import { alive, steps as campSteps, queue as campQueue } from './camp.js';
 
@@ -542,9 +544,10 @@ const STEPS = {
     el.innerHTML = `${ask('Select what you hear')}<div class="stim">${ears(w.w)}</div>`;
     const box = choices(el, foot, st.opts, w.w, (ok, pick) => { const d = ok ? null : contrastWord(box, pick, w.w); judge(ok, foot, gloss(w, d?.d.fix) + full([{ s: w.s }]), { voice: w.w, mine: { lab: 'You chose', html: wordMine(pick) }, rest: others(st.opts, pick, w.w, wordMine) }); }, o => `<b lang="zh-CN">${esc(o)}</b>`, 'zhs'); voice(el, w.w);
   },
-  tones(st, w, el, foot) {
-    el.innerHTML = `${ask('Which tones do you hear?')}<div class="stim">${ears(w.w)}</div>`; const mine = o => `<div class="gw"><span class="tpy">${esc(o)}</span></div>`;
-    choices(el, foot, st.opts, w.p, (ok, pick) => judge(ok, foot, gloss(w) + full([{ s: w.s }]), { voice: w.w, mine: { lab: 'You chose', html: mine(pick) }, rest: others(st.opts, pick, w.p, mine) }), o => `<span class="tpy">${esc(o)}</span>`, 'tps'); voice(el, w.w);
+  tones(st, w, el, foot) {   // the answers are shapes, not letters: no pinyin in an exercise
+    const row = o => toneRow(toneKey(tones(o, [...w.w].length)));
+    el.innerHTML = `${ask('Which tones do you hear?')}<div class="stim">${ears(w.w)}</div>`; const mine = o => `<div class="gw">${row(o)}</div>`;
+    choices(el, foot, st.opts, w.p, (ok, pick) => judge(ok, foot, gloss(w) + full([{ s: w.s }]), { voice: w.w, mine: { lab: 'You chose', html: mine(pick) }, rest: others(st.opts, pick, w.p, mine) }), row, 'tps'); voice(el, w.w);
   },
   cloze(st, w, el, foot) {
     const s = st.s || w.s; w.x.forEach((x, i) => { pyOf[x] ||= w.xp[i]; });
