@@ -187,4 +187,9 @@
 .is-hook .step,.is-lead .step,.is-char .step{justify-content:center}.is-char .step>.ask{margin-bottom:auto}.is-char .step>:last-child{margin-bottom:auto}
 .rp,.ln{scroll-margin:72px 0 132px}
 .end .recap.gain{margin-top:22px;animation:s-lift .5s var(--ease) .12s backwards}.end .gain .wz{font-size:28px;min-width:3.5em}.end .gain li{min-height:76px}.end .gain+.score{margin-top:22px}
-.rdl button>svg{display:none;transition:none}.rdl:not(.open) li:has([aria-pressed=false]),.rdl:not(.open) .dot{display:none}.rdl:not(.open) button>svg{display:block}.rdl li{transition:opacity var(--d-base) var(--ease),translate var(--d-base) var(--ease)}@starting-style{.rdl.open li:has([aria-pressed=false]){opacity:0;translate:0 -8px}}
+/* a row's choices, unfolded out of the row over the page (js/unfold.js). Folded, it is the row to the pixel */
+.unf{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:none;color:var(--ink);overflow:hidden;touch-action:none;outline:0}.unf::backdrop{background:none}
+.unf-dim{position:absolute;inset:0;background:light-dark(#11121433,#0000008c)}
+.unf-at{position:absolute;filter:drop-shadow(0 0 .5px light-dark(#0004,#fff8)) drop-shadow(0 14px 28px light-dark(#10111438,#000000b3))}.unf-cut{height:100%;background:light-dark(#fff,#2a2a2e)}
+.unf-in button{position:relative;display:flex;align-items:center;gap:14px;width:100%;padding:9px 16px;text-align:left;transition:background var(--d-fast);outline-offset:-4px;border-radius:var(--r-md)}.unf-in button.dn{background:var(--fill)}.unf-in button+button::before{content:"";position:absolute;top:0;left:68px;right:16px;height:.5px;background:var(--line)}
+.unf-v{position:absolute;right:16px;top:50%;translate:0 -50%;color:var(--faint)}.unf-v svg{display:block;width:17px;height:17px}.unf-in .sq .rdic{width:38px;height:38px}.unf-in span{flex:1}.unf-in b{font-weight:500}.unf-in [aria-selected=true] .dot{box-shadow:inset 0 0 0 8px var(--ink)}

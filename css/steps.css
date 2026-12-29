@@ -101,6 +101,7 @@
 .bubble{padding:14px 16px 10px;border-radius:6px var(--r-md) var(--r-md);background:var(--solid);box-shadow:var(--sh-1)}.me .bubble{border-radius:var(--r-md) 6px var(--r-md) var(--r-md);background:var(--fill2);box-shadow:none}.bubble .en{display:none;margin-top:6px}.open .en{display:block!important}.bubble .says{margin-top:4px;gap:2px}.bubble .say{width:40px;height:40px;background:none}.bubble .tr{width:40px;height:40px;display:grid;place-items:center;color:var(--muted);font-size:17px}
 .ozh,.qq.big:lang(zh-CN){font-family:var(--zh)}.ozh{font-size:calc(20px*var(--z))}
 .passage .gap{align-self:flex-end;align-items:flex-end;height:1.35em;padding-bottom:.08em}
+.gap:empty::before{content:"\200b"}   /* an empty place stands on the same line as a filled one */
 .spot.fold{height:0!important;margin-block:-4px;visibility:hidden}.show-both .dense:is(.tray,.tiles){--th:calc(52px*var(--z))}
 .bub:has(.air){z-index:5}
 

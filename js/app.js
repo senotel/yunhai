@@ -78,6 +78,7 @@ export const redraw = () => { if (page && !document.body.classList.contains('pla
 const UP = { settings: 'me', inbox: 'me', allwords: 'cloud', set: 'cards', plan: 'learn', cards: 'cloud', words: 'cloud', get: 'discover' };
 function onBack() {
   if (!$('#pop').hidden) { hidePop(); return 'stay'; }
+  if ($('.unf')) { $('.unf').close(); return 'stay'; }
   if ($('#pick')?.open) { $('#pick').close(); return 'stay'; }
   if ($('#sheet').open) { closeSheet(); return 'stay'; }
   const langs = $('.lgp:not(.bye)'); if (langs) { langs.shut(); return 'stay'; }   // the list of languages (js/lang-pick.js)
@@ -96,7 +97,7 @@ function onBack() {
 }
 // a finished lesson, or one not begun, is not a page to come back to; one that is under way is
 const passing = h => { const [u, ...n] = h.split('.'); return (u === 'play' || !!(D.unit[u] && nodeOf(u + '.' + n.join('.')))) && !midway(); };
-const layered = () => $('#sheet').open || $('#pick')?.open || !$('#pop').hidden || !!$('.cobegin') || document.body.classList.contains('playing');
+const layered = () => !!$('.unf') || $('#sheet').open || $('#pick')?.open || !$('#pop').hidden || !!$('.cobegin') || document.body.classList.contains('playing');
 try { history.scrollRestoration = 'manual'; } catch { /* not supported */ }
 $$('#tabs a').forEach(a => a.insertAdjacentHTML('afterbegin', icon(a.dataset.i)));
 applyPrefs(); paintDisplay();

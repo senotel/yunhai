@@ -2,6 +2,7 @@
 //   do     a word done with the hand: the light is pulled in for “I”, two lights meet, the sun is lifted. A movement that means the word is remembered longer.
 //   slot   Chinese answers where it asks: the answer goes into the very place the question word stood in
 //   name   the learner's own name, in the learner's first sentence. It is kept on this device only.
+import { grow } from './unfold.js';
 import { $, $$, esc } from './core.js';
 import { speak } from './audio.js';
 import { sfx } from './sfx.js';
@@ -51,7 +52,7 @@ export const meet = (k, alive) => ({
       if (!free) { free = true; k.cont(foot); } speak(o[4] ? before(x.a) : o[3]);
     };
     tiles.forEach(t => { t.onclick = () => put(t); }); go.onclick = () => { go.disabled = true; put(tiles.find(t => !done.has(t)) || tiles[0]); };
-    const hw = $('.how', el), hb = $('.howb', el); if (hw) hw.onclick = () => { hb.hidden = !hb.hidden; hw.setAttribute('aria-expanded', !hb.hidden); if (!hb.hidden) hb.scrollIntoView({ block: 'nearest', behavior: calm() ? 'auto' : 'smooth' }); };
+    const hw = $('.how', el), hb = $('.howb', el); if (hw) hw.onclick = () => { const on = hw.getAttribute('aria-expanded') !== 'true'; hw.setAttribute('aria-expanded', on); grow(hb, on).then(() => { if (on && hb.isConnected) hb.scrollIntoView({ block: 'nearest', behavior: calm() ? 'auto' : 'smooth' }); }); };
     wait(300).then(() => { if (el.isConnected && !done.size) speak(x.qs); });
   },
   name(st, _, el, foot) {

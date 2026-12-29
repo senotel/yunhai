@@ -1,5 +1,6 @@
 // The learner's own card sets: words collected from the course and cards they write themselves.
 // A set lives in state.sets (saved and synced with everything else); its cards use the same memory schedule as any other card.
+import { grow } from './unfold.js';
 import { go } from './back.js';
 import { state, save } from './store.js';
 import { icon } from './icons.js';
@@ -161,7 +162,7 @@ function paintSets(box) {
 }
 document.addEventListener('click', e => {
   const box = e.target.closest('.toset'); if (!box) return;
-  if (e.target.closest('.tsopen')) { const el = $('.tsets', box), open = el.hidden; el.hidden = !open; $('.tsopen', box).setAttribute('aria-expanded', open); if (open) paintSets(box); return; }
+  if (e.target.closest('.tsopen')) { const b = $('.tsopen', box), open = b.getAttribute('aria-expanded') !== 'true'; b.setAttribute('aria-expanded', open); if (open) paintSets(box); grow($('.tsets', box), open); return; }
   const c = e.target.closest('[data-set]'); if (c) { const on = toggleIn(c.dataset.set, box.dataset.k); c.setAttribute('aria-pressed', on); toast(on ? `Added to ${state.sets[c.dataset.set].name}` : `Removed from ${state.sets[c.dataset.set].name}`); }
 });
 document.addEventListener('input', e => { const f = e.target.closest('.tsnew'); if (f) $('button', f).disabled = !f.n.value.trim(); });

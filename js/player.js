@@ -1,3 +1,4 @@
+import { grow } from './unfold.js';
 import { offer, thenScene } from './then.js';
 import { outScene } from './out.js';
 import { endLine } from './still.js';
@@ -324,7 +325,7 @@ function judge(ok, foot, body, { retry = true, override = false, title, voice: a
   const gw = $('.full > .gw .zh', foot), fl = $$('.full > .fl', foot), letters = x => bare($$('b', x).map(b => b.textContent).join('') || x.textContent); if (gw && fl.length === 1 && letters($('.zh', fl[0]) || fl[0]) === letters(gw)) fl[0].hidden = true;
   const aa = $('.alla', foot), lits = $$('.full .lit:not(.alla)', foot).filter(l => !l.closest('.allb'));
   if (aa && lits.length === 1) { const row = document.createElement('div'); row.className = 'lits'; lits[0].replaceWith(row); row.append(lits[0], aa); }   // side by side: the answer stays short
-  if (aa) aa.onclick = () => { const b = $('.allb', foot), open = b.hidden; b.hidden = !open; aa.setAttribute('aria-expanded', open); if (open) b.scrollIntoView({ block: 'nearest', behavior: calm() ? 'auto' : 'smooth' }); };
+  if (aa) aa.onclick = () => { const b = $('.allb', foot), open = aa.getAttribute('aria-expanded') !== 'true'; aa.setAttribute('aria-expanded', open); grow(b, open).then(() => { if (open && b.isConnected) b.scrollIntoView({ block: 'nearest', behavior: calm() ? 'auto' : 'smooth' }); }); };
   const o = $('.ovr', foot);
   if (o) o.onclick = () => { if (!st.again && !seen) { run.right++; if (st.k != null) { if (was) run.tally[st.k] = was; else delete run.tally[st.k]; mark(run.tally, st.k, true, made, st.type); } } if (back) run.q.splice(run.q.indexOf(back), 1); run.missed = run.missed.filter(k => k !== st.k); next(); };
   // the page stays exactly where it is; the sheet is what moves. The room under the page lets the learner scroll if they want to

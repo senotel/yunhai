@@ -1,6 +1,7 @@
 // Discover: find a chapter, a lesson or a course by word or theme; design your own; keep the ones you like.
 // Routes: #discover, #discover.liked, #discover.item.<id>, #discover.make.<step>, #get.<code> (a shared link), #play.<id>.<n>
 // Search and the choice of words run on the phone (js/find.js); what a lesson is made of is in js/made.js.
+import { grow } from './unfold.js';
 import { $, $$, D, main, esc, thumb, photo, loadTheme, say, openSheet, closeSheet, toast, nodeIds, done } from './core.js';
 import { icon } from './icons.js';
 import { go } from './back.js';
@@ -165,7 +166,7 @@ async function step3() {
 function step4() {
   frame(4, 'How should it teach?', '', `<div class="dtpl" role="radiogroup" aria-label="Templates">${TEMPLATES.map(([id, name, what, f]) => `<button role="radio" aria-checked="${W.tpl === id}" data-v="${id}"><span class="dti" aria-hidden="true">${f.slice(0, 6).map(b => icon(BLOCK[b][3])).join('')}</span><b>${name}</b><small>${what}</small></button>`).join('')}</div>
     <button class="dsteps" aria-expanded="${!W.tpl}" aria-controls="dsteps"><b>Change the steps</b>${icon('down')}</button><div id="dsteps"${W.tpl ? ' hidden' : ''}><h3>The lesson, in order</h3><ol class="dorder card"></ol><h3>Add a step</h3><div class="chips zmore">${BLOCKS.map(([id, name, , ic]) => `<button data-b="${id}">${icon(ic)}${name}</button>`).join('')}</div></div>`, 'Create');
-  $('.dsteps').onclick = e => { const b = e.currentTarget, on = b.getAttribute('aria-expanded') !== 'true'; b.setAttribute('aria-expanded', on); $('#dsteps').hidden = !on; };
+  $('.dsteps').onclick = e => { const b = e.currentTarget, on = b.getAttribute('aria-expanded') !== 'true'; b.setAttribute('aria-expanded', on); grow($('#dsteps'), on); };
   const ol = $('.dorder'), per = W.kind === 'lesson' ? W.words.length : 5;
   const row = (b, i) => `<li data-i="${i}"><i class="sq">${icon(BLOCK[b][3])}</i><span><b>${BLOCK[b][1]}</b><small>${BLOCK[b][2]}</small></span><button class="ib" data-up aria-label="Move ${BLOCK[b][1]} up"${i ? '' : ' disabled'}>${icon('up')}</button><button class="ib" data-rm aria-label="Remove ${BLOCK[b][1]}">${icon('x')}</button></li>`;
   const paint = () => { ol.innerHTML = W.flow.map(row).join('') || '<li class="none">Add at least one step.</li>'; const t = TEMPLATES.find(x => x[3].join() === W.flow.join()); W.tpl = t?.[0] || ''; pickOne(main, '.dtpl [data-v]', W.tpl); $('.dnext').textContent = W.flow.length ? `Create · ${minutes(per, W.flow)} min${W.kind === 'course' ? ' a lesson' : ''}` : 'Create'; able(W.flow.length > 0); keep(); };
