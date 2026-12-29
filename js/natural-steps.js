@@ -22,11 +22,11 @@ export const naturalSteps = k => ({
   },
   overhear(st, _, el, foot) {
     const p = PAIRS[st.n], text = plain(p.n); el.innerHTML = `${k.ask('What did they say?')}<div class="stim">${k.ears('')}</div>`;
-    k.choices(el, foot, st.opts, p.n.e, ok => k.judge(ok, foot, [{ s: p.n }], { voice: text }), esc, 'long'); k.voice(el, text);
+    k.choices(el, foot, st.opts, p.n.e, (ok, pick) => k.judge(ok, foot, [{ s: p.n }], { voice: text, mine: { lab: 'You chose', html: `<p class="ans1">${esc(pick)}</p>` } }), esc, 'long'); k.voice(el, text);
   },
   moment(st, _, el, foot) {
     const p = PAIRS[st.n]; el.innerHTML = `${k.ask('What fits this moment?')}<div class="stim"><p class="qq big">${esc(p.on)}</p></div>`;
-    k.choices(el, foot, st.opts.map(plain), plain(p.n), ok => k.judge(ok, foot, [{ s: p.n }], { voice: plain(p.n), why: p.why }), t => line(st.opts.find(s => plain(s) === t), { mark: -1 }), 'long');
+    k.choices(el, foot, st.opts.map(plain), plain(p.n), (ok, pick) => k.judge(ok, foot, [{ s: p.n }], { voice: plain(p.n), why: p.why, mine: { lab: 'You chose', html: row(st.opts.find(s => plain(s) === pick)) } }), t => line(st.opts.find(s => plain(s) === t), { mark: -1 }), 'long');
   },
   // one line at a time goes to one of two piles. A line put on the wrong pile comes back, and the right one lights up
   sides(st, _, el, foot) {

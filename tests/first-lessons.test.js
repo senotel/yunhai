@@ -25,6 +25,6 @@ test('where it leads promises nothing, and a goal reads as a sentence', () => {
   for (const w of WHY) for (const t of WHEN) assert.match(goalLine(w[0], t[0]), /^One lesson (in the|at) .+, .+\.$/); assert.equal(goalLine('', 'am'), '');
 });
 test('a chapter’s parts start at stops that exist, in order; every kind of stop has a length', () => {
-  const camp = J('data/camp.json').chapters; for (const [id, ps] of Object.entries(PARTS)) { const ns = id === 'core' ? NODES : camp[id.slice(1) - 1].stops, at = ps.map(([n]) => ns.findIndex(x => x.n === n)); assert.equal(at[0], 0); at.forEach((i, k) => assert.ok(!k || i > at[k - 1], id)); }
+  const camp = J('data/camp.json').chapters; for (const [id, ps] of Object.entries(PARTS)) { const ns = !/^b/.test(id) ? NODES : camp[id.slice(1) - 1].stops, at = ps.map(([n]) => ns.findIndex(x => x.n === n)); assert.equal(at[0], 0); at.forEach((i, k) => assert.ok(!k || i > at[k - 1], id)); }
   for (const n of NODES) assert.ok(STEPS_OF[n.type], n.type);
 });

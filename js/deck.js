@@ -42,13 +42,16 @@ export const neediest = n => { const due = dueCards(), rest = weakest(known().fi
 const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
 const SETTLE = (s => CSS.supports('transition-timing-function', s) ? s : 'cubic-bezier(.22,1,.36,1)')(getComputedStyle(document.documentElement).getPropertyValue('--settle').trim() || 'ease');
 
+// The deck at the end of a chapter keeps its place (yunhai.deck: the last one left, until it is finished or the progress erased)
+const PLACE = 'yunhai.deck', placeOf = id => { try { const r = JSON.parse(localStorage.getItem(PLACE)); return r?.id === id && r.t > state.epoch && r.q.length && r.q.every(k => D.byKey[k]) ? r : null; } catch { return null; } };
+const place = r => { try { r ? localStorage.setItem(PLACE, JSON.stringify(r)) : localStorage.removeItem(PLACE); } catch { /* storage may be blocked */ } };
 export function unitDeck(u, id, onDone) {
-  startDeck(D.words.filter(w => w.u === u.id).map(w => w.k), { onDone });
+  const old = placeOf(id); startDeck(old?.q || D.words.filter(w => w.u === u.id).map(w => w.k), { onDone: r => { place(null); onDone(r); }, old, id });
 }
-export function startDeck(ks, { onDone = null, mode = null, form = null, after = null, next = null } = {}) {
+export function startDeck(ks, { onDone = null, mode = null, form = null, after = null, next = null, old = null, id = '' } = {}) {
   ks = [...new Set(ks)]; if (!ks.length) return;
   document.body.classList.add('playing'); hidePop();
-  deck = { q: [...ks], i: 0, n: 0, total: ks.length, forgot: new Set(), seen: new Set(), onDone, mode, form, after, next, due0: dueCards().length };
+  deck = { q: [...ks], i: 0, n: 0, total: ks.length, forgot: new Set(), seen: new Set(), onDone, mode, form, after, next, id, due0: dueCards().length }; if (old) { deck.total = old.total; deck.forgot = new Set(old.forgot); }
   main.innerHTML = `<div class="deck"><header class="dtop"><button class="ib quit" aria-label="Leave">${icon('x')}</button><div class="dbar" role="progressbar" aria-label="Cards done" aria-valuemin="0"><i></i></div><b class="count num"></b><button class="ib disp" aria-label="Display">${icon('display')}</button></header>
     <div class="table"><i class="under u2"></i><i class="under u1"></i></div>
     <footer class="dfoot"><button class="btn main show"><span>Show answer</span><kbd>space</kbd></button><button class="btn main next">Continue<kbd>space</kbd></button><div class="fr glass"><button data-g="1">${icon('x')}<span>Forgot</span><kbd>←</kbd></button><button data-g="3">${icon('check')}<span>Remembered</span><kbd>→</kbd></button></div></footer></div>`;
@@ -60,9 +63,11 @@ export function startDeck(ks, { onDone = null, mode = null, form = null, after =
 const home = () => here().replace(/\.new$/, '');
 const exit = () => { closeSheet(); deck?.onDone ? goBack('learn') : go(home(), { back: true }); };
 // Back inside a deck: ask once a card has been answered, otherwise return to the page the deck was opened from
-export const deckBack = () => { if (!deck) return $('.deck,.dend') ? '=' + home() : null; if (deck.n) { quit(); return 'stay'; } return deck.onDone ? 'learn' : '=' + home(); };
+export const deckBack = () => { if (!deck) return $('.deck,.dend') ? '=' + home() : null; if (deck.n && !deck.onDone) { quit(); return 'stay'; } keepDeck(); return deck.onDone ? 'learn' : '=' + home(); };
+// inside a chapter leaving asks nothing: what is left waits
+const keepDeck = () => { if (deck?.onDone && deck.n && deck.i < deck.q.length) place({ id: deck.id, q: deck.q.slice(deck.i), total: deck.total, forgot: [...deck.forgot], t: Date.now() }); };
 function quit() {
-  if (!deck.n) return exit();
+  if (!deck.n || deck.onDone) { keepDeck(); return exit(); }
   const left = deck.q.length - deck.i;
   openSheet(`<div class="ask2"><div class="prog" role="img" aria-label="${deck.total - left} of ${deck.total} done"><i style="width:${100 * (deck.total - left) / deck.total}%"></i></div><h1>${left} card${left === 1 ? '' : 's'} left</h1><p>What you answered is saved.</p><button class="btn wide main stay">Back to the cards</button><button class="btn soft wide out2">Leave</button></div>`, 'dialog');
   $('.stay').onclick = closeSheet; $('.out2').onclick = exit;

@@ -32,9 +32,9 @@ export const firstSteps = k => ({
   meet1(st, _, el, foot) {
     const s = L[st.n]; el.innerHTML = `${k.ask(st.n === 'ate' || st.n === 'which' || st.n === 'fri' ? 'You hear' : 'You say')}<div class="nways"><div class="card nw2">${own(s)}${say(plain(s))}</div><p class="nwhy">${esc(st.why)}</p></div>`; k.cont(foot); speak(plain(s));
   },
-  gist1(st, _, el, foot) { const s = L[st.n], v = plain(s); el.innerHTML = `${k.ask('What did they say?')}<div class="stim">${k.ears('')}</div>`; k.choices(el, foot, st.opts, s.e, ok => k.judge(ok, foot, [{ s }], { voice: v }), esc, 'long'); k.voice(el, v); },
-  reply1(st, _, el, foot) { const s = L[st.n], h = plain(L[st.hear]); el.innerHTML = `${k.ask(esc(st.ask))}<div class="stim">${k.ears('')}</div>`; k.choices(el, foot, st.opts.map(plain), plain(s), ok => k.judge(ok, foot, [{ s }], { voice: plain(s), why: st.why }), t => line(st.opts.find(o => plain(o) === t), { mark: -1 }), 'long'); k.voice(el, h); },
-  tact(st, _, el, foot) { el.innerHTML = k.ask(esc(st.ask)); k.choices(el, foot, st.opts, st.ok, ok => k.judge(ok, foot, `<p class="ans1">${esc(st.ok)}</p>`, { why: st.why }), esc, 'long'); },
+  gist1(st, _, el, foot) { const s = L[st.n], v = plain(s); el.innerHTML = `${k.ask('What did they say?')}<div class="stim">${k.ears('')}</div>`; k.choices(el, foot, st.opts, s.e, (ok, pick) => k.judge(ok, foot, [{ s }], { voice: v, mine: { lab: 'You chose', html: `<p class="ans1">${esc(pick)}</p>` } }), esc, 'long'); k.voice(el, v); },
+  reply1(st, _, el, foot) { const s = L[st.n], h = plain(L[st.hear]); el.innerHTML = `${k.ask(esc(st.ask))}<div class="stim">${k.ears('')}</div>`; k.choices(el, foot, st.opts.map(plain), plain(s), (ok, pick) => k.judge(ok, foot, [{ s }], { voice: plain(s), why: st.why, mine: { lab: 'You chose', html: own(st.opts.find(o => plain(o) === pick)) } }), t => line(st.opts.find(o => plain(o) === t), { mark: -1 }), 'long'); k.voice(el, h); },
+  tact(st, _, el, foot) { el.innerHTML = k.ask(esc(st.ask)); k.choices(el, foot, st.opts, st.ok, (ok, pick) => k.judge(ok, foot, `<p class="ans1">${esc(st.ok)}</p>`, { why: st.why, mine: { lab: 'You chose', html: `<p class="ans1">${esc(pick)}</p>` } }), esc, 'long'); },
   // thrown in cold: any choice is fine, nothing is counted
   cold(st, _, el, foot) {
     const v = plain(L[st.n]); el.innerHTML = `${k.ask(esc(st.ask))}<div class="stim">${k.ears('')}</div><div class="opts long">${st.opts.map(o => `<button role="radio" aria-checked="false">${esc(o)}</button>`).join('')}</div>`; foot.innerHTML = ''; k.voice(el, v);

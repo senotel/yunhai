@@ -6,6 +6,10 @@ import { $, esc, openSheet, closeSheet } from './core.js';
 addEventListener('yh:nav', () => { if (Date.now() - snackAt > 600) hideSnack(); }); // an Undo belongs to the page it was offered on
 export const top = (title, { back = '#me', right = '', cls = '' } = {}) => `<header class="tbar ${cls}"><a class="ib" data-back href="${back}" aria-label="Back">${icon('left')}</a><h1>${esc(title)}</h1><span class="tbar-r">${right}</span></header>`;
 
+// Quiet things behind one row: closed until it is asked for. What stands above the row never moves.
+export const tuck = (label, inner, cls = '') => `<div class="tuckw ${cls}"><button class="btn soft wide tuckb" aria-expanded="false">${label}${icon('down')}</button><div class="tkin"><div>${inner}</div></div></div>`;
+globalThis.document?.addEventListener?.('click', e => { const b = e.target.closest?.('.tuckb'); if (b) b.setAttribute('aria-expanded', b.parentNode.classList.toggle('tkopen')); });
+
 // A question with two answers. Resolves true only when the action is chosen.
 export function ask({ title, text = '', yes, no = 'Cancel', danger = false }) {
   return new Promise(done => {

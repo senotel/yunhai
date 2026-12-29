@@ -103,7 +103,7 @@ a.tohere{position:fixed;left:50%;margin-left:-120px;width:240px;bottom:calc(max(
 .learn:has(.bub1:not(.bye)) .tohere{opacity:0;scale:.9;pointer-events:none}
 /* the road sinks into the page before it reaches the pill, so nothing is ever half behind it */
 .learn:has(.tohere)::after{content:"";position:fixed;z-index:6;left:0;right:0;bottom:0;height:calc(max(14px,env(safe-area-inset-bottom)) + 190px);pointer-events:none;background:linear-gradient(#0000,var(--paper) 46%);transition:opacity var(--d-fast)}.learn:has(.bub1:not(.bye))::after{opacity:0}
-@media(min-width:900px){a.tohere,.learn:has(.tohere)::after{display:none}}
+@media(min-width:1200px){a.tohere,.learn:has(.tohere)::after{display:none}}
 
 /* today's slipping words: one line under the pills that stays while the road moves, until they are safe */
 .btn.dayslip{position:fixed;z-index:7;left:50%;margin-left:-160px;width:112px;padding:0;bottom:calc(max(14px,env(safe-area-inset-bottom)) + 82px);white-space:nowrap}
@@ -117,3 +117,12 @@ a.tohere:has(~.dayslip){margin-left:-38px;width:198px;padding:0}.tohere.off~.day
 .partn{margin-top:8px;font-size:var(--t-sm);color:var(--muted)}.partn b{font-weight:500;color:var(--ink)}.bub1 small em{margin-left:auto;font-style:normal}
 @media(min-width:1200px) and (max-width:1340px){.brand{font-size:0}}
 .natsw.dn{box-shadow:var(--ring);background:color-mix(in srgb,var(--solid) 88%,var(--ink))}
+/* the next stop, above its button: its name and its line, one word still in the mist */
+.nxl{position:fixed;z-index:7;left:50%;translate:-50% 0;width:min(100vw - 40px,420px);bottom:calc(max(14px,env(safe-area-inset-bottom)) + 150px);display:grid;gap:1px;justify-items:center;text-align:center;pointer-events:none;transition:opacity var(--d-fast)}.nxl small{font-size:var(--t-base);font-weight:500;color:var(--ink2);text-wrap:balance}.nxl .nxl-l{min-height:44px}.nxl-0 .nxl-l{display:none}.side .nxl-l{margin:0 0 16px}.side .yf-line{text-align:left;font-size:24px}
+.learn:has(.nxl)::after{height:calc(max(14px,env(safe-area-inset-bottom)) + 276px);background:linear-gradient(#0000,var(--paper) 22%)}.learn:has(.bub1:not(.bye)) .nxl{opacity:0}
+.learn:has(.nxl-0)::after{height:calc(max(14px,env(safe-area-inset-bottom)) + 244px)}.learn:has(.nxl){padding-bottom:230px}
+@media(min-width:1200px){.nxl{display:none}.learn:has(.nxl){padding-bottom:130px}}
+/* a part that is done: one line that opens again. A part still ahead: a closed door and its name */
+.pfold,.pdoor{position:absolute;z-index:4;left:50%;translate:-50% 0;display:flex;align-items:center;justify-content:center;gap:9px;height:44px;margin:0;font-size:var(--t-base);white-space:nowrap}.pfold b,.pdoor b{font-weight:500}
+.pfold{padding:0 16px;border-radius:var(--r-full);background:light-dark(#ffffff9e,#ffffff14);box-shadow:inset 0 1px 0 light-dark(#fff,#ffffff2e),inset 0 0 0 .5px light-dark(#1112141f,#ffffff2b),0 4px 10px -8px var(--shade)}.pfold.dn{background:light-dark(#fff,#ffffff29)}.pfold .ic{width:17px;height:17px}.pfold .ic:last-child{width:12px;height:12px;opacity:.6;transition:rotate var(--d-base) var(--ease)}.pfold[aria-expanded=true] .ic:last-child{rotate:180deg}
+.pdoor{color:var(--ink2)}.pdoor i{position:relative;width:22px;height:32px;border-radius:11px 11px 2px 2px;background:linear-gradient(light-dark(#ffffffe6,#ffffff2e),light-dark(#ffffff59,#ffffff0f));box-shadow:inset 0 0 0 1px light-dark(#11121438,#ffffff4d),0 3px 6px -4px var(--shade)}.pdoor i::before{content:"";position:absolute;left:50%;top:1px;bottom:0;width:1px;background:light-dark(#11121438,#ffffff4d)}

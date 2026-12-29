@@ -47,7 +47,10 @@ function leave(h, how) {
 }
 // Where Back leads from here; `up` when the page was opened by a link and nothing came before it
 const before = up => { const h = up?.[0] === '=' ? up.slice(1) : trail.pop() ?? up; cur = clean(h) || 'learn'; };
-const place = () => { if (atRoot()) { if (idx > 0) work(hop(-idx)); work(set(0, 'learn')); idx = 0; } else if (idx === 0) { work(set(0, 'learn')); work(set(1, cur, true)); idx = 1; } else work(set(idx, cur)); };
+// While Back is being answered, history already stands on E0: a page opened by the answer itself (the X of a lesson's first screen) is only
+// noted here, and set in place once the answer is known. Stepping back a second time would leave the app.
+let answering = false, moved = false;
+const place = () => { if (answering) { moved = true; return; } if (atRoot()) { if (idx > 0) work(hop(-idx)); work(set(0, 'learn')); idx = 0; } else if (idx === 0) { work(set(0, 'learn')); work(set(1, cur, true)); idx = 1; } else work(set(idx, cur)); };
 
 // Go to a page of the app. Learn with nothing before it is E0; anything else lives in E1.
 export function go(h, how = {}) { leave(clean(h) || 'learn', how); place(); show(how); }
@@ -73,9 +76,11 @@ export function start(h0, onRoute, onBack, isLayered, isPassing) {
     if (wait) { const done = wait; wait = null; done(); return; }
     const to = e.state?.yh ?? 0;
     if (to > idx) { idx = to; leave(clean(location.hash) || 'learn', {}); return show(); }   // the browser's Forward
-    const was = idx, act = back();
-    if (act === 'stay') work(hop(was - to));
-    else { before(act); if (atRoot()) { work(hop(-to)); work(set(0, 'learn')); idx = 0; } else { work(hop(was - to)); work(set(was, cur)); } show({ back: true }); }
+    const was = idx; answering = true; moved = false; let act; try { act = back(); } finally { answering = false; }
+    const land = () => { if (atRoot()) { work(hop(-to)); work(set(0, 'learn')); idx = 0; } else { work(hop(was - to)); work(set(was, cur)); } };
+    if (moved) land();
+    else if (act === 'stay') work(hop(was - to));
+    else { before(act); land(); show({ back: true }); }
   });
   // code that sets location.hash itself (tabs, sets) makes an entry of its own: fold it into the two
   addEventListener('hashchange', () => {

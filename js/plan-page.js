@@ -9,11 +9,12 @@ import { read1 } from './audio.js';
 import { icon } from './icons.js';
 import { chime } from './sfx.js';
 import { top } from './ui.js';
-import { $, $$, D, main, esc, seg, say, token, openSheet, closeSheet, dueCards, nextId, done } from './core.js';
+import { $, $$, D, main, esc, seg, say, token, openSheet, closeSheet, dueCards, done } from './core.js';
 import { startDeck } from './deck.js';
 import { weekCard } from './week.js';
 import { actions, DO } from './today.js';
 import { current, made } from './paths.js';
+import { nextStop } from './camp.js';
 import { ownCards } from './sets.js';
 import { loadLex, lexNow } from './cloud-lex.js';
 import { dates, daysTo, title, holiday, put } from './calendar.js';
@@ -96,8 +97,8 @@ const tick = (id, gid) => change(id, p => { if (p.day && !p.day.ok.includes(gid)
 /* ---------- the pieces ---------- */
 const ring = (part, inner, cls = '') => `<span class="pr ${cls}${part >= 1 ? ' full' : ''}"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="53"/><circle class="v" cx="60" cy="60" r="53" pathLength="100" style="--p:${(100 * Math.min(1, part)).toFixed(1)}"/></svg><span>${inner}</span></span>`;
 const LABEL = {
-  new: g => [g.what === 'words' ? plural(g.n, 'new word') : `${g.n} phrases and words`, 'plus'], review: g => [`Review ${plural(g.n, 'card')}`, 'cards'], check: () => ['Check this week’s words', 'target'],
-  lesson: () => ['One lesson', 'learn'], ear: () => ['Understand them by ear', 'headphones'], say: () => ['Say them from memory', 'speaking'],
+  new: g => [g.what === 'words' ? `Learn ${plural(g.n, 'new word')}` : `${g.n} phrases and words`, 'plus'], review: g => [`Review ${plural(g.n, 'word')}`, 'cards'], check: () => ['Check this week’s words', 'target'],
+  lesson: () => ['Finish 1 lesson', 'learn'], ear: () => ['Understand them by ear', 'headphones'], say: () => ['Say them from memory', 'speaking'],
 };
 const label = g => {
   if (g.tip) { const t = findTip(g.tip); return [t ? t.h : 'One custom', 'flag']; }
@@ -129,8 +130,8 @@ export function todays(again) {
   if (e && !p) openDay(e).then(late).catch(() => {}); else if (p?.rows.some(g => g.tip || g.todo) && !T) loadTrip().then(late).catch(() => {});
   const start = midnight(now), due = dueCards().length;
   const rows = p ? p.rows.map((g, i) => { const [name, ic] = g.tool && DO[g.tool] || label(g); return { t: name, ic, n: g.n, at: g.at, i, href: '#plan.' + e.id }; }).filter(g => g.t && g.n) : [];
-  const stops = Object.entries(state.done).filter(([id, v]) => id.includes('.') && !id.startsWith('rv.') && v?.t >= start).length, nx = nextId();
-  const got = actions({ course: c.id, live: made(c), plan: rows.sort((a, b) => (a.at >= a.n) - (b.at >= b.n)), due, reviewed: (t.rv || []).reduce((a, b) => a + b, 0), stops, tools: t.tl || {}, day: dayNum(now) });
+  const stops = Object.entries(state.done).filter(([id, v]) => id.includes('.') && !id.startsWith('rv.') && v?.t >= start).length, nx = nextStop();
+  const got = actions({ course: c.id, live: made(c) && !!(nx || stops), plan: rows.sort((a, b) => (a.at >= a.n) - (b.at >= b.n)), due, reviewed: (t.rv || []).reduce((a, b) => a + b, 0), stops, tools: t.tl || {}, day: dayNum(now) });
   return got.map(a => a.id === 'stop' ? { ...a, href: nx ? '#' + nx : '#learn' } : a);
 }
 
@@ -166,7 +167,7 @@ const ORDER = id => ({ check: { mode: 'type' }, ear: { mode: 'ear' }, say: { mod
 function open(e, g) {
   const here = 'plan.' + e.id;
   if (g.id === 'new') return void (location.hash = here + '.new');
-  if (g.id === 'lesson') { const n = nextId(); return void (location.hash = n || 'learn'); }
+  if (g.id === 'lesson') { const n = nextStop(); return void (location.hash = n || 'learn'); }
   if (g.tool) return void (location.hash = 'tools.' + g.tool);
   if (g.tip) { const t = findTip(g.tip); chime('tap'); openSheet(`<h1 class="mid">${esc(t.h)}</h1><p class="ptip">${esc(t.p)}</p><button class="btn main wide">Got it</button>`).querySelector('.btn').onclick = () => { closeSheet(); change(e.id, p => ({ ...p, tips: [...new Set([...(p.tips || []), g.tip])] })); chime('yes'); planPage(e.id); }; return; }
   if (g.todo) {

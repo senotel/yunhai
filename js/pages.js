@@ -1,19 +1,17 @@
 // The Words tab and the Me tab.
 import { course as road, face } from './camp.js';
 import { bdg, cause } from './tab-badge.js';
-import { ahead } from './calendar.js';
+import { ahead, dateSheet } from './calendar.js';
 import { planCard } from './plan-page.js';
 import { state, today } from './store.js';
 import { loadVoice, read1 } from './audio.js';
 import { waitLabel } from './srs.js';
 import { icon } from './icons.js';
-import { streaks } from './streak.js';
-import { calendar } from './progress.js';
 import { avatar, news, markRead } from './settings.js';
 import { addToSetBtn } from './sets.js';
 import { tagChip } from './tag-chip.js';
 import { memoryBlock, bindMemory } from './memory.js';
-import { libOf, plain, $, $$, D, main, esc, photo, thumb, sentence, pos, say, slow, starBtn, starred, seg, loadTheme, loadMore, nodeIds, done, openSheet, xp } from './core.js';
+import { libOf, plain, $, $$, D, main, esc, photo, thumb, sentence, pos, say, slow, starBtn, starred, seg, loadTheme, loadMore, nodeIds, done, openSheet } from './core.js';
 import { navCard } from './navigator.js';
 
 /* ---------- words: search ---------- */
@@ -170,35 +168,28 @@ const coin = (u, a, n) => `<span class="coin${a === n ? ' on' : ''}" style="--p:
 const coinXL = (u, a, n) => `<div class="coin xl${a === n ? ' on' : ''}" style="--p:${a / n}">${face(u)}<svg viewBox="0 0 200 200" aria-hidden="true"><path id="mring" fill="none" d="M100 100m-85.5 0a85.5 85.5 0 1 1 171 0a85.5 85.5 0 1 1-171 0"/><text><textPath href="#mring" textLength="530" lengthAdjust="spacing">YUNHAI · HSK 3.0 LEVEL ${u.camp ? 1 : 5} · CHAPTER ${u.i + 1} OF ${u.camp ? 40 : 96} · ${esc((u.camp ? D.camp : D).outline.find(o => o.n === u.th).en.toUpperCase())} ·</textPath></text></svg></div>`;
 let medalsOpen = false;
 export function me() {
-  const R = road(), met = R.words.filter(w => state.cards[w.k]).length, total = R.size, S = streaks(state.days), pts = xp(), did = state.days[today()] || 0, name = (state.opt.name || '').trim(), waits = news(), tops = waits.slice(0, 2), rest = waits.length - tops.length;
+  const R = road(), name = (state.opt.name || '').trim(), waits = news(), tops = waits.slice(0, 2), rest = waits.length - tops.length;
   const prog = R.units.map(u => { const ids = nodeIds(u); return [ids.filter(done).length, ids.length]; }), got = prog.filter(([a, n]) => a === n).length, last = prog.findLastIndex(p => p[0]), cur = R.units[Math.max(0, last)];
-  const fresh = !met && !pts;
-  const stat = (n, label, ic, href, cls = '') => `<a class="${cls}" href="${href}"><b class="num" data-n="${n}">${n.toLocaleString()}</b><span>${icon(ic)}${label}</span>${icon('right')}</a>`;
   // medals: one row for each unit, six chapters across; units not reached yet wait behind "Show all"
   const shown = Math.min(R.outline.length, Math.max(2, cur.th + 1));
   main.innerHTML = `<div class="page me"><header class="mtop"><a class="round bell" href="#inbox" aria-label="Notifications${rest ? `, ${rest} new` : ''}">${icon('bell')}${bdg(rest)}</a><a class="round" href="#settings" aria-label="Settings">${icon('gear')}</a></header>
     <div class="cols"><div class="col">
     <div class="mwho">${avatar('big')}<h1>${name ? esc(name) : 'Me'}</h1><p>Chapter ${cur.i + 1} of ${R.chapters}</p></div>
     ${tops.map(n => cause({ id: n.id, ic: n.ic, small: n.s, t: n.t, go: n.href === '#learn' ? 'Start' : 'See', href: n.href })).join('')}
-    <section class="card mhero" aria-label="Progress"><div class="stats">${stat(S.n, 'day streak', 'flame', '#streak', did && S.n ? 'alive' : '')}${stat(pts, 'XP', 'bolt', '#xp', pts ? 'gilt2' : '')}${stat(met, `of ${total.toLocaleString()} words`, 'words', '#words')}${stat(got, `of ${R.chapters} medals`, 'medal', '#me-medals')}</div>
-      <div class="bar" role="img" aria-label="${met} of ${total} words met"><i style="width:${met ? Math.max(1.5, 100 * met / total) : 0}%"></i></div>${fresh ? '<a class="btn main wide" href="#learn">Start learning</a>' : ''}</section>
     ${navCard()}<div class="plan-slot">${planCard(false)}</div>
-    ${fresh ? '' : memoryBlock()}</div><div class="col">
-    <div class="hrow"><h3>Consistency</h3><a class="more" href="#streak">Streak${icon('right')}</a></div>
-    <section class="card cal" aria-label="Calendar"></section>
-    <div class="ahead-slot">${ahead()}</div>
+    <h3>Dates</h3><div class="ahead-slot"></div>
+    ${memoryBlock()}</div><div class="col">
     <div class="hrow" id="medals"><h3>Medals</h3><span class="num">${got} of ${R.chapters}</span></div>
     <section class="card mwrap${medalsOpen ? ' all' : ''}">${R.outline.map((o, j) => { const cs = o.units, n = cs.filter(c => prog[c.i][0] === prog[c.i][1]).length;
       return `<div class="mrow${j < shown ? '' : ' far'}"><p><b>Unit ${o.n}</b><span>${esc(o.en)}</span><em class="num">${n ? `${n} of ${o.chs || cs.length}` : ''}</em></p><div class="medals">${cs.map(c => { const [a, b] = prog[c.i]; return `<button data-u="${c.i}" aria-label="Chapter ${c.i + 1}, ${esc(c.en)}, ${a === b ? 'medal earned' : `${a} of ${b} stops`}">${coin(c, a, b)}<small class="num">${c.i + 1}</small></button>`; }).join('')}</div></div>`; }).join('')}
       ${shown < R.outline.length ? `<button class="btn soft small wide mall" aria-expanded="${medalsOpen}"><span class="t1">Show all ${R.chapters}</span><span class="t2">Show less</span></button><div class="mless"><button class="glass">${icon('up')}Show less</button></div>` : ''}</section></div></div></div>`;
-  calendar($('.cal')); bindMemory();
-  // a date added or changed in the calendar shows at once in the plan and in the list of what is ahead
-  $('.cal').addEventListener('dates', () => { $('.plan-slot').innerHTML = planCard(false); $('.ahead-slot').innerHTML = ahead(); });
-  $('.ahead-slot').onclick = e => { const b = e.target.closest('[data-date]'); if (b) $('.cal').openDate(b.dataset.date); };
+  bindMemory();
+  // a date added or changed shows at once in the plan and in the list of what is ahead
+  const slot = $('.ahead-slot'), list = () => { slot.innerHTML = `${ahead()}<button class="btn wide mdate" data-date>${icon('plus')}Add a date</button>`; }; list();
+  slot.onclick = e => { const b = e.target.closest('[data-date]'); if (b) dateSheet(b.dataset.date ? { id: b.dataset.date } : {}, () => { if (!slot.isConnected) return; $('.plan-slot').innerHTML = planCard(false); list(); }); };
   const wrap = $('.mwrap'), hd = $('#medals');
-  $('.stats [href="#me-medals"]').onclick = e => { e.preventDefault(); hd.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth', block: 'start' }); };
   // tapping the card clears its number; a medal is further down this very page
-  $$('.whyc').forEach(a => { a.onclick = e => { markRead(a.dataset.why); if (a.getAttribute('href') !== '#me') return; e.preventDefault(); me(); $('.stats [href="#me-medals"]').click(); }; });
+  $$('.whyc').forEach(a => { a.onclick = e => { markRead(a.dataset.why); if (a.getAttribute('href') !== '#me') return; e.preventDefault(); me(); $('#medals').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth', block: 'start' }); }; });
   // Show less is always within reach while the long list is open, and closing never throws you somewhere else:
   // if the top of the medals has scrolled away, the page comes back to it.
   const toggle = open => { medalsOpen = open; wrap.classList.toggle('all', open); $('.mall').setAttribute('aria-expanded', open); if (!open && hd.getBoundingClientRect().top < 0) scrollTo(0, scrollY + hd.getBoundingClientRect().top - 84); };
@@ -211,9 +202,4 @@ export function me() {
       <p class="ms">${a === n ? `Earned${when ? ' on ' + new Date(when).toLocaleDateString('en-US', { day: 'numeric', month: 'long', year: 'numeric' }) : ''}` : a ? `${a} of ${n} stops finished` : 'Not started'}</p>
       ${a === n ? '' : `<div class="bar"><i style="width:${100 * a / n}%"></i></div>`}<p class="fine">Unit ${o.n} · ${esc(o.en)}${a === n ? '' : '. Finish every stop of the chapter to earn it.'}</p></div>`, 'medalsheet');
   };
-  // the figures count up once, so the numbers feel earned
-  if (matchMedia('(prefers-reduced-motion:reduce)').matches) return;
-  const els = $$('.stats [data-n]').filter(e => +e.dataset.n > 1), t0 = performance.now();
-  const tick = t => { const p = Math.min(1, (t - t0) / 650), k = 1 - (1 - p) ** 3; els.forEach(e => e.textContent = Math.round(+e.dataset.n * k).toLocaleString()); if (p < 1 && els[0]?.isConnected) requestAnimationFrame(tick); };
-  if (els.length) requestAnimationFrame(tick);
 }

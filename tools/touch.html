@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Yunhai: steps for the finger</title>
+<!-- For whoever builds lessons: every step of js/touch.js with real lines, in the real player. Serve the folder and open tools/touch.html.
+     tools/touch.html?n=wheel&theme=dark opens one alone, over the whole page. It writes into this browser's own progress, so use a private window. -->
+<style>body{margin:0;font:16px system-ui;background:#dcdcde;color:#111;display:flex;flex-wrap:wrap;gap:20px;padding:20px;box-sizing:border-box;min-height:100vh}nav{display:grid;gap:6px;align-content:start;width:210px}nav button{font:inherit;text-align:left;border:0;border-radius:10px;padding:9px 14px;background:#fff}nav button[aria-current]{background:#111;color:#fff}nav label{padding:10px 4px 0}iframe{border:0;width:390px;height:844px;border-radius:34px;background:#fff;box-shadow:0 20px 50px #0003}iframe.small{width:360px;height:640px}.alone{padding:0;display:block}.alone nav{display:none}.alone iframe{position:fixed;inset:0;width:100%;height:100%;border-radius:0}</style>
+<nav></nav><iframe title="The player" allow="autoplay"></iframe>
+<script type="module">
+import { DEMO } from './touch.js';
+const P = new URLSearchParams(location.search), nav = document.querySelector('nav'), fr = document.querySelector('iframe'); let theme = P.get('theme') || 'light', now = P.get('n') || DEMO[0].n; if (P.has('n')) document.body.className = 'alone';
+nav.innerHTML = DEMO.map(d => `<button data-n="${d.n}">${d.t}</button>`).join('') + '<label><input type="checkbox" id="dk"> Dark</label><label><input type="checkbox" id="sm"> 360 × 640</label>';
+const wait = ms => new Promise(r => setTimeout(r, ms)), copy = x => JSON.parse(JSON.stringify(x));
+async function open(n) {
+  now = n; const d = DEMO.find(x => x.n === n); nav.querySelectorAll('button').forEach(b => b.toggleAttribute('aria-current', b.dataset.n === n)); fr.classList.toggle('small', document.querySelector('#sm').checked);
+  fr.src = '../index.html?' + Date.now() + '#learn'; await new Promise(r => { fr.onload = r; }); const w = fr.contentWindow, get = f => w.eval(`import('${new URL('../js/' + f, location.href)}')`), [s, k, c, m] = await Promise.all(['store.js', 'core.js', 'camp.js', 'learn-memory.js'].map(get));
+  while (!k.D.units?.length) await wait(50); await c.load(); s.setOption('theme', theme); w.document.documentElement.dataset.theme = theme; s.state.done['b1.z0'] = { s: 100, t: 1 }; s.save();
+  const know = !/mist/.test(d.q[0].type); for (const x of [...k.D.camp.units[0].words, ...k.D.words]) if (know) s.state.cards[x.k] = { s: 9, d: 5, t: Date.now(), g: 3, r: 3 }; else delete s.state.cards[x.k];
+  const u = k.D.unit.b1, five = d.look === 'five', id = five ? 't1u1.l1' : 'b1.z1', node = five ? null : u.stops.find(x => x.n === 'z1'), was = d.was ? [{ ...copy(d.was), at: Date.now() - d.was.ago }] : [], q = [...was, { type: 'arrive', n: five ? 'platform' : d.art }, ...copy(d.q), { type: 'arrive', n: 'platform' }].filter(x => !five || x.type !== 'arrive');
+  if (!five) { const at = u.stops.indexOf(node); u.stops[at] = { ...node, q: q.slice(was.length) }; const sig = 'c3' + u.stops[at].q.map(x => x.type + (x.k || x.n || x.s || '')).join(); m.stash(id, sig, { q, i: was.length + 1, n: q.length, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0 }); w.location.hash = id; }
+  else { m.unstash(id); w.location.hash = id; const t0 = Date.now(); let key; while (!(key = Object.keys(w.localStorage).find(x => { try { return JSON.parse(w.localStorage[x])[id]?.sig; } catch { return false; } }))) { await wait(60); w.document.querySelector('dialog .btn.main, .ask2 .btn.main')?.click(); if (Date.now() - t0 > 9000) throw Error('no run'); }
+    const all = JSON.parse(w.localStorage[key]), o = all[id]; q.unshift({ ...o.q[0] }); q.push(o.q.find((x, i) => i && x.type === 'word')); w.location.hash = 'learn'; await wait(500); m.stash(id, o.sig, { ...o, q, i: was.length + 1, n: q.length }); w.location.hash = id; while (!w.document.querySelector('.ask2 .on')) await wait(50); w.document.querySelector('.ask2 .on').click(); }
+  document.title = d.t; window.ready = n;
+}
+nav.onclick = e => { const b = e.target.closest('button'); if (b) open(b.dataset.n); }; document.querySelector('#dk').onchange = e => { theme = e.target.checked ? 'dark' : 'light'; open(now); }; document.querySelector('#sm').onchange = () => open(now); open(now);
+</script></html>

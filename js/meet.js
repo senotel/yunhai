@@ -21,7 +21,7 @@ export const meet = (k, alive) => ({
     const x = k.run().u.acts[st.n];
     el.innerHTML = `${k.ask(esc(x.h))}<div class="wnd mact m-${x.as}" role="slider" tabindex="0" aria-label="${esc(x.h)}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><canvas aria-hidden="true"></canvas><i class="mveil"></i><svg class="mth" aria-hidden="true"><path/></svg><i class="morb a"></i>${x.as === 'meet' ? '<i class="morb b"></i>' : ''}<b class="mzh" lang="zh-CN">${esc(x.c)}</b><p class="wcap"><b>${esc(x.p)}</b><span>${esc(x.e)}</span></p></div>`;
     const box = $('.wnd', el), a = $('.a', box), b = $('.b', box), path = $('path', box); alive(el, $('canvas', box), x.art, 1); requestAnimationFrame(() => box.classList.add('on')); let p = 0, held = null, over = false;
-    foot.innerHTML = '<button class="btn main go">Show me</button>'; const go = $('.go', foot);
+    foot.innerHTML = '<button class="btn soft go skip2">Show me</button>'; const go = $('.go', foot);
     // where the light stands, 0 to 1 of its way
     const put = v => {
       p = Math.max(0, Math.min(1, v)); box.style.setProperty('--p', p); box.setAttribute('aria-valuenow', Math.round(p * 100)); const W = box.clientWidth, H = box.clientHeight, y = H * .4; let A, B;
@@ -42,7 +42,7 @@ export const meet = (k, alive) => ({
   slot(st, _, el, foot) {
     const x = k.run().u.slots[st.n], own = me(), of = [...x.o, ...(x.me && own ? [[own, '', '', '', 1]] : [])], done = new Set(); let busy = false, free = false;
     el.innerHTML = `${k.ask(esc(x.h))}<div class="wnd mslot"><div class="mrw" lang="zh-CN">${row(x.q, x.at)}</div><i class="mdrop" aria-hidden="true"></i><div class="mrw" lang="zh-CN">${row(x.a)}</div><p class="wse">${esc(x.qe)}</p></div>${x.w ? `<button class="lit how" aria-expanded="false">${icon('tip')}How it works</button><div class="howb" hidden>${x.w.map(w => `<p>${esc(w)}</p>`).join('')}</div>` : ''}<div class="wadd">${of.map((o, i) => `<button class="wti" data-i="${i}"${o[4] ? ` style="--n:${[...o[0]].length}"` : ''}><b lang="${o[4] ? 'en' : 'zh-CN'}">${esc(o[0])}</b></button>`).join('')}</div>`;
-    const box = $('.wnd', el), en = $('.wse', el), tiles = $$('.wti', el), hole = $('.hole', box), hz = $('b', hole), hp = $('small', hole); foot.innerHTML = '<button class="btn main go">Show me</button>'; const go = $('.go', foot);
+    const box = $('.wnd', el), en = $('.wse', el), tiles = $$('.wti', el), hole = $('.hole', box), hz = $('b', hole), hp = $('small', hole); foot.innerHTML = '<button class="btn soft go skip2">Show me</button>'; const go = $('.go', foot);
     const put = async t => {
       if (busy) return; busy = true; const o = of[+t.dataset.i], src = $('b', t), f = src.getBoundingClientRect(), h = hz.getBoundingClientRect(), fly = src.cloneNode(true); tiles.forEach(q => q.classList.toggle('mon', q === t)); fly.className = 'wfly'; fly.style.cssText = `left:${f.left + f.width / 2}px;top:${f.top + f.height / 2}px`; document.body.append(fly); hz.textContent = hp.textContent = '\u00a0';
       const way = fly.animate([{ transform: 'translate(-50%,-50%)' }, { transform: `translate(calc(-50% + ${h.left + h.width / 2 - f.left - f.width / 2}px),calc(-50% + ${h.top + h.height / 2 - f.top - f.height / 2}px)) scale(.8)` }], { duration: calm() ? 1 : 380, easing: 'cubic-bezier(.3,0,.2,1)' });

@@ -44,3 +44,9 @@ test('the very chapter to begin with: the first for a beginner, further on for t
   const mid = M.chapterIn(c, 2800, 96, list); assert.equal(mid.id, 'u49'); assert.ok(mid.live); assert.equal(M.chapterIn(c, 3599, 96, list).id, 'u96'); let was = 0;
   for (let w = 2000; w < 3600; w += 50) { const k = M.chapterIn(c, w, 96, list).k; assert.ok(k >= was); was = k; } const three = M.chapterIn(c, 700, 30); assert.ok(!three.live && three.n > 1 && three.n <= 30 && three.name);
 });
+test('what is offered to begin with is always a chapter that is written: their own, or the nearest one there is', () => {
+  const c = courseOf('summit'), camp = Array.from({ length: 40 }, (_, i) => ({ id: 'b' + (i + 1), en: 'B' + (i + 1), ...(i < 2 ? { stops: [1] } : {}) })), five = Array.from({ length: 96 }, (_, i) => ({ id: 'u' + (i + 1), en: 'C' + (i + 1), stops: true })), at = w => M.madeIn(c, w, { 0: camp, 4: five });
+  for (let w = 0; w <= 11000; w += 50) assert.ok(at(w).live && at(w).id && at(w).n >= 1, String(w));
+  assert.equal(at(0).id, 'b1'); assert.equal(at(150).id, 'b2'); assert.equal(at(700).id, 'b2'); assert.equal(at(1500).id, 'u1'); assert.equal(at(2800).id, 'u49'); assert.equal(at(8000).id, 'u96');
+});
+test('there is always a goal, also past the last level of a course', () => { for (const c of COURSES) for (const w of [0, 3600, 10900, 11000, 25000]) assert.ok(M.goals(c, w).length, c.id + ' ' + w); assert.equal(M.goals(courseOf('summit'), 11000)[0].name, 'Beyond'); });

@@ -44,7 +44,8 @@ export const after = id => { if (id.endsWith('.c')) return nextId(); if (trailAt
 const fromHere = us => { const i = us.findIndex(u => u.id === state.opt.from); return i > 0 ? [...us.slice(i), ...us.slice(0, i)] : us; };
 export const nextOn = units => { for (const u of fromHere(units)) for (const id of nodeIds(u)) if (!done(id)) return id; return null; };
 export const nextId = () => { for (const u of fromHere(D.units)) for (const id of nodeIds(u)) if (!done(id)) return id; return null; };
-export const nodeTitle = (u, n) => n.type === 'talk' ? u.talks[+n.n[1] - 1] : n.type === 'story' ? u.story : n.type === 'grammar' ? u.g.find(g => g.n === n.n)?.t || n.t : n.t;
+// a stop is called after what happens in it, wherever the course has a name for that (names: { l1: 'The hutong door' })
+export const nodeTitle = (u, n) => u.names?.[n.n] || (n.type === 'talk' ? u.talks[+n.n[1] - 1] : n.type === 'story' ? u.story : n.type === 'grammar' ? u.g.find(g => g.n === n.n)?.t || n.t : n.t);
 // due now, leaving out words a lesson already went over today (card.r)
 export const dueCards = () => { const now = Date.now(), day = today(now); return Object.entries(state.cards).filter(([k, c]) => D.byKey[k] && c.due <= now && !(c.r && today(c.r) === day)).sort((a, b) => a[1].due - b[1].due).map(([k]) => k); };
 
@@ -68,7 +69,7 @@ export function photo(pic, alt = '', cls = '') {
   const id = pic?.p ?? pic, hi = large(id), lo = !hi && small(id);
   return `<span class="photo ${cls}${hi ? ' in' : ''}"${pic?.c ? ` style="--c:${pic.c}"` : ''}${hi ? '' : ` data-p="${id}"`}${alt ? ` role="img" aria-label="${esc(alt)}"` : ' aria-hidden="true"'}>${lo ? tag(lo, ' class="lo"') : ''}${hi ? tag(hi) : ''}</span>`;
 }
-export const thumb = (id, cls = '') => { const b = small(id); return `<span class="photo th ${cls}${b ? ' in' : ''}"${b ? '' : ` data-p="${id}"`} aria-hidden="true">${b ? tag(b) : ''}</span>`; };
+export const thumb = (pic, cls = '') => { const id = pic?.p ?? pic, b = small(id); return `<span class="photo th ${cls}${b ? ' in' : ''}"${b ? '' : ` data-p="${id}"`} aria-hidden="true">${b ? tag(b) : ''}</span>`; };
 // a person is a name, never a picture: the first character of the name on a quiet disc, as in a contacts list
 export const monogram = name => `<i class="mono" lang="zh-CN" aria-hidden="true">${esc([...name][0] || '')}</i>`;
 export const plain = s => s.t.join('');
@@ -129,7 +130,7 @@ export const sentence = (s, o = {}) => `<div class="sent">${o.quiet ? '' : `<div
 
 /* ---------- word for word ---------- */
 const stash = [];
-export const literalBtn = s => { stash.push(s); if (stash.length > 60) stash[stash.length - 61] = null; return `<button class="lit" data-lit="${stash.length - 1}">${icon('literal')}Word by word</button>`; };
+export const literalBtn = s => { if (s.t.filter(t => /\p{L}/u.test(t)).length < 2) return ''; stash.push(s); if (stash.length > 60) stash[stash.length - 61] = null; return `<button class="lit" data-lit="${stash.length - 1}">${icon('literal')}Word by word</button>`; };
 const short = (s, i) => senseIn(s, i).g.split('; ').slice(0, 2).join('; ');
 export function literal(s) {
   // two columns: the word as it is written, and what it means in this sentence; tap a row to hear the word

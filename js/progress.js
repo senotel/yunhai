@@ -7,6 +7,9 @@ import { icon } from './icons.js';
 import { top } from './ui.js';
 import { todays } from './plan-page.js';
 import { $, $$, D, main, esc, nodeOf, nodeTitle, nodeIds, done } from './core.js';
+import { course, nextStop } from './camp.js';
+import { reviewWays, dueNow } from './week.js';
+import { hasPlace } from './learn-memory.js';
 
 const GB = (k, o) => new Date(k + 'T12:00').toLocaleDateString('en-US', o), plural = (n, w) => `${n.toLocaleString()} ${w}${n === 1 ? '' : 's'}`;
 const FULL = 20;   // exercises in a day that colour it fully in the calendar
@@ -79,17 +82,27 @@ export function calendar(host) {
   };
 }
 
+// the same words as the button of Learn (js/path.js)
+const lessonWord = () => { const id = nextStop(); return id && (hasPlace(id) || nodeIds(D.unit[id.split('.')[0]]).some(done)) ? 'Continue lesson' : 'Start lesson'; };
+
 /* ---------- streak ---------- */
 export function streakPage() {
   const S = streaks(state.days), now = dayKey(), t = dayNum(now), mon = monday(t);
   const week = [...Array(7)].map((_, i) => { const k = numKey(mon + i), n = state.days[k] || 0; return `<li class="${n ? 'on' : S.rest[k] ? 'rd' : ''}${k === now ? ' now' : ''}${k > now ? ' later' : ''}"><span>${'MTWTFSS'[i]}</span><i>${n ? icon('check') : ''}</i></li>`; }).join('');
+  // the figure while a run is alive; without one, only what starts it: no zero, and nothing about a run that ended
   main.innerHTML = `<div class="page subp streak">${top('Streak', { back: '#learn', cls: 'bare' })}
     <div class="cols"><div class="col">
-    <section class="sk-hero${S.n ? '' : ' cold'}${S.today ? ' glow' : ''}" aria-label="${plural(S.n, 'day')} streak"><b class="num">${S.n.toLocaleString()}</b><span>${icon('flame')}day streak</span></section>
-    <ol class="sk-week" aria-label="This week">${week}</ol>
-    <ul class="nodes todo" aria-label="Today"></ul></div><div class="col">
+    ${S.n ? `<section class="sk-hero${S.today ? ' glow' : ''}" aria-label="${plural(S.n, 'day')} streak"><b class="num">${S.n.toLocaleString()}</b><span>${icon('flame')}day streak</span></section>` : `<section class="sk-zero">${icon('flame')}<h2>One lesson or one review is day 1</h2></section>`}
+    ${S.active ? `<ol class="sk-week" aria-label="This week">${week}</ol>` : ''}
+    <div class="sk-now"></div><ul class="nodes todo" aria-label="Today"></ul></div><div class="col">
     <section class="card cal" aria-label="Calendar"></section></div></div></div>`;
-  const list = () => { const ul = $('.todo'); if (ul) ul.innerHTML = todays(list).map(a => { const ok = a.at >= a.n; return `<li class="${ok ? 'ok' : ''}"><a href="${a.href}"><i class="tdot">${ok ? icon('check') : ''}</i><span><b>${esc(a.t)}</b></span>${!ok && a.at ? `<em class="n num">${a.at} of ${a.n}</em>` : ''}${ok ? '' : icon('right')}</a></li>`; }).join(''); }; list();
+  // today: the first thing still open is the button, the others wait below it
+  const list = () => {
+    const ul = $('.todo'), box = $('.sk-now'); if (!ul) return; const all = todays(list), i = all.findIndex(a => a.at < a.n), a = all[i], n = a?.id === 'cards' ? dueNow() : 0;
+    box.innerHTML = !a ? '' : n ? `<button class="btn main wide">Review ${plural(n, 'word')}</button>` : `<a class="btn main wide" href="${a.href}">${esc(a.id === 'stop' ? lessonWord() : a.t)}</a>`; if (n) box.firstChild.onclick = reviewWays;
+    const rest = S.active ? all.filter((_, k) => k !== i) : []; ul.hidden = !rest.length;
+    ul.innerHTML = rest.map(a => { const ok = a.at >= a.n; return `<li class="${ok ? 'ok' : ''}"><a href="${a.href}"><i class="tdot">${ok ? icon('check') : ''}</i><span><b>${esc(a.t)}</b></span>${!ok && a.at ? `<em class="n num">${a.at} of ${a.n}</em>` : ''}${ok ? '' : icon('right')}</a></li>`; }).join('');
+  }; list();
   calendar($('.cal'));
 }
 
@@ -97,26 +110,28 @@ export function streakPage() {
 export function xpPage() {
   const by = stopsByDay(true), now = dayKey(), t = dayNum(now), all = Object.values(by).flat(), total = all.reduce((a, s) => a + s.xp, 0), of = k => (by[k] || []).reduce((a, s) => a + s.xp, 0);
   const firstDay = Object.keys(by).sort()[0] || now, w0 = monday(t), wFirst = monday(dayNum(firstDay)), best = Object.keys(by).reduce((a, k) => Math.max(a, of(k)), 0);
-  // the course is the scale: every stop on the road is worth the same, so a unit is a fixed stretch of XP (side stops for characters add a little more)
-  const per = D.outline.map(o => o.units.reduce((a, u) => a + nodeIds(u).length * 10, 0)), whole = per.reduce((a, b) => a + b, 0);
-  const got = D.outline.map(o => o.units.reduce((a, u) => a + nodeIds(u).filter(done).length * 10, 0)), ui = got.findIndex((x, i) => x < per[i]), cur = D.outline[ui < 0 ? D.outline.length - 1 : ui];
-  const left = per[cur.n - 1] - got[cur.n - 1];
+  // the course they are on is the scale: every stop on the road is worth the same, so a unit is a fixed stretch of XP (side stops for characters add a little more)
+  const road = course().outline, per = road.map(o => o.units.reduce((a, u) => a + nodeIds(u).length * 10, 0)), whole = per.reduce((a, b) => a + b, 0);
+  const got = road.map(o => o.units.reduce((a, u) => a + nodeIds(u).filter(done).length * 10, 0)), ui = got.findIndex((x, i) => x < per[i]), at = ui < 0 ? road.length - 1 : ui, cur = road[at];
+  const ways = `<h3>How XP is earned</h3>
+    <ul class="nodes facts"><li><div><i class="sq">${icon('flag')}</i><span><b>Finish a stop</b></span><em class="n">10 XP</em></div></li>
+      <li><div><i class="sq">${icon('redo')}</i><span><b>Pass it again another day</b></span><em class="n">5 XP</em></div></li>
+      <li><div><i class="sq">${icon('cards')}</i><span><b>Clear your due cards</b></span><em class="n">10 XP</em></div></li></ul>`;
+  // nothing earned yet: what will be here, and the one way to begin
+  if (!total) { const id = nextStop(); main.innerHTML = `<div class="page subp xp">${top('XP', { back: '#learn', cls: 'bare' })}<section class="sk-zero">${icon('bolt')}<h2>Every finished stop counts here</h2></section><a class="btn main wide xpgo" href="#${id || 'learn'}">${lessonWord()}</a>${ways}</div>`; return; }
   let wk = w0, sel = null;
   const recent = [...all].sort((a, b) => b.t - a.t).slice(0, 12);
   main.innerHTML = `<div class="page subp xp">${top('XP', { back: '#learn', cls: 'bare' })}
     <div class="cols"><div class="col">
-    <section class="xp-hero${total ? '' : ' cold'}" aria-label="${total} XP"><span>${icon('bolt')}XP</span><b class="num">${total.toLocaleString()}</b></section>
+    <section class="xp-hero" aria-label="${total} XP"><span>${icon('bolt')}XP</span><b class="num">${total.toLocaleString()}</b></section>
     <div class="trio"><div><b class="num">${of(now).toLocaleString()}</b><span>Today</span></div><div><b class="num">${[...Array(7)].reduce((a, _, i) => a + of(numKey(w0 + i)), 0).toLocaleString()}</b><span>This week</span></div><div><b class="num">${best.toLocaleString()}</b><span>Best day</span></div></div>
     <section class="card xp-week"><div class="cal-h"><div><b class="xw-t"></b><span class="xw-n num"></span></div><button class="ib xw-prev" aria-label="Previous week">${icon('left')}</button><button class="ib xw-next" aria-label="Next week">${icon('right')}</button></div><div class="xw-bars"></div><div class="xw-none" hidden><p></p><a class="btn main small" href="#learn">Go to lessons</a></div></section>
     </div><div class="col"><h3>The course in XP</h3>
-    <section class="card xp-course"><div class="xc-h"><b>Unit ${cur.n} · ${esc(cur.en)}</b><span class="num">${got[cur.n - 1].toLocaleString()} of ${per[cur.n - 1].toLocaleString()}</span></div>
-      <div class="xc-bar" role="img" aria-label="${got.reduce((a, b) => a + b, 0)} of ${whole} XP along the road">${D.outline.map((o, i) => `<i style="--p:${Math.min(1, got[i] / per[i])}"></i>`).join('')}</div>
+    <section class="card xp-course"><div class="xc-h"><b>Unit ${cur.n} · ${esc(cur.en)}</b><span class="num">${got[at].toLocaleString()} of ${per[at].toLocaleString()}</span></div>
+      <div class="xc-bar" role="img" aria-label="${got.reduce((a, b) => a + b, 0)} of ${whole} XP along the road" style="--n:${road.length}">${road.map((o, i) => `<i style="--p:${Math.min(1, got[i] / per[i])}"></i>`).join('')}</div>
       </section>
-    <h3>How XP is earned</h3>
-    <ul class="nodes facts"><li><div><i class="sq">${icon('flag')}</i><span><b>Finish a stop</b></span><em class="n">10 XP</em></div></li>
-      <li><div><i class="sq">${icon('redo')}</i><span><b>Pass it again another day</b></span><em class="n">5 XP</em></div></li>
-      <li><div><i class="sq">${icon('cards')}</i><span><b>Clear your due cards</b></span><em class="n">10 XP</em></div></li></ul>
-    <h3>Recent</h3>${recent.length ? `<ul class="nodes xp-log">${recent.map(s => { const [n, u] = stopName(s.id), k = dayKey(s.t); return `<li><div><span><b>${esc(n)}${s.again ? ', again' : ''}</b><small>${esc(u.en)} · ${k === now ? 'Today' : GB(k, { day: 'numeric', month: 'short' })}</small></span><em class="n">+${s.xp}</em></div></li>`; }).join('')}</ul>` : `<div class="card empty"><a class="btn main small" href="#learn">Start learning</a></div>`}</div></div></div>`;
+    ${ways}
+    <h3>Recent</h3><ul class="nodes xp-log">${recent.map(s => { const [n, u] = stopName(s.id), k = dayKey(s.t); return `<li><div><span><b>${esc(n)}${s.again ? ', again' : ''}</b><small>${esc(u.en)} · ${k === now ? 'Today' : GB(k, { day: 'numeric', month: 'short' })}</small></span><em class="n">+${s.xp}</em></div></li>`; }).join('')}</ul></div></div></div>`;
   const bars = $('.xw-bars');
   const paint = dir => {
     const ks = [...Array(7)].map((_, i) => numKey(wk + i)), vs = ks.map(of), max = Math.max(50, ...vs), sum = vs.reduce((a, b) => a + b, 0);

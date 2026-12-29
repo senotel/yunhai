@@ -5,12 +5,13 @@ import { photo } from './core.js';
 import { live, maps } from './depth.js';
 let box = null, now = '', scene = null;
 const root = document.documentElement;
-export function clear() { scene?.off?.(); scene = null; box?.remove(); box = null; now = ''; delete root.dataset.cine; }
-const make = (key, cls, html) => { clear(); now = key; box = document.createElement('div'); box.id = 'bd'; box.className = cls; box.setAttribute('aria-hidden', 'true'); box.innerHTML = html; document.querySelector('.wall').after(box); return box; };
+export function clear() { scene?.off?.(); scene = null; document.querySelectorAll('#bd').forEach(x => x.remove()); box = null; now = ''; delete root.dataset.cine; }
+// a lesson that runs on into the next lays its place over the one before, which goes once it is covered
+const make = (key, cls, html) => { const was = box; scene?.off?.(); scene = null; delete root.dataset.cine; if (was) setTimeout(() => was.remove(), 1400); now = key; box = document.createElement('div'); box.id = 'bd'; box.className = cls; box.setAttribute('aria-hidden', 'true'); box.innerHTML = html; (was || document.querySelector('.wall')).after(box); return box; };
 // draw(host, canvas, art) starts the picture and gives back { wake, rest, off } (js/camp.js alive)
 export function inside(art, key, draw) {
   if (now === key) return; make(key, 'place', '<div class="bdp"><canvas></canvas></div><canvas class="bds" width="54" height="117"></canvas><i class="bdn"></i><i class="bdv"></i><i class="bdf"></i>'); root.dataset.cine = '';
-  const mine = box; Promise.resolve(draw(box, box.querySelector('canvas'), art)).then(s => { if (mine !== box) return s?.off?.(); scene = s; mine.classList.add('on'); if (!mine.classList.contains('open')) hush(); });
+  const mine = box; mine.dataset.art = art; Promise.resolve(draw(box, box.querySelector('canvas'), art)).then(s => { if (mine !== box) return s?.off?.(); scene = s; mine.classList.add('on'); if (!mine.classList.contains('open')) hush(); });
 }
 // deep: { hd, id } the photograph a New words stop opens with, tall and sharp, with its depth (js/depth.js)
 export function light(pic, key, deep) {
@@ -20,6 +21,8 @@ export function light(pic, key, deep) {
   const big = new Image(), host = mine.querySelector('.bdp'); big.src = deep.hd;
   Promise.all([big.decode(), maps(deep.n)]).then(() => { if (mine !== box) return; big.className = 'flat hd'; big.alt = ''; host.append(big); if (mine.classList.contains('open')) step(mine, host, deep); mine.step = () => step(mine, host, deep); }, () => {});
 }
+// a moment that waits for the learner: the place stands still until they speak (js/touch.js)
+export const hold = on => { on ? scene?.rest?.() : scene?.wake?.(); };
 const step = (mine, host, d) => { if (!scene) live(host, d.hd, d.id, { push: .034 }).then(off => { if (!off) return; if (mine !== box || !mine.classList.contains('open')) return off(); scene = { off }; }); };
 // open: the place itself is what you look at. Otherwise it is quiet: the picture stops, and is only there.
 let t = 0; // the quiet picture: a tiny copy, blurred once, stretched over the screen. (A blur laid over a full page is worked out again for every frame.)

@@ -5,7 +5,7 @@ import { MARK, markSvg, drawMark, markDone } from './replay-mark.js';
 
 const N = 256;
 // a tile of cloud texture: rounded cells at three sizes, twice (two channels). Made once, about 60 ms, off the first frame
-function tile() {
+export function tile() {
   const out = new Uint8Array(N * N * 4), cells = (n, seed) => { let s = seed; const r = () => (s = s * 16807 % 2147483647) / 2147483647; return Array.from({ length: n * n }, () => [r(), r()]); };
   const layer = (n, seed) => {
     const c = cells(n, seed), f = new Float32Array(N * N), k = n / N;

@@ -17,7 +17,7 @@ const SOLID = { 山: 'shan', 火: 'huo', 木: 'mu', 休: 'xiu', 林: 'lin', 森:
 const glyph = (c, cls = '') => `<b lang="zh-CN" class="wg ${cls}">${esc(c)}</b>`;
 const cap = x => `<p class="wcap"><b>${esc(x.p)}</b><span>${esc(x.e)}</span></p>`;
 // the main button: does the thing for the learner, then leads on (the second half of a double tap on the button before it does not count)
-export const lead = (k, foot, act, label = 'Show me') => { const t0 = performance.now(); foot.innerHTML = `<button class="btn main go">${label}</button>`; const b = $('.go', foot); let done = false; b.onclick = () => { if (!done && performance.now() - t0 > 400) { b.disabled = true; act(); } }; return (last = 'Continue') => { if (done) return; done = true; k.cont(foot, last); }; };
+export const lead = (k, foot, act, label = 'Show me') => { const t0 = performance.now(); foot.innerHTML = `<button class="btn ${label === "Show me" ? "soft skip2" : "main"} go">${label}</button>`; const b = $('.go', foot); let done = false; b.onclick = () => { if (!done && performance.now() - t0 > 400) { b.disabled = true; act(); } }; return (last = 'Continue') => { if (done) return; done = true; k.cont(foot, last); }; };
 
 export const wonders = k => ({
   turn(st, _, el, foot) {

@@ -19,6 +19,7 @@ const cards = {}, log = []; for (let i = 0; i < 40; i++) { const k = 'k' + Strin
 test('a day has words that were really missed first, never more than eight, and always some once words are known', () => {
   const d = dayOf({ cards, log, now, has: () => true }); assert.equal(d.ks.length, 8); assert.ok(d.ks.every(k => +k.slice(1) < 20));
   const good = Object.fromEntries(Object.entries(cards).slice(20)), g = dayOf({ cards: good, log, now, has: () => true }); assert.equal(g.ks.length, 6); assert.equal(g.slipped.length, 0);
+  const own = dayOf({ cards, log, now, has: () => true, least: 0 }); assert.deepEqual(own.ks, own.slipped); assert.deepEqual(dayOf({ cards: good, log, now, has: () => true, least: 0 }).ks, [], 'nothing is called slipping when nothing is');
   assert.deepEqual(dayOf({ cards: {}, log: [], now, has: () => true }).ks, []);
   assert.deepEqual(dayOf({ cards: { a: { s: 1, t: now - 36e5, n: 1 } }, log: [['a', now - 36e5, 2, 0, 'meaning', 3]], now, has: () => true }).ks, ['a'], 'met an hour ago: still something to come back to');
 });

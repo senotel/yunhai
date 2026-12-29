@@ -1,669 +1,175 @@
 {
  "name": "Base Camp",
  "units": [
-  {
-   "en": "First words",
-   "zh": "第一步"
-  },
-  {
-   "en": "Numbers and time",
-   "zh": "数字和时间"
-  },
-  {
-   "en": "Family",
-   "zh": "家人"
-  },
-  {
-   "en": "Food",
-   "zh": "吃饭"
-  },
-  {
-   "en": "Shopping",
-   "zh": "买东西"
-  },
-  {
-   "en": "Getting around",
-   "zh": "去哪儿"
-  },
-  {
-   "en": "School and days",
-   "zh": "学习和生活"
-  },
-  {
-   "en": "Plans",
-   "zh": "打算"
-  }
+  {"en": "First words", "zh": "第一步"},
+  {"en": "Numbers and time", "zh": "数字和时间"},
+  {"en": "Family", "zh": "家人"},
+  {"en": "Food", "zh": "吃饭"},
+  {"en": "Shopping", "zh": "买东西"},
+  {"en": "Getting around", "zh": "去哪儿"},
+  {"en": "School and days", "zh": "学习和生活"},
+  {"en": "Plans", "zh": "打算"}
  ],
- "pics": {
-  "hello": [
-   5368942,
-   "#878b8b"
-  ],
-  "polite": [
-   5668859,
-   "#7f7c7b"
-  ],
-  "teacher": [
-   7983586,
-   "#a19996"
-  ],
-  "thanks": [
-   4473406,
-   "#73624d"
-  ],
-  "bye": [
-   17100283,
-   "#82615b"
-  ]
- },
+ "pics": {"hello": [5368942, "#878b8b"], "polite": [5668859, "#7f7c7b"], "teacher": [7983586, "#a19996"], "thanks": [4473406, "#73624d"], "bye": [17100283, "#82615b"]},
  "chapters": [
   {
    "en": "Say hello",
-   "words": [
-    "你好",
-    "你",
-    "好",
-    "谢谢",
-    "您",
-    "老师",
-    "再见",
-    "不客气"
-   ],
+   "words": ["你好", "你", "好", "谢谢", "您", "老师", "再见", "不客气"],
    "u": 0,
    "zh": "你好",
    "pic": "hello",
-   "g": {
-    "你": "you",
-    "好": "good",
-    "你好": "hello",
-    "谢谢": "thank you",
-    "您": "you (polite)",
-    "老师": "teacher",
-    "再见": "goodbye",
-    "不客气": "you’re welcome"
-   },
+   "g": {"你": "you", "好": "good", "你好": "hello", "谢谢": "thank you", "您": "you (polite)", "老师": "teacher", "再见": "goodbye", "不客气": "you’re welcome"},
    "s": {
-    "你": [
-     "你 好 ！",
-     "Hello!",
-     0
-    ],
-    "好": [
-     "你 好 ！",
-     "Hello!",
-     1
-    ],
-    "你好": [
-     "你好 ！",
-     "Hello!",
-     0,
-     "hello"
-    ],
-    "谢谢": [
-     "谢谢 你 ！",
-     "Thank you!",
-     0,
-     "thanks"
-    ],
-    "您": [
-     "您 好 ！",
-     "Hello! (polite)",
-     0,
-     "polite"
-    ],
-    "老师": [
-     "老师 好 ！",
-     "Hello, teacher!",
-     0,
-     "teacher"
-    ],
-    "再见": [
-     "老师 再见 ！",
-     "Goodbye, teacher!",
-     1,
-     "bye"
-    ],
-    "不客气": [
-     "不客气 ！",
-     "You’re welcome!",
-     0
-    ]
+    "你": ["你 好 ！", "Hello!", 0],
+    "好": ["你 好 ！", "Hello!", 1],
+    "你好": ["你好 ！", "Hello!", 0, "hello"],
+    "谢谢": ["谢谢 你 ！", "Thank you!", 0, "thanks"],
+    "您": ["您 好 ！", "Hello! (polite)", 0, "polite"],
+    "老师": ["老师 好 ！", "Hello, teacher!", 0, "teacher"],
+    "再见": ["老师 再见 ！", "Goodbye, teacher!", 1, "bye"],
+    "不客气": ["不客气 ！", "You’re welcome!", 0]
    },
    "lines": {
-    "hi": [
-     "你好 ！",
-     "Hello!"
-    ],
-    "ty": [
-     "谢谢 老师 ！",
-     "Thank you, teacher!"
-    ],
-    "tyy": [
-     "谢谢 你 ！",
-     "Thank you!"
-    ],
-    "tyn": [
-     "谢谢 您 ！",
-     "Thank you! (polite)"
-    ],
-    "th": [
-     "老师 好 ！",
-     "Hello, teacher!"
-    ],
-    "nh": [
-     "您 好 ！",
-     "Hello! (polite)"
-    ],
-    "tb": [
-     "老师 再见 ！",
-     "Goodbye, teacher!"
-    ],
-    "bye": [
-     "再见 ！",
-     "Goodbye!"
-    ],
-    "wel": [
-     "不客气 ！",
-     "You’re welcome!"
-    ],
-    "ht": [
-     "您 好 ， 老师 ！",
-     "Hello, teacher! (polite)"
-    ],
-    "hi2": [
-     "你 好 ！",
-     "Hello!"
-    ]
+    "hi": ["你好 ！", "Hello!"],
+    "ty": ["谢谢 老师 ！", "Thank you, teacher!"],
+    "tyy": ["谢谢 你 ！", "Thank you!"],
+    "tyn": ["谢谢 您 ！", "Thank you! (polite)"],
+    "th": ["老师 好 ！", "Hello, teacher!"],
+    "nh": ["您 好 ！", "Hello! (polite)"],
+    "tb": ["老师 再见 ！", "Goodbye, teacher!"],
+    "bye": ["再见 ！", "Goodbye!"],
+    "wel": ["不客气 ！", "You’re welcome!"],
+    "ht": ["您 好 ， 老师 ！", "Hello, teacher! (polite)"],
+    "hi2": ["你 好 ！", "Hello!"],
+    "you": ["你", "You"],
+    "good": ["好", "Good"]
    },
    "shows": {
-    "two": {
-     "h": "“You” and “good” make “hello”",
-     "i": [
-      [
-       "你",
-       "nǐ",
-       "you"
-      ],
-      [
-       "好",
-       "hǎo",
-       "good"
-      ],
-      [
-       "你好",
-       "nǐ hǎo",
-       "hello"
-      ]
-     ],
-     "as": "sum"
-    },
-    "ton": {
-     "h": "Say “ma” four ways, get four words",
-     "i": [
-      [
-       "妈",
-       "mā",
-       "mom"
-      ],
-      [
-       "麻",
-       "má",
-       "hemp"
-      ],
-      [
-       "马",
-       "mǎ",
-       "horse"
-      ],
-      [
-       "骂",
-       "mà",
-       "to scold"
-      ]
-     ],
+    "mm": {
+     "h": "The same letters, two words",
      "as": "tones",
-     "b": "Same letters. The melody makes the word."
+     "i": [["妈", "mā", "mom"], ["骂", "mà", "to scold"]],
+     "b": "One stays high. One drops."
     },
     "low": {
      "h": "Why 你好 sounds like “ní hǎo”",
-     "i": [
-      [
-       "你",
-       "nǐ",
-       "rises"
-      ],
-      [
-       "好",
-       "hǎo",
-       "stays low"
-      ],
-      [
-       "你好",
-       "nǐ hǎo",
-       "hello"
-      ]
-     ],
+     "i": [["你", "nǐ", "rises"], ["好", "hǎo", "stays low"], ["你好", "nǐ hǎo", "hello"]],
      "as": "sum",
      "b": "Two low tones in a row are hard to say, so the first one rises."
     },
-    "per": {
-     "h": "Who you greet comes first",
-     "i": [
-      [
-       "你好",
-       "nǐ hǎo",
-       "to anyone"
-      ],
-      [
-       "您好",
-       "nín hǎo",
-       "to show respect"
-      ],
-      [
-       "老师好",
-       "lǎoshī hǎo",
-       "to a teacher"
-      ]
-     ],
-     "as": "list",
-     "b": "Say who, then 好."
-    },
     "hao": {
      "h": "A woman and a child: “good”",
-     "i": [
-      [
-       "女",
-       "nǚ",
-       "woman"
-      ],
-      [
-       "子",
-       "zǐ",
-       "child"
-      ],
-      [
-       "好",
-       "hǎo",
-       "good"
-      ]
-     ],
+     "i": [["女", "nǚ", "woman"], ["子", "zǐ", "child"], ["好", "hǎo", "good"]],
      "as": "sum"
-    },
-    "guest": {
-     "h": "“You’re welcome” says “don’t be so polite”",
-     "i": [
-      [
-       "不",
-       "bù",
-       "not"
-      ],
-      [
-       "客气",
-       "kèqi",
-       "polite"
-      ],
-      [
-       "不客气",
-       "bú kèqi",
-       "welcome"
-      ]
-     ],
-     "as": "sum",
-     "b": "不 is “not”. 客气 is “polite, like a guest”."
-    },
-    "heart": {
-     "h": "The polite “you” has a heart",
-     "i": [
-      [
-       "你",
-       "nǐ",
-       "you"
-      ],
-      [
-       "心",
-       "xīn",
-       "heart"
-      ],
-      [
-       "您",
-       "nín",
-       "you, with respect"
-      ]
-     ],
-     "as": "sum",
-     "b": "Put a heart under 你, and it becomes 您."
-    },
-    "again": {
-     "h": "“Goodbye” says “see you again”",
-     "i": [
-      [
-       "再",
-       "zài",
-       "again"
-      ],
-      [
-       "见",
-       "jiàn",
-       "see"
-      ],
-      [
-       "再见",
-       "zàijiàn",
-       "goodbye"
-      ]
-     ],
-     "as": "sum",
-     "b": "再 is “again”. 见 is “see”."
-    },
-    "cha": {
-     "h": "Two new words",
-     "as": "sum",
-     "i": [["喝", "hē", "drink"], ["茶", "chá", "tea"], ["喝茶", "hē chá", "drink tea"]]
-    },
-    "mel": {
-     "h": "Say “ma” four ways, get four words",
-     "as": "tones",
-     "i": [
-      [
-       "妈",
-       "mā",
-       "mom"
-      ],
-      [
-       "麻",
-       "má",
-       "hemp"
-      ],
-      [
-       "马",
-       "mǎ",
-       "horse"
-      ],
-      [
-       "骂",
-       "mà",
-       "to scold"
-      ]
-     ]
     }
    },
    "slots": {
-    "hi": {"h": "Put anyone in front of 好", "w": ["Say who first, then 好. English does it the other way: “hello, teacher”.", "To a teacher, 老师好 is warmer than 你好."], "q": "你 好 ！", "at": [0], "a": "_ 好 ！", "o": ["nh 您", "th 老师"]},
-    "ty": {"h": "Say who you thank after 谢谢", "w": ["谢谢 comes first, then the person, just like “thank you”.", "On its own, 谢谢 is right too."], "q": "谢谢 你 ！", "at": [1], "a": "谢谢 _ ！", "o": ["tyn 您", "ty 老师"]}
-   },
-   "scenes": {
-    "meet": {
-     "q": "Someone on the platform waves.",
-     "pic": "hello",
-     "a": "hi",
-     "o": [
-      "hi",
-      [
-       "bye",
-       "That is for leaving."
-      ],
-      [
-       "wel",
-       "That answers a thank-you."
-      ]
-     ],
-     "art": "station"
+    "hi": {
+     "h": "Put anyone in front of 好",
+     "w": ["Say who first, then 好. English does it the other way: “hello, teacher”.", "To a teacher, 老师好 is warmer than 你好."],
+     "q": "你 好 ！",
+     "at": [0],
+     "a": "_ 好 ！",
+     "o": ["nh 您", "th 老师"]
     },
-    "walk": {
-     "q": "Your teacher walks in.",
-     "pic": "teacher",
-     "o": [
-      "th",
-      [
-       "wel",
-       "That answers a thank-you."
-      ],
-      [
-       "ty",
-       "That thanks the teacher."
-      ]
-     ],
-     "art": "gate"
-    },
-    "help": {
-     "q": "Your teacher shows you how to hold the brush.",
-     "pic": "teacher",
-     "o": [
-      "ty",
-      [
-       "wel",
-       "That answers a thank-you."
-      ],
-      [
-       "th",
-       "That says hello."
-      ]
-     ],
-     "art": "ink"
-    },
-    "door": {
-     "q": "You pour someone’s tea.",
-     "pic": "polite",
-     "a": "tyy",
-     "o": [
-      "wel",
-      [
-       "tyy",
-       "That thanks them back."
-      ],
-      [
-       "hi",
-       "That says hello."
-      ]
-     ],
-     "art": "tea"
-    },
-    "old": {
-     "q": "You meet an older man on the street.",
-     "pic": "polite",
-     "o": [
-      "nh",
-      [
-       "tyn",
-       "That thanks them."
-      ],
-      [
-       "wel",
-       "That answers a thank-you."
-      ]
-     ],
-     "art": "market"
-    },
-    "leave": {
-     "q": "The evening is over.",
-     "pic": "bye",
-     "o": [
-      "tb",
-      [
-       "th",
-       "That says hello."
-      ],
-      [
-       "wel",
-       "That answers a thank-you."
-      ]
-     ],
-     "art": "dusk"
+    "ty": {
+     "h": "Say who you thank after 谢谢",
+     "w": ["谢谢 comes first, then the person, just like “thank you”.", "On its own, 谢谢 is right too."],
+     "q": "谢谢 你 ！",
+     "at": [1],
+     "a": "谢谢 _ ！",
+     "o": ["tyn 您", "ty 老师"]
     }
    },
    "stops": [
-    [
-     "An introduction to Chinese",
-     "play",
-     "Your first sentence",
-     ["begin"]
-    ],
-    [
-     "The arrival",
-     "train",
-     "Your first word",
-     ["arrive platform", "word 你好", "show two", "word 你", "meaning 你", "word 好", "listen 你好 你 好", "write 好 好 once", "speak 你好 hi"]
-    ],
-    [
-     "The teahouse",
-     "heart",
-     "Say thank you",
-     [
-      "arrive tea",
-      "word 谢谢",
-      "listen 谢谢 你好 你",
-      "word 不客气",
-      "show guest",
-      "meaning 谢谢",
-      "listen 不客气 谢谢 你好",
-      "scene door", "write 你 你 once",
-      "pairs 你好 谢谢 不客气 你 好",
-      "speak 谢谢 tyy"
-     ]
-    ],
-    [
-     "Across the river",
-     "sound",
-     "Sing the four tones",
-     ["arrive valley", "show ton", "tune ma1", "listen 你好 谢谢 不客气", "tune ma4", "tone ma4 14", "tune ma2", "tone ma2 24", "tune ma3", "duel ma", "tone ma3 23", "meaning 谢谢", "tone ma2 23", "duel hao", "tone hao3 23", "listen 你好 你 好", "tone xie4 24", "speak 谢谢 tyy", "tone ni3 23", "show low"]
-    ],
-    [
-     "The lantern street",
-     "headphones",
-     "Know them by ear",
-     [
-      "arrive market",
-      "listen 你好 谢谢 不客气",
-      "meaning 不客气",
-      "tone hao1 12",
-      "listen 谢谢 你 好",
-      "meaning 你好",
-      "order hi2",
-      "listen 不客气 你好 谢谢",
-      "gist 谢谢 你好 不客气",
-      "pairs 谢谢 不客气 你好 好 你"
-     ]
-    ],
-    [
-     "The old gate",
-     "learn",
-     "Greet with respect",
-     ["arrive gate", "word 老师", "meaning 老师", "word 您", "show heart", "listen 您 你 老师", "write 您 您 once", "slot hi", "order th", "scene walk", "order nh", "slot ty", "order ty", "scene old", "speak 老师 th"]
-    ],
-    [
-     "Ink",
-     "pencil",
-     "你 and 好 by hand",
-     [
-      "arrive ink",
-      "show hao",
-      "write 好 好",
-      "write 你 你",
-      "write 你好 all"
-     ]
-    ],
-    [
-     "The last boat",
-     "review",
-     "A goodbye that means see you again",
-     [
-      "arrive dusk",
-      "word 再见",
-      "show again",
-      "listen 再见 谢谢 你好",
-      "order tb",
-      "gist 再见 老师 谢谢", "write 再见 见 once",
-      "meaning 再见",
-      "scene leave",
-      "speak 再见 bye"
-     ]
-    ],
-    [
-     "The train back",
-     "speaking",
-     "Say it out loud",
-     ["arrive bridge", "speak 你好 hi", "listen 您 你 老师", "speak 谢谢 ty", "meaning 不客气", "speak 不客气 wel", "scene walk", "speak 老师 th", "order nh", "speak 再见 tb", "write 你好 all", "gist 谢谢 你好 不客气", "speak2 谢谢 ty", "pairs 再见 您 老师 谢谢 不客气", "speak2 老师 th"]
-    ],
-    [
-     "Dinner with everyone",
-     "flag",
-     "A whole evening in Chinese",
-     ["arrive friends", "scene meet", "spell 你好", "scene help", "order ty", "scene door", "listen 不客气 谢谢 您", "scene old", "speak 老师 th", "scene leave"]
-    ],
-    [
-     "Under the moon",
-     "cards",
-     "Keep all eight",
-     ["arrive moon", "meaning 不客气", "spell 你好", "listen 您 你 老师", "spell 谢谢", "meaning 老师", "spell 再见", "write 好 好 once", "pairs 你好 您 老师 谢谢 再见", "spell 老师", "order ht", "spell 不客气"]
-    ]
+    {"t": "An introduction to Chinese", "ic": "play", "job": "Your first sentence", "go": "Begin", "q": ["begin"]},
+    {
+     "t": "The arrival",
+     "ic": "train",
+     "job": "Answer the first hello",
+     "go": "Say hello",
+     "q": ["arrive platform", "mist hi", "word 你", "meaning 你", "word 好", "do hello", "word 你好", "listen 你好 你 好", "wait meet", "write 好 好 once", "speak 你好 hi", "pay hi"]
+    },
+    {
+     "t": "The tea",
+     "ic": "heart",
+     "job": "Thank someone, and be thanked",
+     "go": "Say thank you",
+     "q": ["arrive tea", "mist tyy", "word 谢谢", "listen 谢谢 你好 你", "wait cup", "word 不客气", "listen 不客气 谢谢 你好", "pull 不客气", "wait pour", "write 你 你 once", "speak 谢谢 tyy", "pay tyy"]
+    },
+    {
+     "t": "Across the river",
+     "ic": "sound",
+     "job": "Hear which way a word moves",
+     "go": "Hear the melody",
+     "q": ["arrive valley", "show mm", "flick ma1 14", "listen 你好 谢谢 不客气", "flick xie4 14", "meaning 不客气", "tune ma2", "flick ma2 24", "order tyy", "flick ma4 124", "speak 谢谢 tyy", "wait row"],
+     "can": ["hi", "tyy", "wel"]
+    },
+    {
+     "t": "The lantern street",
+     "ic": "headphones",
+     "job": "Catch words in a crowd",
+     "go": "Walk the street",
+     "q": ["arrive market", "listen 谢谢 你好 不客气", "wait lantern", "gist 不客气 你好 谢谢", "listen 你好 你 好", "flick xie4 24", "meaning 你好", "listen 不客气 谢谢 你", "pairs 谢谢 不客气 你好 你 好", "wait child", "speak 不客气 wel"]
+    },
+    {
+     "t": "The gate",
+     "ic": "learn",
+     "job": "Greet your teacher",
+     "go": "Greet your teacher",
+     "q": ["arrive gate", "mist th", "word 老师", "meaning 老师", "word 您", "listen 您 你 老师", "pull 您", "wheel hi", "wait walk", "speak 老师 th", "wait old", "pay th"]
+    },
+    {
+     "t": "Ink",
+     "ic": "pencil",
+     "job": "Write 你好 yourself",
+     "go": "Pick up the brush",
+     "q": ["arrive ink", "show hao", "tune ma3", "write 好 好 fade", "flick ma3 23", "write 好 好 memory", "show low", "write 你 你 fade", "flick hao3 23", "write 你 你 memory", "listen 你好 您 老师", "write 你好 all"],
+     "can": ["th", "nh"]
+    },
+    {
+     "t": "The last boat",
+     "ic": "review",
+     "job": "Say goodbye",
+     "go": "Catch the boat",
+     "q": ["arrive dusk", "mist tb", "word 再见", "listen 再见 谢谢 你好", "gist 再见 老师 谢谢", "wheel ty", "order tb", "pull 再见", "wait boat", "write 再见 见 once", "speak 再见 tb", "pay tb"]
+    },
+    {
+     "t": "The train back",
+     "ic": "speaking",
+     "job": "Say it all out loud",
+     "go": "Do the talking",
+     "q": ["arrive bridge", "wait seat", "speak 你好 hi", "listen 您 你 老师", "speak 老师 ht", "wait orange", "speak 谢谢 ty", "gist 谢谢 你好 不客气", "speak2 不客气 wel", "meaning 再见", "speak2 老师 th", "listen 再见 谢谢 你好", "speak2 再见 tb"],
+     "can": ["tb", "ty", "ht"]
+    },
+    {
+     "t": "Dinner with everyone",
+     "ic": "flag",
+     "job": "Get through a whole evening",
+     "go": "Join the table",
+     "q": ["arrive friends", "wait door", "spell 你好", "wait fill", "order ty", "wait noodles", "listen 不客气 谢谢 您", "wait late", "speak 老师 th", "wait leave"]
+    },
+    {
+     "t": "Under the moon",
+     "ic": "cards",
+     "job": "See what stayed",
+     "go": "Look back",
+     "q": ["arrive moon", "meaning 不客气", "spell 再见", "listen 您 你 老师", "spell 谢谢", "meaning 老师", "spell 你好", "flick hao3 234", "spell 老师", "order ht", "pairs 你好 您 老师 谢谢 再见", "spell 不客气", "speak2 你好 hi"],
+     "can": ["hi", "tyy", "wel", "th", "tb"]
+    }
    ],
    "places": {
-    "platform": {
-     "art": "station",
-     "h": "You step off the train",
-     "l": "Someone on the platform turns to you. Learn to say hello.",
-     "go": "Say hello"
-    },
-    "tea": {
-     "art": "tea",
-     "h": "Someone pours your tea",
-     "l": "Learn to say thank you.",
-     "go": "Sit down"
-    },
-    "valley": {
-     "art": "valley",
-     "h": "Chinese is a little like singing",
-     "l": "The melody of a word is part of the word. There are four.",
-     "go": "Hear them"
-    },
-    "market": {
-     "art": "market",
-     "h": "The street of lanterns",
-     "l": "Everyone is talking. Pick out the words you know.",
-     "go": "Walk in"
-    },
-    "gate": {
-     "art": "gate",
-     "h": "Your teacher is waiting",
-     "l": "Learn how to greet someone with respect.",
-     "go": "Go in"
-    },
-    "ink": {
-     "art": "ink",
-     "h": "Your first two characters",
-     "l": "Someone hands you a brush. Write 你 and 好.",
-     "go": "Take the brush"
-    },
-    "dusk": {
-     "art": "dusk",
-     "h": "Time for the last boat",
-     "l": "Learn to say goodbye.",
-     "go": "Go to the shore"
-    },
-    "bridge": {
-     "art": "back",
-     "h": "The train back",
-     "l": "This time you speak, and the others listen.",
-     "go": "Get on"
-    },
-    "friends": {
-     "art": "dinner",
-     "h": "Dinner with everyone",
-     "l": "No lesson tonight, only people. Use what you know.",
-     "go": "Join them"
-    },
-    "moon": {
-     "art": "moon",
-     "h": "The day is over",
-     "l": "Eight new words. See how many stayed.",
-     "go": "Look back"
-    },
-    "first": {
-     "art": "ink",
-     "h": "Chinese has no alphabet",
-     "l": "It has characters, and each one has a meaning. The oldest began as drawings of real things.",
-     "go": "See the first one"
-    }
+    "platform": {"art": "station", "h": "You step off the train", "l": "A city you don’t know yet. Then a voice.", "go": "Listen"},
+    "tea": {"art": "tea", "h": "A table for two", "l": "Steam, a cup, and a hand that pours.", "go": "Sit down"},
+    "valley": {"art": "valley", "h": "Chinese is a little like singing", "l": "Same letters, another melody, another word.", "go": "Hear it"},
+    "market": {"art": "market", "h": "The street of lanterns", "l": "Everyone is talking. You know more of it than you think.", "go": "Walk in"},
+    "gate": {"art": "gate", "h": "The old gate", "l": "Today you meet your teacher.", "go": "Go in"},
+    "ink": {"art": "ink", "h": "Someone hands you a brush", "l": "One tone is still missing. It’s the low one.", "go": "Take the brush"},
+    "dusk": {"art": "dusk", "h": "The last boat", "l": "Someone you know is on it.", "go": "Go to the shore"},
+    "bridge": {"art": "back", "h": "The train back", "l": "This time, you do the talking.", "go": "Get on"},
+    "friends": {"art": "dinner", "h": "Dinner with everyone", "l": "What you say decides who sits down beside you.", "go": "Go in"},
+    "moon": {"art": "moon", "h": "The day is over", "l": "Eight words. See which ones stayed.", "go": "Look back"},
+    "first": {"art": "ink", "h": "Chinese has no alphabet", "l": "It has characters, and each one has a meaning. The oldest began as drawings of real things.", "go": "See the first one"}
    },
    "wonders": {
     "want": {
@@ -686,1267 +192,563 @@
      "stay": ["我想", "I want to"],
      "of": [["学中文", "learn Chinese", "我想学中文。"], ["喝茶", "drink tea", "我想喝茶。"]]
     },
-    "shan": {
-     "c": "山",
-     "p": "shān",
-     "e": "mountain",
-     "h": "A mountain, long ago"
-    },
-    "huo": {
-     "c": "火",
-     "p": "huǒ",
-     "e": "fire",
-     "h": "A fire"
-    },
-    "ren": {
-     "c": "人",
-     "p": "rén",
-     "e": "person",
-     "h": "A person, walking"
-    },
-    "mu": {
-     "c": "木",
-     "p": "mù",
-     "e": "tree, wood",
-     "h": "A tree, with its roots"
-    },
-    "yue": {
-     "c": "月",
-     "p": "yuè",
-     "e": "moon",
-     "h": "The moon"
-    },
+    "shan": {"c": "山", "p": "shān", "e": "mountain", "h": "A mountain, long ago"},
+    "huo": {"c": "火", "p": "huǒ", "e": "fire", "h": "A fire"},
+    "ren": {"c": "人", "p": "rén", "e": "person", "h": "A person, walking"},
+    "mu": {"c": "木", "p": "mù", "e": "tree, wood", "h": "A tree, with its roots"},
+    "yue": {"c": "月", "p": "yuè", "e": "moon", "h": "The moon"},
     "volcano": {
      "c": "火山",
      "p": "huǒshān",
-     "of": [
-      [
-       "火",
-       "fire"
-      ],
-      [
-       "山",
-       "mountain"
-      ]
-     ],
-     "o": [
-      "Volcano",
-      "Campfire",
-      "Sunset"
-     ],
+     "of": [["火", "fire"], ["山", "mountain"]],
+     "o": ["Volcano", "Campfire", "Sunset"],
      "h": "Fire + mountain = ?"
     },
     "rest": {
      "h": "What is a person doing by a tree?",
-     "at": [
-      "木",
-      "mù",
-      "tree"
-     ],
-     "add": [
-      [
-       "人",
-       "person",
-       "休",
-       "xiū",
-       "to rest"
-      ]
-     ]
+     "at": ["木", "mù", "tree"],
+     "add": [["人", "person", "休", "xiū", "to rest"]]
     },
     "forest": {
      "h": "One tree, two, three",
-     "at": [
-      "木",
-      "mù",
-      "tree"
-     ],
-     "add": [
-      [
-       "木",
-       "tree",
-       "林",
-       "lín",
-       "woods"
-      ],
-      [
-       "木",
-       "tree",
-       "森",
-       "sēn",
-       "forest"
-      ]
-     ]
+     "at": ["木", "mù", "tree"],
+     "add": [["木", "tree", "林", "lín", "woods"], ["木", "tree", "森", "sēn", "forest"]]
     },
     "be": {
      "h": "“Am”, “are” and “is” are one word",
-     "v": [
-      "是",
-      "shì"
-     ],
-     "i": [
-      [
-       "我",
-       "wǒ",
-       "I",
-       "am"
-      ],
-      [
-       "你",
-       "nǐ",
-       "You",
-       "are"
-      ],
-      [
-       "她",
-       "tā",
-       "She",
-       "is"
-      ],
-      [
-       "我们",
-       "wǒmen",
-       "We",
-       "are"
-      ],
-      [
-       "他们",
-       "tāmen",
-       "They",
-       "are"
-      ]
-     ]
+     "v": ["是", "shì"],
+     "i": [["我", "wǒ", "I", "am"], ["你", "nǐ", "You", "are"], ["她", "tā", "She", "is"], ["我们", "wǒmen", "We", "are"], ["他们", "tāmen", "They", "are"]]
     },
     "first": {
      "h": "You just learned these nine",
      "i": [
-      [
-       "山",
-       "shān",
-       "mountain"
-      ],
-      [
-       "月",
-       "yuè",
-       "moon"
-      ],
-      [
-       "人",
-       "rén",
-       "person"
-      ],
-      [
-       "火",
-       "huǒ",
-       "fire"
-      ],
-      [
-       "休",
-       "xiū",
-       "to rest"
-      ],
-      [
-       "木",
-       "mù",
-       "tree"
-      ],
-      [
-       "林",
-       "lín",
-       "woods"
-      ],
-      [
-       "火山",
-       "huǒshān",
-       "volcano"
-      ],
-      [
-       "森",
-       "sēn",
-       "forest"
-      ]
+      ["山", "shān", "mountain"],
+      ["月", "yuè", "moon"],
+      ["人", "rén", "person"],
+      ["火", "huǒ", "fire"],
+      ["休", "xiū", "to rest"],
+      ["木", "mù", "tree"],
+      ["林", "lín", "woods"],
+      ["火山", "huǒshān", "volcano"],
+      ["森", "sēn", "forest"]
      ]
     }
+   },
+   "parts": [["z0", "The teahouse"], ["z4", "The old gate"], ["z7", "The way back"], ["z9", "The evening"]],
+   "out": "Say 谢谢 to someone this week. Even to the kettle.",
+   "mists": {
+    "hi": {"s": "hi", "h": "Someone calls across the platform", "now": "The same call, once more", "o": ["Hello!", "Goodbye!", "Thank you!"]},
+    "tyy": {"s": "tyy", "h": "You hear this at every table", "now": "The same words, one cup later", "o": ["Thank you!", "Hello!", "You’re welcome!"]},
+    "th": {"s": "th", "h": "Someone calls this at the gate", "now": "The same call at the gate", "o": ["Hello, teacher!", "Thank you, teacher!", "Goodbye, teacher!"]},
+    "tb": {"s": "tb", "h": "A call across the water", "now": "The same call, across the water", "o": ["Goodbye, teacher!", "Hello, teacher!", "Thank you, teacher!"]}
+   },
+   "waits": {
+    "meet": {
+     "q": "A woman on the platform waves at you.",
+     "art": "station",
+     "o": [
+      ["hi", "hi", "She waves back with both hands."],
+      ["you", null, "She turns around to see who you mean.", "你 only says “you”. With 好 it is a hello."],
+      ["good", null, "She looks at her new coat. She thinks it’s good too.", "好 only says “good”. With 你 it is a hello."]
+     ]
+    },
+    "cup": {
+     "q": "She sets a cup of tea in front of you.",
+     "art": "tea",
+     "o": [
+      ["tyy", null, "She nods and sits down across from you."],
+      ["hi", "hi", "She greets you back, puzzled. She’s still holding the cup.", "你好 is for meeting. For a cup of tea, say 谢谢."],
+      ["you", null, "She points at herself. Yes, she poured it.", "你 only says “you”. 谢谢 says thank you."]
+     ]
+    },
+    "pour": {
+     "q": "Now you pour her tea.",
+     "art": "tea",
+     "hear": "tyy",
+     "o": [
+      ["wel", null, "She smiles and pushes the candy over to you."],
+      ["tyy", "tyy", "You thank her, she thanks you, you thank her. The tea gets cold.", "She thanked you first. Now say 不客气."],
+      ["hi", "hi", "She says hello again, as if you had just walked in.", "你好 is for meeting. To a thank-you, say 不客气."]
+     ]
+    },
+    "row": {
+     "q": "A man rows you across and helps you out of the boat.",
+     "art": "valley",
+     "o": [
+      ["tyy", "wel", "The river says it after him, a little softer."],
+      ["wel", null, "He wonders what he thanked you for.", "不客气 answers a thank-you. Here, you say it first: 谢谢."],
+      ["hi", "hi", "You’ve sat in his boat all this time. Now he says hello.", "你好 is for meeting. For his help, say 谢谢."]
+     ]
+    },
+    "lantern": {
+     "q": "A woman at a stall gives you a lantern.",
+     "art": "market",
+     "o": [
+      ["tyy", "wel", "She lights it for you."],
+      ["good", null, "She thinks so too. She made it herself.", "好 says the lantern is good. 谢谢 thanks her for it."],
+      ["hi", "hi", "She says hello, and holds the lantern out a bit further.", "你好 is for meeting. For the lantern, say 谢谢."]
+     ]
+    },
+    "child": {
+     "q": "A child’s lantern has gone out. You light it again.",
+     "art": "market",
+     "hear": "tyy",
+     "o": [
+      ["wel", null, "The child runs off, and the light runs along."],
+      ["tyy", "wel", "The child says 不客气 for you. Someone had to.", "You helped, so 不客气 is your line."],
+      ["hi", "hi", "The child says hello and waits. Something is missing.", "You were thanked. The answer is 不客气."]
+     ]
+    },
+    "walk": {
+     "q": "Your teacher comes through the gate.",
+     "art": "gate",
+     "o": [
+      ["th", "hi", "Your teacher opens the other half of the gate for you."],
+      ["wel", null, "Your teacher looks around to see who said thank you.", "不客气 answers a thank-you. To greet someone, say who, then 好."],
+      ["ty", "wel", "Your teacher is glad to help, and wonders with what.", "谢谢 is for help. To greet someone, say who, then 好."]
+     ]
+    },
+    "old": {
+     "q": "An older man is sitting beside the gate.",
+     "art": "gate",
+     "o": [
+      ["nh", "hi", "He moves over. There’s room for two."],
+      ["th", null, "He laughs. He never even liked school.", "老师 is for a teacher. For an older man, use 您."],
+      ["tyn", "wel", "He shares his nuts with you, so there’s something to thank him for.", "谢谢 is for help. You’re only meeting: 您好."]
+     ]
+    },
+    "boat": {
+     "q": "The boat leaves. Your teacher is on it and lifts a hand.",
+     "art": "dusk",
+     "o": [
+      ["tb", "bye", "The hand stays up until the boat is out of sight."],
+      ["th", "hi", "Your teacher turns around to say hello. The boat doesn’t.", "好 is for meeting. Someone who leaves gets 再见."],
+      ["wel", null, "Your teacher thinks hard. Who said thank you?", "不客气 answers a thank-you. Someone who leaves gets 再见."]
+     ]
+    },
+    "seat": {
+     "q": "You sit down. The older woman across from you looks up.",
+     "art": "back",
+     "o": [
+      ["nh", "hi", "She closes her book."],
+      ["bye", "bye", "She pulls in her feet so you can get out again.", "再见 is for leaving. You just sat down."],
+      ["tyn", "wel", "She says you’re welcome, and looks for what she did.", "谢谢 is for help. You’re only meeting: 您好."]
+     ]
+    },
+    "orange": {
+     "q": "She peels an orange and hands you half.",
+     "art": "back",
+     "o": [
+      ["tyn", "wel", "She gives you the other half too."],
+      ["nh", "hi", "She says hello a second time and keeps holding it out.", "You’ve said hello already. For the orange, say 谢谢."],
+      ["th", null, "She was never a teacher. She sits up a little straighter anyway.", "老师好 greets a teacher. For the orange, say 谢谢."]
+     ]
+    },
+    "door": {
+     "q": "The door opens. Three faces turn to you.",
+     "art": "dinner",
+     "o": [
+      ["hi", "hi", "Someone moves over. You have a seat."],
+      ["bye", "bye", "Three hands wave goodbye. Then one of them pulls you in.", "再见 is for leaving. You’ve only just come."],
+      ["wel", null, "Quiet. Then the whole table laughs and makes room.", "不客气 answers a thank-you. First, say hello."]
+     ]
+    },
+    "fill": {
+     "q": "The man beside you fills your cup.",
+     "art": "dinner",
+     "o": [
+      ["tyy", "wel", "He moves his chair closer and fills his own."],
+      ["wel", "tyy", "He grins and thanks you for letting him pour.", "不客气 is his line. Yours is 谢谢."],
+      ["hi", "hi", "He shakes your hand. The cup stays half full.", "You’ve met. For the tea, say 谢谢."]
+     ]
+    },
+    "noodles": {
+     "q": "You pass the noodles to the boy across from you.",
+     "art": "dinner",
+     "hear": "tyy",
+     "o": [
+      ["wel", null, "He brings his bowl over and sits on your other side."],
+      ["bye", "bye", "He waves and walks off with all the noodles.", "再见 is for leaving. To a thank-you, say 不客气."],
+      ["tyy", "wel", "He says it for you, with his mouth full.", "He thanked you. The answer is 不客气."]
+     ]
+    },
+    "late": {
+     "q": "Your teacher comes in late.",
+     "art": "dinner",
+     "o": [
+      ["th", "hi", "Your teacher takes the last chair, right across from you."],
+      ["tb", "bye", "Your teacher turns around, walks out, and comes in again.", "再见 is for leaving. Your teacher just came."],
+      ["ty", "wel", "Your teacher looks at two empty hands. Thank you for what?", "谢谢 is for help. To greet a teacher, say 老师好."]
+     ]
+    },
+    "leave": {
+     "q": "It’s late. Your teacher stands up to go.",
+     "art": "dinner",
+     "o": [
+      ["tb", "bye", "From the stairs, everyone calls it back to you."],
+      ["th", "hi", "Your teacher sits down again. The evening gets longer.", "好 is for meeting. Someone who leaves gets 再见."],
+      ["wel", "tyy", "Your teacher thanks you for the evening, so that it fits.", "不客气 comes after a thank-you. Someone who leaves gets 再见."]
+     ]
+    }
+   },
+   "pulls": {
+    "不客气": {
+     "h": "Pull “you’re welcome” apart",
+     "of": [["不", "bù", "not"], ["客气", "kèqi", "polite"]]
+    },
+    "您": {
+     "h": "What is under this “you”?",
+     "of": [["你", "nǐ", "you"], ["心", "xīn", "heart"]]
+    },
+    "再见": {
+     "h": "Pull “goodbye” apart",
+     "of": [["再", "zài", "again"], ["见", "jiàn", "see"]]
+    }
+   },
+   "wheels": {
+    "hi": {"h": "Turn it. Who is at the gate?", "a": "_ 好 ！", "o": ["hi2 你", "nh 您", "th 老师"]},
+    "ty": {"h": "Turn it. Who gets your thanks?", "a": "谢谢 _ ！", "o": ["tyy 你", "tyn 您", "ty 老师"]}
+   },
+   "acts": {
+    "hello": {"h": "You know two words. Push them together", "c": "你好", "p": "nǐ hǎo", "e": "hello", "as": "meet", "art": "station"}
    }
   },
   {
    "en": "Say your name",
-   "words": [
-    "我",
-    "叫",
-    "什么",
-    "名字",
-    "请问",
-    "是",
-    "认识",
-    "很",
-    "高兴"
-   ],
+   "words": ["我", "叫", "什么", "名字", "请问", "是", "认识", "很", "高兴"],
    "u": 0,
    "zh": "名字",
    "pic": "hello",
-   "g": {
-    "我": "I, me",
-    "叫": "to be called",
-    "什么": "what",
-    "名字": "name",
-    "请问": "excuse me, may I ask",
-    "是": "am, are, is",
-    "认识": "to know (a person)",
-    "很": "very",
-    "高兴": "happy, glad"
-   },
+   "g": {"我": "I, me", "叫": "to be called", "什么": "what", "名字": "name", "请问": "excuse me, may I ask", "是": "am, are, is", "认识": "to know (a person)", "很": "very", "高兴": "happy, glad"},
    "s": {
-    "我": [
-     "我 叫 林月 。",
-     "My name is Lin Yue.",
-     0
-    ],
-    "叫": [
-     "我 叫 林月 。",
-     "My name is Lin Yue.",
-     1
-    ],
-    "什么": [
-     "什么 ？",
-     "What?",
-     0
-    ],
-    "名字": [
-     "什么 名字 ？",
-     "What name?",
-     1
-    ],
-    "请问": [
-     "请问 ， 您 叫 什么 名字 ？",
-     "Excuse me, may I ask your name?",
-     0,
-     "polite"
-    ],
-    "是": [
-     "我 是 老师 。",
-     "I am a teacher.",
-     1,
-     "teacher"
-    ],
-    "认识": [
-     "我 认识 你 ！",
-     "I know you!",
-     1
-    ],
-    "很": [
-     "老师 很 好 。",
-     "The teacher is very good.",
-     1,
-     "teacher"
-    ],
-    "高兴": [
-     "我 很 高兴 。",
-     "I am happy.",
-     2
-    ]
+    "我": ["我 叫 林月 。", "My name is Lin Yue.", 0],
+    "叫": ["我 叫 林月 。", "My name is Lin Yue.", 1],
+    "什么": ["什么 ？", "What?", 0],
+    "名字": ["什么 名字 ？", "What name?", 1],
+    "请问": ["请问 ， 您 叫 什么 名字 ？", "Excuse me, may I ask your name?", 0, "polite"],
+    "是": ["我 是 老师 。", "I am a teacher.", 1, "teacher"],
+    "认识": ["我 认识 你 ！", "I know you!", 1],
+    "很": ["老师 很 好 。", "The teacher is very good.", 1, "teacher"],
+    "高兴": ["我 很 高兴 。", "I am happy.", 2]
    },
    "lines": {
-    "ly": [
-     "我 叫 林月 。",
-     "My name is Lin Yue."
-    ],
-    "ls": [
-     "我 叫 林森 。",
-     "My name is Lin Sen."
-    ],
-    "hly": [
-     "你好 ， 我 叫 林月 。",
-     "Hello, my name is Lin Yue."
-    ],
-    "q1": [
-     "你 叫 什么 名字 ？",
-     "What’s your name?"
-    ],
-    "q2": [
-     "请问 ， 您 叫 什么 名字 ？",
-     "Excuse me, may I ask your name?"
-    ],
-    "imt": [
-     "我 是 老师 。",
-     "I am a teacher."
-    ],
-    "iml": [
-     "我 是 林月 。",
-     "I am Lin Yue."
-    ],
-    "nice": [
-     "认识 你 很 高兴 ！",
-     "Nice to meet you!"
-    ],
-    "nicep": [
-     "认识 您 很 高兴 ！",
-     "Nice to meet you! (polite)"
-    ],
-    "ky": [
-     "我 认识 你 ！",
-     "I know you!"
-    ],
-    "kt": [
-     "我 认识 老师 。",
-     "I know the teacher."
-    ],
-    "hap": [
-     "我 很 高兴 。",
-     "I am happy."
-    ],
-    "thap": [
-     "老师 很 高兴 。",
-     "The teacher is happy."
-    ],
-    "bly": [
-     "再见 ， 林月 ！",
-     "Goodbye, Lin Yue!"
-    ],
-    "hi": [
-     "你好 ！",
-     "Hello!"
-    ],
-    "tyy": [
-     "谢谢 你 ！",
-     "Thank you!"
-    ],
-    "wel": [
-     "不客气 ！",
-     "You’re welcome!"
-    ],
-    "bye": [
-     "再见 ！",
-     "Goodbye!"
-    ],
-    "th": [
-     "老师 好 ！",
-     "Hello, teacher!"
-    ]
+    "ly": ["我 叫 林月 。", "My name is Lin Yue."],
+    "ls": ["我 叫 林森 。", "My name is Lin Sen."],
+    "hly": ["你好 ， 我 叫 林月 。", "Hello, my name is Lin Yue."],
+    "q1": ["你 叫 什么 名字 ？", "What’s your name?"],
+    "q2": ["请问 ， 您 叫 什么 名字 ？", "Excuse me, may I ask your name?"],
+    "imt": ["我 是 老师 。", "I am a teacher."],
+    "iml": ["我 是 林月 。", "I am Lin Yue."],
+    "nice": ["认识 你 很 高兴 ！", "Nice to meet you!"],
+    "nicep": ["认识 您 很 高兴 ！", "Nice to meet you! (polite)"],
+    "ky": ["我 认识 你 ！", "I know you!"],
+    "kt": ["我 认识 老师 。", "I know the teacher."],
+    "hap": ["我 很 高兴 。", "I am happy."],
+    "thap": ["老师 很 高兴 。", "The teacher is happy."],
+    "bly": ["再见 ， 林月 ！", "Goodbye, Lin Yue!"],
+    "hi": ["你好 ！", "Hello!"],
+    "tyy": ["谢谢 你 ！", "Thank you!"],
+    "wel": ["不客气 ！", "You’re welcome!"],
+    "bye": ["再见 ！", "Goodbye!"],
+    "th": ["老师 好 ！", "Hello, teacher!"],
+    "what": ["什么 ？", "What?"],
+    "nh": ["您 好 ！", "Hello! (polite)"],
+    "tyn": ["谢谢 您 ！", "Thank you! (polite)"]
    },
    "shows": {
-    "nam": {
-     "h": "In Chinese, the family name comes first",
-     "i": [
-      [
-       "林",
-       "Lín",
-       "family name"
-      ],
-      [
-       "月",
-       "Yuè",
-       "given name"
-      ],
-      [
-       "林月",
-       "Lín Yuè",
-       "Lin Yue"
-      ]
-     ],
-     "as": "sum",
-     "b": "You know both characters: woods, and moon."
-    },
-    "may": {
-     "h": "Start any question to a stranger with this",
-     "i": [
-      [
-       "请",
-       "qǐng",
-       "please"
-      ],
-      [
-       "问",
-       "wèn",
-       "ask"
-      ],
-      [
-       "请问",
-       "qǐngwèn",
-       "may I ask"
-      ]
-     ],
-     "as": "sum"
-    },
-    "who": {
-     "h": "叫 is for names, 是 is for what you are",
-     "i": [
-      [
-       "我叫林月",
-       "wǒ jiào Lín Yuè",
-       "my name is Lin Yue"
-      ],
-      [
-       "我是老师",
-       "wǒ shì lǎoshī",
-       "I am a teacher"
-      ]
-     ],
-     "as": "list"
-    },
     "hen": {
-     "h": "To say how you feel, use 很",
-     "i": [
-      [
-       "我",
-       "wǒ",
-       "I"
-      ],
-      [
-       "很",
-       "hěn",
-       "(very)"
-      ],
-      [
-       "高兴",
-       "gāoxìng",
-       "happy"
-      ]
-     ],
+     "h": "Look for “am” in this sentence",
+     "i": [["我", "wǒ", "I"], ["很", "hěn", "(very)"], ["高兴", "gāoxìng", "happy"]],
      "as": "list",
-     "b": "No “am” here: 我很高兴 is already “I am happy”."
-    },
-    "nic": {
-     "h": "“Nice to meet you”, piece by piece",
-     "i": [
-      [
-       "认识你",
-       "rènshi nǐ",
-       "knowing you"
-      ],
-      [
-       "很高兴",
-       "hěn gāoxìng",
-       "makes me happy"
-      ]
-     ],
-     "as": "list"
+     "b": "There isn’t one. With a feeling, 很 stands where English has “am”."
     }
    },
    "acts": {
-    "me": {
-     "h": "Pull the light to yourself",
-     "c": "我",
-     "p": "wǒ",
-     "e": "I, me",
-     "as": "me",
-     "art": "dawn"
-    },
-    "meet": {
-     "h": "Bring the two lights together",
-     "c": "认识",
-     "p": "rènshi",
-     "e": "to know a person",
-     "as": "meet",
-     "art": "gold"
-    },
-    "glad": {
-     "h": "Lift the light up high",
-     "c": "高兴",
-     "p": "gāoxìng",
-     "e": "happy, glad",
-     "as": "glad",
-     "art": "ridenight"
-    }
+    "me": {"h": "Pull the light to yourself", "c": "我", "p": "wǒ", "e": "I, me", "as": "me", "art": "dawn"},
+    "meet": {"h": "Bring the two lights together", "c": "认识", "p": "rènshi", "e": "to know a person", "as": "meet", "art": "ridedusk"},
+    "glad": {"h": "Lift the light up high", "c": "高兴", "p": "gāoxìng", "e": "happy, glad", "as": "glad", "art": "ridenight"}
    },
    "slots": {
-    "name": {"w": ["A Chinese question keeps the order of its answer.", "什么名字 stands where the answer goes. Take it out and put the name in."], "h": "Put the name where 什么名字 was",
+    "name": {
+     "w": ["A Chinese question keeps the order of its answer.", "什么名字 stands where the answer goes. Take it out and put the name in."],
+     "h": "Put the name where 什么名字 was",
      "q": "你 叫 什么 名字 ？",
-     "at": [
-      2,
-      3
-     ],
+     "at": [2, 3],
      "a": "我 叫 _ 。",
-     "o": [
-      "ly 林月",
-      "ls 林森"
-     ],
+     "o": ["ly 林月", "ls 林森"],
      "me": "My name is {you}."
     }
    },
    "wonders": {},
    "places": {
-    "dawn": {
-     "art": "dawn",
-     "h": "The first train of the day",
-     "l": "You have the window seat. The place beside you is taken.",
-     "go": "Sit down"
-    },
-    "morning": {
-     "art": "morning",
-     "h": "She says hello first",
-     "l": "Listen for her name.",
-     "go": "Listen"
-    },
-    "rain": {
-     "art": "rain",
-     "h": "Rain. The glass fogs up",
-     "l": "Wipe it with your finger. Then ask for a name.",
-     "go": "Ask"
-    },
-    "tunnel": {
-     "art": "tunnel",
-     "h": "A long tunnel",
-     "l": "Nothing to see now. Only voices.",
-     "go": "Listen"
-    },
-    "noon": {
-     "art": "noon",
-     "h": "An older man sits down across from you",
-     "l": "Learn to ask someone politely.",
-     "go": "Ask him"
-    },
-    "gold": {
-     "art": "gold",
-     "h": "“And what do you do?”",
-     "l": "Say who you are.",
-     "go": "Tell him"
-    },
-    "mist": {
-     "art": "mist",
-     "h": "Your name on the glass",
-     "l": "The window has fogged up again. Write on it.",
-     "go": "Write"
-    },
-    "dusk": {
-     "art": "ridedusk",
-     "h": "You’re not strangers now",
-     "l": "There is a word for that.",
-     "go": "Learn it"
-    },
-    "night": {
-     "art": "ridenight",
-     "h": "“Nice to meet you”",
-     "l": "In Chinese, you say that it makes you happy.",
-     "go": "Learn it"
-    },
-    "city": {
-     "art": "cityline",
-     "h": "The lights of the city",
-     "l": "The ride is almost over. Say it all once more.",
-     "go": "Say it"
-    }
+    "dawn": {"art": "dawn", "h": "The first train of the day", "l": "You have the window seat. The girl beside you is awake too.", "go": "Sit down"},
+    "morning": {"art": "morning", "h": "She says hello first", "l": "Now it’s your turn.", "go": "Turn to her"},
+    "rain": {"art": "rain", "h": "Rain. The glass fogs up", "l": "Behind you, someone asks a question.", "go": "Listen"},
+    "tunnel": {"art": "tunnel", "h": "A long tunnel", "l": "Nothing to see. Only voices.", "go": "Listen"},
+    "noon": {"art": "noon", "h": "Two people get on at noon", "l": "An older man, and a little girl with a doll.", "go": "Look up"},
+    "gold": {"art": "gold", "h": "“And what do you do?”", "l": "The older man tells you first.", "go": "Listen"},
+    "mist": {"art": "mist", "h": "Your name on the glass", "l": "The window has fogged up again.", "go": "Write on it"},
+    "dusk": {"art": "ridedusk", "h": "A face you’ve seen before", "l": "You can’t place her. She can place you.", "go": "Look up"},
+    "night": {"art": "ridenight", "h": "Lights in the dark", "l": "Everyone on this train has a name now.", "go": "Stay up"},
+    "city": {"art": "cityline", "h": "The lights of the city", "l": "The tower says 你好. You can read it.", "go": "Talk to her"}
    },
-   "scenes": {
-    "ask": {
-     "q": "You’d like to know her name.",
-     "o": [
-      "q1",
-      [
-       "ly",
-       "That gives a name. It doesn’t ask for one."
-      ],
-      [
-       "tyy",
-       "That thanks her."
-      ]
-     ],
-     "art": "rain"
+   "stops": [
+    {
+     "t": "The seat by the window",
+     "ic": "train",
+     "job": "Say your name",
+     "go": "Say your name",
+     "q": ["arrive dawn", "mist ly", "word 我", "do me", "listen 我 你 您", "word 叫", "wheel call", "meaning 叫", "name name", "order ly", "speak 叫 ly", "pay ly"]
     },
-    "old": {
-     "q": "You’d like to know the older man’s name. Be polite.",
+    {
+     "t": "She says hello first",
+     "ic": "heart",
+     "job": "Answer her",
+     "go": "Answer her",
+     "q": ["arrive morning", "spell 你好", "wait hello", "listen 叫 我 你", "pull 林月", "order hly", "gist 我 老师 再见", "write 我 我 once", "speak 叫 hly", "wait ticket"]
+    },
+    {
+     "t": "Rain on the glass",
+     "ic": "learn",
+     "job": "Ask for a name",
+     "go": "Ask his name",
+     "q": ["arrive rain", "mist q1", "word 什么", "listen 什么 我 叫", "word 名字", "meaning 名字", "order q1", "slot name", "wait ask", "write 名字 名 once", "speak 什么 q1", "pay q1"],
+     "can": ["hly", "q1"]
+    },
+    {
+     "t": "The tunnel",
+     "ic": "headphones",
+     "job": "Follow voices in the dark",
+     "go": "Go in",
+     "q": ["arrive tunnel", "listen 名字 什么 叫", "flick jiao4 14", "gist 什么 名字 我", "flick wo3 23", "wait hat", "listen 我 叫 您", "flick jiao4 34", "pairs 我 叫 什么 名字 谢谢", "speak2 什么 q1"]
+    },
+    {
+     "t": "The older man",
+     "ic": "sound",
+     "job": "Ask politely",
+     "go": "Ask politely",
+     "q": ["arrive noon", "mist q2", "word 请问", "listen 请问 名字 谢谢", "pull 请问", "order q2", "wait man", "meaning 请问", "wait child", "write 请问 问 once", "speak 请问 q2", "pay q2"]
+    },
+    {
+     "t": "“And what do you do?”",
+     "ic": "flag",
+     "job": "Say what you are",
+     "go": "Tell him",
+     "q": ["arrive gold", "mist imt", "word 是", "listen 是 叫 什么", "order imt", "doors who", "wait job", "write 是 是 once", "speak 是 imt", "pay imt"]
+    },
+    {
+     "t": "Your name on the glass",
+     "ic": "pencil",
+     "job": "Write 我 and 叫 yourself",
+     "go": "Write on the glass",
+     "q": ["arrive mist", "write 我 我 trace", "listen 我 你 什么", "write 我 我 fade", "spell 名字", "write 我 我 memory", "flick jiao4 34", "write 叫 叫 trace", "meaning 请问", "write 叫 叫 fade", "gist 是 叫 请问", "write 叫 叫 memory", "name name"],
+     "can": ["q2", "imt"]
+    },
+    {
+     "t": "Not strangers now",
+     "ic": "cards",
+     "job": "Know someone again",
+     "go": "Look up",
+     "q": ["arrive dusk", "mist ky", "word 认识", "do meet", "listen 认识 是 名字", "wheel know", "meaning 认识", "wait met", "write 认识 认 once", "order kt", "speak 认识 ky", "pay ky"]
+    },
+    {
+     "t": "Nice to meet you",
+     "ic": "speaking",
+     "job": "Say you’re glad",
+     "go": "Shake hands",
+     "q": ["arrive night", "mist nice", "word 很", "listen 很 是 叫", "word 高兴", "do glad", "meaning 高兴", "show hen", "wheel glad", "order nice", "wait nice", "speak 高兴 nice", "pay nice"]
+    },
+    {
+     "t": "City lights",
+     "ic": "review",
+     "job": "Talk with Lin Yue, start to end",
+     "go": "Talk to her",
+     "q": ["arrive city", "speak2 叫 hly", "spell 认识", "speak2 什么 q1", "wait kt", "speak2 高兴 nice", "pairs 请问 认识 高兴 是 很", "speak2 请问 q2", "meaning 什么", "speak2 叫 ly", "wait off"],
+     "can": ["nice", "kt", "bly"]
+    }
+   ],
+   "parts": [["z1", "On the train"], ["z4", "Getting to know them"], ["z8", "Not strangers now"]],
+   "out": "Introduce yourself to a mirror, in Chinese. Mirrors never interrupt.",
+   "mists": {
+    "ly": {"s": "ly", "h": "The girl beside you says something", "now": "She says it once more", "o": ["My name is Lin Yue.", "I know Lin Yue.", "Goodbye, Lin Yue!"]},
+    "q1": {"s": "q1", "h": "Someone asks this in the rain", "now": "The same question, in the same rain", "o": ["What’s your name?", "What do you do?", "Who is she?"]},
+    "q2": {"s": "q2", "h": "Hear how politely this begins", "now": "The same polite question", "o": ["Excuse me, may I ask your name?", "Excuse me, may I sit here?", "Excuse me, are you a teacher?"]},
+    "imt": {"s": "imt", "h": "He tells you what he does", "now": "The same three words", "o": ["I am a teacher.", "I know the teacher.", "I am looking for the teacher."]},
+    "ky": {"s": "ky", "h": "Someone stops at your seat and smiles", "now": "She says it again", "o": ["I know you!", "I thank you!", "I am like you!"]},
+    "nice": {"s": "nice", "h": "You’ll hear this after every first name", "now": "The same words, a little later", "o": ["Nice to meet you!", "See you tomorrow!", "You speak very well!"]}
+   },
+   "waits": {
+    "hello": {
+     "q": "The girl beside you turns from the window.",
+     "art": "morning",
+     "hear": "hly",
      "o": [
-      "q2",
-      [
-       "q1",
-       "He is older: use 您, and start with 请问."
-      ],
-      [
-       "bye",
-       "That says goodbye."
-      ]
-     ],
-     "art": "noon"
+      ["hi", null, "She moves her bag. Now there’s room for both of you."],
+      ["ly", "ly", "Two Lin Yues on one bench. She checks her ticket.", "That’s her name. First, say hello back."],
+      ["bye", "bye", "She waves, and you both stay where you are.", "再见 is for leaving. She just said hello."]
+     ]
+    },
+    "ticket": {
+     "q": "The conductor picks up your ticket and hands it to you.",
+     "art": "morning",
+     "o": [
+      ["tyn", "wel", "He taps his cap and walks on."],
+      ["bye", "bye", "He waves and walks off with your ticket. Then he comes back.", "再见 is for leaving. For the ticket, say 谢谢."],
+      ["wel", "tyn", "He thinks about it, and thanks you.", "不客气 is his line. Yours is 谢谢."]
+     ]
+    },
+    "ask": {
+     "q": "A boy is drawing on the foggy glass. Ask his name.",
+     "art": "rain",
+     "o": [
+      ["q1", "ls", "He draws it: two trees, then three. The same 林 as Lin Yue. He’s her brother."],
+      ["what", "what", "“What?” you ask. “What?” he asks. Now nobody knows.", "什么 only asks “what?”. Ask for his name: 什么名字."],
+      ["tyy", "wel", "He bows and draws another tree.", "That thanks him. It doesn’t ask for his name."]
+     ]
+    },
+    "hat": {
+     "q": "It’s dark. Someone puts your hat back on your head.",
+     "art": "tunnel",
+     "o": [
+      ["tyy", "wel", "You know that voice. It’s Lin Yue."],
+      ["q1", "ly", "She giggles in the dark. You knew that.", "That asks for a name. For the hat, say 谢谢."],
+      ["hi", "hi", "“Hello,” says the dark. You still don’t know who.", "你好 is for meeting. For the hat, say 谢谢."]
+     ]
+    },
+    "man": {
+     "q": "An older man sits down across from you. Ask his name.",
+     "art": "noon",
+     "o": [
+      ["q2", "nh", "He writes it down for you. It starts with 林. You can read that."],
+      ["q1", null, "He looks around for the child you’re talking to.", "He’s older. Start with 请问, and use 您."],
+      ["bye", "bye", "He has only just sat down. He lifts his hat anyway.", "再见 is for leaving. You wanted to ask his name."]
+     ]
+    },
+    "child": {
+     "q": "The little girl beside him looks at you. Ask her name.",
+     "art": "noon",
+     "o": [
+      ["q1", null, "She whispers it to her doll. The doll tells you."],
+      ["q2", null, "She giggles. Nobody has ever called her 您.", "您 is for someone older. To a child, say 你."],
+      ["ly", null, "She shakes her head and points at Lin Yue.", "That gives a name. It doesn’t ask for one."]
+     ]
     },
     "job": {
-     "q": "He asks what you do. You teach.",
+     "q": "He asks what you do. Tell him you teach.",
+     "art": "gold",
      "o": [
-      "imt",
-      [
-       "ly",
-       "That gives a name."
-      ],
-      [
-       "th",
-       "That greets a teacher."
-      ]
-     ],
-     "art": "gold"
+      ["imt", "th", "He stands up to say it. This time, it’s for you."],
+      ["th", null, "He looks behind him. Did a teacher come in?", "That greets a teacher. To be one, start with 我是."],
+      ["q2", null, "He told you at noon. He tells you again, louder.", "That asks for his name. He wants to know what you do."]
+     ]
+    },
+    "met": {
+     "q": "A woman stops at your seat. You met her on the platform.",
+     "art": "ridedusk",
+     "o": [
+      ["ky", "ky", "She waves with both hands, just like on the platform."],
+      ["kt", null, "She nods politely. That’s nice for your teacher.", "That says you know the teacher. She is 你."],
+      ["bye", "bye", "She waves with both hands and walks on. Then she turns around.", "再见 is for leaving. Tell her you know her: 我认识你."]
+     ]
     },
     "nice": {
-     "q": "Someone new sits down.",
-     "a": "hly",
+     "q": "Lin Yue’s brother holds out his hand, very grown up.",
+     "art": "ridenight",
+     "hear": "ls",
      "o": [
-      "nice",
-      [
-       "bye",
-       "That is for leaving."
-      ],
-      [
-       "wel",
-       "That answers a thank-you."
-      ]
-     ],
-     "art": "ridenight"
+      ["nice", "nice", "He shakes your hand, and forgets to let go."],
+      ["bye", "bye", "He shakes your hand goodbye and sits right back down.", "再见 is for leaving. You’ve only just met."],
+      ["q1", "ls", "He says it again, slowly, the way you talk to grandmothers.", "He just told you his name. Say you’re glad to meet him."]
+     ]
     },
     "kt": {
      "q": "Your teacher is on the platform. Tell Lin Yue you know them.",
+     "art": "cityline",
      "o": [
-      "kt",
-      [
-       "imt",
-       "That says you are a teacher."
-      ],
-      [
-       "q1",
-       "That asks for a name."
-      ]
-     ],
-     "art": "cityline"
+      ["kt", "th", "Lin Yue leans out of the window and calls it before you can."],
+      ["imt", "th", "Lin Yue bows to you. Outside, the real teacher waits.", "That says you are a teacher. To know someone is 认识."],
+      ["q1", "ly", "She tells you once more, and points out of the window.", "That asks for her name. To know someone is 认识."]
+     ]
     },
     "off": {
      "q": "The train stops. Lin Yue picks up her bag.",
+     "art": "cityline",
      "o": [
-      "bly",
-      [
-       "nice",
-       "That is for when you meet."
-      ],
-      [
-       "q2",
-       "That asks for a name."
-      ]
-     ],
-     "art": "cityline"
+      ["bly", "bye", "She waves from the platform until the doors close."],
+      ["nice", "nice", "She shakes your hand and sits down. The doors are about to close.", "That’s for when you meet. She’s leaving: 再见."],
+      ["tyy", "wel", "She smiles, and waits for one more word.", "That’s kind. But she’s leaving: 再见."]
+     ]
     }
    },
-   "stops": [
-    [
-     "The seat by the window",
-     "train",
-     "Say “I” and give a name",
-     [
-      "arrive dawn",
-      "meaning 你好",
-      "word 我",
-      "do me",
-      "listen 我 你 您", "write 我 我 once",
-      "word 叫",
-      "order ly",
-      "speak 叫 ly"
+   "pulls": {
+    "林月": {
+     "h": "Her name is made of two pictures",
+     "of": [["林", "Lín", "woods, her family name"], ["月", "Yuè", "moon, her own name"]]
+    },
+    "请问": {
+     "h": "Pull “excuse me” apart",
+     "of": [["请", "qǐng", "please"], ["问", "wèn", "ask"]]
+    }
+   },
+   "wheels": {
+    "call": {"h": "Turn it. Whose name is it?", "a": "我 叫 _ 。", "o": ["ly 林月", "ls 林森"]},
+    "know": {"h": "Turn it. Who do you know?", "a": "我 认识 _", "o": ["ky 你", "kt 老师"]},
+    "glad": {"h": "Turn it. Who is happy?", "a": "_ 很 高兴 。", "o": ["hap 我", "thap 老师"]}
+   },
+   "doors": {
+    "who": {
+     "a": "叫",
+     "b": "是",
+     "rule": "叫 gives a name. 是 says what someone is.",
+     "k": "是",
+     "items": [
+      ["我 _ 林森", "My name is Lin Sen.", 0, "It gives a name."],
+      ["我 _ 老师", "I am a teacher.", 1, "It says what I am."],
+      ["你 _ 什么名字", "What’s your name?", 0, "It asks for a name."],
+      ["您 _ 老师", "You are a teacher.", 1, "It says what you are."],
+      ["林月 _ 老师", "Lin Yue is a teacher.", 1, "It says what she is."],
+      ["老师 _ 什么名字", "What is the teacher’s name?", 0, "It asks for a name."]
      ]
-    ],
-    [
-     "She says hello first",
-     "heart",
-     "Your name, in Chinese",
-     [
-      "arrive morning",
-      "spell 你好",
-      "show nam",
-      "listen 叫 我 谢谢",
-      "gist 我 叫 再见",
-      "name name", "write 叫 叫 once",
-      "order hly",
-      "meaning 叫"
-     ]
-    ],
-    [
-     "Rain on the glass",
-     "learn",
-     "Ask for a name",
-     ["arrive rain", "meaning 谢谢", "word 什么", "listen 什么 我 叫", "word 名字", "meaning 名字", "write 名字 名 once", "listen 名字 什么 我", "order q1", "slot name", "scene ask", "speak 什么 q1"]
-    ],
-    [
-     "The tunnel",
-     "headphones",
-     "Know them by ear",
-     ["arrive tunnel", "listen 名字 什么 叫", "duel wo", "tone wo3 23", "gist 什么 名字 我", "tone jiao4 14", "listen 我 叫 您", "order q1", "pairs 我 叫 什么 名字 谢谢"]
-    ],
-    [
-     "The older man",
-     "sound",
-     "Ask politely",
-     [
-      "arrive noon",
-      "listen 您 你 我",
-      "word 请问",
-      "show may",
-      "meaning 名字",
-      "order q2",
-      "scene old",
-      "spell 请问", "write 请问 问 once",
-      "speak 请问 q2"
-     ]
-    ],
-    [
-     "“And what do you do?”",
-     "flag",
-     "Say who you are",
-     [
-      "arrive gold",
-      "meaning 老师",
-      "word 是",
-      "order imt",
-      "show who",
-      "listen 是 叫 什么",
-      "order iml", "write 是 是 once",
-      "scene job",
-      "gist 是 叫 请问",
-      "speak 是 imt"
-     ]
-    ],
-    [
-     "Your name on the glass",
-     "pencil",
-     "我 and 叫 by hand",
-     [
-      "arrive mist",
-      "spell 名字",
-      "write 我 我",
-      "write 叫 叫",
-      "meaning 请问"
-     ]
-    ],
-    [
-     "Not strangers now",
-     "cards",
-     "Know someone",
-     [
-      "arrive dusk",
-      "listen 不客气 谢谢 再见",
-      "word 认识",
-      "do meet",
-      "order ky",
-      "listen 认识 是 名字", "write 认识 认 once",
-      "order kt",
-      "gist 认识 是 叫",
-      "speak 认识 ky"
-     ]
-    ],
-    [
-     "Nice to meet you",
-     "speaking",
-     "Say you are glad",
-     ["arrive night", "spell 什么", "word 很", "listen 很 是 叫", "word 高兴", "do glad", "write 高兴 兴 once", "show hen", "order hap", "show nic", "order nice", "scene nice", "speak 高兴 nice"]
-    ],
-    [
-     "City lights",
-     "review",
-     "A whole conversation",
-     ["arrive city", "spell 认识", "scene ask", "order nicep", "write 名字 all", "scene old", "pairs 请问 认识 高兴 是 很", "speak2 什么 q1", "meaning 高兴", "scene kt", "speak2 高兴 nice", "scene off"]
-    ]
-   ]
+    }
+   }
   },
-  {
-   "en": "Say where you’re from",
-   "words": [
-    "人",
-    "国",
-    "中国",
-    "哪",
-    "不",
-    "吗",
-    "也"
-   ],
-   "u": 0
-  },
-  {
-   "en": "Talk about someone",
-   "words": [
-    "他",
-    "她",
-    "谁",
-    "朋友",
-    "同学",
-    "学生",
-    "的"
-   ],
-   "u": 0
-  },
-  {
-   "en": "Be polite",
-   "words": [
-    "对不起",
-    "没关系",
-    "没事",
-    "请",
-    "先生",
-    "女士",
-    "你们",
-    "我们"
-   ],
-   "u": 0
-  },
-  {
-   "en": "Count to ten",
-   "words": [
-    "一",
-    "二",
-    "三",
-    "四",
-    "五",
-    "六",
-    "七",
-    "八",
-    "九",
-    "十"
-   ],
-   "u": 1
-  },
-  {
-   "en": "Say your age",
-   "words": [
-    "几",
-    "岁",
-    "多",
-    "多少",
-    "零",
-    "两",
-    "百",
-    "千"
-   ],
-   "u": 1
-  },
-  {
-   "en": "Say the date",
-   "words": [
-    "今天",
-    "明天",
-    "昨天",
-    "年",
-    "月",
-    "日",
-    "号",
-    "星期"
-   ],
-   "u": 1
-  },
-  {
-   "en": "Tell the time",
-   "words": [
-    "现在",
-    "点",
-    "分",
-    "半",
-    "早上",
-    "上午",
-    "中午",
-    "下午"
-   ],
-   "u": 1
-  },
-  {
-   "en": "Set a time",
-   "words": [
-    "晚上",
-    "星期日",
-    "星期天",
-    "时候",
-    "时间",
-    "小时",
-    "分钟",
-    "白天"
-   ],
-   "u": 1
-  },
-  {
-   "en": "Introduce your family",
-   "words": [
-    "家",
-    "爸爸",
-    "妈妈",
-    "有",
-    "没有",
-    "个",
-    "和",
-    "口"
-   ],
-   "u": 2
-  },
-  {
-   "en": "Talk about brothers and sisters",
-   "words": [
-    "哥哥",
-    "姐姐",
-    "弟弟",
-    "妹妹",
-    "家人",
-    "儿子",
-    "女儿",
-    "孩子"
-   ],
-   "u": 2
-  },
-  {
-   "en": "Describe someone",
-   "words": [
-    "大",
-    "小",
-    "漂亮",
-    "男",
-    "女",
-    "男朋友",
-    "女朋友"
-   ],
-   "u": 2
-  },
-  {
-   "en": "Talk about pets",
-   "words": [
-    "狗",
-    "猫",
-    "它",
-    "它们",
-    "只",
-    "喜欢",
-    "爱",
-    "们"
-   ],
-   "u": 2
-  },
-  {
-   "en": "Say what you do",
-   "words": [
-    "工作",
-    "医生",
-    "公司",
-    "医院",
-    "上班",
-    "下班",
-    "在",
-    "忙"
-   ],
-   "u": 2
-  },
-  {
-   "en": "Say you’re hungry",
-   "words": [
-    "吃",
-    "饭",
-    "米饭",
-    "面条儿",
-    "饺子",
-    "包子",
-    "想"
-   ],
-   "u": 3
-  },
-  {
-   "en": "Ask for a drink",
-   "words": [
-    "喝",
-    "水",
-    "茶",
-    "牛奶",
-    "杯子",
-    "要",
-    "不要",
-    "给"
-   ],
-   "u": 3
-  },
-  {
-   "en": "Eat three meals",
-   "words": [
-    "早饭",
-    "午饭",
-    "晚饭",
-    "鸡蛋",
-    "面包",
-    "水果",
-    "苹果"
-   ],
-   "u": 3
-  },
-  {
-   "en": "Praise the cook",
-   "words": [
-    "好吃",
-    "菜",
-    "真",
-    "太",
-    "了",
-    "做",
-    "做饭",
-    "非常"
-   ],
-   "u": 3
-  },
-  {
-   "en": "Order in a restaurant",
-   "words": [
-    "饭店",
-    "店",
-    "些",
-    "一些",
-    "一点儿",
-    "再",
-    "还",
-    "吧"
-   ],
-   "u": 3
-  },
-  {
-   "en": "Point at things",
-   "words": [
-    "这",
-    "那",
-    "这个",
-    "那个",
-    "哪个",
-    "东西",
-    "件",
-    "本"
-   ],
-   "u": 4
-  },
-  {
-   "en": "Ask the price",
-   "words": [
-    "钱",
-    "块",
-    "元",
-    "买",
-    "卖",
-    "贵",
-    "便宜"
-   ],
-   "u": 4
-  },
-  {
-   "en": "Go to the shops",
-   "words": [
-    "商店",
-    "超市",
-    "书店",
-    "里",
-    "衣服",
-    "穿",
-    "新"
-   ],
-   "u": 4
-  },
-  {
-   "en": "Name what’s around you",
-   "words": [
-    "书",
-    "手机",
-    "电脑",
-    "电视",
-    "桌子",
-    "椅子",
-    "这些",
-    "那些"
-   ],
-   "u": 4
-  },
-  {
-   "en": "Choose something",
-   "words": [
-    "好看",
-    "可以",
-    "觉得",
-    "怎么样",
-    "一下",
-    "少",
-    "一半",
-    "哪些"
-   ],
-   "u": 4
-  },
-  {
-   "en": "Ask where it is",
-   "words": [
-    "哪儿",
-    "哪里",
-    "这儿",
-    "那儿",
-    "这里",
-    "那里",
-    "去"
-   ],
-   "u": 5
-  },
-  {
-   "en": "Get a ride",
-   "words": [
-    "车",
-    "出租车",
-    "火车",
-    "飞机",
-    "坐",
-    "开",
-    "开车",
-    "怎么"
-   ],
-   "u": 5
-  },
-  {
-   "en": "Find the right side",
-   "words": [
-    "上",
-    "下",
-    "前",
-    "后",
-    "外",
-    "外边",
-    "边",
-    "这边",
-    "那边"
-   ],
-   "u": 5
-  },
-  {
-   "en": "Come and go",
-   "words": [
-    "房间",
-    "住",
-    "到",
-    "来",
-    "回",
-    "找"
-   ],
-   "u": 5
-  },
-  {
-   "en": "Make a phone call",
-   "words": [
-    "喂",
-    "电话",
-    "打电话",
-    "知道",
-    "问",
-    "问题",
-    "说",
-    "说话"
-   ],
-   "u": 5
-  },
-  {
-   "en": "Talk about Chinese",
-   "words": [
-    "汉语",
-    "中文",
-    "汉字",
-    "字",
-    "写",
-    "读",
-    "会",
-    "能"
-   ],
-   "u": 6
-  },
-  {
-   "en": "Talk about school",
-   "words": [
-    "学校",
-    "大学",
-    "大学生",
-    "中学",
-    "中学生",
-    "小学",
-    "小学生",
-    "学"
-   ],
-   "u": 6
-  },
-  {
-   "en": "Go to class",
-   "words": [
-    "上课",
-    "下课",
-    "上学",
-    "课",
-    "学习",
-    "听",
-    "读书"
-   ],
-   "u": 6
-  },
-  {
-   "en": "Tell your day",
-   "words": [
-    "起床",
-    "睡觉",
-    "睡",
-    "休息",
-    "早",
-    "晚",
-    "正在"
-   ],
-   "u": 6
-  },
-  {
-   "en": "Talk about the weather",
-   "words": [
-    "天气",
-    "热",
-    "冷",
-    "雨",
-    "下雨",
-    "雪",
-    "天"
-   ],
-   "u": 6
-  },
-  {
-   "en": "Enjoy your free time",
-   "words": [
-    "看",
-    "电影",
-    "电影院",
-    "玩",
-    "好玩儿",
-    "歌",
-    "唱",
-    "好听"
-   ],
-   "u": 7
-  },
-  {
-   "en": "Say you’re unwell",
-   "words": [
-    "病",
-    "生病",
-    "看病",
-    "有点儿",
-    "看见",
-    "听见"
-   ],
-   "u": 7
-  },
-  {
-   "en": "Talk about the years",
-   "words": [
-    "去年",
-    "今年",
-    "明年",
-    "事",
-    "都",
-    "第"
-   ],
-   "u": 7
-  },
-  {
-   "en": "Talk about a group",
-   "words": [
-    "他们",
-    "她们",
-    "大家",
-    "小朋友",
-    "有的",
-    "有些"
-   ],
-   "u": 7
-  },
-  {
-   "en": "Make a plan",
-   "words": [
-    "见",
-    "对",
-    "呢"
-   ],
-   "u": 7
-  }
+  {"en": "Say where you’re from", "words": ["人", "国", "中国", "哪", "不", "吗", "也"], "u": 0},
+  {"en": "Talk about someone", "words": ["他", "她", "谁", "朋友", "同学", "学生", "的"], "u": 0},
+  {"en": "Be polite", "words": ["对不起", "没关系", "没事", "请", "先生", "女士", "你们", "我们"], "u": 0},
+  {"en": "Count to ten", "words": ["一", "二", "三", "四", "五", "六", "七", "八", "九", "十"], "u": 1},
+  {"en": "Say your age", "words": ["几", "岁", "多", "多少", "零", "两", "百", "千"], "u": 1},
+  {"en": "Say the date", "words": ["今天", "明天", "昨天", "年", "月", "日", "号", "星期"], "u": 1},
+  {"en": "Tell the time", "words": ["现在", "点", "分", "半", "早上", "上午", "中午", "下午"], "u": 1},
+  {"en": "Set a time", "words": ["晚上", "星期日", "星期天", "时候", "时间", "小时", "分钟", "白天"], "u": 1},
+  {"en": "Introduce your family", "words": ["家", "爸爸", "妈妈", "有", "没有", "个", "和", "口"], "u": 2},
+  {"en": "Talk about brothers and sisters", "words": ["哥哥", "姐姐", "弟弟", "妹妹", "家人", "儿子", "女儿", "孩子"], "u": 2},
+  {"en": "Describe someone", "words": ["大", "小", "漂亮", "男", "女", "男朋友", "女朋友"], "u": 2},
+  {"en": "Talk about pets", "words": ["狗", "猫", "它", "它们", "只", "喜欢", "爱", "们"], "u": 2},
+  {"en": "Say what you do", "words": ["工作", "医生", "公司", "医院", "上班", "下班", "在", "忙"], "u": 2},
+  {"en": "Say you’re hungry", "words": ["吃", "饭", "米饭", "面条儿", "饺子", "包子", "想"], "u": 3},
+  {"en": "Ask for a drink", "words": ["喝", "水", "茶", "牛奶", "杯子", "要", "不要", "给"], "u": 3},
+  {"en": "Eat three meals", "words": ["早饭", "午饭", "晚饭", "鸡蛋", "面包", "水果", "苹果"], "u": 3},
+  {"en": "Praise the cook", "words": ["好吃", "菜", "真", "太", "了", "做", "做饭", "非常"], "u": 3},
+  {"en": "Order in a restaurant", "words": ["饭店", "店", "些", "一些", "一点儿", "再", "还", "吧"], "u": 3},
+  {"en": "Point at things", "words": ["这", "那", "这个", "那个", "哪个", "东西", "件", "本"], "u": 4},
+  {"en": "Ask the price", "words": ["钱", "块", "元", "买", "卖", "贵", "便宜"], "u": 4},
+  {"en": "Go to the shops", "words": ["商店", "超市", "书店", "里", "衣服", "穿", "新"], "u": 4},
+  {"en": "Name what’s around you", "words": ["书", "手机", "电脑", "电视", "桌子", "椅子", "这些", "那些"], "u": 4},
+  {"en": "Choose something", "words": ["好看", "可以", "觉得", "怎么样", "一下", "少", "一半", "哪些"], "u": 4},
+  {"en": "Ask where it is", "words": ["哪儿", "哪里", "这儿", "那儿", "这里", "那里", "去"], "u": 5},
+  {"en": "Get a ride", "words": ["车", "出租车", "火车", "飞机", "坐", "开", "开车", "怎么"], "u": 5},
+  {"en": "Find the right side", "words": ["上", "下", "前", "后", "外", "外边", "边", "这边", "那边"], "u": 5},
+  {"en": "Come and go", "words": ["房间", "住", "到", "来", "回", "找"], "u": 5},
+  {"en": "Make a phone call", "words": ["喂", "电话", "打电话", "知道", "问", "问题", "说", "说话"], "u": 5},
+  {"en": "Talk about Chinese", "words": ["汉语", "中文", "汉字", "字", "写", "读", "会", "能"], "u": 6},
+  {"en": "Talk about school", "words": ["学校", "大学", "大学生", "中学", "中学生", "小学", "小学生", "学"], "u": 6},
+  {"en": "Go to class", "words": ["上课", "下课", "上学", "课", "学习", "听", "读书"], "u": 6},
+  {"en": "Tell your day", "words": ["起床", "睡觉", "睡", "休息", "早", "晚", "正在"], "u": 6},
+  {"en": "Talk about the weather", "words": ["天气", "热", "冷", "雨", "下雨", "雪", "天"], "u": 6},
+  {"en": "Enjoy your free time", "words": ["看", "电影", "电影院", "玩", "好玩儿", "歌", "唱", "好听"], "u": 7},
+  {"en": "Say you’re unwell", "words": ["病", "生病", "看病", "有点儿", "看见", "听见"], "u": 7},
+  {"en": "Talk about the years", "words": ["去年", "今年", "明年", "事", "都", "第"], "u": 7},
+  {"en": "Talk about a group", "words": ["他们", "她们", "大家", "小朋友", "有的", "有些"], "u": 7},
+  {"en": "Make a plan", "words": ["见", "对", "呢"], "u": 7}
  ]
 }

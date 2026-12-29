@@ -20,7 +20,7 @@ const OFFICIAL = 'https://www.chinesetest.cn';
 export function aheadHTML(at = 0) {
   return `<div class="ahead"><p class="ahl"><small>HSK</small><b class="num">${LEVELS[at]}</b></p><p class="ahlife" aria-live="polite">${LIFE[at]}</p>
     <div class="ahs" role="slider" tabindex="0" aria-label="HSK level" aria-valuemin="1" aria-valuemax="7" aria-valuenow="${at + 1}" aria-valuetext="HSK ${LEVELS[at]}" style="--n:${LEVELS.length - 1};--at:${at}"><i class="ahv"></i>${LEVELS.map((_, i) => `<u style="--i:${i}"></u>`).join('')}<i class="ahk"></i></div>
-    <ul class="ahd">${DOORS.map(d => `<li data-from="${d.from}" class="${at + 1 >= d.from ? 'on' : ''}"><i>${icon(d.ic)}</i><span><b>${esc(d.t)}</b><small>${esc(d.e)}</small></span></li>`).join('')}</ul>
+    <ul class="ahd">${DOORS.map(d => `<li data-from="${d.from}" class="${at + 1 >= d.from ? 'on' : ''}"><i>${icon(d.ic)}</i><span><b>${esc(d.t)}</b><small>${esc(d.e)}</small></span><em class="num">HSK ${d.from}</em></li>`).join('')}</ul>
     <a class="ahoff" href="${OFFICIAL}" target="_blank" rel="noopener">Rules change every year. Official HSK site${icon('right')}</a></div>`;
 }
 export function wireAhead(el, moved = () => {}) {
@@ -31,7 +31,7 @@ export function wireAhead(el, moved = () => {}) {
     $$('.ahd li', el).forEach(l => { const on = at + 1 >= +l.dataset.from; if (on && !l.classList.contains('on')) { opened = true; if (!calm()) l.animate([{ scale: .95 }, { scale: 1.025, offset: .55 }, { scale: 1 }], { duration: 360, easing: 'ease-out' }); } l.classList.toggle('on', on); });
     sfx(opened && up ? 'match' : 'tap'); navigator.vibrate?.(opened ? 14 : 5); moved(at + 1);
   };
-  const point = e => { const r = s.getBoundingClientRect(), pad = 22, f = Math.max(0, Math.min(1, (e.clientX - r.left - pad) / (r.width - 2 * pad))); s.style.setProperty('--at', f * (LEVELS.length - 1)); set(Math.round(f * (LEVELS.length - 1))); };
+  const point = e => { const r = s.getBoundingClientRect(), pad = 24, f = Math.max(0, Math.min(1, (e.clientX - r.left - pad) / (r.width - 2 * pad))); s.style.setProperty('--at', f * (LEVELS.length - 1)); set(Math.round(f * (LEVELS.length - 1))); };
   const drop = () => { if (!held) return; held = false; s.classList.remove('hold'); s.style.setProperty('--at', at); };
   s.onpointerdown = e => { held = true; s.setPointerCapture?.(e.pointerId); s.classList.add('hold'); point(e); }; s.onpointermove = e => { if (held) point(e); }; s.onpointerup = s.onpointercancel = drop;
   s.onkeydown = e => { const d = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1 }[e.key]; if (d) { e.preventDefault(); set(at + d); s.style.setProperty('--at', at); } };
@@ -48,17 +48,17 @@ export function pledgeHTML() {
     <h2>When will you learn?</h2><ul class="plt" role="radiogroup" aria-label="When">${WHEN.map(([id, t]) => `<li><button role="radio" data-t="${id}" aria-checked="${o.when === id}">${t}</button></li>`).join('')}</ul>
     <p class="plsay" aria-live="polite">${esc(goalLine())}</p></div>`;
 }
-// foot: where the button goes. done(true) once it is held to the end, done(false) for "Not now"
+// foot: where the button goes. done() once it is held to the end; leaving is the X of the sheet
 export function wirePledge(el, foot, done) {
   let why = state.opt.why, when = state.opt.when, over = false, t = 0, a = null;
-  foot.innerHTML = `<button class="btn main plgo"><i class="plf"></i><span>Hold to commit</span></button><button class="btn soft plno">Not now</button>`;
-  const go = $('.plgo', foot), fill = $('.plf', foot), paint = () => { $('.plsay', el).textContent = goalLine(why, when); go.disabled = !(why && when); };
+  foot.innerHTML = `<button class="btn main plgo"><i class="plf"></i><span>Hold to commit</span></button>`;
+  const go = $('.plgo', foot), fill = $('.plf', foot), paint = () => { $('.plsay', el).textContent = goalLine(why, when) || 'Choose one of each'; go.disabled = !(why && when); };
   el.addEventListener('click', e => { const b = e.target.closest('[data-w],[data-t]'); if (!b || over) return; if (b.dataset.w) why = b.dataset.w; else when = b.dataset.t; $$('[role=radio]', b.closest('ul')).forEach(x => x.setAttribute('aria-checked', x === b)); sfx('tap'); paint(); });
-  const finish = () => { if (over || go.disabled) return; over = true; setOption('why', why); setOption('when', when); go.classList.add('kept'); $('span', go).textContent = 'It’s a promise'; sfx('unit'); navigator.vibrate?.([14, 70, 22]); setTimeout(() => done(true), calm() ? 200 : 900); };
+  const finish = () => { if (over || go.disabled) return; over = true; setOption('why', why); setOption('when', when); go.classList.add('kept'); $('span', go).textContent = 'It’s a promise'; sfx('unit'); navigator.vibrate?.([14, 70, 22]); setTimeout(done, calm() ? 200 : 900); };
   const press = () => { if (over || t || go.disabled) return; a = fill.animate([{ transform: 'scaleX(0)' }, { transform: 'scaleX(1)' }], { duration: HOLD, fill: 'forwards', easing: 'linear' }); t = setTimeout(finish, HOLD); navigator.vibrate?.(8); };
   const lift = () => { if (over || !t) return; clearTimeout(t); t = 0; const at = new DOMMatrix(getComputedStyle(fill).transform).a; a?.cancel(); fill.animate([{ transform: `scaleX(${at})` }, { transform: 'scaleX(0)' }], { duration: 240, easing: 'ease-out' }); };
   go.addEventListener('pointerdown', e => { go.setPointerCapture?.(e.pointerId); press(); }); go.addEventListener('pointerup', lift); go.addEventListener('pointercancel', lift); go.oncontextmenu = e => e.preventDefault();
   go.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); if (!e.repeat) press(); } }; go.onkeyup = lift; go.onclick = e => { if (e.detail === 0 && !t) finish(); };
-  $('.plno', foot).onclick = () => { if (!over) { over = true; done(false); } }; paint();
+  paint();
 }
-export function goalSheet(then = () => {}) { openSheet(`<h1 class="mid">Your goal</h1>${pledgeHTML()}<div class="plfoot"></div>`); wirePledge($('.pledge'), $('.plfoot'), ok => { closeSheet(); if (ok) then(); }); }
+export function goalSheet(then = () => {}) { openSheet(`<h1 class="mid">Your goal</h1>${pledgeHTML()}<div class="plfoot"></div>`); wirePledge($('.pledge'), $('.plfoot'), () => { closeSheet(); then(); }); }

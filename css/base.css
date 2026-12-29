@@ -237,3 +237,7 @@ nav#tabs a.dn .ic{scale:.86;transition-duration:var(--d-press)}
 .tagm.in{opacity:1;scale:1;transition:opacity .16s var(--ease),scale .28s var(--ease)}.tagm.bye{opacity:0;scale:.96;transition:opacity .12s,scale .12s}
 .tagm button{display:flex;align-items:center;gap:12px;min-height:52px;padding:7px 14px;border:0;border-radius:16px;background:none;color:var(--ink);text-align:left;font-family:inherit}.tagm button[aria-selected=true]{background:var(--fill)}
 .tagm span{flex:1;display:grid;gap:1px}.tagm b{font-size:16px;font-weight:500}.tagm small{font-size:13px;color:var(--muted)}.tagm .ic{width:16px;height:16px}
+/* quiet things behind one row (tuck in js/ui.js) */
+.tkin{display:grid;grid-template-rows:0fr;visibility:hidden;margin-inline:-6px;transition:grid-template-rows var(--d-base) var(--ease),visibility 0s var(--d-base)}.tkin>div{min-height:0;overflow:hidden;padding-inline:6px}.tkin>div>:first-child{margin-top:12px}.tkin>div>:last-child{margin-bottom:10px}
+.tkopen .tkin{grid-template-rows:1fr;visibility:visible;transition:grid-template-rows var(--d-base) var(--ease)}.tuckb .ic{width:13px;height:13px;color:var(--muted);transition:rotate var(--d-base) var(--ease)}.tkopen .tuckb .ic{rotate:180deg}
+@media(prefers-reduced-motion:reduce){.tkin,.tkopen .tkin,.tuckb .ic{transition:none}}

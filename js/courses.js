@@ -7,7 +7,7 @@ import { state } from './store.js';
 import { icon } from './icons.js';
 import { sfx } from './sfx.js';
 import { COURSES, courseOf, current, chosen, choose, made, shapeOf, picture, chaptersOf } from './paths.js';
-import { $, $$, D, main, esc, thumb, nodeIds, done, medal, streak, xp } from './core.js';
+import { $, $$, D, main, esc, thumb, nodeIds, done, medal, streak, xp, nextOn } from './core.js';
 import { toUnit } from './path.js';
 import { navCard } from './navigator.js';
 import * as CAMP from './camp.js';
@@ -17,6 +17,7 @@ const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
 const pic = c => `<img src="${picture(c)}" alt="" draggable="false" decoding="async">`;
 const bar = (back, right = '') => `<header class="cobar"><a class="ib" data-back href="${back}" aria-label="Back">${icon('left')}</a>${right}</header>`;
 const active = c => chosen() ? current() === c : c.id === 'summit' && Object.keys(state.done).length > 0;
+const HERE = '<i class="cohr">You are here</i>';
 const n1 = x => x.toLocaleString('en');
 
 export function coursesPage(rest = '') {
@@ -32,13 +33,13 @@ function all() {
 
 /* ---------- one course ---------- */
 function one(c) {
-  const on = active(c), live = made(c);
+  const on = active(c), live = made(c), at = on && live ? CAMP.inCamp() ? 0 : c.stages.findIndex(s => s.live && !s.camp) : -1;   // at: the level they are in
   main.innerHTML = `<div class="page copg coone"><section class="cohero">${pic(c)}<div><h1>${esc(c.name)}</h1><p>${esc(c.for)}</p></div></section>${bar('#courses', '<a class="btn small" href="#courses">All courses</a>')}
     <div class="cofacts"><div><b class="num">${c.words}</b><span>words</span></div><div><b>${esc(c.time)}</b><span>from start to finish</span></div></div>
     <p class="coway"><b>${esc(c.from)}</b>${icon('right')}<b>${esc(c.to)}</b></p>
     <p class="cohow">${esc(c.how)}</p>
-    <div class="cogo">${on ? '<a class="btn main wide" href="#learn">Continue</a>' : `<button class="btn main wide">Choose ${esc(c.name)}</button>`}<a class="btn soft wide cofirst" href="#${c.id === 'summit' ? 'b1.z0' : 'first.' + c.id}">${icon('play')}Try the first lesson</a>${live ? '' : '<p class="cosoon">More lessons are being made</p>'}</div>${c.id === 'summit' ? `<button class="cogoal"><span><small>Your goal</small><b>${esc(goalLine() || 'Set one in ten seconds')}</b></span>${icon('right')}</button><section class="coahead"><h2>Where it can take you</h2>${aheadHTML(4)}</section>` : ''}
-    <ol class="costages">${c.stages.map((s, i) => { const got = s.live && !s.camp && D.units.filter(u => nodeIds(u).every(done)).length; return `<li${s.live ? ' class="live"' : ''}><a href="#courses.${c.id}.${i + 1}"><i class="codot"></i><span><b>${esc(s.name)}</b><small>${s.level ? `${s.level} · ` : ''}${esc(s.can)}</small></span><em class="num">${s.live && got ? `${got} of ${D.units.length}` : `${s.extra ? 'up to ' : ''}${n1(s.words)} words${s.shape === 'steps' ? `<small>${chaptersOf(c, i)} chapters</small>` : ''}`}</em>${icon('right')}</a></li>`; }).join('')}</ol>
+    <div class="cogo">${on ? '<a class="btn main wide" href="#learn">Continue</a>' : `<button class="btn main wide">Choose ${esc(c.name)}</button>`}${on ? '' : `<a class="btn soft wide cofirst" href="#${c.id === 'summit' ? 'b1.z0' : 'first.' + c.id}">${icon('play')}Try the first lesson</a>`}${live ? '' : '<p class="cosoon">More lessons are being made</p>'}</div>${c.id === 'summit' ? `<button class="cogoal"><span><small>Your goal</small><b>${esc(goalLine() || 'Set one in ten seconds')}</b></span>${icon('right')}</button><section class="coahead"><h2>Where it can take you</h2>${aheadHTML(4)}</section>` : ''}
+    <ol class="costages">${c.stages.map((s, i) => { const got = s.live && !s.camp && D.units.filter(u => nodeIds(u).every(done)).length; return `<li${live && !s.live ? ' class="cosn"' : ''}><a href="#courses.${c.id}.${i + 1}"><span><b>${esc(s.name)}</b><small>${s.level ? `${s.level} · ` : ''}${esc(s.can)}</small>${i === at ? HERE : ''}</span><em class="num">${s.live && got ? `${got} of ${D.units.length}` : `${s.extra ? 'up to ' : ''}${n1(s.words)} words${s.extra || !i ? '' : ' in all'}${live && !s.live ? '<small>Being made</small>' : s.shape === 'steps' ? `<small>${chaptersOf(c, i)} chapters</small>` : ''}`}</em>${icon('right')}</a></li>`; }).join('')}</ol>
 </div>`;
   const go = $('.cogo button'); if (go) go.onclick = () => begin(c);
   if (c.id === 'summit') { wireAhead($('.coahead')); $('.cogoal').onclick = () => goalSheet(() => { const b = $('.cogoal b'); if (b) b.textContent = goalLine(); }); }
@@ -71,14 +72,15 @@ function campPage(c, s) {
   const on = CAMP.inCamp() && active(c);
   main.innerHTML = `<div class="page copg cost">${bar('#courses.' + c.id)}<h1>${esc(s.name)}</h1><p class="cocan">${s.level} · ${esc(s.can)}</p><div class="cogo"><button class="btn main wide">${on ? 'Continue' : 'Start Base Camp'}</button></div><div class="campl"></div></div>`;
   $('.cogo button').onclick = () => { if (!active(c)) choose(c.id); CAMP.toStage(1); go('learn', { fresh: true }); };
-  CAMP.load().then(() => { const box = $('.campl'); if (box) box.innerHTML = `<ul class="nodes counits">${D.camp.units.map(u => `<li><button data-c>${CAMP.face(u)}<span><b>${esc(u.en)}</b><small class="num">Chapter ${u.i + 1} · ${u.n} new words</small></span>${nodeIds(u).every(done) ? `<em class="gilt">${icon('medal')}</em>` : icon('right')}</button></li>`).join('')}</ul>${CAMP.ledge()}`; box?.addEventListener('click', e => { if (e.target.closest('[data-c]')) $('.cogo button').click(); }); }).catch(() => {});
+  CAMP.load().then(() => { const box = $('.campl'); const here = on && nextOn(D.camp.units)?.split('.')[0]; if (box) box.innerHTML = `<ul class="nodes counits">${D.camp.units.map(u => `<li><button data-c>${CAMP.face(u)}<span><b>${esc(u.en)}</b><small class="num">Chapter ${u.i + 1} · ${u.n} new words</small>${u.id === here ? HERE : ''}</span>${nodeIds(u).every(done) ? `<em class="gilt">${icon('medal')}</em>` : icon('right')}</button></li>`).join('')}</ul>${CAMP.ledge()}`; box?.addEventListener('click', e => { if (e.target.closest('[data-c]')) $('.cogo button').click(); }); }).catch(() => {});
 }
 
 /* ---------- a stage that is made: its units ---------- */
 function units(c, s) {
-  const full = u => nodeIds(u).every(done);
-  main.innerHTML = `<div class="page copg cost">${bar('#courses.' + c.id)}<h1>${esc(s.name)}</h1><p class="cocan">${esc(s.can)}</p>
-    <ul class="nodes counits">${D.outline.map(t => { const n = t.units.filter(full).length, all = n === t.units.length; return `<li><button data-t="${t.n}">${thumb(t.pic)}<span><b>${esc(t.en)}</b><small class="num">Unit ${t.n}${n && !all ? ` · ${n} of ${t.units.length}` : ''}</small></span>${all ? `<em class="gilt">${icon('medal')}</em>` : icon('right')}</button></li>`; }).join('')}</ul></div>`;
+  const full = u => nodeIds(u).every(done), on = active(c) && !CAMP.inCamp(), nx = on && nextOn(D.units), here = nx ? D.unit[nx.split('.')[0]].th : 0;
+  main.innerHTML = `<div class="page copg cost">${bar('#courses.' + c.id)}<h1>${esc(s.name)}</h1><p class="cocan">${esc(s.can)}</p><div class="cogo"><button class="btn main wide">${on ? 'Continue' : `Start ${esc(s.name)}`}</button></div>
+    <ul class="nodes counits">${D.outline.map(t => { const n = t.units.filter(full).length, all = n === t.units.length; return `<li><button data-t="${t.n}">${thumb(t.pic)}<span><b>${esc(t.en)}</b><small class="num">Unit ${t.n}${n && !all ? ` · ${n} of ${t.units.length}` : ''}</small>${t.n === here ? HERE : ''}</span>${all ? `<em class="gilt">${icon('medal')}</em>` : icon('right')}</button></li>`; }).join('')}</ul></div>`;
+  $('.cogo button').onclick = () => { if (!active(c)) choose(c.id); CAMP.toStage(5); go('learn', { fresh: true }); };
   $('.counits').onclick = e => { const b = e.target.closest('[data-t]'); if (b) { CAMP.toStage(5); toUnit(+b.dataset.t); go('learn', { fresh: true }); } };
 }
 

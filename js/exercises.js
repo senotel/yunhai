@@ -32,7 +32,7 @@ export const NODES = [
 // A side branch from the third unit on: how characters are built. The road doesn't wait for it.
 export const CHARS = { n: 'c', type: 'characters', t: 'Characters', job: 'See how the characters are built', ic: 'characters' };
 // steps that can't be done with the sound off
-export const EAR = new Set(['tone', 'tones', 'listen', 'hear', 'overhear', 'gist1', 'reply1']);
+export const EAR = new Set(['tone', 'tones', 'listen', 'hear', 'overhear', 'gist1', 'reply1', 'flick']);
 // how hard a step is: 1 choose, 2 build, 3 type, write or say. Only 2 and 3 show the word was produced, not picked.
 // The Writing stop: how much handwriting. Change the numbers here and the stop follows (tests read them too).
 // chars: how many characters are learned by hand; stages: what is done with each, in order (trace over the outline after
@@ -48,12 +48,12 @@ export function toneTwins(w) {
   const turn = j => { for (const n of NEAR[T[j]]) { const t = T.map((x, i) => i === j ? n : x); if (seen.has(said3(t))) continue; seen.add(said3(t)); const c = p[at[j]], v = VOW[VOW.indexOf(c.toLowerCase()) - T[j] + n]; out.push(p.slice(0, at[j]) + (c === c.toLowerCase() ? v : v.toUpperCase()) + p.slice(at[j] + 1)); return; } };
   turn(0); turn(at.length - 1); return out;
 }
-export const TIER = { pairs: 1, gist: 1, picword: 1, meaning: 1, listen: 1, tones: 1, cloze: 1, hear: 1, reply: 1, say: 1, note: 1, caption: 1, payoff: 1, gq: 1, order: 2, chat: 2, type: 3, spell: 3, write: 3, speak: 3 };
+export const TIER = { pairs: 1, gist: 1, picword: 1, meaning: 1, listen: 1, tones: 1, cloze: 1, hear: 1, reply: 1, say: 1, note: 1, caption: 1, payoff: 1, gq: 1, mist: 1, wait: 1, flick: 1, doors: 1, socket: 1, order: 2, chat: 2, type: 3, spell: 3, write: 3, speak: 3 };
 // A chapter's Grammar stops stand on the road where its outline says (u.g: n, the stop each follows)
 export const GRAM = { type: 'grammar', t: 'Grammar', job: 'Say it with a new structure', ic: 'puzzle' };
 export const nodesOf = u => u.nodes || (!u.g ? NODES : NODES.flatMap(n => [n, ...u.g.filter(g => g.at === n.n).map(g => ({ ...GRAM, n: g.n }))]));
 // Steps that only show something: nothing is asked. guess asks, but before the word is taught, so it never counts.
-export const SHOWN = new Set(['lead', 'hook', 'word', 'grammar', 'talk', 'dialogue', 'story', 'char', 'guess', 'gram']);
+export const SHOWN = new Set(['lead', 'hook', 'word', 'grammar', 'talk', 'dialogue', 'story', 'char', 'guess', 'gram', 'pull', 'wheel', 'hinge']);
 const text = s => s.t.join('');
 // steps that are about one word (the others are about a chat, a picture or a text, and only carry the word they exercise)
 export const WORDY = new Set(['meaning', 'listen', 'tones', 'cloze', 'type', 'spell', 'write', 'order', 'picword']);
@@ -196,7 +196,7 @@ export function teachFirst(q, needs, needsMade = needs, seen = []) {
   for (const s of q) {
     const k = s.k;
     if (s.type === 'word') { shown.add(k); out.push(s); continue; }
-    if (k != null && !shown.has(k) && s.type !== 'guess' && (needs(k) || (s.type === 'spell' || s.type === 'type') && needsMade(k))) {
+    if (k != null && !shown.has(k) && s.type !== 'guess' && s.m !== 'open' && (needs(k) || (s.type === 'spell' || s.type === 'type') && needsMade(k))) {
       shown.add(k); let at = Math.max(out.findLastIndex(x => x.back && x.type === 'word') + 1, out.length - 2); if (out[0] && ['lead', 'hook'].includes(out[0].type)) at = Math.max(1, at);
       while (at < out.length && out[at - 1]?.k === k) at++;
       out.splice(at, 0, { type: 'word', k, back: 1 });

@@ -62,7 +62,15 @@ export function chapterIn(course, words, count, list) {
   const st = startIn(course, words), i = st.stage, a = i ? course.stages[i - 1].words : 0, S = course.stages[i], n = list?.length || count, f = Math.min(.999, Math.max(0, (words - a) / (S.words - a)));
   const k = Math.floor(f * n), c = list?.[k]; return { stage: i, k, n: k + 1, of: n, id: c?.id || '', live: !!S.live && !!c?.stops, name: c?.en || S.units[Math.min(S.units.length - 1, Math.floor(f * S.units.length))] || '' };
 }
-export const goals = (course, words) => course.stages.map((s, i) => ({ i, name: s.name, can: s.can, words: s.words })).filter((g, _, all) => g.words > words * 1.02 && !(course.stages[g.i].extra && all.length > 1));
+// The chapter that is really here: the very one they need, or else the written one nearest to it in words known. lists: stage -> its chapters
+export function madeIn(course, words, lists) {
+  const own = chapterIn(course, words, 1, lists[startIn(course, words).stage]); if (own.live) return own;
+  let best = null; for (const [i, list] of Object.entries(lists)) { const S = course.stages[i], a = +i ? course.stages[i - 1].words : 0;
+    list.forEach((c, k) => { const d = Math.abs(a + (k + .5) / list.length * (S.words - a) - words); if (c.stops && (!best || d < best.d)) best = { d, stage: +i, k, n: k + 1, of: list.length, id: c.id, live: true, name: c.en || S.units[0] || '' }; }); }
+  return best;
+}
+// past the last level of a course, what lies beyond it is the goal that is left
+export const goals = (course, words) => { const all = course.stages.map((s, i) => ({ i, name: s.name, can: s.can, words: s.words, extra: s.extra })), up = all.filter(g => g.words > words * 1.02 && !g.extra); return up.length ? up : all.slice(-1); };
 // ways to be there sooner: more time a day, the intensive course, or exactly what a date asks for
 export function sooner(course, from, to, min) {
   const now = daysFor(course, from, to, min), out = [], more = EFFORT.filter(m => m > min);

@@ -12,10 +12,9 @@ const { chromium } = require('playwright');
     const at = { x: q.x + q.width / 2, y: q.y + q.height / 2 }; await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [at] }); await p.waitForTimeout(20); await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
     await p.waitForTimeout(900); const t = await p.evaluate(() => window.__t), ok = await p.evaluate(gone);
     console.log(name.padEnd(22), 'smallest', t.min.toFixed(3), '| seen after', Math.round(t.first), 'ms | left after', Math.round(t.left || 0), 'ms |', ok ? 'works' : 'DID NOT WORK'); if (t.min > .972 || !t.first || t.left && t.left < 45 || !ok) bad.push(name + ' does not go down, or does not work'); await c.close(); };
-  const sheet = async p => { await p.evaluate(() => document.querySelector('.foot .btn.go,.foot .btn')?.click()); await p.waitForTimeout(700); await p.evaluate(() => document.querySelector('.foot .btn.go,.foot .btn')?.click()); await p.waitForTimeout(500); await p.evaluate(() => document.querySelector('.quit')?.click()); };
+  const begun = async p => { await p.evaluate(() => document.querySelector('.foot .btn.go,.foot .btn')?.click()); await p.waitForTimeout(700); await p.evaluate(() => document.querySelector('.foot .btn.go,.foot .btn')?.click()); await p.waitForTimeout(500); };
   await Promise.all([
-    one('Leave for now', '#t1u1.l1', sheet, '.sheet a.btn.soft', () => !/^#t1u1.l1/.test(location.hash)),
-    one('Keep going', '#t1u1.l1', sheet, '.sheet .stay', () => !document.querySelector('.sheet .stay')?.offsetWidth && /^#t1u1.l1/.test(location.hash)),
+    one('Leave a lesson', '#t1u1.l1', begun, '.quit', () => !/^#t1u1.l1/.test(location.hash) && !document.querySelector('dialog[open]')),   // leaving asks nothing
     one('Course pill', '#learn', null, '.badge', () => /^#courses/.test(location.hash)),
     one('All courses', '#courses.summit', null, '.cobar .btn', () => location.hash === '#courses'),
     one('Back', '#settings', null, '.ib[data-back],header .ib', () => location.hash !== '#settings') ]);

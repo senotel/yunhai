@@ -53,16 +53,8 @@
 .mwho{display:grid;justify-items:center;text-align:center;margin:-38px 0 22px}.mwho h1{margin-top:12px;overflow-wrap:anywhere}.mwho p{margin-top:4px;font-size:15px;color:var(--muted)}
 .avatar{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:50%;background:var(--tone,#48484a);color:#fff;font:500 19px/1 Geist,var(--zh);font-style:normal;box-shadow:inset 0 1px 0 #ffffff38,inset 0 -6px 10px -6px #0000004d}.avatar .ic{width:54%;height:54%;opacity:.92}
 .avatar.big{width:76px;height:76px;font-size:32px;letter-spacing:-.02em}
-.mhero{padding:6px 8px 20px}
-.stats{display:grid;grid-template-columns:1fr 1fr}
-.stats a{position:relative;display:block;padding:14px 14px 14px;border-radius:var(--r-md);transition:background var(--d-fast)}.stats a.dn{background:var(--fill)}
-.stats a:nth-child(n+3)::before{content:"";position:absolute;inset:0 14px auto;border-top:.5px solid var(--line)}.stats a:nth-child(2n+1)::before{right:0}.stats a:nth-child(2n)::before{left:0}
-.stats b{display:block;font-size:var(--t-2xl);font-weight:500;line-height:1.15;letter-spacing:-.035em}
-.stats span{display:flex;align-items:center;gap:5px;font-size:var(--t-xs);color:var(--muted)}.stats span .ic{width:14px;height:14px}.stats .alive span .ic{color:var(--tint)}.stats .gilt2 span .ic{color:var(--gold)}
-.stats a>.ic{position:absolute;top:22px;right:12px;width:12px;height:12px;color:var(--faint)}
-@media(min-width:560px) and (max-width:1099px){.stats{grid-template-columns:repeat(4,1fr)}.stats a:nth-child(n)::before{content:none}}
 .bar{height:6px;border-radius:var(--r-full);background:var(--fill2);overflow:hidden;margin:6px 14px 0}.bar i{display:block;height:100%;border-radius:inherit;background:var(--ink);animation:fill .9s var(--ease) .1s backwards}@keyframes fill{from{transform:translateX(-101%)}}@keyframes rise{from{transform:scaleY(0)}}
-.note{margin:10px 14px 0;font-size:var(--t-xs);color:var(--ink2)}.mhero .btn{margin:16px 14px 0;width:calc(100% - 28px)}
+.note{margin:10px 14px 0;font-size:var(--t-xs);color:var(--ink2)}.me .mdate{margin:12px 0 0}.me .mdate .ic{width:15px;height:15px}
 .hrow .more{display:flex;align-items:center;gap:4px;min-height:44px;margin:-12px -6px -12px 0;padding:0 6px;font-size:15px;color:var(--muted);border-radius:var(--r-sm)}.hrow .more .ic{width:11px;height:11px}.hrow .more.dn{color:var(--ink)}
 /* medals: a coin is a photograph in a struck ring. Gold and colour once earned; before that the ring fills as the chapter does */
 .coin{position:relative;display:block;aspect-ratio:1;width:100%;border-radius:50%;isolation:isolate}

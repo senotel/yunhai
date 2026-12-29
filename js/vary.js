@@ -4,7 +4,7 @@
 import { shuffle, options, close, SHOWN } from './exercises.js';
 export const kind = s => s.type === 'gq' && s.q ? 'gq:' + s.q : s.type;
 // steps that teach or tell: nothing is taken past them, and they are not taken past anything
-const FIXED = new Set([...SHOWN, 'arrive', 'begin', 'goal', 'show', 'turn', 'two', 'fuse', 'same', 'sky', 'whole', 'snap', 'swap', 'after', 'tune', 'duel', 'do', 'name', 'slot', 'payoff', 'question', 'caption', 'write']);
+const FIXED = new Set([...SHOWN, 'arrive', 'begin', 'goal', 'show', 'turn', 'two', 'fuse', 'same', 'sky', 'whole', 'snap', 'swap', 'after', 'tune', 'duel', 'do', 'name', 'slot', 'mist', 'wait', 'flick', 'pull', 'wheel', 'doors', 'socket', 'hinge', 'payoff', 'question', 'caption', 'write']);
 // One matching board at a time. A second board with other words is an activity of its own, later on; the same words again are not.
 const boards = q => { const out = [], late = []; for (const s of q) { if (s.type !== 'pairs' || !s.more) { out.push(s); continue; } const { more, ...one } = s; out.push(one); const had = new Set(s.ks); for (const m of more) if (m.ks.filter(k => !had.has(k)).length > 2) { m.ks.forEach(k => had.add(k)); late.push([out.length, { type: 'pairs', ks: m.ks, right: m.right, ...(m.mode === 'wm' ? { see: 1 } : {}) }]); } }
   late.reverse().forEach(([at, s]) => out.splice(Math.max(1, Math.min(at - 4, out.length)), 0, s)); return out; };
