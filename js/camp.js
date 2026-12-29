@@ -87,7 +87,7 @@ export const steps = k => ({
   ...meet(k, alive),
   begin(st, _, el, foot) {
     // under the introduction, and there for whoever closed it: the mark, and the way in again
-    el.innerHTML = `<button class="bgagain" aria-label="Start the introduction"><i class="ymk" aria-hidden="true"></i></button><h1 class="mid">An introduction to Chinese</h1>`;
+    el.innerHTML = `<button class="bgagain" aria-label="Start the introduction"><i class="ymk" aria-hidden="true"></i></button><h1 class="bgmid">An introduction to Chinese</h1>`;
     const roll = () => import('./begin.js').then(m => { if (el.isConnected) m.opening({ done: () => { if (el.isConnected) k.next(); }, left: () => { if (el.isConnected) $('.quit')?.click(); } }); }, () => k.next()); k.cont(foot, 'Start'); $('.go', foot).onclick = roll; el.firstChild.onclick = roll; roll();
   },
   arrive(st, _, el, foot) {

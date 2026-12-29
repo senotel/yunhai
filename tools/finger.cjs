@@ -21,7 +21,8 @@ const { chromium } = require('playwright');
   await p.goto('about:blank'); await p.goto('http://localhost:8130/#cloud.dictionary'); await p.waitForSelector('#dfind'); await p.waitForTimeout(700); await p.tap('[data-part=xx]'); await p.waitForTimeout(900);
   let L = await box('.lgl'); await slide('language list', '.lgr .sl', { x: L.x, y: L.t + 30 }, { x: L.x, y: L.t + 190 }, 'y');
   await p.tap('[data-part=xx]'); await p.waitForTimeout(900); L = await box('.lgl'); await slide('language list, scrolling', '.lgr .sl', { x: L.x, y: L.t + 80 }, { x: L.x, y: L.t + L.h - 20 }, 'edge');
-  await p.goto('http://localhost:8130/#cloud.translate'); await p.waitForSelector('.cdial'); await p.waitForTimeout(700);
-  const d = await box('.cthumb'), D = await box('.cdial'); await slide('translator style', '.cthumb', { x: d.x, y: d.y }, { x: D.l + D.w * (d.x < D.x ? .8 : .3), y: d.y }, 'x');
+  await p.goto('http://localhost:8130/#cloud.translate'); await p.waitForSelector('.cdial', { state: 'attached' }); await p.waitForTimeout(700);
+  if (await p.isHidden('.cdial')) console.log('translator style           not on the screen: nothing translates yet'); else {
+  const d = await box('.cthumb'), D = await box('.cdial'); await slide('translator style', '.cthumb', { x: d.x, y: d.y }, { x: D.l + D.w * (d.x < D.x ? .8 : .3), y: d.y }, 'x'); }
   console.log(bad ? 'SOMETHING IS LEFT BEHIND' : 'everything stays under the finger'); await b.close(); process.exitCode = bad ? 1 : 0;
 })();

@@ -2,6 +2,7 @@
 // (a card named "wait" once grew to the height of the screen).
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
 import { readFileSync, readdirSync } from 'node:fs';
 test('no class is laid out by two style sheets', () => {
   const at = {};
@@ -40,4 +41,9 @@ test('a state given while the app runs is never the name of a ready-made piece',
   for (const [, sel, body] of css.matchAll(/([^{}]+)\{([^{}]*)\}/g)) if (/(^|;)\s*(box-shadow|padding|border-radius)/.test(body)) for (const x of sel.split(',')) { const m = /^\s*\.([\w-]+)\s*$/.exec(x); if (m) piece.add(m[1]); }
   for (const f of readdirSync('js').filter(f => f.endsWith('.js'))) for (const [, a] of readFileSync('js/' + f, 'utf8').matchAll(/classList\.(?:add|toggle|remove)\('([\w-]+)'/g)) if (piece.has(a)) bad.add(f + ': ' + a);
   assert.deepEqual([...bad], []);
+});
+test('nothing the introduction styles by a bare class is used anywhere else', () => {
+  const css = fs.readFileSync(new URL('../css/begin.css', import.meta.url), 'utf8').replace(/\/\*[\s\S]*?\*\//g, ''), own = new Set([...css.matchAll(/([^{}]+)\{/g)].flatMap(m => m[1].split(',')).map(s => s.trim().match(/^\.([\w-]+)$/)?.[1]).filter(Boolean)), dir = new URL('../js/', import.meta.url), bad = [];
+  for (const f of fs.readdirSync(dir)) { if (!f.endsWith('.js') || f.startsWith('begin')) continue; for (const [, c] of fs.readFileSync(new URL(f, dir), 'utf8').matchAll(/class="([^"$]*)/g)) for (const x of c.split(/\s+/)) if (own.has(x) && !/^bg(again|mid)$/.test(x)) bad.push(`${f} .${x}`); }
+  assert.deepEqual([...new Set(bad)], []);
 });
