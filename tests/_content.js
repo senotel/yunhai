@@ -114,7 +114,8 @@ function checkStep(s, u, th, where, taught) {
   if (s.type === 'say') { gated('says'); perm(s.opts, 2, where); uniq(u.says[s.n].o.map(plain), where); }
   if (s.type === 'note') { gated('notes'); assert.equal(typeof u.notes[s.n].a, 'boolean', where); }
   if (s.type === 'type' || s.type === 'spell') {
-    const others = holds(s.keys, [...w.w], where); uniq(others, where);
+    const others = holds(s.keys, [...w.w], where), twice = new Set(w.w).size < w.w.length ? 1 : 0;   // a word like 姥姥 needs one key twice, so one wrong key stands twice too and gives nothing away
+    assert.equal(new Set(others).size, others.length - twice, where + ' repeats a choice');
     assert.ok(s.keys.length <= 8 && others.length >= 3 && !others.some(c => w.w.includes(c)), where);
     if (s.type === 'spell') assert.equal(words.filter(v => v.g === w.g).length, 1, `${where}: “${w.g}” has two answers`);
   }

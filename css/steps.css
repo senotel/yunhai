@@ -3,7 +3,7 @@
 .stim{margin-block:auto;display:grid;gap:var(--sp-4);justify-items:start;width:100%}.stim.mid{justify-items:center;text-align:center}
 .stim~.opts,.stim~.keys{margin-top:0}
 .prompt{font-size:var(--t-md);line-height:1.45;color:var(--ink2)}.qq{font-size:var(--t-md);line-height:1.45;color:var(--ink2)}.qq.big{font-size:var(--t-xl);line-height:1.3;letter-spacing:-.02em;color:var(--ink);text-wrap:balance}
-.qline{display:flex;gap:14px;align-items:center;font-size:var(--t-md);line-height:1.4}.qline p{flex:1}
+.qline{display:flex;gap:14px;align-items:center;font-size:var(--t-md);line-height:1.4}.qline p{flex:1}.qmid{align-self:stretch;width:100%}.qmid p{text-align:center;text-wrap:balance}
 .ears{display:flex;gap:14px}
 
 /* A lone word as the hero: characters large, pinyin a quiet caption */
@@ -168,11 +168,11 @@ html,body{overscroll-behavior:none}
 .cparts{display:flex;gap:10px;justify-content:center;align-items:baseline;flex-wrap:wrap;margin:2px 0 8px;font-size:15px;color:var(--muted)}.cparts b{font-family:var(--zh);font-size:20px;font-weight:400;color:var(--ink);margin-right:2px}.cparts i{font-style:normal;color:var(--muted)}
 .hidc{display:inline-block;width:.86em;height:.86em;margin:0 .04em;vertical-align:-.08em;border-radius:.16em;background:color-mix(in srgb,var(--ink) 12%,transparent)}
 .wsent{margin:0 0 10px}.wsent .en{margin:4px 0 0}
-.wrs .wsent{font-size:.82em;margin-bottom:4px}.wrs .wsent .tok b{font-size:.82em}.wrs .wordhead{margin:0}.wrs .wordhead h2{font-size:26px}.wrs>.gl{display:none}.wrs .wn{margin:0 0 4px}.wrs .pad{width:min(250px,66vw,30vh)}
+.wrs .wsent{font-size:.82em;margin-bottom:4px}@media(max-height:640px){.wrs .wsent .tok b{font-size:.82em}}.wrs .wordhead{margin:0}.wrs .wordhead h2{font-size:26px}.wrs>.gl{display:none}.wrs .wn{margin:0 0 4px}.wrs .pad{width:min(280px,74vw,36vh)}
 
 
 /* ---------- role-play inside a dialogue ---------- */
-.rp{margin:14px 0 8px;padding:14px;border-radius:var(--r-lg);background:var(--card);box-shadow:var(--sh-1)}
+.rp{scroll-margin-bottom:16px;margin:14px 0 8px;padding:14px;border-radius:var(--r-lg);background:var(--card);box-shadow:var(--sh-1)}
 .rp .cue{margin:0 0 14px;font-size:16px;line-height:1.35;font-weight:500}.rpn{margin:14px 0 0;font-size:14px;color:var(--ink2)}.rpn:empty{display:none}
 .rpo{display:grid;gap:11px}.rpb{display:block;width:100%;text-align:left;padding:10px 12px;border-radius:var(--r-md);background:var(--solid);box-shadow:var(--ring),0 2px 0 1px var(--lip1)}.rpb.dn{transform:translateY(2px);box-shadow:var(--ring)}.rpb.no{opacity:.4;text-decoration:line-through}
 
@@ -208,7 +208,7 @@ html,body{overscroll-behavior:none}
 /* an answer too long for the sheet gives the arrow a strip of its own: it never lies over a word or a button */
 /* one that is only a line too long gets that line */
 .foot.result.snug{max-height:min(calc(68dvh + 40px),680px)}.foot.result.snug.fits .res{max-height:min(calc(68dvh - 76px),564px)}
-.foot.result:not(.fits):not(.low) .res{max-height:min(calc(68dvh - 152px),488px);margin-bottom:36px}
+.foot.result:not(.fits):not(.low) .res{max-height:min(calc(68dvh - 152px),488px);margin-bottom:36px}.foot.result.no{max-height:min(78dvh,680px)}.foot.result.no:not(.fits):not(.low) .res{max-height:min(calc(78dvh - 152px),528px)}
 /* the opening question stands in the middle, like the word it leads to */
 .hookc,.hookh{text-align:center}
 /* English with Chinese in it: a Chinese word never breaks across two lines */
@@ -217,8 +217,8 @@ html,body{overscroll-behavior:none}
 .is-gram .step{gap:20px}.gtop{display:flex;align-items:center;justify-content:space-between;margin-bottom:-6px}.gtop .kick,.gtop .gxp{margin:0}.is-gram .step{gap:18px}.full .gxp{margin:12px 8px 0 0}.full .ans1+.fl{margin-top:8px}
 .shape{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .shape span{padding:8px 12px;border-radius:var(--r-md);font-size:18px;line-height:1.3;color:var(--ink2);background:var(--fill)}
-.shape .key,.shape .may{font:500 26px/1.2 var(--zh);color:var(--ink);background:var(--fill2)}.shape .key{background:var(--ink);color:var(--paper)}
-.guse{padding:18px;display:grid;gap:4px}.guse small{color:var(--ink2);font-size:var(--t-sm)}.guse.us1 small{color:var(--tint);font-weight:600}
+.shape .key,.shape .may{font:500 26px/1.2 var(--zh);color:var(--ink);background:var(--fill2)}.shape .key{background:var(--ink);color:var(--paper)}.shape:has(>:nth-child(5)){gap:4px;flex-wrap:nowrap}.shape:has(>:nth-child(5)) span{padding:8px;font-size:16px;white-space:nowrap}.shape:has(>:nth-child(5)) :is(.key,.may){font-size:23px}
+.guse{padding:18px;display:grid;gap:4px}.guse small{color:var(--ink2);font-size:var(--t-sm)}.guse.us1 small{color:var(--tint);font-weight:600}.guse.us0 h2{margin:0}.is-gq .opts:not(.zhs):not(:has(.zh))>button{text-align:center;padding-inline:44px}
 .guse .gh{font-size:17px;color:var(--ink2)}.guse .gh b{font:500 22px/1.3 var(--zh);color:var(--ink)}.guse h2{font-size:var(--t-xl);font-weight:500;letter-spacing:-.022em;margin:0 0 10px}
 .guse .egl{padding-top:14px;border-top:.5px solid var(--line)}
 .gexp{display:grid;gap:26px;padding-top:4px}.gexp .pat{font:500 34px/1.25 var(--zh);margin:0}.gexp .lead{margin:-20px 0 0;color:var(--ink2)}.gexp section{display:grid;gap:10px}.gexp h3{margin:0}

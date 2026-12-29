@@ -9,12 +9,12 @@
 //   socket  another word set into a line: it holds, or it is pushed out again
 //   hinge   the connecting word is the pin of a hinge: turn it, and the second half that swings round is another one
 // Everything a finger does here a tap and the keyboard do too. An answer is given inside the scene, so no sheet comes up over it.
-import { $, $$, D, esc, line, plain, say } from './core.js';
+import { $, $$, D, esc, line, photo, plain, say } from './core.js';
 import { state } from './store.js';
 import { speak, read1 } from './audio.js';
 import { sfx } from './sfx.js';
 import { icon } from './icons.js';
-import { isPunct, shuffle } from './exercises.js';
+import { isPunct, openPic, shuffle } from './exercises.js';
 import { mark } from './learn-memory.js';
 import { noteAnswer } from './activity.js';
 import { awake } from './awake.js';
@@ -37,8 +37,8 @@ export function ago(ms) {
 // The one true line at the end: what was only sound at the start, and how long ago. Nothing when nothing was
 // a sentence never leaves one lonely character on its last row: a little smaller if that makes it one row, else rows of even length
 export function even(root) {
-  for (const z of root.querySelectorAll('.zh')) {
-    const rows = () => { const r = []; for (const t of z.children) { const y = t.offsetTop + t.offsetHeight; if (!r.length || y - r.at(-1).y > 6) r.push({ y, n: 0 }); r.at(-1).n += (t.textContent.match(/[\u4e00-\u9fff]/g) || []).length; } return r; };
+  for (const z of root.querySelectorAll('.zh,.tch-line')) {
+    const rows = () => { const r = []; for (const t of z.children) { if (t.tagName === 'I') continue; const y = t.offsetTop + t.offsetHeight; if (!r.length || y - r.at(-1).y > 6) r.push({ y, n: 0 }); r.at(-1).n += (t.textContent.match(/[\u4e00-\u9fff]/g) || []).length; } return r; };
     let r = rows(); if (r.length < 2 || r.at(-1).n > 2 && r.at(-1).n * 2 >= r[0].n) continue; const px = parseFloat(getComputedStyle(z).fontSize), w = z.offsetWidth, n = r.length;
     for (const s of [.92, .85, .78, ...(px > 40 ? [.72, .66] : [])]) { z.style.fontSize = `${px * s}px`; if (rows().length < n) break; } if (rows().length < n) { if (rows().length > 1) even(z.parentNode); continue; } z.style.fontSize = '';
     for (let x = w - 6; x > w * .45; x -= 6) { z.style.maxWidth = `${x}px`; r = rows(); if (r.length > n) { z.style.maxWidth = `${x + 6}px`; break; } }
@@ -103,20 +103,20 @@ export const touch = k => {
   // the voice, with the button beside it lit while it speaks
   const tell = (el, text, btn) => { if (gone(el)) return Promise.resolve(); btn?.classList.add('on'); return speak(text).catch(() => {}).then(() => btn?.classList.remove('on')); };
   // the place itself stands behind the step; another one only when the step names it
-  const inPlace = (el, art) => { const pane = el.parentNode; pane.classList.add('tch-cine'); if (!art || document.querySelector('#bd')?.dataset.art === art) { if (!document.querySelector('#bd')) pane.classList.add('tch-bare'); return null; } const b = document.createElement('div'); b.className = 'tch-pic'; b.innerHTML = '<canvas aria-hidden="true"></canvas>'; pane.prepend(b); alive(el, b.firstChild, art).then(s => { b.scene = s; }); return b; };
+  const inPlace = (el, art, pic) => { const pane = el.parentNode; pane.classList.add('tch-cine'); if (pic) { const at = openPic(k.run().unit, { pic }); if (at) { const b = document.createElement('div'); b.className = 'tch-pic'; b.innerHTML = photo(at); pane.prepend(b); return b; } } if (!art || document.querySelector('#bd')?.dataset.art === art) { if (!document.querySelector('#bd')) pane.classList.add('tch-bare'); return null; } const b = document.createElement('div'); b.className = 'tch-pic'; b.innerHTML = '<canvas aria-hidden="true"></canvas>'; pane.prepend(b); alive(el, b.firstChild, art).then(s => { b.scene = s; }); return b; };
   // Has the learner met this word? One of the course that has no card yet is still sound. Words below the course are taken as read, names are not
   const met = t => { const r = k.run(), camp = r.u?.camp, w = camp ? D.camp?.words[t] : D.byWord[t]; return isPunct(t) || (w && (camp || !w.camp) ? !!state.cards[w.k]?.g || (r.q || []).slice(0, r.i).some(s => s.type === 'word' && s.k === w.k) : !camp); };
 
   return {
     /* ---------- a line in the cloud ---------- */
     mist(st, _, el, foot) {
-      const s = st.s, text = plain(s), pane = el.parentNode, pay = st.m === 'pay', n = [...text].filter(c => !isPunct(c)).length, run = k.run(), pic = inPlace(el, st.art);
+      const s = st.s, text = plain(s), pane = el.parentNode, pay = st.m === 'pay', n = [...text].filter(c => !isPunct(c)).length, run = k.run(), pic = inPlace(el, st.art, st.pic);
       const cv = document.createElement('canvas'); cv.className = 'tch-fog'; cv.setAttribute('aria-hidden', 'true'); el.before(cv);
       const fog = pay ? [] : [...new Set(s.t.filter(t => !met(t)))], tok = (t, i) => pay ? '' : `<b class="tch-w${isPunct(t) ? ' tch-pu' : ''}" data-i="${i}">${esc(t)}</b>`;
       // a mark never stands at the head of a row
       const words = s.t.reduce((a, t, i) => { if (isPunct(t) && a.length) a[a.length - 1] += tok(t, i); else a.push(tok(t, i)); return a; }, []).map(h => `<span>${h}</span>`).join('');
       el.innerHTML = `${k.ask(esc(st.h || (pay ? 'The same voice' : 'Someone is talking to you')))}<div class="tch-mist${pay ? ' tch-pay' : ''}">${pay ? `<div class="tch-read" style="--n:${cap(n, 3, 7)}">${line(s, { mark: -1 })}</div>` : `<button class="tch-line" lang="zh-CN" style="--n:${cap(n, 3, 7)}" aria-label="Wipe the cloud away">${words}<i class="tch-tip"></i></button>`}<p class="tch-en" hidden>${esc(s.e)}</p><p class="tch-true" hidden></p></div>${pay ? `<div class="tch-ask"></div>` : ''}`;
-      foot.innerHTML = ''; if (pay) even(el); const box = $('.tch-mist', el), F = cloud(cv, pay ? { c: -.4, y: .5, h: .2, low: .86 } : { c: 1, y: .46, h: .42, low: -.4 }); let tries = 0; const tint = setInterval(() => { const c = light(pic); if (c) F.tone(c); if (c && tries > 2 || ++tries > 20 || !pane.isConnected) clearInterval(tint); }, 250); const now = light(pic); if (now) F.tone(now);
+      foot.innerHTML = ''; even(el); const box = $('.tch-mist', el), F = cloud(cv, pay ? { c: -.4, y: .5, h: .2, low: .86 } : { c: 1, y: .46, h: .42, low: -.4 }); let tries = 0; const tint = setInterval(() => { const c = light(pic); if (c) F.tone(c); if (c && tries > 2 || ++tries > 20 || !pane.isConnected) clearInterval(tint); }, 250); const now = light(pic); if (now) F.tone(now);
       if (pay) return payoff(); st.fog = fog.filter(t => !isPunct(t));
       const lineEl = $('.tch-line', el), bs = $$('.tch-w', lineEl), mine = bs.filter(b => fog.includes(b.dataset.i && s.t[b.dataset.i]) && !b.matches('.tch-pu')), seen = new Map(mine.map(b => [b, 0])), wind = breeze(); let on = false, over = false, last = null;
       const all = mine.length ? mine : bs.filter(b => !b.matches('.tch-pu')); if (!mine.length) all.forEach(b => seen.set(b, 0));
@@ -152,10 +152,11 @@ export const touch = k => {
 
     /* ---------- a moment that waits ---------- */
     wait(st, _, el, foot) {
-      const pane = el.parentNode, pic = inPlace(el, st.art), order = st.ord ||= shuffle(st.o.map((_, i) => i)), hear = st.hear; let slips = 0, busy = true;
+      const pane = el.parentNode, pic = inPlace(el, st.art, st.pic), order = st.ord ||= shuffle(st.o.map((_, i) => i)), hear = st.hear; let slips = 0, busy = true;
       const bub = (s, cls) => `<div class="tch-they ${cls}"><div class="tch-say">${line(s, { mark: -1 })}<p>${esc(s.e)}</p></div>${say(plain(s), 'Hear it again')}</div>`;
       el.innerHTML = `${k.ask(esc(st.q))}<div class="tch-scene">${hear ? bub(hear, 'tch-first') : ''}<div class="tch-you"><div class="tch-slot" aria-live="polite"><i></i><span></span><b class="tch-ghost" aria-hidden="true">${st.o.map(x => `<em>${line(x.s, { mark: -1 })}<p>${esc(x.s.e)}</p></em>`).join('')}</b></div></div><div class="tch-re"></div></div><div class="tch-low"><p class="tch-note" aria-live="polite" hidden></p><div class="tch-tray">${order.map(i => `<button class="tch-line1" data-i="${i}">${line(st.o[i].s, { mark: -1 })}</button>`).join('')}</div></div>`;
       foot.innerHTML = ''; even(el); const slot = $('.tch-slot', el), into = $('span', slot), re = $('.tch-re', el), note = $('.tch-note', el), tray = $('.tch-tray', el), bs = $$('.tch-line1', tray);
+      { const zs = bs.map(b => $('.zh', b)), px = Math.min(...zs.map(z => parseFloat(getComputedStyle(z).fontSize))); zs.forEach(z => { z.style.fontSize = px + 'px'; }); }   // the answers of one screen are set in one size
       const halt = on => { pane.classList.toggle('tch-stop', on); document.querySelector('#bd')?.classList.toggle('tch-frozen', on); if (pic) on ? pic.scene?.rest?.() : pic.scene?.wake?.(); else holdScene(on); }, lean = to => { const p = pic || document.querySelector('#bd .bdp'); if (p && !calm()) p.animate([{ transform: 'none' }, { transform: to, offset: .4 }, { transform: 'none' }], { duration: 1700, easing: 'cubic-bezier(.3,0,.2,1)' }); };
       // a long talk on a short phone: the place of the answers, empty now, is given to the talk
       const snug = on => { const low = $('.tch-low', el); low.classList.remove('tch-snug'); if (!on) return; let p = el; while (p && p.scrollHeight <= p.clientHeight + 1) p = p.parentElement; if (p || low.getBoundingClientRect().top + 84 > innerHeight - 74) low.classList.add('tch-snug'); };
@@ -179,7 +180,7 @@ export const touch = k => {
     /* ---------- a word like a drop of water ---------- */
     pull(st, _, el, foot) {
       const w = st.w, of = st.of, n = of.map(x => [...x.z].length), sound = x => read1(x.z || x.w, x.p);
-      el.innerHTML = `${k.ask(esc(st.h || 'Pull it apart'))}<button class="tch-drop" aria-label="${esc(w.w)}. Pull it apart"><svg aria-hidden="true"><defs><linearGradient id="tchg" x1="0" y1="0" x2="0" y2="1"><stop class="tch-g1"/><stop class="tch-g2" offset=".5"/><stop class="tch-g3" offset="1"/></linearGradient></defs><g><path class="tch-sh"/><path class="tch-bo"/><path class="tch-ri"/></g></svg>${of.map(x => `<span class="tch-half" lang="zh-CN"><b>${esc(x.z)}</b><small lang="en">${esc(x.e)}</small></span>`).join('')}</button><p class="tch-whole"><b>${esc(w.e)}</b><span hidden>${of.map(x => `${zh(x.z)} ${esc(x.e)}`).join('<i>+</i>')}</span></p>`;
+      el.innerHTML = `${k.ask('Pull it apart')}<button class="tch-drop" aria-label="${esc(w.w)}. Pull it apart"><svg aria-hidden="true"><defs><linearGradient id="tchg" x1="0" y1="0" x2="0" y2="1"><stop class="tch-g1"/><stop class="tch-g2" offset=".5"/><stop class="tch-g3" offset="1"/></linearGradient></defs><g><path class="tch-sh"/><path class="tch-bo"/><path class="tch-ri"/></g></svg>${of.map(x => `<span class="tch-half" lang="zh-CN"><b>${esc(x.z)}</b><small lang="en">${esc(x.e)}</small></span>`).join('')}</button><p class="tch-whole"><b>${esc(w.e)}</b><span hidden>${of.map(x => `${zh(x.z)} ${esc(x.e)}`).join('<i>+</i>')}${st.h ? `<em>${esc(st.h)}</em>` : ''}</span></p>`;
       foot.innerHTML = ''; const box = $('.tch-drop', el), g = $('g', box), ps = $$('path', box), hs = $$('.tch-half', box), low = $('.tch-whole', el); let W = 0, f = 80, d = 0, v = 0, goal = null, broke = false, held = new Map(), at0 = 0, from = 0, raf = 0, last = 0, shiver = 0, shAt = 0, ended = false, says = Promise.resolve(), tapped = false, far = 0;
       const size = () => { W = box.clientWidth; f = Math.min(96, (W - 14) / (n[0] + n[1] + 2.2), box.clientHeight * .42); box.style.setProperty('--f', f + 'px'); g.setAttribute('transform', `translate(${W / 2} ${box.clientHeight * .44})`); draw(); }, most = () => (W - (n[0] + n[1] + .5) * f) / 2 - 6, snap = () => Math.min(f * .6, most() * .8);
       const draw = () => { const q = shiver * Math.sin((performance.now() - shAt) / 46) * Math.exp(-(performance.now() - shAt) / 190), p = drop(n, f, d, broke ? q : 0), c = (n[0] - n[1]) * f / 2; ps.forEach(x => x.setAttribute('d', p)); hs.forEach((h, i) => { h.style.transform = `translate(${W / 2 + (i ? c + d + n[1] * f / 2 : c - d - n[0] * f / 2)}px,${box.clientHeight * .44}px)`; }); };
@@ -196,7 +197,6 @@ export const touch = k => {
       box.onpointerup = box.onpointercancel = e => { if (!held.delete(e.pointerId)) return; if (held.size) { at0 = reach(); from = broke ? d : d / .62; return; } if (far > 5) shut(); };
       box.onclick = e => { if (far > 5 && e.detail) { far = 0; return; } far = 0; if (broke) { tapped = false; shut(); return; } tapped = true; split(); spring(Math.min(most(), f * .82), 170, 15); says.then(() => { if (tapped) { tapped = false; shut(); } }); };
       box.oncontextmenu = e => e.preventDefault(); new ResizeObserver(() => { if (el.isConnected) size(); }).observe(box); size(); wait(350).then(() => tell(el, sound(w)));
-      setTimeout(() => { if (!held.size && !broke && !ended && !gone(el) && !calm()) { spring(f * .2, 90, 12, () => spring(0, 160, 14)); } }, 2600);
     },
 
     /* ---------- the way the voice moved ---------- */
@@ -223,11 +223,11 @@ export const touch = k => {
     wheel(st, _, el, foot) {
       const o = st.o, at = st.a.indexOf(null), fixed = st.a.filter(Boolean).join(''), most = Math.max(...o.map(x => [...x.z].length)), n = [...fixed].length + most, two = n > 9, need = Math.max(2, Math.min(o.length, st.need || 2)), had = new Set([0]);
       const fx = a => a.length ? `<b lang="zh-CN">${esc(a.join(''))}</b>` : '';
-      el.innerHTML = `${k.ask(esc(st.h || 'Turn it'))}<div class="tch-wheel${two ? ' tch-two' : at ? ' tch-la' : ' tch-ra'}" style="--n:${two ? Math.max([...fixed].length, most) : n};--m:${most}"><i class="tch-lens"></i>${fx(st.a.slice(0, at))}<div class="tch-roll" tabindex="0" role="listbox" aria-label="${esc(st.h || 'Turn it')}" lang="zh-CN">${o.map((x, i) => `<button role="option" tabindex="-1" data-i="${i}" aria-selected="${!i}">${esc(x.z)}</button>`).join('')}</div>${fx(st.a.slice(at + 1))}</div><p class="tch-we" aria-live="polite">${esc(o[0].s.e)}</p><p class="tch-cnt"><b class="num">1</b> <span>sentence</span></p>`;
+      el.innerHTML = `${k.ask(esc(st.h || 'Turn it'))}<div class="tch-wheel${two ? ' tch-two' : at ? ' tch-la' : ' tch-ra'}" style="--n:${two ? Math.max([...fixed].length, most) : n};--m:${most}"><i class="tch-lens"></i>${fx(st.a.slice(0, at))}<div class="tch-roll" tabindex="0" role="listbox" aria-label="${esc(st.h || 'Turn it')}" lang="zh-CN">${o.map((x, i) => `<button role="option" tabindex="-1" data-i="${i}" aria-selected="${!i}">${esc(x.z)}</button>`).join('')}</div>${fx(st.a.slice(at + 1))}</div><p class="tch-we" aria-live="polite">${esc(o[0].s.e)}</p><p class="tch-cnt"><b class="num">1</b> <span>of ${need}</span></p>`;
       foot.innerHTML = ''; const rol = $('.tch-roll', el), its = $$('button', rol), en = $('.tch-we', el), cnt = $('.tch-cnt', el); let now = 0, near = 0, t = 0, free = false;
       const box = $('.tch-wheel', el), sit = i => box.style.setProperty('--dx', two ? 0 : (most - [...o[i].z].length) / 2 * (at ? 1 : -1) * .98 + 'em'); sit(0);   // the whole line stays in the middle, however long the word in it is
       const h = () => its[0].offsetHeight || 1, shape = () => { const H = h(); its.forEach((b, i) => { const x = i - rol.scrollTop / H; b.style.transform = calm() ? 'none' : `perspective(420px) rotateX(${cap(-x * 28, -74, 74)}deg) scale(${1 - Math.min(.24, Math.abs(x) * .11)})`; b.style.opacity = Math.max(.1, 1 - Math.abs(x) * .6); }); };
-      const rest = () => { const i = cap(Math.round(rol.scrollTop / h()), 0, o.length - 1); if (i === now || gone(el)) return; now = i; its.forEach((b, j) => b.setAttribute('aria-selected', j === i)); en.textContent = o[i].s.e; if (!calm()) en.animate([{ opacity: 0, transform: 'translateY(6px)' }, { opacity: 1, transform: 'none' }], { duration: 260 }); if (!had.has(i)) { had.add(i); $('b', cnt).textContent = had.size; $('span', cnt).textContent = 'sentences'; pop($('b', cnt), 1.3); } tell(el, plain(o[i].s)).then(() => { if (!free && had.size >= need && !gone(el)) { free = true; done(foot); } }); };
+      const rest = () => { const i = cap(Math.round(rol.scrollTop / h()), 0, o.length - 1); if (i === now || gone(el)) return; now = i; its.forEach((b, j) => b.setAttribute('aria-selected', j === i)); en.textContent = o[i].s.e; if (!calm()) en.animate([{ opacity: 0, transform: 'translateY(6px)' }, { opacity: 1, transform: 'none' }], { duration: 260 }); if (!had.has(i)) { had.add(i); $('b', cnt).textContent = had.size; $('span', cnt).textContent = `of ${Math.max(need, had.size)}`; pop($('b', cnt), 1.3); } tell(el, plain(o[i].s)).then(() => { if (!free && had.size >= need && !gone(el)) { free = true; done(foot); } }); };
       rol.onscroll = () => { shape(); const i = Math.round(rol.scrollTop / h()); if (i !== near) { near = i; sit(cap(i, 0, o.length - 1)); sfx('tick'); buzz(5); } clearTimeout(t); t = setTimeout(rest, 120); }; const turn = i => { if (i >= 0 && i < o.length) rol.scrollTo({ top: i * h(), behavior: calm() ? 'auto' : 'smooth' }); };
       rol.onclick = e => { const b = e.target.closest('button'); if (!b) return; if (+b.dataset.i !== near) turn(+b.dataset.i); else tell(el, plain(o[now].s)); }; rol.onkeydown = e => { const x = { ArrowDown: 1, ArrowUp: -1 }[e.key]; if (x) { e.preventDefault(); turn(near + x); } };
       // a mouse can take hold of it too

@@ -144,7 +144,8 @@
    },
    {
     "type": "word",
-    "k": "看望"
+    "k": "看望",
+    "s": "明天我要去医院看望老师。"
    },
    {
     "type": "meaning",
@@ -167,8 +168,8 @@
     "s": "去姥姥家的火车票买到了吗？",
     "opts": [
      "姥姥",
-     "生日",
-     "蛋糕"
+     "外公",
+     "妈妈"
     ]
    },
    {
@@ -181,8 +182,8 @@
     "s": "外公做的鱼最好吃。",
     "opts": [
      "外公",
-     "机场",
-     "长城"
+     "姥姥",
+     "爸爸"
     ]
    },
    {
@@ -207,7 +208,8 @@
    },
    {
     "type": "word",
-    "k": "亲切"
+    "k": "亲切",
+    "s": "新老师说话很亲切，学生们一点儿也不紧张。"
    },
    {
     "type": "pull",
@@ -259,8 +261,8 @@
     "s": "她对客人特别亲切。",
     "opts": [
      "亲切",
-     "便宜",
-     "干净"
+     "客气",
+     "安静"
     ]
    },
    {
@@ -294,7 +296,7 @@
    {
     "type": "type",
     "k": "看望",
-    "s": "我去看望外公。"
+    "s": "明天我要去医院看望老师。"
    },
    {
     "type": "hear",
@@ -396,8 +398,8 @@
     "s": "她很亲切。",
     "opts": [
      "亲切",
-     "便宜",
-     "干净"
+     "安静",
+     "年轻"
     ]
    },
    {
@@ -418,8 +420,8 @@
     "s": "你 永远 是 姥姥 的 宝贝 。 = You will always be Grandma’s darling.",
     "opts": [
      "宝贝",
-     "办法",
-     "成绩"
+     "客人",
+     "邻居"
     ]
    },
    {
@@ -456,8 +458,8 @@
     "s": "姥姥站在门口迎接我们。",
     "opts": [
      "迎接",
-     "练习",
-     "打扫"
+     "拥抱",
+     "看望"
     ]
    },
    {
@@ -486,6 +488,10 @@
       "e": "The boy looks at the old man, then at Grandma, then at you.",
       "why": "姥姥 is your mom’s mom. Her dad is 姥爷."
      }
+    ],
+    "pic": [
+     1,
+     0
     ]
    },
    {
@@ -494,8 +500,8 @@
     "s": "先让我拥抱您一下！",
     "opts": [
      "拥抱",
-     "打扫",
-     "参观"
+     "迎接",
+     "看望"
     ]
    },
    {
@@ -529,8 +535,8 @@
     "s": "你觉得我外婆怎么样？",
     "opts": [
      "外婆",
-     "天气",
-     "季节"
+     "姥爷",
+     "邻居"
     ]
    },
    {
@@ -555,7 +561,8 @@
       "e": "She taps your forehead with a chopstick.",
       "why": "客人 are guests. The people who belong to you are 亲人."
      }
-    ]
+    ],
+    "pic": "亲人"
    },
    {
     "type": "mist",
@@ -616,7 +623,7 @@
    },
    {
     "type": "pull",
-    "h": "亲 can also be a kiss",
+    "h": "The people closest to you",
     "w": {
      "w": "亲人",
      "p": "qīnrén",
@@ -626,7 +633,7 @@
      {
       "z": "亲",
       "p": "qīn",
-      "e": "close by blood; to kiss"
+      "e": "related by blood"
      },
      {
       "z": "人",
@@ -661,7 +668,6 @@
   "g4": [
    {
     "type": "wheel",
-    "h": "How happy is she?",
     "need": 3,
     "a": [
      "姥姥高兴得",
@@ -697,7 +703,6 @@
    },
    {
     "type": "wheel",
-    "h": "What is it like outside?",
     "need": 3,
     "a": [
      "外面",
@@ -730,13 +735,13 @@
    },
    {
     "type": "wait",
-    "q": "You look up from your tea. Grandma is wiping her eyes.",
+    "q": "You look up from your tea. Grandma’s eyes are wet.",
     "o": [
      {
       "s": "姥姥 ， 您 高兴 得 哭 了#2 ？ = Grandma, are you so happy that you’re crying?",
       "ok": 1,
       "r": "没有#4 ， 没有#4 ， 是 茶 太 热 了#3 ！ = No, no, it’s only that the tea is too hot!",
-      "e": "She smiles, and wipes her eyes again."
+      "e": "She smiles, and wipes her eyes."
      },
      {
       "s": "姥姥 ， 您 累 得 哭 了#2 ？ = Grandma, are you so tired that you’re crying?",
@@ -761,12 +766,11 @@
    {
     "type": "mist",
     "m": "open",
-    "h": "About the ticket",
+    "h": "Wipe the cloud away",
     "s": "有点儿累，我好不容易才买到票。"
    },
    {
     "type": "wheel",
-    "h": "What was so hard to do?",
     "need": 3,
     "a": [
      "我好不容易才",
@@ -858,7 +862,7 @@
    {
     "type": "mist",
     "m": "pay",
-    "h": "What she said about the ticket",
+    "h": "What did Lin Xiaoyu say?",
     "s": "有点儿累，我好不容易才买到票。",
     "o": [
      "A little tired. I had a hard time getting a ticket.",
@@ -886,7 +890,7 @@
    {
     "type": "type",
     "k": "看望",
-    "s": "明天我要去医院看望老师。"
+    "s": "下班以后，同事们带着鲜花去医院看望她。"
    },
    {
     "type": "cloze",
@@ -894,8 +898,8 @@
     "s": "在机场，母亲紧紧地拥抱着刚回国的儿子。",
     "opts": [
      "拥抱",
-     "打扫",
-     "参观"
+     "迎接",
+     "看望"
     ]
    },
    {
@@ -906,7 +910,7 @@
    {
     "type": "wait",
     "k": "宝贝",
-    "q": "The neighbor’s baby has just fallen asleep beside the teapot. Your phone rings, and Chen Hao is loud.",
+    "q": "The neighbor’s baby is finally asleep. Chen Hao calls, far too loud.",
     "hear": "你 在#2 做 什么 ？ = What are you doing?",
     "o": [
      {
@@ -939,6 +943,11 @@
     ]
    },
    {
+    "type": "type",
+    "k": "姥姥",
+    "s": "姥姥是妈妈的妈妈，今年七十八岁了。"
+   },
+   {
     "type": "hear",
     "k": "姥爷",
     "c": {
@@ -960,7 +969,6 @@
    },
    {
     "type": "pull",
-    "h": "Looking out for someone",
     "w": {
      "w": "看望",
      "p": "kànwàng",
@@ -980,24 +988,19 @@
     ]
    },
    {
+    "type": "spell",
+    "k": "拥抱",
+    "s": "请 给 我 一 个 拥抱 。 = Please give me a hug."
+   },
+   {
     "type": "cloze",
     "k": "宝贝",
     "s": "小女儿是全家人的宝贝，大家都特别爱她。",
     "opts": [
      "宝贝",
-     "客人",
-     "老师"
+     "亲人",
+     "外婆"
     ]
-   },
-   {
-    "type": "type",
-    "k": "姥姥",
-    "s": "姥姥是妈妈的妈妈，今年七十八岁了。"
-   },
-   {
-    "type": "spell",
-    "k": "拥抱",
-    "s": "请 给 我 一 个 拥抱 。 = Please give me a hug."
    },
    {
     "type": "type",
@@ -1058,7 +1061,7 @@
      }
     ],
     "rule": "看望 is for people you care about. 参观 is for places you look around.",
-    "h": "Both say “visit”"
+    "h": "Which “visit” is it?"
    },
    {
     "type": "wait",
@@ -1132,14 +1135,9 @@
     "h": "Where do they say it?"
    },
    {
-    "type": "cloze",
-    "k": "看望",
-    "s": "下班以后，同事们带着鲜花去医院看望他。",
-    "opts": [
-     "看望",
-     "参观",
-     "参加"
-    ]
+    "type": "gq",
+    "gid": "haoburongyi",
+    "s": "她好不容易才请到假。"
    }
   ],
   "l3": [
@@ -1159,8 +1157,8 @@
     "s": "我明天要去机场迎接亲人。",
     "opts": [
      "迎接",
-     "练习",
-     "打扫"
+     "看望",
+     "拥抱"
     ]
    },
    {
@@ -1185,15 +1183,16 @@
     "s": "亲朋好友都来参加婚礼了。",
     "opts": [
      "婚礼",
-     "厨房",
-     "护照"
+     "比赛",
+     "会议"
     ]
    },
    {
     "type": "mist",
     "m": "open",
     "h": "The music starts",
-    "s": "听，音乐响了！新人进来了！"
+    "s": "听，音乐响了！新人进来了！",
+    "pic": "新人"
    },
    {
     "type": "word",
@@ -1212,7 +1211,8 @@
      "Listen, the music! The bride and groom are coming in!",
      "Listen, the music! The new singer is coming in!",
      "The music has stopped. The bride and groom are leaving."
-    ]
+    ],
+    "pic": "新人"
    },
    {
     "type": "cloze",
@@ -1220,8 +1220,8 @@
     "s": "是啊，亲朋好友差不多都来了。",
     "opts": [
      "亲朋好友",
-     "婚礼",
-     "衣服"
+     "客人",
+     "邻居"
     ]
    },
    {
@@ -1234,8 +1234,8 @@
     "s": "新郎 紧张 得 差点儿 走错 方向 。 = The groom was so nervous that he nearly went the wrong way.",
     "opts": [
      "新郎",
-     "婚礼",
-     "音乐"
+     "客人",
+     "司机"
     ]
    },
    {
@@ -1248,8 +1248,8 @@
     "s": "让我们一起祝这对新人永远幸福！",
     "opts": [
      "新人",
-     "礼物",
-     "节日"
+     "客人",
+     "朋友"
     ]
    },
    {
@@ -1294,7 +1294,8 @@
       "e": "The groom looks at the bride. The bride looks at the cake.",
       "why": "生日快乐 is for a birthday. For a wedding, wish them 幸福."
      }
-    ]
+    ],
+    "pic": "新人"
    },
    {
     "type": "mist",
@@ -1312,7 +1313,7 @@
    {
     "type": "write",
     "k": "恭喜",
-    "c": "喜",
+    "c": "恭",
     "stage": "trace"
    },
    {
@@ -1323,7 +1324,7 @@
     "type": "write",
     "k": "恭喜",
     "c": "喜",
-    "stage": "fade"
+    "stage": "trace"
    },
    {
     "type": "spell",
@@ -1343,8 +1344,8 @@
    {
     "type": "write",
     "k": "婚礼",
-    "c": "婚",
-    "stage": "fade"
+    "c": "礼",
+    "stage": "trace"
    },
    {
     "type": "pull",
@@ -1405,8 +1406,8 @@
     "s": "新娘真漂亮，新郎看起来很紧张。",
     "opts": [
      "新郎",
-     "婚礼",
-     "音乐"
+     "客人",
+     "司机"
     ]
    },
    {
@@ -1420,7 +1421,7 @@
    {
     "type": "wait",
     "k": "握手",
-    "q": "The bride’s father held out his hand, and you kept yours behind your back. Now Chen Hao wants to know why.",
+    "q": "You kept your hand behind your back. Chen Hao wants to know why.",
     "hear": "你怎么没跟新娘的爸爸握手？",
     "o": [
      {
@@ -1447,8 +1448,8 @@
     "s": "这首歌是新娘写的。",
     "opts": [
      "新娘",
-     "礼物",
-     "音乐"
+     "客人",
+     "邻居"
     ]
    },
    {
@@ -1543,8 +1544,8 @@
     "s": "两个年轻人笑着握手。",
     "opts": [
      "握手",
-     "感冒",
-     "迟到"
+     "拥抱",
+     "唱歌"
     ]
    },
    {
@@ -1613,7 +1614,7 @@
       "s": "我 上#4 个 月 结婚 了 。 = I got married last month.",
       "r": "什么 ？ 怎么#2 没 请#2 我们 ？ = What? Why weren’t we invited?",
       "e": "Four tables turn around.",
-      "why": "上个月 with 了 says it has already happened."
+      "why": "You are not married yet. 上个月 with 了 says it has already happened."
      }
     ]
    },
@@ -1776,8 +1777,7 @@
       "why": "This is how a voice seems to you."
      }
     ],
-    "rule": "Look at the word before 上去. A word that moves goes up. 看 and 听 only say how it seems.",
-    "h": "One word, two jobs"
+    "rule": "Look at the word before 上去. A word that moves goes up. 看 and 听 only say how it seems."
    },
    {
     "type": "gram",
@@ -1850,7 +1850,6 @@
   "g3": [
    {
     "type": "socket",
-    "h": "Who cooks tonight?",
     "s": "今天的晚饭由我来做。",
     "i": "我",
     "x": [
@@ -1895,7 +1894,6 @@
    },
    {
     "type": "socket",
-    "h": "Whose sister sings?",
     "s": "由新郎的妹妹来唱。",
     "i": "新郎",
     "x": [
@@ -1958,7 +1956,6 @@
   "g5": [
    {
     "type": "hinge",
-    "h": "Turn it, and the story turns",
     "a": "姥姥 说起 以前 的 事 ， = Grandma talked about the old days",
     "o": [
      {
@@ -1995,15 +1992,14 @@
    },
    {
     "type": "hinge",
-    "h": "The child was crying, and then",
-    "a": "孩子 哭 着 哭 着 = The child was crying",
+    "a": "孩子 哭着哭着 = The child was crying",
     "o": [
      {
       "w": "就",
       "p": "jiù",
       "b": "睡着 了 。 = and then fell asleep.",
       "ok": 1,
-      "why": "就 brings what came of it, all by itself."
+      "why": "就 says it just happened, with no plan."
      },
      {
       "w": "却",
@@ -2038,7 +2034,7 @@
     "hear": "姥姥 怎么#2 不 说话 了#2 ？ = Why has Grandma stopped talking?",
     "o": [
      {
-      "s": "她 说 着 说 着 就 睡着 了 。 = She was talking, and then she fell asleep.",
+      "s": "她 说着说着 就 睡着 了 。 = She was talking, and then she fell asleep.",
       "ok": 1,
       "r": "小声 点儿#2 ， 让 她 睡 吧 。 = Quiet, let her sleep.",
       "e": "Somebody puts a coat over her shoulders."
@@ -2094,8 +2090,8 @@
     "s": "大家谈得特别热烈，把下班时间都忘了。",
     "opts": [
      "热烈",
-     "便宜",
-     "干净"
+     "紧张",
+     "安静"
     ]
    },
    {
@@ -2121,7 +2117,8 @@
       "e": "The whole office turns to look at him.",
       "why": "新人 is simply “new person”. At a wedding it is the couple, at work the newcomer."
      }
-    ]
+    ],
+    "art": "desk"
    },
    {
     "type": "type",
@@ -2134,8 +2131,8 @@
     "s": "新娘穿着白色的长裙，拉着新郎的手走进来。",
     "opts": [
      "新娘",
-     "婚礼",
-     "音乐"
+     "客人",
+     "司机"
     ]
    },
    {
@@ -2170,8 +2167,8 @@
     "s": "她考试通过了，大家都恭喜她。",
     "opts": [
      "恭喜",
-     "参观",
-     "打扫"
+     "迎接",
+     "看望"
     ]
    },
    {
@@ -2210,8 +2207,8 @@
     "s": "他一个人在国外，身边没有亲人，常常想家。",
     "opts": [
      "亲人",
-     "办法",
-     "成绩"
+     "客人",
+     "司机"
     ]
    },
    {
@@ -2277,7 +2274,6 @@
    },
    {
     "type": "socket",
-    "h": "What can a person be?",
     "s": "姥姥 对#2 客人 特别 热情 。 = Grandma is very welcoming to guests.",
     "i": "热情",
     "x": [
@@ -2307,7 +2303,6 @@
    },
    {
     "type": "socket",
-    "h": "How do they welcome you?",
     "s": "大家 热烈 欢迎 你 ！ = Everyone gives you a warm welcome!",
     "i": "热烈",
     "x": [
@@ -2343,7 +2338,8 @@
       "e": "She counts the flowers and sighs.",
       "why": "恭喜 is for something won. Nobody has to win a birthday."
      }
-    ]
+    ],
+    "art": "market"
    },
    {
     "type": "cloze",
@@ -2351,8 +2347,8 @@
     "s": "亲朋好友都劝他们俩别离婚。",
     "opts": [
      "亲朋好友",
-     "婚礼",
-     "音乐"
+     "新人",
+     "新郎"
     ]
    }
   ],
@@ -2383,7 +2379,7 @@
    },
    {
     "type": "picword",
-    "k": "握手"
+    "k": "外婆"
    },
    {
     "type": "order",
@@ -2393,9 +2389,8 @@
     ]
    },
    {
-    "type": "caption",
-    "set": 1,
-    "n": 1
+    "type": "picword",
+    "k": "姥姥"
    },
    {
     "type": "order",
@@ -2550,7 +2545,7 @@
    },
    {
     "type": "picword",
-    "k": "外婆"
+    "k": "握手"
    },
    {
     "type": "speak",

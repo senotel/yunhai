@@ -869,7 +869,7 @@
     "qcn": {"s": "qcn", "h": "Somebody asks the clerk something", "now": "The same question again", "o": ["Are you Chinese?", "You are Chinese.", "What country are you from?"]},
     "nc": {"s": "nc", "h": "A guest shakes their head at the map", "now": "They say it again", "o": ["I’m not Chinese.", "I’m Chinese too.", "I don’t know China."]},
     "yt": {"s": "yt", "h": "She turns to the man beside her", "now": "She asks once more", "o": ["Are you a teacher too?", "Are you not a teacher?", "Do you know my teacher?"]},
-    "icq": {"s": "icq", "h": "The spool goes round, and so does this", "now": "The spool comes round again", "o": ["I’m Chinese. Are you too?", "I’m Chinese. What about her?", "I’m not Chinese. Are you?"]}
+    "icq": {"s": "icq", "h": "The spool goes round, and so does this", "now": "The spool comes around again", "o": ["I’m Chinese. Are you too?", "I’m Chinese. What about her?", "I’m not Chinese. Are you?"]}
    },
    "waits": {
     "spool": {

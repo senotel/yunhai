@@ -198,7 +198,8 @@
      "bad": "他 忙 没 吃 午饭 得 。",
      "why": "得 stands right after 忙, before what it led to."
     }
-   ]
+   ],
+   "ord": "Feeling first, then 得, then what it led to."
   },
   {
    "id": "haoburongyi",
@@ -298,15 +299,15 @@
      "e": "Traffic was bad, and it took us forever to get to Grandma’s.",
      "o": [
       "好不容易",
-      "很不容易",
+      "容易",
       "不太容易"
      ],
      "oe": [
       "finally, after a lot of trouble",
-      "very hard",
+      "easy",
       "not very easy"
      ],
-     "why": "Only 好不容易 goes in front of 才 and a verb. 很不容易 describes how hard something is."
+     "why": "Only 好不容易 says it took a lot of trouble and it worked."
     },
     {
      "q": "build",
@@ -386,7 +387,8 @@
      "bad": "他 好不容易 才 没 买到 票 。",
      "why": "好不容易 needs something that worked, so 没 cannot follow it."
     }
-   ]
+   ],
+   "ord": "好不容易, then 才, then the verb."
   },
   {
    "id": "shangqu",
@@ -616,7 +618,8 @@
      "a": 0,
      "why": "走 is movement. 不 in the middle says you can’t make it up."
     }
-   ]
+   ],
+   "ord": "看上去 or 听上去 first, then how it seems."
   },
   {
    "id": "you-lai",
@@ -808,7 +811,8 @@
      "bad": "由 老师 这 个 问题 来 回答 。",
      "why": "The thing comes first, then 由 and the person."
     }
-   ]
+   ],
+   "ord": "The thing first, then 由 and the person, then the verb."
   },
   {
    "id": "zhe-zhe",
@@ -836,7 +840,7 @@
      1
     ],
     [
-     "same verb",
+     "verb",
      0
     ],
     [
@@ -848,7 +852,7 @@
      2
     ],
     [
-     "what happened",
+     "result",
      0
     ]
    ],
@@ -1011,7 +1015,8 @@
      "bad": "姥爷 就 睡着 了 听着听着 。",
      "why": "What was going on comes first, then 就 and what happened."
     }
-   ]
+   ],
+   "ord": "What was going on first, then 就 and what happened."
   }
  ]
 }

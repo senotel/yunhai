@@ -113,7 +113,7 @@ export function glue(ts, html) {
   html.forEach((h, i) => {
     if (!h) return;
     if (/^[“‘《（【]+$/.test(ts[i])) open += h;
-    else if (isPunct(ts[i]) && out.length && !open) out[out.length - 1] += h;
+    else if ((isPunct(ts[i]) || /^[们着了过]$/.test(ts[i])) && out.length && !open) out[out.length - 1] += h;   // (and 们, 着, 了, 过 never leave their word)
     else { out.push(open + h); open = ''; }
   });
   return [...out, open].filter(Boolean).map(h => `<span class="nb">${h}</span>`).join('');
@@ -124,7 +124,7 @@ export function glue(ts, html) {
 export function line(s, { hide = -1, mark = s.i ?? -1, fill = '', fix = null, off = null, fixc = null } = {}) {
   const part = (t, i, h) => fixc?.i === i && fixc.at.length < [...t].length ? h.replace(/<b>.*<\/b>/, `<b>${[...t].map((c, j) => fixc.at.includes(j) ? `<i class="fix">${esc(c)}</i>` : esc(c)).join('')}</b>`) : h;
   return `<span class="zh" lang="zh-CN">${glue(s.t, s.t.map((t, i) => i === hide ? `<span class="gap">${esc(fill) || ''}</span>`
-    : isPunct(t) ? `<span class="pu${/^[“‘《（【「『〈]+$/.test(t) ? ' o' : /^[，。、；：）》】」』〉”’]+$/.test(t) ? '' : ' m'}">${esc(t)}</span>` : part(t, i, token(t, s.p[i], 'tok' + (i === mark ? ' mark' : '') + (fix?.includes(i) && !(fixc?.i === i && fixc.at.length < [...t].length) ? ' fix' : '') + (off?.includes(i) ? ' off' : '') + (fades(D.byWord[t]?.k) ? ' kn' : ''), s.t.length > 1 && Array.isArray(D.senses[t]) ? s.m?.[i] || 0 : null))))}</span>`;
+    : isPunct(t) ? `<span class="pu${/^[“‘《（【「『〈]+$/.test(t) ? ' o' : /^[，。、；：）》】」』〉”’]+$/.test(t) ? '' : ' m'}">${esc(t)}</span>` : part(t, i, token(t, s.p[i], 'tok' + (t === '们' ? ' suf' : '') + (i === mark ? ' mark' : '') + (fix?.includes(i) && !(fixc?.i === i && fixc.at.length < [...t].length) ? ' fix' : '') + (off?.includes(i) ? ' off' : '') + (fades(D.byWord[t]?.k) ? ' kn' : ''), s.t.length > 1 && Array.isArray(D.senses[t]) ? s.m?.[i] || 0 : null))))}</span>`;
 }
 export const sentence = (s, o = {}) => `<div class="sent">${o.quiet ? '' : `<div class="says">${say(plain(s))}${o.slow ? slow(plain(s)) : ''}</div>`}<div>${line(s, o)}${o.en === false ? '' : `<p class="en">${esc(s.e)}</p>`}</div></div>`;
 

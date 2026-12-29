@@ -202,7 +202,7 @@ export function teachFirst(q, needs, needsMade = needs, seen = []) {
     const k = s.k;
     if (s.type === 'word') { shown.add(k); out.push(s); continue; }
     if (k != null && !shown.has(k) && s.type !== 'guess' && s.m !== 'open' && (needs(k) || (s.type === 'spell' || s.type === 'type') && needsMade(k))) {
-      shown.add(k); let at = Math.max(out.findLastIndex(x => x.back && x.type === 'word') + 1, out.length - 2); if (out[0] && ['lead', 'hook'].includes(out[0].type)) at = Math.max(1, at);
+      shown.add(k); let at = Math.max(out.findLastIndex(x => x.back && x.type === 'word') + 1, out.length - 2); if (out[0] && (['lead', 'hook'].includes(out[0].type) || out[0].m === 'open')) at = Math.max(1, at);
       while (at < out.length && out[at - 1]?.k === k) at++;
       out.splice(at, 0, { type: 'word', k, back: 1 });
     }
@@ -275,7 +275,7 @@ function plan(node, unit, byKey, ctx) {
     let c = cand.filter(v => v.w !== w.w && !said[v.w].has(flat(w.p)) && len(v) === len(w) && !unseen.includes(v) && !early(w, v));
     if (ctx.only && c.length < 3) c = cand.filter(v => v.w !== w.w && !said[v.w].has(flat(w.p)));   // (a listening lesson stays one: words of another length will do)
     if (!ear || c.length < 3) return meaning(w);
-    const o = take(c, 3, v => ([...v.w].some(x => w.w.includes(x)) ? -1.5 : 0) + (v.u === w.u ? 0 : .8) + rnd() * 1.5, (v, got) => got.every(x => x.w !== v.w && flat(x.p) !== flat(v.p)));
+    const o = take(c, 3, v => ([...v.w].some(x => w.w.includes(x)) ? -1.5 : 0) + (v.u === w.u ? 0 : .8) + (known.has(v.k) ? 0 : 3) + rnd() * 1.5, (v, got) => got.every(x => x.w !== v.w && flat(x.p) !== flat(v.p)));
     return o.length < 3 ? meaning(w) : { type: 'listen', k: w.k, opts: mix([w.w, ...o.map(v => v.w)]) };
   };
   // the letters are the same in every choice, only the tones differ: tones are what fades first
@@ -311,7 +311,7 @@ function plan(node, unit, byKey, ctx) {
     // A spare tile must never make a second right answer: not a word of the same kind as one in the sentence (老婆 beside 老板,
     // 骂 beside 怪), and not a small word that can simply be added (很, 也, 都). With no safe spare there is none.
     const kinds = new Set(near.map(sort)), fits = v => kinds.has(sort(v)) || ADDS.has(v.w);
-    const spare = mix(cand).filter(v => !fits(v) && !need.some(n => n.includes(v.w) || v.w.includes(n)) && !near.some(o => alike(o.g, v.g) || early(o, v))).slice(0, 8).map(v => v.w);
+    const spare = mix(cand).filter(v => !fits(v) && !need.some(n => n.includes(v.w) || v.w.includes(n)) && !near.some(o => alike(o.g, v.g) || early(o, v))).sort((a, b) => known.has(b.k) - known.has(a.k)).slice(0, 8).map(v => v.w);
     // a word that means the same as one in the sentence is never a spare tile: it would be a second right answer
     const inside = t => need.some(n => n !== t && (n.includes(t) || t.includes(n)));   // 抱 / 拥抱: either would be right
     x = x.filter(t => { const v = byWord[t]; return !inside(t) && !ADDS.has(t) && (!v || (!fits(v) && !near.some(o => o !== v && alike(o.g, v.g)))); });
@@ -320,8 +320,11 @@ function plan(node, unit, byKey, ctx) {
   const build = (w, m, s = w.s) => order(s, w.k, m, mix(safeX(w)).slice(0, m > 2 ? 2 : 1)) || (s !== w.s ? build(w, m) : null);
   // A keypad holding the word's characters among those of the words it gets confused with
   const keys = (w, size = 8) => {
-    const out = [...w.w];
+    const out = [...w.w], twin = new Set(w.w).size < out.length;
+    // first a character from each of the chapter's other words, so no two keys are a word that can be thrown out together
+    for (const v of mix(all.filter(v => v !== w && !alike(v.g, w.g) && !early(w, v)))) { if (out.length >= size) break; const c = mix([...v.w]).find(c => !out.includes(c)); if (c) out.push(c); }
     for (const c of [...safeX(w), ...mix(all.filter(v => !alike(v.g, w.g) && !early(w, v))).map(v => v.w), ...mix(cand).filter(v => !early(w, v)).map(v => v.w)].join('')) { if (out.length >= size) break; if (!out.includes(c)) out.push(c); }
+    if (twin && out.length > w.w.length + 1) out[out.length - 1] = out[w.w.length];   // 姥姥: the word's own double is not the only one
     return mix(out);
   };
   const type = (w, s = w.s) => ({ type: 'type', k: w.k, keys: keys(w), ...other(w, s) });
@@ -412,7 +415,7 @@ function plan(node, unit, byKey, ctx) {
     return list.map((st, i) => {
       const w = byKey[st.k]; unseen = all.filter(v => first[v.k] > i);
       const MAKE = {
-        word: () => said1(st, st, w), meaning: () => said1(meaning(w), st, w), listen: () => said1(listen(w), st, w), tones: () => said1(tones(w), st, w),
+        word: () => said1(st, st, w), meaning: () => said1(st.opts ? { ...st, opts: mix(st.opts) } : meaning(w), st, w), listen: () => said1(listen(w), st, w), tones: () => said1(tones(w), st, w),
         spell: () => said1(spell(w) || type(w), st, w), type: () => ({ ...type(w), s: line(st, w) }), cloze: () => ({ ...(st.opts ? { ...st, opts: mix(st.opts) } : cloze(w, line(st, w))), s: line(st, w) }),
         write: () => { const c = st.c || [...w.w].find(c => ink.has(c)); return ink.has(c) ? { ...said1(st, st, w), c, ...(st.stage === 'word' ? { all: 1 } : {}) } : said1(spell(w) || type(w), st, w); },
         order: () => { if (st.gid) return { ...st, tiles: mix(st.s.t.filter(t => !isPunct(t))) }; if (st.pic) { const p = unit.pics[st.pic[0]][st.pic[1]]; return order(p.s, wordIn(p.s), 2, [], { mode: 'pic', pic: st.pic, hint: p.hint }); } return order(st.s, st.k, 2); },

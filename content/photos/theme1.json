@@ -96,7 +96,11 @@
       "新娘",
       "亲人",
       "热烈",
-      "恭喜"
+      "恭喜",
+      "外婆",
+      "姥姥",
+      "外公",
+      "姥爷"
      ],
      "w": "亲朋好友"
     }
@@ -169,9 +173,9 @@
     "hint": "A happy baby"
    },
    "迎接": {
-    "p": 5331263,
-    "f": "60 30",
-    "hint": "Opening the door to a guest with flowers"
+    "p": 5737831,
+    "f": "52 35",
+    "hint": "Opening the door to guests with sunflowers"
    }
   }
  },

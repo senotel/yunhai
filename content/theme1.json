@@ -49,7 +49,7 @@
        "k": "外婆",
        "g": "mom’s mom (in the south)",
        "s": "很多 南方 人 把 妈妈 的 母亲 叫作 外婆 。",
-       "e": "Many southerners call their mother’s mother “waipo”.",
+       "e": "In the south, many people have another name for their mother’s mother.",
        "x": [
         "天气",
         "季节"
@@ -60,8 +60,8 @@
       {
        "k": "看望",
        "g": "to visit, to call on (a person)",
-       "s": "下班 以后 ， 同事 们 带 着 鲜花 去 医院 看望 他 。",
-       "e": "After work, his colleagues took flowers and went to visit him in the hospital.",
+       "s": "下班 以后 ， 同事 们 带 着 鲜花 去 医院 看望 她 。",
+       "e": "After work, her colleagues took flowers and went to visit her in the hospital.",
        "x": [
         "参加",
         "打扫"
@@ -265,14 +265,14 @@
       {
        "k": "新娘",
        "g": "bride",
-       "s": "新娘 穿 着 白色 的 长裙 ， 拉 着 新郎 的 手 走 进来 。",
-       "e": "The bride, in a long white dress, walked in holding the groom’s hand.",
+       "s": "新娘 的 爸爸 高兴 得 哭 了 。",
+       "e": "The bride’s father was so happy he cried.",
        "x": [
         "天气",
         "问题"
        ],
-       "s2": "新娘 的 爸爸 高兴 得 哭 了 。",
-       "e2": "The bride’s father was so happy he cried."
+       "s2": "新娘 穿 着 白色 的 长裙 ， 拉 着 新郎 的 手 走 进来 。",
+       "e2": "The bride, in a long white dress, walked in holding the groom’s hand."
       },
       {
        "k": "新人",
@@ -312,7 +312,7 @@
       },
       {
        "k": "热烈",
-       "g": "enthusiastic, lively",
+       "g": "warm, enthusiastic (a welcome, applause)",
        "s": "同学 们 热烈 地 欢迎 新 来 的 老师 。",
        "e": "The students gave the new teacher an enthusiastic welcome.",
        "x": [

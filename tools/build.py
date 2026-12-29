@@ -129,18 +129,21 @@ def characters(ks, ink):
 # What every wrong reply and every question means, and why (content/answers.json): chapter, then the exact Chinese text,
 # so a line that is changed can never carry the translation of the old one. A line with no entry is left without: tests say so.
 answers = json.load(open('content/answers.json', encoding='utf-8'))
+# quotation marks may be written either way in a source: they never decide whether an answer is found
+marks = lambda x: re.sub('[\'"‘’“”]', '', x)
+answers = {c: {k: {marks(q): a for q, a in v.items()} if isinstance(v, dict) else v for k, v in d.items()} if isinstance(d, dict) else d for c, d in answers.items()}
 def wrong(ch, x):
-    a = answers.get(ch, {}).get('x', {}).get(x.replace(' ', ''), {})
+    a = answers.get(ch, {}).get('x', {}).get(marks(x.replace(' ', '')), {})
     return {**seg({'s': x, 'e': a.get('e', '')}), **({'why': a['why']} if a.get('why') else {})}
 def asked(ch, qs, kind='q'):
     out = []
     for q in qs:
-        a = answers.get(ch, {}).get(kind, {}).get('｜'.join([q['q'], *q['o']]))   # known by its text and its choices
-        out.append({**q, **({'qe': a['qe'], 'oe': [a['o'].get(o, '') for o in q['o']], 'why': a['why']} if a else {})})
+        a = answers.get(ch, {}).get(kind, {}).get(marks('｜'.join([q['q'], *q['o']])))   # known by its text and its choices
+        out.append({**q, **({'qe': a['qe'], 'oe': [next((v for w, v in a['o'].items() if marks(w) == marks(o)), '') for o in q['o']], 'why': a['why']} if a else {})})
     return out
 # the reason behind a situation's wrong line ('s'), a heard question ('h': the two lines) and a true or false note ('n': text and claim)
 def reason(ch, kind, *texts):
-    y = answers.get(ch, {}).get(kind, {}).get('｜'.join(t.replace(' ', '') for t in texts))
+    y = answers.get(ch, {}).get(kind, {}).get(marks('｜'.join(t.replace(' ', '') for t in texts)))
     return {'why': y} if y else {}
 def practice(n, i, halves):
     f = f'content/chats/theme{n}.json'

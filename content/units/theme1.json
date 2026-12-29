@@ -94,7 +94,7 @@
       },
       {
        "s": "外公 做 的 鱼 最 好吃 。",
-       "e": "Grandpa's fish is the best. (Mom's father)",
+       "e": "My grandpa makes the best fish.",
        "ok": true
       },
       {
@@ -188,7 +188,7 @@
     "p": [
      {
       "s": "林晓雨 拉 着 箱子 走进 胡同 ， 闻 到 了 饺子 的 味道 。 明天 是 表姐 的 婚礼 ， 她 好不容易 才 请 了 三 天 假 。",
-      "e": "Lin Xiaoyu pulled her suitcase into the hutong and smelt dumplings. Tomorrow was her cousin's wedding, and she had only just managed to get three days off."
+      "e": "Lin Xiaoyu pulled her suitcase into the hutong and smelled dumplings. Tomorrow was her cousin's wedding, and it had taken a lot of trouble to get three days off."
      },
      {
       "s": "茶馆 门口 ， 姥姥 早就 站 在 那儿 迎接 她 了 。 “ 我 的 宝贝 回来 了 ！ ”",
@@ -215,8 +215,8 @@
       "e": "Grandma laughed and wiped away tears at the same time. Sitting beside her, Xiaoyu thought: how good it is to have family near."
      },
      {
-      "s": "“ 恭喜 ， 恭喜 ！ ” 门口 忽然 有人 大声 喊 。 晓雨 回头 一 看 ： 啊 ， 是 他 ！",
-      "e": "“Congratulations, congratulations!” somebody suddenly shouted at the door. Xiaoyu looked around. Ah, it was him!"
+      "s": "“ 恭喜 ， 恭喜 ！ ” 门口 忽然 有人 大声 喊 。 晓雨 回头 一 看 ……",
+      "e": "“Congratulations, congratulations!” somebody suddenly shouted at the door. Xiaoyu turned to look…"
      }
     ],
     "qs": [

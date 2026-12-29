@@ -66,7 +66,7 @@ p{text-wrap:pretty}
 body{--z:1}body[data-size=s]{--z:.88}body[data-size=l]{--z:1.18}
 .zh{font-family:Geist,var(--zh);font-size:calc(22px*var(--z));line-height:1.22;display:inline-flex;flex-wrap:wrap;align-items:flex-end;row-gap:.5em;font-kerning:normal}
 .zh.s{font-size:calc(18px*var(--z))}.zh.l{font-size:calc(28px*var(--z))}.zh.xl{font-size:calc(40px*var(--z))}
-.tok,.face{display:inline-flex;flex-direction:column;align-items:center;padding:0 .13em;border-radius:.3em}.tok{cursor:pointer;transition:background var(--d-fast)}.tok.dn{background:var(--fill)}
+.tok,.face{display:inline-flex;flex-direction:column;align-items:center;padding:0 .13em;border-radius:.3em}.tok{cursor:pointer;transition:background var(--d-fast)}.tok.dn{background:var(--fill)}.tok.suf{margin-left:-.26em}:is(.egl,.passage,.tch-they) .zh{margin-left:-.13em}
 .tok small,.face small{font:400 max(.56em,13px)/1.25 Geist,sans-serif;letter-spacing:.01em;color:var(--muted);white-space:nowrap;margin:0 -.03em .1em}
 .tok b,.face b{font-weight:400;font-family:var(--zh);white-space:nowrap;line-height:1.22}
 .tok em,.face em{display:none;align-self:stretch;justify-content:space-around;font:500 .8em/.7 Geist,sans-serif;color:var(--muted)}.tok em i,.face em i{font-style:normal}

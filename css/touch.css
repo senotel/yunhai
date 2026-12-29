@@ -5,7 +5,7 @@
 
 /* in the place itself: white on the picture, lit glass */
 .tch-cine{color-scheme:dark;color:var(--ink)}.tch-cine .step{position:relative;z-index:1}.tch-cine .ask{text-align:center;text-wrap:balance;text-shadow:0 1px 14px #000b,0 0 2px #0006}.tch-bare{color-scheme:inherit}.tch-bare .ask{text-shadow:none}
-.tch-pic{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:#08080a}.tch-pic canvas,.tch-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.tch-pic::after{content:"";position:absolute;inset:0;background:linear-gradient(#08080a99,#08080a00 150px,#08080a00 45%,#08080ad9 84%,#08080a)}
+.tch-pic{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:#08080a}.tch-pic canvas,.tch-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.tch-pic::after{content:"";position:absolute;inset:0;background:linear-gradient(#08080acc,#08080a99 110px,#08080a00 230px,#08080a00 45%,#08080ad9 84%,#08080a)}.tch-pic .photo{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;border-radius:0}
 
 /* a line in the cloud */
 .tch-fog{position:fixed;inset:0;width:100vw;height:100dvh;z-index:0;pointer-events:none}.tch-rub{touch-action:none;user-select:none;-webkit-user-select:none}
@@ -28,12 +28,12 @@
 .tch-slot>i{position:absolute;width:3px;height:26px;border-radius:2px;background:#fff;opacity:0}.tch-await>i{opacity:.9;animation:tch-blink 1.2s steps(1) 5}@keyframes tch-blink{50%{opacity:0}}.tch-slot.tch-near{scale:1.07;background:#ffffff4d;box-shadow:inset 0 0 0 2px #fff}
 .tch-slot.tch-full{color-scheme:light;color:#111112;background:#fff;box-shadow:0 8px 24px #0006;padding:12px 18px;text-align:center}.tch-slot .zh,.tch-line1 .zh{font-size:28px;justify-content:center}
 .is-wait .tch-note{color:#fffffff0;text-shadow:0 1px 12px #000c,0 0 2px #0009;min-height:0}.is-wait .tch-note b{color:#fff;font-size:18px}
-.tch-tray{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .3s,transform .4s var(--ease)}.tch-tray.tch-in{opacity:1;transform:none;pointer-events:auto;animation:none}.tch-line1{position:relative;min-height:60px;min-width:112px;padding:8px 20px;touch-action:none}.tch-line1 .tok{pointer-events:none}.tch-line1.tch-tried{opacity:.62}
+.tch-tray{display:flex;flex-direction:column;align-items:stretch;gap:12px;width:max-content;max-width:100%;justify-self:center;opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .3s,transform .4s var(--ease)}.tch-tray.tch-in{opacity:1;transform:none;pointer-events:auto;animation:none}.tch-line1{position:relative;min-height:60px;min-width:112px;padding:8px 20px;touch-action:none}.tch-line1 .tok{pointer-events:none}.tch-line1.tch-tried{opacity:.62}
 .tch-frozen .bdp,.tch-stop .tch-pic{filter:saturate(.72) brightness(.86);transition:filter .5s,opacity .9s}.tch-pic,#bd .bdp{transition:filter .5s,opacity .9s}
 .tch-bare .tch-they .tch-say,.tch-bare .tch-they>.say{color:#fff}.tch-bare .tch-slot:not(.tch-full){background:var(--fill);box-shadow:inset 0 0 0 1.5px var(--faint)}.tch-bare .tch-slot>i{background:var(--ink)}.tch-bare .tch-note,.tch-bare .tch-note b{color:var(--ink);text-shadow:none}
 
 /* a word like a drop of water */
-.is-pull .ask,.is-flick .ask,.is-wheel .ask,.is-doors .ask,.is-socket .ask,.is-hinge .ask{text-align:center;text-wrap:balance}
+.pane .ask{text-align:center;text-wrap:balance}
 .tch-drop{position:relative;flex:1;min-height:230px;max-height:420px;margin:auto calc(-1*var(--gutter)) 0;border:0;padding:0;background:none;color:var(--ink);touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:grab;outline-offset:-8px;border-radius:30px}.tch-drop svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .tch-g1{stop-color:light-dark(#fff,#ffffff66);stop-opacity:.95}.tch-g2{stop-color:light-dark(#f7f8fa,#ffffff1a);stop-opacity:.72}.tch-g3{stop-color:light-dark(#dfe3e9,#ffffff3d);stop-opacity:.95}
 .tch-sh{fill:light-dark(#20283447,#0009);filter:blur(13px);transform:translateY(17px)}.tch-bo{fill:url(#tchg)}.tch-ri{fill:none;stroke:light-dark(#ffffff,#ffffff80);stroke-width:1.6;filter:drop-shadow(0 0 .6px light-dark(#1112148c,#0000))}
@@ -62,7 +62,7 @@
 .tch-leaf :is(b,small){transition:opacity .3s}.tch-told .tch-leaf :is(b,small){opacity:0}.is-doors .ask{margin-bottom:6px}
 .tch-in1{display:flex;flex-wrap:wrap-reverse;justify-content:center;gap:6px;width:100%}.tch-in1 em{font-style:normal;font-size:15px;font-weight:500;line-height:1.2;padding:6px 9px;border-radius:10px;background:light-dark(#fff,#3c3c42);box-shadow:var(--sh-1);animation:tch-say .4s var(--spring-soft) both}
 .tch-leaf{position:absolute;inset:0;border-radius:inherit;display:grid;align-content:center;justify-items:center;gap:8px;padding:12px 14px;transform-origin:0 50%;backface-visibility:hidden;background:linear-gradient(160deg,light-dark(#fff,#48484f),light-dark(#eef0f3,#2b2b30));box-shadow:inset 0 1px 0 var(--rim),inset 0 0 0 1px var(--edge),0 12px 22px -12px var(--shade)}.tch-d1 .tch-leaf{transform-origin:100% 50%}
-.tch-leaf b{font:600 min(48px,calc((50vw - 60px)/var(--n)))/1.15 var(--zh);white-space:nowrap}.tch-leaf small{font-size:16px;line-height:1.25;text-align:center;text-wrap:balance;color:var(--ink2)}.tch-leaf i{position:absolute;right:12px;top:52%;width:9px;height:26px;border-radius:5px;background:linear-gradient(90deg,light-dark(#8d929b,#e6e6ea),light-dark(#5c6068,#94949b));box-shadow:0 2px 3px #0004}.tch-d1 .tch-leaf i{right:auto;left:12px}.tch-door.dn .tch-leaf{filter:brightness(.93)}
+.tch-leaf b{font:600 min(48px,calc((50vw - 60px)/var(--n)))/1.15 var(--zh);white-space:nowrap}.tch-leaf small{font-size:16px;line-height:1.25;text-align:center;text-wrap:balance;color:var(--ink2)}.tch-leaf i{position:absolute;right:12px;top:68%;width:9px;height:26px;border-radius:5px;background:linear-gradient(90deg,light-dark(#8d929b,#e6e6ea),light-dark(#5c6068,#94949b));box-shadow:0 2px 3px #0004}.tch-d1 .tch-leaf i{right:auto;left:12px}.tch-door.dn .tch-leaf{filter:brightness(.93)}
 .tch-deal{display:grid;place-items:center;min-height:86px;margin-bottom:auto;position:relative;z-index:3}.is-doors .step{padding-bottom:52px}.tch-told .tch-deal{min-height:56px}.tch-told .tch-door{pointer-events:none}.tch-told .tch-note b{font-size:19px;line-height:1.35}
 .tch-case{position:relative;min-height:72px;min-width:120px;max-width:100%;padding:10px 22px;display:grid;justify-items:center;gap:2px;touch-action:none}.tch-case b{font-weight:600;font-size:20px;line-height:1.25;text-wrap:balance}.tch-case b[lang]{font:600 26px/1.25 var(--zh)}.tch-case small{font-size:15px;color:#38383b}
 
@@ -83,7 +83,7 @@
 
 @media(max-height:700px){.tch-line{padding:14px 0}.tch-wheel{--h:70px}.tch-two{--h:60px}.tch-drop{min-height:200px}.tch-sky{min-height:260px}.tch-p1{min-height:96px}.tch-p3{min-height:120px}.tch-scene{gap:10px}.tch-they .zh,.tch-slot .zh,.tch-line1 .zh{font-size:24px}.tch-deal{min-height:78px}.tch-o{min-height:52px}}
 @media(prefers-reduced-motion:reduce){.tch-they,.tch-in,.tch-in1 em,.tch-hum canvas,.tch-await>i,.tch-hint:not(.tch-on) .tch-tip{animation:none}.tch-tray,.tch-w,.tch-half small,.tch-half b{transition:none}}
-.tch-mist{position:relative}.tch-mist::before{content:"";position:absolute;z-index:-1;left:-20px;right:-20px;top:50%;height:min(70%,340px);translate:0 -50%;background:radial-gradient(closest-side,#08080a8c,#08080a5c 55%,#08080a00);opacity:0;transition:opacity .6s}.tch-pay::before,.tch-mist:has(.tch-ok)::before{opacity:1}.tch-bare .tch-mist::before{display:none}
+.tch-mist{position:relative}.tch-mist::before{content:"";position:absolute;z-index:-1;left:-20px;right:-20px;top:50%;height:min(70%,340px);translate:0 -50%;background:radial-gradient(closest-side,#08080a8c,#08080a5c 55%,#08080a00);opacity:0;transition:opacity .6s}.tch-pay::before,.tch-mist:has(.tch-ok)::before{opacity:1}.tch-pay::before{top:-16px;height:calc(100% + 32px);translate:none;background:linear-gradient(#08080a00,#08080a99 44px,#08080a99 calc(100% - 44px),#08080a00)}.tch-bare .tch-mist::before{display:none}.tch-whole em{display:block;margin-top:8px;font-style:normal;color:var(--ink2)}
 .tch-read .tok b{font-weight:600}.tch-mist:not(.tch-pay) .tch-en{display:none}.tch-true{min-height:1.4em}.tch-true[hidden]{display:block;visibility:hidden}.tch-pay .tch-true[hidden]{display:none}
 
 /* on a short phone every answer is on the screen, whole */
@@ -91,7 +91,7 @@
 /* the bubble has its final size from the start: nothing grows when a line lands in it */
 .tch-slot{padding:12px 18px}.tch-slot>span,.tch-ghost{grid-area:1/1}.tch-ghost{display:grid;visibility:hidden;font-weight:inherit}.tch-ghost em{grid-area:1/1;font-style:normal;text-align:center}
 /* what came of it is told where the answers stood */
-.tch-low{display:grid;min-height:84px}.tch-low>*{grid-area:1/1;align-content:start}.tch-low>.tch-note{align-self:start}
+.tch-low{display:grid;grid-template-columns:minmax(0,1fr);min-height:84px}.tch-low>*{grid-area:1/1;align-content:start}.tch-low>.tch-note{align-self:start}
 .tch-snug .tch-tray{display:none}
 @media(max-height:700px){.tch-they .zh,.tch-slot .zh{font-size:21px;line-height:1.35}.tch-they p,.tch-slot p{font-size:14.5px;margin-top:2px}.tch-they .tch-say{padding:8px 14px}.tch-slot{padding:8px 14px;min-height:56px}.tch-slot.tch-full{padding:8px 14px}.tch-scene{gap:8px}.is-wait .tch-note b{font-size:16.5px}.is-wait .tch-note span{font-size:15px}}
 .is-wait .step:has(.tch-snug){padding-bottom:96px}.tch-low>.tch-note{scroll-margin-bottom:96px}

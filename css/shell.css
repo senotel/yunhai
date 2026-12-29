@@ -61,7 +61,7 @@
 .full{padding:8px 0 6px;animation:s-lift .24s var(--ease) .04s backwards}.full:empty{display:none}
 .lab{font-size:15px;font-weight:500;color:var(--muted);margin-bottom:10px}
 .fl{display:flex;gap:12px;align-items:flex-start}.fl>div{flex:1}.fl .zh{font-size:calc(22px*var(--z))}.fl.big .zh{font-size:calc(28px*var(--z))}
-.fl .en{color:var(--ink2);margin-top:10px;line-height:1.4}.fl .lit{margin:2px 0 -6px}.fl .say{background:none;margin:-2px 0 0}.full>.fl:first-child:has(.say){margin-top:12px}
+.fl .en{color:var(--ink2);margin-top:10px;line-height:1.4}.fl .lit{margin:8px 0 0}.fl .say{background:none;margin:-2px 0 0}.full>.fl:first-child:has(.say){margin-top:12px}
 .fl+.fl,.gw+.fl{margin-top:14px;padding-top:14px;box-shadow:inset 0 .5px 0 var(--line)}
 .ab{font-style:normal;font-weight:500;font-size:13px;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--fill);color:var(--ink2);flex:none;margin-top:calc(14px*var(--z))}.show-zh .ab{margin-top:1px}
 /* a word with its meaning */
@@ -87,7 +87,7 @@
 .meet .says{gap:10px}.meet .star{width:52px;height:52px;font-size:22px}
 .meet .gl{margin-top:22px;font-size:var(--t-xl);line-height:1.25;font-weight:500;letter-spacing:-.022em;text-wrap:balance}.meet .pos{margin-top:4px;font-size:15px}.meet .pos:empty{display:none}
 .eg{display:grid;gap:14px;padding-top:18px;border-top:.5px solid var(--line)}.eg .hero-pic{max-width:440px}
-.egl{display:flex;gap:12px;align-items:flex-start}.egl>div{flex:1}.egl .en{margin-top:8px;color:var(--ink2);line-height:1.45}.egl .lit{margin:2px 0 -8px}.egl>.say{margin-right:-4px}
+.egl{display:grid;grid-template-columns:1fr auto;column-gap:12px;align-items:start}.egl>div{display:contents}.egl .zh{grid-column:1}.egl>.say{grid-column:2;grid-row:1;margin-right:-4px}.egl .en,.egl .lit{grid-column:1/-1;justify-self:start}.egl .en{margin-top:8px;color:var(--ink2);line-height:1.45;text-wrap:pretty}.egl .lit{margin:8px 0 0}
 
 /* ---------- Reading pages: Teacher Talk, grammar, dialogue, story, speaking ---------- */
 .pane h1.ttl{font-size:var(--t-2xl)}.pane h1.pat{font:500 calc(34px*var(--z))/1.25 var(--zh);letter-spacing:0;color:var(--ink);margin:0}
@@ -101,7 +101,7 @@
 .ln{display:grid;justify-items:start;gap:4px;max-width:min(92%,460px);transform-origin:20px 20px;animation:s-sayin var(--d-slow) var(--spring-soft) backwards}.ln.me{justify-self:end;justify-items:end;transform-origin:calc(100% - 20px) 20px}
 @keyframes s-sayin{from{transform:scale(.9) translateY(12px);opacity:0}}
 .spk{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:500;color:var(--muted)}.me .spk{flex-direction:row-reverse}.spk>span{padding:0 4px 0 2px}
-.spk .say,.spk .tr{width:44px;height:44px;margin:0 -6px;border-radius:50%;display:grid;place-items:center;background:none;color:var(--ink2);font-size:18px;transition:background var(--d-fast),color var(--d-fast),transform var(--d-base) var(--spring-soft)}
+.spk .say:not(.snd):not(.ear){background:none;box-shadow:none}.spk .say,.spk .tr{width:44px;height:44px;margin:0 -4px;border-radius:50%;display:grid;place-items:center;background:none;color:var(--ink2);font-size:18px;transition:background var(--d-fast),color var(--d-fast),transform var(--d-base) var(--spring-soft)}
 .spk .tr.dn{transform:scale(.9)}.spk .tr[aria-pressed=true]{color:var(--ink);background:var(--fill)}
 .bb{padding:14px 16px 15px;border-radius:6px var(--r-md) var(--r-md);background:var(--card);box-shadow:var(--sh-1)}.me .bb{border-radius:var(--r-md) 6px var(--r-md) var(--r-md);background:var(--solid)}
 .bb{display:grid;align-items:center}.bb>*{grid-area:1/1}.bb .en{margin:0;color:inherit;line-height:1.4;visibility:hidden}.ln.open .bb .en{visibility:visible}.ln.open .bb .zh{visibility:hidden}
@@ -109,10 +109,10 @@
 .is-story .tr.btn{align-self:flex-start;gap:8px;margin:-2px 0}.is-story .tr .ic{width:18px;height:18px}
 .is-story .tale{display:grid;gap:4px}.is-story .tale .zh{row-gap:.62em}
 .is-story .para{padding:14px 16px;margin:0 -16px;border-radius:var(--r-md);transition:background var(--d-base),opacity var(--d-base)}.is-story .para.on{background:var(--fill)}.is-story .tale:has(.on) .para:not(.on){opacity:.5}
-.is-story .para .en{margin-top:8px;color:var(--ink2);line-height:1.45}.is-story .step{padding-bottom:150px}
+.is-story .para .en{margin-top:8px;color:var(--ink2);line-height:1.45}.is-story .step{padding-bottom:150px}.is-story .hero-pic .photo{aspect-ratio:auto;height:150px}
 /* speaking */
 .sayit{display:grid;justify-items:start;padding-top:6px}.sayit .zh{font-size:calc(26px*var(--z))}.sayit .en{margin-top:12px;font-size:var(--t-md);color:var(--ink2)}.sayit .says{margin-top:18px}
-.micz{margin:auto 0;display:grid;justify-items:center;gap:18px;padding:16px 0;text-align:center}.micz .heard{font-size:var(--t-md);color:var(--ink2);text-wrap:balance}
+.is-speak .micz{margin:auto 0 clamp(24px,10vh,84px)}.micz{margin:auto 0;display:grid;justify-items:center;gap:18px;padding:16px 0;text-align:center}.micz .heard{font-size:var(--t-md);color:var(--ink2);text-wrap:balance}
 
 /* ---------- The end of a stop ---------- */
 .end{padding:max(5vh,20px) var(--gutter) 150px;display:flex;flex-direction:column;align-items:center;text-align:center}

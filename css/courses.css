@@ -139,7 +139,7 @@ html:has(body.playing){scroll-padding:70px 0 116px}
 .bds{position:absolute;inset:0;width:100%;height:100%;filter:none;transition:opacity .7s var(--ease)}.bdv{position:absolute;inset:0;background:linear-gradient(#0a0a0cb8,#0a0a0cd9);transition:opacity .7s var(--ease)}.open :is(.bdv,.bds){opacity:0}.near .bds{opacity:.8}
 .bdn{position:absolute;inset:0;background:linear-gradient(#08080acc,#08080aa6 26%,#08080aa6 58%,#08080af2 82%);opacity:0;transition:opacity .7s var(--ease)}.near .bdv{opacity:0}.near .bdn{opacity:1}
 [data-cine] .is-word .step{justify-content:space-between}[data-cine] .is-word .meet{margin-block:auto}[data-cine] .is-word .meet h2{font-size:min(calc(112px*var(--z)),calc((100vw - 2*var(--gutter) - 8px)/var(--c,2)));text-shadow:0 4px 40px #000a}
-.bdf{position:absolute;inset:0;background:linear-gradient(#08080a99,#08080a00 130px,#08080a00 40%,#08080ad9 77%,#08080a);opacity:0;transition:opacity .7s}.open .bdf{opacity:1}
+.bdf{position:absolute;inset:0;background:linear-gradient(#08080abf,#08080a8c 110px,#08080a00 230px,#08080a00 40%,#08080ad9 77%,#08080a);opacity:0;transition:opacity .7s}.open .bdf{opacity:1}
 [data-cine] .play{--card:#ffffff17;--solid:#ffffff24;--fill:#ffffff14}
 :is([data-cine],:root:has(#bd)) .play .foot:not(.result)::before{inset:-22px -50vw 0;background:none;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);-webkit-mask:linear-gradient(#0000,#000 34px);mask:linear-gradient(#0000,#000 34px)}:root:has(#bd) .play .ptop::before{background:none}:root:has(#bd) .play:has(.is-arrive:not(.out),.pict:not(.out)) .ptop::before,:root:has(.is-arrive:not(.out)) .play .foot::before{opacity:0}
 .flat.strip{width:100%;height:100%;object-fit:cover;object-position:50% 34%;display:block}
@@ -168,7 +168,7 @@ html:has(body.playing){scroll-padding:70px 0 116px}
 /* photographs with depth (js/depth.js), and the one a New words stop opens with: from edge to edge */
 .deep{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .5s}.deep.in{opacity:1}
 .wash.open .bds{opacity:0}.wash .bdp{opacity:0;transition:opacity .6s var(--ease)}.wash.open .bdp{opacity:1}.wash:not(.open):not(.ended) .bdv{opacity:0}.wash .bdp .photo{position:absolute;inset:0;width:100%;height:100%;opacity:1;border-radius:0;aspect-ratio:auto}.wash .bdp .hd{object-position:50% 30%;animation:s-fade .4s both}
-.wash.open .bdf{background:linear-gradient(#08080a8c,#08080a00 120px,#08080a00 26%,#08080ab8 58%,#08080af0 82%,#08080a)}
+.wash.open .bdf{background:linear-gradient(#08080aa6,#08080a8c 110px,#08080a00 220px,#08080a00 26%,#08080ab8 58%,#08080af0 82%,#08080a)}
 .ended .bds{opacity:1!important}.ended .bdv{opacity:.62!important}.wash.ended .bdv{opacity:.66!important}
 .star[aria-pressed=false] .ic path,.dheart[aria-pressed=false] .ic path{fill:none;stroke:currentColor;stroke-width:17;stroke-linejoin:round}
 .pict.is-hook .step{justify-content:flex-end;gap:14px}.pict.is-hook .hookc{margin:0 0 auto}.pict.is-hook .hookh{font-size:var(--t-xl);text-shadow:0 2px 30px #0009}.is-hook .hookg button{-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}.is-hook .hookl{padding:13px 14px}
