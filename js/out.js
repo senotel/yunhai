@@ -5,7 +5,7 @@ import { $, D, esc, openSheet, closeSheet } from './core.js';
 import { state, save } from './store.js';
 import { icon } from './icons.js';
 import { veil } from './veil.js';
-export const OUT = { b1: { t: 'Say 谢谢 to someone this week. Even to the kettle.' }, b2: { t: 'Introduce yourself to a mirror, in Chinese. Mirrors never interrupt.' }, t1u1: { t: 'Call the person who used to wait at the door for you.', q: 'Did you call?' } };
+export const OUT = { b1: { t: 'Say 谢谢 to someone this week. Even to the kettle.' }, b2: { t: 'Introduce yourself to a mirror, in Chinese. Mirrors never interrupt.' }, b3: { t: 'Find a map this week, and tell it 我是＿人 with your own country.' }, t1u1: { t: 'Call the person who used to wait at the door for you.', q: 'Did you call?' } };
 export const missionOf = u => { const o = u && (u.out || OUT[u.id]); return !o ? null : typeof o === 'string' ? { t: o } : o; };
 const at = id => state.done['out-' + id], set = (id, s) => { state.done['out-' + id] = { t: Date.now(), s }; save(); };
 const zh = t => esc(t).replace(/[\u4e00-\u9fff]+/g, '<span lang="zh-CN">$&</span>');

@@ -3,6 +3,8 @@
 // A row marked -1 is a voice the owner has turned down: it is never played.
 // Anything without a clip falls back to the device's own Mandarin voice, then to the page's voice service.
 import { state } from './store.js';
+// packs of which a learner only ever hears a line or two: each line is fetched by itself (the 200 places of js/wall.js)
+const ALONE = new Set(['from']);
 const clips = {}, indexes = {}, packs = new Map(), urls = new Map(), normal = {};
 const json = u => indexes[u] ||= fetch(u).then(r => { if (!r.ok) throw 0; return r.json(); }).catch(() => { delete indexes[u]; return {}; }).then(ix => {
   for (const [pack, rows] of Object.entries(ix)) { let at = 0; for (const [text, len, person] of rows) { if (len && person !== -1 && (!clips[text] || pack === 'camp')) clips[text] = [pack, at, len, person]; at += len; if (text[0] !== '~') normal[pack] = at; } }
@@ -33,11 +35,13 @@ function pack(name) {
   p = { url: `voice/${name}.mp3`, parts: [], got: 0, wake: [], end: normal[name] };
   p.add = (o, b) => { if (o + b.length <= p.got) return; if (o < p.got) { b = b.subarray(p.got - o); o = p.got; } p.parts.push([o, b]); p.got = o + b.length; p.wake.splice(0).forEach(f => f()); };
   p.more = to => (p.busy ||= read(p.url, p.got, to, p.add, r => { p.ranged = r; }).finally(() => { p.busy = null; p.wake.splice(0).forEach(f => f()); }));
-  p.more(p.end).catch(() => { packs.delete(name); p.failed = true; });
+  if (ALONE.has(name)) p.ranged = true; else p.more(p.end).catch(() => { packs.delete(name); p.failed = true; });
   packs.set(name, p);
   if (packs.size > 8) packs.delete(packs.keys().next().value);
   return p;
 }
+// one line made ready before it is asked for
+export const ready = text => clip(text).catch(() => {});
 export const warm = (...names) => names.forEach(n => pack(n));
 const cut = (parts, at, len) => {
   const out = new Uint8Array(len);

@@ -14,7 +14,7 @@ if(fog>0.){float o=fog*(1.-smoothstep(.12,.75,texture2D(wiped,vec2(v.x,1.-v.y)).
 q+=(h(v*r+fract(t)*91.)-.5)*.035;gl_FragColor=vec4(q,1.);}`;
 // mist: how much; at: at which height of the picture; night: dark mist; fog: breath on the glass, wiped by the finger; see: which height a wide window shows
 export const PICS = { station: { see: 62 }, gate: { mist: .25, at: .45, night: 0, see: 34 }, market: { see: 42 }, tea: { see: 48 }, valley: { mist: .5, at: .5, night: 0, see: 32 }, dusk: { mist: .2, at: .52, see: 36 }, ink: { see: 40 }, moon: { mist: .35, at: .55, see: 50 },
-  dawn: { mist: .2, at: .5, night: 0, see: 45 }, morning: { see: 46 }, rain: { fog: .85, see: 70 }, tunnel: { see: 48 }, noon: { see: 40 }, gold: { see: 32 }, mist: { fog: .95, see: 45 }, ridedusk: { see: 50 }, cityline: { see: 56 }, ridenight: { see: 60 }, dinner: { see: 70 }, back: { see: 45 } };
+  dawn: { mist: .2, at: .5, night: 0, see: 45 }, morning: { see: 46 }, rain: { fog: .85, see: 70 }, tunnel: { see: 48 }, noon: { see: 40 }, gold: { see: 32 }, mist: { fog: .95, see: 45 }, ridedusk: { see: 50 }, cityline: { see: 56 }, ridenight: { see: 60 }, wall: { see: 40 }, thread: { see: 34 }, packer: { see: 62 }, desk: { see: 45 }, pins: { see: 45 }, supper: { see: 62 }, bunk: { see: 55 }, bunks: { see: 40 }, lamp: { see: 40 }, sunny: { see: 40 }, pinning: { see: 34 }, dinner: { see: 70 }, back: { see: 45 } };
 const src = (n, k = '') => `art/place/${n}${k}.webp`, img = u => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = u; });
 // Breath on a window: the picture gone soft, and the glass, where every stroke of a finger is remembered and slowly fogs over again
 function breath(A, box) {

@@ -1,6 +1,6 @@
 # Summit HSK 1: Base Camp, the whole plan
 
-Made now: the introduction and Chapter 1. Everything else here is planned, not built. The words of each chapter are in `content/camp.json`
+Made now: the introduction and Chapters 1 to 3. Everything else here is planned, not built. The words of each chapter are in `content/camp.json`
 (all 300 words of HSK 3.0 level 1, each in exactly one chapter); this page says what each chapter is *for*. `tests/camp.test.js` checks that
 every line below uses only words already met.
 

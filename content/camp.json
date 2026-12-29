@@ -712,7 +712,310 @@
     }
    }
   },
-  {"en": "Say where you’re from", "words": ["人", "国", "中国", "哪", "不", "吗", "也"], "u": 0},
+  {
+   "en": "Say where you’re from",
+   "words": ["中国", "人", "哪", "国", "吗", "不", "也"],
+   "u": 0,
+   "zh": "你是哪国人",
+   "pic": "hello",
+   "g": {"中国": "China", "人": "person", "哪": "which", "国": "country", "吗": "makes a yes/no question", "不": "not, no", "也": "too, also"},
+   "s": {
+    "中国": ["你好 ， 中国 ！", "Hello, China!", 2],
+    "人": ["我 是 中国 人 。", "I’m Chinese.", 3],
+    "哪": ["你 是 哪 国 人 ？", "What country are you from?", 2],
+    "国": ["您 是 哪 国 人 ？", "What country are you from?", 3],
+    "吗": ["您 是 中国 人 吗 ？", "Are you Chinese?", 4],
+    "不": ["我 不 是 中国 人 。", "I’m not Chinese.", 1],
+    "也": ["我 也 是 老师 。", "I’m a teacher too.", 1]
+   },
+   "lines": {
+    "imc": ["我 是 中国 人 。", "I’m Chinese."],
+    "ync": ["您 是 中国 人 。", "You are Chinese. (polite)"],
+    "yc": ["你 是 中国 人 。", "You are Chinese."],
+    "lync": ["林月 是 中国 人 。", "Lin Yue is Chinese."],
+    "nc": ["我 不 是 中国 人 。", "I’m not Chinese."],
+    "qc": ["你 是 中国 人 吗 ？", "Are you Chinese?"],
+    "qcn": ["您 是 中国 人 吗 ？", "Are you Chinese? (polite)"],
+    "qn": ["你 是 哪 国 人 ？", "What country are you from?"],
+    "qnn": ["您 是 哪 国 人 ？", "What country are you from? (polite)"],
+    "hqn": ["你好 ！ 你 是 哪 国 人 ？", "Hello! What country are you from?"],
+    "bqn": ["再见 ！ 你 是 哪 国 人 ？", "Goodbye! What country are you from?"],
+    "icq": ["我 是 中国 人 ， 你 也 是 吗 ？", "I’m Chinese. Are you too?"],
+    "imt": ["我 是 老师 。", "I am a teacher."],
+    "nt": ["我 不 是 老师 。", "I’m not a teacher."],
+    "it2": ["我 也 是 老师 。", "I’m a teacher too."],
+    "yt": ["你 也 是 老师 吗 ？", "Are you a teacher too?"],
+    "yg": ["你 是 老师 吗 ？", "Are you a teacher?"],
+    "ytn": ["您 是 老师 吗 ？", "Are you a teacher? (polite)"],
+    "lyt": ["林月 是 老师 吗 ？", "Is Lin Yue a teacher?"],
+    "ial": ["我 也 是 ！", "Me too!"],
+    "ian": ["我 也 不 是 ！", "Me neither!"],
+    "kyq": ["你 认识 林月 吗 ？", "Do you know Lin Yue?"],
+    "iky": ["我 认识 林月 。", "I know Lin Yue."],
+    "inky": ["我 不 认识 林月 。", "I don’t know Lin Yue."],
+    "ng": ["你 高兴 吗 ？", "Are you happy?"],
+    "hap": ["我 很 高兴 。", "I am happy."],
+    "inh": ["我 不 高兴 。", "I’m not happy."],
+    "ly": ["我 叫 林月 。", "My name is Lin Yue."],
+    "q1": ["你 叫 什么 名字 ？", "What’s your name?"],
+    "q2": ["请问 ， 您 叫 什么 名字 ？", "Excuse me, may I ask your name?"],
+    "nice": ["认识 你 很 高兴 ！", "Nice to meet you!"],
+    "hi": ["你好 ！", "Hello!"],
+    "nh": ["您 好 ！", "Hello! (polite)"],
+    "bye": ["再见 ！", "Goodbye!"],
+    "tyy": ["谢谢 你 ！", "Thank you!"],
+    "wel": ["不客气 ！", "You’re welcome!"],
+    "th": ["老师 好 ！", "Hello, teacher!"]
+   },
+   "shows": {},
+   "wonders": {},
+   "acts": {"no": {"h": "Push it away", "c": "不", "p": "bù", "e": "not, no", "as": "away", "art": "pins"}, "also": {"h": "Tie the two threads together", "c": "也", "p": "yě", "e": "too, also", "as": "meet", "art": "supper"}},
+   "slots": {
+    "where": {"w": ["The answer goes where the question was.", "Take 哪国 out, put the country in. 人 stays where it is."], "h": "Put the country where 哪国 was", "q": "你 是 哪 国 人 ？", "at": [2, 3], "a": "我 是 _ 人 。", "o": ["imc 中国"], "land": 1}
+   },
+   "adds": {
+    "ma": {"w": "吗", "at": 4, "from": "yc", "to": "qc", "h": "Hang 吗 on the end"},
+    "bu": {"w": "不", "at": 1, "from": "imc", "to": "nc", "h": "Put 不 in front of 是"},
+    "ye": {"w": "也", "at": 1, "from": "imt", "to": "it2", "h": "Put 也 in front of 是"},
+    "no2": {"w": "不", "at": 2, "from": "ial", "to": "ian", "h": "Now turn “me too” around"}
+   },
+   "walls": {"all": {"h": "Everyone you met here", "pins": [["CN", "Lin Yue"], ["CN", "The night clerk"], ["BR", "The backpacker"], ["KE", "The teacher"], ["FR", "The other teacher"], ["JP", "The last guest"]]}},
+   "places": {
+    "wall": {"art": "wall", "h": "A hostel, late at night", "l": "A huge map covers the wall. Lin Yue is holding a spool of red thread.", "go": "Walk up to it"},
+    "thread": {"art": "thread", "h": "One thread for each guest", "l": "Everyone who sleeps here ties a thread to home.", "go": "Find yours"},
+    "packer": {"art": "packer", "h": "Somebody comes in from the rain", "l": "A wet backpack, and no thread on the map yet.", "go": "Ask him"},
+    "desk": {"art": "desk", "h": "The night clerk", "l": "He sees every guest come and go. Nobody ever asks about him.", "go": "Ring the bell"},
+    "pins": {"art": "pins", "h": "The wrong pin", "l": "Someone tied your thread for you. It’s on the wrong country.", "go": "Untie it"},
+    "supper": {"art": "supper", "h": "Two strangers at one table", "l": "She starts talking. The man beside her looks up.", "go": "Sit with them"},
+    "bunk": {"art": "bunk", "h": "Lights out", "l": "Four beds, four voices in the dark.", "go": "Lie down"},
+    "lamp": {"art": "lamp", "h": "You can’t sleep", "l": "One lamp is still on downstairs.", "go": "Sit by the lamp"},
+    "sunny": {"art": "sunny", "h": "The spool goes round", "l": "Breakfast. Whoever holds the spool asks the next question.", "go": "Take a seat"},
+    "pinning": {"art": "pinning", "h": "The wall at noon", "l": "One last guest is standing in front of the map.", "go": "Go over"}
+   },
+   "stops": [
+    {
+     "t": "The map on the wall",
+     "ic": "flag",
+     "job": "Say who is from China",
+     "go": "See the map",
+     "q": ["arrive wall", "mist imc", "word 中国", "pull 中国", "listen 中国 老师 名字", "word 人", "meaning 人", "order imc", "wait spool", "write 中国 中 once", "speak 中国 lync", "pay imc"]
+    },
+    {
+     "t": "Your own thread",
+     "ic": "heart",
+     "job": "Say where you’re from",
+     "go": "Find yours",
+     "q": ["arrive thread", "listen 人 我 中国", "from me", "spell 中国", "wheel who", "meaning 中国", "order lync", "wait clerk", "write 人 人 once", "gist 人 中国 我", "speak 人 lync"]
+    },
+    {
+     "t": "The wet backpack",
+     "ic": "learn",
+     "job": "Ask where someone is from",
+     "go": "Ask him",
+     "q": ["arrive packer", "mist qn", "word 哪", "listen 哪 人 你", "word 国", "meaning 哪", "order qn", "slot where", "wait pack", "write 哪 哪 once", "speak 哪 qn", "pay qn"],
+     "can": ["lync", "qn"]
+    },
+    {
+     "t": "The night clerk",
+     "ic": "speaking",
+     "job": "Ask a yes-or-no question",
+     "go": "Ring the bell",
+     "q": ["arrive desk", "mist qcn", "word 吗", "listen 吗 哪 人", "add ma", "meaning 吗", "order qcn", "wait night", "write 吗 吗 once", "gist 吗 哪 中国", "speak 吗 qcn", "pay qcn"]
+    },
+    {"t": "The wrong pin", "ic": "flag", "job": "Say no", "go": "Untie it", "q": ["arrive pins", "mist nc", "word 不", "do no", "listen 不 吗 是", "add bu", "pull 不客气", "order nc", "wait knot", "write 不 不 once", "speak 不 nc", "pay nc"]},
+    {
+     "t": "Two teachers",
+     "ic": "heart",
+     "job": "Say “too”",
+     "go": "Sit with them",
+     "q": ["arrive supper", "mist yt", "word 也", "do also", "listen 也 不 是", "add ye", "meaning 也", "order yt", "wait two", "write 也 也 once", "speak 也 yt", "pay yt"]
+    },
+    {
+     "t": "Lights out",
+     "ic": "headphones",
+     "job": "Say “me neither”",
+     "go": "Lie down",
+     "q": ["arrive bunk", "listen 也 不 国", "gist 不 也 吗", "add no2", "wait dark", "pairs 不 也 吗 哪 国", "order ian", "meaning 不", "wait below", "spell 认识", "speak2 也 ian"],
+     "can": ["qcn", "nc", "ian"]
+    },
+    {
+     "t": "One lamp left on",
+     "ic": "pencil",
+     "job": "Know when 吗 stays out",
+     "go": "Sit by the lamp",
+     "q": ["arrive lamp", "listen 国 哪 名字", "write 国 国 trace", "doors ask", "write 国 国 fade", "meaning 国", "write 国 国 memory", "order qnn", "wait guest", "gist 国 不 也", "speak2 国 qnn"]
+    },
+    {
+     "t": "The spool goes round",
+     "ic": "cards",
+     "job": "Answer, then ask back",
+     "go": "Take a seat",
+     "q": ["arrive sunny", "mist icq", "listen 也 哪 吗", "wheel ask", "order icq", "wait back", "spell 高兴", "gist 也 人 吗", "wait photo", "speak 也 icq", "pay icq"]
+    },
+    {
+     "t": "The wall at noon",
+     "ic": "review",
+     "job": "Talk to everyone",
+     "go": "Go over",
+     "q": ["arrive pinning", "speak2 哪 qn", "wait last", "spell 名字", "speak2 吗 qcn", "pairs 中国 国 人 也 不", "wait leave", "speak2 不 nc", "meaning 吗", "wall all"],
+     "can": ["hqn", "icq", "ial"]
+    }
+   ],
+   "parts": [["z1", "The empty map"], ["z4", "Crossed threads"], ["z8", "The whole wall"]],
+   "out": "Find a map this week, and tell it 我是＿人 with your own country.",
+   "mists": {
+    "imc": {"s": "imc", "h": "Lin Yue ties a thread to the map and says this", "now": "She says it once more", "o": ["I’m Chinese.", "I’m going to China.", "I love China."]},
+    "qn": {"s": "qn", "h": "Everyone asks this under the map", "now": "The same question, under the same map", "o": ["What country are you from?", "What’s your name?", "What do you do?"]},
+    "qcn": {"s": "qcn", "h": "Somebody asks the clerk something", "now": "The same question again", "o": ["Are you Chinese?", "You are Chinese.", "What country are you from?"]},
+    "nc": {"s": "nc", "h": "A guest shakes their head at the map", "now": "They say it again", "o": ["I’m not Chinese.", "I’m Chinese too.", "I don’t know China."]},
+    "yt": {"s": "yt", "h": "She turns to the man beside her", "now": "She asks once more", "o": ["Are you a teacher too?", "Are you not a teacher?", "Do you know my teacher?"]},
+    "icq": {"s": "icq", "h": "The spool goes round, and so does this", "now": "The spool comes round again", "o": ["I’m Chinese. Are you too?", "I’m Chinese. What about her?", "I’m not Chinese. Are you?"]}
+   },
+   "waits": {
+    "spool": {
+     "q": "Lin Yue holds out the spool of red thread to you.",
+     "art": "wall",
+     "o": [
+      ["tyy", "wel", "She lets go of it. The spool is yours now."],
+      ["bye", "bye", "She puts the spool back in her pocket and waves.", "再见 is for leaving. She’s giving you something: 谢谢."],
+      ["wel", "tyy", "She thanks you, and keeps the spool.", "不客气 is her line. Yours is 谢谢."]
+     ]
+    },
+    "clerk": {
+     "q": "The old night clerk looks up from his book. Greet him.",
+     "art": "desk",
+     "o": [
+      ["nh", "nh", "He closes the book on one finger, so he won’t lose the page."],
+      ["hi", "nh", "He looks behind you for somebody his age.", "He’s older than you. 您好 shows respect."],
+      ["bye", "bye", "He reaches for your key. You only just got here.", "再见 is for leaving. Greet him: 您好."]
+     ]
+    },
+    "pack": {
+     "q": "A wet backpack lands under the map. Ask where he’s from.",
+     "art": "packer",
+     "o": [
+      ["qn", null, "He puts a wet finger on Brazil. It leaves a small lake."],
+      ["q1", null, "He writes his name right across the Pacific.", "That asks for his name. For his country: 哪国人."],
+      ["imc", null, "He shakes your hand and starts looking for China.", "That says you’re Chinese. To ask him, start with 你是."]
+     ]
+    },
+    "night": {
+     "q": "The night clerk has no thread on the map. Is he Chinese?",
+     "art": "desk",
+     "o": [
+      ["qcn", "imc", "He takes a pin out of his jacket. He’s been waiting for someone to ask."],
+      ["ync", null, "He checks his passport. You’re right.", "That tells him who he is. 吗 at the end makes it a question."],
+      ["q2", null, "He taps the name on his jacket.", "That asks for his name. You want to know: 中国人吗?"]
+     ]
+    },
+    "knot": {
+     "q": "Your thread is tied to China by mistake. The clerk asks you.",
+     "art": "pins",
+     "hear": "qcn",
+     "o": [
+      ["nc", null, "He unties the knot and blows the dust off your own country."],
+      ["imc", null, "He ties a second knot. This one will hold.", "That says yes. Put 不 before 是."],
+      ["wel", null, "He bows, and leaves the knot where it is.", "That’s for when someone thanks you. Here: 我不是…"]
+     ]
+    },
+    "two": {
+     "q": "She’s a teacher. The man beside her looks up. Ask him.",
+     "art": "supper",
+     "hear": "imt",
+     "o": [
+      ["yt", "it2", "He pulls out a red pen. So does she."],
+      ["it2", "th", "They both hand you their homework to grade.", "That says you’re a teacher too. To ask him: 你也是…吗?"],
+      ["imt", "th", "He stands up to greet you. Now there are three.", "That’s about you. Ask about him: 你也是老师吗?"]
+     ]
+    },
+    "dark": {
+     "q": "A whisper in the dark. You aren’t one either. Say so.",
+     "art": "bunk",
+     "hear": "nt",
+     "o": [
+      ["ian", null, "Something heavy slides off a bed. It was their homework."],
+      ["imt", null, "A reading light clicks on. Somebody has a question about homework.", "That says you are one. Agree with the “not”: 我也不是."],
+      ["nc", null, "“Good to know,” says the dark.", "They said 老师, not 中国人. “Me neither” is 我也不是."]
+     ]
+    },
+    "below": {
+     "q": "The bed below asks about Lin Yue. You came on her train.",
+     "art": "bunks",
+     "hear": "kyq",
+     "o": [
+      ["iky", null, "“Then you’re all right,” says the bed below, and starts to snore."],
+      ["inky", null, "“Funny,” says the bed below. “She talks about you.”", "不认识 says you don’t know her. You do: leave 不 out."],
+      ["ly", null, "Two Lin Yues in one room. Nobody sleeps now.", "That says you are Lin Yue. To know her is 认识."]
+     ]
+    },
+    "guest": {
+     "q": "An old teacher comes down for tea. Ask where they’re from.",
+     "art": "lamp",
+     "o": [
+      ["qnn", null, "They draw one slow line on the table, all the way to Kenya."],
+      ["q2", null, "They write it on a napkin, and draw a small sun beside it.", "That asks for a name. For a country: 哪国人."],
+      ["ytn", "imt", "They nod. You knew that already, from dinner.", "That asks about the job. For a country: 哪国人."]
+     ]
+    },
+    "back": {
+     "q": "Lin Yue holds the spool and asks you. You’re from elsewhere.",
+     "art": "sunny",
+     "hear": "icq",
+     "o": [
+      ["nc", null, "She winds the thread once around your finger. Your turn to ask."],
+      ["qn", "imc", "She laughs. She told you a second ago.", "She’s asking about you. If you aren’t: 我不是中国人."],
+      ["bye", "bye", "She waves. The spool rolls under the table.", "再见 is for leaving. Answer her: 我不是…"]
+     ]
+    },
+    "photo": {
+     "q": "The backpacker takes a photo of all of you, then turns to you.",
+     "art": "sunny",
+     "hear": "ng",
+     "o": [
+      ["hap", null, "He takes one more. You’re laughing in that one."],
+      ["inh", null, "He puts his own breakfast on your plate.", "不高兴 says you’re not happy. Leave 不 out: 我很高兴."],
+      ["hi", "hi", "He waves back. He’s been sitting here all morning.", "你好 is for meeting. He asked if you’re happy."]
+     ]
+    },
+    "last": {
+     "q": "A new guest stops at the map. Say hello and ask.",
+     "art": "pinning",
+     "o": [
+      ["hqn", null, "She finds Japan without looking. One more thread."],
+      ["bqn", null, "She has one foot on the map and one foot out of the door.", "再见 is for leaving. Start with 你好."],
+      ["imt", null, "She looks around for the blackboard.", "That’s about you. Ask about her: 你是哪国人?"]
+     ]
+    },
+    "leave": {
+     "q": "The backpacker is leaving. He thanks you for the thread.",
+     "art": "pinning",
+     "hear": "tyy",
+     "o": [
+      ["wel", null, "He walks off. The end of the thread is still in his pocket."],
+      ["tyy", "tyy", "He thanks you. You thank him. By now it’s noon.", "谢谢 is his line. You answer: 不客气."],
+      ["nice", "nice", "He shakes your hand and takes his backpack off again.", "That’s for when you meet. He thanked you: 不客气."]
+     ]
+    }
+   },
+   "pulls": {"中国": {"h": "Pull China apart", "of": [["中", "zhōng", "middle"], ["国", "guó", "country"]]}, "不客气": {"h": "You’ve been saying 不 since your first tea", "of": [["不", "bù", "not"], ["客气", "kèqi", "polite"]]}},
+   "wheels": {"who": {"h": "Turn it. Who is Chinese?", "a": "_ 是 中国 人 。", "o": ["imc 我", "lync 林月", "ync 您"]}, "ask": {"h": "Turn it. Who are you asking about?", "a": "_ 是 老师 吗 ？", "o": ["yg 你", "lyt 林月", "ytn 您"]}},
+   "doors": {
+    "ask": {
+     "a": "吗",
+     "b": "哪",
+     "rule": "吗 asks yes or no. 哪 already asks, so 吗 stays out.",
+     "k": "吗",
+     "items": [
+      ["你 是 中国 人 _", "Are you Chinese?", 0, "Yes or no."],
+      ["你 是 _ 国 人", "What country are you from?", 1, "It asks which one."],
+      ["您 是 老师 _", "Are you a teacher?", 0, "You can answer yes or no."],
+      ["林月 是 _ 国 人", "What country is Lin Yue from?", 1, "Yes or no is no answer here."],
+      ["你 认识 林月 _", "Do you know Lin Yue?", 0, "Yes, or no."],
+      ["老师 是 _ 国 人", "What country is the teacher from?", 1, "It asks which country."]
+     ]
+    }
+   }
+  },
   {"en": "Talk about someone", "words": ["他", "她", "谁", "朋友", "同学", "学生", "的"], "u": 0},
   {"en": "Be polite", "words": ["对不起", "没关系", "没事", "请", "先生", "女士", "你们", "我们"], "u": 0},
   {"en": "Count to ten", "words": ["一", "二", "三", "四", "五", "六", "七", "八", "九", "十"], "u": 1},

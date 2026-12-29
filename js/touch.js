@@ -35,6 +35,15 @@ export function ago(ms) {
   return s < 90 ? n(s, 'second') : m < 90 ? n(m, 'minute') : h < 36 ? n(h, 'hour') : n(d, 'day');
 }
 // The one true line at the end: what was only sound at the start, and how long ago. Nothing when nothing was
+// a sentence never leaves one lonely character on its last row: a little smaller if that makes it one row, else rows of even length
+export function even(root) {
+  for (const z of root.querySelectorAll('.zh')) {
+    const rows = () => { const r = []; for (const t of z.children) { const y = t.offsetTop + t.offsetHeight; if (!r.length || y - r.at(-1).y > 6) r.push({ y, n: 0 }); r.at(-1).n += (t.textContent.match(/[\u4e00-\u9fff]/g) || []).length; } return r; };
+    let r = rows(); if (r.length < 2 || r.at(-1).n > 2 && r.at(-1).n * 2 >= r[0].n) continue; const px = parseFloat(getComputedStyle(z).fontSize), w = z.offsetWidth, n = r.length;
+    for (const s of [.92, .85, .78, ...(px > 40 ? [.72, .66] : [])]) { z.style.fontSize = `${px * s}px`; if (rows().length < n) break; } if (rows().length < n) { if (rows().length > 1) even(z.parentNode); continue; } z.style.fontSize = '';
+    for (let x = w - 6; x > w * .45; x -= 6) { z.style.maxWidth = `${x}px`; r = rows(); if (r.length > n) { z.style.maxWidth = `${x + 6}px`; break; } }
+  }
+}
 export const payLine = (open, now) => !open?.at || !open.fog?.length ? '' : `${ago(now - open.at)}, ${open.fog.length < 3 ? open.fog.join(' and ') : 'this'} ${open.fog.length === 2 ? 'were' : 'was'} only sound.`;
 // Which way a finger went: 1 along, 2 up, 3 down and staying low, 4 down. path: [[x, y]], y grows downward. of: the tones it can be
 export function toneOf(path, of) {
@@ -107,7 +116,7 @@ export const touch = k => {
       // a mark never stands at the head of a row
       const words = s.t.reduce((a, t, i) => { if (isPunct(t) && a.length) a[a.length - 1] += tok(t, i); else a.push(tok(t, i)); return a; }, []).map(h => `<span>${h}</span>`).join('');
       el.innerHTML = `${k.ask(esc(st.h || (pay ? 'The same voice' : 'Someone is talking to you')))}<div class="tch-mist${pay ? ' tch-pay' : ''}">${pay ? `<div class="tch-read" style="--n:${cap(n, 3, 7)}">${line(s, { mark: -1 })}</div>` : `<button class="tch-line" lang="zh-CN" style="--n:${cap(n, 3, 7)}" aria-label="Wipe the cloud away">${words}<i class="tch-tip"></i></button>`}<p class="tch-en" hidden>${esc(s.e)}</p><p class="tch-true" hidden></p></div>${pay ? `<div class="tch-ask"></div>` : ''}`;
-      foot.innerHTML = ''; const box = $('.tch-mist', el), F = cloud(cv, pay ? { c: -.4, y: .5, h: .2, low: .86 } : { c: 1, y: .46, h: .42, low: -.4 }); let tries = 0; const tint = setInterval(() => { const c = light(pic); if (c) F.tone(c); if (c && tries > 2 || ++tries > 20 || !pane.isConnected) clearInterval(tint); }, 250); const now = light(pic); if (now) F.tone(now);
+      foot.innerHTML = ''; if (pay) even(el); const box = $('.tch-mist', el), F = cloud(cv, pay ? { c: -.4, y: .5, h: .2, low: .86 } : { c: 1, y: .46, h: .42, low: -.4 }); let tries = 0; const tint = setInterval(() => { const c = light(pic); if (c) F.tone(c); if (c && tries > 2 || ++tries > 20 || !pane.isConnected) clearInterval(tint); }, 250); const now = light(pic); if (now) F.tone(now);
       if (pay) return payoff(); st.fog = fog.filter(t => !isPunct(t));
       const lineEl = $('.tch-line', el), bs = $$('.tch-w', lineEl), mine = bs.filter(b => fog.includes(b.dataset.i && s.t[b.dataset.i]) && !b.matches('.tch-pu')), seen = new Map(mine.map(b => [b, 0])), wind = breeze(); let on = false, over = false, last = null;
       const all = mine.length ? mine : bs.filter(b => !b.matches('.tch-pu')); if (!mine.length) all.forEach(b => seen.set(b, 0));
@@ -146,7 +155,7 @@ export const touch = k => {
       const pane = el.parentNode, pic = inPlace(el, st.art), order = st.ord ||= shuffle(st.o.map((_, i) => i)), hear = st.hear; let slips = 0, busy = true;
       const bub = (s, cls) => `<div class="tch-they ${cls}"><div class="tch-say">${line(s, { mark: -1 })}<p>${esc(s.e)}</p></div>${say(plain(s), 'Hear it again')}</div>`;
       el.innerHTML = `${k.ask(esc(st.q))}<div class="tch-scene">${hear ? bub(hear, 'tch-first') : ''}<div class="tch-you"><div class="tch-slot" aria-live="polite"><i></i><span></span><b class="tch-ghost" aria-hidden="true">${st.o.map(x => `<em>${line(x.s, { mark: -1 })}<p>${esc(x.s.e)}</p></em>`).join('')}</b></div></div><div class="tch-re"></div></div><div class="tch-low"><p class="tch-note" aria-live="polite" hidden></p><div class="tch-tray">${order.map(i => `<button class="tch-line1" data-i="${i}">${line(st.o[i].s, { mark: -1 })}</button>`).join('')}</div></div>`;
-      foot.innerHTML = ''; const slot = $('.tch-slot', el), into = $('span', slot), re = $('.tch-re', el), note = $('.tch-note', el), tray = $('.tch-tray', el), bs = $$('.tch-line1', tray);
+      foot.innerHTML = ''; even(el); const slot = $('.tch-slot', el), into = $('span', slot), re = $('.tch-re', el), note = $('.tch-note', el), tray = $('.tch-tray', el), bs = $$('.tch-line1', tray);
       const halt = on => { pane.classList.toggle('tch-stop', on); document.querySelector('#bd')?.classList.toggle('tch-frozen', on); if (pic) on ? pic.scene?.rest?.() : pic.scene?.wake?.(); else holdScene(on); }, lean = to => { const p = pic || document.querySelector('#bd .bdp'); if (p && !calm()) p.animate([{ transform: 'none' }, { transform: to, offset: .4 }, { transform: 'none' }], { duration: 1700, easing: 'cubic-bezier(.3,0,.2,1)' }); };
       // a long talk on a short phone: the place of the answers, empty now, is given to the talk
       const snug = on => { const low = $('.tch-low', el); low.classList.remove('tch-snug'); if (!on) return; let p = el; while (p && p.scrollHeight <= p.clientHeight + 1) p = p.parentElement; if (p || low.getBoundingClientRect().top + 84 > innerHeight - 74) low.classList.add('tch-snug'); };
@@ -154,9 +163,9 @@ export const touch = k => {
       const give = async (b, o) => {
         if (busy) return; busy = true; const x = st.o[b.dataset.i]; slot.classList.remove('tch-near'); all.forEach(a => { a.idle = true; }); sfx('drop'); await o.go([...way(b, o, slot), { k: 420, c: 34 }]); if (!el.isConnected) return;
         // the line becomes the bubble
-        const f = b.getBoundingClientRect(); b.style.visibility = 'hidden'; into.innerHTML = `${line(x.s, { mark: -1 })}<p>${esc(x.s.e)}</p>`; slot.classList.remove('tch-await'); slot.classList.add('tch-full'); const g = slot.getBoundingClientRect(); if (!calm()) slot.animate([{ transform: `translate(${f.left + f.width / 2 - g.left - g.width / 2}px,${f.top + f.height / 2 - g.top - g.height / 2}px) scale(${f.width / g.width},${f.height / g.height})` }, { transform: 'none' }], { duration: 300, easing: 'cubic-bezier(.3,1.3,.5,1)' }); buzz(10); tray.classList.remove('tch-in');
+        const f = b.getBoundingClientRect(); b.style.visibility = 'hidden'; into.innerHTML = `${line(x.s, { mark: -1 })}<p>${esc(x.s.e)}</p>`; even(into); slot.classList.remove('tch-await'); slot.classList.add('tch-full'); const g = slot.getBoundingClientRect(); if (!calm()) slot.animate([{ transform: `translate(${f.left + f.width / 2 - g.left - g.width / 2}px,${f.top + f.height / 2 - g.top - g.height / 2}px) scale(${f.width / g.width},${f.height / g.height})` }, { transform: 'none' }], { duration: 300, easing: 'cubic-bezier(.3,1.3,.5,1)' }); buzz(10); tray.classList.remove('tch-in');
         halt(false); await tell(el, plain(x.s)); if (!el.isConnected) return; await wait(160);
-        lean(x.ok ? 'scale(1.045)' : 'scale(1.012) translateX(-1.2%)'); if (x.r) { re.innerHTML = bub(x.r, 'tch-new'); snug(true); await tell(el, plain(x.r), $('.say', re)); if (!el.isConnected) return; }
+        lean(x.ok ? 'scale(1.045)' : 'scale(1.012) translateX(-1.2%)'); if (x.r) { re.innerHTML = bub(x.r, 'tch-new'); even(re); snug(true); await tell(el, plain(x.r), $('.say', re)); if (!el.isConnected) return; }
         note.innerHTML = `<b>${esc(x.e || '')}</b>${!x.ok && x.why ? `<span>${esc(x.why)}</span>` : ''}`; come(note); if ($('.tch-snug', el)) requestAnimationFrame(() => note.scrollIntoView({ block: 'end', behavior: calm() ? 'auto' : 'smooth' }));   // a long talk goes up, as talks do
         if (x.ok) { sfx('right'); pane.classList.add('tch-warm'); count(st, !slips); done(foot); return; }
         slips++; b.classList.add('tch-tried'); foot.innerHTML = '<button class="btn main go">Take it back</button>'; foot.classList.add('tch-in');

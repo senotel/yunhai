@@ -3,6 +3,7 @@
 //   slot   Chinese answers where it asks: the answer goes into the very place the question word stood in
 //   name   the learner's own name, in the learner's first sentence. It is kept on this device only.
 import { grow } from './unfold.js';
+import { home, the } from './wall.js';
 import { $, $$, esc } from './core.js';
 import { speak } from './audio.js';
 import { sfx } from './sfx.js';
@@ -21,12 +22,12 @@ export const meet = (k, alive) => ({
   do(st, _, el, foot) {
     const x = k.run().u.acts[st.n];
     el.innerHTML = `${k.ask(esc(x.h))}<div class="wnd mact m-${x.as}" role="slider" tabindex="0" aria-label="${esc(x.h)}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><canvas aria-hidden="true"></canvas><i class="mveil"></i><svg class="mth" aria-hidden="true"><path/></svg><i class="morb a"></i>${x.as === 'meet' ? '<i class="morb b"></i>' : ''}<b class="mzh" lang="zh-CN">${esc(x.c)}</b><p class="wcap"><b>${esc(x.p)}</b><span>${esc(x.e)}</span></p></div>`;
-    const box = $('.wnd', el), a = $('.a', box), b = $('.b', box), path = $('path', box); alive(el, $('canvas', box), x.art, 1); requestAnimationFrame(() => box.classList.add('on')); let p = 0, held = null, over = false;
+    const box = $('.wnd', el), a = $('.a', box), b = $('.b', box), path = $('path', box); alive(el, $('canvas', box), x.art, 1); requestAnimationFrame(() => box.classList.add('on')); let p = 0, held = null, over = false, side = 1;
     foot.innerHTML = '<button class="btn soft go skip2">Show me</button>'; const go = $('.go', foot);
     // where the light stands, 0 to 1 of its way
     const put = v => {
       p = Math.max(0, Math.min(1, v)); box.style.setProperty('--p', p); box.setAttribute('aria-valuenow', Math.round(p * 100)); const W = box.clientWidth, H = box.clientHeight, y = H * .4; let A, B;
-      if (x.as === 'me') { A = [W / 2, H * (.18 + .5 * p)]; B = [W / 2, H + 20]; } else if (x.as === 'glad') { A = [W / 2, H * (.68 - .5 * p)]; B = [W / 2, H + 20]; } else { A = [W * (.17 + .33 * p), y]; B = [W * (.83 - .33 * p), y]; }
+      if (x.as === 'me') { A = [W / 2, H * (.18 + .5 * p)]; B = [W / 2, H + 20]; } else if (x.as === 'glad') { A = [W / 2, H * (.68 - .5 * p)]; B = [W / 2, H + 20]; } else if (x.as === 'away') { A = [W * (.5 + .56 * p * side), H * (.4 - .1 * p)]; B = [W / 2, y]; } else { A = [W * (.17 + .33 * p), y]; B = [W * (.83 - .33 * p), y]; }
       a.style.transform = `translate(${A[0]}px,${A[1]}px)`; if (b) b.style.transform = `translate(${B[0]}px,${B[1]}px)`;
       const s = (1 - p) * (x.as === 'meet' ? H * .16 : W * .16); path.setAttribute('d', x.as === 'meet' ? `M${A}Q${(A[0] + B[0]) / 2} ${y + s} ${B}` : `M${A}C${A[0] + s} ${(A[1] + B[1]) / 2} ${A[0] - s} ${(A[1] + B[1]) / 2} ${B}`);
     };
@@ -36,12 +37,12 @@ export const meet = (k, alive) => ({
     const glide = () => run(p, 1, 1100 * (1 - p) + 120, t => t * t * (3 - 2 * t), end);
     go.onclick = () => { if (!over) { go.disabled = true; glide(); } };
     box.addEventListener('pointerdown', e => { if (over) return speak(x.c); const r = box.getBoundingClientRect(); held = { x: e.clientX, y: e.clientY, p, s: e.clientX - r.left < r.width / 2 ? 1 : -1 }; box.setPointerCapture(e.pointerId); box.classList.add('held'); });
-    box.addEventListener('pointermove', e => { if (!held || over) return; const W = box.clientWidth, H = box.clientHeight, dx = e.clientX - held.x, dy = e.clientY - held.y; put(held.p + (x.as === 'me' ? dy / (H * .45) : x.as === 'glad' ? -dy / (H * .4) : dx * held.s / (W * .3))); if (p > .96) end(); });
+    box.addEventListener('pointermove', e => { if (!held || over) return; const W = box.clientWidth, H = box.clientHeight, dx = e.clientX - held.x, dy = e.clientY - held.y; put(held.p + (x.as === 'away' ? (side = Math.abs(dx) > 4 && held.p < .05 ? Math.sign(dx) : side, dx * side / (W * .42)) : x.as === 'me' ? dy / (H * .45) : x.as === 'glad' ? -dy / (H * .4) : dx * held.s / (W * .3))); if (p > .96) end(); });
     for (const q of ['pointerup', 'pointercancel']) box.addEventListener(q, () => { if (!held) return; held = null; box.classList.remove('held'); if (p > .55) glide(); else run(p, 0, 260, t => 1 - (1 - t) ** 3); });
     box.addEventListener('keydown', e => { const d = { ArrowRight: .15, ArrowUp: .15, ArrowLeft: -.15, ArrowDown: -.15 }[e.key]; if (d && !over) { e.preventDefault(); put(p + d); if (p > .96) end(); } });
   },
   slot(st, _, el, foot) {
-    const x = k.run().u.slots[st.n], own = me(), of = [...x.o, ...(x.me && own ? [[own, '', '', '', 1]] : [])], done = new Set(); let busy = false, free = false;
+    const x = k.run().u.slots[st.n], own = me(), of = [...x.o, ...(x.me && own ? [[own, '', '', '', 1]] : []), ...(x.land && home() && home()[0] !== 'CN' ? [[home()[2], home()[3], `I’m from ${the(home()[1])}.`, `我是${home()[2]}人。`]] : [])], done = new Set(); let busy = false, free = false;
     el.innerHTML = `${k.ask(esc(x.h))}<div class="wnd mslot"><div class="mrw" lang="zh-CN">${row(x.q, x.at)}</div><i class="mdrop" aria-hidden="true"></i><div class="mrw" lang="zh-CN">${row(x.a)}</div><p class="wse">${esc(x.qe)}</p></div>${x.w ? `<button class="lit how" aria-expanded="false">${icon('tip')}How it works</button><div class="howb" hidden>${x.w.map(w => `<p>${esc(w)}</p>`).join('')}</div>` : ''}<div class="wadd">${of.map((o, i) => `<button class="wti" data-i="${i}"${o[4] ? ` style="--n:${[...o[0]].length}"` : ''}><b lang="${o[4] ? 'en' : 'zh-CN'}">${esc(o[0])}</b></button>`).join('')}</div>`;
     const box = $('.wnd', el), en = $('.wse', el), tiles = $$('.wti', el), hole = $('.hole', box), hz = $('b', hole), hp = $('small', hole); foot.innerHTML = '<button class="btn soft go skip2">Show me</button>'; const go = $('.go', foot);
     const put = async t => {

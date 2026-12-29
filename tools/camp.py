@@ -14,7 +14,7 @@ import csv, json, os, re, subprocess, sys, unicodedata
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'
 C = json.load(open(R + 'content/camp.json', encoding='utf-8')); HAN = re.compile('[\u4e00-\u9fff]+')
 ROWS = {r['word']: r for r in csv.DictReader(open(R + 'content/hsk2026.tsv', encoding='utf-8'), delimiter='\t') if r['level'] == '1'}
-MARK = {'a': 'āáǎà', 'e': 'ēéěè', 'i': 'īíǐì', 'o': 'ōóǒò', 'u': 'ūúǔù'}
+ALL = 'āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ'; MARK = {'a': 'āáǎà', 'e': 'ēéěè', 'i': 'īíǐì', 'o': 'ōóǒò', 'u': 'ūúǔù'}
 def marked(s, n):
     """ma, 3 -> mǎ"""
     v = next((c for c in 'ae' if c in s), 'o' if 'ou' in s else [c for c in s if c in 'aeiou'][-1]); return s.replace(v, MARK[v][n - 1], 1)
@@ -33,7 +33,8 @@ def need(x, taught, q):
     return x
 def sentence(row, known, i=None):
     t = row[0].split(' '); bad = [x for x in t if HAN.search(x) and x not in known and x not in NAMES]; assert not bad, f'{row[0]}: {bad} not taught yet'
-    return {'t': t, 'p': [ROWS[x]['pinyin'] if x in ROWS else NAMES.get(x, '') for x in t], 'e': row[1], **({'i': i} if i is not None else {})}
+    p = [ROWS[x]['pinyin'] if x in ROWS else NAMES.get(x, '') for x in t]; p = ['bú' if x == '不' and p[k + 1] and any(ch in 'àèìòùǜ' for ch in p[k + 1].split(' ')[0]) and next(ch for ch in p[k + 1] if ch in ALL) in 'àèìòùǜ' else y for k, (x, y) in enumerate(zip(t, p))]   # 不 climbs before a falling tone
+    return {'t': t, 'p': p, 'e': row[1], **({'i': i} if i is not None else {})}
 
 def chapter(c, n):
     known = {w for d in C['chapters'][:n + 1] for w in d['words']}; L = {k: sentence(v, known) for k, v in c['lines'].items()}; g = c['g']
@@ -81,6 +82,11 @@ def chapter(c, n):
         if a == 'tone': return {'type': a, 's': marked(r[0][:-1], int(r[0][-1])), 'n': int(r[0][-1]), 'of': [int(x) for x in (r[1] if len(r) > 1 else '1234')], 'all': [marked(r[0][:-1], i) for i in range(1, 5)]}
         if a == 'duel': return {'type': a, 's': [marked(r[0], 2), marked(r[0], 3)]}
         if a == 'do': assert r[0] in c['acts'], q; return {'type': a, 'n': r[0]}
+        if a == 'add':                                                    # one small word goes into a line and turns it around
+            x = c['adds'][r[0]]; s, t = said(x['from'], q), said(x['to'], q); w, i = need(x['w'], before + seen, q), x['at']; assert t['t'][i] == w and [y for y in t['t'] if HAN.search(y)] == [y for y in s['t'][:i] + [w] + s['t'][i:] if HAN.search(y)], q
+            return {'type': a, 'a': s, 'b': t, 'i': i, 'w': w, 'p': t['p'][i], 'h': x['h'], 'k': key(w)}
+        if a == 'from': return {'type': a}
+        if a == 'wall': x = c['walls'][r[0]]; return {'type': a, 'h': x['h'], 'pins': x['pins']}
         if a in ('slot', 'name'): assert r[0] in c['slots'], q; return {'type': a, 'n': r[0]}
         if a in ('show', 'scene'): assert r[0] in c[a + 's'], q; return {'type': a, 'n': r[0]}
         if a in ('whole', 'snap', 'swap', 'after'):                       # the end of the introduction: one sentence (js/sentence.js)

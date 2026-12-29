@@ -16,7 +16,7 @@ export function tookMinutes(u, steps, ms) {
   state.pace[k] = p ? { s: +(p.s + (s - p.s) / 4).toFixed(1), n: p.n + 1 } : { s: +((FIRST[k] + s) / 2).toFixed(1), n: 1 }; save();
 }
 // a part starts at a stop and runs to the next part's first
-export const PARTS = { b1: [['z0', 'The teahouse'], ['z4', 'The old gate'], ['z7', 'The way back'], ['z9', 'The evening']], b2: [['z1', 'On the train'], ['z4', 'Getting to know them'], ['z8', 'Not strangers now']], t1u1: [['l1', 'The door opens'], ['t1', 'The wedding'], ['t2', 'Who called her name?']], core: [['l1', 'Meet the words'], ['t1', 'Go deeper'], ['t2', 'Make it yours']] };
+export const PARTS = { b1: [['z0', 'The teahouse'], ['z4', 'The old gate'], ['z7', 'The way back'], ['z9', 'The evening']], b2: [['z1', 'On the train'], ['z4', 'Getting to know them'], ['z8', 'Not strangers now']], b3: [['z1', 'The empty map'], ['z4', 'Crossed threads'], ['z8', 'The whole wall']], t1u1: [['l1', 'The door opens'], ['t1', 'The wedding'], ['t2', 'Who called her name?']], core: [['l1', 'Meet the words'], ['t1', 'Go deeper'], ['t2', 'Make it yours']] };
 export function partsOf(u) {
   const ns = nodesOf(u), cut = u.parts || PARTS[u.id] || (u.camp ? [] : PARTS.core), at = cut.map(([n]) => ns.findIndex(x => x.n === n)); if (!cut.length || at.some(i => i < 0)) return [];
   return cut.map(([, name], i) => { const of = ns.slice(at[i], at[i + 1]), id = n => u.id + '.' + n.n; return { name, of, done: of.filter(n => done(id(n))).length, left: of.filter(n => !done(id(n))).reduce((s, n) => { const r = stashed(id(n)); return s + stepsOf(n) * secs(u) / 60 * (r ? 1 - r.i / r.q.length : 1); }, 0) }; });
