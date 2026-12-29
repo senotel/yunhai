@@ -1,11 +1,11 @@
 // Characters: write any character that has stroke data, five at a time or one you searched for.
-// Match: pair words with meanings against the clock. Patterns: build a sentence around a grammar pattern.
+// Match: pair words with meanings; the time is only a note beside it. Patterns: build a sentence around a grammar pattern.
 import { stop, speak, read1 } from './audio.js';
 import { sfx, sfxReset } from './sfx.js';
 import { icon } from './icons.js';
 import { isPunct } from './exercises.js';
 import { $, $$, D, esc, seg, line, say, plain, loadTheme, loadStrokes } from './core.js';
-import { T, keep, R, page, setRedraw, level, words, loading, failed, round, result, index, IX, known, plural } from './tools-kit.js';
+import { T, keep, R, page, setRedraw, level, words, loading, failed, round, result, index, IX, known, plural, setKey, held, hold } from './tools-kit.js';
 import { onCamp, patterns } from './camp.js';
 import { shuffle, draw, clock, lookUp } from './tools-level.js';
 import { build } from './tools-ear.js';
@@ -37,7 +37,7 @@ const STAGES = [['watch', 'Watch'], ['trace', 'Trace'], ['memory', 'From memory'
 export async function writePage(id) {
   setRedraw(() => writePage(id));
   const c = id ? decodeURIComponent(id) : '';
-  const box = page('twrite', 'Characters', '', c ? { back: '#tools.write', scope: false } : {}), t = R.n; loading(box);
+  const box = page('twrite', 'Characters', '', c ? { back: '#tools.write', scope: false } : { right: `<button class="tseek" aria-label="Find a character" aria-expanded="false">${icon('search')}</button>` }), t = R.n; loading(box);
   try { await index(); } catch { if (t === R.n) failed(box, () => writePage(id)); return; }
   if (t !== R.n) return;
   if (c && IX.ch[c]) return oneChar(box, c);
@@ -49,11 +49,13 @@ export async function writePage(id) {
     const q = e.target.value, f = $('.tfound', box), hits = lookUp(q, entries, 24); f.hidden = !q.trim(); $('.tstage', box).hidden = !!q.trim();
     f.innerHTML = hits.length ? `<div class="tgridc">${hits.map(h => `<a href="#tools.write.${encodeURIComponent(h.w)}"><b lang="zh-CN">${esc(h.w)}</b><small>${esc(h.p)}</small></a>`).join('')}</div>` : `<p class="none">No character found.</p>`;
   };
+  // on a short screen the field is behind its icon in the title bar (css/tools.css)
+  $('.tseek').onclick = e => { const b = e.currentTarget, on = b.getAttribute('aria-expanded') !== 'true', q = $('#tchq', box); b.setAttribute('aria-expanded', on); if (on) q.focus(); else if (q.value) { q.value = ''; q.dispatchEvent(new Event('input')); } };
   const stage = $('.tstage', box);
   const start = () => {
-    const N = 5, qs = draw(pool, N, seen, x => 'c' + x.c); qs.forEach(x => seen.add('c' + x.c));
+    const key = setKey('write'), qs = held(key)?.qs || draw(pool, 5, seen, x => 'c' + x.c); qs.forEach(x => seen.add('c' + x.c));
     stage.innerHTML = '<div class="tround"></div>';
-    round($('.tround', stage), { tool: 'write', n: N, again: start, label: ok => ok ? 'Written' : 'Written, with help',
+    round($('.tround', stage), { tool: 'write', n: qs.length, set: { key, qs }, again: start, label: ok => ok ? 'Written' : 'Written, with help',
       ask: (i, el, answer) => {
         const x = qs[i]; let ph = 0, ctl = null;
         const draw1 = async () => {
@@ -89,13 +91,14 @@ export async function matchPage() {
   if (t !== R.n) return;
   const pool = words().filter(w => w.g && [...w.w].length <= 4), BOARDS = 3, PAIRS = 5, key = 'match' + level();
   const start = () => {
-    const picked = []; for (const w of draw(pool, pool.length, seen, w => 'm' + w.w)) { if (picked.length >= BOARDS * PAIRS) break; if (!picked.some(o => o.g === w.g || o.w === w.w)) picked.push(w); }
+    const at = setKey('match'), was = held(at), picked = was?.picked || []; if (!was) for (const w of draw(pool, pool.length, seen, w => 'm' + w.w)) { if (picked.length >= BOARDS * PAIRS) break; if (!picked.some(o => o.g === w.g || o.w === w.w)) picked.push({ w: w.w, g: w.g }); }
     picked.forEach(w => seen.add('m' + w.w));
-    let b = 0, t0 = 0, pen = 0, slips = 0, tick = 0; const me = R.n; sfxReset('match');
-    const now = () => t0 ? Date.now() - t0 + pen : 0;
+    let b = was?.b || 0, t0 = 0, pen = was?.ms || 0, slips = was?.slips || 0, tick = 0;   // pen: seconds from before this visit to the page, and two for each slip
+    const me = R.n; sfxReset('match');
+    const now = () => pen + (t0 ? Date.now() - t0 : 0);
     const board = () => {
       const ws = picked.slice(b * PAIRS, b * PAIRS + PAIRS), left = shuffle(ws), right = shuffle(ws); let sel = null, open = ws.length;
-      box.innerHTML = `<div class="tmhead"><p class="tclock num" role="timer">${clock(now())}</p><p class="tcount num">Board ${b + 1} of ${BOARDS}${T.best[key] ? ` · best ${clock(T.best[key])}` : ''}</p></div>
+      box.innerHTML = `<div class="tmhead"><p class="tcount num">Board ${b + 1} of ${BOARDS}</p><p class="tclock num" role="timer">${clock(now())}</p></div>
         <div class="tpairs"><div>${left.map(w => `<button class="tpl" lang="zh-CN" data-w="${esc(w.w)}">${esc(w.w)}</button>`).join('')}</div><div>${right.map(w => `<button class="tpr" data-w="${esc(w.w)}">${esc(w.g.split('; ')[0])}</button>`).join('')}</div></div>
         `;
       $('.tpairs', box).onclick = e => {
@@ -103,15 +106,15 @@ export async function matchPage() {
         if (!t0) { t0 = Date.now(); clearInterval(tick); tick = setInterval(() => { const c = $('.tclock', box); if (me !== R.n || !c) return clearInterval(tick); c.textContent = clock(now()); }, 100); }
         if (!sel || sel.className === btn.className) { sel?.classList.remove('sel'); sel = btn; btn.classList.add('sel'); sfx('tap'); return; }
         const ok = sel.dataset.w === btn.dataset.w, a = sel, z = btn; sel = null; a.classList.remove('sel');
-        if (ok) { [a, z].forEach(x => { x.disabled = true; x.classList.add('good'); }); sfx('match'); if (!--open) { b++; setTimeout(() => { if (me !== R.n) return; if (b < BOARDS) board(); else end(); }, 350); } }
+        if (ok) { [a, z].forEach(x => { x.disabled = true; x.classList.add('good'); }); sfx('match'); if (!--open) { b++; hold(at, { picked, b, slips, ms: now() }); setTimeout(() => { if (me !== R.n) return; if (b < BOARDS) board(); else end(); }, 350); } }
         else { pen += 2000; slips++; sfx('wrong'); [a, z].forEach(x => { x.classList.add('bad'); setTimeout(() => x.classList.remove('bad'), 420); }); }
       };
     };
     const end = () => {
-      clearInterval(tick); const ms = now(), old = T.best[key], best = !old || ms < old; if (best) { T.best[key] = ms; keep(); }
-      result(box, { tool: 'match', right: BOARDS * PAIRS - Math.min(slips, BOARDS * PAIRS), total: BOARDS * PAIRS, again: start, big: clock(ms), line: `${BOARDS * PAIRS} pairs${slips ? `, ${plural(slips, 'wrong pair')}` : ', none wrong'}. ${best ? (old ? 'Your best time at this level.' : 'That is the time to beat.') : `Your best is ${clock(old)}.`}` });
+      clearInterval(tick); hold(at); const ms = now(), old = T.best[key], best = !old || ms < old; if (best) { T.best[key] = ms; keep(); }
+      result(box, { tool: 'match', right: BOARDS * PAIRS - Math.min(slips, BOARDS * PAIRS), total: BOARDS * PAIRS, again: start, big: `${BOARDS * PAIRS}<small>pairs</small>`, line: slips ? plural(slips, 'slip') : 'No slips', extra: `<p class="tavg num">${clock(ms)}${!old ? '' : best ? ', your fastest at this level' : `, your fastest is ${clock(old)}`}</p>` });
     };
-    board();
+    if (b < BOARDS) board(); else end();
   };
   if (pool.length < BOARDS * PAIRS) { box.innerHTML = '<p class="none">Too few words here for a game.</p>'; return; }
   start();
@@ -122,9 +125,8 @@ export async function grammarPage() {
   setRedraw(grammarPage);
   const box = page('tgram', 'Patterns', '', { scope: false }), t = R.n; loading(box);
   const start = async () => {
-    const me = R.n; loading(box);
-    let qs = [];
-    try {
+    const me = R.n; loading(box); const key = onCamp() ? 'grammar|camp' : 'grammar'; let qs = held(key)?.qs || [];
+    if (!qs.length) try {
       await index();
       if (onCamp()) qs = draw(patterns(), 6, seen, q => 'g' + q.g.p + q.s.e);
       else for (const n of shuffle(D.outline.map(o => o.n)).slice(0, 2)) {
@@ -133,11 +135,12 @@ export async function grammarPage() {
         qs.push(...draw(all, 3, seen, q => 'g' + q.g.p));
       }
     } catch { if (me === R.n) failed(box, grammarPage); return; }
-    if (me !== R.n) return; qs.forEach(q => seen.add('g' + q.g.p + (onCamp() ? q.s.e : ''))); qs = shuffle(qs);
+    if (me !== R.n) return; qs.forEach(q => seen.add('g' + q.g.p + (onCamp() ? q.s.e : ''))); qs = held(key)?.qs || shuffle(qs).map(({ th, g, s }) => ({ th, g: { p: g.p, n: g.n }, s }));
     box.innerHTML = '<div class="tround"></div>';
-    round($('.tround', box), { tool: 'grammar', n: qs.length, again: start, ask: (i, el, answer) => {
+    round($('.tround', box), { tool: 'grammar', n: qs.length, set: { key, qs }, again: start, ask: (i, el, answer) => {
       const q = qs[i];
-      el.innerHTML = `<div class="tpat"><h2${/[a-z]{3}/.test(q.g.p) ? '' : ' lang="zh-CN"'}>${esc(q.g.p)}</h2><p>${esc(q.g.n)}</p></div><div class="tbuild"></div>`;
+      el.innerHTML = `<div class="tpat"><h2${/[a-z]{3}/.test(q.g.p) ? '' : ' lang="zh-CN"'}>${esc(q.g.p)}</h2><p>${esc(q.g.n)}</p><button class="tpmore">More</button></div><div class="tbuild"></div>`;
+      const p = $('.tpat p', el), more = $('.tpmore', el); more.hidden = p.scrollHeight <= p.clientHeight + 1; more.onclick = () => { p.classList.add('whole'); more.hidden = true; };
       build(q, [], $('.tbuild', el), answer, { heard: false, task: 'Build it with the pattern' });
     } });
   };

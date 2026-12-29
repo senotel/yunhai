@@ -198,7 +198,7 @@ nav#tabs .ic{width:24px;height:24px;transition:transform var(--d-slow) var(--spr
 .star:not([aria-pressed=true]){color:var(--muted)}
 .chips [aria-pressed=true]{background:var(--ink);color:var(--paper)}
 :is(.say:not(.snd):not(.ear),.star,.chips button,.step3 button,.tslow,.tspd).dn{transform:translateY(2px);box-shadow:var(--ring)}
-.lit{padding:0 13px;min-height:38px;border-radius:var(--r-full);background:var(--solid);box-shadow:var(--ring),0 2px 0 1px var(--lip1);color:var(--ink2)}.lit.dn{transform:translateY(2px);box-shadow:var(--ring)}
+.lit{padding:0 13px;border-radius:var(--r-full);background:var(--solid);box-shadow:var(--ring),0 2px 0 1px var(--lip1);color:var(--ink2)}.lit.dn{transform:translateY(2px);box-shadow:var(--ring)}
 .seg button{color:var(--ink2)}
 /* reading: pinyin only where a word is new; a tap shows a word's pinyin when only characters are on */
 /* a hidden reading takes no width, so words stand evenly; a line or tile with none showing keeps no room above it either */
@@ -216,8 +216,8 @@ nav#tabs .ic{width:24px;height:24px;transition:transform var(--d-slow) var(--spr
 .btn:not(.main,.good,.bad){background:light-dark(#fff,#34343a);--ring:0 0 0 1px light-dark(#1112142e,#ffffff3d)}.btn:not(.main,.good,.bad,.del,:disabled){color:var(--ink)}
 
 /* Whatever can be pressed and has no press of its own above gives a little and springs back. Checked for every page by tests of the page itself. */
-:is(.dheart,.hm,.dcred,.chead,.tcards,.starts a,.seg button,.costages a,nav#tabs a .ic){transition:scale var(--d-base) var(--spring-soft),color var(--d-base)}
-:is(.dheart,.hm,.starts a,.seg button).dn{scale:.92;transition-duration:var(--d-press)}:is(.dcred,.chead,.tcards).dn{scale:.975;transition-duration:var(--d-press)}
+:is(.dheart,.hm,.dcred,.starts a,.seg button,.costages a,nav#tabs a .ic){transition:scale var(--d-base) var(--spring-soft),color var(--d-base)}
+:is(.dheart,.hm,.starts a,.seg button).dn{scale:.92;transition-duration:var(--d-press)}.dcred.dn{scale:.975;transition-duration:var(--d-press)}
 nav#tabs a.dn .ic{scale:.86;transition-duration:var(--d-press)}
 /* a row pressed: the whole line goes down, its star or tick with it (js/press.js). The browser's own press never lights only the link in it */
 .dnr:not(li){background:var(--fill2)!important;border-radius:var(--r-md);box-shadow:none!important}.dnr>.dn:not(#z){background:none!important}

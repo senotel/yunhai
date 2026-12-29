@@ -1,12 +1,12 @@
-// Cloud: the language intelligence hub. The Cloud Translator leads; Dictionary, Explorer and Sentence Analyzer stand beside it.
+// Cloud: the review first, then what looks things up (Flashcards, Dictionary, Translator, Pronunciation, Sentence Analyzer, Word Explorer), then practice.
 // Routes: #cloud, #cloud.translate, #cloud.dictionary(.word), #cloud.explorer(.word), #cloud.analyzer(.text), #cloud.check
 // The translator's model is one function in js/cloud-model.js. What is remembered lives under pomron.cloud (js/cloud-store.js).
-import { toolsPart, cardsHero } from './tools.js';
+import { toolsPart } from './tools.js';
 import { stop } from './audio.js';
 import { icon } from './icons.js';
 import { top, ask } from './ui.js';
-import { $, $$, main, esc, say, openSheet, closeSheet, hidePop, dueCards } from './core.js';
-import { MODES, LANGS, modeName, translate, loadExamples, examplesNow } from './cloud-model.js';
+import { $, $$, main, esc, say, openSheet, closeSheet, hidePop } from './core.js';
+import { MODES, LANGS, ASK, modeName, translate, loadExamples, examplesNow } from './cloud-model.js';
 import { C, keep, remember, isSaved, toggleSaved, clearHistory } from './cloud-store.js';
 import { loadLex } from './cloud-lex.js';
 import { zline, dialHTML, dial, copyBtn, hold, PUNCT } from './cloud-ui.js';
@@ -26,54 +26,46 @@ function swap(el, html, cls = 'cin') { el.innerHTML = html; if (calm()) return; 
 const put = (el, html) => { if (el && el.innerHTML !== html) swap(el, html, 'cnow'); };
 
 /* ---------- the hub ---------- */
-const TOOLS = [
-  ['check', '改', 'Writing Check'],
-  ['dictionary', '典', 'Dictionary'],
-  ['pronunciation', '音', 'Pronunciation'],
-  ['analyzer', '析', 'Sentence Analyzer'],
-  ['explorer', '辨', 'Word Explorer']
+const LOOK = [
+  ['cards', 'cards', 'Flashcards'],
+  ['cloud.dictionary', 'book', 'Dictionary'],
+  ['cloud.translate', 'literal', 'Translator'],
+  ['cloud.pronunciation', 'speaking', 'Pronunciation'],
+  ['cloud.analyzer', 'puzzle', 'Sentence Analyzer'],
+  ['cloud.explorer', 'match', 'Word Explorer'],
+  ['cloud.check', 'pencil', 'Writing Check']
 ];
-const SHOW = 'eat';   // the line the hub plays with
 function hub() {
-  stop(); const part = toolsPart();
-  main.innerHTML = `<div class="page cl chub"><h1 class="big">Cloud</h1>${cardsHero()}
-    <section class="chero glass" aria-label="Cloud Translator">
-      <a class="chead" href="#cloud.translate"><i class="ymk" aria-hidden="true"></i><span><b>Cloud Translator</b></span>${icon('right')}</a>
-      <div class="cdemo" aria-live="polite"><p class="cden"></p><div class="cdzh"></div></div>
-      ${dialHTML(MODES, C.mode)}
-      <a class="btn${dueCards().length ? '' : ' main'} wide cgo" href="#cloud.translate">Translate something</a>
-    </section>
-    ${centerHero()}
-    <div class="ctiles">${TOOLS.filter(t => SUB[t[0]] && (t[0] !== 'check' || online())).map(([r, g, name]) => `<a class="ctile glass" href="#${SUB[r] ? 'cloud.' + r : r === 'dictionary' ? 'words' : 'cloud.' + r}"><b class="cg" lang="zh-CN" aria-hidden="true">${g}</b><span><b>${name}</b></span></a>`).join('')}</div>${part.html}</div>`; part.bind();
-  const zh = $('.cdzh'), en = $('.cden');
-  const paint = (m, first) => { const e = examplesNow()?.find(x => x.id === SHOW); if (!e) return; en.textContent = e.en; const r = e.m[m]; first ? (zh.innerHTML = zline(r.t, r.p, { cls: 'l' })) : put(zh, zline(r.t, r.p, { cls: 'l' })); };
-  const room = () => { const e = examplesNow()?.find(x => x.id === SHOW); if (e) hold(zh, Object.values(e.m).map(r => zline(r.t, r.p, { cls: 'l' }))); };
-  dial($('.cdial'), { onInput: m => { C.mode = m; paint(m); }, onChange: keep });
-  loadExamples().then(() => { if (zh.isConnected) { room(); paint(C.mode, true); document.fonts?.ready.then(room); } }, () => {});
-  loadLex().catch(() => {});
+  stop();
+  main.innerHTML = `<div class="page cl chub"><h1 class="big">Cloud</h1>${centerHero()}
+    <ul class="nodes clook">${LOOK.filter(t => t[0] !== 'cloud.check' || online()).map(([to, ic, name]) => `<li><a href="#${to}"><i class="sq">${icon(ic)}</i><span><b>${name}</b></span>${icon('right')}</a></li>`).join('')}</ul>${toolsPart()}</div>`;
+  loadExamples().catch(() => {}); loadLex().catch(() => {});
 }
 
 /* ---------- the translator ---------- */
-const T = { text: '', res: null, cmp: '', other: null, sense: '', busy: 0 };
+const T = { text: '', res: null, cmp: '', other: null, sense: '', busy: 0, all: false };
 const HAD = new Map();   // answers of this visit: a mode seen once is never asked for again
 // the words one version has and the other does not; when nearly everything differs, marking it all would say nothing
 const difs = (a, b) => { const d = a.t.map((w, i) => PUNCT.test(w) || b.t.includes(w) ? -1 : i).filter(i => i >= 0), n = a.t.filter(w => !PUNCT.test(w)).length; return d.length > n * .6 ? [] : d; };
+// Without a server only the ready sentences can be answered: they are the page then, chosen by a tap, and there is no field that would
+// lead nowhere. The field, the button and free text come back by themselves once js/cloud-server.js has an address.
 function translator() {
-  stop();
+  stop(); const free = online(); if (ASK.text) { T.text = ASK.text; T.res = null; T.cmp = T.sense = ''; ASK.text = ''; }
   const lname = (set, v) => (LANGS[set].find(l => l[0] === v) || LANGS[set][0])[1], from = C.from, to = C.to;
-  main.innerHTML = `<div class="page subp cl tin ctr">${top('Cloud Translator', { back: '#cloud', right: `<button class="ib chist" aria-label="History and saved">${icon('clock')}</button>` })}
+  main.innerHTML = `<div class="page subp cl tin ctr">${top('Translator', { back: '#cloud', right: `<button class="ib chist" aria-label="History and saved">${icon('clock')}</button>` })}
+    ${free ? '' : '<p class="cready">These sentences are ready, each in eight styles. Your own text can’t be translated yet.</p>'}
     <${PAIRS ? 'button' : 'p'} class="clang" aria-label="Languages: ${lname('from', from)} to ${lname('to', to)}"><b>${lname('from', from)}</b>${icon('arrow')}<b>${lname('to', to)}</b></${PAIRS ? 'button' : 'p'}>
-    <div class="cin0"><label class="cfield"><span class="vh">English to translate</span><textarea id="cin" rows="2" maxlength="600" placeholder="Type or paste English" autocomplete="off" autocapitalize="sentences" spellcheck="true" enterkeyhint="go">${esc(T.text)}</textarea></label>
+    <div class="cin0"${free ? '' : ' hidden'}><label class="cfield"><span class="vh">English to translate</span><textarea id="cin" rows="2" maxlength="600" placeholder="Type or paste English" autocomplete="off" autocapitalize="sentences" spellcheck="true" enterkeyhint="go">${esc(T.text)}</textarea></label>
       <button class="ib cclr" aria-label="Clear" hidden>${icon('x')}</button></div>
-    <div class="ctry"><span>Try</span><div class="ctryrow"></div></div>
-    ${dialHTML(MODES, C.mode)}
+    ${free ? '<div class="ctry"><span>Try</span><div class="ctryrow"></div></div>' : '<ul class="nodes cpick"></ul><section class="cgot" hidden><p></p><button class="ib cback" aria-label="Choose another sentence">' + icon('x') + '</button></section>'}
+    <div class="cdialw"${free ? '' : ' hidden'}>${dialHTML(MODES, C.mode)}</div>
     <div class="cout" aria-live="polite"></div>
-    <div class="cbar"><button class="btn main wide cdo" disabled>Translate</button></div></div>`;
+    <div class="cbar"${free ? '' : ' hidden'}><button class="btn main wide cdo" disabled>Translate</button></div></div>`;
   const input = $('#cin'), out = $('.cout'), go = $('.cdo'), clr = $('.cclr');
   const grow = () => { input.style.height = 'auto'; input.style.height = Math.min(220, input.scrollHeight) + 'px'; clr.hidden = !input.value; };
   const fresh = () => !!T.res && T.res.text === input.value.trim() && T.res.mode === C.mode;
   const button = () => { const f = fresh(); go.disabled = f || !input.value.trim(); go.classList.toggle('at-ease', f); };   // it keeps its place; only its ink goes
-  const tries = () => { const ex = examplesNow() || []; $('.ctryrow').innerHTML = ex.map(e => `<button data-ex="${e.id}">${esc(e.label)}</button>`).join(''); };
+  const tries = () => { const ex = examplesNow() || []; if (!free) $('.cpick').innerHTML = [...ex.slice(1), ...ex.slice(0, 1)].map(e => `<li><button data-ex="${e.id}"><span><b>${esc(e.en)}</b></span>${icon('right')}</button></li>`).join(''); else $('.ctryrow').innerHTML = ex.map(e => `<button data-ex="${e.id}">${esc(e.label)}</button>`).join(''); };
   const get = async mode => {
     const k = [C.from, C.to, mode, T.sense, input.value.trim()].join('|'); if (HAD.has(k)) return HAD.get(k);
     const r = await translate({ text: input.value.trim(), mode, from: C.from, to: C.to, sense: T.sense }); if (r.ok) HAD.set(k, r); return r;
@@ -98,13 +90,21 @@ function translator() {
     if (el.hidden || !el.firstChild) { el.innerHTML = meaning(m); el.hidden = false; }
     m.options?.forEach(o => { const b = $(`[data-sense="${o.id}"]`, el); if (b) { b.setAttribute('aria-checked', o.id === r.sense); $('small', b).textContent = o.zh; } });
   };
+  // two styles worth comparing, the most formal and the most casual that is not already shown; the others behind one button
+  const versus = (mode, b) => {
+    const two = [['formal', 'business'], ['casual', 'conversational']].map(x => x.find(m => m !== mode)); if (T.cmp && !two.includes(T.cmp)) T.all = true;
+    const row = $('.ccmprow', out), list = T.all ? MODES.map(m => m[0]).filter(m => m !== mode) : two, html = list.map(m => `<button data-cmp="${m}" aria-pressed="${!!b && m === T.cmp}">${modeName(m)}</button>`).join('') + (T.all ? '' : '<button data-all>More styles</button>');
+    if (row.dataset.l !== list.join() || !row.firstChild) { row.dataset.l = list.join(); row.innerHTML = html; } else $$('[data-cmp]', row).forEach(x => x.setAttribute('aria-pressed', !!b && x.dataset.cmp === T.cmp));
+  };
+  // without a server: the list of sentences, or the one that was chosen with its answer
+  const stage = on => { $('.cready').hidden = $('.cpick').hidden = on; $('.cgot').hidden = $('.cdialw').hidden = !on; if (on) { $('.cgot p').textContent = T.res.text; dispatchEvent(new Event('resize')); } };
   const paint = isNew => {
-    const r = T.res, b = r?.ok && T.cmp && T.cmp !== r.mode ? T.other : null; button();
+    const r = T.res, b = r?.ok && T.cmp && T.cmp !== r.mode ? T.other : null; button(); if (!free) stage(!!r?.ok);
     if (!r) { out.innerHTML = ''; return; }
-    if (!r.ok) { swap(out, r.reason === 'empty' ? '' : `<div class="csoon"><h2>${esc(r.reason === 'soon' ? 'Free translation opens soon' : r.reason === 'language' ? 'This pair opens soon' : 'No answer just now')}</h2><p>${esc(r.reason === 'soon' ? 'These lines are ready now, each in all eight modes.' : r.message)}</p>${(r.near.length ? r.near : (examplesNow() || []).slice(0, 3)).map(e => `<button class="cnear" data-ex="${e.id}"><span>${esc(e.en)}</span>${icon('right')}</button>`).join('')}</div>`); return; }
-    if (isNew || !$('.cres', out)) { swap(out, `${card()}<div class="ccmp"><h3>Compare with</h3><div class="ccmprow">${MODES.map(m => `<button data-cmp="${m[0]}" aria-pressed="false">${m[1]}</button>`).join('')}</div></div><div class="cside"></div>`); room($('.cres', out)); }
+    if (!r.ok) { swap(out, r.reason === 'empty' ? '' : `<div class="csoon"><h2>${esc(r.reason === 'language' ? 'This pair is not ready yet' : 'No answer just now')}</h2><p>${esc(r.message)}</p>${(r.near.length ? r.near : (examplesNow() || []).slice(0, 3)).map(e => `<button class="cnear" data-ex="${e.id}"><span>${esc(e.en)}</span>${icon('right')}</button>`).join('')}</div>`); return; }
+    if (isNew || !$('.cres', out)) { swap(out, `${card()}<div class="ccmp"><h3>Compare with</h3><div class="ccmprow"></div></div><div class="cside"></div>`); room($('.cres', out)); }
     fill($('.cres', out), r, false, b ? difs(r, b) : []);
-    $$('.ccmprow button', out).forEach(x => { x.setAttribute('aria-pressed', !!b && x.dataset.cmp === T.cmp); x.disabled = x.dataset.cmp === r.mode; });
+    versus(r.mode, b);
     const side = $('.cside', out);
     if (!b) side.innerHTML = ''; else { if (!side.firstChild) { swap(side, card(true)); room(side.firstChild, true); } fill(side.firstChild, b, true, difs(b, r)); }
   };
@@ -119,11 +119,12 @@ function translator() {
     if (r.ok && save) remember(T.res);
     paint(isNew);
   };
-  const useExample = id => { const e = examplesNow()?.find(x => x.id === id); if (!e) return; input.value = e.en; grow(); run(); };
+  const choose = () => { input.value = ''; T.text = ''; T.res = null; T.cmp = ''; T.sense = ''; grow(); paint(); };
+  const useExample = id => { const e = examplesNow()?.find(x => x.id === id); if (!e) return; input.value = e.en; T.all = false; grow(); if (!free) scrollTo(0, 0); run(); };
 
-  input.addEventListener('input', () => { T.text = input.value; grow(); button(); });
+  input.addEventListener('input', () => { if (!free) return; T.text = input.value; grow(); button(); });
   input.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); input.blur(); run(); } });
-  clr.onclick = () => { input.value = ''; T.text = ''; T.res = null; T.cmp = ''; T.sense = ''; grow(); paint(); input.focus(); };
+  clr.onclick = () => { choose(); input.focus(); };
   go.onclick = () => run();
   const same = () => T.res?.ok && input.value.trim() === T.res.text;
   const dl = dial($('.cdial'), {
@@ -134,6 +135,8 @@ function translator() {
   $('.page').addEventListener('click', async e => {
     const b = e.target.closest('button'); if (!b) return;
     if (b.dataset.ex) useExample(b.dataset.ex);
+    else if (b.matches('.cback')) { choose(); scrollTo(0, 0); }
+    else if (b.hasAttribute('data-all')) { T.all = true; versus(T.res.mode, T.cmp ? T.other : null); }
     else if (b.matches('.cpy')) { C.py = !C.py; keep(); $$('.czh').forEach(z => z.classList.toggle('nopy', !C.py)); $$('.cpy').forEach(x => x.setAttribute('aria-pressed', C.py)); }
     else if (b.dataset.sense) { if (b.dataset.sense !== T.res.sense) { T.sense = b.dataset.sense; $$('[data-sense]').forEach(x => x.setAttribute('aria-checked', x === b)); run(); } }
     else if (b.matches('.csave')) { const on = toggleSaved(T.res); b.setAttribute('aria-pressed', on); }
@@ -144,7 +147,7 @@ function translator() {
   const useLine = it => { input.value = it.text; T.sense = it.sense || ''; if (T.res) T.res.text = ''; grow(); if (it.mode !== C.mode) { C.mode = it.mode; keep(); dl.set(it.mode); } run(); };
   loadExamples().then(() => { if (!input.isConnected) return; tries(); if (T.text) { T.res = null; run(false); } }, () => {});
   loadLex().catch(() => {});
-  grow(); button();
+  grow(); button(); if (!free) stage(false);
 }
 // History and saved lines, in one sheet
 function history(use) {

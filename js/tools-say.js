@@ -8,7 +8,7 @@ import { isPunct } from './exercises.js';
 import * as speech from './speech.js';
 import { scoreCard } from './word-score.js';
 import { $, esc, seg, line, plain, tones } from './core.js';
-import { T, keep, R, page, setRedraw, sentences, level, hear, speedBtn, notice, loading, failed, round, index, IX } from './tools-kit.js';
+import { T, keep, R, page, setRedraw, sentences, level, hear, speedBtn, notice, loading, failed, round, index, IX, setKey, held } from './tools-kit.js';
 import { draw, toneKey, hardest } from './tools-level.js';
 import { toneSvg } from './tone-shape.js';
 
@@ -32,10 +32,10 @@ export async function speakPage() {
   if (pool.length < 6) pool = (await sentences(0)).filter(x => plain(x.s).length <= 22);
   if (speech.ready().model && !speech.ready().own) speech.prepare().catch(() => {});
   const start = () => {
-    const N = Math.min(6, pool.length), qs = draw(pool, N, seen, x => plain(x.s)); qs.forEach(x => seen.add(plain(x.s)));
-    const scores = [];
+    const key = setKey('speak', mode), was = held(key), qs = was?.qs || draw(pool, 6, seen, x => plain(x.s)).map(({ th, s, q }) => ({ th, s, q })); qs.forEach(x => seen.add(plain(x.s)));
+    const scores = [...(was?.more || [])];
     stage.innerHTML = `<div class="tround"></div>${notice(pool)}`;
-    round($('.tround', stage), { tool: 'speak', n: N, again: start, label: ok => ok ? 'Clear' : 'Keep at it',
+    round($('.tround', stage), { tool: 'speak', n: qs.length, set: { key, qs, more: () => scores }, again: start, label: ok => ok ? 'Close enough' : 'Not yet',
       done: () => scores.length ? `<p class="tavg num">Average score ${Math.round(scores.reduce((a, b) => a + b, 0) / scores.length)} of 100</p>` : '',
       ask: (i, el, answer) => one(mode, qs[i], el, answer, scores) });
   };
@@ -65,12 +65,14 @@ function one(mode, x, el, answer, scores) {
   let ctl = null, fin = null, mine = '', marked = false;
   const bye = () => { if (mine) URL.revokeObjectURL(mine); mine = ''; };
   addEventListener('yh:nav', function off() { removeEventListener('yh:nav', off); ctl?.abort(); bye(); });
-  const mark = (ok, html) => { if (marked) { const d = $('.tdetail'); if (d) d.outerHTML = html; return; } marked = true; $('.tcard', el).classList.remove('covered'); $('.tmicw', el).classList.add('small'); answer(ok, html); };
+  const mark = (ok, html, said) => { if (marked) { const d = $('.tdetail'); if (d) d.outerHTML = html; return; } marked = true; $('.tcard', el).classList.remove('covered'); $('.tmicw', el).classList.add('small'); answer(ok, html, said); };
   const judge = why => {   // no checker: the learner is the judge
     res.innerHTML = `<p>${why}</p><div class="tself"><button class="btn" data-ok="1">${icon('yes')}Close enough</button><button class="btn" data-ok="">${icon('redo')}Not yet</button></div>`;
     $('.tself', res).onclick = e => { const b = e.target.closest('button'); if (!b) return; res.innerHTML = ''; mark(!!b.dataset.ok, '<div class="tdetail"></div>'); };
   };
-  if (!speech.ready().how) { $('.tmicw', el).hidden = true; judge('How close were you to the model?'); return; }
+  // nothing can listen here: say it first, hear the model, and only then judge
+  const aloud = (why = '') => { res.innerHTML = `${why ? `<p>${esc(why)}</p>` : ''}<p>Say it aloud, then compare.</p><button class="btn main tsaid">I said it</button>`; $('.tsaid', res).onclick = () => { $('.tcard', el).classList.remove('covered'); play(false); judge('Did it sound like the model?'); }; };
+  if (!speech.ready().how) { $('.tmicw', el).hidden = true; aloud(); return; }
   mic.onclick = async () => {
     if (ctl) { if (mic.classList.contains('think')) return; fin.abort(); state.textContent = 'One moment'; mic.classList.add('think'); return; }
     if (x.q) $('.tcard', el).classList.remove('covered');   // an answer is said with its words in view
@@ -85,20 +87,21 @@ function one(mode, x, el, answer, scores) {
         state.textContent = 'The model, then you';
         await play(false); if (t !== R.n) return; if (mine) await new Promise(done => { const a = new Audio(mine); a.onended = a.onerror = done; a.play().catch(done); });
         if (t !== R.n || !el.isConnected) return; state.textContent = 'Tap to say it again';
-        if (!marked) judge('How close were you to the model?');
+        if (!marked) judge('Did it sound like the model?');
         return;
       }
       scores.push(r.score); state.textContent = 'Tap to say it again';
       const bad = r.chars.filter(c => c.sound !== false && c.tone && c.tone.ok === false), miss = r.chars.filter(c => !c.ok).length;
+      const is = el.querySelectorAll('.tsay i'); if (is.length === r.chars.length) is.forEach((x, i) => x.classList.toggle('amiss', !r.chars[i].ok || r.chars[i].tone?.ok === false));   // color only where something was off
       mark(r.score >= PASS, `<div class="tdetail">${scoreCard(x.s.t, r)}<p class="theard" lang="zh-CN">${r.chars.map(c => `<i class="${c.ok ? 'ok' : 'miss'}">${esc(c.c)}</i>`).join('')}</p>
         <p class="en">${miss ? `${r.heard && r.heard !== text ? `I heard <span lang="zh-CN">${esc(r.heard)}</span>. ` : ''}${miss} of ${r.chars.length} ${miss === 1 ? 'character was' : 'characters were'} not clear.` : 'Every character came through.'}${bad.length ? ` Tones to mind: ${bad.slice(0, 4).map(c => `<span lang="zh-CN">${esc(c.c)}</span> is ${ORD[c.tone.want]}, heard ${ORD[c.tone.said] || 'unclear'}`).join('; ')}.` : ''}</p>
-        <div class="tself">${mine ? `<button class="btn small tmine">${icon('play')}Hear yourself</button>` : ''}<button class="btn small" data-say="${esc(text)}">${icon('sound')}Model</button></div></div>`);
+        <div class="tself">${mine ? `<button class="btn small tmine">${icon('play')}Hear yourself</button>` : ''}<button class="btn small" data-say="${esc(text)}">${icon('sound')}Model</button></div></div>`, r.score >= PASS ? 'Clear' : miss || bad.length ? 'Listen to the marked words again' : 'Not clear yet');
       const m = $('.tmine'); if (m) m.onclick = () => { stop(); new Audio(mine).play().catch(() => {}); };
     } catch (e) {
       if (t !== R.n || !el.isConnected) return;
       state.textContent = 'Tap and say it';
-      if (e.code === 'unsupported') { $('.tmicw', el).hidden = true; if (!marked) judge('How close were you to the model?'); }
-      else if (e.code !== 'stopped') { res.innerHTML = `<p>${esc(e.message || 'Nothing was heard. Try again, a little closer.')}</p>${marked ? '' : '<button class="btn small tskipme">Mark it myself</button>'}`; const k = $('.tskipme', res); if (k) k.onclick = () => judge('How close were you to the model?'); sfx('tap'); }
+      if (e.code === 'unsupported') { $('.tmicw', el).hidden = true; if (!marked) aloud('The microphone can’t be used here.'); }
+      else if (e.code !== 'stopped') { res.innerHTML = `<p>${esc(e.message || 'Nothing was heard. Try again, a little closer.')}</p>${marked ? '' : '<button class="btn small tskipme">Go on without it</button>'}`; const k = $('.tskipme', res); if (k) k.onclick = () => aloud(); sfx('tap'); }
     } finally { ctl = null; if (mic.isConnected) { mic.classList.remove('live', 'think'); mic.setAttribute('aria-label', 'Start speaking'); lvl.style.scale = ''; } }
   };
 }

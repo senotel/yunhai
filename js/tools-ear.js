@@ -6,7 +6,7 @@ import { sfx } from './sfx.js';
 import { icon } from './icons.js';
 import { isPunct } from './exercises.js';
 import { $, $$, esc, seg, line, plain, tones } from './core.js';
-import { T, keep, R, turn, wait, page, setRedraw, sentences, words, audible, hear, speedBtn, notice, loading, failed, reveal, round, index, levels } from './tools-kit.js';
+import { T, keep, R, turn, wait, page, setRedraw, sentences, words, audible, hear, speedBtn, notice, loading, failed, reveal, round, index, levels, setKey, held } from './tools-kit.js';
 import { shuffle, draw, toneKey, toneChoices } from './tools-level.js';
 
 const seen = new Set();   // what this visit has already asked
@@ -32,9 +32,9 @@ export async function listenPage() {
   if (pool.length < 4) { stage.innerHTML = `<div class="card tfail"><p>This device has no Chinese voice, and nothing at this level and topic has been recorded yet.</p><button class="btn main small">All topics</button></div>`; $('button', stage).onclick = () => { T.lv = levels().filter(v => v !== 'me').at(-1); T.topic = 0; keep(); listenPage(); }; return; }
   if (mode === 'play') return playlist(stage, pool);
   const start = () => {
-    const N = Math.min(8, pool.length), qs = draw(pool, N, seen, x => plain(x.s)); qs.forEach(x => seen.add(plain(x.s)));
+    const key = setKey('listen', mode), qs = held(key)?.qs || draw(pool, 8, seen, x => plain(x.s)).map(({ th, s }) => ({ th, s })); qs.forEach(x => seen.add(plain(x.s)));
     stage.innerHTML = `<div class="tround"></div>${notice(pool)}`;
-    round($('.tround', stage), { tool: 'listen', n: N, again: start, ask: (i, el, answer) => (mode === 'build' ? build : choose)(qs[i], pool, el, answer) });
+    round($('.tround', stage), { tool: 'listen', n: qs.length, set: { key, qs }, again: start, ask: (i, el, answer) => (mode === 'build' ? build : choose)(qs[i], pool, el, answer) });
   };
   start();
 }
@@ -117,9 +117,9 @@ export async function tonesPage() {
   const two = pool.filter(w => w.key.length === 2); if (two.length >= 20) pool = two;   // pairs are where tones go wrong
   if (pool.length < 8) { box.innerHTML = `<div class="card tfail"><p>There are too few recorded words at this level for this device. </p><button class="btn main small">Use HSK ${levels().filter(v => v !== 'me').at(-1)}</button></div>`; $('button', box).onclick = () => { T.lv = levels().filter(v => v !== 'me').at(-1); keep(); tonesPage(); }; return; }
   const start = () => {
-    const N = 10, qs = draw(pool, N, seen, w => 't' + w.w); qs.forEach(w => seen.add('t' + w.w));
+    const key = setKey('tones'), qs = held(key)?.qs || draw(pool, 10, seen, w => 't' + w.w).map(({ w, p, g, th, key }) => ({ w, p, g, th, key })); qs.forEach(w => seen.add('t' + w.w));
     box.innerHTML = '<div class="tround"></div>';
-    round($('.tround', box), { tool: 'tones', n: N, again: start, ask: (i, el, answer) => {
+    round($('.tround', box), { tool: 'tones', n: qs.length, set: { key, qs }, again: start, ask: (i, el, answer) => {
       const w = qs[i], opts = toneChoices(w.key);
       el.innerHTML = `<h2 class="task">Which tones do you hear?</h2>${bigPlay()}<div class="opts zhs ttopts" role="radiogroup">${opts.map(k => `<button role="radio" aria-checked="false" data-k="${k}">${toneRow(k)}</button>`).join('')}</div>`;
       wirePlay(el, w.w, w.th);

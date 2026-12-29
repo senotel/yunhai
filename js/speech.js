@@ -17,7 +17,7 @@ import * as own from './speech-own.js';
 const canMic = () => !!(globalThis.navigator?.mediaDevices?.getUserMedia && (globalThis.AudioContext || globalThis.webkitAudioContext));
 
 const TELL = {
-  denied: 'The microphone is off for this site. Allow it in the browser’s site settings, then try again.',
+  denied: 'The microphone is off for Yunhai. Turn it on in your browser settings.',
   nomic: 'No microphone was found. Check that nothing else is using it, then try again.',
   unsupported: 'The microphone can’t be used here.',
   silent: 'Nothing was heard. Hold the phone closer and say it again.',

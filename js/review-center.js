@@ -2,7 +2,8 @@
 // a full review lesson, the flashcards, or one activity and nothing else. A word is here because its tag says so (js/tag-chip.js), because it
 // is due, or because it is the likeliest to slip next (js/forget.js). The lessons are made from the words chosen, for this learner (js/made.js).
 import { state, today } from './store.js';
-import { $, $$, D, main, esc } from './core.js';
+import { $, $$, D, main, esc, dueCards } from './core.js';
+import { course as road } from './camp.js';
 import { icon } from './icons.js';
 import { top } from './ui.js';
 import { chime } from './sfx.js';
@@ -28,11 +29,17 @@ export function atRisk(now = Date.now()) {
   return [...hot, ...rows.filter(x => !x.r).slice(0, Math.max(0, 8 - hot.length))];
 }
 let picked = null, open = false;
-// the card on Cloud: three of the words themselves, in the colors of their tags
+// What a review holds before anything is changed: everything that is due, or the likeliest to slip when nothing is
+const ready1 = rows => { const due = new Set(dueCards()), ks = rows.map(x => x.k), d = ks.filter(k => due.has(k)); return d.length ? d : ks.slice(0, FIRST); };
+const words = n => `${n} word${n === 1 ? '' : 's'}`;
+// The first thing on Cloud: three of the words themselves, in the colors of their tags, and the one button. It says how many words
+// there are, the same number that stands on the tab, and the page it opens has exactly those chosen.
 export function centerHero() {
-  const ws = atRisk(), n = ws.filter(x => x.r).length, few = [...ws].sort((a, b) => D.byKey[a.k].w.length - D.byKey[b.k].w.length).slice(0, 3);
-  const seen = few.length ? few.map(x => [D.byKey[x.k].w, x.v]) : [['记', 0], ['得', 1], ['住', 2]];
-  return `<a class="rcard" href="#cloud.review"><span class="rcw" aria-hidden="true">${seen.map(([w, v]) => `<i><b lang="zh-CN">${esc([...w].slice(0, 3).join(''))}</b><u class="tgd" data-v="${v}"></u></i>`).join('')}</span><span class="rct"><b>Review Center</b><small>${n ? `<b class="num">${n}</b> likely to slip` : 'Keep what you learned'}</small></span><span class="rcgo">${icon('right')}</span></a>`;
+  picked = null; const rows = atRisk(), n = ready1(rows).length, due = dueCards().length;
+  const few = [...rows.slice(0, 13)].sort((a, b) => D.byKey[a.k].w.length - D.byKey[b.k].w.length).slice(0, 3).map(x => [D.byKey[x.k].w, x.v]), show = [...few, ...road().words.slice(0, 3).map(w => [w.w, -1])].slice(0, 3);
+  return `<section class="rctop glass"><div class="rcw" aria-hidden="true">${show.map(([w, v]) => { const t = [...w].slice(0, 4); return `<i><b lang="zh-CN" class="n${t.length}">${esc(t.join(''))}</b><u class="tgd" data-v="${v}"></u></i>`; }).join('')}</div>
+    <h2>Review Center</h2>${n && due ? '' : `<p>${n ? 'Nothing is due now. These may slip next.' : 'The words you learn come back here.'}</p>`}
+    <a class="btn main wide rhgo" href="#${n ? 'cloud.review' : 'learn'}">${n ? `Review ${words(n)}` : 'Start a lesson'}</a></section>`;
 }
 // A word added from the dictionary has no sentence of its own: the dictionary lends it one, and a chapter with the same character its strokes
 async function ready(ks) {
@@ -58,10 +65,10 @@ export function centerPage() {
   const rows = atRisk(), ids = rows.map(x => x.k), bar = top('Review Center', { back: '#cloud' });
   if (!rows.length) { main.innerHTML = `<div class="page subp cl rcp">${bar}<div class="blank">${icon('learn')}<h2>Your words will gather here</h2><p>Learn a few, or tag any word in the dictionary.</p><a class="btn main small" href="#learn">Go to Learn</a></div></div>`; return; }
   const kept = picked ? ids.filter(k => picked.has(k)) : [];
-  picked = new Set(kept.length ? kept : ids.slice(0, FIRST));
+  picked = new Set(kept.length ? kept : ready1(rows));
   main.innerHTML = `<div class="page subp cl rcp">${bar}
     <div class="rch"><h2>Your words</h2><button class="btn small rcall"></button></div><div class="rcs" role="group" aria-label="Words to practice"></div>
-    <button class="btn main wide rcl"></button><button class="btn wide rcf">${icon('cards')}Flashcards</button>
+    <button class="btn main wide rcl"></button><button class="btn wide rcf">${icon('cards')}Flashcards</button><a class="rclink" href="#allwords">Choose cards by chapter${icon('right')}</a>
     <h2 class="rco">One activity</h2><div class="rcg">${WAYS.map(([id, t, ic]) => `<button class="rcx glass" data-w="${id}"><i class="sq">${icon(ic)}</i><b>${t}</b></button>`).join('')}</div></div>`;
   const box = $('.rcs');
   const show = () => {
@@ -70,7 +77,7 @@ export function centerPage() {
   };
   const paint = () => {
     const n = picked.size; $$('.rcc', box).forEach(b => b.setAttribute('aria-checked', picked.has(b.dataset.k)));
-    $('.rcall').textContent = n === ids.length ? 'Clear' : 'Select all'; $('.rcl').textContent = n ? `Review ${n} word${n === 1 ? '' : 's'}` : 'Pick a word';
+    $('.rcall').textContent = n === ids.length ? 'Clear' : 'Select all'; $('.rcl').textContent = n ? `Review ${words(n)}` : 'Pick a word';
     $$('.rcl,.rcf,.rcx').forEach(b => { b.disabled = !n; });
   };
   box.onclick = e => {

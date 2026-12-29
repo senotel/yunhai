@@ -5,6 +5,7 @@
 import { state } from './store.js';
 import { dayNo } from './srs.js';
 import { icon } from './icons.js';
+import { K } from './activity.js';
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 export const TAGS = [['Strong', 'I remember it'], ['Fading', 'It is slipping away'], ['Relearn', 'I forgot it']];
 // -1: not learned yet
@@ -15,5 +16,7 @@ export function tagOf(k) {
   return Math.max(low, (m?.v || 0) - (rows.at(-1)?.[2] === 1 ? 0 : 1) * new Set(rows.filter(r => r[2] > 1).map(r => dayNo(r[1]))).size);
 }
 // w: { k, w, p, g }. k is empty for a word that is in no lesson and in no set yet
-export const tagHtml = (k, v = tagOf(k)) => `<i class="tgd" data-v="${v}"></i>${v < 0 ? 'New' : TAGS[v][0]}${icon('down')}`;
-export const tagChip = ({ k = '', w = '', p = '', g = '' }) => `<button class="tagc" data-k="${esc(k)}" data-w="${esc(w)}" data-p="${esc(p)}" data-g="${esc(g)}" aria-haspopup="listbox" aria-expanded="false" aria-label="How well you know this word">${tagHtml(k)}</button>`;
+// A word that has no card but is on the learner's list of known words (Progress, js/known-page.js) is Strong too
+const tagFor = (k, w) => { const v = tagOf(k); return v < 0 && K.w[w] > 0 ? 0 : v; };
+export const tagHtml = (k, w = '', v = tagFor(k, w)) => `<i class="tgd" data-v="${v}"></i>${v < 0 ? 'New' : TAGS[v][0]}${icon('down')}`;
+export const tagChip = ({ k = '', w = '', p = '', g = '' }) => `<button class="tagc" data-k="${esc(k)}" data-w="${esc(w)}" data-p="${esc(p)}" data-g="${esc(g)}" aria-haspopup="listbox" aria-expanded="false" aria-label="How well you know this word">${tagHtml(k, w)}</button>`;

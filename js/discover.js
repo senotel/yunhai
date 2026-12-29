@@ -1,7 +1,7 @@
 // Discover: find a chapter, a lesson or a course by word or theme; design your own; keep the ones you like.
 // Routes: #discover, #discover.liked, #discover.item.<id>, #discover.make.<step>, #get.<code> (a shared link), #play.<id>.<n>
 // Search and the choice of words run on the phone (js/find.js); what a lesson is made of is in js/made.js.
-import { $, $$, D, main, esc, thumb, photo, loadTheme, say, openSheet, closeSheet, toast } from './core.js';
+import { $, $$, D, main, esc, thumb, photo, loadTheme, say, openSheet, closeSheet, toast, nodeIds, done } from './core.js';
 import { icon } from './icons.js';
 import { go } from './back.js';
 import { top, ask, snack } from './ui.js';
@@ -13,6 +13,7 @@ import { openMade } from './player.js';
 import { span } from './film-time.js';
 import { filmWord, filmStrip } from './film-word.js';
 import { ready, exact, chapters, themeWords, fits, plainly } from './find.js';
+import { course as road } from './camp.js';
 import { BLOCKS, BLOCK, TEMPLATES, split, minutes, wordsOf, lessonDone, cover, mine, likes, isLiked, like, store, remove, noteSearch, newId, draft, saveDraft, dropDraft, find, link, open, shelf } from './made.js';
 
 const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
@@ -31,21 +32,28 @@ main.addEventListener('click', e => {
 /* ---------- the front page ---------- */
 let q = '', turn = 0;
 const IDEAS = ['Weddings', 'Technology', 'Food', 'Travel', 'Feelings', 'Work'];
+// a design nobody began: opened and left with nothing chosen
+const empty = d => !d || !(d.kind || d.theme?.trim() || d.words?.length);
+// the course to go on with: one that was begun, else the first not finished
+const first = its => { const open = its.filter(x => x.kind === 'course' && x.lessons.some((_, i) => !lessonDone(x, i))); return open.find(x => x.lessons.some((_, i) => lessonDone(x, i))) || open[0]; };
+const lead = it => { const at = it.lessons.findIndex((_, i) => !lessonDone(it, i)); return `<section class="dlead"><a href="#discover.item.${it.id}">${photo(cover(it))}<h2>${esc(it.name)}</h2><p>${at ? `Lesson ${at + 1} of ${it.lessons.length}` : `${plural(it.lessons.length, 'lesson')} · ${size(it)}`}</p></a><a class="btn main wide" href="#play.${it.id}.${at}">${at ? 'Continue' : 'Start'}</a></section>`; };
+let allCourses = false;   // the whole shelf is open; it stays open for this visit
 function home() {
-  stop(); const d = draft(), own = mine();
+  stop(); if (draft() && empty(draft())) dropDraft(); const d = draft(), own = mine(), top1 = first([...own, ...shelf()]), rest = its => its.filter(x => x !== top1), u = top1 && D.units.find(x => x.pic === cover(top1)); if (u) loadTheme(u.th).catch(() => {});
   main.innerHTML = `<div class="page disc"><header class="ztop"><h1 class="big">Discover</h1><a class="round glass" href="#discover.liked" aria-label="Liked">${icon('heart')}</a></header>
     <label class="search">${icon('search')}<input id="dq" type="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="A word or a theme" aria-label="Search courses" value="${esc(q)}"><button class="clr ib" type="button" aria-label="Clear search"${q ? '' : ' hidden'}>${icon('x')}</button></label>
     <div class="dideas chips" role="group" aria-label="Ideas">${IDEAS.map(x => `<button data-idea="${x}">${x}</button>`).join('')}</div>
     <div class="zres" aria-live="polite"></div>
-    <div class="dhome"><section class="dmake glass"><div class="dblocks" aria-hidden="true">${['words', 'listen', 'build', 'speak'].map(b => `<i>${icon(BLOCK[b][3])}</i>`).join('')}</div><h2>Design your own</h2>
-      <a class="btn main wide" href="#discover.make.${d ? d.step || 1 : 1}">${d ? 'Carry on designing' : 'Create'}</a></section>
-    <section class="dfilm glass"><i>${icon('film')}</i><h2>Learn a movie or series</h2><a class="btn wide" href="#discover.film">Add subtitles</a></section>
-    ${own.length ? `<h3>Yours</h3>${list(own)}` : ''}<h3>Courses</h3>${list(shelf())}</div></div>`;
+    <div class="dhome">${top1 ? lead(top1) : ''}${rest(own).length ? `<h3>Yours</h3>${list(rest(own))}` : ''}<h3>Courses</h3>${list(allCourses ? rest(shelf()) : rest(shelf()).slice(0, 4))}${allCourses ? '' : `<button class="btn wide dall">Show all ${rest(shelf()).length}</button>`}
+    <section class="dmake glass"><div class="dblocks" aria-hidden="true">${['words', 'listen', 'build', 'speak'].map(b => `<i>${icon(BLOCK[b][3])}</i>`).join('')}</div><h2>Design your own</h2>
+      <a class="btn wide" href="#discover.make.${d ? d.step || 1 : 1}">${d ? 'Carry on designing' : 'Create'}</a></section>
+    <section class="dfilm glass"><i>${icon('film')}</i><h2>Learn a movie or series</h2><a class="btn wide" href="#discover.film">Add subtitles</a></section></div></div>`;
   const inp = $('#dq'); let t = 0;
   let note = 0; inp.oninput = () => { q = inp.value; clearTimeout(t); t = setTimeout(results, 30); clearTimeout(note); note = setTimeout(() => noteSearch(q), 1500); };
   inp.onkeydown = e => { if (e.key === 'Enter') { inp.blur(); results(); } };
   $('.dideas').onclick = e => { const b = e.target.closest('[data-idea]'); if (!b) return; q = q === b.dataset.idea ? '' : b.dataset.idea; inp.value = q; if (q) noteSearch(q); chime('tap'); results(); };
   $('.disc').addEventListener('click', e => { const w = e.target.closest('[data-word]'), u = e.target.closest('[data-unit]'), m = e.target.closest('[data-makeof]'); if (w) openWord(w.dataset.word); if (u) { e.preventDefault(); toUnit(u.dataset.unit); } if (m) startWith(m.dataset.makeof); });
+  $('.dall')?.addEventListener('click', e => { allCourses = true; e.currentTarget.previousElementSibling.outerHTML = list(rest(shelf())); $('.dall').remove(); });
   $('.disc .clr').onclick = () => { q = inp.value = ''; results(); inp.focus(); };
   if (q.trim()) results(); ready().catch(() => {});
 }
@@ -61,11 +69,12 @@ async function results() {
   const ws = exact(t).slice(0, 3), near = (await themeWords(t, 8)).words.filter(w => !ws.includes(w)).slice(0, 6 - ws.length); if (mark !== turn) return;
   const seen = new Set(), its = made.filter(x => !seen.has(x.id) && seen.add(x.id)).slice(0, 4);
   home.hidden = true;
-  box.innerHTML = `${r.sure ? '' : `<p class="dnone"><b>Nothing called “${esc(t)}” yet.</b></p>`}
-    <h3>${r.sure ? 'Chapters' : 'Chapters you could try'}</h3><ul class="zlist card">${r.units.slice(0, r.sure ? 3 : 4).map(u => unitRow(u, r.hits(u))).join('')}</ul>
+  const make1 = `<button class="btn wide dmk" data-makeof="${esc(t)}">${icon('plus')}Make one about “${esc(t)}”</button>`;
+  // nothing matches: say so and offer the one thing that answers the search, not chapters that have nothing to do with it
+  if (!r.sure && !ws.length) { box.innerHTML = `<p class="dnone"><b>Nothing called “${esc(t)}” yet.</b></p>${make1}${its.length ? `<h3>Lessons and courses</h3>${list(its)}` : ''}`; return; }
+  box.innerHTML = `${r.sure ? `<h3>Chapters</h3><ul class="zlist card">${r.units.slice(0, 3).map(u => unitRow(u, r.hits(u))).join('')}</ul>` : ''}
     <h3>${ws.length ? 'Words' : 'Words close to it'}</h3><ul class="zlist card">${[...ws, ...near].map(wordRow).join('')}</ul>
-    ${its.length ? `<h3>Lessons and courses</h3>${list(its)}` : ''}
-    <button class="btn wide dmk" data-makeof="${esc(t)}">${icon('plus')}Make one about “${esc(t)}”</button>`;
+    ${its.length ? `<h3>Lessons and courses</h3>${list(its)}` : ''}${make1}`;
 }
 function liked() {
   const ls = likes();
@@ -105,8 +114,8 @@ const RANGE = { lesson: [3, 10, 6], course: [8, 40, 15] }, STEPS = 4;
 function frame(n, title, sub, body, label, ok = true) {
   main.innerHTML = `<div class="page disc dwiz"><header class="tbar"><button class="ib dback" aria-label="Back">${icon('left')}</button><div class="dprog" role="img" aria-label="Step ${n} of ${STEPS}">${Array.from({ length: STEPS }, (_, i) => `<i${i < n ? ' class="on"' : ''}></i>`).join('')}</div><button class="ib dquit" aria-label="Close">${icon('x')}</button></header>
     <h1>${title}</h1>${sub ? `<p class="zsub">${sub}</p>` : ''}${body}</div><footer class="zfoot"><button class="btn main wide dnext"${ok ? '' : ' disabled'}>${label}</button></footer>`;
-  $('.dback').onclick = () => n > 1 ? go('discover.make.' + (n - 1), { back: true }) : go('discover', { back: true });
-  $('.dquit').onclick = () => { go('discover', { back: true }); snack('Your design is saved', () => { dropDraft(); W = null; go('discover'); }, 'Discard'); };
+  $('.dback').onclick = () => n > 1 ? go('discover.make.' + (n - 1), { back: true }) : go('discover', { back: true });   // home() clears a design nobody began
+  $('.dquit').onclick = () => { if (empty(W)) { dropDraft(); W = null; return go('discover', { back: true }); } go('discover', { back: true }); snack('Your design is saved', () => { dropDraft(); W = null; go('discover'); }, 'Discard'); };
   $('.dnext').onclick = () => go('discover.make.' + (n + 1));
   W.step = n; keep(); glass();
 }
@@ -119,14 +128,19 @@ function step1() {
   $('.dopts').onclick = e => { const b = e.target.closest('[data-v]'); if (!b) return; const v = b.dataset.v; if (v !== W.kind) { W.kind = v; const [lo, hi, mid] = RANGE[v]; W.n = W.from === 'words' && W.words.length ? Math.max(lo, Math.min(hi, W.words.length)) : mid; if (W.from === 'theme') W.words = []; } keep(); pickOne($('.dopts'), '[data-v]', v); chime('tap'); able(true); };
 }
 const THEMES = ['Weddings', 'Technology', 'Food', 'Travel', 'Work', 'Money', 'Health', 'Feelings', 'Weather', 'Home', 'Movies', 'University', 'Sport', 'Animals', 'Law', 'News'];
+// the themes nearest to each of the course's sixteen parts: those of the chapter the learner is in stand first
+const NEAR = { 1: ['Weddings', 'Feelings'], 2: ['Home', 'Money'], 3: ['Food'], 4: ['Feelings', 'Weddings'], 5: ['Health', 'Sport'], 6: ['Travel', 'Weather'], 7: ['Money', 'Work'], 8: ['Work', 'Money'], 9: ['Work', 'Technology'], 10: ['University', 'News'], 11: ['Technology', 'News'], 12: ['Movies', 'Sport'], 13: ['Weather', 'Animals'], 14: ['Law', 'News'], 15: ['Travel', 'Food'], 16: ['News', 'Law'] };
+let allThemes = false;
+const themes = () => { const us = road().units, u = us.find(x => !nodeIds(x).every(done)) || us[0], order = [...new Set([...(NEAR[u?.th] || []), ...THEMES])], few = order.slice(0, 6); return allThemes ? order : W.theme && THEMES.includes(W.theme) && !few.includes(W.theme) ? [W.theme, ...few.slice(0, 5)] : few; };
 function step2() {
+  const pills = () => themes().map(x => `<button data-t="${x}" aria-pressed="${W.from === 'theme' && W.theme === x}">${x}</button>`).join('') + (allThemes ? '' : '<button data-moreth>More</button>');
   frame(2, 'What should it teach?', '', `<label class="search">${icon('search')}<input id="dt" enterkeyhint="done" autocomplete="off" autocorrect="off" spellcheck="false" maxlength="60" placeholder="A theme, in English or Chinese" aria-label="Theme" value="${esc(W.from === 'theme' ? W.theme : '')}"></label>
-    <div class="chips dthemes" role="group" aria-label="Themes">${THEMES.map(x => `<button data-t="${x}" aria-pressed="${W.from === 'theme' && W.theme === x}">${x}</button>`).join('')}</div>
+    <div class="chips dthemes" role="group" aria-label="Themes">${pills()}</div>
     <button class="dbig dmine" role="checkbox" aria-checked="${W.from === 'words'}"><i>${icon('pencil')}</i><span><b>I’ll choose the words</b></span></button>`, 'Next', W.from === 'words' || !!W.theme.trim());
   const inp = $('#dt'), show = () => { $$('[data-t]').forEach(b => b.setAttribute('aria-pressed', W.from === 'theme' && W.theme === b.dataset.t)); $('.dmine').setAttribute('aria-checked', W.from === 'words'); able(W.from === 'words' || !!W.theme.trim()); keep(); };
   const theme = t => { if (t !== W.theme || W.from !== 'theme') { W.words = []; W.out = []; } W.theme = t; W.from = 'theme'; show(); };
   inp.oninput = () => theme(inp.value); inp.onkeydown = e => { if (e.key === 'Enter' && !$('.dnext').disabled) { inp.blur(); $('.dnext').click(); } };
-  $('.dthemes').onclick = e => { const b = e.target.closest('[data-t]'); if (b) { inp.value = b.dataset.t; theme(b.dataset.t); chime('tap'); } };
+  $('.dthemes').onclick = e => { if (e.target.closest('[data-moreth]')) { allThemes = true; $('.dthemes').innerHTML = pills(); return; } const b = e.target.closest('[data-t]'); if (b) { inp.value = b.dataset.t; theme(b.dataset.t); chime('tap'); } };
   $('.dmine').onclick = () => { if (W.from === 'words') theme(inp.value); else { W.from = 'words'; W.words = []; W.out = []; show(); } chime('tap'); };
 }
 async function step3() {
@@ -150,7 +164,8 @@ async function step3() {
 }
 function step4() {
   frame(4, 'How should it teach?', '', `<div class="dtpl" role="radiogroup" aria-label="Templates">${TEMPLATES.map(([id, name, what, f]) => `<button role="radio" aria-checked="${W.tpl === id}" data-v="${id}"><span class="dti" aria-hidden="true">${f.slice(0, 6).map(b => icon(BLOCK[b][3])).join('')}</span><b>${name}</b><small>${what}</small></button>`).join('')}</div>
-    <h3>The lesson, in order</h3><ol class="dorder card"></ol><h3>Add a step</h3><div class="chips zmore">${BLOCKS.map(([id, name, , ic]) => `<button data-b="${id}">${icon(ic)}${name}</button>`).join('')}</div>`, 'Create');
+    <button class="dsteps" aria-expanded="${!W.tpl}" aria-controls="dsteps"><b>Change the steps</b>${icon('down')}</button><div id="dsteps"${W.tpl ? ' hidden' : ''}><h3>The lesson, in order</h3><ol class="dorder card"></ol><h3>Add a step</h3><div class="chips zmore">${BLOCKS.map(([id, name, , ic]) => `<button data-b="${id}">${icon(ic)}${name}</button>`).join('')}</div></div>`, 'Create');
+  $('.dsteps').onclick = e => { const b = e.currentTarget, on = b.getAttribute('aria-expanded') !== 'true'; b.setAttribute('aria-expanded', on); $('#dsteps').hidden = !on; };
   const ol = $('.dorder'), per = W.kind === 'lesson' ? W.words.length : 5;
   const row = (b, i) => `<li data-i="${i}"><i class="sq">${icon(BLOCK[b][3])}</i><span><b>${BLOCK[b][1]}</b><small>${BLOCK[b][2]}</small></span><button class="ib" data-up aria-label="Move ${BLOCK[b][1]} up"${i ? '' : ' disabled'}>${icon('up')}</button><button class="ib" data-rm aria-label="Remove ${BLOCK[b][1]}">${icon('x')}</button></li>`;
   const paint = () => { ol.innerHTML = W.flow.map(row).join('') || '<li class="none">Add at least one step.</li>'; const t = TEMPLATES.find(x => x[3].join() === W.flow.join()); W.tpl = t?.[0] || ''; pickOne(main, '.dtpl [data-v]', W.tpl); $('.dnext').textContent = W.flow.length ? `Create · ${minutes(per, W.flow)} min${W.kind === 'course' ? ' a lesson' : ''}` : 'Create'; able(W.flow.length > 0); keep(); };

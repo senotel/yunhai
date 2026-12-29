@@ -52,7 +52,7 @@ export const count = () => { const n = +state.opt.count; return COUNTS.includes(
 export function reviewPage(route) {
   if (route === 'chapters') tab = 'chap';
   const on = chosen(), box = id => `<button class="ck" role="checkbox" aria-checked="${on.has(id)}" data-id="${esc(id)}" aria-label="Choose"><i>${icon('check')}</i></button>`;
-  main.innerHTML = `<div class="page subp picker rvp">${top('Review', { back: '#cloud' })}${seg('What to review', 'rvt', [['you', 'For you'], ['chap', 'Chapters'], ['sets', 'Your sets']], tab)}<div class="rvb"></div>
+  main.innerHTML = `<div class="page subp picker rvp">${top('Flashcards', { back: '#cloud' })}${seg('What to review', 'rvt', [['you', 'For you'], ['chap', 'Chapters'], ['sets', 'Your sets']], tab)}<div class="rvb"></div>
     <footer class="pf glass"><button class="drop rmode" aria-label="Mode"><em></em>${icon('down')}</button><button class="drop rcount" aria-label="Number of cards"><em class="num"></em>${icon('down')}</button><button class="btn main begin"></button></footer></div>`;
   const body = $('.rvb'), all = road().outline, outline = () => all.find(x => x.n === unit) || all[0];
   const row = (id, pic, name, n, more = '') => `<li data-id="${esc(id)}"><div class="ur"><button class="un">${pic}<span><b>${esc(name)}</b></span>${id === 'due' ? bdg(n) : `<em class="num">${n.toLocaleString('en')}</em>`}</button>${more}${box(id)}</div></li>`;
@@ -65,7 +65,7 @@ export function reviewPage(route) {
   };
   const every = () => outline().units.every(u => on.has('u:' + u.id));
   const paint = () => {
-    const n = session(on, count()).length, b = $('.begin'); b.textContent = n ? `Review ${n}` : 'Review'; b.disabled = !n;
+    const ks = session(on, count()), n = ks.length, b = $('.begin'), word = n && ks.every(k => !state.cards[k]) ? 'Learn' : 'Review'; b.textContent = n ? `${word} ${n}` : word;   // a word never met is learned, not reviewed b.disabled = !n;
     $('.rmode em').textContent = modeName(); $('.rcount em').textContent = count() || 'All'; $('.rcount').hidden = [...on].every(whole); if ($('.all')) $('.all').textContent = every() ? 'Clear' : 'Select all';
     $$('.ck').forEach(c => c.setAttribute('aria-checked', on.has(c.dataset.id)));
   };

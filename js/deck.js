@@ -64,7 +64,7 @@ export const deckBack = () => { if (!deck) return $('.deck,.dend') ? '=' + home(
 function quit() {
   if (!deck.n) return exit();
   const left = deck.q.length - deck.i;
-  openSheet(`<div class="ask2"><div class="prog" role="img" aria-label="${deck.total - left} of ${deck.total} done"><i style="width:${100 * (deck.total - left) / deck.total}%"></i></div><h1>Leaving already?</h1><p>${left} card${left === 1 ? '' : 's'} to go. The ones you’ve done are saved.</p><button class="btn wide main stay">Keep going</button><button class="btn soft wide out2">Quit</button></div>`, 'dialog');
+  openSheet(`<div class="ask2"><div class="prog" role="img" aria-label="${deck.total - left} of ${deck.total} done"><i style="width:${100 * (deck.total - left) / deck.total}%"></i></div><h1>${left} card${left === 1 ? '' : 's'} left</h1><p>What you answered is saved.</p><button class="btn wide main stay">Back to the cards</button><button class="btn soft wide out2">Leave</button></div>`, 'dialog');
   $('.stay').onclick = closeSheet; $('.out2').onclick = exit;
 }
 // What the face of the card asks. With no q the word itself is the question and stays where it is when the card turns.

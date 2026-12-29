@@ -18,7 +18,7 @@ const { chromium } = require('playwright');
   await p.goto('http://localhost:8130/'); await p.waitForSelector('#tabs a'); await p.waitForTimeout(900);
   const t = await p.$$eval('#tabs a', l => l.map(e => { const r = e.getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; }));
   await slide('tab bar', '#tabs .tl', t[0], t.at(-1), 'x');
-  await p.goto('http://localhost:8130/#cloud.dictionary'); await p.reload(); await p.waitForSelector('#dfind'); await p.waitForTimeout(700); await p.tap('[data-part=xx]'); await p.waitForTimeout(900);
+  await p.goto('about:blank'); await p.goto('http://localhost:8130/#cloud.dictionary'); await p.waitForSelector('#dfind'); await p.waitForTimeout(700); await p.tap('[data-part=xx]'); await p.waitForTimeout(900);
   let L = await box('.lgl'); await slide('language list', '.lgr .sl', { x: L.x, y: L.t + 30 }, { x: L.x, y: L.t + 190 }, 'y');
   await p.tap('[data-part=xx]'); await p.waitForTimeout(900); L = await box('.lgl'); await slide('language list, scrolling', '.lgr .sl', { x: L.x, y: L.t + 80 }, { x: L.x, y: L.t + L.h - 20 }, 'edge');
   await p.goto('http://localhost:8130/#cloud.translate'); await p.waitForSelector('.cdial'); await p.waitForTimeout(700);

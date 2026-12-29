@@ -105,9 +105,15 @@ export const failed = (box, again) => { box.innerHTML = `<div class="card tfail"
 export const reveal = (s, th = 0) => `<div class="trev"><div>${line(s, { mark: -1 })}<p class="en">${esc(s.e)}</p></div>${say(plain(s))}</div>`;
 
 /* ---------- a session ---------- */
-// ask(i, el, answer): draw question i into el and call answer(ok, html) once. Every answer gets its feedback and a Next within thumb reach.
-export function round(box, { tool, n, ask, again, done, still = false, label = ok => ok ? 'Right' : 'Not quite' }) {
-  const t = R.n, marks = []; let i = 0;
+// A set that is left half way is still there when the learner comes back to it in this visit: its questions, and what was answered. A set is
+// known by its tool, level, topic and kind of practice; finishing it forgets it.
+const SETS = 'yunhai.sets', sets = () => { try { return JSON.parse(sessionStorage.getItem(SETS)) || {}; } catch { return {}; } };
+export const setKey = (tool, ...more) => [tool, level(), +T.topic, ...more].join('|');
+export const held = k => sets()[k] || null;
+export const hold = (k, v) => { const s = sets(); if (v) s[k] = v; else delete s[k]; try { sessionStorage.setItem(SETS, JSON.stringify(s)); } catch { /* storage may be blocked: a set then lasts as long as its page */ } };
+// set: { key, qs, more } keeps the set as above. ask(i, el, answer): draw question i into el and call answer(ok, html, what it is called) once. Every answer gets its feedback and a Next within thumb reach.
+export function round(box, { tool, n, ask, again, done, set, still = false, label = ok => ok ? 'Right' : 'Not quite' }) {
+  const t = R.n, marks = [...(set && held(set.key)?.marks || [])]; let i = marks.length;
   sfxReset('right');
   const bar = () => `<div class="tprog" role="progressbar" aria-valuemin="0" aria-valuemax="${n}" aria-valuenow="${i}" aria-label="Question ${Math.min(i + 1, n)} of ${n}">${Array.from({ length: n }, (_, j) => `<i class="${j < marks.length ? (marks[j] ? 'y' : 'x') : j === i ? 'now' : ''}"></i>`).join('')}</div>`;
   const next = () => {
@@ -115,17 +121,17 @@ export function round(box, { tool, n, ask, again, done, still = false, label = o
     if (i >= n) return end();
     box.innerHTML = `${bar()}<div class="tq"></div><div class="tfb" aria-live="polite" hidden></div>`;
     let answered = false;
-    ask(i, $('.tq', box), (ok, html = '') => {
-      if (answered || t !== R.n || !box.isConnected) return; answered = true; marks.push(!!ok); noteAnswer(tool, !!ok); sfx(ok ? 'right' : 'wrong');
+    ask(i, $('.tq', box), (ok, html = '', said = '') => {
+      if (answered || t !== R.n || !box.isConnected) return; answered = true; marks.push(!!ok); noteAnswer(tool, !!ok); if (set) hold(set.key, { qs: set.qs, marks, more: set.more?.() }); sfx(ok ? 'right' : 'wrong');
       $('.tprog', box).outerHTML = bar();
       const fb = $('.tfb', box); fb.hidden = false; fb.classList.add(ok ? 'ok' : 'no');
-      fb.innerHTML = `<p class="tfbt">${icon(ok ? 'yes' : 'no')}<b>${label(!!ok)}</b></p>${html}<button class="btn main wide tnext">${i + 1 < n ? 'Next' : 'See the result'}</button>`;
+      fb.innerHTML = `<p class="tfbt">${icon(ok ? 'yes' : 'no')}<b>${said || label(!!ok)}</b></p>${html}<button class="btn main wide tnext">${i + 1 < n ? 'Next' : 'See the result'}</button>`;
       $('.tnext', fb).onclick = () => { stop(); i++; next(); };
       if (still) requestAnimationFrame(() => fb.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }));   // elsewhere it rises over the page (css/tools.css) and nothing under it moves
     });
     if (!still) scrollTo(0, 0);
   };
-  const end = () => { const right = marks.filter(Boolean).length; result(box, { tool, right, total: n, again, still, extra: done?.(marks) || '' }); };
+  const end = () => { if (set) hold(set.key); const right = marks.filter(Boolean).length; result(box, { tool, right, total: n, again, still, extra: done?.(marks) || '' }); };
   next();
 }
 // The end of any session: what was done, plainly, and the way straight back in.

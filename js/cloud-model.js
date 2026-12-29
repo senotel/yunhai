@@ -17,6 +17,7 @@ export const MODES = [
   ['technical', 'Technical', 'Exact terms for science, technology and finance'],
   ['creative', 'Creative', 'Expressive language for stories and descriptions']
 ];
+export const ASK = { text: '' };   // a text handed to the translator by another page
 export const modeName = id => MODES.find(m => m[0] === id)?.[1] || '';
 // ready[] can be chosen now; the rest are named so the control has its final shape
 export const LANGS = { from: [['en', 'English']], to: [['zh', 'Chinese']] };

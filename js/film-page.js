@@ -48,13 +48,13 @@ const chosen = () => st.words.slice(0, n).filter(w => !off.has(w.w));
 function result() {
   const sizes = [...new Set([20, 40, 80, 150].filter(x => x < st.words.length).concat(Math.min(st.words.length, 150)))].sort((a, b) => a - b); if (!sizes.includes(n)) n = sizes[0];
   const last = st.eps.at(-1).to; document.body.classList.add('making');
-  main.innerHTML = `<div class="page disc dwiz dfpage">${top('', { back: '#discover' })}<label class="dfield"><span>Name</span><input id="fn" maxlength="60" autocomplete="off" value="${esc(name)}"></label>
+  main.innerHTML = `<div class="page disc dwiz dfpage">${top('Your movie', { back: '#discover' })}<section class="card fcov"><h3>Words you understand</h3><div class="fg"></div></section>
     <p class="fsum num">${[st.eps.length > 1 ? plural(st.eps.length, 'episode') : last ? clock(last) : '', plural(st.lines.length, 'line'), `${plural(st.words.length, 'word')} new to you`].filter(Boolean).join(' · ')}</p>
-    <section class="card fcov"><h3>Words you understand</h3><div class="fg"></div></section>
+    <label class="dfield"><span>Name</span><input id="fn" maxlength="60" autocomplete="off" value="${esc(name)}"></label>
     ${sizes.length > 1 ? `<h3>How many to learn</h3><div class="seg fsize" role="group" aria-label="How many words" style="--n:${sizes.length};--i:${sizes.indexOf(n)}">${sizes.map(x => `<button data-v="${x}" aria-pressed="${x === n}">${x}</button>`).join('')}</div>` : ''}
-    <h3>Words</h3><ul class="zlist card fwords"></ul></div><footer class="zfoot"><button class="btn main wide dnext">Create course</button></footer>`;
+    <h3>Words</h3><p class="zsub">Tap a word to leave it out.</p><ul class="zlist card fwords"></ul></div><footer class="zfoot"><button class="btn main wide dnext">Create course</button></footer>`;
   const ul = $('.fwords'); let shown = PAGE;
-  const row = w => `<li class="dword${off.has(w.w) ? ' out' : ''}"><button data-w="${esc(w.w)}" aria-pressed="${!off.has(w.w)}"><b lang="zh-CN">${esc(w.w)}</b><span><small>${esc(w.p)}${w.n > 1 ? ` · ${w.n} times` : ''}</small>${esc(w.g.split(';')[0])}</span><i class="dot"></i></button>${say(read1(w.w, w.p))}</li>`;
+  const row = w => `<li class="dword${off.has(w.w) ? ' out' : ''}"><button data-w="${esc(w.w)}" aria-pressed="${!off.has(w.w)}"><b lang="zh-CN">${esc(w.w)}</b><span><small>${esc(w.p)}${w.n > 1 ? ` · ${w.n} times` : ''}</small>${esc(w.g.split(';')[0])}</span><i class="ck"><i>${icon('check')}</i></i></button>${say(read1(w.w, w.p))}</li>`;
   const sum = () => { const ws = chosen(); $('.fg').innerHTML = gauge(...cover(st, ws)); $('.dnext').disabled = ws.length < 3; };
   const list = () => { ul.innerHTML = st.words.slice(0, Math.min(n, shown)).map(row).join('') + (n > shown ? `<li><button class="btn wide fmore">Show all ${n}</button></li>` : ''); };
   list(); sum();

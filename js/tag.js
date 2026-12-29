@@ -4,8 +4,9 @@ import { review, DAY } from './srs.js';
 import { chime } from './sfx.js';
 import { icon } from './icons.js';
 import { D } from './core.js';
+import { K, setKnown, keepKnown } from './activity.js';
 import { dictSet, ownCards } from './sets.js';
-import { TAGS, tagOf, tagHtml } from './tag-chip.js';
+import { TAGS, tagHtml } from './tag-chip.js';
 
 // The key of a word that is in no lesson: its card in the learner's own set, made when it is first tagged
 const ownKey = w => { const s = dictSet(false), it = s?.items.find(x => typeof x === 'object' && x.f === w); return it ? '~' + it.id : ''; };
@@ -22,7 +23,7 @@ export function setTag(k, v, now = Date.now()) {
 let menu = null;
 const shut = () => { if (!menu) return; menu.from.setAttribute('aria-expanded', false); const m = menu; menu = null; m.el.classList.add('bye'); setTimeout(() => m.el.remove(), 140); };
 function open(from) {
-  shut(); const host = from.closest('dialog') || document.body, el = document.createElement('div'), now = tagOf(keyOf(from.dataset));
+  shut(); const host = from.closest('dialog') || document.body, el = document.createElement('div'), now = +from.querySelector('.tgd').dataset.v;
   el.className = 'tagm glass'; el.setAttribute('role', 'listbox'); el.setAttribute('aria-label', 'How well you know this word');
   el.innerHTML = TAGS.map(([n, s], v) => `<button role="option" data-v="${v}" aria-selected="${v === now}"><i class="tgd" data-v="${v}"></i><span><b>${n}</b><small>${s}</small></span>${v === now ? icon('check') : ''}</button>`).join('');
   host.append(el); menu = { el, from }; from.setAttribute('aria-expanded', true);
@@ -36,7 +37,8 @@ function choose(from, v) {
   const d = from.dataset; let k = keyOf(d);
   if (!k) { const s = dictSet(true), it = { id: 'd' + Date.now().toString(36), f: d.w, p: d.p, m: d.g }; s.items.push(it); s.t = Date.now(); ownCards(); k = '~' + it.id; }
   setTag(k, v); chime('tap');
-  document.querySelectorAll('.tagc').forEach(b => { if (b === from || b.dataset.w === d.w) { b.dataset.k = k; b.innerHTML = tagHtml(k); } });
+  if (v === 0 || K.w[d.w] > 0) { setKnown(K, d.w, v === 0); keepKnown(); }   // Strong is "I know this word": the list of known words says the same, so Progress and films do too
+  document.querySelectorAll('.tagc').forEach(b => { if (b === from || b.dataset.w === d.w) { b.dataset.k = k; b.innerHTML = tagHtml(k, d.w); } });
 }
 // taken before anything else hears of it: a tap on the list does not close the bubble the word stands in
 document.addEventListener('click', e => {
