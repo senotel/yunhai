@@ -2,6 +2,205 @@
  "_": "Grammar stops. One entry a structure: at = the stop it follows on the road. f = its shape ([text, 1] is the fixed part, [text, 0] an open place, English). d = how it differs: used by a new use of a word already known (kind use). x = the optional explanation. steps = the stop, in order; more = the questions for later stops, one a visit. A question (q): fill (Chinese choices for the gap, marked ＿), mean (English choices about what the line says), job (which use of the word this is), fix (which of two lines is right); build = put the line together.",
  "points": [
   {
+   "id": "de-result",
+   "u": "t1u1",
+   "n": "g4",
+   "at": "p2",
+   "kind": "form",
+   "keys": [
+    "得"
+   ],
+   "t": "得",
+   "en": "So happy that you cry",
+   "f": [
+    [
+     "feeling",
+     0
+    ],
+    [
+     "得",
+     1
+    ],
+    [
+     "what it led to",
+     0
+    ]
+   ],
+   "ex": [
+    {
+     "s": "姥姥 高兴 得 哭 了 。",
+     "e": "Grandma was so happy that she cried."
+    },
+    {
+     "s": "孩子 们 高兴 得 不得了 。",
+     "e": "The children were extremely happy."
+    }
+   ],
+   "x": [
+    {
+     "h": "When to use it",
+     "b": "You show how strong a feeling is by saying what it led to.",
+     "ex": [
+      {
+       "s": "他 累 得 一 坐下 就 睡着 了 。",
+       "e": "He was so tired that he fell asleep as soon as he sat down.",
+       "ok": true
+      }
+     ]
+    },
+    {
+     "h": "Word order",
+     "b": "Feeling first, 得 right after it, then what happened. No 很 in front of the feeling.",
+     "ex": [
+      {
+       "s": "我 紧张 得 忘 了 他 的 名字 。",
+       "e": "I was so nervous that I forgot his name.",
+       "ok": true
+      },
+      {
+       "s": "我 很 紧张 得 忘 了 他 的 名字 。",
+       "e": "得 already says how strong it is. 很 has no place here.",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "h": "得不得了",
+     "b": "When there is nothing more to say, end with 不得了. It means “extremely”.",
+     "ex": [
+      {
+       "s": "外面 冷 得 不得了 。",
+       "e": "It’s freezing outside.",
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "q": "fill",
+     "s": "他 累 得 不 想 说话 。",
+     "e": "He was so tired that he didn’t want to talk.",
+     "i": "得",
+     "o": [
+      "得",
+      "的",
+      "地"
+     ],
+     "oe": [
+      "so … that",
+      "links to a noun",
+      "in that way"
+     ],
+     "why": "得 stands after the feeling and leads to what it caused."
+    },
+    {
+     "q": "build",
+     "s": "外公 高兴 得 一 晚上 没 睡 。",
+     "e": "Grandpa was so happy that he didn’t sleep all night."
+    },
+    {
+     "q": "mean",
+     "s": "房间 里 热 得 大家 都 跑 出去 了 。",
+     "e": "It was so hot in the room that everyone ran outside.",
+     "ask": "Why did everyone leave the room?",
+     "o": [
+      "It was too hot",
+      "They were late",
+      "Someone called them"
+     ],
+     "a": 0,
+     "why": "热 is the feeling. After 得 comes what it made people do."
+    },
+    {
+     "q": "fix",
+     "s": "我 紧张 得 不 知道 说 什么 。",
+     "e": "I was so nervous that I didn’t know what to say.",
+     "bad": "我 很 紧张 得 不 知道 说 什么 。",
+     "why": "得 already says how strong it is, so 很 stays away."
+    },
+    {
+     "q": "build",
+     "s": "他 忙 得 没 时间 看望 姥姥 。",
+     "e": "He is so busy that he has no time to visit Grandma."
+    },
+    {
+     "q": "fill",
+     "s": "听到 这个 好 消息 ， 姥姥 高兴 得 不得了 。",
+     "e": "Grandma was overjoyed at the good news.",
+     "i": "不得了",
+     "o": [
+      "不得了",
+      "非常",
+      "特别"
+     ],
+     "oe": [
+      "extremely",
+      "very",
+      "especially"
+     ],
+     "why": "不得了 comes last. 非常 and 特别 go in front of the feeling."
+    },
+    {
+     "q": "mean",
+     "s": "外面 吵 得 我 睡 不 着 。",
+     "e": "It was so noisy outside that I couldn’t sleep.",
+     "ask": "Why couldn’t I sleep?",
+     "o": [
+      "It was noisy",
+      "It was cold",
+      "I was hungry"
+     ],
+     "a": 0,
+     "why": "吵 is noisy. After 得 comes what the noise did to me."
+    }
+   ],
+   "more": [
+    {
+     "q": "build",
+     "s": "新娘 激动 得 不得了 。",
+     "e": "The bride was extremely excited."
+    },
+    {
+     "q": "mean",
+     "s": "新郎 紧张 得 忘 了 新娘 的 名字 。",
+     "e": "The groom was so nervous that he forgot the bride’s name.",
+     "ask": "What did the groom forget?",
+     "o": [
+      "The bride’s name",
+      "The rings",
+      "The time"
+     ],
+     "a": 0,
+     "why": "忘了 comes after 得: it is what being nervous led to."
+    },
+    {
+     "q": "fill",
+     "s": "大家 饿 得 走 不 动 了 。",
+     "e": "Everyone was so hungry they couldn’t walk any farther.",
+     "i": "得",
+     "o": [
+      "得",
+      "的",
+      "地"
+     ],
+     "oe": [
+      "so … that",
+      "links to a noun",
+      "in that way"
+     ],
+     "why": "得 stands after 饿 and leads to what it caused."
+    },
+    {
+     "q": "fix",
+     "s": "他 忙 得 没 吃 午饭 。",
+     "e": "He was so busy that he didn’t eat lunch.",
+     "bad": "他 忙 没 吃 午饭 得 。",
+     "why": "得 stands right after 忙, before what it led to."
+    }
+   ]
+  },
+  {
    "id": "haoburongyi",
    "u": "t1u1",
    "n": "g1",
@@ -193,7 +392,7 @@
    "id": "shangqu",
    "u": "t1u1",
    "n": "g2",
-   "at": "p3",
+   "at": "p4",
    "kind": "use",
    "keys": [
     "上去",
@@ -612,209 +811,10 @@
    ]
   },
   {
-   "id": "de-result",
-   "u": "t1u1",
-   "n": "g4",
-   "at": "p1",
-   "kind": "form",
-   "keys": [
-    "得"
-   ],
-   "t": "得",
-   "en": "So happy that you cry",
-   "f": [
-    [
-     "feeling",
-     0
-    ],
-    [
-     "得",
-     1
-    ],
-    [
-     "what it led to",
-     0
-    ]
-   ],
-   "ex": [
-    {
-     "s": "姥姥 高兴 得 哭 了 。",
-     "e": "Grandma was so happy that she cried."
-    },
-    {
-     "s": "孩子 们 高兴 得 不得了 。",
-     "e": "The children were extremely happy."
-    }
-   ],
-   "x": [
-    {
-     "h": "When to use it",
-     "b": "You show how strong a feeling is by saying what it led to.",
-     "ex": [
-      {
-       "s": "他 累 得 一 坐下 就 睡着 了 。",
-       "e": "He was so tired that he fell asleep as soon as he sat down.",
-       "ok": true
-      }
-     ]
-    },
-    {
-     "h": "Word order",
-     "b": "Feeling first, 得 right after it, then what happened. No 很 in front of the feeling.",
-     "ex": [
-      {
-       "s": "我 紧张 得 忘 了 他 的 名字 。",
-       "e": "I was so nervous that I forgot his name.",
-       "ok": true
-      },
-      {
-       "s": "我 很 紧张 得 忘 了 他 的 名字 。",
-       "e": "得 already says how strong it is. 很 has no place here.",
-       "ok": false
-      }
-     ]
-    },
-    {
-     "h": "得不得了",
-     "b": "When there is nothing more to say, end with 不得了. It means “extremely”.",
-     "ex": [
-      {
-       "s": "外面 冷 得 不得了 。",
-       "e": "It’s freezing outside.",
-       "ok": true
-      }
-     ]
-    }
-   ],
-   "steps": [
-    {
-     "q": "fill",
-     "s": "他 累 得 不 想 说话 。",
-     "e": "He was so tired that he didn’t want to talk.",
-     "i": "得",
-     "o": [
-      "得",
-      "的",
-      "地"
-     ],
-     "oe": [
-      "so … that",
-      "links to a noun",
-      "in that way"
-     ],
-     "why": "得 stands after the feeling and leads to what it caused."
-    },
-    {
-     "q": "build",
-     "s": "外公 高兴 得 一 晚上 没 睡 。",
-     "e": "Grandpa was so happy that he didn’t sleep all night."
-    },
-    {
-     "q": "mean",
-     "s": "房间 里 热 得 大家 都 跑 出去 了 。",
-     "e": "It was so hot in the room that everyone ran outside.",
-     "ask": "Why did everyone leave the room?",
-     "o": [
-      "It was too hot",
-      "They were late",
-      "Someone called them"
-     ],
-     "a": 0,
-     "why": "热 is the feeling. After 得 comes what it made people do."
-    },
-    {
-     "q": "fix",
-     "s": "我 紧张 得 不 知道 说 什么 。",
-     "e": "I was so nervous that I didn’t know what to say.",
-     "bad": "我 很 紧张 得 不 知道 说 什么 。",
-     "why": "得 already says how strong it is, so 很 stays away."
-    },
-    {
-     "q": "build",
-     "s": "他 忙 得 没 时间 看望 姥姥 。",
-     "e": "He is so busy that he has no time to visit Grandma."
-    },
-    {
-     "q": "fill",
-     "s": "听到 这个 好 消息 ， 姥姥 高兴 得 不得了 。",
-     "e": "Grandma was overjoyed at the good news.",
-     "i": "不得了",
-     "o": [
-      "不得了",
-      "非常",
-      "特别"
-     ],
-     "oe": [
-      "extremely",
-      "very",
-      "especially"
-     ],
-     "why": "不得了 comes last. 非常 and 特别 go in front of the feeling."
-    },
-    {
-     "q": "mean",
-     "s": "外面 吵 得 我 睡 不 着 。",
-     "e": "It was so noisy outside that I couldn’t sleep.",
-     "ask": "Why couldn’t I sleep?",
-     "o": [
-      "It was noisy",
-      "It was cold",
-      "I was hungry"
-     ],
-     "a": 0,
-     "why": "吵 is noisy. After 得 comes what the noise did to me."
-    }
-   ],
-   "more": [
-    {
-     "q": "build",
-     "s": "新娘 激动 得 不得了 。",
-     "e": "The bride was extremely excited."
-    },
-    {
-     "q": "mean",
-     "s": "新郎 紧张 得 忘 了 新娘 的 名字 。",
-     "e": "The groom was so nervous that he forgot the bride’s name.",
-     "ask": "What did the groom forget?",
-     "o": [
-      "The bride’s name",
-      "The rings",
-      "The time"
-     ],
-     "a": 0,
-     "why": "忘了 comes after 得: it is what being nervous led to."
-    },
-    {
-     "q": "fill",
-     "s": "大家 饿 得 走 不 动 了 。",
-     "e": "Everyone was so hungry they couldn’t walk any farther.",
-     "i": "得",
-     "o": [
-      "得",
-      "的",
-      "地"
-     ],
-     "oe": [
-      "so … that",
-      "links to a noun",
-      "in that way"
-     ],
-     "why": "得 stands after 饿 and leads to what it caused."
-    },
-    {
-     "q": "fix",
-     "s": "他 忙 得 没 吃 午饭 。",
-     "e": "He was so busy that he didn’t eat lunch.",
-     "bad": "他 忙 没 吃 午饭 得 。",
-     "why": "得 stands right after 忙, before what it led to."
-    }
-   ]
-  },
-  {
    "id": "zhe-zhe",
    "u": "t1u1",
    "n": "g5",
-   "at": "r2",
+   "at": "p4",
    "kind": "form",
    "keys": [
     "说着说着",

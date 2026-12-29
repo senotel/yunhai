@@ -66,7 +66,8 @@ export function reviewPage(route) {
   const every = () => outline().units.every(u => on.has('u:' + u.id));
   const paint = () => {
     const ks = session(on, count()), n = ks.length, b = $('.begin'), word = n && ks.every(k => !state.cards[k]) ? 'Learn' : 'Review'; b.textContent = n ? `${word} ${n}` : word;   // a word never met is learned, not reviewed b.disabled = !n;
-    $('.rmode em').textContent = modeName(); $('.rcount em').textContent = count() || 'All'; $('.rcount').hidden = [...on].every(whole); if ($('.all')) $('.all').textContent = every() ? 'Clear' : 'Select all';
+    $('.rmode em').textContent = modeName(); const all = [...on].every(whole); $('.rcount em').textContent = all ? 'All' : count() || 'All'; $('.rcount').disabled = all;   // (it stays in its place, so the button beside it does too)
+    if ($('.all')) $('.all').textContent = every() ? 'Clear' : 'Select all';
     $$('.ck').forEach(c => c.setAttribute('aria-checked', on.has(c.dataset.id)));
   };
   const keep = () => { chime('tap'); setOption('src', [...on]); paint(); };

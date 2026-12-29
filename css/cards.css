@@ -105,3 +105,5 @@ li:not(.open)>.fold{visibility:hidden;transition:grid-template-rows var(--d-slow
 .bonus{display:flex;justify-content:center;align-items:center;gap:6px;margin:16px auto 0;color:var(--ink2);font-size:var(--t-sm)}.bonus .ic{width:16px;height:16px;color:var(--gold)}.bonus b{color:var(--ink);font-weight:600}
 .pick small{display:block;color:var(--muted);font-weight:400}
 @media(max-height:700px){.fhero{padding-top:36px}.fz{font-size:calc(56px*var(--z))}.acts3{margin-top:12px}.bk{padding-top:14px}.bk h3{margin:18px 0 10px;padding-top:16px}}
+/* a word that changes in a button never moves what stands beside it */
+.rcount:disabled{opacity:.45}.rcount em{min-width:1.7em;text-align:center}.rmode em{white-space:nowrap}.rcall,.srow .all{min-width:104px}

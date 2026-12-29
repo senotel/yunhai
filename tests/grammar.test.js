@@ -9,7 +9,7 @@ const words = read('data/words.json'), at = new Map(words.map((w, i) => [w.w, i]
 test('each point has its stop on the road, after a stop that is there', () => {
   for (const p of G.list) {
     const u = outline.find(u => u.id === p.u), g = u.g.find(g => g.n === p.n), road = nodesOf(u).map(n => n.n);
-    assert.deepEqual([g.t, g.en, g.at], [p.t, p.en, p.at]); assert.equal(road.indexOf(p.n), road.indexOf(p.at) + 1); assert.equal(road.length, NODES.length + u.g.length);
+    assert.deepEqual([g.t, g.en, g.at], [p.t, p.en, p.at]); assert.equal(road.indexOf(p.n), road.indexOf(p.at) + 1 + u.g.filter(x => x.at === p.at).findIndex(x => x.n === p.n)); assert.equal(road.length, NODES.length + u.g.length);
   }
   assert.equal(nodesOf(outline[50]), NODES);
 });

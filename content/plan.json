@@ -1155,8 +1155,7 @@
       "姥姥",
       "外公",
       "看望",
-      "亲切",
-      "新人"
+      "亲切"
      ],
      "handwrite": "姥姥"
     },
@@ -1207,6 +1206,7 @@
      "words": [
       "婚礼",
       "新郎",
+      "新人",
       "恭喜",
       "亲朋好友"
      ],
@@ -57993,7 +57993,7 @@
    "sense": "newlyweds; newcomer",
    "official": 3281,
    "chapter": "t1u1",
-   "stop": "t1u1.l1",
+   "stop": "t1u1.l3",
    "was_stop": "t1u1.l3",
    "new_chars": "",
    "returns": [

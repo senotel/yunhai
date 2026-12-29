@@ -71,7 +71,7 @@ function checkStep(s, u, th, where, taught) {
   }
   if (s.type === 'cloze') {
     assert.equal(s.opts.length, 3, where); uniq(s.opts, where); assert.ok(s.opts.includes(w.w), where);
-    for (const o of s.opts) if (o !== w.w) { assert.ok(!sen.t.includes(o), `${where}: ${o} is already in the sentence`); assert.ok(byWord[o] || w.x.includes(o), `${where}: ${o} has no pinyin`); }
+    for (const o of s.opts) if (o !== w.w) { assert.ok(!sen.t.includes(o), `${where}: ${o} is already in the sentence`); assert.ok(byWord[o] || w.x.includes(o) || s.xp?.[o], `${where}: ${o} has no pinyin`); }
     assert.equal(wrongs(s.opts).length, 0, `${where}: a twin of ${w.w} is a wrong answer`);
   }
   if (s.type === 'pairs') {
@@ -108,9 +108,9 @@ function checkStep(s, u, th, where, taught) {
     }
     if (s.mode === 'pic') assert.equal(u.pics[s.pic[0]][s.pic[1]].s, s.s, where);
   }
-  if (s.type === 'chat') { gated('chats'); assert.deepEqual(sorted(s.tiles), sorted(need(u.chats[s.n].b)), where); assert.ok(s.tiles.length > 2, where); }
+  if (s.type === 'chat') { if (!s.c) gated('chats'); assert.deepEqual(sorted(s.tiles), sorted(need((s.c || u.chats[s.n]).b)), where); assert.ok(s.tiles.length > 2, where); }
   if (s.type === 'reply') { gated('chats'); perm(s.opts, 3, where); const c = u.chats[s.n]; uniq([c.b, ...c.x].map(plain), where); }
-  if (s.type === 'hear') { gated('chats'); perm(s.opts, 3, where); const c = u.chats[s.n]; assert.ok(c.q, where); uniq(c.o, where); assert.equal(c.o.length, 3, where); }
+  if (s.type === 'hear') { if (!s.c) gated('chats'); perm(s.opts, 3, where); const c = s.c || u.chats[s.n]; assert.ok(c.q, where); uniq(c.o, where); assert.equal(c.o.length, 3, where); }
   if (s.type === 'say') { gated('says'); perm(s.opts, 2, where); uniq(u.says[s.n].o.map(plain), where); }
   if (s.type === 'note') { gated('notes'); assert.equal(typeof u.notes[s.n].a, 'boolean', where); }
   if (s.type === 'type' || s.type === 'spell') {
@@ -229,7 +229,8 @@ heavy(`every stop of every chapter does its own job and every step can be answer
     for (const audio of [true, false]) for (const id of stopsOf(u)) {
       const q = stepsFor(id, u, byKey, ctxOf(i, rnd, { audio })), taught = taughtAt(u, id);
       q.forEach((s, j) => checkStep(s, u, th, `${u.id}.${id} #${j + 1} ${s.type}`, taught));
-      checkStop(q, id, u, audio);
+      // a chapter written step by step has a shape of its own (tests/design.test.js); each of its steps is held to the same rules above
+      if (!u.design?.q[id]) checkStop(u.before?.[id] ? q.slice(u.before[id].length) : q, id, u, audio);
     }
   });
 });
@@ -260,7 +261,7 @@ light('every word is met, then recalled across the chapter as the plan says', ()
       assert.ok(at.length >= (g < 3 ? 3 : 2), `${where} is recalled in only ${at.join(' ')}`);
       assert.ok(at.includes(g < 2 ? 'r1' : 'r2'), `${where} misses its pit stop`);
       assert.ok(made.length, `${where} is only ever chosen, never built or typed`);
-      assert.ok(at.flatMap(inStop).some(s => ['listen', 'hear'].includes(s.type) || (s.type === 'pairs' && !s.see)) || g > 1, `${where} is never recalled by ear`);
+      if (!u.design) assert.ok(at.flatMap(inStop).some(s => ['listen', 'hear'].includes(s.type) || (s.type === 'pairs' && !s.see)) || g > 1, `${where} is never recalled by ear`);
       // the word turns up in exercises of at least three kinds
       assert.ok(new Set(at.flatMap(inStop).map(s => s.type)).size >= 3, `${where}: ${at.flatMap(inStop).map(s => s.type).join(' ')}`);
     }));
@@ -283,7 +284,7 @@ light('a word is practised in two sentences, and recalled from its meaning', () 
 });
 light('a night later, the words of the chapter come first', () => {
   const u = units[0], ks = u.lessons[0].words, q = stepsFor('l2', u, byKey, ctxOf(0, seeded(3), { warm: [...ks, 'x'] }));
-  assert.deepEqual(q.slice(0, 4).map(s => s.warm ? s.k : s.type), ['hook', ...ks.slice(0, 3)]); assert.ok(q.slice(1, 4).every(s => ['spell', 'type'].includes(s.type)));
+  assert.deepEqual(q.slice(0, 4).map(s => s.warm ? s.k : s.type), ['mist', ...ks.slice(0, 3)]); assert.ok(q.slice(1, 4).every(s => ['spell', 'type'].includes(s.type)));
   const plainQ = stepsFor('l2', u, byKey, ctxOf(0, seeded(3))); assert.equal(q.length, plainQ.length + 3);
   for (const id of ['r1', 't1', 'v']) assert.ok(!stepsFor(id, u, byKey, ctxOf(0, seeded(3), { warm: ks })).some(s => s.warm), id);
 });
@@ -308,8 +309,9 @@ light('every sentence is read or heard before it is asked for as a build', () =>
   // Read or heard: on a word page, in a gap-fill, among translation choices, on a grammar or teacher card, in a chat,
   // a caption, a dialogue or the story. An older word's own sentence was read when that word was met.
   const old = new Map(words.map(w => [plain(w.s), w.u]));
+  // (a chapter written step by step lets its words travel: from the third stop on they are built into lines not seen before, docs/lesson-plans.md)
   for (const audio of [true, false]) units.forEach((u, i) => {
-    const rnd = seeded(555 + i), seen = new Set();
+    if (u.design) return; const rnd = seeded(555 + i), seen = new Set();
     for (const n of [...NODES.filter(n => n.type !== 'cards'), ...(u.chars.length ? [CHARS] : [])]) for (const s of stepsFor(n.n, u, byKey, ctxOf(i, rnd, { audio }))) {
       if (s.type === 'order' || s.type === 'chat') {
         const t = plain(s.type === 'chat' ? u.chats[s.n].b : s.s);

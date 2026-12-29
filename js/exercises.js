@@ -51,7 +51,8 @@ export function toneTwins(w) {
 export const TIER = { pairs: 1, gist: 1, picword: 1, meaning: 1, listen: 1, tones: 1, cloze: 1, hear: 1, reply: 1, say: 1, note: 1, caption: 1, payoff: 1, gq: 1, mist: 1, wait: 1, flick: 1, doors: 1, socket: 1, order: 2, chat: 2, type: 3, spell: 3, write: 3, speak: 3 };
 // A chapter's Grammar stops stand on the road where its outline says (u.g: n, the stop each follows)
 export const GRAM = { type: 'grammar', t: 'Grammar', job: 'Say it with a new structure', ic: 'puzzle' };
-export const nodesOf = u => u.nodes || (!u.g ? NODES : NODES.flatMap(n => [n, ...u.g.filter(g => g.at === n.n).map(g => ({ ...GRAM, n: g.n }))]));
+// u.steps: how many steps each stop has, where the chapter was written step by step (tools/design.mjs)
+export const nodesOf = u => u.nodes || (!u.g ? NODES : NODES.flatMap(n => [n, ...u.g.filter(g => g.at === n.n).map(g => ({ ...GRAM, n: g.n }))]).map(n => u.steps?.[n.n] ? { ...n, len: u.steps[n.n] } : n));
 // Steps that only show something: nothing is asked. guess asks, but before the word is taught, so it never counts.
 export const SHOWN = new Set(['lead', 'hook', 'word', 'grammar', 'talk', 'dialogue', 'story', 'char', 'guess', 'gram', 'pull', 'wheel', 'hinge']);
 const text = s => s.t.join('');
@@ -66,10 +67,12 @@ export function asks(s, unit, byKey) {
   if (t === 'order') return ['order:' + text(s.s)];
   if (t === 'gist') return [`gist-${s.dir}:` + text(byKey[s.of].s)];
   if (t === 'picword') return ['picword:' + s.k];
-  if (t === 'chat') return ['order:' + text(unit.chats[s.n].b)];
+  if (t === 'chat') return ['order:' + text((s.c || unit.chats[s.n]).b)];
+  if (s.c?.a) return [t + ':' + text(s.c.a) + text(s.c.b)];
   if (t === 'write') return ['write:' + (s.all ? s.k : s.c) + (s.stage ? ':' + s.stage : '')];
   if (t === 'caption') return [`caption:${s.set}.${s.n}`];
   if (t === 'question') return [`question:${s.from}.${s.d ?? ''}.${s.n}`];
+  if (['mist', 'wait', 'doors', 'socket', 'flick'].includes(t)) return [t + (s.m || '') + ':' + (s.s?.t ? text(s.s) : s.q || s.a?.w || s.s)];
   return [t + ':' + (['meaning', 'listen', 'tones', 'spell'].includes(t) ? s.k : s.n)];
 }
 
@@ -83,7 +86,7 @@ export const openPic = (unit, o) => o && (typeof o.pic === 'string' ? unit.words
 export const reads = (s, unit, byKey) => sents(s, unit, byKey, true).map(text);
 // Every sentence a step shows or asks about. whole: only those it gives to read or hear in full by the time it is answered.
 export function sents(s, unit, byKey, whole = false) {
-  const w = byKey[s.k], t = s.type, c = unit.chats[s.n];
+  const w = byKey[s.k], t = s.type, c = s.c?.a ? s.c : unit.chats[s.n];
   return t === 'word' ? [(p => p ? unit.pics[p[0]][p[1]].s : w.s)(picOf(unit, w))]
     : t === 'cloze' || t === 'type' || t === 'speak' ? [s.s || w.s]
     : t === 'payoff' ? [unit.open[s.n].s]
@@ -96,16 +99,18 @@ export function sents(s, unit, byKey, whole = false) {
     : t === 'hear' ? [c.a, c.b]
     : t === 'chat' ? (whole ? [c.b] : [c.a, c.b])
     : t === 'caption' ? unit.pics[s.set].map(x => x.s)
-    : t === 'order' || t === 'gq' ? [s.s]
+    : t === 'order' || t === 'gq' || t === 'mist' ? [s.s]
+    : t === 'wait' ? [...(s.hear ? [s.hear] : []), ...s.o.filter(o => !whole || o.ok).flatMap(o => o.r ? [o.s, o.r] : [o.s])]
+    : t === 'wheel' ? s.o.map(o => o.s) : t === 'socket' ? [s.s, ...s.x.map(x => x.s)] : t === 'hinge' ? [s.a, ...s.o.map(o => o.b)]
     : whole ? []
     : t === 'say' ? [unit.says[s.n].t, ...unit.says[s.n].o]
     : t === 'note' ? [unit.notes[s.n].s, unit.notes[s.n].q]
     : t === 'picword' ? [unit.pics[s.pic[0]][s.pic[1]].s]
-    : ['meaning', 'listen', 'tones', 'spell', 'write'].includes(t) && w && !(s.stage && s.stage !== 'word') ? [w.s] : [];
+    : ['meaning', 'listen', 'tones', 'spell', 'write'].includes(t) && w && !(s.stage && s.stage !== 'word') ? [s.s || w.s] : [];
 }
 // How many of the course's words have been taught when a stop opens (a New words stop teaches its own as it goes)
 export function taughtBefore(node, unit, byKey) {
-  const { at } = course(byKey), kind = node[0], n = +node.slice(1) || 0, upto = kind === 'l' ? n - 1 : kind === 'p' ? n : kind === 'r' || kind === 't' ? n * 2 : kind === 'g' ? n + 1 : 4;
+  const { at } = course(byKey), kind = node[0], n = +node.slice(1) || 0, upto = unit.design?.upto?.[node] ?? (kind === 'l' ? n - 1 : kind === 'p' ? n : kind === 'r' || kind === 't' ? n * 2 : kind === 'g' ? n + 1 : 4);
   return (at[unit.id]?.[0] ?? 0) + unit.lessons.slice(0, upto).reduce((a, l) => a + l.words.length, 0);
 }
 // The words in a step's sentences that the learner has not been taught: a course word that comes later (or, in its own
@@ -209,18 +214,21 @@ export function stepsFor(node, unit, byKey, ctx = {}) {
   // the same word never comes twice running, unless it has just been shown or is being said again
   // ctx.owed: words of this chapter that moved into a New words stop the learner had already finished, so they were
   // never shown. The next stop opened shows them first (a New word card marked late, then its meaning), before its own steps.
+  // the line the chapter before ended on is answered first (unit.before)
+  const before = !ctx.told && unit.before?.[node]; if (before) return [...before.map(s => ({ ...s })), ...stepsFor(node, unit, byKey, { ...ctx, told: 1 })];
   ctx = { ...ctx };
-  const p0 = plan(node, unit, byKey, ctx);
+  const drawn = unit.design?.q?.[node], lead1 = s => s.type === 'lead' || !!drawn && s.type === 'mist' && s === p0[0], p0 = plan(node, unit, byKey, ctx);
   // the word a lesson ended on by hand comes back in the practice stop after it, written from memory halfway through
-  const hp = /^p([12])$/.exec(node), hw = hp && byKey[unit.lessons[hp[1] - 1]?.hand], hc = hw && [...hw.w].find(c => (ctx.strokes || new Set()).has(c));
+  const hp = !drawn && /^p([12])$/.exec(node), hw = hp && byKey[unit.lessons[hp[1] - 1]?.hand], hc = hw && [...hw.w].find(c => (ctx.strokes || new Set()).has(c));
   if (hc && p0.length > 5) { const st = { type: 'write', k: hw.k, c: hc, all: 1, stage: 'word', hand: 1 }, mid = Math.floor(p0.length / 2), at = [mid, mid + 1, mid - 1, mid + 2, mid - 2].find(i => i > 0 && i < p0.length && p0[i - 1]?.k !== hw.k && p0[i]?.k !== hw.k); if (at) p0.splice(at, 0, st); }
-  const shown = p0.findIndex(s => s.type !== 'lead' && s.type !== 'hook');
+  const shown = p0.findIndex(s => !lead1(s) && s.type !== 'hook');
   // ctx.warm: words of this chapter last seen on an earlier day and not yet safe. A night later they are asked for from their
   // meaning, before anything new. (Not at the pit stops, which go over everything anyway.)
   const warm = 'lpdxks'.includes(node[0]) ? (ctx.warm || []).map(k => byKey[k]).filter(w => w?.u === unit.id && !p0.some(s => s.type === 'word' && s.k === w.k || (s.type === 'spell' || s.type === 'type') && s.k === w.k)).slice(0, 3).map(w => ({ ...ctx.recall(w), warm: 1 })) : [];
   const q0 = warm.length ? [...p0.slice(0, shown), ...warm, ...p0.slice(shown)] : p0, own = new Set(q0.filter(s => s.type === 'word').map(s => s.k));
   const late = node === 'c' || node === 'v' || node === 'z' ? [] : [...new Set(ctx.owed || [])].filter(k => byKey[k]?.u === unit.id && !own.has(k)).flatMap(k => [{ type: 'word', k, late: 1 }, { ...ctx.mk(byKey[k]), late: 1 }]);
-  const q = late.length ? [...q0.filter(s => s.type === 'lead'), ...late, ...q0.filter(s => s.type !== 'lead')] : q0, twice = (a, b) => a && b && a.k != null && a.k === b.k && WORDY.has(a.type) && WORDY.has(b.type) && !a.stage && !b.stage;   // (stages of writing one character belong together)
+  const q = late.length ? [...q0.filter(lead1), ...late, ...q0.filter(s => !lead1(s))] : q0, twice = (a, b) => a && b && a.k != null && a.k === b.k && WORDY.has(a.type) && WORDY.has(b.type) && !a.stage && !b.stage;   // (stages of writing one character belong together)
+  if (drawn) return q;   // (written step by step: the order is the author's)
   const lo = q.findLastIndex(s => s.type === 'word') + 2;   // a lesson's run of meeting words stays as it is
   const bad = i => twice(q[i - 1], q[i]) || twice(q[i], q[i + 1]), end = q.length - 1, last = q[end]?.type;
   for (let i = Math.max(1, lo); i <= end; i++) if (twice(q[i - 1], q[i])) {
@@ -373,6 +381,7 @@ function plan(node, unit, byKey, ctx) {
   // The chats the Sentences stop builds: those heard at Listening, and two more whose reply is chosen first
   const talked = () => { const all = ready('chats', 0), first = new Set(groups[0].map(w => w.k)), heard = ear ? all.filter(i => unit.chats[i].w.every(k => first.has(k))).slice(0, 2) : []; return { heard, cs: all.filter(i => heard.includes(i) || all.filter(j => !heard.includes(j)).indexOf(i) < 2) }; };
 
+  const own1 = unit.design?.q?.[node]; if (own1) return planned(own1);
   if (kind === 'l') {
     // Meet a word, meet the next, and only then be asked about the first: a check straight after the page is a copy, not a
     // recall. One more word later it comes back in a sentence.
@@ -394,6 +403,24 @@ function plan(node, unit, byKey, ctx) {
     const tail = arrange([sets(pairs(ws, 5, true), ...(ear ? ['sm'] : [])), cloze(ws[m - 1]), d2[0], sp[0] && spell(sp[0]), g && { type: 'grammar', n: n - 1 }, gx && order(gx, null, 0, [], { g: n - 1 }), !(hk && m > 5) && pw, d2[1], sp[1] && spell(sp[1]), eRead, e && build(e, 2)], q.at(-1));
     // the line the stop opened with comes back last: now it can be read (unit.open, written with the chapter)
     return [...q, ...tail, hand || wr && write(wr), hk && { type: 'payoff', n: n - 1, opts: mix([0, 1, 2]) }].filter(Boolean);
+  }
+  // A stop written step by step (content/design, tools/design.mjs): the steps, their lines and their order stand in the data. What is left to do here is
+  // to deal the choices, and to find wrong ones where the author named none. home: the word's line in the story, shown while the word is new
+  function planned(list) {
+    const home = w => unit.design.home[w.k] || w.s, line = (st, w) => st.s || home(w), said1 = (made, st, w) => ({ ...made, s: line(st, w) });
+    const first = Object.fromEntries(list.map((s, i) => [s.type === 'word' ? s.k : '', i]));
+    return list.map((st, i) => {
+      const w = byKey[st.k]; unseen = all.filter(v => first[v.k] > i);
+      const MAKE = {
+        word: () => said1(st, st, w), meaning: () => said1(meaning(w), st, w), listen: () => said1(listen(w), st, w), tones: () => said1(tones(w), st, w),
+        spell: () => said1(spell(w) || type(w), st, w), type: () => ({ ...type(w), s: line(st, w) }), cloze: () => ({ ...(st.opts ? { ...st, opts: mix(st.opts) } : cloze(w, line(st, w))), s: line(st, w) }),
+        write: () => { const c = st.c || [...w.w].find(c => ink.has(c)); return ink.has(c) ? { ...said1(st, st, w), c, ...(st.stage === 'word' ? { all: 1 } : {}) } : said1(spell(w) || type(w), st, w); },
+        order: () => { if (st.gid) return { ...st, tiles: mix(st.s.t.filter(t => !isPunct(t))) }; if (st.pic) { const p = unit.pics[st.pic[0]][st.pic[1]]; return order(p.s, wordIn(p.s), 2, [], { mode: 'pic', pic: st.pic, hint: p.hint }); } return order(st.s, st.k, 2); },
+        picword: () => picword(w, all), speak: () => ({ ...st, s: line(st, w) }), chat: () => ({ ...st, tiles: mix(st.c.b.t.filter(t => !isPunct(t))) }), hear: () => ({ ...st, opts: mix([0, 1, 2]) }),
+        caption: () => ({ ...st, opts: mix(unit.pics[st.set].map((_, i) => i)) }), gq: () => ({ ...st, opts: st.q === 'job' ? [0, 1] : mix(st.q === 'fix' ? [0, 1] : st.o.map((_, i) => i)) })
+      };
+      return MAKE[st.type] ? MAKE[st.type]() : { ...st };
+    }).filter(Boolean);
   }
   // Typing is spread among the listening, never in a row: a word is typed once it has been picked out by ear at least two steps before
   const weaveTyped = (hears, types) => {

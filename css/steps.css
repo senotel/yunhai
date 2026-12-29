@@ -139,7 +139,7 @@ i.off,i.fix{font-style:normal}
 .foot.result.hm{--wash:var(--card);--tone:var(--ink)}
 
 /* ---------- speaking from memory ---------- */
-.sayit .qq{margin:0}.veil{display:grid;justify-items:start;margin-top:20px;padding-top:20px;box-shadow:inset 0 .5px 0 var(--line);align-self:stretch;animation:s-lift var(--d-slow) var(--ease) both}.veil[hidden]{display:none}
+.sayit .qq{margin:0}.veil{display:grid;justify-items:start;margin-top:20px;padding-top:20px;box-shadow:inset 0 .5px 0 var(--line);align-self:stretch;animation:s-lift var(--d-slow) var(--ease) both}.veil[hidden]{display:none}.sayit .veil[hidden]{display:grid;visibility:hidden;animation:none}
 .is-speak .tf{display:flex;gap:10px;flex:1}.is-speak .tf .btn{flex:1}
 
 /* ---------- the finish page: pace, and a good place to stop ---------- */
@@ -167,7 +167,7 @@ html,body{overscroll-behavior:none}
 .cparts{display:flex;gap:10px;justify-content:center;align-items:baseline;flex-wrap:wrap;margin:2px 0 8px;font-size:15px;color:var(--muted)}.cparts b{font-family:var(--zh);font-size:20px;font-weight:400;color:var(--ink);margin-right:2px}.cparts i{font-style:normal;color:var(--muted)}
 .hidc{display:inline-block;width:.86em;height:.86em;margin:0 .04em;vertical-align:-.08em;border-radius:.16em;background:color-mix(in srgb,var(--ink) 12%,transparent)}
 .wsent{margin:0 0 10px}.wsent .en{margin:4px 0 0}
-.ws .wsent{font-size:.82em;margin-bottom:4px}.ws .wsent .tok b{font-size:.82em}.ws .wordhead{margin:0}.ws .wordhead h2{font-size:26px}.ws>.gl{display:none}.ws .wn{margin:0 0 4px}.ws .pad{width:min(250px,66vw,30vh)}
+.wrs .wsent{font-size:.82em;margin-bottom:4px}.wrs .wsent .tok b{font-size:.82em}.wrs .wordhead{margin:0}.wrs .wordhead h2{font-size:26px}.wrs>.gl{display:none}.wrs .wn{margin:0 0 4px}.wrs .pad{width:min(250px,66vw,30vh)}
 
 
 /* ---------- role-play inside a dialogue ---------- */
@@ -213,7 +213,7 @@ html,body{overscroll-behavior:none}
 /* English with Chinese in it: a Chinese word never breaks across two lines */
 .why,.body,.kwhy p,.pwhy p,.qq,.xs .en{word-break:keep-all;overflow-wrap:anywhere}
 /* ---------- Grammar stops: the shape of a structure, a word's two uses side by side, the explanation ---------- */
-.is-gram .step{gap:20px}.gtop{display:flex;align-items:center;justify-content:space-between;margin-bottom:-6px}.gtop .kick,.gtop .gx{margin:0}.is-gram .step{gap:18px}.full .gx{margin:12px 8px 0 0}.full .ans1+.fl{margin-top:8px}
+.is-gram .step{gap:20px}.gtop{display:flex;align-items:center;justify-content:space-between;margin-bottom:-6px}.gtop .kick,.gtop .gxp{margin:0}.is-gram .step{gap:18px}.full .gxp{margin:12px 8px 0 0}.full .ans1+.fl{margin-top:8px}
 .shape{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .shape span{padding:8px 12px;border-radius:var(--r-md);font-size:18px;line-height:1.3;color:var(--ink2);background:var(--fill)}
 .shape .key,.shape .may{font:500 26px/1.2 var(--zh);color:var(--ink);background:var(--fill2)}.shape .key{background:var(--ink);color:var(--paper)}

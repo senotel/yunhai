@@ -8,7 +8,7 @@ import { stashed } from './learn-memory.js';
 export const STEPS_OF = { lesson: 18, listening: 11, building: 12, review: 19, talk: 8, writing: 10, replies: 18, pictures: 10, dialogue: 8, speaking: 14, story: 7, cards: 19, characters: 8, grammar: 7, trail: 7 };
 const FIRST = { camp: 11, other: 14 };
 const kind = u => u.camp ? 'camp' : 'other', secs = u => state.pace?.[kind(u)]?.s || FIRST[kind(u)];
-export const stepsOf = n => n.q?.[0]?.type === 'begin' ? 14 : n.q?.length || STEPS_OF[n.type] || 10;
+export const stepsOf = n => n.q?.[0]?.type === 'begin' ? 14 : n.q?.length || n.len || STEPS_OF[n.type] || 10;
 export const minutesOf = (u, n) => Math.max(1, Math.round(stepsOf(n) * secs(u) / 60));
 // what a finished stop really took. Each one moves the average a quarter of the way; an odd one (left lying about, or tapped through) is held in bounds
 export function tookMinutes(u, steps, ms) {
