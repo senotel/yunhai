@@ -104,7 +104,7 @@
 .spk .say,.spk .tr{width:44px;height:44px;margin:0 -6px;border-radius:50%;display:grid;place-items:center;background:none;color:var(--ink2);font-size:18px;transition:background var(--d-fast),color var(--d-fast),transform var(--d-base) var(--spring-soft)}
 .spk .tr.dn{transform:scale(.9)}.spk .tr[aria-pressed=true]{color:var(--ink);background:var(--fill)}
 .bb{padding:14px 16px 15px;border-radius:6px var(--r-md) var(--r-md);background:var(--card);box-shadow:var(--sh-1)}.me .bb{border-radius:var(--r-md) 6px var(--r-md) var(--r-md);background:var(--solid)}
-.bb .en{display:none;margin-top:9px;padding-top:9px;border-top:.5px solid var(--line);color:var(--ink2);line-height:1.4}
+.bb{display:grid;align-items:center}.bb>*{grid-area:1/1}.bb .en{margin:0;color:inherit;line-height:1.4;visibility:hidden}.ln.open .bb .en{visibility:visible}.ln.open .bb .zh{visibility:hidden}
 /* story: a page to read. The paragraph being read aloud is lifted, the rest steps back */
 .is-story .tr.btn{align-self:flex-start;gap:8px;margin:-2px 0}.is-story .tr .ic{width:18px;height:18px}
 .is-story .tale{display:grid;gap:4px}.is-story .tale .zh{row-gap:.62em}

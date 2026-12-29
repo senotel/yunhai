@@ -598,10 +598,11 @@ const STEPS = {
   cloze(st, w, el, foot) {
     const s = st.s || w.s; w.x.forEach((x, i) => { pyOf[x] ||= w.xp[i]; }); for (const x in st.xp) pyOf[x] ||= st.xp[x];
     el.innerHTML = `${ask('Complete the sentence')}<div class="stim"><div class="passage" id="cl">${line(s, { hide: s.i })}<p class="en">${esc(s.e)}</p></div></div>`;
-    const gap = $('.gap', el), box = choices(el, foot, st.opts, w.w, (ok, pick) => {
+    const gap = $('.gap', el), inGap = token(s.t[s.i], s.p[s.i], 'tok mark'); roomFor(gap, [...st.opts.map(esc), inGap]);
+    const box = choices(el, foot, st.opts, w.w, (ok, pick) => {
       let d = null;
-      // right: the sentence closes up. Wrong: the word chosen stays in the gap, its wrong characters marked
-      if (ok) $('#cl', el).innerHTML = `${line(s)}<p class="en">${esc(s.e)}</p>`; else { gap.classList.add('bad'); gap.innerHTML = (d = contrastWord(box, pick, w.w)).given; }
+      // right: the word stands in the sentence. Wrong: the word chosen stays in the gap, its wrong characters marked
+      if (ok) { gap.classList.add('filled'); gap.innerHTML = inGap; } else { gap.classList.add('bad'); gap.innerHTML = (d = contrastWord(box, pick, w.w)).given; }
       judge(ok, foot, ok ? [{ s }] : gloss(w, d.d.fix) + full([{ s, fix: [s.i], fixc: { i: s.i, at: d.d.fix } }]), { voice: plain(s), mine: { lab: 'You chose', html: wordMine(pick) }, rest: others(st.opts, pick, w.w, wordMine) });
     }, wordFace, 'zhs');
     $$('[data-i]', box).forEach((b, i) => { b.dataset.voice = st.opts[i]; });
@@ -694,10 +695,11 @@ const STEPS = {
   reply(st, _, el, foot) {
     const c = st.c || run.unit.chats[st.n], all = [c.b, ...c.x], text = plain(c.a); st.k ||= c.w?.[0];
     el.innerHTML = `${ask('Select the correct sentence to complete the dialogue')}<div class="stim"><div class="talk"><div class="turn l"><div class="bub">${quiet() ? line(c.a, { mark: -1 }) : wave(text)}</div></div><div class="turn r"><div class="bub ans"><div class="slot"></div></div>${hintBtns(plain(c.b))}</div></div></div>`;
+    roomFor($('.slot', el), st.opts.map(i => line(all[i], { mark: -1 })));
     const box = choices(el, foot, st.opts, 0, (ok, pick) => {
       // wrong: the reply chosen stays in the bubble with its wrong words marked
       const d = ok ? null : contrast(box, st.opts, 0, i => all[i]);
-      $('.slot', el).outerHTML = d ? line(d.a, { mark: -1, off: d.off }) : line(c.b, { mark: -1 }); $('.ans', el).classList.add(ok ? 'good' : 'bad');
+      $('.slot', el).innerHTML = d ? line(d.a, { mark: -1, off: d.off }) : line(c.b, { mark: -1 }); $('.ans', el).classList.add(ok ? 'good' : 'bad');
       judge(ok, foot, ok ? [{ s: c.a, who: 'A' }, { s: c.b, who: 'B' }] : [{ s: c.b, who: 'B', fix: d.fix }], { voice: plain(c.b), ...(d ? { mine: { lab: 'You chose', html: sentMine(all[pick], d.off) }, why: all[pick].why, own: 1, ctx: `<p class="lab said">It answers</p>${full([{ s: c.a, who: 'A' }])}` } : {}), rest: others(st.opts, pick, 0, i => sentMine(all[i]) + (all[i].why ? `<p class="why">${esc(all[i].why)}</p>` : '')) });   // wrong: the right reply first, the line it answers under it
     }, i => line(all[i], { mark: -1 }), 'long');
     box.addEventListener('click', e => { const b = e.target.closest('[data-i]'), s = $('.slot', el); if (b && s) { s.innerHTML = line(all[st.opts[b.dataset.i]], { mark: -1 }); $('.ans', el).classList.add('has'); } });
@@ -849,7 +851,8 @@ const STEPS = {
     if (st.q === 'fill') {
       st.o.forEach((o, i) => { pyOf[o] = st.op[i]; }); const face = i => `<div class="gw"><span class="zh" lang="zh-CN">${token(st.o[i], st.op[i])}</span><p>${esc(st.oe[i])}</p></div>`;
       el.innerHTML = `${ask('Complete the sentence')}<div class="stim"><div class="passage" id="cl">${line(s, { hide: s.i })}<p class="en">${esc(s.e)}</p></div></div>`;
-      const gap = $('.gap', el), box = choices(el, foot, st.opts, st.a, (ok, i) => { if (ok) $('#cl', el).innerHTML = `${line(s)}<p class="en">${esc(s.e)}</p>`; else gap.classList.add('bad'); done(ok, face(i), others(st.opts, i, st.a, face)); }, i => wordFace(st.o[i]), 'zhs');
+      const gap = $('.gap', el), inGap = token(s.t[s.i], s.p[s.i], 'tok mark'); roomFor(gap, [...st.o.map(esc), inGap]);
+      const box = choices(el, foot, st.opts, st.a, (ok, i) => { if (ok) { gap.classList.add('filled'); gap.innerHTML = inGap; } else gap.classList.add('bad'); done(ok, face(i), others(st.opts, i, st.a, face)); }, i => wordFace(st.o[i]), 'zhs');
       if (st.o.some(o => o.length > 3)) box.style.setProperty('--cols', 1);   // a long word gets a row, not a narrow tile
       $$('[data-i]', box).forEach((b, i) => { b.dataset.voice = st.o[st.opts[i]]; });
       box.addEventListener('click', e => { const b = e.target.closest('[data-i]'); if (b && !b.disabled) { gap.classList.add('live'); gap.textContent = st.o[st.opts[b.dataset.i]]; } });
@@ -934,10 +937,10 @@ const STEPS = {
   question(st, _, el, foot) {
     const src = st.from === 'talk' ? run.unit.talks[st.n] : st.from === 'story' ? run.unit.story : run.unit.dialogues[st.d], x = st.from === 'talk' ? src.q : src.qs[st.n];
     const back = st.from === 'story' ? src.p : st.from === 'dialogue' ? src.l.map(l => l.s) : null;
-    el.innerHTML = `${ask(st.from === 'talk' ? 'Quick check' : 'Answer the question')}<div class="stim">${x.qt ? `<div class="qline">${say(x.q)}<p class="qzh">${line(x.qt, { mark: -1 })}</p></div>` : `<p class="qq big">${esc(x.q)}</p>`}${back ? `<button class="lit look">${icon('story')}Look back at the ${st.from}</button>` : ''}</div>`;
+    el.innerHTML = `${ask(st.from === 'talk' ? 'Quick check' : 'Answer the question')}<div class="stim">${x.qt ? `<div class="qline">${say(x.q)}<p class="qzh">${line(x.qt, { mark: -1 })}</p></div>` : `<p class="qq big">${esc(x.q)}</p>`}${x.qe ? `<p class="en qe later">${esc(x.qe)}</p>` : ''}${back ? `<button class="lit look">${icon('story')}Look back at the ${st.from}</button>` : ''}</div>`;
     const oe = i => x.oe?.[i] && /[\u4e00-\u9fff]/.test(x.o[i]) ? esc(x.oe[i]) : '';
     const said = o => { const i = x.o.indexOf(o); return x.ot ? `<div class="fl"><div>${line(x.ot[i], { mark: -1 })}<p class="en">${oe(i)}</p></div></div>` : textMine(o, oe(i)); };
-    choices(el, foot, x.o, x.o[x.a], (ok, pick) => { if (x.qe) ($('.qline', el) || $('.qq', el)).insertAdjacentHTML('afterend', `<p class="en qe">${esc(x.qe)}</p>`); judge(ok, foot, said(x.o[x.a]) + (ok && x.why ? `<p class="why">${esc(x.why)}</p>` : ''), { voice: zhOf(x), mine: { lab: 'You chose', html: said(pick) }, why: x.why, rest: x.oe ? others(x.o, pick, x.o[x.a], said).filter((h, i, a) => a.some(y => y.includes('class="en"'))) : [] }); }, o => x.ot ? line(x.ot[x.o.indexOf(o)], { mark: -1 }) : /[\u4e00-\u9fff]/.test(o) ? `<span class="ozh" lang="zh-CN">${esc(o)}</span>` : esc(o), 'long');
+    choices(el, foot, x.o, x.o[x.a], (ok, pick) => { $('.qe', el)?.classList.remove('later'); judge(ok, foot, said(x.o[x.a]) + (ok && x.why ? `<p class="why">${esc(x.why)}</p>` : ''), { voice: zhOf(x), mine: { lab: 'You chose', html: said(pick) }, why: x.why, rest: x.oe ? others(x.o, pick, x.o[x.a], said).filter((h, i, a) => a.some(y => y.includes('class="en"'))) : [] }); }, o => x.ot ? line(x.ot[x.o.indexOf(o)], { mark: -1 }) : /[\u4e00-\u9fff]/.test(o) ? `<span class="ozh" lang="zh-CN">${esc(o)}</span>` : esc(o), 'long');
     if (back) $('.look', el).onclick = () => openSheet(`<div class="tale">${back.map(s => `<div class="para">${line(s, { mark: -1 })}</div>`).join('')}</div>`);
   },
   // Say it from the meaning, then hear the model. The second time round there is only the meaning to go on.
@@ -989,6 +992,8 @@ export function hits(a, b) {
   return got;
 }
 
+// A place that will be filled is as large as the largest thing that can stand in it, from the start: a choice never pushes the words around it.
+const roomFor = (box, faces) => { const was = box.innerHTML; let w = 0, h = 0; faces.forEach(f => { box.innerHTML = f; w = Math.max(w, box.offsetWidth); h = Math.max(h, box.offsetHeight); }); box.innerHTML = was; if (w) { box.style.minWidth = `${w}px`; if (h > box.offsetHeight + 1) box.style.minHeight = `${h}px`; } };
 const trBtn = e => `<button class="tr2" aria-label="Show English" data-e="${esc(e)}">${icon('literal')}</button>`;
 main.addEventListener('click', e => { const b = e.target.closest('.tr2'); if (b) { const p = document.createElement('p'); p.className = 'en'; p.textContent = b.dataset.e; b.replaceWith(p); } });
 // two people talking, as in a messages app: no faces, the side says who; the first line carries its own play button
