@@ -6,7 +6,8 @@
 /* the first scene of a lesson that follows another */
 .is-gate .step{justify-content:center}.yf-gate{display:grid;gap:26px;justify-items:center;text-align:center}.yf-gate h1{font-size:clamp(30px,9vw,38px);line-height:1.12;max-width:11em}
 /* a right answer: the tick, the line and its meaning, beside each other */
-.yf-still .res{position:relative}.yf-still .rh{position:absolute;left:var(--gutter);right:var(--gutter);top:6px;justify-content:space-between;pointer-events:none}.yf-still .rh .say{pointer-events:auto}.yf-still .full{padding:6px 52px 6px 42px;min-height:50px}
+.yf-still .res{position:relative}.yf-still .rh{position:absolute;left:var(--gutter);right:var(--gutter);top:6px;justify-content:space-between;pointer-events:none}.yf-still .rh .say{pointer-events:auto}.yf-still .full{padding:6px 52px 6px 42px;min-height:50px}.yf-still .rh:not(:has(.say))+.full{padding-right:0}
+.fl.lite{align-items:center;gap:12px}.fl.lite .ab{margin-top:0}.fl.lite .en{margin:0}.fl.lite+.fl{margin-top:10px;padding-top:8px}
 .yf-still .full :is(.lits,.natl,.allb){margin-right:-52px}
 /* the end of a part */
 .yf-end{min-height:100dvh;justify-content:center;padding-top:max(28px,env(safe-area-inset-top));padding-bottom:calc(168px + env(safe-area-inset-bottom))}.end.yf-end::before{content:none}

@@ -279,7 +279,8 @@ const remark = (st, how, also, was) => { const n = noteOf({ again: st.again, als
 const MARK = ok => `<i class="tick">${icon(ok ? 'yes' : 'no')}</i>`;
 // body: [{ s, who }] sentences to show in full, or plain HTML
 // fix: the words of s the learner did not get, shown in the colour of a right answer (and heavier, underlined)
-const full = ls => ls.map(({ s, who, fix, fixc }) => `<div class="fl${who || plain(s).length > 12 ? '' : ' big'}">${who ? `<i class="ab">${who}</i>` : ''}<div>${line(s, { mark: -1, fix, fixc })}<p class="en">${esc(s.e)}</p>${ls.length < 2 ? literalBtn(s) : ''}</div>${who ? say(plain(s)) : ''}</div>`).join('');
+// lite: a line that stands on the page above, whole and with its sound: here only what it means
+const full = ls => ls.map(({ s, who, fix, fixc, lite }) => lite ? `<div class="fl lite"><i class="ab">${who}</i><p class="en">${esc(s.e)}</p></div>` : `<div class="fl${who || plain(s).length > 12 ? '' : ' big'}">${who ? `<i class="ab">${who}</i>` : ''}<div>${line(s, { mark: -1, fix, fixc })}<p class="en">${esc(s.e)}</p>${ls.length < 2 ? literalBtn(s) : ''}</div>${who ? say(plain(s)) : ''}</div>`).join('');
 /* What the learner gave, and what it means: every wrong answer is shown beside the right one.
    mine: { lab: 'You chose' | 'You wrote' | 'You built', html }; why: one short line, only where the reason is known. */
 // in Base Camp a word means what Base Camp taught: 好 is hǎo, good
@@ -314,10 +315,11 @@ function judge(ok, foot, body, { retry = true, override = false, title, voice: a
     if (st.k && !run.missed.includes(st.k)) run.missed.push(st.k);
     if (retry && !st.fill && (st.again || 0) < 2) { back = again(st); delete back.dn; const l = run.q.at(-1), end = run.q.length - (l.type === 'mist' && l.m === 'pay' && reached() < run.q.length - 1 ? 1 : 0), at = place(run.q, reached(), back, end); if (at == null) run.q.splice(end, 0, ...mixed([back], run.unit, run.q[end - 1], taughtHere())); else run.q.splice(at, 0, back); }   // (beside neither the same word nor the same activity, and before the line a stop closes with)
   }
+  const own1 = /class="fl"><i class="ab"/.test((Array.isArray(body) ? full(body) : '') + (ctx || ''));   // the lines carry their own sound: one button for each, never a second beside the verdict
   const note = title || (ok ? remark(st, how, mine?.also, was) : 'Not quite');
   chime(ok ? 'yes' : 'no'); if (ok) bar(true);
   foot.className = 'foot result ' + (ok ? 'yes' : 'no') + (note ? '' : ' yf-still'); settled();
-  foot.innerHTML = `<button class="grab" aria-label="Hide the answer" aria-expanded="true"><i></i></button><div class="res" role="status"><div class="rh">${MARK(ok)}${note ? `<strong>${note}</strong>` : '<span class="yf-hid">Right</span>'}${aloud ? say(aloud) : ''}</div>
+  foot.innerHTML = `<button class="grab" aria-label="Hide the answer" aria-expanded="true"><i></i></button><div class="res" role="status"><div class="rh">${MARK(ok)}${note ? `<strong>${note}</strong>` : '<span class="yf-hid">Right</span>'}${aloud && !own1 ? say(aloud) : ''}</div>
     <div class="full">${!ok && mine ? `<p class="lab yours">${icon('no')}${mine.lab}</p><div class="mineb">${mine.html}</div>${why && own ? `<p class="why">${esc(why)}</p>` : ''}` : ''}${ok && mine?.also ? `<p class="lab right1">${icon('yes')}${mine.lab}</p><div class="mineb">${mine.html}</div><p class="lab">${mine.why && /^Yours is/.test(mine.why) ? 'Also common' : 'Preferred answer'}</p>` : ''}${!ok && body && (!title || mine) ? `<p class="lab right1">${icon('yes')}Correct answer</p>` : ''}${Array.isArray(body) ? full(body) : body || ''}${ok && mine?.why ? `<p class="why">${esc(mine.why)}</p>` : ''}${!ok && why && !(own && mine) ? `<p class="why">${esc(why)}</p>` : ''}${ctx || ''}${ok ? everyday(aloud) : ''}${G.by[st.gid] ? `<button class="lit gxp" data-g="${st.gid}">${icon('tip')}Explain ${esc(G.by[st.gid].t)}</button>` : ''}${!ok && rest?.length ? `<button class="lit alla" aria-expanded="false">${icon('down')}All answers</button><div class="allb" hidden>${rest.map(h => `<div class="alli">${h}</div>`).join('')}</div>` : ''}</div></div>
     <div class="rf"><button class="dnmore" aria-label="Scroll down" tabindex="-1">${icon('down')}</button>${!ok && override ? '<button class="btn soft ovr">I was right</button>' : ''}<button class="btn ${ok ? 'good' : 'main'} go">Continue</button></div>`;
   $('.go', foot).onclick = next; $('.go', foot).focus({ preventScroll: true });
@@ -330,18 +332,12 @@ function judge(ok, foot, body, { retry = true, override = false, title, voice: a
   if (o) o.onclick = () => { if (!st.again && !seen) { run.right++; if (st.k != null) { if (was) run.tally[st.k] = was; else delete run.tally[st.k]; mark(run.tally, st.k, true, made, st.type); } } if (back) run.q.splice(run.q.indexOf(back), 1); run.missed = run.missed.filter(k => k !== st.k); next(); };
   // the page stays exactly where it is; the sheet is what moves. The room under the page lets the learner scroll if they want to
   const step = $('.step', foot.parentNode); if (step) { const h = step.offsetHeight, was = parseFloat(getComputedStyle(step).paddingBottom), room = foot.offsetHeight + 24; if (room > was) { step.style.minHeight = h + room - was + 'px'; step.style.paddingBottom = room + 'px'; } }
-  slideSheet(foot); if (step) tuck(step, foot);
+  slideSheet(foot);
   const res = $('.res', foot), more = () => foot.classList.toggle('more', res.scrollHeight - res.scrollTop - res.clientHeight > 14);
   $('.dnmore', foot).onclick = () => res.scrollBy({ top: res.clientHeight * .8, behavior: calm() ? 'auto' : 'smooth' });
   res.addEventListener('scroll', more, { passive: true }); new ResizeObserver(more).observe($('.full', res)); setTimeout(more, 420);
-  if (aloud) voice(foot, aloud, '.rh .say');
-}
-// Nothing behind the sheet is ever sliced by its edge: what it would cut in two steps out of sight, and is back as soon as there is room. (A picture may go under.)
-function tuck(step, foot) {
-  const all = $$('button,p,h1,h2,h3,small,li,svg,.bub,.zh,.pin,.face,.tok,.tag,.gap', step), of = all.filter(e => !all.some(o => o !== e && o.contains(e) && o.offsetHeight < 200));
-  const look = () => { if (!foot.isConnected || step.closest('.out')) return; const top = foot.getBoundingClientRect().top; for (const [e, r] of of.filter(e => !e.closest('.pad')).map(e => [e, e.getBoundingClientRect()])) e.classList.toggle('tucked', r.height > 0 && r.top < top - 1 && r.bottom > top + 1); };
-  new ResizeObserver(look).observe(foot); foot.addEventListener('animationend', look, { once: true });
-  addEventListener('scroll', function on() { if (foot.isConnected) look(); else removeEventListener('scroll', on); }, { passive: true });
+  if (aloud && !own1) voice(foot, aloud, '.rh .say');
+  else if (aloud) aloud.split('\n').reduce((p, l) => p.then(() => foot.isConnected && !foot.closest('.out') ? voice(foot, l, `.full .fl > .say[data-say="${CSS.escape(l)}"]`) : 0), Promise.resolve());
 }
 // Pull the sheet down to look at your own answer, up to read the right one again. Continue stays in reach either way.
 function slideSheet(foot) {
@@ -690,7 +686,7 @@ const STEPS = {
     el.innerHTML = `${ask('Complete the chat using <mark>all the words</mark>')}<div class="talk">${turn(c.a, 'l')}<div class="turn r"><div class="bub ans"><div class="tray"></div></div>${hintBtns(plain(c.b))}</div></div><div class="tiles"></div>`;
     const go = checkBtn(foot); let now = [];
     const b = board(st, $('.ans .tray', el), $('.tiles', el), { grow: $('.ans', el), onChange: ws => { now = ws; go.disabled = ws.length !== st.tiles.length; $('.ans', el).classList.toggle('has', !!ws.length); } });
-    go.onclick = () => { b.lock(); const how = rightOrder(bare(now.join('')), bare(plain(c.b)), same), ok = !!how, d = ok ? null : sentDiff(now, c.b); if (d) b.mark(d.off); $('.ans', el).classList.add(ok ? 'good' : 'bad'); judge(ok, foot, ok ? [{ s: c.a, who: 'A' }, { s: c.b, who: 'B' }] : [{ s: c.b, who: 'B', fix: d.fix }, { s: c.a, who: 'A' }], { override: true, voice: plain(c.b), ...(d ? builtMine(now, c.b, d.off) : how === 'other' ? alsoRight(now.join(''), c.b) : {}) }); };
+    go.onclick = () => { b.lock(); const how = rightOrder(bare(now.join('')), bare(plain(c.b)), same), ok = !!how, d = ok ? null : sentDiff(now, c.b); if (d) b.mark(d.off); $('.ans', el).classList.add(ok ? 'good' : 'bad'); judge(ok, foot, ok ? [{ s: c.a, who: 'A', lite: 1 }, { s: c.b, who: 'B' }] : [{ s: c.a, who: 'A', lite: 1 }, { s: c.b, who: 'B', fix: d.fix }], { override: true, voice: plain(c.b), ...(d ? builtMine(now, c.b, d.off) : how === 'other' ? alsoRight(now.join(''), c.b) : {}) }); };
     voice(el, plain(c.a), '.turn .say');
   },
   reply(st, _, el, foot) {
@@ -701,7 +697,7 @@ const STEPS = {
       // wrong: the reply chosen stays in the bubble with its wrong words marked
       const d = ok ? null : contrast(box, st.opts, 0, i => all[i]);
       $('.slot', el).innerHTML = d ? line(d.a, { mark: -1, off: d.off }) : line(c.b, { mark: -1 }); $('.ans', el).classList.add(ok ? 'good' : 'bad');
-      judge(ok, foot, ok ? [{ s: c.a, who: 'A' }, { s: c.b, who: 'B' }] : [{ s: c.b, who: 'B', fix: d.fix }], { voice: plain(c.b), ...(d ? { mine: { lab: 'You chose', html: sentMine(all[pick], d.off) }, why: all[pick].why, own: 1, ctx: `<p class="lab said">It answers</p>${full([{ s: c.a, who: 'A' }])}` } : {}), rest: others(st.opts, pick, 0, i => sentMine(all[i]) + (all[i].why ? `<p class="why">${esc(all[i].why)}</p>` : '')) });   // wrong: the right reply first, the line it answers under it
+      judge(ok, foot, ok ? [{ s: c.a, who: 'A', lite: 1 }, { s: c.b, who: 'B' }] : [{ s: c.b, who: 'B', fix: d.fix }], { voice: plain(c.b), ...(d ? { mine: { lab: 'You chose', html: sentMine(all[pick], d.off) }, why: all[pick].why, own: 1, ctx: `<p class="lab said">It answers</p>${full([{ s: c.a, who: 'A' }])}` } : {}), rest: others(st.opts, pick, 0, i => sentMine(all[i]) + (all[i].why ? `<p class="why">${esc(all[i].why)}</p>` : '')) });   // wrong: the right reply first, the line it answers under it
     }, i => line(all[i], { mark: -1 }), 'long');
     box.addEventListener('click', e => { const b = e.target.closest('[data-i]'), s = $('.slot', el); if (b && s) { s.innerHTML = line(all[st.opts[b.dataset.i]], { mark: -1 }); $('.ans', el).classList.add('has'); } });
     if (!quiet()) voice(el, text);
