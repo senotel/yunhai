@@ -70,3 +70,5 @@
 /* points that drift are light; points that stand still look like dust, so they go when motion does */
 @media(prefers-reduced-motion:reduce){.wall::before,.wall .fx::after{animation:none!important}:is([data-season=newyear],[data-season=springfestival],[data-season=winter]) .wall .fx::after{opacity:0}}
 [data-calm] .wall::before,[data-calm] .wall .fx::after{animation:none!important}[data-calm]:is([data-season=newyear],[data-season=springfestival],[data-season=winter]) .wall .fx::after{opacity:0}
+/* in a lesson the lesson's own picture covers the wall: what cannot be seen is not drawn */
+:root:has(#bd) .wall :is(svg,.fx){visibility:hidden;transition:visibility 0s .9s}
