@@ -86,7 +86,7 @@ export const dialHTML = (items, now, label = 'Mode') => `<div class="cdial" role
 export function dial(root, { onInput = () => {}, onChange = () => {} } = {}) {
   const strip = $('.cstrip', root), thumb = $('.cthumb', root), btns = $$('button', strip);
   let i = Math.max(0, btns.findIndex(b => b.getAttribute('aria-checked') === 'true')), W = 0, S = 0, cs = [], g = null, timer = 0, cur = 0;
-  const measure = () => { W = root.clientWidth; cs = btns.map(b => [b.offsetLeft, b.offsetWidth]); const z = cs[cs.length - 1]; S = Math.max(W, z[0] + z[1] + 4); };   // not scrollWidth: the lens is a child and would stretch it
+  const measure = () => { root.scrollLeft = 0; W = root.clientWidth; cs = btns.map(b => [b.offsetLeft, b.offsetWidth]); const z = cs[cs.length - 1]; S = Math.max(W, z[0] + z[1] + 4); };   // not scrollWidth: the lens is a child and would stretch it
   const clamp = o => Math.max(0, Math.min(Math.max(0, S - W), o));
   const seen = k => { const [l, w] = cs[k]; return clamp(Math.max(l + w + 26 - W, Math.min(l - 26, cur))); };   // moves only as far as it must to show the whole name
   const at = s => { let best = 0, d = 1e9; cs.forEach(([l, w], k) => { const x = Math.abs(s - l - w / 2) - w / 2; if (x < d) { d = x; best = k; } }); return best; };

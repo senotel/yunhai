@@ -1,6 +1,6 @@
 // The Learn tab: one long road through all sixteen units, one stop per step. Every unit's place and height are there from the start; its
 // chapters are drawn as they come near, so choosing a unit moves you down (or up) to it and nothing above is ever cut away. Each unit opens with its photograph, hung like a print above the road; nothing else stands beside it.
-import { state, repeatCounts, setOption } from './store.js';
+import { state, repeatCounts } from './store.js';
 import { nodesOf } from './exercises.js';
 import { icon } from './icons.js';
 import { hasPlace, misty } from './player.js';
@@ -13,7 +13,8 @@ import { inCamp, ledge, placeAt, drawRoad } from './camp.js';
 import { FACE } from './depth.js';
 import { leftOf, actOf, partsOf, partNow } from './minutes.js';
 import { lineFor } from './flow.js';
-import { TRAILS, trailsOf, natural } from './natural.js';
+import { TRAILS, trailsOf } from './natural.js';
+import { natBtn } from './natural-ui.js';
 import { PICS } from './place.js';
 import { welcome } from './minute.js';
 import { learnLine } from './still.js';
@@ -128,7 +129,7 @@ export function learn() {
   const newcomer = !Object.keys(state.done).length && !!u; first = newcomer && !wideQ.matches ? innerHeight > 640 ? Math.max(112, Math.min(380, innerHeight - 555)) : 92 : 0;
   main.innerHTML = `<div class="learn${newcomer ? ' lnew' : ''}${first ? ' lph' : ''}"${first ? ` style="--ph:${first}px"` : ''}><div class="yh" aria-hidden="true"><i class="ymk"></i><b>Yunhai</b></div><header class="hud"><button class="hm" tabindex="-1" aria-label="Yunhai. Back to the top"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="5.75" stroke-linecap="round" stroke-linejoin="round" d="M22.5 12H41.5M6 26H58M31 26L16.9 46.9Q13.5 52 18.5 52H47.3A8.2 8.2 0 1 0 43.77 36.4A12.5 12.5 0 0 0 41.1 26"/></svg></button><button class="badge glass" aria-label="Unit ${t.n}, ${esc(t.en)}. Open the course"><span class="num"><i>${esc(t.en)}</i><b>Unit ${t.n}</b></span>${icon('right')}</button><span class="sp"></span>
     ${st ? `<a href="#streak" class="chip glass c-fl" aria-label="Streak: ${st} day${st === 1 ? '' : 's'} in a row">${icon('flame')}${st}</a>` : ''}</header>
-    <div class="roads">${R.outline.map((o, i) => `<section class="usec" data-n="${o.n}"><div class="utitle"><small class="num">${camp ? 'Base Camp · ' : ''}Unit ${o.n} of ${o.of || R.outline.length}</small><h1>${esc(o.en)}</h1><p lang="zh-CN">${esc(o.zh)}</p>${!newcomer && o.units.some(x => TRAILS[x.id]) ? `<button class="natsw" role="switch" aria-checked="${natural()}">${icon('dialogue')}<span>Natural Speech</span><i class="switch"></i></button>` : ''}</div>${o === mine ? `<div class="planp">${planCard(false)}</div>` : ''}<div class="path" style="width:${G.W}px;height:${tall(o)}px${fx && (o === t || o === mine) ? ';--rdd:1.5s' : ''}">${o === t || o === mine ? road(o, now, from, fx) : ''}</div>${finish(o, R.outline[i + 1])}</section>`).join('')}${camp ? ledge() : ''}</div>${aside(t, now, u)}
+    <div class="roads">${R.outline.map((o, i) => `<section class="usec" data-n="${o.n}"><div class="utitle"><small class="num">${camp ? 'Base Camp · ' : ''}Unit ${o.n} of ${o.of || R.outline.length}</small><h1>${esc(o.en)}</h1><p lang="zh-CN">${esc(o.zh)}</p>${!newcomer && o.units.some(x => TRAILS[x.id]) ? natBtn() : ''}</div>${o === mine ? `<div class="planp">${planCard(false)}</div>` : ''}<div class="path" style="width:${G.W}px;height:${tall(o)}px${fx && (o === t || o === mine) ? ';--rdd:1.5s' : ''}">${o === t || o === mine ? road(o, now, from, fx) : ''}</div>${finish(o, R.outline[i + 1])}</section>`).join('')}${camp ? ledge() : ''}</div>${aside(t, now, u)}
     ${u ? `<div class="nxl" data-id="${now}"><div class="nxl-l"></div></div>${goBtn(u, nodeOf(now), 'tohere')}${newcomer ? '<a class="lknow" href="#navigator">I know some Chinese</a>' : dueBtn()}` : ''}</div>`; learnLine(now); welcome().then(askOut);
   if (u) nextLine(u, nodeOf(now));
   const roads = $('.roads'), sec = n => $(`.usec[data-n="${n}"]`, roads), topOf = el => el.getBoundingClientRect().top + scrollY;
@@ -170,7 +171,7 @@ export function learn() {
   const path = roads;
   // a stop goes down the moment it is touched, not when the browser decides it was a tap
   path.onpointerdown = e => { const b = e.target.closest('.stop'); if (!b || e.button) return; b.classList.add('dn'); const up = () => { b.classList.remove('dn'); ['pointerup', 'pointercancel'].forEach(x => removeEventListener(x, up)); }; ['pointerup', 'pointercancel'].forEach(x => addEventListener(x, up)); };
-  path.onclick = e => { const sw = e.target.closest('.natsw'); if (sw) return turnOn(sw); const fo = e.target.closest('.pfold'); if (fo) return fold(fo); const b = e.target.closest('[data-id]'); if (b?.matches('.here') && !state.done[b.dataset.id]) location.hash = b.dataset.id; else if (b) bubble(b); else if (!e.target.closest('.bub1')) shut(); };
+  path.onclick = e => { const fo = e.target.closest('.pfold'); if (fo) return fold(fo); const b = e.target.closest('[data-id]'); if (b?.matches('.here') && !state.done[b.dataset.id]) location.hash = b.dataset.id; else if (b) bubble(b); else if (!e.target.closest('.bub1')) shut(); };
   path.onkeydown = e => { const b = e.key === 'Escape' && $('.bub1:not(.bye)'); if (b) { shut(); $(`.stop[data-id="${b.dataset.for}"]`)?.focus(); } };
   const here = $('.stop.here,.stop.soon'), mid = () => here.getBoundingClientRect().top + scrollY - (innerWidth < 1200 ? (innerHeight - 270) * .5 : innerHeight * .5);
   // Open at the very top while the next stop is on the first screen, so the unit's title is read first. Further down, centre the stop,
@@ -206,11 +207,9 @@ export function learn() {
   // the section's photographs arrive on their own and develop over the small ones already hanging
   loadTheme(t.n).then(th => { TH[t.n] = th; }).catch(() => {});
 }
-// Natural Speech on or off: the side stops of the road come and go, nothing else moves
-function turnOn(b) {
-  const on = !natural(), y = scrollY; setOption('nat', on); b.setAttribute('aria-checked', on);
-  setTimeout(() => { if (!b.isConnected) return; learn(); scrollTo(0, y); if (on && !reduce()) $$('.trail').forEach((x, i) => x.animate([{ scale: 0 }, { scale: 1.12, offset: .7 }, { scale: 1 }], { duration: 420, delay: 60 * i, easing: 'ease-out', fill: 'backwards' })); $('.natsw')?.focus({ preventScroll: true }); }, reduce() ? 0 : 260);
-}
+// Natural Speech on or off (js/natural-ui.js): the side stops of the road come and go, nothing else moves
+document.addEventListener('yunhai-nat', e => setTimeout(() => {
+  if (!$('.learn')) return; const y = scrollY; learn(); scrollTo(0, y); if (e.detail && !reduce()) $$('.trail').forEach((x, i) => x.animate([{ scale: 0 }, { scale: 1.12, offset: .7 }, { scale: 1 }], { duration: 420, delay: 60 * i, easing: 'ease-out', fill: 'backwards' })); }, reduce() ? 0 : 260));
 // a finished part opens, or closes again, where it stands
 function fold(b) { const id = b.dataset.fold, at = b.getBoundingClientRect().top; unfolded.has(id) ? unfolded.delete(id) : unfolded.add(id); learn(); const n = $(`.pfold[data-fold="${id}"]`); if (n) { scrollBy(0, n.getBoundingClientRect().top - at); n.focus({ preventScroll: true }); } }
 const shut = () => { const b = $('.bub1:not(.bye)'); if (b) { b.classList.add('bye'); setTimeout(() => b.remove(), 160); } $$('.stop.sel').forEach(x => x.classList.remove('sel')); };

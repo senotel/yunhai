@@ -371,19 +371,30 @@ function judge(ok, foot, body, { retry = true, override = false, title, voice: a
   $('.go', foot).onclick = next; $('.go', foot).focus({ preventScroll: true });
   if ($$('.fl', foot).some(x => x.matches('.full>.fl:not(.lite)'))) $$('.full>.fl', foot).forEach(x => x.classList.toggle('big', bare(zhIn($('.zh', x) || x)).length < 9));
   // the learner's own words stand marked on the page: they are repeated only where the sheet covers them
-  const own1 = $('.tray.bad,.ans.bad,.typed.shown', pane), own2 = own1 && ($$('.tile', own1).at(-1) || own1); if (own2 && own2.getBoundingClientRect().bottom < innerHeight - foot.offsetHeight) $('.aw-you', foot)?.remove(); else own1?.classList.add('aw-under');
+  const own1 = $('.tray.bad,.ans.bad,.typed.shown', pane), own2 = own1 && ($$('.tile', own1).at(-1) || own1); if (own2 && own2.getBoundingClientRect().bottom < innerHeight - foot.offsetHeight) $('.aw-you', foot)?.remove();
   // more rises out of the sheet: its head goes up, the new rows come in under the old ones
   const mb = $('.aw-more', foot); if (mb) mb.onclick = () => { const det = $('.aw-det', foot), on = det.hidden; det.hidden = !on; mb.setAttribute('aria-expanded', on); $('span', mb).textContent = on ? 'Less' : 'More'; $('.res', foot).scrollTop = 0; if (on) even(det); };
   const o = $('.ovr', foot);
   if (o) o.onclick = () => { if (!st.again && !seen) { run.right++; if (st.k != null) { if (was) run.tally[st.k] = was; else delete run.tally[st.k]; mark(run.tally, st.k, true, made, st.type); } } if (back) run.q.splice(run.q.indexOf(back), 1); run.missed = run.missed.filter(k => k !== st.k); next(); };
   // the page stays exactly where it is; the sheet is what moves. The room under the page lets the learner scroll if they want to
   const step = $('.step', foot.parentNode); if (step) { const h = step.offsetHeight, was = parseFloat(getComputedStyle(step).paddingBottom), room = foot.offsetHeight + 24; if (room > was) { step.style.minHeight = h + room - was + 'px'; step.style.paddingBottom = room + 'px'; } }
-  even($('.full', foot)); slideSheet(foot);
+  even($('.full', foot)); slideSheet(foot); uncut(pane, foot);
   const res = $('.res', foot), more = () => { foot.classList.toggle('rolled', res.scrollTop > 2); foot.classList.toggle('more', !foot.matches('.fits') && res.scrollHeight - res.scrollTop - res.clientHeight > 14); };
   $('.dnmore', foot).onclick = () => res.scrollBy({ top: res.clientHeight * .8, behavior: calm() ? 'auto' : 'smooth' });
   res.addEventListener('scroll', more, { passive: true }); new ResizeObserver(more).observe($('.full', res)); res.addEventListener('transitionend', more); setTimeout(more, 420);
   if (big) voice(pane, aloud, '.step .snd'); else if (heard) voice(foot, aloud, '.rh .say');
   else if (aloud) aloud.split('\n').reduce((p, l) => p.then(() => foot.isConnected && !foot.closest('.out') ? voice(foot, l, `.full .fl > .say[data-say="${CSS.escape(l)}"]`) : 0), Promise.resolve());
+}
+// Nothing on the page is cut through by the sheet: what its edge would cross is not shown at all, and comes back when there is room for it
+// again. Answers go as one set: only the right one may stay by itself, and only whole.
+const WHOLE = '.opts button,.tile,.tray,.ans,.typed,.bub,.say,.btn,.keys button,.lt li,.card', PICTURE = 'img,canvas,svg,video,.photo,.photo *';
+function uncut(pane, foot) {
+  const step = $('.step', pane); if (!step) return; let rects = null, raf = 0;
+  const read = () => { const y = pane.scrollTop + scrollY, all = $$('*', step).filter(e => !e.matches(PICTURE) && (e.matches(WHOLE) || !e.childElementCount && e.textContent.trim()) && !e.parentElement.closest(WHOLE)); rects = all.map(e => { const r = e.getBoundingClientRect(); return [e, r.top + y, r.bottom + y]; }).filter(r => r[2] > r[1]); };
+  const paint = () => { raf = 0; if (!pane.isConnected) return; if (!rects) read(); const line = innerHeight - foot.offsetHeight + pane.scrollTop + scrollY - 10, hit = rects.map(r => r[2] > line), opts = rects.some((r, i) => hit[i] && r[0].closest('.opts'));
+    rects.forEach(([e], i) => e.classList.toggle('aw-under', hit[i] || opts && !!e.closest('.opts') && !e.matches('.good'))); };
+  const soon = () => { raf ||= requestAnimationFrame(paint); }; paint(); new ResizeObserver(soon).observe(foot); new ResizeObserver(() => { rects = null; soon(); }).observe(step);
+  pane.addEventListener('scroll', soon, { passive: true }); addEventListener('scroll', function f() { pane.isConnected ? soon() : removeEventListener('scroll', f); }, { passive: true });
 }
 // Pull the sheet down to look at your own answer, up to read the right one again. Continue stays in reach either way.
 function slideSheet(foot) {

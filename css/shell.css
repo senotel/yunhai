@@ -7,7 +7,7 @@
 .ptop::before{content:"";position:absolute;inset:0 -50vw -16px;z-index:-1;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);background:linear-gradient(light-dark(#f1f1f2eb,#121213eb) 60%,#0000);-webkit-mask:linear-gradient(#000 68%,#0000);mask:linear-gradient(#000 68%,#0000)}
 .track{position:relative;flex:1;height:6px;margin:0 8px 0 6px;border-radius:6px;background:var(--fill2);transition:margin var(--d-base) var(--ease)}
 /* back through what was done: a bare arrow. The one forward comes in at the end of the bar once the learner has gone back. Small to look at, a full 44 high to touch */
-.hop{position:relative;flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:15px;color:var(--ink2);transition:transform var(--d-base) var(--spring-soft),opacity var(--d-fast)}.hop::after{content:"";position:absolute;inset:-9px -5px}.hop.dn{transform:scale(.84);opacity:.6}.hop:disabled{opacity:0;visibility:hidden}
+.hop{position:relative;flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:calc(15px*var(--ts));color:var(--ink2);transition:transform var(--d-base) var(--spring-soft),opacity var(--d-fast)}.hop::after{content:"";position:absolute;inset:-9px -5px}.hop.dn{transform:scale(.84);opacity:.6}.hop:disabled{opacity:0;visibility:hidden}
 .hop.hf{margin-left:-28px;margin-right:0}.track:has(+.hf:enabled){margin-right:36px}.foot:has(>.skip2)>.round{position:absolute;left:var(--gutter)}.foot .btn.skip2{flex:none;margin-inline:auto;padding-inline:26px;min-height:48px;height:48px;background:none;box-shadow:none;color:var(--ink2);-webkit-backdrop-filter:none;backdrop-filter:none}.foot .btn.skip2.dn{background:var(--fill2)}
 /* The bar is as long as its track and is slid into it by transform (--v, 0 to 1, set in js/player.js), so progress costs no layout.
    Its tip, which throws the ring, is a second box slid the same way, outside the clip. */
@@ -38,7 +38,7 @@
 /* ---------- The bottom bar: Check is always in the same place ---------- */
 .foot{position:fixed;left:50%;translate:-50% 0;bottom:0;z-index:9;width:min(600px,100vw);padding:16px var(--gutter) max(20px,env(safe-area-inset-bottom));display:flex;gap:10px;align-items:center}
 .foot:not(.result)::before{content:"";position:absolute;inset:-22px 0 0;z-index:-1;background:linear-gradient(#0000,light-dark(#e6e6e8,#0b0b0c) 52%);-webkit-mask:linear-gradient(90deg,#0000,#000 20px,#000 calc(100% - 20px),#0000);mask:linear-gradient(90deg,#0000,#000 20px,#000 calc(100% - 20px),#0000)}
-.foot.wait{visibility:hidden}.foot>.btn{flex:1}.foot>.btn.soft:not(:only-child){flex:none;padding:0 20px}.foot .round{width:52px;height:52px;font-size:22px}
+.foot.wait{visibility:hidden}.foot>.btn{flex:1}.foot>.btn.soft:not(:only-child){flex:none;padding:0 20px}.foot .round{width:52px;height:52px;font-size:calc(22px*var(--ts))}
 .foot .go:enabled{animation:s-arm .24s var(--spring-soft)}@keyframes s-arm{from{transform:scale(.95);opacity:.45}}
 /* a question answered by the tap itself has no bar: its answers stand at the bottom edge, in the same place every time */
 .pane.tapped .step{padding-bottom:calc(24px + env(safe-area-inset-bottom))}.tapped .foot:not(.result){visibility:hidden;height:calc(16px + env(safe-area-inset-bottom));padding:0;overflow:hidden}
@@ -51,24 +51,23 @@
 .res{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:2px var(--gutter)}
 .grab{flex:none;display:grid;place-items:center;width:100%;height:24px;touch-action:none;cursor:grab}.grab i{width:38px;height:5px;border-radius:3px;background:color-mix(in srgb,var(--ink) 24%,#0000);transition:scale var(--d-base) var(--spring-soft)}.drag .grab i,.grab.dn i{scale:1.3 1}.grab:disabled{opacity:0}
 .foot.result .res{flex:none;padding:6px var(--gutter) 2px;margin:-6px 0 0;max-height:min(calc(68dvh - 116px),484px);transition:height .42s cubic-bezier(.2,1.1,.36,1)}.foot.drag .res{transition:none}.foot.result .rh,.foot.fits .res,.foot.low .res{touch-action:none}.foot.fits .res,.foot.low .res,.foot.drag .res{overflow:hidden}.foot.drag{user-select:none;-webkit-user-select:none}
-/* the page runs on under the sheet, and what goes under it melts away: nothing is switched off and on */.foot.result::before{content:"";position:absolute;inset:-30px 0 100%;pointer-events:none;background:linear-gradient(#0000,light-dark(#1d1d2212,#00000085))}
-/* an answer the sheet would cut through is not shown in halves: the sheet repeats it whole */.aw-under{transition:opacity .2s}.pane:not(:has(.foot.low)) .aw-under{opacity:0}.foot.result .full{transition:opacity .25s}.foot.low .full{opacity:0;visibility:hidden;transition:opacity .2s,visibility 0s .2s}
+/* what the sheet's edge would cut through is not shown in halves (js/player.js uncut) */.aw-under{transition:opacity .2s}.aw-under{opacity:0!important}.foot.result .full{transition:opacity .25s}.foot.low .full{opacity:0;visibility:hidden;transition:opacity .2s,visibility 0s .2s}
 .rh{display:flex;align-items:center;gap:10px;min-height:44px;color:var(--tone)}
-.rh strong{flex:1;font-size:22px;font-weight:500;letter-spacing:-.025em;line-height:1.15;text-wrap:balance;animation:s-lift .24s var(--ease) .02s backwards}
-.tick{flex:none;font-size:25px;margin-left:-2px;animation:pop var(--d-slow) var(--spring) .08s backwards}
+.rh strong{flex:1;font-size:calc(22px*var(--ts));font-weight:500;letter-spacing:-.025em;line-height:1.15;text-wrap:balance;animation:s-lift .24s var(--ease) .02s backwards}
+.tick{flex:none;font-size:calc(25px*var(--ts));margin-left:-2px;animation:pop var(--d-slow) var(--spring) .08s backwards}
 .rh .say{color:var(--tone);background:color-mix(in srgb,var(--tone) 13%,#0000)}
 .full{padding:8px 0 6px;animation:s-lift .24s var(--ease) .04s backwards}.full:empty{display:none}
-.lab{font-size:15px;font-weight:500;color:var(--muted);margin-bottom:10px}
+.lab{font-size:calc(15px*var(--ts));font-weight:500;color:var(--muted);margin-bottom:10px}
 .fl{display:flex;gap:12px;align-items:flex-start}.fl>div{flex:1}.fl .zh{font-size:calc(22px*var(--z))}.fl.big .zh{font-size:calc(28px*var(--z))}
 .fl .en{color:var(--ink2);margin-top:10px;line-height:1.4}.fl .lit{margin:8px 0 0}.fl .say{background:none;margin:-2px 0 0}.full>.fl:first-child:has(.say){margin-top:12px}
 .fl+.fl,.gw+.fl{margin-top:14px;padding-top:14px;box-shadow:inset 0 .5px 0 var(--line)}
 /* The answer itself comes first (js/player.js sheetOf). Right: the tick and what the page does not say yet, in one row.
    Wrong: the right answer, what was given, why. The rest waits under "More" */
 .aw,.aw .res{max-height:none!important}.aw .res{margin-bottom:0!important}.aw:not(.fits):not(.low) .res{margin-bottom:36px!important}.aw .grab:disabled{height:12px}
-.aw:not(.rolled) .res{-webkit-mask-image:none!important;mask-image:none!important}.aw.no .full>.ans1{font-size:20px}
-.aw .rh{margin:0;min-height:44px}.aw .rh .say{color:var(--ink2);background:var(--fill)}.aw.yes .rh strong{font-size:18px}.aw.no .rh{color:var(--good);gap:7px}.aw.no .rh strong{font-size:15px;letter-spacing:0}.aw.no .tick{font-size:18px;margin:0}
+.aw:not(.rolled) .res{-webkit-mask-image:none!important;mask-image:none!important}.aw.no .full>.ans1{font-size:calc(20px*var(--ts))}
+.aw .rh{margin:0;min-height:44px}.aw .rh .say{color:var(--ink2);background:var(--fill)}.aw.yes .rh strong{font-size:calc(18px*var(--ts))}.aw.no .rh{color:var(--good);gap:7px}.aw.no .rh strong{font-size:calc(15px*var(--ts));letter-spacing:0}.aw.no .tick{font-size:calc(18px*var(--ts));margin:0}
 .aw .full{padding:2px 0 4px}.aw.no .full{margin-top:-6px}.aw.yf-still .full{padding:0 0 0 40px;min-height:44px;display:grid;align-content:center}.aw.yf-still .rh{height:44px}.aw.yf-still .full>:is(:first-child,.en):not(:has(>.say)){padding-right:52px}
-.aw .gw{align-items:flex-end;gap:0 14px}.aw .gw p{padding:0 0 .5em;font-size:var(--t-md)}.aw .gw .tok:is(.aim,.mark) b{background:none;box-shadow:none;font-weight:500}.aw.no .tok:is(.aim,.mark):not(.fix) b{background:none;box-shadow:none;font-weight:inherit}.aw .full>.gw .zh .fix{color:inherit!important;font-weight:500!important;text-decoration:none!important}.aw .gw+.fl{margin:0;padding:0;box-shadow:none}
+/* a word: itself and how it is read on one line, its meaning under it */.aw .full>.gw{flex-direction:column;flex-wrap:nowrap;align-items:flex-start;gap:0}.aw .full>.gw .tok{flex-direction:row-reverse;align-items:baseline;gap:10px;padding:0}.aw .full>.gw .tok small{margin:0;font-size:var(--t-md)}.aw .full>.gw .zh{min-height:44px;display:flex;align-items:center;font-size:calc(28px*var(--z))}.aw .full>.gw p{flex:none;padding:0;font-size:var(--t-md);color:var(--ink)}.aw .gw .tok:is(.aim,.mark) b{background:none;box-shadow:none;font-weight:500}.aw.no .tok:is(.aim,.mark):not(.fix) b{background:none;box-shadow:none;font-weight:inherit}.aw .full>.gw .zh .fix{color:inherit!important;font-weight:500!important;text-decoration:none!important}.aw .gw+.fl{margin:0;padding:0;box-shadow:none}
 .aw .full>.fl .zh{font-size:calc(24px*var(--z))}.aw .full>.fl.big .zh{font-size:calc(30px*var(--z))}.aw .fl .en{margin-top:6px}.aw .fl.lite{min-height:36px}.aw .fl.lite .en{margin:0;color:var(--ink)}.aw .full>.en{color:var(--ink2);margin-top:4px}
 .aw-you{display:flex;gap:8px;margin-top:12px;font-size:var(--t-base);line-height:1.4;color:var(--muted)}.aw-you>.ic{flex:none;width:17px;height:17px;margin-top:.12em;color:var(--bad)}.aw-you span{color:var(--ink2)}.aw-you .aw-zh .off{color:var(--bad)}.aw-you :is(p,.gw){display:inline-flex;font-size:inherit;margin:0;padding:0}.aw-you .off b,.aw-you i.off{color:var(--bad);font-style:normal}
 .aw-zh{margin-right:.35em;font-family:var(--zh);font-size:1.12em}.aw-zh span{display:inline;color:inherit}.full>.aw-why{margin-top:10px;font-size:var(--t-base);line-height:1.42;color:var(--ink);word-break:keep-all;overflow-wrap:anywhere}
@@ -78,30 +77,30 @@
 /* a report (js/report.js): one tap on a reason is the report, and the same row says so */
 .rx{margin-top:4px}.rx b{font-weight:500}.rx .ic{opacity:0;scale:.6;transition:opacity var(--d-fast),scale var(--d-base) var(--spring-soft)}.rx [aria-pressed=true] .ic{opacity:1;scale:1;color:var(--good)}
 .rxs{display:grid;min-height:118px;margin-top:14px;align-content:start;gap:10px;visibility:hidden}.rxs.on{visibility:visible;animation:s-lift var(--d-base) var(--ease)}.rxs p{display:flex;align-items:center;justify-content:center;gap:7px;font-size:var(--t-base);color:var(--good)}.rxs p .ic{width:18px;height:18px}.rxs textarea{min-height:76px}
-.ab{font-style:normal;font-weight:500;font-size:13px;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--fill);color:var(--ink2);flex:none;margin-top:calc(14px*var(--z))}.show-zh .ab{margin-top:1px}
+.ab{font-style:normal;font-weight:500;font-size:calc(13px*var(--ts));width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--fill);color:var(--ink2);flex:none;margin-top:calc(14px*var(--z))}.show-zh .ab{margin-top:1px}
 /* a word with its meaning */
 .gw{display:flex;flex-wrap:wrap;align-items:flex-end;gap:4px 16px}.gw .zh{font-size:calc(32px*var(--z))}.gw p{flex:1 1 9em;font-size:var(--t-md);line-height:1.35;padding-bottom:.3em}.gw+.fl .zh{font-size:calc(20px*var(--z))}
 .full>p:not(.lab){font-size:var(--t-md);line-height:1.5}.full>p b{font-weight:500}p.ans1{font-size:var(--t-lg);line-height:1.35;font-weight:500;letter-spacing:-.015em}p.eq{font:400 calc(30px*var(--z))/1.3 var(--zh)}
 .rf{display:flex;align-items:center;gap:4px;padding:12px var(--gutter) max(20px,env(safe-area-inset-bottom));animation:s-lift .24s var(--ease) .06s backwards}
-.rf .go{flex:1;animation:none}.rf .ovr{flex:none;min-height:44px;padding:0 16px;margin-right:4px;font-size:15px;color:var(--ink2)}
+.rf .go{flex:1;animation:none}.rf .ovr{flex:none;min-height:44px;padding:0 16px;margin-right:4px;font-size:calc(15px*var(--ts));color:var(--ink2)}
 @media(min-width:700px){.foot.result{bottom:20px;border-radius:var(--r-xl)}.foot.result::after{content:none}.rf{padding-bottom:20px}@keyframes s-rise{from{transform:translateY(calc(100% + 30px))}}@keyframes s-sink{to{transform:translateY(calc(100% + 30px))}}}
 
 /* ---------- Shared type of a step ---------- */
 .ask{font-size:var(--t-lg);line-height:1.3;letter-spacing:-.015em;font-weight:500;color:var(--ink);text-align:left}.ask mark{background:var(--mk);color:inherit;border-radius:.22em;box-shadow:0 0 0 .08em var(--mk)}
-.kick{font-size:15px;font-weight:500;color:var(--muted)}.intro{display:grid;gap:6px}.pane .intro .sub{margin:0;font-size:var(--t-md)}
+.kick{font-size:calc(15px*var(--ts));font-weight:500;color:var(--muted)}.intro{display:grid;gap:6px}.pane .intro .sub{margin:0;font-size:var(--t-md)}
 .qq.big:lang(zh-CN){word-break:keep-all;overflow-wrap:normal}
-.lead{font-size:18px;line-height:1.55;color:var(--ink2);text-wrap:pretty}.body{font-size:var(--t-md);line-height:1.6;color:var(--ink2);max-width:34em}.small{font-size:var(--t-sm);color:var(--muted)}
-.say.bigsay{width:52px;height:52px;font-size:22px;background:var(--fill2)}.ears .slow,.meet .slow{width:52px;height:52px;font-size:14px}
+.lead{font-size:calc(18px*var(--ts));line-height:1.55;color:var(--ink2);text-wrap:pretty}.body{font-size:var(--t-md);line-height:1.6;color:var(--ink2);max-width:34em}.small{font-size:var(--t-sm);color:var(--muted)}
+.say.bigsay{width:52px;height:52px;font-size:calc(22px*var(--ts));background:var(--fill2)}.ears .slow,.meet .slow{width:52px;height:52px;font-size:calc(14px*var(--ts))}
 
 
 /* ---------- Meeting a word: the character is the hero ---------- */
 .meet{display:grid;justify-items:start;padding-top:6px}
-.meet .pin{font-size:20px;font-weight:400;letter-spacing:.01em;color:var(--muted)}
+.meet .pin{font-size:calc(20px*var(--ts));font-weight:400;letter-spacing:.01em;color:var(--muted)}
 .meet h2{font:400 min(calc(80px*var(--z)),calc((100vw - 2*var(--gutter) - 8px)/var(--c,2)))/1.14 var(--zh);letter-spacing:.02em;margin:0 0 14px -.03em}
 .meet h2 button{font:inherit;letter-spacing:inherit;border-radius:var(--r-sm);transform-origin:0 85%;animation:s-meet .75s var(--spring-soft) .2s backwards;transition:opacity var(--d-fast)}.meet h2 button.dn,.meet h2 .on{opacity:.6}
 @keyframes s-meet{from{transform:scale(.82);opacity:0}}
-.meet .says{gap:10px}.meet .star{width:52px;height:52px;font-size:22px}
-.meet .gl{margin-top:22px;font-size:var(--t-xl);line-height:1.25;font-weight:500;letter-spacing:-.022em;text-wrap:balance}.meet .pos{margin-top:4px;font-size:15px}.meet .pos:empty{display:none}
+.meet .says{gap:10px}.meet .star{width:52px;height:52px;font-size:calc(22px*var(--ts))}
+.meet .gl{margin-top:22px;font-size:var(--t-xl);line-height:1.25;font-weight:500;letter-spacing:-.022em;text-wrap:balance}.meet .pos{margin-top:4px;font-size:calc(15px*var(--ts))}.meet .pos:empty{display:none}
 .eg{display:grid;gap:14px;padding-top:18px;border-top:.5px solid var(--line)}.eg .hero-pic{max-width:440px}
 .egl{display:grid;grid-template-columns:1fr auto;column-gap:12px;align-items:start}.egl>div{display:contents}.egl .zh{grid-column:1}.egl>.say{grid-column:2;grid-row:1;margin-right:-4px}.egl .en,.egl .lit{grid-column:1/-1;justify-self:start}.egl .en{margin-top:8px;color:var(--ink2);line-height:1.45;text-wrap:pretty}.egl .lit{margin:8px 0 0}
 
@@ -110,14 +109,14 @@
 .is-talk .step,.is-grammar .step,.is-lead .step{gap:20px}.is-talk .kick,.is-grammar .kick{margin-bottom:-12px}
 /* examples: one quiet group, a hairline between, the verdict as an icon that also differs in shape */
 .xs.card{padding:2px 18px}.xs li{display:flex;gap:12px;align-items:flex-start;padding:18px 0}.xs li+li{box-shadow:inset 0 .5px 0 var(--line)}
-.xs li>div{flex:1}.xs .en{margin-top:7px;font-size:15px;line-height:1.4}.xs .say{margin:calc(6px*var(--z)) -6px 0 0}
+.xs li>div{flex:1}.xs .en{margin-top:7px;font-size:calc(15px*var(--ts));line-height:1.4}.xs .say{margin:calc(6px*var(--z)) -6px 0 0}
 .vd{flex:none;margin-top:calc(15px*var(--z))}.vd .ic{width:24px;height:24px}.vd.y{color:var(--good)}.vd.n{color:var(--bad)}.show-zh .vd,.show-zh .xs .say{margin-top:1px}
 /* dialogue: who speaks sits outside the bubble, with the controls; the bubble holds only the line */
 .conv{display:grid;gap:22px;padding-top:6px}
 .ln{display:grid;justify-items:start;gap:4px;max-width:min(92%,460px);transform-origin:20px 20px;animation:s-sayin var(--d-slow) var(--spring-soft) backwards}.ln.me{justify-self:end;justify-items:end;transform-origin:calc(100% - 20px) 20px}
 @keyframes s-sayin{from{transform:scale(.9) translateY(12px);opacity:0}}
-.spk{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:500;color:var(--muted)}.me .spk{flex-direction:row-reverse}.spk>span{padding:0 4px 0 2px}
-.spk .say:not(.snd):not(.ear){background:none;box-shadow:none}.spk .say,.spk .tr{width:44px;height:44px;margin:0 -4px;border-radius:50%;display:grid;place-items:center;background:none;color:var(--ink2);font-size:18px;transition:background var(--d-fast),color var(--d-fast),transform var(--d-base) var(--spring-soft)}
+.spk{display:flex;align-items:center;gap:8px;font-size:calc(15px*var(--ts));font-weight:500;color:var(--muted)}.me .spk{flex-direction:row-reverse}.spk>span{padding:0 4px 0 2px}
+.spk .say:not(.snd):not(.ear){background:none;box-shadow:none}.spk .say,.spk .tr{width:44px;height:44px;margin:0 -4px;border-radius:50%;display:grid;place-items:center;background:none;color:var(--ink2);font-size:calc(18px*var(--ts));transition:background var(--d-fast),color var(--d-fast),transform var(--d-base) var(--spring-soft)}
 .spk .tr.dn{transform:scale(.9)}.spk .tr[aria-pressed=true]{color:var(--ink);background:var(--fill)}
 .bb{padding:14px 16px 15px;border-radius:6px var(--r-md) var(--r-md);background:var(--card);box-shadow:var(--sh-1)}.me .bb{border-radius:var(--r-md) 6px var(--r-md) var(--r-md);background:var(--solid)}
 .bb{display:grid;align-items:center}.bb>*{grid-area:1/1}.bb .en{margin:0;color:inherit;line-height:1.4;visibility:hidden}.ln.open .bb .en{visibility:visible}.ln.open .bb .zh{visibility:hidden}
@@ -142,7 +141,7 @@
 .score{display:flex;align-self:stretch;margin-top:30px}.score>div{flex:1;padding:2px 6px}.score>div+div{box-shadow:inset .5px 0 0 var(--line)}
 .score b{display:block;font-size:var(--t-2xl);line-height:1.15;font-weight:500;letter-spacing:-.04em}.score>div>span{font-size:var(--t-xs);color:var(--muted)}
 .stopl{margin-top:10px;font-size:var(--t-sm);color:var(--muted)}
-.end h3{align-self:stretch;text-align:left;margin-top:32px}.end .recap{align-self:stretch;text-align:left;padding:4px 8px 4px 18px}.end .recap li{padding:11px 0;min-height:60px}.end .recap .wz{font-size:22px}.end .recap li:first-child{border:0}
+.end h3{align-self:stretch;text-align:left;margin-top:32px}.end .recap{align-self:stretch;text-align:left;padding:4px 8px 4px 18px}.end .recap li{padding:11px 0;min-height:60px}.end .recap .wz{font-size:calc(22px*var(--ts))}.end .recap li:first-child{border:0}
 .endf .soft .ic{width:12px;height:12px;opacity:.6;margin-left:-2px}
 
 /* ---------- The brand ----------
@@ -158,7 +157,7 @@
 /* the opening moment: the mark writes itself, stroke by stroke, over a sea of cloud */
 #hello{position:fixed;inset:0;z-index:99;display:grid;place-content:center;justify-items:center;gap:10px;overflow:hidden;background:var(--paper);color:var(--ink);pointer-events:none;animation:hello-out .22s ease .3s forwards}body:has(main>.wait) #hello{animation:hello-hold .22s ease 5s forwards}
 #hello svg{position:relative;z-index:1;margin-top:-8vh}#hello path{stroke-dasharray:1;stroke-dashoffset:1;animation:hello-draw .4s cubic-bezier(.3,0,.2,1) .03s forwards}
-#hello b{position:relative;z-index:1;font-size:26px;font-weight:500;letter-spacing:-.04em;animation:hello-in .3s ease .12s backwards}
+#hello b{position:relative;z-index:1;font-size:calc(26px*var(--ts));font-weight:500;letter-spacing:-.04em;animation:hello-in .3s ease .12s backwards}
 #hello i{position:absolute;inset:auto -12% -6%;height:42%;filter:blur(16px);animation:hello-sea .7s ease-out both;
   background:radial-gradient(60px 46px at 8% 46%,var(--sea) 98%,#0000),radial-gradient(84px 60px at 24% 52%,var(--sea) 98%,#0000),radial-gradient(70px 50px at 41% 44%,var(--sea) 98%,#0000),radial-gradient(96px 66px at 59% 54%,var(--sea) 98%,#0000),radial-gradient(74px 52px at 77% 45%,var(--sea) 98%,#0000),radial-gradient(88px 60px at 93% 52%,var(--sea) 98%,#0000),linear-gradient(#0000 52%,var(--sea) 53%)}
 @keyframes hello-draw{to{stroke-dashoffset:0}}@keyframes hello-in{from{opacity:0;transform:translateY(4px)}}@keyframes hello-hold{to{opacity:0;visibility:hidden}}@keyframes hello-out{to{opacity:0;visibility:hidden}}@keyframes hello-sea{from{transform:translate(3%,14%);opacity:0}}
@@ -176,7 +175,7 @@
 /* the foot of Me: the mark, as at the end of a book */
 .page.me::after{content:"";display:block;width:64px;height:64px;margin:44px auto 0}
 @media(prefers-reduced-motion:reduce){.end::before{animation:none}}
-@media(min-width:900px){.yh,.page.me::after{display:none}.brand{gap:9px;font-size:26px;letter-spacing:-.05em;z-index:9}.brand .ymk{width:48px;height:48px}}
+@media(min-width:900px){.yh,.page.me::after{display:none}.brand{gap:9px;font-size:calc(26px*var(--ts));letter-spacing:-.05em;z-index:9}.brand .ymk{width:48px;height:48px}}
 
 /* the chapter's open question (js/hooks.js) */
 .hookq{margin:0;font-size:var(--t-lg);font-weight:500;line-height:1.25;letter-spacing:-.02em;text-wrap:balance}
@@ -186,7 +185,7 @@
 /* a stop's hook and payoff (js/player.js: hook, payoff) */
 .is-hook .step{gap:16px}.hookp .photo{aspect-ratio:16/10}
 .hookg{display:flex;justify-content:center;flex-wrap:wrap;gap:8px}.hookg button{min-height:44px;padding:0 16px;border-radius:var(--r-full);background:var(--card);box-shadow:var(--sh-1);font-size:var(--t-base);transition:background .16s,color .16s}.hookg [aria-checked=true]{background:var(--ink);color:var(--paper)}.hookh{font-size:var(--t-2xl);line-height:1.12;text-wrap:balance}
-.hookl{display:flex;gap:14px;align-items:center;padding:16px;border-radius:var(--r-lg);background:var(--card);box-shadow:var(--sh-1)}.hookl p{margin:0;font:400 22px/1.4 var(--zh)}.hookl small{display:block;margin-top:4px;color:var(--muted);font-size:var(--t-sm)}.hookl .say{flex:none}
+.hookl{display:flex;gap:14px;align-items:center;padding:16px;border-radius:var(--r-lg);background:var(--card);box-shadow:var(--sh-1)}.hookl p{margin:0;font:400 calc(22px*var(--ts))/1.4 var(--zh)}.hookl small{display:block;margin-top:4px;color:var(--muted);font-size:var(--t-sm)}.hookl .say{flex:none}
 .pane .hookk{margin:0 0 -6px;text-align:center;text-wrap:balance}.sohk{margin:14px 0 0;padding-top:14px;border-top:.5px solid var(--line);font-size:var(--t-md);line-height:1.4;color:var(--ink)}
 @media(max-height:780px){.hookp .photo{aspect-ratio:2/1}.hookh{font-size:28px}}
 /* the finish page: the next stop's own picture and question */

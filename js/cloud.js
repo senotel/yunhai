@@ -31,14 +31,14 @@ const LOOK = [
   ['cloud.dictionary', 'book', 'Dictionary'],
   ['cloud.translate', 'literal', 'Translator'],
   ['cloud.pronunciation', 'speaking', 'Pronunciation'],
-  ['cloud.analyzer', 'puzzle', 'Sentence Analyzer'],
-  ['cloud.explorer', 'match', 'Word Explorer'],
+  ['cloud.analyzer', 'puzzle', 'Sentence Analyzer', 'How a sentence is built'],
+  ['cloud.explorer', 'match', 'Word Explorer', 'One character, many words'],
   ['cloud.check', 'pencil', 'Writing Check']
 ];
 function hub() {
   stop();
   main.innerHTML = `<div class="page cl chub"><h1 class="big">Cloud</h1>${centerHero()}
-    <ul class="nodes clook">${LOOK.filter(t => t[0] !== 'cloud.check' || online()).map(([to, ic, name]) => `<li><a href="#${to}"><i class="sq">${icon(ic)}</i><span><b>${name}</b></span>${icon('right')}</a></li>`).join('')}</ul>${toolsPart()}</div>`;
+    <ul class="nodes clook">${LOOK.filter(t => t[0] !== 'cloud.check' || online()).map(([to, ic, name, what]) => `<li><a href="#${to}"><i class="sq">${icon(ic)}</i><span><b>${name}</b>${what ? `<small>${what}</small>` : ''}</span>${icon('right')}</a></li>`).join('')}</ul>${toolsPart()}</div>`;
   loadExamples().catch(() => {}); loadLex().catch(() => {});
 }
 

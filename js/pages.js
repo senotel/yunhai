@@ -183,7 +183,7 @@ export function me() {
       ${shown < R.outline.length ? `<div class="mless"><button class="glass">${icon('up')}Show less</button></div>` : ''}</section></div></div></div>`;
   bindMemory();
   // a date added or changed shows at once in the plan and in the list of what is ahead
-  const slot = $('.ahead-slot'), list = () => { slot.innerHTML = `<ul class="nodes">${ahead().replace(/^<ul[^>]*>|<\/ul>$/g, '')}<li><button class="mdate" data-date><i class="sq">${icon('calendar')}</i><span><b>Add a date</b></span>${icon('plus')}</button></li><li><a href="#navigator"><i class="sq">${icon('target')}</i><span><b>HSK Navigator</b></span>${icon('right')}</a></li><li><a href="#courses"><i class="sq">${icon('flag')}</i><span><b>Your course</b></span>${icon('right')}</a></li></ul>`; }; list();
+  const slot = $('.ahead-slot'), list = () => { slot.innerHTML = `<ul class="nodes">${ahead().replace(/^<ul[^>]*>|<\/ul>$/g, '')}<li><button class="mdate" data-date><i class="sq">${icon('calendar')}</i><span><b>Add a date</b></span>${icon('plus')}</button></li><li><a href="#navigator"><i class="sq">${icon('target')}</i><span><b>HSK Navigator</b><small>Find your level</small></span>${icon('right')}</a></li><li><a href="#courses"><i class="sq">${icon('flag')}</i><span><b>Your course</b></span>${icon('right')}</a></li></ul>`; }; list();
   slot.onclick = e => { const b = e.target.closest('[data-date]'); if (b) dateSheet(b.dataset.date ? { id: b.dataset.date } : {}, () => { if (!slot.isConnected) return; $('.plan-slot').innerHTML = planCard(false); list(); }); };
   const wrap = $('.mwrap'), hd = $('#medals');
   // tapping the card clears its number; a medal is further down this very page

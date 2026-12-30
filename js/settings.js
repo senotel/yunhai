@@ -4,6 +4,7 @@ import { show } from './tab-badge.js';
 import { state, sync, setOption, save, exportCode, importCode, eraseAll } from './store.js';
 import { streaks, dayKey, numKey, dayNum } from './streak.js';
 import { icon } from './icons.js';
+import { natBtn } from './natural-ui.js';
 import { lessonRows, sizeRow, segRow, openRow, paintDisplay } from './display.js';
 import { modeSheet, modeName } from './deck.js';
 import { paintFade } from './learn-memory.js';
@@ -62,6 +63,7 @@ export function settings(sub) {
     <ul class="nodes prof">${openRow(`${avatar()}<span><b class="pfn">${esc(name) || 'Your name'}</b></span>`, `<input id="pname" type="text" maxlength="24" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="done" placeholder="Name" aria-label="Name" value="${esc(o.name || '')}">
       <div class="tones" role="radiogroup" aria-label="Color">${TONES.map((c, i) => `<button role="radio" aria-checked="${(+o.tone || 0) === i}" data-tone="${i}" style="--tone:${c}" aria-label="Color ${i + 1}"></button>`).join('')}</div>`)}</ul>
     ${SAVED[sync.mode] ? `<p class="pf-sync"><b>${SAVED[sync.mode][0]}.</b> ${SAVED[sync.mode][1]}</p>` : ''}
+    ${natBtn()}
     <h3>Lessons</h3>
     <ul class="nodes" data-panel>${lessonRows()}
       <li><a href="#settings.cards"><span><b>Flashcards</b></span>${icon('right')}</a></li>

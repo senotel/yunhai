@@ -19,7 +19,7 @@ const readRow = () => `<li><button data-read aria-haspopup="listbox" aria-expand
 export const segRow = (name, control) => `<li class="segr"><div><span><b>${name}</b></span>${control}</div></li>`;
 export const sizeRow = () => segRow('Text size', seg('Text size', 'size', [['s', '<span class="a1">A</span>'], ['m', '<span class="a2">A</span>'], ['l', '<span class="a3">A</span>']], state.opt.size || 'm'));
 const onOff = (what, on, name, off = false) => `<li${off ? ' hidden' : ''}><button data-${what} role="switch" aria-checked="${on}"><span><b>${name}</b></span><i class="switch"></i></button></li>`;
-const natRow = () => onOff('nat', state.opt.nat === true, 'Natural Speech'), fxRow = () => onOff('fx', state.opt.sound !== 'off', 'Sound effects', SILENT);
+const fxRow = () => onOff('fx', state.opt.sound !== 'off', 'Sound effects', SILENT);
 // A row that opens where it stands: its name, what is set now, and below it what it holds. Nothing above the row moves
 export const openRow = (name, inner, { val = '', cls = '' } = {}) => `<li class="opl ${cls}"><button class="oplb" aria-expanded="false">${name}${val === '' ? '' : `<em class="n num">${val}</em>`}${icon('down')}</button><div class="opin" hidden>${inner}</div></li>`;
 globalThis.document?.addEventListener?.('click', e => { const b = e.target.closest?.('.oplb'); if (!b) return; const on = b.getAttribute('aria-expanded') !== 'true'; b.setAttribute('aria-expanded', on); grow(b.nextElementSibling, on); });
@@ -32,13 +32,13 @@ export function askReading() {
 export function undoBoth() { if (state.opt.rd || state.opt.show !== 'both') return; setOption('show', 'new'); paintDisplay(); }
 export function paintDisplay() {
   const b = document.body; SHOW.forEach(([k]) => b.classList.toggle('show-' + k, k === nowShow()[0]));
-  b.dataset.size = state.opt.size || 'm';
+  b.dataset.size = document.documentElement.dataset.size = state.opt.size || 'm';
 }
 export const displaySummary = () => `${nowShow()[1]} · ${{ s: 'Small', l: 'Large' }[state.opt.size] || 'Medium'}`;
 // in a lesson the glass slider is there at once; in Settings it unfolds out of its row
 export const displayPanel = () => `<div class="panel" data-panel><h3>Voice speed</h3>${speedHTML()}
-  <ul class="nodes fxrow">${readRow()}${sizeRow()}${natRow()}${fxRow()}</ul></div>`;
-export const lessonRows = () => readRow() + openRow('<span><b>Voice speed</b></span>', speedHTML(), { val: speedText(speedNow()), cls: 'spr' }) + natRow() + fxRow();
+  <ul class="nodes fxrow">${readRow()}${sizeRow()}${fxRow()}</ul></div>`;
+export const lessonRows = () => readRow() + openRow('<span><b>Voice speed</b></span>', speedHTML(), { val: speedText(speedNow()), cls: 'spr' }) + fxRow();
 export const openDisplay = () => openSheet(`<h1 class="mid">Settings</h1>${displayPanel()}`);
 document.addEventListener('click', e => {
   const pk = e.target.closest('.show-zh [data-peek]'); if (pk) pk.classList.toggle('on');
@@ -46,7 +46,6 @@ document.addEventListener('click', e => {
   if ('read' in b.dataset) return menu(b, SHOW.map(s => [s[0], showFace(s) + '<i class="dot"></i>']), SHOW.indexOf(nowShow()), v => { setOption('show', v); setOption('rd', 1); paintDisplay(); b.innerHTML = showFace(nowShow()) + icon('down'); }, 'Reading');
   if (b.dataset.show) { setOption('show', b.dataset.show); setOption('rd', 1); $$('[data-show]', p).forEach(x => x.setAttribute('aria-pressed', x === b)); paintDisplay(); }
   if (b.dataset.v && b.closest('[data-o=size]')) { setOption('size', b.dataset.v); paintDisplay(); }
-  if ('nat' in b.dataset) { const on = state.opt.nat !== true; setOption('nat', on); b.setAttribute('aria-checked', on); }
   if ('fx' in b.dataset) { const on = state.opt.sound === 'off'; if (!on) sfx('tap'); setOption('sound', on ? 'on' : 'off'); b.setAttribute('aria-checked', on); }
 });
 document.addEventListener('speed', e => { const v = e.target.closest('.spr')?.querySelector('.oplb em'); if (v) v.textContent = speedText(speedNow()); if (e.target.closest('[data-panel]')) speak('慢慢来，不着急。'); });
