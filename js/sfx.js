@@ -33,6 +33,7 @@ const EVENTS = {
   perfect:    { takes: ['done1'], buzz: [10, 60, 10, 60, 18] },
   medal:      { takes: ['done1'], buzz: [14, 70, 22] },
   unit:       { takes: ['streak1'], buzz: [0, 800, 16, 70, 26] },
+  charge:     { takes: [], buzz: [8, 62, 8, 54, 9, 46, 10, 38, 11, 31, 12, 25, 14, 19, 16, 14, 18, 10, 24] },   // something gathers, closer and closer (Natural Speech)
   streak:     { takes: ['streak1'], buzz: [10, 120, 10] }
 };
 // Every button, link and tab gives the one press sound, from one listener at the end of this file. Two exceptions: a press that has a
