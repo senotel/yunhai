@@ -122,10 +122,9 @@ a.tohere:has(~.dayslip){left:calc(max(20px,50% - 215px) + 128px);padding:0}.tohe
 .learn:has(.nxl)::after{height:calc(max(14px,env(safe-area-inset-bottom)) + 262px);background:linear-gradient(#0000,var(--paper) 30%)}.learn:has(.bub1:not(.bye)) .nxl{opacity:0}
 .learn:has(.nxl-0)::after{height:calc(max(14px,env(safe-area-inset-bottom)) + 244px)}.learn:has(.nxl){padding-bottom:230px}
 @media(min-width:1200px){.nxl{display:none}.learn:has(.nxl){padding-bottom:130px}}
-/* a part that is done: one line that opens again. A part still ahead: a closed door and its name */
-.pfold,.pdoor{position:absolute;z-index:4;left:50%;translate:-50% 0;display:flex;align-items:center;justify-content:center;gap:9px;height:44px;margin:0;font-size:var(--t-base);white-space:nowrap}.pfold b,.pdoor b{font-weight:500}
+/* a part that is done: one line that opens again. */
+.pfold{position:absolute;z-index:4;left:50%;translate:-50% 0;display:flex;align-items:center;justify-content:center;gap:9px;height:44px;margin:0;font-size:var(--t-base);white-space:nowrap}.pfold b{font-weight:500}
 .pfold{padding:0 16px;border-radius:var(--r-full);background:light-dark(#ffffff9e,#ffffff14);box-shadow:inset 0 1px 0 light-dark(#fff,#ffffff2e),inset 0 0 0 .5px light-dark(#1112141f,#ffffff2b),0 4px 10px -8px var(--shade)}.pfold.dn{background:light-dark(#fff,#ffffff29)}.pfold .ic{width:17px;height:17px}.pfold .ic:last-child{width:12px;height:12px;opacity:.6;transition:rotate var(--d-base) var(--ease)}.pfold[aria-expanded=true] .ic:last-child{rotate:180deg}
-.pdoor{color:var(--ink2)}.pdoor i{position:relative;width:22px;height:32px;border-radius:11px 11px 2px 2px;background:linear-gradient(light-dark(#ffffffe6,#ffffff2e),light-dark(#ffffff59,#ffffff0f));box-shadow:inset 0 0 0 1px light-dark(#11121438,#ffffff4d),0 3px 6px -4px var(--shade)}.pdoor i::before{content:"";position:absolute;left:50%;top:1px;bottom:0;width:1px;background:light-dark(#11121438,#ffffff4d)}
 /* the very first visit: the picture, the name of the first chapter, Begin, and a quiet way on for whoever is no beginner */
 .lnew .yh::after{content:none}.lnew .usec:first-child .utitle{display:none}
 .lph .usec:first-child .photo{width:auto;height:var(--ph);aspect-ratio:auto}

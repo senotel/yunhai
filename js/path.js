@@ -56,8 +56,8 @@ const headOf = u => { const { W } = G; return (first && !u.i ? Math.max(0, first
 const parted = u => !!nextNow && nextNow === u.id && partNow(u);
 const partsLine = u => { const p = parted(u); return p ? `<div class="uparts" role="img" aria-label="Part ${p.i + 1} of ${p.all.length}"><span>${p.all.map((x, i) => `<i style="--v:${(x.done / x.of.length).toFixed(2)};flex:${x.of.length}"${i === p.i ? ' class="cur"' : ''}></i>`).join('')}</span></div><p class="partn"><b>${esc(p.name)}</b> · about ${Math.max(1, Math.round(p.left))} min</p>` : ''; };
 // What of a chapter lies open. The chapter you are in shows the part you are in; the parts behind it, and those of a finished chapter, are folded
-// to a line that opens again, the parts ahead are doors with a name. A chapter further on lies there whole, as it always did.
-const unfolded = new Set(), FOLD = 58, DOOR = 58;
+// to a line that opens again; the parts ahead come when their turn does. A chapter further on lies there whole, as it always did.
+const unfolded = new Set(), FOLD = 58;
 function lay(u) {
   const ns = nodesOf(u), now = parted(u), ps = now ? now.all : count(u) === ns.length ? partsOf(u) : [], stops = [], rows = []; let y = 26;
   const put = (of, k) => { of.forEach((n, i) => stops.push({ n, i: stops.length, j: i, k, y: y + i * STEP + STEP / 2 })); y += of.length * STEP; };
@@ -65,11 +65,10 @@ function lay(u) {
   y = 12; ps.forEach((p, k) => {
     if (now && k === now.i) { y += 14; put(p.of, k); y += 24; }
     else if (p.done === p.of.length) { const id = u.id + '/' + k, on = unfolded.has(id); rows.push({ p, id, on, y }); y += FOLD; if (on) { y += 18; put(p.of, k); y += 30; } }
-    else { rows.push({ p, door: 1, y }); y += DOOR; }
   });
   return { stops, rows, h: y + 24 };
 }
-const rowOf = r => r.door ? `<p class="pdoor" style="top:${r.y}px"><i aria-hidden="true"></i><span class="yf-hid">Still ahead: </span><b>${esc(r.p.name)}</b></p>` : `<button class="pfold" style="top:${r.y}px" data-fold="${r.id}" aria-expanded="${r.on}">${icon('check')}<b>${esc(r.p.name)}</b>${icon('down')}</button>`;
+const rowOf = r => `<button class="pfold" style="top:${r.y}px" data-fold="${r.id}" aria-expanded="${r.on}">${icon('check')}<b>${esc(r.p.name)}</b>${icon('down')}</button>`;
 const tall = t => t.units.reduce((y, u) => y + headOf(u) + lay(u).h, 20);
 function road(t, now, from, fx) {
   const { W, A } = G, C = W / 2, stops = [], heads = [], rows = [], cu = now ? D.unit[now.split('.')[0]].i : 1e9; let y = 0;

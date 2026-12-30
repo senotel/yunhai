@@ -335,7 +335,7 @@ function sheetOf(ok, pane, body, { mine, why, rest, ctx, override }, st, aloud) 
   else more.append(...c.childNodes);
   $$('.fl', top).forEach(x => { const m = $$('.tok.fix', x); if (m.length * 2 > $$('.tok', x).length) m.forEach(t => t.classList.remove('fix')); if ($('.say', x)?.dataset.say === aloud) $('.say', x).remove(); });
   if (ok && $('.fl', top)) top.replaceChildren(...[...top.children].filter(x => !x.matches('.ans1')));   // the line with its meaning says it already
-  if (ok) { if (!top.children.length && D.byKey[st.k]) say1(word1(D.byKey[st.k]), top); if (mine?.why) say1(`<p class="aw-why">${esc(mine.why)}</p>`, top); say1(everyday(aloud), top); }
+  if (ok) { if (!top.children.length && D.byKey[st.k]) say1(word1(D.byKey[st.k]), top); if (mine?.why) say1(`<p class="aw-why">${esc(mine.why)}</p>`, top); else if (why && st.gid) say1(`<p class="aw-why">${esc(why)}</p>`, more); say1(everyday(aloud), top); }
   else {
     if (mine) say1(given1(mine), top); if (why) say1(`<p class="aw-why">${esc(why)}</p>`, top);
     $$('.fl', more).forEach(x => { if (!$('.say', x) && $('.zh', x)) say1(say(zhIn($('.zh', x))), x); });
@@ -586,7 +586,8 @@ const same = (a, b) => { const n = s => bare(s).replace(/[它她您]/g, c => kin
 
 // Characters typed one key at a time into a blank
 function keypad(st, w, el, foot, blank, done) {
-  const got = [], room = w.w.length + 1, keys = [...new Set(st.keys)], pad = document.createElement('div'), go = checkBtn(foot); go.insertAdjacentHTML('beforebegin', EYE);
+  const got = [], room = w.w.length + 1, keys = [...new Set(st.keys)], pad = document.createElement('div'), go = checkBtn(foot); if (keys.length % 2 && keys.length > 3) { const x = keys.findLastIndex(k => !w.w.includes(k)); if (x >= 0) keys.splice(x, 1); }   // two full rows, never a hole in the pad
+  go.insertAdjacentHTML('beforebegin', EYE);
   $('.giveup', foot).onclick = () => { pad.onclick = null; run.shown = true; done(false, [...w.w].map((_, i) => i)); }; pad.className = 'keys'; pad.style.setProperty('--kc', keys.length > 6 ? 4 : Math.ceil(keys.length / 2));
   pad.innerHTML = keys.map((k, i) => `<button class="key" data-i="${i}" lang="zh-CN">${esc(k)}</button>`).join('') + `<button class="key del" aria-label="Delete">${icon('back')}</button>`;
   el.append(pad);

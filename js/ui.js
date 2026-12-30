@@ -7,8 +7,11 @@ addEventListener('yh:nav', () => { if (Date.now() - snackAt > 600) hideSnack(); 
 export const top = (title, { back = '#me', right = '', cls = '' } = {}) => `<header class="tbar ${cls}"><a class="ib" data-back href="${back}" aria-label="Back">${icon('left')}</a><h1>${esc(title)}</h1><span class="tbar-r">${right}</span></header>`;
 
 // Quiet things behind one row: closed until it is asked for. What stands above the row never moves.
-export const tuck = (label, inner, cls = '') => `<div class="tuckw ${cls}"><button class="btn soft wide tuckb" aria-expanded="false">${label}${icon('down')}</button><div class="tkin"><div>${inner}</div></div></div>`;
-globalThis.document?.addEventListener?.('click', e => { const b = e.target.closest?.('.tuckb'); if (b) b.setAttribute('aria-expanded', b.parentNode.classList.toggle('tkopen')); });
+// what was unfolded on a page is still unfolded when Back returns to it
+const unfolds = new Set(), foldKey = label => location.hash + '|' + String(label).replace(/<[^>]*>/g, '').trim();
+const tucked = (label, cls) => (!cls || cls === 'dmo') && !!globalThis.location && unfolds.has(foldKey(label));
+export const tuck = (label, inner, cls = '') => `<div class="tuckw ${cls}${tucked(label, cls) ? ' tkopen' : ''}"><button class="btn soft wide tuckb" aria-expanded="${tucked(label, cls)}">${label}${icon('down')}</button><div class="tkin"><div>${inner}</div></div></div>`;
+globalThis.document?.addEventListener?.('click', e => { const b = e.target.closest?.('.tuckb'); if (!b) return; const on = b.parentNode.classList.toggle('tkopen'), k = foldKey(b.textContent); b.setAttribute('aria-expanded', on); if (on) unfolds.add(k); else unfolds.delete(k); });
 
 // A question with two answers. Resolves true only when the action is chosen.
 export function ask({ title, text = '', yes, no = 'Cancel', danger = false }) {

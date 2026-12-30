@@ -14,7 +14,7 @@ export function round(u, units, { done, cards = {}, names = [], shuffle, n = 12 
     meaning: () => { const k = word(at++); return { type: 'meaning', k, opts: [g(k), ...other(k, 3, g).map(g)] }; },
     gist: () => { const k = word(at++), o = other(k, 2, x => W[x].s.e); return W[k].s.t.every(t => !HAN.test(t) || met.has(t)) && o.length === 2 ? { type: 'gist', of: k, k, dir: 'en', opts: [k, ...o] } : make.meaning(); },
     order: () => { const s = long[li++ % (long.length || 1)]; if (!s) return make.listen(); const t = s.t.filter(x => HAN.test(x)), more = shuffle([...met]).filter(x => !t.some(y => y.includes(x) || x.includes(y))).slice(0, 2); return { type: 'order', k: has(s), s, tiles: [...t, ...more] }; },
-    spell: () => { const k = pool.slice(at).concat(pool).find(x => w(x).length > 1); at++; if (!k) return make.meaning(); const c = [...w(k)], more = [...new Set([...met].join(''))].filter(x => !c.includes(x)); return { type: 'spell', k, keys: [...c, ...shuffle(more).slice(0, Math.max(0, 7 - c.length))] }; },
+    spell: () => { const k = pool.slice(at).concat(pool).find(x => w(x).length > 1); at++; if (!k) return make.meaning(); const c = [...w(k)], more = [...new Set([...met].join(''))].filter(x => !c.includes(x)); return { type: 'spell', k, keys: [...c, ...shuffle(more).slice(0, Math.max(0, 8 - c.length))] }; },
     speak: () => { const s = long[li++ % (long.length || 1)]; return s ? { type: 'speak', k: has(s), s, pass: 2 } : make.listen(); },
     scene: () => scenes.length ? { ...scenes.pop() } : make.order(),
     pairs: () => { const p = [...new Set([...pool.slice(0, 3), ...order])].slice(0, 5); return p.length > 3 ? { type: 'pairs', ks: p, right: p, see: 0, more: [{ ks: p, right: p, mode: 'wm' }] } : make.listen(); }
