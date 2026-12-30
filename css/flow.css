@@ -1,10 +1,7 @@
 /* What joins the lessons of a chapter (js/player.js: gate, endPart; js/path.js: the next line, folded parts, doors). The mist is the introduction's */
 .yf-hid{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .yf-min{font-style:normal;font-weight:400;opacity:.66;margin-left:2px;white-space:nowrap}
-.yf-line{margin:0;font:500 min(30px,calc((100vw - 56px)/var(--n)))/1.45 var(--zh);white-space:nowrap;text-align:center}
-.yf-mist{position:relative;display:inline-block;font-style:normal;filter:blur(.24em);opacity:.6;padding:0 .06em}
 /* the first scene of a lesson that follows another */
-.is-gate .step{justify-content:center}.yf-gate{display:grid;gap:26px;justify-items:center;text-align:center}.yf-gate h1{font-size:clamp(30px,9vw,38px);line-height:1.12;max-width:11em}
 /* a right answer: the tick, the line and its meaning, beside each other */
 .yf-still .res{position:relative}.yf-still .rh{position:absolute;left:var(--gutter);right:var(--gutter);top:6px;justify-content:space-between;pointer-events:none}.yf-still .rh .say{pointer-events:auto}.yf-still .full{padding:6px 52px 6px 42px;min-height:50px}.yf-still .rh:not(:has(.say))+.full{padding-right:0}
 .fl.lite{align-items:center;gap:12px}.fl.lite .ab{margin-top:0}.fl.lite .en{margin:0}.fl.lite+.fl{margin-top:10px;padding-top:8px}

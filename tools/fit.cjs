@@ -1,6 +1,6 @@
 // fit.cjs : every hands-on step of the first chapters, on a narrow phone. No button and no line may leave the screen.
 const { chromium } = require('playwright'), U = process.argv[2] || 'http://localhost:8130/';
-const KINDS = ['wait', 'mist', 'wheel', 'doors', 'socket', 'pull', 'gq'];
+const KINDS = ['wait', 'wheel', 'doors', 'socket', 'pull', 'gq'];
 (async () => {
   const b = await chromium.launch(), bad = []; let n = 0;
   const open = async () => { const c = await b.newContext({ viewport: { width: 320, height: 640 }, hasTouch: true, isMobile: true, serviceWorkers: 'block', reducedMotion: 'reduce' }), p = await c.newPage(); p.setDefaultTimeout(6000); await p.goto(U + '#learn'); await p.waitForTimeout(1500); return p; };

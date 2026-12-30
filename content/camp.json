@@ -88,14 +88,14 @@
      "ic": "train",
      "job": "Answer the first hello",
      "go": "Say hello",
-     "q": ["arrive platform", "mist hi", "word 你", "meaning 你", "word 好", "do hello", "word 你好", "listen 你好 你 好", "wait meet", "write 好 好 once", "speak 你好 hi", "pay hi"]
+     "q": ["arrive platform", "word 你", "meaning 你", "word 好", "do hello", "word 你好", "listen 你好 你 好", "wait meet", "write 好 好 once", "speak 你好 hi"]
     },
     {
      "t": "The tea",
      "ic": "heart",
      "job": "Thank someone, and be thanked",
      "go": "Say thank you",
-     "q": ["arrive tea", "mist tyy", "word 谢谢", "listen 谢谢 你好 你", "wait cup", "word 不客气", "listen 不客气 谢谢 你好", "pull 不客气", "wait pour", "write 你 你 once", "speak 谢谢 tyy", "pay tyy"]
+     "q": ["arrive tea", "word 谢谢", "listen 谢谢 你好 你", "wait cup", "word 不客气", "listen 不客气 谢谢 你好", "pull 不客气", "wait pour", "write 你 你 once", "speak 谢谢 tyy"]
     },
     {
      "t": "Across the river",
@@ -117,7 +117,7 @@
      "ic": "learn",
      "job": "Greet your teacher",
      "go": "Greet your teacher",
-     "q": ["arrive gate", "mist th", "word 老师", "meaning 老师", "word 您", "listen 您 你 老师", "pull 您", "wheel hi", "wait walk", "speak 老师 th", "wait old", "pay th"]
+     "q": ["arrive gate", "word 老师", "meaning 老师", "word 您", "listen 您 你 老师", "pull 您", "wheel hi", "wait walk", "speak 老师 th", "wait old"]
     },
     {
      "t": "Ink",
@@ -132,15 +132,15 @@
      "ic": "review",
      "job": "Say goodbye",
      "go": "Catch the boat",
-     "q": ["arrive dusk", "mist tb", "word 再见", "listen 再见 谢谢 你好", "gist 再见 老师 谢谢", "wheel ty", "order tb", "pull 再见", "wait boat", "write 再见 见 once", "speak 再见 tb", "pay tb"]
+     "q": ["arrive dusk", "word 再见", "listen 再见 谢谢 你好", "gist 再见 老师 谢谢", "wheel ty", "order tb", "pull 再见", "wait boat", "write 再见 见 once", "speak 再见 tb"]
     },
     {
      "t": "The train back",
      "ic": "speaking",
      "job": "Say it all out loud",
      "go": "Do the talking",
-     "q": ["arrive bridge", "wait seat", "speak 你好 hi", "listen 您 你 老师", "speak 老师 ht", "wait orange", "speak 谢谢 ty", "gist 谢谢 你好 不客气", "speak2 不客气 wel", "meaning 再见", "speak2 老师 th", "listen 再见 谢谢 你好", "speak2 再见 tb"],
-     "can": ["tb", "ty", "ht"]
+     "q": ["arrive bridge", "wait seat", "speak 你好 hi", "listen 您 你 老师", "speak 您 nh", "wait orange", "speak 谢谢 ty", "gist 谢谢 你好 不客气", "speak2 不客气 wel", "meaning 再见", "speak2 老师 th", "listen 再见 谢谢 你好", "speak2 再见 tb"],
+     "can": ["tb", "ty", "nh"]
     },
     {
      "t": "Dinner with everyone",
@@ -236,12 +236,6 @@
    },
    "parts": [["z0", "The teahouse"], ["z4", "The old gate"], ["z7", "The way back"], ["z9", "The evening"]],
    "out": "Say 谢谢 to someone this week. Even to the kettle.",
-   "mists": {
-    "hi": {"s": "hi", "h": "Someone calls across the platform", "now": "The same call, once more", "o": ["Hello!", "Goodbye!", "Thank you!"]},
-    "tyy": {"s": "tyy", "h": "You hear this at every table", "now": "The same words, one cup later", "o": ["Thank you!", "Hello!", "You’re welcome!"]},
-    "th": {"s": "th", "h": "Someone calls this at the gate", "now": "The same call at the gate", "o": ["Hello, teacher!", "Thank you, teacher!", "Goodbye, teacher!"]},
-    "tb": {"s": "tb", "h": "A call across the water", "now": "The same call, across the water", "o": ["Goodbye, teacher!", "Hello, teacher!", "Thank you, teacher!"]}
-   },
    "waits": {
     "meet": {
      "q": "A woman on the platform waves at you.",
@@ -498,7 +492,7 @@
      "ic": "train",
      "job": "Say your name",
      "go": "Say your name",
-     "q": ["arrive dawn", "mist ly", "word 我", "do me", "listen 我 你 您", "word 叫", "wheel call", "meaning 叫", "name name", "order ly", "speak 叫 ly", "pay ly"]
+     "q": ["arrive dawn", "word 我", "do me", "listen 我 你 您", "word 叫", "wheel call", "meaning 叫", "name name", "order ly", "speak 叫 ly"]
     },
     {
      "t": "She says hello first",
@@ -512,7 +506,7 @@
      "ic": "learn",
      "job": "Ask for a name",
      "go": "Ask his name",
-     "q": ["arrive rain", "mist q1", "word 什么", "listen 什么 我 叫", "word 名字", "meaning 名字", "order q1", "slot name", "wait ask", "write 名字 名 once", "speak 什么 q1", "pay q1"],
+     "q": ["arrive rain", "word 什么", "listen 什么 我 叫", "word 名字", "meaning 名字", "slot name", "order q1", "wait ask", "write 名字 名 once", "speak 什么 q1"],
      "can": ["hly", "q1"]
     },
     {
@@ -527,14 +521,14 @@
      "ic": "sound",
      "job": "Ask politely",
      "go": "Ask politely",
-     "q": ["arrive noon", "mist q2", "word 请问", "listen 请问 名字 谢谢", "pull 请问", "order q2", "wait man", "meaning 请问", "wait child", "write 请问 问 once", "speak 请问 q2", "pay q2"]
+     "q": ["arrive noon", "word 请问", "listen 请问 名字 谢谢", "pull 请问", "order q2", "wait man", "meaning 请问", "wait child", "write 请问 问 once", "speak 请问 q2"]
     },
     {
      "t": "“And what do you do?”",
      "ic": "flag",
      "job": "Say what you are",
      "go": "Tell him",
-     "q": ["arrive gold", "mist imt", "word 是", "listen 是 叫 什么", "order imt", "doors who", "wait job", "write 是 是 once", "speak 是 imt", "pay imt"]
+     "q": ["arrive gold", "word 是", "listen 是 叫 什么", "order imt", "doors who", "wait job", "write 是 是 once", "speak 是 imt"]
     },
     {
      "t": "Your name on the glass",
@@ -549,14 +543,14 @@
      "ic": "cards",
      "job": "Know someone again",
      "go": "Look up",
-     "q": ["arrive dusk", "mist ky", "word 认识", "do meet", "listen 认识 是 名字", "wheel know", "meaning 认识", "wait met", "write 认识 认 once", "order kt", "speak 认识 ky", "pay ky"]
+     "q": ["arrive dusk", "word 认识", "do meet", "listen 认识 是 名字", "wheel know", "meaning 认识", "wait met", "write 认识 认 once", "order kt", "speak 认识 ky"]
     },
     {
      "t": "Nice to meet you",
      "ic": "speaking",
      "job": "Say you’re glad",
      "go": "Shake hands",
-     "q": ["arrive night", "mist nice", "word 很", "listen 很 是 叫", "word 高兴", "do glad", "meaning 高兴", "show hen", "wheel glad", "order nice", "wait nice", "speak 高兴 nice", "pay nice"]
+     "q": ["arrive night", "word 很", "listen 很 是 叫", "word 高兴", "do glad", "meaning 高兴", "show hen", "wheel glad", "wait nice", "order nice", "speak 高兴 nice"]
     },
     {
      "t": "City lights",
@@ -569,14 +563,6 @@
    ],
    "parts": [["z1", "On the train"], ["z4", "Getting to know them"], ["z8", "Not strangers now"]],
    "out": "Introduce yourself to a mirror, in Chinese. Mirrors never interrupt.",
-   "mists": {
-    "ly": {"s": "ly", "h": "The girl beside you says something", "now": "She says it once more", "o": ["My name is Lin Yue.", "I know Lin Yue.", "Goodbye, Lin Yue!"]},
-    "q1": {"s": "q1", "h": "Someone asks this in the rain", "now": "The same question, in the same rain", "o": ["What’s your name?", "What do you do?", "Who is she?"]},
-    "q2": {"s": "q2", "h": "Hear how politely this begins", "now": "The same polite question", "o": ["Excuse me, may I ask your name?", "Excuse me, may I sit here?", "Excuse me, are you a teacher?"]},
-    "imt": {"s": "imt", "h": "He tells you what he does", "now": "The same three words", "o": ["I am a teacher.", "I know the teacher.", "I am looking for the teacher."]},
-    "ky": {"s": "ky", "h": "Someone stops at your seat and smiles", "now": "She says it again", "o": ["I know you!", "I thank you!", "I am like you!"]},
-    "nice": {"s": "nice", "h": "You’ll hear this after every first name", "now": "The same words, a little later", "o": ["Nice to meet you!", "See you tomorrow!", "You speak very well!"]}
-   },
    "waits": {
     "hello": {
      "q": "The girl beside you turns from the window.",
@@ -798,21 +784,21 @@
      "ic": "flag",
      "job": "Say who is from China",
      "go": "See the map",
-     "q": ["arrive wall", "mist imc", "word 中国", "pull 中国", "listen 中国 老师 名字", "word 人", "meaning 人", "order imc", "wait spool", "write 中国 中 once", "speak 中国 lync", "pay imc"]
+     "q": ["arrive wall", "word 中国", "pull 中国", "listen 中国 老师 名字", "word 人", "meaning 人", "order lync", "wait spool", "write 中国 中 once", "speak 中国 lync"]
     },
     {
      "t": "Your own thread",
      "ic": "heart",
      "job": "Say where you’re from",
      "go": "Find yours",
-     "q": ["arrive thread", "listen 人 我 中国", "from me", "spell 中国", "wheel who", "meaning 中国", "order lync", "wait clerk", "write 人 人 once", "gist 人 中国 我", "speak 人 lync"]
+     "q": ["arrive thread", "listen 人 我 中国", "from me", "spell 中国", "wheel who", "meaning 中国", "order imc", "wait clerk", "write 人 人 once", "gist 人 中国 我", "speak 人 lync"]
     },
     {
      "t": "The wet backpack",
      "ic": "learn",
      "job": "Ask where someone is from",
      "go": "Ask him",
-     "q": ["arrive packer", "mist qn", "word 哪", "listen 哪 人 你", "word 国", "meaning 哪", "order qn", "slot where", "wait pack", "write 哪 哪 once", "speak 哪 qn", "pay qn"],
+     "q": ["arrive packer", "word 哪", "listen 哪 人 你", "word 国", "meaning 哪", "order qn", "slot where", "wait pack", "write 哪 哪 once", "speak 哪 qn"],
      "can": ["lync", "qn"]
     },
     {
@@ -820,15 +806,15 @@
      "ic": "speaking",
      "job": "Ask a yes-or-no question",
      "go": "Ring the bell",
-     "q": ["arrive desk", "mist qcn", "word 吗", "listen 吗 哪 人", "add ma", "meaning 吗", "order qcn", "wait night", "write 吗 吗 once", "gist 吗 哪 中国", "speak 吗 qcn", "pay qcn"]
+     "q": ["arrive desk", "word 吗", "listen 吗 哪 人", "add ma", "meaning 吗", "order qcn", "wait night", "write 吗 吗 once", "gist 吗 哪 中国", "speak 吗 qcn"]
     },
-    {"t": "The wrong pin", "ic": "flag", "job": "Say no", "go": "Untie it", "q": ["arrive pins", "mist nc", "word 不", "do no", "listen 不 吗 是", "add bu", "pull 不客气", "order nc", "wait knot", "write 不 不 once", "speak 不 nc", "pay nc"]},
+    {"t": "The wrong pin", "ic": "flag", "job": "Say no", "go": "Untie it", "q": ["arrive pins", "word 不", "do no", "listen 不 吗 是", "add bu", "pull 不客气", "order nc", "wait knot", "write 不 不 once", "speak 不 nc"]},
     {
      "t": "Two teachers",
      "ic": "heart",
      "job": "Say “too”",
      "go": "Sit with them",
-     "q": ["arrive supper", "mist yt", "word 也", "do also", "listen 也 不 是", "add ye", "meaning 也", "order yt", "wait two", "write 也 也 once", "speak 也 yt", "pay yt"]
+     "q": ["arrive supper", "word 也", "do also", "listen 也 不 是", "add ye", "meaning 也", "order yt", "wait two", "write 也 也 once", "speak 也 yt"]
     },
     {
      "t": "Lights out",
@@ -850,7 +836,7 @@
      "ic": "cards",
      "job": "Answer, then ask back",
      "go": "Take a seat",
-     "q": ["arrive sunny", "mist icq", "listen 也 哪 吗", "wheel ask", "order icq", "wait back", "spell 高兴", "gist 也 人 吗", "wait photo", "speak 也 icq", "pay icq"]
+     "q": ["arrive sunny", "listen 也 哪 吗", "wheel ask", "order icq", "wait back", "spell 高兴", "gist 也 人 吗", "wait photo", "speak 也 icq"]
     },
     {
      "t": "The wall at noon",
@@ -863,14 +849,6 @@
    ],
    "parts": [["z1", "The empty map"], ["z4", "Crossed threads"], ["z8", "The whole wall"]],
    "out": "Find a map this week, and tell it 我是＿人 with your own country.",
-   "mists": {
-    "imc": {"s": "imc", "h": "Lin Yue ties a thread to the map and says this", "now": "She says it once more", "o": ["I’m Chinese.", "I’m going to China.", "I love China."]},
-    "qn": {"s": "qn", "h": "Everyone asks this under the map", "now": "The same question, under the same map", "o": ["What country are you from?", "What’s your name?", "What do you do?"]},
-    "qcn": {"s": "qcn", "h": "Somebody asks the clerk something", "now": "The same question again", "o": ["Are you Chinese?", "You are Chinese.", "What country are you from?"]},
-    "nc": {"s": "nc", "h": "A guest shakes their head at the map", "now": "They say it again", "o": ["I’m not Chinese.", "I’m Chinese too.", "I don’t know China."]},
-    "yt": {"s": "yt", "h": "She turns to the man beside her", "now": "She asks once more", "o": ["Are you a teacher too?", "Are you not a teacher?", "Do you know my teacher?"]},
-    "icq": {"s": "icq", "h": "The spool goes round, and so does this", "now": "The spool comes around again", "o": ["I’m Chinese. Are you too?", "I’m Chinese. What about her?", "I’m not Chinese. Are you?"]}
-   },
    "waits": {
     "spool": {
      "q": "Lin Yue holds out the spool of red thread to you.",
@@ -1016,7 +994,336 @@
     }
    }
   },
-  {"en": "Talk about someone", "words": ["他", "她", "谁", "朋友", "同学", "学生", "的"], "u": 0},
+  {
+   "en": "Talk about someone",
+   "words": ["他", "她", "谁", "朋友", "同学", "学生", "的"],
+   "u": 0,
+   "zh": "他是谁",
+   "pic": "hello",
+   "g": {"他": "he, him", "她": "she, her", "谁": "who", "朋友": "friend", "同学": "classmate", "学生": "student", "的": "’s, whose it is"},
+   "s": {
+    "他": ["我 认识 他 。", "I know him.", 2],
+    "谁": ["他 是 谁 ？", "Who is he?", 2],
+    "朋友": ["他 是 我 朋友 。", "He’s my friend.", 3],
+    "的": ["他 是 我 朋友 的 老师 。", "He’s my friend’s teacher.", 4],
+    "她": ["她 是 谁 ？", "Who is she?", 0],
+    "同学": ["她 是 我 同学 。", "She’s my classmate.", 3],
+    "学生": ["他 是 谁 的 学生 ？", "Whose student is he?", 4]
+   },
+   "lines": {
+    "hw": ["他 是 谁 ？", "Who is he?"],
+    "sw": ["她 是 谁 ？", "Who is she?"],
+    "nw": ["你 是 谁 ？", "Who are you?"],
+    "hf": ["他 是 我 朋友 。", "He’s my friend."],
+    "sf": ["她 是 我 朋友 。", "She’s my friend."],
+    "lf": ["林月 是 我 朋友 。", "Lin Yue is my friend."],
+    "hmt": ["他 是 我 老师 。", "He’s my teacher."],
+    "smt": ["她 是 我 老师 。", "She’s my teacher."],
+    "hT": ["他 是 老师 。", "He’s a teacher."],
+    "hat": ["他 也 是 老师 。", "He’s a teacher too."],
+    "sat": ["她 也 是 老师 。", "She’s a teacher too."],
+    "lat": ["林月 也 是 老师 。", "Lin Yue is a teacher too."],
+    "ht": ["他 是 我 朋友 的 老师 。", "He’s my friend’s teacher."],
+    "sc": ["她 是 我 同学 。", "She’s my classmate."],
+    "ws": ["他 是 谁 的 学生 ？", "Whose student is he?"],
+    "hms": ["他 是 我 的 学生 。", "He’s my student."],
+    "hls": ["他 是 林月 的 学生 。", "He’s Lin Yue’s student."],
+    "hts": ["他 是 老师 的 学生 。", "He’s the teacher’s student."],
+    "hfs": ["他 是 我 朋友 的 学生 。", "He’s my friend’s student."],
+    "sts": ["她 是 我 老师 的 学生 。", "She’s my teacher’s student."],
+    "isS": ["我 是 学生 。", "I’m a student."],
+    "stf": ["她 是 我 老师 的 朋友 。", "She’s my teacher’s friend."],
+    "hft": ["他 是 我 朋友 ， 他 也 是 老师 。", "He’s my friend. He’s a teacher too."],
+    "hn": ["他 叫 什么 名字 ？", "What’s his name?"],
+    "sn": ["她 叫 什么 名字 ？", "What’s her name?"],
+    "sl": ["她 是 哪 国 人 ？", "What country is she from?"],
+    "hl": ["他 是 哪 国 人 ？", "What country is he from?"],
+    "scn": ["她 是 中国 人 。", "She’s Chinese."],
+    "hcn": ["他 是 中国 人 。", "He’s Chinese."],
+    "kh": ["你 认识 他 吗 ？", "Do you know him?"],
+    "ikh": ["我 认识 他 。", "I know him."],
+    "nk": ["我 不 认识 他 。", "I don’t know him."],
+    "hsc": ["他 是 我 同学 。", "He’s my classmate."],
+    "sms": ["她 是 我 的 学生 。", "She’s my student."],
+    "has": ["他 也 是 学生 。", "He’s a student too."],
+    "sas": ["她 也 是 学生 。", "She’s a student too."],
+    "haf": ["他 也 是 我 朋友 。", "He’s my friend too."],
+    "saf": ["她 也 是 我 朋友 。", "She’s my friend too."],
+    "hnc": ["他 不 是 中国 人 。", "He’s not Chinese."],
+    "snc": ["她 不 是 中国 人 。", "She’s not Chinese."],
+    "nc": ["我 不 是 中国 人 。", "I’m not Chinese."],
+    "ly": ["我 叫 林月 。", "My name is Lin Yue."],
+    "q1": ["你 叫 什么 名字 ？", "What’s your name?"],
+    "q2": ["请问 ， 您 叫 什么 名字 ？", "Excuse me, may I ask your name?"],
+    "nice": ["认识 你 很 高兴 ！", "Nice to meet you!"],
+    "hi": ["你好 ！", "Hello!"],
+    "bye": ["再见 ！", "Goodbye!"],
+    "tyy": ["谢谢 你 ！", "Thank you!"],
+    "wel": ["不客气 ！", "You’re welcome!"]
+   },
+   "shows": {},
+   "wonders": {},
+   "acts": {
+    "thumb": {"h": "Lift the thumb off his face", "c": "他", "p": "tā", "e": "he, him", "as": "glad", "art": "stool"},
+    "side": {"h": "Push the two photos together", "c": "朋友", "p": "péngyou", "e": "friend", "as": "meet", "art": "stool"}
+   },
+   "slots": {
+    "whose": {
+     "w": ["First the person it belongs to, then 的, then who it is.", "的 does the work of ’s: 林月的学生 is “Lin Yue’s student”."],
+     "h": "Put a person where 谁 was",
+     "q": "他 是 谁 的 学生 ？",
+     "at": [2],
+     "a": "他 是 _ 的 学生 。",
+     "o": ["hms 我", "hls 林月", "hts 老师"]
+    }
+   },
+   "adds": {"ye": {"w": "也", "at": 1, "from": "hT", "to": "hat", "h": "Put 也 in front of 是"}},
+   "chains": {
+    "de": {"h": "Link one more person", "of": [["我 朋友", "my friend", "stool"], ["我 朋友 的 老师", "my friend’s teacher", "board"], ["我 朋友 的 老师 的 朋友", "my friend’s teacher’s friend", "cups"]]},
+    "more": {
+     "h": "Link everyone up",
+     "of": [["我 同学", "my classmate", "mate"], ["我 同学 的 老师", "my classmate’s teacher", "board"], ["我 同学 的 老师 的 朋友", "my classmate’s teacher’s friend", "cups"], ["我 同学 的 老师 的 朋友 的 同学", "my classmate’s teacher’s friend’s classmate", "window"]]
+    }
+   },
+   "places": {
+    "album": {"art": "album", "h": "The sofa, after midnight", "l": "Lin Yue puts a black album on your knees. Her thumb is on somebody’s face.", "go": "Open it"},
+    "stool": {"art": "stool", "h": "A white shirt, a high stool", "l": "You know this man. He carried your bag off the train.", "go": "Look closer"},
+    "board": {"art": "board", "h": "Chalk on both hands", "l": "The next page smells of a classroom.", "go": "Turn the page"},
+    "window": {"art": "window", "h": "A woman by the window", "l": "She looks up from her book, straight at the camera.", "go": "Turn the page"},
+    "mate": {"art": "mate", "h": "The one with the books", "l": "You see her every morning, one seat to your left.", "go": "Sit down"},
+    "notes": {"art": "notes", "h": "The smallest one", "l": "A boy bends over his book. He never saw the camera.", "go": "Look over his shoulder"},
+    "loose": {"art": "loose", "h": "The wall by the stairs", "l": "More photos than the album can hold. You know some faces already.", "go": "Step closer"},
+    "corner": {"art": "corner", "h": "Four empty corners", "l": "Every photo has a place. Lin Yue remembers all of them.", "go": "Put them back"},
+    "cups": {"art": "cups", "h": "The last page but one", "l": "Two friends, two cups. Somebody just told a joke.", "go": "Listen in"},
+    "blank": {"art": "blank", "h": "The last page", "l": "It is empty. Lin Yue hands you the album.", "go": "Take it"}
+   },
+   "stops": [
+    {
+     "t": "The thumb",
+     "ic": "learn",
+     "job": "Ask who he is",
+     "go": "Open the album",
+     "q": ["arrive album", "word 他", "do thumb", "listen 他 人 我", "pull 他", "word 谁", "meaning 谁", "order hw", "wait thumb", "write 他 他 once", "speak 他 hw"]
+    },
+    {
+     "t": "Corner to corner",
+     "ic": "heart",
+     "job": "Say he’s your friend",
+     "go": "Look closer",
+     "q": ["arrive stool", "word 朋友", "do side", "listen 朋友 老师 名字", "pull 朋友", "spell 朋友", "order hf", "wait stool", "meaning 谁", "write 朋友 友 once", "speak 朋友 hf"]
+    },
+    {
+     "t": "The long chain",
+     "ic": "link",
+     "job": "Say whose teacher he is",
+     "go": "Turn the page",
+     "q": ["arrive board", "word 的", "listen 的 他 谁", "chain de", "meaning 的", "order ht", "wait board", "write 的 的 once", "gist 的 谁 朋友", "speak 的 ht"],
+     "can": ["hw", "hf", "ht"]
+    },
+    {
+     "t": "One sound, two people",
+     "ic": "pencil",
+     "job": "Ask who she is",
+     "go": "Turn the page",
+     "q": ["arrive window", "word 她", "pull 她", "listen 她 谁 的", "wheel friend", "meaning 她", "order sw", "wait cough", "write 她 她 once", "gist 她 朋友 的", "speak 她 sw"]
+    },
+    {
+     "t": "One seat to your left",
+     "ic": "cards",
+     "job": "Say she’s your classmate",
+     "go": "Sit down",
+     "q": ["arrive mate", "word 同学", "pull 同学", "listen 同学 朋友 老师", "spell 同学", "order sc", "wait seat", "write 同学 同 once", "meaning 同学", "speak 同学 sc"]
+    },
+    {
+     "t": "Whose is he?",
+     "ic": "speaking",
+     "job": "Ask whose student he is",
+     "go": "Look over",
+     "q": ["arrive notes", "word 学生", "listen 学生 同学 老师", "slot whose", "meaning 学生", "order ws", "doors learn", "wait small", "write 学生 生 once", "speak 学生 ws"]
+    },
+    {
+     "t": "The wall by the stairs",
+     "ic": "headphones",
+     "job": "Ask about anyone",
+     "go": "Step closer",
+     "q": ["arrive loose", "listen 学生 同学 朋友", "gist 的 学生 她", "wait name", "spell 学生", "add ye", "order sn", "wait land", "pairs 他 谁 朋友 同学 学生", "speak2 她 sn"],
+     "can": ["sw", "sc", "ws"]
+    },
+    {
+     "t": "Back in their corners",
+     "ic": "review",
+     "job": "Say who belongs to whom",
+     "go": "Put them back",
+     "q": ["arrive corner", "chain more", "gist 朋友 同学 学生", "order stf", "wait last", "write 的 的 trace", "meaning 的", "write 的 的 fade", "spell 朋友", "write 的 的 memory", "speak2 朋友 stf"]
+    },
+    {
+     "t": "He teaches too",
+     "ic": "heart",
+     "job": "Say two things about one person",
+     "go": "Listen in",
+     "q": ["arrive cups", "listen 也 的 谁", "wheel too", "order hft", "wait know", "meaning 朋友", "spell 高兴", "wait gift", "gist 他 她 谁", "speak2 也 hft"]
+    },
+    {
+     "t": "Your own page",
+     "ic": "flag",
+     "job": "Show someone you know",
+     "go": "Take the album",
+     "q": ["arrive blank", "speak2 谁 hw", "wait clerk", "pairs 他 的 同学 学生 朋友", "speak2 的 ht", "wait guest", "spell 认识", "meaning 同学", "speak2 学生 ws", "page"],
+     "can": ["hft", "stf", "ikh"]
+    }
+   ],
+   "parts": [["z1", "Loose photos"], ["z4", "The class photo"], ["z8", "Four empty corners"]],
+   "out": "Show someone a photo. Say who it is before they ask.",
+   "waits": {
+    "thumb": {
+     "q": "Lin Yue keeps her thumb on the face. She wants you to ask.",
+     "art": "album",
+     "o": [
+      ["hw", null, "She lifts her thumb. He blinks, as if the light were new."],
+      ["nw", "ly", "She shuts the album and shakes your hand.", "That asks who she is. For the man: 他是谁?"],
+      ["q1", "ly", "She writes her name on her thumb. It still covers him.", "That asks for her name. For him: 他是谁?"]
+     ]
+    },
+    "stool": {
+     "q": "He carried your bag off the train. Lin Yue asks who he is.",
+     "art": "stool",
+     "hear": "hw",
+     "o": [
+      ["hf", null, "The man in the photo sits up a little straighter."],
+      ["hmt", null, "He straightens his collar and looks around for some chalk.", "老师 is a teacher. He helped you: 我朋友."],
+      ["nk", null, "He looks hurt, as far as a photo can.", "That says you don’t know him. You do: 他是我朋友."]
+     ]
+    },
+    "board": {
+     "q": "This man once taught your friend. Lin Yue asks who he is.",
+     "art": "board",
+     "hear": "hw",
+     "o": [
+      ["ht", null, "He nods, and writes your sentence on the board."],
+      ["hmt", null, "He holds out a hand for your homework.", "That makes him your teacher. He’s 我朋友的老师."],
+      ["hf", null, "He puts the chalk down and pulls up a chair for you.", "That leaves the teacher out: 我朋友的老师."]
+     ]
+    },
+    "cough": {
+     "q": "Two photos, side by side. Ask about the woman.",
+     "art": "window",
+     "o": [
+      ["sw", null, "She closes the book on one finger, ready to be introduced."],
+      ["nw", "ly", "Lin Yue points at herself, then at the tea she made you.", "That asks Lin Yue. For the woman: 她是谁?"],
+      ["hf", null, "The man in the other photo bows. The woman coughs.", "That’s about him, and it isn’t a question. Ask: 她是谁?"]
+     ]
+    },
+    "seat": {
+     "q": "She sits one seat to your left. Lin Yue asks who she is.",
+     "art": "mate",
+     "hear": "sw",
+     "o": [
+      ["sc", null, "She moves her bag, so you can sit down."],
+      ["sf", null, "She leaves her row and runs over to hug you.", "That’s a kind thing to say. You learn together, so: 我同学."],
+      ["smt", null, "She looks at the books in her arms. That’s a lot to grade.", "老师 teaches. She learns beside you: 我同学."]
+     ]
+    },
+    "small": {
+     "q": "You want to know who teaches this boy.",
+     "art": "notes",
+     "o": [
+      ["ws", "hfs", "Lin Yue turns back a few pages, to the man on the stool."],
+      ["hT", null, "The boy climbs onto the teacher’s chair. His feet don’t reach the floor.", "That makes him the teacher. Ask: 他是谁的学生?"],
+      ["hn", null, "He writes it on the desk, and rubs it out again.", "That asks for his name. Whose student: 谁的学生."]
+     ]
+    },
+    "name": {
+     "q": "The woman by the window again. What is she called?",
+     "art": "window",
+     "o": [
+      ["sn", null, "It’s written on the back. Lin Yue turns the photo over."],
+      ["sl", "scn", "That narrows it down to a few hundred million.", "That asks for her country. For her name: 她叫什么名字?"],
+      ["bye", null, "You wave at a photo. Luckily nobody saw.", "再见 is for leaving. Ask: 她叫什么名字?"]
+     ]
+    },
+    "land": {
+     "q": "Chinese on the blackboard. Lin Yue asks where he’s from.",
+     "art": "board",
+     "hear": "hl",
+     "o": [
+      ["hcn", null, "The blackboard was a good hint."],
+      ["nc", null, "She knows. She tied your thread to the wall herself.", "That’s about you. She asked about him: 他是中国人."],
+      ["hT", null, "True. The chalk gave that away. She’s still waiting, though.", "She asked 哪国人. The answer is a country: 中国人."]
+     ]
+    },
+    "last": {
+     "q": "Your teacher’s friend has no corner yet. Say who she is.",
+     "art": "cups",
+     "hear": "sw",
+     "o": [
+      ["stf", null, "Four corners, one small click. She’s in."],
+      ["smt", null, "She puts the cup down and takes out a red pen.", "That makes her the teacher. She’s 我老师的朋友."],
+      ["sts", null, "She hides the cup and opens a notebook.", "学生 learns from a teacher. These two are friends: 的朋友."]
+     ]
+    },
+    "know": {
+     "q": "The man on the stool once more. Lin Yue asks about him.",
+     "art": "stool",
+     "hear": "kh",
+     "o": [
+      ["ikh", null, "“Then you know he never sits still,” she says."],
+      ["nk", null, "She turns back to the page where you called him your friend.", "不 says you don’t. You do: 我认识他."],
+      ["nice", null, "You shake hands with a photo. It’s a little flat.", "That’s for when you meet. She asked if you know him."]
+     ]
+    },
+    "gift": {
+     "q": "Lin Yue takes one photo out and gives it to you, for good.",
+     "art": "corner",
+     "o": [
+      ["tyy", "wel", "She fills the empty corners with a train ticket."],
+      ["bye", "bye", "Her hand stays where it is. So does the photo.", "再见 is for leaving. She’s giving you something: 谢谢你."],
+      ["wel", null, "She waits. That was going to be her line.", "不客气 answers a thank-you. First you say it: 谢谢你."]
+     ]
+    },
+    "clerk": {
+     "q": "The old night clerk reads over your shoulder. Ask his name.",
+     "art": "desk",
+     "o": [
+      ["q2", null, "He writes it under an empty corner, in very careful ink."],
+      ["nw", null, "He reads his own name tag, to be sure.", "That’s blunt for someone older: 请问，您叫什么名字?"],
+      ["hn", null, "He looks behind him. Only the coat rack is there.", "他 is someone else. You’re asking him: 您."]
+     ]
+    },
+    "guest": {
+     "q": "A new guest points at your classmate and asks.",
+     "art": "mate",
+     "hear": "sw",
+     "o": [
+      ["sc", null, "“Lucky you,” says the guest, and sits on the arm of the sofa."],
+      ["isS", null, "“So I see,” says the guest. The finger is still on the photo.", "That’s about you. Say who she is: 她是我同学."],
+      ["hi", "hi", "The guest greets you, and points again.", "你好 is for meeting. Say who she is: 她是我同学."]
+     ]
+    }
+   },
+   "pulls": {
+    "他": {"h": "Pull “he” apart", "of": [["人", "rén", "person"], ["也", "yě", "too, also"]]},
+    "她": {"h": "Same sound. Pull it apart and see the difference", "of": [["女", "nǚ", "woman"], ["也", "yě", "too, also"]]},
+    "朋友": {"h": "Look at 朋. The same shape stands there twice", "of": [["朋", "péng", "friend"], ["友", "yǒu", "friend"]]},
+    "同学": {"h": "Pull “classmate” apart", "of": [["同", "tóng", "same"], ["学", "xué", "learn"]]}
+   },
+   "wheels": {"friend": {"h": "Turn it. Who is your friend?", "a": "_ 是 我 朋友 。", "o": ["sf 她", "hf 他", "lf 林月"]}, "too": {"h": "Turn it. Who else is a teacher?", "a": "_ 也 是 老师 。", "o": ["hat 他", "sat 她", "lat 林月"]}},
+   "doors": {
+    "learn": {
+     "a": "同学",
+     "b": "学生",
+     "rule": "同学 learns beside you. 学生 is anyone who learns.",
+     "k": "学生",
+     "items": [
+      ["她 是 我 _", "She’s my classmate.", 0, "She learns beside me."],
+      ["他 是 老师 的 _", "He’s the teacher’s student.", 1, "He learns from the teacher."],
+      ["我 是 _", "I’m a student.", 1, "It says what I am."],
+      ["他 也 是 我 _", "He’s my classmate too.", 0, "We learn together."],
+      ["你 是 _ 吗", "Are you a student?", 1, "It asks what you are."],
+      ["你 认识 我 _ 吗", "Do you know my classmate?", 0, "Someone I learn with."]
+     ]
+    }
+   }
+  },
   {"en": "Be polite", "words": ["对不起", "没关系", "没事", "请", "先生", "女士", "你们", "我们"], "u": 0},
   {"en": "Count to ten", "words": ["一", "二", "三", "四", "五", "六", "七", "八", "九", "十"], "u": 1},
   {"en": "Say your age", "words": ["几", "岁", "多", "多少", "零", "两", "百", "千"], "u": 1},

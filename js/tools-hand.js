@@ -37,7 +37,7 @@ const STAGES = [['watch', 'Watch'], ['trace', 'Trace'], ['memory', 'Memory']];
 export async function writePage(id) {
   setRedraw(() => writePage(id));
   const c = id ? decodeURIComponent(id) : '';
-  const box = page('twrite', 'Characters', '', c ? { back: '#tools.write', scope: false } : { right: `<button class="tseek" aria-label="Find a character" aria-expanded="false">${icon('search')}</button>` }), t = R.n; loading(box);
+  const box = page('twrite', 'Writing', '', c ? { back: '#tools.write', scope: false } : { right: `<button class="tseek" aria-label="Find a character" aria-expanded="false">${icon('search')}</button>` }), t = R.n; loading(box);
   try { await index(); } catch { if (t === R.n) failed(box, () => writePage(id)); return; }
   if (t !== R.n) return;
   if (c && IX.ch[c]) return oneChar(box, c);

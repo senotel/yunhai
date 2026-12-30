@@ -25,7 +25,7 @@ import { kindOf, shape, suggest, finalDays, nearLevel, festOf, tipsFor, phrasesF
 const GB = (k, o = { day: 'numeric', month: 'long' }) => new Date(k + 'T12:00').toLocaleDateString('en-US', o);
 const plural = (n, w) => `${n.toLocaleString('en')} ${w}${n === 1 ? '' : 's'}`;
 const lvName = n => n === 7 ? 'HSK 7 to 9' : 'HSK ' + n;
-const TOOL = { listen: ['Listening', 'headphones'], read: ['Reading', 'book'], speak: ['Speaking', 'speaking'], write: ['Characters', 'pencil'], tones: ['Tones', 'sound'], grammar: ['Patterns', 'list'] };
+const TOOL = { listen: ['Listening', 'headphones'], read: ['Reading', 'book'], speak: ['Speaking', 'speaking'], write: ['Writing', 'pencil'], tones: ['Tones', 'sound'], grammar: ['Patterns', 'list'] };
 const midnight = k => new Date(k + 'T00:00').getTime();
 let T = null, TP = null;
 const loadTrip = () => TP ||= fetch('data/trip.json').then(r => { if (!r.ok) throw new Error('trip ' + r.status); return r.json(); }).then(t => T = t).catch(e => { TP = null; throw e; });

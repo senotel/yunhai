@@ -8,7 +8,7 @@ const seen = () => { const f = [...document.querySelectorAll('.foot.result')].at
   await Promise.all([[412, 826, 'l1', 0], [360, 640, 'p1', 1], [320, 568, 'x1', 0]].map(async ([w, h, L, add]) => {
     const c = await b.newContext({ viewport: { width: w, height: h }, hasTouch: true, isMobile: true, serviceWorkers: 'block', reducedMotion: 'reduce' }), p = await c.newPage(); p.setDefaultTimeout(3000);
     await p.addInitScript(() => { const o = JSON.parse(localStorage['pomron.v1'] || '{"done":{},"cards":{},"days":{},"opt":{"t":1}}'); o.opt.rd = 1; o.opt.hi = 1; localStorage['pomron.v1'] = JSON.stringify(o); });
-    await p.goto(U + '#t1u1.' + L); await p.waitForTimeout(1500); const t0 = Date.now();
+    await p.goto(U + '#t1u1.' + L, { timeout: 30000 }); await p.waitForTimeout(1500); const t0 = Date.now();
     for (let k = 0; Date.now() - t0 < 50000; k++) {
       const what = await p.evaluate(k => { const q = [...document.querySelectorAll('.pane:not(.out)')].at(-1) || document; const vis = e => e.checkVisibility() && !e.disabled; if (q.querySelector('.foot.result')) return 'sheet'; const o = [...q.querySelectorAll('.opts button')].filter(vis); if (o.length) { o[k % o.length].click(); setTimeout(() => [...q.querySelectorAll('.foot:not(.result) .go')].find(vis)?.click(), 60); return 'answer'; } const t = [...q.querySelectorAll('.bank .tile,.tiles .tile')].filter(vis); if (t.length) { t[0].click(); setTimeout(() => [...q.querySelectorAll('.foot:not(.result) .go')].find(vis)?.click(), 60); return 'tile'; } const g = [...q.querySelectorAll('.go,.btn.main,.skip')].find(vis); if (g) { g.click(); return 'on'; } return 'wait'; }, k + add);
       await p.waitForTimeout(what === 'sheet' ? 420 : 260);

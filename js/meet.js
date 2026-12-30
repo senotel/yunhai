@@ -7,6 +7,7 @@ import { $, $$, esc, openSheet } from './core.js';
 import { speak } from './audio.js';
 import { sfx } from './sfx.js';
 import { icon } from './icons.js';
+import { showHow } from './show-how.js';
 
 const KEY = 'yunhai.me'; let mem = null; try { mem = globalThis.localStorage || null; } catch {}
 export const me = () => mem?.getItem(KEY) || '';
@@ -45,11 +46,12 @@ export const meet = (k, alive) => ({
     for (const q of ['pointerup', 'pointercancel']) box.addEventListener(q, () => { if (!held) return; held = null; box.classList.remove('held'); if (p > .55 || far < 6) glide(); else run(p, 0, 260, t => 1 - (1 - t) ** 3); });
     box.addEventListener('keydown', e => { const d = { ArrowRight: .15, ArrowUp: .15, ArrowLeft: -.15, ArrowDown: -.15 }[e.key]; if (d && !over) { e.preventDefault(); touched = true; put(p + d); if (p > .96) end(); } });
     // untouched, it shows once which way it goes
-    wait(1500).then(() => { if (!touched && !over && !calm() && box.isConnected && !el.closest('.out')) run(0, .16, 520, t => t * t * (3 - 2 * t), () => run(.16, 0, 620, t => 1 - (1 - t) ** 3)); });
+    showHow('do-' + x.as, el, { after: 900, at: a, move: q => { if (!over && !held) put(q * .4); } });
   },
   slot(st, _, el, foot) {
     const x = k.run().u.slots[st.n], own = me(), of = [...x.o, ...(x.me && own ? [[own, '', '', '', 1]] : []), ...(x.land && home() && home()[0] !== 'CN' ? [[home()[2], home()[3], `I’m from ${the(home()[1])}.`, `我是${home()[2]}人。`]] : [])], done = new Set(); let busy = false, free = false;
-    el.innerHTML = `${k.ask(esc(x.h))}<div class="wnd mopen mslot"><div class="mrw" lang="zh-CN">${row(x.q, x.at)}</div><i class="mdrop" aria-hidden="true"></i><div class="mrw" lang="zh-CN">${row(x.a)}</div><p class="wse">${esc(x.qe)}</p></div><div class="wadd">${of.map((o, i) => `<button class="wti" data-i="${i}"${o[4] ? ` style="--n:${[...o[0]].length}"` : ''}><b lang="${o[4] ? 'en' : 'zh-CN'}">${esc(o[0])}</b></button>`).join('')}</div>`;
+    const size = r => r.reduce((n, [t]) => n + (t ? [...t].length : 2.2), 0), long = x.me || x.land || size(x.a) < 7 ? 0 : Math.max(size(x.q), size(x.a)) + .3;   // a long line gets smaller letters, so that it stays one line
+    el.innerHTML = `${k.ask(esc(x.h))}<div class="wnd mopen mslot${long ? ' mlong' : ''}"${long ? ` style="--c:${long};--k:${x.a.length}"` : ''}><div class="mrw" lang="zh-CN">${row(x.q, x.at)}</div><i class="mdrop" aria-hidden="true"></i><div class="mrw" lang="zh-CN">${row(x.a)}</div><p class="wse">${esc(x.qe)}</p></div><div class="wadd">${of.map((o, i) => `<button class="wti" data-i="${i}"${o[4] ? ` style="--n:${[...o[0]].length}"` : ''}><b lang="${o[4] ? 'en' : 'zh-CN'}">${esc(o[0])}</b></button>`).join('')}</div>`;
     const box = $('.wnd', el), en = $('.wse', el), tiles = $$('.wti', el), hole = $('.hole', box), hz = $('b', hole), hp = $('small', hole); const how = () => { if (!x.w) return; foot.insertAdjacentHTML('afterbegin', `<button class="round how" aria-label="How it works">${icon('tip')}</button>`); $('.how', foot).onclick = () => openSheet(`<h1 class="mid">How it works</h1>${x.w.map(w => `<p class="howb">${esc(w).replace(/[\u4e00-\u9fff]+/g, '<span lang="zh-CN">$&</span>')}</p>`).join('')}`); }; foot.innerHTML = ''; how();
     const put = async t => {
       if (busy) return; busy = true; const o = of[+t.dataset.i], src = $('b', t), f = src.getBoundingClientRect(), h = hz.getBoundingClientRect(), fly = src.cloneNode(true); tiles.forEach(q => q.classList.toggle('mon', q === t)); fly.className = 'wfly'; fly.style.cssText = `left:${f.left + f.width / 2}px;top:${f.top + f.height / 2}px`; document.body.append(fly); hz.textContent = hp.textContent = '\u00a0';
@@ -59,7 +61,7 @@ export const meet = (k, alive) => ({
       if (!free) { free = true; k.cont(foot); how(); } speak(o[4] ? before(x.a) : o[3]);
     };
     tiles.forEach(t => { t.onclick = () => put(t); });
-    wait(300).then(() => { if (el.isConnected && !done.size) speak(x.qs); });
+    wait(300).then(() => { if (el.isConnected && !done.size) speak(x.qs); }); showHow('slot', el, { after: 1500, at: tiles[0], move: q => { tiles[0].style.scale = q ? 1 - .08 * q : ''; } });
   },
   name(st, _, el, foot) {
     const x = k.run().u.slots[st.n];

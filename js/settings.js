@@ -7,6 +7,7 @@ import { icon } from './icons.js';
 import { natBtn } from './natural-ui.js';
 import { lessonRows, sizeRow, segRow, openRow, paintDisplay } from './display.js';
 import { modeSheet, modeName } from './deck.js';
+import { COUNTS, count } from './review.js';
 import { paintFade } from './learn-memory.js';
 import { top, ask, snack, hideSnack } from './ui.js';
 import { ownCards } from './sets.js';
@@ -50,8 +51,6 @@ if (alone && navigator.serviceWorker && (location.protocol === 'https:' || /^(lo
 
 /* ---------- settings ---------- */
 const sw = (key, on, title, sub = '') => `<li><button data-sw="${key}" role="switch" aria-checked="${on}"><span><b>${title}</b>${sub ? `<small>${sub}</small>` : ''}</span><i class="switch"></i></button></li>`;
-const stepper = (key, v, less, more) => `<div class="step3" data-step="${key}"><button data-c="-5" aria-label="${less}">${icon('minus')}</button><output class="num" aria-live="polite">${v}</output><button data-c="5" aria-label="${more}">${icon('plus')}</button></div>`;
-const LIMIT = { count: [5, 50] };
 const CREDITS = [['Voices', 'Single words read by Yue Tan and single syllables by Chen Wang, from Audio-CMN (Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez, 2015), CC BY-SA 4.0, trimmed and leveled. Sentences by Qwen3-TTS and Kokoro-82M v1.1-zh, Apache 2.0.'], ['Photographs', 'Photographers on Pexels, under the Pexels license.'], ['Opening film', 'Filmmakers on Pexels, under the Pexels license. Voices from HI-MIA, Apache 2.0. Instruments by Versilian Studios and sounds from Freesound, CC0.'], ['Sound effects', 'Kenney Interface Sounds, CC0.'], ['Icons', 'Phosphor, MIT.'], ['Characters', 'Strokes and parts from Make Me a Hanzi (Arphic and LGPL licenses), drawn with Hanzi Writer, MIT.'], ['Dictionary', 'CC-CEDICT and Wiktionary, CC BY-SA 4.0, adapted. Other languages from PanLex, CC0. Example sentences from Tatoeba, CC BY 2.0, and Wiktionary, CC BY-SA 4.0.'], ['Word list', 'HSK 3.0 level 5, from harukicoder/hsk30, MIT.'], ['Review timing', 'FSRS-5, with its published weights.'], ['Type', 'Geist, OFL.']];
 export function settings(sub) {
   if (sub === 'more') return more(); if (sub === 'cards') return cards();
@@ -81,12 +80,11 @@ export function settings(sub) {
   wire($('.set'));
   $('.doinst').onclick = async () => { if (!offer) return; offer.prompt(); try { await offer.userChoice; } catch { /* dismissed */ } offer = null; $('.inst').hidden = true; };
 }
-// the switches, steppers and choices of a settings page
+// the switches and choices of a settings page
 function wire(page) {
-  const steps = () => $$('[data-step]', page).forEach(el => { const k = el.dataset.step, v = +state.opt.count || 20; $('output', el).textContent = v; $('[data-c="-5"]', el).disabled = v <= LIMIT[k][0]; $('[data-c="5"]', el).disabled = v >= LIMIT[k][1]; }); steps();
   page.addEventListener('click', e => {
-    const st = e.target.closest('[data-step] button'), s = e.target.closest('[data-sw]'), th = e.target.closest('[data-o=theme] button');
-    if (st) { const k = st.parentNode.dataset.step, [lo, hi] = LIMIT[k], v = Math.max(lo, Math.min(hi, (+state.opt.count || 20) + +st.dataset.c)); setOption(k, v); steps(); }
+    const n = e.target.closest('[data-o=cnt] [data-v]'), s = e.target.closest('[data-sw]'), th = e.target.closest('[data-o=theme] button');
+    if (n) setOption('count', +n.dataset.v);
     if (s) { const k = s.dataset.sw, on = s.getAttribute('aria-checked') !== 'true'; s.setAttribute('aria-checked', on); setOption(k, k === 'quiet' ? !on : k === 'fade' ? (on ? 'on' : 'off') : on); if (k === 'fade') paintFade(); applyPrefs(); }
     if (th) { setOption('theme', th.dataset.v === 'auto' ? '' : th.dataset.v); applyPrefs(); }
   });
@@ -94,8 +92,8 @@ function wire(page) {
 function cards() {
   main.innerHTML = `<div class="page subp set">${top('Flashcards', { back: '#settings' })}
     <ul class="nodes"><li><button class="smode"><span><b>Card mode</b></span><em class="n">${modeName()}</em>${icon('right')}</button></li>
-      <li><div><span><b>Cards in a review</b></span>${stepper('count', +state.opt.count || 20, 'Fewer cards', 'More cards')}</div></li>
-      ${sw('quiet', state.opt.quiet !== true, 'Say each card aloud', '')}</ul></div>`;
+      ${sw('quiet', state.opt.quiet !== true, 'Say each card aloud', '')}</ul>
+    <h3>Cards in a review</h3>${seg('Cards in a review', 'cnt', COUNTS.map(n => [n, n || 'All']), count())}</div>`;
   wire($('.set')); $('.smode').onclick = () => modeSheet(() => { $('.smode em').textContent = modeName(); });
 }
 /* deeper pages: a copy of one's progress, and the licenses the open material asks to be named under */

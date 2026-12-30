@@ -2,7 +2,6 @@ import { grow } from './unfold.js';
 import { tuck } from './ui.js';
 import { offer, thenScene, hasThen } from './then.js';
 import { outRow } from './out.js';
-import { endLine } from './still.js';
 import { hook } from './hooks.js';
 import { state, save, countReview, setOption, stopDone } from './store.js';
 import { speak, stop, warm, read1 } from './audio.js';
@@ -40,9 +39,10 @@ import { naturalSteps } from './natural-steps.js';
 import { FIRST, firstSteps } from './first-lesson.js';
 import { courseOf } from './paths.js';
 import { tookMinutes, minutesOf, stretch, partWith, actOf } from './minutes.js';
-import { lineFor, canOf, gainOf, noteOf, took, tookAll, long, when } from './flow.js';
+import { canOf, gainOf, noteOf, took, tookAll, long, when } from './flow.js';
 import { alive, steps as campSteps, queue as campQueue } from './camp.js';
 import { touch, even, TOUCH, OPEN as INPLACE } from './touch.js';
+import { showHow } from './show-how.js';
 
 let run = null, live = 0, quietUntil = 0, pct = 0;
 const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -70,7 +70,7 @@ const quiet = () => Date.now() < quietUntil;
 // A lesson made in Discover: the same player over a small chapter of its own, put together from the words' home chapters (js/made.js)
 export async function openMade(item, n) {
   const mine = ++live, les = item.lessons[n], ws = les.words.map(k => D.byKey[k]).filter(Boolean), id = `z-${item.id}.z${n + 1}`, sig = 'z' + ws.map(w => w.k).join('') + item.flow.join(), u = { id: 'z-' + item.id, en: item.name, th: ws[0]?.th };
-  document.body.classList.add('playing'); paintFade(); main.innerHTML = '<p class="wait">Opening…</p>'; await askReading(); if (mine !== live) return;
+  document.body.classList.add('playing'); paintFade(); main.innerHTML = '<div class="wait" role="status"><i class="ybar"></i><p>Opening…</p></div>'; await askReading(); if (mine !== live) return;
   try {
     for (const [k, x] of Object.entries(item.lent || {})) if (D.byKey[k] && !D.byKey[k].s) D.byKey[k].s = x.s;   // (the dictionary's sentence for a word that has none)
     const hsk1 = ws.some(w => w.camp), ths = [...new Set([...ws.map(w => w.camp ? 0 : w.th), ...ws.map(w => item.lent?.[w.k]?.th)].filter(Boolean))], [themes, inks] = await Promise.all([Promise.all(ths.map(loadTheme)), Promise.all(ths.map(loadStrokes))]);
@@ -107,7 +107,7 @@ export async function openNode(id) {
   document.body.classList.add('playing'); paintFade(); if (node.type === 'trail') return openTrail(u, node, id); if (u.camp) undoBoth(); else await askReading(); if (mine !== live) return;   // (someone new to characters is not asked how to read them)
   if (u.camp) return openStop(u, node, id, on);
   if (node.type === 'cards') { clear(); const from = Date.now(), t = awake(); return unitDeck(u, id, res => finish({ id, u, node, deck: true, ...res, from, tm: Math.min(awake() - t, 6e4 * (res?.n || 20)) })); }
-  if (!on?.on) main.innerHTML = '<p class="wait">Opening…</p>'; warm(u.id, 'w' + u.th);
+  if (!on?.on) main.innerHTML = '<div class="wait" role="status"><i class="ybar"></i><p>Opening…</p></div>'; warm(u.id, 'w' + u.th);
   try {
     const [theme, ink, more] = await Promise.all([loadTheme(u.th), loadStrokes(u.th), loadMore(u.th).catch(() => ({ s: {} })), loadGrammar()]);
     if (mine !== live) return;
@@ -115,7 +115,7 @@ export async function openNode(id) {
     const fresh = () => ({ id, i: 0, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0, q: mixed(point && !drawn ? stopSteps(point) : mixIn(ready(stepsFor(node.n, unit, D.byKey, { pool: D.words.filter(w => w.th === u.th), audio: !quiet(), strokes: new Set(Object.keys(ink)), hard: HARD, easy: EASY.c, owed: owedIn(unit), more: more.s, due: dueFor(u.id, D.byKey), warm: warmFor(u.id, D.byKey), known })), backPoints(node.n)), unit, on?.last) });
     // a place was kept: straight back to it. (Starting again is in the lesson's settings.)
     run = old ? { ...carry(old), id } : fresh(); run.n ||= run.q.length; run.tally ||= {}; run.sp ||= [0, 0]; Object.assign(run, { unit, u, node, ink, sig });
-    shell(on); on?.on && !run.i && !SCENE.has(run.q[0].type) ? gate() : draw();
+    shell(on); draw();
   } catch (e) { console.error(e); if (mine === live) fail(); }
 }
 // A Side Trail (js/natural.js): the same few steps for everyone, nothing in it is a course word
@@ -190,7 +190,7 @@ export const backOut = () => { save1(); return home(); };
 function quit() { save1(); goBack(home()); }
 // what can be done in this lesson, short enough to stand on one screen; how it reads and sounds is one step further (js/display.js)
 function menu() {
-  const st = run.q[run.i], ear = st && !$('.pane.is-gate:not(.out)') && !quiet() && (EAR.has(st.type) || ['pairs', 'reply'].includes(st.type)), row = (k, i, t, on = '') => `<li><button data-lm="${k}">${icon(i)}<span><b>${t}</b></span>${on}</button></li>`;
+  const st = run.q[run.i], ear = st && !quiet() && (EAR.has(st.type) || ['pairs', 'reply'].includes(st.type)), row = (k, i, t, on = '') => `<li><button data-lm="${k}">${icon(i)}<span><b>${t}</b></span>${on}</button></li>`;
   const sh = openSheet(`<h1 class="mid">This lesson</h1><ul class="nodes lmenu">${row('skip', 'next', 'Skip this exercise')}${ear ? row('ear', 'noear', 'Can’t listen now') : ''}${row('words', 'list', 'Words in this chapter', icon('right'))}${row('rep', 'flag', 'Report a problem', icon('right'))}${row('set', 'gear', 'Settings', icon('right'))}${row('over', 'redo', 'Start again')}</ul>`);
   let sure = false; $('.lmenu', sh).onclick = e => {
     const b = e.target.closest('[data-lm]'), k = b?.dataset.lm; if (!k) return;
@@ -233,15 +233,7 @@ function draw() {
   }
 }
 // the first scene of a lesson: its button says what comes and how long it takes this learner
-const SCENE = new Set(['arrive', 'lead', 'mist']), timed = b => { if (b && !b.disabled && run.u?.th && !run.made) b.insertAdjacentHTML('beforeend', `<em class="yf-min num">${minutesOf(run.u, run.node)} min</em>`); };
-// a lesson that would begin with a question gets a breath first when it follows another: its name, and its line with one word in the mist
-export const misty = l => l ? `<p class="yf-line" lang="zh-CN" style="--n:${Math.max(7, [...plain(l.s)].length)}">${l.s.t.map((t, i) => i === l.hide ? `<i class="yf-mist" role="img" aria-label="a word still in the mist">${esc(t)}</i>` : esc(t)).join('')}</p>` : '';
-function gate() {
-  const stage = $('.stage'), old = $('.pane:not(.out)', stage), pane = document.createElement('div'); bar(); pane.className = 'pane is-gate';
-  pane.innerHTML = `<div class="step"><div class="yf-gate"><h1>${esc(nodeTitle(run.u, run.node))}</h1>${misty(lineFor(run.u, run.node, { unit: run.unit, byKey: D.byKey }))}</div></div><footer class="foot"><button class="btn main go">${esc(actOf(run.u, run.node))}</button></footer>`;
-  stage.append(pane); $('.track').classList.remove('won'); $('.go', pane).onclick = draw; timed($('.go', pane)); scrollTo(0, 0); settled(); look();
-  if (old) { old.classList.remove('in', 'late', 'back', 'keep'); old.classList.add('out'); old.inert = true; pane.classList.add('in'); away(old); }
-}
+const SCENE = new Set(['arrive', 'lead']), timed = b => { if (b && !b.disabled && run.u?.th && !run.made) b.insertAdjacentHTML('beforeend', `<em class="yf-min num">${minutesOf(run.u, run.node)} min</em>`); };
 // The two small arrows beside the bar: back to any exercise already seen, just as it was left, and forward again to the one still to do.
 // Nothing is asked or counted twice, and an exercise that has not been reached is only reached by doing it.
 const away = p => setTimeout(() => { if (p.classList.contains('out')) p.remove(); }, calm() ? 0 : 180);
@@ -358,7 +350,7 @@ function judge(ok, foot, body, { retry = true, override = false, title, voice: a
   if (!ok && !seen) {
     if (st.gid) st.miss = 1;
     if (st.k && !run.missed.includes(st.k)) run.missed.push(st.k);
-    if (retry && !st.fill && (st.again || 0) < 2) { back = again(st); delete back.dn; const l = run.q.at(-1), end = run.q.length - (l.type === 'mist' && l.m === 'pay' && reached() < run.q.length - 1 ? 1 : 0), at = place(run.q, reached(), back, end); if (at == null) run.q.splice(end, 0, ...mixed([back], run.unit, run.q[end - 1], taughtHere())); else run.q.splice(at, 0, back); }   // (beside neither the same word nor the same activity, and before the line a stop closes with)
+    if (retry && !st.fill && (st.again || 0) < 2) { back = again(st); delete back.dn; const l = run.q.at(-1), end = run.q.length, at = place(run.q, reached(), back, end); if (at == null) run.q.splice(end, 0, ...mixed([back], run.unit, run.q[end - 1], taughtHere())); else run.q.splice(at, 0, back); }   // (beside neither the same word nor the same activity, and before the line a stop closes with)
   }
   // the question's own small speakers step back once the sheet has one for the same line; a big one stays, and then the sheet needs none
   const pane = foot.parentNode, tell = sheetOf(ok, pane, body, { mine, why, rest, ctx, override }, st, aloud), big = ok && aloud && $$('.step .snd', pane).find(b => b.dataset.say === aloud), heard = aloud && !aloud.includes('\n') && !big; $$('.step .say:not(.snd)', pane).forEach(b => { if (b.matches('.hint') || aloud && b.dataset.say === aloud && !b.matches('.sound .slow')) b.style.visibility = 'hidden'; });
@@ -589,6 +581,8 @@ function board(st, host, tiles, { onChange, onRest = () => {}, limit = 99, grow 
   };
   for (const x of [host, tiles]) { x.onpointerdown = down; x.onpointermove = move; x.onpointerup = x.onpointercancel = lift; }
   onChange([]);
+  // the first tiles a learner ever meets: one of them goes up to the line and comes back
+  const t0 = btn[0]; let goes = null; showHow('tiles', host.closest('.step'), { after: 1500, at: t0, move: q => { if (drag || picked.length || locked) return; if (q && !goes) { const a = t0.getBoundingClientRect(), b = host.getBoundingClientRect(); goes = [b.left + b.width / 2 - a.left - a.width / 2, b.top + Math.min(b.height / 2, 30) - a.top - a.height / 2]; } t0.style.transform = q ? `translate(${goes[0] * q * .7}px,${goes[1] * q * .7}px)` : ''; t0.style.zIndex = q ? 5 : ''; } });
   return { lock() { locked = true; btn.forEach(b => { b.disabled = true; }); }, mark(off) { [...host.children].forEach((b, i) => b.classList.toggle('off', off.includes(i))); } };
 }
 const bare = s => [...s].filter(c => !isPunct(c) && c.trim()).join('');
@@ -728,11 +722,11 @@ const STEPS = {
     const s = st.s; learnPinyin(s); if (w) w.x.forEach((x, i) => { pyOf[x] ||= w.xp[i]; });
     const pic = st.mode === 'pic', want = s.t.filter(t => !isPunct(t)).join('');
     el.innerHTML = `${ask(pic ? 'Describe the picture' : 'Translate the sentence')}${pic ? `<div class="hero-pic">${photo(run.unit.pics[st.pic[0]][st.pic[1]].pic, st.hint, 'two')}</div>` : `<div class="stim mid"><p class="qq big">${esc(s.e)}</p></div>`}<div class="tray"></div><div class="tiles"></div>`;
-    foot.innerHTML = `${EYE}<button class="btn main go" disabled>Check</button><button class="round kb" aria-label="Type instead">${icon('keys')}</button>`;
+    foot.innerHTML = `${EYE}<button class="btn main go" disabled>Check</button>${run.u.camp ? '' : `<button class="round kb" aria-label="Type instead">${icon('keys')}</button>`}`;   // nobody on HSK 1 was shown how Chinese is typed on a phone
     const tray = $('.tray', el), go = $('.go', foot); let now = '', got = [];
     const b = board(st, tray, $('.tiles', el), { onChange: ws => { got = ws; now = ws.join(''); go.disabled = !now; } });
     $('.giveup', foot).onclick = () => { b.lock(); const t = $('.typed', el); if (t) t.disabled = true; run.shown = true; judge(false, foot, [{ s }], { voice: plain(s), why: G.by[st.gid]?.ord }); };
-    $('.kb', foot).onclick = () => {
+    if ($('.kb', foot)) $('.kb', foot).onclick = () => {
       const h = tray.offsetHeight; tray.outerHTML = `<textarea class="typed" style="height:${h}px" rows="2" lang="zh-CN" aria-label="Your sentence" placeholder="Type in Chinese"></textarea>`; $('.tiles', el).style.visibility = 'hidden'; $('.kb', foot).remove();
       // Check waits while the phone keyboard is still composing a character: the letters typed so far are not the answer
       const t = $('.typed', el); let composing = false; t.focus(); go.disabled = true;
@@ -798,7 +792,7 @@ const STEPS = {
     keypad(st, w, el, foot, blank, (ok, at, mine) => judge(ok, foot, ok ? [{ s }] : gloss(w, at) + full([{ s, fix: [i], fixc: { i, at } }]), { voice: plain(s), mine })); if (aloud) voice(el, plain(s));
   },
   spell(st, w, el, foot) {
-    el.innerHTML = `${ask('Write this in Chinese')}<div class="stim mid"><p class="qq big">${esc(w.g)}</p><div class="gap live solo" lang="zh-CN"></div></div>`;
+    el.innerHTML = `${ask('Type this in Chinese')}<div class="stim mid"><p class="qq big">${esc(w.g)}</p><div class="gap live solo" lang="zh-CN"></div></div>`;
     keypad(st, w, el, foot, $('.solo', el), (ok, fix, mine) => judge(ok, foot, gloss(w, fix) + full([{ s: st.s || w.s }]), { voice: w.w, mine }));
   },
   // Before a word made of characters already met is taught: what might it mean? Never counted, never wrong on the record.
@@ -838,6 +832,7 @@ const STEPS = {
     const head = () => { const h = $('.wordhead h2', el); if (h) h.innerHTML = [...w.w].map(c => hid(c) ? `<i class="hidc${c === cs[at] ? ' wr-now' : ''}"></i>` : esc(c)).join(''); $('#ink', el)?.setAttribute('aria-label', `Writing pad for ${cs[at]}${cs.length > 1 ? `, character ${at + 1} of ${cs.length}` : ''}`); };
     // The Writing stop takes one character through stages (exercises.js, WRITING): watch, trace, fade, memory; then the word in its sentence.
     const sg = st.stage, part = sg && sg !== 'word' && run.unit.chars.find(x => x.c === st.c), own = sg !== 'word' ? null : st.s?.i >= 0 ? st.s : w.s.i >= 0 ? w.s : null, sent = own?.t.some((t, i) => i !== own.i && !isPunct(t)) ? own : null;   // (a line that is only the word again helps nobody)
+    // teach before asking: the first time a character is written, anywhere, its strokes draw themselves first. A touch goes straight to writing
     const title = { trace: 'Trace the character', fade: 'Write it as the outline fades', memory: 'Write it from memory', word: 'Write the word from memory' }[sg];
     el.innerHTML = `${ask(title || (cs.length > 1 ? 'Write the word' : 'Write the character'))}${sent ? `<div class="wsent"><div>${line(sent, { hide: sent.i })}</div><p class="en">${esc(sent.e)}</p></div>` : ''}<div class="wordhead wr-head">${w.w.length > 1 ? '<h2 lang="zh-CN"></h2>' : ''}<p class="gl">${esc(brief(w.g))}</p>${say(read1(w.w, w.p))}</div>${part ? `<p class="cparts"><span><b lang="zh-CN">${esc(part.a)}</b> ${esc(part.ag)}</span><i>+</i><span><b lang="zh-CN">${esc(part.b)}</b> ${part.bg ? esc(part.bg) : `sounds like ${esc(part.bp)}`}</span></p>` : ''}
       <div class="pad"><svg class="grid" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0v100M0 50h100M0 0l100 100M100 0 0 100"/></svg><div id="ink"></div><button class="wr-re" aria-label="Start again" hidden>${icon('redo')}</button></div>`;
@@ -850,7 +845,7 @@ const STEPS = {
       // the whole square stands where the answer will not cover it (css/touch.css, is-write), so it keeps its place when the answer comes. On a short screen it is smaller, or, at the last, only above the buttons
       const sq = box.parentNode, top = sq.getBoundingClientRect().top, room = Math.min(foot.getBoundingClientRect().top - top - 8, Math.max(170, innerHeight - 250 - top)); if (room < sq.offsetWidth) sq.style.width = Math.max(150, room) + 'px';
       const dark = getComputedStyle(document.body).color, px = box.clientWidth;
-      const quiz = () => hw.quiz({ onComplete: d => {
+      const quiz = () => { const a = $('.ask', el) || $('.pwhat', el); if (a && a.dataset.t) { a.textContent = a.dataset.t; delete a.dataset.t; } return hw.quiz({ onComplete: d => {
         slips += d.totalMistakes;
         if (at < cs.length - 1) return setTimeout(() => { if (!box.isConnected || foot.classList.contains('result')) return; at++; head(); make(); }, 650);
         // tracing and writing over the fading outline are practice: nothing is marked, the next step follows
@@ -861,9 +856,10 @@ const STEPS = {
         judge(true, foot, gloss(w), { retry: false, voice: w.w, title: slips ? '' : 'Every stroke right' });
         // only an answer taller than that moves it: what was written stays in view
         requestAnimationFrame(() => { const p = box.parentNode, r = p.getBoundingClientRect(), top = Math.max(...$$('.wordhead,.cparts,.wsent', el).map(x => x.getBoundingClientRect().bottom)) + 12, end = innerHeight - foot.offsetHeight - 14, k = Math.max(.4, Math.min(1, (end - top) / r.height)); if (r.bottom <= end + 1) return; p.style.cssText += `;transition:transform .55s cubic-bezier(.22,1,.36,1);transform:translateY(${Math.min(0, (top + end) / 2 - r.top - r.height / 2)}px) scale(${k})`; });
-      }, onCorrectStroke: d => { re.hidden = !d.strokesRemaining; if (sg === 'fade' && d.strokesRemaining <= Math.ceil((d.strokeNum + 1 + d.strokesRemaining) / 2)) hw.hideOutline(); } });
+      }, onCorrectStroke: d => { re.hidden = !d.strokesRemaining; if (sg === 'fade' && d.strokesRemaining <= Math.ceil((d.strokeNum + 1 + d.strokesRemaining) / 2)) hw.hideOutline(); } }); };
       const live = run.i;
-      const make = () => { box.innerHTML = ''; hw = HW.create(box, cs[at], { width: px, height: px, padding: px * .06, charDataLoader: (c, ok) => ok(run.ink[c]), showCharacter: false, strokeAnimationSpeed: 1.8, delayBetweenStrokes: 220, showOutline: sg !== 'memory' && sg !== 'word', strokeColor: dark, outlineColor: 'rgba(136,136,136,.3)', drawingColor: dark, drawingWidth: 22, highlightColor: '#ba163f', showHintAfterMisses: sg === 'trace' ? 1 : 2, markStrokeCorrectAfterMisses: 4, leniency: sg === 'trace' ? 2.1 : 1.8 }); if (sg === 'trace') demo(); else quiz(); };
+      const strokes = c => run.ink[c]?.strokes?.length || 8, shown = () => new Set(localStorage.getItem('yunhai.strokes') || ''), keep = c => { try { localStorage.setItem('yunhai.strokes', [...shown().add(c)].join('')); } catch { } };
+      const make = () => { box.innerHTML = ''; hw = HW.create(box, cs[at], { width: px, height: px, padding: px * .06, charDataLoader: (c, ok) => ok(run.ink[c]), showCharacter: false, strokeAnimationSpeed: 1.8 * Math.max(1, strokes(cs[at]) / 7), delayBetweenStrokes: Math.min(220, 1100 / strokes(cs[at])), showOutline: sg !== 'memory' && sg !== 'word', strokeColor: dark, outlineColor: 'rgba(136,136,136,.3)', drawingColor: dark, drawingWidth: 22, highlightColor: '#ba163f', showHintAfterMisses: sg === 'trace' ? 1 : 2, markStrokeCorrectAfterMisses: 4, leniency: sg === 'trace' ? 2.1 : 1.8 }); if (sg === 'trace' || !shown().has(cs[at])) { const a = $('.ask', el) || $('.pwhat', el); if (a) { a.dataset.t = a.textContent; a.textContent = 'Watch, then write'; } keep(cs[at]); demo(); } else quiz(); };
       make();
       $('.eye', foot).onclick = () => demo();
       // the strokes are shown once; a touch on the pad ends the showing and the writing begins
@@ -1026,7 +1022,7 @@ const STEPS = {
       $('.tf', foot).onclick = e => { const x = e.target.closest('button'); if (!x) return; tell(!!x.dataset.a, false); next(); };
     };
     foot.innerHTML = `<button class="btn ${mic ? 'soft skip2' : 'main'} go">${mic ? 'I can’t speak now' : 'Show the answer'}</button>`; $('.go', foot).onclick = () => { if (!mic && !mute) return self(); muteUntil = Date.now() + 9e5; reveal(); speak(text); b?.remove(); out.textContent = ''; cont(foot); };   // no voice just now: nothing is counted against the word, and the next ones do not ask again for a while
-    if (!mic) return;
+    if (!mic) return; showHow('speak', el, { after: 1200, ms: 1000, at: b, move: q => { b.style.scale = q ? 1 - .08 * q : ''; } });
     let ctl = null, fin = null, mine = '';
     b.onclick = async () => {
       if (ctl) return fin.abort();   // tapped again: that was it, check it
@@ -1113,7 +1109,7 @@ async function endPart(r, of, medal) {
     <footer class="foot endf yf-foot">${nx ? `<a class="btn main go" href="#${nx}"><span><b>${more ? 'Another round' : esc(medal ? v.en : p.name)}</b>${more ? '' : `<small class="num">${Math.max(1, Math.round(p.left))} min</small>`}</span></a><a class="yf-done" data-back href="#learn">Done</a>` : '<a class="btn main go" data-back href="#learn">Done</a>'}</footer>`;
   run = null; settled(); scrollTo(0, 0); sfxReset('right'); sfx(medal ? 'medal' : 'done');
   // the learner's own voice, and the line that comes next. A chapter ends on one page: nothing opens over it by itself
-  $('.yf-own')?.addEventListener('click', () => thenScene(u)); if (!r.deck) offer(u, r.id); if (!medal) endLine(nx);
+  $('.yf-own')?.addEventListener('click', () => thenScene(u)); if (!r.deck) offer(u, r.id);
 }
 addEventListener('keydown', e => {
   if (!document.body.classList.contains('playing') || e.metaKey || e.ctrlKey || $('dialog[open]') || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;

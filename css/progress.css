@@ -60,14 +60,14 @@ body:has(.deck,.dend) #snack,.playing #snack{bottom:max(20px,env(safe-area-inset
 .xp-hero{text-align:center}.xp-hero span{display:flex;justify-content:center;align-items:center;gap:5px;font-size:var(--t-md);font-weight:500;color:var(--ink2)}.xp-hero .ic{width:20px;height:20px;color:var(--gold)}
 .xp-hero b{display:block;font-size:clamp(72px,23vw,104px);line-height:1;font-weight:500;letter-spacing:-.06em}
 .xp-week{padding:14px 14px 14px}
-.xw-bars{display:grid;grid-template-columns:repeat(7,1fr);height:176px;margin-top:4px}.xw-bars.f{animation:resf var(--d-base) var(--ease)}.xw-bars.b{animation:resb var(--d-base) var(--ease)}
+.xw-bars{display:grid;grid-template-columns:repeat(7,1fr);height:150px;margin-top:4px}.xw-bars.f{animation:resf var(--d-base) var(--ease)}.xw-bars.b{animation:resb var(--d-base) var(--ease)}
 .xw-bars button{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px;height:100%;font-size:var(--t-xs);color:var(--muted)}
 .xw-bars b{font-weight:500;color:var(--ink2);opacity:0;transition:opacity var(--d-fast)}.xw-bars [aria-pressed=true] b,.xw-bars .now b{opacity:1}
 .xw-bars i{width:min(70%,30px);height:calc(var(--h)*(100% - 54px));min-height:5px;border-radius:9px;background:var(--ink);transform-origin:50% 100%;animation:rise var(--d-slow) var(--ease) calc(var(--k)*30ms) backwards;transition:opacity var(--d-fast)}
 .xw-bars .nil i{background:var(--fill2);animation:none}.xw-bars .now i{background:var(--gold)}.xw-bars .now.nil i{background:var(--fill2);box-shadow:inset 0 0 0 1.5px var(--gold)}.xw-bars .now span{color:var(--ink);font-weight:500}
 .xw-bars:has([aria-pressed=true]) button:not([aria-pressed=true]) i{opacity:.32}.xw-bars .later i{opacity:.5}
 .xw-bars button:focus-visible{outline-offset:-3px;border-radius:var(--r-sm)}
-.xc-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px}.xc-h b{font-weight:500;letter-spacing:-.01em;text-wrap:balance}.nodes .xc-h span{padding:0;flex:none;display:inline}.xc-h span{font-size:calc(14px*var(--ts));color:var(--ink2);white-space:nowrap}
+.xc-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 12px}.xc-h b{font-weight:500;letter-spacing:-.01em;text-wrap:balance}.nodes .xc-h span{padding:0;flex:none;display:inline}.xc-h span{font-size:calc(14px*var(--ts));color:var(--ink2);white-space:nowrap}
 .xc-bar{display:grid;grid-template-columns:repeat(var(--n,16),1fr);gap:3px;margin:14px 0 4px}.xc-bar i{height:8px;border-radius:3px;background:linear-gradient(90deg,var(--ink) calc(var(--p)*100%),var(--fill2) 0)}
 .xw-bars[hidden],.xw-none[hidden]{display:none}.xw-none{display:flex;align-items:center;gap:14px;margin-top:10px}.xw-none p{flex:1;margin-left:8px;color:var(--muted);text-wrap:pretty}
 /* wide screens: the figures stay put on the left, the detail scrolls on the right */
@@ -97,4 +97,4 @@ body:has(.deck,.dend) #snack,.playing #snack{bottom:max(20px,env(safe-area-inset
 /* the pane of these two pages: what has to be there, and the rest folded into its rows */
 .nodes>li>div.xp-course{display:block;padding:16px}.xp .xp-week{margin-bottom:12px}.xp .btn.xpgo{margin:20px 0}.kno{visibility:hidden}
 .xp-in{margin:0;padding:0 2px;list-style:none}.nodes .xp-in li{gap:14px;min-height:48px;padding:6px 0}.nodes .xp-in li>span{display:block;min-height:0;padding:0;color:var(--ink2)}.nodes .xp-in em{color:var(--muted);font-size:calc(14px*var(--ts))}
-.nodes .cal .cal-d li>span{display:block;min-height:0;padding:0}.nodes>li.skc>.opin{padding-top:0}.streak .todo{margin-bottom:12px}
+.skcal{padding:14px 18px 18px}.streak .todo{margin-bottom:12px}

@@ -28,7 +28,7 @@ for (const d of src) {
   });
   test(`${d.id}: taught before it is asked, and nothing asked twice`, () => {
     const met = new Set(list.filter(w => units.findIndex(u => u.id === w.u) < i).map(w => w.k)), before = {};
-    for (const n of nodes) { if (n.n === 'v') continue; for (const s of deal(n.n)) { if (s.type === 'word') met.add(s.k); else if (s.k && s.m !== 'open') assert.ok(met.has(s.k), `${n.n} asks for ${s.k} too early`); if (/^r|^k$/.test(n.n)) continue; for (const a of asks(s, unit, byKey)) { if (/^(wait|mist|socket|doors|gq):/.test(a)) continue; assert.ok(!before[a], `${a} in ${n.n} and ${before[a]}`); before[a] = n.n; } } }
+    for (const n of nodes) { if (n.n === 'v') continue; for (const s of deal(n.n)) { if (s.type === 'word') met.add(s.k); else if (s.k) assert.ok(met.has(s.k), `${n.n} asks for ${s.k} too early`); if (/^r|^k$/.test(n.n)) continue; for (const a of asks(s, unit, byKey)) { if (/^(wait|socket|doors|gq):/.test(a)) continue; assert.ok(!before[a], `${a} in ${n.n} and ${before[a]}`); before[a] = n.n; } } }
     for (const l of unit.lessons) for (const k of l.words) assert.ok(met.has(k), k);
   });
   // The first two stops of a word keep to its story. From the third on it is recalled in a line it has not been recalled in before (at Pictures a photograph keeps its own caption)
@@ -39,7 +39,7 @@ for (const d of src) {
   test(`${d.id}: the new steps carry all they need, and a wrong choice says why`, () => {
     for (const [n, q] of Object.entries(unit.design.q)) for (const s of q) {
       const ok = x => { assert.ok(x?.t?.length === x?.p?.length && x.e, `${n} ${s.type}: a line without pinyin or English`); x.t.forEach((t, i) => assert.equal(!x.p[i], isPunct(t), `${n}: ${t} in ${text(x)}`)); }, why = w => assert.ok(w && !/[\u4e00-\u9fff]{8}/.test(w) && w.length < 110, `${n} ${s.type}: ${w}`);
-      if (s.type === 'mist') { ok(s.s); assert.ok(s.h); if (s.m === 'pay') { assert.equal(s.o.length, 3); assert.equal(new Set(s.o).size, 3); assert.ok(q.some(x => x.m === 'open' && text(x.s) === text(s.s)), `${n}: paid without having been open`); } }
+     
       if (s.type === 'wait') { assert.ok(s.o.some(x => x.ok) && s.o.some(x => !x.ok) && s.o.length < 4); if (s.hear) ok(s.hear); for (const x of s.o) { ok(x.s); if (x.r) ok(x.r); assert.ok(x.e, 'the scene answers'); if (!x.ok) why(x.why); } }
       if (s.type === 'pull') assert.equal(s.of.map(x => x.z).join(''), s.w.w);
       if (s.type === 'wheel') { assert.ok(s.o.length > 2); for (const o of s.o) { ok(o.s); assert.equal(s.a.map(x => x ?? o.z).join(''), text(o.s).replace(/[。！？]$/, '')); } }
@@ -50,14 +50,11 @@ for (const d of src) {
       if (s.type === 'cloze' && s.opts) { assert.ok(s.opts.includes(byKey[s.k].w) && s.opts.length === 3); }
     }
   });
-  test(`${d.id}: a rule is told after its cases, a structure after it was turned`, () => {
-    for (const p of grammar.filter(p => p.u === d.id)) { const q = unit.design.q[p.n], g = q.findIndex(s => s.type === 'gram'); assert.ok(g > 0, p.n); assert.equal(q[g].gid, p.id); assert.ok(q.filter(s => s.gid === p.id).length > 3, p.n + ' has too little of its own point'); assert.ok(q.slice(g).some(s => s.gid && s.gid !== p.id) || p === grammar.find(x => x.id === 'de-result'), p.n + ' mixes in no older point'); }
+  test(`${d.id}: nothing is asked of a grammar point before its card, only turning a line comes before`, () => {
+    for (const p of grammar.filter(p => p.u === d.id)) { const q = unit.design.q[p.n], g = q.findIndex(s => s.type === 'gram'); assert.ok(g >= 0 && q.slice(0, g).every(s => ['wheel', 'hinge'].includes(s.type)), p.n); assert.equal(q[g].gid, p.id); assert.ok(q.filter(s => s.gid === p.id).length > 3, p.n + ' has too little of its own point'); assert.ok(q.slice(g).some(s => s.gid && s.gid !== p.id) || p === grammar.find(x => x.id === 'de-result'), p.n + ' mixes in no older point'); }
   });
   test(`${d.id}: two new words of one lesson that share a character are never offered together`, () => {
     for (const l of nodes.filter(n => /^l\d/.test(n.n))) { const ws = unit.lessons[l.n[1] - 1].words.map(k => byKey[k]); for (const a of ws) for (const b of ws) if (a !== b && [...a.w].some(c => b.w.includes(c))) for (const s of deal(l.n)) { const all = s.opts || s.ks || []; assert.ok(![[a.w, b.w], [a.g, b.g], [a.k, b.k]].some(([x, y]) => all.includes(x) && all.includes(y)), `${l.n} ${s.type}: ${a.w} and ${b.w}`); } }
-  });
-  test(`${d.id}: ends on a line nobody has understood yet, and the next chapter answers it`, () => {
-    const last = unit.design.q.s.at(-1); assert.equal(last.type + last.m, 'mistopen'); const nx = units[i + 1], first = stepsFor('l1', nx, byKey, ctx(5))[0]; assert.equal(first.type + first.m, 'mistpay'); assert.equal(first.o.length, 3);
   });
   test(`${d.id}: without sound no stop is left empty`, () => { for (const n of nodes) if (n.n !== 'v') assert.ok(deal(n.n).filter(s => !EAR.has(s.type)).length > 4, n.n); });
 }

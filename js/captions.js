@@ -1,0 +1,4 @@
+// The captions of the learner's own album page (js/album.js): what the page can say. 他 and 她 sound the same, so one recording speaks for both.
+export const WHO = { 朋友: ['我朋友', 'my friend'], 同学: ['我同学', 'my classmate'], 老师: ['我老师', 'my teacher'], 学生: ['我的学生', 'my student'] };
+export const TOO = { 朋友: { 老师: ['老师', 'a teacher'], 学生: ['学生', 'a student'] }, 同学: { 朋友: WHO.朋友, 老师: ['老师', 'a teacher'] }, 老师: { 朋友: WHO.朋友, 学生: ['学生', 'a student'] }, 学生: { 朋友: WHO.朋友, 老师: ['老师', 'a teacher'] } };
+export const captions = p => { const he = p.w === '她' ? 'She' : 'He'; return [p.r && [`${p.w}是${WHO[p.r][0]}。`, `${he}’s ${WHO[p.r][1]}.`], p.too && [`${p.w}也是${TOO[p.r][p.too][0]}。`, `${he}’s ${TOO[p.r][p.too][1]} too.`], p.cn != null && [`${p.w}${p.cn ? '' : '不'}是中国人。`, `${he}’s ${p.cn ? '' : 'not '}Chinese.`]].filter(Boolean); };

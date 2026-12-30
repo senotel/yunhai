@@ -12,7 +12,7 @@ import { course as road, face } from './camp.js';
 import { liveSets, keyOf, newSetBtn } from './sets.js';
 import { $, $$, D, main, esc, seg, openSheet, closeSheet, starred, dueCards, token, starBtn } from './core.js';
 
-const COUNTS = [10, 20, 30, 50, 0];
+export const COUNTS = [10, 20, 30, 50, 0];
 let tab = 'you', unit = 1;
 const met = () => Object.keys(state.cards).filter(k => D.byKey[k]);
 // remembered (or gone over in a lesson) today: not asked again before tomorrow
@@ -55,7 +55,7 @@ export function reviewPage(route) {
   main.innerHTML = `<div class="page subp picker rvp">${top('Flashcards', { back: '#cloud', right: `<button class="ib rset" aria-haspopup="dialog" aria-label="How the cards ask">${icon('gear')}</button>` })}${seg('What to review', 'rvt', [['you', 'For you'], ['chap', 'Chapters'], ['sets', 'Your sets']], tab)}<div class="rvb"></div>
     <footer class="pf one"><button class="btn main begin"></button></footer></div>`;
   const body = $('.rvb'), all = road().outline, outline = () => all.find(x => x.n === unit) || all[0];
-  const row = (id, pic, name, n, more = '') => `<li data-id="${esc(id)}"><div class="ur"><button class="un">${pic}<span><b>${esc(name)}</b></span>${id === 'due' ? bdg(n) : `<em class="num">${n.toLocaleString('en')}</em>`}</button>${more}${box(id)}</div></li>`;
+  const row = (id, pic, name, n, more = '') => `<li data-id="${esc(id)}"><div class="ur"><button class="un">${pic}<span><b>${esc(name)}</b>${id[1] === ':' ? `<small class="num">${n} ${n === 1 ? 'word' : 'words'}</small>` : ''}</span>${id === 'due' ? bdg(n) : id[1] === ':' ? '' : `<em class="num">${n.toLocaleString('en')}</em>`}</button>${more}${box(id)}</div></li>`;
   const draw = () => {
     if (tab === 'you') body.innerHTML = `<ul class="units">${YOU.map(([id, t, ic]) => [id, t, ic, left(id).length]).filter(x => x[3]).map(([id, t, ic, n]) => row(id, `<i class="sq">${icon(ic)}</i>`, t, n)).join('')}</ul>`;
     else if (tab === 'chap') body.innerHTML = `<div class="srow">${all.length > 1 ? `<button class="drop sect"><span>${esc(outline().en)}</span>${icon('down')}</button>` : `<b class="sect1">${esc(outline().en)}</b>`}<button class="btn soft small all"></button></div>

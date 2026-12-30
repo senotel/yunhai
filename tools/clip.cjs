@@ -13,8 +13,8 @@ const LOOK = () => {
       const T = q.top + p.clientTop, B = T + p.clientHeight, L = q.left + p.clientLeft, R = L + p.clientWidth;
       const rolls = /auto|scroll/.test(c.overflowY) && p.scrollHeight > p.clientHeight + 1, rollx = /auto|scroll/.test(c.overflowX) && p.scrollWidth > p.clientWidth + 1;
       if (cy && !runY && ((!rolls || p.scrollTop < 1) && box.t < T - .6 && box.b > T || !rolls && box.b > B + .6 && box.t < B)) out.add(`${state} CUT ${box.t < T ? 'top ' + (T - box.t).toFixed(1) : 'bottom ' + (box.b - B).toFixed(1)}: ${nm(e)} by ${nm(p)}`);
-      if (cx && !run && !p.matches('.cdial') && ((!rollx || p.scrollLeft < 1) && box.l < L - .6 && box.r > L || !rollx && box.r > R + .6 && box.l < R)) out.add(`${state} CUT ${box.l < L ? 'left ' + (L - box.l).toFixed(1) : 'right ' + (box.r - R).toFixed(1)}: ${nm(e)} by ${nm(p)}`);
-      if (rolls) runY = true; if (rollx || p.matches('.cdial')) run = true;   // a row that rolls sideways runs off the screen on purpose
+      if (cx && !run && ((!rollx || p.scrollLeft < 1) && box.l < L - .6 && box.r > L || !rollx && box.r > R + .6 && box.l < R)) out.add(`${state} CUT ${box.l < L ? 'left ' + (L - box.l).toFixed(1) : 'right ' + (box.r - R).toFixed(1)}: ${nm(e)} by ${nm(p)}`);
+      if (rolls) runY = true; if (rollx) run = true;   // a row that rolls sideways runs off the screen on purpose
     }
   };
   const all = [...document.querySelectorAll('button,a[href],summary,[role=button],.sq,.tick,.photo')].filter(e => !e.closest('svg'));

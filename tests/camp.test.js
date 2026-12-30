@@ -12,10 +12,10 @@ test('no word is asked before it is taught, on its own or in a sentence', () => 
     const known = new Set([...before.map(w => w.w), ...(before.length ? ['林月', '林森'] : [])]);   // the two people of the course: every character of their names is in the introduction
     const need = (s, at) => { for (const w of s.t.filter(han)) if (![...w].every(x => [...known].join('').includes(x))) bad.push(at + ' ' + w); };
     for (const s of c.stops) for (const q of s.q) {
-      const at = s.n + ' ' + q.type; if (q.type === 'mist' && q.m === 'open') continue;
+      const at = s.n + ' ' + q.type;
       if (q.type === 'word') { known.add(word.get(q.k).w); if (!q.bare) need(word.get(q.k).s, at); continue; }
       for (const k of [q.k, ...(q.ks || [])]) if (k) need({ t: [word.get(k).w] }, at);
-      if (q.s?.t && q.m !== 'open') need(q.s, at);   // a line may be only sound once: when it opens the stop
+      if (q.s?.t) need(q.s, at);
       if (q.type === 'wait') for (const x of [q.hear, ...q.o.flatMap(o => [o.s, o.r])]) if (x) need(x, at);
       if (q.type === 'pull') need({ t: [q.w.w] }, at);
       if (q.type === 'wheel') q.o.forEach(o => need(o.s, at));
@@ -31,15 +31,16 @@ test('no word is asked before it is taught, on its own or in a sentence', () => 
 test('every sentence, word and tone has its recording, usual and slow', () => {
   const packs = Array.from({ length: 18 }, (_, i) => Object.values(read(`data/voice${i}.json`))), has = t => packs.some(p => p.some(rows => rows.some(r => r[0] === t)));
   const rows = new Map(packs[17].flat().map(r => [r[0], r])), lack = [];
+  { const has = rows.has.bind(rows), get = rows.get.bind(rows), he = t => t.replaceAll('她', '他'); rows.has = t => has(he(t)); rows.get = t => get(he(t)); }
   for (const c of made) { for (const l of [...Object.values(c.lines), ...c.words.map(w => w.s), ...steps(c, 'wait').flatMap(q => [q.hear, ...q.o.flatMap(o => [o.s, o.r])]).filter(Boolean), ...steps(c, 'wheel').flatMap(q => q.o.map(o => o.s))]) if (!rows.has(say(l))) lack.push(say(l)); for (const s of c.stops) for (const q of s.q) { if (['tone', 'tune', 'flick'].includes(q.type) && !rows.has(q.s)) lack.push(q.s); if (q.type === 'pull') for (const z of [q.w.w, ...q.of.map(x => x.z)]) if (!rows.has(z)) lack.push(z); } for (const w of c.words) if (!has(w.w)) lack.push(w.w); }
   assert.deepEqual([...new Set(lack)], []);
 });
-test('chapters keep to the shape: ten stops of 10 to 13 steps, one story, a way in and a way out', () => {
+test('chapters keep to the shape: ten stops of 8 to 13 steps, one story, a way in and a way out', () => {
   const names = new Set();
   for (const c of made) {
     const ss = c.stops.filter(s => s.n !== 'z0'); assert.deepEqual(ss.map(s => s.n), ss.map((_, i) => 'z' + (i + 1))); assert.equal(ss.length, 10); assert.ok(c.out.endsWith('.'));
-    for (const s of ss) { const at = c.en + ' ' + s.t, T = s.q.map(q => q.type); assert.ok(!names.has(s.t), at); names.add(s.t); assert.ok(s.go && s.go.length <= 22 && s.job, at); assert.ok(T.length >= 10 && T.length <= 13, at); T.forEach((t, i) => assert.ok(!i || t !== T[i - 1], `${at}: ${t} twice`));
-      assert.equal(T[0], 'arrive'); const m = s.q.filter(q => q.type === 'mist'); assert.ok(!m.length || m.length === 2 && s.q[1] === m[0] && m[0].m === 'open' && s.q.at(-1) === m[1] && m[1].m === 'pay' && say(m[0].s) === say(m[1].s) && new Set(m[1].o).size === 3, at + ': opens and ends as the same voice');
+    for (const s of ss) { const at = c.en + ' ' + s.t, T = s.q.map(q => q.type); assert.ok(!names.has(s.t), at); names.add(s.t); assert.ok(s.go && s.go.length <= 22 && s.job, at); assert.ok(T.length >= 8 && T.length <= 13, at); T.forEach((t, i) => assert.ok(!i || t !== T[i - 1], `${at}: ${t} twice`));
+      assert.equal(T[0], 'arrive');
       const drawn = new Set(s.q.filter(q => q.type === 'write').map(q => q.c)).size; assert.ok(drawn <= (['Ink', 'Your name on the glass'].includes(s.t) ? 2 : 1), at); }
     // the parts: each has a name, and its last stop says what the learner can say now, with words of their own
     const at = c.parts.map(p => c.stops.findIndex(s => s.n === p[0])); assert.equal(at[0], 0); assert.ok(at.length >= 2 && at.length <= 4); assert.deepEqual(c.stops.map((s, i) => s.can ? i : -1).filter(i => i >= 0), [...at.slice(1).map(i => i - 1), c.stops.length - 1]); for (const s of c.stops) if (s.can) assert.ok(s.can.length > 1 && s.can.every(x => x.t && x.e));
@@ -68,6 +69,7 @@ test('old scenes, where a chapter still has them, have one right answer first', 
 test('the course page says how many chapters there really are', () => { assert.equal(+txt('js/paths.js').match(/S\('Base Camp'.*chapters: (\d+)/)[1], D.chapters.length); });
 test('one voice says everything in Base Camp, down to the parts of a word', () => {
   const rows = new Set(read('data/voice17.json').camp.map(r => r[0])), lack = [];
+  { const has = rows.has.bind(rows); rows.has = t => has(t.replaceAll('她', '他')); }   // he and she sound the same: one recording
   for (const c of made) { for (const w of c.words) if (!rows.has(w.w)) lack.push(w.w); for (const v of Object.values(c.shows)) for (const [z, p] of v.i) { const t = v.as === 'tones' ? p : z.endsWith('好') && z !== '好' ? z + '！' : z; if (!rows.has(t)) lack.push(t); } }
   for (const c of made) for (const s of Object.values(c.slots || {})) for (const t of [s.qs, ...s.o.map(o => o[3]), ...(s.me ? [s.a.slice(0, s.a.findIndex(r => !r[0])).map(r => r[0]).join('')] : [])]) if (!rows.has(t)) lack.push(t);
   assert.deepEqual([...new Set(lack)], []);
@@ -89,4 +91,14 @@ test('the plan of HSK 1: every chapter is there under its name, and its line use
 test('Progress and the dictionary give the same number of words for every HSK level', async () => {
   const src = fs.readFileSync(new URL('../js/progress-tab.js', import.meta.url), 'utf8').match(/ENTRIES = \{([^}]*)\}/)[1], E = Object.fromEntries(src.split(',').map(x => x.split(':').map(y => y.trim().replace(/'/g, '')))), s = JSON.parse(fs.readFileSync(new URL('../data/dict/c0.json', import.meta.url))).starts;
   ['1', '2', '3', '4', '5', '6', '7-9'].forEach((k, i) => assert.equal(+E[k], s[i + 1] - s[i], k));
+});
+test('the red thread: each photo adds one person with 的, and every line of it is recorded', () => {
+  const rows = new Set(read('data/voice17.json').camp.map(r => r[0])); let n = 0;
+  for (const c of made) for (const q of steps(c, 'chain')) { n++; assert.ok(q.of.length > 2); q.of.forEach((x, i) => { assert.ok(rows.has(x.z) && rows.has('~' + x.z), x.z); if (i) assert.ok(x.z.startsWith(q.of[i - 1].z + '的'), x.z); assert.equal(x.t.join(''), x.z); }); }
+  assert.ok(n);
+});
+test('a page of one’s own: whatever is picked, the captions are lines of the chapter, with their own English', async () => {
+  const { captions } = await import('../js/captions.js'), c = made.find(c => steps(c, 'page').length), by = new Map(Object.values(c.lines).map(l => [l.t.join(''), l.e])); let n = 0;
+  for (const w of ['他', '她']) for (const r of ['朋友', '同学', '老师', '学生']) for (const too of { 朋友: ['老师', '学生'], 同学: ['朋友', '老师'], 老师: ['朋友', '学生'], 学生: ['朋友', '老师'] }[r]) for (const cn of [true, false]) for (const [z, e] of captions({ w, r, too, cn })) { n++; assert.equal(by.get(z), e, z); }
+  assert.equal(n, 96); assert.equal(captions({ src: 'x' }).length, 0);
 });

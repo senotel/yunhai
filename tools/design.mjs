@@ -64,6 +64,7 @@ for (const src of sources()) {
   unit.design = { q, ...(src.upto ? { upto: src.upto } : {}), ...(src.pic ? { pic: src.pic } : {}), home: Object.fromEntries(Object.entries(src.home || {}).map(([k, s]) => [k, sentence(s, k)])) };
   Object.assign(ou, { names: src.names, parts: src.parts, can: Object.fromEntries(Object.entries(src.can).map(([n, l]) => [n, l.map(([en, s]) => ({ s: sentence(s), en }))])), out: src.out, steps: Object.fromEntries(Object.entries(q).map(([n, l]) => [n, l.length])) });
   if (src.road) { ou.g = src.road.map(([n, at]) => ({ ...ou.g.find(g => g.n === n), at })); for (const [n, at] of src.road) grammar.points.find(p => p.u === src.id && p.n === n).at = at; const ps = grammar.points, i0 = ps.findIndex(p => p.u === src.id), mine = src.road.map(([n]) => ps.find(p => p.u === src.id && p.n === n)); ps.splice(i0, mine.length, ...mine); }
+  const later = themes.flatMap(t => t.units), nx = later[later.findIndex(u => u.id === src.id) + 1]; if (!src.next && nx) delete nx.before;   // (what an earlier version left there)
   let extra = []; if (src.next) { const to = themes.flatMap(t => t.units).find(u => u.id === src.next.id), { id, ...ns } = src.next; to.before = Object.fromEntries(Object.entries(ns).map(([n, l]) => [n, l.map(step)])); extra = Object.values(to.before).flat(); }
   all.push([src.id, [...Object.values(q).flat(), ...extra, ...Object.values(unit.design.home).map(s => ({ s })), ...Object.values(ou.can).flat()]]);
 }

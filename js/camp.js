@@ -18,6 +18,8 @@ import { wonders } from './wonders.js';
 import { sentence } from './sentence.js';
 import { meet, you } from './meet.js';
 import { wall } from './wall.js';
+import { album } from './album.js';
+import { seen, learned } from './show-how.js';
 
 export const PACK = 17;                                   // its recordings: data/voice17.json
 let got = null, data = null;
@@ -89,6 +91,7 @@ export const steps = k => ({
   ...sentence(k),
   ...meet(k, alive),
   ...wall(k),
+  ...album(k),
   begin(st, _, el, foot) {
     // under the introduction, and there for whoever closed it: the mark, and the way in again
     el.innerHTML = `<button class="bgagain" aria-label="Start the introduction"><i class="ymk" aria-hidden="true"></i></button><h1 class="bgmid">An introduction to Chinese</h1>`;
@@ -104,9 +107,9 @@ export const steps = k => ({
     const near = e => { const m = sv.getScreenCTM().inverse(), q = new DOMPoint(e.clientX, e.clientY).matrixTransform(m); let best = [1e9, p]; for (let i = 0; i <= 42; i++) { const v = Math.min(1, p + i * .012), c = tr.getPointAtLength(v * L), d = Math.hypot(c.x - q.x, c.y - q.y); if (d < best[0]) best = [d, v]; } return best; };
     const end = () => { on = false; hum?.stop(); hum = null; };
     sv.addEventListener('pointerdown', e => { if (full) { full = false; sv.classList.remove('sung'); put(0); } const [d] = near(e); if (d > 9) return; on = true; sv.setPointerCapture(e.pointerId); hum = singer(); put(p); });
-    sv.addEventListener('pointermove', e => { if (!on) return; for (const x of e.getCoalescedEvents?.().concat(e) || [e]) { const [d, v] = near(x); if (d < 9 && v > p) put(v); } if (p > .93) { end(); full = true; put(1); sv.classList.add('sung'); sfx('right'); speak(st.s); if ($('.skip2', foot)) k.cont(foot); } });
+    sv.addEventListener('pointermove', e => { if (!on) return; for (const x of e.getCoalescedEvents?.().concat(e) || [e]) { const [d, v] = near(x); if (d < 9 && v > p) put(v); } if (p > .93) { end(); full = true; learned('tune'); put(1); sv.classList.add('sung'); sfx('right'); speak(st.s); if ($('.skip2', foot)) k.cont(foot); } });
     for (const x of ['pointerup', 'pointercancel']) sv.addEventListener(x, end);
-    speak(st.s).then(() => { if (el.isConnected && !p) sv.classList.add('hint'); });
+    speak(st.s).then(() => { if (el.isConnected && !p && !seen('tune')) sv.classList.add('hint'); });
   },
   goal(st, _, el, foot) {
     const u = k.run().u;

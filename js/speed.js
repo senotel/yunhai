@@ -1,13 +1,12 @@
-// The voice speed: you hold the voice itself. The capsule shows the sound wave of the sample sentence and a lens of clear glass on it.
-// Slide, and the wave opens out or draws together around the finger exactly as much as the speech will: slow is wide, fast is tight.
-// Under the lens the wave stands taller. Every step is felt and heard, 1.0 more firmly. Let go, and the sentence is said while the wave
-// runs through the glass at that speed. A tap anywhere sends the lens there. Arrow keys work too.
+// The voice speed: a knob on the sound wave of the sample sentence. Slide, and the wave opens out or draws together as much
+// as the speech will: slow is wide, fast is tight. Every step is felt and heard, 1.0 more firmly. Let go, and the sentence is said while
+// the wave runs at that speed. A tap anywhere sends the knob there. Arrow keys work too.
 import { state, setOption } from './store.js';
 import { sfx } from './sfx.js';
 export const LOW = .7, HIGH = 1.3, STEP = .05, N = Math.round((HIGH - LOW) / STEP), PAD = 6;
 export const stepOf = v => Math.max(0, Math.min(N, Math.round(((+v || 1) - LOW) / STEP))), valueOf = i => +(LOW + i * STEP).toFixed(2);
 export const speedNow = () => valueOf(stepOf(state.opt.speed)), speedText = v => String(v).replace(/^(\d)$/, '$1.0') + '×';
-export const speedHTML = () => { const v = speedNow(); requestAnimationFrame(wake); return `<div class="spd" role="slider" tabindex="0" aria-label="Voice speed" aria-valuemin="${LOW}" aria-valuemax="${HIGH}" aria-valuenow="${v}" aria-valuetext="${v} times" style="--i:${stepOf(v)}"><b class="num">${speedText(v)}</b><div class="spt" aria-hidden="true"><canvas></canvas><i class="spl"></i></div><i class="spn" aria-hidden="true"></i></div>`; };
+export const speedHTML = () => { const v = speedNow(); requestAnimationFrame(wake); return `<div class="spd" role="slider" tabindex="0" aria-label="Voice speed" aria-valuemin="${LOW}" aria-valuemax="${HIGH}" aria-valuenow="${v}" aria-valuetext="${v} times" style="--i:${stepOf(v)}"><b class="num">${speedText(v)}</b><div class="spt" aria-hidden="true"><canvas></canvas><i class="spl"></i></div></div>`; };
 
 /* ---------- the wave ---------- */
 // 慢慢来，不着急 (Take your time, no rush): six syllables, each a swell of its own loudness and length, with a breath after the first three
@@ -65,7 +64,7 @@ addEventListener('pointermove', e => {
   let q = e.clientX - g.l - g.pad - g.grab; const over = q < 0 ? q : q > g.run ? q - g.run : 0; q = Math.max(0, Math.min(g.run, q)) + Math.sign(over) * Math.min(9, Math.sqrt(Math.abs(over)) * 1.3);   // past the end it gives a little, like a spring
   const dt = Math.max(1, e.timeStamp - g.t); g.v = g.v * .6 + (e.clientX - g.px) / dt * .4; g.px = e.clientX; g.t = e.timeStamp;
   const s = still() ? 0 : Math.min(.1, Math.abs(g.v) * .07), f = Math.max(0, Math.min(N, q / g.run * N)), k = Math.round(f);
-  g.p.lens.style.transform = `translate3d(${(q - g.run * g.from / N).toFixed(1)}px,0,0) scale(${(1.06 + s).toFixed(3)},${(1.06 - s * .6).toFixed(3)})`; wave(g.el).f = f;
+  g.p.lens.style.transform = `translate3d(${(q - g.run * g.from / N).toFixed(1)}px,0,0) scale(${(1 + s).toFixed(3)},1)`; wave(g.el).f = f;
   if (k !== g.i) { g.i = k; show(g.el, g.p, k); sfx('tick'); try { navigator.vibrate?.(valueOf(k) === 1 ? 14 : 5); } catch { /* not allowed here */ } }
 }, { passive: true });
 const end = e => {

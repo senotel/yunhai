@@ -119,21 +119,47 @@
  "q": {
   "l1": [
    {
-    "type": "mist",
-    "m": "open",
-    "h": "Someone is at the hutong door",
-    "s": "姥姥，我回来看望您了！"
+    "type": "wait",
+    "art": "station",
+    "q": "An old man takes the station steps slowly. You’re in a hurry.",
+    "o": [
+     {
+      "s": "您慢点儿，我先走了。",
+      "ok": 1,
+      "e": "He nods and lets you pass."
+     },
+     {
+      "s": "您快点儿，我在前面等您。",
+      "r": "慢 点儿#2 ， 慢 点儿#2 ！ = Careful, careful!",
+      "e": "He hurries, and nearly drops his bag.",
+      "why": "快点儿 tells him to hurry up. To someone older, say 您慢点儿."
+     }
+    ]
    },
    {
     "type": "word",
     "k": "姥姥"
    },
    {
-    "type": "mist",
-    "m": "open",
-    "h": "Chen Hao is on the phone",
-    "s": "我去看望外公。",
-    "quiet": 1
+    "type": "pull",
+    "h": "Outside the family",
+    "w": {
+     "w": "外公",
+     "p": "wàigōng",
+     "e": "mom’s dad"
+    },
+    "of": [
+     {
+      "z": "外",
+      "p": "wài",
+      "e": "outside"
+     },
+     {
+      "z": "公",
+      "p": "gōng",
+      "e": "old man"
+     }
+    ]
    },
    {
     "type": "word",
@@ -153,18 +179,6 @@
     "k": "外公"
    },
    {
-    "type": "mist",
-    "m": "pay",
-    "h": "Where is Chen Hao going?",
-    "s": "我去看望外公。",
-    "o": [
-     "I’m going to visit my grandpa.",
-     "I’m going to call my grandpa.",
-     "I’m going shopping with my grandpa."
-    ],
-    "quiet": 1
-   },
-   {
     "type": "cloze",
     "k": "姥姥",
     "s": "去姥姥家的火车票买到了吗？",
@@ -179,14 +193,9 @@
     "k": "看望"
    },
    {
-    "type": "cloze",
-    "k": "外公",
-    "s": "外公做的鱼最好吃。",
-    "opts": [
-     "外公",
-     "姥姥",
-     "爸爸"
-    ]
+    "type": "word",
+    "k": "亲切",
+    "s": "新老师说话很亲切，学生们一点儿也不紧张。"
    },
    {
     "type": "wait",
@@ -210,29 +219,13 @@
     "quiet": 1
    },
    {
-    "type": "word",
-    "k": "亲切",
-    "s": "新老师说话很亲切，学生们一点儿也不紧张。"
-   },
-   {
-    "type": "pull",
-    "h": "Outside the family",
-    "w": {
-     "w": "外公",
-     "p": "wàigōng",
-     "e": "mom’s dad"
-    },
-    "of": [
-     {
-      "z": "外",
-      "p": "wài",
-      "e": "outside"
-     },
-     {
-      "z": "公",
-      "p": "gōng",
-      "e": "old man"
-     }
+    "type": "cloze",
+    "k": "外公",
+    "s": "外公做的鱼最好吃。",
+    "opts": [
+     "外公",
+     "姥姥",
+     "爸爸"
     ]
    },
    {
@@ -266,17 +259,6 @@
      "亲切",
      "客气",
      "安静"
-    ]
-   },
-   {
-    "type": "mist",
-    "m": "pay",
-    "h": "The same voice at the door",
-    "s": "姥姥，我回来看望您了！",
-    "o": [
-     "Grandma, I’ve come back to see you!",
-     "Grandma, are you coming to see me?",
-     "Grandpa, I’ve come to pick you up!"
     ]
    }
   ],
@@ -385,12 +367,6 @@
    }
   ],
   "l2": [
-   {
-    "type": "mist",
-    "m": "open",
-    "h": "She has to see you first",
-    "s": "我的宝贝回来了！快让我看看。"
-   },
    {
     "type": "word",
     "k": "宝贝"
@@ -567,17 +543,6 @@
      }
     ],
     "pic": "亲人"
-   },
-   {
-    "type": "mist",
-    "m": "pay",
-    "h": "What she called you",
-    "s": "我的宝贝回来了！快让我看看。",
-    "o": [
-     "My darling is back! Quick, let me look at you.",
-     "My darling, come back soon! I’ll watch for you.",
-     "My brother is back! Quick, let him in."
-    ]
    }
   ],
   "p2": [
@@ -768,13 +733,6 @@
   ],
   "g1": [
    {
-    "type": "mist",
-    "m": "open",
-    "h": "Wipe the cloud away",
-    "s": "有点儿累，我好不容易才买到票。",
-    "quiet": 1
-   },
-   {
     "type": "wheel",
     "need": 3,
     "a": [
@@ -864,18 +822,6 @@
     "type": "gq",
     "gid": "de-result",
     "s": "大家饿得走不动了。"
-   },
-   {
-    "type": "mist",
-    "m": "pay",
-    "h": "What did Lin Xiaoyu say?",
-    "s": "有点儿累，我好不容易才买到票。",
-    "o": [
-     "A little tired. I had a hard time getting a ticket.",
-     "A little tired. I couldn’t get a ticket in the end.",
-     "Not tired at all. The ticket was easy to get."
-    ],
-    "quiet": 1
    }
   ],
   "r1": [
@@ -1023,12 +969,12 @@
     "a": {
      "w": "看望",
      "p": "kànwàng",
-     "e": "to visit"
+     "e": "to visit a person"
     },
     "b": {
      "w": "参观",
      "p": "cānguān",
-     "e": "to visit"
+     "e": "to look around a place"
     },
     "items": [
      {
@@ -1151,12 +1097,6 @@
   ],
   "l3": [
    {
-    "type": "mist",
-    "m": "open",
-    "h": "Who can’t stand still?",
-    "s": "新郎穿着黑色的衣服，紧张地站在门口。"
-   },
-   {
     "type": "word",
     "k": "婚礼"
    },
@@ -1197,33 +1137,12 @@
     ]
    },
    {
-    "type": "mist",
-    "m": "open",
-    "h": "The music starts",
-    "s": "听，音乐响了！新人进来了！",
-    "pic": "新人",
-    "quiet": 1
-   },
-   {
     "type": "word",
     "k": "新人"
    },
    {
     "type": "meaning",
     "k": "新郎"
-   },
-   {
-    "type": "mist",
-    "m": "pay",
-    "h": "Who just came in?",
-    "s": "听，音乐响了！新人进来了！",
-    "o": [
-     "Listen, the music! The bride and groom are coming in!",
-     "Listen, the music! The new singer is coming in!",
-     "The music has stopped. The bride and groom are leaving."
-    ],
-    "pic": "新人",
-    "quiet": 1
    },
    {
     "type": "cloze",
@@ -1308,17 +1227,6 @@
     ],
     "pic": "新人",
     "quiet": 1
-   },
-   {
-    "type": "mist",
-    "m": "pay",
-    "h": "The man at the door",
-    "s": "新郎穿着黑色的衣服，紧张地站在门口。",
-    "o": [
-     "Dressed in black, the groom stood nervously at the door.",
-     "Dressed in black, the guest waited happily at the door.",
-     "The groom took off his black coat and stood by the window."
-    ]
    }
   ],
   "p3": [
@@ -1402,12 +1310,6 @@
    }
   ],
   "l4": [
-   {
-    "type": "mist",
-    "m": "open",
-    "h": "The groom takes your hand",
-    "s": "刚才他跟我握手，手上全是汗。"
-   },
    {
     "type": "word",
     "k": "新娘"
@@ -1561,17 +1463,6 @@
      "握手",
      "拥抱",
      "唱歌"
-    ]
-   },
-   {
-    "type": "mist",
-    "m": "pay",
-    "h": "What was wrong with that handshake?",
-    "s": "刚才他跟我握手，手上全是汗。",
-    "o": [
-     "When he shook hands with me just now, his hand was all sweaty.",
-     "When he shook hands with me just now, his hand was ice cold.",
-     "He wanted to shake my hand just now, but his hands were full."
     ]
    }
   ],
@@ -1748,6 +1639,10 @@
   ],
   "g2": [
    {
+    "type": "gram",
+    "gid": "shangqu"
+   },
+   {
     "type": "doors",
     "a": {
      "w": "上去",
@@ -1798,10 +1693,6 @@
      }
     ],
     "rule": "Look at the word before 上去. A word that moves goes up. 看 and 听 only say how it seems."
-   },
-   {
-    "type": "gram",
-    "gid": "shangqu"
    },
    {
     "type": "gq",
@@ -1870,6 +1761,10 @@
   ],
   "g3": [
    {
+    "type": "gram",
+    "gid": "you-lai"
+   },
+   {
     "type": "socket",
     "s": "今天的晚饭由我来做。",
     "i": "我",
@@ -1893,10 +1788,6 @@
       "why": "After 由 stands whoever does the work, and dumplings can’t cook."
      }
     ]
-   },
-   {
-    "type": "gram",
-    "gid": "you-lai"
    },
    {
     "type": "gq",
@@ -2611,30 +2502,6 @@
     "type": "question",
     "from": "story",
     "n": 2
-   },
-   {
-    "type": "mist",
-    "m": "open",
-    "h": "Xiaoyu turns her head",
-    "s": "啊#2 ， 是 他 ！ = Ah, it was him!",
-    "quiet": 1
-   }
-  ]
- },
- "next": {
-  "id": "t1u2",
-  "l1": [
-   {
-    "type": "mist",
-    "m": "pay",
-    "h": "Who called at the wedding?",
-    "s": "是 邻居 王 大爷 ！ = It’s our neighbor, Uncle Wang!",
-    "o": [
-     "It’s our neighbor, Uncle Wang!",
-     "It’s the groom’s father!",
-     "It’s my old teacher, Mr. Wang!"
-    ],
-    "quiet": 1
    }
   ]
  },

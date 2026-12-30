@@ -49,7 +49,7 @@ export function setPage(id) {
       ${n ? `<p class="scount num">${sub(s)}</p>` : ''}
       ${edit ? '' : `<div class="sgo"><button class="btn main study" ${n ? '' : 'disabled'}>${d && d < n ? `Review ${d} due` : 'Study'}</button><div>${d && d < n ? `<button class="btn small studyall">Study all ${n}</button>` : ''}<button class="drop smode" aria-label="Mode"><em>${mode}</em>${icon('down')}</button></div></div>`}
       ${n ? `<ul class="nodes wl slist">${s.items.map(row).join('')}</ul>` : `<div class="blank">${icon('cards')}<h2>No cards yet</h2></div>`}
-      <button class="btn wide sadd">${icon('plus')}Add cards</button>
+      <button class="btn wide sadd${n ? '' : ' main'}">${icon('plus')}Add cards</button>
       ${edit ? `<button class="btn del wide sdel">Delete set</button>` : ''}</div>`;
     bind();
   };

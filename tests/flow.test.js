@@ -7,16 +7,9 @@ const any = new Proxy(function () {}, { get: (t, k) => k === Symbol.toPrimitive 
 globalThis.document ||= any; globalThis.matchMedia ||= () => ({ matches: false, addEventListener() {} });
 globalThis.addEventListener ||= () => {}; globalThis.localStorage ||= { getItem: () => null, setItem() {} };
 const read = f => JSON.parse(readFileSync(new URL('../' + f, import.meta.url)));
-const { lineFor, canOf, gainOf, noteOf, tookAll, long, when } = await import('../js/flow.js'), { PARTS } = await import('../js/minutes.js'), { NODES } = await import('../js/exercises.js');
+const { canOf, gainOf, noteOf, tookAll, long, when } = await import('../js/flow.js'), { PARTS } = await import('../js/minutes.js'), { NODES } = await import('../js/exercises.js');
 const camp = read('data/camp.json'), theme = read('data/theme1.json'), S = (...t) => ({ t }), DAY = 864e5, NOW = new Date(2026, 5, 10, 15).getTime();
 
-test('every stop of the first chapters has a line, with one of its own words in the mist', () => {
-  for (const u of camp.chapters.filter(c => c.stops)) for (const n of u.stops.filter(n => n.q.some(s => s.s?.t))) {
-    const l = lineFor(u, n); assert.ok(l, `${u.id} ${n.n}`); assert.ok(l.s.t.includes(l.s.t[l.hide]) && /\p{Script=Han}/u.test(l.s.t[l.hide]), `${u.id} ${n.n}: a word is hidden, not a mark`);
-  }
-  const u = theme.units[0], o = u.open[0].s, l = lineFor({}, NODES.find(n => n.n === 'l1'), { unit: u }); assert.equal(l.s, o);
-  assert.equal(lineFor({}, { n: 'c', type: 'cards' }, { unit: u }), null);
-});
 test('the end of a part lists real lines: the written ones first, else those the learner built there, each once', () => {
   const b1 = camp.chapters[0], at = PARTS.b1.map(p => b1.stops.findIndex(s => s.n === p[0])), all = b1.stops.flatMap(n => n.q.map(s => s.s)).filter(Boolean);
   at.forEach((a, i) => { const c = canOf(b1, b1.stops.slice(a, at[i + 1])); assert.ok(c.length && c.length <= 5, PARTS.b1[i][1]); assert.equal(new Set(c.map(x => x.s.t.join(''))).size, c.length); for (const x of c) assert.ok(x.s.t.length && (x.en || x.s.e || all.includes(x.s))); });

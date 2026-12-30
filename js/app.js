@@ -12,7 +12,7 @@ import { reviewPage } from './review.js';
 import { planPage } from './plan-page.js';
 import { learn as summit, home } from './path.js';
 import { FIRST } from './first-lesson.js';
-import { coursesPage, skeleton, closeBegin } from './courses.js';
+import { coursesPage, skeleton } from './courses.js';
 import { current, made } from './paths.js';
 import { needed, inCamp, load as camp } from './camp.js';
 import { weekPage, monthPage } from './week.js';
@@ -25,6 +25,7 @@ import './tag.js';
 import { tabAt } from './tabs.js';
 import { show } from './tab-badge.js';
 import { paintDisplay } from './display.js';
+import { start as loading } from './load.js';
 import { $, $$, D, main, loadCourse, nodeOf, dueCards, closeSheet, hidePop } from './core.js';
 import { turn, side } from './motion.js';
 import './touch-light.js';
@@ -91,7 +92,6 @@ function onBack() {
   if ($('#sheet').open) { closeSheet(); return 'stay'; }
   const langs = $('.lgp:not(.bye)'); if (langs) { langs.shut(); return 'stay'; }   // the list of languages (js/lang-pick.js)
   const film = $('.yr .yr-x, .opn .op-x'); if (film) { film.click(); return 'stay'; }
-  if (closeBegin()) return 'stay';
   if (document.body.classList.contains('playing')) return deckBack() || backOut();
   if (page === 'navigator') return navi?.navBack() ? 'stay' : 'learn';
   const at = /^discover\.make\.(\d)$/.exec(key); if (at) return +at[1] > 1 ? 'discover.make.' + (at[1] - 1) : 'discover';   // designing: one step back, nothing lost
@@ -105,11 +105,13 @@ function onBack() {
 }
 // a finished lesson, or one not begun, is not a page to come back to; one that is under way is
 const passing = h => { const [u, ...n] = h.split('.'); return (u === 'play' || !!(D.unit[u] && nodeOf(u + '.' + n.join('.')))) && !midway(); };
-const layered = () => !!$('.unf') || $('#sheet').open || $('#pick')?.open || !$('#pop').hidden || !!$('.cobegin') || document.body.classList.contains('playing');
+const layered = () => !!$('.unf') || $('#sheet').open || $('#pick')?.open || !$('#pop').hidden || document.body.classList.contains('playing');
 try { history.scrollRestoration = 'manual'; } catch { /* not supported */ }
 $$('#tabs a').forEach(a => a.insertAdjacentHTML('afterbegin', icon(a.dataset.i)));
 applyPrefs(); paintDisplay();
-loadCourse().then(() => needed() ? camp().catch(() => {}) : 0).then(() => {
+const bar = loading(); bar.to(.62);   // the program is here; next the course, then the first page
+loadCourse().then(() => { bar.to(.8); return needed() ? camp().catch(() => {}) : 0; }).then(() => {
+  bar.to(.92);
   // Landing on the app is always landing on Learn: a launch, a reload, or coming back after a while. Only a shared link keeps its place
   // (and the test scripts, which open one page after another).
   let keep = false; try { keep = !!sessionStorage.getItem('yh.keep'); sessionStorage.removeItem('yh.keep'); } catch { /* storage may be blocked */ }   // a new version was put in: same page
@@ -120,6 +122,6 @@ loadCourse().then(() => needed() ? camp().catch(() => {}) : 0).then(() => {
   const speech = () => import('./speech.js').then(m => m.ahead()), rest = [async () => offline(), () => DICT.keep(), () => import('./cloud-lex.js').then(m => m.loadLex()), () => import('./find.js').then(m => m.ready()), () => DICT.core(true), () => import('./cloud-explorer.js').then(m => m.load()), camp, DICT.ready,
     async () => { const [l, { C }] = await Promise.all([import('./langs.js'), import('./cloud-store.js')]); return l.ahead([C.mean, ...(C.langs || [])]); }];   // the learner's own languages
   setTimeout(async () => { for (const f of light ? [] : rest) try { await f(); } catch { /* the page that needs it asks again */ } idle(async () => { try { await speech(); if (!light) await DICT.ahead(); } catch { /* next time */ } }); }, 0);
-  ownCards(); filmWords(); start(location.hash, route, onBack, layered, passing); route();
+  ownCards(); filmWords(); start(location.hash, route, onBack, layered, passing); route(); requestAnimationFrame(() => bar.done());
   connect(() => { applyPrefs(); paintDisplay(); ownCards(); redraw(); });
-}).catch(e => { console.error(e); main.innerHTML = '<div class="page"><h1>The course didn’t load</h1><p>Check your connection, then reload the page.</p></div>'; });
+}).catch(e => { console.error(e); bar.done(); main.innerHTML = '<div class="page"><h1>The course didn’t load</h1><p>Check your connection, then reload the page.</p></div>'; });

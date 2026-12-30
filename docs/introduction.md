@@ -6,15 +6,15 @@ One idea runs through it: Chinese is a cloud, and you can clear it. The app is n
 
 | Scene | What the learner does | What it is for |
 |---|---|---|
-| 1 Mist | Hears a sentence, wipes the cloud off it, is asked what it means | Curiosity: a question that stays open until scene 6. Also the "before" of the before and after |
+| 1 First words | Hears a sentence and is told what it means | The target: a minute later they build this very sentence themselves |
 | 2 Tea | Puts leaves, a person and a tree together | Characters are made of pictures, not thousands of random lines |
 | 3 Drink | Carries the tea to the mouth in 喝 | The meaning of the character is felt, not told |
 | 4 Want | Taps 我, holds the heart in 想 | "I want": the two words every goal starts with |
 | 5 Ten seconds | Builds the sentence against a clock that cannot be lost | Proof of ability. A wrong tile only shakes; after ten seconds the clock turns into a tick |
 | 6 Again | Hears the first sentence again and picks its meaning | The result: their own time, words and speed. Never an invented number, and no "before" for someone who knew it |
 | 7 The wheel | Turns the end of the sentence | One pattern, many sentences: this grows by itself |
-| 8 A message | Slides through the HSK levels and watches a real message clear | Where it leads. The share is counted from the HSK 3.0 list; what opens at a level comes from js/ahead.js, with its sources there |
-| 9 A goal | Picks what for and when, holds to commit | A plan with a time in it. Holding draws the clouds together into the logo; letting go lets them drift back. "Not now" forms the logo too |
+| 8 Where it takes you | Slides through the HSK levels; every opportunity stays in sight above the slider and lights up at its level | Where it leads. Facts and sources: js/ahead.js |
+| 9 A goal | Picks what for and when, sets it with one tap | A plan with a time in it. The clouds then draw together into the logo. "Not now" forms the logo too |
 
 Then straight into the first lesson, with one stop already done.
 

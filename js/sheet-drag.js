@@ -33,7 +33,7 @@ export function tracker() {
 }
 // Should a sheet let go at offset y (px down) with speed v (px/s) leave? A flick is enough, and so is about a third of its height; a tall sheet
 // asks for no longer a pull than a short one.
-export const leaves = (y, v, h) => y > 0 && v > -120 && (y > 24 && v > 500 || v > 900 || y + project(v) * .5 > Math.min(h * .4, 240));
+export const leaves = (y, v, h) => y > 0 && v > -120 && (y > 24 && v > 500 || v > 900 || y + project(v) * .5 > Math.min(h * .33, 200));
 
 const scrollerOf = (el, root) => { for (; el && el !== root; el = el.parentElement) { if (el.scrollHeight > el.clientHeight + 1 && /auto|scroll/.test(getComputedStyle(el).overflowY)) return el; } return root; };
 

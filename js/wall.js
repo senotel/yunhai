@@ -7,6 +7,7 @@ import { $, $$, esc, plain } from './core.js';
 import { speak, ready } from './audio.js';
 import { sfx } from './sfx.js';
 import { me } from './meet.js';
+import { showHow } from './show-how.js';
 
 const KEY = 'yunhai.home'; let mem = null, got = null; try { mem = globalThis.localStorage || null; } catch {}
 // [code, English, 汉字, pinyin], or nothing yet
@@ -86,6 +87,7 @@ export const wall = k => ({
     let grip = null; t.addEventListener('pointerdown', e => { if (busy || on) return; grip = [e.clientX, e.clientY, 0]; t.setPointerCapture(e.pointerId); });
     t.addEventListener('pointermove', e => { if (!grip) return; const x = e.clientX - grip[0], y = e.clientY - grip[1]; if (Math.hypot(x, y) > 6) grip[2] = 1; if (grip[2]) { t.classList.add('drag'); put(x, y); const o = off(); hl.classList.toggle('near', Math.hypot(...o) < 74); } });
     const up = async e => { if (!grip) return; const moved = grip[2]; grip = null; hl.classList.remove('near'); if (!moved) { if (e.type === 'pointerup') into(); return; } if (Math.hypot(...off()) < 90) into(); else { await slide(0, 0, 260); t.classList.remove('drag'); } }; t.addEventListener('pointerup', up); t.addEventListener('pointercancel', up); t.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); into(); } });
-    wait(320).then(() => { if (el.isConnected && !on) speak(plain(st.a)); });
+    wait(320).then(() => { if (el.isConnected && !on) speak(plain(st.a)); }); let goes = null;
+    showHow('add', el, { after: 1500, at: t, move: q => { if (busy || on || grip) return; goes ||= off(); put(goes[0] * q * .75, goes[1] * q * .75); hl.classList.toggle('near', q > .8); } });
   }
 });

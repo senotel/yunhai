@@ -3,7 +3,7 @@
 import { state, repeatCounts } from './store.js';
 import { nodesOf } from './exercises.js';
 import { icon } from './icons.js';
-import { hasPlace, misty } from './player.js';
+import { hasPlace } from './player.js';
 import { stashed } from './learn-memory.js';
 import { sfx } from './sfx.js';
 import { planCard } from './plan-page.js';
@@ -12,12 +12,9 @@ import { $, $$, D, main, esc, photo, medal, loadTheme, nodeOf, nodeIds, nodeTitl
 import { inCamp, ledge, placeAt, drawRoad } from './camp.js';
 import { FACE } from './depth.js';
 import { leftOf, actOf, partsOf, partNow } from './minutes.js';
-import { lineFor } from './flow.js';
 import { TRAILS, trailsOf } from './natural.js';
 import { natBtn } from './natural-ui.js';
 import { PICS } from './place.js';
-import { welcome } from './minute.js';
-import { learnLine } from './still.js';
 import { askOut } from './out.js';
 // a story lesson carries the face it opens with (art/open/<photo>-s.webp), a Base Camp stop the place it goes to; every other stop keeps its sign
 const thumb = src => `<img class="stpic" src="${src}-s.webp" alt="" width="160" height="160" decoding="async">`;
@@ -104,17 +101,15 @@ const row = t => `<div class="won6">${t.units.map(u => medal(u)).join('')}</div>
 // wide screens: the next step and the section's units stay in view beside the road
 function aside(t, now, u) {
   const n = now && nodeOf(now), first = !Object.keys(state.done).length;
-  return `<aside class="side">${planCard()}<div class="card upnext">${now ? `${photo(u.pic, '', 'two')}<h3>${first ? 'Start here' : 'Up next'}</h3><h2>${esc(nodeTitle(u, n))}</h2><p class="sub">Chapter ${u.i + 1}, ${esc(u.en)}</p><div class="nxl-l"></div>${goBtn(u, n, 'wide')}`
+  return `<aside class="side">${planCard()}<div class="card upnext">${now ? `${photo(u.pic, '', 'two')}<h3>${first ? 'Start here' : 'Up next'}</h3><h2>${esc(nodeTitle(u, n))}</h2><p class="sub">Chapter ${u.i + 1}, ${esc(u.en)}</p>${goBtn(u, n, 'wide')}`
     : `<h3>All done</h3><h2>Course complete</h2><p class="sub">Every stop is finished. Your cards keep the words fresh.</p><a class="btn main wide" href="#cards">Review cards</a>`}</div>
     <div class="uside">${units(t, u)}</div></aside>`;
 }
 // the one main button of the page: what you do in the next stop, and how long it takes you
 const goBtn = (u, n, cls) => { const id = u.id + '.' + n.n; return `<a class="btn main ${cls}" href="#${id}">${hasPlace(id) ? 'Carry on' : esc(actOf(u, n))}<em class="yf-min num">${leftOf(u, n)} min</em></a>`; };
-// above it the line the next stop is there for, one word still in the mist. The texts of an HSK 5 chapter arrive a moment later; the room is kept
-const nextLine = (u, n) => { const put = unit => { const l = lineFor(u, n, { unit, byKey: D.byKey }); $$('.nxl-l').forEach(x => { x.innerHTML = misty(l); }); $('.nxl')?.classList.toggle('nxl-0', !l && (!!unit || u.camp)); }; put(null); if (!u.camp) loadTheme(u.th).then(t => { if ($('.nxl')?.dataset.id === u.id + '.' + n.n) put(t.units.find(x => x.id === u.id)); }).catch(() => {}); };
 const units = (t, u) => `<h3>Unit ${t.n} · ${esc(t.en)}</h3><ul class="nodes ulist">${t.units.map(v => { const c = count(v), all = c === nodesOf(v).length; return `<li${v === u ? ' class="next"' : ''}><button data-u="${v.id}">${medal(v, 's')}<span><b>${esc(v.en)}</b><small class="num">Chapter ${v.i + 1}${all ? ' · complete' : c ? ' · started' : ''}</small></span></button></li>`; }).join('')}</ul>`;
 export function learn() {
-  { const W = wideQ.matches ? 440 : Math.min(330, innerWidth - 36); G = { W, A: Math.min(136, Math.round(W / 2 - 50)) }; }   // three across: left, middle, right, middle
+  { const W = wideQ.matches ? 440 : Math.min(372, innerWidth - 40); G = { W, A: Math.min(136, Math.round(W / 2 - 50)) }; }   // three across: left, middle, right, middle
   camp = inCamp() && !!D.camp; const R = roadNow(), now = nextOn(R.units), u = now && D.unit[now.split('.')[0]], _ = nextNow = u?.id || '', st = streak(), pts = xp(); section ||= u ? u.th : R.outline.at(-1).n;
   // t: the unit on screen. mine: the unit of the next stop. Usually the same
   const t = R.outline.find(x => x.n === section), mine = u ? R.outline.find(x => x.n === u.th) : t;
@@ -130,8 +125,7 @@ export function learn() {
   main.innerHTML = `<div class="learn${newcomer ? ' lnew' : ''}${first ? ' lph' : ''}"${first ? ` style="--ph:${first}px"` : ''}><div class="yh" aria-hidden="true"><i class="ymk"></i><b>Yunhai</b></div><header class="hud"><button class="hm" tabindex="-1" aria-label="Yunhai. Back to the top"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="5.75" stroke-linecap="round" stroke-linejoin="round" d="M22.5 12H41.5M6 26H58M31 26L16.9 46.9Q13.5 52 18.5 52H47.3A8.2 8.2 0 1 0 43.77 36.4A12.5 12.5 0 0 0 41.1 26"/></svg></button><button class="badge glass" aria-label="Unit ${t.n}, ${esc(t.en)}. Open the course"><span class="num"><i>${esc(t.en)}</i><b>Unit ${t.n}</b></span>${icon('right')}</button><span class="sp"></span>
     ${st ? `<a href="#streak" class="chip glass c-fl" aria-label="Streak: ${st} day${st === 1 ? '' : 's'} in a row">${icon('flame')}${st}</a>` : ''}</header>
     <div class="roads">${R.outline.map((o, i) => `<section class="usec" data-n="${o.n}"><div class="utitle"><small class="num">${camp ? 'Base Camp · ' : ''}Unit ${o.n} of ${o.of || R.outline.length}</small><h1>${esc(o.en)}</h1><p lang="zh-CN">${esc(o.zh)}</p>${!newcomer && o.units.some(x => TRAILS[x.id]) ? natBtn() : ''}</div>${o === mine ? `<div class="planp">${planCard(false)}</div>` : ''}<div class="path" style="width:${G.W}px;height:${tall(o)}px${fx && (o === t || o === mine) ? ';--rdd:1.5s' : ''}">${o === t || o === mine ? road(o, now, from, fx) : ''}</div>${finish(o, R.outline[i + 1])}</section>`).join('')}${camp ? ledge() : ''}</div>${aside(t, now, u)}
-    ${u ? `<div class="nxl" data-id="${now}"><div class="nxl-l"></div></div>${goBtn(u, nodeOf(now), 'tohere')}${newcomer ? '<a class="lknow" href="#navigator">I know some Chinese</a>' : dueBtn()}` : ''}</div>`; learnLine(now); welcome().then(askOut);
-  if (u) nextLine(u, nodeOf(now));
+    ${u ? `${goBtn(u, nodeOf(now), 'tohere')}${newcomer ? '<a class="lknow" href="#navigator">I know some Chinese</a>' : dueBtn()}` : ''}</div>`; askOut();
   const roads = $('.roads'), sec = n => $(`.usec[data-n="${n}"]`, roads), topOf = el => el.getBoundingClientRect().top + scrollY;
   // a unit's chapters are drawn when it comes near and put away when it is far; the unit you are in always stays
   if (camp) drawRoad($('.roads'));
@@ -154,8 +148,8 @@ export function learn() {
   // finger (css/path.css, "the head of Learn"); here only the distances are measured, and older browsers are told how far along it is.
   const hm = $('.hm'), hud = $('.hud'), yh = $('.yh'), root = $('.learn');
   // (while the page glides in, the head is its own frame of reference: the mark is measured from the page either way)
-  const gauge = () => { if (!hm.isConnected) return removeEventListener('resize', gauge); const ym = $('.ymk', yh), inside = ym.offsetParent === yh, x = ym.offsetLeft + (inside ? yh.offsetLeft : 0) + ym.offsetWidth / 2, y = ym.offsetTop + (inside ? yh.offsetTop : 0) + ym.offsetHeight / 2, H = yh.offsetHeight ? hud.offsetTop - yh.offsetTop : 0,
-      v = [H, x - hm.offsetLeft - hm.offsetWidth / 2 - hud.offsetLeft, y - hud.offsetTop - hm.offsetTop - hm.offsetHeight / 2];   // everything is read first and written once
+  const gauge = () => { if (!hm.isConnected) return removeEventListener('resize', gauge); const ym = $('.ymk', yh), inside = ym.offsetParent === yh, x = ym.offsetLeft + (inside ? yh.offsetLeft : 0) + ym.offsetWidth / 2, y = ym.offsetTop + (inside ? yh.offsetTop : 0) + ym.offsetHeight / 2, high = yh.offsetHeight, T = high ? yh.offsetTop + high + (parseFloat(getComputedStyle(yh).marginBottom) || 0) : hud.offsetTop, H = high ? T - yh.offsetTop : 0,   // T: where the row stands on a page not scrolled. Its own offsetTop moves with the page, because it sticks
+      v = [H, x - hm.offsetLeft - hm.offsetWidth / 2 - hud.offsetLeft, y - T - hm.offsetTop - hm.offsetHeight / 2];   // everything is read first and written once
     ['--H', '--hx', '--hy'].forEach((n, i) => { if (root.style.getPropertyValue(n) !== v[i] + 'px') root.style.setProperty(n, v[i] + 'px'); }); };
   gauge(); addEventListener('resize', gauge); document.fonts?.ready.then(gauge);
   const linked = CSS.supports('animation-timeline: scroll()'), H = () => parseFloat(root.style.getPropertyValue('--H')) || 0;

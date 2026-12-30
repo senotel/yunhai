@@ -1,5 +1,5 @@
 // Tools: practice outside the lessons. Nothing here is locked: a learner who has never opened a lesson chooses a level and starts.
-//   Listening  Speaking  Reading  Characters  Tones  Match  Patterns  Going to China
+//   Listening  Speaking  Reading  Writing  Tones  Match  Patterns  Going to China
 // Cloud shows the first four (toolsPart); all of them are on #tools.all; the level is chosen inside each. Routes: #tools.all, #tools.listen, .speak, .read, .read.<chapter>, .write, .write.<character>, .tones, .match, .grammar, .china, .china.<section>
 // The level and topic live in js/tools-kit.js (localStorage key pomron.tools); the sentences are graded by tools/tools_index.py.
 import { icon } from './icons.js';
@@ -14,7 +14,7 @@ const TOOLS = [
   ['listen', '听', 'Listening'],
   ['speak', '说', 'Speaking'],
   ['read', '读', 'Reading'],
-  ['write', '写', 'Characters'],
+  ['write', '写', 'Writing'],
   ['tones', '调', 'Tones'],
   ['match', '配', 'Match'],
   ['grammar', '句', 'Patterns'],

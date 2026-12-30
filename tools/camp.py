@@ -6,9 +6,8 @@
 
 A chapter's stops are lists of steps in a short form: "word 你", "listen 你 好" (the answer first, then what it is confused with), "order th"
 (a line's name), "tone ma3 23" (the tones to choose from), "show one", "scene meet". Every word used must belong to this chapter or one before it.
-A stop: t the story event, go the verb on its button, job, ic, q the steps, can the lines a part ends with. The steps of js/touch.js: "mist hi" opens a stop,
-"pay hi" ends it; "wait cup", "pull 再见", "flick ma4 14", "wheel ty", "doors who", "socket x", "hinge x" take their data from mists, waits, pulls ... of the
-chapter. Only a mist may hold words that are not taught yet, and its pay-off comes after they are.
+A stop: t the story event, go the verb on its button, job, ic, q the steps, can the lines a part ends with. The steps of js/touch.js: "wait cup", "pull 再见", "flick ma4 14", "wheel ty", "doors who", "socket x", "hinge x" take their data from waits, pulls ... of the
+chapter.
 """
 import csv, json, os, re, subprocess, sys, unicodedata
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'
@@ -48,14 +47,12 @@ def chapter(c, n):
     said = lambda l, q: need(L[l], before + seen, q)
     def touch(a, r, q):
         """The steps of js/touch.js: all their data is in the step."""
-        x = c[{'mist': 'mists', 'pay': 'mists', 'wait': 'waits', 'pull': 'pulls', 'wheel': 'wheels', 'doors': 'doors', 'socket': 'sockets', 'hinge': 'hinges'}[a]][r[0]]; word = lambda w: {'w': w, 'p': py(w), 'e': G[w]}
-        if a == 'mist': return {'type': a, 'm': 'open', 's': L[x['s']], 'h': x['h'], 'k': has(x['s'])}
-        if a == 'pay': assert len(set(x['o'])) == 3 and x['o'][0] == L[x['s']]['e'].replace(' (polite)', ''), q; return {'type': 'mist', 'm': 'pay', 's': said(x['s'], q), 'h': x['now'], 'o': x['o'], 'k': has(x['s'])}
+        x = c[{'wait': 'waits', 'pull': 'pulls', 'wheel': 'wheels', 'doors': 'doors', 'socket': 'sockets', 'hinge': 'hinges'}[a]][r[0]]; word = lambda w: {'w': w, 'p': py(w), 'e': G[w]}
         if a == 'wait':
             o = [{'s': said(l, q), **({'r': said(b, q)} if b else {}), 'e': e, **({'why': why[0]} if why else {'ok': 1})} for l, b, e, *why in x['o']]; assert o[0].get('ok') and all('why' in y for y in o[1:]) and len({''.join(y['s']['t']) for y in o}) == len(o) > 1, q
             return {'type': a, 'q': x['q'], 'art': x['art'], **({'hear': said(x['hear'], q)} if 'hear' in x else {}), 'o': o, 'k': has(x['o'][0][0])}
         if a == 'pull':
-            assert ''.join(y[0] for y in x['of']) == r[0] or r[0] == '您', q; w = need(r[0], before + seen, q); return {'type': a, 'w': {'w': w, 'p': py(w), 'e': 'Lin Yue' if w == '林月' else G[w]}, 'of': [dict(zip('zpe', y)) for y in x['of']], 'h': x['h'], **({'k': key(w)} if w in G else {})}
+            assert ''.join(y[0] for y in x['of']) == r[0] or r[0] in ('您', '他', '她'), q; w = need(r[0], before + seen, q); return {'type': a, 'w': {'w': w, 'p': py(w), 'e': 'Lin Yue' if w == '林月' else G[w]}, 'of': [dict(zip('zpe', y)) for y in x['of']], 'h': x['h'], **({'k': key(w)} if w in G else {})}
         if a == 'wheel':
             row = x['a'].split(' '); o = [(w, l) for l, w in (y.split(' ') for y in x['o'])]; assert all(L[l]['t'][:len(row)] == [w if y == '_' else y for y in row] for w, l in o), q
             return {'type': a, 'a': [None if y == '_' else y for y in row], 'o': [{'z': w, 'p': py(w), 's': said(l, q)} for w, l in o], 'h': x['h'], 'need': min(2, len(o))}
@@ -65,7 +62,7 @@ def chapter(c, n):
         return {'type': a, 'a': said(x['a'], q), 'o': [row(*y) for y in x['o']], 'h': x['h'], 'k': key(x['k'])}
     def step(q):
         a, *r = q.split(' ')
-        if a in ('mist', 'pay', 'wait', 'pull', 'wheel', 'doors', 'socket', 'hinge'): return touch(a, r, q)
+        if a in ('wait', 'pull', 'wheel', 'doors', 'socket', 'hinge'): return touch(a, r, q)
         if a == 'flick': return {'type': a, 's': marked(r[0][:-1], int(r[0][-1])), 'n': int(r[0][-1]), 'of': [int(x) for x in r[1]]}
         if a in ('listen', 'gist', 'pairs', 'spell'): assert all(x in known for x in r), q
         if a == 'word': seen.append(r[0]); return {'type': 'word', 'k': key(r[0]), 'first': 1, 'bare': len(r[0]) == 1 and r[0] in '你好我'}
@@ -86,6 +83,9 @@ def chapter(c, n):
             x = c['adds'][r[0]]; s, t = said(x['from'], q), said(x['to'], q); w, i = need(x['w'], before + seen, q), x['at']; assert t['t'][i] == w and [y for y in t['t'] if HAN.search(y)] == [y for y in s['t'][:i] + [w] + s['t'][i:] if HAN.search(y)], q
             return {'type': a, 'a': s, 'b': t, 'i': i, 'w': w, 'p': t['p'][i], 'h': x['h'], 'k': key(w)}
         if a == 'from': return {'type': a}
+        if a == 'page': return {'type': a}
+        if a == 'chain':                                                  # every photo the thread reaches makes the line one 的 longer
+            x = c['chains'][r[0]]; return {'type': a, 'h': x['h'], 'of': [{'z': z.replace(' ', ''), 't': need({'t': z.split(' ')}, before + seen, q)['t'], 'e': e, 'art': art} for z, e, art in x['of']]}
         if a == 'wall': x = c['walls'][r[0]]; return {'type': a, 'h': x['h'], 'pins': x['pins']}
         if a in ('slot', 'name'): assert r[0] in c['slots'], q; return {'type': a, 'n': r[0]}
         if a in ('show', 'scene'): assert r[0] in c[a + 's'], q; return {'type': a, 'n': r[0]}
@@ -114,7 +114,7 @@ def spoken():
     for n, c in enumerate(C['chapters']):
         if 'stops' not in c: continue
         d = chapter(c, n)
-        for s in [w['s'] for w in d['words']] + list(d['lines'].values()): out.setdefault(''.join(s['t']))
+        for s in [w['s'] for w in d['words']] + list(d['lines'].values()): out.setdefault(''.join(s['t']).replace('她', '他'))   # he and she sound the same: one recording
         for v in d['shows'].values():
             for z, *_ in v['i']:
                 if z in ('您好', '老师好'): out.setdefault(z + '！')
@@ -144,6 +144,7 @@ def heard(c):
         for x in v.get('of', []) if 'stay' in v else []: yield x[0]; yield x[2]
         if 's' in v: yield v['s']; yield from v.get('also', [])
         if 'v' in v: yield from (i[0] + v['v'][0] for i in v['i'])
+    for v in c.get('chains', {}).values(): yield from (x[0].replace(' ', '') for x in v['of'])
     for v in c.get('pulls', {}).values(): yield from (x[0] for x in v['of'])
     for v in c.get('slots', {}).values():
         if v.get('me'): yield v['a'].split('_')[0].replace(' ', '')

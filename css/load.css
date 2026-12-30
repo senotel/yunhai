@@ -1,0 +1,14 @@
+/* 2 the small bar: <i class="ybar" role="progressbar" aria-label="Loading"></i> waits; with class ybar-set and style="--p:.4" it shows a known amount */
+.ybar{position:relative;display:block;width:160px;height:3px;margin:auto;border-radius:3px;color:light-dark(#111112,#f4f4f5);
+  background:light-dark(#11121420,#ffffff26);clip-path:inset(-2px 0 round 3.5px);--ybar-e:cubic-bezier(.22,1,.36,1)}
+.ybar::before{content:"";position:absolute;left:0;top:0;width:72px;height:3px;border-radius:3px;background:currentColor;transform-origin:0 50%;
+  transform:translate3d(-64px,0,0);animation:ybar-go 1.5s cubic-bezier(.55,0,.35,1) infinite}
+.ybar::after{content:"";position:absolute;left:0;top:-2px;width:7px;height:7px;border-radius:50%;background:#e0305c;
+  transform:translate3d(1px,0,0);animation:ybar-dot 1.5s cubic-bezier(.55,0,.35,1) infinite}
+@keyframes ybar-go{to{transform:translate3d(160px,0,0)}}
+@keyframes ybar-dot{to{transform:translate3d(225px,0,0)}}
+.ybar-set::before{width:100%;animation:none;transform:scaleX(calc(var(--p,0)*.95 + .05));transition:transform .35s var(--ybar-e)}
+.ybar-set::after{animation:none;transform:translate3d(calc((var(--p,0)*.95 + .05)*160px - 7px),0,0);transition:transform .35s var(--ybar-e)}
+.ybar-out{opacity:0;transition:opacity .2s}
+@media(prefers-reduced-motion:reduce){.ybar::before,.ybar::after{animation-duration:3s}.ybar-set::before,.ybar-set::after{transition:none}}
+.wait .ybar{margin:4px auto}

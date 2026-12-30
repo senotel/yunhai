@@ -99,7 +99,7 @@ export function streakPage() {
     ${S.n ? `<section class="sk-hero${S.today ? ' glow' : ''}" aria-label="${plural(S.n, 'day')} streak"><b class="num">${S.n.toLocaleString()}</b><span>${icon('flame')}day streak</span></section>` : `<section class="sk-zero">${icon('flame')}<h2>One lesson or one review is day 1</h2></section>`}
     ${S.active ? `<ol class="sk-week" aria-label="This week">${week}</ol>` : ''}
     <div class="sk-now"></div><ul class="nodes todo" aria-label="Today"></ul>
-    <ul class="nodes">${openRow('<span><b>Calendar</b></span>', '<section class="cal" aria-label="Calendar"></section>', { cls: 'skc' })}</ul></div></div></div>`;
+    <section class="card skcal"><div class="cal" role="group" aria-label="Calendar"></div></section></div></div></div>`;
   // today: the first thing still open is the button, the others wait below it
   const list = () => {
     const ul = $('.todo'), box = $('.sk-now'); if (!ul) return; const all = todays(list), i = all.findIndex(a => a.at < a.n), a = all[i], n = a?.id === 'cards' ? dueNow() : 0;

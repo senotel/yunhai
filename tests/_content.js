@@ -285,7 +285,7 @@ light('a word is practised in two sentences, and recalled from its meaning', () 
 });
 light('a night later, the words of the chapter come first', () => {
   const u = units[0], ks = u.lessons[0].words, q = stepsFor('l2', u, byKey, ctxOf(0, seeded(3), { warm: [...ks, 'x'] }));
-  assert.deepEqual(q.slice(0, 4).map(s => s.warm ? s.k : s.type), ['mist', ...ks.slice(0, 3)]); assert.ok(q.slice(1, 4).every(s => ['spell', 'type'].includes(s.type)));
+  assert.deepEqual(q.slice(0, 3).map(s => s.warm ? s.k : s.type), ks.slice(0, 3)); assert.ok(q.slice(0, 3).every(s => ['spell', 'type'].includes(s.type)));
   const plainQ = stepsFor('l2', u, byKey, ctxOf(0, seeded(3))); assert.equal(q.length, plainQ.length + 3);
   for (const id of ['r1', 't1', 'v']) assert.ok(!stepsFor(id, u, byKey, ctxOf(0, seeded(3), { warm: ks })).some(s => s.warm), id);
 });

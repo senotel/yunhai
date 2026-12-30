@@ -10,7 +10,6 @@ import { remembered } from './memory.js';
 import { icon } from './icons.js';
 import { show, bdg, cause } from './tab-badge.js';
 import { top, snack } from './ui.js';
-import { friendCard } from './friend.js';
 import { thenCard } from './then.js';
 import { outCard } from './out.js';
 import { $, $$, D, main, esc, nodeIds, done, xp } from './core.js';
@@ -86,11 +85,10 @@ function overview() {
 }
 function drawOverview() {
   const rows = days(A, state), mon = monday(dayNum(dayKey())), S = streaks(state.days), V = vocab(), C = course(), wkSec = sum(rows.filter(r => r.day >= numKey(mon)), r => r.s), wait = replayWaiting(), ym = lastMonth();
-  main.innerHTML = `<div class="page pgp"><header class="ztop"><h1 class="big">Progress</h1><a class="btn small pg-add" href="#progress.known">${icon('plus')}Add words</a></header>
+  main.innerHTML = `<div class="page pgp"><header class="ztop"><h1 class="big">Progress</h1><a class="btn small pg-add" href="#progress.known">${icon('plus')}<span>Add words</span></a></header>
     <section class="pg-hero" aria-label="${V.total} words known"><b class="num">${V.total.toLocaleString()}</b><span>${V.total === 1 ? 'word' : 'words'} you know</span></section>
-    ${newMile() ? cause({ id: 'mile', ic: 'medal', small: 'New milestone', t: `${newMile()} words learned`, go: 'See them', href: '#allwords' }) : ''}
+    ${newMile() ? cause({ id: 'mile', ic: 'medal', small: 'Milestone', t: `${newMile()} words learned`, go: 'See them', href: '#allwords' }) : ''}
     <div class="trio pg-trio"><a href="#streak"><b class="num">${S.n.toLocaleString()}</b><span>Day streak</span></a><div><b class="num">${wkSec ? span(wkSec) : '0 min'}</b><span>This week</span></div><div><b class="num">${C.ch}<small> of ${C.chs}</small></b><span>Chapters</span></div></div>
-    ${friendCard()}
     ${monthOpen() ? `<a class="pg-replay glass${wait ? '' : ' seen'}" href="#month"><i class="pg-sky" aria-hidden="true"></i><span><small>Yunhai Replay</small><b>${monthOf(ym).name}</b></span><i class="pg-play">${icon('play')}${bdg(wait ? 1 : 0)}</i></a>` : ''}
     ${weekCard(newMile() ? '' : ' main')}
     ${monthOpen() ? '' : `<div class="pg-replay glass shut"><span><small>Yunhai Replay</small><b>Opens ${nextOpens()}</b></span><b class="num pg-days">${toReplay()}<small>${toReplay() === 1 ? 'day' : 'days'}</small></b></div>`}

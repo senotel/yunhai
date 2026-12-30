@@ -24,10 +24,10 @@ const HIT = 'button,a[href],summary,[role=switch],[role=radio],label';
   // in a lesson: [stop, step], what is touched, and what stays
   await p.setViewportSize({ width: 360, height: 640 });
   const box = s => p.evaluate(s => { const r = document.querySelector(s)?.getBoundingClientRect(); return r && [r.left, r.top, r.width, r.height].map(Math.round); }, s);
-  for (const [id, type, tap, keep, size] of [['b1.z1', 'mist.pay', '.tch-o', '.tch-read'], ['b1.z1', 'wait', '.tch-line1', '.tch-slot', 1], ['b1.z1', 'speak', '.foot .skip2', '.sayit .qq']]) {
+  for (const [id, type, tap, keep, size] of [['b1.z1', 'wait', '.tch-line1', '.tch-slot', 1], ['b1.z1', 'speak', '.foot .skip2', '.sayit .qq']]) {
     const find = () => p.evaluate(([id, type]) => { for (const k of Object.keys(localStorage)) try { const o = JSON.parse(localStorage[k]); const i = o?.[id]?.q?.findIndex(s => s.type + (s.m ? '.' + s.m : '') === type); if (i >= 0) { o[id].i = o[id].top = i; localStorage[k] = JSON.stringify(o); return true; } } catch { /* something else */ } return false; }, [id, type]);
     await p.goto('about:blank'); await p.goto(U + '#' + id); await wait(3000); if (!await find()) { await p.locator('header button').first().click({ timeout: 3000 }).catch(() => {}); await wait(900); if (!await find()) { out.push(`${id}: no ${type} step to look at`); continue; } }
-    await p.goto('about:blank'); await p.goto(U + '#' + id); await p.waitForSelector(tap); await wait(4500); const a = await box(keep), t = p.locator(tap); for (let q = 0; q < (type === 'mist.pay' ? 3 : 1); q++) { await t.nth(q).click({ timeout: 1500 }).catch(() => {}); await wait(250); } await wait(2600); const z = await box(keep); n++;
+    await p.goto('about:blank'); await p.goto(U + '#' + id); await p.waitForSelector(tap); await wait(4500); const a = await box(keep), t = p.locator(tap); for (let q = 0; q < 1; q++) { await t.nth(q).click({ timeout: 1500 }).catch(() => {}); await wait(250); } await wait(2600); const z = await box(keep); n++;
     if (!a || !z) out.push(`${id} ${type}: ${keep} is not there`); else if (a.some((v, i) => (!size || i > 1) && Math.abs(v - z[i]) > 2)) out.push(`${id} ${type}: ${keep} went from ${a} to ${z}`);
   }
   await b.close(); if (out.length) { console.log(out.join('\n')); process.exit(1); } console.log(`nothing moves that was not asked to, ${n} looks`);

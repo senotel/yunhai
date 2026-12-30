@@ -1,5 +1,5 @@
 import test from 'node:test'; import assert from 'node:assert/strict'; import fs from 'node:fs';
-import { GLYPH, MSG, MSG_EN } from '../js/begin-data.js';
+import { GLYPH } from '../js/begin-data.js';
 const read = f => JSON.parse(fs.readFileSync(new URL('../' + f, import.meta.url)));
 globalThis.document ??= { createElement: () => ({ style: {}, append() {} }), addEventListener() {}, documentElement: { classList: { add() {} } }, querySelector: () => null }; globalThis.localStorage ??= { getItem: () => null, setItem() {}, removeItem() {} };
 const src = fs.readFileSync(new URL('../js/begin.js', import.meta.url), 'utf8');
@@ -17,11 +17,5 @@ test('the four words are HSK 1, make the sentence, and are the only ones asked f
 });
 test('the pieces of 茶 are the whole character, each stroke once', () => {
   const at = PIECES.flatMap(([, [a, b]]) => Array.from({ length: b - a }, (_, i) => a + i)); assert.deepEqual(at, GLYPH['茶'].map((_, i) => i));
-});
-test('the message: every level is the one in the HSK 3.0 list, and what it shows is counted, not claimed', () => {
-  const L = new Map(); Object.values(read('data/hsk.json')).forEach((w, i) => w.split(' ').forEach(x => L.has(x) || L.set(x, i + 1)));
-  for (const [w, l] of MSG) assert.equal(l, /^[，。！？]$/.test(w) ? 0 : L.get(w), w);
-  const w = MSG.filter(x => x[1]), at = n => Math.round(100 * w.filter(x => x[1] <= n).length / w.length); assert.equal(at(7), 100); for (let n = 2; n < 8; n++) assert.ok(at(n) >= at(n - 1)); assert.ok(at(1) > 50);
-  for (const x of WORDS) assert.ok(MSG.some(m => m[0] === x), x); assert.ok(MSG_EN.length > 200);
 });
 test('the introduction is the first stop of Base Camp and nothing else is in it', () => { assert.deepEqual(read('data/camp.json').chapters[0].stops[0].q.map(s => s.type), ['begin']); });

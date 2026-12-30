@@ -1,6 +1,6 @@
 # Summit HSK 1: Base Camp, the whole plan
 
-Made now: the introduction and Chapters 1 to 3. Everything else here is planned, not built. The words of each chapter are in `content/camp.json`
+Made now: the introduction and Chapters 1 to 4. Everything else here is planned, not built. The words of each chapter are in `content/camp.json`
 (all 300 words of HSK 3.0 level 1, each in exactly one chapter); this page says what each chapter is *for*. `tests/camp.test.js` checks that
 every line below uses only words already met.
 
@@ -54,7 +54,7 @@ thing to say without seeing it. After Unit 8: a full HSK 1 practice test in the 
 | 11 | Introduce your family | The door opens | 有 · 没有 | 我 家 有 三 口 人 。 |
 | 12 | Talk about brothers and sisters | Photos on the wall | Measure word 个 | 我 有 两 个 姐姐 。 |
 | 13 | Describe someone | “Which one is she?” | 很, and no “is” | 你 妹妹 很 漂亮 ！ |
-| 14 | Talk about pets | The cat owns the sofa | 喜欢 | 它 只 喜欢 我 爸爸 。 |
+| 14 | Talk about pets | The cat owns the sofa | 喜欢 | 它 很 喜欢 我 爸爸 。 |
 | 15 | Say what you do | After dinner, the questions | 在 + place | 我 姐姐 在 医院 工作 。 *Moment: tell a grandmother about your family* |
 | | **4 · Food: the table** | | | |
 | 16 | Say you’re hungry | Steam from a street window | 想 + verb | 我 想 吃 饺子 。 |

@@ -48,7 +48,7 @@ export function toneTwins(w) {
   const turn = j => { for (const n of NEAR[T[j]]) { const t = T.map((x, i) => i === j ? n : x); if (seen.has(said3(t))) continue; seen.add(said3(t)); const c = p[at[j]], v = VOW[VOW.indexOf(c.toLowerCase()) - T[j] + n]; out.push(p.slice(0, at[j]) + (c === c.toLowerCase() ? v : v.toUpperCase()) + p.slice(at[j] + 1)); return; } };
   turn(0); turn(at.length - 1); return out;
 }
-export const TIER = { pairs: 1, gist: 1, picword: 1, meaning: 1, listen: 1, tones: 1, cloze: 1, hear: 1, reply: 1, say: 1, note: 1, caption: 1, payoff: 1, gq: 1, mist: 1, wait: 1, flick: 1, doors: 1, socket: 1, order: 2, chat: 2, type: 3, spell: 3, write: 3, speak: 3 };
+export const TIER = { pairs: 1, gist: 1, picword: 1, meaning: 1, listen: 1, tones: 1, cloze: 1, hear: 1, reply: 1, say: 1, note: 1, caption: 1, payoff: 1, gq: 1, wait: 1, flick: 1, doors: 1, socket: 1, order: 2, chat: 2, type: 3, spell: 3, write: 3, speak: 3 };
 // A chapter's Grammar stops stand on the road where its outline says (u.g: n, the stop each follows)
 export const GRAM = { type: 'grammar', t: 'Grammar', job: 'Say it with a new structure', ic: 'puzzle' };
 // u.steps: how many steps each stop has, where the chapter was written step by step (tools/design.mjs)
@@ -72,7 +72,7 @@ export function asks(s, unit, byKey) {
   if (t === 'write') return ['write:' + (s.all ? s.k : s.c) + (s.stage ? ':' + s.stage : '')];
   if (t === 'caption') return [`caption:${s.set}.${s.n}`];
   if (t === 'question') return [`question:${s.from}.${s.d ?? ''}.${s.n}`];
-  if (['mist', 'wait', 'doors', 'socket', 'flick'].includes(t)) return [t + (s.m || '') + ':' + (s.s?.t ? text(s.s) : s.q || s.a?.w || s.s)];
+  if (['wait', 'doors', 'socket', 'flick'].includes(t)) return [t + (s.m || '') + ':' + (s.s?.t ? text(s.s) : s.q || s.a?.w || s.s)];
   return [t + ':' + (['meaning', 'listen', 'tones', 'spell'].includes(t) ? s.k : s.n)];
 }
 
@@ -99,7 +99,7 @@ export function sents(s, unit, byKey, whole = false) {
     : t === 'hear' ? [c.a, c.b]
     : t === 'chat' ? (whole ? [c.b] : [c.a, c.b])
     : t === 'caption' ? unit.pics[s.set].map(x => x.s)
-    : t === 'order' || t === 'gq' || t === 'mist' ? [s.s]
+    : t === 'order' || t === 'gq' ? [s.s]
     : t === 'wait' ? [...(s.hear ? [s.hear] : []), ...s.o.filter(o => !whole || o.ok).flatMap(o => o.r ? [o.s, o.r] : [o.s])]
     : t === 'wheel' ? s.o.map(o => o.s) : t === 'socket' ? [s.s, ...s.x.map(x => x.s)] : t === 'hinge' ? [s.a, ...s.o.map(o => o.b)]
     : whole ? []
@@ -217,7 +217,7 @@ export function stepsFor(node, unit, byKey, ctx = {}) {
   // the line the chapter before ended on is answered first (unit.before)
   const before = !ctx.told && unit.before?.[node]; if (before) return [...before.map(s => ({ ...s })), ...stepsFor(node, unit, byKey, { ...ctx, told: 1 })];
   ctx = { ...ctx };
-  const drawn = unit.design?.q?.[node], lead1 = s => s.type === 'lead' || !!drawn && s.type === 'mist' && s === p0[0], p0 = plan(node, unit, byKey, ctx);
+  const drawn = unit.design?.q?.[node], lead1 = s => s.type === 'lead', p0 = plan(node, unit, byKey, ctx);
   // the word a lesson ended on by hand comes back in the practice stop after it, written from memory halfway through
   const hp = !drawn && /^p([12])$/.exec(node), hw = hp && byKey[unit.lessons[hp[1] - 1]?.hand], hc = hw && [...hw.w].find(c => (ctx.strokes || new Set()).has(c));
   if (hc && p0.length > 5) { const st = { type: 'write', k: hw.k, c: hc, all: 1, stage: 'word', hand: 1 }, mid = Math.floor(p0.length / 2), at = [mid, mid + 1, mid - 1, mid + 2, mid - 2].find(i => i > 0 && i < p0.length && p0[i - 1]?.k !== hw.k && p0[i]?.k !== hw.k); if (at) p0.splice(at, 0, st); }

@@ -1,6 +1,5 @@
 // Eight steps where the finger does something that is the meaning (docs/lesson-plans.md). Their data stands in the step itself, so every course
 // can use them. S = a sentence { t: [words], p: [pinyin], e: 'English', m? }.
-//   mist    a line in the cloud: wiped clear at the start of a lesson (m: 'open'), understood at its end (m: 'pay')
 //   wait    a moment that has stopped with an empty bubble: carry a line into it, and somebody answers
 //   pull    a word pulled apart like a drop of water: each half says itself. Let go and it closes
 //   flick   a small cloud, sent the way the voice moved
@@ -21,10 +20,10 @@ import { awake } from './awake.js';
 import { toneSvg } from './tone-shape.js';
 import { alive, singer } from './camp.js';
 import { hold as holdScene } from './backdrop.js';
-import { mist as cloud, light, breeze } from './mist.js';
+import { showHow } from './show-how.js';
 
-export const TOUCH = new Set(['mist', 'wait', 'pull', 'flick', 'wheel', 'doors', 'socket', 'hinge']);
-export const OPEN = new Set(['mist', 'wait', 'do']);   // these happen in the place itself, not in front of it (do is in js/meet.js)
+export const TOUCH = new Set(['wait', 'pull', 'flick', 'wheel', 'doors', 'socket', 'hinge']);
+export const OPEN = new Set(['wait', 'do']);   // these happen in the place itself, not in front of it (do is in js/meet.js)
 const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches, wait = ms => new Promise(r => setTimeout(r, calm() ? Math.min(ms, 60) : ms)), buzz = p => { if (state.opt.haptic !== 'off') navigator.vibrate?.(p); };
 const cap = (v, a, b) => Math.max(a, Math.min(b, v)), han = s => /[\u4e00-\u9fff]/.test(s), zh = s => `<span lang="zh-CN">${esc(s)}</span>`;
 
@@ -34,19 +33,17 @@ export function ago(ms) {
   const s = Math.max(1, Math.floor(ms / 1000)), m = Math.floor(s / 60), h = Math.floor(m / 60), d = Math.floor(h / 24), n = (v, w) => `${v} ${w}${v === 1 ? '' : 's'} ago`;
   return s < 90 ? n(s, 'second') : m < 90 ? n(m, 'minute') : h < 36 ? n(h, 'hour') : n(d, 'day');
 }
-// The one true line at the end: what was only sound at the start, and how long ago. Nothing when nothing was
 // a sentence never leaves one lonely character on its last row: a little smaller if that makes it one row, else rows of even length
 export function even(root) {
   for (const z of root.querySelectorAll('.zh,.tch-line')) {
     const rows = () => { const r = []; for (const t of z.children) { if (t.tagName === 'I') continue; const y = t.offsetTop + t.offsetHeight; if (!r.length || y - r.at(-1).y > 6) r.push({ y, n: 0 }); r.at(-1).n += (t.textContent.match(/[\u4e00-\u9fff]/g) || []).length; } return r; };
     let r = rows(); if (r.length < 2 || r.at(-1).n > 2 && r.at(-1).n * 2 >= r[0].n) continue; const px = parseFloat(getComputedStyle(z).fontSize), w = z.offsetWidth, n = r.length;
-    for (const s of [.92, .85, .78, ...(px > 40 ? [.72, .66] : [])]) { z.style.fontSize = `${px * s}px`; if (rows().length < n) break; } if (rows().length < n) { if (rows().length > 1) even(z.parentNode); continue; } z.style.fontSize = '';
+    for (const s of [.92, .85, .78, ...(px > 40 ? [.72, .66] : [])]) { if (px * s < 17) break; z.style.fontSize = `${px * s}px`; if (rows().length < n) break; } if (rows().length < n) { if (rows().length > 1) even(z.parentNode); continue; } z.style.fontSize = '';
     for (let x = w - 6; x > w * .45; x -= 6) { z.style.maxWidth = `${x}px`; r = rows(); if (r.length > n) { z.style.maxWidth = `${x + 6}px`; break; } }
   }
   // answers to choose from are set in one size, or the size would say something
   const zs = [...root.querySelectorAll('.opts .zh')]; if (zs.some(z => z.style.fontSize)) { const px = Math.min(...zs.map(z => parseFloat(getComputedStyle(z).fontSize))); zs.forEach(z => { z.style.fontSize = `${px}px`; }); }
 }
-export const payLine = (open, now) => !open?.at || !open.fog?.length ? '' : `${ago(now - open.at)}, ${open.fog.length < 3 ? open.fog.join(' and ') : 'this'} ${open.fog.length === 2 ? 'were' : 'was'} only sound.`;
 // Which way a finger went: 1 along, 2 up, 3 down and staying low, 4 down. path: [[x, y]], y grows downward. of: the tones it can be
 export function toneOf(path, of) {
   const [x0, y0] = path[0], [x1, y1] = path.at(-1), dx = Math.abs(x1 - x0), dy = y1 - y0; if (Math.hypot(dx, dy) < 26) return 0;
@@ -112,51 +109,9 @@ export const touch = k => {
   const met = t => { const r = k.run(), camp = r.u?.camp, w = camp ? D.camp?.words[t] : D.byWord[t]; return isPunct(t) || (w && (camp || !w.camp) ? !!state.cards[w.k]?.g || (r.q || []).slice(0, r.i).some(s => s.type === 'word' && s.k === w.k) : !camp); };
 
   return {
-    /* ---------- a line in the cloud ---------- */
-    mist(st, _, el, foot) {
-      const s = st.s, text = plain(s), pane = el.parentNode, pay = st.m === 'pay', n = [...text].filter(c => !isPunct(c)).length, run = k.run(), pic = inPlace(el, st.art, st.pic);
-      const cv = document.createElement('canvas'); cv.className = pay ? 'tch-fog' : 'tch-fog tch-bank'; cv.setAttribute('aria-hidden', 'true'); el.before(cv);
-      const fog = pay ? [] : [...new Set(s.t.filter(t => !met(t)))], tok = (t, i) => pay ? '' : `<b class="tch-w${isPunct(t) ? ' tch-pu' : ''}" data-i="${i}">${esc(t)}</b>`;
-      // a mark never stands at the head of a row
-      const words = s.t.reduce((a, t, i) => { if (isPunct(t) && a.length) a[a.length - 1] += tok(t, i); else a.push(tok(t, i)); return a; }, []).map(h => `<span>${h}</span>`).join('');
-      el.innerHTML = `${k.ask(esc(st.h || (pay ? 'The same voice' : 'Someone is talking to you')))}<div class="tch-mist${pay ? ' tch-pay' : ''}">${pay ? `<div class="tch-read" style="--n:${cap(n, 3, 7)}">${line(s, { mark: -1 })}</div>` : `<button class="tch-line" lang="zh-CN" style="--n:${cap(n, 3, 7)}" aria-label="Wipe the cloud away">${words}<i class="tch-tip"></i></button>`}<p class="tch-en" hidden>${esc(s.e)}</p><p class="tch-true" hidden></p></div>${pay ? `<div class="tch-ask"></div>` : ''}`;
-      foot.innerHTML = ''; even(el); const box = $('.tch-mist', el), F = cloud(cv, pay ? { c: -.4, y: .5, h: .2, low: .86 } : { c: 1, y: .46, h: .42, low: -.4 }); let tries = 0; const tint = setInterval(() => { const c = light(pic); if (c) F.tone(c); if (c && tries > 2 || ++tries > 20 || !pane.isConnected) clearInterval(tint); }, 250); const now = light(pic); if (now) F.tone(now);
-      if (pay) return payoff(); st.fog = fog.filter(t => !isPunct(t));
-      const lineEl = $('.tch-line', el), bs = $$('.tch-w', lineEl), mine = bs.filter(b => fog.includes(b.dataset.i && s.t[b.dataset.i]) && !b.matches('.tch-pu')), seen = new Map(mine.map(b => [b, 0])), wind = breeze(); let on = false, over = false, last = null;
-      const all = mine.length ? mine : bs.filter(b => !b.matches('.tch-pu')); if (!mine.length) all.forEach(b => seen.set(b, 0));
-      bs.forEach(b => b.style.setProperty('--c', seen.has(b) || b.matches('.tch-pu') ? 0 : 1));
-      const lay = () => { const b = lineEl.getBoundingClientRect(), h = innerHeight, y = (b.top + b.height / 2) / h, H = cap(b.height / h + .2, .3, .56), d = Math.max(0, $('.ask', el).getBoundingClientRect().bottom / h + .07 - (y - H)) / 2; F.put({ y: y + d, h: H - d });   // (never over the words above it)
-      bs.forEach(x => { if (!seen.has(x) && !x.matches('.tch-pu')) F.open(x.getBoundingClientRect(), 6); }); }; requestAnimationFrame(() => setTimeout(lay, calm() ? 0 : 320)); lay();
-      const clear = async () => {
-        if (over) return; over = true; pane.classList.remove('tch-rub'); wind.stop(); sfx('match'); buzz(10); bs.forEach(b => { b.style.setProperty('--c', 1); F.open(b.getBoundingClientRect(), 16); }); lineEl.classList.add('tch-ok'); lineEl.disabled = true; F.set({ c: -.1, low: .34 }); st.at = Date.now();
-        await wait(500); await tell(el, text); if (gone(el)) return; const till = run.q.findIndex((x, i) => i > run.i && x.type === 'mist' && x.m === 'pay' && plain(x.s) === text), m = till - run.i > 8 && k.mins?.(run.q.slice(run.i, till + 1)); done(foot, till > 0 ? 'Find out' : 'Continue'); if (m) { const p = $('.tch-true', el); p.textContent = `You will understand it in about ${m} minutes.`; come(p); }
-      };
-      const rub = e => {
-        if (over) return; const t = performance.now(), pts = last ? Array.from({ length: Math.max(1, Math.min(9, Math.ceil(Math.hypot(e.clientX - last[0], e.clientY - last[1]) / 22))) }, (_, i, a) => a) : [0], N = pts.length; if (last) wind.to(Math.hypot(e.clientX - last[0], e.clientY - last[1]) / Math.max(6, t - last[2]) * 1000);
-        for (let i = 1; i <= N; i++) { const x = last ? last[0] + (e.clientX - last[0]) * i / N : e.clientX, y = last ? last[1] + (e.clientY - last[1]) * i / N : e.clientY; F.wipe(x, y, 98); for (const [b, v] of seen) { const r = b.getBoundingClientRect(), dx = Math.max(0, Math.abs(r.left + r.width / 2 - x) - r.width * .32), dy = Math.abs(r.top + r.height / 2 - y) * .75; if (Math.hypot(dx, dy) < 50) { const c = Math.min(1, v + .09 / Math.max(1, r.width / 90)); seen.set(b, c); b.style.setProperty('--c', c); } } }
-        last = [e.clientX, e.clientY, t]; lineEl.classList.add('tch-on'); if (all.every(b => seen.get(b) > .86)) clear();
-      };
-      pane.classList.add('tch-rub'); let begun = 0; pane.addEventListener('pointerdown', e => { if (over || e.target.closest('.foot')) return; on = true; last = null; begun = [e.clientX, e.clientY]; pane.setPointerCapture?.(e.pointerId); rub(e); });
-      pane.addEventListener('pointermove', e => { if (on) for (const x of e.getCoalescedEvents?.().length ? e.getCoalescedEvents() : [e]) rub(x); });
-      // a tap clears the word it touches
-      const up = e => { if (!on) return; on = false; last = null; if (over || !begun || Math.hypot(e.clientX - begun[0], e.clientY - begun[1]) > 8) return; const b = [...seen.keys()].find(x => { const r = x.getBoundingClientRect(); return e.clientX > r.left - 6 && e.clientX < r.right + 6 && e.clientY > r.top - 6 && e.clientY < r.bottom + 6; }); if (b) { seen.set(b, 1); b.style.setProperty('--c', 1); F.open(b.getBoundingClientRect(), 12); if (all.every(x => seen.get(x) > .86)) clear(); } };
-      pane.addEventListener('pointerup', up); pane.addEventListener('pointercancel', up); lineEl.addEventListener('click', e => { if (e.detail === 0) clear(); });
-      wait(420).then(() => tell(el, text)); setTimeout(() => { if (!over && !gone(el) && !$('.tch-on', el)) lineEl.classList.add('tch-hint'); }, 1500); return;
-
-      // the end of the lesson: the same voice, and what it says is no question any more
-      function payoff() {
-        const was = run.q.find(x => x.type === 'mist' && x.m !== 'pay' && plain(x.s) === text), o = st.o || [], ask = $('.tch-ask', el), rd = $('.tch-read', el); rd.insertAdjacentHTML('afterend', say(text, 'Hear it again')); const btn = $('.tch-mist>.say', el);
-        ask.innerHTML = shuffle(o.map((_, i) => i)).map(i => `<button class="tch-o" data-i="${i}">${esc(o[i])}</button>`).join('') + '<div class="tch-told"></div>'; let slips = 0;
-        const end = async ok => { if (st.o) count(st, ok, 'listen'); const en = $('.tch-en', el), tr = $('.tch-true', el), t = payLine(was, Date.now()); sfx('right'); F.set({ c: -.4, low: -.4 }); pane.classList.add('tch-clear'); ask.classList.add('tch-bye'); await wait(260); $('.tch-told', ask).append(en, tr); /* told where the answers stood: the sentence keeps its place */ come(en); if (t) { tr.innerHTML = t.replace(/[\u4e00-\u9fff]+/g, m => zh(m)); come(tr, 14, 260); } done(foot); tell(el, text, btn); };
-        if (!o.length) { wait(400).then(() => tell(el, text, btn)).then(() => { if (!gone(el)) end(true); }); return; }
-        ask.onclick = e => { const b = e.target.closest('.tch-o'); if (!b || b.disabled) return; if (b.dataset.i !== '0') { slips++; sfx('wrong'); b.disabled = true; tell(el, text, btn); return; } $$('.tch-o', ask).forEach(x => { x.disabled = true; }); b.classList.add('tch-yes'); setTimeout(() => { if (el.isConnected) end(!slips); }, calm() ? 0 : 420); };
-        wait(400).then(() => tell(el, text, btn));
-      }
-    },
-
     /* ---------- a moment that waits ---------- */
     wait(st, _, el, foot) {
-      const pane = el.parentNode, pic = inPlace(el, st.art, st.pic), order = st.ord ||= shuffle(st.o.map((_, i) => i)), hear = st.hear; let slips = 0, busy = true;
+      const pane = el.parentNode, pic = inPlace(el, st.art, st.pic), order = st.ord ||= shuffle(st.o.map((_, i) => i)), hear = st.hear; let slips = 0, busy = true; const ways = [];
       const bub = (s, cls) => `<div class="tch-they ${cls}"><div class="tch-say">${line(s, { mark: -1 })}<p>${esc(s.e)}</p></div>${say(plain(s), 'Hear it again')}</div>`;
       el.innerHTML = `${k.ask(esc(st.q))}<div class="tch-scene">${hear ? bub(hear, 'tch-first') : ''}<div class="tch-you"><div class="tch-slot" aria-live="polite"><i></i><span></span><b class="tch-ghost" aria-hidden="true">${st.o.map(x => `<em>${line(x.s, { mark: -1 })}<p>${esc(x.s.e)}</p></em>`).join('')}</b></div></div><div class="tch-rr"><div class="tch-re"></div>${st.o.some(x => x.r) ? `<b class="tch-ghost tch-rg" aria-hidden="true">${st.o.filter(x => x.r).map(x => `<em>${bub(x.r, '')}</em>`).join('')}</b>` : ''}</div></div><div class="tch-low"><p class="tch-note" aria-live="polite" hidden></p><div class="tch-tray">${order.map(i => `<button class="tch-line1" data-i="${i}">${line(st.o[i].s, { mark: -1 })}</button>`).join('')}</div></div>`;
       foot.innerHTML = ''; even(el); const slot = $('.tch-slot', el), into = $('span', slot), re = $('.tch-re', el), note = $('.tch-note', el), tray = $('.tch-tray', el), bs = $$('.tch-line1', tray);
@@ -165,7 +120,7 @@ export const touch = k => {
       const halt = on => { pane.classList.toggle('tch-stop', on); document.querySelector('#bd')?.classList.toggle('tch-frozen', on); if (pic) on ? pic.scene?.rest?.() : pic.scene?.wake?.(); else holdScene(on); }, lean = to => { const p = pic || document.querySelector('#bd .bdp'); if (p && !calm()) p.animate([{ transform: 'none' }, { transform: to, offset: .4 }, { transform: 'none' }], { duration: 1700, easing: 'cubic-bezier(.3,0,.2,1)' }); };
       // a long talk on a short phone: the place of the answers, empty now, is given to the talk
       const snug = on => { const low = $('.tch-low', el); low.classList.remove('tch-snug'); if (!on) return; let p = el; while (p && p.scrollHeight <= p.clientHeight + 1) p = p.parentElement; if (p || low.getBoundingClientRect().top + 84 > innerHeight - 74) low.classList.add('tch-snug'); };
-      const yours = () => { if (gone(el)) return; halt(true); slot.classList.add('tch-await'); tray.classList.add('tch-in'); busy = false; };
+      const yours = () => { if (gone(el)) return; halt(true); slot.classList.add('tch-await'); tray.classList.add('tch-in'); busy = false; if (!slips) showHow('wait', el, { turns: Math.min(2, bs.length), at: (q, i) => { const b = bs[i].getBoundingClientRect(); return [b.left + b.width / 2, b.top + b.height / 2]; }, move: (q, i) => { const o = all[i]; if (q) ways[i] ||= way(bs[i], o, slot); o.put(q ? ways[i][0] * q * .5 : 0, q ? ways[i][1] * q * .5 : 0); } }); };
       const give = async (b, o) => {
         if (busy) return; busy = true; const x = st.o[b.dataset.i]; slot.classList.remove('tch-near'); all.forEach(a => { a.idle = true; }); sfx('drop'); await o.go([...way(b, o, slot), { k: 420, c: 34 }]); if (!el.isConnected) return;
         // the line becomes the bubble
@@ -184,11 +139,11 @@ export const touch = k => {
 
     /* ---------- a word like a drop of water ---------- */
     pull(st, _, el, foot) {
-      const w = st.w, of = st.of, n = of.map(x => [...x.z].length), sound = x => read1(x.z || x.w, x.p);
-      el.innerHTML = `${k.ask('Pull it apart')}<button class="tch-drop" aria-label="${esc(w.w)}. Pull it apart"><svg aria-hidden="true"><defs><linearGradient id="tchg" x1="0" y1="0" x2="0" y2="1"><stop class="tch-g1"/><stop class="tch-g2" offset=".5"/><stop class="tch-g3" offset="1"/></linearGradient></defs><g><path class="tch-sh"/><path class="tch-bo"/><path class="tch-ri"/></g></svg>${of.map(x => `<span class="tch-half" lang="zh-CN"><b>${esc(x.z)}</b><small lang="en">${esc(x.e)}</small></span>`).join('')}</button><p class="tch-whole"><b>${esc(w.e)}</b><span style="visibility:hidden">${of.map((x, i) => `<span class="tch-pt">${zh(x.z)} ${esc(x.e)}${i < of.length - 1 ? '<i>+</i>' : ''}</span>`).join('')}${st.h ? `<em>${esc(st.h)}</em>` : ''}</span></p>`;
-      foot.innerHTML = ''; const box = $('.tch-drop', el), g = $('g', box), ps = $$('path', box), hs = $$('.tch-half', box), low = $('.tch-whole', el); let W = 0, f = 80, d = 0, v = 0, goal = null, broke = false, held = new Map(), at0 = 0, from = 0, raf = 0, last = 0, shiver = 0, shAt = 0, ended = false, says = Promise.resolve(), tapped = false, far = 0;
+      const w = st.w, of = st.of, one = of.map(x => x.z).join('') !== w.w, n = of.map(x => [...x.z].length), sound = x => read1(x.z || x.w, x.p);
+      el.innerHTML = `${k.ask('Pull it apart')}<button class="tch-drop${one ? ' tch-whole1' : ''}" aria-label="${esc(w.w)}. Pull it apart"><svg aria-hidden="true"><defs><linearGradient id="tchg" x1="0" y1="0" x2="0" y2="1"><stop class="tch-g1"/><stop class="tch-g2" offset=".5"/><stop class="tch-g3" offset="1"/></linearGradient></defs><g><path class="tch-sh"/><path class="tch-bo"/><path class="tch-ri"/></g></svg>${one ? `<span class="tch-half tch-one" lang="zh-CN"><b>${esc(w.w)}</b></span>` : ''}${of.map(x => `<span class="tch-half" lang="zh-CN"><b>${esc(x.z)}</b><small lang="en">${esc(x.e)}</small></span>`).join('')}</button><p class="tch-whole"><b>${esc(w.e)}</b><span style="visibility:hidden">${of.map((x, i) => `<span class="tch-pt">${zh(x.z)} ${esc(x.e)}${i < of.length - 1 ? '<i>+</i>' : ''}</span>`).join('')}${st.h ? `<em>${esc(st.h)}</em>` : ''}</span></p>`;
+      foot.innerHTML = ''; const box = $('.tch-drop', el), g = $('g', box), ps = $$('path', box), hs = $$('.tch-half:not(.tch-one)', box), low = $('.tch-whole', el); let W = 0, f = 80, d = 0, v = 0, goal = null, broke = false, held = new Map(), at0 = 0, from = 0, raf = 0, last = 0, shiver = 0, shAt = 0, ended = false, says = Promise.resolve(), tapped = false, far = 0;
       const size = () => { W = box.clientWidth; f = Math.min(96, (W - 14) / (n[0] + n[1] + 2.2), box.clientHeight * .42); box.style.setProperty('--f', f + 'px'); g.setAttribute('transform', `translate(${W / 2} ${box.clientHeight * .44})`); draw(); }, most = () => (W - (n[0] + n[1] + .5) * f) / 2 - 6, snap = () => Math.min(f * .6, most() * .8);
-      const draw = () => { const q = shiver * Math.sin((performance.now() - shAt) / 46) * Math.exp(-(performance.now() - shAt) / 190), p = drop(n, f, d, broke ? q : 0), c = (n[0] - n[1]) * f / 2; ps.forEach(x => x.setAttribute('d', p)); hs.forEach((h, i) => { h.style.transform = `translate(${W / 2 + (i ? c + d + n[1] * f / 2 : c - d - n[0] * f / 2)}px,${box.clientHeight * .44}px)`; }); };
+      const draw = () => { const q = shiver * Math.sin((performance.now() - shAt) / 46) * Math.exp(-(performance.now() - shAt) / 190), p = drop(n, f, d, broke ? q : 0), c = (n[0] - n[1]) * f / 2; ps.forEach(x => x.setAttribute('d', p)); if (one) $('.tch-one', box).style.transform = `translate(${W / 2}px,${box.clientHeight * .44}px)`; hs.forEach((h, i) => { h.style.transform = `translate(${W / 2 + (i ? c + d + n[1] * f / 2 : c - d - n[0] * f / 2)}px,${box.clientHeight * .44}px)`; }); };
       const split = () => { if (broke) return; broke = true; shiver = f * .1; shAt = performance.now(); box.classList.add('tch-apart'); low.classList.add('tch-dim'); sfx('match'); buzz([8, 30, 6]); says = (async () => { await wait(120); for (const i of [0, 1]) { if (gone(el)) return; hs[i].classList.add('tch-lit'); await tell(el, sound(of[i])); hs[i].classList.remove('tch-lit'); await wait(140); } })(); };
       const join = async () => { broke = false; box.classList.remove('tch-apart'); low.classList.remove('tch-dim'); sfx('drop'); buzz(12); pop(box, 1.035); const eq = $(':scope>span[style]', low); if (eq) { eq.removeAttribute('style'); come(eq); } await tell(el, sound(w)); if (!ended && !gone(el)) { ended = true; done(foot); } };
       const run = () => { if (!raf) { last = 0; raf = requestAnimationFrame(tick); } }, spring = (to, k1 = 210, c1 = 15, then) => { goal = { to, k1, c1, then }; if (calm()) { d = to; v = 0; const t = goal.then; goal = null; draw(); t?.(); return; } run(); };
@@ -202,12 +157,13 @@ export const touch = k => {
       box.onpointerup = box.onpointercancel = e => { if (!held.delete(e.pointerId)) return; if (held.size) { at0 = reach(); from = broke ? d : d / .62; return; } if (far > 5) shut(); };
       box.onclick = e => { if (far > 5 && e.detail) { far = 0; return; } far = 0; if (broke) { tapped = false; shut(); return; } tapped = true; split(); spring(Math.min(most(), f * .82), 170, 15); says.then(() => { if (tapped) { tapped = false; shut(); } }); };
       box.oncontextmenu = e => e.preventDefault(); new ResizeObserver(() => { if (el.isConnected) size(); }).observe(box); size(); wait(350).then(() => tell(el, sound(w)));
+      showHow('pull', el, { after: 1300, at: q => { const b = box.getBoundingClientRect(); return [b.left + W / 2 + (n[0] - n[1]) * f / 2 + n[1] * f / 2 + d, b.top + box.clientHeight * .44]; }, move: q => { if (!broke && !held.size) { goal = null; d = q * snap() * .92; draw(); } } });
     },
 
     /* ---------- the way the voice moved ---------- */
     flick(st, _, el, foot) {
       const of = st.of, NAME = ['', 'Stays level', 'Climbs', 'Stays low', 'Falls'], WHY = ['', 'It stays high and level.', 'It climbs.', 'It goes low and stays there.', 'It starts high and falls.'], LONG = [0, .5, .5, .72, .36];
-      el.innerHTML = `${k.ask(esc(st.h || 'Send it the way the voice moved'))}<div class="tch-sky"><svg class="tch-ways" aria-hidden="true">${of.map(n => `<path data-n="${n}"/>`).join('')}<path class="tch-trail"/></svg>${of.map(n => `<button class="tch-end" data-n="${n}" aria-label="${NAME[n]}">${n === 3 ? '<svg viewBox="0 0 28 26" aria-hidden="true"><path d="M3 7C6 17 10 20 16 20H25"/></svg>' : toneSvg(n)}<span>${NAME[n]}</span></button>`).join('')}<button class="tch-puff" aria-label="Hear it again"></button></div><p class="tch-note tch-flat" aria-live="polite">&nbsp;</p>`;
+      el.innerHTML = `${k.ask(esc(st.h || 'Flick the ball the way the voice goes'))}<div class="tch-sky"><svg class="tch-ways" aria-hidden="true">${of.map(n => `<path data-n="${n}"/>`).join('')}<path class="tch-trail"/></svg>${of.map(n => `<button class="tch-end" data-n="${n}" aria-label="${NAME[n]}">${n === 3 ? '<svg viewBox="0 0 28 26" aria-hidden="true"><path d="M3 7C6 17 10 20 16 20H25"/></svg>' : toneSvg(n)}<span>${NAME[n]}</span></button>`).join('')}<button class="tch-puff" aria-label="Hear it again"></button></div><p class="tch-note tch-flat" aria-live="polite">&nbsp;</p>`;
       foot.innerHTML = ''; const sky = $('.tch-sky', el), pf = $('.tch-puff', sky), ends = $$('.tch-end', sky), trail = $('.tch-trail', sky), note = $('.tch-note', el); let S = [0, 0], E = {}, slips = 0, busy = false, over = false, path = [], hum = null;
       const lay = () => { const W = sky.clientWidth, H = sky.clientHeight, y0 = !of.includes(2) && (of.includes(1) || of.includes(4)) ? .32 : .5; const far = W - 68; S = [68, H * y0]; E = { 1: [far, H * y0], 2: [far, H * (y0 - .32)], 3: [far, H * Math.min(.84, y0 + .32)], 4: [of.includes(3) ? W * .54 : far, H * Math.min(.86, y0 + (of.includes(3) ? .52 : .42))] }; for (const b of ends) { const [x, y] = E[b.dataset.n]; b.style.left = x + 'px'; b.style.top = y + 'px'; } for (const n of of) $(`path[data-n="${n}"]`, sky).setAttribute('d', road(n)); pf.style.left = S[0] + 'px'; pf.style.top = S[1] + 'px'; };
       const road = n => { const [x, y] = S, [a, b] = E[n], w = a - x; return n === 1 ? `M${x} ${y}L${a} ${b}` : n === 2 ? `M${x} ${y}C${x + w * .35} ${y} ${x + w * .7} ${y - (y - b) * .45} ${a} ${b}` : n === 3 ? `M${x} ${y}C${x + w * .16} ${y} ${x + w * .2} ${b} ${x + w * .48} ${b}L${a} ${b}` : `M${x} ${y}C${x + w * .3} ${y} ${x + w * .72} ${y + (b - y) * .5} ${a} ${b}`; };
@@ -221,7 +177,7 @@ export const touch = k => {
         await wait(420); if (gone(el)) return; o.put(0, 0); tell(el, st.s); await fly(n, LONG[n] * 1000); if (!el.isConnected) return; done(foot); o.idle = false;
       };
       const o = thing(pf, { lean: .006, grab: () => { path = [[0, 0]]; }, move: x => { if (over) return; if (!hum) hum = singer?.(); path.push([x.x, x.y]); hum?.to(cap(210 - x.y * .55, 95, 330)); }, drop: x => { hum?.stop(); hum = null; if (over) return x.to(0, 0); path.push([x.x + x.vx * .1, x.y + x.vy * .1]); choose(toneOf(path, of)); }, tap: x => { x.to(0, 0); hear(); }, paint: x => { const v = Math.min(1, Math.hypot(x.vx, x.vy) / 2600), a = Math.atan2(x.vy, x.vx); pf.style.transform = `translate3d(${x.x.toFixed(1)}px,${x.y.toFixed(1)}px,0) rotate(${a}rad) scale(${1 + v * .34},${1 - v * .2}) rotate(${-a}rad)`; } });
-      ends.forEach(b => { b.onclick = () => choose(+b.dataset.n); }); new ResizeObserver(() => { if (el.isConnected) lay(); }).observe(sky); lay(); wait(450).then(hear);
+      ends.forEach(b => { b.onclick = () => choose(+b.dataset.n); }); new ResizeObserver(() => { if (el.isConnected) lay(); }).observe(sky); lay(); wait(450).then(hear).then(() => { if (!gone(el) && !busy && !over) showHow('flick', el, { after: 200, turns: 2, at: pf, move: (q, i) => { const p = $(`path[data-n="${of[i]}"]`, sky), c = p.getPointAtLength(p.getTotalLength() * q * .55); o.put(c.x - S[0], c.y - S[1]); } }); });
     },
 
     /* ---------- one place in a line that turns ---------- */
@@ -237,7 +193,7 @@ export const touch = k => {
       rol.onclick = e => { const b = e.target.closest('button'); if (!b) return; if (+b.dataset.i !== near) turn(+b.dataset.i); else tell(el, plain(o[now].s)); }; rol.onkeydown = e => { const x = { ArrowDown: 1, ArrowUp: -1 }[e.key]; if (x) { e.preventDefault(); turn(near + x); } };
       // a mouse can take hold of it too
       let grip = null; rol.addEventListener('pointerdown', e => { if (e.pointerType === 'mouse') grip = [e.clientY, rol.scrollTop, 0]; }); rol.addEventListener('pointermove', e => { if (!grip) return; const y = e.clientY - grip[0]; if (Math.abs(y) > 4) { grip[2] = 1; rol.style.scrollSnapType = 'none'; rol.scrollTop = grip[1] - y; } }); const loose = () => { if (!grip) return; const g = grip; grip = null; if (g[2]) { turn(cap(Math.round(rol.scrollTop / h()), 0, o.length - 1)); setTimeout(() => { rol.style.scrollSnapType = ''; }, 350); const eat = e => { e.stopPropagation(); e.preventDefault(); }; addEventListener('click', eat, { capture: true, once: true }); setTimeout(() => removeEventListener('click', eat, { capture: true }), 60); } }; rol.addEventListener('pointerup', loose); rol.addEventListener('pointerleave', loose);
-      requestAnimationFrame(shape); shape(); wait(400).then(() => tell(el, plain(o[0].s))); setTimeout(() => { if (had.size < 2 && !near && !gone(el) && !calm()) rol.animate([{ translate: '0' }, { translate: `0 ${-h() * .42}px` }, { translate: '0' }], { duration: 1000, easing: 'ease-in-out' }); }, 1500);   // untouched, it shows once that it turns
+      requestAnimationFrame(shape); shape(); wait(400).then(() => tell(el, plain(o[0].s))); showHow('wheel', el, { after: 1300, at: q => { const b = rol.getBoundingClientRect(); return [b.left + b.width / 2, b.top + b.height / 2 + h() * (.35 - q * .75)]; }, move: q => { rol.style.translate = q ? `0 ${-h() * .42 * q}px` : ''; } });
     },
 
     /* ---------- two doors ---------- */
@@ -255,6 +211,7 @@ export const touch = k => {
           if (!calm()) c.animate([{ scale: 1, opacity: 1 }, { scale: .34, opacity: 0 }], { duration: 260, easing: 'cubic-bezier(.4,0,.7,.4)', fill: 'forwards' }); await wait(230); $('.tch-in1', dr[i]).insertAdjacentHTML('beforeend', `<em${han(it.z) ? ' lang="zh-CN"' : ''}>${esc(it.z)}</em>`); $$('.tch-why', el).forEach((w, j) => { w.innerHTML = j === i && it.why ? `<b${han(it.z) ? ' lang="zh-CN"' : ''}>${esc(it.z)}</b> ${esc(it.why)}` : ''; }); swing(i, 0, 340); sfx('match'); buzz(8); if (han(it.z)) tell(el, it.z); at++; await wait(at < items.length ? 260 : 1700); if (el.isConnected) next();
         };
         o = thing(c, { grab: () => sfx('tap'), move: () => ds.forEach((_, i) => swing(i, pull(c, i))), drop: x => { const p = ds.map((_, i) => pull(c, i)), i = p[0] > p[1] ? 0 : 1; if (p[i] > .4) go(i); else if (x.vy < -650) go(mid(c)[0] + x.vx * .16 < innerWidth / 2 ? 0 : 1); else { ds.forEach((_, j) => swing(j, 0, 260)); x.to(0, 0); } }, tap: x => { x.to(0, 0); } }); dr.forEach((b, i) => { b.onclick = () => go(i); });
+        if (!at) showHow('doors', el, { turns: 2, after: 900, at: c, move: (q, i) => { if (busy || o.held) return; if (!q) { o.put(0, 0); [0, 1].forEach(j => swing(j, 0)); return; } const to = mid(dr[i]), me = mid(c); o.put((to[0] - me[0] + o.x) * q * .8, (to[1] - me[1] + o.y) * q * .62); swing(i, q * .6); } });
       };
       // all of them are through: both doors stand open, what went in is there to see, and only now the rule
       const close = () => { const box = $('.tch-doors', el), y = box.getBoundingClientRect().top; box.style.cssText = `flex:none;height:${box.offsetHeight}px`; deal.innerHTML = ''; dr.forEach((b, i) => { b.disabled = true; setTimeout(() => swing(i, 1.13, 620), i * 90); }); el.classList.add('tch-told'); note.innerHTML = `<b>${esc(st.rule).replace(/[\u4e00-\u9fff]+/g, '<i lang="zh-CN">$&</i>')}</b>`; come(note, 10, 260); box.style.marginTop = `${parseFloat(getComputedStyle(box).marginTop) + y - box.getBoundingClientRect().top}px`; sfx('right'); count(st, slips * 3 <= items.length); done(foot); };
@@ -276,7 +233,7 @@ export const touch = k => {
       };
       const near = b => { const [x, y] = mid(b), [a, c] = mid(hole); return Math.hypot((x - a) * .8, y - c) < 78; };
       const all = $$('.tch-plug', el).map((b, i) => thing(b, { grab: () => sfx('tap'), move: () => hole.classList.toggle('tch-near', near(b)), drop: o => { const [x, y] = mid(b), [a, c] = mid(hole), up = o.vy < -420 && Math.abs(x + o.vx * (c - y) / Math.min(-1, o.vy) - a) < 130; hole.classList.remove('tch-near'); near(b) || up ? send(b, o, xs[i]) : o.to(0, 0); }, tap: o => send(b, o, xs[i]) }));
-      wait(420).then(() => tell(el, plain(s)));
+      wait(420).then(() => tell(el, plain(s))); const plug = $('.tch-plug', el); let goes = null; showHow('socket', el, { after: 1500, at: plug, move: q => { if (busy || all[0].held) return; if (q && !goes) goes = way(plug, all[0], hole); all[0].put(q ? goes[0] * q * .75 : 0, q ? goes[1] * q * .75 : 0); hole.classList.toggle('tch-near', q > .8); } });
     },
 
     /* ---------- the word two halves turn on ---------- */
@@ -296,8 +253,7 @@ export const touch = k => {
       // the leaf is as tall as its longest half from the start, so nothing moves while it turns
       const tall = () => { inn.style.minHeight = ''; const i = Math.max(face, 0), h = Math.max(...o.map(x => { inn.innerHTML = `${line(x.b, { mark: -1 })}<p>${esc(x.b.e)}</p>`; return inn.offsetHeight; })); face = -1; p = i; inn.style.minHeight = h + 'px'; };
       tall(); draw(); wait(450).then(() => { if (!seen.size && !gone(el) && goal == null && !held) rest(); });
-      // untouched, it shows once that it turns
-      setTimeout(() => { if (calm() || p || goal != null || held || gone(el)) return; const t0 = performance.now(), f = now => { if (held || goal != null || !el.isConnected) return; const t = Math.min(1, (now - t0) / 1000); p = t < 1 ? .17 * Math.sin(Math.PI * t) ** 2 : 0; draw(); if (t < 1) requestAnimationFrame(f); }; requestAnimationFrame(f); }, 1500);
+      showHow('hinge', el, { after: 1500, at: q => { const b = leaf.getBoundingClientRect(); return [b.left + b.width / 2, b.top + 90 - q * 60]; }, move: q => { if (held || goal != null) return; p = q * .24; draw(); } });
     }
   };
 };

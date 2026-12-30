@@ -9,7 +9,8 @@ import { $, $$, main, esc, say, openSheet, closeSheet, hidePop } from './core.js
 import { MODES, LANGS, ASK, modeName, translate, loadExamples, examplesNow } from './cloud-model.js';
 import { C, keep, remember, isSaved, toggleSaved, clearHistory } from './cloud-store.js';
 import { loadLex } from './cloud-lex.js';
-import { zline, dialHTML, dial, copyBtn, hold, PUNCT } from './cloud-ui.js';
+import { zline, copyBtn, hold, PUNCT } from './cloud-ui.js';
+import { menu } from './unfold.js';
 import { dictionaryPage } from './cloud-dict.js';
 import { analyzerPage } from './cloud-analyzer.js';
 import { explorerPage } from './cloud-explorer.js';
@@ -60,7 +61,7 @@ function translator() {
     <div class="cin0"${free ? '' : ' hidden'}><label class="cfield"><span class="vh">English to translate</span><textarea id="cin" rows="2" maxlength="600" placeholder="Type or paste English" autocomplete="off" autocapitalize="sentences" spellcheck="true" enterkeyhint="go">${esc(T.text)}</textarea></label>
       <button class="ib cclr" aria-label="Clear" hidden>${icon('x')}</button></div>
     ${free ? '<div class="ctry"><span>Try</span><div class="ctryrow"></div></div>' : `<button class="cgot" aria-haspopup="dialog" aria-label="Choose another sentence"><span></span>${icon('down')}</button>`}
-    ${free ? '' : '<div class="cbar">'}<div class="cdialw">${dialHTML(MODES, C.mode)}</div>${free ? '' : '</div>'}
+    ${free ? '' : '<div class="cbar">'}<button class="cstyle" aria-haspopup="listbox"><span><b>${modeName(C.mode)}</b></span><small>Style</small>${icon('down')}</button>${free ? '' : '</div>'}
     <div class="cout" aria-live="polite"></div>
     <div class="cbar cdow"${free ? '' : ' hidden'}><button class="btn main wide cdo" disabled>Translate</button></div></div>`;
   const input = $('#cin'), out = $('.cout'), go = $('.cdo'), clr = $('.cclr');
@@ -124,11 +125,10 @@ function translator() {
   clr.onclick = () => { choose(); input.focus(); };
   go.onclick = () => run();
   const same = () => T.res?.ok && input.value.trim() === T.res.text;
-  const dl = dial($('.cdial'), {
-    // ready answers follow the finger; an answer that has to be made is asked for once, when the finger lifts
-    onInput: m => { C.mode = m; if (same() && T.res.source === 'example') run(false); else button(); },
-    onChange: () => { keep(); if (same() && T.res.source === 'example') remember(T.res); else if (same()) run(); }
-  });
+  const dl = { set: m => { $('.cstyle b').textContent = modeName(m); } };
+  $('.cstyle').onclick = e => menu(e.currentTarget, MODES.map(([v, n]) => [v, `<span><b>${n}</b></span><i class="dot"></i>`]), MODES.findIndex(m => m[0] === C.mode), m => {
+    styled(m); keep(); if (!same()) button(); else run(T.res.source !== 'example').then(() => { if (T.res?.source === 'example') remember(T.res); });
+  }, 'Style');
   $('.page').addEventListener('click', async e => {
     const b = e.target.closest('button'); if (!b) return;
     if (b.dataset.ex) useExample(b.dataset.ex);

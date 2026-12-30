@@ -151,21 +151,11 @@
 :root{--mark:url(../img/mark.svg) center/contain no-repeat;--sea:#fff}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--sea:#ffffff24}}
 :root[data-theme=dark]{--sea:#ffffff24}
-.ymk,.end::before,.dend::before,.fin.won::before,.page.me::after{background:var(--ink);-webkit-mask:var(--mark);mask:var(--mark)}
+.ymk,.end::before,.dend::before,.fin.won::before{background:var(--ink);-webkit-mask:var(--mark);mask:var(--mark)}
 .ymk{display:block;flex:none;width:48px;height:48px}
 .doinst .ymk{width:44px;height:44px}
-/* the opening moment: the mark writes itself, stroke by stroke, over a sea of cloud */
-#hello{position:fixed;inset:0;z-index:99;display:grid;place-content:center;justify-items:center;gap:10px;overflow:hidden;background:var(--paper);color:var(--ink);pointer-events:none;animation:hello-out .22s ease .3s forwards}body:has(main>.wait) #hello{animation:hello-hold .22s ease 5s forwards}
-#hello svg{position:relative;z-index:1;margin-top:-8vh}#hello path{stroke-dasharray:1;stroke-dashoffset:1;animation:hello-draw .4s cubic-bezier(.3,0,.2,1) .03s forwards}
-#hello b{position:relative;z-index:1;font-size:calc(26px*var(--ts));font-weight:500;letter-spacing:-.04em;animation:hello-in .3s ease .12s backwards}
-#hello i{position:absolute;inset:auto -12% -6%;height:42%;filter:blur(16px);animation:hello-sea .7s ease-out both;
-  background:radial-gradient(60px 46px at 8% 46%,var(--sea) 98%,#0000),radial-gradient(84px 60px at 24% 52%,var(--sea) 98%,#0000),radial-gradient(70px 50px at 41% 44%,var(--sea) 98%,#0000),radial-gradient(96px 66px at 59% 54%,var(--sea) 98%,#0000),radial-gradient(74px 52px at 77% 45%,var(--sea) 98%,#0000),radial-gradient(88px 60px at 93% 52%,var(--sea) 98%,#0000),linear-gradient(#0000 52%,var(--sea) 53%)}
-@keyframes hello-draw{to{stroke-dashoffset:0}}@keyframes hello-in{from{opacity:0;transform:translateY(4px)}}@keyframes hello-hold{to{opacity:0;visibility:hidden}}@keyframes hello-out{to{opacity:0;visibility:hidden}}@keyframes hello-sea{from{transform:translate(3%,14%);opacity:0}}
-.seen #hello,[data-calm] #hello{display:none}@media(prefers-reduced-motion:reduce){#hello{display:none}}
-/* waiting: the mark writes itself again and again, in place of a spinner */
-.wait .mark path{stroke-dasharray:1;animation:wait-draw 2.2s cubic-bezier(.4,0,.2,1) infinite}@keyframes wait-draw{0%{stroke-dashoffset:1;opacity:1}55%,80%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
-.wait:not(:has(svg))::before{content:"";display:block;width:64px;height:64px;margin:0 auto 14px;background:var(--ink);-webkit-mask:url(../img/mark.svg) center/contain no-repeat;mask:url(../img/mark.svg) center/contain no-repeat;animation:breathe 2.4s ease-in-out infinite}
-@media(prefers-reduced-motion:reduce){.wait .mark path,.wait::before{animation:none!important}}[data-calm] .wait .mark path,[data-calm] .wait::before{animation:none!important}
+/* waiting inside the app: the mark over the small bar (css/load.css) */
+.wait:has(.ybar)::before{content:"";display:block;width:64px;height:64px;margin:0 auto;background:var(--ink);-webkit-mask:var(--mark);mask:var(--mark)}
 /* Learn, on a phone: the mark and the name head the page */
 .yh{display:flex;align-items:center;gap:10px;margin-left:-3px;padding:max(14px,env(safe-area-inset-top)) 0 2px;margin-bottom:calc(-1*max(0px,env(safe-area-inset-top) - 12px));font-size:28px;font-weight:500;letter-spacing:-.05em;line-height:48px}
 /* the head of a sub-page (Streak, XP, Settings and the rest) when nothing else sits on the right */
@@ -173,9 +163,8 @@
 .end::before{content:"";width:68px;height:68px;margin-bottom:16px;flex:none;animation:s-lift var(--d-slow) var(--ease) .15s backwards}
 .dend::before,.fin.won::before{content:"";display:block;width:64px;height:64px;margin:0 auto 14px}
 /* the foot of Me: the mark, as at the end of a book */
-.page.me::after{content:"";display:block;width:64px;height:64px;margin:44px auto 0}
 @media(prefers-reduced-motion:reduce){.end::before{animation:none}}
-@media(min-width:900px){.yh,.page.me::after{display:none}.brand{gap:9px;font-size:calc(26px*var(--ts));letter-spacing:-.05em;z-index:9}.brand .ymk{width:48px;height:48px}}
+@media(min-width:900px){.yh{display:none}.brand{gap:9px;font-size:calc(26px*var(--ts));letter-spacing:-.05em;z-index:9}.brand .ymk{width:48px;height:48px}}
 
 /* the chapter's open question (js/hooks.js) */
 .hookq{margin:0;font-size:var(--t-lg);font-weight:500;line-height:1.25;letter-spacing:-.02em;text-wrap:balance}
@@ -205,5 +194,5 @@
 .unf{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:none;color:var(--ink);overflow:hidden;touch-action:none;outline:0}.unf::backdrop{background:none}
 .unf-dim{position:absolute;inset:0;background:light-dark(#11121433,#0000008c)}
 .unf-at{position:absolute;filter:drop-shadow(0 0 .5px light-dark(#0004,#fff8)) drop-shadow(0 14px 28px light-dark(#10111438,#000000b3))}.unf-cut{height:100%;background:light-dark(#fff,#2a2a2e)}
-.unf-in button{position:relative;display:flex;align-items:center;gap:14px;width:100%;padding:9px 16px;text-align:left;transition:background var(--d-fast);outline-offset:-4px;border-radius:var(--r-md)}.unf-in button.dn{background:var(--fill)}.unf-in button+button::before{content:"";position:absolute;top:0;left:68px;right:16px;height:.5px;background:var(--line)}
+.unf-in button{position:relative;display:flex;align-items:center;gap:14px;width:100%;padding:9px 16px;text-align:left;transition:background var(--d-fast);outline-offset:-4px;border-radius:var(--r-md)}.unf-in button.dn{background:var(--fill)}.unf-in button+button::before{content:"";position:absolute;top:0;left:68px;right:16px;height:.5px;background:var(--line)}.unf-in button:not(:has(.sq))::before{left:16px}
 .unf-v{position:absolute;right:16px;top:50%;translate:0 -50%;color:var(--faint)}.unf-v svg{display:block;width:17px;height:17px}.unf-in .sq .rdic{width:38px;height:38px}.unf-in span{flex:1}.unf-in b{font-weight:500}.unf-in [aria-selected=true] .dot{box-shadow:inset 0 0 0 8px var(--ink)}

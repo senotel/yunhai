@@ -4,10 +4,6 @@ const hi = S('你好 ！', 'nǐ hǎo|', 'Hello!'), ty = S('谢谢 你 ！', 'xi�
 const gran = S('姥姥 ， 我 回来 看望 您 了 ！', 'lǎolao||wǒ|huílái|kànwàng|nín|le|', 'Grandma, I’ve come back to see you!');
 const say = (z, p, s) => ({ z, p, s });
 export const DEMO = [
-  { n: 'mist', t: 'Mist, HSK 1', look: 'camp', art: 'platform', q: [{ type: 'mist', m: 'open', s: hi }] },
-  { n: 'pay', t: 'Pay off, HSK 1', look: 'camp', art: 'platform', q: [{ type: 'mist', m: 'pay', s: hi, o: ['Hello!', 'Goodbye!', 'Thank you!'] }], was: { type: 'mist', m: 'open', s: hi, fog: ['你好'], ago: 372e3 } },
-  { n: 'mist5', t: 'Mist, HSK 5', look: 'five', art: 'gate', q: [{ type: 'mist', m: 'open', s: gran, art: 'gate' }] },
-  { n: 'pay5', t: 'Pay off, HSK 5', look: 'five', art: 'gate', q: [{ type: 'mist', m: 'pay', s: gran, art: 'gate', o: ['Grandma, I’ve come back to see you!', 'Grandma, I’m going back tomorrow!', 'Grandma, have you seen my things?'] }], was: { type: 'mist', m: 'open', s: gran, fog: ['看望'], ago: 505e3 } },
   { n: 'wait', t: 'Wait', look: 'camp', art: 'tea', q: [{ type: 'wait', q: 'You pour her tea. She thanks you.', hear: ty, o: [{ s: wel, ok: 1, r: bye, e: 'She smiles and drinks.' }, { s: hi, r: hi, e: 'She says hello back, a little puzzled.', why: '你好 only opens a conversation.' }] }] },
   { n: 'wait5', t: 'Wait, HSK 5', look: 'five', q: [{ type: 'wait', q: 'Your friend’s son just got into university.', o: [{ s: S('恭喜 恭喜 ！', 'gōngxǐ|gōngxǐ|', 'Congratulations!'), ok: 1, e: 'Your friend beams.' }, { s: S('祝 你 成功 ！', 'zhù|nǐ|chénggōng|', 'I wish you success!'), e: 'Your friend looks lost: it has already happened.', why: '祝 is for what is still to come.' }] }] },
   { n: 'pull', t: 'Pull', look: 'camp', art: 'tea', q: [{ type: 'pull', h: 'What is inside “you’re welcome”?', w: { w: '不客气', p: 'bú kèqi', e: 'You’re welcome' }, of: [{ z: '不', p: 'bù', e: 'not' }, { z: '客气', p: 'kèqi', e: 'polite' }] }] },

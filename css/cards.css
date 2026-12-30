@@ -82,7 +82,7 @@ body:has(.deck,.dend) :is(#tabs,.brand){display:none!important}
 /* Done in a tall sheet is always in reach; what scrolls under it fades out */
 .shfoot{position:sticky;bottom:0;z-index:2;margin:6px -4px -30px;padding:16px 4px max(24px,env(safe-area-inset-bottom));background:linear-gradient(#0000,light-dark(#f5f5f6,#19191b) 16px)}.inner .shfoot .btn.wide{margin:0}
 
-.rvp .seg .held::after{content:"";position:absolute;top:50%;margin:-2.5px 0 0 7px;width:5px;height:5px;border-radius:50%;background:currentColor}
+.rvp .seg .held:not([aria-pressed=true])::after{content:"";position:absolute;top:50%;margin:-2.5px 0 0 7px;width:5px;height:5px;border-radius:50%;background:currentColor}
 /* Review Center: the cards and the title on Cloud are one door; on its page the other ways lie under the one button (js/review-center.js) */
 .rcdoor{display:grid;justify-items:center;width:100%;border-radius:var(--r-lg);color:inherit;transition:scale var(--d-base) var(--spring-soft)}.rcdoor.dn{scale:.975;transition-duration:var(--d-press)}
 .rcdoor h2{display:flex;align-items:center;gap:9px;padding-left:23px}.rcdoor h2 .ic{width:14px;height:14px;color:var(--muted)}
@@ -117,7 +117,7 @@ li:not(.open)>.fold{visibility:hidden;transition:grid-template-rows var(--d-slow
 .pick small{display:block;color:var(--muted);font-weight:400}
 @media(max-height:700px){.fhero{padding-top:28px}.bk>.bs{margin-top:16px;padding-top:16px}.fz{font-size:calc(56px*var(--z))}.acts3{margin-top:12px}.bk{padding-top:14px}.bk h3{margin:18px 0 10px;padding-top:16px}}
 /* a word that changes in a button never moves what stands beside it */
-.rcall,.srow .all{min-width:104px}
+.rcall,.srow .all{min-width:104px}@media(max-width:345px){.srow .all{min-width:0;padding:0 12px;font-size:calc(14px*var(--ts))}.srow .sect{padding:0 12px;gap:6px;font-size:calc(14.5px*var(--ts))}}
 
 .fc .scroll,.fc .scroll *{touch-action:pan-y}   /* a sideways swipe belongs to the card, not to the text on it */
 /* the narrowest phones: whole words in the rows and tiles */

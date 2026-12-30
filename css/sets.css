@@ -15,7 +15,7 @@
 .slist .grip{margin-right:4px;cursor:grab;touch-action:none}.slist .grip .ic{width:20px;height:20px;color:var(--muted)}
 .edit .slist .go{padding-left:6px}
 .slist.sorting li{transition:transform var(--d-fast) var(--ease)}.slist li.lift{z-index:2;transition:none;box-shadow:var(--sh-3);border-radius:var(--r-md);background:var(--solid)}.slist li.lift+li,.slist.sorting li{background-image:none}
-.sadd .ic{width:15px;height:15px}.sdel{margin-top:6px;color:var(--bad)}
+.sadd .ic{width:15px;height:15px}.btn.sdel{margin-top:10px;color:var(--bad);background:none;box-shadow:none}.btn.sdel.dn{background:var(--fill)}
 /* own card form */
 .own{display:grid;gap:14px}.own label{display:grid;gap:6px}.own label span{margin-left:4px;font-size:calc(14px*var(--ts));font-weight:500;color:var(--muted)}
 .own input{height:52px;padding:0 16px;border:0;border-radius:var(--r-md);background:var(--fill);outline:0;font-size:var(--t-md)}.own input:focus-visible{box-shadow:0 0 0 2px var(--ink)}.own input::placeholder{color:var(--muted);opacity:1}

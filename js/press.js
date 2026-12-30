@@ -4,7 +4,7 @@
 // A tap that leaves the page or closes a sheet waits until the press has been seen (SEEN from the touch), then does its work: before,
 // "Leave for now" was gone before it could go down. A touch that turns into a scroll takes the press off.
 const WHAT = 'button,a[href],summary,[role=button],[role=switch],[role=tab],[role=radio],label.press', WAIT = 45, SEEN = 95;
-const ROW = 'li>a,li>button,li>div>a,.cocard,.stop,summary', OWN = '.tile,.stop,.cohold,.spd,.word,.tch-drop,.tch-line,.tch-puff';   // ROW: long lists under a scrolling thumb. OWN: moved by code of their own.
+const ROW = 'li>a,li>button,li>div>a,.cocard,.stop,summary', OWN = '.tile,.stop,.spd,.word,.tch-drop,.tch-line,.tch-puff';   // ROW: long lists under a scrolling thumb. OWN: moved by code of their own.
 const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
 let el = null, at = 0, timer = 0, last = null, lastAt = 0, drawn = false;
 // a busy phone may skip pictures: the press counts as seen only once one was drawn with the button well down

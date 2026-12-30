@@ -31,7 +31,7 @@ function level(n) {
 
 function home() {
   main.innerHTML = `<div class="page subp cl tin cdict cex">${top('Word Explorer', { back: '#cloud' })}
-    <label class="search">${icon('search')}<input id="xfind" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Characters, pinyin or English" aria-label="Explore a word" value="${esc(ui.q)}"><button class="clr ib" type="button" aria-label="Clear search" hidden>${icon('x')}</button></label>
+    <label class="search">${icon('search')}<input id="xfind" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Chinese or English" aria-label="Explore a word" value="${esc(ui.q)}"><button class="clr ib" type="button" aria-label="Clear search" hidden>${icon('x')}</button></label>
     <div class="xres" aria-live="polite"></div></div>`;
   const input = $('#xfind'), res = $('.xres'); let turn = 0;
   const paint = async () => {

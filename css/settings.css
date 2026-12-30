@@ -5,7 +5,7 @@
 .nodes>li.opl{display:block}.oplb>.ic:last-child{transition:rotate var(--d-base) var(--ease)}.oplb em.n{transition:opacity var(--d-fast)}.oplb[aria-expanded=true]>.ic:last-child{rotate:180deg}.oplb[aria-expanded=true] em.n{opacity:0}
 .nodes>li.opl>.opin{padding:2px 14px 14px}.nodes>li.opl>.opin[hidden]{display:none!important}.nodes>li.opl.spr>.opin{padding-bottom:4px}
 .set .nodes:has([data-read]):not(#z),.panel .nodes:not(#z){--in:16px}
-.panel>h3:first-child{margin-top:4px}
+.panel>h3:first-child{margin-top:0}
 /* a row with its answers beside its name */
 .nodes .avatar .ic{width:54%;height:54%;color:inherit}
 .segr b{white-space:nowrap}.nodes>li.segr>div{padding:5px 16px;min-height:62px}.segr .seg{flex:0 0 auto;width:min(196px,54vw - 24px);background:var(--fill)}.segr .seg button{padding:0 4px}

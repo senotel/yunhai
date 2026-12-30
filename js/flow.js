@@ -3,21 +3,8 @@
 import { built } from './forget.js';
 const text = s => s.t.join(''), word = t => /[\p{L}\p{N}]/u.test(t), 
   zh = l => l.map(x => x?.t ? { s: x, en: '' } : x).filter((x, i, a) => x?.s?.t && a.findIndex(y => y?.s?.t && text(y.s) === text(x.s)) === i);
-const camp = n => (n.q || []).filter(s => /^(speak|order|mist)$/.test(s.type) && s.s?.t).map(s => s.s);
+const camp = n => (n.q || []).filter(s => /^(speak|order)$/.test(s.type) && s.s?.t).map(s => s.s);
 
-/* ---------- the line a stop is there for ---------- */
-// u: the chapter as Learn knows it; unit: the same one with its texts (HSK 5, once they are there). A stop may bring its own: n.line, a sentence or
-// the key of one of the chapter's lines. hide: the word that is still in the mist, one the stop teaches where it teaches one
-const fits = s => s?.t && text(s).length <= 18;
-export function lineFor(u, n, { unit, byKey = {} } = {}) {
-  const own = n.line?.t ? n.line : u.lines?.[n.line], at = +n.n?.slice(1) - 1, ws = unit?.lessons || [], of = k => byKey[k]?.s, open = unit?.open || [];
-  const some = (i, from = 0) => { const l = (ws[i]?.words || []).map(of).filter(fits); return l[from % l.length]; };
-  const less = i => fits(open[i]?.s) ? open[i].s : some(i);
-  const s = own || (n.q ? camp(n).at(-1) || of(n.q.find(x => x.k)?.k) : /^[lp]\d/.test(n.n) ? n.n[0] === 'l' ? less(at) : some(at) : /^[rg]\d/.test(n.n) ? some(at, 2) : n.n === 'd' ? unit?.dialogues?.[0]?.l[0]?.s : n.n === 'k' ? some(3, 1) : n.n === 'x1' ? unit?.pics?.flat()[1]?.s : null);
-  if (!fits(s)) return null; const new1 = new Set([...(n.q || []).filter(x => x.type === 'word').map(x => byKey[x.k]?.w), ...(/^l\d/.test(n.n) ? ws[at]?.words || [] : []).map(k => byKey[k]?.w)]);
-  let hide = s.t.findIndex(t => new1.has(t)); if (hide < 0 && s.i >= 0) hide = s.i; if (hide < 0) s.t.forEach((t, i) => { if (word(t) && (hide < 0 || t.length >= s.t[hide].length)) hide = i; });
-  return { s, hide };
-}
 /* ---------- what can be said now ---------- */
 // The lines of some stops, [{ s, en }]. Written in the data (can: on a stop, or on the chapter under the stop's key; a plain list on the chapter is
 // for its end). Otherwise the lines the learner built and said there

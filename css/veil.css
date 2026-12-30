@@ -8,9 +8,7 @@
 .vl-sc{grid-area:1/1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;padding:0 20px;min-width:0;text-align:center;animation:vl-in .6s var(--ease) backwards}.vl-by{opacity:0;filter:blur(12px);transform:translateY(-10px);transition:opacity .22s,filter .22s,transform .22s}
 .vl-sc h1{margin:0;font-size:clamp(25px,7.2vw,34px);line-height:1.2;letter-spacing:-.025em;font-weight:600;max-width:15em;text-wrap:balance}.vl-sc p{margin:0}
 @keyframes vl-in{from{opacity:0;filter:blur(14px);transform:translateY(12px)}}@keyframes vl-up{from{opacity:0;transform:translateY(12px)}}
-.vl-fog{position:relative;display:flex;flex-wrap:wrap;justify-content:center;max-width:100%;padding:18px 0;color:inherit;font:600 min(calc((100vw - 44px)/var(--n)),76px)/1.25 var(--zh);touch-action:none;outline-offset:8px}
-.vl-fog b{--c:0;font-weight:600;opacity:calc(.16 + var(--c)*.84);filter:blur(calc((1 - var(--c))*.24em));transition:opacity .3s,filter .3s}.vl-fog.vl-thin b{opacity:calc(.42 + var(--c)*.58);filter:blur(calc((1 - var(--c))*.11em))}.vl-fog.vl-ok b{filter:none}.vl-fog .vl-pu:last-of-type{margin-right:-.5em}
-.vl-fing{position:absolute;left:10%;top:50%;width:56px;height:56px;margin:-28px;border-radius:50%;background:light-dark(#ffffff80,#ffffff30);box-shadow:0 4px 18px #2c425a33,inset 0 0 0 1px light-dark(#fff,#ffffff70);opacity:0;pointer-events:none}.vl-hint:not(.vl-by1,.vl-ok) .vl-fing{animation:vl-rub 2.4s cubic-bezier(.45,0,.4,1) infinite}@keyframes vl-rub{0%{opacity:0;left:10%}15%,75%{opacity:1}100%{opacity:0;left:90%}}
+@keyframes vl-rub{0%{opacity:0;left:10%}15%,75%{opacity:1}100%{opacity:0;left:90%}}
 @media(max-height:700px){.vl-sc{gap:16px}.vl>footer{min-height:calc(env(safe-area-inset-bottom) + 124px)}}
-@media(prefers-reduced-motion:reduce){.vl-hint:not(.vl-by1,.vl-ok) .vl-fing{animation:none;opacity:1;left:50%}.vl-sc,.vl>footer .btn{animation:none}}
-.vl-fog{transition:scale var(--d-press)}.vl-fog.dn{scale:.985;opacity:.9}.vl .op-x{transition:scale var(--d-press)}.op-x.dn{scale:.9;opacity:.8}
+@media(prefers-reduced-motion:reduce){.vl-sc,.vl>footer .btn{animation:none}}
+.vl .op-x{transition:scale var(--d-press)}.op-x.dn{scale:.9;opacity:.8}
