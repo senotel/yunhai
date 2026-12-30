@@ -124,7 +124,7 @@ a.tohere:has(~.dayslip){left:calc(max(20px,50% - 215px) + 128px);padding:0}.tohe
 .pfold{position:absolute;z-index:4;left:50%;translate:-50% 0;display:flex;align-items:center;justify-content:center;gap:9px;height:44px;margin:0;font-size:var(--t-base);white-space:nowrap}.pfold b{font-weight:500}
 .pfold{padding:0 16px;border-radius:var(--r-full);background:light-dark(#ffffff9e,#ffffff14);box-shadow:inset 0 1px 0 light-dark(#fff,#ffffff2e),inset 0 0 0 .5px light-dark(#1112141f,#ffffff2b),0 4px 10px -8px var(--shade)}.pfold.dn{background:light-dark(#fff,#ffffff29)}.pfold .ic{width:17px;height:17px}.pfold .ic:last-child{width:12px;height:12px;opacity:.6;transition:rotate var(--d-base) var(--ease)}.pfold[aria-expanded=true] .ic:last-child{rotate:180deg}
 /* the very first visit: the picture, the name of the first chapter, Begin, and a quiet way on for whoever is no beginner */
-.lnew .yh::after{content:none}.lnew .usec:first-child .utitle{display:none}
+.lnew .usec:first-child .utitle{display:none}
 .lph .usec:first-child .photo{width:auto;height:var(--ph);aspect-ratio:auto}
 @media(max-height:640px){.lnew .usec:first-child .uh{padding-top:8px}}
 .lknow{position:fixed;z-index:7;left:50%;translate:-50% 0;bottom:calc(max(14px,env(safe-area-inset-bottom)) + 76px);display:flex;align-items:center;min-height:44px;padding:0 18px;border-radius:var(--r-full);font-weight:500;white-space:nowrap;color:var(--ink);transition:background var(--d-fast),opacity var(--d-fast)}.lknow.dn{background:var(--fill2)}

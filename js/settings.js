@@ -70,7 +70,7 @@ export function settings(sub) {
       ${sw('fade', o.fade !== 'off', 'Hide pinyin on words you know', '')}</ul>
     </div><div class="col"><h3>Look</h3>
     <ul class="nodes" data-panel>${segRow('Theme', seg('Theme', 'theme', [['auto', 'Auto'], ['light', 'Light'], ['dark', 'Dark']], o.theme || 'auto'))}${sizeRow()}
-      ${sw('calm', !!o.calm, 'Reduce motion', '')}${sw('fest', o.fest !== false, 'Seasonal look', self.Yunhai?.name() || '')}</ul>
+      ${sw('calm', !!o.calm, 'Reduce motion', '')}${/^(Spring|Summer|Autumn|Winter)?$/.test(self.Yunhai?.name() || '') ? '' : sw('fest', o.fest !== false, 'Festival look', self.Yunhai.name())}</ul>
     <ul class="nodes below"><li><a href="#settings.more"><span><b>More</b></span>${icon('right')}</a></li>
       <li class="inst"${offer ? '' : ' hidden'}><button class="doinst"><span><b>Install Yunhai</b></span>${icon('plus')}</button></li></ul></div></div></div>`;
   const face = () => $('.prof .avatar'), named = v => { face().innerHTML = v ? esc([...v][0].toUpperCase()) : icon('user'); $('.pfn').textContent = v || 'Your name'; };

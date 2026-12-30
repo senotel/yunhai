@@ -1,6 +1,6 @@
 # Seasonal looks
 
-A look is chosen from the date by `js/themes.js` and drawn by `css/themes.css`. It is switched off in Settings ("Seasonal look"), and its movement also stops with "Reduce motion", with the system's reduced-motion setting, and inside lessons.
+A look is chosen from the date by `js/themes.js` and drawn by `css/themes.css`. It is switched off in Settings ("Festival look", shown on the days of a festival), and its movement also stops with "Reduce motion", with the system's reduced-motion setting, and inside lessons.
 
 ## What a look may change
 
