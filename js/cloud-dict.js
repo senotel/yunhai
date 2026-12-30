@@ -11,7 +11,7 @@ import { exact } from './find.js';
 import { state, save } from './store.js';
 import { stop, read1 } from './audio.js';
 import { icon } from './icons.js';
-import { top } from './ui.js';
+import { top, tuck } from './ui.js';
 import { waitLabel } from './srs.js';
 import { dictSet, ownCards } from './sets.js';
 import { tagChip } from './tag-chip.js';
@@ -42,6 +42,8 @@ async function talkIn(from) {   // the switch: every meaning on the page turns i
   const v = await pickLanguage(from, { value: TALK.c, first: [ENGLISH], recent: C.langs }); if (v === null) return false;
   ui.via = undefined; C.mean = v; if (v) used(v); keep(); if (v) await tongue().catch(() => toast('That language did not load. Check your connection.')); return true;
 }
+// the ways from one tool to the next, side by side and always named after the tool they open
+export const duo = (l, cls = '') => `<div class="cduo ${cls}">${l.map(([to, ic, name]) => `<a class="btn" href="#cloud.${to}">${icon(ic)}<span>${name}</span></a>`).join('')}</div>`;
 const MARKED = /[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/;   // written with its tones: pinyin, when a word is said like that
 const used = c => { C.langs = [c, ...(C.langs || []).filter(x => x !== c)].slice(0, 6); keep(); };
 const row = h => `<li><a class="go" href="${href(h.w)}"><span class="wz"><span class="face" lang="zh-CN"><small>${esc(h.p)}</small><b>${esc(h.w)}</b></span></span><span class="g">${esc(said(h))}</span>${lv(h.level < 8 ? h.level : 0)}</a>${starFor(h.w)}</li>`;
@@ -51,6 +53,10 @@ const fail = again => { const b = $('.dres') || $('.dbody'); if (!b) return; b.i
 // corrections: a tap puts one in the search field
 // others: words of other languages it may be, each with its language: a tap goes there
 const inLang = x => `<button class="btn small dalt" data-in="${x.c}" data-q="${esc(x.w)}">“${esc(x.w)}” in ${esc(LANG.nameNow(x.c)?.e || 'another language')}</button>`;
+// under the results, never above them: what was typed is a word of another language as well
+const alsoIn = l => l.length ? `<ul class="nodes dother">${l.map(x => `<li><button data-in="${x.c}" data-q="${esc(x.w)}"><span>“${esc(x.w)}” in ${esc(LANG.nameNow(x.c)?.e || 'another language')}</span>${icon('right')}</button></li>`).join('')}</ul>` : '';
+// more than one word in characters: the whole of it can be taken apart and said, before its words one by one
+const whole = (q, hits) => { const z = q.replace(/[^\u3400-\u9fff]/g, ''); return z.length > 1 && z.length < 200 && !hits.some(h => h.w.startsWith(z) || h.t?.startsWith(z)) ? duo([['analyzer.' + encodeURIComponent(q), 'puzzle', 'Take it apart'], ['pronunciation.' + encodeURIComponent(q), 'speaking', 'Say it']], 'dwhole') : ''; };
 const meant = (fixes, others = []) => { const l = (fixes || []).filter(f => f.kind !== 'words').slice(0, others.length ? 3 : 4); return l.length + others.length ? `<p class="dfix"><span>Did you mean</span>${l.map(f => `<button class="btn small" data-fix="${esc(f.q)}">${esc(f.q)}</button>`).join('')}${others.map(inLang).join('')}</p>` : ''; };
 
 // a number, a price, a time: how it is said, above whatever else is found. Nothing to choose, it is simply recognized
@@ -72,6 +78,7 @@ const MINE = {
 // The fourth part is every other language: it opens the list of them, and takes the short name of the one chosen or recognized.
 const ui = { q: '', part: '', lang: '', seen: '', via: undefined }, PARTS = [['zh', '<span lang="zh-CN">汉字</span>', '你好'], ['pinyin', 'pīn', 'nihao'], ['en', 'eng', 'hello'], ['xx', 'others', '']];
 const ZH = /[\u3400-\u9fff]/, ANY = 'Search in any language';
+export const seek = q => { ui.q = q; ui.part = ui.lang = ''; };   // another tool sends a word here to be looked up
 let focus = false;   // the search field is what the learner came for
 function home() {
   main.innerHTML = `<div class="page subp cl tin cdict">${top('Dictionary', { back: '#cloud' })}
@@ -83,9 +90,7 @@ function home() {
     const rec = C.recent.slice(0, 8), n = k => MINE[k][4]().length;
     res.innerHTML = `${rec.length ? `<div class="starts"><span>Recent</span>${rec.map(w => `<a href="${href(w)}" lang="zh-CN">${esc(w)}</a>`).join('')}</div>` : ''}
       <h3>Your words</h3><ul class="nodes">${Object.entries(MINE).map(([k, [name, ic]]) => `<li><a href="#cloud.dictionary.${k}"><i class="sq">${icon(ic)}</i><span><b>${name}</b></span>${n(k) ? `<em class="n">${n(k).toLocaleString()}</em>` : ''}${icon('right')}</a></li>`).join('')}</ul>
-      <h3>Browse by level</h3><ul class="nodes dlv">${d.LEVELS.map(l => `<li><a href="#cloud.dictionary.lv${l.n}"><span><b>${l.name}</b></span><em class="n">${l.count ? l.count.toLocaleString() + ' words' : ''}</em>${icon('right')}</a></li>`).join('')}</ul>
-      ${(d.credits || []).length ? `<button class="dcred">${d.credits.length > 1 ? 'Sources: CC-CEDICT, Wiktionary, PanLex, Tatoeba and the Yunhai course' : 'Sources: the HSK syllabus and CC-CEDICT'}</button>` : ''}`;
-    const cr = $('.dcred', res); if (cr) cr.onclick = () => openSheet(`<h1 class="mid">Sources</h1>${d.credits.map(c => `<p class="fine dcredl">${esc(c)}</p>`).join('')}`, 'csheet');
+      <h3>Browse by level</h3><ul class="nodes dlv">${d.LEVELS.map(l => `<li><a href="#cloud.dictionary.lv${l.n}"><span><b>${l.name}</b></span><em class="n">${l.count ? l.count.toLocaleString() + ' words' : ''}</em>${icon('right')}</a></li>`).join('')}</ul>`;
   };
   let turn = 0;
   // after a search with no match: what to try, and buttons that lead on. The translator only when it can answer any text, with the text
@@ -96,13 +101,14 @@ function home() {
   const partOf = q => !q ? ui.part : own() && (!ZH.test(q) || han()) ? 'xx' : ZH.test(q) && !/[ぁ-ヿ]/.test(q) ? 'zh' : ui.part && ui.part !== 'zh' ? ui.part : DICT.kinds?.(q)?.guess || '';
   // the same letters may be a word in the other part too: one tap away
   let also = [];   // words of other languages it may be as well
-  const other = (q, p, none) => { const o = { pinyin: 'en', en: 'pinyin' }[p], k = o && DICT.kinds?.(q)?.[o]; return k === 2 || none && k ? `<button class="btn small dalt" data-part="${o}">“${esc(q)}” in ${o === 'en' ? 'English' : 'pinyin'}</button>` : also.length && !none ? inLang(also[0]) : p === 'zh' || p === 'pinyin' ? langBtn() : ''; };
+  const other = (q, p, none) => { const o = { pinyin: 'en', en: 'pinyin' }[p], k = o && DICT.kinds?.(q)?.[o]; return k === 2 || none && k ? `<button class="btn small dalt" data-part="${o}">“${esc(q)}” in ${o === 'en' ? 'English' : 'pinyin'}</button>` : p === 'zh' || p === 'pinyin' ? langBtn() : ''; };
   // Nothing chosen: which language is it? An English word is English, whatever else it is elsewhere, and so is one that only needs a letter mended.
+  // Letters that are a slip in English are not also offered as a slip in a less likely language.
   // Another language is answered when it knows the word and English does not; what else it may be is one tap away
   const heard = async (q, w) => {
     also = []; await LANG.list(); const l = await LANG.around(q, C.langs || []), latin = /[a-z]/i.test(q.normalize('NFD')), b = l[0]; if (!b) return '';
     const to = w.sure || latin && !(b.how === 'is' ? b.z >= 3 && b.v > w.v + .3 || !w.v : b.v > w.v + 1.2 && b.v > 2) ? '' : b.c;
-    also = l.filter(x => x.c !== to && (x.how === 'is' || !DICT.english?.(x.w)) && (w.sure ? x.how === 'is' && x.z >= 4.2 : x.v > (to ? b.v - 1.6 : 1.4) && (!to || x.how === 'is'))).slice(0, w.sure || to ? 1 : 2).map(x => ({ c: x.c, w: x.how === 'is' ? q : x.w })); return to;
+    also = l.filter(x => x.c !== to && (x.how === 'is' || x.v > w.v && !DICT.english?.(x.w)) && (w.sure ? x.how === 'is' && x.z >= 4.2 : x.v > (to ? b.v - 1.6 : 1.4) && (!to || x.how === 'is'))).slice(0, w.sure || to ? 1 : 2).map(x => ({ c: x.c, w: x.how === 'is' ? q : x.w })); return to;
   };
   const inTongue = async (q, t, c) => {
     light('xx', c); ui.seen = c; const gone = () => t !== turn || !res.isConnected;
@@ -114,7 +120,7 @@ function home() {
       if (!h.length && !also.length) { const o = await LANG.around(q, C.langs || []).catch(() => []); if (gone()) return; also = o.filter(x => x.c !== c && x.v > 1.4).slice(0, 3).map(x => ({ c: x.c, w: x.how === 'is' ? q : x.w })); }
       const out = en.map(f => `<button class="btn small dalt" data-part="${f.kind === 'pinyin' ? 'pinyin' : 'en'}" data-q="${esc(f.q)}">“${esc(f.q)}” in ${f.kind === 'pinyin' ? 'pinyin' : 'English'}</button>`).join('');
       res.innerHTML = !h.length ? `<div class="blank"><h2>No match for “${esc(q)}”</h2>${wayOn(out + also.map(inLang).join(''))}`
-        : `${r.fixes.length ? meant(r.fixes.map(f => ({ q: f }))).replace('</p>', out + '</p>') : `<p class="tot num"><span>${r.total.toLocaleString()} ${r.total === 1 ? 'match' : 'matches'}</span>${!ui.part && also.length ? inLang(also[0]) : ''}</p>`}<ul class="nodes wl">${rows.join('')}</ul>`;
+        : `${r.fixes.length ? meant(r.fixes.map(f => ({ q: f }))).replace('</p>', out + '</p>') : `<p class="tot num"><span>${r.total.toLocaleString()} ${r.total === 1 ? 'match' : 'matches'}</span></p>`}<ul class="nodes wl">${rows.join('')}</ul>${!ui.part ? alsoIn(also.slice(0, 1)) : ''}`;
     };
     await draw(); L.all?.then(() => { if (!gone() && L.grown !== true) { L.grown = true; draw(); } });
   };
@@ -122,11 +128,13 @@ function home() {
     const q = find.value.trim(); ui.q = find.value; $('.clr').hidden = !q; const t = ++turn; let part = partOf(q); ui.seen = ''; ui.via = part === 'en' ? '' : undefined;
     if (C.mean && part !== 'en' && !LANG.now(C.mean)) tongue().then(() => { if (t === turn && res.isConnected) paint(); }, () => {});
     if (q && part === 'xx') { $('.dnum').innerHTML = ''; return void inTongue(q, t, ui.lang); }
+    // right after opening, the commonest words come first of all: without them English would be taken for a foreign language
+    if (q && part !== 'zh') { await DICT.core?.().catch(() => {}); if (t !== turn || !res.isConnected) return; part = partOf(q); }
     if (!ui.part && q && part !== 'zh' && !/^[\d.,:%$¥€£ ]+$/.test(q)) {
       const w = DICT.which?.(q) || { part, sure: false, v: 0 }, h = heard(q, w).catch(() => ''), first = !w.sure ? await Promise.race([h, new Promise(f => setTimeout(f, 700, ''))]) : '';
       if (t !== turn || !res.isConnected) return; if (first && !number(q)) return void inTongue(q, t, first);
       // it joins the line that is there; nothing on the page moves
-      if (!first) h.then(c => { if (t !== turn || !res.isConnected || number(q)) return; if (c) inTongue(q, ++turn, c); else if (also.length && !$('.dalt', res)) { const f = $('.dfix', res); if (f) f.insertAdjacentHTML('beforeend', also.map(inLang).join('')); else $('.tot', res)?.insertAdjacentHTML('beforeend', other(q, part)); } });
+      if (!first) h.then(c => { if (t !== turn || !res.isConnected || number(q)) return; if (c) inTongue(q, ++turn, c); else if (also.length && !$('[data-in]', res)) { const f = $('.dfix', res); if (f) f.insertAdjacentHTML('beforeend', also.map(inLang).join('')); else $('.wl', res)?.insertAdjacentHTML('afterend', alsoIn(also.slice(0, 1))); } });
       if (part === 'en') ui.via = '';
     } else also = [];
     const kind = part === 'zh' ? undefined : part || undefined; light(part); find.placeholder = ui.part === 'xx' ? LANG.nameNow(ui.lang)?.n || LANG.nameNow(ui.lang)?.e || ANY : PARTS.find(p => p[0] === ui.part)?.[2] || ANY; const alt = other(q, part), lost = kind && DICT.kinds?.(q)?.[kind === 'en' ? 'pinyin' : 'en'] === 2;   // a word of the other part, not a mistake
@@ -137,15 +145,18 @@ function home() {
     const full = new Promise(r => setTimeout(r, DICT.quick(q, 40, kind)?.length ? 120 : 0)).then(() => t === turn ? api().then(d => d.search(q, { limit: 40, kind })) : new Promise(() => {})); let done = false, up = []; full.then(() => { done = true; }, () => {});
     const soon = () => { if (done || t !== turn || !res.isConnected) return; const h = DICT.quick(q, 40, kind) || exact(q).slice(0, 40).map(w => ({ w: w.w, p: w.p, g: w.g, level: 5 })); if (!h?.length) return;
       // what fits on the screen now, the rest a moment later
-      up = h.slice(0, 12); res.innerHTML = `<p class="tot num"><span>&nbsp;</span>${alt}</p><ul class="nodes wl">${up.map(row).join('')}</ul>`;
+      up = h.slice(0, 12); res.innerHTML = `${part === 'zh' ? whole(q, h) : ''}<p class="tot num"><span>&nbsp;</span>${alt}</p><ul class="nodes wl">${up.map(row).join('')}</ul>`;
       if (h.length > 12) setTimeout(() => { if (t !== turn || done || !res.isConnected) return; up = h; $('.wl', res)?.insertAdjacentHTML('beforeend', h.slice(12).map(row).join('')); }, 60);
     };
     soon(); if (!DICT.quick(q, 1, kind)) DICT.core().then(soon, () => {});
     // nothing begins like this: what was probably meant is there just as fast, with the words it finds
-    const mended = m => { res.innerHTML = `${nm ? '' : meant(m.fixes, also)}${other(q, part, true)}${m.hits.length ? `<ul class="nodes wl">${m.hits.slice(0, 40).map(row).join('')}</ul>` : ''}`; };
+    const mended = m => { if (part !== 'zh' && !m.hits.length) { res.innerHTML = `<div class="blank"><h2>No match for “${esc(q)}”</h2>${wayOn((m.fixes || []).filter(f => f.kind !== 'words').slice(0, 3).map(f => `<button class="btn small" data-fix="${esc(f.q)}">${esc(f.q)}</button>`).join('') + other(q, part, true) + also.map(inLang).join(''))}`; return; } const one = part === 'zh' ? whole(q, m.hits) : ''; res.innerHTML = `${one}${nm || one ? '' : meant(m.fixes, also)}${part === 'zh' ? `<p class="tot">${one ? '<span>Word by word</span>' : ''}${langBtn()}</p>` : other(q, part, true)}${m.hits.length && !one ? `<ul class="nodes wl">${m.hits.slice(0, 40).map(row).join('')}</ul>` : ''}`; };
     if (!up.length && !lost && !DICT.spelt(q)) { const m = DICT.mend(q, 40, ui.part ? kind : undefined); if (m) mended(m); }
     let r; try { r = await full; } catch { if (t === turn && res.isConnected && !$('.wl', res)) fail(paint); return; }
     if (t !== turn || !res.isConnected) return;
+    // a sentence: its words, in their order
+    const line = part === 'zh' ? whole(q, r.hits) : '';
+    if (line) try { const ids = [...new Set((await DICT.segment(q)).map(x => x.id).filter(i => i >= 0))], hits = await DICT.hitsOf(ids); if (t !== turn || !res.isConnected) return; if (hits.length) { r = { ...r, hits, more: 0, near: [] }; up = []; } } catch { /* what was found stays */ }
     // a handful of words that only begin like this, or none a learner would look for: under them, where nothing moves, what else may have been meant
     const more2 = () => { const rare = !r.hits.some(h => h.level < 8); if (lost || r.hits.length > 12 || !rare && (!DICT.spelt(q) || DICT.whole(q)) || ZH.test(q) || $('.dfix', res)) return; const f = DICT.mend(q, 1, ui.part ? kind : undefined)?.fixes; if (f?.length) res.insertAdjacentHTML('beforeend', meant(f)); };
     // what is already on the screen stays where it is, the rest joins below; only the very word that was typed may still go first
@@ -154,7 +165,7 @@ function home() {
       ul.insertAdjacentHTML('afterbegin', first.map(row).join('')); ul.insertAdjacentHTML('beforeend', more.filter(h => !first.includes(h)).map(row).join(''));
       $('.tot span', res).textContent = `${Math.max(n, up.length).toLocaleString()} ${n === 1 ? 'match' : 'matches'}`; more2(); return;
     }
-    if (r.hits.length) { res.innerHTML = `${r.kind === 'en' && !DICT.spelt(q) ? meant(DICT.mend(q, 40, ui.part ? kind : undefined)?.fixes) : ''}<p class="tot num"><span>${(r.hits.length + r.more).toLocaleString()} ${r.hits.length + r.more === 1 ? 'match' : 'matches'}</span>${alt}</p><ul class="nodes wl">${r.hits.map(row).join('')}</ul>${r.more ? `<p class="fine dmore">Showing the best ${r.hits.length}. Type more to narrow it down.</p>` : ''}`; more2(); }
+    if (r.hits.length) { res.innerHTML = `${r.kind === 'en' && !DICT.spelt(q) ? meant(DICT.mend(q, 40, ui.part ? kind : undefined)?.fixes) : line}<p class="tot num"><span>${line ? 'Word by word' : `${(r.hits.length + r.more).toLocaleString()} ${r.hits.length + r.more === 1 ? 'match' : 'matches'}`}</span>${alt}</p><ul class="nodes wl">${r.hits.map(row).join('')}</ul>${$('[data-in]', res) || !also.length || ui.part ? '' : alsoIn(also.slice(0, 1))}${r.more ? `<p class="fine dmore">Showing the best ${r.hits.length}. Type more to narrow it down.</p>` : ''}`; more2(); }
     else if (r.near?.length && !lost) mended(DICT.mend(q, 40, ui.part ? kind : undefined) || { fixes: r.fixes || [], hits: r.near });
     else if (nm) res.innerHTML = '';
     else res.innerHTML = `<div class="blank"><h2>No match for “${esc(q)}”</h2>${wayOn(other(q, part, true) + also.map(inLang).join(''))}`;
@@ -184,7 +195,8 @@ function list(key) {
       else { const d = await api(), r = await d.browse(n, from, 60); total = r.total; hits = r.hits; }
       if (!body.isConnected) return;
       if (!from) body.innerHTML = total ? `<p class="tot num">${total.toLocaleString()} ${total === 1 ? 'word' : 'words'}${mine ? '' : n === 8 ? ', the most used first' : ', in pinyin order'}</p><ul class="nodes wl"></ul>` : `<div class="blank">${icon(mine[1])}<h2>${mine[2]}</h2><p>${mine[3]}</p><a class="btn small dgo" href="#cloud.dictionary">Search the dictionary</a></div>`; $('.dgo', body)?.addEventListener('click', () => { focus = true; ui.q = ''; });
-      $('.wl', body)?.insertAdjacentHTML('beforeend', hits.map(row).join('')); from += hits.length || 60;
+      $('.wl', body)?.insertAdjacentHTML('beforeend', hits.map(h => row(mine ? h : { ...h, level: 0 })).join(''));   // on a level's own page the level is the title
+      from += hits.length || 60;
     } catch { if (!from) fail(more); } finally { busy = false; }
   };
   new IntersectionObserver(es => { if (es[0].isIntersecting) more(); }, { rootMargin: '700px' }).observe($('.tail'));
@@ -217,15 +229,20 @@ async function word(w) {
   // the meanings in the language chosen: each word stands with the meaning it belongs to, and one nobody has a word for stays in English
   const L = TALK.t, own = L && e.id >= 0 ? L.says(e.id) : [], mineOf = k => own.filter(x => x.k === k || x.k < 0 && k === 0).slice(0, 6).map(x => x.x).join(', ');
   const sent = s => `<div class="dsent">${say(s.t.join(''), 'Play the sentence')}<div>${zline(s.t, s.p, { cls: 's', mark: s.i >= 0 ? [s.i] : [] })}<p class="en"${put(s.t) ? ` lang="${esc(TALK.c)}" dir="auto"` : ''}>${esc(put(s.t) || s.e)}</p></div></div>`;
+  // three meanings with a sentence each; everything else the dictionary has is behind one button
+  const FEW = 3, item = (s, k, x) => `<li><p class="dg"${mineOf(k) ? ` lang="${esc(TALK.c)}" dir="auto"` : ''}>${esc(mineOf(k) || s.g)}${s.kind && KIND[s.kind] ? ` <i>${T(KIND[s.kind])}</i>` : ''}${s.t && s.t !== e.t ? ` <i lang="zh-Hant">${esc(s.t)}</i>` : ''}</p>${x.map(sent).join('')}</li>`;
+  const later = senses.slice(FEW), spare = senses.slice(0, FEW).flatMap(s => (s.x || []).slice(1, 2)), en = !TALK.c;
+  const rest = !later.length && !spare.length ? '' : tuck(!later.length ? en ? 'More sentences' : '+' + spare.length : en ? `${later.length} more ${later.length === 1 ? 'meaning' : 'meanings'}` : `${T('Meanings')} +${later.length}`,
+    `${later.length ? `<ol class="dsenses" start="${FEW + 1}" style="counter-reset:s ${FEW}">${later.map((s, k) => item(s, k + FEW, (s.x || []).slice(0, 2))).join('')}</ol>` : ''}${spare.length ? `<div class="dsenses dspare">${spare.map(sent).join('')}</div>` : ''}`, 'dmo');
   body.innerHTML = `<header class="dhead"><p class="dpin">${esc(e.p)}</p><h2 lang="zh-CN" class="${[...e.w].length > 4 ? 'long' : ''}">${esc(e.w)}</h2>
       <div class="dmeta">${lv(e.level)}${e.pos && pos(e.pos) ? `<span>${esc(pos(e.pos))}</span>` : ''}${e.t ? `<span>${T('Traditional')} <b lang="zh-Hant">${esc(e.t)}</b></span>` : ''}</div>
-      <div class="says">${say(read1(e.w, e.p))}${slow(read1(e.w, e.p))}${tagChip({ k: c?.k || ownKey(e.w), w: e.w, p: e.p, g: senses.slice(0, 2).map(x => x.g).join('; ') })}</div></header>
+      <div class="says">${say(read1(e.w, e.p))}${slow(read1(e.w, e.p))}${tagChip({ k: c?.k || ownKey(e.w), w: e.w, p: e.p, g: senses.slice(0, 2).map(x => x.g).join('; ') })}</div>
+      ${duo([['explorer.' + encodeURIComponent(e.w), 'match', en ? 'Related' : T('What words are related to it?')], ['pronunciation.' + encodeURIComponent(e.w), 'speaking', en ? 'Say it' : T('How do I say it correctly?')]], en ? '' : 'long')}</header>
     <div class="dmh"><h3>${T(senses.length === 1 ? 'Meaning' : 'Meanings')}</h3>${langBtn()}</div>
-    <ol class="dsenses${senses.length === 1 ? ' one' : ''}">${senses.map((s, k) => `<li><p class="dg"${mineOf(k) ? ` lang="${esc(TALK.c)}" dir="auto"` : ''}>${esc(mineOf(k) || s.g)}${s.kind && KIND[s.kind] ? ` <i>${T(KIND[s.kind])}</i>` : ''}${s.t && s.t !== e.t ? ` <i lang="zh-Hant">${esc(s.t)}</i>` : ''}</p>${(s.x || []).slice(0, 2).map(sent).join('')}</li>`).join('') || '<li><p class="dg">Meaning on its way</p></li>'}</ol>
+    <ol class="dsenses${senses.length === 1 ? ' one' : ''}">${senses.slice(0, FEW).map((s, k) => item(s, k, (s.x || []).slice(0, 1))).join('') || '<li><p class="dg">Meaning on its way</p></li>'}</ol>${rest}
     ${e.also?.length ? `<p class="fine dalso">Comes back with a further use at ${e.also.map(levelName).join(', ')}.</p>` : ''}
     ${chars.length > 1 || (chars.length === 1 && e.w.length > 1) ? `<h3>${T('Characters')}</h3><ul class="nodes dchars">${chars.map(ch => { const x = lookup(ch); return `<li><a href="${href(ch)}"><b class="dch" lang="zh-CN">${esc(ch)}</b><span><small>${esc(x.p)}</small>${esc(said(asHit(ch)))}</span>${icon('right')}</a></li>`; }).join('')}</ul>` : ''}
     ${e.others?.length ? `<h3>${T('Also read')}</h3><ul class="nodes wl">${e.others.map(row).join('')}</ul>` : ''}
-    <ul class="nodes dlinks"><li><a href="#cloud.explorer.${encodeURIComponent(e.w)}"><span><b>${T('What words are related to it?')}</b></span>${icon('right')}</a></li><li><a href="#cloud.pronunciation.${encodeURIComponent(e.w)}"><span><b>${T('How do I say it correctly?')}</b></span>${icon('right')}</a></li></ul>
     ${c && u ? `<p class="fine dfrom">Chapter ${u.i + 1} · ${esc(u.en)}${card ? ` · ${card.due <= Date.now() ? 'due for review' : 'next review in ' + waitLabel(card.due - Date.now())}` : ''}</p>` : ''}`;
   $('[data-lang]', body).onclick = ev => talkIn(ev.currentTarget).then(ok => { if (ok && body.isConnected) word(w); });
   // the one thing to do here, always at the thumb. Once the word is kept the button says so and goes quiet; a tap takes the word out again

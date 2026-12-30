@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { spot, press } from '../js/learn-diff.js';
+import { spot } from '../js/learn-diff.js';
 import { stepsFor, again, alike, close, flat, tells, isPunct, asks, reads, sents, strangers, taughtBefore, picOf, NODES, WRITING, CHARS, EAR, TIER, SHOWN, WORDY } from '../js/exercises.js';
 // The whole content suite. It is run in four parts by the *.test.js files beside it so that they run side by side:
 // 0, 1, 2 = the stop-by-stop check of every third chapter (the slow one); 'rest' = every other test. Together: every check, once.
@@ -114,8 +114,8 @@ function checkStep(s, u, th, where, taught) {
   if (s.type === 'say') { gated('says'); perm(s.opts, 2, where); uniq(u.says[s.n].o.map(plain), where); }
   if (s.type === 'note') { gated('notes'); assert.equal(typeof u.notes[s.n].a, 'boolean', where); }
   if (s.type === 'type' || s.type === 'spell') {
-    const others = holds(s.keys, [...w.w], where), twice = new Set(w.w).size < w.w.length ? 1 : 0;   // a word like 姥姥 needs one key twice, so one wrong key stands twice too and gives nothing away
-    assert.equal(new Set(others).size, others.length - twice, where + ' repeats a choice');
+    const others = holds(s.keys, [...new Set(w.w)], where);   // 姥姥 is one key, pressed twice
+    assert.equal(new Set(others).size, others.length, where + ' repeats a choice');
     assert.ok(s.keys.length <= 8 && others.length >= 3 && !others.some(c => w.w.includes(c)), where);
     if (s.type === 'spell') assert.equal(words.filter(v => v.g === w.g).length, 1, `${where}: “${w.g}” has two answers`);
   }
@@ -447,17 +447,10 @@ light('voice files match their index', () => {
   assert.ok(clips > 1500);
 });
 light('the keypad: a right answer can always be typed, however the keys are tapped', () => {
-  // the same key tapped twice for a doubled character
-  let got = []; const keys = ['太', '大', '太', '夫'];
-  press(got, keys, 0); press(got, keys, 0); assert.equal(got.map(i => keys[i]).join(''), '太太');
-  press(got, keys, 0); assert.equal(got.length, 1, 'with both used, a tap takes one back');
-  got = []; press(got, keys, 1); press(got, keys, 1); assert.deepEqual(got, [], 'a single character still toggles');
-  got = [0, 1, 2]; assert.equal(press(got, ['a', 'b', 'c', 'd'], 3, 3), false);
-  // every typed and spelled step: the word's characters are all on the keys, as often as the word needs them
+  // every typed and spelled step: the word's characters are all on the keys, each once
   units.forEach((u, ui) => { for (const n of ['l1', 'l2', 'l3', 'l4', 'p1', 'p2', 'p3', 'p4', 'r1', 'r2', 'x1']) for (const s of stepsFor(n, u, byKey, ctxOf(ui, seeded(7 + ui)))) {
-    if (!['type', 'spell'].includes(s.type)) continue; const w = byKey[s.k], g = [];
-    for (const c of w.w) { const i = s.keys.indexOf(c); assert.ok(i >= 0, `${u.id} ${n}: no key for ${c} of ${w.w}`); press(g, s.keys, i); }
-    assert.equal(g.map(i => s.keys[i]).join(''), w.w, `${u.id} ${n}: ${w.w} cannot be typed by tapping its characters in order`);
+    if (!['type', 'spell'].includes(s.type)) continue; const w = byKey[s.k];
+    for (const c of w.w) { const i = s.keys.indexOf(c); assert.ok(i >= 0, `${u.id} ${n}: no key for ${c} of ${w.w}`); }
     if (s.type === 'type') { const sen = s.s || w.s; assert.equal(sen.t[sen.i], w.w, `${u.id} ${n}: the blank is not ${w.w}`); }
   } });
 });

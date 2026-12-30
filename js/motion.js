@@ -3,19 +3,18 @@
 const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
 export const EASE = 'cubic-bezier(.22,1,.36,1)';
 let last = -1;
-// A page arrives after a tab change. Its parts come in from the side the tab lies on, a few pixels and a fade, so the tabs read as places
-// beside one another. A part that holds glass only slides (a fade would switch its blur off for a moment); a part that holds something
-// pinned to the screen is left alone (a transform would unpin it while it runs).
-export function arrive(root) {
-  const i = [...document.querySelectorAll('#tabs a')].findIndex(a => a.hasAttribute('aria-current')), dir = last < 0 || i === last ? 0 : i > last ? 1 : -1; last = i;
-  const page = root.firstElementChild; if (!page || calm() || !page.animate) return;
-  const from = dir ? `translate3d(${dir * 14}px,0,0)` : 'translate3d(0,8px,0)', run = []; let n = 0;
-  for (const el of page.children) {
-    if (n > 7) break; if (el.matches('.tohere,.pf,.dendf,.foot,.course,dialog') || el.querySelector('.tohere,.pf,.dendf,.foot,.course')) continue;
-    const glass = el.matches('.glass,.lens,.hud') || el.querySelector('.glass,.lens,.orbplay,.now,.duecard');
-    const a = el.animate(glass ? [{ transform: from }, { transform: 'none' }] : [{ transform: from, opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 180, delay: Math.min(n, 4) * 10, easing: EASE, fill: 'backwards' }); a.pause(); run.push(a); n++;
-  }
-  // Drawing a new page can take a few frames on a phone. The parts wait at their start until the page has been drawn once, and only then
-  // move, so the motion is seen from its beginning and never starts half way.
-  requestAnimationFrame(() => requestAnimationFrame(() => run.forEach(a => a.play())));
+// Two moves, and only two. A tab is a place beside this one: its page slides in a little from the side the tab lies on, whole from its first
+// picture. Anything deeper comes from the right and leaves to the right again on Back, while the old page is kept as a picture under it until
+// the new one is painted (View Transitions), so nobody ever sees a half drawn screen. Parts pinned to the screen stay where they are.
+const PIN = '.tohere,.pf,.dendf,.foot,.course,dialog';
+export function turn(draw, { deep = 0, tabs = 0 } = {}) {
+  const go = () => { const runs = draw() === false ? [] : slide(document.querySelector('#main')?.firstElementChild, deep ? deep * 30 : tabs * 16); return runs; };
+  if (!deep || calm() || !document.startViewTransition || document.hidden) { const r = go(); requestAnimationFrame(() => requestAnimationFrame(() => r.forEach(a => a.play()))); return; }
+  let r = []; const t = document.startViewTransition(() => { r = go(); }), play = () => r.forEach(a => a.play()); t.ready.then(play, play); t.finished.catch(() => {});
 }
+function slide(page, x) {
+  if (!page || !x || calm() || !page.animate) return [];
+  return [...page.children].slice(0, 14).filter(el => !el.matches(PIN) && !el.querySelector(PIN)).map(el => { const a = el.animate([{ transform: `translate3d(${x}px,0,0)` }, { transform: 'none' }], { duration: 260, easing: EASE, fill: 'backwards' }); a.pause(); return a; });
+}
+// which way the tab that was opened lies from the one before it: -1, 0 or 1
+export function side() { const i = [...document.querySelectorAll('#tabs a')].findIndex(a => a.hasAttribute('aria-current')), d = last < 0 || i === last ? 0 : i > last ? 1 : -1; last = i; return d; }

@@ -1,4 +1,4 @@
-// Flashcards: what to review is chosen first. Any mix of the learner's own words (due, weakest, starred, new), chapters of the course
+// Flashcards: what to review is chosen first, and one button starts it; how the cards ask, and how many, is behind the mark at the top. Any mix of the learner's own words (due, weakest, starred, new), chapters of the course
 // and card sets of their own; the choice is kept for next time. Route: #cards (#allwords opens it on Chapters).
 import { bdg } from './tab-badge.js';
 import { state, setOption } from './store.js';
@@ -7,7 +7,7 @@ import { top } from './ui.js';
 import { chime } from './sfx.js';
 import { shuffle } from './exercises.js';
 import { recall } from './srs.js';
-import { startDeck, modeName, modeSheet, sections } from './deck.js';
+import { startDeck, MODES, sections } from './deck.js';
 import { course as road, face } from './camp.js';
 import { liveSets, keyOf, newSetBtn } from './sets.js';
 import { $, $$, D, main, esc, seg, openSheet, closeSheet, starred, dueCards, token, starBtn } from './core.js';
@@ -52,8 +52,8 @@ export const count = () => { const n = +state.opt.count; return COUNTS.includes(
 export function reviewPage(route) {
   if (route === 'chapters') tab = 'chap';
   const on = chosen(), box = id => `<button class="ck" role="checkbox" aria-checked="${on.has(id)}" data-id="${esc(id)}" aria-label="Choose"><i>${icon('check')}</i></button>`;
-  main.innerHTML = `<div class="page subp picker rvp">${top('Flashcards', { back: '#cloud' })}${seg('What to review', 'rvt', [['you', 'For you'], ['chap', 'Chapters'], ['sets', 'Your sets']], tab)}<div class="rvb"></div>
-    <footer class="pf glass"><button class="drop rmode" aria-label="Mode"><em></em>${icon('down')}</button><button class="drop rcount" aria-label="Number of cards"><em class="num"></em>${icon('down')}</button><button class="btn main begin"></button></footer></div>`;
+  main.innerHTML = `<div class="page subp picker rvp">${top('Flashcards', { back: '#cloud', right: `<button class="ib rset" aria-haspopup="dialog" aria-label="How the cards ask">${icon('gear')}</button>` })}${seg('What to review', 'rvt', [['you', 'For you'], ['chap', 'Chapters'], ['sets', 'Your sets']], tab)}<div class="rvb"></div>
+    <footer class="pf one"><button class="btn main begin"></button></footer></div>`;
   const body = $('.rvb'), all = road().outline, outline = () => all.find(x => x.n === unit) || all[0];
   const row = (id, pic, name, n, more = '') => `<li data-id="${esc(id)}"><div class="ur"><button class="un">${pic}<span><b>${esc(name)}</b></span>${id === 'due' ? bdg(n) : `<em class="num">${n.toLocaleString('en')}</em>`}</button>${more}${box(id)}</div></li>`;
   const draw = () => {
@@ -65,8 +65,10 @@ export function reviewPage(route) {
   };
   const every = () => outline().units.every(u => on.has('u:' + u.id));
   const paint = () => {
-    const ks = session(on, count()), n = ks.length, b = $('.begin'), word = n && ks.every(k => !state.cards[k]) ? 'Learn' : 'Review'; b.textContent = n ? `${word} ${n}` : word;   // a word never met is learned, not reviewed b.disabled = !n;
-    $('.rmode em').textContent = modeName(); const all = [...on].every(whole); $('.rcount em').textContent = all ? 'All' : count() || 'All'; $('.rcount').disabled = all;   // (it stays in its place, so the button beside it does too)
+    const ks = session(on, count()), n = ks.length, b = $('.begin'), word = n && ks.every(k => !state.cards[k]) ? 'Learn' : 'Review'; b.textContent = n ? `${word} ${n}` : 'Choose words';   // a word never met is learned, not reviewed
+    b.disabled = !n;
+    // a tab that holds something chosen carries a dot, so that the number on the button is never a riddle
+    const held = { you: YOU.some(([id]) => on.has(id)), chap: [...on].some(id => id.startsWith('u:')), sets: [...on].some(id => id.startsWith('s:')) }; $$('[data-o=rvt] button').forEach(x => x.classList.toggle('held', held[x.dataset.v]));
     if ($('.all')) $('.all').textContent = every() ? 'Clear' : 'Select all';
     $$('.ck').forEach(c => c.setAttribute('aria-checked', on.has(c.dataset.id)));
   };
@@ -84,7 +86,15 @@ export function reviewPage(route) {
     const id = li.dataset.id; if (!wordsOf(id).length) return void (id.startsWith('s:') && (location.hash = 'set.' + id.slice(2))); on.has(id) ? on.delete(id) : on.add(id); keep();
   };
   $('.begin').onclick = play;
-  $('.rmode').onclick = () => modeSheet(paint);
-  $('.rcount').onclick = () => { openSheet(`<h1 class="mid">Cards</h1><ul class="nodes pick">${COUNTS.map(n => `<li><button data-n="${n}" aria-pressed="${n === count()}"><span><b class="num">${n || 'All'}</b></span><i class="dot"></i></button></li>`).join('')}</ul>`).querySelector('.pick').onclick = e => { const b = e.target.closest('[data-n]'); if (b) { setOption('count', +b.dataset.n); closeSheet(); paint(); } }; };
+  $('.rset').onclick = () => {
+    const now = MODES.some(m => m[0] === state.opt.mode) ? state.opt.mode : 'auto', all = [...on].every(whole);   // what is due or starred is always asked in full: then there is no number to choose
+    const sh = openSheet(`<h1 class="mid">Cards</h1>${all ? '' : `<div class="rnum">${seg('Number of cards', 'rnum', COUNTS.map(n => [n, n || 'All']), count())}</div>`}<ul class="nodes pick">${MODES.map(([v, t, d]) => `<li><button data-m="${v}" aria-pressed="${v === now}"><span><b>${t}</b><small>${d}</small></span><i class="dot"></i></button></li>`).join('')}</ul><div class="shfoot"><button class="btn main wide rok">Done</button></div>`);
+    sh.querySelector('.inner').onclick = e => {
+      const m = e.target.closest('[data-m]'), n = e.target.closest('[data-o=rnum] [data-v]');
+      if (n) { setOption('count', +n.dataset.v); paint(); }
+      if (m) { setOption('mode', m.dataset.m); $$('[data-m]', sh).forEach(x => x.setAttribute('aria-pressed', x === m)); }
+      if (e.target.closest('.rok')) closeSheet();
+    };
+  };
   draw();
 }

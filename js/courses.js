@@ -1,16 +1,17 @@
-// The six courses on the page. #courses: all of them; #courses.<id>: one course, its stages and its one button; #courses.<id>.<n>: one stage,
-// walked as a road. Choosing one is a moment of its own: the photograph fills the screen and the button is held until the ring closes.
-// What a course is lives in js/paths.js. Units that are made (Summit, HSK 5) lead to Learn; the others show their shape and say so.
+// The six courses on the page. #courses: all of them; #courses.<id>: one course, its one button and its stages; #courses.<id>.<n>: one stage. Choosing one is a moment of its own: the photograph fills the screen and the button is held until the ring closes.
+// What a course is lives in js/paths.js. Units that are made (Summit, HSK 5) lead to Learn; the others say so.
 import { top } from './ui.js';
 import { go } from './back.js';
 import { state } from './store.js';
 import { icon } from './icons.js';
 import { sfx } from './sfx.js';
-import { COURSES, courseOf, current, chosen, choose, made, shapeOf, picture, chaptersOf } from './paths.js';
-import { $, $$, D, main, esc, thumb, nodeIds, done, medal, streak, xp, nextOn } from './core.js';
+import { COURSES, courseOf, current, chosen, choose, made, shapeOf, picture } from './paths.js';
+import { $, D, main, esc, thumb, nodeIds, done, streak, nextOn, openSheet } from './core.js';
 import { toUnit } from './path.js';
 import { navCard } from './navigator.js';
 import * as CAMP from './camp.js';
+import { openRow } from './display.js';
+import { FIRST } from './first-lesson.js';
 import { aheadHTML, wireAhead, goalLine, goalSheet } from './ahead.js';
 
 const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -32,17 +33,20 @@ function all() {
 }
 
 /* ---------- one course ---------- */
+// the photograph, what it asks of you in one line, one button, then the levels. Where they lead and a goal of one's own wait in a sheet
+const facts = c => `${c.words} words · ${esc(c.time)}`, levelText = s => `${s.extra ? 'up to ' : ''}${n1(s.words)} words`;
 function one(c) {
   const on = active(c), live = made(c), at = on && live ? CAMP.inCamp() ? 0 : c.stages.findIndex(s => s.live && !s.camp) : -1;   // at: the level they are in
   main.innerHTML = `<div class="page copg coone"><section class="cohero">${pic(c)}<div><h1>${esc(c.name)}</h1><p>${esc(c.for)}</p></div></section>${bar('#courses', '<a class="btn small" href="#courses">All courses</a>')}
-    <div class="cofacts"><div><b class="num">${c.words}</b><span>words</span></div><div><b>${esc(c.time)}</b><span>from start to finish</span></div></div>
-    <p class="coway"><b>${esc(c.from)}</b>${icon('right')}<b>${esc(c.to)}</b></p>
-    <p class="cohow">${esc(c.how)}</p>
-    <div class="cogo">${on ? '<a class="btn main wide" href="#learn">Continue</a>' : `<button class="btn main wide">Choose ${esc(c.name)}</button>`}${on ? '' : `<a class="btn soft wide cofirst" href="#${c.id === 'summit' ? 'b1.z0' : 'first.' + c.id}">${icon('play')}Try the first lesson</a>`}${live ? '' : '<p class="cosoon">More lessons are being made</p>'}</div>${c.id === 'summit' ? `<button class="cogoal"><span><small>Your goal</small><b>${esc(goalLine() || 'Set one in ten seconds')}</b></span>${icon('right')}</button><section class="coahead"><h2>Where it can take you</h2>${aheadHTML(4)}</section>` : ''}
-    <ol class="costages">${c.stages.map((s, i) => { const got = s.live && !s.camp && D.units.filter(u => nodeIds(u).every(done)).length; return `<li${live && !s.live ? ' class="cosn"' : ''}><a href="#courses.${c.id}.${i + 1}"><span><b>${esc(s.name)}</b><small>${s.level ? `${s.level} · ` : ''}${esc(s.can)}</small>${i === at ? HERE : ''}</span><em class="num">${s.live && got ? `${got} of ${D.units.length}` : `${s.extra ? 'up to ' : ''}${n1(s.words)} words${s.extra || !i ? '' : ' in all'}${live && !s.live ? '<small>Being made</small>' : s.shape === 'steps' ? `<small>${chaptersOf(c, i)} chapters</small>` : ''}`}</em>${icon('right')}</a></li>`; }).join('')}</ol>
-</div>`;
+    <p class="cofacts num">${facts(c)}</p>
+    <div class="cogo">${on ? '<a class="btn main wide" href="#learn">Continue</a>' : `<button class="btn main wide">Choose ${esc(c.name)}</button><a class="cofirst" href="#${c.id === 'summit' ? 'b1.z0' : 'first.' + c.id}">${icon('play')}Try the first lesson</a>`}</div>
+    <ol class="costages">${c.stages.map((s, i) => { const got = s.live && !s.camp && D.units.filter(u => nodeIds(u).every(done)).length; return `<li${live && !s.live ? ' class="cosn"' : ''}><a href="#courses.${c.id}.${i + 1}"><span><b>${esc(s.name)}</b><small>${s.camp ? s.level + ' · ' : ''}${esc(s.can)}</small>${i === at ? HERE : ''}</span><em class="num">${live && !s.live ? 'Being made' : got ? `${got} of ${D.units.length}` : levelText(s)}</em>${icon('right')}</a></li>`; }).join('')}</ol>${live ? '' : '<p class="cosoon">The lessons after the first are being made</p>'}
+    ${c.id === 'summit' ? `<ul class="nodes cowhere"><li><button><span><b>Where it leads</b></span>${icon('right')}</button></li></ul>` : ''}</div>`;
   const go = $('.cogo button'); if (go) go.onclick = () => begin(c);
-  if (c.id === 'summit') { wireAhead($('.coahead')); $('.cogoal').onclick = () => goalSheet(() => { const b = $('.cogoal b'); if (b) b.textContent = goalLine(); }); }
+  if ($('.cowhere')) $('.cowhere button').onclick = () => {
+    const d = openSheet(`<h1 class="mid">Where it leads</h1><div class="coahead">${aheadHTML(4)}<ul class="nodes"><li><button class="cogoal"><i class="sq">${icon('target')}</i><span><b>${goalLine() ? 'Your goal' : 'Set a goal'}</b>${goalLine() ? `<small>${esc(goalLine())}</small>` : ''}</span>${icon('right')}</button></li></ul></div>`);
+    wireAhead($('.coahead', d)); $('.cogoal', d).onclick = () => goalSheet();
+  };
 }
 
 /* ---------- the choice: held, not tapped ---------- */
@@ -68,11 +72,13 @@ function begin(c) {
 export const closeBegin = () => { const x = $('.cobegin:not(.go) .cox'); x?.click(); return !!x; };
 
 /* ---------- Base Camp: what it holds, and the way in ---------- */
+// the chapters still to come: one row for each unit, its chapters inside
+const coming = () => CAMP.left().map(u => [u, u.ch.filter(x => !x.stops)]).filter(x => x[1].length).map(([u, cs]) => openRow(`<span><b>${esc(u.en)}</b></span>`, `<ol class="colater">${cs.map(x => `<li><i class="num">${x.n + 1}</i>${esc(x.en)}</li>`).join('')}</ol>`, { val: cs.length })).join('');
 function campPage(c, s) {
   const on = CAMP.inCamp() && active(c);
   main.innerHTML = `<div class="page copg cost">${bar('#courses.' + c.id)}<h1>${esc(s.name)}</h1><p class="cocan">${s.level} · ${esc(s.can)}</p><div class="cogo"><button class="btn main wide">${on ? 'Continue' : 'Start Base Camp'}</button></div><div class="campl"></div></div>`;
   $('.cogo button').onclick = () => { if (!active(c)) choose(c.id); CAMP.toStage(1); go('learn', { fresh: true }); };
-  CAMP.load().then(() => { const box = $('.campl'); const here = on && nextOn(D.camp.units)?.split('.')[0]; if (box) box.innerHTML = `<ul class="nodes counits">${D.camp.units.map(u => `<li><button data-c>${CAMP.face(u)}<span><b>${esc(u.en)}</b><small class="num">Chapter ${u.i + 1} · ${u.n} new words</small>${u.id === here ? HERE : ''}</span>${nodeIds(u).every(done) ? `<em class="gilt">${icon('medal')}</em>` : icon('right')}</button></li>`).join('')}</ul>${CAMP.ledge()}`; box?.addEventListener('click', e => { if (e.target.closest('[data-c]')) $('.cogo button').click(); }); }).catch(() => {});
+  CAMP.load().then(() => { const box = $('.campl'), here = on && nextOn(D.camp.units)?.split('.')[0]; if (!box) return; box.innerHTML = `<ul class="nodes counits">${D.camp.units.map(u => `<li><button data-c>${CAMP.face(u)}<span><b>${esc(u.en)}</b><small class="num">Chapter ${u.i + 1} · ${u.n} new words</small>${u.id === here ? HERE : ''}</span>${nodeIds(u).every(done) ? `<em class="gilt">${icon('medal')}</em>` : icon('right')}</button></li>`).join('')}</ul><h3>Being made</h3><ul class="nodes">${coming()}</ul>`; box.addEventListener('click', e => { if (e.target.closest('[data-c]')) $('.cogo button').click(); }); }).catch(() => {});
 }
 
 /* ---------- a stage that is made: its units ---------- */
@@ -84,31 +90,19 @@ function units(c, s) {
   $('.counits').onclick = e => { const b = e.target.closest('[data-t]'); if (b) { CAMP.toStage(5); toUnit(+b.dataset.t); go('learn', { fresh: true }); } };
 }
 
-/* ---------- a stage as a road: the shape of its chapters, without lessons ---------- */
-const STEP = 104;
-function road(shape, k) {
-  const W = 320, C = W / 2, at = shape.map((x, i) => ({ x: Math.round(C + Math.sin(i * Math.PI / 2.5 + (k % 2 ? Math.PI : 0)) * 78), y: 44 + i * STEP }));
-  const d = at.slice(1).map((b, i) => { const a = at[i], m = (a.y + b.y) / 2; return `M${a.x} ${a.y}C${a.x} ${m} ${b.x} ${m} ${b.x} ${b.y}`; }).join('');
-  return `<div class="path" style="width:${W}px;height:${at.at(-1).y + 60}px"><svg class="road" viewBox="0 0 ${W} ${at.at(-1).y + 60}" aria-hidden="true"><g class="rd-a"><path class="w" d="${d}"/><path d="${d}"/></g></svg>${at.map((p, i) => `<button class="stop" style="top:${p.y}px;left:${p.x}px" data-s="${i}" aria-label="${esc(shape[i][0])}"><i class="sw"></i><span class="sc">${icon(shape[i][1])}</span></button>`).join('')}<div class="bubble-host"></div></div>`;
-}
-const roads = (c, s) => { const sh = shapeOf(c, s); return `<div class="coroads">${s.units.map((u, k) => `<section><div class="utitle"><small class="num">Unit ${k + 1} of ${s.units.length}</small><h1>${esc(u)}</h1></div>${road(sh, k)}</section>`).join('')}</div>`; };
-function wire(root, shapeAt) {
-  root.onclick = e => {
-    const b = e.target.closest('.stop'), old = $('.bub1', root); if (e.target.closest('.bub1')) return; const again = b && old && b.classList.contains('sel'); old?.remove(); $$('.stop.sel', root).forEach(x => x.classList.remove('sel')); if (!b || again) return;
-    const [t, ic, job] = shapeAt(b)[+b.dataset.s], x = parseFloat(b.style.left), bx = Math.max(-6, Math.min(-6, x - 166)), el = document.createElement('div');
-    el.className = 'bub1'; el.style.cssText = `top:${parseFloat(b.style.top) + 62}px;left:${bx}px;--x:${x - bx}px`; el.innerHTML = `<small>${icon(ic)}${esc(t)}</small><b>${esc(job)}</b><span>Not made yet</span>`;
-    $('.bubble-host', b.closest('.path')).append(el); b.classList.add('sel');
-  };
-}
+/* ---------- a stage whose lessons are still to come: its chapters by name, and how one of them goes ---------- */
 function stagePage(c, s) {
   const i = c.stages.indexOf(s), nx = c.stages[i + 1];
-  main.innerHTML = `<div class="page copg cost">${bar('#courses.' + c.id)}<h1>${esc(s.name)}</h1><p class="cocan">${esc(s.can)}</p>${roads(c, s)}${nx ? `<a class="btn wide conext" href="#courses.${c.id}.${i + 2}">${esc(nx.name)}${icon('right')}</a>` : ''}</div>`;
-  wire($('.coroads'), () => shapeOf(c, s));
+  main.innerHTML = `<div class="page copg cost">${bar('#courses.' + c.id)}<h1>${esc(s.name)}</h1><p class="cocan">${esc(s.can)}</p><p class="cocan num">${levelText(s)} · Being made</p>
+    <ol class="card counames">${s.units.map(u => `<li>${esc(u)}</li>`).join('')}</ol>
+    <ul class="nodes">${openRow('<span><b>Inside a chapter</b></span>', `<ol class="coshape">${shapeOf(c, s).map(([t, ic, job]) => `<li><i class="sq">${icon(ic)}</i><span><b>${esc(t)}</b><small>${esc(job)}</small></span></li>`).join('')}</ol>`)}${nx ? `<li><a href="#courses.${c.id}.${i + 2}"><span><b>Next: ${esc(nx.name)}</b></span>${icon('right')}</a></li>` : ''}</ul></div>`;
 }
-// Learn, while the chosen course has no lessons yet: the same page, drawn from its skeleton
+// Learn, while the chosen course has only its first lesson: that lesson is the page, and once it is done the way on is Summit, which is made
 export function skeleton() {
-  const c = current(), st = streak();
-  main.innerHTML = `<div class="learn coskel"><header class="hud"><a class="badge glass" href="#courses.${c.id}"><span>${esc(c.name)}</span>${icon('right')}</a><span class="sp"></span><a href="#streak" class="chip glass c-fl${st ? '' : ' cold'}" aria-label="Streak: ${st} days in a row">${icon('flame')}${st}</a><a href="#xp" class="chip glass c-xp" aria-label="${xp()} experience points">${icon('bolt')}${xp().toLocaleString()}</a></header>
-    <p class="cosoon">Lessons are being made</p>${c.stages.map((s, i) => `<section class="costage" data-i="${i}"><h2>${esc(s.name)}</h2><p class="cocan">${esc(s.can)}</p>${roads(c, s)}</section>`).join('')}</div>`;
-  wire($('.coskel'), b => shapeOf(c, c.stages[+b.closest('.costage').dataset.i]));
+  const c = current(), st = streak(), over = !!state.done['first.' + c.id];
+  main.innerHTML = `<div class="learn coskel"><header class="hud"><a class="badge glass" href="#courses.${c.id}"><span>${esc(c.name)}</span>${icon('right')}</a><span class="sp"></span>${st ? `<a href="#streak" class="chip glass c-fl" aria-label="Streak: ${st} day${st === 1 ? '' : 's'} in a row">${icon('flame')}${st}</a>` : ''}</header>
+    <div class="cofl${over ? ' over' : ''}">${pic(c)}</div><h1>${esc(over ? 'The next lessons are being made' : FIRST[c.id].t)}</h1><p class="cocan">${over ? 'Your course is kept. Until then, Summit is ready.' : 'Your first lesson. The others are being made.'}</p>
+    <ul class="nodes">${openRow('<span><b>What comes after</b></span>', `<ol class="colater">${c.stages.map((s, i) => `<li><i class="num">${i + 1}</i>${esc(s.name)}</li>`).join('')}</ol>`)}${over ? `<li><a href="#first.${c.id}"><span><b>First lesson again</b></span>${icon('right')}</a></li>` : ''}</ul>
+    ${over ? '<button class="btn main tohere coon">Go on with Summit</button>' : `<a class="btn main tohere" href="#first.${c.id}">Start first lesson</a>`}</div>`;
+  if (over) $('.coon').onclick = () => { choose('summit'); go('learn', { fresh: true }); };
 }

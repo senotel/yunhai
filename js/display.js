@@ -4,8 +4,8 @@ import { state, setOption } from './store.js';
 import { $, $$, seg, openSheet, closeSheet } from './core.js';
 import { icon } from './icons.js';
 import { speak } from './audio.js';
-import { speedHTML } from './speed.js';
-import { menu } from './unfold.js';
+import { speedHTML, speedNow, speedText } from './speed.js';
+import { menu, grow } from './unfold.js';
 // How the learner reads: chosen before the first lesson, and at any time from the mark at the top of a lesson.
 // drawn, not typed: a phone's own Chinese font would push them out of the middle (文: Noto Sans SC, wén: Geist; both under the Open Font License)
 const T = d => `<svg class="ic rdic" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true">${d}</svg>`;
@@ -14,7 +14,15 @@ const nowShow = () => SHOW.find(([v]) => v === state.opt.show) || SHOW[1];   // 
 const showList = () => `<ul class="nodes pick">${SHOW.map(([v, t, i]) => `<li><button data-show="${v}" aria-pressed="${nowShow()[0] === v}"><i class="sq">${i}</i><span><b>${t}</b></span><i class="dot"></i></button></li>`).join('')}</ul>`;
 // in the panel one row holds the way chosen; a tap unfolds the five out of it, over the page (js/unfold.js)
 const showFace = ([, t, i]) => `<i class="sq">${i}</i><span><b>${t}</b></span>`;
-const readRow = () => `<ul class="nodes pick"><li><button data-read aria-haspopup="listbox" aria-expanded="false">${showFace(nowShow())}${icon('down')}</button></li></ul>`;
+const readRow = () => `<li><button data-read aria-haspopup="listbox" aria-expanded="false">${showFace(nowShow())}${icon('down')}</button></li>`;
+// a row with its two or three answers beside its name: one press, nothing to open
+export const segRow = (name, control) => `<li class="segr"><div><span><b>${name}</b></span>${control}</div></li>`;
+export const sizeRow = () => segRow('Text size', seg('Text size', 'size', [['s', '<span class="a1">A</span>'], ['m', '<span class="a2">A</span>'], ['l', '<span class="a3">A</span>']], state.opt.size || 'm'));
+const onOff = (what, on, name, off = false) => `<li${off ? ' hidden' : ''}><button data-${what} role="switch" aria-checked="${on}"><span><b>${name}</b></span><i class="switch"></i></button></li>`;
+const natRow = () => onOff('nat', state.opt.nat === true, 'Natural Speech'), fxRow = () => onOff('fx', state.opt.sound !== 'off', 'Sound effects', SILENT);
+// A row that opens where it stands: its name, what is set now, and below it what it holds. Nothing above the row moves
+export const openRow = (name, inner, { val = '', cls = '' } = {}) => `<li class="opl ${cls}"><button class="oplb" aria-expanded="false">${name}${val === '' ? '' : `<em class="n num">${val}</em>`}${icon('down')}</button><div class="opin" hidden>${inner}</div></li>`;
+globalThis.document?.addEventListener?.('click', e => { const b = e.target.closest?.('.oplb'); if (!b) return; const on = b.getAttribute('aria-expanded') !== 'true'; b.setAttribute('aria-expanded', on); grow(b.nextElementSibling, on); });
 // asked once, before the first lesson
 export function askReading() {
   if (state.opt.rd) return; setOption('rd', 1);
@@ -27,12 +35,10 @@ export function paintDisplay() {
   b.dataset.size = state.opt.size || 'm';
 }
 export const displaySummary = () => `${nowShow()[1]} · ${{ s: 'Small', l: 'Large' }[state.opt.size] || 'Medium'}`;
-export const displayPanel = () => `<div class="panel" data-panel>
-  <h3>Reading</h3>${readRow()}
-  <h3>Text size</h3>${seg('Text size', 'size', [['s', '<span class="a1">A</span>'], ['m', '<span class="a2">A</span>'], ['l', '<span class="a3">A</span>']], state.opt.size || 'm')}
-  <h3>Voice speed</h3>${speedHTML()}
-  <ul class="nodes fxrow"><li><button data-nat role="switch" aria-checked="${state.opt.nat === true}"><span><b>Natural Speech</b></span><i class="switch"></i></button></li></ul>
-  <ul class="nodes fxrow"${SILENT ? ' hidden' : ''}><li><button data-fx role="switch" aria-checked="${state.opt.sound !== 'off'}"><span><b>Sound effects</b></span><i class="switch"></i></button></li></ul></div>`;
+// in a lesson the glass slider is there at once; in Settings it unfolds out of its row
+export const displayPanel = () => `<div class="panel" data-panel><h3>Voice speed</h3>${speedHTML()}
+  <ul class="nodes fxrow">${readRow()}${sizeRow()}${natRow()}${fxRow()}</ul></div>`;
+export const lessonRows = () => readRow() + openRow('<span><b>Voice speed</b></span>', speedHTML(), { val: speedText(speedNow()), cls: 'spr' }) + natRow() + fxRow();
 export const openDisplay = () => openSheet(`<h1 class="mid">Settings</h1>${displayPanel()}`);
 document.addEventListener('click', e => {
   const pk = e.target.closest('.show-zh [data-peek]'); if (pk) pk.classList.toggle('on');
@@ -43,4 +49,4 @@ document.addEventListener('click', e => {
   if ('nat' in b.dataset) { const on = state.opt.nat !== true; setOption('nat', on); b.setAttribute('aria-checked', on); }
   if ('fx' in b.dataset) { const on = state.opt.sound === 'off'; if (!on) sfx('tap'); setOption('sound', on ? 'on' : 'off'); b.setAttribute('aria-checked', on); }
 });
-document.addEventListener('speed', e => { if (e.target.closest('[data-panel]')) speak('慢慢来，不着急。'); });
+document.addEventListener('speed', e => { const v = e.target.closest('.spr')?.querySelector('.oplb em'); if (v) v.textContent = speedText(speedNow()); if (e.target.closest('[data-panel]')) speak('慢慢来，不着急。'); });

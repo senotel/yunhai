@@ -45,11 +45,13 @@ function aim(q) {
 }
 const near = (vs, v) => { const c = vs.map(x => cos(x, v)); return Math.max(...c) + .3 * c.reduce((a, b) => a + b, 0) / c.length; };
 const LINK = /^(measure word|particle|\()/i;
-// the course words nearest to a theme, best first -> { words, sure }
+// the course words nearest to a theme, best first -> { words, sure, good }. good: how many of them, from the front, truly belong to it.
+// "coffee" is no word of the course and only a few drinks and foods are near it: sure is then false, and gas is not one of the good ones.
 export async function themeWords(q, n = 40) {
-  await ready(); const { vs, sure } = aim(q), ex = exact(q); if (!vs.length) return { words: ex.slice(0, n), sure: ex.length > 0 };
+  await ready(); const { vs, sure } = aim(q), ex = exact(q); if (!vs.length) return { words: ex.slice(0, n), sure: ex.length > 0, good: ex.length };
   const first = new Map(ex.map((w, i) => [w.k, .5 - Math.min(.3, i * .03)]));
-  return { sure, words: own().map(w => [near(vs, X.word.get(w.k) || vs[0]) + (first.get(w.k) || 0) - (LINK.test(w.g) ? .35 : 0), w]).sort((a, b) => b[0] - a[0]).slice(0, n).map(x => x[1]) };
+  const rows = own().map(w => [near(vs, X.word.get(w.k) || vs[0]) + (first.get(w.k) || 0) - (LINK.test(w.g) ? .35 : 0), w]).sort((a, b) => b[0] - a[0]), best = rows[0][0], weak = !ex.length && best < .72, low = weak ? best * .8 : .5;
+  return { sure: sure && !weak, words: rows.slice(0, n).map(x => x[1]), good: rows.filter(x => x[0] >= low).length };
 }
 // chapters for a word or a theme, best first. Never empty: when nothing was understood, sure is false and the course's own order answers.
 // before the vectors are here (the first seconds of a first visit): the words typed, their chapters, and chapters whose name has it
@@ -59,9 +61,9 @@ export function plainly(q, n = 3) {
 }
 export async function chapters(q, n = 4) {
   await ready(); const { vs, sure } = aim(q), ex = exact(q).slice(0, 6), t = q.trim().toLowerCase().replace(/s$/, '');
-  const top = vs.length ? (await themeWords(q, 24)).words : ex, pts = {}; top.forEach((w, i) => { pts[w.u] = (pts[w.u] || 0) + .09 * (1 - i / 30); }); ex.forEach((w, i) => { pts[w.u] = (pts[w.u] || 0) + (i ? .06 : .2); });
+  const th = vs.length ? await themeWords(q, 24) : null, top = th ? th.words.slice(0, th.good) : ex, pts = {}; top.forEach((w, i) => { pts[w.u] = (pts[w.u] || 0) + .09 * (1 - i / 30); }); ex.forEach((w, i) => { pts[w.u] = (pts[w.u] || 0) + (i ? .06 : .2); });
   const rows = D.units.map((u, i) => [(vs.length ? near(vs, X.unit(i)) : 0) + (pts[u.id] || 0) + (t.length > 2 && !HAN.test(t) && u.en.toLowerCase().includes(t) ? .4 : 0) + (HAN.test(t) && u.zh.includes(t) ? .4 : 0), u]).sort((a, b) => b[0] - a[0] || a[1].i - b[1].i);
-  return { sure: sure || ex.length > 0, units: rows.slice(0, n).map(x => x[1]), hits: u => top.filter(w => w.u === u.id).slice(0, 4) };
+  return { sure: sure || ex.length > 0, units: rows.filter(([p, u], i) => !i || p >= .5 || top.some(w => w.u === u.id)).slice(0, n).map(x => x[1]), hits: u => top.filter(w => w.u === u.id).slice(0, 4) };
 }
 // how well something with a name and words of its own (a made lesson or course) answers a search
 export async function fits(q, items) {

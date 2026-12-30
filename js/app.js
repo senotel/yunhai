@@ -26,7 +26,8 @@ import { tabAt } from './tabs.js';
 import { show } from './tab-badge.js';
 import { paintDisplay } from './display.js';
 import { $, $$, D, main, loadCourse, nodeOf, dueCards, closeSheet, hidePop } from './core.js';
-import { arrive } from './motion.js';
+import { turn, side } from './motion.js';
+import './touch-light.js';
 import { start as offline } from './offline.js';
 import * as DICT from './dictionary.js';
 DICT.core().then(() => setTimeout(() => (self.requestIdleCallback || setTimeout)(() => DICT.mender().catch(() => {})), 1500)).catch(() => {});   // the common words come over with the course: a first search never waits
@@ -34,12 +35,14 @@ DICT.core().then(() => setTimeout(() => (self.requestIdleCallback || setTimeout)
 /* ---------- routing ---------- */
 // Cloud and Progress are fetched just after the start, so that Learn opens at once; when one is asked for sooner, it is drawn as it lands.
 const later = (load, name) => { let m = null; const get = () => load().then(x => m = x).catch(() => null); (self.requestIdleCallback || (f => setTimeout(f, 1200)))(get);
-  return rest => { if (m) return m[name](rest); const k = key; main.innerHTML = ''; get().then(() => { if (key !== k) return; if (m) { m[name](rest); glass(); } else main.innerHTML = '<div class="page"><h1>This page didn’t load</h1><p>Check your connection, then try again.</p></div>'; }); }; };
+  const draw = rest => { if (m) return m[name](rest); const k = key; main.innerHTML = SKEL; get().then(() => { if (key !== k) return; if (m) { m[name](rest); glass(); } else main.innerHTML = '<div class="page"><h1>This page didn’t load</h1><p>Check your connection, then try again.</p></div>'; }); }; draw.soon = () => m ? null : get(); return draw; };
+// a page still on its way: its place is held, never a black screen
+const SKEL = '<div class="page skel" aria-hidden="true"><i></i><i></i><i></i></div>';
 const cloud = later(() => import('./cloud.js'), 'cloudPage'), progress = later(() => import('./progress-tab.js'), 'progressTab'), disc = () => import('./discover.js'), discover = later(disc, 'discoverPage'), getShared = later(disc, 'getPage'), nav = later(() => import('./navigator.js').then(m => navi = m), 'navigatorPage');
 const learn = () => made(current()) ? inCamp() && !D.camp ? camp().then(() => { if (page === 'learn') route(); }, () => summit()) : summit() : skeleton();
 const PAGES = { learn, courses: coursesPage, cards: () => reviewPage(), allwords: () => reviewPage('chapters'), words: () => cloud('dictionary'), me, plan: planPage, week: weekPage, month: monthPage, streak: streakPage, xp: xpPage, settings, inbox, set: setPage, tools: rest => rest ? toolsPage(rest) : go('cloud'), cloud, progress, discover, get: getShared, navigator: nav };
 // pages that belong to a tab; the streak and XP pages keep whichever tab they were opened from
-const TAB = { learn: 'learn', courses: 'learn', cards: 'cloud', allwords: 'cloud', set: 'cloud', words: 'cloud', tools: 'cloud', cloud: 'cloud', discover: 'discover', get: 'discover', progress: 'progress', week: 'progress', month: 'progress', navigator: 'learn', me: 'me', settings: 'me', inbox: 'me' };
+const TAB = { learn: 'learn', courses: 'learn', cards: 'cloud', allwords: 'cloud', set: 'cloud', words: 'cloud', tools: 'cloud', cloud: 'cloud', discover: 'discover', get: 'discover', progress: 'progress', week: 'progress', month: 'progress', navigator: 'learn', plan: 'me', me: 'me', settings: 'me', inbox: 'me' };
 let navi = null; let page = '', key = '', tab = 'learn', scrolls = {};
 function badge() {
   const n = dueCards().length, m = unread(); show('cloud', n); show('me', m);
@@ -48,18 +51,23 @@ function route({ back = false } = {}) {
   const h = here() || 'learn', [uid, ...more] = h.split('.'), rest = more.join('.');
   if (key && !$('.deck,.dend')) { scrolls[key] = scrollY; typed[key] = $$('input[type=search],input[type=text],textarea', main).map(x => x.value); }
   closeSheet(); hidePop(); settled();
-  if (D.unit[uid] && (nodeOf(uid + '.' + rest) || rest === 'more' && D.unit[uid].camp)) { page = key = ''; leave(); openNode(uid + '.' + rest); return; }
+  if (D.unit[uid] && (nodeOf(uid + '.' + rest) || rest === 'more' && D.unit[uid].camp)) { page = key = ''; leave(); turn(() => { if (here() === h) openNode(uid + '.' + rest); return false; }, { deep: 1 }); return; }
   if (uid === 'first' && FIRST[rest]) { page = key = ''; leave(); openFirst(rest); return; }
   if (uid === 'play' && rest) { page = key = ''; leave(); tab = 'discover'; main.innerHTML = ''; disc().then(m => { if (here() === h) m.playPage(rest); }).catch(() => go('discover')); return; }   // a lesson from Discover
-  leave(); stop();
+  leave(); stop(); const first = !page && !key && !began, from = key, up = back || UP[from.split('.')[0]] === h || from.startsWith(h + '.'); began = true;
   page = PAGES[uid] ? uid : 'learn'; key = PAGES[uid] ? h : 'learn'; tab = TAB[page] || tab;
   $$('#tabs a').forEach(a => a.dataset.i === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   tabAt($$('#tabs a').findIndex(a => a.hasAttribute('aria-current')));
-  if (page === 'learn') home();
-  scrollTo(0, 0); PAGES[page](rest); badge(); glass(); arrive(main);
-  // going back returns to where you were on that page
-  if (back) asLeft(key);
+  const mine = key, tabs = side(), root = !h.includes('.') && $(`#tabs a[data-i="${h}"]`);   // a tab's own page is beside the others; anything else is deeper
+  const swap = () => key === mine && turn(() => {
+    if (key !== mine) return false; if (page === 'learn') home();
+    scrollTo(0, 0); PAGES[page](rest); badge(); glass();
+    if (back) asLeft(key);   // going back returns to where you were on that page
+  }, first ? {} : { tabs, deep: tabs || !from ? 0 : up ? -1 : root ? 0 : 1 });
+  const soon = !first && PAGES[page].soon?.(); if (!soon) return void swap();   // the page being left stays until the next one is here, for as long as that takes no more than a moment
+  let went = false; const once = () => { if (!went) { went = true; swap(); } }; soon.then(once); setTimeout(once, 350);
 }
+let began = false;
 // A page returned to looks the way it was left: what was typed is typed again, and the place on it is found again as soon as the page is
 // long enough (a list may take a moment to be drawn). A touch means the learner has moved on, and it stops.
 const typed = {};
@@ -75,7 +83,7 @@ function asLeft(k) {
 }
 export const redraw = () => { if (page && !document.body.classList.contains('playing')) { const y = scrollY; PAGES[page](key.split('.').slice(1).join('.')); badge(); scrollTo(0, y); } };
 // What Back does, from the top layer down (js/back.js calls this): 'stay', '=page' for the page a deck lies on, or the page above this one, used only when the learner came straight here
-const UP = { settings: 'me', inbox: 'me', allwords: 'cloud', set: 'cards', plan: 'learn', cards: 'cloud', words: 'cloud', get: 'discover' };
+const UP = { settings: 'me', inbox: 'me', allwords: 'cloud', set: 'cards', plan: 'me', cards: 'cloud', words: 'cloud', get: 'discover' };
 function onBack() {
   if (!$('#pop').hidden) { hidePop(); return 'stay'; }
   if ($('.unf')) { $('.unf').close(); return 'stay'; }
@@ -109,7 +117,7 @@ loadCourse().then(() => needed() ? camp().catch(() => {}) : 0).then(() => {
   let away = 0; document.addEventListener('visibilitychange', () => { if (document.hidden) away = Date.now(); else if (away && Date.now() - away > 18e5 && !document.body.classList.contains('playing') && page !== 'learn') { closeSheet(); location.hash = 'learn'; } });
   // one after the other, so that nothing fights for the connection: what the other searches read, the whole dictionary, what checks speech, the rare words
   const idle = self.requestIdleCallback || setTimeout, light = navigator.connection?.saveData;
-  const speech = () => import('./speech.js').then(m => m.ahead()), rest = [async () => offline(), () => import('./cloud-lex.js').then(m => m.loadLex()), () => import('./find.js').then(m => m.ready()), () => DICT.core(true), () => import('./cloud-explorer.js').then(m => m.load()), camp, DICT.ready,
+  const speech = () => import('./speech.js').then(m => m.ahead()), rest = [async () => offline(), () => DICT.keep(), () => import('./cloud-lex.js').then(m => m.loadLex()), () => import('./find.js').then(m => m.ready()), () => DICT.core(true), () => import('./cloud-explorer.js').then(m => m.load()), camp, DICT.ready,
     async () => { const [l, { C }] = await Promise.all([import('./langs.js'), import('./cloud-store.js')]); return l.ahead([C.mean, ...(C.langs || [])]); }];   // the learner's own languages
   setTimeout(async () => { for (const f of light ? [] : rest) try { await f(); } catch { /* the page that needs it asks again */ } idle(async () => { try { await speech(); if (!light) await DICT.ahead(); } catch { /* next time */ } }); }, 0);
   ownCards(); filmWords(); start(location.hash, route, onBack, layered, passing); route();

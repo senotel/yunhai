@@ -11,7 +11,7 @@ const seed = () => { if (localStorage['pomron.v1']) return; const t = Date.now()
   const to = async (p, h) => { await p.evaluate(h => { const a = document.createElement('a'); a.href = '#' + h; document.body.append(a); a.click(); a.remove(); }, h); await wait(p, 800); };
   const back = async p => { await p.evaluate(() => history.back()); await wait(p); }, arrow = async p => { const a = await p.$('[data-back]'); if (a) await a.evaluate(e => e.click()); else await p.evaluate(() => history.back()); await wait(p); };
   const near = (a, b) => Math.abs(a - b) < 4;
-  const WAYS = [['progress', 'xp'], ['cloud', 'settings'], ['discover', 'cards'], ['cloud.dictionary.lv5', 'cloud.explorer.学习'], ['me', 'plan'], ['settings', 'settings.more'], ['settings.more', 'settings.licenses'], ['courses', 'courses.summit'], ['progress', 'streak'], ['cloud.explorer.学习', 'cloud.pronunciation.你好'], ['learn', 'cloud.dictionary'], ['progress', 'cards'], ['learn', 'progress'], ['cloud', 'navigator'], ['discover', 'learn']];
+  const WAYS = [['progress', 'xp'], ['cloud', 'settings'], ['discover', 'cards'], ['cloud.dictionary.lv5', 'cloud.explorer.学习'], ['me', 'navigator'], ['settings', 'settings.more'], ['settings.more', 'settings.licenses'], ['courses', 'courses.summit'], ['progress', 'streak'], ['cloud.explorer.学习', 'cloud.pronunciation.你好'], ['learn', 'cloud.dictionary'], ['progress', 'cards'], ['learn', 'progress'], ['cloud', 'navigator'], ['discover', 'learn']];
   const walk = part => async () => {
     const p = await open();
     for (const [from, on] of WAYS.filter((_, i) => i % 3 === part)) for (const how of [back, arrow]) {

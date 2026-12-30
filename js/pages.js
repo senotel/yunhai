@@ -12,7 +12,6 @@ import { addToSetBtn } from './sets.js';
 import { tagChip } from './tag-chip.js';
 import { memoryBlock, bindMemory } from './memory.js';
 import { libOf, plain, $, $$, D, main, esc, photo, thumb, sentence, pos, say, slow, starBtn, starred, seg, loadTheme, loadMore, nodeIds, done, openSheet } from './core.js';
-import { navCard } from './navigator.js';
 
 /* ---------- words: search ---------- */
 // Pinyin is matched without tones or spaces; ü may be typed as v or u.
@@ -171,21 +170,20 @@ export function me() {
   const R = road(), name = (state.opt.name || '').trim(), waits = news(), tops = waits.slice(0, 2), rest = waits.length - tops.length;
   const prog = R.units.map(u => { const ids = nodeIds(u); return [ids.filter(done).length, ids.length]; }), got = prog.filter(([a, n]) => a === n).length, last = prog.findLastIndex(p => p[0]), cur = R.units[Math.max(0, last)];
   // medals: one row for each unit, six chapters across; units not reached yet wait behind "Show all"
-  const shown = Math.min(R.outline.length, Math.max(2, cur.th + 1));
+  const shown = Math.min(R.outline.length, 1);
   main.innerHTML = `<div class="page me"><header class="mtop"><a class="round bell" href="#inbox" aria-label="Notifications${rest ? `, ${rest} new` : ''}">${icon('bell')}${bdg(rest)}</a><a class="round" href="#settings" aria-label="Settings">${icon('gear')}</a></header>
     <div class="cols"><div class="col">
     <div class="mwho">${avatar('big')}<h1>${name ? esc(name) : 'Me'}</h1><p>Chapter ${cur.i + 1} of ${R.chapters}</p></div>
     ${tops.map(n => cause({ id: n.id, ic: n.ic, small: n.s, t: n.t, go: n.href === '#learn' ? 'Start' : 'See', href: n.href })).join('')}
-    ${navCard()}<div class="plan-slot">${planCard(false)}</div>
-    <h3>Dates</h3><div class="ahead-slot"></div>
+    <div class="plan-slot">${planCard(false)}</div><div class="ahead-slot"></div>
     ${memoryBlock()}</div><div class="col">
-    <div class="hrow" id="medals"><h3>Medals</h3><span class="num">${got} of ${R.chapters}</span></div>
+    <div class="hrow" id="medals"><h3>Medals${got ? `<small class="num">${got} of ${R.chapters}</small>` : ''}</h3>${shown < R.outline.length ? `<button class="more mall" aria-expanded="${medalsOpen}"><span class="t1">Show all</span><span class="t2">Show less</span></button>` : ''}</div>
     <section class="card mwrap${medalsOpen ? ' all' : ''}">${R.outline.map((o, j) => { const cs = o.units, n = cs.filter(c => prog[c.i][0] === prog[c.i][1]).length;
       return `<div class="mrow${j < shown ? '' : ' far'}"><p><b>Unit ${o.n}</b><span>${esc(o.en)}</span><em class="num">${n ? `${n} of ${o.chs || cs.length}` : ''}</em></p><div class="medals">${cs.map(c => { const [a, b] = prog[c.i]; return `<button data-u="${c.i}" aria-label="Chapter ${c.i + 1}, ${esc(c.en)}, ${a === b ? 'medal earned' : `${a} of ${b} stops`}">${coin(c, a, b)}<small class="num">${c.i + 1}</small></button>`; }).join('')}</div></div>`; }).join('')}
-      ${shown < R.outline.length ? `<button class="btn soft small wide mall" aria-expanded="${medalsOpen}"><span class="t1">Show all ${R.chapters}</span><span class="t2">Show less</span></button><div class="mless"><button class="glass">${icon('up')}Show less</button></div>` : ''}</section></div></div></div>`;
+      ${shown < R.outline.length ? `<div class="mless"><button class="glass">${icon('up')}Show less</button></div>` : ''}</section></div></div></div>`;
   bindMemory();
   // a date added or changed shows at once in the plan and in the list of what is ahead
-  const slot = $('.ahead-slot'), list = () => { slot.innerHTML = `${ahead()}<button class="btn wide mdate" data-date>${icon('plus')}Add a date</button>`; }; list();
+  const slot = $('.ahead-slot'), list = () => { slot.innerHTML = `<ul class="nodes">${ahead().replace(/^<ul[^>]*>|<\/ul>$/g, '')}<li><button class="mdate" data-date><i class="sq">${icon('calendar')}</i><span><b>Add a date</b></span>${icon('plus')}</button></li><li><a href="#navigator"><i class="sq">${icon('target')}</i><span><b>HSK Navigator</b></span>${icon('right')}</a></li><li><a href="#courses"><i class="sq">${icon('flag')}</i><span><b>Your course</b></span>${icon('right')}</a></li></ul>`; }; list();
   slot.onclick = e => { const b = e.target.closest('[data-date]'); if (b) dateSheet(b.dataset.date ? { id: b.dataset.date } : {}, () => { if (!slot.isConnected) return; $('.plan-slot').innerHTML = planCard(false); list(); }); };
   const wrap = $('.mwrap'), hd = $('#medals');
   // tapping the card clears its number; a medal is further down this very page
@@ -193,8 +191,8 @@ export function me() {
   // Show less is always within reach while the long list is open, and closing never throws you somewhere else:
   // if the top of the medals has scrolled away, the page comes back to it.
   const toggle = open => { medalsOpen = open; wrap.classList.toggle('all', open); $('.mall').setAttribute('aria-expanded', open); if (!open && hd.getBoundingClientRect().top < 0) scrollTo(0, scrollY + hd.getBoundingClientRect().top - 84); };
+  $('.mall')?.addEventListener('click', () => toggle(!medalsOpen));
   wrap.onclick = e => {
-    if (e.target.closest('.mall')) return toggle(!medalsOpen);
     if (e.target.closest('.mless')) return toggle(false);
     const b = e.target.closest('[data-u]'); if (!b) return;
     const u = R.units[+b.dataset.u], [a, n] = prog[u.i], o = R.outline.find(x => x.n === u.th), when = a === n ? Math.max(...nodeIds(u).map(id => state.done[id]?.t || 0)) : 0;

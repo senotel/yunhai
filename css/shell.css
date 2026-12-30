@@ -5,9 +5,10 @@
 /* ---------- Top bar: close, progress, tools on one 44px row ---------- */
 .ptop{position:sticky;top:0;z-index:10;display:flex;align-items:center;height:calc(56px + env(safe-area-inset-top));padding-top:env(safe-area-inset-top);margin:0 -12px}
 .ptop::before{content:"";position:absolute;inset:0 -50vw -16px;z-index:-1;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);background:linear-gradient(light-dark(#f1f1f2eb,#121213eb) 60%,#0000);-webkit-mask:linear-gradient(#000 68%,#0000);mask:linear-gradient(#000 68%,#0000)}
-.track{position:relative;flex:1;height:6px;margin:0 8px;border-radius:6px;background:var(--fill2)}
-/* the two small arrows either side of the bar: back through what was done, and forward again. Small to look at, a full 44 high to touch */
-.hop{position:relative;flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:13px;color:var(--ink);background:var(--solid);box-shadow:var(--ring),0 1.5px 0 1px var(--lip1);transition:transform var(--d-base) var(--spring-soft),opacity var(--d-fast)}.hop::after{content:"";position:absolute;inset:-9px -5px}.hop.dn{transform:translateY(1.5px) scale(.92);box-shadow:var(--ring)}.hop:disabled{opacity:.32;box-shadow:var(--ring)}.hop.hf:disabled{visibility:hidden}.foot .btn.skip1{flex:none;margin-left:auto}.foot .btn.skip2{flex:none;margin-inline:auto;padding-inline:26px}
+.track{position:relative;flex:1;height:6px;margin:0 8px 0 6px;border-radius:6px;background:var(--fill2);transition:margin var(--d-base) var(--ease)}
+/* back through what was done: a bare arrow. The one forward comes in at the end of the bar once the learner has gone back. Small to look at, a full 44 high to touch */
+.hop{position:relative;flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:15px;color:var(--ink2);transition:transform var(--d-base) var(--spring-soft),opacity var(--d-fast)}.hop::after{content:"";position:absolute;inset:-9px -5px}.hop.dn{transform:scale(.84);opacity:.6}.hop:disabled{opacity:0;visibility:hidden}
+.hop.hf{margin-left:-28px;margin-right:0}.track:has(+.hf:enabled){margin-right:36px}.foot:has(>.skip2)>.round{position:absolute;left:var(--gutter)}.foot .btn.skip2{flex:none;margin-inline:auto;padding-inline:26px;min-height:48px;height:48px;background:none;box-shadow:none;color:var(--ink2);-webkit-backdrop-filter:none;backdrop-filter:none}.foot .btn.skip2.dn{background:var(--fill2)}
 /* The bar is as long as its track and is slid into it by transform (--v, 0 to 1, set in js/player.js), so progress costs no layout.
    Its tip, which throws the ring, is a second box slid the same way, outside the clip. */
 .track b{position:absolute;inset:0;overflow:hidden;border-radius:6px}
@@ -19,14 +20,10 @@
 .burst::before{content:"";position:absolute;inset:-10px;border-radius:50%;box-shadow:inset 0 0 0 2px var(--good);opacity:0}
 .burst.go::before{animation:s-ring .6s var(--ease) .12s}
 @keyframes s-ring{from{transform:scale(.3);opacity:1}to{transform:scale(1.8);opacity:0}}
-/* the "can't listen" button only exists on listening steps: it folds in and out so the bar resizes instead of jumping */
-/* its place in the row stays when a step has nothing to hear, so the bar never changes length */
-.ptop .noear{transition:opacity var(--d-fast),background var(--d-fast),visibility 0s}
-.ptop .noear[hidden]{display:grid!important;opacity:0;visibility:hidden}
 
 /* ---------- Steps: the old one leaves to the left, the new one arrives from the right; an unchanged instruction stays put ---------- */
 .stage{position:relative;overflow-x:clip;margin:0 calc(-1*var(--gutter))}.pane{padding:0 var(--gutter)}
-.step{min-height:calc(100dvh - 56px - env(safe-area-inset-top));padding:8px 0 132px;display:flex;flex-direction:column;gap:18px}
+.step{min-height:calc(100dvh - 56px - env(safe-area-inset-top));padding:16px 0 132px;display:flex;flex-direction:column;gap:18px}
 .pane.out{position:absolute;inset:0 0 auto;pointer-events:none}
 .pane.out .step>*{animation:s-leave .09s linear both}
 /* the old words are gone before the new ones show: two lines never lie over each other */
@@ -43,6 +40,8 @@
 .foot:not(.result)::before{content:"";position:absolute;inset:-22px 0 0;z-index:-1;background:linear-gradient(#0000,light-dark(#e6e6e8,#0b0b0c) 52%);-webkit-mask:linear-gradient(90deg,#0000,#000 20px,#000 calc(100% - 20px),#0000);mask:linear-gradient(90deg,#0000,#000 20px,#000 calc(100% - 20px),#0000)}
 .foot.wait{visibility:hidden}.foot>.btn{flex:1}.foot>.btn.soft:not(:only-child){flex:none;padding:0 20px}.foot .round{width:52px;height:52px;font-size:22px}
 .foot .go:enabled{animation:s-arm .24s var(--spring-soft)}@keyframes s-arm{from{transform:scale(.95);opacity:.45}}
+/* a question answered by the tap itself has no bar: its answers stand at the bottom edge, in the same place every time */
+.pane.tapped .step{padding-bottom:calc(24px + env(safe-area-inset-bottom))}.tapped .foot:not(.result){visibility:hidden;height:calc(16px + env(safe-area-inset-bottom));padding:0;overflow:hidden}
 
 /* ---------- The answer sheet: an opaque wash that rises with some weight. The answer is the biggest thing on it ---------- */
 .foot.yes{--tone:var(--good);--wash:light-dark(#e9f6ee,#15211b)}.foot.no{--tone:var(--bad);--wash:light-dark(#f7f7f8,#1b1b1d)}
@@ -53,7 +52,7 @@
 .grab{flex:none;display:grid;place-items:center;width:100%;height:24px;touch-action:none;cursor:grab}.grab i{width:38px;height:5px;border-radius:3px;background:color-mix(in srgb,var(--ink) 24%,#0000);transition:scale var(--d-base) var(--spring-soft)}.drag .grab i,.grab.dn i{scale:1.3 1}.grab:disabled{opacity:0}
 .foot.result .res{flex:none;padding:6px var(--gutter) 2px;margin:-6px 0 0;max-height:min(calc(68dvh - 116px),484px);transition:height .42s cubic-bezier(.2,1.1,.36,1)}.foot.drag .res{transition:none}.foot.result .rh,.foot.fits .res,.foot.low .res{touch-action:none}.foot.fits .res,.foot.low .res,.foot.drag .res{overflow:hidden}.foot.drag{user-select:none;-webkit-user-select:none}
 /* the page runs on under the sheet, and what goes under it melts away: nothing is switched off and on */.foot.result::before{content:"";position:absolute;inset:-30px 0 100%;pointer-events:none;background:linear-gradient(#0000,light-dark(#1d1d2212,#00000085))}
-.foot.result .full{transition:opacity .25s}.foot.low .full{opacity:0;visibility:hidden;transition:opacity .2s,visibility 0s .2s}
+/* an answer the sheet would cut through is not shown in halves: the sheet repeats it whole */.aw-under{transition:opacity .2s}.pane:not(:has(.foot.low)) .aw-under{opacity:0}.foot.result .full{transition:opacity .25s}.foot.low .full{opacity:0;visibility:hidden;transition:opacity .2s,visibility 0s .2s}
 .rh{display:flex;align-items:center;gap:10px;min-height:44px;color:var(--tone)}
 .rh strong{flex:1;font-size:22px;font-weight:500;letter-spacing:-.025em;line-height:1.15;text-wrap:balance;animation:s-lift .24s var(--ease) .02s backwards}
 .tick{flex:none;font-size:25px;margin-left:-2px;animation:pop var(--d-slow) var(--spring) .08s backwards}
@@ -63,6 +62,22 @@
 .fl{display:flex;gap:12px;align-items:flex-start}.fl>div{flex:1}.fl .zh{font-size:calc(22px*var(--z))}.fl.big .zh{font-size:calc(28px*var(--z))}
 .fl .en{color:var(--ink2);margin-top:10px;line-height:1.4}.fl .lit{margin:8px 0 0}.fl .say{background:none;margin:-2px 0 0}.full>.fl:first-child:has(.say){margin-top:12px}
 .fl+.fl,.gw+.fl{margin-top:14px;padding-top:14px;box-shadow:inset 0 .5px 0 var(--line)}
+/* The answer itself comes first (js/player.js sheetOf). Right: the tick and what the page does not say yet, in one row.
+   Wrong: the right answer, what was given, why. The rest waits under "More" */
+.aw,.aw .res{max-height:none!important}.aw .res{margin-bottom:0!important}.aw:not(.fits):not(.low) .res{margin-bottom:36px!important}.aw .grab:disabled{height:12px}
+.aw:not(.rolled) .res{-webkit-mask-image:none!important;mask-image:none!important}.aw.no .full>.ans1{font-size:20px}
+.aw .rh{margin:0;min-height:44px}.aw .rh .say{color:var(--ink2);background:var(--fill)}.aw.yes .rh strong{font-size:18px}.aw.no .rh{color:var(--good);gap:7px}.aw.no .rh strong{font-size:15px;letter-spacing:0}.aw.no .tick{font-size:18px;margin:0}
+.aw .full{padding:2px 0 4px}.aw.no .full{margin-top:-6px}.aw.yf-still .full{padding:0 0 0 40px;min-height:44px;display:grid;align-content:center}.aw.yf-still .rh{height:44px}.aw.yf-still .full>:is(:first-child,.en):not(:has(>.say)){padding-right:52px}
+.aw .gw{align-items:flex-end;gap:0 14px}.aw .gw p{padding:0 0 .5em;font-size:var(--t-md)}.aw .gw .tok:is(.aim,.mark) b{background:none;box-shadow:none;font-weight:500}.aw.no .tok:is(.aim,.mark):not(.fix) b{background:none;box-shadow:none;font-weight:inherit}.aw .full>.gw .zh .fix{color:inherit!important;font-weight:500!important;text-decoration:none!important}.aw .gw+.fl{margin:0;padding:0;box-shadow:none}
+.aw .full>.fl .zh{font-size:calc(24px*var(--z))}.aw .full>.fl.big .zh{font-size:calc(30px*var(--z))}.aw .fl .en{margin-top:6px}.aw .fl.lite{min-height:36px}.aw .fl.lite .en{margin:0;color:var(--ink)}.aw .full>.en{color:var(--ink2);margin-top:4px}
+.aw-you{display:flex;gap:8px;margin-top:12px;font-size:var(--t-base);line-height:1.4;color:var(--muted)}.aw-you>.ic{flex:none;width:17px;height:17px;margin-top:.12em;color:var(--bad)}.aw-you span{color:var(--ink2)}.aw-you .aw-zh .off{color:var(--bad)}.aw-you :is(p,.gw){display:inline-flex;font-size:inherit;margin:0;padding:0}.aw-you .off b,.aw-you i.off{color:var(--bad);font-style:normal}
+.aw-zh{margin-right:.35em;font-family:var(--zh);font-size:1.12em}.aw-zh span{display:inline;color:inherit}.full>.aw-why{margin-top:10px;font-size:var(--t-base);line-height:1.42;color:var(--ink);word-break:keep-all;overflow-wrap:anywhere}
+.aw-det{margin-top:16px;padding-top:14px;border-top:.5px solid var(--line);animation:s-fade var(--d-base) both}.aw-det .lab{margin:16px 0 4px;font-size:var(--t-sm)}.aw-det>:first-child{margin-top:0}.aw-det .fl .zh{font-size:calc(20px*var(--z))}.aw-det .alli .gw .zh{font-size:calc(22px*var(--z))}.aw-det .alli:last-of-type{border:0}
+.aw-act{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.aw-act .lit{margin:0}
+.aw-more{gap:8px;padding:0 18px;color:var(--ink2)}.aw-more .ic{width:13px;height:13px;transition:transform var(--d-base) var(--ease)}.aw-more[aria-expanded=true] .ic{transform:rotate(180deg)}.rf .aw-more{flex:none;margin-right:6px}
+/* a report (js/report.js): one tap on a reason is the report, and the same row says so */
+.rx{margin-top:4px}.rx b{font-weight:500}.rx .ic{opacity:0;scale:.6;transition:opacity var(--d-fast),scale var(--d-base) var(--spring-soft)}.rx [aria-pressed=true] .ic{opacity:1;scale:1;color:var(--good)}
+.rxs{display:grid;min-height:118px;margin-top:14px;align-content:start;gap:10px;visibility:hidden}.rxs.on{visibility:visible;animation:s-lift var(--d-base) var(--ease)}.rxs p{display:flex;align-items:center;justify-content:center;gap:7px;font-size:var(--t-base);color:var(--good)}.rxs p .ic{width:18px;height:18px}.rxs textarea{min-height:76px}
 .ab{font-style:normal;font-weight:500;font-size:13px;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--fill);color:var(--ink2);flex:none;margin-top:calc(14px*var(--z))}.show-zh .ab{margin-top:1px}
 /* a word with its meaning */
 .gw{display:flex;flex-wrap:wrap;align-items:flex-end;gap:4px 16px}.gw .zh{font-size:calc(32px*var(--z))}.gw p{flex:1 1 9em;font-size:var(--t-md);line-height:1.35;padding-bottom:.3em}.gw+.fl .zh{font-size:calc(20px*var(--z))}
@@ -72,8 +87,9 @@
 @media(min-width:700px){.foot.result{bottom:20px;border-radius:var(--r-xl)}.foot.result::after{content:none}.rf{padding-bottom:20px}@keyframes s-rise{from{transform:translateY(calc(100% + 30px))}}@keyframes s-sink{to{transform:translateY(calc(100% + 30px))}}}
 
 /* ---------- Shared type of a step ---------- */
-.ask{font-size:var(--t-xl);line-height:1.2;letter-spacing:-.025em;font-weight:500;color:var(--ink);text-align:left}.ask mark{background:var(--mk);color:inherit;border-radius:.22em;box-shadow:0 0 0 .08em var(--mk)}
+.ask{font-size:var(--t-lg);line-height:1.3;letter-spacing:-.015em;font-weight:500;color:var(--ink);text-align:left}.ask mark{background:var(--mk);color:inherit;border-radius:.22em;box-shadow:0 0 0 .08em var(--mk)}
 .kick{font-size:15px;font-weight:500;color:var(--muted)}.intro{display:grid;gap:6px}.pane .intro .sub{margin:0;font-size:var(--t-md)}
+.qq.big:lang(zh-CN){word-break:keep-all;overflow-wrap:normal}
 .lead{font-size:18px;line-height:1.55;color:var(--ink2);text-wrap:pretty}.body{font-size:var(--t-md);line-height:1.6;color:var(--ink2);max-width:34em}.small{font-size:var(--t-sm);color:var(--muted)}
 .say.bigsay{width:52px;height:52px;font-size:22px;background:var(--fill2)}.ears .slow,.meet .slow{width:52px;height:52px;font-size:14px}
 
@@ -136,16 +152,16 @@
 :root{--mark:url(../img/mark.svg) center/contain no-repeat;--sea:#fff}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--sea:#ffffff24}}
 :root[data-theme=dark]{--sea:#ffffff24}
-.ymk,.tbar-r:empty,.end::before,.dend::before,.fin.won::before,.page.me::after{background:var(--ink);-webkit-mask:var(--mark);mask:var(--mark)}
+.ymk,.end::before,.dend::before,.fin.won::before,.page.me::after{background:var(--ink);-webkit-mask:var(--mark);mask:var(--mark)}
 .ymk{display:block;flex:none;width:48px;height:48px}
 .doinst .ymk{width:44px;height:44px}
 /* the opening moment: the mark writes itself, stroke by stroke, over a sea of cloud */
-#hello{position:fixed;inset:0;z-index:99;display:grid;place-content:center;justify-items:center;gap:10px;overflow:hidden;background:var(--paper);color:var(--ink);pointer-events:none;animation:hello-out .2s ease .49s forwards}
+#hello{position:fixed;inset:0;z-index:99;display:grid;place-content:center;justify-items:center;gap:10px;overflow:hidden;background:var(--paper);color:var(--ink);pointer-events:none;animation:hello-out .22s ease .3s forwards}body:has(main>.wait) #hello{animation:hello-hold .22s ease 5s forwards}
 #hello svg{position:relative;z-index:1;margin-top:-8vh}#hello path{stroke-dasharray:1;stroke-dashoffset:1;animation:hello-draw .4s cubic-bezier(.3,0,.2,1) .03s forwards}
 #hello b{position:relative;z-index:1;font-size:26px;font-weight:500;letter-spacing:-.04em;animation:hello-in .3s ease .12s backwards}
 #hello i{position:absolute;inset:auto -12% -6%;height:42%;filter:blur(16px);animation:hello-sea .7s ease-out both;
   background:radial-gradient(60px 46px at 8% 46%,var(--sea) 98%,#0000),radial-gradient(84px 60px at 24% 52%,var(--sea) 98%,#0000),radial-gradient(70px 50px at 41% 44%,var(--sea) 98%,#0000),radial-gradient(96px 66px at 59% 54%,var(--sea) 98%,#0000),radial-gradient(74px 52px at 77% 45%,var(--sea) 98%,#0000),radial-gradient(88px 60px at 93% 52%,var(--sea) 98%,#0000),linear-gradient(#0000 52%,var(--sea) 53%)}
-@keyframes hello-draw{to{stroke-dashoffset:0}}@keyframes hello-in{from{opacity:0;transform:translateY(4px)}}@keyframes hello-out{to{opacity:0;visibility:hidden}}@keyframes hello-sea{from{transform:translate(3%,14%);opacity:0}}
+@keyframes hello-draw{to{stroke-dashoffset:0}}@keyframes hello-in{from{opacity:0;transform:translateY(4px)}}@keyframes hello-hold{to{opacity:0;visibility:hidden}}@keyframes hello-out{to{opacity:0;visibility:hidden}}@keyframes hello-sea{from{transform:translate(3%,14%);opacity:0}}
 .seen #hello,[data-calm] #hello{display:none}@media(prefers-reduced-motion:reduce){#hello{display:none}}
 /* waiting: the mark writes itself again and again, in place of a spinner */
 .wait .mark path{stroke-dasharray:1;animation:wait-draw 2.2s cubic-bezier(.4,0,.2,1) infinite}@keyframes wait-draw{0%{stroke-dashoffset:1;opacity:1}55%,80%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
@@ -154,14 +170,13 @@
 /* Learn, on a phone: the mark and the name head the page */
 .yh{display:flex;align-items:center;gap:10px;margin-left:-3px;padding:max(14px,env(safe-area-inset-top)) 0 2px;margin-bottom:calc(-1*max(0px,env(safe-area-inset-top) - 12px));font-size:28px;font-weight:500;letter-spacing:-.05em;line-height:48px}
 /* the head of a sub-page (Streak, XP, Settings and the rest) when nothing else sits on the right */
-.tbar-r:empty{width:44px;height:44px;-webkit-mask-size:34px;mask-size:34px}
 /* a finished stop, chapter, deck or unit is headed by the mark */
 .end::before{content:"";width:68px;height:68px;margin-bottom:16px;flex:none;animation:s-lift var(--d-slow) var(--ease) .15s backwards}
 .dend::before,.fin.won::before{content:"";display:block;width:64px;height:64px;margin:0 auto 14px}
 /* the foot of Me: the mark, as at the end of a book */
 .page.me::after{content:"";display:block;width:64px;height:64px;margin:44px auto 0}
 @media(prefers-reduced-motion:reduce){.end::before{animation:none}}
-@media(min-width:900px){.yh,.page.me::after{display:none}.tbar-r:empty{background:none}.brand{gap:9px;font-size:26px;letter-spacing:-.05em;z-index:9}.brand .ymk{width:48px;height:48px}}
+@media(min-width:900px){.yh,.page.me::after{display:none}.brand{gap:9px;font-size:26px;letter-spacing:-.05em;z-index:9}.brand .ymk{width:48px;height:48px}}
 
 /* the chapter's open question (js/hooks.js) */
 .hookq{margin:0;font-size:var(--t-lg);font-weight:500;line-height:1.25;letter-spacing:-.02em;text-wrap:balance}
@@ -172,7 +187,7 @@
 .is-hook .step{gap:16px}.hookp .photo{aspect-ratio:16/10}
 .hookg{display:flex;justify-content:center;flex-wrap:wrap;gap:8px}.hookg button{min-height:44px;padding:0 16px;border-radius:var(--r-full);background:var(--card);box-shadow:var(--sh-1);font-size:var(--t-base);transition:background .16s,color .16s}.hookg [aria-checked=true]{background:var(--ink);color:var(--paper)}.hookh{font-size:var(--t-2xl);line-height:1.12;text-wrap:balance}
 .hookl{display:flex;gap:14px;align-items:center;padding:16px;border-radius:var(--r-lg);background:var(--card);box-shadow:var(--sh-1)}.hookl p{margin:0;font:400 22px/1.4 var(--zh)}.hookl small{display:block;margin-top:4px;color:var(--muted);font-size:var(--t-sm)}.hookl .say{flex:none}
-.pane .hookk{margin:0 0 -6px}.sohk{margin:14px 0 0;padding-top:14px;border-top:.5px solid var(--line);font-size:var(--t-md);line-height:1.4;color:var(--ink)}
+.pane .hookk{margin:0 0 -6px;text-align:center;text-wrap:balance}.sohk{margin:14px 0 0;padding-top:14px;border-top:.5px solid var(--line);font-size:var(--t-md);line-height:1.4;color:var(--ink)}
 @media(max-height:780px){.hookp .photo{aspect-ratio:2/1}.hookh{font-size:28px}}
 /* the finish page: the next stop's own picture and question */
 .nexth{position:relative;display:block;width:100%;margin:20px 0 4px;padding:0;overflow:hidden;border-radius:var(--r-lg);text-align:left;color:#fff;transition:transform var(--d-base) var(--spring-soft)}.nexth.dn{transform:scale(.98)}

@@ -5,6 +5,7 @@ import { holiday, datesOn, dateSheet, title, daysTo } from './calendar.js';
 import { streaks, dayKey, dayNum, numKey } from './streak.js';
 import { icon } from './icons.js';
 import { top } from './ui.js';
+import { openRow } from './display.js';
 import { todays } from './plan-page.js';
 import { $, $$, D, main, esc, nodeOf, nodeTitle, nodeIds, done } from './core.js';
 import { course, nextStop } from './camp.js';
@@ -29,7 +30,7 @@ const monday = n => n - ((new Date(n * 864e5).getUTCDay() + 6) % 7); // day numb
 /* ---------- month calendar: how much was done each day ---------- */
 const level = n => !n ? 0 : n >= FULL ? 4 : n >= FULL * .6 ? 3 : n >= FULL * .25 ? 2 : 1;
 export function calendar(host) {
-  const S = streaks(state.days), by = stopsByDay(), now = dayKey(), first = firstDay() || now, last = `${+now.slice(0, 4) + 3}-12`; // from the first day ever to three years ahead
+  const S = streaks(state.days), by = stopsByDay(), now = dayKey(), began = firstDay(), first = began || now, last = `${+now.slice(0, 4) + 3}-12`; // from the first day ever to three years ahead
   let ym = now.slice(0, 7), sel = now;
   const shift = (m, d) => { const [y, mo] = m.split('-').map(Number), t = new Date(Date.UTC(y, mo - 1 + d, 1)); return t.toISOString().slice(0, 7); };
   const detail = () => {
@@ -38,7 +39,7 @@ export function calendar(host) {
     const what = n ? '' : rest ? 'Rest day. The streak carried on.' : sel > now ? (ev.length || h ? '' : `In ${plural(away, 'day')}`) : '';
     const box = $('.cal-d', host); box.style.minHeight = box.offsetHeight + 'px';   // a day with less to tell does not make the page shorter
     box.innerHTML = `<div class="cal-dh"><b>${sel === now ? 'Today' : GB(sel, { weekday: 'long', day: 'numeric', month: 'long', ...(sel.slice(0, 4) === now.slice(0, 4) ? {} : { year: 'numeric' }) })}</b><span class="num">${n ? plural(n, 'exercise') : ''}</span></div>
-      ${sel === first ? `<p class="cal-1">Day 1. You started here.</p>` : ''}${what ? `<p>${what}</p>` : ''}
+      ${sel === began ? `<p class="cal-1">Day 1. You started here.</p>` : ''}${what ? `<p>${what}</p>` : ''}
       ${ev.map(e => `<button class="cal-e" data-date="${e.id}"><i class="sq">${icon(e.kind === 'exam' ? 'target' : e.kind === 'trip' ? 'flag' : 'calendar')}</i><span><b>${esc(title(e))}</b><small>${[e.to && e.to > e.d ? `${GB(e.d, { day: 'numeric', month: 'short' })} to ${GB(e.to, { day: 'numeric', month: 'short' })}` : '', e.kind !== 'trip' ? e.place : '', e.d > now ? `in ${plural(daysTo(e.d, now), 'day')}` : ''].filter(Boolean).map(esc).join(' · ') || 'Your date'}</small></span>${icon('pencil')}</button>`).join('')}
       ${h ? `<p class="cal-hol"><span lang="zh-CN">${h[1]}</span>${h[0]}. A public holiday in mainland China.</p>` : ''}
       ${sel >= now ? `<button class="btn soft small wide cal-add">${icon('plus')}Add a date</button>` : ''}
@@ -50,10 +51,12 @@ export function calendar(host) {
     $('.cal-m', host).textContent = GB(ym + '-01', { month: 'long', year: 'numeric' });
     $('.cal-n', host).textContent = active ? plural(active, 'day') : '';
     $('.cal-prev', host).disabled = ym <= first.slice(0, 7); $('.cal-next', host).disabled = ym >= last; $('.cal-now', host).hidden = ym === now.slice(0, 7);
+    // the marks are explained only in a month that has them; their line keeps its room, so turning a month moves nothing
+    const ds = [...Array(len)].map((_, i) => `${ym}-${String(i + 1).padStart(2, '0')}`), has = { kd: ds.some(k => datesOn(k).length), kh: ds.some(holiday) }; for (const c in has) $('.' + c, host).parentNode.classList.toggle('kno', !has[c]);
     return '<i></i>'.repeat(lead) + [...Array(len)].map((_, i) => {
       const k = `${ym}-${String(i + 1).padStart(2, '0')}`, n = state.days[k] || 0;
       const ev = datesOn(k), h = holiday(k);
-      return `<button class="cd l${level(n)}${k === now ? ' now' : ''}${S.rest[k] ? ' rd' : ''}${k > now ? ' later' : ''}${k < first ? ' pre' : ''}${k === first ? ' d1' : ''}${ev.length ? ' ev' : ''}${h ? ' hol' : ''}" data-d="${k}" aria-pressed="${k === sel}" aria-label="${GB(k, { day: 'numeric', month: 'long' })}, ${[k === first ? 'day 1' : '', ...ev.map(title), h ? h[0] : '', n ? plural(n, 'exercise') : S.rest[k] ? 'rest day' : k > now ? '' : 'nothing'].filter(Boolean).map(esc).join(', ')}"><span class="num">${i + 1}</span>${k === first ? '<em>Day 1</em>' : ''}</button>`;
+      return `<button class="cd l${level(n)}${k === now ? ' now' : ''}${S.rest[k] ? ' rd' : ''}${k > now ? ' later' : ''}${k < first ? ' pre' : ''}${k === began ? ' d1' : ''}${ev.length ? ' ev' : ''}${h ? ' hol' : ''}" data-d="${k}" aria-pressed="${k === sel}" aria-label="${GB(k, { day: 'numeric', month: 'long' })}, ${[k === began ? 'day 1' : '', ...ev.map(title), h ? h[0] : '', n ? plural(n, 'exercise') : S.rest[k] ? 'rest day' : k > now ? '' : 'nothing'].filter(Boolean).map(esc).join(', ')}"><span class="num">${i + 1}</span>${k === began ? '<em>Day 1</em>' : ''}</button>`;
     }).join('');
   };
   host.innerHTML = `<div class="cal-h"><div><b class="cal-m"></b><span class="cal-n num"></span></div><button class="btn soft small cal-now" hidden>Today</button><button class="ib cal-prev" aria-label="Previous month">${icon('left')}</button><button class="ib cal-next" aria-label="Next month">${icon('right')}</button></div>
@@ -95,8 +98,8 @@ export function streakPage() {
     <div class="cols"><div class="col">
     ${S.n ? `<section class="sk-hero${S.today ? ' glow' : ''}" aria-label="${plural(S.n, 'day')} streak"><b class="num">${S.n.toLocaleString()}</b><span>${icon('flame')}day streak</span></section>` : `<section class="sk-zero">${icon('flame')}<h2>One lesson or one review is day 1</h2></section>`}
     ${S.active ? `<ol class="sk-week" aria-label="This week">${week}</ol>` : ''}
-    <div class="sk-now"></div><ul class="nodes todo" aria-label="Today"></ul></div><div class="col">
-    <section class="card cal" aria-label="Calendar"></section></div></div></div>`;
+    <div class="sk-now"></div><ul class="nodes todo" aria-label="Today"></ul>
+    <ul class="nodes">${openRow('<span><b>Calendar</b></span>', '<section class="cal" aria-label="Calendar"></section>', { cls: 'skc' })}</ul></div></div></div>`;
   // today: the first thing still open is the button, the others wait below it
   const list = () => {
     const ul = $('.todo'), box = $('.sk-now'); if (!ul) return; const all = todays(list), i = all.findIndex(a => a.at < a.n), a = all[i], n = a?.id === 'cards' ? dueNow() : 0;
@@ -110,39 +113,33 @@ export function streakPage() {
 /* ---------- XP ---------- */
 export function xpPage() {
   const by = stopsByDay(true), now = dayKey(), t = dayNum(now), all = Object.values(by).flat(), total = all.reduce((a, s) => a + s.xp, 0), of = k => (by[k] || []).reduce((a, s) => a + s.xp, 0);
-  const firstDay = Object.keys(by).sort()[0] || now, w0 = monday(t), wFirst = monday(dayNum(firstDay)), best = Object.keys(by).reduce((a, k) => Math.max(a, of(k)), 0);
+  const firstDay = Object.keys(by).sort()[0] || now, w0 = monday(t), wFirst = monday(dayNum(firstDay));
   // the course they are on is the scale: every stop on the road is worth the same, so a unit is a fixed stretch of XP (side stops for characters add a little more)
   const road = course().outline, per = road.map(o => o.units.reduce((a, u) => a + nodeIds(u).length * 10, 0)), whole = per.reduce((a, b) => a + b, 0);
   const got = road.map(o => o.units.reduce((a, u) => a + nodeIds(u).filter(done).length * 10, 0)), ui = got.findIndex((x, i) => x < per[i]), at = ui < 0 ? road.length - 1 : ui, cur = road[at];
-  const ways = `<h3>How XP is earned</h3>
-    <ul class="nodes facts"><li><div><i class="sq">${icon('flag')}</i><span><b>Finish a stop</b></span><em class="n">10 XP</em></div></li>
-      <li><div><i class="sq">${icon('redo')}</i><span><b>Pass it again another day</b></span><em class="n">5 XP</em></div></li>
-      <li><div><i class="sq">${icon('cards')}</i><span><b>Clear your due cards</b></span><em class="n">10 XP</em></div></li></ul>`;
+  const way = (t, n) => `<li><span>${t}</span><em class="num">${n} XP</em></li>`, ways = openRow('<span><b>How XP is earned</b></span>', `<ul class="xp-in">${way('Finish a stop', 10)}${way('Pass it again another day', 5)}${way('Clear your due cards', 10)}</ul>`);
   // nothing earned yet: what will be here, and the one way to begin
-  if (!total) { const id = nextStop(); main.innerHTML = `<div class="page subp xp">${top('XP', { back: '#learn', cls: 'bare' })}<section class="sk-zero">${icon('bolt')}<h2>Every finished stop counts here</h2></section><a class="btn main wide xpgo" href="#${id || 'learn'}">${lessonWord()}</a>${ways}</div>`; return; }
+  if (!total) { const id = nextStop(); main.innerHTML = `<div class="page subp xp">${top('XP', { back: '#learn', cls: 'bare' })}<section class="sk-zero">${icon('bolt')}<h2>Finish a lesson, earn XP</h2></section><a class="btn main wide xpgo" href="#${id || 'learn'}">${lessonWord()}</a><ul class="nodes">${ways}</ul></div>`; return; }
   let wk = w0, sel = null;
-  const recent = [...all].sort((a, b) => b.t - a.t).slice(0, 12);
+  const recent = [...all].sort((a, b) => b.t - a.t).slice(0, 8);
   main.innerHTML = `<div class="page subp xp">${top('XP', { back: '#learn', cls: 'bare' })}
     <div class="cols"><div class="col">
     <section class="xp-hero" aria-label="${total} XP"><span>${icon('bolt')}XP</span><b class="num">${total.toLocaleString()}</b></section>
-    <div class="trio"><div><b class="num">${of(now).toLocaleString()}</b><span>Today</span></div><div><b class="num">${[...Array(7)].reduce((a, _, i) => a + of(numKey(w0 + i)), 0).toLocaleString()}</b><span>This week</span></div><div><b class="num">${best.toLocaleString()}</b><span>Best day</span></div></div>
-    <section class="card xp-week"><div class="cal-h"><div><b class="xw-t"></b><span class="xw-n num"></span></div><button class="ib xw-prev" aria-label="Previous week">${icon('left')}</button><button class="ib xw-next" aria-label="Next week">${icon('right')}</button></div><div class="xw-bars"></div><div class="xw-none" hidden><p></p><a class="btn main small" href="#learn">Go to lessons</a></div></section>
-    </div><div class="col"><h3>The course in XP</h3>
-    <section class="card xp-course"><div class="xc-h"><b>Unit ${cur.n} · ${esc(cur.en)}</b><span class="num">${got[at].toLocaleString()} of ${per[at].toLocaleString()}</span></div>
-      <div class="xc-bar" role="img" aria-label="${got.reduce((a, b) => a + b, 0)} of ${whole} XP along the road" style="--n:${road.length}">${road.map((o, i) => `<i style="--p:${Math.min(1, got[i] / per[i])}"></i>`).join('')}</div>
-      </section>
-    ${ways}
-    <h3>Recent</h3><ul class="nodes xp-log">${recent.map(s => { const [n, u] = stopName(s.id), k = dayKey(s.t); return `<li><div><span><b>${esc(n)}${s.again ? ', again' : ''}</b><small>${esc(u.en)} · ${k === now ? 'Today' : GB(k, { day: 'numeric', month: 'short' })}</small></span><em class="n">+${s.xp}</em></div></li>`; }).join('')}</ul></div></div></div>`;
+    <a class="btn main wide xpgo" href="#${nextStop() || 'learn'}">${lessonWord()}</a>
+    <section class="card xp-week"><div class="cal-h"><div><b class="xw-t"></b><span class="xw-n num"></span></div><button class="ib xw-prev" aria-label="Previous week">${icon('left')}</button><button class="ib xw-next" aria-label="Next week">${icon('right')}</button></div><div class="xw-bars"></div><div class="xw-none" hidden><p></p></div></section>
+    </div><div class="col"><ul class="nodes"><li><div class="xp-course"><div class="xc-h"><b>Unit ${cur.n} · ${esc(cur.en)}</b><span class="num">${got[at].toLocaleString()} of ${per[at].toLocaleString()}</span></div>
+      <div class="xc-bar" role="img" aria-label="${got.reduce((a, b) => a + b, 0)} of ${whole} XP along the road" style="--n:${road.length}">${road.map((o, i) => `<i style="--p:${Math.min(1, got[i] / per[i])}"></i>`).join('')}</div></div></li>
+      ${openRow('<span><b>Recent</b></span>', `<ul class="xp-in">${recent.map(s => { const [n] = stopName(s.id), k = dayKey(s.t); return `<li><span>${esc(n)}${s.again ? ', again' : ''}<small>${k === now ? 'Today' : GB(k, { day: 'numeric', month: 'short' })}</small></span><em class="num">+${s.xp}</em></li>`; }).join('')}</ul>`)}${ways}</ul></div></div></div>`;
   const bars = $('.xw-bars');
   const paint = dir => {
-    const ks = [...Array(7)].map((_, i) => numKey(wk + i)), vs = ks.map(of), max = Math.max(50, ...vs), sum = vs.reduce((a, b) => a + b, 0);
+    const ks = [...Array(7)].map((_, i) => numKey(wk + i)), vs = ks.map(of), max = Math.max(30, ...vs), sum = vs.reduce((a, b) => a + b, 0);
     $('.xw-t').textContent = sel ? (sel === now ? 'Today' : GB(sel, { weekday: 'long', day: 'numeric', month: 'long' })) : wk === w0 ? 'This week' : `${GB(ks[0], { day: 'numeric', month: 'short' })} to ${GB(ks[6], { day: 'numeric', month: 'short' })}`;
     $('.xw-n').textContent = `${(sel ? of(sel) : sum).toLocaleString()} XP`;
     $('.xw-prev').disabled = wk <= wFirst; $('.xw-next').disabled = wk >= w0;
     bars.innerHTML = ks.map((k, i) => `<button class="${vs[i] ? '' : 'nil'}${k === now ? ' now' : ''}${k > now ? ' later' : ''}" data-d="${k}" aria-pressed="${k === sel}" aria-label="${GB(k, { weekday: 'long', day: 'numeric', month: 'long' })}, ${vs[i]} XP" style="--h:${vs[i] / max};--k:${i}"><b class="num">${vs[i] || ''}</b><i></i><span>${'MTWTFSS'[i]}</span></button>`).join('');
     // a week with nothing in it is a line of text, not an empty chart
     const none = !sum, box = $('.xw-none'); bars.hidden = none; box.hidden = !none; $('.xp-week').classList.toggle('bare', none);
-    if (none) { $('p', box).textContent = wk === w0 ? 'Nothing yet' : 'Nothing that week.'; $('a', box).hidden = wk !== w0; }
+    if (none) { $('p', box).textContent = wk === w0 ? 'Nothing yet this week' : 'Nothing that week'; }
     if (dir) { bars.classList.remove('f', 'b'); void bars.offsetWidth; bars.classList.add(dir); }
   };
   paint();

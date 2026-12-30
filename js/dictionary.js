@@ -298,6 +298,13 @@ export async function core(more = false) {
   if (more) await mender().catch(() => {});
   if (more && !Q.all) { const d = await get('c1.json'); if (!Q.all) { Q.all = true; add(d); if (FIX.loaded()) FIX.sounds(Q.py); } const e = await get('w1.json').catch(() => null); if (e && !Q.more) { Q.more = true; takeEn(e); had = ['', null]; } }
 }
+// What a search needs, put away by the page itself: on the very first visit these files are read before the service worker is there to keep
+// them, and without a connection the next search would have no English and no pinyin.
+const FIRST = ['c0.json', 'w0.json', 'c1.json', 'w1.json', 'fix.json', 'order.json', 'index.json', 'en/list.json'];
+export async function keep() {
+  if (!globalThis.caches) return; const c = await caches.open('yunhai-dict');
+  for (const f of FIRST) { const u = new URL(`${f}?v=${VERSION}`, BASE).href; if (!await c.match(u)) await c.add(u).catch(() => {}); }
+}
 export async function ahead(kept = 'yunhai.dict') {
   const n = globalThis.navigator?.connection; if (n?.saveData || !navigator.serviceWorker?.controller || localStorage.getItem(kept) === VERSION) return;
   await ready(); const [C, cut] = I.cut, fs = [...Array(Math.ceil((I.n - C) / cut)).keys()].map(k => `h/${k}.json`).concat((await get('en/list.json')).map(s => `en/${s}.json`));

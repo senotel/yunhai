@@ -29,8 +29,8 @@ let t = 0; // the quiet picture: a tiny copy, blurred once, stretched over the s
 const still = (from = '.bdp canvas,.bdp img', soft = 2.2, more = '') => { const src = box?.querySelector(from), to = box?.querySelector('.bds'); if (!src || !to) return; const W = src.width || src.naturalWidth, H = src.height || src.naturalHeight, g = to.getContext('2d'), k = Math.max(54 / W, 117 / H); try { g.filter = `blur(${soft}px)${more}`; const e = soft * 2; g.drawImage(src, (54 - W * k) / 2 - e, (117 - H * k) / 2 - e, W * k + 2 * e, H * k + 2 * e); } catch { /* the veil alone will do */ } };
 const hush = () => { still();  clearTimeout(t); t = setTimeout(() => { if (box && !box.classList.contains('open')) { still(); scene?.rest?.(); } }, 900); };
 // near: a new word stands in the place itself. end: the last page, where the picture is a soft light behind the words.
-export function look(open, near, end) {
-  if (!box) return; box.classList.toggle('open', !!open); box.classList.toggle('near', !!near); box.classList.toggle('ended', !!end);
-  if (box.classList.contains('wash')) { if (open || end) root.dataset.cine = ''; else delete root.dataset.cine; if (open) return box.step?.(); const s = scene; scene = null; return void (s && setTimeout(() => s.off(), 600)); }
+export function look(open, near, end, quiet) {
+  if (!box) return; box.classList.toggle('open', !!open); box.classList.toggle('near', !!near); box.classList.toggle('ended', !!end); box.classList.toggle('quiet', !!quiet);
+  if (box.classList.contains('wash')) { if (open || end) root.dataset.cine = ''; else delete root.dataset.cine; if (open && !quiet) return box.step?.(); const s = scene; scene = null; return void (s && setTimeout(() => s.off(), 600)); }
   if (open) { clearTimeout(t); scene?.wake?.(); } else hush();
 }

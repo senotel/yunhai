@@ -55,11 +55,11 @@ function chart(cv, D) {
 
 export const wall = k => ({
   from(st, _, el, foot) {
-    el.innerHTML = `${k.ask('Where are you from?')}<div class="wnd wl"><canvas aria-hidden="true"></canvas><div class="wl-say"><div class="wl-row" lang="zh-CN"><b>我是</b><span class="wl-in"><small lang="zh-Latn">&nbsp;</small><b>&nbsp;</b></span><b>人</b></div><p class="wl-en" aria-live="polite">&nbsp;</p></div></div><input class="mnin wl-q" type="text" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="done" aria-label="Your country" placeholder="Your country"><div class="wl-pick"></div>`;
-    foot.innerHTML = '<button class="btn soft go">Skip</button>'; $('.go', foot).onclick = () => k.next(); const inp = $('.wl-q', el), pick = $('.wl-pick', el), slot = $('.wl-in', el), en = $('.wl-en', el), cv = $('canvas', el); let D = null, map = null, now = null, free = false;
+    el.innerHTML = `${k.ask('Where are you from?')}<div class="wnd mopen wl"><canvas aria-hidden="true"></canvas><div class="wl-say"><div class="wl-row" lang="zh-CN"><b>我是</b><span class="wl-in"><small lang="zh-Latn">&nbsp;</small><b>&nbsp;</b></span><b>人</b></div><p class="wl-en" aria-live="polite">&nbsp;</p></div></div><input class="mnin wl-q" type="text" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="done" aria-label="Your country" placeholder="Your country"><div class="wl-pick"></div>`;
+    foot.innerHTML = '<button class="btn soft go skip2">Skip</button>'; $('.go', foot).onclick = () => k.next(); const inp = $('.wl-q', el), pick = $('.wl-pick', el), slot = $('.wl-in', el), en = $('.wl-en', el), cv = $('canvas', el); let D = null, map = null, now = null, free = false;
     const show = l => { pick.innerHTML = l.map(p => `<button class="wl-c${now?.[0] === p[0] ? ' mon' : ''}" data-c="${p[0]}">${esc(p[1])}</button>`).join(''); l.forEach(p => ready(`我是${p[2]}人。`)); };
     const choose = async p => {
-      if (!p || !el.isConnected) return; now = p; mem?.setItem(KEY, JSON.stringify(p.slice(0, 4))); inp.value = p[1]; inp.blur(); $$('.wl-c', pick).forEach(b => b.classList.toggle('mon', b.dataset.c === p[0])); sfx('tap'); navigator.vibrate?.(8);
+      if (!p || !el.isConnected) return; now = p; mem?.setItem(KEY, JSON.stringify(p.slice(0, 4))); inp.value = ''; inp.blur(); $$('.wl-c', pick).forEach(b => b.classList.toggle('mon', b.dataset.c === p[0])); sfx('tap'); navigator.vibrate?.(8);
       slot.style.setProperty('--n', [...p[2]].length); $('b', slot).textContent = p[2]; $('small', slot).textContent = p[3]; en.textContent = `I’m from ${the(p[1])}.`; slot.classList.add('mset'); if (!calm()) slot.animate([{ opacity: 0, transform: 'scale(.86)' }, { opacity: 1, transform: 'none' }], { duration: 320, easing: 'cubic-bezier(.2,1.3,.4,1)' });
       if (!free) { free = true; k.cont(foot); } map?.fly(p[0]); await wait(260); if (now === p && el.isConnected && !el.closest('.out')) speak(`我是${p[2]}人。`);
     };
@@ -69,14 +69,14 @@ export const wall = k => ({
   },
   wall(st, _, el, foot) {
     const h = home(), rows = [...st.pins.map(([c, n]) => [c, n]), ...(h ? [[h[0], me() || 'You', 1]] : [])];
-    el.innerHTML = `${k.ask(esc(st.h))}<div class="wnd wl wl-all"><canvas aria-hidden="true"></canvas></div><ul class="wl-who">${rows.map(([c, n, own]) => `<li data-c="${c}"${own ? ' class="wl-me"' : ''}><b>${esc(n)}</b><span>&nbsp;</span></li>`).join('')}</ul>`; k.cont(foot);
+    el.innerHTML = `${k.ask(esc(st.h))}<div class="wnd mopen wl wl-all"><canvas aria-hidden="true"></canvas></div><ul class="wl-who">${rows.map(([c, n, own]) => `<li data-c="${c}"${own ? ' class="wl-me"' : ''}><b>${esc(n)}</b><span>&nbsp;</span></li>`).join('')}</ul>`; k.cont(foot);
     world().then(async d => { if (!el.isConnected) return; const map = chart($('canvas', el), d), li = $$('.wl-who li', el); li.forEach(x => { $('span', x).textContent = d.places.find(p => p[0] === x.dataset.c)[1]; }); $('.wnd', el).classList.add('on'); await wait(500); for (const x of li) { if (!el.isConnected || el.closest('.out')) return; x.classList.add('mset'); sfx('tick'); await map.tie(x.dataset.c); await wait(140); } sfx('right'); if (h && el.isConnected && !el.closest('.out')) speak(`我是${h[2]}人。`); }, () => {});
   },
   add(st, _, el, foot) {
     const a = st.a.t, z = a.length - 1, end = st.b.t.at(-1), n = st.b.t.join('').length; let on = false, busy = false, free = false;
     const cell = t => `<b>${esc(t)}</b>`, hole = '<button class="wl-hole" aria-label="Take it out" disabled><b>&nbsp;</b></button>';
-    el.innerHTML = `${k.ask(esc(st.h))}<div class="wnd wl-add"><div class="wl-line" lang="zh-CN" style="--n:${n}">${a.slice(0, st.i).map(cell).join('')}${hole}${a.slice(st.i, z).map(cell).join('')}<b class="wl-end">${esc(a[z])}</b></div><p class="wl-en" aria-live="polite">${esc(st.a.e)}</p></div><div class="wadd"><button class="wti wl-t"><b lang="zh-CN">${esc(st.w)}</b></button></div>`;
-    foot.innerHTML = '<button class="btn soft go skip2">Show me</button>'; const go = $('.go', foot), t = $('.wl-t', el), hl = $('.wl-hole', el), en = $('.wl-en', el), pu = $('.wl-end', el), box = $('.wl-add', el);
+    el.innerHTML = `${k.ask(esc(st.h))}<div class="wnd mopen wl-add"><div class="wl-line" lang="zh-CN" style="--n:${n}">${a.slice(0, st.i).map(cell).join('')}${hole}${a.slice(st.i, z).map(cell).join('')}<b class="wl-end">${esc(a[z])}</b></div><p class="wl-en" aria-live="polite">${esc(st.a.e)}</p></div><div class="wadd"><button class="wti wl-t"><b lang="zh-CN">${esc(st.w)}</b></button></div>`;
+    foot.innerHTML = ''; const t = $('.wl-t', el), hl = $('.wl-hole', el), en = $('.wl-en', el), pu = $('.wl-end', el), box = $('.wl-add', el);
     const turn = v => { on = v; hl.classList.toggle('mset', v); hl.disabled = !v; $('b', hl).textContent = v ? st.w : '\u00a0'; pu.textContent = v ? end : a[z]; en.textContent = (v ? st.b : st.a).e.replace(/ \(polite\)$/, ''); if (!calm()) en.animate([{ opacity: 0, transform: 'translateY(7px)' }, { opacity: 1, transform: 'none' }], { duration: 300, easing: 'cubic-bezier(.16,1,.3,1)' }); t.classList.toggle('wl-gone', v); };
     const off = () => { const x = $('b', t).getBoundingClientRect(), y = $('b', hl).getBoundingClientRect(); return [y.left + y.width / 2 - x.left - x.width / 2, y.top + y.height / 2 - x.top - x.height / 2]; };
     let pos = [0, 0]; const put = (x, y) => { pos = [x, y]; t.style.translate = `${x}px ${y}px`; };
@@ -86,6 +86,6 @@ export const wall = k => ({
     let grip = null; t.addEventListener('pointerdown', e => { if (busy || on) return; grip = [e.clientX, e.clientY, 0]; t.setPointerCapture(e.pointerId); });
     t.addEventListener('pointermove', e => { if (!grip) return; const x = e.clientX - grip[0], y = e.clientY - grip[1]; if (Math.hypot(x, y) > 6) grip[2] = 1; if (grip[2]) { t.classList.add('drag'); put(x, y); const o = off(); hl.classList.toggle('near', Math.hypot(...o) < 74); } });
     const up = async e => { if (!grip) return; const moved = grip[2]; grip = null; hl.classList.remove('near'); if (!moved) { if (e.type === 'pointerup') into(); return; } if (Math.hypot(...off()) < 90) into(); else { await slide(0, 0, 260); t.classList.remove('drag'); } }; t.addEventListener('pointerup', up); t.addEventListener('pointercancel', up); t.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); into(); } });
-    go.onclick = () => { go.disabled = true; into(); }; wait(320).then(() => { if (el.isConnected && !on) speak(plain(st.a)); });
+    wait(320).then(() => { if (el.isConnected && !on) speak(plain(st.a)); });
   }
 });

@@ -320,11 +320,10 @@ function plan(node, unit, byKey, ctx) {
   const build = (w, m, s = w.s) => order(s, w.k, m, mix(safeX(w)).slice(0, m > 2 ? 2 : 1)) || (s !== w.s ? build(w, m) : null);
   // A keypad holding the word's characters among those of the words it gets confused with
   const keys = (w, size = 8) => {
-    const out = [...w.w], twin = new Set(w.w).size < out.length;
+    const out = [...new Set(w.w)];   // 姥姥 is one key, pressed twice
     // first a character from each of the chapter's other words, so no two keys are a word that can be thrown out together
     for (const v of mix(all.filter(v => v !== w && !alike(v.g, w.g) && !early(w, v)))) { if (out.length >= size) break; const c = mix([...v.w]).find(c => !out.includes(c)); if (c) out.push(c); }
     for (const c of [...safeX(w), ...mix(all.filter(v => !alike(v.g, w.g) && !early(w, v))).map(v => v.w), ...mix(cand).filter(v => !early(w, v)).map(v => v.w)].join('')) { if (out.length >= size) break; if (!out.includes(c)) out.push(c); }
-    if (twin && out.length > w.w.length + 1) out[out.length - 1] = out[w.w.length];   // 姥姥: the word's own double is not the only one
     return mix(out);
   };
   const type = (w, s = w.s) => ({ type: 'type', k: w.k, keys: keys(w), ...other(w, s) });

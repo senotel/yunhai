@@ -10,7 +10,7 @@ import { K, isKnown } from './activity.js';
 import { loadLex } from './cloud-lex.js';
 import * as DICT from './dictionary.js';
 import { read, join, study, cover, build, title, clock } from './film.js';
-import { gauge } from './film-word.js';
+import { gauge, foldRow, opens } from './film-word.js';
 import { storeFilm, newId, filmKey } from './made.js';
 
 const plural = (n, w) => `${n.toLocaleString()} ${w}${n === 1 ? '' : 's'}`, FLOW = ['words', 'pairs', 'listen', 'fill', 'build'], PAGE = 60;
@@ -20,7 +20,7 @@ export function filmPage() {
   stop(); st = null; off = new Set(); const mine = ++mark; loadLex().catch(() => {}); DICT.ready().catch(() => {});
   main.innerHTML = `<div class="page disc dfpage">${top('', { back: '#discover' })}<div class="fhead"><i>${icon('film')}</i><h1>Learn a movie or series</h1><p>Choose its Chinese subtitle files. Add the English ones for translations.</p></div>
     <div class="facts"><label class="btn main wide fpick">${icon('plus')}Choose files<input type="file" multiple accept=".srt,.vtt,.ass,.ssa,.txt,text/plain,application/x-subrip,application/octet-stream" class="vh"></label>
-    <button class="btn wide fpaste">${icon('copy')}Paste text</button><button class="btn wide ftry">${icon('play')}Try a short scene</button></div><p class="fmsg" role="status"></p></div>`;
+    <ul class="nodes"><li><button class="fpaste"><i class="sq">${icon('copy')}</i><span><b>Paste text</b></span>${icon('right')}</button></li><li><button class="ftry"><i class="sq">${icon('play')}</i><span><b>Try a short scene</b></span>${icon('right')}</button></li></ul></div><p class="fmsg" role="status"></p></div>`;
   const msg = $('.fmsg'), say2 = t => { msg.textContent = t; };
   const use = async (files, called) => {
     say2('Reading…');
@@ -52,16 +52,16 @@ function result() {
     <p class="fsum num">${[st.eps.length > 1 ? plural(st.eps.length, 'episode') : last ? clock(last) : '', plural(st.lines.length, 'line'), `${plural(st.words.length, 'word')} new to you`].filter(Boolean).join(' · ')}</p>
     <label class="dfield"><span>Name</span><input id="fn" maxlength="60" autocomplete="off" value="${esc(name)}"></label>
     ${sizes.length > 1 ? `<h3>How many to learn</h3><div class="seg fsize" role="group" aria-label="How many words" style="--n:${sizes.length};--i:${sizes.indexOf(n)}">${sizes.map(x => `<button data-v="${x}" aria-pressed="${x === n}">${x}</button>`).join('')}</div>` : ''}
-    <h3>Words</h3><p class="zsub">Tap a word to leave it out.</p><ul class="zlist card fwords"></ul></div><footer class="zfoot"><button class="btn main wide dnext">Create course</button></footer>`;
-  const ul = $('.fwords'); let shown = PAGE;
+    <ul class="nodes dacts">${foldRow('words', 'cards', 'Words', n)}</ul><div class="dwords" hidden><p class="zsub">Tap a word to leave it out.</p><ul class="zlist card fwords"></ul></div></div><footer class="zfoot"><button class="btn main wide dnext">Create course</button></footer>`;
+  opens($('.dfold'), $('.dwords')); const ul = $('.fwords'); let shown = PAGE;
   const row = w => `<li class="dword${off.has(w.w) ? ' out' : ''}"><button data-w="${esc(w.w)}" aria-pressed="${!off.has(w.w)}"><b lang="zh-CN">${esc(w.w)}</b><span><small>${esc(w.p)}${w.n > 1 ? ` · ${w.n} times` : ''}</small>${esc(w.g.split(';')[0])}</span><i class="ck"><i>${icon('check')}</i></i></button>${say(read1(w.w, w.p))}</li>`;
-  const sum = () => { const ws = chosen(); $('.fg').innerHTML = gauge(...cover(st, ws)); $('.dnext').disabled = ws.length < 3; };
+  const sum = () => { const ws = chosen(); $('.fg').innerHTML = gauge(...cover(st, ws)); $('.dnext').disabled = ws.length < 3; $('.dfold .n').textContent = ws.length; };
   const list = () => { ul.innerHTML = st.words.slice(0, Math.min(n, shown)).map(row).join('') + (n > shown ? `<li><button class="btn wide fmore">Show all ${n}</button></li>` : ''); };
   list(); sum();
   ul.onclick = e => { if (e.target.closest('.fmore')) { shown = 1e3; return list(); } const b = e.target.closest('[data-w]'); if (!b) return; const w = b.dataset.w; off.has(w) ? off.delete(w) : off.add(w); b.setAttribute('aria-pressed', !off.has(w)); b.parentNode.classList.toggle('out', off.has(w)); sum(); };
   $('.fsize')?.addEventListener('click', e => { const b = e.target.closest('[data-v]'); if (!b) return; n = +b.dataset.v; $('.fsize').style.setProperty('--i', sizes.indexOf(n)); $$('.fsize button').forEach(x => x.setAttribute('aria-pressed', x === b)); list(); sum(); });
   $('#fn').oninput = e => { name = e.target.value; };
-  $('.dnext').onclick = async () => { const b = $('.dnext'); b.disabled = true; try { go('discover.item.' + await create()); } catch (e) { console.error(e); b.disabled = false; toast('There is no room left to save this'); } };
+  $('.dnext').onclick = async () => { const b = $('.dnext'); b.disabled = true; try { const id = await create(); (await import('./discover.js')).born(id); } catch (e) { console.error(e); b.disabled = false; toast('There is no room left to save this'); } };
   scrollTo(0, 0);
 }
 async function create() {

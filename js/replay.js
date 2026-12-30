@@ -7,6 +7,7 @@
 import { MARK, markSvg as mark, drawMark } from './replay-mark.js';
 import { nextOpens, markSeen } from './replay-data.js';
 import { sfx } from './sfx.js';
+import { icon } from './icons.js';
 // the composed score, when there is one (js/replay-score.js: open(ids), scene(id, at), hold(on), close()). The picture owns the clock.
 let score = null, scoreReady = null; import('./replay-score.js').then(m => { score = m; scoreReady?.(); }, () => {});
 const snd = f => { try { f(); } catch { /* the film never waits for sound */ } };
@@ -180,7 +181,7 @@ export function openReplay(stats) {
   root.innerHTML = `<canvas class="yr-gl" aria-hidden="true"></canvas><canvas class="yr-2d" aria-hidden="true"></canvas>
     ${list.map((s, i) => `<section class="yr-s yr-${s.id}" data-i="${i}" aria-hidden="true">${s.html}</section>`).join('')}
     <div class="yr-bar" aria-hidden="true">${list.map(() => '<i><b></b></i>').join('')}</div>
-    <header class="yr-top"><span></span><button class="yr-x" data-do="close" aria-label="Close">×</button></header>
+    <header class="yr-top"><span></span><button class="yr-x" data-do="close" aria-label="Close">${icon('x')}</button></header>
     ${stats.sample ? '<p class="yr-sample">Sample</p>' : ''}<p class="yr-hold" aria-hidden="true">Paused</p><p class="yr-hint">Tap to move on. Hold to pause.</p>`;
   document.body.append(root); document.documentElement.classList.add('yr-open');
   const $ = (q, r = root) => r.querySelector(q), $$ = (q, r = root) => [...r.querySelectorAll(q)], secs = $$('.yr-s'), segs = $$('.yr-bar b'), glc = $('.yr-gl'), cv = $('.yr-2d'), g = cv.getContext('2d');

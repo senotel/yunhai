@@ -31,13 +31,13 @@ export async function live(host, src, id, { focus = [.5, .3], push = .03, zoom =
   gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW); const a = gl.getAttribLocation(P, 'p'); gl.enableVertexAttribArray(a); gl.vertexAttribPointer(a, 2, gl.FLOAT, false, 0, 0);
   [I, D].forEach((im, n) => { gl.activeTexture(gl.TEXTURE0 + n); gl.bindTexture(gl.TEXTURE_2D, gl.createTexture()); for (const [k, v] of [[gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE], [gl.TEXTURE_MIN_FILTER, gl.LINEAR]]) gl.texParameteri(gl.TEXTURE_2D, k, v); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, im); });
   const U = n => gl.getUniformLocation(P, n); gl.uniform1i(U('i'), 0); gl.uniform1i(U('d'), 1); const uS = U('s'), uO = U('o'), uM = U('m'), uZ = U('z');
-  cv.className = 'deep'; cv.setAttribute('aria-hidden', 'true'); host.append(cv); wire(); let on = true, last = 0, W = 0, H = 0, w = 0, h = 0; const ro = new ResizeObserver(() => { w = host.clientWidth; h = host.clientHeight; }); ro.observe(host); const t0 = performance.now();
+  cv.className = 'deep'; cv.setAttribute('aria-hidden', 'true'); host.append(cv); wire(); let on = true, last = 0, W = 0, H = 0, w = 0, h = 0, lw = 0, lh = 0; const ro = new ResizeObserver(() => { w = host.clientWidth; h = host.clientHeight; }); ro.observe(host);
   const paint = now => {
     if (!on) return; if (!host.isConnected) return off(); requestAnimationFrame(paint); if (document.hidden || now - last < 24) return; last = now;
     if (!w || !h) return; const k = Math.min(2, devicePixelRatio || 1);
     if (w !== W || h !== H) { W = w; H = h; cv.width = Math.round(w * k); cv.height = Math.round(h * k); gl.viewport(0, 0, cv.width, cv.height); const f = I.width / I.height, r = w / h, sx = r > f ? 1 : r / f, sy = r > f ? f / r : 1; gl.uniform2f(uS, sx, sy); gl.uniform2f(uO, sx / 2 + (1 - sx) * focus[0], sy / 2 + (1 - sy) * focus[1]); }
-    const t = (now - t0) / 1000; at.x += (aim.x - at.x) * .07; at.y += (aim.y - at.y) * .07;
-    gl.uniform2f(uM, push * (at.x * .9 + Math.sin(t * .5) * .75), push * .55 * (at.y + Math.sin(t * .37 + 1) * .6)); gl.uniform1f(uZ, zoom + .05 * (1 - Math.exp(-t / 5)));
+    at.x += (aim.x - at.x) * .09; at.y += (aim.y - at.y) * .09; if (cv.classList.contains('in') && w === lw && h === lh && Math.abs(aim.x - at.x) + Math.abs(aim.y - at.y) < .002) return; lw = w; lh = h;
+    gl.uniform2f(uM, push * at.x * 1.5, push * .9 * at.y); gl.uniform1f(uZ, zoom + .02);
     gl.drawArrays(gl.TRIANGLES, 0, 3); if (!cv.classList.contains('in')) cv.classList.add('in');
   };
   const off = () => { if (!on) return; on = false; ro.disconnect(); cv.remove(); gl.getExtension('WEBGL_lose_context')?.loseContext(); };

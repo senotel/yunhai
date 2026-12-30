@@ -3,6 +3,7 @@
 // (js/activity.js), or it lies below the level they chose to begin at; and the four words built in the introduction are the learner's own. The count is over every word of the message, again
 // each time it comes, as a reader meets them.
 import { D, esc } from './core.js';
+import { icon } from './icons.js';
 import { state } from './store.js';
 import { K, isKnown } from './activity.js';
 import { allWords, onCamp, plan } from './camp.js';
@@ -25,7 +26,7 @@ export function friendCard() {
   if (!D.words.length) return ''; const mine = new Set(allWords().filter(w => (state.cards[w.k]?.g || 0) >= 1).map(w => w.w)), set = clearSet(mine, K, !!state.done['b1.z0'], onCamp() ? 1 : 5), c = count(set); let i = 0;
   // a mark stays with the word before it, so no line begins with one
   const cells = MSG.map(([w, l], n) => { if (!l) return ''; const p = MSG[n + 1]?.[1] === 0 ? `<i>${esc(MSG[n + 1][0])}</i>` : ''; return `<span class="fmb" style="--i:${i++}">${set.has(w) ? `<button data-say="${esc(w)}" data-w="${esc(w)}">${esc(w)}</button>` : `<b>${esc(w)}</b>`}${p}</span>`; }).join('');
-  return `<section class="fmg" aria-label="A message from a friend, ${c.n} of ${c.of} words clear"><div class="fmh"><h2>A message from a friend</h2><p class="num"><b>${c.n}</b> of ${c.of}</p></div><div class="fmt" lang="zh-CN">${cells}</div><p class="fml" data-l="${esc(nextLine(set))}">${nextLine(set)}</p></section>`;
+  return `<section class="fmg shut" aria-label="A message from a friend, ${c.n} of ${c.of} words clear"><div class="fmh"><h2>A message from a friend</h2><p class="num"><b>${c.n}</b> of ${c.of}</p></div><div class="fmt" lang="zh-CN">${cells}</div><button class="fmo" aria-expanded="false" aria-label="Read the whole message">${icon('down')}</button><p class="fml" data-l="${esc(nextLine(set))}">${nextLine(set)}</p></section>`;
 }
 // a clear word says itself (js/core.js, data-say); its meaning takes the quiet line meanwhile
-if (typeof document !== 'undefined') document.addEventListener('click', e => { const b = e.target.closest?.('.fmt [data-w]'); if (!b) return; const l = b.closest('.fmg').querySelector('.fml'); l.innerHTML = `<span lang="zh-CN">${esc(b.dataset.w)}</span> ${esc(gloss(b.dataset.w))}`; clearTimeout(l.t); l.t = setTimeout(() => { l.innerHTML = l.dataset.l; }, 3200); });
+if (typeof document !== 'undefined') document.addEventListener('click', e => { const o = e.target.closest?.('.fmo'); if (o) { const g = o.closest('.fmg'), t = g.querySelector('.fmt'); t.style.setProperty('--tall', t.scrollHeight + 'px'); o.setAttribute('aria-expanded', !g.classList.toggle('shut')); return; } const b = e.target.closest?.('.fmt [data-w]'); if (!b) return; const l = b.closest('.fmg').querySelector('.fml'); l.innerHTML = `<span lang="zh-CN">${esc(b.dataset.w)}</span> ${esc(gloss(b.dataset.w))}`; clearTimeout(l.t); l.t = setTimeout(() => { l.innerHTML = l.dataset.l; }, 3200); });

@@ -6,7 +6,7 @@ const LOOK = () => {
   const nm = e => e.tagName.toLowerCase() + '.' + String(e.className.baseVal ?? e.className).trim().split(/\s+/).join('.') + ' < ' + (e.parentElement?.className?.baseVal ?? e.parentElement?.className ?? '');
   const ringOf = s => { let m = 0; if (s.boxShadow !== 'none') for (const x of s.boxShadow.split(/,(?![^(]*\))/)) { if (/inset/.test(x)) continue; const n = x.match(/-?[\d.]+px/g)?.map(parseFloat) || []; if (n.length === 4 && n[2] === 0) m = Math.max(m, n[3]); } return m; };
   const test = (e, state) => {
-    const s = getComputedStyle(e), r = e.getBoundingClientRect(); if (!r.width || s.visibility === 'hidden' || +s.opacity === 0) return; const k = ringOf(s), box = { l: r.left - k, r: r.right + k, t: r.top - k, b: r.bottom + k };
+    if (e.closest('.fmg.shut .fmt')) return; const s = getComputedStyle(e), r = e.getBoundingClientRect(); if (!r.width || s.visibility === 'hidden' || +s.opacity === 0) return; const k = ringOf(s), box = { l: r.left - k, r: r.right + k, t: r.top - k, b: r.bottom + k };
     let run = false, runY = false; for (let p = e.parentElement, pos = s.position; p && p !== document.body; p = p.parentElement) {
       const c = getComputedStyle(p); if (pos === 'fixed') break; if (pos === 'absolute' && c.position === 'static' && c.transform === 'none') continue; pos = c.position;
       const cx = c.overflowX !== 'visible', cy = c.overflowY !== 'visible'; if (!cx && !cy) continue; const q = p.getBoundingClientRect(); if (q.width < 2 || q.height < 2) break;

@@ -4,7 +4,7 @@
 import { state, save, today } from './store.js';
 import { dayNum, numKey } from './streak.js';
 import { icon } from './icons.js';
-import { snack } from './ui.js';
+import { snack, tuck } from './ui.js';
 import { $, $$, D, esc, seg, openSheet, closeSheet } from './core.js';
 import { pickDate, pickChoice, dateField, choiceField, setField, dateText } from './pickers.js';
 import { offerPlan } from './plan-page.js';
@@ -62,21 +62,28 @@ export function dateSheet(from = {}, after) {
   const sh = openSheet(`<h1 class="mid">${old ? 'Change date' : 'Add a date'}</h1><form class="own dform" novalidate>
     ${seg('Kind of date', 'dkind', KINDS.map(([v, t]) => [v, t]), e.kind)}
     ${choiceField('exam', 'Which exam', ex, exText(ex))}
-    <div class="pkf" data-f="mode"><span>How you sit it</span>${seg('How you sit it', 'dmode', MODES, e.mode || '')}</div>
     ${f('name', 'Name', 'maxlength="40" autocomplete="off" placeholder="What is it?"', e.name || '')}
-    ${f('place', 'Place', 'maxlength="40" autocomplete="off" placeholder="Optional"', e.place || '')}
     <div class="two">${dateField('d', 'Date', e.d)}${dateField('to', 'Until', e.to || '', { empty: 'No date' })}</div>
-    ${sug.length ? `<div class="dsug" data-f="sug"><small>Reported dates. Check with your test center.</small>${sug.map(k => `<button type="button" data-k="${k}" aria-pressed="${k === e.d}">${GB(k, { day: 'numeric', month: 'short' })}</button>`).join('')}</div>` : ''}
-    <p class="fine derr" role="alert" hidden></p>
+    ${sug.length ? `<div class="dsug" data-f="sug"><small>Reported dates. Check with your test center.</small>${sug.map(k => `<button type="button" data-k="${k}" aria-pressed="${k === e.d}">${GB(k, { day: 'numeric', month: 'short' })}</button>`).join('')}<button type="button" class="dany" data-pick="d"></button></div>` : ''}
+    <div class="dwhere">${f('place', 'Place', 'maxlength="40" autocomplete="off"', e.place || '')}</div>
+    ${tuck('Details', `<div class="dopt"><div class="pkf" data-f="mode"><span>How you sit it</span>${seg('How you sit it', 'dmode', MODES, e.mode || '')}</div></div>`, `dextra${e.mode || (e.place && e.kind !== 'trip') ? ' tkopen' : ''}`)}
     <button class="btn main wide">${old ? 'Save' : 'Add to calendar'}</button>${old && old.kind !== 'own' && daysTo(old.d) > 0 ? `<button type="button" class="btn wide dplan">${icon('calendar')}${old.plan?.on ? 'Open the study plan' : 'Make a study plan'}</button>` : ''}${old ? `<button type="button" class="btn del wide ddel">${icon('trash')}Delete</button>` : ''}</form>`);
   const form = $('.dform', sh), pressed = o => $(`[data-o=${o}] [aria-pressed=true]`, form).dataset.v, kind = () => pressed('dkind');
-  const show = () => { const k = kind(), on = { exam: k === 'exam', mode: k === 'exam' && hasMode(ex), name: k !== 'trip' && (k !== 'exam' || ex === OWN), to: k === 'trip' || k === 'holiday', place: true, sug: k === 'exam' && isHsk(ex) };
+  // what is needed stands in the sheet; what may be added waits under Details. A trip asks where to, so there the place is out here
+  const chips = () => kind() === 'exam' && isHsk(ex) && !!sug.length;
+  const show = () => { const k = kind(), trip = k === 'trip', on = { d: !chips(), exam: k === 'exam', mode: k === 'exam' && hasMode(ex), name: k !== 'trip' && (k !== 'exam' || ex === OWN), to: k === 'trip' || k === 'holiday', place: true, sug: chips() };
     for (const l of $$('[data-f]', form)) if (l.dataset.f in on) l.hidden = !on[l.dataset.f];
-    $('[data-f=place] span', form).textContent = k === 'trip' ? 'Where to' : k === 'exam' ? 'Test center' : 'Place';
-    $('[data-f=name] span', form).textContent = k === 'exam' ? 'Name of the exam' : 'Name'; $('#pf-d', form).textContent = k === 'trip' || k === 'holiday' ? 'From' : 'Date'; };
+    $(trip ? '.dwhere' : '.dopt', form).append($('[data-f=place]', form)); $('.dextra', form).hidden = trip; $('.two', form).hidden = !on.d; form.elements.place.placeholder = trip ? 'City or country' : '';
+    $('[data-f=place] span', form).textContent = trip ? 'Where to' : k === 'exam' ? 'Test center' : 'Place';
+    $('[data-f=name] span', form).textContent = k === 'exam' ? 'Name of the exam' : 'Name'; $('#pf-d', form).textContent = k === 'trip' || k === 'holiday' ? 'From' : 'Date'; can(); };
+  // the button wakes up when there is a day, and a name where only a name can say what it is
+  const can = () => { const d = form.elements.d.value; $('.btn.main', form).disabled = !KEY.test(d) || !$('[data-f=name]', form).hidden && !form.elements.name.value.trim(); };
+  $('.dextra .tuckb', form).type = 'button'; $('.dextra .tuckb', form).setAttribute('aria-expanded', $('.dextra', form).classList.contains('tkopen')); form.oninput = () => can();
   $('[data-o=dkind]', form).addEventListener('click', ev => { const b = ev.target.closest('[data-v]'); if (!b) return; ev.preventDefault(); $$('[data-o=dkind] button', form).forEach((x, i) => { x.setAttribute('aria-pressed', x === b); if (x === b) x.parentNode.style.setProperty('--i', i); }); show(); });
-  $$('.seg button', form).forEach(b => b.type = 'button'); show();
-  const mark = () => $$('.dsug button', form).forEach(b => b.setAttribute('aria-pressed', b.dataset.k === form.elements.d.value));
+  $$('.seg button', form).forEach(b => b.type = 'button');
+  // a day of one's own shows on the last chip
+  const mark = () => { const d = form.elements.d.value, own = d && !sug.includes(d), o = $('.dany', form); $$('.dsug [data-k]', form).forEach(b => b.setAttribute('aria-pressed', b.dataset.k === d)); if (o) { o.textContent = own ? dateText(d) : 'Other date'; o.setAttribute('aria-pressed', !!own); } can(); };
+  show(); mark();
   const setDate = (n, v) => { setField(form, n, v, dateText(v) || 'No date'); if (n === 'd') { mark(); if (form.elements.to.value && form.elements.to.value < v) setField(form, 'to', '', 'No date'); } };
   if ($('.dsug', form)) $('.dsug', form).onclick = ev => { const b = ev.target.closest('[data-k]'); if (b) setDate('d', b.dataset.k); };
   // the exam and the dates are chosen in our own pickers, which open over this sheet
@@ -88,9 +95,8 @@ export function dateSheet(from = {}, after) {
     if (v != null) setDate(n, v);
   });
   form.onsubmit = ev => {
-    ev.preventDefault(); const v = n => form.elements[n].value.trim(), k = kind(), d = v('d'), to = k === 'trip' || k === 'holiday' ? v('to') : '', err = $('.derr', form);
-    const bad = !KEY.test(d) ? 'Choose a date.' : to && !KEY.test(to) ? 'Choose the last day, or leave it empty.' : to && to < d ? 'The last day is before the first.' : (k === 'exam' ? ex === OWN : k !== 'trip') && !v('name') ? 'Give it a name.' : k === 'trip' && !v('place') ? 'Say where you are going.' : '';
-    err.hidden = !bad; err.textContent = bad; if (bad) return;
+    ev.preventDefault(); const v = n => form.elements[n].value.trim(), k = kind(), d = v('d'), to = k === 'trip' || k === 'holiday' ? v('to') : '';
+    if ($('.btn.main', form).disabled) return;
     const rec = { ...(old || {}), kind: k, d, to: to && to > d ? to : '', name: k === 'trip' || (k === 'exam' && ex !== OWN) ? '' : v('name'), place: v('place'), level: k === 'exam' ? hskOf(ex) : undefined, exam: k === 'exam' ? ex : undefined, mode: k === 'exam' && hasMode(ex) ? pressed('dmode') : undefined };
     const was = old?.plan?.on && old.d === d && old.exam === rec.exam && old.place === rec.place; if (rec.plan?.on && !was) rec.plan = { ...rec.plan, day: null };   // the rest of the plan is worked out again
     const e = put(rec); closeSheet(); after?.(d);

@@ -4,9 +4,8 @@ import { state } from './store.js';
 import { stop, loadVoice, warm } from './audio.js';
 import { icon } from './icons.js';
 import { isPunct } from './exercises.js';
-import { $, $$, D, esc, line, say, plain, thumb, photo, loadTheme, seg, main } from './core.js';
+import { $, $$, D, esc, line, say, plain, thumb, photo, loadTheme } from './core.js';
 import { T, keep, R, turn, wait, page, setRedraw, level, levels, hear, loading, failed, round, index, IX, held } from './tools-kit.js';
-import { LEVELS } from './tools-level.js';
 
 /* ---------- reading ---------- */
 const COL = { 1: 0, 2: 0, 3: 0, 4: 1, 5: 2 }, mins = n => `${Math.max(1, Math.round(n / 110))} min`, FEW = 6; let whole = false;   // whole: every story is listed, until another level or topic is chosen
@@ -15,18 +14,13 @@ const VOICE = 19; let short = null;
 const shorts = () => short ||= fetch('data/stories.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => { for (const [w, [p, g]] of Object.entries(d.names)) D.names[w + p] = g; return d.stories; }).catch(e => { short = null; throw e; });
 // The levels here always begin with HSK 1, also for someone further on, whose other tools begin at HSK 3: that choice is this page's own (T.rl).
 const rung = () => T.rl && !levels().includes('1') ? '1' : level();
-const rungs = () => { const ls = ['1', ...levels().filter(v => v !== '1')]; return `<div class="tscope">${seg('Level', 'trl', LEVELS.filter(([v]) => ls.includes(v)), rung())}</div>`; };
-main.addEventListener('click', e => {
-  const v = e.target.closest('[data-o=trl] [data-v]')?.dataset.v; if (!v || v === rung()) return;
-  if (v === '1' && !levels().includes('1')) T.rl = '1'; else { T.rl = ''; T.lv = v; }
-  whole = false; keep(); const t = R.n; setTimeout(() => { if (t === R.n) readPage(); }, 160);   // the thumb glides first
-});
+const RUNGS = { levels: () => ['1', ...levels().filter(v => v !== '1')], now: rung, pick: v => { if (v === '1' && !levels().includes('1')) T.rl = '1'; else { T.rl = ''; T.lv = v; } whole = false; } };
 const item = (id, pic, title, small) => `<li><a href="#tools.read.${id}">${pic}<span><b>${esc(title)}</b>${small}</span>${T.read[id] != null ? `<em>${icon('check')}</em>` : icon('right')}</a></li>`;
 export async function readPage(id) {
   if (id && D.unit[id]) return story(D.unit[id]);
   if (/^r\d+$/.test(id || '')) return story({ id, short: true, th: VOICE });
   setRedraw(readPage);
-  const box = page('tread', 'Reading', '', { topic: true, scope: rungs() }), t = R.n; loading(box); let own;
+  const box = page('tread', 'Reading', '', { topic: true, speed: true, lv: RUNGS }), t = R.n; loading(box); let own;
   try { [own] = await Promise.all([shorts(), index()]); } catch { if (t === R.n) failed(box, readPage); return; }
   if (t !== R.n) return;
   const lv = rung(), col = COL[lv], mine = +T.topic ? D.units.filter(u => u.th === +T.topic) : D.units;

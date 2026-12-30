@@ -132,7 +132,8 @@
     "type": "mist",
     "m": "open",
     "h": "Chen Hao is on the phone",
-    "s": "我去看望外公。"
+    "s": "我去看望外公。",
+    "quiet": 1
    },
    {
     "type": "word",
@@ -160,7 +161,8 @@
      "I’m going to visit my grandpa.",
      "I’m going to call my grandpa.",
      "I’m going shopping with my grandpa."
-    ]
+    ],
+    "quiet": 1
    },
    {
     "type": "cloze",
@@ -204,7 +206,8 @@
       "e": "He looks up and down the hutong for a place with that name.",
       "why": "去 takes a place. For a person, say 看望 after it."
      }
-    ]
+    ],
+    "quiet": 1
    },
    {
     "type": "word",
@@ -492,7 +495,8 @@
     "pic": [
      1,
      0
-    ]
+    ],
+    "quiet": 1
    },
    {
     "type": "cloze",
@@ -767,7 +771,8 @@
     "type": "mist",
     "m": "open",
     "h": "Wipe the cloud away",
-    "s": "有点儿累，我好不容易才买到票。"
+    "s": "有点儿累，我好不容易才买到票。",
+    "quiet": 1
    },
    {
     "type": "wheel",
@@ -847,7 +852,8 @@
       "e": "There is a long silence on the line.",
       "why": "好不容易 says that it worked in the end, so 没 can’t follow it."
      }
-    ]
+    ],
+    "quiet": 1
    },
    {
     "type": "gq",
@@ -868,7 +874,8 @@
      "A little tired. I had a hard time getting a ticket.",
      "A little tired. I couldn’t get a ticket in the end.",
      "Not tired at all. The ticket was easy to get."
-    ]
+    ],
+    "quiet": 1
    }
   ],
   "r1": [
@@ -925,7 +932,8 @@
       "e": "Chen Hao is lost. So is the baby’s mother.",
       "why": "好不容易 is for something you were hoping for."
      }
-    ]
+    ],
+    "quiet": 1
    },
    {
     "type": "type",
@@ -1081,7 +1089,8 @@
       "e": "Your friend laughs for the first time today.",
       "why": "参观 is for places. Her grandfather is a person."
      }
-    ]
+    ],
+    "quiet": 1
    },
    {
     "type": "cloze",
@@ -1192,7 +1201,8 @@
     "m": "open",
     "h": "The music starts",
     "s": "听，音乐响了！新人进来了！",
-    "pic": "新人"
+    "pic": "新人",
+    "quiet": 1
    },
    {
     "type": "word",
@@ -1212,7 +1222,8 @@
      "Listen, the music! The new singer is coming in!",
      "The music has stopped. The bride and groom are leaving."
     ],
-    "pic": "新人"
+    "pic": "新人",
+    "quiet": 1
    },
    {
     "type": "cloze",
@@ -1295,7 +1306,8 @@
       "why": "生日快乐 is for a birthday. For a wedding, wish them 幸福."
      }
     ],
-    "pic": "新人"
+    "pic": "新人",
+    "quiet": 1
    },
    {
     "type": "mist",
@@ -1436,7 +1448,8 @@
       "e": "He looks at your clean hands and waits.",
       "why": "没有 says there is no cake, and clean hands are no excuse."
      }
-    ]
+    ],
+    "quiet": 1
    },
    {
     "type": "word",
@@ -1488,7 +1501,8 @@
       "e": "He was sitting in the front row.",
       "why": "He asked who wrote it, 写. 唱 is to sing."
      }
-    ]
+    ],
+    "quiet": 1
    },
    {
     "type": "meaning",
@@ -1536,7 +1550,8 @@
       "e": "One person claps, then stops.",
       "why": "热闹 describes a place full of life. How people clap or welcome is 热烈."
      }
-    ]
+    ],
+    "quiet": 1
    },
    {
     "type": "cloze",
@@ -1585,7 +1600,8 @@
       "e": "She steps back to look at you.",
       "why": "妈妈 is mom. Your cousin is the bride, so you are her 表妹."
      }
-    ]
+    ],
+    "quiet": 1
    },
    {
     "type": "type",
@@ -1616,7 +1632,8 @@
       "e": "Four tables turn around.",
       "why": "You are not married yet. 上个月 with 了 says it has already happened."
      }
-    ]
+    ],
+    "quiet": 1
    },
    {
     "type": "type",
@@ -1641,7 +1658,8 @@
       "e": "He looks at his watch, then at the bride.",
       "why": "明天 is tomorrow. The people are already here, so use 来了."
      }
-    ]
+    ],
+    "quiet": 1
    },
    {
     "type": "pull",
@@ -1693,7 +1711,8 @@
       "e": "Everyone at the table looks at the fish.",
       "why": "亲切 is for people, and for how they talk and smile. Food is 好吃."
      }
-    ]
+    ],
+    "quiet": 1
    },
    {
     "type": "type",
@@ -1723,7 +1742,8 @@
       "e": "She pinches your cheek to make sure.",
       "why": "来 is to come here. You are leaving, so say 走."
      }
-    ]
+    ],
+    "quiet": 1
    }
   ],
   "g2": [
@@ -1806,7 +1826,8 @@
       "e": "Chen Hao stands on his chair to look.",
       "why": "走上去 is movement: up the steps. How he seems is 看上去."
      }
-    ]
+    ],
+    "quiet": 1
    },
    {
     "type": "gq",
@@ -1940,7 +1961,8 @@
       "e": "The host covers the microphone.",
       "why": "被 tells what happened to something. Whose job it is takes 由."
      }
-    ]
+    ],
+    "quiet": 1
    },
    {
     "type": "order",
@@ -2045,7 +2067,8 @@
       "e": "The boy tiptoes over to see how she does it.",
       "why": "一边…一边… is two things at once. Here one ended and the other began."
      }
-    ]
+    ],
+    "quiet": 1
    },
    {
     "type": "gq",
@@ -2118,7 +2141,8 @@
       "why": "新人 is simply “new person”. At a wedding it is the couple, at work the newcomer."
      }
     ],
-    "art": "desk"
+    "art": "desk",
+    "quiet": 1
    },
    {
     "type": "type",
@@ -2194,7 +2218,8 @@
       "e": "She laughs and takes the hug anyway.",
       "why": "迎接 is for someone who arrives. She is on her way out."
      }
-    ]
+    ],
+    "quiet": 1
    },
    {
     "type": "type",
@@ -2339,7 +2364,8 @@
       "why": "恭喜 is for something won. Nobody has to win a birthday."
      }
     ],
-    "art": "market"
+    "art": "market",
+    "quiet": 1
    },
    {
     "type": "cloze",
@@ -2463,7 +2489,8 @@
       "r": "真 好 ！ 新郎 怎么样 ？ = Lovely! And the groom?",
       "e": "You can hear that she is smiling."
      }
-    ]
+    ],
+    "quiet": 1
    },
    {
     "type": "speak",
@@ -2499,7 +2526,8 @@
       "e": "Mom waits for a real answer.",
       "why": "身体好吗 asks about health. 亲切 is how she treats people."
      }
-    ]
+    ],
+    "quiet": 1
    },
    {
     "type": "speak",
@@ -2535,7 +2563,8 @@
       "e": "Grandma waves from the other side of the table.",
       "why": "看望 is for someone you have to go to. You are sitting beside her."
      }
-    ]
+    ],
+    "quiet": 1
    },
    {
     "type": "speak",
@@ -2587,7 +2616,8 @@
     "type": "mist",
     "m": "open",
     "h": "Xiaoyu turns her head",
-    "s": "啊#2 ， 是 他 ！ = Ah, it was him!"
+    "s": "啊#2 ， 是 他 ！ = Ah, it was him!",
+    "quiet": 1
    }
   ]
  },
@@ -2603,7 +2633,8 @@
      "It’s our neighbor, Uncle Wang!",
      "It’s the groom’s father!",
      "It’s my old teacher, Mr. Wang!"
-    ]
+    ],
+    "quiet": 1
    }
   ]
  },

@@ -1,16 +1,17 @@
 // What every tool shares: the learner's level and topic (kept under pomron.tools and nowhere else), the pools of sentences and
 // words for that level, sound that only plays what can be played, and the frame of a short session: progress, feedback on
 // every answer, a result and "Again". Nothing here needs a finished lesson.
-import { state, save, countReview, setOption } from './store.js';
+import { state, save, countReview } from './store.js';
 import { speak, stop, loadVoice } from './audio.js';
+import { go } from './back.js';
 import { sfx, sfxReset } from './sfx.js';
 import { icon } from './icons.js';
-import { top } from './ui.js';
+import { top, tuck } from './ui.js';
 import { noteAnswer } from './activity.js';
-import { speedNow, speedText } from './speed.js';
-import { $, D, main, esc, seg, line, say, plain, openSheet, closeSheet } from './core.js';
+import { speedHTML } from './speed.js';
+import { $, $$, D, main, esc, seg, line, say, plain, openSheet, closeSheet } from './core.js';
 import { onCamp, allWords, PACK } from './camp.js';
-import { LEVELS, levelNote, fromRow, levelMap, offered, pickLevel, verdict, xpFor } from './tools-level.js';
+import { LEVELS, fromRow, levelMap, offered, pickLevel, verdict, xpFor } from './tools-level.js';
 
 /* ---------- what is remembered ---------- */
 const KEY = 'pomron.tools', BLANK = { lv: '', topic: 0, n: {}, xp: 0, best: {}, read: {}, rl: '', mode: {}, last: '' };
@@ -69,35 +70,41 @@ export async function audible(items, text = x => plain(x.s)) {
   out.recordedOnly = true; out.wide = items.wide; return out;
 }
 export const hear = async (text, th = 0, slow = false) => { const t = R.n; if (th) await loadVoice(th); if (t === R.n) return speak(text, slow); };
-const SPEEDS = [.8, .9, 1, 1.15];
-export const speedBtn = () => `<button class="tspd num" aria-label="Speed, now ${speedNow()} times. Tap to change">${speedText(speedNow())}</button>`;
 
 /* ---------- the page frame ---------- */
 let redraw = () => {};
 export const setRedraw = f => { redraw = f; };
-// scope: true for the shared row of levels, or a row of the page's own
-const scopeBar = () => { const ls = levels(); return `<div class="tscope">${seg('Level', 'tlv', LEVELS.filter(([v]) => ls.includes(v)), level())}</div>`; };
-// The topic lives in the title bar: a small button that opens our own sheet with the course's sixteen sections. No native control.
-const topicBtn = () => `<button class="ttopic${+T.topic ? ' set' : ''}" aria-haspopup="dialog" aria-label="Topic: ${+T.topic ? esc(topicName()) : 'all topics'}">${icon('list')}${+T.topic ? `<b class="num">${+T.topic}</b>` : ''}</button>`;
-function pickTopic() {
-  const row = (n, name) => `<li><button role="radio" aria-checked="${n === +T.topic}" data-n="${n}"><i class="sq num">${n || icon('list')}</i><span><b>${esc(name)}</b></span><em>${n === +T.topic ? icon('check') : ''}</em></button></li>`;
-  const sh = openSheet(`<h1 class="mid">Topic</h1><ul class="nodes ttopics" role="radiogroup" aria-label="Topic">${row(0, 'All topics')}${topics().map(([n, en]) => row(n, en)).join('')}</ul>`, 'ttsheet');
-  $('.ttopics', sh).onclick = e => { const b = e.target.closest('[data-n]'); if (!b) return; T.topic = +b.dataset.n; keep(); closeSheet(); redraw(); };
+// Everything that is set rather than practiced is behind one button in the title bar, which says the level. Its sheet holds the level, the topic
+// where the level has topics, the voice speed where something is said, and what a tool adds of its own (gap). A change takes effect when the
+// sheet closes, so nothing plays or moves behind it.
+const LV = { levels, now: level, pick: v => { T.lv = v; } };
+let S = {};
+const themed = () => typeof S.topic === 'function' ? S.topic(S.lv.now()) : !!S.topic;
+export const byTopic = lv => lv === '5' || lv === 'me';   // the lists of words of HSK 1 to 4 have no topics
+const setBtn = () => { const name = LEVELS.find(([v]) => v === S.lv.now())[1], t = themed() && +T.topic; return `<button class="btn small tset" aria-haspopup="dialog" aria-label="Level ${name}${t ? `, topic ${esc(topicName())}` : ''}. Change">${name}${t ? '<i></i>' : ''}</button>`; };
+export const onSettings = f => { S.open = f; };
+function settings() {
+  S.open?.(); stop();
+  const ls = S.lv.levels(), at = () => JSON.stringify([S.lv.now(), themed() && +T.topic]), was = at(), t = R.n;
+  const row = (n, name) => `<li><button role="radio" aria-checked="${n === +T.topic}" data-n="${n}"><span><b>${esc(name)}</b></span><em>${icon('check')}</em></button></li>`, now = () => esc(topicName() || 'All topics');
+  const sh = openSheet(`<h1 class="mid">Level</h1>${seg('Level', 'tlv', LEVELS.filter(([v]) => ls.includes(v)), S.lv.now())}${S.speed ? `<div data-panel><h3>Voice speed</h3>${speedHTML()}</div>` : ''}${S.gap ? `<h3>Pause after each sentence</h3>${seg('Pause after each sentence', 'tgap', S.gap.all, S.gap.now())}` : ''}
+    <div class="ttw"${themed() ? '' : ' hidden'}>${tuck(`<span>Topic</span><em>${now()}</em>`, `<ul class="nodes ttopics" role="radiogroup" aria-label="Topic">${row(0, 'All topics')}${topics().map(([n, en]) => row(n, en)).join('')}</ul>`)}</div><div class="shfoot"><button class="btn main wide tsdone">Done</button></div>`, 'tsheet');
+  $('.inner', sh).onclick = e => {
+    const v = e.target.closest('[data-o=tlv] [data-v]'), g = e.target.closest('[data-o=tgap] [data-v]'), n = e.target.closest('[data-n]');
+    if (v) { S.lv.pick(v.dataset.v); keep(); $('.ttw', sh).hidden = !themed(); }
+    if (g) S.gap.pick(g.dataset.v);
+    if (n) { T.topic = +n.dataset.n; keep(); $$('[data-n]', sh).forEach(x => x.setAttribute('aria-checked', x === n)); $('.ttw em', sh).textContent = topicName() || 'All topics'; $('.tuckb', sh).click(); }
+    if (e.target.closest('.tsdone')) closeSheet();
+  };
+  sh.addEventListener('close', () => { $('.inner', sh).onclick = null; stop(); if (at() !== was && t === R.n) redraw(); }, { once: true });
 }
-export { scopeBar };
-// title bar with Back, the level (and topic) row, then the tool
-export function page(cls, title, body, { back = '#cloud', scope = true, topic = false, right = '' } = {}) {
-  turn(); stop();
-  main.innerHTML = `<div class="page subp tools tin ${cls}">${top(title, { back, right: right || (topic ? topicBtn() : '') })}${scope === true ? scopeBar() : scope || ''}${topic && +T.topic ? `<p class="ttopicn">${esc(topicName())}</p>` : ''}<div class="tbox">${body}</div></div>`;
+// title bar with Back and that one button, then the tool. lv: levels of the page's own; right: another button beside it
+export function page(cls, title, body, { back = '#cloud', scope = true, topic = false, speed = false, gap = null, lv = LV, right = '' } = {}) {
+  turn(); stop(); S = { topic, speed, gap, lv };
+  main.innerHTML = `<div class="page subp tools tin ${cls}">${top(title, { back, right: right + (scope ? setBtn() : '') })}<div class="tbox">${body}</div></div>`;
   return $('.tbox');
 }
-main.addEventListener('click', e => {
-  const b = e.target.closest('[data-o=tlv] [data-v]');
-  if (b) { if (b.dataset.v !== T.lv) { T.lv = b.dataset.v; keep(); setTimeout(redraw, 160); } return; }   // the thumb glides first
-  if (e.target.closest('.ttopic')) return pickTopic();
-  const s = e.target.closest('.tspd');
-  if (s) { const now = speedNow(), v = SPEEDS.find(x => x > now) || SPEEDS[0]; setOption('speed', v); document.querySelectorAll('.tspd').forEach(x => { x.textContent = speedText(v); }); s.dispatchEvent(new CustomEvent('tspeed', { bubbles: true })); }
-});
+main.addEventListener('click', e => { if (e.target.closest('.tset')) settings(); });
 export const notice = () => '';
 export const loading = (box, what = 'Opening') => { box.innerHTML = `<p class="none">${what}…</p>`; };
 export const failed = (box, again) => { box.innerHTML = `<div class="card tfail"><p>This did not load. Check your connection.</p><button class="btn main small">Try again</button></div>`; $('button', box).onclick = again; };
@@ -140,6 +147,6 @@ export function result(box, { tool, right, total, again, big, still = false, lin
   countReview(); save();   // a finished session is a day's practice, as a lesson is
   sfx(right === total ? 'perfect' : 'done');
   box.innerHTML = `<div class="tend"><p class="tbig num">${big ?? `${right}<small>of ${total}</small>`}</p><p class="tverdict">${esc(said ?? verdict(right, total))}</p>${extra}<p class="fine num">+${xp} XP</p>
-    <button class="btn main wide tagain">${icon('redo')}Again</button><a class="btn soft wide" href="#cloud" data-back>All tools</a></div>`;
-  $('.tagain', box).onclick = again; if (!still) scrollTo(0, 0);
+    <button class="btn main wide tagain">${icon('redo')}Again</button><button class="btn soft wide tallb">All practice</button></div>`;
+  $('.tagain', box).onclick = again; $('.tallb', box).onclick = () => go('tools.all', { back: true }); if (!still) scrollTo(0, 0);
 }

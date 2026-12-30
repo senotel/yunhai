@@ -12,7 +12,7 @@
 [data-season] .wall::before{content:"";position:absolute;z-index:1;inset:0;background:radial-gradient(90% 55% at 84% -6%,var(--glow),#0000 70%);transition:opacity var(--d-slow)}
 /* What moves on the wall is drawn once in .fx (js/themes.js adds it) and then only slid by transform, so it never repaints. */
 .wall .fx{position:absolute;z-index:1;inset:0;overflow:hidden;transition:opacity var(--d-slow)}[data-season] .wall .fx::after{content:"";position:absolute;inset:0;opacity:.9}
-.playing .wall::before{opacity:.35}.playing .wall .fx{opacity:0}
+body:not(:has(.learn)) .wall .fx{opacity:0}.playing .wall::before{opacity:.35}.playing .wall .fx{opacity:0}
 [data-season] .ymark{outline:1px solid color-mix(in srgb,var(--fest) 50%,#0000);outline-offset:-1px}
 /* small points of light, set out by three grids of different sizes so that no pattern shows */
 [data-season=newyear] .wall .fx,[data-season=springfestival] .wall .fx,[data-season=winter] .wall .fx,[data-season=qixi] .wall .fx{-webkit-mask:linear-gradient(#000 10%,#0000 62%);mask:linear-gradient(#000 10%,#0000 62%)}

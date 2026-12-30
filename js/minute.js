@@ -30,7 +30,7 @@ export function choose(ws, cards, now = Date.now(), day = t => today(t)) {
   return out.fog && out.gap && out.say && out.ear ? out : null;
 }
 const pick = () => D.words.length ? choose(allWords().filter(w => state.cards[w.k]), state.cards) : null;
-export const minuteBtn = () => pick() ? '<button class="mnt-b">1 minute</button>' : '';
+export const canMinute = () => !!pick();
 const why = (w, s) => s.t.length > 2 || plain(s) !== w.w ? `<p class="mnt-y"><b lang="zh-CN">${esc(w.w)}</b> ${esc(w.g)}</p>` : '';
 let going = false;
 export async function minute() {
@@ -62,7 +62,6 @@ export async function minute() {
   const nx = nextOn(course().units), node = nx && nodeOf(nx), l = nx && await lineOf(nx).catch(() => null), el = await V.set(`<h1>${back.length ? back.length === 1 ? 'One word, still yours' : `${['', '', 'Two', 'Three', 'Four'][back.length]} words, still yours` : 'You have met these again'}</h1><p class="mnt-r" lang="zh-CN">${(back.length ? back : ws).map(w => `<b>${esc(w.w)}</b>`).join('')}</p><p class="mnt-e num">${secs < 60 ? `${secs} seconds` : `${secs / 60 | 0} min ${secs % 60} s`}</p>`); $('.vl-bar b', V.root).style.transform = 'none';
   if (!nx) return V.go('Done').then(V.close); const i = await V.go(`Next: ${node.type === 'camp' ? node.t : l?.q ? 'the next line' : node.t}`, 'Done'); V.close(); dispatchEvent(new Event('yh:minute')); if (!i) V.gone.then(() => { location.hash = nx; });
 }
-if (typeof document !== 'undefined') document.addEventListener('click', e => { if (e.target.closest?.('.mnt-b')) minute(); });
 
 /* ---------- back after two days or more ---------- */
 const BACK = 'yunhai.back', DAY = 864e5;

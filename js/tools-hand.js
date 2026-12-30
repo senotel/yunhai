@@ -5,7 +5,7 @@ import { sfx, sfxReset } from './sfx.js';
 import { icon } from './icons.js';
 import { isPunct } from './exercises.js';
 import { $, $$, D, esc, seg, line, say, plain, loadTheme, loadStrokes } from './core.js';
-import { T, keep, R, page, setRedraw, level, words, loading, failed, round, result, index, IX, known, plural, setKey, held, hold } from './tools-kit.js';
+import { T, keep, R, page, setRedraw, level, words, loading, failed, round, result, index, IX, known, plural, setKey, held, hold, byTopic } from './tools-kit.js';
 import { onCamp, patterns } from './camp.js';
 import { shuffle, draw, clock, lookUp } from './tools-level.js';
 import { build } from './tools-ear.js';
@@ -19,7 +19,7 @@ const chars = () => {
   const out = all.filter(x => lv === '3' ? x.l <= 3 : lv < 5 ? x.l === +lv : x.l >= 5);
   return out.length >= 5 ? out : all;
 };
-const about = x => `<p class="tchp">${esc(x.p)}</p><p class="tchw">as in <span lang="zh-CN">${esc(x.w)}</span>${D.dict[x.w] ? `, ${esc(D.dict[x.w].split('; ')[0])}` : ''}</p>`;
+const about = x => `<p class="tchp">${esc(x.p)}</p><p class="tchw">${x.w === x.c ? '' : `as in <span lang="zh-CN">${esc(x.w)}</span>${D.dict[x.w] ? ', ' : ''}`}${esc((D.dict[x.w] || '').split('; ')[0])}</p>`;
 const padHtml = '<div class="pad tpad"><svg class="grid" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0v100M0 50h100M0 0l100 100M100 0 0 100"/></svg><div class="tink"></div></div>';
 // One pad. stage: 'watch' shows the strokes, 'trace' writes over the outline, 'memory' writes on an empty pad. Calls done(slips) when written.
 async function pad(el, x, stage, done) {
@@ -33,7 +33,7 @@ async function pad(el, x, stage, done) {
   if (stage === 'watch') show(); else quiz();
   return { show: () => { hw.cancelQuiz(); show(); }, again: () => { hw.cancelQuiz(); hw.hideCharacter({ duration: 0 }); if (stage === 'watch') show(); else quiz(); } };
 }
-const STAGES = [['watch', 'Watch'], ['trace', 'Trace'], ['memory', 'From memory']];
+const STAGES = [['watch', 'Watch'], ['trace', 'Trace'], ['memory', 'Memory']];
 export async function writePage(id) {
   setRedraw(() => writePage(id));
   const c = id ? decodeURIComponent(id) : '';
@@ -42,14 +42,14 @@ export async function writePage(id) {
   if (t !== R.n) return;
   if (c && IX.ch[c]) return oneChar(box, c);
   const pool = chars();
-  box.innerHTML = `<label class="tfind"><span class="vh">Find a character</span>${icon('search')}<input type="search" id="tchq" placeholder="Character, pinyin or English" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"></label>
+  box.innerHTML = `<label class="tfind"><span class="vh">Find a character</span>${icon('search')}<input type="search" id="tchq" placeholder="汉字, pinyin, English" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"></label>
     <div class="tfound" hidden></div><div class="tstage"></div>`;
   const entries = Object.entries(IX.ch).map(([w, v]) => ({ w, p: v[2], g: D.dict[w] || D.dict[v[3]] || '' }));
   $('#tchq', box).oninput = e => {
     const q = e.target.value, f = $('.tfound', box), hits = lookUp(q, entries, 24); f.hidden = !q.trim(); $('.tstage', box).hidden = !!q.trim();
     f.innerHTML = hits.length ? `<div class="tgridc">${hits.map(h => `<a href="#tools.write.${encodeURIComponent(h.w)}"><b lang="zh-CN">${esc(h.w)}</b><small>${esc(h.p)}</small></a>`).join('')}</div>` : `<p class="none">No character found.</p>`;
   };
-  // on a short screen the field is behind its icon in the title bar (css/tools.css)
+  // the field is behind its icon in the title bar (css/tools.css)
   $('.tseek').onclick = e => { const b = e.currentTarget, on = b.getAttribute('aria-expanded') !== 'true', q = $('#tchq', box); b.setAttribute('aria-expanded', on); if (on) q.focus(); else if (q.value) { q.value = ''; q.dispatchEvent(new Event('input')); } };
   const stage = $('.tstage', box);
   const start = () => {
@@ -86,7 +86,7 @@ function oneChar(box, c) {
 /* ---------- match ---------- */
 export async function matchPage() {
   setRedraw(matchPage);
-  const box = page('tmatch', 'Match', '', { topic: true }), t = R.n; loading(box);
+  const box = page('tmatch', 'Match', '', { topic: byTopic }), t = R.n; loading(box);
   try { await index(); } catch { if (t === R.n) failed(box, matchPage); return; }
   if (t !== R.n) return;
   const pool = words().filter(w => w.g && [...w.w].length <= 4), BOARDS = 3, PAIRS = 5, key = 'match' + level();

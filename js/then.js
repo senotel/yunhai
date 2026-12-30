@@ -62,7 +62,8 @@ export async function offer(u, id) {
   };
 }
 
-/* ---------- 2. the end of the chapter ---------- */
+/* ---------- 2. the end of the chapter: a row on its page opens it ---------- */
+export const hasThen = uid => { const r = kept(uid); return !!r && (can() || !!r.b); };
 const wire = (host, uid, done) => { host.onclick = async e => { const b = e.target.closest('.thn'); if (!b) return; const r = kept(uid); if (r?.[b.dataset.s]) return play(b); const ok = await take(b, r); if (busy || !host.isConnected) return; done(ok); }; };
 export async function thenScene(u) {
   const r = u && kept(u.id); if (!r || (!can() && !r.b)) return; const V = veil({ label: 'Then and now', cover: .62 });

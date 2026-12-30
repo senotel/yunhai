@@ -15,7 +15,7 @@ import { leftOf, actOf, partsOf, partNow } from './minutes.js';
 import { lineFor } from './flow.js';
 import { TRAILS, trailsOf, natural } from './natural.js';
 import { PICS } from './place.js';
-import { minuteBtn, welcome } from './minute.js';
+import { welcome } from './minute.js';
 import { learnLine } from './still.js';
 import { askOut } from './out.js';
 // a story lesson carries the face it opens with (art/open/<photo>-s.webp), a Base Camp stop the place it goes to; every other stop keeps its sign
@@ -49,7 +49,9 @@ wideQ.addEventListener('change', () => { if ($('.learn')) learn(); });
 const curve = (a, b) => { const mid = Math.abs(a.x - G.W / 2) < 2, m = (a.y + b.y) / 2, h = (b.x - a.x) * .5; return mid ? `M${a.x} ${a.y}C${a.x + h} ${a.y + 12} ${b.x} ${m} ${b.x} ${b.y}` : `M${a.x} ${a.y}C${a.x} ${m} ${b.x - h} ${b.y - 12} ${b.x} ${b.y}`; };
 const lane = (cls, d, attr = '') => d ? `<g class="${cls}"><path class="w" d="${d}"${attr}/><path d="${d}"${attr}/></g>` : '';
 const count = u => nodeIds(u).filter(done).length;
-const headOf = u => { const { W } = G; return Math.min(W / 2, SHORT ? 128 : W) + 178 + (parted(u) ? 44 : 0) + 30 * (Math.ceil(u.en.length * 12.6 / W) - 1); };
+// on the very first visit the picture fills the room above Begin, so that the road starts below the button and not half behind it
+let first = 0;   // how tall that picture is; 0: an ordinary visit
+const headOf = u => { const { W } = G; return (first && !u.i ? Math.max(0, first - W / 2) : 0) + Math.min(W / 2, SHORT ? 128 : W) + 178 + (parted(u) ? 44 : 0) + 30 * (Math.ceil(u.en.length * 12.6 / W) - 1); };
 // the chapter you are in shows its parts: a bar for each, the name of the one you are on, and how long is left of it
 const parted = u => !!nextNow && nextNow === u.id && partNow(u);
 const partsLine = u => { const p = parted(u); return p ? `<div class="uparts" role="img" aria-label="Part ${p.i + 1} of ${p.all.length}"><span>${p.all.map((x, i) => `<i style="--v:${(x.done / x.of.length).toFixed(2)};flex:${x.of.length}"${i === p.i ? ' class="cur"' : ''}></i>`).join('')}</span></div><p class="partn"><b>${esc(p.name)}</b> · about ${Math.max(1, Math.round(p.left))} min</p>` : ''; };
@@ -123,10 +125,12 @@ export function learn() {
   const cur = {}; for (const v of new Set([...t.units, ...mine.units])) for (const id of nodeIds(v)) cur[id] = { p: share(id), g: state.done[id]?.g ? 1 : 0 };
   const ids = seen && !reduce() ? Object.keys(cur).filter(id => seen[id]) : [], fid = ids.find(id => cur[id].p === 1 && seen[id].p < 1) || ids.find(id => cur[id].g && !seen[id].g);
   const fx = fid ? { id: fid, gold: seen[fid].p === 1, p0: seen[fid].p === 1 ? 0 : seen[fid].p } : null; seen = { ...seen, ...cur };
-  main.innerHTML = `<div class="learn"><div class="yh" aria-hidden="true"><i class="ymk"></i><b>Yunhai</b></div><header class="hud"><button class="hm" tabindex="-1" aria-label="Yunhai. Back to the top"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="5.75" stroke-linecap="round" stroke-linejoin="round" d="M22.5 12H41.5M6 26H58M31 26L16.9 46.9Q13.5 52 18.5 52H47.3A8.2 8.2 0 1 0 43.77 36.4A12.5 12.5 0 0 0 41.1 26"/></svg></button><button class="badge glass" aria-label="Unit ${t.n}, ${esc(t.en)}. Open the course"><span class="num"><i>${esc(t.en)}</i><b>Unit ${t.n}</b></span>${icon('right')}</button><span class="sp"></span>
-    <a href="#streak" class="chip glass c-fl${st ? '' : ' cold'}" aria-label="Streak: ${st} day${st === 1 ? '' : 's'} in a row">${icon('flame')}${st}</a><a href="#xp" class="chip glass c-xp${up ? ' up' : ''}" aria-label="${pts} experience points">${icon('bolt')}${pts.toLocaleString()}</a></header>
-    <div class="roads">${R.outline.map((o, i) => `<section class="usec" data-n="${o.n}"><div class="utitle"><small class="num">${camp ? 'Base Camp · ' : ''}Unit ${o.n} of ${o.of || R.outline.length}</small><h1>${esc(o.en)}</h1><p lang="zh-CN">${esc(o.zh)}</p>${o.units.some(x => TRAILS[x.id]) ? `<button class="natsw" role="switch" aria-checked="${natural()}">${icon('dialogue')}<span>Natural Speech</span><i class="switch"></i></button>` : ''}</div>${o === mine ? `<div class="planp">${planCard(false)}</div>` : ''}<div class="path" style="width:${G.W}px;height:${tall(o)}px${fx && (o === t || o === mine) ? ';--rdd:1.5s' : ''}">${o === t || o === mine ? road(o, now, from, fx) : ''}</div>${finish(o, R.outline[i + 1])}</section>`).join('')}${camp ? ledge() : ''}</div>${aside(t, now, u)}
-    ${u ? `<div class="nxl" data-id="${now}"><small>${esc(nodeTitle(u, nodeOf(now)))}</small><div class="nxl-l"></div></div>${goBtn(u, nodeOf(now), 'tohere')}${dueBtn()}${minuteBtn()}` : ''}</div>`; learnLine(now); welcome().then(askOut);
+  // before the first lesson is done the page is one picture and one button: what counts, switches and greets comes with the first success
+  const newcomer = !Object.keys(state.done).length && !!u; first = newcomer && !wideQ.matches ? innerHeight > 640 ? Math.max(112, Math.min(380, innerHeight - 555)) : 92 : 0;
+  main.innerHTML = `<div class="learn${newcomer ? ' lnew' : ''}${first ? ' lph' : ''}"${first ? ` style="--ph:${first}px"` : ''}><div class="yh" aria-hidden="true"><i class="ymk"></i><b>Yunhai</b></div><header class="hud"><button class="hm" tabindex="-1" aria-label="Yunhai. Back to the top"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="5.75" stroke-linecap="round" stroke-linejoin="round" d="M22.5 12H41.5M6 26H58M31 26L16.9 46.9Q13.5 52 18.5 52H47.3A8.2 8.2 0 1 0 43.77 36.4A12.5 12.5 0 0 0 41.1 26"/></svg></button><button class="badge glass" aria-label="Unit ${t.n}, ${esc(t.en)}. Open the course"><span class="num"><i>${esc(t.en)}</i><b>Unit ${t.n}</b></span>${icon('right')}</button><span class="sp"></span>
+    ${st ? `<a href="#streak" class="chip glass c-fl" aria-label="Streak: ${st} day${st === 1 ? '' : 's'} in a row">${icon('flame')}${st}</a>` : ''}</header>
+    <div class="roads">${R.outline.map((o, i) => `<section class="usec" data-n="${o.n}"><div class="utitle"><small class="num">${camp ? 'Base Camp · ' : ''}Unit ${o.n} of ${o.of || R.outline.length}</small><h1>${esc(o.en)}</h1><p lang="zh-CN">${esc(o.zh)}</p>${!newcomer && o.units.some(x => TRAILS[x.id]) ? `<button class="natsw" role="switch" aria-checked="${natural()}">${icon('dialogue')}<span>Natural Speech</span><i class="switch"></i></button>` : ''}</div>${o === mine ? `<div class="planp">${planCard(false)}</div>` : ''}<div class="path" style="width:${G.W}px;height:${tall(o)}px${fx && (o === t || o === mine) ? ';--rdd:1.5s' : ''}">${o === t || o === mine ? road(o, now, from, fx) : ''}</div>${finish(o, R.outline[i + 1])}</section>`).join('')}${camp ? ledge() : ''}</div>${aside(t, now, u)}
+    ${u ? `<div class="nxl" data-id="${now}"><div class="nxl-l"></div></div>${goBtn(u, nodeOf(now), 'tohere')}${newcomer ? '<a class="lknow" href="#navigator">I know some Chinese</a>' : dueBtn()}` : ''}</div>`; learnLine(now); welcome().then(askOut);
   if (u) nextLine(u, nodeOf(now));
   const roads = $('.roads'), sec = n => $(`.usec[data-n="${n}"]`, roads), topOf = el => el.getBoundingClientRect().top + scrollY;
   // a unit's chapters are drawn when it comes near and put away when it is far; the unit you are in always stays
@@ -143,15 +147,16 @@ export function learn() {
   const NAME = o => { const b = $('.badge'); $('i', b).textContent = o.en; $('b', b).textContent = 'Unit ' + o.n; b.setAttribute('aria-label', `Unit ${o.n}, ${o.en}. Open the course`); fit(); };
   // the pill never cuts a name short: it carries the unit's name where the whole name fits beside the mark, and "Unit N" where it does
   // not. The place of the mark is always kept free, so the answer is the same at the top of the page and further down.
-  const fit = () => { const b = $('.badge'); if (!b) return removeEventListener('resize', fit); b.classList.remove('short'); const sp = $('span', b); b.classList.toggle('short', sp.scrollWidth > sp.clientWidth + 1); };
+  const wide = new Map();   // measured once for each name and width: measuring lays the page out
+  const fit = () => { const b = $('.badge'); if (!b) return removeEventListener('resize', fit); const k = b.textContent + b.parentNode.childElementCount + innerWidth + document.fonts?.status; if (!wide.has(k)) { b.classList.remove('short'); const sp = $('span', b); wide.set(k, sp.scrollWidth > sp.clientWidth + 1); } b.classList.toggle('short', wide.get(k)); };
   fit(); addEventListener('resize', fit); document.fonts?.ready.then(fit);
   // One mark: large beside the name of the app at the top, and it shrinks into the row of pills as the page moves. Every part follows the
   // finger (css/path.css, "the head of Learn"); here only the distances are measured, and older browsers are told how far along it is.
   const hm = $('.hm'), hud = $('.hud'), yh = $('.yh'), root = $('.learn');
   // (while the page glides in, the head is its own frame of reference: the mark is measured from the page either way)
-  const gauge = () => { if (!hm.isConnected) return removeEventListener('resize', gauge); const ym = $('.ymk', yh), inside = ym.offsetParent === yh, big = { offsetLeft: ym.offsetLeft + (inside ? yh.offsetLeft : 0), offsetTop: ym.offsetTop + (inside ? yh.offsetTop : 0), offsetWidth: ym.offsetWidth, offsetHeight: ym.offsetHeight }, H = yh.offsetHeight ? hud.offsetTop - yh.offsetTop : 0;
-    root.style.setProperty('--H', H + 'px'); root.style.setProperty('--hx', big.offsetLeft + big.offsetWidth / 2 - hm.offsetLeft - hm.offsetWidth / 2 - hud.offsetLeft + 'px');
-    root.style.setProperty('--hy', big.offsetTop + big.offsetHeight / 2 - hud.offsetTop - hm.offsetTop - hm.offsetHeight / 2 + 'px'); };
+  const gauge = () => { if (!hm.isConnected) return removeEventListener('resize', gauge); const ym = $('.ymk', yh), inside = ym.offsetParent === yh, x = ym.offsetLeft + (inside ? yh.offsetLeft : 0) + ym.offsetWidth / 2, y = ym.offsetTop + (inside ? yh.offsetTop : 0) + ym.offsetHeight / 2, H = yh.offsetHeight ? hud.offsetTop - yh.offsetTop : 0,
+      v = [H, x - hm.offsetLeft - hm.offsetWidth / 2 - hud.offsetLeft, y - hud.offsetTop - hm.offsetTop - hm.offsetHeight / 2];   // everything is read first and written once
+    ['--H', '--hx', '--hy'].forEach((n, i) => { if (root.style.getPropertyValue(n) !== v[i] + 'px') root.style.setProperty(n, v[i] + 'px'); }); };
   gauge(); addEventListener('resize', gauge); document.fonts?.ready.then(gauge);
   const linked = CSS.supports('animation-timeline: scroll()'), H = () => parseFloat(root.style.getPropertyValue('--H')) || 0;
   const sink = () => { if (!hm.isConnected) return removeEventListener('scroll', sink); const p = H() ? Math.min(1, scrollY / H()) : 1; if (!linked) root.style.setProperty('--p', p); hm.tabIndex = p === 1 ? 0 : -1; };
@@ -166,7 +171,7 @@ export function learn() {
   const path = roads;
   // a stop goes down the moment it is touched, not when the browser decides it was a tap
   path.onpointerdown = e => { const b = e.target.closest('.stop'); if (!b || e.button) return; b.classList.add('dn'); const up = () => { b.classList.remove('dn'); ['pointerup', 'pointercancel'].forEach(x => removeEventListener(x, up)); }; ['pointerup', 'pointercancel'].forEach(x => addEventListener(x, up)); };
-  path.onclick = e => { const sw = e.target.closest('.natsw'); if (sw) return turnOn(sw); const fo = e.target.closest('.pfold'); if (fo) return fold(fo); const b = e.target.closest('[data-id]'); if (b) bubble(b); else if (!e.target.closest('.bub1')) shut(); };
+  path.onclick = e => { const sw = e.target.closest('.natsw'); if (sw) return turnOn(sw); const fo = e.target.closest('.pfold'); if (fo) return fold(fo); const b = e.target.closest('[data-id]'); if (b?.matches('.here') && !state.done[b.dataset.id]) location.hash = b.dataset.id; else if (b) bubble(b); else if (!e.target.closest('.bub1')) shut(); };
   path.onkeydown = e => { const b = e.key === 'Escape' && $('.bub1:not(.bye)'); if (b) { shut(); $(`.stop[data-id="${b.dataset.for}"]`)?.focus(); } };
   const here = $('.stop.here,.stop.soon'), mid = () => here.getBoundingClientRect().top + scrollY - (innerWidth < 1200 ? (innerHeight - 270) * .5 : innerHeight * .5);
   // Open at the very top while the next stop is on the first screen, so the unit's title is read first. Further down, centre the stop,

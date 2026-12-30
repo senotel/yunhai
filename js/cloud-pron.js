@@ -6,15 +6,16 @@ import * as speech from './speech.js';
 import { pitch } from './speech-dsp.js';
 import { stop, loadVoice } from './audio.js';
 import { icon } from './icons.js';
-import { top } from './ui.js';
-import { $, $$, main, esc, say, slow, hidePop } from './core.js';
+import { top, tuck } from './ui.js';
+import { $, main, esc, say, slow, hidePop } from './core.js';
 import { loadLex } from './cloud-lex.js';
 import { segment, isPunct } from './cloud-analyze.js';
 import { sounds, tipsFor, neighbours, charTable, DROPPED, wavSamples, overlay, verdictLine, toneName } from './cloud-sound.js';
 import { courseWord } from './cloud-ui.js';
+import { duo, seek } from './cloud-dict.js';
 import { scoreCard } from './word-score.js';
 
-const TRY = ['你好', '不要', '一下', '知道', '女儿', '我想喝水'], MAX = 24;
+const SHOWN = '你好', MAX = 24;   // SHOWN: while the field is empty, a word that is ready to be said
 const P = { text: '' };
 const href = t => '#cloud.pronunciation.' + encodeURIComponent(t);
 const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -35,35 +36,29 @@ function whole(syl, runs) {
 }
 const col = (s, mine, v) => `<div class="psyl${v ? ' ' + v.kind : ''}">${plot(s.shape, mine, s.half)}<b class="pyy">${esc(s.saidP)}</b><span class="pc" lang="zh-CN">${esc(s.c)}</span>${s.differs && s.saidP !== s.p ? `<small>written ${esc(s.p)}</small>` : s.half ? '<small>low, no rise</small>' : '<small>&nbsp;</small>'}</div>`;
 
-// is there a recording of exactly this text? (the index of each chapter's voice pack lists what was recorded)
-const packs = new Map();
-const rows = n => packs.get(n) || packs.set(n, fetch(`data/voice${n}.json`).then(r => r.ok ? r.json() : {}, () => ({})).then(ix => new Set(Object.values(ix).flatMap(r => r.map(x => x[0]))))).get(n);
-async function recorded(text) {
-  const th = courseWord(text)?.th || 0;
-  try { await loadVoice(th); const sets = await Promise.all([rows(0), ...(th ? [rows(th)] : [])]); return sets.some(s => s.has(text)); } catch { return false; }
-}
-
 function page(text) {
   stop(); hidePop();
   P.text = text = [...String(text || '')].slice(0, 60).join('');
   main.innerHTML = `<div class="page subp cl tin cpron">${top('Pronunciation', { back: '#cloud' })}
-    <div class="cin0"><label class="cfield"><span class="vh">A word or short sentence</span><textarea id="pin" rows="1" maxlength="60" lang="zh-CN" placeholder="A Chinese word or short sentence" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go">${esc(text)}</textarea></label><button class="ib cclr" aria-label="Clear"${text ? '' : ' hidden'}>${icon('x')}</button></div>
-    <div class="ctry"><span>Try</span><div class="ctryrow">${TRY.map(t => `<a href="${href(t)}" lang="zh-CN">${esc(t)}</a>`).join('')}</div></div>
+    <div class="cin0"><label class="cfield"><span class="vh">A word or short sentence</span><textarea id="pin" rows="1" maxlength="60" lang="zh-CN" placeholder="Word or short sentence" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go">${esc(text)}</textarea></label><button class="ib cclr" aria-label="Clear"${text ? '' : ' hidden'}>${icon('x')}</button></div>
     <div class="pout" aria-live="polite"></div></div>`;
   const input = $('#pin'), out = $('.pout');
+  const grow = () => { input.style.height = 'auto'; input.style.height = Math.min(220, input.scrollHeight) + 'px'; $('.cclr').hidden = !input.value; };
   const go = () => { const v = input.value.trim(); if (v && v !== text) location.hash = href(v); };
   input.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); input.blur(); go(); } });
+  // letters may be pinyin on their way to characters: only when they stay is it said that this page reads characters
   // it answers while the learner types; the address follows, so Back and a shared link still work
-  let due = 0; input.addEventListener('input', () => { $('.cclr').hidden = !input.value; clearTimeout(due); due = setTimeout(() => { const v = input.value.trim(); if (v === text || !out.isConnected) return; if (!/[\u3400-\u9fff]/.test(v)) { if (!v) { text = P.text = ''; out.innerHTML = ''; } return; } text = P.text = v; history.replaceState(history.state, '', href(v)); show(v, out); }, 40); });
-  $('.cclr').onclick = () => { input.value = ''; text = P.text = ''; out.innerHTML = ''; $('.cclr').hidden = true; input.focus(); };
-  if (!text) { out.innerHTML = ``; return; }
-  show(text, out);
+  let due = 0, latin = 0; input.addEventListener('input', () => { grow(); clearTimeout(due); clearTimeout(latin); due = setTimeout(() => { const v = input.value.trim(); if (v === text || !out.isConnected) return; if (!/[\u3400-\u9fff]/.test(v)) { if (!v) empty(); else latin = setTimeout(() => { if (out.isConnected) { text = P.text = ''; show(v, out); } }, 900); return; } text = P.text = v; history.replaceState(history.state, '', href(v)); show(v, out); }, 40); });
+  const empty = () => { text = P.text = ''; history.replaceState(history.state, '', '#cloud.pronunciation'); show('', out); };
+  $('.cclr').onclick = () => { input.value = ''; clearTimeout(due); clearTimeout(latin); grow(); empty(); input.focus(); };
+  grow(); show(text, out);
 }
 
-async function show(text, out) {
-  let lex; try { lex = await loadLex(); } catch { out.innerHTML = '<div class="card tfail"><p>The word list did not load. Check your connection.</p><button class="btn main small">Try again</button></div>'; $('button', out).onclick = () => show(text, out); return; }
-  if (!out.isConnected) return;
-  if (!/[\u3400-\u9fff]/.test(text)) { out.innerHTML = `<div class="blank">${icon('search')}<h2>No Chinese here yet</h2><p>Type the word in characters. The Dictionary finds it from pinyin or English.</p><a class="btn" href="#cloud.dictionary">Open the Dictionary</a></div>`; return; }
+let turn = 0;
+async function show(own, out) {
+  const text = own || SHOWN, t = ++turn; stop(); let lex; try { lex = await loadLex(); } catch { out.innerHTML = '<div class="card tfail"><p>The word list did not load. Check your connection.</p><button class="btn main small">Try again</button></div>'; $('button', out).onclick = () => show(own, out); return; }
+  if (!out.isConnected || t !== turn) return;
+  if (!/[\u3400-\u9fff]/.test(text)) { out.innerHTML = `<div class="blank">${icon('search')}<h2>No Chinese here yet</h2><p>Type the word in characters. The Dictionary finds it from pinyin or English.</p><a class="btn" href="#cloud.dictionary">Look it up in the Dictionary</a></div>`; $('.blank .btn', out).onclick = () => seek(text); return; }
   const toks = segment(text, lex).filter(t => t.kind !== 'other'), T = toks.map(t => t.w), PY = toks.map(t => t.p);
   const syl = sounds(T, PY), n = syl ? syl.filter(s => !s.r).length : 0;
   if (!syl || syl.some(s => !s.base)) { out.innerHTML = `<div class="blank">${icon('search')}<h2>A reading is missing</h2><p>One of these characters has no reading in the word list yet, so the line cannot be laid out truthfully.</p><a class="btn" href="#cloud.dictionary.${encodeURIComponent(text)}">Look it up in the Dictionary</a></div>`; return; }
@@ -72,17 +67,17 @@ async function show(text, out) {
   const line = T.join(''), whys = [...syl.filter(s => s.why).reduce((m, s) => { const k = s.why; if (!m.has(k)) m.set(k, { ...s, cs: [] }); if (!m.get(k).cs.includes(s.c)) m.get(k).cs.push(s.c); return m; }, new Map()).values()], tips = tipsFor(syl).slice(0, 6);
   const near = []; for (const s of syl) { if (s.r) continue; const ns = neighbours(s.base, s.said).map(x => ({ ...x, ch: table.get(x.base + x.tone) })).filter(x => x.ch); if (ns.length && !near.some(x => x.s.base === s.base && x.s.said === s.said)) near.push({ s, ns: ns.slice(0, 3) }); }
   const words = toks.filter(t => !isPunct(t.w));
-  out.innerHTML = `<div class="cin">
-    <section class="phero"><div class="psyls" data-n="${Math.min(n, 9)}">${syl.filter(s => !s.r || true).map(s => s.r ? `<div class="psyl r"><i class="ptone"></i><b class="pyy">r</b><span class="pc" lang="zh-CN">${esc(s.c)}</span><small>&nbsp;</small></div>` : col(s)).join('')}</div>
-      <div class="pplay">${say(line, 'Listen')}${slow(line)}<span class="pvoice"></span></div></section>
-    <h3>Your turn</h3><section class="prec">
-      <div class="tmicw small"><button class="tmic" aria-label="Start recording"><i></i>${icon('speaking')}</button><p class="tstate" aria-live="polite">Tap and say it</p></div>
-      <div class="pres"></div></section>
-    ${whys.length ? `<h3>Tones as they are said</h3><ul class="pwhy">${whys.map(s => `<li><span class="pk" lang="zh-CN">${esc(s.cs.join(' '))}</span><p>${s.cs.length === 1 ? `<b>${esc(s.r ? 'r' : s.saidP)}</b>${s.differs && s.saidP !== s.p ? ` <i>written ${esc(s.p)}</i>` : ''}<br>` : ''}${esc(s.why)}</p></li>`).join('')}</ul>` : ''}
+  const more = `${whys.length ? `<h3>Tones as they are said</h3><ul class="pwhy">${whys.map(s => `<li><span class="pk" lang="zh-CN">${esc(s.cs.join(' '))}</span><p>${s.cs.length === 1 ? `<b>${esc(s.r ? 'r' : s.saidP)}</b>${s.differs && s.saidP !== s.p ? ` <i>written ${esc(s.p)}</i>` : ''}<br>` : ''}${esc(s.why)}</p></li>`).join('')}</ul>` : ''}
     ${tips.length ? `<h3>Sounds to take care with</h3><ul class="ptips">${tips.map(t => `<li><h4>${esc(t.title)}</h4><p>${esc(t.how)}</p>${t.slip ? `<p class="pslip">${esc(t.slip)}</p>` : ''}</li>`).join('')}</ul>` : ''}
-    ${near.length ? `<h3>Compare by ear</h3><div class="pnear">${near.slice(0, 5).map(({ s, ns }) => `<div class="pnrow"><button class="pn on" data-say="${esc(s.c)}"><b>${esc(s.saidP)}</b><span lang="zh-CN">${esc(s.c)}</span></button>${ns.map(x => `<button class="pn" data-say="${esc(x.ch.w)}" aria-label="${esc(x.p)}, ${esc(x.why)}"><b>${esc(x.p)}</b><span lang="zh-CN">${esc(x.ch.w)}</span></button>`).join('')}<p>${esc([...new Set(ns.map(x => x.why))].join(' · '))}</p></div>`).join('')}</div>` : ''}
-    ${words.length ? `<ul class="nodes dlinks">${words.length === 1 ? `<li><a href="#cloud.dictionary.${encodeURIComponent(words[0].w)}"><span><b>Open ${esc(words[0].w)} in the Dictionary</b></span>${icon('right')}</a></li><li><a href="#cloud.explorer.${encodeURIComponent(words[0].w)}"><span><b>What words are related to it?</b></span>${icon('right')}</a></li>` : `<li><a href="#cloud.analyzer" data-an="1"><span><b>How is this sentence built?</b></span>${icon('right')}</a></li>`}</ul>` : ''}</div>`;
-  recorded(line).then(ok => { const el = $('.pvoice', out); if (el) el.textContent = ok ? 'Recorded voice' : 'Your phone’s own voice'; });
+    ${near.length ? `<h3>Compare by ear</h3><div class="pnear">${near.slice(0, 5).map(({ s, ns }) => `<div class="pnrow"><button class="pn on" data-say="${esc(s.c)}"><b>${esc(s.saidP)}</b><span lang="zh-CN">${esc(s.c)}</span></button>${ns.map(x => `<button class="pn" data-say="${esc(x.ch.w)}" aria-label="${esc(x.p)}, ${esc(x.why)}"><b>${esc(x.p)}</b><span lang="zh-CN">${esc(x.ch.w)}</span></button>`).join('')}<p>${esc([...new Set(ns.map(x => x.why))].join(' · '))}</p></div>`).join('')}</div>` : ''}`.trim();
+  // one surface: the tones, then listen, say it, listen slowly. What a sound needs is behind one button, which opens by itself after a miss
+  out.innerHTML = `<div class="cin">${own ? '' : '<h3 class="cex0">Example</h3>'}
+    <section class="phero"><div class="psyls" data-n="${Math.min(n, 9)}">${syl.filter(s => !s.r || true).map(s => s.r ? `<div class="psyl r"><i class="ptone"></i><b class="pyy">r</b><span class="pc" lang="zh-CN">${esc(s.c)}</span><small>&nbsp;</small></div>` : col(s)).join('')}</div>
+      <div class="prec">${say(line, 'Listen')}<div class="tmicw small"><button class="tmic" aria-label="Start recording"><i></i>${icon('speaking')}</button><p class="tstate" aria-live="polite">Tap and say it</p></div>${slow(line)}</div>
+      <div class="pres"></div></section>
+    ${more ? tuck('Sound by sound', more, 'dmo psound') : ''}
+    ${words.length === 1 ? duo([['dictionary.' + encodeURIComponent(words[0].w), 'book', 'Dictionary'], ['explorer.' + encodeURIComponent(words[0].w), 'match', 'Related']], 'last') : words.length ? duo([['analyzer.' + encodeURIComponent(text), 'puzzle', 'Take it apart']], 'last one') : ''}</div>`;
+  loadVoice(courseWord(line)?.th || 0).catch(() => {});   // so that the first tap on the speaker is answered at once
   recorder(out, { T, PY, syl, line });
 }
 
@@ -113,6 +108,7 @@ function recorder(out, { T, PY, syl, line }) {
         ${checked && (bad.length || unsure.length) ? `<ul class="pver">${said.map((s, i) => vs[i].kind === 'ok' ? '' : `<li class="${vs[i].kind}"><span lang="zh-CN">${esc(s.c)}</span><p><b>${esc(s.saidP)}</b> ${esc(vs[i].text)}</p></li>`).join('')}</ul>` : ''}
         <div class="pagain">${say(line, 'The model')}<span>Model</span>${mine ? `<button class="say pme" aria-label="Your recording">${icon('play')}</button><span>You</span>` : ''}</div>`;
       const me = $('.pme', res); if (me) me.onclick = () => { stop(); const a = new Audio(mine); a.play().catch(() => {}); };
+      if (bad.length) { const b = $('.psound .tuckb[aria-expanded=false]', out); if (b) b.click(); }
       idle('Tap to try again');
       res.scrollIntoView({ block: 'nearest', behavior: calm() ? 'auto' : 'smooth' });
     } catch (e) {

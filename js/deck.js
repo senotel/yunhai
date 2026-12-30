@@ -5,6 +5,7 @@ import { review, recall, waitLabel, stage } from './srs.js';
 import { speak, stop, warm, read1 } from './audio.js';
 import { chime } from './sfx.js';
 import { icon } from './icons.js';
+import { tuck } from './ui.js';
 import { laboured, paceOf } from './forget.js';
 import { awake } from './awake.js';
 import { shuffle } from './exercises.js';
@@ -14,6 +15,9 @@ import { openDisplay } from './display.js';
 import { go, goBack, here } from './back.js';
 
 let deck = null;
+// A meaning in a list, short: what stands in brackets is left out, unless two words of the list would then read the same (姥姥 and 外婆)
+const bare = g => g.replace(/\s*\([^)]*\)/g, '') || g;
+export const brief = (w, ws) => ws.some(v => v.k !== w.k && bare(v.g) === bare(w.g)) ? w.g : bare(w.g);
 export const closeDeck = () => { deck = null; };
 // Automatic asks by how firmly each word is held (srs stage): see it, then hear it, then type it from its meaning.
 export const MODES = [['auto', 'Automatic', 'Harder as each word gets stronger'], ['read', 'Flashcards', 'See the word, recall the meaning'], ['ear', 'Listening', 'Hear the word, recall the meaning'], ['recall', 'English to Chinese', 'See the meaning, say the word'], ['type', 'Typing', 'See the meaning, type the word']];
@@ -111,6 +115,7 @@ const leaf = (c, p, m, cls = '') => `<li class="${cls}"><b lang="zh-CN">${esc(c)
 // ("Yes, …", "Because …", "The groom's sister will.") are left out.
 const REPLY = /^(yes|no|ok|okay|sure|right|because|of course|not|me too|exactly|true|fine|then|and|but|so)\b(?! (many|much|far)\b)/i, TAIL = /\b(will|would|do|does|did|is|are|was|were|am|can|could|have|has|had|should|must|might|either|neither|not|one|ones)[.!]?$/i;
 export const alone = s => { const e = (s.e || '').trim(); return !REPLY.test(e) && !(e.split(/\s+/).length < 8 && TAIL.test(e)); };
+const said = s => `<div class="bs"><div>${line(s).replace('class="zh"', 'class="zh full"')}<p class="en">${esc(s.e)}</p>${literalBtn(s)}</div>${say(plain(s))}</div>`;   // one sentence right under the meaning; a second one waits below the characters
 const treeOf = (c, t) => t ? `<ul class="tree">${leaf(c, t.p, t.m, 'root')}${(t.b || []).map(x => leaf(...x)).join('')}</ul>` : '';
 async function turn() {
   const el = $('.fc:not(.gone):not(.open)'); if (!deck || !el || el.busy) return; el.busy = true;
@@ -122,8 +127,7 @@ async function turn() {
   $('.scroll', el).insertAdjacentHTML('beforeend', `<div class="bk"><p class="fpos">${esc(pos(w.pos))}</p><p class="fgl${w.g.length > 56 ? ' long' : ''}">${esc(w.g)}</p>
     ${stuck || hint ? `<div class="stuck">${stuck ? `<h3>This one keeps slipping</h3>${tw ? `<div class="twins"><div><b lang="zh-CN">${esc(w.w)}</b><i>${esc(w.p)}</i><span>${esc(w.g)}</span></div><div><b lang="zh-CN">${esc(tw.w)}</b><i>${esc(tw.p)}</i><span>${esc(tw.g)}</span></div></div><p class="fine tw2">Easy to mix up. Say both aloud and hear the difference.</p>` : ''}` : ''}
       <label class="hint"><span>Your own hint</span><input maxlength="90" value="${esc(hint)}" placeholder="A line of your own that brings it back" autocomplete="off" enterkeyhint="done"></label></div>` : ''}
-    ${ss.length ? `<h3>Sentences</h3>${ss.map(s => `<div class="bs"><div>${line(s).replace('class="zh"', 'class="zh full"')}<p class="en">${esc(s.e)}</p>${literalBtn(s)}</div>${say(plain(s))}</div>`).join('')}` : ''}
-    ${chars.length ? `<h3>Characters</h3><div class="trees">${chars.join('')}</div>` : ''}</div>`);
+    ${ss.length ? said(ss[0]) : ''}${chars.length ? `<h3>Characters</h3><div class="trees">${chars.join('')}</div>` : ''}${ss[1] ? said(ss[1]) : ''}</div>`);
   const hi = $('.hint input', el); if (hi) { hi.onchange = () => { state.hints[w.k] = { h: hi.value.trim(), t: Date.now() }; save(); }; hi.onkeydown = e => { if (e.key === 'Enter') hi.blur(); }; }
   el.classList.remove('deal', 'rise'); el.classList.add('open'); $('.deck').classList.add('open'); $('.deck').classList.toggle('judged', !!el.fixed);
   if (el.dataset.mode !== 'read' && /\p{Script=Han}/u.test(w.w)) speak(read1(w.w, w.p));
@@ -135,7 +139,8 @@ function grade(g, x = 0, v = 0) {
   const old = state.cards[w.k]; logReview({ k: w.k, g, gap: old ? (Date.now() - old.t) / 864e5 : 0, form: deck.form || (el.fixed ? 'type' : 'card'), sec: ((el.t1 ?? awake()) - (el.t0 ?? awake())) / 1000, risk: before(w.k) });
   state.cards[w.k] = review(old, g); deck.n++; deck.seen.add(w.k);
   // a forgotten card goes round again until it is remembered; a remembered one is not asked again before tomorrow
-  if (g === 1) { deck.forgot.add(w.k); deck.q.push(w.k); } else state.cards[w.k].due = Math.max(state.cards[w.k].due, new Date().setHours(24, 0, 0, 0));
+  const morning = new Date().setHours(24, 0, 0, 0);
+  if (g === 1) { deck.forgot.add(w.k); deck.q.push(w.k); } else state.cards[w.k].due = deck.forgot.has(w.k) ? morning : Math.max(state.cards[w.k].due, morning);   // one that slipped today comes back tomorrow, as the last page says
   chime(g === 1 ? 'tap' : 'yes'); countReview();
   // clearing everything that was due is worth a stop, once a day
   if (deck.due0 && !state.done['rv.' + today()] && !dueCards().length) { state.done['rv.' + today()] = { t: Date.now() }; deck.bonus = true; }
@@ -184,13 +189,14 @@ function done() {
   const d = deck; if (d.onDone) { deck = null; return d.onDone({ asked: d.total, right: d.total - d.forgot.size, missed: [...d.forgot], n: d.total }); }
   const now = Date.now(), lost = d.forgot.size, kept = d.total - lost, chk = d.form === 'check'; chime('done');
   if (chk) { state.opt.chk = { t: now, n: d.total, ok: kept }; state.opt.t = now; save(); }
-  const rows = [...d.seen].map(k => D.byKey[k]).sort((a, b) => d.forgot.has(b.k) - d.forgot.has(a.k) || state.cards[a.k].due - state.cards[b.k].due);
+  const by = (a, b) => state.cards[a.k].due - state.cards[b.k].due, all = [...d.seen].map(k => D.byKey[k]), back = all.filter(w => d.forgot.has(w.k)), rest = all.filter(w => !d.forgot.has(w.k)).sort(by), FEW = 5;
+  const day = t => new Date(t).setHours(12, 0, 0, 0), when = w => { const n = Math.round((day(state.cards[w.k].due) - day(now)) / 864e5); return n < 2 ? 'Tomorrow' : waitLabel(n * 864e5); };
+  const list = (ws, due) => `<ul class="recap card when">${ws.map(w => `<li><span class="wz">${token(w.w, w.p)}</span><span>${esc(brief(w, all))}</span>${due ? `<em class="num">${when(w)}</em>` : ''}</li>`).join('')}</ul>`;
   main.innerHTML = `<div class="dend"><p class="fig num">${kept}<small> of ${d.total}</small></p> <h1>${chk ? 'Monthly check done' : lost ? 'Review done' : 'You remembered them all'}</h1>
-    <p class="sub">${chk ? `${kept} of ${d.total} typed from memory after a month or more away.` : lost ? `${lost} slipped. You’ll see ${lost === 1 ? 'it' : 'them'} again tomorrow.` : ''}</p>
-    ${d.bonus ? `<p class="bonus">${icon('bolt')}<b class="num">+10 XP</b> Everything due today is cleared</p>` : ''}
-    
-    <h3>When they come back</h3><ul class="recap card when">${rows.map(w => `<li${d.forgot.has(w.k) ? ' class="lost"' : ''}><span class="wz">${token(w.w, w.p)}</span><span>${esc(w.g)}</span><em class="num">${waitLabel(state.cards[w.k].due - now < 36e5 ? Math.max(6e4, state.cards[w.k].due - now) : Math.ceil((state.cards[w.k].due - now) / 36e5) * 36e5)}</em></li>`).join('')}</ul></div>
-    <footer class="dfoot dendf"><button class="btn${d.next || lost && !chk ? '' : ' main'} bk1">Done</button>${d.next ? `<a class="btn main" href="#${d.next[1]}">${d.next[0]}</a>` : chk || !lost ? '' : `<button class="btn main more1">${lost === 1 ? 'Repeat the one' : `Repeat the ${lost}`} you forgot</button>`}</footer>`;
+    ${chk ? `<p class="sub">Typed from memory after a month or more away.</p>` : d.bonus ? `<p class="sub num">Everything due is cleared, +10 XP</p>` : ''}
+    ${lost ? `<div class="dback"><h2>Back tomorrow</h2>${chk ? '' : `<button class="btn small more1">Repeat now</button>`}</div>${list(back.slice(0, FEW))}${back.length > FEW ? tuck(`${back.length - FEW} more`, list(back.slice(FEW))) : ''}` : ''}
+    ${rest.length ? tuck(lost ? `The ${rest.length === 1 ? 'one' : rest.length} you remembered` : 'When they come back', list(rest, true)) : ''}</div>
+    <footer class="dfoot dendf"><button class="btn${d.next ? '' : ' main'} bk1">Done</button>${d.next ? `<a class="btn main" href="#${d.next[1]}">${d.next[0]}</a>` : ''}</footer>`;
   $('.bk1').onclick = exit; if ($('.more1')) $('.more1').onclick = () => startDeck([...d.forgot], { mode: d.mode }); deck = null; scrollTo(0, 0);
 }
 addEventListener('keydown', e => {

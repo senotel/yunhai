@@ -1,12 +1,13 @@
 // Words that may be slipping, every day (#week), and the course that comes with the Replay (#month). The choice of words is made in
 // js/forget.js. A day's list is fixed when it is first looked at, so finishing it means something; tomorrow there is another.
+import { minute, canMinute } from './minute.js';
 import { state, today } from './store.js';
 import { $, D, main, esc, say, token, thumb, dueCards, openSheet, closeSheet } from './core.js';
 import { read1 } from './audio.js';
 import { icon } from './icons.js';
 import { top, tuck } from './ui.js';
-import { dayNum, numKey } from './streak.js';
-import { startDeck } from './deck.js';
+import { dayNum } from './streak.js';
+import { startDeck, brief } from './deck.js';
 import { dayOf, planFor, slipping } from './forget.js';
 import { interests, sizeFor } from './interest.js';
 import { store, wordsOf, shelf, cover, lessonDone, find, likes, mine, split, searches } from './made.js';
@@ -52,26 +53,27 @@ export function reviewWays() {
   const ways = { cards: ['cards', 'Flashcards', cardMin(ks.length)], lesson: ['learn', 'Memory lesson', lessonMin(lessonsFor(ks))] }, [a, b] = lost ? ['lesson', 'cards'] : ['cards', 'lesson'];
   const say2 = w => `<span><b>${ways[w][1]}</b><small class="num">${n} · about ${ways[w][2]} min</small></span>`;
   const s = openSheet(`<h1 class="mid">Review</h1><div class="rways"><button class="btn main wide rvbig" data-w="${a}">${icon(ways[a][0])}${say2(a)}</button>
-    <ul class="nodes"><li><button data-w="${b}"><i class="sq">${icon(ways[b][0])}</i>${say2(b)}${icon('right')}</button></li></ul></div>`);
+    <ul class="nodes"><li><button data-w="${b}"><i class="sq">${icon(ways[b][0])}</i>${say2(b)}${icon('right')}</button></li>${canMinute() ? `<li><button data-w="minute"><i class="sq">${icon('clock')}</i><span><b>One minute</b><small class="num">4 words</small></span>${icon('right')}</button></li>` : ''}</ul></div>`);
   $('.rways', s).onclick = e => {
     const w = e.target.closest('[data-w]')?.dataset.w; if (!w) return; closeSheet();
+    if (w === 'minute') return minute();
     if (w === 'cards') return startDeck(ks);
     const id = 'due' + [...[...ks].sort().join() + today()].reduce((h, c) => (h * 31 + c.codePointAt(0)) >>> 0, 7).toString(36);   // the same words on the same day are the same lesson, so one left half way goes on
     store({ id, auto: 'learn', kind: 'lesson', name: 'Memory lesson', flow: ['keep'], lessons: lessonsFor(ks) }); location.hash = `play.${id}.0`;
   };
 }
-const row = w => `<li><span class="wz">${token(w.w, w.p)}</span><span>${esc(w.g.replace(/\s*\([^)]*\)/g, '') || w.g)}</span>${say(read1(w.w, w.p))}</li>`;
+const row = (w, ws) => `<li><span class="wz">${token(w.w, w.p)}</span><span>${esc(brief(w, ws))}</span>${say(read1(w.w, w.p))}</li>`;
+// One thing at a time: the words that are slipping with their review; when they are safe, whatever else is due, the same number as on Cloud;
+// and only when nothing at all is waiting, the tick and the way on.
 export function weekPage() {
-  const d = slips(), ws = d ? d.ks.map(k => D.byKey[k]).filter(Boolean) : [], n = dayNum(today()), wd = i => 'SMTWTFS'[new Date((n - 6 + i) * 864e5).getUTCDay()], on = i => !!state.days[numKey(n - 6 + i)], cut = Date.now() - 7 * 864e5;
-  const tries = state.log.filter(r => r[1] >= cut && r[3] >= 1 && r[4] !== 'lesson'), right = tries.filter(r => r[2] > 1).length, next = !d ? '' : !d.cards ? 'cards' : !lessonOk(d) ? 'lesson' : '', met = Object.keys(state.cards).some(has), due = owed().length;
+  const d = slips(), next = !d ? '' : !d.cards ? 'cards' : !lessonOk(d) ? 'lesson' : '', due = next ? [] : owed(), ws = (next ? d.ks : due).map(k => D.byKey[k]).filter(Boolean), met = Object.keys(state.cards).some(has), FEW = 6;
   const row1 = (attr, ic, t, more = '') => `<li><button ${attr}><i class="sq">${icon(ic)}</i><span><b>${t}</b></span>${more}</button></li>`, about = m => `<em class="n num">${m} min</em>`;
   const ways = () => (next === 'cards' ? '' : row1('data-s="cards"', d.cards ? 'check' : 'cards', 'Flashcards', about(cardMin(ws.length)))) + (next === 'lesson' ? '' : row1('data-s="lesson"', lessonOk(d) ? 'check' : 'learn', 'Memory lesson', about(lessonMin(lessonsFor(d.ks))))) + [['ear', 'headphones', 'Listen'], ['type', 'keys', 'Type'], ['recall', 'speaking', 'Say']].map(([m, ic, t]) => row1(`data-m="${m}"`, ic, t)).join('');
+  const list = xs => `<ul class="recap card">${xs.map(w => row(w, ws)).join('')}</ul>`;
   main.innerHTML = `<div class="page subp weekpg">${top('Don’t lose these', { back: '#progress' })}
-    ${ws.length ? `${next ? '' : `<p class="wsafe">${icon('check')}Safe for today</p>`}<ul class="recap card">${ws.map(row).join('')}</ul>${tuck('Other ways', `<ul class="nodes">${ways()}</ul>`)}`
-      : met ? `<div class="blank">${icon('check')}<h2>Nothing is slipping today</h2></div>` : `<div class="blank">${icon('learn')}<h2>Learn a few words first</h2></div>`}
-    ${met ? `<h3>Last 7 days</h3><section class="card wsum"><div class="wdots" role="img" aria-label="${plural([...Array(7)].filter((_, i) => on(i)).length, 'day')} studied">${[...Array(7)].map((_, i) => `<i class="${on(i) ? 'on' : ''}">${wd(i)}</i>`).join('')}</div>${tries.length >= 10 ? `<p><b class="num">${right}</b><span class="num">of ${tries.length} remembered</span></p>` : ''}</section>` : ''}
-    ${ws.length ? next ? `<button class="btn main wgo" data-s="${next}">${next === 'cards' ? `Review ${plural(ws.length, 'word')}` : 'Start the lesson'}</button>` : ''
-      : met && due ? `<button class="btn main wgo" data-due>Review ${plural(due, 'word')}</button>` : `<a class="btn main wgo" href="#learn">${met ? 'Go to lessons' : 'Start lesson'}</a>`}</div>`;
+    ${ws.length ? `${list(ws.slice(0, FEW))}${ws.length > FEW ? tuck(`${ws.length - FEW} more`, list(ws.slice(FEW))) : ''}${next ? tuck('Other ways', `<ul class="nodes">${ways()}</ul>`) : ''}`
+      : met ? `<div class="blank wdone">${icon('check')}<h2>Nothing is slipping today</h2></div>` : `<div class="blank">${icon('learn')}<h2>Learn a few words first</h2></div>`}
+    ${ws.length ? `<button class="btn main wgo" ${next ? `data-s="${next}"` : 'data-due'}>${next === 'lesson' ? 'Start the lesson' : `Review ${plural(ws.length, 'word')}`}</button>` : `<a class="btn main wgo" href="#learn">${met ? 'Continue lesson' : 'Start lesson'}</a>`}</div>`;
   $('.weekpg').onclick = e => {
     const b = e.target.closest('[data-s],[data-m],[data-due]'); if (!b) return;
     if ('due' in b.dataset) return reviewWays();

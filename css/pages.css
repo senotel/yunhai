@@ -1,7 +1,7 @@
 /* Pages: Words, Me, and the sheets they open (word, literal translation, display preview, backup) */
 .page{max-width:640px;margin:auto;padding:84px var(--gutter) 130px}
 .fine{font-size:var(--t-sm);color:var(--muted)}
-.hrow{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:30px 4px 10px}.hrow h3{margin:0}.hrow span{font-size:15px;color:var(--muted)}
+.hrow{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:30px 4px 10px}.hrow h3{margin:0}.hrow span{font-size:14px;color:var(--muted)}
 
 /* ---------- Words: search ---------- */
 .search{display:flex;align-items:center;gap:10px;height:52px;padding:0 4px 0 17px;border-radius:var(--r-full);background:var(--fill);margin-bottom:12px;color:var(--muted);cursor:text;transition:background var(--d-fast),box-shadow var(--d-fast)}
@@ -13,16 +13,16 @@
 .clr{width:44px;height:44px;display:grid;place-items:center;flex:none;border-radius:50%}.clr .ic{width:22px;height:22px;padding:6px;border-radius:50%;background:var(--fill2);color:var(--ink2);transition:transform var(--d-base) var(--spring-soft)}.clr.dn .ic{transform:scale(.86);transition-duration:var(--d-press)}
 /* recent words, or things to try */
 .starts{display:flex;align-items:center;gap:8px;margin:14px calc(-1*var(--gutter)) 0;padding:2px var(--gutter);overflow-x:auto;scrollbar-width:none}.starts::-webkit-scrollbar{display:none}
-.starts span{flex:none;margin:0 6px 0 4px;font-size:15px;font-weight:500;color:var(--muted)}
+.starts span{flex:none;margin:0 6px 0 4px;font-size:14px;font-weight:500;color:var(--muted)}
 .starts button{flex:none;min-height:44px;padding:0 16px;border-radius:var(--r-full);background:var(--card);box-shadow:var(--sh-1);font-size:var(--t-md);transition:transform var(--d-base) var(--spring-soft)}.starts button.dn{transform:scale(.95);transition-duration:var(--d-press)}
-.tot{margin:16px 4px 8px;color:var(--muted);font-size:15px}
+.tot{margin:16px 4px 8px;color:var(--muted);font-size:14px}
 /* the list follows the thumb: it comes in from the side the highlight is moving toward */
 .wres.f{animation:resf var(--d-base) var(--ease)}.wres.b{animation:resb var(--d-base) var(--ease)}
 @keyframes resf{from{opacity:0;transform:translateX(16px)}}@keyframes resb{from{opacity:0;transform:translateX(-16px)}}
 .wl li+li{box-shadow:none;background:linear-gradient(var(--line),var(--line)) 16px 0/100% .5px no-repeat}
 .wl .go{min-height:64px;gap:12px;padding-right:4px}
 .wl .wz{min-width:3.7em}.wl .face{align-items:flex-start;padding:0}.wl .face small{margin-inline:0!important}
-.wl .g{color:var(--ink2);font-size:15px;line-height:1.3;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.wl .g{color:var(--ink2);font-size:14px;line-height:1.3;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
 .wl li>.star::after{content:'';position:absolute;inset:-5px}.wl li>.star{position:relative;width:40px;height:40px;min-height:40px;margin:0 12px 0 6px}.wl .star .ic{width:20px;height:20px;color:inherit}
 .wl mark{background:none;color:var(--ink);font-weight:500;text-decoration:underline 2px var(--tint);text-underline-offset:3px;text-decoration-skip-ink:none}.wl b mark{color:var(--tint);font-weight:400;text-decoration:none}
 .blank{display:grid;justify-items:center;gap:6px;padding:36px 8px 12px;text-align:center}.blank>.ic{width:44px;height:44px;margin-bottom:10px;color:var(--faint)}.blank h2{font-size:var(--t-lg);overflow-wrap:anywhere}.blank p{color:var(--muted);max-width:32ch;text-wrap:balance}.blank p:empty{display:none}.blank .btn{margin-top:12px}
@@ -40,7 +40,7 @@
 .wpic{margin-inline:0;margin-bottom:0}.wpic .photo{margin-bottom:14px}
 .ctree+.ctree{margin-top:14px;padding-top:14px;border-top:.5px solid var(--line)}
 .chr{display:flex;align-items:center;gap:14px;line-height:1.3}.chr b{flex:none;width:52px;height:52px;display:grid;place-items:center;border-radius:var(--r-sm);background:var(--fill);font:400 28px/1 var(--zh)}.chr small{display:block;font-size:var(--t-sm);color:var(--muted)}
-.parts{position:relative;display:grid;gap:8px;margin:8px 0 0 25.5px;padding-left:26px;border-left:1px solid var(--line)}.chr.sm{gap:12px;color:var(--ink2)}.chr.sm b{width:40px;height:40px;font-size:21px;color:var(--ink)}.chr.sm::before{content:"";position:absolute;left:0;width:18px;border-top:1px solid var(--line)}
+.parts{position:relative;display:grid;gap:8px;margin:8px 0 0 25.5px;padding-left:26px;border-left:1px solid var(--line)}.chr.sm{gap:12px;color:var(--ink2)}.chr.sm b{width:40px;height:40px;font-size:20px;color:var(--ink)}.chr.sm::before{content:"";position:absolute;left:0;width:18px;border-top:1px solid var(--line)}
 .late{animation:late var(--d-base) var(--ease)}@keyframes late{from{opacity:0;transform:translateY(8px)}}
 .wlib .seg{margin:0 0 14px}.wlib .wmore,.wuse{margin-top:14px}.wuse .ic{opacity:.25}.wuse[aria-pressed=true]{background:var(--ink);color:var(--paper)}.wuse[aria-pressed=true] .ic{opacity:1}
 .word .from{margin-top:22px;text-align:center}
@@ -50,12 +50,12 @@
 /* ---------- Me ---------- */
 .page.me{padding-top:max(10px,env(safe-area-inset-top))}
 .mtop{position:relative;z-index:2;display:flex;justify-content:space-between;height:46px;margin:0 -4px;pointer-events:none}.mtop a{pointer-events:auto;font-size:20px}.mtop a.dn{transform:scale(.92);transition-duration:var(--d-press)}
-.mwho{display:grid;justify-items:center;text-align:center;margin:-38px 0 22px}.mwho h1{margin-top:12px;overflow-wrap:anywhere}.mwho p{margin-top:4px;font-size:15px;color:var(--muted)}
+.mwho{display:grid;justify-items:center;text-align:center;margin:-38px 0 22px}.mwho h1{margin-top:12px;overflow-wrap:anywhere}.mwho p{margin-top:4px;font-size:14px;color:var(--muted)}
 .avatar{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:50%;background:var(--tone,#48484a);color:#fff;font:500 19px/1 Geist,var(--zh);font-style:normal;box-shadow:inset 0 1px 0 #ffffff38,inset 0 -6px 10px -6px #0000004d}.avatar .ic{width:54%;height:54%;opacity:.92}
 .avatar.big{width:76px;height:76px;font-size:32px;letter-spacing:-.02em}
 .bar{height:6px;border-radius:var(--r-full);background:var(--fill2);overflow:hidden;margin:6px 14px 0}.bar i{display:block;height:100%;border-radius:inherit;background:var(--ink);animation:fill .9s var(--ease) .1s backwards}@keyframes fill{from{transform:translateX(-101%)}}@keyframes rise{from{transform:scaleY(0)}}
-.note{margin:10px 14px 0;font-size:var(--t-xs);color:var(--ink2)}.me .mdate{margin:12px 0 0}.me .mdate .ic{width:15px;height:15px}
-.hrow .more{display:flex;align-items:center;gap:4px;min-height:44px;margin:-12px -6px -12px 0;padding:0 6px;font-size:15px;color:var(--muted);border-radius:var(--r-sm)}.hrow .more .ic{width:11px;height:11px}.hrow .more.dn{color:var(--ink)}
+.note{margin:10px 14px 0;font-size:var(--t-xs);color:var(--ink2)}
+.hrow .more{display:flex;align-items:center;gap:4px;min-height:44px;margin:-12px -10px -12px 0;padding:0 10px;font-size:16px;font-weight:500;color:var(--ink);transition:scale var(--d-base) var(--spring-soft);border-radius:var(--r-sm)}.hrow .more .ic{width:11px;height:11px}.hrow .more.dn{scale:.92;transition-duration:var(--d-press)}
 /* medals: a coin is a photograph in a struck ring. Gold and colour once earned; before that the ring fills as the chapter does */
 .coin{position:relative;display:block;aspect-ratio:1;width:100%;border-radius:50%;isolation:isolate}
 .coin::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(var(--ink) calc(var(--p)*1turn),var(--fill2) 0);-webkit-mask:radial-gradient(closest-side,#0000 calc(100% - 2.5px),#000 calc(100% - 2px));mask:radial-gradient(closest-side,#0000 calc(100% - 2.5px),#000 calc(100% - 2px))}
@@ -67,14 +67,14 @@
 .coin svg{display:none}
 .mwrap{padding:6px 14px 6px}
 .mrow{padding:14px 0 10px}.mrow+.mrow{border-top:.5px solid var(--line)}.mrow.far{display:none}.mwrap.all .mrow.far{display:block;animation:late var(--d-base) var(--ease)}
-.mrow p{display:flex;align-items:baseline;gap:8px;margin:0 4px 10px;font-size:15px;line-height:1.3}.mrow p b{font-weight:500;flex:none}.mrow p span{flex:1;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mrow p em{font-style:normal;font-size:var(--t-xs);color:var(--muted);flex:none}
+.mrow p{display:flex;align-items:baseline;gap:8px;margin:0 4px 10px;font-size:16px;line-height:1.3}.mrow p b{font-weight:500;flex:none}.mrow p span{flex:1;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mrow p em{font-style:normal;font-size:var(--t-xs);color:var(--muted);flex:none}
 .medals{display:grid;grid-template-columns:repeat(6,1fr);gap:0 2px}
 .medals button{display:grid;justify-items:center;gap:5px;padding:5px 3px 3px;min-height:44px;border-radius:var(--r-sm);transition:transform var(--d-base) var(--spring-soft)}.medals button.dn{transform:scale(.9);transition-duration:var(--d-press)}
 .medals .coin{max-width:52px}.medals small{font-size:var(--t-xs);line-height:1.3;color:var(--muted)}.medals button:has(.on) small{color:var(--ink);font-weight:500}
-.mall{margin:2px 0 6px}.mall .t2,.mwrap.all .mall .t1{display:none}.mwrap.all .mall .t2{display:inline}
+.mall .t2,.mall[aria-expanded=true] .t1{display:none}.mall[aria-expanded=true] .t2{display:inline}
 /* follows the scroll while the long list is open */
 .mless{display:none;position:sticky;bottom:calc(max(14px,env(safe-area-inset-bottom)) + 72px);z-index:5;justify-content:center;height:0;pointer-events:none}.mwrap.all .mless{display:flex}
-.mless button{position:relative;display:flex;align-items:center;gap:8px;height:44px;margin-top:-44px;padding:0 18px 0 15px;border-radius:var(--r-full);font-size:15px;font-weight:500;pointer-events:auto;transition:transform var(--d-base) var(--spring-soft)}.mless button.dn{transform:scale(.95);transition-duration:var(--d-press)}.mless .ic{width:13px;height:13px}
+.mless button{position:relative;display:flex;align-items:center;gap:8px;height:44px;margin-top:-44px;padding:0 18px 0 15px;border-radius:var(--r-full);font-size:16px;font-weight:500;pointer-events:auto;transition:transform var(--d-base) var(--spring-soft)}.mless button.dn{transform:scale(.95);transition-duration:var(--d-press)}.mless .ic{width:13px;height:13px}
 .mfoot{margin:12px 6px 0;text-align:center}
 /* a medal held up close */
 .msheet{display:grid;justify-items:center;text-align:center;padding:14px 0 6px}
@@ -83,12 +83,12 @@
 .coin.xl text{font:500 9.5px Geist,sans-serif;fill:var(--muted);dominant-baseline:middle}.coin.xl.on text{fill:#4a3206}
 .coin.xl:not(.on)::after{content:"";position:absolute;inset:16.5%;border-radius:50%;box-shadow:0 0 0 .5px var(--line)}
 .coin.xl.on .photo{box-shadow:0 0 0 1.5px #5d411080,0 0 0 4px #fff1c259}
-.mk{font-size:15px;font-weight:500;color:var(--muted)}.msheet h1{margin-top:2px;font-size:var(--t-xl)}.mz{margin-top:4px;font:400 var(--t-lg)/1.3 var(--zh);color:var(--ink2)}
+.mk{font-size:14px;font-weight:500;color:var(--muted)}.msheet h1{margin-top:2px;font-size:var(--t-xl)}.mz{margin-top:4px;font:400 var(--t-lg)/1.3 var(--zh);color:var(--ink2)}
 .ms{margin-top:14px;font-weight:500}.msheet .bar{width:min(240px,70%);margin:10px 0 0}.msheet .fine{margin-top:12px;max-width:34ch;text-wrap:balance}
 /* a word: put it in one of your sets */
 .toset{display:grid;justify-items:center;margin-top:16px}.toset .tsopen .ic{width:14px;height:14px}
 .tsets{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;width:100%;margin-top:12px;animation:late var(--d-base) var(--ease)}
-.chip2{display:inline-flex;align-items:center;gap:7px;min-height:44px;max-width:100%;padding:0 16px;border-radius:var(--r-full);background:var(--fill);font-weight:500;font-size:15px;transition:background var(--d-fast),color var(--d-fast),transform var(--d-base) var(--spring-soft)}.chip2.dn{transform:scale(.95);transition-duration:var(--d-press)}
+.chip2{display:inline-flex;align-items:center;gap:7px;min-height:44px;max-width:100%;padding:0 16px;border-radius:var(--r-full);background:var(--fill);font-weight:500;font-size:16px;transition:background var(--d-fast),color var(--d-fast),transform var(--d-base) var(--spring-soft)}.chip2.dn{transform:scale(.95);transition-duration:var(--d-press)}
 .chip2 .ic{width:0;height:14px;opacity:0;transition:width var(--d-base) var(--ease),opacity var(--d-fast)}.chip2[aria-pressed=true]{background:var(--ink);color:var(--paper)}.chip2[aria-pressed=true] .ic{width:14px;opacity:1}
 .tsnew{display:flex;gap:8px;width:100%;margin-top:4px}.tsnew input{flex:1;height:44px;padding:0 16px;border:0;border-radius:var(--r-full);background:var(--fill);outline:0;font-size:var(--t-base)}.tsnew input:focus-visible{box-shadow:0 0 0 2px var(--ink)}.tsnew input::placeholder{color:var(--muted);opacity:1}
 /* backup sheet */
@@ -124,3 +124,5 @@ textarea{display:block;width:100%;border:0;border-radius:var(--r-md);padding:14p
 /* the first line of every tab stands at the same height */
 .page.chub,.page.disc:has(>.ztop){padding-top:calc(max(10px,env(safe-area-inset-top)) + 14px)}
 .sect1{flex:1;font-size:var(--t-lg);font-weight:500;padding-left:4px}
+
+.hrow h3 small{margin-left:8px;font-size:var(--t-sm);font-weight:400}

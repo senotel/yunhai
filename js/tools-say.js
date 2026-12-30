@@ -8,7 +8,7 @@ import { isPunct } from './exercises.js';
 import * as speech from './speech.js';
 import { scoreCard } from './word-score.js';
 import { $, esc, seg, line, plain, tones } from './core.js';
-import { T, keep, R, page, setRedraw, sentences, level, hear, speedBtn, notice, loading, failed, round, index, IX, setKey, held } from './tools-kit.js';
+import { T, keep, R, page, setRedraw, sentences, level, hear, notice, loading, failed, round, index, IX, setKey, held } from './tools-kit.js';
 import { draw, toneKey, hardest } from './tools-level.js';
 import { toneSvg } from './tone-shape.js';
 
@@ -21,7 +21,7 @@ const shapes = s => `<div class="tsay" lang="zh-CN">${s.t.map((t, i) => { if (is
 export async function speakPage() {
   setRedraw(speakPage);
   const mode = MODES.some(m => m[0] === T.mode.speak) ? T.mode.speak : 'read';
-  const box = page('tspeak', 'Speaking', '', { topic: true }), t = R.n;
+  const box = page('tspeak', 'Speaking', '', { topic: true, speed: true }), t = R.n;
   box.innerHTML = `${seg('Kind of practice', 'tmode', MODES, mode)}<div class="tstage"></div>`;
   $('[data-o=tmode]', box).onclick = e => { const b = e.target.closest('[data-v]'); if (b && b.dataset.v !== T.mode.speak) { T.mode.speak = b.dataset.v; keep(); setTimeout(speakPage, 160); } };
   const stage = $('.tstage', box); loading(stage);
@@ -54,7 +54,7 @@ function one(mode, x, el, answer, scores) {
   el.innerHTML = `<h2 class="task">${TASK[mode]}</h2>
     ${x.q ? `<div class="tqa"><div>${line(x.q, { mark: -1 })}<p class="en">${esc(x.q.e)}</p></div><button class="say" data-say="${esc(plain(x.q))}" aria-label="Hear the question">${icon('sound')}</button></div><p class="tcue">Think of your answer, then see one you can use and say it.</p>` : ''}
     <div class="tcard${hidden ? ' covered' : ''}"><div class="tline">${x.q ? line(x.s, { mark: -1 }) : shapes(x.s)}</div><p class="en">${esc(x.s.e)}</p>${hidden ? `<button class="tpeek">${icon('eye')}${x.q ? 'Show an answer' : 'Show the words'}</button>` : ''}</div>
-    <div class="thear flat"><button class="round tplay" aria-label="Hear the model">${icon('sound')}</button><button class="tslow">Slow</button>${speedBtn()}</div>
+    <div class="thear flat"><button class="round tplay" aria-label="Hear the model">${icon('sound')}</button><button class="tslow">Slow</button></div>
     <div class="tmicw"><button class="tmic" aria-label="Start speaking"><i></i>${icon('speaking')}</button><p class="tstate" aria-live="polite">Tap and say it</p></div>
     <div class="tres" aria-live="polite"></div>`;
   const play = slow => hear(text, x.th, slow);

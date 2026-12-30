@@ -152,12 +152,14 @@ addEventListener('pointermove', e => {
   if (!drag) return; const { g } = drag;
   if (!drag.on && Math.abs(e.clientX - drag.x) < 10) return;
   drag.on = true; g.dataset.drag = '';
-  const all = [...g.children], i = all.findIndex(c => e.clientX < c.getBoundingClientRect().right);
-  const k = i < 0 ? all.length - 1 : i; if (k !== at(g)) sfx('tick'); glide(g, k); delete g.dataset.dir;
+  const r = drag.r ||= g.getBoundingClientRect(), n = g.children.length, cell = (r.width - 8) / n, raw = (e.clientX - r.left - 4) / cell - .5, top = n - 1;
+  drag.gap ??= drag.from - raw; drag.gap *= .72;   // the first grab closes its gap in a few moves, then the thumb is under the finger itself
+  const p = raw + drag.gap, f = p < 0 ? p * .22 : p > top ? top + (p - top) * .22 : p, k = Math.max(0, Math.min(top, Math.round(f)));   // past either end it resists
+  if (k !== at(g)) { sfx('tick'); was.set(g, k); } delete g.dataset.dir; g.style.setProperty('--i', f.toFixed(3));
 }, { passive: true });
 const drop = e => {
   if (!drag) return; const { g, on, from } = drag; drag = null; if (!on) return;
-  delete g.dataset.drag; const i = at(g), el = g.children[i];
+  delete g.dataset.drag; const i = at(g), el = g.children[i]; g.style.setProperty('--i', i);
   if (e.type === 'pointercancel') return glide(g, from);
   // the browser may or may not send its own click after a drag: swallow it and send exactly one
   const kill = c => { if (c.isTrusted) { c.stopPropagation(); c.preventDefault(); } };

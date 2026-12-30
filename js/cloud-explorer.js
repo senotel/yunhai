@@ -1,13 +1,15 @@
 // Cloud's Explorer: for a word, the words beside it. How near-synonyms differ in use (hand-written, with an example each),
-// words close in meaning, opposites, and words built with the same character. What is not recorded is not shown.
+// first of all; then words close in meaning, opposites, and words built with the same character. What is not recorded is not shown.
 import { stop, read1 } from './audio.js';
 import { icon } from './icons.js';
-import { top } from './ui.js';
+import { top, tuck } from './ui.js';
 import { $, main, esc, say, hidePop } from './core.js';
 import { quick } from './dictionary.js';
 import { loadLex, levelName } from './cloud-lex.js';
 import { explore, find, groupsByLevel } from './cloud-explore.js';
 import { zline, lv } from './cloud-ui.js';
+import { duo, seek } from './cloud-dict.js';
+import { course } from './camp.js';
 
 let DATA = null, P = null;
 const get = u => fetch(u).then(r => { if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); });
@@ -17,6 +19,15 @@ const href = w => '#cloud.explorer.' + encodeURIComponent(w);
 const ui = { q: '' };
 const fail = again => { $('.xres').innerHTML = '<div class="card tfail"><p>The Explorer did not load. Check your connection.</p><button class="btn main small">Try again</button></div>'; $('.xres button').onclick = again; };
 const row = x => `<li><a class="go" href="${href(x.w)}"><span class="wz"><span class="face" lang="zh-CN"><small>${esc(x.p)}</small><b>${esc(x.w)}</b></span></span><span class="g">${esc(x.g)}</span>${lv(x.lv < 8 ? x.lv : 0)}</a></li>`;
+
+const sets = gs => `<ul class="nodes xsets">${gs.map(g => `<li><a href="${href(g.w[0].w)}"><span lang="zh-CN">${g.w.map(x => `<b>${esc(x.w)}</b>`).join('')}</span><em>${apart(g.w).map((x, i, a) => `<i>${esc(x)}${i < a.length - 1 ? ' ·&nbsp;' : ''}</i>`).join('')}</em>${icon('right')}</a></li>`).join('')}</ul>`;
+
+// every comparison of one level
+function level(n) {
+  main.innerHTML = `<div class="page subp cl tin cdict cex">${top(levelName(n), { back: '#cloud.explorer' })}<div class="xres"></div></div>`;
+  const paint = () => load().then(d => { const b = $('.xres'); if (b) b.innerHTML = sets(groupsByLevel(d).find(x => x[0] === n)?.[1] || []); }, () => $('.xres') && fail(paint));
+  paint();
+}
 
 function home() {
   main.innerHTML = `<div class="page subp cl tin cdict cex">${top('Word Explorer', { back: '#cloud' })}
@@ -29,15 +40,16 @@ function home() {
     let d; try { d = await load(); } catch { return fail(paint); }
     if (t !== turn || !res.isConnected) return;
     if (!q) {
-      res.innerHTML = `<div class="ctry xtry"><span>Try</span><div class="ctryrow">${['高兴', '经验', '突然', '帮助', '简单'].map(w => `<a href="${href(w)}" lang="zh-CN">${w}</a>`).join('')}</div></div>
-        
-        <h2 class="xh2">Often confused</h2>
-        ${groupsByLevel(d).map(([n, gs]) => `<h3>${levelName(n)}</h3><ul class="nodes xsets">${gs.map(g => `<li><a href="${href(g.w[0].w)}"><span lang="zh-CN">${g.w.map(x => `<b>${esc(x.w)}</b>`).join('')}</span><em>${apart(g.w).map((x, i, a) => `<i>${esc(x)}${i < a.length - 1 ? ' ·&nbsp;' : ''}</i>`).join('')}</em>${icon('right')}</a></li>`).join('')}</ul>`).join('')}`;
+      // a few of the learner's own level (or the nearest there is); every level has its page behind its row
+      const all = groupsByLevel(d), me = course().level, near = [...all].sort((a, b) => Math.abs(a[0] - me) - Math.abs(b[0] - me))[0];
+      res.innerHTML = `<h3>Often confused</h3>${sets(near[1].slice(0, 5))}
+        <h3>Browse by level</h3><ul class="nodes dlv">${all.map(([n, gs]) => `<li><a href="#cloud.explorer.lv${n}"><span><b>${levelName(n)}</b></span><em class="n">${gs.length}</em>${icon('right')}</a></li>`).join('')}</ul>`;
       return;
     }
     const hits = find(q, d);
     res.innerHTML = hits.length ? `<ul class="nodes wl dhits">${hits.map(row).join('')}</ul>`
       : `<div class="blank">${icon('search')}<h2>Nothing recorded for “${esc(q)}” yet</h2><p>The Explorer shows a word once it has neighbors to compare.</p><a class="btn" href="#cloud.dictionary">Look it up in the Dictionary</a></div>`;
+    const up = $('.blank .btn', res); if (up) up.onclick = () => seek(q);
   };
   input.addEventListener('input', paint);
   $('.clr').onclick = () => { input.value = ''; paint(); input.focus(); };
@@ -54,22 +66,21 @@ function word(w) {
   const paint = async () => {
     let d; try { d = await load(); } catch { return fail(paint); }
     if (!res.isConnected) return;
-    const r = explore(w, d), sec = (title, list) => list.length ? `<h3>${title}</h3><ul class="nodes wl">${list.map(row).join('')}</ul>` : '';
-    const group = g => `<section class="xgroup"><h3>How they differ</h3><p class="xtip">${esc(g.tip)}</p>
+    const r = explore(w, d), rows = l => `<ul class="nodes wl">${l.map(row).join('')}</ul>`, few = l => l.length > 5 ? 4 : 5,   // never a button for a single word
+      sec = (title, l) => l.length ? `<h3>${title}</h3>${rows(l.slice(0, few(l)))}${l.length > few(l) ? tuck(`${l.length - 4} more`, rows(l.slice(4)), 'dmo') : ''}` : '';
+    const group = g => `<section class="xgroup"><h3>How they differ</h3><div class="xpane"><p class="xtip">${esc(g.tip)}</p>
       ${g.w.map(x => `<article class="xw${x.w === r.w ? ' on' : ''}"><header><span class="face" lang="zh-CN"><small>${esc(x.p)}</small><b>${esc(x.w)}</b></span><span class="xg">${esc(x.g)}</span>${x.w === r.w ? '' : `<a class="ib" href="${href(x.w)}" aria-label="Explore ${esc(x.w)}">${icon('right')}</a>`}</header>
-        <p class="xu">${esc(x.u)}</p><div class="dsent"><div>${zline(x.x.t, x.x.p, { cls: 'm', mark: x.x.i >= 0 ? [x.x.i] : [] })}<p class="en">${esc(x.x.e)}</p></div>${say(x.x.t.join(''), 'Listen')}</div></article>`).join('')}</section>`;
+        <p class="xu">${esc(x.u)}</p><div class="dsent"><div>${zline(x.x.t, x.x.p, { cls: 'm', mark: x.x.i >= 0 ? [x.x.i] : [] })}<p class="en">${esc(x.x.e)}</p></div>${say(x.x.t.join(''), 'Listen')}</div></article>`).join('')}</div></section>`;
     const nothing = !r.groups.length && !r.syn.length && !r.ant.length;
-    const mates = [...new Map(r.groups.flatMap(g => g.w).filter(x => x.w !== r.w).map(x => [x.w, { w: x.w, p: x.p, g: x.g, lv: d.lex?.get(x.w)?.lv || 0 }])).values()], same = [...mates, ...r.syn];
     res.innerHTML = `<div class="cin"><header class="dhead xhead"><p class="py">${esc(r.p)}</p><h1 lang="zh-CN">${esc(r.w)}</h1><p class="xmean">${esc(r.g)}</p><div class="dmeta">${lv(r.lv)}${say(read1(r.w, r.p), 'Listen')}</div></header>
-      ${sec('The same idea', same)}
+      ${r.groups.map(group).join('')}
+      ${sec('The same idea', r.syn)}
       ${sec('The opposite', r.ant)}
       ${sec('Built with the same character', r.family)}
       ${nothing && !r.family.length ? '<p class="xnone">Nothing is recorded for this word yet.</p>' : ''}
-      ${r.groups.map(group).join('')}
-      <ul class="nodes dlinks"><li><a href="#cloud.pronunciation.${encodeURIComponent(r.w)}"><span><b>How do I say it correctly?</b></span>${icon('right')}</a></li></ul>
-      <a class="btn wide xdict" href="#cloud.dictionary.${encodeURIComponent(r.w)}">Open ${esc(r.w)} in the Dictionary</a>
+      ${duo([['dictionary.' + encodeURIComponent(r.w), 'book', 'Dictionary'], ['pronunciation.' + encodeURIComponent(r.w), 'speaking', 'Say it']], 'last')}
       </div>`;
   };
   paint();
 }
-export function explorerPage(rest = '') { let w = Array.isArray(rest) ? rest[0] || '' : String(rest || ''); try { w = decodeURIComponent(w); } catch {} return w ? word(w) : home(); }
+export function explorerPage(rest = '') { let w = Array.isArray(rest) ? rest[0] || '' : String(rest || ''); try { w = decodeURIComponent(w); } catch {} return /^lv\d$/.test(w) ? level(+w[2]) : w ? word(w) : home(); }

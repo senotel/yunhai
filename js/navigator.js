@@ -10,9 +10,10 @@ import { sfx } from './sfx.js';
 import { speak, stop, everyVoice } from './audio.js';
 import { $, $$, main, esc, starBtn, D } from './core.js';
 import { pickDate, pickChoice, dateText } from './pickers.js';
-import { COURSES, courseOf, choose, picture, made } from './paths.js';
+import { COURSES, courseOf, choose, made } from './paths.js';
 import { tuck } from './ui.js';
 import { settled } from './settle.js';
+import { dates, put } from './calendar.js';
 import * as M from './navigator-mind.js';
 import { FIRST } from './navigator-first.js';
 
@@ -24,6 +25,15 @@ let bank = { w: FIRST, s: {}, g: {}, a: [] }, asked = null;
 const loadBank = () => asked ||= fetch('data/navigator.json', { signal: AbortSignal.timeout?.(20000) }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(b => { bank = b; V.heard = new Set(b.a); }).catch(() => { asked = null; });
 const V = { at: '', ask: {}, s: null, used: new Set(), miss: [], tally: {}, q: null, n: 0 };
 const saved = () => state.opt.nav || null, keep = x => setOption('nav', { ...(saved() || {}), ...x });
+// The day to arrive is one of the learner's own dates (js/calendar.js), so Me counts down to it too. Until one is chosen here, the next exam in
+// the calendar is that day; `any` keeps it empty once it was cleared.
+const NAVD = 'nav', ownDay = () => { const e = state.dates[NAVD]; return e && !e.gone && e.d >= today() ? e : null; };
+const byDay = () => ownDay()?.d || (saved()?.any ? '' : (saved()?.by >= today() ? saved().by : '') || dates().find(e => e.kind === 'exam' && e.d >= today())?.d || '');
+function setDay(d, name) { const e = ownDay(); if (d) put({ ...(e || { id: NAVD, kind: 'own' }), d, name }); else if (e) put({ ...e, gone: 1 }); keep({ by: '', any: d ? 0 : 1 }); }
+// a goal or course changed on the way renames the date it set
+const named = () => { if (ownDay()) setDay(byDay(), R().g?.name || 'Your goal'); };
+// someone who knows a few words is never called Zero
+const lvText = (lv, words) => M.passed(lv) < 1 && words ? 'Just started' : M.levelText(M.passed(lv));
 
 /* ---------- the dial ---------- */
 const A0 = -112, A1 = 112, ang = v => A0 + (A1 - A0) * Math.max(0, Math.min(M.TOP, v)) / M.TOP;
@@ -134,21 +144,22 @@ function begin() {
   return { c, S, later: want.id !== c.id ? `Later: ${want.name}` : own.live ? '' : `${own.name} is being made`, ...at };
 }
 const laterLine = b => b.later ? `<p class="cosoon">${esc(b.later)}</p>` : '';
+const startLine = b => `${esc(b.c.name)} · ${esc(b.S.name)}, Chapter ${b.n}`;
 function depart(b) { choose(b.c.id); if (b.c.id === 'summit') toStage(b.S.camp ? 1 : 5); setOption('from', b.id); keep({ on: Date.now() }); sfx('unit'); go('learn', { fresh: true }); const id = D.unit[b.id] && nextStop(); if (id) go(id); }   // the lesson opens; Back from it is Learn
-const beginCard = (b, act) => `<${act ? 'button' : 'div'} class="ncourse nbeg"><img src="${picture(b.c)}" alt=""><span><small>Start here</small><b>${esc(b.c.name)} · ${esc(b.S.name)}</b><i>Chapter ${b.n}${b.name ? ` · ${esc(b.name)}` : ''}</i></span></${act ? 'button' : 'div'}>`;
 
 /* ---------- where you stand ---------- */
 async function result() {
   const come = chapters();
-  const lv = V.lv, words = M.wordsAt(lv), n = M.passed(lv), from = { ...now }; const T = Object.entries(V.tally);
+  const lv = V.lv, words = M.wordsAt(lv), from = { ...now }; const T = Object.entries(V.tally);
   keep({ lv: +lv.toFixed(2), words, t0: Date.now(), why: V.ask.why, c: null, want: '', ts: T });
-  screen('result', `${dial('<small>You are at</small><b class="nlvl"></b><span class="nwords num"></span>')}
-    <div class="nres"><div class="nrec"></div>${T.length ? `<ul class="nskill">${T.map(([k, [a, b]]) => `<li><span>${k}</span><i style="--p:${a / b}"></i><em class="num">${a} of ${b}</em></li>`).join('')}</ul>` : ''}${V.miss.length ? `<button class="btn wide nmiss">Words to look at<em class="num">${V.miss.length}</em></button>` : ''}</div>`, { back: false });
+  const told = T.length || V.miss.length ? tuck('Your answers', `${T.length ? `<ul class="nskill">${T.map(([k, [a, b]]) => `<li><span>${k}</span><i style="--p:${a / b}"></i><em class="num">${a} of ${b}</em></li>`).join('')}</ul>` : ''}${V.miss.length ? `<button class="btn wide nmiss">Words to look at<em class="num">${V.miss.length}</em></button>` : ''}`, 'ntold') : '';
+  screen('result', `${dial('<small>Your level</small><b class="nlvl"></b><span class="nwords num"></span>')}
+    <div class="nres"><div class="nrec"></div>${told}</div>`, { back: false });
   first(); await come; if (V.at !== 'result') return; const b = begin();
-  $('.nrec').innerHTML = `${beginCard(b)}<button class="btn main wide ngo1">Start lesson</button><button class="btn wide nnext">Goal and date</button>${laterLine(b)}`;
+  $('.nrec').innerHTML = `<p class="nfrom"><small>Start here</small>${startLine(b)}</p><button class="btn main wide ngo1">Start lesson</button><button class="nlink nnext">Goal and date</button>`;
   $('.ngo1').onclick = () => depart(b); const nx = $('.nnext'); if (nx) nx.onclick = way; const m = $('.nmiss'); if (m) m.onclick = missed;
-  Object.assign(now, from); set(now.v, now.w); const L = $('.nlvl'), W = $('.nwords'); L.textContent = M.levelText(n);
-  await move(lv, .02, 1500, e => { W.textContent = words ? `about ${Math.round(words * e / 10) * 10 || 0} words` : 'The best place to start'; });
+  Object.assign(now, from); set(now.v, now.w); const L = $('.nlvl'), W = $('.nwords'); L.textContent = lvText(lv, words); L.classList.toggle('nlong', L.textContent.length > 8);
+  await move(lv, .02, 1500, e => { W.textContent = words ? `about ${Math.round(words * e / 10) * 10 || 0} words` : 'A fresh start'; });
   $('.n-result')?.classList.add('set'); if (words) W.textContent = `about ${words.toLocaleString('en')} words`; sfx('unit'); try { navigator.vibrate?.([10, 50, 18]); } catch { /* not allowed here */ }
 }
 async function missed() {
@@ -160,39 +171,39 @@ async function missed() {
 // a way saved on a course that has no lessons yet goes on with the one that has, and the wish is kept
 const best = gs => (gs[Math.min(gs.length - 1, 1)] || gs[0])?.i ?? null;
 const R = () => { const s = saved(), a = courseOf(s.c), c = openTo(a, s.words), gs = M.goals(c, s.words); const g = (c === a && gs.find(x => x.i === s.g)) || gs.find(x => x.i === best(gs)) || null; return { s, c, gs, g }; };
-function first() { const s = saved(), want = courseOf(M.fits(s.why, s.min || 30)), c = openTo(want, s.words); keep({ c: c.id, want: want.id, g: best(M.goals(c, s.words)), min: s.min || 30, by: '' }); }
+function first() { const s = saved(), want = courseOf(M.fits(s.why, s.min || 30)), c = openTo(want, s.words); keep({ c: c.id, want: want.id, g: best(M.goals(c, s.words)), min: s.min || 30 }); }
 const when = d => { const t = new Date(Date.now() + d * DAY); return d > 330 ? t.toLocaleDateString('en-US', { month: 'long', year: 'numeric' }) : t.toLocaleDateString('en-US', { month: 'long', day: 'numeric' }); };
+// short enough for half a row: the day while it is near, the month when it is far
+const soon = k => new Date(k + 'T12:00').toLocaleDateString('en-US', Date.parse(k) - Date.now() > 330 * DAY ? { month: 'short', year: 'numeric' } : { month: 'short', day: 'numeric' });
 function way() {
   const { s, c, gs, g } = R(); if (s.c !== c.id) { keep({ c: c.id, want: s.want || s.c, g: g.i }); return way(); }
-  const b = begin(), i = M.EFFORT.indexOf(s.min), more = COURSES.filter(x => openTo(x, s.words) === x && M.goals(x, s.words).length); if (!CAMPD) chapters().then(() => { if (CAMPD && V.at === 'way') way(); });
+  const by = byDay(), b = begin(), i = M.EFFORT.indexOf(s.min), more = COURSES.filter(x => openTo(x, s.words) === x && M.goals(x, s.words).length); if (!CAMPD) chapters().then(() => { if (CAMPD && V.at === 'way') way(); });
   screen('way', `<h1 class="nwt">Your way</h1><p class="narr"><small>You arrive</small><b></b><span></span></p>
     <div class="neff" role="slider" tabindex="0" aria-label="Time a day" aria-valuemin="0" aria-valuemax="${M.EFFORT.length - 1}" style="--i:${Math.max(0, i)};--m:${M.EFFORT.length - 1}"><b class="num"></b><div class="nef"><i class="nel"></i>${M.EFFORT.map((_, k) => `<u style="--k:${k}"></u>`).join('')}</div></div>
-    <div class="nset"><button class="btn ngoal"><small>Goal</small><b>${esc(g.name)}</b>${icon('down')}</button><button class="btn nby"><small>Arrive by</small><b>${s.by ? dateText(s.by) : 'Any day'}</b>${icon('calendar')}</button></div>
-    <a class="ncourse" href="#courses.${c.id}"><img src="${picture(c)}" alt=""><span><small>Your course</small><b>${esc(c.name)}</b><i>${esc(c.how)}</i></span></a>${laterLine(b)}
-    <ol class="nroute"></ol>
-    ${tuck(more.length > 1 ? 'Other ways' : 'Arrive sooner', `<div class="nsoon"></div>${more.length > 1 ? '<button class="btn wide nother">Another course</button>' : ''}`, 'nways')}
-    <button class="nredo">Take the test again</button>
+    <div class="nset"><button class="btn ngoal"><small>Goal</small><b>${esc(g.name)}</b>${icon('down')}</button><button class="btn nby"><small>Arrive by</small><b>${by ? soon(by) : 'Any day'}</b>${icon('calendar')}</button></div>
+    ${tuck('Your route', `<ol class="nroute"></ol>${laterLine(b)}<div class="nsoon"></div>${more.length > 1 ? '<button class="btn wide nother">Another course</button>' : ''}<button class="nlink nredo">Take the test again</button>`, 'nroad')}
     <div class="ngo"><button class="btn main wide nstart">Start lesson</button></div>`, { back: false });
   paint(); slide($('.neff'));
-  $('.ngoal').onclick = async () => { const v = await pickChoice({ title: 'Goal', groups: [{ items: gs.map(x => ({ v: String(x.i), t: x.name, sub: x.can })) }], value: String(g.i) }); if (v != null) { keep({ g: +v }); refit(); way(); } };
-  $('.nby').onclick = async () => { const v = await pickDate({ title: 'Arrive by', value: s.by || '', min: today(Date.now() + 7 * DAY), max: today(Date.now() + 3650 * DAY), clear: !!s.by }); if (v == null) return; keep({ by: v }); refit(); way(); };
-  if ($('.nother')) $('.nother').onclick = async () => { const v = await pickChoice({ title: 'Course', groups: [{ items: more.map(x => ({ v: x.id, t: x.name, sub: x.for })) }], value: c.id }); if (v != null && v !== c.id) { const a = M.goals(courseOf(v), s.words); keep({ c: v, want: '', g: best(a) }); refit(); way(); } };
+  $('.ngoal').onclick = async () => { const v = await pickChoice({ title: 'Goal', groups: [{ items: gs.map(x => ({ v: String(x.i), t: x.name, sub: x.can })) }], value: String(g.i) }); if (v != null) { keep({ g: +v }); named(); refit(); way(); } };
+  $('.nby').onclick = async () => { const v = await pickDate({ title: 'Arrive by', value: by, min: today(Date.now() + 7 * DAY), max: today(Date.now() + 3650 * DAY), clear: !!by }); if (v == null) return; setDay(v, g.name); refit(); way(); };
+  if ($('.nother')) $('.nother').onclick = async () => { const v = await pickChoice({ title: 'Course', groups: [{ items: more.map(x => ({ v: x.id, t: x.name, sub: x.for })) }], value: c.id }); if (v != null && v !== c.id) { const a = M.goals(courseOf(v), s.words); keep({ c: v, want: '', g: best(a) }); named(); refit(); way(); } };
   $('.nstart').onclick = () => depart(b);
+  // a press inside the fold draws the page again and leaves the fold open
+  if (V.road) $('.nroad .tuckb').click(); $('.nroad').addEventListener('click', () => { V.road = $('.nroad')?.classList.contains('tkopen'); });
   $('.nredo').onclick = () => { V.ask = {}; ask(0); };
-  $('.nsoon').onclick = e => { const f = e.target.closest('[data-g]'); if (f) { keep({ g: +f.dataset.g }); refit(); return way(); } const b = e.target.closest('[data-m]'); if (!b) return; const re = b.dataset.c !== c.id, a = courseOf(b.dataset.c); keep({ min: +b.dataset.m, ...(re ? { c: b.dataset.c, g: a.stages.findIndex(x => x.words >= g.words) } : {}) }); if (re) way(); else { const el = $('.neff'); el.style.setProperty('--i', M.EFFORT.indexOf(+b.dataset.m)); paint(); } };
+  $('.nsoon').onclick = e => { const f = e.target.closest('[data-g]'); if (f) { keep({ g: +f.dataset.g }); named(); refit(); return way(); } const b = e.target.closest('[data-m]'); if (!b) return; const re = b.dataset.c !== c.id, a = courseOf(b.dataset.c); keep({ min: +b.dataset.m, ...(re ? { c: b.dataset.c, g: a.stages.findIndex(x => x.words >= g.words) } : {}) }); if (re) { named(); way(); } else { const el = $('.neff'); el.style.setProperty('--i', M.EFFORT.indexOf(+b.dataset.m)); paint(); } };
 }
 // a date asks for so much a day: the effort follows it, to the next step that is enough
-function refit() { const { s, c, g } = R(); if (!s.by || !g) return; const m = M.minutesFor(c.id, s.words, g.words, Math.round((Date.parse(s.by) - Date.now()) / DAY)); keep({ min: m ? M.EFFORT.find(x => x >= m) : M.EFFORT.at(-1) }); }
+function refit() { const { s, c, g } = R(), by = byDay(); if (!by || !g) return; const m = M.minutesFor(c.id, s.words, g.words, Math.round((Date.parse(by) - Date.now()) / DAY)); keep({ min: m ? M.EFFORT.find(x => x >= m) : M.EFFORT.at(-1) }); }
 function paint() {
-  const { s, c, g } = R(), b = begin(), d = M.daysFor(c.id, s.words, g.words, s.min), box = $('.n-way'); if (!box) return;
-  $('.narr b', box).textContent = when(d); const late = s.by && Date.now() + d * DAY > Date.parse(s.by) + 3 * DAY, early = s.by ? Math.round((Date.parse(s.by) - Date.now()) / DAY) - d : 0;
-  $('.narr span', box).textContent = !s.by ? `about ${M.span(d)} from now` : late ? `${M.span(-early)} after ${dateText(s.by)}` : early > 6 ? `${M.span(early)} early` : 'on time'; $('.narr', box).classList.toggle('late', !!late);
+  const { s, c, g } = R(), by = byDay(), b = begin(), d = M.daysFor(c.id, s.words, g.words, s.min), box = $('.n-way'); if (!box) return;
+  $('.narr b', box).textContent = when(d); const late = by && Date.now() + d * DAY > Date.parse(by) + 3 * DAY, early = by ? Math.round((Date.parse(by) - Date.now()) / DAY) - d : 0;
+  $('.narr span', box).textContent = !by ? `about ${M.span(d)} from now` : late ? `${M.span(-early)} after ${dateText(by)}` : early > 6 ? `${M.span(early)} early` : 'on time'; $('.narr', box).classList.toggle('late', !!late);
   const el = $('.neff', box), t = M.timeText(s.min); $('b', el).textContent = `${t} a day`; el.setAttribute('aria-valuenow', M.EFFORT.indexOf(s.min)); el.setAttribute('aria-valuetext', t + ' a day');
-  const more = M.sooner(c.id, s.words, g.words, s.min).filter(o => made(courseOf(o.course))), fit = late ? M.goals(c, s.words).filter(x => x.i < g.i && Date.now() + M.daysFor(c.id, s.words, x.words, s.min) * DAY <= Date.parse(s.by)).at(-1) : null;
-  $('.nsoon', box).innerHTML = (fit ? `<button class="nopt" data-g="${fit.i}"><span><b>${esc(fit.name)} by ${dateText(s.by)}</b><small>${M.timeText(s.min)} a day</small></span>${icon('flag')}</button>` : '') + more.map(o => `<button class="nopt" data-m="${o.min}" data-c="${o.course}"><span><b>${M.span(o.days)} sooner</b><small>${o.course !== c.id ? esc(courseOf(o.course).name) + ', ' : ''}${M.timeText(o.min)} a day</small></span>${icon('bolt')}</button>`).join('');
-  $('.nways', box).hidden = !$('.nsoon', box).firstChild && !$('.nother', box);
+  const more = M.sooner(c.id, s.words, g.words, s.min).filter(o => made(courseOf(o.course))), fit = late ? M.goals(c, s.words).filter(x => x.i < g.i && Date.now() + M.daysFor(c.id, s.words, x.words, s.min) * DAY <= Date.parse(by)).at(-1) : null;
+  $('.nsoon', box).innerHTML = (fit ? `<button class="nopt" data-g="${fit.i}"><span><b>${esc(fit.name)} by ${dateText(by)}</b><small>${M.timeText(s.min)} a day</small></span>${icon('flag')}</button>` : '') + more.map(o => `<button class="nopt" data-m="${o.min}" data-c="${o.course}"><span><b>${M.span(o.days)} sooner</b><small>${o.course !== c.id ? esc(courseOf(o.course).name) + ', ' : ''}${M.timeText(o.min)} a day</small></span>${icon('bolt')}</button>`).join('');
   const st = M.startIn(c, s.words), stops = c.stages.slice(st.stage, g.i + 1);
-  $('.nroute', box).innerHTML = `<li class="here"><i></i><span><b>Today</b><small>${M.levelText(M.passed(s.lv))}${s.words ? ` · about ${s.words.toLocaleString('en')} words` : ''}</small></span></li><li class="nstn"><i></i><span><b>${esc(b.S.name)}, Chapter ${b.n}</b><small>${esc(b.name)}</small></span></li>` + stops.map((x, k) => `<li class="${st.stage + k === g.i ? 'nlast' : ''}"><i></i><span><b>${esc(x.name)}</b><small>${esc(x.can)}</small></span><em>${when(M.daysFor(c.id, s.words, x.words, s.min))}</em></li>`).join('');
+  $('.nroute', box).innerHTML = `<li class="here"><i></i><span><b>Today</b><small>${lvText(s.lv, s.words)}${s.words ? ` · about ${s.words.toLocaleString('en')} words` : ''}</small></span></li><li class="nstn"><i></i><span><b>${esc(b.S.name)}, Chapter ${b.n}</b><small>${esc(b.name)}</small></span></li>` + stops.map((x, k) => `<li class="${st.stage + k === g.i ? 'nlast' : ''}"><i></i><span><b>${esc(x.name)}</b><small>${esc(x.can)}</small></span><em>${when(M.daysFor(c.id, s.words, x.words, s.min))}</em></li>`).join('');
 }
 function slide(el) {
   const N = M.EFFORT.length - 1; let g = null;

@@ -18,9 +18,9 @@ export function knownPage({ LV, hsk, vocab }) {
   main.innerHTML = `<div class="page subp pkp">${top('Words I already know', { back: '#progress' })}
     <p class="pk-sum num" aria-live="polite"></p>
     <div class="seg pk-way" role="group" aria-label="How to add" style="--n:2;--i:${way === 's' ? 0 : 1}"><button data-v="s" aria-pressed="${way === 's'}">${icon('search')}Search</button><button data-v="p" aria-pressed="${way === 'p'}">${icon('copy')}Paste a list</button></div>
-    <section class="pk-s"${way === 's' ? '' : ' hidden'}><label class="search pk-find">${icon('search')}<input type="search" inputmode="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Chinese, pinyin or English" aria-label="Find words"></label>
+    <section class="pk-s"${way === 's' ? '' : ' hidden'}><label class="search pk-find">${icon('search')}<input type="search" inputmode="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Chinese, pinyin or English" aria-label="Find words"><button class="clr ib" type="button" aria-label="Clear search" hidden>${icon('x')}</button></label>
       <ul class="nodes pk-res" hidden></ul><div class="pk-all"><h3>A whole level</h3><ul class="nodes pk-lv"></ul></div></section>
-    <section class="pk-p"${way === 'p' ? '' : ' hidden'}><div class="card pk-paste"><textarea rows="5" placeholder="你好, 谢谢 - 朋友。老师 …" aria-label="Paste your list" lang="zh-CN" spellcheck="false"></textarea></div><div class="pk-out" aria-live="polite"></div></section>
+    <section class="pk-p"${way === 'p' ? '' : ' hidden'}><div class="card pk-paste"><textarea rows="5" placeholder="Paste your Chinese words here" aria-label="Paste your list" lang="zh-CN" spellcheck="false"></textarea></div><div class="pk-out" aria-live="polite"></div></section>
     <footer class="pk-bar" hidden><div class="pk-chips"></div><button class="btn main wide"></button></footer></div>`;
   const root = $('.pkp'), res = $('.pk-res'), bar = $('.pk-bar'), go = $('.pk-bar>.btn'), out = $('.pk-out'), ta = $('.pk-paste textarea'), inp = $('.pk-find input');
   const sum = () => { if (!root.isConnected) return; /* left before the word list came */ $('.pk-sum').innerHTML = `<b>${vocab().total.toLocaleString()}</b> known`; };
@@ -42,7 +42,7 @@ export function knownPage({ LV, hsk, vocab }) {
     if (/^[\u3400-\u9fff]{1,8}$/.test(s) && !hits.some(h => h.w === plain(s))) hits.unshift({ w: s, p: '', g: '' });
     paintRes(); if (!up.length) res.scrollTop = 0;
   };
-  inp.oninput = () => { q = inp.value; find(); };
+  const clr = $('.pk-find .clr'); inp.oninput = () => { q = inp.value; clr.hidden = !q; find(); }; clr.onclick = () => { inp.value = q = ''; clr.hidden = true; find(); inp.focus(); };
   res.onclick = e => {
     const b = e.target.closest('[data-w]'); if (!b) return; const w = b.dataset.w;
     if (on(w)) return snack(`${w} is in your list`, () => { setKnown(K, w, false); save(); paintRes(); }, 'Take out');

@@ -9,6 +9,7 @@ import { read1 } from './audio.js';
 import { icon } from './icons.js';
 import { chime } from './sfx.js';
 import { top } from './ui.js';
+import { go } from './back.js';
 import { $, $$, D, main, esc, seg, say, token, openSheet, closeSheet, dueCards, done } from './core.js';
 import { startDeck } from './deck.js';
 import { weekCard } from './week.js';
@@ -132,16 +133,18 @@ export function todays(again) {
   const rows = p ? p.rows.map((g, i) => { const [name, ic] = g.tool && DO[g.tool] || label(g); return { t: name, ic, n: g.n, at: g.at, i, href: '#plan.' + e.id }; }).filter(g => g.t && g.n) : [];
   const stops = Object.entries(state.done).filter(([id, v]) => id.includes('.') && !id.startsWith('rv.') && v?.t >= start).length, nx = nextStop();
   const got = actions({ course: c.id, live: made(c) && !!(nx || stops), plan: rows.sort((a, b) => (a.at >= a.n) - (b.at >= b.n)), due, reviewed: (t.rv || []).reduce((a, b) => a + b, 0), stops, tools: t.tl || {}, day: dayNum(now) });
+  if (!made(c) && !state.done['first.' + c.id]) { got.unshift({ id: 'first', t: 'Start first lesson', ic: 'learn', n: 1, at: 0, href: '#first.' + c.id }); got.length = Math.min(3, got.length); }   // a course still being made has one lesson, and it comes first
   return got.map(a => a.id === 'stop' ? { ...a, href: nx ? '#' + nx : '#learn' } : a);
 }
 
 /* ---------- the plan's own page ---------- */
 export function planPage(rest = '') {
   const [id, sub] = rest.split('.'), e = id ? state.dates[id] : plans()[0];
-  if (!e || !live(e)) { main.innerHTML = `<div class="page subp">${top('Study plan', { back: '#me' })}<div class="blank">${icon('calendar')}<h2>No study plan yet</h2><a class="btn main small" href="#me">Choose a date</a></div></div>`; return; }
+  // no plan: Me, where dates live. Asked for by itself, the sheet that adds one opens there at once
+  if (!e || !live(e)) { main.innerHTML = ''; return void setTimeout(() => { go('me', { back: true }); if (!id) setTimeout(() => $('.mdate')?.click(), 160); }, 0); }   // a beat: a sheet is closed while history is still being put in order
   const was = location.hash, still = () => location.hash === was;
   if (e.plan.day?.k !== today() && daysTo(e.d) > 0 || !T) {
-    main.innerHTML = `<div class="page subp planpg">${top(title(e), { back: '#learn' })}</div>`;
+    main.innerHTML = `<div class="page subp planpg">${top(title(e), { back: '#me' })}</div>`;
     return void openDay(e).then(ready).then(() => still() && planPage(rest)).catch(() => { if (still()) { $('.planpg').insertAdjacentHTML('beforeend', '<div class="card tfail"><p>The plan did not load. Check your connection.</p><button class="btn small">Try again</button></div>'); $('.tfail .btn').onclick = () => planPage(rest); } });
   }
   return sub === 'new' ? newWords(e) : dayPage(e);
@@ -150,17 +153,19 @@ function dayPage(e) {
   const n = daysTo(e.d), p = progress(e), plan = e.plan, now = today(), won = p && keepDay(e, p), h = state.dates[e.id].plan.hist || {}, t0 = dayNum(plan.t0), nth = dayNum(now) - t0 + 1, whole = dayNum(e.d) - t0;
   const exam = kindOf(e) === 'exam', fin = finalDays(whole), last = numKey(dayNum(e.d) - fin), inFinal = now >= last, pool = poolOf(e, plan), m = met(pool), aim = exam ? Math.min(pool.length, Math.max(m, shape({ kind: 'exam', days: Math.max(1, n), left: pool.length - m, met: m, pace: plan.pace }).covers + m)) : 0;
   const from = Math.max(t0, dayNum(now) - 3), week = Array.from({ length: 7 }, (_, i) => numKey(from + i)).filter(k => k <= e.d);
-  main.innerHTML = `<div class="page subp planpg${won ? ' won' : ''}">${top(title(e), { back: '#learn', right: `<button class="ib pedit" aria-label="Change the plan">${icon('gear')}</button>` })}
+  main.innerHTML = `<div class="page subp planpg${won ? ' won' : ''}">${top(title(e), { back: '#me', right: `<button class="ib pedit" aria-label="Change the plan">${icon('gear')}</button>` })}
     <section class="plhero">${ring(p?.part || (n <= 0 ? 1 : 0), n > 0 ? `<b class="num">${n}</b><small>${n === 1 ? 'day to go' : 'days to go'}</small>` : `<b class="ptd">Today</b>`)}
       <div class="pway" role="img" aria-label="Day ${nth} of ${whole}. New ${exam ? 'words' : 'phrases'} until ${GB(last)}, then review only"><i style="--w:${whole - fin};--p:${Math.min(1, (nth - 1) / Math.max(1, whole - fin))}"></i>${fin ? `<i style="--w:${fin};--p:${inFinal ? Math.min(1, (dayNum(now) - dayNum(last) + 1) / fin) : 0}"></i>` : ''}</div>
       <div class="pwayl" style="--a:${whole - fin};--b:${fin || 0}"><span${inFinal ? '' : ' class="on"'}>${exam ? 'Learn' : 'Get ready'}</span>${fin ? `<span${inFinal ? ' class="on"' : ''}>${inFinal ? 'Final review' : 'Review from ' + GB(last, { day: 'numeric', month: 'short' })}</span>` : ''}</div></section>
     <div class="pweek">${week.map(k => { const r = h[k], f = r && r[0] >= r[1] && r[1]; return `<span class="${k === now ? 'now' : k > now ? 'later' : ''}${f ? ' full' : ''}" role="img" aria-label="${GB(k)}${r ? `, ${r[0]} of ${r[1]} goals` : ''}"><small>${GB(k, { weekday: 'narrow' })}</small><i style="--p:${r ? 100 * r[0] / r[1] : 0}">${f ? icon('check') : `<b class="num">${+k.slice(8)}</b>`}</i></span>`; }).join('')}</div>
+    ${n > 0 && p.x < p.n ? `<button class="btn main wide plday">${p.part ? 'Continue' : 'Start'}</button>` : ''}
     ${n > 0 ? `<div class="hrow"><h3>${p.n && p.x === p.n ? `Day ${nth} done` : 'Today'}</h3><span class="num">${p.x} of ${p.n}</span></div>
     <ul class="nodes goals">${p.rows.map((g, i) => { const [t, ic] = label(g), ok = g.at >= g.n; return `<li class="${ok ? 'ok' : ''}"><button data-g="${i}"><i class="sq">${icon(ic)}</i><span><b>${esc(t)}</b>${g.n > 1 ? `<i class="bar" aria-hidden="true"><i style="width:${100 * g.at / g.n}%"></i></i>` : ''}</span>${g.n > 1 && !ok ? `<em class="num">${g.at} of ${g.n}</em>` : ''}<i class="gt" role="img" aria-label="${ok ? 'Done' : 'To do'}">${icon('check')}</i></button></li>`; }).join('')}</ul>` : ''}
     ${exam ? `<div class="hrow"><h3>Words</h3><span class="num">${m.toLocaleString('en')} of ${aim.toLocaleString('en')}</span></div><div class="bar pbar"><i style="width:${aim ? 100 * m / aim : 0}%"></i></div>` : ''}
     ${state.sets['plan-' + e.id]?.items?.length ? `<a class="btn wide pset" href="#set.plan-${e.id}">${icon('cards')}${exam ? 'Words so far' : 'All phrases so far'}</a>` : ''}</div>`;
   if (won) { chime('done'); navigator.vibrate?.([12, 60, 18]); }
   $('.pedit').onclick = () => offerPlan(state.dates[e.id], () => planPage(e.id));
+  if ($('.plday')) $('.plday').onclick = () => open(state.dates[e.id], p.rows.find(g => g.at < g.n));
   if ($('.goals')) $('.goals').onclick = ev => { const b = ev.target.closest('[data-g]'); if (b) open(state.dates[e.id], p.rows[+b.dataset.g]); };
 }
 const ORDER = id => ({ check: { mode: 'type' }, ear: { mode: 'ear' }, say: { mode: 'recall' } })[id] || {};

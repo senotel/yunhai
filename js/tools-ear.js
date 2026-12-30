@@ -6,15 +6,14 @@ import { sfx } from './sfx.js';
 import { icon } from './icons.js';
 import { isPunct } from './exercises.js';
 import { $, $$, esc, seg, line, plain, tones } from './core.js';
-import { T, keep, R, turn, wait, page, setRedraw, sentences, words, audible, hear, speedBtn, notice, loading, failed, reveal, round, index, levels, setKey, held } from './tools-kit.js';
+import { T, keep, R, turn, wait, page, setRedraw, sentences, words, audible, hear, notice, loading, failed, reveal, round, index, levels, setKey, held, byTopic, onSettings } from './tools-kit.js';
 import { shuffle, draw, toneKey, toneChoices } from './tools-level.js';
 
 const seen = new Set();   // what this visit has already asked
-const bigPlay = (label = 'Hear it again') => `<div class="thear"><button class="round big tplay" aria-label="${label}">${icon('sound')}</button><button class="tslow">Slow</button>${speedBtn()}</div>`;
+const bigPlay = (label = 'Hear it again') => `<div class="thear"><button class="round big tplay" aria-label="${label}">${icon('sound')}</button><button class="tslow">Slow</button></div>`;
 function wirePlay(el, text, th) {
   const go = slow => { const b = $('.tplay', el); b.classList.add('on'); hear(text, th, slow).then(() => b.isConnected && b.classList.remove('on')); };
   $('.tplay', el).onclick = () => go(false); $('.tslow', el).onclick = () => go(true);
-  el.addEventListener('tspeed', () => go(false));
   go(false);
 }
 
@@ -23,7 +22,7 @@ const MODES = [['choose', 'Choose'], ['build', 'Build'], ['play', 'Playlist']];
 export async function listenPage() {
   setRedraw(listenPage);
   const mode = MODES.some(m => m[0] === T.mode.listen) ? T.mode.listen : 'choose';
-  const box = page('tlisten', 'Listening', '', { topic: true }), t = R.n;
+  const box = page('tlisten', 'Listening', '', { topic: true, speed: true, gap: mode === 'play' ? { all: GAPS, now: () => pl.gap, pick: v => { pl.gap = v; } } : null }), t = R.n;
   box.innerHTML = `${seg('Kind of practice', 'tmode', MODES, mode)}<div class="tstage"></div>`;
   $('[data-o=tmode]', box).onclick = e => { const b = e.target.closest('[data-v]'); if (b && b.dataset.v !== T.mode.listen) { T.mode.listen = b.dataset.v; keep(); setTimeout(listenPage, 160); } };
   const stage = $('.tstage', box); loading(stage);
@@ -73,44 +72,39 @@ export function build(x, pool, el, answer, { heard = true, task = 'Build what yo
   };
 }
 // the sentences one after another, with a gap to say each one yourself
-const GAPS = [['short', 'Short gap'], ['same', 'Medium gap'], ['long', 'Long gap']];
+const GAPS = [['short', 'Short'], ['same', 'Medium'], ['long', 'Long']];
 const pl = { i: 0, gap: 'same', show: false };
 function playlist(stage, pool) {
   const list = shuffle(pool).slice(0, 40); pl.i = 0;
-  stage.innerHTML = `${notice(pool)}<section class="card tplayer"><p class="tcount num"></p><div class="tnow" aria-live="off"></div>
+  stage.innerHTML = `${notice(pool)}<section class="card tplayer"><p class="tcount num"></p><div class="tnow" aria-live="off"></div><button class="thid" aria-pressed="${pl.show}">${icon('eye')}<span></span></button>
       <div class="tctl"><button class="round tpv" aria-label="Previous sentence">${icon('prev')}</button><button class="round big tgo" aria-label="Play">${icon('play')}</button><button class="round tnx" aria-label="Next sentence">${icon('next')}</button></div>
-      <div class="tbar2"><i></i></div><div class="thear flat">${speedBtn()}</div></section>
-    ${seg('Gap after each sentence', 'tgap', GAPS, pl.gap)}
-    <ul class="nodes fxrow"><li><button class="tshow" role="switch" aria-checked="${pl.show}"><span><b>Show the text</b></span><i class="switch"></i></button></li></ul>
-    `;
-  let playing = false, peek = false;
+      <div class="tbar2"><i></i></div></section>`;
+  let playing = false;
   const cur = () => list[pl.i % list.length];
-  const paint = () => { const x = cur(), on = pl.show || peek; $('.tcount', stage).textContent = `${pl.i % list.length + 1} of ${list.length}`; $('.tnow', stage).innerHTML = on ? `${line(x.s, { mark: -1 })}<p class="en">${esc(x.s.e)}</p>` : `<button class="thid">${icon('eye')}Show this sentence</button>`; $('.tbar2 i', stage).style.transform = `scaleX(${(pl.i % list.length + 1) / list.length})`; };
+  const paint = () => { const x = cur(); $('.tcount', stage).textContent = `${pl.i % list.length + 1} of ${list.length}`; $('.tnow', stage).innerHTML = `${line(x.s, { mark: -1 })}<p class="en">${esc(x.s.e)}</p>`; $('.tnow', stage).classList.toggle('blind', !pl.show); $('.thid', stage).setAttribute('aria-pressed', pl.show); $('.thid span', stage).textContent = pl.show ? 'Hide the text' : 'Show the text'; $('.tbar2 i', stage).style.transform = `scaleX(${(pl.i % list.length + 1) / list.length})`; };
   const btn = () => { const b = $('.tgo', stage); if (!b) return; b.innerHTML = icon(playing ? 'pause' : 'play'); b.setAttribute('aria-label', playing ? 'Pause' : 'Play'); };
   const halt = () => { playing = false; turn(); stop(); btn(); };
   async function play() {
     const t = turn(); playing = true; btn();
     while (t === R.n && stage.isConnected) {
-      peek = false; paint(); const t0 = Date.now(); await hear(plain(cur().s), cur().th); if (t !== R.n) return;
+      paint(); const t0 = Date.now(); await hear(plain(cur().s), cur().th); if (t !== R.n) return;
       const len = Math.max(900, Date.now() - t0); await wait(pl.gap === 'short' ? 900 : pl.gap === 'long' ? len * 2 + 800 : len + 500); if (t !== R.n) return;
       pl.i = (pl.i + 1) % list.length;
     }
   }
   paint();
-  const step = d => { const p = playing; halt(); pl.i = (pl.i + list.length + d) % list.length; peek = false; paint(); if (p) play(); };
+  const step = d => { const p = playing; halt(); pl.i = (pl.i + list.length + d) % list.length; paint(); if (p) play(); };
   $('.tgo', stage).onclick = () => playing ? halt() : play();
   $('.tpv', stage).onclick = () => step(-1); $('.tnx', stage).onclick = () => step(1);
-  $('.tnow', stage).onclick = e => { if (e.target.closest('.thid')) { peek = true; paint(); } };
-  $('[data-o=tgap]', stage).onclick = e => { const b = e.target.closest('[data-v]'); if (b) pl.gap = b.dataset.v; };
-  $('.tshow', stage).onclick = e => { pl.show = !pl.show; e.currentTarget.setAttribute('aria-checked', pl.show); paint(); };
-  stage.addEventListener('tspeed', () => { if (playing) { halt(); play(); } });
+  $('.thid', stage).onclick = () => { pl.show = !pl.show; paint(); };
+  onSettings(() => { if (playing) halt(); });
   document.addEventListener('visibilitychange', function off() { if (!stage.isConnected) return document.removeEventListener('visibilitychange', off); if (document.hidden && playing) halt(); });
 }
 
 /* ---------- tones ---------- */
 export async function tonesPage() {
   setRedraw(tonesPage);
-  const box = page('ttones', 'Tones', ''), t = R.n; loading(box);
+  const box = page('ttones', 'Tones', '', { topic: byTopic, speed: true }), t = R.n; loading(box);
   let pool; try { await index(); pool = await audible(words().filter(w => { const n = [...w.w].length; return n >= 1 && n <= 2 && !/\s/.test(w.p); }), w => w.w); } catch { if (t === R.n) failed(box, tonesPage); return; }
   if (t !== R.n) return;
   pool = pool.map(w => ({ ...w, key: toneKey(tones(w.p, [...w.w].length)) })).filter(w => /^[0-4]+$/.test(w.key) && /[1-4]/.test(w.key) && w.key.length === [...w.w].length);

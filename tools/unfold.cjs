@@ -14,7 +14,7 @@ const { chromium } = require('playwright'), AT = `http://localhost:${process.arg
   };
   await p.goto(AT + '#settings'); await row('Settings');
   await p.evaluate(() => { location.hash = 'b2.z3'; }); await p.waitForSelector('.pane'); await p.waitForTimeout(900);
-  await p.evaluate(() => [...document.querySelectorAll('.ptop button')].at(-1).click()); await row('In a lesson');
+  await p.evaluate(() => [...document.querySelectorAll('.ptop button')].at(-1).click()); await p.waitForTimeout(600); await p.evaluate(() => document.querySelector('[data-lm=set]')?.click()); await row('In a lesson');
 
   await b.close(); if (bad.length) { console.log(bad.join('\n')); process.exit(1); } console.log('the choices unfold and fold, and the page stands still');
 })();

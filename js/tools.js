@@ -1,6 +1,6 @@
 // Tools: practice outside the lessons. Nothing here is locked: a learner who has never opened a lesson chooses a level and starts.
 //   Listening  Speaking  Reading  Characters  Tones  Match  Patterns  Going to China
-// Cloud shows the first four (toolsPart); all of them, with the level, are on #tools.all. Routes: #tools.all, #tools.listen, .speak, .read, .read.<chapter>, .write, .write.<character>, .tones, .match, .grammar, .china, .china.<section>
+// Cloud shows the first four (toolsPart); all of them are on #tools.all; the level is chosen inside each. Routes: #tools.all, #tools.listen, .speak, .read, .read.<chapter>, .write, .write.<character>, .tones, .match, .grammar, .china, .china.<section>
 // The level and topic live in js/tools-kit.js (localStorage key pomron.tools); the sentences are graded by tools/tools_index.py.
 import { icon } from './icons.js';
 import { turn, page, setRedraw } from './tools-kit.js';
@@ -25,9 +25,9 @@ const grid = list => `<div class="tgrid">${list.map(([r, g, name]) => `<a class=
 // What stands on Cloud: the four skills, and the way to the rest
 export function toolsPart() {
   turn();
-  return `<section class="tools tpart" id="tools"><h2 class="tsec2">Practice</h2>${grid(TOOLS.slice(0, 4))}<ul class="nodes tmoreall"><li><a href="#tools.all"><span><b>All practice</b></span>${icon('right')}</a></li></ul></section>`;
+  return `<section class="tools tpart" id="tools"><a class="tsec2" href="#tools.all"><h2>Practice</h2>${icon('right')}</a>${grid(TOOLS.slice(0, 4))}</section>`;
 }
-function allPage() { setRedraw(allPage); page('tallp', 'All practice', grid(TOOLS)); }
+function allPage() { setRedraw(allPage); page('tallp', 'All practice', grid(TOOLS), { scope: false }); }
 export function toolsPage(rest = '') {
   const [a, ...b] = rest.split('.'); if (a === 'all') return allPage();
   (PAGES[a] || listenPage)(b.join('.'));

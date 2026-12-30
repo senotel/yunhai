@@ -8,5 +8,5 @@ test('every tab that can carry a number has the same number on the button that c
   // the button on Cloud says the number in words, "Review 13 words", and the page behind it opens with the same words chosen
   assert.match(read('review-center.js'), /return d\.length \? d : ks\.slice\(0, FIRST\)/); assert.match(read('review-center.js'), /rhgo"[^`]*`Review \$\{words\(n\)\}`/); assert.match(read('review-center.js'), /kept\.length \? kept : ready1\(rows\)/); assert.match(read('review.js'), /id === 'due' \? bdg\(n\)/);
   assert.match(read('pages.js'), /icon\('bell'\)\}\$\{bdg\(rest\)\}/); assert.match(read('pages.js'), /tops\.map\(n => cause\(/); assert.match(read('settings.js'), /unread = \(\) => news\(\)\.length/);
-  assert.match(read('progress-tab.js'), /<h1 class="big">Progress<\/h1>\s*\$\{newMile\(\) \? cause\(/); assert.match(read('progress-tab.js'), /icon\('play'\)\}\$\{bdg\(wait \? 1 : 0\)\}/);
+  assert.match(read('progress-tab.js'), /you know<\/span><\/section>\s*\$\{newMile\(\) \? cause\(/); assert.match(read('progress-tab.js'), /icon\('play'\)\}\$\{bdg\(wait \? 1 : 0\)\}/);
 });

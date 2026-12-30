@@ -31,8 +31,9 @@ export function tracker() {
     v(now = when()) { if (s.length < 2 || now - s.at(-1)[0] > 80) return 0; const [t0, y0] = s[0], [t1, y1] = s.at(-1); return t1 > t0 ? (y1 - y0) / (t1 - t0) * 1000 : 0; },
     clear() { s = []; } };
 }
-// Should a sheet let go at offset y (px down) with speed v (px/s) leave? It leaves when its own momentum would carry it past half way.
-export const leaves = (y, v, h) => y > 0 && (y + project(v) > h * .5 || v > 900) && v > -120;
+// Should a sheet let go at offset y (px down) with speed v (px/s) leave? A flick is enough, and so is about a third of its height; a tall sheet
+// asks for no longer a pull than a short one.
+export const leaves = (y, v, h) => y > 0 && v > -120 && (y > 24 && v > 500 || v > 900 || y + project(v) * .5 > Math.min(h * .4, 240));
 
 const scrollerOf = (el, root) => { for (; el && el !== root; el = el.parentElement) { if (el.scrollHeight > el.clientHeight + 1 && /auto|scroll/.test(getComputedStyle(el).overflowY)) return el; } return root; };
 
@@ -59,8 +60,9 @@ export function sheetDrag(dlg, { close = () => dlg.close() } = {}) {
     if (!g.on) {
       const dy = cy - g.y0, dx = g.cx - g.x0;
       if (g.lock || (Math.abs(dx) > 8 && Math.abs(dx) > Math.abs(dy))) { g.lock = true; return; }   // a sideways gesture belongs to what is under it
-      if (!run && (g.sc.scrollTop > 0 || dy <= 0)) { g.y0 = cy; g.t0 = when(); return; }           // the content is scrolling, or the finger is going up
-      if (!run && dy < 4) return;
+      const flat = g.sc.scrollHeight <= g.sc.clientHeight + 1;
+      if (!run && (g.sc.scrollTop > 0 || dy <= 0 && !flat)) { g.y0 = cy; g.t0 = when(); return; }           // the content is scrolling, or the finger is going up
+      if (!run && Math.abs(dy) < 4) return;
       hold(); g.on = true; g.base = cy - y; dlg.classList.add('held'); tr.clear(); tr.add(g.y0, g.t0);   // a quick flick may bring a single move: it is measured from where it began
     }
     if (e?.cancelable) e.preventDefault();

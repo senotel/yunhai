@@ -401,7 +401,7 @@
      "of": [["你", "nǐ", "you"], ["心", "xīn", "heart"]]
     },
     "再见": {
-     "h": "Pull “goodbye” apart",
+     "h": "See you again. That is how you say goodbye",
      "of": [["再", "zài", "again"], ["见", "jiàn", "see"]]
     }
    },
@@ -410,7 +410,7 @@
     "ty": {"h": "Turn it. Who gets your thanks?", "a": "谢谢 _ ！", "o": ["tyy 你", "tyn 您", "ty 老师"]}
    },
    "acts": {
-    "hello": {"h": "You know two words. Push them together", "c": "你好", "p": "nǐ hǎo", "e": "hello", "as": "meet", "art": "station"}
+    "hello": {"h": "Push them together", "c": "你好", "p": "nǐ hǎo", "e": "hello", "as": "meet", "art": "station"}
    }
   },
   {

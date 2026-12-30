@@ -17,14 +17,14 @@
 .slist.sorting li{transition:transform var(--d-fast) var(--ease)}.slist li.lift{z-index:2;transition:none;box-shadow:var(--sh-3);border-radius:var(--r-md);background:var(--solid)}.slist li.lift+li,.slist.sorting li{background-image:none}
 .sadd .ic{width:15px;height:15px}.sdel{margin-top:6px;color:var(--bad)}
 /* own card form */
-.own{display:grid;gap:14px}.own label{display:grid;gap:6px}.own label span{margin-left:4px;font-size:15px;font-weight:500;color:var(--muted)}
+.own{display:grid;gap:14px}.own label{display:grid;gap:6px}.own label span{margin-left:4px;font-size:14px;font-weight:500;color:var(--muted)}
 .own input{height:52px;padding:0 16px;border:0;border-radius:var(--r-md);background:var(--fill);outline:0;font-size:var(--t-md)}.own input:focus-visible{box-shadow:0 0 0 2px var(--ink)}.own input::placeholder{color:var(--muted);opacity:1}
 .own input[name=f]{font-size:var(--t-lg)}.inner .own .btn.wide{margin:6px 0 0}.inner .own .btn.soft{margin:0;color:var(--bad)}
 /* add cards */
 .addsheet{min-height:min(78dvh,720px)}.addsheet .seg{margin-bottom:16px}.addb h3:first-child{margin-top:8px}
 .addb .search{margin-bottom:12px}.ahint{margin:14px 6px;text-align:center}.addb .lead2{margin:8px 4px 0}
 .tog{padding-right:12px!important}
-.ckm{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;flex:none;font-size:11px;color:#0000;box-shadow:inset 0 0 0 2px var(--faint);transition:background var(--d-fast),box-shadow var(--d-fast),transform var(--d-base) var(--spring)}
+.ckm{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;flex:none;font-size:12px;color:#0000;box-shadow:inset 0 0 0 2px var(--faint);transition:background var(--d-fast),box-shadow var(--d-fast),transform var(--d-base) var(--spring)}
 .nodes .ckm .ic{width:12px;height:12px;color:inherit}[aria-pressed=true]>.ckm{background:var(--ink);color:var(--paper);box-shadow:none}button.dn>.ckm{transform:scale(.86)}
 .chaps button{min-height:64px}
 /* a card of your own on the deck: any text, so it may be long */
