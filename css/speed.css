@@ -1,11 +1,16 @@
-/* The voice speed (js/speed.js): a wave to slide along, and a plain knob. No color of its own. */
-.spd{--w:44px;--p:6px;position:relative;padding:2px 0 8px;color:var(--ink);touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:grab;outline:none}
+/* The voice speed (js/speed.js): a wave behind a lens of clear glass. No color of its own. */
+.spd{--w:58px;--p:6px;position:relative;padding:2px 0 14px;color:var(--ink);touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:grab;outline:none}
 .spd>b{display:block;text-align:center;font-size:44px;line-height:1.1;font-weight:500;letter-spacing:-.045em;margin-bottom:14px;transition:transform .3s var(--settle)}.spd.hold>b{transform:scale(1.07)}
-.spt{position:relative;height:64px;border-radius:28px;background:var(--fill2)}
+.spt{position:relative;height:76px;border-radius:38px;
+  background:linear-gradient(light-dark(#10111412,#ffffff0a),light-dark(#10111406,#ffffff17));
+  box-shadow:inset 0 0 0 1px light-dark(#ffffffb3,#ffffff1a),inset 0 2px 6px light-dark(#1011141c,#000000a6),inset 0 -1.5px 1px light-dark(#fff,#ffffff24),0 0 0 .5px light-dark(#1011141f,#0009)}
 .spd:focus-visible .spt{outline:2px solid var(--ink);outline-offset:4px}
 .spt canvas{position:absolute;inset:0;width:100%;height:100%;border-radius:inherit}
-.spl{position:absolute;top:6px;bottom:6px;left:var(--p);width:var(--w);margin-left:calc((100% - 2*var(--p) - var(--w))*var(--i)/12);border-radius:22px;will-change:transform;pointer-events:none;background:var(--ink);box-shadow:var(--sh-2);transition:margin-left .42s var(--settle),transform .42s var(--settle)}
-.spl::before{content:"";position:absolute;inset:0;margin:auto;width:10px;height:18px;border-inline:2px solid var(--paper);opacity:.55}
-.spd.hold{cursor:grabbing}
-.spd.slide .spl{transition:none}
+.spl{position:absolute;top:-5px;bottom:-5px;left:var(--p);width:var(--w);margin-left:calc((100% - 2*var(--p) - var(--w))*var(--i)/12);border-radius:29px;will-change:transform;pointer-events:none;
+  transition:margin-left .42s var(--settle),transform .42s var(--settle),box-shadow .2s;
+  background:linear-gradient(115deg,light-dark(#ffffffa6,#ffffff3b) 0,light-dark(#ffffff26,#ffffff0d) 34%,light-dark(#ffffff14,#ffffff08) 62%,light-dark(#ffffff8c,#ffffff2b) 100%);
+  box-shadow:inset 0 0 0 1px light-dark(#ffffffe6,#ffffff57),inset 0 2px 1px light-dark(#fff,#ffffffb8),inset 0 -2px 2px light-dark(#ffffffd9,#ffffff52),inset 7px 0 9px -7px light-dark(#10111438,#ffffff59),inset -7px 0 9px -7px light-dark(#10111438,#ffffff59),0 0 0 .5px light-dark(#10111438,#000000b3),0 10px 20px -8px light-dark(#1011144d,#000000d9)}
+.spd.hold{cursor:grabbing}.spd.hold .spl{transform:scale(1.06);box-shadow:inset 0 0 0 1px light-dark(#fff,#ffffff80),inset 0 2px 1px light-dark(#fff,#ffffffe6),inset 0 -2px 2px light-dark(#fff,#ffffff80),inset 8px 0 10px -7px light-dark(#10111447,#ffffff8c),inset -8px 0 10px -7px light-dark(#10111447,#ffffff8c),0 0 0 .5px light-dark(#10111447,#000c),0 20px 32px -10px light-dark(#10111466,#000000eb)}
+.spd.slide .spl{transition:box-shadow .2s}
+.spn{position:absolute;bottom:0;left:50%;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--faint)}
 @media(prefers-reduced-motion:reduce){.spl,.spd>b{transition:none}}
