@@ -1,9 +1,9 @@
 // Yunhai loading. start(root) takes over the loader that index.html paints inline (#yl) and returns
 // { to(fraction), done() }. Progress only moves forward, eases between values and, while it waits,
 // creeps a little toward the next value without ever claiming to be finished.
-const PATH = 'M22.5 12H41.5M6 26H58M31 26L16.9 46.9Q13.5 52 18.5 52H47.3A8.2 8.2 0 1 0 43.77 36.4A12.5 12.5 0 0 0 41.1 26';   // img/mark.svg
-export const MARKUP = `<i class="yl-s"></i><i class="yl-s"></i><div class="yl-c"><svg class="yl-m" viewBox="0 0 64 64" aria-hidden="true"><path d="${PATH}"/></svg><div class="yl-h"><i class="yl-t"><i class="yl-f"></i></i><i class="yl-d"></i></div></div>`;
-const CAP = .96, FILL = 220, LEAVE = 200, now = () => performance.now();
+const STROKES = ['M22.5 12H41.5', 'M6 26H58', 'M31 26L16.9 46.9Q13.5 52 18.5 52H47.3A8.2 8.2 0 1 0 43.77 36.4A12.5 12.5 0 0 0 41.1 26'];   // img/mark.svg, stroke by stroke
+export const MARKUP = '<i class="yl-g"></i><i class="yl-s"></i><i class="yl-s"></i><div class="yl-c">' + STROKES.map((d, i) => `<svg class="yl-m yl-${i + 1}" viewBox="0 0 64 64" aria-hidden="true"><path d="${d}"/><path pathLength="100" d="${d}"/></svg>`).reverse().join('') + '<i class="yl-x"><i class="yl-d"></i></i></div>';
+const CAP = .96, FILL = 220, LEAVE = 320, now = () => performance.now();
 
 export function start(root) {
   let el = root && root.classList && root.classList.contains('yl') ? root : document.getElementById('yl');
@@ -33,7 +33,7 @@ export function start(root) {
   function done() {
     if (ending) return ending;
     cancelAnimationFrame(raf); goal = 1;
-    const gone = () => { el.remove(); };
+    const gone = () => { if (gone.home) gone.home.style.opacity = ''; el.remove(); };
     if (+getComputedStyle(el).opacity < .03) { gone(); return ending = Promise.resolve(); }   // ready before it ever showed: no flash
     return ending = new Promise(res => {
       let over = false;
@@ -41,13 +41,20 @@ export function start(root) {
       const guard = setTimeout(end, FILL + LEAVE + 40);   // a hidden tab gets no frames
       const from = shown, t0 = now();
       el.style.pointerEvents = 'none';
-      const o = getComputedStyle(el).opacity, opt = { delay: FILL, duration: LEAVE, easing: 'cubic-bezier(.4,0,.2,1)', fill: 'both' };   // timed by the clock, so a busy phone still leaves on time
-      el.querySelector('.yl-c')?.animate([{ opacity: 1 }, { opacity: 0 }], { ...opt, duration: LEAVE * .6 });   // the mark goes first, so it never sits on the page's words
-      if (!calm) {
-        el.querySelector('.yl-c')?.animate([{ scale: 1 }, { scale: 1.05 }], opt);
-        el.querySelectorAll('.yl-s').forEach((s, i) => s.animate([{ translate: '0 0' }, { translate: `0 ${i ? -9 : -5}%` }], opt));
-      }
-      el.animate([{ opacity: o }, { opacity: 0 }], opt).finished.then(end, end);
+      // the logo comes to rest and flies to its own place on the page; where the page shows no logo it fades
+      const c = el.querySelector('.yl-c'), o = +getComputedStyle(el).opacity, E = 'cubic-bezier(.5,0,.15,1)', opt = { delay: FILL, duration: LEAVE, easing: E, fill: 'both' };
+      const home = !calm && o > .6 && [...document.querySelectorAll('.learn .hm svg,.brand .ymk')].find(x => { const r = x.getBoundingClientRect(); return r.width > 8 && r.top >= 0 && r.bottom < innerHeight; });
+      el.style.animation = 'none'; el.style.opacity = o;
+      if (!calm) for (const m of c.querySelectorAll('.yl-m')) { const t = getComputedStyle(m).transform; m.style.animation = 'none'; m.animate([{ transform: t }, { transform: 'none' }], { duration: FILL, easing: 'cubic-bezier(.3,1.6,.5,1)' }); }
+      c.querySelector('.yl-x').animate([{ scale: 1, opacity: 1 }, { scale: 0, opacity: 0 }], { duration: FILL + 60, easing: 'ease-in', fill: 'both' });
+      if (home) {
+        const r = home.getBoundingClientRect(), q = c.getBoundingClientRect();
+        c.style.transformOrigin = '0 0'; home.style.opacity = 0;
+        c.animate([{ transform: 'none' }, { transform: `translate(${r.left - q.left}px,${r.top - q.top}px) scale(${r.width / q.width})` }], opt);
+        gone.home = home;
+      } else c.animate([{ opacity: 1 }, { opacity: 0 }], { ...opt, duration: LEAVE * .5 });
+      el.querySelectorAll('.yl-s').forEach((s, i) => { s.animate([{ opacity: 1 }, { opacity: 0 }], opt); if (!calm) s.animate([{ translate: '0 0' }, { translate: `0 ${i ? 14 : 9}%` }], opt); });
+      el.querySelector('.yl-g').animate([{ opacity: 1 }, { opacity: 0 }], opt).finished.then(end, end);
       const fill = t => {
         const k = Math.max(0, Math.min(1, (t - t0) / FILL)), e = 1 - (1 - k) ** 3;
         shown = from + (1 - from) * e; paint();
