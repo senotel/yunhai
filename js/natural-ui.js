@@ -8,9 +8,10 @@ import { $, $$ } from './core.js';
 const NAME = ['Natural', 'Speech'].map((w, k) => `<span>${[...w].map((c, i) => `<i style="--i:${i + k * 8}">${c}</i>`).join('')}</span>`).join(' ');
 const KNOB = `<i class="nsw" aria-hidden="true"><i class="nst"></i><i class="nsk">${[0, 1, 2, 3, 4].map(i => `<i style="--i:${i}"></i>`).join('')}</i></i>`;
 export const natBtn = () => `<button class="natb" role="switch" aria-checked="${natural()}" aria-label="Natural Speech"><i class="natr" aria-hidden="true"></i><b aria-hidden="true">${NAME}</b>${KNOB}</button>`;
-const paint = on => $$('.natb').forEach(b => b.setAttribute('aria-checked', on));
+let still = 0;
+const paint = on => { const all = $$('.natb'); all.forEach(b => { b.classList.remove('natmove'); b.offsetWidth; b.classList.add('natmove'); b.setAttribute('aria-checked', on); }); clearTimeout(still); still = setTimeout(() => all.forEach(b => b.classList.remove('natmove')), 1150); };
 const tell = on => document.dispatchEvent(new CustomEvent('yunhai-nat', { detail: on }));
-// It simply lights up. The road grows its extra stops, and one short line says what it does. (The big effects are kept for the goal in the introduction)
+// The knob glides over and the light spreads from it across the button. The road grows its extra stops, and one short line says what it does. (The big effects are kept for the goal in the introduction)
 function on() { setOption('nat', true); paint(true); sfx('tap'); notice('<p><b>Lessons now add how people really talk</b></p>'); tell(true); }
 function off() { setOption('nat', false); hideNotice(); paint(false); sfx('tap'); tell(false); }
 let slid = 0;
