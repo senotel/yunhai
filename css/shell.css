@@ -92,7 +92,6 @@
 .lead{font-size:calc(18px*var(--ts));line-height:1.55;color:var(--ink2);text-wrap:pretty}.body{font-size:var(--t-md);line-height:1.6;color:var(--ink2);max-width:34em}.small{font-size:var(--t-sm);color:var(--muted)}
 .say.bigsay{width:52px;height:52px;font-size:calc(22px*var(--ts));background:var(--fill2)}.ears .slow,.meet .slow{width:52px;height:52px;font-size:calc(14px*var(--ts))}
 
-
 /* ---------- Meeting a word: the character is the hero ---------- */
 .meet{display:grid;justify-items:start;padding-top:6px}
 .meet .pin{font-size:calc(20px*var(--ts));font-weight:400;letter-spacing:.01em;color:var(--muted)}
@@ -115,9 +114,7 @@
 .conv{display:grid;gap:22px;padding-top:6px}
 .ln{display:grid;justify-items:start;gap:4px;max-width:min(92%,460px);transform-origin:20px 20px;animation:s-sayin var(--d-slow) var(--spring-soft) backwards}.ln.me{justify-self:end;justify-items:end;transform-origin:calc(100% - 20px) 20px}
 @keyframes s-sayin{from{transform:scale(.9) translateY(12px);opacity:0}}
-.spk{display:flex;align-items:center;gap:8px;font-size:calc(15px*var(--ts));font-weight:500;color:var(--muted)}.me .spk{flex-direction:row-reverse}.spk>span{padding:0 4px 0 2px}
-.spk .say:not(.snd):not(.ear){background:none;box-shadow:none}.spk .say,.spk .tr{width:44px;height:44px;margin:0 -4px;border-radius:50%;display:grid;place-items:center;background:none;color:var(--ink2);font-size:calc(18px*var(--ts));transition:background var(--d-fast),color var(--d-fast),transform var(--d-base) var(--spring-soft)}
-.spk .tr.dn{transform:scale(.9)}.spk .tr[aria-pressed=true]{color:var(--ink);background:var(--fill)}
+
 .bb{padding:14px 16px 15px;border-radius:6px var(--r-md) var(--r-md);background:var(--card);box-shadow:var(--sh-1)}.me .bb{border-radius:var(--r-md) 6px var(--r-md) var(--r-md);background:var(--solid)}
 .bb{display:grid;align-items:center}.bb>*{grid-area:1/1}.bb .en{margin:0;color:inherit;line-height:1.4;visibility:hidden}.ln.open .bb .en{visibility:visible}.ln.open .bb .zh{visibility:hidden}
 /* story: a page to read. The paragraph being read aloud is lifted, the rest steps back */

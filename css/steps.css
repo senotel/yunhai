@@ -151,10 +151,9 @@ i.off,i.fix{font-style:normal}
 /* in a blank only the wrong characters take the colour; the rule under it says the answer as a whole was not right */
 .gap.bad{color:var(--ink)}
 /* writing a whole word: which character the pad is on */
-.wn{margin-top:10px;text-align:center;font-size:var(--t-xs);color:var(--muted)}
+
 /* a stop that went badly: what to do next leads, the count is small print */
 .end .lowl{max-width:22em;margin-inline:auto}.end .lowl small{display:block;margin-top:10px;font-size:var(--t-xs);color:var(--muted)}
-.endf .re1 .ic{width:14px;height:14px;margin-left:6px;opacity:.7}
 
 /* ---------- a pull never reloads the page or slides it away ---------- */
 html,body{overscroll-behavior:none}
@@ -172,11 +171,9 @@ html,body{overscroll-behavior:none}
 .wsent{margin:0 0 10px}.wsent .en{margin:4px 0 0}
 .wrs .wsent{font-size:.82em;margin-bottom:4px}@media(max-height:640px){.wrs .wsent .tok b{font-size:.82em}}.wrs .wordhead{margin:0}.wrs .wordhead h2{font-size:calc(26px*var(--ts))}.wrs>.gl{display:none}.wrs .pad{width:min(280px,74vw,36vh)}
 
-
 /* ---------- role-play inside a dialogue ---------- */
 .is-dialogue .step{gap:14px}.is-dialogue:has(.foot.wait) .step{padding-bottom:max(28px,env(safe-area-inset-bottom))}.rp{display:grid;gap:12px;margin-top:auto;padding-top:10px;animation:s-lift var(--d-slow) var(--ease) .1s backwards}
 .rp .cue{margin:0;font-size:var(--t-xl);line-height:1.22;text-align:center;text-wrap:balance}.rpn{min-height:2.8em;margin:0;font-size:calc(15px*var(--ts));color:var(--ink2);text-align:center;text-wrap:balance}
-
 
 .rp .tray{margin:0 0 8px}.rp .tiles{padding-bottom:12px}
 /* the line of someone speaking: a face and a bubble. A touch on the bubble says it */
@@ -188,11 +185,6 @@ html,body{overscroll-behavior:none}
 .lastl{margin:10px 0 0;font-size:calc(15px*var(--ts));line-height:1.4;color:var(--muted)}
 
 /* ---------- the answer sheet: what you gave, the right answer, and why ---------- */
-.lab.yours,.lab.right1{display:flex;align-items:center;gap:6px;margin:0 0 6px;font-size:calc(13px*var(--ts));font-weight:600;letter-spacing:.02em;text-transform:none}
-.lab.yours{color:var(--bad)}.lab.right1{color:var(--good);margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
-.lab.yours svg,.lab.right1 svg{width:15px;height:15px;flex:none}
-
-
 
 .nomean{color:var(--muted)}
 .full>p.why{margin:12px 0 2px;padding:10px 12px;border-radius:var(--r-sm);background:var(--fill);font-size:calc(15px*var(--ts));line-height:1.4}
@@ -209,7 +201,7 @@ html,body{overscroll-behavior:none}
 .lab.said{margin:12px 0 4px;font-size:calc(13px*var(--ts));font-weight:600;color:var(--muted);text-transform:none;letter-spacing:.02em}
 .foot.result .rf{position:relative}.dnmore{position:absolute;right:calc(50% - 22px);top:-34px;width:44px;height:34px;display:grid;place-items:center;color:var(--ink2);font-size:calc(15px*var(--ts));opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .2s,transform .2s,visibility .2s}
 .foot.result.more:not(.low):not(.drag) .dnmore{opacity:1;visibility:visible;transform:none}.foot.result.more .dnmore.dn{transform:translateY(3px) scale(.92)}
-@media (max-height:780px){.foot.result .lab.right1{margin-top:8px;padding-top:8px}.foot.result .lab.yours,.foot.result .lab.right1{margin-bottom:3px}.foot.result .full>p.why{margin-top:8px;padding:8px 11px;font-size:calc(14.5px*var(--ts));line-height:1.35}.foot.result .rh{margin-bottom:8px}.lab.said{margin-top:9px}}
+@media (max-height:780px){.foot.result .full>p.why{margin-top:8px;padding:8px 11px;font-size:calc(14.5px*var(--ts));line-height:1.35}.foot.result .rh{margin-bottom:8px}.lab.said{margin-top:9px}}
 
 .foot.result.more:not(.low):not(.drag) .res{-webkit-mask-image:linear-gradient(#000 calc(100% - 28px),transparent);mask-image:linear-gradient(#000 calc(100% - 28px),transparent)}
 /* an answer too long for the sheet gives the arrow a strip of its own: it never lies over a word or a button */

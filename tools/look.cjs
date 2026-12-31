@@ -46,7 +46,7 @@ const look = () => {
 (async () => {
   const b = await chromium.launch(), bad = [], errs = [];
   const run = async (w, h, scheme, who) => {
-    const c = await b.newContext({ viewport: { width: w, height: h }, colorScheme: scheme, reducedMotion: 'reduce' }), p = await c.newPage(); p.setDefaultTimeout(9000); p.on('pageerror', e => errs.push(e.message));
+    const c = await b.newContext({ viewport: { width: w, height: h }, colorScheme: scheme, reducedMotion: 'reduce' }), p = await c.newPage(); p.setDefaultTimeout(9000); p.on('pageerror', e => errs.push(String(e.stack).slice(0, 400)));
     const see = async tag => { for (const x of await p.evaluate(look)) bad.push(`${w} ${who} ${tag}: ${x}`); };
     await p.goto(at); await p.waitForSelector('#tabs a');
     // someone in the middle of chapter 1, with the stop they are at half done

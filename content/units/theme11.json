@@ -98,7 +98,7 @@
      "ex": [
       {
        "s": "椅子 倒 了 ， 快 扶 起来 。",
-       "e": "The chair has fallen over, quick, pick it up. (dǎo)",
+       "e": "The chair has fallen over, quick, pick it up.",
        "ok": true
       },
       {

@@ -92,7 +92,7 @@ body{--z:1}body[data-size=s]{--z:.88}body[data-size=l]{--z:1.18}/* every other t
 @media(prefers-reduced-transparency:reduce){.glass,.lens,.round,.orbplay{background:var(--solid);-webkit-backdrop-filter:none;backdrop-filter:none}}
 /* Content surfaces are solid. card = a resting group, raised = something you can press, well = a recess */
 .card{background:var(--card);border-radius:var(--r-lg);padding:22px;box-shadow:var(--sh-1)}
-.raised{background:var(--solid);border-radius:var(--r-md);box-shadow:var(--sh-2)}
+
 .well{background:var(--fill);border-radius:var(--r-md)}
 .press{transition:transform var(--d-base) var(--spring-soft)}.press.dn{transform:scale(.96);transition-duration:var(--d-press)}
 
@@ -195,10 +195,10 @@ nav#tabs .ic{width:24px;height:24px;transition:transform var(--d-slow) var(--spr
 .btn:not(:disabled).dn{transform:translateY(var(--h));box-shadow:var(--ring);transition-duration:var(--d-press)}
 .btn:not(.main,.good,.bad,:disabled).dn{background:color-mix(in srgb,var(--solid) 87%,var(--ink))}
 .btn.main:not(:disabled).dn,.btn.good.dn,.btn.bad.dn{box-shadow:inset 0 2px 5px #0006}
-.say:not(.snd):not(.ear),.star,.chips button,.step3 button,.tslow,.tspd{background:var(--solid);box-shadow:var(--ring),0 2px 0 1px var(--lip1);color:var(--ink)}
+.say:not(.snd):not(.ear),.star,.chips button,.step3 button,.tslow{background:var(--solid);box-shadow:var(--ring),0 2px 0 1px var(--lip1);color:var(--ink)}
 .star:not([aria-pressed=true]){color:var(--muted)}
 .chips [aria-pressed=true]{background:var(--ink);color:var(--paper)}
-:is(.say:not(.snd):not(.ear),.star,.chips button,.step3 button,.tslow,.tspd).dn{transform:translateY(2px);box-shadow:var(--ring)}
+:is(.say:not(.snd):not(.ear),.star,.chips button,.step3 button,.tslow).dn{transform:translateY(2px);box-shadow:var(--ring)}
 .lit{padding:0 13px;border-radius:var(--r-full);background:var(--solid);box-shadow:var(--ring),0 2px 0 1px var(--lip1);color:var(--ink2)}.lit.dn{transform:translateY(2px);box-shadow:var(--ring)}
 .seg button{color:var(--ink2)}
 /* reading: pinyin only where a word is new; a tap shows a word's pinyin when only characters are on */
@@ -218,7 +218,7 @@ nav#tabs .ic{width:24px;height:24px;transition:transform var(--d-slow) var(--spr
 
 /* Whatever can be pressed and has no press of its own above gives a little and springs back. Checked for every page by tests of the page itself. */
 :is(.dheart,.hm,.dcred,.starts a,.seg button,.costages a,nav#tabs a .ic){transition:scale var(--d-base) var(--spring-soft),color var(--d-base)}
-:is(.dheart,.hm,.starts a,.seg button).dn{scale:.92;transition-duration:var(--d-press)}.dcred.dn{scale:.975;transition-duration:var(--d-press)}
+:is(.dheart,.hm,.starts a,.seg button).dn{scale:.92;transition-duration:var(--d-press)}
 nav#tabs a.dn .ic{scale:.86;transition-duration:var(--d-press)}
 /* a row pressed: the whole line goes down, its star or tick with it (js/press.js). The browser's own press never lights only the link in it */
 .dnr:not(li){background:var(--fill2)!important;box-shadow:none!important}.dnr:not(li,ul){border-radius:var(--r-md)}.dnr>.dn:not(#z){background:none!important}
@@ -228,7 +228,6 @@ nav#tabs a.dn .ic{scale:.86;transition-duration:var(--d-press)}
 :is(.nodes,.costages,.zlist)>li+li::before{content:"";position:absolute;top:0;left:var(--in,14px);right:14px;height:.5px;background:var(--line);transition:opacity var(--d-fast)}:is(.nodes,.zlist):has(>li>*>.sq,>li>*>.photo){--in:68px}
 .nodes>li>:is(a,button):first-child{border-radius:inherit}.nodes>li :is(a,button).dn:not(.star,.ck,.ib,.rm){background:none}
 :is(.nodes,.costages,.zlist)>li.dnr:not(#z){background:var(--fill2);scale:.975;transition-duration:var(--d-press)}:is(.nodes,.costages,.zlist)>li.dnr::before,:is(.nodes,.costages,.zlist)>li.dnr+li::before{opacity:0}
-
 
 /* ---------- how well a word is held: the tag and its list (js/tag-chip.js, js/tag.js) ---------- */
 .tagc{position:relative;display:inline-flex;align-items:center;gap:7px;height:32px;padding:0 9px 0 11px;border:0;border-radius:var(--r-full);background:var(--fill2);color:var(--ink);font:500 calc(14px*var(--ts))/1 Geist,sans-serif;white-space:nowrap}
