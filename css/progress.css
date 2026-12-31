@@ -1,7 +1,7 @@
 /* Pages behind the tabs (streak, XP, settings, inbox, a card set): one top row, then the page. Streak, XP and the calendar. */
 .page.subp{padding-top:max(6px,env(safe-area-inset-top))}
 .tbar{position:sticky;top:0;z-index:8;display:grid;grid-template-columns:44px 1fr auto;align-items:center;min-height:56px;margin:0 -10px 6px;padding:4px 0}
-.tbar::before{content:"";position:absolute;inset:-60px calc(10px - var(--gutter)) -14px;z-index:-1;pointer-events:none;background:linear-gradient(var(--haze) 60%,#0000)}@supports(animation-timeline:scroll()){.tbar::before{animation:h-ground linear both;animation-timeline:scroll(root);animation-range:0 36px}}
+.tbar::before{content:"";position:absolute;inset:-60px calc(10px - var(--gutter)) -14px;z-index:-1;pointer-events:none;background:linear-gradient(var(--haze) 60%,#0000)}@supports(animation-timeline:scroll()){.tbar::before{opacity:0;animation:h-ground linear both;animation-timeline:scroll(root);animation-range:0 36px}}
 @media(min-width:701px){.tbar::before{inset-inline:-70px;-webkit-mask:linear-gradient(90deg,#0000,#000 70px calc(100% - 70px),#0000);mask:linear-gradient(90deg,#0000,#000 70px calc(100% - 70px),#0000)}}
 .tbar h1{font-size:var(--t-md);letter-spacing:-.015em;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tbar .ib{font-size:calc(20px*var(--ts))}
 .tbar-r{display:flex;justify-content:flex-end;min-width:44px}.tbar-r:has(>.round,>.btn,>.star){margin-right:10px}.tbar.bare h1{visibility:hidden}

@@ -86,7 +86,7 @@ a.tohere{position:fixed;left:max(20px,var(--mid) - 215px);right:max(20px,100% - 
 .yh .ymk{visibility:hidden}.yh b{font-weight:inherit}
 @keyframes h-mark{from{transform:translate(var(--hx,0),var(--hy,0))}}@keyframes h-size{from{scale:1}}
 @keyframes h-name{from{transform:none;opacity:1}42%{opacity:0}to{transform:translateY(var(--H,0));opacity:0}}
-@keyframes h-pill{from{translate:-44px}55%{translate:none}}@keyframes h-ground{from{opacity:0}}
+@keyframes h-pill{from{translate:-44px}55%{translate:none}}@keyframes h-ground{from{opacity:0}to{opacity:1}}
 .learn .hm{animation:h-mark linear both}.learn .hm svg{animation:h-size linear both}.learn .yh b{animation:h-name linear both}.learn .badge{animation:h-pill linear both}.learn .hud::before{animation:h-ground linear both}
 @supports(animation-timeline:scroll()){.learn .hm,.learn .hm svg,.learn .yh b,.learn .badge,.learn .hud::before{animation-timeline:scroll(root);animation-range:0 var(--H,64px)}}
 @supports not (animation-timeline:scroll()){.learn .hm,.learn .hm svg,.learn .yh b,.learn .badge,.learn .hud::before{animation-duration:1s;animation-play-state:paused;animation-delay:calc(var(--p,0)*-1s)}}

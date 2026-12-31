@@ -26,12 +26,10 @@
 @supports(animation-timeline:scroll()){.nsky-m,.nsky-h{animation:moon-go linear both;animation-timeline:scroll(root);animation-range:0 240px}@keyframes moon-go{to{transform:translateY(-240px)}}}
 @media(min-width:760px) and (max-width:1023px){:root:root:is([data-at=me],[data-at=progress]){--mx:50%;--my:14px;--moon:48px}}
 /* wide: it stands in the open sky beside the page, as big as that room allows; where there is none, small in the corner */
-@media(min-width:1024px){:root:root{--moon:56px;--my:20px;--mx:calc(100% - 42px)}:root:root:is([data-at=me],[data-at=progress]){--mx:calc(50% + 100px);--my:16px}}
+@media(min-width:1024px){:root:root{--moon:56px;--my:20px;--mx:calc(100% - 42px)}:root:root:is([data-at=me],[data-at=progress]){--mx:calc(50% + 100px);--my:16px}:root:root:has(.tbar-r>*){--mx:calc(50% + 330px);--my:12px;--moon:44px}}
 @media(min-width:1800px) and (min-height:900px){:root:root:root{--gap:calc((100vw - 40px - 1220px*var(--tw))/2);--moon:clamp(84px,var(--gap)*.56,230px);--my:9vh;--mx:calc(100% - var(--gap)/2)}}
 @media(orientation:landscape) and (max-height:500px) and (min-width:560px) and (max-width:1023px){:root:root:root{--moon:34px;--my:8px;--mx:calc(max(12px,env(safe-area-inset-left)) + 32px)}}
 @media(prefers-reduced-motion:reduce){[data-turn] .nsky-w{animation:none}.nsky-n,.nsky-a,.nsky{transition:none}}[data-calm] .nsky,[data-calm] .nsky *{transition:none;animation:none}
-/* the page itself crosses over in one picture while the sky behind it really turns */
-[data-turn] .wall{view-transition-name:sky}
-[data-turn]::view-transition-group(sky){z-index:-1}[data-turn]::view-transition-old(sky){display:none}[data-turn]::view-transition-new(sky){animation:none;mix-blend-mode:normal}
-[data-turn]::view-transition-old(root),[data-turn]::view-transition-new(root){animation-duration:.7s;animation-timing-function:ease-in-out}
-
+/* the page itself crosses over, in two pictures (the page, the tabs), while the living sky behind it really turns */
+:root[data-turn]{view-transition-name:none}[data-turn] main{view-transition-name:page}[data-turn] nav#tabs{view-transition-name:tabs}
+[data-turn]::view-transition-old(*),[data-turn]::view-transition-new(*){animation-duration:.7s;animation-timing-function:ease-in-out}
