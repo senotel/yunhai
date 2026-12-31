@@ -1,9 +1,9 @@
 // The one place that talks to Yunhai's AI server (server/worker.js). Until `at` holds its address, Writing Check is not shown
-// and the translator answers only from its worked examples. The app never holds a key, and never says which plan a learner is on.
+// The app never holds a key, and never says which plan a learner is on.
 import { C, keep } from './cloud-store.js';
 export const SERVER = { at: '', wait: 30000 };
 export const open = () => !!SERVER.at;
-export const ONCE = { check: 300, translate: 500 };
+export const ONCE = { check: 300 };
 export const SORRY = {
   long: 'That is longer than one check can take. Try a part of it.', language: 'Write in Chinese characters and it can be checked.',
   limit: 'That is everything for today. It starts again tomorrow.', busy: 'The server is busy. Try again in a moment.',

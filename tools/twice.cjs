@@ -1,7 +1,7 @@
 // Nothing may be offered twice: on every page and with every fold opened, no two visible rows, options or buttons of one section say the same thing.
 // node tools/twice.cjs (server on 8130)
 const { chromium } = require('playwright');
-const PAGES = 'learn discover cloud cloud.dictionary cloud.translate progress me settings cards courses streak xp'.split(' ');
+const PAGES = 'learn discover cloud cloud.dictionary progress me settings cards courses streak xp'.split(' ');
 const look = () => {
   const seen = new Map(), out = [], heads = [...document.querySelectorAll('main h3,main h2')].filter(x => x.checkVisibility());
   for (const e of document.querySelectorAll('main :is(li>button,li>a,.seg button,[role=radio]),dialog[open] li>button')) {

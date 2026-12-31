@@ -1,85 +1,27 @@
-// Cloud: the translator answers only what it truly has, the analyzer finds the grammar that is there (and not what is not),
+// Cloud: the analyzer finds the grammar that is there (and not what is not),
 // the Explorer's groups are whole, and nothing is remembered outside pomron.cloud.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
-import { MODES, LANGS, translate, match, near, norm } from '../js/cloud-model.js';
 import { SERVER, open as online, left, ONCE, added, marked } from '../js/cloud-server.js';
-import { MODES as HOW, PLAN } from '../server/worker.js';
+import { PLAN } from '../server/worker.js';
 import { parseLex, levelName } from '../js/cloud-lex.js';
 import { segment, analyze, patterns, PATTERNS } from '../js/cloud-analyze.js';
 import { make } from '../js/cloud-dictfb.js';
-import { C, remember, toggleSaved, isSaved, setFlag, flag, knownWords } from '../js/cloud-store.js';
+import { setFlag, flag, knownWords } from '../js/cloud-store.js';
 const R = f => readFileSync(new URL('../' + f, import.meta.url), 'utf8'), J = f => JSON.parse(R(f));
-const EX = J('data/cloud-examples.json'), lex = parseLex(R('data/cloud-lex.txt'));
+const lex = parseLex(R('data/cloud-lex.txt'));
 const HAN = /[\u3400-\u9fff]/, TONE = /[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/;
 
-/* ---------- translator ---------- */
-test('eight modes, Natural first, each with one line saying what it does', () => {
-  assert.deepEqual(MODES.map(m => m[1]), ['Natural', 'Conversational', 'Casual', 'Formal', 'Academic', 'Business', 'Technical', 'Creative']);
-  for (const m of MODES) assert.ok(m[2].length > 20 && m[2].length < 60 && !/[—!]/.test(m[2]), m[1]);
-  assert.deepEqual(EX.modes, MODES, 'the data and the model name the same modes');
-  assert.deepEqual([LANGS.from[0][0], LANGS.to[0][0]], ['en', 'zh']);
-});
-test('about twelve worked examples, each in all eight modes, each mode truly different', () => {
-  assert.ok(EX.examples.length >= 12);
-  for (const e of EX.examples.flatMap(e => e.senses ? e.senses.list.map(x => ({ ...x, id: e.id + '.' + x.id })) : [e])) {
-    const seen = new Set();
-    for (const [id] of MODES) {
-      const r = e.m[id]; assert.ok(r, `${e.id} lacks ${id}`);
-      assert.equal(r.t.length, r.p.length, `${e.id}.${id}: one pinyin for each word`);
-      r.t.forEach((w, i) => { if (HAN.test(w)) assert.ok(r.p[i] && !/\d/.test(r.p[i]) && !HAN.test(r.p[i]), `${e.id}.${id}: ${w} has no pinyin`); else assert.equal(r.p[i], '', `${e.id}.${id}: punctuation carries no pinyin`); });
-      assert.ok(r.t.filter(w => HAN.test(w)).some((w, i) => TONE.test(r.p[r.t.indexOf(w)])), `${e.id}.${id}: tone marks`);
-      assert.ok(r.n.length > 40 && r.n.length < 220 && !/—|!/.test(r.n), `${e.id}.${id}: a short note without dashes`);
-      assert.ok(HAN.test(r.n) || /Technical|Business|Scholarly|Academic|Rare|changes|sky|moonlight/.test(r.n), `${e.id}.${id}: the note points at the wording`);
-      const zh = r.t.join(''); assert.ok(!seen.has(zh), `${e.id}: ${id} repeats another mode`); seen.add(zh);
-    }
-  }
-});
-test('translate answers an example however it is typed, in the mode asked', async () => {
-  const o = { examples: EX.examples };
-  const a = await translate({ text: "  sorry i'm late, the traffic was terrible ", mode: 'casual' }, o);
-  assert.equal(a.ok, true); assert.equal(a.source, 'example'); assert.equal(a.zh, EX.examples.find(e => e.id === 'late').m.casual.t.join('')); assert.ok(a.note);
-  const b = await translate({ text: 'I am really tired today.' }, o); assert.equal(b.ok, true); assert.equal(b.mode, 'natural');
-  const c = await translate({ text: 'Thank you so much for your hlep', mode: 'formal' }, o); assert.equal(c.ok, true, 'one slip of the finger is forgiven');
-  assert.equal((await translate({ text: 'I miss my hometown.', mode: 'nonsense' }, o)).mode, 'natural');
-});
-test('a line with more than one meaning says so, and the meaning can be chosen', async () => {
-  const o = { examples: EX.examples }, a = await translate({ text: "I'm dying" }, o);
-  assert.equal(a.zh, '我快笑死了。'); assert.deepEqual(a.meaning.options.map(x => x.zh), ['我快笑死了。', '我快累死了。', '我快不行了。']); assert.equal(a.sense, 'laugh');
-  const b = await translate({ text: "I'm dying", sense: 'danger', mode: 'technical' }, o); assert.equal(b.zh, '我目前有生命危险。'); assert.equal(b.sense, 'danger');
-  assert.ok((await translate({ text: 'We need to finish this by Friday.' }, o)).meaning.alt); assert.equal((await translate({ text: 'I miss my hometown.' }, o)).meaning, undefined, 'a clear line gets no note');
-});
-test('free text is never faked: it gets a short, positive line and the ready examples', async () => {
-  const r = await translate({ text: 'Where is the nearest hospital?' }, { examples: EX.examples });
-  assert.equal(r.ok, false); assert.equal(r.reason, 'soon'); assert.match(r.message, /^Free translation opens soon/);
-  assert.ok(!('zh' in r) && !('t' in r)); assert.doesNotMatch(r.message, /sorry|cannot|can't|unfortunately|not available|AI/i);
-  assert.equal((await translate({ text: 'I am tired of this problem' }, { examples: EX.examples })).ok, false, 'near is not the same');
-  assert.ok(near('this problem is hard', EX.examples).some(e => e.id === 'complex'));
-  assert.equal((await translate({ text: '   ' }, { examples: EX.examples })).reason, 'empty');
-  assert.equal((await translate({ text: 'hello', to: 'fr' }, { examples: EX.examples })).reason, 'language');
-  assert.equal(match('', EX.examples), null); assert.equal(norm('It’s  RAINING — heavily, outside!'), "it's raining heavily outside");
-});
-test('the seam for a server: one address, plain Chinese back, words and readings added here', async () => {
-  let sent = null; SERVER.at = 'https://example.invalid';
-  const fetch = async (u, o) => { sent = [u, JSON.parse(o.body)]; return { json: async () => ({ ok: true, zh: '你好。', note: 'A greeting.', left: 2989 }) }; }, o = { examples: EX.examples, lex };
-  const r = await translate({ text: 'Hello there', mode: 'formal' }, { ...o, fetch });
-  assert.equal(sent[0], 'https://example.invalid/translate'); assert.deepEqual([sent[1].text, sent[1].mode], ['Hello there', 'formal']); assert.match(sent[1].id, /^[0-9a-f]{24}$/); assert.ok(!('plan' in sent[1]));
-  assert.deepEqual([r.ok, r.source, r.zh, r.note, r.t.length === r.p.length], [true, 'server', '你好。', 'A greeting.', true]); assert.equal(left('translate'), 2989);
-  assert.equal((await translate({ text: 'Hello there' }, { ...o, fetch: async () => { throw new Error('no'); } })).reason, 'offline');
-  const lim = await translate({ text: 'Hello there' }, { ...o, fetch: async () => ({ json: async () => ({ ok: false, reason: 'limit', left: 0 }) }) }); assert.equal(lim.reason, 'limit'); assert.match(lim.message, /tomorrow/);
-  assert.equal((await translate({ text: 'I miss my hometown.' }, { ...o, fetch: async () => { throw new Error('no'); } })).source, 'example', 'examples answer without the network');
-  SERVER.at = ''; assert.equal(online(), false);
-});
-test('Writing Check marks only the words that hold a change, and server and app agree on modes and limits', () => {
+test('Writing Check marks only the words that hold a change, and server and app agree on the limit', () => {
   assert.deepEqual(marked('我昨天去了看望姥姥。', '我昨天去看望了姥姥。', ['我', '昨天', '去', '看望', '了', '姥姥', '。']), [4]);
   assert.deepEqual(marked('你好', '你好', ['你好']), []); assert.deepEqual([...added('', '好')], [0]);
-  assert.deepEqual(Object.keys(HOW), MODES.map(m => m[0])); for (const k of ['check', 'translate']) assert.equal(ONCE[k], PLAN.free[k].once);
+  assert.equal(ONCE.check, PLAN.free.check.once);
   assert.equal(SERVER.at, '', 'the page opens only when a server that passed its exam is set here: then change this line');
 });
 
 /* ---------- what is remembered ---------- */
-test('only pomron.cloud is written, and history stays short and free of repeats', () => {
+test('only pomron.cloud is written', () => {
   for (const f of readdirSync(new URL('../js/', import.meta.url)).filter(f => /^cloud.*\.js$/.test(f))) {
     const src = R('js/' + f);
     assert.doesNotMatch(src, /localStorage\.(set|remove)Item/, f + ' writes storage itself');
@@ -87,11 +29,6 @@ test('only pomron.cloud is written, and history stays short and free of repeats'
     assert.doesNotMatch(src, /made with AI|not affiliated|unofficial|HelloChinese|Pleco|Google/i, f);
   }
   assert.match(R('js/cloud-store.js'), /const KEY = 'pomron\.cloud'/);
-  C.hist = []; C.saved = [];
-  remember({ text: 'A', mode: 'natural', zh: '甲' }, 1); remember({ text: 'a ', mode: 'natural', zh: '甲' }, 2); remember({ text: 'A', mode: 'formal', zh: '乙' }, 3);
-  assert.deepEqual(C.hist.map(h => [h.text, h.mode, h.t]), [['A', 'formal', 3], ['a', 'natural', 2]]);
-  for (let i = 0; i < 80; i++) remember({ text: 'line ' + i, mode: 'natural' }); assert.equal(C.hist.length, 60);
-  assert.equal(toggleSaved({ text: 'A', mode: 'formal' }), true); assert.ok(isSaved({ text: 'a', mode: 'formal' })); assert.equal(toggleSaved({ text: 'A', mode: 'formal' }), false);
   setFlag('known', '银', true, 5); setFlag('known', '行', true, 9); assert.deepEqual(knownWords(), ['行', '银']); setFlag('known', '银', false); assert.ok(!flag('known', '银'));
 });
 

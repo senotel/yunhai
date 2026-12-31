@@ -2,7 +2,7 @@
 // The whole button goes down, and nothing of it stays behind. A finger is really held on every button; then everything else on the screen
 // is looked at: a ring, a shine or a frame that lies on the button's old place and did not move with it is a mistake.
 const { chromium } = require('playwright');
-const P = (process.argv[2] || 'learn,discover,cloud,progress,me,settings,streak,cards,courses,courses.summit,cloud.dictionary,cloud.dictionary.lv5,cloud.explorer.学习,cloud.translate,cloud.pronunciation.你好,plan,week,navigator,tools.tones,t1u1.l1,t1u1.g1').split(',');
+const P = (process.argv[2] || 'learn,discover,cloud,progress,me,settings,streak,cards,courses,courses.summit,cloud.dictionary,cloud.dictionary.lv5,cloud.explorer.学习,cloud.pronunciation.你好,plan,week,navigator,tools.tones,t1u1.l1,t1u1.g1').split(',');
 const seed = () => { const t = Date.now(), done = {}, cards = {}; for (const u of ['t1u1', 't1u2']) 'l1 l2 l3 l4 p1 p2 p3 p4 x1 r1 r2 t1 t2 d s k v'.split(' ').forEach(n => done[u + '.' + n] = { t: t - 3 * 864e5, s: 95 }); ['姥姥', '姥爷', '外公', '外婆', '看望', '亲人'].forEach(k => cards[k] = { s: 3, d: 5, t: t - 9e8, due: t - 1e8, n: 2, l: 0, g: 2, gd: 1 }); localStorage['pomron.v1'] ||= JSON.stringify({ done, cards, stars: { '姥姥': 1 }, days: {}, opt: { t: 5, rd: 1, sn: 1, m2: 1, show: 'new' } }); };
 (async () => {
   const b = await chromium.launch(), bad = new Map(); let n = 0; const list = [...P];

@@ -178,7 +178,7 @@ def text(d=None):
         else: o['m'] = modes(e['m'])
         if 'alt' in e: o['alt'] = dict(zip('tp', tokens(e['alt'][1], H, C)), n=e['alt'][0])
         out['examples'].append(o)
-    W('data/cloud-examples.json', out)
+    pass   # the translator left the app (31 December 2026); content/cloud-translator.json stays as it was written
     p = os.path.join(ROOT, 'content/cloud-explorer.json')
     if os.path.exists(p):
         src = R(p); gs = []

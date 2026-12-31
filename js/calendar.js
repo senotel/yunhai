@@ -45,12 +45,6 @@ function drop(id, after) {
   snack(`“${title(e)}” deleted`, () => { state.dates[id] = { ...e, t: Date.now() }; save(); after?.(); });
 }
 
-// the dates ahead, nearest first, as a short list with days left (Me)
-export function ahead(max = 3) {
-  const now = today(), list = dates().filter(e => (e.to || e.d) >= now).slice(0, max);
-  return list.length ? `<ul class="nodes dlist">${list.map(e => { const n = daysTo(e.d, now); return `<li><button data-date="${e.id}"><i class="sq">${icon(e.kind === 'exam' ? 'target' : e.kind === 'trip' ? 'flag' : 'calendar')}</i><span><b>${esc(title(e))}</b><small>${GB(e.d, { weekday: 'short', day: 'numeric', month: 'long', year: 'numeric' })}${e.to && e.to > e.d ? ' to ' + GB(e.to) : ''}${e.place && e.kind !== 'trip' ? ' · ' + esc(e.place) : ''}</small></span><em class="n num">${n > 0 ? plural(n, 'day') : n === 0 ? 'Today' : 'Now'}</em></button></li>`; }).join('')}</ul>` : '';
-}
-
 /* ---------- add or change a date ---------- */
 // HSK sittings in 2027 on which two independent guides agree (docs/course-research.md). Offered as suggestions only: the test centre decides.
 const HSK = ['2027-01-09', '2027-03-14', '2027-04-10', '2027-05-16', '2027-06-26', '2027-09-12', '2027-10-16', '2027-11-07', '2027-12-11'];

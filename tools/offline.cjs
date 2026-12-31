@@ -13,7 +13,7 @@ const server = http.createServer(async (q, r) => {
   h['Content-Length'] = b.length; if (mode === 'slow') await new Promise(f => setTimeout(f, 900)); r.writeHead(code, h); if (q.method === 'HEAD') return r.end();
   if (mode !== 'slow') return r.end(b); for (let i = 0; i < b.length; i += 4096) { if (r.destroyed) return; r.write(b.subarray(i, i + 4096)); await new Promise(f => setTimeout(f, 100)); } r.end();   // 40 KB a second
 });
-const PAGES = ['cloud', 'cloud.dictionary', 'cloud.dictionary.lv5', 'cloud.explorer.学习', 'cloud.pronunciation.你好', 'cloud.translate', 'discover', 'progress', 'progress.known', 'me', 'plan', 'settings', 'cards', 'courses', 'courses.summit', 'navigator', 'tools.tones', 'streak', 'week'];
+const PAGES = ['cloud', 'cloud.dictionary', 'cloud.dictionary.lv5', 'cloud.explorer.学习', 'cloud.pronunciation.你好', 'discover', 'progress', 'progress.known', 'me', 'plan', 'settings', 'cards', 'courses', 'courses.summit', 'navigator', 'tools.tones', 'streak', 'week'];
 const DEAD = /didn’t load|check your connection|couldn’t|try again/i;
 (async () => {
   await new Promise(f => server.listen(PORT, f)); const b = await chromium.launch(), c = await b.newContext({ viewport: { width: 393, height: 852 }, hasTouch: true, isMobile: true });
@@ -33,9 +33,9 @@ const DEAD = /didn’t load|check your connection|couldn’t|try again/i;
     await walk(p, 'normal'); mode = 'slow'; console.log('slow: opens in', await open(p), 'ms'); await walk(p, 'slow'); mode = 'gone'; console.log('none: opens in', await open(p), 'ms'); await walk(p, 'none'); mode = 'fast'; await p.close();
   }
   if (process.argv[3] !== 'open') {   // the update, from the version people have now
-    const c2 = await b.newContext({ viewport: { width: 393, height: 852 }, hasTouch: true, isMobile: true }), p = await c2.newPage(); old = true; await p.addInitScript(seed, {}); await p.addInitScript(() => { localStorage['pomron.cloud'] ||= JSON.stringify({ mode: 'academic', hist: [], saved: [] }); });
+    const c2 = await b.newContext({ viewport: { width: 393, height: 852 }, hasTouch: true, isMobile: true }), p = await c2.newPage(); old = true; await p.addInitScript(seed, {});
     await open(p); await p.waitForFunction(() => navigator.serviceWorker.controller, null, { timeout: 30000 }); await p.waitForTimeout(1500); await open(p); old = false; let loads = 0; p.on('load', () => loads++); asked = 0; await open(p); for (let i = 0; ; i++) { const m = await p.evaluate(async () => (await import('/js/cloud-store.js')).C.v).catch(() => 0); if (m >= 3) break; if (i > 130) { bad('update: the new version did not arrive'); break; } await p.waitForTimeout(500); } await p.waitForTimeout(1500);
-    const mode2 = await p.evaluate(async () => (await import('/js/cloud-store.js')).C.mode); if (mode2 !== 'casual') bad('update: translator is on ' + mode2); console.log('update from', from + ':', loads, 'loads,', asked, 'files asked for, translator', mode2);
+    console.log('update from', from + ':', loads, 'loads,', asked, 'files asked for');
     // and the next update, while a page other than Learn is open and has been touched: it waits for the background, then comes back to the same page
     await p.evaluate(() => navigator.serviceWorker.ready); await p.tap('#tabs a >> nth=1'); await p.waitForTimeout(500); await p.evaluate(() => { location.hash = 'settings'; }); await p.waitForTimeout(400); const f = JSON.parse(fs.readFileSync(path.join(root, 'data/files.json'))), css = fs.readFileSync(path.join(root, 'css/plan.css')) + '\n/* new */'; f.core['css/plan.css'] = require('crypto').createHash('sha256').update(css).digest('hex').slice(0, 16); f.v = 'next'; patch = { 'css/plan.css': Buffer.from(css), 'data/files.json': Buffer.from(JSON.stringify(f)) };
     asked = 0; loads = 0; await p.evaluate(() => navigator.serviceWorker.controller.postMessage('check')); await p.waitForTimeout(1800); if (loads) bad('update: the page reloaded under the finger'); const n = asked;

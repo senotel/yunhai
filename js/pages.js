@@ -1,8 +1,8 @@
 // The Words tab and the Me tab.
 import { course as road, face } from './camp.js';
 import { bdg, cause } from './tab-badge.js';
-import { ahead, dateSheet } from './calendar.js';
-import { planCard } from './plan-page.js';
+import { dateSheet } from './calendar.js';
+import { datesList } from './plan-page.js';
 import { state, today } from './store.js';
 import { loadVoice, read1 } from './audio.js';
 import { waitLabel } from './srs.js';
@@ -175,16 +175,17 @@ export function me() {
     <div class="cols"><div class="col">
     <div class="mwho">${avatar('big')}<h1>${name ? esc(name) : 'Me'}</h1><p>Chapter ${cur.i + 1} of ${R.chapters}</p></div>
     ${tops.map(n => cause({ id: n.id, ic: n.ic, small: n.s, t: n.t, go: n.href === '#learn' ? 'Start' : 'See', href: n.href })).join('')}
-    <div class="plan-slot">${planCard(false)}</div><div class="ahead-slot"></div>
+    <ul class="nodes mdates"></ul>
+    <ul class="nodes mgo"><li><a href="#navigator"><i class="sq">${icon('target')}</i><span><b>HSK Navigator</b></span>${icon('right')}</a></li><li><a href="#courses"><i class="sq">${icon('learn')}</i><span><b>Your course</b></span>${icon('right')}</a></li></ul>
     ${memoryBlock()}</div><div class="col">
     <div class="hrow" id="medals"><h3>Medals${got ? `<small class="num">${got} of ${R.chapters}</small>` : ''}</h3>${shown < R.outline.length ? `<button class="more mall" aria-expanded="${medalsOpen}"><span class="t1">Show all</span><span class="t2">Show less</span></button>` : ''}</div>
     <section class="card mwrap${medalsOpen ? ' all' : ''}">${R.outline.map((o, j) => { const cs = o.units, n = cs.filter(c => prog[c.i][0] === prog[c.i][1]).length;
       return `<div class="mrow${j < shown ? '' : ' far'}"><p><b>Unit ${o.n}</b><span>${esc(o.en)}</span><em class="num">${n ? `${n} of ${o.chs || cs.length}` : ''}</em></p><div class="medals">${cs.map(c => { const [a, b] = prog[c.i]; return `<button data-u="${c.i}" aria-label="Chapter ${c.i + 1}, ${esc(c.en)}, ${a === b ? 'medal earned' : `${a} of ${b} stops`}">${coin(c, a, b)}<small class="num">${c.i + 1}</small></button>`; }).join('')}</div></div>`; }).join('')}
       ${shown < R.outline.length ? `<div class="mless"><button class="glass">${icon('up')}Show less</button></div>` : ''}</section></div></div></div>`;
   bindMemory();
-  // a date added or changed shows at once in the plan and in the list of what is ahead
-  const slot = $('.ahead-slot'), list = () => { slot.innerHTML = `<ul class="nodes">${ahead().replace(/^<ul[^>]*>|<\/ul>$/g, '')}<li><button class="mdate" data-date><i class="sq">${icon('calendar')}</i><span><b>Add a date</b></span>${icon('plus')}</button></li><li><a href="#navigator"><i class="sq">${icon('target')}</i><span><b>HSK Navigator</b><small>Find your level</small></span>${icon('right')}</a></li><li><a href="#courses"><i class="sq">${icon('flag')}</i><span><b>Your course</b></span>${icon('right')}</a></li></ul>`; }; list();
-  slot.onclick = e => { const b = e.target.closest('[data-date]'); if (b) dateSheet(b.dataset.date ? { id: b.dataset.date } : {}, () => { if (!slot.isConnected) return; $('.plan-slot').innerHTML = planCard(false); list(); }); };
+  // a date added or changed shows at once in the list
+  const slot = $('.mdates'), list = again => { if (slot.isConnected) slot.innerHTML = `${datesList(again === false ? undefined : () => list(false))}<li><button data-date><i class="sq">${icon('calendar')}</i><span><b>Add a date</b></span>${icon('plus')}</button></li>`; }; list();
+  slot.onclick = e => { const b = e.target.closest('[data-date]'); if (b) dateSheet(b.dataset.date ? { id: b.dataset.date } : {}, () => list()); };
   const wrap = $('.mwrap'), hd = $('#medals');
   // tapping the card clears its number; a medal is further down this very page
   $$('.whyc').forEach(a => { a.onclick = e => { markRead(a.dataset.why); if (a.getAttribute('href') !== '#me') return; e.preventDefault(); me(); $('#medals').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth', block: 'start' }); }; });

@@ -91,6 +91,7 @@ function onBack() {
   if ($('#pick')?.open) { $('#pick').close(); return 'stay'; }
   if ($('#sheet').open) { closeSheet(); return 'stay'; }
   const langs = $('.lgp:not(.bye)'); if (langs) { langs.shut(); return 'stay'; }   // the list of languages (js/lang-pick.js)
+  if ($('.dpad')) { $('.dpad').shut(); return 'stay'; }
   const film = $('.yr .yr-x, .opn .op-x'); if (film) { film.click(); return 'stay'; }
   if (document.body.classList.contains('playing')) return deckBack() || backOut();
   if (page === 'navigator') return navi?.navBack() ? 'stay' : 'learn';
@@ -105,7 +106,7 @@ function onBack() {
 }
 // a finished lesson, or one not begun, is not a page to come back to; one that is under way is
 const passing = h => { const [u, ...n] = h.split('.'); return (u === 'play' || !!(D.unit[u] && nodeOf(u + '.' + n.join('.')))) && !midway(); };
-const layered = () => !!$('.unf') || $('#sheet').open || $('#pick')?.open || !$('#pop').hidden || document.body.classList.contains('playing');
+const layered = () => !!$('.unf,.dpad') || $('#sheet').open || $('#pick')?.open || !$('#pop').hidden || document.body.classList.contains('playing');
 try { history.scrollRestoration = 'manual'; } catch { /* not supported */ }
 $$('#tabs a').forEach(a => a.insertAdjacentHTML('afterbegin', icon(a.dataset.i)));
 applyPrefs(); paintDisplay();

@@ -25,7 +25,7 @@ const LOOK = () => {
 };
 module.exports = { LOOK };
 if (require.main === module) (async () => {
-  const P = (process.argv[2] || 'learn,discover,cloud,progress,me,settings,settings.more,streak,review,cards,courses,courses.summit,cloud.dictionary,cloud.dictionary.lv5,cloud.dictionary.学习,cloud.explorer.学习,cloud.translate,cloud.analyze,cloud.pronunciation.你好,plan,words,week,navigator').split(',');
+  const P = (process.argv[2] || 'learn,discover,cloud,progress,me,settings,settings.more,streak,review,cards,courses,courses.summit,cloud.dictionary,cloud.dictionary.lv5,cloud.dictionary.学习,cloud.explorer.学习,cloud.analyze,cloud.pronunciation.你好,plan,words,week,navigator').split(',');
   const seed = () => { const t = Date.now(), done = {}, cards = {}; for (const u of ['t1u1', 't1u2']) 'l1 l2 l3 l4 p1 p2 p3 p4 x1 r1 r2 t1 t2 d s k v'.split(' ').forEach(n => { done[u + '.' + n] = { t: t - 3 * 864e5, s: 95 }; }); ['姥姥', '姥爷', '外公', '外婆', '看望'].forEach(k => { cards[k] = { s: 3, d: 5, t: t - 9e8, due: t - 1e8, n: 2, l: 0, g: 2, gd: 1 }; }); localStorage['pomron.v1'] ||= JSON.stringify({ done, cards, stars: { '姥姥': 1 }, days: {}, opt: { t: 5, rd: 1, sn: 1, m2: 1, show: 'new' } }); };
   const b = await chromium.launch(), bad = {}; const list = [...P];
   await Promise.all([0, 1, 2].map(async () => {

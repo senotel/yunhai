@@ -126,3 +126,7 @@ textarea{display:block;width:100%;border:0;border-radius:var(--r-md);padding:14p
 .sect1{flex:1;font-size:var(--t-lg);font-weight:500;padding-left:4px}
 
 .hrow h3 small{margin-left:8px;font-size:var(--t-sm);font-weight:400}
+/* Me: the dates ahead, each once, then where to go */
+.page.me .col>.nodes{margin-top:0}.page.me .col>.nodes+.nodes{margin-top:16px}.page.me .col>.whyc{margin:0 0 14px}
+.mdates .pr.s,.me .nodes .sq{flex:none}.mdates li>:first-child{min-height:72px}.mdates li:not(:last-child) .sq{width:52px;height:52px;border-radius:50%}.mdates li:last-child .sq,.mgo .sq{margin:0 6px}.mdates li>*>span{flex:1;min-width:0}
+.mdays{display:grid;justify-items:center;min-width:44px;font-style:normal}.nodes .mdays b{color:var(--ink);font-size:26px;line-height:1.05;font-weight:500;letter-spacing:-.04em}.mdays small{font-size:var(--t-xs);color:var(--muted)}

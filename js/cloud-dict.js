@@ -18,8 +18,8 @@ import { tagChip } from './tag-chip.js';
 import { $, $$, D, main, esc, say, slow, pos, toast, openSheet, glide } from './core.js';
 import { C, knownWords, looked, keep } from './cloud-store.js';
 import { loadLex, levelName } from './cloud-lex.js';
-import { open as online } from './cloud-server.js';
-import { ASK } from './cloud-model.js';
+import { drawPad } from './draw-pad.js';
+import { loadHand } from './draw-match.js';
 import { make } from './cloud-dictfb.js';
 import { number, pieces } from './numbers.js';
 import { zline, lv, lookup, starFor, isStar, courseWord } from './cloud-ui.js';
@@ -82,7 +82,7 @@ export const seek = q => { ui.q = q; ui.part = ui.lang = ''; };   // another too
 let focus = false;   // the search field is what the learner came for
 function home() {
   main.innerHTML = `<div class="page subp cl tin cdict">${top('Dictionary', { back: '#cloud' })}
-    <label class="search">${icon('search')}<input id="dfind" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="${ANY}" aria-label="Search the dictionary" value="${esc(ui.q)}"><button class="clr ib" type="button" aria-label="Clear search" hidden>${icon('x')}</button></label>
+    <label class="search">${icon('search')}<input id="dfind" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="${ANY}" aria-label="Search the dictionary" value="${esc(ui.q)}"><button class="clr ib" type="button" aria-label="Clear search" hidden>${icon('x')}</button><button class="clr ib ddraw" type="button" aria-label="Draw a character" aria-expanded="false">${icon('pencil')}</button></label>
     <div class="seg dparts" role="group" aria-label="Search in" style="--n:4;--i:0" data-none>${PARTS.map(([v, t]) => `<button data-part="${v}" aria-pressed="false"${v === 'xx' ? ' aria-haspopup="listbox" aria-expanded="false"' : ''}>${v === 'xx' ? `<span class="xxn">${t}</span>${icon('down')}` : t}</button>`).join('')}</div>
     <div class="dnum" aria-live="polite"></div><div class="dres" aria-live="polite"></div></div>`;
   const find = $('#dfind'), res = $('.dres'), fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
@@ -93,8 +93,8 @@ function home() {
       <h3>Browse by level</h3><ul class="nodes dlv">${d.LEVELS.map(l => `<li><a href="#cloud.dictionary.lv${l.n}"><span><b>${l.name}</b></span><em class="n">${l.count ? l.count.toLocaleString() + ' words' : ''}</em>${icon('right')}</a></li>`).join('')}</ul>`;
   };
   let turn = 0;
-  // after a search with no match: what to try, and buttons that lead on. The translator only when it can answer any text, with the text
-  const wayOn = more => `<p>Check the spelling, or search in another language.</p></div><p class="dfix mid">${more}<button class="btn small" data-part="xx">Choose a language</button>${online() ? '<a class="btn small" data-ask href="#cloud.translate">Translate it</a>' : ''}</p>`;
+  // after a search with no match: what to try, and buttons that lead on.
+  const wayOn = more => `<p>Check the spelling, or search in another language.</p></div><p class="dfix mid">${more}<button class="btn small" data-part="xx">Choose a language</button></p>`;
   const box = $('.dparts'), name = $('.xxn', box), call = c => { const l = c && LANG.nameNow(c); if (name.dataset.c === (l ? c : '')) return; name.dataset.c = l ? c : ''; if (l) fitName(name, l, name.parentElement.clientWidth - 25); else { name.removeAttribute('lang'); name.style.fontSize = ''; name.textContent = 'others'; } },
     light = (p, c = own()) => { call(c); const i = PARTS.findIndex(x => x[0] === p); box.toggleAttribute('data-none', i < 0); if (i >= 0) box.toggleAttribute('data-wide', i === 3); if (i >= 0) glide(box, i); [...box.children].forEach((b, k) => b.setAttribute('aria-pressed', k === i)); };
   const own = () => ui.part === 'xx' ? ui.lang : '', han = () => LANG.nameNow(own())?.sc === 'Hani';
@@ -125,7 +125,7 @@ function home() {
     await draw(); L.all?.then(() => { if (!gone() && L.grown !== true) { L.grown = true; draw(); } });
   };
   const paint = async () => {
-    const q = find.value.trim(); ui.q = find.value; $('.clr').hidden = !q; const t = ++turn; let part = partOf(q); ui.seen = ''; ui.via = part === 'en' ? '' : undefined;
+    const q = find.value.trim(); ui.q = find.value; $('.clr:not(.ddraw)').hidden = !q; const t = ++turn; let part = partOf(q); ui.seen = ''; ui.via = part === 'en' ? '' : undefined;
     if (C.mean && part !== 'en' && !LANG.now(C.mean)) tongue().then(() => { if (t === turn && res.isConnected) paint(); }, () => {});
     if (q && part === 'xx') { $('.dnum').innerHTML = ''; return void inTongue(q, t, ui.lang); }
     // right after opening, the commonest words come first of all: without them English would be taken for a foreign language
@@ -175,11 +175,13 @@ function home() {
   // others: the list of languages opens under it; the first row lets go again and every language is searched
   const languages = async () => { const v = await pickLanguage(box.lastElementChild, { value: ui.lang || ui.seen, first: [{ c: '', n: '', e: 'Any language' }], recent: C.langs }); if (v !== null && box.isConnected) pin(v ? 'xx' : '', v); };
   box.onclick = e => { const b = e.target.closest('[data-part]'); if (b?.dataset.part === 'xx') { e.stopPropagation(); return void languages(); } if (b) { closePick(null); pin(ui.part === b.dataset.part ? '' : b.dataset.part); if (!e.isTrusted || fine || !find.value) find.focus({ preventScroll: true }); } };
-  res.onclick = e => { const b = e.target.closest('[data-fix]'), a = e.target.closest('[data-part]'), t = e.target.closest('[data-ask]'), i = e.target.closest('[data-in]'), l = e.target.closest('[data-lang]'); if (l) return void talkIn(l).then(ok => ok && paint()); if (t) { ASK.text = find.value.trim(); return; } if (a?.dataset.part === 'xx') { e.stopPropagation(); scrollTo(0, 0); return void languages(); } const word = (i || a)?.dataset.q; if (word) find.value = word; if (i) return pin('xx', i.dataset.in); if (a) pin(a.dataset.part); if (b) { find.value = b.dataset.fix; paint(); scrollTo(0, 0); } };
+  res.onclick = e => { const b = e.target.closest('[data-fix]'), a = e.target.closest('[data-part]'), i = e.target.closest('[data-in]'), l = e.target.closest('[data-lang]'); if (l) return void talkIn(l).then(ok => ok && paint()); if (a?.dataset.part === 'xx') { e.stopPropagation(); scrollTo(0, 0); return void languages(); } const word = (i || a)?.dataset.q; if (word) find.value = word; if (i) return pin('xx', i.dataset.in); if (a) pin(a.dataset.part); if (b) { find.value = b.dataset.fix; paint(); scrollTo(0, 0); } };
   find.oninput = paint;
   find.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); const a = $('.wl .go', res); if (a) a.click(); } else if (e.key === 'Escape' && find.value) { find.value = ''; paint(); } };
-  $('.clr').onclick = () => { find.value = ''; paint(); find.focus(); };
-  paint(); if (fine || focus) find.focus({ preventScroll: true }); focus = false;
+  $('.clr:not(.ddraw)').onclick = () => { find.value = ''; paint(); find.focus(); };
+  // drawn instead of typed: the characters go where typing would put them, and the results stand above the pad
+  $('.ddraw').onclick = () => { closePick(null); find.blur(); drawPad($('.ddraw'), c => { find.value = (ZH.test(find.value) ? find.value : '') + c; paint(); scrollTo(0, 0); }); };
+  loadHand().catch(() => {}); paint(); if (fine || focus) find.focus({ preventScroll: true }); focus = false;
 }
 
 /* ---------- a list: one level, or your words ---------- */

@@ -18,7 +18,7 @@ import { current, made } from './paths.js';
 import { nextStop } from './camp.js';
 import { ownCards } from './sets.js';
 import { loadLex, lexNow } from './cloud-lex.js';
-import { dates, daysTo, title, holiday, put } from './calendar.js';
+import { dates, daysTo, title, holiday, put, dateSheet } from './calendar.js';
 import { examOf, hskOf, isHsk } from './exams.js';
 import { kindOf, shape, suggest, finalDays, nearLevel, festOf, tipsFor, phrasesFor, mainland, dayGoals, doneIn } from './plan.js';
 
@@ -110,10 +110,20 @@ const label = g => {
 };
 const findTip = id => T && (T.tips.find(t => t.id === id) || Object.values(T.fest).flatMap(f => f.tips).find(t => t.id === id));
 
-/* ---------- the card on Learn and Me ---------- */
+/* ---------- Me: every date ahead once, with today's part of its plan ---------- */
+export function datesList(again = () => {}) {
+  const now = today(), list = dates().filter(e => (e.to || e.d) >= now).slice(0, 4), due = [];
+  const html = list.map(e => {
+    const n = daysTo(e.d), on = !!e.plan?.on && kindOf(e) && n > 0, p = on ? progress(e) : null; if (on && !p) due.push(openDay(e)); const next = p?.rows.find(g => g.at < g.n); if (next && (next.tip || next.todo) && !T) due.push(loadTrip());
+    const day = GB(e.d, { weekday: 'short', day: 'numeric', month: 'short' }) + (e.to && e.to > e.d ? ' to ' + GB(e.to, { day: 'numeric', month: 'short' }) : ''), face = on ? ring(p?.part || 0, p ? p.x === p.n && p.n ? icon('check') : `<b class="num">${p.x}/${p.n}</b>` : '', 's') : `<i class="sq">${icon(e.kind === 'exam' ? 'target' : e.kind === 'trip' ? 'flag' : 'calendar')}</i>`;
+    const inner = `${face}<span><b>${esc(title(e))}</b><small>${on ? next ? esc(label(next)[0]) : p ? 'Today is done' : ' ' : day}</small></span><em class="mdays"><b class="num">${n > 0 ? n : ''}</b><small>${n > 0 ? n === 1 ? 'day' : 'days' : n === 0 ? 'Today' : 'Now'}</small></em>`;
+    return `<li>${on ? `<a href="#plan.${e.id}">${inner}</a>` : `<button data-date="${e.id}">${inner}</button>`}</li>`; }).join('');
+  if (due.length) Promise.all(due).then(again, () => {}); return html;
+}
+/* ---------- the card on Learn ---------- */
 export const planCard = (day = true) => D.words.length ? (day ? weekCard() : '') + plans().slice(0, 3).map(oneCard).join('') + unplanned().map(askCard).join('') : '';
 // a date ahead that was never asked about gets a card of its own, until it is answered either way
-const unplanned = () => Object.values(state.dates).filter(e => e && e.d && !e.x && kindOf(e) && !e.plan && daysTo(e.d) > 0).sort((a, b) => a.d < b.d ? -1 : 1).slice(0, 1);
+const unplanned = () => Object.values(state.dates).filter(e => e && e.d && !e.x && !e.gone && kindOf(e) && !e.plan && daysTo(e.d) > 0).sort((a, b) => a.d < b.d ? -1 : 1).slice(0, 1);
 const askCard = e => { const n = daysTo(e.d); return `<button class="card planc pask" data-ask="${e.id}"><i class="sq">${icon(kindOf(e) === 'exam' ? 'target' : kindOf(e) === 'trip' ? 'flag' : 'calendar')}</i><span class="pc"><b>${esc(title(e))}</b><small>Make a study plan</small></span><span class="pd"><b class="num">${n}</b><small>${n === 1 ? 'day' : 'days'}</small></span></button>`; };
 document.addEventListener('click', ev => { const b = ev.target.closest?.('[data-ask]'), e = b && state.dates[b.dataset.ask]; if (e) offerPlan(e, () => { if (state.dates[e.id]?.plan) $$(`[data-ask="${e.id}"]`).forEach(x => x.remove()); }); });
 function oneCard(e) {
@@ -153,7 +163,7 @@ function dayPage(e) {
   const n = daysTo(e.d), p = progress(e), plan = e.plan, now = today(), won = p && keepDay(e, p), h = state.dates[e.id].plan.hist || {}, t0 = dayNum(plan.t0), nth = dayNum(now) - t0 + 1, whole = dayNum(e.d) - t0;
   const exam = kindOf(e) === 'exam', fin = finalDays(whole), last = numKey(dayNum(e.d) - fin), inFinal = now >= last, pool = poolOf(e, plan), m = met(pool), aim = exam ? Math.min(pool.length, Math.max(m, shape({ kind: 'exam', days: Math.max(1, n), left: pool.length - m, met: m, pace: plan.pace }).covers + m)) : 0;
   const from = Math.max(t0, dayNum(now) - 3), week = Array.from({ length: 7 }, (_, i) => numKey(from + i)).filter(k => k <= e.d);
-  main.innerHTML = `<div class="page subp planpg${won ? ' won' : ''}">${top(title(e), { back: '#me', right: `<button class="ib pedit" aria-label="Change the plan">${icon('gear')}</button>` })}
+  main.innerHTML = `<div class="page subp planpg${won ? ' won' : ''}">${top(title(e), { back: '#me', right: `<button class="ib pdate" aria-label="Change the date">${icon('calendar')}</button><button class="ib pedit" aria-label="Change the plan">${icon('gear')}</button>` })}
     <section class="plhero">${ring(p?.part || (n <= 0 ? 1 : 0), n > 0 ? `<b class="num">${n}</b><small>${n === 1 ? 'day to go' : 'days to go'}</small>` : `<b class="ptd">Today</b>`)}
       <div class="pway" role="img" aria-label="Day ${nth} of ${whole}. New ${exam ? 'words' : 'phrases'} until ${GB(last)}, then review only"><i style="--w:${whole - fin};--p:${Math.min(1, (nth - 1) / Math.max(1, whole - fin))}"></i>${fin ? `<i style="--w:${fin};--p:${inFinal ? Math.min(1, (dayNum(now) - dayNum(last) + 1) / fin) : 0}"></i>` : ''}</div>
       <div class="pwayl" style="--a:${whole - fin};--b:${fin || 0}"><span${inFinal ? '' : ' class="on"'}>${exam ? 'Learn' : 'Get ready'}</span>${fin ? `<span${inFinal ? ' class="on"' : ''}>${inFinal ? 'Final review' : 'Review from ' + GB(last, { day: 'numeric', month: 'short' })}</span>` : ''}</div></section>
@@ -164,6 +174,7 @@ function dayPage(e) {
     ${exam ? `<div class="hrow"><h3>Words</h3><span class="num">${m.toLocaleString('en')} of ${aim.toLocaleString('en')}</span></div><div class="bar pbar"><i style="width:${aim ? 100 * m / aim : 0}%"></i></div>` : ''}
     ${state.sets['plan-' + e.id]?.items?.length ? `<a class="btn wide pset" href="#set.plan-${e.id}">${icon('cards')}${exam ? 'Words so far' : 'All phrases so far'}</a>` : ''}</div>`;
   if (won) { chime('done'); navigator.vibrate?.([12, 60, 18]); }
+  $('.pdate').onclick = () => dateSheet({ id: e.id }, () => { if (state.dates[e.id]?.gone) go('me'); else planPage(e.id); });
   $('.pedit').onclick = () => offerPlan(state.dates[e.id], () => planPage(e.id));
   if ($('.plday')) $('.plday').onclick = () => open(state.dates[e.id], p.rows.find(g => g.at < g.n));
   if ($('.goals')) $('.goals').onclick = ev => { const b = ev.target.closest('[data-g]'); if (b) open(state.dates[e.id], p.rows[+b.dataset.g]); };
