@@ -71,4 +71,4 @@ body:not(:has(.learn)) .wall .fx{opacity:0}.playing .wall::before{opacity:.35}.p
 @media(prefers-reduced-motion:reduce){.wall::before,.wall .fx::after{animation:none!important}:is([data-season=newyear],[data-season=springfestival],[data-season=winter]) .wall .fx::after{opacity:0}}
 [data-calm] .wall::before,[data-calm] .wall .fx::after{animation:none!important}[data-calm]:is([data-season=newyear],[data-season=springfestival],[data-season=winter]) .wall .fx::after{opacity:0}
 /* in a lesson the lesson's own picture covers the wall: what cannot be seen is not drawn */
-:root:has(#bd:not(.wash)) .wall :is(.nsky,.nsky-a,.fx){visibility:hidden;transition:visibility 0s .9s}
+:root:has(#bd:not(.wash)) .wall :is(.nsky,.fx){visibility:hidden;transition:visibility 0s .9s}

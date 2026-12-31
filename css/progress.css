@@ -1,7 +1,8 @@
 /* Pages behind the tabs (streak, XP, settings, inbox, a card set): one top row, then the page. Streak, XP and the calendar. */
 .page.subp{padding-top:max(6px,env(safe-area-inset-top))}
 .tbar{position:sticky;top:0;z-index:8;display:grid;grid-template-columns:44px 1fr auto;align-items:center;min-height:56px;margin:0 -10px 6px;padding:4px 0}
-@media(max-width:700px){.tbar::before{content:"";position:absolute;inset:-6px calc(10px - var(--gutter)) -14px;z-index:-1;pointer-events:none;background:linear-gradient(var(--haze) 60%,#0000)}@supports(animation-timeline:scroll()){.tbar::before{animation:h-ground linear both;animation-timeline:scroll(root);animation-range:0 36px}}}
+.tbar::before{content:"";position:absolute;inset:-60px calc(10px - var(--gutter)) -14px;z-index:-1;pointer-events:none;background:linear-gradient(var(--haze) 60%,#0000)}@supports(animation-timeline:scroll()){.tbar::before{animation:h-ground linear both;animation-timeline:scroll(root);animation-range:0 36px}}
+@media(min-width:701px){.tbar::before{inset-inline:-70px;-webkit-mask:linear-gradient(90deg,#0000,#000 70px calc(100% - 70px),#0000);mask:linear-gradient(90deg,#0000,#000 70px calc(100% - 70px),#0000)}}
 .tbar h1{font-size:var(--t-md);letter-spacing:-.015em;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tbar .ib{font-size:calc(20px*var(--ts))}
 .tbar-r{display:flex;justify-content:flex-end;min-width:44px}.tbar-r:has(>.round,>.btn,>.star){margin-right:10px}.tbar.bare h1{visibility:hidden}
 .tbar .txt{min-height:44px;padding:0 10px;font-weight:500;color:var(--ink);border-radius:var(--r-full)}.tbar .txt.dn{background:var(--fill)}.tbar .txt:disabled{color:var(--muted);opacity:.6}
@@ -25,8 +26,8 @@ body:has(.deck,.dend) #snack,.playing #snack{bottom:max(20px,env(safe-area-inset
 .cal-g{row-gap:2px;touch-action:pan-y}.cal-g.f{animation:resf var(--d-base) var(--ease)}.cal-g.b{animation:resb var(--d-base) var(--ease)}
 .cd{position:relative;width:100%;max-width:52px;height:44px;display:grid;place-items:center;border-radius:var(--r-full);font-size:calc(16px*var(--ts));color:var(--ink)}
 .cd span{position:relative;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;transition:transform var(--d-base) var(--spring-soft),background var(--d-fast)}.cd.dn span{transform:scale(.88);transition-duration:var(--d-press)}@media(max-width:340px){.cd span{width:33px;height:33px}}
-.l1 span,i.l1{background:color-mix(in oklab,var(--ink) 15%,#0000)}.l2 span,i.l2{background:color-mix(in oklab,var(--ink) 34%,#0000)}.l3 span,i.l3{background:color-mix(in oklab,var(--ink) 66%,var(--card))}.l4 span,i.l4{background:var(--ink)}
-.cd.l3,.cd.l4{color:var(--card);font-weight:500}.cd.later{color:var(--faint)}.cd.l0:not(.later):not(.now){color:var(--muted)}
+.l1 span,i.l1{background:color-mix(in oklab,var(--ink) 10%,#0000)}.l2 span,i.l2{background:color-mix(in oklab,var(--ink) 20%,#0000)}.l3 span,i.l3{background:color-mix(in oklab,var(--ink) 66%,var(--solid))}.l4 span,i.l4{background:var(--ink)}
+.cd.l3,.cd.l4{color:var(--on);font-weight:500}.cd.later{color:var(--faint)}.cd.l0:not(.later):not(.now){color:var(--muted)}
 /* a rest day: nothing done, the run unbroken */
 .cd.rd span{box-shadow:inset 0 0 0 1.5px var(--faint)}
 .cd.now span{box-shadow:0 0 0 2px var(--card),0 0 0 4px var(--tint)}.cd.now.l0{color:var(--tint);font-weight:500}

@@ -80,4 +80,4 @@ nav.addEventListener('keydown', e => {
   const i = links.indexOf(document.activeElement), d = e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : e.key === 'ArrowLeft' || e.key === 'ArrowUp' ? -1 : 0;
   if (i >= 0 && d) { e.preventDefault(); links[(i + d + N) % N].focus(); }
 });
-addEventListener('resize', () => { measure(); x = tx = at * cell; });
+addEventListener('resize', () => { measure(); if (placed && !hold) rest(at, false); else x = tx = at * cell; });

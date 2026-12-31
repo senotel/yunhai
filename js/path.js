@@ -202,8 +202,10 @@ export function learn() {
   loadTheme(t.n).then(th => { TH[t.n] = th; }).catch(() => {});
 }
 // Natural Speech on or off (js/natural-ui.js): the side stops of the road come and go, nothing else moves
-document.addEventListener('yunhai-nat', e => setTimeout(() => {
-  if (!$('.learn')) return; const y = scrollY; learn(); scrollTo(0, y); if (e.detail && !reduce()) $$('.trail').forEach((x, i) => x.animate([{ scale: 0 }, { scale: 1.12, offset: .7 }, { scale: 1 }], { duration: 420, delay: 60 * i, easing: 'ease-out', fill: 'backwards' })); }, reduce() || e.detail ? 0 : 260));
+// (the page waits until the switch has finished moving: drawn sooner, the button would jump)
+let natT = 0;
+document.addEventListener('yunhai-nat', e => { clearTimeout(natT); natT = setTimeout(() => {
+  if (!$('.learn')) return; const y = scrollY; learn(); scrollTo(0, y); if (e.detail && !reduce()) $$('.trail').forEach((x, i) => x.animate([{ scale: 0 }, { scale: 1.12, offset: .7 }, { scale: 1 }], { duration: 420, delay: 60 * i, easing: 'ease-out', fill: 'backwards' })); }, reduce() ? 0 : 1150); });
 // a finished part opens, or closes again, where it stands
 function fold(b) { const id = b.dataset.fold, at = b.getBoundingClientRect().top; unfolded.has(id) ? unfolded.delete(id) : unfolded.add(id); learn(); const n = $(`.pfold[data-fold="${id}"]`); if (n) { scrollBy(0, n.getBoundingClientRect().top - at); n.focus({ preventScroll: true }); } }
 const shut = () => { const b = $('.bub1:not(.bye)'); if (b) { b.classList.add('bye'); setTimeout(() => b.remove(), 160); } $$('.stop.sel').forEach(x => x.classList.remove('sel')); };

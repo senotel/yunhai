@@ -8,6 +8,7 @@ import { $, $$, D, esc, seg, line, say, plain, loadTheme, loadStrokes } from './
 import { T, keep, R, page, setRedraw, level, words, loading, failed, round, result, index, IX, known, plural, setKey, held, hold, byTopic } from './tools-kit.js';
 import { onCamp, patterns } from './camp.js';
 import { shuffle, draw, clock, lookUp } from './tools-level.js';
+import { inkNow, followInk, HINT } from './ink.js';
 import { build } from './tools-ear.js';
 
 const seen = new Set();
@@ -26,8 +27,9 @@ async function pad(el, x, stage, done) {
   const t = R.n, box = $('.tink', el);
   const [{ default: HW }, ink] = await Promise.all([import('./hanzi-writer.js'), loadStrokes(x.n)]);
   if (t !== R.n || !box.isConnected) return null;
-  const dark = getComputedStyle(document.body).color, px = box.clientWidth; box.innerHTML = '';
-  const hw = HW.create(box, x.c, { width: px, height: px, padding: px * .06, charDataLoader: (c, ok) => ok(ink[c]), showCharacter: false, showOutline: stage === 'trace', strokeColor: dark, outlineColor: 'rgba(136,136,136,.3)', drawingColor: dark, drawingWidth: 22, highlightColor: '#ba163f', showHintAfterMisses: stage === 'trace' ? 1 : 2, markStrokeCorrectAfterMisses: 4, leniency: stage === 'trace' ? 2.1 : 1.8 });
+  const px = box.clientWidth; box.innerHTML = '';
+  const hw = HW.create(box, x.c, { width: px, height: px, padding: px * .06, charDataLoader: (c, ok) => ok(ink[c]), showCharacter: false, showOutline: stage === 'trace', strokeColor: inkNow(), outlineColor: 'rgba(136,136,136,.3)', drawingColor: inkNow(), drawingWidth: 22, highlightColor: HINT, showHintAfterMisses: stage === 'trace' ? 1 : 2, markStrokeCorrectAfterMisses: 4, leniency: stage === 'trace' ? 2.1 : 1.8 });
+  followInk(box, () => hw);
   const quiz = () => hw.quiz({ onComplete: d => done?.(d.totalMistakes) });
   const show = () => hw.animateCharacter({ onComplete: () => { if (stage !== 'watch' && box.isConnected) setTimeout(() => { if (box.isConnected) { hw.hideCharacter(); quiz(); } }, 500); } });
   if (stage === 'watch') show(); else quiz();

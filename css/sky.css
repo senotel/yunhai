@@ -18,8 +18,12 @@
 /* where the moon stands: in the free corner of each page, never behind words */
 :root{--moon:54px;--mx:84%;--my:calc(env(safe-area-inset-top) + 9px)}
 [data-at=learn]{--mx:15%;--my:15vh;--moon:72px}[data-at=discover]{--mx:69%;--my:calc(env(safe-area-inset-top) + 20px)}[data-at=cloud]{--mx:80%;--moon:64px;--my:calc(env(safe-area-inset-top) + 18px)}
+:root:has(#bd:not(.wash)) .nsky-a{opacity:0}
 @media(max-width:1023px){body.playing .nsky-a,body:has(.bgn) .nsky-a{opacity:0}}
 [data-at=progress]{--mx:86%;--my:calc(env(safe-area-inset-top) + 92px)}[data-at=me]{--mx:74%;--my:calc(env(safe-area-inset-top) + 84px);--moon:46px}:root:has(.nvg){--mx:16%}
+/* beside a button in the corner it moves over, between the way back and the title; and it leaves with the page, so words never cross it */
+@media(max-width:1023px){:root:has(.tbar-r>*){--mx:29%;--moon:38px;--my:calc(env(safe-area-inset-top) + 16px)}}
+@supports(animation-timeline:scroll()){.nsky-m,.nsky-h{animation:moon-go linear both;animation-timeline:scroll(root);animation-range:0 240px}@keyframes moon-go{to{transform:translateY(-240px)}}}
 @media(min-width:760px) and (max-width:1023px){:root:root:is([data-at=me],[data-at=progress]){--mx:50%;--my:14px;--moon:48px}}
 /* wide: it stands in the open sky beside the page, as big as that room allows; where there is none, small in the corner */
 @media(min-width:1024px){:root:root{--moon:56px;--my:20px;--mx:calc(100% - 42px)}:root:root:is([data-at=me],[data-at=progress]){--mx:calc(50% + 100px);--my:16px}}

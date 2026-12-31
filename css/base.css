@@ -4,10 +4,10 @@
 @font-face{font-family:Geist;src:url(../fonts/geist-medium.woff2) format("woff2");font-weight:500 900;font-display:swap}
 :root{color-scheme:light dark;
 /* day: deep sky ink on cloud white. night: moonlight on night blue */
---paper:light-dark(#cfe3f7,#121c43);--ink:light-dark(#0d2140,#f3f7ff);--ink2:light-dark(#20365a,#d8e2f6);--muted:light-dark(#384d6c,#b8c6e2);--faint:light-dark(#17386b47,#ffffff47);
---card:light-dark(#ffffffd1,#5a75c038);--solid:light-dark(#ffffff,#2d3d76);--fill:light-dark(#1a4a8c14,#c9d8ff1a);--fill2:light-dark(#1a4a8c24,#c9d8ff2e);--line:light-dark(#1640771f,#dbe5ff21);
+--paper:light-dark(#cfe3f7,#121c43);--ink:light-dark(#0d2140,#f3f7ff);--on:light-dark(#ffffff,#10244a);--ink2:light-dark(#20365a,#d8e2f6);--muted:light-dark(#384d6c,#c8d4ef);--faint:light-dark(#17386b47,#ffffff47);
+--card:light-dark(#ffffffd1,#4f6ab833);--solid:light-dark(#ffffff,#2d3d76);--fill:light-dark(#1a4a8c14,#c9d8ff1a);--fill2:light-dark(#1a4a8c24,#c9d8ff2e);--line:light-dark(#1640771f,#dbe5ff21);
 /* rose is the light of the hour: the tab one is on, the edge of the main button, the stop that is next. Red and green only ever mean wrong and right */
---crimson:#c2315a;--tint:light-dark(#a3224a,#ffb3c2);--rose:#ff9db3;--peach:#ffc9a8;--gold:light-dark(#b87a00,#ffcf6b);--mk:light-dark(#ffe2a6,#6a5320);   /* --mk: the marker pen, for words to look at; red is only ever a mistake */
+--crimson:#c2315a;--tint:light-dark(#a3224a,#ffc2cd);--rose:#ff9db3;--peach:#ffc9a8;--gold:light-dark(#b87a00,#ffcf6b);--mk:light-dark(#ffe2a6,#6a5320);   /* --mk: the marker pen, for words to look at; red is only ever a mistake */
 /* the one action on a page: deep sky by day, moonlight by night, standing on an edge of rose */
 --act:linear-gradient(light-dark(#274778,#ffffff),light-dark(#112649,#e3ebfb));--on-act:light-dark(#fff,#10244a);--act-lip:light-dark(#e58a92,#f0929f);
 
@@ -23,7 +23,7 @@
 --sh-3:0 2px 5px light-dark(#102c5c0f,#03081a59),0 18px 36px -18px var(--shade);
 --sh-4:0 -1px 0 light-dark(#0000,#ffffff14),0 -18px 70px light-dark(#102c5c33,#03081ab3);
 /* a pane: what a list lies on. Clear, lit from above */
---pane:linear-gradient(172deg,light-dark(#ffffffe6,#8fa8f033),light-dark(#ffffffbd,#7d97e024) 60%);--panes:inset 0 .5px 0 light-dark(#fff,#ffffff2e),0 0 0 .5px var(--line),0 1px 2px light-dark(#102c5c0a,#03081a4d);
+--pane:linear-gradient(172deg,light-dark(#ffffffe6,#859fea29),light-dark(#ffffffbd,#738dd61c) 60%);--panes:inset 0 .5px 0 light-dark(#fff,#ffffff2e),0 0 0 .5px var(--line),0 1px 2px light-dark(#102c5c0a,#03081a4d);
 /* shape and space */
 --r-xs:8px;--r-sm:12px;--r-md:18px;--r-lg:26px;--r-xl:34px;--r-full:999px;
 --sp-1:4px;--sp-2:8px;--sp-3:12px;--sp-4:16px;--sp-5:20px;--sp-6:24px;--sp-8:32px;--sp-10:40px;--gutter:20px;
@@ -67,7 +67,7 @@ p{text-wrap:pretty}
 /* ---------- Chinese: pinyin set over characters ----------
    One size knob (font-size on .zh). Pinyin is .56em (never under 10.5px), hugs its word, may overhang a hair so wide syllables
    do not push characters apart; rows sit further apart than pinyin sits from its characters. */
-body{--z:1}body[data-size=s]{--z:.88}body[data-size=l]{--z:1.18}/* every other text goes with it */:root[data-size=s]{--tu:.91}:root[data-size=l]{--tu:1.14}
+body{--z:var(--tw)}body[data-size=s]{--z:calc(.88*var(--tw))}body[data-size=l]{--z:calc(1.18*var(--tw))}/* every other text goes with it */:root[data-size=s]{--tu:.91}:root[data-size=l]{--tu:1.14}
 .zh{font-family:Geist,var(--zh);font-size:calc(22px*var(--z));line-height:1.22;display:inline-flex;flex-wrap:wrap;align-items:flex-end;row-gap:.5em;font-kerning:normal}
 .zh.s{font-size:calc(18px*var(--z))}.zh.l{font-size:calc(28px*var(--z))}.zh.xl{font-size:calc(40px*var(--z))}
 .tok,.face{display:inline-flex;flex-direction:column;align-items:center;padding:0 .13em;border-radius:.3em}.tok{cursor:pointer;transition:background var(--d-fast)}.tok.dn{background:var(--fill)}.tok.suf{margin-left:-.26em}:is(.egl,.passage,.tch-they) .zh{margin-left:-.13em}

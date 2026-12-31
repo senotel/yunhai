@@ -39,7 +39,7 @@ main{padding-left:var(--rail)}
   .page:is(.cdict,.weekpg,.copg){max-width:calc(1000px*var(--tw))}
   .weekpg .recap{display:grid;grid-template-columns:1fr 1fr;column-gap:36px}.weekpg .recap li:nth-child(2){border:0}
   .colist{grid-template-columns:repeat(3,1fr)}.navc{max-width:none}
-  .coone .cohero{height:calc(320px*var(--tw))}
+  .coone{--cohh:min(calc(320px*var(--tw)),38svh)}
   :is(.costages,.counits,.dlv,.xsets){display:grid;grid-template-columns:1fr 1fr;column-gap:24px}:is(.costages,.counits,.dlv,.xsets)>li:nth-child(2){box-shadow:none}
   .page{padding-bottom:70px}.page:is(.cword,.can,.cpron,.ctr,.cdict){padding-bottom:70px}
   .cogo .btn{max-width:calc(420px*var(--tw));margin-inline:auto}.cogo{display:grid;justify-items:center}.cocan{text-align:center}
@@ -49,3 +49,12 @@ main{padding-left:var(--rail)}
   .sheet{width:min(560px*var(--tw),100vw)}
 }
 @media(min-width:1500px) and (min-height:800px){.page:not(.end,.play,.coone){padding-top:calc(84px*var(--tw))}.page.subp{padding-top:calc(24px*var(--tw))}.page:is(.chub,.pgo,.me,.disc):not(.subp){padding-top:calc(30px*var(--tw))}}
+
+/* a lesson: larger letters, a wider sheet, four answers two by two */
+@media(min-width:1024px) and (min-height:640px){:root:has(body.playing){--tw:1.12}
+  .play{max-width:calc(720px*var(--tw))}.foot{width:min(720px*var(--tw),100vw)}
+  .opts:not(.tns,.tps):has(>:nth-child(4):last-child){grid-template-columns:1fr 1fr}.opts:not(.tns,.tps)>button{min-height:calc(58px*var(--tw))}
+}
+@media(min-width:1440px) and (min-height:800px){:root:has(body.playing){--tw:1.24}}
+@media(min-width:1800px) and (min-height:900px){:root:has(body.playing){--tw:1.4}}
+@media(min-width:2300px) and (min-height:1100px){:root:has(body.playing){--tw:1.75}}

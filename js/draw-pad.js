@@ -3,6 +3,7 @@ import { $, esc } from './core.js';
 import { icon } from './icons.js';
 import { sfx } from './sfx.js';
 import { loadHand, match } from './draw-match.js';
+import { follow } from './ink.js';
 const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
 export function drawPad(btn, take) {
   const had = $('.dpad'); if (had) return had.shut();
@@ -25,6 +26,6 @@ export function drawPad(btn, take) {
   $('.dpu', box).onclick = () => { strokes.pop(); draw(); find(); }; $('.dpx', box).onclick = () => { strokes.length = 0; draw(); find(); };
   out.onclick = e => { const b = e.target.closest('[data-c]'); if (!b) return; strokes.length = 0; draw(); find(); sfx('tap'); take(b.dataset.c); };
   box.shut = () => { document.body.classList.remove('drawing'); btn.setAttribute('aria-expanded', 'false'); removeEventListener('resize', size); if (calm()) return box.remove(); box.style.pointerEvents = 'none'; box.animate([{ translate: '0 0' }, { translate: '0 105%' }], { duration: 220, easing: 'cubic-bezier(.4,0,.8,.4)', fill: 'forwards' }).finished.then(() => box.remove(), () => box.remove()); };
-  $('.dpd', box).onclick = box.shut; addEventListener('resize', size); addEventListener('hashchange', () => { removeEventListener('resize', size); document.body.classList.remove('drawing'); box.remove(); }, { once: true }); size();
+  $('.dpd', box).onclick = box.shut; addEventListener('resize', size); follow(cv, draw); addEventListener('hashchange', () => { removeEventListener('resize', size); document.body.classList.remove('drawing'); box.remove(); }, { once: true }); size();
   if (!calm()) box.animate([{ translate: '0 105%' }, { translate: '0 0' }], { duration: 380, easing: 'cubic-bezier(.2,1,.3,1)' });
 }

@@ -43,6 +43,7 @@ import { canOf, gainOf, noteOf, took, tookAll, long, when } from './flow.js';
 import { alive, steps as campSteps, queue as campQueue } from './camp.js';
 import { touch, even, TOUCH, OPEN as INPLACE } from './touch.js';
 import { showHow } from './show-how.js';
+import { inkNow, followInk, HINT } from './ink.js';
 
 let run = null, live = 0, quietUntil = 0, pct = 0;
 const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -844,7 +845,7 @@ const STEPS = {
       const box = $('#ink', el); if (!box) return;
       // the whole square stands where the answer will not cover it (css/touch.css, is-write), so it keeps its place when the answer comes. On a short screen it is smaller, or, at the last, only above the buttons
       const sq = box.parentNode, top = sq.getBoundingClientRect().top, room = Math.min(foot.getBoundingClientRect().top - top - 8, Math.max(170, innerHeight - 250 - top)); if (room < sq.offsetWidth) sq.style.width = Math.max(150, room) + 'px';
-      const dark = getComputedStyle(document.body).color, px = box.clientWidth;
+      const px = box.clientWidth; followInk(box, () => hw);
       const quiz = () => { const a = $('.ask', el) || $('.pwhat', el); if (a && a.dataset.t) { a.textContent = a.dataset.t; delete a.dataset.t; } return hw.quiz({ onComplete: d => {
         slips += d.totalMistakes;
         if (at < cs.length - 1) return setTimeout(() => { if (!box.isConnected || foot.classList.contains('result')) return; at++; head(); make(); }, 650);
@@ -859,7 +860,7 @@ const STEPS = {
       }, onCorrectStroke: d => { re.hidden = !d.strokesRemaining; if (sg === 'fade' && d.strokesRemaining <= Math.ceil((d.strokeNum + 1 + d.strokesRemaining) / 2)) hw.hideOutline(); } }); };
       const live = run.i;
       const strokes = c => run.ink[c]?.strokes?.length || 8, shown = () => new Set(localStorage.getItem('yunhai.strokes') || ''), keep = c => { try { localStorage.setItem('yunhai.strokes', [...shown().add(c)].join('')); } catch { } };
-      const make = () => { box.innerHTML = ''; hw = HW.create(box, cs[at], { width: px, height: px, padding: px * .06, charDataLoader: (c, ok) => ok(run.ink[c]), showCharacter: false, strokeAnimationSpeed: 1.8 * Math.max(1, strokes(cs[at]) / 7), delayBetweenStrokes: Math.min(220, 1100 / strokes(cs[at])), showOutline: sg !== 'memory' && sg !== 'word', strokeColor: dark, outlineColor: 'rgba(136,136,136,.3)', drawingColor: dark, drawingWidth: 22, highlightColor: '#ba163f', showHintAfterMisses: sg === 'trace' ? 1 : 2, markStrokeCorrectAfterMisses: 4, leniency: sg === 'trace' ? 2.1 : 1.8 }); if (sg === 'trace' || !shown().has(cs[at])) { const a = $('.ask', el) || $('.pwhat', el); if (a) { a.dataset.t = a.textContent; a.textContent = 'Watch, then write'; } keep(cs[at]); demo(); } else quiz(); };
+      const make = () => { box.innerHTML = ''; hw = HW.create(box, cs[at], { width: px, height: px, padding: px * .06, charDataLoader: (c, ok) => ok(run.ink[c]), showCharacter: false, strokeAnimationSpeed: 1.8 * Math.max(1, strokes(cs[at]) / 7), delayBetweenStrokes: Math.min(220, 1100 / strokes(cs[at])), showOutline: sg !== 'memory' && sg !== 'word', strokeColor: inkNow(), outlineColor: 'rgba(136,136,136,.3)', drawingColor: inkNow(), drawingWidth: 22, highlightColor: HINT, showHintAfterMisses: sg === 'trace' ? 1 : 2, markStrokeCorrectAfterMisses: 4, leniency: sg === 'trace' ? 2.1 : 1.8 }); if (sg === 'trace' || !shown().has(cs[at])) { const a = $('.ask', el) || $('.pwhat', el); if (a) { a.dataset.t = a.textContent; a.textContent = 'Watch, then write'; } keep(cs[at]); demo(); } else quiz(); };
       make();
       $('.eye', foot).onclick = () => demo();
       // the strokes are shown once; a touch on the pad ends the showing and the writing begins
