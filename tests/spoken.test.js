@@ -1,7 +1,7 @@
 // The pinyin above a sentence says what is heard: one spelling per word, 一 and 不 as spoken, light 过, the right reading of 脏, 教, 切…
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync, statSync } from 'node:fs';
+import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { parseLex } from '../js/cloud-lex.js';
 import { segment } from '../js/cloud-analyze.js';
@@ -26,10 +26,19 @@ test('a line the learner types is read the same way', () => {
     assert.equal(p(s).replace(/ /g, '').replace('yígè', 'yíge'), want.replace(/ /g, ''), s);
 });
 
-test('everything a learner can touch or answer in the first seven themes says itself', t => {
-  const r = spawnSync('python3', [new URL('../tools/voice.py', import.meta.url).pathname, 'lacking', '9'], { encoding: 'utf8' });
-  if (r.error) return t.skip('no python here');
-  assert.ok(+/^(\d+) lines/.exec(r.stdout)?.[1] <= 800, r.stdout + r.stderr);   // the new chapters are being recorded: back to 0 when their voices are in
+test('every sentence an HSK 5 lesson, word page, picture or story can say has a recording', () => {
+  const said = new Set(), want = new Map(), han = z => z.replace(/[^\u3400-\u9fff]/g, ''), key = z => z.replace(/ /g, '').replace(/[。]$/, '');
+  for (let n = 0; n < 20; n++) for (const rows of Object.values(JSON.parse(read(`data/voice${n}.json`)))) for (const r of rows) said.add(key(r[0]));
+  const walk = (x, from) => {
+    if (Array.isArray(x)) return x.forEach(y => walk(y, from));
+    if (!x || typeof x !== 'object') return;
+    if (Array.isArray(x.t) && x.t.every(y => typeof y === 'string')) { const z = x.t.join('').replace(/ /g, ''); if (han(z).length > 3 && !/^…|_/.test(z)) want.set(key(z), from); }
+    Object.values(x).forEach(y => walk(y, from));
+  };
+  for (const f of readdirSync(new URL('../data/summit', import.meta.url))) walk(JSON.parse(read('data/summit/' + f)), f);
+  for (let n = 1; n < 17; n++) { walk(JSON.parse(read(`data/more${n}.json`)), 'more' + n); for (const u of JSON.parse(read(`data/theme${n}.json`)).units) { walk(u.pics, u.id); walk(u.story?.p, u.id); } }
+  walk(JSON.parse(read('data/words.json')), 'words');
+  assert.deepEqual([...want].filter(([z]) => !said.has(z)).map(x => x.join(' ')), []);
 });
 
 test('a character read in two ways has a recording of each reading', () => {
