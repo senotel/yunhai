@@ -76,3 +76,7 @@ main{padding-left:var(--rail)}
   :is(.is-caption,.is-picword,.is-type,.is-speak)>.step>:is(.opts,.keys,.micz,.stim,.sayit){align-self:center;margin:0}
   .is-doors .tch-doors{height:min(190px,100dvh - 270px)}
 }
+
+/* the tools of Cloud stay squares on every screen: five in a row, four below */
+@media(min-width:700px){.clook{grid-template-columns:repeat(5,1fr)}.clook .ttool,.clook .ttool:nth-child(-n+2){grid-column:span 1;min-height:0;aspect-ratio:1}.clook .ttool span,.clook .ttool:nth-child(n+3) span{align-content:start;min-height:calc(35px*var(--ts)*var(--tw,1))}.clook .ttool span b,.clook .ttool:nth-child(-n+2) span b{font-size:calc(14px*var(--ts)*var(--tw,1))}}
+@media(min-width:700px) and (min-height:640px){.tpart .ttool{aspect-ratio:1.25}}

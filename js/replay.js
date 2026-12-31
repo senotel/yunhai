@@ -64,7 +64,7 @@ precision highp float;
 #else
 precision mediump float;
 #endif
-uniform vec2 uRes;uniform vec3 uCam;uniform float uPitch,uLight,uSun,uTop,uN,uTime,uFov,uRoll,uWisp,uWarm;uniform sampler2D uTex;
+uniform vec2 uRes;uniform vec3 uCam;uniform float uPitch,uLight,uSun,uTop,uN,uTime,uFov,uRoll,uWisp,uWarm,uDusk;uniform sampler2D uTex;
 const float TH=.34;
 float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
 void main(){
@@ -72,8 +72,8 @@ void main(){
   vec3 d=normalize(vec3(uv.x,uv.y+uPitch,uFov));
   // sky: ink at night, silver by day, a pale band at the horizon
   float hz=exp(-abs(d.y)*6.);
-  vec3 night=mix(vec3(.008,.01,.016),vec3(.085,.095,.115),hz),day=mix(vec3(.46,.5,.56),vec3(.98,.97,.96),hz);
-  // the opening film's own light: blue night, a gold and rose morning. The monthly film stays colorless (uWarm 0)
+  vec3 night=mix(vec3(.018,.036,.13),mix(vec3(.12,.17,.4),vec3(.62,.36,.52),smoothstep(.55,1.,hz)*uDusk),hz),day=mix(vec3(.42,.66,.9),mix(vec3(.86,.93,.99),vec3(1.,.86,.88),smoothstep(.55,1.,hz)),hz);
+  // the opening film's own light: blue night, a gold and rose morning. The monthly film has the app's own sky: navy night, or a pink dusk in the light theme (uDusk)
   night=mix(night,mix(vec3(.012,.018,.05),vec3(.1,.12,.27),hz),uWarm);day=mix(day,mix(vec3(.27,.4,.72),mix(vec3(.98,.62,.5),vec3(1.,.86,.62),hz*hz),smoothstep(0.,.62,hz)),uWarm);
   vec3 col=mix(night,day,uLight);
   // stars, only in the dark and only upwards
@@ -87,7 +87,7 @@ void main(){
   col+=vec3(1.,.95,.9)*pow(sa,5.)*max(uLight-1.,0.)*1.6;
   // Decks of cloud at whole heights. Each deck is a few thin slices, fuller in the middle than at its top and bottom, so the
   // clouds are rounded and slide over themselves as the camera moves: depth from parallax, not from a painted picture.
-  vec3 lit=mix(vec3(.5,.53,.6),vec3(1.),uLight),shade=mix(vec3(.012,.015,.022),vec3(.5,.53,.59),uLight),haze=mix(night,day,uLight);
+  vec3 lit=mix(mix(vec3(.4,.47,.78),vec3(.78,.62,.82),uDusk),vec3(1.),uLight),shade=mix(vec3(.022,.04,.14),vec3(.6,.7,.88),uLight),haze=mix(night,day,uLight);
   lit=mix(lit,mix(vec3(.3,.34,.6),vec3(1.,.93,.86),uLight),uWarm);shade=mix(shade,mix(vec3(.02,.025,.07),vec3(.62,.44,.6),uLight),uWarm);
   float down=step(d.y,0.),sg=mix(1.,-1.,down),base=floor(uCam.y+.5),A=0.;vec3 C=vec3(0.);
   for(int k=0;k<3;k++){
@@ -146,8 +146,9 @@ export function sky(canvas) {
   const loc = gl.getAttribLocation(pr, 'p'); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
   gl.bindTexture(gl.TEXTURE_2D, gl.createTexture()); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, 256, 256, 0, gl.RGBA, gl.UNSIGNED_BYTE, noiseTex());
   gl.generateMipmap(gl.TEXTURE_2D); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
-  const U = Object.fromEntries(['uRes', 'uCam', 'uPitch', 'uLight', 'uSun', 'uTop', 'uN', 'uTime', 'uFov', 'uRoll', 'uWisp', 'uWarm'].map(n => [n, gl.getUniformLocation(pr, n)]));
-  return { draw(c) { gl.viewport(0, 0, canvas.width, canvas.height); gl.uniform2f(U.uRes, canvas.width, canvas.height); gl.uniform3f(U.uCam, c.x, c.y, c.z); gl.uniform1f(U.uPitch, c.pitch); gl.uniform1f(U.uLight, c.light); gl.uniform1f(U.uSun, c.sun); gl.uniform1f(U.uTop, c.top); gl.uniform1f(U.uN, c.n); gl.uniform1f(U.uTime, c.time % 100); gl.uniform1f(U.uFov, c.fov); gl.uniform1f(U.uRoll, c.roll || 0); gl.uniform1f(U.uWisp, c.wisp || 0); gl.uniform1f(U.uWarm, c.warm || 0); gl.drawArrays(gl.TRIANGLES, 0, 3); },
+  const U = Object.fromEntries(['uRes', 'uCam', 'uPitch', 'uLight', 'uSun', 'uTop', 'uN', 'uTime', 'uFov', 'uRoll', 'uWisp', 'uWarm', 'uDusk'].map(n => [n, gl.getUniformLocation(pr, n)]));
+  const dusk = getComputedStyle(document.documentElement).colorScheme.trim() === 'dark' || (getComputedStyle(document.documentElement).colorScheme.includes('dark') && document.documentElement.dataset.theme !== 'light' && matchMedia('(prefers-color-scheme:dark)').matches) ? 0 : 1;   // by day the film opens at dusk, by night in the dark
+  return { draw(c) { gl.viewport(0, 0, canvas.width, canvas.height); gl.uniform2f(U.uRes, canvas.width, canvas.height); gl.uniform3f(U.uCam, c.x, c.y, c.z); gl.uniform1f(U.uPitch, c.pitch); gl.uniform1f(U.uLight, c.light); gl.uniform1f(U.uSun, c.sun); gl.uniform1f(U.uTop, c.top); gl.uniform1f(U.uN, c.n); gl.uniform1f(U.uTime, c.time % 100); gl.uniform1f(U.uFov, c.fov); gl.uniform1f(U.uRoll, c.roll || 0); gl.uniform1f(U.uWisp, c.wisp || 0); gl.uniform1f(U.uWarm, c.warm || 0); gl.uniform1f(U.uDusk, dusk); gl.drawArrays(gl.TRIANGLES, 0, 3); },
     lose() { gl.getExtension('WEBGL_lose_context')?.loseContext(); } };
 }
 // no WebGL: a still sky that only changes its light. Plain, never broken.
