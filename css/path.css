@@ -38,6 +38,8 @@
 /* a unit opens with its photograph, hung like a print, and its name under it. Units not reached yet wait in silver */
 .uh{position:absolute;left:-8px;right:-8px;z-index:4;padding-top:28px;text-align:center;scroll-margin-top:84px}
 .uh .photo{margin:0 8px;box-shadow:var(--sh-2);transition:filter .6s,opacity .6s}.uh.far .photo{filter:grayscale(1);opacity:.5}
+/* the next chapter's picture comes in only when it stands clear of the buttons: never a cut strip behind them */
+@supports(animation-timeline:view()){.learn:has(.tohere) .uh.far>:first-child{animation:uh-up linear both;animation-timeline:view();animation-range:cover 230px cover 340px}@keyframes uh-up{from{opacity:0}}}
 [data-short] .uh .photo.two{aspect-ratio:auto;height:128px}[data-short] .uh h2{margin-top:14px}
 .uh h2{margin-top:18px;font-size:var(--t-xl);text-wrap:balance}.uh.far h2{color:var(--ink2)}
 .uh small{display:flex;align-items:center;justify-content:center;gap:5px;margin-bottom:4px;font-size:var(--t-sm);font-weight:400;letter-spacing:0;color:var(--muted)}.uh .ic{width:16px;height:16px}.gilt .ic{color:var(--gold)}
