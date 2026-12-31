@@ -24,7 +24,7 @@ export function showHow(kind, host, { at, move = () => {}, turns = 1, after = 70
     const step = now => {
       if (over) return; if (gone()) return end(false); const t = Math.min(1, Math.max(0, now - t0) / long), q = calm ? 0 : path(t); move(q, turn);
       // let go: the fingertip stays where it opened, and the thing goes home without it
-      if (t < .7) free = typeof at === 'function' ? at(q, turn) : mid(at);
+      if (t < .7 || !free) free = typeof at === 'function' ? at(q, turn) : mid(at);
       hand.style.transform = `translate(${free[0].toFixed(1)}px,${free[1].toFixed(1)}px) scale(${t < .2 ? 1.35 - 1.75 * t : t < .7 ? 1 : 1 + (t - .7)})`; hand.style.opacity = t < .15 ? t / .15 : t < .7 ? 1 : Math.max(0, 1 - (t - .7) * 6);
       if (t < 1) return requestAnimationFrame(step); if (++turn < turns) { t0 = now; return requestAnimationFrame(step); } turn--; end(true);
     }; requestAnimationFrame(step);

@@ -4,7 +4,7 @@
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path');
 const at = process.argv[2] || 'http://localhost:8130/', only = process.argv[3], [W, H] = (process.argv[4] || '393x852').split('x').map(Number);
 const PAGES = [...eval(fs.readFileSync(path.join(__dirname, 'look.cjs'), 'utf8').match(/const PAGES = (\[[\s\S]*?\]);/)[1]), 'inbox', 'settings.more', 'cloud.review'];
-const CLEAR = '*,::before,::after{transition:none!important;animation-duration:0s!important;caret-color:#0000!important}', HIDE = '.thm-off *{color:#0000!important;-webkit-text-fill-color:#0000!important}.thm-off ::placeholder{color:#0000!important}';
+const CLEAR = '*,::before,::after{transition:none!important;animation-duration:0s!important;caret-color:#0000!important}.sh-hand{display:none!important}' /* the fingertip that shows a movement once and passes over the words */, HIDE = '.thm-off *{color:#0000!important;-webkit-text-fill-color:#0000!important}.thm-off ::placeholder{color:#0000!important}';
 // every piece of text on the screen: its box, its color with all the fading above it, and whether it is large
 const texts = () => {
   const out = [], cv = document.createElement('canvas').getContext('2d', { willReadFrequently: true }), num = c => { cv.clearRect(0, 0, 1, 1); cv.fillStyle = c; cv.fillRect(0, 0, 1, 1); const d = cv.getImageData(0, 0, 1, 1).data; return [d[0], d[1], d[2], d[3] / 255]; };

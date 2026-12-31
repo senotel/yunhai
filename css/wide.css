@@ -53,8 +53,26 @@ main{padding-left:var(--rail)}
 /* a lesson: larger letters, a wider sheet, four answers two by two */
 @media(min-width:1024px) and (min-height:640px){:root:has(body.playing){--tw:1.12}
   .play{max-width:calc(720px*var(--tw))}.foot{width:min(720px*var(--tw),100vw)}
+  .play .tch-pin{zoom:var(--tw)}.play :is(.tch-p1,.tch-p3){min-height:calc(140px*var(--tw))}.play .say.snd:not(.sm *,.snt *){width:calc(96px*var(--tw));height:calc(96px*var(--tw));font-size:calc(36px*var(--tw))}.play :is(.orbplay,.sm .say.snd){width:calc(84px*var(--tw));height:calc(84px*var(--tw));font-size:calc(32px*var(--tw))}.play :is(.mspk,.sound .say.slow.slow){width:calc(50px*var(--tw));height:calc(50px*var(--tw))}.deck{max-width:calc(600px*var(--tw))}.deck .table{height:min(100%,560px*var(--tw));align-self:center;width:100%}
   .opts:not(.tns,.tps):has(>:nth-child(4):last-child){grid-template-columns:1fr 1fr}.opts:not(.tns,.tps)>button{min-height:calc(58px*var(--tw))}
 }
+@media(min-width:1024px) and (min-height:840px){.pane:not(.pict)>.step:has(>.opts){padding-bottom:calc(64px + 11vh)}}
 @media(min-width:1440px) and (min-height:800px){:root:has(body.playing){--tw:1.24}}
 @media(min-width:1800px) and (min-height:900px){:root:has(body.playing){--tw:1.4}}
 @media(min-width:2300px) and (min-height:1100px){:root:has(body.playing){--tw:1.75}}
+/* a phone on its side: the picture or the keys stand beside the word, never over it */
+@media(orientation:landscape) and (max-height:500px) and (min-width:560px){
+  .play,.deck{max-width:760px}.foot{width:min(760px,100vw)}
+  .pict.is-word .step{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-rows:minmax(0,1fr) auto;column-gap:26px;min-height:0;height:calc(100dvh - 56px);padding:4px 0 100px}
+  .pict.is-word .step>.bleed.bleed{grid-row:1/3;width:auto;height:100%;margin:0;-webkit-mask:none;mask:none}.pict.is-word .bleed .photo.photo{height:100%;min-height:0;aspect-ratio:auto;border-radius:var(--r-lg)}
+  .pict.is-word .step>.meet.meet{align-self:center}.pict.is-word .meet .star.star.star{top:0}.pict.is-word .step .meet h2{font-size:min(calc(50px*var(--z)),calc(46vw/var(--c,2)))}.pict.is-word .meet .mspk{position:absolute;left:0;top:0;margin:0}.pict.is-word .eg.eg{margin:0;padding-top:8px;min-height:auto}
+  .fc .fq{display:none}.fhero.fhero{padding-top:20px}
+  .fc:has(.tkeys):not(.open) .scroll{width:46%;padding-right:0}.tkeys{inset:14px 14px 14px 48%;align-content:center}
+  .is-speak .micz.micz{margin-bottom:0;padding-block:0;gap:10px}
+  :is(.is-caption,.is-picword,.is-type,.is-speak)>.step:has(>.ask:first-child+:is(.hero-pic,.stim,.sayit)+:is(.opts,.keys,.micz):last-child){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:12px 24px;min-height:0;height:calc(100dvh - 56px);padding:4px 0 24px}
+  :is(.is-type,.is-speak)>.step.step{padding-bottom:100px!important}
+  :is(.is-caption,.is-picword,.is-type,.is-speak)>.step:has(>.hero-pic,>.stim,>.sayit)>.ask{grid-column:1/3;margin:0}
+  :is(.is-caption,.is-picword)>.step>.hero-pic.hero-pic{height:100%;min-height:0;max-height:none;margin:0}:is(.is-caption,.is-picword)>.step>.hero-pic .photo.photo{height:100%;min-height:0;aspect-ratio:auto}
+  :is(.is-caption,.is-picword,.is-type,.is-speak)>.step>:is(.opts,.keys,.micz,.stim,.sayit){align-self:center;margin:0}
+  .is-doors .tch-doors{height:min(190px,100dvh - 270px)}
+}

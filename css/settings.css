@@ -16,7 +16,7 @@
 .tones [aria-checked=true]::before{box-shadow:0 0 0 2.5px var(--card),0 0 0 4.5px var(--ink)}.tones button.dn::before{transform:scale(.86);transition-duration:var(--d-press)}
 .pf-sync{margin:12px 4px 0;font-size:var(--t-sm);color:var(--muted)}.pf-sync b{font-weight:500;color:var(--ink2)}
 .set .nodes li>div,.inbox .nodes li>div{padding-right:14px}.set .nodes .step3,.inbox .nodes .step3{margin-right:0}.set .nodes [role=switch],.inbox .nodes [role=switch]{padding-right:14px}
-.nodes.below{margin-top:12px}.danger{color:var(--bad)}
+.nodes.below{margin-top:12px}.danger{color:light-dark(var(--bad),#ffb8a3)}
 .creds{margin-top:14px}.creds li>div{min-height:54px}.creds small{text-wrap:pretty}
 .set .fine{margin:0 4px}
 /* inbox */
