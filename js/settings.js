@@ -15,7 +15,7 @@ import { reportsPage } from './report.js';
 import { $, $$, D, main, esc, seg, openSheet, closeSheet, toast, dueCards, nextId, nodeIds, done } from './core.js';
 
 const SAVED = { account: ['Saved to your Claude account', 'Progress follows you to any device where you open Yunhai signed in.'], browser: null, none: ['Not saved', 'This browser is blocking storage. Progress lasts until the page closes.'] };
-export const TONES = ['#48484a', '#8e8e93', '#a8916d', '#6f8f7a', '#64809f', '#ba163f'];
+export const TONES = ['#2c4a7c', '#4f719f', '#a65570', '#3f7a70', '#6f60a6', '#b3264f'];
 export const avatar = (cls = '') => { const n = (state.opt.name || '').trim(); return `<i class="avatar ${cls}" style="--tone:${TONES[+state.opt.tone || 0]}" aria-hidden="true">${n ? esc([...n][0].toUpperCase()) : icon('user')}</i>`; };
 // Light, dark, or as the device says; and "reduce motion", which store.js also reports to scripts that ask the system.
 export function applyPrefs() {
@@ -24,7 +24,17 @@ export function applyPrefs() {
   r.toggleAttribute('data-calm', !!state.opt.calm);
   self.Yunhai?.season(state.opt.fest !== false);
   const dark = t ? t === 'dark' : null;
-  $$('meta[name=theme-color]').forEach(m => { m.dataset.media ||= m.media; m.media = dark === null ? m.dataset.media : ''; if (dark !== null) m.content = dark ? '#0d0d0e' : '#ececed'; else m.content = /dark/.test(m.dataset.media) ? '#0d0d0e' : '#ececed'; });
+  $$('meta[name=theme-color]').forEach(m => { m.dataset.media ||= m.media; m.media = dark === null ? m.dataset.media : ''; if (dark !== null) m.content = dark ? '#0b1331' : '#8fc0ee'; else m.content = /dark/.test(m.dataset.media) ? '#0b1331' : '#8fc0ee'; });
+}
+
+// day into night and back: the page crosses over once while the sky behind it turns (css/sky.css). Without motion it simply is the other one
+let turned = 0;
+function turnSky(change) {
+  const r = document.documentElement, was = getComputedStyle(r).getPropertyValue('--night');
+  if ('calm' in r.dataset || matchMedia('(prefers-reduced-motion:reduce)').matches) return change();
+  clearTimeout(turned); r.setAttribute('data-turn', ''); const rest = () => { turned = setTimeout(() => r.removeAttribute('data-turn'), 1600); };
+  const go = () => { change(); if (getComputedStyle(r).getPropertyValue('--night') === was) r.removeAttribute('data-turn'); };
+  if (document.startViewTransition) { const t = document.startViewTransition(go); t.ready.catch(() => {}); t.finished.then(rest, rest); } else { go(); rest(); }
 }
 
 /* ---------- the app on its own address: installing, starting without a connection, staying up to date ----------
@@ -86,7 +96,7 @@ function wire(page) {
     const n = e.target.closest('[data-o=cnt] [data-v]'), s = e.target.closest('[data-sw]'), th = e.target.closest('[data-o=theme] button');
     if (n) setOption('count', +n.dataset.v);
     if (s) { const k = s.dataset.sw, on = s.getAttribute('aria-checked') !== 'true'; s.setAttribute('aria-checked', on); setOption(k, k === 'quiet' ? !on : k === 'fade' ? (on ? 'on' : 'off') : on); if (k === 'fade') paintFade(); applyPrefs(); }
-    if (th) { setOption('theme', th.dataset.v === 'auto' ? '' : th.dataset.v); applyPrefs(); }
+    if (th) { turnSky(() => { setOption('theme', th.dataset.v === 'auto' ? '' : th.dataset.v); applyPrefs(); }); }
   });
 }
 function cards() {

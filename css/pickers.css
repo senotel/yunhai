@@ -23,8 +23,8 @@
 .sl i::before,.sl i::after{content:"";position:absolute;inset:0;border-radius:inherit;transition:opacity var(--d-base) var(--ease)}
 .sl i::before{background:var(--fill)}
 /* held: a clear bead with a lit rim and its own shadow */
-.sl i::after{opacity:0;background:radial-gradient(120% 95% at 50% -25%,light-dark(#fff,#ffffff5c) 0,#0000 56%),radial-gradient(90% 70% at 50% 128%,light-dark(#ffffffeb,#ffffff33) 0,#0000 62%),linear-gradient(light-dark(#ffffffb3,#ffffff24),light-dark(#f4f4f680,#ffffff12));
-  box-shadow:inset 0 0 0 1px light-dark(#ffffffeb,#ffffff4d),inset 0 1.5px 1px light-dark(#fff,#ffffffbf),inset 0 0 10px 1px light-dark(#1011141f,#00000066),0 0 0 .5px light-dark(#10111429,#000000b3),0 14px 26px -10px light-dark(#10111452,#000000eb),0 3px 7px -1px light-dark(#10111424,#00000085)}
+.sl i::after{opacity:0;background:radial-gradient(120% 95% at 50% -25%,light-dark(#fff,#ffffff5c) 0,#0000 56%),radial-gradient(90% 70% at 50% 128%,light-dark(#ffffffeb,#ffffff33) 0,#0000 62%),linear-gradient(light-dark(#ffffffb3,#ffffff24),light-dark(#f2f7fd80,#ffffff12));
+  box-shadow:inset 0 0 0 1px light-dark(#ffffffeb,#ffffff4d),inset 0 1.5px 1px light-dark(#fff,#ffffffbf),inset 0 0 10px 1px light-dark(#102c5c1f,#03081a66),0 0 0 .5px light-dark(#102c5c29,#03081ab3),0 14px 26px -10px light-dark(#102c5c52,#03081aeb),0 3px 7px -1px light-dark(#102c5c24,#03081a85)}
 [data-hold]>.sl i::before{opacity:0}[data-hold]>.sl i::after{opacity:1}
 [data-hold]{user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 

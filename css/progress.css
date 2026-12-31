@@ -1,7 +1,7 @@
 /* Pages behind the tabs (streak, XP, settings, inbox, a card set): one top row, then the page. Streak, XP and the calendar. */
 .page.subp{padding-top:max(6px,env(safe-area-inset-top))}
 .tbar{position:sticky;top:0;z-index:8;display:grid;grid-template-columns:44px 1fr auto;align-items:center;min-height:56px;margin:0 -10px 6px;padding:4px 0}
-@media(max-width:700px){.tbar::before{content:"";position:absolute;inset:-6px calc(10px - var(--gutter)) -14px;z-index:-1;pointer-events:none;background:linear-gradient(var(--paper) 72%,#0000)}}
+@media(max-width:700px){.tbar::before{content:"";position:absolute;inset:-6px calc(10px - var(--gutter)) -14px;z-index:-1;pointer-events:none;background:linear-gradient(var(--haze) 60%,#0000)}@supports(animation-timeline:scroll()){.tbar::before{animation:h-ground linear both;animation-timeline:scroll(root);animation-range:0 36px}}}
 .tbar h1{font-size:var(--t-md);letter-spacing:-.015em;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tbar .ib{font-size:calc(20px*var(--ts))}
 .tbar-r{display:flex;justify-content:flex-end;min-width:44px}.tbar-r:has(>.round,>.btn,>.star){margin-right:10px}.tbar.bare h1{visibility:hidden}
 .tbar .txt{min-height:44px;padding:0 10px;font-weight:500;color:var(--ink);border-radius:var(--r-full)}.tbar .txt.dn{background:var(--fill)}.tbar .txt:disabled{color:var(--muted);opacity:.6}
@@ -11,9 +11,9 @@
 .trio b{display:block;font-size:var(--t-xl);font-weight:500;line-height:1.2;letter-spacing:-.03em}.trio span{font-size:var(--t-xs);color:var(--muted)}
 .facts li>div{align-items:flex-start;padding-block:14px}.facts .sq{margin-top:1px}.facts small{margin-top:2px;text-wrap:pretty}.facts em.n{align-self:center;white-space:nowrap;font-size:calc(16px*var(--ts))}.facts .btn{align-self:center;margin-right:-8px;padding:0 12px;color:var(--ink)}
 .card.empty{display:grid;justify-items:center;gap:14px;text-align:center;color:var(--muted)}
-#snack{position:fixed;z-index:60;left:50%;bottom:calc(max(14px,env(safe-area-inset-bottom)) + 76px);translate:-50% 30px;display:flex;align-items:center;gap:6px;width:max-content;max-width:calc(100vw - 32px);min-height:50px;padding:4px 6px 4px 20px;border-radius:var(--r-full);font-size:calc(16px*var(--ts));font-weight:500;background:light-dark(#1c1c1e,#f4f4f5);color:light-dark(#fff,#111112);box-shadow:inset 0 1px 0 #ffffff29,0 16px 34px -14px var(--shade);opacity:0;pointer-events:none;transition:translate var(--d-slow) var(--spring-soft),opacity var(--d-fast)}
+#snack{position:fixed;z-index:60;left:var(--mid);bottom:calc(max(14px,env(safe-area-inset-bottom)) + 76px);translate:-50% 30px;display:flex;align-items:center;gap:6px;width:max-content;max-width:calc(100vw - 32px);min-height:50px;padding:4px 6px 4px 20px;border-radius:var(--r-full);font-size:calc(16px*var(--ts));font-weight:500;background:light-dark(#16305c,#f1f6ff);color:light-dark(#fff,#10244a);box-shadow:inset 0 1px 0 #ffffff29,0 16px 34px -14px var(--shade);opacity:0;pointer-events:none;transition:translate var(--d-slow) var(--spring-soft),opacity var(--d-fast)}
 #snack.on{translate:-50% 0;opacity:1;pointer-events:auto}#snack span{padding-right:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-#snack button{min-height:42px;padding:0 16px;border-radius:var(--r-full);font-weight:500;color:inherit;background:light-dark(#ffffff24,#1112141a)}#snack button.dn{background:light-dark(#ffffff3d,#11121433)}
+#snack button{min-height:42px;padding:0 16px;border-radius:var(--r-full);font-weight:500;color:inherit;background:light-dark(#ffffff24,#03081a1a)}#snack button.dn{background:light-dark(#ffffff3d,#03081a33)}
 body:has(.deck,.dend) #snack,.playing #snack{bottom:max(20px,env(safe-area-inset-bottom))}
 
 /* ---------- month calendar ---------- */

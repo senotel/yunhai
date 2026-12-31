@@ -29,7 +29,7 @@
 .dname :is(h1,.zsub){text-align:center}.dmored{margin-top:14px}.dmored .ic{width:14px;height:14px}
 body.making #tabs{display:none}.dwiz{padding-bottom:calc(120px + env(safe-area-inset-bottom))}.dwiz h1:not(.tbar h1){margin:10px 4px 6px}.zsub{margin:0 4px 4px;color:var(--muted);text-wrap:pretty}.dwiz h1+.search,.dwiz h1+div,.dwiz h1+ul,.zsub+*{margin-top:16px}
 .dprog{display:flex;gap:6px;justify-content:center}.dprog i{width:34px;height:4px;border-radius:4px;background:var(--fill2)}.dprog .on{background:var(--ink)}
-.zfoot{position:fixed;z-index:9;inset:auto 0 0;display:grid;gap:8px;padding:22px var(--gutter) max(18px,env(safe-area-inset-bottom));background:linear-gradient(#0000,var(--paper) 24px)}.zfoot .btn{position:static;max-width:640px;margin:0 auto}.zfoot .btn:not(.main){background:var(--card);box-shadow:var(--sh-1)}
+.zfoot{position:fixed;z-index:9;inset:auto 0 0;display:grid;gap:8px;padding:22px var(--gutter) max(18px,env(safe-area-inset-bottom));background:linear-gradient(#0000,var(--mist) 28px)}.zfoot .btn{position:static;max-width:640px;margin:0 auto}.zfoot .btn:not(.main){background:var(--card);box-shadow:var(--sh-1)}
 .dmine{margin-top:20px}.dthemes{margin-top:4px}
 .dopts li>:first-child,.dmine li>:first-child{min-height:72px}.dcount{display:flex;align-items:center;justify-content:space-between;min-height:48px;margin:14px 4px 8px}.dcount b{font-size:var(--t-xl);font-weight:500}.dcount span{color:var(--muted)}.dcount b{color:var(--ink)}.dcount i{font-style:normal}.dfound button{padding-right:16px!important}.dfound .none{padding:15px 0;overflow-wrap:anywhere}.dfound .none:not(:last-child){padding-inline:16px}.dstep{display:flex;border-radius:var(--r-full);background:var(--card);box-shadow:var(--sh-1)}.dstep[hidden]{display:none}.dstep .ib{width:52px}.dstep :disabled{opacity:.3}.dadd{margin-top:14px}
 .zfresh{animation:dfresh .32s var(--ease)}@keyframes dfresh{0%{opacity:0;background:var(--fill2)}}
@@ -59,4 +59,4 @@ body.making #tabs{display:none}.dwiz{padding-bottom:calc(120px + env(safe-area-i
 .rpnote{margin-top:14px}.rplist+.btn{margin-top:22px}.rplist~.btn.del{margin-top:14px}
 /* what stands alone stands in the middle */
 .zres .dnone+.dmk{margin-top:14px}
-.ditem>h1,.ditem>.dby,.ditem>.dabout{text-align:center;margin-inline:auto;text-wrap:balance}.fpick.btn{color:light-dark(#fff,#111112)}
+.ditem>h1,.ditem>.dby,.ditem>.dabout{text-align:center;margin-inline:auto;text-wrap:balance}.fpick.btn{color:light-dark(#fff,#10244a)}

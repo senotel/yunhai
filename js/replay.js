@@ -200,7 +200,7 @@ export function openReplay(stats) {
   /* glyphs for the falling characters: the learner's own words, drawn once into a strip */
   const chars = [...new Set([...stats.list.map(w => w.w).join(''), ...'云海学习听说读写'])].slice(0, 40), G = 28;
   function makeAtlas() { atlas = document.createElement('canvas'); atlas.width = G * chars.length; atlas.height = G * 2; const x = atlas.getContext('2d'); x.textAlign = 'center'; x.textBaseline = 'middle'; x.font = `500 ${G * .82}px "PingFang SC","Hiragino Sans GB","Noto Sans SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif`;
-    chars.forEach((c, i) => { x.fillStyle = '#fff'; x.fillText(c, i * G + G / 2, G / 2 + 1); x.fillStyle = '#111112'; x.fillText(c, i * G + G / 2, G * 1.5 + 1); }); }
+    chars.forEach((c, i) => { x.fillStyle = '#fff'; x.fillText(c, i * G + G / 2, G / 2 + 1); x.fillStyle = '#0e1639'; x.fillText(c, i * G + G / 2, G * 1.5 + 1); }); }
   // where the digits are: draw the number, keep the points that fall inside it
   function makeParts(n) {
     const txt = n.toLocaleString(), o = document.createElement('canvas'), ow = o.width = 600, oh = o.height = 220, x = o.getContext('2d');
@@ -221,7 +221,7 @@ export function openReplay(stats) {
     // the way out is through the figure: the camera dives into a gap in its last digit until the gap is the whole picture
     const dive = 1 + Math.pow(out, 3) * 26, dx = parts.zx * dpr, dy = parts.zy * dpr, gone = 1 - sstep(.6, .97, out);
     g.setTransform(dive, 0, 0, dive, dx - dx * dive, dy - dy * dive);
-    if (solid > 0 && gone > 0) { g.globalAlpha = solid * gone; g.fillStyle = day ? '#111112' : '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = `500 ${parts.fs * dpr}px Geist,-apple-system,"Helvetica Neue",Arial,sans-serif`; g.fillText(parts.txt, W / 2 * dpr, parts.cy * dpr); }
+    if (solid > 0 && gone > 0) { g.globalAlpha = solid * gone; g.fillStyle = day ? '#0e1639' : '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = `500 ${parts.fs * dpr}px Geist,-apple-system,"Helvetica Neue",Arial,sans-serif`; g.fillText(parts.txt, W / 2 * dpr, parts.cy * dpr); }
     for (const p of parts.p) {
       const k = clamp((local - p.d) / 1.5); if (k <= 0) continue;
       // falls faster and faster, lands, gives a little
@@ -239,7 +239,7 @@ export function openReplay(stats) {
   function makeSprites(day) {
     const ZH = '"PingFang SC","Hiragino Sans GB","Noto Sans SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif', fs = 64 * Math.min(dpr, 1.5);
     sprites = stats.list.slice(0, 26).map(w => { const c = document.createElement('canvas'), x = c.getContext('2d'); x.font = `500 ${fs}px ${ZH}`; const tw = Math.max(x.measureText(w.w).width, fs * 1.6) + 8; c.width = Math.ceil(tw); c.height = Math.ceil(fs * 1.75);
-      x.fillStyle = day ? '#111112' : '#fff'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.font = `500 ${fs}px ${ZH}`; x.fillText(w.w, c.width / 2, fs * 1.18); x.globalAlpha = .6; x.font = `400 ${fs * .34}px Geist,sans-serif`; x.fillText(w.p, c.width / 2, fs * .3); return c; });
+      x.fillStyle = day ? '#0e1639' : '#fff'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.font = `500 ${fs}px ${ZH}`; x.fillText(w.w, c.width / 2, fs * 1.18); x.globalAlpha = .6; x.font = `400 ${fs * .34}px Geist,sans-serif`; x.fillText(w.p, c.width / 2, fs * .3); return c; });
     sprites.day = day; sprites.fs = fs;
   }
   function drawStream(local, dur, day) {
@@ -298,8 +298,8 @@ export function openReplay(stats) {
       const fit = Math.min(1, W * .88 / (n * cw)), e = sstep(sc.dur - 1.6, sc.dur, t), s = mix(1, fit, back) * (1 + e * e * e * 7), cx = mix((Math.min(fe, n - 1) + .5) * cw, n * cw / 2 + (n % 2 ? cw * .5 : 0) * e, back);
       el.style.transform = `translate3d(${(W / 2 - s * cx).toFixed(1)}px,0,0) scale(${s.toFixed(4)})`; el.style.fontSize = cw + 'px'; }
   }
-  function drawCalmNumber(n, day) { g.fillStyle = day ? '#111112' : '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = `500 ${Math.min(150, W * .3) * dpr}px Geist,sans-serif`; g.fillText(n.toLocaleString(), W / 2 * dpr, H * .43 * dpr); }
-  function drawStill(day) { g.fillStyle = day ? '#111112' : '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = `500 ${26 * dpr}px "PingFang SC","Noto Sans SC","Noto Sans CJK SC",sans-serif`; stats.list.slice(0, 12).forEach((w, i) => g.fillText(w.w, (W * (.25 + .25 * (i % 3))) * dpr, (H * .3 + (i / 3 | 0) * 52) * dpr)); }
+  function drawCalmNumber(n, day) { g.fillStyle = day ? '#0e1639' : '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = `500 ${Math.min(150, W * .3) * dpr}px Geist,sans-serif`; g.fillText(n.toLocaleString(), W / 2 * dpr, H * .43 * dpr); }
+  function drawStill(day) { g.fillStyle = day ? '#0e1639' : '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = `500 ${26 * dpr}px "PingFang SC","Noto Sans SC","Noto Sans CJK SC",sans-serif`; stats.list.slice(0, 12).forEach((w, i) => g.fillText(w.w, (W * (.25 + .25 * (i % 3))) * dpr, (H * .3 + (i / 3 | 0) * 52) * dpr)); }
 
   /* ---------- hands: tap right to move on, left to go back, hold to pause ---------- */
   let down = null, holdT = 0, noSky = false, prevLocal = 0;
@@ -332,7 +332,7 @@ export function openReplay(stats) {
     // the sky of the last scene, as it is at this moment
     S.draw({ ...camera(total - .5, list, topAt), n: 3, time: 0 }); const k = Math.max(w / glEl.width, h / glEl.height); x.imageSmoothingQuality = 'high'; x.drawImage(glEl, (w - glEl.width * k) / 2, (h - glEl.height * k) / 2, glEl.width * k, glEl.height * k);
     const veil = x.createLinearGradient(0, 0, 0, h); veil.addColorStop(0, '#ffffff00'); veil.addColorStop(.55, '#ffffff59'); veil.addColorStop(1, '#ffffffcc'); x.fillStyle = veil; x.fillRect(0, 0, w, h);
-    const ink = '#111112', soft = '#11111299', F = (px, wt = 500) => `${wt} ${px}px Geist,-apple-system,"Helvetica Neue",Arial,sans-serif`;
+    const ink = '#0e1639', soft = '#0e163999', F = (px, wt = 500) => `${wt} ${px}px Geist,-apple-system,"Helvetica Neue",Arial,sans-serif`;
     x.save(); x.translate(92, 120); x.scale(2.6, 2.6); x.lineWidth = 5.75; x.lineCap = x.lineJoin = 'round'; x.strokeStyle = ink; MARK.forEach(d => x.stroke(new Path2D(d))); x.restore();
     x.fillStyle = ink; x.textBaseline = 'alphabetic'; x.font = F(40); x.fillText('Yunhai Replay', 92, 380); x.font = F(150); x.fillText(stats.month, 86, 530); x.fillStyle = soft; x.font = F(54, 400); x.fillText(String(stats.year), 92, 610);
     const figs = [[stats.words.toLocaleString(), stats.words === 1 ? 'new word' : 'new words'], [String(stats.days), 'days of study'], [String(stats.streak), 'days in a row'], stats.listen != null && [stats.listen + '%', 'listening'], stats.read != null && [stats.read + '%', 'reading'], stats.kept != null && [stats.kept + '%', 'remembered'], stats.minutes >= 60 && [Math.round(stats.minutes / 60) + ' h', 'of study']].filter(Boolean).slice(0, 6);

@@ -49,8 +49,8 @@
 .tray.good{background-image:repeating-linear-gradient(#0000 0 calc(var(--row) - 1.5px),var(--good) 0 var(--row))}
 .tiles{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-block:auto}
 .dense:is(.tray,.tiles){font-size:calc(19px*var(--z));--rg:12px}.dense.tiles{gap:7px 6px}.dense .tile{padding:0 9px}
-.spot{display:inline-grid;border-radius:14px;transition:background var(--d-base)}.spot.empty{background:var(--fill);box-shadow:inset 0 1px 2px light-dark(#1011140f,#0000004d)}
-.tile{position:relative;z-index:1;height:var(--th);min-width:44px;padding:0 12px;border-radius:14px;display:inline-grid;place-items:center;line-height:1.2;background:var(--solid);box-shadow:var(--sh-2),inset 0 -1.5px 0 light-dark(#11121412,#00000059),inset 0 .5px 0 light-dark(#fff0,#ffffff1f);transition:transform var(--d-base) var(--spring-soft);user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.spot{display:inline-grid;border-radius:14px;transition:background var(--d-base)}.spot.empty{background:var(--fill);box-shadow:inset 0 1px 2px light-dark(#102c5c0f,#03081a4d)}
+.tile{position:relative;z-index:1;height:var(--th);min-width:44px;padding:0 12px;border-radius:14px;display:inline-grid;place-items:center;line-height:1.2;background:var(--solid);box-shadow:var(--sh-2),inset 0 -1.5px 0 light-dark(#102c5c12,#03081a59),inset 0 .5px 0 light-dark(#fff0,#ffffff1f);transition:transform var(--d-base) var(--spring-soft);user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 .tile .face{padding:0}.tile:disabled{color:inherit}.tray .tile,.tiles .tile{touch-action:none;cursor:grab}
 .tile.air{z-index:4}.tile.held{z-index:6;transition:none;cursor:grabbing;box-shadow:var(--sh-3),0 0 0 .5px var(--line)}
 .typed{border:0;border-bottom:1.5px solid var(--faint);border-radius:0;background:none;font:400 calc(22px*var(--ts))/1.5 Geist,var(--zh);padding:10px 2px;margin:0;outline:0;resize:none;transition:border-color var(--d-fast)}.typed:focus{border-color:var(--ink)}.typed.typed:focus-visible{box-shadow:none}
@@ -72,7 +72,7 @@
 
 /* Character keys: a full block, each character once, delete as its tall side key */
 .keys{display:grid;grid-template-columns:repeat(var(--kc,4),1fr) minmax(48px,.6fr);gap:8px;margin-top:auto}
-.key{min-height:62px;border-radius:var(--r-md);font:400 calc(26px*var(--z))/1 var(--zh);background:var(--solid);box-shadow:var(--sh-2),inset 0 -1.5px 0 light-dark(#11121412,#00000059);display:grid;place-items:center;transition:transform var(--d-base) var(--spring-soft),background var(--d-fast),color var(--d-fast),box-shadow var(--d-fast)}
+.key{min-height:62px;border-radius:var(--r-md);font:400 calc(26px*var(--z))/1 var(--zh);background:var(--solid);box-shadow:var(--sh-2),inset 0 -1.5px 0 light-dark(#102c5c12,#03081a59);display:grid;place-items:center;transition:transform var(--d-base) var(--spring-soft),background var(--d-fast),color var(--d-fast),box-shadow var(--d-fast)}
 .key.dn{transform:scale(.94);transition-duration:var(--d-press)}
 .key.del{grid-column:-2;grid-row:1;background:var(--fill);box-shadow:none;color:var(--ink2);font-size:calc(24px*var(--ts))}.keys:has(>:nth-child(4)) .del{grid-row:1/span 2}.key.del:disabled{color:var(--faint)}
 .gap .ch:last-of-type{animation:pop var(--d-base) var(--spring-soft)}
@@ -80,7 +80,7 @@
 /* Writing and character parts */
 .pad{position:relative;width:min(300px,78vw);aspect-ratio:1;margin:auto;border-radius:var(--r-xl);background:var(--card);box-shadow:var(--sh-1);touch-action:none;overflow:hidden}.pad .grid{position:absolute;inset:0;stroke:var(--faint);stroke-width:.5;stroke-dasharray:2.4 2.4;fill:none}#ink{position:absolute;inset:0;cursor:crosshair}
 .halves{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;text-align:center;font-size:calc(24px*var(--ts));color:var(--muted);width:100%}.halves i{font-style:normal}.halves .card{display:grid;padding:16px 10px;font-size:var(--t-base)}.halves small{font-size:var(--t-xs)}.halves b{font:500 44px/1.25 var(--zh);color:var(--ink)}.halves span{color:var(--ink)}
-.pickd b{height:96px;display:grid;place-items:center;border-radius:var(--r-lg);background:var(--fill);box-shadow:inset 0 1px 2px light-dark(#1011140f,#0000004d)}.pickd b:not(:empty){background:var(--solid);box-shadow:var(--sh-2);animation:pop var(--d-base) var(--spring-soft)}
+.pickd b{height:96px;display:grid;place-items:center;border-radius:var(--r-lg);background:var(--fill);box-shadow:inset 0 1px 2px light-dark(#102c5c0f,#03081a4d)}.pickd b:not(:empty){background:var(--solid);box-shadow:var(--sh-2);animation:pop var(--d-base) var(--spring-soft)}
 .kin{font-size:calc(22px*var(--ts));margin:0 3px;display:inline-block;vertical-align:bottom}.eq{font-size:28px}
 
 /* ---- a new word: photo, sound, word, meaning, one line that uses it. The star is in the corner, the rest opens with a tap ---- */
@@ -240,7 +240,7 @@ body:is(.show-new,.show-zh,.show-py) li:has(>[data-sw=fade],>.m4){display:none}
 .natl{display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:center;margin-top:14px;padding:12px 12px 13px 14px;border-radius:var(--r-sm);background:var(--fill)}.natl small{grid-column:1;display:flex;align-items:center;gap:6px;font-size:var(--t-sm);opacity:.8}.natl small .ic{width:16px;height:16px}.natl>div{grid-column:1}.natl .zh{font-size:calc(21px*var(--z))}.natl .say{grid-column:2;grid-row:1/3}
 .ndone{display:grid;place-items:center;width:84px;height:84px;border-radius:50%;background:var(--ink);color:var(--paper);animation:p-pop .56s var(--spring-soft)}.ndone .ic{width:40px;height:40px}.nways .en{margin-top:5px}
 /* a page that is read never shows half a line behind its button */
-:root:has(#bd,main) .play :is(.is-story,.is-dialogue) .foot:not(.result)::before{inset:-56px -50vw 0;background:linear-gradient(#0000,light-dark(#e9e9eb,#121112) 42%);-webkit-backdrop-filter:none;backdrop-filter:none;-webkit-mask:none;mask:none}
+:root:has(#bd,main) .play :is(.is-story,.is-dialogue) .foot:not(.result)::before{inset:-56px -50vw 0;background:linear-gradient(#0000,var(--mist) 42%);-webkit-backdrop-filter:none;backdrop-filter:none;-webkit-mask:none;mask:none}
 :is(.is-order,.is-chat)>.step>.tiles{margin-block:auto 0}   /* the bank stands still at the bottom while the answer above it grows */
 /* the soft edge under the top bar is only drawn: what lies below it can still be pressed */
 .play .ptop::before{pointer-events:none}

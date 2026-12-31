@@ -46,7 +46,7 @@
 .tcue{font-size:var(--t-md);color:var(--ink2);text-align:center;text-wrap:balance}
 .tans{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start;min-height:112px;padding:10px 0;background:repeating-linear-gradient(#0000 0 55px,var(--line) 0 56px)}.tans.good{background-image:repeating-linear-gradient(#0000 0 54.5px,var(--good) 0 56px)}.tans.bad{background-image:repeating-linear-gradient(#0000 0 54.5px,var(--bad) 0 56px)}
 .tbank{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:6px 0 4px}
-.ttile{min-width:46px;height:46px;padding:0 13px;border-radius:14px;font:400 calc(21px*var(--z))/1 var(--zh);background:var(--solid);box-shadow:var(--sh-2),inset 0 -1.5px 0 light-dark(#11121412,#00000059);transition:transform var(--d-base) var(--spring-soft),opacity var(--d-fast)}
+.ttile{min-width:46px;height:46px;padding:0 13px;border-radius:14px;font:400 calc(21px*var(--z))/1 var(--zh);background:var(--solid);box-shadow:var(--sh-2),inset 0 -1.5px 0 light-dark(#102c5c12,#03081a59);transition:transform var(--d-base) var(--spring-soft),opacity var(--d-fast)}
 .ttile.dn{transform:scale(.94);transition-duration:var(--d-press)}.tbank .ttile:disabled{opacity:.18;box-shadow:none;background:var(--fill)}.tans .ttile:disabled{color:inherit}.tans .ttile{animation:pop var(--d-base) var(--spring-soft)}
 
 /* playlist */
@@ -67,7 +67,7 @@
 .tcard.covered{min-height:84px}.tcard.covered .tline,.tcard.covered .en{display:none}.tcard .tpeek{position:absolute;inset:0;margin:auto;height:44px;width:max-content}.tcard:not(.covered) .tpeek{display:none}
 .tqa{display:flex;gap:12px;align-items:flex-start;padding:2px 2px 0}.tqa .zh{font-size:calc(20px*var(--z))}.tq>.tcue{font-size:var(--t-sm);color:var(--muted);margin:-6px 2px -6px}.tqa>div{flex:1}.tqa .en{margin-top:6px;color:var(--ink2);font-size:calc(14px*var(--ts))}
 .tmicw{display:grid;justify-items:center;gap:10px;padding:10px 0 2px}.tstate{font-size:var(--t-sm);color:var(--muted)}
-.tmic{position:relative;width:84px;height:84px;border-radius:50%;display:grid;place-items:center;font-size:32px;background:linear-gradient(light-dark(#2e2e31,#ffffff),light-dark(#101011,#e2e2e5));color:light-dark(#fff,#111112);box-shadow:0 14px 28px -14px var(--shade);transition:transform var(--d-base) var(--spring-soft)}
+.tmic{position:relative;width:84px;height:84px;border-radius:50%;display:grid;place-items:center;font-size:32px;background:var(--act);color:var(--on-act);box-shadow:0 14px 28px -14px var(--shade);transition:transform var(--d-base) var(--spring-soft)}
 .tmic.dn{transform:scale(.94)}.tmic i{position:absolute;inset:-7px;border-radius:50%;border:1.5px solid var(--tint);opacity:0;transition:scale .09s linear,opacity var(--d-fast)}.tmic.live i{opacity:.9}.tmic.live .ic{color:var(--tint)}.tmic.think{opacity:.6}
 .tmicw.small .tmic{width:56px;height:56px;font-size:calc(22px*var(--ts))}
 .tres{display:grid;gap:12px;justify-items:center;text-align:center;font-size:calc(14px*var(--ts));color:var(--ink2)}.tres:empty{display:none}
@@ -125,7 +125,7 @@
 
 /* The answer rises from the bottom edge over the page: the question and the choices stay exactly where they were, and Next is always
    in the same place under the thumb. The page can still be scrolled to see what is underneath. */
-.tin :not(.tqs *)>.tfb{position:sticky;bottom:max(12px,env(safe-area-inset-bottom));z-index:3;max-height:72dvh;overflow:auto;overscroll-behavior:contain;padding-bottom:0;background:light-dark(#fff,#222225);box-shadow:0 0 0 .5px light-dark(#0000000f,#ffffff24),var(--sh-4);animation:trise .28s var(--ease)}
+.tin :not(.tqs *)>.tfb{position:sticky;bottom:max(12px,env(safe-area-inset-bottom));z-index:3;max-height:72dvh;overflow:auto;overscroll-behavior:contain;padding-bottom:0;background:light-dark(#fff,#1b2853);box-shadow:0 0 0 .5px light-dark(#102c5c0f,#ffffff24),var(--sh-4);animation:trise .28s var(--ease)}
 .tin :not(.tqs *)>.tfb>.tnext{position:sticky;bottom:18px;margin-bottom:18px}
 @keyframes trise{from{translate:0 calc(100% + 20px)}}
 @media(prefers-reduced-motion:reduce){.tin :not(.tqs *)>.tfb{animation:none}}

@@ -3,28 +3,32 @@
 @font-face{font-family:Geist;src:url(../fonts/geist-regular.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Geist;src:url(../fonts/geist-medium.woff2) format("woff2");font-weight:500 900;font-display:swap}
 :root{color-scheme:light dark;
-/* neutrals: ink and silver, no hue */
---paper:light-dark(#ececed,#0d0d0e);--ink:light-dark(#111112,#f4f4f5);--ink2:light-dark(#38383b,#cfcfd2);--muted:light-dark(#5c5c60,#a3a3a8);--faint:light-dark(#1112143d,#ffffff42);
---card:light-dark(#fcfcfc,#1a1a1c);--solid:light-dark(#ffffff,#252527);--fill:light-dark(#1112140f,#ffffff14);--fill2:light-dark(#1112141c,#ffffff24);--line:light-dark(#11121417,#ffffff1a);
-/* accent and meaning */
---crimson:#ba163f;--tint:light-dark(#ba163f,#ff6b8b);--gold:light-dark(#c98a00,#ffc247);--mk:light-dark(#ffe9a8,#5b4a17);   /* --mk: the marker pen, for words to look at; red is only ever a mistake */
+/* day: deep sky ink on cloud white. night: moonlight on night blue */
+--paper:light-dark(#cfe3f7,#121c43);--ink:light-dark(#0d2140,#f3f7ff);--ink2:light-dark(#20365a,#d8e2f6);--muted:light-dark(#384d6c,#b8c6e2);--faint:light-dark(#17386b47,#ffffff47);
+--card:light-dark(#ffffffd1,#5a75c038);--solid:light-dark(#ffffff,#2d3d76);--fill:light-dark(#1a4a8c14,#c9d8ff1a);--fill2:light-dark(#1a4a8c24,#c9d8ff2e);--line:light-dark(#1640771f,#dbe5ff21);
+/* rose is the light of the hour: the tab one is on, the edge of the main button, the stop that is next. Red and green only ever mean wrong and right */
+--crimson:#c2315a;--tint:light-dark(#a3224a,#ffb3c2);--rose:#ff9db3;--peach:#ffc9a8;--gold:light-dark(#b87a00,#ffcf6b);--mk:light-dark(#ffe2a6,#6a5320);   /* --mk: the marker pen, for words to look at; red is only ever a mistake */
+/* the one action on a page: deep sky by day, moonlight by night, standing on an edge of rose */
+--act:linear-gradient(light-dark(#274778,#ffffff),light-dark(#112649,#e3ebfb));--on-act:light-dark(#fff,#10244a);--act-lip:light-dark(#e58a92,#f0929f);
 
---good:light-dark(#0f6e41,#49d990);--goodbg:light-dark(#e4f5eb,#10251b);--good-fill:light-dark(#12804b,#42d68b);--on-good:light-dark(#fff,#04240f);
---bad:light-dark(#b93a14,#ff8a66);--badbg:light-dark(#fdebe4,#2a1612);--bad-fill:light-dark(#c9421d,#ff8562);--on-bad:light-dark(#fff,#2b0c03);
+--good:light-dark(#0b663c,#5fe3a1);--goodbg:light-dark(#e1f5ea,#123a36);--good-fill:light-dark(#12804b,#42d68b);--on-good:light-dark(#fff,#04240f);
+--bad:light-dark(#ab3010,#ff9c7d);--badbg:light-dark(#fdebe4,#3d2340);--bad-fill:light-dark(#c9421d,#ff8562);--on-bad:light-dark(#fff,#2b0c03);
 /* glass: a clear veil, a lit rim, a shaded foot */
---g1:light-dark(#ffffff66,#ffffff1c);--g2:light-dark(#ffffff1f,#ffffff08);--rim:light-dark(#ffffff,#ffffff66);--edge:light-dark(#11121426,#ffffff1c);--low:light-dark(#1112141f,#00000066);--shade:light-dark(#10111433,#000000a6);
+--g1:light-dark(#ffffffa6,#b9caff2e);--g2:light-dark(#ffffff66,#b9caff14);--rim:light-dark(#ffffff,#dfe8ff80);--edge:light-dark(#ffffff8c,#dfe8ff24);--low:light-dark(#2a5a9c1f,#03081a66);--shade:light-dark(#173f7a3d,#03081aa6);
+/* what lies on the sky by itself and must stay readable while things pass under it: the bar on top, the foot below */
+--haze:light-dark(#b7d6f4,#141f49);--mist:light-dark(#eef4fc,#22305f);--sheet:light-dark(#f1f7fe,#1a2657);
 /* depth */
---sh-1:0 0 0 .5px var(--line),0 1px 2px light-dark(#1011140a,#0000004d);
---sh-2:0 0 0 .5px var(--line),0 1px 1px light-dark(#1011140d,#0006),0 6px 14px -8px var(--shade);
---sh-3:0 2px 5px light-dark(#1011140f,#00000059),0 18px 36px -18px var(--shade);
---sh-4:0 -1px 0 light-dark(#0000,#ffffff14),0 -18px 70px light-dark(#10111433,#000000b3);
+--sh-1:0 0 0 .5px var(--line),0 1px 2px light-dark(#102c5c0a,#03081a4d);
+--sh-2:0 0 0 .5px var(--line),0 1px 1px light-dark(#102c5c0d,#03081a66),0 6px 14px -8px var(--shade);
+--sh-3:0 2px 5px light-dark(#102c5c0f,#03081a59),0 18px 36px -18px var(--shade);
+--sh-4:0 -1px 0 light-dark(#0000,#ffffff14),0 -18px 70px light-dark(#102c5c33,#03081ab3);
 /* a pane: what a list lies on. Clear, lit from above */
---pane:linear-gradient(172deg,light-dark(#ffffffeb,#ffffff17),light-dark(#ffffffb8,#ffffff0b) 60%);--panes:inset 0 .5px 0 light-dark(#fff,#ffffff2e),0 0 0 .5px var(--line),0 1px 2px light-dark(#1011140a,#0000004d);
+--pane:linear-gradient(172deg,light-dark(#ffffffe6,#8fa8f033),light-dark(#ffffffbd,#7d97e024) 60%);--panes:inset 0 .5px 0 light-dark(#fff,#ffffff2e),0 0 0 .5px var(--line),0 1px 2px light-dark(#102c5c0a,#03081a4d);
 /* shape and space */
 --r-xs:8px;--r-sm:12px;--r-md:18px;--r-lg:26px;--r-xl:34px;--r-full:999px;
 --sp-1:4px;--sp-2:8px;--sp-3:12px;--sp-4:16px;--sp-5:20px;--sp-6:24px;--sp-8:32px;--sp-10:40px;--gutter:20px;
 /* Latin type scale */
---ts:1;--t-xs:calc(13px*var(--ts));--t-sm:calc(14px*var(--ts));--t-base:calc(16px*var(--ts));--t-md:calc(17px*var(--ts));--t-lg:calc(20px*var(--ts));--t-xl:calc(24px*var(--ts));--t-2xl:32px;--t-3xl:44px;
+--tu:1;--tw:1;--ts:calc(var(--tu)*var(--tw));--t-xs:calc(13px*var(--ts));--t-sm:calc(14px*var(--ts));--t-base:calc(16px*var(--ts));--t-md:calc(17px*var(--ts));--t-lg:calc(20px*var(--ts));--t-xl:calc(24px*var(--ts));--t-2xl:32px;--t-3xl:44px;
 /* motion: press is quick in and sprung out, things that travel glide, things that arrive settle */
 --d-press:.05s;--d-fast:.12s;--d-base:.2s;--d-slow:.45s;--d-glide:.4s;
 --ease:cubic-bezier(.22,1,.36,1);--ease-in:cubic-bezier(.5,0,.75,0);--ease-io:cubic-bezier(.65,0,.35,1);--spring:cubic-bezier(.3,1.28,.5,1);--spring-soft:cubic-bezier(.34,1.14,.64,1);
@@ -47,25 +51,23 @@ p{text-wrap:pretty}
 /* photographs: the only pictures and the only colour. One frame everywhere: 3:2 (2:1 where room is short, never tighter), r-lg, a hairline so pale photos keep their edge */
 .photo{position:relative;display:block;overflow:hidden;isolation:isolate;aspect-ratio:3/2;border-radius:var(--r-lg);background:var(--c,var(--fill2));user-select:none;-webkit-user-select:none}
 .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .3s var(--ease)}.photo.in img,.photo .lo{opacity:1}.photo .lo{filter:blur(12px);scale:1.12}
-.photo::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 .5px light-dark(#00000024,#ffffff29);pointer-events:none}
+.photo::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 .5px light-dark(#102c5c24,#ffffff29);pointer-events:none}
 .photo.th{aspect-ratio:1;width:44px;flex:none;border-radius:var(--r-sm)}.photo.two{aspect-ratio:2/1}.photo.two img{object-position:50% 20%}
 /* medal: a ring and a photo, nothing drawn. Earned is gold and in colour; until then it waits in silver and the ring fills in ink */
 .medal{position:relative;display:block;aspect-ratio:1;width:58px;flex:none}.medal svg{position:absolute;inset:0;width:100%;height:100%;rotate:-90deg;overflow:visible}
 .medal circle{fill:none;stroke:var(--fill2);stroke-width:1.5}.medal .v{stroke:var(--ink);stroke-linecap:round}.medal.on .v{stroke:var(--gold);stroke-width:2}
 .medal .photo{position:absolute;inset:9%;width:auto;border-radius:50%;background:var(--fill)}.medal:not(.on) .photo img{filter:grayscale(1);opacity:.32}
-.medal .photo::after{box-shadow:inset 0 0 0 .5px light-dark(#00000024,#ffffff29),inset 0 1.5px 1px -.5px #ffffff73,inset 0 -8px 10px -8px #0000008c}
+.medal .photo::after{box-shadow:inset 0 0 0 .5px light-dark(#102c5c24,#ffffff29),inset 0 1.5px 1px -.5px #ffffff73,inset 0 -8px 10px -8px #0000008c}
 .medal.xl{width:148px}.medal.xl circle{stroke-width:1}.medal.xl .v{stroke-width:1.25}.medal.s{width:36px}.medal.s .photo{inset:11%}
 .mono{display:grid;place-items:center;flex:none;width:36px;height:36px;border-radius:50%;background:var(--fill2);color:var(--ink2);font:500 17px/1 Geist,var(--zh);font-style:normal}
 .en,.sub,.pos{color:var(--muted)}.num{font-variant-numeric:tabular-nums}
 
-/* Wall: folded silver, no colour. Quiet relief for the glass to bend; it dims further inside a lesson */
-.wall{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;background:radial-gradient(120% 70% at 18% -8%,light-dark(#ffffff,#222225),#0000 62%),linear-gradient(200deg,light-dark(#f4f4f5,#151517),light-dark(#e0e0e2,#0a0a0b) 78%)}
-.wall svg{position:absolute;inset:-5%;width:110%;height:110%;filter:blur(9px);opacity:.85;transition:opacity var(--d-slow)}.playing .wall svg{opacity:.3}body:not(:has(.learn)) .wall svg{opacity:.4}.wall path{fill:url(#fold)}.f1{stop-color:light-dark(#ffffff,#343437)}.f2{stop-color:light-dark(#efeff0,#19191b)}.f3{stop-color:light-dark(#d6d6d8,#0b0b0c)}
+/* the sky behind everything is css/sky.css */
 
 /* ---------- Chinese: pinyin set over characters ----------
    One size knob (font-size on .zh). Pinyin is .56em (never under 10.5px), hugs its word, may overhang a hair so wide syllables
    do not push characters apart; rows sit further apart than pinyin sits from its characters. */
-body{--z:1}body[data-size=s]{--z:.88}body[data-size=l]{--z:1.18}/* every other text goes with it */:root[data-size=s]{--ts:.91}:root[data-size=l]{--ts:1.14}
+body{--z:1}body[data-size=s]{--z:.88}body[data-size=l]{--z:1.18}/* every other text goes with it */:root[data-size=s]{--tu:.91}:root[data-size=l]{--tu:1.14}
 .zh{font-family:Geist,var(--zh);font-size:calc(22px*var(--z));line-height:1.22;display:inline-flex;flex-wrap:wrap;align-items:flex-end;row-gap:.5em;font-kerning:normal}
 .zh.s{font-size:calc(18px*var(--z))}.zh.l{font-size:calc(28px*var(--z))}.zh.xl{font-size:calc(40px*var(--z))}
 .tok,.face{display:inline-flex;flex-direction:column;align-items:center;padding:0 .13em;border-radius:.3em}.tok{cursor:pointer;transition:background var(--d-fast)}.tok.dn{background:var(--fill)}.tok.suf{margin-left:-.26em}:is(.egl,.passage,.tch-they) .zh{margin-left:-.13em}
@@ -104,8 +106,8 @@ body{--z:1}body[data-size=s]{--z:.88}body[data-size=l]{--z:1.18}/* every other t
 
 /* what can't be taken back never looks like the rest */
 .btn.del{color:var(--bad);--lip:color-mix(in srgb,var(--bad) 45%,var(--solid))}.btn .ic{flex:none}
-.btn.main,.btn.good,.btn.bad{box-shadow:inset 0 1px 0 #ffffff3d,inset 0 -1px 0 #0000001f,0 1px 2px light-dark(#10111433,#0006),0 12px 24px -14px var(--shade)}
-.btn.main{background:linear-gradient(light-dark(#2e2e31,#ffffff),light-dark(#101011,#e2e2e5));color:light-dark(#fff,#111112)}
+.btn.main,.btn.good,.btn.bad{box-shadow:inset 0 1px 0 #ffffff3d,inset 0 -1px 0 #0000001f,0 1px 2px light-dark(#102c5c33,#03081a66),0 12px 24px -14px var(--shade)}
+.btn.main{background:var(--act);color:var(--on-act)}
 .btn.good{background:var(--good-fill);color:var(--on-good)}.btn.bad{background:var(--bad-fill);color:var(--on-bad)}
 .btn.main.dn,.btn.good.dn,.btn.bad.dn{filter:brightness(.86)}
 .btn.small{min-height:44px;padding:0 18px;font-size:var(--t-base)}
@@ -136,24 +138,24 @@ body{--z:1}body[data-size=s]{--z:.88}body[data-size=l]{--z:1.18}/* every other t
 .crown{width:48px;height:48px;display:grid;place-items:center;margin-right:8px;border-radius:50%}.crown .ic{width:24px;height:24px}.crown.got .ic{color:var(--gold)}
 
 /* ---------- Sheet, popover, toast ---------- */
-.sheet{border:0;color:var(--ink);background:light-dark(#f5f5f6,#19191b);width:min(560px,100vw);max-width:none;max-height:min(92dvh,900px);margin:auto auto 0;padding:0;border-radius:var(--r-xl) var(--r-xl) 0 0;box-shadow:0 0 0 .5px light-dark(#fff,#ffffff29),var(--sh-4);overscroll-behavior:contain;
+.sheet{border:0;color:var(--ink);background:var(--sheet);width:min(560px,100vw);max-width:none;max-height:min(92dvh,900px);margin:auto auto 0;padding:0;border-radius:var(--r-xl) var(--r-xl) 0 0;box-shadow:0 0 0 .5px light-dark(#fff,#ffffff29),var(--sh-4);overscroll-behavior:contain;
 translate:0 105%;transition:translate var(--d-base) var(--ease-in),overlay var(--d-base) allow-discrete,display var(--d-base) allow-discrete}
 .sheet[open]{translate:0 0;transition:translate .32s var(--ease),overlay .32s allow-discrete,display .32s allow-discrete}
 @starting-style{.sheet[open]{translate:0 105%}}
-.sheet.drag{transition:none}@media(max-width:619px){.sheet.drag{box-shadow:0 0 0 .5px light-dark(#fff,#ffffff29),0 80px 0 light-dark(#f5f5f6,#19191b)}}
-.sheet::backdrop{background:#0b0b0c00;transition:background var(--d-base),overlay var(--d-base) allow-discrete,display var(--d-base) allow-discrete}.sheet[open]::backdrop{background:light-dark(#0b0b0c52,#00000085)}
+.sheet.drag{transition:none}@media(max-width:619px){.sheet.drag{box-shadow:0 0 0 .5px light-dark(#fff,#ffffff29),0 80px 0 var(--sheet)}}
+.sheet::backdrop{background:#0b0b0c00;transition:background var(--d-base),overlay var(--d-base) allow-discrete,display var(--d-base) allow-discrete}.sheet[open]::backdrop{background:light-dark(#102c5c52,#03081a85)}
 @starting-style{.sheet[open]::backdrop{background:#0b0b0c00}}
-.shead{position:sticky;top:0;z-index:3;height:0}.shead::before{content:"";position:absolute;inset:0 0 auto;height:68px;border-radius:var(--r-xl) var(--r-xl) 0 0;background:light-dark(#f5f5f6,#19191b);box-shadow:0 .5px 0 var(--line);opacity:0;transition:opacity var(--d-fast);pointer-events:none}
-.sheet.scrolled .shead::before{opacity:1}.shead.titled{height:64px;background:light-dark(#f5f5f6,#19191b);transition:box-shadow var(--d-fast)}.shead.titled::before{content:none}.sheet.scrolled .shead.titled{box-shadow:0 .5px 0 var(--line)}
+.shead{position:sticky;top:0;z-index:3;height:0}.shead::before{content:"";position:absolute;inset:0 0 auto;height:68px;border-radius:var(--r-xl) var(--r-xl) 0 0;background:var(--sheet);box-shadow:0 .5px 0 var(--line);opacity:0;transition:opacity var(--d-fast);pointer-events:none}
+.sheet.scrolled .shead::before{opacity:1}.shead.titled{height:64px;background:var(--sheet);transition:box-shadow var(--d-fast)}.shead.titled::before{content:none}.sheet.scrolled .shead.titled{box-shadow:0 .5px 0 var(--line)}
 .shead .grab{position:absolute;top:8px;left:50%;width:36px;height:5px;margin-left:-18px;border-radius:9px;background:var(--fill2)}.shead h1.mid{position:absolute;inset:0 64px auto;height:64px;margin:0;padding-top:8px;display:grid;place-items:center;line-height:1.15}.shead.titled+.inner{padding-top:12px}
 .sheet .x{position:absolute;right:14px;top:12px;width:44px;height:44px;background:var(--fill);box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;color:var(--muted)}.sheet .x::after{content:none}
 .inner{padding:30px 22px max(30px,env(safe-area-inset-bottom))}.inner>.wordhead{padding-right:54px}
 .unit .inner{padding-top:16px}.inner .hero-pic{margin:0 0 18px}.inner .btn.wide{margin:18px 0}.inner .lead{margin-top:12px}.inner .card{margin-top:10px}
 @media(min-width:620px){.sheet{margin:auto;border-radius:var(--r-xl);translate:0 40px;opacity:0;transition:translate var(--d-base) var(--ease-in),opacity var(--d-fast),overlay var(--d-base) allow-discrete,display var(--d-base) allow-discrete}.sheet[open]{opacity:1;transition:translate .32s var(--ease),opacity var(--d-fast),overlay .32s allow-discrete,display .32s allow-discrete}@starting-style{.sheet[open]{translate:0 40px;opacity:0}}}
 .ws{margin-top:22px}.ws summary{padding:12px 4px;font-weight:500;cursor:pointer}.ws li,.recap li{display:flex;gap:14px;align-items:center;padding:9px 0;border-top:.5px solid var(--line);line-height:1.3}.wz{font-size:calc(20px*var(--ts));flex:none!important;min-width:5.2em}.recap li>:nth-child(2){flex:1}
-#pop{position:fixed;z-index:40;width:max-content;max-width:min(300px,100vw - 24px);padding:10px 12px 12px 16px;border-radius:22px;background:light-dark(#ffffffe0,#2a2a2de0);-webkit-backdrop-filter:blur(24px) saturate(1.6);backdrop-filter:blur(24px) saturate(1.6);box-shadow:inset 0 .5px 0 light-dark(#fff,#ffffff33),0 0 0 .5px var(--line),0 22px 44px -16px var(--shade);animation:pop var(--d-base) var(--spring-soft)}#pop::after{content:none}@keyframes pop{from{transform:scale(.88);opacity:0}}
+#pop{position:fixed;z-index:40;width:max-content;max-width:min(300px,100vw - 24px);padding:10px 12px 12px 16px;border-radius:22px;background:light-dark(#fffffff2,#2a3a73f2);-webkit-backdrop-filter:blur(24px) saturate(1.6);backdrop-filter:blur(24px) saturate(1.6);box-shadow:inset 0 .5px 0 light-dark(#fff,#ffffff33),0 0 0 .5px var(--line),0 22px 44px -16px var(--shade);animation:pop var(--d-base) var(--spring-soft)}#pop::after{content:none}@keyframes pop{from{transform:scale(.88);opacity:0}}
 .ph{display:flex;align-items:center;gap:9px}.ph>b{font-size:calc(20px*var(--ts));font-weight:500}.ph>span{flex:1;color:var(--muted)}#pop p{line-height:1.35;padding-top:4px}
-#toast{position:fixed;z-index:60;top:max(12px,env(safe-area-inset-top));left:50%;translate:-50% -90px;display:flex;align-items:center;gap:10px;width:max-content;max-width:calc(100vw - 32px);padding:12px 20px;border-radius:var(--r-full);font-weight:500;font-size:calc(16px*var(--ts));background:light-dark(#1c1c1e,#f4f4f5);color:light-dark(#fff,#111112);box-shadow:inset 0 1px 0 #ffffff29,0 16px 34px -14px var(--shade);opacity:0;scale:.92;transition:translate var(--d-slow) var(--spring-soft),scale var(--d-slow) var(--spring-soft),opacity var(--d-fast);pointer-events:none}#toast.on{translate:-50% 0;scale:1;opacity:1}dialog #toast{top:auto;bottom:max(18px,env(safe-area-inset-bottom));translate:-50% 90px}/* inside a sheet it rises from the foot, clear of the sheet's title */#toast .ic{color:light-dark(#49d990,#12804b);width:16px}
+#toast{position:fixed;z-index:60;top:max(12px,env(safe-area-inset-top));left:var(--mid);translate:-50% -90px;display:flex;align-items:center;gap:10px;width:max-content;max-width:calc(100vw - 32px);padding:12px 20px;border-radius:var(--r-full);font-weight:500;font-size:calc(16px*var(--ts));background:light-dark(#16305c,#f1f6ff);color:light-dark(#fff,#10244a);box-shadow:inset 0 1px 0 #ffffff29,0 16px 34px -14px var(--shade);opacity:0;scale:.92;transition:translate var(--d-slow) var(--spring-soft),scale var(--d-slow) var(--spring-soft),opacity var(--d-fast);pointer-events:none}#toast.on{translate:-50% 0;scale:1;opacity:1}dialog #toast{top:auto;bottom:max(18px,env(safe-area-inset-bottom));translate:-50% 90px}/* inside a sheet it rises from the foot, clear of the sheet's title */#toast .ic{color:light-dark(#49d990,#12804b);width:16px}
 
 /* ---------- Panels and settings pieces ---------- */
 h1.mid{text-align:center;font-size:var(--t-lg);letter-spacing:-.02em;margin:-4px 54px 18px}.ask2{text-align:center;display:grid;gap:8px;padding-top:6px}.ask2 h1{font-size:28px}.ask2 p{font-size:var(--t-md);color:var(--muted);text-wrap:balance}.inner .ask2 .btn.wide{margin:12px 0 0}.inner .ask2 .btn.soft{margin:0}.dialog .x{display:none}.prog{width:128px;height:6px;margin:6px auto 14px;border-radius:3px;background:var(--fill2);overflow:hidden}.prog i{display:block;height:100%;border-radius:3px;background:var(--ink)}
@@ -171,11 +173,11 @@ input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:28px
 transition:translate .34s var(--ease),scale var(--d-base) var(--spring-soft)}
 .seg[data-drag]::before{scale:1.06 1.1;transition:scale var(--d-base) var(--spring-soft)}
 .seg{position:relative;display:flex;padding:4px;border-radius:var(--r-full);background:var(--fill)}
-.seg::before{background:light-dark(#fff,#5e5e63);box-shadow:0 0 0 .5px var(--line),0 1px 1px light-dark(#1011140f,#0006),0 4px 10px -4px var(--shade)}
+.seg::before{background:light-dark(#fff,#576ba3);box-shadow:0 0 0 .5px var(--line),0 1px 1px light-dark(#102c5c0f,#03081a66),0 4px 10px -4px var(--shade)}
 .seg button{position:relative;flex:1;min-height:44px;border-radius:var(--r-full);font-weight:500;font-size:calc(14px*var(--ts));padding:0 8px;line-height:1.15;color:var(--muted);transition:color var(--d-base)}.seg [aria-pressed=true]{color:var(--ink)}
 /* Tab bar: the one always-present piece of glass */
-nav#tabs{--n:5;--pad:5px;position:fixed;z-index:20;left:50%;bottom:max(14px,env(safe-area-inset-bottom));translate:-50% 0;display:grid;grid-template-columns:repeat(5,1fr);width:min(420px,100vw - 24px);padding:5px;border-radius:var(--r-full)}
-nav#tabs::before{background:light-dark(#11121412,#ffffff1f);box-shadow:inset 0 .5px 0 light-dark(#ffffffb3,#ffffff26)}
+nav#tabs{--n:5;--pad:5px;position:fixed;z-index:20;left:var(--mid);bottom:max(14px,env(safe-area-inset-bottom));translate:-50% 0;display:grid;grid-template-columns:repeat(5,1fr);width:min(420px,100vw - 24px);padding:5px;border-radius:var(--r-full)}
+nav#tabs::before{background:light-dark(#102c5c12,#ffffff1f);box-shadow:inset 0 .5px 0 light-dark(#ffffffb3,#ffffff26)}
 nav#tabs a{position:relative;display:grid;justify-items:center;gap:2px;padding:8px 0 7px;font-size:11.5px;font-weight:500;letter-spacing:.005em;border-radius:var(--r-full);color:var(--ink2);transition:color var(--d-base)}
 nav#tabs .ic{width:24px;height:24px;transition:transform var(--d-slow) var(--spring)}nav#tabs a.dn .ic{transform:scale(.86);transition-duration:var(--d-press)}nav#tabs a[aria-current]{color:var(--tint)}
 /* transitions are switched off outright (0s, not a token .01ms): otherwise every style change is briefly a transition and scripts that measure right after a change read the old layout */
@@ -187,10 +189,10 @@ nav#tabs .ic{width:24px;height:24px;transition:transform var(--d-slow) var(--spr
 /* ---------- Anything to press looks like it can be pressed ----------
    One shape for the whole app, the same as the lesson coins: a solid face standing on an edge; a press puts it down on its edge.
    Ink face: the one thing to do on a page. White face: everything else. Red letters: takes something away. */
-:root{--lip1:light-dark(#b9b9bf,#0a0a0b);--ring:0 0 0 1px light-dark(#1112142e,#ffffff2e)}
+:root{--lip1:light-dark(#b4c5dd,#09102e);--ring:0 0 0 1px light-dark(#102c5c2e,#ffffff2e)}
 .btn{--lip:var(--lip1);--h:3px;background:var(--solid);color:var(--ink);box-shadow:var(--ring),0 var(--h) 0 1px var(--lip),0 calc(var(--h) + 5px) 12px -6px var(--shade);transition:transform var(--d-fast) var(--ease),box-shadow var(--d-fast) var(--ease),opacity var(--d-fast),background var(--d-fast),color var(--d-fast)}
 .btn.main,.btn.good,.btn.bad{--h:4px;box-shadow:inset 0 1px 0 #ffffff3d,0 var(--h) 0 var(--lip),0 calc(var(--h) + 7px) 16px -8px var(--shade)}
-.btn.main{--lip:light-dark(#77777c,#8b8b90)}.btn.good{--lip:color-mix(in srgb,var(--good-fill) 62%,#000)}.btn.bad{--lip:color-mix(in srgb,var(--bad-fill) 62%,#000)}
+.btn.main{--lip:var(--act-lip)}.btn.good{--lip:color-mix(in srgb,var(--good-fill) 62%,#000)}.btn.bad{--lip:color-mix(in srgb,var(--bad-fill) 62%,#000)}
 .btn.small{--h:2.5px}
 .btn:not(:disabled).dn{transform:translateY(var(--h));box-shadow:var(--ring);transition-duration:var(--d-press)}
 .btn:not(.main,.good,.bad,:disabled).dn{background:color-mix(in srgb,var(--solid) 87%,var(--ink))}
@@ -206,15 +208,15 @@ nav#tabs .ic{width:24px;height:24px;transition:transform var(--d-slow) var(--spr
 .show-new .tok:not(.nw)>small{display:none}.show-new .foot .tok:not(.nw,.gw .tok,.recap .tok,.joined .tok)>small{display:none!important}.show-new .zh:not(:has(.nw)) .tok>small,.show-new .pane:not(.is-word,.is-show,.is-char) .step :is(.face,.tile .face) small{display:none}.show-new .full:not(.foot .full) .tok small,.show-new .foot .gw .tok small,.show-new .recap .tok small,.show-new .joined .tok small{visibility:visible!important;width:auto}
 .show-zh .meet [data-peek]:not(.on){color:#0000;background:var(--fill2);border-radius:var(--r-full);padding:0 10px;cursor:pointer}
 /* the microphone is the one thing to press on its page; pinyin only: the sound leads, the character is small beside it */
-.orbplay.mic{background:linear-gradient(light-dark(#2e2e31,#fff),light-dark(#101011,#e2e2e5));color:light-dark(#fff,#111112);box-shadow:inset 0 1px 0 #ffffff3d,0 4px 0 light-dark(#77777c,#8b8b90),0 12px 20px -10px var(--shade)}.orbplay.mic::after{content:none}
+.orbplay.mic{background:var(--act);color:var(--on-act);box-shadow:inset 0 1px 0 #ffffff3d,0 4px 0 var(--act-lip),0 12px 20px -10px var(--shade)}.orbplay.mic::after{content:none}
 .show-py .is-word .meet .pin{font-size:min(calc(48px*var(--z)),12vw);line-height:1.2;color:var(--ink)}.show-py .is-word .meet h2{font-size:calc(20px*var(--ts));color:var(--muted)}
 #pop .plv{align-self:center;margin-left:auto;padding:3px 9px;border-radius:var(--r-full);background:var(--fill);font:500 calc(13px*var(--ts)) Geist,sans-serif;color:var(--ink2);white-space:nowrap}
 /* ---------- buttons that wait, and buttons beside the main one ----------
    A button that can't be pressed yet lies flat: an outline and a readable label, never a grey slab. The moment it can be pressed it rises and
    fills with ink. What is second to it keeps its own white face, edge and full-strength label: the main one stands out by being the only dark one. */
-.btn.main:disabled{background:light-dark(#ffffffb3,#ffffff1c);color:var(--muted);box-shadow:inset 0 .5px 0 light-dark(#fff,#ffffff2e),0 0 0 .5px light-dark(#1112141f,#ffffff14);opacity:1}
+.btn.main:disabled{background:light-dark(#ffffffb3,#ffffff1c);color:var(--muted);box-shadow:inset 0 .5px 0 light-dark(#fff,#ffffff2e),0 0 0 .5px light-dark(#102c5c1f,#ffffff14);opacity:1}
 .btn.main,.btn.good,.btn.bad{transition:transform var(--d-fast) var(--ease),box-shadow var(--d-base) var(--ease),background var(--d-base),color var(--d-base)}
-.btn:not(.main,.good,.bad){background:light-dark(#fff,#34343a);--ring:0 0 0 1px light-dark(#1112142e,#ffffff3d)}.btn:not(.main,.good,.bad,.del,:disabled){color:var(--ink)}
+.btn:not(.main,.good,.bad){background:light-dark(#fff,#2e3d70);--ring:0 0 0 1px light-dark(#102c5c2e,#ffffff3d)}.btn:not(.main,.good,.bad,.del,:disabled){color:var(--ink)}
 
 /* Whatever can be pressed and has no press of its own above gives a little and springs back. Checked for every page by tests of the page itself. */
 :is(.dheart,.hm,.dcred,.starts a,.seg button,.costages a,nav#tabs a .ic){transition:scale var(--d-base) var(--spring-soft),color var(--d-base)}
@@ -234,7 +236,7 @@ nav#tabs a.dn .ic{scale:.86;transition-duration:var(--d-press)}
 .tagc::after{content:'';position:absolute;inset:-7px -4px}.tagc>.ic{width:11px;height:11px;color:var(--muted);transition:rotate var(--d-fast) var(--ease)}.tagc[aria-expanded=true]>.ic{rotate:180deg}
 .tgd{flex:none;width:10px;height:10px;border-radius:50%;background:var(--faint)}.tgd[data-v="0"]{background:light-dark(#1c9a5c,#42d68b)}.tgd[data-v="1"]{background:light-dark(#e09a00,#ffc247)}.tgd[data-v="2"]{background:light-dark(#d63a3a,#ff6b62)}
 .tagc.dn{background:color-mix(in srgb,var(--solid) 80%,var(--ink))}.says>.tagc{height:44px;padding:0 13px 0 15px;font-size:calc(16px*var(--ts));margin-left:2px}.ptag{padding-top:10px}.wtag{display:flex;justify-content:center;padding-top:12px}
-.tagm{position:fixed;z-index:60;display:grid;min-width:216px;padding:6px;border-radius:22px;background:light-dark(#fffffff0,#2c2c30f0);-webkit-backdrop-filter:blur(24px) saturate(1.6);backdrop-filter:blur(24px) saturate(1.6);box-shadow:inset 0 .5px 0 light-dark(#fff,#ffffff33),0 0 0 .5px var(--line),0 22px 44px -14px var(--shade);opacity:0;scale:.92}
+.tagm{position:fixed;z-index:60;display:grid;min-width:216px;padding:6px;border-radius:22px;background:light-dark(#fffffff5,#2a3a73f5);-webkit-backdrop-filter:blur(24px) saturate(1.6);backdrop-filter:blur(24px) saturate(1.6);box-shadow:inset 0 .5px 0 light-dark(#fff,#ffffff33),0 0 0 .5px var(--line),0 22px 44px -14px var(--shade);opacity:0;scale:.92}
 .tagm.in{opacity:1;scale:1;transition:opacity .16s var(--ease),scale .28s var(--ease)}.tagm.bye{opacity:0;scale:.96;transition:opacity .12s,scale .12s}
 .tagm button{display:flex;align-items:center;gap:12px;min-height:52px;padding:7px 14px;border:0;border-radius:16px;background:none;color:var(--ink);text-align:left;font-family:inherit}.tagm button[aria-selected=true]{background:var(--fill)}
 .tagm span{flex:1;display:grid;gap:1px}.tagm b{font-size:calc(16px*var(--ts));font-weight:500}.tagm small{font-size:calc(14px*var(--ts));color:var(--muted)}.tagm .ic{width:16px;height:16px}
@@ -251,4 +253,4 @@ nav#tabs a.dn .ic{scale:.86;transition-duration:var(--d-press)}
 .skel{display:grid;gap:16px;align-content:start;opacity:0;animation:skelin .3s .12s forwards}.skel i{display:block;border-radius:26px;background:var(--pane);height:168px}.skel i:first-child{height:52px;width:56%;border-radius:18px}.skel i:last-child{height:240px}@keyframes skelin{to{opacity:1}}
 /* A button is a plain solid button, never glass. */
 button,a[href],label,[role=button]{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
-:is(button,a[href],label,[role=button]):is(.glass,.lens,.round,.orbplay:not(.mic)){--h:2px;background:light-dark(#fff,#2c2c31);box-shadow:inset 0 0 0 .5px light-dark(#0000001f,#ffffff1f),0 var(--h) 0 light-dark(#d3d3d8,#131316)}:is(button,a[href],label,[role=button]):is(.glass,.lens,.round,.orbplay:not(.mic))::after{content:none}:is(button,a[href],label,[role=button]):is(.glass,.lens,.round,.orbplay:not(.mic)).dn{background:light-dark(#ececef,#393940);box-shadow:inset 0 0 0 .5px light-dark(#0000001f,#ffffff1f)}
+:is(button,a[href],label,[role=button]):is(.glass,.lens,.round,.orbplay:not(.mic)){--h:2px;background:light-dark(#fff,#263464);box-shadow:inset 0 0 0 .5px light-dark(#102c5c1f,#ffffff1f),0 var(--h) 0 light-dark(#cadaed,#10193d)}:is(button,a[href],label,[role=button]):is(.glass,.lens,.round,.orbplay:not(.mic))::after{content:none}:is(button,a[href],label,[role=button]):is(.glass,.lens,.round,.orbplay:not(.mic)).dn{background:light-dark(#e8f0fa,#324277);box-shadow:inset 0 0 0 .5px light-dark(#102c5c1f,#ffffff1f)}

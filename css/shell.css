@@ -4,7 +4,7 @@
 
 /* ---------- Top bar: close, progress, tools on one 44px row ---------- */
 .ptop{position:sticky;top:0;z-index:10;display:flex;align-items:center;height:calc(56px + env(safe-area-inset-top));padding-top:env(safe-area-inset-top);margin:0 -12px}
-.ptop::before{content:"";position:absolute;inset:0 -50vw -16px;z-index:-1;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);background:linear-gradient(light-dark(#f1f1f2eb,#121213eb) 60%,#0000);-webkit-mask:linear-gradient(#000 68%,#0000);mask:linear-gradient(#000 68%,#0000)}
+.ptop::before{content:"";position:absolute;inset:0 -50vw -16px;z-index:-1;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);background:linear-gradient(var(--haze) 55%,#0000);-webkit-mask:linear-gradient(#000 68%,#0000);mask:linear-gradient(#000 68%,#0000)}
 .track{position:relative;flex:1;height:6px;margin:0 8px 0 6px;border-radius:6px;background:var(--fill2);transition:margin var(--d-base) var(--ease)}
 /* back through what was done: a bare arrow. The one forward comes in at the end of the bar once the learner has gone back. Small to look at, a full 44 high to touch */
 .hop{position:relative;flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:calc(15px*var(--ts));color:var(--ink2);transition:transform var(--d-base) var(--spring-soft),opacity var(--d-fast)}.hop::after{content:"";position:absolute;inset:-9px -5px}.hop.dn{transform:scale(.84);opacity:.6}.hop:disabled{opacity:0;visibility:hidden}
@@ -36,15 +36,15 @@
 .was{display:flex;align-items:center;gap:6px;font-size:var(--t-sm);font-weight:500;color:var(--bad);margin-bottom:-10px}.was .ic{width:15px;height:15px}
 
 /* ---------- The bottom bar: Check is always in the same place ---------- */
-.foot{position:fixed;left:50%;translate:-50% 0;bottom:0;z-index:9;width:min(600px,100vw);padding:16px var(--gutter) max(20px,env(safe-area-inset-bottom));display:flex;gap:10px;align-items:center}
-.foot:not(.result)::before{content:"";position:absolute;inset:-22px 0 0;z-index:-1;background:linear-gradient(#0000,light-dark(#e6e6e8,#0b0b0c) 52%);-webkit-mask:linear-gradient(90deg,#0000,#000 20px,#000 calc(100% - 20px),#0000);mask:linear-gradient(90deg,#0000,#000 20px,#000 calc(100% - 20px),#0000)}
+.foot{position:fixed;left:var(--mid);translate:-50% 0;bottom:0;z-index:9;width:min(600px,100vw);padding:16px var(--gutter) max(20px,env(safe-area-inset-bottom));display:flex;gap:10px;align-items:center}
+.foot:not(.result)::before{content:"";position:absolute;inset:-22px 0 0;z-index:-1;background:linear-gradient(#0000,var(--mist) 56%);-webkit-mask:linear-gradient(90deg,#0000,#000 20px,#000 calc(100% - 20px),#0000);mask:linear-gradient(90deg,#0000,#000 20px,#000 calc(100% - 20px),#0000)}
 .foot.wait{visibility:hidden}.foot>.btn{flex:1}.foot>.btn.soft:not(:only-child){flex:none;padding:0 20px}.foot .round{width:52px;height:52px;font-size:calc(22px*var(--ts))}
 .foot .go:enabled{animation:s-arm .24s var(--spring-soft)}@keyframes s-arm{from{transform:scale(.95);opacity:.45}}
 /* a question answered by the tap itself has no bar: its answers stand at the bottom edge, in the same place every time */
 .pane.tapped .step{padding-bottom:calc(24px + env(safe-area-inset-bottom))}.tapped .foot:not(.result){visibility:hidden;height:calc(16px + env(safe-area-inset-bottom));padding:0;overflow:hidden}
 
 /* ---------- The answer sheet: an opaque wash that rises with some weight. The answer is the biggest thing on it ---------- */
-.foot.yes{--tone:var(--good);--wash:light-dark(#e9f6ee,#15211b)}.foot.no{--tone:var(--bad);--wash:light-dark(#f7f7f8,#1b1b1d)}
+.foot.yes{--tone:var(--good);--wash:light-dark(#e6f6ee,#173a4a)}.foot.no{--tone:var(--bad);--wash:var(--sheet)}
 .foot.result{flex-direction:column;align-items:stretch;gap:0;padding:0;max-height:min(68dvh,600px);border-radius:var(--r-xl) var(--r-xl) 0 0;background:var(--wash);box-shadow:inset 0 .5px 0 light-dark(#fff,#ffffff24),var(--sh-4);animation:s-rise .28s var(--ease) both}
 .foot.result::after{content:"";position:absolute;inset:100% 0 -48px;background:var(--wash)}
 @keyframes s-rise{from{transform:translateY(105%)}}
@@ -189,7 +189,7 @@
 .end .recap.gain{margin-top:22px;animation:s-lift .5s var(--ease) .12s backwards}.end .gain .wz{font-size:28px;min-width:3.5em}.end .gain li{min-height:76px}.end .gain+.score{margin-top:22px}
 /* a row's choices, unfolded out of the row over the page (js/unfold.js). Folded, it is the row to the pixel */
 .unf{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:none;color:var(--ink);overflow:hidden;touch-action:none;outline:0}.unf::backdrop{background:none}
-.unf-dim{position:absolute;inset:0;background:light-dark(#11121433,#0000008c)}
-.unf-at{position:absolute;filter:drop-shadow(0 0 .5px light-dark(#0004,#fff8)) drop-shadow(0 14px 28px light-dark(#10111438,#000000b3))}.unf-cut{height:100%;background:light-dark(#fff,#2a2a2e)}
+.unf-dim{position:absolute;inset:0;background:light-dark(#102c5c33,#03081a8c)}
+.unf-at{position:absolute;filter:drop-shadow(0 0 .5px light-dark(#102c5c44,#fff8)) drop-shadow(0 14px 28px light-dark(#102c5c38,#03081ab3))}.unf-cut{height:100%;background:light-dark(#fff,#233160)}
 .unf-in button{position:relative;display:flex;align-items:center;gap:14px;width:100%;padding:9px 16px;text-align:left;transition:background var(--d-fast);outline-offset:-4px;border-radius:var(--r-md)}.unf-in button.dn{background:var(--fill)}.unf-in button+button::before{content:"";position:absolute;top:0;left:68px;right:16px;height:.5px;background:var(--line)}.unf-in button:not(:has(.sq))::before{left:16px}
 .unf-v{position:absolute;right:16px;top:50%;translate:0 -50%;color:var(--faint)}.unf-v svg{display:block;width:17px;height:17px}.unf-in .sq .rdic{width:38px;height:38px}.unf-in span{flex:1}.unf-in b{font-weight:500}.unf-in [aria-selected=true] .dot{box-shadow:inset 0 0 0 8px var(--ink)}

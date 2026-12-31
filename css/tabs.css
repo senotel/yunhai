@@ -5,14 +5,14 @@ nav#tabs::before{content:none}
 .tl{position:absolute;z-index:0;top:var(--pad);bottom:var(--pad);left:var(--pad);width:var(--cell);pointer-events:none;will-change:transform}
 .tl i{position:absolute;inset:0;border-radius:var(--r-full);will-change:transform}
 .tl i::before,.tl i::after{content:"";position:absolute;inset:0;border-radius:inherit;transition:opacity var(--d-base) var(--ease)}
-.tl i::before{background:light-dark(#11121412,#ffffff1f);box-shadow:inset 0 .5px 0 light-dark(#ffffffb3,#ffffff26)}
+.tl i::before{background:light-dark(#102c5c12,#ffffff1f);box-shadow:inset 0 .5px 0 light-dark(#ffffffb3,#ffffff26)}
 /* lifted: a clear bead with a lit rim and its own shadow, brighter than the bar it left */
 .tl i::after{opacity:0;background:
     radial-gradient(120% 95% at 50% -25%,light-dark(#fff,#ffffff70) 0,#0000 56%),
     radial-gradient(90% 70% at 50% 128%,light-dark(#ffffffeb,#ffffff3d) 0,#0000 62%),
-    linear-gradient(light-dark(#ffffff70,#ffffff24),light-dark(#eef0f342,#ffffff12));
-  box-shadow:inset 0 0 0 1px light-dark(#ffffffeb,#ffffff4d),inset 0 1.5px 1px light-dark(#fff,#ffffffbf),inset 0 0 10px 1px light-dark(#1011142e,#00000073),inset 0 -7px 9px -7px light-dark(#fff,#ffffff8c),
-    0 0 0 .5px light-dark(#10111429,#000000b3),0 14px 26px -9px light-dark(#10111461,#000000eb),0 3px 7px -1px light-dark(#10111429,#00000085)}
+    linear-gradient(light-dark(#ffffff70,#ffffff24),light-dark(#ecf3fb42,#ffffff12));
+  box-shadow:inset 0 0 0 1px light-dark(#ffffffeb,#ffffff4d),inset 0 1.5px 1px light-dark(#fff,#ffffffbf),inset 0 0 10px 1px light-dark(#102c5c2e,#03081a73),inset 0 -7px 9px -7px light-dark(#fff,#ffffff8c),
+    0 0 0 .5px light-dark(#102c5c29,#03081ab3),0 14px 26px -9px light-dark(#102c5c61,#03081aeb),0 3px 7px -1px light-dark(#102c5c29,#03081a85)}
 nav#tabs[data-hold] .tl i::before{opacity:0}nav#tabs[data-hold] .tl i::after{opacity:1}
 nav#tabs a{z-index:1;-webkit-user-drag:none;user-select:none;-webkit-user-select:none}
 nav#tabs a .ic,nav#tabs a span{transform:translateY(calc(var(--m,0)*-1.5px)) scale(calc(1 + var(--m,0)*.2));transform-origin:50% 60%}
@@ -23,7 +23,7 @@ nav#tabs[data-hold] a{color:var(--ink2)}nav#tabs[data-hold] a[data-over]{color:v
 nav#tabs a:focus-visible{outline-offset:-2px}
 /* something new in the inbox */
 /* Text that scrolls under the bar must not fight the labels: a deeper blur and a faint neutral veil. Still colourless glass. */
-nav#tabs{-webkit-backdrop-filter:blur(26px) saturate(1.3);backdrop-filter:blur(26px) saturate(1.3);background:linear-gradient(155deg,var(--g1),var(--g2) 46%,var(--g2) 64%,var(--g1)),light-dark(#f4f4f5b8,#141416b8)}
+nav#tabs{-webkit-backdrop-filter:blur(26px) saturate(1.3);backdrop-filter:blur(26px) saturate(1.3);background:linear-gradient(155deg,var(--g1),var(--g2) 46%,var(--g2) 64%,var(--g1)),light-dark(#ffffffb8,#1c2a5cc4)}
 @media(prefers-reduced-transparency:reduce){nav#tabs{background:var(--solid);-webkit-backdrop-filter:none;backdrop-filter:none}}
 /* the number on a tab, and the same number on the control that clears it (js/tab-badge.js) */
 .bdg{position:absolute;top:-4px;right:-4px;min-width:20px;padding:0 6px;border-radius:10px;background:var(--crimson);color:#fff;font:500 12px/20px Geist,sans-serif;letter-spacing:0;text-align:center;pointer-events:none}

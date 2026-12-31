@@ -28,7 +28,7 @@
 .pask{width:100%;text-align:left}.pask .sq{display:grid;place-items:center;width:52px;height:52px;flex:none;border-radius:50%;background:var(--fill)}.pask .sq .ic{width:22px;height:22px}.pwait{min-height:52dvh}
 
 /* the week, and the month's words. Its one button stands where the button of Learn stands (.tohere in css/path.css) */
-.wgo{position:fixed;z-index:7;left:max(20px,50% - 215px);right:max(20px,50% - 215px);bottom:calc(max(14px,env(safe-area-inset-bottom)) + 82px)}.weekpg:has(.wgo)::after{content:"";position:fixed;z-index:6;left:0;right:0;bottom:0;height:calc(max(14px,env(safe-area-inset-bottom)) + 190px);pointer-events:none;background:linear-gradient(#0000,var(--paper) 46%)}
+.wgo{position:fixed;z-index:7;left:max(20px,var(--mid) - 215px);right:max(20px,100% - var(--mid) - 215px);bottom:calc(max(14px,env(safe-area-inset-bottom)) + 82px)}.weekpg:has(.wgo)::after{content:"";position:fixed;z-index:6;left:0;right:0;bottom:0;height:calc(max(14px,env(safe-area-inset-bottom)) + 190px);pointer-events:none;background:linear-gradient(#0000,var(--mist) 60%)}
 @media(min-width:900px){.wgo{position:static;display:flex;margin:26px auto 0}.weekpg:has(.wgo)::after{content:none}}
 .weekpg .tuckw{margin-top:14px}
 /* how to review: the way that fits, then the other */

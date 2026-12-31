@@ -73,7 +73,7 @@ export const album = k => ({
     const take = c => { p = { src: c.toDataURL('image/jpeg', .8) }; keep(p); sfx('match'); picture(); next(); };
     const paper = () => {
       ink = false; ask.textContent = 'Draw them. Two eyes will do.'; own.innerHTML = '<canvas width="360" height="360" aria-label="Draw a face with your finger"></canvas>' + corners; const c = $('canvas', own), g = c.getContext('2d'); let a = null;
-      const clear = () => { g.fillStyle = '#f6f1e6'; g.fillRect(0, 0, 360, 360); g.strokeStyle = '#26221d'; g.lineWidth = 7; g.lineCap = g.lineJoin = 'round'; }; clear();
+      const clear = () => { g.fillStyle = '#f6f1e6'; g.fillRect(0, 0, 360, 360); g.strokeStyle = '#1a2751'; g.lineWidth = 7; g.lineCap = g.lineJoin = 'round'; }; clear();
       pick.innerHTML = '<button class="btn main al-ok" disabled>Put it in</button><button class="btn quiet al-draw">Start over</button>'; const at = e => { const r = c.getBoundingClientRect(); return [(e.clientX - r.left) / r.width * 360, (e.clientY - r.top) / r.height * 360]; };
       c.onpointerdown = e => { c.setPointerCapture(e.pointerId); a = at(e); g.beginPath(); g.moveTo(...a); g.lineTo(a[0] + .1, a[1]); g.stroke(); if (!ink) { ink = true; $('.al-ok', pick).disabled = false; } };
       c.onpointermove = e => { if (!a) return; const b = at(e); g.beginPath(); g.moveTo(...a); g.lineTo(...b); g.stroke(); a = b; }; c.onpointerup = c.onpointercancel = () => { a = null; };

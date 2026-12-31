@@ -59,7 +59,7 @@ function route({ back = false } = {}) {
   page = PAGES[uid] ? uid : 'learn'; key = PAGES[uid] ? h : 'learn'; tab = TAB[page] || tab;
   $$('#tabs a').forEach(a => a.dataset.i === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   tabAt($$('#tabs a').findIndex(a => a.hasAttribute('aria-current')));
-  const mine = key, tabs = side(), root = !h.includes('.') && $(`#tabs a[data-i="${h}"]`);   // a tab's own page is beside the others; anything else is deeper
+  const mine = key, tabs = side(), root = !h.includes('.') && $(`#tabs a[data-i="${h}"]`); document.documentElement.dataset.at = root ? h : 'in';   // a tab's own page is beside the others; anything else is deeper
   const swap = () => key === mine && turn(() => {
     if (key !== mine) return false; if (page === 'learn') home();
     scrollTo(0, 0); PAGES[page](rest); badge(); glass();
