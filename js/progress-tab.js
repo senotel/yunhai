@@ -2,7 +2,7 @@
 // the saved state, the activity record (js/activity.js) and the official word list (content/hsk2026.tsv). Charts are drawn here, by us.
 import { state } from './store.js';
 import { A, K, days, sum, skill, span, dayKey, isKnown, startActivity } from './activity.js';
-import { weekCard, monthOpen, monthPicks } from './week.js';
+import { nextCard, reviewWays, monthOpen, monthPicks } from './week.js';
 import { replayWaiting, replayStats, lastMonth, monthOf, nextOpens } from './replay-data.js';
 import { streaks, dayNum, numKey } from './streak.js';
 import { course as road, left as campUnits, allWords } from './camp.js';
@@ -81,19 +81,30 @@ const skillCard = (name, ic, s, rows, k) => {
 };
 function overview() {
   drawOverview(); const why = $('[data-why=mile]');
+  const due = $('.pacta[data-due]'); if (due) due.onclick = reviewWays;
   if (why) why.onclick = () => { try { localStorage.setItem(MILE, newMile()); } catch { /* storage may be blocked */ } paintShine(); };
 }
+// How the number grew: the words first met in the last eight weeks, added up day by day, as the line of a hill with today on its top.
+function hill(rows, total) {
+  const t = dayNum(dayKey()), at = [...Array(57)].map((_, i) => 0); for (const r of rows) { const i = 56 - (t - dayNum(r.day)); if (i >= 0 && i <= 56) at[i] += r.w?.length || 0; }
+  const all = at.reduce((a, b) => a + b, 0); let n = 0; const y = at.map(v => (n += v, all ? 78 - 62 * n / all : 78)), p = y.map((v, i) => [i * 100 / 56, v]).filter((_, i) => i % 4 === 0);
+  const d = p.reduce((a, [x, v], i) => { if (!i) return `M0 ${v.toFixed(1)}`; const [q, w] = p[i - 1], m = ((q + x) / 2).toFixed(1); return `${a}C${m} ${w.toFixed(1)} ${m} ${v.toFixed(1)} ${x.toFixed(1)} ${v.toFixed(1)}`; }, '');
+  return all ? `<div class="pg-hill" style="--y:${y[56].toFixed(1)}%" role="img" aria-label="${all} new words in eight weeks"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="pgh" x2="0" y2="1"><stop class="a"/><stop class="b" offset="1"/></linearGradient></defs><path class="f" d="${d}V100H0Z"/><path class="l" pathLength="1" d="${d}"/></svg><i></i></div>` : '';
+}
 function drawOverview() {
-  const rows = days(A, state), mon = monday(dayNum(dayKey())), S = streaks(state.days), V = vocab(), C = course(), wkSec = sum(rows.filter(r => r.day >= numKey(mon)), r => r.s), wait = replayWaiting(), ym = lastMonth();
-  main.innerHTML = `<div class="page pgp"><header class="ztop"><h1 class="big">Progress</h1><a class="btn small pg-add" href="#progress.known">${icon('plus')}<span>Add words</span></a></header>
-    <section class="pg-hero" aria-label="${V.total} words known"><b class="num">${V.total.toLocaleString()}</b><span>${V.total === 1 ? 'word' : 'words'} you know</span></section>
-    ${newMile() ? cause({ id: 'mile', ic: 'medal', small: 'Milestone', t: `${newMile()} words learned`, go: 'See them', href: '#allwords' }) : ''}
-    <div class="trio pg-trio"><a href="#streak"><b class="num">${S.n.toLocaleString()}</b><span>Day streak</span></a><div><b class="num">${wkSec ? span(wkSec) : '0 min'}</b><span>This week</span></div><div><b class="num">${C.ch}<small> of ${C.chs}</small></b><span>Chapters</span></div></div>
-    ${monthOpen() ? `<a class="pg-replay glass${wait ? '' : ' seen'}" href="#month"><i class="pg-sky" aria-hidden="true"></i><span><small>Yunhai Replay</small><b>${monthOf(ym).name}</b></span><i class="pg-play">${icon('play')}${bdg(wait ? 1 : 0)}</i></a>` : ''}
-    ${weekCard(newMile() ? '' : ' main')}
-    ${monthOpen() ? '' : `<div class="pg-replay glass shut"><span><small>Yunhai Replay</small><b>Opens ${nextOpens()}</b></span><b class="num pg-days">${toReplay()}<small>${toReplay() === 1 ? 'day' : 'days'}</small></b></div>`}
-    ${thenCard()}${outCard()}
-    <ul class="nodes pg-more"><li><a href="#progress.stats"><i class="sq">${icon('chart')}</i><span><b>All your numbers</b></span>${icon('right')}</a></li></ul></div>`;
+  const rows = days(A, state), now = dayKey(), t = dayNum(now), mon = monday(t), S = streaks(state.days), V = vocab(), C = course(), wait = replayWaiting(), ym = lastMonth(), mile = newMile(), fresh = sum(rows.filter(r => dayNum(r.day) > t - 30), r => r.w?.length);
+  const by = Object.fromEntries(rows.map(r => [r.day, r])), wk = [...Array(7)].map((_, i) => { const k = numKey(mon + i), r = by[k]; return { k, v: Math.round((r?.s || 0) / 60), now: k === now, later: k > now }; }), wkSec = sum(rows.filter(r => r.day >= numKey(mon)), r => r.s), lv = V.per.find(p => p.lv === String(road().level || V.at[0]));
+  main.innerHTML = `<div class="page pgp pgo"><header class="ztop"><h1 class="big">Progress</h1><a class="btn small pg-add" href="#progress.known">${icon('plus')}<span>Add words</span></a></header>
+    <div class="cols"><div class="col">
+    <section class="pg-hero${V.total ? '' : ' nil'}"><b class="num">${V.total.toLocaleString()}</b><span>${V.total === 1 ? 'word' : 'words'} you know</span>${fresh && fresh < V.total ? `<em class="num">${fresh.toLocaleString()} new in 30 days</em>` : ''}${hill(rows, V.total)}</section>
+    ${nextCard()}
+    ${mile ? cause({ id: 'mile', ic: 'medal', small: 'Milestone', t: `${mile} words learned`, go: 'See them', href: '#allwords' }) : ''}
+    </div><div class="col">
+    <section class="card pg-now"><div class="pg-h"><p><b class="num">${span(wkSec)}</b><span>this week</span></p><a class="pg-st" href="#streak">${icon('flame')}<span class="num">${plural(S.n, 'day')}</span></a></div>${weekBars(wk, 'minutes')}</section>
+    <a class="card pg-far" href="#progress.stats">${lv ? `<span><b>${lv.name}</b><em class="num">${lv.n.toLocaleString()} of ${lv.of.toLocaleString()} words</em></span><i class="bar"><i style="width:${(100 * lv.pct).toFixed(1)}%"></i></i>` : ''}<span><b>Chapters</b><em class="num">${C.ch} of ${C.chs}</em></span><i class="bar"><i style="width:${(100 * C.got / C.n).toFixed(1)}%"></i></i><span class="pg-all"><b>All your numbers</b>${icon('right')}</span></a>
+    ${monthOpen() ? `<a class="pg-replay glass${wait ? '' : ' seen'}" href="#month"><i class="pg-sky" aria-hidden="true"></i><span><small>Yunhai Replay</small><b>${monthOf(ym).name}</b></span><i class="pg-play">${icon('play')}${bdg(wait ? 1 : 0)}</i></a>`
+      : `<div class="pg-replay glass shut"><span><small>Yunhai Replay</small><b>Opens ${nextOpens()}</b></span><b class="num pg-days">${toReplay()}<small>${toReplay() === 1 ? 'day' : 'days'}</small></b></div>`}
+    ${thenCard()}${outCard()}</div></div></div>`;
   import('./replay.js').catch(() => {}); // warm, so the tap that opens the film is also the tap that starts its sound
 }
 // Everything that can be measured, for whoever wants it: one row away from the page that says how far you are

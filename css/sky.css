@@ -19,9 +19,15 @@
 :root{--moon:54px;--mx:84%;--my:calc(env(safe-area-inset-top) + 9px)}
 [data-at=learn]{--mx:15%;--my:15vh;--moon:72px}[data-at=discover]{--mx:69%;--my:calc(env(safe-area-inset-top) + 20px)}[data-at=cloud]{--mx:80%;--moon:64px;--my:calc(env(safe-area-inset-top) + 18px)}
 @media(max-width:1023px){body.playing .nsky-a,body:has(.bgn) .nsky-a{opacity:0}}
-@media(min-width:1024px){:root:root{--moon:76px;--my:36px;--mx:calc(100% - 66px)}}@media(min-width:1500px){:root:root{--moon:clamp(110px,8vw,200px);--my:9vh;--mx:calc(100% - (100vw - 1300px)/2.6)}}
+[data-at=progress]{--mx:86%;--my:calc(env(safe-area-inset-top) + 92px)}[data-at=me]{--mx:74%;--my:calc(env(safe-area-inset-top) + 84px);--moon:46px}:root:has(.nvg){--mx:16%}
+@media(min-width:760px) and (max-width:1023px){:root:root:is([data-at=me],[data-at=progress]){--mx:50%;--my:14px;--moon:48px}}
+/* wide: it stands in the open sky beside the page, as big as that room allows; where there is none, small in the corner */
+@media(min-width:1024px){:root:root{--moon:56px;--my:20px;--mx:calc(100% - 42px)}:root:root:is([data-at=me],[data-at=progress]){--mx:calc(50% + 100px);--my:16px}}
+@media(min-width:1800px) and (min-height:900px){:root:root:root{--gap:calc((100vw - 40px - 1220px*var(--tw))/2);--moon:clamp(84px,var(--gap)*.56,230px);--my:9vh;--mx:calc(100% - var(--gap)/2)}}
+@media(orientation:landscape) and (max-height:500px) and (min-width:560px) and (max-width:1023px){:root:root:root{--moon:34px;--my:8px;--mx:calc(max(12px,env(safe-area-inset-left)) + 32px)}}
 @media(prefers-reduced-motion:reduce){[data-turn] .nsky-w{animation:none}.nsky-n,.nsky-a,.nsky{transition:none}}[data-calm] .nsky,[data-calm] .nsky *{transition:none;animation:none}
 /* the page itself crosses over in one picture while the sky behind it really turns */
 [data-turn] .wall{view-transition-name:sky}
 [data-turn]::view-transition-group(sky){z-index:-1}[data-turn]::view-transition-old(sky){display:none}[data-turn]::view-transition-new(sky){animation:none;mix-blend-mode:normal}
 [data-turn]::view-transition-old(root),[data-turn]::view-transition-new(root){animation-duration:.7s;animation-timing-function:ease-in-out}
+

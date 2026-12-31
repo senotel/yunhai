@@ -7,11 +7,13 @@ import { state, today } from './store.js';
 import { loadVoice, read1 } from './audio.js';
 import { waitLabel } from './srs.js';
 import { icon } from './icons.js';
+import { nextUp } from './next.js';
+import { streaks } from './streak.js';
 import { avatar, news, markRead } from './settings.js';
 import { addToSetBtn } from './sets.js';
 import { tagChip } from './tag-chip.js';
 import { memoryBlock, bindMemory } from './memory.js';
-import { libOf, plain, $, $$, D, main, esc, photo, thumb, sentence, pos, say, slow, starBtn, starred, seg, loadTheme, loadMore, nodeIds, done, openSheet } from './core.js';
+import { libOf, plain, $, $$, D, main, esc, photo, thumb, sentence, pos, say, slow, starBtn, starred, seg, loadTheme, loadMore, nodeIds, done, xp, openSheet } from './core.js';
 
 /* ---------- words: search ---------- */
 // Pinyin is matched without tones or spaces; ü may be typed as v or u.
@@ -168,20 +170,23 @@ const coinXL = (u, a, n) => `<div class="coin xl${a === n ? ' on' : ''}" style="
 let medalsOpen = false;
 export function me() {
   const R = road(), name = (state.opt.name || '').trim(), waits = news(), tops = waits.slice(0, 2), rest = waits.length - tops.length;
-  const prog = R.units.map(u => { const ids = nodeIds(u); return [ids.filter(done).length, ids.length]; }), got = prog.filter(([a, n]) => a === n).length, last = prog.findLastIndex(p => p[0]), cur = R.units[Math.max(0, last)];
+  const prog = R.units.map(u => { const ids = nodeIds(u); return [ids.filter(done).length, ids.length]; }), got = prog.filter(([a, n]) => a === n).length, next = nextUp(), known = Object.values(state.cards).filter(c => c.g >= 1).length;
   // medals: one row for each unit, six chapters across; units not reached yet wait behind "Show all"
   const shown = Math.min(R.outline.length, 1);
   main.innerHTML = `<div class="page me"><header class="mtop"><a class="round bell" href="#inbox" aria-label="Notifications${rest ? `, ${rest} new` : ''}">${icon('bell')}${bdg(rest)}</a><a class="round" href="#settings" aria-label="Settings">${icon('gear')}</a></header>
     <div class="cols"><div class="col">
-    <div class="mwho">${avatar('big')}<h1>${name ? esc(name) : 'Me'}</h1><p>Chapter ${cur.i + 1} of ${R.chapters}</p></div>
+    <div class="mwho">${avatar('big')}<h1>${name ? esc(name) : 'Me'}</h1></div>
+    ${next ? `<section class="card mnext">${coin(next.u, next.got, next.of)}<div><small>Next medal</small><h2>${esc(next.u.en)}</h2><p class="num">${next.got} of ${next.of} stops</p></div><a class="btn main wide" href="#${next.id}">${next.word}</a></section>` : `<section class="card mnext all"><div><h2>Every medal is yours</h2></div><a class="btn main wide" href="#courses">Choose a course</a></section>`}
+    <div class="trio mtrio"><a href="#streak"><b class="num">${streaks(state.days).n.toLocaleString()}</b><span>Day streak</span></a><a href="#allwords"><b class="num">${known.toLocaleString()}</b><span>${known === 1 ? 'Word' : 'Words'}</span></a><a href="#xp"><b class="num">${xp().toLocaleString()}</b><span>XP</span></a></div>
     ${tops.map(n => cause({ id: n.id, ic: n.ic, small: n.s, t: n.t, go: n.href === '#learn' ? 'Start' : 'See', href: n.href })).join('')}
     <ul class="nodes mdates"></ul>
-    <ul class="nodes mgo"><li><a href="#navigator"><i class="sq">${icon('target')}</i><span><b>HSK Navigator</b></span>${icon('right')}</a></li><li><a href="#courses"><i class="sq">${icon('learn')}</i><span><b>Your course</b></span>${icon('right')}</a></li></ul>
-    ${memoryBlock()}</div><div class="col">
+    </div><div class="col">
     <div class="hrow" id="medals"><h3>Medals${got ? `<small class="num">${got} of ${R.chapters}</small>` : ''}</h3>${shown < R.outline.length ? `<button class="more mall" aria-expanded="${medalsOpen}"><span class="t1">Show all</span><span class="t2">Show less</span></button>` : ''}</div>
-    <section class="card mwrap${medalsOpen ? ' all' : ''}">${R.outline.map((o, j) => { const cs = o.units, n = cs.filter(c => prog[c.i][0] === prog[c.i][1]).length;
+    <section class="card mwrap${medalsOpen ? ' all' : ''}${R.outline.length < 5 ? ' few' : ''}">${R.outline.map((o, j) => { const cs = o.units, n = cs.filter(c => prog[c.i][0] === prog[c.i][1]).length;
       return `<div class="mrow${j < shown ? '' : ' far'}"><p><b>Unit ${o.n}</b><span>${esc(o.en)}</span><em class="num">${n ? `${n} of ${o.chs || cs.length}` : ''}</em></p><div class="medals">${cs.map(c => { const [a, b] = prog[c.i]; return `<button data-u="${c.i}" aria-label="Chapter ${c.i + 1}, ${esc(c.en)}, ${a === b ? 'medal earned' : `${a} of ${b} stops`}">${coin(c, a, b)}<small class="num">${c.i + 1}</small></button>`; }).join('')}</div></div>`; }).join('')}
-      ${shown < R.outline.length ? `<div class="mless"><button class="glass">${icon('up')}Show less</button></div>` : ''}</section></div></div></div>`;
+      ${shown < R.outline.length ? `<div class="mless"><button class="glass">${icon('up')}Show less</button></div>` : ''}</section>
+    ${memoryBlock()}
+    <ul class="nodes mgo"><li><a href="#navigator"><i class="sq">${icon('target')}</i><span><b>HSK Navigator</b></span>${icon('right')}</a></li><li><a href="#courses"><i class="sq">${icon('learn')}</i><span><b>Your course</b></span>${icon('right')}</a></li></ul></div></div></div>`;
   bindMemory();
   // a date added or changed shows at once in the list
   const slot = $('.mdates'), list = again => { if (slot.isConnected) slot.innerHTML = `${datesList(again === false ? undefined : () => list(false))}<li><button data-date><i class="sq">${icon('calendar')}</i><span><b>Add a date</b></span>${icon('plus')}</button></li>`; }; list();

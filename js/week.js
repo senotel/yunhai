@@ -13,6 +13,7 @@ import { interests, sizeFor } from './interest.js';
 import { store, wordsOf, shelf, cover, lessonDone, find, likes, mine, split, searches } from './made.js';
 import { dates, daysTo } from './calendar.js';
 import { lastMonth, monthOf, monthOpen, seenReplays } from './replay-data.js';
+import { nextUp } from './next.js';
 import { course, face, inCamp, onCamp, load as campHere, nextStop } from './camp.js';
 export { monthOpen };
 
@@ -34,6 +35,14 @@ const lessonOk = d => !!state.done[`z-${idOf(d)}.z1`], safe = d => !!d.cards && 
 export function weekCard(main1 = '') {
   const d = D.words.length ? slips() : null; if (!d) return ''; const ok = safe(d), ws = zh(d); let seen = 0, c = 0; while (seen < ws.length && (c += ws[seen].length) <= (ws.length > 3 ? 5 : 6)) seen++; seen ||= 1;   // only as many as fit whole, with the count of the rest
   return `<a class="card planc slipc${ok ? ' ok' : ''}" href="#week"><span class="pc"><small>${ok ? 'Safe for today' : 'You may be forgetting'}</small><b lang="zh-CN">${ws.slice(0, seen).map(esc).join('<i></i>')}${ws.length > seen ? `<em class="num">+${ws.length - seen}</em>` : ''}</b></span>${ok ? `<i class="sq">${icon('check')}</i>` : `<span class="btn small${main1}">Review</span>`}</a>`;
+}
+// The one thing to do on Progress: the words that are slipping today; with none of those the words that are due; with none due the next lesson.
+const heads = (ws, most) => { let c = 0; const l = []; for (const w of ws) { if ((c += w.length + 1) > most) break; l.push(w); } return `<p class="pa-w" lang="zh-CN">${l.map(w => `<b>${esc(w)}</b>`).join('')}${ws.length > l.length ? `<em class="num">+${ws.length - l.length}</em>` : ''}</p>`; };
+export function nextCard() {
+  const d = D.words.length ? slips() : null; if (d && !safe(d)) return `<a class="card pacta slipc" href="#week"><small>You may be forgetting</small>${heads(zh(d), 12)}<span class="btn main wide">Review ${plural(d.ks.length, 'word')}</span></a>`;
+  const ks = D.words.length ? owed() : [], ok = d ? `<i class="pa-ok">${icon('check')}Slipping words are safe for today</i>` : '';
+  if (ks.length) return `<button class="card pacta" data-due><small>Due for review</small>${heads(ks.map(k => D.byKey[k].w), 12)}<span class="btn main wide">Review ${plural(ks.length, 'word')}</span>${ok}</button>`;
+  const n = nextUp(); return n ? `<a class="card pacta les" href="#${n.id}">${face(n.u)}<span class="pc"><small>Chapter ${n.u.i + 1}</small><b>${esc(n.title)}</b></span><span class="btn main wide">${n.word}</span>${ok}</a>` : `<a class="card pacta" href="#courses"><small>Every lesson is finished</small><span class="btn main wide">Choose a course</span></a>`;
 }
 // Beside the lesson button on Learn: the words due now, the very number on the Cloud tab. Reviewed words are gone from it at once,
 // and with none left the button is gone too. How to review them is the learner's choice.

@@ -50,7 +50,7 @@
 /* ---------- Me ---------- */
 .page.me{padding-top:max(10px,env(safe-area-inset-top))}
 .mtop{position:relative;z-index:2;display:flex;justify-content:space-between;height:46px;margin:0 -4px;pointer-events:none}.mtop a{pointer-events:auto;font-size:calc(20px*var(--ts))}.mtop a.dn{transform:scale(.92);transition-duration:var(--d-press)}
-.mwho{display:grid;justify-items:center;text-align:center;margin:-38px 0 22px}.mwho h1{margin-top:12px;overflow-wrap:anywhere}.mwho p{margin-top:4px;font-size:calc(14px*var(--ts));color:var(--muted)}
+.mwho{display:grid;justify-items:center;text-align:center;margin:-38px 0 18px}.mwho h1{margin-top:12px;overflow-wrap:anywhere}.mwho p{margin-top:4px;font-size:calc(14px*var(--ts));color:var(--muted)}
 .avatar{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:50%;background:var(--tone,#3d4f88);color:#fff;font:500 calc(19px*var(--ts))/1 Geist,var(--zh);font-style:normal;box-shadow:inset 0 1px 0 #ffffff38,inset 0 -6px 10px -6px #0000004d}.avatar .ic{width:54%;height:54%;opacity:.92}
 .avatar.big{width:76px;height:76px;font-size:32px;letter-spacing:-.02em}
 .bar{height:6px;border-radius:var(--r-full);background:var(--fill2);overflow:hidden;margin:6px 14px 0}.bar i{display:block;height:100%;border-radius:inherit;background:var(--ink);animation:fill .9s var(--ease) .1s backwards}@keyframes fill{from{transform:translateX(-101%)}}@keyframes rise{from{transform:scaleY(0)}}
@@ -59,8 +59,7 @@
 /* medals: a coin is a photograph in a struck ring. Gold and colour once earned; before that the ring fills as the chapter does */
 .coin{position:relative;display:block;aspect-ratio:1;width:100%;border-radius:50%;isolation:isolate}
 .coin::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(var(--ink) calc(var(--p)*1turn),var(--fill2) 0);-webkit-mask:radial-gradient(closest-side,#0000 calc(100% - 2.5px),#000 calc(100% - 2px));mask:radial-gradient(closest-side,#0000 calc(100% - 2.5px),#000 calc(100% - 2px))}
-.coin .photo{position:absolute;inset:11%;width:auto;border-radius:50%;background:var(--paper)}.coin:not(.on) .photo img{filter:grayscale(1) brightness(var(--mb,1.08)) contrast(.78);opacity:.5}.coin:not(.on) .photo{box-shadow:inset 0 0 0 .5px var(--line)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--mb:1.7}}:root[data-theme=dark]{--mb:1.7}
+.coin .photo{position:absolute;inset:11%;width:auto;border-radius:50%;background:var(--paper)}.coin:not(.on) .photo img{filter:saturate(.6);opacity:.6}.coin:not(.on) .photo{box-shadow:inset 0 0 0 .5px var(--line)}
 .coin .photo::after{box-shadow:none}
 .coin.on::before{-webkit-mask:none;mask:none;background:conic-gradient(from 210deg,#8a611c,#f6dc93 12%,#c1902f 26%,#fbeab0 44%,#a87722 58%,#edc96d 74%,#fff1c2 86%,#8a611c);box-shadow:0 1px 2px light-dark(#102c5c33,#03081aa6),0 6px 12px -6px light-dark(#5a3d0859,#03081ad9)}
 .coin.on .photo{inset:8.5%;box-shadow:0 0 0 1px #5d41106b}.coin.on .photo::after{box-shadow:inset 0 1.5px 2px #00000073,inset 0 -1px 1px #ffffff59}
@@ -73,7 +72,7 @@
 .medals .coin{max-width:52px}.medals small{font-size:var(--t-xs);line-height:1.3;color:var(--muted)}.medals button:has(.on) small{color:var(--ink);font-weight:500}
 .mall .t2,.mall[aria-expanded=true] .t1{display:none}.mall[aria-expanded=true] .t2{display:inline}
 /* follows the scroll while the long list is open */
-.mless{display:none;position:sticky;bottom:calc(max(14px,env(safe-area-inset-bottom)) + 72px);z-index:5;justify-content:center;height:0;pointer-events:none}.mwrap.all .mless{display:flex}
+.mless{display:none;position:sticky;bottom:calc(max(14px,env(safe-area-inset-bottom)) + var(--tb) + 2px);z-index:5;justify-content:center;height:0;pointer-events:none}.mwrap.all .mless{display:flex}
 .mless button{position:relative;display:flex;align-items:center;gap:8px;height:44px;margin-top:-44px;padding:0 18px 0 15px;border-radius:var(--r-full);font-size:calc(16px*var(--ts));font-weight:500;pointer-events:auto;transition:transform var(--d-base) var(--spring-soft)}.mless button.dn{transform:scale(.95);transition-duration:var(--d-press)}.mless .ic{width:13px;height:13px}
 .mfoot{margin:12px 6px 0;text-align:center}
 /* a medal held up close */
@@ -114,7 +113,7 @@ textarea{display:block;width:100%;border:0;border-radius:var(--r-md);padding:14p
 .mm{display:grid;gap:16px}
 .mm-fig{display:flex;align-items:center;gap:16px}.mm-fig>b{display:flex;align-items:baseline;flex:none;font-size:46px;font-weight:500;letter-spacing:-.045em;line-height:1}.mm-fig>b small{font-size:calc(22px*var(--ts));margin-left:1px;color:var(--muted);letter-spacing:0}.mm-fig span{display:grid;gap:1px;font-weight:500}.mm-fig span small{font-weight:400;font-size:var(--t-sm);color:var(--muted);text-wrap:pretty}
 .mm-wait>b{font-weight:500}.mm-wait p{margin:4px 0 12px;font-size:var(--t-sm);color:var(--muted);text-wrap:pretty}
-.mm-bands{display:grid;gap:10px}.mm-bands li{display:grid;grid-template-columns:108px 1fr 42px;align-items:center;gap:12px;font-size:var(--t-sm);color:var(--ink2)}.mm-bands b{text-align:right;font-weight:500;color:var(--ink)}
+.mm-bands{display:grid;gap:10px}.mm-bands li{display:grid;grid-template-columns:calc(108px*var(--ts)) 1fr calc(42px*var(--ts));align-items:center;gap:12px;font-size:var(--t-sm);color:var(--ink2)}.mm-bands b{text-align:right;font-weight:500;color:var(--ink)}
 .mm-bands .bar{display:block;height:6px;margin:0;border-radius:3px;background:var(--fill2);overflow:hidden}.mm-bands .bar i{display:block;height:100%;border-radius:3px;background:var(--ink)}.mm .mm-aim{margin:-4px 0 0;text-align:left}
 .mm-chk{display:flex;align-items:center;gap:12px;padding-top:16px;border-top:.5px solid var(--line)}.mm-chk span{flex:1;display:grid;gap:1px}.mm-chk b{font-weight:500}.mm-chk small{font-size:var(--t-sm);color:var(--muted);text-wrap:pretty}.mm-chk>.ic{flex:none;width:20px;height:20px;color:var(--faint)}.mm-chk .btn{flex:none}
 .mm-wait .bar{margin:0}
@@ -129,3 +128,10 @@ textarea{display:block;width:100%;border:0;border-radius:var(--r-md);padding:14p
 .page.me .col>.nodes{margin-top:0}.page.me .col>.nodes+.nodes{margin-top:16px}.page.me .col>.whyc{margin:0 0 14px}
 .mdates .pr.s,.me .nodes .sq{flex:none}.mdates li>:first-child{min-height:72px}.mdates li:not(:last-child) .sq{width:52px;height:52px;border-radius:50%}.mdates li:last-child .sq,.mgo .sq{margin:0 6px}.mdates li>*>span{flex:1;min-width:0}
 .mdays{display:grid;justify-items:center;min-width:44px;font-style:normal}.nodes .mdays b{color:var(--ink);font-size:26px;line-height:1.05;font-weight:500;letter-spacing:-.04em}.mdays small{font-size:var(--t-xs);color:var(--muted)}
+
+/* the medal being worked for: the photograph in full color, the ring in rose, and the one button of the page */
+.mnext{display:grid;grid-template-columns:104px 1fr;align-items:center;gap:16px 18px;padding:18px}.mnext.all{grid-template-columns:1fr;text-align:center}.mnext .coin{width:104px}.mnext .coin::before{background:conic-gradient(var(--rose) calc(var(--p)*1turn),var(--fill2) 0);-webkit-mask:radial-gradient(closest-side,#0000 calc(100% - 5px),#000 calc(100% - 4.5px));mask:radial-gradient(closest-side,#0000 calc(100% - 5px),#000 calc(100% - 4.5px))}
+.mnext .coin:not(.on) .photo img{filter:none;opacity:1}.mnext small,.mnext p{font-size:var(--t-sm);color:var(--ink2)}.mnext h2{margin:2px 0 4px;font-size:var(--t-lg);line-height:1.2;letter-spacing:-.02em;text-wrap:balance}.mnext .btn{grid-column:1/-1;margin:0}
+.mtrio{margin:20px 0}.mtrio a{display:grid;align-content:center;min-height:52px;text-align:center;transition:transform var(--d-base) var(--spring-soft)}.mtrio a+a{box-shadow:-.5px 0 0 var(--line)}.mtrio a.dn{transform:scale(.95);transition-duration:var(--d-press)}.trio.mtrio span{color:var(--ink2)}
+.me .mgo{margin-top:16px!important}
+@media(min-width:1100px){.mrow.far:nth-child(-n+4){display:block}.hrow:has(+.few) .mall{display:none}}

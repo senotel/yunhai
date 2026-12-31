@@ -39,7 +39,7 @@
 .cout.busy .czh{opacity:.35}.cbar .btn.at-ease{opacity:0;pointer-events:none}
 .csoon{padding:26px 20px 12px;border-radius:var(--r-lg);background:var(--card);box-shadow:var(--sh-1)}.csoon h2{font-size:var(--t-lg)}.csoon>p{margin:6px 0 14px;color:var(--muted);font-size:calc(14px*var(--ts))}
 
-.cl{--tabtop:calc(max(14px,env(safe-area-inset-bottom)) + 78px)}
+.cl{--tabtop:calc(max(14px,env(safe-area-inset-bottom)) + var(--tb) + 8px)}
 .page:is(.tready,.cword){padding-bottom:var(--tabtop)}   /* so that it stands at one height, scrolled or not */
 /* the page fades out behind it, the way it does under the title */
 @media(max-width:899px){.cbar::before{content:"";position:absolute;inset:-22px calc(-1*var(--gutter)) calc(-1*var(--tabtop));z-index:-1;background:linear-gradient(#0000,var(--mist) 44px)}.cbar:has(.at-ease)::before{opacity:0}}
@@ -83,7 +83,7 @@
 /* the star of a row and the language of the meanings are there when wanted, and never louder than the words */
 :is(.cdict,.cword) .wl li>.star:not(#z){background:none;box-shadow:none}.cl .lgb:not(#z){padding:0 4px 0 12px;background:none;box-shadow:none;color:var(--ink2)}
 .page.cword{display:flex;flex-direction:column;min-height:100dvh}.cword .dbody{flex:1}.cword .cbar{margin-top:22px}.dcard .ic{width:19px;height:19px}
-@media(min-width:900px){.page.cdict,.page.cword{max-width:720px;padding-bottom:140px}.cword .cbar{position:sticky;bottom:104px}.cword .dcard{max-width:340px;margin-inline:auto}}
+@media(min-width:900px){.page.cdict,.page.cword{max-width:720px;padding-bottom:140px}.cword .cbar{position:sticky;bottom:calc(var(--tb) + 34px)}.cword .dcard{max-width:340px;margin-inline:auto}}
 
 /* ---------- sentence analyzer ---------- */
 .can{display:flex;flex-direction:column;min-height:100dvh}.aout{flex:1}

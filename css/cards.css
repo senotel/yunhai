@@ -88,7 +88,7 @@ body:has(.deck,.dend) :is(#tabs,.brand){display:none!important}
 .rcdoor h2{display:flex;align-items:center;gap:9px;padding-left:23px}.rcdoor h2 .ic{width:14px;height:14px;color:var(--muted)}
 .rcys{margin-top:22px}.sheet .rcx{background:var(--fill);transition:background var(--d-fast),scale var(--d-base) var(--spring-soft)}.sheet .rcx.dn{background:var(--fill2);scale:.97;transition-duration:var(--d-press)}
 /* the list clears before it reaches the button */
-.rvp::after{content:"";position:fixed;z-index:6;left:0;right:0;bottom:0;height:calc(max(14px,env(safe-area-inset-bottom)) + 180px);pointer-events:none;background:linear-gradient(#0000,var(--mist) 60%)}
+.rvp::after{content:"";position:fixed;z-index:6;left:0;right:0;bottom:0;height:calc(max(14px,env(safe-area-inset-bottom)) + var(--tb) + 110px);pointer-events:none;background:linear-gradient(#0000,var(--mist) 60%)}
 /* Chapters: pick them, then review */
 .page.picker{padding-bottom:210px}.pt.mid2{margin:0 -8px}
 .srow{display:flex;align-items:center;gap:8px;margin:12px 0 14px}.sect{flex:1;justify-content:space-between}.sect span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.srow .all{min-height:48px;min-width:96px;padding:0 14px;color:var(--ink)}
@@ -99,7 +99,7 @@ body:has(.deck,.dend) :is(#tabs,.brand){display:none!important}
 .ck i{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:calc(12px*var(--ts));color:#0000;box-shadow:inset 0 0 0 2px var(--faint);transition:background var(--d-fast),box-shadow var(--d-fast),transform var(--d-base) var(--spring)}.ck.dn i{transform:scale(.86)}.ck[aria-checked=true] i{background:var(--ink);color:var(--paper);box-shadow:none}
 .fold{display:grid;grid-template-rows:0fr;transition:grid-template-rows var(--d-slow) var(--ease)}.fold>*{overflow:hidden;min-height:0}.open .fold{grid-template-rows:1fr}.fold .recap{padding:0 8px 0 16px}.fold .recap li:last-child{margin-bottom:8px}.fold .recap li>:nth-child(2){color:var(--ink2)}.recap .star,.recap .say{background:none}
 li:not(.open)>.fold{visibility:hidden;transition:grid-template-rows var(--d-slow) var(--ease),visibility 0s var(--d-slow)}
-.pf{position:fixed;z-index:19;left:var(--mid);translate:-50% 0;bottom:calc(max(14px,env(safe-area-inset-bottom)) + 74px);width:min(380px,100vw - 32px);display:flex;gap:4px;padding:6px;border-radius:var(--r-full)}.pf .drop{flex:1;background:none;box-shadow:none;padding:0 10px}.pf .btn{flex:1;min-height:48px;padding:0 18px}
+.pf{position:fixed;z-index:19;left:var(--mid);translate:-50% 0;bottom:calc(max(14px,env(safe-area-inset-bottom)) + var(--tb) + 4px);width:min(380px,100vw - 32px);display:flex;gap:4px;padding:6px;border-radius:var(--r-full)}.pf .drop{flex:1;background:none;box-shadow:none;padding:0 10px}.pf .btn{flex:1;min-height:48px;padding:0 18px}
 /* typed cards: the answer marks itself, so one button follows */
 .dfoot .next{opacity:0;visibility:hidden;transform:translateY(12px) scale(.96)}.deck.judged .next{opacity:1;visibility:visible;transform:none;transition:opacity var(--d-fast),transform var(--d-slow) var(--spring-soft)}.deck.judged .fr{display:none}
 .tyk{margin-bottom:12px;font-size:var(--t-sm);color:var(--muted)}

@@ -1,7 +1,7 @@
 /* Learn. Layers, back to front: road, marker, stops, unit openings, bubble. Nothing here is glass except the header chips. */
 .brand{position:absolute;top:max(18px,env(safe-area-inset-top));left:max(20px,env(safe-area-inset-left));display:none;align-items:center;gap:9px;font-size:calc(20px*var(--ts));font-weight:500;letter-spacing:-.04em;z-index:2}
 .playing .brand,.playing #tabs{display:none!important}
-.learn{--foot:calc(max(14px,env(safe-area-inset-bottom)) + 82px + 54px);max-width:560px;margin:auto;padding:0 var(--gutter) calc(var(--foot) + 24px)}.lnew{--foot:calc(max(14px,env(safe-area-inset-bottom)) + 130px + 54px)}
+.learn{--foot:calc(max(14px,env(safe-area-inset-bottom)) + var(--tb) + 12px + 54px);max-width:560px;margin:auto;padding:0 var(--gutter) calc(var(--foot) + 24px)}.lnew{--foot:calc(max(14px,env(safe-area-inset-bottom)) + var(--tb) + 60px + 54px)}
 .hud{position:sticky;top:0;z-index:8;display:flex;align-items:center;gap:6px;padding:max(12px,env(safe-area-inset-top)) 0 10px}.sp{flex:1}
 .hud>*{position:relative}.hud::before{content:"";position:absolute;inset:0 calc(var(--gutter)*-1) -30px;pointer-events:none;background:linear-gradient(var(--haze) calc(100% - 44px),color-mix(in srgb,var(--haze) 70%,#0000) calc(100% - 22px),#0000)}.badge,.chip{display:flex;align-items:center;height:44px;border-radius:var(--r-full);font-weight:500}
 .badge{gap:5px;padding:0 11px 0 14px;font-size:15px;letter-spacing:-.02em;flex:0 1 auto;min-width:0;transition:transform var(--d-base) var(--spring-soft)}.badge.dn{transform:scale(.96);transition-duration:var(--d-press)}
@@ -57,7 +57,7 @@
 .bub1 .btn{display:flex;margin-top:14px;min-height:50px;background:light-dark(#fff,#10244a);color:light-dark(#0e1f37,#fff);box-shadow:none}
 /* end of the section */
 .fin{display:grid;justify-items:center;gap:4px;padding:34px 0 8px;text-align:center}.fin .print{width:112px;margin-bottom:14px;border-radius:var(--r-lg);box-shadow:var(--sh-2)}.won6{display:flex;gap:6px;margin-bottom:16px}.won6 .medal{width:44px}.fin small{font-size:var(--t-sm);color:var(--muted)}.fin .btn{margin-top:18px}
-a.tohere{position:fixed;left:max(20px,var(--mid) - 215px);right:max(20px,100% - var(--mid) - 215px);bottom:calc(max(14px,env(safe-area-inset-bottom)) + 82px);z-index:7;transition:transform var(--d-fast),box-shadow var(--d-fast),scale var(--d-base) var(--spring-soft),opacity var(--d-fast)}
+a.tohere{position:fixed;left:max(20px,var(--mid) - 215px);right:max(20px,100% - var(--mid) - 215px);bottom:calc(max(14px,env(safe-area-inset-bottom)) + var(--tb) + 12px);z-index:7;transition:transform var(--d-fast),box-shadow var(--d-fast),scale var(--d-base) var(--spring-soft),opacity var(--d-fast)}
 .tohere.off{opacity:0;scale:.5;pointer-events:none;visibility:hidden;transition:scale var(--d-fast) var(--ease-in),opacity var(--d-fast),visibility 0s var(--d-fast)}
 /* wide: a bigger road with more room for its places, and at desktop width the next step and the units beside it */
 .side{display:none}
@@ -97,7 +97,7 @@ a.tohere{position:fixed;left:max(20px,var(--mid) - 215px);right:max(20px,100% - 
 .learn:has(.tohere)::after{content:"";position:fixed;z-index:6;left:0;right:0;bottom:0;height:calc(var(--foot) + 40px);pointer-events:none;background:linear-gradient(#0000,var(--mist) 60px);transition:opacity var(--d-fast)}.learn:has(.bub1:not(.bye))::after{opacity:0}
 @media(min-width:1200px){a.tohere,.learn:has(.tohere)::after{display:none}}
 /* today's slipping words: one line under the pills that stays while the road moves, until they are safe */
-.btn.dayslip{position:fixed;z-index:7;left:max(20px,var(--mid) - 215px);width:118px;padding:0;bottom:calc(max(14px,env(safe-area-inset-bottom)) + 82px);white-space:nowrap}
+.btn.dayslip{position:fixed;z-index:7;left:max(20px,var(--mid) - 215px);width:118px;padding:0;bottom:calc(max(14px,env(safe-area-inset-bottom)) + var(--tb) + 12px);white-space:nowrap}
 a.tohere:has(~.dayslip){left:calc(max(20px,var(--mid) - 215px) + 128px);padding:0}.tohere.off~.dayslip,.learn:has(.bub1:not(.bye)) .dayslip{opacity:0;pointer-events:none;visibility:hidden}
 @media(max-width:339px){.btn.dayslip{width:96px}a.tohere:has(~.dayslip){left:124px;font-size:calc(16px*var(--ts))}}
 @media(min-width:900px){.btn.dayslip{display:none}}
@@ -112,8 +112,8 @@ a.tohere:has(~.dayslip){left:calc(max(20px,var(--mid) - 215px) + 128px);padding:
 .lnew .usec:first-child .utitle{display:none}
 .lph .usec:first-child .photo{width:auto;height:var(--ph);aspect-ratio:auto}
 @media(max-height:640px){.lnew .usec:first-child .uh{padding-top:8px}}
-.lknow{position:fixed;z-index:7;left:var(--mid);translate:-50% 0;bottom:calc(max(14px,env(safe-area-inset-bottom)) + 76px);display:flex;align-items:center;min-height:44px;padding:0 18px;border-radius:var(--r-full);font-weight:500;white-space:nowrap;color:var(--ink);transition:background var(--d-fast),opacity var(--d-fast)}.lknow.dn{background:var(--fill2)}
-.lnew a.tohere{bottom:calc(max(14px,env(safe-area-inset-bottom)) + 130px)}
+.lknow{position:fixed;z-index:7;left:var(--mid);translate:-50% 0;bottom:calc(max(14px,env(safe-area-inset-bottom)) + var(--tb) + 6px);display:flex;align-items:center;min-height:44px;padding:0 18px;border-radius:var(--r-full);font-weight:500;white-space:nowrap;color:var(--ink);transition:background var(--d-fast),opacity var(--d-fast)}.lknow.dn{background:var(--fill2)}
+.lnew a.tohere{bottom:calc(max(14px,env(safe-area-inset-bottom)) + var(--tb) + 60px)}
 .lnew:has(.bub1:not(.bye)) .lknow{opacity:0;visibility:hidden}
 @media(min-width:1200px){.lknow{display:none}}
 /* Natural Speech: a name and a switch. On, the row is a piece of night sky with a light going round its edge, and the line on the knob speaks */
@@ -132,7 +132,7 @@ a.tohere:has(~.dayslip){left:calc(max(20px,var(--mid) - 215px) + 128px);padding:
 .natr::before{content:"";position:absolute;left:50%;top:50%;width:112%;aspect-ratio:1;translate:-50% -50%;background:conic-gradient(#ffffff2e,#ffffff2e 38%,#ffc9a8 52%,#fff 60%,#ff9db3 68%,#ffffff2e 82%)}
 .natb[aria-checked=true] .natr{opacity:1}
 @media(prefers-reduced-motion:reduce){.natb,.natb *,.natb::after,.natr::before{animation:none!important}}
-.ntc{position:fixed;z-index:19;bottom:calc(max(14px,env(safe-area-inset-bottom)) + 78px);left:max(20px,var(--mid) - 200px);right:max(20px,100% - var(--mid) - 200px);display:flex;align-items:center;gap:14px;min-height:64px;padding:10px 10px 10px 20px;border-radius:32px;touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab;color:#fff;background:#17224c;box-shadow:inset 0 0 0 .5px #ffffff38,0 18px 40px -16px #000a}
+.ntc{position:fixed;z-index:19;bottom:calc(max(14px,env(safe-area-inset-bottom)) + var(--tb) + 8px);left:max(20px,var(--mid) - 200px);right:max(20px,100% - var(--mid) - 200px);display:flex;align-items:center;gap:14px;min-height:64px;padding:10px 10px 10px 20px;border-radius:32px;touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab;color:#fff;background:#17224c;box-shadow:inset 0 0 0 .5px #ffffff38,0 18px 40px -16px #000a}
 .ntc:not(:has(.btn)){left:50%;right:auto;margin-left:calc(min(400px,100vw - 40px)/-2);width:min(400px,100vw - 40px);min-height:56px;padding:10px 20px;text-align:center}.ntc p{flex:1;min-width:0;margin:0;font-size:var(--t-sm);line-height:1.35}.ntc p b{display:block;font-weight:500;font-size:var(--t-base);line-height:1.3}.ntc p span{color:#ffffffc7}.ntc p i{font:500 1.08em/1.2 var(--zh);color:#fff}
 .btn.ntc-go{flex:none;width:auto;min-height:44px;padding:0 18px;border-radius:22px;font-size:var(--t-sm);white-space:nowrap;color:#0e1639;background:#fff;box-shadow:none}.btn.ntc-go.dn{background:#d4d4d8}
 .playing .ntc{bottom:calc(max(14px,env(safe-area-inset-bottom)) + 84px)}

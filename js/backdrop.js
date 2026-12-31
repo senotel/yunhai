@@ -1,5 +1,5 @@
 // What a lesson stands in. A stop of Base Camp happens inside its place: the picture fills the screen while you arrive, then stays behind the
-// exercises, dimmed and still, and comes back at the end. A stop of the other levels has the light of its own photograph on the wall.
+// exercises, dimmed and still, and comes back at the end. A stop of the other levels stands under the open sky, and its photograph comes when it is what one looks at.
 // It lives outside <main>, so that it stays put while the steps slide past.
 import { photo } from './core.js';
 import { live, maps } from './depth.js';
@@ -31,6 +31,6 @@ const hush = () => { still();  clearTimeout(t); t = setTimeout(() => { if (box &
 // near: a new word stands in the place itself. end: the last page, where the picture is a soft light behind the words.
 export function look(open, near, end, quiet) {
   if (!box) return; box.classList.toggle('open', !!open); box.classList.toggle('near', !!near); box.classList.toggle('ended', !!end); box.classList.toggle('quiet', !!quiet);
-  if (box.classList.contains('wash')) { if (open || end) root.dataset.cine = ''; else delete root.dataset.cine; if (open && !quiet) return box.step?.(); const s = scene; scene = null; return void (s && setTimeout(() => s.off(), 600)); }
+  if (box.classList.contains('wash')) { if (open) root.dataset.cine = ''; else delete root.dataset.cine; if (open && !quiet) return box.step?.(); const s = scene; scene = null; return void (s && setTimeout(() => s.off(), 600)); }
   if (open) { clearTimeout(t); scene?.wake?.(); } else hush();
 }

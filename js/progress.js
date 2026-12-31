@@ -9,6 +9,7 @@ import { openRow } from './display.js';
 import { todays } from './plan-page.js';
 import { $, $$, D, main, esc, nodeOf, nodeTitle, nodeIds, done } from './core.js';
 import { course, nextStop } from './camp.js';
+import { nextUp } from './next.js';
 import { reviewWays, dueNow } from './week.js';
 import { hasPlace } from './learn-memory.js';
 
@@ -87,7 +88,7 @@ export function calendar(host) {
 }
 
 // the same words as the button of Learn (js/path.js)
-const lessonWord = () => { const id = nextStop(); return id && (hasPlace(id) || nodeIds(D.unit[id.split('.')[0]]).some(done)) ? 'Continue lesson' : 'Start lesson'; };
+const lessonWord = () => nextUp()?.word || 'Start lesson';
 
 /* ---------- streak ---------- */
 export function streakPage() {
@@ -98,7 +99,7 @@ export function streakPage() {
     <div class="cols"><div class="col">
     ${S.n ? `<section class="sk-hero${S.today ? ' glow' : ''}" aria-label="${plural(S.n, 'day')} streak"><b class="num">${S.n.toLocaleString()}</b><span>${icon('flame')}day streak</span></section>` : `<section class="sk-zero">${icon('flame')}<h2>One lesson or one review is day 1</h2></section>`}
     ${S.active ? `<ol class="sk-week" aria-label="This week">${week}</ol>` : ''}
-    <div class="sk-now"></div><ul class="nodes todo" aria-label="Today"></ul>
+    <div class="sk-now"></div><ul class="nodes todo" aria-label="Today"></ul></div><div class="col">
     <section class="card skcal"><div class="cal" role="group" aria-label="Calendar"></div></section></div></div></div>`;
   // today: the first thing still open is the button, the others wait below it
   const list = () => {
