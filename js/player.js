@@ -145,6 +145,7 @@ async function openStop(u, node, id, on) {
 const HARD = new Set(), OLD = new Set(), EASY = { c: '' }; fetch('data/above.json').then(r => r.json()).then(a => { for (const t of a.hard) HARD.add(t); for (const t of a.old) OLD.add(t); EASY.c = a.easy || ''; }).catch(() => {});
 const brief = g => (g || '').split(/[;(]/)[0].trim() || g;
 const NEWHERE = new Set(['word', 'show', 'char', 'ways', 'meet1']);
+const unmet = st => st.nw ? `<p class="unmet"><b lang="zh-CN">${esc(st.nw[0])}</b><i>${esc(st.nw[1])}</i><span>${esc(st.nw[2])}</span></p>` : '';   // a word of the line that has no card yet: told before it is asked
 const dressKey = (pane, at, key) => $$(at + ' .tok', pane).forEach(t => { t.classList.add('nw'); if (key.includes($('b', t)?.textContent)) t.classList.add('aim'); });
 function dress(pane, st) {
   const node = run.id.split('.')[1], kind = node[0], n = +node.slice(1); if (run.course) return st.type === 'meet1' ? dressKey(pane, '.nw2', st.key) : undefined; if (run.node?.type === 'trail') return st.type === 'ways' ? dressKey(pane, '.nw2', PAIRS[st.n].key) : undefined;
@@ -722,7 +723,7 @@ const STEPS = {
   order(st, w, el, foot) {
     const s = st.s; learnPinyin(s); if (w) w.x.forEach((x, i) => { pyOf[x] ||= w.xp[i]; });
     const pic = st.mode === 'pic', want = s.t.filter(t => !isPunct(t)).join('');
-    el.innerHTML = `${ask(pic ? 'Describe the picture' : 'Translate the sentence')}${pic ? `<div class="hero-pic">${photo(run.unit.pics[st.pic[0]][st.pic[1]].pic, st.hint, 'two')}</div>` : `<div class="stim mid"><p class="qq big">${esc(s.e)}</p></div>`}<div class="tray"></div><div class="tiles"></div>`;
+    el.innerHTML = `${ask(pic ? 'Describe the picture' : 'Translate the sentence')}${pic ? `<div class="hero-pic">${photo(run.unit.pics[st.pic[0]][st.pic[1]].pic, st.hint, 'two')}</div>` : `<div class="stim mid"><p class="qq big">${esc(s.e)}</p>${unmet(st)}</div>`}<div class="tray"></div><div class="tiles"></div>`;
     foot.innerHTML = `${EYE}<button class="btn main go" disabled>Check</button>${run.u.camp ? '' : `<button class="round kb" aria-label="Type instead">${icon('keys')}</button>`}`;   // nobody on HSK 1 was shown how Chinese is typed on a phone
     const tray = $('.tray', el), go = $('.go', foot); let now = '', got = [];
     const b = board(st, tray, $('.tiles', el), { onChange: ws => { got = ws; now = ws.join(''); go.disabled = !now; } });
@@ -1021,7 +1022,7 @@ const STEPS = {
   // Say it from the meaning, then hear the model. The second time round there is only the meaning to go on.
   speak(st, w, el, foot) {
     const s = st.s || w.s, text = plain(s), mute = Date.now() < muteUntil, mic = !mute && speech.ready().mic; let shown = false; if (mic && !speech.ready().own) speech.prepare().catch(() => {});
-    el.innerHTML = `${ask('Say this in Chinese')}<div class="sayit"><p class="qq big">${esc(s.e)}</p><div class="veil" id="cl" hidden>${line(s, { mark: -1 })}<div class="says">${say(text)}${slow(text)}</div></div></div>
+    el.innerHTML = `${ask('Say this in Chinese')}<div class="sayit"><p class="qq big">${esc(s.e)}</p>${unmet(st)}<div class="veil" id="cl" hidden>${line(s, { mark: -1 })}<div class="says">${say(text)}${slow(text)}</div></div></div>
       <div class="micz">${mic ? `<button class="orbplay mic" aria-label="Record">${icon('speaking')}</button>` : ''}<p class="heard" role="status">${mic ? 'Tap and say it' : mute ? 'Say it in your head' : 'Say it aloud'}</p></div>`;
     const out = $('.heard', el), b = $('.mic', el);
     const tell = (ok, made) => { if (st.dn) return; st.dn = 1; mark(run.tally, st.k, ok, made, 'speak'); if (!ok && !run.missed.includes(st.k)) run.missed.push(st.k); };

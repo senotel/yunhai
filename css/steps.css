@@ -251,3 +251,4 @@ body:is(.show-new,.show-zh,.show-py) li:has(>[data-sw=fade],>.m4){display:none}
 .is-story .foot .deckbar~.go{flex:1;min-width:0;padding-inline:12px}@media(max-width:350px){.is-story .deckbar{gap:4px}.is-story .deckbar .round{width:44px;height:44px;min-width:0}.is-story .deckbar .pl{width:48px;height:48px;margin:-2px 0}}
 /* many words on a short screen: the picture gives way, so that three rows of answer and the bank both fit */
 @media(max-height:690px){.is-order>.step:has(.tiles>:nth-child(9))>.hero-pic{flex:0 0 84px;min-height:84px}.is-order>.step:has(.tiles>:nth-child(9))>.hero-pic .photo.photo{height:84px;min-height:0;aspect-ratio:auto}}
+.unmet{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:4px 10px;margin:14px 0 0;font-size:var(--t-md);line-height:1.4;color:var(--ink2)}.unmet b{font-family:var(--zh);font-size:calc(20px*var(--z));font-weight:600;color:var(--ink)}.unmet i{font-style:normal}
