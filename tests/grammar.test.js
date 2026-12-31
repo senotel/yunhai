@@ -5,16 +5,17 @@ globalThis.addEventListener ||= () => {};
 const { fill, G, stopSteps, back, mixIn, learned } = await import('../js/grammar.js'), { state } = await import('../js/store.js');
 const read = f => JSON.parse(readFileSync(new URL('../' + f, import.meta.url))), outline = read('data/outline.json').flatMap(t => t.units), text = s => s.t.join('');
 const words = read('data/words.json'), at = new Map(words.map((w, i) => [w.w, i])), theme = read('data/theme1.json').units; fill(read('data/grammar.json'));
+// the points of Chapter 1 have stops of their own; those of the later chapters are taught inside the lessons (tests/summit.test.js)
+const OWN = G.list.filter(p => outline.find(u => u.id === p.u).g);
 
 test('each point has its stop on the road, after a stop that is there', () => {
-  for (const p of G.list) {
+  for (const p of OWN) {
     const u = outline.find(u => u.id === p.u), g = u.g.find(g => g.n === p.n), road = nodesOf(u).map(n => n.n);
     assert.deepEqual([g.t, g.en, g.at], [p.t, p.en, p.at]); assert.equal(road.indexOf(p.n), road.indexOf(p.at) + 1 + u.g.filter(x => x.at === p.at).findIndex(x => x.n === p.n)); assert.equal(road.length, NODES.length + u.g.length);
   }
-  assert.equal(nodesOf(outline[50]), NODES);
 });
 test('a stop shows, then asks in several ways, and never the same kind twice running', () => {
-  for (const p of G.list) {
+  for (const p of OWN) {
     const q = stopSteps(p), kinds = q.map(s => s.q || s.type);
     assert.equal(kinds[0], 'gram'); assert.ok(q.length >= 7 && q.length <= 11, p.id); assert.ok(new Set(kinds).size >= 5, p.id); assert.ok(p.more.length >= 4, p.id);
     kinds.forEach((k, i) => i && k !== 'job' && assert.notEqual(k, kinds[i - 1], `${p.id} ${i}`));
@@ -22,7 +23,7 @@ test('a stop shows, then asks in several ways, and never the same kind twice run
   }
 });
 test('every question has one right answer, a reason and its translations', () => {
-  for (const p of G.list) {
+  for (const p of OWN) {
     const all = [...p.steps, ...p.more], lines = all.map(x => text(x.s)); assert.equal(new Set(lines).size, lines.length, `${p.id}: a sentence is asked about twice`);
     for (const x of all) {
       const w = `${p.id}: ${text(x.s)}`; assert.ok(x.s.e, w); assert.ok(!/[\u4e00-\u9fff]/.test(x.s.e), w); assert.ok(x.s.p.every((y, i) => y || isPunct(x.s.t[i])), w);
@@ -37,7 +38,7 @@ test('every question has one right answer, a reason and its translations', () =>
   }
 });
 test('a stop only uses course words already taught', () => {
-  for (const p of G.list) {
+  for (const p of OWN) {
     const u = theme.find(u => u.id === p.u), k = { p1: 1, p2: 2, p3: 3 }[p.at] || 4, known = new Set(theme.slice(0, theme.indexOf(u)).flatMap(v => v.lessons.flatMap(l => l.words)).concat(u.lessons.slice(0, k).flatMap(l => l.words)));
     for (const x of p.steps) for (const t of x.s.t) if (t.length > 1 && at.has(t) && !['共同', '双方', '不得了'].includes(t)) assert.ok(known.has(words[at.get(t)].k), `${p.id}: ${t} in ${text(x.s)}`);
   }

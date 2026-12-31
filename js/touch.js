@@ -6,6 +6,9 @@
 //   wheel   one place in a line that turns
 //   doors   cases carried through one of two doors; the rule stands behind them, at the end
 //   socket  another word set into a line: it holds, or it is pushed out again
+//   gaps    several lines, each with its word missing; the words lie below
+//   rank    things put in their order, one place after the other
+//   place   things carried to where they belong, up to four places
 //   hinge   the connecting word is the pin of a hinge: turn it, and the second half that swings round is another one
 // Everything a finger does here a tap and the keyboard do too. An answer is given inside the scene, so no sheet comes up over it.
 import { $, $$, D, esc, line, photo, plain, say } from './core.js';
@@ -22,7 +25,7 @@ import { alive, singer } from './camp.js';
 import { hold as holdScene } from './backdrop.js';
 import { showHow } from './show-how.js';
 
-export const TOUCH = new Set(['wait', 'pull', 'flick', 'wheel', 'doors', 'socket', 'hinge']);
+export const TOUCH = new Set(['wait', 'pull', 'flick', 'wheel', 'doors', 'socket', 'hinge', 'gaps', 'rank', 'place']);
 export const OPEN = new Set(['wait', 'do']);   // these happen in the place itself, not in front of it (do is in js/meet.js)
 const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches, wait = ms => new Promise(r => setTimeout(r, calm() ? Math.min(ms, 60) : ms)), buzz = p => { if (state.opt.haptic !== 'off') navigator.vibrate?.(p); };
 const cap = (v, a, b) => Math.max(a, Math.min(b, v)), han = s => /[\u4e00-\u9fff]/.test(s), zh = s => `<span lang="zh-CN">${esc(s)}</span>`;
@@ -107,6 +110,33 @@ export const touch = k => {
   const inPlace = (el, art, pic) => { const pane = el.parentNode; pane.classList.add('tch-cine'); if (pic) { const at = openPic(k.run().unit, { pic }); if (at) { const b = document.createElement('div'); b.className = 'tch-pic'; b.innerHTML = photo(at); pane.prepend(b); return b; } } if (!art || document.querySelector('#bd')?.dataset.art === art) { if (!document.querySelector('#bd')) pane.classList.add('tch-bare'); return null; } const b = document.createElement('div'); b.className = 'tch-pic'; b.innerHTML = '<canvas aria-hidden="true"></canvas>'; pane.prepend(b); alive(el, b.firstChild, art).then(s => { b.scene = s; }); return b; };
   // Has the learner met this word? One of the course that has no card yet is still sound. Words below the course are taken as read, names are not
   const met = t => { const r = k.run(), camp = r.u?.camp, w = camp ? D.camp?.words[t] : D.byWord[t]; return isPunct(t) || (w && (camp || !w.camp) ? !!state.cards[w.k]?.g || (r.q || []).slice(0, r.i).some(s => s.type === 'word' && s.k === w.k) : !camp); };
+
+  // Chips and the spots they belong to. A tap sends a chip to the open spot, or lifts it until a spot is tapped (many); a finger can carry it anywhere
+  const board = (st, el, foot, { t, cls, turn, many, chips, spots, no, said, need = chips.length }) => {
+    el.innerHTML = `${k.ask(han(t) ? esc(t).replace(/[\u4e00-\u9fff]+/g, '<span lang="zh-CN">$&</span>') : esc(t))}<div class="tch-board ${cls}">${spots.map((h, i) => `<button class="tch-spot" data-i="${i}">${h}</button>`).join('')}</div><p class="tch-note" aria-live="polite">&nbsp;</p><div class="tch-plugs">${chips.map((c, i) => `<button class="tch-plug${han(c.z) ? '' : ' tch-la'}" data-i="${i}"${han(c.z) ? ' lang="zh-CN"' : ''}>${esc(c.z)}</button>`).join('')}</div>`;
+    foot.innerHTML = ''; const sp = $$('.tch-spot', el), bs = $$('.tch-plug', el), note = $('.tch-note', el), left = new Set(chips.keys()); let slips = 0, busy = false, open = many ? -1 : 0, up = -1, g = null, put = 0;
+    el.style.setProperty('--gw', Math.max(...chips.map(c => [...c.z].length)) + 'em');
+    const show = () => { sp.forEach((b, i) => b.classList.toggle('tch-open1', i === open)); bs.forEach((b, i) => b.classList.toggle('tch-up', i === up)); };
+    const send = async (i, to) => {
+      if (busy || !left.has(i)) return; busy = true; up = -1; show(); const c = chips[i], b = bs[i], o = all[i], ok = c.at === to, goal = $('.tch-gap,.tch-rk,.tch-zi', sp[to]) || sp[to];
+      o.idle = true; await o.go([...way(b, o, goal), { k: 480, c: 36 }]); if (!el.isConnected) return;
+      if (!ok) { slips++; sfx('wrong'); sp[to].classList.add('tch-push'); note.innerHTML = no(c, to); pop(note, 1.02); await o.go([0, 0, { k: 190, c: 18 }]); sp[to].classList.remove('tch-push'); o.idle = false; busy = false; show(); return; }
+      left.delete(i); put++; b.style.visibility = 'hidden'; b.disabled = true; note.innerHTML = '&nbsp;'; sfx('match'); buzz(10);
+      if (many) goal.insertAdjacentHTML('beforeend', `<em${han(c.z) ? ' lang="zh-CN"' : ''}>${esc(c.z)}</em>`);
+      else { goal.textContent = c.z; if (han(c.z)) goal.lang = 'zh-CN'; sp[to].classList.add('tch-full'); open = sp.findIndex(x => !x.classList.contains('tch-full')); }
+      pop(sp[to], 1.02); const v = said(to, c), talk = v ? tell(el, v) : wait(120);
+      if (put === need) { open = -1; bs.forEach((x, j) => { x.disabled = true; all[j].idle = true; }); show(); await talk; if (gone(el)) return; count(st, !slips); sfx('right'); done(foot); return; }
+      busy = false; show();
+    };
+    const over = b => { const [x, y] = mid(b); let best = -1, d = 1e9; sp.forEach((q, i) => { const r = q.getBoundingClientRect(), e = Math.hypot(Math.max(0, r.left - x, x - r.right), Math.max(0, r.top - y, y - r.bottom)); if (e < d && !q.classList.contains('tch-full')) { d = e; best = i; } }); return d < 26 ? best : -1; };
+    const all = bs.map((b, i) => thing(b, {
+      grab: () => sfx('tap'), move: () => { const n = over(b); sp.forEach((q, j) => q.classList.toggle('tch-near', j === n)); },
+      drop: o => { const n = over(b); sp.forEach(q => q.classList.remove('tch-near')); if (n >= 0) send(i, n); else o.to(0, 0); },
+      tap: o => { o.to(0, 0); if (many) { up = up === i ? -1 : i; show(); } else send(i, open); }
+    }));
+    sp.forEach((b, i) => { b.onclick = () => { if (many) { if (up >= 0) send(up, i); } else if (b.classList.contains('tch-full')) { const v = said(i, chips.find(c => c.at === i)); if (v) tell(el, v); } else if (!turn) { open = i; show(); } }; }); show();
+    if (many) showHow('place', el, { after: 1200, at: bs[0], move: q => { if (busy || all[0].held || left.size < chips.length) return; if (!q) { g = null; all[0].put(0, 0); return; } g ||= way(bs[0], all[0], sp[0]); all[0].put(g[0] * q * .7, g[1] * q * .7); } });
+  };
 
   return {
     /* ---------- a moment that waits ---------- */
@@ -234,6 +264,24 @@ export const touch = k => {
       const near = b => { const [x, y] = mid(b), [a, c] = mid(hole); return Math.hypot((x - a) * .8, y - c) < 78; };
       const all = $$('.tch-plug', el).map((b, i) => thing(b, { grab: () => sfx('tap'), move: () => hole.classList.toggle('tch-near', near(b)), drop: o => { const [x, y] = mid(b), [a, c] = mid(hole), up = o.vy < -420 && Math.abs(x + o.vx * (c - y) / Math.min(-1, o.vy) - a) < 130; hole.classList.remove('tch-near'); near(b) || up ? send(b, o, xs[i]) : o.to(0, 0); }, tap: o => send(b, o, xs[i]) }));
       wait(420).then(() => tell(el, plain(s))); const plug = $('.tch-plug', el); let goes = null; showHow('socket', el, { after: 1500, at: plug, move: q => { if (busy || all[0].held) return; if (q && !goes) goes = way(plug, all[0], hole); all[0].put(q ? goes[0] * q * .75 : 0, q ? goes[1] * q * .75 : 0); hole.classList.toggle('tch-near', q > .8); } });
+    },
+
+    /* ---------- things that belong somewhere ---------- */
+    gaps(st, _, el, foot) {
+      const rows = st.r, set = [...rows.map((r, i) => ({ z: r.s.t[r.s.i], at: i })), ...(st.d || []).map(z => ({ z, at: -1 }))], chips = (st.ord ||= shuffle(set.map((_, i) => i))).map(i => set[i]), need = rows.length;
+      const text = s => s.t.map((t, i) => i === s.i ? '<b class="tch-gap"></b>' : esc(t)).join('');
+      board(st, el, foot, {
+        t: st.h || (need > 1 ? 'Put each word where it fits' : 'Complete the sentence'), cls: 'tch-bg' + (need > 1 ? '' : ' tch-b1'), chips, need, spots: rows.map(({ s }) => `<span class="tch-gl" lang="zh-CN">${text(s)}</span><small>${esc(s.e)}</small>`),
+        no: c => { if (st.why) return esc(st.why); const g = D.byWord[c.z]?.g; return g ? `<b><i lang="zh-CN">${esc(c.z)}</i> ${esc(g)}</b>` : need > 1 ? 'That word goes in another line.' : 'That word does not fit here.'; }, said: i => plain(rows[i].s)
+      });
+    },
+    rank(st, _, el, foot) {
+      const ord = st.ord ||= shuffle(st.o.map((_, i) => i)); if (ord.every((x, i) => x === i)) ord.push(ord.shift());
+      board(st, el, foot, { t: st.q, cls: 'tch-br', turn: true, chips: ord.map(i => ({ z: st.o[i], at: i })), spots: st.o.map((_, i) => `<span class="tch-no">${i + 1}</span><b class="tch-rk"></b>`), no: () => 'Something else comes first.', said: i => han(st.o[i]) ? st.o[i] : '' });
+    },
+    place(st, _, el, foot) {
+      const all = st.z.flatMap(([, l], i) => l.map(z => ({ z, at: i }))), chips = (st.ord ||= shuffle(all.map((_, i) => i))).map(i => all[i]);
+      board(st, el, foot, { t: st.q, cls: 'tch-bp', many: true, chips, spots: st.z.map(([n]) => `<b class="tch-zn"${han(n) ? ' lang="zh-CN"' : ''}>${esc(n)}</b><span class="tch-zi"></span>`), no: () => 'It belongs somewhere else.', said: (i, c) => han(c.z) ? c.z : '' });
     },
 
     /* ---------- the word two halves turn on ---------- */

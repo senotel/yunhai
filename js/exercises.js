@@ -32,7 +32,7 @@ export const NODES = [
 // A side branch from the third unit on: how characters are built. The road doesn't wait for it.
 export const CHARS = { n: 'c', type: 'characters', t: 'Characters', job: 'See how the characters are built', ic: 'characters' };
 // steps that can't be done with the sound off
-export const EAR = new Set(['tone', 'tones', 'listen', 'hear', 'overhear', 'gist1', 'reply1', 'flick']);
+export const EAR = new Set(['tone', 'tones', 'listen', 'hear', 'overhear', 'heard', 'gist1', 'reply1', 'flick']);
 // how hard a step is: 1 choose, 2 build, 3 type, write or say. Only 2 and 3 show the word was produced, not picked.
 // The Writing stop: how much handwriting. Change the numbers here and the stop follows (tests read them too).
 // chars: how many characters are learned by hand; stages: what is done with each, in order (trace over the outline after
@@ -48,7 +48,7 @@ export function toneTwins(w) {
   const turn = j => { for (const n of NEAR[T[j]]) { const t = T.map((x, i) => i === j ? n : x); if (seen.has(said3(t))) continue; seen.add(said3(t)); const c = p[at[j]], v = VOW[VOW.indexOf(c.toLowerCase()) - T[j] + n]; out.push(p.slice(0, at[j]) + (c === c.toLowerCase() ? v : v.toUpperCase()) + p.slice(at[j] + 1)); return; } };
   turn(0); turn(at.length - 1); return out;
 }
-export const TIER = { pairs: 1, gist: 1, picword: 1, meaning: 1, listen: 1, tones: 1, cloze: 1, hear: 1, reply: 1, say: 1, note: 1, caption: 1, payoff: 1, gq: 1, wait: 1, flick: 1, doors: 1, socket: 1, order: 2, chat: 2, type: 3, spell: 3, write: 3, speak: 3 };
+export const TIER = { pairs: 1, gist: 1, picword: 1, meaning: 1, listen: 1, tones: 1, cloze: 1, hear: 1, reply: 1, say: 1, note: 1, caption: 1, payoff: 1, gq: 1, wait: 1, flick: 1, doors: 1, socket: 1, gaps: 1, rank: 1, place: 1, heard: 1, reads: 1, order: 2, chat: 2, type: 3, spell: 3, write: 3, speak: 3 };
 // A chapter's Grammar stops stand on the road where its outline says (u.g: n, the stop each follows)
 export const GRAM = { type: 'grammar', t: 'Grammar', job: 'Say it with a new structure', ic: 'puzzle' };
 // u.steps: how many steps each stop has, where the chapter was written step by step (tools/design.mjs)
@@ -72,6 +72,9 @@ export function asks(s, unit, byKey) {
   if (t === 'write') return ['write:' + (s.all ? s.k : s.c) + (s.stage ? ':' + s.stage : '')];
   if (t === 'caption') return [`caption:${s.set}.${s.n}`];
   if (t === 'question') return [`question:${s.from}.${s.d ?? ''}.${s.n}`];
+  if (t === 'heard' || t === 'reads') return [t + ':' + s.s.map(x => text(x.s)).join('') + s.q];
+  if (t === 'gaps') return ['gaps:' + s.r.map(x => text(x.s)).join('')];
+  if (t === 'rank' || t === 'place') return [t + ':' + s.q];
   if (['wait', 'doors', 'socket', 'flick'].includes(t)) return [t + (s.m || '') + ':' + (s.s?.t ? text(s.s) : s.q || s.a?.w || s.s)];
   return [t + ':' + (['meaning', 'listen', 'tones', 'spell'].includes(t) ? s.k : s.n)];
 }
@@ -101,7 +104,7 @@ export function sents(s, unit, byKey, whole = false) {
     : t === 'caption' ? unit.pics[s.set].map(x => x.s)
     : t === 'order' || t === 'gq' ? [s.s]
     : t === 'wait' ? [...(s.hear ? [s.hear] : []), ...s.o.filter(o => !whole || o.ok).flatMap(o => o.r ? [o.s, o.r] : [o.s])]
-    : t === 'wheel' ? s.o.map(o => o.s) : t === 'socket' ? [s.s, ...s.x.map(x => x.s)] : t === 'hinge' ? [s.a, ...s.o.map(o => o.b)]
+    : t === 'wheel' ? s.o.map(o => o.s) : t === 'socket' ? [s.s, ...s.x.map(x => x.s)] : t === 'hinge' ? [s.a, ...s.o.map(o => o.b)] : t === 'heard' || t === 'reads' ? s.s.map(x => x.s) : t === 'gaps' ? s.r.map(x => x.s)
     : whole ? []
     : t === 'say' ? [unit.says[s.n].t, ...unit.says[s.n].o]
     : t === 'note' ? [unit.notes[s.n].s, unit.notes[s.n].q]
@@ -311,7 +314,7 @@ function plan(node, unit, byKey, ctx) {
     // A spare tile must never make a second right answer: not a word of the same kind as one in the sentence (老婆 beside 老板,
     // 骂 beside 怪), and not a small word that can simply be added (很, 也, 都). With no safe spare there is none.
     const kinds = new Set(near.map(sort)), fits = v => kinds.has(sort(v)) || ADDS.has(v.w);
-    const spare = mix(cand).filter(v => !fits(v) && !need.some(n => n.includes(v.w) || v.w.includes(n)) && !near.some(o => alike(o.g, v.g) || early(o, v))).sort((a, b) => known.has(b.k) - known.has(a.k)).slice(0, 8).map(v => v.w);
+    const spare = mix(cand).filter(v => !fits(v) && !need.some(n => n.includes(v.w) || v.w.includes(n)) && !near.some(o => alike(o.g, v.g) || early(o, v))).filter(v => !unit.design || !unseen.includes(v)).sort((a, b) => known.has(b.k) - known.has(a.k)).slice(0, 8).map(v => v.w);
     // a word that means the same as one in the sentence is never a spare tile: it would be a second right answer
     const inside = t => need.some(n => n !== t && (n.includes(t) || t.includes(n)));   // 抱 / 拥抱: either would be right
     x = x.filter(t => { const v = byWord[t]; return !inside(t) && !ADDS.has(t) && (!v || (!fits(v) && !near.some(o => o !== v && alike(o.g, v.g)))); });
@@ -418,7 +421,7 @@ function plan(node, unit, byKey, ctx) {
         spell: () => said1(spell(w) || type(w), st, w), type: () => ({ ...type(w), s: line(st, w) }), cloze: () => ({ ...(st.opts ? { ...st, opts: mix(st.opts) } : cloze(w, line(st, w))), s: line(st, w) }),
         write: () => { const c = st.c || [...w.w].find(c => ink.has(c)); return ink.has(c) ? { ...said1(st, st, w), c, ...(st.stage === 'word' ? { all: 1 } : {}) } : said1(spell(w) || type(w), st, w); },
         order: () => { if (st.gid) return { ...st, tiles: mix(st.s.t.filter(t => !isPunct(t))) }; if (st.pic) { const p = unit.pics[st.pic[0]][st.pic[1]]; return order(p.s, wordIn(p.s), 2, [], { mode: 'pic', pic: st.pic, hint: p.hint }); } return order(st.s, st.k, 2); },
-        picword: () => picword(w, all), speak: () => ({ ...st, s: line(st, w) }), chat: () => ({ ...st, tiles: mix(st.c.b.t.filter(t => !isPunct(t))) }), hear: () => ({ ...st, opts: mix([0, 1, 2]) }),
+        picword: () => picword(w, all), speak: () => ({ ...st, s: line(st, w) }), chat: () => ({ ...st, tiles: mix(st.c.b.t.filter(t => !isPunct(t))) }), hear: () => ({ ...st, opts: mix([0, 1, 2]) }), heard: () => ({ ...st, opts: mix(st.o.map((_, i) => i)) }), reads: () => ({ ...st, opts: mix(st.o.map((_, i) => i)) }), pairs: () => ({ ...st, right: mix(st.ks) }),
         caption: () => ({ ...st, opts: mix(unit.pics[st.set].map((_, i) => i)) }), gq: () => ({ ...st, opts: st.q === 'job' ? [0, 1] : mix(st.q === 'fix' ? [0, 1] : st.o.map((_, i) => i)) })
       };
       return MAKE[st.type] ? MAKE[st.type]() : { ...st };

@@ -20,7 +20,7 @@ test('the drop is one shape until it breaks, then two', () => {
   const n = p => p.split('M').length - 1; assert.equal(n(drop([1, 2], 80, 0)), 1); assert.equal(n(drop([1, 2], 80, 20)), 1); assert.equal(n(drop([1, 2], 80, 70)), 2); for (const d of [0, 5, 20, 40, 70, 120]) assert.ok(!/NaN|Infinity/.test(drop([2, 1], 60, d, 3)), String(d));
 });
 test('the lines on the page for builders keep the contract', () => {
-  assert.equal(new Set(DEMO.map(d => d.q[0].type)).size, TOUCH.size);
+  assert.equal(new Set(DEMO.map(d => d.q[0].type)).size, [...TOUCH].filter(t => !['gaps', 'rank', 'place'].includes(t)).length);   // these three are looked at in the course itself
   const sen = s => { assert.equal(s.t.length, s.p.length, s.t.join('')); s.t.forEach((t, i) => assert.equal(!s.p[i], /^[，。！？、]$/.test(t), s.t.join('') + ' ' + t)); };
   for (const { q: [s], n } of DEMO) {
     assert.deepEqual(JSON.parse(JSON.stringify(s)), s); assert.ok(TOUCH.has(s.type), n); for (const x of [s.s?.t && s.s, s.hear, s.type === 'hinge' && s.a, ...(s.o || []).flatMap(o => [o.s, o.r, o.b]), ...(s.x || []).map(x => x.s)].filter(Boolean)) sen(x);

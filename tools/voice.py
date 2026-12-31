@@ -62,7 +62,7 @@ def lines():
                     if t and HAN.search(t): yield n, u['id'], 4, clean(t), cast.voice(clean(t))
             for g in GR:
                 if g['u'] == u['id']:
-                    for x in g.get('ex', []) + [g['d'][k]['s'] for k in ('old', 'new') if g.get('d')] + [x for b in g['x'] for x in b.get('ex', []) if x.get('ok')] + [x['s'] for x in g['steps'] + g['more']]: yield one(1, x)
+                    for x in g.get('ex', []) + [g['d'][k]['s'] for k in ('old', 'new') if g.get('d') and g['d'][k].get('s')] + [x for b in g['x'] for x in b.get('ex', []) if x.get('ok')] + [x['s'] for x in g.get('steps', []) + g.get('more', [])]: yield one(1, x)
                     for x in g['steps'] + g['more']: tiles += [*(x.get('bad') or {}).get('t', []), *([o for o in x['o'] if HAN.search(o)] if x.get('o') else [])]
             for l in u['lessons']:
                 for x in (l['grammar'] or {}).get('ex', []): yield one(1, x)

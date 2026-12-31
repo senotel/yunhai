@@ -23,7 +23,7 @@ import { spring, tracker, project, rubber } from './sheet-drag.js';
 import { diff, spot, chars as marked, words as wordDiff } from './learn-diff.js';
 import { icon } from './icons.js';
 import { glass } from './glass.js';
-import { $, $$, D, tones, libOf, main, esc, pos, photo, monogram, medal as medalOf, plain, say, slow, starBtn, token, line, senseIn, glue, sentence, literalBtn, loadTheme, loadStrokes, loadMore, dueCards, nodeOf, nodeTitle, after, done, nodeIds, openSheet, closeSheet, hidePop, streak } from './core.js';
+import { $, $$, D, tones, libOf, main, esc, pos, photo, monogram, medal as medalOf, plain, say, slow, starBtn, token, line, senseIn, glue, sentence, literalBtn, loadTheme, loadStrokes, loadMore, loadPlan, dueCards, nodeOf, nodeTitle, after, done, nodeIds, openSheet, closeSheet, hidePop, streak } from './core.js';
 import { openDisplay, askReading, undoBoth } from './display.js';
 import { openReport } from './report.js';
 import { moment, span } from './film-time.js';
@@ -109,7 +109,7 @@ export async function openNode(id) {
   if (node.type === 'cards') { clear(); const from = Date.now(), t = awake(); return unitDeck(u, id, res => finish({ id, u, node, deck: true, ...res, from, tm: Math.min(awake() - t, 6e4 * (res?.n || 20)) })); }
   if (!on?.on) main.innerHTML = '<div class="wait" role="status"><i class="ybar"></i><p>Opening…</p></div>'; warm(u.id, 'w' + u.th);
   try {
-    const [theme, ink, more] = await Promise.all([loadTheme(u.th), loadStrokes(u.th), loadMore(u.th).catch(() => ({ s: {} })), loadGrammar()]);
+    const [theme, ink, more] = await Promise.all([loadTheme(u.th), loadStrokes(u.th), loadMore(u.th).catch(() => ({ s: {} })), loadGrammar()]); await loadPlan(u, theme.units.find(x => x.id === u.id));
     if (mine !== live) return;
     const point = G.list.find(p => p.u === u.id && p.n === node.n), unit = theme.units.find(x => x.id === u.id), drawn = !!unit.design?.q?.[node.n], sig = stamp(drawn ? unit : point || unit, PLAN), old = stashed(id, sig);
     const fresh = () => ({ id, i: 0, right: 0, asked: 0, missed: [], tally: {}, sp: [0, 0], ms: 0, q: mixed(point && !drawn ? stopSteps(point) : mixIn(ready(stepsFor(node.n, unit, D.byKey, { pool: D.words.filter(w => w.th === u.th), audio: !quiet(), strokes: new Set(Object.keys(ink)), hard: HARD, easy: EASY.c, owed: owedIn(unit), more: more.s, due: dueFor(u.id, D.byKey), warm: warmFor(u.id, D.byKey), known })), backPoints(node.n)), unit, on?.last) });
@@ -156,7 +156,7 @@ function dress(pane, st) {
     .filter(t => !D.byWord[t] || (here[t] ? here[t].main : !OLD.has(t) && t.length > 1));
   // one thing is marked: the word this step asks for, or the lesson's words where the step is about no single one. Anything else answers a tap.
   // Never a tile: a marked tile would say that it belongs. The pinyin stands over the word itself, not a second time over its example.
-  const aim = st.type === 'scene' || st.type === 'question' || st.type === 'gist' || TOUCH.has(st.type) ? new Set() : st.type === 'gram' ? new Set(G.by[st.gid]?.keys) : st.gid ? new Set() : st.k && D.byKey[st.k] ? new Set([D.byKey[st.k].w]) : fresh;
+  const aim = st.type === 'scene' || st.type === 'question' || st.type === 'gist' || st.type === 'heard' || st.type === 'reads' || TOUCH.has(st.type) ? new Set() : st.type === 'gram' ? new Set(G.by[st.gid]?.keys) : st.gid ? new Set() : st.k && D.byKey[st.k] ? new Set([D.byKey[st.k].w]) : fresh;
   const asks = QUICK.has(st.type) || ['chat', 'order', 'note', 'type'].includes(st.type);   // in a question nothing is marked: only the answer under it is
   const intro = NEWHERE.has(st.type);   // "Pinyin on new words only": on the screen that introduces a word, over that word; never in a question
   const paint = () => { for (const t of $$('.tok:not(.dr),.tile:not(.dr)', pane)) { t.classList.add('dr'); const x = t.dataset.t ?? ($('b', t) || t).textContent; if (aim.has(x) && !t.matches('.tile') && !(asks && !t.closest('.foot'))) t.classList.add('aim'); if (intro && aim.has(x) && !t.closest('.eg')) t.classList.add('nw'); if (odd.includes(x)) t.classList.add('unk'); } };
@@ -912,7 +912,7 @@ const STEPS = {
   gq(st, _, el, foot) {
     const s = st.s, p = G.by[st.gid], heard = `<div class="stim"><div class="qline">${say(plain(s), 'Play the sentence')}<p class="zhq">${line(s, { mark: -1 })}</p></div></div>`, done = (ok, mine, rest, lead = '') => judge(ok, foot, lead ? lead + full([{ s }]) : [{ s }], { voice: plain(s), mine: { lab: 'You chose', html: mine }, why: st.why, rest });
     if (st.q === 'fill') {
-      st.o.forEach((o, i) => { pyOf[o] = st.op[i]; }); const face = i => `<div class="gw"><span class="zh" lang="zh-CN">${token(st.o[i], st.op[i])}</span><p>${esc(st.oe[i])}</p></div>`;
+      st.o.forEach((o, i) => { pyOf[o] = st.op[i]; }); const face = i => `<div class="gw"><span class="zh" lang="zh-CN">${token(st.o[i], st.op[i])}</span>${st.oe[i] ? `<p>${esc(st.oe[i])}</p>` : ''}</div>`;
       el.innerHTML = `${ask('Complete the sentence')}<div class="stim"><div class="passage gapped" id="cl">${line(s, { hide: s.i })}<p class="en">${esc(s.e)}</p></div></div>`;
       const gap = $('.gap', el), inGap = token(s.t[s.i], s.p[s.i], 'tok mark'); roomFor(gap, [...st.o.map(esc), inGap]);
       const box = choices(el, foot, st.opts, st.a, (ok, i) => { if (ok) { gap.classList.add('filled'); gap.innerHTML = inGap; } else { gap.classList.add('bad'); gap.innerHTML = `<span class="ch off">${esc(st.o[i])}</span>`; } done(ok, face(i), others(st.opts, i, st.a, face)); }, i => wordFace(st.o[i]), 'zhs');
@@ -1007,6 +1007,16 @@ const STEPS = {
     choices(el, foot, x.o, x.o[x.a], (ok, pick) => { $('.qe', el)?.classList.remove('later'); judge(ok, foot, said(x.o[x.a]) + (ok && x.why ? `<p class="why">${esc(x.why)}</p>` : ''), { voice: zhOf(x), mine: { lab: 'You chose', html: said(pick) }, why: x.why, rest: x.oe ? others(x.o, pick, x.o[x.a], said).filter((h, i, a) => a.some(y => y.includes('class="en"'))) : [] }); }, o => x.ot ? line(x.ot[x.o.indexOf(o)], { mark: -1 }) : /[\u4e00-\u9fff]/.test(o) ? `<span class="ozh" lang="zh-CN">${esc(o)}</span>` : esc(o), 'long');
     if (back) $('.look', el).onclick = () => openSheet(`<div class="tale">${back.map(s => `<div class="para">${line(s, { mark: -1 })}</div>`).join('')}</div>`);
   },
+  // One to four lines, heard or read, and one question about them. Heard, the text stays away until it is answered
+  passage(st, el, foot, heard) {
+    const says = st.s.map(x => x.s), text = says.map(plain), all = text.join('\n'), show = says.map((s, i) => ({ s, who: st.s[i].who }));
+    el.innerHTML = `${ask(esc(st.q))}<div class="stim">${heard ? ears('') : `<div class="pass-ls">${show.map(({ s, who }) => `<div class="pass-l">${who ? `<small${/[\u4e00-\u9fff]/.test(who) ? ' lang="zh-CN"' : ''}>${esc(who)}</small>` : ''}${line(s, { mark: -1 })}</div>`).join('')}</div>`}</div>`;
+    const snd = $('.snd', el), live = () => el.isConnected && !foot.matches('.result') && !el.closest('.out'), run1 = async slowly => { snd.classList.add('on'); for (const t of text) if (live()) await speak(t, slowly); snd.classList.remove('on'); };
+    if (heard) { snd.onclick = () => run1(false); $('.slow', el).onclick = () => run1(true); }
+    choices(el, foot, st.opts, 0, (ok, i) => judge(ok, foot, `${textMine(st.o[0])}<div class="pass-a">${show.map(({ s }) => `<div>${heard ? line(s, { mark: -1 }) : ''}<p class="en">${esc(s.e)}</p></div>`).join('')}</div>`, { voice: all, mine: { lab: 'You chose', html: textMine(st.o[i]) }, why: st.why }), i => /[\u4e00-\u9fff]/.test(st.o[i]) ? `<span class="ozh" lang="zh-CN">${esc(st.o[i])}</span>` : esc(st.o[i]), 'long'); if (heard) run1(false);
+  },
+  heard(st, _, el, foot) { STEPS.passage(st, el, foot, true); },
+  reads(st, _, el, foot) { STEPS.passage(st, el, foot, false); },
   // Say it from the meaning, then hear the model. The second time round there is only the meaning to go on.
   speak(st, w, el, foot) {
     const s = st.s || w.s, text = plain(s), mute = Date.now() < muteUntil, mic = !mute && speech.ready().mic; let shown = false; if (mic && !speech.ready().own) speech.prepare().catch(() => {});

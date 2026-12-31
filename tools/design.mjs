@@ -4,11 +4,11 @@
 // A designed chapter is written step by step by hand (js/exercises.js, planned). In the source a line stands plain when the course already has it: its
 // pinyin, senses and English come from there. A new line is written word by word, with spaces, and its English after " = ". 走#2 names the second
 // meaning in data/dict.json, 长|zhǎng a reading.
-import { readFileSync, readdirSync, writeFileSync, existsSync } from 'node:fs';
+import { readFileSync, readdirSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 process.chdir(new URL('..', import.meta.url).pathname);
 const R = f => JSON.parse(readFileSync(f)), put = (f, d) => { const s = JSON.stringify(d), old = readFileSync(f, 'utf8'), nl = old.endsWith('\n') ? '\n' : ''; if (s + nl !== old) { writeFileSync(f, s + nl); console.log('written', f); } };
 const plain = s => s.t.join(''), isPunct = t => /^[^\p{L}\p{N}]+$/u.test(t), han = /[\u4e00-\u9fff]/;
-export const sources = () => existsSync('content/design') ? readdirSync('content/design').filter(f => f.endsWith('.json')).sort().map(f => R('content/design/' + f)) : [];
+export const sources = () => ['content/design', 'content/summit'].flatMap(d => existsSync(d) ? readdirSync(d).filter(f => f.endsWith('.json')).sort().map(f => R(d + '/' + f)) : []);
 
 const themes = Array.from({ length: 16 }, (_, i) => R(`data/theme${i + 1}.json`)), more = Array.from({ length: 16 }, (_, i) => R(`data/more${i + 1}.json`)), words = R('data/words.json'), grammar = R('data/grammar.json'), dict = R('data/dict.json'), outline = R('data/outline.json');
 // every line the course has, and how each word is read and meant in it
@@ -16,12 +16,13 @@ const have = {}, read = {};
 const walk = (o, own) => { if (!o || typeof o !== 'object') return; if (Array.isArray(o)) return o.forEach(x => walk(x, own)); if (Array.isArray(o.t) && Array.isArray(o.p) && o.t.every(x => typeof x === 'string')) { if (o.e) have[plain(o)] ||= o; o.t.forEach((t, i) => { if (o.p[i]) { const k = o.p[i] + ' ' + (o.m?.[i] || 0); ((read[t] ||= {})[k] = (read[t][k] || 0) + 1); } }); } for (const [k, v] of Object.entries(o)) if (k !== 'design') walk(v, own); };
 walk(themes); walk(words); walk(more); walk(grammar);
 const byWord = {}; for (const w of Object.values(words)) byWord[w.w] ||= w;
+const wOf = Object.fromEntries(Object.values(words).map(w => [w.k, w.w]));
 const bad = [], fresh = new Set();
 export function sentence(src, k) {
   if (typeof src !== 'string') return src; const [zh, e] = src.split(' = ').map(x => x.trim()); let s;
   if (!e) { s = have[zh]; if (!s) { bad.push('no such line: ' + zh); return null; } s = { t: s.t, p: s.p, e: s.e, ...(s.m ? { m: s.m } : {}) }; }
   else {
-    const t = [], p = [], m = {}; zh.split(/\s+/).forEach((x, i) => { const [, z, , n, , r] = /^([^#|]+)(#(\d))?(\|(.+))?$/.exec(x); t.push(z); if (isPunct(z)) { p.push(''); return; }
+    const t = [], p = [], m = {}; zh.split(/\s+/).forEach((x, i) => { const [, z, , n, , r0] = /^([^#|]+)(#(\d+))?(\|(.+))?$/.exec(x), r = r0?.replace(/~/g, ' '); t.push(z); if (isPunct(z)) { p.push(''); return; }
       const best = Object.entries(read[z] || {}).filter(([y]) => !r || y.startsWith(r + ' ')).sort((a, b) => b[1] - a[1])[0], py = r || best?.[0].replace(/ \d$/, '') || byWord[z]?.p; if (!py) bad.push(`how is ${z} read? ${zh}`); p.push(py || '');
       if (n && n !== '1') m[i] = +n; });
     // 不 and 一 as they are said here; the 不 of 够不够 is light
@@ -36,17 +37,19 @@ export function sentence(src, k) {
 const say = w => { const y = byWord[w]?.p || Object.entries(read[w] || {}).sort((a, b) => b[1] - a[1])[0]?.[0].replace(/ \d$/, ''); if (!y) bad.push('how is ' + w + ' read?'); return y; };
 const step = st => {
   const o = { ...st }, S = x => sentence(x);
-  if (typeof o.s === 'string') o.s = sentence(o.s, ['cloze', 'type', 'meaning', 'listen', 'spell', 'speak', 'word', 'write', 'order'].includes(o.type) ? o.k : null);
-  if (o.type === 'cloze' && o.opts) o.xp = Object.fromEntries(o.opts.filter(x => x !== o.k && !byWord[x]).map(x => [x, say(x)]));
+  if (typeof o.s === 'string') o.s = sentence(o.s, ['cloze', 'type', 'meaning', 'listen', 'spell', 'speak', 'word', 'write', 'order'].includes(o.type) ? wOf[o.k] || o.k : null);
+  if (o.type === 'cloze' && o.opts && !o.xp) o.xp = Object.fromEntries(o.opts.filter(x => x !== o.k && !byWord[x]).map(x => [x, say(x)]));
   if (o.c && typeof o.c === 'object') o.c = { ...o.c, a: S(o.c.a), b: S(o.c.b) };
   if (o.hear) o.hear = S(o.hear);
   if (o.type === 'wait') o.o = o.o.map(x => ({ ...x, s: S(x.s), ...(x.r ? { r: S(x.r) } : {}) }));
   if (o.type === 'wheel') { const line = S; o.o = o.o.map(x => { const s = line(x.s), at = plain(s).indexOf(x.z); if (at < 0) bad.push(x.z + ' is not in ' + plain(s)); let c = 0; const p = s.t.map((t, i) => { const a = c; c += t.length; return a >= at && a < at + x.z.length ? s.p[i] : ''; }).filter(Boolean).join(' '); return { z: x.z, p, s }; }); }
   if (o.type === 'socket') { o.i = o.s.t.indexOf(st.i); if (o.i < 0) bad.push('socket: ' + st.i); o.x = o.x.map(x => { const s = S(x.s); return { ...x, p: s.p[s.t.indexOf(x.w)] || '', s }; }); }
+  if (o.type === 'heard' || o.type === 'reads') o.s = o.s.map(x => ({ ...x, s: S(x.s) }));
+  if (o.type === 'gaps') o.r = o.r.map(x => ({ s: sentence(x.s, x.w) }));
   if (o.type === 'hinge') { o.a = S(o.a); o.o = o.o.map(x => ({ ...x, b: S(x.b) })); }
   if (o.type === 'gq') {
     // a question the grammar point already has, by its sentence; or a new one, written out: fill the open place (i) from o
-    const p = grammar.points.find(p => p.id === o.gid), x = o.o ? { q: 'fill', o: o.o, oe: o.oe, op: o.o.map(w => w === st.i ? o.s.p[o.s.t.indexOf(w)] : say(w)), why: o.why, s: { ...o.s, i: o.s.t.indexOf(st.i) } } : [...p.steps, ...p.more].find(x => plain(x.s) === plain(o.s) && x.q !== 'build'); if (!x) { bad.push('no such question: ' + plain(o.s)); return o; }
+    const p = grammar.points.find(p => p.id === o.gid), x = o.o ? { q: 'fill', o: o.o, oe: o.oe, op: o.op || o.o.map(w => w === st.i ? o.s.p[o.s.t.indexOf(w)] : say(w)), why: o.why, s: { ...o.s, i: o.s.t.indexOf(st.i) } } : [...p.steps, ...p.more].find(x => plain(x.s) === plain(o.s) && x.q !== 'build'); if (!x) { bad.push('no such question: ' + plain(o.s)); return o; }
     if (x.s.i < 0) bad.push('gq: ' + st.i); return { type: 'gq', q: x.q, gid: o.gid, s: x.s, ...(x.bad ? { bad: x.bad } : {}), ...(x.ask ? { ask: x.ask } : {}), ...(x.o ? { o: x.o } : {}), ...(x.oe ? { oe: x.oe } : {}), ...(x.op ? { op: x.op } : {}), ...(x.q === 'fix' ? {} : { a: x.q === 'fill' ? x.o.indexOf(x.s.t[x.s.i]) : x.a }), why: x.why };
   }
   return o;
@@ -54,10 +57,18 @@ const step = st => {
 
 /* ---------- the chapters ---------- */
 const said = new Set(); for (let i = 0; i < 20; i++) { const f = `data/voice${i}.json`; if (existsSync(f)) for (const [, l] of Object.entries(R(f))) if (Array.isArray(l)) for (const c of l) if (Array.isArray(c) && c[2] !== -1) said.add(c[0]); }
-export const lines = steps => { const out = new Set(), add = s => s && out.add(plain(s)); for (const s of steps) { add(s.s?.t && s.s); add(s.hear); add(s.c?.a); add(s.c?.b); s.o?.forEach?.(x => { add(x.r); if (s.type === 'wait') add(x.s); if (s.type === 'wheel') add(x.s); if (s.type === 'hinge') out.add(plain(s.a) + x.w + plain(x.b)); }); if (s.type === 'socket') s.x.forEach(x => add(x.s)); if (s.type === 'pull') { s.of.forEach(x => out.add(x.z)); out.add(s.w.w); } if (s.type === 'doors') { [s.a, s.b].forEach(x => out.add(x.w)); s.items.forEach(x => out.add(x.z)); } } return [...out].filter(x => han.test(x)); };
+export const lines = steps => { const out = new Set(), add = s => s && out.add(plain(s)); for (const s of steps) { add(s.s?.t && s.s); add(s.hear); add(s.c?.a); add(s.c?.b); s.o?.forEach?.(x => { add(x.r); if (s.type === 'wait') add(x.s); if (s.type === 'wheel') add(x.s); if (s.type === 'hinge') out.add(plain(s.a) + x.w + plain(x.b)); }); if (s.type === 'socket') s.x.forEach(x => add(x.s)); if (s.type === 'heard' || s.type === 'reads') s.s.forEach(x => add(x.s)); if (s.type === 'gaps') s.r.forEach(x => add(x.s)); if (s.type === 'pull') { s.of.forEach(x => out.add(x.z)); out.add(s.w.w); } if (s.type === 'doors') { [s.a, s.b].forEach(x => out.add(x.w)); s.items.forEach(x => out.add(x.z)); } } return [...out].filter(x => han.test(x)); };
 const all = [];
 for (const src of sources()) {
   const unit = themes.flatMap(t => t.units).find(u => u.id === src.id), th = themes.findIndex(t => t.units.includes(unit)), ou = outline.flatMap(t => t.units).find(u => u.id === src.id);
+  if (src.summit) {   // a chapter made from the plan (docs/hsk5-plan): its own stops, kept in a file of its own that is read when a lesson of it opens
+    const q = Object.fromEntries(Object.entries(src.q).map(([n, l]) => [n, l.map(step)]));
+    unit.lessons = src.lessons.map((ws, i) => ({ grammar: null, ...unit.lessons[i], words: ws })); for (const l of unit.lessons) delete l.hand; ou.names = src.names; ou.nodes = [...src.nodes, { n: 'v', type: 'cards', t: 'Recall check', job: 'Hand the chapter to your long-term memory', ic: 'cards', review: true }]; delete ou.g; delete ou.parts;
+    const es = Object.entries(words), own = src.lessons.flat(), here = es.map(([, w], i) => w.u === src.id ? i : -1).filter(i => i >= 0), mine = own.map(k => es.find(([, w]) => w.k === k && w.u === src.id)); if (mine.some(x => !x) || mine.length !== here.length) bad.push('words of ' + src.id); else here.forEach((at, j) => { words[at] = mine[j][1]; });
+    const out = { q, home: {} }; mkdirSync('data/summit', { recursive: true }); const f = `data/summit/${src.id}.json`; if (!existsSync(f)) writeFileSync(f, '{}'); put(f, out);
+    const L = x => ({ ...x, ...(typeof x.s === 'string' ? { s: sentence(x.s, x.i) } : {}) }); grammar.points = grammar.points.filter(p => p.u !== src.id); for (const p of src.points) grammar.points.push({ ...p, ...(p.ex ? { ex: p.ex.map(x => sentence(x)) } : {}), ...(p.d ? { d: { ...p.d, new: { ...p.d.new, s: sentence(p.d.new.s) } } } : {}), steps: p.steps.map(L).map(({ i, ...x }) => ({ ...x, ...(x.q === 'fill' ? { a: 0 } : {}) })), more: p.more.map(L) });
+    all.push([src.id, [...Object.values(q).flat(), ...src.points.flatMap(p => (p.ex || []).map(x => ({ s: sentence(x) })))]]); continue;
+  }
   // which stop teaches a word: the order of data/words.json follows
   if (src.words) { src.words.forEach((ws, i) => { unit.lessons[i].words = ws; }); const own = src.words.flat(), es = Object.entries(words), at = es.findIndex(([, w]) => w.u === src.id), rest = es.filter(([, w]) => w.u !== src.id), mine = own.map(k => es.find(([, w]) => w.k === k && w.u === src.id)); if (mine.some(x => !x) || mine.length !== es.length - rest.length) bad.push('words of ' + src.id); else if (Array.isArray(words)) { words.splice(0, words.length, ...[...rest.slice(0, at), ...mine, ...rest.slice(at)].map(([, w]) => w)); } else { const next = Object.fromEntries([...rest.slice(0, at), ...mine, ...rest.slice(at)]); for (const k of Object.keys(words)) delete words[k]; Object.assign(words, next); } }
   const q = Object.fromEntries(Object.entries(src.q).map(([n, l]) => [n, l.map(step)]));

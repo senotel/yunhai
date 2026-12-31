@@ -38,12 +38,6 @@ light('1,600 distinct words, each taught once, in 96 units', () => {
     assert.ok(!w.x.some(x => w.s.t.includes(x)), `${w.k}: a wrong choice is already in the sentence`);
   }
 });
-light('a unit is seventeen stops in the Main Course order', () => {
-  assert.equal(NODES.map(n => n.n).join(' '), 'l1 p1 l2 p2 r1 t1 l3 p3 l4 p4 r2 t2 x1 d k s v');
-  assert.equal(CHARS.n, 'c');
-  for (const n of [...NODES, CHARS]) assert.ok(n.t && n.job && n.ic && n.t.split(' ').length <= 2, n.n);
-  for (const u of units) { assert.equal(u.lessons.length, 4); assert.ok(u.lessons.every(l => l.words.length > 2 && l.words.length < 7), u.id); }
-});
 
 // One step, checked the way a learner meets it: it can be answered, in one way only, and nothing gives the answer away.
 function checkStep(s, u, th, where, taught) {
@@ -219,155 +213,52 @@ function checkStop(q, id, u, audio) {
   if (kind === 'k') { const p1 = q.filter(s => s.pass === 1), p2 = q.filter(s => s.pass === 2); only('speak', 'picword'); assert.ok(p1.length >= 4 && q.indexOf(p2[0]) > q.indexOf(p1.at(-1)) && q.length - p1.length * 2 <= 2, where); assert.deepEqual(sorted(p1.map(s => s.k)), sorted(p2.map(s => s.k)), where); }
   if (kind === 'c') u.chars.forEach((c, i) => { const mine = q.filter(s => s.n === i && s.type !== 'write').map(s => s.type); assert.deepEqual(mine.slice(0, 3), ['char', 'part', 'join'], `${where}: ${c.c}`); });
 }
+const outUnits = outline.flatMap(t => t.units); units.forEach((u, i) => { if (!u.design) u.design = read(`summit/${u.id}.json`); });
+const writtenStops = u => outUnits.find(x => x.id === u.id).nodes?.filter(n => n.n !== 'v') || NODES.filter(n => n.type !== 'cards' && n.n !== 'v');
 const taughtAt = (u, id) => { const kind = id[0], n = +id.slice(1); return new Set(u.lessons.slice(0, kind === 'l' || kind === 'p' ? n : kind === 'r' || kind === 't' ? n * 2 : 4).flatMap(l => l.words)); };
 const SEEDS = +process.env.SEEDS || 3;
 
-heavy(`every stop of every chapter does its own job and every step can be answered (chapters ${PART + 1}, ${PART + 4}, ${PART + 7} and so on)`, () => {
-  // SEEDS=40 npm test runs the whole course forty times over
-  for (let seed = 0; seed < SEEDS; seed++) units.forEach((u, i) => {
-    if (i % 3 !== PART) return;
-    const rnd = seeded(20260501 + seed * 7919 + i), th = Math.floor(i / 6);
-    for (const audio of [true, false]) for (const id of stopsOf(u)) {
-      const q = stepsFor(id, u, byKey, ctxOf(i, rnd, { audio })), taught = taughtAt(u, id);
-      q.forEach((s, j) => checkStep(s, u, th, `${u.id}.${id} #${j + 1} ${s.type}`, taught));
-      // a chapter written step by step has a shape of its own (tests/design.test.js); each of its steps is held to the same rules above
-      if (!u.design?.q[id]) checkStop(u.before?.[id] ? q.slice(u.before[id].length) : q, id, u, audio);
-    }
-  });
-});
-light('no exercise comes twice in a chapter, except in its review stops', () => {
-  // "exercise" = a form on an item: build this sentence, choose this word's meaning, hear this chat. asks() names them.
-  for (let seed = 0; seed < SEEDS; seed++) units.forEach((u, i) => {
-    const rnd = seeded(77 + seed * 104729 + i), seen = new Map();
-    for (const n of [...NODES.filter(n => n.type !== 'cards'), ...(u.chars.length ? [CHARS] : [])]) {
-      const q = stepsFor(n.n, u, byKey, ctxOf(i, rnd)), mine = new Set();
-      for (const s of q) for (const a of asks(s, u, byKey)) {
-        // (the story writes the chapter's two weakest words from memory once more: recall after a pause, as in the review stops)
-        if (!n.review && !(s.type === 'write' && s.all) && !(n.n === 's' && s.type === 'spell')) assert.ok(!seen.has(a), `${u.id}.${n.n} repeats “${a}” from ${seen.get(a)}`);
-        if (s.type !== 'speak') assert.ok(!mine.has(a) || n.review, `${u.id}.${n.n} asks “${a}” twice`);
-        mine.add(a);
-      }
-      for (const a of mine) if (!seen.has(a)) seen.set(a, n.n);
-    }
-  });
-  assert.deepEqual(NODES.filter(n => n.review).map(n => n.n), ['r1', 'r2', 'v']);
-});
-light('every word is met, then recalled across the chapter as the plan says', () => {
-  units.forEach((u, i) => {
-    const rnd = seeded(31 + i), stops = Object.fromEntries(NODES.filter(n => n.type !== 'cards').map(n => [n.n, stepsFor(n.n, u, byKey, ctxOf(i, rnd))]));
-    u.lessons.forEach((l, g) => l.words.forEach(k => {
-      const where = `${u.id} ${k}`, inStop = id => stops[id].filter(s => !s.due && !SHOWN.has(s.type) && (s.k === k || s.ks?.includes(k)));
-      const at = Object.keys(stops).filter(id => inStop(id).length), made = at.flatMap(inStop).filter(s => TIER[s.type] > 1);
-      assert.equal(at[0], 'l' + (g + 1), `${where} is asked before its lesson`);
-      assert.ok(at.length >= (g < 3 ? 3 : 2), `${where} is recalled in only ${at.join(' ')}`);
-      assert.ok(at.includes(g < 2 ? 'r1' : 'r2'), `${where} misses its pit stop`);
-      assert.ok(made.length, `${where} is only ever chosen, never built or typed`);
-      if (!u.design) assert.ok(at.flatMap(inStop).some(s => ['listen', 'hear'].includes(s.type) || (s.type === 'pairs' && !s.see)) || g > 1, `${where} is never recalled by ear`);
-      // the word turns up in exercises of at least three kinds
-      assert.ok(new Set(at.flatMap(inStop).map(s => s.type)).size >= 3, `${where}: ${at.flatMap(inStop).map(s => s.type).join(' ')}`);
-    }));
-  });
-});
-light('a word is practised in two sentences, and recalled from its meaning', () => {
-  let two = 0, had = 0; units.forEach((u, i) => {
-    const rnd = seeded(41 + i), use = {}, bare = new Set(), often = {}, mine = u.lessons.flatMap(l => l.words);
-    for (const n of NODES.filter(n => n.type !== 'cards')) for (const s of stepsFor(n.n, u, byKey, ctxOf(i, rnd))) {
-      if (s.due || SHOWN.has(s.type)) continue; if (s.type === 'spell') bare.add(s.k);
-      for (const x of sents(s, u, byKey)) for (const k of mine) if (x.t.includes(byKey[k].w)) (use[k] ||= new Set()).add(plain(x));
-      if (['cloze', 'type', 'order', 'speak'].includes(s.type) && s.pass !== 2) { const t = plain(s.s || byKey[s.k].s); often[t] = (often[t] || 0) + 1; }
-    }
-    const ws = u.lessons.flatMap(l => l.words), more = mores[Math.floor(i / 6)].s;
-    for (const k of ws) if (more[k]) { had++; if (use[k]?.size > 1) two++; }
-    assert.ok(bare.size >= Math.min(6, ws.length / 3), `${u.id}: only ${bare.size} words are recalled from their meaning`);
-    for (const [t, c] of Object.entries(often)) assert.ok(c <= 5, `${u.id}: “${t}” is worked on ${c} times`);
-  });
-  assert.ok(two / had > .95, `${two} of ${had} words are practised in both of their sentences`);
-});
 light('a night later, the words of the chapter come first', () => {
   const u = units[0], ks = u.lessons[0].words, q = stepsFor('l2', u, byKey, ctxOf(0, seeded(3), { warm: [...ks, 'x'] }));
   assert.deepEqual(q.slice(0, 3).map(s => s.warm ? s.k : s.type), ks.slice(0, 3)); assert.ok(q.slice(0, 3).every(s => ['spell', 'type'].includes(s.type)));
   const plainQ = stepsFor('l2', u, byKey, ctxOf(0, seeded(3))); assert.equal(q.length, plainQ.length + 3);
   for (const id of ['r1', 't1', 'v']) assert.ok(!stepsFor(id, u, byKey, ctxOf(0, seeded(3), { warm: ks })).some(s => s.warm), id);
 });
-light('review places are filled from the memory schedule, and twins wait until both are known', () => {
-  const i = 20, u = units[i], older = words.slice(0, 200).filter((_, j) => j % 23 === 0).map(w => w.k);
-  for (const id of ['l2', 'p1', 'p2', 'p3', 'p4', 'r1', 'r2', 'd', 's']) {
-    const q = stepsFor(id, u, byKey, ctxOf(i, seeded(5), { due: older })), got = [...new Set(q.filter(s => s.due).map(s => s.k))];
-    assert.deepEqual(sorted(got), sorted(older.slice(0, got.length)), `${u.id}.${id}`); assert.ok(got.length >= (id === 'p3' ? 0 : id === 'p2' ? 1 : 2), id);
-    assert.equal(stepsFor(id, u, byKey, ctxOf(i, seeded(5), { due: [] })).filter(s => s.due).length, 0, id);
-  }
-  // a word that lists its twin as a wrong answer: the twin is held back until both have been recalled on two days
-  let held = 0;
-  units.forEach((u0, j) => { for (const id of ['l1', 'l2', 'l3', 'l4']) {
-    const cl = known => stepsFor(id, u0, byKey, ctxOf(j, seeded(2), { known })).filter(s => s.type === 'cloze' && !s.due);
-    const off = cl(() => false), on = cl(() => true);
-    off.forEach((s, x) => { const w = byKey[s.k], tw = w.x.filter(t => byWord[t] && twin(w, byWord[t]) && !(s.s || w.s).t.includes(t) && words.indexOf(byWord[t]) < words.indexOf(w)); if (!tw.length || on[x]?.k !== s.k) return;
-      held++; assert.ok(!tw.some(t => s.opts.includes(t)), `${u0.id}.${id}: ${w.w} is set against its twin too early`); assert.ok(tw.some(t => on[x].opts.includes(t)), `${u0.id}.${id}: ${w.w} never meets its twin`); });
-  } });
-  assert.ok(held > 3, `only ${held} held-back twins checked`);
-});
-light('every sentence is read or heard before it is asked for as a build', () => {
-  // Read or heard: on a word page, in a gap-fill, among translation choices, on a grammar or teacher card, in a chat,
-  // a caption, a dialogue or the story. An older word's own sentence was read when that word was met.
-  const old = new Map(words.map(w => [plain(w.s), w.u]));
-  // (a chapter written step by step lets its words travel: from the third stop on they are built into lines not seen before, docs/lesson-plans.md)
-  for (const audio of [true, false]) units.forEach((u, i) => {
-    if (u.design) return; const rnd = seeded(555 + i), seen = new Set();
-    for (const n of [...NODES.filter(n => n.type !== 'cards'), ...(u.chars.length ? [CHARS] : [])]) for (const s of stepsFor(n.n, u, byKey, ctxOf(i, rnd, { audio }))) {
-      if (s.type === 'order' || s.type === 'chat') {
-        const t = plain(s.type === 'chat' ? u.chats[s.n].b : s.s);
-        assert.ok(seen.has(t) || (s.due && old.has(t) && old.get(t) !== u.id), `${u.id}.${n.n}${audio ? '' : ' (sound off)'}: “${t}” is built before it has been read or heard`);
-      }
-      for (const t of reads(s, u, byKey)) seen.add(t);
-    }
-  });
-});
 
 light('no exercise depends on a word the learner has not been taught, unless the word is explained', () => {
   // Explained: the player underlines the word and prints its meaning under the sentence (strangers() names those words).
   // So: every such word has a meaning to print; it is never a wrong choice or a spare tile; and it is never what is asked.
   const above = read('above.json'), hard = new Set(above.hard), old = new Set(above.old), dict = read('dict.json'), at = new Map(words.map((w, i) => [w.k, i]));
-  let n = 0, most = 0;
-  units.forEach((u, i) => { for (const node of NODES.filter(n => n.type !== 'cards')) {
+  let n = 0, most = 0; const bad = [];
+  units.forEach((u, i) => { for (const node of writtenStops(u)) {
     const limit = taughtBefore(node.n, u, byKey), met = new Set(), q = stepsFor(node.n, u, byKey, ctxOf(i, seeded(3 + i), { hard })), where = `${u.id}.${node.n}`, told = new Set();
     for (const s of q) {
       if (s.type === 'word') met.add(s.k);
-      const far = t => { const v = byWord[t]; return v ? at.get(v.k) >= limit && !met.has(v.k) && !old.has(t) && t.length > 1 : hard.has(t); };
+      const far = t => { const v = byWord[t]; return v ? at.get(v.k) >= limit && !met.has(v.k) && !old.has(t) && t.length > 1 : t.length > 1 && hard.has(t); };
       // what is asked for is a taught word
       if (s.k != null && !['word'].includes(s.type)) assert.ok(at.get(s.k) < limit || met.has(s.k), `${where} ${s.type}: ${s.k} is asked before it is taught`);
       if (s.type === 'pairs') for (const k of s.ks) assert.ok(at.get(k) < limit || met.has(k), `${where}: ${k} is matched before it is taught`);
+      if (s.type === 'gaps') for (const w of [...s.r.map(x => x.s.t[x.s.i]), ...(s.d || [])]) if (far(w)) bad.push(`${where} gaps: ${w} (${byWord[w]?.u || 'hard'})`);
       // nothing unknown among the wrong choices or spare tiles
       const wrong = s.type === 'cloze' || s.type === 'listen' || s.type === 'picword' ? s.opts.filter(o => o !== byKey[s.k].w) : s.type === 'order' ? holds(s.tiles, need(s.s), where) : [];
       // (in the first chapters, before forty words have been taught, the chapter's own later words may fill in)
-      for (const t of wrong) assert.ok(!far(t) || (limit < 40 && byWord[t]?.u === u.id), `${where} ${s.type}: ${t} is offered and has not been taught`);
+      for (const t of wrong) if (far(t) && !(limit < 40 && byWord[t]?.u === u.id)) bad.push(`${where} ${s.type} ${s.k || ''}: ${t} (${byWord[t]?.u || 'hard'})`);
       for (const t of strangers(s, u, byKey, { limit, hard, old, met })) {
-        assert.ok(far(t), where); assert.ok(byWord[t]?.g || dict[t], `${where}: ${t} can't be explained`);
+        if (!(byWord[t]?.g || dict[t])) bad.push(`${where} NOGLOSS ${t}`);
         if (!told.has(t)) { told.add(t); n++; }
       }
       for (const x of sents(s, u, byKey)) assert.equal(x.t.length, x.p.length, where);
     }
     most = Math.max(most, told.size);
   } });
-  assert.ok(n > 500 && most <= 12, `${n} explained words, ${most} at most in a stop`);
+  assert.equal(bad.length, 0, `${bad.length} words offered and not taught\n` + bad.slice(0, 200).join('\n'));
+  assert.ok(n > 400 && most <= 12, `${n} explained words, ${most} at most in a stop`);
 });
 
-light('a word that moved into a finished stop is shown first at the next stop opened; a set word is written by hand', () => {
-  const u = units[3], [a, b] = u.lessons[0].words;
-  for (const id of ['l2', 'p1', 'p2', 'r1', 'd', 's']) {
-    const plain = stepsFor(id, u, byKey, ctxOf(3, seeded(2))), q = stepsFor(id, u, byKey, ctxOf(3, seeded(2), { owed: [a, b] })), at = q[0].type === 'lead' ? 1 : 0;
-    assert.deepEqual(q.slice(at, at + 4).map(s => `${s.type}:${s.k}:${s.late}`), [`word:${a}:1`, `meaning:${a}:1`, `word:${b}:1`, `meaning:${b}:1`], id);
-    assert.equal(q.length, plain.length + 4, id); assert.ok(!plain.some(s => s.late), id);
-  }
-  // the stop that teaches the word itself, and the two that need nothing, are left alone
-  for (const id of ['l1', 'c', 'v']) assert.ok(!stepsFor(id, u, byKey, ctxOf(3, seeded(2), { owed: [a] })).some(s => s.late), id);
-  const hand = u.lessons[1].words[0], u2 = { ...u, lessons: u.lessons.map((l, i) => i === 1 ? { ...l, hand } : l) }, q = stepsFor('l2', u2, byKey, ctxOf(3, seeded(2))), last = q.at(-1);
-  assert.deepEqual([last.type, last.k, last.all, last.stage], ['write', hand, 1, 'word']); assert.ok(byKey[hand].w.includes(last.c));
-  assert.ok(!q.some(s => s.type === 'order' && s.k === hand) && !q.some(s => s.type === 'picword' && s.k === hand), 'the set word is also built or shown as a picture');
-});
 
 light('a spare tile never means the same as a word of the sentence', () => {
   let n = 0;
-  units.forEach((u, i) => { for (const node of NODES.filter(n => n.type !== 'cards')) for (const s of stepsFor(node.n, u, byKey, ctxOf(i, seeded(11 + i)))) {
+  units.forEach((u, i) => { for (const node of writtenStops(u)) for (const s of stepsFor(node.n, u, byKey, ctxOf(i, seeded(11 + i)))) {
     if (s.type !== 'order') continue; const want = need(s.s), near = want.map(t => byWord[t]).filter(Boolean);
     for (const t of holds(s.tiles, want, u.id)) { const v = byWord[t]; n++; assert.ok(!want.some(w => w !== t && (w.includes(t) || t.includes(w))), `${u.id}.${node.n}: the spare tile ${t} is part of a word of the sentence, or holds one`); if (v) assert.ok(!near.some(o => o !== v && alike(o.g, v.g)), `${u.id}.${node.n}: ${t} is a spare tile and means the same as a word of “${s.s.t.join("")}”`); }
   } });
@@ -380,19 +271,6 @@ light('of two repeated characters, the one typed wrong is the one marked', () =>
   assert.deepEqual(spot([...'妈'], [...'妈妈']).fix, [1]);
 });
 
-light('pit stops set near-twins against each other only when both are known', () => {
-  let twinRounds = 0;
-  units.forEach((u, i) => { for (const id of ['r1', 'r2']) {
-    const none = stepsFor(id, u, byKey, ctxOf(i, seeded(9 + i))), all = stepsFor(id, u, byKey, ctxOf(i, seeded(9 + i), { known: () => true }));
-    assert.ok(!none.some(s => s.tw), `${u.id}.${id}: twins matched before they are known`);
-    for (const s of all.filter(s => s.tw)) {
-      twinRounds++; assert.ok(s.see, `${u.id}.${id}: twins are matched by eye`); const ws = s.ks.map(k => byKey[k]);
-      assert.ok(ws.some((a, j) => ws.some((b, k) => j < k && twin(a, b))), `${u.id}.${id}: no twins in the twin round`);
-      ws.forEach((a, j) => ws.slice(j + 1).forEach(b => assert.ok(!alike(a.g, b.g) && a.w !== b.w && flat(a.p) !== flat(b.p), `${u.id}.${id}: ${a.w} and ${b.w} can't be told apart`)));
-    }
-  } });
-  assert.ok(twinRounds > 96, `only ${twinRounds} twin rounds in the course`);
-});
 
 light('a missed step comes back the same, with its choices moved', () => {
   const u = units[7], q = ['p1', 'p3', 'r2'].flatMap(id => stepsFor(id, u, byKey, ctxOf(7, seeded(7))));

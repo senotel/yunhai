@@ -6,7 +6,7 @@ const read = () => { try { return (localStorage.getItem(KEY) || '').split(' ').f
 export const seen = kind => read().includes(kind);
 export const learned = kind => { if (!seen(kind)) try { localStorage.setItem(KEY, [...read(), kind].join(' ')); } catch { /* shown again next time */ } };
 // The steps that are done with a movement, and the name their showing is kept under. tests/show-how.test.js holds the steps to this list
-export const HOW = { wait: 'wait', pull: 'pull', flick: 'flick', wheel: 'wheel', doors: 'doors', socket: 'socket', hinge: 'hinge', do: 'do-', chain: 'chain', slot: 'slot', add: 'add', order: 'tiles', chat: 'tiles', speak: 'speak', tune: 'tune' };
+export const HOW = { wait: 'wait', pull: 'pull', flick: 'flick', wheel: 'wheel', doors: 'doors', socket: 'socket', hinge: 'hinge', gaps: 'slot', rank: 'slot', place: 'place', do: 'do-', chain: 'chain', slot: 'slot', add: 'add', order: 'tiles', chat: 'tiles', speak: 'speak', tune: 'tune' };
 // how far the thing has been brought at the time t, both 0 to 1: pressed, carried, held for a moment, let go
 const soft = t => t * t * (3 - 2 * t);
 export const path = t => t < .2 ? 0 : t < .6 ? soft((t - .2) / .4) : t < .7 ? 1 : t < .95 ? 1 - soft((t - .7) / .25) : 0;
